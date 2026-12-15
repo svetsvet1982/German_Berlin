@@ -84,6 +84,12 @@
 **HANNA:** Vielen Dank, dann gehe ich gleich hinauf.
 > 감사합니다, 바로 올라가겠습니다.
 
+**EMPFANG:** Gern geschehen. Falls Sie später in der Kantine essen möchten: Sie bekommen mit der Besucherkarte den Gastpreis, aber nur bis vierzehn Uhr.
+> 천만에요. 나중에 구내식당에서 식사하시려면, 방문증으로 손님 가격을 받으실 수 있지만 14시까지만이에요.
+
+**HANNA:** Das ist gut zu wissen, danke. Dann gehe ich lieber früher essen.
+> 알아 두면 좋겠네요, 감사합니다. 그럼 일찍 먹으러 가는 게 낫겠어요.
+
 ## Szene 3 — Lesesaal und Magazin · 열람실과 서고, 오전
 
 **INES:** Hanna, du bist drei Minuten zu früh. Das ist eine Seltenheit und wird vermerkt. Komm, ich habe schon etwas vorbereitet, aber ich warne dich, es ist nicht viel, und es ist kompliziert.
@@ -239,6 +245,12 @@
 
 **INES:** Ich kann dir den Eintrag und die Seitenzahl bestätigen, schriftlich, mit Siegel. Alles andere ist deine Sache und die der Juristen.
 > 항목과 쪽수는 서면으로 도장 찍어 확인해 줄 수 있어. 나머지는 네 일이고 법률가들 몫이야.
+
+**HANNA:** Ines, noch eine Frage zum Verfahren. Wenn ich die Kopien bei dir abhole, muss ich die Weitergabe an Dritte anmelden, oder reicht es, dass ich sie nur für die Klägerseite nutze?
+> 이네스, 절차에 관한 질문 하나 더. 사본을 받으러 올 때 제3자 전달을 신고해야 해, 아니면 원고 측에만 쓰면 충분해?
+
+**INES:** Du musst es im Antrag angeben, sonst darf ich nichts herausgeben. Ich habe «Weitergabe an Prozessbevollmächtigte der Klägerin» schon eingetragen, damit es später keinen Ärger gibt.
+> 신청서에 기재해야 해, 안 그러면 내줄 수 없어. '원고 소송대리인에게 전달'은 이미 적어 놨어, 나중에 문제 없게.
 
 **HANNA:** Das ist mehr als genug. Danke, Ines.
 > 그거면 충분해. 고마워, 이네스.
@@ -398,9 +410,6 @@
 **HANNA:** Das wissen wir nicht, und deshalb schreibe ich es als offene Frage in den Bericht. Zahlungen, Namen, Zeitpunkte, alles was wir haben, gehört in die Spalte «belegt», alles andere in «offen».
 > 우린 몰라, 그래서 보고서에 미해결 질문으로 적을 거야. 지급, 이름, 시점 등 가진 건 전부 '입증됨' 칸에, 나머지는 '미해결'에 넣어.
 
-**YUSUF:** Dann schlage ich vor, wir schlafen eine Nacht darüber und fangen morgen mit dem Geldfluss an.
-> 그럼 하룻밤 자고 내일 자금 흐름부터 시작하자고 제안할게.
-
 **YUSUF:** Und was ist mit Frau Beermann? Sagst du ihr etwas von der Stiftung?
 > 그럼 베어만 부인은? 재단에 관해 뭐라도 말해 줄 거야?
 
@@ -413,8 +422,8 @@
 **HANNA:** Vielleicht. Aber wenn sich ein Name als falsch erweist, wäre das schlimmer als ein Tag Wartezeit. Ich möchte ihr nur Dinge sagen, die halten.
 > 아마도. 하지만 이름이 틀린 걸로 밝혀지면 하루 기다리는 것보다 더 나빠. 버티는 것만 말하고 싶어.
 
-**YUSUF:** Auch gut. Dann schreibe ich die Fundstellen noch einmal sauber auf. Dreißig Minuten, und du hast den Entwurf auf dem Tisch.
-> 그것도 좋아. 그럼 출처를 한 번 더 깔끔하게 적을게. 삼십 분 뒤면 초안이 네 책상에 있을 거야.
+**YUSUF:** Dann schlage ich vor, wir schlafen eine Nacht darüber und fangen morgen mit dem Geldfluss an.
+> 그럼 하룻밤 자고 내일 자금 흐름부터 시작하자고 제안할게.
 
 **HANNA:** Einverstanden. Gute Nacht, Yusuf. Und danke für deine saubere Arbeit.
 > 동의해. 잘 자, 유수프. 깔끔한 작업 고마워.
@@ -428,7 +437,7 @@
 | 3 | das Findbuch | (아카이브) 색인집 |
 | 4 | eine Registraturnummer | 등록번호 |
 | 5 | eine Lücke in den Nummern | 번호의 공백(결번) |
-| 6 | Vorgänge nicht übergeben | 건 미인계 |
+| 6 | Vorgänge nicht übergeben | 인계되지 않은 건 |
 | 7 | eine beglaubigte Kopie | 인증 사본 |
 | 8 | die Namen Dritter schwärzen | 제3자 이름을 가리다 |
 | 9 | ein Treuhandvertrag | 신탁계약 |

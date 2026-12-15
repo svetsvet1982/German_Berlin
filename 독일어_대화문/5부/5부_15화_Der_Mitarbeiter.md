@@ -321,6 +321,18 @@
 **HANNA:** Die Unterlagen sprechen für sich, und ich nenne keine Quellen. Ich kann Ihnen nur sagen, dass jeder Schritt in Papier und Zeitstempeln festgehalten ist und dass alles überprüfbar ist.
 > 서류가 스스로 말해 주고, 저는 출처를 밝히지 않아요. 모든 단계가 서류와 시각 기록으로 남아 있고 모두 검증 가능하다는 말만 드릴 수 있어요.
 
+**OSKAR:** Sagen wir, ich kenne sie gut genug, um zu wissen, wie sie umgangen werden. Das ist kein Geständnis, nur eine Beobachtung aus sieben Jahren.
+> 얼마나 우회되는지 알 만큼은 안다고 해 둘게요. 자백이 아니라 칠 년간의 관찰이에요.
+
+**HANNA:** Ich nehme es als Beobachtung. Darf ich Sie noch zu einer Zahl fragen? In den vergangenen Monaten gab es vierzehn Besuche von Personen der Kanzlei, und in elf Fällen waren Sie der Gastgeber.
+> 관찰로 받아들일게요. 숫자 하나만 더 여쭤도 될까요? 지난 몇 달간 로펌 사람들의 방문이 열네 번 있었고, 열한 번은 당신이 접대 담당이었어요.
+
+**OSKAR:** Das ist der Teil, der mir am wenigsten gefällt. Elf von vierzehn, das klingt nach einer Absicht, auch wenn es manchmal nur eine Frage des Kalenders war.
+> 그게 제일 마음에 안 드는 부분이에요. 열네 번 중 열한 번이라니 의도처럼 들리죠, 때로는 단지 일정의 문제였을 뿐인데도.
+
+**HANNA:** Dann lassen Sie uns diesen Punkt in Ruhe anschauen. Mich interessiert, wer die Termine vorgeschlagen hat, nicht nur, wer sie angenommen hat.
+> 그럼 이 점을 차분히 살펴봐요. 약속을 누가 받아들였는지만이 아니라 누가 제안했는지가 궁금해요.
+
 ## Szene 8 — Berlin, Café am Neuen See · 오후 여섯 시 사십 분, 침묵과 고백
 
 **KELLNER:** Entschuldigen Sie die Störung, hier ist Ihr Apfelkuchen mit Sahne. Möchten Sie noch etwas trinken, vielleicht ein Glas Wasser dazu?
@@ -368,6 +380,18 @@
 **HANNA:** Das glaube ich Ihnen, Herr Brandt, und ich schreibe es auf, so wie Sie es gesagt haben. Aber Sie wissen auch, dass das, was Sie gerade gesagt haben, rechtlich nicht folgenlos bleibt.
 > 믿어요, Brandt 씨. 말씀하신 그대로 적어 두겠어요. 하지만 방금 하신 말이 법적으로 결과 없이 끝나지 않는다는 것도 아실 거예요.
 
+**OSKAR:** Die Termine kamen immer von derselben Stelle, in der Regel am Ende der Woche, und immer mit demselben Satz: Es sei im Interesse aller. Ich habe diesen Satz inzwischen im Schlaf gehört.
+> 약속은 늘 같은 쪽에서 왔고 보통 주말 무렵, 항상 같은 문장과 함께였어요. 모두의 이익을 위한 일이라는 문장요. 이제 잠결에도 그 문장이 들려요.
+
+**HANNA:** Wissen Sie, wer hinter dieser Stelle steht? Einen Namen, ein Gesicht, irgendetwas, das man einordnen könnte?
+> 그 쪽 뒤에 누가 있는지 아세요? 이름이든 얼굴이든 분류할 수 있는 뭔가가요?
+
+**OSKAR:** Ich habe nur Stimmen gehört und Briefe gelesen. Einmal habe ich einen Herrn getroffen, sehr höflich, sehr gepflegt, der sich als Berater vorstellte. Er sprach von Verantwortung und Geschichte, und mir wurde kalt dabei.
+> 목소리만 듣고 편지만 읽었어요. 한 번 어떤 신사를 만났는데 아주 공손하고 단정했고 자문역이라고 소개했어요. 책임과 역사를 말했고, 저는 그 말에 몸이 차가워졌어요.
+
+**HANNA:** Das notiere ich. Falls Sie später mit Ihrem Anwalt sprechen wollen, werden Sie Gelegenheit haben, das genauer zu beschreiben, mit Daten und Orten.
+> 적어 둘게요. 나중에 변호사와 이야기하시면 날짜와 장소까지 더 자세히 설명할 기회가 있을 거예요.
+
 ## Szene 9 — Berlin, Café am Neuen See · 오후 일곱 시, 절차의 시작
 
 **OSKAR:** Ich weiß. Ich habe Jahre darauf gewartet, dass jemand die Tür öffnet, und gleichzeitig habe ich mich davor gefürchtet. Jetzt, da es geschieht, fühlt es sich merkwürdig ruhig an.
@@ -399,6 +423,15 @@
 
 **HANNA:** Ich höre zu, Herr Brandt. Bitte sprechen Sie langsam, damit ich nichts falsch verstehe, und Frau Maier hört mit.
 > 듣고 있어요, Brandt 씨. 제가 잘못 이해하지 않게 천천히 말씀해 주세요. Maier 씨도 함께 듣고 있고요.
+
+**JUDITH:** Herr Brandt, ich unterbreche Sie nur kurz: Alles, was Sie jetzt sagen, wird festgehalten. Wenn Sie lieber zuerst mit Ihrem Verteidiger sprechen möchten, können wir das Gespräch an dieser Stelle beenden.
+> Brandt 씨, 잠깐만 끊을게요. 지금 하시는 모든 말은 기록됩니다. 먼저 변호인과 이야기하고 싶으시면 이 지점에서 대화를 끝낼 수 있어요.
+
+**OSKAR:** Nein, das hier muss ich sagen, solange ich den Mut habe. Mein Anwalt wird mich dafür schelten, aber ich will es hinter mir haben.
+> 아니요, 용기가 있을 때 이건 말해야 해요. 변호사는 이 일로 저를 나무라겠지만 끝내고 싶어요.
+
+**HANNA:** Dann lassen Sie sich Zeit, Herr Brandt. Wir hören zu.
+> 그럼 천천히 하세요, Brandt 씨. 듣고 있어요.
 
 **OSKAR:** Die Wahl war nicht das Ziel. Sie war nur die Probe, die Leute wollten sehen, wie weit man in diesem Land kommt. Das nächste Geschäft läuft in München schon, seit Wochen, und es geht um Verträge, bei denen niemand mehr Fragen stellt.
 > 선거는 목표가 아니었어요. 시험일 뿐이었고, 이 나라에서 어디까지 갈 수 있는지 보려던 거예요. 다음 거래는 뮌헨에서 이미 몇 주 전부터 진행 중이고, 아무도 더 이상 질문하지 않는 계약들에 관한 거예요.

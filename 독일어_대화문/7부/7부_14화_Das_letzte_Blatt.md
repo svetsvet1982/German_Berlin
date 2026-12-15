@@ -101,6 +101,18 @@
 **MARCHETTI:** Das war sehr korrekt von Ihnen, danke. Würden Sie uns die Kette öffnen und uns den Mietvertrag in Kopie überlassen? Ich stelle Ihnen dafür eine Empfangsbestätigung aus.
 > 아주 올바른 처신이셨습니다, 감사합니다. 사슬을 열어 주시고 임대 계약서 사본을 넘겨주실 수 있을까요? 수령 확인서를 써 드리겠습니다.
 
+**VERWALTER:** Dürfte ich auch eine Frage stellen? Was passiert mit dem Mietverhältnis, wenn Sie den Raum versiegeln? Zahlt jemand weiter die Miete, oder bleibe ich auf den Betriebskosten sitzen?
+> 저도 질문 하나 해도 될까요? 창고를 봉인하면 임대 관계는 어떻게 되나요? 누가 계속 임대료를 내나요, 아니면 제가 관리비를 떠안나요?
+
+**MARCHETTI:** Für die Dauer der Beweissicherung übernimmt die Staatsanwaltschaft die Betriebskosten, das steht im Beschluss. Ich gebe Ihnen die Aktenzeichen mit, damit Ihre Buchhaltung die Rechnung dorthin schicken kann.
+> 증거 보전 기간에는 검찰이 관리비를 부담합니다, 결정문에 있어요. 회계에서 청구서를 그리로 보낼 수 있게 사건번호를 드리겠습니다.
+
+**VERWALTER:** Das klingt vernünftiger, als ich dachte. Dann sage ich meiner Frau heute Abend, dass wir doch nicht verhungern. Sie glaubt immer, dass die Behörden alles komplizierter machen, als es sein muss.
+> 생각보다 합리적이네요. 그럼 오늘 저녁 아내에게 우리가 굶진 않는다고 말해야겠어요. 아내는 관청이 항상 필요 이상으로 복잡하게 만든다고 믿거든요.
+
+**HANNA:** Das glauben viele, und manchmal stimmt es sogar. Danke, dass Sie so entgegenkommend sind. Können wir jetzt zum Tor gehen?
+> 많은 사람이 그렇게 믿고 가끔은 맞기도 해요. 이렇게 협조해 주셔서 고맙습니다. 이제 문으로 가도 될까요?
+
 **VERWALTER:** Gern, aber unter einer Bedingung: Falls dort etwas drin ist, das Ärger macht, möchte ich in den Akten stehen als einer, der geholfen hat. Ich habe vier Kinder und keinen Platz für Skandale.
 > 기꺼이 하죠, 조건이 하나 있습니다. 거기에 문제 될 게 있으면 저는 도운 사람으로 기록에 올라가고 싶어요. 아이가 넷이고 스캔들 들일 자리는 없어요.
 
@@ -173,6 +185,15 @@
 
 **HANNA:** Genau so. Ich ziehe die Handschuhe an und löse das Tuch, ohne die Fäden abzureißen. Darunter liegt ein dünnes, in Leinen gebundenes Buch, und auf dem Rücken steht in Tinte «Linienbuch, Blatt sieben bis neun».
 > 그렇게 할게. 장갑을 끼고 실을 끊지 않고 천을 풀게. 그 밑에 아마포로 묶은 얇은 책이 있고 등에 잉크로 «선로 장부, 7~9쪽»이라고 쓰여 있어.
+
+**YUSUF:** Wenn ich das richtig sehe, ist der Lagerraum erstaunlich trocken. Das Regal hinter dir hat eine Entfeuchterschiene, und der Boden hat eine Folie. Das ist Absicht, kein Zufall.
+> 내가 제대로 본 거라면 창고가 놀랍도록 건조해. 네 뒤 선반에 제습 레일이 있고 바닥에 필름이 깔려 있어. 우연이 아니라 의도적이야.
+
+**HANNA:** Stimmt, und ich sehe in der Ecke ein kleines Messgerät für die Luftfeuchtigkeit mit einer Batterie, die noch funktioniert. Jemand hat sich in den letzten Jahren um diesen Raum gekümmert, auch wenn der Verwalter nichts davon weiß.
+> 맞아, 구석에 습도계가 하나 있는데 배터리가 아직 작동해. 관리인은 모르지만 누군가가 최근 몇 해 이 창고를 돌봐 왔어.
+
+**MARCHETTI:** Dann gibt es einen zweiten Schlüssel. Frag mich nicht, wer, aber jemand ist ohne Kette und ohne Verwalter hineingekommen. Ich werde die Schlossspuren von der Spurensicherung untersuchen lassen.
+> 그럼 두 번째 열쇠가 있어. 누군지는 묻지 마, 하지만 누군가 사슬도 관리인도 없이 들어왔어. 자물쇠 흔적을 감식팀에 조사시킬게.
 
 **HANNA:** Unter dem Buch liegen außerdem Fotos, zwanzig oder dreißig, in einem Umschlag. Männer in Anzügen auf einem Kai, Frauen mit Koffern, ein Kind mit einem Teddy. Auf der Rückseite stehen Daten, aber keine Namen.
 > 책 밑에는 사진도 이삼십 장 봉투에 들어 있어. 부두에 선 양복 남자들, 가방을 든 여자들, 곰 인형을 안은 아이. 뒷면에 날짜는 있지만 이름은 없어.
@@ -335,6 +356,12 @@
 **HANNA:** Dann schließt sich der Bogen von Buenos Aires über Asunción und Lima bis hierher. Wir haben jetzt Anfang und Ende in der Hand. Ich bin überrascht, wie wenig Triumph ich dabei empfinde.
 > 그럼 부에노스아이레스에서 아순시온, 리마를 거쳐 여기까지 호가 이어졌네. 이제 처음과 끝이 손에 있어. 이때 승리감이 이렇게 적은 게 놀라워.
 
+**YUSUF:** Ich habe die Kürzel auf Blatt neun mit den Lücken in Miriams Archiv verglichen, und elf von vierzehn passen auf Anhieb. Das ist erstaunlich, wenn man bedenkt, dass sie fast achtzig Jahre auseinanderliegen.
+> 9쪽의 약어를 미리암 기록의 공백과 비교했는데 열네 개 중 열한 개가 바로 맞아. 거의 팔십 년 떨어진 걸 생각하면 놀라워.
+
+**HANNA:** Das ist ein Ergebnis, das ich ihr heute Abend persönlich sagen möchte, nicht per Mail. Sie hat so lange mit leeren Zeilen gelebt, dass sie es verdient, die ersten gefüllten selbst zu hören.
+> 이건 이메일이 아니라 오늘 저녁 그녀에게 직접 전하고 싶은 결과야. 그녀는 오랫동안 빈 줄과 함께 살았으니, 처음 채워진 줄을 직접 들을 자격이 있어.
+
 **KONRAD:** Hanna, hörst du mich? Ich bin gerade in einer Sitzung, aber ich habe Yusufs Nachricht gelesen und wollte deine Stimme hören. Er schreibt, du hältst das Buch in den Händen.
 > 한나, 내 말 들려? 지금 회의 중인데 유수프의 메시지를 읽고 네 목소리를 듣고 싶었어. 네가 책을 손에 쥐고 있다고 하더군.
 
@@ -388,14 +415,23 @@
 **HANNA:** Nur mit Verspätung. Ich meine das ernst, Giulio. Ich muss die beiden Buchstaben mit einer Akte vergleichen, die ich nicht dabeihabe. Yusuf, kannst du die Initialen und den Stempel in die Berliner Archive einspeisen? Ich möchte wissen, welcher Beamte im Mai neunzehnhundertfünfundfünfzig im Standesamt Berlin-Mitte gearbeitet hat.
 > 늦게만 와. 진지하게 하는 말이야, 줄리오. 이 두 글자를 내가 가져오지 않은 서류와 대조해야 해. 유수프, 머리글자와 도장을 베를린 기록 보관소 쪽에 넣어 줄 수 있어? 1955년 5월에 베를린 미테 호적청에서 일한 공무원이 누구인지 알고 싶어.
 
-**YUSUF:** Ich schicke die Anfrage sofort an Ines, sie kennt die Findmittel dort besser als jeder andere. Aber Hanna, ich muss dich etwas fragen, bevor ich es mache. Weißt du schon, wer das sein könnte?
-> 바로 이네스에게 요청을 보낼게, 그곳 검색 도구를 누구보다 잘 알아. 하지만 한나, 하기 전에 하나 물어야겠어. 그게 누구일지 이미 알겠어?
-
 **MARCHETTI:** Wir können vorerst nur sicher sagen, dass jemand mit diesen Initialen das Buch beglaubigt hat. Eine Beglaubigung ist kein Eigentum und keine Täterschaft, das wäre unseriös zu behaupten, bevor wir die Akte haben.
 > 지금 확실히 말할 수 있는 건 이 머리글자를 가진 사람이 장부를 인증했다는 것뿐이야. 인증은 소유도 가해도 아니고, 기록을 보기 전에 그렇게 주장하면 불성실해.
 
+**YUSUF:** Ich schicke die Anfrage sofort an Ines, sie kennt die Findmittel dort besser als jeder andere. Aber Hanna, ich muss dich etwas fragen, bevor ich es mache. Weißt du schon, wer das sein könnte?
+> 바로 이네스에게 요청을 보낼게, 그곳 검색 도구를 누구보다 잘 알아. 하지만 한나, 하기 전에 하나 물어야겠어. 그게 누구일지 이미 알겠어?
+
 **HANNA:** Ich habe eine Ahnung, die ich nicht aussprechen will, bevor sie überprüft ist. Tu mir den Gefallen und sag Konrad noch nichts davon, bis ich selbst mit Reuss gesprochen habe. Morgen früh weiß ich mehr.
 > 확인되기 전엔 말하고 싶지 않은 예감이 있어. 내가 직접 로이스 씨와 이야기하기 전에는 콘라트에게는 아직 아무 말도 하지 말아 줘. 내일 아침이면 더 알게 될 거야.
+
+**YUSUF:** Die Antwort von Ines ist schon da, sie schreibt, sie brauche bis morgen Mittag, um die Personalakten zu sichten. Sie fragt außerdem, ob du ihr sagen willst, wonach genau sie suchen soll.
+> 이네스의 답이 벌써 왔어, 내일 정오까지 인사 기록을 살펴봐야 한다고 해. 그리고 정확히 무엇을 찾아야 하는지 말해 줄 거냐고도 묻네.
+
+**HANNA:** Sag ihr nur: «Beamte des Standesamts Berlin-Mitte, Mai neunzehnhundertfünfundfünfzig, Initialen K.-H. W.» Alles andere schreibe ich ihr morgen persönlich, wenn ich weiß, ob ich recht habe.
+> 이렇게만 전해. «1955년 5월 베를린 미테 호적청 공무원, 머리글자 K.-H. W.» 나머지는 내가 맞는지 알게 되는 내일 직접 쓸게.
+
+**YUSUF:** Mache ich. Und Hanna, was auch immer das heißt, du bist nicht allein damit, das wollte ich nur gesagt haben.
+> 그렇게 할게. 그리고 한나, 그게 무슨 뜻이든 너는 혼자가 아니야, 그 말만 하고 싶었어.
 
 **MARCHETTI:** Dann fahre ich dich morgen um acht Uhr hin, ohne Fragen. Und ich bringe die Focaccia mit, die du ihm versprochen hast.
 > 그럼 내일 여덟 시에 질문 없이 데려다줄게. 그리고 네가 그분께 약속한 포카치아도 가져갈게.
