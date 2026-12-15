@@ -36,7 +36,7 @@
 > 콘라트가 그걸 고집했고, 나는 이해해. 엉뚱한 서류함에서 나온 단서 하나만 있어도 시는 구실을 얻게 되니까.
 
 **HANNA:** Dann halte ich mich strikt an das, was auf dem Tisch liegt. Ich frage lieber einmal zu oft, woher eine Information stammt.
-> 그럼 테이블 위에 있는 것만 엄격히 따를게. 어떤 정보가 어디서 나왔는지는 차라리 한 번 더 묻는 편이 낫지.
+> 그럼 공개적으로 확인된 것만 엄격히 따를게. 어떤 정보가 어디서 나왔는지는 차라리 한 번 더 묻는 편이 낫지.
 
 **JUDITH:** Genau. Die Klägerin hat sich schriftlich an uns gewandt, weil sie wissen möchte, ob in staatlichen Beständen etwas über den Weg des Bildes nach 1945 existiert. Ihr Anwalt Dr. Lindner nennt es eine Auskunftsbitte nach dem Archivrecht.
 > 원고가 서면으로 우리에게 연락했어. 1945년 이후 그림의 경로에 관해 국가 소장 자료에 뭐가 있는지 알고 싶다는 거야. 변호사 린트너 박사는 그걸 기록물법에 따른 정보 요청이라고 불러.
@@ -159,8 +159,8 @@
 **HANNA:** Sie können es zeichnen, ohne es je gesehen zu haben. Das zeigt, wie genau Ihre Mutter erzählt hat.
 > 한 번도 못 보신 그림을 그리실 수 있다니요. 어머님이 얼마나 정확하게 이야기해 주셨는지 알겠습니다.
 
-**MIRIAM:** Sie hat es jeden Abend ein bisschen anders ergänzt, aber der Hof und das gelbe Fenster blieben immer gleich. Wahrscheinlich war das die Wahrheit hinter den Verzierungen.
-> 어머니는 매일 저녁 조금씩 다르게 덧붙이셨지만, 안뜰과 노란 창은 늘 같았어요. 아마 그것이 꾸밈 뒤에 있는 진실이었겠지요.
+**MIRIAM:** Sie hat es jeden Abend ein bisschen anders ausgeschmückt. Die Verzierungen habe ich mit den Jahren aussortiert, übrig blieb nur, was jedes Mal gleich war.
+> 어머니는 매일 저녁 조금씩 다르게 꾸며서 말씀하셨어요. 그 꾸밈은 세월이 가며 걸러 냈고, 매번 같았던 것만 남았지요.
 
 **HANNA:** Wie hat Ihre Mutter es beschrieben?
 > 어머님은 그걸 어떻게 묘사하셨나요?
@@ -313,7 +313,7 @@
 > 응, 아마 반출 검사일 거야. 역사적 문서로서만 언급하는 거고, 그림이 언제 손을 바꿨는지 알려 줘. 더 중요한 건 그 뒤의 스탬프들이야.
 
 **HANNA:** Und wenn dieser Stempel zum Bild gehört, sagt er etwas über den Weg, den es 1938 genommen hat?
-> 그 도장이 그림과 함께 있었다면 1938년에 그림이 거친 경로에 대해서도 말해 주나요?
+> 그 도장이 원래 이 그림에 속한 거라면, 1938년에 그림이 거친 경로에 대해서도 알려 줘?
 
 **LENA:** Vorsichtig, ich lese ihn nur als Hinweis und nicht als Beweis. Aber er passt zu der Zeit, in der Herr Beermann verkaufen musste.
 > 조심해야 해, 나는 증거가 아니라 단서로만 읽어. 하지만 베어만 씨가 팔아야 했던 시기와는 맞아떨어져.

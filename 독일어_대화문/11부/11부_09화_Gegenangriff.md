@@ -175,8 +175,8 @@
 **HANNA:** Dann halte ich mich daran. Ich schreibe heute Abend auf, wer mich in den letzten Wochen auf der Straße hätte fotografieren können, falls dir das hilft.
 > 그럼 따를게. 오늘 저녁에 최근 몇 주간 길에서 누가 나를 찍을 수 있었는지 적어 둘게, 도움이 된다면.
 
-**JUDITH:** Das hilft, aber gib es mir nur persönlich. Alles Schriftliche läuft ab heute ausschließlich über mein Büro.
-> 도움이 돼, 하지만 직접 나한테만 줘. 서면은 오늘부터 전부 내 사무실을 통해서만 오가.
+**JUDITH:** Das hilft. Bring es mir morgen früh in mein Büro, nicht per Mail.
+> 도움이 돼. 내일 아침 내 사무실로 가져와, 메일로 보내지 말고.
 
 **OSKAR:** Frau Becker, Frau Dr. Maier, guten Morgen. Ich hoffe, ich störe nicht. Ich war zufällig im Haus, wegen eines Termins in der Nachbarkammer, und habe Sie im Flur gesehen.
 > 베커 씨, 마이어 박사님, 안녕하세요. 방해되지 않기를 바랍니다. 이웃 재판부 일정으로 우연히 건물에 있었는데 복도에서 두 분을 뵈었어요.
@@ -299,8 +299,8 @@
 **HANNA:** Und ich notiere mir, dass er die Formulierung "Mitarbeiterinnen eines Dienstes" in der weiblichen Form benutzt hat. Das war kein Zufall.
 > 그리고 난 그가 "정보기관의 직원들"을 여성형으로 말했다는 걸 적어 둘게. 우연이 아니었어.
 
-**AYDIN:** Das passt zu meinen Notizen. Ich habe seine Formulierungen mit denen in Thiels Schriftsatz verglichen, und mehrere Sätze sind fast wortgleich.
-> 내 메모와 맞아. 그의 표현을 틸의 준비서면과 비교해 봤는데 여러 문장이 거의 똑같아.
+**AYDIN:** Dazu passt, was ich in der Redaktion gefunden habe: Ich habe seine Formulierungen mit denen in Thiels Schriftsatz verglichen, und mehrere Sätze sind fast wortgleich.
+> 거기에 맞는 게 편집부에서 나왔어. 그의 표현을 틸의 준비서면과 비교해 봤는데 여러 문장이 거의 똑같아.
 
 **HANNA:** Dann gib die Gegenüberstellung bitte an Dr. Maiers Büro, nicht an mich. Ich darf sie nicht entgegennehmen.
 > 그럼 그 대조표는 나 말고 마이어 박사님 사무실로 줘. 난 받으면 안 돼.

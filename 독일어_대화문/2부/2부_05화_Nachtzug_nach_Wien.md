@@ -87,8 +87,8 @@
 **HANNA:** Heißt das, ich soll mit meiner Mutter ganz normal telefonieren, solange ich nichts Dienstliches sage?
 > 그러니까 업무 얘기만 안 하면 어머니와는 평소처럼 통화해도 된다는 거야?
 
-**YUSUF:** Genau. Ein Telefon, das plötzlich schweigt, fällt mehr auf als eines, das über Marmorkuchen redet. Nur Orte und Namen lässt du weg.
-> 맞아. 갑자기 조용해진 전화기가 대리석 케이크 얘기하는 전화기보다 더 눈에 띄거든. 장소와 이름만 빼면 돼.
+**YUSUF:** Genau. Ein Telefon, das plötzlich schweigt, fällt mehr auf als eines, das über die Zugverspätung jammert. Nur Orte und Namen lässt du weg.
+> 맞아. 갑자기 조용해진 전화기가 열차 지연을 투덜대는 전화기보다 더 눈에 띄거든. 장소와 이름만 빼면 돼.
 
 **HANNA:** Klar. Das ist die Regel, die wir letzte Woche aufgeschrieben haben. Was steht auf dem Blatt?
 > 알았어. 지난주에 적은 규칙이잖아. 종이에는 뭐가 적혀 있어?
@@ -172,11 +172,8 @@
 **HANNA:** Danke, dann gehe ich gleich nach der Abfahrt essen. Ist die Tür des Abteils von innen abschließbar?
 > 고마워요, 그럼 출발하자마자 먹으러 가겠습니다. 객실 문은 안에서 잠글 수 있나요?
 
-**ZUGBEGLEITER:** Dann empfehle ich Ihnen, nicht zu spät zu gehen. Das Gulasch ist abends beliebt, und manchmal ist um halb neun schon die erste Portion vergriffen.
-> 너무 늦지 않게 가시길 권해요. 저녁에는 굴라시가 인기가 많아서 가끔 8시 반이면 첫 분량이 다 나가요.
-
-**ZUGBEGLEITER:** Ja, mit dem Riegel oberhalb des Griffs. Wenn Sie schlafen, sollten Sie ihn immer vorlegen. Und Ihr Gepäck? Der kleine Koffer passt gut unter das Bett, den schweren Rucksack können Sie in das Ablagefach über der Tür legen.
-> 네, 손잡이 위의 빗장으로요. 주무실 때는 항상 걸어 두세요. 짐은요? 작은 여행 가방은 침대 아래에 잘 들어가고, 무거운 배낭은 문 위 선반에 두시면 됩니다.
+**ZUGBEGLEITER:** Ja, mit dem Riegel oberhalb des Griffs. Wenn Sie schlafen, sollten Sie ihn immer vorlegen. Und gehen Sie lieber nicht zu spät essen: Das Gulasch ist abends beliebt, und manchmal ist um halb neun schon die erste Portion vergriffen. Und Ihr Gepäck? Der kleine Koffer passt gut unter das Bett, den schweren Rucksack können Sie in das Ablagefach über der Tür legen.
+> 네, 손잡이 위의 빗장으로요. 주무실 때는 항상 걸어 두세요. 그리고 식사는 너무 늦지 않게 가시길 권해요. 저녁에는 굴라시가 인기가 많아서 가끔 8시 반이면 첫 분량이 다 나가요. 짐은요? 작은 여행 가방은 침대 아래에 잘 들어가고, 무거운 배낭은 문 위 선반에 두시면 됩니다.
 
 **HANNA:** Der Rucksack bleibt bei mir, ich habe Arbeitsunterlagen darin. Aber das Fach unter dem Bett ist perfekt. Vielen Dank für die Erklärung.
 > 배낭은 제가 가지고 있을게요. 업무 서류가 들어 있어서요. 하지만 침대 밑 공간은 완벽하네요. 설명해 줘서 감사합니다.
@@ -192,11 +189,8 @@
 **REISENDE:** Aber gern, setzen Sie sich. Ich fahre alleine und freue mich über ein bisschen Gesellschaft. Ich habe gerade das Gulasch bestellt, es soll das Beste im ganzen Zug sein.
 > 그럼요, 앉으세요. 저는 혼자 가는데 말동무가 생겨서 좋네요. 방금 굴라시를 주문했어요. 이 열차에서 가장 맛있다고 하더라고요.
 
-**HANNA:** Das ist nett, dass Sie so offen sind. Auf Nachtzügen reden die Leute ja oft mehr als im Alltag, vielleicht, weil man sich nie wiedersieht.
-> 이렇게 열려 계시니 좋네요. 야간열차에서는 사람들이 일상보다 더 말을 많이 하죠, 다시 만날 일이 없어서일까요.
-
-**HANNA:** Dann nehme ich das auch, mit einem Glas stillem Wasser. Ist das Gulasch scharf?
-> 그럼 저도 그걸로 할게요. 탄산 없는 물도 한 잔요. 굴라시는 매운가요?
+**HANNA:** Das ist nett, dass Sie so offen sind. Auf Nachtzügen reden die Leute ja oft mehr als im Alltag. Dann nehme ich das auch, mit einem Glas stillem Wasser. Ist das Gulasch scharf?
+> 이렇게 열려 계시니 좋네요. 야간열차에서는 사람들이 일상보다 더 말을 많이 하죠. 그럼 저도 그걸로 할게요. 탄산 없는 물도 한 잔요. 굴라시는 매운가요?
 
 **KELLNER:** Es ist mild, mit Paprika, aber ohne Chili. Wir servieren dazu ein Semmelknödel oder Nudeln, was möchten Sie?
 > 순해요. 파프리카는 들어가지만 고추는 안 넣어요. 곁들임으로 빵 경단이나 면이 나오는데 어느 쪽으로 하시겠어요?
@@ -345,11 +339,8 @@
 **ZUGBEGLEITER:** Wir haben im Moment zwölf Minuten Verspätung wegen einer Baustelle hinter Passau. Das holen wir im Lauf der Nacht wahrscheinlich wieder auf. Bei der Ankunft melde ich mich noch einmal bei Ihnen.
 > 지금 파사우 뒤쪽 공사 구간 때문에 십이 분 늦고 있어요. 밤사이에 대부분 만회할 겁니다. 도착할 때 한 번 더 알려 드릴게요.
 
-**HANNA:** Zwölf Minuten sind verkraftbar. Ich bin nur nervös, weil ich auf keinen Fall zu spät zu diesem Termin kommen möchte. Er ist mir sehr wichtig.
-> 12분이면 괜찮아요. 다만 이 약속에는 절대 늦고 싶지 않아서 긴장돼요. 저한테 아주 중요하거든요.
-
-**HANNA:** Danke, das ist beruhigend. Und wenn wir den Westbahnhof erreichen, gibt es dort Schließfächer für Gepäck?
-> 고마워요, 마음이 놓이네요. 그리고 서역에 도착하면 짐 보관함이 있나요?
+**HANNA:** Zwölf Minuten sind verkraftbar. Ich bin nur nervös, weil mir dieser Termin sehr wichtig ist. Danke, das ist beruhigend. Und wenn wir den Westbahnhof erreichen, gibt es dort Schließfächer für Gepäck?
+> 12분이면 괜찮아요. 다만 이 약속이 저한테 아주 중요해서 긴장돼요. 고마워요, 마음이 놓이네요. 그리고 서역에 도착하면 짐 보관함이 있나요?
 
 **ZUGBEGLEITER:** Ja, im Untergeschoss gegenüber den Gleisen sieben bis zehn. Sie brauchen Münzen, vier Euro für zwölf Stunden. Aber ich würde nichts Wichtiges darin lassen, das Gedränge dort ist groß.
 > 네, 지하층 7번에서 10번 승강장 맞은편에 있어요. 동전이 필요하고 열두 시간에 사 유로입니다. 하지만 중요한 건 넣어 두지 않겠어요, 거기는 사람이 많이 붐벼요.
@@ -406,11 +397,8 @@
 **PASSANT:** Mit der U3 bis zum Stephansplatz und dort in die U1 Richtung Leopoldau umsteigen. Dann sind Sie in einer Viertelstunde am Nestroyplatz.
 > U3을 타고 슈테판스플라츠까지 가서 거기서 레오폴다우 방면 U1으로 갈아타세요. 그러면 십오 분 뒤에 네스트로이플라츠입니다.
 
-**HANNA:** Verstanden, U3 bis Stephansplatz, dann die U1 Richtung Leopoldau. Ich schreibe es mir auf, sonst vergesse ich es bei dem Gedränge.
-> 알겠어요, U3로 슈테판스플라츠까지 가서 U1 레오폴다우 방면이요. 붐벼서 잊어버리지 않게 적어 둘게요.
-
-**HANNA:** Wunderbar, dann habe ich noch Zeit für einen Kaffee, bevor ich fahre. Einen schönen Tag Ihnen!
-> 잘됐네요, 그럼 출발하기 전에 커피 마실 시간이 있겠어요. 좋은 하루 보내세요!
+**HANNA:** Verstanden, U3 bis Stephansplatz, dann die U1 Richtung Leopoldau. Wunderbar, dann habe ich noch Zeit für einen Kaffee, bevor ich fahre. Einen schönen Tag Ihnen!
+> 알겠어요, U3로 슈테판스플라츠까지 가서 U1 레오폴다우 방면이요. 잘됐네요, 그럼 출발하기 전에 커피 마실 시간이 있겠어요. 좋은 하루 보내세요!
 
 ## Szene 11 — Café am Westbahnhof · 서역 카페, 유수프와의 첫 아침 통화
 
@@ -426,11 +414,8 @@
 **YUSUF:** Lies vor. Ich habe heute Morgen schon drei Kaffee getrunken, ich bin auf alles vorbereitet, auch auf einen Heiratsantrag.
 > 읽어 봐. 오늘 아침 벌써 커피를 세 잔 마셨어. 청혼이라도 받아들일 준비가 됐어.
 
-**HANNA:** Er schreibt: „Ich möchte Ihnen mitteilen, dass ich das Wort Lindenhof sehr gut kenne.“ In Konrads Brief stand nur „Stiftungsfragen“. Das hat er selbst geschrieben, Wort für Wort.
-> 그가 이렇게 썼어. “저는 린덴호프라는 단어를 아주 잘 안다는 사실을 알려 드립니다.” 콘라트의 편지에는 “재단 문제”라는 말뿐이었어. 그가 직접 써서 보냈는데 한 글자도 다르지 않아.
-
-**HANNA:** Er hat den Satz genau so gewählt, dass nur wir ihn verstehen. Jemand, der Briefe und Abhörmöglichkeiten kennt, schreibt so.
-> 그 문장은 우리만 이해하도록 정확히 골라 쓴 거야. 편지와 도청 가능성을 아는 사람이 그렇게 써.
+**HANNA:** Er schreibt: „Ich möchte Ihnen mitteilen, dass ich das Wort Lindenhof sehr gut kenne.“ In Konrads Brief stand nur „Stiftungsfragen“. Das hat er selbst geschrieben, Wort für Wort. Er hat den Satz so gewählt, dass nur wir ihn verstehen. Jemand, der Briefe und Abhörmöglichkeiten kennt, schreibt so.
+> 그가 이렇게 썼어. “저는 린덴호프라는 단어를 아주 잘 안다는 사실을 알려 드립니다.” 콘라트의 편지에는 “재단 문제”라는 말뿐이었어. 그가 직접 써서 보냈는데 한 글자도 다르지 않아. 우리만 이해하도록 골라 쓴 문장이야. 편지와 도청 가능성을 아는 사람이 그렇게 써.
 
 **YUSUF:** Dann hat er das Wort aus einer eigenen Quelle. Entweder er forscht seit Jahren in dieselbe Richtung, oder jemand hat ihm den Namen genannt. Beides ist interessant, nur das zweite ist unangenehm.
 > 그렇다면 그 단어는 자기 출처에서 나온 거네. 몇 년째 같은 방향으로 조사해 왔거나 누가 그에게 그 이름을 말해 준 거야. 둘 다 흥미롭지만 두 번째는 불쾌해.

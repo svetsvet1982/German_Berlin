@@ -39,10 +39,10 @@
 > 맞아. 테이프가 없으면 아무것도 가져오지 말고 집에 가서 벤치 옆으로는 지나가지도 마. 9시부터 근처에 있겠지만, 우리 둘이 같이 보이지 않게 시야 밖에 있을게.
 
 **HANNA:** Verstanden: kein Band, kein Halt an der Bank. Ich merke mir das, auch wenn ich schon schniefe.
-> 알겠어, 띠가 없으면 벤치에 멈추지 않는다. 벌써 훌쩍이고 있어도 기억해 둘게.
+> 알겠어, 테이프가 없으면 벤치에 멈추지 않는다. 벌써 훌쩍이고 있어도 기억해 둘게.
 
-**YUSUF:** Gut. Und wenn du unsicher bist, gehst du lieber einmal zu oft vorbei als einmal zu wenig.
-> 좋아. 그리고 확신이 없으면 한 번 모자라게 지나가느니 한 번 더 지나가.
+**YUSUF:** So ist es. Und wenn du unsicher bist, drehst du lieber eine Runde mehr durch den Park als eine zu wenig.
+> 그래. 그리고 확신이 없으면 한 바퀴 모자라게 도느니 한 바퀴 더 돌아.
 
 **HANNA:** Gut. Ich ziehe noch kurz die Jacke an, dann gehe ich los. Und Yusuf, wenn ich zwischendurch huste, heißt das nicht, dass etwas schiefgeht.
 > 좋아. 재킷 입고 바로 출발할게. 그리고 유수프, 가는 중에 기침해도 뭔가 잘못됐다는 뜻은 아니야.
@@ -91,8 +91,8 @@
 **HANNA:** Wie oft darf ich das Spray benutzen?
 > 스프레이는 얼마나 자주 써도 되나요?
 
-**APOTHEKERIN:** Höchstens dreimal am Tag und nicht länger als eine Woche, sonst gewöhnt sich die Nase daran.
-> 하루 최대 세 번, 일주일을 넘기지 마세요. 안 그러면 코가 거기에 익숙해져 버립니다.
+**APOTHEKERIN:** Höchstens dreimal am Tag, in jedes Nasenloch nur einen Sprühstoß. Sonst gewöhnt sich die Nase daran.
+> 하루 최대 세 번, 콧구멍마다 한 번씩만 뿌리세요. 안 그러면 코가 거기에 익숙해져 버립니다.
 
 **HANNA:** Wird mich das müde machen?
 > 졸리게 하나요?
@@ -135,11 +135,11 @@
 **KIOSKVERKÄUFER:** Nur das Stück vor der Brücke, wegen der Läufer, die dort um zehn eine Wohltätigkeitsrunde starten. Danach ist der Weg wieder frei. Sie gehen am besten bis zehn auf der anderen Seite.
 > 다리 앞 구간만이에요. 10시에 자선 달리기를 출발해서요. 그 후엔 다시 열려요. 10시까지는 반대편으로 가시는 게 좋아요.
 
-**HANNA:** Und wo kann ich bis zehn am besten warten, ohne im Weg zu stehen?
-> 그럼 10시까지 방해되지 않게 기다리기엔 어디가 제일 좋을까요?
+**HANNA:** Gibt es auf der anderen Seite etwas, wo man sich hinsetzen kann? Ich bin erkältet und möchte nicht so lange stehen.
+> 건너편에 앉을 만한 곳이 있나요? 감기에 걸려서 그렇게 오래 서 있고 싶지 않아서요.
 
-**KIOSKVERKÄUFER:** Gehen Sie auf die andere Uferseite, dort gibt es Sitzplätze am Wasser, und die Läufer kommen Ihnen nicht in die Quere.
-> 강 건너편으로 가세요. 물가에 앉을 자리가 있고 달리는 사람들이 방해하지 않아요.
+**KIOSKVERKÄUFER:** Ja, hinter dem Bootsverleih stehen Bänke am Wasser. Dort ist es auch windgeschützt, und die Läufer kommen Ihnen nicht in die Quere.
+> 네, 보트 대여소 뒤 물가에 벤치가 있어요. 거기는 바람도 막히고 달리는 사람들이 방해하지도 않아요.
 
 **HANNA:** Das ist gut zu wissen. Die vielen Läufer sind bei der Abholung hilfreich, in der Menge fällt man weniger auf. Danke und einen schönen Tag.
 > 알아 두면 좋겠네요. 달리는 사람이 많으면 수거할 때 도움이 돼요, 군중 속에서는 눈에 덜 띄니까요. 고맙습니다, 좋은 하루 보내세요.
@@ -183,7 +183,7 @@
 > 이걸 이미 여러 번 연습했는데도 심장이 뛰어. 그게 좀 짜증 나.
 
 **YUSUF:** Das ist normal. Atme ruhig und denk an die Latten, nicht an die Leute.
-> 정상이야. 침착하게 숨 쉬고 사람들 말고 널빤지만 생각해.
+> 정상이야. 침착하게 숨 쉬고 사람들 말고 널만 생각해.
 
 **HANNA:** Alles gut. Ich setze mich auf die Bank, auf die Wasserseite, packe die Thermoskanne aus und schenke mir Tee ein. Der Dampf ist herrlich gegen die Nase.
 > 괜찮아. 물가 쪽 벤치에 앉아서 보온병을 꺼내 차를 따르고 있어. 증기가 코에 정말 좋아.
@@ -371,8 +371,8 @@
 **HANNA:** Hmm, wirklich gut. Zu viel Salz ist es auch nicht. Ich nehme noch einen Löffel.
 > 음, 정말 맛있다. 소금도 많지 않고. 한 숟가락 더 먹을게.
 
-**YUSUF:** Sag das bloß meiner Mutter, sonst glaubt sie, ich hätte ihr Rezept ruiniert.
-> 우리 어머니께는 말하지 마, 안 그러면 내가 레시피를 망쳤다고 생각하실 테니까.
+**YUSUF:** Sag das bitte meiner Mutter, sie wird es nicht glauben. Sie hält mich für einen Mann, der sogar Wasser anbrennen lässt.
+> 그 말 우리 어머니께 꼭 전해 줘, 믿지 않으실 거야. 어머니는 내가 물도 태우는 사람인 줄 아시거든.
 
 **HANNA:** Ich schreibe ihr eine Karte. Ein Mann, der für eine Erkältete kocht, verdient eine Zeugin.
 > 내가 카드를 써 드릴게. 감기 걸린 사람을 위해 요리하는 남자에게는 증인이 필요하니까.

@@ -28,11 +28,11 @@
 **WRONA:** Gut mitgedacht. Seit wir die Stadt verlassen haben, habe ich dreimal in den Rückspiegel gesehen und viermal die Spur gewechselt. Hinter uns fährt niemand, der bei uns bleibt.
 > 잘 생각했어. 도시를 벗어난 뒤로 백미러를 세 번 보고 차선을 네 번 바꿨어. 우리 뒤에 계속 붙는 차는 없어.
 
-**HANNA:** Das habe ich nach der Sache im Hotel beschlossen. Seitdem traue ich keinem Gerät mehr, das ich nicht selbst ausgeschaltet und abgeschirmt habe.
-> 호텔 일이 있고 나서 정했어. 그 뒤로는 내가 직접 끄고 차폐하지 않은 기기는 믿지 않아.
+**HANNA:** Danke. Das mit der Hülle habe ich nach der Sache im Hotel beschlossen: Seitdem traue ich keinem Gerät mehr, das ich nicht selbst ausgeschaltet und abgeschirmt habe.
+> 고마워. 파우치는 호텔 일이 있고 나서 정했어. 그 뒤로는 내가 직접 끄고 차폐하지 않은 기기는 믿지 않아.
 
-**WRONA:** Das ist die richtige Lehre. Ein Telefon ist für uns kein Werkzeug mehr, sondern ein Sender, den wir freiwillig mit uns herumtragen.
-> 올바른 교훈이야. 우리에게 휴대폰은 더 이상 도구가 아니라, 우리가 자발적으로 들고 다니는 송신기야.
+**WRONA:** Das ist die richtige Lehre. Ein Telefon ist für uns kein Werkzeug mehr, sondern ein Sender, den wir freiwillig mit uns herumtragen. Im Rückspiegel ist übrigens weiterhin nichts zu sehen.
+> 올바른 교훈이야. 우리에게 휴대폰은 더 이상 도구가 아니라, 우리가 자발적으로 들고 다니는 송신기야. 참고로 백미러에는 여전히 아무것도 안 보여.
 
 **HANNA:** Ich habe dasselbe gesehen. Aber ich frage mich, wie lange das Haus noch sicher ist, wenn Falks Leute so gut organisiert sind.
 > 나도 같은 걸 봤어. 하지만 팔크의 사람들이 이렇게 조직적이라면 그 집이 앞으로 얼마나 안전할지 궁금해.
@@ -166,8 +166,8 @@
 **HANNA:** Gewächshausgurken im Herbst, das ist ein kleiner Luxus. Haben Sie vielleicht auch frischen Dill dazu?
 > 가을에 온실 오이라니 작은 사치네요. 혹시 신선한 딜도 있나요?
 
-**VERKÄUFERIN:** Dill wächst bei mir im Hinterhof, ich schneide Ihnen ein Bündel ab, das kostet nichts extra. Die Zwiebeln lege ich Ihnen gleich dazu.
-> 딜은 제 뒷마당에서 자라요. 한 다발 잘라 드릴게요, 추가 요금은 없어요. 양파도 같이 넣어 드릴게요.
+**VERKÄUFERIN:** Dill wächst bei mir im Hinterhof, ich schneide Ihnen ein Bündel ab, das kostet nichts extra.
+> 딜은 제 뒷마당에서 자라요. 한 다발 잘라 드릴게요, 추가 요금은 없어요.
 
 **HANNA:** Das ist ein guter Vorschlag. Und eine Flasche Wasser, bitte, ohne Kohlensäure, und eine Packung Tee, wenn Sie Kräutertee haben.
 > 좋은 제안이네요. 그리고 탄산 없는 물 한 병이랑 허브차가 있다면 한 상자도 부탁해요.
@@ -211,10 +211,10 @@
 > 다행이다. 유디트와 얘기했는데 목록이 폴란드 쪽에서 안전하게 보관된다고 확인해 줬어. 특히 인계 조서까지 쓴 건 깔끔한 절차였어.
 
 **HANNA:** Das Protokoll war Wronas Verdienst, sie hat jede Seite einzeln quittieren lassen. Ohne sie wäre die Übergabe nicht so sauber gelaufen.
-> 그 인계 조서는 브로나 덕분이야. 한 쪽 한 쪽 따로 확인 서명을 받게 했거든. 그분이 없었다면 인계가 그렇게 깔끔하지 않았을 거야.
+> 그 인계 조서는 브로나 덕분이에요. 한 쪽 한 쪽 따로 확인 서명을 받게 했거든요. 그녀가 없었다면 인계가 그렇게 깔끔하지 않았을 거예요.
 
 **KONRAD:** Dann danke ihr bitte von mir. Solche Sorgfalt ist selten, und gerade bei einer Beweiskette entscheidet sie später über alles.
-> 그럼 내 감사 인사를 전해 줘. 그런 꼼꼼함은 드물고, 특히 증거 연쇄에서는 나중에 모든 것을 좌우해.
+> 그럼 내 감사 인사를 전해 다오. 그런 꼼꼼함은 드물고, 특히 증거 사슬에서는 나중에 모든 것을 좌우한단다.
 
 **HANNA:** Danke. Ich muss dir ehrlich sagen, dass mich die Überwachung beunruhigt. Wer wusste, dass ich nach Warschau reise, und wer kann so schnell reagieren?
 > 고마워요. 솔직히 감시가 마음에 걸려요. 내가 바르샤바에 가는 걸 누가 알았고, 누가 그렇게 빨리 대응할 수 있었을까요?
@@ -279,10 +279,10 @@
 > 형사 기소로는 까다롭지만 민사 소송에는 시사점이 커. 문서와의 교환은 양쪽이 그림이 얼마나 값지고 얼마나 문제적인지 알았다는 걸 증명해.
 
 **HANNA:** Heißt das, wir brauchen für die Anklage eine andere Grundlage als das Heft?
-> 그러니까 기소를 위해서는 그 수첩과 다른 근거가 필요하다는 뜻이야?
+> 그러니까 기소를 위해서는 그 공책과 다른 근거가 필요하다는 뜻이야?
 
 **WRONA:** Ja, das Heft ist eine Spur und keine Anklageschrift. Aber als Spur sagt es uns, wo wir mit einem Beschluss suchen müssen.
-> 맞아, 그 수첩은 단서일 뿐 공소장이 아니야. 하지만 단서로서는 우리가 영장을 들고 어디를 찾아야 하는지 알려 줘.
+> 맞아, 그 공책은 단서일 뿐 공소장이 아니야. 하지만 단서로서는 우리가 영장을 들고 어디를 찾아야 하는지 알려 줘.
 
 **HANNA:** Dann notiere ich es so: Zwei Organisationen, ein Gegenstand, eine Tauschbeziehung. Das gibt Judith und Dr. Lindner ein starkes Argument gegen den guten Glauben.
 > 그럼 이렇게 적을게. 두 조직, 하나의 물건, 하나의 교환 관계. 유디트와 린트너 박사에게 선의 취득 주장을 반박할 강한 논거가 되겠어.
@@ -319,11 +319,11 @@
 **YUSUF:** Ich habe herausgefunden, dass Tessmers Sicherheitsfirma dort im Hof einen Lagerraum gemietet hat. Das ist kein Beweis, aber es passt zu allem, was du aus Warschau erzählst.
 > 테스머의 보안 회사가 그 단지에 창고를 하나 임차했다는 걸 알아냈어. 증거는 아니지만 네가 바르샤바에서 말해 준 모든 것과 맞아.
 
-**HANNA:** Auf wessen Namen läuft der Mietvertrag, auf Tessmer selbst oder auf die Firma?
-> 임대 계약은 누구 이름으로 되어 있어, 테스머 본인이야 아니면 회사야?
+**HANNA:** Und läuft der Mietvertrag direkt auf seine Firma oder über einen Strohmann?
+> 임대 계약은 그의 회사 앞으로 직접 되어 있어, 아니면 명의 대여자를 거쳤어?
 
-**YUSUF:** Auf die Firma, nicht auf ihn persönlich. Das ist eher ein Detail für Judith als für uns heute Abend, aber ich habe es mir notiert.
-> 회사 이름으로 되어 있고 그 개인은 아니야. 오늘 저녁 우리보다는 유디트에게 중요한 세부 사항인데, 적어 뒀어.
+**YUSUF:** Direkt auf seine Firma, ohne Strohmann. Das ist eher ein Detail für Judith als für uns heute Abend, aber ich habe es mir notiert.
+> 그의 회사 앞으로 직접, 명의 대여자는 없어. 오늘 저녁 우리보다는 유디트에게 중요한 세부 사항인데, 적어 뒀어.
 
 **HANNA:** Dann haben wir die Spur der Alten Kameraden bis in unser Hotelzimmer, in einem Satz. Und trotzdem müssen wir vorsichtig sein, denn ein Lagerraum ist noch kein Mikrofon.
 > 그럼 알테 카메라덴의 흔적이 우리 호텔 방까지 이어지네, 한 문장으로. 그래도 조심해야 해, 창고가 곧 마이크는 아니니까.
