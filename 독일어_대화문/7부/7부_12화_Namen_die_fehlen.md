@@ -308,6 +308,15 @@
 **HANNA:** Danke. Und Miriam, wenn wir den Namen auf dein Archiv übertragen, darf ich dich bitten, auch Signor Rinaldi als Zeugen zu nennen? Nicht mit vollem Namen, wenn er das nicht möchte, aber mit einem Vermerk.
 > 고마워. 그리고 미리암, 이 이름을 당신 기록 단체로 옮길 때 리날디 씨도 증인으로 언급해 줄 수 있을까요? 원하지 않으시면 실명은 빼도 되지만 주석은 달아서요.
 
+**MARCHETTI:** Eines noch, bevor wir gehen. Ich habe vorhin Signor Rinaldi gefragt, ob er bereit ist, sich ein zweites Mal befragen zu lassen, förmlich, mit einem Dolmetscher für die Behörde. Er hat Ja gesagt, aber nur, wenn Frau Adler dabei ist.
+> 가기 전에 하나만요. 아까 리날디 씨에게 공식적으로, 관청용 통역사를 두고 두 번째 진술을 해 줄 수 있는지 물었어요. 그분은 승낙했지만 아들러 부인이 함께 있어야 한다는 조건이에요.
+
+**MIRIAM:** Dann bleibe ich einen Tag länger in Genua, und mein Rückflug muss eben warten. Hier geht es um etwas, das nicht auf einen Flugplan passt.
+> 그럼 제노바에 하루 더 있을게요. 귀국 비행은 기다리라고 하죠. 비행 일정에 맞지 않는 일이 걸려 있으니까요.
+
+**HANNA:** Danke, Miriam. Das hilft mir sehr, denn ich werde übermorgen mit Herrn Reuss allein sein, und dann muss jemand anderes die Spur zu Rinaldi halten.
+> 고마워요, 미리암. 큰 도움이 돼요. 모레 나는 로이스 씨와 단둘이 있을 텐데, 그때 다른 누군가가 리날디 쪽 단서를 붙들고 있어야 하니까요.
+
 **MIRIAM:** Das habe ich vor. Und ich erneuere meine Bedingung von Buenos Aires, Hanna: Diese Namen gehören in deinen Bericht. Nicht in einen Anhang, nicht in eine Fußnote, sondern in den Text, an die Stelle, wo es um die Verantwortung geht.
 > 그럴 생각이에요. 그리고 부에노스아이레스에서 건 조건을 다시 말할게, 한나. 이 이름들은 네 보고서에 들어가야 해. 부록이나 각주가 아니라 본문, 책임을 다루는 자리에.
 
@@ -322,6 +331,15 @@
 
 **HANNA:** Das klingt nach einer Wirtin, die ich verstehe. Gehen wir, ich lade ein, als kleine Entschädigung dafür, dass du heute den ganzen Tag über Listen gebeugt warst.
 > 이해가 가는 여주인 같아요. 가요, 제가 살게요. 오늘 하루 종일 명단 위로 몸을 숙인 데 대한 작은 보상으로요.
+
+**MIRIAM:** Bevor wir gehen, noch eine Sache. Du hast heute Mittag gesagt, Gruppe C sei auffällig. Ich möchte nicht, dass dieser Verdacht an Menschen hängen bleibt, die vielleicht nur unter falschem Namen flohen, weil sie sonst nirgends ankommen durften.
+> 가기 전에 한 가지만요. 오늘 낮에 C그룹이 눈에 띈다고 했죠. 그 의심이 어쩌면 그렇게 하지 않으면 어디에도 도착할 수 없어서 가명으로 도망친 사람들에게 들러붙는 건 원치 않아요.
+
+**HANNA:** Das ist ein berechtigter Einwand, und er ändert die Beschriftung der Spalte. Ich nenne sie nicht verdächtig, sondern ungeklärt. Ein falscher Name ist kein Beweis für Schuld, er ist nur ein Grund, genauer hinzusehen.
+> 정당한 이의고, 열 제목을 바꾸게 하네요. «의심스러움»이 아니라 «미확인»이라고 부를게요. 가명은 죄의 증거가 아니라 더 자세히 볼 이유일 뿐이에요.
+
+**MARCHETTI:** Gute Entscheidung. In meinem Beruf sind Spalten, die Menschen vorverurteilen, die gefährlichste Form von Statistik.
+> 좋은 결정이야. 내 직업에서는 사람을 미리 단죄하는 열이 통계의 가장 위험한 형태거든.
 
 ## Szene 9 — Trattoria in der Altstadt · 구시가 식당, 밤
 
@@ -360,6 +378,18 @@
 
 **WIRTIN:** So, hier die Minestrone, hier die Farinata, hier der Salat, und ein Körbchen Brot, das ich sonst nur für meine Familie backe. Guten Appetit, die Herrschaften.
 > 자, 여기 미네스트로네, 여기 파리나타, 샐러드, 그리고 보통 가족에게만 구워 주는 빵 바구니입니다. 맛있게 드세요, 여러분.
+
+**MIRIAM:** Das Pesto in der Suppe ist wunderbar, es schmeckt nach Basilikum und nach einem Sommer, den ich nie erlebt habe. Hanna, nimm bitte etwas von meiner Minestrone, du hast heute fast nur Tee und Kekse gehabt.
+> 수프의 페스토가 훌륭해요. 바질 맛과 한 번도 겪어 보지 못한 여름 맛이 나요. 한나, 내 미네스트로네 좀 먹어 봐요, 오늘 차와 과자밖에 안 먹었잖아.
+
+**HANNA:** Danke, nur einen Löffel. Du hast recht, ich vergesse beim Arbeiten das Essen, und meine Mutter würde jetzt mit dem Finger drohen.
+> 고마워요, 한 숟갈만요. 맞아요, 일하다 보면 먹는 걸 잊는데, 어머니라면 지금 손가락질하며 나무라셨을 거예요.
+
+**MARCHETTI:** Dann stoßen wir an, auf deine Mutter, auf das Pesto und auf einen Tag, an dem eine Zeile endlich einen Namen bekommen hat. Salute.
+> 그럼 건배하죠, 어머니께, 페스토에, 그리고 한 줄이 마침내 이름을 얻은 하루에. 살루테.
+
+**MIRIAM:** Salute, und Zichrono livracha, zum Gedenken an Ilse. Auch wenn wir noch nicht sicher sind, soll heute Abend jemand ihren Namen laut ausgesprochen haben.
+> 살루테, 그리고 일제를 기리며 기억이 축복이 되기를. 아직 확신하진 못해도 오늘 밤 누군가 그 이름을 소리 내어 불렀으면 해요.
 
 ## Szene 10 — Altstadt, auf dem Rückweg · 구시가 골목, 밤 열한 시경, 전화
 

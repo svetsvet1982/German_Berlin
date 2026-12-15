@@ -135,6 +135,18 @@
 **YUSUF:** Wenn du mich als Datenmensch fragst: weil sie nützlich sein kann. Eine alte Registrierung ist wie ein Schlüssel, den man nie weggeworfen hat. Man weiß nicht, wann man ihn braucht.
 > 데이터 담당으로서 말하면, 쓸모가 있을 수 있어서야. 오래된 등록은 버리지 않은 열쇠 같아. 언제 필요할지 모르거든.
 
+**HANNA:** Dann ist die Frage nicht nur, wer die Akte genommen hat, sondern wer sie später wieder in der Hand halten wollte. Hat die Zeile eine Spaltenüberschrift, die dazu etwas sagt?
+> 그럼 문제는 누가 문서를 가져갔느냐뿐 아니라 누가 나중에 그걸 다시 쥐려고 했느냐야. 그 줄에 이와 관련된 열 제목이 있어?
+
+**YUSUF:** Die letzte Spalte heißt im Klartext „Verfügbarkeit". Bei allen anderen Zeilen steht dort ein Datum, bei dieser steht nur ein Fragezeichen, mit Bleistift ergänzt.
+> 마지막 열은 풀어 쓰면 "이용 가능성"이야. 다른 줄에는 모두 날짜가 있는데 이 줄에는 연필로 덧붙인 물음표만 있어.
+
+**INES:** Ein Fragezeichen mit Bleistift. Frieda Kästner benutzte so einen Strich für alles, was sie noch klären wollte. Es kann sein, dass sie die Liste einmal gesehen hat.
+> 연필로 쓴 물음표라. Frieda Kästner가 더 확인하고 싶은 모든 것에 쓰던 선이야. 그녀가 그 명부를 한 번 봤을 수도 있어.
+
+**HANNA:** Dann fragen wir sie, sobald wir können, aber sauber, mit Termin und Protokoll. Frieda hat uns schon einmal einen Zettel im Buch hinterlassen, ich möchte, dass sie jetzt sagt, was sie damals gesehen hat.
+> 그럼 가능해지는 대로 그녀에게 묻자, 깔끔하게 약속을 잡고 조서도 갖춰서. Frieda는 이미 한 번 책 속에 쪽지를 남겼어. 이제는 그때 본 것을 말해 주길 바라.
+
 **INES:** Viertens, und das ist die Karte selbst. Wenn wir die vier Quellen übereinanderlegen, zeigen alle auf dieselbe Nummer. Kein Zufall, keine Verwechslung, nur eine Spur.
 > 넷째, 카드 자체야. 네 출처를 겹쳐 놓으면 모두 같은 번호를 가리켜. 우연도 착오도 아니고 하나의 흔적일 뿐이야.
 
@@ -270,8 +282,8 @@
 **HANNA:** Und was rätst du mir? Du siehst täglich Menschen, die so etwas zum ersten Mal lesen.
 > 그럼 나한테 뭘 권하겠어? 매일 이런 걸 처음 읽는 사람들을 보잖아.
 
-**INES:** Ich rate dir, nichts allein zu entscheiden. Sprich zuerst mit deiner Mutter, dann mit Konrad, dann mit Judith. Und iss etwas, bevor du fährst, damit dein Kopf nicht aus Zucker und Nerven besteht.
-> 혼자 아무것도 결정하지 말라고 권해. 먼저 어머니와, 그다음 Konrad, 그다음 Judith와 이야기해. 그리고 운전하기 전에 뭐라도 먹어서 머리가 설탕과 신경으로만 차 있지 않게 해.
+**INES:** Ich rate dir, nichts allein zu entscheiden. Sprich zuerst mit deiner Mutter, dann mit Konrad, dann mit Judith. Und iss auch den Rest der Suppe, bevor du fährst, damit dein Kopf nicht aus Zucker und Nerven besteht.
+> 혼자 아무것도 결정하지 말라고 권해. 먼저 어머니와, 그다음 Konrad, 그다음 Judith와 이야기해. 그리고 운전하기 전에 수프를 마저 먹어서 머리가 설탕과 신경으로만 차 있지 않게 해.
 
 **HANNA:** Hast du das bei dir auch gesehen? Du hast mir nie erzählt, warum du Archivarin geworden bist.
 > 너도 그랬어? 네가 왜 아키비스트가 됐는지는 한 번도 말해 준 적 없잖아.
@@ -402,8 +414,8 @@
 **HANNA:** Aber es ist nicht nur deine Last, Mama. Es ist meine Geschichte, und ich habe sie in einer Kartei gefunden, bevor ich sie von dir gehört habe. Verstehst du, wie das für mich ist?
 > 하지만 엄마만의 짐이 아니야. 내 이야기이기도 해. 엄마한테서 듣기 전에 카드 목록에서 먼저 발견했어. 그게 내게 어떤 건지 이해돼?
 
-**RENATE:** Ich verstehe es, und ich schäme mich dafür. Ich war einundzwanzig, Hanna. Man hat mich in ein Zimmer gesetzt und gesagt, es gehe um die Zukunft meines Studiums und um die meines Bruders.
-> 이해하고, 그래서 부끄러워. 나는 스물한 살이었어, 한나. 사람들이 나를 방에 앉혀 놓고 내 학업과 오빠의 앞날이 걸린 일이라고 했어.
+**RENATE:** Ich verstehe es, und ich schäme mich dafür. Ich war einundzwanzig, Hanna. Man hat mich in ein Zimmer gesetzt und gesagt, es gehe um die Zukunft meines Studiums und um die meiner Familie.
+> 이해하고, 그래서 부끄러워. 나는 스물한 살이었어, 한나. 사람들이 나를 방에 앉혀 놓고 내 학업과 가족의 앞날이 걸린 일이라고 했어.
 
 **HANNA:** Hast du jemanden verraten, Mama? Hast du über Papa berichtet?
 > 누구를 배신했어, 엄마? 아빠에 대해 보고했어?

@@ -30,6 +30,12 @@
 **HANNA:** Ja. Die Sieben mit dem Querstrich, das «g» mit der offenen Schleife, die Art, wie die Zeilen am Ende nach oben laufen. Es ist ziemlich eindeutig dieselbe Hand, aber ich bin keine Schriftgutachterin.
 > 응. 가로줄 그은 7, 열린 고리의 g, 줄 끝이 위로 올라가는 모양. 같은 손이라는 게 꽤 분명한데, 나는 필적 감정사가 아니야.
 
+**YUSUF:** Hast du deine Mutter gefragt, ob sie den Schreiber der Zeile kennt? Vielleicht erinnert sie sich an die Schrift, wenn sie sie im Zusammenhang sieht.
+> 어머니께 그 글을 쓴 사람을 아시는지 여쭤봤어? 문맥 속에서 보면 필체를 기억하실지도 몰라.
+
+**HANNA:** Ich habe sie gefragt, und sie hat gesagt, sie wisse nur, dass der Mann an der Beerdigung groß war und eine ruhige Stimme hatte. Mehr nicht, und ich will sie auch nicht weiter bedrängen.
+> 여쭤봤는데 장례식의 남자가 키가 크고 목소리가 조용했다는 것만 아신대. 그 이상은 없고, 더 몰아붙이고 싶지도 않아.
+
 **YUSUF:** Dann ist das ein Anhaltspunkt und kein Beweis. Judith wird dir sagen, dass vor Gericht ein Gutachten zählt und nicht dein gutes Auge.
 > 그럼 정황이지 증거는 아니네. 주디트는 법정에서 중요한 건 네 좋은 눈이 아니라 감정서라고 하겠지.
 
@@ -53,6 +59,15 @@
 
 **HANNA:** Danke. Und denk dran, dass Aldous nur das erfährt, was sie für die Recherche braucht. Sie ist Historikerin und keine Mitarbeiterin des Dienstes.
 > 고마워. 그리고 알더스는 조사에 필요한 것만 알게 해야 해. 그분은 역사학자지 우리 기관 직원이 아니니까.
+
+**YUSUF:** Verstanden, ich sage ihr nur, dass du an einem Rechercheprojekt zu Nachkriegsstiftungen arbeitest. Soll ich Judith vorwarnen, dass du Dokumente aus dem Ausland mitbringst?
+> 알겠어, 전후 재단 연구 프로젝트를 하고 있다고만 전할게. 외국 문서를 가져올 거라고 주디트에게 미리 알려 둘까?
+
+**HANNA:** Ja, aber nur ihr, und bitte mündlich. Die Dokumente müssen später in einer Form vorliegen, die man vor Gericht verwenden kann, also mit Herkunftsnachweis, Datum und Abrufprotokoll.
+> 응, 하지만 그분께만, 그리고 말로. 문서는 나중에 법정에서 쓸 수 있는 형태여야 하니까 출처 증명과 날짜, 열람 기록이 있어야 해.
+
+**YUSUF:** Alles klar. Gute Reise, und vergiss nicht, dass das Wetter in London so wechselhaft ist wie die Aussagen von Zeugen. Nimm einen Schirm mit.
+> 알았어. 잘 다녀와, 그리고 런던 날씨가 증인 진술만큼 변덕스럽다는 걸 잊지 마. 우산 챙겨.
 
 ## Szene 2 — U-Bahn-Station am Flughafen Heathrow · 히스로 공항 지하철역, 정오 무렵
 

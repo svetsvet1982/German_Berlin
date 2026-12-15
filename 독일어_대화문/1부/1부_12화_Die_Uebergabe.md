@@ -100,6 +100,21 @@
 **YUSUF:** Kühl bedeutet folgen, Regen bedeutet bleiben. Ich schreibe es mir auf die Hand, mit einem Kugelschreiber, den wir noch nicht untersucht haben.
 > 쌀쌀함은 따라가기, 비는 대기. 손등에 적어 둘게, 아직 감정 안 한 볼펜으로.
 
+**YUSUF:** Noch etwas, bevor wir gehen: Wie erkenne ich, ob jemand dich nicht nur zufällig anrempelt, sondern absichtlich? Ich möchte den Unterschied sehen können.
+> 가기 전에 하나 더. 누군가 너와 우연히 부딪히는 건지 일부러 그러는 건지 어떻게 알아봐? 그 차이를 알아보고 싶어.
+
+**HANNA:** Bei einem echten Zufall entschuldigt man sich sofort und geht weiter. Wer absichtlich anrempelt, hat eine Hand schon vorher frei und schaut dir dabei nicht ins Gesicht, sondern auf deine Tasche oder deine Hände.
+> 진짜 우연이면 바로 사과하고 지나가. 일부러 부딪치는 사람은 손 하나를 미리 비워 두고, 얼굴이 아니라 가방이나 손을 봐.
+
+**YUSUF:** Hand frei, Blick auf die Tasche. Das merke ich mir, auch wenn es mich an jeden Mann im Gedränge erinnert.
+> 손은 비어 있고 시선은 가방. 기억해 둘게, 붐비는 곳의 모든 남자가 떠오르긴 하지만.
+
+**HANNA:** Genau deshalb prüft man mehrere Merkmale, nicht nur eines. Ein einzelnes Zeichen ist ein Zufall, zwei sind ein Verdacht, und drei sind ein Muster.
+> 그래서 특징을 하나가 아니라 여러 개 확인하는 거야. 하나는 우연, 둘은 의심, 셋은 패턴이야.
+
+**YUSUF:** Das ist ein guter Merksatz, den ich auf meine andere Hand schreibe. Die Tinte untersuchen wir später.
+> 좋은 암기 문장이네, 다른 손에 적어 둘게. 잉크는 나중에 감정하고.
+
 **HANNA:** Wenn das Tinte ist, die einen Alterungstest braucht, geben wir sie Albers. Komm, wir müssen los, sonst verpassen wir die Bahn.
 > 노화 시험이 필요한 잉크면 알버스한테 넘기자. 가자, 안 그러면 전철을 놓쳐.
 
@@ -278,7 +293,7 @@
 **TOBIAS:** Ihnen auch. Und vergessen Sie Ihre Handschuhe nicht, sie sehen wertvoll aus.
 > 그쪽도요. 그리고 장갑 잊지 마세요, 값져 보여요.
 
-## Szene 8 — Straße des 17. Juni · 대로변 주차 구역, 오후 네 시 반
+## Szene 8 — Straße des 17. Juni · 대로변 버스 정류장, 오후 네 시 반
 
 **YUSUF:** Da bist du ja. Ich habe dich bis zum Ausgang begleitet und dann den Abstand vergrößert, wie besprochen. Hast du die Zeitung?
 > 왔구나. 출구까지 따라가다가 약속대로 간격을 넓혔어. 신문은 갖고 있어?
@@ -298,8 +313,8 @@
 **HANNA:** Dann war es sauber. Trotzdem fahren wir nicht auf direktem Weg zurück, wir nehmen zwei Umwege. Wer mitgelesen hat, was Tobias auf dem Zettel schreibt, soll uns nicht bis zur Pforte folgen.
 > 그럼 깨끗했네. 그래도 곧장 돌아가진 않고 두 번 돌아서 가자. 토비아스가 쪽지에 쓴 걸 누가 엿봤다면 정문까지 따라오게 해선 안 되니까.
 
-**YUSUF:** Ich fahre. Du liest nichts, bevor wir im Haus sind, auch wenn es dich in den Fingern juckt.
-> 내가 운전할게. 손이 근질거려도 건물에 들어가기 전에는 읽지 마.
+**YUSUF:** Wir steigen am Brandenburger Tor in die S-Bahn und wechseln zweimal. Du liest nichts, bevor wir im Haus sind, auch wenn es dich in den Fingern juckt.
+> 브란덴부르크 문에서 S반을 타고 두 번 갈아타자. 손이 근질거려도 건물에 들어가기 전에는 읽지 마.
 
 **HANNA:** Ich bin selbst überrascht, wie geduldig ich bin. Das liegt am Zettel, er macht mich ruhiger, nicht nervöser.
 > 내가 이렇게 참을성 있다는 게 놀라워. 쪽지 때문이야, 불안하게 하기보다 오히려 차분하게 해.
@@ -307,8 +322,8 @@
 **YUSUF:** Oder an der Currywurst, die ich dir nicht abgegeben habe. Wenn du verhungerst, kannst du nicht denken.
 > 아니면 내가 안 나눠 준 커리부어스트 때문이겠지. 굶으면 생각을 못 하잖아.
 
-**HANNA:** Dann hol mir nachher einen Tee, und wir sind quitt. Fahr bitte vorsichtig, wir haben heute schon genug Aufsehen erregt.
-> 그럼 나중에 차 한 잔 가져다줘, 그럼 비긴 거야. 조심해서 운전해, 오늘은 이미 충분히 눈길을 끌었어.
+**HANNA:** Dann hol mir nachher einen Tee, und wir sind quitt. Und steig bitte in die richtige Linie, wir haben heute schon genug Aufsehen erregt.
+> 그럼 나중에 차 한 잔 가져다줘, 그럼 비긴 거야. 그리고 노선 제대로 타, 오늘은 이미 충분히 눈길을 끌었어.
 
 ## Szene 9 — Café am Reichstagufer · 의사당 옆 카페, 오후 다섯 시
 
