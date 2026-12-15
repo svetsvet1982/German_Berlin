@@ -4,7 +4,7 @@
 - 무대: 취리히 은행 지하 대여 금고실 · 우체국 · 취리히 중앙역 짐 보관소 · 호텔
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 문서 감정(종이·잉크·토너·연대 판별) — 눈으로 보이는 서류를 물질로 읽어 "언제 만들어졌는가"를 가려내는 법
-- 일상 대화 장면: Szene 4 (우체국에서 등기 발송), Szene 6 (중앙역 짐 보관소 이용)
+- 일상 대화 장면: Szene 4 (우체국에서 등기 발송), Szene 6 (중앙역 짐 보관소 이용), Szene 8 (저녁 식당 주문)
 - 이전 화 요약: 5화에서 Keller가 추크에서 파쇄 중이던 신탁회사 서류를 봉인·압수했고, 은행 계좌 11개가 동결됐다. 자금은 로펌→역사연구소→재단→청년 단체 "Junges Erbe e. V."로 흘렀고 Dmitri의 중개 수수료가 확인됐다. 금고 417번의 임차인이 "R. Becker"로 나타났다.
 - 다음 화 후크: Der Notar, Dr. Leopold Aurich가 한나에게 개인 면담을 요청하는 편지를 호텔로 보낸다.
 
@@ -57,6 +57,18 @@
 **JUDITH:** Das ist ein Deckname, wie er in Dokumenten der Staatssicherheit häufig vorkam. Man wählte einen verbreiteten Nachnamen und einen Vornamen, der nicht auffiel, und ließ den Menschen unter dieser Identität auftreten.
 > 슈타지 문서에 자주 나오는 가명이에요. 흔한 성에 눈에 띄지 않는 이름을 골라, 그 정체성으로 사람이 활동하게 했죠.
 
+**ZUMSTEG:** Darf ich anmerken, dass das Fach seit dreiundzwanzig Jahren nie im Zusammenhang mit einer Verdachtsmeldung auftauchte? Die Zahlungen kamen stets bar, immer zu Beginn eines geraden Jahres, und der Kassierer hat sie nur quittiert.
+> 이 금고가 23년 동안 의심 신고와 연결돼 나타난 적이 한 번도 없다는 점을 덧붙여도 될까요? 납부는 항상 현금이었고 항상 짝수 해 초에 이뤄졌으며 출납 직원은 영수증만 끊었어요.
+
+**KELLER:** Das ist ein wichtiger Hinweis, Herr Zumsteg. Bitte stellen Sie mir die Quittungen der letzten zwölf Jahre zusammen, mit Datum, Betrag und dem Namen des Kassierers. Wir wollen sehen, ob immer dieselbe Person eingezahlt hat.
+> 중요한 단서예요, 춤슈테크 씨. 최근 12년 치 영수증을 날짜, 금액, 출납 직원 이름과 함께 정리해 주세요. 늘 같은 사람이 입금했는지 보고 싶어요.
+
+**ZUMSTEG:** Ich lasse es heute noch zusammenstellen. Eines kann ich schon sagen: Die Bareinzahlungen erfolgten an wechselnden Schaltern, nie am selben Tag der Woche. Wer das so organisiert, will nicht erkannt werden.
+> 오늘 안에 정리하게 하겠습니다. 한 가지는 이미 말씀드릴 수 있어요, 현금 납부는 바뀌는 창구에서 이뤄졌고 같은 요일에는 한 번도 없었어요. 이렇게 조직하는 사람은 알려지길 원치 않는 거죠.
+
+**JUDITH:** Das passt zu dem Bild eines Menschen, der Routine fürchtet, weil sie erkennbar macht. Wir sollten die Videoaufzeichnungen der Schalter prüfen, soweit sie noch existieren, auch wenn es nach dreiundzwanzig Jahren wenig Hoffnung gibt.
+> 루틴이 알아보기 쉽게 만든다는 걸 두려워하는 사람의 모습과 맞아요. 23년이 지나 희망은 적지만, 남아 있다면 창구 녹화 영상도 확인해야 해요.
+
 ## Szene 2 — Schließfachanlage im Untergeschoss · 지하 대여 금고실
 
 **SCHLOSSER:** Guten Morgen zusammen. Ich bin der Schlosser, der das Fach öffnen soll. Ich habe mir den Bohrplan angesehen: Das Fach hat zwei Schlösser, eines für den Bankschlüssel und eines für den Kundenschlüssel. Den Kundenschlüssel haben wir nicht.
@@ -107,6 +119,18 @@
 **KELLER:** Das mache ich. Alles wird in Beutel verpackt und nach Zürich ins Labor gebracht. Du bekommst keine Auswertung zu sehen, bis klar ist, welche Rolle deine Familie spielt oder nicht spielt. Das ist unsere Regel.
 > 그렇게 할게. 모두 봉투에 포장해 취리히 연구소로 옮길 거야. 네 가족이 어떤 역할을 하는지 안 하는지 분명해질 때까지 너는 분석 결과를 볼 수 없어. 그게 우리 규칙이야.
 
+**KELLER:** Bevor wir die Kassette hinaufbringen: Frau Becker, ich bitte Sie als Zeugin um Ihre Unterschrift auf dem Protokoll, dass Sie zwar anwesend waren, aber nichts angefasst und nichts bewertet haben. Das ist reine Vorsorge.
+> 케이스를 위로 옮기기 전에 베커 씨, 증인으로서 입회했지만 아무것도 만지거나 평가하지 않았다는 조서에 서명해 주세요. 순전히 예방 조치예요.
+
+**HANNA:** Ich unterschreibe gern. Ich lese das Protokoll vorher komplett durch, jede Zeile. Sonst bin ich die Erste, die in einem Jahr behauptet, sie habe etwas anderes gesagt.
+> 기꺼이 서명하죠. 먼저 조서를 한 줄도 빼지 않고 다 읽을게요. 안 그러면 1년 뒤 제가 다른 말을 했다고 제일 먼저 주장하는 사람이 되겠죠.
+
+**KELLER:** Genau diese Haltung schätze ich. Lies in Ruhe, wir haben Zeit. Die Kassette wird ohnehin erst um elf Uhr abgeholt, und der Kurier der Kriminaltechnik kommt mit einem gepanzerten Wagen.
+> 바로 그런 태도를 높이 사요. 천천히 읽어, 시간 있어. 케이스는 어차피 11시에나 수거되고 과학수사팀 택배가 장갑차로 와.
+
+**JUDITH:** Ich wusste gar nicht, dass Zürich gepanzerte Wagen für Papier hat. Aber in einer Stadt, in der Papier so viel Geld wert sein kann, ergibt das wohl Sinn.
+> 취리히에 종이용 장갑차가 있는 줄은 몰랐어요. 하지만 종이가 이렇게 큰돈의 가치가 되는 도시에서는 말이 되겠네요.
+
 ## Szene 3 — Kriminaltechnisches Labor Zürich · 취리히 과학수사 연구소, 오후
 
 **KELLER:** Ich habe mir den Bericht der Kriminaltechnik zusammenfassen lassen, bevor ich ihn mit euch teile. Fangen wir mit dem Papier an. Hanna, du darfst zuhören, aber nicht kommentieren, einverstanden?
@@ -147,6 +171,15 @@
 
 **KELLER:** Ich kann direkt antworten. Es ist ein Schlüssel zu einem Hochsicherheitsschloss, wie man es für Schließfächer verwendet, mit einer eingeprägten Nummer. Der Anhänger trägt den Aufdruck „Bahnhof Bern, Fach vierunddreißig". Das werde ich noch heute prüfen lassen.
 > 제가 직접 답할게. 금고에 쓰는 고보안 자물쇠용 열쇠이고 번호가 각인돼 있어. 이름표에는 "베른 역, 34번 칸"이라는 인쇄가 있어. 오늘 안에 확인하게 할게.
+
+**JUDITH:** Bevor wir rübergehen: Ich habe eine Frage zur Beweiskette, Frau Keller. Wenn die Seiten bei Ihnen im Labor liegen und die Auswertung hier stattfindet, wer unterschreibt für den Transport nach Deutschland?
+> 가기 전에 증거 연쇄에 관한 질문이에요, 켈러 검사님. 서류가 연구소에 있고 분석이 여기서 이뤄진다면 독일로의 운송은 누가 서명하나요?
+
+**KELLER:** Wir übergeben die Beutel an die Bundespolizei, die sie nach Karlsruhe bringt. Auf jedem Beutel stehen Nummer, Siegel und Unterschrift, und bei der Übergabe wird alles gegen das Inventar gehalten. Das Protokoll geht an beide Seiten.
+> 봉투는 연방경찰에 넘기고 그들이 카를스루에로 가져가요. 봉투마다 번호, 봉인, 서명이 있고 인계 때 모든 걸 목록과 대조합니다. 조서는 양측에 갑니다.
+
+**JUDITH:** Dann stelle ich noch heute den Zusatzantrag, dass die Kopien in der Schweiz bleiben, bis die Originale in Berlin geprüft sind. Ich schicke ihn gleich per Einschreiben.
+> 그럼 오늘 중으로 원본이 베를린에서 검토될 때까지 사본이 스위스에 남도록 추가 신청을 하겠어요. 바로 등기로 보낼게요.
 
 ## Szene 4 — Hauptpost Zürich · 취리히 중앙 우체국
 
@@ -209,6 +242,15 @@
 **INES:** Ich weiß, Hanna. Ich bin in der Zeit hier und warte. Und nimm dir etwas zu essen, du siehst auf dem Bildschirm sehr müde aus.
 > 알아, 한나. 나는 여기 있으면서 기다릴게. 그리고 뭔가 먹어, 화면으로 보기에 너무 피곤해 보여.
 
+**JUDITH:** Hast du die Quittung? Wenn du ohne sie dastehst, hast du am Abend nur noch den Strichcode im Handy, und der Akku ist bei dir ja ständig leer.
+> 영수증 있어요? 없으면 저녁에 휴대폰의 바코드만 남는데, 당신 배터리는 항상 방전돼 있잖아요.
+
+**HANNA:** Ich habe sie, ordentlich in der Brieftasche, und zur Sicherheit noch ein Foto. Du klingst langsam wie meine Mutter, die immer fragt, ob ich Taschentücher und Ladekabel dabeihabe.
+> 있어요, 지갑에 잘 넣었고 안전하게 사진도 찍었어요. 당신은 슬슬 어머니처럼 말하네요, 늘 휴지랑 충전 케이블 챙겼는지 물으시거든요.
+
+**JUDITH:** Dann bin ich in guter Gesellschaft. Komm, der Tag ist noch lang, und ich will vor dem Abend die Zusatzanträge fertig haben.
+> 그럼 좋은 모임이네요. 가요, 하루가 아직 길고 저녁 전에 추가 신청서를 끝내고 싶어요.
+
 ## Szene 6 — Hauptbahnhof Zürich, Gepäckaufbewahrung · 취리히 중앙역 짐 보관소
 
 **HANNA:** Guten Tag. Ich möchte meinen Koffer und diese Reisetasche bis heute Abend einstellen. Mein Zug nach Bern geht erst um zwanzig Uhr, und ich habe bis dahin noch Termine in der Stadt.
@@ -237,6 +279,21 @@
 
 **HANNA:** Danke, das genügt mir. Ich lege die Tasche hinein und stelle den Code ein. Dann habe ich die Hände frei für den Rest des Tages.
 > 고마워요, 그거면 충분해요. 가방을 넣고 번호를 설정할게요. 그러면 남은 하루 동안 손이 자유로워지겠네요.
+
+**INES:** Eine Frage noch, Frau Keller. Wenn die Seiten aus einer der abgezweigten Kopien stammen, möchte ich wissen, ob das Format DIN A4 oder DDR-Format ist. Ihre Maße könnten uns weiterhelfen.
+> 켈러 검사님, 질문 하나 더요. 이 장들이 분리된 사본에서 나왔다면 형식이 DIN A4인지 동독 규격인지 알고 싶어요. 치수가 도움이 될 수 있어요.
+
+**KELLER:** Die Kriminaltechnik hat das gemessen, es sind zweihundertzehn mal dreihundert Millimeter, also A4. Die Kopien wurden folglich auf modernem Papier gemacht und nicht auf altem Behördenpapier.
+> 과학수사팀이 쟀고 210 곱하기 300밀리미터, 그러니까 A4예요. 따라서 사본은 옛 관청 용지가 아니라 현대 용지에 만들어졌습니다.
+
+**INES:** Danke, das hilft. Dann sind die Originale auf DDR-Normpapier, und wer sie kopiert hat, hat sie bewusst auf ein anderes Format gebracht. Das spricht für eine geplante Verfremdung der Herkunft.
+> 고마워요, 도움이 돼요. 그럼 원본은 동독 표준 용지이고 복사한 사람이 의도적으로 다른 규격으로 바꿨다는 거죠. 출처를 계획적으로 가리려 했다는 뜻이에요.
+
+**HANNA:** Das heißt, jemand wollte nicht, dass man auf den ersten Blick sieht, woher die Blätter kommen. Wer ein solches Versteck anlegt, denkt voraus.
+> 누군가 장의 출처가 첫눈에 드러나길 원치 않았다는 거네요. 이런 은닉처를 만드는 사람은 앞을 내다봐요.
+
+**KELLER:** Hanna, wir sollten das Gespräch auf das Wesentliche beschränken. Frau Lorenz, bitte schicken Sie das Gutachten auch an Frau Maier, damit es dem Rechtshilfeverfahren beigefügt werden kann.
+> 한나, 대화를 본질로 한정하자. 로렌츠 씨, 감정서를 마이어 검사님께도 보내 주세요, 사법공조 절차에 첨부할 수 있게요.
 
 ## Szene 7 — Café gegenüber dem Bahnhof · 역 맞은편 카페
 
@@ -267,7 +324,48 @@
 **KELLER:** Genau deshalb haben wir Labore. Trink deinen Kaffee, und wenn du zwischendurch spazieren gehen möchtest, tu das. Ein Kopf, der den ganzen Tag im Archiv steckt, braucht Luft.
 > 그래서 우리에겐 연구소가 있는 거야. 커피 마시고, 중간에 산책하고 싶으면 그렇게 해. 하루 종일 서류 속에 있는 머리는 공기가 필요해.
 
-## Szene 8 — Hotel am Limmatquai, Rezeption · 리마트 강변 호텔 리셉션, 저녁
+## Szene 8 — Restaurant am Rathausplatz, Abendessen · 시청 광장 식당, 저녁 식사
+
+**KELLNER:** Guten Abend, willkommen. Haben Sie reserviert, oder sollen wir Ihnen einen Platz am Fenster suchen? Heute ist es etwas voller, aber ich finde Ihnen gern einen ruhigen Tisch.
+> 안녕하세요, 어서 오세요. 예약하셨나요, 아니면 창가 자리를 찾아 드릴까요? 오늘은 조금 붐비지만 조용한 테이블을 찾아 드릴게요.
+
+**JUDITH:** Wir haben nicht reserviert. Ein Tisch für zwei, möglichst weit weg von der Tür, wäre ideal. Und bringen Sie uns bitte gleich die Karte und ein Wasser ohne Kohlensäure.
+> 예약은 안 했어요. 2인 테이블이고 문에서 되도록 먼 곳이면 이상적이에요. 메뉴판과 탄산 없는 물도 곧바로 가져다주세요.
+
+**KELLNER:** Sehr gern. Die Tagesempfehlung ist Egli-Filet in Butter mit Salzkartoffeln und Salat. Wenn Sie lieber etwas Leichtes möchten, gibt es eine Gerstensuppe und einen gemischten Salat.
+> 그럼요. 오늘의 추천은 버터에 구운 민물농어 필레와 삶은 감자, 샐러드입니다. 가볍게 드시고 싶으면 보리 수프와 믹스 샐러드가 있어요.
+
+**HANNA:** Ich nehme die Gerstensuppe und danach den Egli, aber bitte ohne Salz in der Butter, ich vertrage heute nicht viel. Und ein Glas Weißwein, aber nur ein kleines, ich muss morgen früh klar im Kopf sein.
+> 보리 수프를 먼저, 그다음에 민물농어로 할게요. 버터에는 소금을 빼 주세요, 오늘은 많이 못 먹겠어요. 그리고 화이트 와인 한 잔, 작은 걸로요, 내일 아침 머리가 맑아야 해서요.
+
+**JUDITH:** Für mich den Egli mit Salat, ohne Suppe. Und bringen Sie uns später bitte noch einen Kaffee. Danke schön, wir haben keine Eile, aber wir möchten bis zehn Uhr fertig sein.
+> 저는 수프 없이 민물농어와 샐러드로요. 나중에 커피도 부탁해요. 감사해요, 급하진 않지만 10시까지는 끝내고 싶어요.
+
+**KELLNER:** Alles klar, ich gebe es gleich an die Küche weiter. Wünschen Sie noch etwas zu trinken, bis das Essen kommt, vielleicht ein Brot mit Butter?
+> 알겠습니다, 바로 주방에 전달할게요. 식사가 나올 때까지 마실 것이나 버터 바른 빵을 드릴까요?
+
+**HANNA:** Ein Korb Brot wäre schön, danke. Judith, darf ich dich etwas fragen, ohne dass es beruflich klingt? Wie hast du es geschafft, bei diesem Beruf nie zynisch zu werden?
+> 빵 바구니면 좋겠어요, 고맙습니다. 유디트, 업무 얘기처럼 들리지 않게 하나 물어봐도 될까요? 이 직업에서 어떻게 한 번도 냉소적이 되지 않았어요?
+
+**JUDITH:** Ich bin es manchmal, aber ich merke es und trage es nicht in die Akten. Ich denke an die Menschen, um die es geht, die Namen auf den Listen. Wer sie vergisst, bekommt nur Papier.
+> 가끔은 그래요, 하지만 알아차리고 그걸 기록에 가져가지는 않아요. 문제가 된 사람들, 명부에 적힌 이름들을 생각해요. 그들을 잊으면 종이만 남아요.
+
+**HANNA:** Das ist ein guter Gedanke. Ich habe oft das Gefühl, dass in meiner Arbeit alles Papier ist, und dass hinter dem Papier eine Mutter sitzt, die ich nicht ganz verstehe.
+> 좋은 생각이에요. 제 일은 전부 종이 같다고 느낄 때가 많은데, 종이 뒤에는 제가 온전히 이해하지 못하는 어머니가 앉아 있어요.
+
+**JUDITH:** Vielleicht ist das die Aufgabe: nicht alles zu verstehen, aber alles zu lesen. Und dann entscheiden, wie man damit umgeht. Du musst nicht heute Abend entscheiden.
+> 어쩌면 그게 과제일 거예요, 전부 이해하는 게 아니라 전부 읽는 것. 그다음에 어떻게 다룰지 정하는 거고요. 오늘 저녁에 결정할 필요는 없어요.
+
+**KELLNER:** So, hier ist Ihre Gerstensuppe, und für Sie der Egli. Guten Appetit. Wenn Sie noch einen Wunsch haben, rufen Sie mich einfach.
+> 자, 보리 수프 나왔고 이쪽은 민물농어입니다. 맛있게 드세요. 더 필요한 게 있으면 그냥 불러 주세요.
+
+**HANNA:** Danke schön. Es riecht sehr gut, und zum ersten Mal heute habe ich richtig Hunger. Das ist vielleicht ein Zeichen, dass ich noch nicht ganz aus dem Gleichgewicht bin.
+> 감사합니다. 냄새가 아주 좋고 오늘 처음으로 진짜 배가 고파요. 아직 완전히 균형을 잃지는 않았다는 신호일지도 몰라요.
+
+**JUDITH:** Das ist ein sehr gutes Zeichen. Lass uns essen, über die Akten reden wir nach dem Hauptgang. Zuerst kommt der Fisch.
+> 아주 좋은 신호예요. 먹어요, 서류 얘기는 메인 요리 뒤에 하죠. 먼저는 생선이에요.
+
+## Szene 9 — Hotel am Limmatquai, Rezeption · 리마트 강변 호텔 리셉션, 저녁
 
 **EMPFANG:** Guten Abend, Frau Becker. Für Sie ist vorhin ein Brief abgegeben worden. Ein Bote hat ihn gebracht, in einem dicken cremefarbenen Umschlag, und er hat darauf bestanden, dass er nur Ihnen persönlich ausgehändigt wird.
 > 안녕하세요, 베커 씨. 아까 편지가 한 통 전달됐어요. 배달원이 두툼한 크림색 봉투로 가져왔고, 반드시 본인에게만 건네야 한다고 고집했어요.

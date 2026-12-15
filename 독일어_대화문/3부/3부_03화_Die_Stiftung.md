@@ -202,6 +202,13 @@
 **RAHN:** Gut. Mein Büro ist offen, und ich lasse Ihnen auch einen Besprechungsraum herrichten, damit Sie ungestört arbeiten können.
 > 좋습니다. 제 사무실은 열려 있고, 방해받지 않고 일하실 수 있게 회의실도 준비하겠습니다.
 
+**HANNA:** Noch eine Frage zur Organisation: Wer führt die Konten der Stiftung, und wer darf Überweisungen freigeben? Ich möchte verstehen, wie viele Unterschriften dafür nötig sind.
+> 조직에 관한 질문이 하나 더 있습니다. 재단 계좌는 누가 관리하고 이체는 누가 승인할 수 있나요? 서명이 몇 개 필요한지 알고 싶습니다.
+
+**RAHN:** Es gilt das Vier-Augen-Prinzip: Ich zeichne gemeinsam mit einem zweiten Vorstandsmitglied, und ab fünfzigtausend Euro muss zusätzlich der Stiftungsrat zustimmen.
+> 4인 원칙이 적용됩니다. 저는 이사회의 다른 한 분과 공동으로 서명하고, 5만 유로부터는 재단 위원회의 동의가 추가로 필요합니다.
+
+
 ## Szene 5 — Besprechungsraum der Stiftung · 재단 회의실, 같은 날 늦은 오후
 
 **HANNA:** Frau Dr. Rahn, ich habe mir den Jahresabschluss angesehen. Ich finde einen Posten, der in den letzten drei Jahren jeweils der größte ist: Beratungs- und Gutachterleistungen. Können Sie das aufschlüsseln?
@@ -251,7 +258,7 @@
 
 ## Szene 6 — Besprechungsraum · 같은 방, 서류 인계
 
-**JUDITH:** Frau Dr. Rahn, ich lese das Übergabeprotokoll laut vor, damit Sie jeden Punkt bestätigen können. Übergeben werden: erstens Jahresabschlüsse der Jahre zwanzig bis zweiundzwanzig, zweitens Kontoauszüge zum Konto für Beratungsleistungen, drittens einhundertzwölf Einzelrechnungen.
+**JUDITH:** Frau Dr. Rahn, ich lese das Übergabeprotokoll laut vor, damit Sie jeden Punkt bestätigen können. Übergeben werden: erstens Jahresabschlüsse der Jahre zweitausendzwanzig bis zweitausendzweiundzwanzig, zweitens Kontoauszüge zum Konto für Beratungsleistungen, drittens einhundertzwölf Einzelrechnungen.
 > 라한 박사님, 인계 기록을 소리 내어 읽어 드릴 테니 각 항목을 확인해 주세요. 인계 대상은 첫째 20년부터 22년까지의 결산서, 둘째 자문 용역 계정의 계좌 내역, 셋째 개별 청구서 112건입니다.
 
 **RAHN:** Das stimmt, ich habe die Zahl der Rechnungen selbst gezählt. Müssen Sie wirklich alles kopieren, oder reicht ein Auszug?
@@ -289,6 +296,13 @@
 
 **JUDITH:** Danke, das reicht uns vorerst. Wir lassen Ihnen die Kopie des Protokolls hier, und Sie bekommen von uns eine Bestätigung per Post.
 > 감사합니다, 당분간은 충분합니다. 인계 기록 사본은 여기에 두고 가며 저희가 서면 확인서를 우편으로 보내 드리겠습니다.
+
+**HANNA:** Dürfte ich Sie noch bitten, uns das Sammlungsverzeichnis zu geben, das in zwei Rechnungen als Anlage genannt wird?
+> 두 청구서에 첨부로 언급된 컬렉션 목록을 저희에게 주실 수 있을까요?
+
+**RAHN:** Davon weiß ich nichts, Frau Becker. Wenn so ein Verzeichnis existiert, liegt es sicher bei Herrn Seidel, und ich würde es erst im Archiv suchen lassen.
+> 그건 모르는 일입니다, 베커 씨. 그런 목록이 있다면 분명 자이델 씨 쪽에 있을 거고, 먼저 문서고에서 찾아보게 하겠습니다.
+
 
 ## Szene 7 — Fischrestaurant · 호텔 근처 식당, 저녁 7시
 
@@ -342,8 +356,8 @@
 **JUDITH:** Danke. Das ging schnell, wir sind erst seit Mittag hier. Darf ich ihn gleich öffnen? Ich möchte ihn in Hannas Gegenwart lesen.
 > 감사합니다. 빠르네요, 우리는 점심 때 왔을 뿐인데. 바로 열어 봐도 될까요? 한나가 있는 데서 읽고 싶어요.
 
-**HANNA:** Ich bin dabei. Von dort aus kann man uns ja schlecht beobachten, also eine Frage: Wie haben sie erfahren, in welchem Hotel wir sind?
-> 나도 있어. 거기서 우리를 관찰하긴 어려울 텐데, 한 가지 묻자면 우리가 어느 호텔에 있는지 그들이 어떻게 알았을까?
+**HANNA:** Ich bin dabei. Aber eine Frage vorab: Wie hat die Kanzlei so schnell erfahren, in welchem Hotel wir sind?
+> 나도 있을게. 하지만 먼저 하나 물을게. 사무소는 우리가 어느 호텔에 있는지 어떻게 그렇게 빨리 알았을까?
 
 **JUDITH:** Die Buchung lief über das Ministerium, aber es ist kein Geheimnis, wo Behörden ihre Gäste unterbringen, wenn man weiß, wen man fragen muss. Ich lese vor: «Sehr geehrte Frau Maier».
 > 예약은 부처를 통해 이루어졌지만, 누구에게 물어야 하는지 알면 관청이 손님을 어디에 묵게 하는지는 비밀이 아니야. 읽을게. 「친애하는 마이어 씨」.
@@ -380,8 +394,8 @@
 **YUSUF:** Das klingt furchtbar gemütlich. Hast du schon etwas, oder muss ich dir erst Mut zusprechen?
 > 아주 아늑하게 들리네. 벌써 뭔가 있어, 아니면 내가 먼저 용기를 줘야 해?
 
-**HANNA:** Ich habe die vier Zahlungen pro Jahr an die Seidel Energieberatung herausgesucht. Im ersten Jahr zwei Komma zwei Millionen in vier Tranchen, im zweiten ähnlich. Entscheidend sind die letzten zwölf Monate.
-> 자이델 에너지컨설팅에 연 네 번 간 지급을 추려 냈어. 첫해에는 4회에 걸쳐 220만 유로, 이듬해도 비슷하고. 결정적인 건 최근 12개월이야.
+**HANNA:** Ich habe die vier Zahlungen pro Jahr an die Seidel Energieberatung herausgesucht. Über drei Jahre sind es zwölf Zahlungen in vier Tranchen pro Jahr. Entscheidend sind die letzten zwölf Monate.
+> 자이델 에너지컨설팅에 연 네 번 간 지급을 추려 냈어. 3년간 총 열두 건이고 해마다 네 번에 나뉘어 있어. 결정적인 건 최근 12개월이야.
 
 **YUSUF:** Und die Verwendungszwecke? Steht überall «Beratungsleistung», oder gibt es Hinweise darauf, wofür das Geld war?
 > 그럼 용도는? 전부 「자문 용역」이라고만 적혀 있어, 아니면 돈이 뭘 위한 것이었는지 단서가 있어?
@@ -419,8 +433,8 @@
 **HANNA:** Das ist die nächste Spur, und die führt zu Seidel selbst. Ich schlafe schlecht, wenn ich das jetzt nur halb weiß. Schick Konrad bitte noch heute Nacht eine kurze Notiz, Zeile für Zeile.
 > 그게 다음 단서고, 자이델 자신에게 이어져. 이걸 반만 알고 자면 잠을 설칠 거야. 오늘 밤 안에 콘라트에게 짧은 메모를 한 줄 한 줄 보내 줘.
 
-**YUSUF:** Mache ich, und du gehst jetzt ins Bett, bitte. Die Zahlen laufen dir nicht weg, und die Rote Grütze auch nicht.
-> 그렇게 할게. 그리고 넌 이제 침대로 가. 숫자는 도망가지 않고 로테 그뤼체도 마찬가지야.
+**YUSUF:** Mache ich, und du gehst jetzt ins Bett, bitte. Die Zahlen laufen dir nicht weg, und dein Frühstück morgen auch nicht.
+> 그렇게 할게. 그리고 넌 이제 침대로 가. 숫자는 도망가지 않고 내일 아침 식사도 마찬가지야.
 
 ## Schlüsselausdrücke (핵심 표현)
 

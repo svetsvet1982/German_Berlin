@@ -213,6 +213,9 @@
 **EFRAIM:** Eine schriftliche Erklärung ist ein würdiges Verfahren. In meiner Jugend hat man Menschen für weniger auf einen Hof gestellt. Das Papier ist ein Fortschritt, solange es nicht zur Waffe wird.
 > 서면 진술은 품위 있는 절차입니다. 제 젊은 시절에는 그보다 못한 일로 사람들을 마당에 세웠죠. 종이는 무기가 되지 않는 한 진보입니다.
 
+**HANNA:** Danke, Efraim. Die Erklärungen müssen bis morgen Mittag bei Paul und Judith liegen, und wenn es Fragen gibt, beantworte ich sie gern.
+> 고마워요, 에프라임. 진술서는 내일 정오까지 파울과 주디트에게 제출돼야 하고, 질문이 있으면 기꺼이 답할게요.
+
 **EFRAIM:** Darf ich fragen, was die Maschine in dem Raum eigentlich gehört hat? Ich möchte wissen, ob mein Name gefallen ist, denn ich spreche am Abend manchmal laut mit mir selbst, wenn ich Akten lese.
 > 그 기계가 이 방에서 정확히 무엇을 들었는지 물어도 될까요? 제 이름이 거론됐는지 알고 싶습니다. 저녁에 서류를 읽을 때 혼잣말을 크게 하는 버릇이 있거든요.
 

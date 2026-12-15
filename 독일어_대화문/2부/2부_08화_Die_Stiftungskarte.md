@@ -81,6 +81,24 @@
 **SVEN:** Ganz genau, ein Musiker würde sagen, die Pause gehört zur Musik. Wir Buchhalter sagen: Wo nichts gebucht wird, wurde meistens etwas anderswo gebucht. Aber dazu mehr, wenn alle da sind.
 > 정확해. 음악가라면 쉼표도 음악의 일부라고 하겠지. 우리 회계사들은 이렇게 말해. 아무것도 기장되지 않은 곳에서는 대개 다른 곳에서 뭔가 기장됐다고. 하지만 자세한 건 모두 모이면 얘기하자.
 
+**HANNA:** Eine Frage, bevor wir hinaufgehen. Du bestehst darauf, die Kasse des Teams allein zu führen. Die meisten Leute geben die Abrechnung gern ab, warum du nicht?
+> 올라가기 전에 하나 물을게. 너는 팀의 회계를 혼자 맡겠다고 고집하잖아. 대부분은 정산을 기꺼이 넘기는데, 너는 왜 그래?
+
+**SVEN:** Weil ich in meinem früheren Beruf gesehen habe, was passiert, wenn niemand die Kasse im Blick hat. In einer Hamburger Reederei sind zwei Millionen verschwunden, nicht durch einen großen Griff, sondern durch lauter kleine Pauschalen, die keiner nachgerechnet hat.
+> 예전 직장에서 아무도 금고를 지켜보지 않으면 어떻게 되는지 봤거든. 함부르크의 한 선박 회사에서 200만이 사라졌는데, 한 번의 큰 손짓이 아니라 아무도 다시 계산하지 않은 자잘한 정액 경비들 때문이었어.
+
+**HANNA:** Dann ist es für dich fast eine Frage der Hygiene. Gut, aber ich möchte auch festhalten, wer Schlüssel zur Wohnung hat. Es gibt meinen, den von Yusuf und den dritten, der in der Dose neben der Tür liegt.
+> 그럼 너한테는 거의 위생의 문제구나. 좋아, 하지만 누가 아파트 열쇠를 가졌는지도 기록하고 싶어. 내 것, 유수프 것, 그리고 문 옆 통에 있는 세 번째 열쇠가 있어.
+
+**SVEN:** Den dritten würde ich gern übernehmen, damit ich die Belege auch ablegen kann, wenn ihr unterwegs seid. Und ich trage mich selbstverständlich in die Schlüsselliste ein, mit Datum und Unterschrift, damit nichts im Ungefähren bleibt.
+> 세 번째는 내가 맡고 싶어. 너희가 외출 중일 때도 영수증을 정리할 수 있게. 그리고 물론 열쇠 목록에 날짜와 서명으로 내 이름을 적을게. 모호하게 남는 게 없도록.
+
+**HANNA:** Einverstanden. Die Liste führe ich, damit nicht der Kassenführer sich selbst kontrolliert. Das ist nichts Persönliches, nur Verfahren.
+> 동의해. 목록은 내가 관리할게. 회계 담당이 스스로를 감독하지 않도록. 개인적인 건 아니고 절차일 뿐이야.
+
+**SVEN:** Ich hätte es genauso gemacht, mach dir keine Gedanken. Ein Verfahren, das niemanden kränkt, ist ein gutes Verfahren, und eines, das jemanden kränkt, ist meistens ein schlechtes.
+> 나라도 똑같이 했을 거야, 신경 쓰지 마. 누구도 기분 상하게 하지 않는 절차가 좋은 절차이고, 누군가를 기분 상하게 하는 절차는 대개 나쁜 절차야.
+
 **HANNA:** Hier ist die Haustür. Zweiter Stock, der Aufzug ist wie immer defekt. Sag mir, wenn du zu außer Atem bist, dann machen wir auf dem Treppenabsatz Pause.
 > 여기가 현관이야. 3층이고 엘리베이터는 평소처럼 고장이야. 숨이 차면 말해. 계단참에서 쉬었다 가자.
 
@@ -212,6 +230,24 @@
 **SVEN:** Mache ich, ich hänge die Karte an die Wand und ziehe vorläufig eine gestrichelte Linie. Das ist ehrlich: Wir wissen, dass da etwas ist, aber nicht, was.
 > 내가 할게. 카드를 벽에 걸고 일단 점선을 그어 둘게. 그게 정직해. 뭔가 있다는 건 알지만 무엇인지는 모르니까.
 
+**HANNA:** Der Eichwald-Fonds in Zürich fällt mir noch einmal ein. Die Namensliste aus dem Schweizer Tresor, mit der alles angefangen hat, war an eine Postadresse in Zürich geschickt worden. Ist das dieselbe Adresse?
+> 취리히의 아이히발트 펀드가 다시 떠오르네요. 모든 것의 시작이었던 스위스 금고의 명부는 취리히의 한 우편 주소로 보내졌어요. 같은 주소인가요?
+
+**YUSUF:** Warte, das habe ich im Ordner. Nein, nicht dieselbe Straße, aber dieselbe Postleitzahl und derselbe Briefkastendienstleister. Es gibt in Zürich offenbar nur wenige Anbieter, bei denen man Postfächer ohne Persönlichkeitsprüfung anmieten kann.
+> 잠깐, 폴더에 있어. 아니, 같은 거리는 아니지만 우편번호와 우편함 대행 업체가 같아. 취리히에는 신원 확인 없이 사서함을 빌려 주는 업체가 별로 없는 모양이야.
+
+**EFRAIM:** Das ist bezeichnend. Eine solche Dienstleistung existiert nicht zufällig, sie wird gebraucht, und zwar von Leuten, die ihre Spur klein halten wollen. Ich würde diese Adresse mit einem eigenen Vermerk versehen.
+> 의미심장합니다. 그런 서비스는 우연히 존재하는 게 아니라 필요해서 존재하고, 흔적을 작게 유지하려는 사람들이 이를 필요로 합니다. 그 주소에는 별도의 표시를 달겠습니다.
+
+**SVEN:** Ich setze ein kleines Dreieck daneben, das bedeutet „Adresse mit Folgefrage". Aber ich bleibe dabei, dass eine Postadresse allein nichts beweist. Sie zeigt nur, wo ein Brief hinging, nicht, wer ihn las.
+> 옆에 작은 삼각형을 붙일게. "후속 질문이 필요한 주소"라는 뜻이야. 그래도 주소 하나만으로는 아무것도 입증되지 않는다는 입장은 같아. 편지가 어디로 갔는지만 보여 줄 뿐 누가 읽었는지는 알려 주지 않으니까.
+
+**HANNA:** Das ist fair, und genau deshalb bleibt es ein Dreieck und kein Kreis. Kreise sind für Dinge, die wir belegt haben.
+> 공정한 말이야. 그래서 이건 원이 아니라 삼각형으로 남는 거지. 원은 증빙한 것들을 위한 거니까.
+
+**YUSUF:** Dann kommen zu den Dreiecken schon vier Stück, und ich habe das Gefühl, dass unsere Wand in einer Woche aussieht wie die Tapete eines sehr nervösen Geometrielehrers.
+> 그럼 삼각형이 벌써 네 개야. 일주일 뒤면 우리 벽은 굉장히 예민한 기하학 선생님의 벽지처럼 보일 것 같아.
+
 ## Szene 7 — Die Quellen einstufen · 출처 등급 매기기, 이른 오후
 
 **HANNA:** Bevor wir weiterzeichnen, möchte ich die Aussage von Frau Moser einmal formal einstufen. Sie ist unsere wichtigste Quelle, und ich will sehen, ob unser Schema auch bei einem echten Fall trägt. Herr Landau, Sie haben mehr Erfahrung damit als wir alle.
@@ -331,6 +367,18 @@
 **SVEN:** Ein Mann, der aus einem solchen Büro ausgetreten ist und trotzdem noch praktiziert, ist entweder sehr mutig oder sehr gut abgesichert. Beides macht ihn für uns interessant, aber auch riskant.
 > 그런 사무소에서 나왔는데도 여전히 개업하고 있는 사람은 아주 용감하거나 아주 든든한 뒷배가 있는 사람이야. 둘 다 우리에게 흥미롭지만 위험하기도 해.
 
+**SVEN:** Und auf dem Papier ist er außerdem ein Mann mit Anwaltsgeheimnis. Er darf uns nichts über seine früheren Mandanten sagen, auch wenn er wollte. Das müssen wir klären, bevor wir ihn einladen.
+> 게다가 서류상으로는 변호사 비밀유지 의무를 지닌 사람이야. 말하고 싶어도 옛 의뢰인에 관해 아무것도 말해선 안 돼. 그를 부르기 전에 그 문제부터 정리해야 해.
+
+**HANNA:** Richtig, das ist ein Fall für Judith. Sie kennt die Grenze zwischen Berufsgeheimnis und Aussagepflicht besser als wir alle zusammen. Ohne ihre Freigabe sprechen wir mit Vrba nicht über Mandate.
+> 맞아, 유디트가 다룰 문제야. 직업상 비밀과 진술 의무의 경계를 우리 모두를 합친 것보다 잘 알아. 그녀의 승인 없이는 브르바와 의뢰 건에 대해 이야기하지 않아.
+
+**EFRAIM:** Ich kann Ihnen aus meiner Erfahrung nur sagen, dass ein Anwalt, der freiwillig schweigt, anders klingt als einer, der gesetzlich schweigen muss. Man hört es an den Pausen.
+> 제 경험으로는, 자발적으로 침묵하는 변호사와 법적으로 침묵해야 하는 변호사는 다르게 들린다는 것밖에 말씀드릴 수 없습니다. 쉼표에서 그 차이가 들려요.
+
+**YUSUF:** Dann bringe ich als Erstes eine Liste möglicher Zeugnisverweigerungsrechte mit. Je nach Land ist das nämlich unterschiedlich geregelt, und Tschechien hat eigene Ausnahmen für die Verschwiegenheitspflicht.
+> 그럼 우선 가능한 증언거부권 목록을 준비할게. 나라마다 규정이 다르고, 체코에는 비밀유지 의무에 대한 자체 예외가 있거든.
+
 **HANNA:** Wir gehen das so an, wie wir es bei allen anderen gemacht haben: Vetting zuerst, Kontakt danach. Yusuf, bitte stell zusammen, was öffentlich über Vrba bekannt ist, Verfahren, Veröffentlichungen, Mitgliedschaften.
 > 다른 모든 사람에게 했던 것처럼 접근하겠습니다. 먼저 신원 검증, 그다음 접촉입니다. 유수프, 브르바에 관해 공개적으로 알려진 것, 즉 소송, 출판물, 소속 단체를 정리해 줘.
 
@@ -397,6 +445,12 @@
 
 **HANNA:** Ja, er ist ordentlich, das muss man ihm lassen. Ich gehe jetzt schlafen. Morgen früh sprechen wir über den Plan, wie wir Vrba erreichen, ohne dass jemand von der Kanzlei etwas bemerkt.
 > 맞아, 꼼꼼한 사람이지. 그건 인정해야 해. 이제 자러 갈게. 내일 아침에 사무소 사람 누구도 눈치채지 못하게 브르바에게 접근하는 방법에 대해 계획을 얘기하자.
+
+**HANNA:** Judith hat übrigens schon geantwortet, ich sehe es gerade auf dem Telefon. Zustimmung mit Auflagen: kein Alleingang, ein vollständiges Gesprächsprotokoll und keine Fragen zu Mandatsinhalten, die dem Anwaltsgeheimnis unterliegen.
+> 그런데 유디트가 이미 답장을 했어. 지금 휴대폰에서 보고 있어. 조건부 승인이야. 단독 행동 금지, 면담 조서 전체 작성, 변호사 비밀유지에 해당하는 의뢰 내용에 관한 질문 금지.
+
+**YUSUF:** Das ist enger gefasst, als ich dachte, aber damit lässt sich arbeiten. Dann bereite ich eine Fragenliste vor, die nur Strukturen betrifft: Wer hat gegründet, wer hat unterschrieben, wann und wo.
+> 생각보다 좁게 잡았지만 그걸로 일할 수는 있어. 그럼 구조에만 관한 질문 목록을 준비할게. 누가 설립했는지, 누가 서명했는지, 언제 어디서였는지.
 
 **YUSUF:** Gute Nacht, Chefin. Und denk daran: Das Netz, das wir zeichnen, zeichnet auch uns. Wer andere beobachtet, hinterlässt selbst Spuren, besonders auf einer Wand, die jeder sehen könnte, der den Schlüssel hat.
 > 잘 자, 팀장님. 그리고 잊지 마. 우리가 그리는 망은 우리 자신도 그려. 남을 관찰하는 사람은 스스로도 흔적을 남겨. 특히 열쇠를 가진 누구나 볼 수 있는 벽에서는 더 그래.

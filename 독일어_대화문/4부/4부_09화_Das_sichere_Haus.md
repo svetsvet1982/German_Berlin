@@ -93,6 +93,15 @@
 **WRONA:** Richtig. Alles, was du brauchst, steht im Rucksack neben der Kellertür: Wasser, Bargeld, ein Ersatztelefon und ein Schlüssel für ein Schließfach am Bahnhof. Das Fach ist dein Plan B.
 > 맞아. 필요한 건 전부 지하실 문 옆 배낭에 있어, 물, 현금, 예비 전화기, 그리고 기차역 보관함 열쇠. 그 보관함이 네 플랜 B야.
 
+**HANNA:** Wrona, eine Frage zum Handy: Was mache ich, wenn meine Mutter oder Yusuf mich dringend erreichen müssen und ich nicht antworte?
+> 브로나, 휴대폰에 대해 하나 물을게. 어머니나 유수프가 급히 연락해야 하는데 내가 답하지 않으면 어떡해?
+
+**WRONA:** Yusuf kennt meine Nummer und ruft mich an, nicht dich. Deine Mutter weiß nichts von diesem Haus, und das ist gut so. Je weniger Menschen den Ort kennen, desto sicherer ist er.
+> 유수프는 내 번호를 알고 날 통해 연락해, 네게 직접 하지 않아. 네 어머니는 이 집에 대해 아무것도 모르고, 그게 좋아. 장소를 아는 사람이 적을수록 안전해.
+
+**HANNA:** Das leuchtet mir ein, auch wenn es sich ein bisschen einsam anfühlt. Ich lege mich jetzt hin und stelle den Wecker auf sechs Uhr, damit ich die Umgebung bei Tageslicht ansehen kann.
+> 납득은 돼, 조금 외롭게 느껴지긴 하지만. 이제 누워서 알람을 6시에 맞출게, 낮 빛에 주변을 보려고.
+
 ## Szene 3 — Garten, am nächsten Morgen · 정원, 다음 날 아침
 
 **NOWAK:** Guten Morgen! Sie müssen die Nichte von Frau Kaminska sein, nicht wahr? Sie hat mir erzählt, dass jemand aus Deutschland das Haus für ein paar Tage hütet.
@@ -169,6 +178,15 @@
 **HANNA:** Das ist nicht nötig, vielen Dank. Ein schönes Wochenende noch, und grüßen Sie Frau Nowak von mir, wenn Sie sie sehen.
 > 필요 없어요, 감사해요. 즐거운 주말 보내시고 노박 부인을 보시면 안부 전해 주세요.
 
+**HANNA:** Und was darf ich eigentlich tagsüber? Darf ich im Garten sitzen, oder soll ich drinnen bleiben, damit niemand mein Gesicht sieht?
+> 그런데 낮에는 뭘 해도 돼? 정원에 앉아 있어도 돼, 아니면 얼굴이 안 보이도록 안에 있어야 해?
+
+**WRONA:** Im Garten darfst du sitzen, aber nur im hinteren Teil, wo die Hecke hoch ist. Wenn dich jemand sieht, ist es eine Frau mit Buch, die in der Sonne sitzt. Das ist ein Bild, das keiner hinterfragt.
+> 정원에 앉아도 되지만 산울타리가 높은 뒤쪽에서만. 누가 보면 햇볕 쬐며 책 읽는 여자일 뿐이야. 아무도 의심하지 않는 그림이지.
+
+**HANNA:** Dann nehme ich meine Übersetzung mit hinaus. Ich glaube, eine Übersetzerin ist die beste Tarnung, die ich mir vorstellen kann, denn niemand will wissen, was sie arbeitet.
+> 그럼 번역 서류를 들고 나갈게. 번역가가 내가 상상할 수 있는 최고의 위장 같아, 아무도 그가 무슨 일을 하는지 알고 싶어 하지 않으니까.
+
 ## Szene 5 — Im Wohnzimmer, Telefonat mit Konrad · 거실, 콘라트와 통화
 
 **KONRAD:** Hanna, ich bin froh, deine Stimme zu hören. Wrona hat mich gestern Nacht informiert, dass ihr das Quartier gewechselt habt. Wie geht es dir?
@@ -244,6 +262,15 @@
 
 **HANNA:** Dann notiere ich es so: Zwei Organisationen, ein Gegenstand, eine Tauschbeziehung. Das gibt Judith und Dr. Lindner ein starkes Argument gegen den guten Glauben.
 > 그럼 이렇게 적을게. 두 조직, 하나의 물건, 하나의 교환 관계. 유디트와 린트너 박사에게 선의 취득 주장을 반박할 강한 논거가 되겠어.
+
+**HANNA:** Die Falk-Papiere sind kein Schriftstück, das man einfach vor Gericht zeigen kann. Ich habe die Seiten ohne Erlaubnis fotografiert, und Judith wird fragen, wie wir sie verwerten dürfen.
+> 팔크의 문서는 법정에 그냥 내밀 수 있는 서류가 아니야. 허락 없이 촬영했고 유디트는 어떻게 활용할 수 있는지 물을 거야.
+
+**WRONA:** Das ist richtig, aber sie lassen sich als Hinweis für weitere Ermittlungen nutzen. Wenn wir die gleiche Information aus einer zulässigen Quelle bekommen, zum Beispiel einem Durchsuchungsbeschluss, dann ist sie sauber.
+> 맞아, 하지만 추가 수사의 단서로는 쓸 수 있어. 같은 정보를 압수수색 영장 같은 적법한 출처에서 얻으면 깨끗해져.
+
+**HANNA:** Das heißt, das Papier ist der Wegweiser und nicht das Beweisstück. Ich notiere mir, welche Seite wir später ersetzen müssen.
+> 즉 이 문서는 증거물이 아니라 이정표라는 거네. 나중에 어느 쪽을 대체해야 하는지 적어 둘게.
 
 ## Szene 7 — Telefonat mit Yusuf · 유수프와 통화
 
@@ -324,6 +351,15 @@
 **HANNA:** Ich dich auch, Mama. Wir reden in Berlin, versprochen. Bis bald.
 > 나도 사랑해, 엄마. 베를린에서 얘기해, 약속해. 곧 봐.
 
+**RENATE:** Hanna, ich muss noch etwas sagen, bevor wir auflegen. Der Name, den du erwähnt hast, klingt nicht fremd. Ich möchte nur nicht, dass du ihn in meinem Namen irgendwo aufschreibst.
+> 한나, 끊기 전에 한마디만 할게. 네가 말한 이름이 낯설게 들리지 않아. 다만 내 이름으로 그걸 어디에도 적어 두지 않았으면 해.
+
+**HANNA:** Mama, ich schreibe nur das auf, was ich beweisen kann. Aber ich höre dir zu, wenn du dich entscheidest, mir mehr zu sagen.
+> 엄마, 난 증명할 수 있는 것만 적어. 하지만 엄마가 더 말해 주기로 하면 귀 기울여 들을게.
+
+**RENATE:** Gut. Dann gute Nacht, mein Mädchen. Und iss ordentlich, auch wenn du viel zu tun hast.
+> 좋아. 그럼 잘 자라, 우리 딸. 일이 많아도 제대로 먹어라.
+
 ## Szene 9 — Küche, Abendessen · 부엌, 저녁 식사
 
 **WRONA:** Es riecht gut. Was hast du gekocht? Ich habe nur eine Tüte Äpfel und eine Flasche Wein mitgebracht, mehr hatte ich nicht, weil ich nicht in den Laden gehen wollte.
@@ -393,6 +429,15 @@
 
 **WRONA:** Perfekt. Morgen früh überlegen wir, wie wir Falk und Kreller beobachten, ohne dass sie uns sehen. Diese Nacht bleibt das Licht aus, und du schläfst im Zimmer neben der Kellertür.
 > 완벽해. 내일 아침에 팔크와 크렐러를 들키지 않고 어떻게 관찰할지 생각하자. 오늘 밤엔 불을 끄고, 너는 지하실 문 옆 방에서 자.
+
+**WRONA:** Ich glaube, Falk und Kreller haben in Warschau etwas Bestimmtes vor. Ein Privatflug kostet viel Geld, und das gibt niemand für ein Seminar aus.
+> 팔크와 크렐러가 바르샤바에서 뭔가 특정한 계획이 있다고 봐. 전세기는 돈이 많이 들고 세미나 하나에 아무도 그런 돈을 안 써.
+
+**HANNA:** Dann sind sie nicht wegen der Kunst hier, sondern wegen der Zeugen, der Liste oder uns. Ich bin froh, dass wir die Papiere schon in Sicherheit gebracht haben.
+> 그럼 예술 때문이 아니라 증인이나 목록이나 우리 때문에 온 거네. 서류를 이미 안전하게 옮겨 둬서 다행이야.
+
+**WRONA:** Genau. Schlaf gut, Hanna, und denk an unseren Satz. Wenn das Wetter wärmer wird, bin ich in zehn Minuten da.
+> 맞아. 잘 자, 한나, 우리 문장을 기억해. 날씨가 따뜻해지면 10분 안에 올게.
 
 ## Schlüsselausdrücke (핵심 표현)
 

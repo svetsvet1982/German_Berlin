@@ -98,8 +98,8 @@
 **YUSUF:** Ich habe noch etwas, das euch gefallen wird, oder eher nicht. In den Metadaten steht ein Tool, das seit Jahren nicht mehr gepflegt wird. Es ist, als würde jemand eine Mondrakete mit einem Faxgerät steuern.
 > 마음에 들 만한, 아니, 아마 안 들 만한 게 하나 더 있어. 메타데이터에 수년째 유지보수되지 않는 도구 이름이 있어. 마치 누가 팩스기로 달 로켓을 조종하는 격이야.
 
-**KALNINA:** Bitte keine Raketenmetaphern vor dem Frühstück. Hanna, wie ordnen Sie das ein? Sie waren im Hauptquartier, als die erste Fälschung kam.
-> 아침 식사 전에는 로켓 비유를 삼가 주세요. 한나, 이걸 어떻게 평가하세요? 첫 번째 위조가 나왔을 때 본부에 계셨잖아요.
+**KALNINA:** Bitte keine Raketenmetaphern vor dem Frühstück. Hanna, wie ordnest du das ein? Du warst im Hauptquartier, als die erste Fälschung kam.
+> 아침 식사 전에는 로켓 비유를 삼가 주세요. 한나, 이걸 어떻게 평가해요? 첫 번째 위조가 나왔을 때 본부에 있었잖아요.
 
 **HANNA:** Ich bin derzeit keine Beamtin im Dienst, das möchte ich vorausschicken. Aber nach allem, was ich sehe, haben wir ein System, das alte Methoden mit neuer Technik kombiniert. Die Denkweise ist die einer Geheimdienstabteilung der Achtzigerjahre, das Werkzeug ist modern.
 > 먼저 말씀드리면 저는 현재 재직 중인 공무원이 아닙니다. 하지만 제가 보는 한, 옛 방식과 새 기술을 결합한 체계입니다. 사고방식은 80년대 정보부서의 것이고 도구는 현대적입니다.
@@ -153,11 +153,11 @@
 
 ## Szene 5 — Außenministerium Riga, Büro von Kalniņa · D-2 · 같은 날 오전 11시 30분
 
-**KALNINA:** Hanna, hast du kurz Zeit? Ich möchte ein Gespräch unter vier Augen führen, bevor ich zur Ministerrunde gehe. Wir duzen uns seit Berlin, das fällt mir immer noch ein bisschen schwer, aber ich finde, es passt.
-> 한나, 잠깐 시간 있어요? 장관 회의에 가기 전에 단둘이 얘기하고 싶어요. 베를린 이후 말을 놓았지만 아직 조금 어색해요. 그래도 어울린다고 생각해요.
+**KALNINA:** Hanna, hast du kurz Zeit? Ich möchte ein Gespräch unter vier Augen führen, bevor ich zur Ministerrunde gehe. Wir duzen uns erst seit Kurzem, daran muss ich mich noch gewöhnen, aber ich finde, es passt.
+> 한나, 잠깐 시간 있어요? 장관 회의에 가기 전에 단둘이 얘기하고 싶어요. 말을 놓은 지 얼마 안 돼서 아직 익숙하지 않지만 어울린다고 생각해요.
 
 **HANNA:** Natürlich, Ilze. Setz dich, ich höre zu. Du siehst aus, als hättest du eine schwere Entscheidung vor dir.
-> 물론이죠, 일체. 앉아요, 듣고 있어요. 무거운 결정을 앞둔 사람처럼 보여요.
+> 물론이죠, 일제. 앉아요, 듣고 있어요. 무거운 결정을 앞둔 사람처럼 보여요.
 
 **KALNINA:** Der Minister will wissen, wie viel wir öffentlich sagen sollen. Wenn wir jetzt vor der Presse erklären, dass eine gefälschte Warnung geplant ist, verbrennen wir unsere Quelle und warnen die Täter. Wenn wir schweigen, wird die Warnung versendet, und wir stehen als Behörde da, die es wusste und nichts getan hat.
 > 장관은 우리가 대외적으로 얼마나 말해야 하는지 알고 싶어 해요. 지금 언론 앞에서 위조 경보가 계획돼 있다고 밝히면 정보원을 태우고 범인들에게 경고하게 돼요. 침묵하면 경보가 발송되고, 우리는 알면서 아무것도 안 한 기관이 되고요.
@@ -175,7 +175,7 @@
 > 좋아요. 그럼 이렇게 결정하죠. 통신 운영사에는 오늘, 언론에는 발동 시점에. 그리고 나중에 서로 의심하지 않도록 차관에게 이 조치를 보고받았다고 공식적으로 확인해 달라고 요청하겠어요.
 
 **HANNA:** Noch etwas, Ilze. Die Frage der Zuordnung. Unsere Belege reichen nicht aus, um öffentlich jemanden zu benennen. Wenn der Minister dazu gedrängt wird, sollte er sagen, dass die Untersuchung läuft und dass es Hinweise auf eine koordinierte Kampagne gibt.
-> 하나 더 있어요, 일체. 귀속 문제요. 우리 증거로는 공개적으로 누군가를 지목하기에 부족해요. 장관이 압박받으면 조사가 진행 중이며 조직적 캠페인을 가리키는 단서가 있다고만 말해야 해요.
+> 하나 더 있어요, 일제. 귀속 문제요. 우리 증거로는 공개적으로 누군가를 지목하기에 부족해요. 장관이 압박받으면 조사가 진행 중이며 조직적 캠페인을 가리키는 단서가 있다고만 말해야 해요.
 
 **KALNINA:** Das ist ehrlich und vorsichtig, genau mein Stil. Wenn Kessler morgen wirklich aussagt, haben wir mehr. Und wenn nicht, werde ich dem Minister erklären, warum ich dir vertraut habe.
 > 솔직하고 신중하네요, 딱 제 스타일이에요. Kessler가 내일 정말 진술하면 우리는 더 많은 걸 갖게 돼요. 그러지 않으면 제가 왜 당신을 믿었는지 장관에게 설명해야겠죠.
@@ -203,7 +203,7 @@
 **HANNA:** Nur Initialen, kein ausgeschriebener Name. Auf einem anwaltlichen Schreiben ist das ungewöhnlich. Der Ort der Unterschrift ist ein Postfach, keine Büroadresse.
 > 이니셜뿐이고 이름 전체가 없어. 변호사 서신에서는 이례적이야. 서명 위치도 사무실 주소가 아니라 사서함이야.
 
-**YUSUF:** Und «im Vertretung» heißt, dass nicht einmal der Unterzeichner derjenige ist, der entscheidet. Das ist eine Staffel aus Briefträgern, die sich gegenseitig die Schuld zuschieben.
+**YUSUF:** Und «in Vertretung» heißt, dass nicht einmal der Unterzeichner derjenige ist, der entscheidet. Das ist eine Staffel aus Briefträgern, die sich gegenseitig die Schuld zuschieben.
 > 그리고 "대리"라는 건 서명자조차 결정하는 사람이 아니라는 뜻이야. 서로에게 책임을 떠넘기는 우편배달부 릴레이야.
 
 **KALNINA:** Juristisch ist das Schreiben nicht schwach. Es zielt darauf, dass Herr Petrauskas verunsichert wird und andere Redaktionen es sich zweimal überlegen. Aber wer in Riga eine Tatsache verbreitet, die belegt ist, braucht keine Unterlassungserklärung zu fürchten.
@@ -221,7 +221,7 @@
 **HANNA:** Und die Formulierung «zweite Fassung» behalten wir im Hinterkopf. Wer von einer zweiten Fassung spricht, hat auch eine erste, und wir sollten wissen, was darin steht.
 > 그리고 "제2판"이라는 표현은 염두에 둬. 제2판이라 말하는 사람에게는 제1판도 있고, 그 안에 뭐가 있는지 알아야 해.
 
-## Szene 7 — Café «Kafijas Draugi» am Rathausplatz · D-2 · 리가, 오후 2시
+## Szene 7 — Café am Rathausplatz · D-2 · 리가, 오후 2시
 
 **PETRAUSKAS:** Komm, Hanna, ich lade dich zum Mittagessen ein, bevor mein Kopf platzt. Ich hasse es, dass wir im Ministerium so früh essen müssen, damit niemand merkt, dass wir uns mehrmals treffen.
 > 한나, 머리가 터지기 전에 점심을 대접할게. 외무부에서는 우리가 여러 번 만나는 걸 아무도 눈치채지 못하게 일찍 먹어야 하는 게 싫어.
@@ -382,7 +382,7 @@
 > 그럴 필요 없어요, 베커 씨. 길은 제가 찾을 수 있어요. 여러분 좋은 아침입니다. 방을 둘러봤는데 내가 아는 어떤 신문실보다 깨끗하군요. 마음이 놓입니다.
 
 **KALNINA:** Herr Kessler, ich bin Ilze Kalniņa, Abteilungsleiterin im Außenministerium. Ich begrüße Sie im Namen meiner Regierung. Wir sind Ihnen dankbar für Ihr Kommen.
-> 케슬러 씨, 저는 외무부 국장 일체 칼니냐입니다. 정부를 대표해 환영합니다. 와 주셔서 감사드립니다.
+> 케슬러 씨, 저는 외무부 국장 일제 칼니냐입니다. 정부를 대표해 환영합니다. 와 주셔서 감사드립니다.
 
 **KESSLER:** Danken Sie mir nicht, bevor Sie gehört haben, was ich zu sagen habe. Es gibt Dinge, für die man sich nicht bedanken sollte. Ich habe lange geschwiegen, und das war falsch. Seit gestern Abend weiß ich das genauer als je zuvor.
 > 제가 무슨 말을 하는지 듣기 전에는 감사하지 마세요. 감사해서는 안 되는 일도 있습니다. 저는 오랫동안 침묵했고 그건 잘못이었습니다. 어제저녁부터 그걸 그 어느 때보다 정확히 알게 됐어요.

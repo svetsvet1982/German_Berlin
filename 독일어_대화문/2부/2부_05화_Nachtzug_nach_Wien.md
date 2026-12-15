@@ -4,7 +4,7 @@
 - 무대: 베를린 중앙역, 야간열차, 빈 서역(Wien Westbahnhof)
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 통신 규율(Kommunikationsdisziplin) — 일회용 폰(Burner-Telefon), 암호 메신저 설정, 연락 시간창·암구호, 첫 접촉 문장 준비
-- 일상 대화 장면: Szene 1 (Reisezentrum: 침대칸 예약 변경), Szene 3 (열차 승무원과 객실 안내), Szene 4 (식당차 주문과 옆자리 승객)
+- 일상 대화 장면: Szene 1 (Reisezentrum: 침대칸 예약 변경), Szene 3 (매점 장보기), Szene 4 (열차 승무원과 객실 안내), Szene 5 (식당차 주문과 옆자리 승객), Szene 10 (자동판매기 앞 행인)
 - 이전 화 요약: 팀이 미행당하고 있음을 한나와 Lotte가 알렉산더플라츠에서 확인했고, BND 감시 교관 Bernd Köhler가 차량 번호판을 추적해 사설 경호업체 «Altgefährten Sicherheitsservice»(빈 지사 있음)를 찾아냈다. 팀은 보안 규칙을 문서화했고 한나는 빈행을 결정했다.
 - 다음 화 후크: 빈에 도착하자마자 Efraim Landau가 먼저 문자를 보내 «Lindenhof»라는 단어를 알고 있다고 밝힌다. 한나가 보낸 편지에는 그 이름이 없었다.
 
@@ -15,6 +15,8 @@
 - **EFRAIM** — Efraim Landau. 빈의 은퇴한 나치 헌터(70대 후반). 문자 메시지로만 등장. 격식 있는 긴 문장, 한나에게 Sie.
 - **BERATERIN** — 베를린 중앙역 Reisezentrum의 여직원.
 - **ZUGBEGLEITER** — 야간열차 승무원.
+- **PASSANT** — 서역 자동판매기 앞에서 도와주는 행인.
+- **VERKÄUFERIN** — 중앙역 매점 직원.
 - **KELLNER** — 식당차 직원.
 - **REISENDE** — 식당차에서 합석한 빈 출신 여성 승객.
 
@@ -106,7 +108,33 @@
 **YUSUF:** Nicht benutzen, nie. Hotelnetze sind für uns so vertrauenswürdig wie ein Zettel an der Straßenlaterne. Wenn du Internet brauchst, nimm das mobile Netz über den Messenger und sprich mit mir.
 > 쓰지 마, 절대. 호텔 네트워크는 우리한텐 가로등에 붙은 쪽지만큼만 믿을 만해. 인터넷이 필요하면 메신저로 모바일망을 쓰고 나한테 말해.
 
-## Szene 3 — Gleis 12 und Wagen 258 · 12번 승강장과 258호 차량, 승무원과 객실 안내
+## Szene 3 — Kiosk in der Haupthalle · 중앙역 홀 매점, 여행용 간식 사기
+
+**VERKÄUFERIN:** Guten Abend, was darf es sein? Wir schließen in zehn Minuten, aber ich bin noch voll im Dienst.
+> 안녕하세요, 뭘 드릴까요? 십 분 뒤에 문 닫지만 아직 영업 중이에요.
+
+**HANNA:** Guten Abend. Ich hätte gern eine Flasche Wasser ohne Kohlensäure, eine Tafel Vollmilchschokolade und eine Zeitung. Haben Sie noch die von heute?
+> 안녕하세요. 탄산 없는 물 한 병, 밀크 초콜릿 한 판, 그리고 신문 한 부 주세요. 오늘 자 아직 있나요?
+
+**VERKÄUFERIN:** Ja, die letzte liegt hier hinten, ein bisschen zerknittert, aber komplett. Möchten Sie auch eine Packung Kaugummi? Die sind gerade im Angebot, zwei zum Preis von einer.
+> 네, 마지막 한 부가 뒤쪽에 있어요. 약간 구겨졌지만 온전해요. 껌도 한 통 드릴까요? 지금 하나 값에 두 개 행사 중이에요.
+
+**HANNA:** Nein danke, Kaugummi brauche ich nicht. Was kostet das zusammen?
+> 아니요, 껌은 필요 없어요. 합쳐서 얼마죠?
+
+**VERKÄUFERIN:** Das macht sieben Euro dreißig. Zahlen Sie bar? Ich kann auf einen Zwanziger herausgeben, kein Problem.
+> 칠 유로 삼십 센트입니다. 현금이세요? 이십 유로 지폐도 거스름돈 드릴 수 있어요, 문제없어요.
+
+**HANNA:** Bar, hier ist ein Zwanziger. Und noch eine Frage: Wo finde ich hier einen Briefkasten? Ich möchte noch eine Karte an meine Freundin schicken.
+> 현금이에요, 여기 이십 유로. 그리고 하나 더 여쭙는데, 여기 우체통은 어디 있죠? 친구에게 엽서를 보내고 싶어서요.
+
+**VERKÄUFERIN:** Draußen vor dem Haupteingang, gleich links neben dem Taxistand. Die letzte Leerung ist um 20 Uhr, aber die Karte kommt auch morgen noch gut an.
+> 정문 밖, 택시 승강장 바로 왼쪽에 있어요. 마지막 수거는 20시지만 엽서는 내일 가도 잘 도착해요.
+
+**HANNA:** Dann schaffe ich es noch. Danke für die schnelle Hilfe und einen schönen Abend.
+> 그럼 시간이 되겠네요. 빠르게 도와주셔서 감사해요, 좋은 저녁 보내세요.
+
+## Szene 4 — Gleis 12 und Wagen 258 · 12번 승강장과 258호 차량, 승무원과 객실 안내
 
 **ZUGBEGLEITER:** Guten Abend, willkommen im Nachtzug nach Wien. Darf ich bitte Ihre Fahrkarte und Ihre Reservierung sehen? Ich habe hier eine Liste für Wagen 258.
 > 안녕하세요, 빈행 야간열차에 오신 것을 환영합니다. 승차권과 예약증을 보여 주시겠어요? 258호 차량 명단이 여기 있어요.
@@ -138,7 +166,7 @@
 **HANNA:** Der Rucksack bleibt bei mir, ich habe Arbeitsunterlagen darin. Aber das Fach unter dem Bett ist perfekt. Vielen Dank für die Erklärung.
 > 배낭은 제가 가지고 있을게요. 업무 서류가 들어 있어서요. 하지만 침대 밑 공간은 완벽하네요. 설명해 줘서 감사합니다.
 
-## Szene 4 — Speisewagen · 식당차, 저녁 식사
+## Szene 5 — Speisewagen · 식당차, 저녁 식사
 
 **KELLNER:** Guten Abend, Sie können sich gern zu der Dame ans Fenster setzen, dort ist noch ein Platz frei. Haben Sie schon einen Blick in die Karte geworfen?
 > 안녕하세요, 창가에 앉아 계신 부인 옆에 앉으셔도 됩니다. 거기 자리가 하나 남아 있어요. 메뉴판은 보셨나요?
@@ -185,7 +213,7 @@
 **HANNA:** Ich zahle am Ende, mit Karte. Danke.
 > 마지막에 카드로 계산할게요. 감사합니다.
 
-## Szene 5 — Abteil 7 · 7호 객실, 저녁 연락 시간창과 첫 문장 연습
+## Szene 6 — Abteil 7 · 7호 객실, 저녁 연락 시간창과 첫 문장 연습
 
 **YUSUF:** Das Wetter ist hier schlecht, aber bei dir hoffentlich schön. Ich habe zwanzig Minuten Zeit, bevor ich in den Keller zu den Servern muss. Wie ist der Zug?
 > 여기 날씨는 나쁜데 거기는 좋기를 바라. 서버실 지하로 내려가기 전까지 이십 분 있어. 열차는 어때?
@@ -232,7 +260,7 @@
 **YUSUF:** Gut, genau so. Ich habe noch zwei Minuten. Schlaf gut, Hanna, und iss morgen ein ordentliches Frühstück. Das Wetter ist schön, das heißt, ich lege jetzt auf.
 > 좋아, 바로 그렇게. 이 분 남았어. 잘 자, 한나, 내일은 제대로 된 아침을 먹어. 날씨는 좋아, 그러니까 이제 끊을게.
 
-## Szene 6 — Abteil 7 · 7호 객실, 어머니와의 통화
+## Szene 7 — Abteil 7 · 7호 객실, 어머니와의 통화
 
 **RENATE:** Hanna, schön, dass du anrufst. Ich habe schon gedacht, du meldest dich diese Woche gar nicht. Wo bist du gerade? Ich höre Rattern.
 > 한나, 전화해 줘서 반가워. 이번 주엔 연락이 없으려나 했어. 지금 어디니? 덜컹거리는 소리가 들리는데.
@@ -276,7 +304,7 @@
 **HANNA:** Ich dich auch, Mama. Bis Sonntag. Gute Nacht.
 > 저도요, 엄마. 일요일에 봬요. 안녕히 주무세요.
 
-## Szene 7 — Korridor Wagen 258 · 258호 차량 복도, 한밤의 대화
+## Szene 8 — Korridor Wagen 258 · 258호 차량 복도, 한밤의 대화
 
 **ZUGBEGLEITER:** Entschuldigen Sie, Frau Becker, Sie sind noch wach? Es ist kurz vor Mitternacht. Brauchen Sie etwas? Ein Glas Wasser, eine zusätzliche Decke?
 > 실례합니다, 베커 씨, 아직 안 주무세요? 자정 직전입니다. 필요한 게 있으세요? 물 한 잔이나 담요 한 장이라도요?
@@ -308,7 +336,7 @@
 **HANNA:** Danke, das mache ich. Gute Nacht.
 > 감사합니다, 그렇게 할게요. 안녕히 주무세요.
 
-## Szene 8 — Wien Westbahnhof · 빈 서역 승강장, 이른 아침
+## Szene 9 — Wien Westbahnhof · 빈 서역 승강장, 이른 아침
 
 **ZUGBEGLEITER:** Frau Becker, guten Morgen, wir fahren in den Wiener Westbahnhof ein. Es ist 9.18 Uhr, wir haben sechs Minuten Verspätung. Ich habe Ihr Frühstückstablett schon abgeräumt.
 > 베커 씨, 좋은 아침입니다. 빈 서역으로 들어서고 있어요. 9시 18분이고 육 분 늦었어요. 아침 식사 쟁반은 이미 치워 드렸습니다.
@@ -325,7 +353,36 @@
 **EFRAIM:** In Ihrem Schreiben stand nur das Wort „Stiftungsfragen“. Ich möchte Ihnen mitteilen, dass ich das Wort „Lindenhof“ sehr gut kenne. Wir sollten es nicht schreiben, auch nicht verschlüsselt. Rufen Sie mich bitte um zwölf Uhr an, und nicht von dem Telefon, das Sie gerade in der Hand halten.
 > 당신 편지에는 “재단 문제”라는 말만 있었습니다. 저는 “린덴호프”라는 단어를 아주 잘 안다는 사실을 알려 드립니다. 이 말은 암호화해서라도 글로 쓰지 않는 게 좋습니다. 열두 시에 전화해 주십시오, 지금 손에 들고 계신 전화기로는 말고요.
 
-## Szene 9 — Café am Westbahnhof · 서역 카페, 유수프와의 첫 아침 통화
+## Szene 10 — Fahrkartenautomat Westbahnhof · 서역 승차권 자동판매기, 시내 교통권 구입
+
+**HANNA:** Entschuldigung, können Sie mir kurz helfen? Ich verstehe diesen Automaten nicht. Ich möchte eine Karte für die U-Bahn kaufen, für heute und morgen.
+> 실례지만 잠깐 도와주실 수 있나요? 이 기계를 이해하지 못하겠어요. 오늘과 내일 쓸 지하철 표를 사고 싶은데요.
+
+**PASSANT:** Sicher. Sie möchten vermutlich die 48-Stunden-Karte. Die gilt in der ganzen Stadt, für U-Bahn, Straßenbahn und Bus. Drücken Sie hier auf „Netzkarten“ und dann auf „48 Stunden“.
+> 물론이죠. 아마 48시간권을 원하시겠네요. 도시 전체의 지하철, 트램, 버스에서 유효해요. 여기 “정기권”을 누르고 “48시간”을 선택하세요.
+
+**HANNA:** Danke, das habe ich gefunden. Jetzt will er wissen, ob ich bar oder mit Karte zahlen möchte. Funktioniert das Kartenlesegerät wirklich?
+> 고맙습니다, 찾았어요. 이제 현금으로 낼지 카드로 낼지 묻는데요. 카드 단말기는 정말 작동하나요?
+
+**PASSANT:** Meistens ja, nur manchmal hängt es sich auf. Wenn das passiert, halten Sie die Karte einfach noch einmal an die Stelle, und warten Sie etwas länger.
+> 대부분은요. 가끔 멈출 때가 있어요. 그러면 카드를 같은 곳에 다시 대고 조금 더 기다리세요.
+
+**HANNA:** Es hat funktioniert, die Karte kommt unten heraus. Muss ich sie irgendwo entwerten?
+> 됐어요, 카드가 아래로 나오네요. 어디서 개시해야 하나요?
+
+**PASSANT:** Nein, in Wien müssen Sie sie nicht stempeln, das erledigt der Automat bei der ersten Nutzung. Halten Sie sie aber griffbereit, es wird häufig kontrolliert.
+> 아니요, 빈에서는 찍을 필요 없어요. 첫 사용 때 기계가 처리해요. 다만 자주 검표하니까 바로 꺼낼 수 있게 가지고 계세요.
+
+**HANNA:** Das ist sehr hilfreich, vielen Dank. Und welche U-Bahn nehme ich in die Leopoldstadt?
+> 아주 도움이 됐어요, 감사합니다. 그리고 레오폴트슈타트에 가려면 어느 지하철을 타나요?
+
+**PASSANT:** Mit der U3 bis zum Stephansplatz und dort in die U1 Richtung Leopoldau umsteigen. Dann sind Sie in einer Viertelstunde am Nestroyplatz.
+> U3을 타고 슈테판스플라츠까지 가서 거기서 레오폴다우 방면 U1으로 갈아타세요. 그러면 십오 분 뒤에 네스트로이플라츠입니다.
+
+**HANNA:** Wunderbar, dann habe ich noch Zeit für einen Kaffee, bevor ich fahre. Einen schönen Tag Ihnen!
+> 잘됐네요, 그럼 출발하기 전에 커피 마실 시간이 있겠어요. 좋은 하루 보내세요!
+
+## Szene 11 — Café am Westbahnhof · 서역 카페, 유수프와의 첫 아침 통화
 
 **HANNA:** Das Wetter ist schön, Yusuf. Ich sitze in einem Café am Westbahnhof, ich habe Kaffee, ein Butterhörnchen und eine Nachricht, die ich dir vorlesen muss, bevor du sie glaubst.
 > 날씨가 좋아, 유수프. 서역 카페에 앉아 있고, 커피와 버터 크루아상, 그리고 네가 믿기 전에 읽어 줘야 하는 메시지가 하나 있어.

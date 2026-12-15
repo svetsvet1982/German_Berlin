@@ -12,6 +12,7 @@
 - **HANNA** — BND 요원. 감기 기운이 있는 상태로 데드 드롭을 회수한다.
 - **YUSUF** — BND 데이터·사이버 분석가. 이어폰과 전화로 지원하고 SD 카드를 분석한다.
 - **APOTHEKERIN** — 약국 약사(단역). 증상을 묻고 일반의약품을 권한다.
+- **KIOSKVERKÄUFER** — 공원 입구 매점 상인(단역).
 - **KONRAD** — BND 분석부장, 한나의 멘토. 한나에게 서두르지 말라고 조언하고 감정 의뢰를 허락한다.
 
 ## Szene 1 — Hannas Wohnung · 한나의 집, 토요일 아침 7시 반
@@ -187,6 +188,18 @@
 **HANNA:** Und jetzt gehe ich nicht zu dir, sondern in die andere Richtung, in die S-Bahn. Wir treffen uns in einer Stunde in der Wohnung.
 > 이제 너한테 가지 않고 반대 방향 S-Bahn으로 갈게. 한 시간 뒤에 안전 아파트에서 만나.
 
+**HANNA:** Ich bin jetzt auf dem Bahnsteig. Die Läufer sind alle weg, nur ein Pärchen mit Fahrrädern wartet auf die Bahn. Ich steige nicht in die erste, sondern in die zweite Bahn.
+> 승강장에 있어. 달리기 하던 사람들은 다 갔고 자전거 든 커플만 기다리고 있어. 첫 번째가 아니라 두 번째 열차를 탈 거야.
+
+**YUSUF:** Und mach in Ostkreuz einen Wechsel. Steig aus, geh zur anderen Seite des Bahnsteigs und steig wieder ein, wenn die Türen schon fast zu sind. Wer dir folgt, muss das mitmachen und fällt auf.
+> 그리고 오스트크로이츠에서 갈아타. 내려서 승강장 반대편으로 가서 문이 거의 닫힐 때 다시 타. 따라오는 사람은 같이 해야 하니 눈에 띄게 돼.
+
+**HANNA:** Das ist mein Plan. Ich nehme außerdem den Schal ab und trage ihn über dem Arm. Eine kleine Veränderung im Aussehen schadet nie.
+> 내 계획도 그거야. 목도리도 벗어서 팔에 걸칠 거야. 외양을 조금 바꾸는 건 손해 볼 게 없어.
+
+**YUSUF:** Sehr gut. Ich fahre mit dem Rad voraus und mache die Wohnung auf. Wenn du ankommst, steht Tee bereit, allerdings kein Ingwer, sondern ein Kräutertee, der aussieht wie Gartenabfall.
+> 아주 좋아. 난 자전거로 먼저 가서 아파트를 열어 놓을게. 도착하면 차가 준비돼 있을 텐데, 생강차는 아니고 정원 쓰레기처럼 생긴 허브차야.
+
 ## Szene 5 — Sichere Wohnung in Friedrichshain · 프리드리히스하인의 안전 아파트, 오후 1시
 
 **YUSUF:** Willkommen im Labor. Bitte keine Hände auf den Tisch, ich habe einen Laptop, der nie mit einem Netzwerk gesprochen hat, und das soll er auch nie.
@@ -237,6 +250,21 @@
 **HANNA:** Dann bekommt Möllers Angst langsam einen Namen. Mach bitte noch zwei Sicherungskopien und leg sie in verschiedene Fächer. Ich rufe Konrad an.
 > 그럼 묄러의 두려움이 서서히 이름을 얻는군. 백업 복사본을 둘 더 만들어서 서로 다른 보관함에 넣어 줘. 콘라트에게 전화할게.
 
+**HANNA:** Noch etwas zur Technik der Abholung, Yusuf. Ich möchte im Protokoll festhalten, dass ich bei der Entnahme Handschuhe getragen habe. Das könnte später vor Gericht eine Rolle spielen.
+> 수거 기술에 대해 한 가지 더, 유수프. 회수할 때 장갑을 꼈다고 기록에 남기고 싶어. 나중에 법정에서 의미가 있을 수 있으니까.
+
+**YUSUF:** Hast du, ich habe es gesehen, als du die Karte aus dem Kästchen genommen hast. Ich schreibe auch auf, wann genau du die Abholung durchgeführt hast, nämlich um 10:18 Uhr.
+> 맞아, 네가 상자에서 카드를 꺼낼 때 봤어. 정확히 언제 회수했는지도 적을게. 10시 18분이야.
+
+**HANNA:** Und die Farbe des Klebebands? Blau, matt, etwa fünf Zentimeter lang. Ich möchte nicht, dass jemand später behauptet, es sei ein anderes Zeichen gewesen.
+> 테이프 색깔은? 파란색, 무광, 길이 약 5센티미터. 나중에 누가 다른 신호였다고 주장하지 않게 하고 싶어.
+
+**YUSUF:** Schon notiert. Ich habe auch die Position am Geländer eingezeichnet, mit Skizze. Dagegen kann nicht einmal Seidels Anwalt etwas sagen.
+> 이미 적었어. 난간 위치도 스케치로 표시했고. 자이델의 변호사도 그건 반박 못 할 거야.
+
+**HANNA:** Dann haben wir das saubere Handwerk erledigt. Jetzt braucht es nur noch jemanden, der uns sagt, ob das Papier echt ist.
+> 그럼 깔끔한 기본 작업은 끝났네. 이제 종이가 진짜인지 말해 줄 사람만 있으면 돼.
+
 ## Szene 6 — BND-Zentrale, Büro des Abteilungsleiters · BND 본부 분석부장실, 오후 4시
 
 **KONRAD:** Hanna, setz dich. Du siehst blass aus. Hast du etwas gegessen, und was ist das für eine Tüte?
@@ -284,6 +312,21 @@
 **KONRAD:** Dafür bin ich da. Geh nach Hause, nimm das Zeug aus der Apothekentüte, und schlaf. Morgen früh melde ich mich bei dir.
 > 그러라고 내가 있는 거지. 집에 가서 약국 봉투 속 걸 먹고 자. 내일 아침에 내가 연락할게.
 
+**KONRAD:** Bevor du gehst, noch eine Sache, Hanna. Gib Möller keine Schuld, wenn er unsicher wird. Menschen, die lange allein ein Geheimnis getragen haben, tun manchmal das Gegenteil von dem, was sie versprechen.
+> 가기 전에 한 가지 더, 한나. 묄러가 흔들려도 탓하지 마. 오랫동안 혼자 비밀을 지고 있던 사람은 약속과 정반대로 행동하기도 해.
+
+**HANNA:** Ich weiß. Ich habe ihm gesagt, dass er nichts unterschreiben muss, was er nicht versteht. Ich hoffe, er erinnert sich daran.
+> 알아요. 이해하지 못하는 건 서명할 필요가 없다고 말해 줬어요. 기억하고 있기를 바라요.
+
+**KONRAD:** Gut. Und noch etwas Persönliches: Dein Husten klingt schlimmer, als du zugibst. Wenn es bis Dienstag nicht besser wird, gehst du zum Arzt, das ist keine Bitte.
+> 좋아. 그리고 개인적인 얘기인데, 네 기침은 네가 인정하는 것보다 심하게 들려. 화요일까지 나아지지 않으면 병원에 가. 부탁이 아니야.
+
+**HANNA:** Verstanden, Chef. Aber vorher muss ich noch Ines anrufen, und danach halte ich mich an meine Hausaufgaben: viel Tee, wenig Drama.
+> 알겠어요, 부장님. 하지만 그 전에 이네스에게 전화해야 하고, 그 후에는 숙제를 지킬게요. 차는 많이, 소동은 적게요.
+
+**KONRAD:** Viel Tee, wenig Drama. Das sollten wir als Motto an die Wand hängen. Gute Besserung, Hanna.
+> 차는 많이, 소동은 적게라. 그걸 모토로 벽에 걸어야겠네. 빨리 나아, 한나.
+
 ## Szene 7 — Hannas Küche · 한나의 주방, 저녁 8시
 
 **YUSUF:** Lieferservice! Ich habe Hühnersuppe mitgebracht, selbst gekocht von einem Mann, der noch nie in seinem Leben einen Topf angeschaut hat, ohne ihn zu verbrennen.
@@ -315,6 +358,18 @@
 
 **HANNA:** Das ist keine ärztliche Empfehlung, das ist eine mathematische Behauptung. Aber gut, ich esse.
 > 그건 의사의 권고가 아니라 수학적 주장이잖아. 좋아, 먹을게.
+
+**YUSUF:** Ich muss noch zugeben, dass ich mir vorhin Sorgen gemacht habe. Als du an der Bank warst und fünf Sekunden lang nichts gesagt hast, dachte ich: Jetzt ist sie weg.
+> 솔직히 아까 걱정했어. 네가 벤치에서 5초 동안 아무 말도 안 했을 때 "이제 사라졌다"고 생각했어.
+
+**HANNA:** Ich habe nur die Latten gezählt. Aber danke für die Sorge. Es hilft zu wissen, dass jemand wartet.
+> 널빤지를 세고 있었을 뿐이야. 그래도 걱정해 줘서 고마워. 누가 기다리고 있다는 걸 아는 건 도움이 돼.
+
+**YUSUF:** Dafür ist die Suppe da. Und für meine Fahrkarte, die du mir bei Gelegenheit zurückerstattest.
+> 그래서 수프가 있는 거지. 그리고 언젠가 네가 환급해 줄 내 차표 값도.
+
+**HANNA:** Du bekommst deinen Fahrschein, du bekommst eine Flasche Wein, und ich schreibe dir eine Dankeskarte mit einem Foto von diesem Birnbaum.
+> 차표 값이랑 와인 한 병을 줄게. 그 배나무 사진을 넣은 감사 카드도 써 줄 거고.
 
 ## Szene 8 — Hannas Wohnung · 한나의 집, 일요일 아침 8시
 

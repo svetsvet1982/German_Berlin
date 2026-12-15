@@ -401,6 +401,53 @@
 **KONRAD:** Dann sag Yusuf, er soll alles zusammentragen. Und Hanna, ruh dich heute Abend aus. Warschau wartet auch morgen noch.
 > 그럼 유수프에게 전부 모으라고 해라. 그리고 한나, 오늘 저녁은 쉬어라. 바르샤바는 내일도 기다린다.
 
+## Szene 11 — Kantine, BND · Abend, 구내식당
+
+**YUSUF:** Da bist du ja. Ich habe dir einen Tee mitgebracht, weil ich vermute, dass du nach der Zugfahrt keinen Kaffee mehr sehen kannst. Setz dich, ich habe Neuigkeiten aus Warschau, die du hören willst.
+> 왔구나. 기차 뒤에는 커피가 보기도 싫을 거라고 짐작하고 차를 가져왔어. 앉아, 듣고 싶어 할 바르샤바 소식이 있어.
+
+**HANNA:** Danke, du bist ein Freund. Der Tee ist genau richtig. Also, was hast du gefunden?
+> 고마워, 넌 좋은 친구야. 차가 딱 좋네. 그래서 뭘 찾았어?
+
+**YUSUF:** Die Sicherheitsfirma im Haus Cicha vierzehn hieß früher «Nordwacht» und wurde vor zwölf Jahren von einem deutschen Gesellschafter gegründet. Der Name steht in alten Bundesanzeiger-Meldungen: ein pensionierter Oberst, später im Beirat einer Stiftung. Dreimal darfst du raten, welcher.
+> 치하 거리 14번지의 경비 회사는 예전 이름이 «Nordwacht»이고 12년 전 한 독일인 사원이 세웠어. 이름은 옛 연방 공고에 나와. 퇴직 대령이고, 나중에 어느 재단의 자문위원이 됐어. 어느 재단인지 세 번 맞혀 봐.
+
+**HANNA:** Zwölf Linden. Das wäre zu schön, um nicht verdächtig zu sein. Aber ich nehme an, es stimmt.
+> «Zwölf Linden». 너무 딱 맞아서 오히려 의심스럽지만 맞을 것 같네.
+
+**YUSUF:** Es stimmt. Und der Verein für historische Forschung im selben Haus wurde 1992 gegründet, Vorsitzender damals ein Mann mit dem Kürzel W. T. Mehr steht nicht im Register. Aber ein W. T. bei einer Stasi-Nachfolgefirma in Warschau ist für mich keine Kleinigkeit.
+> 맞아. 그리고 같은 건물의 역사 연구 협회는 1992년에 설립됐고 당시 대표는 약자 W. T.인 남자야. 등기부에는 그 이상 없어. 하지만 바르샤바의 슈타지 후신 회사에 W. T.가 있다는 건 나한텐 사소한 일이 아니야.
+
+**HANNA:** W. T. Wolfgang Tessmer? Der Name steht in Ines' Liste der Alten Kameraden. Das würde bedeuten, dass der Verein ein Außenposten der Alten Kameraden ist.
+> W. T.가 볼프강 테스머라고? 이네스의 옛 동지들 명단에 있는 이름이야. 그러면 그 협회가 옛 동지들의 전초기지라는 뜻이야.
+
+**YUSUF:** Oder des Gegenteils. Vielleicht benutzen die Alten Kameraden dasselbe Haus wie die Kordon-Leute, und beide wissen nicht, wer wen beobachtet. Das wäre die interessanteste Variante.
+> 아니면 반대일 수도 있어. 옛 동지들이 코르도네 사람들과 같은 건물을 쓰는데 둘 다 누가 누구를 관찰하는지 모를 수도 있지. 가장 흥미로운 경우일 거야.
+
+**HANNA:** Zwei Organisationen in einem Haus, die sich gegenseitig brauchen und misstrauen. Das ist ein Bild, das ich nicht loswerde. Wir dürfen nicht voreilig sein, aber wir müssen es im Auge behalten.
+> 서로 필요로 하면서 불신하는 두 조직이 한 건물에 있다니. 머릿속에서 떠나지 않는 그림이야. 성급해선 안 되지만 주시해야 해.
+
+**YUSUF:** Ich habe außerdem die Wette von heute Morgen gewonnen. Du sagtest, Falk gebe keine Exemplare aus der Hand. Ich sagte, er tut es als Köder. Das macht einen Kaffee für mich.
+> 그리고 오늘 아침 내기에서 이겼어. 팔크가 사본을 손에서 놓지 않는다고 네가 말했고, 난 미끼로 내놓을 거라고 했어. 그러니 커피 한 잔은 내 몫이야.
+
+**HANNA:** Die Kaffeekasse ist wirklich gnadenlos. Aber gut, ein Kaffee ist es wert. Wann reisen wir nach Warschau, was meinst du?
+> 커피 장부는 정말 가차없네. 하지만 좋아, 커피 한 잔 값은 하지. 바르샤바에는 언제 가는 게 좋을까?
+
+**YUSUF:** Wenn Judith die Rechtshilfe heute Nacht schickt, ist übermorgen realistisch. Ich buche dir einen Flug unter deinem eigenen Namen, nichts Verdecktes. Offene Arbeit mit offenen Papieren.
+> 유디트가 오늘 밤 사법공조를 보내면 모레가 현실적이야. 네 본명으로 비행기를 예약할게, 숨기는 건 없이. 공개된 서류로 공개적으로 일하는 거야.
+
+**HANNA:** Das ist die beste Legende: gar keine. Danke, Yusuf. Und jetzt iss etwas, du hast den ganzen Tag nur Kaffee getrunken.
+> 가장 좋은 신분 이야기는 없는 거지. 고마워, 유수프. 이제 뭘 좀 먹어, 하루 종일 커피만 마셨잖아.
+
+**YUSUF:** Ich nehme die Gemüsesuppe. Du auch? Heute gibt es dazu ein Stück Brot mit Kräuterbutter, das sollte man nicht verpassen.
+> 채소 수프로 할래. 너도? 오늘은 허브 버터 바른 빵 한 조각이 곁들여 나와, 놓치면 안 돼.
+
+**HANNA:** Ja, nehme ich. Und ein Stück Apfelkuchen hinterher, ich habe in Brüssel nur Muscheln gegessen.
+> 응, 먹을게. 그리고 후식으로 사과 케이크도 한 조각, 브뤼셀에서는 홍합만 먹었거든.
+
+**YUSUF:** Dann holen wir uns beides. Und, Hanna: Willkommen zurück.
+> 그럼 둘 다 가져오자. 그리고 한나, 돌아온 걸 환영해.
+
 ## Schlüsselausdrücke (핵심 표현)
 
 | # | Deutsch | 한국어 |
