@@ -394,6 +394,36 @@
 **RENATE:** So, das war es. Ein bisschen schief, aber so hat er es auch immer gesungen. Es wird hell draußen, siehst du? Die Amsel auf dem Balkon fängt an.
 > 자, 됐다. 조금 음이 틀렸지만 그이도 늘 그렇게 불렀어. 밖이 밝아져, 보이니? 발코니의 대륙검은지빠귀가 울기 시작했네.
 
+**HANNA:** Mama, eines muss ich noch wissen, weil es für meine Arbeit wichtig ist. Hast du jemals Geld oder Geschenke von dem Mann aus dem Westen bekommen, damals oder später?
+> 엄마, 제 일에 중요해서 하나만 더 알아야 해요. 서쪽에서 온 그 남자에게서 그때든 나중이든 돈이나 선물을 받은 적 있어요?
+
+**RENATE:** Nie. Ich hätte es auch nicht angenommen. Nur einmal kam ein Päckchen zu Weihnachten, ohne Absender, mit Tee und Gebäck, und ich habe es ungeöffnet zurückgeschickt.
+> 한 번도 없어. 받지도 않았을 거야. 딱 한 번 크리스마스에 보내는 사람 없는 소포가 왔는데, 차와 과자가 들어 있었고 나는 뜯지 않고 돌려보냈어.
+
+**HANNA:** Wann war das? Weißt du das Jahr noch?
+> 언제였어요? 연도를 기억하세요?
+
+**RENATE:** Das muss kurz nach der Beerdigung gewesen sein, also der erste Winter ohne Jürgen. Ich hatte den Karton noch im Flur stehen und wollte ihn gar nicht ansehen.
+> 장례식 직후, 그러니까 위르겐이 없는 첫겨울이었을 거야. 상자는 한동안 복도에 놓여 있었고 쳐다보기도 싫었어.
+
+**HANNA:** Danke. Das ist wertvoll, auch wenn es sich nicht nach viel anhört. Menschen, die sich beobachtet fühlen, verlieren den Zusammenhang, und wir bauen ihn Stück für Stück wieder auf.
+> 고마워요. 별것 아닌 것처럼 들려도 값진 정보예요. 감시받는다고 느끼는 사람은 맥락을 잃고, 우리는 그걸 조각조각 다시 맞춰 가요.
+
+**RENATE:** Du klingst wie jemand, der gern Rätsel löst. Dein Vater hat sich immer gewünscht, dass du Mathematikerin wirst, und ich habe ihm gesagt, du seist zu neugierig für Zahlen.
+> 수수께끼 푸는 걸 좋아하는 사람처럼 말하는구나. 네 아버지는 네가 수학자가 되길 바랐고, 나는 네가 숫자 다루기엔 호기심이 너무 많다고 말했지.
+
+**HANNA:** Er hatte nicht ganz unrecht. Ich suche ja auch nach Mustern, nur dass meine Zahlen Menschen heißen.
+> 아빠 말씀이 아주 틀리진 않았어요. 저도 패턴을 찾고 있으니까요, 다만 제 숫자가 사람이라는 점이 다를 뿐이에요.
+
+**RENATE:** Das ist ein schöner Satz, aber er macht mir auch Sorgen. Pass auf dich auf, hörst du? Du bist alles, was ich noch habe.
+> 아름다운 문장이지만 걱정도 되는구나. 몸조심해라, 알겠니? 너는 내게 남은 전부야.
+
+**HANNA:** Ich pass auf, Mama, versprochen. Und du achtest auf die Tür, auch wenn Herr Krause klingelt, öffnest du nicht, bevor du nicht durch den Spion geschaut hast.
+> 조심할게요, 엄마, 약속해요. 엄마도 문 조심하세요, 크라우제 씨가 벨을 눌러도 현관 구멍으로 먼저 확인하기 전에는 열지 마세요.
+
+**RENATE:** Ich habe es verstanden, du musst es nicht dreimal sagen. Und jetzt schau, wie hell es draußen schon geworden ist, ich glaube, uns bleiben nur noch ein paar Stunden Schlaf.
+> 알아들었어, 세 번씩 말할 필요 없단다. 그리고 보렴, 밖이 벌써 얼마나 밝아졌는지. 잘 수 있는 시간이 이제 몇 시간밖에 안 남은 것 같구나.
+
 **HANNA:** Ich sollte kurz Paul schreiben, dass hier alles ruhig ist, und danach schlafen wir beide ein paar Stunden. Ist das in Ordnung für dich?
 > 파울에게 여기가 조용하다고 잠깐 메시지를 보내고, 그다음에 우리 둘 다 몇 시간 자요. 괜찮으세요?
 

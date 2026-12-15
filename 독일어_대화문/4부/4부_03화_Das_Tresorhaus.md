@@ -111,7 +111,7 @@
 > 4710과 4720 사이에 뭔가 빠졌네. 내가 제대로 세면 일곱 개야.
 
 **INES:** Neun Nummern, 4711 bis 4719, und zwar am Stück, im Frühjahr 1987. Genau der Zeitraum, den du genannt hast. Ich habe das nicht erfunden, die Lücke wurde schon 1992 bei der Übernahme festgehalten, mit dem Vermerk «Vorgänge nicht übergeben».
-> 아홉 개야, 4711에서 4719까지 연속으로, 1987년 봄에. 네가 말한 바로 그 시기지. 내가 지어낸 게 아니라 1992년 인수 때 이미 '건 미인계'라고 적혀 있어.
+> 아홉 개야, 4711에서 4719까지 연속으로, 1987년 봄에. 네가 말한 바로 그 시기지. 내가 지어낸 게 아니라 1992년 인수 때 이미 '인계되지 않은 건'이라고 적혀 있어.
 
 **HANNA:** Das sieht nach einer bewussten Entnahme aus, nicht nach einem Verlust.
 > 분실이라기보다 고의적인 반출처럼 보이네.
@@ -328,6 +328,18 @@
 **PAUL:** Dann bist du mir einen Schritt voraus, und das gönne ich dir nur halb. Wir sollten uns heute Abend kurz absprechen, damit wir uns nicht gegenseitig die Zeugen verscheuchen.
 > 그럼 너는 한 걸음 앞섰네, 반만 축하해 줄게. 오늘 저녁에 잠깐 조율하자, 서로의 증인을 쫓아내지 않도록.
 
+**HANNA:** Einverstanden, aber unter einer Bedingung: Du sagst mir offen, was dein Dienst mit diesen Informationen vorhat. Ich möchte nicht, dass ein Zeuge morgen Besuch vom Verfassungsschutz bekommt und übermorgen nicht mehr mit mir spricht.
+> 동의해, 하지만 조건이 있어. 네 기관이 이 정보로 뭘 하려는지 솔직히 말해 줘. 증인이 내일 헌법보호청의 방문을 받고 모레엔 나와 말을 안 하게 되는 건 원치 않아.
+
+**PAUL:** Das ist fair. Ich verspreche dir, dass ich keinen Kontakt aufnehme, ohne es dir vorher zu sagen. Und du sagst mir Bescheid, wenn du jemanden aus dem Verein triffst.
+> 공정해. 먼저 네게 알리지 않고 접촉하지 않겠다고 약속할게. 그리고 넌 협회 사람을 만나면 내게 알려 줘.
+
+**HANNA:** Abgemacht. Und Paul: Wenn du mir die nächste Pointe stiehlst, zahlst du die Kaffeekasse des gesamten Teams.
+> 합의. 그리고 폴, 다음 반전을 네가 가로채면 팀 전체 커피값은 네가 내.
+
+**PAUL:** Das nenne ich eine Drohung mit Augenmaß. Bis heute Abend, Hanna.
+> 절제된 협박이라고 하지. 오늘 저녁에 봐, 한나.
+
 ## Szene 8 — Analyseraum, Bildschirme · 분석실, 화면 앞
 
 **YUSUF:** Die zweite Neuigkeit ist ein Fund im Vergabeportal der Stadt Havelstadt, einer öffentlichen Bekanntmachung. Ich habe die Stichworte «Galerie», «Gutachten» und «Provenienz» kombiniert und bin bei einem Zuschlag gelandet.
@@ -363,10 +375,10 @@
 **YUSUF:** Und ich plane meine Kaffeepause. Wer zahlt heute?
 > 그리고 난 내 커피 휴식을 계획하고 있어. 오늘은 누가 내?
 
-**HANNA:** Du, weil ich die Ersatzteile aus dem Archiv besorgt habe, nämlich die Kopien in drei Tagen. Ich habe meinen Beitrag geleistet.
-> 네가. 내가 보관소에서 부품을, 그러니까 사흘 뒤 사본들을 조달했으니까. 내 몫은 했어.
+**HANNA:** Du, weil ich im Archiv die entscheidende Spur besorgt habe. Ich habe meinen Beitrag für heute geleistet.
+> 네가. 내가 보관소에서 결정적인 단서를 가져왔으니까. 오늘 내 몫은 했어.
 
-**YUSUF:** Das ist juristisch gesehen ein Zirkelschluss. Aber ich zahle trotzdem, ich bin ein friedlicher Mensch.
+**YUSUF:** Das ist logisch gesehen ein Zirkelschluss. Aber ich zahle trotzdem, ich bin ein friedlicher Mensch.
 > 법적으로 보면 순환 논증이야. 하지만 그래도 낼게, 난 평화로운 사람이니까.
 
 ## Szene 9 — Analyseraum, Abend · 분석실, 저녁
@@ -388,6 +400,21 @@
 
 **YUSUF:** Dann schlage ich vor, wir schlafen eine Nacht darüber und fangen morgen mit dem Geldfluss an.
 > 그럼 하룻밤 자고 내일 자금 흐름부터 시작하자고 제안할게.
+
+**YUSUF:** Und was ist mit Frau Beermann? Sagst du ihr etwas von der Stiftung?
+> 그럼 베어만 부인은? 재단에 관해 뭐라도 말해 줄 거야?
+
+**HANNA:** Ich habe es ihr versprochen: Sie erfährt es als Erste. Aber erst, wenn Judith und Dr. Lindner sagen, dass es prozessual verwertbar ist, und erst, wenn wir sicher sind.
+> 약속했어, 가장 먼저 알게 될 거라고. 하지만 유디트와 린트너 박사가 소송에서 활용 가능하다고 하고, 우리가 확신할 때만이야.
+
+**YUSUF:** Eine Frau, die seit Jahrzehnten wartet, würde dir verzeihen, wenn du es einen Tag früher sagst.
+> 수십 년을 기다린 사람이라면 하루 일찍 말해도 용서해 줄 거야.
+
+**HANNA:** Vielleicht. Aber wenn sich ein Name als falsch erweist, wäre das schlimmer als ein Tag Wartezeit. Ich möchte ihr nur Dinge sagen, die halten.
+> 아마도. 하지만 이름이 틀린 걸로 밝혀지면 하루 기다리는 것보다 더 나빠. 버티는 것만 말하고 싶어.
+
+**YUSUF:** Auch gut. Dann schreibe ich die Fundstellen noch einmal sauber auf. Dreißig Minuten, und du hast den Entwurf auf dem Tisch.
+> 그것도 좋아. 그럼 출처를 한 번 더 깔끔하게 적을게. 삼십 분 뒤면 초안이 네 책상에 있을 거야.
 
 **HANNA:** Einverstanden. Gute Nacht, Yusuf. Und danke für deine saubere Arbeit.
 > 동의해. 잘 자, 유수프. 깔끔한 작업 고마워.

@@ -54,6 +54,18 @@
 **JUDITH:** Gut, aber verspreche ihm nichts, was wir nicht halten können. Kein Wort wie Straffreiheit, kein Deal. Das ist allein eine Entscheidung der Staatsanwaltschaft und des Gerichts.
 > 좋아요, 하지만 우리가 지킬 수 없는 건 약속하지 마세요. 불처벌이라는 말도, 거래도 안 돼요. 그건 오로지 검찰과 법원의 결정이에요.
 
+**HANNA:** Und falls er Ja sagt, aber gar nicht erscheint? Dann hätten wir einen Tag verloren und er einen Vorsprung, um Unterlagen zu ordnen.
+> 그가 좋다고 해 놓고 나타나지 않으면요? 하루를 잃고 그는 서류를 정리할 시간을 얻게 되잖아요.
+
+**JUDITH:** Deshalb liegen die Sicherungsmaßnahmen schon bereit. Die Besucherlisten und die Serverprotokolle des Büros sind versiegelt, und Paul lässt die Zugangsdaten sperren, sobald das Gespräch beginnt.
+> 그래서 보전 조치는 이미 준비돼 있어요. 사무실의 방문자 명단과 서버 기록은 봉인됐고, Paul이 대화가 시작되는 즉시 접속 정보를 막을 거예요.
+
+**KONRAD:** Gut. Dann bleibt nur noch eine Frage: Wer begleitet dich zum Treffpunkt, und wer sichert den Rückweg? Ich möchte nicht, dass du allein im Tiergarten sitzt.
+> 좋아. 그럼 질문 하나만 남아. 누가 약속 장소까지 동행하고 누가 귀로를 확보하지? 네가 티어가르텐에 혼자 앉아 있는 건 원치 않아.
+
+**HANNA:** Zwei Kollegen sitzen in der Nähe, einer am Eingang und einer an der Uferpromenade. Sie hören nichts, sie sehen nur, ob jemand auffällig lange dort steht.
+> 동료 두 명이 근처에 앉아 있어요. 한 명은 입구, 한 명은 호반 산책로에요. 말은 못 듣고 누가 눈에 띄게 오래 서 있는지만 봐요.
+
 ## Szene 2 — Berlin, Hannas Büro · 화요일 아침 아홉 시 반, 전화
 
 **SOMMER:** Frau Becker, hier ist Marlene Sommer aus Erfurt. Ich wollte mich melden, bevor Sie in den Tag starten. Haben Sie einen Moment Zeit?
@@ -159,6 +171,18 @@
 **KONRAD:** Dann habe ich meinen Beruf nicht ganz verfehlt. Komm, wir gehen etwas essen, du brauchst Kraft, und die Kantine hat mittags erstaunlich gute Hähnchenschnitzel.
 > 그럼 내 직업을 완전히 놓치진 않았나 보네. 가자, 뭘 좀 먹자. 힘이 필요하고, 구내식당 점심 치킨 슈니첼이 놀랍도록 맛있어.
 
+**HANNA:** Eine Sache beschäftigt mich noch: Was, wenn er zusammenbricht und mehr sagt, als er später verantworten kann? Das wäre kein Gewinn, wenn es vor Gericht nicht verwertbar ist.
+> 하나 더 마음에 걸려요. 그가 무너져서 나중에 책임질 수 있는 것보다 많이 말하면요? 법정에서 쓸 수 없다면 이득이 아니에요.
+
+**KONRAD:** Deshalb unterbrichst du in dem Moment und sagst, was du vorhin besprochen hast: Er soll einen Anwalt holen. Ein Geständnis, das auf einem fairen Weg zustande kommt, trägt länger als zehn, die man erzwungen hat.
+> 그래서 그 순간 멈추고 아까 말한 대로 변호사를 부르라고 하는 거야. 공정한 방식으로 나온 자백은 강요된 열 개보다 오래가.
+
+**HANNA:** Dann bin ich vorbereitet. Ich nehme nur ein Notizbuch mit, kein Aufnahmegerät, und danach schreibe ich sofort ein Gedächtnisprotokoll, solange alles frisch ist.
+> 그럼 준비됐어요. 수첩만 가져가고 녹음기는 안 가져가고, 모든 게 생생할 때 곧바로 기억 기록을 쓸게요.
+
+**KONRAD:** Das ist der richtige Weg. Und jetzt Mittagessen, sonst wirst du später blass, und Oskar Brandt merkt sofort, dass du angespannt bist.
+> 그게 맞는 길이야. 이제 점심을 먹자. 안 그러면 나중에 창백해지고 Oskar Brandt가 곧바로 네가 긴장한 걸 알아챌 거야.
+
 ## Szene 5 — Berlin, Kantine im Parlamentsviertel · 화요일 낮 열두 시 반, 구내식당
 
 **KASSIERERIN:** Der Nächste, bitte. Was darf es sein? Heute gibt es das Tagesgericht mit Hähnchenschnitzel und Kartoffelsalat, eine Gemüsepfanne mit Reis und eine Linsensuppe.
@@ -243,6 +267,18 @@
 
 **HANNA:** Weil ich Ihnen gleich einige Dinge zeigen möchte, die mir wichtig erscheinen, und ich möchte zuerst Ihre Sicht hören. Möchten Sie noch etwas zu Ihrem Abend sagen?
 > 곧 중요해 보이는 몇 가지를 보여 드리고 싶은데, 먼저 당신의 관점을 듣고 싶어서요. 그날 저녁에 대해 더 하실 말씀 있으세요?
+
+**KELLNER:** Ihr Tee und der Kaffee, bitte sehr. Der Kuchen kommt in ein paar Minuten, er wird gerade frisch aufgeschnitten. Wenn Sie noch etwas brauchen, rufen Sie mich einfach.
+> 차와 커피 나왔습니다. 케이크는 몇 분 뒤에 나와요, 방금 막 썰고 있어서요. 더 필요한 게 있으면 그냥 불러 주세요.
+
+**HANNA:** Vielen Dank, wir kommen zurecht. Herr Brandt, noch eine Frage, bevor wir zu den Unterlagen kommen: Wie lange arbeiten Sie schon in diesem Büro?
+> 감사합니다, 괜찮아요. Brandt 씨, 서류로 가기 전에 질문 하나만요. 이 사무실에서 일하신 지 얼마나 됐나요?
+
+**OSKAR:** Seit etwas mehr als sieben Jahren. Ich habe als Referent angefangen und bin dann Büroleiter geworden. Ich kenne jeden Flur in dem Haus und jede Tür, hinter der etwas besprochen wird.
+> 칠 년 조금 넘었어요. 담당자로 시작해 사무실장이 됐어요. 건물의 모든 복도와 무슨 얘기가 오가는 모든 문을 알고 있죠.
+
+**HANNA:** Dann kennen Sie auch die Regeln für Besucher und für den Umgang mit Zugangsdaten sehr gut, nehme ich an.
+> 그럼 방문자 규정과 접속 정보 취급 규칙도 아주 잘 아시겠네요.
 
 ## Szene 7 — Berlin, Café am Neuen See · 오후 여섯 시, 사실 제시
 

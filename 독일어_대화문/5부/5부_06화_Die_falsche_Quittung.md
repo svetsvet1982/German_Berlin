@@ -20,6 +20,7 @@
 - **HAUSMEISTER** — 사무소 건물 관리인.
 - **VERKÄUFER** — 문구점 점원.
 - **KELLNERIN** — ICE 식당칸 종업원.
+- **KOMMISSARIN** — 드레스덴 경찰의 증인 보호 담당 형사.
 
 ## Szene 1 — Hinterhof des Bürohauses, Dresden · 뒷마당, 새벽 6시 40분
 
@@ -217,6 +218,24 @@
 **DR. WENDT:** Ein Farblaser-Multifunktionsgerät eines gängigen Herstellers, Baujahr zweitausendzwanzig, Seriennummer endet auf sieben, null, vier, drei. Ich schreibe es Ihnen in den Vorabvermerk, das vollständige Gutachten dauert noch zwei Tage.
 > 일반적인 제조사의 컬러 레이저 복합기이고 제작 연도는 2020년, 일련번호는 7043으로 끝나요. 예비 소견서에 적어 드릴게요, 정식 감정서는 이틀 더 걸려요.
 
+**PAUL:** Zwei Tage sind lang. Gibt es etwas, das Sie schon heute zusichern können, damit die Staatsanwaltschaft nicht auf das Gutachten warten muss?
+> 이틀은 길어요. 검찰이 감정서를 기다리지 않도록 오늘 이미 보증할 수 있는 게 있나요?
+
+**DR. WENDT:** Ich schreibe einen Vorabvermerk mit den Befunden, die ich zweifelsfrei belegen kann: Gleichheit des Geräts, Abweichung des Druckdatums und Deckungsgleichheit der Unterschriften. Interpretationen lasse ich weg, sonst greift mich ein Verteidiger später an.
+> 의심의 여지 없이 입증할 수 있는 소견으로 예비 메모를 쓸게요. 기기의 동일성, 인쇄일의 불일치, 서명의 일치입니다. 해석은 뺄 거예요, 그렇지 않으면 나중에 변호인이 저를 공격할 테니까요.
+
+**HANNA:** Das ist vernünftig. Müssen Sie die restlichen Belege der Dresdner Kartons auch noch untersuchen, oder reichen die zwölf als Stichprobe?
+> 합리적이에요. 드레스덴 상자의 나머지 영수증도 검사하셔야 하나요, 아니면 열두 장이 표본으로 충분한가요?
+
+**DR. WENDT:** Zwölf sind für den Anfangsverdacht genug, für eine Anklage brauche ich eine repräsentative Auswahl. Ich schlage vor, dass wir aus jedem der vierzig Kartons mindestens ein Stück nehmen. Das muss die Staatsanwaltschaft anfordern.
+> 초동 혐의에는 열두 장이면 충분하지만, 기소에는 대표성 있는 표본이 필요해요. 마흔 개 상자 각각에서 최소 한 장씩 뽑을 것을 제안합니다. 검찰이 요청해야 해요.
+
+**PAUL:** Das nehme ich auf. Judith wird den Antrag stellen, sobald der Richter die Sicherstellung bestätigt hat.
+> 기록해 둘게요. 판사가 압수를 확인하면 유디트가 신청서를 낼 거예요.
+
+**DR. WENDT:** Dann bin ich bereit. Und bitte denken Sie daran, dass der Siegelzettel mit Ihrer Unterschrift beim Rücktransport wieder neu angebracht werden muss. Ohne lückenlose Dokumentation ist selbst der beste Befund wertlos.
+> 그럼 준비되어 있어요. 그리고 반송 때 서명이 있는 봉인 쪽지를 새로 붙여야 한다는 걸 잊지 마세요. 빈틈없는 기록이 없으면 가장 좋은 소견도 가치가 없어요.
+
 ## Szene 6 — BND-Dienststelle, Konrads Büro · 분석부장실, 늦은 오후
 
 **KONRAD:** Hanna, komm herein, setz dich. Das war ein langer Tag, und ich habe gehört, dass er für deine Zeugin noch länger war. Judith, bitte nehmen Sie ebenfalls Platz.
@@ -340,7 +359,51 @@
 **INES:** Eben. Ein Beleg über eine angebliche Kleinspende von neunhundertneunzig Euro trägt die Ablagenummer einer Stiftungszahlung. Ich sage nur, was in meinem Notizbuch steht: Das ist kein System, das man zufällig doppelt erfindet.
 > 그러니까. 990유로 소액 후원이라는 영수증에 재단 지급의 보관 번호가 붙어 있어. 내 수첩에 있는 것만 말할게. 이건 우연히 두 번 만들어지는 체계가 아니야.
 
-## Szene 9 — BND-Dienststelle, Konrads Büro, später Abend · 분석부장실, 늦은 밤
+## Szene 9 — Polizeidirektion Dresden, Flur · 경찰서 복도, 저녁 (전화)
+
+**HANNA:** Sabine, hier ist Hanna. Ich wollte nur hören, wie es dir nach dem langen Tag geht. Bist du noch bei der Polizei?
+> 자빈, 한나야. 긴 하루가 끝났는데 어떤지 듣고 싶었어. 아직 경찰서야?
+
+**SABINE:** Ja, ich sitze im Flur und warte auf ein Taxi. Die Vernehmung hat vier Stunden gedauert. Mein Anwalt, Herr Lindner, war sehr ruhig, das hat mir geholfen.
+> 응, 복도에 앉아 택시를 기다리는 중이야. 신문이 네 시간 걸렸어. 변호사인 린트너 씨가 아주 침착해서 도움이 됐어.
+
+**HANNA:** Das freut mich. Hast du etwas unterschreiben müssen, was du nicht verstanden hast?
+> 다행이야. 이해하지 못한 걸 서명해야 하진 않았어?
+
+**SABINE:** Nein, ich durfte alles Satz für Satz lesen und zweimal etwas ändern lassen. Die Beamtin hat gesagt, wenn ich etwas nicht sicher wüsste, soll ich «Das weiß ich nicht» sagen und nicht raten.
+> 아니, 한 문장씩 다 읽을 수 있었고 두 번은 고치게 했어. 담당 경찰이 확실하지 않으면 추측하지 말고 «모릅니다»라고 말하라고 했어.
+
+**HANNA:** Das ist ein guter Rat. Hast du Hunger? Ich habe vorhin Döner gegessen und denke gerade an dich, wie du den ganzen Tag nur Kaffee getrunken hast.
+> 좋은 조언이야. 배고파? 나는 좀 전에 되너를 먹었는데 네가 하루 종일 커피만 마셨을 걸 생각하고 있었어.
+
+**SABINE:** Ich habe ein Brötchen von der Kommissarin bekommen, sie war sehr nett. Ich mache mir eher Sorgen wegen der Kinder. Meine Schwester holt sie heute von der Schule ab, aber ich weiß nicht, was ich ihnen sagen soll.
+> 경찰 한 분이 빵을 하나 줬어, 아주 친절했어. 오히려 아이들이 걱정이야. 언니가 오늘 학교에서 데려오지만 뭐라고 말해야 할지 모르겠어.
+
+**HANNA:** Sag ihnen, dass du bei der Polizei warst, um zu helfen, und dass du nichts Schlimmes getan hast. Kinder spüren, wenn man ihnen etwas verschweigt, aber sie brauchen keine Einzelheiten.
+> 도움을 주러 경찰에 갔고 나쁜 짓은 하지 않았다고 말해 줘. 아이들은 숨기는 걸 느끼지만 세부 사항까지 필요하진 않아.
+
+**SABINE:** Danke, das werde ich so machen. Ach, noch etwas. Mein Handy hat vorhin geklingelt, eine unterdrückte Nummer. Ich bin nicht rangegangen, aber es kam eine Nachricht auf die Mailbox.
+> 고마워, 그렇게 할게. 아, 하나 더 있어. 아까 전화가 왔는데 번호가 표시되지 않았어. 받지 않았는데 음성 메시지가 남아 있어.
+
+**HANNA:** Hast du die Nachricht angehört? Bitte spiel sie nicht noch einmal ab und lösche nichts, und leg das Handy neben dich.
+> 메시지를 들었어? 다시 재생하지 말고 아무것도 삭제하지 말고 휴대폰은 옆에 둬.
+
+**SABINE:** Ich habe sie einmal gehört, es war eine Männerstimme, höflich. Er sagte: «Frau Kollegin, ich hoffe, Sie haben sich heute richtig entschieden. Es wäre schade, wenn es für Ihre Kinder Unannehmlichkeiten gäbe.»
+> 한 번 들었어, 남자 목소리인데 정중했어. 이렇게 말했어. «동료분, 오늘 올바르게 결정하셨길 바랍니다. 아이들에게 불편함이 생기면 안타까울 겁니다.»
+
+**HANNA:** Das ist eine Drohung, Sabine, auch wenn sie höflich klingt. Bitte gib das Handy der Kommissarin und sag ihr, dass sie die Mailbox-Nachricht als Beweismittel sichern soll.
+> 정중하게 들려도 이건 협박이야, 자빈. 휴대폰을 경찰관에게 건네서 이 음성 메시지를 증거로 보존하라고 말해.
+
+**SABINE:** Ich gebe es ihr sofort. Meine Hände zittern ein bisschen, aber ich bin nicht mehr allein, das merke ich. Danke, dass du angerufen hast.
+> 바로 줄게. 손이 약간 떨리지만 이제 혼자가 아니라는 게 느껴져. 전화해 줘서 고마워.
+
+**KOMMISSARIN:** Frau Krug, kommen Sie bitte mit, wir sichern das Telefon und bringen Sie und Ihre Kinder noch heute Abend in eine geschützte Unterkunft. Das ist reine Vorsicht, aber wir machen es so.
+> 크룩 씨, 같이 가시죠, 휴대폰을 확보하고 오늘 저녁 크룩 씨와 아이들을 보호 숙소로 모셔 가겠습니다. 순전히 예방 조치지만 그렇게 하겠습니다.
+
+**HANNA:** Danke, das beruhigt mich. Sabine, wir sprechen morgen, und ich sage Paul sofort Bescheid wegen der Nachricht auf deiner Mailbox.
+> 고마워요, 안심이 되네요. 자빈, 내일 이야기하자, 음성 메시지 건은 지금 바로 파울에게 알릴게.
+
+## Szene 10 — BND-Dienststelle, Konrads Büro, später Abend · 분석부장실, 늦은 밤
 
 **KONRAD:** Hanna, du siehst müde aus, aber auch so, als hättest du etwas gefunden. Setz dich, ich mache dir einen Tee.
 > 한나, 피곤해 보이지만 뭔가 찾은 얼굴이기도 해. 앉아, 차 한 잔 끓여 줄게.

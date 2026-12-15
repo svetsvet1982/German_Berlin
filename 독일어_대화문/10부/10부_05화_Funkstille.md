@@ -427,6 +427,18 @@
 **YUSUF:** Dann sage ich dir nur eins: Wer deine Mutter benutzt, um dich zu erreichen, spielt in einer Liga, in der es keine Regeln mehr gibt.
 > 그럼 한 가지만 말할게. 네 어머니를 이용해서 널 건드리는 사람은 더 이상 규칙이 없는 리그에서 뛰는 거야.
 
+**HANNA:** Genau deshalb schreibe ich die Nachricht Wort für Wort in den Aktenvermerk, mit Uhrzeit, Nummer und Screenshot. Wenn Falk später fragt, will ich nicht erklären müssen, warum ich geschwiegen habe.
+> 그래서 문자를 시각, 번호, 스크린샷과 함께 한 자 한 자 사무 메모에 적을 거야. 나중에 팔크가 물을 때 내가 왜 입을 다물었는지 설명하고 싶지 않아.
+
+**YUSUF:** Gute Idee. Ich lege eine Kopie des Prüfberichts in unseren gesicherten Ordner, mit Hashwert, damit niemand behaupten kann, wir hätten nachträglich etwas verändert.
+> 좋은 생각이야. 점검 보고서 사본을 해시 값과 함께 우리 보안 폴더에 넣어 둘게, 우리가 나중에 뭔가 바꿨다고 아무도 주장하지 못하게.
+
+**HANNA:** Danke. Und morgen früh gehen wir in den Wald, wenn die Polizei fertig ist. Ich möchte sehen, ob dort wirklich ein Gerät steht, bevor irgendjemand anderes uns erzählt, was er gefunden hat.
+> 고마워. 그리고 내일 아침 경찰이 끝나면 숲으로 가자. 다른 누군가가 뭘 찾았는지 우리에게 말해 주기 전에, 거기에 정말 장치가 있는지 직접 보고 싶어.
+
+**YUSUF:** Dann schlaf jetzt wenigstens vier Stunden, Chefin. Ich bewerte dein Frühstück morgen früh streng, das ist ein Versprechen.
+> 그럼 지금 최소 네 시간은 자, 팀장님. 내일 아침 네 조식을 엄격하게 평가할 거야, 약속이야.
+
 ## Schlüsselausdrücke (핵심 표현)
 
 | # | Deutsch | 한국어 |

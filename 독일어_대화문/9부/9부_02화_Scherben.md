@@ -84,6 +84,18 @@
 **HANNA:** Bis heute Nachmittag um 16 Uhr in einer ersten Fassung. Sie wird als Verschlusssache mit Einstufung »VS – Vertraulich« geführt, und die Verteilung erfolgt nur an die drei in diesem Raum.
 > 오늘 오후 16시까지 초판을 드리겠습니다. 비밀 등급 "VS-대외비"로 관리되고, 배포는 이 방에 있는 세 사람에게만 합니다.
 
+**PAUL:** Eine Rückfrage zum Verteiler: Was geschieht mit Ihrem Rechtsberater? Nach meiner Erfahrung wollen Juristen bei solchen Vorgängen schon früh mitlesen, schon wegen der Fristen für Strafanzeigen.
+> 배포에 관한 재질문입니다. 법률 자문은 어떻게 되나요? 제 경험상 법률가는 이런 사안에서 형사 고발 기한 때문에라도 일찍부터 읽고 싶어 합니다.
+
+**KONRAD:** Frau Maier vom Bundesjustizministerium bekommt die Fassung, sobald sie freigegeben ist. Bis dahin halten wir die Erstfassung in diesem Kreis, damit wir nicht durch zu frühe Verteilung selbst ein Leck erzeugen.
+> 연방법무부의 마이어 씨는 승인되는 대로 문서를 받습니다. 그때까지 초판은 이 범위에 두어, 너무 이른 배포로 우리 스스로 유출을 만들지 않게 합니다.
+
+**PAUL:** Das ist nachvollziehbar. Dann schlage ich vor, dass wir uns morgen um neun Uhr hier wieder treffen und die Zutrittsdaten gemeinsam durchgehen. Ich bringe die Auswertung unserer Observationsabteilung mit.
+> 이해가 갑니다. 그럼 내일 9시에 여기서 다시 만나 출입 데이터를 함께 검토하자고 제안합니다. 우리 감시 부서의 분석 결과를 가져오겠습니다.
+
+**HANNA:** Einverstanden. Dann haben wir bis morgen früh zwei Aufgaben: die Bewertung fertigzustellen und die Zeitleiste der letzten achtundvierzig Stunden zu glätten.
+> 동의합니다. 그럼 내일 아침까지 두 가지 과제가 있어요. 평가서를 마무리하고 지난 48시간의 시간표를 정리하는 거요.
+
 ## Szene 3 — Flur vor dem Besprechungsraum · 같은 날 9시 40분
 
 **KONRAD:** Das war unangenehm, nicht wahr? Ich habe selten erlebt, dass Hartmann so freundlich und so scharf zugleich ist.
@@ -206,6 +218,18 @@
 
 **YUSUF:** Das klingt wie ein Satz aus einem Lehrbuch, das keiner liest. Aber du hast recht. Ich esse jetzt meine Currywurst und denke an nichts.
 > 아무도 안 읽는 교과서에 나올 문장 같네. 하지만 네 말이 맞아. 이제 커리부어스트를 먹고 아무 생각도 안 할 거야.
+
+**HANNA:** Dann tue ich dasselbe mit meinen Linsen. Weißt du, was ich an der Kantine mag? Sie ist der einzige Ort im Haus, wo niemand fragt, welche Geheimhaltungsstufe die Suppe hat.
+> 그럼 나도 렌틸콩으로 똑같이 할게. 구내식당에서 내가 뭘 좋아하는 줄 알아? 건물에서 수프의 비밀 등급이 뭐냐고 묻는 사람이 없는 유일한 곳이야.
+
+**YUSUF:** Stufe »Streng geheim, nur für Esser«. Und die Gemüselasagne ist offiziell als Verschlusssache eingestuft, weil man nicht erklären kann, was drin ist.
+> "극비, 먹는 사람 한정" 등급이지. 그리고 채소 라자냐는 안에 뭐가 들었는지 설명할 수 없어서 공식적으로 비밀 문서야.
+
+**HANNA:** Das war fast gut. Iss auf, wir haben in zehn Minuten einen Termin mit der Forensik, und ich möchte vorher noch einmal die Liste der elf durchgehen.
+> 거의 괜찮았어. 다 먹어, 10분 후에 감식반과 약속이 있고 그 전에 11명 명단을 한 번 더 훑고 싶어.
+
+**YUSUF:** Ja, Chefin. Aber ich nehme die Pommes mit, die sind für die Konzentration.
+> 네, 상관님. 하지만 감자튀김은 가져갈게, 집중력용이야.
 
 ## Szene 6 — Hof vor dem Hauptgebäude, Raucherecke · 같은 날 14시
 

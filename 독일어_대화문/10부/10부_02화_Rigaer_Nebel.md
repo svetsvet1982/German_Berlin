@@ -504,6 +504,19 @@
 **HANNA:** Ja, und die Botschaft heißt: Euer Staat spricht mit zwei Zungen. Genau das hat dieses Land schon einmal erlebt, und es weiß, wie weh es tut.
 > 네, 그리고 메시지는 이겁니다. 당신들의 국가는 두 개의 혀로 말한다. 이 나라는 이미 그걸 한 번 겪었고 얼마나 아픈지 압니다.
 
+**ROTH:** Ich schicke die Blätter und Ihre Beobachtungen gleich an unser Labor in Vilnius. Aber vorher möchte ich wissen, ob Sie noch irgendetwas hatten, das Ihnen merkwürdig vorkam, auch wenn es unwichtig scheint.
+> 이 종이들과 당신의 관찰 내용을 곧바로 빌뉴스 실험실에 보낼게요. 하지만 그 전에 사소해 보여도 이상하다고 느낀 게 더 있는지 알고 싶어요.
+
+**HANNA:** Ja, eine Kleinigkeit: In der Fußzeile steht ein Aktenzeichen, das nach dem Muster Ihres Hauses aufgebaut ist, aber die Jahreszahl ist falsch gesetzt. Ein Mitarbeiter hätte das gewusst. Wer es erstellt hat, kennt Ihre Praxis nur aus alten Beispielen.
+> 네, 사소한 점이 하나 있어요. 바닥글에 국장님 부처 양식으로 만든 문서번호가 있는데 연도가 잘못 들어갔어요. 직원이라면 알았을 겁니다. 만든 사람은 이곳 관행을 오래된 예시로만 아는 거예요.
+
+**KALNIŅA:** Das ist genau die Art von Detail, die wir öffentlich machen können, ohne Ermittlungen zu gefährden. Ich bitte meinen Pressesprecher, noch heute eine Erklärung mit diesen Merkmalen zu veröffentlichen.
+> 수사를 위태롭게 하지 않고 공개할 수 있는 바로 그런 세부 사항이군요. 대변인에게 오늘 중으로 이 특징들을 담은 성명을 내라고 하겠습니다.
+
+**HANNA:** Dann tun wir das zusammen. Ich schreibe Ihnen den technischen Teil in einfachen Sätzen, damit auch ein Leser ohne Fachwissen versteht, woran man die Fälschung erkennt.
+> 그럼 함께 하죠. 기술적인 부분은 전문 지식이 없는 독자도 위조를 알아볼 수 있도록 쉬운 문장으로 써 드리겠습니다.
+
+
 ## Schlüsselausdrücke (핵심 표현)
 
 | # | Deutsch | 한국어 |
@@ -524,4 +537,4 @@
 | 14 | etwas auslösen | 무언가를 촉발하다 |
 
 ## 화 끝 한 줄 (Cliffhanger)
-외무부 앞 보도에 흩어진 «이주 명령서» 위에서 한나는 서명란 옆의 숫자 하나를 발견하고, 이것이 소문이 아니라 누군가 오래 준비한 시나리오의 첫 장임을 직감한다.
+외무부 앞 보도에 흩어진 «이주 명령서» 위에서 한나는 위조 서한 바닥글의 어긋난 문서번호를 보며, 이것이 우발적 소문이 아니라 누군가 오래 준비한 시나리오의 첫 장임을 직감한다.
