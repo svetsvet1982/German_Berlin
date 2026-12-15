@@ -89,7 +89,7 @@
 > 물론이죠, 다섯 시 반 직전이에요. 바로 기입할게요.
 
 **HANNA:** Dritter Stock, sagten Sie? Ich nehme lieber die Treppe, wenn es Ihnen recht ist.
-> 삼 층이라고 하셨죠? 괜찮으시다면 계단으로 가고 싶어요.
+> 사 층이라고 하셨죠? 괜찮으시다면 계단으로 가고 싶어요.
 
 **ASSISTENTIN:** Sehr gern. Die Treppe ist allerdings eng und steil. Der Aufzug ist bequemer.
 > 얼마든지요. 다만 계단이 좁고 가팔라서 엘리베이터가 더 편합니다.

@@ -264,8 +264,8 @@
 **HANNA:** Und der Schlüssel war immer bei Ihnen, auch nachts und am Wochenende?
 > 그리고 열쇠는 밤이나 주말에도 항상 당신이 갖고 계셨습니까?
 
-**EBERLE:** Immer. Die Jacke hängt zu Hause neben dem Bett am Haken, das ist eine alte Gewohnheit aus dem Dienst. Ich schlafe schlecht, wenn ich nicht weiß, wo der Schlüssel ist.
-> 항상요. 집에서도 재킷은 침대 옆 옷걸이에 걸어 둡니다. 근무하며 든 오랜 습관이에요. 열쇠가 어디 있는지 모르면 잠이 안 옵니다.
+**EBERLE:** Immer. Die Jacke hängt zu Hause neben dem Bett am Haken, das ist eine alte Gewohnheit aus dem Dienst. Ich schlafe schlecht, wenn ich nicht weiß, wo der Schlüssel ist. Aber einen Durchsuchungsbeschluss haben Sie vermutlich nicht dabei.
+> 항상요. 집에서도 재킷은 침대 옆 옷걸이에 걸어 둡니다. 근무하며 든 오랜 습관이에요. 열쇠가 어디 있는지 모르면 잠이 안 옵니다. 그런데 수색 영장은 아마 가져오지 않으셨겠죠.
 
 **HANNA:** Ich habe keinen, und ich möchte auch keinen. Mir geht es um die Frage, ob jemand anderes Zugang zu Ihrem Schreibtisch hatte.
 > 영장은 없고, 원하지도 않아요. 제 관심은 다른 사람이 당신 책상에 접근할 수 있었는지예요.
@@ -318,7 +318,7 @@
 > 깔끔한 패턴이 때로는 너무 깔끔하다는 말이야. 진짜 만남은 더 허술해. 사람들은 전화 끄는 걸 잊고, 일찍 오고, 늦게 오고. 이건 교과서 예시 같아.
 
 **HANNA:** Dann dürfen wir Eberle nicht vorschnell abschreiben, aber auch nicht vorschnell verurteilen.
-> 그럼 에벌레를 서둘러 제외해서도, 서둘러 단죄해서도 안 되겠네.
+> 그럼 Eberle를 서둘러 제외해서도, 서둘러 단죄해서도 안 되겠네.
 
 **YUSUF:** Genau das schreibe ich in den Zwischenbericht: belastbares Indiz, aber nicht abschließend. Das ist ehrlicher als jede einfache Antwort.
 > 바로 그렇게 중간 보고서에 쓸게. 근거는 탄탄하지만 결론은 아니라고. 어떤 단순한 답보다 그게 더 정직해.
@@ -397,7 +397,7 @@
 > 그럼 가되 혼자는 안 돼. 오스트리아 동료들이 호텔을 확보하고, 나는 하루 뒤에 따라가고, 너는 대화 뒤 두 시간마다 Yusuf에게 연락해.
 
 **HANNA:** Alle zwei Stunden ist machbar. Ich schicke Yusuf nur ein kurzes Codewort, ohne Gespräch, damit nichts auffällt.
-> 두 시간마다라면 가능해요. 눈에 띄지 않게 통화 없이 유수프에게 짧은 암호 단어만 보낼게요.
+> 두 시간마다라면 가능해. 눈에 띄지 않게 통화 없이 Yusuf에게 짧은 암호 단어만 보낼게.
 
 **PAUL:** Ein Codewort genügt. Wenn es ausbleibt, wissen wir sofort, dass etwas nicht stimmt, und dann handeln wir.
 > 암호 단어면 충분해. 그게 끊기면 뭔가 잘못됐다는 걸 바로 알 테고, 그때 우리가 움직이면 돼.
