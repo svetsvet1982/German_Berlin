@@ -45,8 +45,8 @@
 **HANNA:** Dann zur Tagesordnung. Erstens: die Lage nach der Auswertung der Stiftungsunterlagen. Zweitens: unsere Sicherheitsregeln. Drittens: die Reise nach Wien. Yusuf, fass bitte kurz zusammen, was wir über die Lindenhof-Stiftung haben.
 > 그럼 안건입니다. 첫째, 재단 서류 분석 결과로 본 현황. 둘째, 우리의 보안 규칙. 셋째, 빈 출장. 유수프, 린덴호프 재단에 대해 우리가 가진 걸 짧게 정리해 줘.
 
-**YUSUF:** Gern. Die Lindenhof-Stiftung ist 1987 als Privatstiftung ins Wiener Firmenbuch eingetragen worden. Im Vorstand sitzen drei Personen, zwei davon sind Anwälte, und beide Kanzleien tauchen auch in der Zürcher Treuhandkette auf. Das ist entweder ein erstaunlicher Zufall oder eine sehr gut gepflegte Familienfeier.
-> 좋아. 린덴호프 재단은 1987년에 민간재단으로 빈 기업등기부에 등록됐어. 이사회는 세 명인데 그중 둘이 변호사고, 두 법률사무소 모두 취리히 신탁 사슬에도 나와. 엄청난 우연이거나 아주 잘 관리된 가족 모임이겠지.
+**YUSUF:** Gern. Die Lindenhof-Stiftung ist 1994 als Privatstiftung ins Wiener Firmenbuch eingetragen worden. Im Vorstand sitzen drei Personen, zwei davon sind Anwälte, und beide Kanzleien tauchen auch in der Zürcher Treuhandkette auf. Das ist entweder ein erstaunlicher Zufall oder eine sehr gut gepflegte Familienfeier.
+> 좋아. 린덴호프 재단은 1994년에 민간재단으로 빈 기업등기부에 등록됐어. 이사회는 세 명인데 그중 둘이 변호사고, 두 법률사무소 모두 취리히 신탁 사슬에도 나와. 엄청난 우연이거나 아주 잘 관리된 가족 모임이겠지.
 
 **SVEN:** Ich würde es anders sagen: Das Geld läuft im Kreis wie ein Karussell. Es steigt in Zürich ein, fährt eine Runde über Wien und steigt als sauberes Geld wieder aus. Ich zeichne es gern auf, sobald ich die Originalbelege sehe.
 > 저는 이렇게 말하겠습니다. 돈이 회전목마처럼 원을 그려요. 취리히에서 타서 빈에서 한 바퀴 돌고, 깨끗해진 돈으로 내립니다. 원본 증빙을 보면 기꺼이 그려 드리죠.
@@ -63,8 +63,8 @@
 **YUSUF:** Mein Beitrag zur Lage: Die Stiftung hat keine eigene Website, aber ihre Immobilien haben eine. Es gibt eine Hausverwaltung mit Sitz in Wien, und die vermietet Büros an genau die zwei Kanzleien aus dem Vorstand. Das ist praktisch, wenn man sich nicht weit voneinander entfernen will.
 > 제 기여분은 이렇습니다. 재단 자체의 웹사이트는 없지만 재단 소유 부동산에는 있어요. 빈에 본사를 둔 건물관리회사가 있는데, 이사회에 있는 바로 그 두 법률사무소에 사무실을 임대해 줍니다. 서로 멀리 떨어지고 싶지 않을 때 편리한 구조죠.
 
-**LOTTE:** Ich habe dazu eine Anmerkung als Gutachterin. Die Stiftungsurkunde von 1987, die Sie mir gezeigt haben, ist auf Papier gedruckt, das erst 1991 hergestellt wurde. Entweder wurde die Urkunde später neu ausgefertigt, oder jemand hat sie nachträglich zurückdatiert.
-> 감정인으로서 한 가지 덧붙이겠습니다. 보여 주신 1987년 재단 설립 증서는 1991년에야 생산된 종이에 인쇄돼 있습니다. 증서가 나중에 새로 작성됐거나 누군가 소급해서 날짜를 앞당겼다는 뜻입니다.
+**LOTTE:** Ich habe dazu eine Anmerkung als Gutachterin. Die Stiftungsurkunde von 1994, die Sie mir gezeigt haben, ist auf Papier gedruckt, das erst 1999 hergestellt wurde. Entweder wurde die Urkunde später neu ausgefertigt, oder jemand hat sie nachträglich zurückdatiert.
+> 감정인으로서 한 가지 덧붙이겠습니다. 보여 주신 1994년 재단 설립 증서는 1999년에야 생산된 종이에 인쇄돼 있습니다. 증서가 나중에 새로 작성됐거나 누군가 소급해서 날짜를 앞당겼다는 뜻입니다.
 
 **HANNA:** Das notieren wir als offene Frage und klären es in Wien mit Herrn Landau. Gutachten bitte erst, wenn die Originale vorliegen. Eine Vermutung ist in einem Verfahren nichts wert.
 > 그건 미해결 질문으로 적어 두고 빈에서 랜다우 씨와 확인하겠습니다. 감정서는 원본이 있을 때 써 주세요. 소송에서 추측은 아무 가치가 없으니까요.

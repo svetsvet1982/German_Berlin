@@ -38,8 +38,8 @@
 **HANNA:** Nach dem Versand? Wann genau?
 > 발송 후? 정확히 언제?
 
-**YUSUF:** Dienstag, zweiundzwanzig Uhr dreizehn, zwei Tage nach dem Verteilen. Auf dieser Version wurden drei Zellen kopiert, und zwar in eine neue Datei, die einen halben Tag später in einem Wiener Postfach auftauchte. Das sehe ich an der Dokument-ID, die in der Wiener Memo-Datei eingebettet ist.
-> 화요일 22시 13분, 배포 이틀 뒤야. 이 판본에서 셀 세 개가 새 파일로 복사됐고, 그 파일이 반나절 뒤 빈의 한 메일함에 나타났어. 빈 메모 파일에 내장된 문서 ID로 알 수 있어.
+**YUSUF:** Dienstag, zweiundzwanzig Uhr dreizehn, einen Tag nach dem Verteilen. Auf dieser Version wurden drei Zellen kopiert, und zwar in eine neue Datei, die wenige Stunden später in einem Wiener Postfach auftauchte. Das sehe ich an der Dokument-ID, die in der Wiener Memo-Datei eingebettet ist.
+> 화요일 22시 13분, 배포 하루 뒤야. 이 판본에서 셀 세 개가 새 파일로 복사됐고, 그 파일이 몇 시간 뒤 빈의 한 메일함에 나타났어. 빈 메모 파일에 내장된 문서 ID로 알 수 있어.
 
 **HANNA:** Dieselbe Minute, in der die Wanze zu senden begann.
 > 도청기가 송신을 시작한 바로 그 분이네.
@@ -56,8 +56,8 @@
 **HANNA:** Der Notar. Er ist also wieder irgendwo im Spiel. Gibt es noch etwas, Yusuf?
 > 공증인이네. 그가 또 어딘가에서 얽혀 있군. 더 있어, 유수프?
 
-**YUSUF:** Das Labor hat den Kassenschlüssel aus Svens Bund untersucht. Im Schlüsselbart sind Spuren von Abdruckwachs. Jemand hat eine Form davon genommen, nachdem die Sicherungskarte verfallen war.
-> 연구소에서 스벤의 열쇠고리에 있던 금전함 열쇠를 조사했어. 열쇠 홈에 틀 뜨는 왁스 흔적이 있어. 누군가 보안 카드 효력이 끝난 뒤에 본을 떴다는 뜻이야.
+**YUSUF:** Das Labor hat den Kassenschlüssel aus Svens Bund untersucht. Im Schlüsselbart sind Spuren von Abdruckwachs. Jemand hat einen Abdruck davon genommen und damit die Sicherungskarte umgangen.
+> 연구소에서 스벤의 열쇠고리에 있던 금전함 열쇠를 조사했어. 열쇠 홈에 틀 뜨는 왁스 흔적이 있어. 누군가 본을 떠서 보안 카드를 우회했다는 뜻이야.
 
 **HANNA:** Und Lottes Schlüssel?
 > 로테의 열쇠는?
@@ -74,7 +74,7 @@
 **HANNA:** Danke. Das ist sauber gearbeitet. Dann habe ich jetzt Zeitstempel, ein Zugriffsprotokoll, Wachsspuren und eine Kennung. Das ist mehr als ein Verdacht, aber ich will es noch auf einer Wand sehen.
 > 고마워. 깔끔하게 했네. 그럼 이제 타임스탬프, 접근 로그, 왁스 흔적, 식별 정보가 있어. 의심 이상이지만 아직 벽에 붙여서 보고 싶어.
 
-## Szene 2 — Büro des Analysechefs, BND-Zentrale · 화요일 vormittags
+## Szene 2 — Büro des Analysechefs, BND-Zentrale · 화요일 오전
 
 **HANNA:** Konrad, Judith, Paul, ich möchte euch eine Kette zeigen. Jedes Glied für sich lässt sich erklären, aber zusammen ergeben sie ein Gesamtbild. Dürfen wir das Whiteboard hier benutzen?
 > 콘라트, 주디트, 파울, 사슬 하나를 보여 드리고 싶어요. 고리 하나하나는 설명이 되지만 합치면 전체 그림이 나와요. 여기 화이트보드를 써도 될까요?
@@ -94,8 +94,8 @@
 **JUDITH:** Das ist ein Indiz, noch kein Beleg. Fahren Sie bitte fort, Frau Becker, aber nennen Sie mir bei jedem Punkt, ob es eine plausible harmlose Erklärung gibt.
 > 정황이지 아직 증거는 아닙니다. 계속하세요, 베커 씨. 다만 각 항목마다 무해한 설명이 가능한지도 말씀해 주세요.
 
-**HANNA:** Gern. Drittens: Bei der Verfolgung durch die Sicherheitsfirma am vierten Tag war Sven der Einzige, der nicht beschattet wurde. Die harmlose Erklärung: Er war neu und fiel nicht auf. Die weniger harmlose: Er wusste, dass er nicht verfolgt wird, weil er die Verfolger kannte.
-> 좋아요. 셋째, 경호업체에 의한 미행에서 스벤만 미행당하지 않았어요. 무해한 설명은 신입이라 눈에 띄지 않았다는 거고, 덜 무해한 설명은 미행자를 알았기에 미행당하지 않는다는 걸 알았다는 거죠.
+**HANNA:** Gern. Drittens: Bei der Verfolgung durch die Sicherheitsfirma in Berlin war Sven der Einzige, der nicht beschattet wurde. Die harmlose Erklärung: Er war neu und fiel nicht auf. Die weniger harmlose: Er wusste, dass er nicht verfolgt wird, weil er die Verfolger kannte.
+> 좋아요. 셋째, 베를린에서 경호업체가 미행했을 때 스벤만 미행당하지 않았어요. 무해한 설명은 신입이라 눈에 띄지 않았다는 거고, 덜 무해한 설명은 미행자를 알았기에 미행당하지 않는다는 걸 알았다는 거죠.
 
 **KONRAD:** Hm. Weiter.
 > 흠. 계속해.
@@ -121,8 +121,11 @@
 **HANNA:** Achtens: die Wanze. Der Zugang zum Kassenschrank, der Schlüssel mit den Wachsspuren und die Sendezeiten, die auf die Minute mit seinen Speicherzeiten übereinstimmen. Jeder Punkt hat eine harmlose Erklärung, aber zusammen gibt es keine, die ich mir ohne Zufallsrechnung vorstellen kann.
 > 여덟째, 도청기예요. 금전함 접근, 왁스 흔적이 있는 열쇠, 그리고 그의 저장 시각과 분 단위로 일치하는 송신 시각. 항목마다 무해한 설명이 있지만, 합치면 우연 계산 없이는 상상할 수 있는 설명이 없어요.
 
-**JUDITH:** Das sehe ich auch so. Die einzelnen Indizien verdichten sich zu einem dringenden Tatverdacht. Ich beantrage beim Ermittlungsrichter des Bundesgerichtshofs einen Haftbefehl, wegen Unterstützung einer kriminellen Vereinigung und der Verletzung der Vertraulichkeit des Wortes.
-> 저도 그렇게 봅니다. 개별 정황이 응축되어 긴급한 범죄 혐의가 됩니다. 연방대법원 수사판사에게 범죄조직 지원과 비공개 발언의 비밀 침해 혐의로 구속영장을 청구하겠습니다.
+**YUSUF:** Ich habe außerdem die Zahlen selbst geprüft. Die Wahrscheinlichkeit, dass die Sendezeiten und die Speicherzeiten dreimal hintereinander auf dieselbe Minute fallen, liegt bei eins zu mehreren Millionen. Das ist keine Statistik mehr, das ist eine Unterschrift.
+> 숫자도 직접 검증했어요. 송신 시각과 저장 시각이 세 번 연속 같은 분에 떨어질 확률은 수백만 분의 일이에요. 이건 통계가 아니라 서명이죠.
+
+**JUDITH:** Eine hübsche Formulierung, Herr Demir, aber im Vermerk formuliere ich nüchterner. Das sehe ich auch so: Die einzelnen Indizien verdichten sich zu einem dringenden Tatverdacht. Ich beantrage beim Ermittlungsrichter des Bundesgerichtshofs einen Haftbefehl, wegen Unterstützung einer kriminellen Vereinigung und der Verletzung der Vertraulichkeit des Wortes.
+> 멋진 표현이지만 메모에는 더 건조하게 쓰겠습니다. 저도 그렇게 봅니다. 개별 정황이 응축되어 긴급한 범죄 혐의가 됩니다. 연방대법원 수사판사에게 범죄조직 지원과 비공개 발언의 비밀 침해 혐의로 구속영장을 청구하겠습니다.
 
 **KONRAD:** Gut. Ich möchte die Festnahme so organisieren, dass niemand verletzt wird und möglichst wenig Aufsehen entsteht. Hanna, hat er einen Anlass, morgen früh in die Sicherheitswohnung zu kommen?
 > 좋아. 아무도 다치지 않고 최대한 소란 없이 체포가 이뤄지도록 조직하고 싶다. 한나, 그가 내일 아침 안전가옥에 올 구실이 있나?
@@ -133,7 +136,7 @@
 **KONRAD:** Dann machen wir es dort. Judith, Sie sind mit dem Haftbefehl dabei, Hartmann übernimmt die Absprache mit den Kollegen vom Zugriff, und ich bleibe bei Hanna im Raum. Er soll ein vertrautes Gesicht sehen.
 > 그럼 거기서 하자. 주디트 씨는 영장을 들고 함께하시고, 하르트만 씨는 체포조 동료들과 조율하세요. 나는 한나와 같은 방에 있겠다. 그가 익숙한 얼굴을 보게 해야 해.
 
-## Szene 3 — Büro der Bundesanwaltschaft · 화요일 nachmittags
+## Szene 3 — Büro der Bundesanwaltschaft · 화요일 오후
 
 **JUDITH:** Frau Becker, ein Wort unter vier Augen. Der Ermittlungsrichter hat den Haftbefehl erlassen, soeben per Boten. Ich habe alle Indizien, die Kette der Beweismittel und die Siegelprotokolle beigefügt.
 > 베커 씨, 둘이서 한 마디. 수사판사가 구속영장을 발부했습니다, 방금 인편으로 왔어요. 모든 정황, 증거 보관 기록, 봉인 조서를 첨부했습니다.
@@ -150,7 +153,42 @@
 **JUDITH:** Das ist typisch für Menschen, die gut erklären können. Man lacht und merkt zu spät, dass sie von sich selbst gesprochen haben. Aber Sie haben nicht zu spät gemerkt, Frau Becker, Sie haben genau rechtzeitig gemerkt.
 > 설명을 잘하는 사람들의 전형적인 모습이에요. 웃다가 그들이 자기 이야기를 했다는 걸 너무 늦게 깨닫죠. 하지만 베커 씨는 너무 늦지 않았어요, 딱 제때 알아차렸어요.
 
-## Szene 4 — Sicherheitswohnung Lichtenberg, vor dem Besprechungsraum · 수요일 8:45
+## Szene 4 — U-Bahn Linie U2, Richtung Pankow · 화요일 저녁
+
+**RENATE:** Hanna, störe ich? Ich höre Geräusche im Hintergrund, bist du unterwegs?
+> 한나, 방해되니? 뒤에서 소리가 들리는데, 이동 중이야?
+
+**HANNA:** Ich sitze in der U2, Mama, gerade am Alexanderplatz. Es ist voll, aber ich habe einen Platz am Fenster bekommen. Wie war dein Tag? Was sagt das Knie?
+> 엄마, U2 타고 있어요, 막 알렉산더플라츠를 지났어요. 사람은 많지만 창가 자리를 잡았어요. 오늘 어땠어요? 무릎은 어때요?
+
+**RENATE:** Die Salbe hilft, und die Tabletten vertrage ich auch. Ich wollte nur fragen, ob du morgen Abend zum Essen kommst. Ich habe Lust, Bratkartoffeln zu machen, wie früher.
+> 연고가 효과 있고 알약도 잘 받는구나. 내일 저녁에 밥 먹으러 올 수 있는지 물어보려고 했어. 옛날처럼 볶은 감자를 하고 싶구나.
+
+**HANNA:** Morgen ist ein schwieriger Tag, aber ich komme. Ich bringe die Kartoffeln mit, dann musst du nicht schleppen.
+> 내일은 힘든 날이지만 갈게요. 감자는 제가 사 갈게요, 그러면 엄마가 안 들고 와도 돼요.
+
+**RENATE:** Das ist lieb. Bring auch Eier und ein Stück Butter mit, wenn du dran denkst. Aber nicht das Teure, das für Gäste.
+> 고맙구나. 생각나면 계란이랑 버터도 한 덩이 사 와라. 손님용 비싼 건 말고.
+
+**HANNA:** Mache ich. Ich schreibe es mir gleich auf: Kartoffeln, Eier, Butter. Sonst vergesse ich es im Büro.
+> 그럴게요. 바로 적어 둘게요. 감자, 계란, 버터. 안 그러면 사무실에서 잊어버려요.
+
+**FAHRGAST:** Entschuldigen Sie, ist dieser Platz neben Ihnen noch frei? Ich muss zwei Stationen stehen, wenn nicht.
+> 실례합니다, 옆자리 비어 있나요? 아니면 두 정거장을 서서 가야 해서요.
+
+**HANNA:** Ja, bitte, nehmen Sie Platz. Mama, ich muss gleich aufhören, ich muss an der Schönhauser Allee umsteigen. Bis morgen, ja?
+> 네, 앉으세요. 엄마, 곧 끊어야 해요, 쇤하우저 알레에서 갈아타야 해서요. 내일 봐요, 알겠죠?
+
+**RENATE:** Bis morgen, mein Kind. Und iss heute Abend etwas Richtiges, hörst du? Nicht nur Kaffee und Kekse.
+> 내일 보자, 얘야. 오늘 밤엔 제대로 된 걸 먹어라, 알겠니? 커피와 과자만 말고.
+
+**FAHRGAST:** Eine fürsorgliche Mutter. Meine ruft auch jeden Abend an, und ich beschwere mich jedes Mal, bis sie einmal nicht anruft.
+> 자상하신 어머님이네요. 우리 엄마도 매일 저녁 전화하는데 매번 불평하다가 한 번 안 하시면 그때야 알게 돼요.
+
+**HANNA:** Ja, so geht es mir auch. Man merkt erst, wie viel man bekommt, wenn man weiß, dass man es verlieren könnte.
+> 네, 저도 그래요. 잃을 수도 있다는 걸 알아야 비로소 얼마나 받고 있는지 알게 되죠.
+
+## Szene 5 — Sicherheitswohnung Lichtenberg, vor dem Besprechungsraum · 수요일 8:45
 
 **KONRAD:** Alles in Position? Das Zugriffsteam steht im Treppenhaus, zwei Beamte im Nebenraum, einer an der Hintertür. Hanna, du bleibst am Tisch und lässt ihn zuerst reden.
 > 전부 위치에 있나? 체포조는 계단통에, 요원 둘은 옆방에, 한 명은 뒷문에 있다. 한나, 너는 탁자에 앉아서 그가 먼저 말하게 둬라.
@@ -164,7 +202,7 @@
 **KONRAD:** Gut. Wir gehen jetzt in unsere Positionen. Hanna, ein Satz noch: Du musst ihn nicht überzeugen, du musst nur dabei sein.
 > 좋아. 이제 각자 위치로. 한나, 한 마디만 더. 그를 설득할 필요는 없어, 그냥 거기 있기만 하면 돼.
 
-## Szene 5 — Besprechungsraum der Sicherheitswohnung · 수요일 9 Uhr
+## Szene 6 — Besprechungsraum der Sicherheitswohnung · 수요일 9시
 
 **SVEN:** Guten Morgen, Hanna, guten Morgen, Herr Weiß, wie schön, dass Sie auch da sind. Ich habe meinen Aktenordner dabei, mit Register, Sie wissen ja, wie ich bin. Ich dachte, wir machen die Schlüsselübergabe offiziell, mit Unterschrift.
 > 좋은 아침, 한나, 좋은 아침입니다, 바이스 부장님, 함께 계셔서 반갑네요. 색인이 달린 서류철을 가져왔어요, 제 성격 아시잖아요. 열쇠 인계를 서명으로 정식으로 하려고 했죠.
@@ -184,8 +222,8 @@
 **SVEN:** Ich verstehe. Dürfte ich den Haftbefehl sehen? Als Buchhalter lese ich gern, was ich unterschreibe, selbst wenn es andere unterschreiben.
 > 알겠습니다. 영장을 봐도 될까요? 회계사로서 제가 서명하는 건 읽는 걸 좋아해요, 다른 사람이 서명한 것이라도.
 
-**JUDITH:** Hier ist er. Ich belehre Sie zudem: Sie haben das Recht zu schweigen. Alles, was Sie sagen, kann gegen Sie verwendet werden. Sie haben das Recht, jederzeit einen Verteidiger Ihrer Wahl zu befragen.
-> 여기 있습니다. 아울러 고지합니다. 당신은 진술하지 않을 권리가 있습니다. 하는 모든 말은 불리하게 사용될 수 있습니다. 언제든 자신이 선택한 변호인과 상담할 권리가 있습니다.
+**JUDITH:** Hier ist er. Ich belehre Sie zudem: Sie haben das Recht zu schweigen. Alles, was Sie sagen, kann gegen Sie verwendet werden. Sie haben das Recht, jederzeit einen Verteidiger Ihrer Wahl zu Rate zu ziehen.
+> 여기 있습니다. 아울러 고지합니다. 당신은 진술하지 않을 권리가 있습니다. 하는 모든 말은 불리하게 사용될 수 있습니다. 언제든 자신이 선택한 변호인의 조력을 받을 권리가 있습니다.
 
 **SVEN:** Danke. Ich mache von meinem Schweigerecht Gebrauch, jedenfalls vorläufig. Aber erlauben Sie mir einen kleinen Kommentar zur Methode, der Rest ist ja ohnehin Ihre Bühne.
 > 감사합니다. 진술거부권을 행사하겠습니다, 적어도 당분간은요. 하지만 방법에 대한 짧은 논평은 허락해 주세요, 나머지는 어차피 당신들의 무대니까.
@@ -196,11 +234,11 @@
 **SVEN:** Es ist ein Kompliment, Herr Weiß. Die Kette, die Hanna aufgebaut hat, ist hervorragend, ich hätte sie nicht besser konstruieren können. Der Fehler liegt in meinem Plan: Ich habe angenommen, dass niemand die Minute der Wanze mit dem Speicherzeitpunkt vergleicht. Das war nachlässig. Die Rechnung hat gestimmt, nur die Annahme nicht.
 > 칭찬입니다, 바이스 부장님. 한나가 세운 사슬은 훌륭해요, 저라도 이보다 낫게 짜진 못했을 겁니다. 제 계획의 결함은 아무도 도청기의 분과 저장 시각을 비교하지 않으리라고 가정했다는 거예요. 부주의했죠. 계산은 맞았는데 가정이 틀렸어요.
 
-**HANNA:** Warum Tomáš? Er hat dir nichts getan.
-> 왜 토마시였어? 그는 너에게 아무것도 안 했어.
+**HANNA:** Warum Tomáš? Er hat Ihnen nichts getan.
+> 왜 토마시였습니까? 그는 당신에게 아무것도 안 했습니다.
 
-**SVEN:** Weil er plausibel war, Hanna. Ein Anwalt aus einer früheren Kanzlei, ein Spötter, ein Mann, dem man so etwas zutraut. Ich wollte Zeit gewinnen, mehr nicht. Ich hätte ihn nicht ruiniert. Ein Alibi hatte er ja, ich habe es nur nicht gewusst.
-> 그럴듯했으니까, 한나. 옛 사무소 출신 변호사, 조롱꾼, 그런 일을 할 만하다고 믿어지는 사람. 시간을 벌고 싶었을 뿐이야. 그를 망치려던 건 아니었어. 알리바이가 있었는데 내가 몰랐을 뿐이지.
+**SVEN:** Weil er plausibel war, Frau Becker. Ein Anwalt aus einer früheren Kanzlei, ein Spötter, ein Mann, dem man so etwas zutraut. Ich wollte Zeit gewinnen, mehr nicht. Ich hätte ihn nicht ruiniert. Ein Alibi hatte er ja, ich habe es nur nicht gewusst.
+> 그럴듯했으니까요, 베커 씨. 옛 사무소 출신 변호사, 조롱꾼, 그런 일을 할 만하다고 믿어지는 사람. 시간을 벌고 싶었을 뿐이에요. 그를 망치려던 건 아니었어요. 알리바이가 있었는데 제가 몰랐을 뿐이죠.
 
 **PAUL:** Herr Albrecht, für wen haben Sie gearbeitet? Für den Notar?
 > 알브레히트 씨, 누구를 위해 일했습니까? 공증인을 위해서요?
@@ -208,11 +246,23 @@
 **SVEN:** Das sage ich nicht, Herr Hartmann, und ich weiß, dass Sie das nicht überrascht. Es gibt Menschen, die man verrät, und Menschen, die man nur ungern enttäuscht. Der Notar gehört zur zweiten Sorte.
 > 말 안 합니다, 하르트만 씨. 놀라시지 않을 걸 압니다. 배신하는 사람이 있고 마지못해 실망시키는 사람이 있죠. 공증인은 두 번째 부류예요.
 
-**HANNA:** Und die anderen sechs? Du hast mit uns gegessen, mit uns gestritten, hast Tomáš auf dem Bahnsteig die Tasche getragen.
-> 그리고 나머지 여섯 명은? 우리와 밥을 먹고 다투고, 승강장에서 토마시의 가방도 들어 줬잖아.
+**HANNA:** Und die anderen sechs? Sie haben mit uns gegessen, mit uns gestritten, Sie haben Tomáš auf dem Bahnsteig die Tasche getragen.
+> 그리고 나머지 여섯 명은요? 우리와 밥을 먹고 다투고, 승강장에서 토마시의 가방도 들어 주셨잖아요.
 
 **SVEN:** Ich mochte sie alle, auf meine Art. Das hat nichts mit meiner Arbeit zu tun. Und sagen Sie Frau Brenner, dass ihr Satz stimmt: Man muss genau hinsehen. Sie hat mich als Einzige beim Wort genommen.
 > 모두 나름대로 좋아했어요. 그건 제 일과 아무 관계가 없죠. 그리고 브레너 박사님께 전해 주세요, 그분의 말이 맞다고. 자세히 봐야 한다고요. 제 말을 곧이곧대로 받아들인 건 그분뿐이었어요.
+
+**JUDITH:** Herr Albrecht, Sie haben in Wien von neunzehnhundertachtundneunzig bis zweitausendeins gelebt. Dafür gibt es keine Belege. Möchten Sie dazu etwas erklären, oder gilt Ihr Schweigerecht auch hier?
+> 알브레히트 씨, 당신은 1998년부터 2001년까지 빈에서 살았습니다. 그 기간의 증빙은 없습니다. 설명하시겠습니까, 아니면 여기서도 진술거부권을 쓰시겠습니까?
+
+**SVEN:** Es gilt auch hier, Frau Maier, aber ich sage Ihnen etwas ohne Gewähr: In Wien habe ich gelernt, wie man Geld wandern lässt, ohne dass es Spuren hinterlässt. Wenn die Belege durch Wasser verloren gegangen sind, dann war das kein Zufall, aber auch nicht mein Verdienst.
+> 여기서도 유효하죠, 마이어 검사님, 다만 보증 없이 하나 말씀드리죠. 빈에서 저는 돈을 흔적 없이 이동시키는 법을 배웠습니다. 증빙이 침수로 사라졌다면 우연은 아니지만 제 공도 아닙니다.
+
+**PAUL:** Das heißt, jemand hat nachträglich für Sie aufgeräumt.
+> 그러니까 누군가 사후에 당신을 위해 정리해 줬다는 뜻이군요.
+
+**SVEN:** Ich habe nichts gesagt, Herr Hartmann. Ich habe nur gerechnet, und Sie können das gern nachrechnen.
+> 저는 아무 말도 안 했어요, 하르트만 씨. 계산만 했고, 원하시면 직접 검산하세요.
 
 **JUDITH:** Herr Albrecht, ich möchte Sie bitten, Ihre Taschen zu leeren und die Schlüssel, das Telefon und den Laptop auf den Tisch zu legen. Die Beamten nehmen Sie anschließend in Gewahrsam.
 > 알브레히트 씨, 주머니를 비우고 열쇠, 휴대폰, 노트북을 탁자에 올려 주십시오. 그 뒤 요원들이 당신을 구금합니다.
@@ -223,8 +273,8 @@
 **KONRAD:** Danke. Die Beamten warten vor der Tür. Ich begleite Sie hinaus.
 > 감사합니다. 요원들이 문 앞에서 기다립니다. 제가 밖까지 모시겠습니다.
 
-**SVEN:** Einen Moment noch, Herr Weiß. Hanna, ich möchte dir noch etwas sagen. Du hast sieben Leute gesammelt, und das war gut, wirklich gut. Aber den, der die Nummer vierundvierzig einundsiebzig Schrägstrich achtundsechzig zuerst benutzt hat, findest du nicht in diesem Raum. Er sitzt in Schwerin.
-> 잠깐만요, 바이스 부장님. 한나, 한 마디 더. 너는 일곱 명을 모았고 그건 좋았어, 정말 좋았어. 하지만 4471/68 번호를 가장 먼저 쓴 사람은 이 방에서 못 찾아. 그는 슈베린에 앉아 있어.
+**SVEN:** Einen Moment noch, Herr Weiß. Frau Becker, ich möchte Ihnen noch etwas sagen. Sie haben sieben Leute gesammelt, und das war gut, wirklich gut. Aber den, der die Nummer vierundvierzig einundsiebzig Schrägstrich achtundsechzig zuerst benutzt hat, finden Sie nicht in diesem Raum. Er sitzt in Schwerin.
+> 잠깐만요, 바이스 부장님. 베커 씨, 한 마디 더 드리죠. 당신은 일곱 명을 모았고 그건 좋았어요, 정말 좋았어요. 하지만 4471/68 번호를 가장 먼저 쓴 사람은 이 방에서 못 찾습니다. 그는 슈베린에 앉아 있어요.
 
 **HANNA:** Schwerin?
 > 슈베린이라고?
@@ -232,7 +282,7 @@
 **SVEN:** Fragen Sie Ihre Mutter nach Schwerin, Frau Becker. Sie wird wissen, was ich meine.
 > 어머님께 슈베린에 대해 물어보세요, 베커 씨. 제가 무슨 뜻인지 아실 겁니다.
 
-## Szene 6 — Hinterhof der Sicherheitswohnung · 수요일 10 Uhr
+## Szene 7 — Hinterhof der Sicherheitswohnung · 수요일 10시
 
 **KONRAD:** Du bist blass, Hanna. Komm, hier am Fenster ist es ruhig. Setz dich auf die Treppe, Zeit haben wir.
 > 얼굴이 창백하다, 한나. 이리 와, 창가가 조용해. 계단에 앉아라, 시간은 있어.
@@ -258,10 +308,10 @@
 **HANNA:** Und die Septett-Tabelle? Ich muss sie anpassen.
 > 그럼 셉텟 표는요? 고쳐야 해요.
 
-**KONRAD:** Mach das heute Abend im Büro. Und streich seinen Namen bitte nicht aus, bevor der Haftbefehl vollstreckt ist. Papier darf nie schneller sein als das Recht.
-> 오늘 저녁 사무실에서 해라. 그리고 영장 집행이 끝나기 전에는 그의 이름을 지우지 마. 서류가 법보다 빠르면 안 된다.
+**KONRAD:** Mach das heute Nachmittag im Büro. Und streich seinen Namen bitte nicht aus, bevor der Haftbefehl vollstreckt ist. Papier darf nie schneller sein als das Recht.
+> 오늘 오후 사무실에서 해라. 그리고 영장 집행이 끝나기 전에는 그의 이름을 지우지 마. 서류가 법보다 빠르면 안 된다.
 
-## Szene 7 — Besprechungsraum der BND-Zentrale · 수요일 Nachmittag
+## Szene 8 — Besprechungsraum der BND-Zentrale · 수요일 오후
 
 **YUSUF:** Hanna, du siehst aus, als hättest du eine Beerdigung hinter dir. Ich habe uns Tee besorgt und einen Berliner mit Pflaumenmus, den man nur im Notfall essen darf.
 > 한나, 장례식에 다녀온 얼굴이야. 차랑 자두잼 든 도넛 하나 사 왔어, 비상시에만 먹는 거.
@@ -287,7 +337,25 @@
 **HANNA:** Ja. Ich will sie nichts fragen, ich will einfach mit ihr essen. Wenn ich das schaffe, ist es ein kleiner Sieg.
 > 응. 아무것도 묻고 싶지 않아, 그냥 같이 먹고 싶어. 그게 된다면 작은 승리야.
 
-## Szene 8 — Supermarkt in Pankow · 수요일 am Abend
+**YUSUF:** Und was ist mit Lotte, Efraim und den beiden in Prag? Sollen wir ihnen die Wahrheit heute noch sagen?
+> 로테, 에프라임, 그리고 프라하의 두 사람은요? 오늘 안에 사실을 알려야 할까?
+
+**HANNA:** Ja, aber persönlich und auf der verschlüsselten Leitung, nicht in einem Chat. Lotte soll es von mir hören, bevor sie es erraten muss. Sie hat es verdient.
+> 응, 하지만 채팅이 아니라 직접 암호화 회선으로. 로테가 짐작하기 전에 나한테서 들어야 해. 그럴 자격이 있어.
+
+**YUSUF:** Und Tomáš? Er hat gesagt, er bleibt Schiedsrichter. Ich finde, er hat sich die erste Nachricht verdient.
+> 토마시는? 자기는 심판으로 남겠다고 했잖아. 첫 번째 소식을 받을 자격이 있다고 생각해.
+
+**HANNA:** Er bekommt sie zuerst, mit einem Satz: «Sie haben recht gehabt, und wir haben es spät gesehen.» Das ist mehr, als ich ihm schulde, und weniger, als er verdient.
+> 그가 제일 먼저 받을 거야. 한 문장으로. "당신 말이 맞았고 우리가 늦게 알아봤습니다." 내가 빚진 것보다 많고, 그가 받을 자격보다 적어.
+
+**YUSUF:** Wann soll ich die Leitungen schalten?
+> 회선은 언제 연결할까?
+
+**HANNA:** Morgen früh um acht, nach einer Nacht, in der ich nichts mehr entscheiden muss. Danke, Yusuf. Ohne dich hätte ich die Minute nie gesehen.
+> 내일 아침 여덟 시에, 더는 아무것도 결정하지 않아도 되는 밤을 보낸 뒤에. 고마워, 유수프. 네가 없었다면 그 분을 못 봤을 거야.
+
+## Szene 9 — Supermarkt in Pankow · 수요일 저녁
 
 **KASSIERERIN:** Guten Abend. Haben Sie Ihre Kundenkarte dabei? Dann bekommen Sie Punkte auf den Einkauf.
 > 안녕하세요. 멤버십 카드 가져오셨어요? 있으시면 구매 금액에 포인트가 쌓여요.
@@ -316,7 +384,7 @@
 **KASSIERERIN:** Danke, Ihnen auch. Und Vorsicht mit den Eiern, die sind ganz oben in der Tüte.
 > 감사합니다, 손님도요. 그리고 계란 조심하세요, 봉투 맨 위에 있어요.
 
-## Szene 9 — Küche der Wohnung in Pankow · 수요일 Abend
+## Szene 10 — Küche der Wohnung in Pankow · 수요일 저녁
 
 **RENATE:** Da bist du ja, Kind. Ich habe schon die Zwiebeln geschnitten, aber ich weine wie ein Wasserfall. Willst du die Kartoffeln übernehmen?
 > 왔구나, 얘야. 양파는 벌써 썰었는데 폭포처럼 눈물이 나. 감자는 네가 맡을래?
@@ -386,15 +454,15 @@
 | 5 | einen Haftbefehl erlassen | 구속영장을 발부하다 |
 | 6 | vorläufig festgenommen werden | 임시로 체포되다 |
 | 7 | das Schweigerecht | 진술거부권(묵비권) |
-| 8 | von seinem Recht Gebrauch machen | 권리를 행사하다 |
+| 8 | von seinem Schweigerecht Gebrauch machen | 진술거부권을 행사하다 |
 | 9 | in Gewahrsam nehmen | 구금하다 |
 | 10 | eine kriminelle Vereinigung unterstützen | 범죄조직을 지원하다 |
-| 11 | sich zu einem Gesamtbild verdichten | 전체 그림으로 응축되다 |
-| 12 | eine Kette von Indizien | 정황 증거의 사슬 |
+| 11 | sich zu einem dringenden Tatverdacht verdichten | 긴급한 혐의로 응축되다 |
+| 12 | eine Kette aufbauen | 증거의 사슬을 쌓다 |
 | 13 | die Vertraulichkeit des Wortes verletzen | 비공개 발언의 비밀을 침해하다 |
 | 14 | die Kundenkarte | 멤버십 카드 |
-| 15 | den Kassenbon ausdrucken | 영수증을 인쇄하다 |
-| 16 | Bratkartoffeln mit Spiegelei | 계란 프라이를 얹은 볶은 감자 |
+| 15 | der Kassenbon | 계산 영수증 |
+| 16 | Kartoffeln in Scheiben schneiden | 감자를 얇게 썰다 |
 
 ## 화 끝 한 줄 (Cliffhanger)
 Renate는 «슈베린»이라는 단어에 포크를 내려놓고, 3부의 가스관이 지나가는 도시에서 누가 자신을 기다렸는지 이야기하겠다고 한다.
