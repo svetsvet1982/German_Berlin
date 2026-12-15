@@ -35,8 +35,8 @@
 **HANNA:** Dann ist das unsere Vergleichsbasis. Bevor wir die Zahlen lesen, möchte ich verstehen, wie sie gebaut sind. Zeig mir bitte die erste Seite des Ausdrucks.
 > 그럼 그게 우리 대조 기준이네. 숫자를 읽기 전에 어떻게 짜여 있는지 이해하고 싶어. 출력물 첫 장을 보여 줘.
 
-**YUSUF:** Hier, ich habe sie schon auf die große Tafel gelegt. Es gibt in jeder Zeile drei Spalten, und das Schema bleibt auf allen sieben Seiten dasselbe.
-> 여기, 벌써 큰 화이트보드에 올려놨어. 모든 줄에 열이 세 개고, 일곱 장 전부 같은 형식이야.
+**YUSUF:** Hier, ich habe sie schon auf die große Tafel gelegt. Es gibt in jeder Zeile drei Spalten, und das Schema bleibt auf allen drei Seiten dasselbe.
+> 여기, 벌써 큰 화이트보드에 올려놨어. 모든 줄에 열이 세 개고, 세 장 전부 같은 형식이야.
 
 **HANNA:** Gut, dann gehen wir Spalte für Spalte vor und halten jede Auffälligkeit sofort fest, damit wir später nichts rekonstruieren müssen.
 > 좋아, 그럼 열마다 차례로 보면서 눈에 띄는 점은 바로바로 적어 두자. 나중에 뭔가를 복원해야 하는 일이 없게.

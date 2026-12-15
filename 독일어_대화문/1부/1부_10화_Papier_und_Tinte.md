@@ -38,8 +38,8 @@
 **HANNA:** Ja, ich habe es vor der Abreise fotografiert und heute Morgen noch einmal kontrolliert. Es ist unversehrt, und die Nummer stimmt mit dem Protokoll überein.
 > 네, 출발 전에 사진을 찍어 두었고 오늘 아침에 다시 확인했어요. 온전하고, 번호도 조서와 일치해요.
 
-**KONRAD:** Dann lass mich sehen, was uns Zürich beschert hat. Sieben Seiten, drei Spalten, und kein einziger Name. Das sieht nach Kontoauszug aus, nur dass niemand sein Konto kennt.
-> 그럼 취리히가 우리에게 뭘 안겨 줬는지 보자. 일곱 장, 세 개의 열, 이름은 하나도 없고. 계좌 내역서 같은데, 아무도 자기 계좌를 모르는 셈이군.
+**KONRAD:** Dann lass mich sehen, was uns Zürich beschert hat. Drei Seiten, drei Spalten, und kein einziger Name. Das sieht nach Kontoauszug aus, nur dass niemand sein Konto kennt.
+> 그럼 취리히가 우리에게 뭘 안겨 줬는지 보자. 세 장, 세 개의 열, 이름은 하나도 없고. 계좌 내역서 같은데, 아무도 자기 계좌를 모르는 셈이군.
 
 **HANNA:** Dazu kommt eine handschriftliche Überschrift auf der ersten Seite. Dr. Pohl hat die Mappe geöffnet, durchgeblättert und wieder hingelegt, als wäre es Wochenendlektüre.
 > 첫 장에는 손으로 쓴 제목도 있어요. 폴 박사는 폴더를 열고 훑어보고 다시 내려놓았어요. 주말 독서라도 하듯이요.
