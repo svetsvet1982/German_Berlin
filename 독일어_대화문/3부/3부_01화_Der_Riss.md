@@ -5,7 +5,7 @@
 - 난이도: B1–B2 (일상 A2–B1 30% / 업무 B1–B2 50% / 전문 B2–C1 20%)
 - 첩보 기술: 보안 신원 재검증 면담 (Sicherheitsüberprüfung)
 - 일상 대화 장면: Szene 5 (판코브 빵집에서 어머니 Renate와 아침 빵 주문, 주말 약속 잡기)
-- 이전 화 요약: — (3부 첫 화. 2부 끝에서 수사팀 7명 중 1명이 코르도네 연락책으로 드러나 팀을 떠났고, 팀은 흔들리고 있다.)
+- 이전 화 요약: — (3부 첫 화. 2부 끝에서 수사팀 7명 중 1명, 금융 추적가 Sven Albrecht가 코르도네 연락책으로 드러나 팀을 떠났고, 팀은 흔들리고 있다.)
 - 다음 화 후크: 열람 기록의 수신 도메인이 슈베린의 «Stiftung Klimaschutz Nord» 소유로 밝혀진다.
 
 ## 등장인물
@@ -18,8 +18,8 @@
 
 ## Szene 1 — Besprechungsraum · BND 본부 회의실, 월요일 아침
 
-**KONRAD:** Guten Morgen zusammen. Ich weiß, dass keiner von uns gut geschlafen hat, und ich will deshalb nicht um den heißen Brei herumreden. Unser Kollege ist seit Freitag nicht mehr Teil dieser Gruppe, und wir müssen jetzt klären, was das für uns alle bedeutet.
-> 모두 좋은 아침입니다. 우리 중 누구도 잘 자지 못했다는 걸 알고, 그래서 빙빙 돌려 말하지 않겠습니다. 우리 동료는 금요일부터 이 그룹의 일원이 아니고, 이제 그것이 우리 모두에게 무엇을 뜻하는지 분명히 해야 합니다.
+**KONRAD:** Guten Morgen zusammen. Ich weiß, dass keiner von uns gut geschlafen hat, und ich will deshalb nicht um den heißen Brei herumreden. Sven ist seit Freitag nicht mehr Teil dieser Gruppe, und wir müssen jetzt klären, was das für uns alle bedeutet.
+> 모두 좋은 아침입니다. 우리 중 누구도 잘 자지 못했다는 걸 알고, 그래서 빙빙 돌려 말하지 않겠습니다. Sven은 금요일부터 이 그룹의 일원이 아니고, 이제 그것이 우리 모두에게 무엇을 뜻하는지 분명히 해야 합니다.
 
 **HANNA:** Dann sagen Sie bitte auch gleich, wie viele wir noch sind. Auf dem Papier sehe ich sechs Namen, aber ich möchte wissen, wer diese Liste zusammengestellt hat.
 > 그렇다면 지금 우리가 몇 명인지도 바로 말씀해 주십시오. 서류상으로는 이름이 여섯 개 보이는데, 이 명단을 누가 작성했는지 알고 싶습니다.
@@ -167,8 +167,8 @@
 **KONRAD:** Das hoffe ich. Sie haben Zugriff auf alle internen Systeme der Gruppe. Gab es in den letzten Wochen Momente, in denen jemand Sie gebeten hat, Zugriffsrechte zu erweitern oder Protokolle nicht aufzuheben?
 > 그러길 바랍니다. 당신은 그룹의 모든 내부 시스템에 접근 권한이 있습니다. 최근 몇 주 사이 누군가 접근 권한을 넓혀 달라거나 로그를 보관하지 말아 달라고 요청한 순간이 있었습니까?
 
-**YUSUF:** Ja, einmal. Unser ehemaliger Kollege hat mich um Schreibrechte auf dem gemeinsamen Laufwerk gebeten, weil er angeblich Berichte schneller ablegen wollte. Ich habe es abgelehnt, weil das Need-to-know-Prinzip dagegen sprach.
-> 네, 한 번 있었습니다. 전 동료가 보고서를 더 빨리 저장하고 싶다면서 공유 드라이브 쓰기 권한을 요청했어요. 알 필요 원칙에 어긋나서 거절했습니다.
+**YUSUF:** Ja, einmal. Sven hat mich um Schreibrechte auf dem gemeinsamen Laufwerk gebeten, weil er angeblich Berichte schneller ablegen wollte. Ich habe es abgelehnt, weil das Need-to-know-Prinzip dagegen sprach.
+> 네, 한 번 있었습니다. Sven이 보고서를 더 빨리 저장하고 싶다면서 공유 드라이브 쓰기 권한을 요청했어요. 알 필요 원칙에 어긋나서 거절했습니다.
 
 **HANNA:** Wann war das genau, und gibt es dafür einen schriftlichen Vorgang? Ich möchte das sauber ins Protokoll übernehmen.
 > 그게 정확히 언제였고 서면 기록이 있습니까? 조서에 깔끔하게 옮기고 싶어서요.
@@ -287,8 +287,8 @@
 **PAUL:** Beides, fürchte ich. Auf einem der Geräte gab es in den letzten drei Monaten Zugriffe auf Unterlagen zur Ostsee-Verbindungsleitung II, und die gehören gar nicht zu unserem Auftrag. Ich würde sie nach Namen und Zeitpunkt sortieren, aber das macht lieber Yusuf.
 > 둘 다일 것 같아. 기기 하나에서 최근 석 달간 발트해 연결관 II 관련 문서 열람이 있었는데, 그건 우리 임무에 속하지 않아. 이름과 시각별로 정리하고 싶지만 그건 유수프가 하는 게 낫겠어.
 
-**HANNA:** Das Gerät gehörte unserem ehemaligen Kollegen, nehme ich an. Dann hat er sich schon vor der Enttarnung dafür interessiert.
-> 그 기기는 우리 전 동료의 것이겠죠. 그럼 정체가 드러나기 전부터 이 건에 관심이 있었던 거네요.
+**HANNA:** Das Gerät gehörte Sven, nehme ich an. Dann hat er sich schon vor der Enttarnung dafür interessiert.
+> 그 기기는 Sven의 것이겠죠. 그럼 정체가 드러나기 전부터 이 건에 관심이 있었던 거네요.
 
 **PAUL:** Wahrscheinlich, aber ich will nichts behaupten, was ich nicht belegen kann. Es gibt noch eine zweite Spur, nämlich Zugriffe von einem Laptop, der offiziell seit einem Monat im Tresor liegt.
 > 아마도, 하지만 증명할 수 없는 건 주장하고 싶지 않아. 두 번째 단서도 있는데, 공식적으로 한 달째 금고에 있는 노트북에서의 접근이야.
@@ -326,8 +326,8 @@
 **YUSUF:** Hier, die roten Zeilen sind Zugriffe auf Dokumente mit dem Kürzel OVL II. Insgesamt sind es siebenundvierzig Öffnungen in neun Wochen, überwiegend nachts oder an Wochenenden.
 > 여기, 붉은 줄이 OVL II 약칭이 붙은 문서 접근이야. 9주 동안 총 47번 열었고, 대부분 밤이나 주말이야.
 
-**HANNA:** Nachts und am Wochenende, wenn niemand im Büro ist. Das passt zu jemandem, der nicht gesehen werden wollte, aber nicht unbedingt zu unserem Maulwurf.
-> 밤이랑 주말, 사무실에 아무도 없을 때네. 눈에 띄고 싶지 않았던 사람 같지만, 반드시 우리 두더지는 아닐 수도 있어.
+**HANNA:** Nachts und am Wochenende, wenn niemand im Büro ist. Das passt zu jemandem, der nicht gesehen werden wollte, aber nicht unbedingt zu Sven, unserem Maulwurf.
+> 밤이랑 주말, 사무실에 아무도 없을 때네. 눈에 띄고 싶지 않았던 사람 같지만, 반드시 우리 두더지 Sven은 아닐 수도 있어.
 
 **YUSUF:** Das habe ich auch gedacht. Deshalb habe ich die Benutzerkennung geprüft, und sie gehört zu einem Dienstkonto, das wir für Gäste eingerichtet hatten. Es gab eigentlich keinen Grund, es noch offen zu lassen.
 > 나도 그렇게 생각했어. 그래서 사용자 ID를 확인했는데, 우리가 손님용으로 만든 서비스 계정이더라. 아직 열려 있을 이유가 사실 없었는데.
@@ -353,8 +353,8 @@
 **HANNA:** Nimm dir zehn, und trink etwas dabei. Ich gehe inzwischen zu Konrad und sage ihm, dass wir eine Spur haben.
 > 10분 써, 그리고 뭐라도 마셔. 그동안 나는 콘라트에게 가서 단서가 있다고 말할게.
 
-**YUSUF:** Ich habe außerdem die Metadaten der PDF-Dateien ausgelesen. Als Autor steht jedes Mal derselbe Name drin, der nicht zu uns passt und nicht zu unserem Kollegen.
-> PDF 파일의 메타데이터도 읽어 봤어. 작성자 칸에는 매번 같은 이름이 있는데, 우리하고도 우리 전 동료하고도 맞지 않아.
+**YUSUF:** Ich habe außerdem die Metadaten der PDF-Dateien ausgelesen. Als Autor steht jedes Mal derselbe Name drin, der nicht zu uns passt und nicht zu Sven.
+> PDF 파일의 메타데이터도 읽어 봤어. 작성자 칸에는 매번 같은 이름이 있는데, 우리하고도 Sven하고도 맞지 않아.
 
 **HANNA:** Dann ist das entweder ein Tarnname oder jemand, der die Dokumente schon vorher bearbeitet hat. Schreib beides auf, und markiere es als offene Frage.
 > 그럼 가명이거나 이미 앞서서 문서를 가공한 사람이겠네. 둘 다 적고 미해결 질문으로 표시해 둬.
