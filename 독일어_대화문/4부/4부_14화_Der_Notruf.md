@@ -157,7 +157,7 @@
 > 저도 예전에 자주 했고, 진심은 드물었던 문장입니다. 그래도 말씀을 믿어 보겠습니다.
 
 **HANNA:** Ich möchte außerdem etwas Praktisches regeln. Ich gebe Ihnen eine Nummer, die Sie nur im Notfall wählen, und zwei Sätze, mit denen Sie sich melden.
-> 실용적인 것도 정해 두고 싶어요. 비상시에만 거실 번호 하나와, 거기서 쓰실 문장 두 개를 드리겠습니다.
+> 실용적인 것도 정해 두고 싶어요. 비상시에만 걸 전화번호 하나와, 그때 쓰실 문장 두 개를 드리겠습니다.
 
 **TESSMER:** Sie sind pedantisch, Frau Becker, wie Ihre Mutter. Sie fragt immer nach Quittungen, wenn sie etwas verleiht.
 > 베커 씨는 어머니를 닮아 꼼꼼하시군요. 뭘 빌려 줄 때마다 영수증부터 묻는 분이니까요.
@@ -288,7 +288,7 @@
 
 ## Szene 7 — Parkplatz und Telefon · 주차장, 오후 5시
 
-**YUSUF:** Ich habe jedes Wort gehört, und ich sage es nur ungern: Du hast Zehn Minuten gebraucht, bis er sein Preisschild gezeigt hat, genau wie ich gewettet habe. Du zahlst die Kaffees.
+**YUSUF:** Ich habe jedes Wort gehört, und ich sage es nur ungern: Du hast zehn Minuten gebraucht, bis er sein Preisschild gezeigt hat, genau wie ich gewettet habe. Du zahlst die Kaffees.
 > 한마디도 빠짐없이 들었고, 말하기 싫지만 그가 가격표를 내보이기까지 딱 10분 걸렸어, 내가 내기한 대로. 커피는 네가 내.
 
 **HANNA:** Er hat nicht Geld verlangt, sondern eine Gegenleistung, und das zählt nicht ganz. Aber gut, ich zahle, weil ich dir die Pointe gönne.
@@ -323,8 +323,8 @@
 **HANNA:** Hallo, Mama. Warum hast du nicht angerufen? Ich hätte dir den Ersatzschlüssel gebracht, den du mir letzten Monat gegeben hast.
 > 안녕, 엄마. 왜 전화 안 했어? 지난달에 엄마가 준 여분 열쇠를 가져다줬을 텐데.
 
-**RENATE:** Weil ich dich nicht stören wollte. Ich habe gehört, du standest gestern im Gericht. Konrad hat mich angerufen und gesagt, es sei alles gut gegangen.
-> 방해하고 싶지 않았거든. 어제 법정에 섰다더구나. 콘라트가 전화해서 다 잘 됐다고 하더라.
+**RENATE:** Weil ich dich nicht stören wollte. Ich habe gehört, du standest gestern im Gericht. Ich habe Konrad angerufen, und er sagte, es sei alles gut gegangen.
+> 방해하고 싶지 않았거든. 어제 법정에 섰다더구나. 콘라트에게 전화했더니 다 잘 됐다고 하더라.
 
 **HANNA:** Es ist gut gegangen. Lass uns hineingehen, ich habe Hunger, und ich habe auf dem Weg Kartoffeln und Quark gekauft.
 > 잘 끝났어. 들어가자, 배고프고 오는 길에 감자랑 크바르를 샀어.
@@ -408,8 +408,8 @@
 **YUSUF:** Hanna, es ist einundzwanzig Uhr fünf. Der Ersatzort ist leer, und das Gerät hat gerade eine Verbindung aufgebaut, nur eine Sekunde. Ich spiele dir die Aufzeichnung vor.
 > 한나, 21시 5분이야. 대체 장소는 비어 있고, 기기가 방금 1초 동안 접속했어. 녹음을 들려줄게.
 
-**TESSMER:** Ich möchte meine Brille abholen. Nein, ich meine, mein Zug nach Rügen fällt aus. Man hat die Tür.
-> 안경을 찾으러 왔습니다. 아니, 뤼겐행 기차가 취소됐어요. 누가 문을...
+**TESSMER:** Ich möchte meine Brille abholen. Nein, ich meine, mein Zug nach Rügen fällt aus. Es steht jemand an der Tür.
+> 안경을 찾으러 왔습니다. 아니, 뤼겐행 기차가 취소됐어요. 누군가 문 앞에...
 
 **HANNA:** Er hat beide Sätze gemischt, das heißt, er stand unter Druck. Und dann bricht es ab. Wo kam das Signal her?
 > 두 문장을 섞었어, 압박을 받고 있었다는 뜻이야. 그리고 끊겼어. 신호는 어디서 왔지?

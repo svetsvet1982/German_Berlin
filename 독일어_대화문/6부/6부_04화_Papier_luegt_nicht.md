@@ -146,6 +146,12 @@
 **INES:** Jeder Vorgang bekam erst eine Registriernummer, dann den Eingangsvermerk, dann die Bearbeitung und zuletzt den Verteiler. Wenn jemand das Blatt nachträglich zusammengebastelt hat, sitzen die Vermerke oft in der falschen Reihenfolge oder mit falschem Abstand.
 > 모든 사안은 먼저 등록 번호, 그다음 접수 기록, 처리, 마지막으로 배포처를 받았어. 누가 나중에 종이를 짜깁기했다면 기록이 틀린 순서나 어긋난 간격으로 있는 경우가 많지.
 
+**NADINE:** Ich halte das Blatt so, dass meine Finger nicht ins Bild kommen. Tobias, sag Bescheid, wenn du den Weißabgleich gemacht hast, dann lasse ich los.
+> 내 손가락이 화면에 안 들어오게 종이를 잡고 있을게. 토비아스, 화이트 밸런스 끝나면 말해 줘, 그때 놓을게.
+
+**FOTOGRAF:** Gleich, einen Moment noch. Die Graukarte liegt, die Lampen sind eingestellt, jetzt kann es losgehen.
+> 곧 돼요, 잠깐만요. 회색 카드를 놓았고 램프도 맞췄으니 이제 시작할 수 있어요.
+
 **FOTOGRAF:** So, das Blatt liegt, die Lampen stehen. Ich mache jetzt die Übersichtsaufnahme, dann die Details, und alles kommt in Originaldateien mit den Rohdaten.
 > 자, 종이를 놓았고 램프도 세웠어요. 지금 전체 사진을 찍고 그다음 세부를 찍을게요, 전부 원본 파일에 로우 데이터로 저장하고요.
 

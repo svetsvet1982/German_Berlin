@@ -320,7 +320,7 @@
 **NADINE:** Dann bist du die Einzige hier. Bis bald, Johanna.
 > 그럼 여기서 너뿐이겠네. 곧 또 봐, 요한나.
 
-## Szene 8 — Eine Nachricht von Judith · 박람회장 출구 앞 벤치, 저녁
+## Szene 8 — Noch einmal Judith · 박람회장 출구 앞 벤치, 저녁(전화)
 
 **JUDITH:** Ich habe dir die kurze Zusammenfassung unseres Gesprächs von heute Morgen als Prüfvermerk geschickt. Bitte lies sie, bevor du in die Bar gehst.
 > 오늘 아침 통화 내용을 점검 메모로 짧게 보냈어. 바에 가기 전에 읽어 줘.

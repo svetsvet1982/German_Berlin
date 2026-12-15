@@ -36,6 +36,18 @@
 **YUSUF:** Die Prepaid-Nummer läuft über einen deutschen Anbieter, registriert auf einen Namen, der nicht existiert. Mehr dazu, wenn ich mit dem Provider gesprochen habe. Das dauert, weil Judith erst einen Beschluss braucht.
 > 선불 번호는 독일 통신사 소속이고 존재하지 않는 이름으로 등록돼 있어. 통신사와 얘기한 뒤에 더 알려 줄게. 유디트가 먼저 결정문을 받아야 해서 시간이 걸려.
 
+**HANNA:** Hat Konrad sich eigentlich schon gemeldet? Er wollte wissen, ob ich in Warschau gut untergekommen bin, und ich habe ihn nur kurz über das Hotel informiert.
+> 콘라트는 벌써 연락했어? 바르샤바에서 잘 묵고 있는지 알고 싶어 했는데 난 호텔 얘기만 짧게 알려 줬거든.
+
+**YUSUF:** Er hat heute früh angerufen und gesagt, du sollst dich melden, wenn irgendetwas ist, egal wie spät. Er klang wie ein Vater, der sich ein bisschen zu viele Gedanken macht, aber das ist ja seine Art.
+> 오늘 아침 일찍 전화해서 무슨 일이든 있으면 아무리 늦어도 연락하라고 했어. 걱정이 좀 많은 아버지 같은 말투였는데, 원래 그 사람 방식이잖아.
+
+**HANNA:** Das stimmt, und ich bin ihm dafür dankbar. Sag ihm bitte, dass es mir gut geht und dass das Wetter hier kälter ist, als ich dachte.
+> 맞아, 고맙게 생각해. 나는 잘 지내고 여기 날씨가 생각보다 춥다고 전해 줘.
+
+**YUSUF:** Mache ich. Und wenn du mal wieder ein Museum findest, schick mir ein Foto von etwas Schönem. Bei uns im Keller sieht man den ganzen Tag nur Bildschirme.
+> 그럴게. 박물관 가게 되면 예쁜 것 사진 하나 보내 줘. 우리 지하실에서는 하루 종일 화면만 보거든.
+
 **HANNA:** Verstanden. Ich gehe jetzt frühstücken, auch wenn ich schon gegessen habe, und dann mache ich einen Spaziergang. Bis später!
 > 알겠어. 이제 아침 먹으러 가, 이미 먹었지만. 그다음에 산책할 거야. 이따 봐!
 
@@ -65,6 +77,15 @@
 **HÄNDLERIN:** Das macht zusammen achtzehn Złoty fünfzig. Soll ich alles in eine Tüte packen, oder haben Sie einen Beutel dabei?
 > 합쳐서 18즈워티 50그로시예요. 전부 봉지에 담아 드릴까요, 아니면 장바구니 가져오셨어요?
 
+**WRONA:** Das ist ein guter Preis für einen Käse aus den Bergen. Frag sie, ob sie auch Quark hat, den bekommt man nur an wenigen Ständen so frisch.
+> 산에서 온 치즈치고 가격이 좋아. 퀴르크도 있는지 물어봐, 이렇게 신선한 건 몇 군데에서만 팔아.
+
+**HANNA:** Haben Sie auch frischen Quark? Ich würde gern ein Päckchen mitnehmen, wenn er heute gemacht wurde.
+> 신선한 퀴르크도 있나요? 오늘 만든 거라면 한 팩 가져가고 싶어요.
+
+**HÄNDLERIN:** Der ist von heute früh, noch ganz weich. Ein Päckchen kostet vier Złoty, dann sind wir zusammen bei zweiundzwanzig fünfzig.
+> 오늘 아침 거라서 아직 아주 부드러워요. 한 팩에 4즈워티고, 그럼 전부 22즈워티 50그로시예요.
+
 **HANNA:** Eine Tüte bitte, ich komme gerade aus dem Hotel. Hier sind zwanzig Złoty, den Rest können Sie behalten.
 > 봉지 부탁해요, 호텔에서 막 나왔거든요. 20즈워티 여기 있어요, 잔돈은 가지세요.
 
@@ -92,6 +113,18 @@
 **HANNA:** Die Ersatzzeit ist neunzehn Uhr vierzig. Das Abbruchzeichen ist ein blauer Schal an der Parkbank, dann darf ich nichts anrühren und muss sofort gehen, ohne stehen zu bleiben.
 > 대체 시간은 19시 40분이야. 중단 신호는 공원 벤치의 파란 목도리고, 그러면 아무것도 건드리지 말고 서지 않고 곧바로 떠나야 해.
 
+**HANNA:** Was ist, wenn der Stein nicht lose ist oder jemand den Hohlraum schon benutzt hat? Er schreibt, dass er den Platz seit Jahren kennt.
+> 돌이 헐겁지 않거나 누가 이미 그 빈 공간을 쓰고 있으면 어쩌지? 그는 그 자리를 몇 년 전부터 안다고 썼어.
+
+**WRONA:** Dann gibt es ein zweites Versteck, eine Mauer am Wasser, aber er will es nur im Notfall nennen. Ich glaube, er hat sich das gut überlegt und nichts dem Zufall überlassen.
+> 그러면 두 번째 은닉처가 있어, 물가 담장인데 비상시에만 알려 주겠대. 내 생각엔 그가 잘 숙고했고 우연에 맡긴 게 없어.
+
+**HANNA:** Ich bewundere diese Ruhe. Ich bin gleichzeitig nervös und neugierig, aber ich weiß, dass das genau die Mischung ist, bei der man Fehler macht.
+> 그 침착함이 존경스러워. 난 긴장되면서 호기심도 나는데, 그게 바로 실수하기 쉬운 조합이라는 걸 알아.
+
+**WRONA:** Dann atmest du tief durch und trinkst ein Glas Wasser, bevor du in den Park gehst. So habe ich es vor meiner ersten Verhandlung auch gemacht, und es hat immer geholfen.
+> 그럼 공원에 가기 전에 숨을 깊이 쉬고 물 한 잔 마셔. 나도 첫 공판 전에 그렇게 했고 늘 도움이 됐어.
+
 ## Szene 3 — Altstadt, Telefonat im Gehen · 구시가, 걸으며 하는 통화
 
 **YUSUF:** Hanna, ich habe etwas zu dem Büro «Historische Beratung Nordost». Es ist im Handelsregister von Rostock eingetragen, aber mit der Adresse eines Postfachservice. Die Geschäftsführerin ist eine Frau, die auch bei elf anderen Firmen im Register steht.
@@ -114,6 +147,12 @@
 
 **YUSUF:** Mache ich schon, mit Hash und Protokoll. Sag mal, ist es dir recht, wenn ich Judith informiere, dass wir die Verbindung zur Stiftung jetzt aus öffentlichen Quellen belegen können?
 > 이미 하고 있어, 해시값과 기록까지. 그런데 이제 재단과의 연결을 공개 출처로 입증할 수 있다고 유디트에게 알려도 괜찮지?
+
+**YUSUF:** Außerdem habe ich noch etwas Nettes: Die Treuhand-GmbH hat dieselbe Telefonnummer wie das Büro einer Kanzlei in Berlin-Mitte. Ich lasse prüfen, ob dort ein Anwalt als Bevollmächtigter eingetragen ist.
+> 그리고 괜찮은 소식이 하나 더 있어. 신탁 유한회사가 베를린 미테에 있는 한 법률사무소와 같은 전화번호를 써. 거기서 변호사가 대리인으로 등재돼 있는지 확인하게 할게.
+
+**HANNA:** Das wäre ein weiterer Mosaikstein. Aber speichere erst einmal alles sauber ab, denn ich will später niemandem erklären müssen, warum ein Screenshot fehlt.
+> 또 하나의 모자이크 조각이 되겠네. 하지만 일단 전부 깔끔하게 저장해 줘, 나중에 스크린샷이 왜 없냐고 누구에게 설명하고 싶지 않아.
 
 **HANNA:** Ja, bitte. Und sag ihr, dass ich später noch Dokumente bekomme, über die ich noch nicht sprechen kann. Mehr dazu in den nächsten Tagen.
 > 응, 부탁해. 그리고 아직 말할 수 없는 문서도 나중에 받는다고 전해 줘. 자세한 건 며칠 안에.
@@ -190,6 +229,18 @@
 
 **WRONA:** Genau. Er war in den Achtzigern Verbindungsoffizier und hat Listen gesehen, die er nie vergessen konnte. Dass er sie jetzt weitergibt, ist für ihn schon ein Schritt, den er jahrelang nicht gehen wollte.
 > 맞아. 80년대에 연락장교였고 평생 잊지 못한 목록들을 봤어. 지금 그걸 넘기는 것만으로도 그에겐 오랫동안 가고 싶지 않았던 걸음이야.
+
+**WRONA:** Noch etwas, Hanna. Wenn du den Sockel anfasst, benutze Handschuhe aus dünnem Leder und keine Wollhandschuhe, sonst bleiben Fasern an dem Stein hängen.
+> 한 가지 더, 한나. 받침을 만질 때는 털장갑 말고 얇은 가죽 장갑을 써, 안 그러면 돌에 섬유가 남아.
+
+**HANNA:** Ich habe zwei Paar dabei, ein dünnes für den Stein und ein normales für den Weg. Danach stecke ich die dünnen in die Tasche und trage sie nicht weiter.
+> 두 켤레 가져왔어, 얇은 건 돌 만질 때 쓰고 평소 건 길 걸을 때 쓸 거야. 그 뒤엔 얇은 건 주머니에 넣고 더는 안 낄게.
+
+**WRONA:** Sehr gut. Ich zahle jetzt, und du gehst eine Viertelstunde vor mir. Wir nehmen nicht denselben Weg, damit niemand uns als Paar wahrnimmt.
+> 아주 좋아. 이제 계산할게, 너는 15분 먼저 가. 같은 길로 가지 않아서 아무도 우리를 한 쌍으로 보지 않게.
+
+**HANNA:** Dann bis später, und danke, dass du das mit mir durchgehst. Es ist kein Wunder, dass die Staatsanwaltschaft in Warschau so gut über dich redet.
+> 그럼 이따 봐, 같이 점검해 줘서 고마워. 바르샤바 검찰에서 너를 그렇게 좋게 말하는 게 이상하지 않네.
 
 ## Szene 6 — Łazienki-Park, erste Möglichkeit · 와지엔키 공원, 첫 번째 시도
 
@@ -342,6 +393,18 @@
 
 **WRONA:** Einverstanden, ich schreibe ein Übergabeprotokoll und unterschreibe es mit dir. Aber vorher noch ein Schluck Tee, du siehst aus, als hättest du seit Stunden nichts getrunken.
 > 동의해, 인계 조서를 쓰고 같이 서명하자. 하지만 먼저 차 한 모금 마셔, 몇 시간째 아무것도 안 마신 얼굴이야.
+
+**HANNA:** Dann verwahre es gut, bitte. Ich gehe davon aus, dass jemand weiß, dass ich es habe, und es wird unruhig werden, sobald wir den Namen Tessmer weitergeben.
+> 그럼 잘 보관해 줘. 내가 그걸 갖고 있다는 걸 누군가 안다고 보고, 테스머 이름을 넘기는 순간 시끄러워질 거야.
+
+**WRONA:** Der Safe in meinem Büro hat einen Zahlencode und eine Kamera. Zusätzlich schicke ich eine beglaubigte Abschrift an Frau Maier, damit es zwei Kopien an zwei Orten gibt.
+> 내 사무실 금고에는 숫자 암호와 카메라가 있어. 추가로 마이어 씨에게 인증 필사본을 보내서 두 곳에 두 부가 있게 할게.
+
+**HANNA:** Das beruhigt mich. Jetzt trinke ich noch eine Tasse Tee, und dann sehen wir weiter. Ich habe heute mehr Straßenbahn gefahren als in meinem ganzen Leben.
+> 안심되네. 차를 한 잔 더 마시고 그다음에 보자. 오늘 내 평생 탄 것보다 트램을 더 많이 탔어.
+
+**WRONA:** Das war notwendig, und es hat sich gelohnt. Wenn du willst, mache ich dir noch ein Brot mit Quark, der Käse vom Markt ist ja noch da.
+> 필요한 일이었고 보람 있었어. 원하면 퀴르크 바른 빵도 만들어 줄게, 시장 치즈도 아직 있잖아.
 
 ## Szene 10 — Straße vor Wronas Haus, Abend · 브로나의 집 앞 거리, 저녁
 

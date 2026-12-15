@@ -359,7 +359,7 @@
 **YUSUF:** Dann sind wir uns einig: Misstrauen mit Manieren. Prost mit dem Ayran, und lass uns auf die Nacht anstoßen, in der wir endlich schlafen.
 > 그럼 합의했네. 예의 있는 불신. 아이란으로 건배하자, 드디어 잠드는 밤을 위해서.
 
-## Szene 10 — Judiths Büro, per Telefon · früher Morgen, ein Anruf von Clara
+## Szene 10 — Hannas Büro, per Telefon · früher Morgen, ein Anruf von Clara
 
 **CLARA:** Guten Morgen, Frau Becker. Entschuldigen Sie die frühe Störung, aber Ihre Kollegin Frau Maier hat mir ihre Durchwahl gegeben für den Fall, dass ich etwas Wichtiges hätte.
 > 좋은 아침이에요, 베커 씨. 이른 시간에 방해해서 죄송해요. 하지만 동료이신 마이어 씨가 중요한 게 생기면 쓰라고 직통번호를 알려 줬어요.

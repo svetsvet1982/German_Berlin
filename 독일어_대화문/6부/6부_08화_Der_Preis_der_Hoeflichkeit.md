@@ -49,6 +49,15 @@
 **HANNA:** Nein danke, nur den Kaffee. Ich muss gleich einen Stapel Papier prüfen, und davon werde ich schon satt.
 > 아니요, 커피만 주세요. 곧 서류 더미를 검토해야 하는데, 그것만으로도 배가 부르거든요.
 
+**MITARBEITER:** Wie Sie wünschen. Ihr Cappuccino kommt sofort, und das Wasser stelle ich Ihnen dazu. Möchten Sie die Zeitung von heute lesen, sie liegt auf Deutsch und auf Englisch aus?
+> 원하시는 대로 하겠습니다. 카푸치노는 바로 나가고 물도 같이 놓아 드릴게요. 오늘 신문 읽으시겠어요? 독일어판과 영어판이 비치되어 있습니다.
+
+**HANNA:** Die englische Ausgabe bitte, ich möchte die Wirtschaftsseite überfliegen. Und könnten Sie mir sagen, bis wann das Business Center heute geöffnet hat?
+> 영어판으로 주세요, 경제면을 훑어보고 싶어서요. 그리고 비즈니스 센터가 오늘 몇 시까지 여는지도 알려 주시겠어요?
+
+**MITARBEITER:** Es hat rund um die Uhr geöffnet, aber nach zweiundzwanzig Uhr müssen Sie sich an der Rezeption anmelden. Das ist eine Vorschrift aus Sicherheitsgründen.
+> 24시간 열려 있지만 밤 10시 이후에는 프런트에 등록하셔야 합니다. 보안상의 규정입니다.
+
 ## Szene 2 — Business Center des Hotels · 호텔 비즈니스 센터, 이른 오전
 
 **MITARBEITER:** Guten Morgen, Madame Lehner. Die Herren haben den Rechner Nummer drei reserviert, und der Drucker steht dahinten, falls Sie ihn benutzen möchten.
@@ -87,6 +96,18 @@
 **HANNA:** Nein danke, den Ausdruck brauche ich nicht. Ich möchte die Datei in Ruhe auf meinem eigenen Gerät lesen, wo ich Anmerkungen machen kann.
 > 아니요, 인쇄는 필요 없어요. 제 기기에서 주석을 달 수 있도록 차분히 읽고 싶거든요.
 
+**REHM:** Wie du willst. Aber trödle nicht, um zehn Uhr kommt der Wagen, und das Amt wartet nicht auf Perfektionisten.
+> 좋을 대로 해. 하지만 지체하진 마, 10시에 차가 오고 조달청은 완벽주의자를 기다려 주지 않아.
+
+**HANNA:** Ich bin rechtzeitig fertig. Könnten Sie mir bitte noch bestätigen, dass ich den Stick nach dem Gegenlesen nicht zurückgeben muss, sondern vernichten darf?
+> 시간에 맞춰 끝낼게요. 대조해서 읽은 뒤에 메모리를 돌려드릴 필요 없이 폐기해도 된다고 확인해 주시겠어요?
+
+**REHM:** Von mir aus kannst du ihn in die Wüste werfen. Hauptsache, die Mappe liegt pünktlich auf dem Tisch von dem Herrn, der sie bekommen soll.
+> 난 사막에 던져도 상관없어. 자료철이 받아야 할 양반의 책상에 제때 놓이기만 하면 돼.
+
+**MITARBEITER:** Madame, wenn Sie später noch drucken möchten, melden Sie sich bitte an der Rezeption. Das Business Center ist bis Mitternacht geöffnet.
+> 마담, 나중에 인쇄가 필요하시면 프런트에 알려 주세요. 비즈니스 센터는 자정까지 열려 있습니다.
+
 ## Szene 3 — Hotelzimmer, vierter Stock · 호텔 객실, 오전
 
 **HANNA:** Yusuf, ich habe beide Dateien auf dem sauberen Rechner. Die Version 3 von gestern Abend und die Endfassung von heute Morgen, und ich schicke dir beide über den verschlüsselten Kanal.
@@ -122,8 +143,8 @@
 **HANNA:** Dann sag mir, was du siehst. Ich schreibe mit und vermerke die Uhrzeiten in deiner Zeitzone und in meiner.
 > 그럼 뭐가 보이는지 말해 줘. 내가 받아 적으면서 네 시간대와 내 시간대로 시각을 같이 기록할게.
 
-**YUSUF:** Die Version 3 wurde vorgestern um 21.40 Uhr deutscher Zeit erstellt, Autor ist Kesslers Assistentin. Die Endfassung wurde heute Nacht um 2.14 Uhr deutscher Zeit zuletzt gespeichert, und zwar von einem Benutzer mit dem Kürzel ahallmann.
-> 3판은 그저께 독일 시간 21시 40분에 만들어졌고 작성자는 케슬러의 비서야. 최종본은 오늘 밤 독일 시간 2시 14분에 마지막으로 저장됐는데, 사용자 약칭이 ahallmann이야.
+**YUSUF:** Die Version 3 wurde gestern um 21.40 Uhr deutscher Zeit erstellt, Autor ist Kesslers Assistentin. Die Endfassung wurde heute Nacht um 2.14 Uhr deutscher Zeit zuletzt gespeichert, und zwar von einem Benutzer mit dem Kürzel ahallmann.
+> 3판은 어제 독일 시간 21시 40분에 만들어졌고 작성자는 케슬러의 비서야. 최종본은 오늘 밤 독일 시간 2시 14분에 마지막으로 저장됐는데, 사용자 약칭이 ahallmann이야.
 
 **HANNA:** Hallmann, das ist der Name des Stiftungsanwalts aus der Kanzlei des Notars. Wenn er um zwei Uhr nachts an einer Angebotsmappe arbeitet, dann ist er nicht nur ein Berater für Stiftungsrecht.
 > 할만, 공증인 로펌의 재단 담당 변호사 이름이야. 새벽 2시에 입찰 자료철을 손본다면 재단법만 다루는 자문가가 아니라는 뜻이지.
@@ -142,6 +163,21 @@
 
 **YUSUF:** Das mache ich. Ich lege ein Protokoll an, in dem die Prüfsummen, die Zeitstempel und die Namen der Tools stehen, und dann kann Judith entscheiden, wie wir es verwenden.
 > 내가 할게. 체크섬, 타임스탬프, 도구 이름을 담은 기록서를 만들어 두면 주디트가 그걸 어떻게 쓸지 결정할 수 있어.
+
+**HANNA:** Judith wird fragen, ob die Dateien vor Gericht überhaupt verwertbar sind. Ich habe sie ja nicht auf dem offiziellen Weg bekommen, sondern von Rehm selbst.
+> 주디트는 이 파일들이 법정에서 쓸 수 있는지 물을 거야. 공식 경로가 아니라 렘에게서 직접 받았으니까.
+
+**YUSUF:** Das ist ein Punkt für sie, nicht für uns. Aber ich halte fest, dass du die Datei freiwillig und offen von ihm erhalten hast, und das steht schwarz auf weiß im Protokoll.
+> 그건 우리가 아니라 그 사람이 판단할 부분이야. 다만 네가 그에게서 파일을 자발적이고 공개적으로 받았다는 사실은 기록서에 분명히 적어 둘게.
+
+**HANNA:** Gut. Hast du auch Hinweise, ob jemand versucht hat, die Datei nachträglich zu manipulieren, etwa durch ein anderes Erstellungsdatum?
+> 좋아. 누군가 나중에 생성 날짜 같은 걸 바꿔서 파일을 조작하려 했다는 흔적은 있어?
+
+**YUSUF:** Die internen Zeitangaben und die Dateisystemzeiten passen zusammen, und das spricht gegen eine nachträgliche Fälschung. Wer so sauber arbeitet, will keine Spuren verwischen, sondern rechnet damit, dass niemand nachsieht.
+> 파일 내부의 시간 정보와 파일 시스템 시간이 일치해서 나중에 위조했을 가능성은 낮아. 이렇게 깔끔하게 작업한 사람은 흔적을 지우려는 게 아니라 아무도 확인하지 않을 거라고 믿는 거야.
+
+**HANNA:** Und genau das ist sein Fehler. Danke, Yusuf, ich bringe den Stick nachher in den Hoteltresor und lösche die Kopien erst, wenn du das Protokoll gesichert hast.
+> 바로 그게 그의 실수지. 고마워, 유수프. 메모리는 나중에 호텔 금고에 넣어 두고, 네가 기록서를 보관한 뒤에야 사본을 지울게.
 
 ## Szene 4 — Teesalon des Hotels · 호텔 찻집, 정오 무렵
 
@@ -195,6 +231,18 @@
 
 **FAISAL:** Ich werde meine Bedenken bald schriftlich einreichen, ganz offiziell, damit sie nicht in einer Schublade verschwinden. Ich möchte Ihnen nur eines sagen: Wenn Ihr Haus wirklich sauber arbeitet, hat es von mir nichts zu befürchten.
 > 곧 공식적으로 서면 제출을 할 겁니다, 서랍 속으로 사라지지 않도록. 한 가지만 말씀드리죠. 귀사가 정말 깨끗하게 일한다면 저에게서 두려워할 건 없습니다.
+
+**HANNA:** Ich habe gehört, dass Sie bei dieser Aufgabe nicht ganz allein sind. Gibt es Kollegen, auf die Sie sich verlassen können, oder ist das Thema bei Ihnen eher einsam?
+> 이 일에서 완전히 혼자는 아니라고 들었어요. 믿을 만한 동료가 있나요, 아니면 이 주제는 혼자서 짊어지는 편인가요?
+
+**FAISAL:** Es gibt eine Kollegin in der Rechtsabteilung und einen jungen Prüfer, die verstehen, worum es geht. Mehr möchte ich dazu nicht sagen, denn ich will sie nicht in Gefahr bringen, nur weil ich Ihnen vertraue.
+> 법무 부서에 동료 한 명과 젊은 감사관 한 명이 있어서 사안을 이해해 줍니다. 그 이상은 말하고 싶지 않습니다, 제가 당신을 신뢰한다는 이유로 그들을 위험에 빠뜨리고 싶지 않으니까요.
+
+**HANNA:** Das ist verständlich, und ich werde nichts nachfragen. Erlauben Sie mir noch eine letzte Frage: Was wäre für Sie ein Zeichen, dass die Dinge sich bessern?
+> 이해합니다, 더 묻지 않을게요. 마지막 질문 하나만 허락해 주세요. 상황이 나아지고 있다는 신호는 어떤 것일까요?
+
+**FAISAL:** Wenn der erste Sachbearbeiter ohne Furcht sagen kann, dass er ein Dokument nicht unterschreibt. An diesem Tag werde ich meinen Dienst für gelungen halten.
+> 말단 담당자가 두려움 없이 어떤 문서에 서명하지 않겠다고 말할 수 있게 되는 때입니다. 그날 저는 제 직무가 성공했다고 여기겠습니다.
 
 **HANNA:** Das nehme ich gern zur Kenntnis, und ich werde Ihre Worte in meinem Bericht wortgetreu wiedergeben. Vielen Dank für das Gespräch, es war sehr aufschlussreich.
 > 기꺼이 알아 두겠고, 보고서에 말씀을 그대로 옮기겠습니다. 대화 감사합니다, 매우 많은 것을 알게 되었어요.
@@ -258,6 +306,18 @@
 **LAYLA:** Ja, ziemlich oft. Meistens bei Messen und bei Besuchen im Amt, und ich höre dann viel, was nicht für meine Ohren bestimmt ist. Ich vergesse es aber sofort wieder, das ist die erste Regel meines Berufs.
 > 네, 꽤 자주요. 주로 박람회나 청 방문 때고, 제 귀에 들리면 안 되는 이야기도 많이 듣죠. 하지만 곧바로 잊어요, 그게 제 직업의 첫 번째 규칙이거든요.
 
+**HANNA:** Das ist eine kluge Regel. Dann sage ich Ihnen nur, dass ich mit Ihrer Hilfe heute eine Menge gelernt habe, und das gilt nicht nur für Gewürze.
+> 현명한 규칙이네요. 그럼 한 가지만 말할게요. 오늘 레일라 덕분에 많은 걸 배웠고, 그게 향신료에만 해당되는 건 아니에요.
+
+**LAYLA:** Das freut mich. Möchten Sie noch zum Stand mit den getrockneten Zitronen? Sie sind sehr beliebt, und man kocht damit Reis und Suppe.
+> 기쁘네요. 말린 레몬 가판대도 가 보시겠어요? 인기가 많고 밥이나 수프에 넣어 끓이거든요.
+
+**HANNA:** Gern, aber ich habe nur noch wenig Bargeld. Gibt es hier einen Geldautomaten, oder nehmen die Händler auch Karten?
+> 좋아요, 하지만 현금이 얼마 안 남았어요. 이 근처에 현금 인출기가 있나요, 아니면 상인들이 카드도 받나요?
+
+**LAYLA:** Am Ende der Gasse gibt es einen Automaten, aber die meisten Händler nehmen lieber Bargeld. Ich begleite Sie hin, es dauert nur zwei Minuten.
+> 골목 끝에 인출기가 있지만 대부분의 상인은 현금을 더 선호해요. 제가 모셔다 드릴게요, 2분이면 돼요.
+
 ## Szene 6 — Im Taxi zurück zum Hotel · 호텔로 돌아가는 택시 안, 늦은 오후
 
 **LAYLA:** Haben Sie alles bekommen, was Sie wollten? Ich habe gesehen, dass Sie bei Ihren Einkäufen sehr genau auf die Quittungen achten.
@@ -284,10 +344,25 @@
 **HANNA:** Danke für den Hinweis, Layla. Ich fahre gleich noch einmal ins Büro der Delegation, und wenn Sie morgen Zeit hätten, würde ich Sie gern wieder buchen.
 > 알려 줘서 고마워요, 레일라. 곧 대표단 사무실에 다시 가야 하는데, 내일 시간이 되시면 또 부탁드리고 싶어요.
 
+**LAYLA:** Morgen habe ich einen halben Tag frei, ich könnte ab zwei Uhr kommen. Soll ich Sie wieder im Hotel abholen oder treffen wir uns vor dem Amt?
+> 내일은 반나절이 비어서 2시부터 올 수 있어요. 호텔로 다시 모시러 갈까요, 아니면 조달청 앞에서 만날까요?
+
+**HANNA:** Das Hotel ist einfacher, dann muss ich kein Taxi nehmen. Ich schreibe Ihnen heute Abend eine Nachricht und bestätige die Uhrzeit.
+> 호텔이 더 간단해요, 그러면 택시를 안 타도 되니까요. 오늘 저녁에 메시지를 보내서 시간을 확정해 드릴게요.
+
+**LAYLA:** Sehr gut. Und bitte vergessen Sie nicht, dem Fahrer die Hand zu geben, wenn Sie aussteigen. Das gilt hier als höflich und bringt Ihnen beim nächsten Mal einen besseren Preis.
+> 좋아요. 그리고 내리실 때 기사님과 악수하는 것 잊지 마세요. 이곳에서는 예의 바른 행동이고 다음번에 더 나은 요금을 받게 해 줘요.
+
+**HANNA:** Gut zu wissen. Dann bin ich bei Höflichkeit gleich zweimal gut beraten, im Büro und im Taxi.
+> 알아 두면 좋겠네요. 그러면 사무실에서도 택시에서도 예의에 대해 이중으로 좋은 조언을 받은 셈이군요.
+
 ## Szene 7 — Hotelbar und Lobby, Abend · 호텔 로비 라운지, 저녁
 
 **REHM:** Ja, ich höre dich, Dieter, es ist laut hier, ich gehe kurz hinter die Säule. Nein, ich bin noch in Riad, die Sache läuft gut, das Amt hat die Mappe nicht beanstandet.
 > 응, 들리네, 디터, 여기 시끄러우니 기둥 뒤로 잠깐 갈게. 아니, 아직 리야드야, 일은 잘 되고 있고 조달청이 자료철에 이의를 달지 않았어.
+
+**REHM:** Der Mann im Amt, du weißt schon, hat die Unterlagen gestern Abend mit einem Lächeln angenommen. Das ist bei uns das beste Zeichen, das es gibt.
+> 조달청의 그 양반, 알지, 어젯밤에 서류를 웃으면서 받았어. 우리 쪽에선 그게 가장 좋은 신호야.
 
 **REHM:** Natürlich ist es dieselbe Unterlage, die ich schon im Frühjahr hatte, nur dass ich die Zahlen angepasst habe. Das Papier ist ein Gebrauchsgegenstand, man kann es mehrmals verwenden.
 > 당연히 봄에 가졌던 것과 같은 서류야, 숫자만 맞췄지. 종이는 소모품이라 여러 번 쓸 수 있어.
@@ -339,8 +414,20 @@
 **HANNA:** Ich schreibe Faisal einen kurzen Dank für das Gespräch, ohne auf irgendetwas einzugehen. Das beruhigt ihn und bindet ihn, falls wir ihn noch brauchen.
 > 파이살에게 대화에 대한 짧은 감사 인사만 쓰고 아무 내용에도 언급하지 않을 거야. 그러면 그가 안심하고, 우리가 아직 필요하면 연락이 닿게 되니까.
 
-**YUSUF:** Gute Idee. Und schlaf diesmal wirklich, du hast gestern auch nur vier Stunden gehabt, das sehe ich an deinen Zeitstempeln.
-> 좋은 생각이야. 그리고 이번엔 정말 자. 어제도 네 시간밖에 못 잤잖아, 네 타임스탬프에 다 보여.
+**YUSUF:** Und was machen wir mit dem Stick? Der enthält ja im Grunde unser wichtigstes Beweisstück aus Riad.
+> 그럼 메모리는 어떻게 해? 사실상 리야드에서 얻은 가장 중요한 증거물이잖아.
+
+**HANNA:** Er kommt in einen Umschlag, wird mit Datum und Unterschrift versiegelt und bleibt im Hoteltresor, bis ich mit Konrad gesprochen habe. Eine zweite Kopie schicke ich dir morgen verschlüsselt.
+> 봉투에 넣어 날짜와 서명으로 봉인한 뒤 콘라트와 이야기하기 전까지 호텔 금고에 둘게. 두 번째 사본은 내일 암호화해서 보낼게.
+
+**YUSUF:** Perfekt. Wenn Judith später fragt, wer den Umschlag wann geöffnet hat, können wir das lückenlos beantworten.
+> 완벽해. 나중에 주디트가 누가 언제 봉투를 열었는지 물으면 빈틈없이 답할 수 있겠어.
+
+**HANNA:** Das ist der Sinn der ganzen Übung. Mein Vorteil ist, dass Rehm mich für eine Beraterin hält, die Papier liebt, und deshalb wundert sich niemand über meine Umschläge.
+> 이 모든 절차의 의미가 그거야. 내 장점은 렘이 나를 종이를 사랑하는 자문가라고 여겨서 아무도 내 봉투에 놀라지 않는다는 거고.
+
+**YUSUF:** Dann ist alles geregelt. Schlaf diesmal wirklich, du hast gestern auch nur vier Stunden gehabt, das sehe ich an deinen Zeitstempeln. Und bring mir aus dem Gewürzland ein Gramm Safran mit.
+> 그럼 다 정리됐네. 이번엔 정말 자, 어제도 네 시간밖에 못 잤잖아, 네 타임스탬프에 다 보여. 그리고 그 향신료의 나라에서 사프란 1그램만 가져와 줘.
 
 **HANNA:** Mein Zeitstempel verrät mich also auch. Gute Nacht, Yusuf, und danke für das Protokoll.
 > 내 타임스탬프가 나까지 폭로하는군. 잘 자, 유수프, 기록서 고마워.

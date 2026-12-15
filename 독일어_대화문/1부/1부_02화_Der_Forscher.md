@@ -4,7 +4,7 @@
 - 무대: 베를린 — BND 본부, 슈타지 문서 보관소 열람실(리히텐베르크), 판코브의 Renate 집, 일요일 주말 시장
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 커버 스토리(위장 신분 짜기와 유지)
-- 일상 대화 장면: Szene 5 (빵집에서 점심 사기), Szene 7 (일요일 시장에서 채소·치즈 사기), Szene 8 (어머니와의 점심)
+- 일상 대화 장면: Szene 5 (빵집에서 점심 사기), Szene 9 (일요일 시장에서 채소·치즈 사기), Szene 10 (어머니와의 점심)
 - 이전 화 요약: 보관소 정기 재고 조사에서 파일 4471/68이 서가·색인집·카드 색인에서 동시에 사라진 것이 드러났다. 열람 로그에는 삼 주 전 "Lukas Reimer"라는 이름이 이웃 서류에만 일곱 번 나온다. 한나는 이 건에 투입되었다.
 - 다음 화 후크: Reimer의 신청서에 적힌 주소는 존재하지 않는 번지다.
 
@@ -201,8 +201,8 @@
 **HANNA:** Handschriftlich, in Bleistift, ohne Kopien und ohne Uni. Das ist die Handschrift von jemandem, der möglichst wenige Spuren hinterlassen will, und doch hat er eine Spur hinterlassen, nämlich seine Adresse.
 > 손글씨에 연필, 복사도 없고 대학도 없죠. 흔적을 최대한 남기지 않으려는 사람의 필체인데, 그래도 흔적을 남겼네요, 바로 주소요.
 
-**INES:** Ja, Friedrichshain, Wühlischstraße, eine Hausnummer mit einer Nummer, die ich noch nicht überprüft habe. Das überlasse ich Ihrem Kollegen mit den Datenbanken.
-> 네, 프리드리히스하인, 뷜리슈 거리, 제가 아직 확인하지 않은 번지예요. 그건 데이터베이스를 다루는 동료분께 맡길게요.
+**INES:** Ja, Friedrichshain, Wühlischstraße, mit einer Hausnummer, die ich noch nicht überprüft habe. Das überlasse ich Ihrem Kollegen mit den Datenbanken.
+> 네, 프리드리히스하인, 뷜리슈 거리, 제가 아직 확인하지 않은 번지가 적혀 있어요. 그건 데이터베이스를 다루는 동료분께 맡길게요.
 
 **HANNA:** Danke. Frau Lorenz, ich glaube, wir arbeiten gut zusammen, und ich möchte nicht, dass wir uns die ganze Zeit siezen, wenn wir abends allein im Büro sitzen.
 > 감사해요. 로렌츠 씨, 우리는 함께 일을 잘하는 것 같아요. 저녁에 단둘이 사무실에 앉아 있는데 계속 존댓말을 쓰고 싶지는 않아요.
@@ -242,7 +242,68 @@
 **HANNA:** Zwei Zeitungen, das klingt nach einem belesenen Mann. Danke für den Tipp, dann schaue ich morgen mal um elf vorbei.
 > 신문 두 개라니, 책을 많이 읽는 분 같네요. 팁 감사해요, 그럼 내일 열한 시에 들러 볼게요.
 
-## Szene 6 — Hannas Wohnung · 한나의 아파트, 토요일 저녁
+## Szene 6 — Bäckerei am Archiv, elf Uhr · 보관소 옆 빵집, 수요일 오전 열한 시
+
+**TOBIAS:** Guten Morgen, Frau Winter, schon wieder so früh unterwegs? Ich dachte, die Doktoranden sitzen morgens noch am Frühstückstisch.
+> 안녕하세요, 빈터 씨, 오늘도 일찍 나오셨네요? 박사과정생들은 아침엔 아직 식탁에 앉아 있는 줄 알았어요.
+
+**HANNA:** Normalerweise ja, aber mein Aufenthalt in Berlin ist kurz, und ich will keine Stunde verschwenden. Sie holen sich sicher Ihr Käsebrötchen, oder?
+> 보통은 그렇지만 베를린 체류가 짧아서 한 시간도 낭비하고 싶지 않아요. 치즈 빵 사러 오셨죠?
+
+**TOBIAS:** Woher wissen Sie das? Ach, die Verkäuferin hat es Ihnen bestimmt gesagt. Hier weiß jeder alles über jeden, das ist die Kehrseite eines kleinen Viertels.
+> 어떻게 아세요? 아, 점원이 말했겠죠. 여기선 다들 서로에 대해 다 알아요, 작은 동네의 이면이에요.
+
+**HANNA:** Sie lesen anscheinend auch gern Zeitung, zwei Zeitungen sogar. Ich komme kaum dazu, weil mein Laptop mir die ganze Zeit sagt, dass ich noch dreihundert Seiten habe.
+> 신문도 즐겨 읽으시나 봐요, 두 개나요. 저는 노트북이 계속 아직 삼백 쪽 남았다고 알려 줘서 거의 못 읽어요.
+
+**TOBIAS:** Ach, die eine ist nur wegen der Stellenanzeigen. Man weiß ja nie, und die Arbeit im Archiv ist nicht schlecht, aber manchmal braucht man einfach mehr Geld am Monatsende.
+> 아, 하나는 구인 광고 때문이에요. 모르는 일이니까요, 보관소 일이 나쁘진 않지만 가끔 월말에 돈이 더 필요하거든요.
+
+**HANNA:** Das kenne ich als Doktorandin sehr gut. Meine Stelle in Leipzig läuft nur noch ein Jahr, und danach weiß ich auch nicht, wovon ich lebe.
+> 박사과정생으로서 아주 잘 알아요. 라이프치히 자리는 일 년만 더 가고, 그 뒤엔 저도 뭘로 먹고살지 몰라요.
+
+**TOBIAS:** Dann sind wir uns ähnlicher, als ich dachte. Darf ich Ihnen einen Rat geben? Bestellen Sie die Kartons lieber morgens, dann kommen sie bis zum Mittag.
+> 그럼 생각보다 비슷하네요. 조언 하나 드려도 될까요? 상자는 아침에 주문하세요, 그러면 점심까지 와요.
+
+**HANNA:** Danke, das ist ein guter Tipp. Und sagen Sie, falls ich Fragen zu den Beständen habe, darf ich mich einfach an Sie wenden?
+> 감사합니다, 좋은 팁이네요. 그리고 소장 구역에 대해 질문이 있으면 그냥 벤트 씨께 여쭤봐도 될까요?
+
+**TOBIAS:** Gern, aber bei Fragen zu Nutzerdaten schicke ich Sie lieber zu Frau Lorenz. Ich bin nur ein kleiner Angestellter und will keine Fehler machen.
+> 물론이죠, 하지만 이용자 정보에 관한 질문은 로렌츠 씨께 보내 드릴게요. 저는 말단 직원이라 실수하고 싶지 않아요.
+
+**HANNA:** Das verstehe ich völlig. Dann lasse ich Sie in Ruhe frühstücken. Schönen Tag noch, Herr Wendt.
+> 완전히 이해해요. 그럼 편히 드세요. 좋은 하루 보내세요, 벤트 씨.
+
+**TOBIAS:** Danke, Ihnen auch. Und, Frau Winter, falls Sie mal jemandem von meinem Zeitungsgeschmack erzählen, bleibt das bitte unter uns.
+> 감사합니다, 그쪽도요. 그리고 빈터 씨, 제 신문 취향 얘기를 누구에게 하시더라도 우리끼리만 아는 걸로 해 주세요.
+
+## Szene 7 — Café, Telefonat mit Konrad · 카페, 콘라트와의 통화, 수요일 오후
+
+**KONRAD:** Hanna, wie läuft es? Ich habe nur zehn Minuten, aber ich wollte hören, ob die Legende hält.
+> 한나, 어떻게 돼 가? 십 분밖에 없지만 위장 신분이 통하는지 듣고 싶었어.
+
+**HANNA:** Bisher hält sie. Herr Wendt hat mich am ersten Tag mit mir selbst verwechselt, und ich habe es als Ähnlichkeit abgetan. Das war knapp, aber er hat es geglaubt.
+> 지금까지는 통해요. 벤트 씨가 첫날 저를 저 자신과 혼동했는데, 닮은 사람이라고 넘겼어요. 아슬아슬했지만 믿었어요.
+
+**KONRAD:** Das ist der Nachteil, wenn man dasselbe Gesicht in zwei Rollen benutzt. Kauf dir eine Brille oder ändere deine Frisur, sonst wird er beim dritten Mal sicher stutzig.
+> 같은 얼굴을 두 역할에 쓰는 단점이지. 안경을 사거나 머리 모양을 바꿔, 안 그러면 세 번째엔 분명 이상하다고 생각할 거야.
+
+**HANNA:** Ich besorge mir heute Abend eine Brille ohne Stärke. Und ich trage ab morgen die Haare offen, das verändert mehr, als man denkt.
+> 오늘 저녁 도수 없는 안경을 구할게요. 내일부터는 머리를 풀 거고, 생각보다 많이 달라 보여요.
+
+**KONRAD:** Gut. Noch etwas: Frag nicht zu direkt nach Reimer. Wenn jemand im Archiv sich verdächtig fühlt, hört er auf zu sprechen, und dann sind wir schlechter dran als vorher.
+> 좋아. 하나 더, 라이머에 대해 너무 직접적으로 묻지 마. 보관소 안에서 누가 의심받는다고 느끼면 입을 닫고, 그러면 전보다 상황이 나빠져.
+
+**HANNA:** Ich weiß, ich frage nur beiläufig, so wie ein Mensch, der Smalltalk macht. Das Beste an einer Legende ist, dass man dann ruhig dumm fragen darf.
+> 알아요, 잡담하는 사람처럼 지나가듯 물어요. 위장 신분의 장점은 마음 편히 어수룩한 질문을 해도 된다는 거예요.
+
+**KONRAD:** Das ist wahr. Und Hanna, ruf deine Mutter an, wenn du Zeit hast. Du hast neulich gesagt, dass du sie lange nicht gesprochen hast, und das lässt einen auf Dauer nicht los.
+> 맞는 말이야. 그리고 한나, 시간 나면 어머니께 전화해 봐. 얼마 전에 오래 통화 못 했다고 했는데, 오래 두면 마음에 걸리거든.
+
+**HANNA:** Danke, Konrad, das mache ich am Wochenende. Dann bis morgen, und viele Grüße an deine Frau.
+> 고마워요, 콘라트, 주말에 할게요. 그럼 내일 봐요, 부인께 안부 전해 주세요.
+
+## Szene 8 — Hannas Wohnung · 한나의 아파트, 토요일 저녁
 
 **RENATE:** Hallo, Hanna, ich bin es. Ich störe dich hoffentlich nicht, aber du hast dich lange nicht gemeldet, und ich wollte nur hören, ob es dir gut geht.
 > 여보세요, 한나, 나야. 방해되지 않았으면 좋겠는데, 오래 연락이 없어서 잘 지내는지 듣고 싶었어.
@@ -262,7 +323,7 @@
 **HANNA:** Mache ich. Bis morgen, Mama, und danke für den Anruf.
 > 그럴게. 내일 봐, 엄마, 전화해 줘서 고마워.
 
-## Szene 7 — Wochenmarkt in Pankow · 판코브 일요일 시장, 일요일 오전
+## Szene 9 — Wochenmarkt in Pankow · 판코브 일요일 시장, 일요일 오전
 
 **RENATE:** Da bist du ja, pünktlich auf die Minute. Komm, wir fangen beim Gemüse an, der Mann hat heute sicher wieder die guten Möhren.
 > 왔구나, 정시에 맞췄네. 자, 채소부터 시작하자, 오늘도 그 아저씨가 좋은 당근을 갖다 놨을 거야.
@@ -318,7 +379,7 @@
 **RENATE:** Dein Vater hat nie darüber gesprochen, und ich auch nicht, und es war gut so. Komm, der Tee wird kalt, und wir sollten zurück, bevor es regnet.
 > 네 아빠는 그 얘기를 한 적이 없고 나도 안 했고, 그게 좋았어. 자, 차 식겠다, 비 오기 전에 돌아가자.
 
-## Szene 8 — Renates Küche in Pankow · 판코브 레나테의 부엌, 일요일 점심
+## Szene 10 — Renates Küche in Pankow · 판코브 레나테의 부엌, 일요일 점심
 
 **RENATE:** So, setz dich, ich gieße dir erst einmal eine Tasse Tee ein. Der Eintopf muss noch zehn Minuten ziehen, aber du kannst schon das Brot schneiden.
 > 자, 앉아, 우선 차를 한 잔 따라 줄게. 스튜는 십 분 더 뭉근히 둬야 하지만 빵은 먼저 썰어도 돼.
@@ -353,7 +414,7 @@
 **RENATE:** Dann koche ich einfach mehr. Hier, nimm den Löffel, und lass uns nicht mehr über Archive sprechen, sondern darüber, wie es dir geht.
 > 그럼 그냥 더 끓일게. 자, 숟가락 들고 이제 보관소 얘기는 그만하고 네가 어떻게 지내는지 얘기하자.
 
-## Szene 9 — Analyseraum · BND 분석실, 월요일 오전
+## Szene 11 — Analyseraum · BND 분석실, 월요일 오전
 
 **YUSUF:** Guten Morgen, Hanna, ich habe dein Wochenende unterbrochen, aber nur kurz, ich verspreche es. Ich habe die Adresse aus Reimers Antrag geprüft, die Wühlischstraße.
 > 좋은 아침, 한나, 네 주말을 방해했지만 잠깐이야, 약속해. 라이머 신청서에 있던 주소, 뷜리슈 거리를 확인했어.
@@ -366,6 +427,27 @@
 
 **HANNA:** Einundfünfzig? Das heißt, die Adresse gibt es gar nicht. Dann hat uns Reimer nicht nur einen falschen Namen, sondern auch eine Geisteradresse hinterlassen.
 > 오십일이라고? 그 주소 자체가 없다는 거네. 라이머는 가짜 이름뿐 아니라 유령 주소까지 남겼구나.
+
+**YUSUF:** Es kommt noch besser. Ich habe die Telefonnummer, die auf dem Antrag steht, durch unsere Systeme gejagt, und sie gehört zu einer Prepaid-Karte, die vor drei Monaten bei einem Kiosk in Neukölln aktiviert wurde.
+> 더 나아. 신청서에 있는 전화번호를 우리 시스템에 돌렸더니, 석 달 전 노이쾰른의 한 키오스크에서 개통한 선불 유심이야.
+
+**HANNA:** Das passt zu einem Menschen, der sich Mühe gibt, anonym zu bleiben. Und ich vermute, dass die Karte seit drei Wochen ausgeschaltet ist.
+> 익명을 유지하려고 애쓰는 사람에게 어울리네. 그리고 그 유심은 삼 주 전부터 꺼져 있을 것 같아.
+
+**YUSUF:** Seit dem Tag nach seiner letzten Einsicht, auf die Stunde genau. Wer so sauber arbeitet, hat eine Menge Erfahrung, oder er hatte einen sehr guten Lehrer.
+> 마지막 열람 다음 날부터, 정확히 그 시각부터야. 이렇게 깔끔하게 일하는 사람은 경험이 많거나 아주 좋은 스승이 있었던 거야.
+
+**HANNA:** Oder einen Auftraggeber mit Geld. Die Handschrift im Antrag war ruhig und geübt, das war niemand, der zum ersten Mal ein Formular ausfüllt.
+> 아니면 돈 많은 의뢰인이거나. 신청서의 필체는 침착하고 능숙했어, 양식을 처음 써 보는 사람이 아니었어.
+
+**YUSUF:** Ich lasse die Schriftprobe von unserem Grafologen ansehen, aber vorsichtig, ohne den Namen. Soll ich Konrad schon informieren?
+> 필적 감정가에게 샘플을 보여 줄게, 이름 없이 조심스럽게. 콘라트에게 벌써 알릴까?
+
+**HANNA:** Ja, sag ihm, dass die Legende von Lukas Reimer an drei Stellen gleichzeitig zerbricht: der Name, die Adresse und die Telefonnummer. Und schreib dazu, dass ich weiter im Lesesaal bleibe.
+> 응, 루카스 라이머의 위장이 세 군데에서 동시에 깨진다고 전해 줘. 이름, 주소, 전화번호. 그리고 내가 계속 열람실에 남는다고도 적어.
+
+**YUSUF:** Mache ich. Und Hanna, falls du heute Abend noch jemandem erzählen willst, dass wir einen Geist jagen, bin ich der Einzige, der dir glaubt.
+> 그럴게. 그리고 한나, 오늘 저녁에 누군가에게 우리가 유령을 쫓고 있다고 말하고 싶어도, 믿어 줄 사람은 나뿐이야.
 
 ## Schlüsselausdrücke (핵심 표현)
 

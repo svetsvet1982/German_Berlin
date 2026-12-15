@@ -360,7 +360,45 @@
 **HANNA:** Danke, Yusuf. Es ist ein seltsames Gefühl, wenn man merkt, dass man nicht beobachtet, sondern beobachtet wird. Aber so ist der Beruf.
 > 고마워, 유수프. 내가 관찰하는 게 아니라 관찰당하는 걸 알게 되는 건 이상한 기분이야. 하지만 이게 이 일이지.
 
-## Szene 8 — Café in der Rue du Marché · Morgen, 시장 거리 작은 카페
+## Szene 8 — Hotelzimmer 612 · früher Morgen, 콘라트와의 아침 통화
+
+**KONRAD:** Guten Morgen, Hanna. Yusuf hat mir alles berichtet. Zuerst die wichtigste Frage: Wie geht es dir? Hast du überhaupt geschlafen?
+> 좋은 아침, 한나. 유수프에게 전부 들었다. 가장 중요한 질문부터. 어떠냐? 잠은 잤니?
+
+**HANNA:** Zwei, drei Stunden. Es geht mir gut, Konrad, wirklich. Ich ärgere mich nur, dass ich es nicht früher bemerkt habe. Der graue Mantel war schon im Foyer da.
+> 두세 시간요. 정말 괜찮아요, 콘라트. 더 일찍 알아채지 못한 게 화가 날 뿐이에요. 회색 코트는 로비에도 이미 있었어요.
+
+**KONRAD:** Du hast es rechtzeitig bemerkt, und du hast es richtig überprüft. Das ist das, was zählt. Ein Beobachter, der nach dem dritten Mal die Strecke ändert, hat meist schon gewonnen. Wie viele waren es?
+> 제때 알아챘고 올바르게 확인했다. 중요한 건 그거다. 세 번째에 경로를 바꾸는 관찰자는 대개 이미 이긴 거다. 몇 명이었지?
+
+**HANNA:** Mindestens drei, davon eine Frau mit rotem Schal und ein Mann in blauer Jacke. Falk hat mir anschließend eine Karte ins Hotel schicken lassen, sehr höflich, sehr deutlich.
+> 최소 세 명이에요. 빨간 목도리의 여자와 파란 재킷의 남자 등이요. 팔크가 그 뒤에 호텔로 카드를 보내게 했어요, 아주 정중하고 아주 분명하게요.
+
+**KONRAD:** Dann hat er ein Interesse daran, dass du seine Aufmerksamkeit spürst. Das heißt: Er hat etwas zu verbergen, oder er will dich testen. Beides ist für uns nützlich. Willst du abbrechen?
+> 그럼 그는 네가 자신의 관심을 느끼길 원한다. 즉 숨길 게 있거나 너를 시험하고 싶은 거다. 둘 다 우리에게 유용하다. 중단하고 싶니?
+
+**HANNA:** Nein. Vermeulen hat mir gerade angedeutet, dass sie ein Papier hat, das mit dem Szenario zu tun hat. Ich möchte bis morgen Abend bleiben.
+> 아니요. 페르뮐렌이 방금 시나리오와 관련된 문서가 있다고 암시했어요. 내일 저녁까지 머무르고 싶어요.
+
+**KONRAD:** Einverstanden, mit zwei Bedingungen. Erstens: nur öffentliche Orte, keine Wege, die du nicht vorher mit Yusuf besprochen hast. Zweitens: Du meldest dich um zwanzig Uhr und um zweiundzwanzig Uhr bei mir, auch wenn nichts passiert.
+> 동의한다, 두 가지 조건으로. 첫째, 공개된 장소만, 유수프와 미리 상의하지 않은 길은 가지 않는다. 둘째, 아무 일이 없어도 오후 8시와 10시에 나에게 보고한다.
+
+**HANNA:** Verstanden. Und was ist mit Judith? Wir brauchen für das Papier eine saubere Beschaffung, sonst nützt es uns vor Gericht nichts.
+> 알겠어요. 유디트는요? 그 문서는 깨끗하게 입수해야 해요, 안 그러면 법정에서 쓸모가 없어요.
+
+**KONRAD:** Ich rufe sie heute Vormittag an. Sie soll prüfen, ob ein Auskunftsersuchen an die europäische Behörde möglich ist. Aber das wird nicht schnell gehen, also rechne damit, dass du morgen nur schauen darfst.
+> 오늘 오전에 전화하겠다. 유럽 기관에 정보 제공 요청이 가능한지 검토하게 하마. 하지만 빠르진 않을 테니 내일은 보기만 할 수 있다고 생각해라.
+
+**HANNA:** Schauen reicht fürs Erste. Ich merke mir die Nummer, die Struktur und den Verteiler. Das Übrige holen wir später rechtmäßig.
+> 우선은 보는 것으로 충분해요. 번호와 구조와 배포 명단을 외워 둘게요. 나머지는 나중에 합법적으로 가져오죠.
+
+**KONRAD:** Gut so. Und Hanna, eine Sache noch: Du bist dort nicht allein. Vergiss das nicht, auch wenn die Straße leer ist. Ich bin froh, dass du so gewissenhaft arbeitest.
+> 좋다. 그리고 한나, 한 가지 더. 너는 거기서 혼자가 아니다. 길이 비어 있어도 잊지 마라. 네가 그렇게 성실하게 일해서 기쁘다.
+
+**HANNA:** Danke, Konrad. Ich melde mich um zwanzig Uhr.
+> 고마워요, 콘라트. 오후 8시에 보고할게요.
+
+## Szene 9 — Café in der Rue du Marché · Morgen, 시장 거리 작은 카페
 
 **VERMEULEN:** Guten Morgen, Frau Becker. Sie sind pünktlich, das gefällt mir. Ich habe uns zwei Croissants bestellt, Sie sehen aus, als hätten Sie schlecht geschlafen.
 > 좋은 아침입니다, 베커 씨. 시간을 잘 지키시네요, 마음에 들어요. 크루아상 두 개를 시켰어요. 잠을 잘 못 주무신 얼굴이네요.

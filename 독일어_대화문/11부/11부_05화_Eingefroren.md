@@ -120,6 +120,18 @@
 **HANNA:** Aber ein sinnvolles. Heute entscheidet sich, ob die Kordon-Strukturen einen echten Riss bekommen. Frag mich bitte später noch einmal, ob ich diese Arbeit vermisse, wenn ich nicht mehr im Dienst bin.
 > 하지만 의미 있는 삶이에요. 오늘 코르도네 구조에 진짜 균열이 생기는지가 결정돼요. 내가 근무에서 빠지게 되면 이 일이 그리운지, 나중에 다시 물어봐 줘요.
 
+**JUDITH:** Was erwartest du von der Befragung heute Nachmittag? Wird der Treuhänder etwas sagen, oder bleibt er bei seiner Linie?
+> 오늘 오후 신문에서 뭘 기대해요? 신탁 관리인이 뭔가 말할까요, 아니면 그의 입장을 고수할까요?
+
+**HANNA:** Er hat Angst, und das ist ein gutes Zeichen. Wer nur Anweisungen ausführt, rechnet früh damit, dass er der Erste ist, der haften muss. Wenn Marlies ihm zeigt, dass sie das genauso sieht, könnte er reden.
+> 그는 겁을 먹었고 그건 좋은 신호예요. 지시를 수행했을 뿐인 사람은 자신이 제일 먼저 책임질 거라고 일찍 계산해요. 마를리스가 그녀도 같은 생각이라는 걸 보여 주면 그가 입을 열 수도 있어요.
+
+**JUDITH:** Und wenn er einen Handel will, sollten wir ihn nicht überstürzt annehmen. Ein Zeuge, der aus Angst redet, erzählt manchmal nur das, was wir hören wollen.
+> 그리고 거래를 원한다면 서두르지 말아야 해요. 겁이 나서 말하는 증인은 가끔 우리가 듣고 싶어 하는 것만 말하거든요.
+
+**HANNA:** Genau deshalb muss alles, was er sagt, an Belegen hängen. Aussage gegen Kontoauszug, Kontoauszug gegen Unterschrift. Erst wenn drei Dinge zusammenpassen, glaube ich an eine Spur.
+> 그래서 그가 하는 말은 모두 증거에 걸려 있어야 해요. 진술은 거래 내역과, 거래 내역은 서명과 대조하는 거죠. 세 가지가 맞아떨어져야 단서를 믿어요.
+
 ## Szene 4 — Bank Rhein & Limmat, Compliance-Raum · 라인 앤 림마트 은행 컴플라이언스실, 오전
 
 **ZUMSTEG:** Die Verfügung des Zwangsmaßnahmengerichts ist seit sieben Uhr dreißig bei uns eingegangen. Ich habe unsere Rechtsabteilung zugezogen, und wir sperren die elf Konten, die darin aufgeführt sind, mit sofortiger Wirkung.

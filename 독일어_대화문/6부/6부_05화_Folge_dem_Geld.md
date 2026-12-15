@@ -414,6 +414,12 @@
 **JUDITH:** Ich schreibe den Namen in meinen Vermerk, ohne Bewertung, nur als Tatsache: Mitglied des Stiftungsvorstands laut Aufsichtsbericht. Alles Weitere wäre Spekulation.
 > 메모에 평가 없이 사실로만 이름을 적을게. 감독 보고서상 재단 이사회 구성원. 그 이상은 추측이야.
 
+**PAUL:** Ich schicke dir morgen früh, was mein Kontakt sagt, aber nur über den Weg, den wir vorhin vereinbart haben. Und bitte vergiss nicht, dass dieser Name in keinem Bericht nach Berlin auftauchen soll, bevor wir mehr wissen.
+> 내일 아침 내 연락책이 뭐라고 하는지 보낼게, 하지만 아까 합의한 경로로만. 그리고 더 알기 전에는 이 이름이 베를린으로 가는 어떤 보고서에도 나오지 않도록 잊지 마.
+
+**HANNA:** Ich werde Konrad nicht anlügen, Paul, aber ich werde ihm sagen, dass wir noch prüfen. Das ist die Wahrheit, und sie reicht für den Moment.
+> 콘라트에게 거짓말하지는 않을 거야, 파울. 하지만 아직 검토 중이라고는 말할 거야. 그건 사실이고 지금은 그걸로 충분해.
+
 **HANNA:** Danke, Judith. Ich brauche heute Nacht einen kurzen Spaziergang, bevor ich schlafen kann. Es fühlt sich an, als hätte mir jemand eine Tür aufgemacht, hinter der ich nicht stehen will.
 > 고마워, 유디트. 자기 전에 잠깐 산책해야겠어. 누군가 내가 서 있고 싶지 않은 문 뒤를 열어 준 기분이야.
 

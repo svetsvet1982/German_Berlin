@@ -123,8 +123,8 @@
 > 유리잔으로요, 잠깐 앉을게요. 얼마인가요, 유로로 낼 수 있나요, 아니면 터키 리라가 필요한가요?
 **VERKÄUFER:** Euro geht auch, aber ich gebe das Rückgeld in Lira, dann haben Sie ein Andenken. Es sind acht Euro, Tee und Simit zusammen, hier am Flughafen sind die Preise etwas höher.
 > 유로도 되지만 거스름돈은 리라로 드려서 기념품이 되게 해 드릴게요. 차와 시미트 합쳐서 8유로예요, 공항이라 가격이 조금 비싸요.
-**HANNA:** Das ist in Ordnung. Hier sind zehn Euro, Stimmt so nicht, ich möchte lieber das Wechselgeld, das hilft mir bei der nächsten Tasse.
-> 괜찮아요. 여기 10유로예요, 잔돈은 가지세요가 아니라 거스름돈을 받고 싶어요, 다음 차를 위해서요.
+**HANNA:** Das ist in Ordnung. Hier sind zehn Euro, und ich hätte gern das Wechselgeld zurück, das hilft mir bei der nächsten Tasse.
+> 괜찮아요. 여기 10유로예요, 거스름돈은 돌려받고 싶어요, 다음 차를 위해서요.
 **VERKÄUFER:** Natürlich, zwei Euro in Lira, bitte sehr. Der Tee braucht noch eine Minute. Haben Sie noch eine lange Reise vor sich?
 > 물론이죠, 2유로어치 리라 여기 있습니다. 차는 1분 더 걸려요. 아직 긴 여정이 남으셨나요?
 **HANNA:** Zum Glück nur noch ein Flug. Ich habe in Berlin dreimal am Gate gewartet, der Husten kommt von der Klimaanlage, glaube ich.
@@ -177,7 +177,7 @@
 > 합의했어요, 2천2백. 하지만 가장 짧은 길로 부탁하고 다리에서 돌아가지 마세요, 시간은 있지만 시내 관광을 하고 싶지는 않아요.
 **FAHRER:** Keine Sorge, ich kenne jeden Meter. Wollen Sie auch einen Stadtplan? Ich habe einen, für die Touristen, mit allen Sehenswürdigkeiten, und sogar mit einem guten Fischrestaurant.
 > 걱정 마세요, 구석구석 알아요. 시내 지도도 드릴까요? 관광객용으로 있어요, 명소가 다 나오고 좋은 생선 식당도 있어요.
-**HANNA:** Sehr gern, den nehme ich. Und wenn Sie mir unterwegs sagen, was sich in der Stadt verändert hat, hören ich zu. Ich war lange nicht mehr hier.
+**HANNA:** Sehr gern, den nehme ich. Und wenn Sie mir unterwegs sagen, was sich in der Stadt verändert hat, höre ich gern zu. Ich war lange nicht mehr hier.
 > 기꺼이 받을게요. 그리고 가시는 동안 도시에서 무엇이 달라졌는지 말씀해 주시면 들을게요. 여기 온 지 오래됐거든요.
 **FAHRER:** Ach, alles ist teurer, alles ist neu, nur die Brücken sind noch dieselben. Aber die Leute sind freundlich, und der Schnee kommt dieses Jahr früher.
 > 아, 모든 게 더 비싸고 모든 게 새롭고 다리만 그대로예요. 하지만 사람들은 친절하고 올해는 눈이 더 일찍 와요.
@@ -295,6 +295,11 @@
 > 기꺼이요. 더 일찍 오고 싶으시면 조용한 겨울 정원 테이블을 예약해 뒀으니 쓰셔도 돼요.
 **HANNA:** Danke, das ist nett. Ich nehme aber lieber den offenen Tisch in der Mitte, da sieht man die Tür und den Aufzug gleichzeitig.
 > 고마워요, 친절하시네요. 하지만 문과 엘리베이터가 동시에 보이는 가운데 열린 테이블이 좋아요.
+
+**EMPFANG:** Wie Sie wünschen. Ich richte ihm aus, dass Sie in einer Viertelstunde da sind. Wenn Sie vorher etwas brauchen, wählen Sie einfach die Null.
+> 원하시는 대로요. 15분 뒤에 오신다고 전하겠습니다. 그 전에 필요한 게 있으면 0번만 누르세요.
+**HANNA:** Danke, das ist alles. Ich trinke noch schnell meinen Tee im Zimmer, und dann sehen wir, wer da am Kamin so geduldig wartet.
+> 고마워요, 그게 전부예요. 방에서 차를 얼른 마시고, 그다음 벽난로 옆에서 그렇게 참을성 있게 기다리는 사람이 누군지 보죠.
 
 ## Schlüsselausdrücke (핵심 표현)
 

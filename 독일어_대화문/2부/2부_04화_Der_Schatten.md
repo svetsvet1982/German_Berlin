@@ -424,8 +424,8 @@
 > 적어 두되 그 이상은 하지 마. 그는 새 사람이고 베른트가 설명을 해 줬잖니. 이제 자거라, 열차는 이틀 뒤에 떠난다.
 
  
-**YUSUF:** Hanna, ich habe die Zugverbindung herausgesucht. Es gibt einen Nachtzug am Donnerstag um 19.49 Uhr, Ankunft in Wien am Freitagmorgen. Soll ich eine Liegewagenkarte kaufen?
-> 한나, 열차편을 찾아봤어. 목요일 19시 49분에 야간열차가 있고 금요일 아침에 빈에 도착해. 침대 간이칸 표를 살까?
+**YUSUF:** Entschuldigt die Störung, Konrad hat mich in die Leitung geholt. Hanna, ich habe die Zugverbindung herausgesucht. Es gibt einen Nachtzug am Donnerstag um 19.49 Uhr, Ankunft in Wien am Freitagmorgen. Soll ich eine Liegewagenkarte kaufen?
+> 끼어들어 죄송합니다, 콘라트가 저를 통화에 연결했어요. 한나, 열차편을 찾아봤어. 목요일 19시 49분에 야간열차가 있고 금요일 아침에 빈에 도착해. 침대 간이칸 표를 살까?
 
 **HANNA:** Lieber ein Einzelabteil im Schlafwagen, ich möchte mich vor der Ankunft in Ruhe vorbereiten. Zahl mit der Teamkarte, das ist ein dienstlicher Auftrag, und Sven bekommt den Beleg.
 > 차라리 침대차 1인실이 좋겠어. 도착 전에 조용히 준비하고 싶거든. 팀 카드로 결제해. 업무 임무니까 영수증은 스벤이 받을 거야.

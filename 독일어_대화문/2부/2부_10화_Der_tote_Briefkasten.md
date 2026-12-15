@@ -52,6 +52,21 @@
 **TOMÁŠ:** Ich bin Anwalt, ich halte alles für beides, bis das Gegenteil bewiesen ist. Aber in diesem Fall tippe ich auf Vorsicht. Wer Akten über diese Leute in der Hand hat, schreibt keine E-Mails und telefoniert nicht gern.
 > 저는 변호사라서 반대가 증명될 때까지 모든 걸 둘 다라고 봅니다. 하지만 이번엔 신중함 쪽에 걸겠어요. 그 사람들에 관한 기록을 가진 사람은 이메일을 쓰지도, 전화를 즐겨 하지도 않으니까요.
 
+**HANNA:** Was wissen Sie eigentlich über Alena, abgesehen von dem, was Efraim erzählt hat? In Wien ging alles so schnell, dass ich kaum Fragen stellen konnte.
+> 에프라임이 해 준 이야기 말고 알레나에 대해 아시는 게 뭐죠? 빈에서는 모든 게 너무 빨라서 질문할 틈이 거의 없었어요.
+
+**TOMÁŠ:** Wenig, und das Wenige nur aus zweiter Hand. Sie hat über Aktenvernichtung in den Wendemonaten promoviert und sitzt seitdem in diesem Institut und liest Karteikarten, die andere lieber vergessen würden. Ich habe sie einmal auf einer Tagung gesehen: Drei Stunden lang hat sie kein einziges Mal gelächelt, aber jede Frage beantwortet.
+> 조금, 그것도 간접적으로만요. 체제 전환기의 문서 폐기에 관해 박사 학위를 받았고, 그 뒤로 이 연구소에서 다른 사람들이 잊고 싶어 할 카드들을 읽고 있습니다. 학회에서 한 번 봤는데, 세 시간 동안 한 번도 웃지 않았지만 모든 질문에 답했어요.
+
+**HANNA:** Eine Frau, die jede Frage beantwortet und trotzdem nichts erzählt. Das ist vielleicht die gefährlichste Sorte. Man weiß nie, was sie weglässt.
+> 모든 질문에 답하면서도 아무것도 말하지 않는 사람이라. 어쩌면 가장 위험한 부류죠. 무엇을 빼놓는지 알 수 없으니까요.
+
+**TOMÁŠ:** Oder die ehrlichste. Wer nichts zu verbergen hat, braucht keine Zeitungsanzeigen mit Schreibmaschinen. Ich teile Ihr Misstrauen zur Hälfte. Merken wir uns einfach, was sie uns gibt und was sie uns nicht gibt.
+> 아니면 가장 정직한 부류일 수도 있죠. 숨길 게 없는 사람은 타자기 신문 광고가 필요 없으니까요. 저는 당신의 불신을 절반쯤 공유합니다. 그분이 우리에게 주는 것과 주지 않는 것을 기억해 두기로 하죠.
+
+**HANNA:** Das ist ein guter Grundsatz, ich schreibe ihn mir auf: Alena gibt ein Päckchen, aber keine Telefonnummer, keine Adresse, keinen privaten Kontakt. Wenn sich das ändert, ist das auch eine Information.
+> 좋은 원칙이네요, 적어 둘게요. 알레나는 꾸러미는 주지만 전화번호도 주소도 사적 연락처도 주지 않는다. 이게 바뀌면 그것도 하나의 정보죠.
+
 **HANNA:** Dann sollten wir uns beeilen. Kann ich noch einen Kaffee trinken, bevor wir als Frau Brandl und ihr Mandant durch die Stadt gehen?
 > 그럼 서둘러야겠네요. 브란들 씨와 그 의뢰인으로 시내를 걷기 전에 커피 한 잔 마셔도 될까요?
 
@@ -95,8 +110,8 @@
 
 ## Szene 3 — Straßenbahn Linie 22 · 트램 안, 사전 규칙 논의
 
-**TOMÁŠ:** Setzen wir uns nicht nebeneinander. Wenn jemand uns beobachtet, soll er uns für zwei Fremde halten, die zufällig dieselbe Linie nehmen. Ich setze mich hinten ans Fenster, Sie bleiben vorn.
-> 나란히 앉지 맙시다. 누가 지켜본다면 우리를 우연히 같은 노선을 탄 남남으로 여기게 해야 해요. 저는 뒤쪽 창가에 앉을 테니 앞쪽에 계세요.
+**TOMÁŠ:** Wir stellen uns nicht zusammen. Wenn jemand uns beobachtet, soll er uns für zwei Fremde halten, die zufällig dieselbe Linie nehmen. Ich stehe hinten an der Tür, Sie bleiben in der Mitte neben dem Entwerter, und wir reden leise, ohne uns anzusehen.
+> 같이 서지 맙시다. 누가 지켜본다면 우리를 우연히 같은 노선을 탄 남남으로 여기게 해야 해요. 저는 뒤쪽 문 옆에 서 있을 테니 당신은 개찰기 옆 가운데에 계세요. 서로 쳐다보지 않고 낮게 이야기합니다.
 
 **HANNA:** Einverstanden. Aber dann besprechen wir die Regeln jetzt, solange wir leise reden können. Ich habe das in der Ausbildung gelernt, aber noch nie in einer fremden Stadt mit einem Zivilisten gemacht.
 > 좋아요. 그럼 조용히 이야기할 수 있는 지금 규칙을 정리하죠. 교육 때는 배웠지만 낯선 도시에서 민간인과 함께 해 본 적은 없어요.
@@ -133,6 +148,27 @@
 
 **TOMÁŠ:** Plan B ist ein Anruf aus einer Telefonzelle am Újezd, und Plan C heißt: nach Hause fahren und eine neue Anzeige abwarten. Sie sehen, Alena denkt an alles außer an die Bequemlichkeit der anderen.
 > 대안 B는 우예즈드의 공중전화에서 거는 전화이고, 대안 C는 집으로 돌아가서 새 광고를 기다리는 겁니다. 보시다시피 알레나는 다른 사람의 편의만 빼고는 모든 걸 생각해 두었어요.
+
+**HANNA:** Gibt es in Prag überhaupt noch eine funktionierende Telefonzelle? Ich dachte, die wären längst alle abgebaut.
+> 프라하에 아직 작동하는 공중전화가 있나요? 진작 다 철거된 줄 알았어요.
+
+**TOMÁŠ:** Es gibt noch wenige, und die am Újezd funktioniert, weil ein Kiosk daneben sie braucht. Ich habe sie vor zwei Wochen mit einer Münze getestet. Das nennt man Vorbereitung, und sie kostet nur ein bisschen Eitelkeit.
+> 몇 대 남아 있는데, 우예즈드에 있는 건 옆 키오스크가 필요로 해서 작동해요. 2주 전에 동전으로 시험해 봤습니다. 그걸 준비라고 하죠. 허영심만 조금 들면 됩니다.
+
+**HANNA:** Dann nehme ich Vorbereitung als Tugend in meine Legende auf. Noch eine Frage zur Straßenbahn: Wie erkenne ich eigentlich, ob uns jemand folgt, wenn die Bahn so voll ist wie jetzt?
+> 그럼 준비성을 제 위장 신분의 미덕으로 넣을게요. 트램에 관해 한 가지 더요. 지금처럼 차 안이 붐빌 때 누가 우리를 미행하는지 어떻게 알아보죠?
+
+**TOMÁŠ:** Man achtet nicht auf Gesichter, sondern auf Verhalten. Wer an jeder Haltestelle zur Tür schaut, aber nie aussteigt, wer die Zeitung nie umblättert, wer sich immer genau dann bewegt, wenn Sie sich bewegen. Einen Menschen kann man übersehen, ein Muster nicht.
+> 얼굴이 아니라 행동을 봅니다. 정류장마다 문 쪽을 보면서 한 번도 내리지 않는 사람, 신문을 절대 넘기지 않는 사람, 당신이 움직일 때마다 정확히 같이 움직이는 사람. 사람은 놓칠 수 있어도 패턴은 놓칠 수 없어요.
+
+**HANNA:** Das deckt sich mit der Ausbildung: Einmal ist Zufall, zweimal ist Zufall, dreimal ist ein Muster. Die Frau mit der roten Mütze an der Tür war schon in der Altstadt an Bord und hat kein einziges Mal auf ihr Handy gesehen.
+> 교육 때 배운 것과 일치해요. 한 번은 우연, 두 번도 우연, 세 번은 패턴. 문 옆에 빨간 모자를 쓴 여자는 구시가에서부터 타 있었고, 휴대폰을 한 번도 안 봤어요.
+
+**TOMÁŠ:** Rote Mütze, gut gemerkt. Wenn sie in Hellichova ebenfalls aussteigt, haben wir ein Problem. Wenn sie sitzen bleibt, war es Paranoia, und die ist im Dienst erlaubt.
+> 빨간 모자, 잘 기억했어요. 그 여자가 헬리호바에서 같이 내리면 문제가 생기는 겁니다. 그대로 앉아 있으면 피해망상이었던 거고, 근무 중에는 허용되는 일이죠.
+
+**HANNA:** Sie bleibt sitzen, und ich atme auf. Wir steigen aus, Ausstieg rechts. Der Park liegt hinter der Kirche.
+> 앉은 채로 있어요. 한숨 돌렸네요. 내립시다, 오른쪽 문이에요. 공원은 교회 뒤에 있어요.
 
 ## Szene 4 — Kampa · 캄파 섬, 사전 답사
 
@@ -178,6 +214,21 @@
 **TOMÁŠ:** Jetzt ist es elf Uhr zwanzig. Sie haben noch vierzig Minuten. Gehen Sie, aber erst, wenn ich Ihnen mit dem Kopf ein Zeichen gebe. Ich sehe mich zuerst um.
 > 지금 11시 20분입니다. 40분 남았어요. 가세요, 하지만 제가 고개로 신호를 줄 때까지만요. 먼저 주변을 살펴볼게요.
 
+**HANNA:** Eine Frage zur Mauer: Was, wenn der Ziegel heute früh von jemand anderem gelockert wurde, etwa von Kindern oder einem Gärtner? Dann würde alles gleich aussehen, wäre aber nichts.
+> 담에 관한 질문이에요. 벽돌이 오늘 아침 아이들이나 정원사 같은 다른 사람 때문에 헐거워진 거라면요? 그러면 겉보기엔 똑같은데 아무것도 아니겠죠.
+
+**TOMÁŠ:** Dann fänden Sie dahinter nur Spinnweben. Das ist der Preis dieser Methode: Sie arbeitet mit Zeichen, die auch Zufall sein könnten. Deshalb braucht sie zwei Zeichen, den Strich und den Ziegel, und deshalb traut man keinem allein.
+> 그러면 뒤에는 거미줄만 있겠죠. 이 방법의 대가입니다. 우연일 수도 있는 신호로 일하니까요. 그래서 신호가 둘, 즉 선과 벽돌이 필요하고, 그래서 하나만으로는 믿지 않는 거예요.
+
+**HANNA:** Zwei unabhängige Zeichen, die gleichzeitig falsch sein müssten. Das senkt die Wahrscheinlichkeit auf fast null. Sven würde sagen, das sei eine ordentliche Rechnung.
+> 동시에 틀려야 하는 독립된 두 신호군요. 확률이 거의 영으로 떨어져요. 스벤이라면 제대로 된 계산이라고 하겠네요.
+
+**TOMÁŠ:** Sven, der Mann mit den Gleichnissen. In Wien hat er erklärt, ein Konto sei ein Fluss, und ich habe mich gefragt, ob er Wasser oder Geld meint. Seine Rechnungen stimmen aber, das gebe ich zu.
+> 비유를 즐기는 스벤 말이군요. 빈에서 계좌는 강이라고 설명했는데, 물 얘기인지 돈 얘기인지 궁금했어요. 하지만 계산이 맞는 건 인정합니다.
+
+**HANNA:** Ich schätze ihn auch deshalb. Aber jetzt brauche ich Ihre Augen: Ich nehme den Weg über die Treppe, Sie die Brücke, und wir treffen uns hier in zehn Minuten wieder.
+> 저도 그래서 높이 평가해요. 하지만 이제 당신의 눈이 필요해요. 저는 계단 길로, 당신은 다리로 가서 10분 뒤에 여기서 다시 만나요.
+
 ## Szene 5 — Forschungsstelle · 보안 기록 연구소 접수처
 
 **TOMÁŠ:** Während wir warten, schlage ich vor, dass wir dem Institut einen Besuch abstatten, das ist nur zwei Straßen von hier entfernt. Alena arbeitet dort, und es kann nicht schaden, wenn ihre Kollegen uns offiziell als Besucher kennenlernen.
@@ -207,6 +258,15 @@
 **EMPFANG:** Am Wochenende leider nicht. Aber die Ausstellung im Erdgeschoss ist frei zugänglich. Sie endet um zwölf Uhr, nehmen Sie sich ruhig die Zeit.
 > 주말에는 아쉽게도 안 됩니다. 하지만 1층 전시는 자유롭게 보실 수 있어요. 12시에 끝나니 천천히 보세요.
 
+**HANNA:** Dann brauchen wir vielleicht noch Ihre Öffnungszeiten für die kommende Woche, damit wir nichts verpassen.
+> 그럼 다음 주 운영 시간을 알려 주세요. 놓치지 않도록요.
+
+**EMPFANG:** Dienstag und Donnerstag von neun bis siebzehn Uhr, mittwochs bis zwölf. Bringen Sie die Vollmacht bitte im Original mit, eine Kopie genügt uns nicht.
+> 화요일과 목요일은 9시부터 17시까지, 수요일은 12시까지입니다. 위임장은 원본으로 가져오세요. 사본은 인정되지 않습니다.
+
+**TOMÁŠ:** Das ist bei Auskünften aus Sicherheitsakten üblich. Vielen Dank, wir sind gut informiert.
+> 보안 기록 정보에서는 흔한 일이죠. 감사합니다, 충분히 안내받았습니다.
+
 **TOMÁŠ:** Das war unspektakulär, und genau das wollten wir. Man wird uns hier als Anwalt und Übersetzerin erinnern, wenn jemand später fragt. Und niemand wird sich an eine Frage nach einer bestimmten Historikerin erinnern.
 > 별일 없었네요. 우리가 바란 게 바로 그겁니다. 나중에 누가 물으면 여기서는 우리를 변호사와 번역가로 기억할 거예요. 특정 역사학자에 대해 물은 사람은 아무도 기억하지 못할 테고요.
 
@@ -230,6 +290,9 @@
 **HANNA:** Ja, die Handschuhe sind an. Ich ziehe den Ziegel einen Zentimeter heraus. Dahinter ist ein flaches Päckchen, in Öltuch eingeschlagen, ungefähr so groß wie ein Schulheft. Es ist trocken.
 > 네, 장갑 꼈어요. 벽돌을 1센티미터 빼냅니다. 뒤에 기름 먹인 천으로 싼 납작한 꾸러미가 있어요. 학생 공책 정도 크기예요. 말라 있어요.
 
+**TOMÁŠ:** Wer ohne Schere arbeitet, hatte es eilig oder wollte kein Werkzeug bei sich tragen. Das gehört später ins Protokoll.
+> 가위 없이 작업한 사람은 서둘렀거나 도구를 몸에 지니고 싶지 않았던 겁니다. 나중에 조서에 넣어 두세요.
+
 **TOMÁŠ:** Gut. Nehmen Sie es, schieben Sie den Ziegel genauso zurück, wie er war, und gehen Sie ohne Eile zur Haltestelle. Ich folge Ihnen in fünfzig Metern Abstand.
 > 좋아요. 꺼내서 벽돌을 원래대로 밀어 넣고 서두르지 말고 정류장으로 가세요. 50미터 거리를 두고 따라가겠습니다.
 
@@ -250,6 +313,15 @@
 
 **TOMÁŠ:** Das ist es. Wer dabei nicht aufgeregt ist, macht den Job zu lang oder zu schlecht. Wir treffen uns in meiner Kanzlei, ich nehme die Straßenbahn dahinter.
 > 정상입니다. 그럴 때 안 떨리는 사람은 이 일을 너무 오래 했거나 너무 못하는 거예요. 제 사무실에서 만납시다. 저는 뒤차를 타겠습니다.
+
+**HANNA:** Soll ich unterwegs noch einmal aussteigen, bevor ich zu deiner Kanzlei komme?
+> 사무실로 가기 전에 도중에 한 번 더 내릴까요?
+
+**TOMÁŠ:** Ja, eine Haltestelle früher, einmal um den Block und dann eine andere Bahn nehmen. Ein Muster, das man verlässt, kann niemand fortsetzen. Ich bin vierzig Minuten nach Ihnen da.
+> 네, 한 정거장 일찍 내려서 블록을 한 바퀴 돌고 다른 차를 타세요. 스스로 끊은 패턴은 아무도 이어 갈 수 없어요. 저는 당신보다 40분 뒤에 도착합니다.
+
+**HANNA:** Eine Haltestelle früher, ein Block, andere Bahn. Verstanden, wir sehen uns in deinem Büro.
+> 한 정거장 일찍, 한 블록, 다른 차. 알겠어요, 사무실에서 봬요.
 
 ## Szene 7 — Kanzlei Vrba · 토마시의 사무실, 자료 검토
 
@@ -280,6 +352,12 @@
 **TOMÁŠ:** Dreitausenddreihundertachtzehn Schrägstrich einundneunzig. Dann zweitausendzweihunderteinundzwanzig Schrägstrich neunzig, und viertausendachthundertzwölf Schrägstrich neunundachtzig. Alle vierstellig, Schrägstrich, zweistelliges Jahr.
 > 3318/91. 그다음 2221/90, 4812/89. 전부 네 자리, 사선, 두 자리 연도입니다.
 
+**TOMÁŠ:** Ich lege die Blätter jetzt in einen Umschlag, klebe ihn zu und beschrifte die Klebekante mit Datum, Uhrzeit und unseren Initialen. Wer ihn öffnet, zerstört das Siegel, und wir sehen es.
+> 지금 서류를 봉투에 넣고 풀칠한 뒤, 붙인 가장자리에 날짜, 시각, 우리 이니셜을 적겠습니다. 봉투를 여는 사람은 봉인을 깨게 되고 우리는 그걸 알아보게 됩니다.
+
+**HANNA:** Ein Papierstreifen und zwei Unterschriften. Lotte würde sagen, das sei nicht fälschungssicher, aber zumindest ehrlich. In Wien machen wir daraus ein richtiges System mit Siegelaufklebern.
+> 종이 띠 하나와 서명 두 개군요. 로테라면 위조 방지는 안 되지만 적어도 정직하다고 하겠죠. 빈에서는 이걸 봉인 스티커를 쓰는 제대로 된 체계로 만들 거예요.
+
 **HANNA:** Vierstellige Nummer, Schrägstrich, Jahr. Das ist dasselbe Schema wie bei den Registraturnummern, die ich aus Berlin kenne. Aus dem Ministerium für Staatssicherheit. Auch diese Nummern sind nach Vorgang und Jahr aufgebaut.
 > 네 자리 번호, 사선, 연도. 제가 베를린에서 아는 등록 번호와 같은 체계예요. 국가보안부 것이요. 그쪽 번호도 사안과 연도로 짜여 있어요.
 
@@ -288,6 +366,15 @@
 
 **HANNA:** Nein, es geht schon. Ich habe in meinem Notizbuch eine Nummer notiert, die ich nicht ansehe. Viertausendvierhunderteinundsiebzig Schrägstrich achtundsechzig. Es ist die Nummer, die auf der Liste meiner Mutter steht. Dieselbe Logik, dieselbe Handschrift der Registratur.
 > 아니요, 괜찮아요. 제 수첩에는 일부러 보지 않는 번호가 하나 적혀 있어요. 4471/68. 제 어머니의 명부에 있던 번호예요. 같은 논리, 같은 등록 담당의 필체예요.
+
+**TOMÁŠ:** Das dritte Blatt ist noch offen. Es ist ein handgeschriebener Zettel auf Tschechisch, vermutlich Alenas Schrift. Ich übersetze: »Das Wiener Konto hat einen Zwilling in Prag. Fragt nach dem Zweitschlüssel.« Mehr steht nicht darauf.
+> 세 번째 장이 남아 있네요. 체코어로 손글씨로 쓴 쪽지인데, 아마 알레나의 필체예요. 번역하면 이렇습니다. "빈 계좌에는 프라하에 쌍둥이가 있다. 보조 열쇠를 물어보라." 그 이상은 없어요.
+
+**HANNA:** Ein Zwilling in Prag, also eine zweite Kontoführung, die wir noch nicht kennen. Das gehört in Svens Hände, Zahlen verstehen mehr als wir. Und das Papier schicken wir an Lotte.
+> 프라하의 쌍둥이라면, 우리가 아직 모르는 두 번째 계좌 관리가 있다는 뜻이네요. 스벤에게 넘겨야겠어요. 숫자는 우리보다 그가 더 잘 아니까요. 종이는 로테에게 보내고요.
+
+**TOMÁŠ:** Wenn Lotte sagt, die Kopie sei gefälscht, bin ich erleichtert. Dann hätten wir einen Fälscher, und Fälscher hinterlassen Spuren. Echte Papiere sind ehrlicher, aber auch gefährlicher.
+> 로테가 사본이 위조라고 하면 오히려 안심일 겁니다. 그러면 위조범이 있는 거고, 위조범은 흔적을 남기니까요. 진짜 서류는 더 정직하지만 더 위험하기도 해요.
 
 **TOMÁŠ:** Ich verstehe. Dann sollten Sie aus gutem Grund nicht weiterlesen. Soll ich die Blätter an mich nehmen und die Spalten selbst auswerten?
 > 알겠습니다. 그렇다면 더 읽지 않으시는 편이 좋겠군요. 제가 이 장들을 맡아 열을 직접 분석할까요?
@@ -332,6 +419,18 @@
 
 **JUDITH:** Gut. Und noch etwas, das nicht in den Aktenvermerk gehört: Sie machen das besser, als Sie denken. Rufen Sie mich an, wenn der Moment kommt, in dem Sie doch etwas lesen müssen. Dann entscheiden wir gemeinsam, wie.
 > 좋습니다. 그리고 업무 기록에는 넣지 않을 말씀인데요, 생각보다 훨씬 잘하고 계세요. 그래도 뭔가 읽어야 하는 순간이 오면 저에게 전화하세요. 그때는 방법을 같이 정합시다.
+
+**HANNA:** Eine Frage noch zu Herrn Vrba. Er kennt die Mandatsstrukturen dieser Kanzleien von innen. Brauchen wir von ihm eine schriftliche Verschwiegenheitserklärung, bevor er Originale in die Hand bekommt?
+> 브르바 씨에 관해 한 가지 더요. 그는 이런 법률사무소의 의뢰 구조를 안에서 압니다. 원본을 다루기 전에 서면 비밀유지 서약서를 받아야 할까요?
+
+**JUDITH:** Unbedingt, und sie sollte förmlich sein. Er wird nach dem Verpflichtungsgesetz zur Geheimhaltung verpflichtet, damit gilt für ihn auch der Strafrahmen für den Verrat von Dienstgeheimnissen. Ich schicke Ihnen das Formular noch heute über die sichere Leitung.
+> 반드시 받아야 하고, 형식을 갖춰야 합니다. 의무부과법에 따라 비밀유지 의무를 공식적으로 지게 되고, 그러면 직무상 비밀 누설에 대한 형량 범위도 그에게 적용됩니다. 오늘 안에 보안 회선으로 양식을 보내 드릴게요.
+
+**HANNA:** Das erledige ich heute Abend. Und bei Frau Svobodová? Ein solches Papier wäre vermutlich der Moment, in dem sie sich zurückzieht.
+> 오늘 저녁에 처리하겠습니다. 스보보도바 씨는요? 그런 서류를 내밀면 아마 그분은 물러설 거예요.
+
+**JUDITH:** Dann besprechen wir das, wenn sie bereit ist, mit uns zu reden. Quellen, die freiwillig Material liefern, behandeln wir anders als Teammitglieder, aber auch dort muss die Herkunft dokumentiert sein.
+> 그 문제는 그분이 우리와 이야기할 준비가 됐을 때 논의하죠. 자발적으로 자료를 주는 정보원은 팀원과 다르게 다루지만, 그 경우에도 출처는 기록되어야 합니다.
 
 **HANNA:** Danke, Frau Maier. Das bedeutet mir mehr, als es sich anhört. Ich melde mich, sobald wir wissen, was die Treuhandgesellschaft in Wien mit diesem Konto zu tun hat.
 > 감사합니다, 마이어 씨. 들리는 것보다 제게는 훨씬 큰 의미가 있어요. 빈의 신탁회사가 이 계좌와 어떤 관계인지 알게 되는 대로 연락드리겠습니다.
@@ -380,6 +479,33 @@
 **TOMÁŠ:** Weil ich zu lange Verträge geschrieben habe, hinter denen ich nicht stehen konnte. Irgendwann will man nicht mehr nur wissen, wer unterschreibt, sondern auch, wem das Geld am Ende gehört. Außerdem mag ich Rätsel, wie Alena, nur habe ich es nie zugegeben.
 > 책임질 수 없는 계약서를 너무 오래 썼기 때문이야. 언젠가는 누가 서명하는지만이 아니라 그 돈이 결국 누구 것인지도 알고 싶어져. 게다가 나도 알레나처럼 수수께끼를 좋아해. 인정한 적이 없었을 뿐이지.
 
+**HANNA:** Und deine Familie? Hat sie mitgetragen, dass du die große Kanzlei verlassen hast?
+> 가족은? 네가 큰 사무소를 떠난 걸 받아들였어?
+
+**TOMÁŠ:** Meine Frau sagt, ich sei dadurch endlich wieder abends zu Hause, und meine Tochter findet, dass ich zu viele Kriminalromane lese. Beides stimmt. Und du? Wartet jemand auf dich?
+> 아내는 덕분에 드디어 저녁에 집에 있게 됐다고 하고, 딸은 내가 추리소설을 너무 많이 읽는다고 해. 둘 다 맞아. 너는? 기다리는 사람이 있어?
+
+**HANNA:** Eine Mutter, die jeden Sonntag anruft, und einen Kollegen, der mir Witze schickt, wenn ich schlecht schlafe. Das reicht für den Anfang.
+> 일요일마다 전화하는 어머니와, 내가 잠을 못 자면 농담을 보내 주는 동료가 있어. 시작하기엔 충분해.
+
+**TOMÁŠ:** Eine Mutter, die anruft, ist mehr, als manche haben. Du solltest sie nicht belügen, wenn es sich vermeiden lässt.
+> 전화해 주는 어머니가 있다는 건 어떤 사람들에겐 없는 큰 것이야. 피할 수 있다면 거짓말은 하지 않는 게 좋아.
+
+**HANNA:** Ich lüge nicht, ich lasse etwas aus. Das ist ein Unterschied, den nur Juristen und Agenten schätzen, und trotzdem fühlt er sich in der Brust nicht anders an.
+> 거짓말이 아니라 일부를 빼놓는 거야. 법률가와 요원만 높이 치는 차이인데, 그래도 가슴으로는 다르게 느껴지지 않아.
+
+**TOMÁŠ:** Dann sind wir uns einig. Und jetzt iss, bevor der Knödel kalt wird. Ein Knödel verzeiht vieles, aber keine Verspätung.
+> 그럼 의견이 같네. 이제 먹어, 크네들 식기 전에. 크네들은 웬만한 건 용서해도 늦는 건 용서하지 않아.
+
+**KELLNERIN:** War alles recht? Hier ist Ihre Rechnung: Svíčková, Karpfen, ein großes Pils, ein Wasser und das Brot mit Schmalz. Das macht vierhundertneunzig Kronen.
+> 다 괜찮으셨어요? 계산서입니다. 스비치코바, 잉어, 필스너 큰 잔, 물, 그리고 빵과 돼지기름. 합계 490코루나입니다.
+
+**TOMÁŠ:** Ich übernehme das, ich buche es als Auslagen für das Mandat. Hier sind fünfhundertfünfzig, der Rest ist für Sie.
+> 제가 낼게요. 사건 지출로 처리할 겁니다. 550 여기 있어요. 나머지는 팁입니다.
+
+**KELLNERIN:** Vielen Dank, das ist sehr freundlich. Einen schönen Abend noch!
+> 정말 감사합니다, 친절하시네요. 좋은 저녁 보내세요!
+
 **KELLNERIN:** So, ein großes Pils, ein Wasser, die Svíčková und der Karpfen. Guten Appetit. Möchten Sie noch etwas bestellen?
 > 필스너 큰 잔, 물, 스비치코바, 잉어 나왔습니다. 맛있게 드세요. 더 주문하시겠어요?
 
@@ -403,6 +529,18 @@
 **ALENA:** Ich habe Ihnen das Material nicht ohne Grund so übergeben. Mein Institut hat vor drei Wochen angefangen, Zugriffe in unserem Archivsystem zu protokollieren, die niemand beauftragt hat. Ich möchte nicht, dass mein Name auf irgendeinem Zettel steht, bevor ich weiß, mit wem ich es zu tun habe.
 > 이유 없이 이런 방식으로 자료를 드린 게 아니에요. 3주 전부터 제 연구소에서 아무도 지시하지 않은 보관 시스템 접속 기록이 생기기 시작했어요. 상대가 누군지 알기 전에는 제 이름이 어떤 쪽지에도 적히길 원하지 않습니다.
 
+**HANNA:** Von wem stammen diese Zugriffe, aus Ihrem Haus oder von außen?
+> 그 접속은 누구의 것인가요? 연구소 내부인가요, 외부인가요?
+
+**ALENA:** Das weiß ich nicht, und das ist das Beunruhigende. Die Protokolle zeigen die Kennung eines Dienstkontos, das offiziell seit zwei Jahren stillgelegt ist. Ich habe es nur zufällig gesehen, weil ich abends länger arbeite als die anderen.
+> 모르겠고, 그게 불안한 점이에요. 기록에는 공식적으로 2년 전부터 폐쇄된 업무 계정의 식별자가 나와요. 제가 다른 사람보다 저녁에 오래 일해서 우연히 본 거예요.
+
+**HANNA:** Ein stillgelegtes Konto, das wieder aktiv wird. Es klingt, als hätte jemand Zugang zu Ihrem Archiv, der keinen haben dürfte. Haben Sie das Ihrer Leitung gemeldet?
+> 폐쇄된 계정이 다시 활동한다니, 접근 권한이 없어야 할 누군가가 기록 보관소에 들어온 것처럼 들리네요. 기관장께 보고하셨나요?
+
+**ALENA:** Nein, aus demselben Grund, aus dem ich nicht auf einem Zettel stehen will. Ich weiß nicht, wem im Haus ich trauen darf. Deshalb habe ich beschlossen, mit Menschen zu sprechen, die nicht zum Haus gehören.
+> 아니요, 제 이름이 쪽지에 오르는 걸 원치 않는 것과 같은 이유로요. 연구소 안에서 누구를 믿어도 되는지 모릅니다. 그래서 연구소 밖의 사람들과 이야기하기로 했어요.
+
 **HANNA:** Das verstehe ich. Wir haben ähnliche Bedenken. Darf ich fragen, ob Sie bereit wären, sich persönlich zu treffen, an einem Ort, den Sie bestimmen?
 > 이해합니다. 저희도 같은 우려가 있어요. 직접 만나 주실 수 있을까요? 장소는 정하시는 대로요.
 
@@ -420,6 +558,15 @@
 
 **ALENA:** Danken Sie mir, wenn es vorbei ist. Bis heute Abend, Frau Brandl. Und bitte vergessen Sie nicht, die Karte in der Bahn zu entwerten.
 > 모든 게 끝나면 고마워하세요. 오늘 밤에 뵙죠, 브란들 씨. 그리고 차 안에서 표 찍는 거 잊지 마세요.
+
+**TOMÁŠ:** Und? Du siehst aus, als hättest du gerade eine Klausur bestanden.
+> 어때? 방금 시험에 합격한 사람 같은 얼굴인데.
+
+**HANNA:** Ich weiß nicht, ob wir bestanden haben oder ob die Klausur erst jetzt beginnt. Hol bitte deinen Mantel, Tomáš. Wir haben neunzig Minuten und zwei Straßenbahnen.
+> 합격했는지, 시험이 이제 시작되는 건지 모르겠어. 코트 가져와, 토마시. 우리에겐 90분과 트램 두 대가 있어.
+
+**TOMÁŠ:** Und eine Tortenpause hätte ich auch vorgeschlagen, aber die lassen wir weg. Los, bevor Alena es sich anders überlegt.
+> 케이크 먹는 휴식도 제안하려 했지만 그건 빼자. 가자, 알레나가 마음을 바꾸기 전에.
 
 ## Schlüsselausdrücke (핵심 표현)
 
