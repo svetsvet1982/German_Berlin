@@ -304,11 +304,11 @@
 **HANNA:** Das ist einfach und überprüfbar, zumindest oberflächlich. Ich habe in der Tasche sogar eine Visitenkarte der Dresdner Übersetzerin, die es wirklich gibt.
 > 단순하고, 적어도 겉으로는 확인 가능하군요. 가방에는 실제로 존재하는 드레스덴 번역가의 명함도 들어 있어요.
 
-**TOMÁŠ:** Jetzt ist es elf Uhr zwanzig. Sie haben noch vierzig Minuten. Gehen Sie, aber erst, wenn ich Ihnen mit dem Kopf ein Zeichen gebe. Ich sehe mich zuerst um.
-> 지금 11시 20분입니다. 40분 남았어요. 가세요, 하지만 제가 고개로 신호를 줄 때까지만요. 먼저 주변을 살펴볼게요.
+**TOMÁŠ:** Jetzt ist es elf Uhr zwanzig. Sie haben noch hundert Minuten. Gehen Sie, aber erst, wenn ich Ihnen mit dem Kopf ein Zeichen gebe. Ich sehe mich zuerst um.
+> 지금 11시 20분입니다. 100분 남았어요. 가세요, 하지만 제가 고개로 신호를 줄 때까지만요. 먼저 주변을 살펴볼게요.
 
-**HANNA:** Vierzig Minuten sind genug, wenn nichts dazwischenkommt. Ich gehe langsam, damit ich an der Mauer nicht atemlos wirke.
-> 방해만 없다면 40분이면 충분해요. 벽 앞에서 숨 가빠 보이지 않게 천천히 걸어갈게요.
+**HANNA:** Hundert Minuten sind genug, wenn nichts dazwischenkommt. Ich gehe langsam, damit ich an der Mauer nicht atemlos wirke.
+> 방해만 없다면 100분이면 충분해요. 벽 앞에서 숨 가빠 보이지 않게 천천히 걸어갈게요.
 
 **TOMÁŠ:** Gut so. Und denken Sie an die Handschuhe, bevor Sie den Ziegel berühren. Das ist Regel drei, und die gilt auch für Anfänger mit Talent.
 > 좋습니다. 그리고 벽돌을 만지기 전에 장갑을 기억하세요. 그건 세 번째 규칙이고, 재능 있는 초보자에게도 적용됩니다.

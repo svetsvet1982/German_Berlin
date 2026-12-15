@@ -62,8 +62,8 @@
 **HANNA:** Der Dienst wird dir antworten, aber mit Verspätung und mit Schwärzungen. Das kenne ich.
 > 조직은 답을 하겠지만 늦게, 그리고 먹칠한 채로 줄 거야. 나는 그런 걸 알아.
 
-**JUDITH:** Dann plane ich mit Verspätung und Schwärzungen. Ich brauche jemanden, der mir die Lücken schnell erklärt. Hast du morgen früh Zeit? Der Beschluss soll am Vormittag vorliegen, die Durchsuchung ist für den frühen Morgen darauf angesetzt.
-> 그럼 지연과 먹칠을 전제로 계획할게. 빈틈을 빨리 설명해 줄 사람이 필요해. 내일 아침 시간 돼? 영장은 오전에 나와야 하고, 수색은 그다음 이른 아침으로 잡혀 있어.
+**JUDITH:** Dann plane ich mit Verspätung und Schwärzungen. Ich brauche jemanden, der mir die Lücken schnell erklärt. Hast du heute Zeit? Der Beschluss soll am Nachmittag vorliegen, die Durchsuchung ist für den frühen Morgen darauf angesetzt.
+> 그럼 지연과 먹칠을 전제로 계획할게. 빈틈을 빨리 설명해 줄 사람이 필요해. 오늘 시간 돼? 영장은 오후에 나와야 하고, 수색은 그다음 이른 아침으로 잡혀 있어.
 
 **HANNA:** Ich habe offiziell nichts anderes zu tun. Ich bin die am besten bezahlte Zeugin der Stadt.
 > 공식적으로는 달리 할 일이 없어. 난 이 도시에서 가장 급여를 잘 받는 증인이야.

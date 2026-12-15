@@ -240,8 +240,8 @@
 **YUSUF:** Hallo zusammen, ich sehe euch beide, aber mein Bild friert gerade immer wieder ein. Bei eingefrorenen Konten sollte wenigstens die Verbindung flüssig laufen, oder?
 > 안녕하세요 다들, 두 분이 보이는데 제 화면이 자꾸 멈춰요. 동결된 계좌가 있는 마당에 연결이라도 매끄러워야 하는 거 아닌가요?
 
-**HANNA:** Dein Witz hat sich gerade so eingefroren wie die Konten. Wie weit bist du mit den Kontodaten, die Frau Keller uns gestern Abend freigegeben hat?
-> 네 농담이 방금 계좌처럼 얼어붙었어. 켈러 검사가 어젯밤 열어 준 계좌 데이터는 어디까지 했어?
+**HANNA:** Dein Witz hat sich gerade so eingefroren wie die Konten. Wie weit bist du mit den Kontodaten, die Frau Keller uns heute früh freigegeben hat?
+> 네 농담이 방금 계좌처럼 얼어붙었어. 켈러 검사가 오늘 아침 열어 준 계좌 데이터는 어디까지 했어?
 
 **YUSUF:** Ich habe alle elf Konten in einer Graphdatenbank zusammengeführt. Das sind über viertausend Transaktionen in sechs Jahren. Ich teile jetzt meinen Bildschirm, dann seht ihr die Karte der Zahlungsflüsse.
 > 11개 계좌를 전부 그래프 데이터베이스에 통합했어요. 6년 동안 거래가 4천 건이 넘어요. 이제 화면을 공유할게요, 자금 흐름 지도를 보실 수 있어요.
@@ -279,8 +279,8 @@
 **JUDITH:** Das ist ein zusätzliches Delikt, nämlich Steuerhinterziehung beziehungsweise unberechtigte Gemeinnützigkeit. Das bringt uns zur Frage, ob die Finanzverwaltung die Anerkennung als gemeinnützig widerrufen kann.
 > 추가 범죄죠, 세금 포탈 또는 부당한 공익 지위요. 그러면 세무당국이 공익 인정을 취소할 수 있느냐는 문제가 따라와요.
 
-**HANNA:** Dazu können wir später den Bundesrechnungshof und die Finanzbehörde anfragen. Yusuf, was ist mit den Auffälligkeiten? Du hattest mir gestern geschrieben, dass du ein Muster entdeckt hast.
-> 그건 나중에 연방회계감사원과 세무 당국에 문의할 수 있어요. 유수프, 이상 징후는 어떻게 됐어? 어제 패턴을 발견했다고 썼잖아.
+**HANNA:** Dazu können wir später den Bundesrechnungshof und die Finanzbehörde anfragen. Yusuf, was ist mit den Auffälligkeiten? Du hattest mir vorhin geschrieben, dass du ein Muster entdeckt hast.
+> 그건 나중에 연방회계감사원과 세무 당국에 문의할 수 있어요. 유수프, 이상 징후는 어떻게 됐어? 아까 패턴을 발견했다고 썼잖아.
 
 **YUSUF:** Ja, es gibt drei. Erstens: Alle Eingänge liegen knapp unter der Meldeschwelle. Zweitens: Immer am letzten Werktag des Quartals wandert ein runder Betrag von der Albis zur Limmat Treuhand und wieder zurück, ohne dass sich etwas ändert. Drittens: Eine Zahlung an einen Vermittler taucht in jedem Quartal auf.
 > 네, 세 가지가 있어요. 첫째, 모든 입금이 보고 기준 바로 아래예요. 둘째, 매 분기 마지막 영업일에 알비스에서 림마트 신탁으로 딱 떨어지는 금액이 갔다가 아무것도 변하지 않은 채 되돌아와요. 셋째, 중개인에게 가는 지급이 분기마다 나타나요.

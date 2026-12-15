@@ -237,8 +237,8 @@
 **HANNA:** Ich warte hier. Der Sessel ist erstaunlich bequem, und von hier sehe ich den Monitor.
 > 여기서 기다릴게요. 의자가 놀랄 만큼 편하고 여기서 모니터도 보여요.
 
-**AYDIN:** Hier bitte, schwarz mit Milch. Ich will dich nicht überfallen, Hanna. Ich weiß, dass du wegen deines Dienstes nicht mit mir sprechen darfst, und ich werde dich nicht fragen, was du nicht sagen kannst.
-> 자, 우유 넣은 커피. 널 기습하려는 게 아니야, 한나. 근무 때문에 나와 얘기할 수 없다는 걸 알아, 네가 말 못 하는 건 묻지 않을게.
+**AYDIN:** Hier bitte, mit etwas Milch. Ich will dich nicht überfallen, Hanna. Ich weiß, dass du wegen deines Dienstes nicht mit mir sprechen darfst, und ich werde dich nicht fragen, was du nicht sagen kannst.
+> 자, 우유 조금 넣은 커피. 널 기습하려는 게 아니야, 한나. 근무 때문에 나와 얘기할 수 없다는 걸 알아, 네가 말 못 하는 건 묻지 않을게.
 
 **HANNA:** Das ist freundlich, aber ich frage mich, warum Sie, warum du dann überhaupt mit mir sprichst.
 > 친절하시네요, 그런데 그럼 왜 저와, 아니 나와 이야기하는지 궁금해.
@@ -449,11 +449,11 @@
 **AYDIN:** Weil ein Stiftungsvorstand dreimal in sechs Wochen nach Wien geflogen ist und jedes Mal dieselbe Kanzlei besucht hat. Ich sage dir nicht mehr, aber ich sage dir, dass ich es weiß.
 > 재단 이사 한 명이 6주 동안 세 번 빈에 갔고 매번 같은 법률사무소를 방문했어. 더는 말 안 하지만 내가 안다는 건 말해 줄게.
 
-**HANNA:** Dann ist das, was Aurich in Bern meinte, als er von einem "letzten Treuhänder" sprach. Ich habe es nicht ganz verstanden, jetzt ergibt es einen Sinn.
-> 그럼 아우리히가 베른에서 "마지막 수탁자"라고 한 말이 그거였어. 완전히 이해하지 못했는데 이제 말이 돼.
+**HANNA:** Dann ist das vielleicht der Grund, warum Aurich in Bern sagte, er sei nur der "Verwalter" gewesen und nie der Kopf. Ich habe es nicht ganz verstanden, jetzt ergibt es einen Sinn.
+> 그럼 아우리히가 베른에서 자기는 두뇌가 아니라 "관리인"일 뿐이었다고 한 게 그래서일지도 몰라. 완전히 이해하지 못했는데 이제 말이 돼.
 
-**AYDIN:** Er hat dir das gesagt? Dann ist die Aufzeichnung wichtiger, als ich dachte. Ich möchte sie nicht, Hanna, ich möchte nur, dass du weißt: Wenn die Ausschüsse und die Genehmigungen zu lange dauern, gibt es einen zweiten Weg.
-> 그가 그렇게 말했어? 그럼 녹음은 내가 생각한 것보다 중요하네. 달라는 게 아니야, 한나, 위원회와 허가가 너무 오래 걸리면 두 번째 길이 있다는 걸 알아 두라는 거야.
+**AYDIN:** Er hat sich dir gegenüber so bezeichnet? Dann ist die Aufzeichnung wichtiger, als ich dachte. Ich möchte sie nicht, Hanna, ich möchte nur, dass du weißt: Wenn die Ausschüsse und die Genehmigungen zu lange dauern, gibt es einen zweiten Weg.
+> 그가 너한테 자기를 그렇게 불렀다고? 그럼 녹음은 내가 생각한 것보다 중요하네. 달라는 게 아니야, 한나, 위원회와 허가가 너무 오래 걸리면 두 번째 길이 있다는 걸 알아 두라는 거야.
 
 **HANNA:** Ich verstehe, was du anbietest, und ich lasse es mir durch den Kopf gehen. Aber ich werde zuerst alle Wege nutzen, die das Gesetz vorsieht, einschließlich der Teilgenehmigung.
 > 네가 제안하는 게 뭔지 이해하고 생각해 볼게. 하지만 먼저 부분 허가를 포함해 법이 정한 모든 길을 이용할 거야.

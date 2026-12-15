@@ -164,8 +164,8 @@
 **HANNA:** Natürlich. Zuerst die Fakten, dann die Namen. Bernd, kannst du die Aufnahme der letzten Tage prüfen, ob die Wanze etwas Konkretes aufgezeichnet hat?
 > 물론이지. 사실이 먼저고 이름은 그다음. 베른트, 최근 며칠 녹음에서 이 도청기가 구체적인 걸 녹음했는지 확인해 줄 수 있어?
 
-**BERND:** Sie hat keinen Speicher, sie schickt alles live. Aber die Funkprotokolle stehen im Analysator. Ich habe vier Zeitfenster: Dienstag, Mittwoch und Donnerstag der vorletzten Woche, jeweils am späten Abend.
-> 이건 저장 장치가 없고 전부 실시간으로 보내. 하지만 분석기에 전파 기록이 남아 있어. 시간대는 네 개야. 지지난 주 화, 수, 목요일, 각각 늦은 밤.
+**BERND:** Sie hat keinen Speicher, sie schickt alles live. Aber die Funkprotokolle stehen im Analysator. Ich habe drei Zeitfenster: Dienstag, Mittwoch und Donnerstag der vorletzten Woche, jeweils am späten Abend.
+> 이건 저장 장치가 없고 전부 실시간으로 보내. 하지만 분석기에 전파 기록이 남아 있어. 시간대는 세 개야. 지지난 주 화, 수, 목요일, 각각 늦은 밤.
 
 **HANNA:** Genau die Abende, an denen wir die Fassungen besprochen haben. Schreib mir die Zeiten bitte auf, Minute genau.
 > 바로 우리가 판본을 논의한 저녁들이네. 시각을 분 단위로 적어 줘.
@@ -424,8 +424,8 @@
 
 ## Szene 10 — Kellerraum des Sicherheitshauses · 월요일 저녁
 
-**BERND:** Hier unten im Keller ist das Funkprotokoll aus dem Analysator ausgelesen worden. Ich habe alle vier Sendefenster, und die Wanze hat bei jedem Fenster mehrere Minuten lang gesendet, also hat in diesen Minuten jemand im Raum gesprochen.
-> 이 지하에서 분석기의 전파 기록을 읽어 냈어. 송신 구간이 네 개인데, 구간마다 도청기가 몇 분씩 송신했어. 그러니까 그 시간에 누군가 방에서 말을 했다는 뜻이야.
+**BERND:** Hier unten im Keller ist das Funkprotokoll aus dem Analysator ausgelesen worden. Ich habe alle drei Sendefenster, und die Wanze hat bei jedem Fenster mehrere Minuten lang gesendet, also hat in diesen Minuten jemand im Raum gesprochen.
+> 이 지하에서 분석기의 전파 기록을 읽어 냈어. 송신 구간이 세 개인데, 구간마다 도청기가 몇 분씩 송신했어. 그러니까 그 시간에 누군가 방에서 말을 했다는 뜻이야.
 
 **HANNA:** Zeig mir die Zeiten. Dienstag zweiundzwanzig Uhr vierzehn bis zweiundzwanzig Uhr einundvierzig, richtig?
 > 시각을 보여 줘. 화요일 22시 14분부터 22시 41분까지, 맞지?

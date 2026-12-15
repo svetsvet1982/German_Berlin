@@ -160,8 +160,8 @@
 **HANNA:** Ohne Pass könnte ich Litauen nicht verlassen, und dann würde mein Aufenthalt hier faktisch von einem Richter bestimmt. Gibt es Alternativen, zum Beispiel eine Sicherheitsleistung?
 > 여권이 없으면 리투아니아를 떠날 수 없고, 그러면 제 체류는 사실상 판사가 정하게 되겠네요. 대안이 있나요, 예를 들어 보증금 같은 거요?
 
-**PETRAUSKAITĖ:** Eine Kaution ist möglich, allerdings meist nur bei Vermögensdelikten. Bei Ihnen wäre eher eine Meldeauflage denkbar, die ich vorsorglich beantragen würde. Dafür brauchen wir einen festen Wohnsitz, und auch das spricht für das Hotel.
-> 보석금은 가능하지만 보통 재산 범죄에만 해당해요. 당신에게는 출석 신고 조건이 더 가능성 있고, 그걸 사전에 신청하겠어요. 그러려면 고정 거주지가 필요한데, 호텔이라는 점도 그 요건에 유리해요.
+**PETRAUSKAITĖ:** Eine Kaution ist möglich, allerdings meist nur bei Vermögensdelikten. Bei Ihnen wäre eher eine Meldeauflage denkbar, die ich vorsorglich beantragen würde. Dafür brauchen wir einen festen Wohnsitz, und auch das spricht dafür, dass Sie in der Wohnung bleiben.
+> 보석금은 가능하지만 보통 재산 범죄에만 해당해요. 당신에게는 출석 신고 조건이 더 가능성 있고, 그걸 사전에 신청하겠어요. 그러려면 고정 거주지가 필요한데, 지금 빌린 아파트도 그 요건에 유리해요.
 
 **HANNA:** Eine Meldeauflage wäre lästig, aber damit könnte ich leben. Wichtig ist nur, dass ich meinen Pass behalte.
 > 출석 신고 조건은 번거롭겠지만 감수할 수 있어요. 중요한 건 여권을 지키는 것뿐이에요.
@@ -175,8 +175,8 @@
 **PETRAUSKAITĖ:** Betrachten Sie es als taktische Entscheidung. Ein fester Ort ist in diesem Fall ein Schutz, kein Gefängnis. Wer sich festlegt, wirkt glaubwürdig.
 > 전술적 결정이라고 생각하세요. 이 경우 고정된 장소는 보호이지 감옥이 아니에요. 자리를 잡은 사람은 신뢰를 줍니다.
 
-**HANNA:** Das ist ein guter Gedanke, und ich übernehme ihn. Ich nehme das Hotel für drei Nächte und verlängere dann, wenn es nötig ist.
-> 좋은 생각이고 받아들일게요. 호텔을 3박 잡고 필요하면 연장할게요.
+**HANNA:** Das ist ein guter Gedanke, und ich übernehme ihn. Ich bleibe in der Wohnung in Žvėrynas, ich habe sie für einen Monat gemietet.
+> 좋은 생각이고 받아들일게요. 즈베리나스 아파트에 머무를게요, 한 달 계약으로 빌렸어요.
 
 ## Szene 4 — Kanzlei Petrauskaitė · 위임 계약과 연락 절차
 
@@ -198,8 +198,8 @@
 **HANNA:** Mache ich, ich sammle jede Quittung in einem Umschlag. Ordnung ist das Einzige, was ich in diesen Tagen vollständig kontrollieren kann.
 > 그럴게요, 영수증은 모두 봉투에 모을게요. 요즘 제가 완전히 통제할 수 있는 건 정리정돈뿐이니까요.
 
-**PETRAUSKAITĖ:** Danke. Jetzt zu einem praktischen Punkt: Ich möchte, dass Sie bis auf Weiteres nicht mehr in der Wohnung in Žvėrynas übernachten. Die Adresse ist über den Vermieter und die Hausverwaltung leicht zu finden.
-> 감사합니다. 이제 실무적인 점이에요. 당분간 즈베리나스 아파트에서 자지 마세요. 그 주소는 집주인과 관리 사무소를 통해 쉽게 알아낼 수 있어요.
+**PETRAUSKAITĖ:** Danke. Allerdings noch ein praktischer Punkt: Ich möchte, dass Sie bis auf Weiteres nicht mehr in der Wohnung in Žvėrynas übernachten. Die Adresse ist über den Vermieter und die Hausverwaltung leicht zu finden.
+> 감사합니다. 다만 실무적인 점이 하나 더 있어요. 당분간 즈베리나스 아파트에서 자지 마세요. 그 주소는 집주인과 관리 사무소를 통해 쉽게 알아낼 수 있어요.
 
 **HANNA:** Ich habe daran auch schon gedacht. Ein Hotel wäre besser, auch wenn es ein Register gibt, in das sie einsehen können, aber dort gibt es wenigstens einen Empfang und Kameras.
 > 저도 이미 생각했어요. 호텔이 낫겠죠, 열람할 수 있는 숙박부가 있긴 하지만 적어도 프런트와 카메라가 있으니까요.

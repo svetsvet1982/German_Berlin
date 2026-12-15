@@ -251,8 +251,8 @@
 **LOTTE:** Ja, das ist viel besser. Ich sehe Wasserzeichen, ein Blatt mit zwei Linien, vermutlich ein Papier aus den frühen Sechzigern, österreichische Herstellung. Das passt zu der Beschriftung. Frau Becker, bitte fotografieren Sie jeden Bogen einmal mit Streiflicht und einmal im normalen Licht.
 > 네, 훨씬 낫네요. 워터마크가 보입니다, 줄이 두 개 있는 잎 모양이고, 육십 년대 초반 오스트리아산 종이로 보입니다. 표기와 맞습니다. 베커 씨, 모든 장을 비스듬한 빛과 일반 빛으로 한 번씩 찍어 주세요.
 
-**HANNA:** Mache ich, Lotte. Ich habe übrigens eine Frage an dich, nicht nur zum Papier. Wir arbeiten seit zwei Wochen zusammen, und du sagst immer noch Frau Becker zu mir. Ist das Absicht?
-> 그렇게 할게요, 로테. 그리고 종이 말고도 질문이 하나 있어요. 우리가 이 주째 함께 일하는데 아직도 저를 베커 씨라고 부르시네요. 일부러 그러시는 건가요?
+**HANNA:** Mache ich, Lotte. Ich habe übrigens eine Frage an dich, nicht nur zum Papier. Wir arbeiten seit gut einer Woche zusammen, und du sagst immer noch Frau Becker zu mir. Ist das Absicht?
+> 그렇게 할게요, 로테. 그리고 종이 말고도 질문이 하나 있어요. 우리가 일주일 넘게 함께 일하는데 아직도 저를 베커 씨라고 부르시네요. 일부러 그러시는 건가요?
 
 **LOTTE:** Es ist Absicht und gleichzeitig keine mehr. Ich wollte erst sehen, wie du arbeitest. Du hast in der Woche vor der Abreise zwei Stunden lang meine Befunde protokolliert, ohne sie zu kürzen, und das genügt mir. Wenn du nichts dagegen hast: Ich bin Lotte, und wir sagen du.
 > 의도였고, 동시에 이제는 아닙니다. 먼저 당신이 어떻게 일하는지 보고 싶었어요. 출발 전 주에 두 시간 동안 제 소견을 줄이지 않고 기록하는 걸 봤고, 그걸로 충분합니다. 괜찮다면 저는 로테이고 우리는 말을 놓겠습니다.
@@ -380,8 +380,8 @@
 **KONRAD:** Sie hieß „Hilfswerk Lindenhof“, ein eingetragener Verein, Sitz Wien, gegründet 1961. Die Umwandlung in eine Privatstiftung kam erst 1994. Ich habe vor Jahren eine Akte dazu gelesen. Das Gedächtnis eines alten Analysten, Hanna, das ist alles, was mir geblieben ist.
 > “힐프스베르크 린덴호프”라는 이름이었고, 빈에 소재한 등록 사단이었어. 1961년 설립이야. 민간재단으로의 전환은 1994년에야 이뤄졌지. 몇 년 전에 그에 대한 서류를 읽었단다. 늙은 분석가의 기억력, 한나, 그게 내게 남은 전부란다.
 
-**HANNA:** Das ist genau der Name, der auf der Kiste steht, zumindest auf dem Briefkopf. Du hast ein bemerkenswertes Gedächtnis, Konrad. Ich hatte den Namen zum ersten Mal vor zwei Wochen gehört.
-> 바로 그 이름이에요, 적어도 편지 머리글에는요. 기억력이 놀라워요, 콘라트. 저는 이 이름을 이 주 전에야 처음 들었어요.
+**HANNA:** Das ist genau der Name, der auf der Kiste steht, zumindest auf dem Briefkopf. Du hast ein bemerkenswertes Gedächtnis, Konrad. Ich hatte den Namen zum ersten Mal vor gut einer Woche gehört.
+> 바로 그 이름이에요, 적어도 편지 머리글에는요. 기억력이 놀라워요, 콘라트. 저는 이 이름을 일주일 조금 넘게 전에야 처음 들었어요.
 
 **KONRAD:** Das ist keine Kunst, wenn man dreißig Jahre am selben Tisch sitzt. Hast du Efraim Landau vertraut?
 > 삼십 년 동안 같은 책상에 앉아 있으면 어려운 일이 아니란다. 에프라임 랜다우를 믿었니?

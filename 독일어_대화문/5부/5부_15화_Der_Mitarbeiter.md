@@ -136,8 +136,8 @@
 **RENATE:** Bring ein Roggenbrot vom Bäcker an der Ecke mit, das mit den Kümmelkörnern. Und sag mir ehrlich, ist es gefährlich, woran du gerade arbeitest? Ich frage nicht nach Einzelheiten, nur nach dem Gefühl.
 > 모퉁이 빵집의 캐러웨이 씨 든 호밀빵을 가져오렴. 그리고 솔직히 말해 줘, 지금 하는 일이 위험하니? 자세한 건 안 물어, 느낌만.
 
-**HANNA:** Es ist anstrengend, aber nicht gefährlich in dem Sinne, wie du es meinst. Die meiste Arbeit besteht aus Papier, Gesprächen und viel Geduld. Heute habe ich ein schwieriges Gespräch, aber es findet in einem Café statt.
-> 힘들지만 엄마 생각하는 의미로 위험하진 않아. 일의 대부분은 서류와 대화와 많은 인내야. 오늘 어려운 대화가 있지만 카페에서 해.
+**HANNA:** Es ist anstrengend, aber nicht gefährlich in dem Sinne, wie du es meinst. Die meiste Arbeit besteht aus Papier, Gesprächen und viel Geduld. Heute habe ich ein schwieriges Gespräch, aber es findet im Tiergarten statt.
+> 힘들지만 엄마 생각하는 의미로 위험하진 않아. 일의 대부분은 서류와 대화와 많은 인내야. 오늘 어려운 대화가 있지만 티어가르텐에서 해.
 
 **RENATE:** Papier, Gespräche und Geduld, das beruhigt mich ein wenig. Aber versprich mir, dass du zwischendurch auch etwas Richtiges isst.
 > 서류, 대화, 인내라니 조금 안심이 되네. 하지만 중간에 제대로 된 것도 먹겠다고 약속해라.
@@ -145,8 +145,8 @@
 **HANNA:** Versprochen, Mama. Heute Mittag gibt es in der Kantine etwas Warmes, dafür sorge ich.
 > 약속할게, 엄마. 오늘 점심엔 구내식당에서 따뜻한 걸 먹을 거야, 내가 챙길게.
 
-**RENATE:** Ein Café, das klingt friedlich. Dann trink bitte einen Tee, keinen Kaffee. Du bist schon aufgeregt genug, das höre ich an deiner Stimme.
-> 카페라니 평화롭게 들리네. 그럼 커피 말고 차를 마셔라. 이미 충분히 긴장해 있어, 목소리에서 들려.
+**RENATE:** Im Tiergarten, das klingt friedlich. Dann trink dort bitte einen Tee, keinen Kaffee. Du bist schon aufgeregt genug, das höre ich an deiner Stimme.
+> 티어가르텐이라니 평화롭게 들리네. 그럼 거기서 커피 말고 차를 마셔라. 이미 충분히 긴장해 있어, 목소리에서 들려.
 
 **HANNA:** Du hörst immer alles. Ich verspreche Tee. Und Mama, danke, dass du anrufst. Es ist schön zu wissen, dass jemand an mich denkt, auch wenn ich nicht antworte.
 > 엄마는 항상 다 들어. 차 마실게, 약속. 그리고 엄마, 전화해 줘서 고마워. 내가 답하지 않아도 누가 나를 생각한다는 걸 아는 건 좋은 일이야.
