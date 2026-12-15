@@ -43,6 +43,12 @@
 **YUSUF:** Ja, die Zeitangabe ist die Frist. Wenn ich bis zwanzig Uhr keine zweite Nachricht von ihr habe, soll ich davon ausgehen, dass sie nicht freiwillig schweigt. Das war vor drei Tagen.
 > 네, 시간 표현은 기한입니다. 오후 여덟 시까지 두 번째 연락이 없으면 한나가 자발적으로 침묵하는 게 아니라고 봐야 해요. 사흘 전 일입니다.
 
+**PAUL:** Und wer außer Ihnen beiden kannte diese Vereinbarung? Das müssen wir wissen, falls jemand den Code nachgeahmt hätte.
+> 그리고 두 분 말고 그 약속을 아는 사람이 있었습니까? 누군가 그 암호를 흉내 냈을 가능성도 있으니 알아야 합니다.
+
+**YUSUF:** Niemand, wir haben sie nie aufgeschrieben. Deshalb habe ich ihr geglaubt, noch bevor ich Beweise hatte.
+> 아무도 없습니다. 한 번도 문서로 적어 둔 적이 없어요. 그래서 증거가 생기기도 전에 그녀의 말을 믿었습니다.
+
 **PAUL:** Drei Tage. Warum haben Sie nicht sofort Alarm geschlagen, Herr Demir? Das hätte uns Zeit gespart.
 > 사흘이라니요. 왜 바로 경보를 올리지 않으셨습니까, Demir 씨? 그랬다면 시간을 아꼈을 텐데요.
 
@@ -92,6 +98,12 @@
 
 **PAUL:** Ich nehme die nächste Maschine, und ich bitte Sie, mir Bescheid zu geben, sobald Sie das Gebäude betreten.
 > 다음 비행기를 타겠습니다. 건물에 진입하시면 알려 주세요.
+
+**HOFER:** Dann melden Sie sich bei meinem Kollegen am Flughafen, er bringt Sie direkt ins Landeskriminalamt. Haben Sie eine Dienstwaffe dabei?
+> 그럼 공항에 있는 제 동료에게 연락하세요. 그가 바로 주 범죄수사국으로 모시고 올 겁니다. 근무용 총기는 갖고 오십니까?
+
+**PAUL:** Nein, ich komme nur als Beobachter, ohne Waffe und ohne Befugnisse. Das Handeln überlasse ich selbstverständlich Ihnen.
+> 아니요, 저는 관찰자로만 가며 총기도 권한도 없습니다. 행동은 당연히 당신들께 맡기겠습니다.
 
 **HOFER:** Das mache ich. Und Herr Hartmann: Falls die Frau tatsächlich dort ist, sagen Sie Ihrem Kollegen in Berlin, dass sein Anruf sie gerettet hat.
 > 알겠습니다. 그리고 Hartmann 씨, 그 여성이 정말 거기 있다면, 베를린의 동료분께 그 전화가 그분을 구했다고 전해 주세요.
@@ -204,6 +216,12 @@
 **HANNA:** Danke schön. Weißt du, Yusuf, ich habe in den letzten Tagen ein Frühstück bekommen, das aus Haferbrei, Brot und Zucker bestand. Dieses Sandwich ist schon ein Festmahl.
 > 고마워요. 있잖아, Yusuf, 지난 며칠 동안 귀리죽과 빵, 설탕이 전부인 아침을 받았어. 이 샌드위치는 벌써 만찬이야.
 
+**YUSUF:** Haferbrei, Brot und Zucker, das klingt nach einem sehr strengen Speiseplan. Hat wenigstens jemand freundlich dabei geschaut?
+> 귀리죽, 빵, 설탕이라니 아주 엄격한 식단이네. 적어도 누군가는 친절한 얼굴로 가져다줬어?
+
+**HANNA:** Der Wärter hat sich bemüht, auf seine Art. Er hat mir sogar noch ein zweites Stück Zucker gegeben, als ich höflich gefragt habe.
+> 간수가 자기 방식대로 애를 썼어. 내가 정중하게 부탁했더니 설탕을 한 조각 더 주기도 했고.
+
 **YUSUF:** Dann iss langsam, damit der Magen nicht protestiert. Und bevor ich es vergesse: Der Satz mit dem Glashaus war genial, aber nie wieder, bitte. Ich habe drei Tage lang an meinen Fingernägeln gekaut.
 > 그럼 천천히 먹어, 위가 항의하지 않게. 그리고 잊기 전에, 글라스하우스 문장은 천재적이었지만 다시는 쓰지 마. 사흘 동안 손톱을 물어뜯었다고.
 
@@ -241,6 +259,12 @@
 
 **JUDITH:** Das ist rechtlich bedeutsam. Nach § 136a der Strafprozessordnung sind Täuschung, Ermüdung und Drohung als Vernehmungsmethoden verboten. Das Gesetz gilt zwar nur für Strafverfolgungsbehörden, aber es zeigt, wo die Grenze liegt.
 > 법적으로 중요합니다. 형사소송법 제136a조에 따라 기망, 피로 유발, 협박은 금지된 심문 방법입니다. 이 조항은 수사기관에만 적용되지만 한계선이 어디인지를 보여 줍니다.
+
+**HANNA:** Heißt das, dass ich später ohne Sorge sagen kann, was dort passiert ist, auch wenn ich nicht alles belegen kann?
+> 그 말은 제가 모든 걸 입증하지 못하더라도 나중에 거기서 있었던 일을 걱정 없이 말해도 된다는 뜻인가요?
+
+**JUDITH:** Sie sollen es sogar sagen, so genau wie möglich. Belegen müssen wir es gemeinsam, mit Spuren, Zeitleisten und den Aussagen der anderen.
+> 오히려 가능한 한 정확하게 말씀하셔야 합니다. 그걸 입증하는 건 우리가 함께, 흔적과 시간표와 다른 사람들의 진술로 해 나갈 일이고요.
 
 **HANNA:** Und gegen Sandmann selbst, der ja keine Behörde ist, gilt was?
 > 그럼 관청이 아닌 Sandmann 본인에게는 무엇이 적용되나요?

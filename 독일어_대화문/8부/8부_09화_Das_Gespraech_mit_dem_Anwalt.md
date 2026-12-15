@@ -192,6 +192,12 @@
 **HANNA:** Danke, das war klug. Ich bezahle das Honorar vorerst selbst und kläre den Rest später. Hier ist meine Unterschrift.
 > 감사해요, 현명하셨어요. 보수는 일단 제가 직접 내고 나머지는 나중에 정리할게요. 여기 서명했습니다.
 
+**PETRAUSKAITĖ:** Das ist eine vernünftige Entscheidung. Heben Sie bitte alle Belege auf, auch die kleinen, damit wir später sauber abrechnen können.
+> 현명한 결정이에요. 작은 것까지 모든 영수증을 보관해 주세요, 나중에 깔끔하게 정산할 수 있도록요.
+
+**HANNA:** Mache ich, ich sammle jede Quittung in einem Umschlag. Ordnung ist das Einzige, was ich in diesen Tagen vollständig kontrollieren kann.
+> 그럴게요, 영수증은 모두 봉투에 모을게요. 요즘 제가 완전히 통제할 수 있는 건 정리정돈뿐이니까요.
+
 **PETRAUSKAITĖ:** Danke. Jetzt zu einem praktischen Punkt: Ich möchte, dass Sie bis auf Weiteres nicht mehr in der Wohnung in Žvėrynas übernachten. Die Adresse ist über den Vermieter und die Hausverwaltung leicht zu finden.
 > 감사합니다. 이제 실무적인 점이에요. 당분간 즈베리나스 아파트에서 자지 마세요. 그 주소는 집주인과 관리 사무소를 통해 쉽게 알아낼 수 있어요.
 
@@ -324,6 +330,12 @@
 
 **HANNA:** Das ist lieb, aber ich möchte nicht, dass man dich mit mir zusammen sieht. Ich schaffe das allein, ich besitze nicht viel mehr als zwei Taschen und einen Laptop.
 > 고맙지만 사람들이 너와 나를 함께 보는 건 원치 않아. 혼자 할 수 있어, 가방 두 개와 노트북 말고는 별로 없으니까.
+
+**ANDRIUS:** Wie du willst, aber versprich mir wenigstens, dass du heute etwas Warmes isst. Du klingst, als hättest du seit gestern kaum etwas zu dir genommen.
+> 네 뜻대로 해, 그래도 오늘은 따뜻한 걸 먹겠다고 약속해 줘. 어제부터 거의 아무것도 못 먹은 사람 목소리야.
+
+**HANNA:** Ich esse später etwas, versprochen. Sonst bekomme ich es mit Rasa zu tun, und das möchte ich nicht.
+> 나중에 뭘 먹을게, 약속해. 안 그러면 라사한테 한소리 들을 텐데 그건 싫거든.
 
 **ANDRIUS:** Dann ruf mich an, wenn du etwas brauchst, und schick mir einfach «Brot», wenn alles in Ordnung ist. Die Methode hat mir gefallen, auch wenn sie dramatischer klingt, als sie ist.
 > 그럼 필요한 게 있으면 전화하고, 이상 없으면 그냥 '빵'이라고 보내. 그 방법이 마음에 들었어, 실제보다 극적으로 들리긴 하지만.

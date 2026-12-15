@@ -60,6 +60,12 @@
 **HANNA:** Ja, bitte lagern Sie meine Tasche im Büro hinter der Rezeption und lassen Sie das Zimmer niemanden betreten, außer meiner Anwältin oder der Polizei mit einem Durchsuchungsbeschluss.
 > 네, 제 가방은 프런트 뒤 사무실에 보관해 주시고, 제 변호사나 수색영장을 가진 경찰 외에는 아무도 방에 들이지 마세요.
 
+**FRONT:** Das mache ich, und ich notiere es im Übergabebuch, damit auch die Nachtschicht Bescheid weiß. Niemand betritt das Zimmer ohne Ihre Anwältin oder einen Beschluss.
+> 그렇게 하겠습니다, 야간 근무자도 알도록 인수인계 장부에 적어 두겠어요. 변호사님이나 영장 없이는 아무도 객실에 들어가지 않습니다.
+
+**HANNA:** Danke, das beruhigt mich. Mehr kann ich von hier aus nicht regeln.
+> 고맙습니다, 마음이 놓이네요. 여기서 제가 정리할 수 있는 건 그게 전부예요.
+
 ## Szene 2 — Polizeirevier, Aufnahme · 경찰서 접수실, 한 시간 뒤
 
 **WACHE:** Bitte legen Sie alle persönlichen Gegenstände in diese Schale. Gürtel, Schnürsenkel, Uhr und Schlüssel müssen wir ebenfalls einbehalten.
@@ -89,6 +95,12 @@
 **SIMKUS:** Das nehme ich ins Protokoll auf. Die Benachrichtigung der Botschaft erfolgt noch heute, und ich bestätige Ihnen das schriftlich.
 > 그 내용은 조서에 기재하겠습니다. 대사관 통지는 오늘 중으로 이루어지며, 서면으로 확인해 드리겠습니다.
 
+**HANNA:** Danke. Und bitte lassen Sie mich die Bestätigung der Benachrichtigung selbst lesen, bevor ich irgendetwas unterschreibe.
+> 고맙습니다. 그리고 무엇이든 서명하기 전에 통지 확인서를 제가 직접 읽게 해 주세요.
+
+**SIMKUS:** Sie bekommen eine Kopie, auf der die Uhrzeit der Benachrichtigung steht. Die Zeitangabe dürfen Sie dann in Ruhe prüfen.
+> 통지 시각이 적힌 사본을 드리겠습니다. 시각은 그때 차분히 확인하셔도 됩니다.
+
 **HANNA:** Ich bitte außerdem darum, dass vermerkt wird, wann die Festnahme stattfand und wann ich belehrt wurde. Die Zeitangaben könnten später wichtig werden.
 > 체포 시각과 고지를 받은 시각도 기재해 주시길 요청합니다. 나중에 시각이 중요해질 수 있으니까요.
 
@@ -111,6 +123,12 @@
 
 **PETRAUSKAITE:** Wir wissen nicht, wer die Anzeige erstattet hat. Die Akte nennt nur eine anonyme Hinweisgeberin und ein Dokument, das Ihre Reisedaten und Ihre Tarnidentität zusammenführt.
 > 누가 고발했는지는 모릅니다. 서류에는 익명의 제보자와, 당신의 여행 일정과 위장 신분을 하나로 묶은 문서가 있다는 것만 나옵니다.
+
+**HANNA:** Eine anonyme Hinweisgeberin, die meine Reisedaten und meine Tarnidentität schon zusammengeführt hat. Das ist keine Nachbarin mit einem Zufallsfund.
+> 여행 정보와 위장 신분을 이미 하나로 엮은 익명의 제보자라니. 우연히 뭔가 발견한 이웃이 아니네요.
+
+**PETRAUSKAITE:** Das sehe ich genauso, und deshalb werde ich beantragen, dass die Herkunft dieses Dokuments offengelegt wird.
+> 저도 같은 생각이고, 그래서 이 문서의 출처를 공개하라고 신청할 겁니다.
 
 **HANNA:** Dieses Dokument kann nur jemand erstellt haben, der Zugriff auf interne Daten hat. Ich werde dazu aber nichts sagen, solange ich nicht weiß, wer im Raum mithört.
 > 그 문서는 내부 자료에 접근할 수 있는 사람만 만들 수 있습니다. 하지만 이 방에서 누가 듣고 있는지 알기 전에는 그에 대해 말하지 않겠습니다.
@@ -194,6 +212,12 @@
 **SIMKUS:** Höflichkeit kostet nichts, und ich habe gelernt, dass die Leute am Ende sowieso wieder herauskommen. Wann das ist, entscheidet der Richter, nicht ich.
 > 예의에는 돈이 들지 않고, 사람들은 결국 다시 나가게 된다는 걸 배웠습니다. 언제인지는 제가 아니라 판사가 정합니다.
 
+**HANNA:** Das ist ein vernünftiger Standpunkt. Ich werde mich bemühen, Ihnen heute Nacht keine Mühe zu machen.
+> 합리적인 입장이네요. 오늘 밤 수고를 끼치지 않도록 노력할게요.
+
+**SIMKUS:** Das erleichtert uns beiden die Nacht. Ruhige Gäste sind mir lieber als unruhige.
+> 그러면 우리 둘 다 밤이 편해지죠. 조용한 분이 시끄러운 분보다 낫습니다.
+
 **HANNA:** Wie groß ist diese Zelle eigentlich? Ich habe die Schritte gezählt, und es sind genau drei in der Länge.
 > 이 방은 정확히 얼마나 큽니까? 걸음으로 세어 보니 길이가 딱 세 걸음이던데요.
 
@@ -243,6 +267,12 @@
 
 **PETRAUSKAITE:** Das sind etwa vier Euro, und ich setze sie auf die Kostennote. Sie bekommen später eine Rechnung, wie jeder andere Mandant auch.
 > 사 유로쯤 되고, 비용 명세서에 올려 두겠습니다. 다른 의뢰인과 똑같이 나중에 청구서를 받으실 거예요.
+
+**HANNA:** Dann ist die Buchhaltung im Kopf beruhigt. Und danke, dass Sie überhaupt an das Essen gedacht haben.
+> 그럼 머릿속 장부는 안심이네요. 그리고 식사까지 챙겨 주셔서 고맙습니다.
+
+**PETRAUSKAITE:** Das gehört zu einer ordentlichen Verteidigung. Wer müde und hungrig ist, macht vor Gericht Fehler.
+> 그것도 제대로 된 변호의 일부예요. 피곤하고 배고픈 사람은 법정에서 실수를 하거든요.
 
 **HANNA:** Dann ist es abgemacht. Und noch eine Frage, die nichts mit dem Fall zu tun hat: Haben die Leute hier wirklich Humor, oder war Herr Šimkus nur gut gelaunt?
 > 그럼 정해졌네요. 사건과 상관없는 질문 하나 더요. 여기 사람들은 정말 유머가 있나요, 아니면 Šimkus 씨만 기분이 좋았던 건가요?
@@ -301,6 +331,12 @@
 
 **SIMKUS:** Dann schauen Sie nicht auf die Wand, sondern auf die Uhr im Flur. Durch die Klappe sieht man sie, und die Zeit ist wenigstens etwas, das sich bewegt.
 > 그럼 벽 말고 복도 시계를 보세요. 배식구로 보이니까요. 시간은 적어도 움직이는 것이니까요.
+
+**HANNA:** Die Uhr im Flur, verstanden. Ich zähle die Minuten, dann habe ich wenigstens etwas zu tun.
+> 복도 시계요, 알겠어요. 분을 세면 적어도 할 일이 생기겠네요.
+
+**SIMKUS:** Zählen Sie langsam. Die Nacht ist lang, und Sie sollten Ihre Gedanken nicht schon vor Mitternacht aufbrauchen.
+> 천천히 세세요. 밤은 길고, 자정 전에 생각을 다 써 버리면 안 됩니다.
 
 **HANNA:** Das ist ein guter Rat. Haben Sie so etwas schon oft gesagt?
 > 좋은 조언이네요. 이런 말을 자주 하셨나요?

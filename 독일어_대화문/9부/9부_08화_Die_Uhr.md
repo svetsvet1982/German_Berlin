@@ -389,7 +389,7 @@
 > 방금 한 단어를 흘린 사람치고는 아주 느긋하시군요.
 
 **HANNA:** Gelassenheit ist auch nur eine Art, mit der Zeit umzugehen, Herr Sandmann. Man regt sich nicht auf über etwas, das man nicht mehr ändern kann.
-> 느긋함도 시간을 다루는 한 방식일 뿐입니다, 산트만 씨. 더는 바꿀 수 없는 일에는 흥분하지 않는 법이죠.
+> 느긋함도 시간을 다루는 한 방식일 뿐입니다, Sandmann 씨. 더는 바꿀 수 없는 일에는 흥분하지 않는 법이죠.
 
 **SANDMANN:** Das werden wir sehen. Übrigens: Ihr Humor lässt nach, und Ihre Hände zittern leicht. Sie sollten etwas essen.
 > 두고 보죠. 그건 그렇고, 유머가 줄었고 손이 약간 떨리고 계십니다. 뭘 좀 드셔야겠어요.

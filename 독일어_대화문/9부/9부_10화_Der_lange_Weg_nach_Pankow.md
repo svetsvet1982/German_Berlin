@@ -98,6 +98,12 @@
 **INES:** Das ist völlig normal. Viele Angehörige reagieren so, wenn sie zum ersten Mal die Handschrift eines vertrauten Menschen unter so einem Papier sehen.
 > 그건 아주 정상적인 반응이야. 많은 가족이 믿던 사람의 필체를 그런 서류 아래에서 처음 보면 그렇게 돼.
 
+**HANNA:** Ich habe diese Handschrift so oft auf Einkaufszetteln und Geburtstagskarten gesehen. Dass sie hier unter einem solchen Text steht, passt für mich nicht zusammen.
+> 저는 이 필체를 장보기 메모와 생일 카드에서 정말 자주 봤어요. 그런 문서 아래에 이 글씨가 있다는 게 저한테는 도무지 맞아떨어지지 않아요.
+
+**INES:** Dieses Gefühl kenne ich von vielen Angehörigen. Das Papier gehört zu einer anderen Zeit, auch wenn die Hand dieselbe ist.
+> 많은 가족분들에게서 보는 감정이에요. 필체는 같아도 이 종이는 다른 시대에 속해 있어요.
+
 **HANNA:** Schau, die Berichte sind alle von ihr unterschrieben, aber der Führungsoffizier hat sie handschriftlich ausgewertet. Ines, ich sehe hier zwei Namen, die in den Berichten mehrfach vorkommen.
 > 봐, 보고서에는 모두 어머니의 서명이 있지만 담당 장교가 손으로 평가를 적어 놨어. 이네스, 보고서에 여러 번 나오는 이름이 두 개 보여.
 
@@ -188,6 +194,12 @@
 
 **HANNA:** Wahrscheinlich ist sie das auch. Ein Gesicht, das zweimal auftaucht, ist noch kein Beweis, aber ich nehme es als Anlass, den Bahnsteig zu wechseln.
 > 아마 그럴 거예요. 두 번 나타난 얼굴이 증거는 아니지만, 승강장을 바꿀 이유로 삼는 거죠.
+
+**RENATE:** Und woran merkst du den Unterschied zwischen einer Pendlerin und jemandem, der uns folgt?
+> 그러면 통근하는 사람과 우리를 따라오는 사람을 어떻게 구별하니?
+
+**HANNA:** An der Wiederholung und am Verhalten. Eine Pendlerin steigt dort aus, wo sie hinwill. Wer uns folgt, steigt dort aus, wo wir aussteigen.
+> 반복되는지, 그리고 행동으로요. 통근자는 자기가 가려는 곳에서 내려요. 따라오는 사람은 우리가 내리는 곳에서 내리고요.
 
 **RENATE:** Dein Vater hätte darüber gelacht. Er hat immer gesagt, wer ständig nach hinten schaut, stolpert auf dem Weg nach vorn.
 > 네 아버지라면 웃었을 거야. 늘 뒤만 쳐다보는 사람은 앞으로 가다 넘어진다고 말했거든.
@@ -304,6 +316,12 @@
 **HANNA:** Wir haben einen Beutel, danke. Können Sie die Erde bitte extra scannen? Der Sack ist zu schwer, um ihn auf das Band zu heben.
 > 저희는 장바구니 있어요, 감사합니다. 흙은 따로 스캔해 주실 수 있나요? 자루가 너무 무거워서 벨트 위에 못 올리겠어요.
 
+**KASSIERERIN:** Dann lege ich die Zitronen und das Gemüse gleich oben in den Beutel, damit nichts zerdrückt wird.
+> 그럼 레몬과 채소는 으깨지지 않게 봉지 맨 위에 바로 넣어 드릴게요.
+
+**RENATE:** Das ist sehr freundlich. Die Eier trage ich aber lieber selbst, die sind mir zu heikel.
+> 정말 친절하시네요. 그래도 달걀은 너무 조심스러워서 제가 직접 들게요.
+
 **KASSIERERIN:** Kein Problem, ich komme kurz zu Ihnen. Das macht dann einunddreißig Euro vierzig. Zahlen Sie bar oder mit Karte?
 > 문제없어요, 잠깐 그쪽으로 갈게요. 합계 31유로 40센트예요. 현금이세요, 카드세요?
 
@@ -329,6 +347,12 @@
 
 **HERR KRAUSE:** Letzte Woche kam ein Mann mit Aktentasche und fragte, ob Sie zu Hause seien. Ich habe gesagt, dass ich das nicht weiß, und er ist wieder gegangen.
 > 지난주에 서류가방 든 남자가 와서 댁에 계시냐고 물었어요. 모른다고 했더니 그냥 돌아갔어요.
+
+**HANNA:** Hat er etwas in den Briefkasten geworfen oder an der Tür hinterlassen?
+> 그 사람이 우편함에 뭘 넣었거나 문 앞에 뭘 남겼나요?
+
+**HERR KRAUSE:** Nicht, dass ich gesehen hätte. Er hat nur kurz die Klingelschilder angeschaut und ist dann wieder gegangen.
+> 제가 본 바로는 없어요. 초인종 명패만 잠깐 훑어보고는 그냥 돌아갔어요.
 
 **HANNA:** Können Sie den Mann beschreiben, Herr Krause? Wie groß war er, und hat er einen Namen genannt?
 > 그 남자를 설명해 주실 수 있나요, 크라우제 씨? 키는 얼마나 됐고, 이름을 말했나요?
