@@ -52,10 +52,10 @@
 > 취리히 주 경찰의 동료가 아래 빵집에 앉아서 무전을 유지해. 처분서가 위반될 때만 개입하고, 그 외에는 보이지 않아.
 
 **HANNA:** Hat sie eine Kopie der Verfügung bei sich? Falls sie eingreifen muss, sollte sie das sofort belegen können.
-> 그분은 처분서 사본을 갖고 있나요? 개입해야 한다면 그걸 바로 제시할 수 있어야 하니까요.
+> 그분은 처분서 사본을 갖고 있어? 개입해야 한다면 그걸 바로 제시할 수 있어야 하니까.
 
 **JUDITH:** Ja, sie hat eine beglaubigte Abschrift dabei. Und sie weiß, dass sie nur bei einem klaren Verstoß gegen die Verfügung handeln darf.
-> 네, 인증된 사본을 갖고 있어요. 그리고 처분서를 분명히 위반하는 경우에만 움직일 수 있다는 것도 알고 있고요.
+> 응, 인증된 사본을 갖고 있어. 그리고 처분서를 분명히 위반하는 경우에만 움직일 수 있다는 것도 알고 있고.
 
 **HANNA:** Gut, dann bin ich wenigstens nicht die Einzige, die um diese Uhrzeit ihr Brötchen verteidigt. Hier kommt der Kaffee.
 > 좋아, 그럼 이 시간에 빵을 지키는 게 나 하나만은 아니네. 커피 나왔어.
@@ -254,8 +254,8 @@
 **JUDITH:** Lass mich noch kurz prüfen, ob alle Unterschriften lesbar sind und das Siegel nirgends Risse hat.
 > 모든 서명이 읽을 수 있는지, 봉인에 어디에도 금이 없는지 잠깐 확인해 볼게.
 
-**HANNA:** Sieh es dir in Ruhe an. Die Klebekante liegt überall glatt an, und die Uhrzeit steht gut lesbar auf dem Siegel.
-> 천천히 봐. 접착 가장자리는 어디나 매끈하게 붙어 있고, 시각도 봉인에 잘 읽히게 적혀 있어.
+**HANNA:** Sieh nach. Heidis Unterschrift ist die schwächste, sie hat noch gezittert.
+> 봐 봐. 하이디의 서명이 제일 흐릿해, 아직 손이 떨렸으니까.
 
 **JUDITH:** Perfekt. Umschlag übernommen um zehn Uhr zwei. Ich öffne ihn erst in der Kantonspolizei, im Beisein einer Beamtin, damit nichts später angezweifelt werden kann.
 > 완벽해. 봉투 인수 시각 열 시 이 분. 나중에 이의가 나오지 않도록 주 경찰서에서 경찰관 입회하에 열 거야.
@@ -296,10 +296,10 @@
 > 그래서 누군가 암호 해설서가 필요해. 안 그러면 이 쪽은 쓸모가 없어. 하지만 그건 베를린에서 할 일이지 이 방의 일이 아니야.
 
 **JUDITH:** Richtig, hier interpretieren wir nichts. Wir halten nur fest, dass es sich um eine Zahlentabelle ohne Klarnamen handelt.
-> 맞아요, 여기서는 아무것도 해석하지 않아요. 실명이 없는 숫자표라는 사실만 기록합니다.
+> 맞아, 여기서는 아무것도 해석하지 않아. 실명이 없는 숫자표라는 사실만 기록할게.
 
-**HANNA:** Genau, mehr dürfen wir im Protokoll auch nicht behaupten. Der Rest ist Auswertung, und die folgt später.
-> 그래, 조서에는 그 이상을 주장할 수도 없어. 나머지는 분석 일이고, 그건 나중에 이어지지.
+**HANNA:** Einverstanden. Dann schreib bitte auch hin, dass die Kopien nur die ersten drei Seiten des Ordners zeigen.
+> 동의해. 그럼 사본이 서류철의 처음 세 쪽뿐이라는 것도 적어 줘.
 
 **JUDITH:** Frau Kommissarin, wir benötigen ein Übergabeprotokoll in zweifacher Ausfertigung, eine Kopie für Ihre Akten, eine für uns. Außerdem bitte einen Vermerk, dass der Umschlag ungeöffnet in Ihre Obhut kam.
 > 경감님, 인계 기록을 두 부 작성해 주시길 부탁합니다. 한 부는 경찰 기록용, 한 부는 저희용입니다. 또 봉투가 개봉되지 않은 채 보관에 들어왔다는 기재도 부탁합니다.
@@ -339,8 +339,8 @@
 **HANNA:** Vielleicht kann er sich so sicher fühlen, weil in zwanzig Jahren nie etwas passiert ist. Routine macht blind, das gilt für Beamte genauso wie für Anwälte.
 > 이십 년 동안 아무 일도 없었으니 안심했을 수도 있어. 일상은 눈을 멀게 해. 공무원이나 변호사나 마찬가지야.
 
-**JUDITH:** Das stimmt, Routine macht blind. Deshalb bin ich froh, dass wir jeden Schritt protokolliert haben, ohne etwas zu überstürzen.
-> 맞아, 습관은 눈을 멀게 하지. 그래서 우리가 서두르지 않고 모든 단계를 기록한 게 다행이야.
+**JUDITH:** Und wir waren nicht routiniert, sondern genau. Ich bin froh, dass wir jeden Schritt protokolliert haben, ohne etwas zu überstürzen.
+> 그리고 우리는 습관대로가 아니라 정확하게 했어. 서두르지 않고 모든 단계를 기록한 게 다행이야.
 
 **HANNA:** Ja, wir haben uns genau an die Verfügung gehalten, und das wird uns später nützen, falls jemand das Verfahren angreift.
 > 응, 처분서를 정확히 따랐으니 나중에 누가 절차를 문제 삼아도 도움이 될 거야.

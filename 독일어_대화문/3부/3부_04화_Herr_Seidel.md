@@ -97,11 +97,11 @@
 **MAKLERIN:** Die Kaltmiete beträgt 960 Euro. Dazu kommen 210 Euro Nebenkosten als Vorauszahlung, also insgesamt 1.170 Euro. Strom und Internet schließen Sie selbst ab.
 > 기본 임대료는 960유로예요. 관리비 선납금 210유로가 추가돼서 총 1,170유로고요. 전기와 인터넷은 직접 계약하셔야 해요.
 
-**HANNA:** Ich rechne kurz nach: 960 plus 210 sind tatsächlich 1.170 Euro im Monat. Werden die Nebenkosten später noch abgerechnet?
-> 잠깐 계산해 볼게요. 960에 210을 더하면 정말 월 1,170유로네요. 관리비는 나중에 정산되나요?
+**HANNA:** Danke. Heißt Vorauszahlung, dass die Nebenkosten später noch einmal abgerechnet werden, mit Nachzahlung oder Erstattung?
+> 감사합니다. 선납금이라는 건 관리비를 나중에 한 번 더 정산해서 추가로 내거나 돌려받는다는 뜻인가요?
 
-**MAKLERIN:** Ja, die Nebenkosten rechnen wir einmal im Jahr ab. Sie zahlen bis dahin nur die Vorauszahlung.
-> 네, 관리비는 1년에 한 번 정산합니다. 그때까지는 선납금만 내시면 됩니다.
+**MAKLERIN:** Ja, einmal im Jahr, nach dem tatsächlichen Verbrauch. Je nachdem bekommen Sie etwas zurück oder zahlen nach.
+> 네, 1년에 한 번 실제 사용량에 따라 정산해요. 그에 따라 돌려받으시거나 추가로 내시게 됩니다.
 
 **HANNA:** Und wie hoch wäre die Kaution?
 > 보증금은 얼마가 될까요?
@@ -401,8 +401,8 @@
 **HANNA:** Das war eher Zufall. Ich war froh, dass er über sich selbst lachen kann, das macht ihn allerdings schwerer zu lesen.
 > 그건 오히려 우연이었어. 그가 자기 자신을 두고 웃을 줄 아는 게 다행이었지만, 그래서 속을 읽기는 더 어려워.
 
-**KONRAD:** Sympathie ist gefährlicher als Härte, auch das gehört in den Gesprächsvermerk.
-> 호감은 강압보다 위험해. 그것도 대화 기록에 넣어.
+**KONRAD:** Zufall oder nicht, es hat gewirkt. Aber Sympathie ist gefährlicher als Härte, auch das gehört in den Gesprächsvermerk.
+> 우연이든 아니든 효과는 있었어. 하지만 호감은 강경함보다 위험해. 그것도 대화 기록에 넣어.
 
 **HANNA:** Danke, aber ernsthaft: Was wir mitbekommen haben, ist die Nebenabrede. Er hat sie zweimal erwähnt, und beim zweiten Mal hat er sich korrigiert und von einem »nichtöffentlichen Anhang« gesprochen.
 > 고마워, 그런데 진지하게 말하면 우리가 확보한 건 부수 합의야. 두 번 언급했고, 두 번째에는 말을 고쳐서 "비공개 부속서"라고 했어.

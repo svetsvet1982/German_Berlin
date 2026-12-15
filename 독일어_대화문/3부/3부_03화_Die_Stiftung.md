@@ -199,8 +199,8 @@
 **JUDITH:** Verstehe ich Sie richtig, dass diese Zuwendungen nicht an bestimmte Projekte gebunden sind, sondern frei verwendet werden können?
 > 제가 제대로 이해한 건가요, 이 기부금이 특정 프로젝트에 묶여 있지 않고 자유롭게 쓰일 수 있다는 말씀이죠?
 
-**RAHN:** Das müssen Sie den Jahresberichten entnehmen. Ich möchte dazu nichts aus dem Gedächtnis sagen, was am Ende nicht stimmt.
-> 그건 연차 보고서에서 확인해 주세요. 기억에 의존해 나중에 맞지 않을 말을 하고 싶지는 않습니다.
+**RAHN:** Zum größten Teil ja. Einzelne Spenden sind zweckgebunden, aber welche das sind, steht in den Jahresberichten, die ich Ihnen mitgebe.
+> 대부분은 그렇습니다. 일부 기부는 용도가 정해져 있지만, 어떤 것인지는 제가 드릴 연차 보고서에 있습니다.
 
 **HANNA:** Können Sie mir sagen, welche Unternehmen im letzten Jahr zugewendet haben, und in welcher Größenordnung?
 > 작년에 어떤 기업들이 얼마 규모로 기부했는지 알려 주실 수 있나요?
@@ -232,8 +232,8 @@
 **JUDITH:** Wie viele Personen oder Firmen sind das ungefähr, an die Sie solche Honorare zahlen?
 > 그런 보수를 지급하는 사람이나 회사는 대략 몇 곳인가요?
 
-**RAHN:** Pro Jahr sind es nur wenige. Genau kann ich es nicht sagen, das zeigt Ihnen die Buchhaltung, sobald die Ordner hier sind.
-> 한 해에 몇 곳 안 됩니다. 정확히는 말씀드릴 수 없고, 폴더가 오면 회계 쪽에서 보여 드릴 겁니다.
+**RAHN:** Pro Jahr sind es nur wenige. Genau kann ich es nicht sagen, das zeigt Ihnen die Buchhaltung.
+> 한 해에 몇 곳 안 됩니다. 정확히는 말씀드릴 수 없고, 회계 쪽에서 보여 드릴 겁니다.
 
 **HANNA:** Das kann ich nachvollziehen. Aber hier steht eine einzige Summe, ohne Namen und ohne Einzelrechnungen. Gibt es eine Liste, die zeigt, an wen wie viel gegangen ist?
 > 이해할 수 있습니다. 하지만 여기에는 이름도 개별 청구서도 없이 합계 하나만 있습니다. 누구에게 얼마가 갔는지 보여 주는 목록이 있나요?
@@ -288,8 +288,8 @@
 **RAHN:** Das ist akzeptabel. Soll ich unterschreiben, oder reicht eine mündliche Zusage?
 > 받아들일 수 있어요. 서명해야 하나요, 구두 동의면 충분한가요?
 
-**JUDITH:** Dann zählen wir die Seiten gemeinsam, damit am Ende niemand sagen kann, es habe etwas gefehlt.
-> 그럼 나중에 아무도 뭔가 빠졌다고 말하지 못하도록 쪽수를 같이 세죠.
+**JUDITH:** Eine mündliche Zusage reicht hier nicht, die Unterschrift kommt gleich. Vorher zählen wir die Seiten gemeinsam, damit am Ende niemand sagen kann, es habe etwas gefehlt.
+> 구두 동의로는 여기선 충분하지 않고, 서명은 곧 받겠습니다. 그 전에 나중에 아무도 뭔가 빠졌다고 말하지 못하도록 쪽수를 같이 세죠.
 
 **RAHN:** Gern, ich nehme die linke Hälfte des Stapels und zähle laut mit.
 > 좋습니다, 제가 더미의 왼쪽 절반을 맡아 소리 내어 세겠습니다.
@@ -360,11 +360,11 @@
 **JUDITH:** Vertrauen ist ein dehnbares Wort, aber es hilft bei freiwilligen Gesprächen. Was mich beschäftigt: Sie hat den Notar erwähnt, bevor wir überhaupt danach gefragt haben.
 > 신뢰는 늘어나는 말이지만 자발적 면담에는 도움이 돼. 신경 쓰이는 건 우리가 묻기도 전에 그녀가 공증인 얘기를 먼저 꺼냈다는 거야.
 
-**HANNA:** Vielleicht wollte sie uns damit nur zeigen, dass sie vorbereitet ist, und nicht, dass sie etwas verbirgt.
-> 어쩌면 뭔가 숨기려는 게 아니라 준비되어 있다는 걸 보여 주고 싶었던 걸 수도 있어.
+**HANNA:** Vielleicht ist es ganz harmlos. Wer eine Stiftung leitet, hat für Rückfragen eben einen Anwalt parat.
+> 어쩌면 아주 무해한 일일 수도 있어. 재단을 이끄는 사람이라면 문의에 대비해 변호사를 두는 게 당연하니까.
 
-**JUDITH:** Das kann sein. Aber wir sollten uns merken, dass sie ihn von sich aus erwähnt hat.
-> 그럴 수 있어. 하지만 그녀가 스스로 그를 언급했다는 점은 기억해 두자.
+**JUDITH:** Das kann sein. Aber »vorbereitet« trifft es: Sie nannte nur den Titel und keinen Namen, als hätte sie die Antwort geübt.
+> 그럴 수 있어. 하지만 '준비된 말'이라는 표현이 맞아. 이름 없이 직함만 말했고, 마치 답을 연습한 것 같았어.
 
 **HANNA:** Ich habe auch gedacht, dass das vorbereitet klang. Wenn die Anwälte schon bereitstehen, wissen sie vermutlich genau, was wir fragen wollten.
 > 나도 준비된 말처럼 들렸어. 변호인들이 이미 대기 중이라면 우리가 뭘 물을지 정확히 알고 있었을 거야.

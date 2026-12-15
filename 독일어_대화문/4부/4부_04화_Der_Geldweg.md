@@ -34,11 +34,11 @@
 **YUSUF:** Genau so ist es. «Förderung von Kunst, Wissenschaft und historischer Forschung», dazu drei Seiten Fotos von einer Ausstellungseröffnung. Die Bilanz passt auf eine halbe Seite, und die größte Position heißt schlicht «Sonstige Aufwendungen».
 > 정확히 그래. "예술·학문·역사 연구 진흥", 거기에 전시 개막식 사진이 세 쪽. 대차대조표는 반 쪽에 들어가고 가장 큰 항목 이름은 그냥 "기타 지출"이야.
 
-**HANNA:** Eine halbe Seite Bilanz für eine Stiftung mit Millionenbeträgen. Wer so wenig erklärt, will meistens nicht, dass jemand nachfragt.
-> 백만 단위 금액을 다루는 재단의 재무제표가 반 쪽이라니. 이렇게 설명이 적은 곳은 대개 누가 캐묻기를 원하지 않아.
+**HANNA:** Eine halbe Seite Bilanz für eine Stiftung, die angeblich Kunst und Forschung fördert. Wer so wenig erklärt, will meistens nicht, dass jemand nachfragt.
+> 예술과 연구를 진흥한다는 재단의 재무제표가 반 쪽이라니. 이렇게 설명이 적은 곳은 대개 누가 캐묻기를 원하지 않아.
 
-**YUSUF:** Das dachte ich auch. Deshalb habe ich die Zahlen aller drei Jahre nebeneinandergelegt, und die Summe unter den sonstigen Aufwendungen wächst jedes Jahr.
-> 나도 그렇게 생각했어. 그래서 삼 년 치 숫자를 나란히 놓았는데, 기타 비용 항목의 금액이 해마다 늘어나.
+**YUSUF:** Das dachte ich auch. Deshalb habe ich die Zahlen aller drei Jahre nebeneinandergelegt, und die Summe unter den sonstigen Aufwendungen wächst jedes Jahr und liegt inzwischen im Millionenbereich.
+> 나도 그렇게 생각했어. 그래서 삼 년 치 숫자를 나란히 놓았는데, 기타 지출 항목의 금액이 해마다 늘어서 이제 수백만 유로대야.
 
 **HANNA:** «Sonstige Aufwendungen» in Millionenhöhe. Das ist der Satz, bei dem ein Prüfer normalerweise den Stift nach unten legt und den Kaffee wegschiebt.
 > 수백만 유로 규모의 "기타 지출". 감사인이라면 보통 펜을 내려놓고 커피를 밀어 놓을 문장이네.
@@ -93,8 +93,8 @@
 **BERATERIN:** Ja, ab 20 Uhr und am Wochenende sowie an Feiertagen ganztägig dürfen Sie eine erwachsene Person und bis zu drei Kinder kostenlos mitnehmen, wenn Sie einen Jahres- oder Abo-Fahrschein haben.
 > 네, 저녁 8시 이후와 주말, 공휴일 종일에는 연간권이나 구독 승차권이 있으면 성인 한 명과 아이 세 명까지 무료로 동반할 수 있어요.
 
-**HANNA:** Dann kann ich meine Mutter am Samstag einfach mitnehmen, ohne eine zweite Karte zu kaufen. Das spart uns jedes Mal ein paar Euro.
-> 그럼 두 번째 표를 사지 않고 토요일에 어머니를 그냥 모시고 갈 수 있겠네요. 그러면 매번 몇 유로씩 아낄 수 있어요.
+**HANNA:** Dann muss ich am Samstag keine zweite Karte kaufen, wenn jemand mitfährt. Das spart jedes Mal ein paar Euro.
+> 그럼 토요일에 누가 같이 타도 두 번째 표를 살 필요가 없네요. 그러면 매번 몇 유로씩 아낄 수 있어요.
 
 **BERATERIN:** Genau, Sie müssen nur Ihren Fahrschein vorzeigen, wenn kontrolliert wird. Die Begleitperson braucht keinen eigenen.
 > 맞습니다, 검표할 때 본인 승차권만 보여 주시면 돼요. 동반자는 따로 표가 필요 없습니다.
@@ -140,8 +140,8 @@
 **HANNA:** Das ist leider üblich, die Meldestelle bekommt sehr viele Meldungen. Was war damals der Anlass Ihres Verdachts?
 > 유감스럽게도 흔한 일이에요. 보고 접수 기관에는 보고가 엄청나게 많이 오니까요. 당시 의심하게 된 계기는 뭐였나요?
 
-**NOLTE:** Ich mache der Behörde keinen Vorwurf, aber für uns war es unbefriedigend. Wir haben die Konten seitdem verstärkt beobachtet und jede Bewegung dokumentiert.
-> 그 기관을 탓하는 건 아니지만, 저희에게는 만족스럽지 않았습니다. 그 뒤로 계좌를 더 면밀히 관찰하며 모든 거래를 기록해 두었습니다.
+**NOLTE:** Dazu komme ich gleich. Zur Behörde nur so viel: Ich mache ihr keinen Vorwurf, aber für uns war es unbefriedigend. Wir haben die Konten seitdem verstärkt beobachtet und jede Bewegung dokumentiert.
+> 그 이야기는 곧 드리겠습니다. 기관에 대해서는, 탓하는 건 아니지만 저희에게는 만족스럽지 않았습니다. 그 뒤로 계좌를 더 면밀히 관찰하며 모든 거래를 기록해 두었습니다.
 
 **JUDITH:** Das hilft uns sehr. Eine dokumentierte Beobachtung über Jahre ist für den Anfangsverdacht wertvoller als ein einzelner auffälliger Betrag.
 > 저희에게 큰 도움이 됩니다. 수년간 기록된 관찰은 눈에 띄는 단일 금액보다 초동 혐의에 훨씬 더 가치가 있어요.
@@ -203,7 +203,7 @@
 > 맞아, 전문 용어로 레이어링. 먼저 판매로 투입, 그다음 여러 계좌를 통한 층 쌓기, 그리고 합법적 소득처럼 돌아오는 통합. 여기서 통합의 이름이 "자문 보수"야.
 
 **HANNA:** Und an welchem Punkt wird es für die Behörden sichtbar, in der Platzierung oder erst in der Integration?
-> 그럼 당국에는 어느 시점에 보이게 되지? 예치 단계야, 아니면 통합 단계에 가서야?
+> 그럼 당국에는 어느 시점에 보이게 되지? 투입 단계야, 아니면 통합 단계에 가서야?
 
 **YUSUF:** Am ehesten ganz am Anfang oder ganz am Ende. In der Mitte sorgen die vielen Konten dafür, dass man den Faden verliert.
 > 가장 가능성이 큰 건 맨 처음이거나 맨 끝이야. 중간에서는 계좌가 많아서 실마리를 놓치게 되지.
@@ -261,8 +261,8 @@
 **HANNA:** Das deckt sich mit Yusufs Diagramm. Du bist der Beweis, dass die Information nicht nur aus unserem Haus kommt. Das ist gut für Judith, weil es eine zweite, unabhängige Quelle ist.
 > 유수프의 도표와 일치해. 네가 정보가 우리 기관 한 곳에서만 나오지 않았다는 증거야. 유디트에게 좋은 소식이야, 독립된 두 번째 출처가 생기는 거니까.
 
-**PAUL:** Wir haben die Quelle bei uns sehr eng gehalten, und sie weiß nicht, dass ihr Hinweis diesen Weg genommen hat. Das soll auch so bleiben.
-> 저희 쪽 정보원은 아주 좁게 관리했고, 그가 준 단서가 이 길로 왔다는 것도 모릅니다. 앞으로도 그렇게 두고 싶어요.
+**PAUL:** Die Quelle, die uns auf das Konto gebracht hat, halten wir bei uns sehr eng. Sie weiß nicht, dass ihr Hinweis jetzt bei dir landet, und das soll auch so bleiben.
+> 우리를 그 계좌로 이끈 정보원은 우리 쪽에서 아주 좁게 관리하고 있어. 그 사람은 자기 제보가 지금 네게 오게 된 줄 몰라, 앞으로도 그렇게 두고 싶어.
 
 **HANNA:** Gut, dann schreibe ich in meinen Vermerk nur, dass die Verknüpfung aus eurer Auswertung stammt. Mehr braucht Judith nicht.
 > 좋아, 그럼 내 메모에는 그 연결 고리가 너희 분석에서 나왔다고만 적을게. 유디트에게는 그 이상 필요 없어.

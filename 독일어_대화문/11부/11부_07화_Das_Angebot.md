@@ -149,7 +149,7 @@
 > 감사합니다. 한 가지 확인으로 시작하겠습니다. 저는 이 조직의 두뇌였던 적이 없고 관리인이었을 뿐입니다. 계약서를 작성하고, 지급을 지시하고, 계좌를 관리했습니다. 그 이상은 아닙니다.
 
 **HANNA:** Sie sagen, Sie seien Verwalter gewesen. Das halte ich fest, auch wenn die Bewertung später andere vornehmen werden.
-> 당신은 관리인이었다고 하시네요. 그건 기록해 두겠습니다, 평가는 나중에 다른 사람들이 하겠지만요.
+> 박사님은 관리인이셨다고 말씀하시는군요. 그 점은 기록해 두겠습니다, 평가는 나중에 다른 사람들이 하겠지만요.
 
 **AURICH:** Das erwarte ich nicht anders, Frau Becker. Ich bitte nur darum, dass man auch den Unterschied zwischen Verwalten und Entscheiden festhält.
 > 다르게 기대하지 않습니다, 베커 씨. 다만 관리하는 것과 결정하는 것의 차이도 함께 기록해 주시길 부탁드립니다.
@@ -192,8 +192,8 @@
 **AURICH:** Ich würde mein Wort geben, und ich bin ein Mann, der sein Wort in dreißig Berufsjahren nie gebrochen hat. Das ist mehr, als die meisten Behörden bieten können.
 > 제 약속을 드리겠습니다. 저는 30년 직업 생활 동안 약속을 어긴 적이 없는 사람입니다. 그건 대부분의 관청이 줄 수 있는 것보다 낫습니다.
 
-**HANNA:** Ein Wort ohne Schriftform und ohne Kontrolle. Wo soll das festgehalten sein, und wer prüft, ob Sie sich daran halten?
-> 서면도 통제도 없는 말뿐이군요. 그게 어디에 기록되고, 당신이 지키는지는 누가 확인하죠?
+**HANNA:** Wo soll dieses Versprechen festgehalten werden, und wer prüft, ob Sie sich daran halten?
+> 그 약속은 어디에 기록되고, 박사님이 지키시는지는 누가 확인합니까?
 
 **AURICH:** Es wäre eine mündliche Zusage unter Menschen von Ehre. Mehr kann ich in dieser Lage nicht anbieten.
 > 명예를 아는 사람들 사이의 구두 약속이 될 겁니다. 이 상황에서 제가 내놓을 수 있는 건 그 이상이 아닙니다.
@@ -228,10 +228,10 @@
 > 그런 식의 첨예화에는 이의를 제기합니다. 저는 침묵의 대가가 아니라 조정을 말하는 겁니다.
 
 **HANNA:** Die Zuspitzung stammt nicht von mir, sondern aus Ihren eigenen Sätzen. Ich lese Ihnen die Stelle gern vom Band vor.
-> 과장은 제가 한 게 아니라 당신 자신의 문장에서 나온 겁니다. 그 대목을 녹음에서 기꺼이 읽어 드리죠.
+> 그런 첨예화는 제가 한 게 아니라 박사님 본인의 문장에서 나온 겁니다. 그 대목을 녹음에서 기꺼이 읽어 드리겠습니다.
 
 **AURICH:** Das ist nicht nötig. Ich erinnere mich an meine Worte, Frau Becker, aber ich bleibe bei meiner Wortwahl.
-> 그럴 필요 없습니다. 제 말을 기억하고 있어요, 베커 씨, 하지만 저는 제 표현을 고수합니다.
+> 그럴 필요 없습니다. 제 말을 기억하고 있습니다, 베커 씨, 하지만 저는 제 표현을 고수합니다.
 
 **HANNA:** Herr Dr. Aurich, Sie sind Jurist. Ein Rücktritt gegen Schweigen könnte den Tatbestand der Nötigung erfüllen, womöglich sogar den der Erpressung. Möchten Sie Ihre Aussage an dieser Stelle ergänzen oder zurücknehmen?
 > 아우리히 박사님, 박사님은 법률가십니다. 사직을 대가로 한 침묵은 강요죄, 어쩌면 공갈죄의 구성요건을 충족할 수 있습니다. 이 부분의 진술을 보충하시겠습니까, 아니면 철회하시겠습니까?
@@ -362,8 +362,8 @@
 **PAUL:** Und wie hat er reagiert, als du ihn darauf hingewiesen hast? Wurde er laut, oder blieb er höflich?
 > 네가 그걸 지적했을 때 그는 어떻게 반응했어? 언성을 높였어, 아니면 예의를 지켰어?
 
-**HANNA:** Er blieb höflich, das ist ja seine Waffe. Er hat nur gesagt, ich hätte ihn vorbereitet in diese Falle laufen lassen.
-> 예의를 지켰어, 그게 그의 무기니까. 내가 그를 준비된 함정으로 걸어 들어오게 했다고만 말하더라.
+**HANNA:** Er blieb höflich. Er hat nur gesagt, ich hätte ihn vorbereitet in diese Falle laufen lassen.
+> 예의를 지켰어. 내가 그를 준비된 함정으로 걸어 들어오게 했다고만 말하더라.
 
 **PAUL:** Gut gemacht. Dann kann ich dir etwas sagen, das deinen Tag vielleicht ein wenig leichter macht. Die Unterlagen deiner Mutter sind längst nicht nur bei Aurichs Mandanten.
 > 잘했어. 그럼 네 하루를 조금은 가볍게 해 줄 말을 하나 할게. 네 어머니의 서류는 아우리히의 의뢰인들에게만 있는 게 결코 아니야.
@@ -395,11 +395,11 @@
 **PAUL:** Sie hat sie bereits für die Einsicht freigeben lassen, nach der Schwärzung der Daten Dritter. Sie wartet nur darauf, dass deine Mutter den Termin bestätigt.
 > 제3자 정보를 가린 뒤 열람용으로 이미 풀어 놨대. 네 어머니가 날짜만 확정해 주면 된다고 기다리고 있어.
 
-**HANNA:** Das heißt, meine Mutter müsste nur einen Termin vereinbaren, und dann könnte sie alles selbst lesen?
-> 그러니까 우리 어머니는 약속만 잡으면 모든 걸 직접 읽을 수 있다는 거야?
+**HANNA:** Darf bei so einer Einsicht jemand dabei sein, oder muss sie allein lesen?
+> 그런 열람에는 누가 같이 있어도 돼, 아니면 혼자 읽어야 해?
 
-**PAUL:** Ja, so läuft das Verfahren. Ines sagt, viele Betroffene bringen jemanden mit, der ihnen beisteht.
-> 응, 절차가 그래. 이네스 말로는 많은 당사자가 곁에서 힘이 되어 줄 사람을 데려온대.
+**PAUL:** Sie darf eine Vertrauensperson mitbringen. Ines sagt, viele Betroffene tun das.
+> 신뢰하는 사람을 한 명 데려올 수 있어. 이네스 말로는 많은 당사자가 그렇게 한대.
 
 **HANNA:** Dann soll ich sie anrufen und fragen, warum sie es mir verschwiegen hat? Oder ist das genau das, was sie nicht braucht?
 > 그럼 내가 전화해서 왜 숨겼냐고 물어야 할까? 아니면 그게 바로 엄마가 원치 않는 일일까?

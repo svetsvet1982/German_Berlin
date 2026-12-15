@@ -216,11 +216,11 @@
 **JUDITH:** Ja, mit Karte, und ich hätte gern eine Quittung mit Datum, Uhrzeit und Namen der Filiale. Dann bin ich für das Aktenverzeichnis auf der sicheren Seite.
 > 네, 카드로 할게요. 날짜, 시각, 지점 이름이 있는 영수증도 부탁해요. 그래야 기록부에 안전하게 남길 수 있어요.
 
-**POSTBEAMTIN:** Dann stecken Sie bitte die Karte ein und geben die PIN ein, die Quittung drucke ich Ihnen gleich aus.
+**POSTBEAMTIN:** Dann stecken Sie bitte die Karte ins Gerät und geben die PIN ein, die Quittung drucke ich Ihnen gleich aus.
 > 그럼 카드를 꽂고 PIN을 입력해 주세요, 영수증은 바로 출력해 드릴게요.
 
 **JUDITH:** Danke. Und kleben Sie bitte den Aufkleber mit der Sendungsnummer gut sichtbar auf das Paket.
-> 고맙습니다. 그리고 발송 번호가 적힌 스티커를 소포에 잘 보이게 붙여 주세요.
+> 고맙습니다. 그리고 운송장 번호가 적힌 스티커를 소포에 잘 보이게 붙여 주세요.
 
 **POSTBEAMTIN:** Alles erledigt. Hier ist Ihr Beleg mit der Sendungsnummer. Sie können die Sendung online verfolgen, und wenn der Empfänger unterschreibt, bekommen Sie eine Nachricht.
 > 다 됐어요. 운송장 번호가 있는 영수증입니다. 온라인으로 추적할 수 있고 수취인이 서명하면 알림이 와요.
@@ -387,10 +387,10 @@
 > 어쩌면 그게 과제일 거예요, 전부 이해하는 게 아니라 전부 읽는 것. 그다음에 어떻게 다룰지 정하는 거고요. 오늘 저녁에 결정할 필요는 없어요.
 
 **HANNA:** Alles lesen, ohne alles zu verstehen. Ich versuche, mir das zu merken. Und wie schaffst du es, abends abzuschalten?
-> 다 이해하지 못해도 전부 읽는 것. 기억해 두려고 해. 그런데 넌 저녁에 어떻게 머리를 식혀?
+> 다 이해하지 못해도 전부 읽는 것. 기억해 두려고 해요. 그런데 저녁에는 어떻게 머리를 식혀요?
 
 **JUDITH:** Ich gehe spazieren, auch bei schlechtem Wetter. Draußen sortieren sich die Gedanken von selbst, und die Akten bleiben im Büro.
-> 산책해, 날씨가 나빠도. 밖에 나가면 생각이 저절로 정리되고, 서류는 사무실에 남아 있어.
+> 산책해요, 날씨가 나빠도요. 밖에 나가면 생각이 저절로 정리되고, 서류는 사무실에 남아 있어요.
 
 **KELLNER:** So, hier ist Ihre Gerstensuppe, und für Sie der Egli. Guten Appetit. Wenn Sie noch einen Wunsch haben, rufen Sie mich einfach.
 > 자, 보리 수프 나왔고 이쪽은 민물농어입니다. 맛있게 드세요. 더 필요한 게 있으면 그냥 불러 주세요.

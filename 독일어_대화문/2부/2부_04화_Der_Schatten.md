@@ -95,8 +95,8 @@
 **SVEN:** Verstanden. Das ist übrigens fast mein Berufsmotto: Eine Zahl, die man nicht nennt, ist keine falsche Zahl.
 > 알겠어. 사실 그건 거의 내 직업 신조이기도 해. 말하지 않은 숫자는 틀린 숫자가 아니라는 거지.
 
-**HANNA:** Ich möchte, dass Sie dabei auch an Ihre Nachbarn denken. Wenn ein Fremder im Treppenhaus fragt, wohin Sie gehen, sagen Sie einfach, Sie besuchen Bekannte. Das genügt, und es ist nicht einmal gelogen.
-> 이웃들도 생각해 주세요. 낯선 사람이 계단에서 어디 가시냐고 물으면 지인을 방문한다고만 하세요. 그걸로 충분하고 거짓말도 아니에요.
+**HANNA:** Fast, ja. Bei den Nachbarn gilt dasselbe: Wenn dich ein Fremder im Treppenhaus fragt, wohin du gehst, sagst du einfach, du besuchst Bekannte. Das genügt, und es ist nicht einmal gelogen.
+> 맞아, 거의. 이웃에게도 마찬가지야. 낯선 사람이 계단에서 어디 가냐고 물으면 지인을 방문한다고만 해. 그걸로 충분하고 거짓말도 아니야.
 
 **LOTTE:** Mir gefällt das Wort „fast“ in diesem Satz. Es zeigt, dass Sie die Grenze kennen.
 > 그 문장에 들어 있는 “거의”라는 말이 마음에 드네요. 경계를 알고 계시다는 뜻이니까요.
@@ -139,11 +139,8 @@
 **YUSUF:** Weißt du, was mir an der Runde gefällt? Lotte hat Sven schon zweimal korrigiert, und er hat sich beide Male bedankt. Entweder ist er sehr höflich, oder er hat ein dickes Fell.
 > 이 팀에서 뭐가 마음에 드는지 알아? 로테가 스벤을 벌써 두 번 고쳐 줬는데, 그는 두 번 다 고맙다고 했어. 아주 공손하거나 가죽이 두껍거나 둘 중 하나야.
 
-**HANNA:** Dann gib ihnen Zeit. Lotte ist seit Jahren allein mit ihrem Papier gewesen, und Sven mit seinen Zahlen. Eine Gruppe muss erst lernen, miteinander zu reden.
-> 그럼 시간을 줘. 로테는 오랫동안 종이와 단둘이었고 스벤은 숫자와 단둘이었잖아. 그룹은 서로 말하는 법부터 배워야 해.
-
-**HANNA:** Er ist freundlich zu allen, das fällt auf. Aber ich bin für freundliche Menschen im Team dankbar. Iss, bevor die Pommes kalt werden.
-> 그는 모두에게 친절해서 눈에 띄지. 하지만 팀에 친절한 사람이 있는 건 고마운 일이야. 감자튀김 식기 전에 먹어.
+**HANNA:** Gib ihnen Zeit. Lotte arbeitet seit Jahren allein mit ihrem Papier und Sven mit seinen Zahlen. Eine Gruppe muss erst lernen, miteinander zu reden. Sven ist freundlich zu allen, das fällt auf. Aber ich bin für freundliche Menschen im Team dankbar. Iss, bevor die Pommes kalt werden.
+> 시간을 줘. 로테는 오랫동안 종이와 단둘이었고 스벤은 숫자와 단둘이었잖아. 그룹은 서로 말하는 법부터 배워야 해. 스벤은 모두에게 친절해서 눈에 띄지. 하지만 팀에 친절한 사람이 있는 건 고마운 일이야. 감자튀김 식기 전에 먹어.
 
 **YUSUF:** Hast du Lust, heute Abend zu mir zu kommen? Meine Mutter hat eine Riesenportion Börek gemacht und verlangt, dass ich dich mitbringe. Sie hat gehört, dass ich nur noch von Currywurst lebe.
 > 오늘 저녁 우리 집에 올래? 어머니가 보렉을 엄청 많이 만드셨는데 너를 데려오래. 내가 요즘 커리부어스트로만 산다는 얘기를 들으셨거든.
@@ -262,8 +259,8 @@
 **HANNA:** Ich bin zweimal die Rolltreppe hochgefahren und wieder hinunter, in der Buchhandlung habe ich das Schaufenster als Spiegel benutzt. Der Mann mit der Mütze ist auf gleicher Höhe geblieben, ohne den Abstand zu ändern.
 > 에스컬레이터를 두 번 올라갔다 내려왔고, 서점에서는 쇼윈도를 거울로 썼어. 모자 쓴 남자는 같은 거리를 그대로 유지했어.
 
-**BERND:** Und dabei hast du hoffentlich nie direkt in seine Richtung geschaut. Der Blick ist das Erste, was einen Beobachter verrät, auch den, der beobachtet wird.
-> 그러면서 그의 방향을 직접 쳐다보지는 않았길 바란다. 시선은 관찰자를 가장 먼저 드러내는 것이고, 관찰당하는 쪽도 마찬가지야.
+**BERND:** Und dabei hast du hoffentlich nie direkt in seine Richtung geschaut. Wer einen Verfolger anstarrt, zeigt ihm, dass man ihn bemerkt hat. Der Blick verrät immer zuerst.
+> 그러면서 그쪽을 직접 쳐다보지는 않았길 바라. 미행자를 쳐다보면 알아챘다는 걸 그대로 보여 주는 거야. 시선이 늘 제일 먼저 들통나거든.
 
 **HANNA:** Nein, ich habe nur auf Spiegelungen geachtet: Schaufenster, Glastüren, die Scheibe eines Kiosks. Direkt angeschaut habe ich ihn kein einziges Mal.
 > 아니, 반사면만 봤어. 쇼윈도, 유리문, 가판대 유리창. 그를 직접 쳐다본 적은 한 번도 없어.
@@ -397,11 +394,8 @@
 **PAUL:** Hast du eine Minute? Nicht oben, nicht vor den anderen. Ich möchte dir etwas sagen, bevor wir es in die Runde tragen.
 > 잠깐 시간 있어? 위층 말고, 다른 사람들 앞에서도 말고. 모두에게 알리기 전에 네게 먼저 하고 싶은 말이 있어.
 
-**HANNA:** Ich habe sogar zwei, solange wir hier unten stehen und niemand an den Fenstern steht. Was beschäftigt dich, Paul?
-> 여기 아래에 서 있는 동안, 창가에 아무도 없다면 이 분도 있어. 뭐가 마음에 걸리니, 파울?
-
-**HANNA:** Gut, aber nicht lange. Ich vertraue den anderen, aber ich möchte, dass wir nicht lange wegbleiben. Was ist mit der Firma?
-> 좋아, 하지만 길지 않게. 다른 사람들을 믿지만 오래 자리를 비우고 싶지는 않아. 그 회사가 뭔데?
+**HANNA:** Ich habe sogar zwei Minuten, solange niemand an den Fenstern steht. Aber nicht lange. Ich vertraue den anderen, aber ich möchte, dass wir nicht lange wegbleiben. Was ist mit der Firma?
+> 2분은 있어, 창가에 아무도 없는 동안은. 하지만 길지 않게. 다른 사람들을 믿지만 오래 자리를 비우고 싶지는 않아. 그 회사가 뭔데?
 
 **PAUL:** Die Firma hat seit 1996 Aufträge im Bereich Objektschutz und Hausverwaltung. Auf unserer Liste steht ihr Name, weil sie von zwei Wiener Gesellschaften als Subunternehmerin geführt wird. Eine davon ist die Hausverwaltung, die sich um Immobilien der Lindenhof-Stiftung kümmert.
 > 그 회사는 1996년부터 시설 경비와 건물 관리 일을 해 왔어. 두 빈 법인의 하도급업체로 기재돼 있어서 우리 목록에 이름이 있었지. 그중 하나가 린덴호프 재단 소유 부동산을 관리하는 건물관리회사야.
@@ -424,8 +418,8 @@
 **PAUL:** Ich habe es nicht für dich getan, sondern für den Fall. Aber ich gebe zu: Es freut mich, dass du es bemerkst.
 > 너를 위해서가 아니라 사건을 위해서 한 일이야. 하지만 네가 알아봐 주니 기쁜 건 인정할게.
 
-**HANNA:** Das nehme ich dir auch nicht übel. Wichtig ist, dass wir beide denselben Fall meinen. Dann kann ich mit deiner Härte leben.
-> 그건 탓하지 않아. 중요한 건 우리 둘이 같은 사건을 말하고 있다는 거야. 그러면 네 완고함쯤은 견딜 수 있어.
+**HANNA:** Das nehme ich dir auch nicht übel. Wichtig ist, dass wir beide denselben Fall meinen. Dann kann ich auch mit deinem Ehrgeiz leben.
+> 그건 탓하지 않아. 중요한 건 우리 둘이 같은 사건을 말하고 있다는 거야. 그러면 네 승부욕쯤은 받아 줄 수 있어.
 
 ## Szene 10 — Hannas Wohnung, Berlin · 한나의 집, 밤
 

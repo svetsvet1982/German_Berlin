@@ -234,8 +234,8 @@
 **HANNA:** Oder jemand hatte es und hat es vernichtet, nachdem die Abschrift fertig war. Das wäre aus Sicht eines Täters sogar klüger.
 > 아니면 누군가 갖고 있었는데 사본이 완성된 뒤에 폐기했을 수도 있지. 범인 입장에서는 그게 오히려 더 영리하고.
 
-**YUSUF:** Dann wäre die Abschrift das Einzige, was übrig bleibt, und wir halten sie gerade in einer Plastikfolie in der Hand.
-> 그럼 이 사본이 남은 유일한 것이고, 우리는 지금 그걸 비닐 보호지에 싸서 손에 들고 있는 셈이네.
+**YUSUF:** Dann wäre die Abschrift das Einzige, was übrig bleibt, und die liegt gerade in einer Plastikfolie bei Albers im Labor.
+> 그럼 이 사본이 남은 유일한 것이고, 그건 지금 알버스 연구실에 비닐 보호 필름에 싸여 놓여 있는 셈이네.
 
 **HANNA:** Eben deshalb muss die Beweiskette lückenlos sein. Jede Seite, die wir verlieren, ist vielleicht der letzte Beleg.
 > 그래서 증거 사슬이 빈틈없어야 해. 우리가 잃는 쪽마다 마지막 증거일 수도 있으니까.

@@ -34,8 +34,8 @@
 **KONRAD:** Diese Unruhe musst du draußen lassen, bevor du den Raum betrittst. Er liest dich schon an der Tür.
 > 그 불안은 방에 들어가기 전에 밖에 두고 가야 해. 그는 문간에서부터 너를 읽을 거야.
 
-**HANNA:** Deshalb nehme ich mir vorher zehn Minuten und gehe die Struktur noch einmal im Kopf durch.
-> 그래서 그 전에 십 분을 두고 구조를 한 번 더 머릿속으로 짚어 볼 거예요.
+**HANNA:** Deshalb nehme ich mir vorher zehn Minuten und gehe die Struktur noch einmal im Kopf durch. Aber dass er ausgerechnet mich will, gefällt mir trotzdem nicht.
+> 그래서 그 전에 십 분을 들여 구조를 한 번 더 머릿속으로 짚어 볼 거예요. 그래도 하필 저를 원한다는 게 마음에 들지 않아요.
 
 **KONRAD:** Mir auch nicht. Er will etwas von dir, sonst würde er nicht reden. Die Frage ist nur, ob er etwas geben oder etwas nehmen will.
 > 나도 마찬가지다. 그가 너한테서 뭔가를 원하니까 말하려는 거겠지. 문제는 그가 뭔가를 주려는 건지 가져가려는 건지다.
@@ -287,8 +287,8 @@
 **HANNA:** Hundert Fragen? Die Lehrerin in dir kann einfach nicht aufhören.
 > 질문 백 개요? 엄마 안의 선생님은 도무지 멈추질 못하네.
 
-**RENATE:** Die Kinder fragen heute mehr als früher, und ich antworte gern. Nur der Kaffee wartet nie auf mich.
-> 요즘 아이들은 예전보다 더 많이 묻고, 나는 기꺼이 대답해 준단다. 다만 커피는 나를 한 번도 기다려 주지 않지.
+**RENATE:** Die Kinder fragen heute mehr als früher, und ich antworte gern. Es tut gut, wenn sich jemand dafür interessiert, was man weiß.
+> 요즘 아이들은 예전보다 더 많이 묻고, 나는 기꺼이 대답해 준단다. 아는 걸 궁금해해 주는 사람이 있다는 건 좋은 일이지.
 
 **MARKTFRAU:** Guten Morgen, die Damen! Was darf es sein?
 > 안녕하세요, 아가씨들! 뭘 드릴까요?
@@ -396,11 +396,11 @@
 **YUSUF:** Das steht nicht im Katalog. Aber es steht ein Provenienzvermerk drin, der mit einer Lücke von fast vierzig Jahren aufhört, ungefähr von 1945 bis 1984.
 > 카탈로그엔 없어. 하지만 출처 기록에 1945년부터 1984년까지 거의 사십 년의 공백이 있어.
 
-**HANNA:** Eine Lücke von fast vierzig Jahren. Wo ist das Bild in dieser Zeit gewesen?
-> 거의 사십 년의 공백이네. 그동안 그림은 어디에 있었지?
+**HANNA:** Das heißt, zwischen 1945 und 1984 weiß niemand, wo das Bild hing?
+> 그러니까 1945년부터 1984년까지 그림이 어디에 걸려 있었는지 아무도 모른다는 거야?
 
-**YUSUF:** Das steht nirgends, und genau das ist ja die Lücke. Der Vermerk bricht ab und setzt erst wieder ein, als das Bild bei der Stiftung auftaucht.
-> 어디에도 없어, 그게 바로 공백이니까. 기록은 끊겼다가 그림이 재단 쪽에 나타날 때에야 다시 이어져.
+**YUSUF:** Genau. Der Vermerk bricht 1945 ab und setzt erst wieder ein, als das Bild bei der Stiftung auftaucht.
+> 맞아. 기록은 1945년에 끊겼다가 그림이 재단 쪽에 나타날 때에야 다시 이어져.
 
 **HANNA:** Wer war der Käufer, dieser Strohmann? Steht sein Name irgendwo?
 > 그 명의 대여자인 구매자는 누구였어? 이름이 어딘가에 나와?

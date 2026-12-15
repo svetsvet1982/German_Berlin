@@ -251,8 +251,8 @@
 **RENATE:** Das ist ein Satz, den ich meinen Schülern beigebracht hätte. Jede Quelle hat einen Verfasser, und der Verfasser hat ein Interesse.
 > 제 학생들에게 가르쳤을 법한 문장이네요. 모든 사료에는 작성자가 있고, 작성자에게는 이해관계가 있죠.
 
-**HANNA:** Und das Interesse dieses Verfassers war, seine Vorgesetzten zufriedenzustellen. Das muss ich beim Lesen im Kopf behalten.
-> 그리고 이 작성자의 이해관계는 상급자를 만족시키는 것이었죠. 읽으면서 그걸 염두에 둬야겠어요.
+**INES:** Dann kennen Sie die Methode schon. Wir fragen bei jedem Vermerk: Wer schreibt, für wen, und mit welchem Ziel?
+> 그럼 방법은 이미 아시는군요. 메모마다 묻는 거죠, 누가 쓰는지, 누구를 위해, 어떤 목적으로 쓰는지요.
 
 **HANNA:** Ich verstehe. Dann trennen wir zwischen dem, was dasteht, und dem, was wir daraus schließen dürfen. Blatt dreißig ist ein Bericht vom Dezember 1985, ein Absatz ist mit einem Strich markiert.
 > 알겠어. 그러면 적혀 있는 것과 거기서 끌어낼 수 있는 것을 구분하자. 30쪽은 1985년 12월의 보고서인데 한 단락에 선이 쳐져 있어.
@@ -363,8 +363,8 @@
 **RENATE:** Disziplin habe ich als Lehrerin immer verlangt. Heute merke ich, wie schwer sie ist, wenn es um die eigene Geschichte geht.
 > 교사로서 규율을 늘 요구했지. 오늘에야 자기 이야기일 때 그게 얼마나 어려운지 알겠구나.
 
-**HANNA:** Wenn du eine Pause brauchst, Mama, unterbrich mich einfach mitten im Satz. Ich höre sofort auf zu lesen.
-> 쉬고 싶으면 엄마, 말 중간에라도 끊으세요. 바로 읽기를 멈출게요.
+**HANNA:** Gibt es etwas, das du in diesen Seiten über Papa suchst, Mama? Etwas, das du unbedingt wissen willst?
+> 엄마, 이 서류에서 아버지에 관해 찾고 싶은 게 있어요? 꼭 알고 싶은 게요.
 
 **RENATE:** Hat Jürgen jemals davon erfahren? Steht irgendwo, ob sie ihm gesagt haben, wer berichtet hat?
 > 위르겐이 그걸 알았을까? 누가 보고했는지 그에게 말했다는 기록이 어딘가 있나요?

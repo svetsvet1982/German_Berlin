@@ -29,10 +29,10 @@
 > 노타르는 재단을 대리하고, 내 짐작으로는 뒤에서 그 이상을 하고 있어. 형식상 자이델 씨는 다른 변호인에게 조언받았고, 녹음 동의서에 서명했어. 서류철에 그 사본이 있어.
 
 **HANNA:** Dann ist die Anwältin der Punkt, an dem man uns später am ehesten angreifen könnte?
-> 그러면 나중에 우리를 공격하기 가장 쉬운 지점이 그 변호사인가요?
+> 그럼 나중에 우리를 공격하기 가장 쉬운 지점이 그 변호사야?
 
 **JUDITH:** Nur, wenn die Einwilligung Mängel hätte. Deshalb belehre ich ihn vor der ersten Frage und halte jede Uhrzeit im Protokoll fest.
-> 동의에 흠이 있을 때만요. 그래서 첫 질문 전에 고지하고 모든 시각을 조서에 남기는 겁니다.
+> 동의에 흠이 있을 때만 그래. 그래서 첫 질문 전에 고지하고 모든 시각을 조서에 남기는 거야.
 
 **HANNA:** Und wenn er sie mitten im Gespräch widerruft?
 > 대화 도중에 그가 철회하면?
@@ -58,8 +58,8 @@
 **JUDITH:** Hast du wenigstens etwas gefrühstückt? Mit leerem Magen wird man in so einem Gespräch schneller ungeduldig.
 > 적어도 아침은 먹었어? 빈속이면 이런 조사에서 더 쉽게 조급해져.
 
-**HANNA:** Nur einen Tee, mehr ging nicht. Meine Thermoskanne ist in der Tasche, und ich nehme sie mit hinein.
-> 차 한 잔뿐이야, 더는 못 먹겠더라. 보온병은 가방에 있고, 안으로 가져갈 거야.
+**HANNA:** Nur einen Tee, mehr ging nicht. Sag mir lieber, was du von der Reihenfolge hältst.
+> 차 한 잔뿐이야, 더는 못 먹겠더라. 그보다 질문 순서는 어떻게 생각해?
 
 **JUDITH:** Die Reihenfolge ist klug, du gehst von Sachlichem zu Persönlichem. So gewinnst du erst sein Vertrauen und dann seine Gefühle. Aber vergiss nicht: Er ist ein Profi.
 > 순서가 좋아. 사실에서 개인사로 가니까. 먼저 신뢰를 얻고 그다음 감정을 얻는 거지. 하지만 잊지 마, 그는 전문가야.
@@ -129,7 +129,7 @@
 > 예의 바른 사람은 이미 아는 걸 묻지 않습니다. 당신은 아버지의 눈을 가졌고, 경청할 때 이마를 찌푸리는 것도 똑같습니다. 저는 그분을 400시간 동안 녹음으로 들었고, 그 주름을 압니다.
 
 **HANNA:** Vierhundert Stunden. Dann kannten Sie die Stimme meines Vaters besser als ich in manchen Jahren.
-> 사백 시간이라니요. 그럼 제가 어떤 해에 알던 것보다 아버지의 목소리를 더 잘 아셨겠네요.
+> 400시간이라니요. 그럼 제가 어떤 해에 알던 것보다 아버지의 목소리를 더 잘 아셨겠네요.
 
 **SEIDEL:** Das ist möglich, und ich sage es ohne Stolz. Eine Stimme verrät mehr, als der Sprecher glaubt.
 > 그럴 수 있습니다, 자랑 없이 말씀드리지요. 목소리는 말하는 사람이 생각하는 것보다 많은 걸 드러냅니다.
@@ -270,7 +270,7 @@
 > 노타르야, 재단 명의로. «존경하는 마이어 검사님, 오늘 자이델 씨와 대화를 진행하신다는 사실을 놀라움으로 알게 되었습니다. 동의가 충분한 법률 자문 없이 이루어졌으므로 모든 진술의 사용에 대해 사전에 이의를 제기합니다.»
 
 **HANNA:** Ohne ausreichende anwaltliche Beratung? Die Anwältin hat doch schriftlich bestätigt, dass er beraten ist.
-> 충분한 법률 자문 없이라고요? 변호사가 그가 자문을 받았다고 서면으로 확인했잖아.
+> 충분한 법률 자문 없이라고? 변호인이 그가 자문을 받았다고 서면으로 확인했잖아.
 
 **JUDITH:** Eben. Das ist der Widerspruch in seinem Widerspruch, und ich werde ihn in meiner Antwort ausdrücklich benennen.
 > 바로 그거야. 그의 이의 안에 있는 모순이고, 내 답변에서 분명히 짚을 거야.

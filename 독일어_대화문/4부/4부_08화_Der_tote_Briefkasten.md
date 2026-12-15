@@ -30,8 +30,8 @@
 **YUSUF:** Der Wecker hat geknackt? Dann lass ihn bitte an seinem Platz stehen und stell nichts daneben, was dir wichtig ist.
 > 알람 시계가 딱 소리를 냈다고? 그럼 그 자리에 그대로 두고, 곁에 중요한 건 아무것도 놓지 마.
 
-**HANNA:** Das habe ich vor. Ich führe meine Telefonate im Flur oder auf der Straße, und im Zimmer rede ich nur über das Wetter.
-> 그럴 생각이야. 통화는 복도나 길에서 하고, 방 안에서는 날씨 얘기만 할게.
+**HANNA:** Das habe ich vor. Ich will dem Hotel keinen Ärger machen, also rede ich im Zimmer nur über das Wetter und führe meine Telefonate im Flur.
+> 그럴 생각이야. 호텔에 문제를 일으키고 싶지 않으니까 방 안에서는 날씨 얘기만 하고 통화는 복도에서 할게.
 
 **YUSUF:** Das ist eine liebe Dame, die das Hotel nicht stressen will. Übrigens hat unser Kollege aus der Technik die Fotos angesehen und erkennt das Modell. Es ist ein Mobilfunkmikrofon mit Prepaid-Karte, mehrere Tage Akku, günstig, aber professionell eingebaut.
 > 호텔을 괴롭히고 싶지 않은 착한 분이시네. 그건 그렇고 기술부 동료가 사진을 보고 모델을 알아봤어. 선불 유심이 든 이동통신 마이크고, 배터리는 며칠 가고, 저렴하지만 전문적으로 설치됐대.
@@ -83,8 +83,8 @@
 **HÄNDLERIN:** Den räuchern sie im Dorf meiner Schwester, noch auf die alte Art mit Buchenholz. Die Touristen kaufen ihn gleich stückweise.
 > 제 동생네 마을에서 옛날 방식대로 너도밤나무로 훈제한 거예요. 관광객들은 바로 조각째 사 가죠.
 
-**HANNA:** Das schmeckt man. Dann nehmen Sie bitte lieber dreihundert Gramm, der hält sich ja ein paar Tage.
-> 맛에서 느껴져요. 그럼 삼백 그램으로 주세요, 며칠은 두고 먹을 수 있으니까.
+**HANNA:** Das schmeckt man. Gut, dass er sich ein paar Tage hält, dann reichen mir die zweihundert Gramm für das Hotel.
+> 맛에서 느껴져요. 며칠은 두고 먹을 수 있다니 다행이에요, 호텔에서 먹기엔 200그램이면 충분하겠어요.
 
 **HÄNDLERIN:** Das macht zusammen achtzehn Złoty fünfzig. Soll ich alles in eine Tüte packen, oder haben Sie einen Beutel dabei?
 > 합쳐서 18즈워티 50그로시예요. 전부 봉지에 담아 드릴까요, 아니면 장바구니 가져오셨어요?
@@ -163,11 +163,11 @@
 **HANNA:** Das ist ein wichtiger Beleg. Kannst du die Eintragungen als Kopie sichern und sie mit einem Zeitstempel versehen, damit wir die Beweiskette später beweisen können?
 > 중요한 증거야. 등기 내용을 사본으로 저장하고 시각 기록을 붙여 줄 수 있어? 나중에 증거 사슬을 입증할 수 있게.
 
-**HANNA:** Und wenn die Kopie später angezweifelt wird, brauchen wir das Abrufdatum und die genaue Adresse jeder Seite.
-> 나중에 사본이 의심받으면 각 페이지의 조회 날짜와 정확한 주소가 필요해.
+**YUSUF:** Die Seiten liegen schon als PDF im Ordner, und zu jedem Abruf habe ich Datum und Uhrzeit notiert.
+> 쪽들은 이미 PDF로 폴더에 있고, 각 조회마다 날짜와 시각을 적어 뒀어.
 
-**YUSUF:** Steht alles im Protokoll. Jeder Abruf hat Uhrzeit, Adresse und Hash, sodass Judith vor Gericht nichts mehr erklären muss.
-> 전부 기록에 있어. 모든 조회에 시각과 주소와 해시가 있으니 유디트가 법정에서 따로 설명할 필요가 없을 거야.
+**HANNA:** Gut. Schreib bitte auch die genaue Adresse jeder Seite dazu, falls die Kopie später angezweifelt wird.
+> 좋아. 나중에 사본이 의심받을 때를 대비해 각 페이지의 정확한 주소도 같이 적어 줘.
 
 **YUSUF:** Mache ich schon, mit Hash und Protokoll. Sag mal, ist es dir recht, wenn ich Judith informiere, dass wir die Verbindung zur Stiftung jetzt aus öffentlichen Quellen belegen können?
 > 이미 하고 있어, 해시값과 기록까지. 그런데 이제 재단과의 연결을 공개 출처로 입증할 수 있다고 유디트에게 알려도 괜찮지?

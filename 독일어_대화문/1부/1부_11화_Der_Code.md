@@ -41,8 +41,8 @@
 **HANNA:** Gut, dann gehen wir Spalte für Spalte vor und halten jede Auffälligkeit sofort fest, damit wir später nichts rekonstruieren müssen.
 > 좋아, 그럼 열마다 차례로 보면서 눈에 띄는 점은 바로바로 적어 두자. 나중에 뭔가를 복원해야 하는 일이 없게.
 
-**YUSUF:** Einverstanden, ich führe das Protokoll mit Uhrzeit, das hat sich bei Albers schon bewährt.
-> 동의해. 시간까지 적어서 기록을 쓸게. 알버스 쪽에서 이미 효과가 입증된 방식이니까.
+**YUSUF:** Einverstanden, ich führe das Protokoll mit Uhrzeit, das hat sich schon in Zürich bewährt.
+> 동의해. 시간까지 적어서 기록을 쓸게. 취리히에서 이미 효과가 입증된 방식이니까.
 
 **HANNA:** Ich lese vor, du schreibst mit. Spalte eins hat vier Ziffern, einen Schrägstrich und zwei Ziffern. Das ist die Form der Aktennummern im Archiv.
 > 내가 읽을 테니 네가 받아 적어. 첫 번째 열은 네 자리 숫자, 사선, 두 자리 숫자야. 보관소 문서 번호의 형식이지.
@@ -152,11 +152,8 @@
 **YUSUF:** Ganz genau. Dasselbe Klartext-Zeichen wird je nach Position mit einem anderen Wert verschlüsselt. Das klassische Beispiel ist die Vigenère-Chiffre, bei der ein Schlüsselwort wiederholt über den Text gelegt wird.
 > 정확해. 같은 평문 글자가 위치에 따라 다른 값으로 암호화돼. 고전적인 예가 비즈네르 암호인데, 키워드를 평문 위에 되풀이해서 겹쳐.
 
-**HANNA:** Dann hilft uns die Buchstabenstatistik allein nicht weiter. Wir müssen erst die Länge des Schlüssels herausfinden, bevor wir irgendetwas lesen können.
-> 그럼 글자 통계만으로는 더 나아갈 수 없네. 뭐든 읽기 전에 먼저 열쇠의 길이부터 알아내야 해.
-
-**HANNA:** Dann brauchen wir ein Schlüsselwort. Wie viele Buchstaben könnte es haben?
-> 그럼 키워드가 필요하네. 몇 글자쯤 될까?
+**HANNA:** Dann hilft uns die Buchstabenstatistik allein nicht weiter, wir brauchen ein Schlüsselwort. Wie viele Buchstaben könnte es haben?
+> 그럼 글자 통계만으로는 더 나아갈 수 없네, 키워드가 필요해. 몇 글자쯤 될까?
 
 **YUSUF:** Das habe ich mit einem Kasiski-Test eingegrenzt. Ich suche wiederholte Zahlenfolgen und messe ihren Abstand. Die Abstände sind fast immer Vielfache von siebzehn. Das Schlüsselwort hat also siebzehn Buchstaben.
 > 카시스키 검사로 좁혔어. 반복되는 숫자열을 찾아서 간격을 재는 거야. 간격이 거의 항상 십칠의 배수야. 그러니까 키워드는 열일곱 글자야.
@@ -202,11 +199,11 @@
 **HANNA:** Wir halten das als Hinweis fest, nicht als Beweis. Falk kann die Losung genauso von jemand anderem haben, und wir wissen nicht, wer sie sonst noch kennt.
 > 증거가 아니라 단서로 적어 두자. 팔크도 다른 누군가에게서 그 암구호를 받았을 수 있고, 그 밖에 누가 아는지 우리는 모르니까.
 
-**YUSUF:** Ich markiere den Eintrag in der Tabelle mit einem eigenen Vermerk, damit ihn später niemand für gesichert hält.
-> 표에서 그 항목에 별도 표시를 해 둘게. 나중에 누가 그걸 확정된 사실로 여기지 않도록.
+**YUSUF:** Dann bekommt der Eintrag zu Falk in der Tabelle einen eigenen Vermerk: «Hinweis, nicht belegt».
+> 그럼 표에서 팔크 항목에는 «단서, 입증 안 됨»이라는 별도 표시를 달게.
 
-**HANNA:** Gut. Wenn Konrad das liest, soll er sofort sehen, was belegt ist und was nur eine Vermutung bleibt.
-> 좋아. 콘라트가 읽을 때 무엇이 입증됐고 무엇이 아직 추측인지 한눈에 알 수 있어야 하니까.
+**HANNA:** Gut. Und halte bitte fest, dass wir die Losung nur aus Falks eigenem Mund kennen und von niemandem sonst.
+> 좋아. 그리고 우리가 그 암구호를 팔크 본인의 입으로만 알고 다른 누구에게서도 듣지 못했다는 것도 적어 둬.
 
 **YUSUF:** Einverstanden, das schreibe ich getrennt auf. Hast du übrigens bemerkt, dass der Druck der Schlüsselzeile überall genau gleich lang ist? Das spricht für ein automatisches Verfahren.
 > 동의해, 따로 적어 둘게. 참, 키 줄의 인쇄 길이가 어디나 정확히 같다는 거 눈치챘어? 자동화된 방식이라는 얘기야.

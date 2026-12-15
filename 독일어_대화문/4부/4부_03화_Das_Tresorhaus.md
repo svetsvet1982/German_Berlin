@@ -34,8 +34,8 @@
 **YUSUF:** Verstehe, eine Zeile ist ein Faden und noch kein Seil. Stand neben dem Namen wirklich nichts, kein Datum, kein Betrag?
 > 알겠어, 한 줄은 실이지 아직 밧줄은 아니라는 거네. 이름 옆에 정말 아무것도 없었어, 날짜도 금액도?
 
-**HANNA:** Nichts außer dem Namen. Gerade das ist auffällig, denn eine Stiftung ohne Anschrift auf so einer Liste fällt mir sofort ins Auge.
-> 이름밖에 없었어. 바로 그게 눈에 띄어, 그런 명단에 주소 없는 재단이 있으면 곧바로 눈에 들어오거든.
+**HANNA:** Nichts außer dem Namen. Genau das macht mich stutzig: Eine Stiftung, die auf so einer Liste steht und sich nicht einmal mit einer Anschrift zeigt.
+> 이름밖에 없었어. 바로 그게 수상해. 이런 명단에 오르면서 주소 하나 드러내지 않는 재단이라니.
 
 **YUSUF:** Das heißt, offene Quellen. Handelsregister, Auktionskataloge, Vergabeportale, Pressearchive. Ich liebe offene Quellen, sie haben nie einen Datenschutzbeauftragten, den man fragen muss.
 > 공개 출처란 얘기네. 상업등기부, 경매 카탈로그, 조달 포털, 신문 기록. 공개 출처가 좋아, 허락 구해야 할 정보보호 담당관이 없으니까.

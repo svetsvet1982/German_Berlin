@@ -399,8 +399,8 @@
 **KONRAD:** Ruhig zu sein ist gut, aber lass dich davon nicht täuschen. Die Ruhe kommt oft, wenn man eine Entscheidung getroffen hat, und die Wirkung folgt erst später.
 > 침착한 건 좋지만 그것에 속지 마. 결정을 내리고 나면 평온이 오는 경우가 많고, 후폭풍은 나중에 따라와.
 
-**HANNA:** Das weiß ich. Ich merke auch, dass mir die Hände zittern, aber das liegt wohl eher an der Kälte.
-> 알아요. 손이 떨리는 것도 느끼는데, 아마 추위 때문일 거예요.
+**HANNA:** Das weiß ich, und deshalb verlasse ich mich auf die Matrix und nicht auf mein Gefühl. Meine Hände zittern zwar, aber das liegt wohl eher an der Kälte.
+> 알아요, 그래서 제 느낌이 아니라 표를 믿어요. 손이 떨리긴 하는데 아마 추위 때문일 거예요.
 
 **KONRAD:** Dann ist es gut, dass wir es nicht aus dem Bauch heraus entschieden haben. Bevor du mir sagst, was du als Nächstes planst, höre bitte einmal auf mich: Geh nicht allein zu diesem alten Mann.
 > 그럼 우리가 감으로 결정하지 않아서 다행이야. 다음 계획을 말하기 전에 내 말을 한 번 들어 줘. 그 노인에게는 혼자 가지 마.
