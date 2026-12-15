@@ -51,6 +51,12 @@
 **JONAS:** Dann wünsche ich dir einen ruhigen Vormittag. Und trink wenigstens einen Kaffee, bevor du wieder so konzentriert aussiehst.
 > 그럼 조용한 오전이 되길. 그리고 또 그렇게 집중한 얼굴이 되기 전에 커피라도 한 잔 마셔.
 
+**HANNA:** Mache ich. Aber nur, wenn du mir versprichst, dass die Nummer der Botschaft in meinem Telefon steht.
+> 그럴게. 단, 대사관 번호가 내 전화기에 들어 있다고 약속해 준다면.
+
+**JONAS:** Steht schon drin, unter dem Namen «Bibliothek». Wer das sieht, denkt höchstens, du lernst viel.
+> 이미 들어 있어, «도서관»이라는 이름으로. 그걸 보는 사람은 기껏해야 네가 공부를 많이 한다고 생각할 거야.
+
 **HANNA:** Wie gehe ich das Gespräch an? Ich will nicht fragen, ich will, dass er erzählt. Wenn ich ihm eine falsche Jahreszahl nenne, korrigiert er mich fast immer von selbst.
 > 면담은 어떻게 풀까? 묻고 싶지 않고 그가 말하게 하고 싶어. 일부러 틀린 연도를 말하면 거의 늘 스스로 바로잡거든.
 
@@ -76,6 +82,12 @@
 
 **WACHMANN:** Das ist vernünftig. Hier ist Ihr Besucherausweis. Bitte tragen Sie ihn sichtbar, und wenn Sie das Gelände verlassen, geben Sie ihn am Empfang zurück.
 > 현명하시네요. 여기 방문증입니다. 눈에 보이게 착용하시고, 구내를 떠나실 때 접수처에 반납해 주세요.
+
+**HANNA:** Mache ich. Gilt der Ausweis auch für die Cafeteria, oder brauche ich dort einen zweiten?
+> 그럴게요. 이 방문증은 카페테리아에서도 유효한가요, 아니면 거기서 따로 하나 더 필요한가요?
+
+**WACHMANN:** Er gilt überall dort, wo Besucher hindürfen, also auch in der Cafeteria. Einen zweiten brauchen Sie nicht.
+> 방문객이 들어갈 수 있는 곳이면 어디서든 유효합니다, 카페테리아도 마찬가지고요. 두 번째 것은 필요 없습니다.
 
 **HANNA:** Natürlich. Entschuldigung, wo finde ich die Cafeteria? Ich bin zu früh dran und würde gern einen Kaffee trinken.
 > 물론이죠. 실례지만 카페테리아는 어디인가요? 제가 일찍 와서 커피를 한 잔 마시고 싶어요.
@@ -141,6 +153,12 @@
 
 **MUTTER:** Beides. Der Chor singt im Dezember immer deutsche Weihnachtslieder bei dreißig Grad. Die Kinder lieben es, die Lehrer eher weniger.
 > 둘 다 있어요. 합창단은 12월마다 30도에 독일 크리스마스 캐럴을 불러요. 아이들은 좋아하는데 교사들은 덜하죠.
+
+**HANNA:** Bei dreißig Grad Weihnachtslieder, das würde ich gern einmal hören. Wann ist das Konzert?
+> 30도에 크리스마스 노래라니, 한번 들어 보고 싶네요. 연주회는 언제인가요?
+
+**MUTTER:** Meistens in der zweiten Dezemberwoche, draußen im Hof. Aber bis dahin sind Sie sicher längst wieder in Deutschland.
+> 보통 12월 둘째 주에 바깥 마당에서 해요. 하지만 그때쯤이면 당신은 벌써 독일로 돌아가 있겠죠.
 
 ## Szene 4 — Sekretariat · 학교 사무국, 오전 열 시 전
 
@@ -211,6 +229,12 @@
 
 **HASSELBACH:** Neunzehnhundertneunundvierzig, Frau Dr. Roth. Das Gebäude wurde dreiundfünfzig erweitert. Sie sehen, wie schnell sich Daten verwischen, wenn man sich nur auf Notizen verlässt.
 > 1949년입니다, 로트 박사님. 건물은 53년에 증축됐고요. 메모에만 의존하면 날짜가 얼마나 쉽게 흐려지는지 아시겠죠.
+
+**HASSELBACH:** Gern geschehen, Korrekturen gehören zu meinem Beruf. Möchten Sie den Tee jetzt, bevor er kalt wird?
+> 별말씀을요, 바로잡는 게 제 일의 일부라서요. 식기 전에 차를 지금 드시겠습니까?
+
+**HANNA:** Ja, bitte, sehr gern. Dann kann ich meine Notizen in Ruhe ordnen, während Sie erzählen.
+> 네, 부탁드립니다. 그러면 말씀하시는 동안 메모를 차분히 정리할 수 있겠네요.
 
 **HANNA:** Danke für die Korrektur, das notiere ich. Ich bin froh über jeden, der mich korrigiert. Das spart später Ärger mit dem Verlag.
 > 바로잡아 주셔서 감사해요, 적어 둘게요. 저를 고쳐 주는 분이 있으면 늘 반가워요. 나중에 출판사와의 골치 아픈 일이 줄거든요.
@@ -361,6 +385,12 @@
 
 **JONAS:** Mach das bitte sofort. Ich will es nicht länger in einem defekten Safe wissen.
 > 그 즉시 해 줘. 고장 난 금고 쪽에 더 두고 싶지 않아.
+
+**HANNA:** Ich gehe zu Fuß bis zur nächsten Hauptstraße und nehme dort ein Taxi, nicht direkt vor der Schule.
+> 다음 큰길까지 걸어가서 거기서 택시를 탈게, 학교 바로 앞에서 타지 않고.
+
+**JONAS:** Gut so. Und schau unterwegs, ob dir jemand folgt. Ich bleibe so lange am Telefon.
+> 좋아. 가는 동안 누가 따라오는지 살펴봐. 그동안 나는 전화를 끊지 않고 있을게.
 
 ## Szene 9 — Hotelzimmer · 호텔 객실, 오후
 

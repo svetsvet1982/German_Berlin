@@ -54,6 +54,12 @@
 **JUDITH:** Gut, aber verspreche ihm nichts, was wir nicht halten können. Kein Wort wie Straffreiheit, kein Deal. Das ist allein eine Entscheidung der Staatsanwaltschaft und des Gerichts.
 > 좋아요, 하지만 우리가 지킬 수 없는 건 약속하지 마세요. 불처벌이라는 말도, 거래도 안 돼요. 그건 오로지 검찰과 법원의 결정이에요.
 
+**HANNA:** Verstanden. Ich sage ihm nur, was ich selbst weiß und belegen kann, und wenn er nach seiner Lage fragt, verweise ich ihn an die Staatsanwaltschaft.
+> 알겠어요. 제가 직접 알고 입증할 수 있는 것만 말하고, 그가 자기 처지를 물으면 검찰로 안내할게요.
+
+**JUDITH:** Das ist die richtige Haltung. Wer ehrlich bleibt, schützt am Ende auch das Verfahren.
+> 올바른 태도예요. 정직하게 남는 사람이 결국 절차도 지켜 줘요.
+
 **HANNA:** Und falls er Ja sagt, aber gar nicht erscheint? Dann hätten wir einen Tag verloren und er einen Vorsprung, um Unterlagen zu ordnen.
 > 그가 좋다고 해 놓고 나타나지 않으면요? 하루를 잃고 그는 서류를 정리할 시간을 얻게 되잖아요.
 
@@ -88,6 +94,12 @@
 
 **SOMMER:** Das haben wir schriftlich geregelt, mit ihrem Einverständnis. Sie kann die Aufnahme jederzeit zurückziehen, und im Mittelpunkt steht, was sie erlebt hat, nicht das politische Tagesgeschäft.
 > 서면으로 정리했고 본인 동의도 받았어요. 언제든 영상을 철회할 수 있고, 중심에는 정치 현안이 아니라 그녀가 겪은 일이 있어요.
+
+**HANNA:** Das beruhigt mich. Und wer ist bei den Dreharbeiten dabei, damit sie nicht allein vor der Kamera sitzt?
+> 안심이 되네요. 그리고 촬영할 때 누가 곁에 있어서 그녀가 카메라 앞에 혼자 앉지 않게 되나요?
+
+**SOMMER:** Ich bleibe die ganze Zeit neben ihr, und sie kann jederzeit eine Pause verlangen. Das haben wir so mit ihr abgesprochen.
+> 제가 내내 곁에 있고, 그녀는 언제든 쉬자고 할 수 있어요. 그렇게 본인과 합의했어요.
 
 **GUTMANN:** Kind, bist du da? Frau Sommer hat mir gesagt, dass sie dich anruft. Ich wollte dir selbst sagen, dass ich keine Angst mehr habe, jedenfalls nicht mehr so viel wie vor dem Brief.
 > 얘야, 거기 있니? Sommer 선생이 네게 전화한다고 했어. 이제 무섭지 않다고, 적어도 그 편지 전만큼은 아니라고 내가 직접 말하고 싶었단다.
@@ -127,6 +139,12 @@
 **HANNA:** Es ist anstrengend, aber nicht gefährlich in dem Sinne, wie du es meinst. Die meiste Arbeit besteht aus Papier, Gesprächen und viel Geduld. Heute habe ich ein schwieriges Gespräch, aber es findet in einem Café statt.
 > 힘들지만 엄마 생각하는 의미로 위험하진 않아. 일의 대부분은 서류와 대화와 많은 인내야. 오늘 어려운 대화가 있지만 카페에서 해.
 
+**RENATE:** Papier, Gespräche und Geduld, das beruhigt mich ein wenig. Aber versprich mir, dass du zwischendurch auch etwas Richtiges isst.
+> 서류, 대화, 인내라니 조금 안심이 되네. 하지만 중간에 제대로 된 것도 먹겠다고 약속해라.
+
+**HANNA:** Versprochen, Mama. Heute Mittag gibt es in der Kantine etwas Warmes, dafür sorge ich.
+> 약속할게, 엄마. 오늘 점심엔 구내식당에서 따뜻한 걸 먹을 거야, 내가 챙길게.
+
 **RENATE:** Ein Café, das klingt friedlich. Dann trink bitte einen Tee, keinen Kaffee. Du bist schon aufgeregt genug, das höre ich an deiner Stimme.
 > 카페라니 평화롭게 들리네. 그럼 커피 말고 차를 마셔라. 이미 충분히 긴장해 있어, 목소리에서 들려.
 
@@ -152,6 +170,12 @@
 
 **KONRAD:** Genau. Stelle offene Fragen und lass Pausen entstehen. Menschen füllen Stille meistens selbst, und was sie aus eigenem Antrieb sagen, wiegt später schwerer als alles, was du ihnen in den Mund legst.
 > 바로 그거야. 열린 질문을 하고 침묵이 생기게 둬. 사람들은 대개 침묵을 스스로 채우고, 자발적으로 한 말은 네가 입에 넣어 준 어떤 말보다도 나중에 무게가 커.
+
+**HANNA:** Pausen auszuhalten fällt mir manchmal schwer. Ich möchte dann gern etwas sagen, nur damit es nicht still ist.
+> 침묵을 견디는 게 가끔 힘들어요. 조용하지 않게 하려고 뭔가 말하고 싶어지거든요.
+
+**KONRAD:** Zähl im Kopf bis fünf, bevor du etwas sagst. Meistens kommt er dir zuvor, und dann hörst du, was er sonst nie gesagt hätte.
+> 말하기 전에 속으로 다섯까지 세. 대개 그가 먼저 입을 열고, 그러면 평소엔 절대 안 했을 말을 듣게 돼.
 
 **HANNA:** Dann der Vorhalt: Ich lege die Fakten nacheinander dar, vom Harmlosen zum Gewichtigen, und frage jedes Mal, wie er das erklären würde.
 > 그다음 제시는, 사실들을 무해한 것부터 중대한 것까지 차례로 늘어놓고 매번 그가 어떻게 설명하겠느냐고 묻는 거죠.
