@@ -409,8 +409,8 @@
 **PAUL:** Ich höre dir zu, und ich schreibe nichts auf. Wenn du möchtest, setzen wir uns dort in die Ecke, wo kein Lautsprecher hängt.
 > 듣고 있고, 아무것도 적지 않을게. 원한다면 스피커가 없는 저쪽 구석에 앉자.
 
-**HANNA:** Am Abend vor eurem Eintreffen hat Sandmann mir ein Datum genannt, das Datum, an dem meine Mutter ihre Verpflichtung unterschrieben hat. Er nannte den zwölften Oktober neunzehnhundertsiebenundachtzig.
-> 너희가 오기 전날 저녁, Sandmann이 날짜 하나를 말했어요. 어머니가 협력 서약에 서명한 날짜였죠. 1987년 10월 12일이라고 했습니다.
+**HANNA:** Am Abend vor eurem Eintreffen hat Sandmann mir ein Datum genannt, das Datum, an dem meine Mutter ihre Verpflichtung unterschrieben hat. Er nannte den zwölften September neunzehnhundertneunundsiebzig.
+> 너희가 오기 전날 저녁, Sandmann이 날짜 하나를 말했어요. 어머니가 협력 서약에 서명한 날짜였죠. 1979년 9월 12일이라고 했습니다.
 
 **PAUL:** Dann hat er es aus einer Quelle, die wir nicht kennen. Das ist an sich noch nichts Besonderes, denn Abschriften der Karteikarten sind im Umlauf.
 > 그렇다면 우리가 모르는 출처에서 얻은 거군. 그것 자체는 특별하지 않아, 카드 사본은 돌아다니니까.
@@ -463,4 +463,4 @@
 | 15 | Vorwürfe machen | 책망하다, 자책하다 |
 
 ## 화 끝 한 줄 (Cliffhanger)
-한나는 Sandmann이 말한 어머니의 서명 날짜(1987년 10월 12일)가 자신이 본 사본에서 지워져 있던 값임을 깨닫고, 원본을 가진 사람이 가까운 곳에 있다고 확신한다.
+한나는 Sandmann이 말한 어머니의 서명 날짜(1979년 9월 12일)가 자신이 본 사본에서 지워져 있던 값임을 깨닫고, 원본을 가진 사람이 가까운 곳에 있다고 확신한다.

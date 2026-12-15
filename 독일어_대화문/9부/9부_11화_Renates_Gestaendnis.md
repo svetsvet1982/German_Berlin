@@ -10,7 +10,7 @@
 
 ## 등장인물
 - **HANNA** — Hanna Becker, BND 요원. 이번 화에서는 요원이 아니라 딸로서, 심문이 아닌 대화로 듣는다.
-- **RENATE** — Renate Becker, 한나의 어머니. 퇴직 교사. 1987년 서명했던 과거를 처음으로 소리 내어 말한다.
+- **RENATE** — Renate Becker, 한나의 어머니. 퇴직 교사. 1979년 서명했던 과거를 처음으로 소리 내어 말한다.
 
 ## Szene 1 — Küche · 부엌, 밤
 
@@ -52,11 +52,11 @@
 **HANNA:** Ich schlage vor, du fängst nicht mit dem Wichtigsten an, sondern mit dem, was dir zuerst einfällt. Auch Kleinigkeiten, Gerüche, das Wetter, alles ist erlaubt.
 > 가장 중요한 것부터 시작하지 말고 가장 먼저 떠오르는 것부터 말씀하세요. 사소한 것, 냄새, 날씨, 뭐든 괜찮아요.
 
-**RENATE:** Das Wetter. Es war ein kalter März, 1987, und es hatte nachts noch einmal geschneit. Ich weiß es, weil ich mit nassen Schuhen in der Schule saß und die Klassenarbeiten korrigierte.
-> 날씨요. 1987년 3월, 추운 달이었고 밤에 눈이 한 번 더 왔어. 젖은 신발로 학교에 앉아 시험지를 채점했던 게 기억나서 알아.
+**RENATE:** Das Wetter. Es war ein kühler September, 1979, und es hatte nachts noch einmal geregnet. Ich weiß es, weil ich mit nassen Schuhen im Seminar an der Hochschule saß und meine Mitschriften ordnete.
+> 날씨요. 1979년 9월, 쌀쌀한 달이었고 밤에 비가 한 번 더 왔어. 젖은 신발로 대학 세미나실에 앉아 필기를 정리했던 게 기억나서 알아.
 
-**HANNA:** Gut, bleib bei den nassen Schuhen. Wo warst du an dem Tag, an dem du unterschrieben hast? In der Schule, zu Hause, unterwegs?
-> 좋아요, 젖은 신발 얘기를 계속하세요. 서명하던 날 엄마는 어디에 계셨어요? 학교, 집, 아니면 길에?
+**HANNA:** Gut, bleib bei den nassen Schuhen. Wo warst du an dem Tag, an dem du unterschrieben hast? In der Hochschule, zu Hause, unterwegs?
+> 좋아요, 젖은 신발 얘기를 계속하세요. 서명하던 날 엄마는 어디에 계셨어요? 대학, 집, 아니면 길에?
 
 **RENATE:** Weder noch. Man hatte mich nach Lichtenberg bestellt, in ein Haus, das aussah wie ein normales Verwaltungsgebäude. Ich bin die Treppe hinaufgegangen und habe mich gefragt, ob ich je wieder hinuntergehen würde.
 > 어느 쪽도 아니야. 리히텐베르크로 불려 갔는데, 평범한 관청 건물처럼 보이는 곳이었어. 계단을 올라가면서 다시 내려올 수 있을지 생각했지.
@@ -109,7 +109,7 @@
 **RENATE:** Du hast recht. Und jetzt fällt mir ein, dass der Mann an der Tür noch gesagt hat: «Wir sehen uns bestimmt wieder.» Ich habe es als Drohung verstanden, aber es klang wie eine Verabschiedung unter Bekannten.
 > 맞아. 그리고 지금 생각났는데, 문가의 남자가 «분명 또 뵙겠죠»라고 했어. 위협으로 받아들였지만 아는 사이의 작별 인사처럼 들렸어.
 
-## Szene 3 — Küchentisch · 계속, 1987의 기억
+## Szene 3 — Küchentisch · 계속, 1979의 기억
 
 **HANNA:** Ich möchte dich jetzt etwas fragen, das nicht ins Gericht gehört, sondern zu dir. Wie hast du dich in den Tagen danach gefühlt?
 > 이제 재판이 아니라 엄마 자신에게 속하는 질문을 하나 드릴게요. 그 뒤 며칠 동안 기분이 어땠어요?
@@ -123,11 +123,11 @@
 **RENATE:** Er hat gespürt, dass etwas nicht stimmt, aber er hat nicht gefragt. Vielleicht war das seine Art, mich zu schützen, vielleicht wollte er es auch einfach nicht wissen.
 > 뭔가 이상하다고 느꼈지만 묻지 않았어. 아마 그게 나를 보호하는 그의 방식이었을 수도 있고, 그냥 알고 싶지 않았을 수도 있어.
 
-**HANNA:** Die Berichte in der Akte beginnen im Mai. Erinnerst du dich an den ersten, den du geschrieben hast?
-> 문서의 보고서는 5월부터 시작해요. 엄마가 처음 쓴 보고서가 기억나세요?
+**HANNA:** Die Berichte in der Akte beginnen im November. Erinnerst du dich an den ersten, den du geschrieben hast?
+> 문서의 보고서는 11월부터 시작해요. 엄마가 처음 쓴 보고서가 기억나세요?
 
-**RENATE:** Genau. Es ging um einen Elternabend. Ich habe geschrieben, wer was gesagt hat, und mir eingeredet, dass das harmlos sei, weil es ohnehin alle gehört haben.
-> 정확히 기억해. 학부모 모임에 관한 거였어. 누가 무슨 말을 했는지 적었고, 어차피 모두가 들었으니 해롭지 않다고 스스로 설득했지.
+**RENATE:** Genau. Es ging um einen Elternabend in meinem Schulpraktikum. Ich habe geschrieben, wer was gesagt hat, und mir eingeredet, dass das harmlos sei, weil es ohnehin alle gehört haben.
+> 정확히 기억해. 교생 실습 중의 학부모 모임에 관한 거였어. 누가 무슨 말을 했는지 적었고, 어차피 모두가 들었으니 해롭지 않다고 스스로 설득했지.
 
 **HANNA:** Und dann wurden die Berichte persönlicher.
 > 그러다 보고서가 점점 사적인 내용이 됐죠.
@@ -138,8 +138,8 @@
 **HANNA:** Wann hast du zum ersten Mal einen Namen aufgeschrieben, den du am liebsten verschwiegen hättest?
 > 처음으로 숨기고 싶었던 이름을 적은 건 언제예요?
 
-**RENATE:** Im Herbst. Harald Pohl hatte bei uns am Tisch gesagt, er wolle einen Ausreiseantrag stellen. Er hat es als Scherz erzählt, aber ich habe es aufgeschrieben, noch am selben Abend.
-> 가을이었어. 하랄트 폴이 우리 식탁에서 출국 신청을 하고 싶다고 말했거든. 농담처럼 말했는데, 나는 그날 밤에 바로 적었어.
+**RENATE:** Im Frühjahr darauf. Harald Pohl hatte bei uns am Tisch gesagt, er wolle einen Ausreiseantrag stellen. Er hat es als Scherz erzählt, aber ich habe es aufgeschrieben, noch am selben Abend.
+> 이듬해 봄이었어. 하랄트 폴이 우리 식탁에서 출국 신청을 하고 싶다고 말했거든. 농담처럼 말했는데, 나는 그날 밤에 바로 적었어.
 
 **HANNA:** Und dann?
 > 그다음엔 어떻게 됐어요?

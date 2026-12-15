@@ -135,11 +135,11 @@
 **REUSS:** Ihre Mutter. Darüber möchte ich gleich sprechen, und deshalb frage ich Sie jetzt etwas, bevor ich zu mutig werde. Wie lautete der Mädchenname Ihrer Mutter, bevor sie Becker hieß?
 > 어머니 말이에요. 곧 그 이야기를 하려고 해서, 너무 대담해지기 전에 지금 하나 물을게요. 어머니가 베커가 되기 전의 처녀 때 성이 뭐였나요?
 
-**HANNA:** Wendt. Renate Wendt. Ich habe den Namen nur aus ihrem Familienbuch, sie selbst spricht kaum darüber, und ihren Vater hat sie bis heute immer nur «mein Vater» genannt. Seinen Vornamen habe ich nie gehört.
-> 벤트요. 레나테 벤트. 어머니의 가족관계부에서만 본 이름이고, 본인은 거의 말하지 않아요. 아버지는 지금까지 늘 «우리 아버지»라고만 부르셨어요. 이름은 한 번도 들은 적이 없어요.
+**HANNA:** Lindner. Renate Lindner. So steht es in ihrem Familienbuch, sie selbst spricht kaum darüber, und ihren Vater hat sie bis heute immer nur «mein Vater» genannt. Seinen Vornamen habe ich nie gehört.
+> 린트너요. 레나테 린트너. 어머니의 가족관계부에 그렇게 적혀 있고, 본인은 거의 말하지 않아요. 아버지는 지금까지 늘 «우리 아버지»라고만 부르셨어요. 이름은 한 번도 들은 적이 없어요.
 
-**REUSS:** Dann ist es gut, dass Sie sitzen. Ich werde Ihnen erzählen, wie ich nach Berlin kam, und Sie können mir jederzeit sagen, dass ich aufhören soll. Ich werde es verstehen.
-> 그럼 앉아 계셔서 다행이네요. 내가 어떻게 베를린에 가게 됐는지 말할 테니, 그만하라고 언제든 말해도 돼요. 이해할게요.
+**REUSS:** Lindner, so, so. Das ist nicht der Name, den ich suche, und deshalb ist es gut, dass Sie sitzen. Ich werde Ihnen erzählen, wie ich nach Berlin kam, und Sie können mir jederzeit sagen, dass ich aufhören soll. Ich werde es verstehen.
+> 린트너라, 그렇군요. 내가 찾는 이름이 아니니, 앉아 계셔서 다행이네요. 내가 어떻게 베를린에 가게 됐는지 말할 테니, 그만하라고 언제든 말해도 돼요. 이해할게요.
 
 ## Szene 4 — Die Reise nach Berlin · 베를린 이야기
 

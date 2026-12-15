@@ -92,8 +92,8 @@
 **INES:** Hier ist der Vorgang. Es ist ein dicker Band, aber die wichtigsten Teile sind mit gelben Streifen markiert. Lies in Ruhe, ich bleibe zwei Tische weiter und stehe dir zur Verfügung.
 > 여기 사건철이야. 두꺼운 한 권이지만 중요한 부분은 노란 띠로 표시해 뒀어. 천천히 읽어, 나는 두 테이블 떨어진 곳에서 대기할게.
 
-**HANNA:** Hier steht ihr Deckname, «Lerche». Und die Verpflichtungserklärung vom März 1987, mit ihrer Unterschrift, die ich so gut kenne, dass mir ganz flau wird.
-> 여기 어머니의 위장 이름이 «종달새»(Lerche)라고 적혀 있어. 1987년 3월의 서약서에는 내가 너무 잘 아는 어머니의 서명이 있고, 속이 울렁거려.
+**HANNA:** Hier steht ihr Deckname, «Kranich». Und die Verpflichtungserklärung vom zwölften September 1979, mit ihrer Unterschrift, die ich so gut kenne, dass mir ganz flau wird.
+> 여기 어머니의 위장 이름이 «두루미»(Kranich)라고 적혀 있어. 1979년 9월 12일의 서약서에는 내가 너무 잘 아는 어머니의 서명이 있고, 속이 울렁거려.
 
 **INES:** Das ist völlig normal. Viele Angehörige reagieren so, wenn sie zum ersten Mal die Handschrift eines vertrauten Menschen unter so einem Papier sehen.
 > 그건 아주 정상적인 반응이야. 많은 가족이 믿던 사람의 필체를 그런 서류 아래에서 처음 보면 그렇게 돼.
@@ -122,8 +122,8 @@
 **INES:** Das geht, aber nur mit Antrag und Stempel, und ich vermerke, dass die Herausgabe auf deine Bitte hin und mit Zustimmung der Betroffenen erfolgt. Nichts soll später angreifbar sein.
 > 가능해, 다만 신청서와 도장이 필요하고, 당사자의 동의하에 네 요청으로 교부했다고 기록해 둘 거야. 나중에 어떤 것도 공격받지 않도록 말이야.
 
-**HANNA:** Wie lange hat meine Mutter eigentlich berichtet? Ich sehe Eintragungen von 1987 bis in den Herbst 1989, aber die Abstände werden am Ende immer größer.
-> 어머니는 정확히 얼마나 오래 보고하셨던 거야? 1987년부터 1989년 가을까지 기록이 있는데, 끝으로 갈수록 간격이 점점 벌어지네.
+**HANNA:** Wie lange hat meine Mutter eigentlich berichtet? Ich sehe Eintragungen von 1979 bis in den Herbst 1989, aber die Abstände werden am Ende immer größer.
+> 어머니는 정확히 얼마나 오래 보고하셨던 거야? 1979년부터 1989년 가을까지 기록이 있는데, 끝으로 갈수록 간격이 점점 벌어지네.
 
 **INES:** Das fällt mir auch auf. Die letzten Berichte sind kurz und nichtssagend, fast so, als hätte sie absichtlich nichts mehr verraten. Das beweist keine Absicht, aber es passt zu dem, was wir aus anderen Akten kennen.
 > 나도 그게 눈에 띄어. 마지막 보고서들은 짧고 알맹이가 없어서, 마치 일부러 더는 아무것도 말하지 않으려 한 것 같아. 그게 의도를 증명하진 않지만, 다른 문서들에서 우리가 아는 바와 맞아떨어져.
@@ -418,8 +418,8 @@
 **RENATE:** Hanna, du hast mir heute den ganzen Weg über nichts über die Akte gesagt, aber ich habe gesehen, wie du auf meine Hände geschaut hast. Du warst im Archiv, nicht wahr?
 > 한나, 오늘 오는 내내 파일에 대해 한마디도 안 했지만 네가 내 손을 보던 걸 봤어. 보관소에 다녀왔지, 그렇지?
 
-**HANNA:** Ja, heute früh. Ich habe deinen Bericht gelesen und die Unterschrift von 1987, aber ich habe kein Urteil und keine Frage mitgebracht, nur den Wunsch, dich zu verstehen.
-> 네, 오늘 아침에요. 엄마의 보고서와 1987년의 서명을 읽었지만 판결도 질문도 가져오지 않았어요. 엄마를 이해하고 싶다는 마음뿐이에요.
+**HANNA:** Ja, heute früh. Ich habe deinen Bericht gelesen und die Unterschrift von 1979, aber ich habe kein Urteil und keine Frage mitgebracht, nur den Wunsch, dich zu verstehen.
+> 네, 오늘 아침에요. 엄마의 보고서와 1979년의 서명을 읽었지만 판결도 질문도 가져오지 않았어요. 엄마를 이해하고 싶다는 마음뿐이에요.
 
 **RENATE:** Dann hast du auch die Namen gesehen. Pohl und Bachmann, zwei Männer, die bei uns zum Geburtstag zu Gast waren und denen ich in die Augen gesehen habe, während ich über sie schrieb.
 > 그럼 이름도 봤겠구나. 폴과 바흐만, 우리 집 생일에 손님으로 왔던 두 사람이고, 나는 그들에 대해 쓰면서 그 눈을 똑바로 보았지.

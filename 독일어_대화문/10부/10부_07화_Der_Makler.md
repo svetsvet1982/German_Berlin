@@ -392,6 +392,9 @@
 **ROTH:** Gut beobachtet. Ich lasse prüfen, welche Funkzellen dort in der Gasse aktiv waren. Vielleicht finden wir die Nummer, wenn sie in Riga schon einmal eingeloggt war.
 > 잘 봤어. 그 골목에서 어떤 기지국이 활성이었는지 확인시킬게. 리가에서 이미 접속한 적이 있다면 번호를 찾을 수도 있겠지.
 
+**HANNA:** Danke, das wäre eine große Hilfe. Und zwei Nächte reichen mir, danach sehen wir weiter.
+> 고마워, 큰 도움이 될 거야. 이틀 밤이면 충분해, 그다음엔 상황을 보자.
+
 **ROTH:** Bis dahin lasse ich dein Hotel zwei Nächte lang durch meine Leute sichern. Und jetzt fahre ich dich zurück, bevor du in der Altstadt wieder jemandem begegnest, der zufällig da ist.
 > 그때까지 부하들에게 네 호텔을 이틀 밤 경비하게 할게. 이제 구시가에서 우연히 거기 있던 사람을 또 만나기 전에 데려다줄게.
 

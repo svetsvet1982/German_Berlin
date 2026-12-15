@@ -147,11 +147,11 @@
 **INES:** Richtig. Die Karte F 16 ist die Personenkartei, sie führt Namen, Geburtsdatum und eine Registriernummer. Die Karte F 22 ist die Vorgangskartei, sie verweist auf die Akte selbst, mit Deckname und Archivsignatur.
 > 맞아. F 16 카드는 인물 색인으로 이름, 생년월일, 등록번호가 적혀 있어. F 22 카드는 사건 색인으로 위장명과 기록물 서명과 함께 서류 자체를 가리켜.
 
-**RENATE:** Da steht mein Name, Renate Becker, geborene Hoffmann. Und mein Geburtsdatum, falsch, einen Tag daneben.
-> 제 이름이 있네요, 레나테 베커, 결혼 전 성은 호프만. 그리고 생년월일은 틀렸어요, 하루 어긋났어요.
+**RENATE:** Da steht mein Name, Renate Becker, geborene Lindner. Und mein Geburtsdatum, falsch, einen Tag daneben.
+> 제 이름이 있네요, 레나테 베커, 결혼 전 성은 린트너. 그리고 생년월일은 틀렸어요, 하루 어긋났어요.
 
-**INES:** Solche Fehler sind häufig und helfen uns manchmal bei der Zuordnung. Wichtig ist die Nummer unten rechts, sie wurde 1984 vergeben.
-> 그런 오류는 흔하고 가끔은 대조에 도움이 돼요. 중요한 건 오른쪽 아래의 번호인데, 1984년에 부여된 것입니다.
+**INES:** Solche Fehler sind häufig und helfen uns manchmal bei der Zuordnung. Wichtig ist die Nummer unten rechts, sie wurde 1979 vergeben.
+> 그런 오류는 흔하고 가끔은 대조에 도움이 돼요. 중요한 건 오른쪽 아래의 번호인데, 1979년에 부여된 것입니다.
 
 **HANNA:** Dann gleichen wir sie mit der F 22 ab. Dasselbe Aktenzeichen, nur die Nummer des Teilvorgangs unterscheidet sich, richtig?
 > 그럼 F 22와 대조하자. 같은 사건 번호에 하위 사건 번호만 다른 거지?
@@ -162,11 +162,11 @@
 **RENATE:** Dann war ich also Teil eines Vorgangs, nicht nur eine Karte. Wie hieß der Vorgang?
 > 그럼 저는 카드 한 장이 아니라 하나의 사건에 속해 있었군요. 사건 이름이 뭐였나요?
 
-**INES:** Auf der F 22 steht ein Deckname: IM "Lerche". Das war Ihr Deckname, den Sie nach damaligem Verfahren selbst nicht kannten, bis zur Verpflichtung.
-> F 22에 위장명이 있어요, 비공식 협력자 "로케". 당시 절차상 서약 전까지는 본인도 몰랐던 이름이에요.
+**INES:** Auf der F 22 steht ein Deckname: IM "Kranich". Das war Ihr Deckname, den Sie nach damaligem Verfahren selbst nicht kannten, bis zur Verpflichtung.
+> F 22에 위장명이 있어요, 비공식 협력자 "Kranich". 당시 절차상 서약 전까지는 본인도 몰랐던 이름이에요.
 
-**RENATE:** Lerche. Ich habe Lerchen immer gemocht. Wie grausam, dass sie mir ausgerechnet einen Vogel gegeben haben.
-> 종달새라. 난 종달새를 늘 좋아했는데. 하필 새 이름을 줬다니 얼마나 잔인한지.
+**RENATE:** Kranich. Ich habe Kraniche immer gemocht. Wie grausam, dass sie mir ausgerechnet einen Vogel gegeben haben.
+> 두루미라. 난 두루미를 늘 좋아했는데. 하필 새 이름을 줬다니 얼마나 잔인한지.
 
 **HANNA:** Die Archivsignatur beginnt mit der Bezirksverwaltung Berlin. Hier steht ein zweiter Eintrag, eine Verknüpfung zu einem Operativen Vorgang. Ines, was ist das?
 > 기록물 서명이 베를린 지구 관리청으로 시작해. 여기 두 번째 기재가 있는데 작전 사건과의 연결이야. 이네스, 이건 뭐야?
@@ -186,16 +186,16 @@
 **INES:** Das ist die Hauptakte, zwei Bände. Band eins enthält Verpflichtung, Treffberichte und den Schriftverkehr, Band zwei die Auswertungen und die Maßnahmepläne. Die Seiten sind durchlaufend nummeriert, diese Paginierung ist entscheidend, wenn wir später Lücken suchen.
 > 이게 본 서류로 두 권이에요. 1권은 서약서, 접선 보고서와 서신, 2권은 평가서와 조치 계획이 들어 있어요. 쪽은 연속 번호로 매겨져 있고, 나중에 누락을 찾을 때 이 쪽 번호가 결정적이에요.
 
-**HANNA:** Ich lese den Anfang laut vor, wenn du erlaubst, Mama. Blatt eins ist ein Vermerk vom März 1984: "Zur Werbung vorgesehen, Lehrerin, verheiratet, Ehemann operativ bearbeitet."
-> 엄마, 괜찮으시면 앞부분을 소리 내어 읽을게요. 1쪽은 1984년 3월자 메모예요. "포섭 예정, 교사, 기혼, 남편은 작전적으로 처리 중."
+**HANNA:** Ich lese den Anfang laut vor, wenn du erlaubst, Mama. Blatt eins ist ein Vermerk vom Juni 1979: "Zur Werbung vorgesehen, Studentin der Pädagogischen Hochschule, verheiratet, Ehemann operativ bearbeitet."
+> 엄마, 괜찮으시면 앞부분을 소리 내어 읽을게요. 1쪽은 1979년 6월자 메모예요. "포섭 예정, 사범대 학생, 기혼, 남편은 작전적으로 처리 중."
 
 **RENATE:** Ehemann operativ bearbeitet. So haben sie das genannt. Als wäre dein Vater ein Werkstück gewesen.
 > 남편은 작전적으로 처리 중. 그렇게 불렀지. 네 아버지가 마치 가공물인 것처럼.
 
 ## Szene 5 — Lesesaal, Tisch 6 (Fortsetzung) · Lichtenberg, 10 Uhr 45
 
-**HANNA:** Blatt vierzehn ist die Verpflichtungserklärung, vom zwölften März 1984. Die Unterschrift ist Ihre, Mama, und darunter steht der Annahmevermerk des Mitarbeiters. Soll ich ihn auch vorlesen?
-> 14쪽은 1984년 3월 12일자 서약서예요. 서명은 엄마 거고, 그 밑에 직원의 수령 확인이 있어요. 그것도 읽을까요?
+**HANNA:** Blatt vierzehn ist die Verpflichtungserklärung, vom zwölften September 1979. Die Unterschrift ist Ihre, Mama, und darunter steht der Annahmevermerk des Mitarbeiters. Soll ich ihn auch vorlesen?
+> 14쪽은 1979년 9월 12일자 서약서예요. 서명은 엄마 거고, 그 밑에 직원의 수령 확인이 있어요. 그것도 읽을까요?
 
 **RENATE:** Lies zuerst, wofür ich unterschrieben habe. Der Wortlaut ist es, den ich vergessen habe, nicht die Tat.
 > 먼저 내가 무엇에 서명했는지 읽어 줘. 내가 잊은 건 행위가 아니라 문구야.
@@ -203,8 +203,8 @@
 **HANNA:** "Ich verpflichte mich freiwillig, das Ministerium für Staatssicherheit bei der Sicherung des Sozialismus zu unterstützen und über alle Wahrnehmungen Stillschweigen zu bewahren." Das Wort "freiwillig" ist unterstrichen.
 > "나는 자발적으로 국가안전부의 사회주의 수호를 지원하고 모든 관찰에 관해 침묵을 지킬 것을 서약한다." "자발적으로"라는 단어에 밑줄이 쳐져 있어요.
 
-**RENATE:** Freiwillig, weil ein Mann in grauem Anzug in meiner Schule saß und sagte, dass dein Vater sonst wegen ungesetzlicher Verbindungsaufnahme vor Gericht käme.
-> 자발적으로라니, 회색 양복의 남자가 우리 학교에 앉아 안 하면 네 아버지가 불법 연락 혐의로 재판에 선다고 했는데.
+**RENATE:** Freiwillig, weil ein Mann in grauem Anzug an meiner Hochschule saß und sagte, dass dein Vater sonst wegen ungesetzlicher Verbindungsaufnahme vor Gericht käme.
+> 자발적으로라니, 회색 양복의 남자가 내 대학에 앉아 안 하면 네 아버지가 불법 연락 혐의로 재판에 선다고 했는데.
 
 **INES:** Das war Paragraf 219 des DDR-Strafgesetzbuchs, die ungesetzliche Verbindungsaufnahme. Er wurde oft als Drohkulisse benutzt, auch gegen Menschen, die nur Briefe in den Westen schickten. In der Akte finde ich einen Hinweis darauf in Blatt zwanzig.
 > 동독 형법 제219조, 불법 연락 혐의예요. 서독으로 편지를 보냈을 뿐인 사람들에게도 협박 수단으로 자주 쓰였죠. 서류의 20쪽에 그에 관한 언급이 있어요.
@@ -215,8 +215,8 @@
 **RENATE:** Allgemeines, das war meine Methode. Ich habe über das Wetter und die Schulkonferenz berichtet, und ich habe geübt, jede Information so zu verpacken, dass niemand etwas damit anfangen konnte.
 > 일반적인 것, 그게 내 방법이었어. 날씨와 교무 회의에 관해 보고했고, 아무도 쓸 수 없게 모든 정보를 포장하는 연습을 했지.
 
-**HANNA:** Hier steht eine Bewertung vom Sommer 1984: "Berichte inhaltsleer. Quelle wird zu schärferer Berichterstattung angehalten."
-> 1984년 여름의 평가가 여기 있어요. "보고가 알맹이가 없음. 정보원에게 더 엄격한 보고를 촉구."
+**HANNA:** Hier steht eine Bewertung vom Frühjahr 1980: "Berichte inhaltsleer. Quelle wird zu schärferer Berichterstattung angehalten."
+> 1980년 봄의 평가가 여기 있어요. "보고가 알맹이가 없음. 정보원에게 더 엄격한 보고를 촉구."
 
 **RENATE:** Dann haben sie mich auf Ihrem Papier ausdrücklich dafür gerügt, dass ich nichts verraten habe. Ich hätte nie gedacht, dass ich einmal stolz auf eine Rüge sein würde.
 > 그러니까 그들의 문서에서 내가 아무것도 말하지 않았다고 대놓고 질책받은 거네. 질책이 자랑스러워질 날이 올 줄은 몰랐어.

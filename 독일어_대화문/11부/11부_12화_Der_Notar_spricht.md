@@ -302,8 +302,8 @@
 **JUDITH:** Wir setzen die Vernehmung fort. Herr Doktor Aurich, wir kommen zu einer Person, die Ihnen und uns bekannt ist: Konrad Weiß, Abteilungsleiter im Bundesnachrichtendienst. Welche Rolle hat er in dieser Struktur gespielt?
 > 신문을 계속합니다. 아우리히 박사님, 박사님과 우리 모두 아는 인물 이야기로 넘어갑니다. 연방정보국 분석부장 콘라트 바이스입니다. 이 구조에서 그는 어떤 역할을 했나요?
 
-**AURICH:** Herr Weiß war Gesellschafter durch Erbe. Sein Großvater gehörte zu den Gründern, und er hat den Anteil geerbt, ohne ihn je in Anspruch zu nehmen. Das ist der formale Teil. Der inhaltliche ist unangenehmer.
-> 바이스 씨는 상속으로 지분을 가진 사원이었습니다. 그의 할아버지가 설립자 중 한 명이었고, 그는 지분을 상속받고도 한 번도 행사하지 않았어요. 그건 형식적인 부분입니다. 내용적인 부분은 더 불편합니다.
+**AURICH:** Herr Weiß war Gesellschafter durch Erbe. Sein Großvater mütterlicherseits, Ludwig Hollweg, war der Gründer, und er hat den Anteil geerbt, ohne ihn je in Anspruch zu nehmen. Das ist der formale Teil. Der inhaltliche ist unangenehmer.
+> 바이스 씨는 상속으로 지분을 가진 사원이었습니다. 그의 외할아버지 Ludwig Hollweg가 설립자였고, 그는 지분을 상속받고도 한 번도 행사하지 않았어요. 그건 형식적인 부분입니다. 내용적인 부분은 더 불편합니다.
 
 **JUDITH:** Bitte nennen Sie den inhaltlichen Teil.
 > 내용적인 부분을 말씀해 주세요.

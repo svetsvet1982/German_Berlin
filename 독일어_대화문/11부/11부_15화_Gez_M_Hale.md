@@ -149,8 +149,8 @@
 **HANNA:** Seidel hat also bereits kurz nach der Wende Geld aus dieser Quelle genommen. Das passt zu dem, was er im Gerichtsflur vor mir bestritten hat.
 > 자이델은 장벽 붕괴 직후 이미 이 출처에서 돈을 받았구나. 법원 복도에서 내 앞에서 부인했던 것과 모순돼.
 
-**INES:** Zeile fünfzehn: Konrad Weiß' Großvater, vierundneunzig, als Treuhänder eingetragen. Ich erkläre dir gleich, wie er dazu kam.
-> 열다섯째 줄. 콘라트 바이스의 할아버지, 94년에 수탁자로 등록. 어떻게 그렇게 됐는지는 곧 설명할게.
+**INES:** Zeile fünfzehn: Konrad Weiß' Großmutter Gerda Hollweg, vierundneunzig, als Treuhänderin eingetragen. Ich erkläre dir gleich, wie er dazu kam.
+> 열다섯째 줄. 콘라트 바이스의 외할머니 Gerda Hollweg, 94년에 수탁자로 등록. 어떻게 그렇게 됐는지는 곧 설명할게.
 
 **HANNA:** Warte, bevor wir weitergehen: Ich möchte die Handschriften nach einem festen Schema vergleichen. Schriftdruck, Neigung, Zügigkeit, Ansatz und Abschluss der Buchstaben, Form des großen M.
 > 잠깐, 계속하기 전에 필적을 정해진 틀에 따라 비교하고 싶어. 필압, 기울기, 필기 속도, 글자의 시작과 끝, 그리고 대문자 M의 형태.

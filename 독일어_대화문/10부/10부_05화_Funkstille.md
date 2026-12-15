@@ -17,7 +17,7 @@
 - **REZEPTIONIST** — 빌뉴스 호텔 프런트 직원.
 - **TAXIFAHRER** — 빌뉴스의 택시 기사.
 
-## Szene 1 — Hotelrezeption, Vilnius · 빌뉴스 호텔 프런트, 이른 아침 (Ostwind D-35)
+## Szene 1 — Hotelrezeption, Vilnius · 빌뉴스 호텔 프런트, 이른 아침 (Ostwind D-13)
 
 **HANNA:** Guten Morgen. Ich habe ein Zimmer für Hanna Becker reserviert, drei Nächte. Aber ich habe vorhin eine Bestätigung bekommen, in der ein anderer Name als Buchender steht.
 > 안녕하세요. 한나 베커 앞으로 3박 예약을 했는데요. 방금 받은 확인서에는 예약자가 다른 이름으로 적혀 있어요.
@@ -55,7 +55,7 @@
 **REZEPTIONIST:** Wie Sie wünschen. Hier ist Ihr Schlüssel, Zimmer 408. Das Frühstück gibt es bis zehn Uhr im Erdgeschoss.
 > 원하시는 대로요. 여기 열쇠입니다, 408호예요. 조식은 10시까지 1층에서 드실 수 있어요.
 
-## Szene 2 — Lagezentrum nahe Rukla · 루클라 인근 상황실, 오전 (Ostwind D-35)
+## Szene 2 — Lagezentrum nahe Rukla · 루클라 인근 상황실, 오전 (Ostwind D-13)
 
 **ROTH:** Frau Becker, willkommen in Rukla. Sabine Roth, Verbindungsstab Litauen. Entschuldigen Sie die kurze Begrüßung, wir haben seit vier Uhr heute früh eine unruhige Lage.
 > 베커 씨, 루클라에 오신 걸 환영합니다. 사비네 로트, 리투아니아 연락참모부입니다. 인사가 짧아 죄송합니다, 오늘 새벽 4시부터 상황이 어수선해요.
@@ -96,7 +96,7 @@
 **ROTH:** Die bekommen Sie noch heute. Unsere Messtrupps haben an drei Standorten entlang der Grenzstraße mitgeschrieben. Mein Feldwebel bereitet die Dateien auf, in zwanzig Minuten ist alles bei Ihnen.
 > 오늘 중으로 받으실 겁니다. 우리 측정조가 국경 도로의 세 지점에서 기록을 남겼어요. 제 하사가 파일을 정리 중이고, 20분이면 모두 전달됩니다.
 
-## Szene 3 — Büro von Petrauskas, Vilnius · 빌뉴스 페트라우스카스의 사무실, 오후 (Ostwind D-35)
+## Szene 3 — Büro von Petrauskas, Vilnius · 빌뉴스 페트라우스카스의 사무실, 오후 (Ostwind D-13)
 
 **PETRAUSKAS:** Hanna? Jonas. Wir duzen uns hier alle, ich hoffe, das ist okay. Ich bin in Hamburg aufgewachsen, mit dem Siezen komme ich nicht klar.
 > 한나? 요나스예요. 여기선 다들 말 놓는데, 괜찮죠? 저는 함부르크에서 자라서 존댓말은 영 못 해요.
@@ -134,7 +134,7 @@
 **HANNA:** Das ist ein schöner Satz, und ich hoffe, er stimmt. Ich schicke die Datei jetzt an meinen Kollegen in Tallinn. Er soll die Zeitstempel und die Struktur prüfen.
 > 멋진 문장이네, 맞기를 바라. 이 파일을 지금 탈린의 동료에게 보낼게. 시각 표기와 구조를 확인하게 할 거야.
 
-## Szene 4 — Videoschalte mit Tallinn · 탈린과의 화상 연결, 늦은 오후 (Ostwind D-35)
+## Szene 4 — Videoschalte mit Tallinn · 탈린과의 화상 연결, 늦은 오후 (Ostwind D-13)
 
 **YUSUF:** Hallo aus Tallinn, wo es genauso dunkel und genauso kalt ist wie bei euch. Ich habe die Datei erhalten und die erste Auswertung ist fertig. Willst du die gute oder die schlechte Nachricht zuerst?
 > 탈린에서 안녕, 여기도 너희 쪽처럼 어둡고 춥긴 마찬가지야. 파일을 받았고 첫 분석을 마쳤어. 좋은 소식과 나쁜 소식 중 뭐부터 들을래?
@@ -175,7 +175,7 @@
 **HANNA:** Vorsicht. Wir wissen, dass beide über denselben Anbieter liefen. Das ist keine Aussage über den Auftraggeber, denn viele Kunden nutzen dasselbe Rechenzentrum. Ich möchte, dass wir sauber formulieren.
 > 조심해야 해. 둘 다 같은 업체를 거쳤다는 것만 알아. 의뢰인에 관한 진술은 아니야, 많은 고객이 같은 데이터센터를 쓰니까. 정확하게 표현하고 싶어.
 
-## Szene 5 — Im Taxi nach Süden · 남쪽으로 가는 택시 안, 이른 오후 전 (Ostwind D-34)
+## Szene 5 — Im Taxi nach Süden · 남쪽으로 가는 택시 안, 이른 오후 전 (Ostwind D-12)
 
 **TAXIFAHRER:** Guten Morgen, wohin darf es gehen? Die Dame an der Rezeption hat gesagt, an die Grenze. Ist das richtig?
 > 안녕하세요, 어디로 모실까요? 프런트 아가씨가 국경 쪽이라고 하던데 맞나요?
@@ -216,7 +216,7 @@
 **TAXIFAHRER:** Warum nicht. Wenn es der Wahrheit dient, erzähle ich es sogar dem Papst. Aber nur, wenn ich Trinkgeld bekomme.
 > 못할 것 없죠. 진실에 도움이 된다면 교황한테도 말해 드릴 겁니다. 팁을 받는다면요.
 
-## Szene 6 — Landstraße bei Šakiai · 샤키아이 인근 국도, 오후 (Ostwind D-34)
+## Szene 6 — Landstraße bei Šakiai · 샤키아이 인근 국도, 오후 (Ostwind D-12)
 
 **ROTH:** Da sind Sie ja. Das ist mein Messfahrzeug, und das sind meine beiden Kollegen. Wir haben seit dem Morgen Signalstärken an drei Punkten aufgezeichnet, und ich möchte die Peilung mit Ihnen gemeinsam durchgehen.
 > 오셨군요. 이게 제 측정 차량이고, 이쪽은 두 동료입니다. 아침부터 세 지점에서 신호 세기를 기록했고, 방위각 분석을 함께 검토하고 싶습니다.
@@ -281,7 +281,7 @@
 **ROTH:** Einverstanden. Sonst sagt jemand hinterher, wir hätten das Gerät selbst hingestellt.
 > 동의합니다. 안 그러면 나중에 우리가 그 장치를 직접 갖다 놓았다고 누군가 말할 테니까요.
 
-## Szene 7 — Messfahrzeug, später Nachmittag · 측정 차량 안, 늦은 오후 (Ostwind D-34)
+## Szene 7 — Messfahrzeug, später Nachmittag · 측정 차량 안, 늦은 오후 (Ostwind D-12)
 
 **ROTH:** Frau Becker, ich möchte offen sprechen. Man hat mir gesagt, dass Sie in Berlin unter Prüfung stehen. Ich frage nur, weil ich in dieser Lage wissen muss, mit wem ich es zu tun habe.
 > 베커 씨, 솔직하게 말씀드리겠습니다. 베를린에서 당신이 심사를 받고 있다고 들었어요. 이런 상황에서 누구와 일하는지 알아야 해서 묻는 것뿐입니다.
@@ -316,7 +316,7 @@
 **ROTH:** Dann kündigen Sie es an. Ich schreibe Ihnen die Uhrzeit auf, und ich sage Ihnen gleich: Pünktlichkeit ist bei uns kein Wunsch, sondern ein Befehl.
 > 그럼 알리세요. 시각을 적어 드리죠. 미리 말씀드리지만 우리에게 정시는 희망이 아니라 명령입니다.
 
-## Szene 8 — Hotelrestaurant, Vilnius · 빌뉴스 호텔 식당, 저녁 (Ostwind D-34)
+## Szene 8 — Hotelrestaurant, Vilnius · 빌뉴스 호텔 식당, 저녁 (Ostwind D-12)
 
 **HANNA:** Guten Abend. Ich hätte gern einen Tisch für eine Person, möglichst an der Wand. Und bitte die Karte.
 > 안녕하세요. 한 명 자리로, 가능하면 벽 쪽으로 부탁해요. 메뉴판도 주세요.
@@ -360,7 +360,7 @@
 **PETRAUSKAS:** Mache ich gleich nach dem Essen. Ach, da kommt deine Suppe. Und meine. Ich habe vorhin auch bestellt, ganz heimlich.
 > 식사 끝나면 바로 보낼게. 아, 수프 나왔다. 내 것도. 아까 몰래 주문해 뒀거든.
 
-## Szene 9 — Hotelzimmer, Hannas Telefon · 호텔 방, 한나의 전화, 밤 (Ostwind D-34)
+## Szene 9 — Hotelzimmer, Hannas Telefon · 호텔 방, 한나의 전화, 밤 (Ostwind D-12)
 
 **RENATE:** Hanna, schön, dass du anrufst. Ich habe gerade den Tee aufgesetzt. Wie ist es in Litauen? Ist es kalt?
 > 한나, 전화해 줘서 반갑구나. 지금 막 차를 끓였어. 리투아니아는 어때? 춥니?
@@ -404,7 +404,7 @@
 **HANNA:** Ich verspreche es, Mama. Gute Nacht, und schließ bitte die Tür ab.
 > 약속할게요, 엄마. 안녕히 주무시고, 문 꼭 잠그세요.
 
-## Szene 10 — Hotelzimmer, spätnachts · 호텔 방, 한밤 (Ostwind D-34)
+## Szene 10 — Hotelzimmer, spätnachts · 호텔 방, 한밤 (Ostwind D-12)
 
 **YUSUF:** Ich habe die Nummer überprüft, von der die Nachricht kam. Sie sieht aus wie die deiner Mutter, aber die Kennung des Absenders ist manipuliert. Jemand hat die Anzeige gefälscht, die echte Quelle ist ein Dienst, der solche Nachrichten über das Internet versendet.
 > 문자를 보낸 번호를 확인했어. 네 어머니 번호처럼 보이지만 발신자 식별 정보가 조작되어 있어. 누군가 표시를 위조했고, 실제 출처는 인터넷으로 이런 문자를 보내는 서비스야.

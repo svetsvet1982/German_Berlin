@@ -18,7 +18,7 @@
 - **KELLNER** — 카우나스 식당 종업원.
 - **DISPONENTIN** — Frau Matulaitė, 카우나스 관제센터 배차원. 오류를 처음 알아챈 사람.
 
-## Szene 1 — Hotelrestaurant, Kaunas · 카우나스 호텔 조식당, 이른 아침 (Ostwind D-30)
+## Szene 1 — Hotelrestaurant, Kaunas · 카우나스 호텔 조식당, 이른 아침 (Ostwind D-11)
 
 **YUSUF:** Guten Morgen, Chefin der Nachtschicht. Ich habe das Frühstücksbüfett schon inspiziert: Es gibt Rührei, Hering in drei Varianten, Quarkpfannkuchen und etwas, das aussieht wie Kartoffelauflauf, aber nach Hoffnung schmeckt.
 > 좋은 아침, 야간조 팀장님. 조식 뷔페는 벌써 점검했어. 스크램블 에그, 세 가지 청어, 크림치즈 팬케이크, 그리고 감자 그라탱처럼 보이는데 희망 맛이 나는 게 있어.
@@ -50,7 +50,7 @@
 **HANNA:** Dann ist das der erste Satz des Tages, dem ich zustimme. Kommt, in zehn Minuten holt uns Petrauskas ab.
 > 그럼 오늘 처음으로 동의하는 문장이네. 가자, 10분 뒤에 페트라우스카스가 우리를 데리러 와.
 
-## Szene 2 — Leitstelle der Eisenbahn, Kaunas · 카우나스 철도 관제센터, 이른 아침 (Ostwind D-30)
+## Szene 2 — Leitstelle der Eisenbahn, Kaunas · 카우나스 철도 관제센터, 이른 아침 (Ostwind D-11)
 
 **PETRAUSKAS:** Herr Vaitkus, darf ich Ihnen meine Kollegen vorstellen? Das ist Hanna Becker von der deutschen Seite, das sind Yusuf Demir und Mart Tamm, die sich um die technische Analyse kümmern.
 > 바이트쿠스 씨, 동료들을 소개해도 될까요? 독일 측의 한나 베커 씨, 그리고 기술 분석을 맡은 유수프 데미르 씨와 마르트 탐 씨입니다.
@@ -88,7 +88,7 @@
 **VAITKUS:** Dann werde ich mich bemühen. Folgen Sie mir bitte, wir gehen zuerst in die Leitstelle, damit Sie sehen, wie ein Zug bei uns tatsächlich fährt.
 > 그럼 노력해 보겠습니다. 저를 따라오세요, 먼저 관제실로 가서 열차가 우리 쪽에서 실제로 어떻게 달리는지 보여 드릴게요.
 
-## Szene 3 — Leitstelle · 관제실, 오전 (Ostwind D-30)
+## Szene 3 — Leitstelle · 관제실, 오전 (Ostwind D-11)
 
 **VAITKUS:** Das hier ist unser Streckenbild. Jede grüne Linie ist ein Zug, jede Zahl ist eine Zugnummer. Dieser hier, mit der Nummer 114, ist ein Güterzug von Weißrussland zur Grenzstation Kybartai, die letzte Etappe vor Kaliningrad.
 > 이게 우리 노선도입니다. 초록 선 하나가 열차 한 편이고, 숫자가 열차 번호예요. 114번인 이 열차는 벨라루스에서 국경역 키바르타이로 가는 화물열차로, 칼리닌그라드 직전의 마지막 구간입니다.
@@ -132,7 +132,7 @@
 **VAITKUS:** Das ist freundlich gesagt, aber ich werde trotzdem nicht ruhig schlafen, bis wir es wissen. Lassen Sie uns bitte zum Mittag gehen, bevor die Rechner Sie verschlucken. Ich lade Sie ein, in der Stadt gibt es ein gutes Lokal.
 > 친절한 말씀이지만 알게 될 때까지 편히 잠들진 못할 겁니다. 컴퓨터가 여러분을 삼키기 전에 점심부터 하시죠. 제가 초대할게요, 시내에 좋은 식당이 있어요.
 
-## Szene 4 — Befragungszimmer neben der Leitstelle · 관제실 옆 면담실, 오전 (Ostwind D-30)
+## Szene 4 — Befragungszimmer neben der Leitstelle · 관제실 옆 면담실, 오전 (Ostwind D-11)
 
 **HANNA:** Frau Matulaitė, vielen Dank, dass Sie sich Zeit nehmen. Ich möchte Ihnen vorab sagen: Sie stehen hier nicht unter Verdacht. Sie sind die Person, die den Fehler bemerkt hat, und deshalb möchte ich verstehen, wie Sie darauf gekommen sind.
 > 마툴라이테 씨, 시간 내 주셔서 감사합니다. 먼저 말씀드리면 이곳에서 당신은 용의자가 아닙니다. 오류를 알아챈 분이라서 어떻게 그걸 눈치챘는지 이해하고 싶어요.
@@ -179,7 +179,7 @@
 **HANNA:** Sie sind nicht schuld. Wer anruft und höflich klingt, wird meistens eingelassen, das ist das Prinzip der Täuschung. Dass Sie später den Widerspruch bemerkt haben, hat Schlimmeres verhindert.
 > 당신 탓이 아닙니다. 전화해서 정중하게 말하는 사람은 대개 들여보내 주죠, 그게 기만의 원리예요. 나중에 모순을 알아챈 덕분에 더 나쁜 일을 막은 겁니다.
 
-## Szene 5 — Restaurant in der Altstadt, Kaunas · 카우나스 구시가 식당, 정오 (Ostwind D-30)
+## Szene 5 — Restaurant in der Altstadt, Kaunas · 카우나스 구시가 식당, 정오 (Ostwind D-11)
 
 **KELLNER:** Guten Tag, meine Herrschaften. Ein Tisch für fünf? Wir haben einen großen Tisch hinten, da ist es etwas ruhiger. Hier ist die Speisekarte.
 > 안녕하세요, 여러분. 다섯 분 테이블이요? 안쪽에 조금 더 조용한 큰 테이블이 있어요. 여기 메뉴판입니다.
@@ -229,7 +229,7 @@
 **VAITKUS:** Ich nehme das als Kompliment für meine Heimat. Und jetzt, wenn Sie gestatten, würde ich gern wieder über die Arbeit sprechen, nachdem wir etwas im Magen haben.
 > 우리나라에 대한 칭찬으로 받아들이겠습니다. 그리고 이제 괜찮으시다면 속을 좀 채웠으니 다시 일 얘기를 하고 싶어요.
 
-## Szene 6 — Rechnerraum der Leitstelle · 관제센터 컴퓨터실, 오후 (Ostwind D-30)
+## Szene 6 — Rechnerraum der Leitstelle · 관제센터 컴퓨터실, 오후 (Ostwind D-11)
 
 **TAMM:** Okay, ich habe die Protokolle von vier Systemen in eine gemeinsame Zeitleiste gebracht. Verkehrsleitsystem, Zugangsverwaltung, Wartungsportal und Firewall. Das Ziel ist, jede Aktion in einer einzigen Reihenfolge zu sehen.
 > 좋아요, 네 시스템의 로그를 하나의 공통 타임라인으로 합쳤어요. 운행관제 시스템, 접근 관리, 정비 포털, 방화벽이요. 목표는 모든 행동을 하나의 순서로 보는 거예요.
@@ -288,7 +288,7 @@
 **VAITKUS:** Verstanden. Erst sichern, dann ändern. Das ist die Reihenfolge, die ich in Duisburg gelernt habe, und leider oft vergessen wird.
 > 알겠습니다. 먼저 확보하고 그다음 변경. 뒤스부르크에서 배운 순서인데 안타깝게도 자주 잊히죠.
 
-## Szene 7 — Güterbahnhof Marijampolė · 마리암폴레 화물역, 오후 늦게 (Ostwind D-30)
+## Szene 7 — Güterbahnhof Marijampolė · 마리암폴레 화물역, 오후 늦게 (Ostwind D-11)
 
 **ZOLLBEAMTER:** Guten Tag, Sie sind die Kollegen aus Deutschland? Herr Vaitkus hat Sie angekündigt. Ich bin Tomas Jankus vom Zoll. Ich habe die Liste für den Zug 114 hier, wie sie auf dem Papier ausgedruckt wurde.
 > 안녕하세요, 독일에서 오신 동료분들이시죠? 바이트쿠스 씨가 연락해 주셨어요. 세관의 토마스 얀쿠스입니다. 114호 열차 목록을 종이로 출력한 것으로 갖고 있습니다.
@@ -323,7 +323,7 @@
 **HANNA:** Dann ist auch das Bild nur eine Montage. Bitte sichere es mit Link und Aufrufzeit, wir hängen es an den Bericht.
 > 그럼 그 이미지도 합성일 뿐이네. 링크와 조회 시각과 함께 저장해 줘, 보고서에 첨부하자.
 
-## Szene 8 — Parkplatz vor dem Bahnhof · 역 앞 주차장, 해 질 무렵 (Ostwind D-30)
+## Szene 8 — Parkplatz vor dem Bahnhof · 역 앞 주차장, 해 질 무렵 (Ostwind D-11)
 
 **PETRAUSKAS:** Ich habe in den letzten zwei Stunden die Verbreitung des Bildes nachgezeichnet. Das erste Posting war um 05:31 Uhr, also noch bevor die Sperrmeldung im Netz bemerkt wurde. Wer postet so früh, wusste schon vorher, was passiert.
 > 지난 두 시간 동안 이미지의 확산 경로를 추적했어. 첫 게시는 5시 31분, 그러니까 중단 공지가 네트워크에서 눈에 띄기 전이야. 이렇게 일찍 올린 사람은 일어날 일을 미리 알고 있었던 거지.
@@ -349,7 +349,7 @@
 **HANNA:** Nimm ihn, aber nenn mich nicht. Ich möchte in diesem Land keine Zitate, die man später gegen mich verwenden könnte.
 > 가져가, 하지만 내 이름은 밝히지 마. 이 나라에서는 나중에 나에게 불리하게 쓸 수 있는 인용문은 남기고 싶지 않아.
 
-## Szene 9 — Rechnerraum der Leitstelle, Abend · 관제센터 컴퓨터실, 저녁 (Ostwind D-29)
+## Szene 9 — Rechnerraum der Leitstelle, Abend · 관제센터 컴퓨터실, 저녁 (Ostwind D-10)
 
 **YUSUF:** Hanna, komm schnell. Mart und ich haben den Weg des Eindringlings rekonstruiert. Er lief nicht direkt vom Wartungsportal ins Verkehrsleitsystem, sondern über einen Zwischenrechner.
 > 한나, 빨리 와. 마르트와 내가 침입자의 경로를 복원했어. 정비 포털에서 바로 운행관제 시스템으로 간 게 아니라 중간 컴퓨터를 거쳤어.
@@ -396,7 +396,7 @@
 **HANNA:** Dann halten wir fest: drei Vorfälle, ein gemeinsamer Zeitversatz, zwei Auftragnehmernamen. Und die Frage, wem diese Namen nützen. Das schreibe ich heute Nacht auf, bevor wir müde werden.
 > 그럼 정리하자. 사건 셋, 공통된 시각 어긋남, 계약업체 이름 둘. 그리고 이 이름들이 누구에게 이익이 되는가라는 질문. 지치기 전에 오늘 밤 적어 두겠어.
 
-## Szene 10 — Vor dem Bahnhofsgebäude, Kaunas · 카우나스 역 건물 앞, 밤 (Ostwind D-29)
+## Szene 10 — Vor dem Bahnhofsgebäude, Kaunas · 카우나스 역 건물 앞, 밤 (Ostwind D-10)
 
 **HANNA:** Paul hat geschrieben. Er hat zwei Kollegen vom Landeskriminalamt gebeten, in den nächsten Tagen die Straße meiner Mutter im Auge zu behalten. Sie hat sich beschwert, aber sie hat zugestimmt.
 > 파울이 연락했어. 주 형사청 동료 두 명에게 며칠간 엄마 집 거리를 지켜봐 달라고 부탁했대. 엄마는 불평했지만 동의하셨어.

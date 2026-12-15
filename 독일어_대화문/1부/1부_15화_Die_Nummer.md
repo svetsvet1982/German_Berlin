@@ -79,8 +79,8 @@
 **INES:** „Verpflichtet am zwölften September neunzehnhundertneunundsiebzig". Daneben die Kategorie: IMS, inoffizieller Mitarbeiter zur Sicherung des Verantwortungsbereichs. Und das Feld „Abgeschaltet": neunzehnhundertneunundachtzig.
 > "1979년 9월 12일 위촉됨." 옆에는 분류가 있어. IMS, 담당 영역 보안을 위한 비공식 협력자. 그리고 "해지" 칸에는 1989년이야.
 
-**HANNA:** Neunzehnhundertneunundsiebzig. Meine Mutter war einundzwanzig. Und wer ist die Person auf der Karte, die Registriernummer gehört ja irgendjemandem?
-> 1979년. 우리 엄마는 스물한 살이었어. 그런데 이 카드의 사람은 누구야? 등록 번호는 누군가의 것이잖아.
+**HANNA:** Neunzehnhundertneunundsiebzig. Meine Mutter war dreiundzwanzig. Und wer ist die Person auf der Karte, die Registriernummer gehört ja irgendjemandem?
+> 1979년. 우리 엄마는 스물세 살이었어. 그런데 이 카드의 사람은 누구야? 등록 번호는 누군가의 것이잖아.
 
 **INES:** Es gibt einen Decknamen, „Kranich", und auf der Rückseite einen Klarnamen in Handschrift. Den nenne ich dir gleich. Zuerst muss ich dir etwas Wichtiges sagen, als Archivarin und als Freundin.
 > 가명은 "Kranich"고 뒷면에 손글씨로 실명이 있어. 곧 말해 줄게. 먼저 아키비스트로서, 친구로서 중요한 말을 해야 해.
@@ -162,8 +162,8 @@
 **HANNA:** Dann sagt mir jetzt bitte den Klarnamen. Ich habe mir den Satz auf einem gelben Zettel zurechtgelegt, und ich möchte ihn nicht mehr aufschieben.
 > 그럼 이제 실명을 말해 줘. 노란 메모지에 문장을 정리해 뒀는데 더는 미루고 싶지 않아.
 
-**INES:** Auf der Rückseite steht, in einer sauberen Schrift: „Becker, Renate, geborene Lindner, geboren neunzehnhundertachtundfünfzig in Berlin-Prenzlauer Berg, Studentin an der Pädagogischen Hochschule."
-> 뒷면에 단정한 글씨로 적혀 있어. "베커, 레나테, 결혼 전 성 린트너, 1958년 베를린 프렌츠라우어 베르크 출생, 사범대 학생."
+**INES:** Auf der Rückseite steht, in einer sauberen Schrift: „Becker, Renate, geborene Lindner, geboren neunzehnhundertsechsundfünfzig in Berlin-Prenzlauer Berg, Studentin an der Pädagogischen Hochschule."
+> 뒷면에 단정한 글씨로 적혀 있어. "베커, 레나테, 결혼 전 성 린트너, 1956년 베를린 프렌츠라우어 베르크 출생, 사범대 학생."
 
 **HANNA:** Meine Mutter.
 > 우리 엄마야.
@@ -182,8 +182,8 @@
 **KONRAD:** Hanna, ich habe es von Yusuf gehört, aber ich möchte es von dir hören. Wo bist du gerade?
 > 한나, Yusuf한테 들었지만 네 입으로 듣고 싶구나. 지금 어디 있니?
 
-**HANNA:** Im Hof des Archivs, hinter dem Fahrradständer. Die Registrierung gehört meiner Mutter, Konrad. Das Datum ist neunzehnhundertneunundsiebzig, und sie war einundzwanzig.
-> 보관소 안뜰이에요, 자전거 거치대 뒤. 등록이 우리 엄마 거예요, Konrad. 날짜는 1979년이고 엄마는 스물한 살이었어요.
+**HANNA:** Im Hof des Archivs, hinter dem Fahrradständer. Die Registrierung gehört meiner Mutter, Konrad. Das Datum ist neunzehnhundertneunundsiebzig, und sie war dreiundzwanzig.
+> 보관소 안뜰이에요, 자전거 거치대 뒤. 등록이 우리 엄마 거예요, Konrad. 날짜는 1979년이고 엄마는 스물세 살이었어요.
 
 **KONRAD:** Das tut mir sehr leid. Ich möchte, dass du als Erstes tief durchatmest, bevor wir etwas Dienstliches besprechen. Hast du etwas gegessen?
 > 정말 마음이 아프구나. 업무 얘기를 하기 전에 먼저 심호흡부터 하렴. 뭘 먹었니?
@@ -414,8 +414,8 @@
 **HANNA:** Aber es ist nicht nur deine Last, Mama. Es ist meine Geschichte, und ich habe sie in einer Kartei gefunden, bevor ich sie von dir gehört habe. Verstehst du, wie das für mich ist?
 > 하지만 엄마만의 짐이 아니야. 내 이야기이기도 해. 엄마한테서 듣기 전에 카드 목록에서 먼저 발견했어. 그게 내게 어떤 건지 이해돼?
 
-**RENATE:** Ich verstehe es, und ich schäme mich dafür. Ich war einundzwanzig, Hanna. Man hat mich in ein Zimmer gesetzt und gesagt, es gehe um die Zukunft meines Studiums und um die meiner Familie.
-> 이해하고, 그래서 부끄러워. 나는 스물한 살이었어, 한나. 사람들이 나를 방에 앉혀 놓고 내 학업과 가족의 앞날이 걸린 일이라고 했어.
+**RENATE:** Ich verstehe es, und ich schäme mich dafür. Ich war dreiundzwanzig, Hanna. Man hat mich in ein Zimmer gesetzt und gesagt, es gehe um die Zukunft meines Studiums und um die meiner Familie.
+> 이해하고, 그래서 부끄러워. 나는 스물세 살이었어, 한나. 사람들이 나를 방에 앉혀 놓고 내 학업과 가족의 앞날이 걸린 일이라고 했어.
 
 **HANNA:** Hast du jemanden verraten, Mama? Hast du über Papa berichtet?
 > 누구를 배신했어, 엄마? 아빠에 대해 보고했어?

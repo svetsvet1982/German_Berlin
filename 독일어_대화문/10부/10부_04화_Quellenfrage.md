@@ -15,7 +15,7 @@
 - **FALK** — Dr. Evelyn Falk, BND 내부감사(Innenrevision) 팀장. 화상 연결로 등장. 차갑고 서류적인 Sie 화법.
 - **KELLNERIN** — 구시가 카페의 종업원.
 
-## Szene 1 — Flughafen Tallinn, Ankunftshalle · 탈린 공항 도착홀, 이른 아침 (Ostwind D-38)
+## Szene 1 — Flughafen Tallinn, Ankunftshalle · 탈린 공항 도착홀, 이른 아침 (Ostwind D-16)
 
 **HANNA:** Yusuf! Hier hinten, neben dem Kaffeeautomaten! Ich dachte schon, die Passkontrolle hätte dich wegen deines Rucksacks festgehalten.
 > 유수프! 여기 뒤쪽, 커피 자판기 옆이야! 여권 심사에서 네 배낭 때문에 널 붙잡아 둔 줄 알았어.
@@ -53,7 +53,7 @@
 **YUSUF:** Dann bewerte ich es nach meinem bewährten System von eins bis zehn. Komm, nimm den Koffer, ich nehme den Rucksack.
 > 그럼 내 검증된 1부터 10까지 체계로 평가할게. 가자, 가방은 네가 들어, 배낭은 내가 들게.
 
-## Szene 2 — CERT-Büro, Besprechungsraum · 탈린 CERT 회의실, 오전 (Ostwind D-38)
+## Szene 2 — CERT-Büro, Besprechungsraum · 탈린 CERT 회의실, 오전 (Ostwind D-16)
 
 **TAMM:** Guten Morgen, Frau Becker, Herr Demir. Mart Tamm, ich leite hier die Analyse von Vorfällen im Informationsraum. Entschuldigen Sie den Kaffee, er ist hier eher ein Betriebsmittel als ein Genussmittel.
 > 안녕하세요, 베커 씨, 데미르 씨. 마르트 탐입니다, 여기서 정보 공간의 사건 분석을 맡고 있습니다. 커피는 양해해 주세요, 여기서는 기쁨이 아니라 운영 자재에 가깝거든요.
@@ -94,7 +94,7 @@
 **TAMM:** Gehostet wird er bei einem Anbieter in Frankfurt, verwaltet über mehrere Subunternehmer. Das macht die Sache zäh, weil jeder Zugang über einen anderen Dienstleister läuft. Ich besorge Ihnen morgen die Genehmigungen für die Einsicht.
 > 서버는 프랑크푸르트의 호스팅 업체에 있고 관리는 여러 하청업체가 나눠 맡습니다. 접근 경로마다 서비스 업체가 달라서 까다로워요. 열람 허가는 내일 받아 드리겠습니다.
 
-## Szene 3 — Café in der Altstadt · 구시가 카페, 점심 무렵 (Ostwind D-38)
+## Szene 3 — Café in der Altstadt · 구시가 카페, 점심 무렵 (Ostwind D-16)
 
 **KELLNERIN:** Guten Tag, willkommen. Möchten Sie drinnen sitzen oder lieber am Fenster? Es ist ein bisschen kalt draußen, aber die Heizung hier ist sehr zuverlässig.
 > 안녕하세요, 어서 오세요. 안쪽에 앉으시겠어요, 창가가 좋으세요? 밖은 좀 춥지만 여기 난방은 아주 믿을 만해요.
@@ -138,7 +138,7 @@
 **HANNA:** Dein Bewertungssystem ist unbarmherzig und trotzdem völlig willkürlich. Der Hering ist übrigens sehr gut, ich gebe ihm auch sieben, nur damit du dich nicht allein fühlst.
 > 네 평가 체계는 가차 없으면서 완전히 제멋대로야. 청어는 아주 맛있어, 너 혼자라고 느끼지 않게 나도 7점 줄게.
 
-## Szene 4 — CERT-Analyseraum · CERT 분석실, 오후 (Ostwind D-38)
+## Szene 4 — CERT-Analyseraum · CERT 분석실, 오후 (Ostwind D-16)
 
 **TAMM:** Ich habe hier den Verteilerweg des Schreibens aufgezeichnet. Der erste Eintrag auf der Plattform trägt die Zeit 03:12 Uhr. Das Schreiben selbst behauptet aber, es sei um 04:17 Uhr unterzeichnet worden, also gut eine Stunde später.
 > 서한의 유포 경로를 여기 기록해 뒀어요. 플랫폼의 첫 게시는 03시 12분입니다. 그런데 서한 자체는 04시 17분에 서명되었다고 주장해요. 그러니까 한 시간 넘게 뒤라는 거죠.
@@ -185,7 +185,7 @@
 **TAMM:** Einverstanden. Ich lasse Ihnen und Herrn Demir Konten im internen Netz einrichten, dann können Sie ab morgen früh selbstständig arbeiten.
 > 동의합니다. 베커 씨와 데미르 씨에게 내부 네트워크 계정을 만들어 드릴게요, 그러면 내일 아침부터 독립적으로 작업하실 수 있습니다.
 
-## Szene 5 — CERT-Büro, Hannas Arbeitsplatz · CERT 사무실, 한나의 책상, 저녁 (Ostwind D-38)
+## Szene 5 — CERT-Büro, Hannas Arbeitsplatz · CERT 사무실, 한나의 책상, 저녁 (Ostwind D-16)
 
 **HANNA:** Herr Tamm, haben Sie einen Moment? Ich möchte die Bewertung der Hinweisplattform noch einmal mit Ihnen durchgehen, bevor ich den Bericht schreibe.
 > 탐 씨, 잠깐 시간 되세요? 보고서를 쓰기 전에 제보 플랫폼의 평가를 다시 한 번 함께 검토하고 싶습니다.
@@ -226,7 +226,7 @@
 **HANNA:** Danke, Mart. Ich schicke ihn heute Abend noch an Berlin, damit Frau Falk ihn morgen früh auf dem Tisch hat.
 > 고마워, 마르트. 팔크 씨가 내일 아침 책상에서 보도록 오늘 밤 베를린으로 보낼게.
 
-## Szene 6 — Videokonferenz mit Berlin · 베를린과의 화상회의, 다음 날 오전 (Ostwind D-37)
+## Szene 6 — Videokonferenz mit Berlin · 베를린과의 화상회의, 다음 날 오전 (Ostwind D-15)
 
 **FALK:** Guten Morgen, Frau Becker. Ich habe Ihren Bericht gelesen. Herr Demir, ich sehe Sie auch, schön, dass Sie die Reise gut überstanden haben.
 > 좋은 아침입니다, 베커 씨. 보고서를 읽었어요. 데미르 씨, 당신도 보이네요, 여행이 무사했다니 다행입니다.
@@ -270,7 +270,7 @@
 **YUSUF:** Sie hat mir gerade eine Frist gegeben, und ich habe das Gefühl, dass das bei ihr schon als Zärtlichkeit gilt.
 > 방금 나한테 기한을 줬는데, 그분 기준으로는 이미 다정함인 것 같아.
 
-## Szene 7 — Altstadt, Kopfsteinpflaster · 구시가 골목, 저녁 (Ostwind D-37)
+## Szene 7 — Altstadt, Kopfsteinpflaster · 구시가 골목, 저녁 (Ostwind D-15)
 
 **YUSUF:** Ich muss zugeben, dass die Stadt bei Dämmerung schöner aussieht als die meisten Stadtpläne es versprechen. Und ich habe tatsächlich etwas gegessen, das ich seit gestern nicht vergessen kann.
 > 인정할게, 이 도시는 땅거미가 질 때 대부분의 관광 지도가 약속하는 것보다 더 아름다워. 그리고 어제부터 잊을 수 없는 음식도 먹었어.
@@ -311,7 +311,7 @@
 **YUSUF:** Abgemacht. Und jetzt lass uns zurück zum Hotel gehen, bevor ich in diesem Pflaster stecken bleibe. Es hat Löcher, die dir niemand ankündigt.
 > 그러자. 그리고 이제 이 포석길에 발이 빠지기 전에 호텔로 돌아가자. 아무도 알려주지 않는 구멍이 있어.
 
-## Szene 8 — CERT-Analyseraum, spät abends · CERT 분석실, 늦은 밤 (Ostwind D-36)
+## Szene 8 — CERT-Analyseraum, spät abends · CERT 분석실, 늦은 밤 (Ostwind D-14)
 
 **YUSUF:** Mart, schau dir bitte diese Spalte an. Ich habe die Zugriffe auf den Redaktionszugang nach Uhrzeit sortiert, und es gibt eine auffällige Häufung kurz vor jeder der sechs Veröffentlichungen.
 > 마르트, 이 열 좀 봐요. 편집 접근에 대한 접속을 시각순으로 정렬했는데, 여섯 번의 게시 직전마다 눈에 띄는 집중이 있어요.
@@ -358,7 +358,7 @@
 **YUSUF:** Eine einzige Zeile in der Zugriffsliste vom dritten Hinweis. Dort hat jemand vergessen, die Verbindung zu tarnen, und der Schlüsselfingerabdruck ist derselbe wie bei dem Konto, das im Forum als technischer Ansprechpartner des Veranstalters geführt wird.
 > 세 번째 제보 때의 접속 목록에서 딱 한 줄이에요. 누군가 연결을 위장하는 걸 깜빡했고, 키 지문이 포럼에서 주최자의 기술 담당자로 올라 있는 계정과 똑같아요.
 
-## Szene 9 — Dachterrasse des CERT-Gebäudes · CERT 건물 옥상, 자정 무렵 (Ostwind D-36)
+## Szene 9 — Dachterrasse des CERT-Gebäudes · CERT 건물 옥상, 자정 무렵 (Ostwind D-14)
 
 **HANNA:** Ich brauche zwei Minuten frische Luft. Wenn ich noch länger auf diese Zeile starre, glaube ich ihr irgendwann blind.
 > 바람 좀 쐬야겠어, 2분만. 이 한 줄을 계속 쳐다보면 언젠가는 맹목적으로 믿어 버릴 것 같아.
@@ -399,7 +399,7 @@
 **YUSUF:** Es ist dieselbe Zeile, nur von der anderen Seite. In den Aufzeichnungen des Hostinganbieters ist die Zeitangabe zu diesem Zugriff korrigiert worden, und zwar eine Stunde nach vorn. Jemand hat versucht, die Spur zu verschieben, und dabei den Namen stehen lassen.
 > 같은 줄인데 반대편에서 본 거예요. 호스팅 업체 기록에서 그 접속의 시각 표기가 한 시간 앞으로 수정되어 있어요. 누군가 흔적을 옮기려다가 이름은 그대로 남겨 둔 거죠.
 
-## Szene 10 — Hotelzimmer, Hannas Aktenvermerk · 호텔 방, 한나의 사무 메모, 새벽 (Ostwind D-36)
+## Szene 10 — Hotelzimmer, Hannas Aktenvermerk · 호텔 방, 한나의 사무 메모, 새벽 (Ostwind D-14)
 
 **HANNA:** Aktenvermerk, Tallinn, Tag drei, null Uhr fünfzig. Gegenstand: Einstufung der Plattform «Klartext-Briefkasten». Ich fasse den heutigen Stand zusammen, damit niemand später behaupten kann, ich hätte etwas weggelassen.
 > 사무 메모, 탈린, 사흘째, 0시 50분. 안건: 「클라르텍스트 우편함」 플랫폼의 등급 판정. 나중에 누가 제가 뭘 빠뜨렸다고 주장하지 못하도록 오늘 상황을 요약합니다.

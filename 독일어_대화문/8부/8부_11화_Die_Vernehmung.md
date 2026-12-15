@@ -349,18 +349,6 @@
 **HANNA:** Dann gebe ich eine Antwort, nachdem ich den Beschluss gelesen habe. Der Ausdruck, den Sie mir zeigen, ist eine Zusammenstellung öffentlich zugänglicher Quellen, und ich kann das belegen.
 > 그럼 결정문을 읽은 뒤에 답하겠습니다. 보여 주시는 출력물은 공개된 출처를 모은 것이고, 저는 그것을 입증할 수 있습니다.
 
-**KOWAL:** Dann belegen Sie es. Welche Quellen sind es?
-> 그럼 입증해 보세요. 어떤 출처입니까?
-
-**HANNA:** Seite eins ist ein Auszug aus einem Handelsregister, Seite zwei zwei Zeitungsberichte, und die Seiten drei und vier stammen aus einem Online-Archiv, dessen Adresse am Fuß jeder Seite gedruckt ist.
-> 첫 쪽은 상업등기부 발췌, 둘째 쪽은 신문 기사 두 건, 셋째와 넷째 쪽은 각 쪽 하단에 주소가 인쇄된 온라인 기록에서 나왔습니다.
-
-**KOWAL:** Das stimmt. Ich wollte wissen, ob Sie es wissen. Dann war es kein Dienstgeheimnis.
-> 맞습니다. 알고 계신지 확인하고 싶었습니다. 그럼 직무상 비밀은 아니었군요.
-
-**HANNA:** Es war nie eines, aber jemand hat darauf geachtet, dass es wie eines wirkt. Das ist der Teil, über den ich gern mit Ihnen sprechen würde, wenn ich dürfte.
-> 한 번도 그런 적이 없었지만 누군가 그렇게 보이게끔 신경 썼습니다. 제가 허락받을 수 있다면 그 점에 대해 당신과 이야기하고 싶습니다.
-
 ## Szene 10 — Besprechungsraum · 변호인 접견실, 휴식 중
 
 **HANNA:** Ich habe den Beschluss gelesen, und mir fällt auf, dass er vom Vormittag datiert ist, obwohl die Durchsuchung angeblich erst am Abend stattfand. Ist das ein Schreibfehler oder ein Problem?
@@ -399,7 +387,21 @@
 **PETRAUSKAITE:** Gehen wir zurück in den Saal. Ich schlage vor, dass Sie die Frage nach dem Dokument genauso beantworten, wie Sie es gerade mir erklärt haben: klar, mit Quellen und ohne Zusatz.
 > 방으로 돌아갑시다. 문서에 대한 질문은 방금 제게 설명하신 방식 그대로, 즉 명확하게, 출처를 대고, 덧붙임 없이 답하시길 권합니다.
 
-## Szene 11 — Flur vor dem Vernehmungsraum · 신문실 앞 복도, 신문 종료 직후
+## Szene 11 — Vernehmungsraum · 신문실, 휴식 후 계속
+
+**KOWAL:** Die zehn Minuten sind um. Sie haben den Beschluss gelesen und sagten, der Ausdruck sei öffentlich belegbar. Dann belegen Sie es. Welche Quellen sind es?
+> 십 분이 지났습니다. 결정문을 읽으셨고, 출력물이 공개 출처로 입증된다고 하셨죠. 그럼 입증해 보세요. 어떤 출처입니까?
+
+**HANNA:** Seite eins ist ein Auszug aus einem Handelsregister, Seite zwei zwei Zeitungsberichte, und die Seiten drei und vier stammen aus einem Online-Archiv, dessen Adresse am Fuß jeder Seite gedruckt ist.
+> 첫 쪽은 상업등기부 발췌, 둘째 쪽은 신문 기사 두 건, 셋째와 넷째 쪽은 각 쪽 하단에 주소가 인쇄된 온라인 기록에서 나왔습니다.
+
+**KOWAL:** Das stimmt. Ich wollte wissen, ob Sie es wissen. Dann war es kein Dienstgeheimnis.
+> 맞습니다. 알고 계신지 확인하고 싶었습니다. 그럼 직무상 비밀은 아니었군요.
+
+**HANNA:** Es war nie eines, aber jemand hat darauf geachtet, dass es wie eines wirkt. Das ist der Teil, über den ich gern mit Ihnen sprechen würde, wenn ich dürfte.
+> 한 번도 그런 적이 없었지만 누군가 그렇게 보이게끔 신경 썼습니다. 제가 허락받을 수 있다면 그 점에 대해 당신과 이야기하고 싶습니다.
+
+## Szene 12 — Flur vor dem Vernehmungsraum · 신문실 앞 복도, 신문 종료 직후
 
 **KOWAL:** Herr Jonas, Sie können das Protokoll vorbereiten. Frau Petrauskaitė, würden Sie uns bitte einen Moment allein lassen? Ich verspreche, dass ich nichts Verfängliches frage.
 > Jonas 씨, 조서를 준비해 주세요. Petrauskaitė 변호사님, 잠시 둘만 있게 해 주시겠습니까? 불리한 질문은 하지 않겠다고 약속합니다.

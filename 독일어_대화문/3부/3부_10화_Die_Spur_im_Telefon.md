@@ -33,7 +33,7 @@
 > 그래서 증거 보관 연쇄부터 시작해. 시간, 일련번호, 기기 상태를 적고, 너는 증인으로 서명하는 거야. 참고로 케이스에 긁힌 자국이 있어서 이미 사진 찍어 뒀어.
 
 **HANNA:** Dann trage ich ein, dass der Kratzer vor unserer Übernahme da war. Schalte das Gerät bitte nicht normal ein, sonst startet es womöglich Prozesse, die Daten überschreiben.
-> 그럼 그 긁힌 자국은 우리가 인수하기 전부터 있었다고 적을게. 기기를 평소처럼 켜지는 마, 그러면 데이터를 덮어쓰는 프로세스가 시작될 수 있으니까.
+> 그럼 그 긁힌 자국은 우리가 인수하기 전부터 있었다고 적을게. 기기를 평소처럼 켜지 마, 그러면 데이터를 덮어쓰는 프로세스가 시작될 수 있으니까.
 
 **YUSUF:** Keine Sorge, ich bin altmodisch, wenn es um Beweise geht. Es kommt in den Flugmodus, an den Schreibschutz, und ich ziehe ein vollständiges Abbild, ein sogenanntes forensisches Image. Danach rechne ich die Prüfsumme aus, damit wir jederzeit beweisen können, dass die Kopie identisch ist.
 > 걱정 마, 증거에 관해서는 내가 구식이야. 비행기 모드로 두고 쓰기 방지 장치에 연결해서 전체 복제본, 이른바 포렌식 이미지를 만들 거야. 그다음 체크섬을 계산해서 복제본이 동일하다는 걸 언제든 증명할 수 있게 하고.
@@ -126,8 +126,8 @@
 **YUSUF:** Dann kommt jetzt der Teil, der dir nicht schmecken wird. Die App schickt ihre Daten alle neunzig Minuten in einem verschlüsselten Paket nach draußen. Ich habe die Verbindungsprotokolle ausgewertet, jede einzelne Verbindung mit Uhrzeit und Zieladresse.
 > 이제 입맛에 안 맞을 부분이야. 앱은 90분마다 암호화된 패킷으로 데이터를 밖으로 보내. 연결 로그를 분석했어, 시각과 목적지 주소가 있는 개별 연결 전부를.
 
-**YUSUF:** Dort ist der Zeitstempel wieder, siehst du? Ich habe einen kleinen Filter geschrieben, der die Verbindungen nach Uhrzeit sortiert. Immer um zehn nach der vollen Stunde, alle neunzig Minuten, wie ein Uhrwerk.
-> 여기 타임스탬프가 또 있지? 연결을 시각순으로 정렬하는 작은 필터를 만들었어. 항상 정시 10분 뒤, 90분마다, 시계태엽처럼.
+**YUSUF:** Und hier siehst du das Muster. Ich habe einen kleinen Filter geschrieben, der die Verbindungen nach Uhrzeit sortiert. Immer um zehn nach der vollen Stunde, alle neunzig Minuten, wie ein Uhrwerk.
+> 그리고 여기서 패턴이 보여. 연결을 시각순으로 정렬하는 작은 필터를 만들었어. 항상 정시 10분 뒤, 90분마다, 시계태엽처럼.
 
 **HANNA:** Dann ist das kein Mensch, der von Hand kontrolliert, sondern ein Automat. Das heißt, wir können vorhersagen, wann der nächste Abruf kommt, und dort etwas hinterlegen, wenn wir wollen.
 > 그럼 사람이 손으로 확인하는 게 아니라 자동 장치네. 즉 다음 호출이 언제 올지 예측할 수 있고, 원하면 거기에 뭔가를 심어 둘 수도 있어.
@@ -184,8 +184,8 @@
 
 ## Szene 5 — Forensik-Labor · 오후
 
-**YUSUF:** So, jetzt zu den Verbindungsdaten. Die App spricht mit genau einem Server, und der steht in einem Rechenzentrum in Frankfurt. Das ist ein gemieteter Server, nichts Auffälliges, genau so, wie man es machen würde, wenn man unauffällig bleiben will.
-> 자, 이제 연결 데이터야. 앱은 딱 한 서버와만 통신하는데, 프랑크푸르트의 데이터 센터에 있어. 임대한 서버고 눈에 띄는 게 없어, 눈에 안 띄고 싶을 때 딱 그렇게 하지.
+**YUSUF:** So, jetzt zu den Verbindungsdaten. Tobias, setz dich dazu, du darfst das hören. Die App spricht mit genau einem Server, und der steht in einem Rechenzentrum in Frankfurt. Das ist ein gemieteter Server, nichts Auffälliges, genau so, wie man es machen würde, wenn man unauffällig bleiben will.
+> 자, 이제 연결 데이터야. 토비아스, 이리 앉아, 들어도 돼. 앱은 딱 한 서버와만 통신하는데, 프랑크푸르트의 데이터 센터에 있어. 임대한 서버고 눈에 띄는 게 없어, 눈에 안 띄고 싶을 때 딱 그렇게 하지.
 
 **HANNA:** Also eine Zwischenstation. Wer hat den Server gemietet? Gibt es ein Impressum oder wenigstens einen Vertragspartner, der sich ermitteln lässt?
 > 그러니까 중간 기착지네. 서버는 누가 임대했어? 사업자 정보나 최소한 확인할 수 있는 계약 상대가 있어?
@@ -208,8 +208,8 @@
 **YUSUF:** In einem Konfigurationsfragment steht eine Telefonnummer mit der Vorwahl für Sankt Petersburg. Sie war für Ersatzmeldungen gedacht, falls das Internet ausfällt: Kurznachrichten gehen an diese Nummer. Das ist ein Anfängerfehler, aber eben auch ein Geschenk.
 > 구성 조각에 상트페테르부르크 지역 번호가 붙은 전화번호가 있어. 인터넷이 끊길 때를 대비한 대체 보고용이야, 문자가 그 번호로 가. 초보자 실수지만 동시에 선물이기도 해.
 
-**HANNA:** Und die Kurznachrichten? Du hast gesagt, sie lesen auch die Mitteilungen von Kranz.
-> 그럼 문자는? 그들이 크란츠의 메시지도 읽는다고 했잖아.
+**HANNA:** Und die Kurznachrichten? Du hast gesagt, sie lesen auch die Mitteilungen von Tobias.
+> 그럼 문자는? 그들이 토비아스의 메시지도 읽는다고 했잖아.
 
 **YUSUF:** Ja, und eine Sache bereitet mir richtig Sorge. Der Zeitpunkt, an dem die Redaktion den Artikel vorbereitet hat, passt auf die Stunde zu den Weiterleitungen. Jemand hat den Entwurf quasi live mitgelesen und dann die Veröffentlichung unter Druck beschleunigt.
 > 응, 그리고 한 가지가 정말 걱정돼. 편집부가 기사를 준비한 시점이 전달 시각과 시간 단위까지 맞아. 누군가 초안을 거의 실시간으로 읽고 압박해서 게재를 앞당긴 거야.
@@ -223,8 +223,8 @@
 **HANNA:** Zwei Dinge noch, bevor wir zu Konrad gehen. Erstens: Sind die Logdaten gerichtsfest gesichert? Zweitens: Wer außer uns weiß von dem Netzblock?
 > 콘라트에게 가기 전에 두 가지. 첫째, 로그 데이터는 법정에서 유효하게 보존돼 있어? 둘째, 우리 말고 그 넷블록에 대해 아는 사람은 누구야?
 
-**YUSUF:** Die Logs liegen dreifach gesichert, mit Prüfsumme, und niemand außer uns beiden kennt die Zuordnung. Ich habe sie extra nicht in das gemeinsame Laufwerk gelegt, sondern in den Tresorbereich.
-> 로그는 체크섬과 함께 3중으로 보관돼 있고, 우리 둘 말고는 아무도 귀속을 몰라. 공유 드라이브에 넣지 않고 일부러 금고 영역에 뒀어.
+**YUSUF:** Die Logs liegen dreifach gesichert, mit Prüfsumme, und niemand außer uns beiden und Tobias kennt die Zuordnung. Ich habe sie extra nicht in das gemeinsame Laufwerk gelegt, sondern in den Tresorbereich.
+> 로그는 체크섬과 함께 3중으로 보관돼 있고, 우리 둘과 토비아스 말고는 아무도 귀속을 몰라. 공유 드라이브에 넣지 않고 일부러 금고 영역에 뒀어.
 
 **HANNA:** Gut so. Nach dem, was im Team passiert ist, halte ich es für klüger, Informationen nur nach Bedarf zu teilen. Das ist kein Misstrauen gegen dich, das weißt du.
 > 잘했어. 팀에서 있었던 일 이후라면 정보는 필요에 따라서만 공유하는 게 더 현명하다고 봐. 너에 대한 불신이 아닌 건 알지.
@@ -258,8 +258,8 @@
 **HANNA:** Seidel hat mir bei der ersten Begegnung versprochen, mich weiter zu vermitteln. Wenn ich jetzt einen Wunsch äußere, an dem Forum teilzunehmen, wirkt es wie die natürliche Fortsetzung dieses Kontakts.
 > 자이델은 첫 만남에서 저를 계속 소개해 주겠다고 약속했어요. 제가 지금 포럼에 참석하고 싶다고 의사를 밝히면 그 접촉의 자연스러운 연장으로 보일 거예요.
 
-**KONRAD:** Seidel? Den Namen habe ich lange nicht gehört. Ich kannte ihn flüchtig aus den Neunzigern, als er noch Gutachten für Handelsverträge schrieb. Damals hielt man ihn für einen höflichen Mann, der nie eine Frage zu viel stellte.
-> 자이델? 그 이름은 오랜만에 듣는군. 90년대에 그가 아직 무역 계약 감정서를 쓸 때 스치듯 알았지. 그때는 질문을 한 번도 더 하지 않는 예의 바른 사람으로 여겨졌어.
+**KONRAD:** Seidel, ja. Ich kannte ihn schon flüchtig aus den Neunzigern, als er noch Gutachten für Handelsverträge schrieb. Damals hielt man ihn für einen höflichen Mann, der nie eine Frage zu viel stellte.
+> 자이델, 그래. 90년대부터 그를 스치듯 알았지, 그가 아직 무역 계약 감정서를 쓰던 때야. 그때는 질문을 한 번도 더 하지 않는 예의 바른 사람으로 여겨졌어.
 
 **HANNA:** Dann sollten wir vorsichtig sein, denn genau diese Eigenschaft ist heute sein Kapital. Ich werde die Reise gut vorbereiten und alle Absprachen mit dem Konsulat schriftlich an dich geben.
 > 그럼 조심해야죠, 바로 그 성격이 지금은 그의 자산이니까요. 여행은 잘 준비하고 영사관과의 모든 약속을 서면으로 당신께 드릴게요.
@@ -366,8 +366,8 @@
 **YUSUF:** Dann sind wir wohl dabei. Soll ich Konrad Bescheid geben, oder sagst du es ihm morgen persönlich?
 > 그럼 이제 시작인 거네. 콘라트에게 알릴까, 아니면 내일 네가 직접 말할래?
 
-**HANNA:** Ich sage es ihm morgen früh, ich will sein Gesicht dabei sehen. Heute Nacht schlafe ich einmal richtig, und wenn mich der Tee nicht verrät, träume ich von keiner einzigen Zahlenkolonne.
-> 내일 아침에 내가 말할게, 그때 그의 얼굴을 보고 싶어. 오늘 밤은 제대로 자고, 차가 날 배신하지 않는다면 숫자 열은 한 줄도 꿈에 안 나올 거야.
+**HANNA:** Ich sage es ihm morgen früh, ich will sein Gesicht dabei sehen. Vorher gehe ich den Brief aber noch einmal Zeile für Zeile durch.
+> 내일 아침에 내가 말할게, 그때 그의 얼굴을 보고 싶어. 하지만 그 전에 편지를 한 줄씩 다시 훑어볼게.
 
 **YUSUF:** Eine Sache stört mich an dem Brief. Er nennt dich «Prokuristin», und diese Bezeichnung stand nur in dem einen Gespräch mit Seidels Leuten. Auf deiner Visitenkarte steht «Beraterin».
 > 편지에서 거슬리는 게 하나 있어. 널 「프로쿠리스틴」이라고 부르는데, 그 호칭은 자이델 사람들과의 그 한 번의 대화에서만 나왔어. 네 명함에는 「컨설턴트」라고 되어 있고.
@@ -398,7 +398,7 @@
 **KONRAD:** Das ging schneller, als ich dachte. Und das Hotel auf seine Kosten lehnen wir ab, richtig?
 > 생각보다 빠르군. 그리고 호텔을 그의 비용으로 하는 건 거절하는 거지, 맞지?
 
-**HANNA:** Ja, ich suche selbst aus und bezahle über die Firma der Legende, sonst hat er den Schlüssel zu meinem Zimmer. Das Visum kümmere ich mir über das reguläre Verfahren, das schafft keine Abhängigkeit.
+**HANNA:** Ja, ich suche selbst aus und bezahle über die Firma der Legende, sonst hat er den Schlüssel zu meinem Zimmer. Das Visum beantrage ich über das reguläre Verfahren, das schafft keine Abhängigkeit.
 > 네, 제가 직접 고르고 위장 회사를 통해 지불할게요, 그러지 않으면 그가 제 방 열쇠를 갖게 돼요. 비자는 정규 절차로 해결할게요, 그러면 의존이 생기지 않아요.
 
 **KONRAD:** Gut. Ich habe über Nacht eine Notiz verfasst, was wir von dem Konsulat brauchen: einen Ansprechpartner vor Ort und zwei Ersatzorte für den Fall, dass ein Treffen platzt.

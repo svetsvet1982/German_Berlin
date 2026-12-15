@@ -79,8 +79,8 @@
 **WRONSKA:** Guten Morgen, meine Damen und Herren. Verzeihen Sie, dass ich unangemeldet hereinplatze. Frau Lindner vom Konsulat hat mir die Tür geöffnet und gesagt, ich käme genau rechtzeitig.
 > 안녕하세요, 여러분. 알리지 않고 들어와서 죄송합니다. 영사관의 린트너 씨가 문을 열어 주며 시간에 딱 맞게 오셨다고 하더군요.
 
-**HANNA:** Guten Morgen, Frau Wrońska. Wir sind froh, dass Sie da sind. Darf ich Ihnen Judith Maier vom Justizministerium und Paul Hartmann vom Verfassungsschutz vorstellen? Yusuf kennen Sie vom Bildschirm.
-> 안녕하세요, 브론스카 박사님. 와 주셔서 기쁩니다. 법무부의 주디트 마이어와 헌법보호청의 파울 하르트만을 소개해 드릴게요. 유수프는 화면으로 아시죠.
+**HANNA:** Guten Morgen, Frau Wrońska. Wir sind froh, dass Sie da sind. Darf ich Ihnen Judith Maier vom Justizministerium und Paul Hartmann vom Verfassungsschutz vorstellen? Yusuf kennen Sie vom Bildschirm, heute ist er auch leibhaftig dabei.
+> 안녕하세요, 브론스카 박사님. 와 주셔서 기쁩니다. 법무부의 주디트 마이어와 헌법보호청의 파울 하르트만을 소개해 드릴게요. 유수프는 화면으로 아시죠, 오늘은 직접 와 있어요.
 
 **WRONSKA:** Sehr erfreut. Ich habe die ganze Nacht an die Liste gedacht, und mir ist ein Argument eingefallen, das Sie im Gespräch mit Herrn Kellner gebrauchen können. Ich nehme an, er wird sich auf den Schutz von Personendaten berufen.
 > 반갑습니다. 밤새 목록 생각을 했고, 켈너 씨와의 대화에 쓰실 만한 논거가 떠올랐어요. 그가 개인정보 보호를 내세울 거라고 짐작합니다.

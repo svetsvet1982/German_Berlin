@@ -324,6 +324,9 @@
 **KONRAD:** Harmsen. Dann ist Der Notar kein Schatten mehr, sondern ein Mensch mit Namen, Adresse und Kanzlei. Das ändert, was wir von ihm verlangen dürfen.
 > Harmsen. 그럼 Der Notar는 더 이상 그림자가 아니라 이름과 주소와 로펌이 있는 사람이네. 우리가 그에게 요구할 수 있는 게 달라져.
 
+**HANNA:** Und für mich ist er kein Unbekannter: In Zürich ist er mir als Dr. Ansgar Pohl begegnet, als angeblicher Frankfurter Anwalt. Das war ein Deckname, Harmsen ist sein echter Name.
+> 그리고 나한테 그는 낯선 사람이 아니야. 취리히에서 그는 프랑크푸르트 변호사라는 Dr. Ansgar Pohl로 나왔어. 그건 가명이었고, Harmsen이 진짜 이름이야.
+
 **JUDITH:** Ich bereite den Antrag auf Durchsuchung der Kanzleiräume und der Stiftungsbüros vor. Wegen des Anwaltsprivilegs müssen wir sehr vorsichtig sein, aber Beweismittel, die zur Tat gehören, sind nicht geschützt.
 > 로펌 사무실과 재단 사무실에 대한 수색 신청서를 준비할게요. 변호사 특권 때문에 아주 조심해야 하지만, 범행에 속하는 증거물은 보호되지 않아요.
 
