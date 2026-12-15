@@ -30,6 +30,12 @@
 **VERKÄUFERIN:** Natürlich, Sie können mit Karte oder kontaktlos bezahlen. Das macht dann zusammen zweiundvierzig Franken. Und die Karten gelten ab sofort, Sie müssen sie nirgends mehr stempeln.
 > 물론이죠, 카드나 비접촉으로 결제하시면 돼요. 합쳐서 42프랑입니다. 그리고 표는 지금부터 유효하고 어디에서도 따로 펀칭하실 필요 없어요.
 
+**HANNA:** Gut, dann halte ich einfach die Karte ans Terminal. Bekomme ich auch eine Quittung für die Reisekostenabrechnung?
+> 좋아요, 그럼 카드를 단말기에 대기만 하면 되겠네요. 출장비 정산용 영수증도 받을 수 있나요?
+
+**VERKÄUFERIN:** Selbstverständlich, die Quittung kommt gleich aus dem Gerät. Bitte bewahren Sie sie gut auf.
+> 물론이죠, 영수증은 곧바로 기계에서 나와요. 잘 보관해 두세요.
+
 **JUDITH:** Das ist praktisch, bei uns in Berlin muss man ja immer überlegen, ob man den richtigen Bereich erwischt hat. Wo fährt denn die Tram zur Bahnhofstraße ab?
 > 편하네요, 베를린에서는 늘 내가 맞는 구역을 샀는지 고민해야 하는데요. 그런데 반호프슈트라세로 가는 트램은 어디서 출발하나요?
 
@@ -90,6 +96,12 @@
 
 **EMPFANG:** Nein, der Ausweis genügt völlig. Die Rechnung stellen wir wie gewünscht auf die Dienststelle aus. Das Frühstück ist von sechs bis zehn Uhr im Erdgeschoss, und das WLAN-Passwort steht auf der Karte hier.
 > 아니요, 신분증이면 충분합니다. 청구서는 요청하신 대로 해당 기관 앞으로 발행할게요. 조식은 6시부터 10시까지 1층이고, 와이파이 비밀번호는 여기 카드에 적혀 있어요.
+
+**HANNA:** Das ist gut. Könnten wir die Rechnung für jedes Zimmer getrennt bekommen? Das erleichtert uns die Abrechnung.
+> 잘됐네요. 방마다 따로 청구서를 받을 수 있을까요? 정산하기 더 쉬워서요.
+
+**EMPFANG:** Selbstverständlich, ich teile sie auf zwei Rechnungen auf. Sie bekommen beide am Abreisetag an der Rezeption.
+> 물론이죠, 청구서를 두 장으로 나눠 드리겠습니다. 두 장 모두 출발하시는 날 프런트에서 받으실 수 있습니다.
 
 **JUDITH:** Gibt es hier irgendwo einen ruhigen Raum, in dem wir heute Abend Unterlagen besprechen können? Wir möchten das nicht in der Lobby tun.
 > 오늘 저녁 서류를 상의할 수 있는 조용한 공간이 호텔에 있나요? 로비에서 하고 싶지는 않거든요.
@@ -167,6 +179,12 @@
 **KELLER:** Richtig. Alle drei sind an derselben Adresse in Zug eingetragen, Baarerstraße, dritter Stock, derselbe Briefkasten und dieselbe Telefonnummer. Das allein ist in der Schweiz nicht verboten, viele Domizilgesellschaften teilen sich eine Adresse.
 > 맞아요. 세 곳 모두 추크의 같은 주소, 바러슈트라세 3층에 등록돼 있고 우편함도 전화번호도 같습니다. 그것만으로 스위스에서 금지는 아니에요, 많은 소재지 회사들이 주소를 공유하니까요.
 
+**HANNA:** Dieselbe Adresse und dieselbe Telefonnummer bei drei Gesellschaften, die angeblich nichts miteinander zu tun haben. Das ist für mich schon ein erstes Indiz.
+> 서로 아무 관계가 없다는 세 회사가 같은 주소에 같은 전화번호를 쓰고 있네요. 제겐 그것만으로도 첫 번째 정황 증거예요.
+
+**KELLER:** Ein Indiz, aber noch kein Beweis, Frau Becker. Deshalb brauche ich die Verbindung über die Personen.
+> 정황 증거일 뿐 아직 증거는 아니에요, 베커 씨. 그래서 인물을 통한 연결이 필요합니다.
+
 **JUDITH:** Aber es spricht dafür, dass jemand die drei Hüllen von einer Stelle aus steuert. Wer ist als Verwaltungsrat eingetragen?
 > 하지만 누군가 한 곳에서 이 세 껍데기를 조종한다는 방증이 되죠. 이사회에 등재된 사람은 누구예요?
 
@@ -226,6 +244,12 @@
 **HANNA:** Ja, am Sonntag. Sie kocht, als wäre nichts, und fragt alle zehn Minuten, ob ich genug esse. Über die Akten und über Seidel reden wir nicht, noch nicht. Aber sie hat mir die Tasche gepackt, mit einem Schal, weil es in der Schweiz kälter sei.
 > 네, 일요일에요. 아무 일 없다는 듯 요리하시고 10분마다 잘 먹고 있냐고 물으세요. 서류나 자이델 얘기는 아직 안 해요. 그래도 스위스는 더 춥다며 목도리까지 챙겨 주셨어요.
 
+**JUDITH:** Und hat sie etwas dazu gesagt, dass du jetzt nach Zürich fährst?
+> 그리고 네가 지금 취리히에 간다는 것에 대해 뭐라고 하셨어?
+
+**HANNA:** Nur, dass ich auf mich aufpassen und mich melden soll, wenn ich angekommen bin. Das habe ich vorhin vom Bahnhof aus getan.
+> 조심하고, 도착하면 연락하라고만 하셨어. 그건 아까 역에서 했어.
+
 **JUDITH:** Das klingt nach einer Mutter, die Fragen auf später verschiebt und dir in der Zwischenzeit zeigt, dass sie da ist. Das ist viel wert.
 > 질문은 나중으로 미루고 그동안 곁에 있다는 걸 보여 주는 어머니 같네요. 그건 큰 의미가 있어요.
 
@@ -261,6 +285,12 @@
 **ZUMSTEG:** Typisch sind Einzahlungen knapp unter der Meldeschwelle, die am selben Tag an eine andere Gesellschaft weitergeleitet werden, und Zahlungsbeschreibungen wie „Beratungshonorar", wenn keine Beratung stattgefunden hat. Bei diesem Konto kam beides vor.
 > 전형적인 것은 보고 기준 바로 아래 금액의 입금이 같은 날 다른 회사로 전달되는 경우와, 자문이 없었는데 "자문 보수"라고 적힌 송금 설명입니다. 이 계좌에서는 둘 다 나타났어요.
 
+**JUDITH:** Und wie oft schlägt das System bei einem Konto an, bevor sich jemand die Sache genauer ansieht?
+> 그리고 시스템이 한 계좌에서 몇 번 경보를 울려야 누군가 더 자세히 들여다보나요?
+
+**ZUMSTEG:** Das hängt vom Risikoprofil ab. Bei Gesellschaften mit Sitz im Ausland prüft ein Mitarbeiter jede Meldung des Systems von Hand, bevor sie abgeschlossen wird.
+> 위험 프로필에 따라 다릅니다. 해외에 본사를 둔 회사의 경우에는 시스템이 낸 경보를 직원이 하나하나 수작업으로 검토한 뒤에야 종결합니다.
+
 **HANNA:** Das nennt man Smurfing und Layering, wenn ich mich richtig erinnere. Kleine Beträge, viele Schritte, bis die Spur im Rauschen verschwindet.
 > 제 기억이 맞다면 스머핑과 레이어링이라고 하죠. 적은 금액, 많은 단계로 흔적이 잡음 속으로 사라질 때까지요.
 
@@ -295,6 +325,12 @@
 
 **ZUMSTEG:** Vor elf Tagen, in bar am Schalter in Zug. Der Mann legte eine Vollmacht der Treuhandgesellschaft vor und ließ sich in einem Nebenraum bedienen. Unsere Videoaufzeichnung wird neunzig Tage aufbewahrt, ich habe sie sichern lassen.
 > 11일 전, 추크 창구에서 현금으로요. 남자가 신탁회사의 위임장을 제시했고 별실에서 응대를 받았어요. 우리 영상 기록은 90일 보관되고, 저는 이를 보전해 두었습니다.
+
+**KELLER:** Wie gut ist die Qualität der Aufnahme? Kann man das Gesicht des Mannes erkennen?
+> 녹화 화질은 어떤가요? 그 남자의 얼굴을 알아볼 수 있나요?
+
+**ZUMSTEG:** Die Kamera hängt direkt über dem Schalter, das Gesicht ist gut zu sehen. Die Datei ist gesichert und mit einer Prüfsumme versehen, damit niemand behaupten kann, sie sei verändert worden.
+> 카메라가 창구 바로 위에 달려 있어서 얼굴이 잘 보입니다. 파일은 보관돼 있고 체크섬이 붙어 있어서, 누구도 변조됐다고 주장할 수 없습니다.
 
 **HANNA:** Das ist genau die Art von Spur, die man nicht nachträglich herstellen kann. Darf ich vorschlagen, dass wir die Aufnahmen nach der Verfügung mit dem Fahndungsbild eines bestimmten Mannes abgleichen? Ich habe eine Vermutung, wer das war.
 > 나중에 만들어 낼 수 없는 바로 그런 흔적이네요. 처분이 나온 뒤 영상을 특정 남자의 수배 사진과 대조해 보면 어떨까요? 누구일지 짐작 가는 사람이 있어요.
@@ -345,6 +381,12 @@
 
 **HANNA:** Ja, mit Aktenzeichen und Entnahmedatum. Ich habe es so formuliert, dass es für jeden Richter nachvollziehbar ist und nirgendwo auf meine frühere Arbeit hinweist.
 > 네, 사건번호와 반출 날짜까지요. 어떤 판사가 봐도 따라갈 수 있게, 그리고 어디에도 제 이전 업무를 암시하지 않게 썼어요.
+
+**JUDITH:** Dann schicke ich es Frau Keller noch heute Abend verschlüsselt, damit sie es morgen früh in der Hand hat.
+> 그럼 오늘 저녁에 켈러 검사님께 암호화해서 보낼게, 내일 아침에 손에 쥐고 있도록.
+
+**HANNA:** Gut. Setz mich bitte in Kopie, dann sehen wir beide, ob es angekommen ist.
+> 좋아. 나도 참조에 넣어 줘, 그러면 둘 다 도착했는지 볼 수 있으니까.
 
 **JUDITH:** Gut. Wie stehst du eigentlich zu der Anhörung nächste Woche? Du hast nichts gesagt, seit wir in Zürich sind.
 > 좋아요. 그런데 다음 주 청문은 어떻게 생각해요? 취리히에 온 뒤로 아무 말도 안 했잖아요.

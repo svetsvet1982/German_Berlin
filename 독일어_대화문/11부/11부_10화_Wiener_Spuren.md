@@ -71,6 +71,12 @@
 **GRUBER:** Nein, die Vernehmung führt ein Staatsanwalt oder ein ermittelnder Beamter. Sie dürfen anwesend sein und Fragen vorschlagen. Das ist der Preis dafür, dass die Aussage später vor Gericht verwertbar bleibt.
 > 아니요. 신문은 검사나 수사 담당 공무원이 합니다. 당신은 동석하고 질문을 제안할 수 있습니다. 나중에 법정에서 진술이 증거로 쓰일 수 있게 하려는 대가입니다.
 
+**HANNA:** Dann schlage ich vor, dass ich meine Fragen vorher schriftlich bei Ihnen einreiche, damit die Vernehmung nicht durch Rückfragen unterbrochen wird.
+> 그렇다면 신문이 되묻기로 끊기지 않도록 제 질문을 미리 서면으로 박사님께 제출하겠습니다.
+
+**GRUBER:** Das ist sinnvoll. Ich gebe sie dem Staatsanwalt, und er entscheidet, welche er stellt und in welcher Reihenfolge.
+> 합리적입니다. 제가 검사에게 전달하면 그가 어떤 질문을 어떤 순서로 할지 정할 겁니다.
+
 **HANNA:** Verstanden. Das ist bei uns genauso, nur mit anderen Paragrafen. Dann bleibt die Frage, was ich Ihnen aus meinen eigenen Quellen sagen darf.
 > 이해했어요. 저희도 똑같고 조항만 다릅니다. 그러면 제 자체 출처에서 얻은 내용을 박사님께 어디까지 말할 수 있는지가 남네요.
 
@@ -114,6 +120,12 @@
 
 **GRUBER:** Das ist Frau Pichler. Wir haben sie seit gestern im Blick, aber nur offen, über den Dienstweg. Eine verdeckte Beobachtung hätten wir rechtlich gar nicht anordnen können.
 > 폴 씨입니다. 어제부터 파악했지만 공개적으로, 공식 경로로만 접근했습니다. 비밀 감시는 법적으로 애초에 명령할 수 없었어요.
+
+**KELLER:** Gut, dass Sie offen vorgegangen sind. Das erleichtert uns, die Ergebnisse später in der Schweiz zu verwenden.
+> 공개적으로 진행하신 건 잘하셨어요. 나중에 스위스에서 결과를 쓰기가 한결 쉬워집니다.
+
+**HANNA:** Und es zeigt Frau Pichler, dass wir nichts hinter ihrem Rücken tun. Das ist bei einer Zeugin in ihrem Alter nicht unwichtig.
+> 그리고 우리가 폴 변호사 모르게 아무것도 하지 않는다는 걸 보여 주죠. 그분 연세의 증인에게는 작지 않은 일이에요.
 
 **KELLER:** Gerade deshalb meine Frage: Weiß jemand außerhalb Ihrer Dienststelle, dass Frau Pichler mit uns spricht? Die Gegenseite hat in der Schweiz schneller reagiert, als uns lieb war.
 > 바로 그래서 묻는데요, 귀 기관 밖에서 폴 씨가 우리와 이야기한다는 걸 아는 사람이 있나요? 상대편은 스위스에서 우리 예상보다 빨리 반응했어요.
@@ -164,6 +176,12 @@
 
 **HANNA:** Das schreibe ich mir hinter die Ohren. Wie lange rechnen wir für die Strecke?
 > 명심할게요. 그 경로에는 시간을 얼마나 잡을까요?
+
+**GRUBER:** Außerdem sollten Sie vorher nichts Auffälliges tun. Kein Umweg, keine Kaffeepause, die nicht zur Strecke gehört.
+> 그리고 그 전에 눈에 띄는 행동은 하지 마세요. 돌아가는 길도, 경로에 없는 커피 휴식도 안 됩니다.
+
+**HANNA:** Verstanden, ich bleibe bei der Strecke und nehme nur mit, was in die Handtasche passt.
+> 알겠습니다. 경로를 지키고 핸드백에 들어가는 것만 가져가겠습니다.
 
 **GRUBER:** Etwa fünfundvierzig Minuten. Frau Pichler erwartet Sie um halb eins, wir haben also genug Zeit, auch wenn Sie unterwegs umplanen müssen.
 > 대략 45분입니다. 폴 씨는 12시 반에 당신을 기다리니, 도중에 계획을 바꿔야 해도 시간은 충분해요.
@@ -218,6 +236,12 @@
 **GRUBER:** Er ist abgebogen und fährt Richtung Donaukanal, meine Kollegin hat ihn noch. Wir werden herausfinden, wer er ist. Gehen Sie jetzt zur Kanzlei, Sie haben noch zehn Minuten.
 > 그는 도나우 운하 쪽으로 꺾어 갔고, 제 동료가 아직 쫓고 있습니다. 누구인지 알아내겠습니다. 이제 사무실로 가세요. 10분 남았습니다.
 
+**HANNA:** Dann gehe ich jetzt direkt zur Kanzlei, ohne weiteren Umweg. Ich merke mir Helm, Jacke und die Richtung, damit ich ihn später genau beschreiben kann.
+> 그럼 이제 곧장 사무실로 갈게요. 나중에 정확히 묘사할 수 있게 헬멧과 재킷과 방향을 기억해 둘게요.
+
+**GRUBER:** Tun Sie das, und schreiben Sie es auf, sobald Sie sitzen. Erinnerungen verblassen schneller, als man glaubt.
+> 그렇게 하시고, 앉자마자 적어 두세요. 기억은 생각보다 빨리 흐려집니다.
+
 ## Szene 6 — Kanzlei Pichler, Innere Stadt · 빈 1구 법률사무소, 낮
 
 **POHL:** Frau Becker, kommen Sie herein. Ich hatte Sie früher erwartet, aber Wien verzeiht Verspätung eher als Eile. Ich bin Lisl Pichler. Bitte setzen Sie sich, hier ist es ruhiger.
@@ -240,6 +264,12 @@
 
 **POHL:** Vor drei Jahren, als eine Frau in meiner Kanzlei saß und nach dem Konto ihres Großvaters fragte. Ich musste ihr sagen, dass ich nichts sagen darf. Danach habe ich die Akten zum ersten Mal von Anfang bis Ende gelesen.
 > 3년 전, 어느 여성이 제 사무실에 앉아 할아버지의 계좌를 물었을 때였어요. 저는 아무 말도 할 수 없다고 대답해야 했죠. 그 뒤 처음으로 서류를 처음부터 끝까지 읽었습니다.
+
+**HANNA:** Das muss ein schwerer Moment gewesen sein. Haben Sie damals mit jemandem darüber gesprochen?
+> 힘든 순간이었겠어요. 그때 누군가와 그 이야기를 하셨나요?
+
+**POHL:** Mit niemandem. Ich habe mich nur jeden Abend an den Schreibtisch gesetzt und weitergelesen, bis ich es nicht mehr leugnen konnte.
+> 아무와도요. 저녁마다 책상에 앉아 계속 읽었어요, 더는 부인할 수 없을 때까지.
 
 **HANNA:** Und was haben Sie gefunden?
 > 무엇을 발견하셨나요?
@@ -349,6 +379,12 @@
 
 **HANNA:** Dann ist Ihre Aussage keine Flucht, sondern eine Verpflichtung. So werde ich es auch Dr. Gruber sagen.
 > 그렇다면 박사님의 진술은 도피가 아니라 책무군요. 그루버 박사님께도 그렇게 말씀드리겠습니다.
+
+**POHL:** Das gefällt mir, so habe ich es noch nie gesehen. Vielleicht hat mir all die Jahre jemand gefehlt, der es so benennt.
+> 마음에 들어요, 그렇게 본 적이 없었어요. 어쩌면 오랜 세월 그걸 그렇게 불러 줄 사람이 없었던 거겠죠.
+
+**HANNA:** Ich benenne nur, was ich höre. Das Entscheidende haben Sie selbst getan.
+> 저는 들은 걸 말할 뿐이에요. 결정적인 건 박사님이 직접 하셨어요.
 
 **KELLNER:** So, hier ist der kleine Braune, der Apfelstrudel, die Melange und das Schinkenbrot ohne Gurke. Guten Appetit!
 > 자, 작은 브라우너, 사과 슈트루델, 멜랑주, 그리고 오이 없는 햄 샌드위치입니다. 맛있게 드세요!

@@ -33,6 +33,12 @@
 **WIRTIN:** Natürlich, dort sitzt ohnehin niemand. Bei uns kommen die meisten Gäste nur zum Übernachten, wegen der Grenze.
 > 물론이죠, 어차피 거기엔 아무도 앉지 않아요. 우리 손님들은 대부분 국경 때문에 잠만 자러 오거든요.
 
+**HANNA:** Dann sind wir wahrscheinlich die einzigen Gäste, die über etwas anderes reden als über die Wartezeit an der Grenze.
+> 그럼 우리가 아마 국경 대기 시간 말고 다른 얘기를 하는 유일한 손님이겠네요.
+
+**WIRTIN:** Die Wartezeit ist bei uns das einzige Gesprächsthema, glauben Sie mir. Sie können sich hier in Ruhe unterhalten.
+> 여기선 대기 시간이 유일한 화젯거리라니까요. 여기서 편하게 이야기하세요.
+
 **HANNA:** Marta, du hast eine Mappe dabei, die so dick ist wie ein Telefonbuch. Wie lange hast du dafür gebraucht?
 > 마르타, 전화번호부만큼 두꺼운 서류철을 들고 왔네. 이걸 모으는 데 얼마나 걸렸어?
 
@@ -71,6 +77,12 @@
 **MARTA:** Sie wurde vor fünfzehn Monaten als Gesellschaft mit beschränkter Haftung in Suwałki eingetragen. Gegenstand ist die „Erprobung von Grenzsicherungssensorik“, Stammkapital das gesetzliche Minimum, Geschäftsführer ein Strohmann.
 > 열다섯 달 전에 수바우키에서 유한회사로 등기됐어. 사업 목적은 "국경 보안 센서 시험"이고 자본금은 법정 최저액, 대표는 명의만 빌려준 사람이야.
 
+**HANNA:** Ein Strohmann und das gesetzliche Mindestkapital. Das ist eine Hülle und keine Firma, die wirklich Sensoren erprobt.
+> 명의 대표에 법정 최저 자본금이라니. 센서를 실제로 시험하는 회사가 아니라 껍데기네.
+
+**MARTA:** So sehe ich es auch. Auf dem Papier erprobt sie Sensorik, aber das Geld läuft nur durch sie hindurch.
+> 나도 그렇게 봐. 서류상으로는 센서를 시험하지만 돈은 그냥 이 회사를 통과해서 흘러갈 뿐이야.
+
 **HANNA:** Und woher kommt das Geld, mit dem sie bezahlt wird?
 > 그럼 대금은 어디서 나와?
 
@@ -100,6 +112,12 @@
 
 **MARTA:** Knapp 1,4 Millionen Euro über elf Monate. Dann verschwinden die Spuren in Berlin: Nordlicht zahlt zwei Drittel davon auf ein Anderkonto einer Kanzlei, das ich nur mit Aktenzeichen kenne.
 > 열한 달 동안 140만 유로가 안 돼. 그러고 나서 흔적은 베를린에서 사라져. 노르트리히트가 그중 3분의 2를 어느 로펌의 에스크로 계좌로 보내는데, 난 사건 번호만 알아.
+
+**HANNA:** Das ist mehr, als eine Firma mit diesem Stammkapital je verdienen könnte. Wer wirklich Sensoren erprobt, braucht keine solche Konstruktion.
+> 이 자본금의 회사가 벌 수 있는 액수를 훨씬 넘어. 센서를 정말 시험하는 사람은 이런 구조가 필요 없어.
+
+**MARTA:** Eben. Deshalb habe ich die Reihenfolge der Zahlungen auf einem Blatt nachgezeichnet, damit man den Kreislauf auf einen Blick sieht.
+> 바로 그거야. 그래서 한눈에 순환이 보이도록 지급 순서를 한 장에 그려 놨어.
 
 **HANNA:** Ein Anderkonto bedeutet Anwaltsgeheimnis. Ohne richterlichen Beschluss kommt niemand an die Mandantenstruktur heran.
 > 에스크로 계좌라면 변호사 비밀유지 의무가 걸려. 법원 결정 없이는 아무도 의뢰인 구조에 접근할 수 없어.
@@ -148,6 +166,12 @@
 **APOTHEKERIN:** Das ist egal, aber alle zwei bis drei Stunden eine, höchstens acht pro Tag. Und trinken Sie viel, besonders Wasser.
 > 상관없어요. 두세 시간마다 하나씩, 하루 최대 여덟 개요. 그리고 물을 특히 많이 드세요.
 
+**HANNA:** Wasser trinke ich ohnehin viel. Gibt es etwas, das ich mit dem Nasenspray nicht kombinieren sollte?
+> 물은 원래 많이 마셔요. 코 스프레이와 같이 쓰면 안 되는 게 있나요?
+
+**APOTHEKERIN:** Nicht mit anderen abschwellenden Mitteln, und bei hohem Blutdruck fragen Sie bitte zuerst einen Arzt. Sonst ist es unbedenklich.
+> 다른 충혈 제거제와는 안 되고 고혈압이면 먼저 의사에게 물어보세요. 그 밖에는 문제없어요.
+
 **HANNA:** Danke. Was kostet das zusammen?
 > 감사합니다. 전부 얼마예요?
 
@@ -180,6 +204,12 @@
 **ROTH:** Eine Genehmigung der Woiwodschaftsverwaltung, befristet auf sechs Monate, mit Stempel und Unterschrift. Ich habe mit einem polnischen Verbindungsoffizier gesprochen, und er sagt, davon habe er nie gehört.
 > 주(州) 행정청의 6개월 기한 허가인데 도장과 서명이 있어. 폴란드 연락장교와 얘기했는데 그는 처음 들었다고 해.
 
+**HANNA:** Hast du die Genehmigung fotografiert? Ich möchte die Unterschrift mit Vergleichsstücken abgleichen lassen.
+> 허가서를 사진으로 찍었어? 서명을 비교 자료와 대조시키고 싶어.
+
+**ROTH:** Ja, mit Datum auf dem Bild. Ich schicke es dir über die gesicherte Leitung, nicht per Messenger.
+> 응, 날짜가 보이게 찍었어. 메신저 말고 보안 회선으로 보내 줄게.
+
 **HANNA:** Dann ist die Genehmigung entweder echt und nicht weitergegeben worden, oder sie ist gefälscht. Beides wäre verheerend.
 > 그럼 허가가 진짜인데 전달되지 않았거나 위조거나 둘 중 하나네. 어느 쪽이든 치명적이야.
 
@@ -191,6 +221,12 @@
 
 **ROTH:** Ein gewöhnliches Mobilfunkmodul mit einer Zusatzfunktion: Es kann Warnmeldungen über das Handynetz im Umkreis von fünf Kilometern auslösen. Als „Testlauf für Warnsysteme“ ist das in den Unterlagen aufgeführt.
 > 일반 이동통신 모듈인데 추가 기능이 있어. 반경 5킬로미터 안의 휴대전화망으로 경보 메시지를 보낼 수 있어. 서류에는 "경보 체계 시험 가동"이라고 적혀 있어.
+
+**HANNA:** Wer würde so eine Meldung bekommen, wenn sie ausgelöst wird?
+> 그 경보가 발동되면 누가 그걸 받게 돼?
+
+**ROTH:** Mehrere Dörfer und die Grenzübergänge. Alle bekämen dieselbe Meldung gleichzeitig auf ihr Handy.
+> 여러 마을과 국경 검문소들이야. 모두가 같은 메시지를 동시에 휴대전화로 받게 돼.
 
 **HANNA:** Dann sind es nicht nur Sensoren, sondern ein Sender, der Panik verbreiten kann. Wann ist der nächste Testlauf?
 > 그럼 센서가 아니라 공황을 퍼뜨릴 수 있는 송신기네. 다음 시험 가동은 언제야?
@@ -233,6 +269,12 @@
 **FALK:** Sie erhalten sie heute Abend per Kurier an die Botschaft und per gesicherter Verbindung. Die Frist läuft bis morgen, zwölf Uhr, Ankunft in Berlin.
 > 오늘 저녁 대사관으로 급사를 통해, 그리고 보안 회선으로 받으실 겁니다. 기한은 내일 열두 시까지 베를린 도착입니다.
 
+**HANNA:** Ich bitte darum, dass die Anordnung auch den Grund der Eile nennt. Bisher habe ich als Begründung nur Zeitungsberichte gehört.
+> 명령서에 서두르는 이유도 명시해 주시기 바랍니다. 지금까지 제가 들은 근거는 신문 보도뿐입니다.
+
+**FALK:** Die Anordnung nennt die Gründe, soweit ich sie nennen darf. Lesen Sie sie heute Abend sorgfältig.
+> 명령서에는 제가 밝힐 수 있는 범위에서 이유가 적혀 있습니다. 오늘 저녁 꼼꼼히 읽으십시오.
+
 **HANNA:** Dann darf ich noch Folgendes mitteilen, damit es aktenkundig ist: Ich habe heute Hinweise auf einen geplanten Testlauf eines Warnsystems im Grenzbereich, und es besteht die Gefahr einer Fehlauslösung.
 > 그렇다면 기록에 남도록 다음을 알려 드립니다. 오늘 국경 지역에서 경보 체계 시험 가동이 계획되어 있다는 단서를 얻었고 오작동 위험이 있습니다.
 
@@ -267,6 +309,12 @@
 
 **MARTA:** Auch die Zahlungen an Nordlicht sind belegt. Verdacht bleibt die Frage, wofür Nordlicht das Geld erhalten hat. „Krisenkommunikation“ kann alles sein, von einer harmlosen Beratung bis zu einer Fälschungsfabrik.
 > 노르트리히트로의 이체도 입증돼. 의심으로 남는 건 노르트리히트가 그 돈을 무엇의 대가로 받았느냐야. "위기 커뮤니케이션"은 무해한 자문부터 위조 공장까지 뭐든 될 수 있어.
+
+**HANNA:** Dann schreibe ich im Bericht klar: belegt, wahrscheinlich, unbewiesen. Falk soll nicht sagen können, ich hätte Vermutungen als Tatsachen verkauft.
+> 그럼 보고서에 입증됨, 개연성 있음, 미입증을 분명히 적을게. 내가 추측을 사실처럼 팔았다고 팔크가 말하지 못하게.
+
+**MARTA:** Gute Idee. Drei Spalten, eine pro Stufe, und bei jedem Eintrag die Quelle.
+> 좋은 생각이야. 단계별로 세 칸, 그리고 항목마다 출처를.
 
 **HANNA:** Und die Kanzlei in Berlin? Hast du den Namen der Kanzlei, nicht nur das Aktenzeichen?
 > 베를린 로펌은? 사건 번호만이 아니라 로펌 이름도 알아?

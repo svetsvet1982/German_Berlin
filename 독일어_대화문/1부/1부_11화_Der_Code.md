@@ -38,6 +38,12 @@
 **YUSUF:** Hier, ich habe sie schon auf die große Tafel gelegt. Es gibt in jeder Zeile drei Spalten, und das Schema bleibt auf allen sieben Seiten dasselbe.
 > 여기, 벌써 큰 화이트보드에 올려놨어. 모든 줄에 열이 세 개고, 일곱 장 전부 같은 형식이야.
 
+**HANNA:** Gut, dann gehen wir Spalte für Spalte vor und halten jede Auffälligkeit sofort fest, damit wir später nichts rekonstruieren müssen.
+> 좋아, 그럼 열마다 차례로 보면서 눈에 띄는 점은 바로바로 적어 두자. 나중에 뭔가를 복원해야 하는 일이 없게.
+
+**YUSUF:** Einverstanden, ich führe das Protokoll mit Uhrzeit, das hat sich bei Albers schon bewährt.
+> 동의해. 시간까지 적어서 기록을 쓸게. 알버스 쪽에서 이미 효과가 입증된 방식이니까.
+
 **HANNA:** Ich lese vor, du schreibst mit. Spalte eins hat vier Ziffern, einen Schrägstrich und zwei Ziffern. Das ist die Form der Aktennummern im Archiv.
 > 내가 읽을 테니 네가 받아 적어. 첫 번째 열은 네 자리 숫자, 사선, 두 자리 숫자야. 보관소 문서 번호의 형식이지.
 
@@ -146,6 +152,9 @@
 **YUSUF:** Ganz genau. Dasselbe Klartext-Zeichen wird je nach Position mit einem anderen Wert verschlüsselt. Das klassische Beispiel ist die Vigenère-Chiffre, bei der ein Schlüsselwort wiederholt über den Text gelegt wird.
 > 정확해. 같은 평문 글자가 위치에 따라 다른 값으로 암호화돼. 고전적인 예가 비즈네르 암호인데, 키워드를 평문 위에 되풀이해서 겹쳐.
 
+**HANNA:** Dann hilft uns die Buchstabenstatistik allein nicht weiter. Wir müssen erst die Länge des Schlüssels herausfinden, bevor wir irgendetwas lesen können.
+> 그럼 글자 통계만으로는 더 나아갈 수 없네. 뭐든 읽기 전에 먼저 열쇠의 길이부터 알아내야 해.
+
 **HANNA:** Dann brauchen wir ein Schlüsselwort. Wie viele Buchstaben könnte es haben?
 > 그럼 키워드가 필요하네. 몇 글자쯤 될까?
 
@@ -192,6 +201,12 @@
 
 **HANNA:** Wir halten das als Hinweis fest, nicht als Beweis. Falk kann die Losung genauso von jemand anderem haben, und wir wissen nicht, wer sie sonst noch kennt.
 > 증거가 아니라 단서로 적어 두자. 팔크도 다른 누군가에게서 그 암구호를 받았을 수 있고, 그 밖에 누가 아는지 우리는 모르니까.
+
+**YUSUF:** Ich markiere den Eintrag in der Tabelle mit einem eigenen Vermerk, damit ihn später niemand für gesichert hält.
+> 표에서 그 항목에 별도 표시를 해 둘게. 나중에 누가 그걸 확정된 사실로 여기지 않도록.
+
+**HANNA:** Gut. Wenn Konrad das liest, soll er sofort sehen, was belegt ist und was nur eine Vermutung bleibt.
+> 좋아. 콘라트가 읽을 때 무엇이 입증됐고 무엇이 아직 추측인지 한눈에 알 수 있어야 하니까.
 
 **YUSUF:** Einverstanden, das schreibe ich getrennt auf. Hast du übrigens bemerkt, dass der Druck der Schlüsselzeile überall genau gleich lang ist? Das spricht für ein automatisches Verfahren.
 > 동의해, 따로 적어 둘게. 참, 키 줄의 인쇄 길이가 어디나 정확히 같다는 거 눈치챘어? 자동화된 방식이라는 얘기야.
@@ -295,6 +310,12 @@
 **RENATE:** Rechne etwa sechs mittelgroße, dann bleibt noch ein bisschen für morgen. Den Lauch schneidest du in feine Ringe und die Zwiebel in kleine Würfel.
 > 중간 크기로 여섯 개쯤 잡아라, 그럼 내일 먹을 것도 조금 남아. 리크는 가는 링으로 썰고 양파는 작게 깍둑썰기하고.
 
+**HANNA:** Sechs Kartoffeln für zwei Personen? Mama, wir werden bis morgen Suppe essen.
+> 두 사람에 감자 여섯 개요? 엄마, 우린 내일까지 수프를 먹겠네요.
+
+**RENATE:** Das ist ja der Sinn der Sache. Aufgewärmt schmeckt sie am zweiten Tag sogar besser.
+> 그게 바로 요점이지. 데워 먹으면 둘째 날에 오히려 더 맛있단다.
+
 **HANNA:** In Ordnung. Soll ich die Zwiebel zuerst anbraten, oder gebe ich alles zusammen in den Topf?
 > 알겠어요. 양파를 먼저 볶을까요, 아니면 한꺼번에 냄비에 넣을까요?
 
@@ -391,6 +412,12 @@
 
 **HANNA:** Hundertvierzig von hundertdreiundvierzig. Das ist eine saubere Übereinstimmung, damit ist die Echtheit des Inhalts sehr wahrscheinlich.
 > 백사십삼 중 백사십 개라니, 깔끔한 일치야. 내용의 진짜일 가능성이 아주 높아졌어.
+
+**YUSUF:** Ja, und ich habe die Abgleichtabelle zweimal von Hand nachgezählt, weil ich meinem Skript an einem Montag nicht traue.
+> 응, 대조표를 손으로 두 번 다시 세어 봤어. 월요일에는 내 스크립트를 못 믿겠거든.
+
+**HANNA:** Sehr vernünftig. Eine Zahl, auf die wir uns bei Konrad berufen, muss auch ein Skeptiker nachrechnen können.
+> 아주 현명해. 콘라트 앞에서 우리가 근거로 삼을 숫자는 회의적인 사람도 다시 계산해 볼 수 있어야 하니까.
 
 **YUSUF:** Zwei von den restlichen drei Nummern sind in den Findbüchern vorhanden, aber ihre Akten sind seit Jahren als vernichtet vermerkt. Das ist üblich, dazu liegt sogar ein Vernichtungsprotokoll im Archiv.
 > 나머지 셋 중 두 개 번호는 수색 목록에는 있지만 해당 문서가 수년 전에 폐기된 것으로 기재돼 있어. 흔한 일이고, 보관소에 폐기 조서까지 있어.

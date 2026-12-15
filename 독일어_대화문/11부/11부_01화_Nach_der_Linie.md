@@ -47,6 +47,12 @@
 **WENDT:** Ab heute Mittag werden Ihre Zugangsberechtigungen auf die Stufe »eingeschränkt« gesetzt. Sie bleiben dienstfähig und beziehen Ihre Bezüge weiter, arbeiten aber vorerst nur in Abstimmung mit mir.
 > 오늘 정오부터 출입 권한이 '제한' 단계로 조정됩니다. 근무는 계속 가능하고 급여도 그대로 받지만, 당분간 저와 협의해서만 일하게 됩니다.
 
+**HANNA:** Und wer entscheidet, was »in Abstimmung mit Ihnen« heißt? Ich möchte nicht jede Kleinigkeit einzeln anfragen müssen.
+> '귀하와 협의해서'가 무슨 뜻인지는 누가 정합니까? 사소한 일마다 하나하나 문의하고 싶지는 않습니다.
+
+**WENDT:** Alles, was mit dem Verfahren zu tun hat, läuft über mich. Reine Routineaufgaben dürfen Sie weiterhin selbst erledigen.
+> 절차와 관련된 일은 전부 저를 거칩니다. 순수한 일상 업무는 계속 직접 처리하셔도 됩니다.
+
 **HANNA:** Mit anderen Worten: Ich bin nicht suspendiert, darf aber auch nichts tun. Das ist elegant formuliert.
 > 다시 말해 정직은 아니지만 아무것도 할 수 없다는 거군요. 우아하게 표현하셨네요.
 
@@ -88,6 +94,12 @@
 **YUSUF:** Die Truppenbewegungen an der Grenze sind zurückgefahren, die Lage ist stabil, und im Lagezentrum trinken sie zum ersten Mal seit einer Woche wieder Tee statt Energydrinks. Die Medien sprechen von einer »diplomatischen Entspannung«. Niemand weiß, wie knapp das war.
 > 국경의 병력 이동은 줄었고 상황은 안정됐어. 상황실에서도 일주일 만에 처음으로 에너지 드링크 대신 차를 마셔. 언론은 '외교적 긴장 완화'라고 하는데, 얼마나 아슬아슬했는지는 아무도 몰라.
 
+**HANNA:** Und im Lagezentrum weiß man nicht, wem man das verdankt?
+> 상황실에서는 이게 누구 덕분인지 모르나?
+
+**YUSUF:** Man weiß es, aber man sagt es nicht laut. Dankbarkeit ist im Dienst eine Privatangelegenheit.
+> 알아, 하지만 소리 내어 말하진 않아. 이 조직에서 고마움은 사적인 일이거든.
+
 **HANNA:** Und das soll auch so bleiben. Sonst fragt noch jemand, warum es einen Verdacht gab und wer ihn ausgeräumt hat.
 > 그리고 그대로 가야 해. 안 그러면 누가 의심을 했고 누가 그걸 풀었는지 묻는 사람이 생길 테니까.
 
@@ -119,6 +131,12 @@
 
 **JUDITH:** Ja. Der Haftbefehl gegen ihn ist gestern Abend vom Ermittlungsrichter bestätigt worden, Haftgrund ist Verdunkelungsgefahr. Er sitzt in Untersuchungshaft in Moabit. Ich wollte dir das nicht am Telefon sagen.
 > 응. 그에 대한 구속영장은 어젯밤 수사판사가 확정했어, 구속 사유는 증거인멸 우려야. 모아비트에서 미결 구금 중이고. 전화로 말하고 싶진 않았어.
+
+**HANNA:** Wie lange kann er in Untersuchungshaft bleiben, bevor Anklage erhoben wird?
+> 기소되기 전까지 미결 구금은 얼마나 갈 수 있어?
+
+**JUDITH:** Der Haftrichter überprüft das regelmäßig, und nach sechs Monaten gibt es eine besondere Prüfung. Wir haben also Zeit, aber keine, die wir verschwenden dürfen.
+> 구속 판사가 정기적으로 심사하고 6개월이 지나면 특별 심사가 있어. 시간은 있지만 낭비할 수 있는 시간은 아니야.
 
 **HANNA:** Verdunkelungsgefahr. Also glaubt der Richter, dass er Beweise beiseiteschaffen würde, wenn man ihn laufen ließe.
 > 증거인멸 우려라. 그러니까 풀어 주면 증거를 치울 거라고 판사가 본다는 거네.
@@ -182,6 +200,12 @@
 **HANNA:** Ja. Ich habe den Stick um 22 Uhr 40 in einen Beweismittelbeutel gelegt, die Siegelnummer notiert, und Herr Lenk hat mit mir gemeinsam unterschrieben. Die Nummer auf dem Siegel lautet 0 4 8 8 1 2.
 > 네. 22시 40분에 USB를 증거물 봉투에 넣고 봉인 번호를 기록했으며, 렌크 씨가 저와 함께 서명했습니다. 봉인 번호는 048812입니다.
 
+**JUDITH:** Wie haben Sie die Siegelnummer festgehalten, nur im Protokoll oder auch auf dem Beutel?
+> 봉인 번호는 어떻게 기록하셨습니까, 조서에만 하셨나요, 봉투에도 하셨나요?
+
+**HANNA:** Auf beidem, im Protokoll und mit Filzstift auf dem Beutel neben dem Siegel. Außerdem habe ich die Nummer fotografiert.
+> 둘 다요. 조서에 적었고 봉투의 봉인 옆에는 펠트펜으로 적었습니다. 번호는 사진으로도 찍어 두었고요.
+
 **JUDITH:** Dann prüfe ich das Siegel. Es ist unversehrt, die Nummer stimmt mit Ihrer Angabe überein. Ich notiere im Übergabeprotokoll: Siegel intakt, 0 4 8 8 1 2, Übergabe um 14 Uhr 12.
 > 그럼 봉인을 확인하겠습니다. 훼손되지 않았고 번호도 말씀하신 것과 일치합니다. 인계 확인서에 기록하겠습니다. 봉인 온전, 048812, 인계 시각 14시 12분.
 
@@ -209,6 +233,12 @@
 **JUDITH:** Viertens und letztens: eine Liste mit Namen und Daten, handgeschrieben auf drei Blättern. Ich lege jedes Blatt in eine eigene Hülle und nummeriere sie. Bitte unterschreiben Sie hier, Herr Lenk, und Sie ebenfalls, Frau Becker, als Zeugin der Übergabe.
 > 넷째이자 마지막으로, 이름과 날짜가 적힌 손글씨 목록 세 장입니다. 각 장을 별도 비닐에 넣고 번호를 매기겠습니다. 렌크 씨, 여기에 서명해 주세요. 베커 씨도 인계 증인으로서 서명해 주십시오.
 
+**LENK:** Soll ich jedes Blatt einzeln abzeichnen, oder genügt eine Unterschrift am Ende?
+> 장마다 따로 서명할까요, 아니면 끝에 한 번만 하면 되나요?
+
+**JUDITH:** Jedes Blatt einzeln, mit Datum, und die Hülle bekommt die Nummer. So lässt sich später beweisen, dass nichts vertauscht wurde.
+> 장마다 따로 날짜를 넣어 서명해 주세요. 비닐에는 번호를 붙입니다. 그래야 나중에 아무것도 바뀌지 않았다는 걸 증명할 수 있습니다.
+
 **HANNA:** Unterschrieben. Ich notiere für mich auch die Uhrzeit, 14 Uhr 31, nur zur Sicherheit.
 > 서명했습니다. 만일을 위해 저도 시각을 따로 적어 두겠습니다, 14시 31분.
 
@@ -225,6 +255,12 @@
 
 **RENATE:** Mir ist heute Morgen schwindelig geworden, als ich vom Bücken aufstand. Nichts Schlimmes, ich habe mich gleich hingesetzt. Aber meine Tabletten sind seit gestern zu Ende, und mein Hausarzt ist erst nächste Woche wieder da.
 > 오늘 아침 허리를 숙였다가 일어나는데 어지러웠단다. 큰일은 아니고 바로 앉았어. 그런데 약이 어제부로 떨어졌고 주치의는 다음 주에나 돌아와.
+
+**HANNA:** Ist dir seitdem noch einmal schwindelig geworden?
+> 그 뒤로 또 어지러웠어요?
+
+**RENATE:** Nur ein bisschen, als ich die Treppe hochgegangen bin. Deshalb habe ich mich lieber gleich auf das Sofa gesetzt.
+> 계단을 올라올 때 살짝요. 그래서 바로 소파에 앉는 게 낫겠다 싶었단다.
 
 **HANNA:** Mama, das ist nicht nichts. Du nimmst doch dein Mittel gegen den Blutdruck, und wenn das fehlt, wird es schnell gefährlich. Warum hast du nicht angerufen?
 > 엄마, 그건 아무것도 아닌 게 아니에요. 혈압약 드시잖아요, 그게 없으면 금방 위험해질 수 있어요. 왜 전화 안 했어요?
@@ -246,6 +282,12 @@
 
 **HANNA:** Ich weiß, Mama. Mir geht es nicht anders. Ich lasse es mir nicht von einem Haftbefehl erklären, sondern von den Akten. Aber es tut trotzdem weh.
 > 알아요, 엄마. 저도 마찬가지예요. 영장이 아니라 기록으로 이해하려고 해요. 그래도 아픈 건 아프네요.
+
+**RENATE:** Der Schmerz zeigt nur, dass dir etwas an ihm lag. Das ist kein Fehler, Kind.
+> 아픈 건 네가 그에게 마음을 두었다는 증거일 뿐이야. 그건 잘못이 아니란다, 얘야.
+
+**HANNA:** Vielleicht. Aber ich muss lernen, Gefühl und Arbeit auseinanderzuhalten, sonst kann ich bald niemandem mehr trauen.
+> 그럴지도 몰라요. 하지만 감정과 일을 구분하는 법을 배워야 해요. 안 그러면 곧 아무도 믿지 못하게 될 테니까요.
 
 **RENATE:** Du bist mir ähnlicher, als du glaubst. Ich habe auch jahrelang Akten für die Wahrheit gehalten. Dabei ist eine Akte nur das, was jemand in sie hineingeschrieben hat.
 > 넌 네 생각보다 나를 닮았어. 나도 몇 년이나 기록을 진실로 여겼지. 하지만 서류란 누군가가 거기에 써 넣은 것일 뿐이란다.

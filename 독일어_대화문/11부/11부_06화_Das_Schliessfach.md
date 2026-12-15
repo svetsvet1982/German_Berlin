@@ -80,6 +80,12 @@
 **SCHLOSSER:** Etwa zwanzig Minuten. Ich bohre von vorn in einen Bereich, in dem nichts liegt, deshalb ist die Gefahr gering. Staub und Metallspäne fange ich mit einer Folie ab, und ich bitte alle, sich einen halben Meter zurückzustellen.
 > 20분쯤 걸려요. 안에 아무것도 없는 구역으로 앞에서 천공하니 위험은 적어요. 먼지와 금속 부스러기는 비닐로 받을 테니 모두 50센티미터 뒤로 서 주세요.
 
+**KELLER:** Gut. Bitte sagen Sie uns vorher, wann der Bohrer ansetzt, damit die Kamera den Moment aufnimmt.
+> 좋아요. 드릴이 닿기 전에 미리 알려 주세요, 카메라가 그 순간을 촬영할 수 있게요.
+
+**SCHLOSSER:** Mache ich. Ich zähle laut bis drei und fange dann an, dann kann die Polizistin alles filmen.
+> 그렇게 하겠습니다. 큰 소리로 셋까지 센 다음 시작할 테니, 경찰관이 전부 촬영하실 수 있습니다.
+
 **JUDITH:** Bevor Sie anfangen, Frau Keller: Dürfen wir einen Blick auf das Protokoll werfen? Ich möchte sehen, dass jeder Schritt festgehalten ist, damit uns später keiner vorwerfen kann, wir hätten etwas hinein- oder herausgenommen.
 > 시작하기 전에 켈러 검사님, 조서를 한번 봐도 될까요? 나중에 우리가 뭔가 넣거나 빼냈다고 누구도 비난하지 못하도록 모든 단계가 기록됐는지 보고 싶어요.
 
@@ -160,6 +166,12 @@
 **KELLER:** Die Kriminaltechnik hat zwei unabhängige Verfahren benutzt: die Verdunstung des Lösungsmittels in der Tinte und eine spektroskopische Analyse der Pigmente. Beide Verfahren stimmen überein, das Alter der Tinte liegt bei höchstens fünfzehn bis zwanzig Jahren.
 > 과학수사팀은 두 가지 독립적 방법을 썼어요, 잉크 용매의 증발 측정과 안료의 분광 분석이에요. 두 방법이 일치하고 잉크의 연령은 길어야 15~20년입니다.
 
+**JUDITH:** Zwei unabhängige Verfahren, das ist gut. Werden beide im Gutachten ausdrücklich beschrieben, damit die Verteidigung nicht von einem Einzelergebnis sprechen kann?
+> 독립된 두 가지 방법이라니 좋네요. 변호인 측이 단일 결과라고 말하지 못하도록 감정서에 둘 다 명시적으로 기술되나요?
+
+**KELLER:** Ja, beide Verfahren stehen mit Methode und Ergebnis im Gutachten, und jedes ist für sich unterschrieben.
+> 네, 두 방법 모두 방법과 결과가 감정서에 들어 있고, 각각 따로 서명돼 있어요.
+
 **JUDITH:** Danke. Das heißt: Wir haben keine Originalunterlagen, sondern Abzüge und Kopien, die jemand lange nach der Wende angefertigt und hier versteckt hat. Das passt zu einer Absicht, nämlich Beweise zu sichern oder Druckmittel zu bunkern.
 > 감사합니다. 그러니까 원본이 아니라 통일 한참 뒤에 누군가 만들어 여기에 숨긴 인화본과 사본이라는 거죠. 증거를 확보하거나 압박 수단을 쟁여 두려는 의도와 맞아요.
 
@@ -203,6 +215,12 @@
 
 **JUDITH:** Ja, mit Karte, und ich hätte gern eine Quittung mit Datum, Uhrzeit und Namen der Filiale. Dann bin ich für das Aktenverzeichnis auf der sicheren Seite.
 > 네, 카드로 할게요. 날짜, 시각, 지점 이름이 있는 영수증도 부탁해요. 그래야 기록부에 안전하게 남길 수 있어요.
+
+**POSTBEAMTIN:** Dann stecken Sie bitte die Karte ein und geben die PIN ein, die Quittung drucke ich Ihnen gleich aus.
+> 그럼 카드를 꽂고 PIN을 입력해 주세요, 영수증은 바로 출력해 드릴게요.
+
+**JUDITH:** Danke. Und kleben Sie bitte den Aufkleber mit der Sendungsnummer gut sichtbar auf das Paket.
+> 고맙습니다. 그리고 발송 번호가 적힌 스티커를 소포에 잘 보이게 붙여 주세요.
 
 **POSTBEAMTIN:** Alles erledigt. Hier ist Ihr Beleg mit der Sendungsnummer. Sie können die Sendung online verfolgen, und wenn der Empfänger unterschreibt, bekommen Sie eine Nachricht.
 > 다 됐어요. 운송장 번호가 있는 영수증입니다. 온라인으로 추적할 수 있고 수취인이 서명하면 알림이 와요.
@@ -271,6 +289,12 @@
 **GEPÄCK:** Sie stellen das Gepäck hinein, wählen am Display eine vierstellige Zahl und bezahlen. Der Automat druckt Ihnen eine Quittung mit einem Strichcode. Wenn Sie den Code vergessen, scannen Sie den Strichcode, und das Fach öffnet sich.
 > 짐을 넣고 화면에서 네 자리 숫자를 고른 뒤 결제하세요. 기계가 바코드가 있는 영수증을 인쇄해 주고, 비밀번호를 잊으면 바코드를 스캔하면 보관함이 열립니다.
 
+**HANNA:** Muss ich das Fach für den ganzen Tag im Voraus bezahlen, oder erst beim Abholen?
+> 보관함 요금을 하루치 미리 내야 하나요, 아니면 찾을 때 내나요?
+
+**GEPÄCK:** Beim Einstellen zahlen Sie den ersten Tag. Falls es länger dauert, bezahlen Sie am Automaten beim Öffnen den Rest.
+> 맡길 때 첫날 요금을 내세요. 더 오래 걸리면 열 때 기계에서 나머지를 내시면 됩니다.
+
 **HANNA:** Das ist beruhigend. Und wie lange darf das Gepäck bleiben, falls mein Zug Verspätung hat?
 > 안심이 되네요. 열차가 지연되면 짐을 얼마나 오래 둘 수 있나요?
 
@@ -311,6 +335,12 @@
 
 **KELLER:** Die Aufnahmen werden dreißig Tage gespeichert, also gibt es sie noch. Ich habe die Berner Kollegen gebeten, sie zu sichern, und ich schicke dir und Judith ein Standbild, sobald ich eines habe.
 > 녹화는 30일 저장되니 아직 있어. 베른 동료들에게 보전을 부탁했고 화면이 확보되면 너와 유디트에게 정지 화면을 보낼게.
+
+**HANNA:** Dreißig Tage, dann haben wir noch etwas Zeit. Aber wann wissen wir, ob darauf wirklich jemand zu erkennen ist?
+> 30일이면 아직 시간이 좀 있네. 그런데 거기서 정말 누군가를 알아볼 수 있는지는 언제 알 수 있어?
+
+**KELLER:** Das weiß ich erst, wenn die Berner Kollegen die Aufnahmen gesichtet haben. Sobald ich etwas habe, rufe ich dich an.
+> 베른 동료들이 영상을 확인해 봐야 알 수 있어. 뭔가 나오면 바로 전화할게.
 
 **HANNA:** Danke. Und wegen der Kopien: Ich weiß, dass ich noch nichts sagen soll. Aber falls es eine Absicht gab, die Dokumente in meine Nähe zu rücken, dann hat sie funktioniert. Ich denke seit gestern an nichts anderes.
 > 고마워. 그리고 사본 건은, 아직 말하면 안 된다는 건 알아. 하지만 서류를 내 가까이에 놓으려는 의도가 있었다면 성공했어. 어제부터 다른 생각을 못 하고 있어.
@@ -355,6 +385,12 @@
 
 **JUDITH:** Vielleicht ist das die Aufgabe: nicht alles zu verstehen, aber alles zu lesen. Und dann entscheiden, wie man damit umgeht. Du musst nicht heute Abend entscheiden.
 > 어쩌면 그게 과제일 거예요, 전부 이해하는 게 아니라 전부 읽는 것. 그다음에 어떻게 다룰지 정하는 거고요. 오늘 저녁에 결정할 필요는 없어요.
+
+**HANNA:** Alles lesen, ohne alles zu verstehen. Ich versuche, mir das zu merken. Und wie schaffst du es, abends abzuschalten?
+> 다 이해하지 못해도 전부 읽는 것. 기억해 두려고 해. 그런데 넌 저녁에 어떻게 머리를 식혀?
+
+**JUDITH:** Ich gehe spazieren, auch bei schlechtem Wetter. Draußen sortieren sich die Gedanken von selbst, und die Akten bleiben im Büro.
+> 산책해, 날씨가 나빠도. 밖에 나가면 생각이 저절로 정리되고, 서류는 사무실에 남아 있어.
 
 **KELLNER:** So, hier ist Ihre Gerstensuppe, und für Sie der Egli. Guten Appetit. Wenn Sie noch einen Wunsch haben, rufen Sie mich einfach.
 > 자, 보리 수프 나왔고 이쪽은 민물농어입니다. 맛있게 드세요. 더 필요한 게 있으면 그냥 불러 주세요.

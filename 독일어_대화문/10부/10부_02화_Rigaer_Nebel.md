@@ -46,6 +46,12 @@
 **HANNA:** Das ist sinnvoll. Ich bitte Sie nur darum, den Raum bis dahin nicht neu zu vergeben. Ich möchte nicht, dass sich jemand an meinen Schlüsselkarten zu schaffen macht.
 > 합리적입니다. 그때까지 그 방을 다른 손님에게 주지 않기만 부탁드려요. 누가 제 카드키를 건드리는 건 원치 않습니다.
 
+**DIREKTORIN:** Verstehe ich gut. Ich habe meinem Team gesagt, dass außer dem Schichtleiter niemand an Ihre Zimmerliste darf, und jede Änderung wird mit Uhrzeit und Namen notiert.
+> 이해합니다. 팀에게 교대 책임자 외에는 아무도 손님의 객실 목록에 손대지 못하게 하라고 했고, 모든 변경은 시각과 이름과 함께 기록됩니다.
+
+**HANNA:** Das ist mir wichtig, denn nach der Sache mit dem Besucherprotokoll möchte ich jeden Schritt später nachvollziehen können.
+> 저에게는 중요한 일입니다. 방문자 기록 건이 있었으니 나중에 모든 단계를 추적할 수 있었으면 합니다.
+
 **DIREKTORIN:** Das ist selbstverständlich. Ihre Karte wird heute Nachmittag zusätzlich neu codiert, und am Empfang wird ein Kollege den Zugang zu Ihrem Stockwerk protokollieren.
 > 물론입니다. 카드는 오늘 오후에 새로 설정할 거고, 프런트의 직원이 손님이 계신 층의 출입을 기록할 겁니다.
 
@@ -74,6 +80,12 @@
 
 **HANNA:** Gern, ein kleines Stück. Hm, das schmeckt kräftig und leicht süß. Ist das das berühmte dunkle Roggenbrot, von dem alle schwärmen?
 > 좋아요, 작은 조각으로요. 음, 진하고 약간 달콤하네요. 다들 칭찬하는 그 유명한 호밀 흑빵인가요?
+
+**VERKÄUFERIN:** Der Kümmel ist das Geheimnis, aber ich verrate nicht, wie viel davon in den Teig kommt. Das weiß in der Familie nur meine Mutter.
+> 캐러웨이가 비결인데, 반죽에 얼마나 넣는지는 안 알려 드려요. 가족 중에는 우리 어머니만 아세요.
+
+**HANNA:** Dann behalte ich das Geheimnis lieber für mich. Zu Hause kaufe ich mein Brot meistens hastig am Bahnhof, das hier ist eine ganz andere Welt.
+> 그럼 그 비밀은 저도 지켜 드릴게요. 집에서는 빵을 대개 서둘러 역에서 사는데, 이건 완전히 다른 세상이네요.
 
 **VERKÄUFERIN:** Genau, aber das hier ist unser Kürbisbrot, mit gerösteten Kernen. Es ist weicher als das klassische Roggenbrot und passt gut zu Käse oder zu Fisch. Möchten Sie einen halben Laib?
 > 맞아요, 그런데 이건 호박빵이에요, 볶은 씨앗이 들어갔고요. 전통 호밀빵보다 부드럽고 치즈나 생선이랑 잘 어울려요. 반 덩이 드릴까요?
@@ -145,6 +157,12 @@
 
 **HANNA:** Das nehme ich ernst. Meine Aufgabe ist es zuzuhören und im Zweifel Informationen zu vermitteln, nicht Anweisungen zu geben.
 > 진지하게 받아들이겠습니다. 제 임무는 듣는 것이고, 필요하면 정보를 전달하는 것이지 지시를 내리는 게 아닙니다.
+
+**KALNIŅA:** Das schätze ich. Zuhören ist in unserem Geschäft seltener, als man glaubt, und viele Gäste sind schneller beim Ratschlag als beim Verstehen.
+> 그 점을 높이 평가합니다. 우리 업계에서는 경청이 생각보다 드물고, 많은 손님이 이해하기보다 조언이 앞섭니다.
+
+**HANNA:** Dann hoffe ich, dass ich Sie nicht enttäusche. Ich übe das Zuhören täglich, auch wenn es mir an manchen Tagen schwerfällt.
+> 그럼 실망시키지 않기를 바랍니다. 저는 매일 경청을 연습하는데, 어떤 날은 쉽지 않아요.
 
 **KALNIŅA:** Gut. Dann zur Sache: In den letzten zwei Tagen kursiert in sozialen Netzwerken ein angeblicher Brief unseres Ministeriums. Er soll an Regionalverwaltungen gerichtet sein und die Umsiedlung russischsprachiger Familien ankündigen. Wir haben ihn nie verfasst.
 > 좋아요. 그럼 본론입니다. 최근 이틀 동안 소셜 네트워크에 우리 부처가 보냈다는 편지가 돌고 있어요. 지방 행정청 앞으로 러시아어 사용 가족의 이주를 예고하는 내용인데, 저희는 쓴 적이 없습니다.
@@ -316,6 +334,12 @@
 **KALNIŅA:** Beeindruckend, dass man aus einem Schatten so viel lesen kann. Gibt es weitere Hinweise?
 > 그림자에서 이렇게 많이 읽어낼 수 있다니 인상적이군요. 다른 단서도 있나요?
 
+**HANNA:** Der Schatten ist nur ein Hilfsmittel. Er verrät mir die ungefähre Himmelsrichtung, und dann vergleiche ich sie mit dem Sonnenstand zur angegebenen Uhrzeit.
+> 그림자는 보조 수단일 뿐입니다. 대략적인 방향을 알려 주고, 그걸 기재된 시각의 태양 위치와 비교하는 거죠.
+
+**ROTH:** Das heißt, man kann die Blickrichtung der Kamera eingrenzen, ohne selbst dort gewesen zu sein. Das spart im Ernstfall viele Stunden.
+> 즉 현장에 가 보지 않고도 카메라가 향한 방향을 좁힐 수 있다는 거군요. 실전에서는 몇 시간을 아끼겠네요.
+
 **HANNA:** Ja, hier links unten: ein Kiosk mit einem blauen Schild, auf dem ein Teil eines Wortes steht, vermutlich eine Zeitungsmarke. Und die Haltestellentafel zeigt die Linie vier und eine Fahrtrichtung. Die kann man mit dem Netzplan abgleichen.
 > 네, 여기 왼쪽 아래에 파란 간판이 달린 가판대가 있고 단어 일부가 보여요. 아마 신문 상표일 거예요. 그리고 정류장 표지판에는 4번 노선과 진행 방향이 나와 있어요. 노선도와 대조할 수 있죠.
 
@@ -419,6 +443,12 @@
 **DIREKTORIN:** Wie Sie wünschen. Wenn etwas ist, wählen Sie bitte die Null, dann bin ich selbst am Apparat.
 > 원하시는 대로 하세요. 무슨 일이 있으면 0번을 누르세요, 제가 직접 받겠습니다.
 
+**HANNA:** Ich merke mir die Null. Und bitte sagen Sie dem Nachtdienst, dass er mich auch um drei Uhr morgens wecken darf, wenn jemand nach mir fragt.
+> 0번 기억해 둘게요. 그리고 야간 근무자에게, 누가 저를 찾으면 새벽 세 시에도 깨워도 된다고 전해 주세요.
+
+**DIREKTORIN:** Ich gebe es weiter. Der Nachtdienst trägt jede Anfrage mit Uhrzeit in das Protokoll ein, das ist seit heute Nachmittag Vorschrift.
+> 전달하겠습니다. 야간 근무자는 모든 문의를 시각과 함께 기록부에 적습니다. 오늘 오후부터 의무 사항입니다.
+
 **HANNA:** Danke, das beruhigt mich. Gute Nacht, Frau Direktorin.
 > 감사합니다, 안심이 되네요. 안녕히 주무세요, 지배인님.
 
@@ -479,6 +509,12 @@
 
 **HANNA:** Vielleicht hat er es nicht bei Ihrem Lieferanten gekauft, sondern in einem Papiergroßhandel mit gleichem Hersteller. Das lässt sich an der Prägung am Rand sehen, aber das müssen wir im Labor bestätigen lassen.
 > 어쩌면 그쪽 공급업체가 아니라 같은 제조사의 지류 도매상에서 샀을 수도 있어요. 가장자리 엠보싱으로 알 수 있지만 실험실에서 확인해야 합니다.
+
+**KALNIŅA:** Dann brauchen wir also das Labor, um den Hersteller zu bestätigen, und bis dahin dürfen wir den Lieferanten nicht beschuldigen.
+> 그러면 제조사를 확인하려면 실험실이 필요하고, 그때까지는 납품업체를 의심해선 안 되겠군요.
+
+**HANNA:** Genau. Die Prägung zeigt es erst unter dem Mikroskop, bis dahin ist es nur eine Vermutung, und so nenne ich sie auch in meinem Vermerk.
+> 맞습니다. 엠보싱은 현미경으로 봐야 드러나고, 그때까지는 추측일 뿐이라 제 메모에도 그렇게 적겠습니다.
 
 **ROTH:** Und der Druck? Wirkt das auf Sie wie ein Tintenstrahl oder wie ein Laser?
 > 인쇄는 어때요? 잉크젯인가요, 레이저인가요?

@@ -111,6 +111,12 @@
 **BÄCKERIN:** Das macht zusammen elf Franken fünfzig. Wenn Sie hier essen, können Sie sich drüben ans Fenster setzen, der Platz ist gerade frei.
 > 합쳐서 11프랑 50입니다. 여기서 드실 거면 저쪽 창가 자리가 지금 비어 있어요.
 
+**HANNA:** Kann ich mit Karte zahlen, oder nehmen Sie hier nur Bargeld?
+> 카드로 계산해도 되나요, 아니면 현금만 받으세요?
+
+**BÄCKERIN:** Karte geht auch, halten Sie sie einfach an das Gerät. Das Gipfeli bringe ich Ihnen gleich ans Fenster.
+> 카드도 돼요, 그냥 단말기에 대세요. 기펠리는 바로 창가로 가져다 드릴게요.
+
 **HANNA:** Danke, dann setzen wir uns einen Moment. Es tut gut, nach dieser Nacht fünf Minuten lang etwas Normales zu tun. Wir haben uns den Kaffee verdient.
 > 고마워요, 그럼 잠깐 앉을게요. 이런 밤 뒤에 5분만이라도 평범한 일을 하니 좋네요. 이 커피는 우리가 받을 자격이 있어요.
 
@@ -125,6 +131,12 @@
 
 **HANNA:** Er hat Angst, und das ist ein gutes Zeichen. Wer nur Anweisungen ausführt, rechnet früh damit, dass er der Erste ist, der haften muss. Wenn Marlies ihm zeigt, dass sie das genauso sieht, könnte er reden.
 > 그는 겁을 먹었고 그건 좋은 신호예요. 지시를 수행했을 뿐인 사람은 자신이 제일 먼저 책임질 거라고 일찍 계산해요. 마를리스가 그녀도 같은 생각이라는 걸 보여 주면 그가 입을 열 수도 있어요.
+
+**JUDITH:** Woran erkennst du, dass er Angst hat? Er wirkte auf mich eher verschlossen als nervös.
+> 그가 겁먹었다는 걸 어떻게 알아? 내게는 초조하다기보다 입을 닫은 것처럼 보였는데.
+
+**HANNA:** An den Kleinigkeiten. Er hat dieselbe Formulierung dreimal wiederholt und ist bei der Frage nach der Anweisung jedes Mal ausgewichen.
+> 사소한 점들로. 같은 표현을 세 번 반복했고, 지시에 대한 질문에는 매번 피했어.
 
 **JUDITH:** Und wenn er einen Handel will, sollten wir ihn nicht überstürzt annehmen. Ein Zeuge, der aus Angst redet, erzählt manchmal nur das, was wir hören wollen.
 > 그리고 거래를 원한다면 서두르지 말아야 해요. 겁이 나서 말하는 증인은 가끔 우리가 듣고 싶어 하는 것만 말하거든요.
@@ -142,6 +154,12 @@
 
 **ZUMSTEG:** Ich kann es Ihnen schriftlich bestätigen. Zwischen sieben Uhr dreißig und sieben Uhr zweiunddreißig lief eine Überweisung über zweihundertvierzigtausend Franken, die ich gestoppt habe. Sie lag im Freigabeprozess und war noch nicht gebucht.
 > 서면으로 확인해 드릴 수 있어요. 7시 30분에서 32분 사이에 24만 프랑 송금이 진행 중이었고 제가 중지시켰습니다. 승인 절차에 있었고 아직 기장되지 않은 상태였어요.
+
+**KELLER:** Bitte nennen Sie in der Bestätigung die genaue Uhrzeit des Verfügungseingangs und den Namen des Mitarbeiters, der die Sperre ausgelöst hat.
+> 확인서에 결정문이 접수된 정확한 시각과 동결을 실행한 직원의 이름을 적어 주세요.
+
+**ZUMSTEG:** Selbstverständlich, beides steht im Systemprotokoll, und ich lege Ihnen einen Auszug bei.
+> 물론입니다, 둘 다 시스템 기록에 있고 발췌본을 첨부하겠습니다.
 
 **JUDITH:** Hätte die Überweisung ausgeführt werden können, wenn Sie später reagiert hätten? Es wäre gut zu wissen, wohin das Geld gehen sollte.
 > 더 늦게 대응했다면 그 송금이 실행될 수 있었나요? 그 돈이 어디로 가려던 것인지 알면 좋겠어요.
@@ -193,6 +211,12 @@
 **KANTINE:** Das lässt sich machen, ich nehme die Pilze heraus. Zahlen können Sie dort an der Kasse mit der Besucherkarte, die Sie am Empfang bekommen haben. Guten Appetit.
 > 가능해요, 버섯은 빼 드릴게요. 계산은 저쪽 계산대에서 접수처에서 받은 방문자 카드로 하세요. 맛있게 드세요.
 
+**JUDITH:** Kann ich die Besucherkarte nachher auch für den Kaffee benutzen?
+> 이 방문자 카드를 나중에 커피 뽑을 때도 쓸 수 있나요?
+
+**KANTINE:** Ja, an der Kaffeemaschine halten Sie die Karte einfach kurz vor das Lesegerät.
+> 네, 커피 머신에서는 카드를 잠깐 리더기 앞에 대시면 돼요.
+
 **JUDITH:** Man merkt, dass wir in einer Bank sind. Selbst die Kantine hat ein Zugangskontrollsystem. Ich habe mir sagen lassen, dass hier jeden Tag zweihundert Mitarbeiter essen.
 > 은행이라는 게 느껴지네요. 구내식당마저 출입 통제 시스템이 있어요. 매일 직원 200명이 여기서 먹는다고 들었어요.
 
@@ -221,6 +245,12 @@
 
 **YUSUF:** Ich habe alle elf Konten in einer Graphdatenbank zusammengeführt. Das sind über viertausend Transaktionen in sechs Jahren. Ich teile jetzt meinen Bildschirm, dann seht ihr die Karte der Zahlungsflüsse.
 > 11개 계좌를 전부 그래프 데이터베이스에 통합했어요. 6년 동안 거래가 4천 건이 넘어요. 이제 화면을 공유할게요, 자금 흐름 지도를 보실 수 있어요.
+
+**HANNA:** Über viertausend Transaktionen in sechs Jahren, das ist eine Menge. Wie lange hast du gebraucht, bis alles in der Datenbank war?
+> 6년 동안 4천 건이 넘는 거래라니 엄청나네. 전부 데이터베이스에 넣는 데 얼마나 걸렸어?
+
+**YUSUF:** Die halbe Nacht. Die Kontoauszüge kamen als PDF, ich musste sie erst in Tabellen umwandeln und dann von Hand auf Fehler prüfen.
+> 밤의 절반이요. 거래 내역이 PDF로 와서, 먼저 표로 변환하고 나서 손으로 오류를 확인해야 했어요.
 
 **JUDITH:** Ich sehe es. Das sieht aus wie ein Spinnennetz mit drei Zentren. Kannst du uns erklären, was die Farben bedeuten?
 > 보여요. 중심 셋이 있는 거미줄 같네요. 색이 무슨 뜻인지 설명해 줄래요?
@@ -325,6 +355,12 @@
 **KELLER:** Gut, weil unsere Begründung konkret ist. Der Richter wird wahrscheinlich in vierzehn Tagen entscheiden. Der Treuhänder hat zwar Beschwerde eingelegt, aber ich glaube nicht, dass sie durchkommt.
 > 좋다고 봅니다, 우리 근거가 구체적이니까요. 판사는 아마 2주 안에 결정할 거예요. 신탁 관리인이 이의를 제기했지만 받아들여질 것 같지 않아요.
 
+**JUDITH:** Und was passiert in den vierzehn Tagen mit den versiegelten Kartons? Bleiben sie bei der Polizei?
+> 그리고 그 14일 동안 봉인된 상자들은 어떻게 되나요? 경찰이 보관하나요?
+
+**KELLER:** Sie lagern in einem gesicherten Raum der Kantonspolizei, und jeder Zutritt wird protokolliert. Niemand geht allein hinein.
+> 주 경찰의 보안 구역에 보관되고, 출입은 전부 기록됩니다. 아무도 혼자 들어가지 않아요.
+
 **HANNA:** Frau Keller, ich möchte mich noch einmal für Ihre Arbeit bedanken. Sie haben uns mit der Sperrung, der Siegelung und der Sicherung der Videoaufnahmen in knapp einem Tag mehr gegeben als in anderen Ländern in einem Monat.
 > 켈러 검사님, 다시 한번 업무에 감사드려요. 동결, 봉인, 영상 보전을 하루도 안 돼 해 주셔서 다른 나라에서 한 달 걸릴 일보다 많은 것을 주셨어요.
 
@@ -418,6 +454,12 @@
 
 **JUDITH:** Das ist ein guter Zustand, um eine Nacht zu überstehen. Trink deinen Tee, und wenn du reden möchtest, klopf an die Wand, ich bin nebenan.
 > 밤을 넘기기에 좋은 상태예요. 차 마셔요, 얘기하고 싶으면 벽을 두드려요, 저는 옆방에 있어요.
+
+**HANNA:** Es hilft, dass jemand nebenan ist. Ich war lange gewohnt, solche Nächte allein durchzustehen.
+> 옆에 누가 있다는 게 도움이 돼. 이런 밤을 혼자 버티는 데 오랫동안 익숙해져 있었거든.
+
+**JUDITH:** Diesmal musst du es nicht allein tun. Und wenn du schlafen kannst, schlaf, die Karte läuft dir morgen nicht weg.
+> 이번에는 혼자 안 해도 돼. 그리고 잘 수 있으면 자, 그 카드는 내일 어디 도망가지 않으니까.
 
 **HANNA:** Danke, Judith. Für den Tee, für die Geduld, für das mit der Nachricht an meine Mutter. Ich schreibe ihr nicht, versprochen, und ich rufe sie erst an, wenn ich weiß, wonach ich fragen muss.
 > 고마워요, 유디트. 차도, 인내심도, 어머니께 메시지 보내지 말라는 말도요. 약속해요, 안 쓸게요, 무엇을 물어야 하는지 알기 전에는 전화하지 않을 거예요.

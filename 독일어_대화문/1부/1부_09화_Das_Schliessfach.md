@@ -51,6 +51,12 @@
 **JUDITH:** Eine Kollegin der Kantonspolizei Zürich sitzt unten in der Bäckerei und hält Funkkontakt. Sie greift nur ein, wenn die Verfügung gebrochen wird, ansonsten ist sie nicht sichtbar.
 > 취리히 주 경찰의 동료가 아래 빵집에 앉아서 무전을 유지해. 처분서가 위반될 때만 개입하고, 그 외에는 보이지 않아.
 
+**HANNA:** Hat sie eine Kopie der Verfügung bei sich? Falls sie eingreifen muss, sollte sie das sofort belegen können.
+> 그분은 처분서 사본을 갖고 있나요? 개입해야 한다면 그걸 바로 제시할 수 있어야 하니까요.
+
+**JUDITH:** Ja, sie hat eine beglaubigte Abschrift dabei. Und sie weiß, dass sie nur bei einem klaren Verstoß gegen die Verfügung handeln darf.
+> 네, 인증된 사본을 갖고 있어요. 그리고 처분서를 분명히 위반하는 경우에만 움직일 수 있다는 것도 알고 있고요.
+
 **HANNA:** Gut, dann bin ich wenigstens nicht die Einzige, die um diese Uhrzeit ihr Brötchen verteidigt. Hier kommt der Kaffee.
 > 좋아, 그럼 이 시간에 빵을 지키는 게 나 하나만은 아니네. 커피 나왔어.
 
@@ -204,6 +210,12 @@
 **HEIDI:** Ich habe mir die Lage gemerkt, die Ecken waren bündig. Die erste Kopie ist fertig, ich lege das Blatt zurück. Zweite Seite folgt, Moment, das Gerät rattert so laut.
 > 위치를 기억해 뒀어요. 모서리는 맞춰져 있었고요. 첫 복사가 끝났고 원본을 돌려놓을게요. 둘째 쪽 나옵니다. 잠깐만요, 기계가 너무 시끄럽게 돌아가요.
 
+**HANNA:** Fassen Sie die Blätter bitte nur an den Rändern an. Wir wollen später keinen Einwand gegen die Kopien riskieren.
+> 종이는 가장자리만 잡아 주세요. 나중에 사본에 대한 이의가 나오는 건 피하고 싶어요.
+
+**HEIDI:** Keine Sorge, ich fasse jedes Blatt nur kurz an und lege es sofort zurück. Es bleibt alles so, wie es war.
+> 걱정 마세요, 한 장 한 장 잠깐만 만지고 바로 제자리에 돌려놓고 있어요. 모든 게 그대로 남습니다.
+
 **HANNA:** Ich helfe beim Ordnen. Dritte Seite, und dann die Kopien in den Umschlag, richtig?
 > 정리하는 걸 도울게요. 세 번째 쪽 하고, 그다음 사본을 봉투에 넣는 거 맞죠?
 
@@ -238,6 +250,12 @@
 
 **HANNA:** Hier, bitte. Das Siegel ist unversehrt, Datum und Uhrzeit stehen drauf, und alle drei Unterschriften sind quer über die Klebekante gesetzt.
 > 자, 여기. 봉인은 손상이 없고 날짜와 시각이 적혀 있고, 서명 세 개가 접착면을 가로질러 있어.
+
+**JUDITH:** Lass mich noch kurz prüfen, ob alle Unterschriften lesbar sind und das Siegel nirgends Risse hat.
+> 모든 서명이 읽을 수 있는지, 봉인에 어디에도 금이 없는지 잠깐 확인해 볼게.
+
+**HANNA:** Sieh es dir in Ruhe an. Die Klebekante liegt überall glatt an, und die Uhrzeit steht gut lesbar auf dem Siegel.
+> 천천히 봐. 접착 가장자리는 어디나 매끈하게 붙어 있고, 시각도 봉인에 잘 읽히게 적혀 있어.
 
 **JUDITH:** Perfekt. Umschlag übernommen um zehn Uhr zwei. Ich öffne ihn erst in der Kantonspolizei, im Beisein einer Beamtin, damit nichts später angezweifelt werden kann.
 > 완벽해. 봉투 인수 시각 열 시 이 분. 나중에 이의가 나오지 않도록 주 경찰서에서 경찰관 입회하에 열 거야.
@@ -277,6 +295,12 @@
 **HANNA:** Deshalb braucht jemand ein Codebuch, sonst nützt die Seite nichts. Aber das ist Arbeit für Berlin, nicht für diesen Raum.
 > 그래서 누군가 암호 해설서가 필요해. 안 그러면 이 쪽은 쓸모가 없어. 하지만 그건 베를린에서 할 일이지 이 방의 일이 아니야.
 
+**JUDITH:** Richtig, hier interpretieren wir nichts. Wir halten nur fest, dass es sich um eine Zahlentabelle ohne Klarnamen handelt.
+> 맞아요, 여기서는 아무것도 해석하지 않아요. 실명이 없는 숫자표라는 사실만 기록합니다.
+
+**HANNA:** Genau, mehr dürfen wir im Protokoll auch nicht behaupten. Der Rest ist Auswertung, und die folgt später.
+> 그래, 조서에는 그 이상을 주장할 수도 없어. 나머지는 분석 일이고, 그건 나중에 이어지지.
+
 **JUDITH:** Frau Kommissarin, wir benötigen ein Übergabeprotokoll in zweifacher Ausfertigung, eine Kopie für Ihre Akten, eine für uns. Außerdem bitte einen Vermerk, dass der Umschlag ungeöffnet in Ihre Obhut kam.
 > 경감님, 인계 기록을 두 부 작성해 주시길 부탁합니다. 한 부는 경찰 기록용, 한 부는 저희용입니다. 또 봉투가 개봉되지 않은 채 보관에 들어왔다는 기재도 부탁합니다.
 
@@ -315,6 +339,12 @@
 **HANNA:** Vielleicht kann er sich so sicher fühlen, weil in zwanzig Jahren nie etwas passiert ist. Routine macht blind, das gilt für Beamte genauso wie für Anwälte.
 > 이십 년 동안 아무 일도 없었으니 안심했을 수도 있어. 일상은 눈을 멀게 해. 공무원이나 변호사나 마찬가지야.
 
+**JUDITH:** Das stimmt, Routine macht blind. Deshalb bin ich froh, dass wir jeden Schritt protokolliert haben, ohne etwas zu überstürzen.
+> 맞아, 습관은 눈을 멀게 하지. 그래서 우리가 서두르지 않고 모든 단계를 기록한 게 다행이야.
+
+**HANNA:** Ja, wir haben uns genau an die Verfügung gehalten, und das wird uns später nützen, falls jemand das Verfahren angreift.
+> 응, 처분서를 정확히 따랐으니 나중에 누가 절차를 문제 삼아도 도움이 될 거야.
+
 **JUDITH:** Und was ist mit der Karte, die er dir gegeben hat? Die müssen wir ebenfalls dokumentieren.
 > 그가 준 명함은? 그것도 기록해 둬야 해.
 
@@ -346,6 +376,12 @@
 
 **HANNA:** Natürlich. Ich nehme ihn in die Innentasche meiner Jacke und trage die Jacke auch im Flugzeug. Wenn jemand fragt, schlafe ich einfach darauf.
 > 물론이지. 재킷 안주머니에 넣고 비행기에서도 재킷을 입고 있을게. 누가 물으면 그냥 그 위에서 잘 거라고 하지 뭐.
+
+**JUDITH:** Lass ihn auch bei der Sicherheitskontrolle nicht aus der Hand. Falls jemand nachfragt, sag, dass es versiegelte Amtsunterlagen sind.
+> 보안 검색대에서도 손에서 놓지 마. 누가 물으면 봉인된 공문서라고 말해.
+
+**HANNA:** Mache ich, das Übergabeprotokoll habe ich dabei. Damit sollte jede Rückfrage in einer Minute erledigt sein.
+> 그럴게, 인계 조서도 갖고 있어. 그러면 어떤 질문이든 일 분이면 끝날 거야.
 
 **JUDITH:** Und gib bitte das Zimmer pünktlich ab, sonst berechnet das Hotel einen halben Tag extra. Ich habe in Berlin noch Spesenbelege auf dem Schreibtisch liegen, die ich nicht erklären kann.
 > 그리고 방은 제시간에 반납해, 안 그러면 호텔이 반일 요금을 더 받아. 베를린 내 책상에는 설명 못 할 경비 영수증이 이미 쌓여 있거든.

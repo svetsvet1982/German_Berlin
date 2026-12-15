@@ -54,6 +54,12 @@
 **HANNA:** Genau deshalb bin ich in Warschau. Im Institut liegt ein Dokument, das als Beweis dienen könnte, und die Kollegin dort prüft es mit mir zusammen.
 > 바로 그래서 바르샤바에 온 겁니다. 연구소에 증거가 될 수 있는 문서가 있고, 그곳 동료가 저와 함께 검토합니다.
 
+**FALK:** Welches Dokument meinen Sie genau, und wer hat es Ihnen angeboten?
+> 정확히 어떤 문서를 말씀하시는 겁니까, 그리고 누가 그것을 제안했습니까?
+
+**HANNA:** Ein Planungspapier, das anonym beim Institut eingegangen ist. Die Kollegin hat mich selbst gebeten, es mit ihr zu prüfen.
+> 연구소에 익명으로 도착한 계획서입니다. 그곳 동료가 직접 저에게 함께 검토해 달라고 부탁했습니다.
+
 **FALK:** Außerdem erinnere ich Sie an die letzte Aktennotiz von Herrn Weiß. Sie enthält Passagen, die Sie persönlich betreffen, und ich habe sie bisher nicht zur Einsicht freigegeben.
 > 그리고 바이스 씨의 마지막 업무 메모를 상기시켜 드립니다. 당신 개인과 관련된 대목이 있고, 저는 아직 열람을 허가하지 않았습니다.
 
@@ -116,6 +122,12 @@
 **ZIELIŃSKA:** Leider mehr Leute, als mir lieb ist. Die erste Seite ist bei einer Nachrichtenagentur gelandet, bevor wir überhaupt die Echtheit prüfen konnten. Seitdem rufen mich täglich Journalisten an.
 > 유감스럽게도 제가 바라는 것보다 많은 사람이 봤습니다. 진위를 확인하기도 전에 첫 쪽이 통신사에 흘러갔어요. 그 뒤로 매일 기자들이 전화합니다.
 
+**HANNA:** Und was antworten Sie den Journalisten, wenn sie nach der Echtheit fragen?
+> 기자들이 진위를 물으면 뭐라고 답하시나요?
+
+**ZIELIŃSKA:** Dass wir prüfen und bis zum Ergebnis nichts bestätigen. Mehr sage ich nicht, sonst steht morgen mein Name unter einer Behauptung, die ich nicht belegen kann.
+> 검토 중이고 결과가 나올 때까지 아무것도 확인해 주지 않는다고요. 그 이상은 말하지 않아요. 안 그러면 내일 제 이름이 입증할 수 없는 주장 밑에 실리니까요.
+
 **HANNA:** Wie ist der Datenträger angekommen, per Post oder per Kurier? Und gab es einen Poststempel?
 > 저장 매체는 어떻게 도착했죠, 우편인가요 택배인가요? 소인은 있었나요?
 
@@ -139,6 +151,12 @@
 
 **ZIELIŃSKA:** Auf einem abgeschotteten Rechner im Keller, nur ich und der Institutsleiter haben Zugang. Die Dateiendung und die Metadaten habe ich gesichert, bevor ich irgendetwas geöffnet habe.
 > 지하의 격리된 컴퓨터에 있고 접근할 수 있는 사람은 저와 소장님뿐입니다. 파일 확장자와 메타데이터는 무엇을 열기 전에 먼저 보전해 뒀어요.
+
+**HANNA:** Gibt es eine Sicherungskopie des Datenträgers, mit der wir arbeiten können, ohne das Original anzufassen?
+> 원본을 건드리지 않고 작업할 수 있는 저장 매체 복사본이 있나요?
+
+**ZIELIŃSKA:** Ja, ich habe vorsorglich eine Kopie mit Prüfsumme angelegt. Das Original bleibt versiegelt im Safe des Institutsleiters.
+> 네, 만일을 위해 검증 값을 붙인 복사본을 만들어 뒀어요. 원본은 소장님 금고에 봉인된 채 있습니다.
 
 **HANNA:** Das ist vorbildlich. Würden Sie es mir zeigen, bevor wir weiterreden?
 > 모범적이네요. 계속 이야기하기 전에 저에게 보여 주시겠어요?
@@ -169,6 +187,12 @@
 **ZIELIŃSKA:** Wer unter Zeitdruck liest, achtet auf Zahlen und Karten, nicht auf Vokabeln. Und die Karten sind gut gemacht, das muss ich zugeben. Die Fälscher haben Geld.
 > 시간에 쫓겨 읽는 사람은 어휘가 아니라 숫자와 지도를 봅니다. 그리고 지도는 잘 만들어졌어요, 인정해야죠. 위조범에게 돈이 있다는 뜻이에요.
 
+**HANNA:** Das beunruhigt mich mehr als jeder einzelne Fehler. Wer so viel investiert, plant weit über dieses eine Papier hinaus.
+> 그게 어떤 오류보다 더 불안하네요. 이렇게 많이 투자한 사람은 이 문서 하나를 훨씬 넘어서 계획하고 있어요.
+
+**ZIELIŃSKA:** Das denke ich auch. Deshalb möchte ich es nicht als Einzelfall behandeln, sondern als Teil von etwas Größerem.
+> 저도 그렇게 생각해요. 그래서 단발 사건이 아니라 더 큰 무언가의 일부로 다루고 싶습니다.
+
 **HANNA:** Bevor wir weitermachen: Was ist mit den Karten im Anhang? Wenn sie so gut gemacht sind, müssen sie aus einer professionellen Quelle stammen.
 > 계속하기 전에, 부록의 지도는 어떤가요? 그렇게 잘 만들어졌다면 전문적인 출처에서 나왔을 텐데요.
 
@@ -192,6 +216,12 @@
 
 **ZIELIŃSKA:** Das ist die Absicht. Die Täter wollen kein perfektes Dokument, sondern ein glaubwürdiges. Fehler, die nur Experten bemerken, sind für sie sogar nützlich, weil Experten sich dann streiten.
 > 그게 의도입니다. 범인은 완벽한 문서가 아니라 그럴듯한 문서를 원해요. 전문가만 알아채는 오류는 그들에게 오히려 유용합니다. 전문가들이 서로 다투게 되니까요.
+
+**HANNA:** Dann dürfen wir nicht nur einzelne Fehler aufzählen, sondern müssen zeigen, wie sie zusammenhängen. Einen einzelnen Fehler kann man wegdiskutieren.
+> 그렇다면 오류를 하나씩 나열하는 데 그치지 말고 그것들이 어떻게 연결되는지 보여 줘야겠네요. 오류 하나는 논쟁으로 지워 버릴 수 있으니까요.
+
+**ZIELIŃSKA:** Richtig, ein Muster ist schwerer zu bestreiten. Ich stelle eine Tabelle zusammen: Seite, Begriff, Jahr, in dem er üblich war.
+> 맞아요, 양식은 부정하기가 더 어렵죠. 쪽, 용어, 그 용어가 통용되던 연도로 표를 만들겠습니다.
 
 **HANNA:** Ich lege Ihnen mein Dokument aus Vilnius daneben. Es hat ein ähnliches Vokabular: «Handlungsfähigkeit der Partner», «Stichtag», «Maßnahme».
 > 빌뉴스에서 받은 제 문서를 옆에 놓겠습니다. 비슷한 어휘가 있어요. «파트너의 행동 능력», «기준일», «조치».
@@ -249,6 +279,12 @@
 **ZIELIŃSKA:** Am Fenster, dort sind zwei Plätze frei. Wenn Sie wollen, erzähle ich Ihnen, wie ich in Berlin gelernt habe, dass «Feierabend» das schönste deutsche Wort ist.
 > 창가 쪽에 자리 두 개가 비어 있어요. 원하시면 제가 베를린에서 «Feierabend»가 가장 아름다운 독일어 단어라는 걸 어떻게 배웠는지 얘기해 드릴게요.
 
+**HANNA:** Das würde mich wirklich interessieren, aber heute ist die Zeit knapp. Erzählen Sie es mir, wenn wir das Dokument hinter uns haben.
+> 정말 궁금하지만 오늘은 시간이 빠듯해요. 이 문서를 해결하고 나면 들려주세요.
+
+**ZIELIŃSKA:** Abgemacht, das ist ein Versprechen. Jetzt essen Sie erst einmal, sonst werden die Piroggen kalt.
+> 약속이에요. 이제 우선 드세요, 안 그러면 피에로기가 식어요.
+
 **HANNA:** Die Piroggen sind übrigens hervorragend. Meine Großmutter hat ähnliche gemacht, aber mit Sauerkraut, und sie hat sie immer zu Weihnachten serviert.
 > 피에로기 정말 훌륭하네요. 할머니도 비슷한 걸 만드셨는데 양배추 절임을 넣으셨고 늘 크리스마스에 내놓으셨어요.
 
@@ -304,6 +340,12 @@
 
 **POSTBEAMTIN:** Für die Zollinhaltserklärung reicht «Schriftstücke und Datenträger». Das Wort «Unterlagen» ist mir zu allgemein, dann fragt der Zoll nach.
 > 세관 신고서에는 «문서 및 저장 매체»라고 쓰면 충분합니다. «서류»는 너무 포괄적이라 세관이 문의할 수 있어요.
+
+**HANNA:** Dann schreibe ich «Schriftstücke und Datenträger». Muss ich auch einen Wert angeben, oder genügt eine Schätzung?
+> 그럼 «문서 및 저장 매체»라고 쓸게요. 가액도 적어야 하나요, 아니면 추정치면 되나요?
+
+**POSTBEAMTIN:** Wenn es keine Ware ist, genügt «ohne Handelswert». Kreuzen Sie bitte das Kästchen unten links an.
+> 상품이 아니면 «상업적 가치 없음»이면 충분합니다. 왼쪽 아래 칸에 표시해 주세요.
 
 **HANNA:** Danke für den Hinweis. So, fertig. Was kostet das alles zusammen?
 > 알려 주셔서 감사합니다. 자, 다 썼어요. 전부 합하면 얼마죠?

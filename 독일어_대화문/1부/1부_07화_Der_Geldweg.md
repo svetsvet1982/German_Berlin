@@ -43,6 +43,12 @@
 **YUSUF:** Gute Idee, ich schreibe es in den Spesenantrag. Und für die Tram brauchen wir noch Fahrkarten, die gibt es am Automaten dort vorne.
 > 좋은 생각이야. 경비 신청서에 적어 둘게. 그리고 트램 표도 필요한데, 저기 앞 자동판매기에서 사.
 
+**HANNA:** Vergiss nicht, die Quittung aufzuheben. Die Buchhaltung akzeptiert keinen Kaffee ohne Beleg, auch nicht für sechs Franken fünfzig.
+> 영수증 챙기는 거 잊지 마. 경리과는 영수증 없는 커피는 인정 안 해, 6프랑 50이라도 마찬가지야.
+
+**YUSUF:** Ich hebe jeden Beleg auf, sogar den für das Wasser. Mein Notizbuch sieht inzwischen aus wie ein Kassenbuch.
+> 나는 모든 영수증을 보관해, 물 한 병 것까지도. 내 수첩은 이제 장부처럼 보여.
+
 **HANNA:** Gibt es eine Tageskarte? Wir fahren heute bestimmt drei- oder viermal, da lohnt sich eine Einzelfahrt nicht.
 > 일일권 있어? 오늘 분명 서너 번은 탈 텐데, 편도로 사면 손해일 거야.
 
@@ -116,6 +122,12 @@
 **JUDITH:** Rechne es nach: Dreimal 24.000 sind 72.000, abzüglich vier Prozent Provision bleiben 69.120. Die Delta Treuhand behält also ihren Anteil und reicht den Rest durch.
 > 계산해 봐. 이만 사천 곱하기 셋은 칠만 이천인데, 수수료 사 퍼센트를 빼면 육만 구천백이십이 남아. 델타 신탁은 자기 몫을 챙기고 나머지를 그대로 넘기는 거야.
 
+**YUSUF:** Die 69.120 stimmen mit den Zahlen aus meiner Übersicht überein. Ich habe sie gestern Abend noch einmal nachgerechnet.
+> 69.120이 내 정리표의 숫자와 일치해. 어제 저녁에 한 번 더 계산해 봤어.
+
+**HANNA:** Gut, dass du nachgerechnet hast. Bei Zahlen verzeiht später niemand einen Rundungsfehler.
+> 계산해 봐서 다행이야. 숫자는 나중에 반올림 오류 하나도 봐주지 않으니까.
+
 **HANNA:** Das nenne ich eine saubere Rechnung. Wer ist hinter der Delta Treuhand, steht das im Handelsregister?
 > 깔끔한 계산이네. 델타 신탁 뒤에는 누가 있어? 상업 등기부에 나와?
 
@@ -145,6 +157,12 @@
 
 **JUDITH:** Alles, was im Register steht, und alles, was die Stiftung öffentlich zu ihrem Zweck sagt. Bei Mandatsdetails ist er zum Schweigen verpflichtet, das müssen wir respektieren. Bitte keine Tricks, ein Schweizer Anwalt bringt uns sonst sofort zur Tür.
 > 등기부에 있는 것과 재단이 공개적으로 밝힌 목적은 전부 가능해. 의뢰 세부 내용은 침묵 의무가 있으니 존중해야 해. 제발 꼼수는 쓰지 마. 스위스 변호사는 그러면 바로 우리를 문밖으로 내보낼 거야.
+
+**HANNA:** Gut, dann schreibe ich meine Fragen so auf, dass jede auf einen öffentlichen Eintrag verweist. Das gibt ihm keinen Grund, sich auf das Berufsgeheimnis zu berufen.
+> 좋아요, 그럼 질문마다 공개된 등기 항목을 가리키도록 적을게요. 그러면 그가 직업상 비밀을 내세울 이유가 없죠.
+
+**JUDITH:** Nummeriert die Fragen und hakt sie ab. Dann können wir später genau belegen, was Dr. Roth beantwortet hat und was nicht.
+> 질문에 번호를 붙이고 하나씩 체크하세요. 그러면 나중에 로트 박사가 무엇에 답했고 무엇에 답하지 않았는지 정확히 입증할 수 있어요.
 
 **YUSUF:** Ich habe dir die Zahlen auf eine Seite gebracht. Mit Pfeilen. Ich bin stolz auf die Pfeile.
 > 숫자를 한 장에 정리해 놨어. 화살표도 그려서. 그 화살표가 자랑스러워.
@@ -207,6 +225,12 @@
 **ROTH:** Eine Stiftung entsteht durch öffentliche Urkunde oder Verfügung von Todes wegen und wird ins Handelsregister eingetragen. Oberstes Organ ist der Stiftungsrat, der nach der Stiftungsurkunde die Geschäfte führt.
 > 재단은 공정증서나 사후 처분으로 만들어지고 상업 등기부에 등재됩니다. 최고 기관은 재단 이사회이고, 재단 증서에 따라 업무를 집행합니다.
 
+**HANNA:** Das ist ähnlich wie bei uns. Verlangt das Gesetz eigentlich eine Mindestausstattung an Vermögen?
+> 우리 쪽과 비슷하네요. 법이 최소 자산 규모를 요구하기도 하나요?
+
+**ROTH:** Das Gesetz verlangt ein gewidmetes Vermögen, nennt aber keine feste Summe. Entscheidend ist, dass es dem Zweck der Stiftung dauerhaft dienen kann.
+> 법은 출연된 재산을 요구하지만 고정된 금액은 정하지 않습니다. 중요한 건 그 재산이 재단의 목적에 지속적으로 쓰일 수 있느냐입니다.
+
 **HANNA:** Und wer kontrolliert den Stiftungsrat? Bei einer gemeinnützigen Stiftung müsste es doch eine Aufsicht geben.
 > 그러면 재단 이사회는 누가 감독하나요? 공익 재단이라면 감독이 있어야 할 텐데요.
 
@@ -262,6 +286,12 @@
 
 **YUSUF:** Ich habe das Gebäude auf den Satellitenbildern gesehen, aber in echt wirkt es noch strenger. Hinter diesen Fenstern liegt vermutlich mehr Geld als in der ganzen Straße zusammen.
 > 위성 사진으로 봤지만 실물이 훨씬 엄격해 보여. 저 창문 뒤에는 이 거리 전체를 합친 것보다 돈이 더 있을 거야.
+
+**JUDITH:** Bleibt bitte nicht zu lange an einer Stelle stehen und fotografiert nichts. Eine Bank dieser Art hat bestimmt Kameras vor der Tür.
+> 한곳에 너무 오래 서 있지 말고 사진도 찍지 마세요. 이런 은행은 분명 문 앞에 카메라가 있을 거예요.
+
+**YUSUF:** Verstanden. Dann setze ich jetzt mein bestes Touristengesicht auf und tue so, als würde ich nur die Fassade bewundern.
+> 알겠어요. 그럼 최고의 관광객 표정을 짓고 그냥 건물 외관에 감탄하는 척할게요.
 
 **HANNA:** Hat Roth uns gesagt, dass die Stiftung hier ein Schließfach hat?
 > 로트가 재단이 여기에 금고를 가지고 있다고 말했어?

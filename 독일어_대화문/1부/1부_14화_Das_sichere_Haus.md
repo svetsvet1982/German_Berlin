@@ -55,6 +55,12 @@
 **HANNA:** Dann schreiben Sie „einen Freund besuchen". Gute Tarnungen sind meistens langweilig und stimmen fast. Geben Sie mir bitte Ihr Handy.
 > 그럼 "친구를 방문한다"고 쓰세요. 좋은 위장은 대개 지루하고 거의 사실에 가깝죠. 휴대전화를 주세요.
 
+**TOBIAS:** Das kann ich sagen, ohne zu stottern. Frau Yıldız fragt ohnehin nie nach, wenn ich verreise.
+> 그건 더듬지 않고 말할 수 있겠네요. Yıldız 부인은 제가 여행을 가도 원래 아무것도 묻지 않거든요.
+
+**HANNA:** Das ist ideal. Je weniger sie weiß, desto weniger kann sie jemandem erzählen, der danach fragt.
+> 그게 이상적이에요. 그분이 아는 게 적을수록, 그걸 물어보는 사람에게 해 줄 수 있는 이야기도 적으니까요.
+
 **TOBIAS:** Muss das sein? Da sind alle meine Kontakte drauf.
 > 꼭 그래야 하나요? 연락처가 다 들어 있는데요.
 
@@ -116,6 +122,12 @@
 **HANNA:** Das Telefon. Sie benutzen nur das Diensttelefon hier im Flur, und zwar nur, wenn ich dabei bin. Kein privates Handy, keine Nachrichten, kein Internet, keine Fotos.
 > 전화요. 복도에 있는 업무용 전화만 쓰고, 그것도 제가 있을 때만이에요. 개인 휴대전화, 메시지, 인터넷, 사진 모두 금지예요.
 
+**TOBIAS:** Und wenn das Diensttelefon klingelt, während ich allein im Haus bin?
+> 그리고 제가 집에 혼자 있는데 업무용 전화가 울리면요?
+
+**HANNA:** Dann nehmen Sie nicht ab. Wer wirklich etwas will, ruft später noch einmal an, und wir sehen im Protokoll, wer es war.
+> 그럼 받지 마세요. 정말 용건이 있는 사람은 나중에 다시 걸 거고, 우리는 기록에서 누군지 확인할 수 있어요.
+
 **TOBIAS:** Darf ich wenigstens meiner Mutter schreiben, dass es mir gut geht?
 > 적어도 어머니께 잘 있다고 쓸 수는 있나요?
 
@@ -163,6 +175,12 @@
 **HANNA:** Das gibt sich in der zweiten Nacht. Ich koche Kaffee, und Sie decken den Tisch.
 > 둘째 밤이면 나아져요. 제가 커피를 끓일 테니 테이블을 차려 주세요.
 
+**TOBIAS:** Hoffentlich. Mein Kater fehlt mir auch, er schläft sonst immer auf meinen Füßen.
+> 그러면 좋겠네요. 고양이도 그립습니다. 평소엔 늘 제 발 위에서 자거든요.
+
+**HANNA:** Frau Yıldız füttert ihn, das haben wir ja geregelt. Er hat es bestimmt gut, vermutlich besser als wir beide.
+> Yıldız 부인이 먹이를 주고 있으니, 그건 정리된 거예요. 분명 잘 지낼 거예요. 아마 우리 둘보다 더요.
+
 **NACHBARIN:** Guten Morgen! Entschuldigen Sie die Störung, ich wohne oben. Pietsch, mein Name. Ich wollte nur sagen, dass morgen die Biotonne geleert wird, und die Leute vor Ihnen haben sie immer zu spät rausgestellt.
 > 안녕하세요! 방해해서 죄송해요, 위층에 사는 Pietsch예요. 내일 음식물 쓰레기통을 비운다고 알려 드리려고요. 전에 살던 분들은 항상 너무 늦게 내놓았거든요.
 
@@ -203,6 +221,12 @@
 
 **YUSUF:** Wir standen um acht Uhr vor der Tür, und der Herr vom Magazin sagte, die Zugangsgenehmigung müsse auf Formular B7 in dreifacher Ausfertigung kommen, nicht auf B6. Jetzt gibt es einen neuen Termin, Mittwoch um zehn.
 > 8시에 문 앞에 섰는데 서고 담당자가 접근 허가는 B6가 아니라 B7 양식으로 3부 제출해야 한다더라. 그래서 새 약속은 수요일 10시야.
+
+**HANNA:** Und Ines hat das einfach hingenommen?
+> 그래서 Ines는 그걸 그냥 받아들였어?
+
+**YUSUF:** Sie hat höflich gelächelt, das Formular neu ausgefüllt und mir danach auf dem Flur gesagt, was sie von Formular B7 hält. Das darf ich nicht wiederholen.
+> 정중하게 웃으며 서식을 다시 작성했고, 그다음 복도에서 B7 서식에 대한 자기 생각을 나한테 말했어. 그건 옮기면 안 돼.
 
 **HANNA:** Ich hätte gern gesagt, dass mich das überrascht. Du siehst, Bürokratie ist das beste Versteck.
 > 놀랍다고 말하고 싶지만 아니네. 관료제는 최고의 은신처야.
@@ -362,6 +386,12 @@
 
 **HANNA:** Das ist eine Menge, aber es ist kein Verbrechen. Wenn Sie aussagen, kann Frau Maier prüfen, ob die Annahme des Geldes strafmildernd gewertet wird, und es gibt Schuldnerberatungen, die mit solchen Fällen umgehen können.
 > 큰 액수지만 범죄는 아니에요. 진술하시면 Maier 씨가 돈을 받은 일이 형 감경 요소가 될 수 있는지 검토할 수 있고, 이런 사례를 다루는 채무 상담 기관도 있어요.
+
+**TOBIAS:** Ich schäme mich trotzdem, dass ich das Geld genommen habe. Viertausend Euro, und ich wusste, dass es nicht richtig war.
+> 그래도 그 돈을 받은 게 부끄럽습니다. 사천 유로였고, 옳지 않다는 걸 알고 있었어요.
+
+**HANNA:** Dass Sie sich schämen, ist kein schlechtes Zeichen. Das halte ich in meinem Vermerk fest, neben den Tatsachen.
+> 부끄러워하시는 건 나쁜 신호가 아니에요. 그 점도 사실들과 함께 제 메모에 적어 두겠습니다.
 
 **TOBIAS:** Heißt das, ich komme aus der Sache heraus, ohne alles zu verlieren?
 > 그럼 모든 걸 잃지 않고 이 일에서 벗어날 수 있다는 뜻인가요?

@@ -94,6 +94,12 @@
 **TAMM:** Gehostet wird er bei einem Anbieter in Frankfurt, verwaltet über mehrere Subunternehmer. Das macht die Sache zäh, weil jeder Zugang über einen anderen Dienstleister läuft. Ich besorge Ihnen morgen die Genehmigungen für die Einsicht.
 > 서버는 프랑크푸르트의 호스팅 업체에 있고 관리는 여러 하청업체가 나눠 맡습니다. 접근 경로마다 서비스 업체가 달라서 까다로워요. 열람 허가는 내일 받아 드리겠습니다.
 
+**YUSUF:** Zäh heißt für mich nur, dass es länger dauert. Ich fange beim Hostinganbieter an und arbeite mich dann zu den Subunternehmern vor.
+> 저한테 까다롭다는 건 시간이 더 걸린다는 뜻일 뿐이에요. 호스팅 업체부터 시작해서 하청업체들로 거슬러 올라가겠습니다.
+
+**TAMM:** Ich schreibe Ihnen die Ansprechpartner auf. Rechnen Sie aber damit, dass jede Anfrage einen Tag braucht, bis jemand antwortet.
+> 담당자들을 적어 드리겠습니다. 다만 요청마다 답이 오기까지 하루는 걸릴 거라고 생각하세요.
+
 ## Szene 3 — Café in der Altstadt · 구시가 카페, 점심 무렵 (Ostwind D-16)
 
 **KELLNERIN:** Guten Tag, willkommen. Möchten Sie drinnen sitzen oder lieber am Fenster? Es ist ein bisschen kalt draußen, aber die Heizung hier ist sehr zuverlässig.
@@ -128,6 +134,12 @@
 
 **HANNA:** Misstrauisch bist du immer, Yusuf. Das ist deine Berufskrankheit, und ehrlich gesagt auch meine.
 > 넌 늘 의심하잖아, 유수프. 그건 네 직업병이고, 솔직히 내 직업병이기도 해.
+
+**YUSUF:** Ich gebe zu, dass ich beim Hereinkommen schon die Ausgänge gezählt habe. Es sind zwei, falls dich das beruhigt.
+> 들어오면서 이미 출입구를 세어 봤다는 건 인정할게. 두 개야, 네가 안심이 된다면 말이지.
+
+**HANNA:** Es beruhigt mich, dass du es auch getan hast. Den Platz am Fenster habe ich ja nicht zufällig gewählt.
+> 네도 그랬다니 안심이야. 창가 자리를 괜히 고른 게 아니거든.
 
 **KELLNERIN:** So, einmal Pilzsuppe, einmal Hering, ein Kaffee, ein Wasser und der Kuchen. Guten Appetit!
 > 자, 버섯 수프 하나, 청어 하나, 커피 하나, 물 하나, 그리고 케이크예요. 맛있게 드세요!
@@ -179,6 +191,12 @@
 **TAMM:** Und genau deshalb werde ich ungern leichtfertig. Ich habe in meiner Laufbahn zwei Mal erlebt, dass ein hübsches Muster am Ende nur Zufall war, und das hat mir eine Weile die Nachtruhe gekostet.
 > 그래서 저는 가볍게 굴고 싶지 않아요. 제 경력에서 예쁜 패턴이 결국 우연이었던 적이 두 번 있었는데, 한동안 잠을 설쳤거든요.
 
+**YUSUF:** Das kann ich verstehen, Mart. Wer zweimal danebenlag, wird vorsichtig und hört auf, jedem hübschen Muster zu trauen.
+> 이해해요, 마르트. 두 번 틀려 본 사람은 신중해지고 예쁜 패턴을 다 믿지는 않게 되죠.
+
+**TAMM:** Vorsichtig und manchmal zu langsam. Beides gehört zu diesem Beruf, und ich habe gelernt, damit zu leben.
+> 신중하고, 가끔은 너무 느리죠. 둘 다 이 직업의 일부이고, 저는 그걸 안고 사는 법을 배웠습니다.
+
 **HANNA:** Dann belegen wir es sauber, Schritt für Schritt. Jede Behauptung bekommt eine Quelle, jede Quelle bekommt eine Bewertung.
 > 그럼 깔끔하게 근거를 대면서 한 단계씩 가죠. 모든 주장에 출처를 달고, 모든 출처에 평가를 매기는 겁니다.
 
@@ -204,6 +222,12 @@
 
 **TAMM:** Dann wäre die ehrliche Einstufung eher C oder sogar D. Dann wäre die Quelle nur noch bedingt zuverlässig, und die Information, die sie liefert, könnte man nicht mehr als wahrscheinlich ansehen.
 > 그렇다면 솔직한 등급은 C나 심지어 D겠군요. 출처는 조건부로만 신뢰할 만하고, 그 출처가 내놓은 정보는 더 이상 사실일 가능성이 높다고 볼 수 없겠네요.
+
+**HANNA:** Ja, und der Unterschied ist nicht akademisch. Mit C wird jede Meldung der Plattform erst einmal geprüft, mit B wird sie einfach weitergereicht.
+> 네, 그리고 그 차이는 이론적인 게 아닙니다. C라면 플랫폼의 모든 제보가 먼저 검증되지만, B라면 그냥 전달되니까요.
+
+**TAMM:** Das ist der Kern. Wer weiterreicht, ohne zu prüfen, wird selbst zum Verteiler der Fälschung, ob er will oder nicht.
+> 그게 핵심입니다. 검증 없이 전달하는 사람은 원하든 원하지 않든 위조물의 유포자가 되어 버리죠.
 
 **HANNA:** Und bei der Information selbst muss man trennen. Das Schreiben passt inhaltlich nicht zur Gesetzeslage: Ein Minister kann Bürger nicht per Rundschreiben «umsiedeln». Dazu kommen die Zeitangabe und die Spuren der künstlichen Stimme. Dafür vergebe ich die Stufe 5, unwahrscheinlich.
 > 그리고 정보 자체는 구분해야 해요. 이 서한은 내용상 법 상황과 맞지 않아요. 장관이 회람으로 시민을 「이주」시킬 수는 없으니까요. 거기에 시간 표기와 인공 음성의 흔적이 더해집니다. 그래서 저는 5단계, 가능성 낮음을 줍니다.
@@ -325,6 +349,12 @@
 **HANNA:** Ein Dienstkonto eines Subunternehmers, das für Wartung vorgesehen ist, aber für Veröffentlichungen genutzt wird. Das ist ein Missbrauch von Zugangsrechten. Wie heißt das Konto?
 > 정비용으로 되어 있는 하청업체 서비스 계정이 게시에 쓰이고 있다니, 접근 권한의 남용이에요. 계정 이름이 뭐죠?
 
+**YUSUF:** Genau, und weil Wartungskonten selten jemand ansieht, fällt so etwas monatelang nicht auf.
+> 맞아, 그리고 유지보수 계정은 아무도 잘 안 들여다보니까 그런 일은 몇 달씩 눈에 안 띄지.
+
+**TAMM:** Das ist leider die Regel. Niemand prüft das Konto, das ursprünglich nur zum Aufräumen gedacht war.
+> 안타깝게도 그게 통상이죠. 원래 정리용으로 만든 계정은 아무도 점검하지 않습니다.
+
 **YUSUF:** Es trägt die Bezeichnung «nl-ext-07». Der Name klingt nach Standard, aber die Kennung hat eine feste Struktur: das Kürzel des Auftragnehmers, dazu «ext» für extern und eine laufende Nummer.
 > 「nl-ext-07」이라고 되어 있어요. 이름은 평범하게 들리지만 식별자 구조가 일정해요. 계약업체의 약어, 외부를 뜻하는 「ext」, 그리고 일련번호예요.
 
@@ -389,6 +419,12 @@
 
 **TAMM:** Das ist vernünftig. Ich trage es nur im Handbuch für Zugangsprotokolle ein, zu dem niemand außer mir und meinem Stellvertreter Zugriff hat.
 > 합리적이네요. 저와 제 대리 말고는 아무도 접근할 수 없는 접속 기록 편람에만 적어 두겠습니다.
+
+**HANNA:** Danke. Und ich notiere die Uhrzeit, zu der wir die Zeile gefunden haben, damit niemand später behaupten kann, wir hätten sie nachträglich eingefügt.
+> 고마워. 그리고 이 줄을 찾아낸 시각을 적어 둘게, 나중에 누가 우리가 사후에 끼워 넣었다고 주장하지 못하게.
+
+**TAMM:** Gut, ich zeichne gegen. Dann ist der Zeitpunkt doppelt belegt, und das hält auch einer kritischen Prüfung stand.
+> 좋아, 내가 같이 서명할게. 그러면 시점이 이중으로 입증돼서 비판적인 검토도 견딜 거야.
 
 **YUSUF:** Hanna, Mart, kommt bitte schnell rein. Ich habe etwas, und ich wollte es euch nicht per Funk erzählen.
 > 한나, 마르트, 빨리 들어와요. 찾은 게 있어요, 무전으로 말하고 싶진 않았어요.

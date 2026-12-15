@@ -231,7 +231,7 @@
 
 **HANNA:** Und was heißt eingeschränkt konkret? Komme ich wenigstens in die Räume des Forums, oder stehe ich vor jeder zweiten Tür?
 > 제한된다는 게 구체적으로 무슨 뜻입니까? 적어도 포럼 공간에는 들어갈 수 있나요, 아니면 문마다 막히나요?
- 
+
 **FALK:** In die Räume des Forums kommen Sie, zu allem anderen nicht. Die Einzelheiten stehen in den Unterlagen, die Sie in Riga erhalten, und ich erwarte, dass Sie sich daran halten.
 > 포럼 공간에는 들어가시고 그 밖에는 안 됩니다. 세부 사항은 리가에서 받으실 서류에 있으니 그대로 지키시기 바랍니다.
 
@@ -370,6 +370,12 @@
 **SCHALTERBEAMTIN:** Alles in Ordnung, achtzehn Kilo sind inklusive. Hier ist Ihre Bordkarte. Boarding beginnt um 9.40 Uhr an Gate B 22, und der Flug ist pünktlich.
 > 괜찮습니다, 18킬로는 포함이에요. 탑승권 여기 있습니다. 탑승은 9시 40분에 B22 게이트에서 시작하고, 항공편은 정시 운항입니다.
 
+**HANNA:** Gate B 22, verstanden. Wie früh sollte ich dort sein, damit ich die Sicherheitskontrolle in Ruhe schaffe?
+> B22 게이트, 알겠습니다. 보안 검색을 여유 있게 마치려면 얼마나 일찍 가야 할까요?
+
+**SCHALTERBEAMTIN:** Kommen Sie am besten zwanzig Minuten vor Boarding, dann bleibt genug Zeit. Um diese Uhrzeit ist die Kontrolle meistens nicht allzu voll.
+> 탑승 20분 전쯤 가시는 게 가장 좋아요, 그러면 시간이 충분합니다. 이 시간대에는 검색대가 대개 그리 붐비지 않아요.
+
 **HANNA:** Vielen Dank. Wissen Sie zufällig, ob man in Riga mit der Linie 22 direkt in die Innenstadt kommt?
 > 정말 감사합니다. 혹시 리가에서 22번 버스로 시내까지 바로 갈 수 있는지 아세요?
 
@@ -395,6 +401,12 @@
 
 **HANNA:** Wie bitte? Wer steht denn als Gast eingetragen? Die Buchung wurde von meinem Haus vorgenommen, das müsste klar nachvollziehbar sein.
 > 네? 투숙객이 누구로 등록돼 있죠? 예약은 저희 기관에서 했으니 분명히 확인될 텐데요.
+
+**EMPFANGSDAME:** Ich verstehe Ihren Ärger, aber ich darf nur sagen, was auf dem Bildschirm steht, und dort steht der Name einer Firma statt Ihres Hauses.
+> 화나시는 건 이해하지만 저는 화면에 있는 것만 말씀드릴 수 있고, 거기엔 귀 기관이 아니라 회사 이름이 적혀 있습니다.
+
+**HANNA:** Dann merke ich mir, dass die Änderung gestern Abend erfolgte. Das reicht mir fürs Erste für meinen Bericht.
+> 그럼 변경이 어제 저녁에 이뤄졌다는 것만 기억해 두겠습니다. 일단 제 보고서에는 그걸로 충분합니다.
 
 **EMPFANGSDAME:** Das Zimmer wurde gestern Abend umgeschrieben, auf eine Firma, deren Namen ich Ihnen nicht nennen darf. Die Zimmernummer ist dieselbe, nur der Buchende hat gewechselt, und die Karte liegt schon bereit.
 > 객실은 어제 저녁 어느 회사 명의로 변경됐는데, 이름은 알려 드릴 수 없습니다. 방 번호는 같고 예약자만 바뀌었어요. 카드키는 이미 준비돼 있습니다.
@@ -439,6 +451,12 @@
 
 **HANNA:** Ich denke daran. Und ich merke mir, dass mein Zimmer nicht auf meinen Namen läuft. Irgendjemand wusste vor mir, wo ich schlafen werde.
 > 기억하고 있어. 그리고 내 객실이 내 이름으로 돼 있지 않다는 것도 기억해 둘게. 누군가는 나보다 먼저 내가 어디서 잘지 알고 있었어.
+
+**YUSUF:** Und ausgerechnet Hauptsponsor des Abends, an dem alle Delegierten zusammenkommen. Das ist ein guter Platz, um gesehen zu werden.
+> 하필이면 모든 대표단이 모이는 저녁 행사의 주 후원사라니. 눈에 띄기엔 아주 좋은 자리지.
+
+**HANNA:** Oder um jemanden zu beobachten. Ich gehe hin, aber ich gehe nicht ahnungslos, und ich spreche nur mit Leuten, über die ich Falk berichten kann.
+> 아니면 누군가를 관찰하기에도 좋고. 가긴 가겠지만 아무것도 모르는 채로는 안 가고, 팔크에게 보고할 수 있는 사람들하고만 이야기할 거야.
 
 **YUSUF:** Soll ich herausfinden, auf welche Firma die Buchung umgeschrieben wurde? Ich käme über den Zahlungsdienstleister des Hotels an die Rechnungsdaten.
 > 예약이 어느 회사 명의로 바뀌었는지 알아볼까? 호텔 결제 대행사를 통하면 청구 데이터에 닿을 수 있어.

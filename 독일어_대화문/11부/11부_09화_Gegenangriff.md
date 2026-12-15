@@ -55,6 +55,12 @@
 **JUDITH:** Ja, die Strafanzeige liegt bei der Staatsanwaltschaft Berlin, wegen des Verdachts auf Verletzung des Dienstgeheimnisses nach § 353b StGB und Offenbaren von Staatsgeheimnissen. Es ist ein Doppelschlag: öffentlicher Druck und Einschüchterung.
 > 그래, 고발장은 베를린 검찰청에 있어. 형법 제353조b 직무상 비밀 침해와 국가 기밀 누설 혐의야. 이중 공격이지, 대중적 압박과 위협.
 
+**HANNA:** Dann muss ich damit rechnen, dass der Dienst davon erfährt, falls er es nicht längst weiß. Wann wurde die Anzeige eingereicht?
+> 그럼 기관이 이미 모르고 있지 않다면 곧 알게 될 걸 각오해야겠네. 고발은 언제 제출됐어?
+
+**JUDITH:** Nach den Unterlagen gleichzeitig mit dem Antrag, also gestern Abend. Ich besorge dir den Text noch vor der Verhandlung, damit du genau weißt, was dir vorgeworfen wird.
+> 서류상으로는 신청과 동시에, 그러니까 어제 저녁이야. 변론 전에 본문을 구해 줄게, 네가 정확히 무슨 혐의를 받는지 알 수 있게.
+
 **HANNA:** Muss ich zur Verhandlung gehen? Ich bin keine Partei und möchte nicht unter Zwang ihre Show mitspielen.
 > 변론에 가야 해? 난 당사자가 아니고, 강요받아서 그쪽 쇼에 출연하고 싶지도 않아.
 
@@ -89,6 +95,12 @@
 
 **HANNA:** Gericht, aber nur als Zuhörerin. Ich hoffe, dass ich nicht mehr gebraucht werde.
 > 법원이에요, 다만 방청인으로요. 더 이상 제가 필요하지 않기를 바라요.
+
+**TAXIFAHRER:** Dann ist es hoffentlich nichts Schlimmes. Ich habe einmal meinen Bruder zu einer Verhandlung gefahren, der hat danach drei Nächte kaum geschlafen.
+> 그럼 나쁜 일이 아니길 바라요. 예전에 형을 변론에 태워 간 적이 있는데, 그 뒤로 사흘 밤을 거의 못 잤어요.
+
+**HANNA:** Das kann ich mir vorstellen. Bei mir ist es eine Formsache, aber ich nehme sie ernst.
+> 상상이 가요. 저는 형식적인 일이지만 진지하게 받아들이고 있어요.
 
 **TAXIFAHRER:** Dann drücke ich die Daumen. So, wir sind da. Das macht achtundzwanzig Euro zwanzig. Zahlen Sie bar oder mit Karte?
 > 그럼 행운을 빌어요. 자, 도착했습니다. 28유로 20센트예요. 현금이세요, 카드세요?
@@ -131,6 +143,12 @@
 **JUDITH:** Das ist eine bloße Behauptung des Betroffenen in eigener Sache. Dem stehen Erkenntnisse aus einem laufenden Verfahren entgegen, die ich dem Gericht nicht offenlegen kann, ohne das Verfahren zu gefährden.
 > 이는 당사자가 자기 사건에서 하는 단순한 주장입니다. 그에 맞서 진행 중인 절차에서 나온 정보가 있고, 절차를 위태롭게 하지 않고는 법원에 공개할 수 없습니다.
 
+**VORSITZENDE:** Frau Dr. Maier, wie soll das Gericht diese Erkenntnisse würdigen, wenn es sie nicht kennt?
+> 마이어 박사님, 법원이 그 정보를 모르는데 어떻게 평가해야 합니까?
+
+**JUDITH:** Frau Vorsitzende, es genügt, dass die Bundesrepublik die Gefährdung glaubhaft macht. Das förmliche Mittel wäre die Sperrerklärung, und die zuständige Behörde kann sie abgeben, falls das Gericht dies für nötig hält.
+> 재판장님, 연방공화국이 위험을 소명하는 것으로 충분합니다. 형식적인 수단은 제출 거부 선언이고, 법원이 필요하다고 보면 관할 기관이 그것을 할 수 있습니다.
+
 **VORSITZENDE:** Das Gericht wird abwägen müssen zwischen dem Persönlichkeitsrecht der Antragstellerin und dem Geheimhaltungsinteresse der Antragsgegnerin. Bevor ich weiter frage: Sitzt im Saal eine Person, die sich zu diesem Verfahren äußern möchte?
 > 법원은 신청인의 인격권과 피신청인의 비밀 유지 이익 사이를 형량해야 합니다. 더 묻기 전에, 이 절차에 관해 발언하고 싶은 분이 방청석에 있습니까?
 
@@ -153,6 +171,12 @@
 
 **JUDITH:** Oder die Unterlagen über dich stammen aus einem Lager, das wir noch gar nicht kennen. Ich ändere die Sicherheitsvorkehrungen für deine Aussagen ab heute. Gespräche nur noch bei mir im Büro, nicht mehr im Gericht.
 > 아니면 네 자료가 우리가 아직 모르는 곳에서 나온 거겠지. 오늘부터 네 진술에 대한 보안 조치를 바꿀게. 대화는 이제 법원이 아니라 내 사무실에서만 해.
+
+**HANNA:** Dann halte ich mich daran. Ich schreibe heute Abend auf, wer mich in den letzten Wochen auf der Straße hätte fotografieren können, falls dir das hilft.
+> 그럼 따를게. 오늘 저녁에 최근 몇 주간 길에서 누가 나를 찍을 수 있었는지 적어 둘게, 도움이 된다면.
+
+**JUDITH:** Das hilft, aber gib es mir nur persönlich. Alles Schriftliche läuft ab heute ausschließlich über mein Büro.
+> 도움이 돼, 하지만 직접 나한테만 줘. 서면은 오늘부터 전부 내 사무실을 통해서만 오가.
 
 **OSKAR:** Frau Becker, Frau Dr. Maier, guten Morgen. Ich hoffe, ich störe nicht. Ich war zufällig im Haus, wegen eines Termins in der Nachbarkammer, und habe Sie im Flur gesehen.
 > 베커 씨, 마이어 박사님, 안녕하세요. 방해되지 않기를 바랍니다. 이웃 재판부 일정으로 우연히 건물에 있었는데 복도에서 두 분을 뵈었어요.
@@ -206,6 +230,12 @@
 
 **HANNA:** Gern, wenn es keine Mühe macht. Mit etwas Milch, ohne Zucker.
 > 폐가 안 된다면 좋아요. 우유 조금, 설탕은 빼고요.
+
+**AYDIN:** Kein Problem, ich muss ohnehin kurz in die Redaktion. Setz dich schon mal, ich bin gleich wieder da.
+> 문제없어, 어차피 편집부에 잠깐 가야 해. 먼저 앉아 있어, 금방 올게.
+
+**HANNA:** Ich warte hier. Der Sessel ist erstaunlich bequem, und von hier sehe ich den Monitor.
+> 여기서 기다릴게요. 의자가 놀랄 만큼 편하고 여기서 모니터도 보여요.
 
 **AYDIN:** Hier bitte, schwarz mit Milch. Ich will dich nicht überfallen, Hanna. Ich weiß, dass du wegen deines Dienstes nicht mit mir sprechen darfst, und ich werde dich nicht fragen, was du nicht sagen kannst.
 > 자, 우유 넣은 커피. 널 기습하려는 게 아니야, 한나. 근무 때문에 나와 얘기할 수 없다는 걸 알아, 네가 말 못 하는 건 묻지 않을게.
@@ -269,6 +299,12 @@
 **HANNA:** Und ich notiere mir, dass er die Formulierung "Mitarbeiterinnen eines Dienstes" in der weiblichen Form benutzt hat. Das war kein Zufall.
 > 그리고 난 그가 "정보기관의 직원들"을 여성형으로 말했다는 걸 적어 둘게. 우연이 아니었어.
 
+**AYDIN:** Das passt zu meinen Notizen. Ich habe seine Formulierungen mit denen in Thiels Schriftsatz verglichen, und mehrere Sätze sind fast wortgleich.
+> 내 메모와 맞아. 그의 표현을 틸의 준비서면과 비교해 봤는데 여러 문장이 거의 똑같아.
+
+**HANNA:** Dann gib die Gegenüberstellung bitte an Dr. Maiers Büro, nicht an mich. Ich darf sie nicht entgegennehmen.
+> 그럼 그 대조표는 나 말고 마이어 박사님 사무실로 줘. 난 받으면 안 돼.
+
 ## Szene 7 — Büro der Bundesanwaltschaft, Besprechungsraum · Berlin, nächster Morgen, 9 Uhr
 
 **JUDITH:** Guten Morgen, setz dich. Ich habe die Sendung gestern gesehen, bis zum Ende. Oskars Ton war glatter als erwartet, aber der letzte Satz war eine Gelegenheit, ihn festzunageln.
@@ -285,6 +321,12 @@
 
 **JUDITH:** Erstens: offenkundige Tatsachen und Inhalte öffentlicher Gerichts- und Verwaltungsakten. Zweitens: persönliche Wahrnehmungen außerhalb deines dienstlichen Auftrags, zum Beispiel familiäre Vorgänge. Drittens: Unterlagen aus dem Archiv, die weder Verschlusssache sind noch vom Dienst stammen.
 > 첫째, 공지의 사실과 공개된 법원·행정 기록의 내용. 둘째, 직무 위임 밖에서의 개인적 인지, 예를 들어 가족 문제. 셋째, 기밀 문서가 아니고 BND에서 나오지도 않은 보관소 자료.
+
+**HANNA:** Und wenn der Dienst behauptet, auch meine privaten Wahrnehmungen seien dienstlich, weil ich Beamtin bin?
+> 그리고 기관이 내가 공무원이라는 이유로 개인적 인지도 직무상이라고 주장하면?
+
+**JUDITH:** Dann muss er konkret darlegen, woher die Kenntnis stammt. Die bloße Beamteneigenschaft macht nicht jede Wahrnehmung zum Dienstgeheimnis.
+> 그러면 그 지식이 어디서 왔는지 구체적으로 소명해야 해. 공무원 신분만으로 모든 인지가 직무상 비밀이 되지는 않아.
 
 **HANNA:** Also die Akte meiner Mutter, die Aufzeichnung aus Bern, die Gerichtsverhandlung von gestern. Letztere ist öffentlich, die Aufzeichnung ist keine Verschlusssache, richtig?
 > 그러니까 어머니 서류, 베른 녹음, 어제 법정 심리. 마지막은 공개이고, 녹음은 기밀 문서가 아니지, 맞지?

@@ -82,6 +82,12 @@
 **EMPFANG:** Dann gebe ich Ihnen Zimmer 312. Es liegt im dritten Stock zum Innenhof, dort ist es ruhig. Der Aufzug ist links neben der Treppe.
 > 그럼 312호를 드리겠습니다. 삼 층 안뜰 쪽이라 조용해요. 엘리베이터는 계단 왼쪽에 있습니다.
 
+**HANNA:** Das klingt gut. Muss ich die Übernachtungen jetzt schon bezahlen, oder erst bei der Abreise?
+> 좋네요. 숙박비는 지금 바로 내야 하나요, 아니면 떠날 때 내나요?
+
+**EMPFANG:** Sie können bei der Abreise zahlen, bar oder mit Karte. Ich brauche jetzt nur noch Ihre Unterschrift auf dem Anmeldeformular.
+> 떠나실 때 현금이나 카드로 내시면 됩니다. 지금은 숙박 신고서에 서명만 해 주시면 돼요.
+
 **HANNA:** Perfekt. Bis wann gibt es morgens Frühstück, und wo wird es serviert?
 > 완벽하네요. 아침 식사는 몇 시까지이고 어디에서 제공되나요?
 
@@ -93,6 +99,12 @@
 
 **EMPFANG:** Das WLAN ist kostenlos. Name und Passwort stehen auf der Karte, die ich Ihnen zusammen mit dem Schlüssel gebe. Brauchen Sie sonst noch etwas?
 > 와이파이는 무료입니다. 이름과 비밀번호는 열쇠와 함께 드리는 카드에 적혀 있어요. 그 밖에 더 필요한 게 있으세요?
+
+**HANNA:** Gut, dann kann ich heute Abend in Ruhe arbeiten. Gibt es im Zimmer einen Platz, an dem ich meine Geräte laden kann?
+> 좋아요, 그럼 오늘 저녁에 차분히 일할 수 있겠네요. 방에 기기를 충전할 자리가 있나요?
+
+**EMPFANG:** Neben dem Schreibtisch gibt es zwei Steckdosen. Wenn Sie einen Adapter brauchen, leihe ich Ihnen gern einen.
+> 책상 옆에 콘센트가 두 개 있습니다. 어댑터가 필요하시면 기꺼이 빌려 드릴게요.
 
 **HANNA:** Ja, eine Empfehlung. Wo kann man in der Neustadt gut Kuchen essen, ohne dass das Café voller Touristen ist?
 > 네, 추천 하나만요. 노이슈타트에서 관광객으로 붐비지 않으면서 케이크가 맛있는 곳이 어디일까요?
@@ -128,6 +140,12 @@
 
 **HANNA:** Deshalb gehe ich heute gar nicht gleich zu Frau Kästner. Zuerst laufe ich eine Kontrollroute durch die Altstadt und schaue, ob mir jemand folgt. Wenn ja, wird das Treffen verschoben.
 > 그래서 오늘은 곧바로 Kästner 씨에게 가지 않을 거야. 먼저 구시가를 통과하는 감시 탐지 경로를 걸으면서 누가 따라붙는지 볼 거야. 만약 있다면 만남은 미뤄.
+
+**YUSUF:** Das ist vernünftig. Wenn dich jemand beobachtet, würdest du ihn sonst direkt zu ihr führen.
+> 현명하네. 누가 너를 지켜보고 있다면 그 사람을 곧장 그분께 데려가는 셈이 될 테니까.
+
+**HANNA:** Genau das will ich vermeiden. Erst wenn ich sicher bin, dass mir niemand folgt, gehe ich zu ihr.
+> 바로 그걸 피하고 싶어. 아무도 나를 따라오지 않는다고 확신할 때에야 그분께 갈 거야.
 
 **YUSUF:** Und wie funktioniert so eine Route? Ich kenne das nur aus Lehrbüchern.
 > 그런 경로는 어떻게 작동하는 거야? 나는 교본으로만 알아.
@@ -169,6 +187,12 @@
 
 **HANNA:** Ja, einen. Mittelgroß, dunkelblaue Mütze, graue Jacke, helle Turnschuhe mit einem schwarzen Streifen. Ich habe ihn schon am Bahnhof an der Haltestelle gesehen. Ich war nicht sicher, deshalb sage ich es nur ganz leise.
 > 응, 한 명. 중간 키에 짙은 파란색 모자, 회색 재킷, 검은 줄이 있는 밝은 운동화. 이미 역 정류장에서 본 적 있어. 확신이 없어서 아주 조용히 말하는 거야.
+
+**YUSUF:** Das ist eine ziemlich genaue Beschreibung. Woran erkennst du ihn wieder, wenn er die Mütze abnimmt?
+> 꽤 정확한 묘사네. 그 사람이 모자를 벗어도 어떻게 알아볼 거야?
+
+**HANNA:** An den Turnschuhen und an seinem Gang. Kleidung kann man wechseln, die Art zu gehen ändert man nicht so leicht.
+> 운동화와 걸음걸이로. 옷은 갈아입을 수 있어도 걷는 방식은 그렇게 쉽게 못 바꿔.
 
 **YUSUF:** Dann haben wir schon zwei Beobachtungen: Bahnhof und Zwinger. Reicht das?
 > 그럼 벌써 관찰이 두 번이네. 역과 츠빙거. 그걸로 충분해?
@@ -248,6 +272,12 @@
 
 **HANNA:** Ja, sie fährt zum Albertplatz, Sie sind richtig. Wenn Sie in die andere Richtung möchten, müssen Sie an der nächsten Haltestelle aussteigen und auf die Bahn gegenüber warten.
 > 네, 알베르트 광장으로 가요, 제대로 타셨어요. 반대 방향으로 가시려면 다음 정류장에서 내려서 맞은편 트램을 기다려야 해요.
+
+**FRAU:** Wie freundlich von Ihnen, dass Sie mir das so genau erklären. Früher hat mir mein Mann immer gesagt, in welche Richtung ich muss.
+> 이렇게 자세히 설명해 주시다니 친절하시네요. 예전에는 남편이 늘 어느 방향으로 가야 하는지 말해 줬거든요.
+
+**HANNA:** Dann fragen Sie ruhig jemanden, wenn Sie unsicher sind. In der Bahn hilft Ihnen bestimmt jeder gern weiter.
+> 그럼 확실하지 않을 때는 편하게 누군가에게 물어보세요. 전차 안에서는 누구든 기꺼이 도와줄 거예요.
 
 **FRAU:** Ach du liebe Zeit, immer verwechsle ich die Seiten. Haben Sie schon einen Fahrschein? Man hört, dass hier ständig kontrolliert wird.
 > 어머나, 늘 방향을 헷갈려요. 승차권은 이미 사셨어요? 요즘 여기서 계속 검표한다고들 하더라고요.

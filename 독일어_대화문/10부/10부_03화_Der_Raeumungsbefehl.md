@@ -63,6 +63,12 @@
 **HANNA:** Selbstverständlich. Ich dokumentiere Orte und Gegenstände, keine Personen. Und ich notiere nur, was jemand ausdrücklich sagt.
 > 당연합니다. 사람이 아니라 장소와 물건을 기록하고, 누군가 분명히 말한 것만 메모하겠습니다.
 
+**KALNIŅA:** Das beruhigt mich. Die Menschen dort haben viel Misstrauen erlebt, und ein Foto ohne Erlaubnis wäre für sie nur ein weiterer Beweis, dass man sie beobachtet.
+> 마음이 놓이네요. 그곳 사람들은 불신을 많이 겪었고, 허락 없는 사진은 그들에게 감시당하고 있다는 또 하나의 증거일 뿐입니다.
+
+**HANNA:** Dann frage ich vorher immer nach, und wenn jemand ablehnt, bleibt die Kamera in der Tasche. Das gehört zu einem Gespräch auf Augenhöhe.
+> 그럼 항상 먼저 물어보고, 누가 거절하면 카메라는 가방에 둘게요. 눈높이를 맞춘 대화라면 그래야죠.
+
 **KALNIŅA:** Noch ein Punkt: Wenn jemand nach Ihrer Dienststelle fragt, bleiben Sie bei der Wahrheit, aber antworten Sie knapp. Mehr ist nicht nötig und in dieser Stimmung nicht hilfreich.
 > 한 가지 더요. 누가 소속을 물으면 사실대로 하되 짧게 답하세요. 더 필요하지 않고 이런 분위기에서는 도움이 안 됩니다.
 
@@ -91,6 +97,12 @@
 
 **KALNIŅA:** Wir haben ein paar öffentliche Muster, sie sind im Amtsblatt veröffentlicht. Ich lasse sie heraussuchen, damit Sie die Formulierungen mit dem Fake vergleichen können.
 > 관보에 공개된 견본이 몇 개 있어요. 가짜와 문구를 비교할 수 있도록 찾아 두라고 하겠습니다.
+
+**HANNA:** Gut. Ich vergleiche vor allem den Aufbau der Einleitung und die Art, wie Fristen formuliert werden. Echte Erlasse haben meist einen sehr festen Satzbau.
+> 좋아요. 저는 특히 도입부 구성과 기한을 표현하는 방식을 비교하겠습니다. 진짜 포고문은 대개 문장 구조가 아주 고정돼 있거든요.
+
+**KALNIŅA:** Den haben sie, unsere Juristen achten streng darauf. Ich gebe Ihnen die Muster, sobald wir angekommen sind, dann können Sie nebeneinander lesen.
+> 그렇습니다, 우리 법률가들이 엄격하게 신경 쓰니까요. 도착하면 견본을 드릴 테니 나란히 놓고 읽어 보세요.
 
 **HANNA:** Sehr gut. Übrigens, ich habe das Gefühl, dass das Ganze nicht für die Menschen auf dem Land gebaut wurde, sondern für die Kameras. Jemand will Bilder von Angst.
 > 아주 좋습니다. 그런데 이 모든 일이 시골 사람들을 위해서가 아니라 카메라를 위해 만들어진 듯해요. 누군가 공포의 영상을 원하는 겁니다.
@@ -127,6 +139,12 @@
 **HANNA:** Seit gestern Abend, ja. Das liegt am Schlafmangel und am schlechten Wetter. In Daugavpils suche ich eine Apotheke, ich habe leider nichts dabei.
 > 어제 저녁부터요. 수면 부족과 날씨 때문이에요. 다우가우필스에서 약국을 찾아보려고요, 아쉽게도 챙겨 오지 않았어요.
 
+**KALNIŅA:** Dann essen Sie bitte auch etwas Ordentliches. Mit leerem Magen kommen Kopfschmerzen schneller zurück, das sage ich aus Erfahrung.
+> 그럼 제대로 된 걸 드세요. 빈속이면 두통이 더 빨리 돌아옵니다, 경험에서 하는 말이에요.
+
+**HANNA:** Guter Rat. Ich war heute Morgen zu nervös zum Frühstücken, deshalb nehme ich auch den Mohnkuchen ernst.
+> 좋은 조언이네요. 오늘 아침엔 너무 긴장해서 아침을 못 먹었으니, 양귀비 케이크도 진지하게 먹겠습니다.
+
 **KALNIŅA:** Beim Krankenhaus gibt es eine, direkt am Eingang, mit langen Öffnungszeiten. Der Apotheker hat früher in Hamburg gearbeitet, mit ihm können Sie Deutsch sprechen.
 > 병원 입구 바로 옆에 하나 있어요, 영업시간이 길고요. 약사가 예전에 함부르크에서 일해서 독일어로 이야기하실 수 있어요.
 
@@ -138,6 +156,12 @@
 
 **HANNA:** Natürlich. Ich gehe inzwischen zum Wagen und lege die Unterlagen in die richtige Reihenfolge, damit wir im Dorf nicht blättern müssen.
 > 물론이죠. 그동안 저는 차로 가서 마을에서 뒤적이지 않도록 서류를 순서대로 정리하겠습니다.
+
+**KALNIŅA:** Danke. Lassen Sie die Mappe mit den Mustern bitte nicht offen auf dem Sitz liegen, auch nicht für zwei Minuten.
+> 고마워요. 견본이 든 서류철을 좌석 위에 펼쳐 둔 채로 두지 마세요, 2분이라도요.
+
+**HANNA:** Ich stecke sie in die Tasche und nehme die Tasche mit. Diese Gewohnheit habe ich mir längst angeeignet.
+> 가방에 넣어서 가방째 들고 가겠습니다. 그 습관은 진작 몸에 뱄어요.
 
 **KALNIŅA:** Gut, bis gleich. Und nehmen Sie bitte den Schirm mit, es sieht nach Regen aus.
 > 좋아요, 잠시 뒤에 봐요. 그리고 우산도 챙기세요, 비가 올 것 같아요.
@@ -170,6 +194,12 @@
 
 **SOKOLOVA:** Ich will Ihnen glauben. Meine Tochter lebt in Riga, sie hat mir geraten zu bleiben. Aber wenn Freitag etwas passiert, dann zeige ich mit dem Finger auf Sie alle.
 > 믿고 싶어요. 딸이 리가에 사는데 머물라고 조언했어요. 하지만 금요일에 무슨 일이 생기면 여러분 모두를 손가락질할 거예요.
+
+**HANNA:** Ich verstehe Ihre Wut, und ich würde an Ihrer Stelle genauso sprechen. Deshalb melden wir uns, sobald wir Ergebnisse haben, und nicht erst nach Freitag.
+> 화나신 걸 이해하고, 저라도 같은 입장이면 그렇게 말했을 겁니다. 그래서 결과가 나오는 대로, 금요일 이후가 아니라 바로 연락드리겠습니다.
+
+**SOKOLOVA:** Wenn es so kommt, vergesse ich es Ihnen nicht. Aber danke, dass Sie mir wenigstens in die Augen schauen, wenn Sie das sagen.
+> 그렇게 되면 잊지 않을 겁니다. 그래도 그 말을 하면서 제 눈을 똑바로 봐 주셔서 고맙습니다.
 
 **KALNIŅA:** Das ist Ihr gutes Recht. Ich gebe Ihnen meine direkte Nummer. Wenn jemand von der Verwaltung kommt, der einen solchen Befehl vorlegt, rufen Sie bitte sofort an, auch nachts.
 > 정당한 권리입니다. 제 직통 번호를 드리죠. 행정청에서 누가 그런 명령서를 들고 오면 밤이라도 즉시 전화해 주세요.
@@ -214,6 +244,12 @@
 
 **APOTHEKER:** Vier Euro fünfzig und zwei Euro neunzig, macht sieben vierzig. Das Rezept brauchen Sie nicht. Trinken Sie viel und lassen Sie das Frühstück nicht aus.
 > 4.50과 2.90이라 합쳐서 7.40이에요. 처방전은 필요 없어요. 물을 많이 드시고 아침 식사를 거르지 마세요.
+
+**HANNA:** Das ist günstiger, als ich dachte. Kann ich mit Karte zahlen, oder nehmen Sie hier nur Bargeld?
+> 생각보다 싸네요. 카드로 계산할 수 있나요, 아니면 여기선 현금만 받으세요?
+
+**APOTHEKER:** Mit Karte geht es natürlich. Halten Sie sie einfach an das Gerät, den Beleg gebe ich Ihnen gleich mit in die Tüte.
+> 물론 카드 됩니다. 단말기에 대기만 하세요, 영수증은 봉지에 같이 넣어 드릴게요.
 
 **SOKOLOVA:** Entschuldigen Sie, ich hatte Sie vorhin im Gemeindehaus gesehen. Darf ich etwas fragen, ganz privat, nicht für die Politik?
 > 실례합니다, 아까 마을 회관에서 뵈었어요. 정치 말고 아주 개인적인 걸 여쭤봐도 될까요?
@@ -335,6 +371,12 @@
 
 **TECHNIKERIN:** Das ist in meinem Sinne. Ich erstelle eine Prüfsumme der Originaldatei, arbeite nur an Kopien und protokolliere jeden Schritt in einem Laborjournal, das zusätzlich ein Kollege gegenzeichnet.
 > 제 뜻과도 같아요. 원본 파일의 체크섬을 만들고 사본으로만 작업하며, 모든 단계를 실험 일지에 기록하고 동료가 추가 서명합니다.
+
+**HANNA:** Dann vermerken Sie bitte auch, wer außer Ihnen Zugang zum Labor hatte, solange die Datei hier lag.
+> 그럼 파일이 여기 있는 동안 당신 외에 누가 실험실에 출입했는지도 기록해 주세요.
+
+**TECHNIKERIN:** Nur zwei Personen aus meinem Team, und beide trage ich mit Uhrzeit in das Journal ein. Fremde kommen ohne Begleitung nicht hinein.
+> 제 팀원 두 명뿐이고, 둘 다 시각과 함께 일지에 적겠습니다. 외부인은 동행 없이는 들어오지 못합니다.
 
 **PETRAUSKAS:** Kann ich später die Methoden in einem Artikel beschreiben? Ich würde keine Rohdaten veröffentlichen, nur das Prinzip.
 > 나중에 기사에서 방법을 설명해도 될까요? 원본 데이터는 공개하지 않고 원리만 쓸게요.

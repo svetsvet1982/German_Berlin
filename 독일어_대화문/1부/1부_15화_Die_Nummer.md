@@ -29,6 +29,12 @@
 **PFÖRTNER:** Danke, ich sehe es. Bitte tragen Sie Uhrzeit und Unterschrift ein. Taschen, Jacken und Getränke kommen in den Spind. Der Schlüssel kostet einen Euro Pfand.
 > 감사합니다, 확인했어요. 시각과 서명을 기재해 주세요. 가방, 외투, 음료는 사물함에 넣으세요. 열쇠에는 1유로 보증금이 있습니다.
 
+**HANNA:** Ich trage mich gleich ein. Muss ich beim Hinausgehen noch einmal unterschreiben?
+> 바로 기재할게요. 나갈 때 한 번 더 서명해야 하나요?
+
+**PFÖRTNER:** Ja, mit der Uhrzeit, zu der Sie das Haus verlassen. So wissen wir immer, wer sich gerade im Gebäude aufhält.
+> 네, 건물을 나가시는 시각도 같이 적으셔야 합니다. 그래야 지금 누가 건물 안에 있는지 항상 알 수 있으니까요.
+
 **HANNA:** Einen Euro habe ich da. Darf ich mein Telefon wenigstens mit hineinnehmen?
 > 1유로는 있어요. 전화기는 적어도 가져가도 되나요?
 
@@ -60,6 +66,12 @@
 
 **INES:** Gut. Ganz oben steht die Registriernummer, das ist so etwas wie die Personalnummer eines inoffiziellen Mitarbeiters. Sie besteht aus der laufenden Nummer und nach dem Schrägstrich aus der Kennziffer der Diensteinheit, die diese Person geführt hat.
 > 좋아. 맨 위에 등록 번호가 있어. 비공식 협력자의 사번 같은 거야. 일련번호와, 사선 뒤에 그 사람을 관리한 부서의 식별 번호로 이뤄져 있어.
+
+**HANNA:** Und wer vergibt die laufende Nummer? Gibt es dafür eine feste Reihenfolge?
+> 그럼 일련번호는 누가 매기죠? 정해진 순서가 있나요?
+
+**INES:** Sie wurde in der jeweiligen Dienststelle fortlaufend vergeben. Die Nummer allein sagt also wenig, erst mit der Kennziffer ergibt sie eine eindeutige Zuordnung.
+> 각 부서에서 차례대로 매겼어. 그래서 번호만으로는 알 수 있는 게 적고, 식별 번호가 붙어야 비로소 하나로 특정돼.
 
 **HANNA:** Dann ist die Zahl hinter dem Schrägstrich kein Jahr? Ich habe die ganze Zeit achtundsechzig gelesen wie neunzehnhundertachtundsechzig.
 > 그럼 사선 뒤 숫자는 연도가 아니라는 거야? 나는 내내 68을 1968로 읽었는데.
@@ -122,6 +134,12 @@
 
 **YUSUF:** Drittens die Zahlenliste aus Zürich. Wir haben die Spalten aufgelöst: Registriernummer, Namenskürzel, Betrag. Alle Zeilen außer einer finden wir im Archiv wieder, und diese eine ist genau diese: vier-vier-sieben-eins schrägstrich acht-und-sechzig.
 > 셋째, 취리히 숫자 명부야. 열을 해독했어. 등록 번호, 이름 약칭, 금액. 한 줄만 빼고 전부 보관소에서 찾았고, 그 한 줄이 바로 이거야. 4471/68.
+
+**HANNA:** Wie sicher ist der Abgleich? Gibt es nicht eine zweite Zeile, die ähnlich aussieht?
+> 대조는 얼마나 확실해? 비슷하게 생긴 다른 줄은 없어?
+
+**YUSUF:** Ich habe jede Zeile einzeln gegen das Findbuch gelegt, Ziffer für Ziffer. Es gibt keine zweite Zeile mit dieser Nummer und keine, die nur um eine Stelle abweicht.
+> 모든 줄을 색인과 하나씩, 숫자 하나하나 대조했어. 이 번호가 들어간 줄은 하나뿐이고, 한 자리만 다른 줄도 없어.
 
 **HANNA:** Was steht in der Zeile unter „Betrag"?
 > 그 줄의 "금액" 칸에는 뭐라고 적혀 있어?
@@ -200,6 +218,12 @@
 **KONRAD:** Nein. Ich werde dich nicht herausnehmen, aber wir tragen das offen ein, und Judith prüft, was du weiterhin tun darfst. Du bleibst im Team, nur dokumentiert, und bei Fragen zu deiner Mutter arbeiten andere.
 > 아니. 널 빼지는 않을 거야. 하지만 투명하게 기록하고 Judith가 네가 계속 할 수 있는 일을 검토할 거야. 너는 팀에 남되 기록은 남기고, 네 어머니에 관한 부분은 다른 사람들이 맡아.
 
+**HANNA:** Und wenn Judith entscheidet, dass ich nichts mehr anfassen darf, was mit der Karte zu tun hat?
+> 그리고 Judith가 카드와 관련된 건 아무것도 만지지 말라고 결정하면요?
+
+**KONRAD:** Dann nimmst du die Entscheidung an und arbeitest an anderer Stelle weiter. Es gibt genug zu tun, und für uns bist du nicht nur wegen dieser einen Karte wichtig.
+> 그럼 그 결정을 받아들이고 다른 쪽에서 계속 일하면 된다. 할 일은 충분히 있고, 우리에게 너는 그 카드 한 장 때문에 중요한 사람이 아니야.
+
 **HANNA:** Und meine Mutter? Ich will sie nicht durch irgendeinen Beamten vorgeladen sehen, bevor ich mit ihr gesprochen habe.
 > 그럼 엄마는요? 제가 엄마와 얘기하기 전에 어떤 공무원이 엄마를 소환하는 건 원치 않아요.
 
@@ -228,6 +252,12 @@
 
 **YUSUF:** Null-null-neun-drei, notiert. Karte in Folie, Folie in Umschlag, Umschlag zugeklebt, Siegel auf die Kante, und ich fotografiere es mit Datum. Dreizehn Uhr siebenundfünfzig.
 > 0093, 기록했어. 카드는 필름에, 필름은 봉투에, 봉투를 붙이고 접합부에 봉인한 뒤 날짜와 함께 사진을 찍을게. 13시 57분.
+
+**HANNA:** Ich schaue zu und zähle jeden Schritt mit. Wenn ich schon nichts unterschreibe, möchte ich wenigstens den Ablauf bestätigen können.
+> 저는 지켜보면서 단계마다 세어 둘게요. 서명은 못 하더라도, 적어도 절차가 어떻게 진행됐는지는 확인할 수 있게요.
+
+**INES:** Du siehst zu, aber du fasst nichts an, und genau so schreibe ich es ins Protokoll.
+> 너는 지켜보되 아무것도 만지지 않는 거야. 조서에도 정확히 그렇게 적을게.
 
 **INES:** Und ich vermerke im Zugriffsprotokoll, wer die Karte zuletzt berührt hat. Ich selbst, mit Handschuhen, um dreizehn Uhr fünfzig. Das ist der Satz, den ich nie wieder vergessen will.
 > 그리고 열람 기록부에 카드를 마지막으로 만진 사람을 기재해. 나 자신이고, 장갑을 끼고 13시 50분이야. 다시는 잊고 싶지 않은 문장이야.

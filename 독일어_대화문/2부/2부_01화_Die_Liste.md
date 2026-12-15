@@ -50,6 +50,12 @@
 **KONRAD:** Das ist vernünftig. Dann gehen wir das jetzt sauber an. Ich habe Frau Maier für zehn Uhr in den Besprechungsraum gebeten, weil ich geahnt habe, dass du mit etwas kommst. Wir werden das schriftlich festhalten, und zwar heute.
 > 현명하구나. 그럼 이제 깔끔하게 처리하자. 네가 뭔가를 들고 올 것 같아서 마이어 검사를 열 시에 회의실로 불러 놨다. 이 일은 오늘 중으로 서면으로 남길 거다.
 
+**HANNA:** Gut. Ich bereite den Vermerk schon vor, damit Frau Maier um zehn etwas Schriftliches in der Hand hat.
+> 좋아요. 마이어 씨가 열 시에 서면 자료를 손에 들 수 있도록 메모를 미리 준비해 둘게요.
+
+**KONRAD:** Das erleichtert vieles. Schreib nur auf, was du weißt, und keine Vermutungen über deine Mutter.
+> 그러면 훨씬 수월하지. 네가 아는 것만 적고, 네 어머니에 대한 추측은 쓰지 마라.
+
 ## Szene 2 — Besprechungsraum · 같은 날 오전 10시, 회의실
 
 **JUDITH:** Frau Becker, Herr Weiß, guten Morgen. Herr Weiß hat mich vorab informiert, dass es einen Vorgang mit persönlichem Bezug gibt. Ich würde vorschlagen, dass Sie mir den Sachverhalt noch einmal kurz und vollständig darlegen.
@@ -66,6 +72,12 @@
 
 **JUDITH:** Das halte ich für vertretbar, aber nur unter Bedingungen. Erstens: Sie haben keinen Zugriff auf Unterlagen zum Vorgang Renate Becker und nehmen an keiner Vernehmung oder Anhörung dazu teil. Zweitens: Der Interessenkonflikt wird in einem Aktenvermerk festgehalten, den Sie unterschreiben.
 > 감수할 만하다고 봅니다만, 조건이 있어야 합니다. 첫째, 레나테 베커 건과 관련된 자료에는 접근하지 않고 그에 관한 조사나 청문에도 참석하지 않습니다. 둘째, 이해충돌은 기록 문서에 남기고 베커 씨가 서명합니다.
+
+**HANNA:** Und wie lange gilt diese Regelung? Auch dann, wenn sich die Ermittlungen später weiter ausdehnen?
+> 그리고 이 조치는 언제까지 유효한가요? 수사가 나중에 더 넓어져도 그렇습니까?
+
+**JUDITH:** Sie gilt, bis ich sie ausdrücklich aufhebe. Ändert sich der Gegenstand der Ermittlung, prüfen wir neu, ob Ihr Konflikt noch ausreicht, um Sie auszuschließen.
+> 제가 명시적으로 해제할 때까지 유효합니다. 수사 대상이 바뀌면, 당신의 이해충돌이 여전히 배제 사유로 충분한지 다시 검토하겠습니다.
 
 **HANNA:** Einverstanden. Ich unterschreibe heute noch. Und wenn mir bei der Arbeit etwas begegnet, das mit ihr zu tun hat, melde ich es sofort und lese nicht weiter.
 > 동의합니다. 오늘 안에 서명하겠습니다. 그리고 작업 중에 어머니와 관련된 무언가를 만나면 즉시 보고하고, 더 읽지 않겠습니다.
@@ -113,6 +125,12 @@
 
 **HANNA:** Gut, dass du das gleich angesprochen hast. Ich will nicht, dass wir jemanden einladen, der später mit Fragen auftaucht, die wir uns hätten selbst stellen müssen.
 > 먼저 그 얘기를 해 줘서 다행이야. 우리가 스스로 물었어야 할 질문 때문에 나중에 문제가 되는 사람은 초대하고 싶지 않아.
+
+**YUSUF:** Ich dokumentiere jeden Ausschluss mit Datum und Grund, damit wir ihn später erklären können.
+> 제외한 사람마다 날짜와 이유를 기록해 둘게. 나중에 설명할 수 있게.
+
+**HANNA:** Gut, und die Gründe müssen so formuliert sein, dass sie niemanden bloßstellen. Es geht um die Eignung, nicht um Urteile über Menschen.
+> 좋아. 그리고 이유는 누구도 망신 주지 않게 써야 해. 적합성이 문제지, 사람에 대한 평가가 문제가 아니니까.
 
 **YUSUF:** Dann kommt der unangenehme Teil. Die offizielle Überprüfung läuft über den Verfassungsschutz, und Paul hat versprochen, heute noch die ersten Ergebnisse zu bringen. Er hat gesagt, er braucht «nur ein Stündchen», was bei Paul zwei bis drei bedeutet.
 > 이제 불편한 부분이야. 공식 검증은 헌법보호청을 통해 진행되는데, 파울이 오늘 안에 첫 결과를 가져오겠다고 약속했어. 「딱 한 시간만」이라고 했는데, 파울에게 그건 두세 시간이란 뜻이잖아.
@@ -385,6 +403,12 @@
 **KONRAD:** Gib her. Ich lese die Namen gern selbst, bevor ich mir Kommentare anhöre. Die Dokumentenprüferin, der Forensiker, der Wiener, der Anwalt aus Prag, die Historikerin. Gute Auswahl. Sehr gute Auswahl sogar.
 > 이리 줘 봐라. 논평을 듣기 전에 이름을 직접 읽어 보고 싶구나. 문서 감정가, 포렌식 전문가, 빈의 학자, 프라하 변호사, 역사학자. 좋은 선택이야. 아주 좋은 선택이다.
 
+**HANNA:** Pauls Vermerke stehen am Rand, in grüner Tinte. Wo er sich nicht sicher war, hat er ein Fragezeichen gesetzt.
+> 파울의 메모는 여백에 초록색 잉크로 적혀 있어요. 확신이 없던 곳에는 물음표를 찍어 뒀고요.
+
+**KONRAD:** Sehr gewissenhaft. Dann sehe ich gleich, wo er mehr Zeit braucht und wo nicht.
+> 아주 꼼꼼하군. 그러면 어디에 시간이 더 필요하고 어디에는 필요 없는지 바로 보이겠어.
+
 **HANNA:** Ich habe nur eine Sorge, und die gehört dazu: Bei Sven Albrecht gibt es diese Lücke in den Jahren 1998 bis 2001. Paul sagt, es sei eine Formalie. Ich schreibe sie trotzdem in den Bericht.
 > 걱정이 하나 있고 그것도 보고에 포함되는 사항이에요. 스벤 알브레히트의 1998~2001년 공백이요. 파울은 형식상의 일이라고 하지만 그래도 보고서에 적을 거예요.
 
@@ -428,6 +452,12 @@
 
 **YUSUF:** Werkstatt und Mobiltelefon. Ich würde die Werkstatt nehmen. Leute, die Papier restaurieren, haben meistens Mobiltelefone, die in einer Schublade liegen.
 > 공방 번호와 휴대폰 번호요. 공방으로 해. 종이를 복원하는 사람들은 보통 휴대폰을 서랍에 넣어 두거든.
+
+**HANNA:** Dann nehme ich die Werkstatt. Hast du die Nummer so aufgeschrieben, dass ich sie vom Zettel ablesen kann?
+> 그럼 작업실 번호로 할게. 번호를 내가 메모에서 바로 읽을 수 있게 적어 놨어?
+
+**YUSUF:** Sie steht groß auf dem Zettel, und daneben die Zeiten, zu denen die Werkstatt laut Webseite besetzt ist.
+> 크게 적혀 있고, 그 옆에는 웹사이트에 나온 작업실 운영 시간도 적어 놨어.
 
 **HANNA:** Gut. Dann rufe ich jetzt an. Bleib hier, falls ich etwas nachschlagen muss.
 > 좋아. 그럼 지금 전화할게. 뭔가 찾아봐야 할 수도 있으니 여기 있어.

@@ -39,6 +39,12 @@
 **SEIDEL:** Zwanzig Minuten über die Promenade. Es ist die Seniorenresidenz «Strandblick», ein Haus mit Blick auf die See. Er wohnt dort seit vier Jahren und spricht kaum mit jemandem.
 > 산책로를 따라 이십 분입니다. «Strandblick» 노인 주거 시설이고 바다가 보이는 건물입니다. 그는 거기서 사 년째 살고 있고 거의 누구와도 말하지 않습니다.
 
+**HANNA:** Vier Jahre fast ohne Gespräche, das ist eine lange Zeit. Besucht ihn sonst jemand?
+> 사 년 동안 거의 대화가 없었다니 긴 시간이네요. 그를 찾아오는 다른 사람이 있습니까?
+
+**SEIDEL:** Ich, alle paar Wochen, und die Pflegerinnen. Ansonsten sitzt er am Fenster und sieht den Fähren nach.
+> 저와 간병인들뿐입니다. 몇 주에 한 번 제가 오고요. 그 밖에는 창가에 앉아 페리를 바라봅니다.
+
 **HANNA:** Weiß er, dass ich komme?
 > 제가 오는 걸 알고 있습니까?
 
@@ -68,6 +74,12 @@
 **KELLNERIN:** Der Apfelkuchen mit Sahne ist frisch, und die Rhabarbertorte ist gestern übrig geblieben, aber noch sehr gut. Dazu ein Kännchen Kaffee oder Tee?
 > 사과 케이크와 생크림이 갓 나왔고 루바브 타르트는 어제 남은 거지만 아직 아주 맛있어요. 곁들일 건 포트 커피나 차 어떠세요?
 
+**HANNA:** Ist die Rhabarbertorte sehr sauer? Ich mag es lieber mild.
+> 루바브 타르트는 많이 신가요? 저는 순한 쪽이 좋아서요.
+
+**KELLNERIN:** Sie ist leicht säuerlich, aber mit viel Zucker obenauf. Der Apfelkuchen ist milder, mit Zimt.
+> 약간 시큼하지만 위에 설탕이 듬뿍 올라가요. 사과 케이크가 더 순하고 계피가 들어가요.
+
 **HANNA:** Ich nehme ein Stück Apfelkuchen mit Sahne und ein Kännchen Tee, bitte. Herr Seidel, was möchten Sie?
 > 사과 케이크와 생크림 한 조각, 포트 차 하나 주세요. 자이델 씨는 뭘 드시겠습니까?
 
@@ -85,6 +97,12 @@
 
 **SEIDEL:** Als Kind war ich in den Ferien in Warnemünde, im Betriebsferienheim meines Vaters. Daran erinnere ich mich, und an den Geruch von Fisch und Teer an der Mole.
 > 어렸을 때 아버지 회사 휴양소 덕분에 방학마다 바르네뮌데에 왔습니다. 그리고 방파제의 생선과 타르 냄새가 기억납니다.
+
+**HANNA:** Und was ist Ihnen von dieser Zeit geblieben, außer dem Geruch?
+> 그 시절에서 냄새 말고 무엇이 남았습니까?
+
+**SEIDEL:** Die Stille am Abend, wenn die Boote zurückkamen. Als Kind habe ich sie für Frieden gehalten.
+> 저녁에 보트들이 돌아올 때의 고요함입니다. 어렸을 때는 그것을 평화로 여겼습니다.
 
 **HANNA:** Wenn ich mich nicht irre, wurde damals sehr viel an diesem Strand beobachtet. Nicht nur von Badegästen.
 > 제가 틀리지 않았다면 그 시절 이 해변에서는 많은 관찰이 이루어졌죠. 해수욕객만이 아니라요.
@@ -126,6 +144,12 @@
 
 **HANNA:** Mit meiner Person hat es sehr wohl zu tun, Herr Brandt, mein Name ist seit gestern in den Überschriften. Und für Fragen an die Dienste gibt es ein Parlamentarisches Kontrollgremium, das vertraulich tagt.
 > 제 개인과는 아주 관계가 있습니다, 브란트 씨. 어제부터 제 이름이 헤드라인에 올랐으니까요. 그리고 정보기관에 대한 질문을 위해서는 비공개로 열리는 의회 통제위원회가 있습니다.
+
+**OSKAR:** Die Öffentlichkeit möchte heute Antworten, Frau Becker, nicht erst nach monatelangen Beratungen.
+> 대중은 오늘 답을 원합니다, 베커 씨. 몇 달의 심의가 끝난 뒤가 아니라요.
+
+**HANNA:** Eilige Antworten sind selten genaue. Wer sie belegen will, braucht Zeit, und die verlange ich auch für mich.
+> 서두른 답은 정확한 경우가 드뭅니다. 근거를 대려면 시간이 필요하고, 저 역시 그 시간을 요구합니다.
 
 **OSKAR:** Das Kontrollgremium ist die eine Schiene, die Aktuelle Stunde die andere. Ich halte es für sinnvoll, beides zu nutzen, weil Transparenz Vertrauen schafft.
 > 통제위원회가 한 갈래이고 시사 현안 토론이 다른 갈래입니다. 투명성이 신뢰를 만든다는 점에서 둘 다 활용하는 게 의미 있다고 봅니다.
@@ -171,6 +195,12 @@
 **PFLEGERIN:** Das wäre mir recht. Zimmer vierzehn, im ersten Stock, der Aufzug ist links. Wenn etwas ist, drücken Sie einfach den roten Knopf neben der Tür.
 > 그럼 좋겠어요. 14호실, 2층이고 엘리베이터는 왼쪽이에요. 무슨 일이 있으면 문 옆 빨간 버튼을 누르세요.
 
+**HANNA:** Danke, Schwester Anja, den roten Knopf merke ich mir. Gibt es etwas, das wir ihm besser nicht mitbringen sollten?
+> 고맙습니다, 안야 간호사님, 빨간 버튼 기억해 두겠습니다. 그분께 가져가지 않는 게 좋은 것이 있나요?
+
+**PFLEGERIN:** Keine Süßigkeiten, bitte, und nichts, was ihn aufregt. Aber das wissen Sie sicher besser als ich.
+> 단 것은 안 되고 그분을 흥분시킬 만한 것도 안 돼요. 하지만 그건 분명 저보다 잘 아시겠죠.
+
 ## Szene 5 — Kesslers Zimmer · D-4, 오후 케슬러의 방에서 첫 만남과 거절
 
 **KESSLER:** Gerhard, du kommst spät. Und du bringst mir nicht einen Freund, sondern eine Behörde ins Zimmer.
@@ -211,6 +241,12 @@
 
 **KESSLER:** Ich weiß, wer so schrieb. Ob er es heute noch tut, weiß ich nicht. Und selbst wenn ich es wüsste, Frau Becker, habe ich kein Interesse daran, ein Zeuge zu sein.
 > 그렇게 쓰던 사람은 압니다. 오늘도 그렇게 쓰는지는 모릅니다. 그리고 알더라도 베커 씨, 저는 증인이 될 생각이 없습니다.
+
+**HANNA:** Ich bitte Sie nicht, vor einem Gericht auszusagen. Ich möchte nur verstehen, wie jemand schreibt, der diese Vorschriften gelernt hat.
+> 법정에서 진술해 달라고 부탁하는 게 아닙니다. 이 규정들을 배운 사람이 어떻게 쓰는지 이해하고 싶을 뿐입니다.
+
+**KESSLER:** Verstehen ist der Anfang von allem, was danach kommt. Und danach kommt meistens eine Vorladung.
+> 이해는 그 뒤에 오는 모든 일의 시작이지요. 그리고 그다음에는 대개 소환장이 옵니다.
 
 **SEIDEL:** Wolfram, bitte, hör sie wenigstens an. Sie hat nicht vor, dich zu bedrohen, und sie hat auch keinen Haftbefehl in der Tasche.
 > 볼프람, 제발 적어도 이야기는 들어 봐. 그녀는 널 협박할 생각도 없고 체포영장을 주머니에 넣고 온 것도 아니야.
@@ -268,6 +304,12 @@
 **KESSLER:** Ich habe nichts getan, und das war der ganze Trick. Ich habe das Fernschreiben nicht weitergeleitet, ich habe es nicht eingetragen und habe dem diensthabenden Offizier nur gesagt, es sei ein technischer Fehler. Eine halbe Stunde später war es vorbei.
 > 아무것도 하지 않았습니다. 그게 전부였습니다. 문서를 전달하지도 등록하지도 않았고 당직 장교에게는 기술적 오류라고만 말했습니다. 삼십 분 뒤 상황은 끝났습니다.
 
+**HANNA:** Und der diensthabende Offizier hat Ihnen diese Erklärung geglaubt?
+> 그리고 당직 장교가 그 설명을 믿었습니까?
+
+**KESSLER:** Er war jung und müde und froh, dass es kein Problem gab. Man glaubt einem Vorgesetzten, wenn man ihm glauben will.
+> 그는 젊고 피곤했고 문제가 없다는 게 기뻤습니다. 믿고 싶을 때는 상관의 말을 믿게 되지요.
+
 **HANNA:** Sie haben also einen Befehl nicht weitergegeben, der eine Kette hätte auslösen können. Das ist nicht „nichts getan“, Herr Kessler, das ist ein Entschluss.
 > 연쇄를 일으킬 수 있던 명령을 전달하지 않으신 거네요. 그건 "아무것도 안 한 것"이 아니라 결단입니다, 케슬러 씨.
 
@@ -279,6 +321,12 @@
 
 **KESSLER:** Heute glaube ich, dass es eine Ausrede war. Ich habe geschwiegen, weil ich Angst hatte, einen Fehler zu melden und dafür bestraft zu werden. Dass es gut ausging, war Glück, kein Verdienst.
 > 오늘은 변명이었다고 믿습니다. 오류를 보고했다가 처벌받는 게 두려워서 침묵했습니다. 잘 풀린 건 운이었지 공로가 아니었습니다.
+
+**HANNA:** Dass Sie das so offen sagen, zeigt mir, dass es Sie all die Jahre beschäftigt hat.
+> 이렇게 솔직히 말씀하시는 걸 보면 그 세월 내내 마음에 걸려 있었던 것 같습니다.
+
+**KESSLER:** „Beschäftigt“ ist ein harmloses Wort. Es hat mich begleitet wie ein Stein im Schuh.
+> "마음에 걸렸다"는 건 순한 표현입니다. 신발 속 돌멩이처럼 저를 따라다녔지요.
 
 **HANNA:** Ich habe in meinem Beruf gelernt, dass Menschen selten aus reinem Heldenmut handeln. Meistens ist es eine Mischung aus Angst, Anstand und Zufall, und das nimmt dem Ergebnis nichts weg.
 > 제 직업에서 사람들이 순수한 용기만으로 행동하는 일은 드물다는 걸 배웠습니다. 대개 두려움과 품위와 우연이 섞여 있고, 그렇다고 결과의 가치가 줄어들지는 않습니다.

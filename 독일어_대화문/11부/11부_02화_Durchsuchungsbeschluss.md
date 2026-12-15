@@ -35,6 +35,12 @@
 **JUDITH:** Das stimmt, es sind drei Beschlüsse, aber ein einheitlicher Antrag mit drei Anlagen. Der Teil, der mir Kopfzerbrechen macht, ist die Begründung des Anfangsverdachts. Ich kann ihn nicht allein auf Lenk stützen, denn er ist ein Zeuge mit eigener Verstrickung.
 > 맞아, 영장은 세 개지만 신청서는 하나에 부록 셋이야. 나를 고민하게 하는 건 초동 혐의 이유서야. 렌크 하나만 근거로 삼을 수 없어, 그는 본인도 얽힌 증인이니까.
 
+**HANNA:** Wie viel Zeit hast du, bis die Richterin den Antrag auf dem Tisch haben muss?
+> 판사님이 신청서를 받아야 하기까지 시간이 얼마나 있어?
+
+**JUDITH:** Er muss heute noch bei Gericht eingehen. Deshalb habe ich schon um sechs Uhr angefangen.
+> 오늘 안에 법원에 접수돼야 해. 그래서 여섯 시부터 시작한 거야.
+
 **HANNA:** Du brauchst also Tatsachen, die unabhängig von Lenk existieren, und sie müssen aus Quellen stammen, die ein Gericht anerkennt.
 > 그러니까 렌크와 별개로 존재하는 사실이 필요하고, 법원이 인정하는 출처여야 한다는 거네.
 
@@ -97,6 +103,12 @@
 **PAUL:** Zwei Observationsvermerke aus den Jahren zweitausenddreiundzwanzig und zweitausendvierundzwanzig, jeweils mit Datum, Uhrzeit und Anzahl der Personen. Dazu eine Handelsregisterauskunft, die ich öffentlich einsehen kann und die den Geschäftsführer ausweist.
 > 2023년과 2024년의 감시 기록 두 건, 날짜·시각·인원수 포함입니다. 그리고 제가 공개적으로 열람할 수 있는 상업등기부 정보가 있고, 대표 이사를 확인해 줍니다.
 
+**JUDITH:** Wie verlässlich sind die Uhrzeiten in den Vermerken? Sind sie gegengeprüft?
+> 기록 속 시각은 얼마나 믿을 만하죠? 교차 확인됐나요?
+
+**PAUL:** Ja, jeder Vermerk wurde von zwei Beamten gegengezeichnet. Die zweite Unterschrift kann ich dir im Original zeigen.
+> 네, 기록마다 직원 두 명이 부서했어요. 두 번째 서명은 원본으로 보여 드릴 수 있어요.
+
 **JUDITH:** Das Handelsregister ist Gold wert, weil es jeder abrufen kann. Dann bauen wir die Begründung so: öffentliche Quelle, Geschäftsführer, Verbindung zu Lenks Liste, und die BfV-Vermerke nur als ergänzender Hinweis.
 > 상업등기부는 금값이야, 누구나 조회할 수 있으니까요. 그럼 이유서는 이렇게 짭니다. 공개 출처, 대표자, 렌크 목록과의 연결, 그리고 BfV 기록은 보충 단서로만.
 
@@ -117,6 +129,12 @@
 **JUDITH:** Weil seine Angaben durch mehrere unabhängige Tatsachen gestützt werden, Frau Richterin. Erstens das Handelsregister mit Geschäftsführer und Gesellschaftern. Zweitens Zahlungsflüsse, die wir aus einer früheren, rechtmäßig erhobenen Kontoauskunft kennen. Drittens ein Observationsvermerk der zuständigen Behörde.
 > 그의 진술이 여러 독립적인 사실로 뒷받침되기 때문입니다, 판사님. 첫째, 대표와 사원이 나오는 상업등기부. 둘째, 이전에 적법하게 얻은 계좌 조회로 알게 된 자금 흐름. 셋째, 관할 기관의 감시 기록입니다.
 
+**RICHTERIN:** Die Kontoauskunft, wann wurde sie erhoben, und auf welcher Rechtsgrundlage?
+> 계좌 조회는 언제 이루어졌고 어떤 법적 근거로 했습니까?
+
+**JUDITH:** Im Rahmen eines früheren Verfahrens, mit richterlichem Beschluss. Das Aktenzeichen liegt der Anlage zwei bei.
+> 이전 절차의 일환으로 법관의 결정을 받아 했습니다. 문서번호는 부록 2에 첨부돼 있습니다.
+
 **RICHTERIN:** Der dritte Punkt macht mir Sorgen. Woher stammt der Vermerk, und darf er in einem Strafverfahren verwendet werden? Ich möchte keinen Beschluss erlassen, der später am Beweisverwertungsverbot scheitert.
 > 세 번째 점이 걱정스럽습니다. 그 기록은 출처가 어디고 형사 절차에서 사용해도 되나요? 나중에 증거 사용 금지로 무산될 영장을 발부하고 싶지 않습니다.
 
@@ -131,6 +149,12 @@
 
 **RICHTERIN:** Das ist plausibel. Ich ordne die Durchsuchung der Geschäftsräume an und gestatte die Sicherstellung von Unterlagen und Datenträgern. Für die Beschlagnahme von Mobiltelefonen verlange ich allerdings eine gesonderte Verhältnismäßigkeitsprüfung, die Sie mir im Nachgang vorlegen.
 > 납득이 갑니다. 사무실 수색을 명하고 서류와 저장 매체의 압수를 허가합니다. 다만 휴대전화 압수는 별도의 비례성 심사를 요구하고, 이는 사후에 제출해 주십시오.
+
+**JUDITH:** Die Mobiltelefone betreffen vor allem die Geschäftsführer. Ich lege die Prüfung noch heute Abend vor.
+> 휴대전화는 주로 대표자들에게 해당합니다. 심사 자료는 오늘 저녁 안에 제출하겠습니다.
+
+**RICHTERIN:** Dann legen Sie bitte dar, welche Daten Sie konkret erwarten und warum ein milderes Mittel nicht genügt.
+> 그렇다면 구체적으로 어떤 데이터를 기대하는지, 그리고 왜 더 가벼운 수단으로는 충분하지 않은지 밝혀 주십시오.
 
 **JUDITH:** Das akzeptiere ich. Darf ich die Mitnahme zur Durchsicht nach Paragraf 110 der Strafprozessordnung ausdrücklich erwähnen, damit der Sicherungsumfang klar ist?
 > 받아들이겠습니다. 압수 범위가 분명하도록 형사소송법 제110조에 따른 검토용 반출을 명시해도 될까요?
@@ -193,6 +217,12 @@
 **KOWALSKI:** Ich übergebe den Beschluss persönlich dem Verantwortlichen oder, falls keiner da ist, dem Ranghöchsten vor Ort. Zwei Kollegen sichern die Ausgänge, zwei weitere gehen mit mir hinein. Die IT-Forensiker warten draußen, bis die Räume übersichtlich sind.
 > 제가 책임자에게, 없으면 현장의 최고 직급자에게 직접 영장을 전달합니다. 동료 둘이 출입구를 확보하고 둘은 저와 함께 들어갑니다. IT 포렌식 요원은 방이 정리될 때까지 밖에서 대기합니다.
 
+**JUDITH:** Und die Kollegen an den beiden anderen Standorten beginnen exakt zur selben Minute?
+> 그리고 다른 두 곳의 팀도 정확히 같은 분에 시작합니까?
+
+**KOWALSKI:** Ja, auf mein Funksignal um sechs Uhr. Jeder Einsatzleiter bestätigt per Funk, sobald der Beschluss übergeben ist.
+> 네, 6시 제 무전 신호에 맞춰서요. 각 책임자는 영장을 전달하는 즉시 무전으로 확인해 줍니다.
+
 **HANNA:** Ich bleibe hinter der Absperrung, bis Sie mich holen. Ich fasse nichts an, ich öffne nichts, und ich rede nur, wenn Frau Maier mich anspricht.
 > 저는 통제선 뒤에서 호출될 때까지 기다리겠습니다. 아무것도 만지거나 열지 않고, 마이어 검사님이 말을 걸 때만 이야기합니다.
 
@@ -237,8 +267,20 @@
 **KIRSTEN:** Ich rufe nur Herrn Winkler an. Hallo? Ja, hier ist Kirsten. Hier sind Polizei und Staatsanwaltschaft im Büro, sie haben einen Beschluss. Kommen Sie bitte sofort.
 > 빙클러 씨한테만 전화할게요. 여보세요? 네, 키르스텐이에요. 사무실에 경찰과 검찰이 와 있고 영장이 있어요. 지금 바로 와 주세요.
 
+**KOWALSKI:** Bitte bleiben Sie in der Nähe Ihres Schreibtischs, bis Herr Winkler eintrifft. Ich begleite Sie, wenn Sie etwas brauchen.
+> 빙클러 씨가 올 때까지 책상 근처에 계십시오. 필요한 게 있으면 제가 동행하겠습니다.
+
+**KIRSTEN:** Danke. Darf ich mir ein Glas Wasser holen? Meine Hände zittern ein bisschen.
+> 고맙습니다. 물 한 잔 가져와도 될까요? 손이 조금 떨려서요.
+
 **JUDITH:** Danke für die Ruhe, Frau Brandl. Herr Kowalski, bitte beginnen Sie mit dem Büro im ersten Stock, und die Forensiker sollen die Server im Technikraum zuerst abbilden, bevor wir etwas ausschalten.
 > 침착하게 대응해 주셔서 감사합니다, 브란들 씨. 코발스키 경위, 2층 사무실부터 시작하고 포렌식 요원들이 기기를 끄기 전에 기술실 서버를 먼저 이미징하도록 해 주세요.
+
+**KOWALSKI:** Die Forensiker bilden zuerst den Arbeitsspeicher der laufenden Geräte ab, danach die Festplatten. Jeder Datenträger bekommt ein Siegel und eine Nummer.
+> 포렌식 요원들이 먼저 가동 중인 기기의 메모리를 이미징하고 그다음 하드디스크를 합니다. 저장 매체마다 봉인과 번호가 붙습니다.
+
+**JUDITH:** Gut, und bitte die Hashwerte schon vor Ort im Protokoll vermerken, nicht erst im Labor.
+> 좋습니다. 해시값은 연구소가 아니라 현장에서 바로 조서에 기록해 주세요.
 
 **KOWALSKI:** Wird gemacht. Frau Becker, Sie können jetzt hereinkommen, aber bitte nur bis hierher, hinter die Linie. Ich möchte, dass Sie mir sagen, ob Ihnen etwas bekannt vorkommt.
 > 알겠습니다. 베커 씨, 이제 들어오셔도 되지만 여기 선 뒤까지만요. 눈에 익은 게 있는지 말씀해 주세요.

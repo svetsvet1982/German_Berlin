@@ -60,6 +60,12 @@
 **YUSUF:** Genau deshalb habe ich dir als Nächstes die Zwei-Quellen-Regel mitgebracht. Eine Behauptung gilt bei mir erst, wenn zwei unabhängige Quellen sie stützen.
 > 그래서 다음으로 이중 출처 규칙을 가져왔어. 내 기준에선 서로 독립된 두 출처가 뒷받침해야 주장이 인정돼.
 
+**HANNA:** Das ist eine vernünftige Regel. Sie schützt uns davor, uns in eine schöne Theorie zu verlieben, die nur auf einer einzigen Spur steht.
+> 합리적인 규칙이네. 단 하나의 단서 위에 서 있는 멋진 가설에 우리가 빠져 버리는 걸 막아 주니까.
+
+**YUSUF:** Eben. Und sie zwingt mich, bei jeder Behauptung aufzuschreiben, woher sie kommt, damit du sie später nachprüfen kannst.
+> 바로 그거야. 그리고 모든 주장마다 출처를 적게 만들어서, 네가 나중에 검증할 수 있게 해 줘.
+
 **HANNA:** Gut. Dann brauchen wir für Falk noch eine zweite Quelle, die nichts mit der Webseite zu tun hat. Handelsregister?
 > 좋아. 그럼 팔크에 대해선 웹사이트와 무관한 두 번째 출처가 필요해. 상업등기부일까?
 
@@ -76,6 +82,9 @@
 
 **YUSUF:** Ein bisschen findet man. Ein Zeitungsartikel von 2009 über einen Sicherheitsdienst auf dem Weihnachtsmarkt, ein Foto bei einer Spendenübergabe und ein Eintrag in einem Verbandsverzeichnis. Das war es auch schon.
 > 조금은 있어. 2009년 크리스마스 시장 경비에 관한 신문 기사, 기부금 전달식 사진, 협회 명부 등재. 그게 다야.
+
+**HANNA:** Das ist nicht viel, aber auch kleine Fundstücke gehören ins Protokoll. Notier bitte die Links gleich mit dem Abrufdatum.
+> 많지는 않지만 작은 발견물도 기록에 들어가야 해. 링크는 조회 날짜와 함께 바로 적어 줘.
 
 **HANNA:** Und seine Biografie? Eine Firmengründung 1996, das heißt, er war nach der Wende sofort selbstständig. Mit welchem Kapital?
 > 약력은? 1996년 창업이면 통일 직후 바로 독립했다는 거네. 어떤 자본으로?
@@ -130,6 +139,12 @@
 **YUSUF:** Die Ortsdaten sind sauber entfernt, aber die Kamera ist ein älteres Modell, und im Hintergrund sieht man ein Fenster mit einem Gitter und eine Wanduhr.
 > 위치 정보는 깔끔히 지워졌지만 카메라는 구형 모델이고, 배경에는 격자가 달린 창문과 벽시계가 보여.
 
+**HANNA:** Dass die Ortsdaten entfernt sind, finde ich schon auffällig. Bei einem harmlosen Regalfoto löscht man die Metadaten normalerweise nicht extra.
+> 위치 정보가 지워져 있다는 것 자체가 눈에 띄네. 평범한 서가 사진이라면 보통 메타데이터를 일부러 지우지 않잖아.
+
+**YUSUF:** Stimmt, bei privaten Fotos bleiben sie meistens drin. Ein Beweis ist das aber nicht, manche Programme löschen sie beim Hochladen automatisch.
+> 맞아, 개인 사진에는 대개 그대로 남아 있지. 하지만 증거는 아니야, 어떤 프로그램은 업로드할 때 자동으로 지우거든.
+
 **HANNA:** Zoom die Wanduhr heran. Ich sehe ein Logo auf dem Zifferblatt, und darunter etwas, das nach einer Firmenbeschriftung aussieht.
 > 벽시계를 확대해 봐. 문자판에 로고가 보이고 그 밑에 회사 표기 같은 게 있어.
 
@@ -170,6 +185,12 @@
 
 **YUSUF:** Ich habe eine Kurzstrecke gekauft, weil ich dachte, wir fahren nur drei Stationen. Ich habe nicht mitgezählt, dass wir am Alexanderplatz eingestiegen sind.
 > 세 정거장만 갈 줄 알고 단거리 표를 샀어. 알렉산더 광장에서 탄 건 세지 않았네.
+
+**HANNA:** Auf dem Ticket steht doch, wie viele Stationen gelten. Hast du nicht draufgeschaut?
+> 표에 몇 정거장까지 유효한지 적혀 있잖아. 안 봤어?
+
+**YUSUF:** Ich habe auf die Uhr geschaut, nicht aufs Ticket. Wir waren ohnehin spät dran.
+> 표가 아니라 시계를 봤어. 어차피 우리가 늦었잖아.
 
 **KONTROLLEUR:** Eine Kurzstrecke gilt für drei Stationen, der Zug hat aber schon die fünfte Station hinter sich. Das ist ein Fahren mit ungültigem Fahrschein, und das kostet sechzig Euro.
 > 단거리 표는 세 정거장까지 유효한데 열차는 이미 다섯 번째 정거장을 지났어요. 유효하지 않은 승차권으로 탄 것이고, 육십 유로입니다.
@@ -224,6 +245,12 @@
 **YUSUF:** Dann nehme ich die Sahne, ein Mann muss mutig sein. Und bringen Sie bitte schon einmal drei Gläser Wasser, meine Kollegin kommt bestimmt gleich.
 > 그럼 생크림 넣을게요, 남자는 용감해야죠. 그리고 물을 세 잔 미리 가져다주세요, 제 동료가 곧 올 거예요.
 
+**KELLNERIN:** Und zu Ihrer Quiche: Wir haben sie mit Spinat oder mit Tomate. Welche Sorte möchten Sie?
+> 그리고 키슈는 시금치나 토마토로 있어요. 어느 쪽으로 하시겠어요?
+
+**HANNA:** Dann bitte die mit Spinat. Sagen Sie unserer Kollegin bitte, dass wir am Fenster sitzen, falls sie uns nicht gleich sieht.
+> 그럼 시금치로 주세요. 동료가 우리를 바로 못 보면 창가에 앉아 있다고 전해 주세요.
+
 **KELLNERIN:** Sehr gern. Ihre Kollegin hat eben die Tür aufgemacht, und sie sieht aus, als suche sie jemanden.
 > 좋아요. 동료분이 방금 문을 열고 들어오셨는데, 누굴 찾는 것 같아요.
 
@@ -261,6 +288,12 @@
 
 **JUDITH:** Ganz so einfach ist es nicht, aber ungefähr. Frei zugängliche Informationen darf jeder verwenden, aber ihre Zusammenführung zu einem Persönlichkeitsprofil kann trotzdem ein Eingriff sein. Dokumentiert bitte immer, woher ihr was habt.
 > 그렇게 단순하진 않지만 대충 그래. 자유롭게 접근 가능한 정보는 누구나 쓸 수 있지만, 그것들을 인물 프로필로 합치면 여전히 침해가 될 수 있어. 어디서 뭘 얻었는지 항상 기록해 둬.
+
+**YUSUF:** Verstanden. Dann trenne ich im Protokoll sauber, was einzeln öffentlich ist und was erst durch unsere Zusammenstellung entsteht.
+> 알겠어요. 그럼 기록에서 각각 공개된 것과 우리가 모아서 비로소 생긴 것을 깔끔하게 구분할게요.
+
+**JUDITH:** Genau so, und halte auch fest, zu welchem Zweck ihr es zusammenstellt. Das ist später bei der Abwägung wichtig.
+> 바로 그렇게 해요. 그리고 어떤 목적으로 모으는지도 적어 두세요. 나중에 비교형량할 때 중요하거든요.
 
 **HANNA:** Das machen wir, Yusuf führt ein Quellenprotokoll mit Datum, Link und Screenshot. Und was ist mit dem PDF mit dem Kürzel T.W.?
 > 그렇게 하고 있어, 유수프가 날짜, 링크, 스크린샷이 있는 출처 기록을 써. 그리고 T.W.가 있는 PDF는?

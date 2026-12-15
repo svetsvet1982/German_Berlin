@@ -44,6 +44,12 @@
 **EMPFANG:** Gleich neben dem Schließfach. Nehmen Sie die Nummer mit, damit Sie Ihren Mantel wiederbekommen. Und Frau Rosenthal erkennen Sie an dem grauen Schal. Sie freut sich auf Ihren Besuch.
 > 사물함 바로 옆이에요. 외투를 다시 찾으시려면 번호표를 가져가세요. 로젠탈 씨는 회색 목도리로 알아보실 거예요. 방문을 기다리고 계십니다.
 
+**HANNA:** Vielen Dank. Wie komme ich in den ersten Stock, mit dem Aufzug oder über die Treppe?
+> 감사합니다. 2층에는 어떻게 가나요, 엘리베이터인가요 계단인가요?
+
+**EMPFANG:** Der Aufzug ist gleich rechts neben der Garderobe. Oben folgen Sie einfach dem Gang bis zur Glastür, dort steht "Lesesaal" darauf.
+> 엘리베이터는 외투 보관소 바로 오른쪽에 있어요. 올라가시면 복도를 따라 유리문까지 가시면 되고, 거기에 "열람실"이라고 적혀 있습니다.
+
 ## Szene 2 — Lesesaal · 열람실, 오전
 
 **POHL:** Hanna, da bist du ja. Ich habe Frau Rosenthal schon Bescheid gesagt. Mirjam, das ist die Frau, von der ich dir erzählt habe.
@@ -85,6 +91,12 @@
 **ROSENTHAL:** Eine «Alpenland-Treuhand», mehr nicht. Ich habe nie herausgefunden, wer dahinter stand. Nach dem Krieg gab es ein Rückstellungsverfahren, das mein Großvater nicht mehr erlebt hat, und es endete mit einem Vergleich über einen Bruchteil des Wertes.
 > «알펜란트 수탁회사»라는 것뿐이에요. 뒤에 누가 있었는지는 끝내 못 알아냈어요. 전후에 반환 절차가 있었는데 할아버지는 그걸 보지 못하셨고, 가치의 일부만 받는 화해로 끝났습니다.
 
+**HANNA:** Ein Rückstellungsverfahren, das mit einem Vergleich über einen Bruchteil endet, hören wir leider oft. Haben Sie die Unterlagen dazu noch?
+> 가치의 일부만 받는 화해로 끝나는 반환 절차라니, 안타깝게도 자주 듣는 이야기예요. 그에 관한 서류는 아직 갖고 계신가요?
+
+**ROSENTHAL:** Nur eine Abschrift des Vergleichs. Ich habe sie jahrelang in einer Schublade gelassen und kaum angesehen, weil mich schon die Zahl darin wütend macht.
+> 화해 조서 사본만 있어요. 몇 년 동안 서랍에 두고 거의 보지 않았어요, 거기 적힌 액수만으로도 화가 나서요.
+
 **POHL:** So, der Tee. Mirjam, du trinkst ihn mit Zitrone, ich habe es mir gemerkt. Und für Hanna Pfefferminze, falls das recht ist.
 > 자, 차예요. 미리암은 레몬을 넣어 마시지, 기억했어. 한나는 페퍼민트로 했는데 괜찮겠지.
 
@@ -113,6 +125,12 @@
 
 **HANNA:** Nein. Er wurde trotzdem weiter überwacht, und was meine Mutter berichtet hat, wurde auf eine Weise verwendet, die sie nicht vorhergesehen hat. Sie war in einem System gefangen, das sie nicht gebaut hat, und gleichzeitig war sie ein Teil davon.
 > 아니요. 아버지는 그래도 계속 감시당했고, 어머니가 보고한 내용은 예상치 못한 방식으로 쓰였어요. 어머니는 자기가 만들지 않은 체제에 갇혀 있었고 동시에 그 체제의 일부였어요.
+
+**ROSENTHAL:** Es klingt, als hätte Ihre Mutter lange allein mit diesem Wissen gelebt. Hat sie mit Ihnen darüber gesprochen?
+> 어머니가 오랫동안 혼자 그 사실을 안고 사신 것 같네요. 당신께 그 이야기를 하셨나요?
+
+**HANNA:** Erst vor Kurzem. Wir haben gerade erst angefangen, darüber zu reden, und es fällt uns beiden nicht leicht.
+> 얼마 전에야요. 이제 막 이야기를 시작했고, 우리 둘 다 쉽지 않아요.
 
 **ROSENTHAL:** Opfer und Rädchen zugleich. Dieses Wort habe ich in meiner Familie nie gehört, weil bei uns immer klar war, wer was war.
 > 피해자이면서 톱니이기도 한 거네요. 저희 집에서는 그런 말을 들어 본 적이 없어요. 누가 무엇이었는지 항상 분명했으니까요.
@@ -176,6 +194,12 @@
 **YUSUF:** Das genügt, um anzufangen. Ich schaue in die digitalisierten Zeitungen der Nationalbibliothek, die haben in dieser Zeit Kundmachungen und Handelsregister-Einträge, und ich lasse parallel den englischen Handelsregisterindex laufen.
 > 시작하기엔 충분해. 국립도서관의 디지털 신문을 볼게. 그 시기 공고와 상업 등기 기재가 있거든. 동시에 영국 상업 등기 색인도 돌려 놓을게.
 
+**HANNA:** Gut, dann konzentrierst du dich auf die Zeitungen und das englische Register. Ich melde mich, sobald wir im Grundbuchgericht etwas in der Hand haben.
+> 좋아, 그럼 너는 신문과 영국 등기부에 집중해. 등기 법원에서 뭔가 손에 들어오면 연락할게.
+
+**YUSUF:** Und ich schicke dir alles, was ich finde, in einem Ordner, mit Datum und Fundort, damit du es nicht erst sortieren musst.
+> 나는 찾은 걸 전부 날짜와 출처를 붙여 폴더 하나로 보낼게, 네가 따로 정리하지 않아도 되게.
+
 ## Szene 5 — Café am Stephansplatz · 슈테판 광장 근처 카페, 점심
 
 **KELLNER:** Grüß Gott, meine Damen. Ich habe Ihnen den Tisch am Fenster freigehalten. Hier sind die Karten, und die Tagesempfehlung steht auf der Tafel.
@@ -208,6 +232,12 @@
 **HANNA:** Ich habe lange geglaubt, Abstand sei die Voraussetzung für Gerechtigkeit. Inzwischen glaube ich, dass Nähe auch ein Weg ist, richtig hinzusehen, solange man dabei nicht aufhört, genau zu sein.
 > 오랫동안 거리가 정의의 전제라고 믿었어. 지금은 가까이 있는 것도 제대로 보는 한 방법이라고 생각해. 그러면서 정확함만 잃지 않으면 돼.
 
+**ROSENTHAL:** Den Satz merke ich mir. Genau sein und trotzdem nah sein, das haben mir die meisten Beamten nicht zugetraut.
+> 그 문장은 기억해 둘게. 정확하면서도 가까이 있는 것, 대부분의 공무원은 그걸 못할 거라고 생각했거든.
+
+**HANNA:** Ich lerne es selbst gerade erst, und manchmal gelingt es mir nur dank Menschen wie dir.
+> 나도 이제 막 배우는 중이고, 가끔은 너 같은 사람들 덕분에만 해내.
+
 **KELLNER:** So, die Suppe für die Damen, vorsichtig, sie ist heiß. Der Wein kommt gleich. Soll ich die Gnocchi gleich nachschicken oder erst später?
 > 자, 두 분 수프입니다. 뜨거우니 조심하세요. 와인은 곧 나옵니다. 뇨키는 바로 이어서 보낼까요, 아니면 나중에요?
 
@@ -233,6 +263,12 @@
 
 **BEAMTIN:** Fotografieren ist nicht gestattet. Aber ich kann Ihnen beglaubigte Abschriften ausstellen, das dauert etwa eine Stunde. Setzen Sie sich bitte in den Wartebereich.
 > 촬영은 허용되지 않습니다. 하지만 인증 사본을 발급해 드릴 수 있고, 약 한 시간 걸려요. 대기 공간에 앉아 계세요.
+
+**POHL:** Eine Stunde ist zumutbar. Warten habe ich in meinem Beruf gelernt, Mirjam, setzen wir uns und lassen die Abschriften in Ruhe entstehen.
+> 한 시간은 감수할 만해요. 직업상 기다리는 건 익혔어요, 미리암, 앉아서 사본이 차분히 만들어지게 두죠.
+
+**ROSENTHAL:** Ich nehme es gelassen. Nach drei Jahren Warten ist eine Stunde fast ein Geschenk.
+> 저는 담담해요. 3년을 기다린 뒤라 한 시간은 거의 선물이에요.
 
 **YUSUF:** Hanna, ich bin wieder da. Ich habe in der Zeitung etwas gefunden. In der Wiener Zeitung vom Oktober siebenundfünfzig steht eine Kundmachung der Alpenland-Treuhand über eine Gesellschaftsänderung. Und jetzt wird es interessant.
 > 한나, 나 돌아왔어. 신문에서 뭔가 찾았어. 1957년 10월 빈 신문에 알펜란트 수탁회사의 회사 변경 공고가 있어. 이제부터 흥미로워.

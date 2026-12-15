@@ -42,6 +42,12 @@
 **VERKÄUFERIN:** Pfefferminze und Kamille. Ich gebe Ihnen einen Deckel dazu, damit Sie sich nicht verbrennen. Zusammen sechs Euro zehn.
 > 페퍼민트와 카모마일 있어요. 데지 않도록 뚜껑을 드릴게요. 합쳐서 6유로 10센트입니다.
 
+**JUDITH:** Dann trink den Tee langsam und iss wenigstens ein Stück von meiner Semmel. Ich schaffe sie ohnehin nicht allein.
+> 그럼 차는 천천히 마시고 내 젬멜도 한 조각은 먹어. 어차피 나 혼자서는 다 못 먹어.
+
+**HANNA:** Ein kleines Stück nehme ich, danke. Ich merke erst jetzt, wie hungrig ich eigentlich bin.
+> 작은 조각 하나만 받을게, 고마워. 이제야 내가 얼마나 배고픈지 알겠어.
+
 **JUDITH:** Ich zahle für uns beide. Und könnten Sie mir sagen, wann der nächste Zug nach Berlin fährt? Ich muss heute Abend zurück, falls alles glattläuft.
 > 두 사람 몫은 제가 낼게요. 그리고 다음 베를린행 기차가 언제 있는지 알려 주시겠어요? 모든 게 순조로우면 오늘 저녁에 돌아가야 해서요.
 
@@ -89,6 +95,12 @@
 **GRUBER:** Er hatte gestern Abend eine warme Mahlzeit, hat sieben Stunden geschlafen und ist von einem Arzt untersucht worden. Es gibt ein Protokoll, ich gebe Ihnen eine Kopie.
 > 어젯밤 따뜻한 식사를 했고 일곱 시간 잤으며 의사의 진찰도 받았습니다. 기록이 있고 사본을 드리겠습니다.
 
+**HANNA:** Das ist gut. Wurde er auch darüber belehrt, dass er jederzeit eine Pause verlangen kann?
+> 좋네요. 그가 언제든 휴식을 요구할 수 있다는 점도 고지받았나요?
+
+**GRUBER:** Ja, das steht in der schriftlichen Belehrung, und Doktor Hofer hat es ihm vor der Unterschrift noch einmal erklärt.
+> 네, 서면 고지서에 적혀 있고 호퍼 박사가 서명 전에 한 번 더 설명했습니다.
+
 **JUDITH:** Danke, das legen wir den Akten bei. Eine Frage noch: Hat er irgendetwas zu seinem Gepäck oder seinen Unterlagen gesagt? Er hatte einen Koffer dabei.
 > 감사합니다, 기록에 첨부하겠습니다. 하나 더요. 소지품이나 서류에 대해 뭐라고 했나요? 가방을 갖고 있었잖아요.
 
@@ -123,6 +135,12 @@
 
 **JUDITH:** Und jede neue Information bekommt eine Prüfliste: Wer kann das bestätigen, welches Dokument gibt es, wann können wir es prüfen? Erst wenn zwei unabhängige Quellen übereinstimmen, gilt es als belastbar.
 > 그리고 새 정보마다 검증 목록을 만들어. 누가 확인해 줄 수 있고, 어떤 문서가 있고, 언제 확인할 수 있는지. 서로 독립된 두 출처가 일치해야 비로소 신뢰할 만하다고 봐.
+
+**HANNA:** Dann lege ich eine Tabelle an: links seine Aussage, rechts der Beleg und ganz rechts das Datum der Prüfung. So sehen wir sofort, was noch offen ist.
+> 그럼 표를 만들게. 왼쪽에 그의 진술, 오른쪽에 증빙, 맨 오른쪽에 검증 날짜. 그러면 아직 열린 게 뭔지 바로 보여.
+
+**JUDITH:** Gute Idee. Und markiere jede Zeile, die nur auf seiner Aussage beruht, mit einer eigenen Farbe.
+> 좋은 생각이야. 그리고 그의 진술에만 의존하는 행은 따로 색을 표시해.
 
 **HANNA:** Ich habe außerdem vor, ihn nicht zu drängen. Ein Mann wie Aurich kennt Druck, er arbeitet seit dreißig Jahren mit Druck. Ich möchte ihn lieber ausreden lassen und dann nachfragen.
 > 그리고 그를 재촉하지 않을 생각이야. 아우리히 같은 남자는 압박을 알고, 30년째 압박 속에서 일해 왔어. 오히려 끝까지 말하게 한 다음 되묻는 쪽이 낫다고 봐.
@@ -206,6 +224,12 @@
 **AURICH:** Meine Rechnungen an die Stiftung liegen bei meinem Steuerberater in Zürich. Er weiß nicht, was sie bedeuten, er hat sie nur abgeheftet. Ich gebe Ihnen seinen Namen.
 > 재단에 보낸 청구서는 취리히의 세무사에게 있습니다. 그는 그게 무슨 의미인지 모르고 철해만 뒀어요. 그의 이름을 드리겠습니다.
 
+**JUDITH:** Wissen Sie, ob Ihr Steuerberater die Rechnungen an andere Stellen weitergegeben hat?
+> 세무사가 그 청구서를 다른 곳에 넘겼는지 아십니까?
+
+**AURICH:** Davon gehe ich nicht aus. Er hat sie nur abgeheftet, so wie er alles abheftet, ohne zu fragen.
+> 그럴 거라고 보지 않습니다. 그는 늘 그렇듯 묻지 않고 철해 두기만 했어요.
+
 **HANNA:** Danke. Frau Maier, ich schlage vor, dass wir den Namen sofort an Frau Keller in Zürich weitergeben, damit die Unterlagen gesichert werden, bevor jemand anderes sie findet.
 > 감사합니다. 마이어 검사님, 그 이름을 즉시 취리히의 켈러 검사에게 넘겨 서류가 다른 사람 손에 들어가기 전에 확보하자고 제안합니다.
 
@@ -240,6 +264,12 @@
 
 **AURICH:** Als «Stipendien» und «Forschungsmittel» an Jugendgruppen und Kulturvereine, die in ihren Satzungen harmlos klingen. Die Verwendung wurde von einem Ausschuss festgelegt, der zweimal im Jahr tagte.
 > 정관에는 무해하게 들리는 청소년 단체와 문화 협회에 «장학금»과 «연구비» 명목으로 갔습니다. 사용 내역은 해마다 두 번 열리는 위원회가 정했어요.
+
+**JUDITH:** Das heißt, auf dem Papier war jede einzelne Zahlung für sich genommen unauffällig.
+> 즉 서류상으로는 개별 지급 하나하나가 눈에 띄지 않았다는 말씀이죠.
+
+**AURICH:** Das war die Konstruktion. Erst in der Summe und im Zusammenhang mit dem Ausschuss ergibt sich ein Bild, und das setzen Sie gerade zusammen.
+> 그게 이 구조였습니다. 합계와 위원회와의 연관 속에서야 그림이 나오는데, 지금 그걸 맞추고 계신 거죠.
 
 **JUDITH:** Wer saß in diesem Ausschuss?
 > 이 위원회에는 누가 앉아 있었나요?
@@ -290,6 +320,12 @@
 
 **HANNA:** Er will, dass jemand sagt, er sei kein Fanatiker. Ich werde es nicht sagen, aber ich werde ihn wissen lassen, dass ich zuhöre.
 > 광신자가 아니라고 누가 말해 주길 원해. 그 말은 안 할 거지만, 내가 듣고 있다는 건 알게 할게.
+
+**JUDITH:** Dann bleib bei deiner Linie: höflich, aufmerksam, ohne Zusagen. Wenn er etwas Persönliches fragt, antwortest du knapp und gibst die Frage an mich zurück.
+> 그럼 네 방침대로 해. 정중하고 주의 깊게, 약속은 없이. 개인적인 걸 물으면 짧게 답하고 질문은 나한테 돌려.
+
+**HANNA:** Das passt zu meinem Plan. Ich sage nur, was ins Protokoll gehört, und lasse das andere stehen.
+> 내 계획과 맞아. 조서에 들어갈 것만 말하고 나머지는 그냥 둘게.
 
 **GRUBER:** Ein Hinweis aus meiner Erfahrung mit Aussagewilligen: Sie wollen am Ende immer etwas hören. Das ist der Hebel, aber auch das Risiko. Wer ihm das Gefühl gibt, verstanden zu werden, darf ihm nicht das Gefühl geben, entlastet zu werden.
 > 진술 의사가 있는 사람들에 대한 제 경험상 하나 말씀드리죠. 그들은 결국 늘 뭔가를 듣고 싶어 합니다. 그게 지렛대이자 위험이에요. 이해받는다는 느낌을 주는 사람이 면죄받는다는 느낌까지 주면 안 됩니다.
