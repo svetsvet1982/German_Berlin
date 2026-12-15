@@ -137,6 +137,18 @@
 **KESSLER:** Sie lag in einem Safe bei einem Sicherheitsunternehmen, dessen Gesellschafter Kameraden waren. Im Jahr 2009 wurde das Unternehmen verkauft, und die Mappe ging an einen Treuhänder, der dem Käufer nahestand. Der Käufer war eine Stiftung, hinter der ein Anwalt stand. Ich kannte nur den Titel, den man ihm gab: «Der Notar».
 > 동지들이 지분을 가진 경비 회사 금고에 있었어요. 2009년에 그 회사가 팔렸고 서류철은 인수자와 가까운 수탁자에게 넘어갔습니다. 인수자는 재단이었고 그 뒤에 변호사가 있었어요. 내가 아는 건 그에게 붙은 칭호뿐입니다. "공증인".
 
+**JUDITH:** Haben Sie vor dieser Aussage mit jemandem über diese Einzelheiten gesprochen, auch mit Frau Becker?
+> 이 진술 전에 이런 세부 사항을 누구와 이야기한 적이 있습니까? 베커 씨와도요.
+
+**KESSLER:** Nein. Frau Becker hat sich im Gegenteil geweigert, mir irgendetwas zu zeigen, bevor die Kamera lief. Das hat mich erst misstrauisch gemacht und dann überzeugt.
+> 아니요. 오히려 베커 씨는 카메라가 돌기 전에는 나에게 아무것도 보여 주지 않으려 했어요. 처음엔 불신하게 했고 그다음엔 납득시켰습니다.
+
+**JUDITH:** Würden Sie die Mappe wiedererkennen, wenn man sie Ihnen vorlegte?
+> 그 서류철을 보여 드리면 알아보시겠습니까?
+
+**KESSLER:** Am Einband sofort: grünes Leinen, Messingecken. Und an drei Randnotizen in meiner Handschrift. Ich habe damals das Kapitel über Registrierschemata geschrieben. Ich schäme mich dafür, aber ich kann es nicht abstreiten.
+> 표지로 바로요. 녹색 천에 놋쇠 모서리죠. 그리고 내 필체로 된 여백 메모 세 개로. 그때 등록 체계 장을 내가 썼어요. 부끄럽지만 부인할 수는 없습니다.
+
 ## Szene 4 — Außenministerium Riga, Monitorraum · D-1 · 11 Uhr 15
 
 **TAMM:** Hanna, komm schnell her, Kalniņa lässt mich die Aufzeichnung live mitsehen. Er hat gerade «Berliner Zeit» gesagt. Weißt du, was das bedeutet? Das erklärt, warum die Zeitangabe in allen Dokumenten dieselbe Abweichung hat.
@@ -168,6 +180,15 @@
 
 **KALNINA:** Dann schicke ich der Zivilschutzbehörde bereits die Vorabinformation: Es wird heute Abend einen Versuch geben, eine gefälschte Warnung zu senden. Ich nenne keine Details, nur die Uhrzeit und die Bitte um Bereitschaft.
 > 그럼 민방위 당국에 벌써 사전 통지를 보내겠어요. 오늘 저녁 위조 경보 발송 시도가 있을 거라고요. 세부는 밝히지 않고 시각과 대기 요청만 전해요.
+
+**YUSUF:** Darf ich eine nicht juristische Frage stellen? Warum hat die Gegenseite die Mappe nicht längst vernichtet, wenn sie so belastend ist?
+> 법률 문제가 아닌 질문 하나 해도 돼? 그렇게 불리한 서류철이라면 상대는 왜 진작 없애지 않았을까?
+
+**HANNA:** Weil sie Macht bedeutet. Wer die Mappe besitzt, kann Fälschungen herstellen und alte Kameraden erpressen, die ihre Vergangenheit nicht offen sehen wollen. Solche Dinge vernichtet man nicht, man versteckt sie.
+> 그건 권력이기 때문이야. 서류철을 가진 사람은 위조물을 만들 수 있고 과거가 드러나길 원치 않는 옛 동지들을 협박할 수도 있어. 이런 건 없애지 않고 숨겨 두는 거야.
+
+**KALNINA:** Dann muss Frau Maier dafür sorgen, dass sie nicht mehr versteckt bleibt. Und wir müssen dafür sorgen, dass dieser Abend ohne Panik endet.
+> 그럼 마이어 검사님이 더는 숨겨져 있지 않도록 해야겠죠. 그리고 우리는 오늘 저녁이 공황 없이 끝나도록 해야 하고요.
 
 ## Szene 5 — Außenministerium Riga, Besprechungszimmer · D-1 · 14 Uhr 30
 
@@ -204,6 +225,18 @@
 **KESSLER:** Frau Becker, ich bin kein Held, ich habe es Ihnen gesagt. Aber wenn Sie wollen, nenne ich es das Wenigste, was ich schulde. Und jetzt würde ich sehr gern einen Kaffee trinken, einen anständigen, wenn es so etwas in dieser Stadt gibt.
 > 베커 씨, 영웅이 아니라고 말씀드렸죠. 하지만 원하신다면 내가 갚아야 할 최소한이라고 부르죠. 그리고 이제 정말 커피 한 잔을 마시고 싶어요. 이 도시에 제대로 된 게 있다면요.
 
+**JUDITH:** Ich lasse Ihnen einen frischen Kaffee aus dem Café gegenüber holen. Die Kantine hier kann ich selbst nur lauwarm empfehlen.
+> 맞은편 카페에서 갓 내린 커피를 가져오게 하죠. 이 건물 구내식당 커피는 저도 미지근하다고밖에 못 해요.
+
+**KESSLER:** Das ist die erste Zeugenvergünstigung, die ich annehme. Gern mit Zucker, und wenn es geht, ohne Protokoll.
+> 제가 받아들이는 첫 증인 혜택이군요. 설탕 넣어서요. 가능하면 조서 없이요.
+
+**HANNA:** Ich bestelle gleich zwei. Und ich rufe die Klinik an, ob Herr Seidel Sie heute Abend besuchen lassen darf, mit dem Arzt abgestimmt.
+> 바로 두 잔 주문할게요. 그리고 병원에 전화해서 저녁에 자이델 씨 면회가 가능한지 의사와 협의해 볼게요.
+
+**KESSLER:** Tun Sie das. Und sagen Sie ihm, dass ich nichts ausgelassen habe. Er wird es nicht glauben, aber er wird lächeln.
+> 그렇게 해 주세요. 그리고 내가 아무것도 빼먹지 않았다고 전해 줘요. 믿지는 않겠지만 웃을 겁니다.
+
 ## Szene 6 — Hubschrauberlandeplatz bei Riga, dann Dienstwagen · D-1 · 리가 외곽 헬기장에서 남쪽으로, 오후 3시 40분
 
 **ROTH:** Hanna, steig ein, der Hubschrauber wartet. Mit dem Auto wären es von Riga siebeneinhalb Stunden, also fliegen wir bis Marijampolė und fahren die letzte Strecke. Ich will um Viertel nach acht am Schaltschrank sein. Der polnische Grenzschutz erwartet uns.
@@ -220,6 +253,12 @@
 
 **ROTH:** Genau deshalb fahre ich. Tamm sagt, die Cell-Broadcast-Meldung läuft über das Gateway und hat damit zwei Freigaben. Aber für den Fall, dass die Täter einen anderen Weg haben, sollten wir die Hardware sichern, bevor sie genutzt wird.
 > 그래서 가는 거야. 탐 말로는 셀 브로드캐스트 메시지는 게이트웨이를 거치니 승인이 두 번 필요하대. 하지만 범인에게 다른 경로가 있을 경우를 대비해 사용되기 전에 하드웨어를 확보해야 해.
+
+**HANNA:** Und wer wartet dort außer den polnischen Kollegen? Wenn das Modul Teil einer Operation ist, beobachtet vielleicht jemand den Schrank.
+> 거기서 폴란드 동료들 말고 누가 기다려? 그 모듈이 작전의 일부라면 누군가 함을 지켜보고 있을지도 몰라.
+
+**ROTH:** Deshalb stehen zwei Streifenwagen unauffällig in der Nähe, und seit Mittwoch hängt eine Wärmebildkamera an einem Mast. Wenn sich jemand nähert, sehen wir es.
+> 그래서 순찰차 두 대가 눈에 띄지 않게 가까이 있고 수요일부터 열화상 카메라가 기둥에 걸려 있어. 누가 접근하면 우리가 봐.
 
 **HANNA:** Und ich bin als Privatperson dabei, ohne Auftrag. Das heißt, ich fasse nichts an, ich nehme nichts mit, und alles, was ich sehe, läuft über die polnischen Kollegen. Das habe ich Judith versprochen.
 > 그리고 나는 임무 없는 민간인으로 동행해. 즉 아무것도 만지지 않고 가져가지 않고, 내가 보는 모든 것은 폴란드 동료들을 통해 처리돼. Judith에게 그렇게 약속했어.
@@ -252,6 +291,12 @@
 
 **ROTH:** Bitte nichts abziehen, ohne dass wir fotografiert haben. Hanna, ruf Tamm an. Er soll uns sagen, ob die Seriennummer des Moduls mit der Rechnung übereinstimmt.
 > 사진 찍기 전에는 아무것도 뽑지 마세요. 한나, 탐에게 전화해. 모듈의 일련번호가 청구서와 일치하는지 말해 달라고.
+
+**GRENZER:** Verstanden. Ich fotografiere jede Seite, auch die Rückseite, und lege ein Maßband daneben. Das Modul trägt ein Etikett, von dem jemand die Herstellerangabe abgekratzt hat.
+> 알겠습니다. 모든 면을, 뒷면까지 촬영하고 옆에 줄자를 놓겠습니다. 모듈에 붙은 라벨에서 누군가 제조사 표기를 긁어냈습니다.
+
+**HANNA:** Dann vermerken Sie bitte die Kratzspuren, auch wenn sie unwichtig scheinen. Ein Verteidiger fragt später genau danach.
+> 그럼 긁힌 흔적도 기록해 주세요. 중요해 보이지 않아도요. 나중에 변호인이 정확히 그걸 묻습니다.
 
 **HANNA:** Tamm, hier ist Hanna. Wir haben das Modul vor uns. Seriennummer endet auf B-0417, Hersteller unbekannt, eine SIM-Karte eines lettischen Anbieters.
 > 탐, 한나야. 모듈이 눈앞에 있어. 일련번호는 B-0417로 끝나고 제조사는 알 수 없어. 라트비아 통신사 SIM 카드가 들어 있어.
@@ -302,6 +347,12 @@
 
 **KALNINA:** Das ist ein gutes Ergebnis, aber ich möchte es nüchtern lesen. Wir haben einen Angriff verhindert, nicht den Gegner besiegt. Herr Tamm, was meldet das Gateway zum Ausgangsmodul der Täter?
 > 좋은 결과지만 냉정하게 읽고 싶어요. 우리는 공격을 막았을 뿐 상대를 이긴 게 아니에요. 탐 씨, 가해자의 출발 모듈에 대해 게이트웨이는 뭐라고 하나요?
+
+**HANNA:** Ilze, ich wünsche mir, dass das Ministerium morgen früh eine nüchterne Erklärung abgibt. Keine Siegerpose, nur Fakten: Es gab einen Versuch, er wurde verhindert, die Untersuchung läuft.
+> 일제, 내일 아침 외무부가 냉정한 성명을 냈으면 해요. 승리 자세 없이 사실만. 시도가 있었고, 저지됐고, 조사가 진행 중이라고요.
+
+**KALNINA:** Das habe ich auch vor. Ich formuliere es mit Herrn Petrauskas nach dem Prinzip, das wir entwickelt haben: Tatsache, Hinweis, Tatsache. Und ich erwähne die polnischen Kollegen ausdrücklich.
+> 저도 그럴 생각이에요. 페트라우스카스 씨와 우리가 만든 원칙대로 쓰겠어요. 사실, 지적, 사실. 폴란드 동료들도 분명히 언급할 거예요.
 
 **TAMM:** Der Zugang ist gesperrt, das SIM-Modul liegt versiegelt in Polen. Wir haben gesichert, was auf den Servern lag. Es gibt noch eine Datei, die ich genauer ansehen möchte, die letzte Version des Fälschungsdokuments, bevor es hochgeladen wurde.
 > 접속은 차단됐고 SIM 모듈은 폴란드에서 봉인돼 있어요. 서버에 있던 것은 보전했습니다. 더 자세히 보고 싶은 파일이 하나 있어요. 업로드되기 전 위조 문서의 마지막 버전입니다.
@@ -362,6 +413,15 @@
 **HANNA:** Müde, Herr Kessler. Und sehr dankbar. Ich glaube nicht, dass ich Sie befreit habe. Sie haben sich selbst befreit, ich habe nur einen Raum gefunden, in dem man es ordentlich dokumentieren konnte.
 > 피곤해요, 케슬러 씨. 그리고 매우 감사해요. 제가 풀어 드렸다고는 생각하지 않아요. 스스로 풀려나신 거고 저는 그걸 제대로 기록할 수 있는 방을 찾았을 뿐입니다.
 
+**FALK:** Das ist eine bemerkenswerte Bescheidenheit, Frau Becker. Eine Frage beschäftigt mich trotzdem, Herr Kessler: Wer in meinem Haus kannte das Muster dieser Dokumente?
+> 눈에 띄는 겸손이군요, 베커 씨. 그래도 한 가지 질문이 마음에 걸립니다. 케슬러 씨, 우리 기관 안에서 이런 문서의 양식을 아는 사람이 누구입니까?
+
+**KESSLER:** Ich weiß es nicht, Frau Doktor, und ich werde nicht raten. Das Handbuch kannten nur wenige, aber es gab Leute, die später in Ihre Behörden wechselten. Wenn ich einen Namen hätte, würde ich ihn Ihnen sagen.
+> 모릅니다, 박사님. 그리고 추측하지도 않겠습니다. 교범은 소수만 알았지만 나중에 여러 기관으로 옮겨 간 사람들이 있었어요. 이름을 알았다면 말씀드렸을 겁니다.
+
+**FALK:** Das genügt mir. Ich werde es herausfinden, aber mit Dokumenten und nicht mit Vermutungen.
+> 그걸로 충분합니다. 알아내겠습니다. 추측이 아니라 문서로요.
+
 **KELLNER:** So, die Fischsuppe für die Dame, die Flunder, der Hering, das Pilzragout. Guten Appetit. Möchten Sie noch Brot oder Butter dazu?
 > 자, 숙녀분께 생선 수프, 가자미, 청어, 버섯 라구입니다. 맛있게 드세요. 빵이나 버터 더 드릴까요?
 
@@ -370,6 +430,12 @@
 
 **YUSUF:** Acht von zehn! Ich dachte, du würdest nie eine Bewertung abgeben. Ich bin gerührt. Das ist der Moment, in dem meine Karriere als Kulinarikanalyst ihren Höhepunkt erreicht.
 > 10점 만점에 8점! 평점을 절대 안 줄 줄 알았는데. 감동이야. 내 미식 분석가 경력이 정점에 달하는 순간이야.
+
+**KALNINA:** Darf ich anmerken, dass acht von zehn Punkten für eine Fischsuppe in Lettland ein Ritterschlag sind? Meine Großmutter hätte Ihnen dafür die Hand geküsst.
+> 라트비아에서 생선 수프에 10점 만점 8점은 기사 서임에 해당한다고 말씀드려도 될까요? 우리 할머니라면 그 점수에 손에 입을 맞추셨을 거예요.
+
+**YUSUF:** Dann ist der Ritterschlag notiert, und ich werde ihn in meinem Bericht an die Zentrale als dienstlich relevant vermerken.
+> 그럼 기사 서임으로 기록하고 본부에 보내는 보고서에 업무상 중요한 사항으로 적어 두겠습니다.
 
 **TAMM:** Ich hätte gedacht, dass der Höhepunkt deiner Karriere die Fälschungsanalyse ist, aber in Ordnung. Mein Hering bekommt sieben, die Pellkartoffeln acht. Hanna, ich muss dir noch etwas zeigen, bevor ich es vergesse. Es ist die letzte Zeile aus der Datei, und sie gefällt mir gar nicht.
 > 네 경력의 정점은 위조 분석일 줄 알았는데, 뭐 좋아. 내 청어는 7점, 삶은 감자는 8점이야. 한나, 잊기 전에 보여 줄 게 있어. 파일의 마지막 줄인데 전혀 마음에 안 들어.
