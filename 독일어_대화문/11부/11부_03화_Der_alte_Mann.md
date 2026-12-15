@@ -56,6 +56,12 @@
 **JUDITH:** Gute Vorbereitung. Aber bitte keine verdeckten Nachforschungen in der Nachbarschaft, die uns später als Beeinflussung angekreidet werden. Du bist einfach eine Frau, die einkaufen geht.
 > 좋은 준비야. 하지만 나중에 영향력 행사로 문제 삼을 수 있는 은밀한 이웃 조사는 하지 마. 넌 그냥 장 보러 가는 여자야.
 
+**HANNA:** Keine Sorge, ich stelle mich nirgends vor und frage niemanden aus. Ich kaufe Brötchen, und wenn jemand mit mir redet, höre ich einfach zu.
+> 걱정 마, 어디서도 나를 소개하지 않고 아무도 캐묻지 않을게. 빵을 사고, 누가 말을 걸면 그냥 들을 거야.
+
+**JUDITH:** Genau so. Und falls dich jemand direkt fragt, bleib bei der Wahrheit und sag nur nicht mehr, als du musst.
+> 바로 그거야. 그리고 누가 직접 물으면 사실대로 말하되 필요 이상으로 말하지는 마.
+
 **HANNA:** Dann bin ich wenigstens einmal glaubwürdig. Ich bin um elf an der Wohnung.
 > 그럼 한 번쯤은 믿을 만하겠네. 11시에 집에 도착할게.
 
@@ -85,6 +91,12 @@
 **VERKÄUFER:** Brötchen zwei Euro vierzig, Butter ein Euro neunzig, Zeitung zwei Euro, Kuchen vier Euro. Das macht zehn Euro dreißig. Wenn Sie nur mit Karte zahlen können, ist das ab fünf Euro kein Problem.
 > 롤 2유로 40, 버터 1유로 90, 신문 2유로, 케이크 4유로, 합계 10유로 30센트입니다. 카드만 되시면 5유로부터는 문제없어요.
 
+**HANNA:** Gut zu wissen. Dann hätte ich gern noch eine Tüte, sonst fallen mir die Brötchen auf der Treppe herunter.
+> 알아 두면 좋네요. 그럼 봉지도 하나 주세요, 안 그러면 계단에서 빵이 떨어질 것 같아요.
+
+**VERKÄUFER:** Natürlich, die Tüte kostet nichts. Ich lege den Kuchen obenauf, dann wird er nicht zerdrückt.
+> 물론이죠, 봉지는 무료예요. 케이크를 맨 위에 올려 둘게요, 그래야 눌리지 않아요.
+
 **HANNA:** Ich habe Bargeld. Hier sind elf Euro, stimmt so. Danke für den Tipp mit dem Kuchen.
 > 현금 있어요. 여기 11유로, 잔돈은 됐어요. 케이크 추천 감사합니다.
 
@@ -107,6 +119,12 @@
 
 **LINDNER:** Sehr ordentlich, sehr leise. Er grüßt immer höflich, trägt mir die Einkäufe nach oben, wenn ich es nicht schaffe. Ich muss ehrlich sagen, ich hätte ihn nie für jemanden gehalten, der Probleme macht. Aber seit gestern stehen unten zwei Polizisten, und die Leute reden.
 > 아주 단정하고 조용해요. 늘 공손하게 인사하고, 제가 못 들면 장 본 걸 위층까지 들어 주죠. 솔직히 문제를 일으킬 사람으론 전혀 안 보였어요. 그런데 어제부터 아래에 경찰 두 명이 서 있어서 사람들이 수군대요.
+
+**HANNA:** Zwei Polizisten? Das tut mir leid, dass Sie sich deswegen Sorgen machen müssen. Haben Sie mit ihnen gesprochen?
+> 경찰 두 명이요? 그것 때문에 걱정하시게 돼서 안타깝네요. 그분들과 이야기해 보셨어요?
+
+**LINDNER:** Nein, ich habe nur vom Fenster aus geschaut. Aber wenn man so lange allein im Haus wohnt, wird man bei jeder Kleinigkeit unruhig.
+> 아뇨, 창문으로 보기만 했어요. 하지만 이렇게 오래 혼자 살다 보면 작은 일에도 불안해져요.
 
 **HANNA:** Das kann ich mir vorstellen. Ich möchte Ihnen nichts verraten, was ich nicht darf, aber ich kann Ihnen sagen: Sie müssen sich nicht fürchten. Es geht um alte Dinge, nicht um Gefahr für das Haus.
 > 짐작이 가요. 말씀드리면 안 되는 건 말하지 않겠지만, 두려워하실 필요는 없다고는 할 수 있어요. 오래된 일이지 이 건물에 대한 위험이 아니에요.
@@ -157,6 +175,15 @@
 
 **HANNA:** Gern, das ist mir recht. Ich stelle mein Handy aus und lege es auf den Tisch, damit Sie sehen, dass nur das Aufnahmegerät läuft.
 > 좋습니다. 휴대전화는 끄고 탁자 위에 두겠습니다, 녹음기만 켜져 있다는 걸 보시도록요.
+
+**SEIDEL:** Das ist anständig von Ihnen. Früher hätte ich das als Geste betrachtet, heute sehe ich darin nur Höflichkeit. Der Tee zieht noch einen Moment.
+> 점잖으시네요. 예전 같으면 그걸 하나의 제스처로 봤겠지만, 지금은 그저 예의로 보입니다. 차가 아직 조금 더 우러나야 해요.
+
+**HANNA:** Dann lassen wir uns Zeit. Sagen Sie mir einfach, wenn Sie bereit sind. Niemand muss sich beeilen.
+> 그럼 천천히 해요. 준비되면 그냥 말씀해 주세요. 서두를 사람은 없어요.
+
+**SEIDEL:** Ich bin bereit. Fragen Sie, Frau Becker.
+> 준비됐습니다. 물으세요, 베커 씨.
 
 ## Szene 5 — Küche · 11시 30분, 맥락 복원과 자유 보고
 
@@ -313,6 +340,12 @@
 **JUDITH:** Du machst das großartig. Du hast ihn zwei Stunden lang erzählen lassen, ohne ein einziges Mal etwas zu unterstellen. Ich habe schon jetzt mehr verwertbare Details als in anderen Vernehmungen nach einer Woche.
 > 정말 잘하고 있어. 두 시간 동안 단 한 번도 단정하지 않고 그가 이야기하게 했어. 벌써 다른 신문에서 일주일 걸려 얻을 만한 것보다 쓸 만한 세부 사항이 많아.
 
+**HANNA:** Danke, aber ich merke, wie schwer es ist, nicht zu unterbrechen. Jedes Mal, wenn er etwas beschönigt, würde ich am liebsten widersprechen.
+> 고마워, 하지만 끼어들지 않는 게 얼마나 어려운지 느껴. 그가 뭔가를 미화할 때마다 반박하고 싶어 죽겠어.
+
+**JUDITH:** Das ist normal, und genau deshalb ist die Methode gut: Wer nicht widerspricht, bekommt mehr Details. Widersprechen kannst du später am Protokoll.
+> 그건 정상이고, 바로 그래서 이 방법이 좋은 거야. 반박하지 않는 사람이 더 많은 세부 사항을 얻어. 반박은 나중에 조서를 가지고 하면 돼.
+
 **HANNA:** Der Teil mit dem Vorgänger ist wichtig. Er sagt, jemand habe nur Kürzel benutzt. Das muss ich mit den Akten abgleichen, aber ich will ihn nicht danach drängen.
 > 전임자 부분이 중요해. 누군가 약어만 썼다고 했어. 기록과 대조해야 하지만 그가 말하도록 몰아붙이고 싶진 않아.
 
@@ -324,6 +357,12 @@
 
 **JUDITH:** Gut. Du fragst jetzt nach dem Teil, der ihm am unangenehmsten ist, und ich verspreche dir, dass ich nur eingreife, wenn er ausweicht. Er wird gleich anfangen, sich zu rechtfertigen.
 > 좋아. 이제 그에게 가장 불편한 부분을 물어봐. 그가 얼버무릴 때만 개입한다고 약속할게. 곧 변명을 시작할 거야.
+
+**HANNA:** Und wenn er sich auf den Befehlsnotstand beruft?
+> 그가 상관의 명령이라고 주장하면?
+
+**JUDITH:** Dann lässt du ihn ausreden und fragst nach, was er konkret getan hat. Wer Befehle nennt, muss auch Handlungen nennen.
+> 그럼 끝까지 말하게 두고 구체적으로 무엇을 했는지 되물어. 명령을 말하는 사람은 행동도 말해야 해.
 
 **HANNA:** Dann halte ich die Frage offen und lasse die Rechtfertigung stehen, ohne sie zu bewerten. Sie sagt mehr über ihn aus, als er will.
 > 그럼 질문은 열어 두고 변명이 나오면 평가하지 않고 그대로 두겠어. 그건 본인이 원하는 것보다 더 많은 걸 말해 줘.

@@ -32,6 +32,12 @@
 **HANNA:** Nur die Beamtin der Zürcher Staatsanwaltschaft, Judith und ich. Jede Übergabe steht mit Uhrzeit und Unterschrift im Protokoll, ich habe es dreimal gegengelesen.
 > 취리히 검찰청 담당관, 유디트, 그리고 저뿐이에요. 인계할 때마다 시각과 서명이 조서에 있고, 제가 세 번 대조해 봤어요.
 
+**KONRAD:** War das Siegel bei der Ankunft unbeschädigt? Ich frage, weil ein Anwalt das als Erstes wissen will.
+> 봉인은 도착했을 때 멀쩡했나? 변호사라면 제일 먼저 그걸 물을 테니까 묻는 거다.
+
+**HANNA:** Ja, ich habe es vor der Abreise fotografiert und heute Morgen noch einmal kontrolliert. Es ist unversehrt, und die Nummer stimmt mit dem Protokoll überein.
+> 네, 출발 전에 사진을 찍어 두었고 오늘 아침에 다시 확인했어요. 온전하고, 번호도 조서와 일치해요.
+
 **KONRAD:** Dann lass mich sehen, was uns Zürich beschert hat. Sieben Seiten, drei Spalten, und kein einziger Name. Das sieht nach Kontoauszug aus, nur dass niemand sein Konto kennt.
 > 그럼 취리히가 우리에게 뭘 안겨 줬는지 보자. 일곱 장, 세 개의 열, 이름은 하나도 없고. 계좌 내역서 같은데, 아무도 자기 계좌를 모르는 셈이군.
 
@@ -95,6 +101,12 @@
 
 **ALBERS:** Genau. Hier gibt es keines, was bei einfachem Schreibpapier aus der DDR nicht ungewöhnlich ist. Dafür sehe ich im Streiflicht ein ganz regelmäßiges Siebmuster, das zu den Papiermaschinen der Siebzigerjahre passt.
 > 맞아. 여기엔 없어. 동독의 평범한 필기용지라면 이상할 게 없지. 대신 비스듬한 빛으로 보면 아주 규칙적인 체 무늬가 보이는데, 칠십 년대 제지기계와 맞아떨어져.
+
+**HANNA:** Und woher weißt du, dass das Siebmuster zu den Siebzigerjahren passt?
+> 그런데 그 체 무늬가 70년대에 맞는다는 걸 어떻게 알아?
+
+**ALBERS:** Aus Vergleichssammlungen. Wir haben im Labor Referenzbögen aus mehreren Jahrzehnten, und die Abstände der Siebdrähte unterscheiden sich von Maschine zu Maschine.
+> 비교 자료집에서 알지. 우리 연구실에는 여러 연대의 기준 용지가 있고, 체 철사의 간격은 기계마다 다르거든.
 
 **HANNA:** Heißt das, die Blätter sind fünfzig Jahre alt?
 > 그러니까 이 종이들이 오십 년 됐다는 뜻이야?
@@ -221,6 +233,12 @@
 
 **HANNA:** Oder jemand hatte es und hat es vernichtet, nachdem die Abschrift fertig war. Das wäre aus Sicht eines Täters sogar klüger.
 > 아니면 누군가 갖고 있었는데 사본이 완성된 뒤에 폐기했을 수도 있지. 범인 입장에서는 그게 오히려 더 영리하고.
+
+**YUSUF:** Dann wäre die Abschrift das Einzige, was übrig bleibt, und wir halten sie gerade in einer Plastikfolie in der Hand.
+> 그럼 이 사본이 남은 유일한 것이고, 우리는 지금 그걸 비닐 보호지에 싸서 손에 들고 있는 셈이네.
+
+**HANNA:** Eben deshalb muss die Beweiskette lückenlos sein. Jede Seite, die wir verlieren, ist vielleicht der letzte Beleg.
+> 그래서 증거 사슬이 빈틈없어야 해. 우리가 잃는 쪽마다 마지막 증거일 수도 있으니까.
 
 **YUSUF:** Hör auf, das macht mir den Appetit kaputt. Immerhin schmeckt die Suppe heute nach etwas, das mit Lebensmitteln verwandt ist.
 > 그만해, 입맛 떨어지잖아. 그래도 오늘 수프는 최소한 식재료랑 친척뻘인 맛이 나긴 한다.
@@ -379,6 +397,12 @@
 
 **ALBERS:** Morgen Mittag, mit Anlagen und Lichtbildern. Ich schreibe hinein, dass es sich um eine Abschrift handelt, und dass ein Teil der Zeilen nachträglich verändert wurde.
 > 내일 정오에 첨부와 사진을 붙여서 줄게. 사본이라는 것과 일부 행이 나중에 변경됐다는 걸 써 넣을 거야.
+
+**HANNA:** Gut. Sobald die Anlagen da sind, schicke ich sie an Konrad weiter, damit die Rechtsabteilung sie vor dem Gespräch mit dem Bundesamt lesen kann.
+> 좋아. 첨부 자료가 오는 대로 콘라트에게 넘길게. 법무팀이 연방청과 이야기하기 전에 읽을 수 있게.
+
+**ALBERS:** Mach das. Ich nummeriere die Lichtbilder durch, so wie das Übergabeprotokoll es für die Seiten tut, dann kann später niemand behaupten, es fehle etwas.
+> 그렇게 해. 사진들에도 인계 조서가 쪽마다 하듯 번호를 매겨 둘게. 그러면 나중에 뭐가 빠졌다고 주장할 사람이 없을 거야.
 
 **HANNA:** Noch eine Frage zur Handschrift: Kannst du sagen, ob die Überschrift und die Korrekturen von derselben Person stammen?
 > 필적에 대해 하나 더 물을게. 제목과 수정한 부분이 같은 사람 손이라고 말할 수 있어?

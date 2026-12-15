@@ -51,6 +51,12 @@
 **HANNA:** Er schmeckt wie damals, als ich mit Fieber im Bett lag. Das ist ein gutes Zeichen.
 > 열이 나서 누워 있던 때 같은 맛이에요. 좋은 징조예요.
 
+**RENATE:** Dann trink aus, ich schenke dir gleich nach. Die Kanne ist groß genug für uns beide, ich habe ohnehin zu viel aufgesetzt.
+> 그럼 다 마셔라, 곧 더 따라 줄게. 주전자는 우리 둘에게 충분히 커, 어차피 너무 많이 끓였거든.
+
+**HANNA:** Gern, aber nur einen halben Becher. Sonst denke ich in der U-Bahn die ganze Zeit an die nächste Toilette.
+> 좋아요, 하지만 반 잔만요. 안 그러면 U-Bahn에서 내내 가장 가까운 화장실 생각만 하게 돼요.
+
 **RENATE:** Ich habe gestern Abend auch noch deinen Vater angesehen, auf dem Foto im Flur. Ich wollte ihm sagen, dass ich es endlich tue.
 > 어젯밤 현관의 네 아버지 사진도 한참 봤단다. 마침내 그걸 한다고 말해 주고 싶었어.
 
@@ -92,6 +98,12 @@
 **RENATE:** Dann halte meine Hand, wenn wir aussteigen. Ich glaube, ich brauche das, auch wenn ich es nicht gern zugebe.
 > 그럼 내릴 때 내 손을 잡아 줘. 인정하긴 싫지만 필요할 것 같구나.
 
+**HANNA:** Abgemacht. Und wenn dir unterwegs schwindelig wird, sagst du es sofort, dann setzen wir uns auf die nächste Bank.
+> 약속이에요. 가는 길에 어지러우면 바로 말하세요, 그럼 가까운 벤치에 앉아요.
+
+**RENATE:** Das sage ich dir, versprochen. Ich will nur nicht, dass die anderen Fahrgäste sehen, wie nervös ich bin.
+> 말할게, 약속한다. 다만 다른 승객들이 내가 얼마나 긴장했는지 보는 건 싫구나.
+
 **HANNA:** Hier ist der Alexanderplatz, wir müssen raus. Die Treppe links, dann auf den Bahnsteig gegenüber.
 > 알렉산더 광장이에요, 내려야 해요. 왼쪽 계단으로 가서 맞은편 승강장으로 가요.
 
@@ -114,6 +126,12 @@
 
 **INES:** Natürlich, die dürfen Sie tragen. Handys müssen ausgeschaltet im Fach bleiben, und ich gebe Ihnen Bleistift und Papier, Kugelschreiber sind im Lesesaal nicht erlaubt.
 > 물론 입으셔도 돼요. 휴대전화는 꺼서 사물함에 둬야 하고, 연필과 종이를 드릴게요. 열람실에서는 볼펜이 금지예요.
+
+**RENATE:** Bleistift ist mir recht. Ich habe vierzig Jahre lang mit Rotstift korrigiert, da fehlt mir ein Kugelschreiber nicht.
+> 연필이면 괜찮아요. 사십 년 동안 빨간 펜으로 채점했으니 볼펜이 없어도 아쉽지 않아요.
+
+**INES:** Dann sind Sie hier gut aufgehoben. Notieren Sie alles, was Ihnen auffällt, auch wenn es unwichtig scheint, wir sortieren später gemeinsam.
+> 그럼 잘 맞으시겠네요. 눈에 띄는 건 사소해 보여도 전부 적어 두세요, 나중에 함께 정리해요.
 
 **HANNA:** Und Mama darf mich als Vertrauensperson mitnehmen, richtig? Ich habe den Antrag auf Begleitung gestern Abend noch geschickt.
 > 엄마가 저를 신뢰하는 동반인으로 데려갈 수 있죠, 맞죠? 동반 신청서는 어제 저녁에 보냈어요.
@@ -167,6 +185,12 @@
 
 **RENATE:** Kranich. Ich habe Kraniche immer gemocht. Wie grausam, dass sie mir ausgerechnet einen Vogel gegeben haben.
 > 두루미라. 난 두루미를 늘 좋아했는데. 하필 새 이름을 줬다니 얼마나 잔인한지.
+
+**HANNA:** Der Deckname wurde ohne dein Wissen vergeben, Mama. Er sagt etwas über den Apparat, nichts über dich.
+> 위장명은 엄마도 모르게 붙여진 거예요. 그건 기구에 대해 말해 주는 거지 엄마에 대해서가 아니에요.
+
+**RENATE:** Das sagst du jetzt so leicht. Aber ich werde jedes Mal an diesen Vogel denken, wenn ich im Herbst die Kraniche ziehen sehe.
+> 지금은 쉽게 말하지만, 가을에 두루미들이 날아가는 걸 볼 때마다 이 새가 떠오를 거야.
 
 **HANNA:** Die Archivsignatur beginnt mit der Bezirksverwaltung Berlin. Hier steht ein zweiter Eintrag, eine Verknüpfung zu einem Operativen Vorgang. Ines, was ist das?
 > 기록물 서명이 베를린 지구 관리청으로 시작해. 여기 두 번째 기재가 있는데 작전 사건과의 연결이야. 이네스, 이건 뭐야?
@@ -223,6 +247,12 @@
 
 **INES:** Bitte lesen Sie auch das Kleingedruckte. Solche Vermerke dokumentieren, was die Behörde wollte, nicht unbedingt, was geschah. Wir nennen das Quellenkritik: Eine Akte ist immer die Sicht des Verfassers.
 > 작은 글씨도 읽어 주세요. 이런 메모는 기관이 원한 것을 기록하는 것이지 실제로 일어난 일을 그대로 기록하는 건 아니에요. 이를 사료 비판이라고 하는데, 서류는 언제나 작성자의 시각이에요.
+
+**RENATE:** Das ist ein Satz, den ich meinen Schülern beigebracht hätte. Jede Quelle hat einen Verfasser, und der Verfasser hat ein Interesse.
+> 제 학생들에게 가르쳤을 법한 문장이네요. 모든 사료에는 작성자가 있고, 작성자에게는 이해관계가 있죠.
+
+**HANNA:** Und das Interesse dieses Verfassers war, seine Vorgesetzten zufriedenzustellen. Das muss ich beim Lesen im Kopf behalten.
+> 그리고 이 작성자의 이해관계는 상급자를 만족시키는 것이었죠. 읽으면서 그걸 염두에 둬야겠어요.
 
 **HANNA:** Ich verstehe. Dann trennen wir zwischen dem, was dasteht, und dem, was wir daraus schließen dürfen. Blatt dreißig ist ein Bericht vom Dezember 1985, ein Absatz ist mit einem Strich markiert.
 > 알겠어. 그러면 적혀 있는 것과 거기서 끌어낼 수 있는 것을 구분하자. 30쪽은 1985년 12월의 보고서인데 한 단락에 선이 쳐져 있어.
@@ -329,6 +359,12 @@
 
 **INES:** Das ist die richtige Disziplin. Du hältst den Befund fest und schiebst die Wertung auf. Die Wertung kommt, wenn alle Seiten gelesen sind, nicht vorher.
 > 그게 올바른 규율이야. 사실 확인은 붙들고 평가는 미뤄 두는 거지. 평가는 모든 쪽을 다 읽은 뒤에 와, 그 전엔 안 돼.
+
+**RENATE:** Disziplin habe ich als Lehrerin immer verlangt. Heute merke ich, wie schwer sie ist, wenn es um die eigene Geschichte geht.
+> 교사로서 규율을 늘 요구했지. 오늘에야 자기 이야기일 때 그게 얼마나 어려운지 알겠구나.
+
+**HANNA:** Wenn du eine Pause brauchst, Mama, unterbrich mich einfach mitten im Satz. Ich höre sofort auf zu lesen.
+> 쉬고 싶으면 엄마, 말 중간에라도 끊으세요. 바로 읽기를 멈출게요.
 
 **RENATE:** Hat Jürgen jemals davon erfahren? Steht irgendwo, ob sie ihm gesagt haben, wer berichtet hat?
 > 위르겐이 그걸 알았을까? 누가 보고했는지 그에게 말했다는 기록이 어딘가 있나요?

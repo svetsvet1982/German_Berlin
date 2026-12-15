@@ -61,6 +61,12 @@
 **HANNA:** Nein. Weder direkt noch über Dritte, nicht per Brief, nicht per Mail, nicht über einen Boten. Ich würde es melden, und zwar in derselben Stunde.
 > 아니요. 직접도, 제3자를 통해서도, 편지도 메일도 전령도 없었습니다. 만약 있었다면 바로 그 시간에 보고했을 겁니다.
 
+**FALK:** Das halte ich fest. Sollte sich daran etwas ändern, melden Sie sich bitte unverzüglich bei mir, auch außerhalb der Dienstzeit.
+> 기록해 두겠습니다. 그 점이 바뀌면 근무 시간 외라도 지체 없이 저에게 알려 주세요.
+
+**HANNA:** Selbstverständlich. Meine Nummer haben Sie ja, und ich gehe auch nachts ans Telefon, wenn es um so eine Sache geht.
+> 물론입니다. 제 번호는 갖고 계시고, 이런 사안이라면 밤에도 전화를 받겠습니다.
+
 **FALK:** Dann zu Ihren Reisen. Im Frühjahr waren Sie zweimal in Zürich, einmal davon ohne dienstlichen Auftrag in unserem System. Wie erklären Sie das?
 > 그럼 당신의 출장 이야기로 가죠. 봄에 취리히에 두 번 가셨는데, 한 번은 우리 시스템에 업무 지시가 없습니다. 어떻게 설명하시겠습니까?
 
@@ -113,6 +119,12 @@
 
 **HANNA:** Das klingt in deinem Mund immer harmloser, als es ist. Zeig mir bitte die Vorlage, bevor sie rausgeht, und lass das Original unangetastet im Archiv liegen.
 > 네 입에서 나오면 늘 실제보다 무해하게 들려. 내보내기 전에 양식 좀 보여 줘. 그리고 원본은 건드리지 말고 아카이브에 그대로 둬.
+
+**YUSUF:** Du bekommst die Vorlage morgen früh als Erste, noch bevor sie in den Verteiler geht. Ich schicke sie dir nicht per Mail, sondern lege sie dir ausgedruckt auf den Schreibtisch.
+> 양식은 내일 아침 제일 먼저 네가 받게 될 거야, 배포 목록에 올라가기 전에. 메일 말고 출력해서 네 책상에 올려 둘게.
+
+**HANNA:** Das ist mir recht. Je weniger Spuren, desto besser, und wenn etwas falsch ist, möchte ich es vor Falk finden und nicht erst danach.
+> 그게 좋아. 흔적은 적을수록 좋고, 뭔가 틀렸다면 팔크보다 먼저 발견하고 싶으니까.
 
 **YUSUF:** Abgemacht. Übrigens, der Hash der Originaldateien steht schon in einem separaten Protokoll, falls jemand behauptet, wir hätten etwas verschoben. Ich bin nämlich nicht lebensmüde.
 > 합의했어. 참고로 누가 우리가 뭔가 옮겼다고 주장할 경우를 대비해서 원본 파일의 해시값은 이미 별도 기록에 남겨 뒀어. 나도 죽고 싶진 않거든.
@@ -182,6 +194,12 @@
 **PAUL:** Eines noch, und das ist eine Warnung, kein Rat: Falk sammelt Namen. Jeder, der in den letzten Monaten mit dir gegessen oder telefoniert hat, landet in einer Liste. Sei vorsichtig, mit wem du dich in Riga zeigst.
 > 하나 더, 조언이 아니라 경고야. 팔크는 이름을 모으고 있어. 지난 몇 달간 너와 식사하거나 통화한 사람은 전부 명단에 오르지. 리가에서 누구와 함께 있는 모습을 보일지 조심해.
 
+**HANNA:** Eine Liste mit allen, die mit mir gegessen haben. Dann sollte ich Yusuf wohl nicht mehr in der Kantine zuwinken.
+> 나와 밥 먹은 사람 전부가 적힌 명단이라니. 그럼 유수프에게 구내식당에서 손 흔드는 것도 그만둬야겠네.
+
+**PAUL:** Übertreib es nicht, du sollst nur wissen, dass Kontakte gezählt werden. Winken darfst du, aber lange Gespräche würde ich auf später verschieben.
+> 너무 과하게 굴 필요는 없어, 접촉이 집계된다는 걸 알아 두라는 거야. 손 흔드는 건 괜찮지만 긴 대화는 나중으로 미루겠어.
+
 **HANNA:** Das hatte ich ohnehin vor. Wer mir jetzt zu freundlich begegnet, ist mir verdächtiger als jemand, der mich meidet.
 > 안 그래도 그럴 생각이었어. 지금 내게 너무 친절하게 구는 사람은 나를 피하는 사람보다 더 수상해.
 
@@ -210,6 +228,12 @@
 
 **FALK:** Sie reisen allein, aber Sie berichten täglich schriftlich an mich. Außerdem erhalten Sie keine Einsicht in vertrauliche Papiere, die über das Forum hinausgehen. Ihr Dienstausweis bleibt gültig, die Zugangsberechtigungen werden eingeschränkt.
 > 혼자 가시되 매일 저에게 서면으로 보고하셔야 합니다. 또한 포럼 범위를 넘는 기밀 문서는 열람할 수 없습니다. 신분증은 유효하지만 출입 권한은 제한됩니다.
+
+**HANNA:** Und was heißt eingeschränkt konkret? Komme ich wenigstens in die Räume des Forums, oder stehe ich vor jeder zweiten Tür?
+> 제한된다는 게 구체적으로 무슨 뜻입니까? 적어도 포럼 공간에는 들어갈 수 있나요, 아니면 문마다 막히나요?
+ 
+**FALK:** In die Räume des Forums kommen Sie, zu allem anderen nicht. Die Einzelheiten stehen in den Unterlagen, die Sie in Riga erhalten, und ich erwarte, dass Sie sich daran halten.
+> 포럼 공간에는 들어가시고 그 밖에는 안 됩니다. 세부 사항은 리가에서 받으실 서류에 있으니 그대로 지키시기 바랍니다.
 
 **HANNA:** Und die Notiz von Konrad? Sie haben gestern gesagt, sie gehöre zum Verfahren. Werde ich jemals erfahren, was darauf steht?
 > 그리고 콘라트의 메모는요? 어제 절차의 일부라고 하셨죠. 거기에 뭐라고 적혀 있는지 제가 알게 될 날이 올까요?

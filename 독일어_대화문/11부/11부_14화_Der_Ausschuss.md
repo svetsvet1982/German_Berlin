@@ -30,6 +30,12 @@
 **RENATE:** Das sagst du, wenn du Angst hast. Dein Vater hat auch immer behauptet, er sei ruhig, und dann hat er stundenlang Zeitung gelesen, ohne eine Seite umzublättern.
 > 넌 겁날 때 그렇게 말하더구나. 네 아버지도 늘 차분하다고 우겼는데, 그러고는 몇 시간 동안 신문 한 장도 못 넘기고 앉아 있었어.
 
+**HANNA:** Vielleicht hast du recht, Mama. Ich habe heute früh dreimal die Tasche umgepackt, obwohl ich nur eine Mappe brauche.
+> 어쩌면 엄마 말이 맞아요. 오늘 아침에 가방을 세 번이나 다시 쌌어요, 필요한 건 서류철 하나뿐인데요.
+
+**RENATE:** Siehst du. Die Mappe reicht, alles andere steckt schon in deinem Kopf.
+> 거봐라. 서류철이면 충분해, 나머지는 이미 네 머릿속에 들어 있잖니.
+
 **HANNA:** Dann habe ich das wohl geerbt. Ich habe heute früh schon meine Aussage dreimal laut gelesen, und beim dritten Mal habe ich aufgehört, die Wörter zu hören.
 > 그럼 물려받았나 봐요. 오늘 아침에 진술문을 벌써 세 번 소리 내어 읽었는데, 세 번째에는 단어가 안 들리기 시작했어요.
 
@@ -61,6 +67,12 @@
 
 **HANNA:** Ich steige schon früher aus und gehe dann zu Fuß weiter. Wenn Sie umsteigen müssen, achten Sie auf die Anzeige über der Tür, die zeigt die nächste Station an.
 > 저는 그보다 먼저 내려서 걸어가요. 환승하셔야 하면 문 위의 안내판을 보세요, 다음 역이 표시되니까요.
+
+**FAHRGAST:** Ach so, dann halte ich Sie nicht lange auf. Eine Frage habe ich noch: Brauche ich für diese Fahrt ein Zusatzticket?
+> 아, 그럼 오래 붙잡지 않을게요. 질문이 하나만 더 있는데, 이 구간에 추가 승차권이 필요한가요?
+
+**HANNA:** Nein, ein Ticket für die Tarifbereiche A und B gilt für die ganze Stadt. Sie müssen es nur vor der Fahrt entwertet oder auf dem Handy aktiviert haben.
+> 아니요, A·B 요금 구역 승차권이면 시내 전체에서 유효해요. 탑승 전에 개시했거나 휴대폰에서 활성화해 두기만 하면 돼요.
 
 **FAHRGAST:** Gut, das mache ich. Sie sehen übrigens sehr konzentriert aus. Haben Sie heute einen wichtigen Termin?
 > 좋아요, 그렇게 할게요. 그건 그렇고 굉장히 집중한 얼굴이시네요. 오늘 중요한 일정이 있으세요?
@@ -94,6 +106,9 @@
 **HANNA:** Mit Honig, bitte. Meine Stimme muss heute länger halten, als ich es normalerweise von ihr verlange.
 > 꿀로 부탁해요. 오늘은 제 목소리가 평소에 바라던 것보다 오래 버텨야 하거든요.
 
+**VERKÄUFERIN:** Dann gebe ich Ihnen einen Löffel extra dazu. Der Tee ist noch sehr heiß, den Deckel lasse ich am besten gleich drauf.
+> 그럼 숟가락도 하나 더 넣어 드릴게요. 차가 아직 아주 뜨거우니 뚜껑은 바로 덮어 두는 게 좋겠어요.
+
 **YUSUF:** Ich zahle, Hanna, ich hatte dir doch ein Käsebrötchen versprochen. Und ich nehme einen Kaffee und ein Croissant.
 > 내가 낼게, 한나. 치즈 롤빵 약속했었잖아. 나는 커피 한 잔이랑 크루아상 하나요.
 
@@ -108,6 +123,12 @@
 
 **YUSUF:** Ja. Ich habe über das Lobbyregister, das Handelsregister und die veröffentlichten Parteispendenanzeigen eine Kette gebaut. Alles aus offenen Quellen, nichts, was wir nicht auch einem Gericht zeigen dürften.
 > 응. 로비 등록부와 상업 등기부, 공개된 정당 후원금 신고를 이용해서 연결 고리를 만들었어. 전부 공개 자료야, 법정에 보여 줘도 문제없는 것들이지.
+
+**HANNA:** Stammt wirklich alles aus öffentlichen Quellen? Ich frage nur, weil Brandts Anwälte jede Kleinigkeit prüfen werden.
+> 정말 전부 공개 자료에서 나온 거야? 브란트의 변호사들이 사소한 것까지 다 따져 볼 테니까 묻는 거야.
+
+**YUSUF:** Ja, jeder Eintrag ist mit dem Abrufdatum belegt. Wenn jemand fragt, woher eine Zahl stammt, kann ich die Seite sofort zeigen.
+> 응, 모든 항목에 조회 날짜가 붙어 있어. 숫자가 어디서 나왔냐고 누가 물으면 그 페이지를 바로 보여 줄 수 있어.
 
 **HANNA:** Und was steht in der Kette? Fang mit dem Ergebnis an, ich habe wenig Zeit.
 > 그래서 그 고리에는 뭐가 있어? 시간이 별로 없으니까 결과부터 말해 줘.
@@ -143,6 +164,12 @@
 
 **HANNA:** Ich nenne nichts, was nicht von der Genehmigung gedeckt ist. Alles andere überlasse ich dem Ausschuss, und der entscheidet, ob er weitere Genehmigungen beantragt.
 > 허가로 보장되지 않는 건 아무것도 말하지 않겠습니다. 나머지는 위원회가 결정할 일이고, 위원회가 추가 허가를 신청할지 판단할 거예요.
+
+**OSKAR:** Der Ausschuss braucht keine Zeugin, die ihm Arbeit macht, Frau Becker. Er braucht jemanden, der sich an die Genehmigung hält.
+> 위원회에 필요한 건 일거리를 만드는 증인이 아닙니다, 베커 씨. 허가를 지키는 사람이 필요하죠.
+
+**HANNA:** Genau das tue ich, Herr Brandt. Die Genehmigung liegt dem Ausschuss vor, und ich halte mich Wort für Wort daran.
+> 바로 그렇게 하고 있습니다, 브란트 씨. 허가서는 위원회에 제출되어 있고, 저는 한 글자 한 글자 그에 따릅니다.
 
 **OSKAR:** Sie sind jung und haben noch eine lange Laufbahn vor sich. Ich kenne Leute im Kanzleramt, die dafür sorgen könnten, dass Ihre Karriere in einer ruhigen Abteilung weitergeht, wenn Sie vorsichtig formulieren.
 > 젊으시고 앞으로 긴 경력이 남아 있잖아요. 조심스럽게 발언하시면 경력이 조용한 부서에서 이어지도록 해 줄 수 있는 사람들이 총리실에 있습니다.
