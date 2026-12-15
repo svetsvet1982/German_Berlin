@@ -33,8 +33,8 @@
 **HANNA:** Gut, dann halte ich einfach die Karte ans Terminal. Bekomme ich auch eine Quittung für die Reisekostenabrechnung?
 > 좋아요, 그럼 카드를 단말기에 대기만 하면 되겠네요. 출장비 정산용 영수증도 받을 수 있나요?
 
-**VERKÄUFERIN:** Selbstverständlich, die Quittung kommt gleich aus dem Gerät. Bitte bewahren Sie sie gut auf.
-> 물론이죠, 영수증은 곧바로 기계에서 나와요. 잘 보관해 두세요.
+**VERKÄUFERIN:** Selbstverständlich, die Quittung kommt gleich aus dem Gerät. Und wie gesagt: Entwerten müssen Sie nichts.
+> 물론이죠, 영수증은 곧바로 기계에서 나와요. 그리고 말씀드렸듯 따로 개표하실 필요는 없어요.
 
 **JUDITH:** Das ist praktisch, bei uns in Berlin muss man ja immer überlegen, ob man den richtigen Bereich erwischt hat. Wo fährt denn die Tram zur Bahnhofstraße ab?
 > 편하네요, 베를린에서는 늘 내가 맞는 구역을 샀는지 고민해야 하는데요. 그런데 반호프슈트라세로 가는 트램은 어디서 출발하나요?
@@ -245,10 +245,10 @@
 > 네, 일요일에요. 아무 일 없다는 듯 요리하시고 10분마다 잘 먹고 있냐고 물으세요. 서류나 자이델 얘기는 아직 안 해요. 그래도 스위스는 더 춥다며 목도리까지 챙겨 주셨어요.
 
 **JUDITH:** Und hat sie etwas dazu gesagt, dass du jetzt nach Zürich fährst?
-> 그리고 네가 지금 취리히에 간다는 것에 대해 뭐라고 하셨어?
+> 그럼 당신이 취리히에 간다는 것에 대해서는 뭐라고 하셨어요?
 
 **HANNA:** Nur, dass ich auf mich aufpassen und mich melden soll, wenn ich angekommen bin. Das habe ich vorhin vom Bahnhof aus getan.
-> 조심하고, 도착하면 연락하라고만 하셨어. 그건 아까 역에서 했어.
+> 조심하고, 도착하면 연락하라고만 하셨어요. 그건 아까 역에서 했어요.
 
 **JUDITH:** Das klingt nach einer Mutter, die Fragen auf später verschiebt und dir in der Zwischenzeit zeigt, dass sie da ist. Das ist viel wert.
 > 질문은 나중으로 미루고 그동안 곁에 있다는 걸 보여 주는 어머니 같네요. 그건 큰 의미가 있어요.
@@ -285,11 +285,11 @@
 **ZUMSTEG:** Typisch sind Einzahlungen knapp unter der Meldeschwelle, die am selben Tag an eine andere Gesellschaft weitergeleitet werden, und Zahlungsbeschreibungen wie „Beratungshonorar", wenn keine Beratung stattgefunden hat. Bei diesem Konto kam beides vor.
 > 전형적인 것은 보고 기준 바로 아래 금액의 입금이 같은 날 다른 회사로 전달되는 경우와, 자문이 없었는데 "자문 보수"라고 적힌 송금 설명입니다. 이 계좌에서는 둘 다 나타났어요.
 
-**JUDITH:** Und wie oft schlägt das System bei einem Konto an, bevor sich jemand die Sache genauer ansieht?
-> 그리고 시스템이 한 계좌에서 몇 번 경보를 울려야 누군가 더 자세히 들여다보나요?
+**JUDITH:** Und sieht sich bei jeder Warnung ein Mitarbeiter den Fall an, oder erst ab einer bestimmten Zahl?
+> 그리고 경고가 울릴 때마다 직원이 사건을 들여다보나요, 아니면 일정 횟수 이상일 때만 그런가요?
 
-**ZUMSTEG:** Das hängt vom Risikoprofil ab. Bei Gesellschaften mit Sitz im Ausland prüft ein Mitarbeiter jede Meldung des Systems von Hand, bevor sie abgeschlossen wird.
-> 위험 프로필에 따라 다릅니다. 해외에 본사를 둔 회사의 경우에는 시스템이 낸 경보를 직원이 하나하나 수작업으로 검토한 뒤에야 종결합니다.
+**ZUMSTEG:** Das hängt vom Risikoprofil ab. Bei Gesellschaften mit Sitz im Ausland prüft ein Mitarbeiter jede einzelne Warnung von Hand, bevor sie abgeschlossen wird.
+> 위험 프로필에 따라 다릅니다. 해외에 본사를 둔 회사의 경우에는 직원이 경고 하나하나를 수작업으로 검토한 뒤에야 종결합니다.
 
 **HANNA:** Das nennt man Smurfing und Layering, wenn ich mich richtig erinnere. Kleine Beträge, viele Schritte, bis die Spur im Rauschen verschwindet.
 > 제 기억이 맞다면 스머핑과 레이어링이라고 하죠. 적은 금액, 많은 단계로 흔적이 잡음 속으로 사라질 때까지요.
@@ -383,10 +383,10 @@
 > 네, 사건번호와 반출 날짜까지요. 어떤 판사가 봐도 따라갈 수 있게, 그리고 어디에도 제 이전 업무를 암시하지 않게 썼어요.
 
 **JUDITH:** Dann schicke ich es Frau Keller noch heute Abend verschlüsselt, damit sie es morgen früh in der Hand hat.
-> 그럼 오늘 저녁에 켈러 검사님께 암호화해서 보낼게, 내일 아침에 손에 쥐고 있도록.
+> 그럼 오늘 저녁에 켈러 검사님께 암호화해서 보낼게요, 내일 아침에 손에 쥐고 있도록요.
 
 **HANNA:** Gut. Setz mich bitte in Kopie, dann sehen wir beide, ob es angekommen ist.
-> 좋아. 나도 참조에 넣어 줘, 그러면 둘 다 도착했는지 볼 수 있으니까.
+> 좋아요. 저도 참조에 넣어 주세요, 그러면 둘 다 도착했는지 볼 수 있으니까요.
 
 **JUDITH:** Gut. Wie stehst du eigentlich zu der Anhörung nächste Woche? Du hast nichts gesagt, seit wir in Zürich sind.
 > 좋아요. 그런데 다음 주 청문은 어떻게 생각해요? 취리히에 온 뒤로 아무 말도 안 했잖아요.
@@ -454,7 +454,7 @@
 > 그럼 누구도 눈에 띄지 않고 상자를 가져갈 수 없겠네요. 그건 이미 중요해요. 판사가 서명하기 전에 저희에게서 사진이나 설명이 더 필요하신가요?
 
 **KELLER:** Das Foto vom Abend, das Sie mir geschickt haben, liegt dem Richter vor. Ich fahre jetzt selbst hin und rufe Sie an, sobald wir drinnen sind. Bitte halten Sie das Telefon eingeschaltet und bleiben Sie, wo Sie sind.
-> 오후에 보내 주신 사진은 판사에게 가 있어요. 제가 지금 직접 가서 안으로 들어가는 즉시 전화드릴게요. 휴대폰을 켜 두시고 계신 곳에 그대로 계세요.
+> 저녁에 보내 주신 사진은 판사에게 가 있어요. 제가 지금 직접 가서 안으로 들어가는 즉시 전화드릴게요. 휴대폰을 켜 두시고 계신 곳에 그대로 계세요.
 
 **HANNA:** Verstanden, und danke, dass Sie so schnell handeln. Ich warte hier und bereite nebenbei die Gegenüberstellung der Zeitachsen vor, damit wir morgen sofort anfangen können.
 > 알겠습니다, 이렇게 빨리 움직여 주셔서 감사해요. 여기서 기다리며 내일 바로 시작할 수 있게 시간축 대조를 준비해 둘게요.

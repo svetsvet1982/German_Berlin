@@ -58,7 +58,7 @@
 > 그리고 정말 위급할 때 그 말을 입 밖에 낼 수 있겠어? 경험상 사람들은 괜히 누군가를 불안하게 하고 싶지 않아서 망설이거든.
 
 **HANNA:** Ich habe es mir fest vorgenommen: lieber einmal zu früh als einmal zu spät. Ein unnötiger Alarm kostet uns einen Tag, ein verspäteter vielleicht sehr viel mehr.
-> 굳게 마음먹었어요. 한 번 너무 일찍이 낫지 한 번 너무 늦는 것보다는요. 쓸데없는 경보는 하루를 잃게 하지만, 늦은 경보는 훨씬 더 큰 대가를 치르게 할 수 있어요.
+> 굳게 마음먹었어요. 한 번 너무 일찍 하는 게 한 번 너무 늦는 것보다 나아요. 쓸데없는 경보는 하루를 잃게 하지만, 늦은 경보는 훨씬 더 큰 대가를 치르게 할 수 있어요.
 **KONRAD:** Schneeglöckchen. Das vergesse ich nicht. Du weißt, dass ich dich eigentlich nicht gern allein dorthin schicke.
 > 스노드롭. 잊지 않지. 사실 널 혼자 보내고 싶지 않다는 건 알겠지.
 **HANNA:** Ich weiß, aber wir haben keine andere Möglichkeit, an Dmitri heranzukommen, ohne ihn zu warnen. Und ich bin nicht allein: Du, Yusuf und das Konsulat wissen, wo ich bin.
@@ -159,8 +159,8 @@
 **BEAMTER:** Und Sie reisen allein? Es gibt Delegationen, die gemeinsam anreisen, und die werden meistens anders abgefertigt.
 > 혼자 오신 건가요? 단체로 함께 입국하는 대표단도 있는데, 그런 분들은 보통 다르게 처리됩니다.
 
-**HANNA:** Ja, ich reise allein. Ich gehöre zu keiner Delegation, ich bin nur als Teilnehmerin eingeladen und bleibe für mich.
-> 네, 혼자예요. 저는 어떤 대표단에도 속하지 않고 참가자로만 초대받았고, 따로 움직여요.
+**HANNA:** Ja, allein. Ich gehöre zu keiner Delegation, ich bin als Einzelteilnehmerin eingeladen.
+> 네, 혼자예요. 대표단 소속이 아니라 개인 참가자로 초대받았어요.
 **BEAMTER:** Haben Sie Bargeld oder Geräte dabei, die Sie anmelden müssen? Ein Laptop, mehr als zehntausend Dollar, medizinische Geräte?
 > 신고해야 할 현금이나 기기가 있습니까? 노트북, 1만 달러 이상, 의료 기기 같은 것이요?
 **HANNA:** Nur den Laptop für die Arbeit und mein Telefon, kein Bargeld über der Grenze. Medikamente sind im Koffer, mit dem Beipackzettel, falls Sie nachsehen möchten.
@@ -192,7 +192,7 @@
 > 저녁에 차가 더 많은 건 이해하지만, 정체는 택시 기사의 일상이잖아요. 공정한 가격은 기꺼이 내겠지만 관광객 가격은 안 내요.
 
 **FAHRER:** Sie kennen sich aus, das merke ich. Die meisten Gäste fragen gar nicht, die zahlen einfach, weil sie müde sind.
-> 잘 아시는군요, 알겠어요. 대부분의 손님은 아예 묻지도 않고 피곤하니까 그냥 내요.
+> 잘 아시네요, 딱 보면 알아요. 대부분의 손님은 아예 묻지도 않고 피곤하니까 그냥 내요.
 **HANNA:** Zweitausend, und ich gebe Ihnen zusätzlich ein Trinkgeld, wenn Sie mich direkt vor die Tür fahren und mir mit dem Koffer helfen.
 > 2천, 그리고 호텔 문 앞까지 데려다주고 가방도 도와주시면 팁을 따로 드릴게요.
 **FAHRER:** Zweitausendzweihundert, und ich trage den Koffer bis zur Rezeption. Das ist ein guter Preis für eine so gute Kundin.

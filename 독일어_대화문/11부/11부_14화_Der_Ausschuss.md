@@ -30,11 +30,11 @@
 **RENATE:** Das sagst du, wenn du Angst hast. Dein Vater hat auch immer behauptet, er sei ruhig, und dann hat er stundenlang Zeitung gelesen, ohne eine Seite umzublättern.
 > 넌 겁날 때 그렇게 말하더구나. 네 아버지도 늘 차분하다고 우겼는데, 그러고는 몇 시간 동안 신문 한 장도 못 넘기고 앉아 있었어.
 
-**HANNA:** Vielleicht hast du recht, Mama. Ich habe heute früh dreimal die Tasche umgepackt, obwohl ich nur eine Mappe brauche.
-> 어쩌면 엄마 말이 맞아요. 오늘 아침에 가방을 세 번이나 다시 쌌어요, 필요한 건 서류철 하나뿐인데요.
+**HANNA:** Vielleicht hast du recht, Mama. Ich habe heute früh mehrmals die Tasche umgepackt, obwohl ich nur eine Mappe brauche.
+> 어쩌면 엄마 말이 맞아요. 오늘 아침에 가방을 몇 번이나 다시 쌌어요, 필요한 건 서류철 하나뿐인데요.
 
-**RENATE:** Siehst du. Die Mappe reicht, alles andere steckt schon in deinem Kopf.
-> 거봐라. 서류철이면 충분해, 나머지는 이미 네 머릿속에 들어 있잖니.
+**RENATE:** Siehst du, das hat dein Vater auch getan. Die Mappe reicht, alles andere steckt schon in deinem Kopf.
+> 거봐라, 네 아버지도 그랬어. 서류철이면 충분해, 나머지는 이미 네 머릿속에 들어 있잖니.
 
 **HANNA:** Dann habe ich das wohl geerbt. Ich habe heute früh schon meine Aussage dreimal laut gelesen, und beim dritten Mal habe ich aufgehört, die Wörter zu hören.
 > 그럼 물려받았나 봐요. 오늘 아침에 진술문을 벌써 세 번 소리 내어 읽었는데, 세 번째에는 단어가 안 들리기 시작했어요.
@@ -124,11 +124,11 @@
 **YUSUF:** Ja. Ich habe über das Lobbyregister, das Handelsregister und die veröffentlichten Parteispendenanzeigen eine Kette gebaut. Alles aus offenen Quellen, nichts, was wir nicht auch einem Gericht zeigen dürften.
 > 응. 로비 등록부와 상업 등기부, 공개된 정당 후원금 신고를 이용해서 연결 고리를 만들었어. 전부 공개 자료야, 법정에 보여 줘도 문제없는 것들이지.
 
-**HANNA:** Stammt wirklich alles aus öffentlichen Quellen? Ich frage nur, weil Brandts Anwälte jede Kleinigkeit prüfen werden.
-> 정말 전부 공개 자료에서 나온 거야? 브란트의 변호사들이 사소한 것까지 다 따져 볼 테니까 묻는 거야.
+**HANNA:** Und wie belegst du, woher jede einzelne Zahl stammt? Ich frage nur, weil Brandts Anwälte jede Kleinigkeit prüfen werden.
+> 그럼 숫자 하나하나의 출처는 어떻게 증명해? 브란트의 변호사들이 사소한 것까지 다 따져 볼 테니까 묻는 거야.
 
-**YUSUF:** Ja, jeder Eintrag ist mit dem Abrufdatum belegt. Wenn jemand fragt, woher eine Zahl stammt, kann ich die Seite sofort zeigen.
-> 응, 모든 항목에 조회 날짜가 붙어 있어. 숫자가 어디서 나왔냐고 누가 물으면 그 페이지를 바로 보여 줄 수 있어.
+**YUSUF:** Jede Zahl führt zur Originalseite zurück, und ich habe die Seiten als Bildschirmfotos gesichert. Wenn jemand fragt, woher eine Zahl stammt, kann ich sie sofort zeigen.
+> 모든 숫자는 원본 페이지로 연결되고, 페이지 화면도 캡처해 뒀어. 숫자가 어디서 나왔냐고 누가 물으면 바로 보여 줄 수 있어.
 
 **HANNA:** Und was steht in der Kette? Fang mit dem Ergebnis an, ich habe wenig Zeit.
 > 그래서 그 고리에는 뭐가 있어? 시간이 별로 없으니까 결과부터 말해 줘.
@@ -168,8 +168,8 @@
 **OSKAR:** Der Ausschuss braucht keine Zeugin, die ihm Arbeit macht, Frau Becker. Er braucht jemanden, der sich an die Genehmigung hält.
 > 위원회에 필요한 건 일거리를 만드는 증인이 아닙니다, 베커 씨. 허가를 지키는 사람이 필요하죠.
 
-**HANNA:** Genau das tue ich, Herr Brandt. Die Genehmigung liegt dem Ausschuss vor, und ich halte mich Wort für Wort daran.
-> 바로 그렇게 하고 있습니다, 브란트 씨. 허가서는 위원회에 제출되어 있고, 저는 한 글자 한 글자 그에 따릅니다.
+**HANNA:** Genau das tue ich, Herr Brandt. Ich halte mich Wort für Wort an die Genehmigung und lege sie dem Ausschuss vor.
+> 바로 그렇게 하고 있습니다, 브란트 씨. 저는 허가서의 한 글자 한 글자를 따르고, 허가서는 위원회에 제출할 겁니다.
 
 **OSKAR:** Sie sind jung und haben noch eine lange Laufbahn vor sich. Ich kenne Leute im Kanzleramt, die dafür sorgen könnten, dass Ihre Karriere in einer ruhigen Abteilung weitergeht, wenn Sie vorsichtig formulieren.
 > 젊으시고 앞으로 긴 경력이 남아 있잖아요. 조심스럽게 발언하시면 경력이 조용한 부서에서 이어지도록 해 줄 수 있는 사람들이 총리실에 있습니다.

@@ -142,8 +142,8 @@
 **KALNIŅA:** Dann essen Sie bitte auch etwas Ordentliches. Mit leerem Magen kommen Kopfschmerzen schneller zurück, das sage ich aus Erfahrung.
 > 그럼 제대로 된 걸 드세요. 빈속이면 두통이 더 빨리 돌아옵니다, 경험에서 하는 말이에요.
 
-**HANNA:** Guter Rat. Ich war heute Morgen zu nervös zum Frühstücken, deshalb nehme ich auch den Mohnkuchen ernst.
-> 좋은 조언이네요. 오늘 아침엔 너무 긴장해서 아침을 못 먹었으니, 양귀비 케이크도 진지하게 먹겠습니다.
+**HANNA:** Guter Rat. Ich war heute Morgen zu nervös zum Frühstücken, deshalb nehme ich auch den Mohnkuchen ernst. Wissen Sie zufällig, ob es in Daugavpils eine Apotheke gibt, bei der man in Ruhe fragen kann?
+> 좋은 조언이네요. 오늘 아침엔 너무 긴장해서 아침을 못 먹었으니, 양귀비 케이크도 진지하게 먹겠습니다. 혹시 다우가우필스에 차분히 상담할 수 있는 약국이 있는지 아세요?
 
 **KALNIŅA:** Beim Krankenhaus gibt es eine, direkt am Eingang, mit langen Öffnungszeiten. Der Apotheker hat früher in Hamburg gearbeitet, mit ihm können Sie Deutsch sprechen.
 > 병원 입구 바로 옆에 하나 있어요, 영업시간이 길고요. 약사가 예전에 함부르크에서 일해서 독일어로 이야기하실 수 있어요.

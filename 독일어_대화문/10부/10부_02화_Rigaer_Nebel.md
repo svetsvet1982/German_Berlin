@@ -81,11 +81,11 @@
 **HANNA:** Gern, ein kleines Stück. Hm, das schmeckt kräftig und leicht süß. Ist das das berühmte dunkle Roggenbrot, von dem alle schwärmen?
 > 좋아요, 작은 조각으로요. 음, 진하고 약간 달콤하네요. 다들 칭찬하는 그 유명한 호밀 흑빵인가요?
 
-**VERKÄUFERIN:** Der Kümmel ist das Geheimnis, aber ich verrate nicht, wie viel davon in den Teig kommt. Das weiß in der Familie nur meine Mutter.
-> 캐러웨이가 비결인데, 반죽에 얼마나 넣는지는 안 알려 드려요. 가족 중에는 우리 어머니만 아세요.
+**VERKÄUFERIN:** Ja, so ungefähr. Der Kümmel ist das Geheimnis, aber ich verrate nicht, wie viel davon in den Teig kommt. Das weiß in der Familie nur meine Mutter.
+> 네, 대충 그래요. 캐러웨이가 비결인데, 반죽에 얼마나 넣는지는 안 알려 드려요. 가족 중에는 우리 어머니만 아세요.
 
-**HANNA:** Dann behalte ich das Geheimnis lieber für mich. Zu Hause kaufe ich mein Brot meistens hastig am Bahnhof, das hier ist eine ganz andere Welt.
-> 그럼 그 비밀은 저도 지켜 드릴게요. 집에서는 빵을 대개 서둘러 역에서 사는데, 이건 완전히 다른 세상이네요.
+**HANNA:** Dann ist es bei Ihnen Familiensache, das gefällt mir. Zu Hause kaufe ich mein Brot meistens hastig am Bahnhof, das hier ist eine ganz andere Welt. Verkaufen Sie vor allem dieses Roggenbrot?
+> 그럼 집안 대대로 하는 일이군요, 좋네요. 저는 집에서 빵을 대개 서둘러 역에서 사는데, 이건 완전히 다른 세상이에요. 주로 이 호밀빵을 파시나요?
 
 **VERKÄUFERIN:** Genau, aber das hier ist unser Kürbisbrot, mit gerösteten Kernen. Es ist weicher als das klassische Roggenbrot und passt gut zu Käse oder zu Fisch. Möchten Sie einen halben Laib?
 > 맞아요, 그런데 이건 호박빵이에요, 볶은 씨앗이 들어갔고요. 전통 호밀빵보다 부드럽고 치즈나 생선이랑 잘 어울려요. 반 덩이 드릴까요?
@@ -337,8 +337,8 @@
 **HANNA:** Der Schatten ist nur ein Hilfsmittel. Er verrät mir die ungefähre Himmelsrichtung, und dann vergleiche ich sie mit dem Sonnenstand zur angegebenen Uhrzeit.
 > 그림자는 보조 수단일 뿐입니다. 대략적인 방향을 알려 주고, 그걸 기재된 시각의 태양 위치와 비교하는 거죠.
 
-**ROTH:** Das heißt, man kann die Blickrichtung der Kamera eingrenzen, ohne selbst dort gewesen zu sein. Das spart im Ernstfall viele Stunden.
-> 즉 현장에 가 보지 않고도 카메라가 향한 방향을 좁힐 수 있다는 거군요. 실전에서는 몇 시간을 아끼겠네요.
+**ROTH:** Das heißt, man kann die Blickrichtung der Kamera eingrenzen, ohne selbst dort gewesen zu sein. Gibt es im Bild noch etwas, das den Ort verrät?
+> 즉 현장에 가 보지 않고도 카메라가 향한 방향을 좁힐 수 있다는 거군요. 사진 속에 장소를 알려 주는 다른 게 또 있나요?
 
 **HANNA:** Ja, hier links unten: ein Kiosk mit einem blauen Schild, auf dem ein Teil eines Wortes steht, vermutlich eine Zeitungsmarke. Und die Haltestellentafel zeigt die Linie vier und eine Fahrtrichtung. Die kann man mit dem Netzplan abgleichen.
 > 네, 여기 왼쪽 아래에 파란 간판이 달린 가판대가 있고 단어 일부가 보여요. 아마 신문 상표일 거예요. 그리고 정류장 표지판에는 4번 노선과 진행 방향이 나와 있어요. 노선도와 대조할 수 있죠.
@@ -510,11 +510,11 @@
 **HANNA:** Vielleicht hat er es nicht bei Ihrem Lieferanten gekauft, sondern in einem Papiergroßhandel mit gleichem Hersteller. Das lässt sich an der Prägung am Rand sehen, aber das müssen wir im Labor bestätigen lassen.
 > 어쩌면 그쪽 공급업체가 아니라 같은 제조사의 지류 도매상에서 샀을 수도 있어요. 가장자리 엠보싱으로 알 수 있지만 실험실에서 확인해야 합니다.
 
-**KALNIŅA:** Dann brauchen wir also das Labor, um den Hersteller zu bestätigen, und bis dahin dürfen wir den Lieferanten nicht beschuldigen.
-> 그러면 제조사를 확인하려면 실험실이 필요하고, 그때까지는 납품업체를 의심해선 안 되겠군요.
+**KALNIŅA:** Dann bitte ich Sie, bis zur Bestätigung nichts gegen unseren Lieferanten zu sagen. Ich möchte ihn nicht zu Unrecht verdächtigen.
+> 그렇다면 확인될 때까지 우리 납품업체에 불리한 말은 하지 말아 주세요. 부당하게 의심하고 싶지 않습니다.
 
-**HANNA:** Genau. Die Prägung zeigt es erst unter dem Mikroskop, bis dahin ist es nur eine Vermutung, und so nenne ich sie auch in meinem Vermerk.
-> 맞습니다. 엠보싱은 현미경으로 봐야 드러나고, 그때까지는 추측일 뿐이라 제 메모에도 그렇게 적겠습니다.
+**HANNA:** Selbstverständlich. Bis das Labor sich äußert, ist es nur eine Vermutung, und so nenne ich sie auch in meinem Vermerk.
+> 물론입니다. 실험실 결과가 나올 때까지는 추측일 뿐이고, 제 메모에도 그렇게 적겠습니다.
 
 **ROTH:** Und der Druck? Wirkt das auf Sie wie ein Tintenstrahl oder wie ein Laser?
 > 인쇄는 어때요? 잉크젯인가요, 레이저인가요?

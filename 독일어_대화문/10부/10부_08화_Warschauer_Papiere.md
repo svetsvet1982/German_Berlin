@@ -221,7 +221,7 @@
 > 그렇다면 오류를 하나씩 나열하는 데 그치지 말고 그것들이 어떻게 연결되는지 보여 줘야겠네요. 오류 하나는 논쟁으로 지워 버릴 수 있으니까요.
 
 **ZIELIŃSKA:** Richtig, ein Muster ist schwerer zu bestreiten. Ich stelle eine Tabelle zusammen: Seite, Begriff, Jahr, in dem er üblich war.
-> 맞아요, 양식은 부정하기가 더 어렵죠. 쪽, 용어, 그 용어가 통용되던 연도로 표를 만들겠습니다.
+> 맞아요, 패턴은 부정하기가 더 어렵죠. 쪽, 용어, 그 용어가 통용되던 연도로 표를 만들겠습니다.
 
 **HANNA:** Ich lege Ihnen mein Dokument aus Vilnius daneben. Es hat ein ähnliches Vokabular: «Handlungsfähigkeit der Partner», «Stichtag», «Maßnahme».
 > 빌뉴스에서 받은 제 문서를 옆에 놓겠습니다. 비슷한 어휘가 있어요. «파트너의 행동 능력», «기준일», «조치».

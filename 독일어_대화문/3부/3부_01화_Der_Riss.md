@@ -42,8 +42,8 @@
 **YUSUF:** Und wer liest das Protokoll später? Ich frage nur, weil ich gern wüsste, wem ich meine Antworten anvertraue.
 > 그럼 그 기록은 나중에 누가 읽습니까? 제 대답을 누구에게 맡기는 건지 알고 싶어서요.
 
-**KONRAD:** Das Protokoll geht in die Sicherheitsakte, und dort wird es nur von der Personalabteilung und mir gelesen. Niemand im Team bekommt Einsicht in die Protokolle der anderen.
-> 기록은 보안 서류철에 들어가고, 인사과와 저만 읽습니다. 팀원 누구도 다른 사람의 기록을 열람하지 못합니다.
+**KONRAD:** Das Protokoll geht in die Sicherheitsakte, und dort wird es nur von der Personalabteilung und mir gelesen. Wer als zweite Person im Raum sitzt, hört das Gespräch mit, aber in die Akten der anderen schaut niemand.
+> 기록은 보안 서류철에 들어가고, 인사과와 저만 읽습니다. 두 번째 인원으로 자리에 앉는 사람은 면담을 함께 듣지만, 다른 사람의 서류철은 아무도 들여다보지 않습니다.
 
 **YUSUF:** Das klingt fair. Und wer fragt wen? Ich hoffe, ich bekomme jemanden, der Humor hat.
 > 공정하게 들리네요. 그리고 누가 누구에게 묻죠? 유머 있는 사람이 걸리면 좋겠는데요.
@@ -77,8 +77,8 @@
 **HANNA:** Ich weiß, dass er teuer ist. Aber im Moment kann ich mir nichts anderes leisten, ohne dass mir alles wieder zu nah kommt.
 > 비싼 거 알아. 하지만 지금은 다른 방법을 쓰면 모든 게 다시 너무 가까이 와서, 이 방법밖에 못 써.
 
-**YUSUF:** Dann leih dir ein bisschen von mir. Ich habe genug Nähe für uns beide und gebe sie dir gern in kleinen Raten.
-> 그럼 내 걸 조금 빌려 가. 나한테는 우리 둘이 쓸 만큼의 가까움이 있으니까, 작게 나눠서 기꺼이 줄게.
+**YUSUF:** Dann leih dir ein bisschen von mir. Ich habe genug Nähe für uns beide und gebe sie dir gern in kleinen Raten. Und wenn du über Sven reden willst, sag es einfach.
+> 그럼 내 걸 조금 빌려 가. 나한테는 우리 둘이 쓸 만큼의 친밀감이 있으니까, 작게 나눠서 기꺼이 줄게. 그리고 스벤 얘기를 하고 싶으면 그냥 말해.
 
 **HANNA:** Ich habe ihn jeden Tag gesehen, Yusuf. Ich habe mit ihm Mittag gegessen und seine Berichte gegengelesen. Wie konnte ich nichts merken?
 > 난 그를 매일 봤어, 유수프. 같이 점심을 먹고 그의 보고서를 교차 검토했어. 어떻게 아무것도 눈치채지 못했을까?

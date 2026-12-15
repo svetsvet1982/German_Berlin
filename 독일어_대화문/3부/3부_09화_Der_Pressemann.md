@@ -34,8 +34,8 @@
 **KRANZ:** Das verstehe ich, und ich habe mein Aufnahmegerät absichtlich im Auto gelassen. Ich schreibe nur mit, wenn Sie einverstanden sind.
 > 이해합니다. 녹음기는 일부러 차에 두고 왔어요. 동의하시면 그때만 메모하겠습니다.
 
-**HANNA:** Danke, das weiß ich zu schätzen. Auch Notizen bitte nur auf Papier, nicht auf dem Handy.
-> 고맙습니다, 그 점 높이 평가해요. 메모도 휴대폰 말고 종이에만 해 주세요.
+**HANNA:** Gut. Dann noch eine Bitte: Notizen machen Sie bitte nur auf Papier, nicht auf dem Handy.
+> 좋아요. 그럼 부탁이 하나 더 있는데, 메모는 휴대폰 말고 종이에만 해 주세요.
 
 **KRANZ:** Einverstanden, mein Notizbuch liegt schon bereit, und das Telefon ist in meiner Tasche ausgeschaltet.
 > 동의합니다, 수첩은 이미 준비되어 있고 휴대폰은 가방 안에서 꺼져 있어요.
@@ -104,8 +104,8 @@
 **KRANZ:** Sicherer ist ein gutes Argument, vor allem, wenn ich an die Reaktion der Rechtsabteilung denke.
 > 더 안전하다는 건 좋은 논거예요, 특히 법무팀의 반응을 생각하면요.
 
-**HANNA:** Dann sagen Sie ihr, dass Sie lieber eine Meldung später als eine falsche Meldung drucken.
-> 그럼 잘못된 기사를 싣느니 기사를 하루 늦추겠다고 말씀하세요.
+**HANNA:** Dann sagen Sie der Rechtsabteilung, dass Sie lieber später veröffentlichen als falsch.
+> 그럼 법무팀에는 틀린 기사를 내느니 늦게 내겠다고 말씀하세요.
 
 **KRANZ:** Ein Freigabeverfahren für Fakten, das ist ungewöhnlich. Ich muss das mit meiner Chefredaktion klären, denn ich darf mir als Journalist keine Zensur auferlegen lassen.
 > 사실에 대한 승인 절차라니 이례적이네요. 편집국과 상의해야 합니다. 기자로서 검열을 받아들일 수는 없으니까요.
@@ -207,7 +207,7 @@
 > 90에서 138이면 매달 48유로가 더 나가네. 엄마가 화나는 건 이해해.
 
 **RENATE:** Das ist mehr als die Hälfte obendrauf. Ich habe den Brief zweimal gelesen und werde trotzdem nicht schlau daraus.
-> 절반이 넘게 더 붙는 거잖아. 편지를 두 번이나 읽었는데도 도통 모르겠구나.
+> 절반이 넘게 더 붙는 거잖아. 편지를 두 번이나 읽었는데도 도통 모르겠어.
 
 **HANNA:** Steht da auch, wie sie das begründen? Meistens nennen sie den neuen Arbeitspreis und die geschätzte Jahresmenge.
 > 근거도 쓰여 있어? 보통 새 사용 단가와 추정 연간 사용량을 적어 두는데.
@@ -391,10 +391,10 @@
 > 고마워, 다정하네. 앉아, 차 끓일게. 토비아스의 하드 디스크 이미지가 어디까지 됐는지 말해 줘.
 
 **YUSUF:** Gern. Ich habe auch Brot mitgebracht, aber nur das helle, das dunkle hast du letztes Mal verschmäht.
-> 천만에. 빵도 가져왔어, 흰 빵만. 어두운 빵은 지난번에 마다했잖아.
+> 별말을. 빵도 가져왔어, 흰 빵만. 어두운 빵은 지난번에 마다했잖아.
 
-**HANNA:** Du merkst dir wirklich alles. Also gut, dann essen wir zuerst und reden danach.
-> 넌 정말 다 기억하는구나. 좋아, 그럼 먼저 먹고 이야기는 그 뒤에 하자.
+**HANNA:** Du merkst dir wirklich alles. Also gut, dann iss mit und erzähl mir beim Essen, wie weit du bist.
+> 넌 정말 다 기억하는구나. 좋아, 그럼 같이 먹으면서 어디까지 됐는지 말해 줘.
 
 **YUSUF:** Das Abbild ist fertig, die Prüfsumme habe ich notiert, und Judith hat eine Kopie. Morgen früh beginne ich mit der Analyse, aber heute Abend ist Pause, sonst machst du auch keine.
 > 이미지는 완성됐고 체크섬도 적어 뒀고 유디트가 사본을 갖고 있어. 내일 아침 분석을 시작하는데 오늘 저녁은 휴식이야, 안 그러면 너도 안 쉬잖아.

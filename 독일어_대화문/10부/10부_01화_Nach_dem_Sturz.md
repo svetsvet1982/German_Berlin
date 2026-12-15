@@ -405,8 +405,8 @@
 **EMPFANGSDAME:** Ich verstehe Ihren Ärger, aber ich darf nur sagen, was auf dem Bildschirm steht, und dort steht der Name einer Firma statt Ihres Hauses.
 > 화나시는 건 이해하지만 저는 화면에 있는 것만 말씀드릴 수 있고, 거기엔 귀 기관이 아니라 회사 이름이 적혀 있습니다.
 
-**HANNA:** Dann merke ich mir, dass die Änderung gestern Abend erfolgte. Das reicht mir fürs Erste für meinen Bericht.
-> 그럼 변경이 어제 저녁에 이뤄졌다는 것만 기억해 두겠습니다. 일단 제 보고서에는 그걸로 충분합니다.
+**HANNA:** Eine Firma also. Dann sagen Sie mir wenigstens, wann die Änderung eingetragen wurde, das gehört in meinen Bericht.
+> 회사라고요. 그럼 적어도 변경이 언제 입력됐는지는 말씀해 주세요. 제 보고서에 들어갈 내용입니다.
 
 **EMPFANGSDAME:** Das Zimmer wurde gestern Abend umgeschrieben, auf eine Firma, deren Namen ich Ihnen nicht nennen darf. Die Zimmernummer ist dieselbe, nur der Buchende hat gewechselt, und die Karte liegt schon bereit.
 > 객실은 어제 저녁 어느 회사 명의로 변경됐는데, 이름은 알려 드릴 수 없습니다. 방 번호는 같고 예약자만 바뀌었어요. 카드키는 이미 준비돼 있습니다.

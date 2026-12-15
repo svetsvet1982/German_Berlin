@@ -43,11 +43,11 @@
 **BERND:** Dann nehme ich den Detektor für nichtlineare Übergänge. Er reagiert auf Halbleiter, also auf Elektronik, auch wenn sie ausgeschaltet ist. Dazu eine Wärmebildkamera, denn jedes Gerät mit Akku erwärmt sich ein wenig.
 > 그럼 비선형 접합 탐지기를 써. 반도체, 즉 전자부품에 반응하거든, 꺼져 있어도. 거기에 열화상 카메라까지, 배터리 있는 기기는 조금씩 열이 나니까.
 
-**YUSUF:** Dann findest du sogar ein Gerät, das gerade gar nichts tut? Das klingt fast unheimlich.
-> 그럼 지금 아무것도 하지 않는 기기도 찾아낸다는 거야? 거의 섬뜩한데.
+**YUSUF:** Aber in so einem Haus steckt doch überall Elektronik, in jeder Steckdose, in jedem Router. Woher weißt du, welche davon nicht dahin gehört?
+> 그래도 이런 집에는 콘센트마다 공유기마다 전자기기가 있잖아. 어느 게 있으면 안 되는 건지 어떻게 알아?
 
-**BERND:** Solange ein Halbleiter im Gehäuse sitzt, ja. Und die Wärmebildkamera ergänzt das: Was warm ist, aber nicht warm sein sollte, sieht man sofort.
-> 하우징 안에 반도체가 있는 한 그래. 그리고 열화상 카메라가 그걸 보완해. 따뜻하면 안 되는데 따뜻한 건 바로 보이거든.
+**BERND:** Ich vergleiche. Ich weiß, welche Geräte hier stehen sollen, und alles andere fällt auf. Ein Router leuchtet im Wärmebild anders als ein Mikrofon, das nichts in der Wand zu suchen hat.
+> 비교하지. 여기 있어야 할 기기가 뭔지 알고 있으니까 나머지는 눈에 띄어. 공유기는 열화상에서 벽 속에 있으면 안 되는 마이크와는 다르게 보여.
 
 **YUSUF:** Das heißt, Hanna, wir müssen uns heute alle benehmen. Meine Taschenlampe könnte ihn erschrecken.
 > 그러니까 한나, 오늘은 우리 모두 얌전히 있어야 한다는 거네. 내 손전등이 저 기계를 놀라게 할지도 몰라.
@@ -78,11 +78,11 @@
 **BERND:** Hinter dem Whiteboard, circa einen Meter fünfzig über dem Boden. Die Tafel hängt an einer Schwenkhalterung. Wer sie aufklappt, kommt an die Wand, und in der Wand ist ein Hohlraum für die Datenkabel.
 > 화이트보드 뒤, 바닥에서 한 일 미터 오십쯤 위. 보드는 회전식 거치대에 걸려 있어. 열면 벽이 나오는데 그 벽 속에 데이터 케이블용 공간이 있어.
 
-**HANNA:** Dann bitte nichts berühren, bevor alles fotografiert ist. Ich möchte die Tafel von vorn, von der Seite und mit geöffneter Halterung im Bild haben.
-> 그럼 전부 촬영하기 전에는 아무것도 만지지 마. 보드를 정면, 측면, 그리고 거치대를 연 상태로 찍어 두고 싶어.
+**HANNA:** Gut. Ich möchte die Tafel von vorn, von der Seite und mit geöffneter Halterung im Bild haben, jeweils mit einem Maßstab daneben.
+> 좋아. 보드를 정면, 측면, 그리고 거치대를 연 상태로 찍어 줘, 매번 옆에 자를 두고.
 
-**BERND:** Das mache ich ohnehin so. Ich fotografiere mit der Kamera aus meinem Koffer, nicht mit einem Telefon.
-> 어차피 그렇게 해. 휴대폰이 아니라 내 가방에 든 카메라로 찍을 거야.
+**BERND:** Das Maßband liegt im Koffer. Ich fotografiere mit der Kamera aus meinem Koffer, nicht mit einem Telefon, und du bekommst die Bilder gleich auf einer Speicherkarte.
+> 줄자는 가방에 있어. 휴대폰이 아니라 가방 속 카메라로 찍을 거고, 사진은 바로 메모리 카드로 줄게.
 
 **YUSUF:** Die Halterung ist abgeschlossen. Ich habe mich schon einmal gewundert, warum man ein Whiteboard mit Schloss sichert, das ist doch kein Tresor.
 > 거치대는 잠겨 있어. 화이트보드를 열쇠로 잠가 놓는 게 이상하다고 생각했는데, 금고도 아니고.
@@ -108,11 +108,11 @@
 **YUSUF:** Etikett fertig, Datum, Uhrzeit, Fundort: «Besprechungsraum, hinter der Tafel, Wandhohlraum». Wer siegelt?
 > 라벨 완료, 날짜, 시각, 발견 장소는 "회의실, 보드 뒤, 벽 속 공간". 봉인은 누가 해?
 
-**HANNA:** Gut. Schreib bitte dazu, dass die Wanze in der Wand steckte und nicht in der Tafel selbst. Für die Spurenlage ist das wichtig.
-> 좋아. 그리고 도청기가 보드 자체가 아니라 벽 안에 있었다고 적어 줘. 흔적 상황에 중요하니까.
+**HANNA:** Noch ein Eintrag für die Beweisliste: Die Wanze war nicht verklebt, sie hing lose im Wandhohlraum an einem Datenkabel, ungefähr einen Meter fünfzig über dem Boden.
+> 증거 목록에 하나 더 적어. 도청기는 붙어 있지 않고 벽 속 공간에서 데이터 케이블에 느슨하게 걸려 있었어, 바닥에서 약 1.5미터 높이야.
 
-**YUSUF:** Steht schon da: Wandhohlraum, ungefähr einen Meter fünfzig hoch. Ich schreibe lieber zu viel als zu wenig.
-> 이미 적혀 있어. 벽 공동, 높이 약 1.5미터. 부족한 것보다 넘치는 게 낫지.
+**YUSUF:** Steht drin: lose, am Datenkabel, ungefähr einen Meter fünfzig hoch. Ich schreibe lieber zu viel als zu wenig. Also, wer siegelt?
+> 적었어. 느슨하게, 데이터 케이블에, 높이 약 1.5미터. 부족한 것보다 넘치는 게 낫지. 그래서 봉인은 누가 해?
 
 **HANNA:** Ich. Mit dem Siegel aus Wien, wie wir es bei Efraim gemacht haben. Und Bernd, du unterschreibst bitte quer über die Siegelkante.
 > 내가 할게. 에프라임 때처럼 빈에서 쓴 봉인으로. 그리고 베른트, 봉인 가장자리를 가로질러 서명해 줘.
@@ -146,11 +146,11 @@
 **HANNA:** Meinen habe ich seit Wochen nicht angefasst. Das lässt sich mit dem Safe-Protokoll belegen. Dann bleiben Sven und Lotte, und damit habe ich ein Problem, das ich ungern habe.
 > 내 열쇠는 몇 주째 손도 안 댔어. 금고 기록으로 증명할 수 있고. 그러면 스벤과 로테가 남는데, 그건 내가 달가워하지 않는 문제야.
 
-**BERND:** Dann belegt das Safe-Protokoll, dass dein Schlüssel nie bewegt wurde. Das ist für den Bericht wichtig, damit du später nicht erklären musst, was du nicht getan hast.
-> 그럼 금고 기록이 네 열쇠가 한 번도 움직이지 않았음을 증명하겠네. 나중에 하지 않은 일을 해명할 필요가 없도록 보고서에 중요해.
+**BERND:** Dann kopier es noch heute und lass Judith die Kopie gegenzeichnen. Für den Bericht ist wichtig, dass du später nicht erklären musst, was du nicht getan hast.
+> 그럼 그 기록을 오늘 안에 복사해서 주디트에게 사본에 서명받아. 나중에 하지 않은 일을 해명할 필요가 없도록 보고서에 중요해.
 
-**HANNA:** Genau deshalb soll das Protokoll noch heute kopiert werden. Ich will keinen Zweifel aufkommen lassen, nicht einmal bei mir selbst.
-> 그래서 그 기록을 오늘 안에 복사해 두려는 거야. 나 자신에 대해서조차 의심이 생기지 않게 하고 싶어.
+**HANNA:** Das mache ich. Ich will keinen Zweifel aufkommen lassen, nicht einmal bei mir selbst.
+> 그렇게 할게. 나 자신에 대해서조차 의심이 생기지 않게 하고 싶어.
 
 **YUSUF:** Und wer wusste, dass wir an diesen drei Abenden in dem Raum sitzen? Das stand in keinem öffentlichen Kalender.
 > 그리고 우리가 이 세 저녁에 이 방에 앉아 있을 줄 누가 알았지? 공개 일정표엔 없었는데.

@@ -37,7 +37,7 @@
 > 바로 그래서 내가 편파 우려가 있을 수 있다는 기록을 남겨 달라고 주디트에게 부탁했어. 나는 배석하지만 질문은 하지 않을 거야.
 
 **YUSUF:** Und was hat Judith zu dem Vermerk gesagt? Sie ist ja nicht gerade für Zugeständnisse bekannt.
-> 그래서 유디트는 그 메모에 뭐라고 했어? 양보로 유명한 사람은 아니잖아.
+> 그래서 주디트는 그 기록 건에 대해 뭐라고 했어? 융통성으로 유명한 사람은 아니잖아.
 
 **HANNA:** Sie hat ihn sofort angenommen. Sie sagte, so sei es sauberer, falls später jemand die Befragung angreift.
 > 바로 받아들였어. 그렇게 하는 편이 깔끔하다고 했어, 나중에 누가 이 조사를 문제 삼을 경우를 대비해서.

@@ -56,8 +56,8 @@
 **JUDITH:** Gute Vorbereitung. Aber bitte keine verdeckten Nachforschungen in der Nachbarschaft, die uns später als Beeinflussung angekreidet werden. Du bist einfach eine Frau, die einkaufen geht.
 > 좋은 준비야. 하지만 나중에 영향력 행사로 문제 삼을 수 있는 은밀한 이웃 조사는 하지 마. 넌 그냥 장 보러 가는 여자야.
 
-**HANNA:** Keine Sorge, ich stelle mich nirgends vor und frage niemanden aus. Ich kaufe Brötchen, und wenn jemand mit mir redet, höre ich einfach zu.
-> 걱정 마, 어디서도 나를 소개하지 않고 아무도 캐묻지 않을게. 빵을 사고, 누가 말을 걸면 그냥 들을 거야.
+**HANNA:** Keine Sorge, ich frage niemanden aus. Ich kaufe Brötchen, und wenn jemand mit mir redet, höre ich einfach zu.
+> 걱정 마, 아무도 캐묻지 않을게. 빵을 사고, 누가 말을 걸면 그냥 들을 거야.
 
 **JUDITH:** Genau so. Und falls dich jemand direkt fragt, bleib bei der Wahrheit und sag nur nicht mehr, als du musst.
 > 바로 그거야. 그리고 누가 직접 물으면 사실대로 말하되 필요 이상으로 말하지는 마.
@@ -120,7 +120,7 @@
 **LINDNER:** Sehr ordentlich, sehr leise. Er grüßt immer höflich, trägt mir die Einkäufe nach oben, wenn ich es nicht schaffe. Ich muss ehrlich sagen, ich hätte ihn nie für jemanden gehalten, der Probleme macht. Aber seit gestern stehen unten zwei Polizisten, und die Leute reden.
 > 아주 단정하고 조용해요. 늘 공손하게 인사하고, 제가 못 들면 장 본 걸 위층까지 들어 주죠. 솔직히 문제를 일으킬 사람으론 전혀 안 보였어요. 그런데 어제부터 아래에 경찰 두 명이 서 있어서 사람들이 수군대요.
 
-**HANNA:** Zwei Polizisten? Das tut mir leid, dass Sie sich deswegen Sorgen machen müssen. Haben Sie mit ihnen gesprochen?
+**HANNA:** Zwei Polizisten? Es tut mir leid, dass Sie sich deswegen Sorgen machen müssen. Haben Sie mit ihnen gesprochen?
 > 경찰 두 명이요? 그것 때문에 걱정하시게 돼서 안타깝네요. 그분들과 이야기해 보셨어요?
 
 **LINDNER:** Nein, ich habe nur vom Fenster aus geschaut. Aber wenn man so lange allein im Haus wohnt, wird man bei jeder Kleinigkeit unruhig.
@@ -176,11 +176,11 @@
 **HANNA:** Gern, das ist mir recht. Ich stelle mein Handy aus und lege es auf den Tisch, damit Sie sehen, dass nur das Aufnahmegerät läuft.
 > 좋습니다. 휴대전화는 끄고 탁자 위에 두겠습니다, 녹음기만 켜져 있다는 걸 보시도록요.
 
-**SEIDEL:** Das ist anständig von Ihnen. Früher hätte ich das als Geste betrachtet, heute sehe ich darin nur Höflichkeit. Der Tee zieht noch einen Moment.
-> 점잖으시네요. 예전 같으면 그걸 하나의 제스처로 봤겠지만, 지금은 그저 예의로 보입니다. 차가 아직 조금 더 우러나야 해요.
+**SEIDEL:** Das ist anständig von Ihnen. In meinem alten Beruf hätte man darin eine Taktik gesehen. Ich schenke uns den Tee ein, dann können wir anfangen.
+> 점잖으시네요. 제 옛 직업에서라면 그걸 전술로 봤을 겁니다. 차를 따를 테니 그러고 나서 시작하죠.
 
-**HANNA:** Dann lassen wir uns Zeit. Sagen Sie mir einfach, wenn Sie bereit sind. Niemand muss sich beeilen.
-> 그럼 천천히 해요. 준비되면 그냥 말씀해 주세요. 서두를 사람은 없어요.
+**HANNA:** Lassen Sie sich Zeit. Sagen Sie mir einfach, wenn Sie bereit sind. Niemand muss sich beeilen.
+> 천천히 하세요. 준비되면 그냥 말씀해 주세요. 서두를 사람은 없어요.
 
 **SEIDEL:** Ich bin bereit. Fragen Sie, Frau Becker.
 > 준비됐습니다. 물으세요, 베커 씨.

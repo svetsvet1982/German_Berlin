@@ -114,8 +114,8 @@
 **HANNA:** Kann ich mit Karte zahlen, oder nehmen Sie hier nur Bargeld?
 > 카드로 계산해도 되나요, 아니면 현금만 받으세요?
 
-**BÄCKERIN:** Karte geht auch, halten Sie sie einfach an das Gerät. Das Gipfeli bringe ich Ihnen gleich ans Fenster.
-> 카드도 돼요, 그냥 단말기에 대세요. 기펠리는 바로 창가로 가져다 드릴게요.
+**BÄCKERIN:** Karte geht auch, halten Sie sie einfach an das Gerät. Ich bringe Ihnen alles gleich ans Fenster.
+> 카드도 돼요, 그냥 단말기에 대세요. 전부 바로 창가로 가져다 드릴게요.
 
 **HANNA:** Danke, dann setzen wir uns einen Moment. Es tut gut, nach dieser Nacht fünf Minuten lang etwas Normales zu tun. Wir haben uns den Kaffee verdient.
 > 고마워요, 그럼 잠깐 앉을게요. 이런 밤 뒤에 5분만이라도 평범한 일을 하니 좋네요. 이 커피는 우리가 받을 자격이 있어요.
@@ -133,10 +133,10 @@
 > 그는 겁을 먹었고 그건 좋은 신호예요. 지시를 수행했을 뿐인 사람은 자신이 제일 먼저 책임질 거라고 일찍 계산해요. 마를리스가 그녀도 같은 생각이라는 걸 보여 주면 그가 입을 열 수도 있어요.
 
 **JUDITH:** Woran erkennst du, dass er Angst hat? Er wirkte auf mich eher verschlossen als nervös.
-> 그가 겁먹었다는 걸 어떻게 알아? 내게는 초조하다기보다 입을 닫은 것처럼 보였는데.
+> 그가 겁먹었다는 걸 어떻게 알죠? 제게는 초조하다기보다 입을 닫은 것처럼 보였는데요.
 
-**HANNA:** An den Kleinigkeiten. Er hat dieselbe Formulierung dreimal wiederholt und ist bei der Frage nach der Anweisung jedes Mal ausgewichen.
-> 사소한 점들로. 같은 표현을 세 번 반복했고, 지시에 대한 질문에는 매번 피했어.
+**HANNA:** An den Kleinigkeiten. Bei der Frage nach der Anweisung hat er sofort auf seinen Anwalt verwiesen und die Hände nicht mehr vom Tisch genommen.
+> 사소한 점들로요. 지시에 대한 질문이 나오자 곧바로 변호사를 들먹였고, 손을 탁자에서 떼지 못했어요.
 
 **JUDITH:** Und wenn er einen Handel will, sollten wir ihn nicht überstürzt annehmen. Ein Zeuge, der aus Angst redet, erzählt manchmal nur das, was wir hören wollen.
 > 그리고 거래를 원한다면 서두르지 말아야 해요. 겁이 나서 말하는 증인은 가끔 우리가 듣고 싶어 하는 것만 말하거든요.
@@ -211,11 +211,11 @@
 **KANTINE:** Das lässt sich machen, ich nehme die Pilze heraus. Zahlen können Sie dort an der Kasse mit der Besucherkarte, die Sie am Empfang bekommen haben. Guten Appetit.
 > 가능해요, 버섯은 빼 드릴게요. 계산은 저쪽 계산대에서 접수처에서 받은 방문자 카드로 하세요. 맛있게 드세요.
 
-**JUDITH:** Kann ich die Besucherkarte nachher auch für den Kaffee benutzen?
-> 이 방문자 카드를 나중에 커피 뽑을 때도 쓸 수 있나요?
+**JUDITH:** Und das Wasser für meine Kollegin, ist das im Menüpreis enthalten?
+> 그리고 제 동료의 물은 메뉴 가격에 포함인가요?
 
-**KANTINE:** Ja, an der Kaffeemaschine halten Sie die Karte einfach kurz vor das Lesegerät.
-> 네, 커피 머신에서는 카드를 잠깐 리더기 앞에 대시면 돼요.
+**KANTINE:** Nein, das Wasser kostet extra, zwei Franken fünfzig. Die Kasse bucht es mit auf die Karte.
+> 아니요, 물은 별도로 2프랑 50이에요. 계산대에서 카드로 같이 처리돼요.
 
 **JUDITH:** Man merkt, dass wir in einer Bank sind. Selbst die Kantine hat ein Zugangskontrollsystem. Ich habe mir sagen lassen, dass hier jeden Tag zweihundert Mitarbeiter essen.
 > 은행이라는 게 느껴지네요. 구내식당마저 출입 통제 시스템이 있어요. 매일 직원 200명이 여기서 먹는다고 들었어요.
@@ -246,8 +246,8 @@
 **YUSUF:** Ich habe alle elf Konten in einer Graphdatenbank zusammengeführt. Das sind über viertausend Transaktionen in sechs Jahren. Ich teile jetzt meinen Bildschirm, dann seht ihr die Karte der Zahlungsflüsse.
 > 11개 계좌를 전부 그래프 데이터베이스에 통합했어요. 6년 동안 거래가 4천 건이 넘어요. 이제 화면을 공유할게요, 자금 흐름 지도를 보실 수 있어요.
 
-**HANNA:** Über viertausend Transaktionen in sechs Jahren, das ist eine Menge. Wie lange hast du gebraucht, bis alles in der Datenbank war?
-> 6년 동안 4천 건이 넘는 거래라니 엄청나네. 전부 데이터베이스에 넣는 데 얼마나 걸렸어?
+**HANNA:** Das ist mehr, als ich erwartet hatte. Wie lange hast du gebraucht, bis alles in der Datenbank war?
+> 생각보다 많네. 전부 데이터베이스에 넣는 데 얼마나 걸렸어?
 
 **YUSUF:** Die halbe Nacht. Die Kontoauszüge kamen als PDF, ich musste sie erst in Tabellen umwandeln und dann von Hand auf Fehler prüfen.
 > 밤의 절반이요. 거래 내역이 PDF로 와서, 먼저 표로 변환하고 나서 손으로 오류를 확인해야 했어요.
@@ -455,11 +455,11 @@
 **JUDITH:** Das ist ein guter Zustand, um eine Nacht zu überstehen. Trink deinen Tee, und wenn du reden möchtest, klopf an die Wand, ich bin nebenan.
 > 밤을 넘기기에 좋은 상태예요. 차 마셔요, 얘기하고 싶으면 벽을 두드려요, 저는 옆방에 있어요.
 
-**HANNA:** Es hilft, dass jemand nebenan ist. Ich war lange gewohnt, solche Nächte allein durchzustehen.
-> 옆에 누가 있다는 게 도움이 돼. 이런 밤을 혼자 버티는 데 오랫동안 익숙해져 있었거든.
+**HANNA:** Es hilft, dass jemand nebenan ist. Ich bin es gewohnt, solche Nächte allein durchzustehen.
+> 옆에 누가 있다는 게 도움이 돼요. 이런 밤은 혼자 버티는 게 익숙했거든요.
 
 **JUDITH:** Diesmal musst du es nicht allein tun. Und wenn du schlafen kannst, schlaf, die Karte läuft dir morgen nicht weg.
-> 이번에는 혼자 안 해도 돼. 그리고 잘 수 있으면 자, 그 카드는 내일 어디 도망가지 않으니까.
+> 이번에는 혼자 안 해도 돼요. 그리고 잘 수 있으면 자요, 그 카드는 내일 어디 도망가지 않으니까요.
 
 **HANNA:** Danke, Judith. Für den Tee, für die Geduld, für das mit der Nachricht an meine Mutter. Ich schreibe ihr nicht, versprochen, und ich rufe sie erst an, wenn ich weiß, wonach ich fragen muss.
 > 고마워요, 유디트. 차도, 인내심도, 어머니께 메시지 보내지 말라는 말도요. 약속해요, 안 쓸게요, 무엇을 물어야 하는지 알기 전에는 전화하지 않을 거예요.

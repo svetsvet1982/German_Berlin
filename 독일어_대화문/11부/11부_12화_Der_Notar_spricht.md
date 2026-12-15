@@ -45,8 +45,8 @@
 **JUDITH:** Dann trink den Tee langsam und iss wenigstens ein Stück von meiner Semmel. Ich schaffe sie ohnehin nicht allein.
 > 그럼 차는 천천히 마시고 내 젬멜도 한 조각은 먹어. 어차피 나 혼자서는 다 못 먹어.
 
-**HANNA:** Ein kleines Stück nehme ich, danke. Ich merke erst jetzt, wie hungrig ich eigentlich bin.
-> 작은 조각 하나만 받을게, 고마워. 이제야 내가 얼마나 배고픈지 알겠어.
+**HANNA:** Ein kleines Stück nehme ich, danke. Das Frühstück im Hotel war kaum der Rede wert, ich habe fast nichts hinunterbekommen.
+> 작은 조각 하나만 받을게, 고마워. 호텔 아침은 먹었다고 하기도 뭣해, 거의 못 넘겼거든.
 
 **JUDITH:** Ich zahle für uns beide. Und könnten Sie mir sagen, wann der nächste Zug nach Berlin fährt? Ich muss heute Abend zurück, falls alles glattläuft.
 > 두 사람 몫은 제가 낼게요. 그리고 다음 베를린행 기차가 언제 있는지 알려 주시겠어요? 모든 게 순조로우면 오늘 저녁에 돌아가야 해서요.
@@ -137,10 +137,10 @@
 > 그리고 새 정보마다 검증 목록을 만들어. 누가 확인해 줄 수 있고, 어떤 문서가 있고, 언제 확인할 수 있는지. 서로 독립된 두 출처가 일치해야 비로소 신뢰할 만하다고 봐.
 
 **HANNA:** Dann lege ich eine Tabelle an: links seine Aussage, rechts der Beleg und ganz rechts das Datum der Prüfung. So sehen wir sofort, was noch offen ist.
-> 그럼 표를 만들게. 왼쪽에 그의 진술, 오른쪽에 증빙, 맨 오른쪽에 검증 날짜. 그러면 아직 열린 게 뭔지 바로 보여.
+> 그럼 표를 만들게. 왼쪽에 그의 진술, 오른쪽에 증빙, 맨 오른쪽에 검증 날짜. 그러면 아직 확인 안 된 게 뭔지 바로 보여.
 
 **JUDITH:** Gute Idee. Und markiere jede Zeile, die nur auf seiner Aussage beruht, mit einer eigenen Farbe.
-> 좋은 생각이야. 그리고 그의 진술에만 의존하는 행은 따로 색을 표시해.
+> 좋은 생각이야. 그리고 그의 진술에만 의존하는 행은 따로 색으로 표시해.
 
 **HANNA:** Ich habe außerdem vor, ihn nicht zu drängen. Ein Mann wie Aurich kennt Druck, er arbeitet seit dreißig Jahren mit Druck. Ich möchte ihn lieber ausreden lassen und dann nachfragen.
 > 그리고 그를 재촉하지 않을 생각이야. 아우리히 같은 남자는 압박을 알고, 30년째 압박 속에서 일해 왔어. 오히려 끝까지 말하게 한 다음 되묻는 쪽이 낫다고 봐.
@@ -227,8 +227,8 @@
 **JUDITH:** Wissen Sie, ob Ihr Steuerberater die Rechnungen an andere Stellen weitergegeben hat?
 > 세무사가 그 청구서를 다른 곳에 넘겼는지 아십니까?
 
-**AURICH:** Davon gehe ich nicht aus. Er hat sie nur abgeheftet, so wie er alles abheftet, ohne zu fragen.
-> 그럴 거라고 보지 않습니다. 그는 늘 그렇듯 묻지 않고 철해 두기만 했어요.
+**AURICH:** Ausschließen kann ich es nicht, aber ich halte es für unwahrscheinlich. Ein Steuerberater, der nichts versteht, hat auch nichts zu erzählen.
+> 배제할 수는 없지만 가능성은 낮다고 봅니다. 아무것도 이해하지 못하는 세무사는 전할 이야기도 없으니까요.
 
 **HANNA:** Danke. Frau Maier, ich schlage vor, dass wir den Namen sofort an Frau Keller in Zürich weitergeben, damit die Unterlagen gesichert werden, bevor jemand anderes sie findet.
 > 감사합니다. 마이어 검사님, 그 이름을 즉시 취리히의 켈러 검사에게 넘겨 서류가 다른 사람 손에 들어가기 전에 확보하자고 제안합니다.

@@ -83,11 +83,8 @@
 **YUSUF:** Ein bisschen findet man. Ein Zeitungsartikel von 2009 über einen Sicherheitsdienst auf dem Weihnachtsmarkt, ein Foto bei einer Spendenübergabe und ein Eintrag in einem Verbandsverzeichnis. Das war es auch schon.
 > 조금은 있어. 2009년 크리스마스 시장 경비에 관한 신문 기사, 기부금 전달식 사진, 협회 명부 등재. 그게 다야.
 
-**HANNA:** Das ist nicht viel, aber auch kleine Fundstücke gehören ins Protokoll. Notier bitte die Links gleich mit dem Abrufdatum.
-> 많지는 않지만 작은 발견물도 기록에 들어가야 해. 링크는 조회 날짜와 함께 바로 적어 줘.
-
-**HANNA:** Und seine Biografie? Eine Firmengründung 1996, das heißt, er war nach der Wende sofort selbstständig. Mit welchem Kapital?
-> 약력은? 1996년 창업이면 통일 직후 바로 독립했다는 거네. 어떤 자본으로?
+**HANNA:** Das ist nicht viel, aber auch kleine Fundstücke gehören ins Protokoll, mit Link und Abrufdatum. Und seine Biografie? Eine Firmengründung 1996, das heißt, er war nach der Wende sofort selbstständig. Mit welchem Kapital?
+> 많지는 않지만 작은 발견물도 링크와 조회 날짜를 붙여 기록에 들어가야 해. 약력은? 1996년 창업이면 통일 직후 바로 독립했다는 거네. 어떤 자본으로?
 
 **YUSUF:** Das ist die Frage, die niemand beantwortet. In einem Verbandsheft steht über ihn nur »langjährige Erfahrung im Sicherheitsbereich«. Wenn ich in alte Mitgliederlisten schaue, finde ich keine Spur vor 1992.
 > 아무도 답하지 않는 질문이야. 협회 책자에는 그에 대해 "보안 분야 다년간 경력"이라고만 나와. 오래된 회원 명단을 봐도 1992년 이전 흔적이 없어.
@@ -290,10 +287,10 @@
 > 그렇게 단순하진 않지만 대충 그래. 자유롭게 접근 가능한 정보는 누구나 쓸 수 있지만, 그것들을 인물 프로필로 합치면 여전히 침해가 될 수 있어. 어디서 뭘 얻었는지 항상 기록해 둬.
 
 **YUSUF:** Verstanden. Dann trenne ich im Protokoll sauber, was einzeln öffentlich ist und was erst durch unsere Zusammenstellung entsteht.
-> 알겠어요. 그럼 기록에서 각각 공개된 것과 우리가 모아서 비로소 생긴 것을 깔끔하게 구분할게요.
+> 알겠어. 그럼 기록에서 각각 공개된 것과 우리가 모아서 비로소 생긴 것을 깔끔하게 구분할게.
 
 **JUDITH:** Genau so, und halte auch fest, zu welchem Zweck ihr es zusammenstellt. Das ist später bei der Abwägung wichtig.
-> 바로 그렇게 해요. 그리고 어떤 목적으로 모으는지도 적어 두세요. 나중에 비교형량할 때 중요하거든요.
+> 바로 그거야. 그리고 어떤 목적으로 모으는지도 적어 둬. 나중에 비교형량할 때 중요하거든.
 
 **HANNA:** Das machen wir, Yusuf führt ein Quellenprotokoll mit Datum, Link und Screenshot. Und was ist mit dem PDF mit dem Kürzel T.W.?
 > 그렇게 하고 있어, 유수프가 날짜, 링크, 스크린샷이 있는 출처 기록을 써. 그리고 T.W.가 있는 PDF는?

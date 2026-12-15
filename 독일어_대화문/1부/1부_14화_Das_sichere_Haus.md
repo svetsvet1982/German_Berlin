@@ -55,11 +55,11 @@
 **HANNA:** Dann schreiben Sie „einen Freund besuchen". Gute Tarnungen sind meistens langweilig und stimmen fast. Geben Sie mir bitte Ihr Handy.
 > 그럼 "친구를 방문한다"고 쓰세요. 좋은 위장은 대개 지루하고 거의 사실에 가깝죠. 휴대전화를 주세요.
 
-**TOBIAS:** Das kann ich sagen, ohne zu stottern. Frau Yıldız fragt ohnehin nie nach, wenn ich verreise.
-> 그건 더듬지 않고 말할 수 있겠네요. Yıldız 부인은 제가 여행을 가도 원래 아무것도 묻지 않거든요.
+**TOBIAS:** „Einen Freund besuchen“, das kann ich sagen, ohne zu stottern. Frau Yıldız fragt ohnehin nie nach, wenn ich verreise. Mein Handy? Gleich, einen Moment.
+> "친구를 방문한다"는 건 더듬지 않고 쓸 수 있겠네요. Yıldız 씨는 제가 여행을 가도 원래 아무것도 묻지 않거든요. 휴대전화요? 잠시만요.
 
-**HANNA:** Das ist ideal. Je weniger sie weiß, desto weniger kann sie jemandem erzählen, der danach fragt.
-> 그게 이상적이에요. 그분이 아는 게 적을수록, 그걸 물어보는 사람에게 해 줄 수 있는 이야기도 적으니까요.
+**HANNA:** Das ist ideal. Je weniger sie weiß, desto weniger kann sie jemandem erzählen, der danach fragt. Und jetzt bitte das Handy.
+> 그게 이상적이에요. 그분이 아는 게 적을수록, 그걸 물어보는 사람에게 해 줄 수 있는 이야기도 적으니까요. 그럼 이제 휴대전화를 주세요.
 
 **TOBIAS:** Muss das sein? Da sind alle meine Kontakte drauf.
 > 꼭 그래야 하나요? 연락처가 다 들어 있는데요.
@@ -176,10 +176,10 @@
 > 둘째 밤이면 나아져요. 제가 커피를 끓일 테니 테이블을 차려 주세요.
 
 **TOBIAS:** Hoffentlich. Mein Kater fehlt mir auch, er schläft sonst immer auf meinen Füßen.
-> 그러면 좋겠네요. 고양이도 그립습니다. 평소엔 늘 제 발 위에서 자거든요.
+> 그러면 좋겠네요. 고양이도 보고 싶습니다. 평소엔 늘 제 발 위에서 자거든요.
 
 **HANNA:** Frau Yıldız füttert ihn, das haben wir ja geregelt. Er hat es bestimmt gut, vermutlich besser als wir beide.
-> Yıldız 부인이 먹이를 주고 있으니, 그건 정리된 거예요. 분명 잘 지낼 거예요. 아마 우리 둘보다 더요.
+> Yıldız 씨가 먹이를 주고 있으니, 그건 정리된 거예요. 분명 잘 지낼 거예요. 아마 우리 둘보다 더요.
 
 **NACHBARIN:** Guten Morgen! Entschuldigen Sie die Störung, ich wohne oben. Pietsch, mein Name. Ich wollte nur sagen, dass morgen die Biotonne geleert wird, und die Leute vor Ihnen haben sie immer zu spät rausgestellt.
 > 안녕하세요! 방해해서 죄송해요, 위층에 사는 Pietsch예요. 내일 음식물 쓰레기통을 비운다고 알려 드리려고요. 전에 살던 분들은 항상 너무 늦게 내놓았거든요.
@@ -387,8 +387,8 @@
 **HANNA:** Das ist eine Menge, aber es ist kein Verbrechen. Wenn Sie aussagen, kann Frau Maier prüfen, ob die Annahme des Geldes strafmildernd gewertet wird, und es gibt Schuldnerberatungen, die mit solchen Fällen umgehen können.
 > 큰 액수지만 범죄는 아니에요. 진술하시면 Maier 씨가 돈을 받은 일이 형 감경 요소가 될 수 있는지 검토할 수 있고, 이런 사례를 다루는 채무 상담 기관도 있어요.
 
-**TOBIAS:** Ich schäme mich trotzdem, dass ich das Geld genommen habe. Viertausend Euro, und ich wusste, dass es nicht richtig war.
-> 그래도 그 돈을 받은 게 부끄럽습니다. 사천 유로였고, 옳지 않다는 걸 알고 있었어요.
+**TOBIAS:** Ich schäme mich trotzdem. Ich habe sofort gespürt, dass es nicht richtig war, und ich habe das Geld genommen.
+> 그래도 부끄럽습니다. 옳지 않다는 걸 바로 느꼈는데도 그 돈을 받았으니까요.
 
 **HANNA:** Dass Sie sich schämen, ist kein schlechtes Zeichen. Das halte ich in meinem Vermerk fest, neben den Tatsachen.
 > 부끄러워하시는 건 나쁜 신호가 아니에요. 그 점도 사실들과 함께 제 메모에 적어 두겠습니다.

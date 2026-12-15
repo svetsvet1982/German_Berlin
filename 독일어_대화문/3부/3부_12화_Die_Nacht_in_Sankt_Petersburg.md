@@ -44,11 +44,11 @@
 **DMITRI:** Das übernimmt meine Buchhalterin, Frau Sokolowa. Sie hat eine Liste und kennt jeden Namen. Sie ist die genaueste Person, die ich beschäftige, und deshalb manchmal etwas unbequem.
 > 그건 제 회계 담당 소콜로바 씨가 맡아요. 명단이 있고 모든 이름을 알아요. 제가 고용한 가장 정확한 사람이라 가끔 좀 불편하기도 하죠.
 
-**HANNA:** Dann bin ich bei ihr in guten Händen. Eine genaue Person ist mir lieber als eine bequeme, besonders wenn es um Zahlen geht.
-> 그러면 그분께 맡기면 안심이겠네요. 특히 숫자 문제라면 편한 사람보다 정확한 사람이 저는 더 좋아요.
+**HANNA:** Dann bin ich bei ihr in guten Händen. Begleitet sie mich auch durch das Forum?
+> 그럼 안심이네요. 포럼에서도 그분이 저와 동행하나요?
 
-**DMITRI:** Das sagen Sie jetzt. Warten Sie ab, bis sie Ihnen die ersten Fragen stellt, dann denken Sie vielleicht anders darüber.
-> 지금은 그렇게 말씀하시죠. 그분이 첫 질문을 던질 때까지 기다려 보세요, 그러면 생각이 달라질지도 몰라요.
+**DMITRI:** Zumindest bis zur Registrierung. Warten Sie ab, bis sie Ihnen die ersten Fragen stellt, dann denken Sie vielleicht anders über sie.
+> 적어도 등록 데스크까지는요. 그분이 첫 질문을 던질 때까지 기다려 보세요, 그러면 생각이 달라질지도 몰라요.
 **HANNA:** Unbequem klingt nach einer guten Buchhalterin. Ich bin gleich zurück.
 > 불편하다니 좋은 회계 담당처럼 들려요. 곧 돌아올게요.
 **DMITRI:** Ich warte am Kamin. Und machen Sie sich keine Gedanken über Ihr Zimmer. Falls dort etwas nicht in Ordnung war, entschuldige ich mich im Namen der Stadt.
@@ -101,8 +101,8 @@
 **HANNA:** Das verstehe ich. Trotzdem hätte ich gern wenigstens eine Größenordnung, bevor ich meinem Mandanten etwas empfehle.
 > 이해해요. 그래도 의뢰인에게 무언가를 권하기 전에 적어도 대략적인 규모는 알고 싶어요.
 
-**DMITRI:** Eine Größenordnung ist kein Geheimnis, aber ohne Zahlen vor mir auf dem Tisch rede ich nicht gern. Gleich gehe ich die Punkte mit Ihnen durch.
-> 대략적인 규모는 비밀이 아니지만, 눈앞에 숫자가 없으면 말하기를 좋아하지 않아요. 곧 함께 항목을 짚어 보죠.
+**DMITRI:** Eine Größenordnung ist kein Geheimnis, aber ohne Zahlen vor mir auf dem Tisch rede ich nicht gern. Die genauen Zahlen bekommen Sie heute Abend.
+> 대략적인 규모는 비밀이 아니지만, 눈앞에 숫자가 없으면 말하기를 좋아하지 않아요. 정확한 숫자는 오늘 저녁에 드리죠.
 **HANNA:** Natürlich. Ich habe aber trotzdem einen Eindruck, den ich gern prüfen würde. Wenn ich es richtig verstehe, ist der Preis an den Ölpreis gekoppelt, mit einem Aufschlag von etwa zwölf Prozent für die Ostseeleitung.
 > 물론이에요. 하지만 그래도 확인해 보고 싶은 인상이 있어요. 제가 제대로 이해했다면 가격은 유가에 연동되고 발트해 관로에 대해 약 12퍼센트의 가산이 붙어요.
 **DMITRI:** Zwölf? Nein, nein, da irren Sie sich. Der Aufschlag liegt bei neun Prozent, aber er wird über einen Puffer abgesichert, den man nicht im Vertrag sieht. Zwölf wäre ein Wucherpreis.
@@ -251,7 +251,7 @@
 > 240루블입니다. 유로는 별로 받고 싶지 않아요, 은행이 환율을 나쁘게 줘요. 잔돈이 있으시면 냅킨도 드릴게요.
 
 **HANNA:** Kleingeld habe ich, das ist ja praktisch. Ich nehme die Serviette gern, die Kirschen sind sicher nicht ganz sauber zu essen.
-> 잔돈은 있어요, 잘됐네요. 냅킨은 기꺼이 받을게요, 체리 파이는 깔끔하게 먹기 어려울 것 같거든요.
+> 잔돈은 있어요, 잘됐네요. 냅킨은 기꺼이 받을게요, 체리 피로그는 깔끔하게 먹기 어려울 것 같거든요.
 
 **VERKÄUFERIN:** Ja, die Füllung läuft gern heraus. Essen Sie sie am besten gleich, solange sie warm sind, dann schmecken sie am besten.
 > 네, 속이 자꾸 흘러나와요. 따뜻할 때 바로 드세요, 그때가 가장 맛있어요.

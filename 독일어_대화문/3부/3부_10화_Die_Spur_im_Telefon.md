@@ -26,11 +26,11 @@
 **YUSUF:** Er sitzt im Besprechungsraum und trinkt seinen dritten Kaffee. Sein Telefon liegt hier auf dem Tisch, in einem Beweismittelbeutel. Er hat gestern Abend die Einwilligungserklärung unterschrieben, sonst dürften wir es gar nicht anfassen.
 > 회의실에 앉아서 세 번째 커피를 마시고 있어. 그의 전화기는 여기 탁자 위에 증거물 봉투에 담겨 있고. 어젯밤 동의서에 서명했거든, 안 그러면 손도 못 대.
 
-**HANNA:** Die Unterschrift habe ich gestern auch gesehen. Ohne sie würde ich nicht einmal den Beutel öffnen, egal wie dringend die Lage ist.
-> 그 서명은 나도 어제 봤어. 그게 없으면 상황이 아무리 급해도 봉투조차 열지 않을 거야.
+**HANNA:** Ich weiß, ich habe gestern Abend selbst danebengestanden. Liegt die Kopie der Erklärung bei den Unterlagen?
+> 알아, 어제 저녁에 나도 옆에 있었어. 동의서 사본은 서류와 함께 있어?
 
-**YUSUF:** Genau, und deshalb liegt die Kopie der Erklärung gleich neben dem Beutel. So kann später jeder nachvollziehen, dass alles freiwillig war.
-> 맞아, 그래서 동의서 사본이 봉투 바로 옆에 놓여 있어. 그러면 나중에 누구든 모든 게 자발적이었다는 걸 확인할 수 있지.
+**YUSUF:** Ja, sie liegt gleich neben dem Beutel. So kann später jeder nachvollziehen, dass alles freiwillig war.
+> 응, 봉투 바로 옆에 놓여 있어. 그러면 나중에 누구든 모든 게 자발적이었다는 걸 확인할 수 있지.
 
 **HANNA:** Gut. Dann machen wir alles sauber und dokumentieren jeden Schritt. Wenn das später vor Gericht landet, soll uns niemand vorwerfen, wir hätten Spuren verändert.
 > 좋아. 그럼 전부 깔끔하게 하고 모든 단계를 기록하자. 나중에 법정에 가게 되면 우리가 흔적을 바꿨다고 아무도 비난하지 못하게.
@@ -73,8 +73,8 @@
 **KRANZ:** Das ist mir wichtig, vielen Dank. Meine Informanten würden sofort verstummen, wenn sie wüssten, dass ein Geheimdienst mein Telefon in der Hand hat. Aber ich habe niemanden sonst, der das technisch beurteilen kann.
 > 그게 제게는 중요해요, 고맙습니다. 정보원들은 정보기관이 내 전화기를 쥐고 있다는 걸 알면 곧바로 입을 다물 거예요. 하지만 이걸 기술적으로 판단해 줄 사람이 달리 없어요.
 
-**HANNA:** Das verstehe ich. Deshalb arbeiten wir nur mit einer Kopie des Geräts, und jede Auswertung wird im Protokoll festgehalten.
-> 이해합니다. 그래서 기기의 사본으로만 작업하고, 모든 분석은 프로토콜에 기록합니다.
+**HANNA:** Das verstehe ich, und Sie können jederzeit abbrechen. Wir arbeiten ohnehin nur mit einer Kopie des Geräts.
+> 이해합니다. 언제든 중단하셔도 돼요. 어차피 기기의 사본으로만 작업합니다.
 
 **KRANZ:** Gut, das beruhigt mich ein wenig. In meinem Beruf habe ich gelernt, dass Vertrauen schnell verspielt ist und sich nur langsam wieder aufbaut.
 > 좋아요, 조금 안심이 되네요. 제 직업에서 배웠는데, 신뢰는 금방 잃고 다시 쌓는 데는 오래 걸립니다.
@@ -123,8 +123,8 @@
 **YUSUF:** Sehr wahrscheinlich, ja. Es ist eine klassische Überwachungs-App. Sie wurde nicht über den offiziellen Store installiert, sondern von Hand, mit einem Konfigurationsprofil, und das kann man im Reparaturladen in zehn Minuten machen, wenn man Zugriff hat.
 > 아주 그럴 가능성이 커요. 전형적인 감시 앱이에요. 공식 스토어가 아니라 수동으로, 구성 프로파일로 설치됐는데, 접근 권한만 있으면 수리점에서 10분이면 할 수 있어요.
 
-**KRANZ:** Und ich habe das Ding monatelang in der Hosentasche getragen, ohne etwas zu merken.
-> 그런데 저는 그걸 몇 달 동안 바지 주머니에 넣고 다니면서 아무것도 눈치 채지 못했어요.
+**KRANZ:** Und ich habe das Ding wochenlang in der Hosentasche getragen, ohne etwas zu merken.
+> 그런데 저는 그걸 몇 주 동안 바지 주머니에 넣고 다니면서 아무것도 눈치 채지 못했어요.
 
 **YUSUF:** Das ist ja der Zweck solcher Programme: Man soll nichts merken. Die meisten Opfer bemerken sie erst, wenn der Akku auffällig schnell leer ist.
 > 그게 바로 이런 프로그램의 목적이야. 아무것도 눈치 채지 못하게 하는 거지. 대부분의 피해자는 배터리가 눈에 띄게 빨리 닳을 때에야 알아차려.
@@ -372,8 +372,8 @@
 **YUSUF:** Alles erledigt, er ist durchleuchtet und unauffällig. Da, ein dickes Papier, ein Wachssiegel, so richtig altmodisch. Die Leute wissen, wie man Eindruck macht.
 > 다 끝났어, 투시했고 이상 없어. 여기, 두꺼운 종이에 밀랍 봉인까지, 아주 고풍스럽지. 사람들이 인상 남기는 법을 알아.
 
-**HANNA:** Ein Wachssiegel ist Show, aber es zeigt, dass sie Eindruck machen wollen. Wer so viel Aufwand treibt, will mich beeindrucken und zugleich prüfen, wie ich reagiere.
-> 밀랍 인장은 쇼지만, 그들이 깊은 인상을 주고 싶어 한다는 걸 보여 줘. 이렇게 공을 들이는 사람은 나를 감탄시키면서 동시에 내가 어떻게 반응하는지 보려는 거야.
+**HANNA:** Ein Wachssiegel ist reine Show. Wer so viel Aufwand treibt, will mich beeindrucken und zugleich prüfen, wie ich reagiere.
+> 밀랍 봉인은 순전히 쇼야. 이렇게 공을 들이는 사람은 나를 감탄시키면서 동시에 내가 어떻게 반응하는지 보려는 거야.
 
 **YUSUF:** Dann reagieren wir gelassen. Ich fotografiere den Brief von allen Seiten, bevor du ihn weiter anfasst.
 > 그럼 우리는 침착하게 반응하자. 네가 더 만지기 전에 내가 편지를 사방에서 사진으로 남길게.

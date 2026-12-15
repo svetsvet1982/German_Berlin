@@ -39,11 +39,8 @@
 **HANNA:** Und die Einwände? Er wird sicher fragen, ob das gefährlich ist.
 > 거절 사유는요? 분명 위험하냐고 물을 거예요.
 
-**KONRAD:** Genau, und bereite dich auf die Antwort vor, bevor du ihn triffst. Wer erst im Gespräch überlegt, was er auf die Frage nach der Gefahr sagt, wirkt unsicher.
-> 맞아, 그리고 만나기 전에 대답을 준비해 둬. 위험에 관한 질문에 뭐라 할지 대화 중에야 생각하면 불안해 보여.
-
-**KONRAD:** Dann sag ihm die Wahrheit, aber nicht mehr, als er für die Entscheidung braucht. Nimm jeden Einwand ernst. Wer einen Einwand bringt, ist schon im Gespräch. Gefährlich wird es erst, wenn jemand schweigend nickt und am nächsten Tag nicht mehr erreichbar ist.
-> 그럼 진실을 말해라, 다만 결정에 필요한 만큼만. 모든 거절 사유를 진지하게 받아들여라. 이의를 제기하는 사람은 이미 대화 안에 있는 거야. 위험한 건 말없이 고개만 끄덕이고 다음 날 연락이 안 되는 사람이다.
+**KONRAD:** Genau, und bereite dich auf die Antwort vor, bevor du ihn triffst. Wer erst im Gespräch überlegt, was er auf die Frage nach der Gefahr sagt, wirkt unsicher. Dann sag ihm die Wahrheit, aber nicht mehr, als er für die Entscheidung braucht. Nimm jeden Einwand ernst. Wer einen Einwand bringt, ist schon im Gespräch. Gefährlich wird es erst, wenn jemand schweigend nickt und am nächsten Tag nicht mehr erreichbar ist.
+> 맞아, 그리고 만나기 전에 대답을 준비해 둬라. 위험에 관한 질문에 뭐라 할지 대화 중에야 생각하면 불안해 보인다. 그러니 진실을 말해라, 다만 결정에 필요한 만큼만. 모든 거절 사유를 진지하게 받아들여라. 이의를 제기하는 사람은 이미 대화 안에 있는 거야. 위험한 건 말없이 고개만 끄덕이고 다음 날 연락이 안 되는 사람이다.
 
 **HANNA:** Das merke ich mir. Noch etwas: Die Lücke in seinem Lebenslauf. Soll ich ihn danach fragen?
 > 기억해 둘게요. 하나 더, 그의 이력서의 공백이요. 그에 대해 물어봐야 할까요?
@@ -89,11 +86,11 @@
 **SVEN:** Schön hier. Ich komme manchmal samstags her, um Rechnungen zu prüfen. Ein Café ist der einzige Ort, an dem Zahlen freundlich werden. In einem Büro schauen sie einen an, hier lächeln sie.
 > 여기 좋네요. 가끔 토요일에 계산서를 검토하러 와요. 카페는 숫자가 친절해지는 유일한 곳이죠. 사무실에서는 숫자가 노려보지만 여기서는 미소를 지어요.
 
-**HANNA:** Dann sind Sie hier ja Stammgast. Ich hoffe, man lässt uns an diesem Tisch ungestört reden.
-> 그러면 여기 단골이시군요. 이 테이블에서 방해받지 않고 이야기할 수 있으면 좋겠네요.
+**HANNA:** Dann sind Sie hier ja fast Stammgast. Ich hoffe, man lässt uns an diesem Tisch ungestört reden.
+> 그러면 여기 거의 단골이시군요. 이 테이블에서 방해받지 않고 이야기할 수 있으면 좋겠네요.
 
-**SVEN:** Der Kellner ist diskret, er hat noch nie nach meinen Zahlen gefragt. Das ist die beste Eigenschaft, die man in einem Café haben kann.
-> 저 종업원은 신중해서 제 숫자에 대해 한 번도 묻지 않았어요. 카페에서 가질 수 있는 최고의 미덕이죠.
+**SVEN:** Der Kellner ist diskret, er hat noch nie nach meinen Zahlen gefragt. Dafür mögen ihn meine Zahlen.
+> 저 종업원은 신중해서 제 숫자에 대해 한 번도 묻지 않았어요. 그래서 제 숫자들도 그를 좋아하죠.
 
 **HANNA:** Das klingt, als hätten Sie ein sehr persönliches Verhältnis zu Ihrem Beruf.
 > 직업과 아주 개인적인 관계를 맺고 계신 것처럼 들리네요.
@@ -118,11 +115,8 @@
 **HANNA:** Zahlen, die sich verstecken. Wie macht man das, und wie findet man sie?
 > 숨는 숫자라. 어떻게 숨고 어떻게 찾아내나요?
 
-**SVEN:** Ich fahre dabei immer mit dem Finger die Spalten entlang, wie ein Kind beim Lesen. Meine Kollegen haben früher gelacht, aber ich habe mehr Fehler gefunden als sie.
-> 저는 그럴 때 항상 아이가 글을 읽듯 손가락으로 열을 따라가요. 예전 동료들은 웃었지만 저는 그들보다 더 많은 오류를 찾았어요.
-
-**SVEN:** Man versteckt sie nicht, indem man sie löscht. Man versteckt sie, indem man sie so oft hin- und herschiebt, dass niemand mehr weiß, wo sie angefangen haben. Zahlen vergessen nichts. Sie werden nur ungern angeschaut. Wer lange genug hinschaut, findet jede Bewegung wieder.
-> 지워서 숨기는 게 아니에요. 아무도 어디서 시작했는지 모를 만큼 이리저리 옮겨서 숨기죠. 숫자는 아무것도 잊지 않아요. 다만 쳐다보는 걸 싫어할 뿐이에요. 충분히 오래 들여다보면 모든 움직임을 되찾을 수 있어요.
+**SVEN:** Man versteckt sie nicht, indem man sie löscht. Man versteckt sie, indem man sie so oft hin- und herschiebt, dass niemand mehr weiß, wo sie angefangen haben. Zahlen vergessen nichts. Sie werden nur ungern angeschaut. Wer lange genug hinschaut, findet jede Bewegung wieder. Ich fahre dabei immer mit dem Finger die Spalten entlang, wie ein Kind beim Lesen. Meine Kollegen haben früher gelacht, aber ich habe mehr Fehler gefunden als sie.
+> 지워서 숨기는 게 아니에요. 아무도 어디서 시작했는지 모를 만큼 이리저리 옮겨서 숨기죠. 숫자는 아무것도 잊지 않아요. 다만 쳐다보는 걸 싫어할 뿐이에요. 충분히 오래 들여다보면 모든 움직임을 되찾을 수 있어요. 저는 그럴 때 항상 아이가 글을 읽듯 손가락으로 열을 따라가요. 예전 동료들은 웃었지만 저는 그들보다 더 많은 오류를 찾았어요.
 
 **HANNA:** Das ist genau die Haltung, die wir brauchen. Darf ich Ihnen etwas zeigen? Eine Zahlenreihe, die jemand zu löschen versucht hat. Ohne Namen, ohne Kontext.
 > 바로 우리에게 필요한 태도예요. 보여 드려도 될까요? 누군가 지우려 했던 숫자 열이에요. 이름도 배경 설명도 없이요.
@@ -171,11 +165,8 @@
 **HANNA:** Den kann ich Ihnen nicht abnehmen, und ich werde Ihnen nicht sagen, es gäbe kein Risiko. Aber Ihr Name taucht in keinem öffentlichen Dokument auf, und Ihre Tochter kennt von der Arbeit nur das, was Sie ihr erzählen. Die Entscheidung gehört Ihnen.
 > 그건 덜어 드릴 수 없고, 위험이 없다고도 말하지 않겠습니다. 다만 선생님 이름은 어떤 공개 문서에도 나오지 않으며, 따님은 선생님이 말해 주는 만큼만 일을 알게 됩니다. 결정은 선생님의 몫이에요.
 
-**SVEN:** Meine Tochter ist zwölf und fragt mich jeden Abend, was ich tagsüber gemacht habe. Ich werde ihr sagen müssen, dass ich Rechnungen prüfe. Das stimmt ja sogar.
-> 제 딸은 열두 살인데 매일 저녁 낮에 뭘 했는지 물어요. 저는 계산서를 검토한다고 말해야겠죠. 사실 그게 맞기도 하고요.
-
-**SVEN:** Das ist ehrlich, und ehrlich mag ich. Gut, dann eine Gegenfrage, wenn Sie erlauben. Ihr Dienst hat Hunderte Beamte, die Rechnungen prüfen. Warum holen Sie ausgerechnet einen Freiberufler, den Sie kaum kennen?
-> 솔직하군요, 솔직한 건 좋아해요. 그럼 허락하신다면 역질문을 하나요. 귀 기관에는 계산서를 검토하는 공무원이 수백 명 있죠. 왜 하필 잘 알지도 못하는 프리랜서를 부르시나요?
+**SVEN:** Das ist ehrlich, und ehrlich mag ich. Meine Tochter fragt mich jeden Abend, was ich tagsüber gemacht habe. Ich werde ihr sagen müssen, dass ich Rechnungen prüfe. Das stimmt ja sogar. Gut, dann eine Gegenfrage, wenn Sie erlauben. Ihr Dienst hat Hunderte Beamte, die Rechnungen prüfen. Warum holen Sie ausgerechnet einen Freiberufler, den Sie kaum kennen?
+> 솔직하군요, 솔직한 건 좋아해요. 딸은 매일 저녁 낮에 뭘 했는지 물어요. 계산서를 검토한다고 말해야겠죠. 사실 그게 맞기도 하고요. 그럼 허락하신다면 역질문을 하나 하죠. 귀 기관에는 계산서를 검토하는 공무원이 수백 명 있죠. 왜 하필 잘 알지도 못하는 프리랜서를 부르시나요?
 
 **HANNA:** Weil Beamte, die Rechnungen prüfen, im System des Dienstes denken. Wir suchen jemanden, der von außen kommt und trotzdem die Sprache der Banken spricht. Und weil zwei Staatsanwaltschaften Ihre Gutachten als präzise bezeichnet haben.
 > 계산서를 검토하는 공무원은 기관의 체계 안에서 생각하기 때문이에요. 밖에서 오면서도 은행의 언어를 구사하는 사람을 찾고 있어요. 그리고 두 검찰청이 선생님의 감정서를 정확하다고 평가했습니다.
@@ -218,11 +209,8 @@
 **HANNA:** Er kann es einfach nicht lassen. Er hat gerade eine Wohnung gerettet.
 > 이분은 그냥 참지를 못하세요. 방금 집 한 채를 구했네요.
 
-**SVEN:** Das ist die Berufskrankheit der Rechnungsprüfer. Wenn ich eine falsche Summe sehe, juckt es mir in den Fingern, auch bei fremden Leuten im Café.
-> 그게 회계 감사인의 직업병이에요. 틀린 합계를 보면 모르는 사람의 카페 대화라도 손이 근질거려요.
-
-**SVEN:** Ich habe nur einen Tipp gegeben. Frau Becker, entschuldigen Sie, die Rechnung hat mich abgelenkt. Wir wollten zahlen. Herr Ober, wir hätten gern die Rechnung, bitte, getrennt, wie die Dame es angekündigt hat.
-> 팁 하나 준 것뿐이에요. 베커 씨, 미안해요, 계산서에 정신이 팔렸네요. 계산하려던 참이었죠. 종업원님, 계산서 부탁드려요. 저분이 말씀하신 대로 따로요.
+**SVEN:** Das ist die Berufskrankheit der Rechnungsprüfer. Wenn ich eine falsche Summe sehe, juckt es mir in den Fingern, auch bei fremden Leuten im Café. Ich habe nur einen Tipp gegeben. Frau Becker, entschuldigen Sie, die Rechnung hat mich abgelenkt. Wir wollten zahlen. Herr Ober, wir hätten gern die Rechnung, bitte, getrennt, wie die Dame es angekündigt hat.
+> 그게 회계 감사인의 직업병이에요. 틀린 합계를 보면 모르는 사람의 카페 대화라도 손이 근질거려요. 팁 하나 준 것뿐이에요. 베커 씨, 미안해요, 계산서에 정신이 팔렸네요. 계산하려던 참이었죠. 종업원님, 계산서 부탁드려요. 저분이 말씀하신 대로 따로요.
 
 **KELLNER:** Natürlich. Der Cappuccino und der Käsekuchen macht acht Euro vierzig, das Wasser ist inklusive. Und bei der Dame der Filterkaffee mit Croissant, das sind vier Euro neunzig.
 > 물론이죠. 카푸치노와 치즈 케이크는 8유로 40센트이고 물은 포함이에요. 그리고 이쪽 분은 필터 커피와 크루아상으로 4유로 90센트입니다.
@@ -359,8 +347,8 @@
 **KONRAD:** Das war richtig. Wir sollten keinen Einzelgang erlauben, schon aus Gründen der Sicherheit. Aber seine Kontakte dort können nützlich sein, wenn wir sie über die richtigen Wege einbinden.
 > 옳았다. 보안상으로도 단독 행동은 허용하지 말아야 해. 하지만 거기 연락처는 올바른 경로로 연결하면 쓸모가 있겠지.
 
-**HANNA:** Ich habe ihm auch gesagt, dass seine Reise über Herrn Weiß laufen muss. Er hat es ohne Widerspruch angenommen und nur nach dem Zeitrahmen gefragt.
-> 그의 출장은 바이스 부장님을 거쳐야 한다고도 말했어요. 그는 반박 없이 받아들였고 일정만 물었어요.
+**HANNA:** Ich habe ihm auch gesagt, dass seine Reise über dich laufen muss. Er hat es ohne Widerspruch angenommen und nur nach dem Zeitrahmen gefragt.
+> 그의 출장은 부장님을 거쳐야 한다고도 말했어요. 그는 반박 없이 받아들였고 일정만 물었어요.
 
 **KONRAD:** Gut. Dann bereite ich die Unterlagen vor, und du schickst ihm heute noch den Vertrag. Hanna, ein Satz noch, den du vielleicht nicht hören willst: Du hast das sehr gut gemacht. Lass ihn dir nicht entgehen.
 > 좋다. 그럼 서류를 준비할 테니 오늘 안에 그에게 계약서를 보내라. 한나, 한 문장 더, 아마 듣고 싶지 않겠지만. 아주 잘했다. 이 말을 흘려듣지 마라.

@@ -139,7 +139,7 @@
 > 들어오면서 이미 출입구를 세어 봤다는 건 인정할게. 두 개야, 네가 안심이 된다면 말이지.
 
 **HANNA:** Es beruhigt mich, dass du es auch getan hast. Den Platz am Fenster habe ich ja nicht zufällig gewählt.
-> 네도 그랬다니 안심이야. 창가 자리를 괜히 고른 게 아니거든.
+> 너도 그랬다니 안심이야. 창가 자리를 괜히 고른 게 아니거든.
 
 **KELLNERIN:** So, einmal Pilzsuppe, einmal Hering, ein Kaffee, ein Wasser und der Kuchen. Guten Appetit!
 > 자, 버섯 수프 하나, 청어 하나, 커피 하나, 물 하나, 그리고 케이크예요. 맛있게 드세요!
@@ -352,8 +352,8 @@
 **YUSUF:** Genau, und weil Wartungskonten selten jemand ansieht, fällt so etwas monatelang nicht auf.
 > 맞아, 그리고 유지보수 계정은 아무도 잘 안 들여다보니까 그런 일은 몇 달씩 눈에 안 띄지.
 
-**TAMM:** Das ist leider die Regel. Niemand prüft das Konto, das ursprünglich nur zum Aufräumen gedacht war.
-> 안타깝게도 그게 통상이죠. 원래 정리용으로 만든 계정은 아무도 점검하지 않습니다.
+**TAMM:** Das ist leider die Regel. Niemand prüft das Konto, das ursprünglich nur zum Aufräumen gedacht war. Wie lautet denn nun die Bezeichnung, Herr Demir?
+> 안타깝게도 그게 통상이죠. 원래 정리용으로 만든 계정은 아무도 점검하지 않습니다. 그래서 계정 이름이 뭡니까, 데미르 씨?
 
 **YUSUF:** Es trägt die Bezeichnung «nl-ext-07». Der Name klingt nach Standard, aber die Kennung hat eine feste Struktur: das Kürzel des Auftragnehmers, dazu «ext» für extern und eine laufende Nummer.
 > 「nl-ext-07」이라고 되어 있어요. 이름은 평범하게 들리지만 식별자 구조가 일정해요. 계약업체의 약어, 외부를 뜻하는 「ext」, 그리고 일련번호예요.

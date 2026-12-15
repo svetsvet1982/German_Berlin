@@ -118,8 +118,8 @@
 **PAUL:** Schön, dass Sie es so sehen. Die Regeln wirken am Anfang streng, aber nach ein, zwei Tagen merkt man sie kaum noch.
 > 그렇게 봐 주시니 다행입니다. 규칙이 처음엔 엄격해 보이지만, 하루 이틀 지나면 거의 의식하지 않게 돼요.
 
-**SOKOLOWA:** Ich bin an Regeln gewöhnt, Herr Hartmann. Mir ist nur lieber, wenn man mir ihren Grund erklärt, und das tun Sie.
-> 저는 규칙에 익숙해요, 하르트만 씨. 다만 이유를 설명해 주는 편이 더 좋은데, 당신은 그렇게 해 주시네요.
+**SOKOLOWA:** Ich bin an Regeln gewöhnt, Herr Hartmann. Nennen Sie mir bitte die nächste.
+> 저는 규칙에 익숙해요, 하르트만 씨. 다음 규칙을 말씀해 주세요.
 
 **PAUL:** Regel zwei: Ihr privates Telefon bleibt in dem Umschlag da, bis der Fall abgeschlossen ist. Wenn Sie telefonieren wollen, benutzen Sie das Festnetz im Flur, und das Gespräch wird von uns mitgeschnitten und vorher angekündigt.
 > 규칙 둘, 개인 휴대폰은 사건이 끝날 때까지 저 봉투에 둡니다. 전화를 하고 싶으면 복도의 유선 전화를 쓰는데, 통화는 사전에 알리고 저희가 기록합니다.
@@ -163,10 +163,10 @@
 > 비상 호출이에요. 1층에서 무음 경보가 울리고 경비 쪽에 불이 들어옵니다. 정말 위험을 느낄 때만 누르세요, 악몽 때문에는 말고요.
 
 **SOKOLOWA:** Und wie schnell ist jemand bei mir, wenn ich ihn drücke? Ich möchte wissen, worauf ich mich verlassen kann.
-> 그러면 제가 누르면 얼마나 빨리 누군가 오나요? 무엇을 믿고 기댈 수 있는지 알고 싶어요.
+> 그럼 제가 누르면 얼마나 빨리 누군가 오나요? 무엇을 믿어도 되는지 알고 싶어요.
 
-**HANNA:** Die Wache ist im Haus und hört den Alarm sofort. Sie müssen also nicht lange warten, selbst wenn Sie sich im Zimmer eingeschlossen haben.
-> 경비는 집 안에 있어서 경보를 바로 들어요. 그러니 방에 문을 잠그고 계시더라도 오래 기다리실 필요 없어요.
+**HANNA:** Die Wache sitzt im Haus und hört den Alarm sofort. In der Regel ist jemand in weniger als einer Minute bei Ihnen, auch wenn Sie sich im Zimmer eingeschlossen haben.
+> 경비는 집 안에 있어서 경보를 바로 들어요. 보통 1분 안에 누군가 갈 거예요, 방문을 잠그고 계셔도요.
 
 **SOKOLOWA:** Und bei Albträumen? Ich habe sie schon seit Jahren, und sie werden nicht besser, wenn man mich von Wachen umgeben lässt.
 > 악몽이면요? 몇 년째 꾸는데, 경비들에 둘러싸인다고 나아지진 않아요.
@@ -303,8 +303,8 @@
 **HANNA:** Und wer außer uns beiden kennt diese Route? Sokolowa sollte sie im Notfall im Dunkeln finden können.
 > 그리고 우리 둘 말고 이 경로를 아는 사람이 있어? 소콜로바 씨는 비상시 어둠 속에서도 찾을 수 있어야 해.
 
-**PAUL:** Ich zeige ihr den Weg morgen bei Tageslicht, in Ruhe. Sie soll ihn kennen, aber nicht das Gefühl haben, dass wir mit dem Schlimmsten rechnen.
-> 내일 낮에 차분히 길을 보여 줄게. 그분이 길을 알아 두되, 우리가 최악을 예상한다는 느낌은 받지 않게 하려고.
+**PAUL:** Nur Lars und wir beide. Ich zeige ihr den Weg morgen bei Tageslicht, in Ruhe. Sie soll ihn kennen, aber nicht das Gefühl haben, dass wir mit dem Schlimmsten rechnen.
+> 라르스와 우리 둘뿐이야. 내일 낮에 차분히 길을 보여 줄게. 그분이 길을 알아 두되, 우리가 최악을 예상한다는 느낌은 받지 않게 하려고.
 
 **HANNA:** Ein Schlüssel im Blumentopf ist das Schlimmste, was ich in einem sicheren Haus je gehört habe. Aber ich verstehe die Logik: Wer ihn dort sucht, kommt zu spät.
 > 안전가옥에서 들어 본 것 중 최악의 말이 화분 속 열쇠야. 하지만 논리는 이해해. 거기서 찾는 사람은 이미 늦은 거니까.
@@ -344,8 +344,8 @@
 **SOKOLOWA:** Danke, dass Sie daran gedacht haben. Zu Hause habe ich abends immer Tee getrunken, auch wenn ich bis spät arbeiten musste.
 > 생각해 주셔서 고마워요. 집에서는 늦게까지 일해야 할 때도 저녁이면 항상 차를 마셨어요.
 
-**PAUL:** Dann ist das hier fast wie zu Hause. Ich gieße Ihnen die Kamille ein, und Hanna nimmt ihren Earl Grey, wie immer.
-> 그럼 여기도 거의 집 같네요. 제가 캐모마일을 따라 드리고, 한나는 늘 그렇듯 얼그레이를 마실 거예요.
+**PAUL:** Dann ist das hier fast wie zu Hause. Ich stelle beide Kannen auf den Tisch, und Hanna nimmt ihren Earl Grey, wie immer.
+> 그럼 여기도 거의 집 같네요. 두 주전자를 다 식탁에 놓을게요. 한나는 늘 그렇듯 얼그레이를 마실 거예요.
 
 **SOKOLOWA:** Kamille, bitte. Mein Magen ist heute etwas empfindlich. Ich muss Ihnen sagen, dass ich seit Jahren nicht mehr mit anderen zusammen gegessen habe, ohne zu überlegen, was ich sagen darf.
 > 캐모마일로 주세요. 오늘은 위가 좀 예민해서요. 말씀드릴 게 있는데, 몇 년 동안 무슨 말을 해도 되는지 계산하지 않고 다른 사람들과 함께 식사한 적이 없어요.

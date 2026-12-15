@@ -116,8 +116,8 @@
 **HANNA:** Das ist mehr, als eine Firma mit diesem Stammkapital je verdienen könnte. Wer wirklich Sensoren erprobt, braucht keine solche Konstruktion.
 > 이 자본금의 회사가 벌 수 있는 액수를 훨씬 넘어. 센서를 정말 시험하는 사람은 이런 구조가 필요 없어.
 
-**MARTA:** Eben. Deshalb habe ich die Reihenfolge der Zahlungen auf einem Blatt nachgezeichnet, damit man den Kreislauf auf einen Blick sieht.
-> 바로 그거야. 그래서 한눈에 순환이 보이도록 지급 순서를 한 장에 그려 놨어.
+**MARTA:** Eben. Und genau am Anderkonto der Kanzlei reißt die Spur ab. Ich habe die Reihenfolge der Zahlungen auf einem Blatt nachgezeichnet, damit man den Kreislauf auf einen Blick sieht.
+> 바로 그거야. 그리고 바로 그 로펌의 에스크로 계좌에서 흔적이 끊겨. 한눈에 순환이 보이도록 지급 순서를 한 장에 그려 놨어.
 
 **HANNA:** Ein Anderkonto bedeutet Anwaltsgeheimnis. Ohne richterlichen Beschluss kommt niemand an die Mandantenstruktur heran.
 > 에스크로 계좌라면 변호사 비밀유지 의무가 걸려. 법원 결정 없이는 아무도 의뢰인 구조에 접근할 수 없어.

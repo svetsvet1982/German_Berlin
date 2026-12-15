@@ -222,7 +222,7 @@
 > 그리고 Judith가 카드와 관련된 건 아무것도 만지지 말라고 결정하면요?
 
 **KONRAD:** Dann nimmst du die Entscheidung an und arbeitest an anderer Stelle weiter. Es gibt genug zu tun, und für uns bist du nicht nur wegen dieser einen Karte wichtig.
-> 그럼 그 결정을 받아들이고 다른 쪽에서 계속 일하면 된다. 할 일은 충분히 있고, 우리에게 너는 그 카드 한 장 때문에 중요한 사람이 아니야.
+> 그럼 그 결정을 받아들이고 다른 쪽에서 계속 일하면 돼. 할 일은 충분히 있고, 우리에게 너는 그 카드 한 장 때문에 중요한 사람이 아니야.
 
 **HANNA:** Und meine Mutter? Ich will sie nicht durch irgendeinen Beamten vorgeladen sehen, bevor ich mit ihr gesprochen habe.
 > 그럼 엄마는요? 제가 엄마와 얘기하기 전에 어떤 공무원이 엄마를 소환하는 건 원치 않아요.
@@ -254,10 +254,10 @@
 > 0093, 기록했어. 카드는 필름에, 필름은 봉투에, 봉투를 붙이고 접합부에 봉인한 뒤 날짜와 함께 사진을 찍을게. 13시 57분.
 
 **HANNA:** Ich schaue zu und zähle jeden Schritt mit. Wenn ich schon nichts unterschreibe, möchte ich wenigstens den Ablauf bestätigen können.
-> 저는 지켜보면서 단계마다 세어 둘게요. 서명은 못 하더라도, 적어도 절차가 어떻게 진행됐는지는 확인할 수 있게요.
+> 나는 지켜보면서 단계마다 세어 둘게. 서명은 못 하더라도, 적어도 절차가 어떻게 진행됐는지는 확인할 수 있게.
 
-**INES:** Du siehst zu, aber du fasst nichts an, und genau so schreibe ich es ins Protokoll.
-> 너는 지켜보되 아무것도 만지지 않는 거야. 조서에도 정확히 그렇게 적을게.
+**YUSUF:** Du siehst zu, aber du fasst nichts an, und genau so steht es dann auch im Protokoll.
+> 너는 지켜보되 아무것도 만지지 않는 거야. 조서에도 정확히 그렇게 들어갈 거고.
 
 **INES:** Und ich vermerke im Zugriffsprotokoll, wer die Karte zuletzt berührt hat. Ich selbst, mit Handschuhen, um dreizehn Uhr fünfzig. Das ist der Satz, den ich nie wieder vergessen will.
 > 그리고 열람 기록부에 카드를 마지막으로 만진 사람을 기재해. 나 자신이고, 장갑을 끼고 13시 50분이야. 다시는 잊고 싶지 않은 문장이야.
