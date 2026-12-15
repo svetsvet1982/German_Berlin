@@ -412,7 +412,7 @@
 **ALDOUS:** «K. W., geboren 1965, adoptiert 1971, nachträglich als Begünstigter aufgenommen.» Das ist die letzte Zeile, darunter steht nur der Stempel.
 > «K. W., 1965년생, 1971년 입양, 사후 수익자로 추가.» 이게 마지막 줄이고 그 아래엔 도장뿐이야.
 
-**YUSUF:** Hanna, ich sage jetzt nichts Voreiliges, aber ich rufe sofort nicht das Personalsystem auf, sondern bleibe bei dem, was wir belegen können. Wir haben zwei Initialen und ein Geburtsjahr, mehr nicht.
+**YUSUF:** Hanna, ich sage jetzt nichts Voreiliges und rufe auch nicht sofort das Personalsystem auf, sondern bleibe bei dem, was wir belegen können. Wir haben zwei Initialen und ein Geburtsjahr, mehr nicht.
 > 한나, 성급한 말은 하지 않을게. 인사 시스템도 당장 열지 않고 우리가 입증할 수 있는 것만 다룰게. 이니셜 두 개와 출생 연도, 그게 다야.
 
 **HANNA:** Danke, das ist die richtige Haltung. Initialen sind keine Identität, und Geburtsjahre teilen sich Tausende Menschen. Wir brauchen Dokumente, die den Namen ausschreiben.

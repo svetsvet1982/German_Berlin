@@ -425,6 +425,24 @@
 **HANNA:** Sie würde die Rechnung ablehnen, mit der Begründung, dass die Arbeitszeitnachweise nicht plausibel genug seien. Geh jetzt schlafen, Yusuf. Morgen sind wir wieder früh dran.
 > 그분은 근무 시간 증빙이 충분히 그럴듯하지 않다는 이유로 청구서를 반려할걸. 이제 자러 가, 유수프. 내일도 일찍 시작해야 해.
 
+**YUSUF:** Eine Sache noch, bevor ich gehe. Wenn Pregel-Kontor wirklich nur die Visitenkarte ist, dann will jemand, dass wir nach Kaliningrad schauen. Und das passt zu der Geschichte, die die Fälscher erzählen wollen, nämlich dass die NATO und Russland sich dort begegnen.
+> 가기 전에 한 가지만. 프레겔 콘토르가 정말 명함일 뿐이라면, 누군가 우리가 칼리닌그라드를 쳐다보길 바라는 거야. 그리고 그건 위조자들이 들려주고 싶은 이야기, 즉 NATO와 러시아가 거기서 맞부딪힌다는 이야기와 맞아떨어져.
+
+**HANNA:** Genau diese Möglichkeit mache ich mir bewusst. Ein Name im Feld des Auftraggebers kann eine Spur sein, aber er kann auch ein Wegweiser in eine Sackgasse sein. Wir prüfen erst, wer Pregel-Kontor tatsächlich ist, bevor wir irgendjemandem etwas unterstellen.
+> 나도 바로 그 가능성을 의식하고 있어. 의뢰인 칸의 이름은 흔적일 수도 있지만 막다른 길로 이끄는 이정표일 수도 있어. 누구에게든 혐의를 두기 전에 프레겔 콘토르가 실제로 누구인지부터 확인하자.
+
+**YUSUF:** Das klingt nach Reisevorbereitung. Wenn ich das richtig lese, willst du irgendwann hin.
+> 여행 준비처럼 들리는데. 내가 제대로 읽었다면 넌 언젠가 거기 가려는 거지.
+
+**HANNA:** Noch nicht. Ich will zuerst wissen, wer dort wen kennt, und ich will wissen, welche Unterlagen ein Mensch in Kaliningrad hätte, den ich legal besuchen kann. Das ist ein Vorhaben für eine andere Woche.
+> 아직은 아니야. 먼저 거기서 누가 누구를 아는지 알고 싶고, 내가 합법적으로 찾아갈 수 있는 사람이 칼리닌그라드에 어떤 서류를 갖고 있을지 알고 싶어. 다른 주에 할 계획이야.
+
+**YUSUF:** Dann schlafe ich in der Zwischenzeit. Gute Nacht, Hanna. Und danke, dass du mich nicht wieder wie einen Praktikanten behandelt hast.
+> 그럼 그동안 난 잘게. 잘 자, 한나. 그리고 이번엔 나를 인턴처럼 대하지 않아 줘서 고마워.
+
+**HANNA:** Du bist kein Praktikant, du bist mein Alibi mit Tastatur. Gute Nacht.
+> 넌 인턴이 아니라 키보드 달린 내 알리바이야. 잘 자.
+
 ## Schlüsselausdrücke (핵심 표현)
 
 | # | Deutsch | 한국어 |
