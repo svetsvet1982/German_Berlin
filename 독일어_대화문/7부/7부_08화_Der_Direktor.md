@@ -224,8 +224,8 @@
 **HASSELBACH:** Die Schule wurde im Jahr neunzehnhundertdreiundfünfzig eröffnet, wenn ich Sie richtig verstehe?
 > 학교는 1953년에 문을 열었다는 말씀이시죠, 제가 제대로 이해했다면요?
 
-**HANNA:** So steht es in meinen Notizen, ja. Oder war es das Jahr davor?
-> 네, 제 메모에는 그렇게 있어요. 아니면 그 전해였나요?
+**HANNA:** So steht es in meinen Notizen, ja. Oder war es früher?
+> 네, 제 메모에는 그렇게 있어요. 아니면 더 일찍이었나요?
 
 **HASSELBACH:** Neunzehnhundertneunundvierzig, Frau Dr. Roth. Das Gebäude wurde dreiundfünfzig erweitert. Sie sehen, wie schnell sich Daten verwischen, wenn man sich nur auf Notizen verlässt.
 > 1949년입니다, 로트 박사님. 건물은 53년에 증축됐고요. 메모에만 의존하면 날짜가 얼마나 쉽게 흐려지는지 아시겠죠.
