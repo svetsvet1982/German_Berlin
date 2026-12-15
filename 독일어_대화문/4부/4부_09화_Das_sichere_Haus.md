@@ -219,7 +219,7 @@
 > 그 항목을 모든 사항과 함께 글자 그대로 읽어 줘. 의역하다가 뭔가 놓치고 싶지 않아.
 
 **HANNA:** «Gemälde, Wessely, Hof, blau, Öl auf Leinwand, achtundsechzig mal zweiundachtzig, Erwerb 1987 über Vermittlung A., Eigentümerin Stiftung Zwölf Linden, derzeit hinterlegt.» Darunter steht kein Ort, nur das Wort «hinterlegt».
-> «그림, 베셀리, 안뜰, 파랑, 캔버스에 유채, 68×82, 1987년 A.의 중개로 취득, 소유자 쯔뵐프 린덴 재단, 현재 임치 중.» 그 아래에는 장소 없이 «임치 중»이라는 단어뿐이야.
+> «그림, 베셀리, 안뜰, 파랑, 캔버스에 유채, 68×82, 1987년 A.의 중개로 취득, 소유자 «Zwölf Linden» 재단, 현재 임치 중.» 그 아래에는 장소 없이 «임치 중»이라는 단어뿐이야.
 
 **WRONA:** Erwerb 1987 über Vermittlung A. Und in Zielinskis Liste steht für das Jahr siebenundachtzig der Vermittler «T.», Tessmer.
 > 1987년 A.의 중개로 취득. 그리고 지엘린스키 목록에는 87년 중개인이 «T.», 테스머야.
@@ -277,13 +277,13 @@
 **HANNA:** Gut. Hast du auch etwas zu Kreller finden können? In dem Szenario-Papier steht er auf der Liste der Leser.
 > 좋아. 크렐러에 대해서도 찾은 게 있어? 시나리오 문서의 열람자 명단에 그가 나와.
 
-**YUSUF:** Kreller reist nächste Woche zu einem «Sicherheitsseminar» nach Warschau, das ein Verein ausrichtet. Ich habe den Link zur Anmeldeseite, aber der Veranstalter versteckt sich hinter einer Stiftung.
-> 크렐러는 다음 주 어느 협회가 여는 «안보 세미나» 때문에 바르샤바로 가. 신청 페이지 링크는 있는데 주최 측은 재단 뒤에 숨어 있어.
+**YUSUF:** Kreller steht auf der Teilnehmerliste eines «Sicherheitsseminars» in Warschau, das ein Verein ausrichtet. Ich habe den Link zur Anmeldeseite, aber der Veranstalter versteckt sich hinter einer Stiftung.
+> 크렐러는 어느 협회가 여는 바르샤바의 «안보 세미나» 참가자 명단에 올라 있어. 신청 페이지 링크는 있는데 주최 측은 재단 뒤에 숨어 있어.
 
 **HANNA:** Dann ist es bestimmt wieder «Zwölf Linden» oder ein Verwandter davon. Ich halte dich auf dem Laufenden, wenn es hier etwas Neues gibt.
 > 그럼 분명 또 «Zwölf Linden»이나 그 친척이겠지. 여기서 새로운 게 생기면 계속 알려 줄게.
 
-## Szene 8 — Telefonat mit Renate · 어머니 렌아테와 통화
+## Szene 8 — Telefonat mit Renate · 어머니 레나테와 통화
 
 **HANNA:** Hallo Mama, ich bin es. Ich rufe von einer Nummer an, die du nicht kennst, mein Handy ist leer. Störe ich dich gerade?
 > 엄마, 나야. 모르는 번호로 걸어, 휴대폰 배터리가 없어서. 지금 방해돼?

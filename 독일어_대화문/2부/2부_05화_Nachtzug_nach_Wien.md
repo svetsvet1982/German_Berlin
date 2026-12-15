@@ -50,7 +50,7 @@
 **HANNA:** Westbahnhof, verstanden. Dann hat sich meine Planung nicht verändert, nur der Bahnhof. Wo finde ich Gleis 12, und wie lange vor Abfahrt ist der Zug bereit?
 > 서역이군요, 알겠습니다. 그럼 제 계획은 바뀐 게 없고 역만 바뀐 거네요. 12번 승강장은 어디 있고, 출발 얼마 전부터 열차에 탈 수 있나요?
 
-**BERATERIN:** Gleis 12 ist im Untergeschoss, nehmen Sie die Rolltreppe hinter dem Buchladen. Der Zug steht ab 19 Uhr bereit, Abfahrt ist um 19.49 Uhr. Ihr Abteil ist im Wagen 258, dort wartet die Zugbegleiterin auf Sie.
+**BERATERIN:** Gleis 12 ist im Untergeschoss, nehmen Sie die Rolltreppe hinter dem Buchladen. Der Zug steht ab 19 Uhr bereit, Abfahrt ist um 19.49 Uhr. Ihr Abteil ist im Wagen 258, dort wartet der Zugbegleiter auf Sie.
 > 12번 승강장은 지하층이에요. 서점 뒤의 에스컬레이터를 타세요. 열차는 19시부터 탑승 가능하고 출발은 19시 49분입니다. 객실은 258호 차량이고 거기서 승무원이 기다리고 있어요.
 
 **HANNA:** Vielen Dank für Ihre Hilfe. Das war schnell und freundlich, und es hat mir eine schlechte Nacht erspart.
@@ -252,20 +252,14 @@
 **HANNA:** Ich habe gerade Gulasch gegessen, ich verhungere nicht. Und der Kuchen klingt sehr gut, ich komme am Sonntag zum Kaffee, wenn ich zurück bin.
 > 방금 굴라시를 먹었어요, 굶지는 않아요. 케이크 좋네요, 돌아오면 일요일에 커피 마시러 갈게요.
 
-**RENATE:** Das wäre schön. Hanna, ich muss dir noch etwas sagen. Frau Wollny von nebenan hat gefragt, ob du bei uns warst. Letzte Woche stand ein Mann vor dem Haus und hat dein Namensschild fotografiert. Ich habe es nicht ernst genommen.
-> 그러면 좋지. 한나, 한 가지 더 말해야겠다. 옆집 볼니 부인이 네가 우리 집에 왔었는지 묻더구나. 지난주에 어떤 남자가 집 앞에 서서 네 이름표를 사진 찍었대. 난 대수롭지 않게 넘겼는데.
+**RENATE:** Das wäre schön. Frau Wollny von nebenan lässt dich übrigens grüßen. Ihr Enkel ist letzte Woche Vater geworden, ein Mädchen, dreitausendzweihundert Gramm. Sie hat mir sofort Fotos gezeigt, auf dem Handy, das sie nicht bedienen kann.
+> 그러면 좋지. 참, 옆집 볼니 부인이 안부 전하더라. 손자가 지난주에 아빠가 됐대, 딸이고 삼천이백 그램이래. 쓸 줄도 모르는 휴대폰으로 사진을 바로 보여 주더라.
 
-**HANNA:** Was für ein Mann, Mama? Wie sah er aus? Hat Frau Wollny etwas gesagt?
-> 어떤 남자요, 엄마? 어떻게 생겼대요? 볼니 부인이 뭐라고 하셨어요?
+**HANNA:** Das freut mich für sie, richte ihr Glückwünsche aus. Und wie geht es dir, Mama? Schläfst du gut? Du hast am Telefon vorhin ein bisschen heiser geklungen.
+> 잘됐네요, 축하한다고 전해 주세요. 엄마는 어떠세요? 잘 주무세요? 아까 전화에서 목소리가 좀 쉰 것 같았어요.
 
-**RENATE:** Sie meinte, er hätte ein Klemmbrett in der Hand gehabt. Vielleicht von der Hausverwaltung. Ich habe auch nachgefragt, die wussten nichts. Ach, wahrscheinlich ein Zeitungsbote, der sich verlaufen hat.
-> 클립보드를 들고 있었대. 아마 관리회사 사람이겠지. 나도 물어봤는데 모르더라. 아마 길 잃은 신문 배달원일 거야.
-
-**HANNA:** Mama, falls er wiederkommt, ruf mich bitte an, sofort. Und mach niemandem die Tür auf, den du nicht kennst, auch wenn er ein Klemmbrett hat.
-> 엄마, 그 사람이 다시 오면 바로 전화 주세요. 그리고 모르는 사람에겐 문 열지 마세요, 클립보드를 들고 있어도요.
-
-**RENATE:** Du sprichst plötzlich wie die Polizei. Ist etwas, was ich wissen sollte? Du hast diese Stimme, die du immer hattest, wenn du als Kind etwas verschwiegen hast.
-> 갑자기 경찰처럼 말하는구나. 내가 알아야 할 일이 있니? 어릴 때 뭔가 숨길 때 내던 그 목소리가 나는데.
+**RENATE:** Mir geht es gut, ein bisschen Erkältung, nichts Ernstes. Du fragst viel nach den anderen und wenig nach dir selbst. Schon als Kind war das so. Ist etwas, was ich wissen sollte? Du hast diese Stimme, die du immer hattest, wenn du etwas verschwiegen hast.
+> 난 괜찮아, 감기 기운이 좀 있을 뿐이야. 넌 남 얘기는 많이 묻고 네 얘기는 별로 안 하는구나. 어릴 때부터 그랬어. 내가 알아야 할 일이 있니? 뭔가 숨길 때 늘 내던 그 목소리가 나는구나.
 
 **HANNA:** Nein, Mama, es ist nichts. Ich bin nur etwas müde und besorgt, weil ich weit weg bin. Es ist wirklich eine ganz normale Fortbildung.
 > 아니에요, 엄마, 아무 일도 없어요. 멀리 있어서 조금 피곤하고 걱정될 뿐이에요. 정말 아주 평범한 연수예요.
@@ -394,7 +388,6 @@
 | 13 | den Riegel vorlegen | 빗장을 걸다 |
 | 14 | pünktlich ankommen | 제시간에 도착하다 |
 | 15 | ein schlechtes Gewissen haben | 양심이 찔리다 |
-| 16 | jemanden anpingen — den Sachverhalt bestätigen | (사용 안 함) |
 
 ## 화 끝 한 줄 (Cliffhanger)
 빈 서역에 내린 한나의 휴대폰에는 Efraim Landau의 문자가 와 있다. 한나의 편지에는 없던 단어, «Lindenhof»를 그가 이미 알고 있다.

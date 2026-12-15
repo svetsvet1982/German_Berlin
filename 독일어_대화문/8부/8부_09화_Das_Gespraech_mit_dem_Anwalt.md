@@ -4,7 +4,7 @@
 - 무대: 빌뉴스(변호사 사무실, 호텔 객실·로비, 한나의 임대 아파트)
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 감시 연락 절차(안전 신호, 정기 확인 메시지, 연락 두절 시 행동 규칙)
-- 일상 대화 장면: Szene 5·9 (호텔 체크인, 로비에서 짐 맡기기와 택시 호출)
+- 일상 대화 장면: Szene 8·12 (호텔 체크인, 로비에서 짐 맡기기와 택시 호출)
 - 이전 화 요약: 한나와 유수프는 컨소시엄 서버 백업에서 삭제된 파일을 복구했고, 여섯 번의 삭제 밤을 수행한 작업 계정 RZ-3071-4가 BND 내부 계정 형식과 검증 숫자 규칙까지 같다는 것을 확인했다. 유수프는 공증인에게 두 번째 사본을 맡기기로 했다.
 - 다음 화 후크: 호텔 로비에서 경찰관 두 명이 한나를 기다리고 있다.
 
@@ -13,6 +13,8 @@
 - **PETRAUSKAITĖ** — Rasa Petrauskaitė, 빌뉴스 변호사(40대). Vaitkus 가족이 소개했다. 간결한 법률 용어를 쓴다. 한나에게 Sie.
 - **KONRAD** — Konrad Weiß, BND 분석부장, 한나의 멘토. 한나와는 du.
 - **EMPFANG** — 호텔 프런트 직원.
+- **ANDRIUS** — Andrius Vaitkus, 빌뉴스 교사. 한나와 du.
+- **JONAITIS** — 즈베리나스 아파트 집주인.
 
 ## Szene 1 — Telefonat · 즈베리나스 아파트, 아침 일찍
 
@@ -196,7 +198,148 @@
 **HANNA:** Das ist ein schwerer Satz, aber ich verstehe ihn. Die Frage ist nicht, wem ich vertraue, sondern wer Zugang zu dem hat, was ich sage.
 > 무거운 말씀이지만 이해해요. 문제는 제가 누구를 믿느냐가 아니라, 제가 하는 말에 누가 접근할 수 있느냐죠.
 
-## Szene 5 — Hotel «Neris» · 호텔 프런트, 체크인
+## Szene 5 — Kanzlei Petrauskaitė · 같은 방, 모의 조사 연습
+
+**PETRAUSKAITĖ:** Bevor Sie gehen, möchte ich eine kurze Probe mit Ihnen machen. Ich spiele den Vernehmungsbeamten, und Sie üben, wie Sie antworten, ohne etwas preiszugeben, das Sie nicht preisgeben dürfen. Einverstanden?
+> 가시기 전에 짧게 연습해 보고 싶어요. 제가 조사관 역할을 하고, 당신은 밝혀서는 안 되는 걸 말하지 않고 답하는 연습을 하는 거예요. 괜찮으세요?
+
+**HANNA:** Einverstanden. Ich habe zwar selbst Befragungen geführt, aber noch nie von der anderen Seite des Tisches aus. Fangen Sie an.
+> 좋아요. 제가 직접 조사해 본 적은 있지만 책상 반대편에서는 처음이에요. 시작하세요.
+
+**PETRAUSKAITĖ:** Frau Becker, bitte nennen Sie Ihren vollständigen Namen, Ihr Geburtsdatum und Ihren Beruf. Seien Sie darauf vorbereitet, dass die dritte Angabe die entscheidende ist.
+> 베커 씨, 성함 전체와 생년월일, 직업을 말씀해 주세요. 세 번째 항목이 결정적이라는 점에 대비하세요.
+
+**HANNA:** Hanna Becker, geboren am zweiten Mai, ich arbeite als Angestellte der Bundesverwaltung. Zu meiner konkreten Tätigkeit mache ich keine Angaben.
+> 한나 베커, 5월 2일생이고 연방 행정 기관 직원으로 일합니다. 구체적인 업무에 대해서는 진술하지 않습니다.
+
+**PETRAUSKAITĖ:** Gut, aber noch eine Spur zu defensiv, es klingt, als würden Sie etwas verbergen. Sagen Sie lieber, dass Sie zu Ihrer Tätigkeit aus dienstrechtlichen Gründen nicht aussagen dürfen. Das ist eine Tatsache, keine Ausrede.
+> 좋아요, 하지만 조금 방어적이에요, 무언가를 숨기는 것처럼 들려요. 업무 관련 법적 사유로 업무에 대해 진술할 수 없다고 말하는 편이 나아요. 변명이 아니라 사실이니까요.
+
+**HANNA:** Verstanden. Ich sage: «Zu meiner dienstlichen Tätigkeit darf ich aus rechtlichen Gründen keine Angaben machen.» Das klingt tatsächlich ruhiger.
+> 알겠어요. '업무상 활동에 대해서는 법적 사유로 진술할 수 없습니다.'라고 할게요. 확실히 더 차분하게 들리네요.
+
+**PETRAUSKAITĖ:** Weiter. Sie sind am vierzehnten dieses Monats mit einem Reisepass nach Polen eingereist, der auf den Namen Anna Brandl ausgestellt war. Ist das richtig?
+> 계속하죠. 당신은 이번 달 14일 안나 브란들 이름으로 발급된 여권으로 폴란드에 입국했습니다. 맞습니까?
+
+**HANNA:** Zu Vorgängen in Polen sage ich nichts, ich möchte zuerst mit meiner Verteidigerin sprechen. Das ist mein Recht, und ich bitte darum, es zu respektieren.
+> 폴란드에서의 일에 대해서는 말하지 않겠습니다. 먼저 변호인과 상의하고 싶습니다. 제 권리이고 존중해 주시길 요청합니다.
+
+**PETRAUSKAITĖ:** Sehr gut, das war eine saubere Antwort: kurz, höflich, ohne Begründung. Jede Begründung ist ein Angebot für die nächste Frage, und Sie wollen keine Angebote machen.
+> 아주 좋아요, 깔끔한 답이었어요. 짧고 정중하며 이유를 붙이지 않았죠. 모든 이유는 다음 질문을 위한 제안이 되는데, 당신은 제안을 하고 싶지 않으니까요.
+
+**HANNA:** Das gilt eigentlich auch umgekehrt, wenn ich selbst befrage. Wer viel erklärt, öffnet Türen. Ich bin überrascht, wie schwer es ist, das für sich selbst anzuwenden.
+> 사실 제가 조사할 때도 반대로 적용돼요. 많이 설명하는 사람은 문을 열어 주죠. 이걸 제 자신에게 적용하기가 이렇게 어려울 줄은 몰랐어요.
+
+**PETRAUSKAITĖ:** Das ist normal. Nun die nächste Frage, und die ist gemein: Wenn Sie nichts Unrechtes getan haben, warum wollen Sie dann nicht aussagen?
+> 정상이에요. 이제 다음 질문인데, 짓궂은 질문이에요. 잘못한 게 없다면 왜 진술하지 않으려 하죠?
+
+**HANNA:** Weil das Schweigen ein Recht ist und kein Eingeständnis. Ich habe nichts zu verbergen, aber ich habe auch nichts zu beweisen, solange die Anklage keinen Beweis vorgelegt hat.
+> 침묵은 권리이지 자백이 아니기 때문입니다. 숨길 건 없지만, 소추 측이 증거를 제시하지 않는 한 제가 입증할 것도 없습니다.
+
+**PETRAUSKAITĖ:** Das ist inhaltlich richtig, aber ich würde es kürzer formulieren: «Ich mache von meinem Recht zu schweigen Gebrauch.» Ein einziger Satz, ohne Rechtfertigung. Üben Sie ihn laut.
+> 내용은 맞지만 더 짧게 말하겠어요. '진술 거부권을 행사하겠습니다.' 한 문장, 정당화 없이요. 소리 내어 연습해 보세요.
+
+**HANNA:** Ich mache von meinem Recht zu schweigen Gebrauch. Ich mache von meinem Recht zu schweigen Gebrauch. Es klingt nach einem Satz aus einem Lehrbuch.
+> 진술 거부권을 행사하겠습니다. 진술 거부권을 행사하겠습니다. 교과서에 나오는 문장 같네요.
+
+**PETRAUSKAITĖ:** Gerade deshalb funktioniert er. Er ist so langweilig, dass er niemandem Angriffsfläche bietet. Dritte Frage: Kennen Sie Herrn Ozols aus Riga persönlich?
+> 바로 그래서 효과가 있어요. 너무 지루해서 누구에게도 공격할 틈을 주지 않거든요. 세 번째 질문입니다. 리가의 올스 씨를 개인적으로 아십니까?
+
+**HANNA:** Dazu sage ich nichts. Ich möchte meine Aussage verweigern, soweit sie Dritte betrifft, die nicht Gegenstand dieses Verfahrens sind.
+> 그 점은 말하지 않겠습니다. 이 절차의 대상이 아닌 제3자와 관련된 한도에서 진술을 거부하겠습니다.
+
+**PETRAUSKAITĖ:** Ausgezeichnet, das schützt auch Herrn Ozols. Wir haben jetzt in zehn Minuten geübt, was Sie in der Praxis lange nicht mehr vergessen werden. Ich schreibe Ihnen die drei Kernsätze auf eine Karte.
+> 훌륭해요, 올스 씨도 보호합니다. 10분 만에 실전에서 오래 잊지 못할 걸 연습했네요. 세 가지 핵심 문장을 카드에 적어 드릴게요.
+
+**HANNA:** Danke, die Karte lege ich in die Innentasche meines Mantels. Ich lese sie lieber zehnmal zu viel als einmal zu wenig.
+> 감사해요, 카드는 코트 안주머니에 넣을게요. 한 번 모자라게 읽느니 열 번 넘치게 읽는 편이 낫죠.
+
+**PETRAUSKAITĖ:** Eine Sache noch zum Mitnehmen: Wenn man Ihnen ein Papier zur Unterschrift vorlegt, unterschreiben Sie nichts ohne mich, auch kein Protokoll, das «nur zur Kenntnisnahme» ist. Lesen Sie jeden Satz.
+> 마지막으로 하나. 서명할 서류를 내밀면 저 없이 아무것도 서명하지 마세요, '그냥 확인용'인 조서라도요. 모든 문장을 읽으세요.
+
+**HANNA:** Das ist eine Regel, die ich in meinem Beruf auch auferlege: Wer ungelesen unterschreibt, unterschreibt sein eigenes Urteil.
+> 제 직업에서도 부과하는 규칙이에요. 읽지 않고 서명하는 사람은 자기 판결문에 서명하는 거죠.
+
+**PETRAUSKAITĖ:** Dann sind wir uns einig. Gehen Sie jetzt, und seien Sie vorsichtig auf dem Heimweg. Wenn Ihnen jemand folgt, rufen Sie mich an, nicht die Polizei.
+> 그럼 의견이 같네요. 이제 가시고 귀갓길 조심하세요. 누가 따라오면 경찰이 아니라 저에게 전화하세요.
+
+## Szene 6 — Wohnung in Žvėrynas · 아파트, 안드리우스와 통화
+
+**ANDRIUS:** Hanna, ich bin es. Ich habe gerade Pause, und ich wollte wissen, wie es gelaufen ist. Hat Rasa dir alles erklärt? Sie gilt in Vilnius als eine der besten Verteidigerinnen, aber sie spricht manchmal sehr knapp.
+> 한나, 나야. 쉬는 시간인데 어떻게 됐는지 궁금했어. 라사가 다 설명해 줬어? 빌뉴스에서 최고의 변호사 중 한 명이라는데 가끔 아주 간결하게 말해서.
+
+**HANNA:** Sie war genau, ruhig und eindeutig, mehr kann man nicht verlangen. Ich habe sie beauftragt, und ich ziehe heute in ein Hotel um, damit die Wohnung nicht mehr mein Schlafplatz ist.
+> 정확하고 차분하고 명확했어, 그 이상은 바랄 수 없지. 선임했고 오늘 호텔로 옮겨, 이 집이 더는 내 잠자리가 되지 않도록.
+
+**ANDRIUS:** Das ist vernünftig. Gestern hat ein Polizist erneut in der Schule angerufen, und diesmal hat er ausdrücklich nach dir gefragt. Die Sekretärin hat ihm gesagt, dass du nicht angestellt bist, und er hat sich bedankt.
+> 합리적이야. 어제 경찰이 학교에 다시 전화했는데, 이번에는 분명히 너에 대해 물었어. 비서가 네가 직원이 아니라고 말했고 그는 고맙다고 했어.
+
+**HANNA:** Das heißt, die Polizei hat deinen Namen und meinen verbunden. Es tut mir leid, Andrius. Ich wollte dich nicht in Schwierigkeiten bringen.
+> 경찰이 네 이름과 내 이름을 연결했다는 뜻이네. 미안해, 안드리우스. 너를 곤란하게 만들 생각은 없었어.
+
+**ANDRIUS:** Du hast mich nicht in Schwierigkeiten gebracht, du hast mir etwas gegeben, worauf meine Familie dreißig Jahre gewartet hat. Wenn die Polizei fragt, sage ich die Wahrheit: Ich habe eine Besucherin getroffen, die sich für unsere Akten interessiert.
+> 날 곤란하게 한 게 아니라, 우리 가족이 30년 기다린 걸 줬어. 경찰이 물으면 사실대로 말할 거야. 우리 기록에 관심 있는 방문객을 만났다고.
+
+**HANNA:** Das reicht völlig, mehr brauchst du nicht zu sagen. Und bitte unterschreibe nichts, was die Polizei dir vorlegt, ohne Rasa zu fragen. Sie hat mir dasselbe empfohlen.
+> 그거면 충분해, 더 말할 필요 없어. 그리고 경찰이 내미는 건 라사에게 묻기 전에 아무것도 서명하지 마. 그분이 내게도 똑같이 권했어.
+
+**ANDRIUS:** Ich verspreche es. Brauchst du Hilfe beim Umzug? Ich kann nach dem Unterricht kommen und deine Taschen tragen. Es ist kein großes Opfer, ich bin ein Lehrer mit zu viel Zeit zwischen den Stunden.
+> 약속할게. 이사하는 데 도움이 필요해? 수업 끝나고 가서 가방을 들어 줄 수 있어. 큰 희생도 아니야, 나는 수업 사이 시간이 너무 많은 교사니까.
+
+**HANNA:** Das ist lieb, aber ich möchte nicht, dass man dich mit mir zusammen sieht. Ich schaffe das allein, ich besitze nicht viel mehr als zwei Taschen und einen Laptop.
+> 고맙지만 사람들이 너와 나를 함께 보는 건 원치 않아. 혼자 할 수 있어, 가방 두 개와 노트북 말고는 별로 없으니까.
+
+**ANDRIUS:** Dann ruf mich an, wenn du etwas brauchst, und schick mir einfach «Brot», wenn alles in Ordnung ist. Die Methode hat mir gefallen, auch wenn sie dramatischer klingt, als sie ist.
+> 그럼 필요한 게 있으면 전화하고, 이상 없으면 그냥 '빵'이라고 보내. 그 방법이 마음에 들었어, 실제보다 극적으로 들리긴 하지만.
+
+**HANNA:** Mach ich. Und, Andrius, noch eine Bitte: Gib deinen Verwandten Bescheid, dass sie in den nächsten Tagen nicht mit Journalisten sprechen. Ich möchte nicht, dass irgendetwas an die Öffentlichkeit kommt, bevor die Daten gesichert sind.
+> 그럴게. 그리고 안드리우스, 부탁 하나 더. 친척들에게 앞으로 며칠은 기자들과 이야기하지 말라고 알려 줘. 데이터가 보존되기 전에 무언가 공개되는 건 원치 않아.
+
+**ANDRIUS:** Verstanden, ich rufe meine Tante noch heute an. Sie liebt es, mit Reportern zu reden, aber sie hört auf mich. Pass auf dich auf, Hanna.
+> 알겠어, 오늘 안에 이모에게 전화할게. 기자들과 이야기하는 걸 좋아하시지만 내 말은 들으셔. 몸조심해, 한나.
+
+**HANNA:** Du auch. Bis bald, Andrius.
+> 너도. 곧 보자, 안드리우스.
+
+## Szene 7 — Treppenhaus in Žvėrynas · 계단과 집주인, 열쇠 반납
+
+**HANNA:** Guten Tag, Herr Jonaitis, gut, dass ich Sie treffe. Ich muss leider früher ausziehen, als wir vereinbart hatten. Die Arbeit ruft mich zurück in die Innenstadt, und ich möchte Ihnen die Schlüssel persönlich übergeben.
+> 안녕하세요, 요나이티스 씨, 마침 뵙게 되어 다행이에요. 정한 것보다 일찍 나가야 해서 죄송합니다. 업무 때문에 시내로 돌아가야 해서 열쇠를 직접 드리고 싶었어요.
+
+**JONAITIS:** Das ist kein Problem, Sie haben den ganzen Monat bezahlt, und ich habe dem Mietvertrag zugestimmt. Aber warum so plötzlich? Haben Sie etwas an der Wohnung auszusetzen?
+> 문제없어요, 한 달치를 다 내셨고 제가 조건에 동의했으니까요. 그런데 왜 이렇게 갑자기요? 집에 마음에 안 드는 점이 있었나요?
+
+**HANNA:** Im Gegenteil, die Wohnung war ideal, und die Heizung war auf Stufe vier genau richtig. Es hat mit meiner Arbeit zu tun, nichts, was Sie betrifft.
+> 반대예요, 집은 이상적이었고 난방도 4단계가 딱 맞았어요. 제 일 때문이고 요나이티스 씨와는 상관없어요.
+
+**JONAITIS:** Dann ist es gut. Wissen Sie, gestern waren zwei Männer hier und haben nach Ihnen gefragt. Sie haben gesagt, sie seien von der Hausverwaltung, aber ich habe die Leute noch nie gesehen.
+> 그럼 다행이네요. 근데 어제 남자 둘이 와서 손님을 찾았어요. 관리 사무소에서 왔다고 했는데 처음 보는 사람들이었어요.
+
+**HANNA:** Was haben Sie ihnen gesagt, und wie haben die Männer ausgesehen? Das ist für mich wichtig, Herr Jonaitis.
+> 그들에게 뭐라고 하셨고 어떻게 생겼나요? 저에게는 중요한 일이에요, 요나이티스 씨.
+
+**JONAITIS:** Ich habe gesagt, dass ich Mieterdaten nur herausgebe, wenn mir jemand ein Schreiben vorlegt. Beide waren etwa vierzig, trugen graue Jacken und sprachen Russisch miteinander, aber sehr freundlich, nur ein bisschen zu freundlich.
+> 서면이 없으면 세입자 정보는 안 준다고 했어요. 둘 다 마흔쯤에 회색 재킷을 입었고 서로 러시아어로 말했는데, 아주 친절했어요, 조금 너무 친절하긴 했지만요.
+
+**HANNA:** Danke, das hilft mir sehr. Könnten Sie mir bitte schriftlich bestätigen, dass ich heute auszahle und die Wohnung ordnungsgemäß übergeben habe? Ich lasse die Schlüssel und die Fernbedienung hier.
+> 감사합니다, 큰 도움이 돼요. 제가 오늘 퇴실하고 집을 정상적으로 인계했다는 걸 서면으로 확인해 주실 수 있나요? 열쇠와 리모컨은 여기 두고 갈게요.
+
+**JONAITIS:** Natürlich, ich schreibe es gleich auf. Und die Kaution gebe ich Ihnen bar zurück, wenn ich die Wohnung kontrolliert habe. Wollen Sie mitkommen, damit Sie sehen, dass alles in Ordnung ist?
+> 물론이죠, 바로 쓸게요. 그리고 집을 확인한 뒤에 보증금을 현금으로 돌려드릴게요. 모든 게 정상인지 보시도록 같이 올라가실래요?
+
+**HANNA:** Gern. Es ist nichts beschädigt, und ich habe die Küche gewischt, auch wenn ich nicht sehr viel gekocht habe. Der Tee ist übrigens von mir, bitte nehmen Sie ihn mit.
+> 그럼요. 망가진 건 없고 요리는 많이 안 했지만 부엌은 닦아 놨어요. 그리고 차는 제가 두고 가는 거니 가져가세요.
+
+**JONAITIS:** Das ist freundlich, danke. Hier ist Ihre Kaution, dreihundert Euro, und die Bestätigung. Sollte jemand nach Ihnen fragen, was soll ich antworten?
+> 친절하시네요, 감사합니다. 보증금 300유로와 확인서예요. 누가 손님을 찾으면 뭐라고 대답할까요?
+
+**HANNA:** Sagen Sie einfach, dass die Mieterin ausgezogen ist und Sie nicht wissen, wohin. Das stimmt ja auch, denn Sie wissen es wirklich nicht.
+> 세입자가 나갔고 어디로 갔는지 모른다고만 하세요. 사실이기도 해요, 정말로 모르시니까요.
+
+**JONAITIS:** Das kann ich mit gutem Gewissen sagen. Ich wünsche Ihnen alles Gute, Frau Becker, und passen Sie auf sich auf. In dieser Stadt gibt es freundliche Leute, aber nicht nur.
+> 떳떳하게 말할 수 있겠네요. 모든 일이 잘되길 바랍니다, 베커 씨, 조심하세요. 이 도시에는 친절한 사람들이 있지만 그런 사람만 있는 건 아니에요.
+
+## Szene 7 — Hotel «Neris» · 호텔 프런트, 체크인
 
 **EMPFANG:** Guten Tag und herzlich willkommen im Hotel Neris. Haben Sie reserviert, oder möchten Sie ein Zimmer buchen?
 > 안녕하세요, 호텔 네리스에 오신 걸 환영합니다. 예약하셨나요, 아니면 방을 새로 잡으시겠어요?
@@ -231,7 +374,7 @@
 **EMPFANG:** Es steht auf der Schlüsselkartenhülle, direkt unter der Zimmernummer. Einen angenehmen Aufenthalt wünsche ich Ihnen!
 > 카드키 케이스의 객실 번호 바로 아래에 적혀 있어요. 편안한 투숙 되세요!
 
-## Szene 6 — Hotel «Neris», Zimmer 512 · 객실, 정기 확인 메시지
+## Szene 8 — Hotel «Neris», Zimmer 512 · 객실, 정기 확인 메시지
 
 **HANNA:** Frau Petrauskaitė, hier ist Hanna Becker. Ich wollte nur die Verbindung testen: Das ist meine erste Bestätigungsnachricht per Telefon, bevor ich zur Schriftform übergehe. Das Wort lautet «Tulpe».
 > 페트라우스카이테 변호사님, 한나 베커입니다. 연결만 시험해 보려고요. 문자로 넘어가기 전 전화로 하는 첫 확인이에요. 단어는 '튤립'입니다.
@@ -260,7 +403,7 @@
 **HANNA:** Mache ich. Danke für alles, Frau Petrauskaitė. Ich melde mich um zwanzig Uhr wieder.
 > 그렇게 할게요. 모든 것에 감사합니다, 변호사님. 20시에 다시 연락드릴게요.
 
-## Szene 7 — Telefonat mit Konrad · 호텔 객실, 저녁
+## Szene 9 — Telefonat mit Konrad · 호텔 객실, 저녁
 
 **KONRAD:** Hanna, endlich! Ich habe dreimal versucht, dich zu erreichen. Geht es dir gut? Ich habe heute im Lagezentrum gesehen, was im Netz über dich steht, und ich konnte danach kaum noch arbeiten.
 > 한나, 드디어! 세 번이나 연락하려 했어. 괜찮아? 오늘 상황실에서 네 이야기가 인터넷에 올라온 걸 보고 그 뒤로는 일이 거의 손에 안 잡혔어.
@@ -310,7 +453,7 @@
 **HANNA:** Mache ich. Gute Nacht, Konrad, und danke noch einmal.
 > 그럴게요. 잘 자요, 콘라트, 다시 한번 고마워요.
 
-## Szene 8 — Hotel «Neris», Zimmer 512 · 밤, 20시 확인과 정리
+## Szene 10 — Hotel «Neris», Zimmer 512 · 밤, 20시 확인과 정리
 
 **HANNA:** Frau Petrauskaitė, ich bin es wieder. Es ist zwanzig Uhr, das Wort lautet «Tulpe». Ich bin im Zimmer, es ist alles ruhig, und ich habe heute zwei Dinge gelernt: Ihr Protokoll funktioniert, und mein Arbeitgeber macht sich Sorgen.
 > 변호사님, 저예요. 20시이고 단어는 '튤립'입니다. 방에 있고 모두 조용해요. 오늘 두 가지를 배웠어요. 변호사님의 프로토콜이 작동한다는 것과 제 고용주가 걱정하고 있다는 것이요.
@@ -333,7 +476,7 @@
 **HANNA:** Danke. Bis morgen um neun, und gute Nacht.
 > 감사합니다. 내일 9시에 뵐게요, 안녕히 주무세요.
 
-## Szene 9 — Hotel «Neris», Lobby · 다음 날 아침, 짐 맡기기와 택시
+## Szene 11 — Hotel «Neris», Lobby · 다음 날 아침, 짐 맡기기와 택시
 
 **EMPFANG:** Guten Morgen, Frau Becker. Haben Sie gut geschlafen? Wir haben übrigens einen Umschlag für Sie, er wurde heute früh abgegeben, mit dem Absender Petrauskaitė.
 > 좋은 아침입니다, 베커 씨. 잘 주무셨나요? 그나저나 베커 씨 앞으로 봉투가 있어요, 오늘 아침 일찍 맡겨졌는데 보낸 분은 페트라우스카이테 씨예요.

@@ -419,8 +419,20 @@
 **HANNA:** Was wäre ohne diese Liste passiert? Vermutlich hätte jemand anderes die Wahrheit finden können, einfach durch Lesen.
 > 이 명단이 없었다면 무슨 일이 일어났을까요? 아마 다른 누군가가 그냥 읽어서 진실을 알아낼 수 있었겠죠.
 
-**LOTTE:** Weil Papier keine Angst hat. Menschen schon. Das Blatt hat sich nicht entschieden, falsch zu sein, es wurde falsch gemacht. Wer es gemacht hat, hatte etwas zu verlieren. Und genau dort, wo jemand etwas zu verlieren hat, hinterlässt er die meisten Spuren.
-> 종이는 두려움이 없으니까요. 사람은 있고요. 이 종이가 거짓이기로 스스로 결정한 건 아니에요, 거짓으로 만들어진 거죠. 만든 사람에게는 잃을 게 있었어요. 그리고 잃을 게 있는 곳에서 사람은 가장 많은 흔적을 남겨요.
+**LOTTE:** Genau das ist der Punkt, und damit beantwortet sich Ihre erste Frage: Papier hat keine Angst. Menschen schon. Das Blatt hat sich nicht entschieden, falsch zu sein, es wurde falsch gemacht. Wer es gemacht hat, hatte etwas zu verlieren. Und genau dort, wo jemand etwas zu verlieren hat, hinterlässt er die meisten Spuren.
+> 바로 그 점이고, 그걸로 첫 질문의 답이 나와요. 종이는 두려움이 없어요. 사람은 있고요. 이 종이가 거짓이기로 스스로 결정한 건 아니에요, 거짓으로 만들어진 거죠. 만든 사람에게는 잃을 게 있었어요. 그리고 잃을 게 있는 곳에서 사람은 가장 많은 흔적을 남겨요.
+
+**HANNA:** Sie klingen, als hätten Sie schon öfter mit Menschen zu tun gehabt, die ihre Spuren verwischen wollten.
+> 흔적을 지우려는 사람들을 이미 여러 번 상대해 보신 것처럼 들리네요.
+
+**LOTTE:** Ich hatte einen Fall, in dem ein Testament nachträglich ergänzt wurde. Der Täter hatte alles bedacht außer der Tatsache, dass Tinte in der Sonne anders vergilbt als im Schrank. Er wurde verurteilt, nicht wegen meines Scharfsinns, sondern wegen seiner Ungeduld.
+> 유언장이 나중에 추가된 사건이 있었어요. 범인은 모든 걸 생각했지만, 잉크가 햇빛에서는 서랍 속과 다르게 누래진다는 건 몰랐죠. 제 통찰이 아니라 그의 조급함 때문에 유죄를 받았어요.
+
+**HANNA:** Dann hoffe ich, dass unsere Täter genauso ungeduldig sind.
+> 그럼 우리 상대도 그만큼 조급하길 바라야겠네요.
+
+**LOTTE:** Die Geduldigen sind gefährlich, ja. Aber auch sie atmen, sie schlafen, sie vergessen Dinge. Auf diese Dinge baue ich.
+> 참을성 있는 사람들이 위험하긴 해요. 하지만 그들도 숨 쉬고 자고 잊어버려요. 저는 그런 것들에 기대를 걸어요.
 
 **HANNA:** Das ist ein schöner Satz. Ich werde ihn in meinen Bericht schreiben, mit Quellenangabe.
 > 아름다운 말씀이에요. 출처를 밝혀 제 보고서에 적겠습니다.

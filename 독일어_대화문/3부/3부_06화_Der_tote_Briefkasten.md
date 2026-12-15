@@ -4,7 +4,7 @@
 - 무대: 베를린 한나의 집, 약국, 트렙토우 공원(슈프레 강변), 안전 아파트, BND 본부 분석부장실
 - 난이도: A2–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 데드 드롭(Toter Briefkasten)
-- 일상 대화 장면: Szene 2 (약국에서 감기약 상담)
+- 일상 대화 장면: Szene 2 (약국에서 감기약 상담), Szene 3 (공원 입구 매점에서 물과 빵 구입)
 - 이전 화 요약: 슈베린에서 한나는 미행자 둘을 확인하고 Möller와 접촉 장소를 바꿨다. Möller는 비공개 부속서의 사본을 갖고 있다고 밝혔고, Seidel이 전화로 그의 위치를 알고 있는 듯한 말을 했다. Möller는 트렙토우 공원 배나무 벤치를 데드 드롭 장소로 정하고 사라졌다.
 - 다음 화 후크: 다음 날 Möller가 Seidel 사무실의 「자문 계약」에 서명했다는 소식이 온다.
 
@@ -42,6 +42,18 @@
 
 **YUSUF:** Dann vereinbaren wir, dass ein trockenes Husten »alles gut« und ein nasses Husten »bitte Taschentücher« heißt. Bis später.
 > 그럼 마른기침은 "다 괜찮아", 가래 기침은 "휴지 가져와"라고 약속하자. 이따 보자.
+
+**HANNA:** Ich habe auch überlegt, ob ich die Karte lieber gleich am Brückengeländer prüfen sollte. Aber dann hätte ich sie in aller Öffentlichkeit in der Hand gehabt.
+> 카드를 다리 난간에서 바로 확인할지도 생각했어. 하지만 그러면 사람들 앞에서 손에 들고 있게 되잖아.
+
+**YUSUF:** Richtig, nicht öffnen, nicht lesen, nicht prüfen. Abholen und mitnehmen. Der Rest geschieht im Labor, nicht auf der Parkbank.
+> 맞아, 열지도 읽지도 확인하지도 마. 가져오기만 해. 나머지는 벤치가 아니라 연구실에서 해.
+
+**HANNA:** Dann los. Ich gehe zuerst zur Apotheke am Bahnhof, ich brauche dringend etwas gegen diesen Hals, bevor ich im Park anfange zu krächzen.
+> 그럼 출발할게. 먼저 역 앞 약국에 들를게. 공원에서 쉰 소리가 나기 전에 이 목을 어떻게든 해야 해.
+
+**YUSUF:** Mach das. Eine Agentin, die im entscheidenden Moment niest, ist eine Agentin, die auf Fotos landet.
+> 그렇게 해. 결정적인 순간에 재채기하는 요원은 사진에 찍히는 요원이거든.
 
 ## Szene 2 — Apotheke am Bahnhof Treptower Park · 트렙토우 공원 역 앞 약국, 오전 8시 40분
 
@@ -90,7 +102,36 @@
 **HANNA:** Danke, das werde ich beherzigen. Schönen Tag noch.
 > 고마워요, 명심할게요. 좋은 하루 보내세요.
 
-## Szene 3 — Treptower Park, Spreeufer · 트렙토우 공원 슈프레 강변, 오전 10시
+## Szene 3 — Kiosk am Parkeingang · 공원 입구 매점, 오전 9시 반
+
+**HANNA:** Guten Morgen. Ich hätte gern eine kleine Flasche stilles Wasser und ein Brötchen mit Käse.
+> 안녕하세요. 작은 생수 한 병과 치즈 빵 하나 주세요.
+
+**KIOSKVERKÄUFER:** Gern. Das Wasser kostet 1,50 Euro, das Käsebrötchen 2,20 Euro. Sonst noch etwas dazu, vielleicht einen Tee? Es ist heute kühl am Wasser.
+> 네. 물은 1.50유로, 치즈 빵은 2.20유로예요. 더 필요한 건요, 차라도 드릴까요? 오늘은 물가가 쌀쌀해요.
+
+**HANNA:** Danke, Tee habe ich schon dabei. Aber ich nehme noch einen Becher, einen leeren, damit ich ihn auf der Bank benutzen kann.
+> 고마워요, 차는 가져왔어요. 대신 빈 컵 하나만 주세요. 벤치에서 쓰게요.
+
+**KIOSKVERKÄUFER:** Kein Problem, der Becher ist gratis. Soll ich Ihnen die Sachen in eine Tüte packen?
+> 문제없어요, 컵은 무료예요. 물건은 봉투에 담아 드릴까요?
+
+**HANNA:** Nein, danke, ich stecke alles in die Tasche. Wissen Sie, ob der Weg an der Spree heute gesperrt ist? Ich habe ein Schild beim Eingang gesehen.
+> 아니요, 괜찮아요. 가방에 넣을게요. 오늘 슈프레 강변 길이 통제됐는지 아세요? 입구에서 표지판을 봤거든요.
+
+**KIOSKVERKÄUFER:** Nur das Stück vor der Brücke, wegen der Läufer, die dort um zehn eine Wohltätigkeitsrunde starten. Danach ist der Weg wieder frei. Sie gehen am besten bis zehn auf der anderen Seite.
+> 다리 앞 구간만이에요. 10시에 자선 달리기를 출발해서요. 그 후엔 다시 열려요. 10시까지는 반대편으로 가시는 게 좋아요.
+
+**HANNA:** Das ist gut zu wissen. Die vielen Läufer sind bei der Abholung hilfreich, in der Menge fällt man weniger auf. Danke und einen schönen Tag.
+> 알아 두면 좋겠네요. 달리는 사람이 많으면 수거할 때 도움이 돼요, 군중 속에서는 눈에 덜 띄니까요. 고맙습니다, 좋은 하루 보내세요.
+
+**YUSUF:** Hanna, eine Kleinigkeit über den Wohltätigkeitslauf: Ich habe die Anmeldeliste gefunden, 340 Läufer, und niemand, der zu unseren Bekannten gehört. Es ist also ein echter Lauf und kein Tarnmanöver.
+> 한나, 자선 달리기에 대한 작은 정보야. 참가자 명단을 찾았는데 340명이고 우리가 아는 사람은 없어. 위장 작전이 아니라 진짜 달리기야.
+
+**HANNA:** Dann ist es ein Geschenk des Himmels. Ich gehe jetzt zur Brücke.
+> 그럼 하늘이 준 선물이네. 이제 다리로 갈게.
+
+## Szene 4 — Treptower Park, Spreeufer · 트렙토우 공원 슈프레 강변, 오전 10시
 
 **YUSUF:** Mikrofontest, Hanna. Ich stehe bei der Eisdiele in 200 Metern Entfernung. Hörst du mich?
 > 마이크 테스트, 한나. 나는 200미터 떨어진 아이스크림 가게 쪽에 있어. 들려?
@@ -146,7 +187,7 @@
 **HANNA:** Und jetzt gehe ich nicht zu dir, sondern in die andere Richtung, in die S-Bahn. Wir treffen uns in einer Stunde in der Wohnung.
 > 이제 너한테 가지 않고 반대 방향 S-Bahn으로 갈게. 한 시간 뒤에 안전 아파트에서 만나.
 
-## Szene 4 — Sicherer Wohnung in Friedrichshain · 프리드리히스하인의 안전 아파트, 오후 1시
+## Szene 5 — Sichere Wohnung in Friedrichshain · 프리드리히스하인의 안전 아파트, 오후 1시
 
 **YUSUF:** Willkommen im Labor. Bitte keine Hände auf den Tisch, ich habe einen Laptop, der nie mit einem Netzwerk gesprochen hat, und das soll er auch nie.
 > 연구실에 온 걸 환영해. 테이블에는 손을 올리지 말아 줘. 이 노트북은 한 번도 네트워크와 얘기한 적이 없고 앞으로도 그래야 해.
@@ -196,7 +237,7 @@
 **HANNA:** Dann bekommt Möllers Angst langsam einen Namen. Mach bitte noch zwei Sicherungskopien und leg sie in verschiedene Fächer. Ich rufe Konrad an.
 > 그럼 묄러의 두려움이 서서히 이름을 얻는군. 백업 복사본을 둘 더 만들어서 서로 다른 보관함에 넣어 줘. 콘라트에게 전화할게.
 
-## Szene 5 — BND-Zentrale, Büro des Abteilungsleiters · BND 본부 분석부장실, 오후 4시
+## Szene 6 — BND-Zentrale, Büro des Abteilungsleiters · BND 본부 분석부장실, 오후 4시
 
 **KONRAD:** Hanna, setz dich. Du siehst blass aus. Hast du etwas gegessen, und was ist das für eine Tüte?
 > 한나, 앉아. 안색이 창백해. 뭐 좀 먹었어? 그 봉투는 뭐야?
@@ -243,7 +284,7 @@
 **KONRAD:** Dafür bin ich da. Geh nach Hause, nimm das Zeug aus der Apothekentüte, und schlaf. Morgen früh melde ich mich bei dir.
 > 그러라고 내가 있는 거지. 집에 가서 약국 봉투 속 걸 먹고 자. 내일 아침에 내가 연락할게.
 
-## Szene 6 — Hannas Küche · 한나의 주방, 저녁 8시
+## Szene 7 — Hannas Küche · 한나의 주방, 저녁 8시
 
 **YUSUF:** Lieferservice! Ich habe Hühnersuppe mitgebracht, selbst gekocht von einem Mann, der noch nie in seinem Leben einen Topf angeschaut hat, ohne ihn zu verbrennen.
 > 배달이요! 닭고기 수프를 가져왔어. 냄비를 쳐다보기만 해도 태우던 남자가 직접 끓인 거야.
@@ -275,7 +316,7 @@
 **HANNA:** Das ist keine ärztliche Empfehlung, das ist eine mathematische Behauptung. Aber gut, ich esse.
 > 그건 의사의 권고가 아니라 수학적 주장이잖아. 좋아, 먹을게.
 
-## Szene 7 — Hannas Wohnung · 한나의 집, 일요일 아침 8시
+## Szene 8 — Hannas Wohnung · 한나의 집, 일요일 아침 8시
 
 **YUSUF:** Guten Morgen, Hanna. Ich habe schlechte Nachrichten, bevor du den ersten Kaffee hattest. Wie geht es dem Hals?
 > 좋은 아침, 한나. 첫 커피도 마시기 전에 나쁜 소식이 있어. 목은 어때?
@@ -286,8 +327,8 @@
 **YUSUF:** Unsere Beobachtung vor Seidels Büro in Lichtenberg meldet: Möller ist gestern um 16:10 Uhr hineingegangen und um 17:40 Uhr mit einer Aktenmappe wieder herausgekommen. Er hat nicht nach links oder rechts geschaut, nur zum Taxi.
 > 리히텐베르크 자이델 사무실 앞 감시팀 보고야. 묄러가 어제 16시 10분에 들어가서 17시 40분에 서류 가방을 들고 나왔어. 좌우도 안 보고 곧장 택시로 갔대.
 
-**HANNA:** Das ist unmöglich. Er hat mir am Freitag gesagt, dass er Seidel nicht mehr sehen will. Ich dachte, er sei bei seiner Tochter.
-> 말도 안 돼. 금요일에 더는 자이델을 보고 싶지 않다고 했어. 딸네 집에 있는 줄 알았어.
+**HANNA:** Das ist unmöglich. Er hat mir am Mittwoch gesagt, dass er Angst vor Seidel hat und ihn nie wieder sehen will. Ich dachte, er sei bei seiner Tochter.
+> 말도 안 돼. 수요일에 자이델이 무섭고 다시는 보고 싶지 않다고 했어. 딸네 집에 있는 줄 알았어.
 
 **YUSUF:** Und es kommt noch dicker. Heute früh um sieben ist eine E-Mail an dein Zweithandy gegangen. Ich lese sie vor: »Sehr geehrte Frau Weber, Herr Frank Möller berät seit gestern unsere Gesellschaft auf Grundlage eines Beratungsvertrags. Er steht Ihnen künftig als vertraglicher Ansprechpartner zur Verfügung. Mit freundlichen Grüßen, Gerhard Seidel.«
 > 더 심각해. 오늘 아침 7시에 네 보조 휴대폰으로 이메일이 왔어. 읽어 줄게. "존경하는 베버 씨, 프랑크 묄러 씨는 어제부터 자문 계약에 따라 저희 회사를 자문하고 있습니다. 앞으로 계약상 연락 담당자로서 귀하께 응대할 것입니다. 안부를 전하며, 게르하르트 자이델."

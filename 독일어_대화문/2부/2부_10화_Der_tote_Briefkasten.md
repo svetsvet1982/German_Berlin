@@ -575,6 +575,24 @@
 **TOMÁŠ:** Weil ich zu lange Verträge geschrieben habe, hinter denen ich nicht stehen konnte. Irgendwann will man nicht mehr nur wissen, wer unterschreibt, sondern auch, wem das Geld am Ende gehört. Außerdem mag ich Rätsel, wie Alena, nur habe ich es nie zugegeben.
 > 책임질 수 없는 계약서를 너무 오래 썼기 때문이야. 언젠가는 누가 서명하는지만이 아니라 그 돈이 결국 누구 것인지도 알고 싶어져. 게다가 나도 알레나처럼 수수께끼를 좋아해. 인정한 적이 없었을 뿐이지.
 
+**KELLNERIN:** So, ein großes Pils, ein Wasser, die Svíčková und der Karpfen. Guten Appetit. Möchten Sie noch etwas bestellen?
+> 필스너 큰 잔, 물, 스비치코바, 잉어 나왔습니다. 맛있게 드세요. 더 주문하시겠어요?
+
+**HANNA:** Danke, vorerst nicht. Prost, Tomáš. Auf den ersten Tag und auf alle, die noch kommen.
+> 고마워요, 당장은 괜찮아요. 건배, 토마시. 첫날을 위해, 그리고 앞으로 올 모든 날을 위해.
+
+**TOMÁŠ:** Na zdraví, wie man hier sagt. Und noch etwas, bevor das Essen alles ablenkt: Wenn Alena heute Abend mehr Schutz verlangt, was versprechen wir ihr?
+> 나 즈드라비, 여기서 하는 말로요. 그리고 음식이 모든 걸 잊게 하기 전에 하나만요. 알레나가 오늘 밤 더 많은 보호를 요구하면 우리는 뭘 약속하죠?
+
+**HANNA:** Nichts, was wir nicht halten können. Ich würde anbieten, dass ihr Name nur in einer verschlossenen Akte steht, zu der Judith Maier und ich Zugang haben, und dass wir sie bei Gefahr aus Prag herausholen.
+> 지키지 못할 약속은 하지 않아요. 이름은 유디트 마이어와 저만 접근할 수 있는 봉인된 기록에만 올리고, 위험하면 프라하에서 빼내 주겠다고 제안할 거예요.
+
+**TOMÁŠ:** Das klingt nach einem Versprechen, das du nicht allein geben kannst. Hast du das mit Konrad besprochen?
+> 너 혼자서 할 수 있는 약속이 아닌 것 같은데. 콘라트와는 상의했어?
+
+**HANNA:** Ja, bevor wir losgefahren sind. Er hat zugesagt, aber unter einer Bedingung: Wir versprechen nichts Schriftliches, bevor Judith den Wortlaut geprüft hat.
+> 응, 출발하기 전에 했어. 승낙했지만 조건이 있어. 유디트가 문구를 검토하기 전에는 아무것도 서면으로 약속하지 않는다는 거야.
+
 **HANNA:** Und deine Familie? Hat sie mitgetragen, dass du die große Kanzlei verlassen hast?
 > 가족은? 네가 큰 사무소를 떠난 걸 받아들였어?
 
@@ -601,12 +619,6 @@
 
 **KELLNERIN:** Vielen Dank, das ist sehr freundlich. Einen schönen Abend noch!
 > 정말 감사합니다, 친절하시네요. 좋은 저녁 보내세요!
-
-**KELLNERIN:** So, ein großes Pils, ein Wasser, die Svíčková und der Karpfen. Guten Appetit. Möchten Sie noch etwas bestellen?
-> 필스너 큰 잔, 물, 스비치코바, 잉어 나왔습니다. 맛있게 드세요. 더 주문하시겠어요?
-
-**HANNA:** Danke, vorerst nicht. Prost, Tomáš. Auf den ersten Tag und auf alle, die noch kommen.
-> 고마워요, 당장은 괜찮아요. 건배, 토마시. 첫날을 위해, 그리고 앞으로 올 모든 날을 위해.
 
 ## Szene 10 — Kanzlei Vrba, Abend · 저녁, 사무실로 걸려 온 알레나의 전화
 

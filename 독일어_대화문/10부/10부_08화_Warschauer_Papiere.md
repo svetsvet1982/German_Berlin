@@ -69,6 +69,9 @@
 **FALK:** Stellen Sie ihn schriftlich, und er wird bearbeitet. Mehr kann ich Ihnen am Telefon nicht zusagen.
 > 서면으로 신청하세요, 처리될 겁니다. 전화로 약속드릴 수 있는 건 거기까지입니다.
 
+**HANNA:** Den Antrag schicke ich Ihnen noch heute über den dienstlichen Kanal. Ich hoffe, Sie bearbeiten ihn so zügig wie meine Reisekostenabrechnung.
+> 신청서는 오늘 안에 공식 경로로 보내겠습니다. 제 출장비 정산만큼 신속히 처리해 주시기를 바랍니다.
+
 **FALK:** Ich erwarte morgen früh eine schriftliche Zusammenfassung, nicht per Telefon, nicht per Messenger, sondern über den dienstlichen Kanal. Und ich merke mir, dass Sie die Reise ohne Genehmigung angetreten haben.
 > 내일 아침까지 서면 요약을 기대합니다. 전화도 메신저도 아닌 공식 경로로요. 그리고 승인 없이 출발하셨다는 점은 기록해 두겠습니다.
 
@@ -237,14 +240,11 @@
 **ZIELIŃSKA:** Wie war eigentlich Ihre Anreise? Der Nachtzug aus Vilnius ist berüchtigt, er hält an jeder Milchkanne.
 > 그런데 오시는 길은 어땠나요? 빌뉴스발 야간열차는 악명이 높죠. 작은 역마다 서니까요.
 
-**HANNA:** Er war voll, kalt und verspätet, genau wie man es erwartet. Aber der Tee im Speisewagen war überraschend gut.
-> 붐비고 춥고 연착됐어요, 예상한 대로요. 그런데 식당칸 차는 의외로 맛있었어요.
+**HANNA:** Er war voll, kalt und verspätet, genau wie man es erwartet. Aber der Tee im Speisewagen war überraschend gut. Ich bleibe noch zwei Tage in Warschau. Gibt es etwas in der Stadt, das ich sehen sollte?
+> 붐비고 춥고 연착됐어요, 예상한 대로요. 그래도 식당칸 차는 의외로 맛있었어요. 바르샤바에는 이틀 더 머물 거예요. 보면 좋을 곳이 있을까요?
 
-**HANNA:** Und wie lange bleiben Sie in Warschau, Frau Dr. Zielińska? Sie sitzen doch sicher nicht nur in diesem Haus.
-> 그리고 지엘린스카 박사님은 바르샤바에 얼마나 계시나요? 늘 이 건물에만 계시진 않을 텐데요.
-
-**ZIELIŃSKA:** Ich bin hier zu Hause, aber ich reise oft nach Berlin. Wenn Sie gestatten, bleibe ich beim Sie, bis Sie mir das Du anbieten. Das gehört zu meinem Respekt vor der deutschen Sprache.
-> 저는 여기가 집이지만 베를린에 자주 가요. 괜찮으시다면 말을 놓자고 하실 때까지 존댓말을 쓸게요. 독일어에 대한 제 존중이거든요.
+**ZIELIŃSKA:** Gehen Sie am Abend an die Weichsel, dort sieht man die Stadt, wie sie wirklich ist. Wenn Sie gestatten, bleibe ich übrigens beim Sie, bis Sie mir das Du anbieten. Das gehört zu meinem Respekt vor der deutschen Sprache.
+> 저녁에 비스와 강변에 가 보세요. 그곳에서는 도시의 진짜 모습이 보입니다. 그런데 괜찮으시다면 말을 놓자고 하실 때까지 존댓말을 쓸게요. 독일어에 대한 제 존중이에요.
 
 ## Szene 5 — Hauptpostamt · 우체국, 오후 (D-8)
 
@@ -284,6 +284,9 @@
 **POSTBEAMTIN:** Sehr vernünftig. Hier, bitte. Einen schönen Tag noch, und viel Glück mit Ihrer Sendung.
 > 아주 현명하시네요. 여기 있습니다. 좋은 하루 보내시고 소포가 잘 도착하기를 바랍니다.
 
+**HANNA:** Eine Sache noch, bevor ich gehe. Verkaufen Sie auch Postkarten und Briefmarken für Postkarten?
+> 가기 전에 하나만 더요. 엽서와 엽서용 우표도 파시나요?
+
 **POSTBEAMTIN:** Möchten Sie noch Briefmarken kaufen? Postkarten sind bei Touristen im Moment sehr beliebt.
 > 우표를 더 사시겠어요? 요즘 관광객들에게 엽서가 인기가 많아요.
 
@@ -316,6 +319,9 @@
 **PAUL:** Die Wahrheit. Dass wir Kollegen sind und dass ich jeden Kontakt dokumentiert habe. Aber sie hat mir deutlich gemacht, dass sie jeden von uns, der dich unterstützt, genau beobachten wird.
 > 사실대로. 우리는 동료이고 모든 접촉을 기록해 뒀다고. 하지만 너를 돕는 사람은 누구든 정확히 지켜보겠다는 걸 분명히 했어.
 
+**HANNA:** Ich schicke dir morgen früh, was die Kollegen in Berlin zum Papier sagen. Kannst du mir bis dahin ein Gespräch mit Konrads früherem Nachbarn in Hamburg besorgen?
+> 베를린 동료들이 문서에 대해 뭐라고 하는지 내일 아침에 보내 줄게. 그때까지 함부르크의 콘라트 전 이웃과 이야기할 자리를 마련해 줄 수 있어?
+
 **PAUL:** Und wenn du den Prüfbericht aus Berlin bekommst, schick ihn nicht an deine dienstliche Adresse. Dort liest jemand mit, das habe ich selbst gesehen.
 > 그리고 베를린에서 검사 보고서를 받으면 업무용 주소로는 보내지 마. 거기서는 누군가 읽고 있어. 내가 직접 봤어.
 
@@ -327,6 +333,9 @@
 
 **HANNA:** Dann muss Yusuf vorsichtig sein. Sag ihm bitte, er soll das Büro nicht mit meinen Daten verlassen, auch nicht für einen Kaffee.
 > 그럼 유수프가 조심해야겠네. 내 데이터를 가지고는 사무실을 나서지 말라고, 커피 마시러 갈 때도 그러지 말라고 전해 줘.
+
+**PAUL:** Mach ich. Aber ich kann nicht versprechen, dass er auf mich hört, er ist ein Mensch, der Behörden grundsätzlich misstraut.
+> 그렇게 할게. 하지만 내 말을 들을지는 장담 못 해. 관청이라면 무조건 불신하는 사람이거든.
 
 **HANNA:** Dann bitte ich dich um nichts, was dir schadet. Gib mir nur das, was du auf offiziellem Weg weitergeben darfst.
 > 그럼 너에게 해가 될 일은 부탁하지 않을게. 공식 경로로 넘겨도 되는 것만 줘.
@@ -390,6 +399,12 @@
 **HANNA:** Danke. Und noch etwas: Hast du bemerkt, dass jemand dem Institut seit gestern Fragen zu mir stellt? Mein Name taucht in einem Mailverkehr auf, den ich nicht kenne.
 > 고마워. 한 가지 더. 어제부터 누군가 연구소에 나에 대해 묻고 있다는 거 알아챘어? 내가 모르는 메일 교환에 내 이름이 나와.
 
+**ZIELIŃSKA:** Ja, ein «Berater» einer Agentur hat angerufen und gefragt, ob eine deutsche Beamtin hier sei. Ich habe geantwortet, dass wir keine Auskünfte über Besucher geben.
+> 응, 어느 에이전시의 «고문»이 전화해서 독일 공무원이 여기 와 있는지 물었어. 우린 방문자에 대한 정보를 주지 않는다고 대답했지.
+
+**HANNA:** Das war richtig. Aber ich fürchte, sie wissen es ohnehin, und sie werden es als Material für ihre nächste Geschichte benutzen.
+> 잘했어. 하지만 어차피 알고 있을 거고 다음 이야기의 소재로 쓸 거야.
+
 **HANNA:** Mein Vater wurde damals überwacht, Marta. Ich habe erst als Erwachsene verstanden, warum bestimmte Besuche in meiner Kindheit so still verliefen.
 > 우리 아버지는 그 시절 감시를 받았어, 마르타. 어릴 때 어떤 방문들이 왜 그렇게 조용했는지 어른이 되어서야 이해했어.
 
@@ -401,12 +416,6 @@
 
 **ZIELIŃSKA:** Das ist die richtige Haltung. Sauberkeit ist die einzige Waffe, die wir haben, wenn die andere Seite lügt.
 > 옳은 태도야. 상대편이 거짓말을 할 때 우리에게 있는 유일한 무기는 청결함이니까.
-
-**ZIELIŃSKA:** Ja, ein «Berater» einer Agentur hat angerufen und gefragt, ob eine deutsche Beamtin hier sei. Ich habe geantwortet, dass wir keine Auskünfte über Besucher geben.
-> 응, 어느 에이전시의 «고문»이 전화해서 독일 공무원이 여기 와 있는지 물었어. 우린 방문자에 대한 정보를 주지 않는다고 대답했지.
-
-**HANNA:** Das war richtig. Aber ich fürchte, sie wissen es ohnehin, und sie werden es als Material für ihre nächste Geschichte benutzen.
-> 잘했어. 하지만 어차피 알고 있을 거고 다음 이야기의 소재로 쓸 거야.
 
 ## Szene 8 — Hotelzimmer · 호텔 방, 저녁 (D-8)
 

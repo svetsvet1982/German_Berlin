@@ -294,6 +294,13 @@
 **HANNA:** Ich hebe es auf, fotografiere es und schreibe Aumann nur ein Wort: «Regen». Mehr braucht er nicht zu wissen, um die Maschinerie in Gang zu setzen.
 > 보관하고, 사진을 찍고 아우만에게 단어 하나만 쓸게요. 「비」. 기계를 가동시키는 데는 그 이상 알 필요 없어요.
 
+**AUMANN:** Regen verstanden, Frau Weber. Ich schicke in zwanzig Minuten den Wagen zu Frau Sokolowas Straße und rufe sie über die Nummer an, die wir für Notfälle vereinbart haben. Bleiben Sie im Zimmer, bis ich mich melde.
+> 비 알겠어요, 베버 씨. 20분 뒤에 소콜로바 씨의 거리로 차를 보내고 비상용으로 합의한 번호로 그녀에게 전화할게요. 제가 연락할 때까지 방에 계세요.
+**HANNA:** Das tue ich. Aber ich bleibe nicht untätig: Ich packe jetzt alles so, dass ich in drei Minuten gehen kann, und der Zettel kommt in die Innentasche meines Mantels.
+> 그럴게요. 하지만 놀고 있지는 않아요. 3분 안에 떠날 수 있게 모든 걸 싸 두고 쪽지는 외투 안주머니에 넣을게요.
+**AUMANN:** Gut so. Und, Frau Weber: Wer immer Ihnen diesen Zettel geschickt hat, will, dass Sie Angst bekommen. Verhalten Sie sich, als hätten Sie ihn nie gelesen.
+> 잘하고 있어요. 그리고 베버 씨, 누가 이 쪽지를 보냈든 당신이 겁먹기를 바라는 거예요. 읽지 않은 것처럼 행동하세요.
+
 ## Schlüsselausdrücke (핵심 표현)
 
 | # | Deutsch | 한국어 |

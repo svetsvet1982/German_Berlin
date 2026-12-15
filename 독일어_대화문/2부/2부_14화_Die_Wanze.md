@@ -128,6 +128,12 @@
 **HANNA:** Meinen habe ich seit Wochen nicht angefasst. Das lässt sich mit dem Safe-Protokoll belegen. Dann bleiben Sven und Lotte, und damit habe ich ein Problem, das ich ungern habe.
 > 내 열쇠는 몇 주째 손도 안 댔어. 금고 기록으로 증명할 수 있고. 그러면 스벤과 로테가 남는데, 그건 내가 달가워하지 않는 문제야.
 
+**YUSUF:** Und wer wusste, dass wir an diesen drei Abenden in dem Raum sitzen? Das stand in keinem öffentlichen Kalender.
+> 그리고 우리가 이 세 저녁에 이 방에 앉아 있을 줄 누가 알았지? 공개 일정표엔 없었는데.
+
+**HANNA:** Nur das Team und die drei von der Aufsicht. Ich schreibe die Liste neu und nehme alle Namen auf, auch meinen.
+> 팀과 감독 쪽 세 명뿐이야. 내 이름까지 포함해서 목록을 새로 쓸게.
+
 **BERND:** Dann hilft dir jetzt das Gerät. Die SIM in der Wanze hat eine Prepaid-Nummer, die ich mit Yusuf zurückverfolge. Und was ich noch sagen muss: Ich lege mich nicht fest. Ein Schlüssel im Schrank heißt nicht, dass die Person ihn auch benutzt hat.
 > 그럼 이제 기기가 도와줄 거야. 도청기의 SIM에는 선불 번호가 있고, 유수프와 함께 추적할 거야. 그리고 덧붙일 게 있는데, 나는 단정하지 않아. 열쇠가 금전함에 있다고 해서 그 사람이 썼다는 뜻은 아니야.
 
@@ -207,6 +213,21 @@
 **EFRAIM:** Eine schriftliche Erklärung ist ein würdiges Verfahren. In meiner Jugend hat man Menschen für weniger auf einen Hof gestellt. Das Papier ist ein Fortschritt, solange es nicht zur Waffe wird.
 > 서면 진술은 품위 있는 절차입니다. 제 젊은 시절에는 그보다 못한 일로 사람들을 마당에 세웠죠. 종이는 무기가 되지 않는 한 진보입니다.
 
+**EFRAIM:** Darf ich fragen, was die Maschine in dem Raum eigentlich gehört hat? Ich möchte wissen, ob mein Name gefallen ist, denn ich spreche am Abend manchmal laut mit mir selbst, wenn ich Akten lese.
+> 그 기계가 이 방에서 정확히 무엇을 들었는지 물어도 될까요? 제 이름이 거론됐는지 알고 싶습니다. 저녁에 서류를 읽을 때 혼잣말을 크게 하는 버릇이 있거든요.
+
+**BERND:** Sie hat nur gesendet, wenn jemand sprach, Herr Landau, und was gesprochen wurde, wissen wir erst nach der Auswertung. Aber ich schätze, Ihre Selbstgespräche waren die harmloseste Aufnahme.
+> 누군가 말할 때만 송신했습니다, 란다우 씨, 무슨 말이었는지는 분석 후에야 압니다. 하지만 당신의 혼잣말이 가장 해롭지 않은 녹음이었을 것 같습니다.
+
+**EFRAIM:** Dann habe ich die Gegenseite mit Zitaten aus der Geschichte unterhalten. Das hat sie hoffentlich gebildet.
+> 그럼 제가 상대편에게 역사 인용으로 즐거움을 드린 셈이군요. 교양이 늘었기를 바랍니다.
+
+**LOTTE:** Ich finde das nicht komisch, Herr Landau. Wenn jemand unsere Besprechungen mitgehört hat, wusste er, welche Zahlen wir wem gegeben haben und wie wir argumentieren.
+> 저는 우습지 않습니다, 란다우 씨. 누군가 우리 회의를 엿들었다면 우리가 누구에게 어떤 숫자를 줬고 어떻게 논증하는지 알았을 겁니다.
+
+**HANNA:** Genau das beschäftigt mich auch, Lotte. Deshalb bleibt jedes Gespräch über die Fassungen ab sofort schriftlich und verschlüsselt, nicht mehr im Raum.
+> 나도 바로 그게 마음에 걸려, 로테. 그래서 지금부터 판본에 대한 모든 대화는 방에서가 아니라 서면과 암호화로만 해.
+
 **YUSUF:** Ich muss noch etwas melden, auch wenn es die Stimmung nicht verbessert: Die SIM in der Wanze ist registriert, aber auf eine Strohfirma. Ich verfolge die Spur weiter.
 > 분위기를 좋게 하진 않겠지만 보고할 게 있어요. 도청기 SIM은 등록되어 있는데, 명의가 페이퍼 컴퍼니예요. 추적을 계속하겠습니다.
 
@@ -241,6 +262,18 @@
 
 **SCHLOSSER:** Kein Problem. Hier ist der Beleg. Mein Geselle kommt gleich mit, wenn Sie schon vorfahren wollen.
 > 문제없어요. 영수증 여기 있습니다. 먼저 가 계시면 조수가 곧 같이 갈 겁니다.
+
+**SCHLOSSER:** Sagen Sie, darf ich fragen, wofür man in Ihrem Betrieb eine so aufwendige Schließanlage braucht? Die meisten Büros haben billigere Zylinder.
+> 저기, 여기 사업장에서 이렇게 공들인 잠금 시스템이 왜 필요한지 여쭤봐도 될까요? 대부분의 사무실은 더 싼 실린더를 씁니다.
+
+**HANNA:** In unserem Betrieb liegen Unterlagen, die ungern in fremde Hände geraten. Ich sage es lieber nicht genauer, und Sie fragen bitte auch nicht weiter.
+> 저희는 남의 손에 들어가면 곤란한 서류를 보관합니다. 더 자세히는 말하지 않는 편이 좋겠고, 더 묻지도 말아 주세요.
+
+**SCHLOSSER:** Verstanden, Diskretion gehört zum Handwerk. Dann stelle ich Ihnen zusätzlich eine Plombe aus, mit Seriennummer, falls Sie später belegen müssen, dass der Zylinder nicht nachträglich getauscht wurde.
+> 알겠습니다, 비밀 유지는 업의 일부죠. 그럼 나중에 실린더가 사후에 교체되지 않았다는 걸 입증하셔야 할 때를 위해 일련번호가 있는 봉인도 추가로 드리겠습니다.
+
+**HANNA:** Das wäre sehr hilfreich. Schreiben Sie die Seriennummer bitte auch auf die Rechnung.
+> 아주 도움이 되겠네요. 일련번호도 영수증에 적어 주세요.
 
 **VERKAEUFER:** Guten Tag. Suchen Sie etwas Bestimmtes? Wir haben heute Batterien im Angebot, Fünferpack für drei Euro neunzig.
 > 안녕하세요. 찾는 물건 있으세요? 오늘 건전지 오 개들이 팩이 삼 유로 구십 센트에 특가입니다.
@@ -311,6 +344,15 @@
 
 **HANNA:** Ich misstraue niemandem im Besonderen, Sven. Ich prüfe alle. Das ist mein Beruf, und du hast dir gerade selbst gesagt, dass dich das nicht überraschen darf.
 > 난 특별히 누구도 불신하지 않아, 스벤. 모두를 검증하는 거야. 그게 내 직업이고, 방금 너 스스로도 그게 놀랍지 않다고 했잖아.
+
+**HANNA:** Noch eine Sache, Sven. Deine Tabelle «Zahlen_final» liegt auf dem gemeinsamen Laufwerk. Wer außer dir kann sie bearbeiten?
+> 하나 더, 스벤. 네 "Zahlen_final" 표는 공유 드라이브에 있어. 너 말고 누가 수정할 수 있어?
+
+**SVEN:** Soweit ich weiß, Yusuf als Administrator und ich, sonst niemand. Die Zugriffsrechte hat er selbst eingestellt, und er hat sie, wenn ich mich richtig erinnere, nie geändert.
+> 내가 알기론 관리자인 유수프와 나뿐이야. 접근 권한은 그가 직접 설정했고, 내 기억이 맞다면 한 번도 바꾸지 않았어.
+
+**HANNA:** Danke. Das werde ich mit Yusuf besprechen, er kann es an den Protokollen ablesen.
+> 고마워. 유수프와 이야기해 볼게, 로그로 확인할 수 있으니까.
 
 **SVEN:** Touché. Dann sehen wir uns morgen. Ach, Hanna: Falls du Hunger hast, ich habe in meiner Tasche einen halben Apfelkuchen von der Bäckerei an der Ecke. Er ist gut, ich habe die Zutaten nachgerechnet.
 > 한 방 먹었네. 그럼 내일 보자. 아, 한나, 배고프면 내 가방에 모퉁이 빵집 사과 케이크 반 판이 있어. 맛있어, 재료를 계산해 봤거든.
