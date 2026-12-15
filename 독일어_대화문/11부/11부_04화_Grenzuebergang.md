@@ -132,6 +132,18 @@
 **KELLER:** Genau so ist es. Ich brauche pro Gesellschaft einen Anknüpfungspunkt, der zeigt: Hier kam Geld aus der Tat an, hier wurde es verschleiert. Ein Verdacht „ins Blaue hinein" nennen wir bei uns Beweisausforschung, und sie wird nicht bewilligt.
 > 정확히 그래요. 회사마다 연결 고리가 필요합니다, 여기에 범죄 수익이 들어왔고 여기서 은폐됐다는 걸 보여주는 거요. 근거 없는 막연한 의심은 우리 쪽에서 증거 탐색이라고 부르고, 승인되지 않습니다.
 
+**JUDITH:** Noch eine Frage zum Verfahren, Frau Keller: Dürfen die Unterlagen, die Sie beschlagnahmen, überhaupt nach Deutschland weitergegeben werden? Oder sehen Sie darin eine Gefahr für die Rechte der Betroffenen?
+> 켈러 검사님, 절차에 관해 하나 더요. 압수하신 서류를 독일로 넘겨도 되나요? 아니면 당사자의 권리에 위험이 된다고 보시나요?
+
+**KELLER:** Es gilt der Grundsatz der Spezialität. Sie dürfen die Unterlagen nur für die Taten verwenden, die im Ersuchen genannt sind. Wenn Sie später wegen anderer Delikte ermitteln wollen, müssen Sie bei uns eine Ausdehnung beantragen.
+> 특정성 원칙이 적용됩니다. 서류는 요청서에 적힌 범행에만 쓸 수 있어요. 나중에 다른 범죄로 수사하려면 저희에게 확대를 신청하셔야 합니다.
+
+**HANNA:** Das ist gut zu wissen. Ich werde meine Kollegen in Berlin bitten, die Auswertung strikt nach den Anlagen des Ersuchens zu gliedern, damit niemand aus Versehen darüber hinausgeht.
+> 알아 두면 좋네요. 베를린 동료들에게 분석을 요청서 첨부 기준으로 엄격히 나누라고 부탁할게요, 아무도 실수로 그 범위를 넘지 않도록요.
+
+**KELLER:** Das würde mir sehr helfen. Und noch etwas Praktisches: Ich bitte Sie, mir die deutschen Aktenzeichen bei jeder Nachfrage anzugeben. Bei uns landen sonst Anfragen aus fünf Kantonen in derselben Mailbox.
+> 큰 도움이 되겠네요. 실무적인 부탁도 하나 있어요, 문의하실 때마다 독일 사건번호를 적어 주세요. 안 그러면 다섯 개 주의 문의가 같은 메일함에 쌓이거든요.
+
 ## Szene 5 — Besprechungsraum, nach der Pause · 같은 회의실, 휴식 후
 
 **KELLER:** Ich habe in der Pause die Handelsregistereinträge der drei Gesellschaften aufrufen lassen. Die erste Gesellschaft heißt „Albis Fiduziar AG", die zweite „Limmat Treuhand und Verwaltung", die dritte „Sihlfeld Beratung". Auf den ersten Blick sind es drei unabhängige Firmen.
@@ -163,6 +175,18 @@
 
 **KELLER:** Das ist sinnvoll, und genau das sieht unser Verfahren vor. Ich bestätige Ihnen vorläufig: Die Eingabe genügt in der Substanz. Ich werde sie morgen früh dem zuständigen Zwangsmaßnahmengericht vorlegen und bitte Sie, bis dahin erreichbar zu bleiben.
 > 타당하고, 우리 절차가 정확히 그걸 규정합니다. 잠정적으로 확인해 드립니다, 신청서는 실질적으로 요건을 충족해요. 내일 아침 관할 강제처분법원에 제출할 테니, 그때까지 연락 가능하게 있어 주세요.
+
+**HANNA:** Ich möchte noch einmal auf die Adresse in Zug zurückkommen. Hat jemand von uns überprüft, ob an dem Haus ein Hinweisschild hängt, wer dort Mieter ist? Das lässt sich ohne Zwang feststellen.
+> 추크 주소 얘기로 다시 돌아가고 싶어요. 그 건물에 임차인이 누구인지 알려 주는 안내판이 붙어 있는지 우리 중 누가 확인했나요? 강제 수단 없이도 알 수 있는 일이에요.
+
+**KELLER:** Meine Kollegin von der Kantonspolizei Zug war heute früh dort. Neben der Eingangstür hängen siebzehn Firmenschilder, darunter auch die drei Gesellschaften. Das Gebäude gehört einer Immobiliengesellschaft, deren Eigentümer wir noch nicht kennen.
+> 추크 주 경찰의 제 동료가 오늘 아침 거기에 갔어요. 출입문 옆에 회사 간판이 열일곱 개 걸려 있고 그 세 회사도 있어요. 건물은 부동산 회사 소유인데 그 소유자는 아직 모릅니다.
+
+**HANNA:** Dann steht uns also noch eine Ebene bevor. Ein Grundbuchauszug ist öffentlich, und Handelsregister und Grundbuch lassen sich zusammen lesen, wenn man weiß, wonach man sucht.
+> 그럼 아직 한 단계가 남았네요. 등기부 등본은 공개이고, 상업등기부와 부동산 등기부는 찾을 대상을 알면 함께 읽을 수 있어요.
+
+**KELLER:** Das ist richtig, im Kanton Zug kann man beim Grundbuchamt gegen eine kleine Gebühr nachfragen, wer als Eigentümer eingetragen ist, wenn man ein berechtigtes Interesse nachweist. Ich lasse das Interesse im Namen der Staatsanwaltschaft anmelden.
+> 맞아요, 추크 주에서는 정당한 이익을 소명하면 소액 수수료로 부동산 등기소에 소유자가 누구인지 문의할 수 있어요. 검찰 명의로 그 이익을 신청해 두겠습니다.
 
 ## Szene 6 — Café Sprüngli, Mittagspause · 스프륑글리 카페, 점심시간
 
@@ -234,6 +258,15 @@
 **ZUMSTEG:** Wir schauen auf das, was sich nicht fälschen lässt: wer die Unterschriften leistet, von welchen Geräten aus die Überweisungen freigegeben werden und wer die Rechnungen der Treuhänder bezahlt. Der wirtschaftlich Berechtigte ist oft der, dessen Interessen die Konten tatsächlich dienen.
 > 위조할 수 없는 것을 봅니다, 누가 서명하는지, 어떤 기기에서 송금이 승인되는지, 누가 신탁 관리인의 청구서를 내는지요. 실질 소유자는 계좌가 실제로 누구의 이익에 봉사하느냐로 드러나는 경우가 많습니다.
 
+**JUDITH:** Entschuldigung, wenn ich das so sage, aber ich habe das Gefühl, dass wir bei der Treuhandkonstruktion nur an der Oberfläche kratzen. Gibt es ein Dokument, das alle Ebenen zusammen zeigt?
+> 이렇게 말씀드려 죄송하지만, 신탁 구조는 겉만 긁고 있는 느낌이에요. 모든 단계를 한꺼번에 보여 주는 문서가 있나요?
+
+**HANNA:** Bei einem verschachtelten Aufbau legt man oft ein Organigramm an, auf dem jede Gesellschaft ein Kästchen ist und jede Beteiligung ein Pfeil. Wenn die Pfeile im Kreis laufen, gibt es kein Ende, und genau das deutet auf einen Zweck hin, nicht auf Zufall.
+> 중첩 구조에서는 흔히 조직도를 그려요, 회사는 상자, 지분은 화살표로요. 화살표가 원을 그리며 돌면 끝이 없는데, 그게 우연이 아니라 목적을 가리키죠.
+
+**ZUMSTEG:** Wir zeichnen solche Schaubilder nur intern, aber ich kann Ihnen sagen, dass in unserem Fall die Pfeile tatsächlich zweimal zum selben Punkt zurückkehren. Das ist ein Zeichen für sogenannte Kreisbeteiligung, die wir als Warnsignal werten.
+> 저희는 이런 도식을 내부용으로만 그리지만, 이 사건에서는 화살표가 정말 두 번 같은 지점으로 되돌아옵니다. 순환 출자라는 징후이고 우리는 이를 경고 신호로 평가해요.
+
 ## Szene 8 — Besprechungsraum der Bank, später · 은행 회의실, 조금 후
 
 **KELLER:** Herr Zumsteg, ich bin dazugestoßen, weil ich noch eine Frage zur Zeitleiste habe. Wann wurde das letzte Mal größer als zehntausend Franken von einem der drei Konten abgehoben?
@@ -265,6 +298,12 @@
 
 **KELLER:** Die Handakten des Treuhänders und die Korrespondenz mit dem Anwalt in Berlin. Ein Teil davon ist elektronisch, den sichern wir über die Polizei. Aber Papier und Datenträger in den Räumen in Zug brauchen eine Durchsuchung vor Ort.
 > 신탁 관리인의 사건 기록과 베를린 변호사와의 서신이에요. 일부는 전자 문서라 경찰을 통해 확보하겠지만, 추크 사무실의 종이와 저장매체는 현장 수색이 필요합니다.
+
+**KELLER:** Frau Becker, noch eine Sache, die ich aus der Praxis kenne. Wenn die Gegenseite ahnt, dass Sie als Zeugin in Zürich waren, wird sie versuchen, Ihre Glaubwürdigkeit anzugreifen. Haben Sie eine Strategie dafür?
+> 베커 씨, 제가 실무에서 아는 점이 하나 더 있어요. 상대측이 당신이 취리히에서 증인으로 있었다는 걸 눈치채면 신빙성을 공격하려 할 거예요. 대비책이 있나요?
+
+**HANNA:** Ich habe nur eine: Ich sage ausschließlich, was ich belegen kann, und ich lasse mich nicht zu Bewertungen verleiten. Wer sich auf Tatsachen beschränkt, bietet wenig Angriffsfläche.
+> 딱 하나예요. 증명할 수 있는 것만 말하고 평가로 끌려가지 않는 거죠. 사실에만 머무는 사람은 공격당할 면이 적어요.
 
 ## Szene 9 — Hotelbibliothek, Abend · 호텔 서재, 저녁
 
@@ -323,6 +362,24 @@
 
 **HANNA:** In Zug werden Akten vernichtet, jetzt, in dieser Stunde. Zieh dich an, wir rufen Frau Keller an und fahren nach Zug, falls sie uns dabeihaben will. Die Sache lässt sich nicht bis morgen früh aufschieben.
 > 추크에서 지금 이 시각에 서류가 파기되고 있어요. 옷 입어요, 켈러 검사에게 전화하고 그녀가 우리가 필요하다면 추크로 가요. 내일 아침까지 미룰 수 없어요.
+
+**JUDITH:** Frau Keller hat gerade zurückgerufen und mit der Dienststelle in Berlin gesprochen. Sie sagt, wir sollen zunächst im Hotel bleiben, die Zuger Polizei fahre mit einem Beschluss zur Gefahr im Verzug hin, und wir würden erst morgen zugelassen.
+> 켈러 검사가 방금 다시 전화해서 베를린 기관과 통화했대요. 우리는 일단 호텔에 있으라고 해요, 추크 경찰이 급박한 위험에 따른 결정문을 들고 가고, 우리는 내일에야 입회가 허용된대요.
+
+**HANNA:** Das ist verständlich, wir sind keine Vollzugsbeamten, und wenn wir dort auftauchen, geben wir der Verteidigung später einen Anlass für Einwände. Dann bleibe ich hier und halte das Telefon bereit.
+> 이해돼요, 우리는 집행 공무원이 아니고 우리가 거기 나타나면 나중에 변호인에게 이의의 빌미를 주죠. 그럼 저는 여기 남아 전화를 대기 상태로 둘게요.
+
+**JUDITH:** Und wenn sie in Zug auch nur einen Karton retten, ist das mehr, als wir heute Mittag hatten. Ich schreibe schon einmal den Aktenvermerk über den Anruf von Herrn Zumsteg, mit Uhrzeit und Wortlaut.
+> 추크에서 상자 하나만 건져도 오늘 점심 때보다 많아요. 춤슈테크 씨 전화에 관한 사건 메모를 시각과 문구까지 넣어서 지금 써 둘게요.
+
+**HANNA:** Schreib bitte hinein, dass er von sich aus angerufen hat und dass wir ihn weder gebeten noch beeinflusst haben. Das wird später wichtig, wenn man fragt, wie die Informationen zu uns kamen.
+> 그가 스스로 전화했고 우리가 요청하거나 영향을 주지 않았다는 점도 꼭 적어 줘요. 나중에 정보가 어떻게 우리에게 왔는지 물을 때 중요해질 거예요.
+
+**HANNA:** Ich lasse die Nachricht an Frau Keller offen, bis sie bestätigt. Wir haben heute viel erreicht, aber was heute Nacht in Zug geschieht, entscheidet, ob es morgen noch etwas zu sichern gibt.
+> 켈러 검사에게 보낸 메시지는 그녀가 확인할 때까지 열어 둘게요. 오늘 많은 걸 이뤘지만 오늘 밤 추크에서 벌어지는 일이 내일 확보할 게 남아 있을지 결정해요.
+
+**JUDITH:** Dann hoffen wir, dass der Beschluss rechtzeitig vor dem letzten Karton im Hof ankommt. Wenn ich eines in diesem Beruf gelernt habe, dann dass das Recht langsamer ist als das Papier, aber manchmal gewinnt es trotzdem.
+> 그럼 마지막 상자가 마당에 나가기 전에 결정문이 도착하길 바라야죠. 이 직업에서 배운 게 하나 있다면, 법은 종이보다 느리지만 가끔은 그래도 이긴다는 거예요.
 
 ## Schlüsselausdrücke (핵심 표현)
 

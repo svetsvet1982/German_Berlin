@@ -267,6 +267,15 @@
 **PAUL:** Gebt mir ruhig auch einen. Dann sitzen wir hier wie drei Leute, die auf einen Anruf warten, den es vielleicht nie gibt.
 > 나도 한 잔 줘. 그럼 우리는 어쩌면 영영 오지 않을 전화를 기다리는 세 사람처럼 앉아 있게 되겠네.
 
+**HANNA:** Weißt du, woran mich das erinnert? An die Zeit bei der Ausbildung, als wir stundenlang vor einem Funkgerät saßen und auf ein Signal warteten, das nie kam.
+> 이게 뭘 떠올리게 하는지 알아? 교육 시절에 무전기 앞에 몇 시간씩 앉아서 끝내 오지 않는 신호를 기다리던 때야.
+
+**PAUL:** Und im Rückblick war genau das die wichtigste Lektion. Wer ungeduldig wird, macht Fehler, und Fehler sind das Einzige, worauf der Gegner wartet.
+> 그리고 돌이켜 보면 바로 그게 가장 중요한 교훈이었지. 조급해지면 실수를 하고, 상대가 기다리는 건 실수뿐이야.
+
+**YUSUF:** Ich warte lieber mit Kuchen. Habt ihr Hunger? In der Kantine gibt es heute Apfelstrudel, und wenn wir uns beeilen, ist noch einer da.
+> 나는 케이크와 함께 기다리는 게 좋아요. 배고파요? 구내식당에 오늘 사과 슈트루델이 있는데 서두르면 아직 남아 있을 거예요.
+
 ## Szene 8 — Nachrichtenstudio und Analyseraum · 사흘 뒤, AZL 기자회견 중계
 
 **YUSUF:** Hanna, schau auf den Bildschirm! Die Pressekonferenz von Ostermann läuft gerade, und er liest etwas ab, das klingt verdächtig vertraut.
@@ -336,6 +345,18 @@
 
 **KONRAD:** Nach dreißig Jahren in diesem Gewerbe überrascht mich wenig. Aber ich bin trotzdem ernüchtert. Ein Satz, den wir selbst für einen Test erfunden haben, steht jetzt in einer Pressekonferenz.
 > 이 바닥에서 30년을 지내면 놀랄 일이 적어. 그래도 환멸은 느껴. 우리가 테스트용으로 직접 만든 문장이 지금 기자회견에 나오고 있으니까.
+
+**KONRAD:** Dann geh nach Hause und schlaf. Morgen brauche ich dich wach, nicht heldenhaft.
+> 그럼 집에 가서 자. 내일은 영웅적인 네가 아니라 깨어 있는 네가 필요해.
+
+**HANNA:** Ich bin nicht heldenhaft, ich bin nur stur. Aber du hast recht, ein ausgeruhter Kopf sieht mehr als ein verbissener.
+> 영웅적인 게 아니라 고집이 센 것뿐이에요. 하지만 맞아요, 쉰 머리가 악착같은 머리보다 더 많이 봐요.
+
+**KONRAD:** Das ist der Satz, den ich dir vor zehn Jahren beigebracht habe. Schön, dass du ihn noch kennst.
+> 그건 내가 10년 전에 가르쳐 준 문장이야. 아직 기억하고 있다니 기쁘군.
+
+**HANNA:** Ich kenne ihn nicht nur, ich zitiere ihn bei jeder Gelegenheit. Gute Nacht, Konrad.
+> 기억할 뿐 아니라 기회 있을 때마다 인용해요. 잘 자요, 콘라트.
 
 ## Szene 10 — Telefonat, Hannas Wohnung · abends, 한나 집에서 사비네와 통화
 

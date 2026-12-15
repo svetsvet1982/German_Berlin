@@ -17,7 +17,8 @@
 - **LAUTERBACH** — Prof. Dr. Henrik Lauterbach, 코르도네 위장 역사연구소 소장.
 - **BARISTA** — 법원 구내 카페 직원.
 - **BEAMTIN** — 우편 접수 창구 직원.
-- **WACHTMEISTER** — 접견실 담당 교도관.
+- **WACHTMEISTER** — 증거물 보관실·접견실 담당 직원.
+- **YUSUF** — Yusuf Demir, BND 데이터·사이버 분석가, 한나의 친구. 밤에 전화로 등장한다.
 
 ## Szene 1 — Café im Kriminalgericht Moabit · 아침, 법원 구내 카페
 
@@ -127,7 +128,45 @@
 **JUDITH:** Abgemacht. Und denk daran: Jede Seite, die du anfasst, bekommt einen Vermerk, wer sie wann bearbeitet hat. Die Verteidigung wird jede Lücke suchen.
 > 그러자. 그리고 기억해, 네가 만지는 쪽마다 누가 언제 다뤘는지 기록을 남겨야 해. 변호인단은 모든 빈틈을 찾으려 들 테니까.
 
-## Szene 4 — Besprechungsraum · mittags, Vereinsverbot
+## Szene 4 — Asservatenkammer der Bundesanwaltschaft · früher Nachmittag, Übergabeprotokoll
+
+**HANNA:** Guten Tag, Herr Kollege. Ich soll die Originale aus dem Schweizer Schließfach für die Hauptverhandlung freigeben lassen. Hier ist die Anweisung von Frau Maier.
+> 안녕하세요. 본 재판을 위해 스위스 금고에서 나온 원본을 출고하라는 지시를 받았어요. 마이어 검사의 지시서가 여기 있습니다.
+
+**WACHTMEISTER:** Dann brauche ich Ihren Dienstausweis und die Unterschrift auf dem Entnahmeschein. Ohne beides gebe ich nichts heraus, auch wenn Sie mir den schönsten Dienstweg erklären.
+> 그러면 신분증과 반출 전표에 서명이 필요합니다. 둘 중 하나라도 없으면, 아무리 훌륭한 보고 경로를 설명하셔도 아무것도 내드리지 않아요.
+
+**HANNA:** Genau so soll es sein. Bitte tragen Sie auch die Uhrzeit ein, und vermerken Sie, dass der Karton versiegelt war, als ich ihn bekommen habe.
+> 그래야죠. 시각도 기입해 주시고, 제가 받았을 때 상자가 봉인된 상태였다는 점도 적어 주세요.
+
+**WACHTMEISTER:** Das Siegel ist unversehrt, Nummer sieben-sechs-zwei. Ich lege Ihnen das Siegelprotokoll dazu, und Sie bestätigen, dass die Nummer übereinstimmt.
+> 봉인은 온전하고 번호는 762번입니다. 봉인 조서를 같이 드릴 테니 번호가 일치하는지 확인해 주세요.
+
+**HANNA:** Die Nummer stimmt. Ich öffne den Karton jetzt im Beisein eines Zeugen und fotografiere jedes Blatt vor dem Herausnehmen.
+> 번호가 맞아요. 이제 증인이 입회한 상태에서 상자를 열고, 꺼내기 전에 한 장씩 사진을 찍겠습니다.
+
+**WACHTMEISTER:** Ich bleibe also hier stehen und unterschreibe am Ende als Zeuge. Wie viele Blätter sind es?
+> 그럼 저는 여기 서 있다가 마지막에 증인으로 서명하겠습니다. 모두 몇 장입니까?
+
+**HANNA:** Laut Packliste einhundertsiebzehn Blätter und drei Fotoabzüge. Ich zähle laut mit, und Sie zählen leise mit. Wenn wir abweichen, fangen wir von vorn an.
+> 포장 목록에 따르면 117장과 사진 인화본 3장이에요. 제가 소리 내어 세고 선생님은 속으로 세 주세요. 숫자가 다르면 처음부터 다시 합니다.
+
+**WACHTMEISTER:** Einhundertsiebzehn, und die drei Abzüge. Es stimmt überein, Frau Becker.
+> 117장, 그리고 인화본 3장. 일치합니다, 베커 씨.
+
+**HANNA:** Dann tragen wir ein: Übergabe an die Bearbeiterin, Zustand unverändert, Rücknahme nach der Verhandlung. Und bitte schreiben Sie mir den Rücknahmetermin ins Protokoll, damit niemand fragt, wo die Originale zwischendurch waren.
+> 그럼 기입하죠. 담당자에게 인계, 상태 변경 없음, 재판 후 반환. 그리고 반환 기일도 조서에 적어 주세요, 그 사이 원본이 어디 있었는지 누가 묻지 않도록요.
+
+**WACHTMEISTER:** Das mache ich. Bei Bundessachen frage ich ohnehin dreimal nach, bevor ich etwas aus der Hand gebe.
+> 그렇게 하겠습니다. 연방 사건이라면 어차피 뭔가를 내줄 때 세 번은 되묻거든요.
+
+**HANNA:** Dann bin ich bei Ihnen in guten Händen. Danke, dass Sie so genau arbeiten.
+> 그럼 제 서류도 안전하겠네요. 이렇게 꼼꼼하게 일해 주셔서 감사합니다.
+
+**WACHTMEISTER:** Bitte sehr. Die Versiegelung nach der Verhandlung machen wir genauso gründlich, dann ist die Kette von beiden Seiten geschlossen.
+> 천만에요. 재판 후 재봉인도 똑같이 철저히 할 테니, 그러면 연쇄가 양쪽에서 닫히게 됩니다.
+
+## Szene 5 — Besprechungsraum · mittags, Vereinsverbot
 
 **PAUL:** Entschuldigt die Verspätung, die Sicherheitskontrolle am Eingang hat meinen Dienstausweis dreimal geprüft. Ich habe die Unterlagen zum Vereinsverbot dabei.
 > 늦어서 미안, 입구 보안 검색에서 내 신분증을 세 번이나 확인했어. 결사 금지 관련 서류는 가져왔어.
@@ -171,7 +210,7 @@
 **JUDITH:** Danke, Paul. Und noch etwas: Das Verbot ist keine Strafe und kein Ersatz für das Urteil. Es sagt nur, dass diese Strukturen in diesem Land nicht mehr existieren dürfen.
 > 고마워, 파울. 하나 더 있어. 금지는 형벌이 아니고 판결의 대용품도 아니야. 이런 조직들이 이 나라에 더는 존재해서는 안 된다는 선언일 뿐이야.
 
-## Szene 5 — Besprechungsraum 2 · Nachmittag, Lauterbach
+## Szene 6 — Besprechungsraum 2 · Nachmittag, Lauterbach
 
 **JUDITH:** Herr Professor Lauterbach, danke, dass Sie mit Ihrem Anwalt erschienen sind. Ich möchte Ihnen die wesentlichen Vorwürfe vor der Zustellung noch einmal erläutern.
 > 라우터바흐 교수님, 변호인과 함께 와 주셔서 감사합니다. 송달 전에 핵심 혐의를 한 번 더 설명드리겠습니다.
@@ -215,7 +254,7 @@
 **JUDITH:** Das genügt für heute. Die Anklageschrift wird Ihrem Verteidiger heute Nachmittag zugestellt, und die Frist zur Stellungnahme beginnt mit der Zustellung.
 > 오늘은 여기까지 하겠습니다. 공소장은 오늘 오후에 변호인께 송달되고, 의견 제출 기한은 송달과 함께 시작됩니다.
 
-## Szene 6 — Gerichtsflur, Kriminalgericht Moabit · später Nachmittag, Seidel
+## Szene 7 — Gerichtsflur, Kriminalgericht Moabit · später Nachmittag, Seidel
 
 **SEIDEL:** Fräulein Becker, einen Moment. Ich habe nur wenige Minuten, bevor man mich in die Zelle zurückbringt, und ich möchte etwas sagen, das nicht in Ihren Akten steht.
 > 베커 양, 잠깐만요. 감방으로 돌아가기 전까지 몇 분밖에 없는데, 서류에는 없는 말을 하고 싶습니다.
@@ -256,7 +295,7 @@
 **HANNA:** Das entscheidet der Richter, nicht ich. Ich wünsche Ihnen eine gute Verteidigung, denn auch die gehört zu einem Rechtsstaat.
 > 그건 판사가 결정할 일이지 제가 할 일이 아닙니다. 좋은 변호를 받으시길 바랍니다, 그것도 법치국가의 일부니까요.
 
-## Szene 7 — Besuchsraum der Untersuchungshaftanstalt · Abend, Konrad
+## Szene 8 — Besuchsraum der Untersuchungshaftanstalt · Abend, Konrad
 
 **WACHTMEISTER:** Frau Becker, Sie haben dreißig Minuten. Die Besuchserlaubnis ist vom Gericht genehmigt, ich muss mich nur im Raum aufhalten.
 > 베커 씨, 삼십 분입니다. 면회 허가는 법원에서 승인됐고, 저는 방 안에 있어야만 합니다.
@@ -339,7 +378,7 @@
 **HANNA:** Mach's gut, Konrad. Ich schicke deinem Verteidiger eine Kopie der Beweismittelliste, damit du alles selbst nachlesen kannst.
 > 잘 지내, 콘라트. 네 변호인에게 증거 목록 사본을 보낼게, 네가 직접 다 읽어 볼 수 있도록.
 
-## Szene 8 — Vor dem Gerichtsgebäude · Abend, Judith, Paul
+## Szene 9 — Vor dem Gerichtsgebäude · Abend, Judith, Paul
 
 **JUDITH:** Da bist du ja. Wie war es?
 > 여기 있었네. 어땠어?
@@ -376,6 +415,44 @@
 
 **HANNA:** Danke, ihr zwei. Ohne euch hätte ich dieses Jahr nicht überstanden.
 > 고마워, 둘 다. 너희가 없었다면 올해를 넘기지 못했을 거야.
+
+## Szene 10 — Hannas Wohnung · später Abend, Yusuf am Telefon
+
+**YUSUF:** Hanna, ich wollte nur hören, ob du noch lebst. In der Kantine haben alle gesagt, du hättest Konrad besucht, und niemand wusste, wie es gelaufen ist.
+> 한나, 아직 살아 있는지 확인하려고 했어. 구내식당에서 다들 네가 콘라트를 만났다고 하는데, 어떻게 됐는지는 아무도 몰랐어.
+
+**HANNA:** Ich lebe, ich habe Hunger, und ich habe gerade den Kühlschrank geöffnet und einen Joghurt gefunden, der älter ist als die Anklage. Es war ein anstrengender Tag.
+> 살아 있고, 배고프고, 방금 냉장고를 열었더니 공소장보다 오래된 요구르트가 나왔어. 힘든 하루였어.
+
+**YUSUF:** Dann wirf ihn weg, bevor er in die Beweisliste kommt. Wie hat Konrad reagiert, als du ihm die Nummern vorgelesen hast?
+> 증거 목록에 오르기 전에 버려. 번호를 읽어 줬을 때 콘라트는 어떻게 반응했어?
+
+**HANNA:** Er hat nicht gestritten. Er hat seine Gründe erklärt und gesagt, er habe das Land beschützen wollen. Ich habe keinen Satz davon widerlegt, ich habe nur das Datum dazugelesen.
+> 다투지 않았어. 이유를 설명하고 나라를 지키고 싶었다고 하더라. 나는 그 문장 중 어느 것도 반박하지 않고 날짜만 덧붙여 읽었어.
+
+**YUSUF:** Das ist ziemlich brutal, auf eine höfliche Art. Und wie geht es dir damit?
+> 정중하게 말하지만 꽤 잔인한 방식이네. 그래서 넌 기분이 어때?
+
+**HANNA:** Ich weiß es noch nicht. Ich glaube, die Gefühle kommen später, wenn die Aktenordner im Regal stehen und niemand mehr etwas von mir will.
+> 아직 모르겠어. 감정은 나중에, 바인더가 책장에 꽂히고 아무도 나한테 뭘 원하지 않을 때 올 것 같아.
+
+**YUSUF:** Dann sorge ich dafür, dass du bis dahin wenigstens etwas Vernünftiges isst. Morgen bringe ich dir ein Käsebrötchen und einen Tee ins Büro, ohne Nachfrage.
+> 그럼 그때까지는 최소한 제대로 된 걸 먹게 해 줄게. 내일 사무실로 치즈 롤빵이랑 차를 가져다줄게, 아무 질문 없이.
+
+**HANNA:** Das nehme ich an, danke. Der Ausschuss hat mich übrigens vorgeladen, falls du es noch nicht gehört hast.
+> 고맙게 받을게. 참고로 위원회가 나를 소환했어, 아직 못 들었다면.
+
+**YUSUF:** Doch, das hat sich schon herumgesprochen. Ich schaue mir an, wer im Ausschuss mit wem Mittag isst und wer wessen Wahlkampf bezahlt hat. Man weiß ja nie.
+> 들었어, 벌써 소문이 퍼졌더라. 위원회에서 누가 누구와 점심을 먹고 누가 누구 선거 운동 비용을 댔는지 살펴볼게. 모르는 일이잖아.
+
+**HANNA:** Mach das, aber bitte nur mit offenen Quellen und mit Vermerk. Ich möchte nicht, dass uns später jemand vorwirft, wir hätten die Grenze überschritten.
+> 그렇게 해 줘, 하지만 공개 자료만 쓰고 기록도 남겨 줘. 나중에 우리가 선을 넘었다고 누가 비난하지 않았으면 해.
+
+**YUSUF:** Natürlich, ich bin ab sofort die Legalität in Person. Schlaf gut, Hanna, und iss etwas Warmes.
+> 물론이지, 지금부터 나는 합법성 그 자체야. 잘 자, 한나, 따뜻한 걸 좀 먹어.
+
+**HANNA:** Gute Nacht, Yusuf. Bis morgen, und danke für den Tee im Voraus.
+> 잘 자, 유수프. 내일 보자, 차는 미리 고마워.
 
 ## Schlüsselausdrücke (핵심 표현)
 
