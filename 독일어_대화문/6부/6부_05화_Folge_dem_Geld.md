@@ -27,6 +27,12 @@
 **JUDITH:** Genau da liegt das Problem. Nach der Strafprozessordnung gilt zwar der Grundsatz der freien Beweiswürdigung, aber ein Gericht wird eine mehrfach kopierte Urkunde ohne Herkunftsnachweis kaum als Beweis gelten lassen.
 > 바로 거기에 문제가 있어. 형사소송법상 자유심증주의가 원칙이긴 하지만, 출처 증명이 없는 여러 번 복사된 문서를 법원이 증거로 인정하기는 어려워.
 
+**HANNA:** Was würde ein Gericht denn verlangen, damit so ein Blatt überhaupt zählt?
+> 그럼 법원은 이런 종이가 인정받으려면 무엇을 요구하나요?
+
+**JUDITH:** Mindestens das Original oder eine beglaubigte Abschrift mit lückenloser Herkunft. Ohne diese Kette fragt die Verteidigung sofort, wer das Blatt wann in der Hand hatte.
+> 최소한 원본이나, 출처가 끊김 없이 이어지는 공증 사본이 있어야 해. 그 연결 고리가 없으면 변호인은 곧바로 누가 언제 이 종이를 만졌느냐고 물을 거야.
+
 **HANNA:** Dann behandeln wir das Blatt als Hinweis und nicht als Beweismittel. Wir brauchen etwas, das man anfassen und nachrechnen kann, zum Beispiel Zahlungen.
 > 그럼 그 종이는 증거물이 아니라 단서로 다루자. 직접 만져 보고 계산해 볼 수 있는 것이 필요해, 예를 들면 지급 내역 같은 것 말이야.
 
@@ -67,6 +73,12 @@
 
 **YUSUF:** Es gibt Rechnungen mit einem Satz Leistungsbeschreibung, immer derselbe: strategische Marktberatung im Nahen Osten. Mehr nicht, kein Bericht und keine Anlage.
 > 청구서에는 한 문장짜리 업무 설명이 있는데 항상 똑같아요. "중동 지역에 대한 전략적 시장 자문." 그게 다고, 보고서도 첨부도 없어요.
+
+**JUDITH:** Ein einziger Satz für Honorare in dieser Höhe ist schon für sich eine Aussage. Stand auf den Rechnungen wenigstens der Name eines Beraters, der die Leistung erbracht hat?
+> 이 정도 금액의 보수에 문장 하나뿐이라는 것 자체가 이미 하나의 진술이야. 청구서에 적어도 용역을 수행한 컨설턴트의 이름은 있었어?
+
+**YUSUF:** Nur der Name der Gesellschaft, kein einziger Mensch. Auf jeder Rechnung steht außerdem dieselbe Bankverbindung, und die führt nach Zypern.
+> 회사 이름뿐이고 사람 이름은 하나도 없어. 게다가 모든 청구서에 같은 계좌가 적혀 있는데, 그 계좌는 키프로스로 이어져.
 
 **HANNA:** Und wohin fließt das Geld von Zypern aus weiter? Ich vermute, es bleibt nicht lange dort liegen.
 > 그리고 키프로스에서 나간 돈은 어디로 흘러가? 거기에 오래 머물지는 않을 것 같은데.
@@ -114,6 +126,12 @@
 
 **BANKANGESTELLTE:** Ein Vertrag oder eine Rechnung reicht meistens aus. Wir prüfen dann, ob der Empfänger zum Vertrag passt und ob der wirtschaftlich Berechtigte bekannt ist.
 > 계약서나 청구서면 대개 충분해요. 그러면 수취인이 계약과 맞는지, 실질 수익자가 파악되는지 확인해요.
+
+**HANNA:** Und wenn auf der Rechnung zur Leistung nur ein Satz steht, fragen Sie dann nach?
+> 그리고 청구서에 용역에 대해 문장 하나만 있으면 추가로 물어보시나요?
+
+**BANKANGESTELLTE:** Das hängt vom Betrag ab. Bei höheren Summen bitten wir um eine genauere Beschreibung oder um den Vertrag selbst, damit wir den Zweck nachvollziehen können.
+> 금액에 따라 달라요. 큰 금액이면 더 자세한 설명이나 계약서 자체를 요청해서 목적을 확인할 수 있도록 합니다.
 
 **HANNA:** Was bedeutet das genau, wirtschaftlich Berechtigter? Ich kenne das Wort nur aus Formularen und habe es nie richtig verstanden.
 > 정확히 무슨 뜻인가요, 실질 수익자라는 게? 서식에서만 본 단어라 제대로 이해한 적이 없어요.
@@ -167,6 +185,12 @@
 
 **JUDITH:** Das nennt man den Vorsatz, und er ist in solchen Fällen der schwierigste Teil der Beweisführung. Gelingt der Nachweis nicht, bleibt nur ein Beratungsverhältnis mit unangenehmen Kunden.
 > 그걸 고의라고 하는데 이런 사건에서는 입증이 가장 어려운 부분이야. 입증하지 못하면 불편한 고객들과의 자문 관계만 남아.
+
+**YUSUF:** Gibt es Anhaltspunkte, aus denen man den Vorsatz ableiten kann, auch ohne ein Geständnis?
+> 자백이 없어도 고의를 추론할 수 있는 단서가 있어?
+
+**JUDITH:** Ja, zum Beispiel ungewöhnliche Zahlungswege, fehlende Gegenleistungen oder Hinweise, die er ignoriert hat. Ein Gericht darf daraus Schlüsse ziehen, muss sie aber begründen.
+> 응, 예를 들면 특이한 송금 경로, 없는 반대급부, 또는 그가 무시한 경고 신호야. 법원은 거기서 결론을 끌어낼 수 있지만 그 근거를 밝혀야 해.
 
 **HANNA:** Und der Zusammenhang mit Oskar? Wir wissen, dass er sich mit Kessler getroffen hat, aber wir wissen nicht, ob die Stiftung dabei eine Rolle spielt.
 > 오스카와의 연결은? 그가 케슬러를 만났다는 건 알지만 재단이 거기서 역할을 하는지는 몰라.
@@ -241,6 +265,12 @@
 **PAUL:** Selbstverständlich. Es handelt sich um eine Übersicht über Spenden und Förderungen, die in den letzten fünf Jahren an Vereine, Büros und Parteiorganisationen gingen und die wir im Zusammenhang mit der Stiftung Lindenhof beobachtet haben.
 > 당연합니다. 지난 5년 동안 협회, 사무실, 정당 조직에 들어간 기부와 지원을 정리한 것으로, 린덴호프 재단과 관련해 저희가 관찰해 온 내용입니다.
 
+**JUDITH:** Wie sind diese Angaben im Verfassungsschutz erhoben worden? Ich muss wissen, ob Quellen oder Maßnahmen dahinterstehen, die ich nicht verwenden darf.
+> 이 자료는 헌법보호청에서 어떻게 수집됐나요? 제가 쓸 수 없는 정보원이나 조치가 뒤에 있는지 알아야 해요.
+
+**PAUL:** Überwiegend sind es offene Quellen, also Rechenschaftsberichte und Registerauszüge. Was nicht öffentlich ist, kennzeichne ich Ihnen gleich auf der Liste.
+> 대부분은 공개 출처, 즉 결산 보고서와 등기부 발췌예요. 공개가 아닌 것은 바로 목록에 표시해 드리겠습니다.
+
 **HANNA:** Ihr beobachtet die Stiftung also schon länger? Das hast du mir in Berlin nie erzählt.
 > 너희가 이미 오래전부터 재단을 관찰하고 있었다고? 베를린에서는 그런 말 한 번도 안 했잖아.
 
@@ -310,6 +340,12 @@
 
 **PAUL:** Genau den. Sein Name steht in der Spenderliste mit einer einzigen Zeile, ohne Betrag, nur mit dem Vermerk, dass er über einen Dritten zahlt.
 > 맞아, 바로 그 사람이야. 기부자 목록에 한 줄로만 이름이 있고, 금액은 없으며 제3자를 통해 낸다는 메모만 있어.
+
+**YUSUF:** Weißt du, wer der Dritte ist, über den er zahlt?
+> 그가 돈을 내는 경유자가 누군지 알아?
+
+**PAUL:** Leider nicht. Der Vermerk nennt nur, dass es einen Dritten gibt, aber keinen Namen. Genau deshalb habe ich es euch gezeigt.
+> 아쉽게도 몰라. 비고에는 제3자가 있다는 것만 나오고 이름은 없어. 그래서 너희에게 보여 준 거야.
 
 **HANNA:** Das ist ein Detail, das wir festhalten müssen, auch wenn es allein nichts heißt. Dmitri taucht immer an den Rändern auf, nie in der Mitte.
 > 그것만으로는 의미가 없더라도 기록해 둬야 할 세부 사항이야. 드미트리는 항상 가장자리에 나타나고 중심에는 절대 없어.

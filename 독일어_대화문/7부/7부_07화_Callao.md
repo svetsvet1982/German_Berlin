@@ -27,6 +27,12 @@
 **FAHRER:** Mit Taxameter gibt es das hier nicht, aber ich mache Ihnen einen festen Preis: fünfunddreißig Soles. Das ist ehrlich, glauben Sie mir.
 > 여기엔 미터기가 없지만 고정 요금으로 해 드리죠. 35솔입니다. 정직한 가격이에요, 믿으세요.
 
+**HANNA:** Ein fester Preis ist mir recht, wenn er vorher feststeht. Gilt er auch, wenn wir im Stau stehen?
+> 고정 요금은 미리 정해져 있다면 괜찮아요. 길이 막혀도 그 요금이 그대로 적용되나요?
+
+**FAHRER:** Der Preis gilt immer, auch im Stau. Nur wenn Sie unterwegs noch einen Umweg wünschen, reden wir neu.
+> 요금은 언제나 그대로예요, 막혀도요. 가는 길에 돌아가고 싶으실 때만 다시 얘기하죠.
+
 **HANNA:** Fünfunddreißig ist mir ein bisschen zu viel. Mein Reiseführer schreibt, dass man für die Strecke etwa fünfundzwanzig bezahlt.
 > 35는 저한테 좀 비싸네요. 제 여행 안내서에는 그 구간이 25 정도라고 쓰여 있어요.
 
@@ -77,6 +83,12 @@
 **VALERIA:** Im Schließfach neben der Tür. Der Schlüssel bleibt bei Ihnen, und Mobiltelefone bleiben dort auch. Nehmen Sie bitte nur Block und Bleistift mit, keinen Kugelschreiber.
 > 문 옆 보관함에요. 열쇠는 가지고 계시고, 휴대전화도 거기 두세요. 공책과 연필만 가져가시고 볼펜은 안 됩니다.
 
+**HANNA:** Nur Bleistift, verstanden. Darf ich fragen, warum kein Kugelschreiber?
+> 연필만, 알겠습니다. 볼펜은 왜 안 되는지 여쭤 봐도 될까요?
+
+**VALERIA:** Die Tinte kann auf das Papier durchdrücken, und ein Kugelschreiberstrich lässt sich nie rückstandslos entfernen. Ein Bleistiftstrich schon.
+> 잉크는 종이에 배어 들 수 있고, 볼펜 선은 흔적 없이 지울 수가 없어요. 연필 선은 지울 수 있고요.
+
 ## Szene 3 — Hafenarchiv · 항만 기록 보관소 열람실, 오전
 
 **VALERIA:** Hier, die Ladungsbücher des Jahres neunzehnhundertneunundvierzig bis dreiundfünfzig. Handschuhe bitte, und legen Sie nichts auf das Papier, auch keine Hand.
@@ -124,6 +136,12 @@
 **VALERIA:** Das mache ich ungefragt, keine Sorge. Ich bin da sehr direkt.
 > 묻지 않아도 말씀드릴 테니 걱정 마세요. 전 아주 직설적이거든요.
 
+**HANNA:** Gut, dann bin ich beruhigt. Ich arbeite am liebsten mit Menschen, die sofort sagen, was Sache ist.
+> 좋아요, 안심이 되네요. 저는 무슨 일인지 바로 말해 주는 사람과 일하는 게 제일 좋아요.
+
+**VALERIA:** In Marburg nannte man das unhöflich, hier nennt man es Berufsethos. Ich nehme beides gern in Kauf.
+> 마르부르크에서는 그걸 무례하다고 했고, 여기서는 직업 윤리라고 부르죠. 저는 둘 다 기꺼이 감수해요.
+
 ## Szene 4 — Kantine des Hafens · 항만 구내식당, 점심
 
 **KELLNERIN:** Buenas tardes. Heute haben wir Ceviche, Lomo saltado und Hühnersuppe. Was darf es sein?
@@ -167,6 +185,12 @@
 
 **HANNA:** Danke. Das sieht tatsächlich frisch aus. Wenn ich in Berlin davon erzähle, glaubt mir keiner, dass ich hier gearbeitet habe.
 > 고마워요. 정말 신선해 보이네요. 베를린에서 이 얘기를 하면 제가 여기서 일했다고 아무도 안 믿을 거예요.
+
+**VALERIA:** Probieren Sie zuerst die Süßkartoffel, sie nimmt dem Fisch die Säure. Das lernt man hier als Kind.
+> 먼저 고구마부터 드셔 보세요, 생선의 신맛을 눌러 주거든요. 여기서는 어릴 때 그렇게 배워요.
+
+**HANNA:** Dieser Rat kommt von einer Expertin, also befolge ich ihn. Und danach fahren wir mit der Nummernreihe fort.
+> 전문가의 조언이니 따르겠습니다. 그리고 그다음엔 번호 줄 작업을 이어서 하지요.
 
 ## Szene 5 — Hafenarchiv, Untersuchungstisch · 보관소 감정 테이블, 오후
 
@@ -243,6 +267,12 @@
 
 **JONAS:** Passt. Und pass auf dich auf. Lima ist keine Stadt, in der man sich ein Taxi ohne Plan nimmt.
 > 알았어. 몸조심해. 리마는 계획 없이 택시를 잡을 도시가 아니야.
+
+**HANNA:** Keine Sorge, die Rückfahrt zum Hotel habe ich schon geplant. Das Taxi bestelle ich über die Rezeption, nicht auf der Straße.
+> 걱정 마, 호텔로 돌아가는 길은 이미 계획해 뒀어. 택시는 길에서 잡지 않고 프런트를 통해 부를 거야.
+
+**JONAS:** Gut so. Schreib mir kurz, wenn du angekommen bist, ein Wort genügt.
+> 좋아. 도착하면 짧게 연락 줘, 한마디면 충분해.
 
 ## Szene 7 — Videoanruf mit Yusuf · 유수프와 화상 통화, 저녁
 

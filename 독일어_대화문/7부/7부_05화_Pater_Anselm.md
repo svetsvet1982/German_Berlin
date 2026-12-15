@@ -45,6 +45,12 @@
 **GISELA:** Ich sorge mich immer, das ist mein Beruf seit sechzig Jahren. Seit dem Anruf vorgestern ist er blass wie die Wand. Dabei ist er sonst ein ruhiger Mann.
 > 저는 늘 걱정해요, 육십 년 동안 그게 제 직업이었죠. 그제 전화가 온 뒤로 벽처럼 하얗게 질려 있어요. 평소에는 차분한 분인데요.
 
+**HANNA:** Seit vorgestern, sagen Sie. Ist er seitdem überhaupt einmal aus dem Haus gegangen?
+> 그저께부터라고 하셨죠. 그 뒤로 집 밖에 한 번이라도 나간 적이 있나요?
+
+**GISELA:** Nein, nicht einmal in den Garten. Selbst die Fenster hält er geschlossen, obwohl es so heiß ist.
+> 아니요, 정원에도 안 나갔어요. 이렇게 더운데도 창문까지 닫아 두고 있답니다.
+
 **HANNA:** Hat er gesagt, wer angerufen hat?
 > 누가 전화했는지 말씀하셨나요?
 
@@ -110,6 +116,12 @@
 **TOMAS:** Genau, achtzehntausendvierhundert, mit dem Vermerk "Spende für Heimatlose, laut Schreiben des Hilfswerks". Das zweite Quartal ist der gleiche Betrag, das dritte auch.
 > 맞아, 18,400이고 "고향 잃은 이들을 위한 기부, 구호회 서한에 따름"이라는 메모가 있어. 2분기도 같은 금액이고 3분기도 마찬가지야.
 
+**HANNA:** Wird der Vermerk jedes Mal genauso geschrieben, oder ändert sich der Wortlaut ein wenig?
+> 그 메모는 매번 똑같이 쓰여 있나요, 아니면 문구가 조금씩 달라지나요?
+
+**TOMAS:** Immer derselbe Wortlaut, Wort für Wort. Als hätte jemand eine Vorlage benutzt und nur die Quartalszahl ausgetauscht.
+> 언제나 똑같은 문구예요, 한 글자도 다르지 않게요. 마치 누군가 양식을 두고 분기 숫자만 바꿔 넣은 것 같아요.
+
 **HANNA:** Dieselbe Summe, jedes Quartal, über Jahre. Das notiere ich mir als Erstes.
 > 같은 금액이 분기마다 몇 해째 이어지네. 그걸 제일 먼저 메모해 둘게.
 
@@ -123,6 +135,12 @@
 
 **GISELA:** Hühnerbrühe, Reis, ein bisschen Koriander. Meine Mutter hat sie schon so gekocht, nur dass sie damals den Koriander im Garten angebaut hat, und ich muss ihn jetzt auf dem Markt kaufen.
 > 닭 육수, 쌀, 고수를 조금 넣었어요. 우리 어머니도 그렇게 끓이셨는데, 그때는 고수를 마당에서 키웠고 지금은 시장에서 사야 하죠.
+
+**HANNA:** Dann koche ich sie zu Hause nach. Verraten Sie mir, wie lange die Brühe ziehen muss?
+> 그럼 집에 가서 따라 끓여 볼게요. 육수를 얼마나 우려야 하는지 알려 주시겠어요?
+
+**GISELA:** Mindestens zwei Stunden, und den Reis gibt man erst ganz am Ende hinein, sonst wird alles zu Brei.
+> 적어도 두 시간은 우려야 하고, 쌀은 맨 마지막에 넣어야 해요. 안 그러면 전부 죽이 돼 버려요.
 
 **TOMAS:** Frau Hartl, Ihre Suppe ist besser als die meiner Tante, aber das sage ich ihr nicht. Wie viele Enkelkinder haben Sie eigentlich inzwischen?
 > 하르틀 부인, 부인 수프가 우리 이모 것보다 맛있어요, 이모한테는 말 안 하겠지만요. 이제 손주가 몇 명이세요?
@@ -158,6 +176,12 @@
 
 **HÄNDLERIN:** Guten Tag, die Herrschaften! Möchten Sie probieren? Die Mangos sind heute frisch, die Passionsfrüchte auch, und die Bananen sind aus meinem Garten.
 > 안녕하세요, 손님들! 맛보시겠어요? 오늘은 망고가 싱싱하고 패션프루트도 그렇고, 바나나는 우리 집 마당에서 온 거예요.
+
+**TOMAS:** Danke, aber zuerst probiere ich die Mamón. Die kenne ich noch aus meiner Kindheit, meine Großmutter hat sie immer in der Schürze mitgebracht.
+> 고맙지만 먼저 마몬을 맛볼게요. 어릴 때부터 아는 과일인데, 할머니가 늘 앞치마에 담아 가져오셨거든요.
+
+**HÄNDLERIN:** Dann nehmen Sie eine Handvoll, die schenke ich Ihnen. Wer die Früchte kennt, kommt meistens wieder.
+> 그럼 한 줌 가져가세요, 그건 그냥 드릴게요. 이 과일을 아는 분은 대개 다시 오시거든요.
 
 **HANNA:** Guten Tag. Wie sagt man auf Deutsch zu dieser länglichen gelben Frucht dort?
 > 안녕하세요. 저기 길쭉한 노란 과일은 독일어로 뭐라고 하나요?
@@ -220,6 +244,12 @@
 
 **TOMAS:** Gut, ich lese dir die Belege vor, du notierst die Nummer. Ich warne dich: Hier liegen Rechnungen für Kerzen, Wein und Schuhsohlen, und ein ganz kleiner Teil davon ist wohl wichtig.
 > 좋아, 내가 영수증을 읽어 줄 테니 너는 번호를 적어. 경고하는데, 여기엔 양초, 포도주, 신발 밑창 청구서가 있고 정말 작은 일부만 중요할 거야.
+
+**HANNA:** Lies bitte langsam und sag mir bei jedem Beleg, ob eine zweite Unterschrift darunter steht.
+> 천천히 읽어 주고, 증빙마다 밑에 두 번째 서명이 있는지 알려 줘.
+
+**TOMAS:** Mache ich. Beleg eins, Kerzen, zwei Unterschriften, alles ordentlich. Ich bin gespannt, wann das aufhört.
+> 그렇게 할게. 증빙 1번, 양초, 서명 두 개, 모두 정상이야. 언제 이게 끊길지 궁금하네.
 
 **HANNA:** Das ist bei jeder Buchprüfung so. Neunundneunzig Belege erzählen vom Alltag, einer erzählt die Geschichte.
 > 모든 회계 감사가 그래. 아흔아홉 장은 일상을 말하고 한 장이 이야기를 말해 주지.

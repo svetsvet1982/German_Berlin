@@ -46,6 +46,12 @@
 **JUDITH:** Das ist vernünftig. Ich schreibe mit und unterzeichne jede Seite des Prüfprotokolls. Falls jemand später verlangt, dass wir einzelne Schritte wiederholen, möchte ich nicht raten müssen.
 > 합리적이네요. 저는 기록하면서 검토 기록부 매 쪽에 서명할게요. 나중에 누가 몇 단계를 재현하라고 하면 추측하지 않으려고요.
 
+**HANNA:** Danke. Wenn du bei einem Schritt Zweifel hast, sag es bitte sofort, dann halten wir an, bevor wir weitermachen.
+> 고마워. 어느 단계에서든 의심이 들면 바로 말해 줘, 계속하기 전에 멈출게.
+
+**JUDITH:** Das mache ich. Ich lege lieber eine Pause ein, als später eine Lücke erklären zu müssen.
+> 그럴게요. 나중에 빈틈을 설명해야 하느니 차라리 지금 쉬는 편이 나아요.
+
 **INES:** Eine praktische Frage noch: Wer führt das Protokoll als Hauptverantwortlicher? Es sollte eine Person sein, die jeden Beweis selbst gesehen hat.
 > 실무적인 질문 하나 더요. 누가 주 책임자로 기록을 맡나요? 모든 증거를 직접 본 사람이어야 해요.
 
@@ -93,6 +99,12 @@
 **JUDITH:** Das nennt man Berufskrankheit. Kein Gericht fragt, wie gut die Wurst war, aber jedes Gericht fragt, wer wann bezahlt hat.
 > 직업병이라고 하지. 법원은 소시지가 얼마나 맛있었는지는 묻지 않지만, 누가 언제 지불했는지는 항상 물어.
 
+**HANNA:** Stimmt. Dann essen wir schnell auf, damit wir wieder im Raum sind, bevor Konrad auftaucht.
+> 맞아. 그럼 빨리 먹고 콘라트가 오기 전에 다시 방으로 돌아가자.
+
+**JUDITH:** Einverstanden, aber die Wurst esse ich in Ruhe. Die Beweise laufen uns nicht weg.
+> 좋아요, 하지만 소시지는 천천히 먹을 거예요. 증거가 도망가진 않으니까요.
+
 ## Szene 3 — Berlin, Besprechungsraum · 새벽 세 시 오십 분, 금융 자료 점검
 
 **KONRAD:** Entschuldigt, dass ich so spät dazukomme. Ich habe mit dem Ministerium telefoniert, und die Gespräche waren, sagen wir, nicht sehr ermutigend. Wo steht ihr bei den Finanzdaten?
@@ -106,6 +118,12 @@
 
 **HANNA:** Ein Beschluss. Er liegt im Original vor, mit Aktenzeichen und Datum, und die Herausgabe wurde durch zwei Mitarbeiter der Bank gegengezeichnet.
 > 결정문이 있었어. 사건 번호와 날짜가 있는 원본이 있고, 은행 직원 두 명이 연서해 제출했어.
+
+**JUDITH:** Dann möchte ich das Original später selbst sehen. Stimmen Aktenzeichen und Datum darauf mit dem Bankprotokoll überein?
+> 그럼 나중에 원본을 직접 보고 싶어요. 거기 적힌 사건 번호와 날짜가 은행 기록과 일치하나요?
+
+**HANNA:** Ja, das habe ich vorhin schon verglichen, beide Angaben stimmen überein.
+> 네, 좀 전에 이미 대조했는데 두 정보가 일치해요.
 
 **YUSUF:** Hallo zusammen, ich bin per Video zugeschaltet. Ich habe die Dateien aus der Bank hier und kann euch die Prüfsummen vorlesen. Sie stimmen mit den Werten überein, die beim Eingang notiert wurden.
 > 안녕하세요, 화상으로 접속했어요. 은행에서 온 파일이 여기 있고 해시값을 읽어 드릴 수 있어요. 수신 시 기록된 값과 일치합니다.
@@ -168,6 +186,12 @@
 
 **INES:** Ja, mit Unterschrift und Stempel der Gutachterin, dazu die Vergleichsproben, die sie selbst entnommen hat. Das Gutachten nennt außerdem die Messmethode und die Fehlerquote, was bei Gericht Ihre Argumente stärkt.
 > 네, 감정인의 서명과 직인이 있고, 본인이 직접 채취한 비교 시료도 있어요. 감정서에는 측정 방법과 오차율도 적혀 있어서 법정에서 논거를 강화해 줄 거예요.
+
+**HANNA:** Gibt es eine Kopie des Gutachtens, die wir zum Arbeiten nutzen können, damit das Original nicht ständig angefasst wird?
+> 감정서 사본이 있어서 우리가 작업용으로 쓸 수 있을까요? 원본을 계속 만지지 않도록요.
+
+**INES:** Ja, ich fertige eine beglaubigte Kopie an. Das Original bleibt im Umschlag, versiegelt und mit der Zugriffsliste.
+> 네, 인증 사본을 만들게요. 원본은 봉투에 봉인된 채 열람 목록과 함께 그대로 둬요.
 
 **JUDITH:** Dann ist Gruppe zwei vollständig. Mit Berichtigungsvermerk, Standortdaten und Gutachten steht die Kette bei den Quittungen, und ich sehe keine offene Stelle mehr.
 > 그럼 그룹 2가 완성됐어요. 정정 기록, 위치 자료, 감정서가 있으니 영수증 사슬이 서 있고, 더는 열린 곳이 안 보여요.

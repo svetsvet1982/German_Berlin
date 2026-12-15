@@ -42,6 +42,12 @@
 **HANNA:** Ich habe sie schon gefragt. Sie sagt, sie nimmt sich heute frei, es ist ein Gleitzeittag, und sie hat sowieso zu viele Überstunden angesammelt.
 > 이미 물어봤어. 그녀는 오늘 쉬겠대, 유연근무일이고 어차피 초과 근무가 너무 많이 쌓였다고.
 
+**YUSUF:** Weiß sie, worum es geht, oder weiß sie nur, dass es um Zahlen geht?
+> 그녀는 무슨 일인지 알고 있어, 아니면 숫자 문제라는 것만 알고 있어?
+
+**HANNA:** Sie weiß, dass es um die vierzehn Zahlungen geht, mehr nicht. Alles Weitere erfährt sie erst, wenn Wolter es selbst sagt.
+> 열네 건의 지급에 관한 일이라는 것만 알아, 그 이상은 몰라. 나머지는 볼터가 직접 말할 때 알게 될 거야.
+
 **YUSUF:** Dann nimm bitte alles mit, was du für eine saubere Dokumentation brauchst, ein Notizbuch, einen Stift und das Gerät mit der Kamera. Aber keine Aufnahme, wenn er es nicht erlaubt.
 > 그럼 깔끔한 기록에 필요한 건 다 가져가, 노트와 펜, 그리고 카메라가 달린 기기. 하지만 그가 허락하지 않으면 녹음은 하지 마.
 
@@ -180,6 +186,12 @@
 **EMIL:** Es ist dieselbe Papierhandlung und derselbe Faden, denn dort kauft jeder in unserem Kreis sein Material. Das ist kein Zeichen von Verschwörung, sondern von Gewohnheit, die ältere Herren pflegen.
 > 같은 문구점에 같은 끈입니다, 우리 모임의 사람들은 모두 거기서 재료를 사니까요. 음모의 징후가 아니라 나이 든 신사들이 지키는 습관일 뿐입니다.
 
+**HANNA:** Ich möchte trotzdem festhalten, dass wir die Mappe nur ansehen und nichts mitnehmen. Das Protokoll muss es später genau so wiedergeben.
+> 그래도 우리가 이 서류철을 보기만 하고 아무것도 가져가지 않는다는 점은 남겨 두고 싶어요. 기록에도 나중에 정확히 그렇게 적혀야 하니까요.
+
+**ELIF:** Ich schreibe es nach dem Gespräch mit Uhrzeit auf. Eine Mappe, die nie aus der Hand gegeben wurde, ist vor Gericht viel wert.
+> 대화가 끝나면 시간과 함께 적어 둘게. 한 번도 손에서 떠나지 않은 서류철은 법정에서 가치가 커.
+
 **HANNA:** Dann fangen wir an. Wie sind die Einträge aufgebaut, und nach welcher Logik sind sie sortiert?
 > 그럼 시작합시다. 항목은 어떻게 구성되어 있고 어떤 논리로 정렬되어 있습니까?
 
@@ -226,6 +238,12 @@
 
 **ELIF:** Mündliche Bestätigung genügt vor Gericht nicht, aber sie hilft mir, die Lücke in der Kette zu schließen, bis wir einen Beleg haben. Ich notiere sie mit der Uhrzeit.
 > 구두 확인은 법정에서 충분하지 않지만 증빙이 생길 때까지 연쇄의 공백을 메우는 데 도움이 돼요. 시각과 함께 적어 둘게요.
+
+**EMIL:** Sie gehen richtig vor, Frau Tanrıverdi. In meinem alten Beruf hieß es, eine Lücke, die man ehrlich benennt, ist weniger gefährlich als eine, die man verschweigt.
+> 바르게 처리하시는군요, 탄르베르디 씨. 제 옛 직업에서는 정직하게 밝힌 공백이 감춘 공백보다 덜 위험하다고들 했습니다.
+
+**HANNA:** Dann benennen wir sie im Protokoll und vermerken, dass sie später durch einen Beleg geschlossen wird.
+> 그럼 기록에 그 공백을 명시하고, 나중에 증빙으로 메운다고 적어 두죠.
 
 ## Szene 6 — Am Tisch · 같은 사무실, 장부 대사 마무리, 오후 1시
 
@@ -296,6 +314,12 @@
 
 **ELIF:** Das tue ich, mit Datum, Uhrzeit und Unterschrift. Ich bin Prüferin, schon vergessen? Ein Protokoll zu schreiben ist für mich so natürlich wie Atmen.
 > 그렇게 할게, 날짜와 시간과 서명을 붙여서. 난 감사관이야, 잊었어? 기록을 쓰는 건 나한테 숨 쉬는 것만큼 자연스러워.
+
+**HANNA:** Schreib auch auf, dass Wolter keine Aufnahme erlaubt hat. Ein Richter soll sehen, dass wir seine Bedingung nicht umgangen haben.
+> 볼터가 녹음을 허락하지 않았다는 것도 적어 줘. 판사가 우리가 그의 조건을 피해 가지 않았다는 걸 알 수 있게.
+
+**ELIF:** Das kommt gleich an den Anfang des Protokolls. Wer sich an die Spielregeln hält, dem glaubt man auch die Zahlen.
+> 그건 기록 맨 앞에 넣을게. 규칙을 지킨 사람의 숫자는 믿어 주니까.
 
 **HANNA:** Danke. Ich rufe Yusuf an und gebe ihm das Codewort, dass alles gut gegangen ist. Das Wort heißt in diesem Fall nicht Zucker, sondern Tee.
 > 고마워. 유수프에게 전화해서 모든 게 잘됐다는 암호 단어를 알려 줄게. 이 경우 그 단어는 설탕이 아니라 차야.
@@ -375,6 +399,12 @@
 
 **CEM:** Mittelgroß, schlank, dunkle Jacke, vielleicht vierzig. Er trug eine rote Mütze, die nicht zu den anderen Sachen passte. Ich glaube, er wollte, dass man ihn sieht, damit wir verunsichert werden.
 > 중간 키에 마른 체형, 어두운 재킷, 마흔쯤 됐어요. 다른 옷과 어울리지 않는 빨간 모자를 썼어요. 우리를 불안하게 만들려고 일부러 보이게 한 것 같아요.
+
+**ELIF:** Hast du ihn schon einmal gesehen, vielleicht vor deinem Haus oder bei der Behörde?
+> 전에 그 사람을 본 적 있어? 네 집 앞이나 관청에서라도.
+
+**CEM:** Nein, nie. Aber seine Schuhe waren teuer und passten nicht zu der Gegend, deshalb ist er mir überhaupt erst aufgefallen.
+> 아니, 한 번도. 하지만 신발이 비싸 보였고 이 동네와 어울리지 않아서 눈에 띄었어.
 
 **HANNA:** Das ist eine Taktik, die man Einschüchterung durch Sichtbarkeit nennt. Man will nicht verbergen, dass man da ist, man will zeigen, dass man weiß, wo wir sind.
 > 가시성을 이용한 위협이라고 부르는 전술이에요. 거기 있다는 걸 숨기려는 게 아니라 우리가 어디 있는지 안다는 걸 보여 주려는 거죠.

@@ -31,6 +31,12 @@
 **REZEPTION:** Ja, wenn Sie uns bis zehn Uhr am Vorabend Bescheid geben. Frühstück ist übrigens im Preis inbegriffen.
 > 네, 전날 밤 열 시까지 알려 주시면 됩니다. 참고로 아침 식사는 가격에 포함되어 있어요.
 
+**HANNA:** Gut, dann sage ich Ihnen am Vorabend rechtzeitig Bescheid. Bis wann gibt es morgen früh das Frühstück?
+> 좋아요, 그럼 전날 저녁에 미리 알려 드릴게요. 내일 아침 식사는 몇 시까지인가요?
+
+**REZEPTION:** Das Frühstück wird bis zehn Uhr serviert, im Raum neben der Rezeption. Sie müssen sich nirgends anmelden, es reicht, wenn Sie Ihre Zimmernummer nennen.
+> 아침 식사는 열 시까지이고 프런트 옆 방에서 제공해요. 따로 신청할 필요 없이 방 번호만 말씀하시면 돼요.
+
 **HANNA:** Gut. Ich würde dann meine Rechnung für die erste Nacht begleichen und das neue Zimmer buchen. Brauchen Sie meinen Pass?
 > 좋아요. 그럼 첫날 숙박비를 정산하고 새 방을 예약하겠습니다. 여권이 필요한가요?
 
@@ -87,6 +93,12 @@
 **YUSUF:** Siehst du, die beste Lüge ist eine, die du schon einmal erlebt hast. Aber lüg sie nicht zu fein aus, sonst klingt sie nach Drehbuch.
 > 거 봐, 최고의 거짓말은 이미 한 번 겪어 본 거지. 하지만 너무 정교하게 꾸미진 마, 대본처럼 들리니까.
 
+**HANNA:** Dann beschreibe ich nur, was ich wirklich gesehen habe: den Lesesaal, die Karteikästen, den Geruch von altem Papier. Mehr braucht es nicht.
+> 그럼 내가 실제로 본 것만 묘사할게, 열람실이랑 카드 상자, 오래된 종이 냄새. 그 이상은 필요 없어.
+
+**YUSUF:** Genau. Details, die man selbst gesehen hat, vergisst man nicht, und sie klingen nie nach Drehbuch.
+> 맞아. 직접 본 세부는 잊히지 않고, 대본처럼 들리지도 않아.
+
 **HANNA:** Und wenn sie das Thema wechselt und nach meiner Familie fragt?
 > 그분이 화제를 바꿔서 우리 가족을 물으면?
 
@@ -112,6 +124,12 @@
 
 **APOTHEKERIN:** Dann würde ich Ihnen Lutschtabletten gegen die Halsschmerzen geben und ein Nasenspray. Das Spray bitte nicht länger als sieben Tage benutzen.
 > 그럼 목 통증에는 빨아 먹는 알약을, 코에는 비강 스프레이를 드리겠어요. 스프레이는 칠 일 넘게 쓰지 마세요.
+
+**HANNA:** Sieben Tage, das merke ich mir. Macht das Spray müde? Ich möchte morgen früh einen klaren Kopf haben.
+> 칠 일이요, 기억해 둘게요. 스프레이는 졸리게 하나요? 내일 아침에 머리가 맑았으면 해서요.
+
+**APOTHEKERIN:** Nein, das Spray macht nicht müde. Müde würden Sie nur von Tabletten mit einem Antihistaminikum, und die habe ich Ihnen nicht eingepackt.
+> 아니요, 스프레이는 졸리지 않아요. 항히스타민제가 든 알약이 졸리게 하는데, 그건 넣어 드리지 않았어요.
 
 **HANNA:** Wie oft darf ich die Tabletten nehmen?
 > 알약은 얼마나 자주 먹어도 되나요?
@@ -289,6 +307,12 @@
 **WRONSKA:** »Zum Zweck der konservatorischen Sicherung und der koordinierten Digitalisierung.« Das klang vernünftig, denn unser Keller hatte Feuchtigkeitsschäden.
 > '보존 처리와 일괄 디지털화를 위해서'였어요. 이치에 맞게 들렸죠, 저희 지하에 습기 피해가 있었으니까요.
 
+**HANNA:** Das klingt tatsächlich vernünftig. Ein feuchter Keller ist für Papier eine echte Gefahr.
+> 실제로 합리적으로 들리네요. 습한 지하실은 종이에 진짜 위험이니까요.
+
+**WRONSKA:** Eben, deshalb habe ich damals zugestimmt, ohne lange zu zögern. Heute weiß ich, dass ich genauer hätte nachfragen sollen.
+> 그래서 저도 그때 오래 망설이지 않고 동의했어요. 지금은 더 자세히 물었어야 했다는 걸 알지요.
+
 **HANNA:** Und die Digitalisierung hat stattgefunden?
 > 그리고 디지털화는 실제로 이루어졌나요?
 
@@ -385,6 +409,12 @@
 
 **YUSUF:** Mache ich. Ich schreibe dir die Ergebnisse, bevor du reingehst. Noch etwas: Wie fühlst du dich?
 > 알았어. 들어가기 전에 결과를 보내 줄게. 그리고 하나 더, 기분은 어때?
+
+**HANNA:** Danke. Schick sie mir bitte als kurze Notiz, ich lese sie auf dem Weg in die Mokotowska-Straße.
+> 고마워. 짧은 메모로 보내 줘, 모코토프스카 거리로 가는 길에 읽을게.
+
+**YUSUF:** Drei Zeilen, nicht mehr. Du sollst nicht mit dem Handy in der Hand in sein Büro laufen.
+> 세 줄만 보낼게. 휴대폰을 손에 들고 그 사람 사무실로 걸어 들어가면 안 되니까.
 
 **HANNA:** Wie jemand, der gleich mit dem Mann spricht, der vielleicht die Namen von Tausenden Menschen versteckt hat. Also müde und wach zugleich.
 > 어쩌면 수천 명의 이름을 숨겨 둔 사람과 곧 이야기할 사람 같아. 그러니까 피곤한데 동시에 깨어 있어.

@@ -58,6 +58,12 @@
 **YUSUF:** Ein Bote, der Papier bringt, und ein Mann, der unterschreibt, ohne zu lesen. Das ist die klassische Konstruktion, bei der niemand etwas gewusst haben will.
 > 서류를 가져오는 배달원과, 읽지도 않고 서명하는 사람이라. 아무도 몰랐다고 주장할 수 있는 전형적인 구조네.
 
+**HANNA:** Murat Kaya wirkte auf mich nicht wie ein Täter, eher wie jemand, der Angst hat, etwas falsch zu verstehen. Ich glaube, er wollte reden, aber er traute sich nicht.
+> 무랏 카야는 가해자라기보다 뭔가를 잘못 이해할까 봐 두려워하는 사람처럼 보였어. 말하고 싶었지만 용기를 내지 못한 것 같아.
+
+**YUSUF:** Dann gib ihm Zeit. Ein verängstigter Zeuge, den man drängt, widerruft am Ende alles, und dann haben wir gar nichts.
+> 그럼 그에게 시간을 줘. 재촉당한 겁먹은 증인은 결국 전부 철회하고, 그러면 우리에겐 아무것도 남지 않아.
+
 **HANNA:** Und genau deshalb ist es so wichtig, dass unsere Verbindung nicht abgehört wird. Ich schalte das Telefon jetzt aus und hole die Ersatzausrüstung.
 > 그래서 우리 연락이 도청되지 않는 게 그렇게 중요한 거야. 지금 휴대전화를 끄고 예비 장비를 꺼낼게.
 
@@ -169,6 +175,12 @@
 **CEM:** Ehrlich gesagt nicht ganz. Mein Bruder hat zwei Fahrzeuge, die Lizenz ist alles, was er hat. Ich habe Angst, dass es Probleme gibt, wenn ich nicht mitspiele.
 > 솔직히 말하면 완전히는 아니에요. 형은 차가 두 대 있는데 면허가 형이 가진 전부예요. 제가 협조하지 않으면 문제가 생길까 봐 겁나요.
 
+**HANNA:** Hast du deinem Bruder schon von den Anrufen erzählt?
+> 형제분께는 이 전화들에 대해 이미 말했어?
+
+**CEM:** Noch nicht. Ich wollte ihn nicht beunruhigen, bevor ich weiß, was die Leute wirklich von uns wollen.
+> 아직. 그 사람들이 우리에게 진짜로 뭘 원하는지 알기 전에 형을 불안하게 하고 싶지 않았어.
+
 **HANNA:** Ich zwinge dich zu nichts, und ich möchte nicht, dass du wegen mir in Schwierigkeiten gerätst. Wenn du aussteigen willst, bezahle ich dir die Woche voll, und niemand erfährt, dass du mir geholfen hast.
 > 나는 당신에게 아무것도 강요하지 않아요, 나 때문에 곤란해지는 것도 원치 않고요. 그만두고 싶으면 이번 주 보수를 전부 주겠고, 누구도 당신이 나를 도왔다는 걸 모를 거예요.
 
@@ -272,6 +284,12 @@
 **ELIF:** Meine Kopie bleibt in einem Schließfach am Bahnhof, nicht zu Hause und nicht im Büro. Den Schlüssel trage ich um den Hals.
 > 내 사본은 집이나 사무실이 아니라 역의 보관함에 둘게. 열쇠는 목에 걸고 다녀.
 
+**HANNA:** Weiß außer dir jemand, wo das Schließfach ist?
+> 너 말고 그 사물함이 어디 있는지 아는 사람이 있어?
+
+**ELIF:** Niemand, und so soll es bleiben. Ich habe es keinem erzählt, nicht einmal Murat, denn was er nicht weiß, kann man ihm nicht abpressen.
+> 아무도 몰라, 그리고 그대로 둘 거야. 아무에게도 말하지 않았어, 무랏에게도. 그가 모르는 건 그에게서 강요해 얻어낼 수 없으니까.
+
 **HANNA:** Klug gemacht. Und noch etwas, ich habe die Gerätesicherheit verschärft, und auch du solltest nicht mehr normal telefonieren. Wir müssen heute noch einen anderen Weg für unsere Nachrichten einrichten.
 > 현명하네. 그리고 하나 더, 나는 기기 보안을 강화했고 너도 이제는 평소처럼 전화하면 안 돼. 오늘 안에 우리 메시지를 위한 다른 경로를 만들어야 해.
 
@@ -300,6 +318,12 @@
 
 **ELIF:** Beeindruckend, das ist wie bei uns, wenn wir zwei Kontoauszüge Zeile für Zeile abgleichen. Der Unterschied ist, dass hier niemand lügen kann, ohne dass die Zahl abweicht.
 > 인상적이야, 우리가 계좌 내역 두 장을 한 줄씩 대조하는 것과 같네. 차이는 여기서는 숫자가 어긋나지 않고는 아무도 거짓말을 할 수 없다는 거야.
+
+**HANNA:** Wenn sich irgendwann eine Ziffer unterscheidet, brichst du das Gespräch sofort ab und schreibst nichts mehr, bis wir uns gesehen haben.
+> 언젠가 숫자 하나라도 다르면 즉시 대화를 중단하고, 우리가 만날 때까지 아무것도 쓰지 마.
+
+**ELIF:** Verstanden. Eine Abweichung ist wie eine falsche Summe in der Bilanz: Man sucht nicht herum, sondern fängt von vorn an.
+> 알겠어. 차이는 대차대조표의 틀린 합계와 같아. 이리저리 찾지 않고 처음부터 다시 시작하는 거지.
 
 **HANNA:** Genau. Und jetzt die Regeln: Nachrichten löschen sich nach einer Stunde selbst, keine Klarnamen, keine Orte, nur Codewörter. Wenn wir uns treffen wollen, schreiben wir »Tee« und eine Zahl für die Uhrzeit.
 > 맞아. 이제 규칙이야, 메시지는 한 시간 뒤에 저절로 삭제되고, 실명도 장소도 쓰지 않고 암호 단어만 써. 만나고 싶으면 "차"와 시간을 뜻하는 숫자를 보내자.
@@ -364,6 +388,12 @@
 
 **CEM:** Er hat gefragt, ob du heute mit einer Frau gesprochen hast, die im Amt arbeitet. Ich habe gesagt, ich fahre dich nur durch die Stadt und weiß nichts von deinen Treffen.
 > 오늘 관청에서 일하는 어떤 여자와 이야기했느냐고 물었어요. 저는 당신을 시내로 모시기만 할 뿐 만남에 대해서는 모른다고 말했어요.
+
+**HANNA:** Hatte er einen besonderen Akzent, oder klang er wie jemand von hier?
+> 특별한 억양이 있었어, 아니면 이 지역 사람처럼 들렸어?
+
+**CEM:** Wie jemand aus Ankara, aber er sprach sehr ruhig und gleichmäßig, wie einer, der solche Gespräche schon oft geführt hat. Das hat mir fast mehr Angst gemacht als die Drohung.
+> 앙카라 사람처럼 들렸는데, 아주 차분하고 일정하게 말했어. 이런 통화를 이미 여러 번 해 본 사람처럼. 그게 협박보다 오히려 더 무서웠어.
 
 **HANNA:** Danke, das war genau die richtige Antwort. Ich glaube, wir müssen sehr vorsichtig sein, deshalb bitte ich dich um etwas, was ich nicht gern verlange.
 > 고마워요, 정확히 맞는 대답이었어요. 우리가 아주 조심해야 한다고 생각해서, 하기 싫은 부탁을 하나 해야겠어요.

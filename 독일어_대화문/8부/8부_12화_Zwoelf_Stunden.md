@@ -28,6 +28,12 @@
 **REUTER:** Es wird auch ein Arbeitstag. Ich habe drei Dinge vorbereitet: ein Telefonat mit Ihrer Familie, eine Schaltung zu Frau Maier aus dem Justizministerium und einen Gesprächstermin mit der Staatsanwaltschaft am Nachmittag.
 > 근무일이 될 겁니다. 세 가지를 준비했어요. 가족과의 통화, 법무부 Maier 씨와의 연결, 오후에 검찰과의 면담입니다.
 
+**HANNA:** Und wann findet das Telefonat mit meiner Familie statt? Ich möchte mich innerlich darauf vorbereiten.
+> 가족과의 통화는 언제 하나요? 마음의 준비를 해 두고 싶어서요.
+
+**REUTER:** Gegen elf Uhr. Die Anstaltsleitung hat fünfzehn Minuten bewilligt, und ein Beamter muss dabei anwesend sein.
+> 열한 시쯤입니다. 시설 측이 십오 분을 허가했고, 교도관 한 명이 입회해야 합니다.
+
 **HANNA:** Das ist mehr, als ich von einem Besuch erwartet habe. Haben Sie in Berlin eine Auskunft erhalten, was den Satz betrifft, man kenne mich nicht?
 > 방문으로 기대했던 것보다 많네요. 저를 모른다는 말에 대해 베를린에서 답을 받으셨나요?
 
@@ -78,6 +84,12 @@
 **RENATE:** Gestern Linsensuppe, so wie du sie als Kind gemocht hast. Ich habe zu viel gemacht, wie immer, und die Nachbarin hat den Rest bekommen.
 > 어제 렌즈콩 수프를 했단다, 네가 어릴 때 좋아하던 걸로. 늘 그렇듯 너무 많이 해서 나머지는 이웃에게 줬어.
 
+**HANNA:** Mit einem Schuss Essig, wie früher? Allein der Gedanke daran wärmt mich schon ein bisschen.
+> 예전처럼 식초를 한 방울 넣어서요? 생각만 해도 조금 따뜻해져요.
+
+**RENATE:** Natürlich mit Essig, sonst schmeckt sie nach nichts. Ich koche dir wieder eine, sobald du zu Hause bist.
+> 물론 식초를 넣었지, 안 그러면 아무 맛도 안 나잖아. 네가 집에 오면 또 끓여 줄게.
+
 **HANNA:** Das klingt nach Zuhause. Mama, ich muss dir noch etwas sagen, und ich bitte dich, nicht aufzulegen, bevor ich fertig bin.
 > 집 같은 소리네요. 엄마, 말씀드릴 게 하나 더 있는데, 제가 끝낼 때까지 끊지 말아 주세요.
 
@@ -118,6 +130,12 @@
 
 **RENATE:** Ich glaube ja. Es müsste im alten Schuhkarton liegen, mit den Briefen. Ich lese dir morgen vor, was auf der Rückseite steht, wenn du es wünschst.
 > 있을 거야. 편지들이랑 낡은 신발 상자에 있을 게다. 원한다면 내일 뒷면에 적힌 걸 읽어 줄게.
+
+**HANNA:** Schau bitte auch nach, ob ein Name oder eine Adresse daraufsteht. Aber nur, wenn du dazu bereit bist.
+> 이름이나 주소가 적혀 있는지도 봐 주세요. 엄마가 마음의 준비가 됐을 때만요.
+
+**RENATE:** Ich stelle den Karton heute Abend auf den Küchentisch und eine Tasse Tee daneben. Dann sehen wir weiter.
+> 오늘 저녁에 상자를 부엌 식탁에 올려 두고 옆에 차 한 잔을 놓을게. 그러고 나서 보자꾸나.
 
 **HANNA:** Das wäre gut. Aber ich will dir nichts aufbürden, was du nicht tragen kannst. Du hast schon mit dem Namen Vollmer dein ganzes Leben verbracht.
 > 좋겠어요. 하지만 엄마가 감당할 수 없는 걸 지우고 싶지는 않아요. 엄마는 이미 평생 Vollmer라는 이름과 함께 살아오셨잖아요.
@@ -165,6 +183,12 @@
 
 **JUDITH:** Genau, und das ist Punkt drei. Die Genehmigung wurde im Haus erteilt und liegt in einer Akte, die ich nicht einsehen kann. Wer sie dem litauischen Gericht vorlegen könnte, ist nur der Dienst selbst.
 > 맞아, 그게 셋째 점이야. 승인은 기관 안에서 내려졌고 내가 열람할 수 없는 기록에 있어. 리투아니아 법원에 제출할 수 있는 건 기관 자신뿐이야.
+
+**HANNA:** Kannst du die Akte offiziell anfordern, damit wenigstens ein Aktenzeichen für die Anforderung existiert?
+> 그 서류철을 공식적으로 요청해 줄 수 있어? 적어도 요청에 대한 사건번호는 남도록.
+
+**JUDITH:** Die Anforderung habe ich schon gestellt, sie liegt jetzt bei der Abteilungsleitung. Eine Antwort kommt erfahrungsgemäß nicht an einem einzigen Tag.
+> 요청은 이미 넣었고 지금 부서장에게 가 있어. 경험상 답은 하루 만에 오지 않아.
 
 **HANNA:** Und der Dienst behauptet, mich nicht zu kennen. Das ist ein hübscher Zirkelschluss, wenn auch kein sehr angenehmer.
 > 그런데 기관은 나를 모른다고 주장하고 있어. 꽤 예쁜 순환논증이지만 그다지 즐겁진 않네.
@@ -346,6 +370,12 @@
 
 **REUTER:** Richtig, und Sie nutzen weder Ihr Handy noch Ihre Bankkarte. Wir geben Ihnen ein Prepaid-Gerät, dessen Nummer nur zwei Personen kennen: Ihre Anwältin und ich.
 > 맞습니다. 휴대전화와 은행 카드도 쓰지 않아요. 선불 기기를 드릴 건데, 번호는 두 사람만 압니다. 변호사와 저입니다.
+
+**HANNA:** Und wenn ich das Gerät verliere oder es mir abgenommen wird? Dann hängt mein ganzer Rückweg daran.
+> 그 기기를 잃어버리거나 빼앗기면요? 제 귀로 전체가 거기에 달려 있는데요.
+
+**REUTER:** Dann melden Sie sich sofort über Ihre Anwältin bei mir, und ich lasse die Nummer sperren. Ein verlorenes Gerät ist ärgerlich, ein bekanntes Gerät wäre gefährlich.
+> 그러면 변호인을 통해 즉시 제게 알리세요, 번호를 차단하겠습니다. 잃어버린 기기는 번거로울 뿐이지만, 노출된 기기는 위험합니다.
 
 **HANNA:** Und die Regel für das Treffen mit Dritten?
 > 제3자와 만날 때의 규칙은요?

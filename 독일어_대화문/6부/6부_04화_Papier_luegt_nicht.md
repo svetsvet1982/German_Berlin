@@ -79,6 +79,12 @@
 **APOTHEKERIN:** Eine Tablette mit fünfhundert Milligramm bis zu viermal täglich, mit mindestens vier Stunden Abstand. Wenn die Beschwerden länger als drei Tage anhalten, sollten Sie bitte zum Arzt gehen.
 > 500밀리그램짜리 한 알을 하루 최대 네 번, 최소 네 시간 간격으로 드세요. 증상이 사흘 넘게 계속되면 병원에 가 보셔야 해요.
 
+**HANNA:** Darf ich die Tablette auch mit Kaffee nehmen, oder ist das ungünstig?
+> 커피와 함께 먹어도 되나요, 아니면 좋지 않나요?
+
+**APOTHEKERIN:** Kaffee schadet nicht, aber mit einem großen Glas Wasser wirkt sie besser. Und bitte nicht zusammen mit Alkohol einnehmen.
+> 커피는 해가 되지 않지만, 물을 큰 잔으로 한 잔 곁들이면 더 잘 들어요. 그리고 술과 함께는 드시지 마세요.
+
 **HANNA:** Das ist gut zu wissen. Haben Sie die Packung auch mit zwanzig Tabletten, ich bin nur ein paar Tage in München?
 > 알아 두면 좋겠네요. 20알짜리 포장도 있나요? 뮌헨에는 며칠만 있거든요.
 
@@ -108,6 +114,12 @@
 **FOTOGRAF:** Das ist sauber gedacht. Ich arbeite sonst nur mit Produktfotos, aber die Technik ist dieselbe: zwei Lampen im Winkel von fünfundvierzig Grad, damit es keine Spiegelungen gibt.
 > 꼼꼼하게 생각하셨네요. 저는 평소에 제품 사진만 찍지만 기술은 같아요. 반사가 생기지 않게 램프 두 개를 45도 각도로 놓죠.
 
+**HANNA:** Die Dateien sollten außerdem unkomprimiert gespeichert werden, damit keine Details verloren gehen.
+> 파일도 세부 정보가 사라지지 않도록 압축하지 않고 저장했으면 해요.
+
+**FOTOGRAF:** Ich nehme Rohdaten und TIFF, das ist bei Reproarbeiten Standard. Eine starke Kompression würde gerade die feinen Rasterpunkte verschlucken.
+> RAW와 TIFF로 찍을게요, 복제 촬영에서는 그게 표준이에요. 압축이 심하면 바로 그 미세한 망점들이 사라져 버리거든요.
+
 **NADINE:** Mein Informant kommt in zehn Minuten und bringt einen Ausdruck seines Handyfotos mit. Das Blatt selbst, sagt er, habe er nie in der Hand gehabt.
 > 정보원이 10분 뒤에 와서 자기 휴대폰 사진을 인쇄한 것을 가져올 거야. 그 사람 말로는 종이 자체는 손에 쥐어 본 적이 없대.
 
@@ -127,6 +139,12 @@
 
 **INES:** Dann fotografiert zuerst das ganze Blatt mit mindestens zwei Zentimetern Rand, damit wir die Ränder und die Lochung sehen. Danach macht ihr Detailaufnahmen von Stempel, Nummer und Schriftbild.
 > 그럼 먼저 가장자리와 천공 자국이 보이게 최소 2센티미터 여백을 두고 종이 전체를 찍어. 그다음에 도장, 번호, 글자체를 세부 촬영해.
+
+**HANNA:** Müssen wir an der Kamera noch etwas Bestimmtes einstellen?
+> 카메라에서 따로 설정해야 할 게 있나요?
+
+**INES:** Schaltet den Blitz aus und fotografiert mit fester Blende, damit die Schärfe über das ganze Blatt gleich bleibt. Und schärft nachträglich bitte nichts nach, sonst verändert ihr das Schriftbild.
+> 플래시는 끄고 조리개는 고정해서 찍어요, 그래야 선명도가 종이 전체에서 같아요. 그리고 나중에 선명하게 보정하지는 마요, 그러면 글자 모양이 달라져요.
 
 **FOTOGRAF:** Soll ich das Streiflicht benutzen? Dabei sieht man Falten und Pressspuren viel besser.
 > 사광을 써 볼까요? 접힌 자국과 눌린 흔적이 훨씬 잘 보이거든요.
@@ -242,6 +260,12 @@
 **KELLNERIN:** Ja, wir haben eine Kürbissuppe mit Kernöl, die ist ohne Fleisch und ohne Fisch. Ein Stück Brot dazu bringe ich Ihnen gern mit.
 > 네, 호박 수프에 호박씨 기름을 곁들인 게 있고 고기도 생선도 안 들어가요. 빵 한 조각도 같이 가져다 드릴게요.
 
+**YUSUF:** Ist die Suppe scharf gewürzt? Chili vertrage ich nämlich nicht besonders gut.
+> 수프는 맵게 양념했나요? 저는 고추를 잘 못 먹어서요.
+
+**KELLNERIN:** Nein, nur mit etwas Ingwer und Muskat. Wenn Sie möchten, bringe ich die Sahne extra, dann können Sie selbst entscheiden.
+> 아뇨, 생강과 육두구만 조금 들어가요. 원하시면 생크림은 따로 가져다 드릴게요, 직접 정하시면 돼요.
+
 **HANNA:** Für mich bitte die Leberkässemmel mit süßem Senf, die hat man mir empfohlen. Gibt es dazu auch einen kleinen Salat?
 > 저는 달콤한 머스터드를 곁들인 레버케제 빵으로 주세요, 추천을 받았어요. 작은 샐러드도 같이 나오나요?
 
@@ -276,6 +300,12 @@
 
 **HANNA:** Das ist die richtige Sorge. Ich würde vorschlagen, dass du die Namen Dritter nie veröffentlichst, solange der Beweiswert nicht geklärt ist, und dass wir deine Quelle gemeinsam schützen.
 > 맞는 걱정이야. 증거 가치가 밝혀지기 전에는 제3자의 이름을 절대 공개하지 말고, 네 취재원도 함께 보호하자고 제안하고 싶어.
+
+**NADINE:** Das sehe ich auch so. Ich habe in meinem Beruf gelernt, dass eine Richtigstellung nie so weit reicht wie die erste Meldung.
+> 저도 그렇게 생각해. 이 일을 하면서 정정 기사는 첫 보도만큼 멀리 퍼지지 않는다는 걸 배웠어.
+
+**HANNA:** Dann warten wir lieber einen Tag zu lang als einen Tag zu kurz. Ein Name, der einmal gedruckt ist, lässt sich nicht zurückholen.
+> 그럼 하루 너무 짧게 기다리느니 차라리 하루 너무 길게 기다리자. 한 번 인쇄된 이름은 되돌릴 수 없으니까.
 
 **NADINE:** Quellenschutz ist für mich ohnehin heilig. Aber was kriege ich dafür? Ich brauche irgendwann einen Satz, den ich zitieren darf.
 > 취재원 보호는 나한테 어차피 신성한 거야. 그런데 나는 그 대가로 뭘 얻지? 언젠가는 인용해도 되는 문장이 필요해.
@@ -355,6 +385,12 @@
 
 **HANNA:** Meine Mutter hat dort eine Nummer, und diese hier liegt nur wenige Ziffern daneben. Das kann doch kein Zufall sein.
 > 어머니의 번호가 거기 있고, 이건 몇 자리 차이밖에 안 나. 우연일 리가 없잖아.
+
+**INES:** Ich sehe, dass dich das trifft. Möchtest du kurz Pause machen, bevor wir weiterreden?
+> 이게 너한테 충격이라는 게 보여. 이야기를 계속하기 전에 잠깐 쉴래?
+
+**HANNA:** Nein, es geht schon. Es ist besser, wenn ich weiterarbeite, als wenn ich auf die Wand starre.
+> 아니, 괜찮아. 벽만 쳐다보고 있는 것보다 계속 일하는 게 나아.
 
 **YUSUF:** Hanna, atme erst einmal durch. Nummern, die nebeneinanderliegen, heißen nur, dass die Blätter zur selben Zeit in dieselbe Registratur gingen, mehr nicht.
 > 한나, 우선 숨 좀 쉬어. 번호가 나란히 있다는 건 같은 시기에 같은 등록실로 들어갔다는 뜻일 뿐이야, 그 이상은 아니야.

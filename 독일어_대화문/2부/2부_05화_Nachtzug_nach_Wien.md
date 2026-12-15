@@ -37,6 +37,12 @@
 **BERATERIN:** Ich kann Ihnen ein Doppelabteil zur Alleinbenutzung anbieten. Das kostet sechsunddreißig Euro Aufpreis, dafür haben Sie das Abteil für sich, ein Waschbecken und ein Frühstück am Morgen. Oder einen Platz im Liegewagen, der ist günstiger, aber Sie teilen sich das Abteil mit drei anderen.
 > 단독 이용 2인실을 제안해 드릴 수 있어요. 추가 요금은 삼십육 유로이고, 대신 객실을 혼자 쓰시고 세면대와 아침 식사가 포함됩니다. 아니면 침대 간이칸 자리도 있는데 더 저렴하지만 다른 세 명과 객실을 나눠 쓰셔야 해요.
 
+**HANNA:** Das ist in Ordnung, ich bevorzuge es sowieso, ungestört zu sein. Ist im Preis auch die Reservierung für den Rückweg enthalten, oder muss ich die separat ändern lassen?
+> 괜찮아요, 어차피 방해받지 않는 편이 좋아요. 요금에 귀로 예약도 포함되나요, 아니면 따로 변경해야 하나요?
+
+**BERATERIN:** Die Rückfahrt ist davon nicht betroffen, sie bleibt unverändert bestehen. Ihr Aufpreis gilt nur für die Hinfahrt heute Abend.
+> 귀로는 영향이 없고 그대로 유지돼요. 추가 요금은 오늘 저녁 가는 편에만 적용됩니다.
+
 **HANNA:** Dann nehme ich das Doppelabteil zur Alleinbenutzung. Können Sie bitte den Aufpreis auf die Firmenkarte buchen? Ich brauche einen Beleg mit der Rechnungsnummer.
 > 그럼 단독 이용 2인실로 할게요. 추가 요금을 회사 카드로 결제해 주시겠어요? 청구 번호가 있는 영수증이 필요해요.
 
@@ -77,6 +83,12 @@
 
 **YUSUF:** Das bleibt an, als Tarnung. Offiziell bist du auf einer Fortbildung in Wien, und das passt zu deinem Kalender. Mach damit nur private, harmlose Dinge: Familie, Wetter, Zugverspätung. Nie ein Wort über Wien, Lindenhof oder Efraim, ist das klar?
 > 그건 켜 둬, 위장용으로. 공식적으로 너는 빈에서 연수 중이고 네 일정과도 맞아. 사적이고 무해한 용도로만 써. 가족, 날씨, 열차 지연. 빈이나 린덴호프, 에프라임 얘기는 단 한마디도 하지 마. 알겠지?
+
+**HANNA:** Heißt das, ich soll mit meiner Mutter ganz normal telefonieren, solange ich nichts Dienstliches sage?
+> 그러니까 업무 얘기만 안 하면 어머니와는 평소처럼 통화해도 된다는 거야?
+
+**YUSUF:** Genau. Ein Telefon, das plötzlich schweigt, fällt mehr auf als eines, das über Marmorkuchen redet. Nur Orte und Namen lässt du weg.
+> 맞아. 갑자기 조용해진 전화기가 대리석 케이크 얘기하는 전화기보다 더 눈에 띄거든. 장소와 이름만 빼면 돼.
 
 **HANNA:** Klar. Das ist die Regel, die wir letzte Woche aufgeschrieben haben. Was steht auf dem Blatt?
 > 알았어. 지난주에 적은 규칙이잖아. 종이에는 뭐가 적혀 있어?
@@ -160,6 +172,9 @@
 **HANNA:** Danke, dann gehe ich gleich nach der Abfahrt essen. Ist die Tür des Abteils von innen abschließbar?
 > 고마워요, 그럼 출발하자마자 먹으러 가겠습니다. 객실 문은 안에서 잠글 수 있나요?
 
+**ZUGBEGLEITER:** Dann empfehle ich Ihnen, nicht zu spät zu gehen. Das Gulasch ist abends beliebt, und manchmal ist um halb neun schon die erste Portion vergriffen.
+> 너무 늦지 않게 가시길 권해요. 저녁에는 굴라시가 인기가 많아서 가끔 8시 반이면 첫 분량이 다 나가요.
+
 **ZUGBEGLEITER:** Ja, mit dem Riegel oberhalb des Griffs. Wenn Sie schlafen, sollten Sie ihn immer vorlegen. Und Ihr Gepäck? Der kleine Koffer passt gut unter das Bett, den schweren Rucksack können Sie in das Ablagefach über der Tür legen.
 > 네, 손잡이 위의 빗장으로요. 주무실 때는 항상 걸어 두세요. 짐은요? 작은 여행 가방은 침대 아래에 잘 들어가고, 무거운 배낭은 문 위 선반에 두시면 됩니다.
 
@@ -176,6 +191,9 @@
 
 **REISENDE:** Aber gern, setzen Sie sich. Ich fahre alleine und freue mich über ein bisschen Gesellschaft. Ich habe gerade das Gulasch bestellt, es soll das Beste im ganzen Zug sein.
 > 그럼요, 앉으세요. 저는 혼자 가는데 말동무가 생겨서 좋네요. 방금 굴라시를 주문했어요. 이 열차에서 가장 맛있다고 하더라고요.
+
+**HANNA:** Das ist nett, dass Sie so offen sind. Auf Nachtzügen reden die Leute ja oft mehr als im Alltag, vielleicht, weil man sich nie wiedersieht.
+> 이렇게 열려 계시니 좋네요. 야간열차에서는 사람들이 일상보다 더 말을 많이 하죠, 다시 만날 일이 없어서일까요.
 
 **HANNA:** Dann nehme ich das auch, mit einem Glas stillem Wasser. Ist das Gulasch scharf?
 > 그럼 저도 그걸로 할게요. 탄산 없는 물도 한 잔요. 굴라시는 매운가요?
@@ -271,6 +289,12 @@
 **RENATE:** Wien, wie schön. Ich war das letzte Mal 1989 dort, mit deinem Vater, kurz vor dem Herbst. Wir haben in einer Pension gewohnt, die nach Bohnerwachs roch. Aber eine Fortbildung, sagst du? Bei wem denn?
 > 빈이라니 좋구나. 마지막으로 간 건 1989년이고 네 아버지와 함께, 그해 가을 직전이었지. 바닥 왁스 냄새가 나는 하숙집에 묵었어. 그런데 연수라고? 어디서 하는 건데?
 
+**HANNA:** Ich weiß, Mama, du hast mir die Fotos aus der Pension schon mal gezeigt. Du hast damals mit Papa auf dem Naschmarkt Äpfel gekauft.
+> 알아, 엄마, 그 펜션 사진은 전에 보여 줬잖아. 그때 아빠랑 나슈마르크트에서 사과를 샀다고 했어.
+
+**RENATE:** Ja, genau, und er hat sie so lange festgehalten, dass der Verkäufer ihn für einen Kontrolleur hielt. Das erzähle ich dir ein andermal, wenn du ausgeschlafen bist.
+> 맞아, 아빠는 사과를 너무 오래 쥐고 있어서 장사꾼이 검사관인 줄 알았대. 그 얘기는 네가 푹 자고 나서 다음에 해 줄게.
+
 **HANNA:** Bei einer Partnerbehörde, es geht um Zusammenarbeit bei Verwaltungsverfahren. Es ist furchtbar langweilig, glaub mir. Ich werde sehr viele Folien sehen.
 > 협력 기관에서요, 행정 절차 협력에 관한 거예요. 정말 지루한 내용이에요, 믿으세요. 슬라이드를 아주 많이 보게 될 거예요.
 
@@ -320,6 +344,9 @@
 
 **ZUGBEGLEITER:** Wir haben im Moment zwölf Minuten Verspätung wegen einer Baustelle hinter Passau. Das holen wir im Lauf der Nacht wahrscheinlich wieder auf. Bei der Ankunft melde ich mich noch einmal bei Ihnen.
 > 지금 파사우 뒤쪽 공사 구간 때문에 십이 분 늦고 있어요. 밤사이에 대부분 만회할 겁니다. 도착할 때 한 번 더 알려 드릴게요.
+
+**HANNA:** Zwölf Minuten sind verkraftbar. Ich bin nur nervös, weil ich auf keinen Fall zu spät zu diesem Termin kommen möchte. Er ist mir sehr wichtig.
+> 12분이면 괜찮아요. 다만 이 약속에는 절대 늦고 싶지 않아서 긴장돼요. 저한테 아주 중요하거든요.
 
 **HANNA:** Danke, das ist beruhigend. Und wenn wir den Westbahnhof erreichen, gibt es dort Schließfächer für Gepäck?
 > 고마워요, 마음이 놓이네요. 그리고 서역에 도착하면 짐 보관함이 있나요?
@@ -379,6 +406,9 @@
 **PASSANT:** Mit der U3 bis zum Stephansplatz und dort in die U1 Richtung Leopoldau umsteigen. Dann sind Sie in einer Viertelstunde am Nestroyplatz.
 > U3을 타고 슈테판스플라츠까지 가서 거기서 레오폴다우 방면 U1으로 갈아타세요. 그러면 십오 분 뒤에 네스트로이플라츠입니다.
 
+**HANNA:** Verstanden, U3 bis Stephansplatz, dann die U1 Richtung Leopoldau. Ich schreibe es mir auf, sonst vergesse ich es bei dem Gedränge.
+> 알겠어요, U3로 슈테판스플라츠까지 가서 U1 레오폴다우 방면이요. 붐벼서 잊어버리지 않게 적어 둘게요.
+
 **HANNA:** Wunderbar, dann habe ich noch Zeit für einen Kaffee, bevor ich fahre. Einen schönen Tag Ihnen!
 > 잘됐네요, 그럼 출발하기 전에 커피 마실 시간이 있겠어요. 좋은 하루 보내세요!
 
@@ -398,6 +428,9 @@
 
 **HANNA:** Er schreibt: „Ich möchte Ihnen mitteilen, dass ich das Wort Lindenhof sehr gut kenne.“ In Konrads Brief stand nur „Stiftungsfragen“. Das hat er selbst geschrieben, Wort für Wort.
 > 그가 이렇게 썼어. “저는 린덴호프라는 단어를 아주 잘 안다는 사실을 알려 드립니다.” 콘라트의 편지에는 “재단 문제”라는 말뿐이었어. 그가 직접 써서 보냈는데 한 글자도 다르지 않아.
+
+**HANNA:** Er hat den Satz genau so gewählt, dass nur wir ihn verstehen. Jemand, der Briefe und Abhörmöglichkeiten kennt, schreibt so.
+> 그 문장은 우리만 이해하도록 정확히 골라 쓴 거야. 편지와 도청 가능성을 아는 사람이 그렇게 써.
 
 **YUSUF:** Dann hat er das Wort aus einer eigenen Quelle. Entweder er forscht seit Jahren in dieselbe Richtung, oder jemand hat ihm den Namen genannt. Beides ist interessant, nur das zweite ist unangenehm.
 > 그렇다면 그 단어는 자기 출처에서 나온 거네. 몇 년째 같은 방향으로 조사해 왔거나 누가 그에게 그 이름을 말해 준 거야. 둘 다 흥미롭지만 두 번째는 불쾌해.

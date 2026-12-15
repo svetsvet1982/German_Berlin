@@ -95,6 +95,12 @@
 **PAUL:** Der Kriminaloberkommissar aus Dresden mit seinem Namen, Datum und Uhrzeit, und ich habe als Zeuge gegengezeichnet. Die Tasche wird erst im Labor wieder geöffnet, in Anwesenheit einer Beamtin.
 > 드레스덴의 형사 경감이 이름·날짜·시각과 함께 했고, 내가 증인으로 부서했어. 이 가방은 연구실에서 담당 공무원 입회하에만 다시 열려.
 
+**HANNA:** Und wer trägt die Tasche nach der Ankunft in Berlin? Ich möchte nicht, dass sie an irgendeiner Stelle unbeaufsichtigt ist.
+> 그리고 베를린에 도착하면 누가 가방을 들지? 어느 순간에도 감시 없이 방치되는 건 원치 않아.
+
+**PAUL:** Sie bleibt bei mir, bis wir im Labor sind. Ich lasse sie keine Sekunde aus der Hand und trage jede Übergabe ins Protokoll ein.
+> 연구실에 도착할 때까지 내가 갖고 있을 거야. 한순간도 손에서 놓지 않고 모든 인계를 조서에 기록할게.
+
 **HANNA:** Gut. Sabine wird heute Nachmittag zur Vernehmung gebracht, richtig? Ich möchte nicht, dass sie allein bleibt, nachdem sie das alles ins Rollen gebracht hat.
 > 좋아. 자빈은 오늘 오후에 신문받으러 가는 거지? 그녀가 이 모든 걸 시작했는데 혼자 남겨 두고 싶지 않아.
 
@@ -111,6 +117,12 @@
 
 **VERKÄUFER:** Dann schauen wir mal. Das hier ist unser Standardpapier, achtzig Gramm, holzfrei, ohne optische Aufheller. Für den höheren Weißgrad habe ich dieses Premiumpapier, das hat Aufheller drin.
 > 그럼 한번 볼까요. 이건 기본 용지로 80그램, 목재 펄프를 쓰지 않았고 광학 증백제도 없어요. 백색도가 높은 건 이 프리미엄 용지인데 증백제가 들어 있어요.
+
+**HANNA:** Gibt es zwischen den beiden Sorten einen Unterschied, den man mit bloßem Auge sieht, oder erkennt man ihn erst unter Licht?
+> 두 종류 사이에 맨눈으로 보이는 차이가 있나요, 아니면 빛 아래서만 알아볼 수 있나요?
+
+**VERKÄUFER:** Wenn Sie beide nebeneinanderhalten, wirkt das Premiumpapier etwas weißer. Den Rest sieht man tatsächlich nur unter UV-Licht.
+> 둘을 나란히 대면 프리미엄 용지가 조금 더 하얗게 보여요. 나머지는 정말 자외선 아래서만 보입니다.
 
 **HANNA:** Genau das brauche ich, einmal mit und einmal ohne Aufheller. Haben Sie das auch als Einzelpackung, fünfzig Blatt? Ich brauche nicht einen ganzen Karton.
 > 정확히 그게 필요해요, 증백제 있는 것과 없는 것 하나씩요. 50장짜리 낱개 포장도 있어요? 상자 전체는 필요 없어서요.
@@ -165,6 +177,12 @@
 **DR. WENDT:** Genau, und das ist ein erstes Indiz. Der Stempel auf den Quittungen ist keine Stempelfarbe, sondern Teil des Druckbilds. Er ist gerastert, das erkennt man an den feinen Punkten am Rand der Buchstaben.
 > 맞아요, 그리고 이건 첫 번째 정황 증거입니다. 영수증의 도장은 스탬프 잉크가 아니라 인쇄 이미지의 일부예요. 래스터 처리되어 있고, 글자 가장자리의 미세한 점들로 알아볼 수 있어요.
 
+**HANNA:** Würde ein echter Stempel unter dem Mikroskop denn anders aussehen?
+> 진짜 도장이라면 현미경으로 봤을 때 다르게 보이나요?
+
+**DR. WENDT:** Ja, Stempelfarbe zieht in die Papierfasern ein und hat unregelmäßige Ränder, während ein gerasterter Druck aus feinen, regelmäßigen Punkten besteht.
+> 네, 스탬프 잉크는 종이 섬유에 스며들고 가장자리가 불규칙한 반면, 래스터 인쇄는 가늘고 규칙적인 점으로 이루어져 있어요.
+
 **PAUL:** Und die Unterschriften? Sind die gedruckt oder mit der Hand geschrieben?
 > 서명은요? 인쇄된 건가요, 손으로 쓴 건가요?
 
@@ -187,6 +205,12 @@
 
 **DR. WENDT:** Sehr gern, danke. Genau dafür sind sie gut. Ich lege das Papier mit Aufheller daneben. Beide leuchten gleich blau, aber das Premiumpapier hat ein anderes Spektrum. Die Quittungen gehören zu der günstigeren Sorte, achtzig Gramm.
 > 기꺼이요, 고마워요. 바로 그 용도예요. 증백제 있는 용지를 옆에 놓을게요. 둘 다 같은 푸른빛이지만 프리미엄 용지는 스펙트럼이 달라요. 영수증은 더 저렴한 80그램 종류에 속해요.
+
+**HANNA:** Dann ist das Papier allein also noch kein Beweis, denn diese Sorte kann man ja überall kaufen, nicht wahr?
+> 그럼 용지만으로는 아직 증거가 아니네요, 이런 종류는 어디서나 살 수 있으니까요, 맞죠?
+
+**DR. WENDT:** Genau, deshalb zähle ich das nur als Begleitumstand. Aussagekräftig wird erst die Summe aller Befunde.
+> 맞아요, 그래서 이건 부수적 정황으로만 칩니다. 모든 소견의 총합이 되어야 비로소 의미가 생겨요.
 
 **PAUL:** Wichtig ist doch, ob die Belege so alt sind, wie auf dem Datum steht. Auf den Quittungen steht Frühjahr zweitausendzweiundzwanzig.
 > 중요한 건 영수증이 날짜에 적힌 만큼 오래되었느냐는 거지. 영수증에는 2022년 봄이라고 적혀 있어.
@@ -340,6 +364,12 @@
 
 **INES:** Möglich, aber ich bezweifle es. Üblich sind Nummern, die einfach hochgezählt werden. Hier steckt in der ersten Buchstabengruppe ein Kürzel, das einen Empfänger kodiert, und die Jahreszahl hinter dem Schrägstrich bezeichnet den Vorgang, nicht das Druckdatum.
 > 가능하지만 의심스러워. 일반적으로는 번호를 그냥 올려 가며 매기지. 여기선 첫 알파벳 묶음에 수신자를 나타내는 약호가 들어 있고, 사선 뒤 연도는 인쇄일이 아니라 사안을 가리켜.
+
+**HANNA:** Und wie sicher kannst du sein, dass die Kürzel wirklich Empfänger bedeuten und nicht einfach Ortsnamen?
+> 그리고 그 약호가 지명이 아니라 정말 수신자를 뜻한다고 얼마나 확신할 수 있어?
+
+**INES:** Ganz sicher bin ich nicht. Aber in der Tresorliste stehen dieselben Kürzel neben den Namen der Empfänger, und das spricht für diese Deutung.
+> 완전히 확신하진 않아. 하지만 금고 목록에서 같은 약호가 수신자 이름 옆에 적혀 있고, 그게 이런 해석을 뒷받침해.
 
 **HANNA:** Das heißt, die Fälscher haben das System der Stiftung benutzt, vermutlich ohne es zu merken, oder weil sie ein einheitliches Archiv wollten.
 > 그러니까 위조자들이 재단의 체계를 사용했다는 거네, 아마 알아채지 못했거나, 통일된 문서 체계를 원해서였겠지.

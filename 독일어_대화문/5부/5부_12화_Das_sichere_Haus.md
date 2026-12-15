@@ -36,6 +36,12 @@
 **HANNA:** Eine Terrassentür zum Garten, innen mit zwei Riegeln, außen ein Zaun. Hinter dem Garten gibt es ein kleines Tor zur Nebenstraße. Das ist unser Fluchtweg, falls etwas schiefgeht.
 > 정원으로 난 테라스 문이고 안쪽에 빗장이 두 개, 바깥은 울타리예요. 정원 뒤에는 옆길로 나가는 작은 문이 있어요. 뭔가 잘못되면 그게 우리 퇴로예요.
 
+**KONRAD:** Lässt sich das Gartentor von innen öffnen, ohne dass man lange nach einem Schlüssel suchen muss?
+> 정원 쪽 작은 문은 안에서 열쇠를 오래 찾지 않고도 열 수 있어?
+
+**HANNA:** Ja, es hat nur einen einfachen Riegel, den man mit einer Hand öffnet. Das habe ich gestern selbst ausprobiert, auch im Dunkeln.
+> 네, 한 손으로 여는 단순한 빗장뿐이에요. 어제 직접 해 봤어요, 어두운 데서도요.
+
 **KONRAD:** Und wer weiß, dass dieses Haus existiert?
 > 그리고 이 집이 존재한다는 건 누가 알지?
 
@@ -67,6 +73,12 @@
 
 **HANNA:** Das ist Kamille, Konrad. Ich glaube, du hast zu lange in Büros gearbeitet. Leg zwei Packungen in den Wagen, und dann brauchen wir Zwieback, Haferflocken und Joghurt.
 > 카모마일 맞아요, 콘라트. 사무실에서 너무 오래 일했나 봐요. 두 상자 카트에 넣고, 다음은 러스크, 오트밀, 요거트가 필요해요.
+
+**KONRAD:** Zwieback, Haferflocken, Joghurt, ich schreibe mit. Schmeckt Zwieback eigentlich nach irgendetwas, oder ist das nur etwas für Kranke?
+> 러스크, 오트밀, 요거트, 적어 둘게. 그런데 러스크는 맛이 나긴 해, 아니면 아픈 사람이나 먹는 거야?
+
+**HANNA:** Er schmeckt nach wenig, und genau deshalb verträgt ihn jeder. Mit Honig ist er sogar richtig gut.
+> 맛이 거의 없고, 바로 그래서 누구나 소화할 수 있어요. 꿀을 곁들이면 꽤 맛있기도 해요.
 
 **KONRAD:** Joghurt ist im Kühlregal, richtig? Naturjoghurt oder mit Frucht?
 > 요거트는 냉장 진열대에 있지? 플레인이야, 과일 들어간 거야?
@@ -160,6 +172,12 @@
 **SABINE:** Das klingt gründlich. Ehrlich gesagt beruhigt es mich mehr, als ich dachte.
 > 철저하게 들리네요. 솔직히 생각보다 안심이 돼요.
 
+**HANNA:** Wenn Ihnen etwas unklar ist, fragen Sie mich ruhig. Lieber dreimal gefragt als einmal etwas falsch gemacht.
+> 불분명한 게 있으면 편하게 물어보세요. 한 번 잘못하느니 세 번 묻는 게 나아요.
+
+**SABINE:** Das werde ich tun. Ich fange schon an, mich ein bisschen an das Haus zu gewöhnen, auch wenn die Vorhänge noch ungewohnt sind.
+> 그럴게요. 이 집에 조금씩 익숙해지고 있어요, 커튼은 아직 낯설지만요.
+
 ## Szene 4 — Das Haus, Nachmittag · 오후, 구트만 부인의 도착
 
 **GUTMANN:** Guten Tag, Kind. Ich hoffe, ich mache Ihnen keine zu großen Umstände. Ich bin eine alte Frau mit einem Rollator, und ich brauche immer etwas länger, bis ich irgendwo angekommen bin.
@@ -203,6 +221,12 @@
 
 **HANNA:** Ich sorge dafür, dass Sie bis Samstag unbehelligt bleiben. Das ist mein Teil der Verabredung, und ich halte ihn ein.
 > 토요일까지 방해받지 않도록 제가 책임질게요. 그건 이 약속에서 제 몫이고, 저는 지킬 거예요.
+
+**GUTMANN:** Das glaube ich Ihnen, Kind. Wer so sorgfältig auf einen Vorhang achtet, achtet auch auf die Menschen dahinter.
+> 믿어요, 얘야. 커튼 하나에도 그렇게 신경 쓰는 사람은 그 뒤에 있는 사람들도 살피지.
+
+**HANNA:** Danke, Frau Gutmann. Und wenn Ihnen nachts etwas fehlt, rufen Sie einfach, ich schlafe direkt neben der Haustür und höre alles.
+> 고마워요, 구트만 부인. 밤에 필요한 게 있으시면 그냥 부르세요, 저는 현관문 바로 옆에서 자니까 다 들려요.
 
 ## Szene 5 — Wohnzimmer des Hauses · Abend, 저녁 식탁
 

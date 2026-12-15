@@ -56,6 +56,12 @@
 **MARCHETTI:** Nimm dir drei. Ich habe heute keinen anderen Termin, außer meiner Tante, aber die kann warten.
 > 삼 분 가져. 오늘은 다른 일정이 없어, 이모만 빼고, 하지만 이모는 기다릴 수 있어.
 
+**HANNA:** Danke. Ich lese meine drei Fragen noch einmal ganz langsam durch. Wenn ich sie auswendig kenne, brauche ich den Zettel nicht mehr in der Hand.
+> 고마워. 내 세 가지 질문을 한 번 더 천천히 읽어 볼게. 외우면 더는 종이를 손에 들고 있을 필요가 없으니까.
+
+**MARCHETTI:** Dann lass ihn im Wagen liegen. Ich passe auf, dass ihn niemand mitnimmt, auch meine Tante nicht.
+> 그럼 차에 두고 가. 아무도 가져가지 않게 내가 지킬게, 우리 이모도 안 가져가게.
+
 ## Szene 2 — Am Empfang · 접수대
 
 **SCHWESTER:** Guten Morgen, Frau Becker. Herr Reuss hat heute schon zweimal gefragt, wie spät es ist. Er sitzt nicht im Zimmer, er hat darum gebeten, im Garten zu warten, unter dem Feigenbaum. Ich habe ihm eine Decke mitgegeben.
@@ -66,6 +72,12 @@
 
 **SCHWESTER:** Er hat keinen Zucker und keine Allergien, ein Stück ist völlig in Ordnung. Nur nicht zu viel Salz, sein Blutdruck ist ein bisschen launisch. Und bitte bleiben Sie nicht länger als bis zum Mittagessen, wie gestern.
 > 당뇨도 알레르기도 없으니 한 조각은 전혀 문제없어요. 소금만 너무 많지 않게, 혈압이 약간 변덕스러워서요. 그리고 어제처럼 점심시간까지만 계셔 주세요.
+
+**HANNA:** Verstanden, wenig Salz. Dann gebe ich ihm nur ein kleines Stück und achte darauf, dass er langsam isst. Bis zum Mittagessen reicht mir die Zeit, daran halte ich mich.
+> 알겠어요, 소금은 적게요. 그럼 작은 조각만 드리고 천천히 드시는지 살필게요. 점심시간까지면 시간이 충분하니 그 규정을 지킬게요.
+
+**SCHWESTER:** Das ist nett von Ihnen. Gestern musste ich Sie erst zweimal erinnern, heute schaffen wir es bestimmt ohne.
+> 고마워요. 어제는 제가 두 번이나 상기시켜 드려야 했는데, 오늘은 분명 그러지 않아도 되겠죠.
 
 **HANNA:** Das mache ich. Gibt es etwas, das ich über seine Nacht wissen sollte? Hat er geschlafen?
 > 그럴게요. 그분의 밤에 대해 알아야 할 게 있나요? 주무셨어요?
@@ -131,6 +143,12 @@
 
 **HANNA:** Ich verstehe, was Sie meinen. Meine Mutter hat nach der Wende die ersten Bananen ihres Lebens gegessen und sich dabei geschämt, dass sie so viel Freude daran hatte. Manche Geschmäcker sind eine ganze Geschichte.
 > 무슨 말씀인지 알아요. 우리 어머니는 통일 뒤 평생 처음 바나나를 먹으며 그렇게 기뻐하는 게 부끄러웠대요. 어떤 맛은 하나의 역사 전체예요.
+
+**REUSS:** Die ersten Bananen, ja. Wer lange auf etwas verzichtet hat, vergisst den ersten Bissen nie. Mir geht es mit weißem Brot so.
+> 첫 바나나라, 그렇지요. 오랫동안 무언가를 참았던 사람은 첫 한 입을 절대 잊지 못해요. 나는 흰 빵이 그래요.
+
+**HANNA:** Dann haben wir beide einen Grund, das Essen ernst zu nehmen. Darf ich Ihnen ein Stück von der Focaccia abbrechen?
+> 그럼 우리 둘 다 음식을 진지하게 대할 이유가 있네요. 포카치아를 한 조각 떼어 드려도 될까요?
 
 **REUSS:** Ihre Mutter. Darüber möchte ich gleich sprechen, und deshalb frage ich Sie jetzt etwas, bevor ich zu mutig werde. Wie lautete der Mädchenname Ihrer Mutter, bevor sie Becker hieß?
 > 어머니 말이에요. 곧 그 이야기를 하려고 해서, 너무 대담해지기 전에 지금 하나 물을게요. 어머니가 베커가 되기 전의 처녀 때 성이 뭐였나요?
@@ -225,6 +243,12 @@
 
 **REUSS:** Ich weiß es nicht, und ich möchte nichts erfinden, nur damit es für Sie leichter wird. Er hat mir einmal gesagt, er tue es für sein Kind. Ein anderes Mal sagte er, man habe ihn dazu gebracht. Beides kann gleichzeitig wahr sein.
 > 모르겠어요, 당신이 편해지라고 지어내고 싶진 않아요. 한번은 아이를 위해서 한다고 했고, 다른 때는 사람들이 그렇게 만들었다고 했어요. 둘 다 동시에 사실일 수 있지요.
+
+**HANNA:** Dass Sie nichts erfinden, ist für die Aussage wichtiger als jede Vermutung. Sagen Sie mir bitte nur, was Sie selbst von ihm gehört haben.
+> 지어내지 않으시는 것이 어떤 추측보다 진술에 더 중요해요. 직접 그에게서 들으신 것만 말씀해 주세요.
+
+**REUSS:** Gehört habe ich nur diese zwei Sätze, den einen über sein Kind und den anderen darüber, dass man ihn dazu gebracht habe. Alles Weitere wäre Vermutung, und die möchte ich Ihnen nicht anbieten.
+> 내가 들은 건 이 두 문장뿐이에요, 하나는 그의 아이에 대한 것이고 다른 하나는 사람들이 그를 그렇게 만들었다는 것이지요. 나머지는 추측이고, 그건 드리고 싶지 않아요.
 
 **HANNA:** Das ist die ehrlichste Antwort, die ich heute bekommen konnte. Danke, Herr Reuss. Ich werde sie so aufschreiben, wie Sie sie gesagt haben, mit allen Zweifeln, ohne sie glatt zu bügeln.
 > 오늘 들을 수 있는 가장 정직한 대답이에요. 고맙습니다, 로이스 씨. 말씀하신 그대로, 의심까지 포함해 매끄럽게 다듬지 않고 적을게요.
@@ -339,6 +363,12 @@
 
 **MARCHETTI:** Dann schreibst du es in zwei Spalten. Das ist die einzige Art, wie ich solche Tage überstehe. Ich habe Wasser mitgebracht und, hier, einen Schokoriegel aus dem Automaten. Er ist zehn Tage alt, aber verschlossen.
 > 그럼 두 칸으로 써. 그게 내가 이런 날을 견디는 유일한 방법이야. 물을 가져왔고, 여기, 자판기 초코바야. 십 일 지났지만 밀봉이야.
+
+**HANNA:** Zehn Tage alt, aber verschlossen. Das ist ungefähr der Zustand, in dem ich mich gerade fühle.
+> 열흘 지났지만 밀봉된 거네. 지금 내 상태가 딱 그래.
+
+**MARCHETTI:** Dann iss ihn trotzdem. Mit leerem Magen schreibt man keine zwei Spalten.
+> 그래도 먹어. 빈속으로는 두 칸짜리 기록을 못 써.
 
 **HANNA:** Danke, das ist mehr, als ich verdiene. Ich muss Yusuf anrufen, ich habe ihm versprochen, mich zu melden, sobald ich mit Reuss gesprochen habe. Bleibst du in der Nähe?
 > 고마워, 내가 받을 자격 이상이야. 유수프에게 전화해야 해, 로이스 씨와 이야기하면 연락하겠다고 약속했거든. 가까이에 있어 줄래?
