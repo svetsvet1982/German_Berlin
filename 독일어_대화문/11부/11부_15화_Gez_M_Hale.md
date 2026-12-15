@@ -34,7 +34,7 @@
 **HANNA:** Und das Vermögen? Wer bekommt es, wenn die Einziehung rechtskräftig wird?
 > 재산은? 몰수가 확정되면 누가 받아?
 
-**JUDITH:** Zunächst der Bund. Der Gesetzgeber hat vorgesehen, dass es für gemeinnützige Zwecke verwendet wird, und ich habe vorgeschlagen, einen Teil als Fonds für die Nachkommen der Opfer zu widmen. Frau Pohl in Wien hat darauf bestanden.
+**JUDITH:** Zunächst der Bund. Der Gesetzgeber hat vorgesehen, dass es für gemeinnützige Zwecke verwendet wird, und ich habe vorgeschlagen, einen Teil als Fonds für die Nachkommen der Opfer zu widmen. Frau Pichler in Wien hat darauf bestanden.
 > 우선은 연방이 받아. 입법자는 공익 목적에 쓰도록 정했고, 나는 일부를 피해자 후손 기금으로 돌리자고 제안했어. 빈의 폴 변호사가 강력히 요구했거든.
 
 **HANNA:** Das ist gerecht, auch wenn es das Geschehene nicht heilt. Geld macht keine Rückgabe von Namen und Leben, aber es ist ein Anfang.

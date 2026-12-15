@@ -400,8 +400,8 @@
 **AURICH:** „Ich schlage Bern vor, den Salon des Hotels am Bundesplatz, übermorgen, siebzehn Uhr. Ich komme allein, und Sie dürfen jede Begleitung mitbringen, die Sie wünschen. Mit vorzüglicher Hochachtung, Dr. Leopold Aurich."
 > "베른을 제안합니다, 연방 광장 호텔의 살롱에서 모레 17시. 저는 혼자 가고 당신은 원하는 누구든 동행해도 좋습니다. 깊은 존경을 담아, 레오폴트 아우리히 박사."
 
-**HANNA:** Aurich. Das ist also sein richtiger Name. Wir haben ihn so lange nur „den Notar" genannt, und jetzt schreibt er mir mit Wachssiegel und vollem Titel, als wäre es eine Einladung zum Tee.
-> 아우리히. 그러니까 그게 진짜 이름이네요. 우리는 그를 그렇게 오래 "공증인"으로만 불렀는데, 이제 밀랍 도장과 직함까지 갖춰 마치 차 초대장처럼 보내왔어요.
+**HANNA:** Aurich. Das ist also sein richtiger Name. In Frankfurt trat er als Pohl auf, in Berlin als Harmsen, und wir haben ihn so lange nur „den Notar" genannt. Jetzt schreibt er mir mit Wachssiegel und vollem Titel, als wäre es eine Einladung zum Tee.
+> 아우리히. 그러니까 그게 진짜 이름이네요. 프랑크푸르트에서는 Pohl, 베를린에서는 Harmsen이라는 이름으로 나타났고, 우리는 그를 그렇게 오래 "공증인"으로만 불렀죠. 이제 밀랍 도장과 직함까지 갖춰 마치 차 초대장처럼 보내왔어요.
 
 **JUDITH:** Und sofort mit dem Hinweis auf deine Familie. Er weiß von dem Fach, er weiß von deiner Mutter, und er weiß, dass wir ihn in Zürich auffliegen lassen.
 > 게다가 곧바로 당신 가족을 언급해요. 금고도, 어머님도, 우리가 취리히에서 자신을 드러나게 한다는 것도 알고 있어요.

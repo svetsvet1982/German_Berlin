@@ -5,13 +5,13 @@
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: OSINT(공개 등기부·신문 보관소·위성 지도)
 - 일상 대화 장면: Szene 1 (기록 센터 안내 데스크), Szene 5 (슈테판 광장 근처 카페 주문)
-- 이전 화 요약: 빈의 마지막 수탁자 Lisl Pohl이 증언을 결심했고, 한나는 미행 탐지 경로를 걸어 사립탐정을 가려냈다. 그러나 Pohl의 금고에서 수탁 계약서의 마지막 쪽이 뜯겨 사라졌고, 그 쪽에는 영국 회사의 도장이 있었다.
+- 이전 화 요약: 빈의 마지막 수탁자 Lisl Pichler이 증언을 결심했고, 한나는 미행 탐지 경로를 걸어 사립탐정을 가려냈다. 그러나 Pichler의 금고에서 수탁 계약서의 마지막 쪽이 뜯겨 사라졌고, 그 쪽에는 영국 회사의 도장이 있었다.
 - 다음 화 후크: 복원본에 «Hale»이라는 영국식 신탁 서명의 흔적이 나타났고, 빈에서 Aurich가 체포되었다는 소식이 들어온다.
 
 ## 등장인물
 - **HANNA** — Hanna Becker, BND 요원. 사라진 마지막 쪽을 공개 자료로 복원하려 한다.
 - **ROSENTHAL** — Mirjam Rosenthal, 피해자 후손, 기록 센터 자원봉사자(70대). 조용한 Sie, 점차 du.
-- **POHL** — Lisl Pohl, 빈의 변호사, 마지막 수탁자. 한나에게 du.
+- **POHL** — Lisl Pichler, 빈의 변호사, 마지막 수탁자. 한나에게 du.
 - **YUSUF** — Yusuf Demir, BND 데이터·사이버 분석가. 화상으로 참여. 한나와 du.
 - **EMPFANG** — 기록 센터 안내 데스크 직원.
 - **KELLNER** — 슈테판 광장 근처 카페 종업원.
@@ -93,7 +93,7 @@
 **ROSENTHAL:** Ich möchte Sie etwas fragen, Frau Becker, und bitte antworten Sie nicht als Beamtin. Wenn die Kordon-Gelder aus dem Raub dieser Familien stammen, wie komme ich dann wieder an meine Geschichte heran?
 > 하나 묻고 싶어요, 베커 씨. 공무원으로서 답하지는 마세요. 코르도네 자금이 이 가족들에게서 약탈한 것이라면, 저는 어떻게 제 이야기를 되찾을 수 있나요?
 
-**HANNA:** Ich bin ehrlich: Das Geld, das Frau Pohl gehalten hat, wird sich nicht eins zu eins einzelnen Familien zuordnen lassen. Aber wir können die Herkunft belegen, und das ist die Voraussetzung, damit ein Gericht eine Rückführung anordnet.
+**HANNA:** Ich bin ehrlich: Das Geld, das Frau Pichler gehalten hat, wird sich nicht eins zu eins einzelnen Familien zuordnen lassen. Aber wir können die Herkunft belegen, und das ist die Voraussetzung, damit ein Gericht eine Rückführung anordnet.
 > 솔직히 말씀드릴게요. 폴 변호사가 보유한 돈은 개별 가족에게 일대일로 귀속시키기 어려워요. 하지만 출처를 증명할 수 있고, 그게 법원이 환수를 명령하기 위한 전제 조건입니다.
 
 **ROSENTHAL:** Sie sagen nicht, dass es gut wird. Das gefällt mir. Mein Leben lang haben mir Menschen gesagt, es werde schon.
@@ -275,7 +275,7 @@
 **HANNA:** Vielleicht. Oder es war einfach Gründlichkeit, die manchmal unfreiwillig Gutes bewirkt. Wir werden sehen, ob die beglaubigte Abschrift vollständig ist.
 > 그럴 수도 있고, 가끔 본의 아니게 좋은 결과를 내는 철저함이었을 수도 있어. 인증 사본이 완전한지 확인해 보자.
 
-**BEAMTIN:** Frau Doktor Pohl, die Abschriften sind fertig. Es sind vier Seiten, jede mit Stempel und Unterschrift der Rechtspflegerin. Bitte prüfen Sie die Vollständigkeit und quittieren Sie den Empfang.
+**BEAMTIN:** Frau Doktor Pichler, die Abschriften sind fertig. Es sind vier Seiten, jede mit Stempel und Unterschrift der Rechtspflegerin. Bitte prüfen Sie die Vollständigkeit und quittieren Sie den Empfang.
 > 폴 박사님, 사본이 준비됐습니다. 네 쪽이고, 각 쪽에 법원 사법보좌관의 도장과 서명이 있어요. 완전한지 확인하시고 수령증에 서명해 주세요.
 
 **POHL:** Vier Seiten, sehr gut. Hanna, schau bitte du zuerst. Ich merke, dass meine Augen mir gerade nicht ganz gehorchen.
@@ -299,7 +299,7 @@
 **POHL:** Dann habe ich vierzig Jahre lang mit einem Mann korrespondiert, dessen Namen ich nie bekommen habe. Und heute steht er auf einer Kopie aus London. Wie klein die Welt in solchen Dingen ist.
 > 그럼 나는 40년 동안 이름도 모르는 남자와 서신을 주고받았네. 그런데 오늘 런던에서 온 사본에 그가 있어. 이런 일에선 세상이 참 좁구나.
 
-## Szene 8 — Kanzlei Pohl, Besprechungszimmer · 법률사무소 회의실, 저녁
+## Szene 8 — Kanzlei Pichler, Besprechungszimmer · 법률사무소 회의실, 저녁
 
 **HANNA:** Ich möchte für das Protokoll festhalten, wie wir die Seite rekonstruiert haben, damit die Verteidigung nichts daran auszusetzen hat. Erstens: Antrag auf Einsicht mit rechtlichem Interesse, zweitens: beglaubigte Abschrift vom Grundbuchgericht.
 > 변호인이 트집 잡을 게 없도록 우리가 그 쪽을 어떻게 복원했는지 조서에 남기고 싶어요. 첫째, 법적 이익이 있는 열람 신청, 둘째, 등기 법원의 인증 사본.

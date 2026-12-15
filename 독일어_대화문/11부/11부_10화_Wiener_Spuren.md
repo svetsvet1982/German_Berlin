@@ -11,7 +11,7 @@
 ## 등장인물
 - **HANNA** — Hanna Becker, BND 요원. 허가된 범위 안에서 오스트리아 측과 협력하는 중.
 - **GRUBER** — Dr. Florian Gruber, 오스트리아 국가보안 기관 담당자(40대). 간결한 Sie, 점차 한나와 du.
-- **POHL** — Lisl Pohl, 빈의 변호사(70대), 전후 도피 경로 자금의 마지막 수탁자. 느리고 품위 있는 Sie.
+- **POHL** — Lisl Pichler, 빈의 변호사(70대), 전후 도피 경로 자금의 마지막 수탁자. 느리고 품위 있는 Sie.
 - **KELLER** — Marlies Keller, 취리히 연방 검사. 화상 연결로 참여. 한나와 du.
 - **AUSKUNFT** — 중앙역 안내소 직원.
 - **KELLNER** — 묘지 근처 카페의 종업원.
@@ -65,7 +65,7 @@
 **GRUBER:** Das ist vernünftig. Ich habe die Europäische Ermittlungsanordnung der Berliner Bundesanwaltschaft vorliegen, und unsere Staatsanwaltschaft Wien hat die Durchführung bewilligt. Damit sind Sie als Begleitperson der Ermittler zugelassen.
 > 합리적인 질문입니다. 베를린 연방검찰의 유럽 수사명령서를 받아 두었고, 빈 검찰이 집행을 승인했습니다. 그에 따라 당신은 수사관의 동행 인원으로 허용됩니다.
 
-**HANNA:** Heißt das, ich darf Frau Pohl selbst befragen?
+**HANNA:** Heißt das, ich darf Frau Pichler selbst befragen?
 > 그 말씀은 제가 폴 변호사를 직접 면담해도 된다는 뜻인가요?
 
 **GRUBER:** Nein, die Vernehmung führt ein Staatsanwalt oder ein ermittelnder Beamter. Sie dürfen anwesend sein und Fragen vorschlagen. Das ist der Preis dafür, dass die Aussage später vor Gericht verwertbar bleibt.
@@ -92,7 +92,7 @@
 **HANNA:** Das gefällt mir. Ich schreibe lieber zu viel als zu wenig auf, besonders wenn Herr Weiß' Anwälte schon darauf warten, dass wir einen Formfehler machen.
 > 마음에 들어요. 저는 모자라게 쓰느니 넘치게 쓰는 쪽이에요. 특히 바이스 씨의 변호인들이 우리 형식 실수를 기다리고 있으니까요.
 
-**GRUBER:** Dann sind wir uns einig. Und noch etwas Praktisches: Frau Pohl ist nicht nur Zeugin, sie ist Rechtsanwältin. Ihre Verschwiegenheitspflicht endet nicht von allein.
+**GRUBER:** Dann sind wir uns einig. Und noch etwas Praktisches: Frau Pichler ist nicht nur Zeugin, sie ist Rechtsanwältin. Ihre Verschwiegenheitspflicht endet nicht von allein.
 > 그럼 합의된 겁니다. 실무적인 점이 하나 더 있어요. 폴 씨는 증인이기 전에 변호사입니다. 그분의 비밀유지 의무는 저절로 끝나지 않습니다.
 
 **HANNA:** Hat sie sich dazu schon mit der Rechtsanwaltskammer besprochen?
@@ -112,10 +112,10 @@
 **KELLER:** Ja. In den Unterlagen taucht dreimal eine Treuhänderin in Wien auf, jedes Mal mit demselben Aktenzeichen und demselben Hinweis, dass die Originale dort verwahrt werden. Das deckt sich mit Ihrer Spur.
 > 네. 서류에 빈의 수탁 변호사가 세 번 나옵니다. 매번 같은 사건 번호와, 원본이 그곳에 보관된다는 같은 표기가 있어요. 당신들 단서와 일치합니다.
 
-**GRUBER:** Das ist Frau Pohl. Wir haben sie seit gestern im Blick, aber nur offen, über den Dienstweg. Eine verdeckte Beobachtung hätten wir rechtlich gar nicht anordnen können.
+**GRUBER:** Das ist Frau Pichler. Wir haben sie seit gestern im Blick, aber nur offen, über den Dienstweg. Eine verdeckte Beobachtung hätten wir rechtlich gar nicht anordnen können.
 > 폴 씨입니다. 어제부터 파악했지만 공개적으로, 공식 경로로만 접근했습니다. 비밀 감시는 법적으로 애초에 명령할 수 없었어요.
 
-**KELLER:** Gerade deshalb meine Frage: Weiß jemand außerhalb Ihrer Dienststelle, dass Frau Pohl mit uns spricht? Die Gegenseite hat in der Schweiz schneller reagiert, als uns lieb war.
+**KELLER:** Gerade deshalb meine Frage: Weiß jemand außerhalb Ihrer Dienststelle, dass Frau Pichler mit uns spricht? Die Gegenseite hat in der Schweiz schneller reagiert, als uns lieb war.
 > 바로 그래서 묻는데요, 귀 기관 밖에서 폴 씨가 우리와 이야기한다는 걸 아는 사람이 있나요? 상대편은 스위스에서 우리 예상보다 빨리 반응했어요.
 
 **GRUBER:** Unsere Anfrage an die Kammer ist aktenkundig, und dort arbeiten viele Menschen. Ein Leck können wir nicht ausschließen, aber wir haben es auch nicht beobachtet.
@@ -165,7 +165,7 @@
 **HANNA:** Das schreibe ich mir hinter die Ohren. Wie lange rechnen wir für die Strecke?
 > 명심할게요. 그 경로에는 시간을 얼마나 잡을까요?
 
-**GRUBER:** Etwa fünfundvierzig Minuten. Frau Pohl erwartet Sie um halb eins, wir haben also genug Zeit, auch wenn Sie unterwegs umplanen müssen.
+**GRUBER:** Etwa fünfundvierzig Minuten. Frau Pichler erwartet Sie um halb eins, wir haben also genug Zeit, auch wenn Sie unterwegs umplanen müssen.
 > 대략 45분입니다. 폴 씨는 12시 반에 당신을 기다리니, 도중에 계획을 바꿔야 해도 시간은 충분해요.
 
 **HANNA:** Dann gehe ich los. Bitte halten Sie Ihr Handy bereit, falls ich die Strecke abbrechen muss.
@@ -218,12 +218,12 @@
 **GRUBER:** Er ist abgebogen und fährt Richtung Donaukanal, meine Kollegin hat ihn noch. Wir werden herausfinden, wer er ist. Gehen Sie jetzt zur Kanzlei, Sie haben noch zehn Minuten.
 > 그는 도나우 운하 쪽으로 꺾어 갔고, 제 동료가 아직 쫓고 있습니다. 누구인지 알아내겠습니다. 이제 사무실로 가세요. 10분 남았습니다.
 
-## Szene 6 — Kanzlei Pohl, Innere Stadt · 빈 1구 법률사무소, 낮
+## Szene 6 — Kanzlei Pichler, Innere Stadt · 빈 1구 법률사무소, 낮
 
-**POHL:** Frau Becker, kommen Sie herein. Ich hatte Sie früher erwartet, aber Wien verzeiht Verspätung eher als Eile. Ich bin Lisl Pohl. Bitte setzen Sie sich, hier ist es ruhiger.
+**POHL:** Frau Becker, kommen Sie herein. Ich hatte Sie früher erwartet, aber Wien verzeiht Verspätung eher als Eile. Ich bin Lisl Pichler. Bitte setzen Sie sich, hier ist es ruhiger.
 > 베커 씨, 들어오세요. 더 일찍 오실 줄 알았지만, 빈은 서두르는 것보다 늦는 걸 더 너그럽게 봐 줘요. 리슬 폴입니다. 앉으세요, 여기가 더 조용하답니다.
 
-**HANNA:** Guten Tag, Frau Doktor Pohl. Danke, dass Sie sich Zeit nehmen. Herr Doktor Gruber hat Ihnen ja erklärt, dass die Vernehmung seine Behörde und die Staatsanwaltschaft führen.
+**HANNA:** Guten Tag, Frau Doktor Pichler. Danke, dass Sie sich Zeit nehmen. Herr Doktor Gruber hat Ihnen ja erklärt, dass die Vernehmung seine Behörde und die Staatsanwaltschaft führen.
 > 안녕하세요, 폴 박사님. 시간 내 주셔서 감사합니다. 그루버 박사님께서 신문은 그분 기관과 검찰이 진행한다고 설명하셨죠.
 
 **POHL:** Ja, und das ist mir recht. Ich bin siebenundsiebzig, und ich habe in meinem Leben genug Dinge gesagt, die jemand anderes hinterher umgedeutet hat. Ich möchte, dass es diesmal ein Protokoll gibt, das man nicht mehr drehen kann.
@@ -259,13 +259,13 @@
 **POHL:** Seit den späten Neunzigern. Damals hat eine Berliner Kanzlei den Kontakt übernommen. Der Name Notar wurde nie ausgesprochen, aber die Briefe waren immer gleich formuliert, sehr höflich, sehr klar.
 > 90년대 후반부터입니다. 그때 베를린의 한 법률사무소가 연락을 넘겨받았어요. 공증인이라는 이름은 한 번도 말해지지 않았지만, 편지는 늘 같은 문체였고 매우 정중하며 매우 분명했어요.
 
-**HANNA:** Das passt zu dem, was wir aus Zug kennen. Frau Pohl, haben Sie die Originale noch?
+**HANNA:** Das passt zu dem, was wir aus Zug kennen. Frau Pichler, haben Sie die Originale noch?
 > 추크에서 확인한 내용과 맞아요. 폴 박사님, 원본은 아직 갖고 계신가요?
 
 **POHL:** Ich habe sie in einem Tresor in meiner Kanzlei, der Schlüssel liegt bei mir und bei meiner Bürovorsteherin. Heute Nachmittag werde ich sie Herrn Gruber übergeben, damit die Kette der Verwahrung sauber bleibt.
 > 사무실 금고에 있고, 열쇠는 제게와 사무장에게 있어요. 오늘 오후에 그루버 씨에게 넘길 겁니다. 보관 사슬이 깨끗하게 유지되도록요.
 
-## Szene 7 — Kanzlei Pohl, Besprechungszimmer · 같은 사무실, 회의실, 오후
+## Szene 7 — Kanzlei Pichler, Besprechungszimmer · 같은 사무실, 회의실, 오후
 
 **POHL:** Bevor wir weitermachen, möchte ich etwas sagen, das nicht ins Protokoll gehört. Ich habe keine Angst vor einer Strafe. Ich habe Angst, dass man mich später fragt, warum ich so lange gewartet habe.
 > 계속하기 전에 조서에 안 들어갈 말을 하나 하고 싶어요. 저는 처벌이 두렵지 않아요. 나중에 왜 그렇게 오래 기다렸느냐는 질문을 받을까 봐 두렵습니다.
@@ -335,7 +335,7 @@
 **POHL:** Am Ende, bitte, und ich lade meine Besucherin ein. Das ist hier Brauch, und ich lasse mir das nicht ausreden.
 > 마지막에 부탁해요. 제 손님은 제가 대접합니다. 이 동네 관습이고, 말려도 소용없어요.
 
-**HANNA:** Dann sage ich danke und nehme es an. Frau Pohl, darf ich fragen, warum Sie diesen Ort ausgesucht haben? Er liegt ziemlich weit vom Zentrum.
+**HANNA:** Dann sage ich danke und nehme es an. Frau Pichler, darf ich fragen, warum Sie diesen Ort ausgesucht haben? Er liegt ziemlich weit vom Zentrum.
 > 그럼 고맙다고 하고 받아들일게요. 폴 박사님, 이곳을 고르신 이유를 여쭤도 될까요? 중심가에서 꽤 멀잖아요.
 
 **POHL:** Mein Mann liegt auf dem Zentralfriedhof, in der alten israelitischen Abteilung, nicht weit von hier. Ich komme jeden Dienstag, bringe einen Stein mit und trinke danach hier meinen Kaffee. Es ist mein ruhigster Platz in der Stadt.
@@ -359,9 +359,9 @@
 **HANNA:** Sehr gern, Lisl. Ich freue mich darüber. Dann bin ich also Hanna, und ich lasse mich nicht davon abbringen, dich zum Strudel einzuladen, sobald das alles vorbei ist.
 > 기꺼이요, 리슬. 기뻐요. 저는 한나이고, 이 모든 게 끝나면 슈트루델 한턱내는 건 포기하지 않을 거예요.
 
-## Szene 9 — Kanzlei Pohl, Tresorraum · 법률사무소 금고실, 저녁
+## Szene 9 — Kanzlei Pichler, Tresorraum · 법률사무소 금고실, 저녁
 
-**GRUBER:** So, da sind wir. Frau Pohl, bitte öffnen Sie den Tresor in Anwesenheit der Zeugen. Meine Mitarbeiterin fotografiert jeden Schritt, dann beginnen wir mit der Bestandsaufnahme.
+**GRUBER:** So, da sind wir. Frau Pichler, bitte öffnen Sie den Tresor in Anwesenheit der Zeugen. Meine Mitarbeiterin fotografiert jeden Schritt, dann beginnen wir mit der Bestandsaufnahme.
 > 자, 도착했습니다. 폴 박사님, 증인들이 보는 앞에서 금고를 열어 주세요. 제 직원이 모든 단계를 촬영하고, 그다음 재고 조사를 시작합니다.
 
 **POHL:** Gern. Hier sind die Ordner, zwölf Stück, jeder mit einem Aktenzeichen auf dem Rücken. Der Treuhandvertrag liegt im grünen Ordner, den hole ich heraus.
@@ -373,7 +373,7 @@
 **HANNA:** Ich lese die Seitenzahlen mit, damit wir eine zweite Kontrolle haben. Seite eins bis Seite siebenundzwanzig, alle in der Originalheftung.
 > 제가 쪽수를 같이 읽어서 이중 확인을 하겠습니다. 1쪽부터 27쪽까지, 모두 원래 제본 그대로입니다.
 
-**GRUBER:** Moment. Das Inhaltsverzeichnis am Anfang nennt achtundzwanzig Seiten. Fehlt eine Seite, Frau Pohl?
+**GRUBER:** Moment. Das Inhaltsverzeichnis am Anfang nennt achtundzwanzig Seiten. Fehlt eine Seite, Frau Pichler?
 > 잠깐만요. 맨 앞 목차에는 28쪽이라고 되어 있습니다. 한 쪽이 빠졌나요, 폴 박사님?
 
 **POHL:** Das kann nicht sein. Ich habe den Vertrag vor drei Wochen noch durchgesehen, da war er vollständig. Die letzte Seite trägt die Unterschriften, das weiß ich genau.
@@ -391,7 +391,7 @@
 **HANNA:** Das müssen wir trotzdem prüfen. Ich notiere die Namen der Handwerksfirma, die Arbeitstage und die Schlüsselübergabe.
 > 그래도 확인해야 해요. 시공업체 이름, 작업일, 열쇠 인계를 적어 두겠습니다.
 
-**GRUBER:** Gut. Und wir fertigen sofort Kopien aller übrigen Seiten an, bevor noch etwas passiert. Frau Pohl, was stand auf der letzten Seite, soweit Sie sich erinnern?
+**GRUBER:** Gut. Und wir fertigen sofort Kopien aller übrigen Seiten an, bevor noch etwas passiert. Frau Pichler, was stand auf der letzten Seite, soweit Sie sich erinnern?
 > 좋습니다. 그리고 무슨 일이 더 생기기 전에 나머지 쪽을 즉시 복사하겠습니다. 폴 박사님, 기억하시는 한 마지막 쪽에 무엇이 적혀 있었나요?
 
 **POHL:** Die Namen der Begünstigten und die Unterschriften der Treugeber, dazu der Stempel einer englischen Gesellschaft. Ich habe den Stempel immer für Dekoration gehalten, aber ich sehe jetzt, dass er wichtig war.
@@ -411,7 +411,7 @@
 **KELLER:** Da steht ein Verweis auf eine Londoner Gesellschaft, ohne Namen, nur mit dem Kürzel «Fid. Ltd.» und einer Nummer. Ich vermute, es ist ein Treuhänder, der als Gegenzeichner fungiert.
 > 런던 회사를 가리키는 표기가 있는데 이름은 없고 약자 Fid. Ltd.와 번호만 있어요. 공동 서명자 역할을 하는 수탁자일 거라고 추측해요.
 
-**GRUBER:** Dann deckt sich das mit Frau Pohls Erinnerung an den Stempel. Die Seite war nicht einfach irgendeine Seite, sie enthielt die Verbindung nach England.
+**GRUBER:** Dann deckt sich das mit Frau Pichlers Erinnerung an den Stempel. Die Seite war nicht einfach irgendeine Seite, sie enthielt die Verbindung nach England.
 > 그렇다면 폴 박사님이 기억하는 도장과 일치합니다. 그 쪽은 아무 쪽이 아니라 영국으로 가는 연결을 담고 있었어요.
 
 **HANNA:** Und wer außer uns wusste, dass wir heute das Original sichten? Der Radfahrer, die Kammer, die Handwerker, ich weiß nicht, welche Tür ich zuerst aufstoßen soll.
@@ -420,13 +420,13 @@
 **GRUBER:** Der Radfahrer ist übrigens ein Privatdetektiv, der von einer Wiener Kanzlei beauftragt wurde. Mehr wissen wir noch nicht, aber der Auftrag kam vor drei Tagen, also vor Ihrer Ankunft.
 > 참고로 그 자전거 탄 사람은 빈의 한 법률사무소가 고용한 사립탐정입니다. 아직 더 많은 건 모르지만, 의뢰는 사흘 전에 들어왔어요. 당신이 도착하기 전입니다.
 
-**KELLER:** Dann hat jemand Frau Pohl schon länger im Visier. Hanna, sei vorsichtig, die Gegenseite räumt auf und sie wirkt dabei sehr genau.
+**KELLER:** Dann hat jemand Frau Pichler schon länger im Visier. Hanna, sei vorsichtig, die Gegenseite räumt auf und sie wirkt dabei sehr genau.
 > 그렇다면 누군가 폴 변호사를 이미 오래 지켜본 거예요. 한나, 조심해요. 상대는 정리를 하고 있고 아주 정확하게 하고 있어요.
 
 **HANNA:** Wir sichern die Zeugin und die Unterlagen heute Nacht, und morgen früh rekonstruieren wir die Seite. Eine Seite verschwindet nicht spurlos, sie hat Kopien, Erinnerungen und Abdrücke.
 > 오늘 밤 증인과 서류를 보호하고, 내일 아침에 그 쪽을 복원할 거예요. 한 쪽이 흔적 없이 사라지진 않아요. 사본과 기억과 자국이 남아 있으니까요.
 
-**GRUBER:** Ich organisiere einen Streifenwagen vor der Kanzlei und einen Beamten an Frau Pohls Wohnung. Frau Becker, Hanna, wenn Sie wollen, sage ich ab jetzt auch du.
+**GRUBER:** Ich organisiere einen Streifenwagen vor der Kanzlei und einen Beamten an Frau Pichlers Wohnung. Frau Becker, Hanna, wenn Sie wollen, sage ich ab jetzt auch du.
 > 사무실 앞에 순찰차를 두고 폴 박사님 집에도 경찰관을 배치하겠습니다. 베커 씨, 아니, 한나, 괜찮다면 이제 저도 말을 놓겠습니다.
 
 **HANNA:** Gern, Florian. Dann fangen wir beim Du an und arbeiten uns durch die Nacht.

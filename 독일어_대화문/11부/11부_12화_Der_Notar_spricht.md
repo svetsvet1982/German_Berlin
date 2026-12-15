@@ -226,7 +226,7 @@
 **HANNA:** Das ist ein ungewöhnlich genauer Anspruch an sich selbst. Vielleicht deshalb haben Sie so lange überlebt, als Vertrauensperson.
 > 자신에 대한 놀라울 만큼 엄격한 기준이네요. 그래서 신뢰받는 인물로 그렇게 오래 살아남았는지도 모르겠어요.
 
-**AURICH:** Danke für das Kompliment, wenn es eines war. Die Sammelstellen waren drei Gesellschaften, die ich Ihnen schon genannt haben dürfte: die Zuger Stiftung, die Wiener Treuhand von Frau Pohl und ein historisches Forschungsinstitut in Berlin.
+**AURICH:** Danke für das Kompliment, wenn es eines war. Die Sammelstellen waren drei Gesellschaften, die ich Ihnen schon genannt haben dürfte: die Zuger Stiftung, die Wiener Treuhand von Frau Pichler und ein historisches Forschungsinstitut in Berlin.
 > 칭찬이라면 감사합니다. 집결지는 이미 말씀드렸을 법한 세 법인이었습니다. 추크의 재단, 폴 변호사의 빈 수탁회사, 그리고 베를린의 한 역사 연구소.
 
 **JUDITH:** Das Institut ist der Punkt, den wir für die Anklage brauchen. Welche Rolle spielte der Institutsleiter, Professor Lauterbach?
@@ -276,7 +276,7 @@
 **GRUBER:** Frau Doktor Maier, ich habe gerade mit meiner Kollegin gesprochen. Der Schlüssel aus Aurichs Koffer gehört zu einem Schließfach im Bahnhof Zürich, und es ist auf den Namen einer Briefkastenfirma gemietet, deren Adresse in London liegt.
 > 마이어 박사님, 방금 제 동료와 이야기했습니다. 아우리히 가방의 열쇠는 취리히 역 사물함 것이고, 런던에 주소를 둔 우편함 회사 명의로 임대되어 있어요.
 
-**HANNA:** London schon wieder. Lisl Pohls Treuhandvertrag trug den Stempel einer englischen Gesellschaft, und die Briefe wurden mit M. H. unterschrieben. Alles fließt in dieselbe Richtung.
+**HANNA:** London schon wieder. Lisl Pichlers Treuhandvertrag trug den Stempel einer englischen Gesellschaft, und die Briefe wurden mit M. H. unterschrieben. Alles fließt in dieselbe Richtung.
 > 또 런던이네요. 리슬 폴의 수탁 계약서에는 영국 회사의 도장이 있었고 편지는 M. H.로 서명됐어요. 모든 게 같은 방향으로 흘러요.
 
 **JUDITH:** Dann ist das unser Kontrollpunkt. Ich werde ihn fragen, was in dem Schließfach liegt, ohne ihm zu sagen, dass wir wissen, auf wen es lautet. Wenn er ehrlich ist, nennt er den Namen von selbst.
@@ -367,10 +367,10 @@
 **JUDITH:** Können Sie diese Schrift beschreiben?
 > 그 필체를 설명해 주실 수 있나요?
 
-**AURICH:** Blaue Tinte, eine Schleife am H, ein kräftiger Strich unter dem M. Frau Pohl hat Ihnen vermutlich dasselbe gesagt, und ich bestätige es. Mehr kann ich nicht sagen, ohne zu erfinden.
+**AURICH:** Blaue Tinte, eine Schleife am H, ein kräftiger Strich unter dem M. Frau Pichler hat Ihnen vermutlich dasselbe gesagt, und ich bestätige es. Mehr kann ich nicht sagen, ohne zu erfinden.
 > 파란 잉크, H의 고리, M 아래의 굵은 선이에요. 폴 변호사도 아마 같은 말씀을 하셨을 텐데 제가 확인해 드립니다. 지어내지 않고는 이 이상 말할 수 없어요.
 
-**HANNA:** Danke. Das deckt sich mit der Beschreibung von Frau Pohl, ohne dass Sie sie kannten. Das ist für uns ein Beleg für die Verlässlichkeit Ihrer Angaben.
+**HANNA:** Danke. Das deckt sich mit der Beschreibung von Frau Pichler, ohne dass Sie sie kannten. Das ist für uns ein Beleg für die Verlässlichkeit Ihrer Angaben.
 > 감사합니다. 폴 변호사의 설명과 일치하는데, 박사님은 그걸 모르셨죠. 우리에게는 진술의 신뢰성을 보여 주는 증거예요.
 
 **AURICH:** Dann hat meine Strenge sich ausgezahlt. Ich möchte nun erklären, dass ich bereit bin, in der Hauptverhandlung vor dem Oberlandesgericht Berlin als Zeuge aufzutreten. Mein Verteidiger hat die Erklärung vorbereitet.
@@ -402,7 +402,7 @@
 **JUDITH:** Ich fahre mit dem Zug um sechzehn Uhr dreißig nach Berlin, damit die Akten morgen früh auf meinem Schreibtisch liegen. Und du?
 > 나는 16시 30분 기차로 베를린에 가서 서류가 내일 아침 내 책상에 있게 할 거야. 너는?
 
-**HANNA:** Ich bleibe noch bis morgen, wegen der Schriftvergleichung mit Frau Pohl. Danach fliege ich zurück. Kannst du mir bitte die Gleisnummer sagen, damit ich dich noch bis zum Zug begleite?
+**HANNA:** Ich bleibe noch bis morgen, wegen der Schriftvergleichung mit Frau Pichler. Danach fliege ich zurück. Kannst du mir bitte die Gleisnummer sagen, damit ich dich noch bis zum Zug begleite?
 > 나는 폴 변호사와의 필적 비교 때문에 내일까지 남아. 그 뒤에 비행기로 돌아가. 기차까지 배웅할 수 있게 승강장 번호 좀 알려 줄래?
 
 **JUDITH:** Gleis acht, laut Tafel. Und hier, nimm den Apfel, ich habe ihn vergessen zu essen, und er würde mir im Zug nur auf den Boden rollen.
