@@ -52,6 +52,18 @@
 **HANNA:** Danke, das beruhigt mich ein bisschen. Dann gehe ich jetzt zum Markt, denn ich habe noch nicht gefrühstückt und weiß, dass man hier das beste Brot der Stadt bekommt.
 > 감사합니다, 조금 안심이 되네요. 그럼 시장에 가겠습니다. 아직 아침을 안 먹었고, 이곳이 시내에서 가장 맛있는 빵을 판다고 들었어요.
 
+**DIREKTORIN:** Dann empfehle ich Ihnen das Kürbisbrot am zweiten Stand links. Und sollte sich die Agentur bei Ihnen melden, rufen Sie mich bitte an, bevor Sie etwas unterschreiben.
+> 그럼 왼쪽 두 번째 가판의 호박빵을 추천합니다. 그리고 그 대행사에서 연락이 오면 서명하기 전에 저에게 전화 주세요.
+
+**HANNA:** Das mache ich. Eine letzte Frage: Ab wann sind die Protokolle der Nacht gesichert, ab dem Zeitpunkt der Änderung oder erst seit heute früh?
+> 그렇게 할게요. 마지막 질문입니다. 지난밤 로그는 언제부터 보존된 건가요, 변경 시점부터인가요 아니면 오늘 아침부터인가요?
+
+**DIREKTORIN:** Erst seit heute früh, leider. Wir haben die Änderung erst bemerkt, als die Nachtschicht die Zimmerliste mit dem Ausdruck verglich. Deshalb ist die Spur so dünn.
+> 안타깝게도 오늘 아침부터예요. 야간 근무자가 객실 목록을 출력물과 대조하다가 변경을 알아챘거든요. 그래서 흔적이 얇습니다.
+
+**HANNA:** Dann müssen wir mit dem arbeiten, was da ist. Danke für Ihre Offenheit, Frau Direktorin.
+> 그럼 있는 것으로 일해야겠네요. 솔직하게 말씀해 주셔서 감사합니다, 지배인님.
+
 ## Szene 2 — Zentralmarkt (Centrālais tirgus) · D-24, 중앙시장 오전
 
 **HANNA:** Entschuldigung, sprechen Sie Deutsch? Mein Lettisch ist leider nur zum Bestellen von Kaffee gut genug.
@@ -456,6 +468,41 @@
 
 **KALNIŅA:** Das reicht mir. Dann sehen wir uns um drei. Ich bitte Sie, bis dahin keine Fragen der Presse zu beantworten.
 > 그거면 충분합니다. 그럼 3시에 뵙죠. 그때까지 언론 질문에는 답하지 말아 주세요.
+
+## Szene 11 — Gesicherter Raum im Ministerium · D-21, 외무부 보안실, 오후
+
+**HANNA:** Hier sind die beiden Blätter. Ich habe sie unter der Lupe angesehen. Das Papier ist ein ganz gewöhnliches Offsetpapier, Weißgrad und Gewicht stimmen mit dem überein, das Ihre Kanzlei verwendet. Wer das wusste, hat sich Mühe gegeben.
+> 두 장 여기 있어요. 돋보기로 봤습니다. 종이는 아주 평범한 오프셋 용지이고 백색도와 무게가 이곳 사무국이 쓰는 것과 일치해요. 그걸 안 사람은 공을 들인 겁니다.
+
+**KALNIŅA:** Das erstaunt mich. Dieses Papier bekommen wir nur über einen einzigen Lieferanten. Wie kann ein Fälscher es bekommen?
+> 놀랍군요. 이 종이는 한 공급업체를 통해서만 들어오는데, 위조범이 어떻게 구했을까요?
+
+**HANNA:** Vielleicht hat er es nicht bei Ihrem Lieferanten gekauft, sondern in einem Papiergroßhandel mit gleichem Hersteller. Das lässt sich an der Prägung am Rand sehen, aber das müssen wir im Labor bestätigen lassen.
+> 어쩌면 그쪽 공급업체가 아니라 같은 제조사의 지류 도매상에서 샀을 수도 있어요. 가장자리 엠보싱으로 알 수 있지만 실험실에서 확인해야 합니다.
+
+**ROTH:** Und der Druck? Wirkt das auf Sie wie ein Tintenstrahl oder wie ein Laser?
+> 인쇄는 어때요? 잉크젯인가요, 레이저인가요?
+
+**HANNA:** Laserdruck, aber nicht aus einem Bürogerät. Die Zeilen sind zu sauber, die Ränder zu gleichmäßig. Ich würde auf eine professionelle Druckerei tippen, die sehr schnell sehr viele Kopien erzeugt hat.
+> 레이저 인쇄인데 사무용 기기는 아닙니다. 줄이 너무 깨끗하고 여백이 너무 고르거든요. 아주 짧은 시간에 대량 복사를 한 전문 인쇄소로 보입니다.
+
+**KALNIŅA:** Und die Unterschrift? Der Minister sagt, er habe nie ein solches Papier gesehen, aber der Schriftzug sieht aus wie seiner.
+> 서명은요? 장관님은 이런 문서를 본 적도 없다고 하시는데 필체는 장관님과 비슷해 보이네요.
+
+**HANNA:** Sie sieht aus wie seiner, bis auf den Abstrich beim letzten Buchstaben. Er setzt dort immer durch, hier ist die Linie aber zu gleichmäßig, wie nachgezeichnet. Ich vermute eine Vorlage aus einem öffentlichen Dokument.
+> 마지막 글자의 내리긋기만 빼면 비슷해 보여요. 장관님은 거기서 늘 힘을 주고 긋는데, 여기 선은 너무 균일해서 따라 그린 것 같아요. 공개 문서에서 가져온 견본일 가능성이 높습니다.
+
+**ROTH:** Dann haben wir jemanden, der sehr genau recherchiert, aber eine kleine Gewohnheit nicht kennt. Das ist ein Anfang.
+> 그럼 아주 꼼꼼히 조사하면서도 작은 습관 하나는 모르는 사람이 있다는 거네요. 출발점이 됩니다.
+
+**HANNA:** Ich würde noch etwas anderes zur Vorsicht sagen: Das Schreiben wirkt mit Absicht plump. Es soll von Journalisten sofort als Fälschung erkannt werden und dennoch Wirkung entfalten. Es geht nicht um Täuschung allein, sondern um Verunsicherung.
+> 신중하게 한 가지 더 말하자면, 이 서한은 일부러 조잡해 보이게 만든 듯합니다. 기자들이 곧바로 위조임을 알아채고도 효과가 나도록요. 속이는 게 아니라 불안을 일으키는 게 목적이에요.
+
+**KALNIŅA:** Das ist eine beunruhigende Beobachtung. Dann wäre die Fälschung selbst die Botschaft.
+> 불안한 관찰이네요. 그러면 위조 자체가 메시지겠군요.
+
+**HANNA:** Ja, und die Botschaft heißt: Euer Staat spricht mit zwei Zungen. Genau das hat dieses Land schon einmal erlebt, und es weiß, wie weh es tut.
+> 네, 그리고 메시지는 이겁니다. 당신들의 국가는 두 개의 혀로 말한다. 이 나라는 이미 그걸 한 번 겪었고 얼마나 아픈지 압니다.
 
 ## Schlüsselausdrücke (핵심 표현)
 

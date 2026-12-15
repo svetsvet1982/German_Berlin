@@ -182,6 +182,21 @@
 **HANNA:** Ich weiß nur, dass man erst zuhören muss, bevor man urteilen darf. Das hast du mir beigebracht, in der Schule und zu Hause.
 > 저는 판단하기 전에 먼저 들어야 한다는 것만 알아요. 그건 엄마가 학교에서도 집에서도 가르쳐 주셨어요.
 
+**RENATE:** Darf ich dich etwas fragen, bevor wir weitermachen? Bist du böse auf mich, oder bist du nur müde und sagst es nicht?
+> 계속하기 전에 하나 물어봐도 될까? 너는 내게 화가 났니, 아니면 그저 피곤해서 말을 안 하는 거니?
+
+**HANNA:** Ich bin beides ein bisschen, und das ist in Ordnung. Wütend bin ich nicht auf dich als Mensch, sondern auf das, was damals mit dir gemacht wurde, und auf das, was du anderen angetan hast.
+> 둘 다 조금씩 그래요, 그래도 괜찮아요. 사람으로서의 엄마에게 화난 게 아니라 그때 엄마에게 가해진 일과 엄마가 다른 사람들에게 한 일에 화가 난 거예요.
+
+**RENATE:** Das ist ehrlich, und ich bin dankbar dafür. Ich hätte mehr Angst gehabt, wenn du gesagt hättest, es sei alles nicht so schlimm.
+> 솔직하구나, 고맙다. 네가 다 그리 나쁘지 않다고 말했다면 더 무서웠을 거야.
+
+**HANNA:** Dann machen wir weiter, aber vorher trinken wir einen Schluck Tee, er ist inzwischen genau richtig. Möchtest du noch ein Stück Brot dazu?
+> 그럼 계속하되, 그 전에 차를 한 모금 마셔요, 지금 딱 알맞아요. 빵도 한 조각 드실래요?
+
+**RENATE:** Gern, aber nur mit etwas Butter, ich muss auf meinen Blutdruck achten. Dein Arzt hat dir wahrscheinlich nie gesagt, dass man sich auch vom Reden den Magen verderben kann.
+> 좋아, 버터만 조금 발라서. 혈압을 조심해야 하거든. 네 의사가 말을 많이 해도 속이 상할 수 있다고는 아마 말해 준 적 없겠지.
+
 ## Szene 5 — Wohnzimmer · 거실, 장례식 사진 정리
 
 **RENATE:** Komm, lass uns ins Wohnzimmer gehen, ich möchte dir etwas zeigen. Auf dem Sofa ist mehr Platz, und ich habe die Schachtel mit den Fotos ohnehin schon lange wegräumen wollen.

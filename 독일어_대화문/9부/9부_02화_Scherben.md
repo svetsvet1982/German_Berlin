@@ -107,6 +107,15 @@
 **KONRAD:** Ich vergrabe nichts, Hanna. Ich habe es gestern schon der Revision gemeldet. Die Zeile steht in einem Vermerk, den Frau Dr. Rauch heute bekommt. Alles bleibt auf dem Dienstweg.
 > 난 아무것도 묻지 않는다, 한나. 어제 이미 감사부에 보고했어. 그 줄은 라우흐 박사가 오늘 받는 메모에 들어 있다. 모든 건 공식 경로로 남아 있어.
 
+**HANNA:** Dann bin ich beruhigt. Eine letzte Frage zu vorhin: Warum hast du Hartmann gegenüber gesagt, dass vier der elf Karten aus deinem eigenen Bereich stammen? Das hätte er auch selbst nachlesen können.
+> 그럼 안심이에요. 아까 일에 대해 마지막으로 하나만요. 왜 하르트만에게 11장 중 4장이 당신 부서 소속이라고 말했어요? 그는 직접 찾아볼 수도 있었잖아요.
+
+**KONRAD:** Gerade deshalb. Wenn man ihm etwas freiwillig sagt, das er ohnehin findet, hält er einen für glaubwürdig. Wenn man es ihm verschweigt, sucht er nach dem, was man sonst noch verschweigt. Das habe ich in dreißig Jahren gelernt.
+> 바로 그래서야. 그가 어차피 찾을 걸 자발적으로 말하면 믿을 만하다고 여기지. 숨기면 그 밖에 또 뭘 숨기는지 찾기 시작하고. 30년 동안 배운 거란다.
+
+**HANNA:** Das ist ein guter Rat, den ich mir merke. Also bis vier Uhr, mit der Bewertung in der Hand.
+> 좋은 조언이라 기억해 둘게요. 그럼 4시에, 평가서를 손에 들고 뵙겠습니다.
+
 ## Szene 4 — Kleiner Analyseraum, Whiteboard · 같은 날 10시 30분
 
 **YUSUF:** Okay, Matrix auf der Tafel. Die erste Achse ist der Grad der Offenlegung: Was ist verloren gegangen und wie nackt stehen wir jetzt da? Stufe eins ist ein Name, Stufe vier ist ein komplettes Verfahren.
@@ -147,6 +156,27 @@
 
 **YUSUF:** Das kann ich dir bis zum Nachmittag liefern. Ich gleiche die Zutrittsprotokolle des Hauptgebäudes mit den Dienstplänen ab. Wer nirgendwo eingetragen war, steht dann in rot.
 > 오후까지 줄 수 있어. 본관 출입 기록을 근무표와 대조할게. 어디에도 기재되지 않은 사람은 빨간색으로 뜰 거야.
+
+**HANNA:** Zusätzlich müssen wir festhalten, welche Maßnahmen wir sofort einleiten. Ich schlage drei vor: Erstens sperren wir alle Karten der Serie G, auch die der Unbeteiligten. Zweitens wechseln wir die Treffpunkte, die im Quellenbuch standen. Drittens lassen wir sämtliche Führungsregeln beider Quellen neu festlegen.
+> 그리고 즉시 취할 조치도 기록해야 해. 세 가지를 제안할게. 첫째, G 시리즈 카드를 무고한 사람 것까지 전부 차단한다. 둘째, 장부에 있던 접선 장소를 바꾼다. 셋째, 두 정보원의 관리 규칙을 전부 새로 정한다.
+
+**YUSUF:** Das erste ist sofort umgesetzt, die Karten sind seit Mitternacht gesperrt. Beim zweiten fehlt uns Personal, weil die Quellenführer gerade im Urlaub oder in Fortbildungen sitzen. Beim dritten brauchen wir die Unterschrift von oben.
+> 첫 번째는 이미 시행됐어, 카드는 자정부터 차단돼 있어. 두 번째는 사람이 모자라, 정보원 담당관들이 휴가나 연수 중이야. 세 번째는 윗선 서명이 필요해.
+
+**HANNA:** Dann schreibe ich in die Spalte »Verantwortlich« jeweils einen Namen und eine Frist. Eine Maßnahme ohne Frist ist nur ein guter Vorsatz, und davon haben wir genug.
+> 그럼 "담당자" 칸에 각각 이름과 기한을 쓸게. 기한 없는 조치는 그저 좋은 다짐일 뿐이고, 그런 건 충분히 많아.
+
+**YUSUF:** Ich liebe es, wenn du so redest. Das klingt wie ein Motivationsplakat für Bürokraten. Soll ich eine Spalte »Risiko bei Nichtumsetzung« anlegen?
+> 네가 그렇게 말하는 거 좋아해. 공무원용 동기부여 포스터 같잖아. "미시행 시 위험" 칸도 만들까?
+
+**HANNA:** Unbedingt. Und eine Spalte »Wer hat das gegengelesen«. Nach gestern Nacht möchte ich nicht, dass irgendetwas in diesem Dokument nur von einem einzigen Paar Augen geprüft wurde.
+> 꼭. 그리고 "누가 교차 검토했나" 칸도. 어젯밤 이후로 이 문서의 어떤 것도 한 쌍의 눈으로만 검토된 상태가 되는 건 원치 않아.
+
+**YUSUF:** Vier-Augen-Prinzip, verstanden. Und weil wir beide die Autoren sind, braucht jede Zeile noch einen Dritten. Ich schlage Paul vor, der liest sowieso alles dreimal.
+> 4눈 원칙, 알겠어. 우리 둘이 작성자니까 각 줄마다 제3자도 필요해. Paul을 제안할게, 그는 어차피 뭐든 세 번씩 읽잖아.
+
+**HANNA:** Nein, nicht Paul. Er ist Außenstehender, und ich möchte Konrad als internen Gegenleser. Hartmann liest die Endfassung, aber nicht die Entwürfe.
+> 아니, Paul은 안 돼. 그는 외부인이고 나는 내부 교차 검토자로 Konrad를 원해. 하르트만은 최종본을 읽지만 초안은 안 읽어.
 
 ## Szene 5 — Kantine, Essensausgabe · 같은 날 12시 15분
 
@@ -209,6 +239,18 @@
 **HANNA:** Schreiben Sie es auf, mit meinem Namen daneben. Ich habe nichts, das ich in dieser Kette verstecken müsste.
 > 적으세요, 제 이름도 옆에요. 이 사슬에 숨길 건 아무것도 없습니다.
 
+**PAUL:** Das nehme ich Ihnen ab. Dann zu etwas Praktischem: Das Bundesamt kann die Einwohnermeldedaten der Anwohner rund um die Lübecker Straße abfragen, wenn Sie eine Begründung liefern. Ich brauche aber einen Bezug zu einem konkreten Verdacht, sonst scheitert der Antrag an der Datenschutzaufsicht.
+> 믿겠습니다. 그럼 실무로 가죠. 근거를 대시면 헌법보호청이 뤼베커 거리 주변 주민의 주민등록 정보를 조회할 수 있습니다. 하지만 구체적 혐의와의 관련이 필요합니다, 안 그러면 신청이 정보보호 감독기관에서 막힙니다.
+
+**HANNA:** Ein konkreter Bezug ist der Fußabdruck an der Wohnungstür und die Beobachtung einer Nachbarin, die am Vortag einen großen, dunkelhaarigen Mann mit leichtem Hinken am Haus von Frau Wendt gesehen hat. Ich kann beides schriftlich begründen.
+> 구체적 관련으로는 현관문의 발자국과, 전날 한 이웃이 키 크고 머리 짙은 다리를 살짝 저는 남자를 봤다는 관찰이 있습니다. 둘 다 서면으로 근거를 댈 수 있습니다.
+
+**PAUL:** Dann reichen Sie es heute Abend ein. Ich sorge dafür, dass es auf meinem Schreibtisch landet und nicht in der Poststelle. Und noch eins: Wenn Ihnen etwas auffällt, rufen Sie mich direkt an, nicht über die Zentrale.
+> 그럼 오늘 저녁 제출하세요. 우편실이 아니라 제 책상에 도착하게 하겠습니다. 그리고 하나 더, 눈에 띄는 게 있으면 교환대 말고 제게 직접 전화하세요.
+
+**HANNA:** Das mache ich. Auch dafür gilt: Dienstweg, aber in diesem Fall mit Ihrer Durchwahl.
+> 그렇게 할게요. 그것도 공식 경로가 원칙이지만, 이 경우엔 당신의 직통 번호로요.
+
 ## Szene 7 — U2 Richtung Pankow · 같은 날 18시 10분
 
 **YUSUF:** So, ein Fahrschein für zwei, und bevor du etwas sagst: Ja, ich habe tatsächlich beide entwertet, selbst wenn der Kontrolleur uns erkennen würde. Ich bin ein Gesetzestreuer im Dienst und privat.
@@ -240,6 +282,15 @@
 
 **HANNA:** Danke, ich bin Weltmeisterin im gelangweilten Gesicht. Wir steigen an der Vinetastraße aus, richtig? Von dort sind es vier Minuten zu Fuß.
 > 고마워, 나는 지루한 표정 세계 챔피언이야. 비네타 거리에서 내리는 거 맞지? 거기서 걸어서 4분이야.
+
+**YUSUF:** Stimmt. Übrigens, weil du vorhin im Büro nichts gegessen hast: In meiner Jackentasche ist ein Müsliriegel, sehr alt, aber nicht gefährlich. Nimm ihn, sonst fällst du in Pankow um.
+> 맞아. 그리고 아까 사무실에서 아무것도 안 먹었으니까, 내 재킷 주머니에 시리얼 바가 있어, 꽤 오래됐지만 위험하진 않아. 받아, 안 그러면 판코프에서 쓰러질 거야.
+
+**HANNA:** Du hast mir heute schon die Currywurst bezahlen lassen, jetzt bekomme ich auch noch Sachen aus deiner Tasche. Ich fürchte, ich schulde dir langsam mehr als einen Kaffee.
+> 오늘 이미 커리부어스트를 내게 사게 하더니 이제 네 주머니 속 물건까지 받네. 점점 커피 한 잔보다 더 많은 빚을 지는 것 같아.
+
+**YUSUF:** Wir schreiben es in eine Liste, die Spalte heißt »Verbindlichkeiten, ungeklärt«. Aber gut, der Zug wird langsamer, ich glaube, wir sind gleich da. Zu viel Verantwortung in einem Wagen macht mich nervös.
+> 목록에 적자, 칸 이름은 "미결 채무". 아무튼 열차가 느려지네, 곧 도착인 것 같아. 한 칸에 책임이 너무 많이 실려 있으면 나는 불안해져.
 
 **YUSUF:** Genau, und wir gehen getrennt, du vorneweg, ich zwanzig Meter hinter dir. Mein Telefon hat nur den Vollmond als Hintergrundbild, falls jemand fragt.
 > 맞아, 그리고 따로 가자, 너는 앞에서, 나는 네 뒤 20미터에서. 누가 물으면 내 휴대전화 배경 화면은 보름달뿐이야.
@@ -273,7 +324,13 @@
 **HANNA:** Zumindest nicht von außen. Ich öffne jetzt mit dem Ersatzschlüssel. Die Tür geht leicht auf, es ist kein Mensch zu hören.
 > 적어도 바깥쪽으로는 그래. 이제 비상 열쇠로 열게. 문이 쉽게 열려, 사람 소리는 안 들려.
 
-## Szene 9 — Lotses Wohnung · 같은 日 19시 05분
+**YUSUF:** Ich bleibe an der Tür und halte sie mit dem Fuß offen. Falls es Probleme gibt, bist du in drei Sekunden draußen. Sag mir bitte, was du siehst, Satz für Satz, damit das Protokoll später stimmt.
+> 나는 문가에서 발로 문을 열어 둘게. 문제가 생기면 3초 안에 나올 수 있어. 보이는 걸 문장 하나씩 말해 줘, 나중에 조서가 맞도록.
+
+**HANNA:** Der Flur ist leer, die Schuhe stehen ordentlich nebeneinander, ein Paar fehlt. Die Jacke an der Garderobe, die Lotse immer trug, hängt nicht da. Das Licht im Wohnzimmer ist aus, aber die Heizung läuft auf Stufe zwei.
+> 복도는 비었고 신발이 가지런히 놓여 있는데 한 켤레가 없어. Lotse가 늘 입던 재킷은 옷걸이에 없어. 거실 불은 꺼져 있지만 난방은 2단으로 돌고 있어.
+
+## Szene 9 — Lotses Wohnung · 같은 날 19시 05분
 
 **YUSUF:** Das ist erstaunlich ordentlich. Zwei Tassen sind abgespült und stehen im Abtropfgitter, und im Kühlschrank liegt Brot, das noch nicht schimmelt. Er ist erst vor wenigen Tagen gegangen.
 > 의외로 정돈되어 있어. 컵 두 개가 씻겨서 건조대에 있고 냉장고에 곰팡이 안 핀 빵이 있어. 며칠 전에 막 떠난 거야.
@@ -311,6 +368,18 @@
 **HANNA:** Dann haben wir etwas, das ein Labor vergleichen kann. Ich gebe es in eine Beweismitteltüte mit Datum und Uhrzeit, und du unterschreibst als Zeuge neben mir.
 > 그럼 연구소에서 비교할 수 있는 게 생겼네. 날짜와 시각을 적어 증거 봉투에 넣고, 내 옆에 증인으로 서명해 줘.
 
+**YUSUF:** Unterschrieben. Schau mal, im Papierkorb liegt ein zusammengeknüllter Kassenzettel von einer Apotheke in Wien, vom Freitag. Ein Mann, der nie aus Berlin herauskommt, kauft dort Kopfschmerztabletten?
+> 서명했어. 이것 봐, 휴지통에 구겨진 빈의 약국 영수증이 있어, 금요일 자. 베를린을 거의 벗어나지 않는 사람이 거기서 두통약을 샀다고?
+
+**HANNA:** Das ist ein Hinweis, den wir ernst nehmen. Entweder war er selbst in Wien, oder jemand hat den Zettel dort platziert. Ich fotografiere ihn und lege ihn in eine zweite Tüte, bevor ich ihn zu einem Schluss verleite.
+> 진지하게 받아들일 단서야. 그 자신이 빈에 있었거나, 누가 거기 영수증을 놓았거나. 촬영하고 두 번째 봉투에 넣을게, 어떤 결론에 이끌리기 전에.
+
+**YUSUF:** Wien taucht jedenfalls in diesem Fall zum zweiten Mal auf. Eberle sollte dort in einer Besprechung sein, und jetzt der Zettel. Ich schreibe es als Auffälligkeit, nicht als Verdacht, wie du gesagt hast.
+> 어쨌든 이 사건에서 빈이 두 번째로 나오네. Eberle은 거기서 회의 중이었어야 하는데 이제 영수증까지. 네 말대로 의혹이 아니라 이상 징후로 적을게.
+
+**HANNA:** Genau so. Ich will mir kein Bild bauen, das ich später nur noch verteidigen kann. Im Moment zählen Fakten, Daten, Uhrzeiten.
+> 정확히 그렇게. 나중에 방어만 하게 될 그림을 미리 만들고 싶지 않아. 지금은 사실, 날짜, 시각이 중요해.
+
 ## Szene 10 — Vor dem Haus in Pankow · 같은 날 20시 10분
 
 **YUSUF:** Ich habe gerade die Forensik erreicht, sie schicken noch heute Nacht ein Team. Was machen wir bis dahin?
@@ -333,6 +402,24 @@
 
 **KONRAD:** Dann ist das mehr als eine undichte Stelle. Das ist ein Zusammenhang, der bis nach Polen reicht. Warte auf die Forensik, fass nichts weiter an, und morgen früh will ich euch beide mit der fertigen Bewertung bei mir sehen.
 > 그렇다면 이건 단순한 유출 지점이 아니야. 폴란드까지 이어지는 연관이다. 감식반을 기다리고 더는 만지지 말고, 내일 아침 완성된 평가서를 들고 두 사람 모두 내게 오너라.
+
+**HANNA:** Verstanden. Konrad, noch eine Sache: Bei Kiebitz hat ein Anruf aus dem Haus eine Warnung ausgesprochen. Wer könnte so etwas außer dir veranlasst haben? Ich frage nicht aus Misstrauen, sondern um den Kreis sauber zu ziehen.
+> 알겠어요. Konrad, 하나 더요. Kiebitz에게는 조직에서 온 전화가 경고를 했어요. 당신 말고 누가 그런 걸 시켰을 수 있죠? 불신해서가 아니라 범위를 깔끔히 정하려고 묻는 거예요.
+
+**KONRAD:** Ich habe niemanden angewiesen, Kiebitz zu warnen. Wenn es jemand getan hat, dann ohne meine Kenntnis, und dann ist es eine Information, die uns weiterbringt. Schreib es in die Bewertung, und ich unterschreibe es.
+> 난 누구에게도 Kiebitz에게 경고하라고 지시한 적 없다. 누군가 했다면 내 모르게 한 거고, 그렇다면 우리를 앞으로 나아가게 할 정보다. 평가서에 쓰면 내가 서명하마.
+
+**HANNA:** Das tue ich. Gute Nacht, Konrad. Und danke, dass du heute Morgen vor mir gestanden hast.
+> 그렇게 할게요. 안녕히 주무세요, Konrad. 그리고 오늘 아침 제 앞에 서 줘서 고마워요.
+
+**KONRAD:** Dafür bin ich da. Schlaf, wenn du kannst.
+> 그러려고 있는 거란다. 잘 수 있으면 자거라.
+
+**YUSUF:** Das Team von der Forensik ist da, ich sehe den Transporter. Soll ich sie hineinführen, oder willst du es machen?
+> 감식팀이 왔어, 운송차가 보여. 내가 안으로 안내할까, 아니면 네가 할래?
+
+**HANNA:** Ich mache es, weil ich die Reihenfolge der Spuren erklären muss. Danach fahren wir zurück und schreiben die Bewertung zu Ende.
+> 내가 할게, 흔적 순서를 설명해야 하니까. 그다음에 돌아가서 평가서를 마무리하자.
 
 ## Schlüsselausdrücke (핵심 표현)
 

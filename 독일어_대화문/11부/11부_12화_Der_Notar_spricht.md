@@ -417,8 +417,20 @@
 **HANNA:** Und wir wissen, dass er am zehnten März aussagt, in Berlin, und dass er dort sein wird, als Zeuge mit Gewissen oder als Zeuge mit Plan. Ich bin gespannt, was von beidem es ist.
 > 그리고 그가 3월 10일 베를린에서 증언한다는 것도 알아. 양심 있는 증인으로서든 계획 있는 증인으로서든. 둘 중 어느 쪽일지 궁금해.
 
-**JUDITH:** Beides schließt sich nicht aus, Hanna. Das ist die Lektion aus diesem Beruf. Mein Zug fährt ein, komm gut ins Hotel.
-> 둘은 배타적이지 않아, 한나. 이 직업이 가르치는 교훈이야. 내 기차가 들어온다. 호텔까지 잘 가.
+**JUDITH:** Beides schließt sich nicht aus, Hanna. Das ist die Lektion aus diesem Beruf. Hast du übrigens schon mit Yusuf über die Unterlagen im Zürcher Schließfach gesprochen?
+> 둘은 배타적이지 않아, 한나. 이 직업이 가르치는 교훈이야. 그나저나 취리히 사물함 서류에 대해 유수프와는 벌써 이야기했어?
+
+**HANNA:** Noch nicht, ich rufe ihn heute Abend an. Er soll prüfen, ob die Mitgliederliste im Schließfach mit den Spalten übereinstimmt, die Aurich als fehlend genannt hat. Wenn zwei Spalten wirklich fehlen, wissen wir, dass er die Wahrheit gesagt hat.
+> 아직이야, 오늘 저녁에 전화할게. 사물함의 회원 명부가 아우리히가 빠졌다고 한 열들과 맞는지 확인하게 할 거야. 두 열이 정말 없다면 그가 진실을 말한 거지.
+
+**JUDITH:** Und wenn die Spalten dort sind, wissen wir auch etwas, nämlich dass er uns gezielt in die Irre führen wollte. Beides ist für die Anklage verwertbar, solange wir es sauber dokumentieren.
+> 그리고 열이 거기 있다면 그것도 하나 알게 되는 거지. 우리를 일부러 속이려 했다는 것. 깨끗하게 기록하는 한 둘 다 공소에 쓸 수 있어.
+
+**HANNA:** Dann schreibe ich es heute Abend ins Protokoll, mit Datum und Uhrzeit, bevor ich es mir anders überlege. Ich schreibe lieber zu früh als zu spät.
+> 그럼 오늘 저녁에 마음이 바뀌기 전에 날짜와 시각을 적어 조서에 남길게. 나는 늦게 쓰느니 일찍 쓰는 쪽이야.
+
+**JUDITH:** Mein Zug fährt ein, komm gut ins Hotel.
+> 내 기차가 들어온다. 호텔까지 잘 가.
 
 ## Schlüsselausdrücke (핵심 표현)
 

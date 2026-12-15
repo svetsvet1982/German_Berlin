@@ -1,0 +1,372 @@
+# 5부 9화 — Der tote Briefkasten (죽은 우체통)
+
+- 시즌: 5부 «Wahlnacht» (선거의 밤) · 9/15화
+- 무대: 베를린(연방 의회 복도, 의원 사무실, 안전 아파트, 시립 도서관) — 선거일 D-20
+- 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
+- 첩보 기술: 데드 드롭(비접촉 전달) — 적치 장소·신호 방식·시간대·중단 기준 설계, 정찰과 반감시, 인계 서류로 증거 사슬 보완
+- 일상 대화 장면: Szene 5 (시립 도서관에서 대출 카드 신청)
+- 이전 화 요약: 에어푸르트에서 증인 구트만 씨의 안전 절차가 마련됐고, 협박 편지 봉투의 부분 지문이 오스카 사무실 방문객 명단의 한 이름과 겹칠 가능성이 제기됐다. 한나와 유디트는 이를 «열린 질문»으로 두기로 했다.
+- 다음 화 후크: 도서관 서가에서 영수증 원본을 꺼내려는 순간, 누군가 먼저 가져간 흔적을 발견한다.
+
+## 등장인물
+- **HANNA** — Hanna Becker, BND 요원. 데드 드롭을 설계하고 직접 수령한다.
+- **JUDITH** — Judith Maier, 연방검찰/법무부 법률가. 금지 절차의 증거 기준과 증거 사슬을 지킨다. 한나와는 du.
+- **SABINE** — Sabine Krug, AZL 드레스덴 사무소 회계 담당. 한나에게 Sie, 한나는 그녀에게 Sie.
+- **OSKAR** — Oskar Brandt, 연방 의회 의원 비서. 한나와 du, 유디트와는 Sie.
+- **BIBLIOTHEKARIN** — 시립 도서관 사서.
+
+## Szene 1 — Bundestag, Wandelgang vor dem Plenarsaal · 연방 의회 본회의장 앞 복도, 오전
+
+**JUDITH:** Gut, dass du pünktlich bist, Hanna. Die Debatte läuft seit anderthalb Stunden, und bisher hat sich keine Seite bewegt. Die einen wollen den Prüfantrag sofort beschließen, die anderen reden von Wahlkampfmanöver.
+> 제때 와 줘서 다행이야, 한나. 토론이 한 시간 반째인데 어느 쪽도 움직이지 않았어. 한쪽은 검토 동의안을 즉시 의결하자 하고, 다른 쪽은 선거 운동용 술책이라고 말해.
+
+**HANNA:** Ich habe vorhin auf der Tribüne die Rede des Innenpolitikers gehört. Er sprach viel von Gefahr für die Demokratie und wenig davon, was ein Gericht verlangt.
+> 아까 방청석에서 내무 정책 의원의 연설을 들었어. 민주주의에 대한 위협을 많이 말했지만 법원이 요구하는 건 거의 안 말했어.
+
+**JUDITH:** Das ist das Problem. Ein Verbotsverfahren vor dem Bundesverfassungsgericht ist keine Meinungsumfrage. Man muss nachweisen, dass eine Partei darauf ausgeht, die freiheitliche demokratische Grundordnung zu beseitigen, und zwar mit konkreten, belastbaren Belegen.
+> 바로 그게 문제야. 연방헌법재판소의 금지 절차는 여론조사가 아니야. 정당이 자유민주적 기본 질서를 없애려 한다는 걸 구체적이고 견딜 수 있는 증거로 입증해야 해.
+
+**HANNA:** Und was ist mit unserem Material? Die Kontoverbindungen, die Fälschungen aus Erfurt, die Bots?
+> 우리 자료는 어때? 계좌 연결, 에어푸르트의 위조물, 봇 말이야.
+
+**JUDITH:** Dazu muss ich ehrlich sein. Es wäre für mich fahrlässig, einen Antrag auf Aussagen von Informanten zu stützen. Wenn ein einziger Zeuge in der Parteiführung gleichzeitig für den Staat arbeitet, kann das Gericht das Verfahren wegen fehlender Staatsfreiheit einstellen. So sind frühere Verbotsanträge gescheitert.
+> 솔직히 말해야겠어. 정보원의 진술만으로 신청을 떠받치는 건 내게 부주의한 일이야. 당 지도부의 증인 한 명이라도 동시에 국가를 위해 일한다면, 법원은 국가로부터의 독립성 결여로 절차를 중단할 수 있어. 예전 금지 신청들이 그렇게 실패했지.
+
+**HANNA:** Also müssen wir die Beweise aus offenen Quellen und aus unabhängigen Dokumenten bauen.
+> 그러니까 공개 출처와 독립된 문서로 증거를 구성해야 한다는 거네.
+
+**JUDITH:** Genau. Reden, Programme, Finanzberichte, Chatprotokolle, Zeugenaussagen von Menschen wie Frau Gutmann, vor allem aber Urkunden. Jede Quittung im Original ist mehr wert als zehn Hinweise aus dem Umfeld, die man nicht belegen kann.
+> 맞아. 연설, 강령, 재무 보고서, 채팅 기록, 구트만 씨 같은 사람들의 증언, 그리고 무엇보다 문서 원본. 원본 영수증 한 장이 출처를 댈 수 없는 정황 열 개보다 가치 있어.
+
+**HANNA:** Dann ist Sabines Umschlag genau das, was wir brauchen. Die Kopien reichen für die Spur, die Originale für das Gericht.
+> 그럼 사비네의 봉투가 우리가 필요한 바로 그거네. 복사본은 단서에는 충분하고, 원본은 법원에 필요하니까.
+
+**JUDITH:** Nur muss die Übergabe sauber dokumentiert sein. Ein Originalbeleg, der durch irgendeinen Briefkasten wandert, ohne dass wir sagen können, wer ihn wann in der Hand hatte, ist für das Gericht fast nichts wert.
+> 다만 인계는 깔끔하게 기록돼야 해. 누가 언제 손에 쥐었는지 말할 수 없이 어느 우체통을 거쳐 온 원본 영수증은 법원에는 거의 가치가 없어.
+
+## Szene 2 — Abgeordnetenbüro, Besprechungsecke · 의원 사무실 응접 코너, 정오
+
+**OSKAR:** Hanna, hallo! Frau Maier, schön, Sie zu sehen. Ich habe Kaffee gemacht, aber ich warne Sie: Der Automat hier produziert eher Braunwasser als Kaffee.
+> 한나, 안녕! 마이어 검사님, 뵙게 되어 반갑습니다. 커피를 내렸는데 경고드리죠, 여기 기계는 커피라기보다 갈색 물을 만들어요.
+
+**JUDITH:** Danke, Herr Brandt, ich nehme das Braunwasser dankbar an. Wir wollten nur kurz wissen, wie die Stimmung in der Fraktion ist und wann über den Antrag abgestimmt wird.
+> 고마워요, 브란트 씨, 갈색 물 감사히 받겠습니다. 의원단 분위기가 어떤지, 동의안 표결은 언제인지 잠깐 알고 싶었어요.
+
+**OSKAR:** Die Abstimmung ist für heute Nachmittag angesetzt, aber ich rechne damit, dass der Antrag zunächst an den Innen- und an den Rechtsausschuss überwiesen wird. Das ist die elegante Art, Zeit zu gewinnen, ohne Nein zu sagen.
+> 표결은 오늘 오후로 잡혀 있지만 동의안은 우선 내무위원회와 법사위원회로 회부될 거라고 봐요. 아니오라고 하지 않고 시간을 버는 세련된 방법이죠.
+
+**HANNA:** Das heißt, vor der Wahl passiert nichts Verbindliches.
+> 그러니까 선거 전에는 구속력 있는 일이 일어나지 않는다는 거네.
+
+**OSKAR:** So sieht es aus. Wer jetzt einen Verbotsantrag stellt, wird beschuldigt, die Wahl zu manipulieren. Wer ihn nicht stellt, wird beschuldigt, die Demokratie nicht zu verteidigen. Beide Vorwürfe sind unfair, aber beide wirken.
+> 그렇게 보여요. 지금 금지 신청을 하면 선거를 조작한다는 비난을 받고, 안 하면 민주주의를 지키지 않는다는 비난을 받죠. 두 비난 모두 부당하지만 둘 다 먹혀요.
+
+**JUDITH:** Und Ihr Abgeordneter, wo steht er?
+> 그리고 의원님은 어느 쪽이십니까?
+
+**OSKAR:** Er will, dass die Prüfung gründlich erfolgt und nicht zur Schlagzeile verkommt. Das ist ein vernünftiger Standpunkt, auch wenn er in diesen Tagen wie Feigheit aussieht.
+> 검토가 철저하게 이뤄지고 헤드라인으로 전락하지 않길 원하세요. 이 시기엔 비겁해 보이지만 합리적인 입장이에요.
+
+**HANNA:** Du wirkst müde, Oskar. Schläfst du schlecht?
+> 피곤해 보여, 오스카. 잠을 못 자?
+
+**OSKAR:** Seit der Sitzungswoche kaum. Ich habe heute früh um fünf die Anträge neu sortiert, weil jemand die Tagesordnung geändert hat. Aber es geht, ich habe es nicht anders gewollt.
+> 회기 주간부터 거의 못 자요. 오늘 새벽 5시에 누가 의사일정을 바꿔서 안건을 다시 정리했어요. 그래도 견딜 만해요, 내가 선택한 일이니까.
+
+**HANNA:** Wir brauchen von dir übrigens eine Liste der Ausschusstermine für die nächsten drei Wochen. Nur die öffentlichen, nicht die vertraulichen.
+> 그런데 너한테 앞으로 3주간 위원회 일정 목록이 필요해. 비공개 말고 공개된 것만.
+
+**OSKAR:** Die schicke ich dir heute Abend. Und falls ihr Unterlagen braucht, die in einer Bibliothek liegen: Ich bin am Freitag ohnehin in der Stadtbibliothek, um Gutachten zurückzugeben. Dann kann ich etwas mitnehmen.
+> 오늘 저녁에 보낼게. 그리고 도서관에 있는 자료가 필요하면, 나는 금요일에 어차피 시립 도서관에서 감정서를 반납해야 해. 그때 뭔가 가져올 수 있어.
+
+**HANNA:** Danke, das ist nett, aber nicht nötig. Ich besorge mir das selbst.
+> 고맙지만 필요 없어. 내가 직접 구할게.
+
+**JUDITH:** Dann bedanken wir uns und gehen wieder, Herr Brandt. Die Abstimmung fängt gleich an, und ich möchte nicht, dass die Presse uns hier zusammen sieht.
+> 그럼 감사 인사드리고 물러가겠습니다, 브란트 씨. 곧 표결이 시작되고, 언론이 우리가 여기 함께 있는 걸 보는 건 원치 않아서요.
+
+## Szene 3 — Sicheres Büro, Berlin-Mitte · 베를린 미테 안전 사무실, 오후
+
+**JUDITH:** Also gut, kommen wir zu Sabine. Du hast mir gestern erzählt, sie will die Originalbelege persönlich nicht aus der Hand geben, solange sie in Dresden arbeitet. Was ist der Plan?
+> 자, 사비네 얘기로 넘어가자. 어제 네 말로는 그녀가 드레스덴에서 일하는 동안 원본 영수증을 직접 넘기고 싶어 하지 않는다고 했지. 계획이 뭐야?
+
+**HANNA:** Sie hat am Freitag in Berlin ein Treffen der Kassenwarte ihrer Partei, im Landesverband und in der Bundesgeschäftsstelle. Das ist ihr legitimer Anlass für die Fahrt. Wir treffen uns nicht, wir nutzen einen toten Briefkasten.
+> 금요일에 그녀 당의 회계 담당자 회의가 베를린에서 있어요. 지역 지부와 연방 사무처 합동이에요. 그게 출장의 합법적인 명분이에요. 우리는 만나지 않고 데드 드롭을 써요.
+
+**JUDITH:** Ein toter Briefkasten. Erkläre mir bitte, wie das konkret abläuft, denn später muss ich es einem Gericht erklären können.
+> 데드 드롭이라. 구체적으로 어떻게 진행되는지 설명해 줘, 나중에 법원에 설명해야 하니까.
+
+**HANNA:** Es gibt vier Bausteine. Erstens einen Ablageort, an dem etwas unauffällig liegen kann, ohne dass es jemandem auffällt. Zweitens ein Signal, mit dem die eine Seite der anderen sagt, dass es abgelegt wurde. Drittens ein Zeitfenster für die Abholung. Und viertens ein Abbruchkriterium.
+> 네 가지 요소가 있어요. 첫째, 누구 눈에도 띄지 않게 물건을 둘 수 있는 적치 장소. 둘째, 한쪽이 다른 쪽에게 놓았다고 알리는 신호. 셋째, 수령 시간대. 넷째, 중단 기준이에요.
+
+**JUDITH:** Was ist ein Abbruchkriterium?
+> 중단 기준이 뭐야?
+
+**HANNA:** Eine Regel, bei der wir die Aktion sofort stoppen, ohne zu diskutieren. Wenn ich beim Eintreffen jemanden sehe, den ich in den letzten Tagen schon gesehen habe, oder wenn das Signal fehlt oder abweicht, gehe ich vorbei und komme nicht zurück.
+> 논쟁 없이 즉시 작전을 멈추게 하는 규칙이에요. 도착했을 때 최근 며칠 안에 본 사람이 보이거나, 신호가 없거나 다르면 그냥 지나가고 돌아오지 않아요.
+
+**JUDITH:** Gut. Und wo ist der Ablageort?
+> 좋아. 적치 장소는 어디야?
+
+**HANNA:** In der Stadtbibliothek in Mitte. Dritte Regalreihe im Bereich Stadtgeschichte, hinter den Bänden über die Berliner Stadtmauer. Der Bereich liegt zwischen zwei Lesetischen und wird freitags nachmittags kaum besucht.
+> 미테의 시립 도서관이에요. 베를린 도시사 구역 세 번째 서가, 베를린 성벽에 관한 책들 뒤요. 두 열람 책상 사이에 있고 금요일 오후엔 사람이 거의 없어요.
+
+**JUDITH:** Und das Signal?
+> 신호는?
+
+**HANNA:** Sabine ruft eine unauffällige Nummer an, die einen Anrufbeantworter hat, und spricht einen Satz, der nach Terminbestätigung klingt: «Hier ist Frau Weber, ich bestätige den Termin am Freitag.» Das heißt: abgelegt. Dann warte ich dreißig Minuten, beobachte und hole erst danach ab.
+> 사비네가 자동응답기가 달린 평범한 번호로 전화해 예약 확인처럼 들리는 한 문장을 말해요. «베버입니다, 금요일 예약을 확인합니다.» 놓았다는 뜻이에요. 그럼 저는 30분 기다리며 관찰한 뒤에야 가져와요.
+
+**JUDITH:** Warum dreißig Minuten?
+> 왜 30분이야?
+
+**HANNA:** Damit ich sehen kann, ob jemand nach ihr den Bereich betritt. Wer sofort zugreift, verrät sich. Außerdem soll sie genug Zeit haben, das Gebäude zu verlassen.
+> 그녀 뒤에 누가 그 구역에 들어오는지 보기 위해서요. 곧바로 손대는 사람은 정체를 드러내죠. 그리고 그녀가 건물을 나설 시간도 충분히 줘야 하고요.
+
+**JUDITH:** Jetzt zu meinem Problem. Ein Beleg, den Sabine in ein Regal legt und den du später herausnimmst, hat eine Lücke in der Kette. Ich brauche etwas, das sie schließt.
+> 이제 내 문제야. 사비네가 서가에 두고 네가 나중에 꺼낸 영수증은 사슬에 공백이 있어. 그걸 메울 게 필요해.
+
+**HANNA:** Dazu habe ich zwei Vorschläge. Sabine fotografiert jeden Beleg vorher mit Datum und legt eine Liste mit den Nummern bei, die sie am Ende unterschreibt. Ich erstelle direkt nach der Entnahme ein Übernahmeprotokoll mit Uhrzeit, Ort und Zustand des Umschlags und lasse die Belege von Yusuf mit Hashwerten der Fotos abgleichen.
+> 두 가지 제안이 있어. 사비네가 각 영수증을 날짜와 함께 미리 촬영하고, 번호 목록을 동봉해 마지막에 서명하게 해요. 저는 꺼낸 직후 시각, 장소, 봉투 상태를 적은 인수 기록부를 작성하고, 유수프가 사진 해시값과 영수증을 대조하게 할게요.
+
+**JUDITH:** Das ist akzeptabel, wenn Sabine später als Zeugin bestätigt, dass sie die Belege selbst abgelegt hat. Sonst sagt die Verteidigung, jemand habe sie unterwegs ausgetauscht.
+> 사비네가 나중에 증인으로 자기가 직접 놓았다고 확인해 준다면 받아들일 수 있어. 안 그러면 변호인이 중간에 누가 바꿔치기했다고 주장할 거야.
+
+**HANNA:** Das erkläre ich ihr heute Abend. Sie soll sich nicht als Spionin fühlen, sondern als Zeugin.
+> 오늘 저녁 그녀에게 설명할게요. 스파이가 아니라 증인으로 느끼게 해야죠.
+
+## Szene 4 — Telefonat Hanna–Sabine · 한나와 사비네의 통화, 저녁
+
+**SABINE:** Frau Becker, hier ist Sabine. Ich rufe von einer Telefonzelle aus an, so wie Sie es gesagt haben. Ich habe nur wenige Minuten.
+> 베커 씨, 사비네예요. 말씀하신 대로 공중전화에서 걸어요. 몇 분밖에 없어요.
+
+**HANNA:** Guten Abend, Sabine. Kein Problem, ich fasse mich kurz. Es bleibt bei Freitag. Sie fahren zum Treffen nach Berlin?
+> 안녕하세요, 사비네. 문제없어요, 짧게 말할게요. 금요일 그대로예요. 회의 때문에 베를린에 오시죠?
+
+**SABINE:** Ja, der Zug geht um sechs Uhr zwanzig, ich bin um halb elf in Berlin. Das Treffen beginnt um zwölf, und danach bleibt mir genau eine Stunde, weil ich um drei zurück sein muss.
+> 네, 열차는 6시 20분에 출발하고 10시 반에 베를린에 도착해요. 회의는 12시에 시작하고, 3시까지 돌아가야 해서 그 후 딱 한 시간이 있어요.
+
+**HANNA:** Das reicht. Sagen Sie mir bitte noch einmal: Wie viele Belege sind es, und in welchem Zustand sind sie?
+> 충분해요. 한 번 더 말씀해 주세요. 영수증은 몇 장이고 상태는 어떤가요?
+
+**SABINE:** Es sind einundsiebzig Originale und die dazugehörigen Kontoauszüge. Ein paar sind geknickt, aber alle lesbar. Ich habe sie in einen großen braunen Umschlag gelegt, den ich in eine Zeitung wickle.
+> 원본 71장과 해당 계좌 내역이에요. 몇 장은 접혔지만 모두 읽을 수 있어요. 큰 갈색 봉투에 넣고 신문으로 싸 둘 거예요.
+
+**HANNA:** Bitte nehmen Sie eine Zeitung, die Sie auch sonst lesen, sonst wirkt es nicht natürlich. Und fotografieren Sie vorher jede Seite mit Ihrem Handy, mit Datum, und schreiben Sie eine Liste der Nummern auf.
+> 평소에 읽는 신문으로 하세요. 안 그러면 부자연스러워요. 그리고 먼저 휴대전화로 모든 장을 날짜와 함께 촬영하고 번호 목록을 적어 두세요.
+
+**SABINE:** Das ist viel, aber ich mache es. Warum die Liste?
+> 많네요, 하지만 할게요. 목록은 왜 필요한가요?
+
+**HANNA:** Damit niemand später behaupten kann, es habe etwas gefehlt oder sei hinzugekommen. Sie sind keine Spionin, Sabine, Sie sind eine Zeugin, die Originalunterlagen aufbewahrt hat. Das ist ein Unterschied, und er schützt Sie.
+> 나중에 누가 뭔가 빠졌다거나 더해졌다고 주장하지 못하게요. 사비네 씨는 스파이가 아니라 원본 문서를 보관한 증인이에요. 그 차이가 당신을 보호합니다.
+
+**SABINE:** Das hilft mir mehr, als Sie wissen. Ich habe ständig das Gefühl, ich würde etwas Verbotenes tun.
+> 생각보다 훨씬 도움이 돼요. 저는 늘 금지된 일을 하는 것 같은 기분이 들었거든요.
+
+**HANNA:** Sie tun das Gegenteil. Sie bewahren Beweise. Am Freitag legen Sie das Paket an der vereinbarten Stelle ab und rufen danach die Nummer an. Sagen Sie nur den einen Satz, nichts sonst.
+> 정반대예요. 증거를 지키는 거예요. 금요일에 약속한 자리에 꾸러미를 놓고, 그다음 그 번호로 전화하세요. 그 한 문장만 말하고 다른 건 말하지 마세요.
+
+**SABINE:** Hier ist Frau Weber, ich bestätige den Termin am Freitag. Habe ich es richtig gesagt?
+> 베버입니다, 금요일 예약을 확인합니다. 제대로 말했나요?
+
+**HANNA:** Perfekt. Und noch eines: Wenn Ihnen auf dem Weg zur Bibliothek etwas komisch vorkommt, dann gehen Sie einfach zur Kantine zurück, trinken einen Kaffee und lassen alles, wie es ist. Dann bleibt das Paket bei Ihnen.
+> 완벽해요. 하나 더, 도서관 가는 길에 이상한 낌새가 있으면 그냥 구내식당으로 돌아가 커피 한 잔 하고 모든 걸 그대로 두세요. 그럼 꾸러미는 당신 곁에 남아요.
+
+**SABINE:** Ich verstehe. Ich habe Angst, Frau Becker, aber ich möchte es zu Ende bringen. Ich will dem Kind meiner Schwester später sagen können, dass ich nicht weggeschaut habe.
+> 알겠어요. 무섭지만 끝까지 해내고 싶어요. 언니의 아이에게 나중에 내가 외면하지 않았다고 말할 수 있으면 해요.
+
+**HANNA:** Das werden Sie können. Bis Freitag, Sabine.
+> 그럴 수 있을 거예요. 금요일에 뵙죠, 사비네.
+
+## Szene 5 — Stadtbibliothek Mitte, Anmeldung · 시립 도서관 미테, 안내 데스크, 다음 날 오전
+
+**HANNA:** Guten Morgen. Ich möchte mich für einen Leseausweis anmelden. Ich wohne in Berlin, bin aber noch nicht Mitglied.
+> 안녕하세요. 이용증을 신청하고 싶어요. 베를린에 살지만 아직 회원이 아니에요.
+
+**BIBLIOTHEKARIN:** Guten Morgen, dafür brauche ich einen Lichtbildausweis und eine Meldebestätigung, falls Ihre Adresse nicht auf dem Ausweis steht. Möchten Sie einen Jahresausweis?
+> 안녕하세요. 사진이 있는 신분증이 필요하고, 신분증에 주소가 없으면 주민등록 확인서도 필요해요. 연간 이용증을 원하세요?
+
+**HANNA:** Ja, einen Jahresausweis. Mein Personalausweis hat die aktuelle Adresse. Was kostet das?
+> 네, 연간 이용증으로요. 신분증에 현재 주소가 있어요. 얼마예요?
+
+**BIBLIOTHEKARIN:** Zwölf Euro im Jahr, ermäßigt sechs Euro für Studierende und Rentner. Dafür können Sie bis zu zwanzig Medien gleichzeitig entleihen, vier Wochen lang, und einmal online verlängern.
+> 1년에 12유로, 학생과 연금 수급자는 6유로로 할인돼요. 동시에 최대 20개의 자료를 4주간 빌릴 수 있고 온라인으로 한 번 연장할 수 있어요.
+
+**HANNA:** Die zwölf Euro sind in Ordnung. Darf ich auch die Lesesäle benutzen und dort Dinge scannen?
+> 12유로 괜찮아요. 열람실도 이용하고 거기서 스캔도 할 수 있나요?
+
+**BIBLIOTHEKARIN:** Ja, die Lesesäle stehen allen offen. Zum Scannen gibt es zwei Geräte im ersten Stock, die Sie mit Ihrem Ausweis freischalten. Taschen müssen aber in die Schließfächer, nur ein durchsichtiger Beutel ist erlaubt.
+> 네, 열람실은 모두에게 열려 있어요. 스캔은 2층에 기기 두 대가 있고 이용증으로 사용 권한을 열어요. 가방은 사물함에 넣어야 하고 투명 주머니만 허용돼요.
+
+**HANNA:** Und Bücher aus dem Magazin? Ich suche etwas zur Berliner Stadtgeschichte, vor allem zur Stadtmauer.
+> 그럼 서고의 책은요? 베를린 도시사, 특히 성벽에 관한 걸 찾고 있어요.
+
+**BIBLIOTHEKARIN:** Die Stadtgeschichte steht frei zugänglich im Erdgeschoss, dritte Regalreihe links, nach der Lesetischreihe. Wenn Sie ein Buch nicht finden, fragen Sie hier am Tresen, dann holen wir es aus dem Magazin.
+> 도시사는 1층 열린 서가, 열람 책상 줄 뒤 왼쪽 세 번째 서가에 있어요. 책이 안 보이면 이 카운터에 말씀하세요, 서고에서 꺼내 드릴게요.
+
+**HANNA:** Wann schließt die Bibliothek am Freitag?
+> 금요일엔 몇 시에 닫아요?
+
+**BIBLIOTHEKARIN:** Um achtzehn Uhr, aber der letzte Einlass ist um siebzehn Uhr dreißig. Hier ist Ihr Formular, bitte unterschreiben Sie unten und tragen Sie Ihre E-Mail-Adresse ein.
+> 18시지만 마지막 입장은 17시 30분이에요. 신청서 여기 있어요, 아래에 서명하시고 이메일 주소를 써 주세요.
+
+**HANNA:** Danke. Ich unterschreibe gleich hier. Ist Ihr Büchereiausweis dann sofort gültig?
+> 고마워요. 바로 여기서 서명할게요. 이용증은 즉시 사용할 수 있나요?
+
+**BIBLIOTHEKARIN:** Ja, ich drucke ihn sofort aus. Hier, bitte schön. Wenn Sie ihn verlieren, melden Sie das bitte, sonst haften Sie für entliehene Medien.
+> 네, 바로 출력해 드릴게요. 여기 있습니다. 분실하면 알려 주세요, 안 그러면 대출 자료에 대해 책임을 지셔야 해요.
+
+## Szene 6 — Stadtbibliothek Mitte, Lesesaal und Regalreihe · 시립 도서관 열람실과 서가, 오전
+
+**JUDITH:** Ich habe mir gestern zusammen mit den Plänen die Ausgänge angesehen. Es gibt den Haupteingang, einen Seitenausgang zum Hof und die Treppe zur Tiefgarage. Das sind drei mögliche Wege.
+> 어제 도면과 함께 출구들을 살펴봤어. 정문, 안뜰로 나가는 측문, 지하 주차장 계단. 가능한 길이 세 개야.
+
+**HANNA:** Ich nehme den Seitenausgang, falls ich beobachtet werde. Von dort gelange ich in den Hof und zur U-Bahn, ohne auf die Hauptstraße zu müssen. Und wo sind die Kameras?
+> 감시당하면 측문을 쓸게. 거기서 큰길 없이 안뜰과 지하철로 갈 수 있어. 그리고 카메라는 어디 있어?
+
+**JUDITH:** Eine am Haupteingang, eine an den Schließfächern, eine über dem Tresen. Im Bereich der dritten Regalreihe gibt es keine, und es gibt keinen Kartenleser. Das ist für uns gut und für Sabine gut, aber es heißt auch: Wir haben keine Aufnahmen, wenn etwas schiefgeht.
+> 정문에 하나, 사물함에 하나, 카운터 위에 하나. 세 번째 서가 구역에는 카메라도 카드 리더도 없어. 우리와 사비네에겐 좋지만, 문제가 생겨도 영상이 없다는 뜻이기도 해.
+
+**HANNA:** Das nehme ich in Kauf. Siehst du den Platz da hinten am Fenster? Von dort kann man das Regal beobachten, ohne dass man hinsieht. Die Spiegelung im Glas zeigt, wer hereinkommt.
+> 감수할게. 저기 뒤쪽 창가 자리 보여? 거기서는 쳐다보지 않고도 서가를 볼 수 있어. 유리에 비친 모습으로 누가 들어오는지 알 수 있고.
+
+**JUDITH:** Und was machst du dort, damit es nicht auffällt?
+> 그리고 거기서 눈에 띄지 않게 뭘 할 거야?
+
+**HANNA:** Ich lese. Das ist meine Legende: Eine Frau, die für ein Buchprojekt zur Berliner Stadtmauer recherchiert, mit Notizblock, Bleistift und einem Stapel Bücher. Wer in der Bibliothek liest, ist unsichtbar.
+> 읽어. 그게 내 위장이야. 베를린 성벽 책 기획을 위해 조사하는 여자로, 메모장, 연필, 책 더미를 갖고서. 도서관에서 읽는 사람은 눈에 띄지 않아.
+
+**JUDITH:** Ich warte draußen im Wagen. Wenn du das Signal bekommst und alles ruhig ist, rufst du mich nach der Entnahme an. Wenn ich nichts von dir höre, komme ich nach fünfundvierzig Minuten hinein.
+> 난 밖에서 차에 있을게. 신호를 받고 모든 게 조용하면 꺼낸 뒤 나한테 전화해. 소식이 없으면 45분 뒤에 들어갈게.
+
+**HANNA:** Das ist unser Sicherheitsfenster. Und wenn ich auf der Treppe zur Tiefgarage auftauche, bedeutet das, dass ich verfolgt werde und du zum Seitenausgang fahren sollst.
+> 그게 우리 안전 시간이네. 내가 지하 주차장 계단에 나타나면 미행당한다는 뜻이니 측문 쪽으로 차를 돌려.
+
+**JUDITH:** Gut, das schreiben wir ins Protokoll. Ich fühle mich komisch. Als Juristin bin ich gewohnt, hinterher Akten zu lesen, nicht vorher Verstecke zu inspizieren.
+> 좋아, 기록부에 쓰자. 이상한 기분이야. 법률가로서 난 나중에 기록을 읽는 데 익숙하지 미리 은신처를 점검하는 데는 아니거든.
+
+**HANNA:** Dafür bist du die Einzige, die später beurteilen kann, ob wir irgendwo über die Linie gegangen sind. Das ist mir mehr wert als jede Observation.
+> 그러니까 우리가 어디서 선을 넘었는지 나중에 판단할 수 있는 사람은 너뿐이야. 그게 나한텐 어떤 감시보다 값져.
+
+## Szene 7 — Bundestag, Wandelgang nach der Abstimmung · 표결 후 연방 의회 복도, 오후
+
+**OSKAR:** Es ist so gekommen, wie ich es gesagt habe. Der Antrag wurde mit großer Mehrheit an die Ausschüsse überwiesen. Die ersten Sitzungen sind erst nach der Wahl, vielleicht in drei Wochen.
+> 제가 말한 대로 됐어요. 동의안은 압도적 다수로 위원회에 회부됐어요. 첫 회의는 선거 뒤, 어쩌면 3주 후예요.
+
+**JUDITH:** Das habe ich erwartet. Herr Brandt, ich möchte Sie um etwas bitten, das ausdrücklich nichts mit Ihrem Abgeordneten zu tun hat: Alles, was wir hier besprechen, bleibt in diesem Kreis.
+> 예상했어요. 브란트 씨, 의원님과는 전혀 상관없는 부탁 하나 드릴게요. 우리가 여기서 나눈 이야기는 이 범위 안에 두세요.
+
+**OSKAR:** Selbstverständlich. Ich bin mit solchen Dingen vorsichtig. Ihnen muss ich nicht sagen, wie schnell ein Satz im Plenum plötzlich zu einer Schlagzeile wird.
+> 당연하죠. 그런 일엔 조심합니다. 본회의에서 한 문장이 얼마나 빨리 헤드라인이 되는지 말씀드릴 필요도 없겠죠.
+
+**HANNA:** Wie lief die Debatte am Ende? Hat jemand die Fälschungen aus Erfurt erwähnt?
+> 토론은 결국 어떻게 됐어? 누가 에어푸르트 위조 사진을 언급했어?
+
+**OSKAR:** Eine Abgeordnete der Opposition hat sie als Beispiel für Desinformation genannt, ohne den Namen der Gedenkstätte zu nennen. Das war klug. Aber der Vertreter der AZL hat geantwortet, man dürfe keine Fotografien «zensieren», nur weil sie unbequem seien.
+> 야당 의원 한 명이 허위정보의 사례로 언급했는데 기념관 이름은 말하지 않았어. 영리했지. 그런데 AZL 대표는 불편하다는 이유로 사진을 «검열»해선 안 된다고 답했어.
+
+**HANNA:** Dieselbe Formel wie im Brief an Frau Sommer. Man tut so, als gehe es um Meinungsfreiheit und nicht um eine Fälschung.
+> 좀머 박사에게 온 문의서와 같은 말투네. 위조가 아니라 표현의 자유가 문제인 것처럼 굴어.
+
+**OSKAR:** So läuft das meistens. Wenn sie keine Fakten haben, wechseln sie auf ein Grundrecht. Ich schreibe die Redebeiträge manchmal mit und merke jedes Mal, wie schwer es ist, das zu entkräften, ohne selbst unfair zu klingen.
+> 대개 그렇게 돼요. 사실이 없으면 기본권으로 갈아타죠. 나도 가끔 연설문을 거드는데, 불공정하게 들리지 않으면서 이걸 반박하는 게 매번 얼마나 어려운지 느껴요.
+
+**JUDITH:** Dagegen helfen nur Belege. Was belegt ist, kann man nicht wegdiskutieren, jedenfalls nicht vor Gericht.
+> 거기엔 증거밖에 방법이 없어요. 입증된 것은 논쟁으로 지울 수 없어요, 적어도 법정에서는요.
+
+**OSKAR:** Das macht mir Mut. Hanna, wenn ihr etwas braucht, ihr wisst, wo ich sitze. Und wenn du am Freitag in der Nähe der Stadtbibliothek bist, trink mit mir einen Kaffee, ich lade dich ein.
+> 용기가 나요. 한나, 필요한 게 있으면 내가 어디 앉아 있는지 알잖아. 그리고 금요일에 시립 도서관 근처에 있으면 나랑 커피 한잔해, 내가 살게.
+
+**HANNA:** Mal sehen, ob es sich ergibt. Danke, Oskar. Ich melde mich, wenn ich Zeit habe.
+> 시간이 되는지 보자. 고마워, 오스카. 짬이 나면 연락할게.
+
+## Szene 8 — Hannas Wohnung, Küche · 한나의 집 부엌, 밤
+
+**HANNA:** Ich habe heute nach dem Gespräch mit Oskar etwas gemerkt, was ich nicht ganz einordnen kann. Er hat zweimal die Stadtbibliothek erwähnt, ohne dass ich ihm etwas über den Ablageort gesagt hätte.
+> 오늘 오스카와 대화한 뒤 딱 정리가 안 되는 걸 알아챘어. 내가 적치 장소를 말하지도 않았는데 그가 시립 도서관을 두 번 언급했어.
+
+**JUDITH:** Telefonierst du gerade mit mir, oder redest du mit dir selbst? Ich sitze im Zug und höre das Rauschen.
+> 지금 나랑 통화하는 거야, 아니면 혼잣말이야? 열차 안인데 잡음이 들려.
+
+**HANNA:** Mit dir, entschuldige. Ich koche mir gerade Tee und denke laut. Wir haben dem Büro nur gesagt, dass es am Freitag eine Übergabe gibt, nicht wo.
+> 너랑이야, 미안. 차를 끓이며 소리 내어 생각하고 있어. 사무실에는 금요일에 인계가 있다고만 했지, 어디라고는 안 했어.
+
+**JUDITH:** Hanna, die Stadtbibliothek in Mitte ist eine der größten der Stadt. Dass ein Mitarbeiter des Bundestages ausgerechnet freitags dort Gutachten zurückgibt, ist nicht ungewöhnlich. Ich würde es nicht überinterpretieren.
+> 한나, 미테 시립 도서관은 도시에서 가장 큰 곳 중 하나야. 의회 직원이 하필 금요일에 거기서 감정서를 반납하는 건 특이하지 않아. 과대 해석하지 않을 거야.
+
+**HANNA:** Ich interpretiere es nicht, ich notiere es. Datum, Uhrzeit, seine genauen Worte. Mehr nicht.
+> 해석하는 게 아니라 기록하는 거야. 날짜, 시각, 그의 정확한 말. 그뿐이야.
+
+**JUDITH:** Das ist der richtige Umgang. Wenn es später wichtig wird, haben wir es. Wenn nicht, ist es eine Zeile in einem Heft.
+> 맞는 대처야. 나중에 중요해지면 갖고 있게 되고, 아니면 공책의 한 줄이지.
+
+**HANNA:** Ich ändere trotzdem einen Punkt: Ich gehe schon um zwölf in die Bibliothek und setze mich an den Platz am Fenster. Dann sehe ich alle, die vor Sabine kommen.
+> 그래도 한 가지는 바꿀게. 12시에 먼저 도서관에 가서 창가 자리에 앉겠어. 그러면 사비네보다 먼저 오는 모든 사람을 볼 수 있어.
+
+**JUDITH:** Gut, aber nicht zu auffällig. Wer drei Stunden mit einem Stapel Bücher am Fenster sitzt, den bemerkt auch der Kioskbesitzer im Haus gegenüber.
+> 좋아, 하지만 너무 눈에 띄지 않게. 책 더미를 쌓고 세 시간 창가에 앉아 있으면 맞은편 가게 주인도 알아채.
+
+**HANNA:** Ich stehe auf und gehe zwischendurch in die Cafeteria. Menschen, die lesen, essen auch irgendwann.
+> 중간에 일어나서 구내 카페에 갈게. 책 읽는 사람도 언젠가는 먹잖아.
+
+## Szene 9 — Stadtbibliothek Mitte, Freitag · 시립 도서관 미테, 금요일 낮
+
+**SABINE:** Hier ist Frau Weber, ich bestätige den Termin am Freitag. Ich wiederhole: Hier ist Frau Weber, ich bestätige den Termin am Freitag.
+> 베버입니다, 금요일 예약을 확인합니다. 반복합니다. 베버입니다, 금요일 예약을 확인합니다.
+
+**HANNA:** Das war pünktlich um dreizehn Uhr zehn. Sie hat den Satz zweimal gesagt, so wie vereinbart, wenn alles gut gegangen ist. Jetzt beginnt meine Wartezeit.
+> 정확히 13시 10분이었어. 모든 게 잘됐으면 합의한 대로 그 문장을 두 번 말하는데, 그렇게 했어. 이제 내 대기 시간이 시작돼.
+
+**JUDITH:** Ich sitze im Wagen vor dem Seiteneingang, die Straße ist ruhig. Ein Lieferwagen steht seit einer Stunde an der Ecke, aber der Fahrer isst ein Brötchen.
+> 난 측문 앞 차 안이야, 거리는 조용해. 배달 차량이 한 시간째 모퉁이에 서 있지만 운전자는 빵을 먹고 있어.
+
+**HANNA:** Notiere das Kennzeichen, für alle Fälle. Ich sehe bisher niemanden, den ich heute Morgen schon gesehen hätte. Die Frau im roten Pullover am dritten Tisch liest seit anderthalb Stunden dasselbe Magazin, aber sie blättert nicht um.
+> 만약을 위해 번호판을 적어 둬. 아침에 본 사람은 아직 아무도 안 보여. 세 번째 책상의 빨간 스웨터 여자가 한 시간 반째 같은 잡지를 읽는데 페이지를 넘기지 않아.
+
+**JUDITH:** Dann beobachte sie weiter. Wenn sie einen Kaffee trinken geht, ist sie vermutlich nur müde, wenn sie zum Regal geht, ist es etwas anderes.
+> 그럼 계속 지켜봐. 커피 마시러 가면 아마 그냥 피곤한 거고, 서가로 간다면 다른 문제야.
+
+**HANNA:** Sie steht auf, aber sie geht zum Tresen. Sie gibt dort ein Buch zurück und verlässt das Haus. Falscher Alarm, ich streiche sie.
+> 일어났지만 카운터로 가네. 책을 반납하고 건물을 나가. 오경보야, 지울게.
+
+**JUDITH:** Es ist dreizehn Uhr vierzig. Noch zwanzig Minuten, bis du das Fenster verlassen kannst. Alles in Ordnung?
+> 13시 40분이야. 창가를 떠날 때까지 20분 더 남았어. 괜찮아?
+
+**HANNA:** Ja. Die Lesesäle sind fast leer, niemand geht in die dritte Reihe. Ich nehme jetzt die Bücher und gehe langsam hinüber, wie jemand, der etwas nachschlägt.
+> 응. 열람실이 거의 비었고 아무도 세 번째 줄로 가지 않아. 이제 책을 들고 천천히 건너갈게, 뭔가 찾아보는 사람처럼.
+
+**JUDITH:** Denk an das Abbruchkriterium. Wenn irgendetwas anders aussieht als beschrieben, dann geh weiter, ohne anzuhalten.
+> 중단 기준 기억해. 설명과 조금이라도 다르게 보이면 멈추지 말고 계속 걸어.
+
+**HANNA:** Verstanden. Ich bin an der dritten Reihe. Die Bände über die Stadtmauer stehen links, dahinter müsste der Umschlag liegen. Ich schiebe zwei Bände zur Seite.
+> 알겠어. 세 번째 서가에 왔어. 성벽 책들이 왼쪽에 있고 그 뒤에 봉투가 있어야 해. 책 두 권을 옆으로 밀어낼게.
+
+**JUDITH:** Und?
+> 그래서?
+
+**HANNA:** Da ist nichts. Aber im Staub auf dem Brett ist eine saubere Kante, genau in der Größe eines großen Umschlags. Jemand hat ihn vor wenigen Minuten weggenommen.
+> 아무것도 없어. 그런데 선반의 먼지 위에 큰 봉투 크기의 깨끗한 가장자리가 남아 있어. 누군가 몇 분 전에 가져갔어.
+
+## Schlüsselausdrücke (핵심 표현)
+
+| # | Deutsch | 한국어 |
+|---|---|---|
+| 1 | der tote Briefkasten | 데드 드롭(비접촉 전달 장소) |
+| 2 | der Ablageort | 적치 장소 |
+| 3 | das Abbruchkriterium | 중단 기준 |
+| 4 | das Zeitfenster für die Abholung | 수령 시간대 |
+| 5 | die Staatsfreiheit einer Partei | 정당의 국가로부터의 독립성 |
+| 6 | ein Verbotsverfahren einleiten | 금지 절차를 개시하다 |
+| 7 | einen Antrag an die Ausschüsse überweisen | 동의안을 위원회에 회부하다 |
+| 8 | die Lücke in der Beweiskette schließen | 증거 사슬의 공백을 메우다 |
+| 9 | das Übernahmeprotokoll | 인수 기록부 |
+| 10 | einen Leseausweis beantragen | 도서관 이용증을 신청하다 |
+| 11 | etwas entleihen und verlängern | 대출하고 연장하다 |
+| 12 | einen Beleg im Original aufbewahren | 영수증을 원본으로 보관하다 |
+| 13 | die Legende | 위장 신분·위장 구실 |
+| 14 | falscher Alarm | 오경보 |
+| 15 | etwas überinterpretieren | 과대 해석하다 |
+
+## 화 끝 한 줄 (Cliffhanger)
+서가 뒤 선반의 먼지 위에는 봉투 크기의 깨끗한 가장자리만 남아 있고, 영수증 원본은 누군가 몇 분 전에 가져가 버렸다.

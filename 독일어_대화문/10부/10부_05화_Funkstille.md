@@ -136,11 +136,11 @@
 
 ## Szene 4 — Videoschalte mit Tallinn · 탈린과의 화상 연결, 늦은 오후 (Ostwind D-35)
 
-**YUSUF:** Hallo aus der Zukunft, nämlich aus Tallinn, wo es eine Stunde später ist als bei euch. Ich habe die Datei erhalten und die erste Auswertung ist fertig. Willst du die gute oder die schlechte Nachricht zuerst?
-> 미래에서 안녕, 그러니까 너희보다 한 시간 늦은… 아니, 한 시간 빠른 탈린에서야. 파일을 받았고 첫 분석을 마쳤어. 좋은 소식과 나쁜 소식 중 뭐부터 들을래?
+**YUSUF:** Hallo aus Tallinn, wo es genauso dunkel und genauso kalt ist wie bei euch. Ich habe die Datei erhalten und die erste Auswertung ist fertig. Willst du die gute oder die schlechte Nachricht zuerst?
+> 탈린에서 안녕, 여기도 너희 쪽처럼 어둡고 춥긴 마찬가지야. 파일을 받았고 첫 분석을 마쳤어. 좋은 소식과 나쁜 소식 중 뭐부터 들을래?
 
-**HANNA:** Wir sind beide ganz Ohr. Bei uns ist es eine Stunde früher, aber das ist nicht der Punkt. Fang mit der schlechten an.
-> 둘 다 귀 쫑긋 세우고 있어. 우리 쪽이 한 시간 이르긴 한데 그게 요점은 아니고. 나쁜 소식부터 해.
+**HANNA:** Wir sind beide ganz Ohr, Jonas sitzt neben mir. Fang mit der schlechten an.
+> 우리 둘 다 귀 쫑긋 세우고 있어, 요나스도 옆에 앉아 있고. 나쁜 소식부터 해.
 
 **YUSUF:** Die Datei ist technisch gut gemacht. Die Positionen sind in sich stimmig, die Geschwindigkeit passt zu einem Aufklärungsflugzeug, und sogar die Höhe schwankt, wie sie schwanken würde.
 > 파일은 기술적으로 잘 만들어졌어. 위치가 서로 모순 없이 맞고, 속도는 정찰기와 어울리고, 고도 변화까지 실제처럼 흔들려.
@@ -260,6 +260,27 @@
 **HANNA:** Und wir sollten die Zeitreihe der Ausfälle mit Tageszeit und Wetter vergleichen. Wenn das Gerät mit einer Zeitschaltuhr läuft, muss sich das Muster wiederholen.
 > 그리고 교란 시계열을 시간대와 날씨와 대조해야 해요. 장치가 타이머로 돌아간다면 패턴이 반복돼야 하니까요.
 
+**ROTH:** Gut, dann messen wir um vier Uhr noch einmal, denn wenn es ein Muster gibt, müsste dann die nächste Störung beginnen. Mein Feldwebel, bitte den Mast ausfahren und die Antenne auf Nordwest drehen.
+> 좋아요, 그럼 패턴이 있다면 다음 교란이 예상되는 4시에 한 번 더 측정하겠습니다. 하사, 마스트를 올리고 안테나를 북서쪽으로 돌려 주세요.
+
+**HANNA:** Und ich notiere die Zeit auf die Sekunde genau, damit wir später nachweisen können, dass die Messungen unabhängig voneinander entstanden sind.
+> 그리고 저는 나중에 측정들이 서로 독립적으로 이루어졌음을 입증할 수 있게 시각을 초 단위로 기록하겠습니다.
+
+**ROTH:** Vier Uhr null null. Das Signal steigt, die Richtung liegt bei dreihundertzwölf Grad, Stärke deutlich über dem Hintergrund. Das ist keine Reflexion, das ist ein Sender, und er läuft jetzt.
+> 4시 정각. 신호가 올라가고 방향은 312도, 세기는 배경 잡음보다 확연히 높습니다. 반사가 아니라 송신기고, 지금 작동 중이에요.
+
+**HANNA:** Dann haben wir unser viertes Peilergebnis. Wenn ich die Linie auf die Karte lege, trifft sie das Waldstück ziemlich genau in der Mitte des Dreiecks.
+> 그럼 네 번째 방위 결과가 나왔네요. 그 선을 지도에 그으면 삼각형 한가운데의 숲 조각을 거의 정확히 지나요.
+
+**ROTH:** Dann steht dort mit hoher Wahrscheinlichkeit ein fest installiertes Gerät, mit eigener Stromversorgung. Das, was der Taxifahrer bei Marijampolė erlebt hat, könnte von einem zweiten Gerät stammen, oder jemand hat die Geräte gezielt verteilt.
+> 그렇다면 그곳에는 높은 확률로 자체 전원을 쓰는 고정 설치 장치가 있습니다. 마리암폴레의 택시가 겪은 건 두 번째 장치일 수도 있고, 누군가 일부러 장치를 나눠 놓았을 수도 있어요.
+
+**HANNA:** Wichtig ist, dass wir nichts anfassen. Morgen früh gehen die Polizisten hinein, mit Handschuhen und mit Kamera, und jeder Schritt wird gefilmt.
+> 중요한 건 아무것도 만지지 않는 거예요. 내일 아침 경찰이 장갑과 카메라를 갖고 들어가고 모든 단계를 촬영하게 하죠.
+
+**ROTH:** Einverstanden. Sonst sagt jemand hinterher, wir hätten das Gerät selbst hingestellt.
+> 동의합니다. 안 그러면 나중에 우리가 그 장치를 직접 갖다 놓았다고 누군가 말할 테니까요.
+
 ## Szene 7 — Messfahrzeug, später Nachmittag · 측정 차량 안, 늦은 오후 (Ostwind D-34)
 
 **ROTH:** Frau Becker, ich möchte offen sprechen. Man hat mir gesagt, dass Sie in Berlin unter Prüfung stehen. Ich frage nur, weil ich in dieser Lage wissen muss, mit wem ich es zu tun habe.
@@ -317,6 +338,27 @@
 
 **HANNA:** Das ist ein Moment, den ich dringend brauche. Danke.
 > 꼭 필요했던 시간이네요. 감사합니다.
+
+**PETRAUSKAS:** Hanna, hier bist du! Ich habe an der Rezeption gefragt, die Dame meinte, du hättest gerade bestellt. Darf ich mich zu dir setzen? Ich habe seit heute Morgen nichts Richtiges gegessen.
+> 한나, 여기 있었네! 프런트에서 물었더니 방금 주문하셨다고 하더라. 같이 앉아도 될까? 아침 이후로 제대로 먹은 게 없어.
+
+**HANNA:** Natürlich, setz dich. Ich habe nur Suppe und Fisch bestellt, aber der Koch soll gut sein. Und du sprichst mit vollem Magen angeblich besser.
+> 물론이지, 앉아. 난 수프와 생선만 주문했지만 요리사가 훌륭하다더라. 그리고 넌 배가 부르면 말을 더 잘한다며.
+
+**PETRAUSKAS:** Das behauptet meine Redaktion, und sie hat recht. Also, ich habe drei Sachen. Erstens: Die Agentur hat ihre Meldung jetzt doch zurückgezogen, mit dem Hinweis auf «technische Unstimmigkeiten». Zweitens: Sie hat sie von sechs weiteren Portalen löschen lassen.
+> 우리 편집부가 그렇게 주장하고, 맞는 말이야. 자, 세 가지가 있어. 첫째, 통신사가 결국 보도를 철회했어, 「기술적 불일치」를 이유로. 둘째, 다른 포털 여섯 곳에서도 삭제하게 했고.
+
+**HANNA:** Das ist ungewöhnlich schnell. Wer eine Falschmeldung verbreitet und dann so rasch löscht, will entweder nicht erwischt werden oder hat sie nur für einen bestimmten Zeitraum gebraucht.
+> 이례적으로 빠르네. 오보를 퍼뜨리고 이렇게 빨리 지운다면 들키고 싶지 않거나, 특정 기간에만 필요했다는 뜻이야.
+
+**PETRAUSKAS:** Ich tippe auf Letzteres. Drittens: Die Meldung wurde in der Zeit, in der sie online war, über mehr als vierzig Kanäle geteilt, darunter viele, die gar nichts mit Nachrichten zu tun haben, sondern sich nur wie Nachrichten verhalten.
+> 나는 후자라고 봐. 셋째, 보도는 온라인에 있던 동안 마흔 개가 넘는 채널에서 공유됐어. 그중 상당수는 뉴스와 전혀 상관없이 뉴스처럼 행동하기만 하는 곳이야.
+
+**HANNA:** Dann ist das ein Verstärkernetz, kein Nachrichtenkanal. Kannst du mir die Liste der Kanäle schicken? Ich will wissen, ob die Namen und Anmeldedaten mit dem Netz aus Tallinn übereinstimmen.
+> 그럼 뉴스 채널이 아니라 증폭 네트워크네. 채널 목록을 보내 줄 수 있어? 이름과 가입 정보가 탈린의 네트워크와 일치하는지 알고 싶어.
+
+**PETRAUSKAS:** Mache ich gleich nach dem Essen. Ach, da kommt deine Suppe. Und meine. Ich habe vorhin auch bestellt, ganz heimlich.
+> 식사 끝나면 바로 보낼게. 아, 수프 나왔다. 내 것도. 아까 몰래 주문해 뒀거든.
 
 ## Szene 9 — Hotelzimmer, Hannas Telefon · 호텔 방, 한나의 전화, 밤 (Ostwind D-34)
 

@@ -370,6 +370,24 @@
 **HANNA:** Dann probiere ich es gleich morgen aus. Hier ist meine Anzahlung für zwei Nächte, und den Rest zahle ich am Ende der Woche, wenn ich weiß, wie es weitergeht.
 > 그럼 당장 내일 해 볼게요. 여기 이틀 치 선금이에요. 나머지는 앞으로 어떻게 될지 알게 되는 주말에 낼게요.
 
+**WIRTIN:** Gern, dann mache ich Ihnen eine Quittung. Ach, und noch etwas: Abends um zweiundzwanzig Uhr schließe ich die Haustür ab. Wenn Sie später kommen, nehmen Sie bitte den Schlüssel mit dem blauen Anhänger.
+> 네, 영수증을 끊어 드릴게요. 아, 그리고 하나 더. 저녁 열 시에 현관문을 잠가요. 더 늦게 오시면 파란 고리가 달린 열쇠를 가져가세요.
+
+**HANNA:** Der Schlüssel mit dem blauen Anhänger, verstanden. Darf ich Sie noch etwas Persönliches fragen? Sind hier in der Neustadt abends viele Leute unterwegs, oder ist es eher ruhig?
+> 파란 고리 열쇠, 알겠어요. 개인적인 걸 하나 여쭤도 될까요? 노이슈타트는 저녁에 돌아다니는 사람이 많은가요, 아니면 조용한 편인가요?
+
+**WIRTIN:** Am Wochenende ist hier viel los, wegen der Kneipen, aber unter der Woche ist es friedlich. Seit ein paar Wochen gibt es allerdings Plakate und Aufkleber überall, und manchmal gibt es Streit auf der Straße.
+> 주말엔 술집들 때문에 북적이지만 평일엔 평화로워요. 몇 주 전부터는 곳곳에 포스터와 스티커가 붙어 있고 가끔 거리에서 다툼이 생기긴 해요.
+
+**HANNA:** Das habe ich schon gelesen. Dann halte ich mich abends lieber an die Hauptstraßen.
+> 그건 읽었어요. 그럼 저녁엔 큰길로만 다닐게요.
+
+**WIRTIN:** Das ist vernünftig. Und wenn Sie etwas brauchen, klopfen Sie einfach an die Tür neben der Rezeption. Ich bin fast immer da, außer sonntags nachmittags, wenn ich meine Schwester besuche.
+> 현명하네요. 그리고 필요한 게 있으면 접수대 옆 문을 두드리세요. 일요일 오후에 언니를 보러 갈 때만 빼고 거의 항상 있어요.
+
+**HANNA:** Vielen Dank, Frau Lehmann. Ich glaube, hier werde ich mich wohlfühlen.
+> 정말 고맙습니다, 레만 부인. 여기서 편하게 지낼 수 있을 것 같아요.
+
 ## Szene 10 — Wahlkampfbüro der Allianz Zukunft Land, Dresden · nächster Morgen, Vorstellungsgespräch
 
 **TOBIAS:** Guten Morgen, Frau Fischer. Kommen Sie herein, nehmen Sie bitte Platz. Mein Name ist Tobias Reiner, ich leite hier die digitale Kommunikation. Danke, dass Sie so pünktlich sind.

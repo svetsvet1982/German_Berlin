@@ -190,7 +190,39 @@
 **HANNA:** Danke, Herr Doktor Wendt. Ich bleibe nicht, weil alles gut ist, sondern weil es besser werden kann, und weil man das nur von innen verbessern kann, wenn man es ernst meint.
 > 감사합니다, 벤트 박사님. 모든 게 좋아서 남는 게 아니라 나아질 수 있어서, 그리고 진심이라면 안에서만 개선할 수 있기 때문에 남는 겁니다.
 
-## Szene 5 — Blumenladen in Pankow · Nachmittag, Blumen für das Grab
+## Szene 5 — Spreepromenade am Reichstagufer · früher Nachmittag, Paul
+
+**PAUL:** Ich dachte, ein Spaziergang ist besser als noch ein Besprechungsraum. Außerdem bekomme ich dort draußen nie Anrufe von meiner Dienststelle, weil der Empfang so schlecht ist.
+> 회의실 하나 더보다 산책이 낫겠다 싶었어. 게다가 여기서는 수신이 나빠서 우리 부서 전화가 한 번도 안 와.
+
+**HANNA:** Dann ist das Ufer der beste Ort für eine ehrliche Unterhaltung. Du wolltest mir etwas zum Gremium sagen, das nicht im Vorschlag steht.
+> 그럼 이 강변이 솔직한 대화에 최고의 장소네. 위원회에 관해 제안서에 없는 얘기를 하려던 거지.
+
+**PAUL:** Ja. Ich habe in den letzten Monaten oft gegen dich gearbeitet, weil mein Amt es so wollte, und manchmal auch, weil ich es selbst so wollte. Das war ein Fehler, und ich möchte ihn dir gegenüber aussprechen.
+> 응. 지난 몇 달 동안 우리 기관이 원해서, 가끔은 내가 원해서 너와 대립하며 일했어. 그건 실수였고, 네 앞에서 그걸 말하고 싶어.
+
+**HANNA:** Danke, Paul. Auch ich habe Informationen länger zurückgehalten, als es nötig war. Wir sind beide nicht unschuldig, und das ist vielleicht eine gute Grundlage für Zusammenarbeit.
+> 고마워, 파울. 나도 필요 이상으로 오래 정보를 쥐고 있었어. 우리 둘 다 결백하진 않고, 그게 어쩌면 협력의 좋은 토대일지도 몰라.
+
+**PAUL:** Genau das habe ich mir gedacht. Wenn BfV und BND einander kontrollieren, müssen wir lernen, Kritik zu ertragen, ohne gleich eine Dienstaufsichtsbeschwerde zu schreiben.
+> 나도 바로 그렇게 생각했어. 헌법보호청과 정보부가 서로를 통제하려면, 곧바로 직무 감독 이의 신청서를 쓰지 않고 비판을 견디는 법을 배워야 해.
+
+**HANNA:** Dann sollten wir in der Geschäftsordnung festschreiben, dass jede Prüfung schriftlich begründet und jede Antwort innerhalb von vierzehn Tagen erfolgen muss.
+> 그럼 운영 규칙에 모든 점검은 서면으로 근거를 대고 모든 답변은 십사 일 안에 하도록 명시해야겠다.
+
+**PAUL:** Und dass Hinweisgeber aus beiden Häusern eine gemeinsame Anlaufstelle haben, die keinem der beiden Präsidenten untersteht. Ich habe eine Skizze mitgebracht.
+> 그리고 양쪽 기관의 제보자가 두 기관장 누구에게도 속하지 않는 공동 상담 창구를 갖도록 하는 것도. 스케치를 가져왔어.
+
+**HANNA:** Zeig her. Das ist gut, aber die Anlaufstelle braucht eine eigene Aktenführung, sonst kann ein Vorgesetzter sie im Zweifel einsehen. Das müssen wir klar trennen.
+> 줘 봐. 좋은데, 상담 창구는 별도의 문서 관리가 필요해, 안 그러면 상급자가 의심스러울 때 열람할 수 있어. 그건 명확히 분리해야 해.
+
+**PAUL:** Einverstanden, ich ergänze es. Und eine Sache noch, bevor wir zurückgehen: Danke, dass du mir in Wien vertraut hast, als ich dir die Gruber-Akte gegeben habe.
+> 동의해, 보충할게. 돌아가기 전에 한 가지만 더. 빈에서 내가 그루버 서류를 건넸을 때 나를 믿어 줘서 고마워.
+
+**HANNA:** Vertrauen ist ein großes Wort. Sagen wir, ich habe dir etwas zugetraut, und du hast es eingelöst. Das reicht mir für den Anfang.
+> 신뢰는 큰 말이야. 내가 너에게 기대를 걸었고 네가 그걸 지켰다고 하자. 시작으로는 그거면 충분해.
+
+## Szene 6 — Blumenladen in Pankow · Nachmittag, Blumen für das Grab
 
 **VERKÄUFERIN:** Guten Tag, kann ich Ihnen helfen? Suchen Sie etwas für zu Hause oder für einen besonderen Anlass?
 > 안녕하세요, 도와드릴까요? 집에 둘 걸 찾으세요, 아니면 특별한 일 때문인가요?
@@ -216,7 +248,7 @@
 **HANNA:** Mit Karte, bitte. Danke für die Beratung, Sie haben mir die Auswahl leicht gemacht.
 > 카드로 할게요. 상담해 주셔서 감사해요, 고르기 쉽게 도와주셨어요.
 
-## Szene 6 — Spreeufer am Kiosk · früher Abend, Yusuf
+## Szene 7 — Spreeufer am Kiosk · früher Abend, Yusuf
 
 **YUSUF:** Da bist du ja, die Pflichtbewusste. Ich habe schon bestellt, damit wir nicht ewig anstehen. Ich hoffe, du magst Currywurst, sonst bin ich hier der Einzige, der heute Abend glücklich wird.
 > 왔네, 책임감 투철한 분. 오래 줄 서지 않게 미리 주문했어. 커리부어스트 좋아하길 바라, 안 그러면 오늘 저녁 행복한 건 나 혼자야.
@@ -257,7 +289,7 @@
 **HANNA:** Danke, Yusuf. Für den Notfall merke ich mir das. Jetzt muss ich los, meine Mutter wartet, und das Gesteck wird sonst welk.
 > 고마워, 유수프. 비상시를 위해 기억해 둘게. 이제 가야 해, 엄마가 기다리고 꽃꽂이가 시들 수 있거든.
 
-## Szene 7 — Renates Küche in Pankow · Nachmittag, Vorbereitung
+## Szene 8 — Renates Küche in Pankow · Nachmittag, Vorbereitung
 
 **RENATE:** Da bist du, Kind. Ich habe uns Tee gemacht, mit Pfefferminze, und zwei Stück Streuselkuchen von der Bäckerei an der Ecke geholt. Ich wusste nicht, ob du schon gegessen hast.
 > 왔구나, 얘야. 박하차를 끓였고 모퉁이 빵집에서 슈트로이젤 케이크 두 조각을 사 왔어. 네가 먹었는지 몰라서.
@@ -286,7 +318,7 @@
 **RENATE:** Die Kanne steht im Flur. Ich nehme noch die Handschuhe und einen Lappen mit, der Stein hat bestimmt Moos angesetzt.
 > 물뿌리개는 현관에 있어. 장갑이랑 걸레도 가져가야겠다, 비석에 분명 이끼가 꼈을 거야.
 
-## Szene 8 — Friedhof Pankow · später Nachmittag, am Grab
+## Szene 9 — Friedhof Pankow · später Nachmittag, am Grab
 
 **FRIEDHOFSWÄRTER:** Guten Tag, die Damen. Brauchen Sie Wasser für das Grab? Der Hahn hinten bei der Verwaltung ist heute offen, aber der vordere ist abgestellt.
 > 안녕하세요, 부인들. 묘에 뿌릴 물이 필요하세요? 뒤쪽 관리실 수도꼭지는 오늘 열려 있는데 앞쪽은 잠겨 있어요.
@@ -336,13 +368,25 @@
 **RENATE:** Das ist mehr, als ich zu hoffen gewagt habe. Komm, wir gießen die Pflanzen, und dann sagen wir ihm, dass wir wiederkommen.
 > 그건 내가 감히 바랐던 것보다 큰 말이구나. 자, 식물에 물을 주고 나서 아빠에게 다시 오겠다고 말하자.
 
+**RENATE:** Hast du Seidel in der Haft gesprochen? Hat er etwas zu mir gesagt, zu dem, was er damals getan hat?
+> 감옥에서 자이델과 얘기했니? 그 사람이 나에 관해, 그때 한 일에 관해 뭐라고 하든?
+
+**HANNA:** Er hat sich auf Befehle berufen, wie die meisten. Ich habe ihm nur die Verfügung vorgelesen, die seine Unterschrift trägt. Er hat nichts erwidert, außer dass er alt ist.
+> 대부분이 그렇듯 명령을 내세웠어요. 그의 서명이 있는 처분서를 읽어 주기만 했어요. 자기가 늙었다는 말 말고는 아무 대꾸도 없었어요.
+
+**RENATE:** Alt sind wir alle, aber Alter ist keine Entschuldigung. Ich habe es auch lange gehofft, dass es eine wäre, für mich.
+> 우린 다 늙어 가지만 나이는 변명이 못 된단다. 나도 오랫동안 나에게는 변명이 되길 바랐어.
+
+**HANNA:** Und trotzdem sitzt du jetzt hier, am Grab, und hörst zu. Das ist der Unterschied, Mama. Du stellst dich der Sache, er hat sie bis zuletzt abgewehrt.
+> 그런데도 지금 엄마는 여기 묘 앞에 앉아서 듣고 있어요. 그게 차이예요, 엄마. 엄마는 이 일을 마주하고, 그는 마지막까지 막아 냈어요.
+
 **HANNA:** Und am Montag kommst du mit mir ins Archiv. Du liest deine ganze Akte dort in Ruhe zu Ende, und ich bin dabei, so lange du willst.
 > 그리고 월요일에는 저와 같이 보관소에 가요. 거기서 엄마의 서류를 차분히 끝까지 읽고, 원하는 만큼 제가 옆에 있을게요.
 
 **RENATE:** Das mache ich. Und danach lade ich dich zu mir zum Essen ein, ohne Akten, ohne Fragen. Nur Suppe und Brot.
 > 그럴게. 그리고 그다음엔 서류도 질문도 없이 우리 집에서 같이 식사하자. 수프와 빵만 먹고.
 
-## Szene 9 — Magazin 7, Stasi-Unterlagen-Archiv · Abend, die letzte Seite
+## Szene 10 — Magazin 7, Stasi-Unterlagen-Archiv · Abend, die letzte Seite
 
 **INES:** Du bist zurück, und es ist schon nach sieben. Ich habe die Bibliothek abgeschlossen und das Magazin allein offen gehalten. Willst du die letzte Seite jetzt lesen?
 > 돌아왔구나, 벌써 7시가 넘었어. 도서관은 잠갔고 서고만 혼자 열어 뒀어. 마지막 쪽을 지금 읽을래?
@@ -373,6 +417,18 @@
 
 **HANNA:** Dann lies den Vermerk bitte zuerst langsam vor, und halte die Seite so, dass ich die Schrift unter der Lampe sehe.
 > 그럼 비고를 먼저 천천히 읽어 줘, 그리고 내가 램프 아래에서 글씨를 볼 수 있게 쪽을 들어 줘.
+
+**INES:** Dazu noch eine Beobachtung: Die Tinte ist ein blaues Eisengallus-Gemisch, das typischerweise vor den Siebzigerjahren verwendet wurde. Das Papier ist jedoch jünger. Ich bin nicht sicher, ob das ein Widerspruch ist oder ein späterer Nachtrag.
+> 한 가지 더 관찰했어. 잉크는 푸른 철담즙 혼합물이고 보통 70년대 이전에 쓰였어. 하지만 종이는 더 최근 거야. 이게 모순인지 나중에 덧붙인 건지는 확신이 없어.
+
+**HANNA:** Dann notieren wir beides: Tinte älteren Typs, Papier jüngeren Datums. Wenn jemand diese Zeile später nachgetragen hat, wollen wir wissen, wann und mit welchem Anlass.
+> 그럼 둘 다 적어 두자. 잉크는 오래된 유형, 종이는 더 최근. 누가 이 줄을 나중에 덧붙였다면 언제 왜 그랬는지 알아야 해.
+
+**INES:** Ich sichere die Seite in einer säurefreien Hülle, fotografiere sie im Streiflicht und im UV-Licht und schicke die Dateien noch heute an die Sachverständige. Dazu der vollständige Nachweis, wer sie wann in der Hand hatte.
+> 이 쪽은 무산성 보호 비닐에 넣고, 사광과 자외선에서 사진을 찍어 오늘 안에 감정인에게 보낼게. 누가 언제 다뤘는지에 대한 전체 증빙도 같이.
+
+**HANNA:** Das ist die richtige Reihenfolge. Zuerst konservieren, dann dokumentieren, dann deuten. Die Deutung ist immer das, was am meisten Fehler macht.
+> 올바른 순서야. 먼저 보존하고, 그다음 기록하고, 그다음 해석해. 해석이 늘 실수를 가장 많이 낳아.
 
 **INES:** Der Vermerk lautet: "Restbestand bei der Gesellschaft in London hinterlegt, Übergabe nach Abschluss der Überprüfung." Darunter eine Unterschrift. Das große M ist mit zwei Bögen geschrieben, das H ist sehr steil.
 > 비고는 이렇게 쓰여 있어. "잔여분은 런던의 회사에 보관, 검토 종료 후 인계." 그 아래 서명이 있어. 큰 M은 두 개의 호로 쓰였고 H는 아주 가팔라.
