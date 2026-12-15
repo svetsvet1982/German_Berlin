@@ -30,6 +30,9 @@
 **LOTTE:** Ich hätte lieber eine Erklärung für die Tapete als für die Farbwahl. Sie stammt aus den Siebzigerjahren, nicht wahr? Orangefarbene Rauten auf Raufaser, und seit mindestens dreißig Jahren hat niemand sie angefasst.
 > 저는 색 선택보다 벽지에 대한 설명을 듣고 싶네요. 칠십 년대 것이죠? 거친 섬유벽지 위의 주황색 마름모 무늬인데, 적어도 삼십 년은 아무도 손대지 않았군요.
 
+**YUSUF:** Die Tapete ist Absicht, Frau Brenner. Wer hier hereinkommt, soll denken, dass seit den Siebzigern niemand mehr etwas verändert hat, und dann nicht weiter hinschauen.
+> 벽지는 의도된 거예요, 브렌너 박사님. 여기 들어온 사람이 70년대 이후 아무도 손대지 않았다고 생각하고 더 이상 자세히 보지 않게 하려는 거죠.
+
 **HANNA:** Gut beobachtet. Die Wohnung gehört auf dem Papier einer Hausverwaltung, die ihrerseits einer Tarnfirma des Dienstes gehört. Niemand sucht in einem Plattenbau in Lichtenberg nach einem Konferenzraum.
 > 잘 보셨습니다. 이 집은 서류상 한 관리회사 소유인데, 그 회사는 다시 정보부의 위장 회사 소유입니다. 리히텐베르크의 판상 아파트에서 회의실을 찾는 사람은 없죠.
 
@@ -92,6 +95,9 @@
 **SVEN:** Verstanden. Das ist übrigens fast mein Berufsmotto: Eine Zahl, die man nicht nennt, ist keine falsche Zahl.
 > 알겠어. 사실 그건 거의 내 직업 신조이기도 해. 말하지 않은 숫자는 틀린 숫자가 아니라는 거지.
 
+**HANNA:** Ich möchte, dass Sie dabei auch an Ihre Nachbarn denken. Wenn ein Fremder im Treppenhaus fragt, wohin Sie gehen, sagen Sie einfach, Sie besuchen Bekannte. Das genügt, und es ist nicht einmal gelogen.
+> 이웃들도 생각해 주세요. 낯선 사람이 계단에서 어디 가시냐고 물으면 지인을 방문한다고만 하세요. 그걸로 충분하고 거짓말도 아니에요.
+
 **LOTTE:** Mir gefällt das Wort „fast“ in diesem Satz. Es zeigt, dass Sie die Grenze kennen.
 > 그 문장에 들어 있는 “거의”라는 말이 마음에 드네요. 경계를 알고 계시다는 뜻이니까요.
 
@@ -132,6 +138,9 @@
 
 **YUSUF:** Weißt du, was mir an der Runde gefällt? Lotte hat Sven schon zweimal korrigiert, und er hat sich beide Male bedankt. Entweder ist er sehr höflich, oder er hat ein dickes Fell.
 > 이 팀에서 뭐가 마음에 드는지 알아? 로테가 스벤을 벌써 두 번 고쳐 줬는데, 그는 두 번 다 고맙다고 했어. 아주 공손하거나 가죽이 두껍거나 둘 중 하나야.
+
+**HANNA:** Dann gib ihnen Zeit. Lotte ist seit Jahren allein mit ihrem Papier gewesen, und Sven mit seinen Zahlen. Eine Gruppe muss erst lernen, miteinander zu reden.
+> 그럼 시간을 줘. 로테는 오랫동안 종이와 단둘이었고 스벤은 숫자와 단둘이었잖아. 그룹은 서로 말하는 법부터 배워야 해.
 
 **HANNA:** Er ist freundlich zu allen, das fällt auf. Aber ich bin für freundliche Menschen im Team dankbar. Iss, bevor die Pommes kalt werden.
 > 그는 모두에게 친절해서 눈에 띄지. 하지만 팀에 친절한 사람이 있는 건 고마운 일이야. 감자튀김 식기 전에 먹어.
@@ -253,6 +262,12 @@
 **HANNA:** Ich bin zweimal die Rolltreppe hochgefahren und wieder hinunter, in der Buchhandlung habe ich das Schaufenster als Spiegel benutzt. Der Mann mit der Mütze ist auf gleicher Höhe geblieben, ohne den Abstand zu ändern.
 > 에스컬레이터를 두 번 올라갔다 내려왔고, 서점에서는 쇼윈도를 거울로 썼어. 모자 쓴 남자는 같은 거리를 그대로 유지했어.
 
+**BERND:** Und dabei hast du hoffentlich nie direkt in seine Richtung geschaut. Der Blick ist das Erste, was einen Beobachter verrät, auch den, der beobachtet wird.
+> 그러면서 그의 방향을 직접 쳐다보지는 않았길 바란다. 시선은 관찰자를 가장 먼저 드러내는 것이고, 관찰당하는 쪽도 마찬가지야.
+
+**HANNA:** Nein, ich habe nur auf Spiegelungen geachtet: Schaufenster, Glastüren, die Scheibe eines Kiosks. Direkt angeschaut habe ich ihn kein einziges Mal.
+> 아니, 반사면만 봤어. 쇼윈도, 유리문, 가판대 유리창. 그를 직접 쳐다본 적은 한 번도 없어.
+
 **BERND:** Das nennen wir Überprüfungsstrecke: Man legt eine Route, bei der ein Verfolger sich verraten muss, weil sie ohne erkennbaren Grund umkehrt oder stehen bleibt. Wer das dreimal an verschiedenen Orten mitmacht, ist kein Passant. Und wie war das mit den Handys, hattet ihr sie ausgeschaltet?
 > 그걸 우리는 검증 경로라고 불러. 뚜렷한 이유 없이 되돌아가거나 멈춰도 따라올 수밖에 없는, 미행자가 정체를 드러낼 수밖에 없는 노선을 짜는 거지. 그걸 서로 다른 장소에서 세 번 따라 하는 사람은 행인이 아니야. 휴대폰 규칙은 지켰어?
 
@@ -277,6 +292,9 @@
 **LOTTE:** Langweilig zu sein ist eine Disziplin, in der ich seit Jahren trainiere, Herr Köhler. Ich danke Ihnen für die Bestätigung meiner Methode.
 > 지루한 사람이 되는 건 제가 몇 년째 훈련해 온 분야입니다, 쾰러 씨. 제 방법을 확인해 주셔서 감사합니다.
 
+**BERND:** Dann sind Sie für diese Arbeit besser geeignet als mancher meiner Kollegen. Die wollen fast alle zeigen, wie gut sie sind, und das ist genau der Fehler.
+> 그렇다면 이 일에 제 동료 몇몇보다 더 적합하십니다. 그들 대부분은 자기가 얼마나 잘하는지 보여 주려 하는데, 바로 그게 실수예요.
+
 ## Szene 7 — Sicheres Haus Lichtenberg · 다음 날 아침, 사진 대조와 스벤의 보고
 
 **BERND:** Guten Morgen zusammen. Auf dem Tisch liegen elf Fotos, sortiert nach Uhrzeit. Hier ist der Mann mit der Mütze am Alexanderplatz, hier derselbe zwei Tage zuvor vor dem Eingang des Archivgebäudes, und hier sein Ablöser.
@@ -290,6 +308,9 @@
 
 **LOTTE:** Verzeihen Sie, aber warum fällt mir das erst jetzt auf? Ich bin seit Wochen in meinem Atelier und habe mich an die Männer, die um die Ecke warten, schlicht gewöhnt.
 > 실례지만 저는 왜 이제야 알아챘을까요? 몇 주 동안 작업실에 있었는데 모퉁이에서 기다리는 남자들에 그냥 익숙해졌던 모양이에요.
+
+**HANNA:** Weil man ein Bild, das sich nie ändert, irgendwann nicht mehr wahrnimmt. Erst wenn sich etwas bewegt, schaut man hin. Deshalb ist Ihre Beobachtung so wertvoll.
+> 변하지 않는 풍경은 언젠가 더 이상 인식하지 못하게 되니까요. 무언가 움직여야 비로소 쳐다보게 되죠. 그래서 박사님의 관찰이 값진 겁니다.
 
 **BERND:** Das ist normal, Frau Brenner. Gute Beobachter erkennt man nicht an ihrer Anwesenheit, sondern an ihrer Unauffälligkeit. Sie haben gestern Abend zum ersten Mal bewusst hingeschaut, und das war das Entscheidende.
 > 정상입니다, 브레너 박사님. 좋은 미행자는 존재가 아니라 눈에 띄지 않음으로 알아봅니다. 어제 저녁 처음으로 의식적으로 보셨고, 그게 결정적이었습니다.
@@ -376,6 +397,9 @@
 **PAUL:** Hast du eine Minute? Nicht oben, nicht vor den anderen. Ich möchte dir etwas sagen, bevor wir es in die Runde tragen.
 > 잠깐 시간 있어? 위층 말고, 다른 사람들 앞에서도 말고. 모두에게 알리기 전에 네게 먼저 하고 싶은 말이 있어.
 
+**HANNA:** Ich habe sogar zwei, solange wir hier unten stehen und niemand an den Fenstern steht. Was beschäftigt dich, Paul?
+> 여기 아래에 서 있는 동안, 창가에 아무도 없다면 이 분도 있어. 뭐가 마음에 걸리니, 파울?
+
 **HANNA:** Gut, aber nicht lange. Ich vertraue den anderen, aber ich möchte, dass wir nicht lange wegbleiben. Was ist mit der Firma?
 > 좋아, 하지만 길지 않게. 다른 사람들을 믿지만 오래 자리를 비우고 싶지는 않아. 그 회사가 뭔데?
 
@@ -399,6 +423,9 @@
 
 **PAUL:** Ich habe es nicht für dich getan, sondern für den Fall. Aber ich gebe zu: Es freut mich, dass du es bemerkst.
 > 너를 위해서가 아니라 사건을 위해서 한 일이야. 하지만 네가 알아봐 주니 기쁜 건 인정할게.
+
+**HANNA:** Das nehme ich dir auch nicht übel. Wichtig ist, dass wir beide denselben Fall meinen. Dann kann ich mit deiner Härte leben.
+> 그건 탓하지 않아. 중요한 건 우리 둘이 같은 사건을 말하고 있다는 거야. 그러면 네 완고함쯤은 견딜 수 있어.
 
 ## Szene 10 — Hannas Wohnung, Berlin · 한나의 집, 밤
 

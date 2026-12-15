@@ -47,6 +47,12 @@
 **CEM:** Der gehört mir, zusammen mit meinem Bruder. Die Agentur vermittelt nur die Kunden, deshalb kenne ich auch dein Hotel schon, die Leute dort grüßen mich mit Namen.
 > 제 차예요, 형이랑 같이 쓰는 거지만요. 에이전시는 손님만 연결해 주기 때문에, 저는 당신 호텔도 이미 알아요. 거기 사람들은 저를 이름으로 불러요.
 
+**HANNA:** Dann bist du in dieser Gegend wohl ziemlich bekannt?
+> 그럼 너는 이 동네에서 꽤 유명하겠구나?
+
+**CEM:** In dem Viertel schon, ich bringe die Gäste ja fast jeden zweiten Tag dorthin. Die Frau am Empfang schenkt mir sogar manchmal einen Tee ein.
+> 그 동네에서는 그렇지, 손님들을 거의 이틀에 한 번은 거기로 데려가니까. 프런트 직원이 가끔 차도 따라 줘.
+
 **HANNA:** Das beruhigt mich. Wenn ich in einer fremden Stadt ankomme, möchte ich wenigstens einen Menschen kennen, der den Weg weiß.
 > 마음이 놓이네요. 낯선 도시에 도착하면 적어도 길을 아는 사람 한 명은 알고 싶거든요.
 
@@ -55,6 +61,12 @@
 
 **HANNA:** Mit Geheimnissen kenne ich mich ein wenig aus, das ist ja irgendwie mein Beruf, als Beraterin. Man schaut sich Verträge an und fragt, was nicht darin steht.
 > 비밀이라면 나도 조금 알아요, 컨설턴트로서 어떻게 보면 그게 내 직업이거든요. 계약서를 보고, 거기에 무엇이 적혀 있지 않은지 묻는 거죠.
+
+**CEM:** Das klingt spannend. Findest du in den Verträgen oft etwas, das dort nicht stehen sollte?
+> 재미있게 들리네. 계약서에서 거기 있으면 안 되는 걸 자주 찾아내?
+
+**HANNA:** Manchmal schon, aber meistens fehlt etwas, und das ist schwerer zu sehen. Man muss wissen, wonach man sucht.
+> 가끔은 그래, 하지만 대개는 뭔가가 빠져 있고, 그게 더 알아보기 어려워. 무엇을 찾는지 알아야 해.
 
 **CEM:** Dann wirst du dich bei uns wohlfühlen, hier steht auch selten alles auf dem Papier. Möchtest du auf der Fahrt etwas essen? Ich kenne einen Stand, wo es die besten Gözleme der Stadt gibt, und er liegt fast am Weg.
 > 그럼 여기서 편안하게 지내겠네요, 여기서도 모든 게 종이에 적혀 있는 일은 드물거든요. 가는 길에 뭘 좀 먹을래요? 도시에서 제일 맛있는 괴즐레메를 파는 가게를 아는데, 거의 가는 길에 있어요.
@@ -105,6 +117,12 @@
 
 **HANNA:** Ich nehme an, sie hat Gründe, vorsichtig zu sein. Wir haben beide einen Auftrag, aber keine von uns kann ihn über den offiziellen Weg erledigen.
 > 신중해야 할 이유가 있겠지. 우리 둘 다 맡은 일이 있지만, 누구도 공식 경로로는 처리할 수 없으니까.
+
+**YUSUF:** Dann mach ihr den Rückzug leicht. Wenn sie nach dem ersten Gespräch abbrechen will, darfst du nicht drängeln.
+> 그럼 그녀가 물러서기 쉽게 해 줘. 첫 대화 뒤에 그만두고 싶어 해도 재촉하면 안 돼.
+
+**HANNA:** Das hatte ich ohnehin nicht vor. Wer so lange allein geprüft hat, merkt sofort, wenn ihn jemand unter Druck setzt.
+> 어차피 그럴 생각 없었어. 그렇게 오래 혼자 감사해 온 사람은 누가 압박하면 바로 알아차려.
 
 **YUSUF:** Dann nehmt euch Zeit für die Zeichen. Wenn ihr kein verabredetes Erkennungszeichen habt, steht ihr morgen zwei Meter voneinander entfernt und wisst nicht, ob ihr euch trauen könnt.
 > 그럼 신호 약속에 시간을 들여. 사전에 정한 식별 신호가 없으면 내일 이 미터 거리에 서 있으면서도 서로 믿어도 되는지 모를 거야.
@@ -181,6 +199,12 @@
 
 **ELIF:** Es gibt eine Teeküche auf jeder Etage, und der Tee ist besser als der Kaffee. Nur seien Sie bitte nicht überrascht, wenn die Kollegen Sie anstarren, denn Besucher aus Deutschland sind hier selten.
 > 각 층에 차 끓이는 곳이 있고, 커피보다 차가 낫습니다. 다만 동료들이 쳐다봐도 놀라지 마세요, 독일에서 온 방문객은 여기선 드물거든요.
+
+**HANNA:** Erzählen die Kollegen denn viel über Besucher?
+> 동료들이 방문객에 대해 말이 많은가요?
+
+**ELIF:** Sie erzählen alles weiter, was ungewöhnlich ist. Deshalb sollten wir möglichst gewöhnlich aussehen.
+> 특이한 건 뭐든 소문을 냅니다. 그러니 우리는 최대한 평범해 보여야 해요.
 
 **HANNA:** Dann werde ich mich bemühen, möglichst langweilig zu wirken. Eine Beraterin mit Notizblock und Visitenkarten, mehr sehen die Leute nicht.
 > 그럼 가능한 한 지루해 보이도록 애쓰겠습니다. 메모장과 명함을 든 컨설턴트, 사람들은 그 이상은 못 볼 거예요.
@@ -383,6 +407,12 @@
 
 **YUSUF:** So sehe ich es auch. Wenn Elif recht hat, wurden diese Belege in einem Schwung fabriziert. Ich vergleiche die Schriftart und die Zeilenabstände mit den Münchner Verträgen, das dauert eine Weile.
 > 나도 그렇게 봐. 엘리프 말이 맞다면 이 증빙들은 한꺼번에 만들어진 거야. 글꼴과 줄 간격을 뮌헨 계약서와 비교해 볼게, 시간이 좀 걸려.
+
+**HANNA:** Wie sicher bist du, dass der Stempel wirklich kopiert ist und nicht nur gleich aussieht?
+> 그 도장이 그냥 비슷한 게 아니라 정말 복사된 거라고 얼마나 확신해?
+
+**YUSUF:** Eine echte Unterschrift schwankt immer ein wenig in Druck und Winkel. Zweimal pixelgenau dasselbe Bild ist praktisch ausgeschlossen, wenn jemand von Hand gestempelt hat.
+> 진짜 서명은 압력과 각도가 항상 조금씩 흔들려. 누가 손으로 찍었다면 픽셀 단위로 똑같은 그림이 두 번 나오는 건 사실상 불가능해.
 
 **HANNA:** Mach das bitte in Ruhe. Ich bestelle mir derweil etwas auf das Zimmer, ich habe seit dem Frühstück nichts gegessen außer Simit und Gewürztee.
 > 천천히 해 줘. 그동안 나는 룸서비스를 시킬게, 아침 이후로 시미트랑 향신료 차 말고는 아무것도 못 먹었거든.

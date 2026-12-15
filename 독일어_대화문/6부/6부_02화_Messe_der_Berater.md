@@ -53,6 +53,12 @@
 **YUSUF:** Dann sagst du, dass du aus Gründen der Vertraulichkeit keine Namen nennen darfst, und gibst im Gegenzug eine Branchenbeobachtung preis. Das wirkt professionell und gibt dem Gegenüber das Gefühl, etwas bekommen zu haben.
 > 그럼 비밀 유지 때문에 이름은 말할 수 없다고 하고, 대신 업계에 대한 관찰 하나를 내놔. 전문가답게 보이고 상대는 뭔가 얻었다는 기분이 들어.
 
+**HANNA:** Und wenn mein Gegenüber trotzdem nachhakt und mehr wissen will?
+> 상대가 그래도 캐물으며 더 알고 싶어 하면?
+
+**YUSUF:** Dann lächelst du und stellst eine Gegenfrage. Wer gern von sich selbst redet, merkt oft nicht, dass er keine Antwort bekommen hat.
+> 그럼 웃으면서 되묻는 거야. 자기 얘기를 좋아하는 사람은 답을 못 받았다는 걸 종종 눈치채지 못해.
+
 **HANNA:** Gut. Wann kommen die Visitenkarten?
 > 좋아. 명함은 언제 와?
 
@@ -75,6 +81,12 @@
 
 **JUDITH:** Du darfst zuhören und Fragen stellen. Du darfst nicht anbieten, bestimmte Handlungen zu belohnen, und du darfst niemanden zu einer Straftat bringen, die er nicht ohnehin plante. Das ist die Grenze zum Lockspitzel, und die Rechtsprechung zieht sie eng.
 > 들을 수 있고 질문할 수 있어. 특정 행위에 보상하겠다고 제안해서는 안 되고, 상대가 원래 계획하지 않은 범죄로 이끌어서도 안 돼. 그게 함정수사의 한계선이고, 판례는 그걸 엄격하게 그어.
+
+**HANNA:** Heißt das, ich darf nicht einmal andeuten, dass ich für Hilfe bei Genehmigungen zahlen würde?
+> 그 말은 허가를 도와주면 대가를 내겠다고 암시하는 것조차 안 된다는 뜻이야?
+
+**JUDITH:** Genau das heißt es. Du kannst Interesse zeigen, aber du machst kein Angebot, das ihn zu einem Gefallen verleiten könnte. Den ersten Schritt muss er selbst tun.
+> 바로 그 뜻이야. 관심은 보여도 되지만, 그가 호의를 베풀도록 부추길 만한 제안은 하지 마. 첫걸음은 그가 스스로 내딛어야 해.
 
 **HANNA:** Verstanden. Und was ist mit der Ausfuhr selbst? Isarwerk liefert Optronik, vermutlich Wärmebildgeräte.
 > 알겠어. 수출 자체는? 이자르베르크는 광학 장비를, 아마 열화상 장비를 공급해.
@@ -132,6 +144,12 @@
 **HOSTESS:** Das sind die Hallen drei und vier. Halle drei ist ein Stück geradeaus, dort finden Sie auch das Restaurant im Mittelgang. Heute ist viel los, vor zwölf Uhr ist die Schlange noch kurz.
 > 3번, 4번 홀이에요. 3번 홀은 조금 직진하면 되고, 중앙 통로에 식당도 있어요. 오늘은 사람이 많은데, 12시 전에는 줄이 아직 짧아요.
 
+**HANNA:** Und wenn ich später einen Termin an einem Stand vereinbaren möchte, wo geht das am besten?
+> 그리고 나중에 어느 부스와 약속을 잡고 싶으면 어디서 하는 게 가장 좋아요?
+
+**HOSTESS:** Am Informationspult in der Mitte der Halle. Die Kollegen dort rufen den Stand für Sie an, das spart Ihnen die Suche im Gedränge.
+> 홀 중앙의 안내 데스크에서요. 거기 직원들이 부스에 대신 전화해 주니까 북적이는 곳에서 찾아다니지 않아도 돼요.
+
 **HANNA:** Dann gehe ich am besten gleich zum Mittagessen, wenn ich später nicht anstehen will?
 > 그럼 나중에 줄 서기 싫으면 일찍 점심부터 먹는 게 낫겠네요?
 
@@ -172,6 +190,12 @@
 
 **NADINE:** Die Beraterverträge. Mehr sage ich nicht, Sie sind ja eine Fremde und ich bin Journalistin. Aber wenn Sie in diesem Metier arbeiten, kennen Sie den Typ: ein Berater, der viel kassiert und nie auf einem Organigramm auftaucht.
 > 자문 계약들요. 더는 말 안 할게요, 모르는 분이고 저는 기자니까요. 하지만 이 분야에서 일하신다면 그 유형을 아실 거예요. 많이 받아 가면서 조직도에는 한 번도 안 나오는 컨설턴트.
+
+**HANNA:** Und Ihr Insider, wollte er, dass Sie das schreiben, oder wollte er nur reden?
+> 그 내부자는 기사를 쓰라고 한 건가요, 아니면 그냥 말하고 싶었던 건가요?
+
+**NADINE:** Das frage ich mich auch. Ich prüfe jede Information zweimal, bevor ich sie drucke, besonders wenn sie mir zu gut in meine Geschichte passt.
+> 저도 그게 궁금해요. 저는 기사에 싣기 전에 모든 정보를 두 번 확인해요, 특히 제 이야기에 너무 잘 들어맞을 때는요.
 
 **HANNA:** Den Typ gibt es überall. Aber sagen Sie, haben Sie schon einen Interviewtermin hier?
 > 그런 유형은 어디에나 있어요. 그런데 여기서 인터뷰 약속은 잡으셨어요?
@@ -302,6 +326,12 @@
 **NADINE:** Stimmt, aber er hat gesagt «Anlage sieben», und danach hat er sich nervös umgesehen. Menschen, die sich bei Routinewörtern umsehen, haben meistens etwas zu verbergen.
 > 맞아요, 하지만 「부속서 7」이라고 했고, 그 뒤에 불안하게 주위를 둘러봤어요. 일상적인 단어에 두리번거리는 사람은 대개 숨길 게 있어요.
 
+**HANNA:** Hat er dabei auch einen Namen genannt?
+> 그때 이름도 하나 말했어요?
+
+**NADINE:** Nein, nur das Wort und danach ein knappes «Ich melde mich». Mehr habe ich nicht verstanden, ich war ja mit dem Einpacken meiner Sachen beschäftigt.
+> 아뇨, 그 단어와 그다음에 짧게 「제가 연락드리죠」라고만 했어요. 더는 못 알아들었어요, 제 짐을 챙기느라 바빴거든요.
+
 **HANNA:** Das werde ich mir merken. Darf ich Sie duzen? Ich glaube, wir werden uns auf dieser Messe noch öfter über den Weg laufen.
 > 기억해 둘게요. 말을 놓아도 될까요? 이 박람회에서 우리가 자주 마주칠 것 같아서요.
 
@@ -374,6 +404,12 @@
 
 **REHM:** Das macht er nicht, er ist ein knausriger Mensch mit Komplimenten. Sieh an, du bist offenbar jemand, bei dem er sich Mühe gibt. Das ist ein gutes Zeichen, ein sehr gutes.
 > 그는 안 그래, 칭찬에 인색한 사람이거든. 어라, 당신은 그가 공을 들이는 사람인 모양이군. 좋은 신호야, 아주 좋은 신호.
+
+**HANNA:** Dann nehme ich das als Kompliment, auch wenn ich noch nicht weiß, wofür.
+> 그럼 무엇 때문인지는 아직 모르지만 칭찬으로 받아들일게요.
+
+**REHM:** Das wirst du morgen merken. Ein Kompliment ohne Begründung ist die beste Einladung, weiterzufragen.
+> 내일이면 알게 될 거야. 이유 없는 칭찬은 계속 물어보라는 가장 좋은 초대장이지.
 
 **HANNA:** Ich bin vor allem neugierig. In meinem Beruf sehe ich zu oft Verträge, die ordentlich aussehen und es nicht sind. Sie wirken auf mich wie jemand, der weiß, wie man es richtig macht.
 > 저는 무엇보다 호기심이 많아요. 제 직업에서는 겉보기엔 멀쩡한데 그렇지 않은 계약을 너무 자주 봐요. 당신은 제대로 하는 법을 아는 분으로 보여요.

@@ -33,6 +33,12 @@
 **HANNA:** Kaffee, bitte, und ein Brötchen mit Käse reicht mir völlig. Ich muss heute pünktlich im Büro sein, es ist mein erster Tag als Freiwillige.
 > 커피 부탁드려요, 그리고 치즈 곁들인 빵 하나면 충분해요. 오늘 정시에 사무실에 가야 하거든요, 자원봉사 첫날이라서요.
 
+**FRAU LEHMANN:** Dann drücke ich Ihnen die Daumen. Der erste Tag ist immer aufregend, aber die Leute dort sind bestimmt nett.
+> 그럼 행운을 빌게요. 첫날은 늘 설레지만, 거기 사람들은 분명 친절할 거예요.
+
+**HANNA:** Danke, das hoffe ich auch. Ich bin jedenfalls gespannt, wen ich dort kennenlerne.
+> 고마워요, 저도 그러길 바라요. 어쨌든 거기서 누굴 만나게 될지 기대돼요.
+
 **FRAU LEHMANN:** Ach, Sie helfen im Wahlkampf mit? Das ist ja nett. Mein Neffe sagt immer, die jungen Leute interessierten sich gar nicht mehr für Politik.
 > 아, 선거운동을 돕는 거예요? 정말 좋네요. 제 조카는 요즘 젊은 사람들은 정치에 전혀 관심이 없다고 늘 말하거든요.
 
@@ -89,6 +95,12 @@
 **HANNA:** Das macht nichts, ich stehe gern. Dann sehe ich wenigstens etwas von der Stadt.
 > 괜찮아요, 서 있는 거 좋아해요. 그러면 적어도 도시를 조금 볼 수 있으니까요.
 
+**PASSANTIN:** Der Aushang dort drüben ist übrigens ziemlich alt, die aktuellen Abfahrten sehen Sie besser in der App.
+> 저기 게시판은 꽤 오래된 거라서, 현재 출발 시각은 앱에서 보시는 게 나아요.
+
+**HANNA:** Gut, dass Sie das sagen. Dann schaue ich gleich in der App nach, ob die Sechs pünktlich kommt.
+> 알려 주셔서 다행이에요. 그럼 바로 앱에서 6번이 제시간에 오는지 볼게요.
+
 **PASSANTIN:** Na dann, viel Spaß in Dresden. Und passen Sie auf Ihre Tasche auf, in der Bahn wird manchmal geklaut.
 > 그럼 드레스덴에서 즐거운 시간 보내세요. 그리고 가방 조심하세요, 트램에서 가끔 도난이 있거든요.
 
@@ -105,6 +117,12 @@
 
 **BÄCKERIN:** Mohnbrötchen sind gerade ausgegangen, ich habe noch Sesam oder Roggen. Zur Löbtauer müssen Sie mit der Bahn bis zum Postplatz und dann ein Stück laufen.
 > 양귀비씨 빵은 방금 다 팔렸어요, 참깨나 호밀빵이 있어요. 뢰브타우어 거리는 트램으로 포스트플라츠까지 가서 조금 걸으셔야 해요.
+
+**HANNA:** Schade, Mohn mag ich eigentlich am liebsten. Kann man den Weg zum Postplatz auch zu Fuß gehen?
+> 아쉽네요, 사실 양귀비씨 빵을 제일 좋아하는데요. 포스트플라츠까지 걸어서도 갈 수 있나요?
+
+**BÄCKERIN:** Zu Fuß ist das ziemlich weit, mit der Bahn geht es deutlich schneller. Gerade morgens lohnt sich das Laufen nicht.
+> 걸어가기엔 꽤 멀고, 트램이 훨씬 빨라요. 특히 아침엔 걷는 게 별로 이득이 없어요.
 
 **HANNA:** Dann nehme ich zwei mit Sesam. Wie viel macht das zusammen mit dem Kaffee?
 > 그럼 참깨 빵 두 개 주세요. 커피까지 합치면 얼마예요?
@@ -158,6 +176,12 @@
 
 **YUSUF:** Dann übernehmen sie einander. Die Älteren überwachen aus der Distanz, und der Jüngere kommt nach vorn, sobald du an einer Kreuzung abbiegst. Das ist Standard.
 > 그럼 서로 교대하는 거네. 나이 든 쪽이 멀리서 감시하고, 젊은 쪽이 네가 교차로에서 방향을 틀 때 앞으로 나서는 거지. 표준적인 방식이야.
+
+**HANNA:** Das habe ich mir auch gedacht. Deshalb habe ich mir nicht nur die Jacken, sondern vor allem die Gesichter eingeprägt.
+> 나도 그렇게 생각했어. 그래서 재킷뿐 아니라 특히 얼굴을 외워 뒀어.
+
+**YUSUF:** Gut so. Gesichter kann man nicht so schnell wechseln, Jacken und Mützen dagegen in wenigen Minuten.
+> 잘했어. 얼굴은 그렇게 빨리 바꿀 수 없지만, 재킷과 모자는 몇 분이면 바꾸니까.
 
 **HANNA:** Die Frau neben der Tür mit dem blauen Rucksack ist mir auch schon am Albertplatz aufgefallen. Einmal ist Zufall, zweimal ist Absicht, und wenn ich sie ein drittes Mal sehe, ist es sicher.
 > 문 옆에 파란 배낭을 멘 여자도 알베르트플라츠에서 이미 눈에 띄었어. 한 번은 우연, 두 번은 의도, 세 번째로 보면 확실해지지.
@@ -244,6 +268,12 @@
 **YUSUF:** Geschäftsführer ist offiziell ein Frührentner, aber zwei der Gesellschafter standen früher in den Listen der Alten Kameraden. Einer davon war 1989 Offizier beim Ministerium für Staatssicherheit in Dresden.
 > 대표는 공식적으로 조기 퇴직자인데, 주주 두 명은 예전 «옛 동지들» 명단에 있던 사람들이야. 그중 한 명은 1989년에 드레스덴 국가보안부 장교였어.
 
+**HANNA:** Ein Offizier von damals in einer Sicherheitsfirma, das kann kein Zufall sein. Wie lange gibt es die Firma schon?
+> 그 시절 장교가 보안 업체에 있다니, 우연이라고 믿기 어렵네. 그 회사는 생긴 지 얼마나 됐어?
+
+**YUSUF:** Das prüfe ich noch im Handelsregister. Sobald ich ein Gründungsdatum habe, schicke ich es dir.
+> 그건 아직 상업 등기부에서 확인하는 중이야. 설립일을 알아내면 바로 보내 줄게.
+
 **HANNA:** Dann ist das ein Betrieb, der Altbekannte beschäftigt. Das passt zu dem, was wir in Berlin schon vermutet haben: Der Wahlkampf bekommt Sicherheitsleute von Menschen, die Beobachten gelernt haben.
 > 그럼 옛 인연들을 고용하는 업체라는 거네. 베를린에서 이미 짐작했던 것과 맞아. 선거운동은 감시하는 법을 배운 사람들에게서 보안 인력을 받고 있는 거지.
 
@@ -323,6 +353,12 @@
 **SABINE:** Eigentlich allein, mit einem Steuerberater aus der Kanzlei. Aber vieles läuft über den Landesverband, ich bekomme nur die fertigen Zahlen.
 > 원래 혼자 하고 법무 사무소 소속 세무사가 도와줘요. 하지만 많은 부분이 주 지부를 거치고, 저는 완성된 숫자만 받아요.
 
+**HANNA:** Das ist sicher nicht einfach, wenn man auf fremde Zahlen angewiesen ist. Prüfen Sie die Beträge wenigstens gegen die Belege?
+> 남이 만든 숫자에 의존해야 하면 쉽지 않겠어요. 적어도 금액을 영수증과 대조해 보시나요?
+
+**SABINE:** Wenn ich die Belege überhaupt bekomme. Aber bitte, lassen wir das Thema, ich habe schon zu viel gesagt.
+> 영수증이 오기라도 하면요. 하지만 이 얘기는 그만해요, 벌써 말이 너무 많았어요.
+
 **HANNA:** Dann müssen Sie ja nur noch abheften. Das ist doch auch schon eine Menge Arbeit.
 > 그럼 정리만 하시면 되겠네요. 그것도 이미 일이 많겠어요.
 
@@ -360,6 +396,12 @@
 
 **TOBIAS:** Das alte Zeug steht im Schrank hinter dir, in den unteren Schubladen. Fass es aber nur an, wenn du es unbedingt musst. Die Parteizentrale will, dass alles an seinem Platz bleibt.
 > 오래된 자료는 네 뒤 장 아래쪽 서랍에 있어. 꼭 필요할 때만 손대. 당 본부는 모든 게 제자리에 있길 원하거든.
+
+**HANNA:** Verstehe. Gibt es eine Liste, wer was aus den Schränken nehmen darf, damit ich nichts falsch mache?
+> 알겠어. 내가 실수하지 않도록 누가 장에서 뭘 꺼낼 수 있는지 적힌 목록이 있어?
+
+**TOBIAS:** Eine Liste gibt es nicht, aber frag im Zweifel einfach Sabine. Die weiß, wo alles hingehört.
+> 목록은 없지만 헷갈리면 자빈에게 물어봐. 그 사람은 모든 게 어디 있어야 하는지 알아.
 
 **HANNA:** Alles klar, ich fasse nichts an, was nicht zu meinem Schreibtisch gehört. Schönen Feierabend, bis morgen.
 > 알았어, 내 책상 것이 아니면 만지지 않을게. 퇴근 잘 해, 내일 봐.

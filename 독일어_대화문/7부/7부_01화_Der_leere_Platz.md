@@ -95,6 +95,12 @@
 **KONRAD:** Natürlich. Und jetzt geh, sonst verpasst du noch deinen Flug.
 > 물론이지. 이제 가, 안 그러면 비행기 놓치겠다.
 
+**HANNA:** Mein Flug geht erst heute Abend, aber du hast recht, ich muss noch packen und mit Yusuf die Zeitleiste durchgehen.
+> 내 비행기는 오늘 저녁에야 출발하지만, 네 말이 맞아. 짐도 싸야 하고 유수프와 시간표도 같이 봐야 해.
+
+**KONRAD:** Dann geh zuerst zu ihm. Er sitzt schon seit dem Morgen in seinem Büro und hat die Matrix angeblich schon dreimal umgebaut.
+> 그럼 먼저 그에게 가 봐. 그는 아침부터 사무실에 앉아서 매트릭스를 벌써 세 번이나 뜯어고쳤다더라.
+
 ## Szene 3 — Yusufs Büro · 같은 날 정오, 타임라인 매트릭스 작성
 
 **YUSUF:** Da bist du ja. Ich habe die Matrix fast fertig, schau mal. Links die Uhrzeit, daneben der Ort, dann die Quelle und ganz rechts eine Spalte, in der ich bewerte, wie sicher die Information ist.
@@ -105,6 +111,12 @@
 
 **YUSUF:** Ich nutze drei Stufen: gesichert, wahrscheinlich und Annahme. Gesichert ist nur, was durch mindestens zwei unabhängige Quellen oder durch dich als Augenzeugin belegt ist. Alles andere rutscht eine Stufe nach unten.
 > 세 단계를 써. 확실함, 개연성 있음, 가정. 확실한 건 독립된 출처 둘 이상이나 목격자인 네가 뒷받침하는 것뿐이야. 나머지는 한 단계씩 내려가.
+
+**HANNA:** Das ist strenger, als es die meisten Kollegen machen. Aber gerade deshalb vertraue ich einer Tabelle mehr als meinem Gedächtnis um Mitternacht.
+> 대부분의 동료보다 엄격하네. 하지만 바로 그래서 나는 한밤중의 내 기억보다 표를 더 믿어.
+
+**YUSUF:** Dein Gedächtnis ist gut, aber Erinnerungen werden mit jedem Erzählen ein bisschen glatter. Die Tabelle bleibt dagegen so, wie sie ist.
+> 네 기억력은 좋지만, 기억은 이야기할 때마다 조금씩 매끈해져. 반면 표는 있는 그대로 남아.
 
 **HANNA:** Dann fang mit dem Dienstag an. Wann hat der Zeuge das Hotel in München verlassen?
 > 그럼 화요일부터 시작하자. 증인은 언제 뮌헨 호텔을 떠났지?
@@ -220,6 +232,12 @@
 **ANGESTELLTER:** Selbstverständlich. Hier ist Ihr Beleg, und das sind Ihre Pesos in kleinen Scheinen. Zählen Sie bitte vor dem Verlassen des Schalters nach, das ist bei uns Vorschrift.
 > 물론입니다. 이게 영수증이고, 이건 소액권으로 드리는 페소입니다. 창구를 떠나기 전에 세어 보세요, 저희 규정입니다.
 
+**HANNA:** Danke. Ich zähle kurz nach, die Scheine sehen ja alle ziemlich ähnlich aus.
+> 고맙습니다. 잠깐 세어 볼게요, 지폐들이 다 꽤 비슷해 보이네요.
+
+**ANGESTELLTER:** Lassen Sie sich ruhig Zeit. Die Zahlen sind auf den Scheinen groß gedruckt, da verwechselt man am Anfang nichts.
+> 천천히 하세요. 지폐에 숫자가 크게 인쇄돼 있어서 처음에도 헷갈릴 일은 없습니다.
+
 **HANNA:** Alles stimmt. Noch eine Frage: Wo finde ich den Taxistand, und gibt es einen festen Preis in die Innenstadt?
 > 전부 맞네요. 한 가지 더 여쭤볼게요. 택시 승차장은 어디 있고, 시내까지 정해진 요금이 있나요?
 
@@ -263,6 +281,12 @@
 
 **HANNA:** Das klingt nach jemandem, mit dem man arbeiten kann. Dann lass uns gleich los.
 > 같이 일할 만한 사람처럼 들리네. 그럼 바로 가자.
+
+**JONAS:** Sie erwartet uns übrigens am späten Vormittag, dann ist am Schalter am wenigsten los. Wir haben also noch etwas Zeit für die Fahrt.
+> 그녀는 우리를 오전 늦게 기다리고 있어. 그때가 창구가 가장 한산하거든. 그러니 가는 데 쓸 시간은 아직 조금 있어.
+
+**HANNA:** Das passt gut, so stört uns niemand, wenn ich Fragen stelle, die sie vielleicht nicht gern hört.
+> 잘됐네. 그러면 내가 그녀가 달가워하지 않을 질문을 해도 방해받지 않겠어.
 
 **JONAS:** Erst einmal brauchst du ein Taxi, mein Dienstwagen steht leider in der Werkstatt. Ich kenne einen Fahrer, dem man trauen kann, er wartet am Stand.
 > 먼저 택시가 필요해, 내 업무 차량은 유감스럽게도 정비소에 있거든. 믿을 만한 기사를 한 명 알아, 승차장에서 기다리고 있어.
@@ -433,6 +457,12 @@
 
 **JONAS:** Und danach sprechen wir über den nächsten Schritt. Ich habe da einen Ansatz: das Konsulat und die deutsche Schule, wo man Namen von früher aufbewahrt.
 > 그다음에 다음 단계에 대해 이야기하자. 나한테 한 가지 접근법이 있어, 영사관과 독일어 학교야, 옛날 이름들을 보관하는 곳.
+
+**HANNA:** Alte Namenslisten bei der Schule klingen vielversprechend. Weißt du schon, wer dort unser Ansprechpartner wäre?
+> 학교의 옛 명단이라니 유망하게 들리네. 거기서 우리 담당자가 누군지 벌써 알아?
+
+**JONAS:** Noch nicht genau, ich rufe heute Abend dort an. Dann hast du morgen früh hoffentlich schon einen Anhaltspunkt.
+> 아직 정확히는 몰라, 오늘 저녁에 전화해 볼게. 그러면 내일 아침엔 단서 하나쯤은 생기길 바라.
 
 **HANNA:** Das ist ein guter Anfang. Gehen wir.
 > 좋은 시작이야. 가자.

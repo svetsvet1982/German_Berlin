@@ -51,6 +51,12 @@
 **JUDITH:** Eine Legende, die möglichst wenig Erfundenes enthält, ist leichter durchzuhalten. Wer mehr erfinden muss, als er sich merken kann, verrät sich schon beim zweiten Gespräch.
 > 지어낸 게 최대한 적은 신분이 유지하기 쉬워. 기억할 수 있는 것보다 많이 지어내야 하는 사람은 두 번째 대화에서 이미 들통나.
 
+**HANNA:** Das leuchtet mir ein. Ich präge mir die wahren Teile gut ein und halte die erfundenen so knapp wie möglich.
+> 납득이 가요. 사실인 부분은 잘 외우고, 꾸민 부분은 가능한 한 짧게 유지할게요.
+
+**PAUL:** Genau. Und schreib dir nichts auf, was du nicht auch im Kopf behalten kannst. Zettel in der Handtasche sind ein Risiko.
+> 맞아. 그리고 머릿속에 담아 둘 수 없는 건 적어 두지 마. 핸드백 속 쪽지는 위험 요소야.
+
 **HANNA:** Und was macht Lena beruflich, wenn sie nicht gerade Parteiarbeit leistet?
 > 그럼 레나는 정당 일을 하지 않을 땐 직업이 뭐예요?
 
@@ -192,6 +198,12 @@
 **VERKÄUFERIN:** Gern, einen Moment, ich drucke Ihnen die Reservierung aus. Hier ist Ihre Fahrkarte, und der Zug fährt von Gleis fünfzehn. Gute Reise!
 > 네, 잠시만요, 예약증을 출력해 드릴게요. 여기 승차권이고 열차는 십오 번 승강장에서 출발해요. 즐거운 여행 되세요!
 
+**HANNA:** Danke. Wo hält der Wagen ungefähr auf dem Bahnsteig, eher vorne oder hinten?
+> 고맙습니다. 그 객차는 승강장에서 대략 어디에 서나요, 앞쪽인가요 뒤쪽인가요?
+
+**VERKÄUFERIN:** Meistens in der Mitte, im Abschnitt C. Die Anzeige am Bahnsteig zeigt Ihnen die Wagenreihung, dort sehen Sie es genau.
+> 대개 중간 쪽, C구역이에요. 승강장 안내판에 객차 배열이 나오니까 거기서 정확히 확인하실 수 있어요.
+
 ## Szene 5 — Wohnung von Renate Becker, Pankow · Abend, Abendessen
 
 **RENATE:** Da bist du ja, Kind. Komm herein, es ist alles fertig. Ich habe Königsberger Klopse gemacht, weil du letzte Woche am Telefon erzählt hast, dass du Hunger auf etwas Richtiges hast.
@@ -233,6 +245,12 @@
 **RENATE:** Es war eine andere Zeit, und manches erzählt man seinen Kindern erst, wenn sie selbst alt genug sind. Iss erst einmal, die Klopse werden kalt.
 > 다른 시절이었고 어떤 건 자식이 충분히 자랐을 때에야 이야기하는 거란다. 일단 먹어라, 클롭세 식는다.
 
+**HANNA:** Ich würde gern mehr darüber wissen, aber ich merke, dass du heute nicht darüber sprechen willst.
+> 더 알고 싶지만, 엄마가 오늘은 그 이야기를 하고 싶지 않다는 게 느껴져.
+
+**RENATE:** Nicht heute, Hanna. Aber ich verspreche dir, dass ich es dir eines Tages in Ruhe erzähle. Und jetzt iss.
+> 오늘은 아니야, 한나. 하지만 언젠가 차분히 이야기해 주겠다고 약속할게. 자, 이제 먹어.
+
 **HANNA:** Sie sind köstlich, wie immer. Die Soße ist cremig, und die Kapern haben genau die richtige Schärfe. Wie schaffst du das?
 > 언제나처럼 맛있어요. 소스는 부드럽고 케이퍼는 딱 적당히 쌉쌀해요. 어떻게 하세요?
 
@@ -273,6 +291,12 @@
 
 **YUSUF:** Ich bin in deinem Telefon »Tante Margit«. Wenn jemand dein Telefon durchsucht, sieht er eine Tante, die dir alle zwei Tage ein Rezept schickt.
 > 네 전화에선 난 '마르깃 이모'야. 누가 전화기를 뒤지면 이틀마다 네게 요리법을 보내는 이모가 보일 거야.
+
+**HANNA:** Und wie oft soll ich mich bei dir melden?
+> 그리고 내가 너에게 얼마나 자주 연락해야 해?
+
+**YUSUF:** Jeden zweiten Tag am Abend, zu einer Zeit, die zu einer Tante passt. Regelmäßigkeit fällt weniger auf als lange Pausen.
+> 이틀에 한 번 저녁에, 이모에게 어울리는 시간에. 규칙적인 연락이 긴 공백보다 덜 눈에 띄어.
 
 **HANNA:** Tante Margit, gut gewählt. Und wie erkenne ich, dass ein Anruf sicher ist?
 > 마르깃 이모라, 잘 골랐네. 그럼 통화가 안전한지 어떻게 알아?
@@ -425,6 +449,12 @@
 
 **HANNA:** Zuspitzen ist in Ordnung, solange es nicht gelogen ist. Ich bin Texterin, ich weiß, dass eine Überschrift mehr Aufmerksamkeit braucht als ein Absatz.
 > 거짓만 아니면 날을 세우는 건 괜찮아요. 전 카피라이터라서 제목이 문단보다 더 많은 주목이 필요하다는 걸 알아요.
+
+**TOBIAS:** Gut. Wie viele Stunden pro Woche könnten Sie uns geben? Die nächsten Wochen werden lang, auch abends und am Wochenende.
+> 좋습니다. 일주일에 몇 시간쯤 내주실 수 있나요? 앞으로 몇 주는 길어서, 저녁과 주말에도 일해야 합니다.
+
+**HANNA:** Da ich freiberuflich arbeite, kann ich mir die Zeit einteilen. Abende und Wochenenden sind kein Problem, solange ich ab und zu einen freien Tag bekomme.
+> 저는 프리랜서라 시간을 조절할 수 있어요. 가끔 하루 쉴 수만 있다면 저녁과 주말은 문제없습니다.
 
 **TOBIAS:** Sehr gut. Lassen Sie mich noch einen Blick auf Ihre Unterlagen werfen, bevor ich entscheide. Moment, das Foto auf Ihrem Lebenslauf ist ein bisschen klein. Sie, ich habe das Gefühl, ich habe Sie schon einmal irgendwo gesehen.
 > 아주 좋아요. 결정하기 전에 서류를 한 번 더 볼게요. 잠깐, 이력서 사진이 좀 작네요. 저기요, 어디서 본 적이 있는 것 같은데요.
