@@ -372,7 +372,7 @@
 > 맞습니다. 휴대전화와 은행 카드도 쓰지 않아요. 선불 기기를 드릴 건데, 번호는 두 사람만 압니다. 변호사와 저입니다.
 
 **HANNA:** Und wenn ich das Gerät verliere oder es mir abgenommen wird? Dann hängt mein ganzer Rückweg daran.
-> 그 기기를 잃어버리거나 빼앗기면요? 제 귀로 전체가 거기에 달려 있는데요.
+> 그 기기를 잃어버리거나 빼앗기면요? 돌아갈 길 전체가 거기에 달려 있는데요.
 
 **REUTER:** Dann melden Sie sich sofort über Ihre Anwältin bei mir, und ich lasse die Nummer sperren. Ein verlorenes Gerät ist ärgerlich, ein bekanntes Gerät wäre gefährlich.
 > 그러면 변호인을 통해 즉시 제게 알리세요, 번호를 차단하겠습니다. 잃어버린 기기는 번거로울 뿐이지만, 노출된 기기는 위험합니다.

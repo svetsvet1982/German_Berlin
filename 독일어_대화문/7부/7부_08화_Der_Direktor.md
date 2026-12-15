@@ -230,11 +230,11 @@
 **HASSELBACH:** Neunzehnhundertneunundvierzig, Frau Dr. Roth. Das Gebäude wurde dreiundfünfzig erweitert. Sie sehen, wie schnell sich Daten verwischen, wenn man sich nur auf Notizen verlässt.
 > 1949년입니다, 로트 박사님. 건물은 53년에 증축됐고요. 메모에만 의존하면 날짜가 얼마나 쉽게 흐려지는지 아시겠죠.
 
-**HASSELBACH:** Gern geschehen, Korrekturen gehören zu meinem Beruf. Möchten Sie den Tee jetzt, bevor er kalt wird?
-> 별말씀을요, 바로잡는 게 제 일의 일부라서요. 식기 전에 차를 지금 드시겠습니까?
+**HANNA:** Dann steht das Gründungsjahr also fest? Ich frage nur, weil sich Quellen bei so etwas manchmal widersprechen.
+> 그러면 설립 연도는 확실하다는 거군요? 이런 건 자료마다 서로 어긋나는 경우가 있어서 여쭙는 거예요.
 
-**HANNA:** Ja, bitte, sehr gern. Dann kann ich meine Notizen in Ruhe ordnen, während Sie erzählen.
-> 네, 부탁드립니다. 그러면 말씀하시는 동안 메모를 차분히 정리할 수 있겠네요.
+**HASSELBACH:** Es steht in der Gründungsurkunde, Frau Dr. Roth, und Korrekturen gehören zu meinem Beruf, auch bei Jahreszahlen. Aber bitte, trinken Sie Ihren Tee, bevor er kalt wird.
+> 설립 문서에 적혀 있습니다, 로트 박사님. 그리고 연도 같은 것도 바로잡는 게 제 일의 일부예요. 그건 그렇고 차가 식기 전에 드십시오.
 
 **HANNA:** Danke für die Korrektur, das notiere ich. Ich bin froh über jeden, der mich korrigiert. Das spart später Ärger mit dem Verlag.
 > 바로잡아 주셔서 감사해요, 적어 둘게요. 저를 고쳐 주는 분이 있으면 늘 반가워요. 나중에 출판사와의 골치 아픈 일이 줄거든요.

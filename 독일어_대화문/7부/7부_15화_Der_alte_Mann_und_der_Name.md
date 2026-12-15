@@ -74,10 +74,10 @@
 > 당뇨도 알레르기도 없으니 한 조각은 전혀 문제없어요. 소금만 너무 많지 않게, 혈압이 약간 변덕스러워서요. 그리고 어제처럼 점심시간까지만 계셔 주세요.
 
 **HANNA:** Verstanden, wenig Salz. Dann gebe ich ihm nur ein kleines Stück und achte darauf, dass er langsam isst. Bis zum Mittagessen reicht mir die Zeit, daran halte ich mich.
-> 알겠어요, 소금은 적게요. 그럼 작은 조각만 드리고 천천히 드시는지 살필게요. 점심시간까지면 시간이 충분하니 그 규정을 지킬게요.
+> 알겠어요, 소금은 적게요. 그럼 작은 조각만 드리고 천천히 드시는지 살필게요. 점심시간까지면 시간이 충분하니 그 시간은 지킬게요.
 
-**SCHWESTER:** Das ist nett von Ihnen. Gestern musste ich Sie erst zweimal erinnern, heute schaffen wir es bestimmt ohne.
-> 고마워요. 어제는 제가 두 번이나 상기시켜 드려야 했는데, 오늘은 분명 그러지 않아도 되겠죠.
+**SCHWESTER:** Das ist nett von Ihnen. Und falls es doch länger dauert, sagen Sie mir bitte vorher Bescheid, dann klären wir das mit der Stationsleitung.
+> 고마워요. 그리고 혹시 더 길어지면 미리 말씀해 주세요, 그럼 병동 팀장과 상의할게요.
 
 **HANNA:** Das mache ich. Gibt es etwas, das ich über seine Nacht wissen sollte? Hat er geschlafen?
 > 그럴게요. 그분의 밤에 대해 알아야 할 게 있나요? 주무셨어요?
@@ -150,8 +150,8 @@
 **HANNA:** Dann haben wir beide einen Grund, das Essen ernst zu nehmen. Darf ich Ihnen ein Stück von der Focaccia abbrechen?
 > 그럼 우리 둘 다 음식을 진지하게 대할 이유가 있네요. 포카치아를 한 조각 떼어 드려도 될까요?
 
-**REUSS:** Ihre Mutter. Darüber möchte ich gleich sprechen, und deshalb frage ich Sie jetzt etwas, bevor ich zu mutig werde. Wie lautete der Mädchenname Ihrer Mutter, bevor sie Becker hieß?
-> 어머니 말이에요. 곧 그 이야기를 하려고 해서, 너무 대담해지기 전에 지금 하나 물을게요. 어머니가 베커가 되기 전의 처녀 때 성이 뭐였나요?
+**REUSS:** Ja, gern. Und Ihre Mutter, über sie möchte ich gleich sprechen, und deshalb frage ich Sie jetzt etwas, bevor ich zu mutig werde. Wie lautete der Mädchenname Ihrer Mutter, bevor sie Becker hieß?
+> 네, 좋아요. 그리고 어머니 말인데, 곧 그 이야기를 하려고 해서, 너무 대담해지기 전에 지금 하나 물을게요. 어머니가 베커가 되기 전의 처녀 때 성이 뭐였나요?
 
 **HANNA:** Lindner. Renate Lindner. So steht es in ihrem Familienbuch, sie selbst spricht kaum darüber, und ihren Vater hat sie bis heute immer nur «mein Vater» genannt. Seinen Vornamen habe ich nie gehört.
 > 린트너요. 레나테 린트너. 어머니의 가족관계부에 그렇게 적혀 있고, 본인은 거의 말하지 않아요. 아버지는 지금까지 늘 «우리 아버지»라고만 부르셨어요. 이름은 한 번도 들은 적이 없어요.
@@ -247,8 +247,8 @@
 **HANNA:** Dass Sie nichts erfinden, ist für die Aussage wichtiger als jede Vermutung. Sagen Sie mir bitte nur, was Sie selbst von ihm gehört haben.
 > 지어내지 않으시는 것이 어떤 추측보다 진술에 더 중요해요. 직접 그에게서 들으신 것만 말씀해 주세요.
 
-**REUSS:** Gehört habe ich nur diese zwei Sätze, den einen über sein Kind und den anderen darüber, dass man ihn dazu gebracht habe. Alles Weitere wäre Vermutung, und die möchte ich Ihnen nicht anbieten.
-> 내가 들은 건 이 두 문장뿐이에요, 하나는 그의 아이에 대한 것이고 다른 하나는 사람들이 그를 그렇게 만들었다는 것이지요. 나머지는 추측이고, 그건 드리고 싶지 않아요.
+**REUSS:** Nur diese zwei Sätze, und beide Male stand er im Lager und sah an mir vorbei, als spräche er mit jemand anderem. Alles Weitere wäre Vermutung, und die möchte ich Ihnen nicht anbieten.
+> 이 두 문장뿐이에요. 두 번 다 그는 창고에 서서 나를 지나쳐 다른 사람에게 말하듯 했어요. 나머지는 추측이고, 그건 드리고 싶지 않아요.
 
 **HANNA:** Das ist die ehrlichste Antwort, die ich heute bekommen konnte. Danke, Herr Reuss. Ich werde sie so aufschreiben, wie Sie sie gesagt haben, mit allen Zweifeln, ohne sie glatt zu bügeln.
 > 오늘 들을 수 있는 가장 정직한 대답이에요. 고맙습니다, 로이스 씨. 말씀하신 그대로, 의심까지 포함해 매끄럽게 다듬지 않고 적을게요.

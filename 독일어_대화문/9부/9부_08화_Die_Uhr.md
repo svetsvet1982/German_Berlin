@@ -48,10 +48,10 @@
 > 저는 오늘 이른 근무고 내일도 그렇습니다. 제겐 그게 전부입니다.
 
 **HANNA:** Frühschicht heißt, dass Ihr Tag mit Tageslicht beginnt, auch wenn ich es hier nicht sehe. Ist es draußen wenigstens hell?
-> 조근이라면 당신의 하루는 햇빛과 함께 시작한다는 뜻이겠죠, 여기서는 보이지 않지만요. 적어도 바깥은 밝은가요?
+> 이른 근무라면 당신의 하루는 햇빛과 함께 시작한다는 뜻이겠죠, 여기서는 보이지 않지만요. 적어도 바깥은 밝은가요?
 
-**VOGT:** Das ist keine Frage, die ich beantworte. Aber im Fragen sind Sie gut, das muss man Ihnen lassen.
-> 그건 제가 답하는 질문이 아닙니다. 그래도 질문은 잘하시네요, 그건 인정해야겠습니다.
+**VOGT:** Das ist keine Frage, die ich beantworte. Aber im Fragen sind Sie gut, das muss man Ihnen lassen. Morgen früh bin ich jedenfalls wieder hier.
+> 그건 제가 답하는 질문이 아닙니다. 그래도 질문은 잘하시네요, 그건 인정해야겠습니다. 어쨌든 내일 아침에도 저는 여기 있을 겁니다.
 
 **HANNA:** Morgen auch. Danke, Herr Vogt. Das habe ich mir gemerkt, und ich behalte es für mich.
 > 내일도요. 고맙습니다, Vogt 씨. 기억해 두었고, 제 안에만 간직하겠습니다.
@@ -150,8 +150,8 @@
 **VOGT:** Und wenn Sie sich verzählen? Dann stimmt am Ende gar nichts mehr.
 > 그러다 잘못 세면요? 그러면 결국 아무것도 맞지 않게 됩니다.
 
-**HANNA:** Dann zähle ich neu und vergleiche mit den Mahlzeiten. Zwei Messungen sind besser als eine, und ein Fehler von einer Stunde bringt mich nicht um.
-> 그럼 다시 세고 식사 횟수와 맞춰 봅니다. 측정이 두 번이면 한 번보다 낫고, 한 시간쯤 틀려도 큰일은 아니에요.
+**HANNA:** Dann zähle ich neu und vergleiche mit den Mahlzeiten. Zwei Messungen sind besser als eine, und nach zwei Tagen bringt mich ein Fehler von einer Stunde nicht um.
+> 그럼 다시 세고 식사 횟수와 맞춰 봅니다. 측정이 두 번이면 한 번보다 낫고, 이틀이 지난 마당에 한 시간쯤 틀려도 큰일은 아니에요.
 
 **VOGT:** Zwei Tage. Das sagen Sie. Ich habe nichts bestätigt.
 > 이틀이라. 그건 당신 말이고, 저는 아무것도 확인해 준 적 없습니다.
@@ -185,8 +185,8 @@
 **HANNA:** Präzision ist das Einzige, was mir hier niemand verbieten kann. Sie hilft mir, ruhig zu bleiben.
 > 정확함은 여기서 아무도 제게 금지할 수 없는 유일한 것입니다. 그게 제가 침착함을 유지하게 도와주죠.
 
-**SANDMANN:** Dann sind wir gespannt, wie lange die Ruhe anhält, wenn das Licht nicht mehr nach Ihrem Lied geht.
-> 그럼 불빛이 더 이상 당신의 노래에 맞지 않게 되면 그 침착함이 얼마나 가는지 지켜봐야겠군요.
+**SANDMANN:** Dann sind wir gespannt, wie lange Ihre Präzision anhält, wenn die Müdigkeit erst richtig einsetzt.
+> 그럼 피로가 본격적으로 밀려올 때 그 정확함이 얼마나 가는지 지켜봐야겠군요.
 
 **HANNA:** Müdigkeit macht Menschen auch unzuverlässig, Herr Sandmann. Was ich Ihnen in diesem Zustand sage, hätte vor keinem Gericht Bestand.
 > 피로는 사람을 신뢰할 수 없게도 만들죠, Sandmann 씨. 이런 상태에서 제가 하는 말은 어떤 법정에서도 효력이 없습니다.
@@ -338,8 +338,8 @@
 **SANDMANN:** Geduld ist in der Tat eine seltene Tugend. Die meisten Menschen verlieren sie schon in der ersten Stunde.
 > 인내는 실로 드문 미덕이죠. 대부분의 사람은 첫 한 시간 만에 잃어버립니다.
 
-**HANNA:** Dann gehöre ich eben zu den Ausnahmen. Ich finde es erstaunlich, dass Sie das überrascht.
-> 그럼 저는 예외에 속하나 보네요. 그게 놀라우시다니 오히려 제가 놀랍습니다.
+**HANNA:** Dann gehöre ich eben zu den Ausnahmen. Ich würde an Ihrer Stelle nicht damit rechnen, dass sich das so bald ändert.
+> 그럼 저는 예외에 속하나 보네요. 당신 입장이라면 그게 금방 달라지리라고 기대하지 않겠어요.
 
 **SANDMANN:** Dann will ich Ihre Geduld einmal erproben. Ich stelle Ihnen heute keine einzige Frage mehr, und wir schauen, was die Stille mit uns macht.
 > 그럼 당신의 인내심을 시험해 보죠. 오늘은 질문을 하나도 하지 않고, 침묵이 우리에게 무엇을 하는지 지켜보겠습니다.

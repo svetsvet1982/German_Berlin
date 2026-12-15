@@ -45,7 +45,7 @@
 > 옳아. 그리고 보고서는 누군가 가치 있다고 여길 만큼 진짜처럼 보여야 해. 아무 냄새도 안 나는 미끼는 물리지 않거든.
 
 **HANNA:** Wie lang sollte der Bericht sein, damit er glaubwürdig wirkt und trotzdem niemand ihn auswendig lernen kann?
-> 보고서는 믿을 만해 보이면서도 아무도 외울 수 없으려면 얼마나 길어야 할까?
+> 보고서는 믿을 만해 보이면서도 아무도 외울 수 없으려면 얼마나 길어야 할까요?
 
 **KONRAD:** Lang genug, dass man ihn nicht in einer Sitzung vergisst, aber nicht so lang, dass ihn niemand liest. Er soll aussehen wie ein gewöhnliches Lagebild.
 > 한 번 회의에서 잊어버릴 만큼 짧지는 않되, 아무도 안 읽을 만큼 길어서도 안 돼. 평범한 상황 보고서처럼 보여야 하지.
@@ -371,7 +371,7 @@
 > 어머니가 음성 사서함에 뭐라고 남기셨는데?
 
 **HANNA:** Dass ich zu wenig esse und zu spät nach Hause komme. Und dass sie mir eine Suppe vorbeibringt, wenn ich nicht bald zurückrufe.
-> 내가 너무 적게 먹고 너무 늦게 귀가한다고요. 그리고 곧 전화하지 않으면 수프를 가져다주겠다고 하셨어요.
+> 제가 너무 적게 먹고 너무 늦게 귀가한다고요. 그리고 곧 전화하지 않으면 수프를 가져다주겠다고 하셨어요.
 
 **KONRAD:** Dann ruf sie an, sofort, und sag ihr, dass du dich meldest, wenn dieser Fall vorbei ist. Eine Mutter versteht mehr, als man denkt, auch wenn man nicht alles sagen darf.
 > 그럼 지금 당장 전화해서, 이 사건이 끝나면 연락하겠다고 말씀드려. 어머니는 생각보다 많이 이해하셔, 전부 말할 수 없더라도.
@@ -444,7 +444,7 @@
 > 맞아, 네가 그렇게 말해 줘서 고마워. 덫에 걸린 건 단서지 증거가 아니야. 그가 서류철을 두고 갔고, 그가 모르는 사이 누군가 사진을 찍었을 수도 있어.
 
 **HANNA:** Bist du sicher, dass die Liste seit dem Schreiben unverändert im Tresor lag?
-> 그 목록이 작성된 뒤로 금고 안에 변함없이 있었다고 확신해?
+> 그 목록이 작성된 뒤로 금고 안에 변함없이 있었다고 확신해요?
 
 **KONRAD:** Ja, das Siegel war unversehrt, als ich den Tresor vorhin geöffnet habe. Du kannst es dir gern selbst ansehen.
 > 응, 아까 금고를 열었을 때 봉인은 온전했어. 원하면 직접 확인해도 좋아.

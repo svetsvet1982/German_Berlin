@@ -96,8 +96,8 @@
 **HANNA:** Dann beschreibe ich nur, was ich wirklich gesehen habe: den Lesesaal, die Karteikästen, den Geruch von altem Papier. Mehr braucht es nicht.
 > 그럼 내가 실제로 본 것만 묘사할게, 열람실이랑 카드 상자, 오래된 종이 냄새. 그 이상은 필요 없어.
 
-**YUSUF:** Genau. Details, die man selbst gesehen hat, vergisst man nicht, und sie klingen nie nach Drehbuch.
-> 맞아. 직접 본 세부는 잊히지 않고, 대본처럼 들리지도 않아.
+**YUSUF:** Genau. Details, die man selbst gesehen hat, vergisst man nicht, und man muss sie nicht auswendig lernen.
+> 맞아. 직접 본 세부는 잊히지 않고, 외울 필요도 없어.
 
 **HANNA:** Und wenn sie das Thema wechselt und nach meiner Familie fragt?
 > 그분이 화제를 바꿔서 우리 가족을 물으면?
@@ -125,8 +125,8 @@
 **APOTHEKERIN:** Dann würde ich Ihnen Lutschtabletten gegen die Halsschmerzen geben und ein Nasenspray. Das Spray bitte nicht länger als sieben Tage benutzen.
 > 그럼 목 통증에는 빨아 먹는 알약을, 코에는 비강 스프레이를 드리겠어요. 스프레이는 칠 일 넘게 쓰지 마세요.
 
-**HANNA:** Sieben Tage, das merke ich mir. Macht das Spray müde? Ich möchte morgen früh einen klaren Kopf haben.
-> 칠 일이요, 기억해 둘게요. 스프레이는 졸리게 하나요? 내일 아침에 머리가 맑았으면 해서요.
+**HANNA:** Sieben Tage, das merke ich mir. Macht das Spray müde?
+> 칠 일이요, 기억해 둘게요. 스프레이는 졸리게 하나요?
 
 **APOTHEKERIN:** Nein, das Spray macht nicht müde. Müde würden Sie nur von Tabletten mit einem Antihistaminikum, und die habe ich Ihnen nicht eingepackt.
 > 아니요, 스프레이는 졸리지 않아요. 항히스타민제가 든 알약이 졸리게 하는데, 그건 넣어 드리지 않았어요.
@@ -410,11 +410,11 @@
 **YUSUF:** Mache ich. Ich schreibe dir die Ergebnisse, bevor du reingehst. Noch etwas: Wie fühlst du dich?
 > 알았어. 들어가기 전에 결과를 보내 줄게. 그리고 하나 더, 기분은 어때?
 
-**HANNA:** Danke. Schick sie mir bitte als kurze Notiz, ich lese sie auf dem Weg in die Mokotowska-Straße.
-> 고마워. 짧은 메모로 보내 줘, 모코토프스카 거리로 가는 길에 읽을게.
+**HANNA:** Dazu komme ich gleich. Schick mir die Ergebnisse bitte als kurze Notiz, ich lese sie auf dem Weg in die Mokotowska-Straße.
+> 그건 곧 말할게. 결과는 짧은 메모로 보내 줘, 모코토프스카 거리로 가는 길에 읽을게.
 
-**YUSUF:** Drei Zeilen, nicht mehr. Du sollst nicht mit dem Handy in der Hand in sein Büro laufen.
-> 세 줄만 보낼게. 휴대폰을 손에 들고 그 사람 사무실로 걸어 들어가면 안 되니까.
+**YUSUF:** Drei Zeilen, nicht mehr. Du sollst nicht mit dem Handy in der Hand in sein Büro laufen. Und jetzt beantworte meine Frage: Wie fühlst du dich?
+> 세 줄만 보낼게. 휴대폰을 손에 들고 그 사람 사무실로 걸어 들어가면 안 되니까. 자, 이제 내 질문에 답해 줘. 기분이 어때?
 
 **HANNA:** Wie jemand, der gleich mit dem Mann spricht, der vielleicht die Namen von Tausenden Menschen versteckt hat. Also müde und wach zugleich.
 > 어쩌면 수천 명의 이름을 숨겨 둔 사람과 곧 이야기할 사람 같아. 그러니까 피곤한데 동시에 깨어 있어.

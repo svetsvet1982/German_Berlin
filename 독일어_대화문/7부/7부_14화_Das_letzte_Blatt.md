@@ -45,8 +45,8 @@
 **YUSUF:** Das sehe ich genauso. Ich dokumentiere nur, dass das Gerät ausgeschaltet ist, und lasse jede Deutung weg. Die Deutung ist Sache der Staatsanwaltschaft.
 > 나도 같은 생각이야. 기기가 꺼져 있다는 사실만 기록하고 해석은 전부 빼 둘게. 해석은 검찰의 몫이니까.
 
-**MARCHETTI:** Eine Frage noch zu Herrn Reuss. Der Streifenwagen steht seit gestern Abend vor dem Heim, und die Kollegen melden bisher nichts. Aber die Kanzlei in Mailand weiß, dass er mit dir geredet hat. Wie lange können wir ihn so schützen?
-> 로이스 씨에 대해 하나 더. 순찰차는 어제 저녁부터 요양원 앞에 서 있고 동료들은 지금까지 아무 보고도 없어. 하지만 밀라노 사무실은 그가 너와 말한 걸 알아. 이렇게 얼마나 지켜 줄 수 있을까?
+**MARCHETTI:** Eine Frage noch zu Herrn Reuss. Der Streifenwagen steht seit gestern Abend vor dem Heim, und die Kollegen melden bisher nichts. Aber wer ihm den Anwalt im Anzug geschickt hat, kann sich denken, dass er mit dir geredet hat. Wie lange können wir ihn so schützen?
+> 로이스 씨에 대해 하나 더. 순찰차는 어제 저녁부터 요양원 앞에 서 있고 동료들은 지금까지 아무 보고도 없어. 하지만 그에게 양복 입은 변호사를 보낸 쪽은 그가 너와 말했다는 걸 짐작할 거야. 이렇게 얼마나 지켜 줄 수 있을까?
 
 **HANNA:** Solange die Staatsanwaltschaft ihn als Zeugen führt, hat er Anspruch auf Schutz. Ich habe Judith gebeten, den Antrag auf Zeugenschutzmaßnahmen sofort zu stellen. Er ist alt, aber er ist nicht allein, und er soll das spüren.
 > 검찰이 그를 증인으로 올려 두는 한 보호받을 권리가 있어. 유디트에게 증인 보호 조치 신청을 바로 하라고 부탁했어. 그는 연로하지만 혼자가 아니고, 그걸 느끼게 해 주고 싶어.

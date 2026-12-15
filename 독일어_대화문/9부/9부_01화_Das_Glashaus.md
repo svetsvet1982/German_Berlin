@@ -419,7 +419,7 @@
 > 그가 다시 떠날 때 길을 어느 쪽으로 내려갔는지 보셨나요?
 
 **WENDT:** Ich stand am Fenster und habe ihn nur ein Stück weit gesehen, bis zur Ecke. Dort habe ich ihn aus den Augen verloren.
-> 창가에 서 있었는데 모퉁이까지 조금밖에 못 봤어요. 거기서 놓쳤죠.
+> 창가에 서 있었는데 모퉁이까지 조금밖에 못 봤어. 거기서 놓쳤단다.
 
 **HANNA:** Das ist sehr genau, danke. Würden Sie mir erlauben, dass ich das aufschreibe? Es könnte später wichtig sein, auch wenn ich Ihnen heute nicht sagen kann, wofür.
 > 아주 정확하네요, 고맙습니다. 그걸 적어 둬도 될까요? 오늘은 이유를 말씀드릴 수 없지만 나중에 중요해질 수 있어요.

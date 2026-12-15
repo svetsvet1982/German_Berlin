@@ -43,11 +43,11 @@
 **YUSUF:** Ja, die Zeitangabe ist die Frist. Wenn ich bis zwanzig Uhr keine zweite Nachricht von ihr habe, soll ich davon ausgehen, dass sie nicht freiwillig schweigt. Das war vor drei Tagen.
 > 네, 시간 표현은 기한입니다. 오후 여덟 시까지 두 번째 연락이 없으면 한나가 자발적으로 침묵하는 게 아니라고 봐야 해요. 사흘 전 일입니다.
 
-**PAUL:** Und wer außer Ihnen beiden kannte diese Vereinbarung? Das müssen wir wissen, falls jemand den Code nachgeahmt hätte.
-> 그리고 두 분 말고 그 약속을 아는 사람이 있었습니까? 누군가 그 암호를 흉내 냈을 가능성도 있으니 알아야 합니다.
+**PAUL:** Ist die Vereinbarung irgendwo festgehalten? Wir brauchen später etwas, womit wir den Code belegen können.
+> 그 약속이 어디에 기록돼 있나요? 나중에 그 암호를 입증할 수 있는 무언가가 필요합니다.
 
-**YUSUF:** Niemand, wir haben sie nie aufgeschrieben. Deshalb habe ich ihr geglaubt, noch bevor ich Beweise hatte.
-> 아무도 없습니다. 한 번도 문서로 적어 둔 적이 없어요. 그래서 증거가 생기기도 전에 그녀의 말을 믿었습니다.
+**YUSUF:** Nein, wir haben sie nie aufgeschrieben. Deshalb muss vorerst meine Aussage genügen, bis wir mehr in der Hand haben.
+> 아니요, 한 번도 적어 둔 적이 없어요. 그래서 더 확보할 때까지는 일단 제 진술로 버텨야 합니다.
 
 **PAUL:** Drei Tage. Warum haben Sie nicht sofort Alarm geschlagen, Herr Demir? Das hätte uns Zeit gespart.
 > 사흘이라니요. 왜 바로 경보를 올리지 않으셨습니까, Demir 씨? 그랬다면 시간을 아꼈을 텐데요.
@@ -100,7 +100,7 @@
 > 다음 비행기를 타겠습니다. 건물에 진입하시면 알려 주세요.
 
 **HOFER:** Dann melden Sie sich bei meinem Kollegen am Flughafen, er bringt Sie direkt ins Landeskriminalamt. Haben Sie eine Dienstwaffe dabei?
-> 그럼 공항에 있는 제 동료에게 연락하세요. 그가 바로 주 범죄수사국으로 모시고 올 겁니다. 근무용 총기는 갖고 오십니까?
+> 그럼 공항에 있는 제 동료에게 연락하세요. 그가 바로 주 범죄수사국으로 모시고 갈 겁니다. 근무용 총기는 갖고 오십니까?
 
 **PAUL:** Nein, ich komme nur als Beobachter, ohne Waffe und ohne Befugnisse. Das Handeln überlasse ich selbstverständlich Ihnen.
 > 아니요, 저는 관찰자로만 가며 총기도 권한도 없습니다. 행동은 당연히 당신들께 맡기겠습니다.
@@ -216,11 +216,11 @@
 **HANNA:** Danke schön. Weißt du, Yusuf, ich habe in den letzten Tagen ein Frühstück bekommen, das aus Haferbrei, Brot und Zucker bestand. Dieses Sandwich ist schon ein Festmahl.
 > 고마워요. 있잖아, Yusuf, 지난 며칠 동안 귀리죽과 빵, 설탕이 전부인 아침을 받았어. 이 샌드위치는 벌써 만찬이야.
 
-**YUSUF:** Haferbrei, Brot und Zucker, das klingt nach einem sehr strengen Speiseplan. Hat wenigstens jemand freundlich dabei geschaut?
-> 귀리죽, 빵, 설탕이라니 아주 엄격한 식단이네. 적어도 누군가는 친절한 얼굴로 가져다줬어?
+**YUSUF:** Haferbrei, Brot und Zucker, das klingt nach einem sehr strengen Speiseplan. Hat dir wenigstens jemand das Essen freundlich gebracht?
+> 귀리죽, 빵, 설탕이라니 아주 엄격한 식단이네. 적어도 누군가는 친절하게 가져다줬어?
 
-**HANNA:** Der Wärter hat sich bemüht, auf seine Art. Er hat mir sogar noch ein zweites Stück Zucker gegeben, als ich höflich gefragt habe.
-> 간수가 자기 방식대로 애를 썼어. 내가 정중하게 부탁했더니 설탕을 한 조각 더 주기도 했고.
+**HANNA:** Der Wärter hat sich bemüht, auf seine Art. Er hat mir sogar zwei Stück Zucker für den Tee gegeben, als ich höflich gefragt habe.
+> 간수가 자기 방식대로 애를 썼어. 내가 정중하게 부탁했더니 차에 넣을 설탕을 두 조각 주기도 했고.
 
 **YUSUF:** Dann iss langsam, damit der Magen nicht protestiert. Und bevor ich es vergesse: Der Satz mit dem Glashaus war genial, aber nie wieder, bitte. Ich habe drei Tage lang an meinen Fingernägeln gekaut.
 > 그럼 천천히 먹어, 위가 항의하지 않게. 그리고 잊기 전에, 글라스하우스 문장은 천재적이었지만 다시는 쓰지 마. 사흘 동안 손톱을 물어뜯었다고.

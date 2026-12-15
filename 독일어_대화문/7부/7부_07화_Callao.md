@@ -27,8 +27,8 @@
 **FAHRER:** Mit Taxameter gibt es das hier nicht, aber ich mache Ihnen einen festen Preis: fünfunddreißig Soles. Das ist ehrlich, glauben Sie mir.
 > 여기엔 미터기가 없지만 고정 요금으로 해 드리죠. 35솔입니다. 정직한 가격이에요, 믿으세요.
 
-**HANNA:** Ein fester Preis ist mir recht, wenn er vorher feststeht. Gilt er auch, wenn wir im Stau stehen?
-> 고정 요금은 미리 정해져 있다면 괜찮아요. 길이 막혀도 그 요금이 그대로 적용되나요?
+**HANNA:** Ein fester Preis klingt gut, dann gibt es am Ende keine Überraschung. Gilt er auch, wenn wir im Stau stehen?
+> 고정 요금이면 좋죠, 그러면 끝에 가서 놀랄 일이 없으니까요. 길이 막혀도 그 요금이 그대로 적용되나요?
 
 **FAHRER:** Der Preis gilt immer, auch im Stau. Nur wenn Sie unterwegs noch einen Umweg wünschen, reden wir neu.
 > 요금은 언제나 그대로예요, 막혀도요. 가는 길에 돌아가고 싶으실 때만 다시 얘기하죠.
