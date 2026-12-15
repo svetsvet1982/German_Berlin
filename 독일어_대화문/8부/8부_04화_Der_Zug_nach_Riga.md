@@ -12,13 +12,14 @@
 - **HANNA** — Hanna Becker, BND 요원. 외조부의 이름을 쫓아 바르샤바에서 리가로 간다.
 - **WRONSKA** — Dr. Agnieszka Wrońska, 바르샤바 기억 연구소 역사가. 한나에게 Sie를 쓴다.
 - **INES** — Ines Lorenz, 슈타지 문서 보관소 아키비스트. 한나와 du.
+- **UNBEKANNTE** — 초록 스카프를 두르고 한나를 기다리던 낯선 여성.
 - **VERKAEUFERIN** — 중앙역 매표소 직원.
 - **BUCHHAENDLER** — 고서점 주인.
 - **MITREISENDE** — 열차에서 아이와 함께 탄 승객.
 - **SCHAFFNERIN** — 열차 승무원.
 - **KELLNER** — 식당칸 종업원.
 
-## Szene 1 — Gedenkinstitut, Wrońskas Büro · 바르샤바, 이른 아침 기억 연구소 사무실
+## Szene 1 — Institut für Erinnerung und Dokumentation, Wrońskas Büro · 바르샤바, 이른 아침 기억 연구소 사무실
 
 **HANNA:** Guten Morgen, Frau Dr. Wrońska. Danke, dass Sie mich so früh empfangen. Gestern Abend lag im Hotel eine Seite auf meinem Schreibtisch anders, als ich sie hingelegt hatte.
 > 안녕하세요, 브론스카 박사님. 이렇게 일찍 만나 주셔서 감사합니다. 어젯밤 호텔 책상 위의 서류 한 장이 제가 놓아 둔 것과 다르게 놓여 있었어요.
@@ -38,8 +39,8 @@
 **WRONSKA:** Das ist ein präziser Gedanke, und er gefällt mir ebenso wenig wie Ihnen. Aber ich möchte Sie nicht nur warnen, ich möchte Ihnen auch etwas anbieten. Erinnern Sie sich an die Lücke in der Kartei, die wir im Keller gesehen haben?
 > 정확한 생각이고, 저도 당신만큼 마음에 들지 않습니다. 하지만 경고만 하고 싶지는 않고, 제안도 하나 드리고 싶어요. 지하에서 본 색인의 공백을 기억하시죠?
 
-**HANNA:** Natürlich. Die fehlende Karte betraf Verzeichnisse aus dem Baltikum, aber im Warschauer Bestand gibt es dazu nichts mehr.
-> 물론입니다. 빠진 카드는 발트 지역 명부에 관한 것이었는데, 바르샤바 소장분에는 그와 관련된 게 더 이상 없었어요.
+**HANNA:** Natürlich, die Karte 4417 mit dem Verweis auf Vollmer, E. Das Gesamtverzeichnis nennt meinen Großvater Verwaltungsrat in der Abteilung Innere Verwaltung, aber zur Karte selbst gibt es im Warschauer Bestand nichts mehr.
+> 물론입니다. 폴머, E.로 가는 참조가 있는 4417번 카드요. 전체 목록은 제 외조부를 내무 행정과 행정참사관으로 적고 있지만, 카드 자체에 관해서는 바르샤바 소장분에 더 이상 아무것도 없어요.
 
 **WRONSKA:** Genau dort liegt die Spur. Nach dem Krieg wurden von den Verzeichnissen Abschriften angefertigt, und mindestens ein Satz ging an das Stadtarchiv in Riga. Wenn irgendwo eine Kopie der gelöschten Seiten überlebt hat, dann in dem Bestand zur Besatzungsverwaltung 1941 bis 1944.
 > 바로 거기에 단서가 있습니다. 전후에 명부의 사본이 만들어졌고, 적어도 한 세트는 리가 시 기록원으로 갔어요. 지워진 페이지의 사본이 어딘가에 남아 있다면, 1941~44년 점령 행정 소장분 안일 겁니다.
@@ -59,8 +60,17 @@
 **HANNA:** Dann sagen Sie ihm bitte die Wahrheit, soweit Sie sie kennen. Dass ich seine Quellen nicht entwerten will und dass ich den Namen meines Großvaters in diesen Papieren nicht suche, um ihn zu schützen.
 > 그렇다면 아시는 만큼 사실대로 말씀해 주세요. 제가 그분의 자료를 무력화하려는 게 아니고, 제 외조부의 이름을 지켜 주려고 이 문서들을 찾는 게 아니라는 것도요.
 
+**WRONSKA:** Ich schreibe ihm, dass die Enkelin eines Mannes kommt, der in diesen Papieren auftaucht, und dass sie die Papiere nicht zudecken will. Wenn er mir glaubt, steht er an einem grünen Schal am Zeitungskiosk. Ein grüner Schal, das ist sein altes Erkennungszeichen, und das Wort dazu heißt "Karton".
+> 그분께 이렇게 쓰겠습니다. 이 서류에 등장하는 남자의 손녀가 오는데, 서류를 덮으려는 게 아니라고요. 나를 믿어 주면 초록 스카프를 하고 신문 가판대 앞에 서 있을 겁니다. 초록 스카프는 그분의 오래된 식별 표시이고, 함께 쓰는 말은 "상자"예요.
+
 **WRONSKA:** Das werde ich ausrichten. Ich möchte nur noch eines klären, Frau Becker, bevor Sie fahren. Ihr Großvater steht in diesen Papieren nicht als Zeuge, sondern vermutlich als Mitwirkender. Sind Sie darauf vorbereitet?
 > 그렇게 전하겠습니다. 가시기 전에 한 가지만 확인하고 싶어요, 베커 씨. 당신의 외조부는 이 서류에서 증인이 아니라 아마 관여자로 나옵니다. 마음의 준비가 되어 있나요?
+
+**HANNA:** Noch eine Frage zur Sicherheit, bevor wir weitergehen. Wissen Sie, ob Herr Ozols ein Mobiltelefon benutzt, oder lebt er so zurückgezogen, wie Sie ihn beschreiben?
+> 걸어가기 전에 안전 문제로 하나만 더 여쭐게요. 오졸스 씨는 휴대전화를 쓰시나요, 아니면 말씀하신 것처럼 은둔해서 지내시나요?
+
+**WRONSKA:** Er besitzt ein altes Tastentelefon, das er höchstens zweimal im Monat einschaltet. Anrufe sind also die schlechteste Art, ihn zu erreichen, und Briefe sind die zweitschlechteste. Am besten erreicht man ihn über Menschen, denen er traut.
+> 낡은 버튼식 전화기가 있는데 한 달에 많아야 두 번 켭니다. 그러니 전화는 그분께 연락하는 가장 나쁜 방법이고, 편지는 두 번째로 나쁜 방법이에요. 그분이 신뢰하는 사람들을 통하는 게 제일 좋습니다.
 
 **HANNA:** Vorbereitet ist ein großes Wort. Aber ich fahre nicht nach Riga, um etwas zu finden, das mir gefällt.
 > 준비됐다는 건 거창한 말이네요. 하지만 마음에 드는 걸 찾으려고 리가에 가는 건 아닙니다.
@@ -102,6 +112,12 @@
 
 **WRONSKA:** In den Achtzigerjahren habe ich mit meinem Vater Untergrundschriften transportiert, ich war damals vierzehn. Man verlernt solche Regeln nicht. Gehen Sie zum Laden, wenn die Mittagsgäste dort sind, dann sind viele Menschen im Geschäft, und niemand fällt auf.
 > 80년대에 아버지와 함께 지하 인쇄물을 나른 적이 있어요. 그때 열네 살이었죠. 이런 규칙은 잊히지 않습니다. 점심 손님이 있는 시간에 가게에 가세요. 사람이 많아서 아무도 눈에 띄지 않을 테니까요.
+
+**HANNA:** Dann verstehe ich, warum Sie sich nicht von der Wissenschaft allein ernähren lassen wollten. Wer so früh gelernt hat, wie man ein Geheimnis trägt, trägt es später auch gern.
+> 학문만으로 살고 싶지 않으셨던 이유를 알 것 같아요. 그렇게 일찍 비밀을 지니는 법을 배운 사람은 나중에도 기꺼이 그걸 지고 가죠.
+
+**WRONSKA:** Man trägt es nicht gern, man trägt es, weil niemand sonst dazu bereit ist. Das ist ein Unterschied, den man mit zwanzig noch nicht sieht.
+> 기꺼이 지는 게 아니라, 달리 아무도 지려 하지 않아서 지는 겁니다. 스무 살엔 아직 보이지 않는 차이죠.
 
 **HANNA:** Danke, Frau Wrońska. Ich hoffe, ich bin Ihnen das Vertrauen wert.
 > 감사합니다, 브론스카 씨. 그 신뢰에 값하는 사람이길 바랍니다.
@@ -149,6 +165,12 @@
 **VERKAEUFERIN:** Einhundertachtundvierzig Złoty. Zahlen Sie mit Karte oder in bar?
 > 148즈워티입니다. 카드로 하시겠어요, 현금으로 하시겠어요?
 
+**HANNA:** Und falls der Zug Verspätung hat, bekomme ich dann einen Teil des Fahrpreises erstattet, oder verfällt das bei einem Anschluss?
+> 열차가 연착하면 요금 일부를 환불받나요, 아니면 연결편이라 소멸되나요?
+
+**VERKAEUFERIN:** Ab sechzig Minuten Verspätung können Sie einen Antrag stellen, der Beleg steht hinten auf Ihrer Reservierung. Heben Sie ihn also gut auf.
+> 60분 이상 연착하면 신청할 수 있습니다. 증빙은 예약표 뒷면에 있으니 잘 보관하세요.
+
 **HANNA:** Bar, bitte. Ich habe es passend. Und Sie können mir bitte sagen, von welchem Gleis der Zug abfährt?
 > 현금으로 할게요. 딱 맞게 있습니다. 그리고 열차가 어느 승강장에서 출발하는지도 알려 주시겠어요?
 
@@ -158,7 +180,7 @@
 **HANNA:** Vielen Dank, Ihnen noch einen schönen Tag.
 > 정말 감사합니다. 좋은 하루 보내세요.
 
-## Szene 5 — Im Zug, Abteil, vor der Abfahrt · 열차 안, 출발 전 videocall mit Ines
+## Szene 5 — Im Zug, Abteil, vor der Abfahrt · 열차 안, 출발 전 화상 통화
 
 **INES:** Hanna, endlich. Ich sitze seit zehn Minuten vor dem Bildschirm, im Archiv ist heute die Hölle los, aber das Thema geht vor. Du hast mir vorhin geschrieben, dass in Riga womöglich nur Kopien liegen. Wie weit seid ihr?
 > 한나, 드디어 연결됐네. 10분 전부터 화면 앞에 앉아 있었어. 오늘 보관소가 아수라장이지만 이 일이 먼저니까. 리가에는 사본만 있을 수도 있다고 아까 썼더라. 어디까지 진행됐어?
@@ -199,6 +221,12 @@
 **INES:** Mach ich. Pass auf dich auf, Hanna. Du klingst müde, und das ist bei dieser Art von Arbeit kein gutes Zeichen.
 > 그럴게. 몸조심해, 한나. 목소리가 피곤해 보여. 이런 일에선 좋은 신호가 아니야.
 
+**HANNA:** Ines, eine Sache noch, bevor die Verbindung abbricht, weil wir gleich in den Tunnel fahren. Wenn ich die Seiten fotografiere, soll ich den Hintergrund mit aufnehmen?
+> 이네스, 터널에 들어가 연결이 끊기기 전에 하나만. 페이지를 찍을 때 배경도 같이 찍어야 해?
+
+**INES:** Unbedingt. Ein Lineal und ein Zettel mit Datum und Aktenzeichen neben dem Blatt, das gehört zum Standard. Dann kann später niemand behaupten, das Foto stamme von woanders.
+> 꼭 그래야 해. 자와 날짜·문서번호를 적은 쪽지를 종이 옆에 두는 게 표준이야. 그러면 나중에 아무도 다른 곳에서 찍은 사진이라고 주장할 수 없어.
+
 **HANNA:** Ich schlafe im Zug, versprochen. Bis bald.
 > 열차에서 잘게, 약속해. 곧 또 연락할게.
 
@@ -215,6 +243,12 @@
 
 **HANNA:** Dann bleiben Sie bitte sitzen, ich frage die Schaffnerin, ob das in Ordnung ist. Es sollte registriert werden, damit mir niemand den Platz streitig macht.
 > 그럼 그대로 앉아 계세요. 승무원에게 괜찮은지 물어볼게요. 누가 제 자리를 다투지 않도록 기록해 두는 게 좋겠어요.
+
+**MITREISENDE:** Sie sind sehr freundlich. Ich fahre sonst nie nachts, aber meine Mutter liegt in Riga im Krankenhaus, und da bleibt mir keine Wahl.
+> 정말 친절하시네요. 평소엔 밤에 안 다니는데, 어머니가 리가 병원에 입원해 계셔서 선택의 여지가 없었어요.
+
+**HANNA:** Das tut mir leid. Hoffentlich geht es ihr bald besser. Wissen Sie, in welches Krankenhaus Sie müssen?
+> 안됐네요. 곧 나아지시길 바랍니다. 어느 병원으로 가셔야 하는지는 아세요?
 
 **SCHAFFNERIN:** Guten Abend, die Fahrkarten bitte. Ach, Sie möchten tauschen? Das ist kein Problem, solange Sie in derselben Wagenklasse bleiben. Ich notiere es mir in der Liste, damit es bei der Kontrolle nach der Grenze keine Missverständnisse gibt.
 > 안녕하세요, 승차권 검사하겠습니다. 아, 자리를 바꾸시려고요? 같은 등급 안에서라면 문제 없습니다. 국경 이후 검표에서 오해가 없도록 명단에 적어 두겠습니다.
@@ -238,6 +272,12 @@
 
 **HANNA:** Ich nehme gern die Karte, ich habe seit dem Frühstück kaum etwas gegessen. Was empfehlen Sie heute Abend?
 > 메뉴판 부탁드립니다. 아침 이후로 거의 아무것도 못 먹었어요. 오늘 저녁엔 뭘 추천하시나요?
+
+**KELLNER:** Das kann ich verstehen, bei dieser Hitze im Wagen vergisst man das Essen. Möchten Sie lieber drinnen am Tisch sitzen oder hier am Fenster, wo es etwas kühler ist?
+> 이해합니다, 객차 안이 이렇게 더우면 먹는 것도 잊게 되죠. 안쪽 테이블이 좋으세요, 아니면 조금 시원한 이쪽 창가가 좋으세요?
+
+**HANNA:** Am Fenster bitte. Ich schaue gern hinaus, wenn ich nachdenke, auch wenn es um diese Zeit nur dunkle Felder und Lichter ferner Dörfer sind.
+> 창가로요. 생각할 때 밖을 내다보는 걸 좋아해서요. 이 시간엔 어두운 들판과 먼 마을의 불빛뿐이겠지만요.
 
 **KELLNER:** Die Rote-Bete-Suppe ist sehr gut, und die Teigtaschen mit Pilzen sind frisch. Wenn Sie etwas Warmes und Leichtes möchten, würde ich diese beiden zusammen empfehlen.
 > 비트 수프가 아주 맛있고, 버섯 만두도 갓 만든 거예요. 따뜻하고 가벼운 걸 원하시면 그 둘을 같이 추천드립니다.
@@ -266,16 +306,22 @@
 **KELLNER:** Das ist sehr freundlich, vielen Dank. Genießen Sie Ihr Essen, und sagen Sie mir bitte Bescheid, wenn Sie noch einen zweiten Tee möchten.
 > 정말 친절하시네요, 감사합니다. 맛있게 드시고, 홍차 한 잔 더 원하시면 말씀해 주세요.
 
+**HANNA:** Danke. Eine letzte Frage: Bis wann ist der Speisewagen heute Nacht geöffnet? Ich würde später gern noch einen Tee holen.
+> 감사합니다. 마지막으로 하나만요. 식당칸은 오늘 밤 몇 시까지 여나요? 나중에 차 한 잔을 더 받으러 오고 싶어서요.
+
+**KELLNER:** Bis Mitternacht, danach nur noch mit Klingel am Wagenende. Wenn Sie später kommen, rufen Sie mich einfach, ich bin im Nebenabteil.
+> 자정까지고, 그 뒤에는 객차 끝의 벨을 눌러야 합니다. 늦게 오시면 그냥 불러 주세요. 옆 칸에 있을 겁니다.
+
 ## Szene 8 — Großraumwagen, nachts · 한밤 객실, 외조부의 서명을 발견하다
 
-**HANNA:** Frau Wrońska, entschuldigen Sie die späte Störung. Ich habe im Zug die Fotos der Warschauer Unterlagen noch einmal sortiert, und mir ist eine Seite aufgefallen, die ich bisher übersehen hatte. Sind Sie noch wach?
+**HANNA:** Frau Dr. Wrońska, entschuldigen Sie die späte Störung. Ich habe im Zug die Fotos der Warschauer Unterlagen noch einmal sortiert, und mir ist eine Seite aufgefallen, die ich bisher übersehen hatte. Sind Sie noch wach?
 > 브론스카 씨, 늦은 시간에 죄송합니다. 열차에서 바르샤바 자료 사진을 다시 정리하다가 지금까지 놓쳤던 페이지를 하나 발견했어요. 아직 깨어 계신가요?
 
 **WRONSKA:** Ich schlafe selten vor Mitternacht, und Sie stören nicht. Um welche Seite geht es?
 > 자정 전에 잘 일이 별로 없으니 방해되지 않습니다. 어떤 페이지인가요?
 
-**HANNA:** Um ein Übergabeprotokoll vom März 1944. Darin steht, dass Abschriften der Verzeichnisse an die Stadtverwaltung Riga weitergeleitet werden. Unter dem Text steht eine Unterschrift und ein Dienstgrad: Regierungssekretär Eberhard Vollmer.
-> 1944년 3월자 인계 기록입니다. 명부의 사본이 리가 시 행정부로 전달된다는 내용이고, 아래에 서명과 직급이 있어요. 정부 서기관 에버하르트 폴머.
+**HANNA:** Um ein Übergabeprotokoll vom März 1944. Darin steht, dass Abschriften der Verzeichnisse an die Stadtverwaltung Riga weitergeleitet werden. Unter dem Text steht eine Unterschrift und ein Dienstgrad: Verwaltungsrat Eberhard Vollmer.
+> 1944년 3월자 인계 기록입니다. 명부의 사본이 리가 시 행정부로 전달된다는 내용이고, 아래에 서명과 직급이 있어요. 행정참사관 에버하르트 폴머.
 
 **WRONSKA:** Dann haben Sie ihn also gefunden, und zwar nicht in einer Akte über andere, sondern mit eigener Hand. Wie fühlt sich das an, wenn ich fragen darf?
 > 그렇다면 찾으셨군요. 다른 사람에 관한 서류가 아니라 본인 손으로 쓴 서명으로요. 여쭤봐도 된다면, 기분이 어떠세요?
@@ -283,11 +329,23 @@
 **HANNA:** Seltsam nüchtern. Es ist die Handschrift, die ich von zwei Briefen an meine Großmutter kenne, und es sind dieselben runden Buchstaben. Neben jedem Namen im Verzeichnis steht ein kleiner Haken in seiner Tinte.
 > 이상할 만큼 담담해요. 할머니께 보낸 편지 두 통에서 알던 바로 그 필체이고, 둥근 글씨도 같습니다. 명부의 이름 하나하나 옆에 그의 잉크로 작은 체크 표시가 있어요.
 
+**WRONSKA:** Diese Nüchternheit kenne ich von vielen Nachkommen. Sie ist oft die erste Schutzschicht. Das Gefühl kommt später, manchmal Wochen danach, manchmal an einem ganz gewöhnlichen Dienstag.
+> 많은 후손들에게서 그런 담담함을 봅니다. 대개 첫 번째 보호막이에요. 감정은 나중에, 몇 주 뒤나 아주 평범한 화요일에 오기도 합니다.
+
+**HANNA:** Dann warte ich auf den Dienstag. Bis dahin tue ich, was ich kann: Ich lese die Seite so genau, wie ich jede andere Seite lesen würde.
+> 그럼 그 화요일을 기다려야겠네요. 그때까지는 할 수 있는 걸 하겠어요. 다른 어떤 페이지와 똑같이 이 페이지도 정확히 읽는 거예요.
+
 **WRONSKA:** Diese Haken müssen wir vorsichtig lesen. In solchen Verzeichnissen bedeuten sie in der Regel, dass ein Eintrag geprüft und erfasst wurde. Das heißt nicht automatisch, dass die Person verschleppt wurde.
 > 그 체크 표시는 조심스럽게 읽어야 합니다. 이런 명부에서는 보통 항목이 확인되고 등록되었다는 뜻이에요. 그것이 곧 그 사람이 끌려갔다는 뜻은 아닙니다.
 
 **HANNA:** Ich will daraus nichts besser machen, als es ist. Sie wurden erfasst, damit man sie findet, und dafür hat er sein Zeichen gesetzt. Ich sehe auch, dass seine Handschrift neben den Namen steht und nicht darunter.
 > 그걸 실제보다 낫게 만들고 싶지는 않아요. 그들은 찾아낼 수 있도록 등록된 것이고, 그를 위해 그가 표시를 한 거죠. 그리고 그의 필체가 이름 아래가 아니라 이름 바로 옆에 있다는 것도 보입니다.
+
+**WRONSKA:** Notieren Sie dabei auch die Art der Tinte und das Papier. Wenn die Unterschrift später vor Gericht gezeigt wird, will niemand nur Ihre Einschätzung hören. Ein Gutachter wird die Tinte datieren wollen.
+> 잉크 종류와 종이도 기록해 두세요. 서명이 나중에 법정에서 제시될 때 아무도 당신의 소견만 듣고 싶어 하지 않을 겁니다. 감정인이 잉크의 연대를 따지려 할 거예요.
+
+**HANNA:** Dann lasse ich zuerst ein Gutachten erstellen. Ines Lorenz hat mir die Kette der Herkunft eben noch einmal erklärt, und diese Seite bekommt eine eigene Mappe, getrennt von allem anderen.
+> 그럼 먼저 감정서를 만들게 하겠습니다. 이네스 로렌츠가 방금 출처 사슬을 다시 설명해 줬고, 이 페이지는 다른 것과 분리된 자체 폴더를 갖게 될 거예요.
 
 **WRONSKA:** Dann haben Sie das Wichtigste verstanden. Wir sprechen in den Archiven von Beteiligung, nicht von Schuld im strafrechtlichen Sinn, aber auch nicht von bloßer Zeugenschaft. Die Person, die die Haken setzte, hat Teil an dem Verfahren.
 > 그렇다면 가장 중요한 걸 이해하셨습니다. 기록원에서는 형사상 유죄가 아니라 가담을 이야기하지만, 단순한 목격이라고도 하지 않아요. 체크 표시를 한 사람은 그 절차의 일부였습니다.
@@ -327,6 +385,12 @@
 **SCHAFFNERIN:** Guten Morgen, meine Damen. In etwa fünfzig Minuten erreichen wir Riga Hauptbahnhof. Bitte denken Sie daran, Ihr Gepäck rechtzeitig vom Regal zu nehmen, die Haltezeit ist kurz.
 > 좋은 아침입니다, 승객 여러분. 약 50분 뒤 리가 중앙역에 도착합니다. 정차 시간이 짧으니 짐은 미리 선반에서 내려 두세요.
 
+**MITREISENDE:** Wissen Sie schon, wie Sie von dort in die Stadt kommen? Ich fahre mit dem Trolleybus, wenn Sie denselben Weg haben, könnten wir zusammen gehen.
+> 시내까지 어떻게 가실지 정하셨어요? 저는 트롤리버스를 타요. 같은 방향이면 함께 가도 좋겠어요.
+
+**HANNA:** Das ist nett gemeint, aber ich werde abgeholt. Ich hoffe, Ihre Mutter ist in guten Händen, und ich wünsche Ihnen beiden einen ruhigen Tag.
+> 마음은 고맙지만 저는 마중 나오는 사람이 있어요. 어머님이 좋은 손길 속에 계시길 바라고, 두 분 모두 평온한 하루 보내세요.
+
 **HANNA:** Danke, ich bin schon fast fertig. Eine Frage noch: Wenn ich am Bahnhof jemanden treffen will, wo wartet man am besten? Gibt es eine Halle, in der man nicht im Weg steht?
 > 감사합니다, 거의 준비됐어요. 하나만 더요. 역에서 누군가를 만나려면 어디서 기다리는 게 제일 좋을까요? 방해가 안 되는 홀이 있나요?
 
@@ -341,29 +405,38 @@
 
 ## Szene 10 — Riga Hauptbahnhof, Bahnsteig · 리가 중앙역 승강장, 아침
 
-**HANNA:** Erst einmal ruhig atmen, die Luft ist hier kälter als in Warschau. Frau Wrońska schrieb, dass Herr Ozols mit einem grünen Schal am Zeitungskiosk wartet und mich mit dem Wort "Karton" anspricht.
-> 우선 숨을 고르자. 여기 공기는 바르샤바보다 차네. 브론스카 씨가 쓰기를, 오졸스 씨는 초록 스카프를 하고 신문 가판대에서 기다리다가 "상자"라는 말로 말을 걸 거라고 했어.
-
 **MITREISENDE:** Ich wünsche Ihnen alles Gute, und danke noch einmal! Dort vorn ist der Ausgang zur Halle, der Zeitungskiosk ist links.
 > 모든 일이 잘되길 바라요, 그리고 다시 한 번 고마워요! 저 앞이 홀 출구이고, 가판대는 왼쪽이에요.
 
-**HANNA:** Danke Ihnen und Ihrer Tochter, kommen Sie gut an. Hier ist der Kiosk. Ich sehe einen grünen Schal, aber der Mensch darunter ist eine Frau, nicht ein Mann in den Sechzigern.
-> 두 분도 무사히 도착하시길 바라요. 여기 가판대네요. 초록 스카프는 보이는데, 그걸 두른 사람은 육십 대 남자가 아니라 여자예요.
+**HANNA:** Danke Ihnen und Ihrer Tochter, kommen Sie gut an. Ich muss mich dort mit jemandem treffen, auf dem Zettel aus dem Buch stehen ein grüner Schal und das Wort "Karton". Ich sehe den Schal, aber die Person darunter ist eine Frau, kein Mann in den Sechzigern.
+> 두 분도 무사히 도착하세요. 저는 저기서 누군가와 만나야 해요. 책에서 나온 쪽지에 초록 스카프와 "상자"라는 말이 적혀 있었거든요. 스카프는 보이는데 그걸 두른 사람은 육십 대 남자가 아니라 여자예요.
 
-**MITREISENDE:** Vielleicht ist es eine Verwandte. Aber das sieht aus, als wüsste sie, wer Sie sind. Sie schaut genau in Ihre Richtung.
-> 어쩌면 친척일지도 몰라요. 하지만 당신이 누군지 알고 있는 것처럼 보이네요. 정확히 당신 쪽을 보고 있어요.
+**MITREISENDE:** Vielleicht ist es eine Verwandte. Aber sie schaut genau in Ihre Richtung, als wüsste sie, wer Sie sind.
+> 어쩌면 친척일 수도 있죠. 그런데 당신이 누군지 아는 것처럼 정확히 이쪽을 보고 있어요.
 
-**HANNA:** Ja, das habe ich auch gesehen. Gehen Sie bitte mit Ihrer Tochter voraus, ich komme gleich nach. Frau Wrońska würde sagen: Wer an einem vereinbarten Ort steht, der aber nicht der vereinbarte Mensch ist, hat entweder eine Nachricht oder einen Auftrag.
-> 네, 저도 봤어요. 따님과 먼저 가세요, 저는 곧 따라갈게요. 브론스카 씨라면 이렇게 말하겠죠. 약속 장소에 서 있지만 약속한 사람이 아닌 사람은 전할 소식이 있거나 맡은 일이 있는 거라고요.
+**HANNA:** Das habe ich auch bemerkt. Gehen Sie bitte mit Ihrer Tochter voraus, ich komme gleich nach. Wer an einem vereinbarten Ort steht und nicht der vereinbarte Mensch ist, hat entweder eine Nachricht oder einen Auftrag.
+> 저도 알아챘어요. 따님과 먼저 가세요, 저는 곧 갈게요. 약속한 장소에 서 있는데 약속한 사람이 아니라면, 전할 소식이 있거나 맡은 일이 있는 거예요.
 
 **MITREISENDE:** Seien Sie vorsichtig. Auf Wiedersehen!
 > 조심하세요. 안녕히 가세요!
 
-**HANNA:** Guten Morgen. Sie tragen den grünen Schal, den ich erwartet habe, aber Sie sind nicht Jānis Ozols. Wer hat Sie geschickt?
-> 안녕하세요. 제가 기다리던 초록 스카프를 하고 계시지만, 야니스 오졸스 씨는 아니시군요. 누가 보내서 오셨나요?
+**HANNA:** Guten Morgen. Sie tragen den grünen Schal, den ich erwartet habe, aber Sie sind nicht Herr Ozols. Würden Sie mir bitte sagen, wer Sie sind und wer Sie geschickt hat?
+> 안녕하세요. 제가 기다리던 초록 스카프를 하고 계시지만 오졸스 씨는 아니시군요. 누구시고 누가 보내서 오셨는지 말씀해 주시겠어요?
 
-**WRONSKA:** (Nachricht auf dem Telefon) Frau Becker, ich habe eben erfahren, dass Herr Ozols seit gestern nicht mehr zu erreichen ist. Bitte lassen Sie sich nicht allein in ein Auto setzen.
-> 베커 씨, 방금 오졸스 씨가 어제부터 연락이 닿지 않는다는 걸 알았습니다. 혼자서 차에 타지는 마세요.
+**UNBEKANNTE:** Guten Morgen, Frau Becker. Sie dürfen mich vorerst Frau mit dem grünen Schal nennen. Herr Ozols hat mich nicht geschickt, und ich fürchte, er kann heute auch nicht kommen.
+> 안녕하세요, 베커 씨. 당분간은 초록 스카프의 여자라고 부르셔도 됩니다. 오졸스 씨가 저를 보낸 게 아니고, 오늘은 그분도 못 오실 것 같아요.
+
+**HANNA:** Dann würde ich gern wissen, woher Sie das Wort "Karton" kennen, das nur in einem Buch stand, das ich vor einem Tag gekauft habe.
+> 그렇다면 어제 제가 산 책에만 적혀 있던 "상자"라는 말을 어떻게 아시는지 알고 싶군요.
+
+**UNBEKANNTE:** Ich erkläre es Ihnen, aber nicht auf dem Bahnsteig, wo uns zu viele Menschen sehen. Lassen Sie uns zum Ausgang bei den Taxis gehen, und bitte nehmen Sie Ihr Telefon nicht in die Hand, bis wir sprechen.
+> 설명해 드릴게요. 다만 사람들이 너무 많이 보는 승강장에서는 안 됩니다. 택시 승강장 쪽 출구로 가시죠. 얘기하기 전까지는 전화기를 꺼내지 말아 주세요.
+
+**HANNA:** Ich komme mit, aber ich bleibe auf der Seite mit den Kameras und gehe nicht in ein Auto. Das verstehen Sie sicher.
+> 같이 가겠습니다. 하지만 카메라가 있는 쪽에 머물고, 차에는 타지 않을 거예요. 이해하시겠죠.
+
+**UNBEKANNTE:** Natürlich, das wäre auch mein Rat. Und noch etwas, Frau Becker: Sie sollten wissen, dass Sie an diesem Bahnhof nicht als Einzige auf jemanden gewartet haben.
+> 물론이죠, 저도 그렇게 권하려던 참이에요. 그리고 하나 더, 베커 씨. 이 역에서 누군가를 기다린 사람이 당신만은 아니었다는 것도 알아 두세요.
 
 ## Schlüsselausdrücke (핵심 표현)
 
@@ -385,4 +458,4 @@
 | 14 | Beteiligung statt bloßer Zeugenschaft | 단순 목격이 아닌 가담 |
 
 ## 화 끝 한 줄 (Cliffhanger)
-리가 중앙역 승강장에서 초록 스카프를 한 사람은 오졸스가 아니었고, 그는 어제부터 연락이 닿지 않는다.
+리가 중앙역 승강장에서 한나를 기다린 초록 스카프의 여자는 오졸스가 아니었고, 그녀는 한나 말고도 누군가가 이 역에서 기다렸다고 말한다.

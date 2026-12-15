@@ -13,6 +13,7 @@
 - **YUSUF** — Yusuf Demir, BND 데이터·사이버 분석가, 한나의 친구. 화상으로 다크넷 게시물을 알린다.
 - **ANDRIUS** — Andrius Vaitkus, 빌뉴스 교사, 피해자 가족의 손자. 처음엔 Sie, 저녁에 du.
 - **JONAITIS** — 빌뉴스 아파트의 집주인. 사무적이지만 친절하다.
+- **VERKÄUFERIN** — 아파트 근처 빵집 점원.
 
 ## Szene 1 — Bahnhof Vilnius · 빌뉴스 기차역 앞, 이른 아침
 
@@ -336,8 +337,8 @@
 **ANDRIUS:** Verstanden. Ich bin zwar kein Agent, aber ich habe Respekt vor Menschen, die Papiere für wichtig halten. Das tut kaum noch jemand in diesen Zeiten.
 > 알겠어. 나는 요원이 아니지만, 서류를 중요하게 여기는 사람들에게는 존경심이 있어. 요즘 그러는 사람은 거의 없잖아.
 
-**HANNA:** Dann werden wir gut zusammenarbeiten. Ich zahle uns den Tee, und morgen kommst du bitte zu mir in die Wohnung, ich scanne die restlichen Seiten mit Streiflicht.
-> 그럼 잘 맞겠네. 차는 내가 낼게, 그리고 내일은 우리 집으로 와 줘, 나머지 장은 비스듬한 빛으로 스캔할 거야.
+**HANNA:** Dann werden wir gut zusammenarbeiten. Ich zahle uns den Tee, und heute Abend kommst du bitte zu mir in die Wohnung, ich scanne die restlichen Seiten mit Streiflicht.
+> 그럼 잘 맞겠네. 차는 내가 낼게, 그리고 오늘 저녁엔 우리 집으로 와 줘, 나머지 장은 비스듬한 빛으로 스캔할 거야.
 
 ## Szene 9 — Wohnung in Žvėrynas · 밤, 스캔 작업과 의문
 
@@ -408,6 +409,53 @@
 
 **YUSUF:** Ich bin gespannt und ein bisschen ängstlich. Gute Nacht, Hanna. Und schließ die Tür zweimal ab.
 > 궁금하고 조금 무서워. 잘 자, 한나. 문은 두 번 잠가.
+
+## Szene 11 — Bäckerei in Žvėrynas · 다음 날 이른 아침, 빵집과 아파트 앞
+
+**VERKÄUFERIN:** Guten Morgen! Was darf es sein? Das Roggenbrot ist noch warm, ich habe es vor zehn Minuten aus dem Ofen geholt.
+> 안녕하세요! 뭘 드릴까요? 호밀빵이 아직 따뜻해요, 10분 전에 오븐에서 꺼냈어요.
+
+**HANNA:** Dann nehme ich ein halbes Roggenbrot, bitte, und zwei von diesen Brötchen mit Mohn. Gibt es hier auch Käse, den man gleich mitnehmen kann?
+> 그럼 호밀빵 반 개랑 양귀비씨 롤빵 두 개 주세요. 여기 바로 가져갈 수 있는 치즈도 있나요?
+
+**VERKÄUFERIN:** Ja, der Hartkäse im Kühlregal ist von einem Bauern aus der Gegend. Wollen Sie ein Stück, etwa dreihundert Gramm?
+> 네, 냉장 진열대의 단단한 치즈는 이 근처 농부가 만든 거예요. 한 조각, 300그램쯤 드릴까요?
+
+**HANNA:** Ja, das reicht für heute. Was macht das zusammen? Ich habe leider nur einen Fünfzig-Euro-Schein, ich hoffe, das ist kein Problem so früh am Morgen.
+> 네, 오늘은 그 정도면 돼요. 다 합쳐서 얼마예요? 안타깝게도 50유로 지폐밖에 없는데, 이른 아침에 문제가 안 되면 좋겠어요.
+
+**VERKÄUFERIN:** Das macht sieben Euro dreißig. Kein Problem, ich habe genug Wechselgeld, Sie sind die erste Kundin heute, die nicht mit Kleingeld zahlt und trotzdem lächelt.
+> 7유로 30센트예요. 문제없어요, 잔돈은 충분해요. 오늘 첫 손님인데 잔돈 없이 계산하면서도 웃어 주시네요.
+
+**HANNA:** Das Lächeln gehört zum Roggenbrot dazu. Vielen Dank, und einen schönen Tag noch.
+> 웃음은 호밀빵에 딸려 오는 거죠. 감사합니다, 좋은 하루 보내세요.
+
+**ANDRIUS:** Hanna, guten Morgen! Ich habe dir eine Nachricht geschrieben, aber du hast sie wahrscheinlich noch nicht gesehen. Gestern Abend, als ich zu Hause war, habe ich nur das Wort geschickt, das wir ausgemacht hatten.
+> 한나, 좋은 아침! 문자를 보냈는데 아직 못 봤겠지. 어젯밤 집에 도착했을 때 약속한 그 단어만 보냈어.
+
+**HANNA:** Doch, ich habe «Brot» um 22:40 Uhr gelesen, und mir ist ein Stein vom Herzen gefallen. Komm herein, ich habe Frühstück besorgt, und ich habe heute Nacht etwas gefunden, das du sehen musst.
+> 봤어, 22시 40분에 '빵'을 읽고 마음이 놓였어. 들어와, 아침을 사 왔고, 간밤에 네가 꼭 봐야 할 걸 찾았어.
+
+**ANDRIUS:** Du klingst, als hättest du kaum geschlafen. Was hast du entdeckt?
+> 거의 못 잔 사람 같은 목소리네. 뭘 발견했어?
+
+**HANNA:** Yusuf hat die Bilder überlagert. Unter dem verwischten Absatz auf Seite 213 steht ein Name, der später mit einem Messer aus dem Papier geschabt wurde, und ich glaube, es ist ein Vermerk über die Weitergabe der Akte.
+> 유수프가 이미지를 겹쳐 봤어. 213쪽의 번진 단락 밑에 이름이 하나 있는데, 나중에 칼로 종이에서 긁어낸 거야. 서류 이관에 대한 메모인 것 같아.
+
+**ANDRIUS:** Das heißt, jemand hat nicht nur die Seiten entfernt, sondern auch versucht, die Spur der Weitergabe zu verwischen. Wie viele Menschen haben das wohl getan?
+> 그 말은 누가 쪽을 빼낸 것만이 아니라 이관의 흔적까지 지우려 했다는 거네. 그런 일을 한 사람이 몇이나 될까?
+
+**HANNA:** Das ist die Frage, die ich seit gestern Abend mit mir herumtrage. Und ich fürchte, dass der Teil mit den Namen noch nicht der schlimmste ist.
+> 어제 저녁부터 내가 품고 다니는 질문이야. 그리고 이름 부분이 아직 최악은 아닐까 봐 걱정돼.
+
+**ANDRIUS:** Dann frühstücken wir erst einmal, und danach setzen wir uns gemeinsam an die Arbeit. Ich bringe die Fotos aus meinem Ordner mit, vielleicht erkennen wir Handschriften.
+> 그럼 우선 아침부터 먹고, 그다음에 같이 작업하자. 내 폴더에 있는 사진들도 가져올게, 필체를 알아볼 수도 있으니까.
+
+**HANNA:** Gute Idee. Und Andrius: Danke, dass du das mit mir durchstehst. Ich habe dir bisher nichts versprochen, aber ich verspreche dir, dass ich die Namen nicht noch einmal verlieren lasse.
+> 좋은 생각이야. 그리고 안드리우스, 이걸 나랑 함께 견뎌 줘서 고마워. 지금까지 약속한 건 없지만, 이 이름들을 다시는 잃지 않게 하겠다고 약속할게.
+
+**ANDRIUS:** Ich nehme dich beim Wort. Und jetzt komm, bevor das Brot kalt wird, es wäre ein Verbrechen, so ein Roggenbrot kalt zu essen.
+> 그 말 믿을게. 자, 가자, 빵 식기 전에. 그런 호밀빵을 식혀 먹는 건 범죄일 거야.
 
 ## Schlüsselausdrücke (핵심 표현)
 

@@ -351,6 +351,109 @@
 **HANNA:** Wenn ich es weiß, bist du die Erste, die es erfährt, jedenfalls nach Konrad und Judith.
 > 알게 되면 네가 첫 번째로 듣게 될 거야, 적어도 콘라트와 유디트 다음으로는.
 
+## Szene 10 — Auf dem Bahnsteig · 승강장에서 걸려 온 전화, 저녁
+
+**KONRAD:** Hanna, ich sehe deine Nummer auf dem Display. Bist du noch im Archiv, oder stehst du schon auf dem Bahnsteig, wie es sich anhört?
+> 한나, 화면에 네 번호가 뜨네. 아직 보관소야, 아니면 소리를 들어 보니 벌써 승강장이야?
+
+**HANNA:** Ich stehe an der U-Bahn, und der Zug hat zehn Minuten Verspätung, also kann ich dir in Ruhe berichten. Ines hat den Anhang untersucht, und es sieht nach einer Rückdatierung aus.
+> 지하철역이야. 열차가 10분 지연돼서 차분히 보고할 수 있어. 이네스가 부속서를 조사했는데 소급 작성으로 보여.
+
+**KONRAD:** Das ist interessant, aber ich möchte erst wissen, wie sicher sie sich ist. Du weißt, dass ich bei Gutachten lieber zweimal frage.
+> 흥미롭네, 하지만 먼저 그녀가 얼마나 확신하는지 알고 싶어. 감정서는 두 번 묻는 편이 낫다는 거 알잖아.
+
+**HANNA:** Sie sagt «mit hoher Wahrscheinlichkeit nachträglich», mehr nicht. Das Papier stammt aus den Achtzigern, der Stempel ist ein altes Modell, und die Unterschrift wurde nach dem Stempel gesetzt.
+> «높은 개연성으로 사후 작성», 그 이상은 말하지 않았어. 종이는 80년대 것이고 도장은 옛 모델이고 서명은 도장 뒤에 찍혔어.
+
+**KONRAD:** Dann hat jemand ein sehr altes Papier benutzt, um das Dokument älter wirken zu lassen. Das sagt auch etwas über den Verfasser, nämlich dass er Zugang zu altem Büromaterial hat.
+> 그러니까 누군가 문서를 더 오래돼 보이게 하려고 아주 오래된 종이를 썼다는 거네. 작성자에 대해서도 말해 주는 게 있어. 오래된 사무용품에 접근할 수 있다는 거지.
+
+**HANNA:** Genau diesen Gedanken hatte ich auch. Und Ines hat in der Aktennummernreihe von Seidel eine Lücke gefunden, die an unseren ersten Fall erinnert.
+> 나도 바로 그 생각을 했어. 그리고 이네스가 자이델의 파일 번호 계열에서 우리 첫 사건을 떠올리게 하는 빈틈을 찾았어.
+
+**KONRAD:** Das ist noch keine Verbindung, Hanna, und ich möchte, dass du das vorsichtig behandelst. Aber ich unterschreibe die Begründung für die Beschleunigung, damit Ines ihre Registerrecherche vorziehen kann.
+> 아직 연결고리는 아니야, 한나. 조심스럽게 다뤘으면 해. 하지만 이네스가 등록부 조사를 앞당길 수 있게 가속 사유서에는 서명할게.
+
+**HANNA:** Danke, das erleichtert mich. Ich schicke dir den Text noch heute Abend, bevor ich schlafen gehe.
+> 고마워, 마음이 놓이네. 자기 전에 오늘 저녁 안에 문안을 보낼게.
+
+**KONRAD:** Schick ihn mir lieber morgen früh, du klingst müde, und ein Text, den du müde schreibst, hat meistens Fehler. Hast du überhaupt etwas Richtiges gegessen?
+> 오히려 내일 아침에 보내. 피곤한 목소리야. 피곤할 때 쓴 글은 대개 오류가 있어. 제대로 된 식사는 했어?
+
+**HANNA:** Ja, Linsensuppe in der Archivkantine, und sie war besser, als ich dachte. Du musst dir keine Sorgen machen.
+> 응, 보관소 식당에서 렌틸콩 수프를 먹었는데 생각보다 맛있었어. 걱정할 필요 없어.
+
+**KONRAD:** Ich mache mir immer Sorgen, das ist mein Beruf. Und noch etwas: Behandle Möller nicht wie einen Agenten, er ist ein Hinweisgeber, und die beiden haben unterschiedliche Rechte und Pflichten.
+> 걱정하는 게 내 일이야. 하나 더, 묄러를 요원처럼 대하지 마. 그는 내부 신고자고 둘은 권리와 의무가 달라.
+
+**HANNA:** Judith hat mir dasselbe gesagt, und sie prüft gerade, ob er als Hinweisgeber geschützt ist. Ich bleibe bei den Regeln.
+> 유디트도 똑같이 말했어. 그가 내부 신고자로 보호되는지 지금 검토 중이야. 규칙대로 하겠어.
+
+**KONRAD:** Gut, dann fahr nach Hause und schlaf. Und Hanna, wir reden morgen früh, bevor irgendjemand im Haus davon Wind bekommt.
+> 좋아, 집에 가서 자. 그리고 한나, 사무실의 누가 눈치채기 전에 내일 아침에 이야기하자.
+
+## Szene 11 — In Hannas Wohnung · 한나의 집, 밤
+
+**YUSUF:** Ich habe gehört, du hast heute einen ganzen Tag im Archiv verbracht. Bringst du mir wenigstens ein Souvenir mit, so etwas wie ein altes Aktenzeichen?
+> 오늘 하루 종일 보관소에 있었다며. 하다못해 기념품이라도 가져와, 옛 문서 번호 같은 거라도.
+
+**HANNA:** Ich bringe dir eine Erkenntnis mit, und die ist besser als jedes Souvenir. Der Anhang wurde nachträglich unterschrieben, und unten am Rand steht eine Zahl mit Bleistift.
+> 기념품보다 나은 깨달음을 가져왔어. 부속서는 나중에 서명됐고, 아래쪽 가장자리에 연필로 쓴 숫자가 있어.
+
+**YUSUF:** Eine Zahl klingt nach Daten, und Daten sind mein Revier. Welche Zahl ist es, und kann ich sie in unsere Datenbanken einspeisen?
+> 숫자라면 데이터고, 데이터는 내 영역이야. 무슨 숫자야, 우리 데이터베이스에 넣어 볼 수 있어?
+
+**HANNA:** Es ist die Siebzehn, aber die Sieben hat einen Querstrich, und das ist die Handschrift eines älteren Menschen. Ich habe Ines gebeten, es zu dokumentieren.
+> 17인데 7에 가로선이 있어서 나이 든 사람의 필체야. 이네스에게 기록해 달라고 부탁했어.
+
+**YUSUF:** Dann suche ich nach allen Dokumenten in unserem Bestand, in denen eine Sieben mit Querstrich vorkommt. Das ist zugegeben eine große Menge, aber ich habe ja Zeit und Kaffee.
+> 그럼 우리 자료에서 가로선 있는 7이 나오는 모든 문서를 찾아볼게. 양이 엄청나겠지만 나는 시간도 커피도 있으니까.
+
+**HANNA:** Mach das bitte nicht mit Handschrifterkennung allein, die liefert dir tausend Treffer, und die meisten sind falsch. Frag zuerst Ines, welche Merkmale man wirklich vergleichen kann.
+> 필적 인식만으로 하지는 마, 수천 개가 나오고 대부분 틀려. 먼저 이네스에게 어떤 특징을 실제로 비교할 수 있는지 물어봐.
+
+**YUSUF:** Verstanden, Frau Chefin, ich spreche morgen mit ihr. Weißt du, was mich an der Sache am meisten beruhigt? Dass wir wieder zu zweit arbeiten, so wie früher.
+> 알겠습니다, 팀장님. 내일 이네스와 이야기해 볼게. 이 일에서 가장 마음 놓이는 게 뭔지 알아? 예전처럼 우리가 둘이 일한다는 거야.
+
+**HANNA:** Mir geht es genauso, aber sag das nicht zu laut. Die Wände in unserem Haus haben Ohren, und ich möchte nicht noch eine Überraschung erleben.
+> 나도 그래, 하지만 너무 크게 말하진 마. 우리 건물 벽에는 귀가 있고 또 깜짝 놀랄 일은 겪고 싶지 않아.
+
+**YUSUF:** Ich flüstere ab jetzt, versprochen. Gute Nacht, Hanna, und schlaf mal, bevor die Siebzehn dir im Traum erscheint.
+> 지금부터 속삭일게, 약속해. 잘 자, 한나. 17이 꿈에 나타나기 전에 좀 자.
+
+**HANNA:** Danke, gute Nacht, Yusuf. Wenn sie im Traum erscheint, schreibe ich sie dir mit Querstrich auf.
+> 고마워, 잘 자, 유수프. 꿈에 나오면 가로선 그어서 적어 줄게.
+
+**YUSUF:** Warte, bevor du auflegst: Möller hat heute Nachmittag auf dem Diensttelefon angerufen, aber niemand war in deinem Büro. Soll ich ihn zurückrufen?
+> 잠깐, 끊기 전에. 묄러가 오늘 오후 업무 전화로 걸었는데 네 사무실엔 아무도 없었어. 내가 다시 걸어 줄까?
+
+**HANNA:** Nein, ruf ihn bitte nicht an, wir haben vereinbart, dass er sich nur über den vorgesehenen Weg meldet. Was hat er auf die Mailbox gesprochen?
+> 아니, 전화하지 마. 정해진 경로로만 연락하기로 했어. 음성 메시지에는 뭐라고 남겼어?
+
+**YUSUF:** Nur dass er morgen Vormittag einen Termin bei einem Anwalt hat und danach reden möchte. Er klang gehetzt, aber nicht verängstigt.
+> 내일 오전에 변호사와 약속이 있고 그 뒤에 이야기하고 싶다고만 했어. 쫓기는 목소리였지만 겁먹은 건 아니었어.
+
+**HANNA:** Dann warten wir ab. Wenn er einen Anwalt hat, ist das gut, denn dann kann Judith direkt mit der Kanzlei sprechen.
+> 그럼 기다리자. 변호사가 있다면 좋은 일이야. 유디트가 사무소와 직접 이야기할 수 있으니까.
+
+**YUSUF:** Und wenn der Anwalt zufällig derselbe ist wie bei Seidel, dann haben wir ein Problem. Ich prüfe vorsichtshalber, welche Kanzleien in Schwerin für Energieunternehmen arbeiten.
+> 그리고 변호사가 하필 자이델과 같은 사람이면 문제야. 만일을 위해 슈베린에서 에너지 기업 일을 하는 법률사무소를 확인해 볼게.
+
+**HANNA:** Das ist ein guter Gedanke. Mach das aber bitte nur mit öffentlichen Quellen, ich will nicht, dass unsere Anfragen irgendwo in einem Protokoll auftauchen.
+> 좋은 생각이야. 하지만 공개 출처로만 해 줘. 우리 조회가 어딘가 기록에 남는 건 싫어.
+
+**YUSUF:** Ich benutze nur das Handelsregister und die Webseiten der Kanzleien, versprochen. Wir sind auf der sicheren Seite, solange niemand weiß, dass wir fragen.
+> 상업등기부와 사무소 홈페이지만 쓸게, 약속해. 우리가 묻고 있다는 걸 아무도 모르는 한 안전해.
+
+**HANNA:** Danke dir. Und denk an das Übergabeprotokoll, morgen früh um acht möchte ich es mit Möllers Unterschrift in der Akte haben.
+> 고마워. 그리고 인계 기록 잊지 마, 내일 아침 8시까지 묄러의 서명을 받아 서류철에 넣어 두고 싶어.
+
+**YUSUF:** Alles klar. Ich lege dir zusätzlich einen Zettel mit der Siebzehn auf den Schreibtisch, damit du morgen früh direkt daran erinnert wirst.
+> 알겠어. 내일 아침 바로 떠올리도록 책상에 17이라고 쓴 쪽지도 올려 둘게.
+
+**HANNA:** Leg lieber keinen Zettel hin, sonst liest ihn jeder, der in mein Büro kommt. Ich vergesse die Zahl auch so nicht.
+> 쪽지는 두지 않는 게 낫겠어. 내 사무실에 오는 누구든 읽을 테니까. 이 숫자는 어차피 잊지 못해.
+
 ## Schlüsselausdrücke (핵심 표현)
 
 | # | Deutsch | 한국어 |

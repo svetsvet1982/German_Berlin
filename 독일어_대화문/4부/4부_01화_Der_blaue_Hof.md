@@ -249,6 +249,12 @@
 **KONRAD:** Das war eine väterliche Empfehlung. Aber du darfst es gern als Dienstanweisung verstehen.
 > 아버지 같은 권고였지. 하지만 업무 지시로 받아들여도 좋다.
 
+**HANNA:** Dann halte ich mich daran. Ich fahre morgen zu meiner Mutter und gehe mit ihr auf den Markt.
+> 그럼 따를게요. 내일 어머니께 가서 같이 시장에 가겠어요.
+
+**KONRAD:** Gut. Grüß sie von mir, und sag ihr, sie soll dich nicht so mit Kuchen mästen.
+> 좋다. 어머님께 안부 전하고, 케이크로 너무 먹이지 말라고 전해라.
+
 ## Szene 6 — Wochenmarkt am Pankower Rathaus · 판코브 주말 시장, 토요일 오전
 
 **RENATE:** Da bist du ja, mein Kind. Du bist zu dünn, das habe ich schon am Telefon gehört. Komm, wir kaufen erst Kartoffeln, dann sehen wir weiter.
@@ -278,8 +284,8 @@
 **MARKTFRAU:** Natürlich, drei Stangen für zwei Euro, passt das? Das macht dann zusammen elf Euro vierzig.
 > 물론이죠, 세 대에 2유로, 괜찮으세요? 그러면 전부 11유로 40센트입니다.
 
-**HANNA:** Ich zahle, Mama. Hier sind fünfzehn Euro, stimmt so nicht, Sie bekommen noch Wechselgeld, nicht wahr?
-> 내가 낼게, 엄마. 여기 15유로요. 잔돈 주셔야 하죠?
+**HANNA:** Ich zahle, Mama. Hier sind fünfzehn Euro. Ich bekomme noch Wechselgeld zurück, nicht wahr?
+> 내가 낼게, 엄마. 여기 15유로요. 잔돈 받는 거 맞죠?
 
 **MARKTFRAU:** Ja, drei Euro sechzig zurück. Schönen Tag noch und einen guten Appetit!
 > 네, 3유로 60센트 거슬러 드릴게요. 좋은 하루 보내시고 맛있게 드세요!
@@ -366,6 +372,15 @@
 **YUSUF:** Das steht nicht im Katalog. Aber es steht ein Provenienzvermerk drin, der mit einer Lücke von fast vierzig Jahren aufhört, ungefähr von 1945 bis 1984.
 > 카탈로그엔 없어. 하지만 출처 기록에 1945년부터 1984년까지 거의 사십 년의 공백이 있어.
 
+**HANNA:** Wer war der Käufer, dieser Strohmann? Steht sein Name irgendwo?
+> 그 명의 대여자인 구매자는 누구였어? 이름이 어딘가에 나와?
+
+**YUSUF:** Nur als «Kunsthandlung Reichwald», eine Firma, die es seit 1946 nicht mehr gibt. Es ist, als hätte jemand die Spur absichtlich mit dem Radiergummi bearbeitet.
+> «라이히발트 미술상»이라고만 나와, 1946년 이후엔 존재하지 않는 회사야. 누군가 일부러 지우개로 흔적을 지운 것 같아.
+
+**HANNA:** Dann brauchen wir jemanden, der Provenienzforschung wirklich beherrscht, keine Datenbank, sondern Archivwissen. Notier dir das für später.
+> 그럼 데이터베이스가 아니라 기록 지식으로 출처 연구를 정말 아는 사람이 필요해. 나중을 위해 적어 둬.
+
 **HANNA:** Vierzig Jahre Lücke, das ist der Raum, in dem alles passiert sein kann. Hast du schon im Klageregister nachgesehen, ob jemand das Bild zurückfordert?
 > 사십 년 공백이면 무슨 일이든 일어날 수 있는 공간이네. 누가 그 그림을 반환 청구했는지 소송 등록부는 이미 확인해 봤어?
 
@@ -386,6 +401,18 @@
 **HANNA:** Ich glaube nicht an Zufälle, die so ordentlich aussehen. Ruf Konrad an, und bitte Judith, sich mit der Klägerseite in Verbindung zu setzen. Wir müssen mit dieser Frau reden.
 > 이렇게 깔끔해 보이는 우연은 안 믿어. 콘라트에게 전화하고, 유디트에게 원고 측과 연락해 달라고 부탁해. 우리는 이 여성과 이야기해야 해.
 
+**YUSUF:** Und was machen wir mit Seidel? Er hat uns einen Satz gegeben und sonst nichts. Ich traue ihm nicht.
+> 그럼 자이델은 어쩔 거야? 문장 하나만 주고 나머지는 없어. 난 그를 못 믿겠어.
+
+**HANNA:** Ich auch nicht. Aber ein Satz, der uns zu einem echten, überprüfbaren Verfahren führt, ist kein Köder, sondern ein Hinweis. Wir prüfen jede Behauptung selbst.
+> 나도 안 믿어. 하지만 실제로 확인 가능한 소송으로 이어지는 문장은 미끼가 아니라 단서야. 모든 주장은 우리가 직접 검증한다.
+
+**YUSUF:** Das ist der Satz, den ich auf eine Tasse drucken lassen würde.
+> 그 문장은 머그컵에 인쇄하고 싶네.
+
+**HANNA:** Dann trag ihn zuerst in die Aktennotiz ein, bevor du die Tasse bestellst.
+> 그럼 머그컵 주문하기 전에 먼저 업무 메모에 적어 둬.
+
 **YUSUF:** Mach ich. Und eine Frage zum Schluss: Wer zahlt jetzt die Kaffeekasse, du oder ich?
 > 알았어. 마지막 질문 하나, 이제 커피값은 누가 내? 너야 나야?
 
@@ -394,6 +421,15 @@
 
 **YUSUF:** Das ist Erpressung mit Koffein. Ich bin in neun Minuten zurück.
 > 카페인으로 하는 협박이네. 9분 안에 돌아올게.
+
+**HANNA:** Dann lese ich die Klageschrift heute Abend zusammen mit meinem Protokoll. Ich möchte wissen, auf welche Beweise sich Frau Beermann stützt.
+> 그럼 오늘 저녁 내 기록과 함께 소장을 읽을게. 베어만 부인이 어떤 증거에 근거하는지 알고 싶어.
+
+**YUSUF:** Und ich suche, wer die Stiftung ist, die das Bild verleiht. Irgendwo steht ein Name, und irgendjemand hat ihn nur nicht gern drucken lassen.
+> 그리고 난 그림을 빌려주는 재단이 누군지 찾을게. 어딘가 이름이 있을 텐데 누군가 인쇄하기 싫어했던 거겠지.
+
+**HANNA:** Gut. Und Yusuf, danke, dass du das Wochenende geopfert hast.
+> 좋아. 그리고 유수프, 주말을 희생해 줘서 고마워.
 
 ## Schlüsselausdrücke (핵심 표현)
 

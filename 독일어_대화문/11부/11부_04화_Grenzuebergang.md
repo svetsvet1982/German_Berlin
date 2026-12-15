@@ -62,6 +62,18 @@
 **JUDITH:** Danke dir. Ordner im Handgepäck ist übrigens Vorschrift, die Originale gebe ich nicht aus der Hand, bis sie Frau Keller persönlich quittiert hat.
 > 고마워요. 서류철을 기내용으로 들고 다니는 건 원래 규정이에요, 원본은 켈러 검사가 직접 수령 확인을 해 줄 때까지 손에서 놓지 않을 거예요.
 
+**HANNA:** Schau, dort hinten am Fluss sieht man schon die Altstadt. Ich war als Studentin einmal hier, damals nur für ein Wochenende, und ich erinnere mich, dass alles unglaublich sauber und unglaublich teuer war.
+> 저기 강 건너로 벌써 구시가지가 보여요. 학생 때 주말 동안 한 번 와 봤는데, 모든 게 믿기 어려울 만큼 깨끗하고 믿기 어려울 만큼 비쌌던 게 기억나요.
+
+**JUDITH:** Das hat sich nicht geändert. Ich habe mir vorhin den Preis für einen Kaffee am Bahnhof angesehen und beschlossen, ihn nur noch auf Spesen zu trinken.
+> 그건 변하지 않았네요. 아까 역에서 커피 값을 보고, 이제 출장비로만 마시기로 결심했어요.
+
+**HANNA:** Dann sollten wir die Spesenabrechnung gleich mit Belegen führen. Mit unserem Fall im Rücken wäre es peinlich, wenn mich die Reisekostenstelle wegen eines Kaffees anruft.
+> 그럼 출장비 정산은 처음부터 영수증으로 꼼꼼히 하죠. 이 사건을 안고 있는데 출장비 담당 부서가 커피 한 잔 때문에 전화하면 창피하잖아요.
+
+**JUDITH:** Gut, dann steigen wir an der nächsten Haltestelle aus. Das Hotel liegt, wenn ich die Karte richtig lese, gleich am Wasser, nur zwei Minuten vom Rathaus entfernt.
+> 좋아요, 그럼 다음 정류장에서 내리죠. 지도를 제대로 읽었다면 호텔은 물가 바로 옆, 시청에서 2분 거리예요.
+
 ## Szene 3 — Hotel am Limmatquai, Rezeption · 리마트 강변 호텔 리셉션
 
 **EMPFANG:** Guten Tag und herzlich willkommen. Haben Sie bei uns reserviert?
@@ -217,6 +229,15 @@
 **JUDITH:** Das klingt nach einer Mutter, die Fragen auf später verschiebt und dir in der Zwischenzeit zeigt, dass sie da ist. Das ist viel wert.
 > 질문은 나중으로 미루고 그동안 곁에 있다는 걸 보여 주는 어머니 같네요. 그건 큰 의미가 있어요.
 
+**JUDITH:** Hast du eigentlich schon einmal einen Fall gehabt, in dem du allein entscheiden musstest, ob du einer Spur nachgehst, obwohl dir niemand den Rücken freihielt?
+> 혼자서 결정해야 하는 사건을 겪어 본 적 있어요? 아무도 뒤를 받쳐 주지 않는데도 단서를 쫓을지 말지 정해야 하는 경우요.
+
+**HANNA:** Öfter, als mir lieb ist. Im Moment ist es eher umgekehrt: Ich habe viel Rückhalt aus der Staatsanwaltschaft und fast keinen mehr aus meinem eigenen Haus. Das fühlt sich seltsam an, aber es zwingt mich zur Präzision.
+> 원하는 것보다 자주요. 지금은 오히려 반대예요, 검찰에서는 지지를 많이 받는데 제 소속 기관에서는 거의 못 받아요. 이상한 기분이지만 정확해지도록 강제해 주긴 해요.
+
+**JUDITH:** Präzision ist das, was ein Verfahren trägt. Ich bin froh, dass du dabei bist, auch wenn die Umstände unschön sind. Trinken wir aus, in zehn Minuten wartet der Wagen der Bank.
+> 정확성이 절차를 떠받쳐요. 상황이 좋지 않아도 당신이 함께 있어서 다행이에요. 이거 마시고 가요, 10분 뒤 은행 차가 기다려요.
+
 ## Szene 7 — Bank Rhein & Limmat, Compliance-Abteilung · 라인 앤 림마트 은행 컴플라이언스 부서, 오후
 
 **ZUMSTEG:** Frau Keller hat mich über Ihren Besuch informiert. Beat Zumsteg, ich leite hier die Compliance. Bitte entschuldigen Sie die Formalität, aber ich habe meine Rechtsabteilung gebeten, bei diesem Gespräch dabei zu sein, und sie sitzt nebenan.
@@ -305,6 +326,12 @@
 **HANNA:** Ich habe nur eine: Ich sage ausschließlich, was ich belegen kann, und ich lasse mich nicht zu Bewertungen verleiten. Wer sich auf Tatsachen beschränkt, bietet wenig Angriffsfläche.
 > 딱 하나예요. 증명할 수 있는 것만 말하고 평가로 끌려가지 않는 거죠. 사실에만 머무는 사람은 공격당할 면이 적어요.
 
+**ZUMSTEG:** Ich kann Ihnen anbieten, dass unsere interne Revision die Zahlungsflüsse der letzten fünf Jahre zusammenstellt, bevor die Verfügung vorliegt. Das ist unsere eigene Pflicht und keine Zuarbeit, und ich lege Ihnen den Bericht dann sofort offen.
+> 처분이 나오기 전에 우리 내부 감사팀이 최근 5년간의 자금 흐름을 정리하도록 해 드릴 수 있어요. 이건 우리 자체 의무이지 협조가 아니며, 보고서는 그 즉시 공개하겠습니다.
+
+**KELLER:** Das ist ein korrektes Vorgehen, Herr Zumsteg, und ich nehme es dankend zur Kenntnis. Bitte lassen Sie den Bericht mit Datum und Verfasser versehen, damit wir ihn später im Verfahren als Urkunde verwenden können.
+> 올바른 방식이에요, 춤슈테크 씨, 감사히 받겠습니다. 나중에 절차에서 문서로 쓸 수 있도록 보고서에 날짜와 작성자를 반드시 표시해 주세요.
+
 ## Szene 9 — Hotelbibliothek, Abend · 호텔 서재, 저녁
 
 **JUDITH:** Ich habe die Zusammenfassung für heute geschrieben. Drei Gesellschaften, eine Adresse, ein Berufsverwaltungsrat, ein falscher Name im Formular A. Wenn Frau Keller morgen vorlegt, steht das Fundament.
@@ -330,6 +357,18 @@
 
 **HANNA:** Danke, vielleicht komme ich darauf zurück. Jetzt sollten wir schlafen, es wird ein langer Tag. Ich lasse mein Telefon laut, falls Frau Keller sich meldet.
 > 고마워요, 나중에 부탁할지도 몰라요. 이제 자야겠어요, 긴 하루가 될 거예요. 켈러 검사에게서 연락이 올 수 있으니 휴대폰 소리는 켜 둘게요.
+
+**JUDITH:** Eine Sache noch, bevor wir schlafen gehen: Das Hotel hat zum Abendessen Rösti angeboten, und ich habe dich am Büfett nicht gesehen. Hast du heute überhaupt etwas Warmes gegessen?
+> 자러 가기 전에 하나만요. 호텔 저녁에 뢰스티가 나왔는데 뷔페에서 당신을 못 봤어요. 오늘 따뜻한 걸 먹긴 했어요?
+
+**HANNA:** Die Suppe von heute Mittag war warm, das zählt. Aber ich nehme mir noch einen Tee vom Etagenservice, dann kann ich bestimmt besser nachdenken.
+> 점심 수프가 따뜻했으니 그걸로 쳐요. 하지만 층 서비스로 차를 한 잔 시킬 거예요, 그러면 훨씬 더 잘 생각할 수 있을 거예요.
+
+**JUDITH:** Das klingt vernünftig. Ich lasse dir den Ordner hier, du kannst ihn mit aufs Zimmer nehmen, falls du die Anlagen noch einmal durchgehen möchtest. Gute Nacht.
+> 합리적이네요. 서류철은 여기 두고 갈게요, 첨부를 다시 보고 싶다면 방에 가져가요. 잘 자요.
+
+**HANNA:** Danke dir. Ich lege ihn neben das Telefon. Wenn wir Glück haben, ist der Ordner morgen das Einzige, was ich in dieser Sache noch durchblättern muss.
+> 고마워요. 전화기 옆에 둘게요. 운이 좋으면 이 사건에서 내일 더 넘겨 볼 건 이 서류철뿐일 거예요.
 
 ## Szene 10 — Hotelzimmer, kurz vor Mitternacht · 호텔 방, 자정 직전
 
@@ -360,8 +399,23 @@
 **JUDITH:** Hanna, ich habe dein Telefon durch die Wand gehört. Was ist los?
 > 한나, 벽 너머로 당신 전화 소리가 들렸어요. 무슨 일이에요?
 
-**HANNA:** In Zug werden Akten vernichtet, jetzt, in dieser Stunde. Zieh dich an, wir rufen Frau Keller an und fahren nach Zug, falls sie uns dabeihaben will. Die Sache lässt sich nicht bis morgen früh aufschieben.
-> 추크에서 지금 이 시각에 서류가 파기되고 있어요. 옷 입어요, 켈러 검사에게 전화하고 그녀가 우리가 필요하다면 추크로 가요. 내일 아침까지 미룰 수 없어요.
+**HANNA:** In Zug werden Akten vernichtet, jetzt, in dieser Stunde. Komm herüber, ich rufe gleich Frau Keller an. Die Sache lässt sich nicht bis morgen früh aufschieben.
+> 추크에서 지금 이 시각에 서류가 파기되고 있어요. 이리 와요, 바로 켈러 검사에게 전화할게요. 내일 아침까지 미룰 수 없어요.
+
+**HANNA:** Frau Keller, hier ist Hanna Becker. Herr Zumsteg hat mich eben angerufen, und es betrifft die Zuger Adresse. Haben Sie ein paar Minuten für mich?
+> 켈러 검사님, 한나 베커입니다. 춤슈테크 씨가 방금 전화했는데 추크 주소에 관한 일이에요. 몇 분 시간 되시나요?
+
+**KELLER:** Ich bin noch im Büro, Frau Becker. Ich habe Herrn Zumsteg gerade selbst am Apparat gehabt und die Zeugenangaben notiert. Die Kantonspolizei Zug ist alarmiert, ein Streifenwagen steht bereits an der Baarerstraße.
+> 아직 사무실이에요, 베커 씨. 방금 춤슈테크 씨와 직접 통화해서 증인 진술을 메모했어요. 추크 주 경찰이 소집됐고 순찰차가 이미 바러슈트라세에 서 있습니다.
+
+**HANNA:** Dann kann niemand mehr die Kartons wegfahren, ohne dass es jemand sieht. Das ist schon einmal wichtig. Brauchen Sie von uns noch etwas, ein Foto oder eine Erklärung, bevor der Richter unterschreibt?
+> 그럼 누구도 눈에 띄지 않고 상자를 가져갈 수 없겠네요. 그건 이미 중요해요. 판사가 서명하기 전에 저희에게서 사진이나 설명이 더 필요하신가요?
+
+**KELLER:** Das Foto, das Sie mir am Nachmittag geschickt haben, liegt dem Richter vor. Ich fahre jetzt selbst hin und rufe Sie an, sobald wir drinnen sind. Bitte halten Sie das Telefon eingeschaltet und bleiben Sie, wo Sie sind.
+> 오후에 보내 주신 사진은 판사에게 가 있어요. 제가 지금 직접 가서 안으로 들어가는 즉시 전화드릴게요. 휴대폰을 켜 두시고 계신 곳에 그대로 계세요.
+
+**HANNA:** Verstanden, und danke, dass Sie so schnell handeln. Ich warte hier und bereite nebenbei die Gegenüberstellung der Zeitachsen vor, damit wir morgen sofort anfangen können.
+> 알겠습니다, 이렇게 빨리 움직여 주셔서 감사해요. 여기서 기다리며 내일 바로 시작할 수 있게 시간축 대조를 준비해 둘게요.
 
 **JUDITH:** Frau Keller hat gerade zurückgerufen und mit der Dienststelle in Berlin gesprochen. Sie sagt, wir sollen zunächst im Hotel bleiben, die Zuger Polizei fahre mit einem Beschluss zur Gefahr im Verzug hin, und wir würden erst morgen zugelassen.
 > 켈러 검사가 방금 다시 전화해서 베를린 기관과 통화했대요. 우리는 일단 호텔에 있으라고 해요, 추크 경찰이 급박한 위험에 따른 결정문을 들고 가고, 우리는 내일에야 입회가 허용된대요.
