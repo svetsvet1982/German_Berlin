@@ -36,11 +36,11 @@
 **SICHERHEITSBEAMTER:** Bitte legen Sie Ihre Taschen auf das Band und gehen Sie einzeln durch den Rahmen. Mobiltelefone müssen ausgeschaltet bleiben.
 > 가방은 벨트 위에 올려 주시고 한 분씩 문틀을 통과해 주세요. 휴대전화는 꺼 두셔야 합니다.
 
-**HANNA:** Mein Telefon ist schon aus. Aber ich habe noch einen Schlüsselbund und einen Stift in der Tasche, muss ich die ablegen?
-> 제 전화는 이미 꺼져 있어요. 그런데 가방에 열쇠 꾸러미와 펜이 있는데, 그것도 꺼내 놓아야 하나요?
+**HANNA:** Ich habe noch einen Schlüsselbund und einen Stift in der Tasche, muss ich die ablegen?
+> 가방에 열쇠 꾸러미와 펜이 있는데, 그것도 꺼내 놓아야 하나요?
 
-**SICHERHEITSBEAMTER:** Schlüssel und Stift legen Sie bitte in die Schale, den Rest sehen wir auf dem Band.
-> 열쇠와 펜은 바구니에 넣어 주세요, 나머지는 벨트에서 확인합니다.
+**SICHERHEITSBEAMTER:** Schlüssel und Stift legen Sie bitte in die Schale, den Rest sehen wir auf dem Band. Und das Telefon bitte jetzt ausschalten.
+> 열쇠와 펜은 바구니에 넣어 주세요, 나머지는 벨트에서 확인합니다. 그리고 전화는 지금 꺼 주세요.
 
 **HANNA:** Natürlich, ich schalte meins aus. Darf ich mein Notizbuch mit auf die Tribüne nehmen, oder gilt auch dafür ein Verbot?
 > 물론이죠, 제 건 끄겠습니다. 수첩은 방청석에 가져가도 되나요, 아니면 그것도 금지인가요?
@@ -94,11 +94,11 @@
 **JUDITH:** Es kommt darauf an, wofür du ihn verwenden willst. Im Strafverfahren wäre er ein Urkundenbeweis, aber nur, wenn wir seine Echtheit und seine Herkunft belegen können.
 > 무엇에 쓰려는지에 달렸어. 형사 절차에서는 문서 증거가 되지만 진정성과 출처를 입증할 수 있을 때만 그래.
 
-**HANNA:** Das heißt, selbst eine echte Urkunde hilft uns nicht, wenn wir nicht erklären können, wie wir sie bekommen haben?
-> 그러니까 진짜 문서라도 어떻게 입수했는지 설명하지 못하면 우리에게 도움이 안 된다는 거네?
+**HANNA:** Und wenn wir Möller als Quelle nicht nennen dürfen? Dann können wir die Herkunft ja gar nicht belegen.
+> 그럼 묄러를 출처로 밝힐 수 없다면? 그러면 출처를 입증할 방법이 아예 없잖아.
 
-**JUDITH:** Genau, die Herkunft ist ein Teil des Beweises. Ohne sie bleibt es ein Stück Papier.
-> 맞아, 출처는 증거의 일부야. 그게 없으면 한 장의 종이에 불과해.
+**JUDITH:** Genau, das ist das Problem: Die Herkunft gehört zum Beweis. Ohne sie bleibt es ein Stück Papier, so echt es auch sein mag.
+> 맞아, 그게 문제야. 출처는 증거의 일부거든. 그게 없으면 아무리 진짜여도 한 장의 종이에 불과해.
 
 **HANNA:** Und im Parlament? Könnte eine Abgeordnete mit einer Kopie in der Hand sagen: «Hier steht der Preismechanismus»?
 > 그럼 의회에서는? 의원이 사본을 손에 들고 «여기 가격 구조가 있다»고 말할 수 있을까?

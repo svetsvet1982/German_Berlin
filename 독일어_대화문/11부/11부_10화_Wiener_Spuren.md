@@ -124,8 +124,8 @@
 **KELLER:** Gut, dass Sie offen vorgegangen sind. Das erleichtert uns, die Ergebnisse später in der Schweiz zu verwenden.
 > 공개적으로 진행하신 건 잘하셨어요. 나중에 스위스에서 결과를 쓰기가 한결 쉬워집니다.
 
-**HANNA:** Und es zeigt Frau Pichler, dass wir nichts hinter ihrem Rücken tun. Das ist bei einer Zeugin in ihrem Alter nicht unwichtig.
-> 그리고 우리가 폴 변호사 모르게 아무것도 하지 않는다는 걸 보여 주죠. 그분 연세의 증인에게는 작지 않은 일이에요.
+**HANNA:** Und es zeigt Frau Pichler, dass wir nichts hinter ihrem Rücken tun. Bei einer Rechtsanwältin, die ihr Berufsgeheimnis ernst nimmt, ist das nicht unwichtig.
+> 그리고 우리가 폴 변호사 모르게 아무것도 하지 않는다는 걸 보여 주죠. 직업상 비밀을 중시하는 변호사에게는 작지 않은 일이에요.
 
 **KELLER:** Gerade deshalb meine Frage: Weiß jemand außerhalb Ihrer Dienststelle, dass Frau Pichler mit uns spricht? Die Gegenseite hat in der Schweiz schneller reagiert, als uns lieb war.
 > 바로 그래서 묻는데요, 귀 기관 밖에서 폴 씨가 우리와 이야기한다는 걸 아는 사람이 있나요? 상대편은 스위스에서 우리 예상보다 빨리 반응했어요.
@@ -177,14 +177,14 @@
 **HANNA:** Das schreibe ich mir hinter die Ohren. Wie lange rechnen wir für die Strecke?
 > 명심할게요. 그 경로에는 시간을 얼마나 잡을까요?
 
-**GRUBER:** Außerdem sollten Sie vorher nichts Auffälliges tun. Kein Umweg, keine Kaffeepause, die nicht zur Strecke gehört.
-> 그리고 그 전에 눈에 띄는 행동은 하지 마세요. 돌아가는 길도, 경로에 없는 커피 휴식도 안 됩니다.
-
-**HANNA:** Verstanden, ich bleibe bei der Strecke und nehme nur mit, was in die Handtasche passt.
-> 알겠습니다. 경로를 지키고 핸드백에 들어가는 것만 가져가겠습니다.
-
 **GRUBER:** Etwa fünfundvierzig Minuten. Frau Pichler erwartet Sie um halb eins, wir haben also genug Zeit, auch wenn Sie unterwegs umplanen müssen.
 > 대략 45분입니다. 폴 씨는 12시 반에 당신을 기다리니, 도중에 계획을 바꿔야 해도 시간은 충분해요.
+
+**HANNA:** Dann habe ich ja genug Luft. Ich nehme nur mit, was in die Handtasche passt, damit ich nicht auffalle.
+> 그럼 여유가 있네요. 눈에 띄지 않도록 핸드백에 들어가는 것만 가져가겠습니다.
+
+**GRUBER:** Gut. Und legen Sie vorher keinen Umweg und keine Kaffeepause ein, die nicht zur Strecke gehört.
+> 좋습니다. 그리고 그 전에 경로에 없는 돌아가는 길이나 커피 휴식은 넣지 마세요.
 
 **HANNA:** Dann gehe ich los. Bitte halten Sie Ihr Handy bereit, falls ich die Strecke abbrechen muss.
 > 그럼 출발할게요. 경로를 중단해야 할 경우를 대비해 휴대전화를 가까이 두세요.

@@ -122,11 +122,8 @@
 **EFRAIM:** Seit 1971, mit Unterbrechungen. Meine Eltern wurden aus dieser Straße deportiert, und ich wollte nie in der Verwaltung ihrer Erinnerung sitzen, sondern in der Aufklärung ihres Verschwindens. Das ist ein Unterschied, den Behörden manchmal nicht verstehen.
 > 1971년부터, 중간중간 쉬면서요. 제 부모님은 이 거리에서 끌려가셨고, 저는 그분들의 기억을 관리하는 쪽이 아니라 그들이 사라진 일을 규명하는 쪽에 앉고 싶었습니다. 관청이 때로 이해하지 못하는 차이죠.
 
-**HANNA:** Das ist eine sehr lange Zeit für eine Sammlung, die niemand von Ihnen verlangt hat. Was hat Sie in den schwierigen Jahren weitermachen lassen?
-> 아무도 요구하지 않은 수집치고는 아주 긴 시간이네요. 힘든 시기에도 계속하게 한 건 무엇이었나요?
-
-**HANNA:** Das verstehe ich, und ich werde Ihnen nicht versprechen, dass es diesmal anders ist, bevor ich es zeigen kann. Darf ich fragen, was Ihnen damals passiert ist?
-> 이해합니다. 증명하기 전에는 이번에는 다르다고 약속드리지 않겠습니다. 그때 어떤 일이 있었는지 여쭤봐도 될까요?
+**HANNA:** Fünfzig Jahre für eine Sammlung, die niemand von Ihnen verlangt hat, das sagt viel. Ich verstehe den Unterschied, und ich werde Ihnen nicht versprechen, dass es diesmal anders ist, bevor ich es zeigen kann. Darf ich fragen, was Ihnen damals passiert ist?
+> 아무도 요구하지 않은 수집에 오십 년이라니, 많은 걸 말해 주네요. 그 차이를 이해하고, 증명하기 전에는 이번에는 다르다고 약속드리지 않겠습니다. 그때 어떤 일이 있었는지 여쭤봐도 될까요?
 
 **EFRAIM:** Im Jahr 1994 habe ich einer Behörde einen Ordner mit Zeugenaussagen überlassen. Drei Jahre später sagte man mir, er sei bei einem Umzug verloren gegangen. Verloren, Frau Becker, ein Wort, das ich seitdem nicht mehr hören kann. Die Aussagen stammten von Menschen, die ihre Erinnerungen nur einmal in ihrem Leben erzählen wollten.
 > 1994년에 저는 한 관청에 증인 진술서 바인더를 넘겼습니다. 삼 년 뒤에 이사하다 분실됐다고 하더군요. 분실, 베커 씨. 그 후로 듣기 싫어진 단어입니다. 그 진술은 평생 한 번만 기억을 이야기하고 싶었던 사람들의 것이었습니다.
@@ -184,11 +181,8 @@
 **HANNA:** Mappe zwei, sechsundfünfzig Blatt, nummeriert von eins bis sechsundfünfzig. Ich fotografiere jede Seite und lege sie in Umschläge, immer zehn Blatt, damit wir sie später leichter zuordnen können.
 > 파일 2, 오십육 장, 일부터 오십육까지 번호. 모든 쪽을 촬영하고 열 장씩 봉투에 넣겠습니다. 나중에 대조하기 쉽도록요.
 
-**EFRAIM:** Sie machen das ruhiger als die meisten Beamten, die ich kenne. Die hetzen durch die Seiten, als müsste das Papier vor ihnen Angst haben.
-> 제가 아는 공무원들 대부분보다 차분하게 하시는군요. 그들은 마치 종이가 자기들을 무서워해야 하는 듯 페이지를 서둘러 넘기죠.
-
-**EFRAIM:** Mappe zwei ist die langweiligste, und deshalb die wichtigste. Ein Handelsregisterauszug lügt selten, er lässt nur manches weg. Achten Sie darauf, wo das Datum der Eintragung nicht zum Datum der Beglaubigung passt.
-> 파일 2는 가장 지루하지만 그래서 가장 중요합니다. 상업등기 발췌는 거짓말을 하는 일은 드물고 일부를 빠뜨릴 뿐이죠. 등재 날짜와 공증 날짜가 맞지 않는 곳을 눈여겨보세요.
+**EFRAIM:** Sie machen das ruhiger als die meisten Beamten, die ich kenne. Die hetzen durch die Seiten, als müsste das Papier vor ihnen Angst haben. Mappe zwei ist die langweiligste, und deshalb die wichtigste. Ein Handelsregisterauszug lügt selten, er lässt nur manches weg. Achten Sie darauf, wo das Datum der Eintragung nicht zum Datum der Beglaubigung passt.
+> 제가 아는 공무원들 대부분보다 차분하게 하시는군요. 그들은 마치 종이가 자기들을 무서워해야 하는 듯 페이지를 서둘러 넘기죠. 파일 2는 가장 지루하지만 그래서 가장 중요합니다. 상업등기 발췌는 거짓말을 하는 일은 드물고 일부를 빠뜨릴 뿐이죠. 등재 날짜와 공증 날짜가 맞지 않는 곳을 눈여겨보세요.
 
 **HANNA:** Das markiere ich nicht im Original, sondern auf einem separaten Blatt, mit Seitenzahl. So bleibt das Original unverändert, und trotzdem findet es jeder wieder.
 > 원본에는 표시하지 않고 쪽 번호를 적은 별도 종이에 표시합니다. 그러면 원본은 그대로이면서도 누구든 다시 찾을 수 있죠.
@@ -232,7 +226,7 @@
 > 자유 선택이지만 번호가 있어야 해. 봉인 스티커를 쓴다면 번호를 문서에 적어, 왼쪽 띠와 오른쪽 띠 둘 다. 그래야 나중에 누구도 봉투가 바뀌었다고 말할 수 없어.
 
 **HANNA:** Und was ist, wenn ein Streifen beim Anbringen einreißt? Muss ich dann das ganze Protokoll von vorn beginnen?
-> 그리고 붙이다가 띠가 찢어지면요? 그러면 기록 전체를 처음부터 다시 시작해야 하나요?
+> 그럼 붙이다가 띠가 찢어지면? 기록 전체를 처음부터 다시 시작해야 해?
 
 **INES:** Nein, du dokumentierst den Fehler. Du schreibst, was passiert ist, klebst den zerrissenen Streifen mit ein und nimmst einen neuen mit der nächsten Nummer. Ehrlichkeit macht ein Protokoll stärker.
 > 아니, 실수를 기록해. 무슨 일이 있었는지 적고 찢어진 띠도 같이 붙이고 다음 번호의 새 띠를 써. 솔직함이 기록을 더 탄탄하게 만들어.
@@ -263,8 +257,8 @@
 **LOTTE:** Es ist Absicht und gleichzeitig keine mehr. Ich wollte erst sehen, wie du arbeitest. Du hast in der Woche vor der Abreise zwei Stunden lang meine Befunde protokolliert, ohne sie zu kürzen, und das genügt mir. Wenn du nichts dagegen hast: Ich bin Lotte, und wir sagen du.
 > 의도였고, 동시에 이제는 아닙니다. 먼저 당신이 어떻게 일하는지 보고 싶었어요. 출발 전 주에 두 시간 동안 제 소견을 줄이지 않고 기록하는 걸 봤고, 그걸로 충분합니다. 괜찮다면 저는 로테이고 우리는 말을 놓겠습니다.
 
-**EFRAIM:** Verzeihen Sie, wenn ich dazwischenrede. Ich beobachte hier etwas Seltenes: zwei Frauen, die sich über Papier verständigen und dabei erst nebenbei merken, dass sie Freundinnen werden.
-> 끼어들어 죄송합니다. 드문 광경을 보고 있어요. 종이를 매개로 서로 이해하던 두 여성이 나중에야 친구가 되어 가고 있다는 걸 깨닫는군요.
+**EFRAIM:** Verzeihen Sie, wenn ich dazwischenrede. Ich sehe selten, dass zwei Fachfrauen sich über einem Bogen Papier auf das Du einigen. Das sollte man festhalten.
+> 끼어들어 죄송합니다. 두 전문가가 종이 한 장을 앞에 두고 말을 놓기로 하는 건 보기 드문 일이에요. 기록해 둘 만합니다.
 
 **HANNA:** Sehr gern, Lotte. Das ist eine Ehre. Und jetzt bitte weiter mit dem Papier: Was sagst du zu dem Briefbogen?
 > 아주 기쁘게, 로테. 영광이에요. 그럼 이제 종이 얘기를 계속해 주세요. 이 편지지에 대해 어떻게 보세요?
@@ -310,8 +304,8 @@
 **EFRAIM:** Ich unterschreibe mit meinem vollen Namen, so wie ich es seit 1951 tue. Es gibt keinen Grund, plötzlich bescheiden zu werden. Hier, auf der letzten Seite: Efraim Landau, Wien, den heutigen Tag, 17.05 Uhr.
 > 저는 1951년부터 해 온 대로 전체 이름으로 서명합니다. 갑자기 겸손해질 이유는 없지요. 여기 마지막 쪽에, 에프라임 랜다우, 빈, 오늘 날짜, 17시 05분.
 
-**LOTTE:** Das Protokoll ist jetzt vollständig, und ich schicke Ihnen beiden morgen früh meine schriftliche Bestätigung. Bitte heben Sie sie zusammen mit der Kopie auf.
-> 이제 기록이 완전하니 두 분께 내일 아침 제 서면 확인서를 보내겠습니다. 사본과 함께 보관해 주세요.
+**LOTTE:** Dann fehlt jetzt nur noch deine Unterschrift, Hanna. Meine schriftliche Bestätigung schicke ich Ihnen beiden morgen früh, bitte heben Sie sie zusammen mit der Kopie auf.
+> 그럼 이제 한나, 당신 서명만 남았군요. 제 서면 확인서는 두 분께 내일 아침 보내겠습니다. 사본과 함께 보관해 주세요.
 
 **HANNA:** Und ich: Hanna Becker, Bundesnachrichtendienst, Abteilung Auswertung, mit Datum und Uhrzeit. Eine Kopie des Protokolls bleibt bei Ihnen, die zweite nehme ich mit, die dritte geht über den Dienstweg an die Juristin.
 > 저는 한나 베커, 연방정보부 분석 부서, 날짜와 시각 포함으로 서명합니다. 목록 사본 하나는 당신 곁에 남고, 두 번째는 제가 가져가며, 세 번째는 정식 경로로 법률가에게 갑니다.
@@ -395,11 +389,8 @@
 **HANNA:** Ich habe ihm geglaubt, dass er genau ist, und das ist für mich der Anfang von Vertrauen. Ob er jemandem etwas verschweigt, weiß ich nicht. Aber er hat mir seine Kiste unter Siegel gezeigt, und das ist mehr, als die meisten tun.
 > 그가 정확한 사람이라는 건 믿었고, 저에게 그게 신뢰의 시작이에요. 누군가에게 뭔가를 숨기는지는 몰라요. 하지만 봉인 하에 상자를 보여 줬고, 그건 대부분의 사람이 하는 것보다 많은 일이에요.
 
-**KONRAD:** Das reicht für den Anfang. Bei solchen Leuten ist Genauigkeit die verlässlichere Währung als Sympathie. Ich habe schon mit weniger Verlässlichem gearbeitet.
-> 시작으로는 충분해. 이런 사람들에게는 호감보다 정확함이 더 믿을 만한 화폐야. 나는 이보다 덜 믿을 만한 것으로도 일해 봤어.
-
-**KONRAD:** Dann halte dich an Judiths Bedingung: Du führst die Gruppe, aber kein Wort über die Nummer, die du in deinem Notizbuch trägst, und kein Blick in Akten, die damit zu tun haben. Kannst du das?
-> 그렇다면 유디트의 조건을 지켜라. 팀은 네가 이끌되, 수첩에 들고 다니는 그 번호에 대해선 한마디도 말고 그와 관련된 서류도 보지 마. 할 수 있겠니?
+**KONRAD:** Das reicht für den Anfang. Bei solchen Leuten ist Genauigkeit die verlässlichere Währung als Sympathie. Ich habe schon mit weniger Verlässlichem gearbeitet. Halte dich jetzt an Judiths Bedingung: Du führst die Gruppe, aber kein Wort über die Nummer, die du in deinem Notizbuch trägst, und kein Blick in Akten, die damit zu tun haben. Kannst du das?
+> 시작으로는 충분하다. 이런 사람들에게는 호감보다 정확함이 더 믿을 만한 화폐지. 나는 이보다 덜 믿을 만한 것으로도 일해 봤다. 이제 유디트의 조건을 지켜라. 팀은 네가 이끌되, 수첩에 들고 다니는 그 번호에 대해선 한마디도 말고 그와 관련된 서류도 보지 마. 할 수 있겠니?
 
 **HANNA:** Ich kann es, und ich habe bisher keine Zeile gelesen. Aber heute stand in einer Mappe ein Aktenzeichen, das beinahe so aussah. Es war nur eine Ähnlichkeit, ich habe den Umschlag sofort geschlossen und protokolliert.
 > 할 수 있고 지금까지 한 줄도 읽지 않았어요. 하지만 오늘 한 파일에 거의 그렇게 생긴 문서 번호가 있었어요. 닮았을 뿐이고, 바로 봉투를 닫고 기록했어요.
