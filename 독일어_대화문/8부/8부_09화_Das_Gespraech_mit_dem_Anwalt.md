@@ -316,8 +316,8 @@
 **ANDRIUS:** Verstanden, ich rufe meine Tante noch heute an. Sie liebt es, mit Reportern zu reden, aber sie hört auf mich. Pass auf dich auf, Hanna.
 > 알겠어, 오늘 안에 이모에게 전화할게. 기자들과 이야기하는 걸 좋아하시지만 내 말은 들으셔. 몸조심해, 한나.
 
-**HANNA:** Du auch. Aber eine Sache noch, bevor ich auflege.
-> 너도. 끊기 전에 한 가지만 더.
+**HANNA:** Du auch. Gibt es sonst noch etwas Neues, bevor ich auflege?
+> 너도. 끊기 전에 그 밖에 새로운 일 있어?
 
 **ANDRIUS:** Eins noch: Meine Tante hat mir gestern erzählt, dass im Haus an der Pylimo-Straße neuerdings jemand nach Dokumenten über die früheren Mieter fragt. Eine Frau, die sich als Forscherin ausgibt.
 > 하나 더. 이모가 어제 필리모 거리 집에서 요즘 누군가 예전 세입자 서류를 묻고 다닌다고 하셨어. 연구자라고 소개하는 여자래.

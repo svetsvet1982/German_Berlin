@@ -4,7 +4,7 @@
 - 무대: 은행 맞은편 카페 2층, 은행 로비와 복사실, 구시가 골목, 호텔 라운지, 취리히 공항
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 고정 감시(스테이크아웃, 교대·기록)
-- 일상 대화 장면: Szene 1 (카페 주문과 계산), Szene 8 (호텔 라운지 팁 이야기), Szene 9 (공항 체크인)
+- 일상 대화 장면: Szene 1 (카페 주문과 계산), Szene 8 (호텔 라운지 팁 이야기), Szene 9 (공항에서 감사 전화)
 - 이전 화 요약: 한나는 «Frau Dr. Berger»라는 위장 신분으로 은행 직원 Heidi Brunner에게 접근해 금고를 신청했고, Heidi가 «Der Notar»가 목요일 아홉 시에 온다고 흘렸다. Roth는 취리히 검찰의 처분서가 내일 은행으로 간다고 알렸다.
 - 다음 화 후크: 명부를 들고 베를린으로 돌아오는 한나에게 Konrad가 "곧바로 내 사무실로 와라"라고 한다.
 
@@ -14,6 +14,7 @@
 - **POHL** — Dr. Ansgar Pohl(50대 후반). 로펌·재단 변호사, 별칭 «Der Notar». 모두에게 Sie, 정중하고 얼음 같은 어조.
 - **HEIDI** — 개인은행 금고 지점 직원 Heidi Brunner. 겁이 많지만 용기를 낸다.
 - **KONRAD** — BND 분석부장. 한나의 멘토. 한나와 du.
+- **ROTH** — 취리히 변호사. 한나에게 약속대로 결과를 전해 듣는다. 한나와 Sie.
 
 ## Szene 1 — Café gegenüber der Bank, zweiter Stock · 목요일 오전 일곱 시 반, 창가 테이블
 
@@ -340,14 +341,14 @@
 **HANNA:** Dann lese ich das Protokoll durch, bevor ich unterschreibe: Zwei Kopien, gestempelt, Seriennummer des Siegels stimmt, drei Seiten. Das passt.
 > 그럼 서명하기 전에 기록을 읽어 볼게. 사본 두 부, 도장 찍힘, 봉인 일련번호 일치, 세 쪽. 맞아.
 
-**JUDITH:** Du kannst ihn nicht im Gepäck aufgeben, das wäre ein Beweismittelverlust im Wartestand. Er muss ins Handgepäck, und zwar bei dir am Körper.
-> 짐으로 부칠 수는 없어. 증거 분실 위험이 있으니까. 기내 휴대로 네 몸 가까이에 둬야 해.
+**JUDITH:** Du kannst ihn nicht als Gepäck aufgeben, denn dann riskieren wir einen Verlust des Beweismittels. Er muss ins Handgepäck, und zwar bei dir am Körper.
+> 짐으로 부칠 수는 없어. 그러면 증거를 잃을 위험이 있으니까. 기내 휴대로 네 몸 가까이에 둬야 해.
 
 **HANNA:** Natürlich. Ich nehme ihn in die Innentasche meiner Jacke und trage die Jacke auch im Flugzeug. Wenn jemand fragt, schlafe ich einfach darauf.
 > 물론이지. 재킷 안주머니에 넣고 비행기에서도 재킷을 입고 있을게. 누가 물으면 그냥 그 위에서 잘 거라고 하지 뭐.
 
-**JUDITH:** Und gib bitte das Zimmer pünktlich ab, sonst berechnet das Hotel einen halben Tag extra. Ich habe noch Gelder auf dem Schreibtisch liegen, die ich nicht erklären kann.
-> 그리고 방은 제시간에 반납해, 안 그러면 호텔이 반일 요금을 더 받아. 설명 못 할 돈이 이미 내 책상 위에 있어.
+**JUDITH:** Und gib bitte das Zimmer pünktlich ab, sonst berechnet das Hotel einen halben Tag extra. Ich habe in Berlin noch Spesenbelege auf dem Schreibtisch liegen, die ich nicht erklären kann.
+> 그리고 방은 제시간에 반납해, 안 그러면 호텔이 반일 요금을 더 받아. 베를린 내 책상에는 설명 못 할 경비 영수증이 이미 쌓여 있거든.
 
 **HANNA:** Ich bin schon unten. Eine Frage an die Rezeption: Können Sie mir bitte ein Taxi zum Flughafen bestellen, in zwanzig Minuten?
 > 이미 내려왔어. 리셉션에 질문이에요. 이십 분 후 공항 가는 택시를 불러 주시겠어요?
@@ -364,19 +365,34 @@
 **HANNA:** Ich hatte Angst, aber ich habe sie wie ein Zitat behandelt: nicht auswendig lernen, nur richtig wiedergeben. Bis bald, Judith.
 > 무서웠지만 인용구처럼 다뤘어. 외우지 말고 정확히 옮기기만 하는 거지. 곧 봐, 주디트.
 
-## Szene 9 — Flughafen Zürich, Check-in · 오후 네 시, 출발 카운터
+## Szene 9 — Flughafen Zürich, Wartebereich · 오후 네 시 반, 탑승 전 전화
 
-**HANNA:** Guten Tag, ich möchte nach Berlin einchecken, bitte. Hier ist mein Reisepass, ich habe nur Handgepäck dabei.
-> 안녕하세요, 베를린행 체크인하고 싶습니다. 여권 여기 있고, 기내 수하물만 가져왔어요.
+**HANNA:** Guten Tag, Herr Dr. Roth, hier ist Hanna Becker. Ich habe Ihnen versprochen, dass Sie es von mir hören, bevor Sie es sonst irgendwo erfahren.
+> 안녕하세요, 로트 박사님, 한나 베커입니다. 다른 곳에서 알게 되기 전에 제게서 들으시도록 하겠다고 약속드렸지요.
 
-**HANNA:** Und könnten Sie mir bitte einen Platz am Gang geben, wenn es möglich ist? Ich muss während des Flugs ein paar Unterlagen im Blick behalten.
-> 그리고 가능하면 통로 쪽 자리를 주실 수 있나요? 비행 중에 서류 몇 개를 계속 지켜봐야 해서요.
+**ROTH:** Ich erinnere mich. Ich hoffe, die Nachricht ist besser, als ich es nach dem Vorabend erwarten durfte.
+> 기억합니다. 전날 저녁을 생각하면 기대할 수 있는 것보다 소식이 좋길 바랍니다.
 
-**HANNA:** Danke, das ist sehr freundlich. Wann beginnt das Boarding, und von welchem Gate fliegen wir?
-> 감사합니다, 정말 친절하시네요. 탑승은 몇 시에 시작하고 어느 게이트에서 출발하나요?
+**HANNA:** Es ist gut ausgegangen. Die Verfügung wurde umgesetzt, die Bank hat korrekt gehandelt, und niemand wurde verletzt. Das Verfahren ist ordnungsgemäß protokolliert.
+> 잘 끝났습니다. 처분서가 집행됐고 은행은 올바르게 처신했으며 다친 사람은 없습니다. 절차는 정식으로 기록됐고요.
 
-**HANNA:** Gate A zweiundzwanzig, Boarding in vierzig Minuten, verstanden. Dann habe ich noch Zeit für einen Kaffee, ich hatte heute überhaupt keine Gelegenheit, in Ruhe etwas zu trinken.
-> A22 게이트, 탑승은 사십 분 후, 알겠습니다. 그럼 커피 한잔 할 시간이 있네요. 오늘은 조용히 뭘 마실 기회가 전혀 없었거든요.
+**ROTH:** Das freut mich zu hören. Ich werde dazu nichts weiter sagen, denn ich weiß nichts. Das ist die beste Position, die ein Anwalt in dieser Lage einnehmen kann.
+> 다행입니다. 저는 아무것도 모르니 더 말씀드릴 것이 없습니다. 이런 상황에서 변호사가 취할 수 있는 최선의 입장이지요.
+
+**HANNA:** Ich möchte mich trotzdem bedanken. Sie haben mir geholfen, eine Legende zu schärfen, ohne die Grenze des Zulässigen zu überschreiten, und das war nicht selbstverständlich.
+> 그래도 감사드리고 싶습니다. 허용 범위의 선을 넘지 않으면서 제 레전드를 다듬도록 도와주셨고, 그건 당연한 일이 아니었습니다.
+
+**ROTH:** Ich habe nur meine Pflicht getan. Aber eine Frage erlauben Sie mir: Hat Frau Brunner Schaden genommen?
+> 제 의무를 했을 뿐입니다. 하지만 한 가지 여쭙겠습니다. 브루너 씨는 피해를 입지 않았습니까?
+
+**HANNA:** Nein, sie hat sich vorbildlich verhalten, und ich werde dafür sorgen, dass ihr Name in keinem Bericht auftaucht, außer dort, wo das Gesetz es zwingend verlangt.
+> 아닙니다, 모범적으로 행동했어요. 법이 반드시 요구하는 곳 외에는 어떤 보고서에도 그분의 이름이 나오지 않게 하겠습니다.
+
+**ROTH:** Dann bin ich beruhigt. Wenn Sie wieder nach Zürich kommen, rufen Sie mich an, aber bitte nicht zu spät am Abend. Ich brauche meinen Schlaf.
+> 그럼 안심입니다. 다시 취리히에 오시면 전화 주세요. 다만 너무 늦은 저녁은 사양합니다. 잠이 필요하니까요.
+
+**HANNA:** Versprochen, ich rufe nur noch zu christlichen Zeiten an. Auf Wiederhören, Herr Dr. Roth.
+> 약속합니다. 이제는 점잖은 시간에만 전화드릴게요. 안녕히 계세요, 로트 박사님.
 
 ## Szene 10 — Gate A22 · 오후 다섯 시, 탑승 대기 중 전화
 

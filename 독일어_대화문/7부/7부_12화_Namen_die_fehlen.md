@@ -241,6 +241,15 @@
 **FREIWILLIGE:** Dahinter steckt ein sehr strenges Rezept von meiner Tante aus Floridsdorf, und die Form ist absolut Pflicht. Wer sie rund backt, bekommt bei uns Hausverbot.
 > 플로리츠도르프에 사는 이모의 아주 엄격한 레시피가 있고 모양은 절대 의무예요. 둥글게 구우면 우리 집에서는 출입 금지랍니다.
 
+**MIRIAM:** Frau Gruber, darf ich Sie fragen, wie Sie zu dieser Arbeit gekommen sind? Es ist ungewöhnlich, dass jemand aus Wien in Genua steht und fremde Namen vorliest.
+> 그루버 씨, 이 일을 어떻게 하게 되셨는지 여쭤도 될까요? 빈 출신 사람이 제노바에 서서 낯선 이름들을 읽어 주는 건 흔치 않잖아요.
+
+**FREIWILLIGE:** Mein Vater war Soldat, und er hat bis zu seinem Tod nie gesagt, wo. Ich bin vor dreißig Jahren in diese Stadt gezogen, und als ich dieses Seitenschiff gesehen habe, wusste ich, dass ich nicht mehr wegschauen will. Es ist meine Art, ein Schweigen zu beantworten.
+> 아버지는 군인이었는데 돌아가실 때까지 어디서 복무했는지 말하지 않으셨어요. 삼십 년 전 이 도시로 이사 왔고 이 측랑을 보았을 때 더는 외면하고 싶지 않다는 걸 알았어요. 침묵에 응답하는 제 방식이에요.
+
+**HANNA:** Das ist ein guter Grund. Dann sollten wir uns wieder an die Arbeit machen, bevor der Tee kalt wird und das Archiv anfängt, auf uns zu warten.
+> 좋은 이유예요. 차가 식고 기록실이 우리를 기다리기 시작하기 전에 다시 일하러 가죠.
+
 ## Szene 7 — Erinnerungsabend im Seitenschiff · 월례 추모의 밤, 저녁
 
 **RINALDI:** Guten Abend, meine Damen und Herren, ich begrüße Sie zum monatlichen Erinnerungsabend. Ich bin Aldo Rinaldi, früher Lehrer, heute Verwalter der leeren Steine. Ich habe zwanzig Jahre in Stuttgart gearbeitet, deshalb darf ich heute auf Deutsch sprechen, wenn Gäste aus dem Norden da sind.

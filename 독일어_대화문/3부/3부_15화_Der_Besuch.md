@@ -4,7 +4,7 @@
 - 무대: 베를린→슈베린 열차, 슈베린 호숫가 Seidel의 집, 귀가 열차, 베를린 모아비트 검찰 대기실
 - 난이도: B1–C1 (일상 A2–B1 25% / 업무 B1–B2 40% / 전문 B2–C1 35%)
 - 첩보 기술: 증거 확보용 합법 녹취와 진술 정리(Beweissicherung, Protokoll) — 사전 고지·서면 동의·시각 기록·참석자 명시·열린 질문 후 요약 확인
-- 일상 대화 장면: Szene 2 (호숫가 집 앞에서 이웃에게 길 묻기), Szene 9 (귀가 열차 식당칸에서 커피 주문)
+- 일상 대화 장면: Szene 2 (호숫가 집 앞에서 이웃에게 길 묻기), Szene 9 (슈베린 역 창구에서 표 변경), Szene 10 (귀가 열차 식당칸에서 주문)
 - 이전 화 요약: 한나는 아버지의 감시 파일 «OV Bernstein»을 열람했고, 담당 장교가 Seidel(암호명 «Falke»)임을 필적과 경쟁 가설 분석으로 확인했다. Renate는 «Gerhard»라는 이름에 말을 멈췄고, Judith는 합법적인 대면 조사를 제안했다.
 - 다음 화 후크(4부로): 재단의 «미술 컬렉션 목록»과 스위스 금고의 연관.
 
@@ -15,6 +15,7 @@
 - **KONRAD** — BND 분석부장, 한나의 멘토. 한나와 du.
 - **NACHBARIN** — Seidel 이웃 주민(단역).
 - **BEDIENUNG** — 열차 식당칸 직원(단역).
+- **SCHALTERBEAMTER** — 슈베린 역 창구 직원(단역).
 
 ## Szene 1 — Regionalexpress Berlin–Schwerin · 베를린에서 슈베린으로 가는 열차 안, 오전 8시
 
@@ -302,8 +303,8 @@
 
 ## Szene 8 — Am See vor dem Haus · 호숫가, 집 앞 선착장, 낮 1시
 
-**KONRAD:** Hanna, ich habe auf Ihren Anruf gewartet. Verzeih, ich meine: auf deinen. Es fällt mir schwer, gleichzeitig dein Vorgesetzter und dein Freund zu sein. Wie ist es gelaufen?
-> 한나, 네 전화를 기다리고 있었어. 미안, 네 전화라고 해야지. 상사이면서 친구이기는 어렵네. 어떻게 됐어?
+**KONRAD:** Hanna, ich habe schon auf deinen Anruf gewartet. Es fällt mir schwer, gleichzeitig dein Vorgesetzter und dein Freund zu sein, deshalb frage ich einfach: Wie ist es gelaufen?
+> 한나, 네 전화를 기다리고 있었어. 상사이면서 친구이기는 어려워서 그냥 물을게. 어떻게 됐어?
 
 **HANNA:** Er hat alles bestätigt: den Zusatzvertrag, die Stiftung als Schleuse, die Rolle von Dmitri. Und er hat gesagt, dass er der Führungsoffizier meines Vaters war. Er hat es ruhig gesagt, als wäre es eine Wetterlage.
 > 모든 걸 확인했어요. 부속 계약, 수문 역할의 재단, Dmitri의 역할. 그리고 아버지의 담당 장교였다고 말했어요. 날씨 이야기를 하듯 차분하게요.
@@ -329,7 +330,39 @@
 **KONRAD:** Dann ist es Renates Geschichte, und sie wird sie dir erzählen, wenn sie so weit ist. Du kannst sie nicht schneller machen, als sie ist. Geh zu ihr, wenn du kannst, aber ohne Akte und ohne Fragen.
 > 그럼 레나테의 이야기고, 준비가 되면 네게 말해 줄 거야. 그분을 실제보다 빨리 만들 수는 없어. 가능하면 찾아가되, 서류도 질문도 없이 가.
 
-## Szene 9 — Zug und Bordbistro · 귀가 열차 식당칸, 오후 3시
+## Szene 9 — Bahnhof Schwerin, Reisezentrum · 슈베린 중앙역 안내 창구, 오후 2시
+
+**HANNA:** Guten Tag, wir müssen heute noch nach Berlin zurück. Unsere Rückfahrt war für den späteren Zug gebucht, aber wir sind früher fertig geworden. Können wir die Fahrkarten auf den nächsten Regionalexpress umbuchen?
+> 안녕하세요, 오늘 안에 베를린으로 돌아가야 해요. 돌아가는 표는 더 늦은 열차로 예약했는데 일찍 끝났어요. 다음 레기오날 익스프레스로 바꿀 수 있나요?
+
+**SCHALTERBEAMTER:** Das geht, wenn Ihr Ticket nicht an einen bestimmten Zug gebunden ist. Zeigen Sie mir bitte einmal die Buchungsbestätigung auf Ihrem Telefon. Dann sehe ich, ob die Zugbindung aufgehoben ist.
+> 표가 특정 열차에 묶여 있지 않다면 가능합니다. 휴대폰으로 예약 확인서를 보여 주세요. 열차 지정이 풀려 있는지 볼게요.
+
+**JUDITH:** Hier, bitte. Es ist ein Sparpreis, aber wir haben ihn gestern über das Büro gebucht. Ich glaube, dort steht eine Flexibilitätsoption.
+> 여기요. 특가 요금인데 어제 사무실을 통해 예약했어요. 거기에 유연 변경 옵션이 있는 걸로 알아요.
+
+**SCHALTERBEAMTER:** Ja, die Option steht dabei. Dann kostet die Umbuchung nichts. Der nächste Zug fährt um vierzehn Uhr achtundzwanzig von Gleis drei und hat im Moment sieben Minuten Verspätung.
+> 네, 옵션이 있네요. 그러면 변경 비용은 없습니다. 다음 열차는 14시 28분 3번 승강장에서 출발하고 지금은 7분 지연 중이에요.
+
+**HANNA:** Sieben Minuten sind verkraftbar. Haben Sie noch Plätze im Ruhebereich? Wir müssen unterwegs etwas lesen, und ich möchte nicht, dass uns jemand über die Schulter schaut.
+> 7분은 감수할 만하네요. 조용한 칸에 자리가 있나요? 가는 동안 읽어야 할 게 있는데 어깨 너머로 누가 보는 건 싫어서요.
+
+**SCHALTERBEAMTER:** Wagen neun ist der Ruhebereich, da sind noch viele Plätze am Fenster frei. Ich reserviere zwei nebeneinander, kostenlos, weil es sich um eine Umbuchung handelt.
+> 9호차가 조용한 칸이고 창가 자리가 많이 남아 있어요. 변경이니 무료로 나란히 두 자리를 예약해 드릴게요.
+
+**JUDITH:** Das ist sehr freundlich. Gibt es am Bahnhof einen Kiosk, wo man schnell etwas zu trinken bekommt? Der Tee im Zug ist meistens lauwarm.
+> 정말 친절하시네요. 역에 간단히 마실 걸 살 수 있는 가판이 있나요? 열차 안 차는 대개 미지근해서요.
+
+**SCHALTERBEAMTER:** Draußen links, neben dem Aufgang zu den Gleisen. Der Mann dort macht richtig guten Kaffee. Hier sind Ihre Fahrkarten, die Platzreservierung steht oben rechts. Gute Fahrt!
+> 밖에서 왼쪽, 승강장 계단 옆에 있어요. 거기 아저씨가 커피를 정말 잘 내려요. 표 여기 있고 좌석 예약은 오른쪽 위에 있어요. 즐거운 여행 되세요!
+
+**HANNA:** Danke. Judith, ich habe gerade gemerkt, dass ich seit dem Aufstehen nicht eine Minute über etwas anderes als Seidel nachgedacht habe, und trotzdem wirkt der Bahnhof so normal wie immer.
+> 고마워요. 유디트, 방금 깨달았는데 일어난 뒤로 자이델 말고는 단 1분도 생각하지 못했어, 그런데도 역은 평소처럼 평범해 보여.
+
+**JUDITH:** Das ist das Merkwürdige an unserem Beruf. Die Welt bleibt gleich, nur wir sehen sie anders. Komm, wir holen den Kaffee, der Zug wartet nicht.
+> 우리 직업의 이상한 점이야. 세상은 그대로인데 우리만 다르게 봐. 가자, 커피 사야지. 열차는 기다려 주지 않아.
+
+## Szene 10 — Zug und Bordbistro · 귀가 열차 식당칸, 오후 3시
 
 **JUDITH:** Ich hole uns einen Kaffee, du siehst aus, als bräuchtest du etwas Heißes. Möchtest du auch ein Brötchen, oder soll ich dir ein Stück Kuchen mitbringen?
 > 커피를 가져올게, 뜨거운 게 필요해 보여. 롤빵도 먹을래, 아니면 케이크 한 조각 가져올까?
@@ -364,7 +397,7 @@
 **JUDITH:** Das gehört zur Methode. Man unterbricht niemanden, der gerade herausfindet, was er fragen will. Schlaf heute Nacht, Hanna. Morgen bringe ich die Abschrift ins Büro, und wir lesen sie in Ruhe.
 > 그것도 방법이야. 무엇을 물을지 알아내는 중인 사람을 끊지 않는 거지. 오늘 밤은 자, 한나. 내일 사무실로 조서 사본을 가져가서 차분히 읽자.
 
-## Szene 10 — Kriminalgericht Moabit, Wartebereich · 베를린 모아비트 법원 건물 대기실, 저녁 6시
+## Szene 11 — Kriminalgericht Moabit, Wartebereich · 베를린 모아비트 법원 건물 대기실, 저녁 6시
 
 **JUDITH:** Ich muss noch die Abschrift beglaubigen lassen, das dauert eine halbe Stunde. Setz dich hierher, ich habe die E-Mail des Notars ausgedruckt, falls du den Anhang sehen willst, den ich im Zug nicht öffnen konnte.
 > 조서 사본에 인증을 받아야 해서 30분 걸려. 여기 앉아 있어. 기차에서 열지 못한 첨부 파일을 보고 싶을 때를 위해 노타르의 이메일을 출력해 왔어.

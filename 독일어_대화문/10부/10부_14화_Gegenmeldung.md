@@ -66,20 +66,20 @@
 **HANNA:** Dann erzähl, bevor das Essen kommt. Ich möchte nicht mit vollem Mund erfahren, dass jemand eine Warnung gefälscht hat.
 > 그럼 음식이 오기 전에 말해 줘. 누군가 경보를 위조했다는 얘기를 입에 음식을 넣고 듣고 싶지는 않거든.
 
-**YUSUF:** Dann hole ich mir schnell eine Karte vom Nachbartisch, damit wir wenigstens bestellen können, während du dich ärgerst. Eine Fischsuppe für dich, Hanna? Der Kellner hat gesagt, sie sei das Einzige, was nach Hause schmeckt.
-> 그럼 네가 화내는 동안 주문이라도 하게 옆 테이블에서 메뉴판을 얼른 가져올게. 한나, 생선 수프 어때? 종업원이 집 맛이 나는 유일한 메뉴라고 하더라.
+**TAMM:** Es ist ein Entwurf für eine Notfallwarnung an alle Mobiltelefone in den Grenzbezirken, per Cell Broadcast. Wir haben ihn auf einem Testserver gefunden, den jemand schlecht gesichert hat. Er soll am Freitag um 21 Uhr ausgelöst werden, also am Tag vor «Ostwind».
+> 국경 지역 모든 휴대전화로 보내는 긴급 경보 초안이야. 셀 브로드캐스트 방식이고. 누군가 보안을 허술하게 해 둔 테스트 서버에서 찾았어. 금요일 21시, 즉 «Ostwind» 전날에 발동되도록 되어 있어.
 
-**HANNA:** Ja, bitte, mit Brot. Und Tamm, noch einmal zur Sicherheit: Wer außer euch beiden weiß, dass ihr den Entwurf gefunden habt?
-> 응, 빵이랑 같이. 그리고 탐, 안전을 위해 다시 묻는데, 너희 둘 말고 초안을 찾은 걸 아는 사람은 누구야?
+**HANNA:** Wer außer euch beiden weiß eigentlich, dass ihr den Entwurf gefunden habt?
+> 근데 너희 둘 말고 초안을 찾은 걸 아는 사람이 누구야?
 
 **TAMM:** Niemand, nicht einmal mein Chef in Tallinn. Ich habe nur Frau Kalniņa informiert, mündlich, ohne Mail. Wenn jemand die Mailserver mitliest, soll er sich ruhig langweilen.
 > 아무도 몰라. 탈린의 내 상사도 몰라. 칼니냐 국장님께만 메일 없이 구두로 알렸어. 누가 메일 서버를 엿보고 있다면 실컷 지루해하라지.
 
-**TAMM:** Es ist ein Entwurf für eine Notfallwarnung an alle Mobiltelefone in den Grenzbezirken, per Cell Broadcast. Wir haben ihn auf einem Testserver gefunden, den jemand schlecht gesichert hat. Er soll am Freitag um 21 Uhr ausgelöst werden, also am Tag vor «Ostwind».
-> 국경 지역 모든 휴대전화로 보내는 긴급 경보 초안이야. 셀 브로드캐스트 방식이고. 누군가 보안을 허술하게 해 둔 테스트 서버에서 찾았어. 금요일 21시, 즉 «Ostwind» 전날에 발동되도록 되어 있어.
+**YUSUF:** Dann bestelle ich schnell für uns alle, damit wir nicht nur über Katastrophen reden. Eine Fischsuppe für dich, Hanna? Der Kellner hat gesagt, sie sei das Einzige, was nach zu Hause schmeckt.
+> 그럼 우리가 재난 얘기만 하지 않게 내가 얼른 다 같이 주문할게. 한나, 생선 수프 어때? 종업원이 집 맛이 나는 유일한 메뉴라고 했어.
 
-**HANNA:** Dann haben wir noch zwei Tage. Wir besprechen das morgen früh im Ministerium, in Ruhe, mit allen. Heute essen wir und schlafen.
-> 그럼 아직 이틀 남았네. 내일 아침 외무부에서 다 같이 차분히 논의하자. 오늘은 먹고 자자.
+**HANNA:** Ja, bitte, die Fischsuppe mit Brot. Dann haben wir noch zwei Tage. Wir besprechen das morgen früh im Ministerium, in Ruhe, mit allen. Heute essen wir und schlafen.
+> 응, 생선 수프에 빵 같이 줘. 그럼 아직 이틀 남았네. 내일 아침 외무부에서 다 같이 차분히 논의하자. 오늘은 먹고 자자.
 
 **YUSUF:** Und wenn du jetzt sagst, ich solle auch schlafen, widerspreche ich nicht. Ich habe mir in der Nacht zwölf Mal diese Zeitstempel angesehen und beim zwölften Mal hat mich die Zahl 3600 angeguckt wie ein Gespenst.
 > 그리고 나보고도 자라고 하면 반박 안 할게. 밤새 이 타임스탬프를 열두 번 봤는데 열두 번째에는 3600이라는 숫자가 유령처럼 나를 쳐다봤어.
@@ -315,12 +315,6 @@
 **KESSLER:** Das macht Sie mir sympathischer. Man misstraut Leuten, die in einer fremden Stadt mit amtlichem Lächeln auf dem Bahnsteig stehen. Gerhard, du siehst blass aus. Setz dich lieber auf die Bank, ich kümmere mich um die Taschen.
 > 그래서 더 호감이 가는군요. 낯선 도시 승강장에서 공식적인 미소를 짓고 서 있는 사람들은 믿기 어렵거든요. 게르하르트, 안색이 안 좋아. 벤치에 앉아, 가방은 내가 챙길게.
 
-**HANNA:** Wenn es Ihnen recht ist, bringe ich Sie und Herrn Seidel gleich zum Hotel. Ich habe zwei Zimmer im selben Stockwerk reservieren lassen, und morgen früh holt ein Fahrer Sie ab.
-> 괜찮으시면 두 분을 바로 호텔로 모시겠습니다. 같은 층에 방 두 개를 예약해 뒀고 내일 아침 기사가 모시러 갑니다.
-
-**KESSLER:** Ein Fahrer, wie vornehm. Früher hat man mich mit einem Trabant abgeholt, und der Fahrer hat gefragt, ob ich Zigaretten dabeihabe. Aber gut, ich nehme das Hotel an.
-> 기사라니 고급스럽네요. 예전에는 트라반트로 데리러 왔고 기사는 담배 있느냐고 물었죠. 그래도 좋습니다, 호텔을 받아들이겠어요.
-
 **SEIDEL:** Es geht schon, Wolfram. Ich habe nur seit gestern ein Druckgefühl in der Brust, das kommt vom Zug. Frau Becker, wir möchten gleich zum Hotel, ich brauche nur einen Moment, dann...
 > 괜찮아, 볼프람. 어제부터 가슴이 좀 답답한 느낌인데 열차 때문일 거야. 베커 씨, 바로 호텔로 가고 싶어요. 잠깐만 쉬면...
 
@@ -371,8 +365,8 @@
 **AUFNAHME:** Danke, das beschleunigt es. Der Patient wird jetzt untersucht. Sie können im Warteraum Platz nehmen. Der Arzt wird Sie rufen, sobald es etwas Neues gibt. Es kann eine Stunde dauern.
 > 감사합니다, 그러면 빨라집니다. 환자는 지금 검사 중입니다. 대기실에 앉아 계세요. 새 소식이 있으면 의사가 부를 거예요. 한 시간쯤 걸릴 수 있어요.
 
-**HANNA:** Ich bleibe so lange, wie Sie mich brauchen. Haben Sie schon etwas gegessen, Herr Kessler? Im Automaten dort drüben gibt es Tee und belegte Brote.
-> 필요하신 만큼 있겠습니다. 케슬러 씨, 뭐라도 드셨나요? 저쪽 자판기에 차와 샌드위치가 있어요.
+**HANNA:** Danke, wir warten dort. Ich bleibe so lange, wie Sie mich brauchen, Herr Kessler. Haben Sie schon etwas gegessen, Herr Kessler? Im Automaten dort drüben gibt es Tee und belegte Brote.
+> 감사합니다, 저쪽에서 기다릴게요. 케슬러 씨, 필요하신 만큼 있겠습니다. 뭐라도 드셨나요? 저쪽 자판기에 차와 샌드위치가 있어요.
 
 **KESSLER:** Ich esse nichts, wenn andere leiden, das habe ich in der Armee gelernt. Aber einen Tee nehme ich gern, mit Zucker, falls das Gerät so etwas wie Zucker kennt.
 > 다른 사람이 괴로울 때는 안 먹어요, 군에서 배운 거죠. 하지만 차는 기꺼이 마시겠어요. 기계가 설탕이란 걸 안다면 설탕을 넣어서요.

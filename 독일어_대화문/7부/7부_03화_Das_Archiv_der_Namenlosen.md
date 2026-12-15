@@ -41,8 +41,8 @@
 **JONAS:** Die Leiterin des «Archivs der Namenlosen». Ich kenne den Namen von Lucía, die sie zu ihren strengsten Gesprächspartnerinnen zählt. Sie nimmt keine Behörde so einfach auf.
 > «이름 없는 이들의 기록 보관소» 대표지. 루시아에게서 들어서 이름은 알아, 가장 까다로운 상대 중 하나로 꼽더라. 어떤 관청이든 쉽게 받아 주지 않아.
 
-**HANNA:** Dann dürfen wir nicht wie eine Behörde auftreten. Hier ist Ihr Tee, Frau Becker, und das Ei.
-> 그럼 관청처럼 굴면 안 되겠네. 여기 차 나왔습니다, 베커 씨, 그리고 달걀이요.
+**HANNA:** Dann dürfen wir nicht wie eine Behörde auftreten. Wir sollten uns ihr als Menschen vorstellen, die zuhören wollen.
+> 그럼 관청처럼 굴면 안 되겠네. 듣고 싶어 하는 사람들로서 자신을 소개해야 해.
 
 **WIRTIN:** Hier ist Ihr Tee, Frau Becker, und das Ei. Guten Appetit, und sagen Sie mir, falls Sie heute Abend später kommen. Ich schließe um elf ab.
 > 여기 차 나왔습니다, 베커 씨, 그리고 달걀이요. 맛있게 드세요, 오늘 저녁 늦게 오시면 알려 주세요. 저는 11시에 문을 잠가요.
@@ -327,7 +327,7 @@
 **MIRIAM:** Dann ist es ein halbes Versprechen.
 > 그럼 반쪽짜리 약속이네요.
 
-**HANNA:** Ein ehrliches halbes, das ich als ganzes erfüllen kann, besser als ein ganzes, das ich bricht. Ich schreibe zusätzlich, dass ich mich für die Veröffentlichung einsetze und dass ich es melde, wenn man sie verweigert.
+**HANNA:** Ein ehrliches halbes, das ich als ganzes erfüllen kann, besser als ein ganzes, das ich breche. Ich schreibe zusätzlich, dass ich mich für die Veröffentlichung einsetze und dass ich es melde, wenn man sie verweigert.
 > 지킬 수 있는 정직한 절반이, 깨질 전체보다 낫습니다. 추가로 공개를 위해 노력하겠다는 것, 그리고 거부되면 그 사실을 알리겠다는 것도 적겠어요.
 
 **MIRIAM:** Das ist mehr, als ein Minister mir in dreißig Jahren angeboten hat. Aber ich habe eine zweite Bedingung: Die Namen, die ich nicht kenne, dürfen nicht verschwinden. Auf meiner Liste gibt es eine Zeile, die ich bewusst leer gelassen habe, für den Namen, den noch niemand weiß.
@@ -377,17 +377,17 @@
 **MIRIAM:** Ich habe ihn nicht nur gesehen, Frau Becker, ich kenne ihn. Er heißt Anselm Rieger. Er lebt noch.
 > 이름만 본 게 아니라 알아요, 베커 씨. 안젤름 리거예요. 아직 살아 있어요.
 
-**HANNA:** Er lebt noch? Das heißt, er ist heute etwa über neunzig Jahre alt, wenn er damals schon im Dienst war.
-> 아직 살아 있다고요? 그럼 당시 이미 복무 중이었다면 지금은 아흔이 넘었겠네요.
+**HANNA:** Er lebt noch? Dann muss er sehr alt sein, wenn er schon damals im Dienst war.
+> 아직 살아 있다고요? 그렇다면 당시 이미 복무 중이었다면 아주 고령이겠네요.
 
-**MIRIAM:** Er ist jünger als Sie denken. Er war damals ein junger Kaplan, der die Post des Hilfswerks verteilte. Heute ist er etwa Mitte sechzig, und er ist Pfarrer einer deutschsprachigen Gemeinde in Asunción. Ich habe ihm vor zehn Jahren einen Brief geschrieben und nie eine Antwort bekommen.
-> 생각하시는 것보다 젊어요. 그때는 구호 단체의 우편을 나누던 젊은 보좌 신부였어요. 지금은 예순 중반쯤이고 아순시온의 독일어 교구 주임 신부예요. 10년 전에 편지를 썼는데 답을 받은 적이 없어요.
+**MIRIAM:** Er ist jünger, als Sie denken. Heute ist er Mitte sechzig und Pfarrer einer deutschsprachigen Gemeinde in Asunción. Ich habe ihm vor zehn Jahren einen Brief geschrieben und nie eine Antwort bekommen.
+> 생각하시는 것보다 젊어요. 지금은 예순 중반이고 아순시온의 독일어 교구 주임 신부예요. 10년 전에 편지를 썼는데 답을 받은 적이 없어요.
 
-**HANNA:** Mitte sechzig und Kaplan zur Zeit der Route. Das passt nicht ganz, es sei denn, der Name bezeichnet ein Amt und nicht eine Person, oder jemand hat seinen Vorgänger geerbt.
-> 예순 중반인데 그 경로가 있던 때에 보좌 신부였다니, 딱 맞지 않아요. 호칭이 사람이 아니라 직책을 가리키거나 누군가 전임자를 이어받은 게 아니라면요.
+**HANNA:** Mitte sechzig, das passt nicht zu einem Mann, der in den Fünfzigern Post für das Hilfswerk verteilt hat. Entweder bezeichnet der Name ein Amt und nicht eine Person, oder er hat die Rolle von einem Vorgänger geerbt.
+> 예순 중반이면 50년대에 구호 단체 우편을 나르던 사람과는 맞지 않아요. 이름이 사람이 아니라 직책을 가리키거나, 그가 전임자의 역할을 물려받았겠죠.
 
-**MIRIAM:** Gut beobachtet. Die Stelle, die Pater Anselm heißt, hat mehrere Inhaber gehabt. Der heutige Rieger war ein Schüler des früheren, und er hat die Unterlagen übernommen. Er weiß mehr, als er sagt, und er lebt.
-> 잘 보셨어요. 안젤름 신부라고 불리는 자리는 여러 사람이 맡았어요. 현재의 리거는 전임자의 제자였고 서류를 이어받았어요. 그는 말하는 것보다 많이 알고 있고, 살아 있어요.
+**MIRIAM:** Gut beobachtet. Der Name im Buch bezeichnet den damaligen Amtsinhaber, aber Rieger hat Amt und Unterlagen von ihm übernommen, als er sein Schüler war. Er weiß mehr, als er sagt, und er lebt.
+> 잘 보셨어요. 장부의 이름은 당시 직책 보유자를 가리키지만, 리거가 그의 제자였을 때 직책과 서류를 이어받았어요. 그는 말하는 것보다 많이 알고 있고, 살아 있어요.
 
 **HANNA:** Dann ist der nächste Schritt klar, nicht wahr? Ich muss nach Asunción.
 > 그럼 다음 단계가 분명하네요, 그렇죠? 아순시온에 가야겠어요.

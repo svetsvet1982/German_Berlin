@@ -4,7 +4,7 @@
 - 무대: 베를린 — 슈타지 문서 보관소 입구·열람실·구내식당, 한나의 차 안, 판코브의 꽃 가판대와 Renate 집 앞 계단
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: IM 등록부 해독 (정보원 등록 체계 읽기: 등록 번호·부서 식별 번호·가명·분류·연도·문서 구조)
-- 일상 대화 장면: Szene 1 (열람실 접수 절차와 사물함), Szene 5 (구내식당 수프 주문), Szene 7 (꽃 가판대에서 튤립 사기), Szene 8 (어머니 집 앞 초인종과 인사)
+- 일상 대화 장면: Szene 1 (열람실 접수 절차와 사물함), Szene 6 (구내식당 수프 주문), Szene 8 (꽃 가판대에서 튤립 사기), Szene 9 (어머니 집 앞 초인종과 인사)
 - 이전 화 요약: 14화에서 Tobias는 쾨페니크의 안전가옥으로 옮겨졌다. 그는 승인자 칸이 빈 «Sondervermerk» 지시서에 따라 열람 기록을 지웠다고 진술했다. Konrad가 안전가옥을 찾아 격려했고, 회색 차는 드레스덴의 Linde Consulting으로 이어졌다. Ines가 중앙 서고에서 IM 카드 한 장을 찾았지만 번호를 전화로 말하길 거부했다.
 - 다음 화 후크: 2부 «Die Sieben» — 어머니의 이름이 걸린 사건을 한나가 맡을 수 있는가를 두고 팀을 새로 짜야 한다.
 
@@ -200,7 +200,42 @@
 **KONRAD:** Das ist der Vorteil, wenn man alt ist: Man hat gelernt, wann man schweigt. Pass auf dich auf, Hanna. Ich bin erreichbar.
 > 나이 든 사람의 장점이지. 언제 입 다물어야 하는지 배웠으니까. 몸조심해, 한나. 언제든 연락돼.
 
-## Szene 5 — Kantine · 보관소 구내식당, 낮 2시
+## Szene 5 — Büro der Archivleitung · 보관소 관리실, 낮 1시 55분
+
+**INES:** Bevor wir irgendetwas anderes tun, müssen wir die Karte sichern. Frau Dreyer, die Leiterin, hat mir ihr Büro für zehn Minuten überlassen, weil dort ein Tresor steht.
+> 다른 걸 하기 전에 카드를 보관해야 해. 관리자 Dreyer 씨가 금고가 있는 자기 사무실을 10분간 내줬어.
+
+**YUSUF:** Dann machen wir es so, wie Judith es uns beigebracht hat. Umschlag, Siegel, Protokoll, und jeder trägt seine Uhrzeit ein.
+> 그럼 Judith가 가르쳐 준 대로 하자. 봉투, 봉인, 조서, 그리고 각자 시각을 기재하는 거야.
+
+**HANNA:** Ich unterschreibe nichts. Ich bin befangen, und ich will nicht, dass ein Verteidiger später sagt, die Tochter habe die Karte angefasst.
+> 나는 아무것도 서명하지 않을 거야. 나는 이해 충돌 상태고, 나중에 변호인이 딸이 카드를 만졌다고 말하게 하고 싶지 않아.
+
+**INES:** Das ist klug und tut trotzdem weh. Dann unterschreiben Yusuf und ich. Yusuf, hier ist die Siegelnummer, null-null-neun-drei, die nächste nach Judiths letzter.
+> 현명한 판단인데 마음이 아프네. 그럼 Yusuf와 내가 서명할게. Yusuf, 봉인 번호는 0093이야. Judith의 마지막 번호 다음 거야.
+
+**YUSUF:** Null-null-neun-drei, notiert. Karte in Folie, Folie in Umschlag, Umschlag zugeklebt, Siegel auf die Kante, und ich fotografiere es mit Datum. Dreizehn Uhr siebenundfünfzig.
+> 0093, 기록했어. 카드는 필름에, 필름은 봉투에, 봉투를 붙이고 접합부에 봉인한 뒤 날짜와 함께 사진을 찍을게. 13시 57분.
+
+**INES:** Und ich vermerke im Zugriffsprotokoll, wer die Karte zuletzt berührt hat. Ich selbst, mit Handschuhen, um dreizehn Uhr fünfzig. Das ist der Satz, den ich nie wieder vergessen will.
+> 그리고 열람 기록부에 카드를 마지막으로 만진 사람을 기재해. 나 자신이고, 장갑을 끼고 13시 50분이야. 다시는 잊고 싶지 않은 문장이야.
+
+**HANNA:** Ich will wissen, wer die Karte in die falsche Kartei gesteckt hat. Das kann kein Zufall gewesen sein, jemand wollte sie verstecken und nicht zerstören.
+> 누가 카드를 엉뚱한 목록에 꽂았는지 알고 싶어. 우연일 리 없어. 누군가 없애려던 게 아니라 숨기려고 했어.
+
+**INES:** Genau das denke ich auch. Wer etwas vernichten will, wirft es weg. Wer es aufbewahren will, versteckt es, und das ist eine ganz andere Absicht.
+> 나도 그렇게 생각해. 없애려는 사람은 버려. 보관하려는 사람은 숨기고, 그건 완전히 다른 의도야.
+
+**YUSUF:** Das heißt: Jemand hat nicht gelöscht, sondern geparkt. Die Karte sollte später wieder auftauchen können.
+> 그러니까 누군가 지운 게 아니라 주차해 둔 거야. 나중에 다시 나타나게 하려고.
+
+**HANNA:** Ein Werkzeug, das man in der Schublade aufhebt, bis man es braucht. Das erklärt „ruhend" in der Zahlenliste. Ich weiß noch nicht, wofür es gedacht war, aber ich weiß, dass es gedacht war.
+> 필요할 때까지 서랍에 넣어 둔 도구네. 숫자 명부의 "휴면"이 설명돼. 무엇을 위한 건지는 아직 모르지만 목적이 있었다는 건 알아.
+
+**INES:** Dann übergebe ich den Umschlag morgen früh an Judith, mit einem Übergabeprotokoll, und der Tresor bleibt bis dahin zu. Den Schlüssel trage ich um den Hals.
+> 그럼 내일 아침 Judith에게 인계 조서와 함께 봉투를 넘길게. 그때까지 금고는 잠가 둬. 열쇠는 내 목에 걸고 있을게.
+
+## Szene 6 — Kantine · 보관소 구내식당, 낮 2시
 
 **INES:** So, jetzt wird gegessen. Ich habe mit Yusuf gewettet, dass du die Suppe isst, wenn ich sie dir selbst bestelle.
 > 자, 이제 먹자. Yusuf랑 내기했어, 내가 직접 주문해 주면 네가 수프를 먹을 거라고.
@@ -232,6 +267,12 @@
 **INES:** Das ist ein Schutzmechanismus. Ich habe das bei vielen Angehörigen gesehen, die hier ihre eigene Akte gelesen haben. Erst wird sortiert, dann kommt die Wut, und manchmal kommt sie erst nach Monaten.
 > 보호 기제야. 여기서 자기 문서를 읽은 많은 가족에게서 봤어. 먼저 분류하고, 그다음에 분노가 오고, 때로는 몇 달 뒤에야 와.
 
+**HANNA:** Und was rätst du mir? Du siehst täglich Menschen, die so etwas zum ersten Mal lesen.
+> 그럼 나한테 뭘 권하겠어? 매일 이런 걸 처음 읽는 사람들을 보잖아.
+
+**INES:** Ich rate dir, nichts allein zu entscheiden. Sprich zuerst mit deiner Mutter, dann mit Konrad, dann mit Judith. Und iss etwas, bevor du fährst, damit dein Kopf nicht aus Zucker und Nerven besteht.
+> 혼자 아무것도 결정하지 말라고 권해. 먼저 어머니와, 그다음 Konrad, 그다음 Judith와 이야기해. 그리고 운전하기 전에 뭐라도 먹어서 머리가 설탕과 신경으로만 차 있지 않게 해.
+
 **HANNA:** Hast du das bei dir auch gesehen? Du hast mir nie erzählt, warum du Archivarin geworden bist.
 > 너도 그랬어? 네가 왜 아키비스트가 됐는지는 한 번도 말해 준 적 없잖아.
 
@@ -241,7 +282,7 @@
 **HANNA:** Dann sind wir uns ähnlicher, als ich dachte. Ich esse die Suppe, damit Yusuf seine Wette gewinnt.
 > 그럼 생각보다 우린 비슷하네. Yusuf가 내기에서 이기도록 수프를 먹을게.
 
-## Szene 6 — Hannas Wagen · 한나의 차 안, 오후 4시
+## Szene 7 — Hannas Wagen · 한나의 차 안, 오후 4시
 
 **YUSUF:** Ich muss dich noch einmal anrufen, entschuldige. Du sitzt im Auto? Ich höre das Blinkergeräusch.
 > 미안, 한 번 더 전화해야 해. 차 안이야? 방향 지시등 소리가 들려.
@@ -285,7 +326,7 @@
 **HANNA:** Wenn man später für seinen Beruf lernt, Spuren zu behalten, merkt man, dass man sie schon immer gesammelt hat. Die Ampel ist grün. Ich melde mich mit einer Silbe.
 > 나중에 일 때문에 흔적을 기억하는 법을 배우다 보면 원래부터 모으고 있었다는 걸 깨닫게 돼. 신호 바뀌었어. 한 음절로 연락할게.
 
-## Szene 7 — Blumenstand in Pankow · 판코브 꽃 가판대, 오후 5시 15분
+## Szene 8 — Blumenstand in Pankow · 판코브 꽃 가판대, 오후 5시 15분
 
 **BLUMENFRAU:** Guten Tag! Kann ich Ihnen helfen? Die Tulpen sind heute ganz frisch, aus Holland, gestern Abend gekommen.
 > 안녕하세요! 도와 드릴까요? 오늘 튤립이 아주 싱싱해요. 어제 저녁 네덜란드에서 왔어요.
@@ -308,7 +349,7 @@
 **BLUMENFRAU:** Sieben Euro fünfzig. Bitte sehr, und grüßen Sie Ihre Mutter. Wer Tulpen mitbringt, dem wird selten etwas übel genommen.
 > 7유로 50센트예요. 여기 있어요, 어머님께 안부 전해 주세요. 튤립을 가져가는 사람한테는 좀처럼 나쁜 감정을 갖지 않아요.
 
-## Szene 8 — Vor Renates Haus in Pankow · 판코브, Renate 집 앞 계단, 오후 5시 40분
+## Szene 9 — Vor Renates Haus in Pankow · 판코브, Renate 집 앞 계단, 오후 5시 40분
 
 **HANNA:** Hallo, Mama, ich bin es. Ich habe Tulpen mitgebracht. Machst du bitte auf?
 > 엄마, 나야. 튤립을 가져왔어. 문 열어 줄래?
@@ -357,6 +398,24 @@
 
 **RENATE:** Ich wollte nicht, dass du diese Last trägst. Ich dachte, wenn ich schweige, bleibt sie bei mir.
 > 네가 그 짐을 지는 게 싫었어. 내가 침묵하면 그 짐은 내게만 남을 거라고 생각했어.
+
+**HANNA:** Aber es ist nicht nur deine Last, Mama. Es ist meine Geschichte, und ich habe sie in einer Kartei gefunden, bevor ich sie von dir gehört habe. Verstehst du, wie das für mich ist?
+> 하지만 엄마만의 짐이 아니야. 내 이야기이기도 해. 엄마한테서 듣기 전에 카드 목록에서 먼저 발견했어. 그게 내게 어떤 건지 이해돼?
+
+**RENATE:** Ich verstehe es, und ich schäme mich dafür. Ich war einundzwanzig, Hanna. Man hat mich in ein Zimmer gesetzt und gesagt, es gehe um die Zukunft meines Studiums und um die meines Bruders.
+> 이해하고, 그래서 부끄러워. 나는 스물한 살이었어, 한나. 사람들이 나를 방에 앉혀 놓고 내 학업과 오빠의 앞날이 걸린 일이라고 했어.
+
+**HANNA:** Hast du jemanden verraten, Mama? Hast du über Papa berichtet?
+> 누구를 배신했어, 엄마? 아빠에 대해 보고했어?
+
+**RENATE:** Das möchte ich dir nicht zwischen Tür und Angel erzählen, und ich möchte es nicht, bevor ich selbst die Akte gesehen habe. Ich weiß nicht mehr genau, was ich damals unterschrieben habe.
+> 문가에서 대충 말하고 싶지 않아. 내가 직접 문서를 보기 전에는 말하고 싶지 않고. 그때 내가 정확히 무엇에 서명했는지 이제 기억이 정확하지 않아.
+
+**HANNA:** Die Akte ist weg, Mama. Genau darum geht es. Jemand hat sie aus dem Archiv genommen, und jemand benutzt deine Nummer noch heute.
+> 문서는 없어졌어, 엄마. 바로 그 점이 문제야. 누군가 보관소에서 빼 갔고, 누군가 지금도 엄마의 번호를 쓰고 있어.
+
+**RENATE:** Dann bin ich nicht mehr die Einzige, die davon weiß. Das ist beinahe eine Erleichterung und ein Albtraum zugleich.
+> 그럼 나만 아는 게 아니구나. 안도감과 악몽이 동시에 오는 것 같아.
 
 **HANNA:** Dann ist es also wahr. Du bist die Frau auf der Karte, und vier-vier-sieben-eins schrägstrich acht-und-sechzig war deine Registriernummer.
 > 그럼 사실이구나. 엄마가 카드의 그 사람이고, 4471/68은 엄마의 등록 번호였어.

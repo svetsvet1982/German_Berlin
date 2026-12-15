@@ -305,6 +305,33 @@
 **GISELA:** Ja. Und niemand hat die beiden zusammengebracht, weder damals noch später. Dass Sie das heute tun, Frau Keller, ist das Einzige, das mich heute versöhnt.
 > 네. 그리고 아무도 둘을 이어 붙이지 않았어요, 그때도 이후에도요. 켈러 씨가 오늘 그렇게 하시는 게 오늘 저를 위로하는 유일한 일이에요.
 
+**TOMAS:** Frau Hartl, darf ich Sie etwas fragen, das nicht zum Protokoll gehört? Mein Großvater kam in dieser Zeit nach Paraguay, mit einem Koffer voller Stempel und ohne Namen. Kann es sein, dass er auch bei Ihnen vorbeigekommen ist?
+> 하르틀 부인, 조서와 상관없는 걸 여쭤봐도 될까요? 우리 할아버지가 그 무렵 도장이 가득한 가방 하나와 이름도 없이 파라과이에 오셨어요. 혹시 이 집에도 들르셨을 수 있을까요?
+
+**GISELA:** Das kann ich dir nicht sagen, mein Junge. Ich habe viele Gesichter gesehen und kaum einen Namen gehört. Was hat dein Großvater getan, als er hier ankam?
+> 그건 말해 줄 수 없구나, 얘야. 얼굴은 많이 봤는데 이름은 거의 듣지 못했어. 네 할아버지는 여기 와서 무슨 일을 하셨니?
+
+**TOMAS:** Er hat Ziegel gebrannt und nie über früher gesprochen. Meine Großmutter sagte, er habe nachts oft geschrien, aber morgens habe er nie etwas gewusst.
+> 벽돌을 구우셨고 예전 이야기는 한 번도 안 하셨어요. 할머니 말로는 밤마다 자주 소리를 지르셨는데 아침에는 아무것도 기억하지 못하셨대요.
+
+**GISELA:** Dann war er vielleicht einer von denen, die nicht wegliefen, sondern ankamen. Ich meine nicht die mit dem Karren. Es gab auch Menschen, die nur Ruhe suchten, und wir haben sie damals alle in einen Topf geworfen.
+> 그럼 도망치기보다 도착한 쪽이었을지도 몰라. 수레 끈 사람들 말고. 그저 평온을 찾던 사람들도 있었는데, 그때는 우리가 모두를 한 통에 쓸어 담았지.
+
+**HANNA:** Das ist ein wichtiger Gedanke, Frau Hartl. Genau deshalb brauchen wir Papiere, die Namen nennen, und nicht nur Geschichten, die Gruppen beschreiben. Sonst trifft der Verdacht auch Menschen, die nichts getan haben.
+> 중요한 생각입니다, 하르틀 부인. 그래서 집단을 묘사하는 이야기만이 아니라 이름을 밝히는 서류가 필요해요. 그렇지 않으면 아무 짓도 하지 않은 사람들에게도 의심이 미칩니다.
+
+**TOMAS:** Dann ist es gut, dass du so genau fragst, Johanna. Mein Großvater würde dich mögen, auch wenn er kein Wort zugeben würde.
+> 그러면 네가 이렇게 꼼꼼하게 묻는 게 다행이야, 요한나. 우리 할아버지는 한마디도 인정하지 않겠지만 너를 좋아하셨을 거야.
+
+**GISELA:** Er hätte vermutlich Chipa mitgebracht und geschwiegen. So waren sie alle, die Männer von damals, höflich und stumm.
+> 아마 치파를 들고 와서 입을 다무셨을 거야. 그때 남자들이 다 그랬어, 예의 바르고 말이 없었지.
+
+**HANNA:** Dann ist Ihre Stimme heute etwas Seltenes, Frau Hartl, weil Sie das Schweigen unterbrechen. Ich möchte Ihnen dafür danken.
+> 그러면 부인의 목소리가 오늘 드문 것이 되네요, 하르틀 부인. 침묵을 깨 주시니까요. 그 점에 감사드립니다.
+
+**GISELA:** Ach, Kind, schweigen kann man nur, solange man jemanden hat, der einem zuhört. Heute habe ich ihn zum ersten Mal.
+> 아이고, 얘야, 침묵은 들어 주는 사람이 있는 동안에만 깰 수 있어. 오늘 처음으로 그런 사람이 생겼구나.
+
 **HANNA:** Danke, Frau Hartl. Ich möchte noch etwas ausprobieren, wenn Sie nicht zu müde sind: Stellen Sie sich vor, Sie sehen den Abend mit den Augen Ihres Vaters.
 > 감사합니다, 하르틀 부인. 너무 피곤하지 않으시다면 하나 더 해 보고 싶어요. 아버지의 눈으로 그날 저녁을 본다고 상상해 보세요.
 

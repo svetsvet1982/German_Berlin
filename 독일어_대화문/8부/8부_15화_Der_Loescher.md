@@ -244,12 +244,6 @@
 **JUDITH:** Vermerkt, vierzehn Uhr zweiundzwanzig. Die Frage nach dem Ziel der Löschungen blieb unbeantwortet, Herr Kellner berief sich auf eine Vorgabe.
 > 기재했습니다, 14시 22분. 삭제 목적에 대한 질문은 답이 없었고 켈너 씨는 지침을 내세웠습니다.
 
-**HANNA:** Und das sind nur die Namen von einer einzigen Seite. Es gibt einundvierzig weitere Zeilen, die wir in dieser Woche rekonstruiert haben, und jede hat denselben Weg genommen: Antrag, Prüfung, Freigabe, Ausführung.
-> 이건 한 쪽의 이름일 뿐입니다. 이번 주에 복원한 줄이 41개 더 있고, 모두 같은 경로를 밟았습니다. 신청, 검토, 승인, 실행.
-
-**WRONSKA:** Ich würde dazu gern etwas sagen, auch wenn es nicht mein Gespräch ist. Wer eine Liste von Namen löscht, tut den Toten etwas an, aber vor allem den Lebenden, denn sie erben die Lücke.
-> 제 대화는 아니지만 한마디 하고 싶습니다. 이름 목록을 지우는 사람은 죽은 이들에게도 해를 입히지만, 무엇보다 산 사람들에게 그렇게 합니다. 그들이 공백을 물려받기 때문이에요.
-
 ## Szene 6 — Die Namen werden vorgelesen · 이름을 읽는 시간
 
 **HANNA:** Herr Kellner, ich möchte Ihnen jetzt die Namen vorlesen, die wir aus dem Wiederherstellungsprotokoll und den Kopien rekonstruiert haben. Sie müssen nichts dazu sagen. Ich möchte nur, dass Sie sie hören, bevor Sie mir noch einmal sagen, es habe sich um Zeilen gehandelt.
@@ -269,6 +263,12 @@
 
 **HANNA:** Und schließlich Petras Vaitkus, geboren 1904, Schmied, Ulmenallee sieben. Ona Vaitkienė, geboren 1908. Jonas Vaitkus, geboren 1932. Ihr Urenkel Andrius hat mir gesagt, er habe diese Namen ein Leben lang gehört, aber nie in einem amtlichen Dokument gesehen.
 > 마지막으로 페트라스 바이트쿠스, 1904년생, 대장장이, 느릅나무 가로수길 7번지. 오나 바이트키에네, 1908년생. 요나스 바이트쿠스, 1932년생. 증손자 안드리우스가 평생 이 이름들을 들었지만 공식 문서에서 본 적은 없다고 했습니다.
+
+**HANNA:** Und das sind nur die Namen von einer einzigen Seite. Es gibt einundvierzig weitere Zeilen, die wir in dieser Woche rekonstruiert haben, und jede hat denselben Weg genommen: Antrag, Prüfung, Freigabe, Ausführung.
+> 이건 한 쪽의 이름일 뿐입니다. 이번 주에 복원한 줄이 41개 더 있고, 모두 같은 경로를 밟았습니다. 신청, 검토, 승인, 실행.
+
+**WRONSKA:** Ich würde dazu gern etwas sagen, auch wenn es nicht mein Gespräch ist. Wer eine Liste von Namen löscht, tut den Toten etwas an, aber vor allem den Lebenden, denn sie erben die Lücke.
+> 제 대화는 아니지만 한마디 하고 싶습니다. 이름 목록을 지우는 사람은 죽은 이들에게도 해를 입히지만, 무엇보다 산 사람들에게 그렇게 합니다. 그들이 공백을 물려받기 때문이에요.
 
 **KELLNER:** Ich verstehe, was Sie damit erreichen wollen.
 > 무엇을 이루려 하시는지 이해합니다.
@@ -341,12 +341,6 @@
 **JUDITH:** Gespräch beendet, vierzehn Uhr einundfünfzig. Die Aufzeichnung wird gesichert, und ich lasse sie von allen Anwesenden gegenzeichnen.
 > 대화 종료, 14시 51분. 녹취는 보전되며 참석자 모두에게 부서를 받겠습니다.
 
-**SCHALTER:** Möchten Sie einen Fensterplatz oder einen Gangplatz? Es sind noch beide frei, und ich kann Ihnen für den Karton einen Platz mit etwas mehr Beinfreiheit geben.
-> 창가 좌석과 통로 좌석 중 어느 쪽을 원하세요? 둘 다 비어 있고, 상자 때문에 다리 공간이 조금 더 넓은 자리를 드릴 수 있습니다.
-
-**WRONSKA:** Gangplatz bitte, dann kann ich den Karton unter den Vordersitz schieben und habe ihn immer im Blick. Das ist keine Marotte einer Historikerin, sondern eine Berufskrankheit.
-> 통로 쪽으로 주세요. 그러면 상자를 앞좌석 아래로 밀어 넣어 늘 지켜볼 수 있어요. 역사가의 별난 습관이 아니라 직업병입니다.
-
 ## Szene 8 — Flughafen Riga, Check-in · 리가 공항 체크인 카운터, 저녁
 
 **SCHALTER:** Guten Abend. Wohin geht die Reise, und haben Sie Gepäck aufzugeben? Bitte stellen Sie den Koffer auf das Band und legen Sie den Pass bereit.
@@ -369,6 +363,12 @@
 
 **WRONSKA:** Das ist freundlich, danke. Entschuldigung, ich bezahle gern für den Koffer mit einundzwanzig Kilo, aber nicht für sieben Kilo Papier. Dann stimmt es?
 > 친절하세요, 감사합니다. 저기요, 21킬로 가방은 기꺼이 지불하겠지만 7킬로의 종이 값은 내지 않겠어요. 그럼 맞나요?
+
+**SCHALTER:** Möchten Sie einen Fensterplatz oder einen Gangplatz? Es sind noch beide frei, und ich kann Ihnen für den Karton einen Platz mit etwas mehr Beinfreiheit geben.
+> 창가 좌석과 통로 좌석 중 어느 쪽을 원하세요? 둘 다 비어 있고, 상자 때문에 다리 공간이 조금 더 넓은 자리를 드릴 수 있습니다.
+
+**WRONSKA:** Gangplatz bitte, dann kann ich den Karton unter den Vordersitz schieben und habe ihn immer im Blick. Das ist keine Marotte einer Historikerin, sondern eine Berufskrankheit.
+> 통로 쪽으로 주세요. 그러면 상자를 앞좌석 아래로 밀어 넣어 늘 지켜볼 수 있어요. 역사가의 별난 습관이 아니라 직업병입니다.
 
 **SCHALTER:** Jetzt passt es. Der Koffer geht durch, der Karton wiegt acht Kilo und ist als Handgepäck zulässig. Hier ist Ihre Bordkarte, Gate vier, Boarding beginnt in fünfundvierzig Minuten.
 > 이제 맞습니다. 가방은 수속되고, 상자는 8킬로이므로 기내 수하물로 허용됩니다. 여기 탑승권이고 4번 게이트에서 45분 후 탑승이 시작됩니다.
