@@ -147,7 +147,7 @@
 **SOMMER:** Nur meinem Stellvertreter, Herrn Albrecht. Er hat die Anfrage zuerst gelesen und fand sie «zumindest diskutabel». Das hat mich ehrlich gesagt irritiert.
 > 부관장 알브레히트 씨에게만요. 그가 문의를 처음 읽고 «적어도 논의해 볼 만하다»고 했어요. 솔직히 그 말이 거슬렸어요.
 
-**HANNA:** Das muss nichts bedeuten, manche Leute halten Diskussion für ein Wert an sich. Bitten Sie ihn trotzdem, das Thema vorerst nicht nach außen zu tragen.
+**HANNA:** Das muss nichts bedeuten, manche Leute halten Diskussion für einen Wert an sich. Bitten Sie ihn trotzdem, das Thema vorerst nicht nach außen zu tragen.
 > 별 의미 없을 수도 있어요. 토론 자체를 가치로 여기는 사람도 있으니까요. 그래도 당분간 이 일을 밖으로 이야기하지 말아 달라고 부탁하세요.
 
 **SOMMER:** Das mache ich noch heute, und zwar mündlich, nicht per Mail. Ich habe aus Ihrer Fragerei gelernt, dass Papier ein Gedächtnis hat.
@@ -187,6 +187,18 @@
 
 **CLARA:** Das reicht mir fürs Erste. Und sagen Sie ruhig du zu mir, ich werde sonst das Gefühl nicht los, dass ich verhört werde.
 > 일단은 그거면 돼요. 그리고 편하게 말 놓으세요. 안 그러면 취조당하는 기분이 가시질 않아요.
+
+**CLARA:** Eine Frage noch, bevor Yusuf auftaucht: Ist es eigentlich wahr, dass ihr beim Auslandsdienst nicht gegen Inländer ermitteln dürft? Ich werde bei dem Thema nie richtig schlau.
+> 유수프가 오기 전에 하나만. 해외 정보기관이 자국민을 상대로 수사할 수 없다는 게 사실이야? 이 주제는 늘 헷갈려.
+
+**HANNA:** Wir ermitteln nicht, wir werten aus und beraten. Für Ermittlungen gegen Inländer sind Polizei, Staatsanwaltschaft und der Verfassungsschutz zuständig. Genau deshalb bin ich hier offiziell nur Beraterin.
+> 우리는 수사하지 않고 분석하고 자문해. 자국민 수사는 경찰, 검찰, 헌법보호청 소관이야. 그래서 나도 여기선 공식적으로 자문역일 뿐이야.
+
+**CLARA:** Das ist ein ziemlich dünner Zaun, finde ich, aber ich verstehe, warum er existiert.
+> 꽤 얇은 울타리 같지만 왜 존재하는지는 이해해.
+
+**HANNA:** Er ist gerade so dick, dass er jede Aktion überprüfbar macht. Dünn ist er nur, wenn man ihn ungeduldig ansieht.
+> 모든 행동을 검증할 수 있을 만큼은 두꺼워. 성급하게 쳐다볼 때만 얇아 보여.
 
 **HANNA:** Gern, dann bin ich Hanna. Klara mit K oder mit C?
 > 좋아요, 그럼 난 한나야. 클라라는 K야, C야?
@@ -240,6 +252,24 @@
 
 **YUSUF:** Mache ich. Morgen früh vergleiche ich außerdem die Hintergrundebene mit dem Original aus Sommers Archiv. Wenn der Waggon pixelgenau übereinstimmt, haben wir den Beweis, woher sie das Bild gestohlen haben.
 > 그럴게. 그리고 내일 아침엔 배경 레이어를 좀머 박사 기록 보관소의 원본과 비교할 거야. 화차가 픽셀 단위로 일치하면 그들이 어디서 그림을 훔쳤는지 증거가 돼.
+
+**HANNA:** Wie gehst du mit den Dateien um, damit niemand später sagen kann, wir hätten sie verändert?
+> 나중에 우리가 파일을 바꿨다고 아무도 말하지 못하게 파일은 어떻게 다룰 거야?
+
+**YUSUF:** Ich arbeite ausschließlich mit Kopien, die Originale bleiben schreibgeschützt in einem versiegelten Container. Jeder Arbeitsschritt wird mit Uhrzeit und Werkzeug protokolliert, damit ein anderer Sachverständiger alles wiederholen kann.
+> 복사본으로만 작업하고, 원본은 봉인된 컨테이너에 쓰기 금지 상태로 둬. 모든 작업 단계를 시각과 도구까지 기록해서 다른 감정인이 전부 재현할 수 있게 하고.
+
+**HANNA:** Reproduzierbarkeit, das Zauberwort jeder Beweisführung. Dann kann auch ein misstrauischer Verteidiger nichts dagegen sagen.
+> 재현 가능성, 모든 증명의 마법 같은 단어지. 그럼 의심 많은 변호인도 뭐라 할 수 없겠네.
+
+**YUSUF:** Ein Verteidiger findet immer etwas, aber dann fehlt ihm wenigstens die Munition. Willst du übrigens das Hotelfrühstück zu zweit nehmen oder soll ich dir wieder alles wegessen?
+> 변호인은 늘 뭔가 찾아내지만, 적어도 탄약은 모자라겠지. 그건 그렇고 호텔 조식은 같이 할래, 아니면 또 네 몫까지 내가 먹어치울까?
+
+**HANNA:** Wir gehen um sieben, und du lässt mir die Brötchen. Jetzt sieh dir bitte erst noch das dritte Bild an, ich will wissen, ob da dasselbe Muster auftaucht.
+> 7시에 가고 빵은 내 몫을 남겨 둬. 지금은 세 번째 사진부터 봐 줘, 같은 패턴이 나오는지 알고 싶어.
+
+**YUSUF:** Das dritte Bild zeigt den Bahnsteig mit einer Menschenschlange. Hier sind sogar die Schatten richtig, aber die Gesichter wiederholen sich: Der Mann mit Hut taucht dreimal auf, leicht gedreht. Das ist ein klassischer Klonfehler.
+> 세 번째는 사람들이 줄 서 있는 승강장이야. 여긴 그림자는 맞는데 얼굴이 반복돼. 모자 쓴 남자가 약간씩 돌려진 채로 세 번 나와. 전형적인 복제 오류야.
 
 ## Szene 7 — Gaststätte in der Altstadt · 구시가지 식당, 저녁
 
@@ -399,6 +429,12 @@
 **YUSUF:** Ich habe den Bericht noch im Zug fertig, dann schicke ich ihn dir verschlüsselt zu. Die Beweisdateien bleiben auf der Festplatte, die ich nicht aus den Augen lasse.
 > 열차 안에서 보고서를 끝내고 암호화해서 보낼게. 증거 파일은 눈을 떼지 않을 외장 하드에 두고.
 
+**HANNA:** Hast du übrigens daran gedacht, dass der Zug heute Abend wegen der Bauarbeiten bei Weimar Verspätung haben könnte?
+> 그런데 오늘 저녁 열차가 바이마르 부근 공사 때문에 연착할 수 있다는 건 생각했어?
+
+**YUSUF:** Habe ich, die App zeigt zwölf Minuten Verspätung. Ich nehme es sportlich und trinke im Bordbistro einen schlechten Kaffee.
+> 했어, 앱에는 12분 지연이라고 나와. 가볍게 받아들이고 열차 식당칸에서 별로인 커피나 마실게.
+
 **HANNA:** Und die Übergabe an die Asservatenstelle?
 > 증거물 보관소 인계는?
 
@@ -414,8 +450,11 @@
 **HANNA:** Das hat Clara auch von sich gesagt, ihr habt offenbar alle denselben Speiseplan. Gute Fahrt, Yusuf.
 > 클라라도 자기가 그렇다고 하던데, 다들 식단이 똑같은 모양이네. 잘 가, 유수프.
 
-**YUSUF:** Danke, bis morgen. Und Hanna, pass mit diesem Harmsen auf. Ein Mann, der sich hinter Stiftungen, Instituten und Kanzleien versteckt, hat meistens mehr als einen Briefkasten.
-> 고마워, 내일 보자. 그리고 한나, 그 하름젠 조심해. 재단, 연구소, 법률 사무소 뒤에 숨는 사람은 대개 우편함이 하나로 끝나지 않아.
+**HANNA:** Schick mir bitte auch eine kurze Fassung für Konrad, drei Sätze, ohne Fachbegriffe. Er soll heute Abend wissen, dass der Verein eine Fälschung verbreiten wollte.
+> 콘라트에게 줄 짧은 버전도 보내 줘. 세 문장, 전문 용어 없이. 협회가 위조물을 유포하려 했다는 걸 오늘 저녁에 알아야 하니까.
+
+**YUSUF:** Drei Sätze, kein Fachchinesisch, nur Fakten. Ich schreibe sie so, dass sogar die Pressestelle sie versteht. Danke, bis morgen. Und Hanna, pass mit diesem Harmsen auf. Ein Mann, der sich hinter Stiftungen, Instituten und Kanzleien versteckt, hat meistens mehr als einen Briefkasten.
+> 세 문장, 전문 용어 없이 사실만. 홍보실도 이해할 수 있게 쓸게. 고마워, 내일 보자. 그리고 한나, 그 하름젠 조심해. 재단, 연구소, 법률 사무소 뒤에 숨는 사람은 대개 우편함이 하나로 끝나지 않아.
 
 ## Schlüsselausdrücke (핵심 표현)
 

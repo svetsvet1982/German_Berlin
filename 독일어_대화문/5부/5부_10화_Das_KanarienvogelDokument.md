@@ -13,6 +13,7 @@
 - **KONRAD** — BND 분석부장. 카나리아 트랩을 제안하는 멘토.
 - **YUSUF** — BND 데이터 분석가. 문서 변형 버전을 만들고 문구를 대조한다.
 - **PAUL** — 연방헌법보호청(BfV) 방첩 담당. 자기 팀도 대상이 되는 데 살짝 불쾌해하지만 협조한다.
+- **SABINE** — AZL 드레스덴 사무소 회계 담당. 전화로 불안과 새 단서를 전한다.
 - **JUDITH** — 연방검찰 소속 법률가. 이 방식의 법적 한계와 증거 가치를 따진다.
 
 ## Szene 1 — Besprechungsraum, BND-Zentrale · 월요일 아침, 베를린 BND 본부 회의실
@@ -335,6 +336,94 @@
 
 **KONRAD:** Nach dreißig Jahren in diesem Gewerbe überrascht mich wenig. Aber ich bin trotzdem ernüchtert. Ein Satz, den wir selbst für einen Test erfunden haben, steht jetzt in einer Pressekonferenz.
 > 이 바닥에서 30년을 지내면 놀랄 일이 적어. 그래도 환멸은 느껴. 우리가 테스트용으로 직접 만든 문장이 지금 기자회견에 나오고 있으니까.
+
+## Szene 10 — Telefonat, Hannas Wohnung · abends, 한나 집에서 사비네와 통화
+
+**SABINE:** Frau Becker, ich bin es. Ich rufe von einer Telefonzelle am Hauptbahnhof an, so, wie Sie es mir gesagt haben. Ich muss wissen, ob mein Umschlag angekommen ist.
+> 베커 씨, 저예요. 말씀하신 대로 중앙역 공중전화에서 걸고 있어요. 제 봉투가 도착했는지 알아야 해요.
+
+**HANNA:** Guten Abend, Sabine. Ich muss ehrlich sein: Die Originale konnte ich am Freitag nicht mitnehmen, jemand war schneller. Aber die Kopien sind sicher bei uns, und Ihnen ist nichts passiert, das ist das Wichtigste.
+> 안녕하세요, 사비네. 솔직히 말씀드릴게요. 금요일에 원본을 가져올 수 없었어요, 누군가 더 빨랐어요. 하지만 사본은 저희가 안전하게 갖고 있고, 사비네 씨에게 아무 일도 없었다는 게 가장 중요해요.
+
+**SABINE:** Jemand war schneller? Dann hat mich also doch jemand beobachtet. Ich habe die ganze Woche das Gefühl, dass hinter mir etwas ist, und jetzt weiß ich nicht mehr, ob ich mir das einbilde.
+> 누군가 더 빨랐다고요? 그럼 역시 누군가 저를 지켜봤다는 거네요. 한 주 내내 등 뒤에 뭔가 있는 느낌이었는데, 이제는 제가 상상하는 건지도 모르겠어요.
+
+**HANNA:** Sie bilden sich nichts ein. Aber ich glaube nicht, dass es an Ihnen lag. Der Treffpunkt kann auf einem anderen Weg bekannt geworden sein, und dem gehen wir gerade nach.
+> 상상이 아니에요. 하지만 사비네 씨 때문이라고는 생각하지 않아요. 접선 장소가 다른 경로로 알려졌을 수 있고, 지금 저희가 그걸 추적하고 있어요.
+
+**SABINE:** Was soll ich jetzt tun? Morgen ist wieder Dienst im Büro, und der Chef fragt schon nach den Belegen, weil die Kiste angeblich nicht mehr im Keller steht.
+> 이제 저는 뭘 해야 하죠? 내일 또 사무실 근무인데 상사가 벌써 증빙에 대해 물어요, 상자가 지하실에 더는 없다고 하면서요.
+
+**HANNA:** Dann sagen Sie ihm die Wahrheit, soweit sie harmlos ist: Sie haben die Belege nicht bewegt, und Sie wissen nicht, wer es war. Das stimmt ja auch. Mehr müssen Sie nicht sagen.
+> 그럼 해롭지 않은 한도에서 사실대로 말하세요. 증빙을 옮기지 않았고, 누가 그랬는지도 모른다고요. 사실이기도 하니까요. 그 이상은 말씀하실 필요 없어요.
+
+**SABINE:** Und wenn er mich fragt, warum ich so nervös bin? Ich kann schlecht lügen, das wissen Sie.
+> 제가 왜 이렇게 긴장하냐고 물으면요? 저는 거짓말을 잘 못해요, 아시잖아요.
+
+**HANNA:** Sie müssen nicht lügen. Sagen Sie, dass Sie wegen des Wahlkampfs erschöpft sind, das glaubt Ihnen jeder, und es ist wahrscheinlich auch wahr.
+> 거짓말할 필요 없어요. 선거운동 때문에 지쳤다고 하세요, 누구나 믿을 거고 아마 사실이기도 할 거예요.
+
+**SABINE:** Das ist es, ja. Ich schlafe schlecht, ich esse kaum. Frau Becker, ich möchte Ihnen noch etwas sagen. Die Kiste stand nicht zufällig im Keller, sie sollte dort verschwinden.
+> 맞아요. 잠도 못 자고 먹지도 못해요. 베커 씨, 한 가지 더 말씀드릴게요. 그 상자는 우연히 지하실에 있던 게 아니에요, 거기서 사라지도록 되어 있었어요.
+
+**HANNA:** Wer hat das gesagt? Sie meinten neulich, die Anweisung käme von oben.
+> 누가 그렇게 말했나요? 얼마 전에 지시가 위에서 내려왔다고 하셨죠.
+
+**SABINE:** Ich kenne den Namen nicht, es kam immer über Herrn Reiner. Aber er hat einmal einen Anruf angenommen und danach gesagt: „Das entscheiden nicht wir, das entscheiden die in Berlin.“
+> 이름은 몰라요, 항상 라이너 씨를 통해 왔어요. 하지만 한번은 전화를 받고 나서 이렇게 말했어요. "그건 우리가 결정하는 게 아니라 베를린에 있는 사람들이 결정해."
+
+**HANNA:** Danke, das ist hilfreich. Schreiben Sie sich bitte alles auf, was Ihnen einfällt, aber nicht zu Hause und nicht im Büro. Wir besprechen es bei unserem nächsten Treffen.
+> 고맙습니다, 도움이 돼요. 떠오르는 걸 모두 적어 두세요, 다만 집이나 사무실에서는 말고요. 다음 만남에서 이야기해요.
+
+**SABINE:** Ich werde es versuchen. Ich habe nur Angst, dass ich vergesse, was wichtig ist, wenn ich zu lange warte.
+> 해 볼게요. 너무 오래 기다리다가 중요한 걸 잊을까 봐 걱정일 뿐이에요.
+
+**HANNA:** Dann sprechen Sie es in Ihrem Kopf einmal am Tag durch, wie ein Gedicht, das man auswendig lernt. Das hilft mehr, als man denkt.
+> 그럼 하루에 한 번 머릿속으로 시를 외우듯이 되뇌어 보세요. 생각보다 도움이 돼요.
+
+## Szene 11 — Analyseraum, spät abends · 늦은 밤, 분석실
+
+**YUSUF:** Du bist noch hier? Ich dachte, du bist längst bei deiner Mutter. Es ist halb zehn, und selbst die Putzfrau hat schon Feierabend gemacht.
+> 아직 여기 있어? 벌써 어머님 댁에 간 줄 알았는데. 9시 반이야, 청소 아주머니도 퇴근하셨어.
+
+**HANNA:** Ich habe Renate abgesagt und werde das morgen büßen. Aber mir lässt die Frage keine Ruhe, wer im Büro der Verbindungsstelle die Fassung F tatsächlich gelesen hat.
+> 레나테에게 취소했고 내일 그 값을 치르겠지. 하지만 연락 창구 사무실에서 F 버전을 실제로 읽은 사람이 누구인지가 머릿속에서 떠나지 않아.
+
+**YUSUF:** Ich habe die Lesebestätigung noch einmal geöffnet. Sie kam aus dem Postfach des Büros, nicht von einer persönlichen Adresse. Es kann also jeder gewesen sein, der Zugriff auf das Postfach hat.
+> 열람 확인을 다시 열어 봤어요. 개인 주소가 아니라 사무실 공용 우편함에서 왔어요. 그 우편함에 접근 권한이 있는 사람이면 누구든 가능해요.
+
+**HANNA:** Wie viele Leute sind das?
+> 그게 몇 명이야?
+
+**YUSUF:** Laut der Zugriffsliste, die uns die Verbindungsstelle mitgeschickt hat, sieben. Zwei davon sind Praktikanten, einer ist im Urlaub, bleiben vier, die ernsthaft infrage kommen.
+> 연락 창구가 같이 보내 준 접근 목록에 따르면 일곱 명이에요. 그중 둘은 인턴이고, 한 명은 휴가 중이라서, 현실적으로 의심할 수 있는 사람은 넷이에요.
+
+**HANNA:** Vier, und eine einzige ist die Person, die uns interessiert. Ich möchte keinen Namen in den Mund nehmen, solange wir nichts haben, was über ein Gefühl hinausgeht.
+> 넷, 그리고 우리가 관심 있는 사람은 그중 하나고. 감정 이상의 근거가 생기기 전에는 이름을 입에 올리고 싶지 않아.
+
+**YUSUF:** Das ist vernünftig. Aber ich muss dir etwas sagen, und es ist unangenehm: In der Zugriffsliste steht an dritter Stelle ein Name, den du gut kennst.
+> 합리적이야. 하지만 불편한 얘기를 해야 해. 접근 목록 세 번째에 네가 잘 아는 이름이 있어.
+
+**HANNA:** Sag ihn nicht. Ich weiß schon, wer es ist, und ich will es nicht aus deinem Mund hören, bevor wir es sauber belegen können.
+> 말하지 마. 누군지 이미 알고 있고, 깨끗하게 입증하기 전에는 네 입으로 듣고 싶지 않아.
+
+**YUSUF:** Okay. Ich schreibe ihn nirgends auf. Aber ich möchte, dass du weißt: Ein Name auf einer Liste ist kein Name auf einer Anklage.
+> 알았어. 어디에도 적지 않을게. 다만 알아 둬. 목록에 있는 이름은 공소장에 있는 이름이 아니야.
+
+**HANNA:** Das hat Judith heute schon in anderen Worten gesagt. Ich halte mich dran, ich verspreche es dir. Trotzdem bleibt ein ungutes Gefühl.
+> 오늘 유디트도 다른 말로 같은 얘기를 했어. 지킬게, 약속해. 그래도 개운치 않은 느낌은 남아.
+
+**YUSUF:** Dann machen wir Folgendes: Morgen früh lege ich den Antrag auf die Verbindungsdaten mit Judith zusammen auf. Wenn wir dann Zahlen haben, reden wir weiter, vorher nicht.
+> 그럼 이렇게 하자. 내일 아침 유디트와 함께 연결 데이터 신청서를 올릴게. 숫자가 나오면 그때 계속 이야기하고, 그 전에는 안 해.
+
+**HANNA:** Einverstanden. Und jetzt schick mich nach Hause, bevor ich anfange, in jedem Namen eine Verschwörung zu sehen.
+> 동의해. 이제 나를 집에 보내 줘, 이름마다 음모가 보이기 시작하기 전에.
+
+**YUSUF:** Geh. Ich mache das Licht aus. Und nimm den Schirm mit, draußen regnet es wie im November, und es ist noch nicht einmal Oktober.
+> 가. 내가 불 끌게. 그리고 우산 챙겨, 밖에 11월처럼 비가 오는데 아직 10월도 안 됐어.
+
+**HANNA:** Danke, Yusuf. Für den Schirm und für das, was du nicht gesagt hast.
+> 고마워, 유수프. 우산이랑, 네가 말하지 않은 것에 대해서도.
 
 ## Schlüsselausdrücke (핵심 표현)
 

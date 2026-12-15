@@ -320,7 +320,48 @@
 **SIMKUS:** Schlafen Sie, wenn Sie können. Morgen früh kommt das Frühstück um sieben, und danach ist der Termin mit der Botschaft.
 > 잘 수 있으면 주무세요. 내일 아침 일곱 시에 아침 식사가 나오고, 그 뒤에 대사관 면담이 있습니다.
 
-## Szene 9 — Besucherraum · 접견실, 다음 날 오전 열 시
+## Szene 9 — Gewahrsamsflur · 유치장 복도, 다음 날 아침 일곱 시
+
+**WACHE:** Frühstück, Frau Becker. Es gibt Haferbrei, Brot mit Margarine und schwarzen Tee. Möchten Sie lieber ohne Zucker?
+> 아침 식사입니다, 베커 씨. 귀리죽, 마가린 바른 빵, 홍차가 나옵니다. 설탕은 빼 드릴까요?
+
+**HANNA:** Ja, bitte ohne Zucker, und wenn es möglich ist, eine zweite Scheibe Brot. Ich habe heute Nacht mehr Hunger als Schlaf gehabt.
+> 네, 설탕 없이 부탁하고, 가능하면 빵 한 조각 더 주세요. 어젯밤엔 잠보다 허기가 더 컸어요.
+
+**WACHE:** Das lässt sich einrichten. Haben Sie sonst etwas gebraucht? Sie haben laut Nachtprotokoll nicht geschlafen.
+> 그건 해 드릴 수 있습니다. 달리 필요한 건 없었습니까? 야간 기록에는 잠을 못 주무셨다고 되어 있습니다.
+
+**HANNA:** Doch, ein paar Stunden, aber mit offenen Augen. Ich habe die Uhr im Flur gezählt, wie Herr Šimkus es mir geraten hat.
+> 아뇨, 몇 시간은 잤어요, 눈을 뜬 채로요. Šimkus 씨가 알려 준 대로 복도 시계를 세었습니다.
+
+**WACHE:** Dann war sein Rat nützlich. Um acht Uhr dürfen Sie duschen, danach holt Sie Ihre Anwältin ab, falls der Termin mit der Botschaft früher stattfindet.
+> 그럼 그분의 조언이 쓸모 있었군요. 여덟 시에 샤워하실 수 있고, 그 뒤 대사관 면담이 앞당겨지면 변호사님이 데리러 오십니다.
+
+**HANNA:** Ich habe eine Frage zur Wäsche: Darf ich meine Bluse waschen lassen, oder muss ich bis zum Richter in der gleichen Kleidung bleiben?
+> 세탁에 대해 질문이 있습니다. 블라우스를 빨 수 있나요, 아니면 판사 앞까지 같은 옷으로 있어야 하나요?
+
+**WACHE:** Wir haben eine Waschmaschine, aber die Wäsche braucht einen Tag. Ich frage meinen Vorgesetzten, ob wir Ihnen frische Sachen aus dem Hotel bringen lassen.
+> 세탁기는 있지만 하루가 걸립니다. 상관에게 호텔에서 갈아입을 옷을 가져오게 할 수 있는지 물어보겠습니다.
+
+**HANNA:** Das wäre sehr freundlich. Die Reisetasche steht hinter der Rezeption, und die Anwältin hat die Erlaubnis, sie abzuholen.
+> 매우 친절하시겠네요. 여행 가방은 프런트 뒤에 있고, 변호사가 찾아갈 수 있는 허가를 가지고 있습니다.
+
+**WACHE:** Gut, dann sage ich es ihr. Essen Sie in Ruhe, die Zeit läuft nicht schneller, wenn man den Brei kalt werden lässt.
+> 알겠습니다, 전하겠습니다. 천천히 드세요. 죽을 식힌다고 시간이 빨리 가지는 않으니까요.
+
+**HANNA:** Da haben Sie recht. Ich habe nur den Verdacht, dass der Brei auch warm nicht besser schmeckt.
+> 맞는 말씀입니다. 다만 죽은 따뜻해도 더 맛있지 않을 것 같아요.
+
+**WACHE:** Diese Auffassung teilt hier niemand von uns, aber wir behalten sie für uns. Guten Appetit, Frau Becker.
+> 우리 중 누구도 반박하진 않지만 입 밖에 내진 않습니다. 맛있게 드세요, 베커 씨.
+
+**HANNA:** Danke. Und richten Sie Herrn Šimkus aus, dass der Krimi mit dem Archivar mir tatsächlich gefallen hat. Ich habe den Täter erst auf Seite zweihundert erraten.
+> 고맙습니다. 그리고 Šimkus 씨께 기록 보관 담당자가 나오는 추리소설이 정말 마음에 들었다고 전해 주세요. 이백 쪽에 가서야 범인을 알아챘어요.
+
+**WACHE:** Das richte ich aus. Er wird sich freuen, dass er jemandem mit Fachkenntnis geholfen hat.
+> 전하겠습니다. 전문 지식이 있는 사람을 도왔다고 기뻐할 겁니다.
+
+## Szene 10 — Besucherraum · 접견실, 다음 날 오전 열 시
 
 **PETRAUSKAITE:** Guten Morgen. Ich habe Tee mitgebracht und eine gute Nachricht: Der Haftrichter hat den Termin auf morgen früh um neun gelegt.
 > 좋은 아침입니다. 차를 가져왔고, 좋은 소식이 있습니다. 영장 판사 기일이 내일 아침 아홉 시로 잡혔습니다.
@@ -355,7 +396,7 @@
 **REUTER:** Berlin hat gesagt, man kenne Sie nicht, Frau Becker. Ich habe das nicht erfunden, und ich weiß noch nicht, wer es gesagt hat und mit welchem Recht.
 > 베를린은 당신을 모른다고 말했습니다, 베커 씨. 제가 지어낸 말이 아니고, 누가 어떤 권한으로 그렇게 말했는지는 아직 모릅니다.
 
-## Szene 10 — Besucherraum · 접견실, 직후
+## Szene 11 — Besucherraum · 접견실, 직후
 
 **HANNA:** Dann ist die Frage, wer in Berlin diese Antwort gegeben hat, wichtiger als jede Antwort, die ich hier geben könnte.
 > 그럼 베를린에서 누가 그렇게 답했는지가 제가 여기서 할 수 있는 어떤 답보다 중요하군요.
