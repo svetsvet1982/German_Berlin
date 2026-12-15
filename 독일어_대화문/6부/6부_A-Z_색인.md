@@ -8,7 +8,7 @@
 | Deutsch | 한국어 | 화 |
 |---|---|---|
 | der Abschirmbeutel | 전파 차폐 파우치 | 11 |
-| die Abstimmung zweier Bücher | 두 장부의 대사 | 12 |
+| die Abstimmung zweier Bücher | 두 장부의 대조 | 12 |
 | ein Aktenzeichen anlegen | 사건 번호를 부여하다 | 2 |
 | als glaubwürdig bewerten | 신빙성 있다고 평가하다 | 13 |
 | als Rückversicherung | 보험 삼아 | 4 |

@@ -3,7 +3,7 @@
 - 시즌: 6부 «Dicke Verträge» · 12/15화
 - 무대: 앙카라 (호텔 614호, 자동차, 하마뇌뉘 구시가 골목과 작은 사무실, 구시가 식당)
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
-- 첩보 기술: 이중장부·회계 포렌식 (장부 대사, 차이 분석, 증거 연쇄)
+- 첩보 기술: 이중장부·회계 포렌식 (장부 대조, 차이 분석, 증거 연쇄)
 - 일상 대화 장면: Szene 8 (구시가 식당에서 주문하고 계산하기)
 - 이전 화 요약: 한나는 호텔 와이파이로 기기가 감염된 것을 알고 클린 기기와 암호화 메신저로 바꿨다. Cem은 낯선 번호의 협박성 전화를 받았고 한나는 그를 압박하지 않았다. Elif와 한나는 앙카라와 뮌헨의 자금이 같은 린덴호프 계열로 모이는 것을 확인했다. 호텔 프런트에 한나의 진짜 이름이 적힌 Wolter의 쪽지가 도착했다.
 - 다음 화 후크: Emil이 "목요일 뮌헨 법원 복도에서 만납시다"라고 말한다.
@@ -195,7 +195,7 @@
 **HANNA:** Dann fangen wir an. Wie sind die Einträge aufgebaut, und nach welcher Logik sind sie sortiert?
 > 그럼 시작합시다. 항목은 어떻게 구성되어 있고 어떤 논리로 정렬되어 있습니까?
 
-## Szene 5 — Am Tisch · 같은 사무실, 장부 대사, 정오 무렵
+## Szene 5 — Am Tisch · 같은 사무실, 장부 대조, 정오 무렵
 
 **EMIL:** Jede Zeile hat sechs Spalten: das Datum, die Belegnummer, den Betrag, den Empfänger, den Zweck nach dem ersten Buch und den wirklichen Zweck nach meiner Kenntnis. Die letzte Spalte ist die, die niemanden freut.
 > 각 줄에는 여섯 칸이 있습니다, 날짜, 증빙 번호, 금액, 수취인, 첫 번째 장부에 따른 목적, 그리고 제가 아는 실제 목적입니다. 마지막 칸이 누구도 기쁘게 하지 않는 칸입니다.
@@ -245,7 +245,7 @@
 **HANNA:** Dann benennen wir sie im Protokoll und vermerken, dass sie später durch einen Beleg geschlossen wird.
 > 그럼 기록에 그 공백을 명시하고, 나중에 증빙으로 메운다고 적어 두죠.
 
-## Szene 6 — Am Tisch · 같은 사무실, 장부 대사 마무리, 오후 1시
+## Szene 6 — Am Tisch · 같은 사무실, 장부 대조 마무리, 오후 1시
 
 **ELIF:** Vierzehnter und letzter Posten, Belegnummer 0447-K. Damit habe ich alle durchgesehen. Von den vierzehn Zahlungen stimmen dreizehn im Betrag exakt überein, und die vierzehnte weicht um einen Cent ab, das ist ein Rundungsfehler.
 > 열네 번째이자 마지막 항목, 증빙 번호 0447-K. 이로써 모두 확인했어요. 열네 건 중 열세 건은 금액이 정확히 일치하고 열네 번째는 일 센트 차이가 나는데, 반올림 오류예요.
@@ -307,10 +307,10 @@
 > 장부와, 나만 상대로 증언한다는 조건 말이지. 숫자가 맞는다는 점은 그를 믿지만 왜 그것을 내게 주는지는 믿지 않아.
 
 **ELIF:** Das ist die richtige Haltung. In meinem Beruf sagt man, man kann einer Zahl vertrauen, aber nie dem Menschen, der sie vorlegt. Ich habe mir die Abgleiche notiert und werde sie in meiner Wohnung in einen Tresor legen.
-> 올바른 태도야. 내 직업에서는 숫자는 믿을 수 있지만 그것을 제시하는 사람은 결코 믿을 수 없다고 하거든. 대사 내용을 적어 두었고 집 금고에 넣어 둘게.
+> 올바른 태도야. 내 직업에서는 숫자는 믿을 수 있지만 그것을 제시하는 사람은 결코 믿을 수 없다고 하거든. 대조 내용을 적어 두었고 집 금고에 넣어 둘게.
 
 **HANNA:** Bitte schreib dazu, wann und mit wem wir die Abstimmung gemacht haben, und halte fest, dass wir kein Papier mitgenommen haben. Das wird später für den Richter wichtig sein.
-> 거기에 우리가 언제 누구와 대사를 했는지 적고, 종이를 가져가지 않았다는 점도 기록해 줘. 나중에 판사에게 중요할 거야.
+> 거기에 우리가 언제 누구와 대조를 했는지 적고, 종이를 가져가지 않았다는 점도 기록해 줘. 나중에 판사에게 중요할 거야.
 
 **ELIF:** Das tue ich, mit Datum, Uhrzeit und Unterschrift. Ich bin Prüferin, schon vergessen? Ein Protokoll zu schreiben ist für mich so natürlich wie Atmen.
 > 그렇게 할게, 날짜와 시간과 서명을 붙여서. 난 감사관이야, 잊었어? 기록을 쓰는 건 나한테 숨 쉬는 것만큼 자연스러워.
@@ -478,7 +478,7 @@
 | 4 | die Stornobuchung | 취소 전표 |
 | 5 | der Fehlbetrag | 부족액 |
 | 6 | ein Rundungsfehler | 반올림 오류 |
-| 7 | die Abstimmung zweier Bücher | 두 장부의 대사 |
+| 7 | die Abstimmung zweier Bücher | 두 장부의 대조 |
 | 8 | von der Bestimmung abgekoppelt | 본래 용도에서 분리된 |
 | 9 | das Protokoll mit Datum und Unterschrift | 날짜와 서명이 있는 기록 |
 | 10 | vor Gericht aussagen | 법정에서 증언하다 |

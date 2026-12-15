@@ -129,8 +129,8 @@
 **JUDITH:** Was erwartest du von der Befragung heute Nachmittag? Wird der Treuhänder etwas sagen, oder bleibt er bei seiner Linie?
 > 오늘 오후 신문에서 뭘 기대해요? 신탁 관리인이 뭔가 말할까요, 아니면 그의 입장을 고수할까요?
 
-**HANNA:** Er hat Angst, und das ist ein gutes Zeichen. Wer nur Anweisungen ausführt, rechnet früh damit, dass er der Erste ist, der haften muss. Wenn Marlies ihm zeigt, dass sie das genauso sieht, könnte er reden.
-> 그는 겁을 먹었고 그건 좋은 신호예요. 지시를 수행했을 뿐인 사람은 자신이 제일 먼저 책임질 거라고 일찍 계산해요. 마를리스가 그녀도 같은 생각이라는 걸 보여 주면 그가 입을 열 수도 있어요.
+**HANNA:** Er hat Angst, und das ist ein gutes Zeichen. Wer nur Anweisungen ausführt, rechnet früh damit, dass er der Erste ist, der haften muss. Wenn Frau Keller ihm zeigt, dass sie das genauso sieht, könnte er reden.
+> 그는 겁을 먹었고 그건 좋은 신호예요. 지시를 수행했을 뿐인 사람은 자신이 제일 먼저 책임질 거라고 일찍 계산해요. 켈러 검사가 같은 생각이라는 걸 보여 주면 그가 입을 열 수도 있어요.
 
 **JUDITH:** Woran erkennst du, dass er Angst hat? Er wirkte auf mich eher verschlossen als nervös.
 > 그가 겁먹었다는 걸 어떻게 알죠? 제게는 초조하다기보다 입을 닫은 것처럼 보였는데요.
@@ -229,8 +229,8 @@
 **HANNA:** Genau, Arbeitsteilung schützt Systeme und Täter gleichermaßen. Iss deine Lasagne, bevor sie kalt wird. Um halb zwei kommt Yusuf auf den Bildschirm, und ich möchte vorher kurz nachdenken.
 > 맞아요, 분업은 시스템도 가해자도 똑같이 보호해요. 라자냐 식기 전에 먹어요. 1시 반에 유수프가 화면에 나오고, 그 전에 잠깐 생각을 정리하고 싶어요.
 
-**JUDITH:** Das war die eine Seite. Wo ist der Kantinenkaffee? Ich brauche einen, bevor es mit Yusuf losgeht, sonst verstehe ich die Hälfte der Grafik nicht.
-> 그건 한 면이었고요. 구내식당 커피는 어디 있죠? 유수프와 시작하기 전에 필요해요, 안 그러면 그래프의 절반은 이해 못 할 거예요.
+**JUDITH:** Ja, aber das ist nur die eine Seite der Medaille. Wo ist der Kantinenkaffee? Ich brauche einen, bevor es mit Yusuf losgeht, sonst verstehe ich die Hälfte der Grafik nicht.
+> 맞아요, 그건 동전의 한쪽 면일 뿐이고요. 구내식당 커피는 어디 있죠? 유수프와 시작하기 전에 필요해요, 안 그러면 그래프의 절반은 이해 못 할 거예요.
 
 **HANNA:** Dort an der Maschine, mit dem Besucherausweis geht er sogar kostenlos. Bring mir bitte auch einen mit, ich habe in der Nacht nur einen halben Becher Tee getrunken.
 > 저기 기계 옆에 있고, 방문자 카드로 하면 무료예요. 내 것도 하나 가져다 줘요, 밤새 차를 반 잔밖에 못 마셨어요.

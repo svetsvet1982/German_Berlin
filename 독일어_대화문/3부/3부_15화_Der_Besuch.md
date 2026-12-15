@@ -53,7 +53,7 @@
 > 맞아. 너무 개인적으로 흐른다고 느끼면 손가락 두 개를 들어, 그럼 내가 휴정시킬게. 약점이 아니라 절차 위생이야.
 
 **HANNA:** Danke. Ich habe die Nacht kaum geschlafen. Ich habe die Fragen geordnet nach Anhang, Stiftung, Dmitri Lenz, meinem Vater und der Frage, wer über ihm steht. In dieser Reihenfolge.
-> 고마워. 밤에 거의 못 잤어. 질문을 부속서, 재단, Dmitri Lenz, 아버지, 그리고 그 위에 누가 있는지 순서로 정리했어.
+> 고마워. 밤에 거의 못 잤어. 질문을 부속서, 재단, 드미트리 렌츠, 아버지, 그리고 그 위에 누가 있는지 순서로 정리했어.
 
 **JUDITH:** Hast du wenigstens etwas gefrühstückt? Mit leerem Magen wird man in so einem Gespräch schneller ungeduldig.
 > 적어도 아침은 먹었어? 빈속이면 이런 조사에서 더 쉽게 조급해져.
@@ -188,10 +188,10 @@
 > 배려에 감사합니다, 검사님. 하지만 저는 77세이고 더는 문장을 숨기고 싶지 않습니다. 제 계산으로는 대부분 어차피 공소시효가 지났고, 나머지는 해석의 문제입니다.
 
 **HANNA:** Das müssen andere beurteilen. Nun zu Dmitri Lenz. Er tritt als Zahler und als Gesicht des Geschäfts auf. Wer entscheidet in Wirklichkeit über die Preise und die Verteilung?
-> 그건 다른 사람들이 판단할 일입니다. 이제 Dmitri Lenz입니다. 그는 지급자이자 사업의 얼굴로 나서는데, 실제로 가격과 분배를 결정하는 사람은 누구입니까?
+> 그건 다른 사람들이 판단할 일입니다. 이제 드미트리 렌츠입니다. 그는 지급자이자 사업의 얼굴로 나서는데, 실제로 가격과 분배를 결정하는 사람은 누구입니까?
 
 **SEIDEL:** Dmitri ist ein guter Junge, der gern schnelle Autos fährt. Er kauft, was ich ihm sage, und verkauft, was ich ihm erlaube. Er weiß, dass die Entscheidung bei mir liegt, und er hat nichts dagegen, weil ich ihm die Sorgen abnehme.
-> Dmitri는 빠른 차를 좋아하는 착한 아이예요. 제가 시키는 걸 사고 제가 허락하는 걸 팝니다. 결정이 제게 있다는 걸 알고, 걱정을 덜어 주니 반대하지 않아요.
+> 드미트리는 빠른 차를 좋아하는 착한 아이예요. 제가 시키는 걸 사고 제가 허락하는 걸 팝니다. 결정이 제게 있다는 걸 알고, 걱정을 덜어 주니 반대하지 않아요.
 
 **HANNA:** Also sind Sie derjenige, der in Sankt Petersburg als «der Alte» bezeichnet wird, der Mann, dessen Unterschrift ein «F» mit einem Schnörkel ist.
 > 그러니까 상트페테르부르크에서 «노인»이라 불리고, 서명이 소용돌이 장식이 있는 «F»인 사람이 바로 당신이군요.
@@ -290,7 +290,7 @@
 ## Szene 7 — Seidels Wohnzimmer, Schluss · 거실, 마지막 질문과 조서 서명
 
 **HANNA:** Ich komme zum letzten Teil, Herr Seidel. Sie haben vorhin gesagt, dass Sie in Dmitris Geschäft die Entscheidungen treffen. Sind Sie derjenige, der über allem steht, oder gibt es jemanden über Ihnen?
-> 마지막 부분입니다, 자이델 씨. 방금 Dmitri의 사업에서 결정을 내린다고 하셨습니다. 모든 것 위에 있는 사람이 당신입니까, 아니면 당신 위에 누가 있습니까?
+> 마지막 부분입니다, 자이델 씨. 방금 드미트리의 사업에서 결정을 내린다고 하셨습니다. 모든 것 위에 있는 사람이 당신입니까, 아니면 당신 위에 누가 있습니까?
 
 **SEIDEL:** Frau Becker, ich bin ein Verwalter, kein Besitzer. Ich habe Aufträge, die ich so gut wie möglich erfülle, und ich habe Auftraggeber, die niemals mit mir zu Mittag essen. Mehr werden Sie von mir in dieser Frage nicht bekommen.
 > 베커 씨, 저는 관리인이지 소유자가 아닙니다. 가능한 한 잘 이행하는 임무가 있고, 저와 점심을 같이 먹는 일이 없는 의뢰인이 있습니다. 이 질문에서 그 이상은 얻지 못하실 겁니다.
@@ -343,7 +343,7 @@
 > 한나, 네 전화를 기다리고 있었어. 상사이면서 친구이기는 어려워서 그냥 물을게. 어떻게 됐어?
 
 **HANNA:** Er hat alles bestätigt: den Zusatzvertrag, die Stiftung als Schleuse, die Rolle von Dmitri. Und er hat gesagt, dass er der Führungsoffizier meines Vaters war. Er hat es ruhig gesagt, als wäre es eine Wetterlage.
-> 모든 걸 확인했어요. 부속 계약, 수문 역할의 재단, Dmitri의 역할. 그리고 아버지의 담당 장교였다고 말했어요. 날씨 이야기를 하듯 차분하게요.
+> 모든 걸 확인했어요. 부속 계약, 수문 역할의 재단, 드미트리의 역할. 그리고 아버지의 담당 장교였다고 말했어요. 날씨 이야기를 하듯 차분하게요.
 
 **KONRAD:** Das hört sich nach einem Mann an, der sich seit Jahren auf diesen Tag vorbereitet hat. Wie hast du dich dabei gefühlt, mit ihm an einem Tisch zu sitzen?
 > 오래전부터 이날을 준비한 사람처럼 들리네. 그와 한 식탁에 앉아 있는 기분이 어땠어?

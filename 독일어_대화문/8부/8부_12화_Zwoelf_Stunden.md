@@ -138,7 +138,7 @@
 > 오늘 저녁에 상자를 부엌 식탁에 올려 두고 옆에 차 한 잔을 놓을게. 그러고 나서 보자꾸나.
 
 **HANNA:** Das wäre gut. Aber ich will dir nichts aufbürden, was du nicht tragen kannst. Du hast schon mit dem Namen Vollmer dein ganzes Leben verbracht.
-> 좋겠어요. 하지만 엄마가 감당할 수 없는 걸 지우고 싶지는 않아요. 엄마는 이미 평생 Vollmer라는 이름과 함께 살아오셨잖아요.
+> 좋겠어요. 하지만 엄마가 감당할 수 없는 짐을 지우고 싶지 않아요. 엄마는 이미 평생 Vollmer라는 이름과 함께 살아오셨잖아요.
 
 **RENATE:** Du bist ein Kind, das immer alles allein tragen will, schon als du klein warst. Ich trage es mit, wenn du mich lässt. Das ist der Preis dafür, dass ich deine Mutter bin.
 > 너는 어릴 때부터 뭐든 혼자 짊어지려는 아이였다. 네가 허락한다면 같이 지겠다. 내가 네 엄마라는 것의 값이야.

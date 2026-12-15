@@ -26,7 +26,7 @@
 > 그럼 지금부터 플랜 B야. 그리고 이제부터는 공식적으로도 말을 놓자. 급할 땐 음절이라도 아끼는 게 좋으니까. 우리 둘 말고 네가 이 호텔에 묵는다는 걸 아는 사람이 누구지?
 
 **HANNA:** Das Forum hat meine Zimmernummer, die Rezeption sowieso, und Dmitris Büro hat meinen Reiseplan. Das sind zu viele Mitwisser, um irgendjemanden auszuschließen.
-> 포럼 주최 측이 내 방 번호를 알고, 프런트도 알고, Dmitri의 사무실에는 내 일정표가 있어. 아는 사람이 너무 많아서 누구도 배제할 수 없어.
+> 포럼 주최 측이 내 방 번호를 알고, 프런트도 알고, 드미트리의 사무실에는 내 일정표가 있어. 아는 사람이 너무 많아서 누구도 배제할 수 없어.
 
 **AUMANN:** Hast du das Zimmer schon verlassen, ohne Gepäck mitzunehmen? Gepäck verrät jeden, der es in Eile trägt.
 > 짐을 두고 방에서 이미 나왔어? 서두르며 짐을 들고 다니면 그것만으로 눈에 띄거든.
@@ -260,7 +260,7 @@
 > 15년 전 쾰른의 첫 집에서요. 어머니가 카자흐스탄 출신 독일인이셨는데, 울지 않으려면 흐르는 물 아래에서 양파를 썰라고 가르쳐 주셨어요.
 
 **HANNA:** Das probiere ich gleich aus, ich weine nämlich bei Zwiebeln jedes Mal wie ein Kind. Wie lange sind Sie schon in der Firma von Dmitri Lenz?
-> 저도 바로 해 봐야겠네요. 양파만 보면 매번 아이처럼 울거든요. Dmitri Lenz 회사에는 얼마나 계셨어요?
+> 저도 바로 해 봐야겠네요. 양파만 보면 매번 아이처럼 울거든요. 드미트리 렌츠 회사에는 얼마나 계셨어요?
 
 **SOKOLOWA:** Seit neun Jahren. Ich bin als Buchhalterin gekommen und wurde dann Leiterin der Abteilung für Verrechnungskonten. Erst später habe ich verstanden, warum der Titel so umständlich klang.
 > 9년이요. 경리로 입사해서 나중에 정산 계정 부서장이 됐어요. 직함이 왜 그렇게 번거롭게 들렸는지는 한참 뒤에야 알았죠.
@@ -269,7 +269,7 @@
 > 그 계정들을 통해, 공식 결산에 누구도 보지 못하도록 한 돈이 흘렀기 때문이죠. 내일 차분히, 누가 지급을 승인했는지 설명해 주실 수 있나요?
 
 **SOKOLOWA:** Das kann ich heute Abend schon, wenn Sie wollen. Die Freigabe lief immer über zwei Unterschriften: die von Dmitri, und darüber eine zweite, handschriftlich, mit blauer Tinte.
-> 원하시면 오늘 저녁에 바로 할 수 있어요. 승인은 항상 서명 두 개로 이뤄졌어요. Dmitri의 서명, 그리고 그 위에 파란 잉크로 손으로 쓴 두 번째 서명이요.
+> 원하시면 오늘 저녁에 바로 할 수 있어요. 승인은 항상 서명 두 개로 이뤄졌어요. 드미트리의 서명, 그리고 그 위에 파란 잉크로 손으로 쓴 두 번째 서명이요.
 
 **HANNA:** Und wessen Unterschrift war das? Sie müssen den Namen nicht aussprechen, wenn es Sie heute zu sehr belastet. Wir haben später ausreichend Gelegenheit zur Vernehmung.
 > 누구 서명이었어요? 오늘 너무 힘드시면 이름을 말하지 않으셔도 돼요. 나중에 정식 조사를 할 기회는 충분하니까요.
@@ -383,7 +383,7 @@
 > 그 부처. 국가안전부를 말씀하시는 거죠? 이 연결을 문서에서 읽으셨나요, 아니면 말로만 들으셨나요?
 
 **SOKOLOWA:** Beides. Ich habe einmal einen alten Ausweis in seiner Mappe gesehen, in dem der Dienstgrad stand. Und Dmitri hat betrunken gesagt: «Der Falke hat Berlin schon gefressen, als ich noch Windeln trug.»
-> 둘 다예요. 한번은 그의 서류철에서 계급이 적힌 오래된 신분증을 봤어요. 그리고 Dmitri가 취해서 말했죠. «팔케는 내가 기저귀를 차던 시절에 이미 베를린을 집어삼켰어.»
+> 둘 다예요. 한번은 그의 서류철에서 계급이 적힌 오래된 신분증을 봤어요. 그리고 드미트리가 취해서 말했죠. «팔케는 내가 기저귀를 차던 시절에 이미 베를린을 집어삼켰어.»
 
 **HANNA:** Das deckt sich mit allem, was wir in den letzten Wochen gesammelt haben. Der Name «Falke» kommt mir irgendwoher bekannt vor, aber ich kann ihn nicht einordnen.
 > 우리가 지난 몇 주간 모은 것과 일치해요. «팔케»라는 이름은 어디선가 들어 본 것 같은데, 어디인지 떠오르지 않아요.
@@ -395,7 +395,7 @@
 > 마음에 걸리는 게 하나 더 있어요. 상트페테르부르크에서 제 방문 밑에 쪽지가 있었는데, 그날 저녁 전에 누군가에게 제 이름을 말씀하셨는지 알고 싶어요.
 
 **SOKOLOWA:** Nein, ich schwöre es. Ich kannte Ihren Namen gar nicht, nur «Frau Weber». Aber ich habe am Nachmittag gesehen, wie Dmitri mit einem Mann in Berlin telefonierte und dabei «die Beraterin» sagte.
-> 아니요, 맹세해요. 저는 당신 이름을 몰랐어요, «베버 씨»만 알았죠. 하지만 오후에 Dmitri가 베를린의 한 남자와 통화하며 «그 컨설턴트»라고 말하는 걸 봤어요.
+> 아니요, 맹세해요. 저는 당신 이름을 몰랐어요, «베버 씨»만 알았죠. 하지만 오후에 드미트리가 베를린의 한 남자와 통화하며 «그 컨설턴트»라고 말하는 걸 봤어요.
 
 **HANNA:** Dann hat er die Information weitergegeben, bevor Sie überhaupt mit mir sprachen. Das heißt: Die Legende war nie so sicher, wie wir dachten.
 > 그렇다면 당신이 저와 이야기하기도 전에 정보가 넘어갔다는 거네요. 위장이 우리 생각만큼 안전하지 않았다는 뜻이에요.
@@ -441,16 +441,16 @@
 > 방해 아니에요, 어차피 깨어 있었어요. 이쪽에 앉으세요. 원하시면 차를 끓여 드릴게요, 하지만 먼저 생각난 걸 말씀해 주세요.
 
 **SOKOLOWA:** Es geht um die Mappe mit den Freigaben. Dmitri hat sie nie in den Tresor gelegt, sondern in meinem Schrank gelassen, und ich habe manchmal hineingesehen, wenn ich Ablage machen musste.
-> 승인서 서류철 이야기예요. Dmitri는 그걸 금고에 넣은 적이 없고 제 캐비닛에 뒀어요. 정리할 때 가끔 안을 보곤 했죠.
+> 승인서 서류철 이야기예요. 드미트리는 그걸 금고에 넣은 적이 없고 제 캐비닛에 뒀어요. 정리할 때 가끔 안을 보곤 했죠.
 
 **HANNA:** Und was haben Sie dort gesehen, was für unseren Fall wichtig sein könnte?
 > 거기서 우리 사건에 중요할 수 있는 어떤 걸 보셨나요?
 
 **SOKOLOWA:** Auf einer Seite, die älter war als die anderen, stand eine Liste mit Kürzeln. Neben dem Kürzel «Dm» stand «Zahler», neben «Rahn» stand «Schleuse», und ganz unten stand ein Kürzel, das mir seltsam erschien: «Jürgen B.».
-> 다른 장보다 오래된 한 장에 약칭 목록이 있었어요. «Dm» 옆에는 «지급자», «Rahn» 옆에는 «수문», 그리고 맨 아래에 이상해 보이는 약칭이 있었어요. «Jürgen B.»요.
+> 다른 장보다 오래된 한 장에 약칭 목록이 있었어요. «Dm» 옆에는 «지급자», «Rahn» 옆에는 «수문», 그리고 맨 아래에 이상해 보이는 약칭이 있었어요. «위르겐 B.»요.
 
 **HANNA:** «Jürgen B.» Können Sie sich erinnern, was daneben stand? Eine Funktion, eine Summe, eine Jahreszahl?
-> «Jürgen B.» 그 옆에 뭐가 적혀 있었는지 기억하세요? 직책이나 금액, 연도 같은 거요?
+> «위르겐 B.» 그 옆에 뭐가 적혀 있었는지 기억하세요? 직책이나 금액, 연도 같은 거요?
 
 **SOKOLOWA:** Keine Summe, nur ein einziges Wort in deutscher Kurrentschrift, und ich konnte es nicht lesen. Die Tinte war verblasst, als hätte jemand die Seite viele Jahre lang in der Hand gehalten.
 > 금액은 없고 독일 필기체로 쓴 단어 하나뿐인데 읽을 수 없었어요. 잉크가 바래서, 누군가 그 장을 오랫동안 손에 쥐고 있었던 것처럼 보였어요.

@@ -208,9 +208,6 @@
 **YUSUF:** Einverstanden, das schreibe ich getrennt auf. Hast du übrigens bemerkt, dass der Druck der Schlüsselzeile überall genau gleich lang ist? Das spricht für ein automatisches Verfahren.
 > 동의해, 따로 적어 둘게. 참, 키 줄의 인쇄 길이가 어디나 정확히 같다는 거 눈치챘어? 자동화된 방식이라는 얘기야.
 
-**HANNA:** Dann hat jemand ein kleines Programm für das Verschlüsseln geschrieben. Das ist nicht mehr die Arbeit eines Archivars aus den Siebzigern.
-> 그럼 누군가 암호화용 작은 프로그램을 짰다는 거네. 더는 칠십 년대 보관소 직원의 솜씨가 아니야.
-
 **HANNA:** Eine Frage zum Datenschutz: Diese Decknamen gehören zu Menschen, von denen viele noch leben. Wie speichern wir die Tabelle, damit sie nicht in falsche Hände gerät?
 > 개인정보 보호 문제를 짚자. 이 가명들은 여전히 살아 있는 사람들의 것이야. 표를 잘못된 손에 들어가지 않게 어떻게 저장하지?
 
@@ -222,6 +219,9 @@
 
 **YUSUF:** Wir hatten ohnehin vor, sie als Erste hinzuzuziehen. Sie kennt die Findbücher besser als jeder von uns, und sie hat schon einmal bewiesen, dass sie mit sensiblen Daten umgehen kann.
 > 어차피 그녀를 가장 먼저 부르려던 참이야. 수색 목록은 우리 누구보다 잘 알고, 민감한 자료를 다룰 줄 안다는 걸 이미 증명했어.
+
+**HANNA:** Dann hat jemand ein kleines Programm für das Verschlüsseln geschrieben. Ist das überhaupt noch die Arbeit eines Archivars aus den Siebzigern?
+> 그럼 누군가 암호화용 작은 프로그램을 짰다는 거네. 이게 아직도 칠십 년대 보관소 직원의 솜씨일까?
 
 **YUSUF:** Nein, das ist modernes Handwerk mit altem Schlüssel. Ich lasse die restlichen Zeilen weiterlaufen und gleiche morgen die Nummern mit Ines' Scans ab.
 > 아니, 옛 열쇠를 쓴 현대의 손놀림이야. 나머지 줄은 계속 돌려 두고, 내일 번호를 이네스의 스캔과 대조할게.
