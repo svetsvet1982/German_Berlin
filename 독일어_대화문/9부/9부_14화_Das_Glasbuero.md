@@ -185,6 +185,15 @@
 **HANNA:** Gut. Dann haben wir jetzt alle Aussagen, die ich brauche, um mit Belegen zu vergleichen. Ich lege die erste Unterlage vor.
 > 좋아요. 이제 근거와 비교하는 데 필요한 진술은 모두 확보됐어요. 첫 번째 자료를 내놓을게요.
 
+**KONRAD:** Du hörst dich an wie eine Staatsanwältin, Hanna, nicht wie eine Kollegin. Ich hoffe, du merkst das selbst.
+> 동료가 아니라 검사처럼 들리는구나, 한나. 너 스스로도 알아채길 바란다.
+
+**HANNA:** Ich merke es, und es tut mir selbst nicht gut. Aber du hast mir beigebracht, dass man eine Befragung so führt, dass die Antworten festgelegt sind, bevor der Befragte versteht, wozu sie dienen.
+> 알아요, 저도 기분이 좋지 않아요. 하지만 질문 대상이 그 답이 무엇에 쓰이는지 이해하기 전에 답이 고정되도록 면담을 진행하는 거라고 가르쳐 주신 건 당신이에요.
+
+**KONRAD:** Ich habe das einmal in einem Seminar gesagt, vor Neulingen. Dass du dir das gemerkt hast, ehrt mich. Dass du es gegen mich einsetzt, nicht.
+> 신입들 앞 세미나에서 한 번 한 말이다. 네가 그걸 기억해 줬다니 영광이지만, 나를 겨냥해 쓴다는 건 영광이 아니구나.
+
 ## Szene 5 — Das Glasbüro, erster Beleg · 첫 번째 증거: 카나리 변형본
 
 **HANNA:** Dieses Blatt zeigt die vier Fassungen des Berichts. In der dritten Fassung ist Satz sieben abgeändert: Statt von «kurzfristig» ist von «binnen weniger Tage» die Rede. Diese Fassung ging an Herrn Eberle.
@@ -217,17 +226,8 @@
 **KONRAD:** Es gibt Entwürfe, Hanna, es gibt Kopien, es gibt Praktikanten. Du erwartest von mir, ein ganzes Haus zu überwachen.
 > 초안도 있고 사본도 있고 실습생도 있다, 한나. 너는 내가 건물 전체를 감시하기를 기대하는구나.
 
-**KONRAD:** Das kann ein Zufall sein, eine Verzögerung bei der Zustellung. Solche Dinge passieren in jedem Haus.
-> 우연일 수 있다, 전달이 지연된 거겠지. 그런 일은 어느 조직에서나 생긴단다.
-
-**HANNA:** Ich dachte auch an Zufall, und ich habe es geprüft. Es gab keine Verzögerung. Die Fassung verließ deinen Safe am Montag und erreichte Herrn Eberle am Dienstag. Das Memo ist auf den vorigen Freitag datiert.
-> 저도 우연이라고 생각했고 확인해 봤어요. 지연은 없었어요. 그 판본은 월요일에 당신 금고를 떠나 화요일에 Eberle 씨에게 닿았어요. 메모는 그 전 금요일 날짜예요.
-
-**KONRAD:** Dann hat jemand die Liste vor mir gesehen. Das sagt nichts über mich.
-> 그럼 누군가 나보다 먼저 목록을 본 거구나. 그건 나에 대해 아무것도 말해 주지 않는다.
-
-**HANNA:** Jemand, der vor dem Versand die Texte kannte und ihre Verteilung. Wir kommen darauf zurück. Ich lege das nächste Blatt vor.
-> 발송 전에 텍스트와 그 배포를 알던 누군가죠. 그 얘기로 다시 돌아오겠어요. 다음 종이를 내놓을게요.
+**HANNA:** Ja, jemand mit Zugang zu Texten und Verteilung. Das halte ich fest. Ich lege das nächste Blatt vor.
+> 네, 텍스트와 그 배포에 접근할 수 있던 누군가죠. 그 점은 기록해 두겠어요. 다음 종이를 내놓을게요.
 
 ## Szene 6 — Das Glasbüro, zweiter Beleg · 두 번째 증거: 서고 접근 기록
 
@@ -243,14 +243,14 @@
 **KONRAD:** Und die Kennung?
 > 그래서 식별자는?
 
-**HANNA:** Sie wurde durch eine Administratorfunktion überschrieben. Aber die Schlüsselkarte, mit der die Archivtür geöffnet wurde, ist ein anderes System und wurde nicht angetastet. Sie zeigt für dieselbe Minute die Karte G-17.
+**HANNA:** Sie wurde mit einer Administratorfunktion überschrieben. Aber die Schlüsselkarte, mit der die Archivtür geöffnet wurde, ist ein anderes System und wurde nicht angetastet. Sie zeigt für dieselbe Minute die Karte G-17.
 > 관리자 기능으로 덮어써졌어요. 하지만 서고 문을 연 열쇠 카드는 다른 시스템이고 건드려지지 않았어요. 같은 분에 카드 G-17이 찍혀 있어요.
 
 **KONRAD:** Die Karte, die ich dir eben als Eigentum der Dienststelle beschrieben habe. Dann hat jemand sie benutzt, der Zugriff auf die Karte hatte.
 > 방금 내가 네게 부서 소유라고 설명한 그 카드로군. 그럼 카드에 접근할 수 있던 누군가가 썼겠지.
 
-**HANNA:** Die Karte war dem Standortleiter zugeordnet, aber sie wurde, wie das Ausgabebuch zeigt, im März an deinen Dienststellenleiter weitergegeben. Das war eine Abzeichnung mit deinem Kürzel. Du hast sie genehmigt.
-> 카드는 거점 책임자에게 배정됐지만 지급 대장에 따르면 3월에 당신의 부서 책임자에게 넘어갔어요. 당신의 약식 서명이 든 결재였고, 당신이 승인했어요.
+**HANNA:** Die Karte war dem Standortleiter zugeordnet, aber laut Ausgabebuch wurde sie im März auf deine Abteilung umgeschrieben, mit deinem Kürzel als Genehmigung. Du hast sie also freigegeben.
+> 카드는 거점 책임자에게 배정됐지만 지급 대장에 따르면 3월에 당신 부서 앞으로 변경됐고 승인란에 당신의 약식 서명이 있어요. 그러니까 당신이 허가한 거예요.
 
 **KONRAD:** Das ist reine Verwaltungsroutine. Wenn ich jeden Kartenwechsel im Haus abzeichne, steht mein Kürzel auf tausend Zetteln.
 > 순전한 행정 업무야. 건물 안의 카드 변경을 전부 내가 결재한다면 내 약식 서명은 천 장의 쪽지에 찍혀 있겠지.
@@ -267,8 +267,14 @@
 **KONRAD:** Das ist ein sentimentales Argument, Hanna, und du weißt, dass es vor Gericht nicht trägt.
 > 감상적인 주장이다, 한나, 그리고 그게 법정에서 안 통한다는 건 너도 알잖니.
 
-**HANNA:** Das weiß ich. Darum ist es auch nur das Detail, das mich überzeugt hat, nicht der Beleg, der Sie überzeugen soll. Der kommt jetzt.
+**HANNA:** Das weiß ich. Darum ist es auch nur das Detail, das mich überzeugt hat, nicht der Beleg, der dich überzeugen soll. Der kommt jetzt.
 > 알아요. 그래서 그건 저를 납득시킨 세부 사항일 뿐이지, 당신을 납득시킬 증거가 아니에요. 증거는 이제 나와요.
+
+**KONRAD:** Und was schließt du daraus, Hanna? Dass ein Mann, der nachts im Mantel ins Haus geht, ein Verräter ist? Ich habe in dreißig Jahren oft nachts gearbeitet.
+> 그래서 거기서 무엇을 이끌어내는 거니, 한나? 밤에 외투를 입고 건물에 들어가는 남자가 배신자라고? 나는 30년 동안 밤에 자주 일했다.
+
+**HANNA:** Ich schließe nichts daraus. Ich stelle nur fest, dass die Karte, die Kamera und die gelöschte Zeile zur selben Zeit am selben Ort zusammentreffen. Das Schließen überlasse ich anderen.
+> 아무것도 이끌어내지 않아요. 카드, 카메라, 지워진 줄이 같은 시각 같은 장소에서 만난다는 점만 확인할 뿐이에요. 결론은 다른 분들께 맡기겠어요.
 
 ## Szene 7 — Das Glasbüro, dritter Beleg · 세 번째 증거: 삭제 시각
 
@@ -290,8 +296,8 @@
 **KONRAD:** Ich hatte die Reise kurzfristig abgesagt, das ist doch im Kalender nachgetragen.
 > 출장은 갑자기 취소했다, 일정표에 추가 기재되어 있잖니.
 
-**HANNA:** Nachgetragen um sieben Uhr elf, also nach der Löschung. Eintrag und Löschung hängen am selben Benutzerkonto. Konrad, du hast mich nach Riga geschickt, damit ich die Spur finde, und du hast gleichzeitig dafür gesorgt, dass ich darin verdächtig aussehe.
-> 7시 11분에 추가됐어요, 즉 삭제 이후에요. 기재와 삭제는 같은 사용자 계정에 걸려 있어요. Konrad, 당신은 제가 흔적을 찾도록 저를 리가로 보내면서, 동시에 제가 그 안에서 의심받도록 만들었어요.
+**HANNA:** Nachgetragen um sieben Uhr elf, also nach der Löschung. Eintrag und Löschung hängen am selben Benutzerkonto. Konrad, du hast mich nach Riga fahren lassen, damit ich die Spur finde, und du hast gleichzeitig dafür gesorgt, dass ich darin verdächtig aussehe.
+> 7시 11분에 추가됐어요, 즉 삭제 이후에요. 기재와 삭제는 같은 사용자 계정에 걸려 있어요. Konrad, 당신은 제가 흔적을 찾도록 저를 리가로 가게 하면서, 동시에 제가 그 안에서 의심받도록 만들었어요.
 
 **KONRAD:** Das ist eine ungeheuerliche Unterstellung. Ich habe dich aus der Zelle geholt, Hanna. Ich habe angerufen, ich habe Druck gemacht, ich habe dafür gesorgt, dass du freikommst.
 > 터무니없는 모함이다. 너를 감방에서 꺼낸 게 나야, 한나. 전화하고, 압력을 넣고, 네가 풀려나도록 한 사람이 나란 말이다.
@@ -352,8 +358,8 @@
 **HANNA:** Das war mein Fehler, und ich nehme ihn auf mich. Ich frage jetzt: Sind Sie Konrad Ludwig Hollweg, geboren 1964, Enkel des Gründers des Kordon?
 > 그건 제 실수였고 제가 떠안겠어요. 지금 묻겠습니다. 당신은 1964년생 Konrad Ludwig Hollweg이고 코르도네 설립자의 외손자입니까?
 
-**KONRAD:** Ich bin der Sohn einer Frau, die sich nicht aussuchen konnte, in welche Familie sie geboren wurde. Und ich bin ein Mann, der seinem Land dreißig Jahre gedient hat. Wollen Sie dazu etwas anderes hören?
-> 나는 어떤 가문에 태어날지 선택할 수 없었던 한 여인의 아들이다. 그리고 30년 동안 조국을 위해 일한 남자고. 거기에 대해 다른 말을 듣고 싶나?
+**KONRAD:** Ich bin der Sohn einer Frau, die sich nicht aussuchen konnte, in welche Familie sie geboren wurde. Und ich bin ein Mann, der seinem Land dreißig Jahre gedient hat. Willst du dazu etwas anderes hören?
+> 나는 어떤 가문에 태어날지 선택할 수 없었던 한 여인의 아들이다. 그리고 30년 동안 조국을 위해 일한 남자고. 거기에 대해 다른 말을 듣고 싶으냐?
 
 **HANNA:** Ich möchte, dass Sie meine Frage beantworten. Alles andere dürfen Sie später vor Gericht sagen.
 > 제 질문에 답해 주셨으면 해요. 나머지는 나중에 법정에서 말씀하셔도 돼요.
@@ -393,10 +399,10 @@
 **HANNA:** Danke, Paul. Ich schaffe das.
 > 고마워, Paul. 해낼 수 있어.
 
-**KONRAD:** Es ist bemerkenswert, wie ruhig du bist. Frau Becker, wenn ich Sie schon so nennen muss. Ich habe nie bezweifelt, dass du es mal weiter bringen würdest als ich.
-> 네가 이렇게 침착하다니 놀랍구나. 베커 씨, 그렇게 불러야 한다면. 네가 언젠가 나보다 더 멀리 가리라는 건 한 번도 의심하지 않았다.
+**KONRAD:** Es ist bemerkenswert, wie ruhig du bist. Ich habe nie bezweifelt, dass du es einmal weiter bringen würdest als ich.
+> 네가 이렇게 침착하다니 놀랍구나. 네가 언젠가 나보다 더 멀리 가리라는 건 한 번도 의심하지 않았다.
 
-**HANNA:** Wenn Sie etwas sagen wollen, hören ich Ihnen zu. Mehr kann ich im Moment nicht tun.
+**HANNA:** Wenn Sie etwas sagen wollen, höre ich Ihnen zu. Mehr kann ich im Moment nicht tun.
 > 하실 말씀이 있다면 듣겠습니다. 지금 제가 할 수 있는 건 그게 전부예요.
 
 ## Szene 10 — Das Glasbüro, Milchglas · 불투명해진 유리, 이어서
@@ -436,6 +442,12 @@
 
 **HANNA:** Ich höre das als Drohung, und ich werde es als solche weitergeben. Und zugleich als Beleg dafür, dass Sie den Kordon nicht nur kennen, sondern über ihn verfügen.
 > 위협으로 듣고 있고 그렇게 전달하겠습니다. 동시에 당신이 코르도네를 알 뿐 아니라 그것을 좌지우지한다는 증거로도요.
+
+**HANNA:** Ich gebe das alles weiter, Wort für Wort, und ich werde Frau Maier bitten, Ihrem Verteidiger das Gespräch zugänglich zu machen. Sie sollen später nicht sagen können, ich hätte Ihnen etwas in den Mund gelegt.
+> 전부 한 마디도 빼지 않고 전달하고, Maier 씨에게 당신의 변호인이 이 대화를 열람할 수 있게 해 달라고 부탁하겠습니다. 제가 당신 입에 말을 넣었다고 나중에 말하지 못하게 하려고요.
+
+**KONRAD:** Du bist sogar jetzt noch gerecht zu mir. Es ist dieselbe Gründlichkeit, die ich an dir immer geschätzt habe, und sie ist der Grund, warum du am Ende gewinnst oder alles verlierst.
+> 지금까지도 나에게 공정하구나. 내가 늘 높이 샀던 바로 그 철저함이고, 그게 네가 결국 이기거나 전부 잃는 이유다.
 
 **KONRAD:** Mein Name ist nur ein Name. Mein Register ist der Schlüssel. Es liegt an dir, ob du ihn nimmst oder zerbrichst, Hanna, und du hast nicht ewig Zeit zu entscheiden.
 > 내 이름은 그저 이름일 뿐이다. 내 명부가 열쇠야. 그걸 받을지 부술지는 네게 달렸다, 한나, 그리고 결정할 시간이 영원히 있는 건 아니다.

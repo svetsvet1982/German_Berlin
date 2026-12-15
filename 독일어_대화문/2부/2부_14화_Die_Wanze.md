@@ -4,7 +4,7 @@
 - 무대: 베를린 (리히텐베르크 안전가옥, 열쇠 가게·철물점, BND 본부, 안전가옥 지하 창고)
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 도청 탐지 (TSCM, Wanzensuche)
-- 일상 대화 장면: Szene 5 (열쇠 가게에서 열쇠 복사·실린더 교체, 철물점에서 건전지 구입 — Schlüsseldienst)
+- 일상 대화 장면: Szene 6 (열쇠 가게에서 열쇠 복사·실린더 교체, 철물점에서 건전지 구입 — Schlüsseldienst)
 - 이전 화 요약: Tomáš의 혐의는 시간표 재구성으로 풀렸다. 누군가 일부러 그를 가리켰고, 숫자 판본의 배정을 아는 여섯 명(Yusuf, Sven, Hanna, Konrad, Judith, Paul) 안에 그가 있다. Konrad는 한나에게 안전가옥의 보안 점검을 지시했다.
 - 다음 화 후크: Yusuf가 도청기의 송신 시각과 Sven의 «표 파일» 수정 시각이 겹친다고 말하다 말고 회선이 끊긴다.
 
@@ -96,10 +96,10 @@
 **BERND:** Mach ich. So, drei Unterschriften, Datum, Uhrzeit. Die Kette ist sauber.
 > 그러지. 자, 서명 세 개에 날짜와 시각. 보관 사슬은 깔끔해.
 
-## Szene 3 — Büro der Sicherheitswohnung · 월요일 mittags
+## Szene 3 — Büro der Sicherheitswohnung · 월요일 오전 늦게
 
-**BERND:** Ich habe sie mir unter dem Mikroskop angesehen. Das Gehäuse ist unversehrt, aber das Batteriefach hat frische Kratzer, und der Akku ist neu. Auf dem Akku steht der Herstellungsmonat: voriges Jahr im Oktober ist er nicht, sondern vor sechs Wochen produziert worden.
-> 현미경으로 봤어. 케이스는 온전하지만 배터리 칸에 새 긁힌 자국이 있고, 배터리는 새것이야. 배터리에는 제조 월이 찍혀 있는데, 작년 시월이 아니라 육 주 전에 만든 거야.
+**BERND:** Ich habe sie mir unter dem Mikroskop angesehen. Das Gehäuse ist unversehrt, aber das Batteriefach hat frische Kratzer, und der Akku ist neu. Auf dem Akku steht der Herstellungsmonat, und der liegt gerade erst sechs Wochen zurück.
+> 현미경으로 봤어. 케이스는 온전하지만 배터리 칸에 새 긁힌 자국이 있고, 배터리는 새것이야. 배터리에는 제조 월이 찍혀 있는데, 겨우 육 주 전이야.
 
 **HANNA:** Das heißt, jemand hat den Akku ausgetauscht, und zwar vor Kurzem. Die Wanze hing also länger, aber sie war bis vor Kurzem in Betrieb gehalten worden.
 > 누군가 최근에 배터리를 교체했다는 거네. 그러니까 도청기는 더 오래 붙어 있었고, 최근까지 가동되도록 관리됐다는 뜻이고.
@@ -119,8 +119,8 @@
 **YUSUF:** Laut der Liste, die Paul mir geschickt hat: der Kassenführer Sven mit einem Schlüssel, ein Zweitschlüssel bei Lotte für den Fall, dass Sven ausfällt, und einer bei dir im Safe.
 > 파울이 보내 준 목록에 따르면 정산 담당 스벤이 열쇠 하나, 스벤이 빠질 때를 대비해 로테에게 예비 열쇠, 그리고 한나 금고에 하나 있어.
 
-**HANNA:** Meinen habe ich seit Prag nicht angefasst. Das lässt sich mit dem Safe-Protokoll belegen. Dann bleiben Sven und Lotte, und damit habe ich ein Problem, das ich ungern habe.
-> 내 열쇠는 프라하 이후 손도 안 댔어. 금고 기록으로 증명할 수 있고. 그러면 스벤과 로테가 남는데, 그건 내가 달가워하지 않는 문제야.
+**HANNA:** Meinen habe ich seit Wochen nicht angefasst. Das lässt sich mit dem Safe-Protokoll belegen. Dann bleiben Sven und Lotte, und damit habe ich ein Problem, das ich ungern habe.
+> 내 열쇠는 몇 주째 손도 안 댔어. 금고 기록으로 증명할 수 있고. 그러면 스벤과 로테가 남는데, 그건 내가 달가워하지 않는 문제야.
 
 **BERND:** Dann hilft dir jetzt das Gerät. Die SIM in der Wanze hat eine Prepaid-Nummer, die ich mit Yusuf zurückverfolge. Und was ich noch sagen muss: Ich lege mich nicht fest. Ein Schlüssel im Schrank heißt nicht, dass die Person ihn auch benutzt hat.
 > 그럼 이제 기기가 도와줄 거야. 도청기의 SIM에는 선불 번호가 있고, 유수프와 함께 추적할 거야. 그리고 덧붙일 게 있는데, 나는 단정하지 않아. 열쇠가 금전함에 있다고 해서 그 사람이 썼다는 뜻은 아니야.
@@ -134,10 +134,10 @@
 **HANNA:** Genau die Abende, an denen wir die Fassungen besprochen haben. Schreib mir die Zeiten bitte auf, Minute genau.
 > 바로 우리가 판본을 논의한 저녁들이네. 시각을 분 단위로 적어 줘.
 
-## Szene 4 — Büro des Analysechefs, BND-Zentrale (Telefon) · 월요일 am Mittag
+## Szene 4 — Büro des Analysechefs, BND-Zentrale (Telefon) · 월요일 오전 늦게
 
-**KONRAD:** Weiß, hallo, Hanna. Ich höre, Köhler hat etwas gefunden. Sag mir die kurze Fassung.
-> 콘라트입니다. 한나, 쾰러가 뭔가 찾았다고 들었다. 짧게 말해 줘.
+**KONRAD:** Weiß hier. Hallo, Hanna. Ich höre, Köhler hat etwas gefunden. Sag mir die kurze Fassung.
+> 바이스입니다. 한나, 쾰러가 뭔가 찾았다고 들었다. 짧게 말해 줘.
 
 **HANNA:** Eine Mobilfunk-Wanze hinter dem Whiteboard im Besprechungsraum, mit neuem Akku. Gesichert, versiegelt, dokumentiert. Zugang nur mit Schlüssel aus dem Kassenschrank.
 > 회의실 화이트보드 뒤에서 이동통신 도청기를 발견했습니다. 배터리는 새것이에요. 확보하고 봉인하고 기록했습니다. 접근은 금전함 열쇠로만 가능합니다.
@@ -157,7 +157,57 @@
 **KONRAD:** Gut. Aber sei fair, auch zu dir selbst. Falls es hart wird, melde dich. Ich bin den ganzen Tag erreichbar.
 > 좋아. 하지만 공정하게 해라, 너 자신에게도. 힘들어지면 연락하고. 종일 연락 가능하니까.
 
-## Szene 5 — Schlüsseldienst in Lichtenberg und Eisenwarenhandlung · 월요일 nach dem Termin
+## Szene 5 — Besprechungsraum der Sicherheitswohnung · 월요일 11시
+
+**HANNA:** Danke, dass ihr alle gekommen seid. Bitte legt die Telefone in die Metallbox an der Tür. Ich erkläre gleich, warum. Es gibt ein Problem, das uns alle betrifft.
+> 모두 와 줘서 고마워요. 휴대폰은 문 옆 금속 상자에 넣어 주세요. 이유는 곧 설명하겠습니다. 우리 모두에게 해당하는 문제가 있습니다.
+
+**SVEN:** Das klingt nach einer schlechten Bilanz. Bei mir ist immer alles stimmig, ich hoffe, du meinst nicht meine Spesenabrechnung, Hanna?
+> 안 좋은 결산 소식처럼 들리네. 난 항상 숫자가 맞는데, 설마 내 경비 정산 얘기는 아니겠지, 한나?
+
+**HANNA:** Nein, Sven. Heute Morgen hat Bernd Köhler hinter dem Whiteboard in diesem Raum eine Abhörvorrichtung gefunden. Sie ist gesichert, und sie war in den letzten Wochen mehrfach aktiv.
+> 아니야, 스벤. 오늘 아침 베른트 쾰러가 이 방 화이트보드 뒤에서 도청 장치를 발견했어. 확보했고, 최근 몇 주 동안 여러 번 가동됐어.
+
+**LOTTE:** Eine Wanze, in unserem Haus? Das ist ungeheuerlich. Wer hat sie angebracht, und wie lange wird bei uns schon zugehört?
+> 우리 집에 도청기가 있었다고요? 어처구니없군요. 누가 설치했고, 우리 얘기가 언제부터 들렸다는 겁니까?
+
+**BERND:** Das lässt sich nur teilweise sagen. Montiert wurde sie nach meiner letzten Prüfung im Frühjahr, der Akku wurde vor sechs Wochen gewechselt. Zum Anbringen und Wechseln brauchte man den Schlüssel der Schwenkhalterung oder einen Nachschlüssel.
+> 부분적으로만 말할 수 있습니다. 설치는 봄의 제 마지막 점검 이후였고, 배터리는 육 주 전에 교체됐습니다. 설치와 교체에는 거치대 열쇠나 복제 열쇠가 필요했습니다.
+
+**EFRAIM:** Verehrte Anwesende, gestatten Sie mir eine Bemerkung, die aus einem langen Leben stammt. Wer in diesem Raum spricht, vermutet bereits, dass einer von uns den Verräter spielt. Ich habe in meinem Leben mehr denunzierte Menschen gesehen als Sie alle zusammen, und ich bitte Sie: Lassen Sie uns nicht dieselben Fehler wiederholen.
+> 이 자리의 여러분, 긴 삶에서 나온 말씀을 하나 드리겠습니다. 이 방에서 말하는 사람은 이미 우리 중 한 명이 배신자 역을 한다고 짐작하고 있습니다. 저는 여러분 모두를 합친 것보다 더 많은 밀고당한 사람들을 보았고, 부탁드립니다. 같은 실수를 되풀이하지 맙시다.
+
+**HANNA:** Ich verstehe dich, Efraim, und ich will niemanden beschuldigen. Ich stelle nur Fakten fest: Der Schlüssel zur Halterung liegt im Kassenschrank, und es gibt drei Schlüssel zum Kassenschrank.
+> 이해해요, 에프라임, 그리고 누구도 비난하고 싶지 않아요. 사실만 확인하는 겁니다. 거치대 열쇠는 금전함에 있고, 금전함 열쇠는 세 개입니다.
+
+**SVEN:** Dann ist es klar, dass es auf Lotte und mich hinausläuft, denn deinen hast du ja im Safe. Ich möchte dazu sagen: Ich habe nichts zu verbergen, aber ich bin nicht begeistert, dass man jemanden, der die Kasse führt, automatisch in den Verdacht rückt.
+> 그러면 로테와 나로 좁혀진다는 게 분명하네, 네 열쇠는 금고에 있으니까. 말해 두자면, 난 숨길 게 없지만 금전을 맡았다는 이유로 자동으로 의심받는 건 달갑지 않아.
+
+**LOTTE:** Moment, Herr Albrecht. Ich habe den Zweitschlüssel nur auf ausdrücklichen Wunsch von Frau Becker bekommen, und ich habe ihn bisher nie benutzt. Das lässt sich übrigens ablesen: Das Siegel auf meinem Schlüsselbund ist noch unversehrt.
+> 잠깐요, 알브레히트 씨. 저는 예비 열쇠를 베커 씨의 명시적인 요청으로만 받았고 지금까지 한 번도 쓰지 않았어요. 참고로 그건 확인할 수 있습니다. 제 열쇠고리의 봉인이 아직 온전하거든요.
+
+**SVEN:** Das ist beruhigend zu hören, Frau Brenner, aber Siegel kann man auch neu aufkleben, das weiß niemand besser als Sie. Entschuldigung, das war nicht gegen Sie gerichtet.
+> 듣기에 안심되지만 봉인은 다시 붙일 수도 있잖아요, 브레너 박사님, 그건 박사님이 누구보다 잘 아시죠. 죄송해요, 박사님을 겨냥한 말은 아니에요.
+
+**LOTTE:** Doch, Herr Albrecht, genau gegen mich gerichtet, und ich nehme es nicht persönlich, sondern fachlich. Ich frage Sie nur eines: Wo waren Ihre Schlüssel in den letzten Wochen?
+> 아니요, 알브레히트 씨, 정확히 저를 겨냥한 말이었고, 개인적으로 받아들이지 않고 전문적으로 받아들이겠습니다. 한 가지만 묻겠어요. 최근 몇 주간 당신 열쇠는 어디 있었습니까?
+
+**SVEN:** An meinem Bund, in der Jackentasche, wie immer. Nur zweimal habe ich sie jemandem anvertraut: einmal meiner Assistentin, die in Wien die Geldkassette holte, und einmal dem Taxifahrer, weil ich die Tür nicht aufbekam, ich übertreibe nicht.
+> 열쇠고리에, 재킷 주머니에, 항상 그렇듯이요. 딱 두 번만 남에게 맡겼는데, 한 번은 빈에서 금전함을 가져오라고 조수에게, 한 번은 문이 안 열려서 택시 기사에게요. 과장 아니에요.
+
+**PAUL:** Herr Albrecht, das genügt für heute. Ich bitte alle, keine Aussagen untereinander zu treffen. Frau Maier und ich nehmen bis morgen von jedem eine kurze schriftliche Erklärung zu seinen Schlüsseln entgegen.
+> 알브레히트 씨, 오늘은 그만하면 됩니다. 서로 간에 진술하지 말아 주시길 부탁합니다. 마이어 검사님과 제가 내일까지 모두에게서 열쇠에 관한 간단한 서면 진술을 받겠습니다.
+
+**EFRAIM:** Eine schriftliche Erklärung ist ein würdiges Verfahren. In meiner Jugend hat man Menschen für weniger auf einen Hof gestellt. Das Papier ist ein Fortschritt, solange es nicht zur Waffe wird.
+> 서면 진술은 품위 있는 절차입니다. 제 젊은 시절에는 그보다 못한 일로 사람들을 마당에 세웠죠. 종이는 무기가 되지 않는 한 진보입니다.
+
+**YUSUF:** Ich muss noch etwas melden, auch wenn es die Stimmung nicht verbessert: Die SIM in der Wanze ist registriert, aber auf eine Strohfirma. Ich verfolge die Spur weiter.
+> 분위기를 좋게 하진 않겠지만 보고할 게 있어요. 도청기 SIM은 등록되어 있는데, 명의가 페이퍼 컴퍼니예요. 추적을 계속하겠습니다.
+
+**HANNA:** Danke, Yusuf. Zum Schluss: Alle Zylinder werden heute noch ausgetauscht, ihr bekommt heute Abend neue Schlüssel gegen Unterschrift. Von jetzt an gilt in diesem Haus: keine Telefone, keine Notizen in diesem Raum, und das Whiteboard bleibt leer.
+> 고마워, 유수프. 마지막으로, 모든 실린더를 오늘 안에 교체하고 여러분은 오늘 저녁 서명하고 새 열쇠를 받게 됩니다. 이제부터 이 집에서는 휴대폰 금지, 이 방에서 메모 금지이고, 화이트보드는 비워 둡니다.
+
+## Szene 6 — Schlüsseldienst in Lichtenberg und Eisenwarenhandlung · 월요일 오후
 
 **SCHLOSSER:** Guten Tag, was kann ich für Sie tun? Haben Sie sich ausgesperrt, oder soll ich einen Schlüssel nachmachen?
 > 안녕하세요, 무엇을 도와드릴까요? 문이 잠겨 못 들어가셨나요, 아니면 열쇠를 복사해 드릴까요?
@@ -198,57 +248,7 @@
 **YUSUF:** Im Pack, das ist günstiger. Und bitte die Rechnung auf diese Adresse.
 > 팩으로요, 더 싸니까요. 그리고 영수증은 이 주소로 해 주세요.
 
-## Szene 6 — Besprechungsraum der Sicherheitswohnung · 월요일 11 Uhr
-
-**HANNA:** Danke, dass Sie alle gekommen sind. Bitte legen Sie die Telefone in die Metallbox an der Tür. Ich erkläre gleich, warum. Es gibt ein Problem, das wir alle betrifft.
-> 모두 와 주셔서 고맙습니다. 휴대폰은 문 옆 금속 상자에 넣어 주세요. 이유는 곧 설명하겠습니다. 우리 모두에게 해당하는 문제가 있습니다.
-
-**SVEN:** Das klingt nach einer schlechten Bilanz. Bei mir ist immer alles stimmig, ich hoffe, du meinst nicht meine Spesenabrechnung, Hanna?
-> 안 좋은 결산 소식처럼 들리네. 난 항상 숫자가 맞는데, 설마 내 경비 정산 얘기는 아니겠지, 한나?
-
-**HANNA:** Nein, Sven. Heute Morgen hat Bernd Köhler hinter dem Whiteboard in diesem Raum eine Abhörvorrichtung gefunden. Sie ist gesichert, und sie war mindestens in zwei Wochen der letzten Zeit aktiv.
-> 아니야, 스벤. 오늘 아침 베른트 쾰러가 이 방 화이트보드 뒤에서 도청 장치를 발견했어. 확보했고, 최근 적어도 두 주 동안 가동되던 것이야.
-
-**LOTTE:** Eine Wanze, in unserem Haus? Das ist ungeheuerlich. Wer hat sie angebracht, und wie lange wird bei uns schon zugehört?
-> 우리 집에 도청기가 있었다고요? 어처구니없군요. 누가 설치했고, 우리 얘기가 언제부터 들렸다는 겁니까?
-
-**BERND:** Das lässt sich nur teilweise sagen. Montiert wurde sie nach meiner letzten Prüfung im Frühjahr, der Akku wurde vor sechs Wochen gewechselt. Zum Anbringen und Wechseln brauchte man den Schlüssel der Schwenkhalterung oder einen Nachschlüssel.
-> 부분적으로만 말할 수 있습니다. 설치는 봄의 제 마지막 점검 이후였고, 배터리는 육 주 전에 교체됐습니다. 설치와 교체에는 거치대 열쇠나 복제 열쇠가 필요했습니다.
-
-**EFRAIM:** Verehrte Anwesende, gestatten Sie mir eine Bemerkung, die aus einem langen Leben stammt. Wer in diesem Raum spricht, vermutet bereits, dass einer von uns den Verräter spielt. Ich habe in meinem Leben mehr denunzierte Menschen gesehen als Sie alle zusammen, und ich bitte Sie: Lassen Sie uns nicht dieselben Fehler wiederholen.
-> 이 자리의 여러분, 긴 삶에서 나온 말씀을 하나 드리겠습니다. 이 방에서 말하는 사람은 이미 우리 중 한 명이 배신자 역을 한다고 짐작하고 있습니다. 저는 여러분 모두를 합친 것보다 더 많은 밀고당한 사람들을 보았고, 부탁드립니다. 같은 실수를 되풀이하지 맙시다.
-
-**HANNA:** Ich verstehe Sie, Efraim, und ich will niemanden beschuldigen. Ich stelle nur Fakten fest: Der Schlüssel zur Halterung liegt im Kassenschrank, und es gibt drei Schlüssel zum Kassenschrank.
-> 이해합니다, 에프라임, 그리고 누구도 비난하고 싶지 않아요. 사실만 확인하는 겁니다. 거치대 열쇠는 금전함에 있고, 금전함 열쇠는 세 개입니다.
-
-**SVEN:** Dann ist es klar, dass es auf Lotte und mich hinausläuft, denn deinen hast du ja im Safe. Ich möchte dazu sagen: Ich habe nichts zu verbergen, aber ich bin nicht begeistert, dass man jemanden, der die Kasse führt, automatisch in den Verdacht rückt.
-> 그러면 로테와 나로 좁혀진다는 게 분명하네, 네 열쇠는 금고에 있으니까. 말해 두자면, 난 숨길 게 없지만 금전을 맡았다는 이유로 자동으로 의심받는 건 달갑지 않아.
-
-**LOTTE:** Moment, Herr Albrecht. Ich habe den Zweitschlüssel nur auf ausdrücklichen Wunsch von Frau Becker bekommen, und ich habe ihn bisher nie benutzt. Das lässt sich übrigens ablesen: Das Siegel auf meinem Schlüsselbund ist noch unversehrt.
-> 잠깐요, 알브레히트 씨. 저는 예비 열쇠를 베커 씨의 명시적인 요청으로만 받았고 지금까지 한 번도 쓰지 않았어요. 참고로 그건 확인할 수 있습니다. 제 열쇠고리의 봉인이 아직 온전하거든요.
-
-**SVEN:** Das ist beruhigend zu hören, Frau Brenner, aber Siegel kann man auch neu aufkleben, das weiß niemand besser als Sie. Entschuldigung, das war nicht gegen Sie gerichtet.
-> 듣기에 안심되지만 봉인은 다시 붙일 수도 있잖아요, 브레너 박사님, 그건 박사님이 누구보다 잘 아시죠. 죄송해요, 박사님을 겨냥한 말은 아니에요.
-
-**LOTTE:** Doch, Herr Albrecht, genau gegen mich gerichtet, und ich nehme es nicht persönlich, sondern fachlich. Ich frage Sie nur eines: Wo waren Ihre Schlüssel in den letzten Wochen?
-> 아니요, 알브레히트 씨, 정확히 저를 겨냥한 말이었고, 개인적으로 받아들이지 않고 전문적으로 받아들이겠습니다. 한 가지만 묻겠어요. 최근 몇 주간 당신 열쇠는 어디 있었습니까?
-
-**SVEN:** An meinem Bund, in der Jackentasche, wie immer. Nur zweimal habe ich sie jemandem anvertraut: einmal meiner Assistentin, die in Wien die Geldkassette holte, und einmal dem Taxifahrer, weil ich die Tür nicht aufbekam, ich übertreibe nicht.
-> 열쇠고리에, 재킷 주머니에, 항상 그렇듯이요. 딱 두 번만 남에게 맡겼는데, 한 번은 빈에서 금전함을 가져오라고 조수에게, 한 번은 문이 안 열려서 택시 기사에게요. 과장 아니에요.
-
-**PAUL:** Herr Albrecht, das genügt für heute. Ich bitte alle, keine Aussagen untereinander zu treffen. Frau Maier und ich nehmen bis morgen von jedem eine kurze schriftliche Erklärung zu seinen Schlüsseln entgegen.
-> 알브레히트 씨, 오늘은 그만하면 됩니다. 서로 간에 진술하지 말아 주시길 부탁합니다. 마이어 검사님과 제가 내일까지 모두에게서 열쇠에 관한 간단한 서면 진술을 받겠습니다.
-
-**EFRAIM:** Eine schriftliche Erklärung ist ein würdiges Verfahren. In meiner Jugend hat man Menschen für weniger auf einen Hof gestellt. Das Papier ist ein Fortschritt, solange es nicht zur Waffe wird.
-> 서면 진술은 품위 있는 절차입니다. 제 젊은 시절에는 그보다 못한 일로 사람들을 마당에 세웠죠. 종이는 무기가 되지 않는 한 진보입니다.
-
-**YUSUF:** Ich muss noch etwas melden, auch wenn es die Stimmung nicht verbessert: Die SIM in der Wanze ist registriert, aber auf eine Strohfirma. Ich verfolge die Spur weiter.
-> 분위기를 좋게 하진 않겠지만 보고할 게 있어요. 도청기 SIM은 등록되어 있는데, 명의가 페이퍼 컴퍼니예요. 추적을 계속하겠습니다.
-
-**HANNA:** Danke, Yusuf. Zum Schluss: Alle Zylinder wurden ausgetauscht, Sie bekommen heute neue Schlüssel gegen Unterschrift. Von jetzt an gilt in diesem Haus: keine Telefone, keine Notizen in diesem Raum, und das Whiteboard bleibt leer.
-> 고마워, 유수프. 마지막으로, 모든 실린더를 교체했고 여러분은 오늘 서명을 하고 새 열쇠를 받게 됩니다. 이제부터 이 집에서는 휴대폰 금지, 이 방에서 메모 금지이고, 화이트보드는 비워 둡니다.
-
-## Szene 7 — Küche der Sicherheitswohnung · 월요일 nachmittags
+## Szene 7 — Küche der Sicherheitswohnung · 월요일 오후
 
 **LOTTE:** Hanna, hast du einen Moment? Ich möchte nicht, dass wir in diesem Haus nur über die Köpfe der anderen reden. Setz dich, ich koche uns einen Tee.
 > 한나, 잠깐 시간 있어? 이 집에서 남들 머리 위로만 이야기하고 싶지 않아. 앉아, 차 끓여 줄게.
@@ -280,7 +280,7 @@
 **HANNA:** Danke für den Tee und für das offene Gespräch. Ich schreibe dein Zitat nicht ins Protokoll, aber ich merke es mir.
 > 차와 솔직한 대화 고마워. 네 말은 조서에 적진 않겠지만 기억해 둘게.
 
-## Szene 8 — Büro der Sicherheitswohnung · 월요일 spätnachmittags
+## Szene 8 — Büro der Sicherheitswohnung · 월요일 늦은 오후
 
 **SVEN:** Hanna, störe ich? Ich wollte dir meine Schlüssel persönlich übergeben, bevor du sie mir wegnimmst. Das ist sicher einfacher für alle, als wenn man mir heimlich die Taschen durchsucht.
 > 한나, 방해되니? 네가 내 열쇠를 가져가기 전에 직접 건네주려고 왔어. 몰래 내 주머니를 뒤지는 것보다 모두에게 쉬울 테니까.
@@ -312,7 +312,7 @@
 **HANNA:** Danke, ich verzichte. Aber ich merke mir das Rezept.
 > 고맙지만 사양할게. 하지만 레시피는 기억해 둘게.
 
-## Szene 9 — Kellerraum des Sicherheitshauses · 월요일 abends
+## Szene 9 — Kellerraum des Sicherheitshauses · 월요일 저녁
 
 **BERND:** Hier unten im Keller ist das Funkprotokoll aus dem Analysator ausgelesen worden. Ich habe alle vier Sendefenster, und die Wanze hat bei jedem Fenster mehrere Minuten lang gesendet, also hat in diesen Minuten jemand im Raum gesprochen.
 > 이 지하에서 분석기의 전파 기록을 읽어 냈어. 송신 구간이 네 개인데, 구간마다 도청기가 몇 분씩 송신했어. 그러니까 그 시간에 누군가 방에서 말을 했다는 뜻이야.
@@ -338,7 +338,7 @@
 **HANNA:** Dann muss ich schneller sein, ohne unvorsichtig zu werden. Gute Nacht, Bernd, und danke für alles.
 > 그럼 신중함을 잃지 않으면서 더 빨라져야겠네. 잘 가, 베른트, 모든 것 고마워.
 
-## Szene 10 — Videoverbindung, Analyseraum der BND-Zentrale · 월요일 spät
+## Szene 10 — Videoverbindung, Analyseraum der BND-Zentrale · 월요일 밤
 
 **YUSUF:** Hanna, hörst du mich? Ich sitze im Analyseraum und habe die Prepaid-Nummer der SIM-Karte nachverfolgt. Sie führt zu einer Firma in Zürich, die erst vor drei Monaten registriert wurde.
 > 한나, 들려? 나는 분석실에 있고 SIM 카드의 선불 번호를 추적했어. 겨우 석 달 전에 등록된 취리히의 한 회사로 이어져.
@@ -346,10 +346,10 @@
 **HANNA:** Wieder die Schweiz. Wer ist eingetragen?
 > 또 스위스네. 누가 등록돼 있어?
 
-**YUSUF:** Ein Treuhänder, der selbst nichts sagt, und ein Domizilgeber. Das ist nicht der Punkt. Der Punkt ist das hier: Ich habe die Funkzeiten, die Bernd mir geschickt hat, mit den Zugriffsprotokollen unserer Cloud verglichen. Am Dienstag um dreizehn nach zehn wurde Svens Datei «Zahlen_final» zuletzt gespeichert.
-> 명의 수탁자는 아무 말도 안 하고 주소만 대 주는 업체야. 그게 요점이 아냐. 요점은 이거야. 베른트가 보내 준 전파 시각을 우리 클라우드의 접속 기록과 비교했어. 화요일 10시 13분에 스벤의 "Zahlen_final" 파일이 마지막으로 저장됐어.
+**YUSUF:** Ein Treuhänder, der selbst nichts sagt, und ein Domizilgeber. Das ist nicht der Punkt. Der Punkt ist das hier: Ich habe die Funkzeiten, die Bernd mir geschickt hat, mit den Zugriffsprotokollen unserer Cloud verglichen. Am Dienstag um zweiundzwanzig Uhr dreizehn wurde Svens Datei «Zahlen_final» zuletzt gespeichert.
+> 명의 수탁자는 아무 말도 안 하고 주소만 대 주는 업체야. 그게 요점이 아냐. 요점은 이거야. 베른트가 보내 준 전파 시각을 우리 클라우드의 접속 기록과 비교했어. 화요일 22시 13분에 스벤의 "Zahlen_final" 파일이 마지막으로 저장됐어.
 
-**HANNA:** Zweiundzwanzig Uhr dreizehn. Das ist die Minute, in der die Wanze zu senden begann.
+**HANNA:** Zweiundzwanzig Uhr dreizehn. Das ist genau die Minute, in der die Wanze zu senden begann.
 > 22시 13분이라면, 도청기가 송신을 시작한 바로 그 분이잖아.
 
 **YUSUF:** Genau, und an den anderen beiden Abenden ist es ähnlich. Die Sendezeiten der Wanze und die Änderungszeiten seiner Tabelle überlappen sich so genau, dass ich nachrechnen muss, ob das Zufall sein kann. Hanna, ich glaube, das ist
@@ -363,19 +363,19 @@
 | # | Deutsch | 한국어 |
 |---|---|---|
 | 1 | eine Wanze aufspüren | 도청기를 찾아내다 |
-| 2 | den Raum auf Abhörtechnik überprüfen | 방의 도청 장치를 점검하다 |
+| 2 | die Wanzensuche | 도청기 수색 |
 | 3 | der Spektrumanalysator | 스펙트럼 분석기 |
-| 4 | die Akkus (Batterie) wechseln | 배터리를 교체하다 |
-| 5 | Spuren sichern | 흔적을 확보하다 |
-| 6 | die Beweisliste führen | 증거 목록을 작성하다 |
-| 7 | einen Fund dokumentieren | 발견물을 기록하다 |
+| 4 | den Akku wechseln | 배터리를 교체하다 |
+| 5 | Spuren verwischen | 흔적을 지우다 |
+| 6 | die Beweisliste | 증거 목록 |
+| 7 | einen Fund fotografieren | 발견물을 사진으로 남기다 |
 | 8 | Zugang zum Kassenschrank haben | 금전함에 접근할 수 있다 |
-| 9 | einen Nachschlüssel anfertigen | 복제 열쇠를 만들다 |
+| 9 | einen Nachschlüssel haben | 복제 열쇠를 가지고 있다 |
 | 10 | die Sicherungskarte | 보안 카드 |
 | 11 | den Zylinder austauschen | 실린더를 교체하다 |
 | 12 | eine schriftliche Erklärung abgeben | 서면 진술을 제출하다 |
 | 13 | in den Verdacht rücken | 의심을 받게 되다 |
-| 14 | die Rechnung auf eine Adresse ausstellen | 영수증을 특정 주소로 발급하다 |
+| 14 | eine Quittung mit Firmenanschrift | 상호 주소가 적힌 영수증 |
 | 15 | sich überlappen | 서로 겹치다 |
 | 16 | die Sendezeit | 송신 시각 |
 

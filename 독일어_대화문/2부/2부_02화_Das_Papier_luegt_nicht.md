@@ -1,15 +1,16 @@
 # 2부 2화 — Das Papier lügt nicht (종이는 거짓말하지 않는다)
 
 - 시즌: 2부 «Die Sieben» · 2/15화
-- 무대: 모아비트 문서 복원 공방, 모아비트 주말 장터, 전화 연결(문서 보관소)
+- 무대: 모아비트 문서 복원 공방, 차 안·전화 연결(문서 보관소·Konrad), 모아비트 주말 장터
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1, 전문 약 20%: 감정 용어)
 - 첩보 기술: 문서 감정(종이·잉크·워터마크 분석)
-- 일상 대화 장면: Szene 8 (주말 장터에서 채소·치즈 사기)
+- 일상 대화 장면: Szene 10 (주말 장터에서 채소·치즈 사기)
 - 이전 화 요약: 한나는 번호 4471/68이 어머니 Renate의 정보원 등록 번호임을 Konrad와 Judith에게 보고했고, 이해충돌 조건 아래 «Arbeitsgruppe Septett»의 팀장직을 유지한다. 후보 명단 맨 위의 문서 감정가 Lotte Brenner에게 전화를 걸어 면담 약속을 잡았다.
 - 다음 화 후크: 사본 하단의 지워진 서명 흔적과 숫자 열. Lotte가 장부 전문가로 Sven Albrecht를 추천한다.
 
 ## 등장인물
 - **HANNA** — Hanna Becker, BND 요원, 팀장. Lotte에게는 처음이라 Sie.
+- **KONRAD** — Konrad Weiß, BND 분석부장. 전화로 보고를 받는다. 한나와 du.
 - **YUSUF** — Yusuf Demir, 데이터·사이버 분석가. 한나와는 du, Lotte에게는 Sie.
 - **LOTTE** — Dr. Lotte Brenner, 60대 초 문서 복원·감정가. 느리고 교사 같은 말투. 모두에게 Sie.
 - **INES** — Ines Lorenz, 슈타지 문서 보관소 아키비스트. 규정에 엄격한 한나의 조력자. 한나와 du.
@@ -24,11 +25,11 @@
 **HANNA:** Genau deshalb ist sie auf Platz eins der Liste. Wer so ein Schild hängt, schreibt auch ein Gutachten, das man nicht mehr umdeuten kann. Hast du die Tasche mit dem Originalblatt?
 > 바로 그래서 명단 1순위야. 이런 간판을 거는 사람은 다시는 달리 해석할 수 없는 감정서를 써. 원본 한 장이 든 가방은 가져왔어?
 
-**YUSUF:** Die Mappe mit dem Blatt liegt in der säurefreien Hülle, und die Hülle liegt in diesem Metallkoffer. Das Blatt hat uns die Zürcher Staatsanwaltschaft im Rahmen der Rechtshilfe befristet überlassen. Bis Freitag müssen wir es zurückgeben, mit Übergabeprotokoll.
+**YUSUF:** Die Mappe mit dem Blatt liegt in der säurefreien Hülle, und die Hülle liegt in diesem Metallkoffer. Das Blatt hat uns die Zürcher Staatsanwaltschaft im Rahmen der Rechtshilfe befristet überlassen. Bis nächsten Montag müssen wir es zurückgeben, mit Übergabeprotokoll.
 > 원본이 든 폴더는 산 없는 보호 커버에 넣어서 이 금속 가방에 들어 있어. 취리히 검찰이 사법공조 틀 안에서 기한부로 빌려준 문서야. 금요일까지 인계 기록과 함께 돌려줘야 해.
 
-**HANNA:** Dann haben wir vier Tage. Das reicht, wenn Frau Brenner mitspielt. Ich möchte, dass du dich im Gespräch zurückhältst, Yusuf. Sie ist keine Person, bei der man mit Witzen anfängt.
-> 그러면 나흘이야. 브렌너 박사님이 협조하면 충분해. 대화 중에는 네가 좀 자제해 줬으면 해, 유수프. 농담으로 시작할 상대가 아니야.
+**HANNA:** Dann haben wir knapp eine Woche. Das reicht, wenn Frau Brenner mitspielt. Ich möchte, dass du dich im Gespräch zurückhältst, Yusuf. Sie ist keine Person, bei der man mit Witzen anfängt.
+> 그러면 일주일 가까이 있네. 브렌너 박사님이 협조하면 충분해. 대화 중에는 네가 좀 자제해 줬으면 해, 유수프. 농담으로 시작할 상대가 아니야.
 
 **YUSUF:** Ich klingle nur und lächle höflich. Meine Witze habe ich im Auto gelassen. Aber falls sie mich fragt, ob ich das Papier angefasst habe, sage ich die Wahrheit: nur mit Handschuhen.
 > 벨만 누르고 정중하게 웃을게. 농담은 차에 두고 왔어. 그래도 내가 종이를 만졌냐고 물으면 사실대로 말할게. 장갑을 끼고만 만졌다고.
@@ -44,8 +45,8 @@
 **LOTTE:** «Echt» ist eine ungenaue Frage. Entweder ist es ein Dokument, das zu der Zeit entstanden ist, die es vorgibt, oder es ist eines, das später hergestellt wurde. Oder es ist beides zugleich, nämlich eine spätere Abschrift eines echten Originals. Das sind drei unterschiedliche Fragen.
 > 「진짜」는 부정확한 질문이에요. 문서가 겉보기의 시기에 만들어졌거나, 나중에 만들어졌거나, 아니면 둘 다예요. 진짜 원본을 나중에 옮겨 적은 사본인 경우죠. 서로 다른 세 가지 질문입니다.
 
-**HANNA:** Dann stellen wir alle drei. Ich muss allerdings gleich eines klarstellen: Die Unterlagen unterliegen Auflagen. Das Blatt geht am Freitag zurück nach Zürich, und jeder Schritt Ihrer Untersuchung muss dokumentiert werden.
-> 그럼 셋 다 묻겠습니다. 다만 먼저 분명히 해 둬야 할 게 있어요. 이 자료에는 조건이 붙어 있습니다. 종이는 금요일에 취리히로 돌아가야 하고, 박사님 조사의 모든 단계가 기록되어야 합니다.
+**HANNA:** Dann stellen wir alle drei. Ich muss allerdings gleich eines klarstellen: Die Unterlagen unterliegen Auflagen. Das Blatt geht am Montag zurück nach Zürich, und jeder Schritt Ihrer Untersuchung muss dokumentiert werden.
+> 그럼 셋 다 묻겠습니다. 다만 먼저 분명히 해 둬야 할 게 있어요. 이 자료에는 조건이 붙어 있습니다. 종이는 월요일에 취리히로 돌아가야 하고, 박사님 조사의 모든 단계가 기록되어야 합니다.
 
 **LOTTE:** Dokumentation ist mein Handwerk. Ich fotografiere jeden Arbeitsschritt, notiere Datum, Uhrzeit, Gerät und Einstellung. Ohne Messprotokoll ist ein Gutachten wertlos. Sie bekommen auch das Rohmaterial, damit jeder andere Sachverständige meine Arbeit nachprüfen kann.
 > 기록은 제 직업의 기본이에요. 모든 작업 단계를 촬영하고 날짜, 시각, 기기, 설정을 적어 둡니다. 측정 기록이 없는 감정서는 가치가 없어요. 다른 감정인이 제 작업을 검증할 수 있도록 원자료도 드리겠습니다.
@@ -96,6 +97,24 @@
 
 **LOTTE:** Sehr gut gefragt. Das ist die künstliche Alterung. Man hat das Blatt mit Tee oder Kaffee gefärbt und danach getrocknet. Unter der UV-Lampe sehen Sie, dass die braune Verfärbung gleichmäßig ist und die Fasern nicht angegriffen hat. Echte Alterung schädigt die Faser von innen. Und hier fehlt etwas, was in einem Aktenstück aus den Fünfzigern zu erwarten wäre: Rostspuren einer Heftklammer.
 > 아주 좋은 질문이에요. 인공 노화입니다. 종이를 차나 커피로 염색해 말린 거예요. 자외선에서 보면 갈색 변색이 고르고 섬유가 손상되지 않았어요. 진짜 노화는 섬유를 안에서부터 해칩니다. 그리고 1950년대 문서에서 기대할 만한 게 없어요. 스테이플러 철심의 녹 자국이요.
+
+**HANNA:** Eine Frage zur Schrift selbst. Der Text ist maschinengeschrieben. Lässt sich auch die Schreibmaschine zeitlich einordnen?
+> 글씨 자체에 대해 질문이에요. 본문은 타자기로 쳤어요. 타자기로도 시기를 가늠할 수 있나요?
+
+**LOTTE:** Bei dem Typenbild ja. Es ist keine Schreibmaschine, sondern ein Nadeldrucker oder ein früher Tintenstrahldrucker, so wie man sie Anfang der neunziger Jahre benutzte. Unter dem Mikroskop erkennt man einzelne Punkte, die sich zu Buchstaben formen. Ein Typenhebel hinterlässt dagegen einen geschlossenen Abdruck mit leichter Prägung.
+> 활자 모양을 보면 가능해요. 타자기가 아니라 1990년대 초에 쓰던 바늘식 프린터나 초기 잉크젯 프린터예요. 현미경으로 보면 글자를 이루는 개별 점이 보여요. 타자기의 활자 막대는 약간의 요철이 있는 닫힌 자국을 남기죠.
+
+**YUSUF:** Also hat jemand versucht, mit einem Computer eine Schreibmaschinenschrift nachzuahmen? Das ist ziemlich aufwendig.
+> 그러니까 누군가 컴퓨터로 타자기 글씨를 흉내 내려 했다는 거네요? 꽤 공이 들었겠어요.
+
+**LOTTE:** Aufwendig und gleichzeitig nachlässig. Man hat an den Details gespart, die ein Laie nicht sieht: den Papierfasern, der Tinte, dem Druckbild. Ein guter Fälscher denkt an alles. Dieser hier wollte nur, dass das Blatt auf den ersten Blick glaubwürdig wirkt.
+> 공이 들었으면서 동시에 허술해요. 비전문가가 못 보는 부분, 종이 섬유와 잉크와 인쇄 상태에서 절약했죠. 훌륭한 위조범은 모든 걸 생각해요. 이 사람은 첫눈에 믿을 만해 보이기만을 원했어요.
+
+**HANNA:** Und trotzdem hat es zwanzig Jahre lang funktioniert. Niemand hat es bezweifelt, weil niemand die Papierfasern angeschaut hat.
+> 그래도 20년 넘게 통했네요. 아무도 종이 섬유를 들여다보지 않았기에 아무도 의심하지 않았던 거죠.
+
+**LOTTE:** Weil niemand darauf kam, dass die Form lügen könnte, wenn der Inhalt stimmt. Das ist die Schwäche von uns allen. Wir lesen zuerst den Text und schauen erst danach auf das Papier. Ich mache es umgekehrt.
+> 내용이 맞는데 형식이 거짓일 수 있다고 아무도 생각하지 않았기 때문이에요. 우리 모두의 약점이죠. 우리는 먼저 글을 읽고 나서야 종이를 봐요. 저는 반대로 합니다.
 
 ## Szene 4 — Am Telefon mit dem Archiv · 같은 날 정오, 공방 안뜰에서 통화
 
@@ -164,6 +183,18 @@
 **HANNA:** Oder beides. Das ist eine gute Frage für unsere Arbeitsgruppe. Frau Brenner, ich möchte Sie nun ganz offen fragen: Würden Sie bei uns mitarbeiten?
 > 아니면 둘 다겠죠. 우리 작업반에 좋은 질문이에요. 브렌너 박사님, 이제 솔직하게 여쭙겠습니다. 저희와 함께 일해 주시겠습니까?
 
+**YUSUF:** Darf ich die Struktur auf dem Whiteboard nachzeichnen? Ich hasse Tabellen. Ich verstehe Beziehungen erst, wenn ich Pfeile sehe.
+> 화이트보드에 구조를 따라 그려도 될까요? 저는 표가 싫어요. 화살표를 봐야 관계를 이해하거든요.
+
+**LOTTE:** Tun Sie das. Aber zeichnen Sie nur, was auf dem Blatt steht, und markieren Sie Vermutungen in einer anderen Farbe. Sonst verwechselt man später Befund und Interpretation.
+> 그렇게 하세요. 다만 종이에 있는 것만 그리고 추측은 다른 색으로 표시하세요. 안 그러면 나중에 소견과 해석이 뒤섞이니까요.
+
+**YUSUF:** Schwarz für den Befund, rot für die Vermutung. So, hier laufen die Linien von sechs Stiftungen auf die Lindenhof-Stiftung zu, und von der Lindenhof-Stiftung gehen zwei Linien wieder hinaus. Es sieht aus wie ein Trichter.
+> 소견은 검정, 추측은 빨강으로요. 자, 여기 여섯 재단에서 나온 선들이 린덴호프 재단으로 모이고, 린덴호프에서는 선 두 개가 다시 나가요. 깔때기처럼 보이네요.
+
+**HANNA:** Ein Trichter, in den Geld fließt und aus dem es anders wieder herauskommt. Das ist die klassische Form einer Drehscheibe. Wir sollten für die nächste Besprechung eine Karte erstellen und die Pfeile nummerieren.
+> 돈이 흘러 들어가고 다른 형태로 다시 나오는 깔때기라. 허브의 전형적인 모양이네요. 다음 회의를 위해 지도를 만들어 화살표에 번호를 붙여야겠어요.
+
 ## Szene 6 — Die Bedingungen · 같은 날 오후, 공방의 작은 부엌
 
 **LOTTE:** Ich koche zuerst einen Tee. Wer über Bedingungen verhandelt, sollte dabei etwas Warmes in der Hand haben. Darjeeling oder Pfefferminze?
@@ -231,7 +262,56 @@
 **HANNA:** Interessant. Sein Name steht bereits auf unserer Liste. Dann sehen wir uns die Zahlenreihe an, sobald Yusuf sie aufbereitet hat.
 > 흥미롭네요. 그 이름은 이미 우리 명단에 있습니다. 그러면 유수프가 처리하는 대로 숫자 열을 보겠습니다.
 
-## Szene 8 — Wochenmarkt Moabit · 토요일 오전, 모아비트 주말 장터 (일상 장면)
+## Szene 8 — Im Dienstwagen · 같은 날 저녁, 공방에서 돌아오는 차 안
+
+**YUSUF:** Ich muss sagen, ich war ein bisschen eingeschüchtert. Ich habe selten so viel über ein einzelnes Blatt Papier gelernt. Und ich dachte immer, ich sei der Pedant im Team.
+> 솔직히 조금 주눅이 들었어요. 종이 한 장에서 이렇게 많은 걸 배운 건 처음이에요. 팀에서 내가 가장 깐깐한 줄 알았는데.
+
+**HANNA:** Du bist ein Pedant für Daten, sie ist es für Material. Das ergänzt sich. Wichtig ist, dass wir ihre Arbeitsweise respektieren und sie nicht drängen. Sie hat gesagt, ein Ergebnis sei ein Ergebnis, auch wenn es unbequem ist.
+> 넌 데이터에 깐깐하고 그분은 재료에 깐깐하지. 서로 보완돼. 중요한 건 그분의 작업 방식을 존중하고 재촉하지 않는 거야. 불편해도 결과는 결과라고 하셨잖아.
+
+**YUSUF:** Und die Sache mit 1992, den Berliner Dienststellen. Das ist doch kein Zufall, oder? Ines hat gesagt, in dieser Zeit sei viel verschwunden.
+> 1992년 베를린 관서 얘기도 있고. 우연은 아니겠죠? 이네스가 그 시기에 많은 게 사라졌다고 했잖아요.
+
+**HANNA:** Es ist ein Anhaltspunkt, kein Beleg. Ein Papier, das in Berlin weit verbreitet war, beweist noch nichts über den Fälscher. Ich möchte nicht in die Falle tappen, aus einer Gleichzeitigkeit einen Zusammenhang zu machen.
+> 단서이지 증거는 아니야. 베를린에서 널리 쓰이던 종이라는 사실만으로는 위조범에 대해 아무것도 증명되지 않아. 동시성에서 인과를 만들어 내는 함정에 빠지고 싶지 않아.
+
+**YUSUF:** Gut gesagt. Dann ist unser Auftrag für heute eine Zusammenfassung für Konrad, die nur Befunde enthält. Soll ich sie aufsetzen, während du fährst?
+> 좋은 말이야. 그럼 오늘 우리 일은 소견만 담은 콘라트용 요약이네. 네가 운전하는 동안 내가 작성할까?
+
+**HANNA:** Ich rufe ihn lieber an. Bei dieser Sache möchte ich, dass er meine Stimme hört, nicht nur den Text. Halt mir bitte das Telefon.
+> 차라리 전화할게. 이번 건은 텍스트만이 아니라 내 목소리를 듣게 하고 싶어. 전화기 좀 들어 줘.
+
+## Szene 9 — Am Telefon mit Konrad · 같은 날 저녁, 차 안 스피커폰
+
+**KONRAD:** Weiß. Hanna, ich habe auf deinen Anruf gewartet. Wie war es bei Frau Brenner?
+> 바이스입니다. 한나, 네 전화를 기다리고 있었다. 브렌너 박사님은 어땠니?
+
+**HANNA:** Besser, als ich gehofft hatte. Das Blatt aus Zürich ist keine Originalurkunde, sondern eine Reinschrift, die frühestens 1991 entstanden ist. Papier, Tinte und Druckbild sind modern und wurden künstlich gealtert. Der Inhalt könnte dennoch auf einem echten Dokument der fünfziger Jahre beruhen.
+> 기대보다 좋았어요. 취리히의 종이는 원본 문서가 아니라 빨라야 1991년에 만들어진 정서본이에요. 종이, 잉크, 인쇄 상태는 모두 현대의 것이고 인공으로 낡게 했어요. 내용은 그래도 1950년대의 진짜 문서에 바탕을 뒀을 수 있어요.
+
+**KONRAD:** Das heißt, jemand hat in den frühen Neunzigern bewusst eine Liste neu hergestellt und sie älter aussehen lassen, als sie ist. Warum sollte man so etwas tun?
+> 그러니까 누군가 90년대 초에 일부러 명단을 새로 만들고 실제보다 오래돼 보이게 했다는 거구나. 왜 그런 일을 했을까?
+
+**HANNA:** Dafür haben wir erst Hypothesen: um das Original zu verbergen, um eine Version zu schaffen, die man herzeigen kann, oder um etwas zu ergänzen, das im Original fehlte. Frau Brenner arbeitet gerade an der Auswertung. Sie hat außerdem eine ausgelöschte Zahlenreihe am unteren Rand gefunden.
+> 그에 대해서는 아직 가설뿐이에요. 원본을 숨기려고, 내보일 수 있는 판본을 만들려고, 아니면 원본에 없던 걸 보충하려고요. 박사님이 지금 분석 중이에요. 또 아래쪽에서 지워진 숫자 열을 찾았습니다.
+
+**KONRAD:** Und sie arbeitet mit?
+> 그리고 함께 일하는 거니?
+
+**HANNA:** Unter drei Bedingungen: überprüfbare Methoden, Unabhängigkeit und die Kenntnis der übrigen Teammitglieder. Ich habe allem zugestimmt. Sie schickt uns am Abend einen Vertragsentwurf.
+> 세 가지 조건 아래서요. 검증 가능한 방법, 독립성, 다른 팀원에 대한 정보요. 모두 동의했어요. 저녁에 계약 초안을 보내 주실 거예요.
+
+**KONRAD:** Ich lese ihn heute noch und reiche ihn bei Frau Maier ein. Erstklassig, Hanna. Das ist ein gutes Fundament. Wer folgt?
+> 오늘 중으로 읽고 마이어 검사님께 제출하겠다. 훌륭하구나, 한나. 좋은 토대야. 다음은 누구니?
+
+**HANNA:** Sven Albrecht. Frau Brenner hat ihn unabhängig von uns empfohlen, und der Name stand ohnehin auf unserer Liste. Die Zahlenreihe braucht einen, der Kontoformate liest.
+> 스벤 알브레히트요. 박사님이 저희와 별개로 추천하셨고, 어차피 우리 명단에 있던 이름이에요. 숫자 열은 계좌 형식을 읽을 줄 아는 사람이 필요해요.
+
+**KONRAD:** Dann sprich ihn an. Ich warte auf Pauls Wiener Auskunft, bevor wir etwas Verbindliches vereinbaren, aber ein erstes Gespräch ist unproblematisch. Gute Arbeit heute. Und iss etwas Ordentliches, du klingst, als hättest du seit dem Frühstück nichts mehr gehabt.
+> 그럼 그에게 말을 걸어라. 구속력 있는 걸 약속하기 전에 파울의 빈 쪽 회신을 기다리겠지만, 첫 면담은 문제없다. 오늘 수고했다. 그리고 제대로 된 걸 먹어라, 아침 이후 아무것도 못 먹은 목소리다.
+
+## Szene 10 — Wochenmarkt Moabit · 토요일 오전, 모아비트 주말 장터 (일상 장면)
 
 **HANNA:** Guten Morgen. Ich hätte gern ein Kilo Tomaten, einen Bund Petersilie und zwei Gurken, bitte. Sind die Tomaten aus der Region?
 > 안녕하세요. 토마토 1킬로, 파슬리 한 단, 오이 두 개 주세요. 토마토는 이 지역 것인가요?
@@ -275,7 +355,30 @@
 **HANNA:** Nicht zu laut. Ich möchte nicht, dass das halbe Marktgelände weiß, woran wir arbeiten.
 > 너무 큰 소리로 말하지 마. 시장 절반이 우리가 무슨 일을 하는지 알게 하고 싶지 않아.
 
-## Szene 9 — Abends am Telefon · 토요일 저녁, 한나의 집
+## Szene 11 — Videoanruf mit Yusuf · 토요일 저녁, 한나의 거실
+
+**YUSUF:** So, ich sitze auf dem Sofa, du sitzt auf deinem, und zwischen uns liegt ein Stück Berlin. Hast du mich? Ich teile jetzt meinen Bildschirm.
+> 자, 난 소파에 앉아 있고 너도 네 소파에 있고, 우리 사이엔 베를린 한 조각이 있어. 내 화면 보여? 이제 화면 공유할게.
+
+**HANNA:** Ich sehe ein graues Rechteck mit hellen Schlieren. Das ist das Infrarotbild.
+> 밝은 줄무늬가 있는 회색 직사각형이 보여. 적외선 영상이네.
+
+**YUSUF:** Genau. Ich habe den Kontrast angehoben und das Rauschen reduziert. Die Schritte stehen in einem Protokoll, jede Änderung ist rückgängig zu machen, ich habe es Frau Brenners Regeln entsprechend gemacht. Hier unten, siehst du eine Reihe von Zeichen? Acht von zwölf Ziffern kann ich lesen.
+> 맞아. 대비를 높이고 잡음을 줄였어. 단계는 모두 기록에 남겼고 변경은 전부 되돌릴 수 있어, 브렌너 박사님의 규칙에 맞춰서 했어. 여기 아래쪽에 문자열 보여? 열두 자리 중 여덟 자리는 읽을 수 있어.
+
+**HANNA:** Behalte sie für dich, bis Herr Albrecht sie sieht. Ich möchte nicht, dass wir vorschnell etwas hineinlesen. Wie sicher sind die acht Ziffern?
+> 알브레히트 씨가 볼 때까지 너만 알고 있어. 우리가 성급하게 뭔가를 끼워 넣어 읽는 건 원치 않아. 그 여덟 자리는 얼마나 확실해?
+
+**YUSUF:** Fünf davon sehr sicher, drei wahrscheinlich. Der Rest ist Rauschen oder Radiergummi. Ich habe daneben die Aufnahmen mit unterschiedlichem Infrarotfilter gelegt, damit man sieht, dass es kein Artefakt ist. Wenn es ein Konto ist, wird es Albrecht erkennen.
+> 다섯 자리는 아주 확실하고 세 자리는 아마도야. 나머지는 노이즈거나 지우개 흔적이고. 아티팩트가 아니라는 걸 보여 주려고 다른 적외선 필터로 찍은 영상도 옆에 놓았어. 계좌라면 알브레히트가 알아볼 거야.
+
+**HANNA:** Gut. Dann wirst du am Montag mit mir ins Café gehen und danebensitzen, wenn ich mit ihm spreche. Aber du sagst kein Wort, wenn ich es nicht tue.
+> 좋아. 그러면 월요일에 나랑 카페에 가서 내가 그와 이야기할 때 옆에 앉아 있어. 단, 내가 시키지 않으면 한마디도 하지 마.
+
+**YUSUF:** Ein Auftrag ohne Pointe. Das wird schwer, aber ich versuche es.
+> 농담 없는 임무라니. 어렵겠지만 해 볼게.
+
+## Szene 12 — Abends am Telefon · 토요일 저녁, 한나의 집
 
 **LOTTE:** Brenner. Ich rufe an, weil ich Ihnen das Messprotokoll schicke und noch eine Beobachtung nachtragen möchte. Haben Sie einen Moment?
 > 브렌너입니다. 측정 기록을 보내 드리면서 관찰한 점 하나를 덧붙이려고 전화했어요. 잠깐 괜찮으세요?
@@ -301,8 +404,8 @@
 **HANNA:** Das ist ein schöner Satz. Ich werde ihn in meinen Bericht schreiben, mit Quellenangabe.
 > 아름다운 말씀이에요. 출처를 밝혀 제 보고서에 적겠습니다.
 
-**LOTTE:** Schreiben Sie lieber nur das, was ich im Messprotokoll belegen kann. Schöne Sätze sind nicht beweisbar. Gute Nacht, Frau Becker. Und halten Sie das Blatt bis Freitag im Tresor, bei einer relativen Luftfeuchte von fünfzig Prozent.
-> 측정 기록으로 입증할 수 있는 것만 쓰시는 게 좋아요. 아름다운 문장은 증명할 수 없으니까요. 안녕히 주무세요, 베커 씨. 그리고 금요일까지 종이는 상대습도 50퍼센트로 금고에 보관하세요.
+**LOTTE:** Schreiben Sie lieber nur das, was ich im Messprotokoll belegen kann. Schöne Sätze sind nicht beweisbar. Gute Nacht, Frau Becker. Und halten Sie das Blatt bis Montag im Tresor, bei einer relativen Luftfeuchte von fünfzig Prozent.
+> 측정 기록으로 입증할 수 있는 것만 쓰시는 게 좋아요. 아름다운 문장은 증명할 수 없으니까요. 안녕히 주무세요, 베커 씨. 그리고 월요일까지 종이는 상대습도 50퍼센트로 금고에 보관하세요.
 
 **HANNA:** Gute Nacht, Frau Brenner. Auf Wiedersehen.
 > 안녕히 주무세요, 브렌너 박사님. 안녕히 계세요.

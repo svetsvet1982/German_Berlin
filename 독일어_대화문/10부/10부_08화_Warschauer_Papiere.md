@@ -24,6 +24,18 @@
 **HANNA:** Guten Morgen, Frau Dr. Falk. Ich stehe gerade auf dem Bahnsteig in Warschau. Der Nachtzug aus Vilnius hatte Verspätung, deshalb melde ich mich erst jetzt.
 > 좋은 아침입니다, 팔크 박사님. 지금 바르샤바 승강장에 서 있습니다. 빌뉴스발 야간열차가 연착해서 이제야 연락드립니다.
 
+**FALK:** Sie sind nicht von Vilnius aus geflogen, wie ich sehe. Weshalb haben Sie den Zug genommen, der doppelt so lange dauert?
+> 빌뉴스에서 비행기로 가지 않으셨더군요. 두 배나 오래 걸리는 기차를 탄 이유가 뭡니까?
+
+**HANNA:** Weil ein Flug auf meinen Namen sofort in den Buchungssystemen aufgetaucht wäre. In der letzten Woche habe ich bemerkt, dass mein Hotel und meine Wege weitergegeben werden.
+> 제 이름으로 비행기를 타면 곧바로 예약 시스템에 뜨기 때문입니다. 지난주에 제 호텔과 이동 경로가 새고 있다는 걸 알아챘어요.
+
+**FALK:** Das nehme ich zur Kenntnis. Es klingt allerdings nicht nach jemandem, der nichts zu verbergen hat.
+> 알겠습니다. 다만 숨길 게 없는 사람의 말로는 들리지 않는군요.
+
+**HANNA:** Es klingt nach jemandem, der über Belege spricht und nicht über Vermutungen. Aber ich merke, dass Sie das heute nicht überzeugt.
+> 추측이 아니라 근거를 이야기하는 사람의 말로 들립니다. 하지만 오늘은 설득되지 않으시는 것 같군요.
+
 **FALK:** Mir liegt keine Genehmigung für eine Reise nach Polen vor. Ihr Auftrag lautet Verbindungsoffizierin für das Sicherheitsforum in Riga, nicht Ermittlerin im Baltikum.
 > 폴란드 출장에 대한 승인이 제게는 없습니다. 당신의 임무는 리가 안보 포럼 연락관이지 발트 지역 수사관이 아닙니다.
 
@@ -107,6 +119,12 @@
 **ZIELIŃSKA:** Ja, in einer Beweismitteltüte, versiegelt, mit Datum und Unterschrift. Ich habe zu viele Seminare über Beweisführung gehalten, um da nachlässig zu sein.
 > 네, 증거 봉투에 봉인하고 날짜와 서명을 해서요. 증거 보전에 관한 세미나를 너무 많이 열어서 거기서 소홀할 수는 없어요.
 
+**HANNA:** Ich habe in Riga erlebt, dass man erst die Papiere verbreitet und dann die Menschen verdächtigt, die sie entdecken. Wie reagiert die Presse hier auf das Institut?
+> 리가에서 겪었는데, 먼저 문서를 퍼뜨리고 그다음 그걸 발견한 사람들을 의심하게 만들더군요. 여기 언론은 연구소에 어떻게 반응하나요?
+
+**ZIELIŃSKA:** Ein Teil sagt schon, wir hätten das Papier selbst erfunden, um die Sicherheitslage zu dramatisieren. Das ist, mit Verlaub, absurd, aber es klingt eben auch nach einer Geschichte.
+> 일부는 벌써 우리가 안보 상황을 부풀리려고 문서를 직접 꾸며 냈다고 해요. 실례지만 터무니없는 소리죠. 그래도 이야기로는 그럴듯하게 들려요.
+
 **HANNA:** Dann sollten wir schnell sein. Wo haben Sie die Originaldatei, und wer hat Zugriff darauf?
 > 그럼 서둘러야겠네요. 원본 파일은 어디 있고 누가 접근할 수 있죠?
 
@@ -181,6 +199,12 @@
 **HANNA:** Das ist ein Detail, das für Verwirrung sorgt, und vielleicht ist es Absicht. Ein Fälscher mischt gern Altes und Neues, damit niemand genau sagen kann, was nicht stimmt.
 > 혼란을 일으키는 디테일이네요. 어쩌면 의도적일 수도 있고요. 위조범은 옛것과 새것을 섞어서 무엇이 틀렸는지 아무도 정확히 말하지 못하게 하죠.
 
+**ZIELIŃSKA:** Ich schlage vor, dass wir die Prüfergebnisse so festhalten, dass ein Gericht sie später verwenden kann. Ich schreibe ein Protokoll mit Datum, Uhrzeit und beiden Unterschriften.
+> 법원이 나중에 쓸 수 있도록 검사 결과를 기록해 두자고 제안해요. 날짜, 시각, 두 사람의 서명이 들어간 조서를 쓰겠습니다.
+
+**HANNA:** Dann tragen wir ein, wer welche Seite geöffnet hat und welche Programme wir benutzt haben. Je genauer die Kette, desto weniger Angriffsfläche für die Gegenseite.
+> 그럼 누가 어느 쪽을 열었고 어떤 프로그램을 썼는지도 적읍시다. 사슬이 정확할수록 상대편이 공격할 틈이 줄어들죠.
+
 ## Szene 4 — Kantine des Instituts · 연구소 구내식당, 점심 (D-8)
 
 **ZIELIŃSKA:** Hier gibt es mittags nur zwei Gerichte, aber beide sind vernünftig. Heute stehen Piroggen und eine Gemüsesuppe auf der Tafel.
@@ -215,6 +239,12 @@
 
 **HANNA:** Er war voll, kalt und verspätet, genau wie man es erwartet. Aber der Tee im Speisewagen war überraschend gut.
 > 붐비고 춥고 연착됐어요, 예상한 대로요. 그런데 식당칸 차는 의외로 맛있었어요.
+
+**HANNA:** Und wie lange bleiben Sie in Warschau, Frau Dr. Zielińska? Sie sitzen doch sicher nicht nur in diesem Haus.
+> 그리고 지엘린스카 박사님은 바르샤바에 얼마나 계시나요? 늘 이 건물에만 계시진 않을 텐데요.
+
+**ZIELIŃSKA:** Ich bin hier zu Hause, aber ich reise oft nach Berlin. Wenn Sie gestatten, bleibe ich beim Sie, bis Sie mir das Du anbieten. Das gehört zu meinem Respekt vor der deutschen Sprache.
+> 저는 여기가 집이지만 베를린에 자주 가요. 괜찮으시다면 말을 놓자고 하실 때까지 존댓말을 쓸게요. 독일어에 대한 제 존중이거든요.
 
 ## Szene 5 — Hauptpostamt · 우체국, 오후 (D-8)
 
@@ -301,6 +331,12 @@
 **HANNA:** Dann bitte ich dich um nichts, was dir schadet. Gib mir nur das, was du auf offiziellem Weg weitergeben darfst.
 > 그럼 너에게 해가 될 일은 부탁하지 않을게. 공식 경로로 넘겨도 되는 것만 줘.
 
+**PAUL:** Willst du die Reihe nicht lieber selbst lösen? Unsere beiden Kryptologen arbeiten gerade an einem anderen Fall, und ich schicke sie ungern auf einem Weg, auf dem sie in fremden Händen landet.
+> 숫자 열은 네가 직접 푸는 게 낫지 않을까? 우리 암호 전문가 둘은 지금 다른 사건을 맡고 있고, 낯선 사람 손에 들어갈 수 있는 경로로는 보내고 싶지 않아.
+
+**HANNA:** Dann behalte ich sie bei mir. Schick mir bitte nur ein Foto der Kalenderseite, auf dem die Zahlen gut lesbar sind.
+> 그럼 내가 갖고 있을게. 숫자가 잘 보이게 찍은 달력 쪽 사진만 보내 줘.
+
 **PAUL:** Das mache ich. Und noch etwas, Hanna. Die Kriminaltechnik hat bei Konrads Wohnung in Hamburg einen Kalender sichergestellt. Auf einem Blatt steht eine Reihe von Zahlen und ein Kürzel: «TB».
 > 그렇게 할게. 그리고 한 가지 더, 한나. 감식반이 함부르크의 콘라트 집에서 달력을 확보했어. 한 장에 숫자 열과 약자 «TB»가 적혀 있어.
 
@@ -321,6 +357,12 @@
 **ZIELIŃSKA:** Dann haben Sie die Stadt noch in Grau gesehen. Ich fand sie damals auch grau, als Kind. Erst später habe ich verstanden, dass Grau auch Erinnerung sein kann.
 > 그럼 아직 회색이던 시절의 도시를 보셨겠네요. 저도 어릴 땐 회색으로 느꼈어요. 나중에야 회색도 기억일 수 있다는 걸 이해했죠.
 
+**HANNA:** Was hat Sie eigentlich zur Sicherheitspolitik gebracht? Man wird nicht zufällig Expertin für das Vokabular einer untergegangenen Armee.
+> 그런데 안보 정책은 어떻게 하게 되셨나요? 사라진 군대의 어휘 전문가가 우연히 되진 않잖아요.
+
+**ZIELIŃSKA:** Mein Doktorvater in Berlin hat mir ein Bündel alter Dienstvorschriften auf den Tisch gelegt und gesagt, daraus lerne man mehr über ein Land als aus jeder Rede. Er hatte recht.
+> 베를린의 지도교수님이 낡은 근무 규정 한 묶음을 책상에 놓고, 어떤 연설보다 이것에서 한 나라에 대해 더 많이 배운다고 하셨어요. 맞는 말씀이었죠.
+
 **HANNA:** Marta, darf ich Sie etwas Persönliches fragen? Warum arbeiten Sie an diesem Papier, wo Sie doch auch an einem ruhigeren Thema forschen könnten?
 > 마르타, 개인적인 걸 물어봐도 될까요? 더 조용한 주제를 연구할 수도 있는데 왜 이 문서를 다루시나요?
 
@@ -338,6 +380,12 @@
 
 **ZIELIŃSKA:** Noch nicht. Aber ich habe einen Bekannten in Freiburg, der die Bestände der NVA kennt. Ich schicke ihm die Passagen, ohne zu sagen, woher sie stammen.
 > 아직. 하지만 프라이부르크에 국가인민군 자료를 아는 지인이 있어. 어디서 났는지는 말하지 않고 해당 대목을 보내 줄게.
+
+**HANNA:** Mir ist übrigens aufgefallen, wie du das Papier gelesen hast: nicht wie eine Ermittlerin, sondern wie eine Archivarin, die jede Zeile in ihren Zusammenhang stellt.
+> 그런데 네가 문서를 읽는 방식이 눈에 띄었어. 수사관이 아니라 모든 줄을 맥락 속에 놓는 기록물 담당자처럼 읽더라.
+
+**ZIELIŃSKA:** Dann bin ich in guter Gesellschaft. Deine Freundin im Archiv in Berlin würde es mir sicher bestätigen.
+> 그럼 좋은 동료들과 함께인 셈이네. 베를린 보관소의 네 친구가 분명 확인해 줄 거야.
 
 **HANNA:** Danke. Und noch etwas: Hast du bemerkt, dass jemand dem Institut seit gestern Fragen zu mir stellt? Mein Name taucht in einem Mailverkehr auf, den ich nicht kenne.
 > 고마워. 한 가지 더. 어제부터 누군가 연구소에 나에 대해 묻고 있다는 거 알아챘어? 내가 모르는 메일 교환에 내 이름이 나와.
@@ -439,6 +487,12 @@
 **HANNA:** Vierzehnte Laterne, Südseite. Ich zähle noch einmal: zwölf, dreizehn, vierzehn. Die Bank steht hier. Ich setze mich, binde meinen Schuh und taste unter die Sitzfläche.
 > 열네 번째 가로등, 남쪽. 다시 세어 볼게. 열둘, 열셋, 열넷. 벤치가 여기 있어. 앉아서 신발끈을 묶는 척하며 좌석 아래를 더듬어 볼게.
 
+**ZIELIŃSKA:** Ich zähle die Passanten auf der Brücke. Bisher sind es vier, und keiner davon ist zweimal vorbeigelaufen.
+> 다리 위 행인을 세고 있어. 지금까지 넷이고 두 번 지나간 사람은 없어.
+
+**HANNA:** Gut. Ich zähle bis zehn und taste dann nach dem Behälter. Wenn er magnetisch ist, sitzt er an der Querstrebe, nicht an der Sitzfläche selbst.
+> 좋아. 열까지 센 다음 통을 더듬어 볼게. 자석식이라면 좌석 자체가 아니라 가로 지지대에 붙어 있을 거야.
+
 **ZIELIŃSKA:** Ich sehe niemanden. Nur einen Hundebesitzer, der in die andere Richtung geht, und zwei Radfahrer, die schon vorbeigefahren sind.
 > 아무도 안 보여. 반대 방향으로 가는 개 주인 한 명과 이미 지나간 자전거 두 대뿐이야.
 
@@ -462,6 +516,18 @@
 
 **HANNA:** Ich kann es nur vermuten. Es gibt genau einen Ort, an dem er und ich nach seiner Methode eine Verabredung getroffen haben: einen großen Bahnhof, an dem man in Ruhe ankommen und abfahren kann.
 > 추측만 할 수 있어. 그의 방식으로 그와 내가 약속을 잡았던 장소는 딱 하나야. 조용히 도착하고 떠날 수 있는 큰 역.
+
+**ZIELIŃSKA:** Wann hast du eigentlich gelernt, so ruhig zu bleiben, wenn andere nervös werden?
+> 그런데 남들이 초조할 때 그렇게 침착하게 있는 건 언제 배웠어?
+
+**HANNA:** Ich bin nicht ruhig, ich habe nur gelernt, so zu klingen. Das hat mir jemand beigebracht, den ich gerade sehr vermisse und dem ich gleichzeitig nicht traue.
+> 침착한 게 아니라 침착하게 들리는 법을 배운 거야. 지금 몹시 그립지만 동시에 믿지 못하는 사람에게서 배웠지.
+
+**ZIELIŃSKA:** Das klingt nach einem Menschen, der dir viel bedeutet hat. Mehr will ich nicht fragen.
+> 너에게 큰 의미였던 사람 같네. 더 묻지는 않을게.
+
+**HANNA:** Danke dafür. Er hat mir auch beigebracht, dass man ein Versteck nicht verrät, bevor man weiß, wer noch davon weiß.
+> 고마워. 그는 누가 또 아는지 알기 전에는 은신처를 알리지 말라는 것도 가르쳐 줬어.
 
 **ZIELIŃSKA:** Dann würde ich dir raten, den Zettel niemandem im Dienst zu zeigen, bis du den Ort kennst. Wer Konrads Handschrift sieht, wird nicht auf den Inhalt achten, sondern auf deine Verbindung zu ihm.
 > 그럼 장소를 알기 전까지는 이 쪽지를 직장 사람 누구에게도 보이지 말라고 조언하고 싶어. 콘라트의 글씨를 본 사람은 내용이 아니라 너와 그의 연결에 주목할 테니까.

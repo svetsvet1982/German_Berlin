@@ -180,6 +180,24 @@
 **HANNA:** «Die Rechnung bitte». Schlicht, aber zu dir passt es. Ich gewöhne mich schon an deinen Humor.
 > «계산서 부탁해요». 단순하지만 너다워. 네 유머에 벌써 익숙해지네.
 
+**JONAS:** Noch ein formaler Punkt: Wir schreiben eine Meldung zum Sicherheitsvorfall. Zeitpunkt, Ablauf, betroffene Gegenstände, Zeugen. Ohne diese Meldung steht später nur dein Wort gegen ihre Schweigsamkeit.
+> 형식적인 사항이 하나 있어. 보안 사고 보고서를 쓴다. 시각, 경위, 해당 물품, 목격자. 이 보고서가 없으면 나중에 네 말과 그들의 침묵만 남아.
+
+**HANNA:** Ich diktiere dir die Fakten. Um neun Uhr zehn Zimmerservice, um elf Uhr dreißig ein Techniker mit einem Arbeitsauftrag der Direktion. Um fünfzehn Uhr zwanzig entdecke ich den Tausch.
+> 사실을 불러 줄게. 아홉 시 십 분 객실 청소, 열한 시 삼십 분 경영진 지시서를 가진 기술자, 열다섯 시 이십 분에 바꿔치기를 발견.
+
+**JONAS:** Schreib zusätzlich die Merkmale der falschen Tasche auf: Naht, Geruch, Gewicht. Das hilft, wenn wir sie später einem Hersteller zuordnen wollen.
+> 가짜 가방의 특징도 적어. 박음질, 냄새, 무게. 나중에 제조사를 특정하려 할 때 도움이 돼.
+
+**HANNA:** Das habe ich schon. Gewicht etwa zwei Kilo, Leder, italienisches Etikett, das ich nicht lesen konnte, weil es abgerissen war.
+> 이미 적었어. 무게 약 2킬로, 가죽, 읽을 수 없게 뜯어진 이탈리아제 라벨이야.
+
+**JONAS:** Ein italienisches Etikett. Das ist interessant. Ich schicke das Foto an Yusuf, vielleicht erkennt er den Hersteller.
+> 이탈리아 라벨이라, 흥미롭네. 사진을 유수프에게 보낼게, 제조사를 알아볼지도 몰라.
+
+**HANNA:** Er findet bestimmt auch das Geburtsjahr des Herstellers und die Lieblingsfarbe seiner Frau.
+> 그는 제조사 설립 연도와 그 아내가 좋아하는 색까지 찾아낼 거야.
+
 ## Szene 5 — Unterkunft · 숙소, 정오
 
 **HANNA:** Die Unterkunft ist komfortabler, als ich dachte. Zwei Zimmer, eine kleine Küche, ein Fenster zum Innenhof. Und sogar ein Wasserkocher.
@@ -217,6 +235,24 @@
 
 **JONAS:** Genau. Eine Falle in zwei Richtungen: Wenn du das Blatt nicht bei dir gehabt hättest, hätten sie wenigstens gewusst, dass es woanders liegt.
 > 맞아. 양방향 함정이야. 네가 낱장을 갖고 있지 않았다면 적어도 다른 데 있다는 건 알게 됐겠지.
+
+**JONAS:** Hast du Hunger? Ich habe Reis und Hähnchen gekocht, es ist nichts Besonderes, aber warm.
+> 배고파? 밥이랑 닭고기를 만들었어, 별건 아니지만 따뜻해.
+
+**HANNA:** Seit wann kochst du? Ich dachte, du lebst von Kaffee und Empanadas.
+> 언제부터 요리했어? 커피와 엠파나다로 사는 줄 알았는데.
+
+**JONAS:** Dreißig Jahre Junggesellenleben, Hanna. Man lernt zwei Gerichte oder man verhungert. Das hier ist Gericht Nummer eins.
+> 독신 생활 30년이야, 한나. 요리 두 가지를 배우거나 굶어 죽거나지. 이게 첫 번째 요리야.
+
+**HANNA:** Und Nummer zwei?
+> 두 번째는?
+
+**JONAS:** Nudeln mit Tomatensoße. Die gibt es morgen, wenn du brav bist.
+> 토마토 소스 파스타. 얌전히 굴면 내일 먹게 해 줄게.
+
+**HANNA:** Dann bin ich ab jetzt brav. Gib mir den Teller, und erzähl mir, wann wir zur Botschaft müssen.
+> 그럼 지금부터 얌전히 있을게. 접시 줘, 그리고 언제 대사관에 가야 하는지 말해 줘.
 
 ## Szene 6 — Altstadt, Weg zum Café · 구시가, 카페로 가는 길, 오후
 
@@ -281,6 +317,15 @@
 
 **HANNA:** Zuerst möchte ich sie sehen. Ich war nur einen Moment mit dem Blatt allein, und ich habe damals nicht die ganze Rückseite gelesen.
 > 우선 보고 싶어. 낱장과 단둘이 있었던 건 잠깐뿐이고, 그때 뒷면은 다 읽지 못했어.
+
+**VALERIA:** Das Café gehört einem Freund meines Vaters, deshalb kenne ich hier alle Ausgänge. Hinten durch die Küche kommt man in eine Seitengasse, falls du schnell weg musst.
+> 이 카페는 아버지 친구 분 거라 출구를 다 알아. 급히 나가야 하면 부엌을 지나 뒷골목으로 나갈 수 있어.
+
+**HANNA:** Danke. Das ist eine Information, die ich gern behalte. Und wie viel Zeit haben wir?
+> 고마워. 기억해 둘게. 그런데 시간은 얼마나 있지?
+
+**VALERIA:** Der Kellner bringt gleich den Kaffee, danach wirkt es unauffällig, wenn wir zehn Minuten sitzen. Länger würde ich nicht bleiben.
+> 종업원이 곧 커피를 가져오고, 그다음 10분 정도 앉아 있으면 눈에 안 띄어. 더 오래는 있지 않겠어.
 
 ## Szene 8 — Café, Fortsetzung · 같은 카페, 이어서
 
@@ -357,6 +402,25 @@
 
 **HANNA:** Das stimmt. Wenn ich jetzt gehe, wird aus ihren Aussagen nur Papier. Ich will, dass aus den Namen Verfahren werden.
 > 맞아. 지금 떠나면 그들의 진술은 종이에 그치겠지. 나는 그 이름들이 절차가 되길 바라.
+
+**JONAS:** Eine Sache noch, bevor wir schlafen: Konrad hat mich gebeten, ihm morgen früh die Reiseplanung zu schicken, bevor sie an irgendeine andere Stelle geht.
+> 자기 전에 하나 더, 콘라트가 내일 아침 여행 계획을 다른 어느 곳보다 먼저 자기에게 보내 달라고 했어.
+
+**HANNA:** Das ist verständlich, er ist unser Abteilungsleiter. Schick es ihm, aber ohne den Namen des italienischen Verbindungsmannes. Erst Marchetti, dann die Zentrale.
+> 이해해, 그분은 우리 부서장이잖아. 보내되 이탈리아 연락관 이름은 빼고. 마르케티가 먼저고 그다음이 본부야.
+
+**JONAS:** Warum diese Reihenfolge?
+> 왜 그 순서야?
+
+**HANNA:** Nur Vorsicht. Je weniger Stationen eine Information passiert, desto weniger Orte, an denen sie versickern kann. Das hat nichts mit Misstrauen gegen Konrad zu tun.
+> 그저 신중해서야. 정보가 거치는 단계가 적을수록 새어 나갈 곳이 줄어. 콘라트에 대한 불신과는 상관없어.
+
+**JONAS:** Ich verstehe. Dann schreibe ich nur: Reiseplanung folgt, nach Abstimmung mit der Gegenseite. Das klingt harmlos.
+> 이해했어. 그럼 "상대측과 조율 후 여행 계획 송부"라고만 쓸게. 해롭지 않게 들리지.
+
+**HANNA:** Genau. Ich ruf morgen früh Lucía an, damit sie Marchetti informiert, ohne dass jemand zwischen uns steht.
+> 맞아. 내일 아침 루시아에게 전화해서, 사이에 누구도 끼지 않게 마르케티에게 알리도록 할게.
+
 
 **JONAS:** Dann schlafen wir jetzt, und morgen früh machen wir den Plan für Genua. Ich schlafe im anderen Zimmer, die Tür bleibt einen Spalt offen.
 > 그럼 이제 자고 내일 아침에 제노바 계획을 짜자. 나는 다른 방에서 자고 문은 조금 열어 둘게.

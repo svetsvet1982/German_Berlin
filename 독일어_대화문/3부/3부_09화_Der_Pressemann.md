@@ -13,6 +13,7 @@
 - **YUSUF** — 유수프 데미르. BND 데이터·사이버 분석가. 기자와 du를 쓰며 기기 점검을 맡는다.
 - **KRANZ** — 토비아스 크란츠. 탐사 기자(30대). 빠르고 직설적이다.
 - **RENATE** — 레나테 베커. 한나의 어머니. 가스 요금 이야기 뒤에서 말을 아낀다.
+- **JUDITH** — 유디트 마이어. 연방검찰/법무부 법률가. 취재원 보호와 형사 책임의 법적 한계를 설명한다.
 - **KELLNER** — 카페 종업원(단역).
 - **KONRAD** — 콘라트 바이스. BND 분석부장. 짧은 통화로 조언한다.
 
@@ -310,7 +311,89 @@
 **HANNA:** Das sehe ich auch so. Ich besuche sie am Wochenende, aber nur als Tochter.
 > 저도 그렇게 생각해요. 주말에 찾아뵙지만 딸로서만 갈 거예요.
 
-## Szene 10 — Im Labor · 연구실, 저녁
+## Szene 10 — Judiths Rat · 유디트의 조언, 오후 늦게
+
+**JUDITH:** Hanna, ich habe den Artikel gelesen und mir gleich die Rechtslage angesehen. Kann ich dir ein paar Punkte zum Quellenschutz sagen, bevor wir weiter über Kranz sprechen?
+> 한나, 기사를 읽고 바로 법적 상황을 검토했어. 크란츠 이야기를 계속하기 전에 취재원 보호에 관해 몇 가지 말해 줘도 될까?
+
+**HANNA:** Bitte, ich brauche das dringend. Wie weit schützt das Gesetz einen Journalisten, wenn jemand versucht, an seine Unterlagen zu kommen?
+> 부탁해, 급하게 필요해. 누군가 기자의 자료를 손에 넣으려 할 때 법은 얼마나 보호해 줘?
+
+**JUDITH:** Journalisten haben ein Zeugnisverweigerungsrecht über ihre Informanten, und ihre Unterlagen dürfen grundsätzlich nicht beschlagnahmt werden. Das gilt aber nicht, wenn sie selbst einer Straftat verdächtig sind.
+> 기자는 정보원에 관해 증언 거부권이 있고 원칙적으로 자료를 압수할 수 없어. 다만 본인이 범죄 혐의를 받으면 적용되지 않아.
+
+**HANNA:** Heißt das, wenn jemand Kranz gezielt belastet, könnte man ihm sein Zeugnisverweigerungsrecht streitig machen?
+> 그럼 누군가 일부러 크란츠를 엮으면 그의 증언 거부권을 다툴 수 있다는 뜻이야?
+
+**JUDITH:** Theoretisch ja. Deshalb ist es wichtig, dass er sauber bleibt. Er darf von dir keine Dokumente bekommen, die als Geheimnisverrat gelten könnten, und du darfst ihm nichts zustecken.
+> 이론적으로는 그래. 그러니까 그가 깨끗하게 남는 게 중요해. 그가 네게서 기밀 누설로 볼 수 있는 문서를 받아서는 안 되고, 너도 그에게 슬쩍 건네면 안 돼.
+
+**HANNA:** Ich habe ihm nichts übergeben, nur öffentlich belegbare Fakten bestätigt. Zählt eine Bestätigung auch als Weitergabe?
+> 나는 아무것도 넘기지 않았고 공개적으로 입증 가능한 사실만 확인했어. 확인도 전달에 해당해?
+
+**JUDITH:** Wenn es sich um allgemein zugängliche Angaben handelt, nicht. Du hast richtig gehandelt, aber ich rate dir, über jedes Gespräch einen kurzen Aktenvermerk zu schreiben, damit du es später belegen kannst.
+> 일반에 공개된 정보라면 아니야. 네 행동은 옳았지만 나중에 입증할 수 있도록 대화마다 짧은 기록을 남기길 권해.
+
+**HANNA:** Das mache ich noch heute. Und der Absatz über den Ingenieur: Ist es strafbar, einen Artikel nachträglich zu verändern, wenn man sich Zugang zu den Entwürfen verschafft hat?
+> 오늘 할게. 그리고 엔지니어 문단은 초고에 접근한 뒤 기사를 사후에 바꾸는 게 처벌 대상이야?
+
+**JUDITH:** Der Zugriff selbst ist als Ausspähen von Daten strafbar, und wenn die Veränderung zum Schaden eines anderen führt, kann auch eine Datenveränderung hinzukommen. Das wäre ein Fall für die Staatsanwaltschaft.
+> 접근 자체가 데이터 염탐으로 처벌되고 변경이 타인에게 손해를 끼치면 데이터 변경도 더해질 수 있어. 검찰이 다룰 사안이야.
+
+**HANNA:** Dann sollte Kranz Anzeige erstatten, und wir liefern ihm keine Argumente, sondern nur Zeit. Würdest du ihn dabei beraten?
+> 그럼 크란츠가 고발해야겠네. 우리는 논거가 아니라 시간만 주는 거야. 그를 자문해 줄래?
+
+**JUDITH:** Ich darf ihn nicht als Mandanten vertreten, aber ich kann ihm den Weg zu einem Fachanwalt für Medienrecht zeigen. Das ist der richtige Rahmen.
+> 의뢰인으로 대리할 수는 없지만 미디어법 전문 변호사에게 가는 길은 알려 줄 수 있어. 그게 올바른 틀이야.
+
+**HANNA:** Danke, Judith. Und noch eine Frage, die ich nicht vergessen will: Möllers Rechtsstellung. Wenn er jetzt untertaucht, wird ihm das später schaden?
+> 고마워, 유디트. 그리고 잊고 싶지 않은 질문이 하나 더 있어. 묄러의 법적 지위야. 그가 지금 잠적하면 나중에 불리해질까?
+
+**JUDITH:** Nicht, wenn wir dokumentieren, dass er sich aus Angst zurückgezogen hat. Aber er sollte einen Anwalt haben, sonst wird jede Äußerung von ihm gegen ihn verwendbar.
+> 두려움 때문에 물러났다는 걸 우리가 기록해 두면 불리하지 않아. 하지만 변호인이 있어야 해. 아니면 그의 모든 발언이 그에게 불리하게 쓰일 수 있어.
+
+**HANNA:** Ich versuche, ihn über den Briefkasten zu erreichen, und biete ihm eine Anwältin an. Wie finde ich eine, die nicht von Seidel bezahlt wird?
+> 우편함으로 그에게 연락해 보고 여성 변호사를 제안할게. 자이델에게서 돈을 받지 않는 사람을 어떻게 찾지?
+
+**JUDITH:** Über die Rechtsanwaltskammer, die führt eine Liste von Fachanwälten, und ich empfehle eine Kollegin in Rostock, mit der ich schon gearbeitet habe. Ich schicke dir ihre Nummer.
+> 변호사회를 통해서야. 전문 변호사 명단을 관리하고, 내가 함께 일해 본 로스토크의 동료를 추천할게. 번호를 보내 줄게.
+
+## Szene 11 — Hannas Wohnung · 한나의 집, 밤
+
+**YUSUF:** Ich bringe dir Suppe, weil du den ganzen Tag nichts Anständiges gegessen hast. Und keine Widerrede, du hast einen Husten, den ich bis zur Tür höre.
+> 하루 종일 제대로 먹은 게 없으니 수프를 가져왔어. 반박은 사절이야. 문밖에서도 들리는 기침을 하고 있잖아.
+
+**HANNA:** Danke, das ist lieb von dir. Setz dich, ich mache Tee, und du erzählst mir, wie weit du mit dem Abbild von Tobias' Festplatte bist.
+> 고마워, 다정하네. 앉아, 차 끓일게. 토비아스의 하드 디스크 이미지가 어디까지 됐는지 말해 줘.
+
+**YUSUF:** Das Abbild ist fertig, die Prüfsumme habe ich notiert, und Judith hat eine Kopie. Morgen früh beginne ich mit der Analyse, aber heute Abend ist Pause, sonst machst du auch keine.
+> 이미지는 완성됐고 체크섬도 적어 뒀고 유디트가 사본을 갖고 있어. 내일 아침 분석을 시작하는데 오늘 저녁은 휴식이야, 안 그러면 너도 안 쉬잖아.
+
+**HANNA:** Du hast recht. Ich habe vorhin versucht, meine Mutter zurückzurufen, aber sie nimmt nicht ab. Das ist ungewöhnlich, sie sitzt abends immer neben dem Telefon.
+> 맞아. 아까 엄마한테 다시 전화했는데 받지 않아. 평소와 달라, 엄마는 저녁이면 항상 전화기 옆에 앉아 있거든.
+
+**YUSUF:** Vielleicht schläft sie, oder sie ist bei einer Nachbarin. Mach dir keine Sorgen, du siehst sie ja am Wochenende, und bis dahin ist es nicht weit.
+> 주무시거나 이웃집에 계실 수도 있어. 걱정하지 마, 주말에 만나니까 그때까지 멀지 않아.
+
+**HANNA:** Ich weiß, aber ich habe das Gefühl, dass sie etwas weiß, was sie mir nie erzählt hat. Und das ärgert mich, auch wenn ich nicht weiß, warum.
+> 알아. 하지만 엄마가 내게 한 번도 말하지 않은 걸 알고 있는 것 같은 느낌이야. 이유는 모르지만 그게 화가 나.
+
+**YUSUF:** Das ist verständlich. Eltern sind wie Archive: Man darf erst hinein, wenn sie die Akte freigeben. Und manchmal ist die Sperrfrist länger, als man möchte.
+> 이해해. 부모는 문서 보관소 같아서 그들이 파일을 공개해야만 들어갈 수 있어. 그리고 가끔 열람 제한 기간이 원하는 것보다 길지.
+
+**HANNA:** Das war fast ein weiser Satz, Yusuf. Hast du den bei einem Glückskeks gefunden?
+> 거의 현명한 말이었어, 유수프. 포춘 쿠키에서 찾았어?
+
+**YUSUF:** Nein, aber ich nehme gern Komplimente an. Iss jetzt, und danach lässt du mich in Ruhe die Spuren in dem Protokoll ansehen, die ich dir morgen zeige.
+> 아니, 하지만 칭찬은 기꺼이 받을게. 이제 먹어, 그리고 그다음엔 내일 보여 줄 기록의 흔적을 내가 조용히 볼 수 있게 해 줘.
+
+**HANNA:** Einverstanden. Sag mir nur noch, wie wahrscheinlich es ist, dass der Zugriff auf Kranz' Laptop aus dem Haus selbst kam, also aus unserem eigenen Haus.
+> 좋아. 하나만 말해 줘. 크란츠 노트북에 대한 접근이 우리 건물, 즉 우리 기관 내부에서 나왔을 가능성이 얼마나 돼?
+
+**YUSUF:** Das kann ich noch nicht sagen, und das macht mir selbst Angst. Aber die Zeiten, zu denen die Verbindung aufgebaut wurde, passen nicht zu unseren Dienstzeiten, also eher nein.
+> 아직 말할 수 없고 나도 그게 무서워. 하지만 연결이 생성된 시간대는 우리 근무 시간과 맞지 않으니 아마 아닐 거야.
+
+## Szene 12 — Im Labor · 연구실, 저녁
 
 **YUSUF:** Ich habe Tobias' Laptop jetzt zwei Stunden unter der Lupe, und ich muss dir etwas zeigen. Komm näher, auf dem Bildschirm laufen die Systemprotokolle.
 > 토비아스의 노트북을 두 시간째 들여다봤는데 보여 줄 게 있어. 가까이 와, 화면에 시스템 기록이 돌아가고 있어.
