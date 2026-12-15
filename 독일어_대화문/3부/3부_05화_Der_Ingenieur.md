@@ -76,6 +76,12 @@
 **MÖLLER:** Dann fangen wir mit den Grundlagen an. Die Leitung hat zwei Stränge, jeder mit 1,2 Meter Durchmesser. Der Druck liegt bei etwa 200 bar, und die Verdichterstationen sorgen dafür, dass das Gas fließt.
 > 그럼 기초부터 시작하죠. 가스관은 두 가닥이고, 각각 직경 1.2미터입니다. 압력은 약 200바이고, 압축 시설들이 가스가 흐르도록 해 줘요.
 
+**HANNA:** Zweihundert bar klingt gewaltig. Was passiert eigentlich, wenn der Druck an einer Stelle plötzlich abfällt?
+> 200바이면 엄청나네요. 한 곳에서 압력이 갑자기 떨어지면 실제로 어떻게 되나요?
+
+**MÖLLER:** Dann schlagen bei uns sofort die Sensoren an, und die Leitwarte sieht den Abfall innerhalb von Sekunden. Deshalb weiß ich auch, dass Messwerte nicht lügen, nur die Leute, die sie später in Rechnungen verwandeln.
+> 그러면 우리 쪽 센서가 즉시 반응하고, 관제실은 몇 초 안에 압력 저하를 봐요. 그래서 측정값은 거짓말을 하지 않고, 나중에 그걸 청구서로 바꾸는 사람들만 거짓말을 한다는 걸 알아요.
+
 **HANNA:** Und wo kommt Schwerin ins Spiel? Ich dachte, die Anlandung liegt weiter an der Küste.
 > 그럼 슈베린은 어디서 등장하나요? 육상 인입 지점은 해안 쪽 더 멀리 있는 걸로 알았는데요.
 
@@ -125,6 +131,12 @@
 
 **HANNA:** Eine Frau mit Kinderwagen, zwei Radfahrer und ein Mann in einer grauen Jacke, der gegenüber an der Bushaltestelle steht. Er hat eine Sporttasche und sieht auf sein Telefon, aber er hebt den Kopf, wenn ich mich bewege.
 > 유모차를 끄는 여자, 자전거 탄 사람 둘, 맞은편 버스 정류장에 회색 재킷의 남자가 있어. 스포츠 가방을 들고 휴대폰을 보는데, 내가 움직이면 고개를 들어.
+
+**YUSUF:** Wartet er wirklich auf einen Bus? Achte darauf, ob er einsteigt, wenn einer kommt.
+> 그가 정말 버스를 기다리는 거야? 버스가 오면 타는지 잘 봐.
+
+**HANNA:** Gerade ist einer abgefahren, und er ist stehen geblieben. Wer an einer Haltestelle steht und keinen Bus nimmt, wartet auf etwas anderes. Das ist mir schon einmal aufgefallen.
+> 방금 버스 한 대가 떠났는데 그는 그대로 서 있었어. 정류장에 서서 버스를 타지 않는 사람은 다른 걸 기다리는 거야. 그건 전에도 눈에 띈 적이 있어.
 
 **YUSUF:** Das ist der erste Treffer. Ich nenne ihn Grau. Gib ihm eine Chance, sich zu verraten: Geh jetzt langsam über die Straße und dann in die Passage.
 > 첫 번째 후보네. 이름은 그레이로 하자. 정체를 드러낼 기회를 줘. 이제 천천히 길을 건너서 아케이드로 들어가.
@@ -197,6 +209,12 @@
 **HANNA:** Danke, ich werde es mit dem Leben verteidigen.
 > 감사합니다, 목숨 걸고 지킬게요.
 
+**VERKÄUFER:** Das sagen viele, und trotzdem verliert jeden Tag jemand sein Brötchen an eine Möwe. Setzen Sie sich lieber unter den Schirm, da sind sie vorsichtiger.
+> 많은 분이 그렇게 말하는데도 매일 누군가는 갈매기에게 샌드위치를 뺏겨요. 차라리 파라솔 아래 앉으세요, 거기선 덜 덤벼요.
+
+**HANNA:** Guter Tipp, danke. Dann nehme ich den Tisch ganz am Rand, da habe ich auch den besten Blick auf das Wasser.
+> 좋은 조언이에요, 감사합니다. 그럼 맨 끝 테이블로 갈게요. 거기서 물이 제일 잘 보이니까요.
+
 ## Szene 5 — Hafenpromenade · 항구 산책로, 오후 1시 40분
 
 **MÖLLER:** Frau Weber? Ich habe Sie fast nicht erkannt. Ihr Haar ist nach hinten gebunden.
@@ -225,6 +243,12 @@
 
 **MÖLLER:** Nein, ich habe ihn dort gelassen. Ich wollte nicht, dass sie merken, dass ich es weiß.
 > 아니요, 그대로 뒀어요. 제가 안다는 걸 그들이 눈치채지 않기를 바랐어요.
+
+**HANNA:** Und wo genau sitzt das Ding? Man muss ja wissen, wie gut es versteckt ist.
+> 그런데 그게 정확히 어디에 붙어 있죠? 얼마나 잘 숨겨져 있는지 알아야 하니까요.
+
+**MÖLLER:** Am Unterboden, mit einem Magneten. Man sieht es nur, wenn man sich bückt und gezielt danach sucht. Ich habe es zufällig bemerkt.
+> 차 밑바닥에 자석으로 붙어 있어요. 몸을 굽혀 일부러 찾아야만 보여요. 저는 우연히 알아챘어요.
 
 **HANNA:** Das war klug, aber heute hat er Ihnen den Weg verraten. Wir ändern den Ort. Haben Sie etwas, das Sie in der Hosentasche tragen können, ohne dass man es sieht?
 > 현명했지만 오늘은 그것이 길을 알려 줬어요. 장소를 바꿔요. 눈에 띄지 않게 바지 주머니에 넣을 만한 물건이 있나요?
@@ -272,6 +296,12 @@
 
 **MÖLLER:** Ja. Eine Dummheit, sagen manche. Aber man baut keine Leitung, um darin Zahlen zu verstecken, die man sich nicht erklären kann.
 > 네. 어리석은 짓이라고 하는 사람도 있겠죠. 하지만 설명 못 할 숫자를 숨기려고 가스관을 짓는 건 아니잖아요.
+
+**HANNA:** Wissen noch andere in der Firma von diesem Anhang?
+> 회사에 이 부속서를 아는 다른 사람이 더 있나요?
+
+**MÖLLER:** Soweit ich weiß, niemand außer mir und denen, die ihn verschickt haben. Deshalb ist die Kopie für mich so gefährlich.
+> 제가 아는 한 저와 그것을 보낸 사람들 말고는 아무도 없어요. 그래서 이 사본이 저에게는 그렇게 위험해요.
 
 **HANNA:** Wer hat Ihnen die Kopie gegeben?
 > 누가 사본을 줬나요?
@@ -379,6 +409,12 @@
 **MÖLLER:** Nein. Meine Tochter weiß nur, dass ich schlecht schlafe. Ich möchte nicht, dass sie wegen mir Angst hat.
 > 아니요. 딸은 제가 잠을 못 잔다는 것만 알아요. 저 때문에 딸이 무서워하는 건 원하지 않아요.
 
+**HANNA:** Das kann ich verstehen. Wann fahren Sie am Freitag los?
+> 이해해요. 금요일에는 언제 출발하세요?
+
+**MÖLLER:** Gegen Mittag. Meine Tochter erwartet mich zum Kaffee, es ist also ein ganz gewöhnlicher Besuch. Niemand wird sich darüber wundern.
+> 점심 무렵이에요. 딸이 커피를 마시자고 기다리니까 아주 평범한 방문이에요. 아무도 이상하게 여기지 않을 거예요.
+
 **HANNA:** Dann bleibt das so. Gehen Sie jetzt, Herr Möller. Und wenn jemand fragt, haben wir uns über Messtechnik unterhalten.
 > 그럼 그대로 두세요. 이제 가세요, 묄러 씨. 누가 물으면 계측 기술에 대해 이야기했다고 하세요.
 
@@ -422,6 +458,12 @@
 
 **HANNA:** Das sehe ich genauso. Ich nehme mir zwei Stunden Vorlauf und gehe eine Schleife durch den Park, bevor ich überhaupt in die Nähe der Bank komme.
 > 나도 같은 생각이야. 2시간 앞서 가서 벤치 근처에 가기 전에 공원을 한 바퀴 돌 거야.
+
+**YUSUF:** Ich schicke dir bis morgen Abend eine Karte des Parks mit allen Zugängen und den Bänken am Ufer. Dann kennst du jeden Weg, bevor du ihn gehst.
+> 내일 저녁까지 모든 출입구와 강변 벤치가 표시된 공원 지도를 보내 줄게. 그러면 가기 전에 모든 길을 알게 될 거야.
+
+**HANNA:** Gut. Markier bitte auch die kleine Fußgängerbrücke, damit ich das blaue Klebeband schon von Weitem sehe.
+> 좋아. 작은 보행교도 표시해 줘, 파란 테이프가 멀리서도 보이게.
 
 **YUSUF:** So gefällt mir das. Soll ich Konrad schon informieren, oder wartest du bis morgen?
 > 그게 좋아. 콘라트에게 지금 알릴까, 아니면 내일까지 기다릴래?

@@ -72,6 +72,12 @@
 **WRONSKA:** Er besitzt ein altes Tastentelefon, das er höchstens zweimal im Monat einschaltet. Anrufe sind also die schlechteste Art, ihn zu erreichen, und Briefe sind die zweitschlechteste. Am besten erreicht man ihn über Menschen, denen er traut.
 > 낡은 버튼식 전화기가 있는데 한 달에 많아야 두 번 켭니다. 그러니 전화는 그분께 연락하는 가장 나쁜 방법이고, 편지는 두 번째로 나쁜 방법이에요. 그분이 신뢰하는 사람들을 통하는 게 제일 좋습니다.
 
+**HANNA:** Dann verzichte ich auf Anrufe und Briefe und warte auf Ihre Nachricht. Ich möchte ihn nicht erschrecken, bevor er überhaupt weiß, wer ich bin.
+> 그렇다면 전화와 편지는 포기하고 박사님의 연락을 기다리겠습니다. 그분이 제가 누군지 알기도 전에 놀라게 하고 싶지는 않아요.
+
+**WRONSKA:** Das ist klug. Menschen wie er reagieren auf Eile mit Rückzug, und auf Geduld manchmal mit Vertrauen.
+> 현명하네요. 그분 같은 사람은 서두르면 물러서고, 인내에는 가끔 신뢰로 답합니다.
+
 **HANNA:** Vorbereitet ist ein großes Wort. Aber ich fahre nicht nach Riga, um etwas zu finden, das mir gefällt.
 > 준비됐다는 건 거창한 말이네요. 하지만 마음에 드는 걸 찾으려고 리가에 가는 건 아닙니다.
 
@@ -92,6 +98,12 @@
 **HANNA:** Ein Schließfach am Hauptbahnhof wäre dafür ungeeignet. Dort hängen Kameras, und jede Öffnung wird protokolliert.
 > 중앙역 사물함은 안 맞겠네요. 카메라가 달려 있고, 열 때마다 기록이 남으니까요.
 
+**WRONSKA:** Außerdem erinnert sich das Personal an Leute, die ein Fach lange belegen. Ein Fach ist ein Ort, an dem man etwas abgibt, und genau das fällt auf.
+> 게다가 직원들은 사물함을 오래 쓰는 사람을 기억합니다. 사물함은 뭔가를 맡기는 곳이고, 바로 그 점이 눈에 띄죠.
+
+**HANNA:** Verstehe. Ein Laden, in dem die Leute ohnehin blättern und stöbern, ist unauffälliger als jeder Ort, an dem man nur wartet.
+> 알겠어요. 사람들이 원래 뒤적이고 둘러보는 가게가, 그냥 기다리기만 하는 곳보다 눈에 덜 띄겠네요.
+
 **WRONSKA:** Richtig. Ich habe mich für ein Antiquariat in der Nähe der Altstadt entschieden, im Regal für Geschichte, dritte Reihe von unten. Dort steht ein dicker Band über die Besatzungsverwaltung, den seit Jahren niemand kauft. In den Einband habe ich einen Umschlag geklebt.
 > 맞습니다. 저는 구시가지 근처 고서점을 골랐어요. 역사 코너 아래에서 세 번째 줄에 점령 행정을 다룬 두꺼운 책이 있는데, 몇 년째 아무도 사지 않았죠. 표지 안쪽에 봉투를 붙여 두었습니다.
 
@@ -100,6 +112,12 @@
 
 **WRONSKA:** Ich arbeite beruflich mit Baumwollhandschuhen, bei mir fällt das niemandem auf. Der Umschlag selbst ist außerdem nicht aus dem Institut, das Papier habe ich in einem Schreibwarenladen gekauft, der keine Kundenkarten führt.
 > 직업상 면장갑을 끼고 일하니 저한테는 아무도 신경 쓰지 않아요. 게다가 봉투 자체는 연구소 것이 아니라, 회원카드를 운영하지 않는 문구점에서 샀습니다.
+
+**HANNA:** Dann nehme ich den Umschlag am besten schon in der Tüte aus dem Einband. Ich möchte nicht, dass meine Abdrücke später neben Ihrem Papier gefunden werden.
+> 그럼 봉투는 쇼핑백 안에서 표지에서 떼어 내는 게 좋겠네요. 나중에 박사님 종이 옆에서 제 지문이 나오는 건 원치 않아서요.
+
+**WRONSKA:** Ja, das ist vernünftig. Fassen Sie ihn nur am Rand an und stecken Sie ihn gleich weg, ohne ihn im Laden zu lesen.
+> 네, 합리적입니다. 가장자리만 잡고, 가게에서 읽지 말고 바로 넣으세요.
 
 **HANNA:** Und wenn der Laden den Band zufällig vorher verkauft?
 > 그 전에 가게에서 그 책을 우연히 팔아 버리면요?
@@ -196,6 +214,12 @@
 
 **INES:** Nein, automatisch wertlos ist sie nicht. Dann zählt aber, wer die Kopie angefertigt hat, wann, zu welchem Zweck und wie sie seitdem aufbewahrt wurde. Das nennt man die Provenienzkette. Sobald in dieser Kette eine Lücke ist, geht der Beweiswert zurück.
 > 아니, 자동으로 무가치한 건 아니야. 그땐 누가 언제 무슨 목적으로 사본을 만들었고 그 뒤 어떻게 보관됐는지가 중요해져. 이걸 출처 사슬이라고 해. 그 사슬에 빈틈이 생기면 증명력이 떨어져.
+
+**HANNA:** Dann sollte ich in Riga sofort aufschreiben, wie ich an jede Seite gekommen bin, und nicht erst hinterher aus dem Gedächtnis.
+> 그럼 리가에서 각 페이지를 어떻게 입수했는지 나중에 기억에 의존하지 말고 바로 적어 둬야겠네.
+
+**INES:** Ja, sofort und schriftlich. Ein Gedächtnisprotokoll von der Woche danach wirkt vor Gericht viel schwächer als eine Notiz, die im Moment des Fundes entstanden ist.
+> 응, 바로 서면으로. 일주일 뒤에 쓴 기억 기록은 발견 순간에 쓴 메모보다 법정에서 훨씬 약하게 받아들여져.
 
 **HANNA:** Und eine beglaubigte Abschrift? Macht ein Stempel den Unterschied?
 > 공증된 사본은? 도장 하나로 달라질까?
@@ -344,6 +368,12 @@
 **WRONSKA:** Notieren Sie dabei auch die Art der Tinte und das Papier. Wenn die Unterschrift später vor Gericht gezeigt wird, will niemand nur Ihre Einschätzung hören. Ein Gutachter wird die Tinte datieren wollen.
 > 잉크 종류와 종이도 기록해 두세요. 서명이 나중에 법정에서 제시될 때 아무도 당신의 소견만 듣고 싶어 하지 않을 겁니다. 감정인이 잉크의 연대를 따지려 할 거예요.
 
+**HANNA:** Auf dem Foto sieht man, dass das Papier vergilbt und an den Rändern brüchig ist. Ich notiere das gleich, zusammen mit dem Licht, bei dem ich fotografiert habe.
+> 사진에는 종이가 누렇게 변하고 가장자리가 바스러진 게 보입니다. 촬영한 조명 조건과 함께 바로 적어 두겠습니다.
+
+**WRONSKA:** Gut. Schreiben Sie auch auf, mit welcher Kamera und an welchem Tag das Bild entstanden ist. Das hilft dem Gutachter später mehr, als Sie jetzt glauben.
+> 좋아요. 어떤 카메라로 어느 날 찍었는지도 적으세요. 나중에 감정인에게 지금 생각하시는 것보다 훨씬 도움이 됩니다.
+
 **HANNA:** Dann lasse ich zuerst ein Gutachten erstellen. Ines Lorenz hat mir die Kette der Herkunft eben noch einmal erklärt, und diese Seite bekommt eine eigene Mappe, getrennt von allem anderen.
 > 그럼 먼저 감정서를 만들게 하겠습니다. 이네스 로렌츠가 방금 출처 사슬을 다시 설명해 줬고, 이 페이지는 다른 것과 분리된 자체 폴더를 갖게 될 거예요.
 
@@ -381,6 +411,12 @@
 
 **MITREISENDE:** Die Schaffnerin sagt, wir sind in einer Stunde da, pünktlich um acht Uhr vierzig. Sie schauen, als ob Sie schon länger wach wären.
 > 승무원 말로는 한 시간 뒤, 정시인 8시 40분에 도착한대요. 벌써 오래 깨어 계신 얼굴이에요.
+
+**HANNA:** Ich habe ein wenig gearbeitet und viel aus dem Fenster geschaut. Und Ihre Tochter, schläft sie noch?
+> 조금 일하고 창밖을 많이 봤어요. 따님은 아직 자나요?
+
+**MITREISENDE:** Ja, den Kopf an meiner Schulter. Ich wecke sie erst, wenn wir einfahren, sonst ist sie bis zum Mittag quengelig.
+> 네, 제 어깨에 머리를 기대고요. 열차가 들어올 때 깨울 거예요. 안 그러면 점심때까지 칭얼거리거든요.
 
 **SCHAFFNERIN:** Guten Morgen, meine Damen. In etwa fünfzig Minuten erreichen wir Riga Hauptbahnhof. Bitte denken Sie daran, Ihr Gepäck rechtzeitig vom Regal zu nehmen, die Haltezeit ist kurz.
 > 좋은 아침입니다, 승객 여러분. 약 50분 뒤 리가 중앙역에 도착합니다. 정차 시간이 짧으니 짐은 미리 선반에서 내려 두세요.

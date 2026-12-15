@@ -31,6 +31,12 @@
 **HANNA:** Ich möchte nicht vorschnell sein. Eine Zeile auf einer Liste ist noch kein Beweis, aber es ist ein Faden. Wir müssen jetzt sauber und legal herausfinden, wer hinter dieser Stiftung steht.
 > 성급하고 싶지 않아. 명단의 한 줄은 아직 증거가 아니지만 실마리야. 이제 깔끔하고 합법적으로 이 재단 뒤에 누가 있는지 알아내야 해.
 
+**YUSUF:** Verstehe, eine Zeile ist ein Faden und noch kein Seil. Stand neben dem Namen wirklich nichts, kein Datum, kein Betrag?
+> 알겠어, 한 줄은 실이지 아직 밧줄은 아니라는 거네. 이름 옆에 정말 아무것도 없었어, 날짜도 금액도?
+
+**HANNA:** Nichts außer dem Namen. Gerade das ist auffällig, denn eine Stiftung ohne Anschrift auf so einer Liste fällt mir sofort ins Auge.
+> 이름밖에 없었어. 바로 그게 눈에 띄어, 그런 명단에 주소 없는 재단이 있으면 곧바로 눈에 들어오거든.
+
 **YUSUF:** Das heißt, offene Quellen. Handelsregister, Auktionskataloge, Vergabeportale, Pressearchive. Ich liebe offene Quellen, sie haben nie einen Datenschutzbeauftragten, den man fragen muss.
 > 공개 출처란 얘기네. 상업등기부, 경매 카탈로그, 조달 포털, 신문 기록. 공개 출처가 좋아, 허락 구해야 할 정보보호 담당관이 없으니까.
 
@@ -119,6 +125,12 @@
 **INES:** Neun Nummern, 4711 bis 4719, und zwar am Stück, im Frühjahr 1987. Genau der Zeitraum, den du genannt hast. Ich habe das nicht erfunden, die Lücke wurde schon 1992 bei der Übernahme festgehalten, mit dem Vermerk «Vorgänge nicht übergeben».
 > 아홉 개야, 4711에서 4719까지 연속으로, 1987년 봄에. 네가 말한 바로 그 시기지. 내가 지어낸 게 아니라 1992년 인수 때 이미 '인계되지 않은 건'이라고 적혀 있어.
 
+**HANNA:** Und warum ist man dieser Lücke 1992 nicht weiter nachgegangen?
+> 그런데 1992년에는 왜 이 공백을 더 추적하지 않았어?
+
+**INES:** Damals wurden sehr viele Akten auf einmal übernommen, und niemand hatte die Zeit, jeder einzelnen Lücke nachzugehen. Der Vermerk war eher eine Warnung an die späteren Benutzer.
+> 그때는 아주 많은 문서가 한꺼번에 인수돼서 아무도 공백 하나하나를 추적할 시간이 없었어. 그 메모는 오히려 나중의 이용자들에게 보내는 경고였지.
+
 **HANNA:** Das sieht nach einer bewussten Entnahme aus, nicht nach einem Verlust.
 > 분실이라기보다 고의적인 반출처럼 보이네.
 
@@ -136,6 +148,12 @@
 
 **INES:** Das ist mir auch aufgefallen, und ich habe es mir verboten, daraus einen Schluss zu ziehen. Ich archiviere, ich spekuliere nicht. Aber ich dokumentiere dir gerne, was dort steht.
 > 나도 눈치챘고 거기서 결론을 내는 걸 스스로 금했어. 나는 정리하지 추측하지 않아. 하지만 거기 적힌 건 기꺼이 기록해 줄게.
+
+**HANNA:** Ich spekuliere auch nicht gern, aber die Zwölf kommt zweimal vor, bei der Stiftung und beim Depot. Reicht das für einen Anfangsverdacht?
+> 나도 추측은 안 좋아하지만 열둘이 재단과 보관함에서 두 번 나와. 이 정도면 초기 혐의로 충분할까?
+
+**INES:** Für einen Verdacht vielleicht, aber nicht für eine Akte. Ein Archiv braucht Belege, keine Zahlenspiele.
+> 의심으로는 어쩌면, 하지만 기록으로는 안 돼. 보관소에 필요한 건 증빙이지 숫자 놀음이 아니야.
 
 **HANNA:** Dann brauche ich eine beglaubigte Kopie der Seite mit dem Prüfvermerk und der Seite des Findbuchs mit der Lücke.
 > 그럼 감사 메모가 있는 페이지와 색인집의 공백 페이지의 인증 사본이 필요해.
@@ -214,6 +232,12 @@
 **LENA:** Aus der Kunstbibliothek, Fernleihe. Ich habe die Signatur und den Leihschein, ich schicke euch beides.
 > 미술 도서관에서 상호대차로요. 청구기호와 대출 영수증이 있어서 둘 다 보낼게.
 
+**INES:** Steht auf dem Leihschein auch das Datum der Ausleihe? Dann kann man später belegen, wann du den Katalog tatsächlich in der Hand hattest.
+> 대출 영수증에 대출 날짜도 적혀 있어? 그러면 나중에 네가 카탈로그를 실제로 언제 손에 넣었는지 입증할 수 있잖아.
+
+**LENA:** Ja, Datum und Stempel der Bibliothek stehen darauf. Ich habe außerdem Fotos der Katalogseite gemacht, soweit es die Leihordnung erlaubt.
+> 응, 날짜와 도서관 도장이 찍혀 있어. 그리고 대출 규정이 허용하는 범위에서 카탈로그 페이지 사진도 찍어 뒀어.
+
 **KANTINE:** Linsensuppe, Lasagne und eine Quarkspeise, bitte schön. Guten Appetit.
 > 렌즈콩 수프, 라자냐, 크바르 푸딩 나왔습니다. 맛있게 드세요.
 
@@ -274,6 +298,12 @@
 
 **YUSUF:** Das passt. Im Schweizer Handelsregister, über das Portal Zefix, ist die Tresorhaus Limmat AG seit 1971 eingetragen. Verwaltungsrat sind ein Dr. Urs Bachmann und zwei weitere. Gesellschaftszweck: Vermietung von Schließfächern, Verwahrung von Wertgegenständen.
 > 맞아. 스위스 상업등기부, 제피스 포털에서 림마트 금고 하우스는 1971년부터 등록돼 있어. 이사회는 우르스 바흐만 박사와 다른 두 명이고, 설립 목적은 금고 임대와 귀중품 보관이야.
+
+**HANNA:** Seit 1971, das ist lange. Dann war die Firma 1987 schon aktiv, als das Bild dorthin kam.
+> 1971년부터면 오래됐네. 그럼 그림이 거기 갔을 1987년에는 이미 영업 중이었겠어.
+
+**YUSUF:** Ja, die Eintragung liegt deutlich vor 1987, das passt zeitlich. Ob Depot 12 damals schon existierte, sehe ich im Register allerdings nicht, das steht nur in internen Unterlagen.
+> 응, 등록은 1987년보다 한참 앞서니까 시기상 맞아. 다만 보관함 12가 그때 이미 있었는지는 등기부로는 안 보여, 그건 내부 서류에만 있어.
 
 **HANNA:** Und die Stiftung Zwölf Linden? Gibt es dazu etwas im Handelsregister?
 > 그럼 열두 그루 보리수 재단은? 상업등기부에 뭐가 있어?
