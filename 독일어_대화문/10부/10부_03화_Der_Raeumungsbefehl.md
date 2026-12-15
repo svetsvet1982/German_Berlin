@@ -15,6 +15,8 @@
 - **SOKOLOVA** — 다우가우필스 인근 마을의 주민(50대). 독일에서 일한 적이 있어 독일어를 한다.
 - **BÜRGERMEISTER** — 마을 촌장(60대). 지친 목소리로 주민을 진정시키려 한다.
 - **APOTHEKER** — 다우가우필스 병원 약국의 약사(40대). 함부르크에서 근무한 적이 있다.
+- **JOURNALIST** — 기자회견에 참석한 독일어권 매체 기자.
+- **DIREKTORIN** — 리가 호텔 지배인(50대). 정중하고 규정에 엄격하다.
 - **TECHNIKERIN** — 리가 포렌식 연구실 음성 분석가(30대).
 
 ## Szene 1 — Außenministerium, Krisenstab · D-20, 리가 외무부 위기실, 아침
@@ -52,6 +54,21 @@
 **KALNIŅA:** Sie bekommen alles im Wagen. Und ich bitte Sie noch um eines: Wenn wir in der Gemeinde auftreten, sprechen Sie nicht als deutsche Nachrichtendienstlerin, sondern als Beobachterin des Forums. Das macht es für die Menschen leichter.
 > 차 안에서 전부 드리겠습니다. 한 가지 더 부탁드려요. 마을에 도착하면 독일 정보기관 요원이 아니라 포럼 참관인으로 말해 주세요. 주민들이 더 받아들이기 쉬울 겁니다.
 
+**HANNA:** Das lässt sich machen. Ich stelle mich als Beobachterin des Sicherheitsforums vor, das entspricht auch den Tatsachen. Sagen Sie mir nur, ob ich dort Fotos machen darf.
+> 그렇게 할 수 있어요. 안보 포럼 참관인으로 소개하겠습니다, 사실이기도 하고요. 다만 거기서 사진을 찍어도 되는지 알려 주세요.
+
+**KALNIŅA:** In der Gemeinde ja, aber bitte keine Gesichter ohne Einwilligung. Viele Menschen dort fürchten, dass Bilder gegen sie verwendet werden könnten. Das ist auch eine Folge der Gerüchte.
+> 마을에서는 되지만 동의 없이 얼굴은 찍지 마세요. 많은 주민들이 사진이 자신들에게 불리하게 쓰일까 봐 두려워해요. 그것도 소문의 결과입니다.
+
+**HANNA:** Selbstverständlich. Ich dokumentiere Orte und Gegenstände, keine Personen. Und ich notiere nur, was jemand ausdrücklich sagt.
+> 당연합니다. 사람이 아니라 장소와 물건을 기록하고, 누군가 분명히 말한 것만 메모하겠습니다.
+
+**KALNIŅA:** Noch ein Punkt: Wenn jemand nach Ihrer Dienststelle fragt, bleiben Sie bei der Wahrheit, aber antworten Sie knapp. Mehr ist nicht nötig und in dieser Stimmung nicht hilfreich.
+> 한 가지 더요. 누가 소속을 물으면 사실대로 하되 짧게 답하세요. 더 필요하지 않고 이런 분위기에서는 도움이 안 됩니다.
+
+**HANNA:** Einverstanden. Ich sage, dass ich im Auftrag der Bundesregierung am Forum teilnehme, und mehr nicht.
+> 동의합니다. 연방정부의 위임으로 포럼에 참가한다고만 말하고 그 이상은 말하지 않겠습니다.
+
 ## Szene 2 — Dienstwagen auf der Autobahn · D-20, 다우가우필스로 가는 차 안
 
 **KALNIŅA:** Wenn Sie erlauben, möchte ich während der Fahrt etwas fragen, das mit der Sache nichts zu tun hat. Warum hat man Sie ausgerechnet nach Riga geschickt? Man hört Gerüchte aus Berlin.
@@ -81,6 +98,18 @@
 **KALNIŅA:** Den Gedanken hatte ich auch. Dann dürfen wir den Fotografen nicht noch geben, wonach sie suchen.
 > 저도 같은 생각을 했어요. 그럼 사진기자들에게 그들이 찾는 장면을 줘서는 안 되겠네요.
 
+**HANNA:** Genau. Wir sprechen ruhig, wir tragen keine Aktenmappen vor uns her, und wir lassen die Menschen reden, bevor wir antworten. Wer sich gehört fühlt, hört selbst besser zu.
+> 맞아요. 차분히 말하고, 서류철을 앞세우지 않고, 대답하기 전에 사람들이 먼저 말하게 해야 합니다. 자기 말이 들렸다고 느끼는 사람이 더 잘 들어요.
+
+**KALNIŅA:** Das haben Sie nicht in einem Handbuch gelernt, vermute ich. Wo dann?
+> 교범에서 배우신 건 아니겠죠. 어디서 배우셨나요?
+
+**HANNA:** Von meiner Mutter. Sie war Lehrerin, sie hat mir beigebracht, dass man eine Klasse nicht mit Lautstärke beruhigt, sondern mit Aufmerksamkeit.
+> 어머니한테서요. 교사셨는데, 학급은 큰 소리가 아니라 관심으로 진정시킨다고 가르쳐 주셨어요.
+
+**KALNIŅA:** Eine kluge Frau. Dann hoffe ich, dass wir heute etwas von ihrer Methode brauchen werden.
+> 현명한 분이시네요. 그럼 오늘 그분의 방법이 좀 필요하길 바랍니다.
+
 ## Szene 3 — Raststätte an der A6 · D-20, 휴게소 카페
 
 **HANNA:** Einen großen Kaffee mit Milch, bitte, und ein Stück von dem Mohnkuchen. Hätten Sie auch Wasser ohne Kohlensäure?
@@ -103,6 +132,15 @@
 
 **HANNA:** Das ist beruhigend. Dann trinken wir aus und fahren weiter. Die Menschen im Dorf warten sicher schon.
 > 다행이네요. 그럼 마시고 계속 가죠. 마을 사람들이 이미 기다리고 있을 거예요.
+
+**KALNIŅA:** Einen Moment noch. Ich muss kurz im Ministerium anrufen. Wenn sich etwas Neues ergibt, möchte ich es erfahren, bevor wir ankommen.
+> 잠깐만요. 부처에 전화 한 통 해야 해요. 새로운 일이 있으면 도착하기 전에 알고 싶어서요.
+
+**HANNA:** Natürlich. Ich gehe inzwischen zum Wagen und lege die Unterlagen in die richtige Reihenfolge, damit wir im Dorf nicht blättern müssen.
+> 물론이죠. 그동안 저는 차로 가서 마을에서 뒤적이지 않도록 서류를 순서대로 정리하겠습니다.
+
+**KALNIŅA:** Gut, bis gleich. Und nehmen Sie bitte den Schirm mit, es sieht nach Regen aus.
+> 좋아요, 잠시 뒤에 봐요. 그리고 우산도 챙기세요, 비가 올 것 같아요.
 
 ## Szene 4 — Gemeindehaus eines Dorfes bei Daugavpils · D-20, 마을 회관
 
@@ -139,6 +177,24 @@
 **BÜRGERMEISTER:** Das tun wir. Frau Becker, danke für Ihre Ruhe. Bitte kommen Sie wieder, wenn Sie Ergebnisse haben.
 > 그러겠습니다. 베커 씨, 침착하게 대해 주셔서 감사합니다. 결과가 나오면 다시 와 주세요.
 
+**HANNA:** Das verspreche ich, Herr Bürgermeister. Eine Frage noch: Wer hat Ihnen den Brief zuerst gezeigt? Und wie kam er in die Gemeinde?
+> 약속드립니다, 촌장님. 하나 더 여쭙겠습니다. 누가 처음 그 편지를 보여 줬고, 어떻게 마을에 들어왔나요?
+
+**BÜRGERMEISTER:** Ein junger Mann im Lieferwagen, kurz nach sechs Uhr morgens. Er hat zwanzig Kopien am schwarzen Brett und an der Bushaltestelle befestigt und ist sofort weitergefahren. Ich habe das Kennzeichen nicht gesehen, aber der Wagen war weiß, ohne Aufschrift.
+> 아침 6시 직후에 배달 트럭을 탄 젊은 남자였어요. 게시판과 버스 정류장에 복사본 스무 장을 붙이고 곧바로 떠났죠. 번호판은 못 봤지만 차는 흰색에 글씨가 없었어요.
+
+**HANNA:** Hat ihn jemand fotografiert? Vielleicht eine Überwachungskamera an der Tankstelle oder am Dorfladen?
+> 누가 찍었나요? 주유소나 동네 가게의 감시 카메라가 있을지도 모르잖아요.
+
+**SOKOLOVA:** Die Tankstelle hat eine Kamera, aber sie nimmt nur nachts auf. Fragen Sie den Besitzer, Herr Zalans, er ist ein vernünftiger Mann und spricht auch ein bisschen Deutsch.
+> 주유소에 카메라가 있지만 밤에만 녹화해요. 소유주인 잘란스 씨에게 물어보세요, 이성적인 분이고 독일어도 조금 해요.
+
+**KALNIŅA:** Ich lasse die Polizei die Aufnahmen sichern, bevor sie überschrieben werden. Herr Bürgermeister, bitte bitten Sie die Bewohner, die Zettel nicht abzureißen, sondern der Polizei zu übergeben.
+> 녹화분이 덮어쓰이기 전에 경찰이 확보하도록 하겠습니다. 촌장님, 주민들에게 종이를 떼어 내지 말고 경찰에 넘겨 달라고 말씀해 주세요.
+
+**BÜRGERMEISTER:** Das richte ich aus. Und ich lasse im Gemeindehaus Tee kochen, bevor Sie gehen. Das ist das Mindeste.
+> 전달하겠습니다. 그리고 가시기 전에 마을 회관에서 차를 끓이게 하겠습니다. 이 정도는 해야죠.
+
 ## Szene 5 — Apotheke im Krankenhaus von Daugavpils · D-20, 다우가우필스 병원 약국
 
 **HANNA:** Guten Tag. Ich habe starke Kopfschmerzen und nichts dabei. Was können Sie mir empfehlen, ohne Rezept?
@@ -174,6 +230,21 @@
 **SOKOLOVA:** Das reicht mir fürs Erste. Die Medikamente für meine Mutter hole ich gleich. Danke, dass Sie nicht so reden wie die im Fernsehen.
 > 일단은 그거면 충분해요. 어머니 약은 곧 받으러 갈게요. 텔레비전의 사람들처럼 말하지 않아서 고맙습니다.
 
+**APOTHEKER:** Frau Sokolova, Ihre Medikamente liegen bereit. Das Blutdruckmittel und die Tropfen, so wie der Arzt es aufgeschrieben hat. Haben Sie die Versicherungskarte dabei?
+> 소콜로바 씨, 약 준비돼 있어요. 의사가 적어 준 대로 혈압약이랑 점적액입니다. 보험 카드 가져오셨어요?
+
+**SOKOLOVA:** Ja, hier. Und die Wärmflasche, die ich letzte Woche bestellt habe, ist die auch da?
+> 네, 여기요. 그리고 지난주에 주문한 보온 물주머니도 와 있나요?
+
+**APOTHEKER:** Die kommt erst morgen, aber ich lege sie Ihnen zurück. Und Sie, junge Dame, nehmen die Tablette nicht auf nüchternen Magen. Ich sage das als Hamburger Gewohnheit.
+> 그건 내일에야 와요, 하지만 따로 빼 놓을게요. 그리고 아가씨, 공복에 이 알약 드시면 안 돼요. 함부르크에서 배운 버릇으로 하는 말이에요.
+
+**HANNA:** Ich esse gleich im Hotel etwas. Danke für den Rat und für die freundliche Bedienung, auch wenn ich heute vermutlich nicht die entspannteste Kundin war.
+> 곧 호텔에서 먹을게요. 조언과 친절한 응대 감사합니다. 오늘은 제가 제일 여유로운 손님은 아니었겠지만요.
+
+**APOTHEKER:** Im Gegenteil, Sie waren sehr höflich. Wer um diese Zeit mit Kopfschmerzen kommt, hat meist einen langen Tag hinter sich. Gute Besserung!
+> 오히려 아주 공손하셨어요. 이런 시각에 두통으로 오는 분은 대개 긴 하루를 보낸 분이죠. 얼른 나으세요!
+
 ## Szene 6 — Hotel in Daugavpils, Lobby · D-19, 호텔 로비, 저녁
 
 **PETRAUSKAS:** Hanna Becker? Ich bin Jonas Petrauskas, Faktenchecker aus Vilnius. Frau Kalniņa hat mir gesagt, dass ich dich hier finde. Wir können uns duzen, oder? Ich bin in Hamburg aufgewachsen, bei mir ist das Standard.
@@ -205,6 +276,24 @@
 
 **HANNA:** Danke, aber ich nehme lieber einen Kräutertee und gehe früh schlafen. Morgen wird ein langer Tag.
 > 고맙지만 허브차 한 잔만 하고 일찍 잘게. 내일은 긴 하루가 될 테니까.
+
+**PETRAUSKAS:** Dann trinke ich eben allein einen Tee und denke dabei über die Aufnahme nach. Eine Sache wollte ich dir noch zeigen, bevor du hochgehst.
+> 그럼 나 혼자 차 마시면서 녹음 생각이나 할게. 올라가기 전에 하나 더 보여 주고 싶은 게 있어.
+
+**HANNA:** Zeig. Aber bitte nur das, was du sicher weißt.
+> 보여 줘. 하지만 확실한 것만 부탁해.
+
+**PETRAUSKAS:** Hier, auf meinem Tablet: Das ist der erste Beitrag, in dem das Dokument aufgetaucht ist, in einer offenen Messenger-Gruppe. Der Account wurde vor sechs Tagen angelegt und hat nur dreizehn Beiträge, alle zu dem Brief.
+> 여기 내 태블릿에 있어. 그 문서가 처음 올라온 게시물이야. 공개 메신저 그룹이었고, 계정은 엿새 전에 만들어졌고 게시물은 열세 개뿐인데 전부 이 편지에 관한 거야.
+
+**HANNA:** Ein typischer Wegwerf-Account. Wurde das Profilbild schon rückwärts gesucht?
+> 전형적인 일회용 계정이네. 프로필 사진은 역검색해 봤어?
+
+**PETRAUSKAS:** Ja, es stammt von einer Stockfoto-Seite. Aber der Account hat etwas Interessantes getan: Er hat jeden Beitrag auf die Minute genau zu einer Zeit gepostet, die zu einem Arbeitstag in Mitteleuropa passt.
+> 응, 스톡 사진 사이트에서 가져온 거야. 그런데 흥미로운 점이 있어. 모든 게시물을 분 단위로 정확히 중부유럽의 근무 시간대에 맞춰 올렸어.
+
+**HANNA:** Mitteleuropa. Das merke ich mir. Schick mir bitte die Tabelle der Uhrzeiten, aber über einen sicheren Kanal, nicht über den Hoteldienst.
+> 중부유럽이라. 기억해 둘게. 시각 표를 보내 줘, 호텔 서비스 말고 안전한 채널로.
 
 ## Szene 7 — Forensisches Labor, Riga · D-18, 리가 포렌식 연구실, 오전
 
@@ -244,6 +333,27 @@
 **HANNA:** Bitte schreiben Sie alles in einen Bericht, mit Hashwerten, Zeitangaben und Methoden. Ich möchte, dass jeder Schritt nachprüfbar ist, auch von einem Gericht.
 > 해시값, 시각, 방법을 모두 보고서에 적어 주세요. 법원도 포함해 모든 단계를 검증할 수 있었으면 합니다.
 
+**TECHNIKERIN:** Das ist in meinem Sinne. Ich erstelle eine Prüfsumme der Originaldatei, arbeite nur an Kopien und protokolliere jeden Schritt in einem Laborjournal, das zusätzlich ein Kollege gegenzeichnet.
+> 제 뜻과도 같아요. 원본 파일의 체크섬을 만들고 사본으로만 작업하며, 모든 단계를 실험 일지에 기록하고 동료가 추가 서명합니다.
+
+**PETRAUSKAS:** Kann ich später die Methoden in einem Artikel beschreiben? Ich würde keine Rohdaten veröffentlichen, nur das Prinzip.
+> 나중에 기사에서 방법을 설명해도 될까요? 원본 데이터는 공개하지 않고 원리만 쓸게요.
+
+**TECHNIKERIN:** Das müssen Sie mit Frau Kalniņa klären. Ich habe nichts dagegen, solange die Quellen geschützt bleiben und nichts darin als Anleitung zum Fälschen taugt.
+> 칼니냐 국장님과 상의하셔야 해요. 출처가 보호되고 위조 안내서로 쓰일 만한 내용이 없다면 저는 반대하지 않습니다.
+
+**HANNA:** Ein berechtigter Hinweis. Gibt es Möglichkeiten, mit der Datei einen Zeitrahmen zu bestimmen, wann die Stimme erzeugt wurde, auch ohne die Software zu kennen?
+> 정당한 지적이에요. 소프트웨어를 몰라도 음성이 언제 생성됐는지 시간대를 추정할 방법이 있나요?
+
+**TECHNIKERIN:** Teilweise ja. Im Brummton des Stromnetzes steckt eine Art Fingerabdruck, die sogenannte Netzfrequenz. Sie schwankt minimal, und diese Schwankungen werden öffentlich protokolliert. Wenn eine echte Aufnahme dabei ist, kann man sie damit datieren. Bei diesem Klon fehlt sie.
+> 부분적으로는 가능해요. 전원 험 소리에는 일종의 지문, 이른바 전원 주파수가 들어 있어요. 아주 미세하게 흔들리고 그 변동은 공개적으로 기록되죠. 실제 녹음이 섞여 있으면 날짜를 추정할 수 있어요. 이 복제본에는 그게 없습니다.
+
+**PETRAUSKAS:** Das heißt, der Klon wurde in einer «sterilen» Umgebung erzeugt, ohne jede reale Aufnahme im Hintergrund.
+> 즉 이 복제 음성은 배경에 실제 녹음이 전혀 없는 «무균» 환경에서 생성됐다는 거네요.
+
+**TECHNIKERIN:** Genau. Das macht die Datei auffällig, denn auch einsame Studios erzeugen irgendein Grundrauschen. Hier ist es synthetisch glatt.
+> 맞아요. 그래서 파일이 눈에 띕니다. 외진 스튜디오라도 어떤 바닥 잡음은 생기거든요. 여기는 합성된 듯 매끄러워요.
+
 ## Szene 8 — Außenministerium, Archiv · D-18, 외무부 문서고, 오후
 
 **KALNIŅA:** Hier sind die echten Erlasse der letzten fünf Jahre, im Original. Daneben das Dokument, das im Netz kursiert. Frau Becker, Sie wollten die Aktenzeichen vergleichen.
@@ -282,6 +392,27 @@
 **HANNA:** Genau. Ich vermute, dass das System, mit dem die Datei erstellt wurde, zwar auf Riga eingestellt ist, aber die Uhrzeit aus einer anderen Quelle übernimmt. Ich notiere mir das als Auffälligkeit, aber noch nicht als Beweis.
 > 맞아요. 파일을 만든 시스템은 리가로 설정돼 있지만 시각은 다른 출처에서 가져온다고 추측합니다. 이상 징후로 기록하되 아직 증거라고 하지는 않겠습니다.
 
+**KALNIŅA:** Warum so zurückhaltend? Für mich sieht das schon ziemlich eindeutig aus.
+> 왜 그렇게 신중하시죠? 제게는 꽤 분명해 보이는데요.
+
+**HANNA:** Weil ein einzelner Befund ein Zufall sein kann. Eine falsche Zeitzone ist eine alltägliche Panne. Erst wenn sich dasselbe Muster in mehreren Dokumenten wiederholt, wird daraus eine Spur, die man verfolgen kann.
+> 단일 결과는 우연일 수 있으니까요. 잘못된 시간대는 흔한 사고입니다. 같은 패턴이 여러 문서에서 반복돼야 비로소 따라갈 수 있는 흔적이 됩니다.
+
+**KALNIŅA:** Das leuchtet mir ein. Dann bitte ich unser Archiv, alle bisher aufgetauchten Schriftstücke zusammenzutragen: auch die Blätter vor dem Ministerium und die Mails an die Gemeinden.
+> 이해가 가네요. 그럼 문서고에 지금까지 나온 모든 문서를 모아 달라고 하겠습니다. 외무부 앞에 뿌려진 종이와 지자체들에 보낸 메일까지요.
+
+**HANNA:** Danke. Und wenn Sie bitte dazuschreiben, auf welchem Weg und wann sie bei Ihnen eingegangen sind. Eingangsstempel, Mail-Header, alles, was einen Zeitpunkt hat.
+> 감사합니다. 그리고 어떤 경로로 언제 도착했는지도 함께 적어 주세요. 접수 도장, 메일 헤더, 시각이 있는 건 전부요.
+
+**KALNIŅA:** Das ist Detailarbeit, aber sie ist sinnvoll. Ich setze zwei Mitarbeiter darauf. Bis morgen früh haben Sie die Liste.
+> 세부 작업이지만 의미가 있어요. 직원 두 명을 붙이겠습니다. 내일 아침까지 목록을 받으실 수 있어요.
+
+**HANNA:** Wunderbar. Und eine Bitte noch: Fassen Sie sich bitte nicht an die Unterlagen, ohne Handschuhe zu tragen. Falls sie später als Beweismittel gelten sollen, dürfen sie nicht verunreinigt sein.
+> 훌륭합니다. 한 가지 더 부탁드려요. 장갑 없이 서류를 만지지 마세요. 나중에 증거로 쓰일 수 있으니 오염되면 안 됩니다.
+
+**KALNIŅA:** Verstanden. Sie denken wie eine Staatsanwältin, Frau Becker, das ist ein Kompliment.
+> 알겠습니다. 베커 씨는 검사처럼 생각하시네요, 칭찬입니다.
+
 ## Szene 9 — Pressekonferenz im Ministerium · D-17, 외무부 기자회견장
 
 **KALNIŅA:** Meine Damen und Herren, ich danke Ihnen für Ihr Kommen. Das Ministerium erklärt: Die Schreiben vom vierten und fünften dieses Monats sind Fälschungen. Es gibt keine Anordnung zur Umsiedlung, und es wird keine geben.
@@ -311,6 +442,24 @@
 **KALNIŅA:** Dazu kann ich im Moment nichts sagen, weil die Ermittlungen laufen. Ich bitte die Presse um Zurückhaltung, bis wir mehr wissen. Vielen Dank.
 > 수사가 진행 중이라 지금은 말씀드릴 수 없습니다. 더 알게 될 때까지 언론의 자제를 부탁드립니다. 감사합니다.
 
+**JOURNALIST:** Noch eine Frage, Frau Kalniņa: Die Opposition fordert den Rücktritt des Ministers wegen mangelnder Aufklärung. Wie reagieren Sie darauf?
+> 칼니냐 국장님, 한 가지 더 묻겠습니다. 야당은 해명 부족을 이유로 장관 사퇴를 요구합니다. 어떻게 대응하시겠습니까?
+
+**KALNIŅA:** Ich kommentiere keine politischen Forderungen. Ich sage nur: Der Minister hat mit dem Papier nichts zu tun, und wer ihn für eine Fälschung verantwortlich macht, spielt denjenigen in die Hände, die sie verbreitet haben.
+> 정치적 요구에는 논평하지 않습니다. 장관은 그 문서와 무관하다는 점만 말씀드리겠습니다. 위조에 대해 장관의 책임을 묻는 사람은 그것을 퍼뜨린 쪽을 돕는 셈입니다.
+
+**PETRAUSKAS:** Dann noch eine praktische Frage für die Menschen im Südosten: Wohin können sie sich wenden, wenn jemand mit einem solchen Befehl vor der Tür steht?
+> 그럼 남동부 주민들을 위한 실용적인 질문입니다. 누군가 그런 명령서를 들고 현관 앞에 서 있으면 어디에 연락해야 하나요?
+
+**KALNIŅA:** Sie können die Nummer auf dem Ministeriums-Flyer wählen, die auch bei den Gemeindeverwaltungen aushängt. Sie ist rund um die Uhr besetzt, auch auf Russisch. Ich bitte alle Medien, diese Nummer zu nennen.
+> 부처 안내 전단에 있는 번호로 전화하시면 됩니다. 지방 행정청에도 붙어 있어요. 24시간 응답하고 러시아어도 가능합니다. 모든 언론이 이 번호를 알려 주길 바랍니다.
+
+**HANNA:** Das ist die Nachricht, die wir den Menschen am dringendsten brauchen: eine erreichbare Stelle. Gerüchte füllen immer dort die Lücke, wo keine Auskunft ist.
+> 사람들에게 가장 절실한 소식이 바로 그거예요. 연락 가능한 창구요. 소문은 늘 정보가 없는 틈을 메웁니다.
+
+**KALNIŅA:** Danke an alle. Die Konferenz ist beendet.
+> 모두 감사합니다. 기자회견을 마치겠습니다.
+
 ## Szene 10 — Terrasse vor dem Ministerium · D-17, 외무부 앞 테라스, 저녁
 
 **PETRAUSKAS:** Das lief besser, als ich dachte. Aber hast du gesehen, wie schnell die Journalisten wieder bei der Frage waren, was Deutschland verschweigt? Das ist nicht organisch, jemand füttert sie.
@@ -339,6 +488,62 @@
 
 **PETRAUSKAS:** Vorsichtig. Das gefällt mir. Gute Nacht, Hanna, und danke, dass du mich ernst genommen hast.
 > 신중하군. 마음에 들어. 잘 자, 한나. 나를 진지하게 받아 줘서 고마워.
+
+**HANNA:** Danke gleichfalls. Ich weiß, dass Berlin über mich nicht erfreut ist, aber hier habe ich zum ersten Mal seit Wochen das Gefühl, etwas Nützliches zu tun.
+> 나도 고마워. 베를린이 나를 좋아하지 않는다는 건 알지만 여기서 몇 주 만에 처음으로 쓸모 있는 일을 하는 느낌이야.
+
+**PETRAUSKAS:** Dann hat dich Falk vielleicht aus Versehen an den richtigen Ort geschickt. Passiert den besten Leuten.
+> 그럼 팔크가 실수로 널 제대로 된 곳에 보낸 걸지도 몰라. 최고의 인재들에게도 가끔 있는 일이지.
+
+**HANNA:** Woher kennst du den Namen Falk?
+> 팔크라는 이름을 어떻게 알아?
+
+**PETRAUSKAS:** Aus der Zeitung. Ein Artikel über die Untersuchung in deinem Haus. Keine Sorge, ich recherchiere nur das, was in der Zeitung steht.
+> 신문에서. 네 기관 조사에 관한 기사에 나왔어. 걱정 마, 나는 신문에 나온 것만 조사해.
+
+**HANNA:** Dann ist es gut. Aber sag es mir, wenn du etwas findest, das nicht in der Zeitung stand. Ich möchte nicht, dass du dich in etwas verrennst.
+> 그럼 됐어. 하지만 신문에 없던 걸 찾으면 말해 줘. 네가 무언가에 빠져드는 건 원치 않아.
+
+**HANNA:** Gut. Dann wünsche ich dir eine ruhige Nacht. Und bring morgen bitte die Zeittabelle mit.
+> 좋아. 그럼 편안한 밤 보내. 그리고 내일 시각 표 꼭 가져와.
+
+## Szene 11 — Hotel in Riga, Rezeption · D-17, 리가 호텔 프런트, 밤
+
+**DIREKTORIN:** Frau Becker, gut, dass ich Sie noch erwische. Der Bericht der IT-Firma ist heute Abend eingetroffen, und ich habe ihn für Sie ausgedruckt, wie vereinbart, zur Weitergabe über das Auswärtige Amt.
+> 베커 씨, 아직 계셔서 다행이에요. IT 업체 보고서가 오늘 저녁 도착해서 약속대로 출력해 두었습니다. 외교부를 통해 전달하는 조건으로요.
+
+**HANNA:** Vielen Dank. Fassen Sie bitte kurz zusammen, was drinsteht. Ich habe heute den ganzen Tag über Dokumente gesprochen, mein Kopf braucht eine Pause.
+> 정말 감사합니다. 안에 무슨 내용이 있는지 간단히 요약해 주세요. 오늘 하루 종일 문서 얘기만 해서 머리가 쉬어야 하거든요.
+
+**DIREKTORIN:** Zusammengefasst: Der Zugriff auf das Besucherprotokoll erfolgte über einen Fernzugang, ein Kennwort, das drei Monate alt war. Die IP-Adresse führte zu einem Anbieter in Warschau, der seine Kunden anonymisiert. Die Uhrzeit der Änderung war zwei Uhr vierzehn.
+> 요약하면 방문자 기록 접근은 원격으로 이뤄졌고 석 달 된 비밀번호가 쓰였어요. IP 주소는 고객을 익명 처리하는 바르샤바의 업체로 이어졌습니다. 변경 시각은 2시 14분이었어요.
+
+**HANNA:** Zwei Uhr vierzehn nach Riga-Zeit oder nach einer anderen?
+> 리가 시각 기준 2시 14분인가요, 아니면 다른 시각 기준인가요?
+
+**DIREKTORIN:** Das Protokoll gibt zwei Zeiten an: Systemzeit und Ortszeit, die um eine Stunde differieren. Die Techniker sagen, der Server sei falsch konfiguriert, das passiere häufiger.
+> 기록에는 시스템 시각과 현지 시각 두 가지가 있고 한 시간 차이가 나요. 기술자들은 서버 설정이 잘못됐다고 해요, 자주 있는 일이래요.
+
+**HANNA:** Häufiger, ja. Aber ich habe heute schon einmal von genau einer Stunde Unterschied gehört. Bitte lassen Sie mir eine Kopie des gesamten Berichts zukommen, einschließlich der Zeitangaben.
+> 자주 있죠. 그런데 저는 오늘 이미 정확히 한 시간 차이 얘기를 한 번 들었어요. 시각 정보를 포함해 보고서 전체 사본을 보내 주세요.
+
+**DIREKTORIN:** Das tue ich noch heute Nacht. Sie sagen, Sie haben dieses Muster schon gesehen. Soll ich mir Sorgen machen?
+> 오늘 밤에 보내겠습니다. 이 패턴을 이미 본 적 있다고 하셨는데, 제가 걱정해야 할까요?
+
+**HANNA:** Nein, Sie haben alles richtig gemacht. Sorgen machen sollten sich nur die, die diese Uhr gestellt haben.
+> 아니요, 모두 올바르게 하셨어요. 걱정은 이 시계를 맞춘 사람들이 해야죠.
+
+**DIREKTORIN:** Dann bin ich beruhigt. Noch etwas: Das Zimmer neben Ihrem war gestern zwei Nächte lang belegt, ohne dass jemand es betreten hat. Die Reinigungskraft sagt, das Bett sei unberührt gewesen.
+> 그럼 안심이네요. 하나 더 있어요. 손님 옆방이 어제 이틀 밤 동안 예약돼 있었는데 아무도 들어가지 않았어요. 청소 담당자 말로는 침대가 그대로였답니다.
+
+**HANNA:** Wer hat es gebucht? Wieder die Eventagentur aus Vilnius?
+> 누가 예약했나요? 또 빌뉴스의 이벤트 대행사인가요?
+
+**DIREKTORIN:** Ja, dieselbe Agentur, andere Kreditkarte. Ich habe den Schlüssel einziehen lassen und lasse das Zimmer ab heute Nacht durch zwei Personen kontrollieren.
+> 네, 같은 대행사에 다른 신용카드예요. 열쇠를 회수했고 오늘 밤부터 두 사람이 방을 점검하도록 했어요.
+
+**HANNA:** Das ist vernünftig. Ich schlafe heute ausnahmsweise mit dem Stuhl unter der Türklinke. Gute Nacht, Frau Direktorin.
+> 합리적이네요. 오늘은 예외적으로 문고리 아래에 의자를 받치고 자겠습니다. 안녕히 주무세요, 지배인님.
 
 ## Schlüsselausdrücke (핵심 표현)
 

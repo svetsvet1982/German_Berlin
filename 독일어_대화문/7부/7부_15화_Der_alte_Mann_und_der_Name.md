@@ -79,6 +79,15 @@
 **SCHWESTER:** Sie müssen sich jeden Tag neu eintragen, Datum und Uhrzeit, so ist die Vorschrift. Ich habe Ihnen die Zeile schon vorbereitet, es fehlt nur noch Ihre Unterschrift. Hier, bitte.
 > 매일 새로 기재하셔야 해요, 날짜와 시각, 그게 규정이에요. 칸을 미리 준비해 뒀고 서명만 하시면 돼요. 여기요.
 
+**SCHWESTER:** Und noch etwas, das ich Ihnen nicht verschweigen möchte: Die Heimleitung hat heute Morgen einen Anruf von einer Kanzlei in Mailand bekommen. Man bot an, die Kosten für Herrn Reuss' Unterbringung zu übernehmen, auf Lebenszeit.
+> 그리고 숨기고 싶지 않은 게 있어요. 오늘 아침 시설장이 밀라노 법무법인에서 전화를 받았어요. 로이스 씨의 입소 비용을 평생 부담하겠다고 제안했대요.
+
+**HANNA:** Das nennt man eine freundliche Art von Druck. Hat die Heimleitung zugesagt?
+> 그건 친절한 형태의 압박이라고 부르죠. 시설장은 수락했나요?
+
+**SCHWESTER:** Nein, sie hat gesagt, solche Zusagen brauche sie schriftlich und über den Betreuungsvertrag, und der laufe auf Herrn Reuss' eigenen Namen. Danach war die Leitung still. Ich habe Herrn Marchetti schon Bescheid gesagt.
+> 아니요, 그런 약속은 서면과 입소 계약을 통해서만 받는다고 했고 계약은 로이스 씨 본인 명의라고 했어요. 그 뒤로는 조용했어요. 마르케티 씨에게는 이미 알렸어요.
+
 **HANNA:** Danke. Ich unterschreibe lieber gleich, bevor ich mir etwas anderes überlege. Sagen Sie, Schwester Elena, wie finden Sie Herrn Reuss, ehrlich gesagt? Ist er jemand, der viel erzählt, oder jemand, der viel verschweigt?
 > 고맙습니다. 다른 생각이 들기 전에 바로 서명할게요. 엘레나 간호사님, 솔직히 로이스 씨는 어떤 분 같으세요? 말이 많은 분인가요, 아니면 많이 감추는 분인가요?
 
@@ -110,6 +119,12 @@
 
 **REUSS:** Später. Zuerst essen wir, das ist die Reihenfolge, die ich in meinem Leben gelernt habe. Man redet nicht über schwere Dinge, ohne vorher etwas Gutes im Mund zu haben. Nehmen Sie noch eine Feige, die schmecken besser, wenn man sie warm isst.
 > 나중에요. 먼저 먹지요, 내가 살면서 배운 순서예요. 무거운 일은 입에 좋은 걸 먼저 넣고서야 이야기하는 법이에요. 무화과 하나 더 드세요, 따뜻할 때 더 맛있어요.
+
+**REUSS:** Wissen Sie, in meinem Alter wird jede Mahlzeit zu einer Erinnerung. Dieser Geschmack erinnert mich an den Hafen im Sommer, wenn die Bäcker ihre Tische vor die Tür stellten und die Arbeiter für ein paar Lire ein Stück kaufen konnten. Damals war das ein Luxus.
+> 아시겠지만 내 나이에는 모든 식사가 기억이 돼요. 이 맛은 여름 항구를 떠올리게 해요, 빵집이 문 앞에 탁자를 내놓으면 노동자들이 몇 리라에 한 조각을 살 수 있던 때요. 그땐 사치였지요.
+
+**HANNA:** Ich verstehe, was Sie meinen. Meine Mutter hat nach der Wende die ersten Bananen ihres Lebens gegessen und sich dabei geschämt, dass sie so viel Freude daran hatte. Manche Geschmäcker sind eine ganze Geschichte.
+> 무슨 말씀인지 알아요. 우리 어머니는 통일 뒤 평생 처음 바나나를 먹으며 그렇게 기뻐하는 게 부끄러웠대요. 어떤 맛은 하나의 역사 전체예요.
 
 **HANNA:** Dann nehme ich noch eine und lasse die Focaccia dazu. Sie sind ein guter Gastgeber, Herr Reuss. Meine Mutter würde Ihnen sagen, dass man bei Ihnen eine Benimmschule besuchen kann.
 > 그럼 하나 더 먹고 포카치아도 곁들일게요. 좋은 주인이세요, 로이스 씨. 우리 어머니라면 당신께 예절 학교를 다닐 수 있다고 하실 거예요.
@@ -146,6 +161,15 @@
 **REUSS:** Schmal, dunkles Haar, ein Mantel, der ihm zu groß war, und Hände, die nie ruhig blieben. Er hatte ein Muttermal am Kinn, so, hier, und er hat beim Reden immer auf die Tür geschaut. Er sprach sehr leise und sehr korrekt, wie jemand, der es gewohnt ist, Formulare auszufüllen.
 > 마르고, 검은 머리에, 헐렁한 외투를 입었고 손이 한시도 가만있지 못했어요. 턱에 점이 있었어요, 이쪽이에요, 그리고 말하면서 늘 문 쪽을 봤지요. 아주 조용하고 아주 정확하게 말했어요, 서식을 채우는 데 익숙한 사람처럼.
 
+**REUSS:** Die Straßen waren damals noch voller Schutt, und man ging um Trümmerberge herum wie um Hügel. Mir fiel auf, dass die Kinder dort Schiffe aus Papier bauten und in die Pfützen setzten. Ich habe zum ersten Mal gedacht, dass ich in einer Stadt bin, die auch ihre Zukunft aus Papier faltet.
+> 그때 거리는 아직 잔해로 가득했고 사람들은 잔해 더미를 언덕처럼 돌아 다녔어요. 아이들이 종이배를 접어 웅덩이에 띄우는 게 눈에 띄었지요. 이 도시도 미래를 종이로 접는다고 처음 생각했어요.
+
+**HANNA:** Das ist ein starkes Bild. Und ich merke, wie genau Sie sich an die Atmosphäre erinnern. Wenn Sie wollen, bleiben wir noch ein bisschen bei den Straßen. Wo genau war das Standesamt?
+> 강렬한 이미지네요. 분위기를 얼마나 정확히 기억하시는지 느껴져요. 원하시면 거리 이야기를 조금 더 해요. 호적청은 정확히 어디였어요?
+
+**REUSS:** Hinter einem Kino, in einem Hof mit einer Kastanie. Im Erdgeschoss roch es nach Bohnerwachs, im ersten Stock nach nassem Papier. Die Treppe knarrte an der vierten Stufe, deshalb konnte ich immer hören, ob jemand kam.
+> 극장 뒤, 밤나무가 있는 마당 안이었어요. 일 층은 바닥 왁스 냄새, 이 층은 젖은 종이 냄새가 났어요. 계단 네 번째 칸이 삐걱거려서 누가 오는지 늘 들을 수 있었지요.
+
 **HANNA:** Hat er seinen Namen genannt, oder haben Sie ihn irgendwo gelesen?
 > 이름을 직접 말했나요, 아니면 어디선가 읽으셨나요?
 
@@ -177,6 +201,9 @@
 
 **REUSS:** Ich bin nicht sicher, ob er es war, der Ihre Mutter gezeugt hat, ich weiß nur, dass seine Frau ein Kind erwartete und dass er nach dem Mauerbau nicht mehr schrieb. Aber Ihr Gesicht, die Stirn und die Augen, ich habe sie wiedererkannt, sobald Sie das Zimmer betraten.
 > 그가 어머니의 친아버지였는지는 확신 못 해요, 그의 아내가 아이를 가졌고 장벽 건설 후엔 소식이 끊겼다는 것만 알아요. 하지만 당신의 이마와 눈은 방에 들어서자마자 알아봤어요.
+
+**REUSS:** Ich sehe es Ihnen an. Sie müssen nichts sagen, Frau Becker. Manchmal ist ein Name wie eine Tür, die man nicht öffnet, auch wenn man den Schlüssel in der Hand hält.
+> 얼굴에 보여요. 아무 말도 하지 않아도 돼요, 베커 씨. 이름은 때로 열쇠를 쥐고도 열지 않는 문 같지요.
 
 **HANNA:** Bitte geben Sie mir einen Moment.
 > 잠깐만 시간을 주세요.
@@ -225,6 +252,12 @@
 **SCHWESTER:** Ich schaue in einer Viertelstunde nach Ihnen beiden, falls Sie mich brauchen, rufen Sie einfach. Und, Herr Reuss, bitte vergessen Sie nicht, Ihre Tabletten nach dem Essen zu nehmen.
 > 십오 분 뒤에 두 분을 살펴볼게요, 필요하시면 부르세요. 그리고 로이스 씨, 식사 후 알약 잊지 마세요.
 
+**HANNA:** Herr Reuss, bevor wir weitermachen, möchte ich Ihnen sagen, dass ich Ihre Offenheit nicht für selbstverständlich halte. Viele Menschen in Ihrer Lage hätten längst einen Anwalt gerufen und den Mund gehalten.
+> 로이스 씨, 이어 가기 전에 말씀드리고 싶어요, 당신의 솔직함을 당연하게 여기지 않아요. 당신 처지의 많은 사람들은 벌써 변호사를 부르고 입을 닫았을 거예요.
+
+**REUSS:** Der Anwalt aus Mailand hat mir genau das geraten, schriftlich und mit einem sehr schönen Briefkopf. Aber wissen Sie, was mich überzeugt hat? Dass Sie mich nicht gelockt haben, sondern gewartet. Menschen vertrauen dem, der warten kann.
+> 밀라노 변호사가 바로 그걸 권했어요, 서면으로, 아주 멋진 편지지에요. 하지만 뭐가 날 설득했는지 아세요? 당신이 나를 꾀지 않고 기다렸다는 거예요. 사람들은 기다릴 줄 아는 사람을 믿지요.
+
 **REUSS:** Natürlich, Schwester, ich bin ein folgsamer Mensch. Nur beim Pater war ich es einmal zu sehr.
 > 물론이죠, 간호사님, 나는 고분고분한 사람이에요. 신부에게만은 한 번 너무 그랬지요.
 
@@ -254,6 +287,12 @@
 **REUSS:** Ich bekam den Auftrag vom Pater des Hilfswerks Sankt Ansgar, eine Adresse in Berlin-Mitte aufzusuchen. Dort traf ich dreimal einen jungen Mann, der sich als Karl-Heinz Wendt vorstellte und Sterbeurkunden aus dem Register übergab. Er trug einen Mantel und hatte ein Muttermal am Kinn.
 > 성 안스가르 구호 단체 신부에게서 베를린 미테의 주소를 찾아가라는 임무를 받았습니다. 거기서 카를하인츠 벤트라고 소개한 젊은 남자를 세 번 만났고 그는 등록부에서 나온 사망 증명서를 넘겼습니다. 외투를 입었고 턱에 점이 있었어요.
 
+**REUSS:** Ich war ein junger Mann, und ich habe mich benutzen lassen. Das gehört mit in die Aussage, denn ich will nicht, dass jemand denkt, ich sei zum Handeln gezwungen worden. Ich wurde nicht bedroht, ich wurde bezahlt, mit Essen, mit einem Bett und mit dem Gefühl, dazuzugehören.
+> 나는 젊었고 이용당하게 내버려뒀어요. 그것도 진술에 들어가야 해요, 내가 강요받았다고 누가 생각하는 걸 원치 않으니까요. 나는 협박당하지 않았고 보수를 받았어요, 음식과 잠자리와 소속감으로요.
+
+**HANNA:** Ich nehme das so auf. Herr Reuss gibt an, nicht bedroht, sondern entlohnt worden zu sein. Bitte fahren Sie fort mit der Übergabe der Urkunden im Büro am Hafen.
+> 그렇게 기록합니다. 로이스 씨는 협박이 아니라 보수를 받았다고 진술합니다. 항구 사무실에서의 서류 인계에 대해 계속해 주세요.
+
 **HANNA:** Was haben Sie mit den Urkunden getan?
 > 그 증명서들로 무엇을 하셨나요?
 
@@ -265,6 +304,12 @@
 
 **REUSS:** Nein, keinen einzigen Namen. Ich habe Gesichter gesehen, aber keine Namen gehört, das gehörte zum System. Das ist der Grund, warum ich es heute nicht mehr sagen kann, und das ist auch der Grund, warum es so lange gehalten hat.
 > 아니요, 단 하나도 몰라요. 얼굴은 봤지만 이름은 듣지 못했어요, 그게 체계의 일부였어요. 그래서 지금은 말할 수 없고, 그래서 그 체계가 그토록 오래 유지됐지요.
+
+**HANNA:** Nur zur Klarstellung für das Protokoll: Sie haben weder in Berlin noch in Genua je einen Namen aus den Urkunden einer Person zuordnen können, die damit ausgereist ist. Ist das richtig?
+> 조서를 위한 확인입니다. 베를린에서도 제노바에서도 증명서의 이름을 그것으로 출국한 특정 인물과 연결지을 수 없었다는 게 맞나요?
+
+**REUSS:** Das ist richtig. Ich habe nur gesehen, wie ein Umschlag im Büro verschwand und kurze Zeit später ein anderer mit einem Pass auftauchte. Der Rest war Arbeit anderer Hände.
+> 맞아요. 봉투 하나가 사무실에서 사라지고 잠시 뒤 여권이 든 다른 봉투가 나타나는 것만 봤어요. 나머지는 다른 사람들 손의 일이었지요.
 
 **HANNA:** Danke. Ich möchte zum Schluss eine Frage stellen, die Sie nicht beantworten müssen. Gibt es etwas, das Sie den Opfern oder ihren Angehörigen sagen möchten, falls sie diese Aufnahme eines Tages hören?
 > 감사합니다. 마지막으로 답하지 않으셔도 되는 질문을 하나 할게요. 이 녹음을 언젠가 피해자나 유족이 듣는다면 해 주고 싶은 말씀이 있나요?
@@ -345,6 +390,9 @@
 **MARCHETTI:** Ich buche dir den Flug, und ich fahre dich zum Flughafen, ohne Fragen. Die Berichte unterschreibe ich allein, falls nötig, und Judith kümmert sich um die Beweismittel. Du musst nichts hier lassen außer deinen Schlüssel.
 > 비행기는 내가 예약하고 공항까지 질문 없이 데려다줄게. 필요하면 보고서는 내가 혼자 서명하고, 증거물은 유디트가 챙길 거야. 여기 두고 갈 건 네 열쇠뿐이야.
 
+**MARCHETTI:** Ich verstehe dich, und ich sage dir etwas, das mir mein Vater mal gesagt hat: Wer sauber arbeitet, muss sich später nicht verstecken. Du hast die Aussage ordentlich aufgezeichnet, mit allen Zweifeln, und dein Name steht darunter. Mehr kann niemand von dir verlangen.
+> 이해해, 아버지가 해 주신 말을 하나 할게. 깨끗이 일한 사람은 나중에 숨을 필요가 없다고. 너는 모든 의심을 포함해 진술을 제대로 기록했고 네 이름이 그 밑에 있어. 그 이상은 아무도 요구할 수 없어.
+
 **HANNA:** Danke. Vorher möchte ich Miriam anrufen, denn ich habe ihr etwas versprochen. Ihr Archiv hat eine leere Zeile, und ich wollte die Namen in den Bericht eintragen, die im Linienbuch stehen. Ich habe den ganzen Nachmittag versucht, die letzte Zeile zu schreiben.
 > 고마워. 그 전에 미리암에게 전화하고 싶어, 약속한 게 있거든. 그녀의 기록에는 빈 줄이 하나 있고, 나는 선로 장부에 있는 이름들을 보고서에 적어 넣으려 했어. 오후 내내 마지막 줄을 쓰려고 했어.
 
@@ -353,6 +401,9 @@
 
 **HANNA:** Nein. Ich sitze vor dem leeren Feld und kann nicht entscheiden, ob dort ein Name oder ein Buchstabe stehen soll. Das ist das erste Mal in meinem Leben, dass ich eine Zeile nicht ausfüllen kann, obwohl ich alle Informationen habe.
 > 아니. 빈 칸 앞에 앉아 그곳에 이름이 들어가야 할지 글자가 들어가야 할지 정하지 못해. 정보는 다 있는데 한 줄을 못 채우는 건 평생 처음이야.
+
+**HANNA:** Ich habe Angst, dass ich sie falsch ausfülle. Wenn ich schreibe, was ich weiß, schreibe ich meine Familie in einen Bericht. Wenn ich nichts schreibe, mache ich dasselbe wie die, die ich jage.
+> 틀리게 채울까 봐 두려워. 아는 걸 쓰면 내 가족을 보고서에 적는 거고, 아무것도 안 쓰면 내가 쫓는 사람들과 똑같이 하는 거야.
 
 **MARCHETTI:** Dann lass sie leer, bis du mit deiner Mutter gesprochen hast. Eine Zeile, die bewusst offen bleibt, ist auch eine Aussage. Meine Tante in Savona sagt immer: Wer nicht antworten kann, soll nicht antworten, sondern fragen.
 > 그럼 어머니와 이야기할 때까지 비워 둬. 일부러 열어 둔 줄도 하나의 진술이야. 사보나의 이모는 늘 말해, 대답할 수 없으면 대답하지 말고 물으라고.

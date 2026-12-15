@@ -1,7 +1,7 @@
 # 9부 6화 — Das Erkennungswort (인증 암호)
 
 - 시즌: 9부 «Glashaus» · 6/15화
-- 무대: 빈 (슈베하트 공항에서 시내로 가는 택시, 시내 호텔의 프런트·로비·계단참)
+- 무대: 빈 (슈베하트 공항에서 시내로 가는 택시, 광장의 카페, 시내 호텔의 프런트·로비·계단참)
 - 난이도: B1–C1 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 비밀 접촉 인증 (인증 문구와 반응 문구, bona fide 확인)
 - 일상 대화 장면: Szene 2 (빈 호텔 프런트에서 체크인하며 지도와 카페를 묻는 대화)
@@ -11,6 +11,7 @@
 ## 등장인물
 - **HANNA** — Hanna Becker, BND 요원. 빈 접촉에 응하되 의심의 끈을 놓지 않는다.
 - **TAXIFAHRER** — 공항에서 시내로 가는 택시 기사.
+- **KELLNER** — 카페의 웨이터.
 - **FRAU GRUBER** — 빈 호텔 프런트 직원. 친절하고 수다스럽다.
 - **SAUER** — Emil Sauer, 빈 접선자(Wachturm의 미끼, 50대). 사교적인 Sie로 인증 문구를 외운 듯 말한다.
 - **SANDMANN** — Viktor Sandmann, 민간 경호업체 «Wachturm Sicherheit» 심문 담당(40대 후반). 정중하고 부드러운 Sie.
@@ -115,7 +116,51 @@
 **HANNA:** Danke, das wünsche ich mir auch.
 > 고마워요, 저도 그러길 바랍니다.
 
-## Szene 3 — Hotellobby · 오후 세 시쯤, 접선 전의 기다림
+## Szene 3 — Kaffeehaus am Platz · 열세 시 반, 점심 겸 시간 보내기
+
+**KELLNER:** Guten Tag, die Dame, möchten Sie drinnen oder draußen sitzen? Draußen ist es frisch, aber unter dem Heizpilz hält man es gut aus.
+> 안녕하세요, 손님, 안에 앉으시겠어요, 밖에 앉으시겠어요? 밖은 쌀쌀하지만 난방 램프 아래라면 견딜 만합니다.
+
+**HANNA:** Drinnen, bitte, an einem Tisch am Fenster, wenn einer frei ist. Ich möchte die Straße sehen können.
+> 안으로 부탁해요, 가능하면 창가 테이블로요. 거리가 보이면 좋겠어서요.
+
+**KELLNER:** Der Tisch dort hinten ist gerade frei geworden. Hier ist die Karte, und das Tagesgericht steht an der Tafel, heute eine Frittatensuppe mit Schnittlauch.
+> 저 뒤쪽 테이블이 방금 비었어요. 메뉴판 여기 있고, 오늘의 요리는 칠판에 있는데 오늘은 부추를 곁들인 달걀 띠 수프예요.
+
+**HANNA:** Dann nehme ich die Suppe und danach ein Stück Apfelstrudel. Und eine Melange, bitte, aber nicht zu heiß.
+> 그럼 수프로 하고 그다음에 사과 슈트루델 한 조각이요. 그리고 멜랑제 한 잔, 너무 뜨겁지 않게요.
+
+**KELLNER:** Sehr gerne. Möchten Sie zum Strudel Schlagobers oder Vanillesauce?
+> 알겠습니다. 슈트루델에는 휘핑크림을 드릴까요, 바닐라 소스를 드릴까요?
+
+**HANNA:** Schlagsahne reicht, danke. Sagen Sie, wie lange hat die Küche heute geöffnet? Ich komme vielleicht später noch einmal.
+> 휘핑크림이면 충분해요, 고마워요. 오늘 주방은 몇 시까지 여나요? 나중에 다시 올지도 몰라서요.
+
+**KELLNER:** Bis einundzwanzig Uhr, danach gibt es nur noch Kaffee und Kuchen. Brauchen Sie zusätzlich eine Reservierung für den Abend?
+> 이십일 시까지이고, 그 후에는 커피와 케이크만 있어요. 저녁 예약이 따로 필요하세요?
+
+**HANNA:** Nein, im Moment nicht. Ich bin nur auf der Durchreise. Ist der Platz hier abends belebt, oder wird es nach der Arbeitszeit still?
+> 아니요, 지금은 괜찮아요. 잠깐 들른 거라서요. 이 광장은 저녁에 붐비나요, 아니면 퇴근 후엔 조용해지나요?
+
+**KELLNER:** Bis zehn Uhr ist hier Betrieb, hauptsächlich Studenten und Touristen. Ab elf wird es sehr ruhig, dann sind nur noch die Tauben da und der Nachtwächter vom Hotel.
+> 열 시까지는 영업을 하고 주로 학생과 관광객이에요. 열한 시 이후에는 아주 조용해지고, 비둘기와 호텔 야간 경비원만 있어요.
+
+**HANNA:** Danke, das ist gut zu wissen. Dann habe ich eine Frage zur Zahlung: Kann man bei Ihnen mit der Karte zahlen, oder nur bar?
+> 고마워요, 알아 두면 좋겠네요. 계산에 관해 질문이 있어요. 카드로 낼 수 있나요, 아니면 현금만 되나요?
+
+**KELLNER:** Beides, die Dame. Ich bringe Ihnen gleich die Suppe, und die Melange kommt danach. Wenn Sie etwas brauchen, winken Sie einfach.
+> 둘 다 됩니다, 손님. 수프를 곧 가져다 드리고 멜랑제는 그 뒤에 나옵니다. 필요한 게 있으면 그냥 손을 흔들어 주세요.
+
+**HANNA:** Vielen Dank. Ach, noch etwas: Der Herr dort an der Tür, der Zeitung liest, ist er Stammgast?
+> 정말 고마워요. 아, 하나 더요. 저기 문가에서 신문 읽는 신사분은 단골인가요?
+
+**KELLNER:** Der Herr? Den habe ich noch nie gesehen, er sitzt aber schon seit einer Stunde bei einem einzigen Kaffee. Soll ich ihn auf etwas ansprechen?
+> 저분이요? 처음 보는 분인데, 커피 한 잔으로 벌써 한 시간째 앉아 있어요. 뭐라고 말을 걸어 볼까요?
+
+**HANNA:** Nein, nein, das ist nicht nötig. Ich habe mich nur gefragt, weil er mir bekannt vorkam. Wahrscheinlich verwechsle ich ihn mit jemandem.
+> 아니요, 그럴 필요 없어요. 낯이 익어 보여서 궁금했을 뿐이에요. 아마 누군가와 헷갈린 거겠죠.
+
+## Szene 4 — Hotellobby · 오후 세 시쯤, 접선 전의 기다림
 
 **HANNA:** Frau Gruber, entschuldigen Sie, dass ich schon wieder frage. Ist mein Zimmer inzwischen bezugsfertig? Ich möchte kurz etwas ablegen und mich frisch machen.
 > Gruber 씨, 또 물어서 미안해요. 제 방이 이제 입실 가능한가요? 잠깐 짐을 두고 정리하고 싶어서요.
@@ -150,7 +195,7 @@
 **HANNA:** Gut zu wissen, das hätte ich bestimmt vergessen.
 > 알려 줘서 좋네요, 분명 잊었을 거예요.
 
-## Szene 4 — Teebar des Hotels · 열여섯 시, 첫 만남
+## Szene 5 — Teebar des Hotels · 열여섯 시, 첫 만남
 
 **SAUER:** Frau Becker? Verzeihen Sie, dass ich Sie so direkt anspreche. Ich bin Emil Sauer. Es freut mich sehr, dass Sie gekommen sind, ich hatte befürchtet, Sie würden es sich anders überlegen.
 > Becker 씨인가요? 이렇게 바로 말을 걸어서 실례합니다. Emil Sauer입니다. 와 주셔서 정말 기쁩니다, 마음을 바꾸실까 걱정했어요.
@@ -197,7 +242,7 @@
 **SAUER:** Das wäre auch mein Wunsch, Frau Becker. Erlauben Sie mir bitte, den Satz in Ruhe zu sagen.
 > 그게 제 바람이기도 합니다, Becker 씨. 문장을 차분히 말하게 해 주세요.
 
-## Szene 5 — Teebar des Hotels · 열여섯 시 이십 분, 인증 문구
+## Szene 6 — Teebar des Hotels · 열여섯 시 이십 분, 인증 문구
 
 **SAUER:** Ist der Jaufenpass schon wieder frei? Ich habe gehört, dass es dort gestern geschneit hat.
 > 야우펜 고개는 벌써 다시 열렸나요? 어제 거기에 눈이 왔다고 들었어요.
@@ -241,7 +286,7 @@
 **HANNA:** Ich höre. Aber Sie müssen verstehen, dass ich von «Unterlagen» nichts annehme, was ich nicht prüfen kann.
 > 듣고 있어요. 하지만 "자료"라는 말만으로는 제가 검증할 수 없는 건 받지 않는다는 걸 이해하셔야 해요.
 
-## Szene 6 — Teebar des Hotels · 열여섯 시 사십 분, 시간 벌기
+## Szene 7 — Teebar des Hotels · 열여섯 시 사십 분, 시간 벌기
 
 **SAUER:** Selbstverständlich, ich wäre enttäuscht, wenn Sie anders reagieren würden. Ich habe die Unterlagen nicht bei mir, aber ich kann sie Ihnen in einem sicheren Raum zeigen, den ich im Haus gemietet habe.
 > 당연하죠, 다르게 반응하셨다면 실망했을 겁니다. 자료는 지금 가지고 있지 않지만, 제가 이 건물에 빌린 안전한 방에서 보여 드릴 수 있어요.
@@ -297,7 +342,7 @@
 **HANNA:** Dann gehen wir gleich zum Tresen, und ich frage dort, ob man den Strudel warm serviert. Warten Sie hier, ich bin sofort zurück.
 > 그럼 바로 카운터에 가서 슈트루델을 따뜻하게 내는지 물어볼게요. 여기서 기다리세요, 금방 올게요.
 
-## Szene 7 — Rezeption · 열일곱 시, 프런트에서 쪽지를 맡기려는 한나
+## Szene 8 — Rezeption · 열일곱 시, 프런트에서 쪽지를 맡기려는 한나
 
 **HANNA:** Frau Gruber, entschuldigen Sie die Störung. Ich möchte einen Umschlag für meinen Kollegen Yusuf Demir hinterlegen, falls er heute Abend anruft und ich nicht erreichbar bin.
 > Gruber 씨, 방해해서 미안해요. 동료 Yusuf Demir 앞으로 봉투를 하나 맡기고 싶어요, 오늘 저녁 그가 전화했는데 제가 연락이 안 될 경우를 위해서요.
@@ -335,7 +380,7 @@
 **FRAU GRUBER:** Ein Tee mit Honig kommt sofort an Ihren Tisch. Ich sage der Bar Bescheid.
 > 꿀 넣은 차는 바로 테이블로 갑니다. 바에 말해 둘게요.
 
-## Szene 8 — Hoteltreppenhaus · 열일곱 시 삼십 분, 계단참
+## Szene 9 — Hoteltreppenhaus · 열일곱 시 삼십 분, 계단참
 
 **SAUER:** So, Frau Becker, die Tagung ist vorbei, und wir können gehen. Der Raum ist im zweiten Stock. Nehmen wir die Treppe, das geht schneller, und im Treppenhaus ist es um diese Zeit still.
 > 자, Becker 씨, 학회가 끝났으니 가도 됩니다. 방은 이 층에 있어요. 계단으로 가죠, 더 빠르고, 이 시간엔 계단이 조용하니까요.

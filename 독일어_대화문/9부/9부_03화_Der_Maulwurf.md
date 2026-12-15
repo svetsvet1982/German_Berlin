@@ -57,7 +57,16 @@
 **RAUCH:** Sie erhalten schriftliche Freigaben für alle drei, unterschrieben von mir und von Herrn Weiß. Jeder Zugriff wird gesondert protokolliert. Ich möchte nicht, dass irgendjemand in diesem Verfahren sagen kann, er habe ohne Zeugen gearbeitet.
 > 세 가지 모두에 대해 저와 Weiß 씨가 서명한 서면 승인을 받게 됩니다. 접근 하나하나가 별도로 기록됩니다. 이 절차에서 누구도 증인 없이 일했다고 말하지 못하게 하려는 겁니다.
 
-## Szene 2 — Raum 4.07, Anhörung · 같은 날 10 Uhr
+**HANNA:** Wie lange rechnen Sie mit der Untersuchung, Frau Dr. Rauch? Ich frage, weil die beiden Quellen in der Zwischenzeit weiter ungeschützt sind und jeder Tag zählt.
+> 조사에 얼마나 걸릴 것으로 보십니까, 라우흐 박사님? 그동안 두 정보원이 계속 무방비 상태이고 하루하루가 중요해서 여쭙니다.
+
+**RAUCH:** Eine erste Eingrenzung erwarte ich innerhalb von zehn Tagen. Ich weiß um die Dringlichkeit, aber ich lasse mir von ihr nicht die Sorgfalt nehmen. Eine falsche Beschuldigung beschädigt einen Menschen länger als ein verspäteter Bericht.
+> 열흘 안에 첫 범위 좁히기를 기대합니다. 시급함은 알지만 그것 때문에 신중함을 포기하진 않습니다. 잘못된 비난은 늦은 보고서보다 한 사람을 훨씬 오래 손상시킵니다.
+
+**KONRAD:** Dem schließe ich mich an. Wir arbeiten parallel an den Quellen, Frau Dr. Rauch, aber ohne Ihre Untersuchung zu stören. Ich sorge dafür, dass die Quellenführung nur über meinen Schreibtisch läuft.
+> 동의합니다. 라우흐 박사님의 조사를 방해하지 않으면서 정보원 작업을 병행하겠습니다. 정보원 관리는 제 책상을 통해서만 흐르도록 하겠습니다.
+
+## Szene 2 — Raum 4.07, Anhörung · 같은 날 10시
 
 **RAUCH:** Wir beginnen die dienstliche Anhörung. Anwesend sind Frau Becker als Betroffene, Herr Kramer vom Personalrat, Herr Weiß als Fachaufsicht und ich. Die Anhörung wird aufgezeichnet. Frau Becker, bitte schildern Sie mir Ihre Zugriffe auf das Quellenbuch seit Beginn des Jahres.
 > 직무 청문을 시작합니다. 참석자는 대상자 베커 씨, 인사위원회의 크라머 씨, 전문 감독 Weiß 씨, 그리고 저입니다. 청문은 녹음됩니다. 베커 씨, 올해 초부터 정보원 장부에 접근한 내역을 말해 주세요.
@@ -121,6 +130,12 @@
 **HANNA:** Ich trinke ihn später, versprochen. Du wärst ein guter Zitronenanwalt.
 > 나중에 마실게요, 약속해요. 당신은 훌륭한 레몬 변호사가 되었을 거예요.
 
+**KONRAD:** Das ist das schönste Kompliment, das ich diese Woche bekommen habe. Pass auf dich auf. Und wenn Rauch dich noch einmal vorlädt, sag mir vorher Bescheid, damit ich nicht aus dem Raum geschickt werde, ohne zu wissen, warum.
+> 이번 주에 들은 가장 아름다운 칭찬이구나. 몸조심해라. 그리고 라우흐가 또 너를 부르면 나도 이유 모른 채 방에서 쫓겨나지 않도록 미리 알려 줘.
+
+**HANNA:** Das werde ich tun. Dienstweg, Konrad, auch für Vorladungen.
+> 그렇게 할게요. 공식 경로로요, Konrad, 소환도요.
+
 ## Szene 4 — Analyseraum, Whiteboard und drei Bildschirme · 같은 날 11시 30분
 
 **YUSUF:** So, Methodik. Ich habe drei Quellen: das Kartenprotokoll der Schließanlage, die Netzzugriffsprotokolle und das Archivregister, also die Ausleihliste des Hochsicherheitsarchivs. Jede ist für sich lückenhaft, aber zusammen ergeben sie ein Bild.
@@ -147,6 +162,21 @@
 **HANNA:** Dann korrigieren wir die Zeitversätze und markieren jede Korrektur, sonst erklärt uns später jemand, wir hätten die Daten verbogen. Ich brauche keine Geschichte, ich brauche eine Kette.
 > 그럼 시간 오차를 보정하고 보정 하나하나를 표시하자. 안 그러면 나중에 누가 우리가 데이터를 비틀었다고 할 거야. 나는 이야기가 아니라 사슬이 필요해.
 
+**YUSUF:** Dann nennen wir die Methode »Rekonstruktion nach Zeitstempel und Berechtigung«. Klingt wichtig und sagt gleichzeitig nichts, wie jede gute Behördenbezeichnung.
+> 그럼 방법 이름을 "타임스탬프와 권한에 따른 재구성"이라고 하자. 중요해 보이면서 아무 말도 안 하는, 좋은 관청 명칭이야.
+
+**HANNA:** Hauptsache, sie ist wiederholbar. Wenn Rauch die Rekonstruktion mit denselben Rohdaten nachbaut, muss dasselbe herauskommen. Ein Verfahren, das nur ein Einzelner nachvollziehen kann, taugt vor einer Aufsicht nichts.
+> 반복 가능하기만 하면 돼. 라우흐가 같은 원시 데이터로 재구성을 다시 만들면 같은 결과가 나와야 해. 한 사람만 따라갈 수 있는 방법은 감독 기관 앞에서 쓸모없어.
+
+**YUSUF:** Deshalb dokumentiere ich jeden Schritt als Skript mit Versionsnummer. Wenn jemand fragt, wie ich auf Zeile 112 gekommen bin, kann ich die Frage in einer Minute beantworten.
+> 그래서 모든 단계를 버전 번호가 있는 스크립트로 문서화해. 누가 112번 줄에 어떻게 도달했냐고 물으면 1분 안에 답할 수 있어.
+
+**HANNA:** Gut. Dann bleibt die Frage der Interpretation: Ein Zutritt ohne Buchzugriff ist weder harmlos noch verdächtig. Wir müssen wissen, was die Person dort hätte tun können.
+> 좋아. 그럼 해석 문제가 남아. 장부 접근 없이 들어간 건 무해하지도 의심스럽지도 않아. 그 사람이 거기서 무엇을 할 수 있었는지 알아야 해.
+
+**YUSUF:** Die Möglichkeit ist offen: Mit Zutritt zum Raum kann man das Buch mitnehmen, ohne es zu öffnen. Das ist das Problem mit physischer Sicherheit, sie ist immer eine Frage des Vertrauens.
+> 가능성은 열려 있어. 방에 들어갈 수 있으면 장부를 열지 않고도 가져갈 수 있어. 물리적 보안의 문제는 언제나 신뢰의 문제라는 거야.
+
 **YUSUF:** Verstanden. Ich markiere alle Korrekturen gelb. Und weil du heute nur Stufe »Vertraulich« hast, lasse ich dich die Rohdaten nicht anfassen, sondern lese sie dir als Auszug vor. Das ist ein bisschen, wie wenn man mit einer Gabel Suppe isst, aber es geht.
 > 알겠어. 모든 보정을 노란색으로 표시할게. 그리고 오늘은 "대외비" 등급밖에 없으니 원시 데이터는 못 만지게 하고 발췌본을 읽어 줄게. 포크로 수프를 먹는 것 같지만 돼.
 
@@ -162,7 +192,7 @@
 **YUSUF:** Samstag, 09 Uhr 40: Karte G-11, Personalreferent, Zutritt zur Wohnung, Dauer vierzig Minuten. Kein Buchzugriff verzeichnet, aber auch kein Dienstauftrag. Das ist die Auffälligkeit, die ich dir gestern in der U-Bahn gesagt habe.
 > 토요일 9시 40분, 카드 G-11, 인사 담당관, 집 출입, 40분. 장부 접근 기록은 없지만 업무 지시도 없어. 어제 지하철에서 말한 그 이상 징후야.
 
-## Szene 5 — Kantine · 같은 Tag, 12시 30분
+## Szene 5 — Kantine · 같은 날 12시 30분
 
 **YUSUF:** Gut, Mittagspause. Das Gehirn braucht Kohlenhydrate. Was nehmen wir heute: Schnitzel mit Kartoffelsalat, Gemüsesuppe oder die vegetarische Pasta?
 > 좋아, 점심시간이야. 뇌는 탄수화물이 필요해. 오늘 뭘 먹을까, 감자 샐러드를 곁들인 슈니첼, 채소 수프, 아니면 채식 파스타?
@@ -191,10 +221,22 @@
 **YUSUF:** Sage ich ja immer. Menschen sind wie Logdateien: Wenn man sie ohne Zusammenhang liest, erfindet man Geschichten. Lass uns erst essen, dann erfinden wir weiter.
 > 내가 늘 하는 말이야. 사람은 로그 파일 같아서 맥락 없이 읽으면 이야기를 지어내게 돼. 먼저 먹고 나서 이야기를 마저 지어내자.
 
+**HANNA:** Noch ein Wort zu Eberle: Er hat laut Plan an dem Abend in Wien gesessen, aber er bestreitet nicht, dass er keinen Hotelbeleg eingereicht hat. Das ist ein Detail, das mich nicht zufriedenstellt, aber es ist kein Beweis.
+> Eberle에 관해 한마디 더. 근무표로는 그날 저녁 빈에 있었는데 호텔 영수증을 제출하지 않은 건 부인하지 않아. 나를 만족시키지 못하는 사항이지만 증거는 아니야.
+
+**YUSUF:** Hast du schon einmal mit ihm gearbeitet? Man sagt, er sei schwierig, aber nie unehrlich.
+> 그와 일해 본 적 있어? 까다롭지만 정직하지 않은 적은 없다고들 하던데.
+
+**HANNA:** Einmal, bei einer Operation in Riga. Er war mürrisch und übermüdet, aber er hat jede Zusage eingehalten. Menschen mit schlechter Laune sind oft ehrlicher als solche mit guter.
+> 한 번, 리가 작전에서. 부루퉁하고 피곤해했지만 모든 약속을 지켰어. 기분 나쁜 사람이 기분 좋은 사람보다 더 정직할 때가 많아.
+
+**YUSUF:** Das schreibe ich mir auf, für meine nächste Geburtstagsrede. Und jetzt bitte nichts mehr über Arbeit, bis ich die Pasta aufgegessen habe.
+> 다음 생일 연설용으로 적어 둘게. 그리고 이제 파스타를 다 먹을 때까지 일 얘기는 그만.
+
 **HANNA:** Dann los. Wie viel macht das? Ich zahle, weil ich dich gestern habe die Currywurst bezahlen lassen. Hier, bitte, der Rest ist für die Kasse mit den Spenden.
 > 그럼 가자. 얼마예요? 어제 네게 커리부어스트를 사게 했으니 내가 낼게. 여기요, 나머지는 기부함에 넣을게요.
 
-## Szene 6 — Flur im 3. Stock, vor dem Büro der Auslandsoperation · 같은 Tag, 14 Uhr
+## Szene 6 — Flur im 3. Stock, vor dem Büro der Auslandsoperation · 같은 날 14시
 
 **EBERLE:** Frau Becker. Ich habe Sie gesucht. Ich weiß, dass Sie mit Rauch gesprochen haben, und ich weiß, dass mein Name auf irgendeiner Liste steht. Ich möchte hören, was Sie mir dazu sagen.
 > 베커 씨. 당신을 찾았습니다. 라우흐와 얘기했다는 것도 내 이름이 어떤 명단에 올라 있다는 것도 압니다. 거기에 대해 당신이 뭐라고 하는지 듣고 싶습니다.
@@ -220,7 +262,16 @@
 **HANNA:** Ich nehme das als Rat. Danke, Herr Eberle, und viel Erfolg bei der Quittung.
 > 조언으로 받아들이겠습니다. 고맙습니다, Eberle 씨, 영수증 건 잘 되길 바랍니다.
 
-## Szene 7 — Büro der Sicherheitstechnik · 같은 Tag, 15 Uhr
+**EBERLE:** Ironie hilft mir im Moment nicht. Aber danke, dass Sie mir zugehört haben. Die meisten in diesem Haus gehen jetzt in großem Bogen um mich herum, als hätte ich etwas Ansteckendes.
+> 지금은 아이러니가 도움이 안 돼요. 하지만 들어 줘서 고맙습니다. 이 건물 대부분 사람들은 이제 내가 전염병이라도 있는 것처럼 크게 돌아서 갑니다.
+
+**HANNA:** Das geht vorbei, Herr Eberle, sobald das Protokoll steht. Bis dahin halte ich mich an die Regel, dass niemand schuldig ist, solange sein Name nur auf einer Liste steht.
+> 지나갈 겁니다, Eberle 씨, 조서가 확정되면요. 그때까지 저는 이름이 명단에 올라 있다는 것만으로는 아무도 유죄가 아니라는 원칙을 따르겠습니다.
+
+**EBERLE:** Sie sind eine seltsame Beamtin. Gut seltsam. Auf Wiedersehen, Frau Becker.
+> 이상한 공무원이시네요. 좋은 쪽으로 이상한. 안녕히 가세요, 베커 씨.
+
+## Szene 7 — Büro der Sicherheitstechnik · 같은 날 15시
 
 **SÜSS:** Hanna, komm herein. Ich habe von Yusuf gehört, dass du die Protokolle der Schließanlage brauchst, und ich habe sie vorsortiert. Setz dich dorthin, der Stuhl am Fenster ist bequemer als der am Monitor.
 > 한나, 들어와. Yusuf에게서 출입 시스템 기록이 필요하다고 들어서 미리 정리해 뒀어. 저기 앉아, 창가 의자가 모니터 앞 의자보다 편해.
@@ -255,7 +306,16 @@
 **SÜSS:** Ja, mit Freigabe von Frau Rauch und mit einem Vier-Augen-Protokoll. Ich bereite das bis heute Abend vor, und ich schicke dir eine Kopie für deine Notizen, sobald sie es erlaubt.
 > 응, 라우흐 박사의 승인과 4눈 기록과 함께야. 오늘 저녁까지 준비하고 허용되는 대로 네 메모용 사본도 보낼게.
 
-## Szene 8 — Analyseraum · 같은 Tag, 21 Uhr 15
+**HANNA:** Noch etwas, was nur zwischen uns bleibt: Hast du in den Logs je eine Anomalie gesehen, die du nicht gemeldet hast, weil du dachtest, sie sei unwichtig?
+> 우리 둘 사이에만 남을 질문 하나. 로그에서 중요하지 않다고 생각해서 보고하지 않은 이상 현상을 본 적 있어?
+
+**SÜSS:** Ehrlich gesagt ja, jede Woche. Aber ich schreibe sie in meine eigene Fehlerliste, damit sie nicht verloren gehen. Das ist meine Art, ruhig zu schlafen. Wenn dich eine bestimmte Zeile interessiert, sag mir einfach die Nummer.
+> 솔직히 응, 매주. 하지만 놓치지 않도록 내 오류 목록에 적어 둬. 그게 내가 편히 자는 방법이야. 특정 줄이 궁금하면 번호만 말해.
+
+**HANNA:** Danke, das ist hilfreich. Dann bis heute Abend, und danke für den Stuhl am Fenster.
+> 고마워, 도움이 돼. 그럼 저녁에 보자, 창가 의자도 고마워.
+
+## Szene 8 — Analyseraum · 같은 날 밤 21시 15분
 
 **YUSUF:** Da bist du wieder. Ich habe die Zeitleiste fertig, mit Korrekturen in Gelb. Ich habe etwas gefunden, das ich dir zeigen muss, aber ich bitte dich, es als technische Beobachtung zu lesen und nicht als Theorie.
 > 다시 왔네. 시간표를 완성했고 보정은 노란색이야. 보여 줘야 할 게 하나 있는데, 이론이 아니라 기술적 관찰로 읽어 줘.
@@ -281,8 +341,11 @@
 **HANNA:** Ruf sie an, ich bin dabei. Und schreib in die Beobachtung nicht »verdächtig«, sondern »nicht erklärt«. Ein Wort wie »verdächtig« bleibt an einem Menschen kleben, ein Wort wie »nicht erklärt« bleibt an einer Zahl.
 > 전화해, 나도 같이 들을게. 그리고 관찰에는 "의심스러움"이 아니라 "설명되지 않음"이라고 써. "의심스러움" 같은 말은 사람에게 붙지만, "설명되지 않음"은 숫자에 붙어.
 
-**SÜSS:** Süß, guten Abend. Katharina, ich bin es, Hanna, mit Yusuf. Wir haben eine Frage zu einer Lücke in den Seriennummern des Archivs, Nummer 48 212, Samstag gegen drei Uhr.
-> 쥐스입니다, 안녕하세요. 카타리나, 나야, 한나, Yusuf랑 같이. 아카이브 일련번호의 틈에 대해 물을 게 있어, 48212번, 토요일 새벽 3시경.
+**SÜSS:** Süß, guten Abend. Wer stört um diese Uhrzeit?
+> 쥐스입니다, 안녕하세요. 이 시간에 누가 방해하죠?
+
+**HANNA:** Katharina, ich bin es, Hanna, mit Yusuf auf Lautsprecher. Wir haben eine Frage zu einer Lücke in den Seriennummern des Archivs, Nummer 48 212, Samstag gegen drei Uhr.
+> 카타리나, 나야, 한나, Yusuf랑 스피커폰으로. 아카이브 일련번호의 틈에 대해 물을 게 있어, 48212번, 토요일 새벽 3시경.
 
 **SÜSS:** Das ist ein bekannter Altfehler. Beim Import vom handschriftlichen Archivregister auf den Server fehlen seit der Migration gelegentlich einzelne Zeilen, wenn sie mit einem Sonderzeichen beginnen. Ich habe es schon dreimal gemeldet, und es steht in einer offenen Fehlerliste.
 > 그건 알려진 오래된 오류야. 손으로 쓴 기록물 대장을 서버로 가져올 때 이전 이후 특수문자로 시작하는 줄이 가끔 빠져. 이미 세 번 보고했고 열린 오류 목록에 있어.
@@ -293,7 +356,7 @@
 **SÜSS:** Ja, Ticket 2291, vom vergangenen Herbst, immer noch offen. Ich schicke dir den Auszug morgen früh, dann kann Frau Rauch es als Systemfehler einordnen.
 > 응, 티켓 2291번, 작년 가을 건이고 아직 열려 있어. 내일 아침 발췌본을 보낼게, 그러면 라우흐 박사가 시스템 오류로 분류할 수 있어.
 
-## Szene 9 — Raum 4.07, Zwischenbesprechung · Donnerstag 9 Uhr
+## Szene 9 — Raum 4.07, Zwischenbesprechung · 목요일 9시
 
 **RAUCH:** Meine Damen und Herren, ich fasse den Zwischenstand zusammen. Nach Auswertung der drei Protokollquellen bleiben vier Personen im Kreis der Personen mit Auffälligkeiten: Herr Eberle, Frau Süß, der Personalreferent Herr Lindner und der Techniker Herr Brandl.
 > 여러분, 중간 상황을 요약하겠습니다. 세 로그 출처를 분석한 결과 이상 징후가 있는 인물 범위에는 네 명이 남습니다. 에버레 씨, 쥐스 씨, 인사 담당관 린트너 씨, 기술자 브란들 씨입니다.
@@ -319,13 +382,22 @@
 **KONRAD:** Ja, in der Nacht von Freitag auf Samstag habe ich, wie in meiner Funktion üblich, eine Stichprobenkontrolle der Ausleihen vorgenommen. Das ist ein regelmäßiger Vorgang, und er steht in meinem Dienstplan. Ich bin dankbar, dass die Lücke so schnell erklärt ist.
 > 네, 금요일에서 토요일로 넘어가는 밤에 제 직책상 평소처럼 대출 표본 검사를 했습니다. 정기적인 절차고 제 근무표에 있습니다. 그 틈이 빠르게 설명되어 감사합니다.
 
+**RAUCH:** Ihr Dienstplan weist eine Stichprobenkontrolle für diese Nacht tatsächlich aus. Eine Rückfrage trotzdem: Ist es üblich, dass Sie solche Kontrollen nachts um drei Uhr durchführen?
+> 근무표에 그날 밤 표본 검사가 실제로 올라 있습니다. 그래도 재질문합니다. 이런 검사를 새벽 3시에 하는 게 일반적입니까?
+
+**KONRAD:** Es ist nicht üblich, aber es kommt vor. Nachts sind die Systeme ruhig, und ich kann ohne Störung prüfen. Außerdem schlafe ich ohnehin schlecht, seit ich diese Verantwortung trage. Ich habe es nie geheim gehalten.
+> 일반적이진 않지만 있는 일입니다. 밤에는 시스템이 조용해서 방해 없이 점검할 수 있어요. 게다가 이 책임을 진 뒤로는 어차피 잘 못 잡니다. 비밀로 한 적은 없습니다.
+
+**RAUCH:** Dann ist das erklärt. Ich vermerke es als nachvollziehbare Gewohnheit. Frau Becker, Herr Demir, ich danke Ihnen für die Sorgfalt.
+> 그럼 설명되었습니다. 납득 가능한 습관으로 기재하겠습니다. 베커 씨, 데미르 씨, 꼼꼼함에 감사드립니다.
+
 **RAUCH:** Dann fahren wir fort mit Herrn Lindner und Herrn Brandl, die ich heute Nachmittag einzeln anhöre. Frau Becker, bitte bleiben Sie in Reichweite, ich brauche Sie vermutlich noch einmal zu einer Rückfrage zum Behelfscode.
 > 그럼 오늘 오후 개별 청문 예정인 린트너 씨와 브란들 씨로 이어 가겠습니다. 베커 씨, 가까이 계세요, 임시 암호 관련 재질문으로 다시 필요할 것 같습니다.
 
 **HANNA:** Ich bin erreichbar, Frau Dr. Rauch. Die Zeile steht im Protokoll als Systemfehler, ich habe verstanden.
 > 연락 가능합니다, 라우흐 박사님. 그 줄이 조서에 시스템 오류로 적힌 것, 이해했습니다.
 
-## Szene 10 — Konrads Glasbüro · 같은 Tag, 18 Uhr
+## Szene 10 — Konrads Glasbüro · 같은 날 18시
 
 **KONRAD:** Setz dich einen Moment. Ich habe dir Tee machen lassen, und diesmal trinkst du ihn, bevor er kalt wird. Zitrone, ein halber Löffel Honig, genau wie du es magst.
 > 잠깐 앉아라. 차를 준비시켰고, 이번에는 식기 전에 마셔. 레몬에 꿀 반 스푼, 네가 좋아하는 대로.
@@ -350,6 +422,15 @@
 
 **HANNA:** Das klingt wie ein Abdruck, den man nur unter Schräglicht lesen kann. Aber Rauch hat es als Systemfehler eingeordnet, und das ist ihre Entscheidung. Ich lege die Beobachtung in meine eigene Akte, nicht in den Vorgang.
 > 비스듬한 빛에서만 읽을 수 있는 자국 같네. 하지만 라우흐가 시스템 오류로 분류했고 그건 그녀의 결정이야. 이 관찰은 사건 서류가 아니라 내 개인 기록에 넣어 둘게.
+
+**YUSUF:** Persönliche Akte hin oder her, du weißt, dass das ein unbequemer Satz ist: Wenn sich später herausstellt, dass es kein Fehler war, haben wir es gewusst und nicht gemeldet.
+> 개인 기록이든 뭐든 불편한 문장이란 건 알지. 나중에 오류가 아니었다고 밝혀지면 우리는 알고도 보고하지 않은 게 돼.
+
+**HANNA:** Das ist mir bewusst, Yusuf. Deshalb schreibe ich es mit Datum auf und lasse es von dir gegenzeichnen. Wenn es später relevant wird, steht dort schwarz auf weiß, dass wir es nicht verschwiegen, sondern vorsichtig verwahrt haben.
+> 알고 있어, Yusuf. 그래서 날짜와 함께 적고 네가 연서하게 할 거야. 나중에 중요해지면 우리가 숨긴 게 아니라 신중하게 보관했다고 문서로 남아 있게.
+
+**YUSUF:** Dann unterschreibe ich. Aber ich mache das Licht nicht aus, bevor wir beide gegangen sind. Dieses Büro ist mir heute zu still.
+> 그럼 서명할게. 하지만 우리 둘 다 나가기 전에는 불을 안 끌 거야. 오늘은 이 사무실이 너무 조용해.
 
 **YUSUF:** Tu das, und schreib Datum und Uhrzeit dazu. Ich würde sagen, wir lassen die Sache ruhen, bis sie uns wieder anspringt.
 > 그렇게 해, 날짜와 시각도 같이. 이 일은 다시 우리에게 튀어나올 때까지 묻어 두자.
