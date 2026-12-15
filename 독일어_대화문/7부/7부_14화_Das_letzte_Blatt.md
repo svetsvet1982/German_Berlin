@@ -39,6 +39,12 @@
 **YUSUF:** Das Hotel hat ihn für sieben Uhr dreißig zum Frühstück eingetragen, danach kein Lebenszeichen. Ich habe seine Handynummer im Netz der Lokalprovider verfolgt, das Gerät ist ausgeschaltet. Ein Profi schaltet es aus, bevor er jemanden besucht.
 > 호텔에는 일곱 시 반 아침 식사로 기록돼 있고, 그 뒤로는 소식이 없어. 현지 통신망에서 그의 휴대전화를 추적했는데 꺼져 있어. 프로는 누군가를 만나러 가기 전에 전원을 끄지.
 
+**HANNA:** Ein ausgeschaltetes Handy ist keine Straftat, aber es ist eine Entscheidung. Wer sich so verhält, will nicht gefunden werden und rechnet damit, dass jemand nach ihm sucht.
+> 꺼진 휴대전화는 범죄가 아니지만 하나의 결정이야. 이렇게 행동하는 사람은 발견되고 싶지 않은 거고, 누군가 자기를 찾는다고 예상하고 있는 거지.
+
+**YUSUF:** Das sehe ich genauso. Ich dokumentiere nur, dass das Gerät ausgeschaltet ist, und lasse jede Deutung weg. Die Deutung ist Sache der Staatsanwaltschaft.
+> 나도 같은 생각이야. 기기가 꺼져 있다는 사실만 기록하고 해석은 전부 빼 둘게. 해석은 검찰의 몫이니까.
+
 **MARCHETTI:** Eine Frage noch zu Herrn Reuss. Der Streifenwagen steht seit gestern Abend vor dem Heim, und die Kollegen melden bisher nichts. Aber die Kanzlei in Mailand weiß, dass er mit dir geredet hat. Wie lange können wir ihn so schützen?
 > 로이스 씨에 대해 하나 더. 순찰차는 어제 저녁부터 요양원 앞에 서 있고 동료들은 지금까지 아무 보고도 없어. 하지만 밀라노 사무실은 그가 너와 말한 걸 알아. 이렇게 얼마나 지켜 줄 수 있을까?
 
@@ -107,6 +113,12 @@
 **MARCHETTI:** Für die Dauer der Beweissicherung übernimmt die Staatsanwaltschaft die Betriebskosten, das steht im Beschluss. Ich gebe Ihnen die Aktenzeichen mit, damit Ihre Buchhaltung die Rechnung dorthin schicken kann.
 > 증거 보전 기간에는 검찰이 관리비를 부담합니다, 결정문에 있어요. 회계에서 청구서를 그리로 보낼 수 있게 사건번호를 드리겠습니다.
 
+**VERWALTER:** Und wenn die Stiftung Einspruch erhebt? Ich möchte nicht zwischen den Fronten stehen, ich bin nur der Mann mit dem Schlüsselbund.
+> 그런데 재단이 이의를 제기하면요? 저는 양쪽 사이에 끼고 싶지 않습니다. 저는 그저 열쇠 꾸러미를 든 사람일 뿐이거든요.
+
+**MARCHETTI:** Dann wenden Sie sich an die Staatsanwaltschaft, die Nummer steht auf dem Beschluss. Sie haben nichts getan, als einem Gerichtsbeschluss Folge zu leisten, und das können Sie jedem sagen, der Sie fragt.
+> 그러면 검찰에 연락하세요, 번호는 결정문에 적혀 있습니다. 당신은 법원 결정을 따랐을 뿐이고, 누가 묻든 그렇게 말씀하시면 됩니다.
+
 **VERWALTER:** Das klingt vernünftiger, als ich dachte. Dann sage ich meiner Frau heute Abend, dass wir doch nicht verhungern. Sie glaubt immer, dass die Behörden alles komplizierter machen, als es sein muss.
 > 생각보다 합리적이네요. 그럼 오늘 저녁 아내에게 우리가 굶진 않는다고 말해야겠어요. 아내는 관청이 항상 필요 이상으로 복잡하게 만든다고 믿거든요.
 
@@ -160,6 +172,9 @@
 **MARCHETTI:** Hier Giulio, ich höre dich auch. Und ich habe den Schuh gesehen, er hat tapfer gelitten. Dann kann es losgehen.
 > 줄리오야, 나도 들려. 그리고 신발 봤어, 용감하게 고생했더라. 그럼 시작해도 되겠다.
 
+**HANNA:** Dann los. Ich fotografiere vorher die Kette und das Schloss, so wie wir sie vorgefunden haben, bevor ich irgendetwas berühre.
+> 그럼 시작하자. 뭔가 만지기 전에 먼저 쇠사슬과 자물쇠를 발견한 그대로 촬영할게.
+
 **MARCHETTI:** Die Kette ist ab, der Schlüssel dreht sich ohne Mühe, jemand hat das Schloss vor Kurzem geölt. Merk dir das, es ist ein Zeichen, dass jemand in diesem Raum nicht nur einen Besuch geplant, sondern gepflegt hat.
 > 사슬이 풀렸고 열쇠가 힘들이지 않고 돌아가. 누가 최근 자물쇠에 기름을 쳤어. 기억해 둬, 이 창고에 단순한 방문이 아니라 관리가 있었다는 징표야.
 
@@ -195,6 +210,12 @@
 **MARCHETTI:** Dann gibt es einen zweiten Schlüssel. Frag mich nicht, wer, aber jemand ist ohne Kette und ohne Verwalter hineingekommen. Ich werde die Schlossspuren von der Spurensicherung untersuchen lassen.
 > 그럼 두 번째 열쇠가 있어. 누군지는 묻지 마, 하지만 누군가 사슬도 관리인도 없이 들어왔어. 자물쇠 흔적을 감식팀에 조사시킬게.
 
+**HANNA:** Das schreibe ich ins Protokoll, genau so, wie du es gesagt hast: ein Hinweis auf einen zweiten Zugang, keine Behauptung über die Person. Mehr können wir hier und jetzt nicht belegen.
+> 네가 말한 그대로 조서에 적을게. 두 번째 출입 경로에 대한 단서일 뿐, 특정인에 대한 주장은 아니라고. 지금 이 자리에서 입증할 수 있는 건 거기까지야.
+
+**YUSUF:** Ich frage bei der Hafenverwaltung an, ob es für diese Gasse Aufnahmen der letzten Monate gibt. Ein Zugang hinterlässt meistens irgendwo eine Spur.
+> 항만 관리국에 이 골목의 최근 몇 달 치 영상이 있는지 문의해 볼게. 출입에는 보통 어딘가에 흔적이 남으니까.
+
 **HANNA:** Unter dem Buch liegen außerdem Fotos, zwanzig oder dreißig, in einem Umschlag. Männer in Anzügen auf einem Kai, Frauen mit Koffern, ein Kind mit einem Teddy. Auf der Rückseite stehen Daten, aber keine Namen.
 > 책 밑에는 사진도 이삼십 장 봉투에 들어 있어. 부두에 선 양복 남자들, 가방을 든 여자들, 곰 인형을 안은 아이. 뒷면에 날짜는 있지만 이름은 없어.
 
@@ -206,6 +227,9 @@
 
 **MARCHETTI:** Genau darum dürfen wir keine Seite verlieren. Ich notiere die Fotos als eigene Position im Protokoll, mit Anzahl und Zustand, damit sie später nicht mit dem Buch verwechselt werden.
 > 바로 그래서 한 쪽도 잃으면 안 돼. 사진은 나중에 책과 혼동되지 않게 개수와 상태를 적어 조서에 별도 항목으로 올릴게.
+
+**HANNA:** Gut. Das Buch lege ich zuletzt in den Beutel, mit allen drei Blättern an ihrem Platz. Ich zähle sie vor der Kamera: sieben, acht, neun, und kein Blatt fehlt.
+> 좋아. 장부는 마지막에 봉투에 넣을게, 세 장 모두 제자리에 있는 채로. 카메라 앞에서 세어 볼게. 칠, 팔, 구, 빠진 장은 없어.
 
 **MARCHETTI:** Dann haben wir die letzten drei Blätter. Aber Vorsicht, Hanna, ich sehe draußen eine Gestalt am Ende der Gasse. Sie bleibt seit ein paar Minuten stehen, als würde sie auf jemanden warten.
 > 그럼 마지막 세 장이 있네. 하지만 조심해, 한나. 골목 끝에 사람 하나가 보여. 몇 분째 누군가를 기다리듯 서 있어.
@@ -283,6 +307,9 @@
 **MARCHETTI:** Im Wagen liegt eine Box mit Kühlakkus, ich hole sie. Und weil du so streng zu mir bist, schlage ich eine Gegenleistung vor: Wir machen eine Pause, sobald die Spurensicherung da ist, und ich lade dich auf einen Espresso ein.
 > 차에 냉매 팩이 든 상자가 있어, 가져올게. 그리고 네가 나한테 이렇게 엄격하니 대가를 제안할게. 감식팀이 오면 쉬자, 에스프레소 한 잔 살게.
 
+**HANNA:** Gegenleistung angenommen, aber erst, wenn die Wache steht und die Tür abgeschlossen ist. Eine Pause bei offener Tür wäre die leichtsinnigste Pause meines Lebens.
+> 대가는 받아들이지만, 경비가 서고 문이 잠긴 다음에야. 문이 열린 채로 쉬는 건 내 평생 가장 경솔한 휴식일 거야.
+
 **MARCHETTI:** Ich habe noch eine praktische Frage zur Beweisführung. Wer fährt den Beutel ins Präsidium, und wer unterschreibt bei der Übergabe an das Labor? Dafür brauchen wir Namen, die später aufgerufen werden können.
 > 증거물 운반에 대한 실무 질문이 하나 더 있어. 누가 봉투를 본서로 가져가고, 실험실 인계 때 누가 서명해? 나중에 소환될 수 있는 이름이 필요해.
 
@@ -355,6 +382,12 @@
 
 **HANNA:** Dann schließt sich der Bogen von Buenos Aires über Asunción und Lima bis hierher. Wir haben jetzt Anfang und Ende in der Hand. Ich bin überrascht, wie wenig Triumph ich dabei empfinde.
 > 그럼 부에노스아이레스에서 아순시온, 리마를 거쳐 여기까지 호가 이어졌네. 이제 처음과 끝이 손에 있어. 이때 승리감이 이렇게 적은 게 놀라워.
+
+**MARCHETTI:** Triumph kommt selten, wenn man Namen liest. Bei mir ist es genauso, ich spüre vor allem, dass wir den Menschen auf diesen Seiten etwas schulden.
+> 이름을 읽을 때는 승리감이 잘 오지 않지. 나도 마찬가지야, 무엇보다 이 쪽들에 있는 사람들에게 빚을 지고 있다는 느낌이 들어.
+
+**HANNA:** Dann sollten wir es richtig machen. Jede Seite, jedes Kürzel, jede Zeile wird dokumentiert, bevor wir irgendeine Schlussfolgerung ziehen.
+> 그럼 제대로 하자. 어떤 결론을 내리기 전에 모든 쪽, 모든 약어, 모든 줄을 기록해 두는 거야.
 
 **YUSUF:** Ich habe die Kürzel auf Blatt neun mit den Lücken in Miriams Archiv verglichen, und elf von vierzehn passen auf Anhieb. Das ist erstaunlich, wenn man bedenkt, dass sie fast achtzig Jahre auseinanderliegen.
 > 9쪽의 약어를 미리암 기록의 공백과 비교했는데 열네 개 중 열한 개가 바로 맞아. 거의 팔십 년 떨어진 걸 생각하면 놀라워.

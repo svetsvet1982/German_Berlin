@@ -42,6 +42,12 @@
 **HANNA:** Das ist die deutsche Juristenkrankheit. Sie baut Sätze wie Schachteln, und am Ende sitzt der Verdacht ganz unten.
 > 독일 법률가의 직업병이지. 문장을 상자처럼 만들고 혐의는 맨 아래에 들어앉아 있어.
 
+**MARCHETTI:** Dann ist es gut, dass ich nur Polizist bin. Ich lese lieber kurze Sätze, die ich notfalls einem Kollegen am Telefon vorlesen kann.
+> 그럼 제가 그냥 경찰이라 다행이네요. 저는 필요하면 동료에게 전화로 읽어 줄 수 있는 짧은 문장이 좋습니다.
+
+**HANNA:** Dafür mag ich dich. Wenn ein Satz am Telefon verständlich ist, versteht ihn später auch die Richterin.
+> 그래서 네가 좋아. 전화로 알아들을 수 있는 문장이면 나중에 판사도 이해할 테니까.
+
 **MARCHETTI:** Ich markiere dir die Stellen, die ich kürzen würde, damit die Kanzlei sie nicht für ein Rätsel hält. Aber zum Inhalt habe ich eine Frage: Gegen wen richtet sich das Verfahren, wenn wir den Unbekannten nicht kennen?
 > 서기과가 수수께끼로 여기지 않도록 줄이고 싶은 부분을 표시해 줄게. 그런데 내용에 대해 질문이 있어. 미지의 인물을 모르는데 절차는 누구를 상대로 하는 거지?
 
@@ -88,6 +94,12 @@
 
 **MARCHETTI:** Das gefällt mir, denn bei uns zählt jeder Zettel, den ein Geheimdienst anfasst, zunächst als Anlass zum Misstrauen. Wenn die Anordnung aus Karlsruhe oder Berlin kommt, hat mein Richter weniger Fragen.
 > 마음에 듭니다. 우리 쪽에서는 정보기관이 만진 서류는 일단 의심의 계기로 치니까요. 명령이 카를스루에나 베를린에서 오면 제 판사가 던질 질문이 줄겠죠.
+
+**HANNA:** Für mich ist es auch eine Erleichterung. Ich muss dann nicht erklären, warum ein Nachrichtendienst plötzlich Beweismittel in einem Keller sichert.
+> 저한테도 홀가분한 일이에요. 정보기관이 갑자기 지하실에서 증거물을 확보하는 이유를 설명하지 않아도 되니까요.
+
+**MARCHETTI:** Und mein Richter liest lieber nur Fakten, die jemand mit Uhrzeit und Unterschrift belegen kann. Das spart ihm Fragen und uns Zeit.
+> 그리고 우리 판사님은 누군가가 시각과 서명으로 뒷받침한 사실만 읽는 쪽을 더 좋아합니다. 그러면 판사님은 질문이 줄고 우리는 시간을 아끼죠.
 
 **JUDITH:** Eben. Ich schicke Ihnen heute noch die beglaubigte Übersetzung ins Italienische, damit es nicht an der Form scheitert. Die zuständige Kanzlistin wird die Unterlagen entgegennehmen, nachdem Sie sie persönlich übergeben haben.
 > 맞습니다. 형식 때문에 무산되지 않도록 오늘 안에 인증된 이탈리아어 번역본을 보내겠습니다. 담당 서기관이 직접 제출을 받은 뒤에 서류를 접수할 겁니다.
@@ -174,6 +186,12 @@
 **PASTORE:** Das ist wichtig, denn die Richterin mag keine Spekulation. Sie will wissen, was passiert ist, wer es bestätigt und was passieren könnte. Wenn alle drei Fragen beantwortet sind, unterschreibt sie.
 > 그게 중요해요. 판사님은 추측을 싫어하세요. 무슨 일이 있었는지, 누가 확인하는지, 무슨 일이 생길 수 있는지 알고 싶어 하죠. 세 질문에 다 답이 있으면 서명하세요.
 
+**MARCHETTI:** Dann bin ich froh, dass wir den Einbruchsversuch und den Besuch mit Daten belegen können. Spekulation hat in diesem Fall keiner von uns nötig.
+> 그렇다면 침입 시도와 방문을 날짜로 입증할 수 있어서 다행입니다. 이 사건에서는 우리 중 누구도 추측에 기댈 필요가 없으니까요.
+
+**PASTORE:** Das merkt man der Akte an. Es kommt selten vor, dass Antragsteller ihre Vermutungen ehrlich als Vermutungen kennzeichnen.
+> 서류에서 그게 보입니다. 신청인이 자기 추측을 솔직하게 추측이라고 표시하는 일은 드물거든요.
+
 **HANNA:** Dann hoffen wir, dass niemand dazwischenfunkt. Ich habe in Lima gelernt, dass genau dann etwas schiefgeht, wenn man sich sicher fühlt.
 > 그럼 아무도 끼어들지 않길 바라야죠. 리마에서 배웠는데, 안심할 때 꼭 뭔가 어긋나더군요.
 
@@ -232,6 +250,12 @@
 **MARCHETTI:** Wer nur nach dem Empfänger fragt, kennt den Inhalt. Das schreibe ich mir auf, für meinen Bericht und für meinen Kopf.
 > 수신자만 묻는 사람은 내용을 아는 거지. 내 보고서와 내 머리를 위해 적어 둘게.
 
+**HANNA:** Genau diesen Satz schreibe ich in meinen Vermerk, aber nur als Beobachtung. Ich halte fest, was er gefragt hat und was nicht, ohne daraus einen Vorwurf zu machen.
+> 바로 그 문장을 내 메모에 적을 거야, 다만 관찰로서만. 그가 무엇을 물었고 무엇을 묻지 않았는지만 기록하고, 거기서 비난을 끌어내지는 않을 거야.
+
+**MARCHETTI:** Vernünftig. Ein Vorwurf ohne Beleg ist wie ein Schirm ohne Stoff, er sieht nach Schutz aus und hilft bei Regen nicht.
+> 현명해. 근거 없는 비난은 천 없는 우산 같아서, 보호막처럼 보이지만 비가 오면 소용이 없지.
+
 **HANNA:** Ich rufe Judith an, bevor die Richterin entscheidet. Sie soll die drei Einwände kennen und wissen, wie wir sie beantworten.
 > 판사가 결정하기 전에 유디트에게 전화할게. 세 가지 이의를 알고 우리가 어떻게 답할지 알아야 하니까.
 
@@ -285,6 +309,12 @@
 **MARCHETTI:** Nie. Der Fahrer ist beim Fahrzeug geblieben, und Conti ist hinten mitgefahren. Ich habe beide aufgefordert, das gesondert zu bestätigen, und beide haben es mit Datum unterschrieben.
 > 한 번도 없어. 운전사는 차를 지켰고 콘티는 뒤에 같이 탔어. 두 사람에게 따로 확인해 달라고 해서 둘 다 날짜와 함께 서명했어.
 
+**HANNA:** Das reicht mir, denn so kann niemand behaupten, jemand sei unterwegs an die Kiste gekommen. Ich lasse mir trotzdem beide Unterschriften zeigen.
+> 그거면 충분해. 그러면 아무도 도중에 누가 상자에 손댔다고 주장할 수 없으니까. 그래도 두 서명은 직접 보고 싶어.
+
+**MARCHETTI:** Bitte sehr, hier sind beide Blätter, mit Datum und Dienstnummer. Ich habe sie getrennt unterschreiben lassen, damit keiner vom anderen abschreibt.
+> 여기 두 장 다 있어, 날짜와 근무 번호도 적혀 있고. 서로 베끼지 못하게 따로따로 서명하게 했지.
+
 **HANNA:** Gut. Eine Frage zur Kamera in der Kammer: Wie lange werden die Aufnahmen aufbewahrt? Wenn jemand behauptet, die Mappen seien manipuliert worden, muss man die Bänder vorlegen können.
 > 좋아. 보관실 카메라에 대해 하나 더. 녹화는 얼마나 보관해? 누가 폴더가 조작됐다고 주장하면 영상을 제출할 수 있어야 해.
 
@@ -335,6 +365,12 @@
 **PASTORE:** Schicken Sie mir die Namen, ich leite sie noch heute weiter. Giulio muss die Antwort abholen, denn aus Datenschutzgründen darf ich sie nur an die Polizei geben.
 > 이름을 보내 주세요. 오늘 안에 전달하겠습니다. 줄리오가 답을 받으러 와야 해요. 개인정보 때문에 경찰에만 줄 수 있거든요.
 
+**HANNA:** Ich schicke Ihnen die Namen in zehn Minuten, mit Mappe, Seite und Zeile, damit Ihre Kollegen nichts verwechseln. Und vielen Dank, dass Sie so schnell arbeiten.
+> 십 분 안에 이름을 보내 드리겠습니다. 동료분들이 헷갈리지 않도록 서류철, 쪽, 줄까지 붙여서요. 그리고 이렇게 빨리 처리해 주셔서 감사합니다.
+
+**PASTORE:** Das ist mein Beruf, aber ich gebe zu, es macht mir Freude, wenn ein Antrag ordentlich vorbereitet ist. Das ist leider nicht die Regel.
+> 그게 제 일이지만, 신청서가 제대로 준비되어 있으면 기쁜 건 사실이에요. 안타깝게도 그게 보통은 아니거든요.
+
 **MARCHETTI:** Elena, ich bin in zwanzig Minuten bei dir. Ich bringe dir einen Cappuccino mit, als Dank dafür, dass du mich seit dreißig Jahren erträgst.
 > 엘레나, 이십 분 뒤에 갈게. 삼십 년 동안 나를 견뎌 줘서 고마운 마음으로 카푸치노 하나 사 갈게.
 
@@ -375,6 +411,12 @@
 
 **MARCHETTI:** Vor drei Wochen, ungefähr zu der Zeit, als jemand den Zettel im Keller ausgefüllt hat. Die Heimleitung will den Besucherbogen herausgeben, aber nur nach schriftlicher Anfrage der Staatsanwaltschaft.
 > 3주 전이야. 누군가 지하실 쪽지를 채운 때와 거의 같은 시기지. 요양원은 방문자 기록을 내줄 의사가 있지만 검찰의 서면 요청이 있어야 해.
+
+**HANNA:** Dann war der Notar fast zur selben Zeit bei Herrn Reuss, als jemand den Zettel im Keller ausgefüllt hat. Ich möchte wissen, ob Herr Reuss bei diesem Besuch überhaupt ansprechbar war.
+> 그럼 공증인은 지하실의 쪽지가 작성된 거의 같은 시기에 로이스 씨를 찾아간 거네. 로이스 씨가 그 방문 때 대화가 가능한 상태였는지도 알고 싶어.
+
+**MARCHETTI:** Das steht nicht im Besucherbogen, aber die Stationsleiterin kann es uns sagen. Deshalb ist der Weg über die Staatsanwaltschaft richtig, dann hat niemand einen Grund, uns etwas vorzuenthalten.
+> 방문자 기록지에는 없지만 병동 팀장이 말해 줄 수 있어. 그래서 검찰을 통하는 길이 맞는 거야. 그러면 아무도 우리에게 뭔가를 감출 이유가 없으니까.
 
 **HANNA:** Dann bitte ich Frau Greco, diese Anfrage heute zu formulieren, in ihrem Namen. Ich will weder in die Akte noch ins Pflegeheim, ohne dass ein offizieller Weg vorgezeichnet ist.
 > 그럼 그레코 검사님께 오늘 검사님 명의로 그 요청서를 작성해 달라고 부탁드릴게. 공식 경로가 마련되지 않은 채 기록에도 요양원에도 가고 싶지 않아.

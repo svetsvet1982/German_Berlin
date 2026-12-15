@@ -48,6 +48,12 @@
 **HANNA:** Zufälle sind in meinem Beruf meistens Terminfragen. Jemand wollte, dass ich lange genug in Lima bleibe, damit er in Genua früher fertig wird.
 > 제 직업에서 우연은 대개 일정 문제입니다. 누군가 제가 리마에 충분히 오래 머물러서, 제노바에서 먼저 일을 끝내길 바랐겠죠.
 
+**MARCHETTI:** Termine also, nicht Schicksal. Das beruhigt mich fast, denn gegen Termine kann man etwas unternehmen, gegen Schicksal nur Kaffee trinken.
+> 일정 문제라는 거군요, 운명이 아니라. 그러면 거의 안심이 됩니다. 일정에는 뭔가 손을 쓸 수 있지만, 운명에는 커피나 마시는 수밖에 없으니까요.
+
+**HANNA:** Eben. Deshalb will ich verstehen, wer in Lima den Zeitplan gemacht hat, bevor ich mich über diese Stadt freue.
+> 바로 그거예요. 그래서 이 도시를 기뻐하기 전에, 리마에서 누가 그 일정을 짰는지부터 알고 싶어요.
+
 **MARCHETTI:** Dann sollten wir keine Zeit verlieren. Ich fahre Sie jetzt zum Präsidium, dort wartet ein Cappuccino, der stärker ist als jeder Jetlag.
 > 그럼 시간을 낭비하지 맙시다. 지금 경찰청으로 모시겠습니다. 어떤 시차보다 센 카푸치노가 기다리고 있어요.
 
@@ -70,6 +76,12 @@
 
 **MARCHETTI:** Zuerst einmal ein Empfehlungsschreiben, und zwar von kirchlicher Seite. Nach dem Krieg war das eine Art Universalschlüssel: Ein Stempel mit Kreuz und ein paar warme Worte, und kaum jemand fragte weiter.
 > 우선 추천서가 있었습니다. 그것도 교회 쪽에서 나온 것으로요. 전후에는 그게 일종의 마스터키였죠. 십자가 직인과 따뜻한 말 몇 마디면 아무도 더 묻지 않았습니다.
+
+**HANNA:** Ein Stempel mit Kreuz als Universalschlüssel, das klingt fast zu einfach. Hat später jemand das Schreiben auf Echtheit geprüft?
+> 십자가 도장이 만능열쇠라니, 거의 너무 간단하게 들리네요. 나중에 누가 그 서한의 진위를 확인한 적이 있나요?
+
+**MARCHETTI:** Nicht dass ich wüsste. Das Schreiben war echt, und genau das war das Perfide, denn es bestätigte nur, dass das Hilfswerk existiert, nicht, wen es begleitete.
+> 제가 아는 한 없습니다. 서한은 진짜였고, 바로 그게 교활한 점이었어요. 구호단체가 존재한다는 것만 확인해 줬지, 그 단체가 누구를 데려가는지는 확인해 주지 않았으니까요.
 
 **HANNA:** Ein Schreiben allein macht aber noch keinen Reisepass. Wer hat die Ausweise ausgestellt?
 > 하지만 추천서만으로 여권이 만들어지지는 않죠. 신분증은 누가 발급했나요?
@@ -130,6 +142,12 @@
 **YUSUF:** Wunderbar, dann habe ich einen festen Punkt. Wenn ich den Turm als Ankerpunkt nehme und den Schattenwurf berechne, kann ich ungefähr bestimmen, von wo aus fotografiert wurde und zu welcher Tageszeit.
 > 훌륭하네요. 탑을 기준점으로 삼고 그림자 길이를 계산하면 어디서 찍었는지, 대략 몇 시쯤인지 추정할 수 있어요.
 
+**MARCHETTI:** Der Schatten ist ein ehrlicher Zeuge. Er lügt nicht, er braucht nur jemanden, der ihn zu lesen versteht.
+> 그림자는 정직한 증인입니다. 거짓말을 하지 않고, 다만 그것을 읽을 줄 아는 사람이 필요할 뿐이죠.
+
+**YUSUF:** Das gefällt mir. Ich rechne mit der Höhe des Turms aus alten Plänen und mit dem Winkel im Bild, und die Abweichung gebe ich dir als Fehlerbereich an, nicht als falsche Genauigkeit.
+> 마음에 드네요. 옛 도면의 탑 높이와 사진 속 각도로 계산하고, 오차는 거짓 정밀도가 아니라 오차 범위로 알려 줄게.
+
 **HANNA:** Und der Kran im Hintergrund? Wenn er zur Spedition gehörte, hätten wir sogar einen zweiten Beweis.
 > 뒤에 있는 기중기는? 그게 운송사 것이었다면 두 번째 근거까지 생기는데.
 
@@ -180,6 +198,12 @@
 **HAENDLER:** Hauptsächlich Mehl, Stoffballen, Schreibmaschinen. Und manchmal Leute, hat er mal gesagt. Aber das war ein Scherz, glaube ich. Oder auch nicht, in den Jahren damals wusste man nie.
 > 주로 밀가루, 옷감 뭉치, 타자기였죠. 그리고 가끔은 사람도요, 아버지가 한 번 그렇게 말했어요. 농담이었을 거예요. 아니면 아닐 수도 있고요. 그 시절엔 알 수 없었으니까요.
 
+**HANNA:** Menschen als Fracht, das ist kein Scherz, den man leicht nimmt. Hat Ihr Vater je gesagt, wann das war?
+> 사람이 화물이라니, 가볍게 넘길 농담이 아니네요. 아버님이 그게 언제였는지 말씀하신 적이 있나요?
+
+**HAENDLER:** Nein, er blieb vage. Mein Vater erzählte gern, und je später es wurde, desto dichter wurde der Nebel in seinen Geschichten.
+> 아뇨, 늘 모호했어요. 아버지는 이야기를 좋아했고, 밤이 깊을수록 이야기 속 안개도 짙어졌지요.
+
 **MARCHETTI:** Franco, du erzählst wieder Geschichten, für die ich dich eigentlich verhaften müsste. Ich hoffe, du hast der Dame wenigstens den richtigen Preis für die Orangen genannt.
 > 프랑코, 또 내가 체포해야 할 이야기를 늘어놓는구나. 이 숙녀분께 오렌지 값은 제대로 말씀드렸길 바란다.
 
@@ -199,6 +223,12 @@
 
 **MARCHETTI:** Das ist dem Umbau von neunzehnhundertsiebzig zu verdanken. Damals wollte man es hübsch machen und hat dabei die Hälfte der Geschichte entsorgt.
 > 1970년 개조 덕분이죠. 예쁘게 만들려다 역사의 절반을 치워 버린 겁니다.
+
+**HANNA:** Dann ist die Fassade ein Zeuge mit Gedächtnislücken. Ich fotografiere die Stelle trotzdem, denn die rechte Hälfte des Gitters reicht für den Vergleich.
+> 그럼 이 외벽은 기억에 구멍이 난 증인이군요. 그래도 그 부분을 찍겠어요. 창살의 오른쪽 절반이면 비교에는 충분하니까요.
+
+**MARCHETTI:** Tun Sie das, und denken Sie an den Maßstab. Ein Foto ohne Maßstab ist vor Gericht nur eine hübsche Postkarte.
+> 그렇게 하세요, 그리고 축척 자를 잊지 마세요. 축척 없는 사진은 법정에서는 예쁜 엽서일 뿐입니다.
 
 **INHABERIN:** Buongiorno, kann ich helfen? Ich habe schon gesehen, wie Sie mein Schaufenster fotografieren. Wenn Sie etwas kaufen möchten, gerne, aber wenn Sie von der Steuerbehörde sind, rufe ich meinen Mann an.
 > 부온조르노, 도와 드릴까요? 제 진열창을 찍으시는 걸 봤어요. 사실 거면 좋지만, 세무서에서 오셨다면 남편에게 전화하겠어요.
@@ -290,6 +320,12 @@
 
 **YUSUF:** Treffer. Die Zeile leuchtet grün. Hanna, das ist dieselbe Nummer wie auf dem Fuß deines dritten Blattes, und damit hängen die Blätter vier bis sechs an dieser Passagierliste.
 > 적중이야. 그 줄이 초록으로 빛나. 한나, 세 번째 장 하단의 번호와 같아. 그러니까 4~6번 낱장이 이 승객 명부에 묶여 있다는 뜻이야.
+
+**HANNA:** Dann haben wir zum ersten Mal festen Boden unter den Füßen. Ich fotografiere die Zeile samt Seitenzahl, damit später niemand behaupten kann, wir hätten sie nachträglich markiert.
+> 그럼 처음으로 발밑에 단단한 땅이 생겼네. 쪽 번호까지 넣어서 그 줄을 찍어 둘게. 나중에 우리가 사후에 표시했다고 아무도 주장하지 못하도록.
+
+**YUSUF:** Gut so. Ich speichere deine Aufnahme mit Zeitstempel und lege die Prüfsumme neben die Tabelle.
+> 좋아. 네 사진을 타임스탬프와 함께 저장하고 체크섬을 표 옆에 붙여 둘게.
 
 **MARCHETTI:** Verzeihen Sie, wenn ich dazwischengehe. Heißt das, die fehlenden Blätter sind keine Aufzeichnung der Reise selbst, sondern eine Art Index, der sagt, wo die Listen zu finden sind?
 > 끼어들어서 죄송합니다. 그렇다면 빠진 낱장들은 여정 자체의 기록이 아니라 명부가 어디 있는지 알려 주는 일종의 색인이라는 뜻입니까?

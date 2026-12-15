@@ -89,6 +89,12 @@
 **HANNA:** Dann sehen wir, ob wir sie heute füllen können, ohne zu raten. Das ist ein guter Grund, die Listen nebeneinanderzulegen.
 > 그럼 추측하지 않고 오늘 채울 수 있을지 보죠. 명단들을 나란히 놓아 볼 좋은 이유예요.
 
+**MIRIAM:** Ich weiß, dass eine Zeugin, die ein Mädchen nur Ilse nennt, kein Beweis ist. Aber wenn ich die Zeile leer lasse, ist es, als wäre sie ein zweites Mal verschwunden.
+> 어떤 증인이 한 소녀를 일제라고만 부르는 건 증거가 못 된다는 걸 알아. 하지만 그 줄을 비워 두면 그녀가 두 번 사라지는 것 같아.
+
+**HANNA:** Wir lassen sie nicht leer, wir füllen sie nur nicht mit Vermutungen. Bis wir etwas Belegbares haben, steht dort ihr Vorname, und das ist schon mehr als nichts.
+> 비워 두지 않을 거야, 다만 추측으로 채우지 않을 뿐이지. 증빙할 게 생길 때까지는 거기에 그녀의 이름만 적혀 있을 거고, 그건 이미 아무것도 없는 것보다 낫잖아.
+
 **MARCHETTI:** Der Wagen steht draußen. Ich fahre uns am Hafen entlang, es ist ein Umweg, aber Frau Adler soll als Erstes das Meer sehen, nicht den Verkehr.
 > 차는 밖에 있습니다. 항구를 따라 돌아갈게요. 우회로지만 아들러 부인이 처음 보는 게 교통이 아니라 바다였으면 해서요.
 
@@ -127,6 +133,12 @@
 **FREIWILLIGE:** Das passt zu ihm. Kommen Sie bitte mit, die Treppe links, es sind elf Stufen, und das Geländer ist kalt, aber sicher. Wenn jemand eine Pause braucht, sagen Sie es mir einfach.
 > 그분답네요. 따라오세요, 왼쪽 계단이고 열한 단이에요. 난간이 차갑지만 안전합니다. 쉬고 싶은 분이 있으면 그냥 말씀해 주세요.
 
+**HANNA:** Vielen Dank, Frau Gruber. Wir gehen langsam, Miriam hat eine lange Reise hinter sich und möchte nichts übereilen.
+> 정말 감사합니다, 그루버 씨. 천천히 올라가겠습니다. 미리암은 긴 여행을 마친 터라 서두르고 싶어 하지 않아요.
+
+**MIRIAM:** Ich schaffe die Stufen, aber das Geländer nehme ich gern. An solchen Orten steht man ohnehin ein wenig anders als sonst.
+> 계단은 오를 수 있지만 난간은 기꺼이 잡을게. 이런 곳에서는 어차피 평소와는 조금 다르게 서게 되니까.
+
 ## Szene 4 — Kirchenarchiv, Lesetisch · 교회 기록실, 이름 대조 작업, 오전 늦게
 
 **MIRIAM:** So, hier sind meine Unterlagen. Zweihundertzwölf Namen aus siebenunddreißig Zeugenberichten, geordnet nach der Reihenfolge, in der die Zeugen sie genannt haben, nicht alphabetisch. Dazu die Schreibweisen, wie sie im Gespräch klangen.
@@ -146,6 +158,12 @@
 
 **HANNA:** Genau so habe ich es vorgesehen. Handarbeit für das Verständnis, Rechner für die Kontrolle. Yusuf rechnet mir später die Abweichungen nach, damit wir beide Wege vergleichen können.
 > 정확히 그렇게 계획했어요. 이해는 손으로, 점검은 컴퓨터로. 유수프가 나중에 편차를 계산해 줘서 두 방법을 비교할 수 있게 하죠.
+
+**MIRIAM:** Dann fange ich mit den Zeugnissen an, die ich auswendig kenne. Bei manchen Namen weiß ich noch, in welchem Zimmer die Zeugin saß, als sie ihn aussprach.
+> 그럼 내가 외우고 있는 증언부터 시작할게. 어떤 이름은 증인이 그 이름을 말했을 때 어느 방에 앉아 있었는지까지 기억해.
+
+**HANNA:** Genau diese Information möchte ich in einer eigenen Spalte festhalten, nämlich die Nummer des Zeugnisses, damit jeder Name zu seiner Quelle zurückfindet.
+> 바로 그 정보를 별도의 열에 적어 두고 싶어. 증언 번호를 말이야. 그래야 모든 이름이 출처로 되돌아갈 수 있으니까.
 
 **MARCHETTI:** Ich bin für das Kaffeeholen zuständig, aber auch fürs Vorlesen, wenn Ihnen die Augen müde werden. Die Handschrift in der Passagierliste ist nicht für Menschen mit gesunden Augen gemacht worden.
 > 저는 커피 담당이지만, 눈이 피곤해지면 읽어 드리는 것도 맡을게요. 승객 명부의 필체는 눈이 건강한 사람을 위해 쓰인 게 아니거든요.
@@ -193,6 +211,12 @@
 
 **MIRIAM:** Dann habe ich zum ersten Mal in dreißig Jahren in dieser Zeile einen Namen stehen, auch wenn ich ihn mit Bleistift schreiben muss. Bleistift ist ehrlicher als Tinte, wenn man etwas noch nicht sicher weiß.
 > 그럼 삼십 년 만에 처음으로 그 줄에 이름이 적히겠네요, 연필로 써야 하지만요. 아직 확실히 모를 때는 잉크보다 연필이 더 정직해요.
+
+**HANNA:** Dann schreibe ich daneben das Datum und meine Initialen, damit später jeder sieht, wer den Bleistifteintrag gemacht hat und wann. Bleistift darf ehrlich sein, aber er soll nicht anonym bleiben.
+> 그럼 옆에 날짜와 내 이니셜을 적을게. 나중에 누가 언제 연필로 적었는지 누구나 알 수 있게. 연필은 정직해도 되지만 익명으로 남아서는 안 되니까.
+
+**MIRIAM:** Das gefällt mir, ich unterschreibe daneben mit. Dann wissen wir beide, falls der Name später mit Tinte nachgezogen wird, wer was geschrieben hat.
+> 마음에 들어, 나도 옆에 서명할게. 그러면 나중에 그 이름을 잉크로 덧쓰더라도 누가 무엇을 썼는지 우리 둘 다 알 수 있겠지.
 
 **HANNA:** Und ich finde, dass wir das nicht allein verantworten sollten. Ich möchte Frau Gruber bitten, im Pfarrarchiv nach Taufregistern aus Triest zu suchen, vielleicht gibt es einen zweiten Beleg.
 > 그리고 이건 우리끼리만 책임질 일이 아니라고 봐요. 그루버 씨에게 교구 문서고에서 트리에스트 세례 기록을 찾아 달라고 부탁하고 싶어요. 두 번째 근거가 있을지도 모르니까요.
@@ -291,6 +315,12 @@
 **RINALDI:** Es war eine Zeit, in der das Wegsehen ein Beruf war, junger Mann. Ihr Großvater war vermutlich nicht schlechter als die meisten, aber auch nicht besser. Wichtig ist, dass Sie jetzt hinsehen.
 > 외면하는 것이 직업이던 시절이었어요, 젊은이. 할아버지도 대다수보다 나쁘지 않았겠지만 낫지도 않았겠지요. 중요한 건 지금 당신이 바라본다는 겁니다.
 
+**MARCHETTI:** Dann werde ich hinsehen, Signor Rinaldi, und zwar mit Protokoll. Ich möchte nur nicht, dass ein alter Mann nach so einem Abend allein nach Hause gehen muss.
+> 그럼 저는 똑바로 보겠습니다, 리날디 씨, 그것도 조서와 함께요. 다만 이런 저녁을 보낸 어르신이 혼자 집에 가시는 건 원치 않습니다.
+
+**RINALDI:** Keine Sorge, ich gehe langsam, aber ich komme an. Mein Knie und ich kennen den Weg.
+> 걱정 마세요, 천천히 걷지만 도착은 합니다. 제 무릎과 저는 그 길을 잘 알거든요.
+
 ## Szene 8 — Vor der Kirche, nach dem Abend · 교회 앞 광장, 밤
 
 **MIRIAM:** Hanna, ich muss mich einen Moment setzen. Die Stufen sind kalt, aber das stört mich nicht. Du hast ihn sehr behutsam gefragt, ohne ihm etwas in den Mund zu legen. Wo hast du das gelernt?
@@ -341,6 +371,12 @@
 **MARCHETTI:** Gute Entscheidung. In meinem Beruf sind Spalten, die Menschen vorverurteilen, die gefährlichste Form von Statistik.
 > 좋은 결정이야. 내 직업에서는 사람을 미리 단죄하는 열이 통계의 가장 위험한 형태거든.
 
+**MIRIAM:** Danke, dass ihr das so ernst nehmt. In Buenos Aires habe ich Jahre gebraucht, bis eine Behörde mir zugehört hat, und hier hat es einen Tag gedauert.
+> 이렇게 진지하게 받아들여 줘서 고마워. 부에노스아이레스에서는 관청이 내 말을 들어 주기까지 몇 년이 걸렸는데, 여기서는 하루가 걸렸네.
+
+**HANNA:** Das liegt an Zeugen wie Signor Rinaldi und an deiner Vorarbeit. Ohne deine Liste hätten wir heute nur Papier gehabt und keine Namen.
+> 리날디 씨 같은 증인들과 네가 해 둔 앞선 작업 덕분이야. 네 명단이 없었다면 오늘 우리 손에는 종이만 있고 이름은 없었을 거야.
+
 ## Szene 9 — Trattoria in der Altstadt · 구시가 식당, 밤
 
 **WIRTIN:** Buonasera, buonasera, kommen Sie herein! Giulio, du hast Gäste mitgebracht, das ist selten, normalerweise kommst du allein und erzählst mir von deinen Knien. Wie viele Personen?
@@ -385,6 +421,12 @@
 **HANNA:** Danke, nur einen Löffel. Du hast recht, ich vergesse beim Arbeiten das Essen, und meine Mutter würde jetzt mit dem Finger drohen.
 > 고마워요, 한 숟갈만요. 맞아요, 일하다 보면 먹는 걸 잊는데, 어머니라면 지금 손가락질하며 나무라셨을 거예요.
 
+**MIRIAM:** Dann sorge ich dafür, dass du morgen früh frühstückst, ob du willst oder nicht. Wer mit einem alten Mann sprechen soll, braucht vorher etwas im Magen.
+> 그럼 내일 아침에는 네가 원하든 말든 꼭 아침을 먹게 할 거야. 노인과 이야기해야 하는 사람은 먼저 속을 채워야 하니까.
+
+**HANNA:** Abgemacht, aber ohne Pesto. Ich glaube, ich habe in dieser Stadt schon genug Basilikum gegessen.
+> 좋아, 하지만 페스토는 빼고. 이 도시에서 바질은 이미 충분히 먹은 것 같거든.
+
 **MARCHETTI:** Dann stoßen wir an, auf deine Mutter, auf das Pesto und auf einen Tag, an dem eine Zeile endlich einen Namen bekommen hat. Salute.
 > 그럼 건배하죠, 어머니께, 페스토에, 그리고 한 줄이 마침내 이름을 얻은 하루에. 살루테.
 
@@ -425,6 +467,9 @@
 
 **MIRIAM:** Hanna, geh bitte so, wie du heute Abend mit Rinaldi gesprochen hast. Nicht als Beamtin, die einen Zeugen abholt, sondern als Mensch, der zuhört. Ich glaube, er wird dir mehr geben, als er je einem Gericht gegeben hätte.
 > 한나, 오늘 저녁 리날디 씨와 말한 것처럼 가세요. 증인을 데리러 가는 공무원이 아니라 들어 주는 사람으로요. 그분은 법원에 줬을 법한 것보다 더 많이 줄 거라고 믿어요.
+
+**MARCHETTI:** Und wenn deine Frage nicht ganz richtig ist, merkt er es. Alte Menschen hören oft genauer zu, als man denkt. Stell sie langsam und wiederhole sie ruhig, wenn er sie nicht versteht.
+> 질문이 딱 맞지 않아도 그분은 알아챌 거야. 노인들은 생각보다 훨씬 정확하게 듣거든. 천천히 묻고, 못 알아들으시면 편하게 반복해.
 
 **HANNA:** Ich werde es versuchen, und ich nehme eine Sorge mit, die ich nicht loswerde: Wenn er achtzig Jahre gewartet hat, dass jemand fragt, was passiert, wenn meine Frage die falsche ist?
 > 노력할게요. 그리고 떨쳐 내지 못하는 걱정을 하나 안고 가요. 팔십 년을 누가 물어봐 주길 기다렸다면, 내 질문이 틀린 질문일 때는 어떻게 되죠?

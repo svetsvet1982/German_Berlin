@@ -50,6 +50,12 @@
 **MARCHETTI:** Verstanden. Ich habe Handschuhe, Beweisbeutel und eine Kamera im Rucksack, das volle Besteck. Und wenn es nur um ein Stück Kuchen geht, esse ich ihn auf.
 > 알겠어. 장갑이랑 증거 봉투, 카메라가 배낭에 다 있어, 풀세트야. 그리고 그냥 케이크 한 조각 얘기라면 내가 먹어 치울게.
 
+**HANNA:** Ich hoffe, du musst sie nicht brauchen. Wenn Herr Reuss uns etwas zeigt, dann auf seine Art und in seinem Tempo, nicht auf unsere.
+> 쓸 일이 없었으면 좋겠어. 로이스 씨가 뭔가를 보여 준다면, 우리 방식이 아니라 그분의 방식과 속도로 보여 주실 거야.
+
+**MARCHETTI:** Das habe ich verstanden. Ich halte mich zurück und schreibe nur mit, wann du hineingegangen bist und wann du wieder herauskommst.
+> 알겠어. 나는 물러나 있고, 네가 언제 들어갔고 언제 나왔는지만 기록할게.
+
 **HANNA:** Du bist wirklich ein Segen für die Ermittlung. Also gut, auf geht's.
 > 너 정말 수사에 축복이다. 좋아, 가자.
 
@@ -90,6 +96,9 @@
 
 **SCHWESTER:** Eigentlich nicht, solange er es selbst erlaubt und er bei klarem Verstand ist. Ich würde es trotzdem im Pflegebericht vermerken, damit niemand später etwas anderes behauptet. Das Formular dafür liegt dort im Fach.
 > 원칙적으로는 필요 없어요, 본인이 허락하고 정신이 맑은 한은요. 그래도 나중에 누가 다르게 주장하지 않도록 간호 기록에 적어 둘게요. 그 양식은 저기 서류함에 있어요.
+
+**HANNA:** Das ist ein vernünftiger Weg. Ich erkläre Herrn Reuss zuerst, wofür ich das Gerät brauche, und frage ihn vor dem Einschalten noch einmal, ob er einverstanden ist.
+> 합리적인 방법이네요. 먼저 로이스 씨에게 이 기기가 왜 필요한지 설명하고, 켜기 전에 한 번 더 동의하시는지 묻겠습니다.
 
 **SCHWESTER:** Dann ist alles geregelt. Ich schreibe Ihnen noch Ihren Besucherausweis aus, den tragen Sie bitte sichtbar. Kommen Sie, ich bringe Sie in die Teeküche, Herr Reuss muss ohnehin gleich seine Tabletten nehmen.
 > 그럼 다 정리됐네요. 방문증도 써 드릴 테니 잘 보이게 달아 주세요. 오세요, 차 마시는 주방으로 안내할게요. 로이스 씨가 곧 약을 드셔야 하거든요.
@@ -135,6 +144,9 @@
 **SCHWESTER:** Ha, das merke ich mir. So, ich bringe jetzt die Tabletten hinüber, kommen Sie in fünf Minuten nach. Es ist die Tür am Ende des Flurs, Zimmer vierzehn, mit dem Schiffsbild neben dem Türrahmen.
 > 하하, 기억해 둘게요. 그럼 이제 약을 갖다 드릴 테니 오 분 뒤에 오세요. 복도 끝 문, 14호실이고 문틀 옆에 배 그림이 있어요.
 
+**HANNA:** Danke, Schwester Elena. Ich trinke den Tee aus, dann komme ich. Ich möchte Herrn Reuss nicht überfallen, sondern ihm Zeit geben, sich an den Gedanken zu gewöhnen.
+> 고맙습니다, 엘레나 수녀님. 차를 다 마시고 가겠습니다. 로이스 씨를 갑자기 덮치고 싶지 않고, 마음의 준비를 할 시간을 드리고 싶어요.
+
 ## Szene 4 — Zimmer vierzehn · 14호실, 첫 대화
 
 **REUSS:** Sie sind also die junge Frau aus Deutschland. Kommen Sie herein und setzen Sie sich, der Stuhl ist hart, aber er hält. Ich stehe nicht mehr auf, die Knie machen das nicht mehr mit.
@@ -151,6 +163,9 @@
 
 **REUSS:** Gern ist das falsche Wort. Ich habe dort gelebt, das ist etwas anderes. Aber ich mochte den Geruch von Kaffeesäcken im Lager, den vergesse ich nie. Möchten Sie einen Keks? Die Schwester glaubt, ich merke nicht, dass sie die Dose immer auffüllt.
 > 좋아했다는 건 틀린 말이에요. 나는 거기서 살았어요, 그건 다른 일이지. 하지만 창고의 커피 자루 냄새는 좋아했고 절대 잊지 못해요. 과자 드실래요? 간호사는 내가 통을 늘 채워 놓는 걸 모르는 줄 알아요.
+
+**HANNA:** Gern, danke, ich nehme einen. Den Geruch von Kaffee im Lager kann ich mir gut vorstellen, so etwas bleibt einem das ganze Leben lang in der Nase.
+> 네, 고맙습니다, 하나 먹을게요. 창고의 커피 냄새는 잘 상상이 돼요. 그런 건 평생 코에 남으니까요.
 
 **REUSS:** Vom Fenster aus sehe ich einen Streifen Meer, wenn die Pinien nicht davor stehen. Früher habe ich daran die Schiffe gezählt, heute zähle ich die Möwen. Sie sind zuverlässiger, sie kommen jeden Tag, auch bei Hafenwetter.
 > 창가에서는 소나무가 가리지 않으면 바다가 한 줄 보여요. 예전엔 그걸로 배를 셌고 지금은 갈매기를 세요. 갈매기가 더 믿음직해요, 항구 날씨에도 날마다 오니까.
@@ -228,6 +243,12 @@
 
 **REUSS:** Einmal hat mir einer die Hand gegeben und gesagt, ich sei ein tüchtiger Junge. Seine Hand war weich und kalt, und er roch nach Rasierwasser. Ich habe mich über das Lob gefreut und mich noch Jahre später dafür geschämt.
 > 한번은 한 남자가 내게 악수를 하며 부지런한 아이라고 말했어요. 손은 부드럽고 차가웠고, 면도 로션 냄새가 났어요. 칭찬이 기뻤고, 몇 해가 지난 뒤에는 그게 부끄러웠지요.
+
+**HANNA:** Das muss ein seltsamer Moment gewesen sein, Lob von einem Fremden, bei dem man schon ahnt, dass etwas nicht stimmt. Wie haben Sie sich danach gefühlt?
+> 이상한 순간이었겠네요. 뭔가 잘못됐다고 이미 어렴풋이 느끼는 낯선 사람에게서 칭찬을 들었으니까요. 그 뒤에 기분이 어떠셨어요?
+
+**REUSS:** Stolz und zugleich unwohl, so, wie man sich fühlt, wenn man eine Süßigkeit nimmt, die man nicht bezahlt hat. Damals hätte ich es nicht erklären können, heute kann ich es.
+> 자랑스러우면서 동시에 불편했습니다. 값을 치르지 않은 사탕을 집었을 때 같은 기분이요. 그때는 설명하지 못했지만 지금은 할 수 있습니다.
 
 **HANNA:** Wissen Sie noch, wie diese Männer bezahlt haben? Gab es Umschläge mit Geld, Überweisungen, Spenden, die der Hilfswerk-Kasse zugute kamen?
 > 그 남자들이 어떻게 지불했는지 기억하세요? 돈이 든 봉투나 송금, 구호 단체 금고에 들어간 기부 같은 게 있었나요?
@@ -316,6 +337,12 @@
 
 **REUSS:** Im Gestühl, dritte Bank links, unter dem Kniebrett. Dort habe ich ein Fach eingebaut, es sitzt hinter einer Leiste, die man nach oben schieben muss. Ein kleines Blechdöschen, das früher Pfefferminzbonbons enthielt.
 > 예배당 의자, 왼쪽 세 번째 줄 무릎받침 아래예요. 거기에 칸을 하나 만들었는데 몰딩 뒤에 있고, 위로 밀어야 열려요. 옛날에 박하사탕이 들어 있던 작은 양철통이에요.
+
+**HANNA:** Ich schreibe mir die Stelle genau auf: dritte Bank links, unter dem Kniebrett, hinter der Leiste, die man nach oben schiebt. Habe ich es so richtig verstanden?
+> 그 위치를 정확히 적어 두겠습니다. 왼쪽 세 번째 의자, 무릎 받침 아래, 위로 밀어 올리는 몰딩 뒤. 제대로 이해한 건가요?
+
+**REUSS:** Genau so. Man muss die Leiste ein wenig ruckeln, sonst hängt sie. Ich habe das Fach damals selbst eingebaut, und es ist erstaunlich, dass es nach so langer Zeit noch hält.
+> 바로 그렇습니다. 몰딩을 살짝 흔들어야지 안 그러면 걸려요. 그 칸은 제가 그때 직접 만들었는데, 그렇게 오래됐는데도 아직 버티고 있다니 신기합니다.
 
 **HANNA:** Und seit wann hat niemand mehr hineingeschaut? Gibt es jemanden, der von dem Fach weiß?
 > 그리고 마지막으로 누군가 들여다본 게 언제인가요? 그 칸에 대해 아는 사람이 있나요?

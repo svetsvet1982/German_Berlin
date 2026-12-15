@@ -57,6 +57,12 @@
 **YUSUF:** Das ist ja nicht einmal gelogen, du warst ja gestern bei ihr. Ich schicke dir über das verschlüsselte Postfach alles, was ich zu Falk und dem Trust finde, noch bevor du gelandet bist.
 > 완전한 거짓말도 아니네, 어제 어머니와 있었으니까. 네가 착륙하기 전에 암호화 사서함으로 팔크와 신탁에 대해 찾은 모든 걸 보낼게.
 
+**HANNA:** Trotzdem fühlt es sich nicht gut an, ihn zu umgehen. Er saß im Krankenhaus an meinem Bett.
+> 그래도 그를 피해 가는 건 기분이 좋지 않아. 병원에서 내 침대 곁에 앉아 있었는데.
+
+**YUSUF:** Ich weiß. Aber du hast gesagt, nur so lange, bis du etwas belegen kannst, und dafür decke ich dich gern.
+> 알아. 하지만 네가 뭔가를 입증할 수 있을 때까지만이라고 했잖아. 그동안은 기꺼이 너를 엄호할게.
+
 **HANNA:** Danke. Und denk dran, dass Aldous nur das erfährt, was sie für die Recherche braucht. Sie ist Historikerin und keine Mitarbeiterin des Dienstes.
 > 고마워. 그리고 알더스는 조사에 필요한 것만 알게 해야 해. 그분은 역사학자지 우리 기관 직원이 아니니까.
 
@@ -82,6 +88,12 @@
 
 **MITARBEITER:** Die meisten ausländischen Karten gehen, aber es kann teurer werden, wegen der Wechselgebühren. Für einen Tag lohnt sich eher eine Tageskarte für die Zonen eins bis sechs.
 > 대부분의 외국 카드는 되지만 환전 수수료 때문에 더 비쌀 수 있어요. 하루라면 1~6존 일일권이 더 나아요.
+
+**HANNA:** Kann ich mit der Tageskarte auch Busse benutzen, oder gilt sie nur für die U-Bahn?
+> 일일권으로 버스도 탈 수 있나요, 아니면 지하철에만 쓸 수 있나요?
+
+**MITARBEITER:** Ja, in den Zonen, die auf der Karte stehen, können Sie auch die Busse benutzen. Sie müssen nur beim Einsteigen nichts mehr vorzeigen.
+> 네, 카드에 적힌 구역 안에서는 버스도 이용하실 수 있어요. 탈 때 따로 보여 주실 필요도 없고요.
 
 **HANNA:** Dann nehme ich die. Muss ich am Automaten etwas Besonderes beachten?
 > 그럼 그걸로 할게요. 자동판매기에서 특별히 주의할 게 있나요?
@@ -124,6 +136,12 @@
 **ALDOUS:** Ludwig Hollweg, ja. Ein Jurist, der Vermögen jüdischer Familien in Hamburg erfasst und weitergeleitet hat, zunächst für den Staat, später zunehmend in private Kanäle. Das Wort «Treuhand» hat in meiner Familie einen sehr schlechten Klang.
 > 루트비히 홀베크, 맞아요. 함부르크에서 유대인 가정의 재산을 파악해 넘긴 법률가로, 처음엔 국가를 위해, 나중엔 점점 사적인 통로로 넘겼죠. «신탁(Treuhand)»이라는 말은 우리 가족에게 아주 나쁜 울림이 있어요.
 
+**HANNA:** Das muss eine große Last sein, so lange zu suchen.
+> 그렇게 오래 찾아다니는 건 큰 짐이었겠어요.
+
+**ALDOUS:** Inzwischen ist es eher eine Gewohnheit geworden. Man hört nicht auf, nur weil es lange dauert.
+> 이제는 오히려 습관이 됐어요. 오래 걸린다고 해서 그만두게 되진 않죠.
+
 **HANNA:** Dann verstehe ich, warum Sie bereit waren, mir zu helfen. Gleichzeitig möchte ich ausdrücklich sagen, dass ich Ihnen nichts abverlangen will, was Sie belastet.
 > 그럼 왜 도와주겠다고 하셨는지 이해돼요. 동시에 박사님을 힘들게 하는 일은 요구하지 않겠다고 분명히 말씀드리고 싶어요.
 
@@ -140,6 +158,12 @@
 
 **ALDOUS:** Richtig, ein Trust ist keine juristische Person. Er ist ein Rechtsverhältnis: Jemand, der Stifter, überträgt Vermögen auf einen Treuhänder, der es für bestimmte Begünstigte halten und verwalten soll.
 > 맞아요, 신탁은 법인이 아니에요. 설정자라고 하는 누군가가 수탁자에게 재산을 이전하고, 수탁자가 특정 수익자를 위해 보유하고 관리하는 법률관계죠.
+
+**HANNA:** Das heißt, auf dem Papier gehört das Vermögen dem Treuhänder, aber er darf es nicht für sich nutzen?
+> 그러니까 서류상으로는 재산이 수탁자의 것이지만, 자기 몫으로 쓸 수는 없다는 건가요?
+
+**ALDOUS:** So ist es. Er ist Eigentümer, aber nur im Dienst der Begünstigten. Das macht die Rückverfolgung für Außenstehende so mühsam.
+> 그렇습니다. 소유자이긴 하지만 수익자를 위해서만 그렇죠. 그래서 외부인이 거슬러 추적하기가 그렇게 번거로운 거예요.
 
 **HANNA:** Dann suchen wir nach dem Treuhänder. Gibt es einen Eintrag zu den Treuhändern in der Datenbank?
 > 그럼 수탁자를 찾아야겠네요. 데이터베이스에 수탁자 항목이 있나요?
@@ -208,6 +232,12 @@
 
 **ALDOUS:** Weißt du, Hanna, am schwierigsten war es immer, den Unterschied zwischen Schuld und Verantwortung zu erklären. Die Täter von damals sind tot, aber die Strukturen, die sie geschaffen haben, tragen ihre Namen manchmal bis heute.
 > 있잖아, 한나, 가장 어려웠던 건 늘 죄와 책임의 차이를 설명하는 거였어. 그때의 가해자들은 죽었지만 그들이 만든 구조는 가끔 오늘날까지 그들의 이름을 지니고 있거든.
+
+**HANNA:** Das verstehe ich. Man kann niemanden für Taten verurteilen, die er nicht begangen hat, aber man kann fragen, wovon man profitiert.
+> 이해해요. 하지 않은 행위로 누군가를 단죄할 순 없지만, 누가 거기서 이득을 얻는지는 물을 수 있죠.
+
+**ALDOUS:** Genau das ist der Punkt. Es geht nicht um Anklage, sondern darum, nicht wegzusehen.
+> 바로 그 점이에요. 고발이 아니라, 외면하지 않는 것이 중요하니까요.
 
 **HANNA:** Das sehe ich bei meiner Arbeit auch. Man sucht Einzelne, und am Ende stößt man auf Netzwerke, die keinen Chef mehr brauchen, weil jeder in ihnen seine Rolle kennt.
 > 내 일에서도 그렇게 보여. 개인을 찾다 보면 결국 우두머리가 필요 없는 네트워크에 부딪히지, 누구나 그 안에서 자기 역할을 아니까.
@@ -363,6 +393,12 @@
 
 **ALDOUS:** Das Dokument ist angekommen. Siebzehn Seiten, eingescannt, mit einem Stempel des Grundbuchamts. Ich lade es auf den Bildschirm, und wir lesen es gemeinsam.
 > 문서가 도착했어. 17쪽, 스캔본이고 등기소 도장이 찍혀 있어. 화면에 띄울 테니 같이 읽자.
+
+**HANNA:** Gut, dann notiere ich zuerst Uhrzeit und Bestellnummer, bevor wir etwas lesen.
+> 좋아요, 그럼 읽기 전에 먼저 시각과 주문 번호를 적어 둘게요.
+
+**ALDOUS:** Mach das. Die Bestellnummer steht oben rechts auf dem Deckblatt, und der Stempel ist gut zu erkennen.
+> 그렇게 해. 주문 번호는 표지 오른쪽 위에 있고, 도장도 선명하게 보여.
 
 **HANNA:** Danke. Yusuf ist über das verschlüsselte Telefon zugeschaltet und hört mit, ich hoffe, das ist in Ordnung für dich.
 > 고마워. 유수프가 암호화 전화로 연결돼서 듣고 있는데, 괜찮길 바라.
