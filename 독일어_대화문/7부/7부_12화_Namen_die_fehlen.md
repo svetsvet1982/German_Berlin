@@ -89,8 +89,8 @@
 **HANNA:** Dann sehen wir, ob wir sie heute füllen können, ohne zu raten. Das ist ein guter Grund, die Listen nebeneinanderzulegen.
 > 그럼 추측하지 않고 오늘 채울 수 있을지 보죠. 명단들을 나란히 놓아 볼 좋은 이유예요.
 
-**MIRIAM:** Ich weiß, dass eine Zeugin, die ein Mädchen nur Ilse nennt, kein Beweis ist. Aber wenn ich die Zeile leer lasse, ist es, als wäre sie ein zweites Mal verschwunden.
-> 어떤 증인이 한 소녀를 일제라고만 부르는 건 증거가 못 된다는 걸 알아. 하지만 그 줄을 비워 두면 그녀가 두 번 사라지는 것 같아.
+**MIRIAM:** Ich weiß, dass ein bloßer Vorname kein Beweis ist. Aber wenn ich die Zeile leer lasse, ist es, als wäre sie ein zweites Mal verschwunden.
+> 이름 하나만으로는 증거가 못 된다는 걸 알아. 하지만 그 줄을 비워 두면 그녀가 두 번 사라지는 것 같아.
 
 **HANNA:** Wir lassen sie nicht leer, wir füllen sie nur nicht mit Vermutungen. Bis wir etwas Belegbares haben, steht dort ihr Vorname, und das ist schon mehr als nichts.
 > 비워 두지 않을 거야, 다만 추측으로 채우지 않을 뿐이지. 증빙할 게 생길 때까지는 거기에 그녀의 이름만 적혀 있을 거고, 그건 이미 아무것도 없는 것보다 낫잖아.
@@ -421,8 +421,8 @@
 **HANNA:** Danke, nur einen Löffel. Du hast recht, ich vergesse beim Arbeiten das Essen, und meine Mutter würde jetzt mit dem Finger drohen.
 > 고마워요, 한 숟갈만요. 맞아요, 일하다 보면 먹는 걸 잊는데, 어머니라면 지금 손가락질하며 나무라셨을 거예요.
 
-**MIRIAM:** Dann sorge ich dafür, dass du morgen früh frühstückst, ob du willst oder nicht. Wer mit einem alten Mann sprechen soll, braucht vorher etwas im Magen.
-> 그럼 내일 아침에는 네가 원하든 말든 꼭 아침을 먹게 할 거야. 노인과 이야기해야 하는 사람은 먼저 속을 채워야 하니까.
+**MIRIAM:** Dann sorge ich dafür, dass du morgen früh frühstückst, ob du willst oder nicht. Wer so wenig isst wie du heute, hält keinen langen Tag durch.
+> 그럼 내일 아침에는 네가 원하든 말든 꼭 아침을 먹게 할 거야. 오늘 너만큼 안 먹는 사람은 긴 하루를 못 버티니까.
 
 **HANNA:** Abgemacht, aber ohne Pesto. Ich glaube, ich habe in dieser Stadt schon genug Basilikum gegessen.
 > 좋아, 하지만 페스토는 빼고. 이 도시에서 바질은 이미 충분히 먹은 것 같거든.

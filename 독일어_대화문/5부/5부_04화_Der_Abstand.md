@@ -121,8 +121,8 @@
 **HANNA:** Schade, Mohn mag ich eigentlich am liebsten. Kann man den Weg zum Postplatz auch zu Fuß gehen?
 > 아쉽네요, 사실 양귀비씨 빵을 제일 좋아하는데요. 포스트플라츠까지 걸어서도 갈 수 있나요?
 
-**BÄCKERIN:** Zu Fuß ist das ziemlich weit, mit der Bahn geht es deutlich schneller. Gerade morgens lohnt sich das Laufen nicht.
-> 걸어가기엔 꽤 멀고, 트램이 훨씬 빨라요. 특히 아침엔 걷는 게 별로 이득이 없어요.
+**BÄCKERIN:** Zu Fuß ist das ziemlich weit, mit der Bahn sind Sie deutlich schneller. Nehmen Sie lieber die Bahn.
+> 걸어가기엔 꽤 멀어요, 트램이 훨씬 빨라요. 트램을 타시는 게 좋아요.
 
 **HANNA:** Dann nehme ich zwei mit Sesam. Wie viel macht das zusammen mit dem Kaffee?
 > 그럼 참깨 빵 두 개 주세요. 커피까지 합치면 얼마예요?
@@ -177,11 +177,11 @@
 **YUSUF:** Dann übernehmen sie einander. Die Älteren überwachen aus der Distanz, und der Jüngere kommt nach vorn, sobald du an einer Kreuzung abbiegst. Das ist Standard.
 > 그럼 서로 교대하는 거네. 나이 든 쪽이 멀리서 감시하고, 젊은 쪽이 네가 교차로에서 방향을 틀 때 앞으로 나서는 거지. 표준적인 방식이야.
 
-**HANNA:** Das habe ich mir auch gedacht. Deshalb habe ich mir nicht nur die Jacken, sondern vor allem die Gesichter eingeprägt.
-> 나도 그렇게 생각했어. 그래서 재킷뿐 아니라 특히 얼굴을 외워 뒀어.
+**HANNA:** Das habe ich mir auch gedacht. Deshalb achte ich nicht auf die Jacken, sondern auf den Gang und die Haltung der beiden.
+> 나도 그렇게 생각했어. 그래서 재킷이 아니라 두 사람의 걸음걸이와 자세를 보고 있어.
 
-**YUSUF:** Gut so. Gesichter kann man nicht so schnell wechseln, Jacken und Mützen dagegen in wenigen Minuten.
-> 잘했어. 얼굴은 그렇게 빨리 바꿀 수 없지만, 재킷과 모자는 몇 분이면 바꾸니까.
+**YUSUF:** Gut so. Jacken und Mützen wechselt man in wenigen Minuten, den Gang dagegen nicht.
+> 잘했어. 재킷과 모자는 몇 분이면 바꾸지만 걸음걸이는 그렇게 못 바꾸니까.
 
 **HANNA:** Die Frau neben der Tür mit dem blauen Rucksack ist mir auch schon am Albertplatz aufgefallen. Einmal ist Zufall, zweimal ist Absicht, und wenn ich sie ein drittes Mal sehe, ist es sicher.
 > 문 옆에 파란 배낭을 멘 여자도 알베르트플라츠에서 이미 눈에 띄었어. 한 번은 우연, 두 번은 의도, 세 번째로 보면 확실해지지.
@@ -272,7 +272,7 @@
 > 그 시절 장교가 보안 업체에 있다니, 우연이라고 믿기 어렵네. 그 회사는 생긴 지 얼마나 됐어?
 
 **YUSUF:** Das prüfe ich noch im Handelsregister. Sobald ich ein Gründungsdatum habe, schicke ich es dir.
-> 그건 아직 상업 등기부에서 확인하는 중이야. 설립일을 알아내면 바로 보내 줄게.
+> 그건 아직 상업등기부에서 확인하는 중이야. 설립일을 알아내면 바로 보내 줄게.
 
 **HANNA:** Dann ist das ein Betrieb, der Altbekannte beschäftigt. Das passt zu dem, was wir in Berlin schon vermutet haben: Der Wahlkampf bekommt Sicherheitsleute von Menschen, die Beobachten gelernt haben.
 > 그럼 옛 인연들을 고용하는 업체라는 거네. 베를린에서 이미 짐작했던 것과 맞아. 선거운동은 감시하는 법을 배운 사람들에게서 보안 인력을 받고 있는 거지.
@@ -356,8 +356,8 @@
 **HANNA:** Das ist sicher nicht einfach, wenn man auf fremde Zahlen angewiesen ist. Prüfen Sie die Beträge wenigstens gegen die Belege?
 > 남이 만든 숫자에 의존해야 하면 쉽지 않겠어요. 적어도 금액을 영수증과 대조해 보시나요?
 
-**SABINE:** Wenn ich die Belege überhaupt bekomme. Aber bitte, lassen wir das Thema, ich habe schon zu viel gesagt.
-> 영수증이 오기라도 하면요. 하지만 이 얘기는 그만해요, 벌써 말이 너무 많았어요.
+**SABINE:** Wenn ich die Belege überhaupt bekomme. Meistens kommen sie erst Tage später, und manche gar nicht.
+> 영수증이 오기라도 하면요. 보통은 며칠 늦게 오고, 아예 안 오는 것도 있어요.
 
 **HANNA:** Dann müssen Sie ja nur noch abheften. Das ist doch auch schon eine Menge Arbeit.
 > 그럼 정리만 하시면 되겠네요. 그것도 이미 일이 많겠어요.

@@ -147,8 +147,8 @@
 **HANNA:** Und wenn ich später einen Termin an einem Stand vereinbaren möchte, wo geht das am besten?
 > 그리고 나중에 어느 부스와 약속을 잡고 싶으면 어디서 하는 게 가장 좋아요?
 
-**HOSTESS:** Am Informationspult in der Mitte der Halle. Die Kollegen dort rufen den Stand für Sie an, das spart Ihnen die Suche im Gedränge.
-> 홀 중앙의 안내 데스크에서요. 거기 직원들이 부스에 대신 전화해 주니까 북적이는 곳에서 찾아다니지 않아도 돼요.
+**HOSTESS:** Am Informationspult in der Mitte der Halle. Die Kollegen dort rufen den Stand für Sie an, das spart Ihnen die Suche im Gedränge. Nach zwölf Uhr bildet sich dort allerdings auch eine Schlange.
+> 홀 중앙의 안내 데스크에서요. 거기 직원들이 부스에 대신 전화해 주니까 북적이는 곳에서 찾아다니지 않아도 돼요. 다만 12시가 지나면 거기도 줄이 생겨요.
 
 **HANNA:** Dann gehe ich am besten gleich zum Mittagessen, wenn ich später nicht anstehen will?
 > 그럼 나중에 줄 서기 싫으면 일찍 점심부터 먹는 게 낫겠네요?
@@ -194,8 +194,8 @@
 **HANNA:** Und Ihr Insider, wollte er, dass Sie das schreiben, oder wollte er nur reden?
 > 그 내부자는 기사를 쓰라고 한 건가요, 아니면 그냥 말하고 싶었던 건가요?
 
-**NADINE:** Das frage ich mich auch. Ich prüfe jede Information zweimal, bevor ich sie drucke, besonders wenn sie mir zu gut in meine Geschichte passt.
-> 저도 그게 궁금해요. 저는 기사에 싣기 전에 모든 정보를 두 번 확인해요, 특히 제 이야기에 너무 잘 들어맞을 때는요.
+**NADINE:** Das frage ich mich auch. Ich prüfe jede Information zweimal, bevor ich sie drucke, besonders wenn sie so gut zu meiner Geschichte passt wie dieser Berater, den niemand kennt.
+> 저도 그게 궁금해요. 저는 기사에 싣기 전에 모든 정보를 두 번 확인해요, 특히 아무도 모르는 그 컨설턴트처럼 제 이야기에 너무 잘 들어맞을 때는요.
 
 **HANNA:** Den Typ gibt es überall. Aber sagen Sie, haben Sie schon einen Interviewtermin hier?
 > 그런 유형은 어디에나 있어요. 그런데 여기서 인터뷰 약속은 잡으셨어요?
@@ -408,8 +408,8 @@
 **HANNA:** Dann nehme ich das als Kompliment, auch wenn ich noch nicht weiß, wofür.
 > 그럼 무엇 때문인지는 아직 모르지만 칭찬으로 받아들일게요.
 
-**REHM:** Das wirst du morgen merken. Ein Kompliment ohne Begründung ist die beste Einladung, weiterzufragen.
-> 내일이면 알게 될 거야. 이유 없는 칭찬은 계속 물어보라는 가장 좋은 초대장이지.
+**REHM:** Das wirst du schon noch merken. Ein Kompliment ohne Begründung ist die beste Einladung, weiterzufragen.
+> 곧 알게 될 거야. 이유 없는 칭찬은 계속 물어보라는 가장 좋은 초대장이지.
 
 **HANNA:** Ich bin vor allem neugierig. In meinem Beruf sehe ich zu oft Verträge, die ordentlich aussehen und es nicht sind. Sie wirken auf mich wie jemand, der weiß, wie man es richtig macht.
 > 저는 무엇보다 호기심이 많아요. 제 직업에서는 겉보기엔 멀쩡한데 그렇지 않은 계약을 너무 자주 봐요. 당신은 제대로 하는 법을 아는 분으로 보여요.

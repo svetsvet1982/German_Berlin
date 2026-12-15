@@ -266,10 +266,10 @@
 > 당연합니다. 지난 5년 동안 협회, 사무실, 정당 조직에 들어간 기부와 지원을 정리한 것으로, 린덴호프 재단과 관련해 저희가 관찰해 온 내용입니다.
 
 **JUDITH:** Wie sind diese Angaben im Verfassungsschutz erhoben worden? Ich muss wissen, ob Quellen oder Maßnahmen dahinterstehen, die ich nicht verwenden darf.
-> 이 자료는 헌법보호청에서 어떻게 수집됐나요? 제가 쓸 수 없는 정보원이나 조치가 뒤에 있는지 알아야 해요.
+> 이 자료는 헌법보호청에서 어떻게 수집되었습니까? 제가 쓸 수 없는 정보원이나 조치가 뒤에 있는지 알아야 합니다.
 
 **PAUL:** Überwiegend sind es offene Quellen, also Rechenschaftsberichte und Registerauszüge. Was nicht öffentlich ist, kennzeichne ich Ihnen gleich auf der Liste.
-> 대부분은 공개 출처, 즉 결산 보고서와 등기부 발췌예요. 공개가 아닌 것은 바로 목록에 표시해 드리겠습니다.
+> 대부분은 공개 출처, 즉 결산 보고서와 등기부 발췌입니다. 공개가 아닌 것은 바로 목록에 표시해 드리겠습니다.
 
 **HANNA:** Ihr beobachtet die Stiftung also schon länger? Das hast du mir in Berlin nie erzählt.
 > 너희가 이미 오래전부터 재단을 관찰하고 있었다고? 베를린에서는 그런 말 한 번도 안 했잖아.
@@ -342,7 +342,7 @@
 > 맞아, 바로 그 사람이야. 기부자 목록에 한 줄로만 이름이 있고, 금액은 없으며 제3자를 통해 낸다는 메모만 있어.
 
 **YUSUF:** Weißt du, wer der Dritte ist, über den er zahlt?
-> 그가 돈을 내는 경유자가 누군지 알아?
+> 그가 거쳐서 돈을 낸다는 그 제3자가 누군지 알아?
 
 **PAUL:** Leider nicht. Der Vermerk nennt nur, dass es einen Dritten gibt, aber keinen Namen. Genau deshalb habe ich es euch gezeigt.
 > 아쉽게도 몰라. 비고에는 제3자가 있다는 것만 나오고 이름은 없어. 그래서 너희에게 보여 준 거야.

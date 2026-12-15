@@ -90,8 +90,8 @@
 **REHM:** Neu gesetzt heißt gar nichts, nur dass der Junge ein Layout gerade gerückt hat. Du siehst Gespenster, wo nur Tabellen stehen.
 > 새로 조판했다는 건 아무 의미도 없어, 그 애가 레이아웃을 바로잡았을 뿐이야. 표만 있는 곳에서 유령을 보는군.
 
-**HANNA:** Dann zeigt sich das leicht. Ich vergleiche beide Fassungen später Seite für Seite, das dauert nicht lange.
-> 그럼 쉽게 드러나겠네요. 나중에 두 버전을 쪽마다 비교할게요, 오래 걸리지 않아요.
+**HANNA:** Dann zeigt sich das leicht. Ich vergleiche beide Fassungen später Seite für Seite und halte das Ergebnis im Prüfvermerk fest, das dauert nicht lange.
+> 그럼 쉽게 드러나겠네요. 나중에 두 버전을 쪽마다 비교해서 결과를 검토 메모에 적을게요, 오래 걸리지 않아요.
 
 **REHM:** Schreib, was du willst. Ich sage nur: Je länger die Prüfvermerke sind, desto kürzer wird später die Reue.
 > 쓰고 싶은 대로 써. 난 이 말만 하지. 검토 메모가 길수록 나중의 후회는 짧아진단다.
@@ -229,8 +229,8 @@
 **HANNA:** Wie reagieren die Vorgesetzten, wenn jemand trotzdem Nein sagt?
 > 그래도 누가 거절하면 상사들은 어떻게 반응하나요?
 
-**FAISAL:** Meistens mit Schweigen, und das Schweigen ist in unserem Haus eine deutliche Antwort. Bestraft wird der Betreffende nicht, er wird bei der nächsten Aufgabe einfach nicht mehr gefragt.
-> 대개 침묵으로요, 그리고 우리 기관에서 침묵은 분명한 대답입니다. 해당 직원이 처벌받지는 않아요, 다음 업무에서 그냥 더는 찾지 않을 뿐입니다.
+**FAISAL:** Meistens mit Schweigen, und das Schweigen ist in unserem Haus eine deutliche Antwort. Offiziell wird der Betreffende nicht bestraft, er wird bei der nächsten Aufgabe einfach nicht mehr gefragt, und die Beförderung bleibt dann eben aus.
+> 대개 침묵으로요, 그리고 우리 기관에서 침묵은 분명한 대답입니다. 공식적으로 처벌받지는 않지만, 다음 업무에서 그냥 더는 찾지 않고 승진도 그렇게 멀어집니다.
 
 **HANNA:** Sie sagen das, ohne den Betreffenden zu verurteilen. Das überrascht mich ein wenig.
 > 그 당사자를 비난하지 않고 말씀하시네요. 조금 놀랍습니다.
@@ -307,7 +307,7 @@
 > 사프란이 진짜인지 어떻게 알 수 있어요? 속고 싶지 않아서요.
 
 **LAYLA:** Legen Sie zu Hause einen Faden in warmes Wasser. Echter Safran färbt es langsam gelb, gefälschter sofort rot. Bei diesen dunklen Fäden würde ich mir aber keine Sorgen machen.
-> 집에 가서 실 한 가닥을 따뜻한 물에 넣어 보세요. 진짜 사프란은 천천히 노랗게 물들이고 가짜는 바로 빨갛게 물들여요. 하지만 이 짙은 색 실이라면 걱정하지 않으셔도 돼요.
+> 집에 가서 실 한 가닥을 따뜻한 물에 넣어 보세요. 진짜 사프란은 물을 천천히 노랗게 물들이고, 가짜는 바로 빨갛게 물들여요. 하지만 이 짙은 색 실이라면 걱정하지 않으셔도 돼요.
 
 **HANNA:** Dann nehme ich ein Gramm von den dunklen Fäden. Layla, was sagt man hier, wenn man sich bedankt und gleichzeitig höflich ablehnt, noch mehr zu kaufen?
 > 그럼 어두운 쪽 암술로 1그램 살게요. 레일라, 고마움을 전하면서 더 사는 건 정중히 거절할 때 여기서는 뭐라고 하나요?

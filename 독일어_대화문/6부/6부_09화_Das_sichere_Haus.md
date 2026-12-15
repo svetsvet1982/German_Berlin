@@ -44,7 +44,7 @@
 > 어제 문과 문틀 사이에 머리카락을 끼워 놨는데 오늘 아침엔 없었어요. 그리고 캐리어도 제가 떠날 때처럼 닫혀 있지 않았고, 지퍼가 반대쪽에 있었어요.
 
 **LUKAS:** Das Haar war eine gute Idee. Haben Sie die Tür und den Koffer dokumentiert, bevor Sie etwas berührt haben?
-> 그 머리카락은 좋은 생각이었어요. 뭔가 만지기 전에 문과 가방을 기록해 두셨나요?
+> 그 머리카락은 좋은 생각이었어요. 뭔가 만지기 전에 문과 캐리어를 기록해 두셨나요?
 
 **HANNA:** Ja, ich habe beides fotografiert, mit Datum und Uhrzeit im Bild. Die Fotos liegen auf meinem sauberen Gerät.
 > 네, 둘 다 날짜와 시간이 보이게 사진을 찍었어요. 사진은 제 깨끗한 기기에 있어요.
@@ -134,8 +134,8 @@
 **HANNA:** Und wenn ein Nachbar fragt, wer ich bin und was ich hier mache?
 > 그리고 이웃이 제가 누구고 여기서 뭘 하는지 물으면요?
 
-**LUKAS:** Dann sind Sie eine Beraterin auf Durchreise, die für die Handelsfirma Unterlagen prüft. Mehr sagen Sie nicht, und Sie fragen freundlich zurück, damit das Gespräch nicht bei Ihnen bleibt.
-> 그럼 무역 회사의 서류를 검토하러 잠시 들른 컨설턴트라고 하세요. 그 이상은 말하지 말고, 대화가 당신에게 머물지 않도록 친절하게 되물으세요.
+**LUKAS:** Dann sind Sie eine Beraterin, die für die Handelsfirma vorübergehend Unterlagen prüft. Mehr sagen Sie nicht, und Sie fragen freundlich zurück, damit das Gespräch nicht bei Ihnen bleibt.
+> 그럼 무역 회사의 서류를 한시적으로 검토하는 컨설턴트라고 하세요. 그 이상은 말하지 말고, 대화가 당신에게 머물지 않도록 친절하게 되물으세요.
 
 **HANNA:** Gut. Was sind die wichtigsten Regeln für die Nutzung?
 > 좋아요. 이용 시 가장 중요한 규칙은 무엇인가요?
@@ -250,7 +250,7 @@
 > 나 혼자 착각하는 건가 싶어서 걱정했어. 결국 모든 게 아주 빨리 진행됐네.
 
 **KONRAD:** Wer ein Haar an die Tür legt, bildet sich nichts ein. Misstrauen ist in deinem Beruf kein Fehler, solange du es an Tatsachen prüfst.
-> 문에 머리카락을 붙여 놓는 사람은 착각하는 게 아니야. 네 직업에서 불신은 결함이 아니야, 사실로 검증하는 한.
+> 문에 머리카락을 끼워 놓는 사람은 착각하는 게 아니야. 네 직업에서 불신은 결함이 아니야, 사실로 검증하는 한.
 
 **HANNA:** Danke. Ich muss dir einiges berichten, das über die Sicherheitslage hinausgeht. Yusuf und ich haben die Angebotsmappe verglichen, die Rehm dem Amt vorlegt, und Anlage 7 wurde nachträglich ausgetauscht.
 > 고마워요. 안전 문제를 넘어서는 보고를 해야 해요. 유수프와 제가 렘이 조달청에 제출하는 입찰 자료철을 비교했는데, Anlage 7이 나중에 교체됐어요.

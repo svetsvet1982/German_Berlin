@@ -223,7 +223,7 @@
 > 토요일까지 방해받지 않도록 제가 책임질게요. 그건 이 약속에서 제 몫이고, 저는 지킬 거예요.
 
 **GUTMANN:** Das glaube ich Ihnen, Kind. Wer so sorgfältig auf einen Vorhang achtet, achtet auch auf die Menschen dahinter.
-> 믿어요, 얘야. 커튼 하나에도 그렇게 신경 쓰는 사람은 그 뒤에 있는 사람들도 살피지.
+> 믿는단다, 얘야. 커튼 하나에도 그렇게 신경 쓰는 사람은 그 뒤에 있는 사람들도 살피는 법이지.
 
 **HANNA:** Danke, Frau Gutmann. Und wenn Ihnen nachts etwas fehlt, rufen Sie einfach, ich schlafe direkt neben der Haustür und höre alles.
 > 고마워요, 구트만 부인. 밤에 필요한 게 있으시면 그냥 부르세요, 저는 현관문 바로 옆에서 자니까 다 들려요.

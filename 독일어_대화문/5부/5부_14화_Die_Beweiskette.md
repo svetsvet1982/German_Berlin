@@ -49,8 +49,8 @@
 **HANNA:** Danke. Wenn du bei einem Schritt Zweifel hast, sag es bitte sofort, dann halten wir an, bevor wir weitermachen.
 > 고마워. 어느 단계에서든 의심이 들면 바로 말해 줘, 계속하기 전에 멈출게.
 
-**JUDITH:** Das mache ich. Ich lege lieber eine Pause ein, als später eine Lücke erklären zu müssen.
-> 그럴게요. 나중에 빈틈을 설명해야 하느니 차라리 지금 쉬는 편이 나아요.
+**JUDITH:** Das mache ich. Und wenn mir bei einer Siegelnummer etwas nicht stimmig vorkommt, sage ich es, bevor wir das Stück weitergeben.
+> 그럴게요. 봉인 번호에서 이상한 점이 보이면 그 물건을 넘기기 전에 말할게요.
 
 **INES:** Eine praktische Frage noch: Wer führt das Protokoll als Hauptverantwortlicher? Es sollte eine Person sein, die jeden Beweis selbst gesehen hat.
 > 실무적인 질문 하나 더요. 누가 주 책임자로 기록을 맡나요? 모든 증거를 직접 본 사람이어야 해요.
@@ -123,7 +123,7 @@
 > 그럼 나중에 원본을 직접 보고 싶어요. 거기 적힌 사건 번호와 날짜가 은행 기록과 일치하나요?
 
 **HANNA:** Ja, das habe ich vorhin schon verglichen, beide Angaben stimmen überein.
-> 네, 좀 전에 이미 대조했는데 두 정보가 일치해요.
+> 응, 좀 전에 이미 대조해 봤는데 두 정보가 일치해.
 
 **YUSUF:** Hallo zusammen, ich bin per Video zugeschaltet. Ich habe die Dateien aus der Bank hier und kann euch die Prüfsummen vorlesen. Sie stimmen mit den Werten überein, die beim Eingang notiert wurden.
 > 안녕하세요, 화상으로 접속했어요. 은행에서 온 파일이 여기 있고 해시값을 읽어 드릴 수 있어요. 수신 시 기록된 값과 일치합니다.
@@ -188,7 +188,7 @@
 > 네, 감정인의 서명과 직인이 있고, 본인이 직접 채취한 비교 시료도 있어요. 감정서에는 측정 방법과 오차율도 적혀 있어서 법정에서 논거를 강화해 줄 거예요.
 
 **HANNA:** Gibt es eine Kopie des Gutachtens, die wir zum Arbeiten nutzen können, damit das Original nicht ständig angefasst wird?
-> 감정서 사본이 있어서 우리가 작업용으로 쓸 수 있을까요? 원본을 계속 만지지 않도록요.
+> 작업용으로 쓸 수 있는 감정서 사본이 있어? 원본을 계속 만지지 않도록.
 
 **INES:** Ja, ich fertige eine beglaubigte Kopie an. Das Original bleibt im Umschlag, versiegelt und mit der Zugriffsliste.
 > 네, 인증 사본을 만들게요. 원본은 봉투에 봉인된 채 열람 목록과 함께 그대로 둬요.

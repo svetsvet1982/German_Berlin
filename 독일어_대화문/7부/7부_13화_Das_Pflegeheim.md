@@ -50,11 +50,11 @@
 **MARCHETTI:** Verstanden. Ich habe Handschuhe, Beweisbeutel und eine Kamera im Rucksack, das volle Besteck. Und wenn es nur um ein Stück Kuchen geht, esse ich ihn auf.
 > 알겠어. 장갑이랑 증거 봉투, 카메라가 배낭에 다 있어, 풀세트야. 그리고 그냥 케이크 한 조각 얘기라면 내가 먹어 치울게.
 
-**HANNA:** Ich hoffe, du musst sie nicht brauchen. Wenn Herr Reuss uns etwas zeigt, dann auf seine Art und in seinem Tempo, nicht auf unsere.
+**HANNA:** Ich hoffe, du brauchst sie nicht. Wenn Herr Reuss uns etwas zeigt, dann auf seine Art und in seinem Tempo, nicht auf unsere.
 > 쓸 일이 없었으면 좋겠어. 로이스 씨가 뭔가를 보여 준다면, 우리 방식이 아니라 그분의 방식과 속도로 보여 주실 거야.
 
-**MARCHETTI:** Das habe ich verstanden. Ich halte mich zurück und schreibe nur mit, wann du hineingegangen bist und wann du wieder herauskommst.
-> 알겠어. 나는 물러나 있고, 네가 언제 들어갔고 언제 나왔는지만 기록할게.
+**MARCHETTI:** Einverstanden. Ich halte mich zurück und schreibe nur mit, wann du hineingegangen bist und wann du wieder herauskommst.
+> 좋아. 나는 물러나 있고, 네가 언제 들어갔고 언제 나왔는지만 기록할게.
 
 **HANNA:** Du bist wirklich ein Segen für die Ermittlung. Also gut, auf geht's.
 > 너 정말 수사에 축복이다. 좋아, 가자.
@@ -341,8 +341,8 @@
 **HANNA:** Ich schreibe mir die Stelle genau auf: dritte Bank links, unter dem Kniebrett, hinter der Leiste, die man nach oben schiebt. Habe ich es so richtig verstanden?
 > 그 위치를 정확히 적어 두겠습니다. 왼쪽 세 번째 의자, 무릎 받침 아래, 위로 밀어 올리는 몰딩 뒤. 제대로 이해한 건가요?
 
-**REUSS:** Genau so. Man muss die Leiste ein wenig ruckeln, sonst hängt sie. Ich habe das Fach damals selbst eingebaut, und es ist erstaunlich, dass es nach so langer Zeit noch hält.
-> 바로 그렇습니다. 몰딩을 살짝 흔들어야지 안 그러면 걸려요. 그 칸은 제가 그때 직접 만들었는데, 그렇게 오래됐는데도 아직 버티고 있다니 신기합니다.
+**REUSS:** Genau so. Man muss die Leiste ein wenig ruckeln, sonst hängt sie. Es ist erstaunlich, dass die Leiste nach so langer Zeit nicht längst verzogen ist.
+> 바로 그렇습니다. 몰딩을 살짝 흔들어야지 안 그러면 걸려요. 그렇게 오래됐는데도 몰딩이 아직 뒤틀리지 않았다니 신기합니다.
 
 **HANNA:** Und seit wann hat niemand mehr hineingeschaut? Gibt es jemanden, der von dem Fach weiß?
 > 그리고 마지막으로 누군가 들여다본 게 언제인가요? 그 칸에 대해 아는 사람이 있나요?

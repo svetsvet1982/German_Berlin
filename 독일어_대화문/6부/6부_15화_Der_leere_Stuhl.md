@@ -51,7 +51,7 @@
 > 안심은 되지만 그 고요함이 믿기지 않아. 드레스덴에서 온 남자는 어딘가 밖에 있어. 입구에 있는 우리 사람들에게 알렸고, 법원 경비관들에게 배낭이나 서류 가방을 든 방문자를 특히 주의해 달라고 부탁했어.
 
 **HANNA:** Wo genau stehen unsere Leute am Eingang? Ich möchte wissen, wer Emil als Erstes in die Hand bekommt.
-> 입구에 우리 사람들이 정확히 어디 서 있어? 에밀을 제일 먼저 맡는 사람이 누군지 알고 싶어.
+> 입구에 우리 사람들이 정확히 어디 서 있어? Emil을 제일 먼저 맡는 사람이 누군지 알고 싶어.
 
 **PAUL:** Zwei am Haupteingang und einer bei der Taschenkontrolle. Sie begleiten ihn bis zum Flur und bleiben dann in seiner Nähe.
 > 정문에 둘, 소지품 검사대에 한 명. 복도까지 동행하고 그 뒤에도 가까이에 머물 거야.
@@ -89,7 +89,7 @@
 > 어젯밤 호텔에서 한 시간 만났어. 변호사는 그의 자체 기장 내용에 관한 질문에서는 조심하라고 조언했고, 변호인들은 정확히 거기를 파고들 거야. 그도 알고 있어.
 
 **HANNA:** Und hat er die Ratschläge angenommen? In Ankara wirkte er eher, als wolle er alles allein entscheiden.
-> 그래서 조언을 받아들였어요? 앙카라에서는 모든 걸 혼자 결정하려는 사람처럼 보였는데요.
+> 그래서 조언을 받아들였어? 앙카라에서는 모든 걸 혼자 결정하려는 사람처럼 보였는데.
 
 **JUDITH:** Er hat zugehört und genickt, aber ob er sich daran hält, sieht man erst im Saal. Zeugen entscheiden sich oft erst im letzten Moment.
 > 귀 기울여 듣고 고개를 끄덕였지만, 지키는지는 법정에서야 알 수 있어. 증인은 마지막 순간에 마음을 정하는 경우가 많거든.
@@ -136,7 +136,7 @@
 > 위협은 느끼지 않습니다. 감시받는 느낌이 들지만 그건 익숙합니다, 수십 년간 일상의 일부였으니까요. 이상한 건 오늘 같은 날만큼은 전혀 익숙해지지 않는다는 점이에요.
 
 **HANNA:** Beobachtet von wem, Herr Wolter? Von den Beamten oder von jemand anderem?
-> 누구에게 감시당한다는 말씀이죠, 볼터 씨? 경찰관들인가요, 아니면 다른 사람인가요?
+> 누구에게 감시당한다는 말씀이죠, Wolter 씨? 경찰관들인가요, 아니면 다른 사람인가요?
 
 **EMIL:** Von den Beamten gewiss, das ist ihr Auftrag. Alles andere ist ein Gefühl, und mit Gefühlen kann ein Buchhalter vor Gericht nichts anfangen.
 > 경찰관들에게는 분명히요, 그게 그들의 임무니까요. 나머지는 느낌일 뿐이고, 회계원이 법정에서 느낌으로 할 수 있는 건 없습니다.
@@ -386,7 +386,7 @@
 > 열람실 단말기에서 네트워크 없이만 작업해. 몸조심해, Hanna. 이건 우리가 생각한 것보다 커 보여.
 
 **HANNA:** Danke, Ines. Wenn du etwas findest, nenn mir am Telefon nur die Seitenzahl und die Spalte, keine Namen.
-> 고마워, 이네스. 뭔가 찾으면 전화로는 쪽수와 열만 말해 줘, 이름은 말고.
+> 고마워, Ines. 뭔가 찾으면 전화로는 쪽수와 열만 말해 줘, 이름은 말고.
 
 **INES:** Verstanden, Seite und Spalte, mehr nicht. Ich rufe dich zurück, sobald ich die ganze Reihe durchgesehen habe.
 > 알겠어, 쪽과 열만, 그 이상은 없이. 전체 열을 다 살펴보고 나면 다시 전화할게.

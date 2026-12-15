@@ -74,8 +74,8 @@
 **HANNA:** Und was bedeutet das praktisch für mich? Darf ich in dieser Zeit Besuch empfangen oder Briefe schreiben?
 > 그러면 실제로 제게는 무슨 뜻인가요? 그동안 면회를 받거나 편지를 써도 되나요?
 
-**PETRAUSKAITE:** Briefe ja, aber sie werden gelesen, bevor sie hinausgehen. Besuche brauchen eine Genehmigung der Staatsanwaltschaft, und die wird in der ersten Zeit selten erteilt.
-> 편지는 가능하지만 나가기 전에 읽힙니다. 면회는 검찰의 허가가 필요한데, 초기에는 허가가 드물게 나옵니다.
+**PETRAUSKAITE:** Briefe ja, aber sie werden gelesen, bevor sie hinausgehen. Besuche brauchen eine Genehmigung der Staatsanwaltschaft, und die wird in der ersten Zeit selten erteilt. Aktenkundig ist bisher nur, was Frau Reuter vom Konsulat weitergegeben hat: dass Berlin Sie nicht kennt.
+> 편지는 가능하지만 나가기 전에 읽힙니다. 면회는 검찰의 허가가 필요한데, 초기에는 허가가 드물게 나옵니다. 지금까지 기록에 올라 있는 건 영사관의 Reuter 씨가 전한 말, 곧 베를린이 당신을 모른다는 것뿐입니다.
 
 **HANNA:** Dann ist der Satz von Frau Reuter schon Teil der Akte, ohne dass jemand ihn überprüft hat. Das ist beinahe elegant.
 > 그럼 Reuter 씨의 말이 아무도 확인하지 않은 채 벌써 기록에 들어갔다는 거군요. 거의 우아하다고 할 만합니다.
@@ -183,8 +183,8 @@
 **PETRAUSKAITE:** Ich möchte anmerken, dass Bedenkzeit kein Zeichen von Unwahrheit ist, sondern ein Recht, das die Prozessordnung ausdrücklich vorsieht.
 > 숙고 시간은 거짓의 징표가 아니라 소송 규정이 명시적으로 정한 권리임을 짚어 두고 싶습니다.
 
-**KOWAL:** Das bestreite ich nicht, Frau Kollegin. Ich beschreibe nur, was mir in dieser Arbeit seit Jahren auffällt.
-> 그건 부정하지 않습니다, 동료 변호사님. 저는 이 일을 하면서 여러 해 동안 눈에 띈 점을 말할 뿐입니다.
+**KOWAL:** Das bestreite ich nicht, Frau Verteidigerin. Ich beschreibe nur, was mir in dieser Arbeit seit Jahren auffällt.
+> 그건 부정하지 않습니다, 변호인님. 저는 이 일을 하면서 여러 해 동안 눈에 띈 점을 말할 뿐입니다.
 
 **HANNA:** Ich verberge etwas, Herr Staatsanwalt, nämlich das, was ich verbergen muss, und ich tue es offen. Das ist der Unterschied zu dem, was Sie vermuten.
 > 저는 숨기는 게 있습니다, 검사님. 숨겨야 하는 것을 숨기고, 그것을 공개적으로 합니다. 그것이 당신의 추측과 다른 점입니다.
@@ -297,8 +297,8 @@
 **KOWAL:** In welchem Café war das genau, und wie lange sind Sie dort geblieben?
 > 정확히 어느 카페였고 거기에 얼마나 계셨습니까?
 
-**HANNA:** Es lag in der Altstadt, und ich bin ungefähr eine Stunde geblieben. Den genauen Namen müsste ich nachsehen, denn ich war zum ersten Mal dort.
-> 구시가지에 있었고 한 시간쯤 머물렀습니다. 정확한 이름은 찾아봐야 해요, 거기는 처음이었으니까요.
+**HANNA:** Ich bin ungefähr eine Stunde geblieben. Den genauen Namen müsste ich nachsehen, denn ich war zum ersten Mal dort.
+> 한 시간쯤 머물렀습니다. 정확한 이름은 찾아봐야 해요, 거기는 처음이었으니까요.
 
 **KOWAL:** Für wen war der zweite Kaffee?
 > 두 번째 커피는 누구를 위한 것이었습니까?

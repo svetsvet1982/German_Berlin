@@ -96,7 +96,7 @@
 > 서면으로 정리했고 본인 동의도 받았어요. 언제든 영상을 철회할 수 있고, 중심에는 정치 현안이 아니라 그녀가 겪은 일이 있어요.
 
 **HANNA:** Das beruhigt mich. Und wer ist bei den Dreharbeiten dabei, damit sie nicht allein vor der Kamera sitzt?
-> 안심이 되네요. 그리고 촬영할 때 누가 곁에 있어서 그녀가 카메라 앞에 혼자 앉지 않게 되나요?
+> 안심이 되네요. 그리고 촬영 때는 누가 함께 있나요? 그녀가 카메라 앞에 혼자 앉지 않도록요.
 
 **SOMMER:** Ich bleibe die ganze Zeit neben ihr, und sie kann jederzeit eine Pause verlangen. Das haben wir so mit ihr abgesprochen.
 > 제가 내내 곁에 있고, 그녀는 언제든 쉬자고 할 수 있어요. 그렇게 본인과 합의했어요.

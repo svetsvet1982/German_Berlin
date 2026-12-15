@@ -206,8 +206,8 @@
 **DR. WENDT:** Sehr gern, danke. Genau dafür sind sie gut. Ich lege das Papier mit Aufheller daneben. Beide leuchten gleich blau, aber das Premiumpapier hat ein anderes Spektrum. Die Quittungen gehören zu der günstigeren Sorte, achtzig Gramm.
 > 기꺼이요, 고마워요. 바로 그 용도예요. 증백제 있는 용지를 옆에 놓을게요. 둘 다 같은 푸른빛이지만 프리미엄 용지는 스펙트럼이 달라요. 영수증은 더 저렴한 80그램 종류에 속해요.
 
-**HANNA:** Dann ist das Papier allein also noch kein Beweis, denn diese Sorte kann man ja überall kaufen, nicht wahr?
-> 그럼 용지만으로는 아직 증거가 아니네요, 이런 종류는 어디서나 살 수 있으니까요, 맞죠?
+**HANNA:** Dann ist das Papier allein noch kein Beweis, denn diese Sorte kann man überall kaufen, oder?
+> 그럼 용지만으로는 아직 증거가 아니네요, 이런 종류는 어디서나 살 수 있으니까요, 그렇죠?
 
 **DR. WENDT:** Genau, deshalb zähle ich das nur als Begleitumstand. Aussagekräftig wird erst die Summe aller Befunde.
 > 맞아요, 그래서 이건 부수적 정황으로만 칩니다. 모든 소견의 총합이 되어야 비로소 의미가 생겨요.

@@ -117,10 +117,10 @@
 > 맞아, 18,400이고 "고향 잃은 이들을 위한 기부, 구호회 서한에 따름"이라는 메모가 있어. 2분기도 같은 금액이고 3분기도 마찬가지야.
 
 **HANNA:** Wird der Vermerk jedes Mal genauso geschrieben, oder ändert sich der Wortlaut ein wenig?
-> 그 메모는 매번 똑같이 쓰여 있나요, 아니면 문구가 조금씩 달라지나요?
+> 그 메모는 매번 똑같이 쓰여 있어, 아니면 문구가 조금씩 달라져?
 
 **TOMAS:** Immer derselbe Wortlaut, Wort für Wort. Als hätte jemand eine Vorlage benutzt und nur die Quartalszahl ausgetauscht.
-> 언제나 똑같은 문구예요, 한 글자도 다르지 않게요. 마치 누군가 양식을 두고 분기 숫자만 바꿔 넣은 것 같아요.
+> 언제나 똑같은 문구야, 한 글자도 다르지 않게. 마치 누군가 양식을 두고 분기 숫자만 바꿔 넣은 것 같아.
 
 **HANNA:** Dieselbe Summe, jedes Quartal, über Jahre. Das notiere ich mir als Erstes.
 > 같은 금액이 분기마다 몇 해째 이어지네. 그걸 제일 먼저 메모해 둘게.
