@@ -1,7 +1,7 @@
 # 10부 15화 — Die Aussage (진술)
 
 - 시즌: 10부 «Rote Linie» · 15/15화 (시즌 피날레)
-- 무대: 리가 외무부(진술실·위기실) → 비아 발티카 도로 → 수바우키 경보 지구(국경 센서 설비) → 리가 인근 유르말라 해변 식당 · D-1 금요일 ~ D-0 토요일
+- 무대: 리가 외무부(진술실·위기실) → 헬기·차량 이동 → 수바우키 경보 지구(국경 센서 설비) → 리가 인근 유르말라 해변 식당 · D-1 금요일 ~ D-0 토요일
 - 난이도: A2–C1 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 증인 보호(Zeugenschutz) — 진술의 증거화, 위험도 평가, 신원·주소 보호 조치
 - 일상 대화 장면: Szene 9 (유르말라 해변 식당에서 주문과 식사)
@@ -43,6 +43,12 @@
 **HANNA:** Ein halbes Brötchen, das Yusuf mit sieben Punkten bewertet hat. Mach dir keine Sorgen, ich halte durch.
 > 유수프가 7점을 준 빵 반 개. 걱정하지 마, 버틸 수 있어.
 
+**KESSLER:** Guten Morgen, Frau Becker. Ich habe um halb sieben im Krankenhaus angerufen. Gerhard hat gut geschlafen, die Schwester sagt, die Werte seien stabil. Er lässt mir ausrichten, dass ich gefälligst pünktlich anfangen soll.
+> 좋은 아침입니다, 베커 씨. 6시 반에 병원에 전화했어요. 게르하르트는 잘 잤고 수치도 안정적이라고 간호사가 말하더군요. 그가 나더러 제발 정시에 시작하라고 전하랍니다.
+
+**HANNA:** Dann tun wir ihm den Gefallen. Frau Maier ist bereit, und ich warte hier im Flur. Ich wünsche Ihnen einen klaren Kopf, Herr Kessler, und ich frage Sie nichts mehr, bis alles vorbei ist.
+> 그럼 그분 뜻대로 하죠. 마이어 검사님이 준비됐고 저는 여기 복도에서 기다릴게요. 맑은 정신이길 바랍니다, 케슬러 씨. 모두 끝날 때까지 더는 아무것도 묻지 않겠습니다.
+
 ## Szene 2 — Außenministerium Riga, Aussageraum · D-1 · 8시 20분
 
 **JUDITH:** Guten Morgen, Herr Kessler. Bevor wir beginnen, möchte ich die Aufzeichnung einschalten. Ich beginne mit den Formalitäten. Heute ist Freitag, der Zeitpunkt ist 8 Uhr 21, Ort ist das Außenministerium der Republik Lettland in Riga. Ich bin Judith Maier, Staatsanwältin bei der Bundesanwaltschaft.
@@ -68,6 +74,12 @@
 
 **KESSLER:** Ich war Offizier der Hauptabteilung, zuständig für die Verbindung zu sowjetischen Einheiten im Raum Königsberg. Ich übersetzte Lagemeldungen, ich leitete Warnungen nach Berlin weiter oder ich leitete sie nicht weiter. Nach neunzig habe ich mir Arbeit gesucht wie viele von uns, im Sicherheitsgewerbe, und lernte dort Männer kennen, die sich «die Kameraden» nannten.
 > 저는 쾨니히스베르크 지역 소련 부대와의 연락을 맡은 주요부서 장교였습니다. 상황 보고를 번역했고 경고를 베를린에 전달하기도 했고 하지 않기도 했습니다. 90년 이후에는 많은 동료처럼 경비업에서 일자리를 찾았고 거기서 스스로를 "동지들"이라고 부르는 사람들을 알게 됐죠.
+
+**JUDITH:** Was war der Zweck dieser Gruppe, zumindest nach ihrer eigenen Darstellung?
+> 그 모임의 목적은 무엇이었습니까? 적어도 스스로의 설명에 따르면요.
+
+**KESSLER:** Anfangs Kontaktpflege und Arbeitsvermittlung für Männer, die nach der Wende keinen Platz mehr fanden. Später kamen Auftraggeber, die nicht nach Lebensläufen fragten, sondern nach Wissen. Wir waren plötzlich Berater für Dinge, die man besser nicht beraten lässt.
+> 처음에는 통일 후 자리를 잃은 남자들을 위한 친목과 일자리 알선이었습니다. 나중에 이력이 아니라 지식을 묻는 의뢰인들이 나타났어요. 우리는 갑자기, 자문해서는 안 되는 일에 대한 자문역이 됐죠.
 
 **JUDITH:** Sie sagen, Sie leiteten Warnungen weiter oder nicht. Bitte beschreiben Sie den Vorfall im Jahr 1983, auf den Sie sich beziehen.
 > 경고를 전달하기도 하고 안 하기도 했다고 하셨습니다. 말씀하신 1983년 사건을 설명해 주십시오.
@@ -192,10 +204,10 @@
 **KESSLER:** Frau Becker, ich bin kein Held, ich habe es Ihnen gesagt. Aber wenn Sie wollen, nenne ich es das Wenigste, was ich schulde. Und jetzt würde ich sehr gern einen Kaffee trinken, einen anständigen, wenn es so etwas in dieser Stadt gibt.
 > 베커 씨, 영웅이 아니라고 말씀드렸죠. 하지만 원하신다면 내가 갚아야 할 최소한이라고 부르죠. 그리고 이제 정말 커피 한 잔을 마시고 싶어요. 이 도시에 제대로 된 게 있다면요.
 
-## Szene 6 — Dienstwagen auf der Via Baltica Richtung Süden · D-1 · 15 Uhr 40
+## Szene 6 — Hubschrauberlandeplatz bei Riga, dann Dienstwagen · D-1 · 리가 외곽 헬기장에서 남쪽으로, 오후 3시 40분
 
-**ROTH:** Hanna, steig ein, wir haben keine Zeit. Von Riga nach Suwałki sind es siebeneinhalb Stunden, und ich will um halb acht dort sein. Der polnische Grenzschutz erwartet uns am Schaltschrank.
-> 한나, 타요, 시간이 없어. 리가에서 수바우키까지 일곱 시간 반이고 나는 7시 반에 도착하고 싶어. 폴란드 국경경비대가 배전함에서 우리를 기다려.
+**ROTH:** Hanna, steig ein, der Hubschrauber wartet. Mit dem Auto wären es von Riga siebeneinhalb Stunden, also fliegen wir bis Marijampolė und fahren die letzte Strecke. Ich will um Viertel nach acht am Schaltschrank sein. Der polnische Grenzschutz erwartet uns.
+> 한나, 타요, 헬기가 기다려. 차로는 리가에서 일곱 시간 반이니까 마리얌폴레까지 날아가서 나머지는 차로 가자. 8시 15분에 배전함에 도착하고 싶어. 폴란드 국경경비대가 우리를 기다려.
 
 **HANNA:** Ich bin gleich hier, Sabine. Ich habe nur noch kurz Judith das Original der Siegelnummern gegeben. Wie hast du den Schaltschrank überhaupt gefunden?
 > 곧 탈게, 자비네. Judith에게 봉인번호 원본을 건네고 오는 길이야. 그 배전함은 어떻게 찾았어?
@@ -218,8 +230,8 @@
 **HANNA:** Wir nehmen jeweils eine Siegeltüte mit, dazu Handschuhe, ein Etikett und zwei Zeugen. Der polnische Offizier unterschreibt, du unterschreibst, ich unterschreibe als Beobachterin. So entsteht die Kette von Anfang an.
 > 각각 봉인 봉투, 장갑, 라벨을 챙기고 증인은 두 명. 폴란드 장교가 서명하고 네가 서명하고 나는 참관인으로 서명해. 이렇게 처음부터 사슬이 만들어져.
 
-**ROTH:** Gut, dann los. Du fährst den ersten Teil, ich habe Marta noch ein paar Fragen am Telefon. Weißt du, ich hätte vor einem Jahr nicht gedacht, dass ich mal mit einer Agentin Siegeltüten packe.
-> 좋아, 출발하자. 첫 구간은 네가 운전해. 나는 마르타에게 전화로 할 질문이 몇 개 있어. 일 년 전만 해도 요원과 봉인 봉투를 싸게 될 줄은 몰랐어.
+**ROTH:** Gut, dann los. Im Auto fährst du, ich habe Marta noch ein paar Fragen am Telefon. Weißt du, ich hätte vor einem Jahr nicht gedacht, dass ich mal mit einer Agentin Siegeltüten packe.
+> 좋아, 출발하자. 차에서는 네가 운전해. 나는 마르타에게 전화로 할 질문이 몇 개 있어. 일 년 전만 해도 요원과 봉인 봉투를 싸게 될 줄은 몰랐어.
 
 ## Szene 7 — Alarmbezirk bei Sejny, Straßenkreuzung mit Schaltschrank · D-1 · 20 Uhr 15
 
@@ -341,8 +353,8 @@
 **FALK:** Es heißt, dass ich Ihnen so weit traue, wie die Dokumente es zulassen. Das ist nicht viel, aber es ist mehr als gestern. Ich schließe damit die Akte, die ich offen gelegt hatte, nur ihr Deckel bleibt noch ein Stück offen, bis alle Nachprüfungen abgeschlossen sind.
 > 문서가 허용하는 만큼 믿는다는 뜻입니다. 많진 않지만 어제보다는 많아요. 그래서 열어 두었던 서류철을 덮겠습니다. 모든 재검토가 끝날 때까지 표지만 조금 열려 있을 겁니다.
 
-**JUDITH:** Und ich schließe mich an: Die Aussage von Herrn Kessler ist ausreichend dokumentiert, die Siegelnummern lückenlos, die technischen Daten stimmen. Ich beantrage am Montag beim Ermittlungsrichter die Vernehmung nach Paragraf 251 als Vorsorge und die förmliche Beschlagnahme der Mappe, sobald wir wissen, wo sie liegt.
-> 저도 덧붙이죠. 케슬러 씨의 진술은 충분히 기록됐고, 봉인번호는 빈틈이 없고 기술 자료도 일치합니다. 월요일에 수사판사에게 만약을 대비해 제251조에 따른 신문 기록 신청과, 서류철 소재가 파악되는 대로 공식 압수를 신청하겠습니다.
+**JUDITH:** Und ich schließe mich an: Die Aussage von Herrn Kessler ist ausreichend dokumentiert, die Siegelnummern lückenlos, die technischen Daten stimmen. Ich beantrage am Montag beim Ermittlungsrichter eine Beweissicherung nach Paragraf 165, damit die Aussage verwertbar bleibt, auch wenn Herr Kessler später nicht mehr aussagen kann, und die förmliche Beschlagnahme der Mappe, sobald wir wissen, wo sie liegt.
+> 저도 덧붙이죠. 케슬러 씨의 진술은 충분히 기록됐고, 봉인번호는 빈틈이 없고 기술 자료도 일치합니다. 월요일에 수사판사에게, 케슬러 씨가 나중에 진술할 수 없게 되더라도 진술이 증거로 쓰일 수 있도록 제165조에 따른 증거 보전을 신청하고, 서류철 소재가 파악되는 대로 공식 압수도 신청하겠습니다.
 
 **KESSLER:** Und ich beantrage einen Fisch, der nicht schon zwei Tage tot ist. Frau Becker, ich habe noch eine Frage an Sie. Wie fühlt man sich, wenn man jemanden vom Schweigen befreit hat?
 > 그리고 저는 이틀 전에 죽지 않은 생선을 신청합니다. 베커 씨, 한 가지 더 묻고 싶어요. 누군가를 침묵에서 풀어 줬을 때 기분이 어떻습니까?

@@ -263,11 +263,8 @@
 **HANNA:** Mit Karte, und ich brauche bitte eine Quittung mit Firmenanschrift. Der Dienstweg ist streng mit Belegen.
 > 카드로 하겠고, 상호 주소가 적힌 영수증이 필요해요. 업무용이라 증빙이 엄격하거든요.
 
-**SCHLOSSER:** Kein Problem. Hier ist der Beleg. Mein Geselle kommt gleich mit, wenn Sie schon vorfahren wollen.
-> 문제없어요. 영수증 여기 있습니다. 먼저 가 계시면 조수가 곧 같이 갈 겁니다.
-
-**SCHLOSSER:** Sagen Sie, darf ich fragen, wofür man in Ihrem Betrieb eine so aufwendige Schließanlage braucht? Die meisten Büros haben billigere Zylinder.
-> 저기, 여기 사업장에서 이렇게 공들인 잠금 시스템이 왜 필요한지 여쭤봐도 될까요? 대부분의 사무실은 더 싼 실린더를 씁니다.
+**SCHLOSSER:** Kein Problem. Hier ist der Beleg. Mein Geselle kommt gleich mit, wenn Sie schon vorfahren wollen. Sagen Sie, darf ich fragen, wofür man in Ihrem Betrieb eine so aufwendige Schließanlage braucht? Die meisten Büros haben billigere Zylinder.
+> 문제없어요. 영수증 여기 있습니다. 먼저 가 계시면 조수가 곧 같이 갈 겁니다. 저기, 여기 사업장에서 이렇게 공들인 잠금 시스템이 왜 필요한지 여쭤봐도 될까요? 대부분의 사무실은 더 싼 실린더를 씁니다.
 
 **HANNA:** In unserem Betrieb liegen Unterlagen, die ungern in fremde Hände geraten. Ich sage es lieber nicht genauer, und Sie fragen bitte auch nicht weiter.
 > 저희는 남의 손에 들어가면 곤란한 서류를 보관합니다. 더 자세히는 말하지 않는 편이 좋겠고, 더 묻지도 말아 주세요.
@@ -345,11 +342,8 @@
 **SVEN:** Ich liefere sie dir morgen früh, und zwar sortiert nach Datum, mit Summenzeile. Du wirst sehen, bei mir stimmt jede Spalte. Und falls du mir misstraust, sag es lieber offen. Ich bin ein erwachsener Mensch und vertrage Offenheit.
 > 내일 아침에 날짜순으로 합계 줄까지 붙여서 줄게. 내 쪽은 모든 열이 맞는다는 걸 보게 될 거야. 그리고 날 믿지 못하는 거라면 차라리 솔직히 말해 줘. 난 어른이고 솔직함을 견딜 수 있어.
 
-**HANNA:** Ich misstraue niemandem im Besonderen, Sven. Ich prüfe alle. Das ist mein Beruf, und du hast dir gerade selbst gesagt, dass dich das nicht überraschen darf.
-> 난 특별히 누구도 불신하지 않아, 스벤. 모두를 검증하는 거야. 그게 내 직업이고, 방금 너 스스로도 그게 놀랍지 않다고 했잖아.
-
-**HANNA:** Noch eine Sache, Sven. Deine Tabelle «Zahlen_final» liegt auf dem gemeinsamen Laufwerk. Wer außer dir kann sie bearbeiten?
-> 하나 더, 스벤. 네 "Zahlen_final" 표는 공유 드라이브에 있어. 너 말고 누가 수정할 수 있어?
+**HANNA:** Ich misstraue niemandem im Besonderen, Sven. Ich prüfe alle. Das ist mein Beruf, und du hast dir gerade selbst gesagt, dass dich das nicht überraschen darf. Noch eine Sache: Deine Tabelle «Zahlen_final» liegt auf dem gemeinsamen Laufwerk. Wer außer dir kann sie bearbeiten?
+> 난 특별히 누구도 불신하지 않아, 스벤. 모두를 검증하는 거야. 그게 내 직업이고, 방금 너 스스로도 그게 놀랍지 않다고 했잖아. 하나 더. 네 "Zahlen_final" 표는 공유 드라이브에 있어. 너 말고 누가 수정할 수 있어?
 
 **SVEN:** Soweit ich weiß, Yusuf als Administrator und ich, sonst niemand. Die Zugriffsrechte hat er selbst eingestellt, und er hat sie, wenn ich mich richtig erinnere, nie geändert.
 > 내가 알기론 관리자인 유수프와 나뿐이야. 접근 권한은 그가 직접 설정했고, 내 기억이 맞다면 한 번도 바꾸지 않았어.
@@ -357,8 +351,8 @@
 **HANNA:** Danke. Das werde ich mit Yusuf besprechen, er kann es an den Protokollen ablesen.
 > 고마워. 유수프와 이야기해 볼게, 로그로 확인할 수 있으니까.
 
-**SVEN:** Touché. Dann sehen wir uns morgen. Ach, Hanna: Falls du Hunger hast, ich habe in meiner Tasche einen halben Apfelkuchen von der Bäckerei an der Ecke. Er ist gut, ich habe die Zutaten nachgerechnet.
-> 한 방 먹었네. 그럼 내일 보자. 아, 한나, 배고프면 내 가방에 모퉁이 빵집 사과 케이크 반 판이 있어. 맛있어, 재료를 계산해 봤거든.
+**SVEN:** Gern, die Protokolle werden mir recht geben. Dann sehen wir uns morgen. Ach, Hanna: Falls du Hunger hast, ich habe in meiner Tasche einen halben Apfelkuchen von der Bäckerei an der Ecke. Er ist gut, ich habe die Zutaten nachgerechnet.
+> 좋아, 로그가 내 말이 맞다고 해 줄 거야. 그럼 내일 보자. 아, 한나, 배고프면 내 가방에 모퉁이 빵집 사과 케이크 반 판이 있어. 맛있어, 재료를 계산해 봤거든.
 
 **HANNA:** Danke, ich verzichte. Aber ich merke mir das Rezept.
 > 고맙지만 사양할게. 하지만 레시피는 기억해 둘게.
