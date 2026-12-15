@@ -59,6 +59,12 @@
 **YUSUF:** Ich bin dabei. Ich baue die drei Versionen und die Verteilerliste, und ich sorge dafür, dass kein Stück Papier Spuren von uns trägt.
 > 나도 해. 세 변형본과 배포 명단을 만들고, 종이 한 장도 우리의 흔적을 갖지 않게 할게.
 
+**KONRAD:** Und noch etwas. Wir sollten die Information so wählen, dass sie keinem ehrlichen Menschen schadet, wenn sie sich verselbständigt. Ein leeres Lager ist die ehrlichste Falle, die ich kenne.
+> 그리고 하나 더. 정보가 제멋대로 퍼지더라도 정직한 사람에게 해가 되지 않게 골라야 해. 빈 창고는 내가 아는 가장 정직한 함정이야.
+
+**HANNA:** Das war auch mein Gedanke. Und ich möchte, dass wir uns alle auf einen Satz einigen, den wir jedem sagen, falls jemand nachfragt: «Interne Übung zur Informationssicherheit».
+> 내 생각도 그랬어요. 그리고 누가 물으면 모두에게 말할 문장 하나에 합의하고 싶어요. «정보 보안을 위한 내부 훈련».
+
 ## Szene 2 — Café am Kanal · 운하 옆 카페, 월요일 정오
 
 **KELLNERIN:** Hallo, was darf es sein? Wir haben heute Quiche und Gemüsesuppe, und der Kuchen ist noch ganz frisch.
@@ -147,6 +153,12 @@
 **HANNA:** Gut, erwischt. Ich gehe schnell zur Apotheke an der Ecke, bevor wir die Mails rausschicken.
 > 좋아, 들켰네. 메일을 보내기 전에 모퉁이 약국에 얼른 다녀올게.
 
+**HANNA:** Wie lange darf ein Köder im Umlauf bleiben, bevor er verdächtig wird?
+> 미끼는 수상해지기 전에 얼마나 오래 돌아다녀도 될까?
+
+**YUSUF:** Zwei bis drei Tage. Länger, und jemand fängt an, die Nummer zu überprüfen oder nachzufragen, ob andere sie auch bekommen haben.
+> 이삼 일이야. 더 길어지면 누군가 번호를 검증하거나 다른 사람도 받았는지 물어보기 시작해.
+
 ## Szene 4 — Apotheke · 약국, 월요일 늦은 오후
 
 **APOTHEKERIN:** Guten Tag, was kann ich für Sie tun?
@@ -223,6 +235,12 @@
 **HANNA:** Das war vorausschauend. Ich bringe Kaffee mit, aber Yusuf zahlt ihn.
 > 앞을 내다봤네. 커피는 내가 가져갈게, 하지만 값은 Yusuf가 내.
 
+**PAUL:** Eine Frage, Yusuf: Wie sicher bist du, dass die Anwaltskanzlei nicht zurückverfolgt wird?
+> Yusuf, 질문 하나. 그 법률 사무소가 역추적되지 않을 거라고 얼마나 확신해?
+
+**YUSUF:** Sicher genug für drei Tage. Danach ist sie ohnehin abgeschaltet, und die Telefonnummer wird gelöscht, das steht im Protokoll.
+> 사흘 동안은 충분히 안전해. 그 뒤에는 어차피 끄고 전화번호도 지워, 조서에 적혀 있어.
+
 ## Szene 6 — Büro gegenüber dem Gewerbehof · 공단 건너편 사무실, 수요일 저녁
 
 **YUSUF:** Ich habe die Kamera auf dem Fensterbrett installiert, mit Weitwinkel und Infrarot. Sie nimmt das Tor und die Zufahrt auf, und die Aufnahmen laufen verschlüsselt auf meinen Rechner.
@@ -257,6 +275,12 @@
 
 **HANNA:** Psst, ich glaube, da kommt etwas. Auf der Zufahrt sind Scheinwerfer, und sie fahren langsam.
 > 쉿, 뭔가 오는 것 같아. 진입로에 전조등이 보이는데 천천히 오고 있어.
+
+**YUSUF:** Falls die Falle morgen in der Zeitung auftaucht, brauchen wir einen Satz für die Pressestelle. Ich schlage vor, wir sagen gar nichts und verweisen auf das laufende Verfahren.
+> 함정이 내일 신문에 나올 경우 공보실을 위한 문장이 필요해. 아무 말도 하지 않고 진행 중인 절차를 언급하자고 제안해.
+
+**HANNA:** Einverstanden, das ist die sauberste Lösung. Bis dahin halten wir uns an den Plan.
+> 동의해, 가장 깔끔한 해법이야. 그때까지는 계획을 지키자.
 
 ## Szene 7 — Gewerbehof, Zufahrt · 공단 진입로, 22시경
 
@@ -301,6 +325,12 @@
 
 **HANNA:** Zwei Firmen, zwei Versionen, ein Zeitfenster. Das ist ein Ergebnis, das ich kaum zu hoffen gewagt habe.
 > 두 회사, 두 판본, 하나의 시간대. 거의 기대도 못 했던 결과야.
+
+**PAUL:** Eine Beobachtung am Rande: Der Fahrer der Limousine hat die ganze Zeit eine Mappe unter dem Arm, aber nichts hineingetan. Er wollte offenbar etwas mitnehmen.
+> 곁다리 관찰인데, 세단 운전자는 내내 서류철을 팔 밑에 끼고 있었지만 아무것도 넣지 않았어. 뭔가 가져가려던 게 분명해.
+
+**HANNA:** Dann ist die Kiste vierzehn auch für ihn kein Mythos, sondern ein Auftrag. Wir schreiben es auf, ohne es zu bewerten.
+> 그럼 14번 상자는 그에게도 신화가 아니라 임무였네. 평가하지 않고 적어 두자.
 
 ## Szene 8 — Büro gegenüber dem Gewerbehof · 같은 사무실, 밤
 
@@ -351,8 +381,8 @@
 **KONRAD:** Dann bist du auf die Struktur gestoßen, die ich vermutet hatte. Die beiden Seiten arbeiten nicht nebeneinander, sondern aufeinander abgestimmt.
 > 그럼 내가 짐작한 구조를 찾아낸 거구나. 두 쪽은 나란히가 아니라 서로 맞춰서 움직이는 거지.
 
-**HANNA:** Genau das ist meine Lesart. Ich habe aber noch ein Problem, nämlich dass ich ein Ergebnis zu früh interpretieren möchte. Was würden Sie als Nächstes tun?
-> 바로 제 해석이에요. 하지만 결과를 너무 일찍 해석하려는 문제가 있어요. 다음엔 어떻게 하시겠어요?
+**HANNA:** Genau das ist meine Lesart. Ich habe aber noch ein Problem, nämlich dass ich ein Ergebnis zu früh interpretieren möchte. Was würdest du als Nächstes tun?
+> 바로 내 해석이에요. 하지만 결과를 너무 일찍 해석하려는 문제가 있어요. 다음엔 어떻게 할 거예요?
 
 **KONRAD:** Ich würde die Falle nicht wiederholen, denn beim zweiten Mal sind sie vorsichtig. Stattdessen würde ich das erste Ergebnis gerichtsfest dokumentieren und prüfen, ob die Kommunikation zwischen beiden irgendwo Spuren hinterlassen hat, etwa in Telefonverbindungsdaten.
 > 나라면 함정을 되풀이하지 않겠다, 두 번째에는 조심할 테니까. 대신 첫 결과를 법정에서 통하게 기록하고, 두 쪽 간 통신이 어딘가에 흔적을 남겼는지, 예컨대 통화 연결 데이터에서 확인하겠다.
@@ -363,11 +393,17 @@
 **KONRAD:** Dann hast du genug Zeit, ordentlich zu schlafen. Und noch etwas, Hanna: Sei gnädig mit dir. Du hast heute einen sauberen Versuchsaufbau gemacht, und die meisten hätten nach dem ersten Misserfolg aufgegeben.
 > 그러면 제대로 잘 시간이 충분하겠구나. 그리고 하나 더, 한나. 너 자신에게 너그러워져라. 오늘 깔끔한 실험을 설계했고, 대부분은 첫 실패 후 포기했을 거다.
 
-**HANNA:** Danke, Konrad. Ihr Satz mit der Nummer hat mir geholfen, und ich schulde Ihnen wieder einmal eine Antwort auf die Frage, wie Sie es so schnell gesehen haben.
-> 고맙습니다, Konrad. 번호에 관한 말씀이 도움이 됐고, 어떻게 그렇게 빨리 보셨는지에 대한 질문의 답을 또 빚졌어요.
+**HANNA:** Danke, Konrad. Dein Hinweis mit der Nummer hat mir geholfen, und ich frage mich wieder einmal, wie du so schnell siehst, worauf es ankommt.
+> 고마워요, Konrad. 번호에 관한 조언이 도움이 됐고, 어떻게 그렇게 빨리 핵심을 보시는지 또 궁금해져요.
 
 **KONRAD:** Das ist Erfahrung, mein Kind, und zu viele Jahre im Beruf. Geh jetzt nach Hause. Und iss etwas, bevor du deine Kopfschmerztablette nimmst.
 > 경험이란다, 얘야, 그리고 직업에서 보낸 너무 많은 세월이지. 이제 집에 가거라. 그리고 두통약 먹기 전에 뭐라도 좀 먹어.
+
+**KONRAD:** Wie geht es deiner Mutter eigentlich? Du hast sie lange nicht erwähnt, und ich weiß, dass ihr beide gerade viel zu tragen habt.
+> 어머니는 어떠시니? 한동안 말이 없었는데, 둘 다 지금 짊어진 게 많은 걸 안다.
+
+**HANNA:** Sie schweigt, wie immer, wenn sie Angst hat. Ich hole am Wochenende ihre Tabletten ab und bringe sie vorbei, dann reden wir hoffentlich.
+> 겁이 나실 때면 늘 그렇듯 말씀이 없으세요. 주말에 약을 찾아서 가져다드리면 아마 이야기를 하게 될 거예요.
 
 ## Szene 10 — BND, Analyseraum · 분석실, 목요일 아침
 
@@ -419,7 +455,7 @@
 | 12 | ein Ergebnis überinterpretieren | 결과를 과대 해석하다 |
 | 13 | gerichtsfest dokumentieren | 법정에서 통하게 기록하다 |
 | 14 | rezeptfrei erhältlich sein | 처방전 없이 구입할 수 있다 |
-| 15 | auf Magen und Nieren prüfen | 철저히 검토하다 |
+| 15 | sich aufeinander abstimmen | 서로 조율하다 |
 
 ## 화 끝 한 줄 (Cliffhanger)
 함정이 잡아낸 두 차량이 사라진 이튿날 아침, Falk가 한나의 위장 번호로 음성 메시지를 남겼다. 변호사 없이, 내일 열한 시에 만나자고.

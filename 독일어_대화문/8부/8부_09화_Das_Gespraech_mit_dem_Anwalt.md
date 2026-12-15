@@ -154,7 +154,7 @@
 **HANNA:** Ohne Pass könnte ich Litauen nicht verlassen, und dann würde mein Aufenthalt hier faktisch von einem Richter bestimmt. Gibt es Alternativen, zum Beispiel eine Sicherheitsleistung?
 > 여권이 없으면 리투아니아를 떠날 수 없고, 그러면 제 체류는 사실상 판사가 정하게 되겠네요. 대안이 있나요, 예를 들어 보증금 같은 거요?
 
-**PETRAUSKAITĖ:** Eine Kaution ist möglich, allerdings meist nur bei Vermögensdelikten. Bei Ihnen wäre eher ein Meldeauflage-Modell denkbar, das ich vorsorglich beantragen würde. Dafür brauchen wir einen festen Wohnsitz, und auch das spricht für das Hotel.
+**PETRAUSKAITĖ:** Eine Kaution ist möglich, allerdings meist nur bei Vermögensdelikten. Bei Ihnen wäre eher eine Meldeauflage denkbar, die ich vorsorglich beantragen würde. Dafür brauchen wir einen festen Wohnsitz, und auch das spricht für das Hotel.
 > 보석금은 가능하지만 보통 재산 범죄에만 해당해요. 당신에게는 출석 의무 모델이 더 가능성 있고, 그걸 사전에 신청하겠어요. 그러려면 고정 거주지가 필요한데, 호텔이라는 점도 그 요건에 유리해요.
 
 **HANNA:** Dann sollte ich darauf achten, dass ich nicht jede Nacht woanders schlafe. Das ist eine ungewohnte Vorgabe für jemanden in meinem Beruf.
@@ -316,8 +316,20 @@
 **ANDRIUS:** Verstanden, ich rufe meine Tante noch heute an. Sie liebt es, mit Reportern zu reden, aber sie hört auf mich. Pass auf dich auf, Hanna.
 > 알겠어, 오늘 안에 이모에게 전화할게. 기자들과 이야기하는 걸 좋아하시지만 내 말은 들으셔. 몸조심해, 한나.
 
-**HANNA:** Du auch. Bis bald, Andrius.
-> 너도. 곧 보자, 안드리우스.
+**HANNA:** Du auch. Aber eine Sache noch, bevor ich auflege.
+> 너도. 끊기 전에 한 가지만 더.
+
+**ANDRIUS:** Eins noch: Meine Tante hat mir gestern erzählt, dass im Haus an der Pylimo-Straße neuerdings jemand nach Dokumenten über die früheren Mieter fragt. Eine Frau, die sich als Forscherin ausgibt.
+> 하나 더. 이모가 어제 필리모 거리 집에서 요즘 누군가 예전 세입자 서류를 묻고 다닌다고 하셨어. 연구자라고 소개하는 여자래.
+
+**HANNA:** Das klingt nach jemandem, der dort nach mir sucht oder vor mir warnt. Notiere dir bitte Datum und Uhrzeit, wenn du sie wieder siehst, aber sprich sie nicht an.
+> 나를 찾거나 나보다 먼저 경고하려는 사람 같아. 그 여자를 다시 보면 날짜와 시각을 적어 두되 말을 걸지는 마.
+
+**ANDRIUS:** Das mache ich. Ich bin zwar kein Detektiv, aber ich kann Zahlen aufschreiben, das haben mir dreißig Jahre Schule beigebracht.
+> 그럴게. 탐정은 아니지만 숫자 적는 건 할 수 있어, 30년 학교 생활이 가르쳐 줬거든.
+
+**HANNA:** Dann ist das erledigt. Danke, Andrius, und bis bald.
+> 그럼 해결됐네. 고마워, 안드리우스, 곧 보자.
 
 ## Szene 7 — Treppenhaus in Žvėrynas · 계단과 집주인, 열쇠 반납
 
@@ -515,10 +527,10 @@
 **PETRAUSKAITĖ:** Das ist keine schlechte Erkenntnis. Wer weiß, wem er vertrauen kann, arbeitet ruhiger. Schlafen Sie jetzt, Frau Becker. Morgen früh um neun sehen wir uns zur Vorbereitung auf die mögliche Vorladung.
 > 나쁜 깨달음은 아니에요. 누구를 믿을 수 있는지 아는 사람은 더 침착하게 일해요. 이제 주무세요, 베커 씨. 내일 아침 9시에 가능한 소환에 대비해서 뵙죠.
 
-**HANNA:** Danke. Bis morgen um neun, und gute Nacht.
-> 감사합니다. 내일 9시에 뵐게요, 안녕히 주무세요.
+**HANNA:** Danke. Bis morgen um neun.
+> 감사합니다. 내일 9시에 뵐게요.
 
-**PETRAUSKAITĖ:** Eine Sache habe ich vergessen zu erwähnen. Wenn die Polizei Sie ansprechen sollte, bevor ich da bin, geben Sie ihr bitte meine Visitenkarte und sagen Sie: «Meine Verteidigerin wird in zwanzig Minuten hier sein.» Das ist in Litauen eine gängige Formel.
+**PETRAUSKAITĖ:** Warten Sie, eine Sache habe ich vergessen zu erwähnen. Wenn die Polizei Sie ansprechen sollte, bevor ich da bin, geben Sie ihr bitte meine Visitenkarte und sagen Sie: «Meine Verteidigerin wird in zwanzig Minuten hier sein.» Das ist in Litauen eine gängige Formel.
 > 한 가지를 말씀드리는 걸 잊었어요. 제가 오기 전에 경찰이 말을 걸면 제 명함을 주고 '변호인이 20분 안에 도착합니다'라고 말하세요. 리투아니아에서 통용되는 정형 문구예요.
 
 **HANNA:** Ich habe Ihre Karte in der Manteltasche, zusammen mit der Karte der drei Kernsätze. Sie haben mir heute mehr gegeben als ein Mandat, nämlich eine Vorgehensweise.
@@ -532,6 +544,18 @@
 
 **PETRAUSKAITĖ:** Gute Nacht, Frau Becker. Wir sehen uns morgen um neun.
 > 안녕히 주무세요, 베커 씨. 내일 9시에 뵙죠.
+
+**HANNA:** Guten Abend, hier ist Zimmer 512. Könnten Sie mir bitte eine Gemüsesuppe und eine Kanne Kräutertee aufs Zimmer schicken? Ich habe den ganzen Tag kaum etwas gegessen.
+> 안녕하세요, 512호예요. 채소 수프와 허브차 한 주전자를 방으로 보내 주시겠어요? 하루 종일 거의 못 먹었어요.
+
+**EMPFANG:** Selbstverständlich. Die Suppe dauert etwa fünfzehn Minuten, und wir bringen sie mit frischem Brot. Möchten Sie noch etwas dazu, vielleicht einen Apfel oder ein Stück Kuchen?
+> 물론입니다. 수프는 15분쯤 걸리고 신선한 빵과 함께 가져다 드려요. 곁들일 게 더 필요하세요, 사과나 케이크 한 조각 같은 거요?
+
+**HANNA:** Nur die Suppe und den Tee, danke. Bitte klopfen Sie zweimal, bevor Sie hereinkommen, ich möchte sicher sein, dass Sie es sind.
+> 수프와 차만 주세요, 감사합니다. 들어오기 전에 두 번 노크해 주세요, 오신 분이 맞는지 확인하고 싶어서요.
+
+**EMPFANG:** Das mache ich gern, Frau Becker. Zweimal klopfen, dann sage ich «Zimmerservice». Guten Appetit schon einmal.
+> 기꺼이 그럴게요, 베커 씨. 두 번 노크하고 '룸서비스'라고 말씀드릴게요. 미리 맛있게 드세요.
 
 ## Szene 12 — Hotel «Neris», Lobby · 다음 날 아침, 짐 맡기기와 택시
 

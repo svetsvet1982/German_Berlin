@@ -1,0 +1,364 @@
+# 10부 3화 — Der Räumungsbefehl (퇴거 명령서)
+
+- 시즌: 10부 «Rote Linie» · 3/15화
+- 무대: 리가 외무부, 다우가우필스 인근 마을·병원 약국, 리가 포렌식 연구실
+- 난이도: A2–C1 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
+- 첩보 기술: 음성·문서 메타데이터 포렌식
+- 일상 대화 장면: Szene 5 (다우가우필스 병원 약국에서 진통제 구입, 주민과 대화), Szene 3 (휴게소 커피)
+- 이전 화 요약: 포럼 마지막 날 외무부 앞에 «이주 명령서»가 뿌려졌다. 한나는 사진 지오로케이션으로 연출된 배포를 간파했고, 루게(Nordlicht)와 첫 대면했다. 로트는 훈련 «Ostwind»를 흘렸다.
+- 다음 화 후크: 문서 말미 시각이 04:17로 찍혀 있는데 현지 시각과 정확히 한 시간 어긋난다. 이 «오프셋»이 시즌의 지문이 된다.
+
+## 등장인물
+- **HANNA** — Hanna Becker, BND 연락장교. 위조의 흔적을 기술적으로 추적한다.
+- **KALNIŅA** — Ilze Kalniņa, 라트비아 외무부 안보정책 국장. 한나에게 Sie.
+- **PETRAUSKAS** — Jonas Petrauskas, 리투아니아 팩트체커·기자(30대, 함부르크 성장). 모두에게 du, 구어적.
+- **SOKOLOVA** — 다우가우필스 인근 마을의 주민(50대). 독일에서 일한 적이 있어 독일어를 한다.
+- **BÜRGERMEISTER** — 마을 촌장(60대). 지친 목소리로 주민을 진정시키려 한다.
+- **APOTHEKER** — 다우가우필스 병원 약국의 약사(40대). 함부르크에서 근무한 적이 있다.
+- **TECHNIKERIN** — 리가 포렌식 연구실 음성 분석가(30대).
+
+## Szene 1 — Außenministerium, Krisenstab · D-20, 리가 외무부 위기실, 아침
+
+**KALNIŅA:** Frau Becker, setzen Sie sich bitte. Die Lage hat sich über Nacht verschärft. Gestern Abend wurde in mehreren Messenger-Gruppen ein zweiter Brief veröffentlicht, diesmal als scheinbar echter Erlass des Ministers, mit dem Titel «Räumungsbefehl».
+> 베커 씨, 앉으세요. 간밤에 상황이 악화됐습니다. 어제 저녁 여러 메신저 그룹에 두 번째 편지가 올라왔는데, 이번에는 장관의 실제 명령처럼 보이는 «퇴거 명령서»라는 제목입니다.
+
+**HANNA:** Wie ist der Text aufgebaut? Gibt es Fristen, Aktenzeichen, Verteilerlisten oder Unterschriften?
+> 텍스트 구성은 어떻게 되어 있죠? 기한, 문서번호, 수신처 목록, 서명이 있나요?
+
+**KALNIŅA:** Alles. Eine Frist von zweiundsiebzig Stunden, ein Aktenzeichen im Muster unseres Hauses, eine Verteilerliste mit den Gemeinden im Südosten und eine eingescannte Unterschrift. Außerdem kursiert eine Tonaufnahme, auf der angeblich der Minister den Befehl am Telefon bestätigt.
+> 전부 있어요. 72시간의 기한, 우리 부처 양식의 문서번호, 남동부 지자체들이 적힌 수신처 목록, 스캔한 서명까지요. 게다가 장관이 전화로 명령을 확인하는 듯한 음성 녹음도 돌고 있어요.
+
+**HANNA:** Eine Tonaufnahme verändert die Situation erheblich. Haben wir das Original?
+> 음성 녹음이 있다면 상황이 크게 달라지네요. 원본이 있나요?
+
+**KALNIŅA:** Wir haben die Datei, die in der Gruppe verbreitet wurde, vierzig Sekunden lang, im Format eines Sprachmemos. Der Minister streitet ab, jemals so telefoniert zu haben, und ich glaube ihm. Aber die Stimme klingt täuschend echt.
+> 그룹에 퍼진 파일은 갖고 있어요. 40초 길이의 음성 메모 형식입니다. 장관님은 그렇게 통화한 적이 없다고 부인하고 저도 믿어요. 하지만 목소리가 속을 만큼 진짜 같아요.
+
+**HANNA:** Dann müssen wir die Datei forensisch untersuchen, bevor wir irgendeine Erklärung abgeben. Bitte lassen Sie sie noch nicht weiterverbreiten, auch nicht innerhalb des Hauses.
+> 그럼 어떤 성명이든 내기 전에 그 파일을 포렌식으로 분석해야 합니다. 부처 내부에서도 더는 확산시키지 마세요.
+
+**KALNIŅA:** Das habe ich bereits angeordnet. Der Zugriff liegt bei drei Personen, ich habe sie schriftlich verpflichtet. Außerdem sollen Sie wissen: Heute Morgen riefen bereits zwei Bürgermeister aus Latgale an und fragten, ob sie ihre Dörfer evakuieren müssen.
+> 이미 지시했어요. 접근은 세 명으로 제한했고 서면으로 의무를 지웠습니다. 또 아셔야 할 게 있어요. 오늘 아침 라트갈레 지역 촌장 두 명이 전화해서 마을을 소개해야 하느냐고 물었어요.
+
+**HANNA:** Dann fahren wir zuerst dorthin, mit der Zusage, dass wir alles prüfen. Menschen, die Angst haben, brauchen ein Gesicht und eine Auskunft, kein Dementi per Pressemitteilung.
+> 그럼 먼저 그곳으로 가죠. 모든 것을 검증하겠다고 약속하면서요. 두려워하는 사람들에게는 보도자료 부인문이 아니라 얼굴과 설명이 필요해요.
+
+**KALNIŅA:** Genau das wollte ich vorschlagen. Mein Fahrer bringt uns nach Daugavpils, das sind etwa zwei Stunden. Unterwegs können wir die Unterlagen durchgehen.
+> 제가 제안하려던 바로 그겁니다. 제 운전기사가 다우가우필스까지 데려다 줄 거예요. 두 시간쯤 걸립니다. 가는 길에 서류를 검토하죠.
+
+**HANNA:** Dann bitte eine Kopie des Erlasses, das Aktenzeichen aus Ihrem Register und eine Liste der Personen, die Zugang zu Unterschriftsvorlagen haben. Ich möchte alles vorbereiten, bevor wir ankommen.
+> 그럼 명령서 사본, 부처 등록부의 문서번호, 서명 견본에 접근할 수 있는 사람들의 명단을 부탁합니다. 도착하기 전에 모든 걸 준비하고 싶어요.
+
+**KALNIŅA:** Sie bekommen alles im Wagen. Und ich bitte Sie noch um eines: Wenn wir in der Gemeinde auftreten, sprechen Sie nicht als deutsche Nachrichtendienstlerin, sondern als Beobachterin des Forums. Das macht es für die Menschen leichter.
+> 차 안에서 전부 드리겠습니다. 한 가지 더 부탁드려요. 마을에 도착하면 독일 정보기관 요원이 아니라 포럼 참관인으로 말해 주세요. 주민들이 더 받아들이기 쉬울 겁니다.
+
+## Szene 2 — Dienstwagen auf der Autobahn · D-20, 다우가우필스로 가는 차 안
+
+**KALNIŅA:** Wenn Sie erlauben, möchte ich während der Fahrt etwas fragen, das mit der Sache nichts zu tun hat. Warum hat man Sie ausgerechnet nach Riga geschickt? Man hört Gerüchte aus Berlin.
+> 괜찮으시다면 운전 중에 사안과 무관한 걸 하나 여쭙고 싶어요. 왜 하필 당신을 리가에 보냈나요? 베를린에서 소문이 들립니다.
+
+**HANNA:** Die Wahrheit ist: Ein Mann, dem ich lange vertraut habe, hat uns alle getäuscht. Deshalb prüft man jetzt, wem ich nahestehe, und schickt mich, wohin ich möglichst wenig Schaden anrichten kann.
+> 사실은 이렇습니다. 오랫동안 믿었던 사람이 우리 모두를 속였어요. 그래서 지금 제가 누구와 가까운지를 검증하고, 피해를 가장 덜 줄 곳으로 저를 보낸 겁니다.
+
+**KALNIŅA:** Das ist offen, und ich schätze es. In meinem Land lernt man früh, dass Misstrauen kein Zeichen von Schwäche ist, sondern von Erfahrung. Aber auch, dass man damit nicht jeden zum Feind machen darf.
+> 솔직하시네요, 높이 평가합니다. 제 나라에서는 불신이 약함이 아니라 경험의 표시라는 걸 일찍 배웁니다. 그러면서 모두를 적으로 만들어서는 안 된다는 것도요.
+
+**HANNA:** Das ist ein kluger Satz. Und gleich zwei weitere Fragen zum Erlass: Haben die Minister frühere Erlasse mit vergleichbaren Fristen unterzeichnet?
+> 지혜로운 말씀이네요. 그리고 명령서에 관해 바로 두 가지 더 여쭙겠습니다. 장관들이 전에 비슷한 기한이 담긴 명령에 서명한 적이 있나요?
+
+**KALNIŅA:** Nein. Unser Haus verwendet bei Erlassen eine Frist von mindestens vier Wochen, nie drei Tage. Das allein ist schon ein Hinweis auf Unechtheit, aber für Menschen in Panik zählt es nicht.
+> 아니요. 우리 부처는 명령서에 최소 4주의 기한을 적고 3일은 절대 쓰지 않습니다. 그것만으로도 위조의 증거지만 공황 상태의 사람들에게는 소용없어요.
+
+**HANNA:** Wir sollten das sofort in der Gegendarstellung nennen: ein Muster, das das Ministerium nie verwendet. Gibt es in den Archiven auch Beispiele echter Erlasse?
+> 그건 반박문에 즉시 넣어야 합니다. 부처가 한 번도 쓰지 않은 양식이라는 점을요. 문서고에 진짜 명령서의 예시도 있나요?
+
+**KALNIŅA:** Wir haben ein paar öffentliche Muster, sie sind im Amtsblatt veröffentlicht. Ich lasse sie heraussuchen, damit Sie die Formulierungen mit dem Fake vergleichen können.
+> 관보에 공개된 견본이 몇 개 있어요. 가짜와 문구를 비교할 수 있도록 찾아 두라고 하겠습니다.
+
+**HANNA:** Sehr gut. Übrigens, ich habe das Gefühl, dass das Ganze nicht für die Menschen auf dem Land gebaut wurde, sondern für die Kameras. Jemand will Bilder von Angst.
+> 아주 좋습니다. 그런데 이 모든 일이 시골 사람들을 위해서가 아니라 카메라를 위해 만들어진 듯해요. 누군가 공포의 영상을 원하는 겁니다.
+
+**KALNIŅA:** Den Gedanken hatte ich auch. Dann dürfen wir den Fotografen nicht noch geben, wonach sie suchen.
+> 저도 같은 생각을 했어요. 그럼 사진기자들에게 그들이 찾는 장면을 줘서는 안 되겠네요.
+
+## Szene 3 — Raststätte an der A6 · D-20, 휴게소 카페
+
+**HANNA:** Einen großen Kaffee mit Milch, bitte, und ein Stück von dem Mohnkuchen. Hätten Sie auch Wasser ohne Kohlensäure?
+> 큰 잔의 밀크 커피 하나랑 양귀비씨 케이크 한 조각 주세요. 탄산 없는 물도 있나요?
+
+**KALNIŅA:** Für mich nur einen Tee, bitte, schwarz und ohne Zucker. Die Fahrt ist lang, und ich möchte klar im Kopf bleiben.
+> 저는 차만 주세요, 블랙으로 설탕 없이요. 길이 길어서 정신을 맑게 유지하고 싶습니다.
+
+**HANNA:** Hier, ich übernehme das. Wenn Sie schon so freundlich waren, uns ein Dienstfahrzeug zu stellen, will ich wenigstens den Tee bezahlen.
+> 여기요, 제가 낼게요. 공용 차량을 내주셨으니 적어도 차 값은 제가 내고 싶어요.
+
+**KALNIŅA:** Danke, das nehme ich an. Ich sehe, dass Sie ein bisschen blass sind. Haben Sie Kopfschmerzen?
+> 감사해요, 받겠습니다. 얼굴이 약간 창백하시네요. 두통이 있으세요?
+
+**HANNA:** Seit gestern Abend, ja. Das liegt am Schlafmangel und am schlechten Wetter. In Daugavpils suche ich eine Apotheke, ich habe leider nichts dabei.
+> 어제 저녁부터요. 수면 부족과 날씨 때문이에요. 다우가우필스에서 약국을 찾아보려고요, 아쉽게도 챙겨 오지 않았어요.
+
+**KALNIŅA:** Beim Krankenhaus gibt es eine, direkt am Eingang, mit langen Öffnungszeiten. Der Apotheker hat früher in Hamburg gearbeitet, mit ihm können Sie Deutsch sprechen.
+> 병원 입구 바로 옆에 하나 있어요, 영업시간이 길고요. 약사가 예전에 함부르크에서 일해서 독일어로 이야기하실 수 있어요.
+
+**HANNA:** Das ist beruhigend. Dann trinken wir aus und fahren weiter. Die Menschen im Dorf warten sicher schon.
+> 다행이네요. 그럼 마시고 계속 가죠. 마을 사람들이 이미 기다리고 있을 거예요.
+
+## Szene 4 — Gemeindehaus eines Dorfes bei Daugavpils · D-20, 마을 회관
+
+**BÜRGERMEISTER:** Frau Kalniņa, danke, dass Sie persönlich gekommen sind. Die Leute sind aufgebracht. Heute Morgen haben die ersten ihre Koffer gepackt, und wir haben keine Ahnung, ob wir bleiben dürfen.
+> 칼니냐 국장님, 직접 와 주셔서 감사합니다. 사람들이 격앙돼 있어요. 오늘 아침부터 몇몇이 짐을 싸기 시작했고 우리가 머물 수 있는지조차 모릅니다.
+
+**KALNIŅA:** Herr Bürgermeister, ich sage es ganz klar: Der Brief ist gefälscht. Das Ministerium hat keine Umsiedlung beschlossen und plant keine. Niemand muss sein Haus verlassen.
+> 촌장님, 분명히 말씀드립니다. 그 편지는 위조입니다. 부처는 이주를 결정한 적도 계획도 없습니다. 아무도 집을 떠날 필요가 없어요.
+
+**SOKOLOVA:** Das sagen Sie jetzt, aber das hat man schon oft gehört. Ich habe zwanzig Jahre in Dresden gearbeitet, ich weiß, wie Behörden reden. Woher soll ich wissen, dass Sie uns nicht anlügen?
+> 지금은 그렇게 말씀하시지만 그런 말은 자주 들었어요. 저는 드레스덴에서 20년 일해서 관청이 어떻게 말하는지 압니다. 우리를 속이지 않는다는 걸 제가 어떻게 알죠?
+
+**HANNA:** Frau Sokolova, ich komme aus Deutschland und beobachte das Forum. Ich sage Ihnen, wie wir prüfen: Wir vergleichen den Brief mit echten Dokumenten, wir untersuchen die Sprachaufnahme, und wir veröffentlichen die Ergebnisse so, dass jeder sie nachlesen kann.
+> 소콜로바 씨, 저는 독일에서 왔고 포럼을 참관합니다. 어떻게 검증하는지 말씀드릴게요. 편지를 진짜 문서와 비교하고, 음성 녹음을 분석하고, 누구나 읽을 수 있게 결과를 공개합니다.
+
+**SOKOLOVA:** Die Stimme habe ich selbst gehört. Das war der Minister, ich kenne seine Stimme aus dem Fernsehen. Er hat gesagt, wir sollen bis Freitag gehen.
+> 목소리는 제가 직접 들었어요. 장관이었어요, 텔레비전에서 목소리를 알아요. 금요일까지 떠나라고 했습니다.
+
+**HANNA:** Ich verstehe, dass das Angst macht. Eine Stimme kann man heute nachbauen, mit Computerprogrammen, die aus wenigen Minuten Material eine fast perfekte Kopie erzeugen. Genau deshalb prüfen wir das gerade.
+> 무서울 수 있다는 걸 이해합니다. 요즘은 몇 분짜리 자료만 있으면 컴퓨터 프로그램으로 거의 완벽한 복제 음성을 만들 수 있어요. 그래서 지금 바로 그걸 검증하고 있어요.
+
+**BÜRGERMEISTER:** Das haben wir im Radio gehört, aber ehrlich gesagt hat niemand verstanden, wie das gehen soll. Können Sie uns zeigen, woran man es erkennt?
+> 라디오에서 들었지만 솔직히 아무도 그게 어떻게 가능한지 이해 못 했어요. 어떻게 알아보는지 보여 주실 수 있나요?
+
+**HANNA:** Ich kann es erklären, sobald unsere Untersuchung fertig ist. Bis dahin bitte ich Sie: Packen Sie keine Koffer und verteilen Sie das Dokument nicht weiter. Jedes Weiterleiten macht es größer.
+> 검증이 끝나면 설명해 드릴 수 있어요. 그때까지 짐은 싸지 마시고 그 문서도 더 퍼뜨리지 마세요. 전달할 때마다 불안은 더 커집니다.
+
+**SOKOLOVA:** Ich will Ihnen glauben. Meine Tochter lebt in Riga, sie hat mir geraten zu bleiben. Aber wenn Freitag etwas passiert, dann zeige ich mit dem Finger auf Sie alle.
+> 믿고 싶어요. 딸이 리가에 사는데 머물라고 조언했어요. 하지만 금요일에 무슨 일이 생기면 여러분 모두를 손가락질할 거예요.
+
+**KALNIŅA:** Das ist Ihr gutes Recht. Ich gebe Ihnen meine direkte Nummer. Wenn jemand von der Verwaltung kommt, der einen solchen Befehl vorlegt, rufen Sie bitte sofort an, auch nachts.
+> 정당한 권리입니다. 제 직통 번호를 드리죠. 행정청에서 누가 그런 명령서를 들고 오면 밤이라도 즉시 전화해 주세요.
+
+**BÜRGERMEISTER:** Das tun wir. Frau Becker, danke für Ihre Ruhe. Bitte kommen Sie wieder, wenn Sie Ergebnisse haben.
+> 그러겠습니다. 베커 씨, 침착하게 대해 주셔서 감사합니다. 결과가 나오면 다시 와 주세요.
+
+## Szene 5 — Apotheke im Krankenhaus von Daugavpils · D-20, 다우가우필스 병원 약국
+
+**HANNA:** Guten Tag. Ich habe starke Kopfschmerzen und nichts dabei. Was können Sie mir empfehlen, ohne Rezept?
+> 안녕하세요. 두통이 심한데 약을 안 가져왔어요. 처방전 없이 무엇을 추천하시나요?
+
+**APOTHEKER:** Guten Tag, Sie sind Deutsche? Ich habe vier Jahre in Hamburg gearbeitet, in einer Apotheke am Hafen. Möchten Sie etwas gegen Spannungskopfschmerzen oder gegen Migräne? Das ist ein Unterschied.
+> 안녕하세요, 독일 분이세요? 저는 함부르크 항구 근처 약국에서 4년 일했어요. 긴장성 두통 약을 원하세요, 편두통 약을 원하세요? 차이가 있어요.
+
+**HANNA:** Eher Spannungskopfschmerz, ich habe wenig geschlafen und viel am Bildschirm gesessen. Ibuprofen vertrage ich, aber ich nehme es nur mit einer Mahlzeit.
+> 긴장성에 가까워요. 잠을 거의 못 잤고 화면을 오래 봤거든요. 이부프로펜은 잘 맞지만 식사와 함께만 먹습니다.
+
+**APOTHEKER:** Dann nehmen Sie die Vierhundert-Milligramm-Tabletten, maximal dreimal täglich, nach dem Essen. Hier ist eine Packung mit zwanzig Stück. Haben Sie Magenprobleme oder Allergien?
+> 그럼 400밀리그램 정제를 식후에 하루 최대 세 번 드세요. 20정짜리 한 통이에요. 위장 문제나 알레르기는 있으세요?
+
+**HANNA:** Nein, nichts davon. Wie viel kostet das? Und ich hätte gern noch eine Tüte Halspastillen, ich habe seit gestern Kratzen im Hals.
+> 아니요, 없어요. 얼마예요? 그리고 목캔디도 한 봉지 주세요. 어제부터 목이 칼칼해서요.
+
+**APOTHEKER:** Vier Euro fünfzig und zwei Euro neunzig, macht sieben vierzig. Das Rezept brauchen Sie nicht. Trinken Sie viel und lassen Sie das Frühstück nicht aus.
+> 4.50과 2.90이라 합쳐서 7.40이에요. 처방전은 필요 없어요. 물을 많이 드시고 아침 식사를 거르지 마세요.
+
+**SOKOLOVA:** Entschuldigen Sie, ich hatte Sie vorhin im Gemeindehaus gesehen. Darf ich etwas fragen, ganz privat, nicht für die Politik?
+> 실례합니다, 아까 마을 회관에서 뵈었어요. 정치 말고 아주 개인적인 걸 여쭤봐도 될까요?
+
+**HANNA:** Natürlich, Frau Sokolova. Ich zahle nur schnell. So, bitte, ich höre.
+> 물론이죠, 소콜로바 씨. 얼른 계산만 할게요. 자, 말씀하세요.
+
+**SOKOLOVA:** Meine Mutter ist krank, sie braucht Medikamente, und ich habe Angst, dass wir wegfahren müssen, bevor ich sie versorgen kann. Sagen Sie mir ehrlich, ob Sie wirklich glauben, dass nichts passiert.
+> 어머니가 아프셔서 약이 필요한데, 제가 돌보기 전에 떠나야 할까 봐 겁나요. 정말로 아무 일도 없을 거라고 믿으시는지 솔직히 말해 주세요.
+
+**HANNA:** Ich kann Ihnen keine Garantie geben, das wäre unehrlich. Aber ich sehe, dass der Brief zu schlecht gemacht ist, um offiziell zu sein, und ich werde in den nächsten Tagen hier sein. Wenn sich etwas ändert, sage ich es Ihnen.
+> 보장은 못 드립니다, 그건 거짓말일 테니까요. 하지만 편지는 공식문서라 하기엔 너무 조잡하고, 저는 앞으로 며칠 이곳에 있을 겁니다. 뭔가 바뀌면 말씀드리겠습니다.
+
+**SOKOLOVA:** Das reicht mir fürs Erste. Die Medikamente für meine Mutter hole ich gleich. Danke, dass Sie nicht so reden wie die im Fernsehen.
+> 일단은 그거면 충분해요. 어머니 약은 곧 받으러 갈게요. 텔레비전의 사람들처럼 말하지 않아서 고맙습니다.
+
+## Szene 6 — Hotel in Daugavpils, Lobby · D-19, 호텔 로비, 저녁
+
+**PETRAUSKAS:** Hanna Becker? Ich bin Jonas Petrauskas, Faktenchecker aus Vilnius. Frau Kalniņa hat mir gesagt, dass ich dich hier finde. Wir können uns duzen, oder? Ich bin in Hamburg aufgewachsen, bei mir ist das Standard.
+> 한나 베커? 저는 빌뉴스의 팩트체커 요나스 페트라우스카스예요. 칼니냐 국장님이 여기서 널 만날 수 있다고 하셨어요. 말 놓아도 되지? 난 함부르크에서 자라서 이게 기본이야.
+
+**HANNA:** Hallo, Jonas. Gern, dann duzen wir uns. Was führt dich hierher, mitten in den Abend?
+> 안녕, 요나스. 좋아, 그럼 말 놓자. 저녁 한가운데 여기엔 무슨 일이야?
+
+**PETRAUSKAS:** Ich habe die Tonaufnahme analysiert, die in den Gruppen kursiert. Ein Kollege hat sie mir zugespielt. Ich dachte, du hast vielleicht Zugang zu besserer Technik, und ich könnte mit meinem Bauchgefühl nachhelfen.
+> 그룹들에 돈 음성 녹음을 분석했어. 동료가 보내 줬거든. 너한테 더 좋은 장비가 있을지 모르고, 나는 직감으로 보탬이 될 수 있을 것 같아서.
+
+**HANNA:** Ich nehme jede Hilfe, aber bitte ohne Bauchgefühl allein. Was hast du bisher gefunden?
+> 도움은 뭐든 환영이지만 직감만으론 안 돼. 지금까지 뭘 찾았어?
+
+**PETRAUSKAS:** Die Atemzüge klingen komisch. Der Minister atmet in dieser Aufnahme exakt alle sieben Sekunden, wie nach einem Metronom. Außerdem verschwindet das Hintergrundrauschen immer genau dann, wenn er zu sprechen beginnt.
+> 숨소리가 이상해. 이 녹음에서 장관은 메트로놈처럼 정확히 7초마다 숨을 쉬어. 게다가 그가 말을 시작하는 바로 그 순간마다 배경 잡음이 사라져.
+
+**HANNA:** Das ist ein starkes Indiz. Echte Sprecher atmen unregelmäßig, je nach Satzlänge und Aufregung. Und ein abgeschnittenes Grundrauschen deutet auf Zusammenfügen einzelner Sprachschnipsel hin.
+> 강한 정황이네. 실제 화자는 문장 길이와 흥분에 따라 불규칙하게 숨을 쉬어. 그리고 바닥 잡음이 끊긴다는 건 음성 조각을 이어 붙였다는 신호야.
+
+**PETRAUSKAS:** Genau das dachte ich auch. Aber ich kann es vor Gericht oder in einer Pressekonferenz nicht beweisen, dafür fehlt mir das Labor. Deshalb habe ich eine Bitte: Kannst du mir helfen, einen Termin bei der Forensik der Polizei zu bekommen?
+> 나도 그렇게 생각했어. 하지만 법정이나 기자회견에서 입증하려면 연구실이 없어. 그래서 부탁이 있는데, 경찰 포렌식 연구실 예약을 잡는 걸 도와줄 수 있어?
+
+**HANNA:** Ich rufe Frau Kalniņa an. Morgen früh um acht sind wir im Labor in Riga, und du kommst mit. Aber bitte erzähl niemandem etwas, bevor wir die Ergebnisse haben.
+> 칼니냐 국장님께 전화할게. 내일 아침 8시에 리가 연구실에서 만나고, 너도 같이 가. 대신 결과가 나오기 전에는 아무한테도 말하지 마.
+
+**PETRAUSKAS:** Versprochen. Ich weiß, wie schnell Fakten kippen, wenn man zu früh darüber redet. Du siehst übrigens müde aus. Ich lade dich auf einen Tee ein.
+> 약속할게. 너무 일찍 말하면 사실이 얼마나 쉽게 뒤집히는지 알아. 그나저나 피곤해 보여. 차 한잔 살게.
+
+**HANNA:** Danke, aber ich nehme lieber einen Kräutertee und gehe früh schlafen. Morgen wird ein langer Tag.
+> 고맙지만 허브차 한 잔만 하고 일찍 잘게. 내일은 긴 하루가 될 테니까.
+
+## Szene 7 — Forensisches Labor, Riga · D-18, 리가 포렌식 연구실, 오전
+
+**TECHNIKERIN:** Guten Morgen. Frau Kalniņa hat mich schon vorgewarnt. Ich bin Dr. Liepa, Leiterin der Audiophonetik. Zeigen Sie mir bitte die Datei, ich lege sie als Erstes auf unseren Prüfstand.
+> 안녕하세요. 칼니냐 국장님이 미리 알려 주셨어요. 음향음성학 책임자 리에파 박사입니다. 파일을 보여 주세요, 가장 먼저 검증 장비에 올리겠습니다.
+
+**HANNA:** Hier ist der Datenträger, versiegelt. Das Siegel trägt die Nummer 4711, bitte quittieren Sie den Empfang, damit die Kette der Aufbewahrung lückenlos bleibt.
+> 여기 봉인된 저장 매체입니다. 봉인 번호는 4711이에요. 보관 기록이 끊기지 않도록 수령 확인을 해 주세요.
+
+**TECHNIKERIN:** Gern, ich unterschreibe und notiere die Uhrzeit. So, jetzt öffne ich die Datei im Spektrogramm. Sehen Sie diese gleichmäßigen Bänder über achttausend Hertz? Das ist untypisch für ein Telefonat.
+> 기꺼이요, 서명하고 시간을 기록하겠습니다. 자, 이제 스펙트로그램으로 파일을 엽니다. 8000헤르츠 위에 이렇게 균일한 띠가 보이세요? 통화 녹음에서는 보기 어려운 겁니다.
+
+**PETRAUSKAS:** Und die Stille zwischen den Sätzen ist komplett leer. Normalerweise gibt es dort Raumklang, Computerlüfter oder Straßengeräusche.
+> 그리고 문장 사이의 정적이 완전히 비어 있어요. 보통은 거기에 방의 울림, 컴퓨터 팬, 거리 소음이 있어야 하는데요.
+
+**TECHNIKERIN:** Richtig. Bei synthetischen Stimmen fehlt oft der natürliche Raumhall, oder er wird künstlich hinzugefügt und klingt in jeder Aufnahme gleich. Hier habe ich sogar zwei Stellen, an denen derselbe Hall dreimal kopiert wurde.
+> 맞아요. 합성 음성에는 자연스러운 공간 잔향이 없거나, 인위적으로 덧붙여져서 어떤 녹음에서든 같게 들립니다. 여기엔 같은 잔향이 세 번 복사된 부분도 두 곳 있어요.
+
+**HANNA:** Haben Sie die Stimme mit echten Reden des Ministers verglichen, etwa mit der Rede im Parlament vom Frühjahr?
+> 장관의 실제 연설과 비교하셨나요? 예를 들어 봄 의회 연설과요.
+
+**TECHNIKERIN:** Ja, ich habe vorhin Stimmmerkmale verglichen: Grundfrequenz, Sprechtempo, Pausenlängen. Die Grundfrequenz stimmt fast perfekt, aber die Formanten schwanken in der Fälschung weniger, als es bei echter Sprache der Fall ist.
+> 네, 아까 음성 특징을 비교했어요. 기본 주파수, 말속도, 쉼 길이요. 기본 주파수는 거의 완벽하게 일치하지만 포먼트의 변동이 실제 말보다 위조에서 더 적어요.
+
+**HANNA:** Dann ist es ein Klon, der aus öffentlichem Material gebaut wurde. Haben Sie Hinweise auf die Software?
+> 그럼 공개 자료로 만든 복제 음성이군요. 사용된 소프트웨어에 대한 단서가 있나요?
+
+**TECHNIKERIN:** Ein typisches Muster in den Frequenzspitzen deutet auf ein bestimmtes Verfahren hin, aber ich möchte mich nicht festlegen, bevor ich es mit Referenzdateien abgeglichen habe. Das dauert bis morgen.
+> 주파수 정점의 전형적인 패턴이 특정 방식을 시사하지만, 기준 파일과 대조하기 전에는 단정하고 싶지 않아요. 내일까지 걸립니다.
+
+**PETRAUSKAS:** Und die Metadaten? Wann wurde die Datei erstellt, und mit welchem Programm?
+> 그럼 메타데이터는요? 파일이 언제 어떤 프로그램으로 만들어졌죠?
+
+**TECHNIKERIN:** Das Erstellungsdatum ist vorgestern, die Software wurde entfernt, aber im Container liegt ein Zeitstempel, der laut UTC dreiundzwanzig Uhr vierzehn zeigt. Das stimmt nicht mit dem Zeitpunkt überein, zu dem die Datei zum ersten Mal verbreitet wurde.
+> 생성일은 그저께이고 소프트웨어 정보는 지워졌지만 컨테이너에 UTC 기준 23시 14분을 가리키는 타임스탬프가 있어요. 파일이 처음 퍼진 시점과 일치하지 않습니다.
+
+**HANNA:** Bitte schreiben Sie alles in einen Bericht, mit Hashwerten, Zeitangaben und Methoden. Ich möchte, dass jeder Schritt nachprüfbar ist, auch von einem Gericht.
+> 해시값, 시각, 방법을 모두 보고서에 적어 주세요. 법원도 포함해 모든 단계를 검증할 수 있었으면 합니다.
+
+## Szene 8 — Außenministerium, Archiv · D-18, 외무부 문서고, 오후
+
+**KALNIŅA:** Hier sind die echten Erlasse der letzten fünf Jahre, im Original. Daneben das Dokument, das im Netz kursiert. Frau Becker, Sie wollten die Aktenzeichen vergleichen.
+> 최근 5년간의 진짜 명령서 원본이에요. 옆에는 인터넷에 돈 문서가 있고요. 베커 씨는 문서번호를 비교하고 싶다고 하셨죠.
+
+**HANNA:** Ja. Bei den echten Erlassen lautet das Aktenzeichen immer «AM» plus Jahreszahl plus laufende Nummer. Die Fälschung hat «AM» und eine siebenstellige Zahl, ohne Jahreszahl. Das ist schon der erste Fehler.
+> 네. 진짜 명령서의 문서번호는 늘 «AM»에 연도와 일련번호가 붙어요. 위조본은 «AM»에 일곱 자리 숫자만 있고 연도가 없어요. 이게 첫 번째 오류입니다.
+
+**KALNIŅA:** Das hatte ich nicht bemerkt. Und die Schriftart? Ich habe sie im Verdacht, aber ich bin keine Typografin.
+> 그건 몰랐어요. 글꼴은요? 의심은 가지만 저는 타이포그래피 전문가가 아니라서요.
+
+**HANNA:** Die Fälschung nutzt eine moderne Variante der Schrift, die Ihr Haus erst seit zwei Jahren verwendet. Die Erlasse, die angeblich aus früheren Jahren stammen, tragen jedoch dieselbe Schrift. Das ist ein Anachronismus.
+> 위조본은 이곳 부처가 2년 전부터 쓰기 시작한 최신 서체를 사용해요. 그런데 이전 연도의 것이라는 명령서도 같은 서체예요. 시대착오입니다.
+
+**KALNIŅA:** Wunderbar, damit können wir arbeiten. Gibt es in den Metadaten der PDF-Datei etwas, das uns hilft?
+> 훌륭하군요, 그걸로 해 볼 수 있겠어요. PDF 메타데이터에 도움이 될 만한 게 있나요?
+
+**HANNA:** Ich habe sie mit einem einfachen Werkzeug ausgelesen: Das Dokument wurde mit einem Textprogramm erzeugt, der Verfasser steht auf «User», und das Erstellungsdatum liegt in der Nacht von vorgestern auf gestern. Interessant ist die Zeitzone.
+> 간단한 도구로 읽어 봤어요. 문서는 문서 편집기로 만들어졌고 작성자는 «User»로 되어 있으며 생성 일자는 그저께 밤에서 어제로 넘어가는 시간대예요. 흥미로운 건 표준 시간대입니다.
+
+**KALNIŅA:** Was stimmt damit nicht?
+> 시간대에 무슨 문제가 있죠?
+
+**HANNA:** Die Datei wurde im UTC-plus-eins-Format gespeichert, also in mitteleuropäischer Zeit. Wir sind hier in UTC plus zwei. Das könnte ein Versehen sein, ein Laptop mit der falschen Zone, aber im Fuß des Dokuments steht außerdem eine Uhrzeit.
+> 파일은 UTC+1 형식, 즉 중부유럽시간으로 저장됐어요. 이곳은 UTC+2고요. 시간대가 잘못 설정된 노트북 탓일 수도 있지만 문서 하단에도 시각이 적혀 있습니다.
+
+**KALNIŅA:** Zeigen Sie. Hier, unten rechts: «Ausgefertigt in Riga, um 04:17 Uhr».
+> 보여 주세요. 여기 오른쪽 아래, «리가에서 04:17시 작성»이라고 되어 있네요.
+
+**HANNA:** Und die Server-Aufzeichnung zeigt, dass die Datei erst um fünf Uhr siebzehn Ortszeit erstellt wurde. Exakt eine Stunde Unterschied. Das ist kein zufälliger Fehler, sondern ein systematischer Versatz.
+> 그런데 서버 기록은 파일이 현지 시각 5시 17분에야 생성됐다고 해요. 정확히 한 시간 차이입니다. 우연한 오류가 아니라 체계적인 어긋남이에요.
+
+**KALNIŅA:** Wer arbeitet in einer anderen Zeitzone und vergisst, sie umzustellen? Ein Fälscher, der sich nicht um Details kümmert, würde die Zeit gar nicht angeben.
+> 다른 시간대에서 일하면서 설정을 안 바꾸는 사람이 누굴까요? 세부에 신경 쓰지 않는 위조범이라면 시각을 아예 적지 않았을 텐데요.
+
+**HANNA:** Genau. Ich vermute, dass das System, mit dem die Datei erstellt wurde, zwar auf Riga eingestellt ist, aber die Uhrzeit aus einer anderen Quelle übernimmt. Ich notiere mir das als Auffälligkeit, aber noch nicht als Beweis.
+> 맞아요. 파일을 만든 시스템은 리가로 설정돼 있지만 시각은 다른 출처에서 가져온다고 추측합니다. 이상 징후로 기록하되 아직 증거라고 하지는 않겠습니다.
+
+## Szene 9 — Pressekonferenz im Ministerium · D-17, 외무부 기자회견장
+
+**KALNIŅA:** Meine Damen und Herren, ich danke Ihnen für Ihr Kommen. Das Ministerium erklärt: Die Schreiben vom vierten und fünften dieses Monats sind Fälschungen. Es gibt keine Anordnung zur Umsiedlung, und es wird keine geben.
+> 신사 숙녀 여러분, 오셔서 감사합니다. 외무부는 밝힙니다. 이달 4일과 5일 자 서한은 위조입니다. 이주 명령은 없으며 앞으로도 없을 것입니다.
+
+**PETRAUSKAS:** Frau Kalniņa, ich bin Jonas Petrauskas, Faktenchecker. Können Sie erläutern, woran Sie die Fälschung erkennen, und warum die Tonaufnahme angeblich synthetisch ist?
+> 칼니냐 국장님, 팩트체커 요나스 페트라우스카스입니다. 위조를 어떻게 알아보는지, 음성 녹음이 왜 합성이라고 하는지 설명해 주시겠어요?
+
+**KALNIŅA:** Gern. Unsere Experten haben ein unabhängiges Gutachten erstellt. Es zeigt, dass die Atempausen zu regelmäßig sind, dass das Hintergrundrauschen abgeschnitten wurde und dass Stimmmerkmale künstlich geglättet wurden. Wir veröffentlichen den Bericht noch heute.
+> 물론입니다. 전문가들이 독립 감정서를 작성했어요. 호흡 간격이 너무 규칙적이고 배경 잡음이 잘렸으며 음성 특징이 인위적으로 매끈해졌음을 보여 줍니다. 보고서는 오늘 공개하겠습니다.
+
+**JOURNALIST:** Frau Kalniņa, in deutschen Medien heißt es, die Bundesregierung wisse mehr, als sie zugibt, und decke die Aktion. Ist eine deutsche Beobachterin im Haus, die Zugang zu Ihren Akten hat?
+> 칼니냐 국장님, 독일 언론에서는 연방정부가 인정하는 것보다 더 많이 알고 은폐한다고 합니다. 국장님 서류에 접근할 수 있는 독일 참관인이 건물 안에 있습니까?
+
+**KALNIŅA:** Es gibt eine deutsche Verbindungsoffizierin im Rahmen des Sicherheitsforums. Sie hat keinen Zugang zu vertraulichen Akten. Die Behauptung, Deutschland vertusche etwas, ist ebenso unbegründet wie die Fälschung selbst.
+> 안보 포럼의 틀 안에서 독일 연락장교가 한 명 있습니다. 기밀 서류에는 접근하지 못합니다. 독일이 무언가를 은폐한다는 주장은 위조 자체만큼이나 근거가 없습니다.
+
+**JOURNALIST:** Aber die Frau war an der Stelle in Daugavpils, und man sieht sie auf Fotos neben Ihnen. Warum?
+> 하지만 그 여성은 다우가우필스 현장에도 있었고 국장님 옆에 선 사진도 있습니다. 왜죠?
+
+**KALNIŅA:** Weil sie als Beobachterin eingeladen war. Ich habe sie gebeten, die Gespräche mit den Bürgern zu begleiten, damit die Aussagen unabhängig dokumentiert sind. Das ist transparent und eine übliche Praxis.
+> 참관인으로 초청됐기 때문입니다. 시민과의 대화를 독립적으로 기록할 수 있도록 제가 동행을 요청했어요. 투명하고 통상적인 관행입니다.
+
+**PETRAUSKAS:** Eine Nachfrage: Wer hat das Dokument zuerst verbreitet? Gibt es Hinweise auf den Absender?
+> 추가 질문입니다. 누가 문서를 처음 퍼뜨렸습니까? 발신자에 관한 단서가 있나요?
+
+**KALNIŅA:** Dazu kann ich im Moment nichts sagen, weil die Ermittlungen laufen. Ich bitte die Presse um Zurückhaltung, bis wir mehr wissen. Vielen Dank.
+> 수사가 진행 중이라 지금은 말씀드릴 수 없습니다. 더 알게 될 때까지 언론의 자제를 부탁드립니다. 감사합니다.
+
+## Szene 10 — Terrasse vor dem Ministerium · D-17, 외무부 앞 테라스, 저녁
+
+**PETRAUSKAS:** Das lief besser, als ich dachte. Aber hast du gesehen, wie schnell die Journalisten wieder bei der Frage waren, was Deutschland verschweigt? Das ist nicht organisch, jemand füttert sie.
+> 생각보다 잘됐어. 하지만 기자들이 독일이 뭘 숨기느냐는 질문으로 얼마나 빨리 돌아갔는지 봤어? 자연스럽지 않아, 누가 먹이를 주고 있어.
+
+**HANNA:** Das habe ich gesehen. Ich finde auch seltsam, dass der erste Fragesteller die Details über Daugavpils kannte, obwohl dort keine Presse war. Jemand muss ihm Fotos geschickt haben.
+> 나도 봤어. 다우가우필스에 언론이 없었는데도 첫 질문자가 그곳 세부 사정을 안 것도 이상해. 누가 사진을 보냈을 거야.
+
+**PETRAUSKAS:** Ich frage in meiner Redaktion nach, ob der Mann bei einem Portal arbeitet, das Geld von einer Beratungsfirma bekommt. Wenn ich einen Namen habe, melde ich mich.
+> 그 사람이 컨설팅 회사에서 돈을 받는 포털에서 일하는지 편집부에 물어볼게. 이름을 알면 연락할게.
+
+**HANNA:** Danke. Ich gehe jetzt noch einmal die Metadaten durch. Mir geht diese eine Stunde nicht aus dem Kopf.
+> 고마워. 나는 메타데이터를 다시 훑어볼게. 그 한 시간이 머리에서 떠나질 않아.
+
+**PETRAUSKAS:** Eine Stunde? Meinst du die Zeitzone, die du vorhin erwähnt hast?
+> 한 시간? 아까 말한 시간대 이야기야?
+
+**HANNA:** Genau. Im Dokument steht 04:17 Uhr, die Datei entstand aber um 05:17 Uhr Ortszeit. Das ist exakt ein Stundenversatz, und er wiederholt sich im Fuß des Textes. Ein Fehler würde schwanken. Das hier ist Methode.
+> 맞아. 문서에는 04:17이라고 적혀 있는데 파일은 현지 시각 05:17에 만들어졌어. 정확히 한 시간 차이고 본문 하단에 반복돼. 실수라면 흔들렸을 거야. 이건 방법이야.
+
+**PETRAUSKAS:** Dann sollten wir das Muster in anderen Fälschungen suchen, falls es weitere gibt. Ich würde jede Datei, jede Uhrzeit sammeln und nebeneinanderlegen.
+> 그럼 다른 위조물이 더 있다면 그 패턴을 찾아봐야겠네. 모든 파일과 시각을 모아서 나란히 놓아 볼게.
+
+**HANNA:** Ja, und ich schreibe heute Abend den Tagesbericht an Berlin. Ich nenne die Zeitverschiebung, aber nicht, was ich daraus vermute. Das behalte ich vorerst für mich.
+> 그래, 나는 오늘 저녁 베를린에 일일 보고서를 쓸게. 시간 차이는 적되 그걸로 무엇을 추측하는지는 일단 말하지 않을게.
+
+**PETRAUSKAS:** Vorsichtig. Das gefällt mir. Gute Nacht, Hanna, und danke, dass du mich ernst genommen hast.
+> 신중하군. 마음에 들어. 잘 자, 한나. 나를 진지하게 받아 줘서 고마워.
+
+## Schlüsselausdrücke (핵심 표현)
+
+| # | Deutsch | 한국어 |
+|---|---|---|
+| 1 | der Räumungsbefehl | 퇴거 명령서 |
+| 2 | eine Gegendarstellung veröffentlichen | 반박문을 공개하다 |
+| 3 | forensisch untersuchen | 포렌식으로 분석하다 |
+| 4 | die Kette der Aufbewahrung lückenlos halten | 보관 사슬을 끊김 없이 유지하다 |
+| 5 | ein Spektrogramm erstellen | 스펙트로그램을 만들다 |
+| 6 | eine synthetische Stimme | 합성 음성 |
+| 7 | ein Zeitstempel im Container | 컨테이너 안의 타임스탬프 |
+| 8 | die Metadaten auslesen | 메타데이터를 읽어 내다 |
+| 9 | ein systematischer Versatz | 체계적인 어긋남 |
+| 10 | ein Anachronismus | 시대착오 |
+| 11 | das Aktenzeichen vergleichen | 문서번호를 대조하다 |
+| 12 | ein Gutachten erstellen | 감정서를 작성하다 |
+| 13 | etwas vertuschen | 무언가를 은폐하다 |
+| 14 | gegen Spannungskopfschmerzen | 긴장성 두통에 |
+| 15 | nach dem Essen einnehmen | 식후에 복용하다 |
+
+## 화 끝 한 줄 (Cliffhanger)
+한나는 위조된 퇴거 명령서 말미의 «04:17 Uhr»와 서버 기록의 05:17을 나란히 놓고, 한 시간의 어긋남이 실수가 아니라 누군가의 습관이라는 사실에 등골이 서늘해진다.

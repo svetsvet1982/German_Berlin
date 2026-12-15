@@ -63,6 +63,12 @@
 **HANNA:** Zählen Sie bis zehn, innerlich. Das ist die längste Zeit, die Menschen schweigen können, ohne etwas zu sagen, das sie eigentlich sagen wollten.
 > 속으로 열까지 세세요. 사람들이 정말 하고 싶었던 말을 하지 않고 침묵할 수 있는 가장 긴 시간이에요.
 
+**BERZINA:** Zehn Sekunden fühlen sich wie eine Ewigkeit an, aber ich versuche es. Und wenn er etwas Falsches sagt, unterbreche ich ihn nicht?
+> 10초는 영원처럼 느껴지겠지만 해 볼게요. 그가 틀린 말을 하면 끊지 않나요?
+
+**HANNA:** Nicht sofort. Ich notiere es mir und frage später: "Können wir noch einmal zu dem Jahr zurückgehen?" So muss er sein Gesicht nicht verlieren, und wir bekommen trotzdem die richtige Zahl.
+> 바로는 안 끊어요. 적어 두었다가 나중에 "그 해로 다시 돌아가 볼까요?"라고 묻죠. 그러면 그분이 체면을 잃지 않아도 되고 정확한 숫자도 얻어요.
+
 ## Szene 2 — Eingang des Seniorenzentrums «Haus am Wald» · 요양 센터 «숲 속의 집» 입구, 오전 열 시
 
 **PFLEGERIN:** Guten Morgen, Sie sind Besucherinnen? Haben Sie sich angemeldet? Ich frage, weil Herr Ozols noch nicht lange bei uns ist und wir die Besucherliste für neue Bewohner sorgfältig führen.
@@ -151,6 +157,12 @@
 **OZOLS:** Wer hat Ihnen das gesagt, Frau Wrońska? Ja, ich ahne es. Sie hat das Talent, jeden Satz so zu behalten, dass er später vor Gericht standhält.
 > 누가 그 말을 했죠, 브론스카 박사겠군요? 그럴 줄 알았어요. 그녀는 모든 문장을 나중에 법정에서 버티도록 기억하는 재능이 있어요.
 
+**HANNA:** Wir haben miteinander geschrieben, ja, aber nur über Fachliches. Sie hält große Stücke auf Sie. Ich habe den Eindruck, sie hat sich in all den Jahren Sorgen gemacht.
+> 서로 글을 주고받았지만 전문적인 이야기뿐이었어요. 박사님은 당신을 아주 높이 평가해요. 그동안 내내 걱정하셨다는 인상을 받았습니다.
+
+**OZOLS:** Sorgen sind die Währung der Archivare. Sagen Sie ihr, dass ich Kartoffeln esse und keine Papiere, und dass das Letztere ihr zuliebe.
+> 걱정은 아키비스트들의 통화죠. 저는 감자를 먹고 서류는 안 먹는다고, 그리고 서류는 그분을 생각해서라고 전해 주세요.
+
 ## Szene 4 — Poliklinik, Anmeldung · 진료소 접수, 오후 두 시 반
 
 **SCHWESTER:** Guten Tag. Sie haben einen Termin? Bitte Ihre Versichertenkarte und den Überweisungsschein. Wie ist der Name?
@@ -161,6 +173,12 @@
 
 **SCHWESTER:** Ja, ich finde Sie. Dr. Liepiņš ist leider eine halbe Stunde im Verzug, ein Notfall. Möchten Sie warten, oder soll ich Sie auf Donnerstag legen? Da ist um neun Uhr fünfzehn noch etwas frei.
 > 네, 찾았습니다. 리에피냐 선생님이 응급 환자 때문에 30분 늦어지고 있어요. 기다리시겠어요, 아니면 목요일로 옮길까요? 그날 9시 15분에 자리가 있어요.
+
+**HANNA:** Entschuldigen Sie, wenn ich nachfrage: Muss man den Überweisungsschein auch später noch vorzeigen, oder bleibt er bei Ihnen in der Praxis?
+> 번거롭게 해서 죄송하지만 여쭤볼게요. 진료 의뢰서는 나중에도 제시해야 하나요, 아니면 진료소에 남나요?
+
+**SCHWESTER:** Er bleibt bei uns in der Akte, Sie bekommen eine Kopie für den Patienten. Der Arzt schreibt seinen Befund darauf, den braucht das Pflegeheim dann für die Medikamente.
+> 저희 기록에 남고 환자분은 사본을 받으세요. 의사가 소견을 거기 적으면 요양 센터가 약 처방에 그걸 씁니다.
 
 **OZOLS:** Ich sitze hier lieber ein bisschen länger, als die Fahrt noch einmal zu machen. Aber ich möchte meine Begleiterin nicht aufhalten, Frau Becker.
 > 이 차를 한 번 더 타느니 조금 더 앉아 있는 쪽이 나아요. 하지만 동행하신 베커 씨를 붙잡고 싶지는 않습니다.
@@ -173,6 +191,12 @@
 
 **OZOLS:** Dann bleibe ich bei Herrn Dr. Liepiņš und warte heute, wenn es nicht mehr als dreißig Minuten sind. Sonst gehe ich nach Hause, falls man das noch so nennen darf.
 > 그럼 리에피냐 선생님으로 하겠습니다. 30분을 넘기지 않으면 오늘 기다리죠. 그렇지 않으면 집으로 가겠어요. 아직 그렇게 부를 수 있다면요.
+
+**HANNA:** Ich schreibe mir die Telefonnummer der Praxis auf, falls der Termin sich noch einmal ändert. Dann kann ich im Heim Bescheid sagen.
+> 예약이 또 바뀔 때를 대비해서 진료소 전화번호를 적어 둘게요. 그러면 센터에 알려 줄 수 있어요.
+
+**SCHWESTER:** Gern, die Nummer steht unten auf dem Zettel. Wenn Sie anrufen, sagen Sie bitte den Namen des Patienten und das Geburtsdatum, sonst darf ich keine Auskunft geben.
+> 물론이죠. 번호는 쪽지 아래에 있어요. 전화하실 때는 환자 이름과 생년월일을 말씀해 주세요. 그러지 않으면 정보를 드릴 수 없습니다.
 
 **SCHWESTER:** Das ist in Ordnung. Nehmen Sie bitte im Wartezimmer Platz, ich rufe Sie auf. Und Ihr Formular: Bitte füllen Sie die Rückseite noch aus, mit Adresse und Telefonnummer.
 > 알겠습니다. 대기실에 앉아 계세요, 호명하겠습니다. 그리고 서식은 뒷면에 주소와 전화번호를 마저 적어 주세요.
@@ -227,6 +251,12 @@
 **OZOLS:** Ich habe nachgeschlagen. Er stand dort, auf Blatt vierzig-irgendetwas. Ich durfte es ihr nicht sagen, ich durfte es nicht einmal aufschreiben. Seitdem schlafe ich nicht mehr ruhig, auch wenn mir das niemand glaubt.
 > 찾아봤어요. 40 몇 장에 있었습니다. 말해 줄 수 없었고 적어 줄 수도 없었어요. 그 뒤로 편히 잠들지 못해요. 아무도 믿지 않겠지만요.
 
+**HANNA:** Wissen Sie, was aus ihr geworden ist?
+> 그분은 그 뒤 어떻게 되셨는지 아세요?
+
+**OZOLS:** Sie ist vor drei Jahren gestorben, ohne dass ich es ihr sagen konnte. Ihre Tochter war bei der Beerdigung, und ich habe mich nicht hingewagt. Das ist, was ich damit meine, wenn ich sage, ich schlafe nicht ruhig.
+> 3년 전에 돌아가셨는데 끝내 말씀드리지 못했어요. 따님이 장례식에 있었고 저는 감히 가지 못했죠. 편히 잠들지 못한다는 말은 그런 뜻이에요.
+
 **HANNA:** Ich glaube Ihnen. Und ich will Ihnen etwas sagen, das ich in meinem Beruf selten sage: Dass Sie dieses Blatt damals nicht herausgeben durften, macht Sie nicht zu dem, der es entfernt hat. Sie sind derjenige, der kopiert hat.
 > 믿어요. 그리고 제 직업에서는 잘 하지 않는 말을 하고 싶어요. 그 장을 그때 내줄 수 없었다는 사실이 당신을 그것을 없앤 사람으로 만들지 않습니다. 당신은 복사한 사람이에요.
 
@@ -251,6 +281,12 @@
 **OZOLS:** Dieses Wort höre ich selten von Menschen aus Behörden. Es klingt wie eine Rechnung, die jemand zu begleichen bereit ist.
 > 관청 사람에게서 그 말은 좀처럼 듣지 못해요. 누군가 치르려는 청구서처럼 들리는군요.
 
+**HANNA:** Ich möchte Sie noch etwas fragen, wenn es Ihnen recht ist. Wenn Sie heute von vorn beginnen könnten, was würden Sie anders machen?
+> 괜찮으시다면 하나 더 여쭤볼게요. 오늘 처음부터 다시 시작할 수 있다면 무엇을 다르게 하시겠어요?
+
+**OZOLS:** Ich hätte den ersten Brief nicht unterschrieben. Das klingt einfach, aber es hätte mich die Stelle gekostet, die Rente, und vermutlich meinen Ruf. Ich war feige im richtigen Moment, und das ist der schlimmste Zeitpunkt dafür.
+> 첫 번째 편지에 서명하지 않았을 거예요. 간단하게 들리겠지만 일자리와 연금, 아마 평판까지 잃었겠죠. 저는 가장 중요한 순간에 비겁했고, 그때가 가장 나쁜 시기였습니다.
+
 **SCHWESTER:** Herr Ozols, bitte, Zimmer drei. Der Herr Doktor ist jetzt bereit.
 > 오졸스 씨, 3번 진료실로 오세요. 선생님이 이제 준비되셨습니다.
 
@@ -264,6 +300,12 @@
 
 **BERZINA:** Ich habe die Tür geschlossen. Dann sind wir unter uns, solange keine Pflegerin Tee bringt.
 > 문은 닫았어요. 간호사가 차를 가져오지 않는 한 우리끼리예요.
+
+**OZOLS:** Setzen Sie sich, wohin Sie wollen, nur nicht auf das Bett. Die Matratze ist vom Staat und hat ihre Eigenheiten.
+> 어디든 앉으세요, 침대만 빼고요. 매트리스는 국가 지급인데 나름 사정이 있어서요.
+
+**HANNA:** Dann nehme ich den Stuhl am Fenster, wenn ich darf. Ich sehe gern auf die Kiefern, wenn jemand etwas Schweres erzählt.
+> 허락하신다면 창가 의자에 앉을게요. 누가 무거운 이야기를 할 때는 소나무를 바라보는 게 좋아서요.
 
 **HANNA:** Herr Ozols, ich möchte Sie bitten, etwas für mich zu tun. Sie müssen nicht, aber es wäre mir wichtig. Haben Sie Namen aus den Blättern im Kopf, die Sie nie aufgeschrieben haben, weil man sie nirgends hätte hinterlegen dürfen?
 > 오졸스 씨, 부탁이 하나 있어요. 꼭 하셔야 하는 건 아니지만 저에게는 중요합니다. 어디에도 맡길 수 없어서 한 번도 적지 못한 이름들이 머릿속에 있으신가요?
@@ -310,6 +352,12 @@
 **OZOLS:** Dann haben Sie etwas, das viele seiner Enkel nicht haben. Ich nenne das Mut, Sie vielleicht Pflichtbewusstsein. Der Unterschied ist, glaube ich, nicht groß.
 > 그렇다면 그의 많은 손주들에게 없는 걸 갖고 계시네요. 저는 그걸 용기라 부르고, 당신은 책임감이라 부르겠죠. 그 차이는 크지 않다고 생각해요.
 
+**BERZINA:** Herr Ozols, darf ich fragen, ob die Namen, die Sie genannt haben, in den Blättern stehen, die man gelöscht hat, oder in denen, die noch im Archiv sind?
+> 오졸스 씨, 말씀하신 이름들이 지워진 장에 있는지, 아직 기록원에 있는 장에 있는지 여쭤봐도 될까요?
+
+**OZOLS:** In denen, die gelöscht wurden, jeder einzelne. Deshalb kenne ich sie auswendig. Wer weiß, dass er der Letzte ist, der einen Namen kennt, lernt ihn wie ein Kind das Alphabet.
+> 지워진 장에 한 명도 빠짐없이 있어요. 그래서 외우고 있죠. 이름을 아는 마지막 사람이라는 걸 아는 사람은 아이가 알파벳을 배우듯 그걸 익히게 됩니다.
+
 ## Szene 7 — Ozols' Zimmer, gegen Ende des Besuchs · 오졸스의 방, 방문이 끝날 무렵
 
 **PFLEGERIN:** Entschuldigung, ich bringe Tee. Ich wollte nicht stören, Herr Ozols, aber es ist gleich Zeit fürs Abendessen, und Sie haben noch Ihre Tabletten nicht genommen.
@@ -317,6 +365,15 @@
 
 **OZOLS:** Danke, Schwester. Ich nehme sie gleich. Stellen Sie den Tee bitte dorthin, und sagen Sie in der Küche, dass ich heute ausnahmsweise Besuch zum Essen habe, falls die Damen bleiben wollen.
 > 고마워요, 간호사님. 곧 먹을게요. 차는 저기 놓아 주시고, 부엌에는 오늘 예외적으로 손님과 식사하게 될 수도 있다고 말해 주세요. 두 분이 계시고 싶다면요.
+
+**PFLEGERIN:** Soll ich noch etwas bringen? Ich habe Zitronenwasser, wenn die Damen keinen Tee mögen.
+> 더 필요한 게 있으세요? 차를 안 좋아하시면 레몬수가 있어요.
+
+**BERZINA:** Zitronenwasser wäre schön, vielen Dank. Und könnten Sie uns sagen, wann der Bus nach Mežaparks zurück in die Stadt fährt?
+> 레몬수면 좋겠어요, 고맙습니다. 그리고 메자파르크스에서 시내로 가는 버스가 몇 시에 있는지 알려 주시겠어요?
+
+**PFLEGERIN:** Alle zwanzig Minuten, die Haltestelle liegt direkt vor dem Tor. Der nächste fährt um fünf nach sechs.
+> 20분마다 있고 정류장은 정문 바로 앞이에요. 다음 버스는 6시 5분입니다.
 
 **PFLEGERIN:** Das lässt sich einrichten, wenn Sie es vorher ankündigen. Aber die Besuchszeit endet um achtzehn Uhr, das muss ich Ihnen leider sagen.
 > 미리 알려 주시면 그렇게 할 수 있어요. 다만 방문 시간은 18시에 끝납니다. 죄송하지만 말씀드려야 해요.
@@ -332,6 +389,12 @@
 
 **OZOLS:** Weil Sie keine einzige Frage gestellt haben, auf die ich mit Ja oder Nein hätte antworten können. Wer so fragt, will nicht gewinnen, sondern wissen. Hier, in dem Schrank, unter den Hemden.
 > 예, 아니오로 답할 수 있는 질문을 단 하나도 하지 않으셨기 때문이에요. 그렇게 묻는 사람은 이기려는 게 아니라 알려는 거죠. 여기 장롱 안, 셔츠 밑에 있어요.
+
+**BERZINA:** Das ist wahr. Ich habe Sie vorhin beobachtet. Sie haben keine einzige Frage mit "Warum" begonnen.
+> 맞아요. 아까 지켜봤는데 '왜'로 시작한 질문이 하나도 없었어요.
+
+**HANNA:** Weil "Warum" ein Mensch hört wie "Rechtfertige dich". "Wie war das für Sie?" öffnet eine Tür, "Warum haben Sie das getan?" stellt jemanden davor.
+> '왜'는 사람이 '변명해 봐'로 듣거든요. "그건 당신에게 어땠나요?"는 문을 열어 주고, "왜 그렇게 하셨나요?"는 사람을 문 앞에 세워 놔요.
 
 **BERZINA:** Ein Umschlag. Fest zugeklebt, ohne Absender. Und darauf steht eine Adresse.
 > 봉투네요. 단단히 붙어 있고 보내는 사람은 없고. 겉면에 주소가 적혀 있어요.
@@ -361,6 +424,12 @@
 
 **BERZINA:** Sie haben zum ersten Mal den Namen Ihres Großvaters genannt, vor einem Mann, der ihn kannte. Hatten Sie Angst?
 > 처음으로 외조부의 이름을 그를 알던 사람 앞에서 말씀하셨어요. 무섭지 않았어요?
+
+**HANNA:** Ein bisschen mehr, ja. Aber ich habe auch begriffen, dass ich meine Familie nicht mehr als Privatsache behandeln kann, wenn ich diese Arbeit ernst nehme.
+> 조금 더요. 하지만 이 일을 진지하게 한다면 가족을 사적인 문제로만 다룰 수 없다는 것도 깨달았어요.
+
+**BERZINA:** Das ist der Satz, den ich in Interviews selten höre. Wenn Sie Hilfe brauchen, ich bin nicht nur Journalistin, ich bin auch jemand, der zuhören kann.
+> 인터뷰에서는 잘 듣지 못하는 말이에요. 도움이 필요하면, 저는 기자이기 전에 들을 줄 아는 사람이에요.
 
 **HANNA:** Mehr als bei einem Verhör, ehrlich gesagt. Aber ein Zeuge erzählt nur dann Dinge, die er nie jemandem erzählt hat, wenn er das Gefühl hat, dass das Gegenüber auch etwas riskiert.
 > 솔직히 심문 때보다 더요. 하지만 증인은 상대도 뭔가를 걸었다고 느낄 때에만 아무에게도 말한 적 없는 이야기를 합니다.

@@ -4,7 +4,7 @@
 - 무대: 베를린 — BND 회의실, 동물원역(Zoologischer Garten), 티어가르텐 공원, 의사당 근처 카페
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 감시 연락 절차(브러시 컨택과 접선 신호)
-- 일상 대화 장면: Szene 3 (역 자동발매기 앞에서 표 사기), Szene 4 (포장마차 소시지 주문), Szene 6 (공원 벤치 잡담), Szene 8 (카페 주문)
+- 일상 대화 장면: Szene 3 (역 자동발매기 앞에서 표 사기), Szene 4 (포장마차 소시지 주문), Szene 6 (공원 벤치 잡담), Szene 9 (카페 주문)
 - 이전 화 요약: 명부의 숫자열은 가명 + 등록 번호 + 금액 구조로 풀렸다. 팔크의 암구호가 열쇠였고, 143줄 중 140개가 보관소 번호와 일치했지만 4471/68 한 줄만 풀리지 않았다. 한나는 어머니 집에서 보관소 이야기를 꺼냈다가 화제 전환을 당했다.
 - 다음 화 후크: 토비아스가 건넨 쪽지에는 «Dmitri Lenz steht auf der Spenderliste der Stiftung»이라고 적혀 있다.
 
@@ -192,6 +192,12 @@
 **HANNA:** Es ist ein schöner Platz, Herr Wendt. Die Enten dort drüben sehen aus, als würden sie auf ihre Brotkrümel warten, und dabei ist heute gar kein Wochenende.
 > 좋은 자리네요, 벤트 씨. 저쪽 오리들은 빵 부스러기를 기다리는 것처럼 보이는데 오늘은 주말도 아니잖아요.
 
+**TOBIAS:** Das Wetter ist besser als angekündigt, und das beruhigt mich ein wenig. Als Kind habe ich hier mit meinem Großvater die Enten gefüttert, am Sonntag nach der Kirche.
+> 날씨가 예보보다 좋아서 조금 안심이 돼요. 어렸을 때 일요일 예배 뒤에 할아버지와 여기서 오리에게 먹이를 줬어요.
+
+**HANNA:** Das ist eine schöne Erinnerung. Ich kenne das Gefühl, wenn ein Ort einen an früher erinnert, besonders wenn man gerade nicht so recht weiß, wo man hingehört.
+> 좋은 추억이네요. 장소가 옛날을 떠올리게 하는 그 느낌을 알아요, 특히 지금 내가 어디에 속하는지 잘 모르겠을 때요.
+
 **TOBIAS:** Danke, dass Sie gekommen sind. Ich habe zwei Nächte kaum geschlafen. Ich wusste nicht, ob Sie überhaupt kommen würden, nachdem ich Sie im Archiv angelogen habe.
 > 와 주셔서 감사합니다. 이틀 밤 동안 거의 못 잤어요. 보관소에서 제가 거짓말을 했는데도 오실지 알 수 없었어요.
 
@@ -272,7 +278,39 @@
 **TOBIAS:** Ihnen auch. Und vergessen Sie Ihre Handschuhe nicht, sie sehen wertvoll aus.
 > 그쪽도요. 그리고 장갑 잊지 마세요, 값져 보여요.
 
-## Szene 8 — Café am Reichstagufer · 의사당 옆 카페, 오후 다섯 시
+## Szene 8 — Straße des 17. Juni · 대로변 주차 구역, 오후 네 시 반
+
+**YUSUF:** Da bist du ja. Ich habe dich bis zum Ausgang begleitet und dann den Abstand vergrößert, wie besprochen. Hast du die Zeitung?
+> 왔구나. 출구까지 따라가다가 약속대로 간격을 넓혔어. 신문은 갖고 있어?
+
+**HANNA:** Hier, ungeöffnet, mit der Tasche zugezogen. Wie sah es von deiner Seite aus? Hat jemand von Tobias Notiz genommen?
+> 여기요, 안 열었고 가방도 닫아 놨어. 네 쪽에서는 어땠어? 누가 토비아스를 눈여겨봤어?
+
+**YUSUF:** Eine Frau mit Kinderwagen ist zweimal denselben Weg gegangen, aber sie hat dabei telefoniert und sich nie umgedreht. Ich denke, sie war ahnungslos. Das ist keine Garantie, aber mein Bauchgefühl sagt es.
+> 유모차를 끈 여자가 같은 길을 두 번 지나갔는데, 통화하면서 한 번도 뒤돌아보지 않았어. 아무것도 몰랐던 것 같아. 보장은 아니지만 내 직감은 그래.
+
+**HANNA:** Ich hätte sie als Erste verdächtigt. Wer mit Kinderwagen im Kreis geht, hat entweder ein Baby oder ein Motiv.
+> 나도 제일 먼저 의심했을 거야. 유모차를 끌고 같은 곳을 도는 사람은 아기가 있거나 동기가 있거나 둘 중 하나지.
+
+**YUSUF:** Das habe ich auch gedacht, aber sie hat das Baby gestillt, glaub mir. Außerdem ist kein Fahrzeug langsam neben dem Weg hergefahren, und es gab keinen Fotografen.
+> 나도 그렇게 생각했는데 그녀는 아기에게 젖을 물렸어, 믿어. 그리고 길을 따라 천천히 가던 차도 없었고 사진 찍는 사람도 없었어.
+
+**HANNA:** Dann war es sauber. Trotzdem fahren wir nicht auf direktem Weg zurück, wir nehmen zwei Umwege. Wer mitgelesen hat, was Tobias auf dem Zettel schreibt, soll uns nicht bis zur Pforte folgen.
+> 그럼 깨끗했네. 그래도 곧장 돌아가진 않고 두 번 돌아서 가자. 토비아스가 쪽지에 쓴 걸 누가 엿봤다면 정문까지 따라오게 해선 안 되니까.
+
+**YUSUF:** Ich fahre. Du liest nichts, bevor wir im Haus sind, auch wenn es dich in den Fingern juckt.
+> 내가 운전할게. 손이 근질거려도 건물에 들어가기 전에는 읽지 마.
+
+**HANNA:** Ich bin selbst überrascht, wie geduldig ich bin. Das liegt am Zettel, er macht mich ruhiger, nicht nervöser.
+> 내가 이렇게 참을성 있다는 게 놀라워. 쪽지 때문이야, 불안하게 하기보다 오히려 차분하게 해.
+
+**YUSUF:** Oder an der Currywurst, die ich dir nicht abgegeben habe. Wenn du verhungerst, kannst du nicht denken.
+> 아니면 내가 안 나눠 준 커리부어스트 때문이겠지. 굶으면 생각을 못 하잖아.
+
+**HANNA:** Dann hol mir nachher einen Tee, und wir sind quitt. Fahr bitte vorsichtig, wir haben heute schon genug Aufsehen erregt.
+> 그럼 나중에 차 한 잔 가져다줘, 그럼 비긴 거야. 조심해서 운전해, 오늘은 이미 충분히 눈길을 끌었어.
+
+## Szene 9 — Café am Reichstagufer · 의사당 옆 카페, 오후 다섯 시
 
 **KELLNER:** Guten Tag, möchten Sie etwas trinken? Die Karte liegt auf dem Tisch, und der Kuchen des Tages ist Käsekuchen mit Himbeeren.
 > 안녕하세요, 마실 걸 드릴까요? 메뉴판은 탁자에 있고 오늘의 케이크는 라즈베리 치즈케이크예요.
@@ -319,10 +357,19 @@
 **OSKAR:** Selbstverständlich, ich leite sie dir noch heute Abend weiter. Danke, Hanna, du hast mir eine schlaflose Nacht erspart, oder eine schlimmere.
 > 물론이지, 오늘 저녁에 전달할게. 고마워, 한나. 잠 못 자는 밤을 하나 덜어 줬어. 아니면 더 나쁜 밤을.
 
+**OSKAR:** Eine Frage noch, wenn ich darf: Wenn du mir sagst, ich solle nicht zusagen, was soll ich meinem Chef erzählen? Er fragt mich jeden zweiten Tag nach dem Terminkalender.
+> 하나만 더 물을게. 수락하지 말라고 하면 의원님께는 뭐라고 말해야 해? 이틀에 한 번은 일정을 물으시거든.
+
+**HANNA:** Sag ihm, dass der Termin mit einem anderen Abend kollidiert und dein Büro ihn prüft. Das ist nicht gelogen, es ist nur nicht die ganze Wahrheit. Und sag es freundlich, dann glaubt er es.
+> 다른 저녁 일정과 겹쳐서 사무실에서 검토 중이라고 말해. 거짓말은 아니고 전부 말하지 않는 것뿐이야. 그리고 친절하게 말하면 믿을 거야.
+
+**OSKAR:** Das kann ich. Ich lerne langsam, dass in diesem Gebäude jede Antwort eine Teilwahrheit ist. Sag mir bitte Bescheid, wenn ich ruhiger schlafen kann.
+> 그건 할 수 있어. 이 건물에서는 모든 대답이 부분적인 진실이라는 걸 서서히 배우는 중이야. 내가 더 편히 잘 수 있게 되면 알려 줘.
+
 **HANNA:** Der Kuchen kommt gleich. Iss in Ruhe, und denk daran: kein Wort davon im Büro, auch nicht zu deinem Chef.
 > 케이크 곧 나와. 천천히 먹어. 그리고 기억해, 사무실에서는 한 마디도 하지 마, 의원님에게도.
 
-## Szene 9 — Besprechungsraum · BND 회의실, 저녁
+## Szene 10 — Besprechungsraum · BND 회의실, 저녁
 
 **KONRAD:** Da seid ihr beide. Erzählt mir zuerst, ob es Zwischenfälle gab, und dann zeigt mir, was Tobias dagelassen hat.
 > 둘 다 왔구나. 먼저 돌발 상황이 있었는지 말하고, 그다음에 토비아스가 남긴 걸 보여 다오.
@@ -371,6 +418,12 @@
 
 **HANNA:** Und ich bringe Judith auf den Stand, sie muss wissen, dass wir einen Zeugen haben, dessen Aussage nicht von uns beeinflusst wurde. Das ist die erste Frage, die ein Gericht stellt.
 > 그리고 유디트에게 현황을 알릴게요. 우리가 영향을 주지 않은 증인이 있다는 걸 알아야 해요. 법원이 던지는 첫 질문이니까요.
+
+**YUSUF:** Eine Sache noch: Die Zeitung ist von heute, die Seitenränder sind frisch geschnitten. Das spricht dafür, dass er sie wirklich gekauft hat und nicht aus einem Altpapiercontainer fischte.
+> 한 가지 더요. 신문은 오늘 자고 가장자리가 갓 잘린 상태예요. 폐지함에서 건진 게 아니라 정말 산 거라는 쪽에 무게가 실려요.
+
+**HANNA:** Und die Schrift zittert nicht, weil er sie vorher geübt hätte, sondern weil er sie im Stehen geschrieben hat. Das passt zu der Geschichte, die er mir erzählt hat.
+> 글씨가 떨리는 건 연습해서가 아니라 서서 썼기 때문이야. 그가 내게 해 준 이야기와 맞아.
 
 **KONRAD:** Gut. Morgen früh um neun sehen wir uns wieder, bis dahin schlaft ihr bitte beide, auch wenn es schwerfällt. Ein müder Kopf verwechselt Zufall mit Plan.
 > 좋다. 내일 아침 아홉 시에 다시 보자. 그때까지 둘 다 자라, 힘들어도. 피곤한 머리는 우연과 계획을 혼동하니까.

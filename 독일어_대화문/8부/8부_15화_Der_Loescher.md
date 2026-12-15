@@ -62,6 +62,18 @@
 **PAUL:** Gut, dann steht unsere Strategie. Wir bauen die Kette mit ihm gemeinsam auf, Stufe für Stufe, und achten darauf, an welcher Stufe seine Antworten zäh werden.
 > 좋아요, 그럼 전략이 서네요. 그와 함께 사슬을 단계별로 쌓아 올리며 어느 단계에서 대답이 더뎌지는지 살핍니다.
 
+**HANNA:** Noch eine Frage an dich, Yusuf. Lässt sich ausschließen, dass die Fernwartung von jemandem außerhalb des Dienstes über das Netz des Dienstes ausgeführt wurde? Ich möchte nicht, dass uns Kellner später sagt, es sei ein Hackerangriff gewesen.
+> 유수프, 질문 하나 더. 원격 유지보수가 기관 밖의 누군가에 의해 기관 망을 통해 실행되었을 가능성을 배제할 수 있어? 나중에 켈너가 해킹 공격이었다고 말하는 건 원치 않아.
+
+**YUSUF:** Ausschließen kann ich es nicht zu hundert Prozent, aber die Sitzungen folgen einem festen Dienstplan mit Anmeldungen innerhalb der regulären Zertifikatskette. Ein Angreifer würde nicht jeden ersten Sonntag im Monat pünktlich um zwei Uhr vierzehn erscheinen.
+> 100퍼센트 배제할 수는 없지만, 세션은 정식 인증서 사슬 안에서 로그인하는 고정 근무 일정을 따라요. 공격자라면 매달 첫째 일요일 2시 14분에 정확히 나타나지는 않을 거예요.
+
+**PAUL:** Das ist ein gutes Argument, das ich notieren werde. Planmäßigkeit spricht für Dienstbetrieb und gegen Angriff. Ein Gericht versteht diese Logik.
+> 좋은 논거라 기록하겠습니다. 정기성은 업무 운영을 뒷받침하고 공격이라는 주장에는 불리합니다. 법원은 이 논리를 이해해요.
+
+**JUDITH:** Dann bitte ich dich, Yusuf, die Auswertung so zu formulieren, dass sie auch für Nicht-Techniker verständlich bleibt. Ein Richter muss die Kette in drei Sätzen erklären können.
+> 그럼 유수프, 분석을 비전문가도 이해할 수 있게 써 줘. 판사가 사슬을 세 문장으로 설명할 수 있어야 해요.
+
 ## Szene 2 — Dieselbe Besprechung, Wrońska stößt dazu · 같은 방, 브론스카가 합류
 
 **WRONSKA:** Guten Morgen, meine Damen und Herren. Verzeihen Sie, dass ich unangemeldet hereinplatze. Frau Lindner vom Konsulat hat mir die Tür geöffnet und gesagt, ich käme genau rechtzeitig.
@@ -91,6 +103,12 @@
 **WRONSKA:** Dann haben Sie das juristische Gerüst, und ich möchte Ihnen das menschliche dazugeben. Wenn Herr Kellner wegschaut, werde ich ihn bitten, mir in die Augen zu sehen und den Namen einer Hebamme zu hören, die 1941 in Riga gearbeitet hat.
 > 그럼 법적 뼈대는 있으니 인간적인 것을 보태겠습니다. 켈너 씨가 외면하면, 저는 그에게 눈을 맞추고 1941년 리가에서 일한 산파의 이름을 들어 보라고 부탁할 겁니다.
 
+**WRONSKA:** Eine Anmerkung noch, damit Sie nicht überrascht sind. Menschen wie Herr Kellner argumentieren selten böswillig. Sie verstecken sich hinter Verfahren, weil Verfahren ihnen das Gefühl geben, nicht selbst gehandelt zu haben.
+> 하나만 덧붙이겠습니다. 놀라지 않으시도록요. 켈너 씨 같은 사람들은 좀처럼 악의로 논쟁하지 않아요. 절차 뒤에 숨는데, 절차가 자신이 직접 행동하지 않았다는 느낌을 주기 때문입니다.
+
+**HANNA:** Das ist ein wichtiger Hinweis. Dann sollten wir ihn nicht angreifen, sondern ihm die Verfahren Schritt für Schritt wegnehmen, bis er nur noch seine eigene Unterschrift vor sich hat.
+> 중요한 지적이에요. 그럼 그를 공격하기보다 절차를 한 걸음씩 걷어 내서 자기 자신의 서명만 눈앞에 남게 해야겠네요.
+
 ## Szene 3 — Gesicherte Videoverbindung, Beginn · 보안 화상 연결, 시작
 
 **PAUL:** Herr Kellner, guten Tag. Mein Name ist Paul Hartmann, Bundesamt für Verfassungsschutz. Neben mir sitzen Frau Maier vom Bundesministerium der Justiz und Frau Becker, die Sie kennen dürften. Danke, dass Sie sich Zeit genommen haben.
@@ -119,6 +137,21 @@
 
 **KELLNER:** Das ist die Funktionskennung meines Referats, die für Vorgänge im Bereich Geheimschutz und Registratur vergeben wird. Dass sie in vielen Vorgängen auftaucht, ist bei einer Querschnittsfunktion nicht ungewöhnlich.
 > 제 과의 기능 식별자로, 기밀 보호와 등록 분야의 업무에 부여됩니다. 횡단 기능이라 많은 건에 나오는 것은 특별한 일이 아닙니다.
+
+**PAUL:** Herr Kellner, darf ich festhalten, dass Sie die Zuständigkeit Ihres Referats für die Prüfung bestätigen? Das ist wichtig, damit wir später nicht über Zuständigkeiten streiten.
+> 켈너 씨, 귀 부서가 검토를 담당했음을 확인하신 것으로 기록해도 되겠습니까? 나중에 관할을 두고 다투지 않으려면 중요합니다.
+
+**KELLNER:** Das können Sie festhalten. Die Prüfung auf Vollständigkeit und Zulässigkeit lag bei meinem Referat, so ist es in der Geschäftsverteilung geregelt.
+> 기록하셔도 됩니다. 완결성과 허용 여부 검토는 제 부서 소관이었고 사무 분장에 그렇게 규정되어 있습니다.
+
+**HANNA:** Danke. Ich notiere also: Zulässigkeit wurde geprüft. Nach welchem Maßstab, Herr Kellner? Gibt es eine Checkliste, die dokumentiert, dass bei diesen Listen die Anbietungspflicht beachtet wurde?
+> 감사합니다. 즉 허용 여부가 검토되었다고 적습니다. 어떤 기준으로 했습니까, 켈너 씨? 이 명단들에 제출 의무가 지켜졌는지 기록하는 점검표가 있습니까?
+
+**KELLNER:** Eine Checkliste existiert, ja. Allerdings war für die betroffenen Bestände ein Sonderverfahren vorgesehen, in dem das Prüfergebnis bereits vorgegeben war.
+> 점검표는 있습니다. 다만 해당 소장 자료에는 검토 결과가 미리 정해진 특별 절차가 마련되어 있었습니다.
+
+**YUSUF:** Ein Sonderverfahren, in dem das Ergebnis vorgegeben ist, ist kein Prüfverfahren, sondern ein Genehmigungsverfahren. Das ist ein Unterschied, den ich in der Datenschutzaufsicht jeden Tag erkläre.
+> 결과가 미리 정해진 특별 절차는 검토 절차가 아니라 승인 절차입니다. 제가 개인정보 감독에서 매일 설명하는 차이예요.
 
 ## Szene 4 — Die Befragung vertieft sich · 신문이 깊어진다
 
@@ -157,6 +190,15 @@
 
 **HANNA:** Das unterstelle ich auch nicht. Aber ein Kürzel, das einhundertneunzehnmal im selben Muster auftaucht, wird von jemandem gesetzt, der das Muster kennt. Und das Muster lautet: Antrag der Familie, nach wenigen Wochen Löschung.
 > 저도 그렇게 단정하지는 않습니다. 하지만 같은 양상으로 119번 나타나는 약어는 그 양상을 아는 사람이 붙입니다. 그리고 양상은 가족의 신청 후 몇 주 안에 삭제입니다.
+
+**HANNA:** Herr Kellner, ich frage Sie jetzt ruhig und ohne Vorwurf: Hat Sie jemals ein Zweifel beschlichen, wenn in drei Jahren immer wieder dieselbe Art von Löschauftrag auf Ihrem Tisch landete?
+> 켈너 씨, 비난 없이 조용히 묻겠습니다. 3년 동안 같은 종류의 삭제 명령이 계속 책상에 올라올 때 의심이 든 적이 한 번도 없었습니까?
+
+**KELLNER:** Zweifel gehören zu meinem Beruf, Frau Becker. Aber Zweifel sind keine Beweise, und ich wurde nicht dafür bezahlt, Zweifel zu haben.
+> 의심은 제 직업의 일부입니다, 베커 씨. 하지만 의심은 증거가 아니고, 저는 의심하라고 급여를 받은 것이 아닙니다.
+
+**PAUL:** Das ist interessant, denn Ihre Dienststellung verlangt gerade, dass Sie bei Unregelmäßigkeiten Meldung erstatten. Als Leiter des Geheimschutzes sind Sie zur Anzeige von Verstößen verpflichtet.
+> 흥미롭군요. 귀하의 직책은 바로 불규칙이 있을 때 보고하도록 요구합니다. 기밀 보호 책임자로서 위반을 신고할 의무가 있습니다.
 
 ## Szene 5 — Der Moment, in dem die Sätze kürzer werden · 문장이 짧아지는 순간
 
@@ -202,6 +244,12 @@
 **JUDITH:** Vermerkt, vierzehn Uhr zweiundzwanzig. Die Frage nach dem Ziel der Löschungen blieb unbeantwortet, Herr Kellner berief sich auf eine Vorgabe.
 > 기재했습니다, 14시 22분. 삭제 목적에 대한 질문은 답이 없었고 켈너 씨는 지침을 내세웠습니다.
 
+**HANNA:** Und das sind nur die Namen von einer einzigen Seite. Es gibt einundvierzig weitere Zeilen, die wir in dieser Woche rekonstruiert haben, und jede hat denselben Weg genommen: Antrag, Prüfung, Freigabe, Ausführung.
+> 이건 한 쪽의 이름일 뿐입니다. 이번 주에 복원한 줄이 41개 더 있고, 모두 같은 경로를 밟았습니다. 신청, 검토, 승인, 실행.
+
+**WRONSKA:** Ich würde dazu gern etwas sagen, auch wenn es nicht mein Gespräch ist. Wer eine Liste von Namen löscht, tut den Toten etwas an, aber vor allem den Lebenden, denn sie erben die Lücke.
+> 제 대화는 아니지만 한마디 하고 싶습니다. 이름 목록을 지우는 사람은 죽은 이들에게도 해를 입히지만, 무엇보다 산 사람들에게 그렇게 합니다. 그들이 공백을 물려받기 때문이에요.
+
 ## Szene 6 — Die Namen werden vorgelesen · 이름을 읽는 시간
 
 **HANNA:** Herr Kellner, ich möchte Ihnen jetzt die Namen vorlesen, die wir aus dem Wiederherstellungsprotokoll und den Kopien rekonstruiert haben. Sie müssen nichts dazu sagen. Ich möchte nur, dass Sie sie hören, bevor Sie mir noch einmal sagen, es habe sich um Zeilen gehandelt.
@@ -243,6 +291,15 @@
 **JUDITH:** Wer hat Ihnen das gesagt, Herr Kellner? Ich bitte Sie um einen Namen oder eine Funktion. Bitte denken Sie daran, dass die Wahrheit Ihre Lage verbessert, nicht verschlechtert.
 > 누가 그렇게 말했습니까, 켈너 씨? 이름이나 직책을 부탁드립니다. 진실을 말하는 것이 귀하의 상황을 악화가 아니라 개선한다는 점을 기억해 주세요.
 
+**HANNA:** Herr Kellner, Sie sprechen von einer höheren Stelle. Ist diese Stelle im Dienst, im Ministerium oder außerhalb? Eine Funktionsbezeichnung genügt mir.
+> 켈너 씨, 상급이라고 하셨습니다. 그 상급은 기관 안입니까, 부처입니까, 바깥입니까? 직책 명칭만으로 충분합니다.
+
+**KELLNER:** Ich kann nur sagen, dass es keine Stelle war, die ich selbst hätte hinterfragen können. Wer solche Freigaben erteilt, tut das nicht auf Nachfrage.
+> 제가 직접 의문을 제기할 수 있는 자리는 아니었다는 말만 할 수 있습니다. 이런 승인을 내리는 사람은 질문에 따라 내리지 않습니다.
+
+**PAUL:** Das nehme ich zu Protokoll. Herr Kellner, wir haben später noch Fragen zu den Kommunikationswegen, über die Sie die Anweisungen erhielten. Bitte sichern Sie alle Unterlagen, die sich auf Ihrem Dienstgerät befinden.
+> 기록에 남기겠습니다. 켈너 씨, 지시를 받은 통신 경로에 관해서는 나중에 질문이 더 있습니다. 업무용 기기에 있는 모든 자료를 보전해 주십시오.
+
 ## Szene 7 — Die Antwort, die keine ist · 대답이 아닌 대답
 
 **KELLNER:** Ich habe die Anweisung über einen geschützten Kanal erhalten. Sie war von höherer Stelle freigegeben und trug eine Signatur. Ich habe mich auf die Signatur verlassen, wie es jeder in meiner Position getan hätte.
@@ -283,6 +340,12 @@
 
 **JUDITH:** Gespräch beendet, vierzehn Uhr einundfünfzig. Die Aufzeichnung wird gesichert, und ich lasse sie von allen Anwesenden gegenzeichnen.
 > 대화 종료, 14시 51분. 녹취는 보전되며 참석자 모두에게 부서를 받겠습니다.
+
+**SCHALTER:** Möchten Sie einen Fensterplatz oder einen Gangplatz? Es sind noch beide frei, und ich kann Ihnen für den Karton einen Platz mit etwas mehr Beinfreiheit geben.
+> 창가 좌석과 통로 좌석 중 어느 쪽을 원하세요? 둘 다 비어 있고, 상자 때문에 다리 공간이 조금 더 넓은 자리를 드릴 수 있습니다.
+
+**WRONSKA:** Gangplatz bitte, dann kann ich den Karton unter den Vordersitz schieben und habe ihn immer im Blick. Das ist keine Marotte einer Historikerin, sondern eine Berufskrankheit.
+> 통로 쪽으로 주세요. 그러면 상자를 앞좌석 아래로 밀어 넣어 늘 지켜볼 수 있어요. 역사가의 별난 습관이 아니라 직업병입니다.
 
 ## Szene 8 — Flughafen Riga, Check-in · 리가 공항 체크인 카운터, 저녁
 

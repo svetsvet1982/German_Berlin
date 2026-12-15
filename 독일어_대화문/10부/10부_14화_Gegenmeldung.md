@@ -233,11 +233,23 @@
 **YUSUF:** Und «in Vertretung» heißt, dass nicht einmal der Unterzeichner derjenige ist, der entscheidet. Das ist eine Staffel aus Briefträgern, die sich gegenseitig die Schuld zuschieben.
 > 그리고 "대리"라는 건 서명자조차 결정하는 사람이 아니라는 뜻이야. 서로에게 책임을 떠넘기는 우편배달부 릴레이야.
 
+**PETRAUSKAS:** Ich habe das Impressum der Kanzlei geprüft. Die Webseite wurde vor elf Tagen registriert, es gibt weder Mitarbeiterliste noch Referenzen. Eine Kanzlei, die so jung ist, schreibt nicht so routiniert.
+> 사무소 약관 표시를 확인해 봤어. 웹사이트는 11일 전에 등록됐고 직원 명단도 실적도 없어. 그렇게 신생인 사무소가 이렇게 능숙하게 쓸 리 없어.
+
+**HANNA:** Dann ist es eine Hülle. Die Kordon-Strukturen hatten schon immer Kanzleien, die auf dem Papier existierten, damit am Ende ein Name unter einem Brief steht, der nichts mit den Entscheidern zu tun hat.
+> 그럼 껍데기야. 코르도네 구조에는 늘 서류상으로만 존재하는 사무소가 있었어. 결정권자와 무관한 이름이 편지 끝에 찍히도록.
+
 **KALNINA:** Juristisch ist das Schreiben nicht schwach. Es zielt darauf, dass Herr Petrauskas verunsichert wird und andere Redaktionen es sich zweimal überlegen. Aber wer in Riga eine Tatsache verbreitet, die belegt ist, braucht keine Unterlassungserklärung zu fürchten.
 > 법적으로 약한 서신은 아닙니다. 페트라우스카스 씨를 위축시키고 다른 편집국이 두 번 생각하게 만들려는 겁니다. 하지만 리가에서 입증된 사실을 보도한다면 부작위 서약서를 두려워할 필요는 없어요.
 
 **PETRAUSKAS:** Ich werde nicht unterschreiben, und ich werde die Frist auch nicht verstreichen lassen, ohne zu antworten. Meine Rechtsabteilung bekommt das Schreiben sofort. Aber ehrlich gesagt: Was mich stört, ist weniger die Drohung als der Zeitpunkt. Achtundvierzig Stunden reichen genau bis Samstag Mittag.
 > 서명하지 않을 거고, 답변 없이 기한을 넘기지도 않을 거야. 법무팀에 바로 넘길게. 솔직히 거슬리는 건 협박 자체보다 시점이야. 48시간이면 딱 토요일 정오까지거든.
+
+**TAMM:** Ich kann prüfen, ob die Domain der Kanzlei auf denselben Servern liegt wie die Nordlicht-Infrastruktur. Das geht in einer Stunde, wenn Yusuf mir dabei hilft und nicht jeden Befund kommentiert.
+> 그 사무소 도메인이 Nordlicht 인프라와 같은 서버에 있는지 확인할 수 있어. 유수프가 도와주고 모든 결과에 논평을 달지 않는다면 한 시간이면 돼.
+
+**YUSUF:** Ich verspreche, höchstens jeden zweiten Befund zu kommentieren. Aber ich finde es ein bisschen unhöflich, dass die Kanzlei nicht einmal einen Briefkopf hat, bei dem man ahnt, wer den Brief diktiert hat.
+> 두 번에 한 번 이하로만 논평하겠다고 약속할게. 그런데 누가 불러 줬는지 짐작할 편지지 머리말조차 없다니 좀 무례한 것 같아.
 
 **HANNA:** Das ist der Kern. Wer eine Warnung versenden will, will vorher die kritischen Stimmen zum Schweigen bringen. Das Schreiben ist keine Rechtsfrage, sondern Teil derselben Operation.
 > 그게 핵심이야. 경보를 발송하려는 사람은 그전에 비판적인 목소리를 침묵시키려 해. 이 서신은 법적 문제가 아니라 같은 작전의 일부야.
@@ -280,6 +292,15 @@
 **HANNA:** Ich habe mich auch kurz unter der Bettdecke versteckt, aber der Zug nach Riga war schneller. Jetzt muss ich nur noch dafür sorgen, dass ich nicht zu spät zum Bahnhof komme.
 > 나도 잠깐 이불 속에 숨었지만 리가행 열차가 더 빨랐어. 이제는 역에 늦지 않게 도착하기만 하면 돼.
 
+**PETRAUSKAS:** Du, bevor wir zahlen: Ich habe heute früh mit einem Kollegen in Vilnius gesprochen. Zwei große Nachrichtenportale haben eine Anfrage von «Nordlicht» bekommen, ob sie «exklusive Informationen zur Lage» wollen. Das hat jemand lanciert.
+> 계산하기 전에, 오늘 아침 빌뉴스 동료와 얘기했어. 대형 뉴스 포털 둘이 «Nordlicht»로부터 "정세에 관한 독점 정보" 의향이 있는지 문의를 받았대. 누군가 흘린 거야.
+
+**HANNA:** Dann sollten wir die beiden Redaktionen vorwarnen, ohne zu sagen, woher wir es wissen. Nur dass sie bei Eilmeldungen am Freitagabend zweimal prüfen sollen, bevor sie senden.
+> 그럼 두 편집국에 출처는 말하지 않고 미리 경고하자. 금요일 저녁 속보는 보내기 전에 두 번 확인하라고만.
+
+**PETRAUSKAS:** Das mache ich nachher am Telefon. Und weißt du, was das Gute ist? Wer sich so eifrig an Redaktionen wendet, weiß, dass er Reichweite braucht. Er ist nicht stark, er ist abhängig.
+> 이따 전화로 할게. 좋은 게 뭔지 알아? 편집국에 그렇게 열심히 연락하는 사람은 자기가 도달 범위를 필요로 한다는 걸 아는 거야. 강한 게 아니라 의존적인 거지.
+
 ## Szene 8 — Hauptbahnhof Riga, Bahnsteig · D-2 · 리가, 저녁 6시 50분
 
 **HANNA:** Herr Seidel, Herr Kessler, guten Abend. Ich bin froh, dass Sie es geschafft haben. War die Fahrt sehr anstrengend?
@@ -293,6 +314,12 @@
 
 **KESSLER:** Das macht Sie mir sympathischer. Man misstraut Leuten, die in einer fremden Stadt mit amtlichem Lächeln auf dem Bahnsteig stehen. Gerhard, du siehst blass aus. Setz dich lieber auf die Bank, ich kümmere mich um die Taschen.
 > 그래서 더 호감이 가는군요. 낯선 도시 승강장에서 공식적인 미소를 짓고 서 있는 사람들은 믿기 어렵거든요. 게르하르트, 안색이 안 좋아. 벤치에 앉아, 가방은 내가 챙길게.
+
+**HANNA:** Wenn es Ihnen recht ist, bringe ich Sie und Herrn Seidel gleich zum Hotel. Ich habe zwei Zimmer im selben Stockwerk reservieren lassen, und morgen früh holt ein Fahrer Sie ab.
+> 괜찮으시면 두 분을 바로 호텔로 모시겠습니다. 같은 층에 방 두 개를 예약해 뒀고 내일 아침 기사가 모시러 갑니다.
+
+**KESSLER:** Ein Fahrer, wie vornehm. Früher hat man mich mit einem Trabant abgeholt, und der Fahrer hat gefragt, ob ich Zigaretten dabeihabe. Aber gut, ich nehme das Hotel an.
+> 기사라니 고급스럽네요. 예전에는 트라반트로 데리러 왔고 기사는 담배 있느냐고 물었죠. 그래도 좋습니다, 호텔을 받아들이겠어요.
 
 **SEIDEL:** Es geht schon, Wolfram. Ich habe nur seit gestern ein Druckgefühl in der Brust, das kommt vom Zug. Frau Becker, wir möchten gleich zum Hotel, ich brauche nur einen Moment, dann...
 > 괜찮아, 볼프람. 어제부터 가슴이 좀 답답한 느낌인데 열차 때문일 거야. 베커 씨, 바로 호텔로 가고 싶어요. 잠깐만 쉬면...
@@ -344,6 +371,12 @@
 **AUFNAHME:** Danke, das beschleunigt es. Der Patient wird jetzt untersucht. Sie können im Warteraum Platz nehmen. Der Arzt wird Sie rufen, sobald es etwas Neues gibt. Es kann eine Stunde dauern.
 > 감사합니다, 그러면 빨라집니다. 환자는 지금 검사 중입니다. 대기실에 앉아 계세요. 새 소식이 있으면 의사가 부를 거예요. 한 시간쯤 걸릴 수 있어요.
 
+**HANNA:** Ich bleibe so lange, wie Sie mich brauchen. Haben Sie schon etwas gegessen, Herr Kessler? Im Automaten dort drüben gibt es Tee und belegte Brote.
+> 필요하신 만큼 있겠습니다. 케슬러 씨, 뭐라도 드셨나요? 저쪽 자판기에 차와 샌드위치가 있어요.
+
+**KESSLER:** Ich esse nichts, wenn andere leiden, das habe ich in der Armee gelernt. Aber einen Tee nehme ich gern, mit Zucker, falls das Gerät so etwas wie Zucker kennt.
+> 다른 사람이 괴로울 때는 안 먹어요, 군에서 배운 거죠. 하지만 차는 기꺼이 마시겠어요. 기계가 설탕이란 걸 안다면 설탕을 넣어서요.
+
 **ARZT:** Frau Becker, Herr Kessler? Ich bin Dr. Ozols, diensthabender Arzt. Herr Seidel ist stabil. Es war eine Rhythmusstörung, kein Infarkt. Der Schrittmacher wurde überprüft und umprogrammiert. Wir behalten ihn aber über Nacht zur Beobachtung, mindestens vierundzwanzig Stunden.
 > 베커 씨, 케슬러 씨? 당직의 오졸스입니다. 자이델 씨는 안정됐습니다. 리듬 이상이었고 심근경색은 아니었어요. 조율기를 점검하고 재설정했습니다. 다만 밤새 관찰하며 최소 24시간 둡니다.
 
@@ -384,6 +417,12 @@
 
 **HANNA:** Das kann ich nicht allein entscheiden, aber ich werde es der Staatsanwältin sagen. Er hat Sie vermittelt, nicht ausgesagt. Das lässt sich im Protokoll so beschreiben.
 > 저 혼자 결정할 수는 없지만 검사에게 전하겠습니다. 그분은 진술이 아니라 중개를 한 거예요. 조서에 그렇게 기술할 수 있어요.
+
+**KESSLER:** Danke. Und noch etwas, das mir wichtig ist. Ich möchte nicht, dass man mich später als Helden darstellt. Ich war kein Held, ich war ein Verwaltungsbeamter des Schweigens, und ich habe es zu lange gut gefunden.
+> 고맙습니다. 그리고 하나 더 중요한 게 있어요. 나중에 나를 영웅으로 묘사하지 않았으면 합니다. 나는 영웅이 아니라 침묵의 행정관이었고, 그걸 너무 오래 괜찮다고 여겼어요.
+
+**HANNA:** Ich verspreche Ihnen nichts, was ich nicht halten kann. Aber ich kann Ihnen versprechen, dass im Protokoll nur steht, was Sie gesagt haben. Keine Überhöhung, keine Verkürzung.
+> 지킬 수 없는 약속은 하지 않겠습니다. 다만 조서에는 말씀하신 것만 적힌다고 약속할 수 있어요. 과장도 축약도 없이요.
 
 ## Szene 11 — Außenministerium Riga, Krisenraum · D-1 · 리가, 금요일 아침 7시 55분
 

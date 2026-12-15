@@ -417,11 +417,8 @@
 **HANNA:** Ich habe sie auswendig gelernt, in zwei Hälften, damit ich sie mir leichter merke. Das Papier habe ich in Berlin verbrannt, im Waschbecken, mit Wasser danach. Mein Hausmeister würde sich über den Geruch wundern.
 > 외워 뒀어, 반으로 나눠서 기억하기 쉽게. 종이는 베를린에서 세면대에서 태우고 물을 부었어. 관리인이 냄새에 놀랄 거야.
 
-**YUSUF:** Sehr gut, und sehr unfallträchtig. Beim nächsten Mal nimm bitte eine Metallschale. Aber das Verfahren war richtig.
-> 아주 좋은데 사고 나기 쉬운 방법이야. 다음엔 금속 그릇을 써. 그래도 절차는 맞았어.
-
-**YUSUF:** Gut, dann sitze ich um zwölf an meinem Platz. Ich schreibe dir noch den Wortlaut des ersten Satzes auf, den wir geübt haben, auf Gerät B, damit du ihn parat hast.
-> 좋아, 그럼 열두 시에는 내 자리에서 대기할게. 연습한 첫 문장 문구도 기기 B에 적어 둘게, 바로 볼 수 있게.
+**YUSUF:** Sehr gut, und sehr unfallträchtig. Beim nächsten Mal nimm bitte eine Metallschale. Aber das Verfahren war richtig. Dann sitze ich um zwölf an meinem Platz. Ich schreibe dir noch den Wortlaut des ersten Satzes auf, den wir geübt haben, auf Gerät B, damit du ihn parat hast.
+> 아주 좋은데 사고 나기 쉬운 방법이야. 다음엔 금속 그릇을 써. 그래도 절차는 맞았어. 그럼 열두 시에는 내 자리에서 대기할게. 연습한 첫 문장 문구도 기기 B에 적어 둘게, 바로 볼 수 있게.
 
 **HANNA:** Danke, aber ich habe ihn im Kopf. Eines noch: Ich möchte ihm den Satz nicht schreiben, sondern sagen. Ein Satz, den man aufschreibt, wirkt kälter.
 > 고마워, 하지만 머릿속에 있어. 한 가지만 더. 그에게 문장을 쓰기보다는 말하고 싶어. 적어서 보내면 더 차갑게 느껴지니까.
