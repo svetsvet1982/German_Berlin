@@ -48,10 +48,10 @@
 > 제 차예요, 형이랑 같이 쓰는 거지만요. 에이전시는 손님만 연결해 주기 때문에, 저는 당신 호텔도 이미 알아요. 거기 사람들은 저를 이름으로 불러요.
 
 **HANNA:** Dann bist du in dieser Gegend wohl ziemlich bekannt?
-> 그럼 너는 이 동네에서 꽤 유명하겠구나?
+> 그럼 당신은 이 동네에서 꽤 유명하겠네요?
 
 **CEM:** In dem Viertel schon, ich bringe die Gäste ja fast jeden zweiten Tag dorthin. Die Frau am Empfang schenkt mir sogar manchmal einen Tee ein.
-> 그 동네에서는 그렇지, 손님들을 거의 이틀에 한 번은 거기로 데려가니까. 프런트 직원이 가끔 차도 따라 줘.
+> 그 동네에서는 그렇죠, 손님들을 거의 이틀에 한 번은 거기로 모셔다 드리니까요. 프런트 직원이 가끔 차도 따라 줘요.
 
 **HANNA:** Das beruhigt mich. Wenn ich in einer fremden Stadt ankomme, möchte ich wenigstens einen Menschen kennen, der den Weg weiß.
 > 마음이 놓이네요. 낯선 도시에 도착하면 적어도 길을 아는 사람 한 명은 알고 싶거든요.
@@ -63,10 +63,10 @@
 > 비밀이라면 나도 조금 알아요, 컨설턴트로서 어떻게 보면 그게 내 직업이거든요. 계약서를 보고, 거기에 무엇이 적혀 있지 않은지 묻는 거죠.
 
 **CEM:** Das klingt spannend. Findest du in den Verträgen oft etwas, das dort nicht stehen sollte?
-> 재미있게 들리네. 계약서에서 거기 있으면 안 되는 걸 자주 찾아내?
+> 재미있게 들리네요. 계약서에서 거기 있으면 안 되는 걸 자주 찾아내요?
 
 **HANNA:** Manchmal schon, aber meistens fehlt etwas, und das ist schwerer zu sehen. Man muss wissen, wonach man sucht.
-> 가끔은 그래, 하지만 대개는 뭔가가 빠져 있고, 그게 더 알아보기 어려워. 무엇을 찾는지 알아야 해.
+> 가끔은요, 하지만 대개는 뭔가가 빠져 있고, 그게 더 알아보기 어려워요. 무엇을 찾는지 알아야 하거든요.
 
 **CEM:** Dann wirst du dich bei uns wohlfühlen, hier steht auch selten alles auf dem Papier. Möchtest du auf der Fahrt etwas essen? Ich kenne einen Stand, wo es die besten Gözleme der Stadt gibt, und er liegt fast am Weg.
 > 그럼 여기서 편안하게 지내겠네요, 여기서도 모든 게 종이에 적혀 있는 일은 드물거든요. 가는 길에 뭘 좀 먹을래요? 도시에서 제일 맛있는 괴즐레메를 파는 가게를 아는데, 거의 가는 길에 있어요.
@@ -122,7 +122,7 @@
 > 그럼 그녀가 물러서기 쉽게 해 줘. 첫 대화 뒤에 그만두고 싶어 해도 재촉하면 안 돼.
 
 **HANNA:** Das hatte ich ohnehin nicht vor. Wer so lange allein geprüft hat, merkt sofort, wenn ihn jemand unter Druck setzt.
-> 어차피 그럴 생각 없었어. 그렇게 오래 혼자 감사해 온 사람은 누가 압박하면 바로 알아차려.
+> 어차피 그럴 생각 없었어. 그렇게 오래 혼자 감사 업무를 해 온 사람은 누가 압박하면 바로 알아차려.
 
 **YUSUF:** Dann nehmt euch Zeit für die Zeichen. Wenn ihr kein verabredetes Erkennungszeichen habt, steht ihr morgen zwei Meter voneinander entfernt und wisst nicht, ob ihr euch trauen könnt.
 > 그럼 신호 약속에 시간을 들여. 사전에 정한 식별 신호가 없으면 내일 이 미터 거리에 서 있으면서도 서로 믿어도 되는지 모를 거야.

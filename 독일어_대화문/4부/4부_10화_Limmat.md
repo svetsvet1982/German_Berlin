@@ -254,11 +254,11 @@
 **HANNA:** Während Sie das tun, fotografiere ich das Schloss und die Tür von allen Seiten. So können wir später beweisen, dass nichts aufgebrochen wurde.
 > 그동안 저는 자물쇠와 문을 모든 각도에서 촬영하겠습니다. 그래야 나중에 아무것도 부서지지 않았다는 걸 증명할 수 있으니까요.
 
-**JUDITH:** Ich frage mich, wie sicher wir sein können, dass das Siegel wirklich unberührt war. Das Wachbuch ist ein gutes Zeugnis, aber ich hätte es gern später in Kopie.
-> 그 봉인이 정말 건드려지지 않았는지 얼마나 확신할 수 있을까. 경비 일지는 좋은 증거지만, 나중에 사본으로 갖고 싶어.
+**JUDITH:** Das Siegel scheint unberührt zu sein, aber das Wachbuch hätte ich später gern in Kopie, als zweiten Beleg.
+> 봉인은 건드려지지 않은 것 같지만, 근무 일지는 두 번째 증빙으로 나중에 사본을 받고 싶어.
 
 **HANNA:** Das nehme ich ins Protokoll auf. Eine Kopie des Wachbuchs gehört zu den Unterlagen, die wir ohnehin anfordern werden.
-> 조서에 넣어 둘게. 경비 일지 사본은 어차피 우리가 요청할 서류에 들어가.
+> 조서에 넣어 둘게. 근무 일지 사본은 어차피 우리가 요청할 서류에 들어가.
 
 **BACHMANN:** Wenn Sie so weit sind, drehen wir beide Schlüssel gleichzeitig. Auf drei, Herr Berger: drei, zwei, eins, jetzt.
 > 준비되시면 두 열쇠를 동시에 돌리겠습니다. Berger 씨, 셋에 맞춰서요. 셋, 둘, 하나, 지금.
@@ -436,8 +436,8 @@
 **HANNA:** Mir ging es genauso, als das Papier aufging. Ein Bild kann für eine Familie viel mehr sein als ein Preis in einem Katalog.
 > 종이가 펼쳐질 때 나도 그랬어. 그림은 한 가족에게 카탈로그의 가격보다 훨씬 더 큰 의미일 수 있어.
 
-**JUDITH:** Ich habe vorhin an Frau Beermann gedacht, als du das Bild beschrieben hast. Sie wird kaum glauben, dass es so klein ist.
-> 네가 그림을 묘사할 때 베어만 부인이 떠올랐어. 그렇게 작다는 걸 믿기 어려워하실 거야.
+**JUDITH:** Vor allem, dass es so klein ist. Frau Beermann wird es kaum glauben, wenn sie es endlich vor sich sieht.
+> 특히 그렇게 작다는 점이야. Beermann 부인은 마침내 눈앞에서 보시고도 믿기 어려워하실 거야.
 
 **HANNA:** Ich glaube, sie wird es als Erstes berühren wollen. Aber vorher muss es durch das ganze Verfahren, und das dauert.
 > 그분은 아마 제일 먼저 만져 보고 싶어 하실 거야. 하지만 그 전에 절차 전체를 거쳐야 하고, 그건 시간이 걸려.
