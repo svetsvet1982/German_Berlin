@@ -66,11 +66,26 @@
 **HANNA:** Dann erzähl, bevor das Essen kommt. Ich möchte nicht mit vollem Mund erfahren, dass jemand eine Warnung gefälscht hat.
 > 그럼 음식이 오기 전에 말해 줘. 누군가 경보를 위조했다는 얘기를 입에 음식을 넣고 듣고 싶지는 않거든.
 
+**YUSUF:** Dann hole ich mir schnell eine Karte vom Nachbartisch, damit wir wenigstens bestellen können, während du dich ärgerst. Eine Fischsuppe für dich, Hanna? Der Kellner hat gesagt, sie sei das Einzige, was nach Hause schmeckt.
+> 그럼 네가 화내는 동안 주문이라도 하게 옆 테이블에서 메뉴판을 얼른 가져올게. 한나, 생선 수프 어때? 종업원이 집 맛이 나는 유일한 메뉴라고 하더라.
+
+**HANNA:** Ja, bitte, mit Brot. Und Tamm, noch einmal zur Sicherheit: Wer außer euch beiden weiß, dass ihr den Entwurf gefunden habt?
+> 응, 빵이랑 같이. 그리고 탐, 안전을 위해 다시 묻는데, 너희 둘 말고 초안을 찾은 걸 아는 사람은 누구야?
+
+**TAMM:** Niemand, nicht einmal mein Chef in Tallinn. Ich habe nur Frau Kalniņa informiert, mündlich, ohne Mail. Wenn jemand die Mailserver mitliest, soll er sich ruhig langweilen.
+> 아무도 몰라. 탈린의 내 상사도 몰라. 칼니냐 국장님께만 메일 없이 구두로 알렸어. 누가 메일 서버를 엿보고 있다면 실컷 지루해하라지.
+
 **TAMM:** Es ist ein Entwurf für eine Notfallwarnung an alle Mobiltelefone in den Grenzbezirken, per Cell Broadcast. Wir haben ihn auf einem Testserver gefunden, den jemand schlecht gesichert hat. Er soll am Freitag um 21 Uhr ausgelöst werden, also am Tag vor «Ostwind».
 > 국경 지역 모든 휴대전화로 보내는 긴급 경보 초안이야. 셀 브로드캐스트 방식이고. 누군가 보안을 허술하게 해 둔 테스트 서버에서 찾았어. 금요일 21시, 즉 «Ostwind» 전날에 발동되도록 되어 있어.
 
 **HANNA:** Dann haben wir noch zwei Tage. Wir besprechen das morgen früh im Ministerium, in Ruhe, mit allen. Heute essen wir und schlafen.
 > 그럼 아직 이틀 남았네. 내일 아침 외무부에서 다 같이 차분히 논의하자. 오늘은 먹고 자자.
+
+**YUSUF:** Und wenn du jetzt sagst, ich solle auch schlafen, widerspreche ich nicht. Ich habe mir in der Nacht zwölf Mal diese Zeitstempel angesehen und beim zwölften Mal hat mich die Zahl 3600 angeguckt wie ein Gespenst.
+> 그리고 나보고도 자라고 하면 반박 안 할게. 밤새 이 타임스탬프를 열두 번 봤는데 열두 번째에는 3600이라는 숫자가 유령처럼 나를 쳐다봤어.
+
+**HANNA:** Dann bleibt dieser Geist bis morgen an der Wand. Wir haben noch ein paar Stunden, bis alle kommen, und ich möchte nichts auf Verdacht entscheiden. Gute Nacht, ihr beiden.
+> 그럼 그 유령은 내일까지 벽에 붙어 있게 두자. 모두 올 때까지 몇 시간 남았고, 나는 의심만으로 아무것도 결정하고 싶지 않아. 둘 다 잘 자.
 
 ## Szene 3 — Außenministerium Riga, Krisenraum · D-2 · 리가, 목요일 오전 8시 30분
 
@@ -136,8 +151,20 @@
 **TAMM:** Das lässt sich in vier Sprachen übersetzen und über denselben Kanal senden. Wichtig ist nur, dass wir ein Verfahren haben, wer die Gegenmeldung freigibt. Sonst verlieren wir die Zeit mit Telefonketten.
 > 그건 네 언어로 번역해 같은 채널로 보낼 수 있어. 중요한 건 누가 반박 메시지를 승인하는지 절차가 있어야 한다는 거야. 아니면 전화 릴레이로 시간을 버려.
 
+**YUSUF:** Und wenn die Gegenmeldung nicht durchkommt, weil das Netz überlastet ist? Bei einer Panik ist der Mobilfunk das Erste, was zusammenbricht.
+> 그리고 네트워크가 과부하돼서 반박 메시지가 안 나가면? 공황이 일어나면 이동통신이 가장 먼저 무너져.
+
+**TAMM:** Deshalb planen wir die Gegenmeldung als Priorität eins im Gateway, vor allem anderen Verkehr. Zusätzlich gibt sie Petrauskas parallel an die Radiosender, die in den Grenzbezirken noch am zuverlässigsten empfangen werden.
+> 그래서 게이트웨이에서 반박 메시지를 다른 모든 트래픽보다 앞서는 1순위로 잡을 거야. 그에 더해 페트라우스카스가 국경 지역에서 아직 가장 잘 수신되는 라디오 방송사에 동시에 전달해.
+
 **KALNINA:** Das übernehme ich. Der Innenminister hat mir die Vollmacht gegeben, die Gegenmeldung freizugeben, wenn ich mit dem Chef des Zivilschutzes abstimme. Das heißt, ich muss ihn heute noch persönlich überzeugen.
 > 그건 제가 맡을게요. 내무장관이 민방위 책임자와 조율하는 조건으로 반박 메시지 승인 권한을 제게 줬어요. 즉 오늘 안에 그분을 직접 설득해야 해요.
+
+**HANNA:** Und was, wenn der Zivilschutz sich weigert? Dann steht die Gegenmeldung bereit und niemand darf sie senden.
+> 민방위가 거부하면요? 그러면 반박문이 준비돼 있어도 아무도 보낼 수 없잖아요.
+
+**KALNINA:** Dann rufe ich die Ministerpräsidentin an, und zwar bevor die erste Warnung draußen ist, nicht danach. In solchen Fällen verliert, wer wartet.
+> 그러면 총리에게 전화하겠어요. 첫 경보가 나간 뒤가 아니라 나가기 전에요. 이런 경우 기다리는 쪽이 집니다.
 
 **HANNA:** Kann ich eine Frage zur Zuordnung stellen? Wir wissen, dass die Spuren zu einem Auftragnehmer führen, den es in zwei Fällen mit «Nordlicht» verbindet. Aber ich möchte nicht, dass wir öffentlich eine Person oder Firma beschuldigen, ohne dass es ein Gericht tragen könnte.
 > 귀속에 관해 질문해도 될까요? 흔적이 두 건에서 «Nordlicht»와 연결된 수탁업체로 이어진다는 건 알아요. 하지만 법원이 뒷받침할 수 없는데 사람이나 회사를 공개적으로 비난하고 싶지는 않아요.

@@ -415,8 +415,8 @@
 **BERND:** Fast. Zweiundzwanzig Uhr dreizehn bis zweiundzwanzig Uhr vierzig. Eine Minute früher, laut Funkprotokoll. Mittwoch und Donnerstag sind ähnlich, immer kurz nach zweiundzwanzig Uhr.
 > 거의. 22시 13분부터 22시 40분까지야, 전파 기록상 일 분 이르게. 수요일과 목요일도 비슷해, 늘 22시 조금 넘어서.
 
-**HANNA:** Aber an diesen Abenden war außer Sven nur Yusuf im Haus, meines Wissens. Das heißt, entweder wurde Yusuf abgehört oder derjenige, der abgehört hat, kannte sich in der Wohnung aus.
-> 하지만 내가 아는 한 그 저녁들엔 스벤 말고는 유수프만 집에 있었어. 즉 유수프가 도청당했거나, 도청한 사람이 이 집 사정을 잘 알았다는 뜻이야.
+**HANNA:** Aber an diesen Abenden war nach meinen Unterlagen nur Yusuf im Haus, und er hat im Besprechungsraum telefoniert. Das heißt, entweder wurde Yusuf abgehört, oder derjenige, der die Wanze betreut, kannte den Dienstplan und sendete mit Absicht in diesen Zeiten.
+> 하지만 내 서류상 그 저녁들엔 유수프만 집에 있었고 그는 회의실에서 통화했어. 즉 유수프가 도청당했거나, 도청기를 관리하는 사람이 근무 일정을 알고 일부러 그 시간에 송신시켰다는 뜻이야.
 
 **BERND:** Oder beides, wenn die Wanze Yusufs Stimme für Hintergrund hielt. Ich lasse das Gerät auf Sprachmuster prüfen, aber das geht nur im Labor.
 > 둘 다일 수도 있지, 도청기가 유수프의 목소리를 배경음으로 받았다면. 음성 패턴 분석을 맡길 건데 실험실에서만 돼.

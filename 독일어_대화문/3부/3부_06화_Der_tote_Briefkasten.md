@@ -312,8 +312,8 @@
 **KONRAD:** Dafür bin ich da. Geh nach Hause, nimm das Zeug aus der Apothekentüte, und schlaf. Morgen früh melde ich mich bei dir.
 > 그러라고 내가 있는 거지. 집에 가서 약국 봉투 속 걸 먹고 자. 내일 아침에 내가 연락할게.
 
-**KONRAD:** Bevor du gehst, noch eine Sache, Hanna. Gib Möller keine Schuld, wenn er unsicher wird. Menschen, die lange allein ein Geheimnis getragen haben, tun manchmal das Gegenteil von dem, was sie versprechen.
-> 가기 전에 한 가지 더, 한나. 묄러가 흔들려도 탓하지 마. 오랫동안 혼자 비밀을 지고 있던 사람은 약속과 정반대로 행동하기도 해.
+**KONRAD:** Eine Sache noch, Hanna, bevor du die Tür erreichst. Gib Möller keine Schuld, wenn er unsicher wird. Menschen, die lange allein ein Geheimnis getragen haben, tun manchmal das Gegenteil von dem, was sie versprechen.
+> 문에 닿기 전에 한 가지 더, 한나. 묄러가 흔들려도 탓하지 마. 오랫동안 혼자 비밀을 지고 있던 사람은 약속과 정반대로 행동하기도 해.
 
 **HANNA:** Ich weiß. Ich habe ihm gesagt, dass er nichts unterschreiben muss, was er nicht versteht. Ich hoffe, er erinnert sich daran.
 > 알아요. 이해하지 못하는 건 서명할 필요가 없다고 말해 줬어요. 기억하고 있기를 바라요.
@@ -396,6 +396,33 @@
 
 **HANNA:** Das Band am Brückengeländer war weg, als ich ging. Wenn er heute noch dort vorbeikommt, sieht er, dass seine Nachricht angekommen ist. Das ist das Einzige, was ich ihm noch gegeben habe, und jetzt weiß ich nicht, ob es sein Schutz oder sein Verrat war.
 > 제가 떠날 때 다리 난간의 테이프는 없었어. 오늘 그가 거기 지나가면 자기 신호가 전달됐다는 걸 보겠지. 내가 그에게 남겨 준 건 그것뿐인데, 그게 그의 보호였는지 배신이었는지 이제 모르겠어.
+
+**YUSUF:** Was machen wir jetzt mit der Mail? Antwortest du als Frau Weber, oder lassen wir Seidel warten?
+> 이 메일은 어떻게 할까? 베버 씨로서 답장할래, 아니면 자이델을 기다리게 할래?
+
+**HANNA:** Wir antworten kurz und freundlich: »Vielen Dank, Herr Seidel, ich freue mich auf die Zusammenarbeit. Ich melde mich diese Woche.« Mehr nicht. Kein Wort über Möller, keine Frage nach dem Vertrag.
+> 짧고 친절하게 답장하자. "감사합니다, 자이델 씨, 협력을 기대합니다. 이번 주에 연락드리겠습니다." 그게 다야. 묄러에 대한 말도, 계약에 대한 질문도 없이.
+
+**YUSUF:** Das ist die Antwort einer Prokuristin, die beschäftigt ist und nichts ahnt. Ich schicke sie um zehn ab, damit es nicht wie Sofortreaktion aussieht.
+> 바쁘고 아무것도 모르는 지배인의 답장이네. 즉각 반응처럼 보이지 않도록 10시에 보낼게.
+
+**HANNA:** Und ich rufe Konrad an, bevor ich mich an etwas erinnere, was ich nicht vergessen sollte: Möller hat heute den ersten Tag als Seidels Berater. Wenn er klug ist, wird er nichts tun. Wenn er mutig ist, wird er etwas tun.
+> 그리고 잊으면 안 될 걸 기억하기 전에 콘라트에게 전화할게. 묄러는 오늘이 자이델의 자문역으로서 첫날이야. 영리하다면 아무것도 하지 않을 거고, 용감하다면 뭔가 할 거야.
+
+**YUSUF:** Und wenn er beides ist, dann hat er eine Aufgabe, die ich an seiner Stelle nicht haben wollte. Ich komme in einer Stunde vorbei und bringe Brötchen mit.
+> 둘 다라면 내가 그 자리에 있고 싶지 않을 만큼 어려운 과제를 안은 거야. 한 시간 뒤에 빵 사 들고 들를게.
+
+**HANNA:** Bring Tee mit, keinen Kaffee, der Arzt in mir hat gesprochen. Und Yusuf: Danke, dass du immer da bist, bevor ich nach dir frage.
+> 차를 가져와, 커피 말고. 내 안의 의사가 말했어. 그리고 유수프, 내가 찾기 전에 늘 거기 있어 줘서 고마워.
+
+**HANNA:** Noch eine Idee: Falls Möller sich meldet, dann nur über das Prepaid-Gerät. Ich lasse es heute den ganzen Tag eingeschaltet auf dem Küchentisch liegen.
+> 한 가지 생각이 더 있어. 묄러가 연락하면 선불 휴대폰으로만 올 거야. 오늘 하루 종일 주방 테이블에 켜 둘게.
+
+**YUSUF:** Dann schreibe ich dir einen Zettel für den Kühlschrank: »Wenn Möller anruft, ruhig bleiben und zuerst atmen.« Das kann dir ab und zu helfen.
+> 그럼 냉장고에 붙일 쪽지를 써 줄게. "묄러가 전화하면 침착하게, 먼저 숨 쉬기." 가끔 도움이 될 거야.
+
+**HANNA:** Der Zettel hängt dann neben dem Magneten von meiner Mutter. Das wird eine sehr informative Küche.
+> 그럼 어머니가 준 자석 옆에 붙겠네. 아주 정보가 풍부한 주방이 되겠어.
 
 ## Schlüsselausdrücke (핵심 표현)
 

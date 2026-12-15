@@ -78,6 +78,12 @@
 **HANNA:** Das dürfen Sie gern tun, Frau Dr. Falk. Ich merke mir auch etwas: dass ich nach Konrads Verschwinden die Einzige bin, die nicht gefragt wird, was sie tun soll, sondern nur, was sie falsch gemacht hat.
 > 그러셔도 좋습니다, 팔크 박사님. 저도 기억해 두죠. 콘라트가 사라진 뒤 저만 무엇을 해야 하느냐는 질문은 받지 않고 무엇을 잘못했느냐는 질문만 받는다는 걸요.
 
+**FALK:** Ihre Loyalität ist nicht Gegenstand dieses Gesprächs, Frau Becker. Es geht um Verfahren, nicht um Gefühle.
+> 이 통화에서 당신의 충성심은 논점이 아닙니다, 베커 씨. 문제는 절차이지 감정이 아니에요.
+
+**HANNA:** Das Verfahren hat mich in ein Flugzeug gesetzt, das mich weit weg von jedem Archiv bringt. Ich möchte nur, dass das Protokoll auch diese Tatsache enthält.
+> 그 절차가 저를 어떤 기록 보관소와도 먼 곳으로 데려가는 비행기에 태웠죠. 조서에 그 사실도 들어가기를 바랄 뿐입니다.
+
 **FALK:** Das ist ein Vorwurf, den ich nicht entgegennehme. Die Innenrevision stellt Fragen, weil es Gründe dafür gibt. Guten Tag, Frau Becker.
 > 그건 받아들이지 않겠습니다. 내부감사는 이유가 있어서 질문하는 겁니다. 안녕히 계세요, 베커 씨.
 
@@ -163,6 +169,18 @@
 **ZIELIŃSKA:** Wer unter Zeitdruck liest, achtet auf Zahlen und Karten, nicht auf Vokabeln. Und die Karten sind gut gemacht, das muss ich zugeben. Die Fälscher haben Geld.
 > 시간에 쫓겨 읽는 사람은 어휘가 아니라 숫자와 지도를 봅니다. 그리고 지도는 잘 만들어졌어요, 인정해야죠. 위조범에게 돈이 있다는 뜻이에요.
 
+**HANNA:** Bevor wir weitermachen: Was ist mit den Karten im Anhang? Wenn sie so gut gemacht sind, müssen sie aus einer professionellen Quelle stammen.
+> 계속하기 전에, 부록의 지도는 어떤가요? 그렇게 잘 만들어졌다면 전문적인 출처에서 나왔을 텐데요.
+
+**ZIELIŃSKA:** Die Karten sind Rasterkarten im Maßstab eins zu hunderttausend, wie man sie früher beim Militärgeographischen Dienst bekam. Die Koordinaten stimmen, aber die Straßennamen sind aus dem Stand von neunzehnhundertachtzig.
+> 지도는 예전 군사 지리 부서에서 받던 10만분의 1 격자 지도예요. 좌표는 맞지만 도로 이름은 1980년 기준이에요.
+
+**HANNA:** Also derselbe Fehler wie beim Vokabular. Der Fälscher hat Material aus einer bestimmten Zeit benutzt und es nicht aktualisiert.
+> 어휘와 같은 실수네요. 위조범이 특정 시대의 자료를 쓰고 갱신하지 않았어요.
+
+**ZIELIŃSKA:** Oder nicht aktualisieren wollen. Wer sein Material aus einem alten Archiv bezieht, sieht vielleicht gar keinen Fehler darin.
+> 아니면 갱신하고 싶지 않았거나요. 옛 보관소에서 자료를 구한 사람은 그걸 오류로 보지 않을 수도 있어요.
+
 **HANNA:** Gibt es auch Dinge, die im Papier fehlen? Was ein heutiger Stab auf jeden Fall erwähnen würde?
 > 문서에 빠진 것도 있나요? 오늘날의 참모부라면 반드시 언급할 만한 것들요.
 
@@ -231,11 +249,20 @@
 **ZIELIŃSKA:** Am Fenster, dort sind zwei Plätze frei. Wenn Sie wollen, erzähle ich Ihnen, wie ich in Berlin gelernt habe, dass «Feierabend» das schönste deutsche Wort ist.
 > 창가 쪽에 자리 두 개가 비어 있어요. 원하시면 제가 베를린에서 «Feierabend»가 가장 아름다운 독일어 단어라는 걸 어떻게 배웠는지 얘기해 드릴게요.
 
+**HANNA:** Die Piroggen sind übrigens hervorragend. Meine Großmutter hat ähnliche gemacht, aber mit Sauerkraut, und sie hat sie immer zu Weihnachten serviert.
+> 피에로기 정말 훌륭하네요. 할머니도 비슷한 걸 만드셨는데 양배추 절임을 넣으셨고 늘 크리스마스에 내놓으셨어요.
+
+**ZIELIŃSKA:** Dann ist es ein Gericht, das die Grenzen überschreitet. Bei uns gibt es zu Weihnachten Piroggen mit Pilzen, ohne Fleisch, so verlangt es die Tradition.
+> 그럼 국경을 넘는 요리네요. 우리는 크리스마스에 버섯 피에로기를 먹어요. 고기 없이, 전통이 그래요.
+
 **HANNA:** Dem stimme ich uneingeschränkt zu. Gibt es hier in der Nähe eine Apotheke? Ich habe Kopfschmerzen von der Zugfahrt.
 > 전적으로 동의해요. 근처에 약국이 있나요? 기차 여행 때문에 두통이 있어서요.
 
 **ZIELIŃSKA:** Gleich um die Ecke, neben dem Zeitungskiosk. Sagen Sie, dass Sie etwas gegen Kopfschmerzen brauchen, und lassen Sie sich nicht das Teure verkaufen.
 > 모퉁이 바로 돌아서 신문 가판대 옆이에요. 두통약이 필요하다고 말씀하시고 비싼 걸 사지 마세요.
+
+**HANNA:** Danke für den Tipp, mit der Apotheke. Ich bin nämlich ziemlich müde und möchte nicht den ganzen Nachmittag mit Kopfschmerzen arbeiten.
+> 약국 정보 고마워요. 사실 꽤 피곤해서 오후 내내 두통을 안고 일하고 싶진 않거든요.
 
 **ZIELIŃSKA:** Wie war eigentlich Ihre Anreise? Der Nachtzug aus Vilnius ist berüchtigt, er hält an jeder Milchkanne.
 > 그런데 오시는 길은 어땠나요? 빌뉴스발 야간열차는 악명이 높죠. 작은 역마다 서니까요.
@@ -262,6 +289,12 @@
 
 **HANNA:** Nein, danke, aber ich möchte die Sendungsverfolgung. Wie lange dauert es bis nach Berlin?
 > 아니요, 괜찮습니다. 하지만 배송 추적은 원해요. 베를린까지 얼마나 걸리나요?
+
+**POSTBEAMTIN:** Bitte füllen Sie zuerst die Absenderkarte aus, und prüfen Sie, ob die Adresse des Empfängers vollständig ist, mit Postleitzahl und Hausnummer.
+> 먼저 발신인 카드를 작성하시고, 수취인 주소에 우편번호와 번지가 빠지지 않았는지 확인해 주세요.
+
+**HANNA:** Die Postleitzahl kenne ich auswendig, aber bei der Hausnummer muss ich kurz nachsehen. Kann ich das Formular hier am Schalter ausfüllen?
+> 우편번호는 외우고 있지만 번지는 잠깐 확인해야겠네요. 이 서식을 창구에서 작성해도 될까요?
 
 **POSTBEAMTIN:** Normalerweise zwei bis drei Werktage. Bitte füllen Sie dieses Formular aus: Absender, Empfänger, Inhalt. Und hier unten unterschreiben.
 > 보통 영업일 이틀에서 사흘입니다. 이 양식을 작성해 주세요. 발신인, 수취인, 내용물요. 그리고 여기 아래에 서명하시고요.
@@ -355,6 +388,12 @@
 **PAUL:** Das habe ich mir gedacht. Wir haben die Zahlenreihe nicht entschlüsselt. Vielleicht kannst du mehr damit anfangen als wir.
 > 그럴 거라 생각했어. 우리는 숫자 열을 해독하지 못했어. 어쩌면 네가 우리보다 더 잘 풀 수 있을지도 몰라.
 
+**HANNA:** Noch eine Bitte, Paul. Frag bitte bei Judith nach, ob ein Foto von dem Kalenderblatt im Verfahren als Anhang zu meinem Bericht zulässig ist.
+> 한 가지 더 부탁해, 파울. 달력 쪽 사진을 내 보고서의 첨부로 쓰는 게 절차상 허용되는지 유디트에게 물어봐 줘.
+
+**PAUL:** Mache ich heute noch. Aber behandle es bitte wie ein Beweisstück: nichts anfassen, nichts annotieren, nur lagern.
+> 오늘 중에 할게. 하지만 증거물처럼 다뤄 줘. 만지지도, 주석을 달지도 말고 보관만 해.
+
 ## Szene 7 — Spaziergang an der Weichsel · 비스와 강변 산책, 늦은 오후 (D-8)
 
 **ZIELIŃSKA:** Ich gehe nach der Arbeit oft hier am Ufer entlang, wenn mein Kopf voll ist. Man sieht das Wasser, und die Gedanken sortieren sich von selbst.
@@ -405,6 +444,9 @@
 **HANNA:** Das war richtig. Aber ich fürchte, sie wissen es ohnehin, und sie werden es als Material für ihre nächste Geschichte benutzen.
 > 잘했어. 하지만 어차피 알고 있을 거고 다음 이야기의 소재로 쓸 거야.
 
+**ZIELIŃSKA:** Wir sollten das Institut anweisen, alle Anrufe zu Besuchern zu protokollieren. Bei so einer Lage ist es besser, eine Spur zu haben als eine Lücke.
+> 연구소에 방문자 관련 전화는 모두 기록하라고 지시해야겠어. 이런 상황에서는 빈틈보다 흔적이 있는 편이 나아.
+
 **HANNA:** Mein Vater wurde damals überwacht, Marta. Ich habe erst als Erwachsene verstanden, warum bestimmte Besuche in meiner Kindheit so still verliefen.
 > 우리 아버지는 그 시절 감시를 받았어, 마르타. 어릴 때 어떤 방문들이 왜 그렇게 조용했는지 어른이 되어서야 이해했어.
 
@@ -433,6 +475,12 @@
 
 **REZEPTIONIST:** Natürlich. Ich bringe es sofort. Falls Sie noch etwas brauchen, wählen Sie einfach die Null.
 > 물론입니다. 바로 가져다 드리죠. 더 필요한 게 있으시면 0번만 누르세요.
+
+**HANNA:** Bevor Sie gehen: Wie alt schätzen Sie den Mann, und hat er mit einem Akzent gesprochen?
+> 가시기 전에 하나만요. 그 남자 나이를 몇으로 보시고, 억양이 있었나요?
+
+**REZEPTIONIST:** Mitte sechzig, würde ich sagen, ein wenig gebeugt, und er sprach ein sehr sauberes Deutsch, fast wie ein Nachrichtensprecher. Er hat sich bedankt und ist zu Fuß gegangen.
+> 60대 중반쯤으로 보였고 약간 구부정했어요. 아주 깔끔한 독일어를 썼고 거의 뉴스 앵커 같았어요. 인사하고 걸어서 갔습니다.
 
 **HANNA:** Marta, bist du noch wach? Es ist etwas angekommen, und ich möchte, dass du mir beim Denken hilfst, nicht beim Ermitteln.
 > 마르타, 아직 깨어 있어? 뭔가 도착했는데 수사가 아니라 생각하는 걸 도와줬으면 해.
@@ -514,11 +562,23 @@
 **HANNA:** Ein zusammengefaltetes Blatt, Notizpapier ohne Linien, mit Bleistift beschrieben. Die Handschrift ist klein und gleichmäßig. Ich erkenne sie sofort.
 > 접힌 종이 한 장이야. 줄 없는 메모지에 연필로 적혀 있어. 글씨는 작고 고르고, 바로 알아보겠어.
 
+**ZIELIŃSKA:** Ist es die Handschrift, die du erwartet hast? Ich möchte nicht, dass wir in eine Falle gehen, die nur wie eine Nachricht aussieht.
+> 네가 예상한 필체야? 메시지처럼 보이기만 하는 함정에 들어가고 싶진 않아.
+
+**HANNA:** Die Schrift ist echt, ich erkenne die Art, wie er die Siebener durchstreicht. Aber ein Beweis ist das noch nicht, nur ein Hinweis.
+> 글씨는 진짜야. 7에 가로선을 긋는 방식을 알아보겠어. 하지만 아직 증거는 아니고 단서일 뿐이야.
+
 **ZIELIŃSKA:** Was steht darauf? Du musst mir nichts sagen, aber ich möchte wissen, ob wir hier schnell weg müssen.
 > 뭐라고 적혀 있어? 말하지 않아도 되지만 우리가 빨리 떠나야 하는지는 알고 싶어.
 
 **HANNA:** Nur zwei Angaben: «Gleis 3, 18 Uhr». Kein Datum, keine Unterschrift, kein Wort der Erklärung. Er verlässt sich darauf, dass ich verstehe.
 > 두 가지뿐이야. «3번 승강장, 18시». 날짜도 서명도 설명도 없어. 내가 이해할 거라고 믿는 거지.
+
+**ZIELIŃSKA:** Ist das nicht erstaunlich knapp? Ich hätte wenigstens eine Anrede oder ein Kürzel erwartet.
+> 놀랄 만큼 간결하지 않아? 적어도 호칭이나 약자는 있을 줄 알았는데.
+
+**HANNA:** Knappheit ist seine Art, Vertrauen zu zeigen. Je weniger er schreibt, desto weniger kann man gegen ihn verwenden.
+> 간결함은 그가 신뢰를 보이는 방식이야. 적게 쓸수록 그를 겨냥해 쓸 수 있는 것도 줄어드니까.
 
 **ZIELIŃSKA:** Das ist wenig, wenn man bedenkt, wie viel Aufwand er für diesen Zettel getrieben hat. Weißt du, welches Gleis in welchem Bahnhof er meint?
 > 이 쪽지에 들인 노력에 비하면 적은 내용이네. 그가 어느 역의 어느 승강장을 말하는지 알아?

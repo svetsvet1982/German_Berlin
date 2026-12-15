@@ -105,6 +105,15 @@
 **HANNA:** Nein, aber ich besitze einen Zettel mit allen Uhrzeiten. Ohne Zettel bin ich verloren, das wissen Sie doch.
 > 아니요, 하지만 모든 시간을 적은 쪽지는 있어요. 쪽지가 없으면 전 방향을 잃죠, 아시잖아요.
 
+**KESSLER:** Dann gehen Sie bitte vor dem Aufbruch noch einmal die Uhrzeiten für heute Nachmittag durch. Der Wagen zum Amt fährt um 14 Uhr vor dem Hotel ab, und ich möchte, dass wir vollzählig sind.
+> 그럼 출발 전에 오늘 오후 시간표를 한 번 더 확인해 주세요. 조달청행 차는 14시에 호텔 앞에서 출발하고, 저는 전원이 모이길 바랍니다.
+
+**HANNA:** Ich werde zehn Minuten vorher in der Lobby sein, und falls etwas dazwischenkommt, schreibe ich Ihnen sofort. Sie können sich auf mich verlassen.
+> 10분 전에 로비에 있을 거고, 무슨 일이 생기면 바로 메시지 드릴게요. 믿으셔도 됩니다.
+
+**REHM:** Ach, ich glaube dir sogar, und das ist bei mir selten. Also, auf zum nächsten Kaffee, bevor die Herren vom Vertrieb alles wegfressen.
+> 아, 난 네 말을 믿어, 내겐 드문 일이지. 자, 영업팀 양반들이 다 먹어 치우기 전에 다음 커피 마시러 가자고.
+
 ## Szene 3 — Diplomatenviertel, Haus Nr. 14 · 외교 구역 임시 안전가옥, 정오
 
 **LUKAS:** Willkommen, Frau Lehner. Treten Sie bitte ein, und lassen Sie die Tür hinter sich ins Schloss fallen. Ich zeige Ihnen zuerst das Haus und erkläre dann die Regeln, damit nichts missverständlich bleibt.
@@ -144,7 +153,7 @@
 > 그러니까 제가 먼저 거는 게 아니라 시간대를 기다리는 거군요. 다른 시간에 급한 일이 생기면요?
 
 **LUKAS:** Dann gibt es eine Notrufnummer, die nur ich beantworte. Sie nennen das Sicherheitswort Kirschblüte und danach Ihren Standort, mehr nicht. Alles Weitere besprechen wir persönlich.
-> 그럴 땐 제가만 받는 비상 번호가 있습니다. 보안 암호어 벚꽃을 말하고 위치를 알려 주시면 충분하고 나머지는 직접 이야기합니다.
+> 그럴 땐 저만 받는 비상 번호가 있습니다. 보안 암호어 벚꽃을 말하고 위치를 알려 주시면 충분하고 나머지는 직접 이야기합니다.
 
 **HANNA:** Und die fünfte Regel?
 > 그럼 다섯 번째 규칙은요?
@@ -205,6 +214,12 @@
 **HANNA:** Alles verstanden. Danke, Herr Brandl, ich fühle mich hier bereits sicherer als im Hotel.
 > 모두 이해했어요. 고마워요, 브란들 씨. 벌써 호텔보다 안전하게 느껴져요.
 
+**LUKAS:** Eine Sache noch: Sollten Sie nachts ein Geräusch hören, bleiben Sie im Raum, schalten das Licht nicht an und rufen mich an. Das Haus hat Bewegungsmelder, die an mein Gerät melden.
+> 한 가지 더. 밤에 소리가 들리면 방 안에 머물고 불을 켜지 말고 저에게 전화하세요. 집에는 제 기기로 신호를 보내는 동작 감지기가 있습니다.
+
+**HANNA:** Gut, dass Sie das sagen. Ich habe einen leichten Schlaf, und ich möchte nicht zu früh in den Keller laufen.
+> 말씀해 주셔서 다행이에요. 제가 잠귀가 밝아서 너무 일찍 지하실로 뛰어가고 싶지는 않거든요.
+
 **LUKAS:** Das freut mich. Ich fahre jetzt und melde mich um zwanzig Uhr, dann hören Sie von mir, wie die Verbindung zu Ihrem Vorgesetzten läuft.
 > 다행입니다. 이제 가 보겠습니다. 저녁 8시에 연락드릴 테니 상관과의 연결이 어떻게 되는지 알려 드릴게요.
 
@@ -257,6 +272,15 @@
 
 **HANNA:** Das gelingt mir erstaunlich gut. Konrad, danke, dass du mich nicht zurückbeordert hast. Ich weiß, dass dir die Sorge nicht leichtfällt.
 > 놀랄 만큼 잘 해내고 있어요. 콘라트, 저를 소환하지 않아 줘서 고마워요. 걱정을 안고 계신 거 알아요.
+
+**KONRAD:** Das sagt sich so leicht. Aber lass mich noch eines sagen: Wenn du dich in Ankara unsicher fühlst, brich ab, ohne dich zu rechtfertigen. Kein Bericht der Welt ist wichtiger als du.
+> 말은 쉽지. 그래도 한 가지만 더 말하마. 앙카라에서 불안하면 변명하지 말고 중단해라. 세상 어떤 보고서도 너보다 중요하지 않아.
+
+**HANNA:** Das werde ich mir merken. Ich schicke dir morgen früh den Entwurf des Zwischenberichts, damit du ihn in Ruhe lesen kannst.
+> 기억할게요. 내일 아침에 중간 보고서 초안을 보낼 테니 차분히 읽어 보세요.
+
+**KONRAD:** Gut. Und iss etwas Ordentliches, nicht nur Tee und Datteln. Gute Nacht, Hanna.
+> 좋아. 그리고 차랑 대추야자만 먹지 말고 제대로 된 걸 먹어라. 잘 자, 한나.
 
 **KONRAD:** Ich vertraue deinem Urteil, mein Kind, und ich vertraue deiner Vorsicht noch mehr. Pass auf dich auf und melde dich, sobald du in Ankara bist.
 > 네 판단을 믿는다, 얘야, 그리고 네 조심성은 더 믿는다. 몸조심하고 앙카라에 도착하면 바로 연락해라.
@@ -384,6 +408,12 @@
 **YUSUF:** Das weiß er besser als wir beide. Ach ja, dein Handy hat gerade eine Nachricht von Rehm bekommen, die ich über den Filter gesehen habe. Er hat dir einen Terminplan geschickt.
 > 그건 우리 둘보다 그가 더 잘 알아. 아, 그리고 네 휴대폰에 방금 렘이 보낸 메시지가 왔는데 필터로 봤어. 일정표를 보냈더라.
 
+**HANNA:** Ich dachte, mein Handy sei im Flugmodus. Wie kann ich da eine Nachricht bekommen, die dein Filter sieht?
+> 내 휴대폰은 비행기 모드인 줄 알았는데. 네 필터가 보는 메시지를 내가 어떻게 받은 거야?
+
+**YUSUF:** Das ist das zweite Gerät, das mit dem Mobilfunknetz am Flughafen verbunden ist. Ich habe die Weiterleitung nur für Nachrichten von Rehm eingerichtet, damit wir nichts übersehen.
+> 공항 이동통신망에 연결된 두 번째 기기야. 우리가 놓치는 게 없도록 렘이 보낸 메시지만 전달되게 설정해 뒀어.
+
 **HANNA:** Ich sehe sie schon. Es ist ein Terminplan für Ankara, vom Mittwoch bis zum Freitag, mit Namen der Gesprächspartner im Beschaffungsamt und einer Abendverabredung am Donnerstag.
 > 나도 보고 있어. 수요일부터 금요일까지의 앙카라 일정표인데, 조달청 상대자 이름과 목요일 저녁 약속이 적혀 있어.
 
@@ -391,10 +421,10 @@
 > 마지막 줄에는 뭐라고 적혀 있어? 내 필터에는 첨부 파일이 메시지 본문보다 한 줄 더 많다는 것만 보여.
 
 **HANNA:** Da steht: Wolter wartet schon in Ankara, Frau Lehner, bitte unbedingt pünktlich sein. Das ist handschriftlich hinzugefügt und scannt sich wie ein Zusatz.
-> 이렇게 적혀 있어. 월터 씨가 이미 앙카라에서 기다리고 있으니 꼭 시간을 지켜 주세요, 레너 씨. 손으로 덧붙인 것이고 추가 메모처럼 스캔돼 있어.
+> 이렇게 적혀 있어. 볼터 씨가 이미 앙카라에서 기다리고 있으니 꼭 시간을 지켜 주세요, 레너 씨. 손으로 덧붙인 것이고 추가 메모처럼 스캔돼 있어.
 
 **YUSUF:** Wolter, wie der Name in der Stiftungsliste, den wir in München gesehen haben? Das kann kein Zufall sein.
-> 뮌헨에서 본 재단 명단에 있던 그 이름 월터? 우연일 리 없어.
+> 뮌헨에서 본 재단 명단에 있던 그 이름 볼터? 우연일 리 없어.
 
 **HANNA:** Das glaube ich auch nicht. Rehm hat mich angelockt, und ich frage mich, ob er weiß, dass ich ihn durchschaue, oder ob er wirklich glaubt, dass ich eine Beraterin bin, die seine Hilfe braucht.
 > 나도 그렇게 생각해. 렘이 날 유인한 건데, 그가 내가 자기를 꿰뚫어 본다는 걸 아는지, 아니면 내가 정말 자기 도움이 필요한 자문가라고 믿는지 궁금해.

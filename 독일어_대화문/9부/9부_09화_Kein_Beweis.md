@@ -366,7 +366,39 @@
 **HANNA:** Ich nehme die Nummer gern. Auch wer Verfahren und Akten liebt, braucht manchmal jemanden, der nicht protokolliert.
 > 번호는 기꺼이 받겠습니다. 절차와 기록을 좋아하는 사람도 가끔은 기록하지 않는 상대가 필요하니까요.
 
-## Szene 9 — Flughafen Wien-Schwechat · Abflughalle, Mittag
+## Szene 9 — Die Zeugin · Krankenhaus, Besucherraum, kurz vor der Abreise
+
+**HOFER:** Frau Becker, ich brauche noch zehn Minuten für den Zeugenbogen. Herr Vogt hat inzwischen eine Aussage gemacht, und ich möchte sie mit Ihrer abgleichen.
+> 베커 씨, 증인 서식 때문에 10분만 더 필요합니다. 그사이 Vogt 씨가 진술했고, 그것을 당신의 진술과 대조하고 싶습니다.
+
+**HANNA:** Gern. Was sagt er denn, und hat er einen Anwalt dabei?
+> 좋아요. 그는 뭐라고 하고, 변호인도 함께 있나요?
+
+**HOFER:** Er hat einen Pflichtverteidiger, und er sagt, er habe nur Anweisungen ausgeführt. Er räumt aber ein, dass das Licht, die Essenszeiten und die Auskünfte zur Uhrzeit absichtlich geändert wurden.
+> 국선 변호인이 있고, 지시를 이행했을 뿐이라고 합니다. 하지만 조명과 식사 시간, 시각에 관한 안내를 일부러 바꿨다는 점은 인정합니다.
+
+**HANNA:** Das deckt sich mit meinen Beobachtungen, und ich bitte Sie, es im Protokoll genauso festzuhalten. Er hat mir übrigens eine Tür geöffnet, das sollte zu seinen Gunsten gewertet werden.
+> 제 관찰과 일치하고, 조서에도 그대로 기록해 주세요. 그리고 그는 제게 문을 열어 줬으니 그건 그에게 유리하게 고려되어야 합니다.
+
+**HOFER:** Das weiß ich zu schätzen, und ich vermerke es. Wissen Sie, bei vielen Opfern höre ich nur Wut, und bei Ihnen höre ich Aktenzeichen.
+> 감사하고, 기록해 두겠습니다. 많은 피해자에게서 저는 분노만 듣는데, 당신에게서는 문서 번호를 듣네요.
+
+**HANNA:** Das ist meine Art, ruhig zu bleiben. Die Wut kommt später, wahrscheinlich im Zug, wenn niemand zuhört.
+> 제가 평정을 지키는 방식이에요. 분노는 나중에, 아마 아무도 안 들을 때 기차 안에서 올 거예요.
+
+**HOFER:** Dann wünsche ich Ihnen eine ruhige Fahrt. Wir halten Sie über den Stand der Ermittlungen auf dem Laufenden, und Sie erreichen mich jederzeit unter dieser Nummer.
+> 그럼 편안한 여정을 바랍니다. 수사 상황은 계속 알려 드리겠고, 이 번호로 언제든 연락하실 수 있습니다.
+
+**HANNA:** Danke, Frau Hofer. Eine Frage noch: Hat Sandmann vor seiner Festnahme etwas hinterlassen, einen Zettel, ein Notizbuch, irgendetwas mit einer Handschrift?
+> 고맙습니다, Hofer 경감님. 하나만 더요. Sandmann이 체포되기 전에 쪽지나 수첩, 필체가 남은 뭔가를 남겼나요?
+
+**HOFER:** In seinem Büro lag ein Notizblock mit nichts darauf, aber der Abdruck der letzten Seite ist auf dem Block darunter lesbar. Das Labor arbeitet daran.
+> 사무실에 아무것도 적히지 않은 메모장이 있었는데, 마지막 장의 눌린 자국이 아래 메모장에서 읽힙니다. 연구소에서 작업 중입니다.
+
+**HANNA:** Das nenne ich Handwerk. Bitte lassen Sie mich wissen, sobald etwas Lesbares dabei ist, vor allem, wenn es um Namen oder Datumsangaben geht.
+> 그게 바로 장인 솜씨네요. 읽을 수 있는 내용이 나오면 알려 주세요, 특히 이름이나 날짜가 나오면요.
+
+## Szene 10 — Flughafen Wien-Schwechat · Abflughalle, Mittag
 
 **PAUL:** Der Flug nach Berlin geht in vierzig Minuten, und ich habe dir einen Platz am Gang besorgt. Frau Hofer hat mir gesagt, dass Sandmann gestern Abend an der Grenze zur Slowakei festgenommen wurde.
 > 베를린행 비행기는 사십 분 뒤에 뜨고, 통로 쪽 자리를 잡아 놨어. Hofer 경감님 말로는 Sandmann이 어제 저녁 슬로바키아 국경에서 체포됐대.

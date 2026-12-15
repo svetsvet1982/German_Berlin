@@ -367,7 +367,7 @@
 **SVEN:** Ein Mann, der aus einem solchen Büro ausgetreten ist und trotzdem noch praktiziert, ist entweder sehr mutig oder sehr gut abgesichert. Beides macht ihn für uns interessant, aber auch riskant.
 > 그런 사무소에서 나왔는데도 여전히 개업하고 있는 사람은 아주 용감하거나 아주 든든한 뒷배가 있는 사람이야. 둘 다 우리에게 흥미롭지만 위험하기도 해.
 
-**SVEN:** Und auf dem Papier ist er außerdem ein Mann mit Anwaltsgeheimnis. Er darf uns nichts über seine früheren Mandanten sagen, auch wenn er wollte. Das müssen wir klären, bevor wir ihn einladen.
+**YUSUF:** Und auf dem Papier ist er außerdem ein Mann mit Anwaltsgeheimnis. Er darf uns nichts über seine früheren Mandanten sagen, auch wenn er wollte. Das müssen wir klären, bevor wir ihn einladen.
 > 게다가 서류상으로는 변호사 비밀유지 의무를 지닌 사람이야. 말하고 싶어도 옛 의뢰인에 관해 아무것도 말해선 안 돼. 그를 부르기 전에 그 문제부터 정리해야 해.
 
 **HANNA:** Richtig, das ist ein Fall für Judith. Sie kennt die Grenze zwischen Berufsgeheimnis und Aussagepflicht besser als wir alle zusammen. Ohne ihre Freigabe sprechen wir mit Vrba nicht über Mandate.
@@ -446,14 +446,11 @@
 **HANNA:** Ja, er ist ordentlich, das muss man ihm lassen. Ich gehe jetzt schlafen. Morgen früh sprechen wir über den Plan, wie wir Vrba erreichen, ohne dass jemand von der Kanzlei etwas bemerkt.
 > 맞아, 꼼꼼한 사람이지. 그건 인정해야 해. 이제 자러 갈게. 내일 아침에 사무소 사람 누구도 눈치채지 못하게 브르바에게 접근하는 방법에 대해 계획을 얘기하자.
 
-**HANNA:** Judith hat übrigens schon geantwortet, ich sehe es gerade auf dem Telefon. Zustimmung mit Auflagen: kein Alleingang, ein vollständiges Gesprächsprotokoll und keine Fragen zu Mandatsinhalten, die dem Anwaltsgeheimnis unterliegen.
-> 그런데 유디트가 이미 답장을 했어. 지금 휴대폰에서 보고 있어. 조건부 승인이야. 단독 행동 금지, 면담 조서 전체 작성, 변호사 비밀유지에 해당하는 의뢰 내용에 관한 질문 금지.
+**HANNA:** Bevor ich gehe: Judith hat übrigens schon geantwortet, ich sehe es gerade auf dem Telefon. Zustimmung mit Auflagen: kein Alleingang, ein vollständiges Gesprächsprotokoll und keine Fragen zu Mandatsinhalten, die dem Anwaltsgeheimnis unterliegen.
+> 가기 전에 하나만. 유디트가 이미 답장을 했어. 지금 휴대폰에서 보고 있어. 조건부 승인이야. 단독 행동 금지, 면담 조서 전체 작성, 변호사 비밀유지에 해당하는 의뢰 내용에 관한 질문 금지.
 
-**YUSUF:** Das ist enger gefasst, als ich dachte, aber damit lässt sich arbeiten. Dann bereite ich eine Fragenliste vor, die nur Strukturen betrifft: Wer hat gegründet, wer hat unterschrieben, wann und wo.
-> 생각보다 좁게 잡았지만 그걸로 일할 수는 있어. 그럼 구조에만 관한 질문 목록을 준비할게. 누가 설립했는지, 누가 서명했는지, 언제 어디서였는지.
-
-**YUSUF:** Gute Nacht, Chefin. Und denk daran: Das Netz, das wir zeichnen, zeichnet auch uns. Wer andere beobachtet, hinterlässt selbst Spuren, besonders auf einer Wand, die jeder sehen könnte, der den Schlüssel hat.
-> 잘 자, 팀장님. 그리고 잊지 마. 우리가 그리는 망은 우리 자신도 그려. 남을 관찰하는 사람은 스스로도 흔적을 남겨. 특히 열쇠를 가진 누구나 볼 수 있는 벽에서는 더 그래.
+**YUSUF:** Das ist enger gefasst, als ich dachte, aber damit lässt sich arbeiten. Dann bereite ich eine Fragenliste vor, die nur Strukturen betrifft: Wer hat gegründet, wer hat unterschrieben, wann und wo. Gute Nacht, Chefin. Und denk daran: Das Netz, das wir zeichnen, zeichnet auch uns. Wer andere beobachtet, hinterlässt selbst Spuren, besonders auf einer Wand, die jeder sehen könnte, der den Schlüssel hat.
+> 생각보다 좁게 잡았지만 그걸로 일할 수는 있어. 그럼 구조에만 관한 질문 목록을 준비할게. 누가 설립했는지, 누가 서명했는지, 언제 어디서였는지. 잘 자, 팀장님. 그리고 잊지 마. 우리가 그리는 망은 우리 자신도 그려. 남을 관찰하는 사람은 스스로도 흔적을 남겨. 특히 열쇠를 가진 누구나 볼 수 있는 벽에서는 더 그래.
 
 **HANNA:** Das nehme ich ernst, Yusuf. Morgen räumen wir die Wand schon nach der Besprechung ab und fotografieren den Stand. Gute Nacht.
 > 진지하게 받아들일게, 유수프. 내일은 회의가 끝나는 대로 벽을 치우고 현재 상태를 사진으로 남기자. 잘 자.

@@ -411,7 +411,7 @@
 **HANNA:** Dann kann niemand mehr die Kartons wegfahren, ohne dass es jemand sieht. Das ist schon einmal wichtig. Brauchen Sie von uns noch etwas, ein Foto oder eine Erklärung, bevor der Richter unterschreibt?
 > 그럼 누구도 눈에 띄지 않고 상자를 가져갈 수 없겠네요. 그건 이미 중요해요. 판사가 서명하기 전에 저희에게서 사진이나 설명이 더 필요하신가요?
 
-**KELLER:** Das Foto, das Sie mir am Nachmittag geschickt haben, liegt dem Richter vor. Ich fahre jetzt selbst hin und rufe Sie an, sobald wir drinnen sind. Bitte halten Sie das Telefon eingeschaltet und bleiben Sie, wo Sie sind.
+**KELLER:** Das Foto vom Abend, das Sie mir geschickt haben, liegt dem Richter vor. Ich fahre jetzt selbst hin und rufe Sie an, sobald wir drinnen sind. Bitte halten Sie das Telefon eingeschaltet und bleiben Sie, wo Sie sind.
 > 오후에 보내 주신 사진은 판사에게 가 있어요. 제가 지금 직접 가서 안으로 들어가는 즉시 전화드릴게요. 휴대폰을 켜 두시고 계신 곳에 그대로 계세요.
 
 **HANNA:** Verstanden, und danke, dass Sie so schnell handeln. Ich warte hier und bereite nebenbei die Gegenüberstellung der Zeitachsen vor, damit wir morgen sofort anfangen können.

@@ -242,14 +242,20 @@
 **INES:** Ich weiß, Hanna. Ich bin in der Zeit hier und warte. Und nimm dir etwas zu essen, du siehst auf dem Bildschirm sehr müde aus.
 > 알아, 한나. 나는 여기 있으면서 기다릴게. 그리고 뭔가 먹어, 화면으로 보기에 너무 피곤해 보여.
 
-**JUDITH:** Hast du die Quittung? Wenn du ohne sie dastehst, hast du am Abend nur noch den Strichcode im Handy, und der Akku ist bei dir ja ständig leer.
-> 영수증 있어요? 없으면 저녁에 휴대폰의 바코드만 남는데, 당신 배터리는 항상 방전돼 있잖아요.
+**INES:** Eine Frage noch, Frau Keller. Wenn die Seiten aus einer der abgezweigten Kopien stammen, möchte ich wissen, ob das Format DIN A4 oder DDR-Format ist. Ihre Maße könnten uns weiterhelfen.
+> 켈러 검사님, 질문 하나 더요. 이 장들이 분리된 사본에서 나왔다면 형식이 DIN A4인지 동독 규격인지 알고 싶어요. 치수가 도움이 될 수 있어요.
 
-**HANNA:** Ich habe sie, ordentlich in der Brieftasche, und zur Sicherheit noch ein Foto. Du klingst langsam wie meine Mutter, die immer fragt, ob ich Taschentücher und Ladekabel dabeihabe.
-> 있어요, 지갑에 잘 넣었고 안전하게 사진도 찍었어요. 당신은 슬슬 어머니처럼 말하네요, 늘 휴지랑 충전 케이블 챙겼는지 물으시거든요.
+**KELLER:** Die Kriminaltechnik hat das gemessen, es sind zweihundertzehn mal dreihundert Millimeter, also A4. Die Kopien wurden folglich auf modernem Papier gemacht und nicht auf altem Behördenpapier.
+> 과학수사팀이 쟀고 210 곱하기 300밀리미터, 그러니까 A4예요. 따라서 사본은 옛 관청 용지가 아니라 현대 용지에 만들어졌습니다.
 
-**JUDITH:** Dann bin ich in guter Gesellschaft. Komm, der Tag ist noch lang, und ich will vor dem Abend die Zusatzanträge fertig haben.
-> 그럼 좋은 모임이네요. 가요, 하루가 아직 길고 저녁 전에 추가 신청서를 끝내고 싶어요.
+**INES:** Danke, das hilft. Dann sind die Originale auf DDR-Normpapier, und wer sie kopiert hat, hat sie bewusst auf ein anderes Format gebracht. Das spricht für eine geplante Verfremdung der Herkunft.
+> 고마워요, 도움이 돼요. 그럼 원본은 동독 표준 용지이고 복사한 사람이 의도적으로 다른 규격으로 바꿨다는 거죠. 출처를 계획적으로 가리려 했다는 뜻이에요.
+
+**HANNA:** Das heißt, jemand wollte nicht, dass man auf den ersten Blick sieht, woher die Blätter kommen. Wer ein solches Versteck anlegt, denkt voraus.
+> 누군가 장의 출처가 첫눈에 드러나길 원치 않았다는 거네요. 이런 은닉처를 만드는 사람은 앞을 내다봐요.
+
+**KELLER:** Hanna, wir sollten das Gespräch auf das Wesentliche beschränken. Frau Lorenz, bitte schicken Sie das Gutachten auch an Frau Maier, damit es dem Rechtshilfeverfahren beigefügt werden kann.
+> 한나, 대화를 본질로 한정하자. 로렌츠 씨, 감정서를 마이어 검사님께도 보내 주세요, 사법공조 절차에 첨부할 수 있게요.
 
 ## Szene 6 — Hauptbahnhof Zürich, Gepäckaufbewahrung · 취리히 중앙역 짐 보관소
 
@@ -280,20 +286,14 @@
 **HANNA:** Danke, das genügt mir. Ich lege die Tasche hinein und stelle den Code ein. Dann habe ich die Hände frei für den Rest des Tages.
 > 고마워요, 그거면 충분해요. 가방을 넣고 번호를 설정할게요. 그러면 남은 하루 동안 손이 자유로워지겠네요.
 
-**INES:** Eine Frage noch, Frau Keller. Wenn die Seiten aus einer der abgezweigten Kopien stammen, möchte ich wissen, ob das Format DIN A4 oder DDR-Format ist. Ihre Maße könnten uns weiterhelfen.
-> 켈러 검사님, 질문 하나 더요. 이 장들이 분리된 사본에서 나왔다면 형식이 DIN A4인지 동독 규격인지 알고 싶어요. 치수가 도움이 될 수 있어요.
+**JUDITH:** Hast du die Quittung? Wenn du ohne sie dastehst, hast du am Abend nur noch den Strichcode im Handy, und der Akku ist bei dir ja ständig leer.
+> 영수증 있어요? 없으면 저녁에 휴대폰의 바코드만 남는데, 당신 배터리는 항상 방전돼 있잖아요.
 
-**KELLER:** Die Kriminaltechnik hat das gemessen, es sind zweihundertzehn mal dreihundert Millimeter, also A4. Die Kopien wurden folglich auf modernem Papier gemacht und nicht auf altem Behördenpapier.
-> 과학수사팀이 쟀고 210 곱하기 300밀리미터, 그러니까 A4예요. 따라서 사본은 옛 관청 용지가 아니라 현대 용지에 만들어졌습니다.
+**HANNA:** Ich habe sie, ordentlich in der Brieftasche, und zur Sicherheit noch ein Foto. Du klingst langsam wie meine Mutter, die immer fragt, ob ich Taschentücher und Ladekabel dabeihabe.
+> 있어요, 지갑에 잘 넣었고 안전하게 사진도 찍었어요. 당신은 슬슬 어머니처럼 말하네요, 늘 휴지랑 충전 케이블 챙겼는지 물으시거든요.
 
-**INES:** Danke, das hilft. Dann sind die Originale auf DDR-Normpapier, und wer sie kopiert hat, hat sie bewusst auf ein anderes Format gebracht. Das spricht für eine geplante Verfremdung der Herkunft.
-> 고마워요, 도움이 돼요. 그럼 원본은 동독 표준 용지이고 복사한 사람이 의도적으로 다른 규격으로 바꿨다는 거죠. 출처를 계획적으로 가리려 했다는 뜻이에요.
-
-**HANNA:** Das heißt, jemand wollte nicht, dass man auf den ersten Blick sieht, woher die Blätter kommen. Wer ein solches Versteck anlegt, denkt voraus.
-> 누군가 장의 출처가 첫눈에 드러나길 원치 않았다는 거네요. 이런 은닉처를 만드는 사람은 앞을 내다봐요.
-
-**KELLER:** Hanna, wir sollten das Gespräch auf das Wesentliche beschränken. Frau Lorenz, bitte schicken Sie das Gutachten auch an Frau Maier, damit es dem Rechtshilfeverfahren beigefügt werden kann.
-> 한나, 대화를 본질로 한정하자. 로렌츠 씨, 감정서를 마이어 검사님께도 보내 주세요, 사법공조 절차에 첨부할 수 있게요.
+**JUDITH:** Dann bin ich in guter Gesellschaft. Komm, der Tag ist noch lang, und ich will vor dem Abend die Zusatzanträge fertig haben.
+> 그럼 좋은 모임이네요. 가요, 하루가 아직 길고 저녁 전에 추가 신청서를 끝내고 싶어요.
 
 ## Szene 7 — Café gegenüber dem Bahnhof · 역 맞은편 카페
 
@@ -411,6 +411,24 @@
 
 **JUDITH:** Und was antwortest du ihm? Wenn du gar nicht reagierst, wirkt es wie Angst, und wenn du zusagst, wirkt es wie ein Zugeständnis.
 > 그리고 그에게 뭐라고 답할 거예요? 아예 반응하지 않으면 두려움처럼 보이고, 수락하면 양보처럼 보여요.
+
+**JUDITH:** Eine Sache noch: Er schreibt „in Ihrem Interesse und in dem Ihrer Familie". Das ist keine Drohung im strafrechtlichen Sinn, aber es ist ein Hinweis, dass er über Informationen verfügt, die er einsetzen will.
+> 하나 더요. "당신과 가족의 이익에 부합"이라고 썼어요. 형법상 협박은 아니지만 그가 쓸 생각인 정보를 가졌다는 암시예요.
+
+**HANNA:** Und dass er den Weg über das Hotel wählt, statt über die Staatsanwaltschaft, zeigt, dass er mich als Person ansprechen will, nicht als Zeugin. Genau das darf ich nicht zulassen.
+> 그리고 검찰이 아니라 호텔로 보냈다는 건 저를 증인이 아니라 한 사람으로 상대하겠다는 거예요. 바로 그걸 허용하면 안 돼요.
+
+**JUDITH:** Sehr richtig. Ich rufe Marlies an und bitte sie, den Brief zur Kriminaltechnik zu bringen. Wachs, Papier, Tinte, wir lassen alles untersuchen, auch Fingerabdrücke auf dem Umschlag.
+> 맞아요. 마를리스에게 전화해서 편지를 과학수사팀에 가져가 달라고 할게요. 밀랍, 종이, 잉크 전부 조사하고 봉투의 지문도 확인하죠.
+
+**HANNA:** Das tun wir. Und noch etwas: Wir sagen Paul in Berlin Bescheid, damit die BfV-Seite weiß, dass Aurich Kontakt aufgenommen hat. Ich will nicht, dass jemand später behauptet, wir hätten ihn heimlich getroffen.
+> 그렇게 해요. 그리고 베를린의 파울에게도 알려서 BfV 측이 아우리히가 접촉했음을 알게 해요. 나중에 우리가 몰래 만났다고 주장하는 사람이 없게요.
+
+**JUDITH:** Gut gedacht. Wenn alle wissen, was er geschickt hat, kann er sich nicht auf das Vier-Augen-Prinzip berufen, das er so gern ins Spiel bringt.
+> 잘 생각했어요. 그가 보낸 것을 모두가 알면 그가 즐겨 꺼내는 단둘 원칙을 내세울 수 없어요.
+
+**HANNA:** Weißt du, Judith, diese Briefform ist ein alter Trick. Wer ein Gespräch will, das nirgends aufgezeichnet wird, schreibt von Hand und lässt es durch einen Boten bringen. Ich schreibe die Antwort auf Computerpapier, mit Kopie an die Akte.
+> 유디트, 이런 편지 형식은 오래된 수법이에요. 어디에도 기록되지 않는 대화를 원하는 사람은 손으로 써서 배달원에게 맡기죠. 저는 답장을 컴퓨터 용지에 쓰고 기록에 사본을 넣을 거예요.
 
 **HANNA:** Ich antworte, dass ich einem Gespräch nur im Beisein der Staatsanwaltschaft und mit Protokoll zustimme. Wenn er das ablehnt, weiß ich, was er will. Wenn er zustimmt, hat er etwas zu sagen, das er nicht länger verbergen kann.
 > 검찰이 입회하고 조서를 작성하는 조건으로만 대화에 응하겠다고 답할 거예요. 그가 거절하면 원하는 게 뭔지 알게 되고, 동의하면 더는 숨길 수 없는 말이 있다는 뜻이죠.

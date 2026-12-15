@@ -387,6 +387,12 @@
 **HANNA:** Das Wetter ist schön, Yusuf. Ich sitze in einem Café am Westbahnhof, ich habe Kaffee, ein Butterhörnchen und eine Nachricht, die ich dir vorlesen muss, bevor du sie glaubst.
 > 날씨가 좋아, 유수프. 서역 카페에 앉아 있고, 커피와 버터 크루아상, 그리고 네가 믿기 전에 읽어 줘야 하는 메시지가 하나 있어.
 
+**YUSUF:** Das ist außerhalb unseres Zeitfensters, also muss es entweder ein Notfall oder eine wirklich gute Nachricht sein. Ich bin gespannt, welches von beiden.
+> 우리 시간창 밖이니까 비상이거나 정말 좋은 소식이겠네. 둘 중 어느 쪽인지 궁금하다.
+
+**HANNA:** Eine Ausnahme, die ich begründen kann. Sonst hätte ich bis zum Abend gewartet. Ich schreibe sie nachher ins Protokoll, mit Uhrzeit.
+> 정당화할 수 있는 예외야. 아니면 저녁까지 기다렸겠지. 이따가 시각과 함께 기록에 적어 둘게.
+
 **YUSUF:** Lies vor. Ich habe heute Morgen schon drei Kaffee getrunken, ich bin auf alles vorbereitet, auch auf einen Heiratsantrag.
 > 읽어 봐. 오늘 아침 벌써 커피를 세 잔 마셨어. 청혼이라도 받아들일 준비가 됐어.
 
@@ -404,6 +410,15 @@
 
 **HANNA:** Gerät A, die Prepaid-Nummer. Ich werde ihn um zwölf von einer Telefonzelle am Bahnhof anrufen, falls es hier noch eine gibt. Sonst im Hotel, über das Festnetz an der Rezeption.
 > 기기 A, 선불 번호요. 열두 시에 역에 있는 공중전화로 그에게 전화할 거야, 아직 있다면. 없으면 호텔 프런트 유선 전화로.
+
+**YUSUF:** Hast du Efraims Festnetznummer? Konrad hat sie mir nur auf Papier gegeben, und ich möchte sicher sein, dass du sie nicht auf einem Gerät gespeichert hast.
+> 에프라임의 유선 전화번호는 갖고 있어? 콘라트가 나한테 종이로만 줬고, 네가 어떤 기기에도 저장하지 않았는지 확인하고 싶어.
+
+**HANNA:** Ich habe sie auswendig gelernt, in zwei Hälften, damit ich sie mir leichter merke. Das Papier habe ich in Berlin verbrannt, im Waschbecken, mit Wasser danach. Mein Hausmeister würde sich über den Geruch wundern.
+> 외워 뒀어, 반으로 나눠서 기억하기 쉽게. 종이는 베를린에서 세면대에서 태우고 물을 부었어. 관리인이 냄새에 놀랄 거야.
+
+**YUSUF:** Sehr gut, und sehr unfallträchtig. Beim nächsten Mal nimm bitte eine Metallschale. Aber das Verfahren war richtig.
+> 아주 좋은데 사고 나기 쉬운 방법이야. 다음엔 금속 그릇을 써. 그래도 절차는 맞았어.
 
 **YUSUF:** Gut, dann sitze ich um zwölf an meinem Platz. Ich schreibe dir noch den Wortlaut des ersten Satzes auf, den wir geübt haben, auf Gerät B, damit du ihn parat hast.
 > 좋아, 그럼 열두 시에는 내 자리에서 대기할게. 연습한 첫 문장 문구도 기기 B에 적어 둘게, 바로 볼 수 있게.

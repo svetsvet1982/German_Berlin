@@ -4,7 +4,7 @@
 - 무대: 베를린 — BND 분석실, U-Bahn 2호선, 법무부 근처 카페, BND 회의실
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: OSINT(공개 정보 수집과 출처 검증)
-- 일상 대화 장면: Szene 3 (U-Bahn에서 표 검사원과의 소동), Szene 4 (카페 주문), Szene 9 (기차표 구입)
+- 일상 대화 장면: Szene 4 (U-Bahn에서 표 검사원과의 소동), Szene 5 (카페 주문), Szene 10 (기차표 구입)
 - 이전 화 요약: 한나는 박사과정 연구자 "Hanna Winter"로 위장해 열람실에서 일했고, 직원 Tobias가 열람 기록 이야기를 피하는 것을 보았다. 라이머의 신청서에 적힌 뷜리슈 거리 51번지는 존재하지 않는 번지이고, 전화번호는 꺼진 선불 번호다. 한나는 일요일 시장에서 어머니 Renate가 보관소 이야기를 불편해하는 것을 느꼈다.
 - 다음 화 후크: Tobias가 병가를 내고 사라지고, 한나는 드레스덴행을 명령받는다.
 
@@ -19,7 +19,7 @@
 - **INES** — Ines Lorenz, 보관소 아키비스트.
 - **SCHALTERBEAMTER** — 기차역 창구 직원.
 
-## Szene 1 — Analyseraum, Stasi-Spur im Netz · BND 분석실, 화요일 오전
+## Szene 1 — Analyseraum, Spuren im Netz · BND 분석실, 화요일 오전
 
 **YUSUF:** Guten Morgen, Hanna. Setz dich, ich habe die ganze Nacht geklickt und dir einen kleinen Stammbaum von Lukas Reimer gebaut. Er hat leider keine Eltern, keinen Geburtstag und keine Kindheit.
 > 좋은 아침, 한나. 앉아, 밤새 클릭해서 루카스 라이머의 작은 가계도를 만들었어. 안타깝게도 부모도 생일도 어린 시절도 없어.
@@ -116,7 +116,45 @@
 **HANNA:** Du hast recht, danke für die Korrektur. Dann ist es offiziell eine plausible Verbindung, und wir lassen Judith entscheiden, was wir damit tun dürfen.
 > 맞아, 바로잡아 줘서 고마워. 그럼 공식적으로는 그럴듯한 연결이고, 그걸로 뭘 해도 되는지는 유디트가 판단하게 하자.
 
-## Szene 3 — U-Bahn, Linie 2 · U-Bahn 2호선 안, 같은 날 정오
+## Szene 3 — Analyseraum, Bildprüfung · BND 분석실, 같은 날 오전 늦게
+
+**HANNA:** Bevor wir losfahren, will ich noch das Foto auf Reimers Webseite sehen, das Archivregal. Ein Bild sagt manchmal mehr als ein ganzer Absatz.
+> 출발하기 전에 라이머 웹사이트의 서가 사진을 보고 싶어. 사진 한 장이 문단 하나보다 많은 걸 말할 때도 있어.
+
+**YUSUF:** Habe ich schon durch die Rückwärtssuche geschickt. Es ist kein Stockfoto, das habe ich zuerst geprüft, denn bei Stockfotos findet man hundert Treffer. Hier gibt es keinen einzigen.
+> 이미 역이미지 검색에 돌렸어. 스톡 사진은 아니야, 그걸 먼저 확인했거든, 스톡 사진은 수백 건이 나오니까. 여기는 한 건도 없어.
+
+**HANNA:** Dann wurde es selbst aufgenommen. Gibt es in den Bilddaten Hinweise auf Kamera, Ort oder Zeitpunkt?
+> 그럼 직접 찍은 거네. 이미지 데이터에 카메라, 장소, 시각에 대한 정보가 있어?
+
+**YUSUF:** Die Ortsdaten sind sauber entfernt, aber die Kamera ist ein älteres Modell, und im Hintergrund sieht man ein Fenster mit einem Gitter und eine Wanduhr.
+> 위치 정보는 깔끔히 지워졌지만 카메라는 구형 모델이고, 배경에는 격자가 달린 창문과 벽시계가 보여.
+
+**HANNA:** Zoom die Wanduhr heran. Ich sehe ein Logo auf dem Zifferblatt, und darunter etwas, das nach einer Firmenbeschriftung aussieht.
+> 벽시계를 확대해 봐. 문자판에 로고가 보이고 그 밑에 회사 표기 같은 게 있어.
+
+**YUSUF:** »Falk SD« in einer Schriftart, die genau zur Webseite passt. Und das Fenstergitter sieht aus wie das auf dem Foto des Firmengebäudes in der Neustadt, das ich in einer Immobilienanzeige gefunden habe.
+> "Falk SD"가 웹사이트와 똑같은 서체로 있어. 그리고 창살은 부동산 광고에서 찾은 노이슈타트 회사 건물 사진의 창살과 똑같아 보여.
+
+**HANNA:** Dann ist das keine Archivstimmung aus Lichtenberg, sondern ein Raum bei Falk. Das ist die zweite unabhängige Quelle, nach der du gesucht hast.
+> 그럼 리히텐베르크 보관소 분위기가 아니라 팔크 회사의 방이네. 네가 찾던 두 번째 독립 출처야.
+
+**YUSUF:** Genau, zwei verschiedene Wege führen zum selben Ort, und jetzt darf ich den Satz »plausible Verbindung« durch »belegte Verbindung« ersetzen. Ich fühle mich so ordentlich wie ein Buchhalter.
+> 맞아, 서로 다른 두 길이 같은 곳으로 이어지니까 이제 "그럴듯한 연결"을 "입증된 연결"로 바꿔도 돼. 회계사처럼 단정한 기분이야.
+
+**HANNA:** Halte bitte beides im Protokoll fest, mit Uhrzeit und den Pfaden zu den Screenshots. Falls ein Anwalt später fragt, wie wir darauf gekommen sind, möchte ich nicht raten müssen.
+> 두 가지 다 시각과 스크린샷 경로와 함께 기록해 줘. 나중에 변호사가 어떻게 알게 됐는지 물으면 짐작으로 답하고 싶지 않아.
+
+**YUSUF:** Mache ich. Ich mache sogar eine Sicherungskopie auf zwei getrennten Medien, so wie Judith es bei Beweismitteln vorschlägt.
+> 그럴게. 유디트가 증거물에 대해 제안한 대로 분리된 두 매체에 백업도 만들어 둘게.
+
+**HANNA:** Gut. Eine Frage noch: Kann jemand erkennen, dass wir diese Seiten abgerufen haben? Ich möchte keine Aufmerksamkeit auf uns lenken.
+> 좋아. 하나 더 묻자, 우리가 이 페이지에 접속한 걸 누가 알아챌 수 있어? 우리 쪽으로 눈길이 가는 건 원치 않아.
+
+**YUSUF:** Ich habe alles über einen neutralen Zugang gemacht, ohne Konto, ohne Anmeldung. Bei einer so kleinen Seite sieht der Betreiber höchstens einen anonymen Besuch aus Frankfurt.
+> 전부 중립적인 접속으로, 계정도 로그인도 없이 했어. 이렇게 작은 사이트면 운영자에게는 기껏해야 프랑크푸르트에서 온 익명 방문으로 보일 거야.
+
+## Szene 4 — U-Bahn, Linie 2 · U-Bahn 2호선 안, 같은 날 정오
 
 **YUSUF:** Ich möchte nur sagen, dass die U2 meine Lieblingslinie ist. Sie fährt zuverlässig, sie hat Sitze, und sie bringt uns zur Mohrenstraße, wo es einen sehr guten Kuchen gibt.
 > 말해 두는데, U2는 내가 제일 좋아하는 노선이야. 믿을 만하고, 앉을 자리가 있고, 아주 맛있는 케이크가 있는 모렌 거리까지 데려다줘.
@@ -163,7 +201,7 @@
 **YUSUF:** Das ist ein schönes Schlusswort für diese Fahrt. Nächste Station Mohrenstraße, Ausstieg in Fahrtrichtung rechts.
 > 이번 이동의 멋진 마무리 말이네. 다음 정거장은 모렌 거리, 진행 방향 오른쪽으로 내립니다.
 
-## Szene 4 — Café nahe dem Justizministerium · 법무부 근처 카페, 같은 날 정오
+## Szene 5 — Café nahe dem Justizministerium · 법무부 근처 카페, 같은 날 정오
 
 **KELLNERIN:** Guten Tag, wollen Sie sich einen Platz suchen, oder soll ich Ihnen einen anbieten? Wir haben hinten am Fenster noch einen Tisch für drei.
 > 안녕하세요, 자리를 직접 찾으시겠어요, 아니면 안내해 드릴까요? 안쪽 창가에 세 명용 테이블이 하나 남아 있어요.
@@ -183,13 +221,13 @@
 **KELLNERIN:** Ja, mit Himbeersauce, den backen wir selbst. Bekommen Sie dazu Sahne? Das kostet fünfzig Cent extra.
 > 네, 산딸기 소스를 얹은 건 저희가 직접 구워요. 생크림도 곁들일까요? 오십 센트 추가예요.
 
-**YUSUF:** Dann nehme ich die Sahne, ein Mann muss mutig sein. Und bringen Sie bitte schon einmal drei Gläser Wasser, meine Freundin kommt bestimmt gleich.
-> 그럼 생크림 넣을게요, 남자는 용감해야죠. 그리고 물을 세 잔 미리 가져다주세요, 제 친구가 곧 올 거예요.
+**YUSUF:** Dann nehme ich die Sahne, ein Mann muss mutig sein. Und bringen Sie bitte schon einmal drei Gläser Wasser, meine Kollegin kommt bestimmt gleich.
+> 그럼 생크림 넣을게요, 남자는 용감해야죠. 그리고 물을 세 잔 미리 가져다주세요, 제 동료가 곧 올 거예요.
 
-**KELLNERIN:** Sehr gern. Ihre Freundin hat eben die Tür aufgemacht, und sie sieht aus, als suche sie jemanden.
-> 좋아요. 친구분이 방금 문을 열고 들어오셨는데, 누굴 찾는 것 같아요.
+**KELLNERIN:** Sehr gern. Ihre Kollegin hat eben die Tür aufgemacht, und sie sieht aus, als suche sie jemanden.
+> 좋아요. 동료분이 방금 문을 열고 들어오셨는데, 누굴 찾는 것 같아요.
 
-## Szene 5 — Café, Gespräch mit Judith · 카페, 유디트와의 대화, 같은 날 점심
+## Szene 6 — Café, Gespräch mit Judith · 카페, 유디트와의 대화, 같은 날 점심
 
 **JUDITH:** Hanna, Yusuf, entschuldigt, ich komme direkt aus einer Sitzung über Zuständigkeiten und hatte kaum Zeit, etwas zu essen. Ich bestelle mir gleich einen Salat.
 > 한나, 유수프, 미안, 관할 문제 회의에서 곧장 오느라 먹을 시간이 거의 없었어. 샐러드를 바로 시킬게.
@@ -242,7 +280,7 @@
 **JUDITH:** Bitte gewöhn dir nicht an, das als Freibrief zu verstehen. Aber ja, es ist gut, dass ihr mit dem Öffentlichen anfangt, und das schreibe ich in meinen Vermerk.
 > 그걸 면죄부로 여기는 버릇은 들이지 마. 그래도 공개 자료로 시작한 건 좋고, 내 메모에 그렇게 적을게.
 
-## Szene 6 — Café, Paul stößt dazu · 카페, 파울이 합류한다, 같은 날 오후
+## Szene 7 — Café, Paul stößt dazu · 카페, 파울이 합류한다, 같은 날 오후
 
 **PAUL:** Hanna, Judith, störe ich? Ich war zufällig in der Nähe, na ja, nicht ganz zufällig, Judith hat mir gesagt, wo ihr sitzt.
 > 한나, 유디트, 방해돼? 마침 근처에 있었는데, 뭐, 완전한 우연은 아니고 유디트가 어디 앉아 있는지 알려 줬어.
@@ -283,7 +321,7 @@
 **PAUL:** Gern. Hier ist meine Handynummer, falls ihr mich außerhalb der offiziellen Wege erreichen wollt. Und Hanna, sei vorsichtig in Dresden, die Leute dort lächeln gern, wenn sie lügen.
 > 좋아. 여기 내 휴대폰 번호야, 공식 경로 밖에서 연락하려면. 그리고 한나, 드레스덴에서 조심해, 거기 사람들은 거짓말할 때 잘 웃거든.
 
-## Szene 7 — BND-Besprechungsraum · BND 회의실, 같은 날 저녁
+## Szene 8 — BND-Besprechungsraum · BND 회의실, 같은 날 저녁
 
 **KONRAD:** Danke, dass ihr alle so schnell gekommen seid. Hanna, Yusuf, ich habe eure Zusammenfassung gelesen und mit Judith telefoniert, also kennen wir die Lage.
 > 모두 이렇게 빨리 와 줘서 고마워. 한나, 유수프, 너희 요약을 읽었고 유디트와 통화도 했으니 상황은 알고 있어.
@@ -312,7 +350,19 @@
 **KONRAD:** Das ist ungewöhnlich. Versuch es bitte noch einmal, bevor du nach Hause gehst, und gib mir Bescheid, was sie sagt.
 > 이상하네. 퇴근 전에 한 번 더 해 보고 뭐라고 하는지 알려 줘.
 
-## Szene 8 — Telefonat am Abend · 저녁 통화, 같은 날 밤
+**YUSUF:** Ich habe noch eine Sache, bevor wir gehen. Die Seite von Reimer ist seit heute Mittag offline, einfach weg, nicht einmal eine Fehlermeldung.
+> 가기 전에 하나 더 있어요. 라이머 사이트가 오늘 정오부터 오프라인이에요, 그냥 사라졌고 오류 메시지조차 없어요.
+
+**KONRAD:** Dann wurde jemand gewarnt, oder jemand hat aufgeräumt, weil er etwas ahnt. Hast du die Seite gesichert, bevor sie verschwand?
+> 그럼 누군가 경고를 받았거나 낌새를 채고 정리한 거네. 사라지기 전에 사이트를 저장해 놨어?
+
+**YUSUF:** Ja, mit Zeitstempel und Prüfsumme, gestern Abend um dreiundzwanzig Uhr zwölf. Sie liegt auf zwei getrennten Speichern, und ich habe Judith den Hashwert geschickt.
+> 네, 타임스탬프와 체크섬과 함께 어제 밤 스물세 시 십이 분에요. 분리된 두 저장소에 있고 유디트에게 해시값을 보냈어요.
+
+**KONRAD:** Das ist ordentliche Arbeit, Yusuf. Hanna, dann haben wir keine Zeit zu verlieren, aber wir fahren trotzdem nicht blind los.
+> 훌륭한 작업이야, 유수프. 한나, 그럼 지체할 시간이 없지만 그래도 눈을 감고 출발하진 않아.
+
+## Szene 9 — Telefonat am Abend · 저녁 통화, 같은 날 밤
 
 **INES:** Hanna, gut, dass du anrufst. Ich habe seit heute Mittag Probleme mit meinem Telefon, und im Haus ist etwas passiert, das ich dir sagen muss.
 > 한나, 전화해 줘서 다행이야. 낮부터 전화기에 문제가 있었고, 건물 안에서 네게 알려야 할 일이 생겼어.
@@ -347,7 +397,7 @@
 **INES:** Danke. Ich schicke dir morgen früh die Fotos und eine Notiz mit allen Zeiten, die ich kenne. Gute Nacht, Hanna.
 > 고마워. 내일 아침 사진과 내가 아는 모든 시각을 적은 메모를 보낼게. 잘 자, 한나.
 
-## Szene 9 — Reisezentrum am Hauptbahnhof · 중앙역 여행 센터, 다음 날 아침
+## Szene 10 — Reisezentrum am Hauptbahnhof · 중앙역 여행 센터, 다음 날 아침
 
 **KONRAD:** Hanna, die Entscheidung ist gefallen. Ines hat mich vor einer Stunde angerufen, Tobias bleibt verschwunden, also fährst du heute nach Dresden, mit dem Zehn-Uhr-Zug.
 > 한나, 결정이 났어. 한 시간 전 이네스가 전화했는데 토비아스는 계속 행방불명이야, 그러니 오늘 열 시 기차로 드레스덴에 가.
@@ -372,6 +422,15 @@
 
 **SCHALTERBEAMTER:** Selbstverständlich, hier ist alles, Gleis vierzehn, in vierzig Minuten. Gute Reise nach Dresden, und noch einen schönen Tag.
 > 물론입니다, 여기 모두 있어요, 14번 승강장, 사십 분 뒤예요. 드레스덴까지 좋은 여행 되시고, 좋은 하루 보내세요.
+
+**HANNA:** Noch eine Frage, bitte: Wo kann ich vor der Abfahrt einen Kaffee bekommen, und gibt es im Zug einen Speisewagen?
+> 하나만 더 물을게요. 출발 전에 커피를 어디서 살 수 있고, 열차에 식당칸이 있나요?
+
+**SCHALTERBEAMTER:** Einen Kaffee bekommen Sie im Erdgeschoss, gleich neben dem Blumenladen. Der Speisewagen fällt heute leider aus, aber es gibt einen Getränkewagen, der durch die Gänge fährt.
+> 커피는 일 층 꽃집 바로 옆에서 살 수 있어요. 식당칸은 오늘 유감스럽게도 운행하지 않지만 통로를 도는 음료 카트가 있어요.
+
+**HANNA:** Dann hole ich mir unten schnell einen Kaffee und ein Sandwich. Vielen Dank für Ihre Hilfe.
+> 그럼 아래서 얼른 커피와 샌드위치를 사 올게요. 도와주셔서 정말 감사합니다.
 
 **HANNA:** Danke schön. Dresden, wir kommen, und hoffentlich kommt uns Herr Wendt nicht zuvor.
 > 감사합니다. 드레스덴, 간다, 그리고 부디 벤트 씨가 먼저 닿지 않기를.

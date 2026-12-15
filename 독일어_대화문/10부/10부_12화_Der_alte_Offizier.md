@@ -242,7 +242,7 @@
 > 케슬러 씨, 저 때문에 무리하시지 않았으면 합니다. 괜찮으시면 저기 벤치에 앉지요.
 
 **KESSLER:** Die Bank ist gut. Von hier sieht man die Fähre nach Gedser, wenn der Dunst nicht zu dicht ist. Ich sitze oft hier und zähle die Möwen, das beruhigt.
-> 벤치가 좋겠습니다. 안개가 너무 짙지 않으면 여기서 예데르 행 페리가 보입니다. 자주 여기 앉아 갈매기를 세는데 마음이 가라앉습니다.
+> 벤치가 좋겠습니다. 안개가 너무 짙지 않으면 여기서 게저 행 페리가 보입니다. 자주 여기 앉아 갈매기를 세는데 마음이 가라앉습니다.
 
 **HANNA:** Zählen Sie sie gern genau?
 > 정확하게 세는 걸 좋아하십니까?
@@ -408,6 +408,27 @@
 
 **HANNA:** Ich kann nicht versprechen, was Journalisten tun. Ich verspreche, dass ich mich um Ihren Schutz kümmere, und dass Ihre Aussage nur im Rahmen des Verfahrens verwendet wird.
 > 기자들이 무엇을 할지는 약속할 수 없습니다. 당신의 보호를 위해 애쓰고 진술이 절차의 범위 안에서만 사용되도록 하겠다고 약속합니다.
+
+**SEIDEL:** Frau Becker, eine praktische Frage: Wie kommen zwei alte Männer nach Riga, ohne dass es jemand bemerkt? Wir haben keine Pässe, die man heimlich zeigen könnte.
+> 베커 씨, 실무적인 질문입니다. 아무도 눈치채지 못하게 늙은 남자 둘이 어떻게 리가에 갑니까? 몰래 보여 줄 수 있는 여권 같은 건 없습니다.
+
+**HANNA:** Mit gültigen Pässen und offener Reise, aber mit einer Begleitung, die ich organisiere. Ein Kleinbus ab Rostock, ein Arzt, ein Fahrer, der von der Bundesanwaltschaft benannt wird.
+> 유효한 여권과 공개된 여행으로, 제가 준비하는 동행과 함께 갑니다. 로스토크 출발 소형 버스, 의사, 연방검찰이 지명하는 운전사입니다.
+
+**KESSLER:** Ein Bus mit Arzt. Das klingt wie ein Ausflug der Rentnergruppe. Mir gefällt das, das fällt niemandem auf.
+> 의사가 탄 버스라. 연금 생활자 모임의 소풍 같군요. 마음에 듭니다, 아무도 눈치채지 못할 테니.
+
+**HANNA:** Genau das ist der Plan. Ich schreibe Ihnen die Abfahrtszeit auf und rufe Sie morgen früh an, damit Sie alles vor Augen haben.
+> 바로 그게 계획입니다. 출발 시각을 적어 드리고 내일 아침 전화드려서 모든 걸 확인하시게 하겠습니다.
+
+**KESSLER:** Rufen Sie nicht an, schicken Sie Gerhard. Ich traue dem Telefon nicht, und ich traue Ihnen, glaube ich, nur ein bisschen mehr.
+> 전화하지 말고 게르하르트를 보내십시오. 전화는 믿지 않고, 당신은 아마 조금 더 믿는 정도입니다.
+
+**HANNA:** Das ist ein ehrlicher Anfang, und ich nehme ihn gern. Ich wünsche Ihnen eine ruhige Nacht, Herr Kessler, und danke Ihnen für das Gespräch.
+> 정직한 시작이고 기꺼이 받아들입니다. 평온한 밤 되시길 바랍니다, 케슬러 씨. 대화에 감사드립니다.
+
+**KESSLER:** Gute Nacht, Frau Becker. Und zählen Sie auf dem Heimweg die Möwen, das hilft gegen alles.
+> 안녕히 가십시오, 베커 씨. 그리고 돌아가는 길에 갈매기를 세 보세요, 뭐든 도움이 됩니다.
 
 ## Schlüsselausdrücke (핵심 표현)
 

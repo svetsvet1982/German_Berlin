@@ -148,6 +148,24 @@
 **HANNA:** Das gefällt mir, denn es trennt das, was ich erklären kann, von dem, was ich nicht erklären darf. Und es lässt keinen Spielraum für Fangfragen.
 > 마음에 들어요, 설명할 수 있는 것과 설명해서는 안 되는 것을 구분해 주니까요. 그리고 함정 질문의 여지도 없죠.
 
+**PETRAUSKAITĖ:** Rechnen Sie außerdem mit Auflagen. Ein Richter könnte anordnen, dass Sie Ihren Reisepass abgeben oder sich regelmäßig bei der Polizei melden, statt Sie in Haft zu nehmen. Das wäre das mildere Mittel.
+> 그리고 부과 조건도 각오하세요. 판사가 구속 대신 여권 제출이나 정기적인 경찰 출석을 명령할 수 있어요. 그게 더 가벼운 수단이에요.
+
+**HANNA:** Ohne Pass könnte ich Litauen nicht verlassen, und dann würde mein Aufenthalt hier faktisch von einem Richter bestimmt. Gibt es Alternativen, zum Beispiel eine Sicherheitsleistung?
+> 여권이 없으면 리투아니아를 떠날 수 없고, 그러면 제 체류는 사실상 판사가 정하게 되겠네요. 대안이 있나요, 예를 들어 보증금 같은 거요?
+
+**PETRAUSKAITĖ:** Eine Kaution ist möglich, allerdings meist nur bei Vermögensdelikten. Bei Ihnen wäre eher ein Meldeauflage-Modell denkbar, das ich vorsorglich beantragen würde. Dafür brauchen wir einen festen Wohnsitz, und auch das spricht für das Hotel.
+> 보석금은 가능하지만 보통 재산 범죄에만 해당해요. 당신에게는 출석 의무 모델이 더 가능성 있고, 그걸 사전에 신청하겠어요. 그러려면 고정 거주지가 필요한데, 호텔이라는 점도 그 요건에 유리해요.
+
+**HANNA:** Dann sollte ich darauf achten, dass ich nicht jede Nacht woanders schlafe. Das ist eine ungewohnte Vorgabe für jemanden in meinem Beruf.
+> 그럼 매일 밤 다른 곳에서 자지 않도록 신경 써야겠네요. 제 직업에는 낯선 조건이에요.
+
+**PETRAUSKAITĖ:** Betrachten Sie es als taktische Entscheidung. Ein fester Ort ist in diesem Fall ein Schutz, kein Gefängnis. Wer sich festlegt, wirkt glaubwürdig.
+> 전술적 결정이라고 생각하세요. 이 경우 고정된 장소는 보호이지 감옥이 아니에요. 자리를 잡은 사람은 신뢰를 줍니다.
+
+**HANNA:** Das ist ein guter Gedanke, und ich übernehme ihn. Ich nehme das Hotel für drei Nächte und verlängere dann, wenn es nötig ist.
+> 좋은 생각이고 받아들일게요. 호텔을 3박 잡고 필요하면 연장할게요.
+
 ## Szene 4 — Kanzlei Petrauskaitė · 위임 계약과 연락 절차
 
 **PETRAUSKAITĖ:** Wenn Sie mich beauftragen wollen, unterschreiben Sie bitte diese Vollmacht und den Mandatsvertrag. Das Honorar ist ein Pauschalbetrag für die erste Phase, die Auslagen rechne ich separat ab.
@@ -339,7 +357,7 @@
 **JONAITIS:** Das kann ich mit gutem Gewissen sagen. Ich wünsche Ihnen alles Gute, Frau Becker, und passen Sie auf sich auf. In dieser Stadt gibt es freundliche Leute, aber nicht nur.
 > 떳떳하게 말할 수 있겠네요. 모든 일이 잘되길 바랍니다, 베커 씨, 조심하세요. 이 도시에는 친절한 사람들이 있지만 그런 사람만 있는 건 아니에요.
 
-## Szene 7 — Hotel «Neris» · 호텔 프런트, 체크인
+## Szene 8 — Hotel «Neris» · 호텔 프런트, 체크인
 
 **EMPFANG:** Guten Tag und herzlich willkommen im Hotel Neris. Haben Sie reserviert, oder möchten Sie ein Zimmer buchen?
 > 안녕하세요, 호텔 네리스에 오신 걸 환영합니다. 예약하셨나요, 아니면 방을 새로 잡으시겠어요?
@@ -374,7 +392,19 @@
 **EMPFANG:** Es steht auf der Schlüsselkartenhülle, direkt unter der Zimmernummer. Einen angenehmen Aufenthalt wünsche ich Ihnen!
 > 카드키 케이스의 객실 번호 바로 아래에 적혀 있어요. 편안한 투숙 되세요!
 
-## Szene 8 — Hotel «Neris», Zimmer 512 · 객실, 정기 확인 메시지
+**HANNA:** Noch eine Kleinigkeit: Kann ich meine Wäsche irgendwo reinigen lassen? Ich habe drei Hemden, die dringend einen Besuch in der Reinigung verdient hätten.
+> 사소한 게 하나 더요. 빨래를 어디서 맡길 수 있나요? 세탁소에 꼭 가야 할 셔츠가 세 벌 있어요.
+
+**EMPFANG:** Natürlich. Sie legen die Wäsche abends in den Beutel, den Sie im Schrank finden, und hängen ihn vor Ihre Tür. Am nächsten Abend bekommen Sie sie zurück, ein Hemd kostet zwei Euro fünfzig.
+> 그럼요. 저녁에 옷장에 있는 봉투에 빨래를 넣어 문 앞에 걸어 두세요. 다음 날 저녁에 돌려 드리고, 셔츠 한 벌에 2유로 50센트예요.
+
+**HANNA:** Das ist ein faires Angebot. Und gibt es in der Nähe eine Apotheke? Ich habe mir in den vergangenen Tagen einen Husten eingefangen, der zum Wetter passt.
+> 합리적이네요. 그리고 근처에 약국이 있나요? 며칠 사이 날씨에 어울리는 기침이 걸렸어요.
+
+**EMPFANG:** Gleich um die Ecke, rechts neben dem Zeitungskiosk. Sie hat bis zwanzig Uhr geöffnet. Die Apothekerin dort ist sehr hilfsbereit und spricht auch Englisch und ein bisschen Deutsch.
+> 바로 모퉁이 돌면 신문 가판대 오른쪽 옆에 있어요. 20시까지 열어요. 약사님이 아주 친절하고 영어와 독일어도 조금 해요.
+
+## Szene 9 — Hotel «Neris», Zimmer 512 · 객실, 정기 확인 메시지
 
 **HANNA:** Frau Petrauskaitė, hier ist Hanna Becker. Ich wollte nur die Verbindung testen: Das ist meine erste Bestätigungsnachricht per Telefon, bevor ich zur Schriftform übergehe. Das Wort lautet «Tulpe».
 > 페트라우스카이테 변호사님, 한나 베커입니다. 연결만 시험해 보려고요. 문자로 넘어가기 전 전화로 하는 첫 확인이에요. 단어는 '튤립'입니다.
@@ -403,7 +433,7 @@
 **HANNA:** Mache ich. Danke für alles, Frau Petrauskaitė. Ich melde mich um zwanzig Uhr wieder.
 > 그렇게 할게요. 모든 것에 감사합니다, 변호사님. 20시에 다시 연락드릴게요.
 
-## Szene 9 — Telefonat mit Konrad · 호텔 객실, 저녁
+## Szene 10 — Telefonat mit Konrad · 호텔 객실, 저녁
 
 **KONRAD:** Hanna, endlich! Ich habe dreimal versucht, dich zu erreichen. Geht es dir gut? Ich habe heute im Lagezentrum gesehen, was im Netz über dich steht, und ich konnte danach kaum noch arbeiten.
 > 한나, 드디어! 세 번이나 연락하려 했어. 괜찮아? 오늘 상황실에서 네 이야기가 인터넷에 올라온 걸 보고 그 뒤로는 일이 거의 손에 안 잡혔어.
@@ -453,7 +483,19 @@
 **HANNA:** Mache ich. Gute Nacht, Konrad, und danke noch einmal.
 > 그럴게요. 잘 자요, 콘라트, 다시 한번 고마워요.
 
-## Szene 10 — Hotel «Neris», Zimmer 512 · 밤, 20시 확인과 정리
+**KONRAD:** Und bitte, Hanna: Verlass dich nicht nur auf dich selbst. Auch die Besten machen Fehler, wenn sie müde sind. Wenn du merkst, dass es zu viel wird, ruf mich an, bevor du eine Entscheidung triffst, die du nicht zurücknehmen kannst.
+> 그리고 부탁이야, 한나. 너 혼자만 믿지 마. 최고의 사람들도 피곤하면 실수해. 너무 벅차다고 느끼면 되돌릴 수 없는 결정을 하기 전에 나에게 전화해.
+
+**HANNA:** Das werde ich, versprochen. Du hast mich nie im Stich gelassen, und ich will nicht, dass sich das ändert.
+> 그럴게요, 약속해요. 당신은 한 번도 나를 저버린 적이 없고, 그게 바뀌는 건 원치 않아요.
+
+**KONRAD:** Schlaf gut, mein Kind. Entschuldige, dass ich dich noch so nenne, aber das ist eine Gewohnheit, die ich nicht mehr loswerde.
+> 잘 자, 얘야. 아직도 이렇게 부르는 걸 용서해, 버리지 못하는 습관이야.
+
+**HANNA:** Dafür musst du dich nicht entschuldigen. Es ist mir recht. Bis bald, Konrad.
+> 사과할 필요 없어요. 나는 괜찮아요. 곧 봐요, 콘라트.
+
+## Szene 11 — Hotel «Neris», Zimmer 512 · 밤, 20시 확인과 정리
 
 **HANNA:** Frau Petrauskaitė, ich bin es wieder. Es ist zwanzig Uhr, das Wort lautet «Tulpe». Ich bin im Zimmer, es ist alles ruhig, und ich habe heute zwei Dinge gelernt: Ihr Protokoll funktioniert, und mein Arbeitgeber macht sich Sorgen.
 > 변호사님, 저예요. 20시이고 단어는 '튤립'입니다. 방에 있고 모두 조용해요. 오늘 두 가지를 배웠어요. 변호사님의 프로토콜이 작동한다는 것과 제 고용주가 걱정하고 있다는 것이요.
@@ -476,7 +518,22 @@
 **HANNA:** Danke. Bis morgen um neun, und gute Nacht.
 > 감사합니다. 내일 9시에 뵐게요, 안녕히 주무세요.
 
-## Szene 11 — Hotel «Neris», Lobby · 다음 날 아침, 짐 맡기기와 택시
+**PETRAUSKAITĖ:** Eine Sache habe ich vergessen zu erwähnen. Wenn die Polizei Sie ansprechen sollte, bevor ich da bin, geben Sie ihr bitte meine Visitenkarte und sagen Sie: «Meine Verteidigerin wird in zwanzig Minuten hier sein.» Das ist in Litauen eine gängige Formel.
+> 한 가지를 말씀드리는 걸 잊었어요. 제가 오기 전에 경찰이 말을 걸면 제 명함을 주고 '변호인이 20분 안에 도착합니다'라고 말하세요. 리투아니아에서 통용되는 정형 문구예요.
+
+**HANNA:** Ich habe Ihre Karte in der Manteltasche, zusammen mit der Karte der drei Kernsätze. Sie haben mir heute mehr gegeben als ein Mandat, nämlich eine Vorgehensweise.
+> 변호사님 명함은 외투 주머니에 있어요, 세 가지 핵심 문장 카드와 함께요. 오늘 제게 위임 이상의 것, 즉 대응 방식을 주셨어요.
+
+**PETRAUSKAITĖ:** Das ist mein Beruf. Und noch ein Tipp von Frau zu Frau: Essen Sie etwas Ordentliches, bevor Sie schlafen. Ein leerer Magen macht schon bei Besprechungen nervös, bei Vorladungen erst recht.
+> 그게 제 일이죠. 그리고 여자 대 여자로 조언하자면, 자기 전에 제대로 된 걸 드세요. 빈속은 회의에서도 사람을 불안하게 하고, 소환 때는 더 그래요.
+
+**HANNA:** Ich bestelle mir eine Suppe aufs Zimmer, versprochen. Gute Nacht, Frau Petrauskaitė.
+> 방으로 수프를 주문할게요, 약속해요. 안녕히 주무세요, 변호사님.
+
+**PETRAUSKAITĖ:** Gute Nacht, Frau Becker. Wir sehen uns morgen um neun.
+> 안녕히 주무세요, 베커 씨. 내일 9시에 뵙죠.
+
+## Szene 12 — Hotel «Neris», Lobby · 다음 날 아침, 짐 맡기기와 택시
 
 **EMPFANG:** Guten Morgen, Frau Becker. Haben Sie gut geschlafen? Wir haben übrigens einen Umschlag für Sie, er wurde heute früh abgegeben, mit dem Absender Petrauskaitė.
 > 좋은 아침입니다, 베커 씨. 잘 주무셨나요? 그나저나 베커 씨 앞으로 봉투가 있어요, 오늘 아침 일찍 맡겨졌는데 보낸 분은 페트라우스카이테 씨예요.
