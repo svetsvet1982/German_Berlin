@@ -4,7 +4,7 @@
 - 무대: 베를린 (BND 본부 유리벽 사무실, 프렌츠라우어 베르크의 약국과 한나의 집, 모아비트의 안전가옥)
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 안전가옥 점검 수칙 (진입 전 표식·창문·우편함·문틈 확인, 후방 엄호)
-- 일상 대화 장면: Szene 3 (프렌츠라우어 베르크 약국에서 진통제를 사며 이웃 Frau Wendt와 대화)
+- 일상 대화 장면: Szene 3 (프렌츠라우어 베르크 약국에서 진통제를 사며 이웃 Frau Wegner와 대화)
 - 이전 화 요약: — (8부에서 바르샤바·리가의 피해자 기록을 지운 자가 BND 내부 인사로 드러났고, 한나는 구금에서 풀려났다)
 - 다음 화 후크: 사라진 장부의 마지막 쪽에는 한나와 Konrad만 아는 임시 암호 줄이 남아 있었다. Konrad는 진심으로 놀란다.
 
@@ -12,7 +12,7 @@
 - **HANNA** — Hanna Becker, BND 요원. 구금에서 풀려나 복귀한 첫날, 침착하고 꼼꼼하며 건조한 유머가 있다.
 - **KONRAD** — Konrad Weiß, BND 분석부장, 한나의 멘토. 따뜻하고 걱정이 많다(한나와는 du, 공식 석상에서는 Sie).
 - **YUSUF** — Yusuf Demir, 데이터·사이버 분석가, 한나의 동료이자 친구. 농담이 많다(du).
-- **WENDT** — Frau Wendt, 70대, 한나의 이웃. 수다스럽고 따뜻하다(한나에게 du, 한나는 Sie).
+- **WENDT** — Frau Wegner, 70대, 한나의 이웃. 수다스럽고 따뜻하다(한나에게 du, 한나는 Sie).
 - **APOTHEKERIN** — 약국 약사. 친절하고 사무적이다.
 - **DIENSTHABENDER** — 야간 당직 근무자. 전화로 폐쇄 명령을 전달한다(Sie).
 
@@ -130,8 +130,8 @@
 **WENDT:** Hanna! Na so etwas, bist du es wirklich? Ich habe dich seit Wochen nicht mehr im Treppenhaus gehört.
 > 한나! 어머나, 정말 너니? 몇 주째 계단에서 네 발소리를 못 들었는데.
 
-**HANNA:** Guten Abend, Frau Wendt. Ja, ich war beruflich länger unterwegs. Wie geht es Ihnen, und wie geht es dem Knie?
-> 안녕하세요, Wendt 부인. 네, 일 때문에 오래 나가 있었어요. 어떻게 지내세요, 무릎은 좀 어떠세요?
+**HANNA:** Guten Abend, Frau Wegner. Ja, ich war beruflich länger unterwegs. Wie geht es Ihnen, und wie geht es dem Knie?
+> 안녕하세요, Wegner 부인. 네, 일 때문에 오래 나가 있었어요. 어떻게 지내세요, 무릎은 좀 어떠세요?
 
 **WENDT:** Ach, das Knie, das Knie. Der Orthopäde sagt, ich solle mehr laufen, und der Hausarzt sagt, ich solle weniger laufen. Ich bleibe jetzt bei meinem eigenen Rat und gehe einmal um den Block.
 > 아이고, 무릎 말이지. 정형외과 의사는 더 걸으래고 주치의는 덜 걸으래. 난 이제 내 방식대로 하루에 한 번 블록을 돌기로 했어.
@@ -385,8 +385,8 @@
 
 ## Szene 9 — Hannas Wohnung · 다음 날 새벽 1시 20분
 
-**HANNA:** Frau Wendt? Entschuldigen Sie, dass ich noch so spät klopfe. Ich habe Licht bei Ihnen gesehen.
-> Wendt 부인? 이렇게 늦게 두드려서 죄송해요. 부인 집에 불이 켜져 있는 걸 봤어요.
+**HANNA:** Frau Wegner? Entschuldigen Sie, dass ich noch so spät klopfe. Ich habe Licht bei Ihnen gesehen.
+> Wegner 부인? 이렇게 늦게 두드려서 죄송해요. 부인 집에 불이 켜져 있는 걸 봤어요.
 
 **WENDT:** Ach Kind, ich schlafe sowieso schlecht. Was ist denn los, du siehst ganz verändert aus?
 > 아이고, 어차피 잠을 잘 못 자. 무슨 일이니, 표정이 확 달라졌구나.
@@ -403,8 +403,8 @@
 **WENDT:** Schreib nur, schreib. Ich habe in vierzig Jahren als Sekretärin gelernt, dass man alles aufschreiben soll, was einem komisch vorkommt. Und die Leute vom Amt wollen immer Zahlen, nie Gefühle.
 > 적어, 어서 적어. 비서로 40년 일하면서 이상하다 싶은 건 전부 적어야 한다는 걸 배웠어. 그런데 관청 사람들은 늘 숫자만 원하지 감정은 안 원하더라.
 
-**HANNA:** Dann bin ich bei Ihnen in guter Gesellschaft. Gute Nacht, Frau Wendt, und bitte schließen Sie heute zweimal ab.
-> 그럼 저는 좋은 분과 함께인 셈이네요. 안녕히 주무세요, Wendt 부인. 그리고 오늘은 문을 두 번 잠가 주세요.
+**HANNA:** Dann bin ich bei Ihnen in guter Gesellschaft. Gute Nacht, Frau Wegner, und bitte schließen Sie heute zweimal ab.
+> 그럼 저는 좋은 분과 함께인 셈이네요. 안녕히 주무세요, Wegner 부인. 그리고 오늘은 문을 두 번 잠가 주세요.
 
 **WENDT:** Zweimal, dreimal, wie du willst. Aber versprich mir, dass du morgen früh etwas Warmes isst, bevor du losgehst. Ich stelle dir sonst eine Suppe vor die Tür.
 > 두 번이든 세 번이든 네가 원하는 대로 하마. 하지만 내일 아침 나가기 전에 따뜻한 걸 먹겠다고 약속해라. 안 그러면 문 앞에 수프를 놔둘 테다.

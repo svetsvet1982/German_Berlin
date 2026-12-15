@@ -13,7 +13,7 @@
 - **YUSUF** — BND 데이터·사이버 분석가. 사고 대응을 이끈다.
 - **KONRAD** — BND 분석부장. 베를린 상황실에서 전화로 지휘한다.
 - **PAUL** — 연방헌법보호청(BfV) 방첩 담당. 공격 귀속에 회의적인 시각을 보탠다.
-- **POHL** — Jens Pohl, 튀링겐 주 선거관리위원장(Landeswahlleiter). 관료적이고 정확하다.
+- **POHL** — Jens Pollak, 튀링겐 주 선거관리위원장(Landeswahlleiter). 관료적이고 정확하다.
 - **JUDITH** — 연방검찰/법무부 법률가. 전화로 로그 보전의 법적 요건을 챙긴다.
 - **ZUGBEGLEITER** — ICE 승무원.
 - **VERKÄUFERIN** — 개표소 앞 빵집 노점 직원.
@@ -83,22 +83,22 @@
 **HANNA:** Die Frage ist berechtigt. Wer lange nach einem Muster sucht, sieht es irgendwann überall. Deshalb halten wir uns an Zahlen und Protokolle, nicht an Gefühle.
 > 정당한 질문이야. 오래 패턴을 찾다 보면 어디서나 보이게 되거든. 그래서 우리는 감정이 아니라 숫자와 기록에 의지하는 거야.
 
-**YUSUF:** Das ist mein Leitspruch, nur ohne Reim. Übrigens habe ich Pohl schon geschrieben, er erwartet uns um halb sechs im Landeswahlamt und hat extra einen Raum für uns freigemacht.
-> 그게 내 좌우명이야, 운이 없을 뿐. 참, Pohl 씨한테 이미 메일 보냈는데, 다섯 시 반에 선거관리청에서 기다린다고 하고 우리 방도 따로 비워 놨대.
+**YUSUF:** Das ist mein Leitspruch, nur ohne Reim. Übrigens habe ich Pollak schon geschrieben, er erwartet uns um halb sechs im Landeswahlamt und hat extra einen Raum für uns freigemacht.
+> 그게 내 좌우명이야, 운이 없을 뿐. 참, Pollak 씨한테 이미 메일 보냈는데, 다섯 시 반에 선거관리청에서 기다린다고 하고 우리 방도 따로 비워 놨대.
 
 **HANNA:** Dann haben wir zwei Stunden, um uns zu sortieren. Ich möchte vor allem wissen, welche Systeme öffentlich erreichbar sind und welche nur intern, damit wir bei einem Vorfall nicht raten müssen.
 > 그럼 정리할 시간이 두 시간 있네. 사고가 나도 추측하지 않도록, 어떤 시스템이 외부에서 접근 가능하고 어떤 게 내부 전용인지 먼저 알고 싶어.
 
-**YUSUF:** Dafür habe ich eine Skizze der Architektur, die Pohl mir geschickt hat. Es gibt die Wahlbezirke, die ihre Ergebnisse per Schnellmeldung weitergeben, die Kreise, die sie sammeln, und oben das Landeswahlamt, das die Ergebnisse veröffentlicht.
-> 그래서 Pohl 씨가 보내 준 구조도가 있어. 선거구들이 속보로 결과를 올리고, 군·시 단위가 그걸 모으고, 맨 위에 주 선거관리청이 결과를 공개해.
+**YUSUF:** Dafür habe ich eine Skizze der Architektur, die Pollak mir geschickt hat. Es gibt die Wahlbezirke, die ihre Ergebnisse per Schnellmeldung weitergeben, die Kreise, die sie sammeln, und oben das Landeswahlamt, das die Ergebnisse veröffentlicht.
+> 그래서 Pollak 씨가 보내 준 구조도가 있어. 선거구들이 속보로 결과를 올리고, 군·시 단위가 그걸 모으고, 맨 위에 주 선거관리청이 결과를 공개해.
 
 ## Szene 3 — Erfurt, Landeswahlamt · 오후 다섯 시 반, 선거 사무실
 
-**POHL:** Frau Becker, Herr Demir, herzlich willkommen. Ich bin Jens Pohl, der Landeswahlleiter, und ich bin dankbar, dass Sie sich so kurzfristig Zeit nehmen.
-> Becker 씨, Demir 씨, 어서 오세요. 저는 주 선거관리위원장 Jens Pohl입니다. 이렇게 급하게 시간 내 주셔서 감사합니다.
+**POHL:** Frau Becker, Herr Demir, herzlich willkommen. Ich bin Jens Pollak, der Landeswahlleiter, und ich bin dankbar, dass Sie sich so kurzfristig Zeit nehmen.
+> Becker 씨, Demir 씨, 어서 오세요. 저는 주 선거관리위원장 Jens Pollak입니다. 이렇게 급하게 시간 내 주셔서 감사합니다.
 
-**HANNA:** Wir danken Ihnen für die Einladung, Herr Pohl. Wir sind als Verbindungspersonen des Bundes hier und werden nichts ohne Ihre Zustimmung unternehmen.
-> 초대해 주셔서 감사합니다, Pohl 씨. 저희는 연방 연락 담당으로 왔고, 위원장님 동의 없이는 아무것도 하지 않겠습니다.
+**HANNA:** Wir danken Ihnen für die Einladung, Herr Pollak. Wir sind als Verbindungspersonen des Bundes hier und werden nichts ohne Ihre Zustimmung unternehmen.
+> 초대해 주셔서 감사합니다, Pollak 씨. 저희는 연방 연락 담당으로 왔고, 위원장님 동의 없이는 아무것도 하지 않겠습니다.
 
 **POHL:** Das ist der Satz, den ich hören wollte. Bevor wir beginnen, möchte ich eines klarstellen: Die Auszählung ist im Wahlbezirk eine Sache der Wahlvorstände, und das Ergebnis steht in der Wahlniederschrift, auf Papier und unterschrieben.
 > 제가 듣고 싶던 말씀입니다. 시작하기 전에 하나 분명히 하자면, 개표는 선거구에서 선거 관리위원들이 하는 일이고 결과는 서명된 종이 개표록에 기록됩니다.
@@ -188,11 +188,11 @@
 **POHL:** Herr Demir, die Zwischenmeldungen aus den Kreisen kommen verspätet an. Die Kreiswahlleiter rufen mich schon an und fragen, ob mit dem System etwas nicht stimmt.
 > Demir 씨, 군·시에서 오는 중간 보고가 늦게 도착하고 있습니다. 선거관리 책임자들이 벌써 전화해서 시스템에 문제가 있느냐고 묻고요.
 
-**YUSUF:** Ja, das hängt mit dem Angriff zusammen, Herr Pohl. Der Server, der die Ergebnisse veröffentlicht, ist so ausgelastet, dass er die eingehenden Meldungen nicht mehr schnell genug abarbeitet.
-> 네, 공격과 연관돼 있습니다, Pohl 씨. 결과를 공개하는 서버가 너무 과부하라서 들어오는 보고를 충분히 빨리 처리하지 못하고 있습니다.
+**YUSUF:** Ja, das hängt mit dem Angriff zusammen, Herr Pollak. Der Server, der die Ergebnisse veröffentlicht, ist so ausgelastet, dass er die eingehenden Meldungen nicht mehr schnell genug abarbeitet.
+> 네, 공격과 연관돼 있습니다, Pollak 씨. 결과를 공개하는 서버가 너무 과부하라서 들어오는 보고를 충분히 빨리 처리하지 못하고 있습니다.
 
-**HANNA:** Herr Pohl, die Frage ist jetzt: Hängen die Meldungen der Wahlbezirke am selben Server wie die öffentliche Seite, oder gibt es eine Trennung?
-> Pohl 씨, 지금 중요한 질문은 이겁니다. 선거구들의 보고가 공개 페이지와 같은 서버에 걸려 있나요, 아니면 분리돼 있나요?
+**HANNA:** Herr Pollak, die Frage ist jetzt: Hängen die Meldungen der Wahlbezirke am selben Server wie die öffentliche Seite, oder gibt es eine Trennung?
+> Pollak 씨, 지금 중요한 질문은 이겁니다. 선거구들의 보고가 공개 페이지와 같은 서버에 걸려 있나요, 아니면 분리돼 있나요?
 
 **POHL:** Eigentlich sind sie getrennt, aber die Anwendung greift auf dieselbe Datenbank zu. Wenn die Datenbank überlastet ist, wird beides langsam.
 > 원칙적으론 분리돼 있지만 애플리케이션이 같은 데이터베이스에 접근합니다. 데이터베이스가 과부하면 둘 다 느려지죠.
@@ -232,11 +232,11 @@
 **KONRAD:** Hier ist Konrad, ich bin zugeschaltet. Wie ist die Lage, und wer hat bei Ihnen gerade das Kommando über die technischen Schritte?
 > 콘라트입니다, 연결됐습니다. 상황이 어떻습니까, 그리고 지금 기술적 조치를 누가 지휘하고 있나요?
 
-**HANNA:** Guten Abend, Konrad. Technisch führt Yusuf, entschieden wird von Herrn Pohl, und ich sorge dafür, dass alles dokumentiert und sauber getrennt bleibt.
-> 안녕, Konrad. 기술은 Yusuf가 이끌고, 결정은 Pohl 씨가 하고, 나는 모든 게 문서화되고 깔끔하게 분리되도록 챙기고 있어.
+**HANNA:** Guten Abend, Konrad. Technisch führt Yusuf, entschieden wird von Herrn Pollak, und ich sorge dafür, dass alles dokumentiert und sauber getrennt bleibt.
+> 안녕, Konrad. 기술은 Yusuf가 이끌고, 결정은 Pollak 씨가 하고, 나는 모든 게 문서화되고 깔끔하게 분리되도록 챙기고 있어.
 
-**KONRAD:** Das ist die richtige Aufteilung. Herr Pohl, brauchen Sie von Bundesseite etwas, zum Beispiel eine Stellungnahme oder zusätzliche Kräfte?
-> 맞는 역할 분담이야. Pohl 씨, 연방 쪽에서 필요한 게 있습니까? 예를 들어 입장 표명이나 추가 인력이요?
+**KONRAD:** Das ist die richtige Aufteilung. Herr Pollak, brauchen Sie von Bundesseite etwas, zum Beispiel eine Stellungnahme oder zusätzliche Kräfte?
+> 맞는 역할 분담이야. Pollak 씨, 연방 쪽에서 필요한 게 있습니까? 예를 들어 입장 표명이나 추가 인력이요?
 
 **POHL:** Danke, Herr Weiß. Eine Stellungnahme habe ich selbst vorbereitet, aber ich wäre froh, wenn sich der Bundeswahlleiter bereithalten könnte, falls die Presse nach der Gesamtlage fragt.
 > 감사합니다, Weiß 씨. 성명은 제가 준비했지만 언론이 전체 상황을 물을 때를 대비해 연방 선거관리위원장이 대기해 주시면 좋겠습니다.
@@ -259,8 +259,8 @@
 **KONRAD:** Gut. Und Hanna, noch eine Frage zum Verfahren: Wie verhindern wir, dass wir mit unseren Schritten die Auszählung oder die Meldungen aus den Kreisen behindern?
 > 좋아. 그리고 Hanna, 절차에 관해 하나 더. 우리 조치가 개표나 군·시 보고를 방해하지 않도록 어떻게 막지?
 
-**HANNA:** Wir arbeiten ausschließlich an Kopien und am öffentlichen Frontend, nicht an den Meldewegen der Wahlbezirke. Falls sich das ändert, ruft Herr Pohl uns zurück und entscheidet neu.
-> 우리는 사본과 공개 프런트엔드에서만 작업하고 선거구 보고 경로는 건드리지 않아. 그게 바뀌면 Pohl 씨가 우리를 부르고 다시 결정할 거야.
+**HANNA:** Wir arbeiten ausschließlich an Kopien und am öffentlichen Frontend, nicht an den Meldewegen der Wahlbezirke. Falls sich das ändert, ruft Herr Pollak uns zurück und entscheidet neu.
+> 우리는 사본과 공개 프런트엔드에서만 작업하고 선거구 보고 경로는 건드리지 않아. 그게 바뀌면 Pollak 씨가 우리를 부르고 다시 결정할 거야.
 
 **POHL:** So halten wir es. Und für die Kreise richte ich außerdem eine Telefonkette ein, damit jeder Wahlbezirk seine Zahlen notfalls mündlich an die Kreiswahlleitung durchgibt.
 > 그렇게 하죠. 그리고 군·시 단위를 위해 전화 연락망도 만들겠습니다. 비상시 각 선거구가 구두로 수치를 군·시 선거 관리에 전달할 수 있도록요.
@@ -361,8 +361,8 @@
 **YUSUF:** Hanna, ich habe etwas gefunden, das nicht zum Rest passt. Während des Angriffs gab es nicht nur die Massenanfragen, sondern auch gezielte Zugriffe auf das Beobachterportal.
 > Hanna, 나머지와 안 맞는 걸 찾았어. 공격 중에 대량 요청만 있었던 게 아니라 참관인 포털에 대한 표적 접속도 있었어.
 
-**HANNA:** Erklär mir bitte, was das Beobachterportal ist. Ich kenne es nur aus Pohls Skizze und möchte sichergehen, dass ich nichts falsch verstehe.
-> 참관인 포털이 뭔지 설명해 줘. Pohl 씨 구조도에서만 봐서, 잘못 이해하지 않도록 확실히 하고 싶어.
+**HANNA:** Erklär mir bitte, was das Beobachterportal ist. Ich kenne es nur aus Pollaks Skizze und möchte sichergehen, dass ich nichts falsch verstehe.
+> 참관인 포털이 뭔지 설명해 줘. Pollak 씨 구조도에서만 봐서, 잘못 이해하지 않도록 확실히 하고 싶어.
 
 **YUSUF:** Es ist ein geschützter Bereich, in dem akkreditierte Parteien und Beobachter die Zwischenstände vorab einsehen können. Jede Organisation hat ein eigenes Konto, und jede Anmeldung wird protokolliert.
 > 인가된 정당과 참관인이 중간 집계를 미리 볼 수 있는 보호 영역이야. 각 조직마다 별도 계정이 있고, 모든 로그인이 기록돼.
@@ -400,8 +400,8 @@
 **HANNA:** Hast du die Rohdaten dieser Abrufe schon getrennt von den übrigen Protokollen abgelegt? Ich will nicht, dass jemand später behauptet, wir hätten sie mit anderen Daten vermischt.
 > 이 조회들의 원본 데이터를 다른 기록과 따로 보관했어? 나중에 누가 다른 데이터와 섞었다고 주장하게 하고 싶지 않아.
 
-**YUSUF:** Sie liegen auf einem eigenen, schreibgeschützten Datenträger. Ich habe ihn mit Pohls Stellvertreterin zusammen versiegelt, und wir haben beide mit Uhrzeit unterschrieben.
-> 별도의 쓰기 방지 저장 매체에 있어. Pohl 씨의 부위원장과 함께 봉인했고, 우리 둘 다 시각과 함께 서명했어.
+**YUSUF:** Sie liegen auf einem eigenen, schreibgeschützten Datenträger. Ich habe ihn mit Pollaks Stellvertreterin zusammen versiegelt, und wir haben beide mit Uhrzeit unterschrieben.
+> 별도의 쓰기 방지 저장 매체에 있어. Pollak 씨의 부위원장과 함께 봉인했고, 우리 둘 다 시각과 함께 서명했어.
 
 **PAUL:** Dann ist das sauber. Übrigens, Hanna: Falls der Vorfall politisch wird, gehe ich davon aus, dass jeder unserer Schritte hinterfragt wird, und zwar von Leuten, die uns nicht wohlgesinnt sind.
 > 그럼 깔끔하네. 참, Hanna. 이 사건이 정치 문제가 되면 우리 모든 조치가 의심받을 거야, 우리에게 호의적이지 않은 사람들한테서.
@@ -435,8 +435,8 @@
 **HANNA:** Einverstanden. Und bis dahin bleibt dieser Teil der Auswertung unter uns vieren und Judith. Niemand in Berlin erfährt mehr, als er für seine Arbeit braucht.
 > 동의해. 그때까지 이 분석 부분은 우리 넷과 Judith만 알고 있자. 베를린에서 누구도 자기 일에 필요한 것 이상은 알지 못하게.
 
-**JUDITH:** Ich beantrage morgen früh bei der Bundesanwaltschaft die Herausgabe der Anmeldedaten und der Nutzerliste. Bis dahin sichert Herr Pohl alles, was mit diesem Konto zu tun hat.
-> 내일 아침 연방검찰에 가입 정보와 사용자 목록 제출을 신청할게요. 그때까지 Pohl 씨가 이 계정과 관련된 걸 모두 보전해 주세요.
+**JUDITH:** Ich beantrage morgen früh bei der Bundesanwaltschaft die Herausgabe der Anmeldedaten und der Nutzerliste. Bis dahin sichert Herr Pollak alles, was mit diesem Konto zu tun hat.
+> 내일 아침 연방검찰에 가입 정보와 사용자 목록 제출을 신청할게요. 그때까지 Pollak 씨가 이 계정과 관련된 걸 모두 보전해 주세요.
 
 **POHL:** Das übernehme ich persönlich, Frau Maier. Die Daten bleiben versiegelt im Tresor des Landeswahlamts, und niemand außer mir und meiner Stellvertreterin hat den Schlüssel.
 > 제가 직접 맡겠습니다, Maier 씨. 데이터는 선거관리청 금고에 봉인한 채 두고, 저와 부위원장 말고는 아무도 열쇠가 없습니다.

@@ -411,8 +411,8 @@
 **SANDMANN:** Mit Pankow haben Sie völlig recht, es sind viele. Aber ich meine eine Lehrerin, die später in den Ruhestand gegangen ist und noch immer in der Nähe des Bürgerparks wohnt.
 > 판코프에 대해서는 맞는 말씀입니다. 하지만 제가 말하는 건 나중에 은퇴한 교사, 지금도 뷔르거파르크 근처에 사는 분입니다.
 
-**SANDMANN:** Ich lese vor, weil die Nummer so schön gleichmäßig klingt. Informelle Mitarbeiterin, geführt unter der Registriernummer XV/1187.
-> 번호가 아주 고르게 들려서 읽는 겁니다. 비공식 협력자, 등록번호 XV/1187로 관리됨.
+**SANDMANN:** Ich lese vor, weil die Nummer so schön gleichmäßig klingt. Informelle Mitarbeiterin, geführt unter der Registriernummer 4471/68.
+> 번호가 아주 고르게 들려서 읽는 겁니다. 비공식 협력자, 등록번호 4471/68로 관리됨.
 
 **HANNA:** Ich kenne diese Nummer nicht, und ich weiß nicht, warum Sie sie mir vorlesen. Aber Sie scheinen zu glauben, dass sie mir etwas sagt.
 > 그 번호는 모르고, 왜 제게 읽어 주시는지도 모르겠습니다. 하지만 그게 제게 뭔가를 말해 줄 거라고 믿으시는 것 같네요.
@@ -459,4 +459,4 @@
 | 15 | die Registriernummer | 등록번호 |
 
 ## 화 끝 한 줄 (Cliffhanger)
-Sandmann이 한나에게 어머니 레나테의 정보원 등록번호 «XV/1187»을 조용히 읊고, 서명한 날짜까지 안다고 말한다.
+Sandmann이 한나에게 어머니 레나테의 정보원 등록번호 «4471/68»을 조용히 읊고, 서명한 날짜까지 안다고 말한다.

@@ -195,8 +195,8 @@
 **HANNA:** Und die Rechtsgrundlage für den Zugriff? Wir waren dort nicht als Ermittler, sondern auf Einladung des Landeswahlamts. Das muss in den Papieren klar stehen.
 > 접근의 법적 근거는요? 우리는 수사관이 아니라 주 선거관리청의 초청으로 거기 있었어요. 서류에 분명히 적혀 있어야 해요.
 
-**PAUL:** Es steht dort. Herr Pohl hat schriftlich zugestimmt, Amtshilfe zu leisten, und im Übergabeprotokoll ist vermerkt, dass die Daten freiwillig vom Landeswahlamt herausgegeben wurden.
-> 적혀 있어. Pohl 씨가 서면으로 직무 공조에 동의했고, 인계 확인서에는 데이터가 선거관리청에서 자발적으로 제공됐다고 기록돼 있어.
+**PAUL:** Es steht dort. Herr Pollak hat schriftlich zugestimmt, Amtshilfe zu leisten, und im Übergabeprotokoll ist vermerkt, dass die Daten freiwillig vom Landeswahlamt herausgegeben wurden.
+> 적혀 있어. Pollak 씨가 서면으로 직무 공조에 동의했고, 인계 확인서에는 데이터가 선거관리청에서 자발적으로 제공됐다고 기록돼 있어.
 
 **YUSUF:** Ich bin wieder dabei und habe die Prüfsummen der Erfurter Abbilder mit denen verglichen, die ich gestern Nacht notiert habe. Alle neun Werte stimmen überein. Nichts wurde unterwegs verändert.
 > 다시 접속했어요. 에어푸르트 이미지의 해시값을 어젯밤 적어 둔 값과 비교했는데 아홉 개가 전부 일치해요. 이동 중 아무것도 바뀌지 않았어요.
@@ -394,8 +394,8 @@
 **PAUL:** Drittens: In der Wahlnacht wurden Spuren gelegt, die auf Kranich Sicherheit zeigen. Gleichzeitig hat jemand die Statusseite des Wahlsystems über ein Beobachterkonto abgerufen. Das ist Gruppe drei.
 > 셋째. 선거날 밤 Kranich Sicherheit를 가리키는 흔적이 놓였어. 동시에 누군가 참관인 계정으로 선거 시스템의 상태 페이지를 조회했어. 이게 그룹 3이야.
 
-**JUDITH:** Und jetzt die entscheidende Frage: Was verbindet das Beobachterkonto mit den ersten beiden Gruppen? Wir haben einen Hinweis aus Erfurt, den Herr Pohl heute Morgen per Kurier geschickt hat.
-> 이제 결정적인 질문입니다. 참관인 계정을 앞의 두 그룹과 이어 주는 건 뭘까요? 에어푸르트에서 Pohl 씨가 오늘 아침 전령으로 보낸 단서가 있어요.
+**JUDITH:** Und jetzt die entscheidende Frage: Was verbindet das Beobachterkonto mit den ersten beiden Gruppen? Wir haben einen Hinweis aus Erfurt, den Herr Pollak heute Morgen per Kurier geschickt hat.
+> 이제 결정적인 질문입니다. 참관인 계정을 앞의 두 그룹과 이어 주는 건 뭘까요? 에어푸르트에서 Pollak 씨가 오늘 아침 전령으로 보낸 단서가 있어요.
 
 **KONRAD:** Ich habe das Schreiben gerade gelesen. Die Berechtigungserweiterung des Kontos vor vier Tagen wurde nicht über das reguläre Formular beantragt, sondern per E-Mail aus dem Bundestagsbüro, mit der Bitte um schnelle Bearbeitung.
 > 방금 서한을 읽었어. 나흘 전 계정 권한 확장은 정규 양식이 아니라 연방 의회 사무실에서 이메일로, 빠른 처리 부탁과 함께 신청됐어.

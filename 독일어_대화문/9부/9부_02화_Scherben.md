@@ -266,7 +266,7 @@
 **PAUL:** Das nehme ich Ihnen ab. Dann zu etwas Praktischem: Das Bundesamt kann die Einwohnermeldedaten der Anwohner rund um die Lübecker Straße abfragen, wenn Sie eine Begründung liefern. Ich brauche aber einen Bezug zu einem konkreten Verdacht, sonst scheitert der Antrag an der Datenschutzaufsicht.
 > 믿겠습니다. 그럼 실무로 가죠. 근거를 대시면 헌법보호청이 뤼베커 거리 주변 주민의 주민등록 정보를 조회할 수 있습니다. 하지만 구체적 혐의와의 관련이 필요합니다, 안 그러면 신청이 정보보호 감독기관에서 막힙니다.
 
-**HANNA:** Ein konkreter Bezug ist der Fußabdruck an der Wohnungstür und die Beobachtung einer Nachbarin, die am Vortag einen großen, dunkelhaarigen Mann mit leichtem Hinken am Haus von Frau Wendt gesehen hat. Ich kann beides schriftlich begründen.
+**HANNA:** Ein konkreter Bezug ist der Fußabdruck an der Wohnungstür und die Beobachtung einer Nachbarin, die am Vortag einen großen, dunkelhaarigen Mann mit leichtem Hinken am Haus von Frau Wegner gesehen hat. Ich kann beides schriftlich begründen.
 > 구체적 관련으로는 현관문의 발자국과, 전날 한 이웃이 키 크고 머리 짙은 다리를 살짝 저는 남자를 봤다는 관찰이 있습니다. 둘 다 서면으로 근거를 댈 수 있습니다.
 
 **PAUL:** Dann reichen Sie es heute Abend ein. Ich sorge dafür, dass es auf meinem Schreibtisch landet und nicht in der Poststelle. Und noch eins: Wenn Ihnen etwas auffällt, rufen Sie mich direkt an, nicht über die Zentrale.
