@@ -43,6 +43,12 @@
 **HANNA:** Ich habe gestern ein Haar zwischen Tür und Rahmen gelegt, und heute Morgen war es weg. Außerdem war mein Koffer nicht ganz so geschlossen, wie ich ihn verlassen hatte, und der Reißverschluss lag auf der anderen Seite.
 > 어제 문과 문틀 사이에 머리카락을 끼워 놨는데 오늘 아침엔 없었어요. 그리고 캐리어도 제가 떠날 때처럼 닫혀 있지 않았고, 지퍼가 반대쪽에 있었어요.
 
+**LUKAS:** Das Haar war eine gute Idee. Haben Sie die Tür und den Koffer dokumentiert, bevor Sie etwas berührt haben?
+> 그 머리카락은 좋은 생각이었어요. 뭔가 만지기 전에 문과 가방을 기록해 두셨나요?
+
+**HANNA:** Ja, ich habe beides fotografiert, mit Datum und Uhrzeit im Bild. Die Fotos liegen auf meinem sauberen Gerät.
+> 네, 둘 다 날짜와 시간이 보이게 사진을 찍었어요. 사진은 제 깨끗한 기기에 있어요.
+
 **LUKAS:** Haben Sie wichtige Dokumente im Zimmer gelassen?
 > 방에 중요한 서류를 두고 나가셨나요?
 
@@ -124,6 +130,12 @@
 
 **LUKAS:** Das ist Absicht. Das Haus ist offiziell an eine Handelsfirma vermietet, und im Mietvertrag stehen weder Ihr Name noch unser Dienst. Nach außen sind Sie eine Dauergästin.
 > 일부러 그렇게 한 겁니다. 집은 공식적으로 한 무역 회사에 임대되어 있고 임대차 계약서에는 레너 씨 이름도 우리 기관도 없어요. 외부에서는 장기 손님으로 보입니다.
+
+**HANNA:** Und wenn ein Nachbar fragt, wer ich bin und was ich hier mache?
+> 그리고 이웃이 제가 누구고 여기서 뭘 하는지 물으면요?
+
+**LUKAS:** Dann sind Sie eine Beraterin auf Durchreise, die für die Handelsfirma Unterlagen prüft. Mehr sagen Sie nicht, und Sie fragen freundlich zurück, damit das Gespräch nicht bei Ihnen bleibt.
+> 그럼 무역 회사의 서류를 검토하러 잠시 들른 컨설턴트라고 하세요. 그 이상은 말하지 말고, 대화가 당신에게 머물지 않도록 친절하게 되물으세요.
 
 **HANNA:** Gut. Was sind die wichtigsten Regeln für die Nutzung?
 > 좋아요. 이용 시 가장 중요한 규칙은 무엇인가요?
@@ -234,6 +246,12 @@
 **KONRAD:** Ja, er hat mir alles geschrieben, das Haar an der Tür, den Mann mit der Zeitung und deinen Entschluss, das Hotel zu verlassen. Ich finde, du hast richtig gehandelt, und ich bin froh, dass du es nicht auf eigene Faust riskiert hast.
 > 응, 문의 머리카락, 신문 든 남자, 호텔을 떠난다는 네 결정까지 다 적어 보냈더라. 네가 옳게 행동했다고 생각하고, 혼자서 위험을 감수하지 않아서 다행이야.
 
+**HANNA:** Ich hatte befürchtet, dass ich es mir nur einbilde. Es ging am Ende alles sehr schnell.
+> 나 혼자 착각하는 건가 싶어서 걱정했어. 결국 모든 게 아주 빨리 진행됐네.
+
+**KONRAD:** Wer ein Haar an die Tür legt, bildet sich nichts ein. Misstrauen ist in deinem Beruf kein Fehler, solange du es an Tatsachen prüfst.
+> 문에 머리카락을 붙여 놓는 사람은 착각하는 게 아니야. 네 직업에서 불신은 결함이 아니야, 사실로 검증하는 한.
+
 **HANNA:** Danke. Ich muss dir einiges berichten, das über die Sicherheitslage hinausgeht. Yusuf und ich haben die Angebotsmappe verglichen, die Rehm dem Amt vorlegt, und Anlage 7 wurde nachträglich ausgetauscht.
 > 고마워요. 안전 문제를 넘어서는 보고를 해야 해요. 유수프와 제가 렘이 조달청에 제출하는 입찰 자료철을 비교했는데, Anlage 7이 나중에 교체됐어요.
 
@@ -313,6 +331,12 @@
 
 **FAISAL:** Vorgestern Nachmittag, telefonisch, bei der Pforte. Die Person nannte sich Berater und wollte wissen, in welchem Hotel die Delegation wohnt und ob eine Frau Lehner auf der Teilnehmerliste steht.
 > 그저께 오후에 수위실로 전화로요. 그 사람은 자문가라고 밝히고 대표단이 어느 호텔에 묵는지, 참석자 명단에 레너라는 여성이 있는지 물었습니다.
+
+**HANNA:** Hat Ihr Kollege die Nummer des Anrufers notiert?
+> 동료분이 전화한 사람의 번호를 적어 두셨나요?
+
+**FAISAL:** Die Nummer war unterdrückt. Er erinnert sich nur, dass die Stimme sehr höflich klang und mehr wissen wollte, als man am Telefon normalerweise erzählt.
+> 번호는 숨겨져 있었어요. 그는 목소리가 아주 공손했고, 전화로 보통 말해 주는 것보다 더 많이 알고 싶어 했다는 것만 기억해요.
 
 **HANNA:** Dann habe ich vermutlich richtig gehandelt, als ich das Hotel gewechselt habe. Herr Al-Rashidi, bitte schützen Sie sich selbst und Ihre Kollegen auch, wenn Ihr Bericht eingereicht ist.
 > 그럼 호텔을 바꾼 게 옳았던 모양이네요. 알라시디 씨, 보고서를 제출한 뒤에도 본인과 동료분들을 부디 보호하세요.
@@ -395,6 +419,12 @@
 
 **YUSUF:** Sie sagt, die Verwertung hänge davon ab, wie die Unterlagen rechtmäßig beschafft wurden. Sie prüft noch, ob deine offene Kopie von Rehms eigenen Mitarbeitern als freiwillige Übergabe gilt. Das dauert ein paar Tage.
 > 서류를 합법적으로 어떻게 입수했느냐에 달려 있다고 해. 렘의 직원들에게서 받은 네 공개 사본이 자발적 인도로 인정되는지 검토 중인데 며칠 걸린대.
+
+**HANNA:** Und bis sie entschieden hat, rühren wir die Originaldateien nicht mehr an?
+> 그럼 그녀가 결정할 때까지 원본 파일은 더 이상 건드리지 않는 거지?
+
+**YUSUF:** Genau, ich arbeite nur mit Kopien samt Prüfsumme. Die Originale bleiben versiegelt, und im Protokoll steht, wer wann Zugriff hatte.
+> 맞아, 나는 체크섬이 붙은 사본으로만 작업해. 원본은 봉인된 채로 두고, 기록서에는 누가 언제 접근했는지 적혀 있어.
 
 **HANNA:** Dann sollen wir den Teil der Spur, den wir nicht beweisen können, als Hinweis behandeln, nicht als Beleg. Das Gericht wird den Unterschied genau sehen.
 > 그럼 증명할 수 없는 부분은 증거가 아니라 단서로 다루자. 법원은 그 차이를 정확히 볼 테니까.

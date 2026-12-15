@@ -38,6 +38,12 @@
 **PASSANT:** In der Bahn, direkt neben der Tür. Die Geräte sind gelb. Wichtig: Entwerten Sie sofort, sonst gelten Sie als Schwarzfahrerin.
 > 전차 안 문 바로 옆에 노란색 기계가 있어요. 중요한 건 바로 개찰하는 거예요, 안 그러면 무임승차로 간주됩니다.
 
+**HANNA:** Gelbe Geräte neben der Tür, und sofort entwerten. Was passiert eigentlich, wenn ich es trotzdem einmal vergesse und kontrolliert werde?
+> 문 옆 노란 기계에서 바로 개찰하라는 거죠. 그래도 한 번 깜빡하고 검표를 받으면 어떻게 되나요?
+
+**PASSANT:** Dann wird es teuer, ein Vielfaches vom Ticketpreis. Wer aber gleich entwertet, hat damit keine Sorgen.
+> 그러면 비싸져요, 표 값의 몇 배예요. 하지만 바로 개찰하면 걱정할 게 없어요.
+
 **HANNA:** Danke für den Hinweis. Wie komme ich zur Mokotowska-Straße? Muss ich umsteigen?
 > 알려 주셔서 고맙습니다. 모코토프스카 거리에는 어떻게 가나요? 갈아타야 하나요?
 
@@ -75,6 +81,12 @@
 
 **ASSISTENTIN:** Das stimmt natürlich. Dann notiere ich nur Ihren Namen. Bitte folgen Sie mir, es ist im dritten Stock.
 > 맞는 말씀입니다. 그럼 성함만 적겠습니다. 저를 따라오세요, 사 층입니다.
+
+**HANNA:** Danke für Ihr Verständnis. Notieren Sie bitte auch die Uhrzeit, dann ist der Eintrag vollständig.
+> 이해해 주셔서 고맙습니다. 시각도 적어 주세요, 그래야 기록이 완전해지니까요.
+
+**ASSISTENTIN:** Selbstverständlich, es ist kurz vor halb sechs. Ich trage es gleich ein.
+> 물론이죠, 다섯 시 반 직전이에요. 바로 기입할게요.
 
 **HANNA:** Dritter Stock, sagten Sie? Ich nehme lieber die Treppe, wenn es Ihnen recht ist.
 > 삼 층이라고 하셨죠? 괜찮으시다면 계단으로 가고 싶어요.
@@ -125,6 +137,12 @@
 
 **HALLMANN:** Zum Teil, ja. Das Projekt ist aufwendig, es verlangt Geduld, und wir arbeiten unter strengen Datenschutzauflagen.
 > 부분적으로는요. 사업이 품이 많이 들고 인내가 필요한 데다, 엄격한 개인정보 보호 요건 아래 작업하고 있습니다.
+
+**HANNA:** Zum Teil, sagen Sie. Das heißt, ein Teil der Digitalisate liegt bereits vor? Frau Wrońska hat bisher keines gesehen.
+> 일부라고 하셨죠. 그럼 디지털 사본의 일부는 이미 있다는 말씀인가요? 브론스카 박사님은 지금까지 하나도 못 보셨는데요.
+
+**HALLMANN:** Das müssen Sie mit unserer Projektleitung klären. Die einzelnen Arbeitsschritte kenne ich nicht auswendig, ich verantworte das Ganze.
+> 그건 저희 프로젝트 팀과 확인하셔야 해요. 개별 작업 단계를 제가 외우고 있진 않고, 저는 전체를 책임질 뿐입니다.
 
 ## Szene 4 — Büro von Doktor Hallmann · 이어지는 대화, 한나가 질문을 좁힌다
 
@@ -255,6 +273,12 @@
 **YUSUF:** Wichtig ist, dass du an jedem Kontrollpunkt einen harmlosen Grund hast, stehen zu bleiben. Schaufenster, Schuhe binden, Handy. Kein Blick nach hinten, nutze Spiegelungen.
 > 중요한 건 각 확인 지점마다 멈춰 서도 이상하지 않은 구실을 두는 거야. 쇼윈도, 신발 끈, 휴대폰. 뒤를 돌아보지 말고 반사를 이용해.
 
+**HANNA:** Schaufenster gibt es auf dem Weg zur Haltestelle genug. Außerdem muss ich ohnehin noch Lutschtabletten nachkaufen.
+> 정류장 가는 길에 쇼윈도는 충분히 있어. 게다가 어차피 목캔디를 더 사야 하고.
+
+**YUSUF:** Dann hast du sogar einen echten Grund zum Stehenbleiben. Die beste Tarnung ist ein Vorhaben, das man wirklich hat.
+> 그럼 멈춰 설 진짜 이유까지 있네. 최고의 위장은 실제로 하려던 일이야.
+
 **HANNA:** Spiegelungen kenne ich: Fensterscheiben, Autotüren, die Kuppel der Haltestelle. Ich schicke dir den Ablauf, damit du weißt, wo ich bin, falls ich mich nicht melde.
 > 반사는 알아, 창유리, 자동차 문, 정류장 지붕. 내가 연락이 없으면 어디 있는지 알 수 있게 진행 순서를 보내 줄게.
 
@@ -324,6 +348,12 @@
 
 **YUSUF:** Mach ein Foto vom Mann, ohne dass er es bemerkt. Nicht ins Gesicht, nur ein Bild vom Mantel und von den Schuhen. Das reicht für den Abgleich.
 > 눈치채지 못하게 그 남자 사진을 한 장 찍어. 얼굴 말고 외투와 신발만. 대조에는 그걸로 충분해.
+
+**HANNA:** Nur Mantel und Schuhe, verstanden. Das Gesicht lasse ich aus dem Bild, sonst merkt er es sofort.
+> 코트와 신발만, 알겠어. 얼굴은 빼고 찍을게, 안 그러면 바로 눈치챌 테니까.
+
+**YUSUF:** Genau, und halte das Telefon dabei so, als würdest du eine Nachricht lesen. Dann sieht es aus wie das Natürlichste der Welt.
+> 맞아, 그리고 메시지를 읽는 것처럼 폰을 들어. 그러면 세상에서 가장 자연스러워 보여.
 
 **HANNA:** Ich spiegle ihn in der Schaufensterscheibe und mache das Bild über die Hand. Ich melde mich, wenn ich draußen bin.
 > 쇼윈도 유리에 비친 모습을 손 쪽으로 해서 찍을게. 밖에 나가면 연락할게.

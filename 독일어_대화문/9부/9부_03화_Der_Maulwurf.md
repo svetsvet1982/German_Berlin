@@ -63,6 +63,12 @@
 **RAUCH:** Eine erste Eingrenzung erwarte ich innerhalb von zehn Tagen. Ich weiß um die Dringlichkeit, aber ich lasse mir von ihr nicht die Sorgfalt nehmen. Eine falsche Beschuldigung beschädigt einen Menschen länger als ein verspäteter Bericht.
 > 열흘 안에 첫 범위 좁히기를 기대합니다. 시급함은 알지만 그것 때문에 신중함을 포기하진 않습니다. 잘못된 비난은 늦은 보고서보다 한 사람을 훨씬 오래 손상시킵니다.
 
+**HANNA:** Gilt diese Frist auch für die Quellen, oder darf die Quellenführung in der Zwischenzeit ihre Sicherungsmaßnahmen fortsetzen?
+> 그 기한이 정보원 쪽에도 적용됩니까, 아니면 그동안 정보원 관리팀이 보호 조치를 계속해도 됩니까?
+
+**RAUCH:** Die Sicherungsmaßnahmen dürfen fortgesetzt werden, aber jede Entscheidung dazu wird mir schriftlich gemeldet. Das ist keine Misstrauenserklärung, sondern Verfahrensordnung.
+> 보호 조치는 계속해도 되지만, 그에 관한 모든 결정은 제게 서면으로 보고되어야 합니다. 불신의 표명이 아니라 절차 규정입니다.
+
 **KONRAD:** Dem schließe ich mich an. Wir arbeiten parallel an den Quellen, Frau Dr. Rauch, aber ohne Ihre Untersuchung zu stören. Ich sorge dafür, dass die Quellenführung nur über meinen Schreibtisch läuft.
 > 동의합니다. 라우흐 박사님의 조사를 방해하지 않으면서 정보원 작업을 병행하겠습니다. 정보원 관리는 제 책상을 통해서만 흐르도록 하겠습니다.
 
@@ -221,6 +227,12 @@
 **YUSUF:** Sage ich ja immer. Menschen sind wie Logdateien: Wenn man sie ohne Zusammenhang liest, erfindet man Geschichten. Lass uns erst essen, dann erfinden wir weiter.
 > 내가 늘 하는 말이야. 사람은 로그 파일 같아서 맥락 없이 읽으면 이야기를 지어내게 돼. 먼저 먹고 나서 이야기를 마저 지어내자.
 
+**HANNA:** Dann erfinden wir erst nach dem Nachtisch weiter. Gibt es hier heute überhaupt einen?
+> 그럼 후식을 먹은 다음에 다시 지어내자. 오늘 여기 후식이 있기는 해?
+
+**YUSUF:** Grießpudding mit Kirschen, aber nur, wenn die Küche nicht wieder ausverkauft meldet. Ich gehe gleich nachsehen, bevor die Revision ihn bekommt.
+> 체리를 얹은 세몰리나 푸딩인데, 주방이 또 품절이라고 하지 않으면 말이지. 감사팀이 먹어 치우기 전에 지금 가서 볼게.
+
 **HANNA:** Noch ein Wort zu Eberle: Er hat laut Plan an dem Abend in Wien gesessen, aber er bestreitet nicht, dass er keinen Hotelbeleg eingereicht hat. Das ist ein Detail, das mich nicht zufriedenstellt, aber es ist kein Beweis.
 > Eberle에 관해 한마디 더. 근무표로는 그날 저녁 빈에 있었는데 호텔 영수증을 제출하지 않은 건 부인하지 않아. 나를 만족시키지 못하는 사항이지만 증거는 아니야.
 
@@ -252,6 +264,12 @@
 
 **EBERLE:** Dann sagen Sie mir wenigstens, warum man mich nach einem Hotel in Wien fragt, das ich nie gebucht habe. Ich war dort in einer dienstlichen Besprechung, und die Rechnung hat die Botschaft bezahlt. Ich kann Ihnen die Quittung zeigen, wenn Sie wollen.
 > 그럼 적어도 내가 예약한 적 없는 빈의 호텔에 대해 왜 묻는지 말해 주세요. 나는 거기서 업무 회의를 했고 비용은 대사관이 냈습니다. 원하면 영수증을 보여 드리죠.
+
+**HANNA:** Auf wen lautet die Rechnung, auf Sie persönlich oder auf die Botschaft?
+> 청구서는 누구 앞으로 되어 있습니까, 개인입니까 대사관입니까?
+
+**EBERLE:** Auf die Botschaft, deshalb habe ich selbst keinen Hotelbeleg. Das habe ich Frau Rauch auch schon gesagt.
+> 대사관 앞으로 되어 있어서 제가 직접 가진 호텔 영수증은 없습니다. 라우흐 박사님께도 이미 그렇게 말씀드렸어요.
 
 **HANNA:** Wenn es eine Quittung gibt, geben Sie sie Dr. Rauch. Ich bin keine Stelle, die Entlastung ausstellt, und ich möchte auch nicht, dass jemand sagt, wir hätten Absprachen getroffen. Aber ich notiere, dass Sie sie angeboten haben.
 > 영수증이 있으면 라우흐 박사에게 제출하세요. 저는 면책을 발급하는 부서가 아니고, 우리가 사전 조율을 했다는 말이 나오는 것도 원치 않습니다. 다만 영수증을 제안하셨다는 건 기록하겠습니다.
@@ -404,6 +422,12 @@
 
 **HANNA:** Du merkst dir wirklich alles. Danke. Ich gebe zu, es ist ein sonderbares Gefühl, in einem Büro zu sitzen, dessen Wände aus Glas sind, und zu wissen, dass jeder, der vorbeigeht, sehen kann, dass ich eine Betroffene bin.
 > 정말 뭐든 기억하네요. 고마워요. 인정하지만, 벽이 유리인 사무실에 앉아서 지나가는 누구든 내가 대상자라는 걸 볼 수 있다고 생각하니 묘한 기분이에요.
+
+**KONRAD:** Daran habe ich nie gezweifelt. Soll ich die Jalousien herunterlassen, wenn du über etwas Privates sprechen willst?
+> 그건 의심한 적 없어. 개인적인 이야기를 하고 싶다면 블라인드를 내릴까?
+
+**HANNA:** Nein, lass sie offen. Wer sich in diesem Haus versteckt, wirkt sofort verdächtig, das habe ich diese Woche gelernt.
+> 아니, 열어 둬. 이 건물에서는 숨는 사람이 곧바로 의심스러워 보여, 이번 주에 배웠어.
 
 **KONRAD:** Das ist der Preis der Transparenz. Ich habe dieses Büro vor Jahren so einrichten lassen, damit niemand denkt, ich verhandle hinter verschlossenen Türen. Heute denke ich manchmal, dass man in einem Glashaus auch sehr gut gesehen wird.
 > 투명성의 대가지. 몇 해 전 문 닫고 협상한다고 아무도 생각하지 않도록 이 사무실을 그렇게 만들게 했다. 요즘은 가끔 유리 집에서는 아주 잘 보이게 되기도 한다고 생각한다.

@@ -51,6 +51,12 @@
 **KONRAD:** Schon gut. Jetzt zum Praktischen: Ich habe dir vierzehn Tage Urlaub eingetragen, ab heute, und einen Termin beim Betreuungsdienst für Donnerstag. Das ist keine Strafe, sondern Fürsorgepflicht. Nach einer Haft wie deiner schreibt das Haus eine Nachsorge vor.
 > 이제 실무 얘기다. 오늘부터 14일 휴가를 넣어 뒀고, 목요일에 상담 지원 부서 예약도 잡았다. 벌이 아니라 보호 의무야. 너 같은 구금을 겪고 나면 조직이 사후 관리를 규정으로 정해 두고 있어.
 
+**HANNA:** Und der Termin am Donnerstag, mit wem ist der? Ich möchte wissen, ob dort ein Protokoll geführt wird.
+> 그럼 목요일 면담은 누구와 하나요? 거기서 조서를 작성하는지 알고 싶어서요.
+
+**KONRAD:** Mit der Psychologin des Betreuungsdienstes. Es gibt dazu keine Akte für die Abteilung, nur eine Bescheinigung, dass du teilgenommen hast.
+> 지원 서비스의 심리 상담사와 하는 거야. 부서로 가는 기록은 없고, 네가 참석했다는 확인서만 나온다.
+
 **HANNA:** Vierzehn Tage zu Hause würden mich um den Verstand bringen. Ich möchte wenigstens lesen, was in meiner Abwesenheit passiert ist, und die Nachsorge nehme ich natürlich wahr.
 > 집에서 14일을 보내면 정신이 나갈 거예요. 적어도 제가 없는 동안 무슨 일이 있었는지는 읽고 싶어요. 사후 관리는 물론 받을 거고요.
 
@@ -82,6 +88,12 @@
 
 **YUSUF:** Das war nicht ich, das war die Revision. Die hat deinen Schreibtisch inventarisiert, weil man dachte, dass du länger wegbleibst. Ich habe nur dafür gesorgt, dass sie die Kaffeemaschine nicht mitnehmen.
 > 내가 아니라 감사 부서야. 네가 오래 못 돌아올 줄 알고 네 책상 물품을 조사했거든. 난 커피머신을 가져가지 못하게 한 것뿐이야.
+
+**HANNA:** Inventarisiert, so, so. Hat die Revision auch etwas mitgenommen, oder haben sie nur Listen geschrieben?
+> 재고 조사라, 그렇군. 감사팀이 뭔가 가져갔어, 아니면 목록만 작성했어?
+
+**YUSUF:** Nur Listen, Aufkleber und ein paar Fragen an mich, wann du zuletzt hier gewesen bist. Ich habe geantwortet, dass ich keine Dienstpläne führe.
+> 목록이랑 스티커, 그리고 네가 마지막으로 여기 있었던 게 언제냐는 질문 몇 개뿐이야. 나는 근무표를 관리하지 않는다고 대답했지.
 
 **HANNA:** Dafür bekommst du einen Orden. Sag mal, wie ist die Stimmung im Haus? Konrad hat mich auf Lageübersichten gesetzt, aber ich möchte lieber hören, was nicht in den Übersichten steht.
 > 그 일로 훈장을 받겠네. 그런데 건물 분위기는 어때? Konrad가 나한테 상황 개요를 읽으라고 했지만, 개요에 없는 얘기를 듣고 싶어.
@@ -123,6 +135,12 @@
 
 **APOTHEKERIN:** Ja, beides ist dabei. Nahrungsergänzung zahlt die Kasse aber nicht, den Bon können Sie also nur für die Steuer aufbewahren. Das Ibuprofen ist ohnehin zu billig, um es abzurechnen.
 > 네, 둘 다 포함입니다. 다만 영양 보충제는 보험이 안 되니 계산서는 세금용으로만 보관하세요. 이부프로펜은 어차피 너무 싸서 청구할 가치도 없어요.
+
+**HANNA:** Dann hebe ich den Bon trotzdem auf. Wie nehme ich das Magnesium am besten, morgens oder abends?
+> 그럼 영수증은 그래도 보관할게요. 마그네슘은 아침과 저녁 중 언제 먹는 게 가장 좋은가요?
+
+**APOTHEKERIN:** Am besten abends, das hilft vielen beim Einschlafen. Eine Kapsel am Tag genügt, mit etwas Wasser.
+> 저녁이 가장 좋아요, 많은 분들이 잠드는 데 도움을 받으세요. 하루에 한 알이면 충분하고, 물을 조금 곁들이세요.
 
 **HANNA:** Hier, bitte. Ich zahle mit Karte.
 > 여기요. 카드로 계산할게요.
@@ -396,6 +414,12 @@
 
 **WENDT:** Er war groß, dunkles Haar, ein Mantel, der ihm etwas zu kurz war. Und er hat gehinkt, ganz leicht, auf der linken Seite. Ich kenne so etwas, mit meinem Knie fällt mir das sofort auf.
 > 키가 크고 머리는 짙은 색이었고, 외투가 약간 짧았어. 그리고 아주 살짝 왼쪽 다리를 절었어. 내 무릎 때문에 그런 건 금방 눈에 띄거든.
+
+**HANNA:** Konnten Sie sehen, in welche Richtung er die Straße hinunterging, als er wieder fortging?
+> 그가 다시 떠날 때 길을 어느 쪽으로 내려갔는지 보셨나요?
+
+**WENDT:** Ich stand am Fenster und habe ihn nur ein Stück weit gesehen, bis zur Ecke. Dort habe ich ihn aus den Augen verloren.
+> 창가에 서 있었는데 모퉁이까지 조금밖에 못 봤어요. 거기서 놓쳤죠.
 
 **HANNA:** Das ist sehr genau, danke. Würden Sie mir erlauben, dass ich das aufschreibe? Es könnte später wichtig sein, auch wenn ich Ihnen heute nicht sagen kann, wofür.
 > 아주 정확하네요, 고맙습니다. 그걸 적어 둬도 될까요? 오늘은 이유를 말씀드릴 수 없지만 나중에 중요해질 수 있어요.

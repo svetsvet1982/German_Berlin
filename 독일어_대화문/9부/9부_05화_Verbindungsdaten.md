@@ -34,6 +34,12 @@
 **YUSUF:** Richtig, und das genügt für ein Muster. Ich frage drei Dinge: Wann hat er telefoniert, in welcher Funkzelle war sein Telefon, und welche anderen Geräte haben sich zur selben Zeit in derselben Zelle eingebucht.
 > 맞아, 패턴에는 그거면 충분해. 세 가지를 물어. 언제 통화했는지, 그의 전화가 어느 기지국에 있었는지, 같은 시간 같은 기지국에 어떤 다른 단말이 접속했는지.
 
+**HANNA:** Und wer hat die Anordnung unterschrieben, falls später jemand nachfragt?
+> 그리고 나중에 누가 물으면, 그 지시서에 누가 서명했지?
+
+**YUSUF:** Dr. Rauch persönlich, mit Datum und Aktenzeichen. Ich habe eine Kopie im Ordner, falls der Ausschuss sie sehen will.
+> 라우흐 박사가 직접 했어, 날짜와 문서번호도 있고. 위원회가 보고 싶어 하면 쓸 수 있게 사본을 폴더에 넣어 뒀어.
+
 **HANNA:** Die letzte Frage kenne ich noch nicht. Erklär sie mir bitte so, dass ich sie dem Untersuchungsausschuss wiedergeben könnte.
 > 마지막 질문은 아직 몰라. 조사위원회에 그대로 전할 수 있을 만큼 설명해 줘.
 
@@ -80,6 +86,12 @@
 
 **HÄNDLERIN:** Ja, Freilandhaltung, sechs Stück kosten zwei Euro fünfzig. Dazu gebe ich Ihnen gern ein Tütchen Schnittlauch, den hat mein Mann übrig.
 > 네, 방사 사육이고, 여섯 개에 이 유로 오십이에요. 거기에 부추 한 봉지도 드릴게요, 남편이 남겨 둔 게 있어서요.
+
+**RENATE:** Das ist ein Preis, bei dem man nicht meckern kann. Dann nehme ich zwölf Stück, für den Kuchen und für die Suppe.
+> 그 정도면 불평할 가격이 아니네요. 그럼 케이크랑 수프에 쓸 열두 개 주세요.
+
+**HÄNDLERIN:** Zwölf Eier, das macht fünf Euro. Ich packe sie Ihnen sorgfältig ein, damit unterwegs nichts bricht.
+> 달걀 열두 개, 5유로입니다. 가시는 길에 깨지지 않게 꼼꼼히 포장해 드릴게요.
 
 **RENATE:** Das ist sehr nett, danke. Hanna, schau, die Äpfel sehen aus wie früher bei uns im Garten, ein bisschen schief und trotzdem schön.
 > 정말 친절하시네요, 고맙습니다. 한나, 봐라, 사과가 예전에 우리 집 정원 같아, 조금 삐뚤어도 예뻐.
@@ -181,6 +193,12 @@
 **YUSUF:** Nein. Kein Anruf, keine SMS, keine Verbindung zwischen den beiden Geräten. Wer so sauber arbeitet, kennt sich aus, oder er hat einfach nichts mit der Sache zu tun, und das Treffen ist etwas vollkommen anderes.
 > 없어. 통화도, 문자도, 두 단말 사이의 연결도 없어. 그렇게 깔끔하게 하는 사람은 잘 아는 사람이거나, 아니면 이 일과 전혀 상관없고 만남은 전혀 다른 일일 수도 있어.
 
+**PAUL:** Dass es gar keine Verbindung gibt, finde ich selbst auffällig. Wer sich sonst so genau abstimmt, müsste doch wenigstens einmal einen Fehler machen.
+> 연결이 전혀 없다는 것 자체가 나는 눈에 띈다고 봐. 이렇게 정확히 맞추는 사람이라면 한 번쯤은 실수를 해야 하지 않겠어?
+
+**YUSUF:** Das sehe ich ähnlich, aber ich schreibe es ins Protokoll als Beobachtung und nicht als Schlussfolgerung. Sonst wirft uns später jemand vor, wir hätten das Ergebnis vorweggenommen.
+> 나도 비슷하게 보지만, 결론이 아니라 관찰로 기록에 쓸게. 안 그러면 나중에 우리가 결과를 미리 정해 놓았다고 비난받을 테니까.
+
 **PAUL:** Es gibt noch einen dritten Punkt, den ich beisteuern kann. Die österreichischen Kollegen haben die Prepaid-Karte überprüft. Registriert ist sie auf eine Person namens Sauer, mit einer Adresse im dritten Bezirk, die sich als Briefkastenadresse herausgestellt hat.
 > 내가 보탤 수 있는 세 번째 점이 있어. 오스트리아 동료들이 선불 유심을 확인했는데, Sauer라는 사람 명의로 등록돼 있고 주소는 3구에 있지만 우편함 주소였어.
 
@@ -243,6 +261,12 @@
 **EBERLE:** In meinem Schreibtisch, abgeschlossen, wie es die Verschlusssachenanweisung vorschreibt. Der Schlüssel liegt in meiner Jackentasche. Wenn Sie einen Durchsuchungsbeschluss haben, bitte, öffnen Sie ihn.
 > 제 책상에, 비밀 취급 지침이 정한 대로 잠가서요. 열쇠는 제 상의 주머니에 있고요. 수색 영장이 있다면, 그러세요, 열어 보세요.
 
+**HANNA:** Und der Schlüssel war immer bei Ihnen, auch nachts und am Wochenende?
+> 그리고 열쇠는 밤이나 주말에도 항상 당신이 갖고 계셨습니까?
+
+**EBERLE:** Immer. Die Jacke hängt zu Hause neben dem Bett am Haken, das ist eine alte Gewohnheit aus dem Dienst. Ich schlafe schlecht, wenn ich nicht weiß, wo der Schlüssel ist.
+> 항상요. 집에서도 재킷은 침대 옆 옷걸이에 걸어 둡니다. 근무하며 든 오랜 습관이에요. 열쇠가 어디 있는지 모르면 잠이 안 옵니다.
+
 **HANNA:** Ich habe keinen, und ich möchte auch keinen. Mir geht es um die Frage, ob jemand anderes Zugang zu Ihrem Schreibtisch hatte.
 > 영장은 없고, 원하지도 않아요. 제 관심은 다른 사람이 당신 책상에 접근할 수 있었는지예요.
 
@@ -293,6 +317,12 @@
 **YUSUF:** Ich meine nur, dass ein sauberes Muster manchmal zu sauber ist. Echte Treffen sind schlampiger. Menschen vergessen, das Handy auszuschalten, kommen zu früh, kommen zu spät. Das hier ist wie ein Lehrbuchbeispiel.
 > 깔끔한 패턴이 때로는 너무 깔끔하다는 말이야. 진짜 만남은 더 허술해. 사람들은 전화 끄는 걸 잊고, 일찍 오고, 늦게 오고. 이건 교과서 예시 같아.
 
+**HANNA:** Dann dürfen wir Eberle nicht vorschnell abschreiben, aber auch nicht vorschnell verurteilen.
+> 그럼 에벌레를 서둘러 제외해서도, 서둘러 단죄해서도 안 되겠네.
+
+**YUSUF:** Genau das schreibe ich in den Zwischenbericht: belastbares Indiz, aber nicht abschließend. Das ist ehrlicher als jede einfache Antwort.
+> 바로 그렇게 중간 보고서에 쓸게. 근거는 탄탄하지만 결론은 아니라고. 어떤 단순한 답보다 그게 더 정직해.
+
 **HANNA:** Dann ist die Frage, wer ein Interesse hat, Eberle zu belasten. Er hat mir übrigens geraten, Konrad nicht blind zu vertrauen.
 > 그럼 문제는 누가 Eberle를 불리하게 만들 이유가 있느냐야. 참, 그는 나에게 Konrad를 맹목적으로 믿지 말라고 조언했어.
 
@@ -340,6 +370,12 @@
 **YUSUF:** Oder ein verängstigter Informant, der misstraut, dass wir ihn aufnehmen. Beides ist möglich, und genau deshalb darfst du nicht allein gehen. Zeig es Paul und Konrad, bevor du antwortest.
 > 아니면 우리가 녹음할까 봐 불신하는 겁먹은 정보원이거나. 둘 다 가능하고, 바로 그래서 너 혼자 가면 안 돼. 답하기 전에 Paul과 Konrad에게 보여 줘.
 
+**HANNA:** Und wenn er wirklich nur mit mir sprechen will, wie vorsichtig muss ich sein? Ich will ihn nicht verschrecken, aber auch nicht blind hingehen.
+> 그리고 그가 정말 나하고만 이야기하고 싶은 거라면, 얼마나 조심해야 할까? 겁을 주고 싶지도, 눈 감고 가고 싶지도 않아.
+
+**YUSUF:** Du gehst vorbereitet hin, mit gesicherter Umgebung und festen Meldezeiten. Das verschreckt keinen, der wirklich reden will.
+> 준비를 갖추고 가면 돼. 주변을 확보하고 보고 시간을 정해 두고. 정말 말하고 싶은 사람은 그걸로 놀라지 않아.
+
 **HANNA:** Paul rufe ich noch heute Nacht an. Konrad informiere ich morgen früh, damit er die Dienstreise genehmigt. Und die Kollegen in Wien sollen die Gegend sichern.
 > Paul에게는 오늘 밤 안에 전화할게. Konrad에게는 내일 아침에 알려서 출장을 승인받을 거야. 그리고 빈의 동료들이 주변을 확보하게 해야지.
 
@@ -359,6 +395,12 @@
 
 **PAUL:** Dann gehst du, aber nicht allein. Die österreichischen Kollegen sichern das Hotel, ich fliege einen Tag später nach, und du meldest dich nach dem Gespräch alle zwei Stunden bei Yusuf.
 > 그럼 가되 혼자는 안 돼. 오스트리아 동료들이 호텔을 확보하고, 나는 하루 뒤에 따라가고, 너는 대화 뒤 두 시간마다 Yusuf에게 연락해.
+
+**HANNA:** Alle zwei Stunden ist machbar. Ich schicke Yusuf nur ein kurzes Codewort, ohne Gespräch, damit nichts auffällt.
+> 두 시간마다라면 가능해요. 눈에 띄지 않게 통화 없이 유수프에게 짧은 암호 단어만 보낼게요.
+
+**PAUL:** Ein Codewort genügt. Wenn es ausbleibt, wissen wir sofort, dass etwas nicht stimmt, und dann handeln wir.
+> 암호 단어면 충분해. 그게 끊기면 뭔가 잘못됐다는 걸 바로 알 테고, 그때 우리가 움직이면 돼.
 
 **HANNA:** Gut, so machen wir es. Konrad hat die Dienstreise bereits genehmigt, er hat mir um sieben Uhr morgens eine Bestätigung geschickt. Er ist nicht begeistert, aber er vertraut meinem Urteil.
 > 좋아, 그렇게 하자. Konrad는 이미 출장을 승인했어, 아침 일곱 시에 확인서를 보냈더라. 열광하진 않지만 내 판단을 신뢰해.

@@ -87,6 +87,12 @@
 **HANNA:** Neu gesetzt heißt, dass jemand den Text berührt hat. Ich muss das in meinem Prüfvermerk festhalten, schon aus Gewohnheit.
 > 다시 편집했다는 건 누군가 텍스트를 건드렸다는 뜻이잖아요. 습관상 검토 메모에 기록해 두어야겠어요.
 
+**REHM:** Neu gesetzt heißt gar nichts, nur dass der Junge ein Layout gerade gerückt hat. Du siehst Gespenster, wo nur Tabellen stehen.
+> 새로 조판했다는 건 아무 의미도 없어, 그 애가 레이아웃을 바로잡았을 뿐이야. 표만 있는 곳에서 유령을 보는군.
+
+**HANNA:** Dann zeigt sich das leicht. Ich vergleiche beide Fassungen später Seite für Seite, das dauert nicht lange.
+> 그럼 쉽게 드러나겠네요. 나중에 두 버전을 쪽마다 비교할게요, 오래 걸리지 않아요.
+
 **REHM:** Schreib, was du willst. Ich sage nur: Je länger die Prüfvermerke sind, desto kürzer wird später die Reue.
 > 쓰고 싶은 대로 써. 난 이 말만 하지. 검토 메모가 길수록 나중의 후회는 짧아진단다.
 
@@ -118,6 +124,12 @@
 
 **HANNA:** Genau, die Beweiskette muss lückenlos sein. Ich habe außerdem protokolliert, wann ich den Stick eingesteckt und wann ich die Dateien kopiert habe.
 > 맞아, 증거 연속성은 빈틈이 없어야 하니까. 메모리를 언제 꽂고 파일을 언제 복사했는지도 기록해 뒀어.
+
+**YUSUF:** Gut, dass du das gemacht hast. Ich notiere im Protokoll auch, mit welchem Programm ich rechne, damit jeder meine Schritte wiederholen kann.
+> 잘했어. 나도 기록서에 어떤 프로그램으로 계산했는지 적어 둘게, 누구든 내 단계를 그대로 재현할 수 있게.
+
+**HANNA:** Das ist wichtig, denn die Gegenseite würde als Erstes verlangen, dass sich dein Ergebnis unabhängig bestätigen lässt.
+> 중요한 일이야, 상대측이 제일 먼저 네 결과를 독립적으로 확인할 수 있어야 한다고 요구할 테니까.
 
 **YUSUF:** Sehr gut. So, hier ist der Hashwert der Version 3, SHA-256, die Zeichenfolge beginnt mit 4f2a und endet mit c91e. Die Endfassung beginnt mit 9b07 und endet mit 2d53.
 > 아주 좋아. 3판의 해시값은 SHA-256이고 4f2a로 시작해서 c91e로 끝나. 최종본은 9b07로 시작해서 2d53으로 끝나.
@@ -214,6 +226,12 @@
 **FAISAL:** Theoretisch ja, praktisch ist es schwer. Wer in einer niedrigen Stufe Nein sagt, riskiert seine Beförderung, manchmal sogar seine Stelle, und das Gehalt reicht ohnehin kaum für seine Familie.
 > 이론적으로는 가능하지만 현실적으로는 어렵습니다. 낮은 등급에서 거절하면 승진이, 때로는 자리가 위태로워지는데 급여는 안 그래도 가족을 부양하기에 빠듯하니까요.
 
+**HANNA:** Wie reagieren die Vorgesetzten, wenn jemand trotzdem Nein sagt?
+> 그래도 누가 거절하면 상사들은 어떻게 반응하나요?
+
+**FAISAL:** Meistens mit Schweigen, und das Schweigen ist in unserem Haus eine deutliche Antwort. Bestraft wird der Betreffende nicht, er wird bei der nächsten Aufgabe einfach nicht mehr gefragt.
+> 대개 침묵으로요, 그리고 우리 기관에서 침묵은 분명한 대답입니다. 해당 직원이 처벌받지는 않아요, 다음 업무에서 그냥 더는 찾지 않을 뿐입니다.
+
 **HANNA:** Sie sagen das, ohne den Betreffenden zu verurteilen. Das überrascht mich ein wenig.
 > 그 당사자를 비난하지 않고 말씀하시네요. 조금 놀랍습니다.
 
@@ -285,6 +303,12 @@
 **LAYLA:** Er sagt, ein Gramm kostet vierzig Riyal, und er zeigt Ihnen die Fäden unter der Lampe. Gute Fäden sind tiefrot und nicht orange, daran erkennt man die Qualität.
 > 1그램에 40리얄이라고 하고, 램프 아래에서 암술을 보여 준대요. 좋은 사프란은 주황이 아니라 짙은 붉은색이라서 그걸로 품질을 알 수 있어요.
 
+**HANNA:** Woran merke ich, ob der Safran echt ist? Ich möchte nicht betrogen werden.
+> 사프란이 진짜인지 어떻게 알 수 있어요? 속고 싶지 않아서요.
+
+**LAYLA:** Legen Sie zu Hause einen Faden in warmes Wasser. Echter Safran färbt es langsam gelb, gefälschter sofort rot. Bei diesen dunklen Fäden würde ich mir aber keine Sorgen machen.
+> 집에 가서 실 한 가닥을 따뜻한 물에 넣어 보세요. 진짜 사프란은 천천히 노랗게 물들이고 가짜는 바로 빨갛게 물들여요. 하지만 이 짙은 색 실이라면 걱정하지 않으셔도 돼요.
+
 **HANNA:** Dann nehme ich ein Gramm von den dunklen Fäden. Layla, was sagt man hier, wenn man sich bedankt und gleichzeitig höflich ablehnt, noch mehr zu kaufen?
 > 그럼 어두운 쪽 암술로 1그램 살게요. 레일라, 고마움을 전하면서 더 사는 건 정중히 거절할 때 여기서는 뭐라고 하나요?
 
@@ -340,6 +364,12 @@
 
 **LAYLA:** Das merke ich auch. Bei Herrn Rehm ist es umgekehrt, er redet sehr viel und hört fast nie zu, aber manchmal sagt er dabei Dinge, die er besser für sich behalten hätte.
 > 저도 느껴요. 렘 씨는 정반대로 말은 아주 많고 거의 듣지 않는데, 그러다 가끔 혼자만 알고 있는 게 나았을 말을 해요.
+
+**HANNA:** Ist Ihnen aufgefallen, worüber er besonders gern redet?
+> 그가 특히 즐겨 이야기하는 주제가 뭔지 눈치채셨어요?
+
+**LAYLA:** Über Menschen, die er kennt, und über Verträge, die er angeblich in einer Woche abschließt. Ich übersetze das nur, ich bewerte es nicht.
+> 자기가 아는 사람들 이야기와, 일주일 안에 체결한다는 계약 이야기요. 저는 그걸 통역할 뿐 평가하지는 않아요.
 
 **HANNA:** Danke für den Hinweis, Layla. Ich fahre gleich noch einmal ins Büro der Delegation, und wenn Sie morgen Zeit hätten, würde ich Sie gern wieder buchen.
 > 알려 줘서 고마워요, 레일라. 곧 대표단 사무실에 다시 가야 하는데, 내일 시간이 되시면 또 부탁드리고 싶어요.

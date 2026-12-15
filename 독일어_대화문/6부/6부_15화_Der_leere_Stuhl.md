@@ -50,6 +50,12 @@
 **PAUL:** Das ist beruhigend, und trotzdem traue ich der Ruhe nicht. Der Mann aus Dresden ist irgendwo da draußen. Ich habe unsere Leute am Eingang informiert und die Wachtmeister gebeten, auf Besucher mit Rucksack oder Aktentasche besonders zu achten.
 > 안심은 되지만 그 고요함이 믿기지 않아. 드레스덴에서 온 남자는 어딘가 밖에 있어. 입구에 있는 우리 사람들에게 알렸고, 법원 경비관들에게 배낭이나 서류 가방을 든 방문자를 특히 주의해 달라고 부탁했어.
 
+**HANNA:** Wo genau stehen unsere Leute am Eingang? Ich möchte wissen, wer Emil als Erstes in die Hand bekommt.
+> 입구에 우리 사람들이 정확히 어디 서 있어? 에밀을 제일 먼저 맡는 사람이 누군지 알고 싶어.
+
+**PAUL:** Zwei am Haupteingang und einer bei der Taschenkontrolle. Sie begleiten ihn bis zum Flur und bleiben dann in seiner Nähe.
+> 정문에 둘, 소지품 검사대에 한 명. 복도까지 동행하고 그 뒤에도 가까이에 머물 거야.
+
 **HANNA:** Gut. Und das Buch? Hat Emil es noch bei sich?
 > 좋아. 그럼 장부는? Emil이 아직 가지고 있어?
 
@@ -81,6 +87,12 @@
 
 **JUDITH:** Gestern Abend, im Hotel, für eine Stunde. Der Anwalt hat ihm geraten, bei den Fragen zu den eigenen Buchungen vorsichtig zu sein, und die Verteidiger werden genau dort nachbohren. Er weiß das.
 > 어젯밤 호텔에서 한 시간 만났어. 변호사는 그의 자체 기장 내용에 관한 질문에서는 조심하라고 조언했고, 변호인들은 정확히 거기를 파고들 거야. 그도 알고 있어.
+
+**HANNA:** Und hat er die Ratschläge angenommen? In Ankara wirkte er eher, als wolle er alles allein entscheiden.
+> 그래서 조언을 받아들였어요? 앙카라에서는 모든 걸 혼자 결정하려는 사람처럼 보였는데요.
+
+**JUDITH:** Er hat zugehört und genickt, aber ob er sich daran hält, sieht man erst im Saal. Zeugen entscheiden sich oft erst im letzten Moment.
+> 귀 기울여 듣고 고개를 끄덕였지만, 지키는지는 법정에서야 알 수 있어. 증인은 마지막 순간에 마음을 정하는 경우가 많거든.
 
 **HANNA:** Und das Buch? Wann übergibt er es? Ich wünsche mir, dass es vor der Aussage zu den Akten kommt.
 > 그리고 장부는? 언제 넘겨? 증언 전에 기록에 편입되길 바라는데.
@@ -122,6 +134,12 @@
 
 **EMIL:** Ich fühle mich nicht bedroht. Ich fühle mich beobachtet, aber daran bin ich gewöhnt, es gehörte jahrzehntelang zu meinem Alltag. Das Seltsame ist, dass ich mich nur an einem Tag wie heute gar nicht daran gewöhnen kann.
 > 위협은 느끼지 않습니다. 감시받는 느낌이 들지만 그건 익숙합니다, 수십 년간 일상의 일부였으니까요. 이상한 건 오늘 같은 날만큼은 전혀 익숙해지지 않는다는 점이에요.
+
+**HANNA:** Beobachtet von wem, Herr Wolter? Von den Beamten oder von jemand anderem?
+> 누구에게 감시당한다는 말씀이죠, 볼터 씨? 경찰관들인가요, 아니면 다른 사람인가요?
+
+**EMIL:** Von den Beamten gewiss, das ist ihr Auftrag. Alles andere ist ein Gefühl, und mit Gefühlen kann ein Buchhalter vor Gericht nichts anfangen.
+> 경찰관들에게는 분명히요, 그게 그들의 임무니까요. 나머지는 느낌일 뿐이고, 회계원이 법정에서 느낌으로 할 수 있는 건 없습니다.
 
 **HANNA:** Ich verstehe. Herr Wolter, Sie haben mir in Ankara von einem Grund erzählt, warum Sie aussagen wollen. Würden Sie ihn mir noch einmal sagen, bevor wir in den Saal gehen?
 > 알겠어요. Wolter 씨, 앙카라에서 증언하려는 이유를 말씀해 주셨죠. 법정에 들어가기 전에 한 번 더 말씀해 주시겠어요?
@@ -270,6 +288,12 @@
 **PAUL:** Und Kamera drei, die im Treppenhaus, die ist außer Betrieb. Wir haben also nur eine Tür, die aufgeht, und einen Mann, der aus dem Bild verschwindet.
 > 그리고 계단실에 있는 3번 카메라는 작동하지 않아. 그러니까 열리는 문 하나와 화면에서 사라진 남자 하나밖에 없네.
 
+**HANNA:** Yusuf, prüf bitte, ob der Wartungsauftrag wirklich vor zwei Wochen eingetragen wurde, wie es der Wachmann sagt.
+> 유수프, 경비원이 말한 대로 정비 작업이 정말 2주 전에 등록됐는지 확인해 줘.
+
+**YUSUF:** Mache ich. Ich gleiche das Freigabedatum mit dem Auftragssystem der Haustechnik ab und melde mich, sobald ich etwas habe.
+> 알겠어. 승인 날짜를 시설 관리의 작업 시스템과 대조해 보고, 결과가 나오면 알릴게.
+
 **HANNA:** Die Tür geht von innen auf. Das heißt, entweder hat Emil sie selbst geöffnet, oder jemand hat sie ihm von innen geöffnet. Beides ist nach dem Protokoll nicht zu unterscheiden.
 > 문은 안쪽에서 열려. 즉 Emil이 직접 열었거나 누군가 그에게 안쪽에서 열어 줬다는 뜻이야. 기록만으로는 둘을 구별할 수 없어.
 
@@ -360,6 +384,12 @@
 
 **INES:** Ich arbeite nur am Terminal im Lesesaal, ohne Netzverbindung. Pass auf dich auf, Hanna. Das hier fühlt sich größer an, als wir dachten.
 > 열람실 단말기에서 네트워크 없이만 작업해. 몸조심해, Hanna. 이건 우리가 생각한 것보다 커 보여.
+
+**HANNA:** Danke, Ines. Wenn du etwas findest, nenn mir am Telefon nur die Seitenzahl und die Spalte, keine Namen.
+> 고마워, 이네스. 뭔가 찾으면 전화로는 쪽수와 열만 말해 줘, 이름은 말고.
+
+**INES:** Verstanden, Seite und Spalte, mehr nicht. Ich rufe dich zurück, sobald ich die ganze Reihe durchgesehen habe.
+> 알겠어, 쪽과 열만, 그 이상은 없이. 전체 열을 다 살펴보고 나면 다시 전화할게.
 
 ## Szene 9 — Büro im Justizpalast, Telefon · 사법궁 임시 사무실, 오후 두 시
 

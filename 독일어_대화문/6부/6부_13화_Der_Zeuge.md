@@ -44,6 +44,12 @@
 **HANNA:** Dann geht es nicht um Geld. Er hat nicht einmal nach einer Gegenleistung gefragt. Er wollte nur im Gerichtssaal aussagen, vor Zeugen und mit Protokoll.
 > 그럼 돈 문제가 아니네. 그는 대가를 요구하지도 않았어. 그저 법정에서, 증인들 앞에서, 조서가 작성되는 가운데 증언하고 싶어 했을 뿐이야.
 
+**YUSUF:** Könnte er sich nach der Aussage noch eine Gegenleistung wünschen? So etwas wird manchmal erst später gefordert.
+> 증언 뒤에 대가를 바랄 수도 있지 않을까? 그런 건 나중에 요구하는 경우도 있어.
+
+**HANNA:** Möglich, deshalb habe ich ihn direkt gefragt. Er hat abgelehnt und gesagt, er wolle nichts, nur gehört werden.
+> 가능하지, 그래서 직접 물어봤어. 그는 거절했고, 아무것도 원하지 않으며 그저 말을 들어 주길 바란다고 했어.
+
 **YUSUF:** Dann vielleicht Ideologie? Ein früherer Mann der Staatssicherheit, der plötzlich den Rechtsstaat entdeckt, wirkt ein bisschen verdächtig.
 > 그럼 이념일까? 국가보안부 출신이 갑자기 법치국가를 발견했다는 건 좀 수상쩍어 보이는데.
 
@@ -97,6 +103,12 @@
 **HANNA:** Das ist mir auch aufgefallen. Er hat dreimal zur Tür geschaut, während er sprach. Ich weiß nur noch nicht, ob die Angst echt ist oder zur Rolle gehört.
 > 나도 눈치챘어. 말하는 동안 문 쪽을 세 번이나 쳐다봤거든. 다만 그 두려움이 진짜인지 역할의 일부인지는 아직 모르겠어.
 
+**ELIF:** Echte Angst erklärt sich meistens nicht. Er hat nie gesagt, wovor genau er sich fürchtet.
+> 진짜 두려움은 대개 스스로를 설명하지 않아. 그는 정확히 무엇이 두려운지 한 번도 말하지 않았어.
+
+**HANNA:** Gespielte Angst kann das genauso. Ich habe es in meiner Bewertung als offenen Punkt aufgenommen.
+> 꾸며 낸 두려움도 그럴 수 있어. 나는 내 평가서에 그걸 미해결 사항으로 넣었어.
+
 **CEM:** Hier ist der Tee, meine Damen. Heiß und süß, so wie meine Großmutter ihn kocht. Ich habe auch Gebäck mitgebracht, weil man mit leerem Magen schlecht über schwere Themen redet.
 > 차 왔습니다, 두 분. 뜨겁고 달아요, 우리 할머니가 끓이는 식으로요. 과자도 가져왔어요, 빈속으로 무거운 이야기를 하면 힘들거든요.
 
@@ -144,6 +156,12 @@
 **CEM:** Ich habe es im Hinterkopf, falls dein Bekannter Hilfe braucht. Ich kenne den Mann, der bei uns die Reisebuchungen macht, er ist sehr zuverlässig. Gute Reise, Hanna, und pass auf dich auf.
 > 네 지인이 도움이 필요하면 염두에 두고 있을게. 우리 쪽 항공 예약을 맡는 사람을 알아, 아주 믿을 만해. 잘 가, Hanna, 몸조심하고.
 
+**HANNA:** Wenn er sich bei dir meldet, sag ihm bitte nur die Flugzeit und das Gate, mehr nicht.
+> 그가 너에게 연락하면 비행 시간과 게이트만 알려 줘, 그 이상은 말하지 말고.
+
+**CEM:** Verstanden, Zeit und Gate, keine Namen. Ich bin schließlich Fahrer und kein Reiseleiter, ich weiß, was ich weitergeben darf.
+> 알겠어, 시간과 게이트만, 이름은 없이. 나는 어디까지나 운전사지 여행 가이드가 아니니까, 뭘 전해도 되는지 알아.
+
 **HANNA:** Danke für alles, Cem. Du hast mir hier so viele Türen geöffnet, ohne dass ich dich darum bitten musste. Grüß deine Familie von mir.
 > 모든 게 고마워, Cem. 내가 부탁하지 않아도 네가 이곳에서 정말 많은 문을 열어 줬어. 가족들에게 안부 전해 줘.
 
@@ -184,6 +202,12 @@
 
 **KONRAD:** Das ist solide. Dann bleibt als Schwachstelle sein Motiv, und das muss nicht klein sein. Aber du musst ihn nicht lieben, Hanna. Du musst ihn prüfen und schützen.
 > 탄탄하구나. 그러면 약점은 그의 동기인데, 그게 작을 필요는 없겠지. 하지만 Hanna, 너는 그를 좋아할 필요가 없어. 검증하고 보호하면 돼.
+
+**HANNA:** Das Motiv kann ich nur aus seinem Verhalten ableiten. Er hat nie eine Belohnung verlangt, und er hat seine Zahlen freiwillig preisgegeben.
+> 동기는 그의 행동으로만 추론할 수 있어요. 그는 한 번도 보상을 요구하지 않았고, 자기 숫자를 자발적으로 내놓았어요.
+
+**KONRAD:** Das ist ein Indiz, kein Beweis. Schreib es so auf und markiere, was du gesehen hast und was du nur vermutest.
+> 그건 정황일 뿐 증거는 아니야. 그렇게 적고, 직접 본 것과 추측일 뿐인 것을 표시해 둬.
 
 **PAUL:** Ich schlage vor, dass wir sein Umfeld überprüfen. Wer weiß, dass er in Ankara war? Wer weiß, dass er nach München kommt? Und wer hat ihm das Hotel besorgt?
 > 그의 주변을 조사하자고 제안해. 그가 앙카라에 있었다는 걸 누가 알지? 그가 뮌헨에 온다는 걸 누가 알고? 그리고 호텔은 누가 잡아 줬지?
@@ -304,6 +328,12 @@
 
 **JUDITH:** Richtig, und es muss formal sauber sein. Beweise aus dem Ausland, die ohne Rechtshilfe beschafft wurden, geraten leicht in Streit über ein Beweisverwertungsverbot. Die Verteidiger von Rehm würden darauf sofort anspringen.
 > 맞아, 그리고 형식적으로 깔끔해야 해. 사법 공조 없이 외국에서 확보한 증거는 증거사용금지를 둘러싼 다툼에 쉽게 휘말려. Rehm의 변호인들은 곧장 그걸 물고 늘어질 거야.
+
+**HANNA:** Wie lange dauert so ein Rechtshilfeverfahren mit der Türkei normalerweise?
+> 터키와의 사법 공조 절차는 보통 얼마나 걸려?
+
+**JUDITH:** Das hängt vom Gericht ab, rechne mit Monaten. Deshalb ist die Aussage am Donnerstag so wichtig, sie überbrückt die Zeit, bis die Unterlagen offiziell da sind.
+> 법원에 따라 달라, 몇 달은 잡아야 해. 그래서 목요일 증언이 중요한 거야. 서류가 공식적으로 도착할 때까지의 시간을 메워 주니까.
 
 **HANNA:** Und was ist mit den Fotos, die ich von dem Buch gemacht habe? Darf ich die überhaupt vorlegen?
 > 그럼 내가 장부를 찍은 사진은? 그걸 제출해도 되는 거야?

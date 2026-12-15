@@ -63,6 +63,12 @@
 **HANNA:** Mein Pass gilt für Frau Becker. Das reicht, ich verzichte auf die Namensänderung. Ich ziehe in einer halben Stunde um.
 > 제 여권은 베커 씨 이름이에요. 그걸로 충분하니 이름 변경은 포기할게요. 30분 안에 이사합니다.
 
+**REZEPTIONIST:** Dann bereite ich alles vor, Frau Becker. Soll ein Page Ihr Gepäck hinüberbringen?
+> 그럼 모두 준비해 두겠습니다, 베커 씨. 직원이 짐을 옮겨 드릴까요?
+
+**HANNA:** Nein danke, ich habe nur einen kleinen Koffer, den trage ich selbst.
+> 아니요, 괜찮습니다. 작은 가방 하나뿐이라 제가 직접 들겠습니다.
+
 ## Szene 2 — Telefonat mit Konrad · 콘라트와 전화, 이른 아침
 
 **KONRAD:** Hanna, ich habe es gerade von Jonas gehört. Geht es dir gut? Bist du verletzt, wurdest du bedroht?
@@ -101,6 +107,12 @@
 **HANNA:** Es ist nur die feuchte Luft. Ich gehe vorher in die Apotheke, eine Tablette hilft mehr als jeder Arzt.
 > 습한 공기 때문이에요. 먼저 약국에 갈게요, 알약 하나가 어떤 의사보다 나아요.
 
+**KONRAD:** Vernünftig, aber gönn dir trotzdem mittags eine Stunde Ruhe. Mit einer Erkältung arbeitet niemand klar.
+> 현명하네, 그래도 점심때 한 시간은 쉬어. 감기 걸린 채로는 아무도 머리가 맑지 않아.
+
+**HANNA:** Fieber habe ich nicht, ich habe nachgemessen. Eine ruhige Mittagsstunde verspreche ich dir, sobald die Unterkunft steht.
+> 열은 없어, 재 봤거든. 숙소가 정해지면 점심때 한 시간 조용히 쉬겠다고 약속할게.
+
 ## Szene 3 — Apotheke · 약국, 오전
 
 **APOTHEKERIN:** Buenos días. Wie kann ich Ihnen helfen?
@@ -123,6 +135,12 @@
 
 **APOTHEKERIN:** Dreimal täglich einen Esslöffel, am besten nach dem Essen. Und viel Tee trinken, am besten mit Muña, einem Kraut aus den Anden. Es hilft bei Atemwegsbeschwerden.
 > 하루 세 번 한 큰술, 식후가 가장 좋아요. 그리고 차를 많이 드세요, 안데스 허브인 무냐 차가 좋아요. 호흡기 증상에 도움이 되죠.
+
+**HANNA:** Darf ich den Saft zusammen mit den Lutschtabletten nehmen, oder muss ich dazwischen Abstand halten?
+> 시럽을 목사탕과 같이 먹어도 되나요, 아니면 그 사이에 간격을 둬야 하나요?
+
+**APOTHEKERIN:** Lassen Sie eine halbe Stunde dazwischen, sonst überfordern Sie den Magen. Den Tee dürfen Sie dagegen jederzeit trinken.
+> 그 사이에 30분은 두세요, 안 그러면 위에 무리가 가요. 차는 언제든 드셔도 됩니다.
 
 **HANNA:** Muña, das probiere ich. Haben Sie das als Teebeutel?
 > 무냐, 마셔 볼게요. 티백으로 있나요?
@@ -198,6 +216,12 @@
 **HANNA:** Er findet bestimmt auch das Geburtsjahr des Herstellers und die Lieblingsfarbe seiner Frau.
 > 그는 제조사 설립 연도와 그 아내가 좋아하는 색까지 찾아낼 거야.
 
+**JONAS:** Das würde mich nicht wundern. Aber das Etikett ist abgerissen, er hat also nur den Rest der Naht, mehr nicht.
+> 놀랍지도 않겠네. 하지만 라벨이 찢어져 있으니 그는 솔기 부분밖에 없을 거야, 그 이상은 없어.
+
+**HANNA:** Dann hoffen wir, dass die Naht redseliger ist als der Hersteller.
+> 그럼 그 솔기가 제조사보다 말이 많기를 바라야겠네.
+
 ## Szene 5 — Unterkunft · 숙소, 정오
 
 **HANNA:** Die Unterkunft ist komfortabler, als ich dachte. Zwei Zimmer, eine kleine Küche, ein Fenster zum Innenhof. Und sogar ein Wasserkocher.
@@ -253,6 +277,12 @@
 
 **HANNA:** Dann bin ich ab jetzt brav. Gib mir den Teller, und erzähl mir, wann wir zur Botschaft müssen.
 > 그럼 지금부터 얌전히 있을게. 접시 줘, 그리고 언제 대사관에 가야 하는지 말해 줘.
+
+**JONAS:** Um vier holt uns der Wagen ab, bis dahin essen wir in Ruhe. Und pack bitte nur das Nötigste aus, falls wir schnell wieder weg müssen.
+> 네 시에 차가 우리를 데리러 와, 그때까지는 느긋하게 먹자. 그리고 급히 다시 떠나야 할 수도 있으니 꼭 필요한 것만 풀어 놔.
+
+**HANNA:** Das mache ich ohnehin so, seit meiner ersten Auslandsmission. Der Koffer bleibt immer halb gepackt.
+> 나는 첫 해외 임무 이후로 늘 그렇게 해. 가방은 항상 반쯤 싸 둔 채로 두거든.
 
 ## Szene 6 — Altstadt, Weg zum Café · 구시가, 카페로 가는 길, 오후
 
@@ -393,6 +423,12 @@
 
 **JONAS:** Marchetti spricht Deutsch und hat einen guten Ruf. Ich schreibe ihm morgen früh über einen sicheren Kanal.
 > 마르케티는 독일어를 하고 평판이 좋아. 내일 아침 안전한 채널로 그에게 연락할게.
+
+**HANNA:** Gut. Schreib ihm bitte nur, dass es um eine Anfrage zu Hafenunterlagen geht, mehr nicht.
+> 좋아. 그에게는 항만 문서에 관한 문의라고만 써 줘, 그 이상은 쓰지 말고.
+
+**JONAS:** Natürlich. Kein Name, kein Datum, nur das Thema, und den Entwurf lösche ich danach.
+> 물론이지. 이름도 날짜도 없이 주제만 쓰고, 초안은 그 뒤에 지울게.
 
 **HANNA:** Und noch etwas: Konrad hat mir heute Morgen angeboten, nach Hause zu kommen. Ich habe abgelehnt, und jetzt frage ich mich, ob das mutig oder nur stur war.
 > 그리고 하나 더, 콘라트가 오늘 아침 집으로 돌아오라고 했어. 내가 거절했는데, 지금은 그게 용감한 건지 그냥 고집인지 모르겠어.
