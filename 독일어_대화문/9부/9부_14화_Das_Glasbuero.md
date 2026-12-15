@@ -67,7 +67,7 @@
 **HANNA:** Ich höre zu. Die Kopien aus London liegen bei Ihnen, nehme ich an?
 > 듣고 있어요. 런던에서 가져온 사본은 그쪽에 있겠죠?
 
-**JUDITH:** Sie liegen im Tresor der Bundesanwaltschaft, mit Übergabeprotokoll und Quellenübersicht von Frau Dr. Aldous. Der Generalbundesanwalt hat heute früh einen Ermittlungsverfahren gegen Herrn Weiß eingeleitet, wegen des Verdachts der geheimdienstlichen Agententätigkeit und des Verrats von Dienstgeheimnissen.
+**JUDITH:** Sie liegen im Tresor der Bundesanwaltschaft, mit Übergabeprotokoll und Quellenübersicht von Frau Dr. Aldous. Der Generalbundesanwalt hat heute früh ein Ermittlungsverfahren gegen Herrn Weiß eingeleitet, wegen des Verdachts der geheimdienstlichen Agententätigkeit und des Verrats von Dienstgeheimnissen.
 > 연방검찰청 금고에 인수 조서와 Aldous 박사의 출처 일람과 함께 보관되어 있어요. 연방검찰총장이 오늘 아침 Weiß 씨에 대해 정보기관 요원 활동과 직무상 비밀 누설 혐의로 수사 절차를 개시했습니다.
 
 **PAUL:** Das heißt, ab diesem Moment ist er rechtlich ein Beschuldigter, auch wenn er es selbst noch nicht weiß. Und das verändert die Spielregeln für jedes Gespräch, das wir mit ihm führen.
@@ -170,8 +170,8 @@
 **KONRAD:** Das habe ich gesagt, und es war richtig. Ich verstehe nur nicht, worauf du hinauswillst, Hanna. Du fragst, als würdest du mich in eine Ecke treiben.
 > 그렇게 말했고 맞는 말이었어. 다만 네가 무엇을 노리는지 모르겠구나, 한나. 마치 나를 구석으로 모는 것처럼 묻는군.
 
-**HANNA:** Ich frage nur nach dem, was gesichert ist. Zum Mai: Wo haben Sie... wo hast du dich am Abend vor der Schließung des Glashauses aufgehalten?
-> 확인된 것만 묻고 있어요. 5월 말요, 거점 «Glashaus» 폐쇄 전날 저녁에 어디에 계셨나요?
+**HANNA:** Ich frage nur nach dem, was gesichert ist. Und am Abend vor der Schließung des Glashauses: Wo warst du da?
+> 확인된 것만 묻고 있어요. 거점 «Glashaus» 폐쇄 전날 저녁에는 어디에 계셨어요?
 
 **KONRAD:** Zu Hause. Ich habe gekocht und früh gelesen, wie jeden Dienstag. Das lässt sich nicht beweisen, ich lebe allein, aber ich habe es auch nicht nötig, mir ein Alibi zu verschaffen.
 > 집에요. 요리하고 일찍 책을 읽었지, 매주 화요일처럼. 증명할 수는 없구나, 혼자 사니까. 하지만 알리바이를 만들 필요도 없었단다.
@@ -199,20 +199,23 @@
 **KONRAD:** Dann ist Eberle der Maulwurf, und das hast du längst vermutet. Ich habe dir damals gesagt, dass er der einzige Verdächtige mit Wiener Kontakten ist.
 > 그럼 Eberle이 두더지구나, 너도 이미 짐작했던 바고. 빈에 연락처가 있는 용의자는 그 사람뿐이라고 내가 그때 말했잖니.
 
-**HANNA:** Das hast du gesagt, ja. Aber die Variante gehörte nicht Eberle allein, denn sie wurde in meiner Liste auch einem zweiten Empfänger zugeordnet: Das Original der Liste. Sie liegt, wie du sagst, in deinem Safe.
-> 그렇게 말씀하셨죠. 하지만 그 판본은 Eberle 한 명의 것이 아니었어요, 제 목록에서는 두 번째 수신자에게도 배정되어 있었으니까요. 목록 원본은 당신 말씀대로 당신 금고에 있고요.
+**HANNA:** Das hast du gesagt, ja. Aber sieh dir die Daten an: Das Wachturm-Memo trägt das Datum eines Freitags. Herr Eberle hat seine Fassung erst am Dienstag danach erhalten, vier Tage später.
+> 그렇게 말씀하셨죠. 하지만 날짜를 보세요. Wachturm 메모는 어느 금요일 날짜예요. Eberle 씨는 자기 판본을 그다음 화요일에야, 나흘 뒤에 받았어요.
 
-**KONRAD:** Das ist falsch, Hanna. Du hast die Zuordnung bei mir abgegeben, und ich habe sie nicht verändert. Ich kann dir das Original zeigen, wenn du mir eine Stunde Zeit gibst.
-> 그건 틀렸어, 한나. 배정표를 내게 넘긴 건 너이고 나는 바꾸지 않았다. 한 시간만 주면 원본을 보여 줄 수 있어.
+**KONRAD:** Dann gab es eine Verzögerung bei der Zustellung, oder das Memo ist falsch datiert. Solche Dinge passieren in jedem Haus.
+> 그럼 전달이 지연됐거나 메모 날짜가 틀렸겠지. 그런 일은 어느 조직에서나 생긴단다.
 
-**HANNA:** Das Original liegt seit gestern Abend nicht mehr in deinem Safe. Es wurde durch einen Beschluss des Amtsgerichts beschlagnahmt und befindet sich im Gewahrsam der Bundesanwaltschaft. Es zeigt, dass die dritte Fassung exakt einmal vergeben wurde, nämlich an Herrn Eberle.
-> 원본은 어제 저녁부터 당신 금고에 없어요. 구 법원 결정으로 압수되어 연방검찰의 보관 아래 있어요. 세 번째 판본은 정확히 한 번, 즉 Eberle 씨에게만 배정됐다고 나와 있고요.
+**HANNA:** Ich dachte auch an Zufall, und ich habe es geprüft. Das Original der Zuordnungsliste wurde gestern Abend auf Beschluss des Ermittlungsrichters aus deinem Safe beschlagnahmt und liegt jetzt bei der Bundesanwaltschaft. Es zeigt, dass die Fassung dein Haus erst am Montag verließ.
+> 저도 우연이라고 생각했고 확인해 봤어요. 배정 목록 원본은 어제 저녁 수사판사의 결정으로 당신 금고에서 압수되어 지금 연방검찰에 있어요. 그 판본이 당신 부서를 떠난 건 월요일이라고 나와 있어요.
 
-**KONRAD:** Dann ist doch alles geklärt, und ich verstehe nicht, warum wir hier sitzen.
-> 그럼 다 정리된 거잖니, 우리가 왜 여기 앉아 있는지 모르겠구나.
+**KONRAD:** Dann hat jemand die Liste vor mir gesehen. Das sagt nichts über mich.
+> 그럼 누군가 나보다 먼저 목록을 본 거구나. 그건 나에 대해 아무것도 말해 주지 않는다.
 
-**HANNA:** Weil Herr Eberle die Variante nie bekommen hat. Seine Bestätigung der Zustellung trägt ein Datum vier Tage nach dem Eintrag im Wachturm-Memo. Das Memo war also früher als das Original in seiner Hand.
-> Eberle 씨는 그 판본을 받은 적이 없기 때문이에요. 그의 수령 확인 날짜는 Wachturm 메모의 기재보다 나흘 뒤예요. 그러니까 메모가 그의 손에 원본이 들어간 것보다 먼저 있었던 거예요.
+**HANNA:** Jemand, der vor dem Versand wusste, welche Formulierung in welcher Fassung steht. Ein Satz, der am Freitag in Wien auftaucht, obwohl er erst am Montag das Haus verlässt, muss vorher irgendwo gelegen haben.
+> 발송 전에 어떤 표현이 어느 판본에 들어 있는지 알던 사람이죠. 월요일에야 건물을 떠나는 문장이 금요일에 빈에서 나타났다면, 그 전에 어딘가에 있었다는 뜻이에요.
+
+**KONRAD:** Es gibt Entwürfe, Hanna, es gibt Kopien, es gibt Praktikanten. Du erwartest von mir, ein ganzes Haus zu überwachen.
+> 초안도 있고 사본도 있고 실습생도 있다, 한나. 너는 내가 건물 전체를 감시하기를 기대하는구나.
 
 **KONRAD:** Das kann ein Zufall sein, eine Verzögerung bei der Zustellung. Solche Dinge passieren in jedem Haus.
 > 우연일 수 있다, 전달이 지연된 거겠지. 그런 일은 어느 조직에서나 생긴단다.

@@ -381,6 +381,56 @@
 **HANNA:** Dann halte ich mich besonders pünktlich an die Zeiten. Danke, Paul.
 > 그럼 특히 시간을 칼같이 지킬게. 고마워, Paul.
 
+## Szene 9 — Hannas Wohnung · 그날 저녁, 출장 전 어머니와의 전화
+
+**RENATE:** Becker. Ach, du bist es, Hanna. Ich habe gerade Kartoffeln für die Suppe geschält, und mein Telefon hat mich fast vom Stuhl geworfen.
+> Becker입니다. 아, 너구나, 한나. 마침 수프용 감자를 깎고 있었는데 전화가 하마터면 나를 의자에서 떨어뜨릴 뻔했어.
+
+**HANNA:** Entschuldige, Mama, ich wollte dich nicht erschrecken. Ich rufe an, weil ich diese Woche für einen Tag verreise und es am Sonntag trotzdem klappen wird. Ich möchte nur nicht, dass du dich wunderst, wenn ich nicht ans Telefon gehe.
+> 미안해요, 엄마, 놀라게 하려던 건 아니에요. 이번 주에 하루 출장을 가는데 그래도 일요일엔 갈 수 있다고 알려 드리려고요. 전화를 안 받아도 이상하게 생각하지 않으셨으면 해서요.
+
+**RENATE:** Wohin fährst du denn? Ist es weit?
+> 어디로 가는데? 멀어?
+
+**HANNA:** Nach Wien, zu einer Konferenz. Es ist nur ein Tagesausflug mit dem Flugzeug, ich bin Freitag früh wieder zurück.
+> 빈으로, 회의 때문에요. 비행기로 하루 다녀오는 거고, 금요일 아침 일찍 돌아와요.
+
+**RENATE:** Wien. Dein Vater wollte immer einmal dorthin, aber er durfte nie. Du bringst mir bitte eine Sachertorte mit, die habe ich nur einmal in meinem Leben gegessen, und das ist fünfunddreißig Jahre her.
+> 빈이라. 네 아빠는 늘 가고 싶어 했는데 한 번도 못 갔지. 자허토르테 좀 사다 줘, 평생 딱 한 번 먹었고 그게 삼십오 년 전이야.
+
+**HANNA:** Das schaffe ich, versprochen. Ich kaufe am Flughafen eine kleine, die hält sich ein paar Tage.
+> 해 볼게요, 약속해요. 공항에서 작은 걸 하나 살게요, 며칠은 보관돼요.
+
+**RENATE:** Und pass auf, dass du nicht wieder vergisst zu essen. In Wien gibt es so viele Cafés, da gibt es keine Entschuldigung.
+> 그리고 또 먹는 걸 잊지 않게 조심해. 빈에는 카페가 그렇게 많으니, 변명할 구석이 없어.
+
+**HANNA:** Ich werde essen, Mama, ich werde sogar einen Kaffee mit Schlagsahne bestellen. Sag mal, hat Konrad vorhin noch einmal bei dir angerufen?
+> 먹을게요, 엄마, 휘핑크림 올린 커피도 시킬게요. 그런데 아까 Konrad가 또 전화했어요?
+
+**RENATE:** Nein, warum? Er hat nur letzte Woche angerufen. Hast du Streit mit ihm?
+> 아니, 왜? 지난주에 한 번 전화한 게 다야. 그와 다투기라도 했니?
+
+**HANNA:** Nein, überhaupt nicht. Ich hatte nur das Gefühl, dass er sich in letzter Zeit viel um uns kümmert, und ich wollte sicher sein, dass es dir nicht zu viel wird.
+> 아니에요, 전혀요. 요즘 그가 우리를 많이 챙긴다는 느낌이 들어서, 엄마한테 부담이 되지 않는지 확인하고 싶었어요.
+
+**RENATE:** Mir wird es nicht zu viel. Ein Mann, der an eine alte Frau denkt, ist selten geworden. Aber wenn dich etwas bedrückt, sag es mir, auch wenn du es nur halb erzählen kannst.
+> 부담 안 돼. 늙은 여자를 생각해 주는 남자는 드물어졌지. 하지만 뭔가 마음에 걸리면 말해, 절반밖에 못 말하더라도.
+
+**HANNA:** Das mache ich, Mama. Es geht mir wirklich gut, ich bin nur nachdenklich. Ich ruf dich von Wien aus an, wenn ich Zeit habe.
+> 그럴게요, 엄마. 정말 잘 지내요, 생각이 많을 뿐이에요. 빈에서 시간이 되면 전화할게요.
+
+**RENATE:** Gut. Dann schlaf dich aus, und morgen früh trinkst du einen Tee, bevor du losgehst. Gute Nacht, mein Kind.
+> 좋아. 그럼 푹 자고, 내일 아침엔 나서기 전에 차 한잔 마셔. 잘 자라, 우리 딸.
+
+**HANNA:** Gute Nacht, Mama. Grüß die Nachbarin von mir, wenn du sie morgen siehst.
+> 안녕히 주무세요, 엄마. 내일 이웃 아주머니 보시면 안부 전해 주세요.
+
+**RENATE:** Mache ich. Bis Sonntag, und danke für den Anruf. Er hat mir gutgetan.
+> 그럴게. 일요일에 보자, 전화해 줘서 고마워. 기분이 좋아졌어.
+
+**HANNA:** Mir auch, Mama. Bis Sonntag.
+> 저도요, 엄마. 일요일에 봬요.
+
 ## Schlüsselausdrücke (핵심 표현)
 
 | # | Deutsch | 한국어 |

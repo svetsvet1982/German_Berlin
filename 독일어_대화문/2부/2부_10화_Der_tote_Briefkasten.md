@@ -73,6 +73,24 @@
 **TOMÁŠ:** Selbstverständlich. Und denken Sie daran: Ab der Hoteltür sind Sie Übersetzerin, und ich bin ein Anwalt, der für ein umfangreiches Mandat dringend jemanden braucht, der Deutsch und Englisch juristisch sauber trennt.
 > 물론입니다. 그리고 기억하세요. 호텔 문을 나서면 당신은 번역가고, 저는 방대한 사건을 맡아 독일어와 영어를 법률적으로 정확히 구분해 줄 사람이 급한 변호사입니다.
 
+**HANNA:** Das ist mein Teil der Rolle. Und was ist Ihrer? Ich möchte wissen, was ich tun soll, wenn jemand Sie auf der Straße anspricht, während wir zusammen sind.
+> 그게 제 역할이고요. 당신 역할은요? 우리가 같이 있을 때 길에서 누가 당신에게 말을 걸면 제가 어떻게 해야 하는지 알고 싶어요.
+
+**TOMÁŠ:** Dann bin ich ein genervter Anwalt, der keine Zeit hat und Sie bittet, kurz zu warten. In Prag kennt mich jeder dritte Taxifahrer, das erledigt sich meistens von selbst.
+> 그럼 저는 시간이 없는 짜증 난 변호사로서 당신에게 잠깐 기다려 달라고 부탁합니다. 프라하에서는 택시 기사 셋 중 하나가 저를 알아서 대개 저절로 해결돼요.
+
+**HANNA:** Dann übernehme ich die Rolle der geduldigen Übersetzerin, die auf ihr Honorar wartet. Ich habe sogar schon eine Antwort, falls man mich nach meinem Tagessatz fragt.
+> 그럼 저는 보수를 기다리는 인내심 있는 번역가를 맡을게요. 일당을 물어보는 경우를 대비한 답도 이미 준비했어요.
+
+**TOMÁŠ:** Und die wäre?
+> 그게 뭡니까?
+
+**HANNA:** Einhundertachtzig Euro pro Tag, plus Spesen, minus Ihre Laune.
+> 하루 180유로에 경비를 더하고 당신 기분을 뺀 금액이요.
+
+**TOMÁŠ:** Frau Brandl, Sie sind schon jetzt eine bessere Verhandlerin als meine Gegner vor Gericht. Ich überlege, Sie fest einzustellen.
+> 브란들 씨, 벌써 법정에서 만나는 제 상대편보다 협상을 잘하시는군요. 정규직으로 채용할까 고민됩니다.
+
 ## Szene 2 — Trafik am Platz · 담배 가게, 트램 표 사기
 
 **TOMÁŠ:** Frau Brandl, die Fahrscheine kaufen wir hier in der Trafik, der Automat an der Haltestelle ist seit Wochen kaputt. Ich frage für uns beide.
@@ -169,6 +187,18 @@
 
 **HANNA:** Sie bleibt sitzen, und ich atme auf. Wir steigen aus, Ausstieg rechts. Der Park liegt hinter der Kirche.
 > 앉은 채로 있어요. 한숨 돌렸네요. 내립시다, 오른쪽 문이에요. 공원은 교회 뒤에 있어요.
+
+**TOMÁŠ:** Dann haben wir ein paar Schritte, um über Alena selbst zu reden. Wie gut spricht sie eigentlich Deutsch?
+> 그럼 알레나 본인에 대해 얘기할 몇 걸음이 있네요. 그분은 독일어를 얼마나 잘하죠?
+
+**HANNA:** Das fragen Sie mich? Ich dachte, Sie hätten sie auf einer Tagung erlebt.
+> 저한테 물으세요? 학회에서 보셨다고 생각했는데요.
+
+**TOMÁŠ:** Auf Tschechisch und Englisch. Wenn ich sie richtig einschätze, spricht sie fließend Deutsch, mit leichtem Akzent und sehr genauer Grammatik. Sie wird Fehler nicht korrigieren, aber bemerken. Und sie siezt Sie, solange Sie sie siezen.
+> 체코어와 영어로요. 제 짐작이 맞다면 독일어는 유창하고, 약간의 억양에 문법이 아주 정확할 겁니다. 실수를 고쳐 주진 않아도 알아챌 거예요. 그리고 당신이 존댓말을 쓰는 동안은 그분도 존댓말을 쓸 겁니다.
+
+**HANNA:** Dann bleibe ich bei Sie, bis sie von sich aus das Du anbietet. Das hat meine Mutter mir beigebracht: Man schlägt das Du nicht vor, wenn man etwas will.
+> 그럼 그분이 먼저 말을 놓자고 할 때까지는 존댓말을 쓸게요. 어머니께 배운 거예요. 뭔가 원할 때는 먼저 말 놓자고 하지 않는 법이라고요.
 
 ## Szene 4 — Kampa · 캄파 섬, 사전 답사
 
@@ -290,6 +320,12 @@
 **HANNA:** Ja, die Handschuhe sind an. Ich ziehe den Ziegel einen Zentimeter heraus. Dahinter ist ein flaches Päckchen, in Öltuch eingeschlagen, ungefähr so groß wie ein Schulheft. Es ist trocken.
 > 네, 장갑 꼈어요. 벽돌을 1센티미터 빼냅니다. 뒤에 기름 먹인 천으로 싼 납작한 꾸러미가 있어요. 학생 공책 정도 크기예요. 말라 있어요.
 
+**TOMÁŠ:** Spüren Sie am Öltuch eine Naht, einen Aufkleber, ein Siegel? Alles, was wir später beschreiben müssen, sollten wir jetzt wenigstens wissen.
+> 기름천에 이음매나 스티커, 봉인이 느껴지나요? 나중에 설명해야 할 건 지금이라도 알아 둬야 합니다.
+
+**HANNA:** Nur Klebeband an zwei Kanten, mit der Hand abgerissen, nicht mit einer Schere geschnitten. Keine Beschriftung. Ich fasse es nur an den Ecken an.
+> 두 모서리에 테이프만 붙어 있어요. 가위로 자르지 않고 손으로 뜯었어요. 글씨는 없고요. 모서리만 잡고 있어요.
+
 **TOMÁŠ:** Wer ohne Schere arbeitet, hatte es eilig oder wollte kein Werkzeug bei sich tragen. Das gehört später ins Protokoll.
 > 가위 없이 작업한 사람은 서둘렀거나 도구를 몸에 지니고 싶지 않았던 겁니다. 나중에 조서에 넣어 두세요.
 
@@ -339,6 +375,21 @@
 
 **TOMÁŠ:** Das Datum ist der vierzehnte März einundneunzig. Unten ein Genehmigungsvermerk, nur ein Buchstabe, ein »K«, mit Kugelschreiber. Der Stempel gehört zu einer Bank, die es seit der Fusion nicht mehr gibt. Ich kenne den Namen, sie saß damals am Wenzelsplatz.
 > 날짜는 1991년 3월 14일입니다. 아래에 볼펜으로 쓴 결재 표기가 있는데 "K" 한 글자뿐이에요. 도장은 합병 이후 사라진 은행 것입니다. 이름을 알아요. 당시 바츨라프 광장에 있었죠.
+
+**HANNA:** Bohemia Handelsgesellschaft, sagt dir der Name etwas? Du kennst die Prager Firmenwelt der Neunziger besser als ich.
+> 보헤미아 상사, 이름에 짚이는 게 있어? 90년대 프라하 기업계는 너가 나보다 잘 알잖아.
+
+**TOMÁŠ:** Leider ja. Eine der vielen Gesellschaften, die 1990 über Nacht aus Staatsbetrieben hervorgingen. Der Name taucht in einem halben Dutzend Privatisierungsverfahren auf, und in keinem war sie der Verlierer. Auf dem Papier gehörte sie einem Fonds, in Wirklichkeit angeblich zwei ehemaligen Direktoren.
+> 안타깝게도 알아. 1990년에 하룻밤 사이 국영 기업에서 생겨난 수많은 회사 중 하나야. 이름이 민영화 절차 예닐곱 건에 나오는데 어느 쪽에서도 패자가 된 적이 없어. 서류상으로는 펀드 소유였고, 실제로는 전직 이사 두 명의 것이라고들 했지.
+
+**HANNA:** Und »Nutzungsentgelt«? Für welche Nutzung zahlt man 1,8 Millionen Schilling an eine Wiener Treuhand?
+> 그리고 "사용료"는? 무슨 사용에 대해 빈의 신탁회사에 180만 실링을 내는 거야?
+
+**TOMÁŠ:** Das fragt jeder Wirtschaftsprüfer zuerst. Ein Nutzungsentgelt braucht einen Vertrag, einen Gegenstand und einen Zeitraum, und hier steht nichts davon. Das Wort ist ein Etikett, das jemand auf Geld geklebt hat, das keinen anderen Namen haben durfte.
+> 회계감사인이라면 누구나 제일 먼저 묻는 질문이야. 사용료에는 계약, 대상, 기간이 필요한데 여기엔 그중 아무것도 없어. 다른 이름을 가져서는 안 되는 돈에 누군가 붙인 라벨일 뿐이지.
+
+**HANNA:** Ein Etikett für Geld. Das schreibe ich mir auf: Kein Vertragsgegenstand, nur ein Wort. Das gebe ich Sven weiter, er kann damit mehr anfangen als wir.
+> 돈에 붙인 라벨이라. 적어 둘게. 계약 대상 없음, 단어 하나뿐. 스벤에게 넘길게. 우리보다 그가 더 잘 활용할 거야.
 
 **HANNA:** Und das Blatt darunter? Ich sehe, dass es eine Liste ist, aber mit meinem Tschechisch komme ich nicht weit.
 > 그 밑 장은요? 목록 같은데, 제 체코어로는 잘 못 읽겠어요.
@@ -437,6 +488,18 @@
 
 **JUDITH:** Ich warte darauf. Und bitte lassen Sie sich Ihre Abholung nicht von der Presse oder von Bekannten aus der Stadt beschreiben. Je weniger Menschen davon wissen, desto besser für alle Beteiligten.
 > 기다리겠습니다. 그리고 수거 과정을 언론이나 시내 지인들이 설명하게 두지 마세요. 아는 사람이 적을수록 모두에게 낫습니다.
+
+**HANNA:** Bisher sind sechs von sieben Namen auf unserer Septett-Tafel eingetragen, nur Alena fehlt noch. Mit ihr wären wir vollständig.
+> 지금까지 셉텟 상황판에 일곱 이름 중 여섯이 적혀 있고, 알레나만 빠져 있어요. 그분이 합류하면 완성됩니다.
+
+**JUDITH:** Ich habe die Tafel gesehen. Die Zahl sieben ist hübsch, aber lesen Sie nicht zu viel in sie hinein. Sieben Menschen sind sieben Möglichkeiten, dass etwas durchsickert.
+> 상황판은 봤습니다. 일곱이라는 숫자가 보기엔 좋지만 너무 의미를 두지는 마세요. 일곱 사람은 무언가 새어 나갈 수 있는 일곱 가지 가능성이기도 합니다.
+
+**HANNA:** Das habe ich auch schon gedacht, Frau Maier. Deshalb halten wir die Stationen getrennt: Wer Prag kennt, kennt nicht automatisch Wien.
+> 저도 같은 생각을 했어요, 마이어 씨. 그래서 단계를 분리해 둡니다. 프라하를 아는 사람이 자동으로 빈을 아는 건 아니에요.
+
+**JUDITH:** Gut. Dokumentieren Sie das als Verteilungsprinzip. Wir brauchen es, falls wir später eine undichte Stelle suchen müssen.
+> 좋습니다. 그걸 배포 원칙으로 기록해 두세요. 나중에 새어 나간 지점을 찾아야 할 때 필요합니다.
 
 ## Szene 9 — Gasthaus · 식당, 이른 저녁
 
@@ -567,6 +630,18 @@
 
 **TOMÁŠ:** Und eine Tortenpause hätte ich auch vorgeschlagen, aber die lassen wir weg. Los, bevor Alena es sich anders überlegt.
 > 케이크 먹는 휴식도 제안하려 했지만 그건 빼자. 가자, 알레나가 마음을 바꾸기 전에.
+
+**HANNA:** Wie lösen wir den Zahlencode, den sie schicken will? Haben wir ein Schlüsselbuch dafür?
+> 알레나가 보내겠다는 숫자 코드는 어떻게 풀지? 그걸 위한 열쇠 책 같은 게 있어?
+
+**TOMÁŠ:** Das Buch ist der Fahrplan, den ich dir heute früh gegeben habe. Jede Zahl ist eine Haltestelle, die Reihenfolge ist die Route. Alena liebt Fahrpläne, sie hält sie für die ehrlichste Literatur der Stadt.
+> 열쇠 책은 오늘 아침 내가 준 노선표야. 숫자 하나하나가 정류장이고 순서가 경로야. 알레나는 노선표를 좋아해. 이 도시에서 가장 정직한 문학이라고 생각하거든.
+
+**HANNA:** Dann haben wir wenigstens etwas, das nicht lügt. Gib mir bitte noch den Stadtplan aus der Trafik. Ich will mir die Wege vorher einprägen und nicht erst in der Bahn nachsehen.
+> 그럼 적어도 거짓말하지 않는 게 하나는 있네. 담배 가게에서 받은 시내 지도도 줘. 길을 미리 외워 두고 싶어. 차 안에서 처음 보고 싶지 않아.
+
+**TOMÁŠ:** Hier. Und schalte das Handy aus, sobald die Nachricht gelöst ist. Ab jetzt zählt nur noch das Papier und dein Kopf.
+> 여기 있어. 그리고 메시지를 풀면 바로 휴대폰을 꺼. 이제부터는 종이와 네 머리만 중요해.
 
 ## Schlüsselausdrücke (핵심 표현)
 
