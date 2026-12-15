@@ -47,6 +47,12 @@
 **VOGT:** Ich habe heute Frühschicht und morgen auch. Mehr ist es für mich nicht.
 > 저는 오늘 이른 근무고 내일도 그렇습니다. 제겐 그게 전부입니다.
 
+**HANNA:** Frühschicht heißt, dass Ihr Tag mit Tageslicht beginnt, auch wenn ich es hier nicht sehe. Ist es draußen wenigstens hell?
+> 조근이라면 당신의 하루는 햇빛과 함께 시작한다는 뜻이겠죠, 여기서는 보이지 않지만요. 적어도 바깥은 밝은가요?
+
+**VOGT:** Das ist keine Frage, die ich beantworte. Aber im Fragen sind Sie gut, das muss man Ihnen lassen.
+> 그건 제가 답하는 질문이 아닙니다. 그래도 질문은 잘하시네요, 그건 인정해야겠습니다.
+
 **HANNA:** Morgen auch. Danke, Herr Vogt. Das habe ich mir gemerkt, und ich behalte es für mich.
 > 내일도요. 고맙습니다, Vogt 씨. 기억해 두었고, 제 안에만 간직하겠습니다.
 
@@ -69,6 +75,12 @@
 
 **SANDMANN:** Ich werde Sie nichts fragen, sondern Ihnen etwas erzählen. Ihre Mutter hat gestern mit uns gesprochen, und sie war sehr kooperativ.
 > 질문 대신 이야기를 하나 들려 드리죠. 당신 어머니께서 어제 저희와 이야기하셨고, 매우 협조적이셨습니다.
+
+**HANNA:** Sie wollen mir lieber etwas erzählen, als zu fragen? Das ist ungewöhnlich für jemanden, der Antworten sucht.
+> 질문하는 대신 이야기를 들려주시겠다고요? 답을 찾는 사람치고는 특이하네요.
+
+**SANDMANN:** Wer fragt, bekommt oft nur, was der andere geben will. Wer erzählt, sieht dagegen, wie der andere reagiert.
+> 질문하는 사람은 흔히 상대가 주고 싶은 것만 얻습니다. 이야기를 들려주는 사람은 상대가 어떻게 반응하는지를 보죠.
 
 **HANNA:** Meine Mutter hat mit niemandem gesprochen, den sie nicht kennt, und schon gar nicht mit einer Sicherheitsfirma. Das passt nicht zu ihr.
 > 어머니는 모르는 사람과는, 더구나 경비업체와는 이야기하지 않으세요. 그분답지 않습니다.
@@ -135,6 +147,12 @@
 **HANNA:** Es ist kein Trick, es ist eine Vorsichtsmaßnahme. Wer zwei Tage lang keine Uhr hat, fängt an, jede Behauptung zu glauben, die ihm jemand über die Uhrzeit macht.
 > 수법이 아니라 예방책이에요. 이틀 동안 시계가 없으면 누가 시간에 대해 하는 말이든 다 믿기 시작하거든요.
 
+**VOGT:** Und wenn Sie sich verzählen? Dann stimmt am Ende gar nichts mehr.
+> 그러다 잘못 세면요? 그러면 결국 아무것도 맞지 않게 됩니다.
+
+**HANNA:** Dann zähle ich neu und vergleiche mit den Mahlzeiten. Zwei Messungen sind besser als eine, und ein Fehler von einer Stunde bringt mich nicht um.
+> 그럼 다시 세고 식사 횟수와 맞춰 봅니다. 측정이 두 번이면 한 번보다 낫고, 한 시간쯤 틀려도 큰일은 아니에요.
+
 **VOGT:** Zwei Tage. Das sagen Sie. Ich habe nichts bestätigt.
 > 이틀이라. 그건 당신 말이고, 저는 아무것도 확인해 준 적 없습니다.
 
@@ -163,6 +181,12 @@
 
 **SANDMANN:** Sie formulieren sehr präzise, auch wenn Sie müde sind. Das bewundere ich, aber ich möchte Ihnen auch sagen, dass Müdigkeit Menschen redseliger macht.
 > 피곤하셔도 아주 정확하게 표현하시는군요. 감탄스럽습니다. 하지만 피로는 사람을 말 많게 만든다는 점도 말씀드리고 싶습니다.
+
+**HANNA:** Präzision ist das Einzige, was mir hier niemand verbieten kann. Sie hilft mir, ruhig zu bleiben.
+> 정확함은 여기서 아무도 제게 금지할 수 없는 유일한 것입니다. 그게 제가 침착함을 유지하게 도와주죠.
+
+**SANDMANN:** Dann sind wir gespannt, wie lange die Ruhe anhält, wenn das Licht nicht mehr nach Ihrem Lied geht.
+> 그럼 불빛이 더 이상 당신의 노래에 맞지 않게 되면 그 침착함이 얼마나 가는지 지켜봐야겠군요.
 
 **HANNA:** Müdigkeit macht Menschen auch unzuverlässig, Herr Sandmann. Was ich Ihnen in diesem Zustand sage, hätte vor keinem Gericht Bestand.
 > 피로는 사람을 신뢰할 수 없게도 만들죠, Sandmann 씨. 이런 상태에서 제가 하는 말은 어떤 법정에서도 효력이 없습니다.
@@ -240,6 +264,12 @@
 **JÜRGEN:** Danke schön. Wissen Sie, die Kleine zählt gern alles nach, sogar das Wechselgeld. Das hat sie von ihrer Mutter, die ist Lehrerin.
 > 감사합니다. 이 아이는 거스름돈까지 일일이 세어 보길 좋아해요. 교사인 엄마를 닮았죠.
 
+**HANNA:** Ich habe alles nachgezählt, Papa. Es stimmt, und es fehlt keine einzige Münze.
+> 아빠, 전부 다시 세어 봤어요. 맞아요, 동전이 하나도 안 모자라요.
+
+**JÜRGEN:** Sehr gut. Wer nachzählt, lässt sich nicht so leicht etwas einreden, merk dir das für später.
+> 아주 좋아. 다시 세어 보는 사람은 남이 하는 말에 쉽게 넘어가지 않는단다. 나중을 위해 기억해 두렴.
+
 **VERKÄUFERIN:** Das ist eine gute Eigenschaft, die wird ihr später noch nützen. Auf Wiedersehen, und schöne Grüße an Ihre Frau.
 > 좋은 특성이에요, 나중에 쓸모가 있을 거예요. 안녕히 가세요, 부인께 안부 전해 주세요.
 
@@ -305,6 +335,12 @@
 **HANNA:** Man wird auch in der Reisekostenstelle ausgebildet, und zwar in Geduld. Das ist dort die wichtigste Eigenschaft.
 > 출장비 부서에서도 교육을 받습니다, 인내심에 대해서요. 거기서 가장 중요한 자질이에요.
 
+**SANDMANN:** Geduld ist in der Tat eine seltene Tugend. Die meisten Menschen verlieren sie schon in der ersten Stunde.
+> 인내는 실로 드문 미덕이죠. 대부분의 사람은 첫 한 시간 만에 잃어버립니다.
+
+**HANNA:** Dann gehöre ich eben zu den Ausnahmen. Ich finde es erstaunlich, dass Sie das überrascht.
+> 그럼 저는 예외에 속하나 보네요. 그게 놀라우시다니 오히려 제가 놀랍습니다.
+
 **SANDMANN:** Dann will ich Ihre Geduld einmal erproben. Ich stelle Ihnen heute keine einzige Frage mehr, und wir schauen, was die Stille mit uns macht.
 > 그럼 당신의 인내심을 시험해 보죠. 오늘은 질문을 하나도 하지 않고, 침묵이 우리에게 무엇을 하는지 지켜보겠습니다.
 
@@ -349,6 +385,12 @@
 **HANNA:** Tun Sie das ruhig. Ich bin gespannt, wer sich als Erster dafür interessiert.
 > 그러세요. 누가 제일 먼저 관심을 보일지 궁금하네요.
 
+**SANDMANN:** Sie sind sehr gelassen für jemanden, der gerade ein Wort preisgegeben hat.
+> 방금 한 단어를 흘린 사람치고는 아주 느긋하시군요.
+
+**HANNA:** Gelassenheit ist auch nur eine Art, mit der Zeit umzugehen, Herr Sandmann. Man regt sich nicht auf über etwas, das man nicht mehr ändern kann.
+> 느긋함도 시간을 다루는 한 방식일 뿐입니다, 산트만 씨. 더는 바꿀 수 없는 일에는 흥분하지 않는 법이죠.
+
 **SANDMANN:** Das werden wir sehen. Übrigens: Ihr Humor lässt nach, und Ihre Hände zittern leicht. Sie sollten etwas essen.
 > 두고 보죠. 그건 그렇고, 유머가 줄었고 손이 약간 떨리고 계십니다. 뭘 좀 드셔야겠어요.
 
@@ -368,6 +410,12 @@
 
 **SANDMANN:** Sie führen Buch über meine Äußerungen. Das ist eine sehr gründliche Art, ein Gespräch zu führen.
 > 제 발언을 장부처럼 기록하시는군요. 대화를 매우 철저하게 하시네요.
+
+**HANNA:** Es ist die einzige Beschäftigung, die mir hier geblieben ist. Und sie zeigt mir, dass sich jede Lüge irgendwann mit der nächsten widerspricht.
+> 여기서 제게 남은 유일한 일이니까요. 그리고 모든 거짓말은 결국 다음 거짓말과 부딪친다는 걸 보여 주죠.
+
+**SANDMANN:** Oder dass jemand, der zu viel zählt, am Ende in jedem Satz einen Widerspruch sieht.
+> 아니면 너무 많이 세는 사람은 결국 모든 문장에서 모순을 보게 된다는 걸 보여 주겠죠.
 
 **HANNA:** Ich führe kein Buch, ich erinnere mich. Und meine Mutter, wenn sie wirklich mit Ihnen gesprochen hätte, hätte Ihnen am Telefon ihr Geburtsdatum nicht genannt, denn sie gibt es Fremden grundsätzlich nicht.
 > 장부를 쓰는 게 아니라 기억할 뿐입니다. 그리고 어머니가 정말 당신과 이야기했다면 전화로 생년월일을 말하지 않았을 거예요. 낯선 사람에게는 원칙적으로 알려 주지 않으시니까요.

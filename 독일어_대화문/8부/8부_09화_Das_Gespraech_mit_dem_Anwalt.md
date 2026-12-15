@@ -127,6 +127,12 @@
 **PETRAUSKAITĖ:** Das ist günstig. Es bleibt allerdings die Frage der Zeugenaussagen. Wenn ein Polizist den Vermieter befragt, wird er bestätigen, dass Sie hier wohnen. Ihr Aufenthalt als solcher ist nicht strafbar.
 > 유리하네요. 다만 증인 진술 문제가 남아요. 경찰이 집주인을 조사하면 당신이 여기 산다고 확인해 줄 거예요. 체류 자체는 처벌 대상이 아니에요.
 
+**HANNA:** Gut zu wissen, dass mein Aufenthalt als solcher nicht strafbar ist. Dann kommt es also vor allem darauf an, was ich getan habe und unter welchem Namen.
+> 체류 자체는 처벌 대상이 아니라니 다행이네요. 그럼 결국 제가 무엇을 했고 어떤 이름으로 했는지가 중요하겠군요.
+
+**PETRAUSKAITĖ:** Richtig, und genau deshalb gehen wir die Punkte der Reihe nach durch. Als Nächstes müssen Sie wissen, was die Staatsanwaltschaft im äußersten Fall tun dürfte.
+> 맞아요, 그래서 항목을 차례로 짚어 보는 거예요. 다음으로, 검찰이 최악의 경우 무엇을 할 수 있는지 아셔야 합니다.
+
 **HANNA:** Kann die Staatsanwaltschaft mich festhalten, ohne dass ich etwas ausgesagt habe?
 > 검찰이 제가 아무 진술도 하지 않았는데 신병을 확보할 수 있나요?
 
@@ -156,6 +162,12 @@
 
 **PETRAUSKAITĖ:** Eine Kaution ist möglich, allerdings meist nur bei Vermögensdelikten. Bei Ihnen wäre eher eine Meldeauflage denkbar, die ich vorsorglich beantragen würde. Dafür brauchen wir einen festen Wohnsitz, und auch das spricht für das Hotel.
 > 보석금은 가능하지만 보통 재산 범죄에만 해당해요. 당신에게는 출석 의무 모델이 더 가능성 있고, 그걸 사전에 신청하겠어요. 그러려면 고정 거주지가 필요한데, 호텔이라는 점도 그 요건에 유리해요.
+
+**HANNA:** Eine Meldeauflage wäre lästig, aber damit könnte ich leben. Wichtig ist nur, dass ich meinen Pass behalte.
+> 출석 신고 조건은 번거롭겠지만 감수할 수 있어요. 중요한 건 여권을 지키는 것뿐이에요.
+
+**PETRAUSKAITĖ:** Das ist auch mein Ziel. Wir weisen vorsorglich darauf hin, dass keine Fluchtgefahr besteht, weil Sie einen festen Wohnsitz haben.
+> 그게 제 목표이기도 해요. 고정 거처가 있으니 도주 우려가 없다고 미리 밝혀 둘 겁니다.
 
 **HANNA:** Dann sollte ich darauf achten, dass ich nicht jede Nacht woanders schlafe. Das ist eine ungewohnte Vorgabe für jemanden in meinem Beruf.
 > 그럼 매일 밤 다른 곳에서 자지 않도록 신경 써야겠네요. 제 직업에는 낯선 조건이에요.
@@ -245,6 +257,12 @@
 **PETRAUSKAITĖ:** Sehr gut, das war eine saubere Antwort: kurz, höflich, ohne Begründung. Jede Begründung ist ein Angebot für die nächste Frage, und Sie wollen keine Angebote machen.
 > 아주 좋아요, 깔끔한 답이었어요. 짧고 정중하며 이유를 붙이지 않았죠. 모든 이유는 다음 질문을 위한 제안이 되는데, 당신은 제안을 하고 싶지 않으니까요.
 
+**HANNA:** Ich merke, wie schnell man in eine Erklärung rutscht, wenn jemand freundlich fragt. Die Höflichkeit ist die eigentliche Falle.
+> 누군가 친절하게 물으면 얼마나 쉽게 설명을 늘어놓게 되는지 느껴져요. 공손함이 진짜 함정이네요.
+
+**PETRAUSKAITĖ:** Genau, und im Verhör ist sie immer geplant. Üben Sie deshalb den Satz, bis er Ihnen ganz selbstverständlich über die Lippen geht.
+> 맞아요, 조사에서는 그게 항상 계산된 거예요. 그러니 그 문장이 아주 자연스럽게 나올 때까지 연습하세요.
+
 **HANNA:** Das gilt eigentlich auch umgekehrt, wenn ich selbst befrage. Wer viel erklärt, öffnet Türen. Ich bin überrascht, wie schwer es ist, das für sich selbst anzuwenden.
 > 사실 제가 조사할 때도 반대로 적용돼요. 많이 설명하는 사람은 문을 열어 주죠. 이걸 제 자신에게 적용하기가 이렇게 어려울 줄은 몰랐어요.
 
@@ -322,6 +340,12 @@
 **ANDRIUS:** Eins noch: Meine Tante hat mir gestern erzählt, dass im Haus an der Pylimo-Straße neuerdings jemand nach Dokumenten über die früheren Mieter fragt. Eine Frau, die sich als Forscherin ausgibt.
 > 하나 더. 이모가 어제 필리모 거리 집에서 요즘 누군가 예전 세입자 서류를 묻고 다닌다고 하셨어. 연구자라고 소개하는 여자래.
 
+**HANNA:** Eine Forscherin, die nach früheren Mietern fragt. Weißt du, wie sie aussieht oder wie sie sich vorgestellt hat?
+> 이전 세입자를 묻고 다니는 연구자라니. 어떻게 생겼는지, 어떻게 자기소개를 했는지 알아?
+
+**ANDRIUS:** Meine Tante sagt nur, sie sei sehr höflich gewesen und habe viele Fragen gestellt. Einen Namen hat sie sich nicht gemerkt.
+> 이모 말로는 아주 공손했고 질문이 많았대. 이름은 기억 못 하셨어.
+
 **HANNA:** Das klingt nach jemandem, der dort nach mir sucht oder vor mir warnt. Notiere dir bitte Datum und Uhrzeit, wenn du sie wieder siehst, aber sprich sie nicht an.
 > 나를 찾거나 나보다 먼저 경고하려는 사람 같아. 그 여자를 다시 보면 날짜와 시각을 적어 두되 말을 걸지는 마.
 
@@ -350,6 +374,12 @@
 
 **JONAITIS:** Ich habe gesagt, dass ich Mieterdaten nur herausgebe, wenn mir jemand ein Schreiben vorlegt. Beide waren etwa vierzig, trugen graue Jacken und sprachen Russisch miteinander, aber sehr freundlich, nur ein bisschen zu freundlich.
 > 서면이 없으면 세입자 정보는 안 준다고 했어요. 둘 다 마흔쯤에 회색 재킷을 입었고 서로 러시아어로 말했는데, 아주 친절했어요, 조금 너무 친절하긴 했지만요.
+
+**HANNA:** Das war genau richtig, Herr Jonaitis. Haben die beiden eine Nummer oder eine Visitenkarte dagelassen?
+> 정확히 맞는 대응이셨어요, 요나이티스 씨. 두 사람이 번호나 명함을 남기고 갔나요?
+
+**JONAITIS:** Nein, gar nichts. Sie haben nur gesagt, sie kämen vielleicht wieder, und haben sich sehr höflich verabschiedet.
+> 아니요, 아무것도 없었어요. 어쩌면 다시 오겠다고만 하고 아주 공손하게 인사하고 갔어요.
 
 **HANNA:** Danke, das hilft mir sehr. Könnten Sie mir bitte schriftlich bestätigen, dass ich heute auszahle und die Wohnung ordnungsgemäß übergeben habe? Ich lasse die Schlüssel und die Fernbedienung hier.
 > 감사합니다, 큰 도움이 돼요. 제가 오늘 퇴실하고 집을 정상적으로 인계했다는 걸 서면으로 확인해 주실 수 있나요? 열쇠와 리모컨은 여기 두고 갈게요.
@@ -429,6 +459,12 @@
 
 **PETRAUSKAITĖ:** Auf Papier. Ich lasse es in einem Umschlag am Empfang des Hotels hinterlegen, mit meinem Namen als Absender. Die Dame am Empfang kennt mich seit Jahren, sie gibt ihn nur Ihnen.
 > 종이로요. 제 이름을 보낸 사람으로 적어 호텔 프런트에 봉투를 맡겨 둘게요. 프런트 직원이 저를 오래전부터 알고, 당신에게만 전달할 거예요.
+
+**HANNA:** Dann hole ich den Umschlag selbst am Empfang ab und öffne ihn erst im Zimmer. Woran erkenne ich, dass er wirklich von Ihnen stammt?
+> 그럼 제가 프런트에서 직접 봉투를 받아 객실에서 열게요. 정말 변호사님이 보낸 거라는 건 어떻게 알아보죠?
+
+**PETRAUSKAITĖ:** Mein Name steht als Absender darauf, und die Dame am Empfang kennt mich. Mehr Zeichen braucht es nicht.
+> 발신인으로 제 이름이 적혀 있고, 프런트 직원이 저를 알아요. 그 이상의 표시는 필요 없어요.
 
 **HANNA:** Das ist altmodisch und deshalb sicher. Noch eine Frage: Was passiert, wenn mir ein Beamter mein Telefon abnimmt und mich auffordert, meine Nachricht zu schreiben?
 > 구식이라서 안전하네요. 하나 더요. 경찰이 제 휴대폰을 가져가서 문자를 쓰라고 시키면 어떻게 되나요?

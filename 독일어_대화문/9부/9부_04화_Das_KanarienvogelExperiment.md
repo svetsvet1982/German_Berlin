@@ -44,6 +44,12 @@
 **KONRAD:** Richtig. Und der Bericht muss echt genug wirken, dass ihn jemand für wertvoll hält. Ein Köder, der nach nichts riecht, wird nicht gefressen.
 > 옳아. 그리고 보고서는 누군가 가치 있다고 여길 만큼 진짜처럼 보여야 해. 아무 냄새도 안 나는 미끼는 물리지 않거든.
 
+**HANNA:** Wie lang sollte der Bericht sein, damit er glaubwürdig wirkt und trotzdem niemand ihn auswendig lernen kann?
+> 보고서는 믿을 만해 보이면서도 아무도 외울 수 없으려면 얼마나 길어야 할까?
+
+**KONRAD:** Lang genug, dass man ihn nicht in einer Sitzung vergisst, aber nicht so lang, dass ihn niemand liest. Er soll aussehen wie ein gewöhnliches Lagebild.
+> 한 번 회의에서 잊어버릴 만큼 짧지는 않되, 아무도 안 읽을 만큼 길어서도 안 돼. 평범한 상황 보고서처럼 보여야 하지.
+
 **HANNA:** Ein Lagebild zur Ostsee-Infrastruktur wäre geeignet. Es klingt brisant, enthält aber nichts, was uns wirklich schadet, und für eine Firma wie Wachturm wäre es hochinteressant.
 > 발트해 인프라 정세 보고가 적당하겠어요. 민감해 보이지만 실제로 우리에게 해가 되는 내용은 없고, Wachturm 같은 회사에는 아주 흥미로울 테니까요.
 
@@ -75,6 +81,12 @@
 
 **YUSUF:** Verstanden. Dann brauchen wir Unterschiede, die sich nicht von selbst erklären. Wenn ich überall ein anderes Komma setze, merkt es jeder, der zwei Exemplare nebeneinanderlegt.
 > 알겠어. 그럼 저절로 설명되지 않는 차이가 필요하겠네. 쉼표만 곳곳에 다르게 찍으면 두 부를 나란히 놓는 사람은 다 알아채니까.
+
+**HANNA:** Die Unterschiede sollten außerdem so klingen, dass jeder sie für eine ganz normale Formulierung hält.
+> 차이는 누가 보아도 아주 평범한 표현처럼 들려야 해.
+
+**YUSUF:** Genau, wie bei zwei Übersetzern, die denselben Text übertragen: Beide Fassungen sind richtig, aber man erkennt, von wem welche stammt.
+> 맞아, 두 번역가가 같은 글을 옮기는 것과 같지. 두 판본 모두 옳지만 어느 쪽이 누구 것인지는 알아볼 수 있어.
 
 **HANNA:** Genau deshalb schlage ich drei Merkmale vor, die jeweils sinnvoll sind: die Bezeichnung des Ereignisses, die Zahl der betroffenen Tankschiffe und den Namen des Verladeterminals.
 > 바로 그래서 각각 말이 되는 특징 세 가지를 제안해. 사건을 부르는 말, 영향을 받는 유조선의 수, 선적 터미널의 이름.
@@ -202,6 +214,12 @@
 **HANNA:** Ja, bitte, den nehme ich. Und wir bezahlen zusammen, wenn das geht.
 > 네, 그걸로 할게요. 그리고 같이 계산할게요, 가능하면요.
 
+**BARISTA:** Möchten Sie hier sitzen oder die Sachen mitnehmen?
+> 여기서 드시겠어요, 아니면 가져가시겠어요?
+
+**HANNA:** Wir bleiben hier, bitte. Wir haben noch einiges zu besprechen, und ein Tisch in der Ecke wäre mir recht.
+> 여기서 먹을게요. 아직 의논할 게 많아서 구석 테이블이면 좋겠어요.
+
 **BARISTA:** Das macht neun Euro vierzig. Ihre Getränke kommen gleich an den Tisch, nehmen Sie schon mal Platz.
 > 구 유로 사십 센트입니다. 음료는 곧 테이블로 가져다 드릴 테니 먼저 앉아 계세요.
 
@@ -281,6 +299,12 @@
 **YUSUF:** Vielleicht ist das schon ein Ergebnis. Ein Täter, der in drei Tagen nichts tut, ist entweder diszipliniert oder er hat den Köder nicht gefressen. Oder es ist keiner von den vieren, und dann sitzen wir hier mit einer sehr teuren Mausefalle ohne Maus.
 > 어쩌면 그것도 결과일지 몰라. 사흘 동안 아무것도 안 하는 범인은 규율이 있거나, 미끼를 안 문 거야. 아니면 네 명 중 누구도 아니라서, 우리는 쥐 없는 아주 비싼 쥐덫을 앞에 놓고 앉아 있는 거고.
 
+**HANNA:** Oder er hat den Köder erkannt und wartet nur ab, bis wir die Lust verlieren. Auch das wäre Disziplin.
+> 아니면 미끼를 알아채고 우리가 지칠 때까지 기다리는 걸 수도 있어. 그것도 규율이지.
+
+**YUSUF:** Dann müssen wir länger durchhalten als er. Ich habe hier unten Vorräte für den Fall: Kekse, Kaffee und eine Kiste Geduld.
+> 그럼 우리가 그보다 더 오래 버텨야지. 이 아래에 대비책이 있어. 과자, 커피, 그리고 인내 한 상자.
+
 **HANNA:** Ich versuche, nicht daran zu denken. Wie läuft es mit Süß? Sie fragt seit gestern, warum ihre Mappe eine Nummer hatte und keinen Namen.
 > 그 생각은 안 하려고 해. Süß는 어때? 어제부터 자기 서류철에 이름이 없고 번호만 있는 이유를 묻고 있잖아.
 
@@ -342,6 +366,12 @@
 
 **HANNA:** Ich glaube, ich muss nach Hause. Meine Mutter hat mir dreimal auf die Mailbox gesprochen, dass sie sich Sorgen macht, und ich habe noch keinmal zurückgerufen.
 > 집에 가야겠어요. 어머니가 걱정된다고 음성 메시지를 세 번이나 남겼는데, 아직 한 번도 안 걸었어요.
+
+**KONRAD:** Was hat sie dir denn aufs Band gesprochen?
+> 어머니가 음성 사서함에 뭐라고 남기셨는데?
+
+**HANNA:** Dass ich zu wenig esse und zu spät nach Hause komme. Und dass sie mir eine Suppe vorbeibringt, wenn ich nicht bald zurückrufe.
+> 내가 너무 적게 먹고 너무 늦게 귀가한다고요. 그리고 곧 전화하지 않으면 수프를 가져다주겠다고 하셨어요.
 
 **KONRAD:** Dann ruf sie an, sofort, und sag ihr, dass du dich meldest, wenn dieser Fall vorbei ist. Eine Mutter versteht mehr, als man denkt, auch wenn man nicht alles sagen darf.
 > 그럼 지금 당장 전화해서, 이 사건이 끝나면 연락하겠다고 말씀드려. 어머니는 생각보다 많이 이해하셔, 전부 말할 수 없더라도.
@@ -412,6 +442,12 @@
 
 **KONRAD:** Richtig, und dafür bin ich dankbar, dass du das sagst. Ein Treffer in der Falle ist ein Hinweis, kein Beweis. Er könnte seine Mappe liegen gelassen haben, jemand hat sie fotografiert, ohne dass er es merkte.
 > 맞아, 네가 그렇게 말해 줘서 고마워. 덫에 걸린 건 단서지 증거가 아니야. 그가 서류철을 두고 갔고, 그가 모르는 사이 누군가 사진을 찍었을 수도 있어.
+
+**HANNA:** Bist du sicher, dass die Liste seit dem Schreiben unverändert im Tresor lag?
+> 그 목록이 작성된 뒤로 금고 안에 변함없이 있었다고 확신해?
+
+**KONRAD:** Ja, das Siegel war unversehrt, als ich den Tresor vorhin geöffnet habe. Du kannst es dir gern selbst ansehen.
+> 응, 아까 금고를 열었을 때 봉인은 온전했어. 원하면 직접 확인해도 좋아.
 
 **HANNA:** Dann brauchen wir mehr als ein Papier. Wir brauchen Verbindungen, Zeiten und Wege, die zeigen, dass dieser Vermerk von seinem Schreibtisch nach Wien gelangt ist.
 > 그러면 종이 한 장보다 더 필요해요. 그 메모가 그의 책상에서 빈으로 갔다는 걸 보여 주는 연결, 시간, 경로가 필요해요.
