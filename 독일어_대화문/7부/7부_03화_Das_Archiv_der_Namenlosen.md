@@ -158,6 +158,18 @@
 **MIRIAM:** Genau, das haben Sie gut gesagt. Ein Weg ist eine Organisation, und eine Organisation hat Namen, Konten, Helfer. Jeder, der nur den Täter sucht, übersieht die, die ihm die Tür geöffnet haben.
 > 정확해요, 잘 말씀하셨어요. 길은 조직이고 조직에는 이름, 계좌, 조력자가 있어요. 가해자만 찾는 사람은 그에게 문을 열어 준 자들을 놓치죠.
 
+**HANNA:** Dann würde ich gern wissen, welche Spuren von Konten oder Spenden Sie in den Zeugnissen gefunden haben. Gibt es Aussagen darüber, wer das Hilfswerk bezahlt hat?
+> 그럼 증언들에서 계좌나 후원금의 흔적을 어떤 걸 찾으셨는지 알고 싶어요. 누가 구호 단체에 돈을 댔는지에 대한 진술이 있나요?
+
+**MIRIAM:** Wenige, aber deutliche. Mehrere Aussagen sprechen von Spendenlisten, die in den Pfarreien auslagen, und von Schecks, die an ein Konto in der Schweiz gingen. Ich habe nie verstanden, warum eine Hilfsorganisation für Hungernde ein Konto im Ausland brauchte.
+> 적지만 분명한 진술이 있어요. 여러 증언이 본당에 비치된 기부 명부와 스위스 계좌로 간 수표를 말해요. 굶주린 사람들을 위한 구호 단체가 왜 해외 계좌가 필요했는지는 이해한 적이 없어요.
+
+**HANNA:** Das ist ein Hinweis, den wir unabhängig von anderer Seite bekommen haben. Ich darf nicht sagen, welche Seite, aber ich darf sagen, dass Ihre Aussage ihn stützt.
+> 저희가 다른 쪽에서 독자적으로 얻은 단서예요. 어느 쪽인지는 말할 수 없지만, 당신의 진술이 그것을 뒷받침한다는 건 말할 수 있어요.
+
+**MIRIAM:** Dann hat sich das Warten gelohnt, wenn auch spät. Trinken Sie erst einmal etwas, bevor wir weitermachen. Sie reden, als hätten Sie seit Stunden nichts getrunken.
+> 그럼 늦었지만 기다린 보람이 있네요. 계속하기 전에 먼저 뭐라도 드세요. 몇 시간째 아무것도 안 드신 사람처럼 말씀하시네요.
+
 ## Szene 5 — Die Wand der Fotos im Flur · 복도 사진 벽, 증언들
 
 **MIRIAM:** Kommen Sie, ich zeige Ihnen etwas, das in keinem Bericht steht. Das ist die Wand, an der Angehörige ihre Bilder aufhängen dürfen. Manche haben nur ein Foto, manche hundert, und ich entscheide nicht, welches wichtiger ist.
@@ -423,6 +435,21 @@
 
 **HANNA:** Blatt eins, mit Übergabequittung und Zeugenunterschrift, und einen Namen: Pater Anselm. Er lebt, und er sitzt in Asunción.
 > 1번 낱장이야, 인수증과 증인 서명이 있고, 그리고 이름 하나, 안젤름 신부. 살아 있고 아순시온에 있어.
+
+**JONAS:** Dann wird es eng mit der Zeit, denn der Mann könnte durch die Nachricht von unserem Besuch gewarnt sein. Wer weiß, wer noch mit Miriam spricht.
+> 그럼 시간이 촉박해, 그 사람이 우리 방문 소식에 경계할 수 있으니까. 미리암과 또 누가 이야기하는지 누가 알아.
+
+**HANNA:** Miriam hat zehn Jahre lang geschwiegen, weil niemand ihr zuhörte. Sie wird auch jetzt nur mit denen reden, die ihr zuhören. Aber du hast recht, wir sollten bald losfahren.
+> 미리암은 아무도 들어 주지 않아서 10년을 침묵했어. 지금도 들어 주는 사람하고만 이야기할 거야. 하지만 네 말이 맞아, 곧 출발해야 해.
+
+**JONAS:** Ich kenne einen Fahrer, einen Cousin von Mateo, der die Grenze nach Paraguay kennt. Er heißt Tomás und hat einen losen Mund, aber ein gutes Herz.
+> 국경을 아는 운전수를 한 명 알아, 마테오의 사촌이야. 토마스라는데 입은 가볍지만 마음은 좋아.
+
+**HANNA:** Dann lade ich ihn zum Essen ein, sobald wir ihn treffen. Heute Abend rufe ich Konrad an, erzähle ihm, was ich versprochen habe, und frage, ob er mich stützt.
+> 그럼 만나면 식사에 초대할게. 오늘 저녁 콘라트에게 전화해서 내가 약속한 걸 알리고 지지해 줄지 물을게.
+
+**JONAS:** Er wird es tun, er stützt dich fast immer. Und jetzt komm, ich lade dich zum Abendessen ein, bevor du das zehnte Mal in deine Notizen schaust.
+> 그는 그럴 거야, 거의 항상 널 지지하니까. 이제 가자, 네가 열 번째로 메모를 들여다보기 전에 저녁 사 줄게.
 
 ## Schlüsselausdrücke (핵심 표현)
 

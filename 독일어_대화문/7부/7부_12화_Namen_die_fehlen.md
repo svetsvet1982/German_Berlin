@@ -317,8 +317,8 @@
 **HANNA:** Danke, Miriam. Das hilft mir sehr, denn ich werde übermorgen mit Herrn Reuss allein sein, und dann muss jemand anderes die Spur zu Rinaldi halten.
 > 고마워요, 미리암. 큰 도움이 돼요. 모레 나는 로이스 씨와 단둘이 있을 텐데, 그때 다른 누군가가 리날디 쪽 단서를 붙들고 있어야 하니까요.
 
-**MIRIAM:** Das habe ich vor. Und ich erneuere meine Bedingung von Buenos Aires, Hanna: Diese Namen gehören in deinen Bericht. Nicht in einen Anhang, nicht in eine Fußnote, sondern in den Text, an die Stelle, wo es um die Verantwortung geht.
-> 그럴 생각이에요. 그리고 부에노스아이레스에서 건 조건을 다시 말할게, 한나. 이 이름들은 네 보고서에 들어가야 해. 부록이나 각주가 아니라 본문, 책임을 다루는 자리에.
+**MIRIAM:** Das mache ich gern, und Rinaldi nenne ich selbstverständlich als Zeugen. Und ich erneuere meine Bedingung von Buenos Aires, Hanna: Diese Namen gehören in deinen Bericht. Nicht in einen Anhang, nicht in eine Fußnote, sondern in den Text, an die Stelle, wo es um die Verantwortung geht.
+> 기꺼이요, 리날디 씨는 당연히 증인으로 언급할게요. 그리고 부에노스아이레스에서 건 조건을 다시 말할게, 한나. 이 이름들은 네 보고서에 들어가야 해. 부록이나 각주가 아니라 본문, 책임을 다루는 자리에.
 
 **HANNA:** Ich verspreche dir, dass ich darum kämpfe, und ich sage dir ehrlich, dass ich nicht allein entscheide. Mein Dienst hat Regeln darüber, was in einen Bericht gehört. Aber ich werde schriftlich begründen, warum die Namen an diese Stelle gehören.
 > 그걸 위해 싸우겠다고 약속하고, 나 혼자 결정하는 게 아니라는 것도 솔직히 말할게. 내 기관에는 보고서에 무엇이 들어가는지에 관한 규칙이 있어. 하지만 왜 이름들이 그 자리에 속하는지는 서면으로 근거를 대겠어.

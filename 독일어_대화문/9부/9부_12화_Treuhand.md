@@ -326,6 +326,15 @@
 **HANNA:** Er hat die Frage umgangen, und das ist auch eine Antwort. Wann kommen die Dokumente vom Grundbuchamt?
 > 질문을 피해 갔는데 그것도 하나의 답이지. 등기소 서류는 언제 와?
 
+**ALDOUS:** Moment, bevor ich das vergesse: Er hat gesagt, er wolle einen Entwurf sehen, bevor wir veröffentlichen. Das war nicht höflich gemeint, sondern eine Warnung, dass er mitliest.
+> 잠깐, 잊기 전에 말해 둘게. 우리가 출판하기 전에 초고를 보고 싶다고 했는데, 예의가 아니라 자기가 지켜보고 있다는 경고였어.
+
+**HANNA:** Ich sehe es genauso. Er weiß jetzt, dass sich jemand für den Trust interessiert, und wird versuchen herauszufinden, wer. Wir sollten heute Nachmittag nicht mehr in deinem Büro arbeiten.
+> 나도 같은 생각이야. 이제 누군가 신탁에 관심을 가진다는 걸 알았고 누군지 알아내려 할 거야. 오늘 오후엔 네 연구실에서 더 작업하지 않는 게 좋겠어.
+
+**ALDOUS:** Dann arbeiten wir bei mir zu Hause, in Hampstead. Mein Arbeitszimmer hat nur ein Fenster zum Garten, und die Nachbarn sind alte Professoren, die schlafen früh.
+> 그럼 햄프스테드 우리 집에서 하자. 서재엔 정원 쪽 창문 하나뿐이고 이웃들은 일찍 자는 늙은 교수들이야.
+
 **ALDOUS:** Heute Nachmittag, vermutlich zwischen drei und vier. Die Übertragungsurkunde von 2004 ist die interessanteste, weil bei dieser Übertragung nach englischem Recht oft ein Anhang beigefügt wird, ein «Schedule».
 > 오늘 오후 3시에서 4시 사이일 거야. 2004년 이전 증서가 가장 흥미로워, 영국법상 이런 이전에는 종종 «스케줄»이라는 부속서가 첨부되거든.
 
@@ -334,6 +343,21 @@
 
 **ALDOUS:** Manchmal, wenn der Anwalt nachlässig war oder die Parteien nicht erwartet haben, dass jemand genau hinschaut. Falk wirkt nicht nachlässig, aber 2004 war er vielleicht jünger und weniger vorsichtig.
 > 가끔은 있어, 변호사가 허술했거나 당사자들이 누가 자세히 볼 거라 예상하지 못했을 때. 팔크는 허술해 보이지 않지만 2004년에는 더 젊고 덜 조심스러웠을지도 몰라.
+
+**HANNA:** Wie sicher bist du, dass diese Unterlagen vor Gericht verwertbar wären? Ich frage, weil ich später mit einer Staatsanwältin darüber sprechen muss.
+> 이 서류가 법정에서 증거로 쓰일 수 있다고 얼마나 확신해? 나중에 검사와 이 얘기를 해야 해서 묻는 거야.
+
+**ALDOUS:** Öffentliche Register sind unproblematisch, weil jeder sie abrufen darf. Wichtig ist, dass wir genau protokollieren, wann und von wem die Unterlagen bestellt wurden, und dass wir die Originaldatei nicht verändern.
+> 공개 등기부는 누구나 조회할 수 있어서 문제가 없어. 중요한 건 언제 누가 서류를 주문했는지 정확히 기록하고 원본 파일을 변경하지 않는 거야.
+
+**HANNA:** Das mache ich. Ich lege einen Hashwert an und notiere Uhrzeit, Bestellnummer und Quelle, so wie wir es bei digitalen Beweisen immer tun.
+> 그렇게 할게. 해시 값을 만들고 시각, 주문 번호, 출처를 적을 거야, 디지털 증거에 항상 하는 것처럼.
+
+**ALDOUS:** Gut. Und ich werde eine eidesstattliche Erklärung schreiben, dass ich die Dokumente selbst bei der Behörde abgerufen habe. Das stärkt die Beweiskette, auch wenn du sie nicht brauchst, falls ein Gericht nachfragt.
+> 좋아. 그리고 내가 직접 관청에서 문서를 조회했다는 선서 진술서를 쓸게. 법원이 물으면 필요 없을 수도 있지만 증거 사슬을 강화해 줘.
+
+**HANNA:** Das ist großzügig, danke. Lass uns jetzt etwas essen, bevor wir uns in den Unterlagen verlieren, und dann sehen wir, was ankommt.
+> 후하게 도와주네, 고마워. 서류에 빠져들기 전에 뭐 좀 먹고, 그다음 뭐가 오는지 보자.
 
 ## Szene 9 — Aldous' Arbeitszimmer in Hampstead · 햄프스테드 알더스의 서재, 저녁
 
@@ -387,6 +411,21 @@
 
 **ALDOUS:** «K. W., geboren 1965, adoptiert 1971, nachträglich als Begünstigter aufgenommen.» Das ist die letzte Zeile, darunter steht nur der Stempel.
 > «K. W., 1965년생, 1971년 입양, 사후 수익자로 추가.» 이게 마지막 줄이고 그 아래엔 도장뿐이야.
+
+**YUSUF:** Hanna, ich sage jetzt nichts Voreiliges, aber ich rufe sofort nicht das Personalsystem auf, sondern bleibe bei dem, was wir belegen können. Wir haben zwei Initialen und ein Geburtsjahr, mehr nicht.
+> 한나, 성급한 말은 하지 않을게. 인사 시스템도 당장 열지 않고 우리가 입증할 수 있는 것만 다룰게. 이니셜 두 개와 출생 연도, 그게 다야.
+
+**HANNA:** Danke, das ist die richtige Haltung. Initialen sind keine Identität, und Geburtsjahre teilen sich Tausende Menschen. Wir brauchen Dokumente, die den Namen ausschreiben.
+> 고마워, 올바른 태도야. 이니셜은 신원이 아니고 출생 연도는 수천 명이 공유해. 이름을 풀어 쓴 문서가 필요해.
+
+**ALDOUS:** Dafür gibt es einen Weg. Wenn jemand 1971 adoptiert wurde, existiert ein Adoptionsbeschluss und meistens ein Eintrag im Geburtenregister, der später ergänzt wurde. Morgen gehe ich damit ins Standesamt, ich habe dort einen Bekannten.
+> 방법이 있어. 1971년에 입양됐다면 입양 결정문이 있고, 대개 나중에 보완된 출생 등록부 기재가 있어. 내일 호적 관청에 가 볼게, 거기 아는 사람이 있어.
+
+**HANNA:** Ich möchte ausdrücklich, dass wir dabei nichts tun, was gegen Gesetze oder Datenschutz verstößt. Wenn du Zweifel hast, sag es mir, und wir gehen den offiziellen Weg, auch wenn es länger dauert.
+> 그 과정에서 법이나 개인정보 보호에 어긋나는 일은 하지 않았으면 해. 의심이 들면 말해 줘, 오래 걸리더라도 공식 절차로 가자.
+
+**ALDOUS:** Das klingt nach jemandem, der gelernt hat, dass ein Beweis nur so gut ist wie der Weg, auf dem man ihn erhalten hat. Ich bin einverstanden.
+> 증거는 얻은 경로만큼만 좋다는 걸 배운 사람의 말처럼 들리네. 동의해.
 
 ## Schlüsselausdrücke (핵심 표현)
 
