@@ -43,8 +43,8 @@
 **HANNA:** Heute also schon. Dann bleibt uns kaum Zeit zur Vorbereitung, aber immerhin haben wir zwei Stunden, von elf bis dreizehn Uhr.
 > 오늘이라니요. 그럼 준비할 시간이 거의 없지만, 그래도 11시부터 13시까지 두 시간은 있네요.
 
-**TOMÁŠ:** Genau. Bis dahin müssen wir die Insel einmal in Ruhe ansehen, ohne dass es nach Ansehen aussieht. Darum erkläre ich Ihnen unterwegs alles Weitere.
-> 맞습니다. 그때까지 섬을 한 번 차분히 살펴봐야 하는데, 살펴보는 티를 내서는 안 되죠. 그래서 나머지는 가는 길에 설명드리겠습니다.
+**TOMÁŠ:** Genau. Bis dahin müssen wir die Insel einmal in Ruhe ansehen, ohne dass es nach Ansehen aussieht. Die Regeln dafür gehen wir unterwegs durch.
+> 맞습니다. 그때까지 섬을 한 번 차분히 살펴봐야 하는데, 살펴보는 티를 내서는 안 되죠. 그에 필요한 규칙은 가는 길에 같이 짚어 보겠습니다.
 
 **HANNA:** Also kein Treffen, keine Nummer, nur ein Ort und ein Zeitfenster. Das gefällt mir. Wo auf der Insel genau, und was liegt dort für uns bereit?
 > 그러니까 만남도 번호도 없이 장소와 시간대만 있다는 거네요. 마음에 들어요. 섬의 정확히 어디고, 우리를 위해 뭐가 놓여 있죠?
@@ -173,11 +173,11 @@
 **HANNA:** Und fünftens, das ist mir das Wichtigste: Wir bleiben in unserem Zeitfenster. Wer zu früh oder zu spät kommt, fällt auf. Das Fenster ist nicht zufällig so eng gewählt.
 > 다섯째, 저한테 제일 중요한 건 이거예요. 정해진 시간대를 지킨다. 너무 일찍 오거나 늦으면 눈에 띕니다. 그 시간대가 좁게 잡힌 건 우연이 아니에요.
 
-**TOMÁŠ:** Zwei Stunden sind für eine Übergabe eigentlich großzügig. Wenn Alena das Fenster so eng wählt, will sie vermutlich, dass außer uns niemand dort ist.
-> 두 시간이면 전달에는 사실 넉넉하죠. 알레나가 시간대를 이렇게 좁게 잡았다면 우리 말고는 아무도 거기 없기를 바라는 거겠죠.
+**TOMÁŠ:** Zwei Stunden sind für eine Übergabe eigentlich großzügig. Dass Alena überhaupt ein Fenster setzt, heißt vermutlich, dass sie außer uns niemanden dort haben will.
+> 두 시간이면 전달에는 사실 넉넉하죠. 알레나가 굳이 시간대를 정했다면 우리 말고는 아무도 거기 없기를 바라는 거겠죠.
 
-**HANNA:** Oder sie will verhindern, dass jemand den Ort vorher präpariert. Beides spricht für Vorsicht, und beides ist ein Grund, früh genug da zu sein.
-> 아니면 누가 미리 그 장소에 손을 쓰지 못하게 하려는 걸 수도 있고요. 둘 다 신중함을 뒷받침하고, 일찍 도착해야 할 이유이기도 하죠.
+**HANNA:** Oder sie will verhindern, dass jemand den Ort vorher präpariert. Beides spricht für Vorsicht, und beides ist ein Grund, gleich zu Beginn des Fensters da zu sein.
+> 아니면 누가 미리 그 장소에 손을 쓰지 못하게 하려는 걸 수도 있고요. 둘 다 신중함을 뒷받침하고, 시간대가 시작되자마자 도착해야 할 이유이기도 하죠.
 
 **TOMÁŠ:** Sie lernen schnell. Darf ich als Anwalt noch einen sechsten Punkt hinzufügen? Wenn irgendetwas nicht stimmt, brechen wir ab, ohne zu diskutieren. Ein abgebrochener Versuch ist ein ärgerlicher Tag, ein falscher Schritt ist eine Akte bei der Polizei.
 > 빨리 배우시네요. 변호사로서 여섯 번째를 덧붙여도 될까요? 뭔가 맞지 않으면 토론 없이 중단합니다. 중단된 시도는 짜증 나는 하루일 뿐이지만, 잘못된 한 걸음은 경찰 서류가 됩니다.
@@ -191,8 +191,8 @@
 **HANNA:** Ich nehme an, das war ein Scherz, aber ich merke mir, dass Sie darin Übung haben. Das beruhigt mich fast.
 > 농담이라고 믿겠지만, 이 분야에 경험이 있다는 건 기억해 둘게요. 거의 안심이 되네요.
 
-**TOMÁŠ:** Beruhigen Sie sich nicht zu früh. Übung heißt nur, dass ich weiß, wie schnell etwas schiefgehen kann.
-> 너무 일찍 안심하진 마세요. 경험이 있다는 건 일이 얼마나 빨리 틀어질 수 있는지 안다는 뜻일 뿐입니다.
+**TOMÁŠ:** Beruhigen Sie sich nicht zu früh. Übung heißt nur, dass ich weiß, wie schnell etwas schiefgehen kann. Und zu den Einzelheiten bleibe ich dabei: nur mit Anwalt.
+> 너무 일찍 안심하진 마세요. 경험이 있다는 건 일이 얼마나 빨리 틀어질 수 있는지 안다는 뜻일 뿐입니다. 자세한 건 그대로입니다. 변호사 없이는 말하지 않아요.
 
 **HANNA:** Und der Anwalt sind Sie selbst. Sehr praktisch. Wie erkennen wir überhaupt, dass der Briefkasten gefüllt ist? Steht das in der zweiten Mitteilung?
 > 그 변호사가 본인이시네요. 아주 실용적이군요. 그런데 우편함이 채워졌다는 건 어떻게 알죠? 두 번째 전갈에 있나요?
@@ -289,11 +289,11 @@
 **TOMÁŠ:** Einverstanden. Husten ist mein Spezialgebiet, fragen Sie meine Mandanten. Eine Frage noch: Was machen wir, wenn das Fach leer ist?
 > 좋아요. 기침은 제 전문 분야입니다. 제 의뢰인들에게 물어보세요. 한 가지 더요. 칸이 비어 있으면 어떻게 하죠?
 
-**HANNA:** Dann husten Sie bitte nicht aus Höflichkeit, sondern nur, wenn wirklich etwas nicht stimmt. Sonst halte ich Sie für erkältet.
-> 그럼 예의상 기침하지 마시고 정말 뭔가 이상할 때만 하세요. 안 그러면 감기 걸리신 줄 알 테니까요.
+**HANNA:** Dazu komme ich gleich. Vorher die Hustenregel: Husten Sie bitte nicht aus Höflichkeit, sondern nur, wenn wirklich etwas nicht stimmt. Sonst halte ich Sie für erkältet.
+> 그건 곧 말씀드릴게요. 먼저 기침 규칙부터요. 예의상 기침하지 마시고 정말 뭔가 이상할 때만 하세요. 안 그러면 감기 걸리신 줄 알 테니까요.
 
-**TOMÁŠ:** Abgemacht. Ein kurzer, trockener Husten bedeutet Gefahr, alles andere ist Frühling.
-> 그러죠. 짧고 건조한 기침은 위험, 나머지는 그냥 봄이라는 뜻입니다.
+**TOMÁŠ:** Abgemacht. Ein kurzer, trockener Husten bedeutet Gefahr, alles andere ist Frühling. Also noch einmal: Was machen wir, wenn das Fach leer ist?
+> 그러죠. 짧고 건조한 기침은 위험, 나머지는 그냥 봄이라는 뜻입니다. 그럼 다시 묻죠. 칸이 비어 있으면 어떻게 하죠?
 
 **HANNA:** Dann gehen wir ohne Szene weiter, als hätte ich nur einen losen Ziegel bemerkt, und besprechen das später bei einem Mittagessen. Leer heißt nicht unbedingt, dass jemand anderes schneller war.
 > 그럼 소란 없이 계속 걸어갑니다. 헐거운 벽돌을 본 것뿐인 척하고요. 나중에 점심 먹으면서 이야기하죠. 비어 있다고 해서 반드시 다른 사람이 먼저 가져갔다는 뜻은 아니니까요.

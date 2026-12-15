@@ -43,7 +43,7 @@
 > 독일 법률가의 직업병이지. 문장을 상자처럼 만들고 혐의는 맨 아래에 들어앉아 있어.
 
 **MARCHETTI:** Dann ist es gut, dass ich nur Polizist bin. Ich lese lieber kurze Sätze, die ich notfalls einem Kollegen am Telefon vorlesen kann.
-> 그럼 제가 그냥 경찰이라 다행이네요. 저는 필요하면 동료에게 전화로 읽어 줄 수 있는 짧은 문장이 좋습니다.
+> 그럼 내가 그냥 경찰이라 다행이네. 나는 필요하면 동료에게 전화로 읽어 줄 수 있는 짧은 문장이 좋아.
 
 **HANNA:** Dafür mag ich dich. Wenn ein Satz am Telefon verständlich ist, versteht ihn später auch die Richterin.
 > 그래서 네가 좋아. 전화로 알아들을 수 있는 문장이면 나중에 판사도 이해할 테니까.
@@ -96,10 +96,10 @@
 > 마음에 듭니다. 우리 쪽에서는 정보기관이 만진 서류는 일단 의심의 계기로 치니까요. 명령이 카를스루에나 베를린에서 오면 제 판사가 던질 질문이 줄겠죠.
 
 **HANNA:** Für mich ist es auch eine Erleichterung. Ich muss dann nicht erklären, warum ein Nachrichtendienst plötzlich Beweismittel in einem Keller sichert.
-> 저한테도 홀가분한 일이에요. 정보기관이 갑자기 지하실에서 증거물을 확보하는 이유를 설명하지 않아도 되니까요.
+> 나한테도 홀가분한 일이야. 정보기관이 갑자기 지하실에서 증거물을 확보하는 이유를 설명하지 않아도 되니까.
 
-**MARCHETTI:** Und mein Richter liest lieber nur Fakten, die jemand mit Uhrzeit und Unterschrift belegen kann. Das spart ihm Fragen und uns Zeit.
-> 그리고 우리 판사님은 누군가가 시각과 서명으로 뒷받침한 사실만 읽는 쪽을 더 좋아합니다. 그러면 판사님은 질문이 줄고 우리는 시간을 아끼죠.
+**MARCHETTI:** Dann schlage ich vor, dass im Antrag zu jeder Tatsache steht, wer sie wann festgestellt hat. Die Uhrzeiten und Unterschriften der beteiligten Kollegen kann ich von meiner Seite nachliefern.
+> 그렇다면 신청서에 사실마다 누가 언제 확인했는지를 적자고 제안합니다. 관련 동료들의 시각과 서명은 제 쪽에서 보충해 드릴 수 있습니다.
 
 **JUDITH:** Eben. Ich schicke Ihnen heute noch die beglaubigte Übersetzung ins Italienische, damit es nicht an der Form scheitert. Die zuständige Kanzlistin wird die Unterlagen entgegennehmen, nachdem Sie sie persönlich übergeben haben.
 > 맞습니다. 형식 때문에 무산되지 않도록 오늘 안에 인증된 이탈리아어 번역본을 보내겠습니다. 담당 서기관이 직접 제출을 받은 뒤에 서류를 접수할 겁니다.
@@ -187,7 +187,7 @@
 > 그게 중요해요. 판사님은 추측을 싫어하세요. 무슨 일이 있었는지, 누가 확인하는지, 무슨 일이 생길 수 있는지 알고 싶어 하죠. 세 질문에 다 답이 있으면 서명하세요.
 
 **MARCHETTI:** Dann bin ich froh, dass wir den Einbruchsversuch und den Besuch mit Daten belegen können. Spekulation hat in diesem Fall keiner von uns nötig.
-> 그렇다면 침입 시도와 방문을 날짜로 입증할 수 있어서 다행입니다. 이 사건에서는 우리 중 누구도 추측에 기댈 필요가 없으니까요.
+> 그렇다면 침입 시도와 방문을 날짜로 입증할 수 있어서 다행이야. 이 사건에서는 우리 중 누구도 추측에 기댈 필요가 없으니까.
 
 **PASTORE:** Das merkt man der Akte an. Es kommt selten vor, dass Antragsteller ihre Vermutungen ehrlich als Vermutungen kennzeichnen.
 > 서류에서 그게 보입니다. 신청인이 자기 추측을 솔직하게 추측이라고 표시하는 일은 드물거든요.
@@ -412,8 +412,8 @@
 **MARCHETTI:** Vor drei Wochen, ungefähr zu der Zeit, als jemand den Zettel im Keller ausgefüllt hat. Die Heimleitung will den Besucherbogen herausgeben, aber nur nach schriftlicher Anfrage der Staatsanwaltschaft.
 > 3주 전이야. 누군가 지하실 쪽지를 채운 때와 거의 같은 시기지. 요양원은 방문자 기록을 내줄 의사가 있지만 검찰의 서면 요청이 있어야 해.
 
-**HANNA:** Dann war der Notar fast zur selben Zeit bei Herrn Reuss, als jemand den Zettel im Keller ausgefüllt hat. Ich möchte wissen, ob Herr Reuss bei diesem Besuch überhaupt ansprechbar war.
-> 그럼 공증인은 지하실의 쪽지가 작성된 거의 같은 시기에 로이스 씨를 찾아간 거네. 로이스 씨가 그 방문 때 대화가 가능한 상태였는지도 알고 싶어.
+**HANNA:** Dann hat jemand Herrn Reuss kurz nach dem Zettel im Keller besucht. Ich möchte wissen, ob er bei diesem Besuch überhaupt ansprechbar war.
+> 그럼 지하실 쪽지 직후에 누군가 로이스 씨를 찾아갔다는 거네. 그가 그 방문 때 대화가 가능한 상태였는지도 알고 싶어.
 
 **MARCHETTI:** Das steht nicht im Besucherbogen, aber die Stationsleiterin kann es uns sagen. Deshalb ist der Weg über die Staatsanwaltschaft richtig, dann hat niemand einen Grund, uns etwas vorzuenthalten.
 > 방문자 기록지에는 없지만 병동 팀장이 말해 줄 수 있어. 그래서 검찰을 통하는 길이 맞는 거야. 그러면 아무도 우리에게 뭔가를 감출 이유가 없으니까.

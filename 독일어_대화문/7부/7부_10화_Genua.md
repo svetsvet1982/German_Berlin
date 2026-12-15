@@ -146,7 +146,7 @@
 > 그림자는 정직한 증인입니다. 거짓말을 하지 않고, 다만 그것을 읽을 줄 아는 사람이 필요할 뿐이죠.
 
 **YUSUF:** Das gefällt mir. Ich rechne mit der Höhe des Turms aus alten Plänen und mit dem Winkel im Bild, und die Abweichung gebe ich dir als Fehlerbereich an, nicht als falsche Genauigkeit.
-> 마음에 드네요. 옛 도면의 탑 높이와 사진 속 각도로 계산하고, 오차는 거짓 정밀도가 아니라 오차 범위로 알려 줄게.
+> 마음에 들어요. 옛 도면의 탑 높이와 사진 속 각도로 계산하고, 오차는 거짓 정밀도가 아니라 오차 범위로 알려 줄게.
 
 **HANNA:** Und der Kran im Hintergrund? Wenn er zur Spedition gehörte, hätten wir sogar einen zweiten Beweis.
 > 뒤에 있는 기중기는? 그게 운송사 것이었다면 두 번째 근거까지 생기는데.
@@ -225,7 +225,7 @@
 > 1970년 개조 덕분이죠. 예쁘게 만들려다 역사의 절반을 치워 버린 겁니다.
 
 **HANNA:** Dann ist die Fassade ein Zeuge mit Gedächtnislücken. Ich fotografiere die Stelle trotzdem, denn die rechte Hälfte des Gitters reicht für den Vergleich.
-> 그럼 이 외벽은 기억에 구멍이 난 증인이군요. 그래도 그 부분을 찍겠어요. 창살의 오른쪽 절반이면 비교에는 충분하니까요.
+> 그럼 이 외벽은 기억에 구멍이 난 증인이군요. 그래도 그 부분을 찍겠어요. 격자의 오른쪽 절반이면 비교에는 충분하니까요.
 
 **MARCHETTI:** Tun Sie das, und denken Sie an den Maßstab. Ein Foto ohne Maßstab ist vor Gericht nur eine hübsche Postkarte.
 > 그렇게 하세요, 그리고 축척 자를 잊지 마세요. 축척 없는 사진은 법정에서는 예쁜 엽서일 뿐입니다.

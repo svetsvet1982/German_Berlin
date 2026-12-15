@@ -137,7 +137,7 @@
 > 하루 세 번 한 큰술, 식후가 가장 좋아요. 그리고 차를 많이 드세요, 안데스 허브인 무냐 차가 좋아요. 호흡기 증상에 도움이 되죠.
 
 **HANNA:** Darf ich den Saft zusammen mit den Lutschtabletten nehmen, oder muss ich dazwischen Abstand halten?
-> 시럽을 목사탕과 같이 먹어도 되나요, 아니면 그 사이에 간격을 둬야 하나요?
+> 시럽을 사탕형 알약과 같이 먹어도 되나요, 아니면 그 사이에 간격을 둬야 하나요?
 
 **APOTHEKERIN:** Lassen Sie eine halbe Stunde dazwischen, sonst überfordern Sie den Magen. Den Tee dürfen Sie dagegen jederzeit trinken.
 > 그 사이에 30분은 두세요, 안 그러면 위에 무리가 가요. 차는 언제든 드셔도 됩니다.
@@ -217,7 +217,7 @@
 > 그는 제조사 설립 연도와 그 아내가 좋아하는 색까지 찾아낼 거야.
 
 **JONAS:** Das würde mich nicht wundern. Aber das Etikett ist abgerissen, er hat also nur den Rest der Naht, mehr nicht.
-> 놀랍지도 않겠네. 하지만 라벨이 찢어져 있으니 그는 솔기 부분밖에 없을 거야, 그 이상은 없어.
+> 놀랍지도 않겠네. 하지만 라벨이 뜯어졌으니 그에게는 솔기 나머지밖에 없을 거야, 그 이상은 없어.
 
 **HANNA:** Dann hoffen wir, dass die Naht redseliger ist als der Hersteller.
 > 그럼 그 솔기가 제조사보다 말이 많기를 바라야겠네.

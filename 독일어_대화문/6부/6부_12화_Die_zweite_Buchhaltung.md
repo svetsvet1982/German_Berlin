@@ -401,10 +401,10 @@
 > 중간 키에 마른 체형, 어두운 재킷, 마흔쯤 됐어요. 다른 옷과 어울리지 않는 빨간 모자를 썼어요. 우리를 불안하게 만들려고 일부러 보이게 한 것 같아요.
 
 **ELIF:** Hast du ihn schon einmal gesehen, vielleicht vor deinem Haus oder bei der Behörde?
-> 전에 그 사람을 본 적 있어? 네 집 앞이나 관청에서라도.
+> 전에 그 사람을 본 적 있어요? 집 앞이나 관청에서라도요.
 
 **CEM:** Nein, nie. Aber seine Schuhe waren teuer und passten nicht zu der Gegend, deshalb ist er mir überhaupt erst aufgefallen.
-> 아니, 한 번도. 하지만 신발이 비싸 보였고 이 동네와 어울리지 않아서 눈에 띄었어.
+> 아뇨, 한 번도요. 하지만 신발이 비싸 보였고 이 동네와 어울리지 않아서 눈에 띄었어요.
 
 **HANNA:** Das ist eine Taktik, die man Einschüchterung durch Sichtbarkeit nennt. Man will nicht verbergen, dass man da ist, man will zeigen, dass man weiß, wo wir sind.
 > 가시성을 이용한 위협이라고 부르는 전술이에요. 거기 있다는 걸 숨기려는 게 아니라 우리가 어디 있는지 안다는 걸 보여 주려는 거죠.

@@ -54,8 +54,8 @@
 **HANNA:** Das leuchtet mir ein. Ich präge mir die wahren Teile gut ein und halte die erfundenen so knapp wie möglich.
 > 납득이 가요. 사실인 부분은 잘 외우고, 꾸민 부분은 가능한 한 짧게 유지할게요.
 
-**PAUL:** Genau. Und schreib dir nichts auf, was du nicht auch im Kopf behalten kannst. Zettel in der Handtasche sind ein Risiko.
-> 맞아. 그리고 머릿속에 담아 둘 수 없는 건 적어 두지 마. 핸드백 속 쪽지는 위험 요소야.
+**PAUL:** Genau. Und trag nichts bei dir, was dich verraten könnte. Zettel in der Handtasche sind ein Risiko.
+> 맞아. 그리고 너를 드러낼 만한 건 지니고 다니지 마. 핸드백 속 쪽지는 위험 요소야.
 
 **HANNA:** Und was macht Lena beruflich, wenn sie nicht gerade Parteiarbeit leistet?
 > 그럼 레나는 정당 일을 하지 않을 땐 직업이 뭐예요?
@@ -246,7 +246,7 @@
 > 다른 시절이었고 어떤 건 자식이 충분히 자랐을 때에야 이야기하는 거란다. 일단 먹어라, 클롭세 식는다.
 
 **HANNA:** Ich würde gern mehr darüber wissen, aber ich merke, dass du heute nicht darüber sprechen willst.
-> 더 알고 싶지만, 엄마가 오늘은 그 이야기를 하고 싶지 않다는 게 느껴져.
+> 더 알고 싶지만, 엄마가 오늘은 그 이야기를 하고 싶지 않다는 게 느껴져요.
 
 **RENATE:** Nicht heute, Hanna. Aber ich verspreche dir, dass ich es dir eines Tages in Ruhe erzähle. Und jetzt iss.
 > 오늘은 아니야, 한나. 하지만 언젠가 차분히 이야기해 주겠다고 약속할게. 자, 이제 먹어.
@@ -454,7 +454,7 @@
 > 좋습니다. 일주일에 몇 시간쯤 내주실 수 있나요? 앞으로 몇 주는 길어서, 저녁과 주말에도 일해야 합니다.
 
 **HANNA:** Da ich freiberuflich arbeite, kann ich mir die Zeit einteilen. Abende und Wochenenden sind kein Problem, solange ich ab und zu einen freien Tag bekomme.
-> 저는 프리랜서라 시간을 조절할 수 있어요. 가끔 하루 쉴 수만 있다면 저녁과 주말은 문제없습니다.
+> 저는 프리랜서라 시간을 조절할 수 있어요. 가끔 하루 쉴 수만 있다면 저녁과 주말은 문제없어요.
 
 **TOBIAS:** Sehr gut. Lassen Sie mich noch einen Blick auf Ihre Unterlagen werfen, bevor ich entscheide. Moment, das Foto auf Ihrem Lebenslauf ist ein bisschen klein. Sie, ich habe das Gefühl, ich habe Sie schon einmal irgendwo gesehen.
 > 아주 좋아요. 결정하기 전에 서류를 한 번 더 볼게요. 잠깐, 이력서 사진이 좀 작네요. 저기요, 어디서 본 적이 있는 것 같은데요.

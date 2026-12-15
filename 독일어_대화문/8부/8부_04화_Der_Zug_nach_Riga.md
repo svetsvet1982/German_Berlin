@@ -374,8 +374,8 @@
 **WRONSKA:** Gut. Schreiben Sie auch auf, mit welcher Kamera und an welchem Tag das Bild entstanden ist. Das hilft dem Gutachter später mehr, als Sie jetzt glauben.
 > 좋아요. 어떤 카메라로 어느 날 찍었는지도 적으세요. 나중에 감정인에게 지금 생각하시는 것보다 훨씬 도움이 됩니다.
 
-**HANNA:** Dann lasse ich zuerst ein Gutachten erstellen. Ines Lorenz hat mir die Kette der Herkunft eben noch einmal erklärt, und diese Seite bekommt eine eigene Mappe, getrennt von allem anderen.
-> 그럼 먼저 감정서를 만들게 하겠습니다. 이네스 로렌츠가 방금 출처 사슬을 다시 설명해 줬고, 이 페이지는 다른 것과 분리된 자체 폴더를 갖게 될 거예요.
+**HANNA:** Dann lasse ich zuerst ein Gutachten erstellen, und diese Seite bekommt eine eigene Mappe, getrennt von allem anderen. Ich halte nur fest, was sie zeigt: dass er an dem Verfahren mitgewirkt hat, nicht mehr und nicht weniger.
+> 그럼 먼저 감정서를 만들게 하겠습니다. 이 페이지는 다른 것과 분리된 자체 폴더에 넣고요. 이 페이지가 보여 주는 것만 기록하겠습니다. 그가 그 절차에 관여했다는 것, 그 이상도 이하도 아니고요.
 
 **WRONSKA:** Dann haben Sie das Wichtigste verstanden. Wir sprechen in den Archiven von Beteiligung, nicht von Schuld im strafrechtlichen Sinn, aber auch nicht von bloßer Zeugenschaft. Die Person, die die Haken setzte, hat Teil an dem Verfahren.
 > 그렇다면 가장 중요한 걸 이해하셨습니다. 기록원에서는 형사상 유죄가 아니라 가담을 이야기하지만, 단순한 목격이라고도 하지 않아요. 체크 표시를 한 사람은 그 절차의 일부였습니다.

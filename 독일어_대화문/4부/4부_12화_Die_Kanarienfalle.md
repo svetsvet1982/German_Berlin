@@ -133,7 +133,7 @@
 > 이전 기록으로 법률 사무소를 짜 맞췄어. 편지지, 상업등기부 초본, 자동응답기가 있는 전화번호. 전부 우리가 통제하는 페이퍼 컴퍼니로 연결돼.
 
 **HANNA:** Und der Anrufbeantworter, wer spricht darauf?
-> 그리고 자동 응답기에는 누가 말하는 거야?
+> 그리고 자동응답기에는 누가 말하는 거야?
 
 **YUSUF:** Eine Computerstimme, die nur die Öffnungszeiten ansagt. Wer dort anruft, hört nichts, was man später gegen jemanden verwenden könnte.
 > 컴퓨터 음성이 영업시간만 안내해. 거기에 전화하는 사람은 나중에 누구에게 불리하게 쓰일 만한 말을 전혀 듣지 않아.
@@ -291,11 +291,11 @@
 **PAUL:** Gib her. Aber unter dem Vorbehalt, dass du es nachher nicht in die Spesenabrechnung schreibst.
 > 이리 줘. 하지만 나중에 경비 정산서에 쓰지 않는다는 조건으로.
 
-**YUSUF:** Abgemacht, ich schreibe es unter Verpflegung der Observation, das klingt dienstlich genug.
-> 좋아, 감시 근무 식비 항목으로 적을게. 업무용으로는 충분히 그럴듯하게 들리잖아.
+**YUSUF:** Abgemacht, das Brötchen taucht in keiner Abrechnung auf. Offiziell hat es nie existiert.
+> 좋아, 그 롤빵은 어떤 정산서에도 안 나올 거야. 공식적으로는 존재한 적이 없어.
 
-**PAUL:** Das klingt schon wieder zu ehrlich für eine Spesenabrechnung. Aber gut, ich schaue weg.
-> 그건 또 경비 정산서로는 너무 솔직하게 들리는데. 뭐, 못 본 척할게.
+**PAUL:** Dann ist es das einzige Beweismittel, das ich heute ohne Protokoll vernichte.
+> 그럼 오늘 내가 조서 없이 없애는 유일한 증거물이겠네.
 
 **HANNA:** Psst, ich glaube, da kommt etwas. Auf der Zufahrt sind Scheinwerfer, und sie fahren langsam.
 > 쉿, 뭔가 오는 것 같아. 진입로에 전조등이 보이는데 천천히 오고 있어.
@@ -418,7 +418,7 @@
 > 그럼 그 시간에 녹화물 분석을 해. 특히 시간표에서는 지금 깔끔하게 기록해 두는 1분 1분이 중요해.
 
 **HANNA:** Das mache ich morgen als Erstes mit Yusuf. Ich schreibe mir auf, welche Aufnahme zu welcher Uhrzeit gehört, damit später nichts durcheinandergerät.
-> 내일 제일 먼저 유수프와 할게. 어떤 녹화가 몇 시 것인지 적어 둬서 나중에 뒤섞이지 않게 하려고.
+> 내일 제일 먼저 유수프와 할게요. 어떤 녹화가 몇 시 것인지 적어 둬서 나중에 뒤섞이지 않게 하려고요.
 
 **KONRAD:** Dann hast du genug Zeit, ordentlich zu schlafen. Und noch etwas, Hanna: Sei gnädig mit dir. Du hast heute einen sauberen Versuchsaufbau gemacht, und die meisten hätten nach dem ersten Misserfolg aufgegeben.
 > 그러면 제대로 잘 시간이 충분하겠구나. 그리고 하나 더, 한나. 너 자신에게 너그러워져라. 오늘 깔끔한 실험을 설계했고, 대부분은 첫 실패 후 포기했을 거다.

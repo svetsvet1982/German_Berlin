@@ -59,7 +59,7 @@
 > 서류를 가져오는 배달원과, 읽지도 않고 서명하는 사람이라. 아무도 몰랐다고 주장할 수 있는 전형적인 구조네.
 
 **HANNA:** Murat Kaya wirkte auf mich nicht wie ein Täter, eher wie jemand, der Angst hat, etwas falsch zu verstehen. Ich glaube, er wollte reden, aber er traute sich nicht.
-> 무랏 카야는 가해자라기보다 뭔가를 잘못 이해할까 봐 두려워하는 사람처럼 보였어. 말하고 싶었지만 용기를 내지 못한 것 같아.
+> 무라트 카야는 가해자라기보다 뭔가를 잘못 이해할까 봐 두려워하는 사람처럼 보였어. 말하고 싶었지만 용기를 내지 못한 것 같아.
 
 **YUSUF:** Dann gib ihm Zeit. Ein verängstigter Zeuge, den man drängt, widerruft am Ende alles, und dann haben wir gar nichts.
 > 그럼 그에게 시간을 줘. 재촉당한 겁먹은 증인은 결국 전부 철회하고, 그러면 우리에겐 아무것도 남지 않아.
@@ -176,10 +176,10 @@
 > 솔직히 말하면 완전히는 아니에요. 형은 차가 두 대 있는데 면허가 형이 가진 전부예요. 제가 협조하지 않으면 문제가 생길까 봐 겁나요.
 
 **HANNA:** Hast du deinem Bruder schon von den Anrufen erzählt?
-> 형제분께는 이 전화들에 대해 이미 말했어?
+> 형에게는 이 전화들에 대해 벌써 말했어요?
 
 **CEM:** Noch nicht. Ich wollte ihn nicht beunruhigen, bevor ich weiß, was die Leute wirklich von uns wollen.
-> 아직. 그 사람들이 우리에게 진짜로 뭘 원하는지 알기 전에 형을 불안하게 하고 싶지 않았어.
+> 아직요. 그 사람들이 우리에게 진짜로 뭘 원하는지 알기 전에 형을 불안하게 하고 싶지 않았어요.
 
 **HANNA:** Ich zwinge dich zu nichts, und ich möchte nicht, dass du wegen mir in Schwierigkeiten gerätst. Wenn du aussteigen willst, bezahle ich dir die Woche voll, und niemand erfährt, dass du mir geholfen hast.
 > 나는 당신에게 아무것도 강요하지 않아요, 나 때문에 곤란해지는 것도 원치 않고요. 그만두고 싶으면 이번 주 보수를 전부 주겠고, 누구도 당신이 나를 도왔다는 걸 모를 거예요.
@@ -278,8 +278,8 @@
 **ELIF:** Vier Personen, und die Protokolle prüft nur die interne Revision, also ich. Das ist der einzige Vorteil, wenn man die Prüferin ist: Man liest die Spuren, bevor andere es tun.
 > 네 명이고, 접근 로그는 내부 감사만 확인하는데 그게 바로 나야. 감사관이라서 얻는 유일한 이점이지, 다른 사람들이 보기 전에 흔적을 내가 먼저 읽을 수 있다는 거.
 
-**HANNA:** Das ist beruhigend. Dann ist das Risiko kleiner, aber es bleibt trotzdem eines. Das ist mehr, als ich erwartet habe. Gerichte lieben so etwas, vor allem Richter in München, die jede Seite einzeln prüfen werden. Wir sollten eine Kopie bei dir lassen und eine mitnehmen.
-> 기대한 것 이상이야. 법원은 그런 걸 좋아해, 특히 페이지를 하나씩 따져 볼 뮌헨의 판사들은. 사본 하나는 네게 두고 하나는 내가 가져가자.
+**HANNA:** Das ist beruhigend. Dann ist das Risiko kleiner, aber es bleibt trotzdem eines. Eine so saubere Beweiskette ist mehr, als ich erwartet habe. Gerichte lieben so etwas, vor allem Richter in München, die jede Seite einzeln prüfen werden. Wir sollten eine Kopie bei dir lassen und eine mitnehmen.
+> 마음이 놓이네. 그럼 위험은 더 작지만, 그래도 위험은 남아 있어. 이렇게 깨끗한 증거 연쇄는 기대한 것 이상이야. 법원은 그런 걸 좋아해, 특히 페이지를 하나씩 따져 볼 뮌헨의 판사들은. 사본 하나는 네게 두고 하나는 내가 가져가자.
 
 **ELIF:** Meine Kopie bleibt in einem Schließfach am Bahnhof, nicht zu Hause und nicht im Büro. Den Schlüssel trage ich um den Hals.
 > 내 사본은 집이나 사무실이 아니라 역의 보관함에 둘게. 열쇠는 목에 걸고 다녀.
@@ -288,7 +288,7 @@
 > 너 말고 그 사물함이 어디 있는지 아는 사람이 있어?
 
 **ELIF:** Niemand, und so soll es bleiben. Ich habe es keinem erzählt, nicht einmal Murat, denn was er nicht weiß, kann man ihm nicht abpressen.
-> 아무도 몰라, 그리고 그대로 둘 거야. 아무에게도 말하지 않았어, 무랏에게도. 그가 모르는 건 그에게서 강요해 얻어낼 수 없으니까.
+> 아무도 몰라, 그리고 그대로 둘 거야. 아무에게도 말하지 않았어, 무라트에게도. 그가 모르는 건 그에게서 강요해 얻어낼 수 없으니까.
 
 **HANNA:** Klug gemacht. Und noch etwas, ich habe die Gerätesicherheit verschärft, und auch du solltest nicht mehr normal telefonieren. Wir müssen heute noch einen anderen Weg für unsere Nachrichten einrichten.
 > 현명하네. 그리고 하나 더, 나는 기기 보안을 강화했고 너도 이제는 평소처럼 전화하면 안 돼. 오늘 안에 우리 메시지를 위한 다른 경로를 만들어야 해.
@@ -390,10 +390,10 @@
 > 오늘 관청에서 일하는 어떤 여자와 이야기했느냐고 물었어요. 저는 당신을 시내로 모시기만 할 뿐 만남에 대해서는 모른다고 말했어요.
 
 **HANNA:** Hatte er einen besonderen Akzent, oder klang er wie jemand von hier?
-> 특별한 억양이 있었어, 아니면 이 지역 사람처럼 들렸어?
+> 특별한 억양이 있었나요, 아니면 이 지역 사람처럼 들렸나요?
 
 **CEM:** Wie jemand aus Ankara, aber er sprach sehr ruhig und gleichmäßig, wie einer, der solche Gespräche schon oft geführt hat. Das hat mir fast mehr Angst gemacht als die Drohung.
-> 앙카라 사람처럼 들렸는데, 아주 차분하고 일정하게 말했어. 이런 통화를 이미 여러 번 해 본 사람처럼. 그게 협박보다 오히려 더 무서웠어.
+> 앙카라 사람처럼 들렸는데, 아주 차분하고 일정하게 말했어요. 이런 통화를 이미 여러 번 해 본 사람처럼요. 그게 협박보다 오히려 더 무서웠어요.
 
 **HANNA:** Danke, das war genau die richtige Antwort. Ich glaube, wir müssen sehr vorsichtig sein, deshalb bitte ich dich um etwas, was ich nicht gern verlange.
 > 고마워요, 정확히 맞는 대답이었어요. 우리가 아주 조심해야 한다고 생각해서, 하기 싫은 부탁을 하나 해야겠어요.

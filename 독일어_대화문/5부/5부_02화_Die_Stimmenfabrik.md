@@ -240,7 +240,7 @@
 > 공식적으로는 루츠 브란들이라는 사람이고 천구백칠십 년생이에요. 슈타지 해체 때 자기 경력을 쌓기엔 너무 어렸죠. 뒤에 나이 든 사람들이 있는 허수아비 같아요.
 
 **HANNA:** Hat er sich irgendwo öffentlich geäußert, in Interviews oder auf Branchenseiten?
-> 그가 어디선가 공개적으로 발언한 적은 있어, 인터뷰나 업계 사이트에서?
+> 그가 어딘가에서 공개적으로 발언한 적은 있어? 인터뷰나 업계 사이트 같은 데서.
 
 **YUSUF:** Kaum. Ein Foto bei einem Wirtschaftsempfang, ein Satz in einer Pressemitteilung, mehr nicht. Wer so wenig von sich zeigt, will nicht gefunden werden.
 > 거의 없어. 경제 행사에서 찍힌 사진 한 장, 보도자료에 나온 문장 하나가 전부야. 그렇게 자신을 드러내지 않는 사람은 찾아지길 원하지 않는 거지.

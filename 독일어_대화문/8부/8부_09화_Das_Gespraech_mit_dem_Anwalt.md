@@ -161,7 +161,7 @@
 > 여권이 없으면 리투아니아를 떠날 수 없고, 그러면 제 체류는 사실상 판사가 정하게 되겠네요. 대안이 있나요, 예를 들어 보증금 같은 거요?
 
 **PETRAUSKAITĖ:** Eine Kaution ist möglich, allerdings meist nur bei Vermögensdelikten. Bei Ihnen wäre eher eine Meldeauflage denkbar, die ich vorsorglich beantragen würde. Dafür brauchen wir einen festen Wohnsitz, und auch das spricht für das Hotel.
-> 보석금은 가능하지만 보통 재산 범죄에만 해당해요. 당신에게는 출석 의무 모델이 더 가능성 있고, 그걸 사전에 신청하겠어요. 그러려면 고정 거주지가 필요한데, 호텔이라는 점도 그 요건에 유리해요.
+> 보석금은 가능하지만 보통 재산 범죄에만 해당해요. 당신에게는 출석 신고 조건이 더 가능성 있고, 그걸 사전에 신청하겠어요. 그러려면 고정 거주지가 필요한데, 호텔이라는 점도 그 요건에 유리해요.
 
 **HANNA:** Eine Meldeauflage wäre lästig, aber damit könnte ich leben. Wichtig ist nur, dass ich meinen Pass behalte.
 > 출석 신고 조건은 번거롭겠지만 감수할 수 있어요. 중요한 건 여권을 지키는 것뿐이에요.
@@ -393,7 +393,7 @@
 **JONAITIS:** Nein, gar nichts. Sie haben nur gesagt, sie kämen vielleicht wieder, und haben sich sehr höflich verabschiedet.
 > 아니요, 아무것도 없었어요. 어쩌면 다시 오겠다고만 하고 아주 공손하게 인사하고 갔어요.
 
-**HANNA:** Danke, das hilft mir sehr. Könnten Sie mir bitte schriftlich bestätigen, dass ich heute auszahle und die Wohnung ordnungsgemäß übergeben habe? Ich lasse die Schlüssel und die Fernbedienung hier.
+**HANNA:** Danke, das hilft mir sehr. Könnten Sie mir bitte schriftlich bestätigen, dass ich heute ausziehe und die Wohnung ordnungsgemäß übergeben habe? Ich lasse die Schlüssel und die Fernbedienung hier.
 > 감사합니다, 큰 도움이 돼요. 제가 오늘 퇴실하고 집을 정상적으로 인계했다는 걸 서면으로 확인해 주실 수 있나요? 열쇠와 리모컨은 여기 두고 갈게요.
 
 **JONAITIS:** Natürlich, ich schreibe es gleich auf. Und die Kaution gebe ich Ihnen bar zurück, wenn ich die Wohnung kontrolliert habe. Wollen Sie mitkommen, damit Sie sehen, dass alles in Ordnung ist?
@@ -475,8 +475,8 @@
 **HANNA:** Dann hole ich den Umschlag selbst am Empfang ab und öffne ihn erst im Zimmer. Woran erkenne ich, dass er wirklich von Ihnen stammt?
 > 그럼 제가 프런트에서 직접 봉투를 받아 객실에서 열게요. 정말 변호사님이 보낸 거라는 건 어떻게 알아보죠?
 
-**PETRAUSKAITĖ:** Mein Name steht als Absender darauf, und die Dame am Empfang kennt mich. Mehr Zeichen braucht es nicht.
-> 발신인으로 제 이름이 적혀 있고, 프런트 직원이 저를 알아요. 그 이상의 표시는 필요 없어요.
+**PETRAUSKAITĖ:** Meine Handschrift kennen Sie inzwischen, und ich klebe die Lasche mit dem Stempel der Kanzlei zu. Mehr Zeichen braucht es nicht.
+> 제 필체는 이제 아시잖아요, 그리고 봉투 덮개는 사무소 직인으로 봉할게요. 그 이상의 표시는 필요 없어요.
 
 **HANNA:** Das ist altmodisch und deshalb sicher. Noch eine Frage: Was passiert, wenn mir ein Beamter mein Telefon abnimmt und mich auffordert, meine Nachricht zu schreiben?
 > 구식이라서 안전하네요. 하나 더요. 경찰이 제 휴대폰을 가져가서 문자를 쓰라고 시키면 어떻게 되나요?

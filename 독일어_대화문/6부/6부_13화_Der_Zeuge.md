@@ -98,7 +98,7 @@
 > 나도 그렇게 봐. 베를린에서 정식 사법 공조 요청을 제안할 거야. 그래야 너희 서류가 공식 경로로 우리에게 오고, 뮌헨에서도 증거로 쓸 수 있으니까.
 
 **ELIF:** Gut. Das wird Monate dauern, aber ich wäre froh, wenn es sauber läuft. Und noch etwas: Ich habe im Gespräch mit Emil Wolter gemerkt, dass er Angst hat. Nicht vor dir, glaube ich, sondern vor jemandem, den er nicht nennt.
-> 좋아. 몇 달은 걸리겠지만 깔끔하게 진행되면 기쁘겠어. 그리고 하나 더. Emil Wolter와 이야기하면서 그가 겁을 먹고 있다는 걸 느꼈어. 네게가 아니라, 이름을 대지 않는 누군가에게 말이야.
+> 좋아. 몇 달은 걸리겠지만 깔끔하게 진행되면 기쁘겠어. 그리고 하나 더. Emil Wolter와 이야기하면서 그가 겁을 먹고 있다는 걸 느꼈어. 너에게 그런 건 아니고, 이름을 대지 않는 누군가에게 말이야.
 
 **HANNA:** Das ist mir auch aufgefallen. Er hat dreimal zur Tür geschaut, während er sprach. Ich weiß nur noch nicht, ob die Angst echt ist oder zur Rolle gehört.
 > 나도 눈치챘어. 말하는 동안 문 쪽을 세 번이나 쳐다봤거든. 다만 그 두려움이 진짜인지 역할의 일부인지는 아직 모르겠어.
@@ -203,8 +203,8 @@
 **KONRAD:** Das ist solide. Dann bleibt als Schwachstelle sein Motiv, und das muss nicht klein sein. Aber du musst ihn nicht lieben, Hanna. Du musst ihn prüfen und schützen.
 > 탄탄하구나. 그러면 약점은 그의 동기인데, 그게 작을 필요는 없겠지. 하지만 Hanna, 너는 그를 좋아할 필요가 없어. 검증하고 보호하면 돼.
 
-**HANNA:** Das Motiv kann ich nur aus seinem Verhalten ableiten. Er hat nie eine Belohnung verlangt, und er hat seine Zahlen freiwillig preisgegeben.
-> 동기는 그의 행동으로만 추론할 수 있어요. 그는 한 번도 보상을 요구하지 않았고, 자기 숫자를 자발적으로 내놓았어요.
+**HANNA:** Das Motiv kann ich nur aus seinem Verhalten ableiten. Er hat seine Zahlen freiwillig preisgegeben und sich auf eine Aussage unter Protokoll eingelassen. Das spricht eher für Gewissen als für Kalkül, aber das ist meine Deutung.
+> 동기는 그의 행동으로만 추론할 수 있어요. 그는 자기 숫자를 자발적으로 내놓았고 조서가 작성되는 증언에도 응했어요. 계산보다는 양심 쪽으로 보이지만, 그건 제 해석일 뿐이에요.
 
 **KONRAD:** Das ist ein Indiz, kein Beweis. Schreib es so auf und markiere, was du gesehen hast und was du nur vermutest.
 > 그건 정황일 뿐 증거는 아니야. 그렇게 적고, 직접 본 것과 추측일 뿐인 것을 표시해 둬.
@@ -332,8 +332,8 @@
 **HANNA:** Wie lange dauert so ein Rechtshilfeverfahren mit der Türkei normalerweise?
 > 터키와의 사법 공조 절차는 보통 얼마나 걸려?
 
-**JUDITH:** Das hängt vom Gericht ab, rechne mit Monaten. Deshalb ist die Aussage am Donnerstag so wichtig, sie überbrückt die Zeit, bis die Unterlagen offiziell da sind.
-> 법원에 따라 달라, 몇 달은 잡아야 해. 그래서 목요일 증언이 중요한 거야. 서류가 공식적으로 도착할 때까지의 시간을 메워 주니까.
+**JUDITH:** Das hängt von den türkischen Behörden ab, rechne mit Monaten. Deshalb ist die Aussage am Donnerstag so wichtig, sie überbrückt die Zeit, bis die Unterlagen offiziell da sind.
+> 터키 당국에 달려 있어, 몇 달은 잡아야 해. 그래서 목요일 증언이 중요한 거야. 서류가 공식적으로 도착할 때까지의 시간을 메워 주니까.
 
 **HANNA:** Und was ist mit den Fotos, die ich von dem Buch gemacht habe? Darf ich die überhaupt vorlegen?
 > 그럼 내가 장부를 찍은 사진은? 그걸 제출해도 되는 거야?
