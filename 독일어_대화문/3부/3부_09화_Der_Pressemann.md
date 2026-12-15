@@ -393,6 +393,21 @@
 **YUSUF:** Das kann ich noch nicht sagen, und das macht mir selbst Angst. Aber die Zeiten, zu denen die Verbindung aufgebaut wurde, passen nicht zu unseren Dienstzeiten, also eher nein.
 > 아직 말할 수 없고 나도 그게 무서워. 하지만 연결이 생성된 시간대는 우리 근무 시간과 맞지 않으니 아마 아닐 거야.
 
+**HANNA:** Dann behalten wir diese Frage im Hinterkopf, aber wir sagen sie niemandem im Haus, auch Konrad nicht, bevor wir mehr wissen. Es geht nicht um Misstrauen, sondern um Sorgfalt.
+> 그럼 이 질문은 마음에 두되 더 알기 전에는 사무실의 누구에게도, 콘라트에게도 말하지 말자. 불신이 아니라 신중함 때문이야.
+
+**YUSUF:** Einverstanden, und ich schreibe nichts davon in einen Bericht, solange es nicht belegt ist. Aber sag mal, wie hast du Tobias vorhin am Telefon dazu gebracht, dich zu duzen?
+> 동의해, 증명되기 전엔 보고서에 아무것도 쓰지 않을게. 그런데 아까 전화로 토비아스가 널 말 놓게 만든 건 어떻게 한 거야?
+
+**HANNA:** Gar nicht, er hat es von sich aus angeboten, und ich habe es angenommen, weil er sich ehrlich entschuldigt hat. Ehrlichkeit kommt in unserem Beruf selten vor.
+> 안 했어. 그가 먼저 제안했고 솔직하게 사과해서 받아들였어. 우리 직업에서 솔직함은 드물거든.
+
+**YUSUF:** Das stimmt, und deshalb sollten wir sie belohnen. Dein Tee ist übrigens fertig, und ich gieße ihn dir ein, bevor du wieder in Gedanken versinkst.
+> 맞아, 그러니 보상해 줘야지. 그건 그렇고 차 다 됐어, 네가 또 생각에 잠기기 전에 따라 줄게.
+
+**HANNA:** Danke. Und morgen früh möchte ich mit Tobias sprechen, ob wir zusammen eine Strafanzeige gegen Unbekannt vorbereiten, ohne dass unser Haus als Anzeigender auftritt.
+> 고마워. 그리고 내일 아침 토비아스와 우리 기관이 고발인으로 나서지 않는 선에서 성명불상자에 대한 형사 고발을 함께 준비할지 이야기하고 싶어.
+
 ## Szene 12 — Im Labor · 연구실, 저녁
 
 **YUSUF:** Ich habe Tobias' Laptop jetzt zwei Stunden unter der Lupe, und ich muss dir etwas zeigen. Komm näher, auf dem Bildschirm laufen die Systemprotokolle.

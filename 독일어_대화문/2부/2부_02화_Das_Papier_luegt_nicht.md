@@ -328,6 +328,21 @@
 **HANNA:** Ich habe einen Beutel. Hier, bitte, zehn Euro. Behalten Sie den Rest, ich wünsche Ihnen einen schönen Samstag.
 > 장바구니 있어요. 여기 10유로요. 나머지는 가지세요, 즐거운 토요일 보내세요.
 
+**GEMÜSEHÄNDLER:** Noch etwas für den Salat? Ich habe frischen Dill und Radieschen, gestern Abend geerntet. Die Radieschen sind heute besonders knackig.
+> 샐러드에 더 필요한 건 없으세요? 어제 저녁에 수확한 신선한 딜과 래디시가 있어요. 래디시가 오늘 특히 아삭해요.
+
+**HANNA:** Ja, bitte einen Bund Radieschen. Ich koche heute Abend nicht richtig, da genügt mir Brot, Käse und Salat. Haben Sie auch Zitronen?
+> 네, 래디시 한 단 주세요. 오늘 저녁은 제대로 요리하지 않아서 빵, 치즈, 샐러드면 충분해요. 레몬도 있나요?
+
+**GEMÜSEHÄNDLER:** Zitronen habe ich, aber nur aus Italien, aus Sizilien. Das Stück siebzig Cent. Wenn Sie zwei nehmen, mache ich Ihnen einen Euro vierzig daraus.
+> 레몬은 있는데 이탈리아산, 시칠리아에서 온 거예요. 개당 70센트이고, 두 개 사시면 1유로 40센트로 해 드릴게요.
+
+**HANNA:** Zwei Zitronen, danke. Dann ist das alles. Ach, Moment, sagen Sie, wo bekomme ich hier in der Nähe ein gutes Brot? Die Bäckerei an der Ecke hat samstags schon um elf Uhr zu.
+> 레몬 두 개 주세요. 그럼 다 됐어요. 아, 잠깐만요, 이 근처에서 좋은 빵은 어디서 살 수 있나요? 모퉁이 빵집은 토요일에 11시면 문을 닫더라고요.
+
+**GEMÜSEHÄNDLER:** Gehen Sie zum Stand ganz hinten, an der Mauer. Die haben ein Sauerteigbrot, das ist wirklich gut. Aber seien Sie schnell, gegen halb elf ist es meistens ausverkauft.
+> 맨 뒤 벽 쪽 가판대로 가세요. 사워도 빵이 정말 맛있어요. 하지만 서두르세요, 보통 10시 반쯤이면 다 팔려요.
+
 **YUSUF:** Hanna, ich brauche Käse. Ich habe meiner Mutter versprochen, ihr etwas Besonderes mitzubringen, wenn ich mal «in die gute Ecke von Berlin» komme. Moabit ist offenbar die gute Ecke.
 > 한나, 나 치즈가 필요해. 엄마한테 「베를린의 좋은 구역」에 가면 특별한 걸 사다 드리기로 약속했거든. 모아비트가 좋은 구역인가 봐.
 
@@ -397,6 +412,12 @@
 
 **HANNA:** Wenn ein Papier nicht lügt, wie Sie sagen, warum lügen dann die Menschen, die es beschrieben haben? Mir geht dieser Gedanke seit heute Mittag durch den Kopf.
 > 박사님 말씀대로 종이가 거짓말을 하지 않는다면, 그 위에 글을 쓴 사람들은 왜 거짓말을 할까요? 오늘 낮부터 이 생각이 머릿속을 떠나지 않아요.
+
+**LOTTE:** Eine Antwort kann ich Ihnen nicht geben, aber einen Rat. Wenn Sie wissen wollen, warum jemand lügt, fragen Sie nicht nach der Lüge. Fragen Sie danach, was ohne sie passiert wäre.
+> 답은 드릴 수 없지만 조언은 드릴 수 있어요. 누군가 왜 거짓말하는지 알고 싶다면 거짓말에 대해 묻지 마세요. 거짓말이 없었다면 무슨 일이 일어났을지를 물으세요.
+
+**HANNA:** Was wäre ohne diese Liste passiert? Vermutlich hätte jemand anderes die Wahrheit finden können, einfach durch Lesen.
+> 이 명단이 없었다면 무슨 일이 일어났을까요? 아마 다른 누군가가 그냥 읽어서 진실을 알아낼 수 있었겠죠.
 
 **LOTTE:** Weil Papier keine Angst hat. Menschen schon. Das Blatt hat sich nicht entschieden, falsch zu sein, es wurde falsch gemacht. Wer es gemacht hat, hatte etwas zu verlieren. Und genau dort, wo jemand etwas zu verlieren hat, hinterlässt er die meisten Spuren.
 > 종이는 두려움이 없으니까요. 사람은 있고요. 이 종이가 거짓이기로 스스로 결정한 건 아니에요, 거짓으로 만들어진 거죠. 만든 사람에게는 잃을 게 있었어요. 그리고 잃을 게 있는 곳에서 사람은 가장 많은 흔적을 남겨요.

@@ -174,6 +174,19 @@
 **KONRAD:** Wir halten das als Arbeitsergebnis fest, nicht als Wahrheit. Wenn ein neuer Beleg kommt, der Hypothese drei widerlegt, verwerfen wir sie, ohne zu klagen.
 > 이건 진실이 아니라 작업 결과로 기록한다. 가설 3을 반박하는 새 증거가 나오면 불평 없이 버린다.
 
+**PAUL:** Eine Bemerkung noch, weil wir schon dabei sind. Falk ist unser schwächster Punkt. Er hat das Treffen mit Hanna abgesagt, und ich weiß nicht, ob er ausweicht oder gewarnt wurde.
+> 하나 더 말하자면, 팔크가 우리의 가장 약한 고리야. 한나와의 만남을 취소했는데, 피하는 건지 경고를 받은 건지 모르겠어.
+
+**HANNA:** Beides wäre in Hypothese drei erklärbar. Er ist ein Auftragnehmer der Kordon, aber er hat Verbindungen zum Verein, und der Verein hat ein eigenes Interesse an den Kameraden.
+> 둘 다 가설 3으로 설명이 돼요. 그는 코르도네의 수주자지만 협회와도 연결되어 있고, 협회는 동지들에게 자체적인 이해관계가 있어요.
+
+**YUSUF:** Dann sollte ich ihn auf die Liste setzen, die wir beobachten, ohne ihn zu berühren. Ich nenne sie die Wartebank.
+> 그럼 건드리지 않고 지켜보는 목록에 올려야겠네요. 저는 그 목록을 대기석이라고 불러요.
+
+**KONRAD:** Gut, die Wartebank. Dann sind wir uns einig, und ich danke euch für die Disziplin. So eine Sitzung bekommt man selten ohne Eitelkeit hin.
+> 좋아, 대기석. 그럼 의견이 일치했고, 규율을 지켜 줘서 고맙다. 허영 없이 이런 회의를 하기는 드문 일이야.
+
+
 ## Szene 4 — Besprechungsraum · 같은 방, 오후 1시
 
 **JUDITH:** Entschuldigt die Verspätung. Ich habe mit der Geschäftsstelle gesprochen. Das Urteil wird heute noch zugestellt, und die Berufungsfrist von einem Monat beginnt erst mit der Zustellung.
@@ -279,6 +292,19 @@
 **HANNA:** Natürlich. Setzen Sie sich einen Augenblick auf die Bank, und ich bringe Ihnen den Tee. Mit Zitrone, wenn ich mich richtig erinnere?
 > 물론이죠. 잠시 벤치에 앉아 계시면 차를 가져다드릴게요. 레몬 넣은 걸로, 제가 기억하는 게 맞죠?
 
+**MIRIAM:** Ja, mit Zitrone und ohne Zucker. Sie haben ein gutes Gedächtnis, Frau Becker, besser als manche Archive, die ich kennengelernt habe.
+> 네, 레몬 넣고 설탕은 빼고요. 기억력이 좋으시네요, 베커 씨, 제가 만나 본 몇몇 기록 보관소보다 낫군요.
+
+**HANNA:** Das ist mein Beruf, Frau Beermann, und ein bisschen auch Gewohnheit. Ich bin gleich zurück.
+> 그게 제 직업이고 조금은 습관이기도 해요, 베어만 부인. 금방 돌아올게요.
+
+**LINDNER:** Frau Beermann, wenn Sie einverstanden sind, setze ich die Übergabe für Donnerstag an. Der Restaurator der Galerie möchte den Rahmen noch einmal prüfen, bevor das Bild umzieht.
+> 베어만 부인, 동의하신다면 인도를 목요일로 잡겠습니다. 갤러리 복원사가 그림이 옮겨 가기 전에 액자를 한 번 더 점검하고 싶어 합니다.
+
+**MIRIAM:** Donnerstag ist gut. Dann habe ich noch zwei Tage, um die Geschichte für das Schild aufzuschreiben, und ich werde versuchen, kein Wort zu viel zu verwenden.
+> 목요일이 좋아요. 그럼 설명판에 쓸 이야기를 적을 시간이 이틀 있으니, 한 마디도 넘치지 않게 써 보겠어요.
+
+
 ## Szene 7 — Restaurant · 미테의 식당, 저녁 7시
 
 **KELLNER:** Guten Abend, willkommen bei uns. Haben Sie reserviert, oder soll ich Ihnen einen Tisch am Fenster geben?
@@ -329,6 +355,19 @@
 **HANNA:** Auf ihn, ja. Ich hoffe wirklich, dass er lebt, auch wenn er Dinge getan hat, die ich nicht gutheißen kann.
 > 그를 위해서도요. 내가 용납할 수 없는 일을 했더라도 정말 살아 있기를 바라.
 
+**KELLNER:** Die Kürbissuppe für die Dame, das Schnitzel kommt gleich. Soll ich Ihnen noch Pfeffer bringen?
+> 숙녀분께 단호박 수프 나왔습니다, 슈니첼은 곧 나옵니다. 후추도 가져다드릴까요?
+
+**HANNA:** Nein danke, es duftet wunderbar so. Haben Sie vielleicht noch Kürbiskernöl dazu?
+> 아니요, 이대로도 향이 아주 좋아요. 호박씨유가 있으면 조금 주시겠어요?
+
+**KELLNER:** Aber sicher, ein Tropfen steiermärkisches Kürbiskernöl, wie es sich gehört.
+> 물론이죠, 슈타이어마르크산 호박씨유 한 방울, 제대로 곁들여 드리겠습니다.
+
+**YUSUF:** Und wenn wir fertig sind, übernehme ich die Rechnung für mein Schnitzel. Du, Hanna, zahlst deinen Zander, und die Kaffeekasse regeln wir morgen im Büro.
+> 다 먹으면 내 슈니첼 값은 내가 낼게. 한나, 넌 잔더 값을 내고, 커피 상자는 내일 사무실에서 정산하자.
+
+
 ## Szene 8 — U-Bahn · 지하철, 밤 9시 30분
 
 **YUSUF:** Das war ein gutes Essen, auch wenn ich das Dessert nicht bekommen habe. Du hast es dir mit deinem Zander verdient, aber ich behalte die Wette im Kopf.
@@ -355,11 +394,21 @@
 **YUSUF:** Ich spare meine Ernsthaftigkeit für besondere Gelegenheiten. Ach ja, ich muss noch etwas nachsehen. Ich habe vorhin im Büro eine Auffälligkeit in den Zahlungen bemerkt, wollte dich aber beim Essen nicht stören.
 > 진지함은 특별한 날을 위해 아껴 두거든. 아, 그리고 확인할 게 있어. 아까 사무실에서 송금에 이상한 점을 봤는데 식사 중이라 방해하고 싶지 않았어.
 
+
+
+
 **HANNA:** Dann schick es mir noch heute, ich schaue es mir zu Hause an. Und Yusuf, danke für heute.
 > 그럼 오늘 안에 보내 줘, 집에서 볼게. 그리고 유수프, 오늘 고마웠어.
 
 **YUSUF:** Gern geschehen. Bis morgen, Frau Analystin. Und pass auf dich auf, wirklich.
 > 천만에. 내일 보자, 분석가님. 몸조심해, 진심으로.
+
+**HANNA:** Mache ich. Und grüß deine Schwester von mir, falls sie noch wach ist, wenn du ankommst.
+> 그럴게. 그리고 도착했을 때 네 여동생이 깨어 있으면 안부 전해 줘.
+
+**YUSUF:** Sie ist Nachteule, sie wird noch auf mich warten, um mich auszufragen. Ich sage ihr, die Welt sei heute ein wenig gerechter geworden.
+> 올빼미라서 나를 캐묻느라 아직 기다리고 있을 거야. 오늘은 세상이 조금 더 공정해졌다고 말해 줘야겠다.
+
 
 ## Szene 9 — Hannas Wohnung / BND-Leitung · 한나의 집과 연결된 BND 보안 회선, 밤 11시
 
@@ -392,6 +441,16 @@
 
 **HANNA:** Gut, dass du es bei einer Beobachtung lässt. Wir fangen mit Tatsachen an, nicht mit Verdacht. Sag Konrad morgen früh Bescheid, und ich bereite einen Vermerk für Judith vor.
 > 관찰에서 멈춘 건 잘했어. 의심이 아니라 사실에서 시작하자. 내일 아침 콘라트에게 알리고, 나는 유디트에게 보낼 메모를 준비할게.
+
+**YUSUF:** Und was ist mit Paul? Er wird sagen, dass die Spur in sein Revier fällt, weil es um Verfassungsschutz und Parteienfinanzierung geht.
+> 파울은? 헌법보호와 정당 자금 문제니 자기 영역이라고 말할 거야.
+
+**HANNA:** Dann soll er mitarbeiten, aber nicht allein. Wir tauschen die Unterlagen offen aus, und Judith prüft, was verwertbar ist. Die Konkurrenz soll nur zwischen uns bleiben, nicht zwischen den Behörden.
+> 그럼 같이 일하되 혼자서는 안 돼. 서류는 투명하게 교환하고 쓸 수 있는 건 유디트가 검토하는 거야. 경쟁은 우리 사이에서만 하고, 기관끼리 하면 안 되지.
+
+**YUSUF:** Ein weiser Satz. Ich notiere ihn mir für die Kaffeekasse unter «Zitate des Tages».
+> 현명한 말이야. 커피 상자 장부의 «오늘의 명언» 칸에 적어 둘게.
+
 
 **YUSUF:** Und was schreiben wir in die Überschrift? Das Urteil, die Rückgabe, oder das hier?
 > 제목에는 뭐라고 쓸까? 판결, 반환, 아니면 이거?

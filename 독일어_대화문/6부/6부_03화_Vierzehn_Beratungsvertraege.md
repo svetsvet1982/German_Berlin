@@ -4,7 +4,7 @@
 - 무대: 뮌헨 슈바빙 카페·Rehm 사무실·상업등기소·제과점·슈퍼마켓·호텔 객실
 - 난이도: A2–C1 (일상 25 / 업무 40 / 전문 35)
 - 첩보 기술: OSINT — 상업등기·외국 회사등기 열람, 선하증권·선박 위치(AIS) 추적, 계약서 쪽번호 대사
-- 일상 대화 장면: Szene 1 (카페 주문), Szene 3 (제과점), Szene 7 (슈퍼마켓)
+- 일상 대화 장면: Szene 1 (카페 주문), Szene 3 (제과점), Szene 8 (슈퍼마켓)
 - 이전 화 요약: 한나는 가명 "Johanna Lehner"로 박람회에 들어가 Kessler에게서 중개인 Rehm의 이름을 얻고, 호텔 바에서 Rehm과 만나 "계약은 두꺼울수록 안전하다"는 말을 들었다. 기자 Nadine Voss가 Kessler의 전화에서 "Anlage sieben"이라는 말을 들었다. Rehm이 다음 날 아침 카페 아인슈파너로 한나를 불렀다.
 - 다음 화 후크: Yusuf가 키프로스 껍데기 회사 이사 서명에서 낯익은 필체를 알아본다.
 
@@ -263,7 +263,45 @@
 **YUSUF:** Deshalb schreibe ich es als Arbeitshypothese mit Quellenangabe. Jeder Schritt ist offen nachvollziehbar, nur die Schlussfolgerung ist meine.
 > 그래서 출처를 붙인 작업 가설로 쓰고 있어. 모든 단계는 공개적으로 추적 가능하고, 결론만 내 거야.
 
-## Szene 6 — Das Redaktionscafé · 뮌헨 경제지 근처 카페, 수요일 저녁
+## Szene 6 — Flugdaten · 호텔 객실, 수요일 오후 늦게
+
+**HANNA:** Du hast gesagt, du hättest noch etwas, das nicht im Handelsregister steht. Was ist es?
+> 등기부에 없는 게 더 있다고 했잖아. 그게 뭐야?
+
+**YUSUF:** Flugdaten. Rehm fliegt häufiger, als ein Mann seines Alters sollte, und er benutzt dafür meistens Linienflüge. Ich habe die Buchungen nicht, aber die öffentlichen Flugverfolgungsdienste zeigen, wann Privatmaschinen starten und landen.
+> 항공 데이터야. 렘은 그 나이 남자치고는 너무 자주 비행하는데, 대부분 정기편을 써. 예약은 못 보지만 공개 항공 추적 서비스는 전용기가 언제 뜨고 내리는지 보여 줘.
+
+**HANNA:** Und er hat eine Privatmaschine?
+> 그럼 그가 전용기를 갖고 있어?
+
+**YUSUF:** Nein, aber eine Maschine, die auf eine Charterfirma in München zugelassen ist, ist in den letzten drei Jahren neunmal von Oberpfaffenhofen nach Larnaka geflogen. Die Zeitpunkte decken sich mit den Abschlussterminen von sieben der vierzehn Verträge.
+> 아니, 하지만 뮌헨의 전세기 회사에 등록된 항공기가 최근 3년간 오버프파펜호펜에서 라르나카로 아홉 번 날았어. 시점이 열네 건 중 일곱 건의 체결일과 겹쳐.
+
+**HANNA:** Das ist kein Zufall mehr, das ist ein Terminplan. Weißt du, wer an Bord war?
+> 더는 우연이 아니라 일정표야. 누가 탔는지 알아?
+
+**YUSUF:** Das nicht, die Passagierlisten sind nicht öffentlich. Aber ich kann sagen, dass die Flüge an Tagen stattfanden, an denen Rehm laut seiner öffentlichen Terminliste «in Besprechungen in München» war. Ein hübscher Widerspruch.
+> 그건 몰라, 탑승자 명단은 비공개야. 하지만 비행이 있던 날은 렘의 공개 일정에 따르면 「뮌헨에서 회의 중」이던 날이라고는 말할 수 있어. 근사한 모순이지.
+
+**HANNA:** Hast du das dokumentiert, mit Quelle und Abrufdatum?
+> 출처와 조회 날짜를 붙여서 기록했어?
+
+**YUSUF:** Natürlich, jeder Screenshot mit Zeitstempel und Hash-Wert. Wenn Judith es verwenden will, kann sie jede Zeile nachprüfen. Ich habe nur offene Quellen benutzt.
+> 물론이지, 모든 스크린샷에 타임스탬프와 해시값이 있어. 유디트가 쓰고 싶으면 한 줄 한 줄 검증할 수 있어. 공개 출처만 사용했어.
+
+**HANNA:** Dann schreib die Ergebnisse so auf, dass sie auch ein Staatsanwalt versteht. Keine Abkürzungen, keine Jargon-Sätze, nur Daten und Quellen.
+> 그럼 검사도 이해하도록 결과를 써. 약어도 전문 용어 문장도 없이 데이터와 출처만.
+
+**YUSUF:** Wie immer, Frau Oberlehrerin. Ich schicke dir morgen früh die erste Fassung auf den sicheren Kanal.
+> 늘 그렇듯, 선생님. 내일 아침에 첫 버전을 보안 채널로 보낼게.
+
+**HANNA:** Und den Teil über Zypern lässt du bitte leer, bis wir wissen, wer hinter Aphrodite steht.
+> 그리고 키프로스 부분은 아프로디테 뒤에 누가 있는지 알기 전까지는 비워 둬.
+
+**YUSUF:** Verstanden. Ich schreibe «ungeklärt» in rote Schrift, damit niemand sich einbildet, wir wüssten mehr.
+> 알겠어. 우리가 더 안다고 착각하지 않게 「미확인」이라고 빨간 글씨로 쓸게.
+
+## Szene 7 — Das Redaktionscafé · 뮌헨 경제지 근처 카페, 수요일 저녁
 
 **NADINE:** Johanna, schön, dass du gekommen bist. Ich habe mich gerade über einen Praktikanten geärgert, deshalb bin ich in der Stimmung, über andere Leute herzuziehen. Du hast Glück.
 > 요한나, 와 줘서 고마워. 방금 인턴 때문에 짜증이 나서 남 험담할 기분이야. 운이 좋네.
@@ -301,7 +339,7 @@
 **HANNA:** Wenn ich Neues habe, rufe ich an, wie versprochen, auch wenn ich ungern telefoniere.
 > 새로운 게 생기면 약속대로 전화할게, 통화는 싫어하지만.
 
-## Szene 7 — Der Supermarkt · 뮌헨 슈바빙 슈퍼마켓, 수요일 밤
+## Szene 8 — Der Supermarkt · 뮌헨 슈바빙 슈퍼마켓, 수요일 밤
 
 **KASSIERER:** Guten Abend, haben Sie eine Kundenkarte? Dann bekommen Sie Punkte, und mit hundert Punkten gibt es einen Euro Rabatt.
 > 안녕하세요, 멤버십 카드 있으세요? 있으면 포인트가 쌓이고 100포인트마다 1유로 할인이에요.
@@ -324,7 +362,48 @@
 **KASSIERER:** Schönen Abend noch, und passen Sie auf der Straße auf, es hat angefangen zu regnen.
 > 좋은 저녁 보내세요, 그리고 길 조심하세요, 비가 오기 시작했어요.
 
-## Szene 8 — Der fehlende Anhang · 호텔 객실, 수요일 밤
+## Szene 9 — Ein Anruf am späten Abend · 호텔 객실, 수요일 밤 10시
+
+**REHM:** Johanna, ich hoffe, ich störe nicht. Du bist doch eine, die auch abends noch arbeitet, oder?
+> 요한나, 방해하지 않았길 바라. 당신은 저녁에도 일하는 사람이잖아?
+
+**HANNA:** Guten Abend, Herr Rehm. Ich lese gerade, also keine Störung. Woher haben Sie meine Nummer?
+> 안녕하세요, 렘 씨. 책을 읽고 있어서 방해는 아니에요. 제 번호는 어떻게 아셨어요?
+
+**REHM:** Von deiner Visitenkarte, Kind. Du hast mir die vorgestern in der Bar gegeben, schon vergessen? Ich habe heute Nachmittag mit Gruber gesprochen. Sie sagt, ihr habt einen Kaffee getrunken.
+> 당신 명함에서지, 아가씨. 그저께 바에서 줬잖아, 벌써 잊었어? 오늘 오후에 그루버와 이야기했어. 둘이 커피를 마셨다더군.
+
+**HANNA:** Ja, ich bin ihr zufällig in der Bäckerei begegnet. Sie ist sehr sympathisch, und sie hat von Ihrer Großzügigkeit gesprochen.
+> 네, 제과점에서 우연히 만났어요. 아주 호감 가는 분이고 당신의 후한 마음에 대해 얘기하더군요.
+
+**REHM:** Gruber redet gern, das ist ihr Charme. Ich sage nur, ich weiß gern, mit wem meine Leute reden. Das ist keine Kontrolle, sondern Fürsorge.
+> 그루버는 말이 많은데 그게 매력이지. 내 사람들이 누구와 이야기하는지 알고 싶은 것뿐이야. 통제가 아니라 보살핌이야.
+
+**HANNA:** Ich verstehe. Vielleicht sollte ich Ihnen auch sagen, mit wem ich spreche, wenn ich es für wichtig halte. Das wäre fair.
+> 이해해요. 중요하다고 생각할 때는 제가 누구와 이야기하는지도 말씀드려야겠네요. 그게 공정하겠죠.
+
+**REHM:** Du lernst schnell. Ich rufe an, weil ich dich übermorgen zum Abendessen einladen möchte. Ein paar Freunde aus Wien und Zürich, die gern eine Compliance-Expertin kennenlernen würden.
+> 빨리 배우는군. 모레 저녁 식사에 초대하려고 전화했어. 비엔나와 취리히에서 온 친구 몇 명이 컴플라이언스 전문가를 알고 싶어 해.
+
+**HANNA:** Das ist freundlich. Welche Branche sind diese Freunde?
+> 친절하시네요. 그 친구분들은 무슨 업계예요?
+
+**REHM:** Banken, Stiftungen, Rechtsanwälte, alles sehr honorige Leute. Du wirst sie mögen, und sie werden dich mögen, denn du stellst die Fragen, die sie sich nie stellen würden.
+> 은행, 재단, 변호사, 아주 점잖은 사람들이야. 당신은 그들을 좋아하게 될 거고, 그들도 당신을 좋아할 거야. 그들이 스스로에게 절대 던지지 않을 질문을 당신이 던지니까.
+
+**HANNA:** Das klingt nach einem sehr interessanten Abend. Ich muss meinen Kalender prüfen und melde mich morgen.
+> 아주 흥미로운 저녁이 될 것 같네요. 일정을 확인하고 내일 연락드릴게요.
+
+**REHM:** Tu das. Und, Johanna, eine Kleinigkeit: Wenn du weitere Fragen zu meinen Verträgen hast, frag mich. Ich beantworte sie selbst. Fragen, die man bei Dritten stellt, kommen immer irgendwie bei mir an.
+> 그렇게 해. 그리고 요한나, 사소한 일인데 내 계약서에 대해 더 질문이 있으면 나한테 물어. 내가 직접 대답해 줄게. 제삼자에게 하는 질문은 어떻게든 항상 내게 도착하거든.
+
+**HANNA:** Danke für den Hinweis. Ich werde es berücksichtigen. Gute Nacht, Herr Rehm.
+> 알려 주셔서 감사해요. 참고하겠습니다. 안녕히 주무세요, 렘 씨.
+
+**REHM:** Gute Nacht, Kind, und träum von dicken Ordnern.
+> 잘 자, 아가씨, 두꺼운 바인더 꿈이나 꿔.
+
+## Szene 10 — Der fehlende Anhang · 호텔 객실, 수요일 밤
 
 **YUSUF:** Ich habe noch eine Sache, die dir gefallen wird. Du hast mir gestern die Fotos der Vertragsseiten geschickt, die du in Rehms Büro gemacht hast.
 > 하나 더 있는데 마음에 들 거야. 어제 렘 사무실에서 찍은 계약서 사진을 보내 줬잖아.

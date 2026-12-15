@@ -126,6 +126,15 @@
 **VERKÄUFERIN:** Kein Problem. Zweihundertsechzig zurück, und einen schönen Tag in Prag. Wenn Sie zur Kampa wollen, steigen Sie an der Haltestelle Hellichova aus.
 > 문제없어요. 260 거슬러 드릴게요. 프라하에서 좋은 하루 보내세요. 캄파로 가신다면 헬리호바 정류장에서 내리세요.
 
+**HANNA:** Danke. Noch eine Frage: Wie lange fährt die Linie 22 bis zur Kampa, und kommt sie am Wochenende genauso oft?
+> 감사합니다. 하나 더요. 22번이 캄파까지 얼마나 걸리고, 주말에도 똑같이 자주 오나요?
+
+**VERKÄUFERIN:** Etwa zwanzig Minuten, und samstags kommt sie alle zehn Minuten, sonntags alle zwölf. Steigen Sie vorne aus, die Haltestelle ist hinten sehr eng.
+> 20분쯤 걸리고, 토요일에는 10분마다, 일요일에는 12분마다 와요. 앞문으로 내리세요. 뒤쪽은 정류장이 아주 좁아요.
+
+**TOMÁŠ:** Gut zu wissen. Dann nehmen wir die nächste Bahn und steigen vorne aus. Vielen Dank für die Auskunft.
+> 알아 두면 좋겠네요. 그럼 다음 차를 타고 앞문으로 내리겠습니다. 안내 감사합니다.
+
 ## Szene 3 — Straßenbahn Linie 22 · 트램 안, 사전 규칙 논의
 
 **TOMÁŠ:** Wir stellen uns nicht zusammen. Wenn jemand uns beobachtet, soll er uns für zwei Fremde halten, die zufällig dieselbe Linie nehmen. Ich stehe hinten an der Tür, Sie bleiben in der Mitte neben dem Entwerter, und wir reden leise, ohne uns anzusehen.
@@ -199,6 +208,18 @@
 
 **HANNA:** Dann bleibe ich bei Sie, bis sie von sich aus das Du anbietet. Das hat meine Mutter mir beigebracht: Man schlägt das Du nicht vor, wenn man etwas will.
 > 그럼 그분이 먼저 말을 놓자고 할 때까지는 존댓말을 쓸게요. 어머니께 배운 거예요. 뭔가 원할 때는 먼저 말 놓자고 하지 않는 법이라고요.
+
+**HANNA:** Was sagen wir eigentlich, wenn uns die Polizei anspricht, weil jemand an einer Parkmauer herumfummelt?
+> 그런데 누가 공원 담을 만지작거린다고 경찰이 말을 걸어오면 뭐라고 하죠?
+
+**TOMÁŠ:** Wir sagen die Wahrheit, aber nicht die ganze: Sie haben einen Ohrring verloren, und der lockere Ziegel war ein Zufall. Man lügt am besten, indem man bei der Wahrheit bleibt und nur die Hälfte erzählt.
+> 진실을 말하되 전부는 아닙니다. 귀걸이를 잃어버렸고 헐거운 벽돌은 우연이었다고요. 가장 좋은 거짓말은 진실에 머무르면서 절반만 이야기하는 거죠.
+
+**HANNA:** Dann trage ich heute einen Ohrring, damit die Geschichte nicht schon an meinem Ohr scheitert.
+> 그럼 오늘은 귀걸이를 하고 다닐게요. 이야기가 제 귀에서부터 무너지지 않게요.
+
+**TOMÁŠ:** Sie lernen die Dramaturgie schneller, als manche meiner Kollegen die Strafprozessordnung lernen.
+> 일부 제 동료들이 형사소송법을 배우는 것보다 빠르게 연출을 배우시는군요.
 
 ## Szene 4 — Kampa · 캄파 섬, 사전 답사
 
@@ -350,13 +371,13 @@
 **TOMÁŠ:** Das ist es. Wer dabei nicht aufgeregt ist, macht den Job zu lang oder zu schlecht. Wir treffen uns in meiner Kanzlei, ich nehme die Straßenbahn dahinter.
 > 정상입니다. 그럴 때 안 떨리는 사람은 이 일을 너무 오래 했거나 너무 못하는 거예요. 제 사무실에서 만납시다. 저는 뒤차를 타겠습니다.
 
-**HANNA:** Soll ich unterwegs noch einmal aussteigen, bevor ich zu deiner Kanzlei komme?
+**HANNA:** Soll ich unterwegs noch einmal aussteigen, bevor ich zu Ihrer Kanzlei komme?
 > 사무실로 가기 전에 도중에 한 번 더 내릴까요?
 
 **TOMÁŠ:** Ja, eine Haltestelle früher, einmal um den Block und dann eine andere Bahn nehmen. Ein Muster, das man verlässt, kann niemand fortsetzen. Ich bin vierzig Minuten nach Ihnen da.
 > 네, 한 정거장 일찍 내려서 블록을 한 바퀴 돌고 다른 차를 타세요. 스스로 끊은 패턴은 아무도 이어 갈 수 없어요. 저는 당신보다 40분 뒤에 도착합니다.
 
-**HANNA:** Eine Haltestelle früher, ein Block, andere Bahn. Verstanden, wir sehen uns in deinem Büro.
+**HANNA:** Eine Haltestelle früher, ein Block, andere Bahn. Verstanden, wir sehen uns in Ihrem Büro.
 > 한 정거장 일찍, 한 블록, 다른 차. 알겠어요, 사무실에서 봬요.
 
 ## Szene 7 — Kanzlei Vrba · 토마시의 사무실, 자료 검토
@@ -367,6 +388,18 @@
 **HANNA:** Ich schreibe mit: Samstag, Prag, 12.14 Uhr, Parkmauer Kampa, hinter dem lockeren Ziegel, Öltuch, kein Siegel. Unterschrift Brandl, Unterschrift Vrba. Das ist keine echte Beweiskette, aber wir fangen sauber an.
 > 제가 적을게요. 토요일, 프라하, 12시 14분, 캄파 공원 담, 헐거운 벽돌 뒤, 기름천, 봉인 없음. 브란들 서명, 브르바 서명. 진짜 증거 보관 사슬은 아니지만 깔끔하게 시작하는 거죠.
 
+**TOMÁŠ:** Gut. Außerdem halte ich Ort und Zustand im Foto fest, aus drei Metern Entfernung, mit einem Maßband daneben. Wenn ein Gericht fragt, wie das Päckchen aussah, bevor wir es angefasst haben, können wir es zeigen.
+> 좋습니다. 그리고 장소와 상태는 3미터 거리에서 줄자를 옆에 두고 사진으로 남겨요. 법원이 우리가 만지기 전에 꾸러미가 어땠느냐고 물으면 보여 줄 수 있습니다.
+
+**HANNA:** Dass Sie ein Maßband dabeihaben, überrascht mich nicht. Ich hätte es nur nicht in einer Anwaltstasche erwartet.
+> 줄자를 갖고 계신 건 놀랍지 않아요. 변호사 가방에서는 예상하지 못했을 뿐이에요.
+
+**TOMÁŠ:** Ein Anwalt ist ein Mann, der alles dabeihat außer Zeit. Und ein Maßband ist billiger als Schadensersatz.
+> 변호사란 시간만 빼고 다 갖고 다니는 사람이죠. 그리고 줄자는 손해배상보다 싸고요.
+
+**HANNA:** Zwei zu null für Sie. Dann geht es jetzt weiter mit dem Inhalt.
+> 2대 0으로 당신이 이겼네요. 이제 내용으로 넘어가죠.
+
 **TOMÁŠ:** Im Päckchen sind drei Blätter, das oberste ist eine Fotokopie einer Überweisungsanweisung. Kopfzeile: »Bohemia Handelsgesellschaft«, Empfänger: eine Treuhandgesellschaft in Wien, Zahlungszweck: »Nutzungsentgelt, Sonderkonto«. Der Betrag lautet auf einskommaacht Millionen Schilling.
 > 꾸러미 안에 세 장이 있고, 맨 위는 송금 지시서 복사본입니다. 머리글은 "보헤미아 상사", 수취인은 빈의 신탁회사, 지급 목적은 "사용료, 특별 계좌"예요. 금액은 180만 실링입니다.
 
@@ -376,20 +409,20 @@
 **TOMÁŠ:** Das Datum ist der vierzehnte März einundneunzig. Unten ein Genehmigungsvermerk, nur ein Buchstabe, ein »K«, mit Kugelschreiber. Der Stempel gehört zu einer Bank, die es seit der Fusion nicht mehr gibt. Ich kenne den Namen, sie saß damals am Wenzelsplatz.
 > 날짜는 1991년 3월 14일입니다. 아래에 볼펜으로 쓴 결재 표기가 있는데 "K" 한 글자뿐이에요. 도장은 합병 이후 사라진 은행 것입니다. 이름을 알아요. 당시 바츨라프 광장에 있었죠.
 
-**HANNA:** Bohemia Handelsgesellschaft, sagt dir der Name etwas? Du kennst die Prager Firmenwelt der Neunziger besser als ich.
-> 보헤미아 상사, 이름에 짚이는 게 있어? 90년대 프라하 기업계는 너가 나보다 잘 알잖아.
+**HANNA:** Bohemia Handelsgesellschaft, sagt Ihnen der Name etwas? Sie kennen die Prager Firmenwelt der Neunziger besser als ich.
+> 보헤미아 상사, 이름에 짚이는 게 있으신가요? 90년대 프라하 기업계는 저보다 잘 아시잖아요.
 
 **TOMÁŠ:** Leider ja. Eine der vielen Gesellschaften, die 1990 über Nacht aus Staatsbetrieben hervorgingen. Der Name taucht in einem halben Dutzend Privatisierungsverfahren auf, und in keinem war sie der Verlierer. Auf dem Papier gehörte sie einem Fonds, in Wirklichkeit angeblich zwei ehemaligen Direktoren.
-> 안타깝게도 알아. 1990년에 하룻밤 사이 국영 기업에서 생겨난 수많은 회사 중 하나야. 이름이 민영화 절차 예닐곱 건에 나오는데 어느 쪽에서도 패자가 된 적이 없어. 서류상으로는 펀드 소유였고, 실제로는 전직 이사 두 명의 것이라고들 했지.
+> 안타깝게도 압니다. 1990년에 하룻밤 사이 국영 기업에서 생겨난 수많은 회사 중 하나예요. 이름이 민영화 절차 예닐곱 건에 나오는데 어느 쪽에서도 패자가 된 적이 없습니다. 서류상으로는 펀드 소유였고, 실제로는 전직 이사 두 명의 것이라고들 했죠.
 
 **HANNA:** Und »Nutzungsentgelt«? Für welche Nutzung zahlt man 1,8 Millionen Schilling an eine Wiener Treuhand?
 > 그리고 "사용료"는? 무슨 사용에 대해 빈의 신탁회사에 180만 실링을 내는 거야?
 
 **TOMÁŠ:** Das fragt jeder Wirtschaftsprüfer zuerst. Ein Nutzungsentgelt braucht einen Vertrag, einen Gegenstand und einen Zeitraum, und hier steht nichts davon. Das Wort ist ein Etikett, das jemand auf Geld geklebt hat, das keinen anderen Namen haben durfte.
-> 회계감사인이라면 누구나 제일 먼저 묻는 질문이야. 사용료에는 계약, 대상, 기간이 필요한데 여기엔 그중 아무것도 없어. 다른 이름을 가져서는 안 되는 돈에 누군가 붙인 라벨일 뿐이지.
+> 회계감사인이라면 누구나 제일 먼저 묻는 질문입니다. 사용료에는 계약, 대상, 기간이 필요한데 여기엔 그중 아무것도 없어요. 다른 이름을 가져서는 안 되는 돈에 누군가 붙인 라벨일 뿐이죠.
 
 **HANNA:** Ein Etikett für Geld. Das schreibe ich mir auf: Kein Vertragsgegenstand, nur ein Wort. Das gebe ich Sven weiter, er kann damit mehr anfangen als wir.
-> 돈에 붙인 라벨이라. 적어 둘게. 계약 대상 없음, 단어 하나뿐. 스벤에게 넘길게. 우리보다 그가 더 잘 활용할 거야.
+> 돈에 붙인 라벨이라. 적어 둘게요. 계약 대상 없음, 단어 하나뿐. 스벤에게 넘길게요. 우리보다 그가 더 잘 활용할 거예요.
 
 **HANNA:** Und das Blatt darunter? Ich sehe, dass es eine Liste ist, aber mit meinem Tschechisch komme ich nicht weit.
 > 그 밑 장은요? 목록 같은데, 제 체코어로는 잘 못 읽겠어요.

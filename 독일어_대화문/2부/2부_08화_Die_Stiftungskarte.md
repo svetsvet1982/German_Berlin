@@ -90,7 +90,7 @@
 > 한나, 길 건너편에 문구점을 찾았어. 네 가지 색 카드, 방수 사인펜, 털실, 압정이 필요해. 안 그러면 우리 네트워크가 종이 더미가 되겠어. 잠깐 같이 갈래?
 
 **HANNA:** Natürlich, Sven kocht inzwischen Kaffee und baut die Wand auf. Guten Tag, wir suchen Karteikarten im Format A6, wenn möglich in Gelb, Blau, Rot und Grün.
-> 물론이지. 그동안 스벤은 커피를 끓이고 벽을 준비하고 있어. 안녕하세요, A6 규격 카드 카드를 찾고 있어요. 가능하면 노랑, 파랑, 빨강, 초록으로요.
+> 물론이지. 그동안 스벤은 커피를 끓이고 벽을 준비하고 있어. 안녕하세요, A6 규격 카드를 찾고 있어요. 가능하면 노랑, 파랑, 빨강, 초록으로요.
 
 **VERKÄUFERIN:** Guten Tag. Die Karteikarten finden Sie im zweiten Regal, gleich neben den Ordnern. In welcher Menge brauchen Sie sie? Wir verkaufen sie in Packungen zu hundert Stück.
 > 안녕하세요. 카드는 두 번째 선반, 바인더 바로 옆에 있어요. 몇 장이나 필요하세요? 백 장 단위로 팔아요.
@@ -150,11 +150,11 @@
 
 ## Szene 5 — Lotte per Videoanruf · 로테의 영상 보고, 정오
 
-**LOTTE:** Guten Tag zusammen, hört ihr mich? Die Verbindung wackelt ein wenig. Hanna, ich sitze im Labor und habe das Besuchsbuch heute früh angeliefert bekommen, mit intakter Kette, das wollte ich vorab bestätigen.
-> 여러분 안녕하세요, 들리나요? 연결이 약간 흔들리네요. 한나, 저는 연구실에 있고 오늘 아침 방문 기록장을 받았어요. 보관 사슬은 온전했고, 먼저 그걸 확인해 두려고요.
+**LOTTE:** Guten Tag zusammen, kann man mich hören? Die Verbindung wackelt ein wenig. Hanna, ich sitze im Labor und habe das Besuchsbuch heute früh angeliefert bekommen, mit intakter Kette, das wollte ich vorab bestätigen.
+> 여러분 안녕하세요, 제 목소리 들리나요? 연결이 약간 흔들리네요. 한나, 저는 연구실에 있고 오늘 아침 방문 기록장을 받았어요. 보관 사슬은 온전했고, 먼저 그걸 확인해 두려고요.
 
-**HANNA:** Danke, Lotte. Das ist die Voraussetzung für alles andere. Was haben Sie, was hast du bisher herausgefunden? Entschuldige, ich bin noch nicht ganz daran gewöhnt.
-> 고마워, 로테. 그게 다른 모든 것의 전제야. 지금까지 뭘 알아냈어? 미안, 아직 말 놓는 게 완전히 익숙하지 않아서.
+**HANNA:** Danke, Lotte. Das ist die Voraussetzung für alles andere. Was hast du bisher herausgefunden? Und entschuldige, dass ich Sie fast wieder gesiezt hätte.
+> 고마워, 로테. 그게 다른 모든 것의 전제야. 지금까지 뭘 알아냈어? 그리고 하마터면 또 존댓말을 할 뻔해서 미안.
 
 **LOTTE:** Das ist in Ordnung. Zuerst das Papier: Es ist ein Leinenpapier mit Wasserzeichen einer österreichischen Papierfabrik, die in den Siebzigerjahren existierte. Die Tinte ist eine Eisengallustinte mit einem leichten Ausbleichen, wie es zu fünfzig Jahren Lagerung passt. Datierung also plausibel.
 > 괜찮아. 먼저 종이부터. 이건 1970년대에 존재한 오스트리아 제지 공장의 워터마크가 있는 리넨지야. 잉크는 철 갈로산 잉크고 약간 바랬는데, 오십 년 보관에 어울리는 정도야. 그러니 시기는 그럴듯해.
@@ -168,14 +168,14 @@
 **SVEN:** „Kra", das klingt wie ein Anfang von „Kral". Hanna, das würde zu dem Stempel „Doppel-W" passen, den Frau Moser beschrieben hat.
 > "Kra"라면 "Kral"의 앞부분 같아. 한나, 모저 부인이 설명한 "더블 W" 도장과 맞아떨어질 수 있어.
 
-**LOTTE:** Ich warne euch vor Schnellschlüssen. Drei Buchstaben sind ein Indiz und kein Beweis, und ich schreibe das so in den Bericht. Sehen Sie genau hin, aber ziehen Sie keine Schlüsse, die das Papier nicht trägt.
-> 성급한 결론은 경계하세요. 글자 세 개는 정황일 뿐 증거가 아니고, 보고서에도 그렇게 적을 거예요. 자세히 보되 종이가 뒷받침하지 못하는 결론은 내리지 마세요.
+**LOTTE:** Ich warne vor Schnellschlüssen. Drei Buchstaben sind ein Indiz und kein Beweis, und ich schreibe das so in den Bericht. Hanna, sieh genau hin, aber zieh keine Schlüsse, die das Papier nicht trägt.
+> 성급한 결론은 경계해야 해요. 글자 세 개는 정황일 뿐 증거가 아니고, 보고서에도 그렇게 적을 거예요. 한나, 자세히 보되 종이가 뒷받침하지 못하는 결론은 내리지 마.
 
 **HANNA:** Verstanden, wir behandeln es als Hypothese mit Quellenstufe B. Kannst du uns heute Abend die Aufnahmen als hochauflösende Dateien schicken? Dann hängen wir sie an die Wand, mit dem Vermerk „unbestätigt".
 > 알겠어. 출처 등급 B의 가설로 다룰게. 오늘 저녁에 고해상도 파일로 사진을 보내 줄 수 있어? 그러면 "미확인"이라고 표시해서 벽에 걸게.
 
 **LOTTE:** Ich schicke sie über den verschlüsselten Kanal, den Yusuf eingerichtet hat. Sobald ich mehr weiß, melde ich mich, und sobald ich etwas nicht weiß, melde ich mich ebenfalls.
-> Yusuf가 설정한 암호화 채널로 보낼게. 더 알게 되면 연락하고, 모르는 게 있어도 연락할게.
+> 유수프가 설정한 암호화 채널로 보낼게. 더 알게 되면 연락하고, 모르는 게 있어도 연락할게.
 
 ## Szene 6 — Die Karte entsteht · 지도가 만들어진다, 이른 오후
 
@@ -212,7 +212,42 @@
 **SVEN:** Mache ich, ich hänge die Karte an die Wand und ziehe vorläufig eine gestrichelte Linie. Das ist ehrlich: Wir wissen, dass da etwas ist, aber nicht, was.
 > 내가 할게. 카드를 벽에 걸고 일단 점선을 그어 둘게. 그게 정직해. 뭔가 있다는 건 알지만 무엇인지는 모르니까.
 
-## Szene 7 — Der dritte Knoten · 세 번째 노드를 둘러싼 토론, 오후
+## Szene 7 — Die Quellen einstufen · 출처 등급 매기기, 이른 오후
+
+**HANNA:** Bevor wir weiterzeichnen, möchte ich die Aussage von Frau Moser einmal formal einstufen. Sie ist unsere wichtigste Quelle, und ich will sehen, ob unser Schema auch bei einem echten Fall trägt. Herr Landau, Sie haben mehr Erfahrung damit als wir alle.
+> 계속 그리기 전에 모저 부인의 진술을 한 번 형식에 맞게 등급 매겨 보고 싶어요. 가장 중요한 출처이고, 우리 체계가 실제 사례에서도 통하는지 보고 싶습니다. 란다우 씨, 우리 모두를 합친 것보다 경험이 많으시죠.
+
+**EFRAIM:** Danke für das Vertrauen. Ich würde die Zuverlässigkeit der Zeugin mit B bewerten, also „in der Regel zuverlässig", weil sie ohne Eigeninteresse aussagt und sich an Sinneseindrücke erinnert, nicht an Schlussfolgerungen. Die Aussage selbst würde ich mit zwei bewerten, wahrscheinlich zutreffend.
+> 믿어 주셔서 감사합니다. 증인의 신뢰도는 B, 즉 "대체로 신뢰할 만함"으로 평가하겠습니다. 이해관계 없이 진술하고, 결론이 아니라 감각적 인상을 기억하고 있으니까요. 진술 자체는 2, 즉 "아마 사실"로 평가하겠습니다.
+
+**SVEN:** Das ist nachvollziehbar, aber ich würde die Bewertung der Aussage vorläufig bei drei lassen, „möglicherweise zutreffend". Der Grund ist banal: Bisher haben wir nur ihre Erinnerung, und noch keine Zahl, die sie bestätigt.
+> 납득은 가지만 진술의 평가는 일단 3, 즉 "사실일 수도 있음"으로 두겠어. 이유는 단순해. 지금까지는 부인의 기억뿐이고 그걸 확인해 주는 숫자가 아직 없으니까.
+
+**YUSUF:** Aber die Überweisungen immer freitags aus der Alpenrose, die du selbst berechnet hast, bestätigen ihre Aussage doch unabhängig, oder nicht? Zwei Quellen, die sich nicht kennen und dasselbe sagen, das ist eigentlich die Definition von Bestätigung.
+> 하지만 네가 직접 계산한 알펜로제의 금요일마다의 송금은 부인의 진술을 독립적으로 확인해 주잖아. 서로 모르는 두 출처가 같은 말을 한다면 그게 사실상 확인의 정의야.
+
+**SVEN:** Da hast du einen Punkt, und ich ziehe meinen Einwand teilweise zurück. Aber die Banküberweisungen und die Erinnerung beziehen sich nicht auf dieselbe Woche, und ein Muster über fünfzig Jahre ist kein Einzelbeleg. Ich bleibe bei zwei bis drei und schreibe eine Anmerkung dazu.
+> 맞는 말이야. 내 이의는 부분적으로 철회할게. 하지만 은행 송금과 기억은 같은 주를 가리키는 게 아니고, 오십 년에 걸친 패턴은 단일 증빙이 아니야. 2에서 3 사이로 두고 주석을 달게.
+
+**HANNA:** In Ordnung, wir notieren „B2/3" mit Anmerkung. Entscheidend ist, dass wir die Einstufung ändern können, ohne die alte zu löschen. Wer später fragt, warum wir Frau Moser geglaubt haben, muss den Weg nachvollziehen können.
+> 좋아요. 주석을 달아 "B2/3"으로 적읍시다. 중요한 건 예전 등급을 지우지 않고 등급을 바꿀 수 있다는 점이에요. 나중에 왜 모저 부인의 말을 믿었는지 묻는 사람이 그 경로를 따라갈 수 있어야 합니다.
+
+**EFRAIM:** Das ist der Kern der Sache, Frau Becker. In den Prozessen, die ich begleitet habe, wurden Zeugen nicht deshalb entwertet, weil sie falsch lagen, sondern weil niemand ihre Glaubwürdigkeit sauber dokumentiert hatte. Ein Schema schützt auch die Schwachen.
+> 그게 핵심입니다, 베커 씨. 제가 동행한 재판들에서 증인이 평가절하된 건 틀려서가 아니라, 아무도 그들의 신빙성을 깔끔하게 기록해 두지 않았기 때문이었어요. 체계는 약한 사람들도 보호합니다.
+
+**YUSUF:** Dann baue ich das Feld „Begründung der Einstufung" in die Tabelle ein, Pflichtfeld, ohne Eintrag lässt sich die Karte nicht speichern. Das nenne ich bürokratische Bequemlichkeit.
+> 그럼 표에 "등급 판정 근거" 항목을 넣을게. 필수 항목이라 내용이 없으면 카드를 저장할 수 없게. 이걸 관료적 편의라고 부르지.
+
+**SVEN:** Gut, aber zehn Zeichen Mindestlänge reichen nicht. Sonst schreibt jeder „siehe oben", und wir haben nichts gewonnen. Ich schlage vor, mindestens ein vollständiger Satz.
+> 좋아, 하지만 최소 10자로는 부족해. 그러면 다들 "위 참조"라고만 쓰고 얻는 게 없어. 최소한 완결된 문장 하나로 하자.
+
+**HANNA:** Das übernehmen wir. Und noch eine Regel für die ganze Gruppe: Wer eine Karte ändert, schreibt seine Initialen daneben. Niemand ändert eine Einstufung allein, jede Änderung braucht einen zweiten Namen.
+> 그렇게 받아들이죠. 그리고 팀 전체에 규칙 하나 더. 카드를 바꾸는 사람은 옆에 이니셜을 적습니다. 아무도 혼자서 등급을 바꾸지 않고, 모든 변경에는 두 번째 이름이 필요합니다.
+
+**SVEN:** Vier-Augen-Prinzip, ganz klassisch. Ich unterschreibe das sofort, und ich gebe zu: Es beruhigt mich, dass jemand meine Zahlen kontrolliert. Die größte Gefahr für einen Buchhalter ist der eigene Fehler, den er nicht mehr sieht.
+> 이중 확인 원칙, 아주 고전적이지. 바로 서명할게. 그리고 인정하는데, 누가 내 숫자를 검토해 준다는 건 안심이 돼. 회계사에게 가장 큰 위험은 더는 보이지 않게 된 자기 자신의 오류야.
+
+## Szene 8 — Der dritte Knoten · 세 번째 노드를 둘러싼 토론, 오후
 
 **YUSUF:** Okay, Leute, jetzt möchte ich etwas zur Diskussion stellen. Wenn ich die Kanten gewichte, also nach Betrag und Häufigkeit, dann hat der Eichwald-Fonds, Knoten drei, die höchste Zentralität im ganzen Netz. Er hängt an fast allem.
 > 자, 여러분, 이제 토론할 게 하나 있어. 엣지에 금액과 빈도로 가중치를 주면, 노드 3인 아이히발트 펀드가 전체 망에서 중심성이 가장 높아. 거의 모든 것에 붙어 있어.
@@ -241,7 +276,36 @@
 **HANNA:** Noch sind wir nicht sieben, wir sind vier in diesem Raum und eine auf dem Bildschirm. Aber der Gedanke ist richtig. Ich trage das Septett-Blatt nach, wenn wir den nächsten Namen haben.
 > 아직 일곱은 아니야. 이 방에 넷, 화면에 하나지. 하지만 생각은 옳아. 다음 이름이 확정되면 «Septett» 표를 채워 넣을게.
 
-## Szene 8 — Der fehlende Fachmann · 부족한 전문가, 늦은 오후
+## Szene 9 — Im Supermarkt · 슈퍼마켓, 늦은 오후
+
+**HANNA:** Wir brauchen für heute Abend etwas zu essen, und ich will Sven und Herrn Landau nicht wieder ins Kaffeehaus schicken. Yusuf, was kochen wir in einer Wohnung, in der nicht einmal ein Salzstreuer steht?
+> 오늘 저녁에 먹을 게 필요해. 스벤과 란다우 씨를 또 카페로 보내고 싶지 않아. 유수프, 소금통 하나 없는 집에서 우리는 뭘 해 먹지?
+
+**YUSUF:** Nudeln, Tomatensauce, ein Stück Käse und ein Salat. Das ist die klassische Küche von Menschen, die zu viel arbeiten. Ich nehme dazu eine Packung Reis, falls Herr Landau eine leichtere Mahlzeit braucht.
+> 파스타, 토마토소스, 치즈 한 조각, 샐러드. 일을 너무 많이 하는 사람들의 고전적인 요리지. 란다우 씨가 더 가벼운 식사를 원하실 경우를 대비해 쌀도 한 봉지 넣을게.
+
+**HANNA:** Vergiss die Zwiebeln nicht, und Olivenöl, und bitte Wasser mit Kohlensäure für Sven. Er hat vorhin behauptet, das helfe beim Rechnen.
+> 양파 잊지 말고, 올리브 오일도. 그리고 스벤을 위해 탄산수도 부탁해. 아까 계산하는 데 도움이 된다고 주장하더라.
+
+**YUSUF:** Verzeihung, wissen Sie, wo ich Reis finde? Ich habe schon bei den Nudeln und bei den Konserven gesucht, und überall steht nur Basmati in Dosen, das kann ja nicht stimmen.
+> 실례합니다, 쌀이 어디 있는지 아세요? 파스타 코너와 통조림 코너를 찾아봤는데 어디나 캔에 든 바스마티밖에 없어요. 그럴 리가 없잖아요.
+
+**KASSIERERIN:** Der Reis steht im Gang vier, links bei den Gewürzen. Die Dosen sind übrigens gekochter Reis, den man nur erwärmen muss. Haben Sie eine Kundenkarte, dann bekommen Sie auf die Nudeln zwanzig Prozent?
+> 쌀은 4번 통로 왼쪽, 향신료 옆에 있어요. 참고로 그 캔은 익힌 쌀이라 데우기만 하면 돼요. 회원 카드 있으세요? 있으면 파스타를 20퍼센트 할인받으세요.
+
+**HANNA:** Leider nicht, wir sind nur ein paar Tage in der Stadt. Ich zahle bar. Könnten wir bitte zwei Tüten bekommen, und ist der Kassenbon auch vollständig, mit dem Namen des Geschäfts und dem Datum?
+> 아쉽게도 없어요. 며칠만 시내에 머물러요. 현금으로 낼게요. 봉투 두 개 주실 수 있나요? 그리고 영수증에 가게 이름과 날짜도 제대로 나오나요?
+
+**KASSIERERIN:** Natürlich, alles auf dem Bon, einschließlich der Mehrwertsteuer. Das macht dreiundzwanzig Euro siebzig. Brauchen Sie eine Papiertüte oder eine Tragetasche aus Stoff, die kostet einen Euro?
+> 물론이죠, 부가가치세까지 영수증에 다 나옵니다. 23유로 70센트입니다. 종이봉투가 필요하세요, 아니면 1유로짜리 천 가방이 필요하세요?
+
+**YUSUF:** Dann die Stofftasche, die ist umweltfreundlich, und ich kann sie nachher als Tarnung für die Karteikarten benutzen. Ein Mann mit Stofftasche ist praktisch unsichtbar.
+> 그럼 천 가방으로 할게요. 친환경이고, 나중에 카드 상자를 가리는 위장으로 쓸 수 있으니까요. 천 가방을 든 남자는 사실상 투명 인간이에요.
+
+**HANNA:** Du übertreibst, aber ich notiere den Gedanken. Danke schön, und einen schönen Abend noch. Komm, Yusuf, wir haben noch eine Wand voller Geldflüsse zu bändigen.
+> 과장이 심하네, 하지만 그 생각은 적어 둘게. 감사합니다, 좋은 저녁 되세요. 가자, 유수프. 아직 길들여야 할 자금 흐름투성이 벽이 남아 있어.
+
+## Szene 10 — Der fehlende Fachmann · 부족한 전문가, 늦은 오후
 
 **EFRAIM:** Wenn ich mir die Karte betrachte, Frau Becker, fällt mir auf, dass uns jemand fehlt, der Stiftungsrecht aus der Praxis kennt. Wir sehen die Zahlen und die Papiere, aber nicht, wie diese Konstruktionen juristisch gebaut wurden und warum.
 > 지도를 보니 베커 씨, 실무에서 재단법을 아는 사람이 우리에게 없다는 점이 눈에 띕니다. 우리는 숫자와 서류는 보지만 이런 구조가 법적으로 어떻게, 왜 만들어졌는지는 보지 못합니다.
@@ -273,7 +337,7 @@
 **YUSUF:** Bin dabei. Bis heute Abend habe ich ein Dossier, und ich markiere alles, was nach Interessenkonflikt riecht. Ich vermute allerdings, dass es eine ziemlich lange Liste wird.
 > 진행 중이야. 오늘 저녁까지 자료집을 만들고 이해충돌 냄새가 나는 건 전부 표시할게. 하지만 꽤 긴 목록이 될 것 같아.
 
-## Szene 9 — Ein Abend im Kaffeehaus · 저녁, 카페에서의 대화
+## Szene 11 — Ein Abend im Kaffeehaus · 저녁, 카페에서의 대화
 
 **KELLNER:** Guten Abend, die Dame, der Herr. Wenn Sie noch etwas bestellen möchten, ich kann Ihnen den Sachertorte-Rest anbieten, es ist das letzte Stück, und der Koch hat es extra zurückgestellt.
 > 안녕하세요, 손님들. 더 주문하실 게 있으시면 자허토르테 마지막 한 조각을 드릴 수 있어요. 요리사가 일부러 따로 남겨 두었습니다.
@@ -302,7 +366,7 @@
 **HANNA:** Später, bitte, wir bleiben noch ein wenig. Und danke für die Torte, Herr Ober, sie ist sensationell.
 > 나중에 부탁합니다. 조금 더 앉아 있을게요. 그리고 토르테 고맙습니다, 웨이터님. 정말 훌륭하네요.
 
-## Szene 10 — Das Handelsregister · 등기부, 늦은 밤
+## Szene 12 — Das Handelsregister · 등기부, 늦은 밤
 
 **YUSUF:** Hanna, bist du noch wach? Ich habe das Dossier zu Vrba fertig und hänge dir die wichtigsten Punkte an die Wand, bevor ich schlafen gehe. Du hast mich zu lange arbeiten lassen.
 > 한나, 아직 깨어 있어? 브르바 자료집이 끝나서 자기 전에 중요한 점을 벽에 붙여 줄게. 네가 날 너무 오래 일하게 했어.

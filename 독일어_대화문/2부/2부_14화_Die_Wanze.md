@@ -60,6 +60,12 @@
 **BERND:** Hanna, komm bitte leise her. Der Analysator zeigt eine Quelle bei neunhundert Megahertz, kurz und schwach. Das ist ein Mobilfunksender, und er sitzt nicht in einem Handy, denn alle Handys liegen in der Box.
 > 한나, 조용히 이리 와 봐. 분석기가 900메가헤르츠에서 짧고 약한 신호를 잡았어. 이동통신 송신기인데, 휴대폰은 전부 상자 안에 있으니 휴대폰은 아냐.
 
+**YUSUF:** Und wenn es doch ein Fehlalarm ist? Ich habe zu Hause schon einmal einen Rauchmelder als Wanze verdächtigt, und er hat nur gepiept, weil die Batterie leer war.
+> 그럼 오경보면? 나는 집에서 화재경보기를 도청기라고 의심한 적이 있는데, 배터리가 떨어져서 삑삑거린 것뿐이었어.
+
+**BERND:** Dann hast du einen guten Instinkt und einen schlechten Rauchmelder. Aber hier wäre es kein Fehlalarm, die Quelle liegt klar bei neunhundert Megahertz und bleibt dort.
+> 그럼 넌 감은 좋은데 화재경보기가 나빴던 거지. 하지만 여긴 오경보가 아니야, 신호원이 분명히 900메가헤르츠에 있고 거기서 안 움직여.
+
 **HANNA:** Wo genau?
 > 정확히 어디야?
 
@@ -312,7 +318,48 @@
 **HANNA:** Danke, ich verzichte. Aber ich merke mir das Rezept.
 > 고맙지만 사양할게. 하지만 레시피는 기억해 둘게.
 
-## Szene 9 — Kellerraum des Sicherheitshauses · 월요일 저녁
+## Szene 9 — Hannas Büro, BND-Zentrale · 월요일 저녁
+
+**PAUL:** Hanna, hast du fünf Minuten? Ich komme direkt von Judith und habe die Schlüsselübersicht dabei. Für den Kassenschrank gibt es drei Schlüssel, für die Halterung einen im Schrank und einen Ersatz bei Bernd, und für die Tür fünf.
+> 한나, 오 분 있어? 주디트에게서 곧장 오는 길이고 열쇠 현황표를 가져왔어. 금전함 열쇠는 세 개, 거치대는 금전함 안에 하나와 베른트에게 예비 하나, 문 열쇠는 다섯 개야.
+
+**HANNA:** Danke, das deckt sich mit meiner Liste. Was sagt Judith zur rechtlichen Seite? Ich möchte nicht, dass wir etwas tun, das später vor Gericht nicht hält.
+> 고마워, 내 목록과 일치해. 법적인 부분은 주디트가 뭐라고 해? 나중에 법정에서 버티지 못할 일은 하고 싶지 않아.
+
+**PAUL:** Sie sagt, das Abhören des nichtöffentlich gesprochenen Wortes ist nach Paragraph zweihunderteins Strafgesetzbuch strafbar. Wir stellen deshalb eine Anzeige gegen Unbekannt, damit ein förmliches Ermittlungsverfahren eröffnet wird und alle Maßnahmen eine Rechtsgrundlage haben.
+> 비공개로 한 말을 도청하는 건 형법 제201조에 따라 처벌 대상이라고 해. 그래서 성명불상자에 대한 고소를 제기해서 정식 수사가 개시되고 모든 조치가 법적 근거를 갖게 하겠다는 거야.
+
+**HANNA:** Das ist sauber. Dann sind Schlüsselerklärungen und Spurensicherung später verwertbar. Was ist mit den Schlüsseln selbst? Svens Bund liegt schon im Labor.
+> 깔끔하네. 그럼 열쇠 진술과 흔적 확보를 나중에 증거로 쓸 수 있겠어. 열쇠 자체는? 스벤의 열쇠고리는 벌써 연구소에 가 있어.
+
+**PAUL:** Gut. Ich habe außerdem unsere interne Akte zu den Teammitgliedern noch einmal aufgeschlagen. Bei Sven bleibt die Lücke von 1998 bis 2001 in Wien. Ich habe heute nachgefragt: Das Archiv, das die Belege hatte, meldet einen Wasserschaden.
+> 좋아. 팀원들에 관한 우리 내부 기록도 다시 펼쳐 봤어. 스벤은 여전히 1998년부터 2001년까지 빈 시절이 비어 있어. 오늘 문의했는데 증빙 보관 문서고에서 침수 피해가 났다고 하더라.
+
+**HANNA:** Ein Wasserschaden. Wie überaus praktisch. Aber ich habe schon zu viele Archive gesehen, in denen Wasserschäden einfach Wasserschäden sind.
+> 침수 피해라니, 참 편리하네. 하지만 침수 피해가 그냥 침수 피해일 뿐인 문서고도 너무 많이 봤어.
+
+**PAUL:** Das meine ich auch. Mein Check für die Sicherheitsüberprüfung war damals regulär, und die Lücke ist formell kein Ausschlussgrund. Ich sage nur: Wir sollten sie nicht größer machen, als sie ist, und nicht kleiner.
+> 나도 그렇게 생각해. 당시 신원 조회는 정상이었고 그 공백은 형식상 배제 사유가 아니야. 다만 그 공백을 실제보다 크게도 작게도 만들지 말자는 거지.
+
+**HANNA:** Einverstanden. Hast du schon mit Lotte gesprochen?
+> 동의해. 로테와는 이야기해 봤어?
+
+**PAUL:** Eine halbe Stunde. Sie war ruhig, präzise und etwas beleidigt. Sie hat mir ihr Siegel gezeigt und gesagt, dass sie lieber auf Fingerabdrücke geprüft werden möchte, als mit Verdacht zu leben.
+> 삼십 분 동안. 차분하고 정확했는데 조금 기분이 상해 있었어. 봉인을 보여 주고, 의심을 안고 사느니 지문 검사를 받겠다고 하더군.
+
+**HANNA:** Das passt zu ihr. Und Sven?
+> 그분답네. 스벤은?
+
+**PAUL:** Sven hat mir einen Aktenordner mit Quittungen gebracht, und zwar mit einem Register. Er kann alles belegen, und genau das macht mich ein bisschen nervös. Menschen mit nichts zu verbergen bringen selten ein Register mit.
+> 스벤은 영수증 파일철을, 그것도 색인까지 붙여서 가져왔어. 전부 증명할 수 있다는 건데, 그게 나를 조금 불안하게 해. 숨길 게 없는 사람은 색인을 들고 오는 경우가 드물거든.
+
+**HANNA:** Oder sie sind einfach Buchhalter. Es gibt Menschen, die ihren Kühlschrank nach Haltbarkeitsdatum sortieren und trotzdem nie jemanden betrogen haben.
+> 아니면 그냥 회계사라서일 수도 있지. 냉장고를 유통기한순으로 정리하면서도 누구도 속인 적 없는 사람이 있잖아.
+
+**PAUL:** Stimmt. Ich wollte nur, dass wir es beide gesagt haben. Dann bis morgen, Hanna, und schlaf ein bisschen.
+> 맞아. 우리 둘 다 말해 두고 싶었을 뿐이야. 그럼 내일 보자, 한나, 좀 자.
+
+## Szene 10 — Kellerraum des Sicherheitshauses · 월요일 저녁
 
 **BERND:** Hier unten im Keller ist das Funkprotokoll aus dem Analysator ausgelesen worden. Ich habe alle vier Sendefenster, und die Wanze hat bei jedem Fenster mehrere Minuten lang gesendet, also hat in diesen Minuten jemand im Raum gesprochen.
 > 이 지하에서 분석기의 전파 기록을 읽어 냈어. 송신 구간이 네 개인데, 구간마다 도청기가 몇 분씩 송신했어. 그러니까 그 시간에 누군가 방에서 말을 했다는 뜻이야.
@@ -338,7 +385,7 @@
 **HANNA:** Dann muss ich schneller sein, ohne unvorsichtig zu werden. Gute Nacht, Bernd, und danke für alles.
 > 그럼 신중함을 잃지 않으면서 더 빨라져야겠네. 잘 가, 베른트, 모든 것 고마워.
 
-## Szene 10 — Videoverbindung, Analyseraum der BND-Zentrale · 월요일 밤
+## Szene 11 — Videoverbindung, Analyseraum der BND-Zentrale · 월요일 밤
 
 **YUSUF:** Hanna, hörst du mich? Ich sitze im Analyseraum und habe die Prepaid-Nummer der SIM-Karte nachverfolgt. Sie führt zu einer Firma in Zürich, die erst vor drei Monaten registriert wurde.
 > 한나, 들려? 나는 분석실에 있고 SIM 카드의 선불 번호를 추적했어. 겨우 석 달 전에 등록된 취리히의 한 회사로 이어져.
