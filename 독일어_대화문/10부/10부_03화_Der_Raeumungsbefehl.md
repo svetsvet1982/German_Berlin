@@ -413,6 +413,23 @@
 **KALNIŅA:** Verstanden. Sie denken wie eine Staatsanwältin, Frau Becker, das ist ein Kompliment.
 > 알겠습니다. 베커 씨는 검사처럼 생각하시네요, 칭찬입니다.
 
+**HANNA:** Danke, aber ich bin keine Juristin. Ich habe nur gelernt, dass Beweise, die man leichtsinnig behandelt, vor Gericht nichts mehr wert sind, und dass eine Fälschung oft an Nachlässigkeit scheitert, nicht an Raffinesse.
+> 고맙지만 저는 법률가가 아니에요. 다만 증거를 소홀히 다루면 법정에서 가치가 없어진다는 것, 그리고 위조는 대개 정교함이 아니라 부주의 때문에 들통난다는 것을 배웠습니다.
+
+**KALNIŅA:** Dann hoffe ich, dass unser Fälscher nachlässig bleibt. Ich lasse Ihnen Tee in das Besprechungszimmer bringen, Sie haben den ganzen Tag nichts getrunken.
+> 그럼 우리 위조범이 계속 부주의하길 바라야겠네요. 회의실로 차를 가져오라고 할게요. 하루 종일 아무것도 안 드셨잖아요.
+
+**HANNA:** Das nehme ich gern an. Mit Zitrone, wenn es geht.
+> 기꺼이 받겠습니다. 가능하면 레몬을 곁들여서요.
+
+**KALNIŅA:** Mit Zitrone und Honig, das hilft auch gegen die Kopfschmerzen. Meine Großmutter schwor darauf, und bisher hat sie recht behalten.
+> 레몬과 꿀을 넣어 드릴게요, 두통에도 좋아요. 할머니가 맹세하던 방법인데 지금까지는 맞았어요.
+
+**HANNA:** Dann vertraue ich Ihrer Großmutter mehr als jedem Lehrbuch. Machen wir in zehn Minuten mit den E-Mails weiter?
+> 그럼 어떤 교과서보다 국장님 할머니를 믿겠어요. 10분 뒤에 이메일 작업을 이어갈까요?
+
+
+
 ## Szene 9 — Pressekonferenz im Ministerium · D-17, 외무부 기자회견장
 
 **KALNIŅA:** Meine Damen und Herren, ich danke Ihnen für Ihr Kommen. Das Ministerium erklärt: Die Schreiben vom vierten und fünften dieses Monats sind Fälschungen. Es gibt keine Anordnung zur Umsiedlung, und es wird keine geben.
