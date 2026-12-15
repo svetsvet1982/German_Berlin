@@ -408,6 +408,9 @@
 **HANNA:** Ich beobachte nur, dass er sehr viel Wert darauf legt, die Kasse zu führen. Er hat es zweimal betont. Ich nehme an, das ist Berufsstolz, aber ich notiere es.
 > 그가 회계를 맡는 데 아주 큰 비중을 둔다는 것만 관찰했어. 두 번이나 강조했잖아. 직업적 자부심이라고 생각하지만 적어 둘게.
 
+**YUSUF:** Berufsstolz, würde ich sagen. Wer jahrelang andere Leute Quittungen vergessen sieht, will einmal selbst alles richtig machen. Aber schreib es ruhig auf, dafür bist du ja die Chefin.
+> 직업적 자부심일 거야. 몇 년간 남들이 영수증을 잊는 걸 본 사람은 한 번쯤 직접 다 제대로 하고 싶어지지. 그래도 적어 둬, 그러라고 네가 팀장이니까.
+
 **HANNA:** Ich bin müde, Yusuf. Morgen rufen wir Wien an, in der richtigen Reihenfolge: erst Konrad, dann Paul, dann Judith. Gute Nacht.
 > 피곤해, 유수프. 내일 빈에 전화하자. 올바른 순서로, 먼저 콘라트, 다음 파울, 그다음 유디트. 잘 자.
 
