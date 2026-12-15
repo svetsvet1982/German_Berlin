@@ -36,6 +36,12 @@
 **SICHERHEITSBEAMTER:** Bitte legen Sie Ihre Taschen auf das Band und gehen Sie einzeln durch den Rahmen. Mobiltelefone müssen ausgeschaltet bleiben.
 > 가방은 벨트 위에 올려 주시고 한 분씩 문틀을 통과해 주세요. 휴대전화는 꺼 두셔야 합니다.
 
+**HANNA:** Mein Telefon ist schon aus. Aber ich habe noch einen Schlüsselbund und einen Stift in der Tasche, muss ich die ablegen?
+> 제 전화는 이미 꺼져 있어요. 그런데 가방에 열쇠 꾸러미와 펜이 있는데, 그것도 꺼내 놓아야 하나요?
+
+**SICHERHEITSBEAMTER:** Schlüssel und Stift legen Sie bitte in die Schale, den Rest sehen wir auf dem Band.
+> 열쇠와 펜은 바구니에 넣어 주세요, 나머지는 벨트에서 확인합니다.
+
 **HANNA:** Natürlich, ich schalte meins aus. Darf ich mein Notizbuch mit auf die Tribüne nehmen, oder gilt auch dafür ein Verbot?
 > 물론이죠, 제 건 끄겠습니다. 수첩은 방청석에 가져가도 되나요, 아니면 그것도 금지인가요?
 
@@ -88,6 +94,12 @@
 **JUDITH:** Es kommt darauf an, wofür du ihn verwenden willst. Im Strafverfahren wäre er ein Urkundenbeweis, aber nur, wenn wir seine Echtheit und seine Herkunft belegen können.
 > 무엇에 쓰려는지에 달렸어. 형사 절차에서는 문서 증거가 되지만 진정성과 출처를 입증할 수 있을 때만 그래.
 
+**HANNA:** Das heißt, selbst eine echte Urkunde hilft uns nicht, wenn wir nicht erklären können, wie wir sie bekommen haben?
+> 그러니까 진짜 문서라도 어떻게 입수했는지 설명하지 못하면 우리에게 도움이 안 된다는 거네?
+
+**JUDITH:** Genau, die Herkunft ist ein Teil des Beweises. Ohne sie bleibt es ein Stück Papier.
+> 맞아, 출처는 증거의 일부야. 그게 없으면 한 장의 종이에 불과해.
+
 **HANNA:** Und im Parlament? Könnte eine Abgeordnete mit einer Kopie in der Hand sagen: «Hier steht der Preismechanismus»?
 > 그럼 의회에서는? 의원이 사본을 손에 들고 «여기 가격 구조가 있다»고 말할 수 있을까?
 
@@ -131,6 +143,12 @@
 
 **HANNA:** Dann tu das Einfachste und bewahre alles auf, was du hast, mit Datum und ohne Änderung. Alles Weitere besprechen wir mit Judith, in einem geschützten Rahmen.
 > 그럼 가장 간단한 걸 해. 가진 건 전부 날짜와 함께 수정 없이 보관해. 나머지는 유디트와 보호된 틀 안에서 이야기하자.
+
+**OSKAR:** Ich habe die Dateien schon auf einem Stick gesichert, mit Datum im Dateinamen. Reicht das?
+> 파일들은 이미 USB에 저장해 뒀어요, 파일명에 날짜도 넣어서요. 그거면 충분한가요?
+
+**HANNA:** Das ist ein guter Anfang. Ändere nichts mehr daran und gib den Stick nur Judith persönlich.
+> 좋은 시작이야. 더는 아무것도 바꾸지 말고 USB는 주디트에게 직접 건네줘.
 
 **OSKAR:** Und wenn er davon erfährt, dass ich mit dir spreche? Ich habe Angst, dass ich meine Stelle verliere und nirgends mehr arbeiten kann.
 > 내가 너와 이야기한다는 걸 그분이 알게 되면? 직장을 잃고 어디서도 일하지 못할까 봐 두려워.
@@ -189,6 +207,12 @@
 
 **VERKÄUFER:** Danke, sehr freundlich. Drüben an den Stehtischen ist noch Platz, und bei dem Wetter essen die meisten ohnehin draußen.
 > 감사합니다, 정말 친절하시네요. 저쪽 스탠딩 테이블에 아직 자리 있어요. 이런 날씨에는 대부분 어차피 밖에서 먹어요.
+
+**JUDITH:** Die Currywurst riecht fantastisch. Sonst esse ich mittags nur einen Salat am Schreibtisch.
+> 커리부어스트 냄새가 환상적이네. 평소 점심은 책상에서 샐러드만 먹거든.
+
+**HANNA:** Dann ist heute dein Ausnahmetag. Nach so einem Vormittag haben wir uns etwas Warmes verdient.
+> 그럼 오늘은 네 예외의 날이네. 이런 오전을 보냈으면 따뜻한 걸 먹을 자격이 있어.
 
 **JUDITH:** Sag mal, Hanna, wie willst du Kühne heute Nachmittag führen? Du hast mir einmal erzählt, dass du eine Methode bevorzugst, bei der man möglichst wenig fragt.
 > 한나, 오늘 오후 퀴네를 어떻게 이끌 거야? 가능한 한 적게 묻는 방법을 선호한다고 말한 적 있잖아.
@@ -259,6 +283,12 @@
 
 **KÜHNE:** Das weiß ich nicht genau. Ich vermute, es ging um die Gesellschafterverträge der Stiftung und die Beraterverträge, aber ich habe nie Einsicht in diese Dokumente gehabt.
 > 정확히는 몰라요. 재단의 출자자 계약과 자문 계약인 것 같지만 그 문서들을 본 적은 없습니다.
+
+**HANNA:** Das ist in Ordnung, Sie müssen nichts vermuten, was Sie nicht gesehen haben.
+> 괜찮습니다, 직접 보지 않은 것을 추측하실 필요는 없어요.
+
+**KÜHNE:** Danke, das beruhigt mich. Ich möchte nichts sagen, was ich später nicht belegen kann.
+> 감사합니다, 마음이 놓이네요. 나중에 입증할 수 없는 말은 하고 싶지 않아요.
 
 **HANNA:** Wenn Sie jetzt versuchen, die Ereignisse in umgekehrter Reihenfolge zu erzählen, was geschah nach dem Gespräch auf dem Flur?
 > 이제 사건들을 거꾸로 이야기해 보신다면, 복도 대화 뒤에는 어떤 일이 있었나요?

@@ -132,6 +132,12 @@
 **YUSUF:** Ich habe die Kanzlei aus alten Einträgen zusammengebaut: Briefkopf, Handelsregisterauszug, eine Telefonnummer mit Anrufbeantworter. Alles läuft auf eine Briefkastenfirma, die wir kontrollieren.
 > 이전 기록으로 법률 사무소를 짜 맞췄어. 편지지, 상업등기부 초본, 자동응답기가 있는 전화번호. 전부 우리가 통제하는 페이퍼 컴퍼니로 연결돼.
 
+**HANNA:** Und der Anrufbeantworter, wer spricht darauf?
+> 그리고 자동 응답기에는 누가 말하는 거야?
+
+**YUSUF:** Eine Computerstimme, die nur die Öffnungszeiten ansagt. Wer dort anruft, hört nichts, was man später gegen jemanden verwenden könnte.
+> 컴퓨터 음성이 영업시간만 안내해. 거기에 전화하는 사람은 나중에 누구에게 불리하게 쓰일 만한 말을 전혀 듣지 않아.
+
 **HANNA:** Wichtig ist, dass wir nichts Echtes gefährden. Die Anfrage darf nicht nach einer Falle riechen, aber auch keinen echten Auftraggeber vortäuschen, der später in Schwierigkeiten gerät.
 > 중요한 건 진짜인 것을 위험하게 하지 않는 거야. 문의는 함정 냄새가 나면 안 되지만, 나중에 곤란해질 실제 의뢰인을 가장해서도 안 돼.
 
@@ -182,6 +188,12 @@
 **APOTHEKERIN:** Wenn die Schmerzen länger als drei Tage anhalten oder Sehstörungen dazukommen, ja. Trinken Sie am besten auch viel Wasser, bei Anspannung hilft das oft mehr als jede Tablette.
 > 통증이 사흘 넘게 이어지거나 시야 장애가 더해지면 그래요. 물을 많이 마시는 것도 좋아요, 긴장 상태에서는 어떤 알약보다 더 도움이 되곤 해요.
 
+**HANNA:** Ich sitze den ganzen Tag vor dem Bildschirm. Kann das auch von den Augen kommen?
+> 저는 하루 종일 화면 앞에 앉아 있어요. 눈 때문일 수도 있나요?
+
+**APOTHEKERIN:** Ja, das kommt häufig vor. Machen Sie zwischendurch eine Pause und schauen Sie aus dem Fenster in die Ferne, das entspannt die Augen.
+> 네, 자주 있는 일이에요. 중간중간 쉬면서 창밖 먼 곳을 바라보세요, 그러면 눈이 쉬어요.
+
 **HANNA:** Das probiere ich aus. Ich möchte auch ein Rezept für meine Mutter abholen, sie hat gestern angerufen und gesagt, es sei hinterlegt, auf den Namen Becker.
 > 해 볼게요. 그리고 어머니의 처방약도 찾아가고 싶어요, 어제 전화로 처방전이 Becker라는 이름으로 맡겨져 있다고 하셨어요.
 
@@ -213,6 +225,12 @@
 
 **PAUL:** Soeben telefoniert. Er hat mir geantwortet, dass er am Dienstag zu Kreller fährt, um Material abzuholen, und dass er die Sache dabei erwähnen wird. Von meiner Seite ist die Information draußen.
 > 방금 통화했어. 화요일에 자료를 가지러 Kreller에게 가는 길에 그 이야기를 꺼내겠다고 답했어. 내 쪽에서는 정보가 나갔어.
+
+**HANNA:** Und wie hat er auf die Kistennummer reagiert? Hat er nachgefragt?
+> 그 상자 번호에 그는 어떻게 반응했어? 되물었어?
+
+**PAUL:** Er wollte nur wissen, ob die Sache gefährlich sei. Ich habe gesagt, es sei bloß eine Lieferung, und er hat die Nummer noch einmal wiederholt, damit er sie nicht vergisst.
+> 위험한 일이냐고만 묻더군. 그냥 물건 운송일 뿐이라고 했더니, 잊지 않으려고 번호를 한 번 더 되뇌었어.
 
 **YUSUF:** Wunderbar. Dann haben wir die erste Fassung in Bewegung, die zweite geht morgen früh raus, und die dritte steht schon im Briefkasten der Anwaltsfirma.
 > 훌륭해. 그럼 첫 번째 판본은 움직이고 있고, 두 번째는 내일 아침 나가고, 세 번째는 이미 법률 사무소 우편함에 있어.
@@ -272,6 +290,12 @@
 
 **PAUL:** Gib her. Aber unter dem Vorbehalt, dass du es nachher nicht in die Spesenabrechnung schreibst.
 > 이리 줘. 하지만 나중에 경비 정산서에 쓰지 않는다는 조건으로.
+
+**YUSUF:** Abgemacht, ich schreibe es unter Verpflegung der Observation, das klingt dienstlich genug.
+> 좋아, 감시 근무 식비 항목으로 적을게. 업무용으로는 충분히 그럴듯하게 들리잖아.
+
+**PAUL:** Das klingt schon wieder zu ehrlich für eine Spesenabrechnung. Aber gut, ich schaue weg.
+> 그건 또 경비 정산서로는 너무 솔직하게 들리는데. 뭐, 못 본 척할게.
 
 **HANNA:** Psst, ich glaube, da kommt etwas. Auf der Zufahrt sind Scheinwerfer, und sie fahren langsam.
 > 쉿, 뭔가 오는 것 같아. 진입로에 전조등이 보이는데 천천히 오고 있어.
@@ -389,6 +413,12 @@
 
 **HANNA:** Dafür brauche ich einen richterlichen Beschluss, den holt Judith. Das dauert zwei bis drei Tage.
 > 그러려면 판사의 결정이 필요한데, Judith가 받아올 거예요. 이삼 일 걸려요.
+
+**KONRAD:** Dann nutze die Zeit für die Auswertung der Aufnahmen. Gerade bei der Zeitleiste zählt jede Minute, die du jetzt sauber festhältst.
+> 그럼 그 시간에 녹화물 분석을 해. 특히 시간표에서는 지금 깔끔하게 기록해 두는 1분 1분이 중요해.
+
+**HANNA:** Das mache ich morgen als Erstes mit Yusuf. Ich schreibe mir auf, welche Aufnahme zu welcher Uhrzeit gehört, damit später nichts durcheinandergerät.
+> 내일 제일 먼저 유수프와 할게. 어떤 녹화가 몇 시 것인지 적어 둬서 나중에 뒤섞이지 않게 하려고.
 
 **KONRAD:** Dann hast du genug Zeit, ordentlich zu schlafen. Und noch etwas, Hanna: Sei gnädig mit dir. Du hast heute einen sauberen Versuchsaufbau gemacht, und die meisten hätten nach dem ersten Misserfolg aufgegeben.
 > 그러면 제대로 잘 시간이 충분하겠구나. 그리고 하나 더, 한나. 너 자신에게 너그러워져라. 오늘 깔끔한 실험을 설계했고, 대부분은 첫 실패 후 포기했을 거다.

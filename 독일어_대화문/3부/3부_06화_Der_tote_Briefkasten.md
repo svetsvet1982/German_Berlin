@@ -38,6 +38,12 @@
 **YUSUF:** Genau. Kein Band bedeutet: nichts abholen, nach Hause gehen und nicht an der Bank vorbeigehen. Ich bin ab neun Uhr in der Nähe, aber ich bleibe außer Sicht, damit niemand uns beide zusammen sieht.
 > 맞아. 테이프가 없으면 아무것도 가져오지 말고 집에 가서 벤치 옆으로는 지나가지도 마. 9시부터 근처에 있겠지만, 우리 둘이 같이 보이지 않게 시야 밖에 있을게.
 
+**HANNA:** Verstanden: kein Band, kein Halt an der Bank. Ich merke mir das, auch wenn ich schon schniefe.
+> 알겠어, 띠가 없으면 벤치에 멈추지 않는다. 벌써 훌쩍이고 있어도 기억해 둘게.
+
+**YUSUF:** Gut. Und wenn du unsicher bist, gehst du lieber einmal zu oft vorbei als einmal zu wenig.
+> 좋아. 그리고 확신이 없으면 한 번 모자라게 지나가느니 한 번 더 지나가.
+
 **HANNA:** Gut. Ich ziehe noch kurz die Jacke an, dann gehe ich los. Und Yusuf, wenn ich zwischendurch huste, heißt das nicht, dass etwas schiefgeht.
 > 좋아. 재킷 입고 바로 출발할게. 그리고 유수프, 가는 중에 기침해도 뭔가 잘못됐다는 뜻은 아니야.
 
@@ -82,6 +88,12 @@
 **APOTHEKERIN:** Dann empfehle ich Ihnen Paracetamol gegen Kopfschmerzen, nicht mehr als vier Tabletten am Tag, und für den Hals Lutschtabletten mit Salbei. Die Nase können Sie mit einem Spray abschwellen lassen, aber bitte höchstens sieben Tage lang.
 > 그럼 두통엔 파라세타몰을 권해요. 하루 네 알을 넘기지 마시고, 목에는 세이지 로젠지를 드세요. 코는 스프레이로 가라앉힐 수 있지만 최대 7일까지만 쓰세요.
 
+**HANNA:** Wie oft darf ich das Spray benutzen?
+> 스프레이는 얼마나 자주 써도 되나요?
+
+**APOTHEKERIN:** Höchstens dreimal am Tag und nicht länger als eine Woche, sonst gewöhnt sich die Nase daran.
+> 하루 최대 세 번, 일주일을 넘기지 마세요. 안 그러면 코가 거기에 익숙해져 버립니다.
+
 **HANNA:** Wird mich das müde machen?
 > 졸리게 하나요?
 
@@ -123,6 +135,12 @@
 **KIOSKVERKÄUFER:** Nur das Stück vor der Brücke, wegen der Läufer, die dort um zehn eine Wohltätigkeitsrunde starten. Danach ist der Weg wieder frei. Sie gehen am besten bis zehn auf der anderen Seite.
 > 다리 앞 구간만이에요. 10시에 자선 달리기를 출발해서요. 그 후엔 다시 열려요. 10시까지는 반대편으로 가시는 게 좋아요.
 
+**HANNA:** Und wo kann ich bis zehn am besten warten, ohne im Weg zu stehen?
+> 그럼 10시까지 방해되지 않게 기다리기엔 어디가 제일 좋을까요?
+
+**KIOSKVERKÄUFER:** Gehen Sie auf die andere Uferseite, dort gibt es Sitzplätze am Wasser, und die Läufer kommen Ihnen nicht in die Quere.
+> 강 건너편으로 가세요. 물가에 앉을 자리가 있고 달리는 사람들이 방해하지 않아요.
+
 **HANNA:** Das ist gut zu wissen. Die vielen Läufer sind bei der Abholung hilfreich, in der Menge fällt man weniger auf. Danke und einen schönen Tag.
 > 알아 두면 좋겠네요. 달리는 사람이 많으면 수거할 때 도움이 돼요, 군중 속에서는 눈에 덜 띄니까요. 고맙습니다, 좋은 하루 보내세요.
 
@@ -160,6 +178,12 @@
 
 **YUSUF:** Gut. Du bist jetzt zehn Schritte vor dem Birnbaum. Ich sehe dich nicht, aber ich höre dein Husten. Das ist meines Wissens ein trockenes Husten, also alles gut.
 > 좋아. 배나무까지 이제 열 걸음이야. 널 볼 순 없지만 기침 소리는 들려. 내가 알기론 마른기침이니까 괜찮은 거지.
+
+**HANNA:** Mein Herz klopft, obwohl ich das schon oft geübt habe. Das nervt mich ein bisschen.
+> 이걸 이미 여러 번 연습했는데도 심장이 뛰어. 그게 좀 짜증 나.
+
+**YUSUF:** Das ist normal. Atme ruhig und denk an die Latten, nicht an die Leute.
+> 정상이야. 침착하게 숨 쉬고 사람들 말고 널빤지만 생각해.
 
 **HANNA:** Alles gut. Ich setze mich auf die Bank, auf die Wasserseite, packe die Thermoskanne aus und schenke mir Tee ein. Der Dampf ist herrlich gegen die Nase.
 > 괜찮아. 물가 쪽 벤치에 앉아서 보온병을 꺼내 차를 따르고 있어. 증기가 코에 정말 좋아.
@@ -213,6 +237,12 @@
 
 **HANNA:** Das ist die Beweismittelkette. Judith wird sich freuen, wenn wir ihr nicht erklären müssen, was ein Hash ist.
 > 증거 보관 연속성이네. 유디트에게 해시가 뭔지 설명하지 않아도 되면 기뻐하겠다.
+
+**YUSUF:** Genau. Jeder Schritt wird mit Uhrzeit protokolliert: wer die Karte in der Hand hatte, wann und wozu.
+> 맞아. 모든 단계가 시각과 함께 기록돼. 누가 카드를 들고 있었는지, 언제, 무슨 목적이었는지.
+
+**HANNA:** Dann trage ich mich als Erste aus unserem Team ein. Alles, was danach passiert, soll lückenlos nachvollziehbar sein.
+> 그럼 우리 팀에서는 내가 첫 번째로 이름을 적을게. 그 뒤에 일어나는 일은 전부 빈틈없이 추적 가능해야 해.
 
 **YUSUF:** So, die Karte ist gelesen. Es gibt zwei Dateien. Eine ist ein Scan mit sieben Seiten, die andere eine Textdatei mit dem Namen »Notizen für mich«. Ich öffne zuerst den Scan.
 > 카드를 읽었어. 파일은 두 개야. 하나는 7쪽짜리 스캔이고, 다른 하나는 "내 메모"라는 이름의 텍스트 파일이야. 스캔부터 열게.
@@ -341,6 +371,12 @@
 **HANNA:** Hmm, wirklich gut. Zu viel Salz ist es auch nicht. Ich nehme noch einen Löffel.
 > 음, 정말 맛있다. 소금도 많지 않고. 한 숟가락 더 먹을게.
 
+**YUSUF:** Sag das bloß meiner Mutter, sonst glaubt sie, ich hätte ihr Rezept ruiniert.
+> 우리 어머니께는 말하지 마, 안 그러면 내가 레시피를 망쳤다고 생각하실 테니까.
+
+**HANNA:** Ich schreibe ihr eine Karte. Ein Mann, der für eine Erkältete kocht, verdient eine Zeugin.
+> 내가 카드를 써 드릴게. 감기 걸린 사람을 위해 요리하는 남자에게는 증인이 필요하니까.
+
 **YUSUF:** Ich habe übrigens noch einmal in die Metadaten geschaut. Der Scan stammt von einem Gerät, das im Erdgeschoss in der Beratungsfirma in der Schweriner Hafenstraße steht. Möllers Kopie wurde also dort gescannt, bevor er sie bekam.
 > 참고로 메타데이터를 다시 봤어. 스캔은 슈베린 하펜 거리의 자문 회사 1층에 있는 기기에서 나왔어. 그러니 묄러의 사본은 그에게 전달되기 전에 거기서 스캔됐어.
 
@@ -405,6 +441,12 @@
 
 **YUSUF:** Das ist die Antwort einer Prokuristin, die beschäftigt ist und nichts ahnt. Ich schicke sie um zehn ab, damit es nicht wie Sofortreaktion aussieht.
 > 바쁘고 아무것도 모르는 지배인의 답장이네. 즉각 반응처럼 보이지 않도록 10시에 보낼게.
+
+**HANNA:** Genau. Je ruhiger wir klingen, desto weniger muss Seidel überlegen, ob wir etwas wissen.
+> 맞아. 우리가 차분하게 들릴수록 자이델이 우리가 뭘 아는지 따져 볼 일이 줄어들어.
+
+**YUSUF:** Und ich lege die Mail samt Kopfzeilen ab, falls Judith sie später braucht.
+> 그리고 주디트가 나중에 필요할 수 있으니 메일을 헤더까지 함께 보관해 둘게.
 
 **HANNA:** Und ich rufe Konrad an, bevor ich mich an etwas erinnere, was ich nicht vergessen sollte: Möller hat heute den ersten Tag als Seidels Berater. Wenn er klug ist, wird er nichts tun. Wenn er mutig ist, wird er etwas tun.
 > 그리고 잊으면 안 될 걸 기억하기 전에 콘라트에게 전화할게. 묄러는 오늘이 자이델의 자문역으로서 첫날이야. 영리하다면 아무것도 하지 않을 거고, 용감하다면 뭔가 할 거야.

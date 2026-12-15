@@ -57,6 +57,12 @@
 **LOTTE:** Sie dürfen den Koffer auf den Tisch stellen, aber ich öffne ihn selbst. Handschuhe liegen dort drüben. Und noch etwas, bevor ich anfange, meine Herrschaften: «Sehen Sie genau hin.» Das ist mein einziger Grundsatz. Das Auge ist der erste Sensor, und die meisten Menschen benutzen es nur halb.
 > 가방은 탁자 위에 두셔도 되지만 제가 직접 열겠습니다. 장갑은 저쪽에 있어요. 시작하기 전에 한 가지, 두 분. 「자세히 보세요.」 이게 제 유일한 원칙입니다. 눈은 첫 번째 센서인데 대부분의 사람은 그걸 절반만 씁니다.
 
+**HANNA:** Danke, wir halten uns an Ihre Regeln. Yusuf zieht die Handschuhe an, und ich fasse das Blatt nicht an, solange Sie nicht dazu auffordern.
+> 고맙습니다, 박사님의 규칙을 따르겠습니다. 유수프가 장갑을 끼고, 저는 박사님이 말씀하시기 전에는 종이에 손대지 않겠습니다.
+
+**LOTTE:** Das ist vernünftig. Die meisten meiner Auftraggeber wollen zuerst ein Ergebnis und erst danach wissen, wie es zustande kam. Bei mir ist die Reihenfolge umgekehrt.
+> 현명하세요. 제 의뢰인 대부분은 먼저 결과를 원하고 그게 어떻게 나왔는지는 나중에야 알고 싶어 해요. 저는 순서가 반대입니다.
+
 ## Szene 3 — Die Untersuchung · 같은 날 정오 전, 공방의 검사대
 
 **LOTTE:** Zunächst das Gewicht und die Maße. Format, Grammatur, Stärke. Eine Grammatur von achtzig Gramm pro Quadratmeter ist heute üblich, in den fünfziger Jahren nahm man oft schwereres Papier für Dokumente dieser Art. Hier haben wir genau achtzig. Das ist schon einmal auffällig.
@@ -73,6 +79,12 @@
 
 **LOTTE:** Gut beobachtet. Das ist das Zeichen einer Papiermühle in Süddeutschland. Die Mühle hat das Zeichen seit 1953 geführt, aber sie hat im Jahr 1991 den Stoffauflauf umgebaut, und seither sind die Kettlinien enger. Sehen Sie die Streifen im Durchlicht? Der Abstand beträgt hier nur etwa zwölf Millimeter. Vor 1991 waren es rund vierundzwanzig.
 > 잘 관찰하셨어요. 남독일 제지 공장의 표식이에요. 이 공장은 1953년부터 이 표식을 썼는데 1991년에 초지 설비를 개조했고, 그 뒤로 체인 라인 간격이 좁아졌어요. 투과광에서 줄무늬가 보이시죠? 여기서는 간격이 겨우 12밀리미터 정도예요. 1991년 이전에는 약 24밀리미터였습니다.
+
+**YUSUF:** Zwölf statt vierundzwanzig Millimeter, das kann ich sogar selbst nachzählen. Das ist ein Argument, das auch ein Laie versteht.
+> 24밀리미터가 아니라 12밀리미터라니, 저도 직접 세어 볼 수 있겠어요. 비전문가도 이해할 수 있는 논거네요.
+
+**LOTTE:** Deshalb zeige ich es Ihnen im Durchlicht, bevor ich es behaupte. Ein Befund, den man nicht vorzeigen kann, ist nur eine Meinung.
+> 그래서 주장하기 전에 투과광으로 보여 드리는 거예요. 내보일 수 없는 소견은 의견에 불과합니다.
 
 **HANNA:** Das heißt, das Blatt wurde frühestens 1991 hergestellt, obwohl das Dokument selbst auf 1958 datiert ist?
 > 그 말은 문서 자체는 1958년 날짜인데 종이는 빨라야 1991년에 만들어졌다는 거죠?
@@ -150,6 +162,12 @@
 
 **HANNA:** Danke, Ines. Du bist eine gute Freundin und eine noch bessere Archivarin. Schick mir bitte die Seitenzahlen der Materialdatenbank, dann gebe ich sie an Frau Brenner weiter.
 > 고마워, 이네스. 넌 좋은 친구이고 더 좋은 아키비스트야. 자료 데이터베이스의 페이지 번호를 보내 줘. 브렌너 박사님께 전달할게.
+
+**INES:** Die Seiten schicke ich dir, sobald dein Formular bei mir eingegangen ist. Vorher kopiere ich nichts, auch nicht für dich.
+> 서식이 내게 도착하는 대로 페이지를 보내 줄게. 그 전에는 아무것도 복사하지 않아, 너한테도 마찬가지야.
+
+**HANNA:** Das erwarte ich auch gar nicht. Das Formular ist heute Nachmittag bei dir, und ich bedanke mich schon jetzt für deine Geduld.
+> 기대하지도 않아. 서식은 오늘 오후에 네게 도착할 테니 인내심에 미리 고마워.
 
 ## Szene 5 — Die Stiftungsstruktur · 같은 날 이른 오후, 공방의 큰 테이블
 
@@ -328,6 +346,9 @@
 **HANNA:** Ich habe einen Beutel. Hier, bitte, zehn Euro. Behalten Sie den Rest, ich wünsche Ihnen einen schönen Samstag.
 > 장바구니 있어요. 여기 10유로요. 나머지는 가지세요, 즐거운 토요일 보내세요.
 
+**GEMÜSEHÄNDLER:** Vielen Dank, das ist sehr nett! Dann lege ich Ihnen die Petersilie obenauf, damit sie nicht gedrückt wird. Die ist empfindlich.
+> 정말 감사합니다, 친절하시네요! 파슬리는 눌리지 않게 맨 위에 올려 드릴게요. 연약하거든요.
+
 **GEMÜSEHÄNDLER:** Noch etwas für den Salat? Ich habe frischen Dill und Radieschen, gestern Abend geerntet. Die Radieschen sind heute besonders knackig.
 > 샐러드에 더 필요한 건 없으세요? 어제 저녁에 수확한 신선한 딜과 래디시가 있어요. 래디시가 오늘 특히 아삭해요.
 
@@ -361,6 +382,9 @@
 **KÄSEHÄNDLERIN:** Leider nur bar. Der Automat ist heute kaputt. Es sind zwölf Euro fünfzig, und der nächste Geldautomat ist gleich hinter der Kirche.
 > 죄송하지만 현금만 돼요. 오늘 단말기가 고장이에요. 12유로 50센트이고, 가장 가까운 ATM은 교회 바로 뒤에 있어요.
 
+**YUSUF:** Das ist ungünstig, ich habe nur ein paar Münzen dabei. Hanna, hast du zufällig Bargeld?
+> 곤란하네요, 저는 동전 몇 개밖에 없어요. 한나, 혹시 현금 있어?
+
 **HANNA:** Ich leihe dir das Geld, Yusuf, sonst stehst du in zwanzig Minuten wieder hier. Hier sind fünfzehn. Gib mir den Rest zurück und lass dir nichts einfallen.
 > 내가 빌려줄게, 유수프. 안 그러면 20분 뒤에 또 여기 서 있겠지. 여기 15유로야. 거스름돈은 돌려줘, 딴 생각 하지 말고.
 
@@ -380,6 +404,12 @@
 
 **YUSUF:** Genau. Ich habe den Kontrast angehoben und das Rauschen reduziert. Die Schritte stehen in einem Protokoll, jede Änderung ist rückgängig zu machen, ich habe es Frau Brenners Regeln entsprechend gemacht. Hier unten, siehst du eine Reihe von Zeichen? Acht von zwölf Ziffern kann ich lesen.
 > 맞아. 대비를 높이고 잡음을 줄였어. 단계는 모두 기록에 남겼고 변경은 전부 되돌릴 수 있어, 브렌너 박사님의 규칙에 맞춰서 했어. 여기 아래쪽에 문자열 보여? 열두 자리 중 여덟 자리는 읽을 수 있어.
+
+**HANNA:** Und das Originalbild hast du dabei unverändert gelassen? Frau Brenner würde sonst jeden weiteren Schritt anzweifeln.
+> 그리고 원본 영상은 그대로 두었니? 안 그러면 박사님이 이후 모든 단계를 의심하실 거야.
+
+**YUSUF:** Ja, das Rohbild liegt schreibgeschützt auf dem Laufwerk, und ich arbeite ausschließlich auf der Kopie. Jede Version hat eine eigene Nummer im Protokoll.
+> 응, 원본 영상은 쓰기 금지 상태로 드라이브에 있고 나는 사본으로만 작업해. 각 버전은 기록에 고유 번호가 있어.
 
 **HANNA:** Behalte sie für dich, bis Herr Albrecht sie sieht. Ich möchte nicht, dass wir vorschnell etwas hineinlesen. Wie sicher sind die acht Ziffern?
 > 알브레히트 씨가 볼 때까지 너만 알고 있어. 우리가 성급하게 뭔가를 끼워 넣어 읽는 건 원치 않아. 그 여덟 자리는 얼마나 확실해?

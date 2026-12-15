@@ -40,6 +40,12 @@
 **PASSANTIN:** Nein, die Tageskarte ist sofort gültig, sobald Sie bezahlt haben. Drücken Sie hier auf «Tageskarte», dann wählen Sie die Zone und zahlen mit Karte oder Münzen.
 > 아니요, 일일권은 결제하는 즉시 유효해요. 여기서 «Tageskarte»를 누르고 구역을 선택한 다음 카드나 동전으로 내시면 됩니다.
 
+**HANNA:** Gilt die Karte auch am Abend für die Rückfahrt, oder nur für den Vormittag?
+> 그 표는 저녁 귀가에도 유효한가요, 아니면 오전에만 유효한가요?
+
+**PASSANTIN:** Sie gilt den ganzen Tag, so oft Sie fahren wollen, auch abends. Sie müssen sie nur gut aufbewahren, falls kontrolliert wird.
+> 하루 종일, 원하는 만큼 탈 수 있어요, 저녁에도요. 검표가 있을 수 있으니 잘 보관만 하세요.
+
 **HANNA:** Ich zahle für uns beide, das geht auf die Dienstreise. Schauen Sie, der Automat gibt die Karten tatsächlich aus, ich bin gerührt.
 > 둘 몫을 내가 낼게, 출장비로 처리할 거야. 보세요, 기계가 정말로 표를 내주네요, 감동이에요.
 
@@ -99,6 +105,12 @@
 **JUDITH:** Ein Rechtsanwalt im Namen der Stiftung Zwölf Linden. Die Beschwerde hat aber keine aufschiebende Wirkung, das hat die Staatsanwältin gestern Abend schriftlich festgestellt.
 > 재단 «Zwölf Linden»의 이름으로 변호사가 냈어. 하지만 그 이의는 집행정지 효력이 없다고 검사가 어젯밤 서면으로 확인했어.
 
+**HANNA:** Und was bedeutet das für uns, wenn die Beschwerde nicht aufschiebend wirkt?
+> 그 이의가 집행을 막지 못한다면 우리에게는 무슨 의미야?
+
+**JUDITH:** Dass wir heute wie geplant öffnen dürfen. Über die Beschwerde wird erst später entschieden, und bis dahin gilt der Beschluss.
+> 오늘 계획대로 열 수 있다는 뜻이야. 이의에 대한 결정은 나중에 나고, 그때까지는 이 결정이 유효해.
+
 **KELLNERIN:** So, hier kommt Ihr Frühstück. Der Espresso ist heiß, das Rührei ebenfalls, bitte vorsichtig.
 > 자, 아침 식사 나왔습니다. 에스프레소도 뜨겁고 스크램블드에그도 뜨거우니까 조심하세요.
 
@@ -156,6 +168,12 @@
 
 **BACHMANN:** Ich werde die Papiere von unserer Rechtsabteilung prüfen lassen, das ist reine Routine. Frau Keller am Empfang trägt Sie in das Besucherjournal ein, und Sie bekommen Besucherausweise mit Foto.
 > 서류는 저희 법무팀에서 검토하게 하겠습니다, 완전히 형식적인 절차예요. 접수처의 Keller 씨가 방문 일지에 기록하고 사진이 있는 방문증을 발급해 드릴 겁니다.
+
+**HANNA:** Wie lange wird die Prüfung ungefähr dauern? Die Staatsanwältin trifft ja bald ein.
+> 그 검토는 대략 얼마나 걸릴까요? 검사님이 곧 도착하실 텐데요.
+
+**BACHMANN:** Nicht lange, nur wenige Minuten. Unsere Juristin sitzt gleich im Nebenzimmer, und wir wollen Sie nicht länger warten lassen als nötig.
+> 오래 걸리지 않습니다, 몇 분이면 돼요. 저희 법무 담당자가 바로 옆방에 있고, 필요 이상으로 기다리시게 하고 싶지 않습니다.
 
 **MITARBEITERIN:** Bitte tragen Sie hier Name, Uhrzeit und Anlass ein. Das Journal wird von uns mindestens zehn Jahre aufbewahrt, auch das ist vorgeschrieben.
 > 여기에 이름, 시각, 방문 목적을 적어 주세요. 이 일지는 저희가 최소 십 년간 보관하는데, 그것도 규정이에요.
@@ -235,6 +253,12 @@
 
 **HANNA:** Während Sie das tun, fotografiere ich das Schloss und die Tür von allen Seiten. So können wir später beweisen, dass nichts aufgebrochen wurde.
 > 그동안 저는 자물쇠와 문을 모든 각도에서 촬영하겠습니다. 그래야 나중에 아무것도 부서지지 않았다는 걸 증명할 수 있으니까요.
+
+**JUDITH:** Ich frage mich, wie sicher wir sein können, dass das Siegel wirklich unberührt war. Das Wachbuch ist ein gutes Zeugnis, aber ich hätte es gern später in Kopie.
+> 그 봉인이 정말 건드려지지 않았는지 얼마나 확신할 수 있을까. 경비 일지는 좋은 증거지만, 나중에 사본으로 갖고 싶어.
+
+**HANNA:** Das nehme ich ins Protokoll auf. Eine Kopie des Wachbuchs gehört zu den Unterlagen, die wir ohnehin anfordern werden.
+> 조서에 넣어 둘게. 경비 일지 사본은 어차피 우리가 요청할 서류에 들어가.
 
 **BACHMANN:** Wenn Sie so weit sind, drehen wir beide Schlüssel gleichzeitig. Auf drei, Herr Berger: drei, zwei, eins, jetzt.
 > 준비되시면 두 열쇠를 동시에 돌리겠습니다. Berger 씨, 셋에 맞춰서요. 셋, 둘, 하나, 지금.
@@ -411,6 +435,12 @@
 
 **HANNA:** Mir ging es genauso, als das Papier aufging. Ein Bild kann für eine Familie viel mehr sein als ein Preis in einem Katalog.
 > 종이가 펼쳐질 때 나도 그랬어. 그림은 한 가족에게 카탈로그의 가격보다 훨씬 더 큰 의미일 수 있어.
+
+**JUDITH:** Ich habe vorhin an Frau Beermann gedacht, als du das Bild beschrieben hast. Sie wird kaum glauben, dass es so klein ist.
+> 네가 그림을 묘사할 때 베어만 부인이 떠올랐어. 그렇게 작다는 걸 믿기 어려워하실 거야.
+
+**HANNA:** Ich glaube, sie wird es als Erstes berühren wollen. Aber vorher muss es durch das ganze Verfahren, und das dauert.
+> 그분은 아마 제일 먼저 만져 보고 싶어 하실 거야. 하지만 그 전에 절차 전체를 거쳐야 하고, 그건 시간이 걸려.
 
 **JUDITH:** Und jetzt haben wir ein Hauptbuch mit zwei Unterschriften und eine Datei, die lügt. Das ist mehr, als ich vor einer Woche zu hoffen gewagt hätte.
 > 그리고 이제 서명이 두 개인 원장과 거짓말하는 파일이 있네. 일주일 전에는 바라지도 못했던 것보다 많아.

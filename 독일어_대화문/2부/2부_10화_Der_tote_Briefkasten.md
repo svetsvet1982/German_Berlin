@@ -40,6 +40,12 @@
 **TOMÁŠ:** Weil sie zu viel verrät und zu wenig. Wer eine Schreibmaschine verkauft, nennt eine Straße und eine Telefonnummer, keine Tramlinie und keine Parkinsel. Außerdem steht die Zeitspanne fest, und das ist heute. Deshalb habe ich Sie so früh geweckt.
 > 너무 많이 알려 주면서 너무 적게 알려 주니까요. 타자기를 파는 사람은 도로명과 전화번호를 적지, 트램 노선과 공원 섬을 적지 않습니다. 게다가 시간대가 정해져 있는데, 그게 오늘이에요. 그래서 이른 시간에 깨운 겁니다.
 
+**HANNA:** Heute also schon. Dann bleibt uns kaum Zeit zur Vorbereitung, aber immerhin haben wir zwei Stunden, von elf bis dreizehn Uhr.
+> 오늘이라니요. 그럼 준비할 시간이 거의 없지만, 그래도 11시부터 13시까지 두 시간은 있네요.
+
+**TOMÁŠ:** Genau. Bis dahin müssen wir die Insel einmal in Ruhe ansehen, ohne dass es nach Ansehen aussieht. Darum erkläre ich Ihnen unterwegs alles Weitere.
+> 맞습니다. 그때까지 섬을 한 번 차분히 살펴봐야 하는데, 살펴보는 티를 내서는 안 되죠. 그래서 나머지는 가는 길에 설명드리겠습니다.
+
 **HANNA:** Also kein Treffen, keine Nummer, nur ein Ort und ein Zeitfenster. Das gefällt mir. Wo auf der Insel genau, und was liegt dort für uns bereit?
 > 그러니까 만남도 번호도 없이 장소와 시간대만 있다는 거네요. 마음에 들어요. 섬의 정확히 어디고, 우리를 위해 뭐가 놓여 있죠?
 
@@ -79,6 +85,12 @@
 **TOMÁŠ:** Dann bin ich ein genervter Anwalt, der keine Zeit hat und Sie bittet, kurz zu warten. In Prag kennt mich jeder dritte Taxifahrer, das erledigt sich meistens von selbst.
 > 그럼 저는 시간이 없는 짜증 난 변호사로서 당신에게 잠깐 기다려 달라고 부탁합니다. 프라하에서는 택시 기사 셋 중 하나가 저를 알아서 대개 저절로 해결돼요.
 
+**HANNA:** Das beruhigt mich nur halb. Wenn jeder dritte Taxifahrer Sie kennt, kennt vielleicht auch jeder dritte Beobachter Ihr Gesicht.
+> 그 말에 절반만 안심이 되네요. 택시 기사 셋 중 하나가 당신을 안다면, 감시자 셋 중 하나도 당신 얼굴을 알지 모르니까요.
+
+**TOMÁŠ:** Ein berechtigter Einwand. Deshalb gehe ich heute nicht als bekannter Anwalt, sondern mit Mütze und gesenktem Kopf, wie einer, den niemand ansprechen will.
+> 타당한 지적입니다. 그래서 오늘은 유명한 변호사가 아니라 모자를 쓰고 고개를 숙인, 아무도 말 걸고 싶지 않은 사람처럼 다니겠습니다.
+
 **HANNA:** Dann übernehme ich die Rolle der geduldigen Übersetzerin, die auf ihr Honorar wartet. Ich habe sogar schon eine Antwort, falls man mich nach meinem Tagessatz fragt.
 > 그럼 저는 보수를 기다리는 인내심 있는 번역가를 맡을게요. 일당을 물어보는 경우를 대비한 답도 이미 준비했어요.
 
@@ -110,6 +122,12 @@
 
 **VERKÄUFERIN:** Sie müssen sie in der Bahn entwerten. Der gelbe Kasten steht gleich neben der Tür. Erst mit dem Stempel beginnt die Gültigkeit. Wenn Sie das vergessen, kostet die Kontrolle richtig viel.
 > 차 안에서 개찰하셔야 해요. 노란 기계가 문 바로 옆에 있어요. 도장이 찍혀야 유효 기간이 시작됩니다. 잊으시면 검표 때 벌금이 꽤 세요.
+
+**HANNA:** Danke für die Warnung. Gilt die Karte dann wirklich vierundzwanzig Stunden ab dem Stempel, auch wenn ich erst morgen früh wieder fahre?
+> 경고 감사합니다. 그럼 내일 아침에야 다시 타더라도 도장 찍은 때부터 정말 24시간 유효한가요?
+
+**VERKÄUFERIN:** Ja, genau vierundzwanzig Stunden ab dem Stempel. Wenn Sie heute um elf entwerten, fahren Sie bis morgen um elf damit.
+> 네, 도장 찍은 때부터 정확히 24시간이에요. 오늘 11시에 개찰하시면 내일 11시까지 쓰실 수 있습니다.
 
 **TOMÁŠ:** Das ist eine Warnung, die ich als Jurist gern wiederhole: Wer den Stempel vergisst, hat keinen Rechtsanspruch auf Nachsicht. Ich habe das schon dreimal erlebt.
 > 법률가로서 기꺼이 되풀이하고 싶은 경고네요. 도장을 잊은 사람에겐 선처를 요구할 법적 권리가 없습니다. 벌써 세 번이나 겪어 봤어요.
@@ -155,6 +173,12 @@
 **HANNA:** Und fünftens, das ist mir das Wichtigste: Wir bleiben in unserem Zeitfenster. Wer zu früh oder zu spät kommt, fällt auf. Das Fenster ist nicht zufällig so eng gewählt.
 > 다섯째, 저한테 제일 중요한 건 이거예요. 정해진 시간대를 지킨다. 너무 일찍 오거나 늦으면 눈에 띕니다. 그 시간대가 좁게 잡힌 건 우연이 아니에요.
 
+**TOMÁŠ:** Zwei Stunden sind für eine Übergabe eigentlich großzügig. Wenn Alena das Fenster so eng wählt, will sie vermutlich, dass außer uns niemand dort ist.
+> 두 시간이면 전달에는 사실 넉넉하죠. 알레나가 시간대를 이렇게 좁게 잡았다면 우리 말고는 아무도 거기 없기를 바라는 거겠죠.
+
+**HANNA:** Oder sie will verhindern, dass jemand den Ort vorher präpariert. Beides spricht für Vorsicht, und beides ist ein Grund, früh genug da zu sein.
+> 아니면 누가 미리 그 장소에 손을 쓰지 못하게 하려는 걸 수도 있고요. 둘 다 신중함을 뒷받침하고, 일찍 도착해야 할 이유이기도 하죠.
+
 **TOMÁŠ:** Sie lernen schnell. Darf ich als Anwalt noch einen sechsten Punkt hinzufügen? Wenn irgendetwas nicht stimmt, brechen wir ab, ohne zu diskutieren. Ein abgebrochener Versuch ist ein ärgerlicher Tag, ein falscher Schritt ist eine Akte bei der Polizei.
 > 빨리 배우시네요. 변호사로서 여섯 번째를 덧붙여도 될까요? 뭔가 맞지 않으면 토론 없이 중단합니다. 중단된 시도는 짜증 나는 하루일 뿐이지만, 잘못된 한 걸음은 경찰 서류가 됩니다.
 
@@ -163,6 +187,12 @@
 
 **TOMÁŠ:** Beides. In den Neunzigern habe ich als junger Anwalt Unterlagen für Mandanten übergeben, die ihren Namen nicht im selben Satz mit der Übergabe lesen wollten. Das war nicht immer legal, aber es war lehrreich. Mehr sage ich dazu nur mit Anwalt.
 > 둘 다입니다. 90년대에 젊은 변호사로서, 이름이 인도 사실과 한 문장에 나오는 걸 원치 않는 의뢰인들의 서류를 전달했어요. 늘 합법은 아니었지만 배운 건 많았습니다. 더 이상은 변호사를 동석시켜야 말씀드립니다.
+
+**HANNA:** Ich nehme an, das war ein Scherz, aber ich merke mir, dass Sie darin Übung haben. Das beruhigt mich fast.
+> 농담이라고 믿겠지만, 이 분야에 경험이 있다는 건 기억해 둘게요. 거의 안심이 되네요.
+
+**TOMÁŠ:** Beruhigen Sie sich nicht zu früh. Übung heißt nur, dass ich weiß, wie schnell etwas schiefgehen kann.
+> 너무 일찍 안심하진 마세요. 경험이 있다는 건 일이 얼마나 빨리 틀어질 수 있는지 안다는 뜻일 뿐입니다.
 
 **HANNA:** Und der Anwalt sind Sie selbst. Sehr praktisch. Wie erkennen wir überhaupt, dass der Briefkasten gefüllt ist? Steht das in der zweiten Mitteilung?
 > 그 변호사가 본인이시네요. 아주 실용적이군요. 그런데 우편함이 채워졌다는 건 어떻게 알죠? 두 번째 전갈에 있나요?
@@ -241,6 +271,12 @@
 **TOMÁŠ:** Ein vernünftiger Kompromiss zwischen Regel vier und Gewohnheit. Aber bitte keine Serienbilder. Ein Tourist knipst, ein Beobachter filmt.
 > 규칙 넷째와 습관 사이의 합리적인 타협이군요. 연사만은 하지 마세요. 관광객은 한 장씩 찍고, 감시자는 영상을 찍습니다.
 
+**HANNA:** Keine Sorge, ich halte das Telefon auf Brusthöhe und knipse nur einzelne Bilder, mit Pausen dazwischen. Das machen Touristen auch, wenn ihnen die Insel gefällt.
+> 걱정 마세요. 휴대폰을 가슴 높이로 들고 사이사이 쉬어 가며 한 장씩만 찍을게요. 섬이 마음에 들면 관광객도 그렇게 하니까요.
+
+**TOMÁŠ:** Gut. Und lächeln Sie dabei ruhig ab und zu, sonst sieht man Ihnen die Arbeit an.
+> 좋습니다. 가끔은 웃어 주세요. 안 그러면 일하고 있다는 게 티가 나니까요.
+
 **HANNA:** Wo genau liegt das Versteck? Der Mast allein genügt ja nicht, er ist nur das Signal.
 > 은닉처는 정확히 어디죠? 기둥만으로는 부족하죠. 그건 신호일 뿐이니까요.
 
@@ -253,6 +289,12 @@
 **TOMÁŠ:** Einverstanden. Husten ist mein Spezialgebiet, fragen Sie meine Mandanten. Eine Frage noch: Was machen wir, wenn das Fach leer ist?
 > 좋아요. 기침은 제 전문 분야입니다. 제 의뢰인들에게 물어보세요. 한 가지 더요. 칸이 비어 있으면 어떻게 하죠?
 
+**HANNA:** Dann husten Sie bitte nicht aus Höflichkeit, sondern nur, wenn wirklich etwas nicht stimmt. Sonst halte ich Sie für erkältet.
+> 그럼 예의상 기침하지 마시고 정말 뭔가 이상할 때만 하세요. 안 그러면 감기 걸리신 줄 알 테니까요.
+
+**TOMÁŠ:** Abgemacht. Ein kurzer, trockener Husten bedeutet Gefahr, alles andere ist Frühling.
+> 그러죠. 짧고 건조한 기침은 위험, 나머지는 그냥 봄이라는 뜻입니다.
+
 **HANNA:** Dann gehen wir ohne Szene weiter, als hätte ich nur einen losen Ziegel bemerkt, und besprechen das später bei einem Mittagessen. Leer heißt nicht unbedingt, dass jemand anderes schneller war.
 > 그럼 소란 없이 계속 걸어갑니다. 헐거운 벽돌을 본 것뿐인 척하고요. 나중에 점심 먹으면서 이야기하죠. 비어 있다고 해서 반드시 다른 사람이 먼저 가져갔다는 뜻은 아니니까요.
 
@@ -264,6 +306,12 @@
 
 **TOMÁŠ:** Jetzt ist es elf Uhr zwanzig. Sie haben noch vierzig Minuten. Gehen Sie, aber erst, wenn ich Ihnen mit dem Kopf ein Zeichen gebe. Ich sehe mich zuerst um.
 > 지금 11시 20분입니다. 40분 남았어요. 가세요, 하지만 제가 고개로 신호를 줄 때까지만요. 먼저 주변을 살펴볼게요.
+
+**HANNA:** Vierzig Minuten sind genug, wenn nichts dazwischenkommt. Ich gehe langsam, damit ich an der Mauer nicht atemlos wirke.
+> 방해만 없다면 40분이면 충분해요. 벽 앞에서 숨 가빠 보이지 않게 천천히 걸어갈게요.
+
+**TOMÁŠ:** Gut so. Und denken Sie an die Handschuhe, bevor Sie den Ziegel berühren. Das ist Regel drei, und die gilt auch für Anfänger mit Talent.
+> 좋습니다. 그리고 벽돌을 만지기 전에 장갑을 기억하세요. 그건 세 번째 규칙이고, 재능 있는 초보자에게도 적용됩니다.
 
 **HANNA:** Eine Frage zur Mauer: Was, wenn der Ziegel heute früh von jemand anderem gelockert wurde, etwa von Kindern oder einem Gärtner? Dann würde alles gleich aussehen, wäre aber nichts.
 > 담에 관한 질문이에요. 벽돌이 오늘 아침 아이들이나 정원사 같은 다른 사람 때문에 헐거워진 거라면요? 그러면 겉보기엔 똑같은데 아무것도 아니겠죠.

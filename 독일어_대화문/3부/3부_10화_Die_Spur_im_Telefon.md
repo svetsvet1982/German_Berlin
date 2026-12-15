@@ -26,6 +26,12 @@
 **YUSUF:** Er sitzt im Besprechungsraum und trinkt seinen dritten Kaffee. Sein Telefon liegt hier auf dem Tisch, in einem Beweismittelbeutel. Er hat gestern Abend die Einwilligungserklärung unterschrieben, sonst dürften wir es gar nicht anfassen.
 > 회의실에 앉아서 세 번째 커피를 마시고 있어. 그의 전화기는 여기 탁자 위에 증거물 봉투에 담겨 있고. 어젯밤 동의서에 서명했거든, 안 그러면 손도 못 대.
 
+**HANNA:** Die Unterschrift habe ich gestern auch gesehen. Ohne sie würde ich nicht einmal den Beutel öffnen, egal wie dringend die Lage ist.
+> 그 서명은 나도 어제 봤어. 그게 없으면 상황이 아무리 급해도 봉투조차 열지 않을 거야.
+
+**YUSUF:** Genau, und deshalb liegt die Kopie der Erklärung gleich neben dem Beutel. So kann später jeder nachvollziehen, dass alles freiwillig war.
+> 맞아, 그래서 동의서 사본이 봉투 바로 옆에 놓여 있어. 그러면 나중에 누구든 모든 게 자발적이었다는 걸 확인할 수 있지.
+
 **HANNA:** Gut. Dann machen wir alles sauber und dokumentieren jeden Schritt. Wenn das später vor Gericht landet, soll uns niemand vorwerfen, wir hätten Spuren verändert.
 > 좋아. 그럼 전부 깔끔하게 하고 모든 단계를 기록하자. 나중에 법정에 가게 되면 우리가 흔적을 바꿨다고 아무도 비난하지 못하게.
 
@@ -66,6 +72,12 @@
 
 **KRANZ:** Das ist mir wichtig, vielen Dank. Meine Informanten würden sofort verstummen, wenn sie wüssten, dass ein Geheimdienst mein Telefon in der Hand hat. Aber ich habe niemanden sonst, der das technisch beurteilen kann.
 > 그게 제게는 중요해요, 고맙습니다. 정보원들은 정보기관이 내 전화기를 쥐고 있다는 걸 알면 곧바로 입을 다물 거예요. 하지만 이걸 기술적으로 판단해 줄 사람이 달리 없어요.
+
+**HANNA:** Das verstehe ich. Deshalb arbeiten wir nur mit einer Kopie des Geräts, und jede Auswertung wird im Protokoll festgehalten.
+> 이해합니다. 그래서 기기의 사본으로만 작업하고, 모든 분석은 프로토콜에 기록합니다.
+
+**KRANZ:** Gut, das beruhigt mich ein wenig. In meinem Beruf habe ich gelernt, dass Vertrauen schnell verspielt ist und sich nur langsam wieder aufbaut.
+> 좋아요, 조금 안심이 되네요. 제 직업에서 배웠는데, 신뢰는 금방 잃고 다시 쌓는 데는 오래 걸립니다.
 
 **HANNA:** Dann erzählen Sie mir bitte konkret, was Ihnen aufgefallen ist. Nicht, was Sie vermuten, sondern was Sie gesehen haben: wann der Akku schwächer wurde, wann das Gerät warm war, wann es sich seltsam verhalten hat.
 > 그럼 구체적으로 무엇이 눈에 띄었는지 말씀해 주세요. 추측이 아니라 본 것을요. 배터리가 언제 빨리 닳았는지, 언제 기기가 뜨거웠는지, 언제 이상하게 굴었는지.
@@ -111,6 +123,12 @@
 **YUSUF:** Sehr wahrscheinlich, ja. Es ist eine klassische Überwachungs-App. Sie wurde nicht über den offiziellen Store installiert, sondern von Hand, mit einem Konfigurationsprofil, und das kann man im Reparaturladen in zehn Minuten machen, wenn man Zugriff hat.
 > 아주 그럴 가능성이 커요. 전형적인 감시 앱이에요. 공식 스토어가 아니라 수동으로, 구성 프로파일로 설치됐는데, 접근 권한만 있으면 수리점에서 10분이면 할 수 있어요.
 
+**KRANZ:** Und ich habe das Ding monatelang in der Hosentasche getragen, ohne etwas zu merken.
+> 그런데 저는 그걸 몇 달 동안 바지 주머니에 넣고 다니면서 아무것도 눈치 채지 못했어요.
+
+**YUSUF:** Das ist ja der Zweck solcher Programme: Man soll nichts merken. Die meisten Opfer bemerken sie erst, wenn der Akku auffällig schnell leer ist.
+> 그게 바로 이런 프로그램의 목적이야. 아무것도 눈치 채지 못하게 하는 거지. 대부분의 피해자는 배터리가 눈에 띄게 빨리 닳을 때에야 알아차려.
+
 **HANNA:** Und das Installationsdatum? Das ist für die Zeitleiste entscheidend. Wenn es vor dem Reparaturladen liegt, ist der Laden unschuldig.
 > 설치 날짜는? 타임라인에서 결정적이야. 수리점보다 이전이면 그 가게는 무죄이니까.
 
@@ -134,6 +152,12 @@
 
 **YUSUF:** Das ist tatsächlich möglich, aber ich rate davon ab. Wir würden denen zeigen, dass wir das Muster kennen. Besser ist es, still zu beobachten und das Gerät unverändert zu lassen.
 > 실제로 가능하지만 권하지 않아. 우리가 패턴을 안다는 걸 보여 주는 셈이니까. 조용히 관찰하고 기기는 그대로 두는 게 나아.
+
+**HANNA:** Du hast recht, ein Automat merkt nichts, aber die Leute dahinter lesen vielleicht die Auswertung. Wir beobachten also erst einmal weiter und schreiben jeden Abruf auf.
+> 네 말이 맞아. 자동 장치는 눈치 채지 못하지만, 그 뒤의 사람들은 분석 결과를 읽을지도 몰라. 그러니 일단 계속 지켜보면서 모든 호출을 기록하자.
+
+**YUSUF:** Genau, ich lasse im Hintergrund einen Zähler mitlaufen. Dann haben wir am Ende eine saubere Liste, die niemand anzweifeln kann.
+> 맞아, 백그라운드에서 카운터를 계속 돌려 둘게. 그러면 마지막에 아무도 의심할 수 없는 깔끔한 목록이 생기지.
 
 **HANNA:** Einverstanden. Aber jetzt Essen, sonst wird mir schwindelig. Ich habe heute früh nur einen Zwieback geschafft.
 > 동의해. 하지만 이제 식사하자, 안 그러면 어지러워. 오늘 아침엔 러스크 하나밖에 못 먹었어.
@@ -347,6 +371,12 @@
 
 **YUSUF:** Alles erledigt, er ist durchleuchtet und unauffällig. Da, ein dickes Papier, ein Wachssiegel, so richtig altmodisch. Die Leute wissen, wie man Eindruck macht.
 > 다 끝났어, 투시했고 이상 없어. 여기, 두꺼운 종이에 밀랍 봉인까지, 아주 고풍스럽지. 사람들이 인상 남기는 법을 알아.
+
+**HANNA:** Ein Wachssiegel ist Show, aber es zeigt, dass sie Eindruck machen wollen. Wer so viel Aufwand treibt, will mich beeindrucken und zugleich prüfen, wie ich reagiere.
+> 밀랍 인장은 쇼지만, 그들이 깊은 인상을 주고 싶어 한다는 걸 보여 줘. 이렇게 공을 들이는 사람은 나를 감탄시키면서 동시에 내가 어떻게 반응하는지 보려는 거야.
+
+**YUSUF:** Dann reagieren wir gelassen. Ich fotografiere den Brief von allen Seiten, bevor du ihn weiter anfasst.
+> 그럼 우리는 침착하게 반응하자. 네가 더 만지기 전에 내가 편지를 사방에서 사진으로 남길게.
 
 **HANNA:** «Sehr geehrte Frau Weber, im Namen der Lenz Energy Trading lade ich Sie herzlich zum Sankt Petersburger Energieforum ein. Ihr Interesse an einer Zusammenarbeit hat uns beeindruckt, und wir würden Sie gern persönlich kennenlernen. Mit freundlichen Grüßen, Dmitri Lenz.»
 > 「친애하는 베버 씨, 렌츠 에너지 트레이딩의 이름으로 상트페테르부르크 에너지 포럼에 진심으로 초대합니다. 협력에 대한 귀하의 관심이 인상 깊었으며 직접 뵙고 싶습니다. 드미트리 렌츠 드림.」

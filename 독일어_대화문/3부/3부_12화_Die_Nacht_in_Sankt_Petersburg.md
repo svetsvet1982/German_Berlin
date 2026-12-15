@@ -43,6 +43,12 @@
 > 그럼 동의해요. 소원이 하나 있어요. 도움이 안 되는 대화에 얽히지 않도록, 미리 포럼에 또 누가 참석하는지 알고 싶어요.
 **DMITRI:** Das übernimmt meine Buchhalterin, Frau Sokolowa. Sie hat eine Liste und kennt jeden Namen. Sie ist die genaueste Person, die ich beschäftige, und deshalb manchmal etwas unbequem.
 > 그건 제 회계 담당 소콜로바 씨가 맡아요. 명단이 있고 모든 이름을 알아요. 제가 고용한 가장 정확한 사람이라 가끔 좀 불편하기도 하죠.
+
+**HANNA:** Dann bin ich bei ihr in guten Händen. Eine genaue Person ist mir lieber als eine bequeme, besonders wenn es um Zahlen geht.
+> 그러면 그분께 맡기면 안심이겠네요. 특히 숫자 문제라면 편한 사람보다 정확한 사람이 저는 더 좋아요.
+
+**DMITRI:** Das sagen Sie jetzt. Warten Sie ab, bis sie Ihnen die ersten Fragen stellt, dann denken Sie vielleicht anders darüber.
+> 지금은 그렇게 말씀하시죠. 그분이 첫 질문을 던질 때까지 기다려 보세요, 그러면 생각이 달라질지도 몰라요.
 **HANNA:** Unbequem klingt nach einer guten Buchhalterin. Ich bin gleich zurück.
 > 불편하다니 좋은 회계 담당처럼 들려요. 곧 돌아올게요.
 **DMITRI:** Ich warte am Kamin. Und machen Sie sich keine Gedanken über Ihr Zimmer. Falls dort etwas nicht in Ordnung war, entschuldige ich mich im Namen der Stadt.
@@ -63,6 +69,12 @@
 > 고마워요. 참가자 명단이 완전한지 물어봐도 될까요? 후원사를 보는 게 중요해요, 후원사는 종종 연사보다 행사에 대해 더 많은 걸 알려 주거든요.
 **SOKOLOWA:** Die Sponsoren stehen auf der Rückseite des Programms. Die Liste ist öffentlich, mit Ausnahme einiger Förderer, die nicht genannt werden möchten. Diese erscheinen unter «Freunde der Veranstaltung».
 > 후원사는 프로그램 뒷면에 있어요. 명단은 공개이고, 이름을 밝히고 싶지 않은 일부 후원자만 제외됩니다. 그들은 「행사의 친구들」 아래 나와요.
+
+**HANNA:** «Freunde der Veranstaltung» ist ein höflicher Ausdruck. Heißt das, dass auch Förderer dabei sind, die nur im Hintergrund etwas bezahlen?
+> 「행사의 친구들」이라니 정중한 표현이네요. 뒤에서 비용만 대는 후원자들도 포함된다는 뜻인가요?
+
+**SOKOLOWA:** Das kann ich nicht ausschließen. Ich habe die Namen nicht zu bewerten, ich verwalte nur die Rechnungen und die Reihenfolge im Heft.
+> 배제할 수는 없습니다. 저는 이름을 평가하는 사람이 아니고 청구서와 책자의 순서만 관리해요.
 **HANNA:** Ein sehr diskreter Kreis. Das gefällt mir, denn ich selbst halte nichts davon, meine Geschäftsbeziehungen im Schaufenster auszustellen.
 > 매우 신중한 모임이네요. 마음에 들어요, 저도 사업 관계를 쇼윈도에 전시하는 건 좋아하지 않아서요.
 **DMITRI:** Sie sehen, Irina, wir verstehen uns. Frau Weber, ich muss kurz zum Eröffnungspodium. Irina führt Sie durch die Ausstellung, und danach treffen wir uns zum Mittagessen.
@@ -85,6 +97,12 @@
 > 반대로 많이 도와줬어요. 가격 책정 패널에는 솔직히 조금 실망했어요. 모두 공급 안정을 이야기하지만 조건은 아무도 이야기하지 않았어요.
 **DMITRI:** Das ist in unserer Branche leider normal. Konditionen sind das Heiligste, was ein Händler besitzt, und das spricht man nicht auf der Bühne aus.
 > 우리 업계에서는 유감스럽게도 정상이에요. 조건은 상인이 가진 가장 신성한 것이고, 무대에서 말하지 않죠.
+
+**HANNA:** Das verstehe ich. Trotzdem hätte ich gern wenigstens eine Größenordnung, bevor ich meinem Mandanten etwas empfehle.
+> 이해해요. 그래도 의뢰인에게 무언가를 권하기 전에 적어도 대략적인 규모는 알고 싶어요.
+
+**DMITRI:** Eine Größenordnung ist kein Geheimnis, aber ohne Zahlen vor mir auf dem Tisch rede ich nicht gern. Gleich gehe ich die Punkte mit Ihnen durch.
+> 대략적인 규모는 비밀이 아니지만, 눈앞에 숫자가 없으면 말하기를 좋아하지 않아요. 곧 함께 항목을 짚어 보죠.
 **HANNA:** Natürlich. Ich habe aber trotzdem einen Eindruck, den ich gern prüfen würde. Wenn ich es richtig verstehe, ist der Preis an den Ölpreis gekoppelt, mit einem Aufschlag von etwa zwölf Prozent für die Ostseeleitung.
 > 물론이에요. 하지만 그래도 확인해 보고 싶은 인상이 있어요. 제가 제대로 이해했다면 가격은 유가에 연동되고 발트해 관로에 대해 약 12퍼센트의 가산이 붙어요.
 **DMITRI:** Zwölf? Nein, nein, da irren Sie sich. Der Aufschlag liegt bei neun Prozent, aber er wird über einen Puffer abgesichert, den man nicht im Vertrag sieht. Zwölf wäre ein Wucherpreis.
@@ -231,6 +249,12 @@
 > 정말 친절하시네요, 감사합니다. 얼마인가요? 주머니에 루블이 조금 있고 10유로 지폐가 하나 있어요.
 **VERKÄUFERIN:** Zweihundertvierzig Rubel, bitte. Euro nehme ich nicht gern, die Bank gibt mir einen schlechten Kurs. Haben Sie Kleingeld, dann gebe ich Ihnen eine Serviette dazu.
 > 240루블입니다. 유로는 별로 받고 싶지 않아요, 은행이 환율을 나쁘게 줘요. 잔돈이 있으시면 냅킨도 드릴게요.
+
+**HANNA:** Kleingeld habe ich, das ist ja praktisch. Ich nehme die Serviette gern, die Kirschen sind sicher nicht ganz sauber zu essen.
+> 잔돈은 있어요, 잘됐네요. 냅킨은 기꺼이 받을게요, 체리 파이는 깔끔하게 먹기 어려울 것 같거든요.
+
+**VERKÄUFERIN:** Ja, die Füllung läuft gern heraus. Essen Sie sie am besten gleich, solange sie warm sind, dann schmecken sie am besten.
+> 네, 속이 자꾸 흘러나와요. 따뜻할 때 바로 드세요, 그때가 가장 맛있어요.
 **HANNA:** Hier, genau abgezählt. Danke, und einen schönen Abend noch. Der Fluss sieht bei dieser Dämmerung fast aus wie Stahl.
 > 여기 정확히 맞춰서요. 고마워요, 좋은 저녁 되세요. 이 황혼에 강이 거의 강철처럼 보이네요.
 **SOKOLOWA:** Frau Weber, da sind Sie. Ich habe Sie schon von Weitem gesehen. Dürfen wir ein Stück gehen? Hier ist es voll genug, dass uns niemand bemerkt.
@@ -265,6 +289,12 @@
 > 어떻게 눈에 띄지 않게 그곳까지 데려가죠? 그녀는 감시당하고 있고 저도 더는 감시받지 않는 게 아닌 것 같아요.
 **AUMANN:** Mit einem Dienstwagen des Konsulats. Er steht um vier Uhr morgens zwei Straßen von ihrer Wohnung entfernt, und sie geht zu Fuß dorthin, mit einer Reisetasche, wie für ein Wochenende bei einer Freundin.
 > 영사관 공무 차량으로요. 새벽 4시에 그녀의 집에서 두 블록 떨어진 곳에 서 있고, 그녀는 친구 집 주말 여행인 척 여행 가방을 들고 걸어서 그리로 가요.
+
+**HANNA:** Und wenn sie unterwegs angehalten wird? Hat sie dann eine Erklärung, die glaubwürdig klingt?
+> 그리고 가는 길에 제지당하면요? 그럴 때 믿을 만한 설명이 있나요?
+
+**AUMANN:** Sie hat die Geschichte vom Wochenendbesuch, und der Fahrer trägt Diplomatenpapiere. Entscheidend ist, dass sie ruhig bleibt und nichts erklärt, was niemand gefragt hat.
+> 주말 방문이라는 이야기가 있고 운전사는 외교 서류를 갖고 있어요. 중요한 건 침착하게 있고 아무도 묻지 않은 걸 설명하지 않는 거예요.
 **HANNA:** Und die Unterlagen? Sie sprach von zwei Aktenordnern, und die sind zu schwer für eine Wochenendtasche.
 > 서류는요? 서류철이 두 개라고 했는데 주말 가방에는 너무 무거워요.
 **AUMANN:** Die Ordner lassen wir fotografieren, heute Nacht, und die Originale fahren im Diplomatengepäck. Das ist ein Vorteil, den wir haben und den ich ungern erkläre, wenn jemand zuhört.

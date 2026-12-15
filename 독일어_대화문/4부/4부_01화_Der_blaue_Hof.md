@@ -31,6 +31,12 @@
 **HANNA:** Das ist mir klar. Seit seiner Festnahme hat er kein einziges Wort gesagt, und jetzt verlangt er ausgerechnet nach mir. Das gefällt mir nicht.
 > 그건 알고 있어요. 체포된 뒤로 한마디도 안 하던 사람이 이제 하필 저를 지목했어요. 그게 마음에 들지 않아요.
 
+**KONRAD:** Diese Unruhe musst du draußen lassen, bevor du den Raum betrittst. Er liest dich schon an der Tür.
+> 그 불안은 방에 들어가기 전에 밖에 두고 가야 해. 그는 문간에서부터 너를 읽을 거야.
+
+**HANNA:** Deshalb nehme ich mir vorher zehn Minuten und gehe die Struktur noch einmal im Kopf durch.
+> 그래서 그 전에 십 분을 두고 구조를 한 번 더 머릿속으로 짚어 볼 거예요.
+
 **KONRAD:** Mir auch nicht. Er will etwas von dir, sonst würde er nicht reden. Die Frage ist nur, ob er etwas geben oder etwas nehmen will.
 > 나도 마찬가지다. 그가 너한테서 뭔가를 원하니까 말하려는 거겠지. 문제는 그가 뭔가를 주려는 건지 가져가려는 건지다.
 
@@ -137,6 +143,12 @@
 **HANNA:** Ja. Und ich muss die Pausen aushalten. Wenn ich nach jedem Satz sofort etwas sage, füllt er die Stille nicht aus. Schweigen ist ein Werkzeug, aber nur, wenn man selbst nicht zuerst nachgibt.
 > 맞아. 그리고 침묵을 견뎌야 해. 문장마다 내가 바로 뭔가 말하면 그는 침묵을 채우지 않아. 침묵은 도구지만 내가 먼저 굴복하지 않을 때만 그래.
 
+**YUSUF:** Und was, wenn er einfach gar nichts erzählt? Dann sitzt du zwei Stunden still da.
+> 그가 아무 말도 안 하면? 그럼 두 시간 동안 가만히 앉아 있게 되잖아.
+
+**HANNA:** Dann sitze ich eben zwei Stunden still da. Auch das sagt mir etwas darüber, worüber er nicht sprechen will.
+> 그럼 그냥 두 시간 가만히 앉아 있겠지. 그것도 그가 무엇에 대해 말하고 싶지 않은지 알려 주는 거야.
+
 **YUSUF:** Dann trink deinen Kaffee, atme und denk dran: Wenn du es versaust, zahlst du die Kaffeekasse für die ganze Woche.
 > 그럼 커피 마시고 숨 쉬어. 그리고 기억해, 네가 망치면 이번 주 커피값은 전부 네가 내는 거야.
 
@@ -165,6 +177,12 @@
 
 **SEIDEL:** Es gab einen Zaun aus grünen Latten, immer ein wenig schief. Und hinten stand eine Bank, von der aus man auf einen Hof sehen konnte, einen kleinen Hof mit Fliederbüschen. Die Nachbarin hatte dort ein Bild an der Wand hängen, durch das Küchenfenster sah man es, ein Bild mit lauter Blau.
 > 초록 판자 울타리가 있었는데 늘 약간 기울어 있었죠. 그리고 뒤쪽에 벤치가 있어서 거기서 작은 안뜰이 보였습니다. 라일락 덤불이 있는 작은 뜰이요. 이웃 여자가 부엌 창 안쪽 벽에 그림을 걸어 두었는데, 온통 파란 그림이었습니다.
+
+**HANNA:** Ein Bild mit lauter Blau, durch ein Küchenfenster gesehen. Können Sie mir sagen, woran Sie sich auf diesem Bild erinnern?
+> 부엌 창으로 보이던, 온통 파란 그림이라고요. 그 그림에서 무엇이 기억나는지 말씀해 주시겠어요?
+
+**SEIDEL:** Eine Fläche aus Blau und irgendwo ein Fenster, mehr erkannte ich als Kind nicht. Aber das Blau war nie dasselbe, je nachdem, wie die Sonne stand.
+> 푸른 면과 어딘가의 창문, 어렸을 땐 그 이상은 알아보지 못했습니다. 하지만 햇빛이 어떻게 드느냐에 따라 파랑이 매번 달랐지요.
 
 **HANNA:** Sie sehen es noch vor sich.
 > 아직도 눈앞에 보이시는군요.
@@ -265,6 +283,12 @@
 
 **RENATE:** Ruhig. Mittwoch war Elternabend an meiner alten Schule, die haben mich als Gast eingeladen. Ich habe hundert Fragen beantwortet, und dann ist mir der Kaffee kalt geworden.
 > 조용했지. 수요일에 내 옛 학교에서 학부모의 밤이 있었는데 손님으로 초대받았어. 질문 백 개에 대답하다 보니 커피가 식어 버렸다.
+
+**HANNA:** Hundert Fragen? Die Lehrerin in dir kann einfach nicht aufhören.
+> 질문 백 개요? 엄마 안의 선생님은 도무지 멈추질 못하네.
+
+**RENATE:** Die Kinder fragen heute mehr als früher, und ich antworte gern. Nur der Kaffee wartet nie auf mich.
+> 요즘 아이들은 예전보다 더 많이 묻고, 나는 기꺼이 대답해 준단다. 다만 커피는 나를 한 번도 기다려 주지 않지.
 
 **MARKTFRAU:** Guten Morgen, die Damen! Was darf es sein?
 > 안녕하세요, 아가씨들! 뭘 드릴까요?
@@ -371,6 +395,12 @@
 
 **YUSUF:** Das steht nicht im Katalog. Aber es steht ein Provenienzvermerk drin, der mit einer Lücke von fast vierzig Jahren aufhört, ungefähr von 1945 bis 1984.
 > 카탈로그엔 없어. 하지만 출처 기록에 1945년부터 1984년까지 거의 사십 년의 공백이 있어.
+
+**HANNA:** Eine Lücke von fast vierzig Jahren. Wo ist das Bild in dieser Zeit gewesen?
+> 거의 사십 년의 공백이네. 그동안 그림은 어디에 있었지?
+
+**YUSUF:** Das steht nirgends, und genau das ist ja die Lücke. Der Vermerk bricht ab und setzt erst wieder ein, als das Bild bei der Stiftung auftaucht.
+> 어디에도 없어, 그게 바로 공백이니까. 기록은 끊겼다가 그림이 재단 쪽에 나타날 때에야 다시 이어져.
 
 **HANNA:** Wer war der Käufer, dieser Strohmann? Steht sein Name irgendwo?
 > 그 명의 대여자인 구매자는 누구였어? 이름이 어딘가에 나와?

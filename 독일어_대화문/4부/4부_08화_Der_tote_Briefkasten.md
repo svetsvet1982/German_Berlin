@@ -27,6 +27,12 @@
 **HANNA:** Ganz gut, nur der Wecker auf dem Nachttisch hat nachts einmal laut geknackt. Vielleicht ist das Radio kaputt, aber ich will mich nicht beschweren.
 > 꽤 잘 잤어. 다만 협탁의 알람시계가 밤에 한 번 크게 딱 소리를 냈어. 라디오가 고장 났을지도 모르지만 불평은 안 할래.
 
+**YUSUF:** Der Wecker hat geknackt? Dann lass ihn bitte an seinem Platz stehen und stell nichts daneben, was dir wichtig ist.
+> 알람 시계가 딱 소리를 냈다고? 그럼 그 자리에 그대로 두고, 곁에 중요한 건 아무것도 놓지 마.
+
+**HANNA:** Das habe ich vor. Ich führe meine Telefonate im Flur oder auf der Straße, und im Zimmer rede ich nur über das Wetter.
+> 그럴 생각이야. 통화는 복도나 길에서 하고, 방 안에서는 날씨 얘기만 할게.
+
 **YUSUF:** Das ist eine liebe Dame, die das Hotel nicht stressen will. Übrigens hat unser Kollege aus der Technik die Fotos angesehen und erkennt das Modell. Es ist ein Mobilfunkmikrofon mit Prepaid-Karte, mehrere Tage Akku, günstig, aber professionell eingebaut.
 > 호텔을 괴롭히고 싶지 않은 착한 분이시네. 그건 그렇고 기술부 동료가 사진을 보고 모델을 알아봤어. 선불 유심이 든 이동통신 마이크고, 배터리는 며칠 가고, 저렴하지만 전문적으로 설치됐대.
 
@@ -73,6 +79,12 @@
 
 **HANNA:** Der geräucherte schmeckt ausgezeichnet. Ich nehme zweihundert Gramm davon, und dazu ein Stück Brot, wenn Sie das haben.
 > 훈제가 아주 맛있네요. 그걸로 200그램 주시고, 있으면 빵도 한 조각 같이 주세요.
+
+**HÄNDLERIN:** Den räuchern sie im Dorf meiner Schwester, noch auf die alte Art mit Buchenholz. Die Touristen kaufen ihn gleich stückweise.
+> 제 동생네 마을에서 옛날 방식대로 너도밤나무로 훈제한 거예요. 관광객들은 바로 조각째 사 가죠.
+
+**HANNA:** Das schmeckt man. Dann nehmen Sie bitte lieber dreihundert Gramm, der hält sich ja ein paar Tage.
+> 맛에서 느껴져요. 그럼 삼백 그램으로 주세요, 며칠은 두고 먹을 수 있으니까.
 
 **HÄNDLERIN:** Das macht zusammen achtzehn Złoty fünfzig. Soll ich alles in eine Tüte packen, oder haben Sie einen Beutel dabei?
 > 합쳐서 18즈워티 50그로시예요. 전부 봉지에 담아 드릴까요, 아니면 장바구니 가져오셨어요?
@@ -122,6 +134,12 @@
 **HANNA:** Ich bewundere diese Ruhe. Ich bin gleichzeitig nervös und neugierig, aber ich weiß, dass das genau die Mischung ist, bei der man Fehler macht.
 > 그 침착함이 존경스러워. 난 긴장되면서 호기심도 나는데, 그게 바로 실수하기 쉬운 조합이라는 걸 알아.
 
+**WRONA:** Ruhe ist kein Talent, sondern Vorbereitung. Wer jeden Schritt zweimal gedacht hat, muss im Park nicht mehr nachdenken.
+> 침착함은 재능이 아니라 준비야. 모든 단계를 두 번씩 생각해 둔 사람은 공원에서 더 고민할 필요가 없지.
+
+**HANNA:** Dann hoffe ich, dass ich heute Abend genauso gut vorbereitet bin. Ich gehe den Weg im Kopf noch einmal Laterne für Laterne durch.
+> 그럼 오늘 저녁에는 나도 그만큼 준비돼 있기를 바라. 길을 가로등 하나하나씩 머릿속으로 한 번 더 걸어 볼게.
+
 **WRONA:** Dann atmest du tief durch und trinkst ein Glas Wasser, bevor du in den Park gehst. So habe ich es vor meiner ersten Verhandlung auch gemacht, und es hat immer geholfen.
 > 그럼 공원에 가기 전에 숨을 깊이 쉬고 물 한 잔 마셔. 나도 첫 공판 전에 그렇게 했고 늘 도움이 됐어.
 
@@ -144,6 +162,12 @@
 
 **HANNA:** Das ist ein wichtiger Beleg. Kannst du die Eintragungen als Kopie sichern und sie mit einem Zeitstempel versehen, damit wir die Beweiskette später beweisen können?
 > 중요한 증거야. 등기 내용을 사본으로 저장하고 시각 기록을 붙여 줄 수 있어? 나중에 증거 사슬을 입증할 수 있게.
+
+**HANNA:** Und wenn die Kopie später angezweifelt wird, brauchen wir das Abrufdatum und die genaue Adresse jeder Seite.
+> 나중에 사본이 의심받으면 각 페이지의 조회 날짜와 정확한 주소가 필요해.
+
+**YUSUF:** Steht alles im Protokoll. Jeder Abruf hat Uhrzeit, Adresse und Hash, sodass Judith vor Gericht nichts mehr erklären muss.
+> 전부 기록에 있어. 모든 조회에 시각과 주소와 해시가 있으니 유디트가 법정에서 따로 설명할 필요가 없을 거야.
 
 **YUSUF:** Mache ich schon, mit Hash und Protokoll. Sag mal, ist es dir recht, wenn ich Judith informiere, dass wir die Verbindung zur Stiftung jetzt aus öffentlichen Quellen belegen können?
 > 이미 하고 있어, 해시값과 기록까지. 그런데 이제 재단과의 연결을 공개 출처로 입증할 수 있다고 유디트에게 알려도 괜찮지?

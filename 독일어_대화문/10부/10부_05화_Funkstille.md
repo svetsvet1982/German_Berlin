@@ -96,6 +96,12 @@
 **ROTH:** Die bekommen Sie noch heute. Unsere Messtrupps haben an drei Standorten entlang der Grenzstraße mitgeschrieben. Mein Feldwebel bereitet die Dateien auf, in zwanzig Minuten ist alles bei Ihnen.
 > 오늘 중으로 받으실 겁니다. 우리 측정조가 국경 도로의 세 지점에서 기록을 남겼어요. 제 하사가 파일을 정리 중이고, 20분이면 모두 전달됩니다.
 
+**HANNA:** Dann bitte auch die Uhrzeit jedes Ausfalls, in UTC und in Ortszeit nebeneinander, damit ich keine Stunde verwechsle.
+> 그럼 각 장애의 시각도 UTC와 현지 시각을 나란히 부탁합니다. 한 시간을 혼동하지 않도록요.
+
+**ROTH:** Das ist bei uns Standard, wir führen alles in UTC. Ich lasse Ihnen beide Spalten ausdrucken, dann müssen Sie nicht rechnen.
+> 우리는 원래 전부 UTC로 기록합니다. 두 열을 모두 인쇄해 드릴 테니 계산하실 필요 없습니다.
+
 ## Szene 3 — Büro von Petrauskas, Vilnius · 빌뉴스 페트라우스카스의 사무실, 오후 (Ostwind D-13)
 
 **PETRAUSKAS:** Hanna? Jonas. Wir duzen uns hier alle, ich hoffe, das ist okay. Ich bin in Hamburg aufgewachsen, mit dem Siezen komme ich nicht klar.
@@ -153,6 +159,12 @@
 
 **PETRAUSKAS:** Das ist nicht ein Rauschmuster, das ist ein Fingerabdruck. Er hat also Daten von einem echten Flug kopiert und neu skaliert.
 > 그건 잡음 패턴이 아니라 지문이네요. 진짜 비행의 데이터를 복사해서 크기만 다시 조정했다는 거죠.
+
+**HANNA:** Dann hat er sich bei einem echten Flug bedient und gehofft, dass niemand die Rauschmuster nebeneinanderlegt.
+> 그럼 실제 비행에서 가져다 쓰고는 아무도 잡음 패턴을 나란히 놓고 보지 않기를 바랐다는 거네.
+
+**PETRAUSKAS:** Und die meisten tun es auch nicht. Bei so sauberen Daten kommt kaum jemand auf die Idee zu zweifeln.
+> 대부분은 실제로 안 하지. 이렇게 깨끗한 데이터라면 의심할 생각을 거의 못 하니까.
 
 **YUSUF:** So sieht es aus. Und jetzt der Teil, der mir gar nicht gefällt: Das interne Zeitfeld der Datei hat dieselbe Abweichung wie das gefälschte Schreiben von Daugavpils. Der Offset ist exakt eine Stunde, nicht fünfundfünfzig Minuten, nicht eine Stunde und zwei Minuten.
 > 그리고 내가 전혀 마음에 안 드는 부분이야. 파일의 내부 시간 필드가 다우가우필스의 위조 서한과 똑같이 어긋나 있어. 오프셋이 정확히 한 시간이야, 55분도 아니고 1시간 2분도 아니고.
@@ -295,6 +307,12 @@
 **HANNA:** Das ist mir lieber als jede Höflichkeit. Und ich verspreche Ihnen dasselbe: Wenn ich etwas habe, was Ihre Soldaten gefährdet, erfahren Sie es von mir zuerst.
 > 어떤 예의보다 그게 낫습니다. 저도 같은 걸 약속드릴게요. 중령님 부대원들을 위험하게 할 것을 알게 되면 가장 먼저 저에게서 들으실 겁니다.
 
+**ROTH:** Das nehme ich ernst. Ich habe schon erlebt, dass ein bloßer Verdacht reichte, um ein ganzes Team zu isolieren, und das will ich hier vermeiden.
+> 진지하게 받아들이겠습니다. 단순한 의심만으로 팀 전체가 고립되는 걸 본 적이 있는데, 여기서는 피하고 싶습니다.
+
+**HANNA:** Dann prüfen wir alles, was uns auffällt, gemeinsam und vor Zeugen, damit kein Verdacht allein im Raum steht.
+> 그럼 눈에 띄는 건 뭐든 함께, 증인 앞에서 확인하죠. 의심이 혼자 방에 떠돌지 않도록요.
+
 **ROTH:** Gut, dann machen wir weiter. Was wissen Sie über die Übung «Ostwind»? Ich erwähne sie nur, weil mir die Häufung der Zwischenfälle nicht gefällt.
 > 좋아요, 계속하죠. 훈련 「오스트빈트」에 대해 아는 게 있나요? 사건이 몰리는 게 마음에 들지 않아서 언급하는 겁니다.
 
@@ -397,6 +415,12 @@
 
 **HANNA:** Mama, bitte. Mach mir den Gefallen. Du brauchst keine Angst zu haben, ich möchte nur, dass jemand in der Nähe ist.
 > 엄마, 제발요. 부탁이에요. 무서워하실 필요 없고, 다만 가까이에 누군가 있었으면 해서요.
+
+**RENATE:** Ich höre, dass es dir ernst ist. Aber wer soll denn überhaupt zu mir kommen, und was soll ich sagen, wenn jemand fragt?
+> 네가 진지하다는 건 들려. 그런데 도대체 누가 나한테 온다는 거니, 누가 물으면 뭐라고 해야 하고?
+
+**HANNA:** Du sagst gar nichts und rufst mich an. Wenn es klingelt, schaust du erst durch den Spion und öffnest nur Menschen, die du kennst.
+> 아무 말도 하지 말고 나한테 전화해. 초인종이 울리면 먼저 현관 렌즈로 보고, 아는 사람한테만 열어 줘.
 
 **RENATE:** Gut, wenn es dich beruhigt. Aber versprich mir, dass du auch gut isst und genug schläfst. Und dass du mich anrufst, wenn du kannst, und nicht nur, wenn etwas passiert.
 > 좋아, 네가 안심된다면. 대신 너도 잘 먹고 충분히 자겠다고 약속해. 그리고 무슨 일이 있을 때만이 아니라 시간 될 때도 전화해 주고.

@@ -39,6 +39,12 @@
 **YUSUF:** Schön und makaber, wie alles in unserem Beruf. Aber ein sauberer Kanarienvogel ist schwerer, als er klingt. Wenn du nur eine Zahl änderst, kann sie ein Zufall sein, ein Tippfehler oder eine Rundung. Man braucht mehrere Abweichungen, die zusammen einen Fingerabdruck ergeben.
 > 아름답고도 섬뜩하네, 우리 직업의 모든 게 그렇듯이. 하지만 깔끔한 카나리아는 들리는 것보다 어려워. 숫자 하나만 바꾸면 우연이나 오타나 반올림일 수 있잖아. 합쳐서 지문이 되는 여러 개의 차이가 필요해.
 
+**HANNA:** Deshalb soll sich keine Fassung auf eine einzelne Zahl verlassen. Ich will den Zufall ausschließen, bevor ich überhaupt einen Verdacht äußere.
+> 그래서 어떤 판본도 숫자 하나에 의존하지 않게 하려는 거야. 의심을 입 밖에 내기 전에 우연부터 배제하고 싶어.
+
+**YUSUF:** Das ist saubere Rechnung. Bei drei unabhängigen Abweichungen ist ein Zufall kaum noch denkbar, und genau das brauchen wir später, wenn jemand nachfragt.
+> 깔끔한 계산이야. 서로 독립적인 차이가 세 군데면 우연은 거의 생각하기 어렵고, 나중에 누가 캐물을 때 바로 그게 필요하지.
+
 **HANNA:** Deshalb habe ich mir drei Stellen pro Fassung überlegt: eine Summe, eine Anzahl und ein Datum. Die Summe der späteren Zahlungen, die Anzahl der Überweisungen und der Tag der Gründung der Zwischengesellschaft. Jede Fassung soll sich in mindestens zwei der drei Angaben von jeder anderen unterscheiden.
 > 그래서 버전마다 세 곳을 생각해 봤어. 합계 금액 하나, 건수 하나, 날짜 하나. 이후 지급 합계, 송금 건수, 중간 회사 설립일. 각 버전은 세 항목 중 적어도 두 곳에서 나머지 모든 버전과 달라야 해.
 
@@ -56,6 +62,12 @@
 
 **YUSUF:** Dann ist das Risiko klein, und der Wert hoch. Ich schreibe dir ein kleines Programm, das aus einer Vorlage sieben Fassungen erzeugt. Jede bekommt ihre Abweichungen aus einer festen Tabelle, und ich speichere die Prüfsumme jeder Datei, damit wir später sicher sind, dass keiner nachträglich daran gearbeitet hat.
 > 그럼 위험은 작고 가치는 높네. 템플릿 하나로 일곱 버전을 만드는 작은 프로그램을 써 줄게. 각 버전은 고정된 표에서 차이를 받고, 나중에 아무도 손대지 않았다는 확신을 위해 각 파일의 체크섬을 저장해 둘게.
+
+**HANNA:** Wie lange brauchst du dafür? Ich möchte Konrad, Paul und Judith heute noch einen konkreten Entwurf zeigen.
+> 얼마나 걸려? 콘라트, 파울, 유디트에게 오늘 안에 구체적인 초안을 보여 주고 싶어.
+
+**YUSUF:** Für das Programm nicht lange, für die Tabelle länger, weil ich sie dreimal gegenlesen will. Ein Fehler in der Tabelle würde uns später mehr kosten als jeder Zeitverlust jetzt.
+> 프로그램은 오래 안 걸리지만 표는 더 걸려. 세 번 대조해서 읽고 싶거든. 표에 오류가 있으면 지금 시간을 아끼는 것보다 나중에 훨씬 더 비싸게 치러.
 
 **HANNA:** Ich möchte aber nicht, dass du die Fassungen verschickst. Du bist hier der Mann, den alle mit Technik verbinden, und wenn ein Dokument von dir kommt, fällt es auf.
 > 하지만 네가 버전을 보내는 건 원치 않아. 여기서 넌 모두가 기술과 연결하는 사람이잖아. 문서가 네게서 오면 눈에 띄어.
@@ -92,6 +104,12 @@
 **SERVICE:** Selbstverständlich, der große Tisch am Fenster hinten ist frei. Und ich schiebe später die anderen Stühle dazu. Möchten Sie Kaffee oder Tee?
 > 물론입니다, 안쪽 창가의 큰 테이블이 비어 있어요. 나머지 의자는 나중에 붙여 드릴게요. 커피로 하시겠어요, 차로 하시겠어요?
 
+**HANNA:** Danke, das ist genau richtig. Könnten Sie die Kanne Tee bitte gleich bringen? Wir haben nicht viel Zeit.
+> 고맙습니다, 딱 좋네요. 차 주전자를 바로 가져다주실 수 있나요? 시간이 많지 않아서요.
+
+**SERVICE:** Natürlich, in zwei Minuten steht sie auf dem Tisch. Zitrone und Zucker finden Sie auf dem Tablett.
+> 물론이죠, 2분 뒤에 테이블에 놓겠습니다. 레몬과 설탕은 쟁반에 있어요.
+
 **HANNA:** Für mich Kaffee mit Milch, und eine Kanne Tee für den Tisch. Haben Sie glutenfreies Brot? Eine Kollegin verträgt kein Weizenmehl.
 > 저는 우유 넣은 커피요, 그리고 테이블에 차 한 주전자 부탁해요. 글루텐 프리 빵 있나요? 동료 한 분이 밀가루를 못 먹어서요.
 
@@ -115,6 +133,12 @@
 
 **REZEPTION:** Das tut mir leid. Wir haben im selben Stock die 218, die geht zum Innenhof. Sie ist etwas kleiner, hat aber ein Fenster zu den Bäumen. Wenn Sie wünschen, lasse ich Ihr Gepäck heute Vormittag hinüberbringen.
 > 죄송합니다. 같은 층에 중정으로 난 218호가 있어요. 조금 작지만 나무 쪽으로 창이 있습니다. 원하시면 오늘 오전에 짐을 옮겨 드릴게요.
+
+**LOTTE:** Ist es auf der Hofseite auch morgens ruhig? Ich arbeite früh und brauche Stille für meine Unterlagen.
+> 안뜰 쪽은 아침에도 조용한가요? 저는 일찍 일하고 서류 때문에 정적이 필요해서요.
+
+**REZEPTION:** Ja, der Hof ist ein ruhiger Lichthof, dort gibt es weder Anlieferung noch Parkplätze. Nur die Vögel sind morgens manchmal laut.
+> 네, 안뜰은 조용한 채광정이라 납품도 주차장도 없어요. 아침에 새들이 가끔 시끄러울 뿐입니다.
 
 **LOTTE:** Das wäre sehr freundlich, danke. Bitte achten Sie darauf, dass der blaue Koffer aufrecht getragen wird. Darin sind empfindliche Papiere, und ich würde sie ungern selbst tragen müssen.
 > 정말 친절하시네요, 감사합니다. 파란색 가방은 세워서 옮겨 주세요. 민감한 서류가 들어 있어서 제가 직접 들고 가고 싶지는 않아요.
@@ -148,6 +172,12 @@
 **KONRAD:** Das ist auffällig, aber noch kein Beweis. Es kann Zufall sein, eine Routine, die schon lange geplant war. Was bringt dich zu der Annahme, dass es mit uns zu tun hat?
 > 눈에 띄긴 하지만 아직 증거는 아니야. 우연일 수도 있고 오래전부터 계획된 일상 절차일 수도 있어. 우리와 관련이 있다고 여기는 이유가 뭐지?
 
+**HANNA:** Der Zufall ist denkbar, Konrad, aber nicht beweisbar. Genau deshalb brauche ich etwas, das ihn ausschließt, statt ihn nur zu vermuten.
+> 우연은 생각할 수 있지만 증명할 수는 없어요, 콘라트. 그래서 우연을 짐작만 하는 게 아니라 배제해 줄 무언가가 필요해요.
+
+**KONRAD:** Das ist ein fairer Punkt. Ein Verdacht ohne Methode wäre nur schlechte Laune, mit Methode ist es Ermittlungsarbeit.
+> 공정한 지적이야. 방법 없는 의심은 그저 기분 나쁜 것이지만, 방법이 있으면 수사지.
+
 **HANNA:** Das Timing und die Tatsache, dass wir seit Wochen nichts dem Zufall überlassen haben. Ich habe die Wohnung selbst geprüft, die Telefone waren abgesichert. Wenn es ein Leck gibt, dann bei den Menschen, nicht bei der Technik. Ich möchte deshalb einen Kanarienvogel auslegen.
 > 시기가 그렇고, 몇 주 동안 우리가 아무것도 우연에 맡기지 않았다는 점이에요. 아파트는 제가 직접 점검했고 전화는 보호돼 있었어요. 유출이 있다면 기술이 아니라 사람에게 있어요. 그래서 카나리아를 놓고 싶습니다.
 
@@ -165,6 +195,12 @@
 
 **JUDITH:** Gut. Drittens: Ein Ergebnis dieser Methode ist ein Indiz, kein Beweis. Wenn eine Fassung irgendwo auftaucht, kann sie auf mehreren Wegen dorthin gelangt sein. Wir dürfen daraus keine Schuld ableiten, sondern nur eine Spur.
 > 좋습니다. 셋째, 이 방법의 결과는 정황이지 증거가 아닙니다. 어떤 버전이 어딘가에 나타나더라도 여러 경로로 도달했을 수 있어요. 거기서 유죄를 끌어내서는 안 되고 단서만 얻을 수 있습니다.
+
+**HANNA:** Ich halte das ausdrücklich fest, Frau Maier: Ein Treffer gilt als Spur, nicht als Beleg. Das schreibe ich in die erste Zeile des Protokolls.
+> 분명히 적어 두겠습니다, 마이어 씨. 적중은 단서일 뿐 증거가 아닙니다. 이 문장을 기록의 첫 줄에 쓰겠습니다.
+
+**JUDITH:** Das ist sehr hilfreich. Dann kann ich es später so zitieren, und niemand kann uns vorwerfen, wir hätten voreilig geurteilt.
+> 큰 도움이 됩니다. 그러면 나중에 그대로 인용할 수 있고, 아무도 우리가 성급히 판단했다고 비난하지 못하겠죠.
 
 **KONRAD:** Das sehe ich genauso. Hanna, wer soll die Fassungen herstellen, und wer verschickt sie? Das ist die kritische Stelle, die entscheidet, ob wir etwas lernen oder nur misstrauisch werden.
 > 나도 같은 생각이야. 한나, 버전은 누가 만들고 누가 보내지? 우리가 뭔가를 배우게 될지 그저 의심만 하게 될지를 가르는 결정적인 지점이야.

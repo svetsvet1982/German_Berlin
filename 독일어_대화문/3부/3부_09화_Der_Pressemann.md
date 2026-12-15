@@ -34,6 +34,12 @@
 **KRANZ:** Das verstehe ich, und ich habe mein Aufnahmegerät absichtlich im Auto gelassen. Ich schreibe nur mit, wenn Sie einverstanden sind.
 > 이해합니다. 녹음기는 일부러 차에 두고 왔어요. 동의하시면 그때만 메모하겠습니다.
 
+**HANNA:** Danke, das weiß ich zu schätzen. Auch Notizen bitte nur auf Papier, nicht auf dem Handy.
+> 고맙습니다, 그 점 높이 평가해요. 메모도 휴대폰 말고 종이에만 해 주세요.
+
+**KRANZ:** Einverstanden, mein Notizbuch liegt schon bereit, und das Telefon ist in meiner Tasche ausgeschaltet.
+> 동의합니다, 수첩은 이미 준비되어 있고 휴대폰은 가방 안에서 꺼져 있어요.
+
 **YUSUF:** Dann bestellen wir erst einmal etwas, damit wir nicht wie Zeugen vor Gericht aussehen. Wo bleibt denn die Bedienung?
 > 그럼 먼저 뭘 주문하자, 법정 증인처럼 보이지 않게. 종업원은 어디 있어?
 
@@ -47,6 +53,12 @@
 
 **KELLNER:** Natürlich, wir haben Lindenblütenhonig. Dazu vielleicht ein Stück Kuchen? Heute gibt es Mohnkuchen und Käsekuchen mit Rhabarber.
 > 물론이죠, 린덴꽃 꿀이 있어요. 케이크 한 조각도 곁들이시겠어요? 오늘은 양귀비 씨 케이크와 대황을 넣은 치즈 케이크가 있어요.
+
+**HANNA:** Lindenblütenhonig klingt gut, der hilft bei Halsschmerzen. Und der Kuchen ist von heute?
+> 린덴꽃 꿀이라니 좋네요, 목이 아플 때 도움이 되죠. 그리고 케이크는 오늘 만든 건가요?
+
+**KELLNER:** Ja, beide Sorten sind frisch von heute Morgen. Der Mohnkuchen ist bei uns der Klassiker.
+> 네, 두 종류 모두 오늘 아침에 만든 거예요. 양귀비씨 케이크가 저희 집 대표 메뉴입니다.
 
 **YUSUF:** Ich nehme einen Cappuccino und den Mohnkuchen, und Tobias, du bist eingeladen, ich bestehe darauf.
 > 나는 카푸치노에 양귀비 씨 케이크로 할게. 토비아스, 넌 내가 낼 테니 사양하지 마.
@@ -88,6 +100,12 @@
 
 **HANNA:** Es macht Sie sicherer, und das ist mir wichtiger. Drittens: Bevor Sie etwas veröffentlichen, was sich auf mein Gespräch stützen könnte, rufen Sie mich an, und ich sage Ihnen, ob es jemanden gefährdet.
 > 더 안전하게 해 주고, 그게 저에겐 더 중요합니다. 셋째, 우리 대화에 근거했을 법한 내용을 발표하기 전에 제게 전화하시면, 누군가를 위험하게 하는지 말씀드리겠습니다.
+
+**KRANZ:** Sicherer ist ein gutes Argument, vor allem, wenn ich an die Reaktion der Rechtsabteilung denke.
+> 더 안전하다는 건 좋은 논거예요, 특히 법무팀의 반응을 생각하면요.
+
+**HANNA:** Dann sagen Sie ihr, dass Sie lieber eine Meldung später als eine falsche Meldung drucken.
+> 그럼 잘못된 기사를 싣느니 기사를 하루 늦추겠다고 말씀하세요.
 
 **KRANZ:** Ein Freigabeverfahren für Fakten, das ist ungewöhnlich. Ich muss das mit meiner Chefredaktion klären, denn ich darf mir als Journalist keine Zensur auferlegen lassen.
 > 사실에 대한 승인 절차라니 이례적이네요. 편집국과 상의해야 합니다. 기자로서 검열을 받아들일 수는 없으니까요.
@@ -184,6 +202,12 @@
 
 **RENATE:** Sie schreiben, dass sich der Abschlag für Gas ab dem nächsten Monat von neunzig auf einhundertachtunddreißig Euro erhöht. Das ist doch eine Frechheit, ich wohne allein in einer kleinen Wohnung.
 > 다음 달부터 가스 선납금이 90유로에서 138유로로 오른다고 써 있어. 이건 뻔뻔한 일이야, 나는 작은 집에 혼자 사는데.
+
+**HANNA:** Von neunzig auf einhundertachtunddreißig, das sind achtundvierzig Euro mehr im Monat. Dass dich das aufregt, verstehe ich.
+> 90에서 138이면 매달 48유로가 더 나가네. 엄마가 화나는 건 이해해.
+
+**RENATE:** Das ist mehr als die Hälfte obendrauf. Ich habe den Brief zweimal gelesen und werde trotzdem nicht schlau daraus.
+> 절반이 넘게 더 붙는 거잖아. 편지를 두 번이나 읽었는데도 도통 모르겠구나.
 
 **HANNA:** Steht da auch, wie sie das begründen? Meistens nennen sie den neuen Arbeitspreis und die geschätzte Jahresmenge.
 > 근거도 쓰여 있어? 보통 새 사용 단가와 추정 연간 사용량을 적어 두는데.
@@ -365,6 +389,12 @@
 
 **HANNA:** Danke, das ist lieb von dir. Setz dich, ich mache Tee, und du erzählst mir, wie weit du mit dem Abbild von Tobias' Festplatte bist.
 > 고마워, 다정하네. 앉아, 차 끓일게. 토비아스의 하드 디스크 이미지가 어디까지 됐는지 말해 줘.
+
+**YUSUF:** Gern. Ich habe auch Brot mitgebracht, aber nur das helle, das dunkle hast du letztes Mal verschmäht.
+> 천만에. 빵도 가져왔어, 흰 빵만. 어두운 빵은 지난번에 마다했잖아.
+
+**HANNA:** Du merkst dir wirklich alles. Also gut, dann essen wir zuerst und reden danach.
+> 넌 정말 다 기억하는구나. 좋아, 그럼 먼저 먹고 이야기는 그 뒤에 하자.
 
 **YUSUF:** Das Abbild ist fertig, die Prüfsumme habe ich notiert, und Judith hat eine Kopie. Morgen früh beginne ich mit der Analyse, aber heute Abend ist Pause, sonst machst du auch keine.
 > 이미지는 완성됐고 체크섬도 적어 뒀고 유디트가 사본을 갖고 있어. 내일 아침 분석을 시작하는데 오늘 저녁은 휴식이야, 안 그러면 너도 안 쉬잖아.

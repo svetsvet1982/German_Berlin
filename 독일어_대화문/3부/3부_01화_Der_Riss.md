@@ -39,6 +39,12 @@
 **KONRAD:** Dann wird das im Protokoll vermerkt, und wir sprechen später darüber. Niemand wird gezwungen, aber eine verweigerte Auskunft bleibt natürlich nicht ohne Folgen für den Zugang zu Verschlusssachen.
 > 그러면 조서에 기록하고 나중에 이야기합니다. 아무도 강요받지 않지만, 답변을 거부하면 비밀 문서 접근에는 당연히 영향이 있습니다.
 
+**YUSUF:** Und wer liest das Protokoll später? Ich frage nur, weil ich gern wüsste, wem ich meine Antworten anvertraue.
+> 그럼 그 기록은 나중에 누가 읽습니까? 제 대답을 누구에게 맡기는 건지 알고 싶어서요.
+
+**KONRAD:** Das Protokoll geht in die Sicherheitsakte, und dort wird es nur von der Personalabteilung und mir gelesen. Niemand im Team bekommt Einsicht in die Protokolle der anderen.
+> 기록은 보안 서류철에 들어가고, 인사과와 저만 읽습니다. 팀원 누구도 다른 사람의 기록을 열람하지 못합니다.
+
 **YUSUF:** Das klingt fair. Und wer fragt wen? Ich hoffe, ich bekomme jemanden, der Humor hat.
 > 공정하게 들리네요. 그리고 누가 누구에게 묻죠? 유머 있는 사람이 걸리면 좋겠는데요.
 
@@ -67,6 +73,12 @@
 
 **YUSUF:** Das ist ein ziemlich teurer Schutz, Hanna. Ich meine das ehrlich, und ich sage es nur, weil du auch mein Schutz bist, wenn dieser Laden wieder wackelt.
 > 꽤 비싼 방어네, 한나. 진심으로 하는 말이야. 이 조직이 또 흔들릴 때는 네가 내 방패이기도 하니까 하는 말이고.
+
+**HANNA:** Ich weiß, dass er teuer ist. Aber im Moment kann ich mir nichts anderes leisten, ohne dass mir alles wieder zu nah kommt.
+> 비싼 거 알아. 하지만 지금은 다른 방법을 쓰면 모든 게 다시 너무 가까이 와서, 이 방법밖에 못 써.
+
+**YUSUF:** Dann leih dir ein bisschen von mir. Ich habe genug Nähe für uns beide und gebe sie dir gern in kleinen Raten.
+> 그럼 내 걸 조금 빌려 가. 나한테는 우리 둘이 쓸 만큼의 가까움이 있으니까, 작게 나눠서 기꺼이 줄게.
 
 **HANNA:** Ich habe ihn jeden Tag gesehen, Yusuf. Ich habe mit ihm Mittag gegessen und seine Berichte gegengelesen. Wie konnte ich nichts merken?
 > 난 그를 매일 봤어, 유수프. 같이 점심을 먹고 그의 보고서를 교차 검토했어. 어떻게 아무것도 눈치채지 못했을까?
@@ -118,6 +130,12 @@
 
 **HANNA:** Ich bin vor zwei Jahren in die Wohnung in Moabit gezogen, das war bereits gemeldet. Ansonsten gibt es keine Änderungen, ich lebe allein, meine Mutter wohnt in Pankow.
 > 2년 전에 모아비트의 집으로 이사했고, 그건 이미 신고되어 있습니다. 그 밖에는 변동이 없습니다. 혼자 살고 어머니는 판코브에 사십니다.
+
+**KONRAD:** Das stimmt mit meiner Akte überein. Und gelten die übrigen Angaben aus der alten Erklärung weiterhin, so wie sie dort stehen?
+> 제 서류와 일치하는군요. 그리고 예전 신고서의 나머지 내용은 거기 적힌 그대로 지금도 유효합니까?
+
+**HANNA:** Ja, ich habe sie vorhin noch einmal Punkt für Punkt durchgesehen. Ich möchte nicht, dass später jemand sagt, ich hätte etwas übersehen.
+> 네, 아까 한 항목씩 다시 살펴봤습니다. 나중에 제가 뭔가 놓쳤다는 말이 나오는 건 원치 않습니다.
 
 **KONRAD:** Danke. Gibt es Kontakte zu Personen, die für ausländische Nachrichtendienste tätig sein könnten, und zwar auch privat und auch ohne Ihr Wissen?
 > 감사합니다. 외국 정보기관을 위해 활동할 가능성이 있는 사람들과의 접촉이 있습니까? 사적으로, 그리고 본인이 모르는 사이에 이루어진 경우도 포함해서요.
@@ -175,6 +193,12 @@
 
 **YUSUF:** Es war am neunten, und es gibt eine Ticketnummer im Helpdesk-System. Ich habe sie mir sogar aufgeschrieben, weil ich dachte, man will so etwas später vielleicht beweisen.
 > 9일이었고 헬프데스크 시스템에 티켓 번호가 있습니다. 나중에 증명해야 할 수도 있다고 생각해서 따로 적어 뒀어요.
+
+**KONRAD:** Dann prüfen wir die Nummer später gemeinsam im System, und Frau Becker hält sie im Protokoll fest.
+> 그럼 그 번호는 나중에 함께 시스템에서 확인하고, 베커 씨가 기록에 남기겠습니다.
+
+**YUSUF:** Gern. Ich habe nichts dagegen, wenn jemand nachsieht. Ich hätte höchstens etwas dagegen, wenn niemand nachsieht.
+> 기꺼이요. 누가 확인하는 건 괜찮습니다. 오히려 아무도 확인하지 않는 게 더 싫을 겁니다.
 
 **KONRAD:** Das ist vorbildlich. Aber lassen Sie mich die unangenehme Frage stellen: Warum haben Sie das damals nicht gemeldet, wenn Sie es schon verdächtig fanden?
 > 모범적이군요. 하지만 불편한 질문을 하겠습니다. 이미 의심스럽다고 생각했다면 그때 왜 보고하지 않았습니까?

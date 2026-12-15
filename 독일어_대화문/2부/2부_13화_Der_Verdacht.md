@@ -36,6 +36,12 @@
 **HANNA:** Gerade deshalb habe ich Judith gebeten, einen Vermerk anzufertigen, dass ich befangen sein könnte. Ich sitze dabei, aber ich stelle keine Fragen.
 > 바로 그래서 내가 편파 우려가 있을 수 있다는 기록을 남겨 달라고 주디트에게 부탁했어. 나는 배석하지만 질문은 하지 않을 거야.
 
+**YUSUF:** Und was hat Judith zu dem Vermerk gesagt? Sie ist ja nicht gerade für Zugeständnisse bekannt.
+> 그래서 유디트는 그 메모에 뭐라고 했어? 양보로 유명한 사람은 아니잖아.
+
+**HANNA:** Sie hat ihn sofort angenommen. Sie sagte, so sei es sauberer, falls später jemand die Befragung angreift.
+> 바로 받아들였어. 그렇게 하는 편이 깔끔하다고 했어, 나중에 누가 이 조사를 문제 삼을 경우를 대비해서.
+
 **YUSUF:** Das ist vernünftig und ziemlich unbequem. Möchtest du noch etwas essen? Heute gibt es Kartoffelsuppe mit Würstchen, und ich habe schon zwei Portionen genommen, weil ich Nerven brauche.
 > 합리적이긴 한데 꽤 불편하겠다. 뭐 더 먹을래? 오늘은 감자 수프에 소시지인데, 신경이 곤두서서 벌써 두 그릇 가져왔어.
 
@@ -58,6 +64,12 @@
 
 **PAUL:** Das heißt, er darf jederzeit gehen, und wir dürfen ihn nicht wie einen Beschuldigten behandeln, auch wenn die Zahlen anders aussehen.
 > 즉 그는 언제든 나갈 수 있고, 숫자가 어떻게 보이든 우리는 그를 피의자처럼 대해서는 안 된다는 거군요.
+
+**JUDITH:** So ist es. Und wir sagen ihm vorab, wozu die Befragung dient und was mit der Niederschrift geschieht, damit er nicht im Dunkeln steht.
+> 그렇습니다. 그리고 조사의 목적과 기록이 어떻게 처리되는지 미리 알려서, 그가 영문도 모르고 있지 않게 할 겁니다.
+
+**PAUL:** Einverstanden. Ich werde trotzdem hartnäckig fragen, denn bei Anwälten kommt man mit Höflichkeit allein nicht weit.
+> 동의합니다. 그래도 끈질기게 물을 겁니다. 변호사에게는 공손함만으로는 멀리 못 가니까요.
 
 **JUDITH:** Genau. Er ist Rechtsanwalt, er kennt seine Rechte besser als wir alle zusammen. Ich weise ihn auf das Auskunftsverweigerungsrecht hin, falls er sich mit einer Antwort selbst belasten würde, und auf seine anwaltliche Verschwiegenheitspflicht.
 > 맞습니다. 그는 변호사라서 우리 모두보다 자기 권리를 더 잘 압니다. 답변이 자기에게 불리해질 수 있을 때의 진술거부권과 변호사의 비밀유지 의무를 고지하겠습니다.
@@ -97,6 +109,12 @@
 **TOMAS:** Mit zweien, zu Weihnachten, per Postkarte. Ich habe die Kanzlei vor sechs Jahren verlassen, und wer mich dort sucht, findet mein Kündigungsschreiben, aber nicht mein Herz.
 > 두 명과, 크리스마스에 엽서로 했습니다. 사무소는 육 년 전에 나왔고, 거기서 저를 찾는 사람은 제 사직서는 찾아도 제 마음은 못 찾을 겁니다.
 
+**PAUL:** Und was stand auf diesen Postkarten? Mandate, die Kanzlei, gemeinsame Bekannte?
+> 그 엽서에는 무엇이 적혀 있었습니까? 사건, 사무소, 공통의 지인?
+
+**TOMAS:** Das Wetter und die Gesundheit der Hunde, Herr Hartmann. Wenn ich Geheimnisse verschicken wollte, würde ich nicht die Post nehmen, die zwei Wochen braucht.
+> 날씨와 개들의 건강이요, 하르트만 씨. 비밀을 보내고 싶다면 2주나 걸리는 우편은 쓰지 않을 겁니다.
+
 **JUDITH:** Herr Vrba, wir brauchen Zeiten, keine Pointen. Wann wurde die Datei mit den Zahlen an Sie zugestellt, und wann haben Sie sie zum ersten Mal geöffnet?
 > 브르바 씨, 우리에게 필요한 건 농담이 아니라 시각입니다. 그 숫자가 든 파일이 언제 당신에게 전달됐고, 처음 연 건 언제입니까?
 
@@ -127,6 +145,12 @@
 **TOMAS:** Ich saß im Saal 214 und habe mich über einen Gutachter geärgert, der zwanzig Minuten lang das Wort «Plausibilität» wiederholt hat. Dafür gibt es zwölf Zeugen und einen müden Richter.
 > 214호 법정에 앉아 있었고, 이십 분 동안 "개연성"이라는 단어만 되풀이한 감정인 때문에 짜증이 나 있었습니다. 증인이 열두 명이고 피곤한 판사도 한 명 있죠.
 
+**JUDITH:** Wir werden das Sitzungsprotokoll beim Gericht anfordern und mit der Garderobenmarke abgleichen. Das ist reine Routine.
+> 법원에 공판 기록을 요청해서 보관표와 대조하겠습니다. 순전히 통상적인 절차입니다.
+
+**TOMAS:** Gern. Ich bitte nur darum, dass im Anschreiben steht, dass es sich um eine Routineanfrage handelt. Sonst redet man in Prag schneller über mich als über das Wetter.
+> 좋습니다. 다만 공문에 통상적인 문의라고 적어 주시길 부탁드립니다. 안 그러면 프라하에서는 날씨보다 제 얘기가 더 빨리 돌아요.
+
 **PAUL:** Eine letzte Frage. Wer außer Ihnen hat Ihre Fassung gesehen?
 > 마지막 질문입니다. 당신 말고 누가 당신 판본을 봤습니까?
 
@@ -138,6 +162,12 @@
 
 **TOMAS:** Ein Gespür ist kein Beweis, Herr Hartmann, das haben Sie mir heute beigebracht. Ich sage nur so viel: Wer meine Zahlen benutzt hat, wollte, dass Sie mich finden, und zwar schnell. Ein echter Spion hinterlässt keine Visitenkarte.
 > 감은 증거가 아니죠, 하르트만 씨, 오늘 그걸 가르쳐 주셨습니다. 이것만 말씀드리죠. 제 숫자를 쓴 사람은 당신들이 저를 찾아내기를, 그것도 빨리 찾아내기를 원했습니다. 진짜 스파이는 명함을 남기지 않습니다.
+
+**JUDITH:** Dann halten wir fest, dass Sie keine Person nennen, sondern nur eine Beobachtung äußern.
+> 그럼 당신이 특정인을 지목하는 게 아니라 관찰한 바를 말하는 것으로 기록하겠습니다.
+
+**TOMAS:** Genau, bitte schreiben Sie »Beobachtung« und nicht »Beschuldigung«. Zwischen diesen beiden Wörtern liegen manchmal zehn Jahre Rechtsstreit.
+> 맞습니다. '비난'이 아니라 '관찰'이라고 써 주세요. 이 두 단어 사이에는 때로 10년의 소송이 놓여 있거든요.
 
 **JUDITH:** Dann bitte ich Sie um etwas, das Sie ablehnen dürfen: Sind Sie bereit, Ihr Telefon von Herrn Demir auf Metadaten prüfen zu lassen? Nur Zeitstempel und Zugriffe, keine Inhalte.
 > 그럼 거절하셔도 되는 부탁을 하나 드리겠습니다. 데미르 씨가 당신 휴대폰의 메타데이터를 점검하도록 동의하시겠습니까? 타임스탬프와 접속 기록만이고 내용은 보지 않습니다.

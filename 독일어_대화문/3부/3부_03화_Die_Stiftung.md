@@ -75,6 +75,12 @@
 **JUDITH:** Genau. Beschlagnahmen darf nur die Strafverfolgung, und dazu bräuchte sie einen richterlichen Beschluss, den wir im Moment nicht haben. Alles, was heute auf den Tisch kommt, kommt freiwillig und wird schriftlich quittiert.
 > 맞아. 압수는 형사 소추기관만 할 수 있고 그러려면 법관의 결정이 필요한데 지금은 그게 없어. 오늘 테이블에 올라오는 건 전부 자발적으로 제출되고 서면으로 확인받을 거야.
 
+**HANNA:** Das klingt, als hätten wir wenig Hebel. Worauf kann ich mich stützen, wenn Frau Rahn zögert?
+> 우리한테 쓸 수단이 별로 없다는 말처럼 들려. 라한 이사장이 망설이면 난 무엇에 의지하면 되지?
+
+**JUDITH:** Auf Offenheit und Geduld. Die meisten Menschen reden, wenn man ihnen zeigt, dass man sie nicht überrumpeln will.
+> 솔직함과 인내심에. 대부분의 사람은 자기를 몰아붙이려는 게 아니라는 걸 보여 주면 이야기해 줘.
+
 **HANNA:** Und wie stellen wir uns vor? Ich möchte nicht lügen, aber ich darf auch nicht sagen, wer ich in Wirklichkeit bin, oder?
 > 그럼 우린 어떻게 소개하지? 거짓말은 하고 싶지 않지만 내 실제 신분을 말해서도 안 되잖아.
 
@@ -190,6 +196,12 @@
 **RAHN:** Das ist richtig. Unser Grundstockvermögen ist bescheiden, aber wir erhalten Zuwendungen von Unternehmen aus dem Energiesektor, sofern sie mit unserer Satzung vereinbar sind. Das ist keine Besonderheit, sondern üblich.
 > 맞습니다. 기본 재산은 소박하지만 정관에 부합하는 한 에너지 분야 기업들의 기부를 받습니다. 특별한 일이 아니라 흔한 일이에요.
 
+**JUDITH:** Verstehe ich Sie richtig, dass diese Zuwendungen nicht an bestimmte Projekte gebunden sind, sondern frei verwendet werden können?
+> 제가 제대로 이해한 건가요, 이 기부금이 특정 프로젝트에 묶여 있지 않고 자유롭게 쓰일 수 있다는 말씀이죠?
+
+**RAHN:** Das müssen Sie den Jahresberichten entnehmen. Ich möchte dazu nichts aus dem Gedächtnis sagen, was am Ende nicht stimmt.
+> 그건 연차 보고서에서 확인해 주세요. 기억에 의존해 나중에 맞지 않을 말을 하고 싶지는 않습니다.
+
 **HANNA:** Können Sie mir sagen, welche Unternehmen im letzten Jahr zugewendet haben, und in welcher Größenordnung?
 > 작년에 어떤 기업들이 얼마 규모로 기부했는지 알려 주실 수 있나요?
 
@@ -216,6 +228,12 @@
 
 **RAHN:** Das sind Honorare für externe Fachleute, die uns bei der Beurteilung von Projekten helfen. Wir haben keine eigene Fachabteilung, deshalb kaufen wir diese Expertise ein.
 > 프로젝트 평가를 도와주는 외부 전문가들에게 지급하는 보수입니다. 자체 전문 부서가 없어서 그 전문성을 외부에서 구입합니다.
+
+**JUDITH:** Wie viele Personen oder Firmen sind das ungefähr, an die Sie solche Honorare zahlen?
+> 그런 보수를 지급하는 사람이나 회사는 대략 몇 곳인가요?
+
+**RAHN:** Pro Jahr sind es nur wenige. Genau kann ich es nicht sagen, das zeigt Ihnen die Buchhaltung, sobald die Ordner hier sind.
+> 한 해에 몇 곳 안 됩니다. 정확히는 말씀드릴 수 없고, 폴더가 오면 회계 쪽에서 보여 드릴 겁니다.
 
 **HANNA:** Das kann ich nachvollziehen. Aber hier steht eine einzige Summe, ohne Namen und ohne Einzelrechnungen. Gibt es eine Liste, die zeigt, an wen wie viel gegangen ist?
 > 이해할 수 있습니다. 하지만 여기에는 이름도 개별 청구서도 없이 합계 하나만 있습니다. 누구에게 얼마가 갔는지 보여 주는 목록이 있나요?
@@ -269,6 +287,12 @@
 
 **RAHN:** Das ist akzeptabel. Soll ich unterschreiben, oder reicht eine mündliche Zusage?
 > 받아들일 수 있어요. 서명해야 하나요, 구두 동의면 충분한가요?
+
+**JUDITH:** Dann zählen wir die Seiten gemeinsam, damit am Ende niemand sagen kann, es habe etwas gefehlt.
+> 그럼 나중에 아무도 뭔가 빠졌다고 말하지 못하도록 쪽수를 같이 세죠.
+
+**RAHN:** Gern, ich nehme die linke Hälfte des Stapels und zähle laut mit.
+> 좋습니다, 제가 더미의 왼쪽 절반을 맡아 소리 내어 세겠습니다.
 
 **JUDITH:** Bitte unterschreiben Sie das Protokoll, und ich unterschreibe als Empfängerin. Damit ist später dokumentiert, dass die Übergabe freiwillig war und was genau übergeben wurde.
 > 인계 기록에 서명해 주시고 저는 수령자로서 서명하겠습니다. 그러면 나중에 인계가 자발적이었다는 것과 정확히 무엇이 넘어갔는지가 기록으로 남습니다.
@@ -335,6 +359,12 @@
 
 **JUDITH:** Vertrauen ist ein dehnbares Wort, aber es hilft bei freiwilligen Gesprächen. Was mich beschäftigt: Sie hat den Notar erwähnt, bevor wir überhaupt danach gefragt haben.
 > 신뢰는 늘어나는 말이지만 자발적 면담에는 도움이 돼. 신경 쓰이는 건 우리가 묻기도 전에 그녀가 공증인 얘기를 먼저 꺼냈다는 거야.
+
+**HANNA:** Vielleicht wollte sie uns damit nur zeigen, dass sie vorbereitet ist, und nicht, dass sie etwas verbirgt.
+> 어쩌면 뭔가 숨기려는 게 아니라 준비되어 있다는 걸 보여 주고 싶었던 걸 수도 있어.
+
+**JUDITH:** Das kann sein. Aber wir sollten uns merken, dass sie ihn von sich aus erwähnt hat.
+> 그럴 수 있어. 하지만 그녀가 스스로 그를 언급했다는 점은 기억해 두자.
 
 **HANNA:** Ich habe auch gedacht, dass das vorbereitet klang. Wenn die Anwälte schon bereitstehen, wissen sie vermutlich genau, was wir fragen wollten.
 > 나도 준비된 말처럼 들렸어. 변호인들이 이미 대기 중이라면 우리가 뭘 물을지 정확히 알고 있었을 거야.
@@ -411,6 +441,12 @@
 
 **YUSUF:** Dann mal los. Ich warte, ich rechne mit, falls du dich vertippst.
 > 그럼 해 봐. 기다리면서 나도 같이 계산할게, 네가 잘못 누를 수도 있으니까.
+
+**HANNA:** Ich schreibe jede Summe mit Datum und Belegnummer auf, damit Judith morgen alles nachprüfen kann.
+> 모든 금액을 날짜와 증빙 번호와 함께 적어 둘게, 주디트가 내일 전부 검증할 수 있게.
+
+**YUSUF:** Sehr gut, dann hält die Rechnung auch stand, wenn jemand sie angreift.
+> 아주 좋아, 그러면 누가 공격해도 그 계산이 버틸 거야.
 
 **HANNA:** Eine Million fünfzigtausend, eine Million zwanzigtausend, eine Million sechzigtausend und noch einmal eine Million fünfzigtausend. Das ergibt vier Millionen einhundertachtzigtausend Euro.
 > 105만, 102만, 106만, 그리고 다시 105만. 합계 418만 유로야.

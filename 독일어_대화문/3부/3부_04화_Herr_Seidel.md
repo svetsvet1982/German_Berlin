@@ -50,6 +50,12 @@
 **KONRAD:** Dann sagst du den Satz, den wir verabredet haben: »Ich muss leider los, ich habe um fünf noch einen Termin.« Danach brichst du das Gespräch freundlich ab, und wir holen dich raus.
 > 그럴 땐 우리가 정해 둔 문장을 말해. "죄송하지만 가 봐야겠네요, 다섯 시에 약속이 하나 더 있어서요." 그다음엔 정중하게 대화를 끝내고, 우리가 데리러 갈 거야.
 
+**HANNA:** Ich werde ihn nicht zu früh einsetzen, sonst wirkt der Abbruch selbst verdächtig.
+> 너무 일찍 쓰지는 않을게요, 안 그러면 중단하는 것 자체가 수상해 보이니까요.
+
+**KONRAD:** Richtig. Du benutzt ihn nur, wenn dein Gefühl es sagt oder wenn Yusuf dich warnt.
+> 맞아. 네 감이 그렇게 말하거나 유수프가 경고할 때만 써.
+
 **HANNA:** Verstanden. Mein Auftrag ist also nicht, ihm etwas zu verkaufen, sondern ihn zum Reden zu bringen.
 > 알겠습니다. 그러니까 제 임무는 뭘 파는 게 아니라 그가 말을 하게 만드는 거네요.
 
@@ -90,6 +96,12 @@
 
 **MAKLERIN:** Die Kaltmiete beträgt 960 Euro. Dazu kommen 210 Euro Nebenkosten als Vorauszahlung, also insgesamt 1.170 Euro. Strom und Internet schließen Sie selbst ab.
 > 기본 임대료는 960유로예요. 관리비 선납금 210유로가 추가돼서 총 1,170유로고요. 전기와 인터넷은 직접 계약하셔야 해요.
+
+**HANNA:** Ich rechne kurz nach: 960 plus 210 sind tatsächlich 1.170 Euro im Monat. Werden die Nebenkosten später noch abgerechnet?
+> 잠깐 계산해 볼게요. 960에 210을 더하면 정말 월 1,170유로네요. 관리비는 나중에 정산되나요?
+
+**MAKLERIN:** Ja, die Nebenkosten rechnen wir einmal im Jahr ab. Sie zahlen bis dahin nur die Vorauszahlung.
+> 네, 관리비는 1년에 한 번 정산합니다. 그때까지는 선납금만 내시면 됩니다.
 
 **HANNA:** Und wie hoch wäre die Kaution?
 > 보증금은 얼마가 될까요?
@@ -179,6 +191,12 @@
 **SEIDEL:** Sehr vernünftig. In meiner Jugend hat man auf eine Wohnung zwölf Jahre gewartet, und auf ein Auto noch länger. Ich nannte das damals Planwirtschaft mit menschlichem Antlitz.
 > 아주 현명하세요. 제 젊은 시절엔 집 한 채에 12년을 기다렸고, 자동차는 더 오래 기다렸어요. 저는 그걸 인간의 얼굴을 한 계획경제라고 불렀지요.
 
+**HANNA:** Zwölf Jahre auf eine Wohnung, das kann ich mir kaum vorstellen. Haben Sie selbst so lange gewartet?
+> 집 한 채에 12년이라니, 거의 상상이 안 가요. 직접 그렇게 오래 기다리셨나요?
+
+**SEIDEL:** Zum Glück nicht. Ich kannte jemanden, der jemanden kannte, und das hat die Wartezeit ein wenig verkürzt.
+> 다행히 아니었어요. 아는 사람의 아는 사람이 있었고, 그 덕에 기다리는 시간이 조금 줄었죠.
+
 **HANNA:** Und heute wartet man höchstens auf die Genehmigung. Das gilt sicher auch für Ihre Branche.
 > 지금은 기껏해야 인허가를 기다릴 뿐이죠. 선생님 업계도 분명 마찬가지겠고요.
 
@@ -264,6 +282,12 @@
 **SEIDEL:** Zum großen Teil an die Notierungen am Großhandelsmarkt, mit einer Verzögerung von sechs Monaten. Das glättet die Spitzen. Die Differenz, die dabei entsteht, wird in einem Puffer gehalten und später verrechnet.
 > 대부분은 도매 시장 시세에 6개월 지연을 두고 연동돼요. 그러면 가격 급등이 완화되죠. 그때 생기는 차액은 완충금으로 보관했다가 나중에 정산합니다.
 
+**HANNA:** Sechs Monate Verzögerung, das heißt also, wir spüren Preissprünge spät, profitieren aber auch spät von Rückgängen.
+> 6개월 지연이라는 건 가격이 오를 때 늦게 체감하지만 내릴 때도 늦게 혜택을 본다는 뜻이군요.
+
+**SEIDEL:** Sie haben es sofort verstanden. Genau deshalb finden viele Kunden diese Lösung bequem.
+> 곧바로 이해하셨군요. 바로 그래서 많은 고객이 이 방식을 편하다고 여깁니다.
+
 **HANNA:** Ein Puffer klingt sinnvoll. Wer verwaltet ihn, und wer entscheidet, wann er aufgelöst wird?
 > 완충금이라, 합리적으로 들리네요. 누가 관리하고, 언제 해소할지는 누가 결정하나요?
 
@@ -316,6 +340,12 @@
 **SEIDEL:** Zuhören ist die seltenste Fähigkeit in unserem Gewerbe. Ich habe in meinem Leben viele Menschen kennengelernt, die reden konnten. Die wenigen, die zuhören konnten, habe ich fast alle eingestellt.
 > 듣는 능력은 우리 업계에서 가장 드문 재능이죠. 평생 말 잘하는 사람은 많이 만났어요. 들을 줄 아는 몇 안 되는 사람들은 거의 다 제가 채용했고요.
 
+**HANNA:** Bei Ihnen bleibt man gern sitzen, Herr Seidel. Man vergisst fast, dass man eigentlich wegen eines Geschäfts gekommen ist.
+> 자이델 씨 곁에서는 기꺼이 앉아 있게 돼요. 원래 거래 때문에 왔다는 걸 거의 잊을 정도예요.
+
+**SEIDEL:** Das ist mein größtes Betriebsgeheimnis, Frau Weber. Aber ich verrate es nur Leuten, die mir sympathisch sind.
+> 그게 저의 가장 큰 영업 비밀입니다, 베버 씨. 하지만 저는 호감 가는 사람에게만 알려 드려요.
+
 **HANNA:** Das ist ein großes Lob, danke. Darf ich fragen, wer in Ihrem Netzwerk für die technische Seite der Leitung zuständig ist? Ich brauche jemanden, der mir die Lastprofile erklären kann.
 > 큰 칭찬이네요, 감사합니다. 선생님 네트워크에서 가스관의 기술적인 부분은 누가 맡고 있는지 여쭤봐도 될까요? 부하 곡선을 설명해 줄 사람이 필요해서요.
 
@@ -367,6 +397,12 @@
 
 **YUSUF:** Mir hat es gefallen. Du hast Seidel mit seiner eigenen Planwirtschaft gekontert. Ich habe mir fast eine Träne weggewischt.
 > 난 마음에 들었어. 자이델의 계획경제 농담을 그대로 받아쳤잖아. 눈물이 날 뻔했다니까.
+
+**HANNA:** Das war eher Zufall. Ich war froh, dass er über sich selbst lachen kann, das macht ihn allerdings schwerer zu lesen.
+> 그건 오히려 우연이었어. 그가 자기 자신을 두고 웃을 줄 아는 게 다행이었지만, 그래서 속을 읽기는 더 어려워.
+
+**KONRAD:** Sympathie ist gefährlicher als Härte, auch das gehört in den Gesprächsvermerk.
+> 호감은 강압보다 위험해. 그것도 대화 기록에 넣어.
 
 **HANNA:** Danke, aber ernsthaft: Was wir mitbekommen haben, ist die Nebenabrede. Er hat sie zweimal erwähnt, und beim zweiten Mal hat er sich korrigiert und von einem »nichtöffentlichen Anhang« gesprochen.
 > 고마워, 그런데 진지하게 말하면 우리가 확보한 건 부수 합의야. 두 번 언급했고, 두 번째에는 말을 고쳐서 "비공개 부속서"라고 했어.

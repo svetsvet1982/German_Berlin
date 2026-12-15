@@ -32,6 +32,12 @@
 **HANNA:** Das ist sauber, und es schützt das Verfahren. Wenn ich geheimes Wissen einspeise, kann die Gegenseite die ganze Beweisführung angreifen.
 > 깔끔하네, 소송도 보호하고. 비밀 정보를 투입하면 상대방이 증거 논증 전체를 공격할 수 있으니까.
 
+**JUDITH:** Konrad hat darauf bestanden, und ich verstehe ihn. Ein einziger Hinweis aus dem falschen Aktenschrank, und die Stadt hätte ihren Vorwand.
+> 콘라트가 그걸 고집했고, 나는 이해해. 엉뚱한 서류함에서 나온 단서 하나만 있어도 시는 구실을 얻게 되니까.
+
+**HANNA:** Dann halte ich mich strikt an das, was auf dem Tisch liegt. Ich frage lieber einmal zu oft, woher eine Information stammt.
+> 그럼 테이블 위에 있는 것만 엄격히 따를게. 어떤 정보가 어디서 나왔는지는 차라리 한 번 더 묻는 편이 낫지.
+
 **JUDITH:** Genau. Die Klägerin hat sich schriftlich an uns gewandt, weil sie wissen möchte, ob in staatlichen Beständen etwas über den Weg des Bildes nach 1945 existiert. Ihr Anwalt Dr. Lindner nennt es eine Auskunftsbitte nach dem Archivrecht.
 > 원고가 서면으로 우리에게 연락했어. 1945년 이후 그림의 경로에 관해 국가 소장 자료에 뭐가 있는지 알고 싶다는 거야. 변호사 린트너 박사는 그걸 기록물법에 따른 정보 요청이라고 불러.
 
@@ -81,6 +87,12 @@
 
 **LINDNER:** Wir haben den Kaufvertrag von 1938, eine Verkaufsbestätigung der Kunsthandlung Reichwald und einen Brief von Salomon Beermann an seinen Bruder, der den Preis als «Zwangslage» bezeichnet. Außerdem haben wir den Katalog der Galerie von 1984.
 > 1938년 매매계약서, 라이히발트 미술상의 판매 확인서, 그리고 잘로몬 베어만이 동생에게 쓴 편지가 있는데 거기서 가격을 '강요된 상황'이라고 부릅니다. 게다가 1984년 미술관 카탈로그도 있습니다.
+
+**HANNA:** Der Brief an den Bruder ist interessant, denn er zeigt, dass Herr Beermann den Preis selbst als Zwang empfunden hat. Hat jemand das Original gesehen?
+> 동생에게 쓴 편지가 흥미롭네요. 베어만 씨 본인이 그 가격을 강요로 느꼈다는 걸 보여 주니까요. 원본을 본 사람이 있나요?
+
+**LINDNER:** Die Familie besitzt das Original, und wir haben es beglaubigt scannen lassen. Das Gericht kann es jederzeit im Original einsehen.
+> 원본은 가족이 갖고 있고, 저희는 공증을 받아 스캔해 두었습니다. 법원은 언제든 원본을 열람할 수 있습니다.
 
 **HANNA:** Und dazwischen? Zwischen der Kunsthandlung und der Galerie?
 > 그 사이는요? 미술상과 미술관 사이는요?
@@ -143,6 +155,12 @@
 
 **MIRIAM:** Mein Großvater Salomon hatte ein Haus in der Fasanenstraße, und im Salon hing dieses Bild. Ich habe es nie gesehen, ich wurde erst 1951 geboren. Aber meine Mutter hat es mir so oft beschrieben, dass ich es zeichnen könnte.
 > 제 할아버지 잘로몬은 파자넨슈트라세에 집이 있었고 응접실에 그 그림이 걸려 있었어요. 저는 본 적이 없어요, 1951년에 태어났으니까요. 하지만 어머니가 하도 자주 묘사해서 그릴 수도 있을 정도입니다.
+
+**HANNA:** Sie können es zeichnen, ohne es je gesehen zu haben. Das zeigt, wie genau Ihre Mutter erzählt hat.
+> 한 번도 못 보신 그림을 그리실 수 있다니요. 어머님이 얼마나 정확하게 이야기해 주셨는지 알겠습니다.
+
+**MIRIAM:** Sie hat es jeden Abend ein bisschen anders ergänzt, aber der Hof und das gelbe Fenster blieben immer gleich. Wahrscheinlich war das die Wahrheit hinter den Verzierungen.
+> 어머니는 매일 저녁 조금씩 다르게 덧붙이셨지만, 안뜰과 노란 창은 늘 같았어요. 아마 그것이 꾸밈 뒤에 있는 진실이었겠지요.
 
 **HANNA:** Wie hat Ihre Mutter es beschrieben?
 > 어머님은 그걸 어떻게 묘사하셨나요?
@@ -224,6 +242,12 @@
 **GESCHÄFTSSTELLE:** Ja, vor drei Tagen ging ein Schriftsatz ein. Die Stadt lehnt die Herausgabe der Schenkungsakte ab, mit dem Hinweis auf Persönlichkeitsrechte Dritter.
 > 네, 사흘 전에 준비서면이 들어왔습니다. 시는 제3자의 인격권을 들어 기증 서류 제출을 거부합니다.
 
+**LINDNER:** Das ist neu, dass sie sich auf Dritte berufen. In der Klageerwiderung stand davon noch nichts.
+> 제3자를 내세우는 건 새로운 일입니다. 답변서에는 아직 그런 말이 없었어요.
+
+**GESCHÄFTSSTELLE:** Das kann ich nicht bewerten. Ich kann Ihnen nur sagen, dass der Schriftsatz in Band zwei eingeheftet ist, nach Blatt fünfzig.
+> 그건 제가 평가할 수 없습니다. 서면이 제2권 쉰 번째 장 뒤에 철해져 있다는 것만 말씀드릴 수 있어요.
+
 **HANNA:** Persönlichkeitsrechte einer Stiftung, die vor vierzig Jahren geschenkt hat? Das klingt, als wollte jemand etwas schützen.
 > 사십 년 전에 기증한 재단의 인격권이요? 누군가 무언가를 보호하려는 것처럼 들리네요.
 
@@ -287,6 +311,12 @@
 
 **LENA:** Ja, vermutlich eine Ausfuhrkontrolle. Ich erwähne das nur als historisches Dokument, es sagt uns, wann das Bild die Hände wechselte. Wichtiger sind die Stempel danach.
 > 응, 아마 반출 검사일 거야. 역사적 문서로서만 언급하는 거고, 그림이 언제 손을 바꿨는지 알려 줘. 더 중요한 건 그 뒤의 스탬프들이야.
+
+**HANNA:** Und wenn dieser Stempel zum Bild gehört, sagt er etwas über den Weg, den es 1938 genommen hat?
+> 그 도장이 그림과 함께 있었다면 1938년에 그림이 거친 경로에 대해서도 말해 주나요?
+
+**LENA:** Vorsichtig, ich lese ihn nur als Hinweis und nicht als Beweis. Aber er passt zu der Zeit, in der Herr Beermann verkaufen musste.
+> 조심해야 해, 나는 증거가 아니라 단서로만 읽어. 하지만 베어만 씨가 팔아야 했던 시기와는 맞아떨어져.
 
 **HANNA:** Wie datierst du ein Etikett? Das Papier kann ja viel älter oder jünger sein als der Aufdruck.
 > 라벨 연대는 어떻게 가늠해? 종이는 인쇄보다 훨씬 오래됐거나 새로울 수 있잖아.

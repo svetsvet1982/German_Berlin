@@ -113,6 +113,12 @@
 **YUSUF:** Dann sollten wir die Ähnlichkeit messen. Wenn zwei Texte sich in mehr als achtzig Prozent der Wörter gleichen, ist das statistisch fast nie ein Zufall.
 > 그럼 유사도를 측정해 봐야겠다. 두 글이 단어의 팔십 퍼센트 넘게 같으면 통계적으로 거의 우연일 수 없어.
 
+**CLARA:** Ich habe dafür ein einfaches Skript geschrieben, aber ich traue meinen Zahlen nicht ganz. Könntest du es später gegenprüfen?
+> 그걸 위해 간단한 스크립트를 짜 봤는데, 내 수치를 완전히 믿지는 못하겠어. 나중에 교차 검증해 줄 수 있어?
+
+**YUSUF:** Gern, schick mir das Skript und die Tabelle. Ich rechne es unabhängig nach, dann haben wir zwei Ergebnisse zum Vergleichen.
+> 좋아, 스크립트와 표를 보내 줘. 내가 독립적으로 다시 계산해서 두 결과를 비교해 볼게.
+
 **HANNA:** Und das Profilbild? Gibt es bei diesen Konten echte Gesichter, oder sieht man Landschaften und Tiere?
 > 프로필 사진은요? 이 계정들에 진짜 얼굴이 있어요, 아니면 풍경과 동물이 보이나요?
 
@@ -163,6 +169,12 @@
 **YUSUF:** Dann sind es mindestens zwei Teams mit unterschiedlichen Gewohnheiten. Das ist das Schöne an der Textanalyse: Menschen glauben, sie verstecken sich, aber ihre Schreibgewohnheiten bleiben.
 > 그럼 습관이 다른 팀이 최소 둘이네. 그게 텍스트 분석의 묘미야. 사람들은 숨었다고 믿지만 글쓰기 습관은 남거든.
 
+**CLARA:** Dann sollten wir die beiden Teams getrennt auswerten, jedes mit seinen eigenen Merkmalen. Vielleicht sieht man dann, ob eines häufiger auf bestimmte Themen angesetzt wird.
+> 그럼 두 팀을 각자의 특징으로 따로 분석해야겠네. 어느 한쪽이 특정 주제에 더 자주 투입되는지도 보일지 몰라.
+
+**YUSUF:** Das mache ich im Büro, mit den Zeitfenstern als Filter. Die Schichtgrenze um vierzehn Uhr ist dafür ein guter Ausgangspunkt.
+> 사무실에서 시간대를 필터로 해서 해 볼게. 14시 교대 경계가 그 출발점으로 좋아.
+
 **HANNA:** Frau Voigt, warum haben Sie sich eigentlich gerade für dieses Thema entschieden? Es gibt Dutzende andere Geschichten, die weniger Ärger bringen.
 > 포크트 씨, 그런데 왜 하필 이 주제를 택하셨어요? 덜 골치 아픈 이야기가 수십 개는 있을 텐데요.
 
@@ -185,6 +197,12 @@
 
 **YUSUF:** Das nennt man ein Cluster. Und in der Mitte jedes Clusters sitzt oft ein Konto mit sehr vielen Verbindungen, ein sogenannter Knotenpunkt. Das ist meist ein gesteuertes Konto, das den anderen die Richtung vorgibt.
 > 그걸 군집이라고 해. 그리고 각 군집의 중심에는 연결이 아주 많은 계정, 이른바 결절점이 있는 경우가 많아. 대개 다른 계정들에게 방향을 지시하는 통제된 계정이지.
+
+**HANNA:** Und woran erkennt man, dass ein Knotenpunkt gesteuert wird und nicht einfach beliebt ist?
+> 그리고 결절점이 그냥 인기가 많은 게 아니라 조종되고 있다는 건 어떻게 알아?
+
+**YUSUF:** Am Rhythmus. Ein beliebtes Konto bekommt Antworten von verschiedenen Leuten zu ganz unterschiedlichen Zeiten, ein gesteuertes bekommt sie in Wellen, direkt nach der eigenen Veröffentlichung.
+> 리듬으로. 인기 있는 계정은 여러 사람에게서 제각각의 시간에 답글을 받지만, 조종되는 계정은 자기 게시 직후에 파도처럼 한꺼번에 받아.
 
 **HANNA:** Wie viele Cluster siehst du insgesamt?
 > 전부 몇 개의 군집이 보여?
@@ -220,6 +238,12 @@
 
 **YUSUF:** Offiziell ein Mann namens Lutz Brandl, geboren neunzehnhundertsiebzig, also nach dem Ende der Stasi zu jung für eine eigene Laufbahn. Er wirkt wie ein Strohmann, hinter dem ältere Leute stehen.
 > 공식적으로는 루츠 브란들이라는 사람이고 천구백칠십 년생이에요. 슈타지 해체 때 자기 경력을 쌓기엔 너무 어렸죠. 뒤에 나이 든 사람들이 있는 허수아비 같아요.
+
+**HANNA:** Hat er sich irgendwo öffentlich geäußert, in Interviews oder auf Branchenseiten?
+> 그가 어디선가 공개적으로 발언한 적은 있어, 인터뷰나 업계 사이트에서?
+
+**YUSUF:** Kaum. Ein Foto bei einem Wirtschaftsempfang, ein Satz in einer Pressemitteilung, mehr nicht. Wer so wenig von sich zeigt, will nicht gefunden werden.
+> 거의 없어. 경제 행사에서 찍힌 사진 한 장, 보도자료에 나온 문장 하나가 전부야. 그렇게 자신을 드러내지 않는 사람은 찾아지길 원하지 않는 거지.
 
 **HANNA:** Wie kommt eine Firma dazu, in einer Stellenanzeige so offen zu schreiben? Keine Angst vor Nachfragen?
 > 회사가 어떻게 구인 광고에 그렇게 드러내 놓고 쓸 수 있지? 누가 캐물을까 봐 걱정도 안 하나?
@@ -296,6 +320,12 @@
 
 **JUDITH:** Das geht nur über ein förmliches Auskunftsersuchen an die Plattformen, und das braucht eine Rechtsgrundlage und einen konkreten Verdacht. Ich bereite das vor, aber die Plattformen sitzen teils im Ausland und antworten langsam.
 > 그건 플랫폼에 대한 정식 정보 제공 요청으로만 가능하고, 법적 근거와 구체적인 혐의가 필요해. 내가 준비하겠지만 플랫폼들 일부는 외국에 있어서 응답이 느려.
+
+**HANNA:** Und wenn eine Plattform einfach nicht antwortet?
+> 그리고 어떤 플랫폼이 그냥 답하지 않으면?
+
+**JUDITH:** Dann erinnere ich nach einer Woche schriftlich und dokumentiere jeden Versuch, damit später niemand sagen kann, wir hätten nichts unternommen.
+> 그러면 일주일 뒤에 서면으로 독촉하고 모든 시도를 기록해 둘 거야. 나중에 우리가 아무것도 안 했다고 말하지 못하도록.
 
 **HANNA:** Wie lange müssen wir damit rechnen?
 > 얼마나 걸릴 걸로 봐야 해?

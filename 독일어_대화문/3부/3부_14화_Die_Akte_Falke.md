@@ -33,6 +33,12 @@
 **INES:** Das geht vielen so, die zum ersten Mal in diesem Haus sind. Ich muss dich noch über einige Punkte belehren: Die Akte ist nicht für dich gesperrt, aber die Namen Dritter, also Nachbarn, Bekannte, Informanten ohne offizielle Funktion, sind geschwärzt.
 > 이 건물에 처음 오는 사람들 다수가 그래. 몇 가지 안내해야 해. 이 파일이 너에게 막혀 있진 않지만, 제3자, 즉 이웃이나 지인, 공식 직책이 없던 정보원의 이름은 가려져 있어.
 
+**HANNA:** Ich verstehe. Darf ich mir Notizen machen, oder ist auch das im Lesesaal eingeschränkt?
+> 알겠어. 메모해도 돼, 아니면 열람실에서는 그것도 제한돼?
+
+**INES:** Notizen mit Bleistift sind erlaubt, mit Kugelschreiber nicht. Und Fotos bitte nur mit meiner Genehmigung, sonst bekomme ich Ärger mit der Hausleitung.
+> 연필 메모는 허용되고 볼펜은 안 돼. 사진은 내 허락이 있을 때만 부탁해, 안 그러면 내가 기관 지도부에게 혼나.
+
 **HANNA:** Und die Namen der hauptamtlichen Mitarbeiter? Die sind, soweit ich weiß, nicht anonymisiert, wenn es um die Unterlagen eines Betroffenen geht.
 > 상근 직원들의 이름은? 내가 알기로 피해 당사자의 자료에서는 가리지 않는 걸로 알고 있어.
 
@@ -149,6 +155,12 @@
 
 **HANNA:** Danke, das ist genau richtig. Ich kann mich nicht erinnern, wann ich zuletzt etwas getrunken habe, das nicht Tee war.
 > 고마워, 딱 맞아. 마지막으로 차 아닌 걸 마신 게 언제인지 기억이 안 나.
+
+**INES:** Ich merke dir an, dass du seit Stunden nur noch liest. Atme einmal durch, die Akte läuft dir nicht davon.
+> 네가 몇 시간째 읽기만 하는 게 보여. 한 번 숨 좀 돌려, 파일이 도망가진 않아.
+
+**HANNA:** Du hast recht. Meine Augen brennen, und die Schrift ist wirklich klein. Aber ich möchte nicht aufhören, solange ich so nah dran bin.
+> 네 말이 맞아. 눈이 따갑고 글씨도 정말 작아. 하지만 이렇게 가까이 와 있는 동안은 멈추고 싶지 않아.
 
 **INES:** Hanna, darf ich dir etwas sagen, das nicht zum Dienst gehört? Ich folge dem Regelwerk streng, weil ich hier jeden Tag erlebe, was passiert, wenn man es nicht tut. Aber manchmal wünschte ich, die Regeln wären nicht so kalt.
 > 한나, 업무와 상관없는 이야기를 해도 될까? 나는 규정을 엄격하게 지켜. 안 지켰을 때 무슨 일이 생기는지 매일 보니까. 하지만 가끔은 규정이 이렇게까지 차갑지 않았으면 해.
@@ -267,6 +279,12 @@
 **VERKÄUFER:** Majoran habe ich, frisch vom Feld. Ein Bund kostet einen Euro fünfzig. Dazu ein schönes Stück Bauernspeck? Der kommt von einem Hof in der Uckermark.
 > 마저럼은 밭에서 막 따 온 게 있어요. 한 단에 1유로 50센트예요. 시골 베이컨도 한 덩이 어때요? 우커마르크 농장에서 온 거예요.
 
+**HANNA:** Aus der Uckermark, das klingt gut. Ist der Speck stark geräuchert? Meine Mutter mag es lieber mild.
+> 우커마르크산이라니 좋네요. 베이컨은 훈제가 강한가요? 어머니는 순한 쪽을 더 좋아하세요.
+
+**VERKÄUFER:** Eher mild, nicht zu salzig, genau richtig für Bratkartoffeln. Da kann Ihre Mutter nichts beanstanden.
+> 순한 편이고 너무 짜지 않아서 볶은 감자에 딱 맞아요. 어머니께서 트집 잡으실 일 없을 거예요.
+
 **HANNA:** Gern, zweihundert Gramm, bitte. Und eine Gurke, wenn Sie noch eine haben. Meine Mutter isst Bratkartoffeln immer mit Gurkensalat.
 > 좋아요, 200그램 주세요. 그리고 오이도 하나 있으면요. 어머니는 볶은 감자를 항상 오이 샐러드와 드세요.
 
@@ -289,6 +307,12 @@
 
 **RENATE:** Du kochst? Das ist ein historisches Ereignis. Gib mir die Tüte, ich stelle die Pfanne auf. Du schälst die Kartoffeln, ich schneide den Speck. So haben wir es schon gemacht, als du klein warst.
 > 네가 요리한다고? 역사적인 일이네. 봉투 줘, 내가 팬을 올릴게. 너는 감자 껍질을 벗기고 나는 베이컨을 썰자. 네가 어릴 때도 그렇게 했지.
+
+**HANNA:** Dann fange ich gleich an. Wo liegt das scharfe Messer, das ich als Kind nicht anfassen durfte?
+> 그럼 바로 시작할게. 어릴 때 만지지 못하게 했던 그 날카로운 칼은 어디 있어?
+
+**RENATE:** In der obersten Schublade, wie immer. Und diesmal darfst du es nehmen, du bist ja erwachsen.
+> 늘 그렇듯 맨 위 서랍에 있어. 이번엔 써도 돼, 너도 어른이니까.
 
 **HANNA:** Ich weiß noch, dass du immer gesagt hast, dass die Kartoffeln nicht zu dick sein dürfen. Also schneide ich sie in Scheiben, nicht in Würfel.
 > 감자가 너무 두꺼우면 안 된다고 늘 말했던 게 기억나. 그래서 깍둑이 아니라 얇게 썰게.
@@ -372,6 +396,12 @@
 **HANNA:** Ich stehe vor dem Haus meiner Mutter und friere, aber sonst geht es mir erstaunlich ruhig. Die Handschrift stimmt, der Deckname stimmt, und die Zeugin bleibt konsistent. Es ist Seidel.
 > 어머니 집 앞에 서서 추위에 떨고 있지만 의외로 침착해요. 필적도 맞고 암호명도 맞고 증인도 일관돼요. 자이델이에요.
 
+**KONRAD:** Ruhig zu sein ist gut, aber lass dich davon nicht täuschen. Die Ruhe kommt oft, wenn man eine Entscheidung getroffen hat, und die Wirkung folgt erst später.
+> 침착한 건 좋지만 그것에 속지 마. 결정을 내리고 나면 평온이 오는 경우가 많고, 후폭풍은 나중에 따라와.
+
+**HANNA:** Das weiß ich. Ich merke auch, dass mir die Hände zittern, aber das liegt wohl eher an der Kälte.
+> 알아요. 손이 떨리는 것도 느끼는데, 아마 추위 때문일 거예요.
+
 **KONRAD:** Dann ist es gut, dass wir es nicht aus dem Bauch heraus entschieden haben. Bevor du mir sagst, was du als Nächstes planst, höre bitte einmal auf mich: Geh nicht allein zu diesem alten Mann.
 > 그럼 우리가 감으로 결정하지 않아서 다행이야. 다음 계획을 말하기 전에 내 말을 한 번 들어 줘. 그 노인에게는 혼자 가지 마.
 
@@ -409,6 +439,12 @@
 
 **JUDITH:** Weil er eitel ist, und weil er glaubt, er sei den Behörden überlegen. Außerdem hat er nichts zu fürchten, solange er sich auf sein Schweigerecht beruft. Wenn er den Termin ablehnt, dann tut er es gegen den Rat seiner eigenen Eitelkeit.
 > 허영심이 강하고 자기가 관청보다 우월하다고 믿으니까. 게다가 묵비권을 행사하는 한 두려울 것도 없고. 약속을 거절한다면 자기 허영심의 조언을 거스르는 거야.
+
+**HANNA:** Und wenn sein Anwalt trotzdem Einspruch erhebt? Er kann doch verlangen, dass alles schriftlich abläuft.
+> 그래도 그의 변호사가 이의를 제기하면? 모든 걸 서면으로 진행하라고 요구할 수 있잖아.
+
+**JUDITH:** Das kann er, aber eine freiwillige Auskunft bleibt seine eigene Entscheidung. Der Anwalt kann ihm raten, doch verbieten kann er sie ihm nicht.
+> 그럴 수 있지만 자발적 진술은 어디까지나 그 자신의 결정이야. 변호사가 조언할 수는 있어도 금지할 수는 없어.
 
 **HANNA:** Und meine Rolle? Ich bin befangen, das hast du gestern selbst gesagt.
 > 내 역할은? 나는 편파 우려가 있다고 네가 어제 직접 말했잖아.

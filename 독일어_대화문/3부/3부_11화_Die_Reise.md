@@ -27,6 +27,12 @@
 > 좋아. 현지 접촉자는? 베네딕트 아우만은 암호화된 통화 한 번으로만 알잖아. 아무도 눈치채지 못하게 서로를 알아볼 수 있어야 해.
 **HANNA:** Wir haben ein dreistufiges Verfahren vereinbart. Erstens ein Sichtzeichen: Ich trage einen dunkelgrünen Schal, und er hält die Zeitung von gestern in der linken Hand, mit dem Kreuzworträtsel nach oben.
 > 3단계 절차를 합의했어요. 첫째 시각 신호입니다. 저는 짙은 녹색 스카프를 하고, 그는 왼손에 어제 신문을 십자말풀이가 위로 오게 들고 있어요.
+
+**KONRAD:** Und wer von euch erkennt wen zuerst? Das Sichtzeichen funktioniert nur, wenn einer den anderen sicher ausmachen kann, ohne selbst aufzufallen.
+> 그럼 둘 중 누가 먼저 상대를 알아보지? 시각 신호는 한쪽이 눈에 띄지 않고 상대를 확실히 알아볼 수 있어야 작동하잖아.
+
+**HANNA:** Ich bemühe mich, ihn zuerst zu sehen und mich ihm erst zu nähern, wenn alles ruhig wirkt. Wenn mir etwas auffällt, gehe ich einfach weiter, und dann gilt der Ersatzort.
+> 저는 그를 먼저 보려고 하고, 모든 게 조용해 보일 때만 다가갈 거예요. 뭔가 눈에 띄면 그냥 지나쳐 가고, 그때는 예비 장소가 적용돼요.
 **KONRAD:** Das ist unauffällig, aber nicht zu selten. Was ist die zweite Stufe?
 > 눈에 띄지 않지만 너무 드문 것도 아니군. 두 번째 단계는?
 **HANNA:** Die Parole. Ich frage ihn: «Entschuldigung, ist das hier der Weg zur Eremitage?» Er antwortet: «Nein, aber zum besten Tee der Stadt.» Ein Fremder würde diesen Satz nie zufällig sagen.
@@ -47,6 +53,12 @@
 > 그렇게 하는 게 좋아. 비상시에는? 설명하지 않고도 모든 걸 끝낼 수 있는 단어가 있었으면 해.
 **HANNA:** Das Wort ist «Schneeglöckchen». Wenn ich es bei einem Anruf sage, egal in welchem Zusammenhang, holt das Konsulat mich innerhalb von zwölf Stunden raus, und du leitest die Rückführung ein.
 > 단어는 「스노드롭」이에요. 통화 중 맥락과 상관없이 제가 이 말을 하면 영사관이 12시간 안에 저를 빼내고 당신이 귀환 절차를 시작해요.
+
+**KONRAD:** Und du bist sicher, dass du es im Ernstfall über die Lippen bringst? Erfahrungsgemäß zögert man, weil man niemanden unnötig beunruhigen will.
+> 그리고 정말 위급할 때 그 말을 입 밖에 낼 수 있겠어? 경험상 사람들은 괜히 누군가를 불안하게 하고 싶지 않아서 망설이거든.
+
+**HANNA:** Ich habe es mir fest vorgenommen: lieber einmal zu früh als einmal zu spät. Ein unnötiger Alarm kostet uns einen Tag, ein verspäteter vielleicht sehr viel mehr.
+> 굳게 마음먹었어요. 한 번 너무 일찍이 낫지 한 번 너무 늦는 것보다는요. 쓸데없는 경보는 하루를 잃게 하지만, 늦은 경보는 훨씬 더 큰 대가를 치르게 할 수 있어요.
 **KONRAD:** Schneeglöckchen. Das vergesse ich nicht. Du weißt, dass ich dich eigentlich nicht gern allein dorthin schicke.
 > 스노드롭. 잊지 않지. 사실 널 혼자 보내고 싶지 않다는 건 알겠지.
 **HANNA:** Ich weiß, aber wir haben keine andere Möglichkeit, an Dmitri heranzukommen, ohne ihn zu warnen. Und ich bin nicht allein: Du, Yusuf und das Konsulat wissen, wo ich bin.
@@ -143,6 +155,12 @@
 > 얼마나 체류하시고 어느 호텔에 묵으시죠? 비자가 5일로 발급되어 있네요.
 **HANNA:** Vier Nächte, im Hotel an der Newa, das steht in der Bestätigung. Mein Rückflug geht am fünften Tag, damit habe ich noch einen Tag Reserve.
 > 4박이고 네바 강변 호텔입니다, 확인서에 적혀 있어요. 귀국 비행은 5일째라 하루 여유가 있어요.
+
+**BEAMTER:** Und Sie reisen allein? Es gibt Delegationen, die gemeinsam anreisen, und die werden meistens anders abgefertigt.
+> 혼자 오신 건가요? 단체로 함께 입국하는 대표단도 있는데, 그런 분들은 보통 다르게 처리됩니다.
+
+**HANNA:** Ja, ich reise allein. Ich gehöre zu keiner Delegation, ich bin nur als Teilnehmerin eingeladen und bleibe für mich.
+> 네, 혼자예요. 저는 어떤 대표단에도 속하지 않고 참가자로만 초대받았고, 따로 움직여요.
 **BEAMTER:** Haben Sie Bargeld oder Geräte dabei, die Sie anmelden müssen? Ein Laptop, mehr als zehntausend Dollar, medizinische Geräte?
 > 신고해야 할 현금이나 기기가 있습니까? 노트북, 1만 달러 이상, 의료 기기 같은 것이요?
 **HANNA:** Nur den Laptop für die Arbeit und mein Telefon, kein Bargeld über der Grenze. Medikamente sind im Koffer, mit dem Beipackzettel, falls Sie nachsehen möchten.
@@ -169,6 +187,12 @@
 > 3천은 너무 비싸요, 보통 가격의 거의 두 배예요. 미리 알아봤는데 보통 1천6백 정도예요.
 **FAHRER:** Sechzehnhundert ist am Tag, jetzt ist Abend, und es ist Stau. Zweitausendfünfhundert, das ist mein letztes Wort.
 > 1천6백은 낮 요금이에요, 지금은 저녁이고 차가 막혀요. 2천5백, 이게 마지막 말입니다.
+
+**HANNA:** Ich verstehe, dass abends mehr Verkehr ist, aber der Stau gehört zum Alltag eines Taxifahrers. Ich zahle gern einen fairen Preis, aber keinen Touristenpreis.
+> 저녁에 차가 더 많은 건 이해하지만, 정체는 택시 기사의 일상이잖아요. 공정한 가격은 기꺼이 내겠지만 관광객 가격은 안 내요.
+
+**FAHRER:** Sie kennen sich aus, das merke ich. Die meisten Gäste fragen gar nicht, die zahlen einfach, weil sie müde sind.
+> 잘 아시는군요, 알겠어요. 대부분의 손님은 아예 묻지도 않고 피곤하니까 그냥 내요.
 **HANNA:** Zweitausend, und ich gebe Ihnen zusätzlich ein Trinkgeld, wenn Sie mich direkt vor die Tür fahren und mir mit dem Koffer helfen.
 > 2천, 그리고 호텔 문 앞까지 데려다주고 가방도 도와주시면 팁을 따로 드릴게요.
 **FAHRER:** Zweitausendzweihundert, und ich trage den Koffer bis zur Rezeption. Das ist ein guter Preis für eine so gute Kundin.
@@ -263,6 +287,12 @@
 > 강한 단서네요. 내일 프로그램 책자를 꼼꼼히 읽을게요, 연결 관계를 보여 주는 참가자 명단이 있을지도 몰라요.
 **AUMANN:** Die Teilnehmerliste gibt es, aber nur gedruckt, und nur zur Abholung am Registrierungsschalter. Ich besorge Ihnen morgen früh eine Kopie, falls Sie mir erlauben, einen unauffälligen Weg zu wählen.
 > 참가자 명단은 있지만 인쇄본이고 등록 창구에서 받아 가야만 해요. 허락해 주시면 내일 아침 눈에 띄지 않는 방법으로 사본을 구해 드릴게요.
+
+**HANNA:** Ein unauffälliger Weg ist mir recht. Hauptsache, ich muss nicht selbst am Schalter stehen und meinen Namen buchstabieren.
+> 눈에 띄지 않는 방법이면 저도 좋아요. 제가 직접 창구에 서서 이름을 철자로 불러 주지만 않으면 돼요.
+
+**AUMANN:** Keine Sorge, ich wähle einen Weg, bei dem Ihr Name nirgends im Zusammenhang mit der Liste auftaucht.
+> 걱정 마세요. 명단과 관련해서 당신 이름이 어디에도 나오지 않는 방법을 고르겠습니다.
 **HANNA:** Gern. Und noch einmal zu den Ersatzorten: Ich möchte sie morgen bei Tageslicht abgehen, damit ich nicht im Dunkeln suchen muss, wenn es ernst wird.
 > 좋아요. 그리고 예비 장소에 대해 다시 한 번, 내일 낮에 걸어 보고 싶어요, 심각해졌을 때 어둠 속에서 찾지 않도록.
 **AUMANN:** Vernünftig. Die Buchhandlung hat zwei Ausgänge, einen zur Straße und einen zum Hinterhof. Wenn Sie den Hintereingang nehmen, sind Sie nach vierzig Sekunden in der Nebenstraße.
