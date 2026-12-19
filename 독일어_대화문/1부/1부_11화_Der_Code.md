@@ -29,13 +29,13 @@
 **HANNA:** Und das ist schlecht?
 > 그게 나쁜 거야?
 
-**YUSUF:** Na ja, es ist viel weniger aufregend.
+**YUSUF:** Na ja, viel weniger aufregend.
 > 뭐, 훨씬 덜 신나잖아.
 
 **HANNA:** Ich nehme dich auch als Menschen, der recht hat. Und die gute Nachricht?
 > 나는 맞는 말을 하는 사람으로도 널 받아줄게. 그래서 좋은 소식은?
 
-**YUSUF:** Mein Rechner hat über Nacht dieselbe Nummer herausgerechnet wie gestern.
+**YUSUF:** Mein Rechner hat über Nacht ja dieselbe Nummer herausgerechnet wie gestern.
 > 내 컴퓨터가 밤새 어제와 같은 번호를 계산해 냈어.
 
 **HANNA:** Wieder vierundvierzig einundsiebzig, Schrägstrich achtundsechzig?
@@ -50,7 +50,7 @@
 **YUSUF:** Klar, seit sieben Uhr liegen sie in unserem gesicherten Ordner.
 > 물론이지, 일곱 시부터 우리 보안 폴더에 들어 있어.
 
-**HANNA:** Und was hat sie gescannt?
+**HANNA:** Und was hat sie denn gescannt?
 > 뭘 스캔했는데?
 
 **YUSUF:** Die Seiten aus dem Findbuch von neunzehnhundertneunzig, alle Nummernkreise von den Sechzigern bis zu den Achtzigern.
@@ -61,6 +61,9 @@
 
 **YUSUF:** Okay, die erste Seite liegt schon auf der großen Tafel.
 > 알았어, 첫 장은 벌써 큰 화이트보드에 올려놨어.
+
+**HANNA:** Und wie ist sie denn aufgebaut?
+> 그럼 어떻게 짜여 있어?
 
 **YUSUF:** In jeder Zeile gibt es drei Spalten, und das Schema bleibt auf allen drei Seiten gleich.
 > 모든 줄에 열이 세 개고, 세 장 전부 형식이 같아.
@@ -74,13 +77,16 @@
 **HANNA:** Ich lese vor, du schreibst mit. Spalte eins hat vier Ziffern, einen Schrägstrich und zwei Ziffern.
 > 내가 읽을 테니 네가 받아 적어. 첫 번째 열은 네 자리, 사선, 두 자리야.
 
-**HANNA:** Das ist die Form der Registrierungsnummern im Archiv.
-> 보관소 등록 번호의 형식이지.
+**YUSUF:** Das kenne ich doch!
+> 이거 낯익은데!
+
+**HANNA:** Das ist die Form der Registrierungsnummern.
+> 등록 번호의 형식이지.
 
 **YUSUF:** Genau. Die letzten beiden Ziffern sind das Jahr, in dem die Akte angelegt wurde.
 > 맞아. 마지막 두 자리는 문서가 만들어진 연도야.
 
-**HANNA:** Von wann bis wann?
+**HANNA:** Von wann bis wann denn?
 > 몇 년부터 몇 년까지야?
 
 **YUSUF:** Von zweiundsechzig bis neunundachtzig, nichts davor und nichts danach.
@@ -92,7 +98,7 @@
 **YUSUF:** Eine reine Ziffernfolge ohne Trennzeichen, meistens zwölf Stellen lang.
 > 구분 기호 없는 순수 숫자열이고, 대개 열두 자리야.
 
-**HANNA:** Meistens? Nicht immer?
+**HANNA:** Meistens? Also nicht immer?
 > 대개? 항상은 아니고?
 
 **YUSUF:** Manchmal zehn, selten vierzehn. Die Längen sind immer gerade, und das ist wichtig.
@@ -124,11 +130,17 @@
 **YUSUF:** Das müssen Zahlungsperioden sein. Ich würde C für Cash, M für Monat und Q für Quartal lesen.
 > 지급 주기일 거야. 나라면 C는 현금, M은 월, Q는 분기로 읽겠어.
 
+**HANNA:** Klingt plausibel, ja.
+> 그럴듯하네, 맞아.
+
 **YUSUF:** Aber das ist nur eine Arbeitshypothese.
 > 하지만 작업 가설일 뿐이야.
 
 **HANNA:** Arbeitshypothesen sind in Ordnung, solange wir sie als solche kennzeichnen.
 > 작업 가설은 괜찮아, 가설이라고 표시만 하면.
+
+**YUSUF:** Klar, kein Problem.
+> 물론이지, 문제없어.
 
 **HANNA:** Schreib in die Tabelle bitte eine eigene Spalte für Annahmen.
 > 표에 가정을 적는 별도 열을 만들어 줘.
@@ -136,11 +148,17 @@
 **YUSUF:** Schon passiert. Ich nenne sie «Vermutung» und färbe sie gelb, damit sie zu deinen Zetteln passt.
 > 이미 했어. 이름은 «추측»이고, 네 메모지와 어울리게 노란색으로 칠했어.
 
+**HANNA:** Na, sehr gut.
+> 그래, 아주 좋아.
+
 **YUSUF:** Die Beträge liegen übrigens zwischen vierhundert und zwanzigtausend.
 > 참고로 금액은 사백에서 이만 사이야.
 
 **HANNA:** Das ist viel Geld für Menschen, die in einem Archiv ihre Spuren hinterlassen.
 > 보관소에 흔적을 남기는 사람들에게는 큰돈이야.
+
+**YUSUF:** Stimmt, das fällt auf.
+> 맞아, 눈에 띄지.
 
 **HANNA:** Registrierungsnummer, Namenscode, Zahlung. Das ist doch die Struktur einer Lohnliste.
 > 등록 번호, 이름 코드, 지급액. 이건 급여 명부의 구조잖아.
@@ -151,8 +169,8 @@
 **HANNA:** Stimmt, sonst zieht Judith mir die Ohren lang. Probieren wir die einfachste Zuordnung: A ist eins, B ist zwei, Z ist sechsundzwanzig.
 > 맞아, 안 그러면 유디트가 내 귀를 잡아당길 거야. 가장 단순한 대응을 해 보자. A는 1, B는 2, Z는 26.
 
-**YUSUF:** Ich lasse das Skript laufen, das dauert nur eine Sekunde.
-> 스크립트를 돌릴게, 일 초면 돼.
+**YUSUF:** Das dauert nur eine Sekunde.
+> 일 초면 돼.
 
 **HANNA:** Und?
 > 그래서?
@@ -163,7 +181,7 @@
 **HANNA:** Dann ist es keine einfache Zuordnung. Sonst würden wir wenigstens ein paar deutsche Wörter sehen.
 > 그럼 단순 대응이 아니네. 그랬다면 적어도 독일어 단어가 몇 개는 보였을 거야.
 
-**YUSUF:** Ich teste jetzt eine Verschiebung um eins bis fünfundzwanzig, den klassischen Cäsar.
+**YUSUF:** Ich teste jetzt mal eine Verschiebung um eins bis fünfundzwanzig, den klassischen Cäsar.
 > 이제 1부터 25까지 이동하는 고전적인 카이사르 암호를 시험해 볼게.
 
 **HANNA:** Ich glaube nicht, dass es funktioniert. Probier es trotzdem, damit wir es protokollieren können.
@@ -174,6 +192,9 @@
 
 **HANNA:** Dann muss der Schlüssel länger sein als eine einzelne Zahl.
 > 그럼 열쇠는 숫자 하나보다 길어야 해.
+
+**YUSUF:** Ja, das denke ich auch.
+> 응, 나도 그렇게 생각해.
 
 **HANNA:** Hast du schon gezählt, wie viele verschiedene Zahlenpaare vorkommen?
 > 서로 다른 숫자 쌍이 몇 개 나오는지 이미 세어 봤어?
@@ -187,6 +208,9 @@
 **YUSUF:** Fünfundzwanzig Versuche, fünfundzwanzig Mal Quatsch. Ich schreibe «Cäsar negativ» ins Protokoll, mit Datum und Uhrzeit.
 > 스물다섯 번 시도했고 스물다섯 번 헛소리가 나왔어. 기록에 «카이사르 음성»이라고 날짜와 시각을 붙여 적을게.
 
+**HANNA:** Gut, dann weiter.
+> 좋아, 계속하자.
+
 **YUSUF:** Als Nächstes nehme ich mir die Häufigkeit der Zeichen vor.
 > 다음에는 문자의 빈도를 해 볼게.
 
@@ -197,6 +221,9 @@
 
 **VERKÄUFER:** Das Käsebrötchen kostet zwei Euro zwanzig, der Mohnkuchen drei Euro. Macht fünf Euro zwanzig.
 > 치즈 롤은 2유로 20센트, 양귀비씨 케이크는 3유로입니다. 합계 5유로 20센트예요.
+
+**HANNA:** Ja, das passt.
+> 네, 그렇게 하면 돼요.
 
 **VERKÄUFER:** Möchten Sie es hier essen oder mitnehmen?
 > 여기서 드실래요, 가져가실래요?
@@ -269,6 +296,9 @@
 **HANNA:** Dann hilft uns die Buchstabenstatistik allein nicht weiter. Wir brauchen ein Schlüsselwort.
 > 그럼 글자 통계만으로는 더 나아갈 수 없네. 키워드가 필요해.
 
+**YUSUF:** Genau, ohne Schlüsselwort geht nichts.
+> 맞아, 키워드 없이는 안 돼.
+
 **HANNA:** Wie viele Buchstaben könnte es haben?
 > 몇 글자쯤 될까?
 
@@ -293,16 +323,19 @@
 **YUSUF:** D, I, E, U, H, R, G, E, H, T, R, I, C, H, T, I, G. Das sind siebzehn!
 > D, I, E, U, H, R, G, E, H, T, R, I, C, H, T, I, G. 열일곱 글자야!
 
-**YUSUF:** Hanna, das hat Falk in Dresden gesagt, oder?
-> 한나, 이건 드레스덴에서 팔크가 한 말이잖아?
+**HANNA:** Moment mal, das klingt vertraut.
+> 잠깐, 낯익은 소리야.
+
+**YUSUF:** Das war doch Falk in Dresden.
+> 이건 드레스덴에서 팔크가 한 말이잖아.
 
 **HANNA:** Ja, er hat sie mir als Losung genannt, und ich habe sie auf einem Zettel notiert.
 > 맞아, 그가 암구호로 말했고 나는 메모지에 적어 놨어.
 
-**YUSUF:** Wie hat er sie gesagt?
+**YUSUF:** Wie hat er sie denn gesagt?
 > 그 사람이 어떻게 말하던데?
 
-**HANNA:** Wie jemand, der sie seit Jahrzehnten benutzt.
+**HANNA:** Wie jemand, der sie jahrzehntelang benutzt.
 > 수십 년 동안 써 온 사람처럼.
 
 **YUSUF:** Dann nehme ich sie als Schlüsselwort: D ist vier, I ist neun, E ist fünf. Statt zu addieren, subtrahiere ich modulo sechsundzwanzig.
@@ -310,6 +343,9 @@
 
 **HANNA:** Dann ist die Entschlüsselung also eine Subtraktion, Paar für Paar.
 > 그럼 복호화는 쌍마다 뺄셈이네.
+
+**YUSUF:** Genau, ganz einfach.
+> 맞아, 아주 간단해.
 
 **HANNA:** Das kann ich mit dem Zettel nachrechnen, falls dein Programm spinnt.
 > 네 프로그램이 이상하면 메모지로 직접 계산해 볼 수 있어.
@@ -327,6 +363,9 @@
 
 **YUSUF:** Sie lautet sechzehn, vierzehn, dreiundzwanzig, vierundzwanzig, sechzehn, dreiundzwanzig.
 > 16, 14, 23, 24, 16, 23이야.
+
+**HANNA:** Und wie rechnest du denn?
+> 그런데 어떻게 계산해?
 
 **YUSUF:** Sechzehn minus vier ist zwölf, also L. Vierzehn minus neun ist fünf, das ist E.
 > 16에서 4를 빼면 12, 그러니까 L. 14에서 9를 빼면 5, 그게 E야.
@@ -420,11 +459,17 @@
 **HANNA:** Nein, nein, alles in Ordnung. Ich wollte nur sagen, dass ich morgen Abend komme.
 > 아니에요, 다 괜찮아요. 내일 저녁에 간다고 말하려던 거예요.
 
+**RENATE:** Ach, wie schön!
+> 아, 좋구나!
+
 **HANNA:** Passt es dir um sechs?
 > 여섯 시 괜찮아요?
 
 **RENATE:** Sechs Uhr passt hervorragend. Ich mache uns die Kartoffelsuppe wie früher, falls du Lust hast.
 > 여섯 시 아주 좋아. 네가 원하면 옛날처럼 감자 수프를 만들게.
+
+**HANNA:** Ach, Kartoffelsuppe? Gern!
+> 아, 감자 수프요? 좋아요!
 
 **RENATE:** Du musst nichts mitbringen.
 > 아무것도 안 가져와도 돼.
@@ -438,8 +483,8 @@
 **HANNA:** Ich nehme Lauch, Kartoffeln, Sahne und Petersilie mit. Salz, Pfeffer und Lorbeer hast du bestimmt zu Hause.
 > 리크, 감자, 생크림, 파슬리를 가져갈게요. 소금, 후추, 월계수 잎은 집에 있으실 거고요.
 
-**RENATE:** Alles da. Und einen frischen Tee habe ich auch.
-> 전부 있어. 새 차도 있고.
+**RENATE:** Ja, alles da. Frischer Tee auch.
+> 응, 전부 있어. 새 차도 있고.
 
 **HANNA:** Wie immer, Mama. Ich freue mich wirklich darauf. Diese Woche habe ich zu viel am Schreibtisch gesessen.
 > 늘 그렇죠, 엄마. 정말 기대돼요. 이번 주에 책상에만 너무 오래 앉아 있었어요.
@@ -467,8 +512,8 @@
 **KASSIERERIN:** Warten Sie, ich lasse Sie gleich durch. Hinter Ihnen steht ohnehin niemand.
 > 기다리세요, 바로 통과시켜 드릴게요. 어차피 뒤에 아무도 안 섰네요.
 
-**HANNA:** Das ist sehr nett. Ich hole ihn schnell.
-> 정말 친절하세요. 얼른 가져올게요.
+**HANNA:** Sehr nett, ich hole ihn schnell.
+> 정말 친절하세요, 얼른 가져올게요.
 
 **KASSIERERIN:** Gern, ich warte.
 > 네, 기다릴게요.
@@ -581,6 +626,9 @@
 
 **RENATE:** Die Suppe ist dir gelungen, ich muss es zugeben. Etwas mehr Salz, und sie wäre perfekt.
 > 수프 잘 만들었구나, 인정할 수밖에 없네. 소금만 조금 더 넣으면 완벽하겠어.
+
+**HANNA:** Ach, danke, Mama!
+> 아, 고마워요, 엄마!
 
 **RENATE:** Du bekommst noch einen Teller, keine Widerrede.
 > 한 접시 더 줄 테니 사양하지 마.
@@ -716,11 +764,11 @@
 **HANNA:** Und was ergibt der Namenscode in dieser Zeile? Auch ein Vogel? Oder ein Baum?
 > 그 줄의 이름 코드는 뭐로 나와? 이것도 새야, 아니면 나무야?
 
-**YUSUF:** Das ist das Seltsamste: nichts.
+**YUSUF:** Das ist ja das Seltsamste: nichts.
 > 가장 이상한 점이 그거야. 아무것도 안 나와.
 
-**HANNA:** Wie, nichts?
-> 무슨 소리야, 아무것도?
+**HANNA:** Wie, nichts? Echt?
+> 무슨 소리야, 아무것도? 진짜로?
 
 **YUSUF:** Die Zeile lässt sich mit Falks Losung nicht entschlüsseln. Ich bekomme nur Buchstabenbrei.
 > 그 줄은 팔크의 암구호로는 안 풀려. 글자 죽만 나와.

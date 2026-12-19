@@ -27,22 +27,22 @@
 **HANNA:** Oh, danke, den brauche ich dringend.
 > 오, 고마워, 정말 필요했어.
 
-**YUSUF:** Und eine Mappe dazu. Die macht dich ja zu einer anderen Person.
+**YUSUF:** Und eine Mappe dazu. Die macht dich zu einer anderen Person.
 > 서류철도 있어. 이걸로 넌 다른 사람이 돼.
 
 **HANNA:** Ach ja? Wer bin ich denn?
 > 아, 그래? 그럼 난 누구야?
 
-**YUSUF:** Hanna Winter, dreißig Jahre alt. Den Vornamen habe ich dir eben gelassen.
+**YUSUF:** Hanna Winter, dreißig Jahre alt. Den Vornamen habe ich dir gelassen.
 > 한나 빈터, 서른 살. 이름은 그대로 뒀어.
 
-**HANNA:** Das war klug. Auf meinen Vornamen reagiere ich ja ohne nachzudenken.
+**HANNA:** Das war klug. Auf meinen Vornamen reagiere ich ohne nachzudenken.
 > 현명했어. 내 이름엔 생각 없이 반응하니까.
 
 **YUSUF:** Eben. Du schreibst an der Uni Leipzig eine Dissertation über die Brennstoffversorgung in Ost-Berliner Wohnbezirken in den sechziger Jahren.
 > 그러니까. 넌 라이프치히 대학에서 육십 년대 동베를린 주거 구역의 연료 공급에 관한 학위 논문을 쓰고 있어.
 
-**HANNA:** Wahnsinnig spannend, ja. Da fragt bestimmt niemand lange nach.
+**HANNA:** Wahnsinnig spannend,. Da fragt bestimmt niemand lange nach.
 > 엄청 흥미진진하네. 아무도 오래 캐묻지 않겠어.
 
 **KONRAD:** Genau das ist die Idee. Guten Morgen, ihr zwei.
@@ -63,13 +63,13 @@
 **HANNA:** Ach so, das leuchtet ein. Und die zweite Regel?
 > 아, 납득이 가네요. 두 번째 규칙은요?
 
-**KONRAD:** Jede Behauptung muss überprüfbar sein, aber eben nicht zu schnell.
+**KONRAD:** Jede Behauptung muss überprüfbar sein, aber nicht zu schnell.
 > 모든 주장은 확인 가능해야 해, 하지만 너무 빨리 되면 안 돼.
 
 **HANNA:** Nicht zu schnell? Wieso denn?
 > 너무 빨리요? 왜요?
 
-**KONRAD:** Ruft jemand in Leipzig an, soll ja eine Sekretärin bestätigen, dass du bei Professor Kunze promovierst.
+**KONRAD:** Ruft jemand in Leipzig an, soll eine Sekretärin bestätigen, dass du bei Professor Kunze promovierst.
 > 누가 라이프치히에 전화하면, 비서가 네가 쿤체 교수 밑에서 박사 과정 중이라고 확인해 줘야 해.
 
 **YUSUF:** Professor Heribert Kunze, emeritiert, wohnt in Leipzig-Gohlis.
@@ -87,7 +87,7 @@
 **YUSUF:** Ein Anrufbeantworter. Die Sekretärin darauf spricht ein Kollege aus der Technik.
 > 자동응답기야. 거기 비서 목소리는 기술팀 동료가 내.
 
-**HANNA:** Und wenn jemand mal zu viele Fragen zu meinem Thema stellt?
+**HANNA:** Und wenn jemand zu viele Fragen zu meinem Thema stellt?
 > 그리고 누가 내 주제에 대해 질문을 너무 많이 하면?
 
 **KONRAD:** Dritte Regel: Erfinde nichts auf Verdacht.
@@ -120,7 +120,7 @@
 **HANNA:** Verstehe. Dann wohne ich also in Leipzig-Plagwitz und fahre mit der S-Bahn her. Zum Frühstück gibt es Haferbrei, den ich hasse, aber aus Prinzip esse.
 > 알겠어. 그럼 난 라이프치히 플라크비츠에 살고 S-반으로 오는 거네. 아침엔 오트밀인데, 싫어하지만 원칙상 먹어.
 
-**KONRAD:** Das gefällt mir. Ein kleines, wahres Detail ist halt glaubwürdiger als zehn glatte Antworten.
+**KONRAD:** Das gefällt mir. Ein kleines, wahres Detail ist glaubwürdiger als zehn glatte Antworten.
 > 마음에 들어. 작고 진짜인 세부가 매끈한 열 개의 대답보다 믿음직해.
 
 **HANNA:** Und im Archiv? Wer kennt mich?
@@ -129,7 +129,7 @@
 **KONRAD:** Fast niemand. Frau Lorenz, und Herr Wendt hat dich kurz als Frau Becker gesehen.
 > 거의 없어. 로렌츠 씨, 그리고 벤트 씨가 널 잠깐 베커 씨로 봤지.
 
-**HANNA:** Ines behandelt mich doch wie eine Fremde, das hat sie zugesagt.
+**HANNA:** Ines behandelt mich wie eine Fremde, das hat sie zugesagt.
 > 이네스는 저를 모르는 사람처럼 대해 주기로 약속했어요.
 
 **KONRAD:** Gut. Dann sei vorsichtig.
@@ -140,7 +140,7 @@
 
 ## Szene 2 — Anmeldung im Lesesaal · 열람실 접수, 같은 날 오후
 
-**HANNA:** Guten Tag. Ich möchte mal einen Antrag auf Einsicht stellen.
+**HANNA:** Guten Tag. Ich möchte einen Antrag auf Einsicht stellen.
 > 안녕하세요. 열람 신청을 하고 싶어요.
 
 **TOBIAS:** Guten Tag, Frau Becker — ach nein, Entschuldigung! Letzte Woche war eine Besucherin hier, die Ihnen ähnlich sieht.
@@ -161,7 +161,7 @@
 **HANNA:** Feste Signaturen habe ich noch nicht. Könnten Sie mir also erst die Findbücher zu den Bezirksverwaltungen zeigen?
 > 확정된 청구 기호는 아직 없어요. 먼저 지구 행정 관련 색인집을 보여 주실 수 있을까요?
 
-**TOBIAS:** Gern. Die stehen ja im Lesesaal im ersten Regal links.
+**TOBIAS:** Gern. Die stehen im Lesesaal im ersten Regal links.
 > 그럼요. 열람실 왼쪽 첫 번째 서가에 있어요.
 
 **HANNA:** Brauche ich denn sonst noch etwas?
@@ -194,16 +194,16 @@
 **TOBIAS:** Nein, nein, nicht soweit ich weiß.
 > 아니요, 없어요, 제가 아는 한은요.
 
-**HANNA:** Ich frage ja nur wegen eines Kommilitonen. Er will ohne Uni arbeiten und ist unsicher.
+**HANNA:** Ich frage nur wegen eines Kommilitonen. Er will ohne Uni arbeiten und ist unsicher.
 > 제 동기 때문에 묻는 거예요. 대학 소속 없이 연구하려는데 불안해해서요.
 
 **TOBIAS:** Ach so. Manchmal entscheidet die Leitung im Einzelfall. Das erfahre ich meistens erst hinterher.
 > 아, 그렇군요. 가끔 기관장이 개별 사안별로 결정해요. 저는 보통 나중에야 알아요.
 
-**HANNA:** Das ist doch sicher unbequem, wenn man am Schalter beraten muss.
+**HANNA:** Das ist sicher unbequem, wenn man am Schalter beraten muss.
 > 창구에서 안내해야 하는데 그러면 불편하시겠어요.
 
-**TOBIAS:** Manchmal schon, aber ich will mich nicht beklagen. So, Ihr Antrag ist angenommen.
+**TOBIAS:** Manchmal, aber ich will mich nicht beklagen. So, Ihr Antrag ist angenommen.
 > 가끔은요, 그래도 불평하고 싶진 않아요. 자, 신청이 접수됐어요.
 
 **HANNA:** Und wann bekomme ich die Bestätigung?
@@ -253,7 +253,7 @@
 **INES:** Ja, so ist die Vorschrift.
 > 네, 규정이 그래요.
 
-**HANNA:** Sagen Sie mal, forschen hier viele Leute in diesen Beständen?
+**HANNA:** Sagen Sie, forschen hier viele Leute in diesen Beständen?
 > 그런데 이 소장 구역을 연구하는 사람이 많은가요?
 
 **INES:** Nicht viele. Ein paar Doktoranden aus Berlin und Potsdam, ein Journalist, gelegentlich ein Rentner.
@@ -268,13 +268,13 @@
 **HANNA:** Schade, ich würde mich gern austauschen.
 > 아쉽네요. 의견을 나누고 싶었는데.
 
-**INES:** Hängen Sie doch einen Aushang an die Tafel. Dann melden sich Interessierte von selbst.
+**INES:** Hängen Sie einen Aushang an die Tafel. Dann melden sich Interessierte von selbst.
 > 게시판에 쪽지를 붙여 보세요. 그러면 관심 있는 분이 알아서 연락할 거예요.
 
-**HANNA:** Guter Hinweis, danke. Dann setze ich mich jetzt mal ans Fenster.
+**HANNA:** Guter Hinweis, danke. Dann setze ich mich jetzt ans Fenster.
 > 좋은 안내네요, 감사합니다. 그럼 창가에 앉을게요.
 
-**TOBIAS:** Frau Winter, hier ist ja Ihre vorläufige Benutzerkarte. Die Bestellzettel liegen links neben dem Computer.
+**TOBIAS:** Frau Winter, hier ist Ihre vorläufige Benutzerkarte. Die Bestellzettel liegen links neben dem Computer.
 > 빈터 씨, 임시 이용증이에요. 주문서는 컴퓨터 왼쪽에 있어요.
 
 **HANNA:** Danke schön. Ach, Herr Wendt, eine Frage noch: Muss ich die Signatur genau abschreiben?
@@ -315,7 +315,7 @@
 **INES:** So, jetzt ist niemand mehr im Haus, nur der Hausmeister, und der ist schwerhörig. Wie war Ihr erster Tag als Frau Winter?
 > 자, 이제 건물엔 아무도 없어요, 귀가 안 좋은 관리인뿐이에요. 빈터 씨로서의 첫날은 어땠어요?
 
-**HANNA:** Aufschlussreich, ja, vor allem durch das, was nicht gesagt wurde.
+**HANNA:** Aufschlussreich,, vor allem durch das, was nicht gesagt wurde.
 > 시사하는 바가 컸어요, 특히 말해지지 않은 것에서요.
 
 **INES:** Was denn zum Beispiel?
@@ -345,10 +345,10 @@
 **INES:** Ja, einverstanden. So machen wir das.
 > 네, 동의해요. 그렇게 하죠.
 
-**HANNA:** Wir stützen uns eben auf das, was belegt ist. Und das ist bisher nur der Name Reimer.
+**HANNA:** Wir stützen uns auf das, was belegt ist. Und das ist bisher nur der Name Reimer.
 > 입증된 것에만 의지하죠. 그리고 지금까지는 라이머라는 이름뿐이고요.
 
-**INES:** Dann habe ich schon etwas für Sie: Reimers Antrag, kopiert, mit allen Anlagen.
+**INES:** Dann habe ich etwas für Sie: Reimers Antrag, kopiert, mit allen Anlagen.
 > 그럼 드릴 게 있어요. 라이머의 신청서, 첨부 서류까지 복사해 뒀어요.
 
 **HANNA:** Perfekt. Wie sieht das Formular aus?
@@ -357,7 +357,7 @@
 **INES:** Handschriftlich ausgefüllt, mit Bleistift, ganz ordentlich.
 > 손으로, 연필로 아주 반듯하게 작성돼 있어요.
 
-**HANNA:** Handschriftlich, Bleistift, keine Kopien, keine Uni. Der will halt kaum Spuren hinterlassen.
+**HANNA:** Handschriftlich, Bleistift, keine Kopien, keine Uni. Der will kaum Spuren hinterlassen.
 > 손글씨, 연필, 복사 없음, 대학 없음. 흔적을 거의 남기고 싶지 않은 사람이네요.
 
 **INES:** Trotzdem hat er ja einen Antrag auf Einsicht gestellt.
