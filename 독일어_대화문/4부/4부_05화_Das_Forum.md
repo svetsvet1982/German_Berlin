@@ -18,438 +18,813 @@
 
 ## Szene 1 — Hotelrezeption · Nachmittag, 브뤼셀 호텔 프런트
 
-**HANNA:** Guten Tag. Ich habe ein Zimmer auf den Namen Becker reserviert, für drei Nächte. Ich komme gerade vom Bahnhof und bin ein bisschen früher als geplant.
-> 안녕하세요. 베커 이름으로 3박 예약했어요. 방금 역에서 오는 길인데 예정보다 조금 일찍 도착했어요.
+**HANNA:** Guten Tag. Ich habe ja ein Zimmer auf den Namen Becker reserviert, für drei Nächte.
+> 안녕하세요. 베커라는 이름으로 방을 예약했어요, 사흘 밤이요.
 
-**REZEPTIONISTIN:** Willkommen in Brüssel, Frau Becker. Einen Moment, ich sehe nach. Ja, hier ist es, ein Einzelzimmer mit Blick auf den Innenhof, vom Dienstag bis Freitag. Darf ich bitte Ihren Ausweis sehen?
-> 브뤼셀에 오신 걸 환영합니다, 베커 씨. 잠시만요, 확인해 볼게요. 네, 여기 있네요. 안뜰 쪽으로 난 1인실, 화요일부터 금요일까지입니다. 신분증을 보여 주시겠어요?
+**REZEPTIONISTIN:** Willkommen in Brüssel, Frau Becker. Einen Moment, ich sehe nach.
+> 브뤼셀에 오신 걸 환영해요, 베커 씨. 잠시만요, 확인해 볼게요.
 
-**HANNA:** Natürlich, bitte. Könnte ich stattdessen ein Zimmer auf einer höheren Etage bekommen? Ich schlafe schlecht, wenn die Straße laut ist.
-> 물론이죠, 여기요. 대신 더 높은 층의 방을 받을 수 있을까요? 길이 시끄러우면 잠을 잘 못 자서요.
+**HANNA:** Ich bin eben ein bisschen früher da, tut mir leid.
+> 예정보다 좀 일찍 왔어요.
 
-**REZEPTIONISTIN:** Das lässt sich einrichten. Ich gebe Ihnen Zimmer 612 im sechsten Stock, nach hinten raus. Frühstück gibt es von halb sieben bis zehn Uhr im Erdgeschoss, und das WLAN-Passwort steht auf der Karte.
-> 가능합니다. 6층 612호를 드릴게요, 뒤쪽 방이에요. 조식은 6시 반부터 10시까지 1층에서 제공되고, 와이파이 비밀번호는 카드에 적혀 있어요.
+**REZEPTIONISTIN:** Kein Problem. Ja, hier ist es: ein Einzelzimmer mit Blick auf den Innenhof, von Dienstag bis Freitag.
+> 괜찮아요. 네, 여기 있네요. 안뜰 쪽 일인실, 화요일부터 금요일까지요.
 
-**HANNA:** Wunderbar. Ist das Forum von hier aus zu Fuß zu erreichen? Ich habe gelesen, dass es im Europaviertel stattfindet.
-> 좋네요. 포럼 장소까지 여기서 걸어갈 수 있나요? 유럽 지구에서 열린다고 읽었어요.
+**REZEPTIONISTIN:** Darf ich mal Ihren Ausweis sehen?
+> 신분증 좀 보여 주시겠어요?
 
-**REZEPTIONISTIN:** Zu Fuß sind es etwa fünfundzwanzig Minuten. Schneller geht es mit der Metro: Sie steigen am Zentralbahnhof ein und fahren in Richtung Schuman, das sind nur vier Stationen.
-> 걸어서 약 25분이에요. 지하철이 더 빨라요. 중앙역에서 타고 쉬만 방향으로 가면 네 정거장밖에 안 돼요.
+**HANNA:** Klar, ich zeige ihn gern vor. Hier, bitte.
+> 그럼요, 기꺼이 보여 드릴게요.
 
-**HANNA:** Danke. Und wenn ich später am Abend zurückkomme, ist die Rezeption dann noch besetzt?
-> 고마워요. 그리고 밤늦게 돌아오면 프런트에 아직 사람이 있나요?
+**HANNA:** Könnte ich ein Zimmer auf einer höheren Etage bekommen? Ich schlafe schlecht, wenn es laut ist.
+> 더 높은 층 방으로 받을 수 있을까요? 시끄러우면 잠을 잘 못 자서요.
 
-**REZEPTIONISTIN:** Rund um die Uhr. Nachts sitzt hier Herr Dubois, er spricht auch Deutsch. Hier sind Ihre Schlüsselkarten, zwei Stück. Gehen Sie bitte nach links zum Aufzug.
-> 24시간 있습니다. 밤에는 뒤부아 씨가 있고 독일어도 해요. 객실 카드는 두 장입니다. 왼쪽으로 가서 엘리베이터를 타세요.
+**REZEPTIONISTIN:** Das lässt sich einrichten. Zimmer 612 im sechsten Stock, nach hinten raus.
+> 가능해요. 6층 612호, 뒤쪽 방이에요.
 
-**HANNA:** Noch eine letzte Frage: Kann ich für ein Telefonat später einen ruhigen Raum nutzen, falls mein Zimmer zu hellhörig ist?
-> 마지막으로 하나만요. 방이 방음이 안 되면 통화를 위해 조용한 공간을 쓸 수 있을까요?
+**HANNA:** Wunderbar. Und wo gibt's denn Frühstück?
+> 잘됐네요. 그럼 아침은 어디서 먹나요?
 
-**REZEPTIONISTIN:** Gern, unser Lesezimmer im ersten Stock ist abends meist leer. Schlüssel gibt es bei uns an der Rezeption.
-> 물론이죠, 2층 독서실은 저녁에 대개 비어 있어요. 열쇠는 프런트에서 받으실 수 있어요.
+**REZEPTIONISTIN:** Im Erdgeschoss, ab halb sieben.
+> 1층에서요, 6시 반부터예요.
 
-**HANNA:** Das ist freundlich, danke. Ich schaue später vorbei, wenn ich es brauche.
-> 친절하시네요, 감사합니다. 필요하면 나중에 들를게요.
+**HANNA:** Gut. Ist das Forum von hier aus zu Fuß zu erreichen?
+> 좋아요. 포럼 장소까지 여기서 걸어갈 수 있나요?
 
-**REZEPTIONISTIN:** Dann wünsche ich Ihnen einen angenehmen Aufenthalt. Falls etwas fehlt, rufen Sie einfach die Null.
-> 그럼 편안한 투숙 되세요. 뭔가 부족하면 0번으로 전화하세요.
+**REZEPTIONISTIN:** Zu Fuß etwa fünfundzwanzig Minuten, ja.
+> 걸어서 이십오 분쯤이에요.
 
-**HANNA:** Mache ich. Noch eine Sache: Würden Sie bitte meine Tasche für eine Stunde hinter dem Tresen aufbewahren, bis ich vom Forum zurück bin?
-> 그럴게요. 하나 더요. 포럼에서 돌아올 때까지 한 시간 동안 제 가방을 카운터 뒤에 맡아 주시겠어요?
+**HANNA:** Und mit der Metro?
+> 지하철로는요?
 
-**REZEPTIONISTIN:** Selbstverständlich, ich gebe Ihnen einen Zettel dafür. Ihr Zimmer ist ohnehin schon bereit, also könnten Sie auch gleich hochgehen.
-> 물론이죠, 번호표를 드릴게요. 어차피 방은 이미 준비돼 있으니 바로 올라가셔도 돼요.
+**REZEPTIONISTIN:** Schneller. Vier Stationen bis Schuman.
+> 더 빨라요. 쉬만까지 네 정거장이에요.
 
-**HANNA:** Dann tue ich das. Vielen Dank für die schnelle Hilfe.
-> 그럼 그렇게 할게요. 빠른 도움 정말 감사합니다.
+**HANNA:** Danke. Darf ich am Freitag um die Rechnung bitten?
+> 고마워요. 금요일에 계산서를 부탁해도 될까요?
+
+**REZEPTIONISTIN:** Genau. Mit Karte zahlen geht auch.
+> 맞아요. 카드 결제도 돼요.
+
+**HANNA:** Prima. Ist nachts denn jemand da?
+> 좋아요. 밤에도 누가 있나요?
+
+**REZEPTIONISTIN:** Rund um die Uhr. Nachts sitzt hier Herr Dubois, er spricht auch Deutsch.
+> 하루 종일요. 밤에는 뒤부아 씨가 있는데 독일어도 해요.
+
+**REZEPTIONISTIN:** Hier sind Ihre Schlüsselkarten. Das WLAN-Passwort steht halt darauf.
+> 여기 키 카드예요. 와이파이 비밀번호는 거기 적혀 있어요.
+
+**HANNA:** Noch eine Frage: Gibt es eigentlich einen ruhigen Raum für ein Telefonat? Mein Zimmer ist vielleicht hellhörig.
+> 하나 더요. 통화할 조용한 공간이 있나요? 방이 방음이 안 될 수도 있어서요.
+
+**REZEPTIONISTIN:** Gern. Unser Lesezimmer im ersten Stock ist abends meist leer.
+> 그럼요. 2층 독서실이 저녁엔 대개 비어 있어요.
+
+**REZEPTIONISTIN:** Den Schlüssel gibt's an der Rezeption.
+> 열쇠는 프런트에서 드려요.
+
+**HANNA:** Das ist freundlich, danke. Ich schaue vielleicht mal später vorbei.
+> 친절하세요, 고마워요. 어쩌면 나중에요.
+
+**REZEPTIONISTIN:** Sonst rufen Sie einfach die Null.
+> 그 밖엔 그냥 0번을 누르세요.
+
+**HANNA:** Mache ich, klar. Vielen Dank für die schnelle Hilfe!
+> 그럴게요. 정말 고마워요!
+
+**REZEPTIONISTIN:** Gern geschehen. Einen angenehmen Aufenthalt!
+> 천만에요. 편안히 지내세요!
 
 ## Szene 2 — Hotelzimmer 612 · früher Abend, 호텔 방 (전화)
 
-**HANNA:** Ich bin angekommen und habe das Zimmer. Sechster Stock, Hofseite, keine Besonderheiten. Hörst du mich gut, Yusuf?
-> 도착해서 방 받았어. 6층, 안뜰 쪽, 특이점 없음. 유수프, 잘 들려?
+**HANNA:** Ich bin angekommen. Sechster Stock, Hofseite, keine Besonderheiten. Hörst du mich gut, Yusuf?
+> 도착했어. 6층, 안뜰 쪽, 특이사항 없고. 내 말 잘 들려, 유수프?
 
-**YUSUF:** Laut und deutlich, die Leitung ist sauber. Ich habe dir das Briefing für morgen zusammengestellt: Teilnehmerliste, Programm, und die Hintergründe zu den Leuten, mit denen du reden willst.
-> 크고 또렷하게 들려, 회선이 깨끗해. 내일 브리핑 자료를 모아 뒀어. 참가자 명단, 프로그램, 그리고 네가 이야기하고 싶은 사람들의 배경 자료야.
+**YUSUF:** Laut und deutlich, die Leitung ist ja sauber. Ich habe dir das Briefing für morgen zusammengestellt.
+> 또렷하게 들려, 회선은 깨끗해. 내일 브리핑을 만들어 놨어.
 
-**HANNA:** Gut. Fang mit Vermeulen an. Ich habe von ihr nur den Titel: Leiterin der Beschaffungsstelle bei einer europäischen Behörde. Was weißt du über sie?
-> 좋아. 페르뮐렌부터 시작해. 나는 직함밖에 몰라, 유럽 기관 조달부서장이라고. 뭘 알아?
+**HANNA:** Gut. Fang doch mit Vermeulen an.
+> 좋아. 베르뮬렌부터 시작해.
 
-**YUSUF:** Sabine Vermeulen, Mitte vierzig, Belgierin mit deutschem Elternteil. Zwanzig Jahre im öffentlichen Dienst, Jurastudium in Löwen. Bekannt für akribische Vergabeverfahren. Sie hat mal eine Ausschreibung gestoppt, weil ein Berater ein Dokument zu früh bekommen hatte.
-> 사비네 페르뮐렌, 40대 중반, 독일계 부모를 둔 벨기에인. 공직 20년, 루벤에서 법학 공부. 꼼꼼한 입찰 절차로 알려져 있어. 한 컨설턴트가 문서를 너무 일찍 받았다는 이유로 공고를 중단시킨 적도 있어.
+**YUSUF:** Sabine Vermeulen, Mitte vierzig, Belgierin.
+> 자비네 베르뮬렌, 사십 대 중반, 벨기에인이야.
 
-**HANNA:** Das klingt nach jemandem, der unsauberen Zugang zu Informationen nicht mag. Das ist genau die Person, die wir brauchen. Und was ist mit Falk?
-> 부정한 정보 접근을 싫어하는 사람으로 들리네. 우리에게 딱 필요한 사람이야. 팔크는 어때?
+**YUSUF:** Ein deutscher Elternteil, zwanzig Jahre öffentlicher Dienst, Jurastudium in Löwen. Sie ist bekannt für akribische Vergabeverfahren.
+> 부모 중 한 분이 독일인이고, 공직 이십 년에 뢰번에서 법학을 했어. 꼼꼼한 입찰 절차로 유명해.
 
-**YUSUF:** Falk hat zwei Büros, Berlin und Brüssel, und einen Lebenslauf, den man auf einer Konferenz gern vorliest: Promotion in Sicherheitspolitik, Stationen bei einer Beratungsfirma, ein paar Jahre als externer Berater für Ministerien. Keine Verurteilung, kein Verfahren.
-> 팔크는 사무소가 베를린과 브뤼셀 두 곳이야. 이력서는 콘퍼런스에서 읽어 주기 좋은 종류야. 안보정책 박사 학위, 컨설팅 회사 근무, 몇 년간 부처 외부 자문. 유죄 판결도 소송도 없어.
+**HANNA:** Und sonst noch was?
+> 그리고 또?
 
-**HANNA:** Also sauber, zumindest auf dem Papier. Und was hat er veröffentlicht?
-> 그러니까 깨끗하네, 적어도 문서상으로는. 그리고 뭘 발표했어?
+**YUSUF:** Sie hat mal ein Verfahren gestoppt, weil ein Berater ein Dokument zu früh bekommen hatte.
+> 한번은 컨설턴트가 문서를 너무 일찍 받았다는 이유로 절차를 중단시켰어.
 
-**YUSUF:** Vor allem Szenarioberichte, intern und für zahlende Kunden. Öffentlich nur Zusammenfassungen. Eines heißt «Blaue Lage», aber das ist im Internet nicht abrufbar. Jemand muss es in Papierform bekommen haben.
-> 주로 시나리오 보고서야, 내부용이고 고객용. 공개되는 건 요약뿐이고. 그중 하나가 «Blaue Lage»인데 인터넷에는 없어. 누군가 종이로 받았을 거야.
+**HANNA:** Na ja, sie mag also keinen unsauberen Zugang zu Informationen.
+> 그러니까 부정한 접근은 싫어하는 사람이네.
+
+**HANNA:** Genau die Person, die wir brauchen. Und was ist mit Falk?
+> 딱 우리가 필요한 사람이야. 그럼 팔크는?
+
+**YUSUF:** Er hat zwei Büros, Berlin und Brüssel. Promotion in Sicherheitspolitik, ein paar Jahre externer Berater für Ministerien.
+> 사무실이 베를린과 브뤼셀에 둘. 안보정책 박사, 몇 년간 부처 외부 컨설턴트였고.
+
+**HANNA:** Vorstrafen? Verfahren? Irgendwas?
+> 전과는? 소송은?
+
+**YUSUF:** Keine Verurteilung, kein Verfahren. Auf dem Papier ist er eben sauber.
+> 유죄 판결도 소송도 없어. 서류상으론 깨끗해.
+
+**HANNA:** Und was hat er denn veröffentlicht?
+> 그럼 뭘 발표했어?
+
+**YUSUF:** Vor allem Szenarioberichte. Er predigt «Szenarien statt Prognosen».
+> 주로 시나리오 보고서야. «예측이 아니라 시나리오»가 그의 설교지.
+
+**YUSUF:** Eines heißt «Blaue Lage», aber online findet man es nicht.
+> 하나는 «푸른 상황»인데 온라인엔 없어.
 
 **HANNA:** «Blaue Lage». Schon wieder Blau. Zufall oder Humor?
-> «Blaue Lage». 또 파랑이네. 우연이야, 유머야?
+> «푸른 상황». 또 푸른색이네. 우연일까, 유머일까?
 
-**YUSUF:** Ich nenne es mal Marketing. Blau wie «Blue Team» oder «blaue Linie». Aber ich notiere es trotzdem unter den Verdächtigen Zufällen.
-> 마케팅이라고 하자. «블루 팀»이나 «푸른 선» 같은 식의 파랑. 어쨌든 의심스러운 우연 목록에 적어 둘게.
+**YUSUF:** Na ja, ich nenne es Marketing.
+> 글쎄, 난 마케팅이라고 부를래.
 
-**HANNA:** Wie verhalte ich mich morgen? Falk wird mich erkennen, wenn er die Unterlagen von der Stiftung gesehen hat. Ich war bei der Anhörung im Landgericht anwesend.
-> 내일 어떻게 행동할까? 재단 서류를 봤다면 팔크가 나를 알아볼 텐데. 나는 지방법원 심문에 있었잖아.
+**HANNA:** Falk erkennt mich vielleicht doch, ich war ja bei der Anhörung.
+> 팔크가 날 알아볼지도 몰라, 청문에 나갔잖아.
 
-**YUSUF:** Das war eine nichtöffentliche Sitzung, und er war nicht Partei. Aber geh trotzdem auf Nummer sicher: Sprich zuerst mit Vermeulen, dann schau, wie er sich verhält. Und halte dich in der Nähe von Menschen auf, nicht allein im Flur.
-> 비공개 기일이었고 그는 당사자가 아니었어. 그래도 안전하게 가자. 먼저 페르뮐렌과 이야기하고, 그다음 그가 어떻게 행동하는지 봐. 그리고 복도에 혼자 있지 말고 사람들 곁에 있어.
+**YUSUF:** Das war nichtöffentlich, und er war nicht Partei. Aber geh auf Nummer sicher.
+> 비공개였고 그는 당사자도 아니었어. 그래도 안전하게 가자.
 
-**HANNA:** Wird gemacht. Und sag Konrad, dass ich gut angekommen bin. Ich rufe ihn morgen Abend an.
-> 그렇게 할게. 그리고 콘라트에게 잘 도착했다고 전해 줘. 내일 저녁에 전화할게.
+**YUSUF:** Sprich erst mit Vermeulen, dann schau mal, wie er sich verhält.
+> 먼저 베르뮬렌이랑 얘기해.
 
-**YUSUF:** Ich richte es aus. Gute Nacht, Hanna. Und denk dran: Beim Abendessen nicht zu viel Bier, du brauchst morgen einen klaren Kopf.
-> 전해 둘게. 잘 자, 한나. 그리고 저녁 먹을 때 맥주는 너무 많이 마시지 마, 내일은 맑은 머리가 필요해.
+**HANNA:** Und wenn ich mich beobachtet fühle? Was dann?
+> 그럼 내가 감시당하면?
+
+**YUSUF:** Dann erst mal einen Haken einlegen und die Straßenseite wechseln, ganz normal, ohne Hektik.
+> 그럼 일단 꺾어 돌고 길 건너편으로 옮겨, 아주 자연스럽게, 서두르지 말고.
+
+**HANNA:** Und in die Spiegelung sehen, statt mich umzudrehen?
+> 그리고 반사된 모습을 보고?
+
+**YUSUF:** Genau. Und bleib bei Leuten, nicht allein im Flur.
+> 맞아. 그리고 복도에 혼자 있지 말고 사람들 곁에 있어.
+
+**HANNA:** Wird gemacht. Sag Konrad bitte, dass ich gut angekommen bin.
+> 그럴게. 콘라트에게 내가 잘 도착했다고 전해 줘.
+
+**YUSUF:** Ich richte es aus. Gute Nacht.
+> 전할게. 잘 자.
+
+**YUSUF:** Und trink bloß nicht zu viel Bier, du brauchst einen klaren Kopf.
+> 그리고 맥주 너무 많이 마시지 마.
+
+**HANNA:** Keine Sorge, ich trinke eben Wasser.
+> 걱정 마, 그냥 물 마실게.
 
 ## Szene 3 — Foyer des Forums · Vormittag, 포럼 로비 커피 시간
 
-**HANNA:** Entschuldigen Sie bitte, sind Sie Frau Vermeulen? Ich habe Sie auf dem Podium gesehen, und ich hätte eine Frage zu Ihrem Vortrag über Vergabetransparenz.
-> 실례합니다, 페르뮐렌 씨 맞으세요? 연단에서 뵈었는데, 입찰 투명성에 관한 강연에 대해 질문이 하나 있어요.
+**HANNA:** Entschuldigung, sind Sie Frau Vermeulen?
+> 실례합니다, 베르뮬렌 씨 맞으세요?
 
-**VERMEULEN:** Ja, das bin ich. Guten Tag. Sie sind von der deutschen Delegation, nehme ich an? Ihr Namensschild sagt Bundesregierung, aber nicht, welches Ressort.
-> 네, 접니다. 안녕하세요. 독일 대표단 소속이시군요? 명찰에는 연방정부라고만 되어 있고 어느 부처인지는 안 쓰여 있네요.
+**VERMEULEN:** Ja, ich bin's. Kennen wir uns?
+> 네, 맞아요. 우리 아는 사이인가요?
 
-**HANNA:** Hanna Becker. Ich arbeite im Kanzleramtsbereich, genauer gesagt in einer Analyseeinheit. Ich interessiere mich für die Frage, wie externe Berater in Beschaffungsverfahren Einfluss nehmen können.
-> 한나 베커입니다. 총리실 관할 쪽에서 일하고, 정확히는 분석 부서예요. 외부 컨설턴트가 조달 절차에 어떻게 영향을 미칠 수 있는지에 관심이 있어요.
+**HANNA:** Nein, ich habe Sie nur auf dem Podium gesehen. Ich hätte eine Frage zu Ihrem Vortrag über Vergabetransparenz.
+> 아니요, 연단에서 뵈었어요. 입찰 투명성에 관한 강연에 대해 질문이 하나 있어서요.
 
-**VERMEULEN:** Das ist eine heikle Frage, und eine berechtigte. Wollen wir uns einen Kaffee holen und uns an den Rand stellen? Hier im Foyer hören zu viele Ohren mit.
-> 민감한 질문이지만 정당해요. 커피를 가져와서 가장자리에 서서 이야기할까요? 여기 로비에는 귀가 너무 많아요.
+**VERMEULEN:** Gern. Sie sind also von der deutschen Delegation, nehme ich an?
+> 좋아요. 독일 대표단에서 오셨겠죠?
 
-**HANNA:** Sehr gern. Ich trinke meinen schwarz. Was nehmen Sie?
-> 좋아요. 저는 블랙으로 마셔요. 뭘로 드릴까요?
+**VERMEULEN:** Ihr Namensschild nennt kein Ressort.
+> 명찰에 부처가 안 적혀 있네요.
 
-**VERMEULEN:** Einen Cappuccino, aber ohne Schokopulver. Danke. Also, zu Ihrer Frage: In meinem Vortrag habe ich über die Pflicht gesprochen, alle Bieter gleichzeitig mit denselben Informationen zu versorgen. Das ist das Fundament.
-> 카푸치노로요, 초콜릿 가루는 빼고요. 감사합니다. 그럼 질문에 대해 말씀드리면, 강연에서 모든 입찰자에게 동시에 같은 정보를 제공할 의무를 이야기했어요. 그게 기본입니다.
+**HANNA:** Hanna Becker. Ich arbeite im Kanzleramtsbereich.
+> 한나 베커예요. 총리실 쪽에서 일해요.
 
-**HANNA:** Und in der Praxis? Gibt es Berater, die diese Gleichzeitigkeit aushöhlen, ohne dass man ihnen etwas nachweisen kann?
-> 그런데 실무에서는요? 증명은 안 되지만 그 동시성을 약화시키는 컨설턴트가 있나요?
+**HANNA:** Mich interessiert eigentlich, wie externe Berater in Beschaffungsverfahren Einfluss nehmen können.
+> 외부 컨설턴트가 조달 절차에 어떻게 영향을 줄 수 있는지 궁금해서요.
 
-**VERMEULEN:** Es gibt immer Berater, die Anforderungsprofile mitformulieren. Wenn ein Berater die Leistungsbeschreibung schreibt und später für einen Bieter arbeitet, haben wir einen Interessenkonflikt. Ich habe einmal ein Verfahren aus diesem Grund gestoppt.
-> 요구 사양을 함께 쓰는 컨설턴트는 늘 있어요. 컨설턴트가 과업 지시서를 쓰고 나중에 입찰자를 위해 일하면 이해 상충이 생기죠. 저는 한번 그런 이유로 절차를 중단시켰어요.
+**VERMEULEN:** Das ist eine heikle, aber doch berechtigte Frage.
+> 민감하지만 정당한 질문이에요.
 
-**HANNA:** Ich habe davon gehört. Das hat Mut gekostet. Gibt es heute noch Fälle, bei denen Sie diesen Verdacht hätten?
-> 그 이야기를 들었어요. 용기가 필요했겠네요. 지금도 그런 의심이 드는 사례가 있나요?
+**VERMEULEN:** Holen wir uns einen Kaffee und stellen uns an den Rand? Hier im Foyer hören zu viele Ohren mit.
+> 커피를 받아서 가장자리에 서요. 여기 로비엔 듣는 귀가 너무 많아요.
 
-**VERMEULEN:** Nicht in meinem Verfahren, aber ich beobachte etwas Neues: Manche Beratungsfirmen verkaufen keine Analysen mehr, sondern Szenarien. Sie beschreiben eine Bedrohungslage so konkret, dass daraus Beschaffungsbedarf folgt, und liefern die passenden Anbieter gleich mit.
-> 제 절차에는 없지만 새로운 걸 보고 있어요. 어떤 컨설팅 회사는 더 이상 분석이 아니라 시나리오를 팔아요. 위협 상황을 아주 구체적으로 서술해서 거기서 조달 수요가 나오게 하고, 맞는 공급업체까지 함께 제시하죠.
+**HANNA:** Sehr gern, schwarz bitte. Und Sie?
+> 좋아요, 전 블랙으로요. 그쪽은요?
 
-**HANNA:** Das ist ein interessanter Gedanke. Sie meinen, die Bedrohung wird nicht beschrieben, sondern produziert?
-> 흥미로운 생각이네요. 위협이 서술되는 게 아니라 생산된다는 뜻인가요?
+**VERMEULEN:** Einen Cappuccino, aber bitte ohne Schokopulver.
+> 카푸치노요, 초콜릿 가루는 빼고요.
 
-**VERMEULEN:** So deutlich sage ich das nicht öffentlich. Ich sage nur: Wenn ein Berater die Frage stellt und gleichzeitig die Antwort verkauft, sollte man genau hinsehen. Heute Vormittag spricht einer, der darin ziemlich gut ist.
-> 그렇게까지 명확하게는 공개적으로 말하지 않아요. 다만 컨설턴트가 질문을 던지면서 동시에 답을 판다면 자세히 봐야 한다고 말하죠. 오늘 오전에 그 일에 꽤 능한 사람이 연설해요.
+**VERMEULEN:** Übrigens musste ich heute früh sogar meinen Ausweis vorzeigen, nur für den Zugang zum Foyer.
+> 참, 오늘 아침엔 로비에 들어가려고 신분증까지 제시해야 했어요.
 
-**HANNA:** Sie meinen Dr. Falk, den Redner im Saal drei?
-> 3번 홀의 팔크 박사를 말씀하시는 거죠?
+**HANNA:** Bei mir auch. Also, zur Frage?
+> 저도 그랬어요. 그럼 질문으로 돌아가면요?
 
-**VERMEULEN:** Ich nenne keine Namen. Aber Sie haben das Programm gelesen, wie ich sehe. Gehen Sie hin, hören Sie zu, und achten Sie darauf, wie er über Risiken spricht, nicht darüber, was er sagt.
-> 이름은 말하지 않아요. 하지만 프로그램을 읽으셨군요. 가서 들어 보세요. 그가 무엇을 말하는지가 아니라 위험에 대해 어떻게 말하는지에 주목하세요.
+**VERMEULEN:** In meinem Vortrag ging es um die Pflicht, alle Bieter gleichzeitig mit denselben Informationen zu versorgen.
+> 제 강연은 모든 입찰자에게 동시에 같은 정보를 제공할 의무에 관한 거였어요.
 
-**HANNA:** Das werde ich tun. Dürfte ich Sie danach um ein weiteres Gespräch bitten? Gern ohne Namensschilder.
-> 그렇게 할게요. 끝난 뒤 한 번 더 이야기를 부탁드려도 될까요? 명찰 없이 편하게요.
+**VERMEULEN:** Das ist das Fundament.
+> 그게 기초예요.
 
-**VERMEULEN:** Heute Abend bin ich beschäftigt, aber morgen früh um acht trinke ich meinen Kaffee in einem kleinen Café in der Nähe, Rue du Marché. Dort sitzt niemand von der Konferenz.
-> 오늘 저녁은 바쁘지만 내일 아침 8시에 근처 작은 카페에서 커피를 마셔요, 시장 거리에 있는 곳이에요. 거기엔 콘퍼런스 사람이 아무도 안 앉아요.
+**HANNA:** Und in der Praxis? Gibt es denn Berater, die das aushöhlen, ohne dass man ihnen etwas nachweisen kann?
+> 실제로는요? 증거를 잡을 수 없게 그걸 허무는 컨설턴트가 있나요?
 
-**HANNA:** Ich komme. Vielen Dank für Ihre Offenheit, Frau Vermeulen.
-> 갈게요. 솔직하게 말씀해 주셔서 감사합니다, 페르뮐렌 씨.
+**VERMEULEN:** Es gibt immer Berater, die Anforderungsprofile mitformulieren, na ja.
+> 요구 사양을 같이 써 버리는 컨설턴트는 늘 있어요.
+
+**VERMEULEN:** Schreibt jemand die Leistungsbeschreibung und arbeitet später für einen Bieter, haben wir einen Interessenkonflikt.
+> 누가 과업 지시서를 쓰고 나중에 입찰자를 위해 일하면 이해 상충이 생기죠.
+
+**HANNA:** Ich habe gehört, Sie haben deshalb ja einmal ein Verfahren gestoppt.
+> 그래서 한번 절차를 중단시키셨다고 들었어요.
+
+**VERMEULEN:** Ja, weil ein Berater ein Dokument zu früh bekommen hatte.
+> 네, 컨설턴트가 문서를 너무 일찍 받았거든요.
+
+**HANNA:** Das hat Mut gekostet. Und heute? Haben Sie so einen Verdacht noch einmal?
+> 용기가 필요했겠네요. 요즘은요? 또 그런 의심이 드는 경우가 있나요?
+
+**VERMEULEN:** Nicht in meinem Verfahren. Aber ich beobachte da etwas Neues.
+> 제 절차에는 없어요. 하지만 새로운 걸 보고 있어요.
+
+**HANNA:** Und zwar was?
+> 뭔데요?
+
+**VERMEULEN:** Manche Firmen verkaufen eben keine Analysen mehr, sondern Szenarien.
+> 어떤 회사들은 이제 분석이 아니라 시나리오를 팔아요.
+
+**HANNA:** Szenarien? Wie meinen Sie das genau?
+> 시나리오요? 정확히 무슨 뜻이죠?
+
+**VERMEULEN:** Sie beschreiben eine Bedrohung so konkret, dass daraus Beschaffungsbedarf folgt. Die passenden Anbieter liefern sie gleich mit.
+> 위협을 아주 구체적으로 묘사해서 조달 수요가 생기게 하고, 맞는 공급자까지 같이 내놓죠.
+
+**HANNA:** Wirklich? Die Bedrohung wird also nicht beschrieben, sondern produziert?
+> 정말요? 위협이 서술되는 게 아니라 만들어진다는 거예요?
+
+**VERMEULEN:** So deutlich sage ich das nicht öffentlich. Ich sage nur: Wer die Frage stellt und die Antwort verkauft, den sieht man sich genau an.
+> 공개적으로 그렇게까지는 말 안 해요. 질문하면서 답까지 파는 사람은 자세히 봐야 한다는 거죠.
+
+**HANNA:** Ach, meinen Sie Dr. Falk, den Redner im Saal drei?
+> 3번 홀의 팔크 박사 말씀인가요?
+
+**VERMEULEN:** Ich nenne keine Namen, wie gesagt.
+> 이름은 말 안 해요.
+
+**VERMEULEN:** Gehen Sie hin und achten Sie darauf, wie er über Risiken spricht, nicht darauf, was er sagt.
+> 가 보세요. 그가 무엇을 말하느냐보다 위험을 어떻게 말하는지 보세요.
+
+**HANNA:** Das werde ich tun, klar. Dürfte ich Sie danach nochmal sprechen?
+> 그럴게요. 그 뒤에 다시 얘기할 수 있을까요?
+
+**VERMEULEN:** Heute Abend bin ich beschäftigt. Aber morgen früh um acht trinke ich meinen Kaffee in der Rue du Marché.
+> 오늘 저녁은 바빠요. 하지만 내일 아침 여덟 시에 마르셰 거리 작은 카페에서 커피를 마셔요.
+
+**VERMEULEN:** Dort sitzt niemand von der Konferenz.
+> 거긴 콘퍼런스 사람이 아무도 없어요.
+
+**HANNA:** Gut, ich komme. Vielen Dank!
+> 좋아요, 갈게요. 정말 감사해요!
 
 ## Szene 4 — Saal drei und Gang davor · Mittag, 3번 홀과 복도
 
-**FALK:** Meine Damen und Herren, Sicherheit ist keine Frage der Stimmung, sondern der Vorbereitung. Wer heute nicht plant, wird morgen verwaltet. Deshalb sprechen wir über Szenarien, nicht über Prognosen. Eine Prognose behauptet, ein Szenario bereitet vor.
-> 신사 숙녀 여러분, 안보는 분위기의 문제가 아니라 준비의 문제입니다. 오늘 계획하지 않는 자는 내일 관리당합니다. 그래서 우리는 예측이 아니라 시나리오를 이야기합니다. 예측은 주장하고 시나리오는 대비시킵니다.
+**FALK:** Also, meine Damen und Herren, Sicherheit ist keine Frage der Stimmung, sondern der Vorbereitung.
+> 신사 숙녀 여러분, 안보는 분위기의 문제가 아니라 준비의 문제입니다.
 
-**HANNA:** Herr Dr. Falk, vielen Dank für den Vortrag. Mein Name ist Hanna Becker, ich war im Saal. Dürfte ich Ihnen im Gang eine Frage stellen?
-> 팔크 박사님, 강연 감사합니다. 한나 베커라고 합니다, 객석에 있었어요. 복도에서 질문 하나 드려도 될까요?
+**FALK:** Wer heute nicht plant, wird morgen verwaltet. Deshalb sprechen wir über Szenarien statt Prognosen.
+> 오늘 계획하지 않는 자는 내일 관리당합니다. 그래서 우리는 예측이 아니라 시나리오를 말합니다.
 
-**FALK:** Aber selbstverständlich, Frau Becker. Ich habe immer Zeit für Zuhörer, die nicht nur nicken. Wollen wir drei Schritte zur Seite gehen? Dort steht eine Sitzgruppe.
-> 물론이죠, 베커 씨. 고개만 끄덕이지 않는 청중에게는 늘 시간이 있습니다. 세 걸음만 옆으로 갈까요? 저쪽에 앉을 자리가 있습니다.
+**FALK:** Eine Prognose behauptet, ein Szenario bereitet vor.
+> 예측은 주장하고, 시나리오는 대비시킵니다.
 
-**HANNA:** Sie haben gesagt, ein Szenario bereite vor. Aber wenn der Auftraggeber für die Vorbereitung bezahlt, hat er doch ein Interesse daran, dass die Lage bedrohlich aussieht. Wo ist da die Unabhängigkeit?
-> 시나리오는 대비시킨다고 하셨죠. 하지만 대비 비용을 의뢰인이 지불하면 상황이 위협적으로 보이길 바라는 이해관계가 생기지 않나요? 독립성은 어디에 있죠?
+**HANNA:** Herr Dr. Falk, vielen Dank für den Vortrag. Dürfte ich mal kurz fragen?
+> 팔크 박사님, 감사합니다. 잠깐 질문해도 될까요?
 
-**FALK:** Eine kluge Frage, und ehrlich gesagt die, die ich am liebsten höre. Unabhängigkeit ist kein Zustand, sondern ein Verfahren. Jedes unserer Szenarien durchläuft eine interne Prüfung, in der ein Team die Annahmen angreift.
-> 영리한 질문이고, 솔직히 제가 가장 듣고 싶은 질문입니다. 독립성은 상태가 아니라 절차입니다. 저희 시나리오는 모두 내부 검증을 거치고, 그 안에서 한 팀이 가정을 공격합니다.
+**FALK:** Aber selbstverständlich, Frau Becker, ja. Ich habe immer Zeit für Zuhörer, die nicht nur nicken.
+> 물론이죠, 베커 씨. 고개만 끄덕이지 않는 청중에게는 늘 시간이 있습니다.
 
-**HANNA:** Ein Team, das im selben Haus arbeitet und vom selben Auftrag lebt. Das nennt man in der Revision keine Unabhängigkeit, sondern Selbstkontrolle.
-> 같은 건물에서 일하고 같은 의뢰로 먹고사는 팀이죠. 감사 용어로 그건 독립성이 아니라 자기 통제라고 불러요.
+**FALK:** Gehen wir kurz zur Seite?
+> 잠깐 옆으로 갈까요?
 
-**FALK:** Sie sind Juristin oder Prüferin? Sie klingen wie jemand, der Papier liebt und Nuancen. Nein, lassen Sie mich so sagen: Wir verkaufen keine Furcht. Wir verkaufen Vorsprung. Wer eine Krise vorher durchgespielt hat, handelt ruhiger.
-> 법률가세요, 감사인이세요? 종이와 뉘앙스를 사랑하는 분처럼 들리네요. 아니, 이렇게 말해 보죠. 저희는 공포를 팔지 않습니다. 앞서 있음을 팝니다. 위기를 미리 연습해 본 사람은 더 침착하게 행동합니다.
+**HANNA:** Gern. Sie sagten, ein Szenario bereite vor. Aber wer dafür bezahlt, will doch, dass die Lage bedrohlich aussieht.
+> 좋아요. 시나리오가 대비시킨다고 하셨죠. 그런데 돈을 내는 쪽은 상황이 위협적으로 보이길 바라잖아요.
 
-**HANNA:** Und wenn der Auftraggeber das Szenario nutzt, um eine Beschaffung zu rechtfertigen, die sonst niemand genehmigen würde?
-> 그리고 의뢰인이 시나리오를 다른 방법으로는 아무도 승인하지 않을 조달을 정당화하는 데 쓴다면요?
+**HANNA:** Wo bleibt da denn die Unabhängigkeit?
+> 독립성은 어디 있죠?
 
-**FALK:** Dann hat er ein Szenario benutzt, so wie man einen Hammer benutzt. Für das, was jemand mit dem Hammer tut, haftet der Hersteller nicht. Das Gespräch wird übrigens interessant, aber ich muss gleich zum nächsten Termin. Haben Sie eine Karte?
-> 그렇다면 그는 망치를 쓰듯 시나리오를 쓴 것입니다. 누가 망치로 무엇을 하든 제작자는 책임지지 않습니다. 대화가 흥미로워지는데 곧 다음 일정이 있습니다. 명함 있으세요?
+**FALK:** Eine kluge Frage, ehrlich gesagt. Die höre ich am liebsten.
+> 영리한 질문이군요, 솔직히.
 
-**HANNA:** Leider habe ich meine Karten im Hotel gelassen. Aber ich bleibe bis Freitag. Vielleicht trifft man sich ja beim Empfang.
-> 아쉽게도 명함은 호텔에 두고 왔어요. 하지만 금요일까지 있으니 리셉션에서 만날지도 모르죠.
+**FALK:** Unabhängigkeit ist kein Zustand, sondern ein Verfahren. Jedes Szenario durchläuft eine interne Prüfung, in der ein Team die Annahmen angreift.
+> 독립성은 상태가 아니라 절차입니다. 모든 시나리오는 한 팀이 가정을 공격하는 내부 검토를 거칩니다.
 
-**FALK:** Das wäre schön. Es gibt heute Abend einen Empfang im Obergeschoss, ab sieben. Ich würde mich freuen, Ihre Fragen dort fortzusetzen. Und, Frau Becker: Eine gute Frage ist ein Gespräch wert, auch wenn man die Antwort nicht teilt.
-> 좋겠네요. 오늘 저녁 위층에서 7시부터 리셉션이 있습니다. 거기서 질문을 이어 주시면 기쁘겠어요. 그리고 베커 씨, 좋은 질문은 답에 동의하지 않아도 대화할 가치가 있습니다.
+**HANNA:** Ein Team im selben Haus, das vom selben Auftrag lebt. Das nennt man in der Revision Selbstkontrolle.
+> 같은 회사에서 같은 일감으로 사는 팀이요. 감사에서는 그걸 자체 통제라고 불러요.
 
-**HANNA:** Danke für die Einladung. Ich überlege es mir noch. Auf Wiedersehen, Herr Dr. Falk.
-> 초대 감사합니다. 생각해 볼게요. 안녕히 계세요, 팔크 박사님.
+**FALK:** Sie sind wohl Prüferin? Sie klingen wie jemand, der Papier liebt und Nuancen.
+> 감사하는 분이신가 보네요? 서류와 뉘앙스를 좋아하는 분 같아요.
+
+**FALK:** Lassen Sie es mich so sagen: Wir verkaufen keine Furcht, wir verkaufen Vorsprung.
+> 이렇게 말씀드리죠. 우리는 공포를 팔지 않고 선점을 팝니다.
+
+**HANNA:** Ist das nicht eigentlich ein Interessenkonflikt? Wer das Szenario schreibt, verdient am Bedarf.
+> 그게 이해 상충 아닌가요? 시나리오를 쓰는 사람이 수요로 돈을 버니까요.
+
+**FALK:** Das sehe ich halt anders. Wer eine Krise vorher durchgespielt hat, handelt ruhiger.
+> 제 생각은 다릅니다. 위기를 미리 연습해 본 사람이 더 침착하게 행동하죠.
+
+**HANNA:** Schreiben Sie bei Ihren Kunden eigentlich auch die Leistungsbeschreibung mit?
+> 고객사의 과업 지시서도 같이 쓰시나요?
+
+**FALK:** Wir beraten, wir entscheiden nicht. Und wenn der Auftraggeber ein Szenario nutzt, nutzt er es wie einen Hammer.
+> 우리는 조언할 뿐 결정하진 않습니다. 의뢰인이 시나리오를 쓰는 건 망치를 쓰는 것과 같아요.
+
+**FALK:** Dafür haftet der Hersteller nicht.
+> 그건 제조사 책임이 아니죠.
+
+**HANNA:** Na ja, eine bequeme Position.
+> 편한 입장이네요.
+
+**FALK:** Das Gespräch wird übrigens interessant, aber ich muss zum nächsten Termin. Haben Sie eine Karte?
+> 대화가 슬슬 재미있어지는데, 다음 일정이 있어서요. 명함 있으세요?
+
+**HANNA:** Leider habe ich meine Karten im Hotel gelassen, na ja. Aber ich bleibe bis Freitag.
+> 아쉽게도 명함은 호텔에 두고 왔어요. 하지만 금요일까지 있어요.
+
+**FALK:** Dann kommen Sie doch zum Empfang. Heute Abend, im Obergeschoss, ab sieben.
+> 그럼 환영 리셉션에 오시죠. 오늘 저녁 위층에서 일곱 시부터예요.
+
+**FALK:** Gute Fragen sind ein Gespräch wert.
+> 좋은 질문은 대화할 가치가 있죠.
+
+**HANNA:** Danke, ich überlege es mir noch.
+> 고맙습니다, 좀 더 생각해 볼게요.
 
 **FALK:** Auf Wiedersehen. Und grüßen Sie in Berlin, wen auch immer Sie dort grüßen.
-> 안녕히 가세요. 그리고 베를린에서 누구든 인사해 둘 사람께 안부 전해 주세요.
+> 안녕히 가세요. 그리고 베를린에서 누구를 챙기든 안부 전해 주세요.
 
-**YUSUF:** Hanna, ich bin es. Ich habe dich in der Pause kurz angerufen, aber du hast nicht abgenommen. Wie lief das Gespräch mit dem Mann? Alles in Ordnung?
-> 한나, 나야. 쉬는 시간에 잠깐 전화했는데 안 받더라. 그 남자와의 대화는 어땠어? 괜찮아?
+**YUSUF:** Hanna, ich bin's. Alles in Ordnung bei dir?
+> 한나, 나야. 괜찮아?
 
-**HANNA:** Ich bin schon wieder allein im Gang. Falk ist ein Gesprächspartner, der nie etwas sagt, ohne dass es nach einer Abschiedsbotschaft klingt. Er weiß mehr, als er zeigt.
-> 이미 다시 복도에서 혼자야. 팔크는 한 마디도 작별 인사 같지 않게 하지 않는 대화 상대야. 보여 주는 것보다 더 많이 알고 있어.
+**HANNA:** Ja, wieder allein im Gang. Falk sagt nie etwas ohne Abschiedston.
+> 응, 다시 복도에 혼자야. 팔크는 말할 때 늘 작별 인사 같은 어조야.
 
-**YUSUF:** Ein Mann, der «grüßen Sie, wen auch immer Sie grüßen» sagt, hat dich gerade erkannt, mindestens als Beobachterin. Sei vorsichtig heute Abend.
-> "누구든 인사해 둘 사람께 안부 전해라"라고 한 사람은 방금 널 알아본 거야, 적어도 관찰자로서는. 오늘 저녁 조심해.
+**HANNA:** Er weiß halt mehr.
+> 그는 더 많이 알고 있어.
+
+**YUSUF:** Der hat dich erkannt, mindestens als Beobachterin. Sei heute Abend vorsichtig.
+> 그 사람 널 알아봤어, 적어도 관찰자로. 오늘 저녁 조심해.
 
 ## Szene 5 — Restaurant im Zentrum · Abend, 구시가 식당
 
-**KELLNER:** Guten Abend, willkommen. Ein Tisch für eine Person? Möchten Sie drinnen sitzen oder am Fenster mit Blick auf die Straße?
-> 안녕하세요, 어서 오세요. 한 분이세요? 안쪽에 앉으시겠어요, 아니면 거리가 보이는 창가 자리요?
+**KELLNER:** Guten Abend! Nur eine Person?
+> 안녕하세요! 한 분이세요?
 
-**HANNA:** Am Fenster, bitte. Und könnte ich die Speisekarte auf Deutsch haben, wenn Sie eine haben? Mein Französisch reicht für Brötchen, aber nicht für eine ganze Karte.
-> 창가로 부탁해요. 그리고 독일어 메뉴판이 있으면 주시겠어요? 제 프랑스어는 빵을 사기엔 되지만 메뉴판 전체엔 부족해서요.
+**HANNA:** Ja. Haben Sie einen Fensterplatz?
+> 네. 창가 자리 있나요?
 
-**KELLNER:** Natürlich, hier bitte. Die Tagesempfehlung ist Miesmuscheln in Weißwein mit Pommes frites, eine belgische Spezialität. Dazu empfehlen wir ein Glas Weißbier.
-> 물론입니다, 여기 있습니다. 오늘의 추천은 화이트 와인에 찐 홍합과 감자튀김, 벨기에 명물입니다. 곁들여 밀맥주 한 잔을 추천해 드립니다.
+**KELLNER:** Natürlich. Hier, bitte.
+> 물론이죠. 이쪽으로요.
 
-**HANNA:** Das nehme ich. Aber ohne Bier, ich hätte lieber ein stilles Wasser. Gibt es als Vorspeise eine kleine Suppe?
-> 그걸로 할게요. 하지만 맥주 말고 탄산 없는 물로 주세요. 전채로 작은 수프가 있나요?
+**HANNA:** Haben Sie die Karte auf Deutsch?
+> 독일어 메뉴판 있나요?
 
-**KELLNER:** Wir haben eine Tomatencremesuppe und eine Zwiebelsuppe. Beide sind hausgemacht. Die Zwiebelsuppe ist im Moment besonders beliebt.
-> 토마토 크림 수프와 양파 수프가 있습니다. 둘 다 직접 만든 거예요. 지금은 양파 수프가 특히 인기가 많아요.
+**HANNA:** Mein Französisch reicht für Brötchen, aber nicht für eine ganze Karte.
+> 제 프랑스어는 빵 사는 데는 되는데 메뉴판 전체는 안 돼요.
 
-**HANNA:** Dann die Zwiebelsuppe, bitte. Und danach die Muscheln.
-> 그럼 양파 수프로 주세요. 그다음에 홍합요.
+**KELLNER:** Natürlich, hier bitte. Die Tagesempfehlung sind Miesmuscheln in Weißwein mit Pommes frites.
+> 물론이죠, 여기요. 오늘의 추천은 화이트 와인 홍합찜과 감자튀김이에요. 벨기에 명물이죠.
 
-**KELLNER:** Sehr gern. Möchten Sie noch einen Nachtisch oder einen Kaffee, wenn Sie fertig sind?
-> 알겠습니다. 식사를 마치신 뒤 후식이나 커피도 드시겠어요?
+**KELLNER:** Dazu empfehlen wir ja Weißbier.
+> 거기엔 밀맥주를 추천드려요.
 
-**HANNA:** Vielleicht einen Espresso. Das entscheide ich später. Und noch etwas: Dürfte ich von hier aus telefonieren, falls es draußen zu laut wird? Ich weiß nicht, ob ein Anruf kommt.
-> 아마 에스프레소요. 나중에 정할게요. 그리고 하나 더, 밖이 너무 시끄러워질 경우 여기서 통화해도 될까요? 전화가 올지 모르겠지만요.
+**HANNA:** Die Muscheln nehme ich gern. Aber ohne Bier, ich hätte lieber ein stilles Wasser.
+> 홍합으로 할게요. 맥주 말고 탄산 없는 물로 주세요.
 
-**KELLNER:** Kein Problem, gleich neben der Garderobe gibt es eine ruhige Nische. Ich zeige sie Ihnen gern.
-> 문제없어요. 옷 보관소 바로 옆에 조용한 구석이 있어요. 보여 드릴게요.
+**HANNA:** Gibt es denn eine kleine Vorspeise?
+> 작은 전채 요리 있나요?
 
-**HANNA:** Das ist nett, danke. Die Rechnung nehme ich später, einzeln, bitte.
-> 친절하네요, 감사합니다. 계산은 나중에 따로따로 부탁드려요.
+**KELLNER:** Tomatencremesuppe oder Zwiebelsuppe, beide hausgemacht.
+> 토마토 크림수프나 양파 수프가 있어요, 둘 다 직접 만든 거예요.
 
-**KELLNER:** Hier ist Ihre Zwiebelsuppe. Einen guten Appetit. Die Muscheln dauern etwa zwanzig Minuten.
-> 양파 수프 나왔습니다. 맛있게 드세요. 홍합은 20분쯤 걸립니다.
+**KELLNER:** Die Zwiebelsuppe ist im Moment besonders beliebt.
+> 양파 수프가 요즘 특히 인기예요.
 
-**HANNA:** Danke, das passt gut. Ich bin nicht in Eile. Wann schließt die Küche?
-> 고마워요, 좋아요. 급하지 않아요. 주방은 몇 시에 닫나요?
+**HANNA:** Dann die Zwiebelsuppe. Danach die Muscheln.
+> 그럼 양파 수프요. 그다음 홍합이요.
 
-**KELLNER:** Um dreiundzwanzig Uhr. Sie haben viel Zeit.
-> 밤 11시입니다. 시간은 충분하세요.
+**KELLNER:** Sehr gern. Möchten Sie danach noch einen Nachtisch oder einen Kaffee?
+> 좋아요. 식후에 디저트나 커피도 드릴까요?
 
-**HANNA:** Dann bitte die Rechnung. Das Essen war ausgezeichnet. Kann ich mit Karte zahlen, oder nehmen Sie nur Bargeld?
-> 그럼 계산서 부탁드려요. 식사가 훌륭했어요. 카드로 계산할 수 있나요, 아니면 현금만 받으세요?
+**HANNA:** Vielleicht einen Espresso, später.
+> 에스프레소는 나중에요.
 
-**KELLNER:** Karte geht problemlos. Das macht achtunddreißig Euro fünfzig. Das Trinkgeld können Sie am Gerät eingeben, wenn Sie möchten.
-> 카드는 문제없이 됩니다. 38유로 50센트입니다. 원하시면 단말기에서 팁을 입력하실 수 있어요.
+**HANNA:** Und noch etwas: Dürfte ich von hier aus telefonieren, falls draußen zu laut wird? Es könnte ein Anruf kommen.
+> 하나 더요. 밖이 시끄러우면 여기서 전화해도 될까요? 전화가 올지도 몰라서요.
 
-**HANNA:** Dann runde ich auf vierzig Euro auf. Vielen Dank und einen schönen Abend.
-> 그럼 40유로로 올릴게요. 감사합니다, 좋은 저녁 되세요.
+**KELLNER:** Kein Problem. Neben der Garderobe gibt es eine ruhige Nische. Ich zeige sie Ihnen gern.
+> 문제없어요. 옷 보관소 옆에 조용한 구석이 있어요. 기꺼이 안내해 드릴게요.
+
+**HANNA:** Das ist wirklich nett, danke.
+> 친절하시네요, 고마워요.
+
+**KELLNER:** Bitte sehr, hier ist Ihre Zwiebelsuppe. Einen guten Appetit. Die Muscheln dauern etwa zwanzig Minuten.
+> 양파 수프 나왔습니다. 맛있게 드세요. 홍합은 이십 분쯤 걸려요.
+
+**HANNA:** Das passt. Wann schließt die Küche?
+> 괜찮아요. 주방은 몇 시에 닫나요?
+
+**KELLNER:** Um dreiundzwanzig Uhr, also viel Zeit.
+> 밤 열한 시요, 그러니 시간 충분해요.
+
+**HANNA:** Dann ist ja alles gut. Danke.
+> 그럼 다 좋네요. 고마워요.
+
+**KELLNER:** Hat es Ihnen denn geschmeckt?
+> 맛있게 드셨나요?
+
+**HANNA:** Ausgezeichnet. Darf ich um die Rechnung bitten? Kann ich mit Karte zahlen?
+> 아주 훌륭했어요. 계산서 부탁드려요. 카드로 결제할 수 있나요?
+
+**KELLNER:** Karte geht problemlos. Das macht eben achtunddreißig Euro fünfzig.
+> 카드 문제없어요. 38유로 50센트예요.
+
+**KELLNER:** Das Trinkgeld können Sie am Gerät eingeben, wenn Sie mögen.
+> 팁은 원하시면 단말기에 입력하세요.
+
+**HANNA:** Dann runde ich auf vierzig auf.
+> 그럼 40유로로 올릴게요.
+
+**KELLNER:** Vielen Dank! Einen schönen Abend noch.
+> 감사합니다! 좋은 저녁 보내세요.
+
+**HANNA:** Danke, Ihnen auch. Auf Wiedersehen.
+> 감사해요, 그쪽도요. 안녕히 계세요.
 
 ## Szene 6 — Straßen und Metro, Brüssel · später Abend, 거리·지하철 (전화 중)
 
-**HANNA:** Yusuf, ich bin aus dem Restaurant raus. Ich habe den Verdacht, dass mir jemand folgt, und ich will das sauber prüfen, statt mir etwas einzureden. Bleib bitte dran und sag mir nur, was du aus der Ferne siehst.
-> 유수프, 식당에서 나왔어. 누가 따라오는 것 같은 의심이 들어서 착각하는 대신 깔끔하게 확인하고 싶어. 계속 통화하고, 멀리서 보이는 것만 알려 줘.
+**HANNA:** Yusuf, ich bin raus. Mir folgt wohl jemand, glaube ich.
+> 유수프, 나왔어. 누가 날 따라오는 것 같아.
 
-**YUSUF:** Ich bin dran. Ich sehe nur deinen Standort, mehr nicht. Beschreib mir, was dich stutzig gemacht hat. Beim Aufstehen im Restaurant, was war das?
-> 연결돼 있어. 난 네 위치만 보여. 뭐가 이상했는지 설명해 줘. 식당에서 일어날 때 뭐였어?
+**HANNA:** Ich will das sauber prüfen, also bleib bitte dran.
+> 깔끔하게 확인하고 싶어. 끊지 말고 있어 줘.
 
-**HANNA:** Ein Mann in einem grauen Mantel saß schräg gegenüber und hat nichts gegessen, nur einen Kaffee getrunken, und das über eine Stunde. Als ich aufgestanden bin, hat er seine Rechnung verlangt. Ich habe ihn schon im Foyer des Forums gesehen, aber da dachte ich: Zufall.
-> 회색 코트의 남자가 비스듬히 맞은편에 앉아 있었는데 아무것도 안 먹고 커피만 한 시간 넘게 마셨어. 내가 일어나자 계산서를 요청했고. 포럼 로비에서도 본 적이 있지만 그땐 우연이라고 생각했어.
+**YUSUF:** Ich bin dran. Was hat dich denn stutzig gemacht?
+> 있어. 뭐가 수상했어?
 
-**YUSUF:** Das ist schon einmal zweimal. Die Regel kennst du: Einmal ist Zufall, zweimal ist Zufall mit Interesse, dreimal ist ein Auftrag. Such dir einen dritten Ort, der nicht auf deinem Weg liegt.
-> 벌써 두 번이네. 규칙 알지? 한 번은 우연, 두 번은 관심 있는 우연, 세 번은 임무야. 네 경로에 없는 세 번째 장소를 찾아.
+**HANNA:** Ein Mann im grauen Mantel saß schräg gegenüber. Er hat nichts gegessen, nur Kaffee getrunken, über eine Stunde lang.
+> 회색 코트 입은 남자가 비스듬히 맞은편에 앉아 있었어. 아무것도 안 먹고 커피만 한 시간 넘게 마셨어.
 
-**HANNA:** Ich gehe jetzt langsam die Rue Neuve hinunter. An dem Schaufenster des Schuhgeschäfts bleibe ich kurz stehen und sehe in die Spiegelung. Da, ich sehe auf der anderen Straßenseite wieder den grauen Mantel.
-> 지금 뇌브 거리를 천천히 내려가고 있어. 신발 가게 쇼윈도 앞에서 잠깐 멈춰서 반사를 봐. 저기, 길 건너편에 회색 코트가 또 보여.
+**YUSUF:** Und dann?
+> 그다음엔?
 
-**YUSUF:** Bleib ruhig. Mach nichts Dramatisches, keinen Sprint, keine Wende. Eine Auffälligkeit ist ein Hinweis, kein Beweis. Ändere jetzt deine Straßenseite, in einem normalen Tempo, wie jemand, der es sich anders überlegt hat.
-> 침착해. 극적인 건 하지 마, 전력 질주도 급회전도 안 돼. 이상한 점은 단서이지 증거는 아니야. 지금 길 쪽을 평범한 속도로 바꿔, 마음이 바뀐 사람처럼.
+**HANNA:** Als ich ging, wollte er auch schon zahlen.
+> 내가 나가려니까 그도 계산을 하려 했어.
 
-**HANNA:** Ich wechsle die Seite am Zebrastreifen. Ich schaue nicht zurück, sondern nutze die Scheibe eines parkenden Busses. Er hat die Seite nicht gewechselt, ist aber stehen geblieben und tut so, als würde er sein Telefon prüfen.
-> 횡단보도에서 길을 건너. 뒤돌아보지 않고 주차된 버스의 유리창을 이용해. 그는 길을 바꾸지 않았지만 멈춰 서서 전화기를 확인하는 척하고 있어.
+**YUSUF:** Hast du ihn schon mal gesehen?
+> 전에 본 적 있어?
 
-**YUSUF:** Das passt. Jetzt leg einen Haken ein, der nicht auffällt, zum Beispiel einen Kiosk oder eine Apotheke. Wer dir folgt, muss sich entscheiden: reingehen, vorbeigehen oder warten. Jede Wahl verrät ihn.
-> 맞네. 이제 눈에 띄지 않게 한 번 꺾어. 가판대나 약국 같은 데. 널 따라오는 사람은 결정해야 해, 들어오거나 지나가거나 기다리거나. 어떤 선택이든 그를 드러내.
+**HANNA:** Ja, im Foyer. Ich dachte: Zufall.
+> 응, 로비에서. 우연이라 생각했어.
 
-**HANNA:** Da vorn ist eine Apotheke, noch geöffnet. Ich gehe hinein, kaufe Kopfschmerztabletten und beobachte die Tür im Spiegel am Regal. Fünf Minuten sollten reichen.
-> 앞에 아직 열린 약국이 있어. 들어가서 두통약을 사고 선반 거울로 문을 관찰할게. 5분이면 충분할 거야.
+**YUSUF:** Dann sind es schon zwei. Du kennst die Regel: Zweimal ist Zufall mit Interesse, dreimal ist ein Auftrag.
+> 그럼 벌써 두 번이네. 규칙 알지. 두 번이면 관심 있는 우연, 세 번이면 임무야.
 
-**YUSUF:** Gut. Ich schaue mir derweil die Metro-Fahrpläne an. Von dort aus ist die nächste Haltestelle De Brouckère, vierhundert Meter. Dort fahren mehrere Linien ab.
-> 좋아. 나는 그동안 지하철 시간표를 볼게. 거기서 가장 가까운 정거장은 드 브루케르, 400미터야. 거기선 여러 노선이 출발해.
+**YUSUF:** Such dir also einen dritten Ort abseits deiner Route.
+> 네 경로에서 벗어난 세 번째 장소를 찾아.
 
-**HANNA:** Ich bin wieder draußen. Der graue Mantel ist weg, aber vor dem Café auf der Ecke steht jetzt eine Frau mit rotem Schal, die ich vorhin in der Rue Neuve schon gesehen habe. Das ist die dritte Begegnung, wenn auch eine andere Person.
-> 다시 밖이야. 회색 코트는 사라졌지만 모퉁이 카페 앞에 아까 뇌브 거리에서 본 빨간 목도리의 여자가 서 있어. 다른 사람이지만 이건 세 번째 마주침이야.
+**HANNA:** Ich gehe langsam die Rue Neuve hinunter. Am Schuhgeschäft bleibe ich stehen und sehe in die Spiegelung.
+> 천천히 뤼 뇌브를 내려가는 중이야. 신발 가게 앞에 멈춰서 반사된 모습을 볼게.
 
-**YUSUF:** Dann ist es keine Einzelperson, sondern ein Team, vermutlich zwei oder drei. Das ist eine andere Qualität. Nimm die Metro, steig aber erst im letzten Moment ein, bevor die Türen schließen.
-> 그럼 한 명이 아니라 팀이야, 아마 두 명이나 세 명. 질이 다른 문제네. 지하철을 타되 문이 닫히기 직전에 마지막 순간에 올라타.
+**HANNA:** Da, wieder der graue Mantel, gegenüber.
+> 저기, 맞은편에 또 회색 코트야.
 
-**HANNA:** Ich stehe auf dem Bahnsteig. Die Frau mit dem roten Schal ist hinter mir die Treppe heruntergekommen und steht jetzt etwa zehn Meter entfernt am Fahrkartenautomaten.
-> 승강장에 서 있어. 빨간 목도리 여자가 내 뒤로 계단을 내려와서 지금 10미터쯤 떨어진 자동판매기 앞에 서 있어.
+**YUSUF:** Bleib ruhig. Auffällig ist doch noch kein Beweis.
+> 침착해. 눈에 띈다고 증거는 아니야.
 
-**YUSUF:** Die Bahn nach Westen kommt in zwei Minuten. Steig ein, fahre eine Station, steig aus, warte auf die nächste Bahn in Gegenrichtung und fahr zurück zum Zentrum. Wer dir folgt, muss mit.
-> 서쪽행 열차가 2분 뒤에 와. 타고 한 정거장 간 다음 내려서 반대 방향 다음 열차를 기다렸다가 중심가로 돌아가. 따라오는 사람은 같이 움직여야 해.
+**YUSUF:** Wechsle die Straßenseite, in normalem Tempo, wie jemand, der es sich anders überlegt hat.
+> 평범한 속도로 길을 건너. 마음을 바꾼 사람처럼.
 
-**HANNA:** Die Türen schließen sich gerade. Ich bin eingestiegen, die Frau auch, aber in einen anderen Wagen. Gut, dass du das Muster erkannt hast.
-> 문이 지금 닫히고 있어. 나는 탔고, 여자도 탔어, 다른 칸이지만. 패턴을 알아봐 줘서 다행이야.
+**HANNA:** Ich wechsle am Zebrastreifen die Seite und nutze die Scheibe eines Busses.
+> 횡단보도에서 건너면서 버스 유리를 이용할게.
 
-**YUSUF:** Nächste Station, steig aus. Und dann sag mir, ob jemand mit dir aussteigt.
-> 다음 정거장에서 내려. 그리고 누가 같이 내리는지 말해 줘.
+**HANNA:** Er wechselt nicht, bleibt aber stehen und prüft sein Telefon.
+> 그는 안 건너고 멈춰 서서 전화기를 확인해.
 
-**HANNA:** Ich bin ausgestiegen. Die Frau ist sitzen geblieben, aber ein Mann in einer blauen Jacke ist mit mir ausgestiegen und telefoniert jetzt, ohne zu sprechen. Das ist der Zweite, und er ist anders gekleidet.
-> 내렸어. 여자는 그대로 앉아 있었지만 파란 재킷의 남자가 나와 함께 내려서 말없이 통화하는 시늉을 하고 있어. 두 번째 사람이고 옷차림이 달라.
+**YUSUF:** Gut, das passt. Jetzt leg unauffällig einen Haken ein, zum Beispiel in eine Apotheke.
+> 맞아. 이제 눈에 안 띄게 꺾어 돌아, 약국 같은 데로.
 
-**YUSUF:** Dann haben wir Gewissheit: Du wirst begleitet, von mindestens drei Leuten. Das war kein Zufall, und es ist keine Streife der Polizei. Fahr in dein Hotel, ohne Eile, und nimm die Hotellobby als sicheren Ort.
-> 그럼 확실해졌어. 최소 세 사람이 널 따라붙고 있어. 우연이 아니고 경찰 순찰도 아니야. 서두르지 말고 호텔로 가, 호텔 로비를 안전한 장소로 삼아.
+**YUSUF:** Wer dir folgt, muss sich eben entscheiden. Jede Wahl verrät ihn.
+> 따라오는 사람은 선택해야 해. 어떤 선택이든 드러나.
 
-**HANNA:** Ich nehme die Gegenbahn. Wenn sie mir auch dorthin folgen, haben wir ihre Gesichter. Und morgen früh spreche ich mit Vermeulen, die weiß vielleicht, wer sich für das Forum interessiert.
-> 반대편 열차를 탈게. 거기까지 따라오면 얼굴을 확보하는 거고. 내일 아침엔 페르뮐렌과 이야기할 건데, 그분이라면 누가 이 포럼에 관심이 있는지 알 수도 있어.
+**HANNA:** Na, da vorn ist eine Apotheke. Ich gehe rein und beobachte die Tür.
+> 저 앞에 약국이 있어. 들어가서 문을 지켜볼게.
 
-**YUSUF:** Gut. Und schreib alles auf, was du gesehen hast, mit Uhrzeit, Ort, Kleidung. Die Beschreibung von heute Abend wird später das Wichtigste.
-> 좋아. 본 것은 전부 적어 둬, 시각, 장소, 옷차림까지. 오늘 저녁의 묘사가 나중에 가장 중요해질 거야.
+**HANNA:** Fünf Minuten sollten reichen.
+> 오 분이면 충분할 거야.
+
+**YUSUF:** Gut. Ich schaue mir Fahrpläne an.
+> 좋아. 난 시간표를 볼게.
+
+**HANNA:** Wieder draußen. Der graue Mantel ist tatsächlich weg.
+> 다시 밖이야. 회색 코트는 사라졌어.
+
+**HANNA:** Aber vor dem Café steht eine Frau mit rotem Schal.
+> 그런데 카페 앞에 빨간 목도리를 한 여자가 서 있어.
+
+**YUSUF:** Hast du sie schon mal gesehen?
+> 그 여자 전에 본 적 있어?
+
+**HANNA:** Ja, vorhin in der Rue Neuve.
+> 응, 아까 뤼 뇌브에서.
+
+**YUSUF:** Dann ist es also ein Team. Das ist eine andere Qualität.
+> 그럼 팀이야. 차원이 다른 얘기지.
+
+**YUSUF:** Nimm die Metro, steig erst kurz vor Türschluss ein.
+> 지하철을 타되 문 닫히기 직전에 타.
+
+**HANNA:** Ich stehe auf dem Bahnsteig. Die Frau steht zehn Meter entfernt.
+> 승강장에 있어. 그 여자는 십 미터쯤 떨어져 있어.
+
+**YUSUF:** Die Bahn kommt gleich. Fahr eine Station, steig aus, nimm die Gegenbahn.
+> 열차가 곧 와. 한 정거장 가서 내려 반대편 열차를 타.
+
+**HANNA:** Ich bin drin, die Frau auch, aber im anderen Wagen.
+> 나 탔어, 그 여자도 탔는데 다른 칸이야.
+
+**YUSUF:** Nächste Station aussteigen. Wer kommt mit?
+> 다음 역에서 내려. 누가 같이 내려?
+
+**HANNA:** Ein Mann in Blau steigt aus.
+> 파란 옷 남자가 내려.
+
+**YUSUF:** Und die Frau?
+> 그 여자는?
+
+**HANNA:** Die Frau bleibt sitzen. Das ist der Zweite.
+> 여자는 앉은 채야. 이 사람이 두 번째야.
+
+**YUSUF:** Dann ist es klar, ja: Du wirst begleitet, von mindestens drei Leuten.
+> 그럼 확실해. 넌 적어도 세 명에게 따라붙음을 당하고 있어.
+
+**YUSUF:** Fahr einfach ohne Eile ins Hotel. Die Lobby ist sicher.
+> 서두르지 말고 호텔로 가. 로비는 안전해.
+
+**HANNA:** Ich nehme dann mal die Gegenbahn. Morgen früh spreche ich mit Vermeulen.
+> 반대 열차를 탈게. 내일 아침 베르뮬렌과 얘기할 거야.
+
+**YUSUF:** Gut. Und schreib alles auf, mit Uhrzeit und Ort.
+> 좋아. 그리고 시간과 장소까지 전부 적어 둬.
 
 ## Szene 7 — Hotellobby und Zimmer · Nacht, 호텔 로비와 방
 
-**REZEPTIONISTIN:** Guten Abend, Frau Becker. Sie sind spät dran. Ich hoffe, der Abend war schön. Hier ist Ihr Schlüssel, und eine Nachricht für Sie ist angekommen.
-> 안녕하세요, 베커 씨. 늦으셨네요. 즐거운 저녁이셨기를 바랍니다. 여기 열쇠가 있고, 메시지도 하나 와 있습니다.
+**REZEPTIONISTIN:** Na, Sie sind aber spät dran.
+> 어머, 정말 늦으셨네요.
 
-**HANNA:** Danke. Von wem kam die Nachricht, und wer hat sie abgegeben?
-> 고마워요. 누구한테서 온 메시지고, 누가 맡겼나요?
+**REZEPTIONISTIN:** Hier ist Ihr Schlüssel. Ihr Zimmer ist übrigens bis Freitag reserviert, und eine Nachricht ist da.
+> 열쇠 여기 있어요. 참, 방은 금요일까지 예약돼 있고 메시지도 와 있어요.
 
-**REZEPTIONISTIN:** Ein Herr hat sie abgegeben, kurz vor dem Dienstwechsel. Er hat keinen Namen genannt, nur gesagt, Sie würden es verstehen. Hier ist der Umschlag.
-> 교대 직전에 한 신사분이 맡기셨어요. 이름은 말하지 않고 아시게 될 거라고만 했어요. 봉투 여기 있습니다.
+**HANNA:** Danke. Von wem denn?
+> 고마워요. 누구한테서요?
 
-**HANNA:** Wie sah der Herr aus, wenn ich fragen darf?
-> 실례지만 그 신사분은 어떻게 생겼나요?
+**REZEPTIONISTIN:** Ein Herr, aber er hat keinen Namen genannt.
+> 한 신사분이요, 이름은 말하지 않았어요.
 
-**REZEPTIONISTIN:** Groß, grauer Mantel, Mitte fünfzig, sehr höflich. Er sprach mit leichtem deutschen Akzent. Ist etwas nicht in Ordnung?
-> 키가 크고 회색 코트에 50대 중반, 아주 정중했어요. 가벼운 독일어 억양이었고요. 무슨 문제가 있나요?
+**REZEPTIONISTIN:** Sie würden es verstehen, sagte er. Hier ist der Umschlag.
+> 보면 아실 거라고 했어요. 봉투 여기 있어요.
 
-**HANNA:** Nein, alles gut, ich kenne ihn nur flüchtig. Dürfte ich Sie bitten, bis morgen früh niemandem meine Zimmernummer zu nennen?
-> 아니요, 괜찮아요, 그냥 안면만 있는 분이에요. 내일 아침까지 누구에게도 제 방 번호를 알려 주지 않도록 부탁해도 될까요?
+**HANNA:** Wie sah der Herr denn aus?
+> 그 신사분은 어떻게 생겼어요?
 
-**REZEPTIONISTIN:** Selbstverständlich, das ist ohnehin unsere Regel. Gute Nacht, Frau Becker.
-> 물론입니다, 어차피 저희 규칙이에요. 안녕히 주무세요, 베커 씨.
+**REZEPTIONISTIN:** Er war groß, trug einen grauen Mantel und war sehr höflich.
+> 키가 크고 회색 코트를 입었고 아주 공손했어요.
 
-**HANNA:** Yusuf, ich bin im Zimmer, der Umschlag enthält eine Karte: «Ein Szenario hat immer mehrere Leser. Gute Reise. L. F.» Das ist Falks Handschrift, jedenfalls sein Kürzel.
-> 유수프, 방에 들어왔어. 봉투 안에 카드가 있어. «시나리오에는 항상 독자가 여럿 있습니다. 좋은 여행 되세요. L. F.» 팔크의 글씨야, 적어도 그의 약자야.
+**REZEPTIONISTIN:** Ist denn etwas nicht in Ordnung?
+> 무슨 문제 있나요?
 
-**YUSUF:** Das ist keine Drohung, das ist ein Hinweis. Er will, dass du weißt, dass er dich bemerkt hat. Das ist Psychologie, nicht Gewalt. Aber es zeigt, dass du für ihn interessant bist.
-> 협박이 아니라 암시야. 네가 눈에 띈다는 걸 네가 알게 하려는 거야. 폭력이 아니라 심리전이지. 하지만 네가 그에게 흥미로운 사람이라는 건 보여 줘.
+**HANNA:** Nein, alles gut, ich kenne ihn ja nur flüchtig.
+> 아뇨, 괜찮아요, 아는 사람이에요.
 
-**HANNA:** Oder er will, dass ich bleibe, weil er etwas zeigen will. Ich werde nicht abreisen. Aber ab sofort kein Alleingang mehr, keine ungeplanten Wege, nur dieselben zwei Routen.
-> 아니면 뭔가 보여 주고 싶어서 내가 머물기를 바라는 거고. 떠나지 않을 거야. 다만 지금부터는 단독 행동 없이, 계획에 없던 길도 없이 같은 두 경로만 다닐 거야.
+**HANNA:** Bitte nennen Sie bis morgen niemandem meine Zimmernummer.
+> 내일까지 누구에게도 제 방 번호를 알려 주지 마세요.
 
-**YUSUF:** Gut. Ich stelle morgen früh eine Liste zusammen, wer für Falks Verein, für die Stiftung oder die Beratungsfirma in Brüssel arbeitet. Vielleicht kommen wir dem Team auf die Spur. Und Konrad weiß Bescheid, er ruft dich um halb acht an.
-> 좋아. 내일 아침 브뤼셀에서 팔크 쪽 단체, 재단, 컨설팅 회사에서 일하는 사람 목록을 만들게. 그 팀에 대한 단서가 나올지도 몰라. 그리고 콘라트가 알고 있어, 7시 반에 전화할 거야.
+**REZEPTIONISTIN:** Selbstverständlich, das ist eh unsere Regel. Gute Nacht.
+> 물론이죠. 안녕히 주무세요, 베커 씨.
 
-**HANNA:** Danke, Yusuf. Es ist ein seltsames Gefühl, wenn man merkt, dass man nicht beobachtet, sondern beobachtet wird. Aber so ist der Beruf.
-> 고마워, 유수프. 내가 관찰하는 게 아니라 관찰당하는 걸 알게 되는 건 이상한 기분이야. 하지만 이게 이 일이지.
+**HANNA:** Yusuf, ich bin im Zimmer. Im Umschlag ist eine Karte.
+> 유수프, 방에 들어왔어. 봉투 안에 카드가 있어.
+
+**HANNA:** «Ein Szenario hat immer mehrere Leser. Gute Reise. L. F.» Das ist Falks Kürzel.
+> «시나리오에는 늘 독자가 여럿 있다. 좋은 여행 되길. L. F.» 팔크의 약자야.
+
+**YUSUF:** Das ist doch keine Drohung.
+> 이건 협박이 아니야.
+
+**YUSUF:** Er will, dass du weißt: Er hat dich bemerkt. Das ist Psychologie, keine Gewalt.
+> 네가 알아채길 바라는 거지, 자기가 널 알아봤다는 걸. 폭력이 아니라 심리전이야.
+
+**HANNA:** Oder er will halt, dass ich bleibe. Ich reise nicht ab.
+> 아니면 내가 남길 바라는 거겠지. 난 떠나지 않아.
+
+**HANNA:** Aber ab jetzt gehe ich auf Nummer sicher, nur zwei feste Routen.
+> 하지만 이제부턴 안전하게 갈게, 정해진 두 경로만.
+
+**YUSUF:** Gut so. Morgen erstelle ich eine Liste von Falks Leuten in Brüssel.
+> 좋아. 내일 브뤼셀에 있는 팔크 쪽 사람들 명단을 만들게.
+
+**YUSUF:** Vielleicht finden wir das Team. Konrad weiß Bescheid, er ruft um halb acht an.
+> 팀을 찾을지도 몰라. 콘라트도 알고 있고, 일곱 시 반에 전화할 거야.
+
+**HANNA:** Schon seltsam, selbst beobachtet zu werden.
+> 묘하긴 하네, 내가 관찰당하다니.
+
+**YUSUF:** Ich weiß, so ist der Beruf. Schlaf ein bisschen.
+> 알아, 직업이 그렇지. 좀 자 둬.
+
+**HANNA:** Mache ich. Gute Nacht.
+> 그럴게. 잘 자.
 
 ## Szene 8 — Hotelzimmer 612 · früher Morgen, 콘라트와의 아침 통화
 
-**KONRAD:** Guten Morgen, Hanna. Yusuf hat mir alles berichtet. Zuerst die wichtigste Frage: Wie geht es dir? Hast du überhaupt geschlafen?
-> 좋은 아침, 한나. 유수프에게 전부 들었다. 가장 중요한 질문부터. 어떠냐? 잠은 잤니?
+**KONRAD:** Guten Morgen, Hanna. Yusuf hat mir alles berichtet. Hast du geschlafen?
+> 좋은 아침, 한나. 유수프한테 다 들었어. 잤어?
 
-**HANNA:** Zwei, drei Stunden. Es geht mir gut, Konrad, wirklich. Ich ärgere mich nur, dass ich es nicht früher bemerkt habe. Der graue Mantel war schon im Foyer da.
-> 두세 시간요. 정말 괜찮아요, 콘라트. 더 일찍 알아채지 못한 게 화가 날 뿐이에요. 회색 코트는 로비에도 이미 있었어요.
+**HANNA:** Zwei, drei Stunden. Es geht schon.
+> 두세 시간요. 괜찮아요.
 
-**KONRAD:** Du hast es rechtzeitig bemerkt, und du hast es richtig überprüft. Das ist das, was zählt. Ein Beobachter, der nach dem dritten Mal die Strecke ändert, hat meist schon gewonnen. Wie viele waren es?
-> 제때 알아챘고 올바르게 확인했다. 중요한 건 그거다. 세 번째에 경로를 바꾸는 관찰자는 대개 이미 이긴 거다. 몇 명이었지?
+**HANNA:** Ich ärgere mich eben nur. Der Mantel war schon im Foyer.
+> 그냥 화가 나요. 그 코트가 이미 로비에 있었거든요.
 
-**HANNA:** Mindestens drei, davon eine Frau mit rotem Schal und ein Mann in blauer Jacke. Falk hat mir anschließend eine Karte ins Hotel schicken lassen, sehr höflich, sehr deutlich.
-> 최소 세 명이에요. 빨간 목도리의 여자와 파란 재킷의 남자 등이요. 팔크가 그 뒤에 호텔로 카드를 보내게 했어요, 아주 정중하고 아주 분명하게요.
+**KONRAD:** Du hast es ja rechtzeitig bemerkt. Das zählt.
+> 제때 알아챘어. 그게 중요해.
 
-**KONRAD:** Dann hat er ein Interesse daran, dass du seine Aufmerksamkeit spürst. Das heißt: Er hat etwas zu verbergen, oder er will dich testen. Beides ist für uns nützlich. Willst du abbrechen?
-> 그럼 그는 네가 자신의 관심을 느끼길 원한다. 즉 숨길 게 있거나 너를 시험하고 싶은 거다. 둘 다 우리에게 유용하다. 중단하고 싶니?
+**KONRAD:** Zweimal ist Zufall mit Interesse. Wer dann einen Haken einlegt, hat meist schon gewonnen.
+> 두 번이면 관심 있는 우연이지. 그때 꺾어 도는 사람이 대개 이미 이긴 거야.
 
-**HANNA:** Nein. Vermeulen hat mir gerade angedeutet, dass sie ein Papier hat, das mit dem Szenario zu tun hat. Ich möchte bis morgen Abend bleiben.
-> 아니요. 페르뮐렌이 방금 시나리오와 관련된 문서가 있다고 암시했어요. 내일 저녁까지 머무르고 싶어요.
+**HANNA:** Ich habe ihn in der Spiegelung eines Schaufensters gesehen.
+> 쇼윈도에 비친 모습으로 그를 봤어요.
 
-**KONRAD:** Einverstanden, mit zwei Bedingungen. Erstens: nur öffentliche Orte, keine Wege, die du nicht vorher mit Yusuf besprochen hast. Zweitens: Du meldest dich um zwanzig Uhr und um zweiundzwanzig Uhr bei mir, auch wenn nichts passiert.
-> 동의한다, 두 가지 조건으로. 첫째, 공개된 장소만, 유수프와 미리 상의하지 않은 길은 가지 않는다. 둘째, 아무 일이 없어도 오후 8시와 10시에 나에게 보고한다.
+**KONRAD:** Wie viele waren es denn überhaupt?
+> 몇 명이었어?
 
-**HANNA:** Verstanden. Und was ist mit Judith? Wir brauchen für das Papier eine saubere Beschaffung, sonst nützt es uns vor Gericht nichts.
-> 알겠어요. 유디트는요? 그 문서는 깨끗하게 입수해야 해요, 안 그러면 법정에서 쓸모가 없어요.
+**HANNA:** Mindestens drei, ja, mit rotem Schal und blauer Jacke.
+> 적어도 세 명이요, 빨간 목도리와 파란 재킷이요.
 
-**KONRAD:** Ich rufe sie heute Vormittag an. Sie soll prüfen, ob ein Auskunftsersuchen an die europäische Behörde möglich ist. Aber das wird nicht schnell gehen, also rechne damit, dass du morgen nur schauen darfst.
-> 오늘 오전에 전화하겠다. 유럽 기관에 정보 제공 요청이 가능한지 검토하게 하마. 하지만 빠르진 않을 테니 내일은 보기만 할 수 있다고 생각해라.
+**HANNA:** Und Falk hat mir doch eine Karte ins Hotel gebracht.
+> 그리고 팔크가 호텔로 카드를 보냈어요.
 
-**HANNA:** Schauen reicht fürs Erste. Ich merke mir die Nummer, die Struktur und den Verteiler. Das Übrige holen wir später rechtmäßig.
-> 우선은 보는 것으로 충분해요. 번호와 구조와 배포 명단을 외워 둘게요. 나머지는 나중에 합법적으로 가져오죠.
+**KONRAD:** Dann will er, dass du ihn spürst. Er verbirgt etwas oder testet dich.
+> 그럼 널 느끼게 하려는 거야. 뭘 숨기거나 널 시험하는 거지.
 
-**KONRAD:** Gut so. Und Hanna, eine Sache noch: Du bist dort nicht allein. Vergiss das nicht, auch wenn die Straße leer ist. Ich bin froh, dass du so gewissenhaft arbeitest.
-> 좋다. 그리고 한나, 한 가지 더. 너는 거기서 혼자가 아니다. 길이 비어 있어도 잊지 마라. 네가 그렇게 성실하게 일해서 기쁘다.
+**KONRAD:** Beides ist für uns eigentlich nützlich. Willst du abbrechen?
+> 둘 다 우리한테 유용해. 중단하고 싶어?
 
-**HANNA:** Danke, Konrad. Ich melde mich um zwanzig Uhr.
-> 고마워요, 콘라트. 오후 8시에 보고할게요.
+**HANNA:** Nein. Ich treffe gleich Frau Vermeulen, sie weiß mehr.
+> 아니요. 곧 베르뮬렌 씨를 만나요, 더 알고 있어요.
+
+**HANNA:** Ich möchte bis morgen Abend bleiben.
+> 내일 저녁까지 있고 싶어요.
+
+**KONRAD:** Einverstanden, aber mit zwei Bedingungen. Erstens nur öffentliche Orte, die Yusuf kennt.
+> 동의해, 대신 조건이 둘이야. 첫째, 유수프가 아는 공공장소만.
+
+**HANNA:** Klar, nur öffentliche Orte.
+> 알겠어요, 공공장소만요.
+
+**KONRAD:** Zweitens meldest du dich um zwanzig und zweiundzwanzig Uhr, auch wenn nichts passiert.
+> 둘째, 아무 일 없어도 스무 시와 스물두 시에 연락해.
+
+**HANNA:** Und Judith? Falls Vermeulen etwas zeigt, brauchen wir eine rechtmäßige Quelle.
+> 유디트는요? 베르뮬렌이 뭔가 보여 주면 합법적인 출처가 필요해요.
+
+**HANNA:** Sonst nützt es vor Gericht nichts.
+> 안 그러면 법정에서 쓸모없어요.
+
+**KONRAD:** Ich rufe sie heute an. Sie prüft ein Auskunftsersuchen.
+> 오늘 전화할게. 정보 요청을 검토해 달라고.
+
+**KONRAD:** Das dauert halt. Morgen darfst du wohl nur schauen.
+> 시간이 걸려. 내일은 아마 보기만 할 수 있을 거야.
+
+**HANNA:** Schauen reicht erst mal. Ich merke mir Nummer und Verteiler.
+> 우선은 보는 걸로 충분해요. 번호와 배포 대상자 명단을 외울게요.
+
+**HANNA:** Den Rest holen wir rechtmäßig später.
+> 나머지는 나중에 합법적으로 확보하고요.
+
+**KONRAD:** Gut so. Und denk dran: Du bist dort nicht allein.
+> 좋아. 그리고 잊지 마, 넌 거기서 혼자가 아니야.
+
+**KONRAD:** Ich bin froh, dass du so gewissenhaft bist.
+> 네가 이렇게 꼼꼼해서 다행이야.
+
+**HANNA:** Danke. Ich melde mich dann, klar.
+> 고마워요. 그때 연락드릴게요, 물론이죠.
 
 ## Szene 9 — Café in der Rue du Marché · Morgen, 시장 거리 작은 카페
 
-**VERMEULEN:** Guten Morgen, Frau Becker. Sie sind pünktlich, das gefällt mir. Ich habe uns zwei Croissants bestellt, Sie sehen aus, als hätten Sie schlecht geschlafen.
-> 좋은 아침입니다, 베커 씨. 시간을 잘 지키시네요, 마음에 들어요. 크루아상 두 개를 시켰어요. 잠을 잘 못 주무신 얼굴이네요.
+**VERMEULEN:** Guten Morgen. Sie sind pünktlich, das gefällt mir.
+> 좋은 아침이에요. 시간을 잘 지키시네요, 마음에 들어요.
 
-**HANNA:** Danke, das trifft es genau. Es war eine unruhige Nacht. Ich werde dazu später etwas sagen, aber zuerst: Haben Sie gestern Abend noch Herrn Falk gesehen?
-> 고맙습니다, 정확히 맞아요. 뒤척인 밤이었어요. 그건 나중에 말씀드리고, 먼저요. 어제 저녁 팔크 박사를 더 보셨나요?
+**VERMEULEN:** Ich habe uns übrigens zwei Croissants bestellt. Sie sehen müde aus.
+> 크루아상 두 개 시켰어요. 피곤해 보여요.
 
-**VERMEULEN:** Ja, beim Empfang. Er hat mit vielen Leuten gesprochen, aber auffallend lange mit einem jungen Mann aus Deutschland, den ich nicht kannte. Dünner Bart, sehr korrekte Haltung, Typ Vereinssprecher.
-> 네, 리셉션에서요. 많은 사람과 이야기했는데, 제가 모르는 독일 청년과 눈에 띄게 오래 이야기했어요. 얇은 수염에 자세가 아주 반듯하고, 단체 대변인 같은 인상이었죠.
+**HANNA:** Stimmt, es war eine unruhige Nacht.
+> 맞아요, 불안한 밤이었어요.
 
-**HANNA:** Wie kamen Sie darauf, dass er zu einem Verein gehört?
-> 그가 단체 소속이라는 건 어떻게 생각하셨나요?
+**HANNA:** Haben Sie Herrn Falk gestern eigentlich noch gesehen?
+> 어제 팔크 박사를 보셨나요?
 
-**VERMEULEN:** Er trug ein Abzeichen, klein, am Revers, mit einem blauen Dreieck. Ich habe es mir gemerkt, weil ich das Muster nicht kenne. Falk hat ihn vorgestellt als einen Gast aus Brandenburg.
-> 옷깃에 작은 배지를 달고 있었어요, 파란 삼각형이요. 그 무늬를 몰라서 기억해 뒀죠. 팔크가 그를 브란덴부르크에서 온 손님으로 소개했어요.
+**VERMEULEN:** Ja, beim Empfang. Er hat mit vielen Leuten gesprochen.
+> 네, 리셉션에서요. 많은 사람과 얘기했어요.
 
-**HANNA:** Danke, das ist für mich sehr wichtig. Darf ich Sie offen etwas fragen? Hat jemand in Ihrem Haus Falks Szenarien verwendet, um eine Beschaffung vorzubereiten?
-> 감사합니다, 저에게 아주 중요해요. 솔직하게 하나 여쭤도 될까요? 귀하의 기관에서 누군가 조달을 준비하려고 팔크의 시나리오를 사용했나요?
+**VERMEULEN:** Lange sogar, mit einem jungen Mann aus Deutschland.
+> 오래요, 독일에서 온 젊은 남자와요.
 
-**VERMEULEN:** Das darf ich nicht beantworten, nicht einmal gegenüber einer deutschen Kollegin. Aber ich darf Ihnen sagen, wie ich arbeite. Wenn mir ein Dokument zweifelhaft erscheint, lege ich es nicht in die Akte, sondern in eine Mappe, die niemand lesen darf.
-> 그건 대답할 수 없어요, 독일 동료에게라도요. 하지만 제가 일하는 방식은 말씀드릴 수 있어요. 문서가 의심스러우면 서류철에 넣지 않고 아무도 읽을 수 없는 폴더에 넣어 둡니다.
+**HANNA:** Wie sah er aus?
+> 어떻게 생겼어요?
 
-**HANNA:** Und in dieser Mappe liegt im Moment etwas, das mit einem Szenario zu tun hat?
-> 그리고 지금 그 폴더에 시나리오와 관련된 뭔가가 있나요?
+**VERMEULEN:** Er hatte einen dünnen Bart und eine sehr korrekte Haltung.
+> 수염이 얇고 자세가 아주 반듯했어요.
 
-**VERMEULEN:** Ich habe ein Papier, das mir ein Bekannter überlassen hat, mit der Bitte, es zu prüfen. Es trägt den Stempel «Nur für den Verteiler» und eine Nummer. Ich habe es nicht in meinem Büro, sondern bei mir zu Hause. Der Titel beginnt mit «Blaue».
-> 지인이 검토해 달라며 건네준 문서가 하나 있어요. «배포 대상자 전용»이라는 도장과 번호가 있어요. 사무실이 아니라 집에 있고요. 제목은 «Blaue»로 시작해요.
+**HANNA:** Warum glauben Sie denn, er gehört zu einem Verein?
+> 왜 그가 협회 소속이라고 보셨어요?
 
-**HANNA:** «Blaue Lage». Habe ich recht?
-> «Blaue Lage». 맞나요?
+**VERMEULEN:** Er trug ein Abzeichen mit einem blauen Dreieck.
+> 파란 삼각형이 있는 배지를 달고 있었어요.
 
-**VERMEULEN:** Ich sage weder Ja noch Nein. Ich sage nur: Wenn Sie in Berlin jemanden finden, der rechtlich sauber an eine Kopie kommen kann, würde ich im Gegenzug nicht im Weg stehen. Aber das Dokument hat einen Haken, den ich Ihnen heute nicht erklären kann.
-> 맞다 아니다 말하지 않겠어요. 다만 베를린에서 법적으로 깨끗하게 사본을 입수할 수 있는 사람을 찾으신다면 저는 그 대가로 방해하지 않겠어요. 그런데 그 문서에는 오늘 설명드릴 수 없는 문제가 하나 있어요.
+**VERMEULEN:** Falk hat ihn übrigens als Gast aus Brandenburg vorgestellt.
+> 팔크가 브란덴부르크에서 온 손님이라고 소개했어요.
 
-**HANNA:** Welche Art von Haken? Rechtlich oder persönlich?
-> 어떤 종류의 문제죠? 법적인 건가요, 개인적인 건가요?
+**HANNA:** Das ist sehr wichtig für mich. Darf ich offen fragen?
+> 제겐 아주 중요해요. 솔직히 여쭤 봐도 될까요?
 
-**VERMEULEN:** Beides. Ich muss erst klären, ob ich es Ihnen überhaupt zeigen darf. Geben Sie mir bis morgen Abend, und kommen Sie bitte nicht allein. Ich habe das Gefühl, dass auch ich beobachtet werde.
-> 둘 다요. 먼저 제가 그걸 보여 드려도 되는지 확인해야 해요. 내일 저녁까지 시간을 주세요, 그리고 혼자 오지 마세요. 저도 감시당하는 느낌이 들어요.
+**HANNA:** Hat denn jemand bei Ihnen Falks Szenarien für eine Beschaffung benutzt?
+> 혹시 기관에서 팔크의 시나리오로 조달을 준비한 사람이 있나요?
 
-**HANNA:** Dann haben wir etwas gemeinsam. Ich bin gestern Abend von mindestens drei Personen begleitet worden. Wenn Sie wollen, treffen wir uns in der Hotellobby, dort ist es voller Zeugen.
-> 그럼 공통점이 하나 있네요. 어제 저녁 저는 적어도 세 사람이 동행했어요. 괜찮으시면 호텔 로비에서 만나요, 거기엔 증인이 많으니까요.
+**VERMEULEN:** Das darf ich nicht beantworten, auch Kollegen nicht.
+> 그건 대답할 수 없어요, 동료에게도요.
 
-**VERMEULEN:** Gut, die Lobby ist akzeptabel. Und, Frau Becker: Ich möchte nicht, dass es aussieht, als hätte ich Ihnen Amtsgeheimnisse zugespielt. Alles, was ich Ihnen zeige, müsste aus einer rechtmäßigen Quelle stammen.
-> 좋아요, 로비면 괜찮아요. 그리고 베커 씨, 제가 직무상 비밀을 넘겼다는 인상은 주고 싶지 않아요. 제가 보여 드리는 모든 것은 합법적인 출처에서 나온 것이어야 해요.
+**VERMEULEN:** Ich sage nur, wie ich arbeite: Zweifelhafte Dokumente kommen in eine Mappe, die niemand lesen darf.
+> 제 방식만 말해 줄게요. 의심스러운 문서는 아무도 못 읽는 서류철에 넣어요.
 
-**HANNA:** Verstanden. Ich schaffe das mit einer Anfrage über unser Ministerium und die zuständige Staatsanwaltschaft. Das dauert, aber es hält vor Gericht.
-> 알겠습니다. 저희 부처와 관할 검찰을 통한 요청으로 해결할 수 있어요. 시간은 걸리지만 법정에서도 버팁니다.
+**HANNA:** Und liegt dort gerade etwas zu einem Szenario?
+> 그럼 지금 거기 시나리오 관련 문서가 있나요?
 
-**VERMEULEN:** Dann bis morgen Abend. Essen Sie noch das Croissant, es ist das beste der Stadt.
-> 그럼 내일 저녁에 봐요. 크루아상은 드시고 가세요, 도시에서 제일 맛있어요.
+**VERMEULEN:** Ein Bekannter hat mir ein Papier zur Prüfung überlassen.
+> 아는 사람이 검토하라고 서류 하나를 맡겼어요.
+
+**VERMEULEN:** Es trägt den Stempel «Nur für den Verteiler» und eine Nummer.
+> «배포 대상자 전용» 도장과 번호가 있어요.
+
+**HANNA:** Und wo liegt es denn? In Ihrem Büro?
+> 어디 있어요? 사무실에요?
+
+**VERMEULEN:** Nein, bei mir zu Hause. Der Titel beginnt mit «Blaue».
+> 아뇨, 집에요. 제목은 «푸른»으로 시작해요.
+
+**HANNA:** «Blaue Lage». Habe ich da recht?
+> «푸른 상황». 맞죠?
+
+**VERMEULEN:** Ich sage weder Ja noch Nein. Besorgen Sie rechtlich sauber eine Kopie, stehe ich nicht im Weg.
+> 맞다 아니다 말 안 해요. 법적으로 깨끗하게 사본을 구하시면 막지 않을게요.
+
+**HANNA:** Gibt es dabei vielleicht ein Problem?
+> 그 문서에 문제가 있나요?
+
+**VERMEULEN:** Ja, einen Haken, den ich Ihnen heute nicht erklären kann.
+> 네, 오늘은 설명 못 할 걸림돌이 있어요.
+
+**HANNA:** Welcher Haken denn? Rechtlich oder persönlich?
+> 어떤 걸림돌요? 법적인 건가요, 개인적인 건가요?
+
+**VERMEULEN:** Beides. Ich muss klären, ob ich es zeigen darf. Geben Sie mir bis morgen Abend.
+> 둘 다요. 보여 드려도 되는지 확인해야 해요. 내일 저녁까지 시간을 주세요.
+
+**VERMEULEN:** Kommen Sie bitte nicht allein. Auch ich werde wohl begleitet.
+> 혼자 오지 마세요. 저도 아마 따라붙음을 당하고 있어요.
+
+**HANNA:** Dann haben wir etwas gemeinsam. Gestern Abend bin ich von drei Personen begleitet worden.
+> 우리 공통점이 있네요. 어젯밤 저는 세 명에게 따라붙음을 당했어요.
+
+**HANNA:** Treffen wir uns doch in der Hotellobby? Dort sind Zeugen.
+> 호텔 로비에서 만날까요? 거긴 증인이 있어요.
+
+**VERMEULEN:** Gut, die Lobby ist akzeptabel. Es soll nur nicht nach Amtsgeheimnissen aussehen.
+> 좋아요, 로비면 괜찮아요. 다만 직무상 비밀을 흘린 것처럼 보이면 안 돼요.
+
+**VERMEULEN:** Alles, was ich zeige, muss aus einer rechtmäßigen Quelle stammen.
+> 제가 보여 주는 건 모두 합법적인 출처에서 나와야 해요.
+
+**HANNA:** Verstanden. Ich frage über Ministerium und Staatsanwaltschaft an. Das dauert, aber es hält vor Gericht.
+> 알겠어요. 부처와 검찰을 통해 요청할게요. 시간은 걸려도 법정에서 인정돼요.
+
+**VERMEULEN:** Dann bis morgen Abend. Essen Sie Ihr Croissant, es ist das beste der Stadt.
+> 그럼 내일 저녁에 봐요. 크루아상 드세요, 이 도시 최고예요.
 
 ## Schlüsselausdrücke (핵심 표현)
 
@@ -457,11 +832,11 @@
 |---|---|---|
 | 1 | ein Zimmer reservieren | 방을 예약하다 |
 | 2 | den Ausweis vorzeigen | 신분증을 제시하다 |
-| 3 | die Rechnung getrennt zahlen | 계산을 따로 하다 |
+| 3 | um die Rechnung bitten | 계산서를 요청하다 |
 | 4 | mit Karte zahlen | 카드로 계산하다 |
 | 5 | der Interessenkonflikt | 이해 상충 |
 | 6 | die Leistungsbeschreibung | 과업(용역) 지시서 |
-| 7 | das Verfahren stoppen | 절차를 중단시키다 |
+| 7 | ein Verfahren stoppen | 절차를 중단시키다 |
 | 8 | einen Haken einlegen | (미행 확인을 위해) 꺾어 돌다 |
 | 9 | die Straßenseite wechseln | 길 건너편으로 옮기다 |
 | 10 | in die Spiegelung sehen | 반사된 모습을 보다 |
@@ -471,6 +846,44 @@
 | 14 | der Verteiler | 배포 대상자 명단 |
 | 15 | Szenarien statt Prognosen | 예측이 아니라 시나리오 |
 | 16 | auf Nummer sicher gehen | 안전을 택하다 |
+
+## Sprechübung (말하기 연습)
+
+### Nachsprechen — 따라 말하기 (대체로 짧은 문장 → 긴 문장 순)
+1. Na, Sie sind aber spät dran.
+   > 어머, 정말 늦으셨네요.
+2. Welcher Haken denn?
+   > 어떤 걸림돌요?
+3. Haben Sie die Karte auf Deutsch?
+   > 독일어 메뉴판 있나요?
+4. Darf ich mal Ihren Ausweis sehen?
+   > 신분증 좀 보여 주시겠어요?
+5. Wer dir folgt, muss sich eben entscheiden.
+   > 따라오는 사람은 선택해야 해.
+6. Bleib ruhig. Auffällig ist doch noch kein Beweis.
+   > 침착해. 눈에 띈다고 증거는 아니야.
+7. Ist das nicht eigentlich ein Interessenkonflikt?
+   > 그게 이해 상충 아닌가요?
+8. Sprich erst mit Vermeulen, dann schau mal, wie er sich verhält.
+   > 먼저 베르뮬렌이랑 얘기하고, 그가 어떻게 나오는지 봐.
+9. Aber ab jetzt gehe ich auf Nummer sicher, nur zwei feste Routen.
+   > 하지만 이제부턴 안전하게 갈게, 정해진 두 경로만.
+10. Alles, was ich zeige, muss aus einer rechtmäßigen Quelle stammen.
+   > 제가 보여 주는 건 모두 합법적인 출처에서 나와야 해요.
+11. Dann ist es klar, ja: Du wirst begleitet, von mindestens drei Leuten.
+   > 그럼 확실해. 넌 적어도 세 명에게 따라붙음을 당하고 있어.
+12. Gut, das passt. Jetzt leg unauffällig einen Haken ein, zum Beispiel in eine Apotheke.
+   > 맞아. 이제 눈에 안 띄게 꺾어 돌아, 약국 같은 데로.
+
+### Antworten — 대답 바꿔 말하기
+| Frage (질문) | Antwort A | Antwort B | 한국어 (질문 / 대답) |
+|---|---|---|---|
+| Wann schließt die Küche? | Um dreiundzwanzig Uhr, also viel Zeit. | Erst um elf Uhr abends. | 주방은 몇 시에 닫나요? / 밤 열한 시요. |
+| Ist nachts denn jemand da? | Ja, rund um die Uhr. | Ja, auch nachts sitzt hier jemand. | 밤에도 누가 있나요? / 네, 하루 종일 있어요. |
+| Wie sah der Herr denn aus? | Er war groß, trug einen grauen Mantel und war sehr höflich. | Er war groß und höflich und trug einen grauen Mantel. | 그 신사분은 어떻게 생겼어요? / 키가 크고 회색 코트를 입었고 공손했어요. |
+| Wie viele waren es denn überhaupt? | Mindestens drei, ja, mit rotem Schal und blauer Jacke. | Wir haben mindestens drei Leute gesehen. | 몇 명이었어? / 적어도 세 명이요. |
+| Und wo liegt es denn? In Ihrem Büro? | Nein, bei mir zu Hause. | Nein, nicht im Büro, sondern zu Hause. | 어디 있어요? 사무실에요? / 아뇨, 집에요. |
+| Welcher Haken denn? Rechtlich oder persönlich? | Beides. | Sowohl rechtlich als auch persönlich. | 어떤 걸림돌요? 법적인가요, 개인적인가요? / 둘 다요. |
 
 ## 화 끝 한 줄 (Cliffhanger)
 Vermeulen이 마지막으로 말한다. «Die Mappe liegt bei mir zu Hause. Das Papier heißt „Blaue Lage“, und es hat die Nummer sieben.»
