@@ -21,444 +21,762 @@
 
 ## Szene 1 — Berlin, BND-Zentrale · 화요일 아침 일곱 시 사십 분, 회의실
 
-**JUDITH:** Guten Morgen. Ich habe gestern nach unserer Besprechung die Verfahrensakte angelegt. Gegen Unbekannt läuft bereits ein Ermittlungsverfahren, und ich habe den Anfangsverdacht gegen Herrn Brandt in einem Vermerk festgehalten.
-> 좋은 아침이에요. 어제 회의 뒤 절차 기록철을 만들었어요. 불특정인에 대한 수사 절차는 이미 진행 중이고, Brandt 씨에 대한 개시 단서를 메모에 기록했어요.
+**JUDITH:** Guten Morgen. Die Verfahrensakte ist angelegt.
+> 좋은 아침이에요. 절차 기록철은 만들었어요.
 
-**KONRAD:** Und was heißt das praktisch für heute? Wir wollen ihn weder warnen noch bloßstellen, aber wir dürfen ihn auch nicht zu lange im Unklaren über seine Lage lassen.
-> 그러면 오늘 실무적으로 무슨 뜻이지? 그에게 경고하고 싶지도, 망신 주고 싶지도 않지만, 자기 처지를 너무 오래 모르게 둘 수도 없어.
+**KONRAD:** Und das Verfahren läuft schon?
+> 그래서 절차는 벌써 진행 중이야?
 
-**JUDITH:** Das Gespräch, das Hanna führt, ist ein freiwilliges Gespräch, kein förmliches. Sobald er Beschuldigter wird, muss er nach der Strafprozessordnung belehrt werden, und das mache ich oder die Staatsanwaltschaft, nicht Hanna.
-> Hanna가 하는 대화는 자발적인 대화이지 공식 신문이 아니에요. 그가 피의자가 되는 순간 형사소송법에 따라 권리를 고지받아야 하고, 그건 제가 아니면 검찰이 해요, Hanna가 아니라요.
+**JUDITH:** Ja, gegen Unbekannt läuft bereits ein Ermittlungsverfahren. Den Anfangsverdacht gegen Herrn Brandt habe ich in einem Vermerk festgehalten.
+> 네, 불특정인 상대로 수사 절차가 이미 진행 중이에요. Brandt 씨에 대한 개시 단서는 메모에 기록했어요.
 
-**HANNA:** Ich verstehe die Trennung. Trotzdem werde ich ihm am Anfang sagen, dass er nichts sagen muss und dass er einen Anwalt hinzuziehen darf. Ich möchte nicht, dass er später sagt, er sei überrumpelt worden.
-> 구분은 이해해요. 그래도 처음에 아무 말도 안 해도 되고 변호사를 부를 수 있다고 말할 거예요. 나중에 그가 기습당했다고 말하지 않게요.
+**KONRAD:** Also, was heißt das heute praktisch?
+> 그럼 오늘 실무적으로 무슨 뜻이지?
 
-**JUDITH:** Das ist klug und hilft uns. Ich werde in einem Nebenraum oder in der Nähe bereitstehen und kann eingreifen, falls aus dem Gespräch eine Vernehmung zu werden droht.
-> 현명하고 도움이 돼요. 저는 옆방이나 근처에서 대기하다가, 대화가 신문으로 변할 것 같으면 개입할 수 있어요.
+**HANNA:** Bloßstellen wollen wir ihn doch nicht.
+> 망신 주고 싶진 않죠.
 
-**KONRAD:** Wo soll das Gespräch stattfinden? In seinem Büro hat er Heimvorteil, und in unserem Haus wirkt es wie ein Verhör. Ich schlage einen neutralen Ort vor, öffentlich genug, damit er sich sicher fühlt, und ruhig genug zum Reden.
-> 대화는 어디서 하지? 그의 사무실이면 그에게 홈 이점이 있고, 우리 청사면 심문처럼 보여. 중립 장소를 제안해. 그가 안전하다고 느낄 만큼 공개돼 있고 얘기하기에 충분히 조용한 곳.
+**JUDITH:** Genau. Es ist ein freiwilliges Gespräch.
+> 맞아요. 자발적인 대화예요.
 
-**HANNA:** Ich dachte an das Café am Neuen See im Tiergarten. Es ist am späten Nachmittag nicht überfüllt, die Tische stehen weit auseinander, und er kann jederzeit aufstehen und gehen.
-> 티어가르텐의 노이어 호수 카페를 생각했어. 늦은 오후엔 붐비지 않고 탁자 간격이 넓고, 그가 언제든 일어나 갈 수 있어.
+**JUDITH:** Als Beschuldigter muss er belehrt werden.
+> 피의자가 되면 권리를 고지해야 해요.
 
-**JUDITH:** Dass er jederzeit gehen kann, ist wichtig. Es macht das Gespräch freiwillig und unser Vorgehen angreifbarer, aber nur im besten Sinne, denn niemand kann später von Zwang reden.
-> 그가 언제든 갈 수 있다는 건 중요해요. 그래야 대화가 자발적이 되고, 우리 방식이 최선의 의미에서 검증받을 수 있어요. 나중에 누구도 강압을 말할 수 없으니까요.
+**JUDITH:** Das macht doch die Staatsanwaltschaft.
+> 그건 검찰이 하죠.
 
-**KONRAD:** Und wie lädst du ihn ein, ohne dass er zuvor gewarnt ist? Er kennt dich als Kontakt aus der Vergangenheit, das könnte helfen, aber es darf nicht nach einem Hinterhalt klingen.
-> 그리고 사전 경고 없이 어떻게 초대할 건데? 그는 과거 접촉으로 너를 알고 있고, 그게 도움이 될 수 있지만 매복처럼 들리면 안 돼.
+**HANNA:** Ich verstehe die Trennung.
+> 구분은 이해해요.
 
-**HANNA:** Ich spreche ihn heute Mittag in der Kantine an, ganz beiläufig, und bitte um ein Gespräch über die Arbeit der Ausschüsse. Das ist keine Lüge, es geht tatsächlich um die Arbeit des Parlaments.
-> 오늘 점심에 구내식당에서 아주 자연스럽게 말을 걸어 위원회 업무에 대한 대화를 요청할 거예요. 거짓말이 아니에요, 실제로 의회의 업무에 관한 거니까요.
+**JUDITH:** Aber?
+> 그런데요?
 
-**JUDITH:** Gut, aber verspreche ihm nichts, was wir nicht halten können. Kein Wort wie Straffreiheit, kein Deal. Das ist allein eine Entscheidung der Staatsanwaltschaft und des Gerichts.
-> 좋아요, 하지만 우리가 지킬 수 없는 건 약속하지 마세요. 불처벌이라는 말도, 거래도 안 돼요. 그건 오로지 검찰과 법원의 결정이에요.
+**HANNA:** Trotzdem sage ich ihm vorher, dass er sich nicht zur Sache äußern muss.
+> 그래도 사건에 대해 진술하지 않아도 된다고 먼저 말할 거예요.
 
-**HANNA:** Verstanden. Ich sage ihm nur, was ich selbst weiß und belegen kann, und wenn er nach seiner Lage fragt, verweise ich ihn an die Staatsanwaltschaft.
-> 알겠어요. 제가 직접 알고 입증할 수 있는 것만 말하고, 그가 자기 처지를 물으면 검찰로 안내할게요.
+**HANNA:** Er darf doch einen Anwalt hinzuziehen.
+> 변호사를 부를 수도 있고요.
 
-**JUDITH:** Das ist die richtige Haltung. Wer ehrlich bleibt, schützt am Ende auch das Verfahren.
-> 올바른 태도예요. 정직하게 남는 사람이 결국 절차도 지켜 줘요.
+**HANNA:** Er soll später nicht sagen, er sei überrumpelt worden.
+> 그가 나중에 기습당했다고 말하면 안 되니까요.
 
-**HANNA:** Und falls er Ja sagt, aber gar nicht erscheint? Dann hätten wir einen Tag verloren und er einen Vorsprung, um Unterlagen zu ordnen.
-> 그가 좋다고 해 놓고 나타나지 않으면요? 하루를 잃고 그는 서류를 정리할 시간을 얻게 되잖아요.
+**JUDITH:** Klug. Ich warte in der Nähe.
+> 현명하네요. 저는 근처에서 대기할게요.
 
-**JUDITH:** Deshalb liegen die Sicherungsmaßnahmen schon bereit. Die Besucherlisten und die Serverprotokolle des Büros sind versiegelt, und Paul lässt die Zugangsdaten sperren, sobald das Gespräch beginnt.
-> 그래서 보전 조치는 이미 준비돼 있어요. 사무실의 방문자 명단과 서버 기록은 봉인됐고, Paul이 대화가 시작되는 즉시 접속 정보를 막을 거예요.
+**JUDITH:** Droht eine Vernehmung, greife ich ein.
+> 신문이 될 것 같으면 제가 개입해요.
 
-**KONRAD:** Gut. Dann bleibt nur noch eine Frage: Wer begleitet dich zum Treffpunkt, und wer sichert den Rückweg? Ich möchte nicht, dass du allein im Tiergarten sitzt.
-> 좋아. 그럼 질문 하나만 남아. 누가 약속 장소까지 동행하고 누가 귀로를 확보하지? 네가 티어가르텐에 혼자 앉아 있는 건 원치 않아.
+**KONRAD:** Gut. Und wo findet es statt?
+> 좋아. 그럼 어디서 하지?
 
-**HANNA:** Zwei Kollegen sitzen in der Nähe, einer am Eingang und einer an der Uferpromenade. Sie hören nichts, sie sehen nur, ob jemand auffällig lange dort steht.
-> 동료 두 명이 근처에 앉아 있어요. 한 명은 입구, 한 명은 호반 산책로에요. 말은 못 듣고 누가 눈에 띄게 오래 서 있는지만 봐요.
+**KONRAD:** In seinem Büro hat er Heimvorteil, bei uns wirkt es wie ein Verhör.
+> 그의 사무실이면 홈 이점이 있고, 우리 쪽이면 심문 같아.
+
+**KONRAD:** Ich schlage ja einen neutralen Ort vor. Öffentlich genug, aber ruhig.
+> 중립 장소를 제안해. 충분히 공개돼 있되 조용한 곳으로.
+
+**HANNA:** Wie wäre das Café am Neuen See im Tiergarten?
+> 티어가르텐의 노이어 호수 카페는 어때요?
+
+**HANNA:** Am späten Nachmittag ist es nicht überfüllt, und er kann jederzeit gehen.
+> 늦은 오후엔 붐비지 않고, 그는 언제든 갈 수 있어요.
+
+**JUDITH:** Gut, dass er jederzeit gehen kann.
+> 언제든 갈 수 있다니 좋네요.
+
+**KONRAD:** Und wie lädst du ihn ein, ohne ihn zu warnen?
+> 그리고 경고 없이 어떻게 초대할 건데?
+
+**HANNA:** Mittags in der Kantine, ganz beiläufig.
+> 점심에 구내식당에서, 아주 자연스럽게요.
+
+**HANNA:** Ich bitte doch um ein Gespräch über die Arbeit der Ausschüsse. Das ist keine Lüge.
+> 위원회 업무에 대한 대화를 청할 거예요. 거짓말 아니에요.
+
+**JUDITH:** Gut, aber versprich ihm nichts. Kein Wort wie Straffreiheit, kein Deal.
+> 좋아요, 하지만 아무것도 약속하지 마요. 불처벌이란 말도, 거래도 안 돼요.
+
+**HANNA:** Klar. Nur, was ich belegen kann.
+> 알겠어요. 입증할 수 있는 것만요.
+
+**HANNA:** Und wenn er nach seiner Lage fragt, verweise ich ihn an die Staatsanwaltschaft.
+> 그가 처지를 물으면 검찰로 안내할게요.
+
+**JUDITH:** Richtig. Ehrlichkeit schützt auch das Verfahren.
+> 맞아요. 정직함이 절차도 지켜 줘요.
+
+**HANNA:** Und wenn er doch nicht kommt?
+> 그가 안 오면요?
+
+**JUDITH:** Dann ist alles vorbereitet. Besucherlisten und Serverprotokolle sind schon versiegelt.
+> 그래도 준비는 끝났어요. 방문자 명단과 서버 기록은 이미 봉인됐어요.
+
+**JUDITH:** Paul lässt die Zugangsdaten sperren, sobald das Gespräch beginnt.
+> 대화가 시작되면 Paul이 접속 정보를 막을 거예요.
+
+**KONRAD:** Wer sichert dich im Tiergarten?
+> 티어가르텐에서 누가 널 받쳐 주지?
+
+**HANNA:** Zwei Kollegen, einer am Eingang, einer an der Uferpromenade.
+> 동료 둘이요. 한 명은 입구, 한 명은 호반 산책로에요.
+
+**HANNA:** Sie hören nichts, sie sehen nur, ob jemand auffällig lange dort steht.
+> 말은 못 듣고, 누가 눈에 띄게 오래 서 있는지만 봐요.
 
 ## Szene 2 — Berlin, Hannas Büro · 화요일 아침 아홉 시 반, 전화
 
-**SOMMER:** Frau Becker, hier ist Marlene Sommer aus Erfurt. Ich wollte mich melden, bevor Sie in den Tag starten. Haben Sie einen Moment Zeit?
-> Becker 씨, 에어푸르트의 Marlene Sommer입니다. 하루가 시작되기 전에 연락드리고 싶었어요. 잠시 시간 괜찮으세요?
+**SOMMER:** Frau Becker, hier ist Marlene Sommer aus Erfurt.
+> Becker 씨, 에어푸르트의 Marlene Sommer예요.
 
-**HANNA:** Guten Morgen, Frau Dr. Sommer. Natürlich, ich freue mich über Ihren Anruf. Wie geht es Ihnen und Frau Gutmann nach diesem Wochenende?
-> 좋은 아침입니다, Sommer 박사님. 물론이죠, 전화 주셔서 반갑습니다. 이번 주말 뒤 박사님과 Gutmann 여사님은 어떠세요?
+**SOMMER:** Haben Sie kurz einen Moment Zeit?
+> 잠시 시간 괜찮으세요?
 
-**SOMMER:** Wir sind erleichtert. Das Wahlergebnis fiel für die AZL deutlich schlechter aus, als die Umfragen vermuten ließen, bei uns in Thüringen unter elf Prozent. Frau Gutmann sagt, sie habe schon drei Mal so viele Leute erwartet, die das Falsche wählen.
-> 안도하고 있어요. 선거 결과는 여론조사가 짐작하게 한 것보다 AZL에 훨씬 나빴어요. 튀링겐에서 11퍼센트 아래였고요. Gutmann 여사는 이미 잘못된 표를 던질 사람이 세 배는 되리라 예상했다고 해요.
+**HANNA:** Guten Morgen! Natürlich, ich freue mich.
+> 좋은 아침입니다! 물론이죠, 반가워요.
 
-**HANNA:** Das freut mich sehr, auch wenn ich mich hüte, daraus zu viel abzuleiten. Ein schwaches Ergebnis ist kein Beweis dafür, dass die Gefahr verschwunden ist.
-> 정말 기쁩니다. 거기서 너무 많은 걸 끌어내진 않으려 하지만요. 약한 결과가 위험이 사라졌다는 증거는 아니니까요.
+**HANNA:** Wie geht es denn Ihnen und Frau Gutmann nach diesem Wochenende?
+> 이번 주말 뒤 박사님과 Gutmann 여사님은 어떠세요?
 
-**SOMMER:** Da haben Sie recht. Deshalb wollte ich Ihnen auch etwas anderes berichten: Frau Gutmann hat sich entschieden, ihre Zeugenaussage filmen zu lassen. Die Aufnahme soll in der Dauerausstellung unseres Hauses gezeigt werden.
-> 맞는 말씀이세요. 그래서 다른 소식도 전하고 싶었어요. Gutmann 여사가 증언을 영상으로 남기기로 결정했어요. 그 영상은 저희 기념관 상설 전시에서 상영될 거예요.
+**SOMMER:** Wir sind erleichtert. Das Wahlergebnis war für die AZL viel schlechter als erwartet.
+> 안도하고 있어요. 선거 결과가 AZL에게 예상보다 훨씬 나빴어요.
 
-**HANNA:** Das ist eine große Entscheidung, und ich möchte, dass sie vollkommen freiwillig bleibt. Gibt es Fragen zum Schutz ihrer Person, zum Beispiel wer die Aufnahme sehen darf und wie lange sie gezeigt wird?
-> 큰 결정이고, 완전히 자발적이길 바랍니다. 본인 보호에 대한 질문은 없나요? 예를 들어 누가 영상을 볼 수 있고 얼마 동안 상영되는지요?
+**HANNA:** Wirklich? Wie schlecht denn?
+> 정말요? 얼마나 나빴나요?
 
-**SOMMER:** Das haben wir schriftlich geregelt, mit ihrem Einverständnis. Sie kann die Aufnahme jederzeit zurückziehen, und im Mittelpunkt steht, was sie erlebt hat, nicht das politische Tagesgeschäft.
-> 서면으로 정리했고 본인 동의도 받았어요. 언제든 영상을 철회할 수 있고, 중심에는 정치 현안이 아니라 그녀가 겪은 일이 있어요.
+**SOMMER:** In Thüringen unter elf Prozent, ja.
+> 튀링겐에선 11퍼센트 아래예요.
 
-**HANNA:** Das beruhigt mich. Und wer ist bei den Dreharbeiten dabei, damit sie nicht allein vor der Kamera sitzt?
-> 안심이 되네요. 그리고 촬영 때는 누가 함께 있나요? 그녀가 카메라 앞에 혼자 앉지 않도록요.
+**SOMMER:** Frau Gutmann hatte dreimal so viele Leute erwartet, die das Falsche wählen.
+> Gutmann 여사는 잘못된 표를 던질 사람이 세 배는 되리라 예상했대요.
 
-**SOMMER:** Ich bleibe die ganze Zeit neben ihr, und sie kann jederzeit eine Pause verlangen. Das haben wir so mit ihr abgesprochen.
-> 제가 내내 곁에 있고, 그녀는 언제든 쉬자고 할 수 있어요. 그렇게 본인과 합의했어요.
+**HANNA:** Das freut mich sehr. Aber ich hüte mich, zu viel daraus abzuleiten.
+> 정말 기뻐요. 하지만 너무 많은 걸 끌어내진 않으려 해요.
 
-**GUTMANN:** Kind, bist du da? Frau Sommer hat mir gesagt, dass sie dich anruft. Ich wollte dir selbst sagen, dass ich keine Angst mehr habe, jedenfalls nicht mehr so viel wie vor dem Brief.
-> 얘야, 거기 있니? Sommer 선생이 네게 전화한다고 했어. 이제 무섭지 않다고, 적어도 그 편지 전만큼은 아니라고 내가 직접 말하고 싶었단다.
+**HANNA:** Ein schwaches Ergebnis ist kein Beweis, dass die Gefahr weg ist.
+> 약한 결과가 위험이 사라졌다는 증거는 아니니까요.
 
-**HANNA:** Frau Gutmann, ich bin so froh, Ihre Stimme zu hören. Sie haben viel Mut bewiesen, und ich möchte, dass Sie wissen: Niemand muss so etwas allein tragen.
-> Gutmann 여사님, 목소리를 들으니 정말 기뻐요. 큰 용기를 보이셨어요. 누구도 이런 걸 혼자 짊어져서는 안 된다는 걸 알아 두셨으면 해요.
+**SOMMER:** Stimmt. Aber ich habe noch etwas.
+> 맞아요. 그런데 한 가지 더 있어요.
 
-**GUTMANN:** Ich habe lange geschwiegen, Kind. Nicht aus Scham, sondern weil mich niemand fragte. Jetzt fragt man, und ich habe noch ein paar Jahre, um zu antworten. Das ist ein Geschenk, das ich nutzen möchte.
-> 오래 침묵했단다, 얘야. 부끄러워서가 아니라 아무도 묻지 않아서였어. 이제 사람들이 묻고, 나는 대답할 몇 해가 남아 있어. 쓰고 싶은 선물이란다.
+**SOMMER:** Frau Gutmann lässt ihre Zeugenaussage filmen.
+> Gutmann 여사가 증언을 영상으로 남기기로 했어요.
 
-**HANNA:** Dann hoffe ich, dass viele junge Menschen Ihnen zuhören werden. Ich besuche Sie, sobald ich kann, und bringe etwas mit. Was mögen Sie, Frau Gutmann, Kuchen oder lieber Schokolade?
-> 그럼 많은 젊은이가 여사님 말씀을 듣기를 바랍니다. 가능할 때 찾아뵐게요, 뭘 들고 가면 좋을까요, 케이크나 아니면 초콜릿을 더 좋아하세요?
+**HANNA:** Ach so! Wo wird sie gezeigt?
+> 아, 그렇군요! 어디서 상영되나요?
 
-**GUTMANN:** Du bist ein gutes Kind. Bring Schokolade, aber nicht die mit Alkohol. Mein Arzt hat es verboten, und er schaut mir immer sehr streng in die Augen.
-> 넌 착한 아이구나. 초콜릿을 가져오렴, 술 든 것 말고. 의사가 금지했고, 늘 아주 엄하게 내 눈을 들여다보거든.
+**SOMMER:** In der Dauerausstellung unseres Hauses.
+> 저희 기념관 상설 전시에서요.
 
-**SOMMER:** Ich lasse Sie dann wieder arbeiten, Frau Becker. Wir hören bald voneinander, und die Einladung zur Eröffnung der Ausstellung kommt per Post.
-> 그럼 다시 일하시게 놓아드릴게요, Becker 씨. 곧 다시 연락드릴게요. 전시 개막 초대장은 우편으로 갈 거예요.
+**HANNA:** Eine große Entscheidung, ja.
+> 큰 결정이네요.
+
+**HANNA:** Sie soll vollkommen freiwillig bleiben.
+> 완전히 자발적이어야 해요.
+
+**HANNA:** Gibt es Regeln zu ihrem Schutz? Wer darf die Aufnahme eigentlich sehen?
+> 본인 보호 규칙은 있나요? 누가 영상을 볼 수 있죠?
+
+**SOMMER:** Das haben eben wir schriftlich geregelt, mit ihrem Einverständnis.
+> 서면으로 정리했고 본인 동의도 받았어요.
+
+**SOMMER:** Sie kann die Aufnahme jederzeit zurückziehen.
+> 언제든 영상을 철회할 수 있어요.
+
+**HANNA:** Das beruhigt eben mich. Und wer ist bei den Dreharbeiten dabei?
+> 안심이 되네요. 촬영 때는 누가 함께 있나요?
+
+**SOMMER:** Ich, die ganze Zeit neben ihr. Eine Pause kann sie jederzeit verlangen.
+> 저예요, 내내 곁에요. 쉬는 건 언제든 요청할 수 있어요.
+
+**GUTMANN:** Kind, bist du da? Ich wollte dir selbst etwas sagen.
+> 얘야, 거기 있니? 내가 직접 할 말이 있었단다.
+
+**GUTMANN:** Ich habe schon keine Angst mehr, jedenfalls nicht mehr so viel wie vor dem Brief.
+> 이제 무섭지 않아, 적어도 그 편지 전만큼은 아니란다.
+
+**HANNA:** Sie haben so viel Mut bewiesen, Frau Gutmann. Niemand muss das allein tragen.
+> 큰 용기를 보이셨어요, 여사님. 누구도 이걸 혼자 짊어져선 안 돼요.
+
+**GUTMANN:** Ich habe ja lange geschwiegen, Kind. Nicht aus Scham, sondern weil mich niemand fragte.
+> 오래 침묵했단다. 부끄러워서가 아니라 아무도 묻지 않아서였어.
+
+**GUTMANN:** Jetzt fragt man, und ich habe noch ein paar Jahre, um zu antworten.
+> 이제 사람들이 묻고, 나는 대답할 몇 해가 남았지.
+
+**HANNA:** Ich besuche Sie bald und bringe etwas mit. Kuchen oder lieber Schokolade?
+> 곧 찾아뵐게요, 뭘 들고 갈게요. 케이크가 좋으세요, 초콜릿이 좋으세요?
+
+**GUTMANN:** Schokolade, aber nicht die mit Alkohol. Mein Arzt hat es verboten.
+> 초콜릿, 하지만 술 든 건 안 돼. 의사가 금지했거든.
+
+**SOMMER:** Also dann lasse ich Sie wieder arbeiten, Frau Becker. Die Einladung zur Eröffnung kommt per Post.
+> 그럼 다시 일하시게 놓아드릴게요. 개막 초대장은 우편으로 갈 거예요.
 
 ## Szene 3 — Berlin, Hannas Büro · 화요일 오전 열 시 반, 어머니와의 통화
 
-**RENATE:** Hanna, störe ich? Ich weiß, dass du zurzeit wenig Zeit hast, aber ich habe gestern Abend die Nachrichten gesehen und wollte hören, ob du überhaupt etwas gegessen hast.
-> Hanna, 방해되니? 요즘 시간이 없는 거 알지만 어제 저녁 뉴스를 보고, 네가 뭔가 먹기는 했는지 알고 싶었어.
+**RENATE:** Störe ich? Hast du schon gegessen?
+> 방해되니? 벌써 먹었어?
 
-**HANNA:** Hallo Mama. Du störst nie, auch wenn ich nicht immer ans Telefon gehe. Ja, ich habe etwas gegessen, eine Currywurst um drei Uhr nachts, das zählt hoffentlich.
-> 안녕, 엄마. 엄마는 늘 방해가 안 돼, 내가 항상 전화를 받진 못해도. 응, 먹었어. 새벽 세 시의 커리부어스트, 그것도 쳐 주면 좋겠다.
+**HANNA:** Du störst nie. Ja, gegessen.
+> 엄마는 방해 안 돼. 응, 먹었어.
 
-**RENATE:** Eine Wurst um drei Uhr nachts ist kein Essen, das ist ein Hilferuf. Komm am Wochenende vorbei, ich koche dir Kartoffelsuppe mit Würstchen, aber richtigen, mit Majoran.
-> 새벽 세 시의 소시지는 식사가 아니라 구조 신호야. 주말에 오렴, 감자 수프에 소시지를 넣어 끓여 줄게, 마요라나 넣은 제대로 된 걸로.
+**RENATE:** Und was?
+> 뭘?
 
-**HANNA:** Das klingt wunderbar. Ich schaffe es vermutlich am Sonntag, wenn nichts dazwischenkommt. Soll ich etwas mitbringen, Brot oder Obst?
-> 정말 좋겠다. 별일 없으면 일요일에 갈 수 있을 거야. 뭐 가져갈까, 빵이나 과일?
+**HANNA:** Eine Currywurst um drei Uhr nachts. Das zählt hoffentlich.
+> 새벽 세 시의 커리부어스트. 그것도 쳐 주면 좋겠다.
 
-**RENATE:** Bring ein Roggenbrot vom Bäcker an der Ecke mit, das mit den Kümmelkörnern. Und sag mir ehrlich, ist es gefährlich, woran du gerade arbeitest? Ich frage nicht nach Einzelheiten, nur nach dem Gefühl.
-> 모퉁이 빵집의 캐러웨이 씨 든 호밀빵을 가져오렴. 그리고 솔직히 말해 줘, 지금 하는 일이 위험하니? 자세한 건 안 물어, 느낌만.
+**RENATE:** Eine Wurst um drei Uhr nachts ist kein Essen, das ist ein Hilferuf.
+> 새벽 세 시의 소시지는 식사가 아니라 구조 신호야.
 
-**HANNA:** Es ist anstrengend, aber nicht gefährlich in dem Sinne, wie du es meinst. Die meiste Arbeit besteht aus Papier, Gesprächen und viel Geduld. Heute habe ich ein schwieriges Gespräch, aber es findet im Tiergarten statt.
-> 힘들지만 엄마 생각하는 의미로 위험하진 않아. 일의 대부분은 서류와 대화와 많은 인내야. 오늘 어려운 대화가 있지만 티어가르텐에서 해.
+**RENATE:** Komm am Wochenende vorbei. Ich koche dir Kartoffelsuppe mit Würstchen.
+> 주말에 오렴. 감자 수프에 소시지 넣어 끓여 줄게.
 
-**RENATE:** Papier, Gespräche und Geduld, das beruhigt mich ein wenig. Aber versprich mir, dass du zwischendurch auch etwas Richtiges isst.
-> 서류, 대화, 인내라니 조금 안심이 되네. 하지만 중간에 제대로 된 것도 먹겠다고 약속해라.
+**HANNA:** Das klingt wunderbar. Sonntag klappt wohl.
+> 정말 좋겠다. 일요일엔 될 것 같아.
 
-**HANNA:** Versprochen, Mama. Heute Mittag gibt es in der Kantine etwas Warmes, dafür sorge ich.
-> 약속할게, 엄마. 오늘 점심엔 구내식당에서 따뜻한 걸 먹을 거야, 내가 챙길게.
+**HANNA:** Soll ich Brot oder Obst mitbringen?
+> 빵이나 과일 가져갈까?
 
-**RENATE:** Im Tiergarten, das klingt friedlich. Dann trink dort bitte einen Tee, keinen Kaffee. Du bist schon aufgeregt genug, das höre ich an deiner Stimme.
-> 티어가르텐이라니 평화롭게 들리네. 그럼 거기서 커피 말고 차를 마셔라. 이미 충분히 긴장해 있어, 목소리에서 들려.
+**RENATE:** Ein Roggenbrot vom Bäcker an der Ecke, das mit den Kümmelkörnern.
+> 모퉁이 빵집의 캐러웨이 씨 든 호밀빵.
 
-**HANNA:** Du hörst immer alles. Ich verspreche Tee. Und Mama, danke, dass du anrufst. Es ist schön zu wissen, dass jemand an mich denkt, auch wenn ich nicht antworte.
-> 엄마는 항상 다 들어. 차 마실게, 약속. 그리고 엄마, 전화해 줘서 고마워. 내가 답하지 않아도 누가 나를 생각한다는 걸 아는 건 좋은 일이야.
+**HANNA:** Klar, mache ich.
+> 그래, 그럴게.
 
-**RENATE:** Dafür sind Mütter da. Pass auf dich auf, und ruf an, wenn du Hilfe brauchst, auch wenn es nur um Kartoffelsuppe geht.
-> 어머니들은 그러라고 있는 거야. 몸조심하고, 도움이 필요하면 전화해, 감자 수프 때문이라도.
+**RENATE:** Sag ehrlich: Ist deine Arbeit gefährlich?
+> 솔직히 말해 줘. 네 일이 위험하니?
+
+**RENATE:** Ich frage doch nicht nach Einzelheiten, nur nach dem Gefühl.
+> 자세한 건 안 물어, 느낌만.
+
+**HANNA:** Anstrengend, aber nicht gefährlich, Mama.
+> 힘들지만 위험하진 않아, 엄마.
+
+**HANNA:** Die meiste Arbeit besteht aus Papier, Gesprächen und viel Geduld.
+> 일의 대부분은 서류와 대화와 많은 인내야.
+
+**HANNA:** Heute habe ich ein schwieriges Gespräch, aber im Tiergarten.
+> 오늘 어려운 대화가 있는데, 티어가르텐에서 해.
+
+**RENATE:** Das beruhigt mich ein wenig.
+> 조금 안심이 되네.
+
+**RENATE:** Iss zwischendurch aber etwas Richtiges, ja?
+> 그래도 중간에 제대로 된 걸 먹어, 알았지?
+
+**HANNA:** Versprochen, Mama. Mittags gibt es in der Kantine etwas Warmes.
+> 약속, 엄마. 점심엔 구내식당에서 따뜻한 걸 먹을게.
+
+**RENATE:** Trink dort bitte Tee, keinen Kaffee.
+> 거기선 커피 말고 차를 마셔라.
+
+**RENATE:** Du bist schon aufgeregt genug, das höre ich an deiner Stimme.
+> 이미 충분히 긴장했어, 목소리에서 들려.
+
+**HANNA:** Du hörst eben alles. Tee, versprochen.
+> 엄마는 정말 다 들어. 차 마실게, 약속.
+
+**HANNA:** Und danke, dass du anrufst, auch wenn ich nicht antworte.
+> 그리고 내가 답 못 해도 전화해 줘서 고마워.
+
+**RENATE:** Dafür sind Mütter da. Ruf an, wenn du Hilfe brauchst.
+> 어머니들은 그러라고 있는 거야. 도움 필요하면 전화해.
+
+**RENATE:** Und wenn's nur Kartoffelsuppe ist.
+> 감자 수프 때문이라도.
 
 ## Szene 4 — Berlin, Tiergarten · 화요일 오전 열한 시 오십 분, 산책
 
-**KONRAD:** Gehen wir ein Stück, das ordnet den Kopf. Ich habe mir noch einmal überlegt, wie du das Gespräch aufbauen solltest, und möchte dir meine Gedanken schildern. Du entscheidest natürlich selbst.
-> 조금 걷자, 머리가 정리돼. 대화를 어떻게 구성할지 다시 생각해 봤고 생각을 말해 줄게. 물론 결정은 네가 해.
+**KONRAD:** Gehen wir ein Stück, das hilft.
+> 좀 걷자, 도움이 돼.
 
-**HANNA:** Gern. Ich bin für jeden Rat dankbar, besonders, wenn er von jemandem kommt, der mehr Gespräche dieser Art geführt hat als ich.
-> 좋아요. 모든 조언이 고마운데, 특히 이런 대화를 나보다 많이 해 본 사람의 조언이라면요.
+**KONRAD:** Ich habe eben überlegt, wie du das Gespräch aufbauen solltest. Du entscheidest natürlich selbst.
+> 대화를 어떻게 구성할지 생각해 봤어. 물론 결정은 네가 해.
 
-**KONRAD:** Erstens: Fang nicht mit dem Beweis an. Wer sofort mit Papier winkt, hört nur noch zu, um sich zu verteidigen. Beginn mit etwas Normalem, seiner Arbeit, dem Wahlabend, dem Stress im Büro.
-> 첫째, 증거로 시작하지 마. 처음부터 서류를 흔들면 상대는 방어하려고만 듣게 돼. 평범한 걸로 시작해. 그의 일, 선거날 밤, 사무실의 스트레스.
+**KONRAD:** Erstens: Fang nicht mit dem Beweis an.
+> 첫째, 증거로 시작하지 마.
 
-**HANNA:** Und dann? Ich möchte ihm Gelegenheit geben, selbst etwas zu sagen, bevor ich ihm vorhalte, was wir wissen.
-> 그다음은요? 우리가 아는 걸 들이대기 전에 그가 스스로 말할 기회를 주고 싶어요.
+**HANNA:** Warum nicht?
+> 왜요?
 
-**KONRAD:** Genau. Stelle offene Fragen und lass Pausen entstehen. Menschen füllen Stille meistens selbst, und was sie aus eigenem Antrieb sagen, wiegt später schwerer als alles, was du ihnen in den Mund legst.
-> 바로 그거야. 열린 질문을 하고 침묵이 생기게 둬. 사람들은 대개 침묵을 스스로 채우고, 자발적으로 한 말은 네가 입에 넣어 준 어떤 말보다도 나중에 무게가 커.
+**KONRAD:** Wer sofort mit Papier winkt, hört nur noch zu, um sich zu verteidigen.
+> 처음부터 서류를 흔들면 상대는 방어하려고만 듣게 돼.
 
-**HANNA:** Pausen auszuhalten fällt mir manchmal schwer. Ich möchte dann gern etwas sagen, nur damit es nicht still ist.
-> 침묵을 견디는 게 가끔 힘들어요. 조용하지 않게 하려고 뭔가 말하고 싶어지거든요.
+**KONRAD:** Beginn mit etwas Normalem: seiner Arbeit, dem Wahlabend, dem Stress im Büro.
+> 평범한 걸로 시작해. 그의 일, 선거날 밤, 사무실 스트레스.
 
-**KONRAD:** Zähl im Kopf bis fünf, bevor du etwas sagst. Meistens kommt er dir zuvor, und dann hörst du, was er sonst nie gesagt hätte.
-> 말하기 전에 속으로 다섯까지 세. 대개 그가 먼저 입을 열고, 그러면 평소엔 절대 안 했을 말을 듣게 돼.
+**HANNA:** Und dann? Vorhalten erst später, oder?
+> 그다음은요? 들이대는 건 나중에, 맞죠?
 
-**HANNA:** Dann der Vorhalt: Ich lege die Fakten nacheinander dar, vom Harmlosen zum Gewichtigen, und frage jedes Mal, wie er das erklären würde.
-> 그다음 제시는, 사실들을 무해한 것부터 중대한 것까지 차례로 늘어놓고 매번 그가 어떻게 설명하겠느냐고 묻는 거죠.
+**KONRAD:** Genau: offene Fragen stellen, Pausen lassen.
+> 바로 그거야. 열린 질문을 하고 침묵을 둬.
 
-**KONRAD:** Richtig, und achte darauf, was er nicht abstreitet. Wenn ein Mensch bei einem Punkt ruhig bleibt und bei einem anderen heftig wird, siehst du, wo der wunde Punkt liegt.
-> 맞아, 그리고 그가 부인하지 않는 게 뭔지 주목해. 한 대목에선 조용하고 다른 대목에서 격해지면 어디가 아픈 곳인지 보여.
+**KONRAD:** Was Menschen aus eigenem Antrieb sagen, wiegt später schwerer.
+> 사람이 자발적으로 한 말이 나중에 더 무게가 커.
 
-**HANNA:** Und wenn er sagt, er sei zu Dingen gezwungen worden? Wir haben kein Indiz dafür, aber ich halte es nicht für ausgeschlossen.
-> 그가 강요당했다고 하면요? 그에 대한 정황은 없지만 배제할 수 없다고 생각해요.
+**HANNA:** Pausen fallen mir echt schwer.
+> 침묵은 정말 힘들어요.
 
-**KONRAD:** Dann hör zu, ohne zu bewerten, und frag nach dem Wann und dem Wie, nicht nach dem Warum. Das Warum kommt von selbst. Und denk daran: Er ist ein Mensch, auch wenn sein Name in unseren Akten steht.
-> 그럼 평가 없이 듣고 언제, 어떻게를 물어, 왜가 아니라. 왜는 저절로 따라와. 그리고 기억해. 그는 이름이 우리 기록철에 있어도 사람이야.
+**KONRAD:** Zähl im Kopf bis fünf, bevor du etwas sagst.
+> 말하기 전에 속으로 다섯까지 세.
 
-**HANNA:** Danke, Konrad. Du hast eine Art, mir das Wichtigste immer in den Satz zu legen, den ich am wenigsten vergesse.
-> 고마워요, Konrad. 당신은 늘 가장 중요한 걸 내가 가장 덜 잊을 문장에 담아 주는 재주가 있어요.
+**KONRAD:** Meistens kommt er dir zuvor, und du hörst mehr.
+> 대개 그가 먼저 말하고, 더 많이 듣게 돼.
 
-**KONRAD:** Dann habe ich meinen Beruf nicht ganz verfehlt. Komm, wir gehen etwas essen, du brauchst Kraft, und die Kantine hat mittags erstaunlich gute Hähnchenschnitzel.
-> 그럼 내 직업을 완전히 놓치진 않았나 보네. 가자, 뭘 좀 먹자. 힘이 필요하고, 구내식당 점심 치킨 슈니첼이 놀랍도록 맛있어.
+**HANNA:** Verstanden. Dann halte ich ihm die Fakten nacheinander vor, vom Harmlosen zum Gewichtigen.
+> 알겠어요. 사실들을 무해한 것부터 중대한 것까지 차례로 들이댈게요.
 
-**HANNA:** Eine Sache beschäftigt mich noch: Was, wenn er zusammenbricht und mehr sagt, als er später verantworten kann? Das wäre kein Gewinn, wenn es vor Gericht nicht verwertbar ist.
-> 하나 더 마음에 걸려요. 그가 무너져서 나중에 책임질 수 있는 것보다 많이 말하면요? 법정에서 쓸 수 없다면 이득이 아니에요.
+**KONRAD:** Richtig. Achte darauf, was er nicht abstreitet.
+> 맞아. 그가 부인하지 않는 게 뭔지 봐.
 
-**KONRAD:** Deshalb unterbrichst du in dem Moment und sagst, was du vorhin besprochen hast: Er soll einen Anwalt holen. Ein Geständnis, das auf einem fairen Weg zustande kommt, trägt länger als zehn, die man erzwungen hat.
-> 그래서 그 순간 멈추고 아까 말한 대로 변호사를 부르라고 하는 거야. 공정한 방식으로 나온 자백은 강요된 열 개보다 오래가.
+**KONRAD:** Bleibt er bei einem Punkt ruhig und wird bei einem anderen heftig, siehst du den wunden Punkt.
+> 한 대목에선 조용하고 다른 대목에서 격해지면 아픈 곳이 보여.
 
-**HANNA:** Dann bin ich vorbereitet. Ich nehme nur ein Notizbuch mit, kein Aufnahmegerät, und danach schreibe ich sofort ein Gedächtnisprotokoll, solange alles frisch ist.
-> 그럼 준비됐어요. 수첩만 가져가고 녹음기는 안 가져가고, 모든 게 생생할 때 곧바로 기억 기록을 쓸게요.
+**HANNA:** Und wenn er sagt, er sei gezwungen worden?
+> 그가 강요당했다고 하면요?
 
-**KONRAD:** Das ist der richtige Weg. Und jetzt Mittagessen, sonst wirst du später blass, und Oskar Brandt merkt sofort, dass du angespannt bist.
-> 그게 맞는 길이야. 이제 점심을 먹자. 안 그러면 나중에 창백해지고 Oskar Brandt가 곧바로 네가 긴장한 걸 알아챌 거야.
+**HANNA:** Ein Indiz dafür haben wir nicht, aber ausgeschlossen ist es nicht.
+> 정황은 없지만 배제할 수도 없어요.
+
+**KONRAD:** Also dann hör zu, ohne zu bewerten. Frag nach dem Wann und dem Wie, nicht nach dem Warum.
+> 그럼 평가 없이 들어. 왜가 아니라 언제, 어떻게를 물어.
+
+**KONRAD:** Das Warum kommt von selbst. Er ist ein Mensch, auch wenn sein Name in unseren Akten steht.
+> 왜는 저절로 와. 그는 이름이 기록철에 있어도 사람이야.
+
+**HANNA:** Danke, Konrad. Das merke ich mir.
+> 고마워요, Konrad. 기억해 둘게요.
+
+**HANNA:** Was, wenn er zusammenbricht?
+> 그가 무너지면요?
+
+**KONRAD:** Also dann unterbrichst du und sagst, er soll einen Anwalt hinzuziehen.
+> 그럼 멈추고 변호사를 부르라고 해.
+
+**KONRAD:** Ein fair zustande gekommenes Geständnis trägt länger als zehn erzwungene.
+> 공정하게 나온 자백은 강요된 열 개보다 오래가.
+
+**HANNA:** Klar. Nur ein Notizbuch, kein Aufnahmegerät.
+> 알겠어요. 수첩만, 녹음기는 없이요.
+
+**KONRAD:** Gut so. Und jetzt Mittagessen!
+> 좋아. 이제 점심이다!
 
 ## Szene 5 — Berlin, Kantine im Parlamentsviertel · 화요일 낮 열두 시 반, 구내식당
 
-**KASSIERERIN:** Der Nächste, bitte. Was darf es sein? Heute gibt es das Tagesgericht mit Hähnchenschnitzel und Kartoffelsalat, eine Gemüsepfanne mit Reis und eine Linsensuppe.
-> 다음 분 오세요. 뭘 드릴까요? 오늘의 메뉴는 치킨 슈니첼과 감자 샐러드, 채소 볶음 밥, 렌즈콩 수프예요.
+**KASSIERERIN:** Der Nächste! Was darf's sein?
+> 다음 분! 뭘 드릴까요?
 
-**HANNA:** Ich nehme die Gemüsepfanne und einen Salat, bitte. Dazu ein stilles Wasser. Judith, Konrad, wollt ihr schon bestellen, oder braucht ihr noch einen Moment?
-> 채소 볶음 밥과 샐러드 주세요. 탄산 없는 물도 하나요. Judith, Konrad, 먼저 주문할래요, 아니면 잠깐 더 필요해요?
+**KASSIERERIN:** Heute gibt es Hähnchenschnitzel mit Kartoffelsalat, Gemüsepfanne mit Reis und Linsensuppe.
+> 오늘은 치킨 슈니첼과 감자 샐러드, 채소 볶음밥, 렌즈콩 수프예요.
 
-**JUDITH:** Ich nehme die Linsensuppe und ein Brötchen, mehr schaffe ich im Moment nicht. Haben Sie auch einen Tee, oder gibt es hier nur Kaffee aus dem Automaten?
-> 저는 렌즈콩 수프와 빵이요. 지금은 그 이상은 못 먹겠어요. 차도 있나요, 아니면 여기엔 자판기 커피뿐인가요?
+**HANNA:** Ich nehme ja die Gemüsepfanne und einen Salat, bitte.
+> 채소 볶음밥과 샐러드 주세요.
 
-**KASSIERERIN:** Tee gibt es am Getränkeautomaten links, schwarz und Kräuter. Für den Herrn dann das Schnitzel, nehme ich an?
-> 차는 왼쪽 음료 자판기에 홍차와 허브차가 있어요. 그럼 이분께는 슈니첼 드릴까요?
+**HANNA:** Und ein stilles Wasser. Und ihr?
+> 그리고 탄산 없는 물도요. 두 분은요?
 
-**KONRAD:** Ja, das Schnitzel mit Kartoffelsalat, bitte. Und wenn Sie noch eine Zitrone dazulegen könnten, wäre ich Ihnen sehr dankbar.
-> 네, 슈니첼에 감자 샐러드 주세요. 그리고 레몬을 하나 더 얹어 주시면 정말 감사하겠습니다.
+**JUDITH:** Ich nehme doch die Linsensuppe und ein Brötchen. Mehr schaffe ich gerade nicht.
+> 렌즈콩 수프와 빵이요. 지금은 그 이상 못 먹겠어요.
 
-**KASSIERERIN:** Aber gern. Das macht zusammen achtzehn Euro dreißig. Haben Sie eine Mitarbeiterkarte, oder zahlen Sie als Gäste?
-> 그럼요. 합쳐서 18유로 30센트예요. 직원 카드 있으세요, 아니면 손님으로 결제하세요?
+**JUDITH:** Haben Sie denn auch Tee, oder gibt es nur Automatenkaffee?
+> 차도 있나요, 아니면 자판기 커피뿐인가요?
 
-**HANNA:** Wir zahlen als Gäste, und zwar zusammen. Hier ist meine Karte. Bekomme ich einen Beleg?
-> 손님으로 같이 결제할게요. 카드 여기 있어요. 영수증 받을 수 있나요?
+**KASSIERERIN:** Tee gibt es am Getränkeautomaten links, schwarz und Kräuter.
+> 차는 왼쪽 음료 자판기에 홍차와 허브차가 있어요.
 
-**KASSIERERIN:** Natürlich, der kommt gleich. Setzen Sie sich ruhig schon, ich bringe Ihnen die Suppe an den Tisch, die ist heiß.
-> 물론이죠, 곧 나와요. 먼저 앉아 계세요, 수프는 뜨거우니 탁자로 가져다 드릴게요.
+**KASSIERERIN:** Für den Herrn dann das Schnitzel, nehme ich an?
+> 이분께는 슈니첼 드릴까요?
 
-**OSKAR:** Frau Becker, das ist ja eine Überraschung. Ich habe Sie lange nicht mehr hier gesehen. Darf ich mich einen Moment dazusetzen, oder stören wir Ihre Besprechung?
-> Becker 씨, 놀랍네요. 여기서 오랫동안 못 뵀어요. 잠깐 합석해도 될까요, 아니면 회의를 방해하나요?
+**KONRAD:** Ja, das Schnitzel mit Kartoffelsalat.
+> 네, 감자 샐러드 곁들인 슈니첼이요.
 
-**HANNA:** Herr Brandt, guten Tag. Sie stören überhaupt nicht, wir essen nur gemeinsam zu Mittag. Das sind meine Kollegen, Herr Weiß und Frau Maier. Setzen Sie sich gern.
-> Brandt 씨, 안녕하세요. 전혀 방해 아니에요, 그냥 같이 점심 먹는 거예요. 제 동료 Weiß 씨와 Maier 씨예요. 앉으세요.
+**KONRAD:** Könnten Sie denn noch eine Zitrone dazulegen? Das wäre sehr nett.
+> 레몬도 하나 얹어 주실 수 있나요? 정말 고맙겠어요.
 
-**OSKAR:** Angenehm. Ich bleibe nur kurz, ich habe nach dem Essen noch eine Ausschusssitzung. Nach dem Wochenende sind alle im Haus ziemlich nervös, wie Sie sich denken können.
-> 반갑습니다. 오래 있진 않을게요, 식후에 위원회 회의가 있어서요. 주말 이후 청사 안 모두가 꽤 예민해요, 짐작하시겠지만.
+**KASSIERERIN:** Gern. Zusammen achtzehn Euro dreißig.
+> 그럼요. 합쳐서 18유로 30센트예요.
 
-**HANNA:** Das kann ich mir vorstellen. Herr Brandt, ich würde Sie gern etwas fragen, das mit der Arbeit der Ausschüsse zu tun hat. Hätten Sie später Zeit für ein Gespräch, vielleicht heute Nachmittag?
-> 상상이 돼요. Brandt 씨, 위원회 업무와 관련해 여쭙고 싶은 게 있어요. 나중에, 오늘 오후에 대화할 시간이 있으실까요?
+**KASSIERERIN:** Haben Sie eine Mitarbeiterkarte, oder zahlen Sie als Gäste?
+> 직원 카드 있으세요, 아니면 손님으로 결제하세요?
 
-**OSKAR:** Heute wird es eng, aber nach siebzehn Uhr könnte ich mir etwas Zeit nehmen. Wo möchten Sie sich treffen, in meinem Büro oder bei Ihnen?
-> 오늘은 빠듯하지만 17시 이후엔 시간을 낼 수 있을 거예요. 어디서 만나길 원하세요, 제 사무실에서요 아니면 거기서요?
+**HANNA:** Als Gäste, zusammen. Hier, bitte.
+> 손님으로 같이요. 여기요.
 
-**HANNA:** Weder noch. Ich schlage das Café am Neuen See im Tiergarten vor, gegen halb sechs. Dort ist es ruhig, und wir können in Ruhe reden, ohne Telefone und Termine.
-> 둘 다 아니에요. 티어가르텐 노이어 호수 카페를 제안해요, 다섯 시 반쯤요. 조용해서 전화와 일정 없이 차분히 얘기할 수 있어요.
+**HANNA:** Bekomme ich bitte einen Beleg?
+> 영수증 받을 수 있나요?
 
-**OSKAR:** Das klingt angenehmer als ein Büro. Gut, halb sechs am See. Ich komme allein, wenn Ihnen das recht ist.
-> 사무실보다 편하겠네요. 좋아요, 다섯 시 반 호숫가. 괜찮으시면 혼자 갈게요.
+**KASSIERERIN:** Natürlich, der kommt gleich. Setzen Sie sich ruhig, ich bringe die Suppe.
+> 물론이죠, 곧 나와요. 먼저 앉으세요, 수프는 가져다 드릴게요.
+
+**OSKAR:** Frau Becker, ja, eine Überraschung!
+> Becker 씨, 와, 놀랍네요!
+
+**OSKAR:** Darf ich mich kurz dazusetzen, oder störe ich Ihre Besprechung?
+> 잠깐 합석해도 될까요, 아니면 회의를 방해하나요?
+
+**HANNA:** Sie stören überhaupt nicht, Herr Brandt.
+> 전혀 방해 아니에요, Brandt 씨.
+
+**HANNA:** Wir essen eben nur zusammen. Das sind Herr Weiß und Frau Maier.
+> 그냥 같이 점심 먹는 거예요. 이쪽은 Weiß 씨와 Maier 씨예요.
+
+**OSKAR:** Angenehm. Ich bleibe nur kurz, ich habe gleich eine Ausschusssitzung.
+> 반갑습니다. 오래 안 있어요, 곧 위원회 회의가 있어서요.
+
+**HANNA:** Kann ich mir vorstellen. Herr Brandt, ich habe eine Frage zur Ausschussarbeit.
+> 상상이 돼요. Brandt 씨, 위원회 업무에 대해 여쭙고 싶어요.
+
+**HANNA:** Hätten Sie heute Nachmittag Zeit für ein Gespräch?
+> 오늘 오후에 대화할 시간 있으세요?
+
+**OSKAR:** Heute wird es eng, aber nach siebzehn Uhr geht es.
+> 오늘은 빠듯하지만 17시 이후엔 돼요.
+
+**OSKAR:** Wo wollen wir uns denn treffen, in meinem Büro oder bei Ihnen?
+> 어디서 만날까요, 제 사무실이요 아니면 거기요?
+
+**HANNA:** Weder noch. Ich schlage einen neutralen Ort vor: das Café am Neuen See, gegen halb sechs.
+> 둘 다 아니에요. 중립 장소를 제안해요, 다섯 시 반쯤 노이어 호수 카페요.
+
+**HANNA:** Dort können wir in Ruhe reden, ohne Telefone und Termine.
+> 전화와 일정 없이 차분히 얘기할 수 있어요.
+
+**OSKAR:** Klingt gut. Halb sechs am See.
+> 좋아요. 다섯 시 반 호숫가에서요.
+
+**OSKAR:** Ich komme halt allein, wenn Ihnen das recht ist.
+> 괜찮으시면 혼자 갈게요.
 
 ## Szene 6 — Berlin, Café am Neuen See · 화요일 오후 다섯 시 삼십 분, 호숫가 카페
 
-**KELLNER:** Guten Abend, willkommen am See. Die Terrasse ist noch warm, wenn Sie draußen sitzen möchten. Was kann ich Ihnen bringen?
-> 안녕하세요, 호숫가에 오신 걸 환영합니다. 테라스가 아직 따뜻하니 밖에 앉으셔도 돼요. 뭘 가져다 드릴까요?
+**KELLNER:** Guten Abend, willkommen am See. Was kann ich Ihnen bringen?
+> 안녕하세요, 호숫가에 오신 걸 환영합니다. 뭘 드릴까요?
 
-**HANNA:** Einen Kräutertee, bitte. Herr Brandt, was möchten Sie? Sie sind eingeladen, ich bestehe darauf.
-> 허브차 한 잔 주세요. Brandt 씨는 뭘 드시겠어요? 초대한 거니 제가 낼게요, 고집이에요.
+**HANNA:** Einen Kräutertee, bitte. Und Sie?
+> 허브차 한 잔 주세요. 당신은요?
 
-**OSKAR:** Dann nehme ich einen Kaffee, schwarz, und ein Stück Apfelkuchen, wenn Sie noch welchen haben. Ich habe seit dem Morgen nichts mehr gegessen außer dem, was in der Kantine stand.
-> 그럼 블랙커피 한 잔과 애플 케이크 한 조각 주세요, 아직 있으면요. 아침 이후엔 구내식당에서 먹은 것 말고는 못 먹었어요.
+**OSKAR:** Also dann einen schwarzen Kaffee und ein Stück Apfelkuchen, wenn Sie noch welchen haben.
+> 그럼 블랙커피와 애플 케이크 한 조각, 아직 있으면요.
 
-**KELLNER:** Apfelkuchen haben wir noch, mit Sahne oder ohne? Dann komme ich gleich mit den Getränken zurück.
-> 애플 케이크는 있어요, 생크림 곁들일까요, 아니면 없이요? 음료와 함께 바로 돌아올게요.
+**KELLNER:** Apfelkuchen gibt es. Mit Sahne?
+> 애플 케이크 있어요. 생크림 곁들일까요?
 
-**OSKAR:** Mit Sahne, bitte. Wissen Sie, Frau Becker, ich bin ehrlich überrascht über Ihre Einladung. Wir haben bisher nur dienstlich miteinander gesprochen.
-> 생크림 곁들여 주세요. 있잖아요, Becker 씨, 초대에 솔직히 놀랐어요. 지금까지 업무로만 대화했으니까요.
+**OSKAR:** Mit Sahne, bitte. Wissen Sie, Frau Becker, Ihre Einladung überrascht mich.
+> 생크림 곁들여 주세요. 있잖아요, Becker 씨, 초대에 놀랐어요.
 
-**HANNA:** Dann lassen Sie mich zuerst etwas Wichtiges sagen. Ich bin keine Ermittlerin, und dieses Gespräch ist freiwillig. Sie müssen nichts sagen, Sie dürfen jederzeit aufstehen und gehen, und wenn Sie einen Anwalt hinzuziehen möchten, ist das Ihr gutes Recht.
-> 그럼 먼저 중요한 걸 말씀드릴게요. 저는 수사관이 아니고 이 대화는 자발적이에요. 아무 말씀 안 하셔도 되고 언제든 일어나 가셔도 되고, 변호사를 부르고 싶으시면 당연한 권리예요.
+**OSKAR:** Wir haben bisher nur dienstlich miteinander gesprochen.
+> 지금까지 업무로만 대화했으니까요.
 
-**OSKAR:** Das klingt ernst. Sie sprechen, als ginge es um etwas anderes als die Ausschussarbeit, nicht wahr?
-> 심각하게 들리네요. 위원회 업무가 아니라 다른 것에 관한 것처럼 말씀하시네요, 그렇죠?
+**HANNA:** Also dann lassen Sie mich zuerst etwas Wichtiges sagen.
+> 그럼 먼저 중요한 걸 말씀드릴게요.
 
-**HANNA:** Es hängt damit zusammen, aber ich möchte es Ihnen Schritt für Schritt erklären. Erst würde ich gern verstehen, wie Ihre letzten Wochen verlaufen sind. Die Wahlnacht muss für Sie sehr anstrengend gewesen sein.
-> 연관은 있지만 단계별로 설명하고 싶어요. 먼저 최근 몇 주가 어땠는지 알고 싶어요. 선거날 밤은 매우 힘드셨을 것 같아요.
+**HANNA:** Ich bin schon keine Ermittlerin, und das hier ist ein freiwilliges Gespräch.
+> 저는 수사관이 아니고 이건 자발적인 대화예요.
 
-**OSKAR:** Das war sie. Ich habe in meinem Büro vor dem Fernseher gesessen und Zahlen gelesen, bis mir die Augen brannten. Meine Abgeordnete war bis Mitternacht in Sitzungen, und ich habe versucht, dass alles seinen Gang geht.
-> 그랬어요. 사무실에서 텔레비전 앞에 앉아 눈이 따가울 때까지 숫자를 읽었어요. 담당 의원님은 자정까지 회의 중이었고 저는 모든 게 제대로 돌아가게 하려 애썼죠.
+**HANNA:** Sie müssen nichts sagen und dürfen jederzeit gehen. Niemand setzt Sie unter Druck.
+> 아무 말 안 하셔도 되고 언제든 가셔도 돼요. 아무도 압박하지 않아요.
 
-**HANNA:** Waren Sie die ganze Zeit im Büro, oder sind Sie zwischendurch irgendwo gewesen?
-> 내내 사무실에 계셨나요, 아니면 중간에 어딘가 가셨나요?
+**HANNA:** Und wenn Sie einen Anwalt hinzuziehen möchten, ist das Ihr gutes Recht.
+> 변호사를 부르고 싶으시면 당연한 권리예요.
 
-**OSKAR:** Ich war im Haus, ja. Am Abend vielleicht zwischendurch kurz in der Kantine, aber sonst saß ich am Schreibtisch. Warum fragen Sie so genau?
-> 청사에는 있었어요, 네. 저녁에 잠깐 구내식당에 갔을 수는 있지만 나머지는 책상에 앉아 있었어요. 왜 그렇게 정확히 물으시죠?
+**OSKAR:** Das klingt ernst. Es geht also nicht nur um die Ausschussarbeit, oder?
+> 심각하게 들리네요. 위원회 업무만의 얘기가 아니죠, 그렇죠?
 
-**HANNA:** Weil ich Ihnen gleich einige Dinge zeigen möchte, die mir wichtig erscheinen, und ich möchte zuerst Ihre Sicht hören. Möchten Sie noch etwas zu Ihrem Abend sagen?
-> 곧 중요해 보이는 몇 가지를 보여 드리고 싶은데, 먼저 당신의 관점을 듣고 싶어서요. 그날 저녁에 대해 더 하실 말씀 있으세요?
+**HANNA:** Es hängt ja damit zusammen. Ich stelle erst ein paar offene Fragen, dann erkläre ich es.
+> 연관은 있어요. 먼저 몇 가지 열린 질문을 하고 설명할게요.
 
-**KELLNER:** Ihr Tee und der Kaffee, bitte sehr. Der Kuchen kommt in ein paar Minuten, er wird gerade frisch aufgeschnitten. Wenn Sie noch etwas brauchen, rufen Sie mich einfach.
-> 차와 커피 나왔습니다. 케이크는 몇 분 뒤에 나와요, 방금 막 썰고 있어서요. 더 필요한 게 있으면 그냥 불러 주세요.
+**HANNA:** Die Wahlnacht war sicher anstrengend.
+> 선거날 밤은 힘드셨겠어요.
 
-**HANNA:** Vielen Dank, wir kommen zurecht. Herr Brandt, noch eine Frage, bevor wir zu den Unterlagen kommen: Wie lange arbeiten Sie schon in diesem Büro?
-> 감사합니다, 괜찮아요. Brandt 씨, 서류로 가기 전에 질문 하나만요. 이 사무실에서 일하신 지 얼마나 됐나요?
+**OSKAR:** Das war sie. Ich saß im Büro vor dem Fernseher und habe Zahlen gelesen, bis mir die Augen brannten.
+> 그랬어요. 사무실에서 눈이 따가울 때까지 텔레비전 앞에서 숫자를 읽었죠.
 
-**OSKAR:** Seit etwas mehr als sieben Jahren. Ich habe als Referent angefangen und bin dann Büroleiter geworden. Ich kenne jeden Flur in dem Haus und jede Tür, hinter der etwas besprochen wird.
-> 칠 년 조금 넘었어요. 담당자로 시작해 사무실장이 됐어요. 건물의 모든 복도와 무슨 얘기가 오가는 모든 문을 알고 있죠.
+**OSKAR:** Meine Abgeordnete war bis Mitternacht in Sitzungen, und ich habe versucht, dass alles seinen Gang geht.
+> 의원님은 자정까지 회의였고, 저는 모든 게 제대로 돌아가게 하려 애썼어요.
 
-**HANNA:** Dann kennen Sie auch die Regeln für Besucher und für den Umgang mit Zugangsdaten sehr gut, nehme ich an.
-> 그럼 방문자 규정과 접속 정보 취급 규칙도 아주 잘 아시겠네요.
+**HANNA:** Waren Sie die ganze Zeit dort?
+> 내내 거기 계셨나요?
+
+**OSKAR:** Im Haus, ja. Am Abend vielleicht kurz in der Kantine, sonst am Schreibtisch.
+> 청사엔 있었어요, 네. 저녁에 잠깐 구내식당에 갔을 수는 있지만 나머진 책상에요.
+
+**OSKAR:** Warum fragen Sie so genau?
+> 왜 그렇게 정확히 물으시죠?
+
+**HANNA:** Weil ich Ihnen gleich einiges zeigen möchte. Vorher will ich Ihre Sicht hören.
+> 곧 몇 가지를 보여 드리고 싶은데, 먼저 당신의 관점을 듣고 싶어서요.
+
+**HANNA:** Noch etwas zu diesem Abend?
+> 그날 저녁에 대해 더 있으세요?
+
+**KELLNER:** Ihr Tee und der Kaffee, bitte sehr. Der Kuchen kommt in ein paar Minuten.
+> 차와 커피 나왔습니다. 케이크는 몇 분 뒤에 나와요.
+
+**HANNA:** Danke, wir kommen zurecht. Herr Brandt, wie lange arbeiten Sie schon in diesem Büro?
+> 감사합니다. Brandt 씨, 이 사무실에서 일하신 지 얼마나 됐나요?
+
+**OSKAR:** Seit etwas mehr als sieben Jahren. Erst als Referent, dann als Büroleiter.
+> 칠 년 조금 넘었어요. 담당자로 시작해 사무실장이 됐죠.
+
+**OSKAR:** Ich kenne doch jeden Flur und jede Tür, hinter der etwas besprochen wird.
+> 모든 복도와 무슨 얘기가 오가는 모든 문을 알아요.
+
+**HANNA:** Also dann kennen Sie sicher auch die Regeln für Besucher und Zugangsdaten.
+> 그럼 방문자 규정과 접속 정보 규칙도 잘 아시겠네요.
 
 ## Szene 7 — Berlin, Café am Neuen See · 오후 여섯 시, 사실 제시
 
-**HANNA:** Dann lassen Sie mich beginnen. Während des Angriffs auf die Ergebnisübermittlung wurde ein Beobachterkonto des Bundestagsbüros genutzt, um eine interne Statusseite abzurufen. Zweimal, um einundzwanzig Uhr siebzehn und um dreiundzwanzig Uhr vierzig.
-> 그럼 시작할게요. 결과 전송 공격이 진행되는 동안 연방 의회 사무실의 참관인 계정이 내부 상태 페이지를 조회하는 데 쓰였어요. 두 번, 21시 17분과 23시 40분에요.
+**HANNA:** Also dann lassen Sie mich beginnen. Während des Angriffs wurde ein Beobachterkonto Ihres Büros genutzt.
+> 그럼 시작할게요. 공격 중에 사무실의 참관인 계정이 쓰였어요.
 
-**OSKAR:** Das Konto wird von mehreren Leuten im Büro benutzt, soweit ich weiß. Praktikanten, Referenten, auch ich selbst. Es sagt nichts über eine bestimmte Person.
-> 제가 알기론 사무실의 여러 사람이 그 계정을 써요. 실습생, 담당자들, 저도요. 특정 인물에 대한 말은 아닙니다.
+**HANNA:** Es hat eben eine interne Statusseite abgerufen, zweimal: um einundzwanzig Uhr siebzehn und um dreiundzwanzig Uhr vierzig.
+> 내부 상태 페이지를 두 번 조회했어요. 21시 17분과 23시 40분에요.
 
-**HANNA:** Das stimmt, und ich habe nicht behauptet, dass Sie es waren. Nur ist die Berechtigung für diese Statusseite vier Tage vor der Wahl per E-Mail aus Ihrem Büro erweitert worden, bestätigt mit einem Zugangscode, der Ihnen persönlich zugeordnet ist.
-> 맞는 말씀이고, 당신이라고 주장한 적은 없어요. 다만 이 상태 페이지 권한은 선거 나흘 전 당신 사무실에서 이메일로 확장됐고, 당신 개인에게 할당된 접속 코드로 확인됐어요.
+**OSKAR:** Das Konto benutzen mehrere Leute im Büro, auch ich.
+> 그 계정은 사무실 여러 사람이 써요, 저도요.
 
-**OSKAR:** Der Code ist im Büro bekannt. Wir geben ihn weiter, wenn jemand dringend etwas bearbeiten muss, auch wenn das nicht den Vorschriften entspricht. Ich gebe zu, das ist nachlässig.
-> 그 코드는 사무실에서 알려져 있어요. 누가 급하게 처리할 게 있으면 규정에 맞지 않아도 전달해요. 부주의했다는 건 인정합니다.
+**HANNA:** Stimmt, und ich habe nicht behauptet, dass Sie es waren.
+> 맞아요, 당신이라고 주장한 적은 없어요.
 
-**HANNA:** Danke für Ihre Ehrlichkeit. Ich möchte Ihnen noch etwas zeigen. In der Besucherliste Ihres Büros steht Ihr Name mehrfach als Gastgeber bei Besuchen von Personen, die für die Kanzlei Harmsen tätig sind.
-> 솔직하게 말씀해 주셔서 감사해요. 하나 더 보여 드릴게요. 당신 사무실 방문자 명단에는 Harmsen 로펌 소속 인사들의 방문에서 당신 이름이 여러 번 접대 담당자로 올라 있어요.
+**HANNA:** Aber die Berechtigung wurde vier Tage vor der Wahl per E-Mail aus Ihrem Büro erweitert.
+> 다만 권한은 선거 나흘 전 당신 사무실에서 이메일로 확장됐어요.
 
-**OSKAR:** Die Kanzlei hat uns zu Fragen der Parteienfinanzierung beraten, öffentlich, und das ist legal. Es gehört zum normalen Austausch zwischen Parlament und Fachleuten.
-> 그 로펌은 정당 자금 문제에 대해 공개적으로 자문해 줬고 합법이에요. 의회와 전문가 사이의 평범한 교류에 속해요.
+**HANNA:** Bestätigt mit einem Zugangscode, der Ihnen persönlich zugeordnet ist.
+> 당신 개인에게 할당된 접속 코드로 확인됐고요.
 
-**HANNA:** Das kann sein. Allerdings steht im Beratungsmandat der Kanzlei Ihr Name als Ansprechpartner im parlamentarischen Raum, und die Kanzlei steht hinter der Stiftung, die den Drucker für die gefälschten Quittungen gemietet hat.
-> 그럴 수 있어요. 다만 로펌의 자문 위임서에는 의회 쪽 연락 담당자로 당신 이름이 있고, 그 로펌은 위조 영수증 프린터를 임대한 재단 뒤에 있어요.
+**OSKAR:** Der Code ist im Büro bekannt. Wir geben ihn weiter, wenn jemand dringend etwas bearbeiten muss.
+> 그 코드는 사무실에서 알려져 있어요. 누가 급히 처리할 게 있으면 전달해요.
 
-**OSKAR:** Gefälschte Quittungen? Davon weiß ich nichts. Ich habe mit Quittungen nie zu tun gehabt, und ich verstehe nicht, was Sie mir damit sagen wollen.
-> 위조 영수증이요? 저는 몰라요. 영수증과는 한 번도 상관한 적이 없고, 그 말씀으로 제게 뭘 전하려는 건지 모르겠어요.
+**OSKAR:** Das entspricht ja nicht den Vorschriften. Ich gebe zu, das ist nachlässig.
+> 규정엔 안 맞죠. 부주의했다는 건 인정해요.
 
-**HANNA:** Ich sage Ihnen nur, was die Unterlagen zeigen. Es ist kein Vorwurf, sondern eine Reihe von Zusammentreffen, und ich möchte verstehen, ob es Erklärungen gibt, die wir nicht kennen.
-> 서류가 보여 주는 것만 말씀드려요. 비난이 아니라 일련의 일치이고, 우리가 모르는 설명이 있는지 이해하고 싶어요.
+**HANNA:** Danke für Ihre Ehrlichkeit. Ich muss Ihnen noch etwas vorhalten.
+> 솔직하게 말씀해 주셔서 감사해요. 하나 더 들이댈게요.
 
-**OSKAR:** Ich verstehe, was Sie tun. Sie legen Karten auf den Tisch, eine nach der anderen, und warten darauf, dass ich mich verrate. Das ist ein bekanntes Verfahren, ich habe es in Seminaren gelernt.
-> 뭘 하시는지 알아요. 카드를 한 장씩 탁자에 올려놓고 제가 실수하기를 기다리죠. 잘 알려진 방식이에요, 세미나에서 배웠어요.
+**HANNA:** In Ihrer Besucherliste stehen Sie mehrfach als Gastgeber von Leuten der Kanzlei Harmsen.
+> 방문자 명단에 Harmsen 로펌 사람들의 방문에서 당신이 여러 번 접대 담당으로 올라 있어요.
 
-**HANNA:** Ich möchte nicht, dass Sie sich verraten, sondern dass Sie die Möglichkeit haben, etwas richtigzustellen, bevor andere es für Sie tun. Das ist ein Unterschied, auch wenn er sich schwer anfühlt.
-> 저는 당신이 실수하길 바라는 게 아니라, 다른 사람들이 대신 하기 전에 바로잡을 기회를 갖길 바라요. 다른 일이에요, 무겁게 느껴져도요.
+**OSKAR:** Die Kanzlei hat uns öffentlich zur Parteienfinanzierung beraten. Das ist legal.
+> 그 로펌은 정당 자금에 대해 공개적으로 자문했고, 합법이에요.
 
-**OSKAR:** Sie haben noch nicht gesagt, wer Ihnen das alles erzählt hat. Ist es jemand aus der Kanzlei? Jemand aus meinem Büro?
-> 이 모든 걸 누가 말해 줬는지는 아직 안 말씀하셨네요. 로펌 사람인가요? 제 사무실 사람인가요?
+**HANNA:** Kann sein. Aber im Beratungsmandat steht Ihr Name als Ansprechpartner im parlamentarischen Raum.
+> 그럴 수 있어요. 하지만 자문 위임서에 의회 쪽 연락 담당자로 당신 이름이 있어요.
 
-**HANNA:** Die Unterlagen sprechen für sich, und ich nenne keine Quellen. Ich kann Ihnen nur sagen, dass jeder Schritt in Papier und Zeitstempeln festgehalten ist und dass alles überprüfbar ist.
-> 서류가 스스로 말해 주고, 저는 출처를 밝히지 않아요. 모든 단계가 서류와 시각 기록으로 남아 있고 모두 검증 가능하다는 말만 드릴 수 있어요.
+**HANNA:** Und die Kanzlei steht hinter der Stiftung, die den Drucker für die gefälschten Quittungen gemietet hat.
+> 그리고 그 로펌은 위조 영수증 프린터를 임대한 재단 뒤에 있어요.
 
-**OSKAR:** Sagen wir, ich kenne sie gut genug, um zu wissen, wie sie umgangen werden. Das ist kein Geständnis, nur eine Beobachtung aus sieben Jahren.
-> 얼마나 우회되는지 알 만큼은 안다고 해 둘게요. 자백이 아니라 칠 년간의 관찰이에요.
+**OSKAR:** Gefälschte Quittungen? Davon weiß ich nichts.
+> 위조 영수증이요? 저는 몰라요.
 
-**HANNA:** Ich nehme es als Beobachtung. Darf ich Sie noch zu einer Zahl fragen? In den vergangenen Monaten gab es vierzehn Besuche von Personen der Kanzlei, und in elf Fällen waren Sie der Gastgeber.
-> 관찰로 받아들일게요. 숫자 하나만 더 여쭤도 될까요? 지난 몇 달간 로펌 사람들의 방문이 열네 번 있었고, 열한 번은 당신이 접대 담당이었어요.
+**OSKAR:** Mit Quittungen hatte ich nie zu tun. Was wollen Sie mir damit sagen?
+> 영수증과는 상관한 적 없어요. 그 말로 뭘 전하려는 거죠?
 
-**OSKAR:** Das ist der Teil, der mir am wenigsten gefällt. Elf von vierzehn, das klingt nach einer Absicht, auch wenn es manchmal nur eine Frage des Kalenders war.
-> 그게 제일 마음에 안 드는 부분이에요. 열네 번 중 열한 번이라니 의도처럼 들리죠, 때로는 단지 일정의 문제였을 뿐인데도.
+**HANNA:** Ich sage doch nur, was die Unterlagen zeigen. Es ist kein Vorwurf.
+> 서류가 보여 주는 것만 말해요. 비난이 아니에요.
 
-**HANNA:** Dann lassen Sie uns diesen Punkt in Ruhe anschauen. Mich interessiert, wer die Termine vorgeschlagen hat, nicht nur, wer sie angenommen hat.
-> 그럼 이 점을 차분히 살펴봐요. 약속을 누가 받아들였는지만이 아니라 누가 제안했는지가 궁금해요.
+**OSKAR:** Ich verstehe, was Sie tun. Sie legen Karten auf den Tisch und warten, dass ich mich verrate.
+> 뭘 하시는지 알아요. 카드를 한 장씩 올리고 제가 실수하길 기다리죠.
+
+**HANNA:** Ich will nicht, dass Sie sich verraten. Sie sollen etwas richtigstellen können, bevor andere es tun.
+> 실수하길 바라는 게 아니에요. 다른 사람들이 하기 전에 바로잡을 수 있게 하려는 거예요.
+
+**OSKAR:** Sie haben noch nicht gesagt, wer Ihnen das alles erzählt hat. Jemand aus der Kanzlei?
+> 누가 이걸 말해 줬는지 아직 안 말씀하셨네요. 로펌 사람인가요?
+
+**HANNA:** Die Unterlagen sprechen für sich. Ich nenne keine Quellen.
+> 서류가 스스로 말해요. 출처는 밝히지 않아요.
+
+**OSKAR:** Sagen wir, ich kenne die Regeln gut genug, um zu wissen, wie man sie umgeht.
+> 규칙을 우회하는 방법을 알 만큼은 안다고 해 둘게요.
+
+**OSKAR:** Das ist eben kein Geständnis, nur eine Beobachtung aus sieben Jahren.
+> 자백이 아니라 칠 년간의 관찰이에요.
+
+**HANNA:** Ich nehme es als Beobachtung. Darf ich noch eine Zahl nennen?
+> 관찰로 받아들일게요. 숫자 하나만 더 말해도 될까요?
+
+**HANNA:** In den letzten Monaten gab es vierzehn Besuche der Kanzlei, in elf Fällen waren Sie Gastgeber.
+> 지난 몇 달간 로펌 방문이 열네 번이었고, 열한 번은 당신이 접대 담당이었어요.
+
+**OSKAR:** Das gefällt mir am wenigsten. Elf von vierzehn klingt nach Absicht.
+> 그게 제일 마음에 안 들어요. 열네 번 중 열한 번은 의도처럼 들리죠.
+
+**HANNA:** Schauen wir uns das mal an.
+> 그럼 그걸 한번 살펴봐요.
+
+**HANNA:** Wer hat sie denn vorgeschlagen, wer angenommen?
+> 누가 제안했고 누가 받아들였나요?
 
 ## Szene 8 — Berlin, Café am Neuen See · 오후 여섯 시 사십 분, 침묵과 고백
 
-**KELLNER:** Entschuldigen Sie die Störung, hier ist Ihr Apfelkuchen mit Sahne. Möchten Sie noch etwas trinken, vielleicht ein Glas Wasser dazu?
-> 방해해서 죄송해요, 생크림 얹은 애플 케이크 나왔습니다. 마실 걸 더 드릴까요, 물 한 잔 곁들일까요?
+**KELLNER:** Ihr Apfelkuchen. Ein Wasser dazu?
+> 애플 케이크 나왔어요. 물도 드릴까요?
 
-**OSKAR:** Ja, ein Wasser, bitte. Und lassen Sie uns kurz allein, wir sprechen über etwas Privates. Danke.
-> 네, 물 한 잔 주세요. 그리고 잠시 둘이 있게 해 주세요, 사적인 얘기라서요. 감사합니다.
+**OSKAR:** Ja, ein Wasser, bitte. Und lassen Sie uns kurz allein, wir sprechen über etwas Privates.
+> 네, 물 주세요. 그리고 잠시 둘이 있게 해 주세요, 사적인 얘기라서요.
 
-**HANNA:** Möchten Sie eine Pause machen, Herr Brandt? Wir haben Zeit. Ich möchte nicht, dass Sie das Gefühl haben, unter Druck zu stehen.
-> 잠깐 쉬시겠어요, Brandt 씨? 시간은 있어요. 압박받는다는 느낌을 갖지 않으셨으면 해요.
+**HANNA:** Eine Pause? Wir haben ja Zeit.
+> 잠깐 쉴까요? 시간은 있어요.
 
-**OSKAR:** Nein, es ist gut. Ich habe über das Wochenende schon gespürt, dass etwas auf mich zukommt. Ich konnte nicht schlafen, und jedes Mal, wenn das Telefon klingelte, dachte ich, jetzt ist es so weit.
-> 아니요, 괜찮아요. 주말 동안 뭔가 다가온다는 걸 이미 느꼈어요. 잠을 못 잤고 전화가 울릴 때마다 이제 때가 됐다고 생각했죠.
+**HANNA:** Ich möchte halt nicht, dass Sie sich unter Druck gesetzt fühlen.
+> 압박받는 느낌을 갖지 않으셨으면 해요.
 
-**HANNA:** Wann hatten Sie zum ersten Mal das Gefühl, dass etwas nicht stimmt, Herr Brandt? Ich frage nicht nach Schuld, nur nach dem Zeitpunkt.
-> 뭔가 이상하다는 걸 처음 느낀 게 언제였나요, Brandt 씨? 잘못이 아니라 시점만 묻는 거예요.
+**OSKAR:** Nein, es ist gut. Ich habe es schon am Wochenende gespürt.
+> 아니요, 괜찮아요. 주말에 이미 느꼈어요.
 
-**OSKAR:** Vor etwa sieben Jahren. Damals bin ich in meine erste Anstellung im Parlament gekommen, und eines Abends hat mir jemand eine Mappe gezeigt. Darin stand etwas über meine Familie, das nie öffentlich werden sollte.
-> 칠 년쯤 전이에요. 처음 의회에 취직했을 때였고, 어느 저녁 누가 제게 서류철을 보여 줬어요. 그 안에는 결코 공개돼선 안 되는 우리 가족에 관한 내용이 있었어요.
+**HANNA:** Wann hatten Sie zum ersten Mal das Gefühl, dass etwas nicht stimmt?
+> 뭔가 이상하다고 처음 느낀 게 언제였나요?
 
-**HANNA:** Möchten Sie erzählen, was das war? Ich dränge nicht, und Sie müssen nichts nennen, was Sie nicht nennen wollen.
-> 그게 뭐였는지 얘기하고 싶으세요? 재촉하지 않고, 말하고 싶지 않은 건 말하지 않으셔도 돼요.
+**HANNA:** Ich frage schon nicht nach Schuld, nur nach dem Zeitpunkt.
+> 잘못이 아니라 시점만 묻는 거예요.
 
-**OSKAR:** Es betraf meinen Bruder, eine Geschichte, die nie vor Gericht kam, weil sie damals gütlich geregelt wurde. Der Mann, der mir die Mappe zeigte, sagte nur: Wir wollen, dass Sie der Gegend nützlich bleiben.
-> 제 형에 관한 일이었어요. 당시 원만히 해결돼서 법정에 간 적이 없는 사건이죠. 서류철을 보여 준 남자는 그저 이렇게 말했어요. 우리는 당신이 이 지역에 계속 쓸모 있기를 바란다고요.
+**OSKAR:** Vor etwa sieben Jahren, in meiner ersten Anstellung im Parlament.
+> 칠 년쯤 전, 의회 첫 직장에서요.
 
-**HANNA:** Und dann? Was haben sie von Ihnen verlangt, am Anfang?
-> 그다음엔요? 처음에 그들이 당신에게 뭘 요구했나요?
+**OSKAR:** Eines Abends hat mir jemand eine Mappe gezeigt. Darin stand etwas über meine Familie.
+> 어느 저녁 누가 서류철을 보여 줬어요. 우리 가족에 관한 내용이 있었죠.
 
-**OSKAR:** Nichts Großes. Termine, Tagesordnungen, wer mit wem spricht. Ich dachte, es sei harmlos, so etwas liest man ohnehin in der Zeitung. Später kamen Bitten wie die, bestimmten Besuchern Zugang zu verschaffen, und die waren nie harmlos.
-> 큰 건 아니었어요. 일정, 안건, 누가 누구와 이야기하는지. 어차피 신문에서 읽을 거라 무해하다고 생각했죠. 나중엔 특정 방문자에게 출입을 마련해 달라는 부탁이 왔고, 그건 결코 무해하지 않았어요.
+**HANNA:** Möchten Sie denn erzählen, was das war? Ich dränge nicht.
+> 그게 뭐였는지 얘기하고 싶으세요? 재촉하진 않아요.
 
-**HANNA:** Sie sagen, Sie wurden unter Druck gesetzt. Hat dieser Druck die ganze Zeit angehalten, oder gab es Phasen, in denen man Sie in Ruhe ließ?
-> 압박을 받으셨다고 하셨어요. 그 압박이 계속 이어졌나요, 아니면 가만히 내버려둔 시기도 있었나요?
+**OSKAR:** Es betraf meinen Bruder, eine Geschichte, die damals gütlich geregelt wurde.
+> 제 형에 관한 일, 당시 원만히 해결된 사건이었어요.
 
-**OSKAR:** Er war ein Hintergrundrauschen, immer da. Zu Jahrestagen kam ein Brief, nichts Offenes, nur ein Hinweis, dass man sich erinnert. Das reicht, wenn man weiß, was dahintersteht.
-> 배경 소음 같았어요, 항상 있었죠. 기념일마다 편지가 왔는데 드러내 놓은 건 없고, 기억하고 있다는 암시뿐이었어요. 그 뒤에 뭐가 있는지 알면 그걸로 충분하죠.
+**OSKAR:** Der Mann sagte nur: Wir wollen, dass Sie der Gegend nützlich bleiben.
+> 그 남자는 그저 우리는 당신이 이 지역에 쓸모 있기를 바란다고 했어요.
 
-**HANNA:** Und den Zugangscode für die Statusseite, haben Sie den weitergegeben, auf Bitte von jemandem aus diesem Kreis?
-> 그럼 상태 페이지 접속 코드는, 그 모임의 누군가 부탁해서 전달하셨나요?
+**HANNA:** Und dann? Was wollten sie zuerst?
+> 그다음엔요? 처음엔 뭘 원했나요?
 
-**OSKAR:** Ich habe einen Termin weitergegeben und ein Passwort aufgeschrieben. Mehr sage ich dazu ohne Anwalt nicht, und ich glaube, das wissen Sie. Aber ich sage Ihnen eines, Frau Becker: Ich habe nie gewollt, dass jemand zu Schaden kommt.
-> 저는 일정 하나를 전달했고 비밀번호 하나를 적어 줬어요. 그 이상은 변호사 없이는 말하지 않겠어요, 아시겠지만요. 하지만 하나는 말씀드립니다, Becker 씨. 누가 다치길 바란 적은 한 번도 없어요.
+**OSKAR:** Termine, Tagesordnungen, wer mit wem spricht. Ich dachte, das sei harmlos.
+> 일정, 안건, 누가 누구와 이야기하는지. 무해하다고 생각했죠.
 
-**HANNA:** Das glaube ich Ihnen, Herr Brandt, und ich schreibe es auf, so wie Sie es gesagt haben. Aber Sie wissen auch, dass das, was Sie gerade gesagt haben, rechtlich nicht folgenlos bleibt.
-> 믿어요, Brandt 씨. 말씀하신 그대로 적어 두겠어요. 하지만 방금 하신 말이 법적으로 결과 없이 끝나지 않는다는 것도 아실 거예요.
+**OSKAR:** Später kamen Bitten, bestimmten Besuchern Zugang zu verschaffen.
+> 나중엔 특정 방문자에게 출입을 마련해 달라는 부탁이 왔어요.
 
-**OSKAR:** Die Termine kamen immer von derselben Stelle, in der Regel am Ende der Woche, und immer mit demselben Satz: Es sei im Interesse aller. Ich habe diesen Satz inzwischen im Schlaf gehört.
-> 약속은 늘 같은 쪽에서 왔고 보통 주말 무렵, 항상 같은 문장과 함께였어요. 모두의 이익을 위한 일이라는 문장요. 이제 잠결에도 그 문장이 들려요.
+**HANNA:** Also unter Druck gesetzt, dauernd?
+> 그럼 압박을 받으셨네요, 계속요?
 
-**HANNA:** Wissen Sie, wer hinter dieser Stelle steht? Einen Namen, ein Gesicht, irgendetwas, das man einordnen könnte?
-> 그 쪽 뒤에 누가 있는지 아세요? 이름이든 얼굴이든 분류할 수 있는 뭔가가요?
+**OSKAR:** Er war wie ein Hintergrundrauschen, immer da. Zu Jahrestagen kam ein Brief.
+> 배경 소음 같았어요. 기념일마다 편지가 왔어요.
 
-**OSKAR:** Ich habe nur Stimmen gehört und Briefe gelesen. Einmal habe ich einen Herrn getroffen, sehr höflich, sehr gepflegt, der sich als Berater vorstellte. Er sprach von Verantwortung und Geschichte, und mir wurde kalt dabei.
-> 목소리만 듣고 편지만 읽었어요. 한 번 어떤 신사를 만났는데 아주 공손하고 단정했고 자문역이라고 소개했어요. 책임과 역사를 말했고, 저는 그 말에 몸이 차가워졌어요.
+**HANNA:** Und den Zugangscode für die Statusseite? Haben Sie den auf Bitte weitergegeben?
+> 그럼 상태 페이지 접속 코드는요? 부탁을 받고 전달하셨나요?
 
-**HANNA:** Das notiere ich. Falls Sie später mit Ihrem Anwalt sprechen wollen, werden Sie Gelegenheit haben, das genauer zu beschreiben, mit Daten und Orten.
-> 적어 둘게요. 나중에 변호사와 이야기하시면 날짜와 장소까지 더 자세히 설명할 기회가 있을 거예요.
+**OSKAR:** Ich habe ja einen Termin weitergegeben und ein Passwort aufgeschrieben.
+> 저는 일정 하나를 전달하고 비밀번호 하나를 적어 줬어요.
+
+**OSKAR:** Mehr sage ich ohne Anwalt nicht. Aber ich wollte nie, dass jemand zu Schaden kommt.
+> 변호사 없이는 더 말 안 해요. 하지만 누가 다치길 바란 적은 없어요.
+
+**HANNA:** Das glaube doch ich Ihnen. Ich nehme es zu Protokoll.
+> 믿어요. 기록에 남길게요.
+
+**OSKAR:** Die Termine kamen immer von derselben Stelle, meist am Wochenende.
+> 약속은 늘 같은 쪽에서, 보통 주말 무렵 왔어요.
+
+**OSKAR:** Immer mit demselben Satz: Es sei im Interesse aller. Den höre ich inzwischen im Schlaf.
+> 늘 같은 문장과 함께요. 모두의 이익을 위한 일이라고요. 이제 잠결에도 들려요.
+
+**HANNA:** Und wissen Sie, wer dahintersteht?
+> 그 뒤에 누가 있는지 아세요?
+
+**OSKAR:** Nur Stimmen und Briefe. Einmal traf ich einen höflichen Herrn.
+> 목소리와 편지뿐이에요. 한 번 공손한 신사를 만났죠.
+
+**OSKAR:** Er sprach von Verantwortung und Geschichte, und mir wurde kalt.
+> 책임과 역사를 말했고, 저는 몸이 차가워졌어요.
+
+**HANNA:** Das notiere eben ich. Mit Ihrem Anwalt können Sie das später genauer beschreiben, mit Daten und Orten.
+> 적어 둘게요. 변호사와 나중에 날짜와 장소까지 더 자세히 설명할 수 있어요.
 
 ## Szene 9 — Berlin, Café am Neuen See · 오후 일곱 시, 절차의 시작
 
-**OSKAR:** Ich weiß. Ich habe Jahre darauf gewartet, dass jemand die Tür öffnet, und gleichzeitig habe ich mich davor gefürchtet. Jetzt, da es geschieht, fühlt es sich merkwürdig ruhig an.
-> 알아요. 누가 문을 열어 주길 몇 년을 기다렸고 동시에 그게 두려웠어요. 이제 일어나고 있는데 이상하게 고요하게 느껴져요.
+**OSKAR:** Ich weiß. Ich habe Jahre darauf gewartet, dass jemand die Tür öffnet.
+> 알아요. 누가 문을 열어 주길 몇 년을 기다렸어요.
 
-**HANNA:** Das Gespräch ist hier zu Ende, Herr Brandt. Ich gehe jetzt nicht weiter, weil Sie ab diesem Punkt einen Anwalt brauchen. Eine Kollegin aus der Bundesanwaltschaft wartet am Eingang und wird Ihnen Ihre Rechte erklären.
-> 대화는 여기서 끝이에요, Brandt 씨. 이 지점부터는 변호사가 필요해서 더 나아가지 않겠어요. 연방검찰 동료가 입구에서 기다리고 있고 당신의 권리를 설명해 줄 거예요.
+**OSKAR:** Jetzt, da es geschieht, fühlt es sich merkwürdig ruhig an.
+> 이제 일어나고 보니 이상하게 고요하게 느껴져요.
 
-**OSKAR:** Eine Kollegin? Sie haben also von Anfang an einen Plan gehabt. Aber ich nehme Ihnen das nicht übel. Sie haben mir erlaubt, zu gehen, und ich bin geblieben, das war meine Entscheidung.
-> 동료요? 처음부터 계획이 있으셨군요. 하지만 원망하지 않아요. 가도 된다고 하셨고 제가 남았으니, 제 결정이었어요.
+**HANNA:** Das Gespräch ist hier zu Ende, Herr Brandt.
+> 대화는 여기서 끝이에요, Brandt 씨.
 
-**JUDITH:** Herr Brandt, mein Name ist Judith Maier, ich arbeite für die Bundesanwaltschaft. Gegen Sie wird ein Ermittlungsverfahren eingeleitet. Sie sind Beschuldigter und haben das Recht, sich zur Sache zu äußern oder nicht, und jederzeit einen Verteidiger zu befragen.
-> Brandt 씨, 저는 연방검찰에서 일하는 Judith Maier입니다. 당신에 대해 수사 절차가 개시됩니다. 당신은 피의자이고, 사건에 대해 진술하거나 하지 않을 권리와 언제든 변호인에게 상담할 권리가 있습니다.
+**HANNA:** Ab hier brauchen Sie einen Anwalt.
+> 여기서부터는 변호사가 필요해요.
 
-**OSKAR:** Ich möchte einen Anwalt, ja. Ich nenne Ihnen gleich den Namen, ich habe ihn im Telefon gespeichert. Darf ich ihn jetzt anrufen?
-> 변호사를 원합니다, 네. 곧 이름을 알려 드릴게요, 휴대폰에 저장해 뒀어요. 지금 전화해도 될까요?
+**HANNA:** Eine Kollegin aus der Bundesanwaltschaft wartet am Eingang und erklärt Ihnen Ihre Rechte.
+> 연방검찰 동료가 입구에서 기다리고 있고 당신의 권리를 설명해 줄 거예요.
 
-**JUDITH:** Selbstverständlich. Wir warten, bis er da ist. Außerdem muss ich Ihnen mitteilen, dass die Durchsuchung Ihres Büros beantragt ist. Sie braucht die Zustimmung des Bundestagspräsidiums, und die Bearbeitung läuft.
-> 물론이죠. 변호사가 올 때까지 기다리겠습니다. 또 당신 사무실 수색이 신청됐다는 것도 알려야 해요. 연방 의회 의장단의 동의가 필요하고 처리 중이에요.
+**OSKAR:** Eine Kollegin? Sie hatten also von Anfang an einen Plan.
+> 동료요? 처음부터 계획이 있으셨군요.
 
-**OSKAR:** Ich werde nichts vernichten und nichts verstecken. Das können Sie in Ihre Akte schreiben, Frau Maier, falls es Ihnen etwas wert ist.
-> 아무것도 폐기하지 않고 숨기지 않겠습니다. 가치가 있다면 기록에 적으셔도 좋습니다, Maier 씨.
+**OSKAR:** Aber ich nehme es nicht übel. Ich bin ja geblieben.
+> 하지만 원망 안 해요. 제가 남았으니까요.
 
-**JUDITH:** Das nehme ich zu Protokoll, und es wird sich zu Ihren Gunsten auswirken, wenn es sich bestätigt. Versprechen kann ich nichts, aber Offenheit wird gewürdigt.
-> 기록해 두겠고, 사실로 확인되면 당신에게 유리하게 작용할 거예요. 약속은 못 하지만 솔직함은 평가받아요.
+**JUDITH:** Herr Brandt, ich bin Judith Maier von der Bundesanwaltschaft.
+> Brandt 씨, 연방검찰의 Judith Maier입니다.
 
-**OSKAR:** Frau Becker, bevor ich gehe, möchte ich Ihnen noch etwas sagen. Es betrifft nicht mich, sondern das, was als Nächstes kommt. Es ist wichtig, und ich sage es, weil ich nicht mehr will, dass es ohne Warnung geschieht.
-> Becker 씨, 가기 전에 하나 말씀드리고 싶어요. 제 일이 아니라 다음에 오는 일에 관한 거예요. 중요하고, 경고 없이 일어나길 더는 원치 않아서 말씀드려요.
+**JUDITH:** Gegen Sie wird ein Ermittlungsverfahren eingeleitet. Sie sind Beschuldigter.
+> 당신에 대해 수사 절차가 개시됩니다. 당신은 피의자입니다.
 
-**HANNA:** Ich höre zu, Herr Brandt. Bitte sprechen Sie langsam, damit ich nichts falsch verstehe, und Frau Maier hört mit.
-> 듣고 있어요, Brandt 씨. 제가 잘못 이해하지 않게 천천히 말씀해 주세요. Maier 씨도 함께 듣고 있고요.
+**JUDITH:** Ich belehre ja Sie: Sie können sich zur Sache äußern oder schweigen.
+> 권리를 고지합니다. 사건에 대해 진술하셔도 되고 침묵하셔도 됩니다.
 
-**JUDITH:** Herr Brandt, ich unterbreche Sie nur kurz: Alles, was Sie jetzt sagen, wird festgehalten. Wenn Sie lieber zuerst mit Ihrem Verteidiger sprechen möchten, können wir das Gespräch an dieser Stelle beenden.
-> Brandt 씨, 잠깐만 끊을게요. 지금 하시는 모든 말은 기록됩니다. 먼저 변호인과 이야기하고 싶으시면 이 지점에서 대화를 끝낼 수 있어요.
+**JUDITH:** Und jederzeit einen Verteidiger befragen.
+> 그리고 언제든 변호인과 상담할 수 있습니다.
 
-**OSKAR:** Nein, das hier muss ich sagen, solange ich den Mut habe. Mein Anwalt wird mich dafür schelten, aber ich will es hinter mir haben.
-> 아니요, 용기가 있을 때 이건 말해야 해요. 변호사는 이 일로 저를 나무라겠지만 끝내고 싶어요.
+**OSKAR:** Ich möchte einen Anwalt, ja. Der Name steht im Telefon.
+> 변호사를 원합니다. 이름은 휴대폰에 있어요.
 
-**HANNA:** Dann lassen Sie sich Zeit, Herr Brandt. Wir hören zu.
-> 그럼 천천히 하세요, Brandt 씨. 듣고 있어요.
+**OSKAR:** Darf ich ihn jetzt anrufen?
+> 지금 전화해도 될까요?
 
-**OSKAR:** Die Wahl war nicht das Ziel. Sie war nur die Probe, die Leute wollten sehen, wie weit man in diesem Land kommt. Das nächste Geschäft läuft in München schon, seit Wochen, und es geht um Verträge, bei denen niemand mehr Fragen stellt.
-> 선거는 목표가 아니었어요. 시험일 뿐이었고, 이 나라에서 어디까지 갈 수 있는지 보려던 거예요. 다음 거래는 뮌헨에서 이미 몇 주 전부터 진행 중이고, 아무도 더 이상 질문하지 않는 계약들에 관한 거예요.
+**JUDITH:** Selbstverständlich. Wir warten auf ihn.
+> 물론이죠. 기다리겠습니다.
+
+**JUDITH:** Die Durchsuchung Ihres Büros ist beantragt.
+> 사무실 수색이 신청됐습니다.
+
+**JUDITH:** Sie braucht die Zustimmung des Bundestagspräsidiums, und die Bearbeitung läuft.
+> 연방 의회 의장단의 동의가 필요하고 처리 중이에요.
+
+**OSKAR:** Nichts vernichten, nichts verstecken, ehrlich.
+> 아무것도 폐기하거나 숨기지 않겠습니다, 정말로요.
+
+**JUDITH:** Das nehme doch ich zu Protokoll. Wenn es sich bestätigt, wirkt es zu Ihren Gunsten.
+> 기록해 두겠습니다. 사실로 확인되면 당신에게 유리하게 작용합니다.
+
+**OSKAR:** Frau Becker, bevor ich gehe, muss ich noch etwas sagen.
+> Becker 씨, 가기 전에 하나 말해야 해요.
+
+**OSKAR:** Es betrifft eben nicht mich, sondern das, was als Nächstes kommt.
+> 제 일이 아니라 다음에 오는 일이에요.
+
+**HANNA:** Ich höre halt zu. Bitte sprechen Sie langsam, damit ich nichts falsch verstehe.
+> 듣고 있어요. 제가 잘못 이해하지 않게 천천히 말씀해 주세요.
+
+**JUDITH:** Ich unterbreche schon kurz: Alles, was Sie jetzt sagen, wird festgehalten.
+> 잠깐 끊을게요. 지금 하시는 모든 말은 기록됩니다.
+
+**JUDITH:** Wenn Sie lieber zuerst mit Ihrem Verteidiger sprechen, beenden wir das hier.
+> 먼저 변호인과 이야기하고 싶으시면 여기서 끝낼 수 있어요.
+
+**OSKAR:** Nein, das muss ich sagen, solange ich den Mut habe.
+> 아니요, 용기가 있을 때 말해야 해요.
+
+**HANNA:** Na gut, lassen Sie sich Zeit.
+> 그럼 천천히 하세요.
+
+**OSKAR:** Die Wahl war nicht das Ziel. Sie war nur die Probe.
+> 선거는 목표가 아니었어요. 시험일 뿐이었죠.
+
+**OSKAR:** Das nächste Geschäft läuft in München schon, seit Wochen.
+> 다음 거래는 뮌헨에서 이미 몇 주 전부터 진행 중이에요.
+
+**OSKAR:** Es geht ja um Verträge, bei denen niemand mehr Fragen stellt.
+> 아무도 더 이상 질문하지 않는 계약들에 관한 거예요.
 
 ## Schlüsselausdrücke (핵심 표현)
 
@@ -479,6 +797,44 @@
 | 13 | die Zustimmung des Bundestagspräsidiums | 연방 의회 의장단의 동의 |
 | 14 | sich zur Sache äußern | 사건에 대해 진술하다 |
 | 15 | zu jemandes Gunsten wirken | ~에게 유리하게 작용하다 |
+
+## Sprechübung (말하기 연습)
+
+### Nachsprechen — 따라 말하기 (대체로 짧은 문장 → 긴 문장 순)
+1. Darf ich ihn jetzt anrufen?
+   > 지금 전화해도 될까요?
+2. Bekomme ich bitte einen Beleg?
+   > 영수증 받을 수 있나요?
+3. Gegen Sie wird ein Ermittlungsverfahren eingeleitet.
+   > 당신에 대해 수사 절차가 개시됩니다.
+4. Erstens: Fang nicht mit dem Beweis an.
+   > 첫째, 증거로 시작하지 마.
+5. Wir haben bisher nur dienstlich miteinander gesprochen.
+   > 지금까지 업무로만 대화했으니까요.
+6. Das Gespräch ist hier zu Ende, Herr Brandt.
+   > 대화는 여기서 끝이에요, Brandt 씨.
+7. Hätten Sie heute Nachmittag Zeit für ein Gespräch?
+   > 오늘 오후에 대화할 시간 있으세요?
+8. Sie müssen nichts sagen und dürfen jederzeit gehen.
+   > 아무 말 안 하셔도 되고 언제든 가셔도 돼요.
+9. Zähl im Kopf bis fünf, bevor du etwas sagst.
+   > 말하기 전에 속으로 다섯까지 세.
+10. Haben Sie eine Mitarbeiterkarte, oder zahlen Sie als Gäste?
+   > 직원 카드 있으세요, 아니면 손님으로 결제하세요?
+11. Und wenn Sie einen Anwalt hinzuziehen möchten, ist das Ihr gutes Recht.
+   > 변호사를 부르고 싶으시면 당연한 권리예요.
+12. Ich schlage einen neutralen Ort vor: das Café am Neuen See, gegen halb sechs.
+   > 중립 장소를 제안해요, 다섯 시 반쯤 노이어 호수 카페요.
+
+### Antworten — 대답 바꿔 말하기
+| Frage (질문) | Antwort A | Antwort B | 한국어 (질문 / 대답) |
+|---|---|---|---|
+| Was darf es sein? | Ich nehme die Gemüsepfanne und einen Salat, bitte. | Die Gemüsepfanne, bitte, und dazu einen Salat. | 뭘 드릴까요? / 채소 볶음밥과 샐러드 주세요. · 채소 볶음밥 주세요, 샐러드도요. |
+| Wo treffen wir uns? | Im Café am Neuen See, gegen halb sechs. | Weder in Ihrem Büro noch bei mir, sondern am See. | 어디서 만날까요? / 다섯 시 반쯤 노이어 호수 카페에서요. · 당신 사무실도 우리 쪽도 아니고 호숫가에서요. |
+| Wann hätten Sie Zeit? | Nach siebzehn Uhr. | Heute wird es eng, aber nach siebzehn Uhr geht es. | 언제 시간 되세요? / 17시 이후요. · 오늘은 빠듯하지만 17시 이후엔 돼요. |
+| Wie lange arbeiten Sie schon in diesem Büro? | Seit etwas mehr als sieben Jahren. | Über sieben Jahre, erst als Referent. | 이 사무실에서 일한 지 얼마나 됐나요? / 칠 년 조금 넘었어요. · 칠 년 넘게요, 처음엔 담당자였어요. |
+| Wer erklärt ihm seine Rechte? | Eine Kollegin aus der Bundesanwaltschaft. | Judith Maier von der Bundesanwaltschaft. | 누가 그에게 권리를 설명하죠? / 연방검찰 동료요. · 연방검찰의 Judith Maier요. |
+| Was möchten Sie trinken? | Einen Kräutertee, bitte. | Für mich einen Kräutertee, danke. | 뭘 드시겠어요? / 허브차 한 잔 주세요. · 저는 허브차로 할게요, 고맙습니다. |
 
 ## 화 끝 한 줄 (Cliffhanger)
 "다음 거래는 뮌헨에서 이미 시작됐다." — 선거의 밤이 끝나고도, Oskar의 마지막 문장은 새로운 계약의 문을 열었다.
