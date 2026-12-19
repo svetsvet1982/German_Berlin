@@ -9,6 +9,7 @@
 - 다음 화 후크: 드레스덴 사무소 면접관이 한나의 이력서를 보며 "당신, 어디서 본 적 있는데요"라고 말한다.
 
 ## 등장인물
+
 - **HANNA** — Hanna Becker, BND 요원. 위장 신분 «Lena Fischer»로 캠페인 사무소에 투입된다.
 - **PAUL** — Paul Hartmann, 연방헌법보호청(BfV) 방첩 담당. 국내 작전 책임을 맡는다.
 - **JUDITH** — Judith Maier, 법률가. 위장 투입의 법적 범위와 이력서의 약점을 검토한다.
@@ -21,449 +22,854 @@
 
 ## Szene 1 — Besprechungsraum, Bundesamt für Verfassungsschutz, Berlin · vormittags, Einsatzbesprechung
 
-**PAUL:** Guten Morgen, Hanna, guten Morgen, Judith. Bevor wir ins Detail gehen, möchte ich das Rechtliche klären, denn der Einsatz in Dresden findet im Inland statt, und da bin ich für die Zuständigkeit verantwortlich.
-> 좋은 아침, 한나, 좋은 아침, 유디트. 세부 사항에 들어가기 전에 법적 문제부터 정리하고 싶어. 드레스덴 작전은 국내에서 이뤄지고, 거기선 관할에 대한 책임이 내게 있으니까.
+**PAUL:** Guten Morgen, Hanna, guten Morgen, Judith. Ich möchte zuerst das Rechtliche klären.
+> 좋은 아침, 한나, 좋은 아침, 유디트. 먼저 법적인 문제부터 정리하고 싶어.
 
-**JUDITH:** Das ist wichtig, weil der BND nach seinem Auftrag grundsätzlich im Ausland tätig ist. Für die Dauer des Einsatzes ist Hanna deshalb formal deinem Haus zugeordnet, und die Anordnung dazu liegt unterschrieben vor.
-> 그게 중요한 이유는 BND가 임무상 기본적으로 해외에서 활동하기 때문이야. 그래서 작전 기간에 한나는 형식상 네 기관에 배속되고, 그에 대한 명령서는 서명된 채 갖춰져 있어.
+**JUDITH:** Gute Idee. Der Einsatz in Dresden ist ja im Inland.
+> 좋은 생각이야. 드레스덴 작전은 국내잖아.
 
-**HANNA:** Ich bekomme also zwei Vorgesetzte auf dem Papier und im Alltag eigentlich nur mich selbst. Das ist die Art Arbeitsteilung, die ich mag.
-> 그러니까 서류상 상관이 둘이고 일상에선 사실상 나 혼자네. 내가 좋아하는 업무 분담이야.
+**PAUL:** Genau, und für die Zuständigkeit bin ich verantwortlich.
+> 맞아, 그리고 관할은 내가 책임져.
 
-**PAUL:** Nimm es nicht auf die leichte Schulter. Die Partei ist legal, und solange sie nicht verboten ist, dürfen wir sie nur beobachten, wenn tatsächliche Anhaltspunkte für verfassungsfeindliche Bestrebungen oder für Straftaten im Umfeld vorliegen. Beides haben wir, aber es muss sauber dokumentiert sein.
-> 가볍게 여기지 마. 정당은 합법이고, 금지되지 않은 동안엔 헌법에 적대적인 시도나 주변의 범죄에 대한 구체적 단서가 있을 때만 관찰할 수 있어. 우리에겐 둘 다 있지만 깔끔하게 기록돼 있어야 해.
+**JUDITH:** Der BND darf nach seinem Auftrag eigentlich nur im Ausland arbeiten.
+> BND는 임무상 원래 해외에서만 일할 수 있지.
 
-**JUDITH:** Und noch eine klare Grenze: Du darfst niemanden zu einer Straftat anstiften. Du beobachtest, du dokumentierst, aber du stellst keine Fallen auf, die Menschen erst zu etwas bringen, das sie sonst nicht getan hätten.
-> 그리고 분명한 한계 하나 더. 누구도 범죄를 하도록 부추겨선 안 돼. 관찰하고 기록하지만, 사람들이 그러지 않았을 일을 하게 만드는 함정을 놓아선 안 돼.
+**HANNA:** Und was heißt das für mich?
+> 그럼 나한테는 어떤 의미야?
 
-**HANNA:** Das ist verständlich, und es entspricht auch meinem Verständnis meiner Arbeit. Ich will niemanden anstiften, ich will sehen, was ohnehin geschieht.
-> 이해돼요, 그리고 내 일에 대한 이해와도 맞아요. 누굴 부추기려는 게 아니라 어차피 벌어지는 일을 보려는 거예요.
+**JUDITH:** Für die Dauer des Einsatzes bist du formal Pauls Haus zugeordnet.
+> 작전 기간에는 형식상 네가 폴의 기관에 배속돼.
 
-**PAUL:** Gut. Dann zur Legende. Die Person, die du spielst, heißt Lena Fischer, ist einunddreißig, kommt aus Leipzig und lebt seit zwei Jahren in Berlin. Sie hat ein Studium der Kommunikationswissenschaft nach sechs Semestern abgebrochen.
-> 좋아. 그럼 신분 설정으로 가자. 네가 연기할 인물의 이름은 레나 피셔, 서른한 살, 라이프치히 출신으로 이 년째 베를린에 살아. 의사소통학 전공을 육 학기 뒤 중퇴했고.
+**HANNA:** Gibt es dafür etwas Schriftliches?
+> 그에 대한 서류가 있어?
 
-**HANNA:** Studienabbrecherin, das ist glaubwürdig, aber ich finde es auch ein bisschen klischeehaft. Wer sich ehrenamtlich bei einer Partei engagiert, hat oft eine Geschichte, die erklärt, warum.
-> 학업 중퇴자라는 건 신빙성이 있지만 약간 상투적이기도 해요. 정당에서 자원봉사를 하는 사람은 대개 그 이유를 설명해 주는 사연이 있잖아요.
+**JUDITH:** Klar, die Anordnung liegt unterschrieben vor.
+> 물론이지, 서명된 명령서가 갖춰져 있어.
 
-**PAUL:** Deshalb baut die Legende auf einer Kernwahrheit auf. Ein Teil dessen, was du erzählst, ist wahr: Du kennst Dresden und Leipzig von deiner Familie her, du arbeitest wirklich im Büro, und du hast ein Gespür für Kommunikation. Alles andere ist Hülle.
-> 그래서 설정은 핵심 진실 위에 세워. 네가 하는 말의 일부는 진짜야. 가족 때문에 드레스덴과 라이프치히를 알고, 사무직으로 실제로 일하고, 소통에 대한 감각이 있어. 나머지는 껍데기야.
+**HANNA:** Dann habe ich zwei Vorgesetzte auf dem Papier und im Alltag nur mich selbst. Genau meine Art von Arbeitsteilung.
+> 그러니까 서류상 상관은 둘이고 일상에선 나 혼자네. 딱 내가 좋아하는 업무 분담이야.
 
-**JUDITH:** Eine Legende, die möglichst wenig Erfundenes enthält, ist leichter durchzuhalten. Wer mehr erfinden muss, als er sich merken kann, verrät sich schon beim zweiten Gespräch.
-> 지어낸 게 최대한 적은 신분이 유지하기 쉬워. 기억할 수 있는 것보다 많이 지어내야 하는 사람은 두 번째 대화에서 이미 들통나.
+**PAUL:** Nimm es bitte nicht auf die leichte Schulter.
+> 가볍게 여기지는 마.
 
-**HANNA:** Das leuchtet mir ein. Ich präge mir die wahren Teile gut ein und halte die erfundenen so knapp wie möglich.
-> 납득이 가요. 사실인 부분은 잘 외우고, 꾸민 부분은 가능한 한 짧게 유지할게요.
+**HANNA:** Mach ich nicht. Worauf muss ich achten?
+> 안 그래. 뭘 조심해야 해?
 
-**PAUL:** Genau. Und trag nichts bei dir, was dich verraten könnte. Zettel in der Handtasche sind ein Risiko.
-> 맞아. 그리고 너를 드러낼 만한 건 지니고 다니지 마. 핸드백 속 쪽지는 위험 요소야.
+**PAUL:** Die Partei ist legal. Wir dürfen sie nur beobachten, wenn tatsächliche Anhaltspunkte vorliegen.
+> 그 정당은 합법이야. 실제 근거가 있을 때만 관찰할 수 있어.
 
-**HANNA:** Und was macht Lena beruflich, wenn sie nicht gerade Parteiarbeit leistet?
-> 그럼 레나는 정당 일을 하지 않을 땐 직업이 뭐예요?
+**HANNA:** Und die haben wir?
+> 그 근거는 우리한테 있어?
 
-**PAUL:** Sie arbeitet auf Honorarbasis als Texterin für kleine Firmen und Vereine und hat zwischendurch in einer Eventagentur gejobbt. Das erklärt, warum sie flexibel ist und tagsüber Zeit hat.
-> 소규모 회사와 단체의 카피라이터로 용역 계약으로 일하고 가끔 이벤트 에이전시에서 알바도 했어. 그래서 유연하고 낮에 시간이 있는 걸 설명할 수 있어.
+**PAUL:** Ja, für verfassungsfeindliche Bestrebungen und Straftaten im Umfeld. Aber es muss sauber dokumentiert sein.
+> 응, 헌법에 적대적인 시도와 주변의 범죄에 대해서. 하지만 깔끔하게 기록돼 있어야 해.
 
-**HANNA:** Und warum meldet sie sich gerade jetzt als Freiwillige bei der Allianz Zukunft Land?
-> 그리고 왜 하필 지금 알리안츠 추쿤프트 란트에 자원봉사자로 지원하죠?
+**JUDITH:** Und noch eine klare Grenze: Du darfst niemanden zu einer Straftat anstiften.
+> 그리고 분명한 선이 하나 더 있어. 누구도 범죄로 부추기면 안 돼.
 
-**PAUL:** Weil sie sich über die Politik der letzten Jahre geärgert hat, wie viele andere auch. Sie ist nicht ideologisch, sondern frustriert, und dieser Frust ist leicht zu spielen, weil er dir als Schauspielerin keine Mühe macht.
-> 최근 몇 년의 정치에 화가 났으니까, 다른 많은 사람들처럼요. 이념적인 게 아니라 불만이 쌓인 사람인데, 그 불만은 연기하기 쉬워. 넌 별 노력 없이 할 수 있으니까.
+**HANNA:** Also keine Fallen?
+> 그러니까 함정은 안 된다는 거지?
 
-**HANNA:** Das nehme ich jetzt einmal als Kompliment. Wann geht es los?
-> 그건 일단 칭찬으로 받아들일게요. 언제 시작해요?
+**JUDITH:** Genau. Du beobachtest und dokumentierst, mehr nicht.
+> 맞아. 관찰하고 기록하는 것까지만이야.
 
-**PAUL:** In drei Tagen. Die Partei sucht für ihr Dresdner Büro Helferinnen und Helfer für die letzten sieben Wochen. Das Vorstellungsgespräch ist auf Donnerstag zehn Uhr angesetzt.
-> 삼 일 뒤야. 정당은 드레스덴 사무소에 마지막 칠 주 동안 일할 도우미를 찾고 있어. 면접은 목요일 열 시로 잡혔고.
+**HANNA:** Das sehe ich genauso. Ich will nur sehen, was ohnehin geschieht.
+> 나도 같은 생각이야. 어차피 벌어지는 일을 보고 싶을 뿐이야.
+
+**PAUL:** Gut. Dann zur Legende. Deine Figur heißt Lena Fischer.
+> 좋아. 그럼 위장 신분 얘기로 가자. 네 인물 이름은 레나 피셔야.
+
+**HANNA:** Wie alt ist Lena, und woher kommt sie?
+> 레나는 몇 살이고 어디 출신이야?
+
+**PAUL:** Einunddreißig, aus Leipzig, seit zwei Jahren in Berlin.
+> 서른한 살, 라이프치히 출신, 베를린에 산 지 2년.
+
+**HANNA:** Und was hat sie bisher gemacht?
+> 지금까지 뭘 했는데?
+
+**PAUL:** Sie hat Kommunikationswissenschaft studiert und nach sechs Semestern abgebrochen.
+> 커뮤니케이션학을 전공했다가 여섯 학기 만에 그만뒀어.
+
+**HANNA:** Studienabbrecherin? Ein bisschen klischeehaft, finde ich.
+> 학업 중단자? 좀 진부하지 않아?
+
+**PAUL:** Deshalb baut die Legende auf einer Kernwahrheit auf.
+> 그래서 이 신분은 핵심 진실 위에 세워져 있어.
+
+**HANNA:** Und was ist daran wahr?
+> 그중 뭐가 진짜야?
+
+**PAUL:** Du kennst Dresden und Leipzig von deiner Familie, und du arbeitest wirklich im Büro. Alles andere ist Hülle.
+> 너는 가족 덕에 드레스덴과 라이프치히를 알고, 실제로 사무직으로 일해. 나머지는 겉포장이야.
+
+**JUDITH:** Je weniger erfunden ist, desto leichter hält man es durch.
+> 지어낸 게 적을수록 버티기 쉬워.
+
+**JUDITH:** Wer mehr erfinden muss, als er sich merken kann, verrät sich schon beim zweiten Gespräch.
+> 기억할 수 있는 것보다 많이 지어내야 하는 사람은 두 번째 대화에서 들통나.
+
+**HANNA:** Das leuchtet mir ein. Ich halte die erfundenen Teile so knapp wie möglich.
+> 이해돼. 지어낸 부분은 최대한 짧게 가져갈게.
+
+**PAUL:** Und trag nichts bei dir, was dich verraten könnte. Zettel in der Handtasche sind ein Risiko.
+> 그리고 널 드러낼 만한 건 아무것도 지니지 마. 핸드백 속 메모지도 위험해.
+
+**HANNA:** Klar. Und was macht Lena beruflich?
+> 알겠어. 레나는 직업이 뭐야?
+
+**PAUL:** Sie arbeitet auf Honorarbasis als Texterin für kleine Firmen und Vereine. Zwischendurch hat sie in einer Eventagentur gejobbt.
+> 소규모 회사와 협회의 카피라이터로 건당 보수를 받고 일해. 중간에 이벤트 에이전시에서 알바도 했고.
+
+**HANNA:** Dann hat sie tagsüber Zeit.
+> 그럼 낮에 시간이 있겠네.
+
+**PAUL:** Eben. Das erklärt, warum sie so flexibel ist.
+> 그렇지. 그래서 유연하게 움직일 수 있는 거야.
+
+**HANNA:** Und warum meldet sie sich gerade jetzt ehrenamtlich bei der Allianz Zukunft Land?
+> 그럼 왜 하필 지금 자원봉사로 알리안츠 추쿤프트 란트에 지원하는 건데?
+
+**PAUL:** Sie hat sich über die Politik der letzten Jahre geärgert. Sie ist nicht ideologisch, nur frustriert.
+> 지난 몇 년 정치에 화가 났거든. 이념적이 아니라 그냥 좌절한 거지.
+
+**HANNA:** Frust spielen fällt mir ja nicht schwer.
+> 좌절한 척하는 건 나한테 어렵지 않지.
+
+**PAUL:** Das habe ich nicht gesagt.
+> 내가 그런 말은 안 했어.
+
+**HANNA:** Ich nehme es mal als Kompliment. Wann geht es los?
+> 일단 칭찬으로 받아들일게. 언제 시작해?
+
+**PAUL:** In drei Tagen. Die Partei sucht für das Dresdner Büro Helfer für die letzten sieben Wochen.
+> 사흘 뒤야. 정당이 드레스덴 사무소에 마지막 일곱 주 동안 일할 도우미를 찾고 있어.
+
+**HANNA:** Und wann ist das Vorstellungsgespräch?
+> 면접은 언제야?
+
+**PAUL:** Donnerstag um zehn Uhr.
+> 목요일 열 시.
 
 ## Szene 2 — Judiths Büro · mittags, Lebenslauf und Lücken
 
-**JUDITH:** So, ich habe mir Lenas Lebenslauf angesehen. Er ist ordentlich geschrieben, aber ich sehe zwei Stellen, die ich nicht gut finde. Die eine ist ein Zeitraum von dreizehn Monaten, für den nichts angegeben ist.
-> 자, 레나의 이력서를 봤어. 깔끔하게 쓰였지만 마음에 들지 않는 곳이 두 군데 있어. 하나는 아무것도 기재되지 않은 십삼 개월의 기간이야.
+**JUDITH:** So, ich habe mir Lenas Lebenslauf angesehen. Zwei Stellen gefallen mir nicht.
+> 자, 레나의 이력서를 봤어. 마음에 안 드는 곳이 두 군데야.
 
-**HANNA:** Das ist die Zeit zwischen dem Studienabbruch und dem ersten Honorarauftrag. Wir wollten bewusst keine zu perfekte Biografie, weil Menschen selten lückenlos leben.
-> 학업 중퇴와 첫 용역 일 사이의 시기예요. 일부러 너무 완벽한 이력은 피했어요. 사람들은 좀처럼 빈틈없이 살지 않으니까요.
+**HANNA:** Welche denn?
+> 어디가 문제야?
 
-**JUDITH:** Das sehe ich auch so, aber eine Lücke ohne Erklärung weckt Fragen, und ein neugieriger Personaler stellt sie. Was würde Lena antworten?
-> 나도 그렇게 보지만, 설명 없는 빈 구간은 질문을 부르고 호기심 많은 인사 담당자는 물어볼 거야. 레나라면 뭐라고 답할까?
+**JUDITH:** Erstens eine Lücke im Lebenslauf. Dreizehn Monate, und nichts steht dort.
+> 첫째, 이력서의 공백이야. 열세 달 동안 아무것도 안 적혀 있어.
 
-**HANNA:** Sie sagt, sie sei ein Jahr lang bei Verwandten in Wien gewesen und habe dort in einem Café gejobbt, um nachzudenken, was sie eigentlich will. Das ist ein bisschen romantisch, aber nichts, was man schnell widerlegen kann.
-> 일 년간 빈의 친척 집에 있으면서 카페에서 일하며 자기가 진짜 뭘 원하는지 생각했다고 말해요. 약간 낭만적이긴 한데 금방 반박할 수 있는 건 아니에요.
+**HANNA:** Das ist die Zeit zwischen Studienabbruch und erstem Honorarauftrag.
+> 학업을 그만두고 첫 외주 일을 받기 전 기간이야.
 
-**JUDITH:** Genau das ist das Problem, wenn die Antwort sich zu leicht anhört. Und wenn jemand nach dem Namen des Cafés fragt oder nach den Verwandten, brauchst du Details, die du ohne Nachdenken nennen kannst.
-> 바로 그게 답이 너무 쉽게 들릴 때의 문제야. 누가 카페 이름이나 친척을 물으면 생각 없이 댈 수 있는 세부 정보가 있어야 해.
+**HANNA:** Wir wollten bewusst keine zu perfekte Biografie. Menschen leben selten lückenlos.
+> 일부러 너무 완벽한 이력은 피했어. 사람은 거의 빈틈없이 살지 않으니까.
 
-**HANNA:** Paul hat angeboten, die Details mit mir einzuüben, bis sie sitzen. Ich werde auch eine Skizze des Cafés zeichnen, damit ich die Einrichtung vor Augen habe.
-> 파울이 세부 사항이 몸에 밸 때까지 같이 연습해 주겠다고 했어요. 카페 평면도도 그려서 내부 모습이 눈에 선하게 만들게요.
+**JUDITH:** Stimmt, aber eine Lücke ohne Erklärung weckt Fragen. Was würde Lena antworten?
+> 맞아, 하지만 설명 없는 공백은 질문을 불러. 레나는 뭐라고 대답하지?
 
-**JUDITH:** Gut. Das zweite Problem ist die Referenz. In der Eventagentur würde jemand anrufen, wenn die Partei Lenas Angaben prüft. Wer geht dort ans Telefon?
-> 좋아. 두 번째 문제는 추천인이야. 정당이 레나의 기재 사항을 확인하면 이벤트 에이전시에 누군가 전화할 거야. 거기선 누가 전화를 받아?
+**HANNA:** Sie war ein Jahr bei Verwandten in Wien und hat in einem Café gejobbt.
+> 빈의 친척 집에서 1년 지내면서 카페에서 일했다고 해.
 
-**HANNA:** Yusuf hat dafür eine echte, kleine Agentur gefunden, die sich im Rahmen einer Behördenabsprache zur Auskunft bereit erklärt hat. Die Inhaberin weiß nur, dass es um eine Sicherheitsüberprüfung geht, nicht, worum es konkret geht.
-> 유수프가 기관 협의의 틀에서 정보 제공에 동의한 실제 소규모 에이전시를 찾았어요. 대표는 보안 심사라는 것만 알고 구체적으로 무슨 일인지는 몰라요.
+**HANNA:** Sie wollte nachdenken, was sie eigentlich will. Ein bisschen romantisch, aber schwer zu widerlegen.
+> 자기가 뭘 원하는지 생각하고 싶었다고. 좀 낭만적이지만 반박하기는 어렵지.
 
-**JUDITH:** Das ist rechtlich sauber, solange niemand etwas Falsches bescheinigt. Die Inhaberin darf nur bestätigen, dass eine Frau mit diesem Namen dort kurz gearbeitet hat, mehr nicht.
-> 아무도 거짓을 증명하지 않는 한 법적으로 깔끔해. 대표는 그 이름의 여성이 잠시 그곳에서 일했다는 것만 확인할 수 있고, 그 이상은 안 돼.
+**JUDITH:** Genau das ist das Problem. Es klingt zu leicht.
+> 바로 그게 문제야. 너무 쉽게 들려.
 
-**HANNA:** Und Zeugnisse? Wenn jemand ein Arbeitszeugnis sehen will?
-> 그리고 근무 증명서는요? 누가 증명서를 보자고 하면요?
+**JUDITH:** Und wenn jemand nach dem Café oder den Verwandten fragt, brauchst du Details ohne Nachdenken.
+> 그리고 누가 카페나 친척에 대해 물으면, 생각하지 않고 말할 세부 사항이 있어야 해.
 
-**JUDITH:** Dann sagst du, es sei in einem Umzug verlorengegangen. Ich lasse keine Dokumente herstellen, die vorgeben, von Behörden oder Arbeitgebern zu stammen. Tarnpapiere gibt es nur im Rahmen der Anordnung, und da ist das nicht abgedeckt.
-> 그럼 이사 중에 분실했다고 해. 기관이나 고용주가 발급한 것처럼 꾸민 문서는 내가 제작하게 두지 않아. 위장 서류는 명령의 범위 안에서만 있는데, 그건 거기 포함되지 않아.
+**HANNA:** Paul übt die Details mit mir, bis sie sitzen.
+> 폴이 몸에 익을 때까지 나랑 세부 사항을 연습해 줄 거야.
 
-**HANNA:** Verstanden. Dann ist die Kernwahrheit meine Stärke: Je weniger Papier ich vorzeigen muss, desto besser.
-> 알겠어요. 그럼 핵심 진실이 내 강점이네요. 내가 보여 줘야 하는 서류가 적을수록 좋고요.
+**HANNA:** Außerdem zeichne ich eine Skizze vom Café, damit ich die Einrichtung vor Augen habe.
+> 게다가 가게 내부를 눈앞에 그릴 수 있게 카페 스케치를 그려 볼 거야.
 
-**JUDITH:** Noch etwas, das nicht direkt zu deinem Einsatz gehört: Das Büro eines Abgeordneten hat gestern bei mir angefragt, ob es eine Unterrichtung über den Stand der Prüfung geben könnte. Die Anfrage kam von einem Mitarbeiter, Herrn Brandt.
-> 네 작전과 직접 관련 없는 얘기도 하나 있어. 어제 한 의원 사무실에서 심사 진행 상황에 대한 보고를 받을 수 있는지 문의했어. 문의는 직원인 브란트 씨에게서 왔고.
+**JUDITH:** Gut. Das zweite Problem ist die Referenz.
+> 좋아. 두 번째 문제는 추천인, 즉 신원 조회처야.
 
-**HANNA:** Oskar Brandt? Den kenne ich, er arbeitet seit Jahren im Parlament und ist normalerweise sehr zuverlässig. Was hast du geantwortet?
-> 오스카 브란트? 알아, 몇 년째 의회에서 일했고 대개 아주 믿을 만해. 뭐라고 답했어?
+**HANNA:** Wegen der Eventagentur?
+> 이벤트 에이전시 때문에?
 
-**JUDITH:** Dass ich ihm vor der Wahl keine Auskunft zu Details geben kann. Er hat es freundlich akzeptiert, aber er hat zweimal nachgefragt, wann es soweit sein könnte. Ich notiere es nur, es bedeutet nichts.
-> 선거 전엔 세부 사항에 대한 정보를 줄 수 없다고 했어. 친절하게 받아들였지만 언제쯤이면 가능할지 두 번 물었어. 그냥 기록해 두는 거고 아무 의미도 없어.
+**JUDITH:** Ja. Wenn die Partei Lenas Angaben prüft, ruft dort jemand an. Wer geht ans Telefon?
+> 응. 정당이 레나의 기재 사항을 확인하면 거기로 전화가 갈 거야. 누가 받지?
+
+**HANNA:** Yusuf hat eine echte, kleine Agentur gefunden. Die hat sich im Rahmen einer Behördenabsprache zur Auskunft bereit erklärt.
+> 유수프가 실제로 있는 작은 에이전시를 찾았어. 관청 간 협의 범위에서 응답하겠다고 했어.
+
+**JUDITH:** Und was weiß die Inhaberin?
+> 대표는 뭘 알고 있어?
+
+**HANNA:** Nur, dass es um eine Sicherheitsüberprüfung geht. Worum genau, weiß sie nicht.
+> 보안 심사라는 것만 알아. 정확히 뭔지는 몰라.
+
+**JUDITH:** Das ist rechtlich sauber, solange niemand etwas Falsches bescheinigt. Sie darf nur bestätigen, dass dort kurz eine Frau mit diesem Namen gearbeitet hat.
+> 아무도 거짓을 증명하지 않는 한 법적으로 깔끔해. 그 이름의 여성이 잠깐 일했다는 것만 확인해 줄 수 있어.
+
+**HANNA:** Und wenn jemand ein Arbeitszeugnis sehen will?
+> 누가 재직 증명서를 보고 싶어 하면?
+
+**JUDITH:** Dann sagst du, es sei bei einem Umzug verlorengegangen. Ich lasse kein Tarnpapier herstellen.
+> 그럼 이사하다가 잃어버렸다고 해. 나는 위장 서류를 만들게 하지 않아.
+
+**JUDITH:** Dokumente, die von Behörden oder Arbeitgebern zu stammen vorgeben, sind von der Anordnung nicht gedeckt.
+> 관청이나 고용주에게서 나온 척하는 문서는 명령서가 허용하는 범위가 아니야.
+
+**HANNA:** Verstanden. Dann ist die Kernwahrheit meine Stärke: Je weniger Papier, desto besser.
+> 알겠어. 그럼 핵심 진실이 내 강점이네. 서류가 적을수록 좋고.
+
+**JUDITH:** Genau. Noch etwas, das nicht direkt zu deinem Einsatz gehört.
+> 맞아. 네 작전과 직접 상관은 없는 게 하나 더 있어.
+
+**JUDITH:** Das Büro eines Abgeordneten hat gestern angefragt, ob es eine Unterrichtung über den Stand der Prüfung geben könnte. Die Anfrage kam von Herrn Brandt.
+> 어느 의원 사무실에서 어제 심사 진행 상황을 알려 줄 수 있는지 문의했어. 문의한 사람은 브란트 씨야.
+
+**HANNA:** Oskar Brandt? Den kenne ich. Normalerweise ist er sehr zuverlässig. Was hast du geantwortet?
+> 오스카 브란트? 알아. 보통은 아주 믿을 만한 사람이야. 뭐라고 답했어?
+
+**JUDITH:** Dass ich ihm vor der Wahl keine Details geben kann. Er hat es freundlich akzeptiert.
+> 선거 전에는 세부 사항을 줄 수 없다고 했어. 그는 친절하게 받아들였어.
+
+**HANNA:** Und trotzdem sagst du es mir.
+> 그런데도 나한테 말해 주는구나.
+
+**JUDITH:** Er hat zweimal nachgefragt, wann es so weit sein könnte. Ich notiere es nur, es bedeutet nichts.
+> 언제쯤 가능하냐고 두 번 되물었어. 기록만 해 두는 거고, 별 의미는 없어.
 
 ## Szene 3 — Übungsraum, Bundesamt für Verfassungsschutz · nachmittags, Befragungstraining
 
-**PAUL:** Fangen wir an. Ich bin jetzt der Mitarbeiter aus Dresden, du bist Lena. Wie heißt du, wo bist du aufgewachsen, und was hast du bisher gemacht?
-> 시작하자. 지금부터 난 드레스덴의 직원이고 넌 레나야. 이름이 뭐고 어디서 자랐고 지금까지 뭘 했어?
+**PAUL:** Fangen wir an. Ich bin jetzt der Mitarbeiter aus Dresden, du bist Lena.
+> 시작하자. 지금부터 나는 드레스덴의 직원이고, 너는 레나야.
 
-**HANNA:** Ich heiße Lena Fischer und bin in Leipzig-Connewitz aufgewachsen. Nach dem Abitur habe ich Kommunikationswissenschaft studiert, aber nach sechs Semestern abgebrochen, weil mir das Studium zu theoretisch war.
-> 레나 피셔예요. 라이프치히 코네비츠에서 자랐고요. 아비투어 후 의사소통학을 공부했는데 너무 이론적이어서 육 학기 만에 그만뒀어요.
+**PAUL:** Wie heißt du, wo bist du aufgewachsen, und was hast du bisher gemacht?
+> 이름이 뭐고, 어디서 자랐고, 지금까지 뭘 했어요?
 
-**PAUL:** Sehr gut, das klingt locker. Aber ich frage nach: Bei welchem Professor hast du Seminare besucht, und was war deine Abschlussarbeit?
-> 아주 좋아, 자연스럽게 들려. 하지만 되묻겠어. 어느 교수 세미나를 들었고, 졸업 논문은 뭐였어?
+**HANNA:** Ich heiße Lena Fischer und bin in Leipzig-Connewitz aufgewachsen.
+> 저는 레나 피셔이고, 라이프치히 코네비츠에서 자랐어요.
 
-**HANNA:** Ich hatte kein festes Thema, weil ich vorher aufgehört habe. Besucht habe ich Seminare zur politischen Kommunikation, aber an den Namen der Professoren erinnere ich mich nur ungern, es ist acht Jahre her.
-> 정해진 주제는 없었어요, 그전에 그만뒀으니까요. 정치 커뮤니케이션 세미나를 들었지만 교수님 이름들은 별로 기억하고 싶지 않아요, 팔 년이나 지났거든요.
+**HANNA:** Nach dem Abitur habe ich Kommunikationswissenschaft studiert, aber nach sechs Semestern abgebrochen. Es war mir zu theoretisch.
+> 아비투어 후에 커뮤니케이션학을 공부했는데 여섯 학기 만에 그만뒀어요. 너무 이론적이어서요.
 
-**PAUL:** Das ist eine gute Reaktion. Du weichst nicht aus, du erklärst, warum du es nicht weißt. Die meisten Leute geraten in Panik und erfinden einen Namen, den man später prüft und widerlegt.
-> 좋은 반응이야. 피하지 않고 모르는 이유를 설명했어. 대부분은 당황해서 이름을 지어내는데, 그건 나중에 검증되어 반박돼.
+**PAUL:** Sehr gut, das klingt locker. Aber ich frage nach: Bei welchem Professor hattest du Seminare?
+> 아주 좋아, 자연스럽네. 그래도 되묻겠어. 어느 교수님 세미나를 들었어요?
 
-**HANNA:** Wenn ich nicht weiter weiß, sage ich also, dass ich es nicht weiß, statt etwas hinzuzufügen?
-> 그러니까 더 모를 땐 뭔가 덧붙이는 대신 모른다고 말하라는 거죠?
+**HANNA:** Ich hatte kein festes Thema, weil ich vorher aufgehört habe. Seminare zur politischen Kommunikation, ja.
+> 그만두는 바람에 정해진 주제는 없었어요. 정치 커뮤니케이션 세미나는 들었고요.
 
-**PAUL:** Genau. Eine Legende lebt davon, dass man sich nicht in Details verstrickt. Nächste Frage: Wo wohnst du in Berlin, und wie lange schon?
-> 정확해. 신분 설정은 디테일에 휘말리지 않아야 유지돼. 다음 질문. 베를린에서 어디 살고, 얼마나 됐어?
+**HANNA:** An die Namen der Professoren erinnere ich mich ungern. Es ist acht Jahre her.
+> 교수님 이름은 기억하고 싶지 않네요. 벌써 8년 전이라서요.
 
-**HANNA:** Ich wohne in einer Zweier-WG in Neukölln, seit etwa zwei Jahren. Die Miete liegt bei sechshundertzwanzig Euro warm, und mein Mitbewohner heißt Jonas. Er ist Krankenpfleger und selten zu Hause.
-> 노이쾰른의 이인 셰어하우스에서 이 년쯤 살았어요. 월세는 난방비 포함 육백이십 유로고, 룸메이트 이름은 요나스예요. 간호사라서 집에 거의 없어요.
+**PAUL:** Das ist eine gute Reaktion. Du weichst nicht aus, du erklärst, warum du es nicht weißt.
+> 좋은 반응이야. 피하지 않고 왜 모르는지를 설명했어.
 
-**PAUL:** Gefällt mir, die Details sind alltäglich und nicht auffällig. Und wenn jemand fragt, welche Zeitung du liest oder welche Nachrichten du verfolgst?
-> 마음에 들어, 세부 사항이 일상적이고 튀지 않아. 누가 어느 신문을 읽는지, 어떤 뉴스를 보는지 물으면?
+**PAUL:** Die meisten geraten in Panik und erfinden einen Namen, den man später prüft und widerlegt.
+> 대부분은 당황해서 이름을 지어내는데, 나중에 확인하면 바로 반박되거든.
 
-**HANNA:** Ich lese vor allem Onlinemedien, ab und zu die Lokalzeitung, wenn ich in Leipzig bin. Eine Lieblingsseite habe ich nicht, ich springe herum.
-> 주로 온라인 매체를 읽고, 라이프치히에 있을 땐 가끔 지역 신문을 봐요. 좋아하는 사이트는 없고 이리저리 옮겨 다녀요.
+**HANNA:** Wenn ich etwas nicht weiß, sage ich also, dass ich es nicht weiß?
+> 그러니까 모르면 모른다고 말하는 거네?
 
-**PAUL:** Gut, bleib so. Jetzt der schwierige Teil. Der Interviewer fragt dich: Warum sollten wir dir vertrauen? Du bist neu, wir kennen dich nicht, und wir haben in letzter Zeit Ärger mit Journalisten.
-> 좋아, 그대로 해. 이제 어려운 부분이야. 면접관이 묻는다. 왜 우리가 당신을 믿어야 하죠? 당신은 새로 왔고 우린 모르고, 최근 기자들 때문에 골치가 아프다.
+**PAUL:** Genau. Eine Legende lebt davon, dass man sich nicht in Details verstrickt.
+> 맞아. 위장 신분은 세부 사항에 얽혀 들지 않는 데서 살아.
 
-**HANNA:** Ich kann Ihnen nur zeigen, wie ich arbeite. Ich komme pünktlich, ich halte meine Zusagen, und ich rede nicht über Dinge, die mich nichts angehen. Wenn Sie mir Aufgaben geben, die nicht mit Presse zu tun haben, bin ich froh.
-> 제가 어떻게 일하는지 보여 드릴 수밖에 없어요. 정시에 오고 약속을 지키고 저와 상관없는 일은 이야기하지 않아요. 언론과 무관한 일을 맡겨 주신다면 기쁘겠어요.
+**PAUL:** Nächste Frage: Wo wohnst du in Berlin, und wie lange schon?
+> 다음 질문. 베를린 어디에 살고, 얼마나 됐어요?
 
-**PAUL:** Das war ein bisschen zu perfekt. Ein Mensch, der gerade angefangen hat, wäre unsicherer. Sag lieber: »Ich weiß, dass Sie mich nicht kennen, und ich verstehe, dass Sie vorsichtig sind.«
-> 약간 너무 완벽했어. 막 시작한 사람이라면 더 불안해할 거야. 차라리 이렇게 말해. 저를 모르신다는 걸 알고, 조심하시는 걸 이해합니다.
+**HANNA:** Ich wohne in einer Zweier-WG in Neukölln, seit etwa zwei Jahren.
+> 노이쾰른의 2인 셰어하우스에 약 2년째 살고 있어요.
 
-**HANNA:** Verstanden, ich lasse meine Antwort menschlicher klingen. Menschen sagen »ich verstehe«, bevor sie sich verteidigen.
-> 알겠어요, 답을 더 사람답게 들리게 할게요. 사람들은 자기를 방어하기 전에 '이해합니다'라고 말하죠.
+**HANNA:** Die Miete liegt bei sechshundertzwanzig Euro warm. Mein Mitbewohner heißt Jonas, er ist Krankenpfleger.
+> 월세는 관리비 포함 620유로예요. 룸메이트는 요나스인데 간호사예요.
 
-**PAUL:** Und noch eine Regel für jedes Gespräch: Du erzählst nie mehr, als gefragt wird. Wer ungefragt viel erzählt, will überzeugen, und das fällt auf.
-> 그리고 모든 대화에 적용되는 규칙 하나 더. 질문받은 것 이상은 절대 말하지 마. 묻지도 않았는데 많이 말하는 사람은 설득하려는 것이고 그게 눈에 띄어.
+**PAUL:** Und er ist selten zu Hause, richtig?
+> 그리고 집에 거의 없죠?
+
+**HANNA:** Ja, genau. Er hat oft Nachtschicht.
+> 네, 맞아요. 야간 근무가 많아요.
+
+**PAUL:** Moment, das habe ich nicht gesagt. Das wolltest du gerade dazuerfinden, oder?
+> 잠깐, 나는 그런 말 안 했어. 방금 네가 덧붙여 지어내려던 거지?
+
+**HANNA:** Stimmt, ich habe zu viel erzählt. Er ist selten zu Hause, mehr sage ich nicht.
+> 맞아요, 너무 많이 말했네요. 집에 거의 없다, 그게 전부예요.
+
+**PAUL:** Gut. Und welche Zeitung liest du?
+> 좋아. 어떤 신문을 읽어요?
+
+**HANNA:** Vor allem Onlinemedien, ab und zu die Lokalzeitung in Leipzig. Eine Lieblingsseite habe ich nicht.
+> 주로 온라인 매체고, 가끔 라이프치히에 가면 지역 신문을 봐요. 즐겨 찾는 곳은 없어요.
+
+**PAUL:** Gut so. Jetzt der schwierige Teil. Warum sollten wir dir vertrauen?
+> 그 정도면 돼. 이제 어려운 부분이야. 우리가 왜 당신을 믿어야 하죠?
+
+**PAUL:** Du bist neu, wir kennen dich nicht, und wir hatten Ärger mit Journalisten.
+> 당신은 새로 왔고, 우리는 당신을 모르고, 기자들 때문에 골치도 아팠거든요.
+
+**HANNA:** Ich kann nur zeigen, wie ich arbeite. Ich komme pünktlich und halte meine Zusagen.
+> 제가 어떻게 일하는지 보여 드릴 수밖에 없어요. 시간을 지키고 약속도 지켜요.
+
+**HANNA:** Und ich rede nicht über Dinge, die mich nichts angehen.
+> 그리고 저와 상관없는 일은 이야기하지 않아요.
+
+**PAUL:** Das war ein bisschen zu perfekt. Ein Mensch, der gerade anfängt, wäre unsicherer.
+> 그건 좀 지나치게 완벽했어. 막 시작한 사람이라면 더 불안해할 거야.
+
+**PAUL:** Sag lieber: «Ich weiß, dass Sie mich nicht kennen, und ich verstehe, dass Sie vorsichtig sind.»
+> 차라리 이렇게 말해. "저를 모르신다는 거 알고, 조심스러우신 것도 이해해요."
+
+**HANNA:** Verstanden. Menschen sagen «ich verstehe», bevor sie sich verteidigen.
+> 알겠어. 사람들은 변호하기 전에 "이해해요"라고 말하지.
+
+**PAUL:** Noch eine Regel für jedes Gespräch: Erzähl nie mehr, als gefragt wird.
+> 모든 대화에 적용되는 규칙이 하나 더 있어. 물어본 것보다 많이 말하지 마.
+
+**HANNA:** Weil, wer ungefragt viel erzählt, überzeugen will?
+> 묻지도 않았는데 많이 말하는 사람은 설득하려는 거라서?
+
+**PAUL:** Eben. Und das fällt auf. Wir machen morgen eine zweite Runde.
+> 그렇지. 그건 눈에 띄거든. 내일 두 번째 연습을 하자.
 
 ## Szene 4 — Reisezentrum, Berlin Hauptbahnhof · nachmittags, Fahrkartenkauf
 
 **VERKÄUFERIN:** Guten Tag, wie kann ich Ihnen helfen?
-> 안녕하세요, 어떻게 도와드릴까요?
+> 안녕하세요, 무엇을 도와드릴까요?
 
-**HANNA:** Guten Tag. Ich möchte eine Fahrkarte nach Dresden, für übermorgen, am liebsten vormittags. Es soll nur die Hinfahrt sein, die Rückfahrt weiß ich noch nicht.
-> 안녕하세요. 모레 드레스덴행 승차권이요, 가능하면 오전으로요. 편도만 필요하고 돌아오는 건 아직 몰라요.
+**HANNA:** Guten Tag. Ich möchte eine Fahrkarte nach Dresden, für übermorgen vormittag.
+> 안녕하세요. 모레 오전에 드레스덴 가는 승차권을 사고 싶어요.
 
-**VERKÄUFERIN:** Da haben Sie die Wahl zwischen dem ICE um neun Uhr zwei, der über Leipzig fährt, und dem EC um zehn Uhr zwölf, der etwas länger braucht. Der ICE ist schneller, aber teurer.
-> 라이프치히를 경유하는 구 시 이 분 ICE와 조금 더 오래 걸리는 십 시 십이 분 EC 중에서 고르실 수 있어요. ICE가 더 빠르지만 더 비싸요.
+**VERKÄUFERIN:** Nur hin, oder auch zurück?
+> 편도예요, 왕복이에요?
 
-**HANNA:** Wie viel kostet der Unterschied? Ich bin nicht in Eile, aber ich möchte nicht zu spät ankommen.
-> 차이가 얼마나 나요? 서두르는 건 아니지만 너무 늦게 도착하고 싶진 않아요.
+**HANNA:** Nur die Hinfahrt. Die Rückfahrt weiß ich noch nicht.
+> 편도만요. 돌아오는 건 아직 몰라서요.
 
-**VERKÄUFERIN:** Der ICE kostet mit dem Sparpreis neununddreißig Euro, der EC vierunddreißig. Der Sparpreis ist an den Zug gebunden, das heißt, Sie können ihn nicht umbuchen, falls Sie ihn verpassen.
-> ICE는 특가로 삼십구 유로, EC는 삼십사 유로예요. 특가는 열차에 묶여 있어서, 놓치시면 변경할 수 없어요.
+**VERKÄUFERIN:** Dann haben Sie die Wahl: der ICE um neun Uhr zwei über Leipzig oder der EC um zehn Uhr zwölf.
+> 그럼 선택하시면 돼요. 9시 2분 라이프치히 경유 ICE나 10시 12분 EC가 있어요.
 
-**HANNA:** Dann nehme ich den Flexpreis, falls etwas dazwischenkommt. Wie viel macht der?
-> 그럼 무슨 일이 생길 때를 대비해 일반 요금으로 할게요. 얼마예요?
+**HANNA:** Und der Unterschied?
+> 차이가 뭐예요?
 
-**VERKÄUFERIN:** Sechsundsechzig Euro. Möchten Sie einen Sitzplatz reservieren? Das kostet noch vier Euro extra, aber an diesem Tag sind die Züge recht voll.
-> 육십육 유로예요. 좌석 예약도 하시겠어요? 추가로 사 유로인데 그날은 열차가 꽤 붐벼요.
+**VERKÄUFERIN:** Der ICE ist schneller, aber teurer. Der EC braucht etwas länger.
+> ICE가 더 빠르지만 더 비싸요. EC는 좀 더 오래 걸리고요.
 
-**HANNA:** Ja, bitte, einen Fensterplatz in Fahrtrichtung, wenn es geht. Und ich zahle mit Karte.
-> 네, 가능하면 진행 방향 창가 자리로 부탁해요. 그리고 카드로 계산할게요.
+**HANNA:** Wie viel kostet der Unterschied? Ich bin nicht in Eile, will aber nicht zu spät ankommen.
+> 가격 차이는 얼마예요? 서두르지는 않지만 늦게 도착하고 싶지는 않아요.
 
-**VERKÄUFERIN:** Gern, einen Moment, ich drucke Ihnen die Reservierung aus. Hier ist Ihre Fahrkarte, und der Zug fährt von Gleis fünfzehn. Gute Reise!
-> 네, 잠시만요, 예약증을 출력해 드릴게요. 여기 승차권이고 열차는 십오 번 승강장에서 출발해요. 즐거운 여행 되세요!
+**VERKÄUFERIN:** Mit Sparpreis kostet der ICE neununddreißig Euro, der EC vierunddreißig.
+> 세이버 요금으로 ICE는 39유로, EC는 34유로예요.
 
-**HANNA:** Danke. Wo hält der Wagen ungefähr auf dem Bahnsteig, eher vorne oder hinten?
-> 고맙습니다. 그 객차는 승강장에서 대략 어디에 서나요, 앞쪽인가요 뒤쪽인가요?
+**VERKÄUFERIN:** Der Sparpreis ist an den Zug gebunden. Wenn Sie ihn verpassen, können Sie nicht umbuchen.
+> 세이버 요금은 열차가 정해져 있어요. 놓치면 변경할 수 없어요.
 
-**VERKÄUFERIN:** Meistens in der Mitte, im Abschnitt C. Die Anzeige am Bahnsteig zeigt Ihnen die Wagenreihung, dort sehen Sie es genau.
-> 대개 중간 쪽, C구역이에요. 승강장 안내판에 객차 배열이 나오니까 거기서 정확히 확인하실 수 있어요.
+**HANNA:** Dann nehme ich lieber den Flexpreis, falls etwas dazwischenkommt. Wie viel macht der?
+> 그럼 무슨 일이 생길 수 있으니 플렉스 요금이 좋겠어요. 얼마예요?
+
+**VERKÄUFERIN:** Sechsundsechzig Euro. Möchten Sie einen Sitzplatz reservieren?
+> 66유로예요. 좌석을 예약하시겠어요?
+
+**VERKÄUFERIN:** Das kostet vier Euro extra, aber an dem Tag sind die Züge recht voll.
+> 4유로 추가인데, 그날은 열차가 꽤 붐벼요.
+
+**HANNA:** Ja, bitte. Einen Fensterplatz in Fahrtrichtung, wenn es geht.
+> 네, 부탁드려요. 가능하면 진행 방향 창가 자리로요.
+
+**VERKÄUFERIN:** Gern. Zahlen Sie bar oder mit Karte?
+> 알겠습니다. 현금으로 하시겠어요, 카드로 하시겠어요?
+
+**HANNA:** Mit Karte, bitte.
+> 카드로 할게요.
+
+**VERKÄUFERIN:** Einen Moment, ich drucke Ihnen die Reservierung aus. Hier ist Ihre Fahrkarte.
+> 잠시만요, 예약증을 출력해 드릴게요. 승차권 여기 있습니다.
+
+**VERKÄUFERIN:** Der Zug fährt von Gleis fünfzehn. Gute Reise!
+> 열차는 15번 승강장에서 출발해요. 좋은 여행 되세요!
+
+**HANNA:** Danke. Wo hält der Wagen ungefähr, eher vorne oder hinten?
+> 고마워요. 객차는 대략 어디쯤 서나요, 앞쪽인가요 뒤쪽인가요?
+
+**VERKÄUFERIN:** Meistens in der Mitte, im Abschnitt C.
+> 대개 중간, C 구역이에요.
+
+**VERKÄUFERIN:** Die Anzeige am Bahnsteig zeigt Ihnen die Wagenreihung. Dort sehen Sie es genau.
+> 승강장 전광판에 객차 순서가 나와요. 거기서 정확히 보실 수 있어요.
+
+**HANNA:** Alles klar, vielen Dank.
+> 알겠어요, 정말 감사합니다.
 
 ## Szene 5 — Wohnung von Renate Becker, Pankow · Abend, Abendessen
 
-**RENATE:** Da bist du ja, Kind. Komm herein, es ist alles fertig. Ich habe Königsberger Klopse gemacht, weil du letzte Woche am Telefon erzählt hast, dass du Hunger auf etwas Richtiges hast.
-> 왔구나, 얘야. 들어와, 다 준비됐어. 쾨니히스베르거 클롭세를 만들었단다. 지난주 전화로 제대로 된 음식이 먹고 싶다고 했잖니.
+**RENATE:** Da bist du ja, Kind. Komm herein, es ist alles fertig.
+> 왔구나, 얘야. 들어와, 다 준비됐어.
 
-**HANNA:** Mama, du bist die Beste. Es riecht schon im Treppenhaus nach Kapern. Soll ich noch etwas helfen, den Tisch decken oder die Soße abschmecken?
-> 엄마, 최고예요. 계단에서부터 케이퍼 냄새가 나요. 식탁을 차리거나 소스 간을 보는 거, 도울까요?
+**RENATE:** Ich habe Königsberger Klopse gemacht. Du hattest am Telefon Hunger auf etwas Richtiges.
+> 쾨니히스베르거 클롭세를 했어. 전화로 제대로 된 음식이 먹고 싶다고 했잖아.
 
-**RENATE:** Den Tisch kannst du decken, die Teller stehen im Schrank. Aber die Soße lass ich lieber selbst anfassen. Du machst immer zu viel Zitrone hinein.
-> 식탁은 네가 차려도 돼, 접시는 찬장에 있어. 하지만 소스는 내가 만지게 두렴. 넌 늘 레몬을 너무 많이 넣거든.
+**HANNA:** Mama, du bist die Beste. Es riecht schon im Treppenhaus nach Kapern.
+> 엄마, 최고야. 계단에서부터 케이퍼 냄새가 나.
 
-**HANNA:** Einverstanden, ich bleibe bei den Tellern. Wie geht es dir, Mama? Du hast am Telefon gesagt, dass dein Knie wieder weh tut.
-> 좋아요, 접시만 맡을게요. 엄마, 어떻게 지내세요? 전화로 무릎이 또 아프다고 하셨잖아요.
+**HANNA:** Soll ich etwas helfen? Den Tisch decken oder die Soße abschmecken?
+> 뭐 도울까? 식탁을 차리거나 소스 간을 볼까?
 
-**RENATE:** Es geht, wenn das Wetter nicht umschlägt. Aber erzähl du lieber von dir. Du siehst blass aus, und du hast in den letzten Wochen kaum angerufen. Wo steckst du eigentlich die ganze Zeit?
-> 날씨가 안 바뀌면 괜찮아. 그보다 네 얘기를 해 보렴. 얼굴이 창백해 보이고 지난 몇 주 동안 전화도 거의 없었어. 너 대체 줄곧 어디 있는 거니?
+**RENATE:** Den Tisch darfst du decken. Die Teller stehen im Schrank.
+> 식탁은 차려도 돼. 접시는 찬장에 있어.
 
-**HANNA:** Im Büro, wie immer. Wir haben gerade ein größeres Projekt, bei dem viele Fristen eng sind, deshalb bin ich selten vor neun zu Hause.
-> 평소처럼 사무실에요. 지금 마감이 촉박한 큰 프로젝트가 있어서 아홉 시 전엔 집에 거의 못 가요.
+**RENATE:** Aber die Soße lass ich selbst machen. Du nimmst immer zu viel Zitrone.
+> 하지만 소스는 내가 할게. 넌 항상 레몬을 너무 많이 넣어.
 
-**RENATE:** Das hast du vor zwei Jahren auch gesagt, und dann warst du plötzlich eine Woche in Zürich. Ich bin nicht dumm, Hanna. Du fährst bald wieder weg, nicht wahr?
-> 이 년 전에도 그렇게 말하더니 갑자기 일주일 동안 취리히에 있었잖니. 난 바보가 아니란다, 한나. 곧 또 떠나지, 그렇지?
+**HANNA:** Einverstanden, ich bleibe bei den Tellern. Wie geht es dir, Mama?
+> 알겠어, 접시만 맡을게. 엄마는 어때?
 
-**HANNA:** Ich fahre für ein paar Wochen nach Sachsen, beruflich. Mehr kann ich dir nicht sagen, das weißt du, und ich bitte dich, nicht weiter zu fragen.
-> 몇 주 동안 작센에 업무차 가요. 더는 말할 수 없다는 거 아시잖아요, 그러니 더 묻지 말아 주세요.
+**HANNA:** Du hast am Telefon gesagt, dein Knie tut wieder weh.
+> 전화로 무릎이 또 아프다고 했잖아.
 
-**RENATE:** Sachsen. Dresden? Leipzig? Ich frage nicht aus Neugier. Ich habe nur ein ungutes Gefühl bei der Geschichte, die gerade in den Nachrichten läuft, mit den Wahlen, den Demonstrationen und all dem.
-> 작센이라. 드레스덴? 라이프치히? 호기심에서 묻는 게 아냐. 지금 뉴스에 나오는 선거와 시위 같은 이야기들이 영 마음에 걸려서 그래.
+**RENATE:** Es geht, solange das Wetter nicht umschlägt. Erzähl lieber von dir.
+> 날씨가 안 변하면 괜찮아. 그보다 네 얘기를 해 봐.
 
-**HANNA:** Mama, ich bin in meinem Beruf gut ausgebildet, und ich habe Kollegen, die auf mich aufpassen. Du musst dir keine Sorgen machen.
-> 엄마, 전 직업상 훈련을 잘 받았고 절 지켜보는 동료들이 있어요. 걱정하실 필요 없어요.
+**RENATE:** Du siehst blass aus und hast kaum angerufen. Wo steckst du eigentlich die ganze Zeit?
+> 얼굴이 창백하고 전화도 거의 없었잖아. 도대체 내내 어디에 있는 거니?
 
-**RENATE:** Das sagt jede Tochter, und jede Mutter glaubt es nicht. Dein Vater hat auch immer gesagt, es sei nichts, wenn er abends spät nach Hause kam und sich dreimal umgeschaut hat, bevor er die Tür aufschloss.
-> 딸들은 다들 그렇게 말하고 어머니들은 아무도 믿지 않아. 네 아버지도 밤늦게 집에 와서 문을 열기 전에 세 번이나 뒤를 돌아보면서도 늘 별일 아니라고 말했단다.
+**HANNA:** Im Büro, wie immer. Wir haben ein großes Projekt mit engen Fristen.
+> 사무실이지, 늘 그렇듯이. 기한이 빠듯한 큰 프로젝트가 있어.
+
+**HANNA:** Deshalb bin ich selten vor neun zu Hause.
+> 그래서 아홉 시 전에는 집에 거의 못 가.
+
+**RENATE:** Das hast du vor zwei Jahren auch gesagt. Und plötzlich warst du eine Woche in Zürich.
+> 2년 전에도 그렇게 말했지. 그러다 갑자기 일주일 동안 취리히에 있었잖아.
+
+**RENATE:** Ich bin nicht dumm, Hanna. Du fährst bald wieder weg, nicht wahr?
+> 난 바보가 아니야, 한나. 곧 또 떠나지, 맞지?
+
+**HANNA:** Für ein paar Wochen nach Sachsen, beruflich. Mehr kann ich nicht sagen.
+> 몇 주 동안 작센에 가, 일 때문에. 더는 말 못 해.
+
+**HANNA:** Das weißt du. Bitte frag nicht weiter.
+> 엄마도 알잖아. 더 묻지 말아 줘.
+
+**RENATE:** Sachsen. Dresden? Leipzig? Ich frage nicht aus Neugier.
+> 작센이라. 드레스덴? 라이프치히? 호기심으로 묻는 게 아니야.
+
+**RENATE:** Ich habe ein ungutes Gefühl wegen der Nachrichten, mit den Wahlen und den Demonstrationen.
+> 뉴스 때문에 마음이 안 좋아서 그래. 선거에 시위에, 그런 것들.
+
+**HANNA:** Mama, ich bin gut ausgebildet, und Kollegen passen auf mich auf. Du musst dir keine Sorgen machen.
+> 엄마, 나 훈련 잘 받았고 동료들이 날 지켜봐. 걱정 안 해도 돼.
+
+**RENATE:** Das sagt jede Tochter, und jede Mutter glaubt es nicht.
+> 딸들은 다 그렇게 말하고, 엄마들은 다 안 믿어.
+
+**RENATE:** Dein Vater hat auch gesagt, es sei nichts. Dabei hat er sich dreimal umgeschaut, bevor er die Tür aufschloss.
+> 네 아버지도 아무 일 아니라고 했어. 그러면서 문을 열기 전에 세 번이나 뒤를 돌아봤지.
 
 **HANNA:** Hat Papa das wirklich getan? Das hast du mir noch nie erzählt.
-> 아빠가 정말 그랬어요? 그런 얘기는 한 번도 안 하셨잖아요.
+> 아빠가 정말 그랬어? 그런 얘기는 한 번도 안 했잖아.
 
-**RENATE:** Es war eine andere Zeit, und manches erzählt man seinen Kindern erst, wenn sie selbst alt genug sind. Iss erst einmal, die Klopse werden kalt.
-> 다른 시절이었고 어떤 건 자식이 충분히 자랐을 때에야 이야기하는 거란다. 일단 먹어라, 클롭세 식는다.
+**RENATE:** Es war eine andere Zeit. Manches erzählt man Kindern erst, wenn sie alt genug sind.
+> 다른 시절이었어. 어떤 건 아이들이 충분히 클 때까지 말하지 않는 법이야.
 
-**HANNA:** Ich würde gern mehr darüber wissen, aber ich merke, dass du heute nicht darüber sprechen willst.
-> 더 알고 싶지만, 엄마가 오늘은 그 이야기를 하고 싶지 않다는 게 느껴져요.
+**RENATE:** Iss erst einmal, die Klopse werden kalt.
+> 우선 먹어, 클롭세 식는다.
 
-**RENATE:** Nicht heute, Hanna. Aber ich verspreche dir, dass ich es dir eines Tages in Ruhe erzähle. Und jetzt iss.
-> 오늘은 아니야, 한나. 하지만 언젠가 차분히 이야기해 주겠다고 약속할게. 자, 이제 먹어.
+**HANNA:** Ich würde gern mehr wissen, aber du willst heute wohl nicht darüber sprechen.
+> 더 알고 싶지만 엄마는 오늘 그 얘기를 하고 싶지 않은 것 같네.
 
-**HANNA:** Sie sind köstlich, wie immer. Die Soße ist cremig, und die Kapern haben genau die richtige Schärfe. Wie schaffst du das?
-> 언제나처럼 맛있어요. 소스는 부드럽고 케이퍼는 딱 적당히 쌉쌀해요. 어떻게 하세요?
+**RENATE:** Nicht heute, Hanna. Aber ich verspreche dir, dass ich es dir eines Tages in Ruhe erzähle.
+> 오늘은 아니야, 한나. 하지만 언젠가 차분히 얘기해 주겠다고 약속할게.
 
-**RENATE:** Mit Geduld und ohne Fertigprodukte. Das gilt übrigens für die meisten Dinge im Leben. Aber lenk nicht ab: Versprichst du mir, dass du dich meldest, wenigstens eine Nachricht pro Woche?
-> 인내심과 인스턴트 없이. 그건 그렇고 삶의 대부분이 그렇단다. 하지만 화제를 돌리지 마라. 적어도 일주일에 메시지 하나는 보내겠다고 약속하겠니?
+**HANNA:** Sie sind köstlich, wie immer. Wie schaffst du die Soße so cremig?
+> 변함없이 맛있어. 소스를 어떻게 이렇게 부드럽게 만들어?
 
-**HANNA:** Ich verspreche es dir. Eine Nachricht pro Woche, und wenn ich nichts schreiben kann, schreibe ich nur »Alles gut«. Das ist ja immerhin ein Zeichen.
-> 약속해요. 일주일에 메시지 하나, 쓸 말이 없으면 '잘 지내요'라고만 보낼게요. 그래도 신호는 되잖아요.
+**RENATE:** Mit Geduld und ohne Fertigprodukte. Das gilt übrigens für die meisten Dinge im Leben.
+> 인내심으로, 인스턴트 없이. 그건 그렇고 인생의 대부분이 그래.
 
-**RENATE:** Dann bin ich beruhigt, jedenfalls ein bisschen. Und nimm dir eine Jacke mit, in Dresden ist es im Herbst kälter, als man denkt. Ich packe dir noch ein paar Klopse in eine Dose.
-> 그럼 안심이다, 조금은. 그리고 재킷 챙겨 가거라, 가을 드레스덴은 생각보다 추워. 클롭세 몇 개 통에 담아 줄게.
+**RENATE:** Aber lenk nicht ab: Versprichst du mir, dass du dich meldest? Eine Nachricht pro Woche.
+> 하지만 딴청 부리지 마. 연락한다고 약속해 줄래? 일주일에 메시지 한 번.
 
-**HANNA:** Ich nehme sie gern mit, aber dann verhungere ich nicht. Danke, Mama, für alles.
-> 기꺼이 가져갈게요, 그럼 굶진 않겠네요. 고마워요, 엄마, 모든 것에.
+**HANNA:** Versprochen. Und wenn ich nichts schreiben kann, schreibe ich nur «Alles gut».
+> 약속할게. 쓸 수 없는 상황이면 "다 괜찮아"만 보낼게.
 
-**RENATE:** Dafür bin ich da. Und wenn du zurück bist, erzählst du mir bei einem Spaziergang, was du erlebt hast, auch wenn du mir nur die Hälfte sagen darfst.
-> 그러라고 있는 게 엄마지. 그리고 돌아오면 산책하면서 뭘 겪었는지 얘기해 다오, 절반만 말할 수 있더라도.
+**RENATE:** Dann bin ich ein bisschen beruhigt. Und nimm eine Jacke mit, in Dresden ist es im Herbst kälter, als man denkt.
+> 그럼 조금은 안심이야. 그리고 재킷 챙겨, 드레스덴은 가을에 생각보다 추워.
+
+**RENATE:** Ich packe dir noch ein paar Klopse in eine Dose.
+> 클롭세도 통에 좀 담아 줄게.
+
+**HANNA:** Gern, dann verhungere ich nicht. Danke, Mama, für alles.
+> 좋아, 그럼 굶지는 않겠네. 고마워, 엄마, 전부 다.
+
+**RENATE:** Dafür bin ich da. Und wenn du zurück bist, erzählst du mir bei einem Spaziergang, was du erlebt hast.
+> 그러려고 있는 거지. 돌아오면 산책하면서 겪은 일을 들려줘.
+
+**RENATE:** Auch wenn du mir nur die Hälfte sagen darfst.
+> 절반밖에 말 못 하더라도 말이야.
 
 ## Szene 6 — Hannas Wohnung · später Abend, Telefonat mit Yusuf
 
-**YUSUF:** Hallo, Hanna. Ich hoffe, ich störe nicht. Ich habe Lenas digitale Spuren fertig. Soll ich sie dir kurz erklären, oder schläfst du schon?
-> 안녕, 한나. 방해가 아니길 바라. 레나의 디지털 흔적을 다 만들었어. 간단히 설명해 줄까, 아니면 벌써 자?
+**YUSUF:** Hallo, Hanna. Ich hoffe, ich störe nicht. Schläfst du schon?
+> 안녕, 한나. 방해가 안 됐으면 좋겠는데. 벌써 자?
 
-**HANNA:** Ich bin noch wach, der Abend bei meiner Mutter war lang. Erzähl, was hast du angelegt?
-> 아직 깨어 있어, 엄마 집에서의 저녁이 길었거든. 말해 봐, 뭘 만들었어?
+**HANNA:** Nein, ich bin noch wach. Der Abend bei meiner Mutter war lang.
+> 아니, 아직 깨어 있어. 엄마 집에서의 저녁이 길었거든.
 
-**YUSUF:** Ein Profil in einem beruflichen Netzwerk mit Lebenslauf und drei Kontakten aus der Eventbranche, ein altes Konto bei einem Fotodienst mit Bildern aus Wien und Leipzig sowie eine Rufnummer mit Mobilfunkvertrag, der vor zwei Jahren abgeschlossen wurde.
-> 직업 네트워크의 프로필에 이력서와 이벤트 업계 지인 세 명, 빈과 라이프치히 사진이 있는 오래된 사진 서비스 계정, 그리고 이 년 전에 체결된 이동통신 계약이 걸린 전화번호야.
+**YUSUF:** Ich habe Lenas digitale Spuren fertig. Soll ich sie kurz erklären?
+> 레나의 디지털 흔적을 다 만들었어. 간단히 설명할까?
 
-**HANNA:** Zwei Jahre alt? Dafür muss ein Vertrag existieren, den ich unterschrieben haben soll.
-> 이 년 됐다고? 그러려면 내가 서명했다는 계약이 존재해야 하는데.
+**HANNA:** Klar, erzähl. Was hast du angelegt?
+> 그럼, 얘기해 봐. 뭘 만들었어?
 
-**YUSUF:** Der Vertrag läuft über eine Stelle, die Judith rechtlich geprüft hat. Es ist eine zulässige Tarnung im Rahmen der Anordnung. Wichtig ist nur, dass du das Telefon nie für private Gespräche benutzt.
-> 그 계약은 유디트가 법적으로 검토한 부서를 통해서 진행돼. 명령의 범위 내에서 허용된 위장이야. 중요한 건 그 전화를 사적인 통화에 절대 쓰지 않는 거고.
+**YUSUF:** Ein Profil in einem beruflichen Netzwerk, mit Lebenslauf und drei Kontakten aus der Eventbranche.
+> 직업 네트워크의 프로필이야. 이력서랑 이벤트 업계 연락처 세 개가 있어.
 
-**HANNA:** Natürlich nicht. Mein eigenes Telefon bleibt in Berlin, in meinem Safe, und du bist die einzige Nummer, die ich von Lenas Telefon aus anrufe, unter einem Decknamen.
-> 물론 안 쓰지. 내 전화는 베를린의 금고에 남겨 두고, 레나의 전화로 걸 수 있는 번호는 가명으로 저장된 너 하나뿐이야.
+**YUSUF:** Dazu ein altes Konto bei einem Fotodienst, mit Bildern aus Wien und Leipzig.
+> 그리고 빈과 라이프치히 사진이 있는 오래된 사진 서비스 계정도 있어.
 
-**YUSUF:** Ich bin in deinem Telefon »Tante Margit«. Wenn jemand dein Telefon durchsucht, sieht er eine Tante, die dir alle zwei Tage ein Rezept schickt.
-> 네 전화에선 난 '마르깃 이모'야. 누가 전화기를 뒤지면 이틀마다 네게 요리법을 보내는 이모가 보일 거야.
+**HANNA:** Und was noch?
+> 또 뭐가 있어?
 
-**HANNA:** Und wie oft soll ich mich bei dir melden?
-> 그리고 내가 너에게 얼마나 자주 연락해야 해?
+**YUSUF:** Eine Rufnummer mit Mobilfunkvertrag. Den hat Lena vor zwei Jahren abgeschlossen.
+> 휴대폰 계약이 있는 전화번호. 레나가 2년 전에 계약한 걸로 돼 있어.
 
-**YUSUF:** Jeden zweiten Tag am Abend, zu einer Zeit, die zu einer Tante passt. Regelmäßigkeit fällt weniger auf als lange Pausen.
-> 이틀에 한 번 저녁에, 이모에게 어울리는 시간에. 규칙적인 연락이 긴 공백보다 덜 눈에 띄어.
+**HANNA:** Zwei Jahre alt? Dann muss ich ja etwas unterschrieben haben.
+> 2년 전이라고? 그럼 내가 뭘 서명했다는 얘기네.
 
-**HANNA:** Tante Margit, gut gewählt. Und wie erkenne ich, dass ein Anruf sicher ist?
-> 마르깃 이모라, 잘 골랐네. 그럼 통화가 안전한지 어떻게 알아?
+**YUSUF:** Der Vertrag läuft über eine Stelle, die Judith rechtlich geprüft hat. Das ist eine zulässige Tarnung.
+> 그 계약은 유디트가 법적으로 검토한 곳을 통해 있어. 허용되는 위장이야.
 
-**YUSUF:** Wir vereinbaren ein Codewort. Wenn ich frage, ob du die Tomaten für die Soße gekauft hast, ist alles in Ordnung. Fragt dich Tante Margit nach Zwiebeln, bedeutet das, dass jemand mithört und du das Gespräch beenden sollst.
-> 암호를 정하자. 소스용 토마토 샀냐고 물으면 모든 게 괜찮다는 거야. 마르깃 이모가 양파를 묻는다면 누군가 엿듣고 있으니 통화를 끝내라는 뜻이고.
+**YUSUF:** Wichtig ist nur: Benutz das Telefon nie für private Gespräche.
+> 중요한 건 하나야. 그 전화로 사적인 통화는 절대 하지 마.
 
-**HANNA:** Tomaten gut, Zwiebeln schlecht. Das kann ich mir merken, auch wenn ich Zwiebeln eigentlich liebe.
-> 토마토는 좋음, 양파는 나쁨. 기억할 수 있겠어, 사실 양파를 정말 좋아하긴 하지만.
+**HANNA:** Natürlich nicht. Mein eigenes Telefon bleibt in Berlin, in meinem Safe.
+> 당연하지. 내 휴대폰은 베를린의 내 금고에 둘 거야.
 
-**YUSUF:** Dann solltest du in Dresden eine andere Gewürzsorte bevorzugen. Mach's gut, Lena, und denk dran: Ab morgen heißt du nicht mehr Hanna, auch nicht im Schlaf.
-> 그럼 드레스덴에선 다른 향신료를 좋아하는 게 좋겠네. 잘 자, 레나. 그리고 기억해. 내일부터 넌 한나가 아냐, 잠꼬대에서도.
+**HANNA:** Und von Lenas Telefon rufe ich nur dich an, unter einem Decknamen.
+> 레나의 전화로는 가명으로 너한테만 걸 거고.
+
+**YUSUF:** Ich bin in deinem Telefon «Tante Margit».
+> 네 전화에서 나는 "마르기트 이모"야.
+
+**YUSUF:** Wenn jemand dein Telefon durchsucht, sieht er eine Tante, die dir alle zwei Tage ein Rezept schickt.
+> 누가 네 전화를 뒤지면, 이틀마다 레시피를 보내 주는 이모가 보일 거야.
+
+**HANNA:** Und wie oft soll ich mich melden?
+> 얼마나 자주 연락해야 해?
+
+**YUSUF:** Jeden zweiten Tag am Abend, zu einer Zeit, die zu einer Tante passt.
+> 이틀에 한 번 저녁에, 이모에게 어울리는 시간대에.
+
+**YUSUF:** Regelmäßigkeit fällt weniger auf als lange Pausen.
+> 규칙적인 게 오랜 공백보다 눈에 덜 띄어.
+
+**HANNA:** Tante Margit, gut gewählt. Und woran erkenne ich, dass ein Anruf sicher ist?
+> 마르기트 이모, 잘 골랐네. 그리고 통화가 안전한지는 어떻게 알아?
+
+**YUSUF:** Wir vereinbaren ein Codewort. Wenn ich frage, ob du die Tomaten für die Soße gekauft hast, ist alles in Ordnung.
+> 암호를 정하자. 소스용 토마토를 샀냐고 물으면 괜찮다는 뜻이야.
+
+**HANNA:** Und wenn nicht?
+> 아니면?
+
+**YUSUF:** Fragt Tante Margit nach Zwiebeln, hört jemand mit, und du beendest das Gespräch.
+> 마르기트 이모가 양파를 물으면 누가 엿듣는다는 뜻이야. 그럼 통화를 끊어.
+
+**HANNA:** Tomaten gut, Zwiebeln schlecht. Das merke ich mir, obwohl ich Zwiebeln eigentlich liebe.
+> 토마토는 좋고 양파는 나쁘다. 기억할게, 사실 난 양파를 좋아하지만.
+
+**YUSUF:** Dann nimm in Dresden eben eine andere Gewürzsorte. Mach's gut, Lena.
+> 그럼 드레스덴에선 다른 양념을 골라. 잘 지내, 레나.
+
+**YUSUF:** Und denk dran: Ab übermorgen heißt du nicht mehr Hanna, auch nicht im Schlaf.
+> 그리고 기억해. 모레부터 넌 더는 한나가 아니야, 자면서도 말이야.
 
 ## Szene 7 — Judiths Büro · früh am Morgen, letzte Absprache
 
-**JUDITH:** Guten Morgen. Wir gehen noch einmal die Grenzen durch, bevor du losfährst. Paul sitzt gleich neben dir, und ich möchte, dass wir alle dieselbe Fassung haben.
-> 좋은 아침. 출발하기 전에 한계를 한 번 더 점검하자. 파울이 곧 네 옆에 앉을 거고 우리 모두 같은 버전을 갖길 바라.
+**JUDITH:** Guten Morgen. Wir gehen noch einmal die Grenzen durch, bevor du losfährst.
+> 좋은 아침. 출발하기 전에 한계선을 한 번 더 짚어 보자.
 
-**PAUL:** Ich fasse zusammen: Du sammelst Beobachtungen, keine Dokumente aus fremden Schränken, solange wir keine Rechtsgrundlage haben. Du fotografierst nichts, was nicht offen herumliegt, und du schreibst nach jedem Tag ein Protokoll mit Datum und Uhrzeit.
-> 정리할게. 넌 관찰을 모으되, 법적 근거가 생기기 전까진 남의 서랍 속 서류는 건드리지 않아. 공개적으로 놓인 게 아니면 촬영하지 않고, 매일 날짜와 시각이 적힌 기록을 써.
+**JUDITH:** Paul sitzt gleich neben dir. Wir sollen alle dieselbe Fassung haben.
+> 폴이 바로 옆에 앉아 있어. 우리 모두 같은 내용을 알고 있어야 해.
 
-**HANNA:** Und wenn mir jemand freiwillig etwas anvertraut, zum Beispiel ein Mitarbeiter, der sich Sorgen macht?
-> 그리고 누가 자발적으로 뭔가 털어놓으면요? 예를 들어 걱정하는 직원이 있다면요?
+**PAUL:** Ich fasse zusammen: Du sammelst Beobachtungen, keine Dokumente aus fremden Schränken.
+> 정리할게. 넌 관찰을 모으는 거지, 남의 서랍에서 서류를 꺼내는 게 아니야.
 
-**JUDITH:** Dann hörst du zu und fragst nicht gezielt nach. Wenn jemand von sich aus Beweise anbietet, nimmst du sie nur an, wenn du vorher Rücksprache mit uns hattest. Sonst gefährdest du die Verwertbarkeit.
-> 그럼 듣되 표적을 정해 캐묻지 않아. 누가 스스로 증거를 제안하면 우리와 먼저 상의한 뒤에만 받아. 안 그러면 증거로서의 사용 가능성을 해쳐.
+**PAUL:** Du fotografierst nichts, was nicht offen herumliegt.
+> 공개적으로 놓여 있지 않은 건 사진 찍지 마.
 
-**PAUL:** Für Notfälle gilt ein vereinbarter Ablauf: Du schickst Tante Margit eine Nachricht mit dem Wort »Regenschirm«, und innerhalb einer Stunde ruft dich jemand zurück. Bei akuter Gefahr rufst du die Polizei, ohne zu zögern.
-> 비상시엔 정해진 절차가 있어. 마르깃 이모에게 '우산'이라는 단어가 든 메시지를 보내면 한 시간 안에 누군가 네게 전화해. 급박한 위험일 땐 망설이지 말고 경찰에 신고해.
+**PAUL:** Und du führst nach jedem Tag ein Protokoll mit Datum und Uhrzeit.
+> 그리고 매일 끝날 때 날짜와 시각이 적힌 기록을 작성해.
 
-**HANNA:** Das ist klar. Und wo übernachte ich in den ersten Tagen, bis ich ein festes Zimmer habe?
-> 알겠어요. 그리고 고정된 방이 생길 때까지 처음 며칠은 어디서 자죠?
+**HANNA:** Und wenn mir jemand freiwillig etwas anvertraut? Ein Mitarbeiter, der sich Sorgen macht?
+> 누가 자발적으로 뭔가 털어놓으면? 걱정이 있는 직원이라든가.
 
-**PAUL:** Eine kleine Pension in der Neustadt, die wir über eine Vermittlerin gebucht haben. Die Inhaberin weiß nichts, sie hält dich für eine Studentin auf Wohnungssuche.
-> 노이슈타트의 작은 펜션이고 중개인을 통해 예약했어. 주인은 아무것도 몰라, 널 집을 구하는 대학생쯤으로 알아.
+**JUDITH:** Dann hörst du zu und fragst nicht gezielt nach.
+> 그럼 들어 주되 일부러 캐묻지는 마.
 
-**JUDITH:** Ich wünsche dir viel Erfolg, Hanna. Aber vergiss nicht: Kein Fall ist es wert, dass man ihn mit unsauberen Mitteln gewinnt. Wenn du Zweifel hast, brich ab.
-> 성공을 빌어, 한나. 하지만 잊지 마. 어떤 사건도 불순한 수단으로 이길 가치는 없어. 의심이 들면 중단해.
+**JUDITH:** Bietet jemand von sich aus Beweise an, nimmst du sie nur nach Rücksprache mit uns an.
+> 누가 먼저 증거를 내밀면, 우리와 먼저 상의한 뒤에만 받아.
 
-**HANNA:** Danke, Judith. Ich nehme das mit, und ich verspreche, dass ich mich daran halte.
-> 고마워, 유디트. 가져가고, 지키겠다고 약속할게.
+**HANNA:** Und sonst?
+> 안 그러면?
+
+**JUDITH:** Sonst gefährdest du die Verwertbarkeit.
+> 그러면 증거로 쓸 수 있는 가능성이 훼손돼.
+
+**HANNA:** Verstanden. Und was gilt für Notfälle?
+> 알겠어. 비상 상황에는 어떻게 해?
+
+**PAUL:** Du schickst Tante Margit eine Nachricht mit dem Wort «Regenschirm».
+> 마르기트 이모에게 "우산"이라는 단어로 메시지를 보내.
+
+**PAUL:** Innerhalb einer Stunde ruft dich jemand zurück. Bei akuter Gefahr rufst du ohne Zögern die Polizei.
+> 한 시간 안에 누군가 다시 전화할 거야. 급박한 위험이면 망설이지 말고 경찰을 불러.
+
+**HANNA:** Das ist klar. Und wo übernachte ich in den ersten Tagen?
+> 알겠어. 처음 며칠은 어디서 자?
+
+**PAUL:** In einer kleinen Pension in der Neustadt, die wir über eine Vermittlerin gebucht haben.
+> 중개인을 통해 예약한 노이슈타트의 작은 펜션이야.
+
+**PAUL:** Die Inhaberin weiß nichts. Sie hält dich für eine Studentin auf Wohnungssuche.
+> 주인은 아무것도 몰라. 널 집 구하는 학생이라고 생각해.
+
+**HANNA:** Gut, dann bleibt die Legende auch dort dicht.
+> 좋아, 그럼 거기서도 위장 신분이 새지 않겠네.
+
+**JUDITH:** Und noch etwas: Tarnpapiere gibt es nur im Rahmen der Anordnung.
+> 그리고 하나 더. 위장 서류는 명령서 범위 안에서만 있어.
+
+**HANNA:** Ich weiß, ich fälsche nichts und stifte niemanden an.
+> 알아, 아무것도 위조하지 않고 누구도 부추기지 않을게.
+
+**JUDITH:** Ich wünsche dir viel Erfolg, Hanna. Aber vergiss nicht: Kein Fall ist es wert, ihn mit unsauberen Mitteln zu gewinnen.
+> 성공을 빌어, 한나. 하지만 잊지 마. 어떤 사건도 불순한 수단으로 이길 가치는 없어.
+
+**JUDITH:** Wenn du Zweifel hast, brich ab.
+> 의심이 들면 중단해.
+
+**HANNA:** Danke, Judith. Ich nehme das mit, und ich halte mich daran.
+> 고마워, 유디트. 새겨 가고, 지킬게.
 
 ## Szene 8 — ICE nach Dresden · Vormittag, Zugfahrt
 
-**MITREISENDE:** Entschuldigen Sie, ist der Platz am Fenster noch frei? Ich habe die Reservierung nicht ausgedruckt, aber es steht an der Anzeige, dass er für mich ist.
-> 실례지만 창가 자리 비어 있나요? 예약증은 출력하지 않았는데 표시기에 제 자리라고 나와 있어요.
+**MITREISENDE:** Entschuldigen Sie, ist der Platz am Fenster noch frei?
+> 실례합니다, 창가 자리 아직 비어 있나요?
 
-**HANNA:** Dann ist es meiner, und ich hatte nicht geschaut, auf welchem Platz ich sitze. Natürlich, ich rutsche gleich auf den Gangplatz hinüber. Moment, ich nehme nur meine Tasche vom Sitz.
-> 그럼 제 자리네요, 제가 어느 자리에 앉았는지 못 봤어요. 물론이죠, 곧 통로 쪽으로 옮길게요. 잠깐만요, 가방만 의자에서 치울게요.
+**MITREISENDE:** Ich habe die Reservierung nicht ausgedruckt, aber an der Anzeige steht, dass er für mich ist.
+> 예약증은 출력하지 않았는데, 표시기에 제 자리라고 나와 있어요.
+
+**HANNA:** Ach so, dann ist es wohl Ihrer. Ich hatte nicht geschaut, welcher Platz meiner ist.
+> 아, 그럼 그쪽 자리가 맞겠네요. 제 자리가 어디인지 확인을 안 했어요.
+
+**HANNA:** Ich rutsche gleich auf den Gangplatz. Moment, ich nehme nur meine Tasche vom Sitz.
+> 바로 통로 쪽으로 옮길게요. 잠깐만요, 자리에서 가방만 치울게요.
 
 **MITREISENDE:** Das ist sehr nett, danke. Fahren Sie nach Dresden oder weiter?
 > 정말 친절하시네요, 고마워요. 드레스덴까지 가세요, 아니면 더 가세요?
 
-**HANNA:** Ich fahre bis Dresden, für eine neue Arbeit. Ich bin ehrenamtlich bei einem Wahlkampf eingeteilt, und ich bin ziemlich aufgeregt.
-> 드레스덴까지요, 새 일 때문에요. 선거운동에 자원봉사자로 배정돼서 꽤 긴장돼요.
+**HANNA:** Bis Dresden, für eine neue Arbeit.
+> 드레스덴까지요, 새 일 때문에요.
 
-**MITREISENDE:** Wahlkampf, das ist ja spannend. Ich bin früher selbst bei einer Bürgerinitiative gewesen, nach der Wende, als alles neu war. Heute sind mir die Leute zu laut.
-> 선거운동이라니, 흥미롭네요. 저도 예전에 통일 직후 모든 게 새롭던 때 시민 모임에서 활동했어요. 요즘은 사람들이 너무 시끄러워요.
+**HANNA:** Ich bin ehrenamtlich bei einem Wahlkampf eingeteilt und ziemlich aufgeregt.
+> 자원봉사로 선거 운동에 배치됐는데, 꽤 떨려요.
 
-**HANNA:** Das kann ich nachvollziehen. Es gibt ja viele, die mehr schreien als zuhören. Waren Sie damals in Dresden aktiv?
-> 이해가 가요. 듣기보다 소리치는 사람이 많잖아요. 그때 드레스덴에서 활동하셨나요?
+**MITREISENDE:** Wahlkampf, das ist ja spannend. Ich war früher selbst bei einer Bürgerinitiative.
+> 선거 운동이라, 흥미롭네요. 저도 예전에 시민 단체에 있었어요.
 
-**MITREISENDE:** In Dresden und in Leipzig, bei den Montagsgebeten. Wir hatten keine Angst, weil wir viele waren. Heute habe ich oft mehr Angst als damals, obwohl ich eigentlich in Sicherheit lebe.
-> 드레스덴과 라이프치히에서요, 월요 기도회 때요. 우린 사람이 많아서 두렵지 않았어요. 지금은 사실 안전하게 사는데도 그때보다 두려울 때가 많아요.
+**MITREISENDE:** Nach der Wende, als alles neu war. Heute sind mir die Leute zu laut.
+> 통일 직후, 모든 게 새롭던 때요. 요즘은 사람들이 너무 시끄러워요.
+
+**HANNA:** Das kann ich nachvollziehen. Viele schreien mehr, als dass sie zuhören.
+> 이해돼요. 듣기보다 소리치는 사람이 많죠.
+
+**HANNA:** Und heute wird oft nur noch zugespitzt. Waren Sie damals in Dresden aktiv?
+> 그리고 요즘은 걸핏하면 날카롭게 몰아붙이기만 하죠. 그때 드레스덴에서 활동하셨어요?
+
+**MITREISENDE:** In Dresden und in Leipzig, bei den Montagsgebeten.
+> 드레스덴과 라이프치히에서요, 월요 기도회에서요.
+
+**MITREISENDE:** Wir hatten keine Angst, weil wir viele waren. Heute habe ich oft mehr Angst als damals, obwohl ich in Sicherheit lebe.
+> 우린 사람이 많아서 두렵지 않았어요. 지금은 안전하게 사는데도 그때보다 더 자주 무서워요.
 
 **HANNA:** Das klingt nach einem Satz, den man sich merken sollte. Danke, dass Sie das erzählen.
-> 기억해 둘 만한 말씀이네요. 이야기해 주셔서 고마워요.
+> 기억해 둘 만한 말씀이네요. 들려주셔서 고맙습니다.
 
-**MITREISENDE:** Ach, Kind, wir alten Leute reden gern, und ihr jungen hört selten zu. Viel Glück bei Ihrer Arbeit, und lassen Sie sich nicht den Kopf verdrehen.
-> 아이고, 우리 늙은이들은 말하는 걸 좋아하고 젊은이들은 좀처럼 안 들어. 일 잘 되길 바라요, 그리고 머릿속이 뒤틀리지 않게 조심해요.
+**MITREISENDE:** Ach, Kind, wir Alten reden gern, und ihr Jungen hört selten zu.
+> 아이고, 젊은이, 우리 늙은이는 말하길 좋아하고 젊은 사람은 좀처럼 안 듣지.
+
+**MITREISENDE:** Viel Glück bei Ihrer Arbeit, und lassen Sie sich nicht den Kopf verdrehen.
+> 일 잘 되길 바라요, 그리고 휘둘리지 마세요.
 
 ## Szene 9 — Pension Elbblick, Dresden-Neustadt · mittags, Check-in
 
-**WIRTIN:** Guten Tag, Sie müssen Frau Fischer sein. Ich habe Sie schon erwartet. Ihr Zimmer liegt im zweiten Stock, mit Blick zum Hof, das ist ruhiger als zur Straße.
-> 안녕하세요, 피셔 씨죠. 기다리고 있었어요. 방은 이 층이고 안뜰 쪽이에요, 거리 쪽보다 조용해요.
+**WIRTIN:** Guten Tag, Sie müssen Frau Fischer sein. Ich habe Sie schon erwartet.
+> 안녕하세요, 피셔 씨죠? 기다리고 있었어요.
 
-**HANNA:** Guten Tag, danke. Das ist sehr schön, ich brauche vor allem Ruhe, weil ich abends oft Texte schreiben muss. Gibt es hier WLAN?
-> 안녕하세요, 감사합니다. 정말 좋아요, 저녁에 글을 자주 써야 해서 무엇보다 조용함이 필요해요. 여기 와이파이 있나요?
+**WIRTIN:** Ihr Zimmer liegt im zweiten Stock, mit Blick zum Hof. Das ist ruhiger als zur Straße.
+> 방은 3층이고 안뜰 쪽이에요. 길 쪽보다 조용해요.
 
-**WIRTIN:** Ja, das Passwort steht auf dem Zettel im Zimmer. Frühstück gibt es von sieben bis zehn, am Wochenende bis elf. Die Zimmerreinigung machen wir alle drei Tage, wenn Sie nicht öfter möchten.
-> 네, 비밀번호는 방에 있는 쪽지에 적혀 있어요. 아침은 일곱 시부터 열 시까지, 주말엔 열한 시까지예요. 방 청소는 원하시는 게 아니면 사흘마다 해 드려요.
+**HANNA:** Guten Tag, danke. Das ist schön, ich brauche vor allem Ruhe, weil ich abends oft Texte schreiben muss.
+> 안녕하세요, 감사합니다. 좋네요, 저녁에 글을 자주 써야 해서 조용한 게 제일 중요해요.
 
-**HANNA:** Das ist völlig in Ordnung. Können Sie mir bitte noch sagen, wie ich mit der Straßenbahn zur Königsbrücker Straße komme? Ich habe morgen dort einen Termin.
-> 아주 좋아요. 그리고 쾨니히스브뤼커 슈트라세까지 트램으로 어떻게 가는지도 알려 주실 수 있을까요? 내일 거기서 약속이 있어서요.
+**HANNA:** Gibt es hier WLAN?
+> 여기 와이파이가 있나요?
 
-**WIRTIN:** Von der Haltestelle vor dem Haus nehmen Sie die Linie sechs in Richtung Wilder Mann. Das sind nur fünf Haltestellen, und die Bahn fährt alle zehn Minuten. Ein Einzelfahrschein kostet drei Euro.
-> 집 앞 정류장에서 빌더 만 방면 육 번 노선을 타세요. 다섯 정거장뿐이고 열차는 십 분마다 와요. 일회권은 삼 유로예요.
+**WIRTIN:** Ja, das Passwort steht auf dem Zettel im Zimmer.
+> 네, 비밀번호는 방 안 쪽지에 적혀 있어요.
 
-**HANNA:** Wunderbar, vielen Dank. Und gibt es in der Nähe einen Supermarkt oder eine Bäckerei, wo ich mir morgen früh ein Brötchen holen kann?
-> 훌륭해요, 정말 고맙습니다. 그리고 근처에 내일 아침 빵을 살 수 있는 슈퍼마켓이나 빵집이 있나요?
+**WIRTIN:** Frühstück gibt es von sieben bis zehn, am Wochenende bis elf.
+> 아침 식사는 7시부터 10시까지, 주말엔 11시까지예요.
 
-**WIRTIN:** An der Ecke ist eine kleine Bäckerei, die macht schon um halb sieben auf. Die Brötchen sind dort wirklich gut, und die Verkäuferin ist sehr nett.
-> 모퉁이에 작은 빵집이 있는데 여섯 시 반에 문을 열어요. 거기 빵이 정말 맛있고 판매원도 아주 친절해요.
+**WIRTIN:** Die Zimmerreinigung machen wir alle drei Tage, wenn Sie nicht öfter möchten.
+> 객실 청소는 사흘마다 해요, 더 자주 원하시는 게 아니라면요.
 
-**HANNA:** Dann probiere ich es gleich morgen aus. Hier ist meine Anzahlung für zwei Nächte, und den Rest zahle ich am Ende der Woche, wenn ich weiß, wie es weitergeht.
-> 그럼 당장 내일 해 볼게요. 여기 이틀 치 선금이에요. 나머지는 앞으로 어떻게 될지 알게 되는 주말에 낼게요.
+**HANNA:** Das ist völlig in Ordnung. Können Sie mir bitte sagen, wie ich zur Königsbrücker Straße komme?
+> 전혀 문제없어요. 쾨니히스브뤼커 거리에 어떻게 가는지 알려 주시겠어요?
 
-**WIRTIN:** Gern, dann mache ich Ihnen eine Quittung. Ach, und noch etwas: Abends um zweiundzwanzig Uhr schließe ich die Haustür ab. Wenn Sie später kommen, nehmen Sie bitte den Schlüssel mit dem blauen Anhänger.
-> 네, 영수증을 끊어 드릴게요. 아, 그리고 하나 더. 저녁 열 시에 현관문을 잠가요. 더 늦게 오시면 파란 고리가 달린 열쇠를 가져가세요.
+**HANNA:** Ich habe morgen dort einen Termin.
+> 내일 거기서 약속이 있어서요.
 
-**HANNA:** Der Schlüssel mit dem blauen Anhänger, verstanden. Darf ich Sie noch etwas Persönliches fragen? Sind hier in der Neustadt abends viele Leute unterwegs, oder ist es eher ruhig?
-> 파란 고리 열쇠, 알겠어요. 개인적인 걸 하나 여쭤도 될까요? 노이슈타트는 저녁에 돌아다니는 사람이 많은가요, 아니면 조용한 편인가요?
+**WIRTIN:** Nehmen Sie von der Haltestelle vor dem Haus die Linie sechs Richtung Wilder Mann.
+> 집 앞 정류장에서 빌더 만 방향 6번 노선을 타세요.
 
-**WIRTIN:** Am Wochenende ist hier viel los, wegen der Kneipen, aber unter der Woche ist es friedlich. Seit ein paar Wochen gibt es allerdings Plakate und Aufkleber überall, und manchmal gibt es Streit auf der Straße.
-> 주말엔 술집들 때문에 북적이지만 평일엔 평화로워요. 몇 주 전부터는 곳곳에 포스터와 스티커가 붙어 있고 가끔 거리에서 다툼이 생기긴 해요.
+**WIRTIN:** Das sind nur fünf Haltestellen, und die Bahn fährt alle zehn Minuten. Ein Einzelfahrschein kostet drei Euro.
+> 다섯 정거장뿐이고 10분마다 와요. 1회권은 3유로예요.
 
-**HANNA:** Das habe ich schon gelesen. Dann halte ich mich abends lieber an die Hauptstraßen.
-> 그건 읽었어요. 그럼 저녁엔 큰길로만 다닐게요.
+**HANNA:** Wunderbar. Und gibt es in der Nähe eine Bäckerei?
+> 잘됐네요. 근처에 빵집이 있나요?
 
-**WIRTIN:** Das ist vernünftig. Und wenn Sie etwas brauchen, klopfen Sie einfach an die Tür neben der Rezeption. Ich bin fast immer da, außer sonntags nachmittags, wenn ich meine Schwester besuche.
-> 현명하네요. 그리고 필요한 게 있으면 접수대 옆 문을 두드리세요. 일요일 오후에 언니를 보러 갈 때만 빼고 거의 항상 있어요.
+**WIRTIN:** An der Ecke, die macht schon um halb sieben auf. Die Brötchen sind wirklich gut.
+> 모퉁이에 있어요, 6시 반에 열어요. 빵이 정말 맛있어요.
+
+**HANNA:** Dann probiere ich es morgen aus. Hier ist meine Anzahlung für zwei Nächte.
+> 그럼 내일 가 볼게요. 이틀 밤 선금 여기 있어요.
+
+**HANNA:** Den Rest zahle ich am Ende der Woche, wenn ich weiß, wie es weitergeht.
+> 나머지는 앞으로 어떻게 될지 알게 되는 주말에 낼게요.
+
+**WIRTIN:** Gern, ich mache Ihnen eine Quittung. Ach, und noch etwas: Um zweiundzwanzig Uhr schließe ich die Haustür ab.
+> 좋아요, 영수증 끊어 드릴게요. 아, 그리고 밤 10시에 현관문을 잠가요.
+
+**WIRTIN:** Wenn Sie später kommen, nehmen Sie bitte den Schlüssel mit dem blauen Anhänger.
+> 더 늦게 오시면 파란 고리가 달린 열쇠를 가져가세요.
+
+**HANNA:** Der Schlüssel mit dem blauen Anhänger, verstanden. Darf ich noch etwas fragen?
+> 파란 고리 열쇠, 알겠어요. 하나 더 여쭤봐도 될까요?
+
+**HANNA:** Sind hier abends viele Leute unterwegs, oder ist es ruhig?
+> 이곳은 저녁에 사람이 많아요, 아니면 조용한가요?
+
+**WIRTIN:** Am Wochenende ist viel los, wegen der Kneipen. Unter der Woche ist es friedlich.
+> 주말엔 술집 때문에 북적이고, 평일엔 평화로워요.
+
+**WIRTIN:** Seit ein paar Wochen gibt es allerdings überall Plakate und Aufkleber, und manchmal Streit auf der Straße.
+> 다만 몇 주 전부터 곳곳에 포스터와 스티커가 있고, 길에서 다툼이 생기기도 해요.
+
+**HANNA:** Das habe ich gelesen. Dann halte ich mich abends lieber an die Hauptstraßen.
+> 읽었어요. 그럼 저녁엔 큰길로만 다닐게요.
+
+**WIRTIN:** Das ist vernünftig. Wenn Sie etwas brauchen, klopfen Sie an die Tür neben der Rezeption.
+> 현명하세요. 필요한 게 있으면 접수대 옆문을 두드리세요.
+
+**WIRTIN:** Ich bin fast immer da, außer sonntags nachmittags, wenn ich meine Schwester besuche.
+> 거의 늘 있어요, 일요일 오후에 언니네 가는 때만 빼고요.
 
 **HANNA:** Vielen Dank, Frau Lehmann. Ich glaube, hier werde ich mich wohlfühlen.
-> 정말 고맙습니다, 레만 부인. 여기서 편하게 지낼 수 있을 것 같아요.
+> 정말 고마워요, 레만 씨. 여기서 편안하게 지낼 수 있을 것 같아요.
 
 ## Szene 10 — Wahlkampfbüro der Allianz Zukunft Land, Dresden · nächster Morgen, Vorstellungsgespräch
 
-**TOBIAS:** Guten Morgen, Frau Fischer. Kommen Sie herein, nehmen Sie bitte Platz. Mein Name ist Tobias Reiner, ich leite hier die digitale Kommunikation. Danke, dass Sie so pünktlich sind.
-> 좋은 아침이에요, 피셔 씨. 들어와서 앉으세요. 토비아스 라이너고, 이곳 디지털 커뮤니케이션을 맡고 있어요. 이렇게 정시에 와 주셔서 고맙습니다.
+**TOBIAS:** Guten Morgen, Frau Fischer. Kommen Sie herein, nehmen Sie bitte Platz.
+> 안녕하세요, 피셔 씨. 들어오셔서 앉으세요.
 
-**HANNA:** Guten Morgen, Herr Reiner. Danke, dass Sie sich Zeit nehmen. Ich weiß, dass Sie mitten im Wahlkampf sind und wenig Zeit haben.
-> 좋은 아침이에요, 라이너 씨. 시간 내 주셔서 감사해요. 선거운동 한복판이라 시간이 없으신 걸 알아요.
+**TOBIAS:** Ich bin Tobias Reiner und leite hier die digitale Kommunikation. Danke, dass Sie so pünktlich sind.
+> 저는 토비아스 라이너이고 여기서 디지털 커뮤니케이션을 맡고 있어요. 이렇게 시간을 지켜 주셔서 고맙습니다.
 
-**TOBIAS:** Das stimmt. Wir haben in siebenundvierzig Tagen Wahl, und mir fehlen Leute. Ich habe Ihre Bewerbung gelesen und möchte erst verstehen, warum Sie sich bei uns melden. Es gibt ja Parteien, die weniger Gegenwind haben.
-> 맞아요. 선거가 사십칠 일 남았는데 사람이 부족해요. 지원서를 읽었고, 먼저 왜 우리에게 연락했는지 이해하고 싶어요. 역풍이 덜한 정당들도 많잖아요.
+**HANNA:** Guten Morgen, Herr Reiner. Danke, dass Sie sich Zeit nehmen. Sie sind ja mitten im Wahlkampf.
+> 안녕하세요, 라이너 씨. 시간 내 주셔서 감사해요. 한창 선거 운동 중이실 텐데요.
 
-**HANNA:** Ich weiß, dass Sie vielen Menschen Angst machen. Ich habe nur das Gefühl, dass bei uns in Sachsen seit Jahren niemand mehr zuhört, und ich will sehen, wie es von innen aussieht, bevor ich mir ein Urteil bilde.
-> 많은 사람들이 두려워한다는 걸 알아요. 다만 우리 작센에선 몇 년째 아무도 귀 기울이지 않는다는 느낌이 들고, 판단하기 전에 안에서 어떻게 보이는지 직접 보고 싶어요.
+**TOBIAS:** Das stimmt. In siebenundvierzig Tagen ist Wahl, und mir fehlen Leute.
+> 맞아요. 47일 뒤가 선거인데 사람이 모자라요.
 
-**TOBIAS:** Ehrlich, das gefällt mir. Die meisten sagen, sie seien überzeugt, und man merkt sofort, dass sie es nicht sind. Sie erwähnen im Lebenslauf eine Zeit in Wien. Was haben Sie dort gemacht?
-> 솔직해서 마음에 들어요. 대부분은 확신한다고 말하지만 금방 그렇지 않다는 게 느껴지거든요. 이력서에 빈에서 지낸 시기가 있던데, 거기서 뭘 했어요?
+**TOBIAS:** Ich möchte erst verstehen, warum Sie sich bei uns melden. Es gibt Parteien mit weniger Gegenwind.
+> 먼저 왜 저희한테 지원했는지 알고 싶어요. 역풍이 덜한 정당도 있으니까요.
 
-**HANNA:** Ich habe ein gutes Jahr bei Verwandten gewohnt und in einem kleinen Café nahe dem Naschmarkt gearbeitet. Es war eine Pause, in der ich mir klar werden wollte, was ich eigentlich mit meinem Leben anfangen möchte.
-> 일 년 남짓 친척 집에서 지내며 나슈마르크트 근처 작은 카페에서 일했어요. 제 삶으로 뭘 하고 싶은지 스스로 분명히 하고 싶어서 가졌던 휴지기였어요.
+**HANNA:** Ich weiß, dass Sie vielen Menschen Angst machen. Aber bei uns in Sachsen hört seit Jahren niemand mehr zu.
+> 많은 사람에게 불안감을 주신다는 건 알아요. 하지만 여기 작센에서는 몇 년째 아무도 귀 기울이지 않아요.
+
+**HANNA:** Ich will sehen, wie es von innen aussieht, bevor ich mir ein Urteil bilde.
+> 판단하기 전에 안에서는 어떤지 보고 싶어요.
+
+**TOBIAS:** Ehrlich, das gefällt mir. Die meisten sagen, sie seien überzeugt, und man merkt sofort, dass es nicht stimmt.
+> 솔직히 마음에 들어요. 대부분 확신한다고 말하지만 아니라는 게 바로 보이거든요.
+
+**TOBIAS:** Im Lebenslauf steht eine Zeit in Wien. Was haben Sie dort gemacht?
+> 이력서에 빈에서 보낸 시기가 있네요. 거기서 뭘 하셨어요?
+
+**HANNA:** Ich habe ein gutes Jahr bei Verwandten gewohnt und in einem kleinen Café nahe dem Naschmarkt gearbeitet.
+> 친척 집에서 1년 남짓 살면서 나슈마르크트 근처 작은 카페에서 일했어요.
+
+**HANNA:** Es war eine Pause. Ich wollte klar bekommen, was ich eigentlich mit meinem Leben anfangen möchte.
+> 쉬는 시기였어요. 제 삶으로 뭘 하고 싶은지 정리하고 싶었거든요.
 
 **TOBIAS:** Und wie heißt das Café?
 > 그 카페 이름이 뭐죠?
 
-**HANNA:** Café Mondschein, in einer Seitengasse, mit grünen Stühlen und einer Tafel, auf der jeden Tag das Gedeck stand. Ich habe vor allem Kuchen serviert und abends abgerechnet.
-> 카페 몬트샤인이요, 골목 안쪽에 초록색 의자가 있고 매일 오늘의 메뉴를 칠판에 적었어요. 주로 케이크를 서빙하고 저녁에 정산했어요.
+**HANNA:** Café Mondschein, in einer Seitengasse, mit grünen Stühlen.
+> 카페 몬트샤인이에요, 골목 안에 있고 초록색 의자가 있어요.
 
-**TOBIAS:** Gut, das klingt lebendig. Dann zu Ihrer Erfahrung: Sie schreiben Texte für Vereine und kleine Firmen. Würden Sie auch kurze Beiträge für unsere sozialen Kanäle schreiben, wenn ich Ihnen die Vorgaben schicke?
-> 좋아요, 생생하게 들리네요. 그럼 경력 얘기로 가죠. 협회와 작은 회사의 글을 쓰시던데, 제가 지침을 보내 주면 우리 소셜 채널용 짧은 글도 써 주시겠어요?
+**HANNA:** Auf einer Tafel stand jeden Tag das Gedeck. Ich habe vor allem Kuchen serviert und abends abgerechnet.
+> 칠판에는 매일 오늘의 메뉴가 적혀 있었어요. 저는 주로 케이크를 서빙하고 저녁에 정산했어요.
 
-**HANNA:** Wenn ich die Vorgaben kenne und sie vertreten kann, ja. Ich möchte nur nichts schreiben, das sachlich falsch ist, weil ich da empfindlich bin. Das hat vermutlich mit dem Studium zu tun.
-> 지침을 알고 지지할 수 있다면 네. 다만 사실과 다른 글은 쓰고 싶지 않아요, 그런 데 예민해서요. 아마 전공 때문일 거예요.
+**TOBIAS:** Gut, das klingt lebendig. Dann zu Ihrer Erfahrung: Sie schreiben Texte für Vereine und kleine Firmen.
+> 좋네요, 생생하게 들려요. 그럼 경력으로 넘어가죠. 협회와 작은 회사의 글을 쓰시네요.
 
-**TOBIAS:** Sachlich falsch schreiben wir natürlich nicht. Aber Sie sollten wissen, dass wir manchmal zuspitzen, denn sonst hört uns niemand. Können Sie damit leben?
-> 사실과 다른 건 물론 쓰지 않아요. 하지만 가끔 날을 세운다는 걸 알아야 해요, 안 그러면 아무도 우리 말을 안 들으니까요. 그걸 감수할 수 있어요?
+**TOBIAS:** Würden Sie auch kurze Beiträge für unsere sozialen Kanäle schreiben, wenn ich die Vorgaben schicke?
+> 지침을 보내 드리면 저희 소셜 채널용 짧은 글도 써 주실 수 있나요?
 
-**HANNA:** Zuspitzen ist in Ordnung, solange es nicht gelogen ist. Ich bin Texterin, ich weiß, dass eine Überschrift mehr Aufmerksamkeit braucht als ein Absatz.
-> 거짓만 아니면 날을 세우는 건 괜찮아요. 전 카피라이터라서 제목이 문단보다 더 많은 주목이 필요하다는 걸 알아요.
+**HANNA:** Ja, wenn ich die Vorgaben kenne und sie vertreten kann. Sachlich Falsches möchte ich nicht schreiben.
+> 네, 지침을 알고 그 내용을 대변할 수 있다면요. 사실과 다른 내용은 쓰고 싶지 않아요.
 
-**TOBIAS:** Gut. Wie viele Stunden pro Woche könnten Sie uns geben? Die nächsten Wochen werden lang, auch abends und am Wochenende.
-> 좋습니다. 일주일에 몇 시간쯤 내주실 수 있나요? 앞으로 몇 주는 길어서, 저녁과 주말에도 일해야 합니다.
+**HANNA:** Da bin ich empfindlich. Das hat vermutlich mit dem Studium zu tun.
+> 그 부분은 예민해서요. 아마 공부한 것과 관련이 있을 거예요.
 
-**HANNA:** Da ich freiberuflich arbeite, kann ich mir die Zeit einteilen. Abende und Wochenenden sind kein Problem, solange ich ab und zu einen freien Tag bekomme.
-> 저는 프리랜서라 시간을 조절할 수 있어요. 가끔 하루 쉴 수만 있다면 저녁과 주말은 문제없어요.
+**TOBIAS:** Sachlich falsch schreiben wir natürlich nicht. Aber wir spitzen manchmal zu, sonst hört uns niemand. Können Sie damit leben?
+> 사실과 다르게는 당연히 안 써요. 하지만 가끔 날카롭게 표현해요, 안 그러면 아무도 안 들으니까요. 그래도 괜찮으세요?
 
-**TOBIAS:** Sehr gut. Lassen Sie mich noch einen Blick auf Ihre Unterlagen werfen, bevor ich entscheide. Moment, das Foto auf Ihrem Lebenslauf ist ein bisschen klein. Sie, ich habe das Gefühl, ich habe Sie schon einmal irgendwo gesehen.
-> 아주 좋아요. 결정하기 전에 서류를 한 번 더 볼게요. 잠깐, 이력서 사진이 좀 작네요. 저기요, 어디서 본 적이 있는 것 같은데요.
+**HANNA:** Zuspitzen ist in Ordnung, solange es nicht gelogen ist.
+> 날카롭게 쓰는 건 괜찮아요, 거짓만 아니라면요.
 
-**HANNA:** Wirklich? Ich habe ein ziemlich durchschnittliches Gesicht, das passiert mir ständig. Vielleicht in Leipzig, ich war dort viel unterwegs.
-> 정말요? 제가 꽤 평범한 얼굴이라 자주 그런 일이 있어요. 아마 라이프치히일 거예요, 거기서 많이 돌아다녔으니까요.
+**HANNA:** Ich bin Texterin, ich weiß, dass eine Überschrift mehr Aufmerksamkeit braucht als ein Absatz.
+> 저는 카피라이터라서 제목이 한 단락보다 더 주목받아야 한다는 걸 알아요.
+
+**TOBIAS:** Gut. Wie viele Stunden pro Woche könnten Sie uns geben?
+> 좋아요. 일주일에 몇 시간 내실 수 있어요?
+
+**TOBIAS:** Die nächsten Wochen werden lang, auch abends und am Wochenende.
+> 앞으로 몇 주는 길어요, 저녁과 주말에도요.
+
+**HANNA:** Ich arbeite freiberuflich, da kann ich mir die Zeit einteilen. Abende und Wochenenden sind kein Problem.
+> 프리랜서라서 시간을 조정할 수 있어요. 저녁과 주말도 문제없어요.
+
+**HANNA:** Ich hätte nur gern ab und zu einen freien Tag.
+> 다만 가끔 쉬는 날은 있었으면 해요.
+
+**TOBIAS:** Sehr gut. Moment, ich werfe noch einen Blick auf Ihre Unterlagen.
+> 아주 좋아요. 잠깐만요, 서류를 한 번만 더 볼게요.
+
+**TOBIAS:** Das Foto auf dem Lebenslauf ist ein bisschen klein. Und ich habe das Gefühl, ich habe Sie schon einmal irgendwo gesehen.
+> 이력서 사진이 좀 작네요. 그리고 어디선가 본 적이 있는 것 같은 느낌이 들어요.
+
+**HANNA:** Wirklich? Ich habe ein ziemlich durchschnittliches Gesicht, das passiert mir ständig.
+> 정말요? 제가 평범한 얼굴이라 그런 일이 계속 있어요.
+
+**HANNA:** Vielleicht in Leipzig, ich war dort viel unterwegs.
+> 아마 라이프치히일 거예요, 거기에 자주 다녔거든요.
 
 **TOBIAS:** Vielleicht. Aber irgendetwas sagt mir, dass ich Sie nicht nur aus Leipzig kenne. Ich komme noch darauf.
-> 그럴지도요. 하지만 라이프치히에서만 본 게 아니라는 느낌이 들어요. 곧 떠오를 거예요.
+> 그럴 수도 있죠. 하지만 라이프치히에서만 본 게 아닌 것 같아요. 곧 생각날 거예요.
 
 ## Schlüsselausdrücke (핵심 표현)
 
@@ -485,6 +891,46 @@
 | 14 | das Vorstellungsgespräch | 면접 |
 | 15 | eine Fahrkarte reservieren | 승차권(좌석)을 예약하다 |
 | 16 | zuspitzen | 날카롭게 표현하다 |
+
+## Sprechübung (말하기 연습)
+
+### Nachsprechen — 따라 말하기 (대체로 짧은 문장 → 긴 문장 순)
+
+1. Und was hat sie bisher gemacht?
+   > 지금까지 뭘 했는데?
+2. Wann geht es los?
+   > 언제 시작해?
+3. Gibt es dafür etwas Schriftliches?
+   > 그에 대한 서류가 있어?
+4. Klar, die Anordnung liegt unterschrieben vor.
+   > 물론이지, 서명된 명령서가 갖춰져 있어.
+5. Erzähl nie mehr, als gefragt wird.
+   > 물어본 것보다 많이 말하지 마.
+6. Möchten Sie einen Sitzplatz reservieren?
+   > 좌석을 예약하시겠어요?
+7. Wo steckst du eigentlich die ganze Zeit?
+   > 도대체 내내 어디에 있는 거니?
+8. Wir vereinbaren ein Codewort.
+   > 암호를 정하자.
+9. Sonst gefährdest du die Verwertbarkeit.
+   > 그러면 증거로 쓸 수 있는 가능성이 훼손돼.
+10. Zuspitzen ist in Ordnung, solange es nicht gelogen ist.
+   > 날카롭게 쓰는 건 괜찮아요, 거짓만 아니라면요.
+11. Ich bin ehrenamtlich bei einem Wahlkampf eingeteilt und ziemlich aufgeregt.
+   > 자원봉사로 선거 운동에 배치됐는데, 꽤 떨려요.
+12. Deshalb baut die Legende auf einer Kernwahrheit auf.
+   > 그래서 이 신분은 핵심 진실 위에 세워져 있어.
+
+### Antworten — 대답 바꿔 말하기
+
+| Frage (질문) | Antwort A | Antwort B | 한국어 (질문 / 대답) |
+|---|---|---|---|
+| Wann geht es los? | In drei Tagen. | Schon in drei Tagen, am Donnerstag. | 언제 시작해? / 사흘 뒤야. · 벌써 사흘 뒤, 목요일이야. |
+| Wann ist das Vorstellungsgespräch? | Donnerstag um zehn Uhr. | Am Donnerstag, um zehn. | 면접은 언제야? / 목요일 열 시야. |
+| Und was hat sie bisher gemacht? | Sie hat Kommunikationswissenschaft studiert. | Sie hat nach sechs Semestern abgebrochen. | 지금까지 뭘 했는데? / 커뮤니케이션학을 공부했어. · 여섯 학기 만에 그만뒀어. |
+| Wie viel macht der Flexpreis? | Sechsundsechzig Euro. | Er kostet sechsundsechzig Euro. | 플렉스 요금은 얼마예요? / 66유로예요. |
+| Woran erkenne ich, dass ein Anruf sicher ist? | Du hörst das Wort «Tomaten». | Tante Margit fragt nach den Tomaten. | 통화가 안전한지 어떻게 알아? / "토마토"라는 말이 나오면 돼. · 마르기트 이모가 토마토를 물어봐. |
+| Wo übernachte ich in den ersten Tagen? | In einer kleinen Pension in der Neustadt. | In der Neustadt, in einer kleinen Pension. | 처음 며칠은 어디서 자? / 노이슈타트의 작은 펜션이야. |
 
 ## 화 끝 한 줄 (Cliffhanger)
 면접관 토비아스는 이력서를 천천히 내려놓더니 말했다. "당신, 어디서 본 적 있는데요."

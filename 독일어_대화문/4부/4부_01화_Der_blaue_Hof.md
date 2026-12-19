@@ -53,8 +53,8 @@
 **HANNA:** Das ist mir klar. Aber es gefällt mir nicht.
 > 알고 있어요. 그래도 마음에 안 들어요.
 
-**HANNA:** Seit seiner Festnahme hat er kein Wort gesagt.
-> 체포된 뒤로 한마디도 안 했어요.
+**HANNA:** Na ja, seit seiner Festnahme hat er kein Wort gesagt.
+> 음, 체포된 뒤로 한마디도 안 했어요.
 
 **HANNA:** Und jetzt will er ausgerechnet mich.
 > 그런데 이제 하필 저를 원해요.
@@ -62,8 +62,8 @@
 **KONRAD:** Mir gefällt das auch nicht, ehrlich. Er will etwas von dir.
 > 나도 마음에 안 든다. 그는 너한테서 뭔가를 원해.
 
-**KONRAD:** Die Frage ist: Will er etwas geben oder etwas nehmen?
-> 문제는 그가 뭔가를 주려는지 가져가려는지다.
+**KONRAD:** Also, die Frage ist: Will er etwas geben oder etwas nehmen?
+> 음, 문제는 그가 뭔가를 주려는지 가져가려는지다.
 
 **HANNA:** Er weiß ja, wer mein Vater war. Er hat ihn jahrelang beobachtet.
 > 그는 제 아버지가 누군지 알아요. 몇 년간 감시했고요.
@@ -86,11 +86,11 @@
 **KONRAD:** Gut. Wie willst du anfangen?
 > 좋다. 어떻게 시작할 거냐?
 
-**HANNA:** Ich führe ein kognitives Interview. Erst der Rahmen.
-> 인지 면담을 할 거예요. 먼저 틀부터요.
+**HANNA:** Also, ich führe ein kognitives Interview. Erst der Rahmen.
+> 음, 인지 면담을 할 거예요. 먼저 틀부터요.
 
-**HANNA:** Ich sage, wer ich bin und wer dabei ist. Und dass er nichts sagen muss.
-> 제가 누군지, 누가 동석하는지 말해요. 그리고 아무 말 안 해도 된다는 것도요.
+**HANNA:** Na ja, ich sage, wer ich bin und wer dabei ist. Und dass er nichts sagen muss.
+> 음, 제가 누군지, 누가 동석하는지 말해요. 그리고 아무 말 안 해도 된다는 것도요.
 
 **KONRAD:** Und danach?
 > 그다음은?
@@ -107,8 +107,8 @@
 **HANNA:** Er sitzt in Untersuchungshaft, ich nicht.
 > 미결수로 갇힌 건 그 사람이지 제가 아니에요.
 
-**KONRAD:** Trenn den persönlichen Schmerz von der Sache, bevor du den Raum betrittst.
-> 방에 들어가기 전에 개인적 아픔은 사건과 분리해라.
+**KONRAD:** Und eben: trenn den persönlichen Schmerz von der Sache, bevor du den Raum betrittst.
+> 음, 방에 들어가기 전에 개인적 아픔은 사건과 분리해라.
 
 **KONRAD:** Er liest dich schon an der Tür. Ruf mich an, sobald du draußen bist.
 > 그는 문간에서부터 널 읽는다. 나오면 바로 전화해라.
@@ -119,23 +119,23 @@
 
 ## Szene 2 — Justizvollzugsanstalt Moabit, Besucherraum · 모아비트 구치소 면담실, 같은 날 오전
 
-**SEIDEL:** Frau Becker. Sie sehen Ihrem Vater ähnlich, um die Augen.
-> 베커 씨. 눈가가 아버님을 닮으셨군요.
+**SEIDEL:** Ach, Frau Becker. Sie sehen Ihrem Vater ähnlich, um die Augen.
+> 음, 베커 씨. 눈가가 아버님을 닮으셨군요.
 
 **SEIDEL:** Ich hätte nicht gedacht, dass ich das noch mal sage.
 > 이 말을 다시 하게 될 줄은 몰랐습니다.
 
-**HANNA:** Guten Morgen, Herr Seidel. Ich bin Hanna Becker, Bundesnachrichtendienst.
-> 안녕하세요, 자이델 씨. 연방정보국의 한나 베커입니다.
+**HANNA:** Also, guten Morgen, Herr Seidel. Ich bin Hanna Becker, Bundesnachrichtendienst.
+> 음, 안녕하세요, 자이델 씨. 연방정보국의 한나 베커입니다.
 
 **HANNA:** Neben mir sitzt Frau Dr. Lehmann von der Staatsanwaltschaft. Ihr Verteidiger hat dem Gespräch zugestimmt.
 > 제 옆은 검찰의 레만 박사님입니다. 변호인께서 이 면담에 동의하셨습니다.
 
-**HANNA:** Sie müssen nichts sagen, und Sie können jederzeit abbrechen.
-> 아무 말 안 하셔도 되고, 언제든 중단하실 수 있습니다.
+**HANNA:** Also: Sie müssen nichts sagen, und Sie können jederzeit abbrechen.
+> 음, 아무 말 안 하셔도 되고, 언제든 중단하실 수 있습니다.
 
-**SEIDEL:** Wie höflich. Bei uns hieß das früher «Aussprache».
-> 정중하시군요. 우리 시절엔 그걸 «대화»라고 불렀죠.
+**SEIDEL:** Na ja, wie höflich. Bei uns hieß das früher «Aussprache».
+> 음, 정중하시군요. 우리 시절엔 그걸 «대화»라고 불렀죠.
 
 **SEIDEL:** Man sagte den Leuten, sie müssten nichts sagen.
 > 아무 말 안 해도 된다고 했죠.
@@ -155,20 +155,20 @@
 **SEIDEL:** Wie es mir geht? Das Essen ist schlecht, die Matratze eben noch schlechter.
 > 어떻게 지내냐고요? 음식은 형편없고 매트리스는 더 형편없습니다.
 
-**SEIDEL:** Aber ich beschwere mich nicht. Ihr Vater hat sich auch nie beschwert, nicht wahr?
-> 하지만 불평은 안 합니다. 아버님도 불평한 적이 없으셨죠, 안 그렇습니까?
+**SEIDEL:** Na ja, aber ich beschwere mich nicht. Ihr Vater hat sich auch nie beschwert, nicht wahr?
+> 음, 하지만 불평은 안 합니다. 아버님도 불평한 적이 없으셨죠, 안 그렇습니까?
 
 **HANNA:** Mein Vater ist vor einigen Jahren gestorben. Das wissen Sie doch.
 > 제 아버지는 몇 년 전에 돌아가셨습니다. 아시잖아요.
 
-**SEIDEL:** Natürlich. Wissen Sie, wo er donnerstags saß?
-> 물론이죠. 아버님이 목요일마다 어디 계셨는지 아십니까?
+**SEIDEL:** Ja, natürlich. Wissen Sie, wo er donnerstags saß?
+> 음, 물론이죠. 아버님이 목요일마다 어디 계셨는지 아십니까?
 
 **HANNA:** Wo denn?
 > 어디요?
 
-**SEIDEL:** Um Viertel nach sechs in derselben Kneipe, mit einem Buch, das er nie las.
-> 6시 15분, 늘 같은 술집이요. 읽지도 않는 책을 들고요.
+**SEIDEL:** Genau: um Viertel nach sechs in derselben Kneipe, mit einem Buch, das er nie las.
+> 음, 6시 15분, 늘 같은 술집이요. 읽지도 않는 책을 들고요.
 
 **SEIDEL:** Er wusste, dass jemand am Nebentisch saß. Einmal hat er uns sogar ein Bier ausgegeben.
 > 옆 테이블에 누가 앉은 걸 알았어요. 한번은 우리에게 맥주까지 샀죠.
@@ -185,11 +185,11 @@
 **SEIDEL:** Ich frage mich eben, ob sie es wirklich nicht wusste.
 > 정말 몰랐는지 궁금하군요.
 
-**HANNA:** Meine Mutter ist nicht das Thema. Ich möchte über die Zeit seit Ihrer Festnahme sprechen.
-> 제 어머니는 주제가 아닙니다. 체포 이후의 시간에 대해 이야기하고 싶습니다.
+**HANNA:** Also, meine Mutter ist nicht das Thema. Ich möchte über die Zeit seit Ihrer Festnahme sprechen.
+> 음, 제 어머니는 주제가 아닙니다. 체포 이후의 시간에 대해 이야기하고 싶습니다.
 
-**SEIDEL:** Seit meiner Festnahme gibt es nichts zu erzählen. Ich bin ein alter Mann in einer Zelle.
-> 체포 이후엔 할 얘기가 없습니다. 저는 감방의 늙은이고,
+**SEIDEL:** Na ja, seit meiner Festnahme gibt es nichts zu erzählen. Ich bin ein alter Mann in einer Zelle.
+> 음, 체포 이후엔 할 얘기가 없습니다. 저는 감방의 늙은이고,
 
 **SEIDEL:** Und Sie sind eine junge Frau mit Notizblock. Fragen Sie doch, was Sie wirklich wissen wollen.
 > 당신은 노트를 든 젊은 여자죠. 정말 알고 싶은 걸 차라리 물으시죠.
@@ -200,14 +200,14 @@
 **SEIDEL:** Ich wollte wissen: Pflicht oder Neugier?
 > 의무인지 호기심인지 알고 싶었습니다.
 
-**SEIDEL:** Man sieht es daran, wie jemand den Stuhl heranzieht. Sie haben ihn fast vorsichtig gehalten, als gehörte er Ihnen nicht.
-> 의자를 끌어당기는 모습에서 보입니다. 자기 것이 아닌 양 조심스럽게 잡으시더군요.
+**SEIDEL:** Na ja, man sieht es daran, wie jemand den Stuhl heranzieht. Sie haben ihn fast vorsichtig gehalten, als gehörte er Ihnen nicht.
+> 음, 의자를 끌어당기는 모습에서 보입니다. 자기 것이 아닌 양 조심스럽게 잡으시더군요.
 
 **HANNA:** Und was schließen Sie daraus?
 > 거기서 뭘 결론지으십니까?
 
-**SEIDEL:** Dass Sie mehr Ihrer Mutter gleichen als Ihrem Vater. Vorsichtig, ordentlich, bereit, etwas auszuhalten.
-> 아버지보다 어머니를 닮으셨다는 겁니다. 신중하고 단정하고, 뭔가를 견딜 준비가 돼 있죠.
+**SEIDEL:** Eben: dass Sie mehr Ihrer Mutter gleichen als Ihrem Vater. Vorsichtig, ordentlich, bereit, etwas auszuhalten.
+> 음, 아버지보다 어머니를 닮으셨다는 겁니다. 신중하고 단정하고, 뭔가를 견딜 준비가 돼 있죠.
 
 **SEIDEL:** Aber reden werde ich so nicht.
 > 하지만 이래서는 말하지 않겠습니다.
@@ -224,8 +224,8 @@
 **YUSUF:** Na, und? Du siehst erledigt aus.
 > 어때? 지친 얼굴이네.
 
-**YUSUF:** Hier, ein Kaffee aus dem Automaten. Schmeckt wie ein Stiefel, aber er ist heiß.
-> 자판기 커피야. 장화 맛이지만 뜨겁긴 해.
+**YUSUF:** Also: Hier, ein Kaffee aus dem Automaten. Schmeckt wie ein Stiefel, aber er ist heiß.
+> 음, 자판기 커피야. 장화 맛이지만 뜨겁긴 해.
 
 **HANNA:** Danke, Yusuf. Er spielt mit mir.
 > 고마워, 유수프. 그가 나를 가지고 놀아.
@@ -251,11 +251,11 @@
 **YUSUF:** Wieso denn Fehler?
 > 왜 실수야?
 
-**HANNA:** Wenn ich frage, gebe ich ihm die Struktur. Dann antwortet er mit Vorbereitetem.
-> 내가 물으면 구조를 주는 셈이고, 그는 준비해 둔 걸로 대답해.
+**HANNA:** Also, wenn ich frage, gebe ich ihm die Struktur. Dann antwortet er mit Vorbereitetem.
+> 음, 내가 물으면 구조를 주는 셈이고, 그는 준비해 둔 걸로 대답해.
 
-**HANNA:** Ich habe zu früh gefragt, und zu direkt.
-> 나는 너무 일찍, 너무 직접적으로 물었어.
+**HANNA:** Na ja, ich habe zu früh gefragt, und zu direkt.
+> 음, 나는 너무 일찍, 너무 직접적으로 물었어.
 
 **YUSUF:** Okay, ich bin kein Verhörspezialist. Was machst du stattdessen?
 > 그래, 난 신문 전문가가 아니야. 대신 뭘 할 건데?
@@ -266,11 +266,11 @@
 **YUSUF:** Und das heißt?
 > 그게 뭔데?
 
-**HANNA:** Es beginnt nicht mit dem Thema, sondern mit dem Kontext.
-> 주제가 아니라 맥락에서 시작해.
+**HANNA:** Genau: es beginnt nicht mit dem Thema, sondern mit dem Kontext.
+> 음, 주제가 아니라 맥락에서 시작해.
 
-**HANNA:** Er soll sich an eine Situation erinnern, die nichts mit dem Fall zu tun hat.
-> 사건과 상관없는 상황을 떠올리게 하는 거야.
+**HANNA:** Also, er soll sich an eine Situation erinnern, die nichts mit dem Fall zu tun hat.
+> 음, 사건과 상관없는 상황을 떠올리게 하는 거야.
 
 **HANNA:** Und ich lasse ihn frei erzählen, ohne zu unterbrechen.
 > 그리고 끼어들지 않고 자유롭게 이야기하게 해.
@@ -281,8 +281,8 @@
 **HANNA:** Ja. Ich muss die Stille aushalten.
 > 응. 침묵을 견뎌야 해.
 
-**HANNA:** Wenn ich nach jedem Satz etwas sage, füllt er die Stille nicht aus.
-> 문장마다 내가 말하면 그는 침묵을 채우지 않아.
+**HANNA:** Ja, wenn ich nach jedem Satz etwas sage, füllt er die Stille nicht aus.
+> 음, 문장마다 내가 말하면 그는 침묵을 채우지 않아.
 
 **HANNA:** Schweigen ist ein Werkzeug, aber nur, wenn man nicht zuerst nachgibt.
 > 침묵은 도구지만 내가 먼저 굴복하지 않을 때만 그래.
@@ -305,8 +305,8 @@
 **HANNA:** Abgemacht. Klappt es, zahlst du.
 > 좋아. 잘 되면 네가 내.
 
-**YUSUF:** Das nennt man Risikoverteilung. Ich bin Analyst, ich liebe sie.
-> 그걸 위험 분산이라고 해. 난 분석가라 그런 거 좋아해.
+**YUSUF:** Tja, das nennt man Risikoverteilung. Ich bin Analyst, ich liebe sie.
+> 음, 그걸 위험 분산이라고 해. 난 분석가라 그런 거 좋아해.
 
 
 ## Szene 4 — Besucherraum, zweite Runde · 면담실, 두 번째 라운드
@@ -443,8 +443,8 @@
 **HANNA:** «Fragen Sie nach dem blauen Hof.»
 > «푸른 안뜰에 대해 물어보세요.»
 
-**KONRAD:** Der blaue Hof. Sagt dir das was?
-> 푸른 안뜰. 짚이는 게 있니?
+**KONRAD:** Hm, der blaue Hof. Sagt dir das was?
+> 음, 푸른 안뜰. 짚이는 게 있니?
 
 **HANNA:** Nicht direkt. Vorher hat er von einem Kindheitsgarten erzählt, mit einem Bild voller Blau.
 > 직접적으론 없어요. 그 전에 어린 시절 정원, 온통 파란 그림 얘기를 했어요.
@@ -461,8 +461,8 @@
 **HANNA:** Ich habe es ausgehalten, aber es hat mehr gekostet, als ich zugebe.
 > 견뎠지만 인정하고 싶은 것보다 더 많이 소모됐어요.
 
-**KONRAD:** Das ist normal. Hör zu: Er hat dir den Satz wegen deiner Arbeit gegeben, nicht trotz deines Vaters.
-> 정상이다. 잘 들어라. 그는 네 아버지에도 불구하고가 아니라 네 일 덕분에 그 문장을 줬다.
+**KONRAD:** Ach, das ist normal. Hör zu: Er hat dir den Satz wegen deiner Arbeit gegeben, nicht trotz deines Vaters.
+> 음, 정상이다. 잘 들어라. 그는 네 아버지에도 불구하고가 아니라 네 일 덕분에 그 문장을 줬다.
 
 **KONRAD:** Du hast das Gespräch umgebaut, und das hat ihn geöffnet. Das ist dein Verdienst.
 > 네가 면담을 다시 설계했고 그게 그를 열었어. 그건 네 공이다.
@@ -473,8 +473,8 @@
 **KONRAD:** Genau darum: Trenn den persönlichen Schmerz von der Sache.
 > 바로 그래서다. 개인적 아픔을 사건과 분리해라.
 
-**KONRAD:** Schreib ein Protokoll, nüchtern, Satz für Satz.
-> 담담하게, 문장 하나하나 기록을 써라.
+**KONRAD:** Also: schreib ein Protokoll, nüchtern, Satz für Satz.
+> 음, 담담하게, 문장 하나하나 기록을 써라.
 
 **HANNA:** Und die Wut?
 > 그럼 분노는요?
@@ -494,8 +494,8 @@
 **HANNA:** Und was soll ich stattdessen tun?
 > 그럼 대신 뭘 하라는 거예요?
 
-**KONRAD:** Fahr zu deiner Mutter, kauf Gemüse und iss anständig.
-> 어머니께 가서 채소도 사고 제대로 식사해라.
+**KONRAD:** Und eben: fahr zu deiner Mutter, kauf Gemüse und iss anständig.
+> 음, 어머니께 가서 채소도 사고 제대로 식사해라.
 
 **HANNA:** Das war ein Befehl, oder?
 > 방금 건 명령이었죠?
@@ -888,9 +888,9 @@
 | Frage (질문) | Antwort A | Antwort B | 한국어 (질문 / 대답) |
 |---|---|---|---|
 | Wie willst du anfangen? | Mit dem Rahmen. | Ich führe ein kognitives Interview, erst der Rahmen. | 어떻게 시작할 거냐? / 틀부터요. |
-| Wo saß mein Vater jeden Donnerstag? | In derselben Kneipe. | In einer Kneipe, um Viertel nach sechs. | 아버지는 목요일마다 어디 앉아 계셨죠? / 늘 같은 술집이요. |
+| Wissen Sie, wo er donnerstags saß? | In derselben Kneipe. | In einer Kneipe, um Viertel nach sechs. | 아버지는 목요일마다 어디 앉아 계셨죠? / 늘 같은 술집이요. |
 | Sind die Äpfel aus der Region? | Ja, aus dem Havelland. | Ja, ganz frisch aus dem Havelland. | 사과는 이 지역 건가요? / 네, 하벨란트 산이에요. |
-| Darf ich dem blauen Hof nachgehen? | Ja, ich genehmige das. | Ja, aber am Wochenende ruhst du dich aus. | 푸른 안뜰을 추적해도 돼요? / 그래, 허가한다. |
+| Und die Ermittlung? Darf ich nachgehen? | Ja, ich genehmige das. | Ja, aber am Wochenende ruhst du dich aus. | 푸른 안뜰을 추적해도 돼요? / 그래, 허가한다. |
 | Wer ist die Klägerin? | Miriam Beermann. | Das ist Miriam Beermann. | 원고는 누구야? / 미리암 베어만이야. |
 | Wer zahlt jetzt die Kaffeekasse? | Du. | Du zahlst, das Gespräch ist gut gelaufen. | 이제 커피값은 누가 내? / 네가 내. |
 
