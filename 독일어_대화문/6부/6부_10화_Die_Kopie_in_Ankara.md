@@ -18,7 +18,6 @@
 - **TAXIFAHRER** — 앙카라 택시 기사.
 - **TEEHÄNDLER** — 바자르의 찻집 주인.
 
-
 ## Szene 1 — Flughafen Esenboğa · 앙카라 공항 도착장, 오후
 
 **CEM:** Entschuldigung, sind Sie Frau Lehner?

@@ -1,6 +1,6 @@
 # 3부 A–Z 색인 (Schlüsselausdrücke)
 
-총 208개 표현 · 알파벳순
+총 206개 표현 · 알파벳순
 
 
 ## A
@@ -8,21 +8,19 @@
 | Deutsch | 한국어 | 화 |
 |---|---|---|
 | ein Abbild der Festplatte erstellen | 하드 디스크 이미지를 만들다 | 9 |
-| der Abschlag | (공과금의) 월 선납금 | 1,9 |
-| als Auskunftsperson befragen | 참고인으로 조사하다 | 14 |
+| der Abschlag | 선납금(월 분할 요금) | 9 |
 | als Auskunftsperson befragt werden | 참고인으로 조사받다 | 15 |
 | als Gast eingetragen sein | 손님으로 등록되어 있다 | 2 |
 | sich als Systemdienst tarnen | 시스템 서비스로 위장하다 | 9 |
 | Der Alte weiß immer, wer wen anruft. | 노인은 늘 누가 누구에게 전화하는지 안다. | 5 |
-| am Schalter einchecken | 창구에서 체크인하다 | 11 |
 | das Amtshilfeersuchen | 직무 공조 요청서 | 6 |
 | ein Amtshilfeersuchen stellen | 직무공조 요청을 하다 | 14 |
 | der Arbeitspreis pro Kilowattstunde | 킬로와트시당 사용 단가 | 9 |
 | auf dem Laufenden halten | 계속 알려 주다 | 1 |
 | auf den Euro genau | 1유로도 틀리지 않고 | 3 |
 | auf der Durchreise sein | 지나가는 길이다 | 13 |
+| auf die Sicherheit achten | 안전에 신경 쓰다 | 13 |
 | auf freiwilliger Basis | 자발적으로 | 3 |
-| auf Ihre eigene Sicherheit achten | 본인의 안전에 주의하다 | 13 |
 | auf jemanden registriert sein | ~ 앞으로 등록되어 있다 | 1 |
 | die Auskunft verweigern | 답변을 거부하다 | 15 |
 | die Aussage zusammenfassen und vorlesen | 진술을 요약해 읽어 주다 | 15 |
@@ -34,12 +32,15 @@
 | das Backfischbrötchen mit Remoulade | 레물라드를 곁들인 생선튀김 샌드위치 | 5 |
 | bar oder mit Karte zahlen | 현금 또는 카드로 계산하다 | 5,7 |
 | die Beratungsleistung | 자문 용역 | 3 |
+| Bescheid sagen | 알려 주다 | 13 |
 | die Beschwerden haben | 증상이 있다 | 6 |
+| das Bestätigungszeichen entfernen | 확인 표시를 제거하다 | 6 |
 | die Besucherliste führen | 방문자 명부를 기록하다 | 13 |
 | die Beweiskette | 증거 연속성(증거 보관의 연쇄) | 1,7 |
 | die Beweismittelkette | 증거 보관 연속성 | 6 |
 | die Beweismittelkette dokumentieren | 증거 보관 연쇄를 기록하다 | 10 |
 | der Beweiswert | 증거 가치 | 14 |
+| eine Bitte haben | 부탁이 있다 | 2 |
 
 ## D
 
@@ -47,8 +48,8 @@
 |---|---|---|
 | die Datumsunstimmigkeit | 날짜 불일치 | 6 |
 | der Deckname | 암호명 | 13 |
-| den Ersatztreffpunkt aufsuchen | 예비 접선 장소로 가다 | 11 |
 | den Fahrschein abstempeln | 승차권에 개시 도장을 찍다 | 8 |
+| den Handelsregisterauszug vorlegen | 상업등기 초본을 제시하다 | 4 |
 | den Hashwert erfassen | 해시값을 기록하다 | 6 |
 | den Interessenkonflikt verneinen | 이해충돌을 부인하다 | 1 |
 | den Namen schützen | 이름(신원)을 보호하다 | 5 |
@@ -62,9 +63,9 @@
 
 | Deutsch | 한국어 | 화 |
 |---|---|---|
+| einchecken | 체크인하다 | 11 |
 | einen Festpreis aushandeln | 고정 요금을 흥정하다 | 11 |
 | einen Gesprächsvermerk schreiben | 대화 기록을 작성하다 | 4 |
-| einen Handelsregisterauszug einholen | 상업등기 초본을 발급받다 | 4 |
 | einen Mietvertrag mit Verlängerungsoption | 연장 옵션이 있는 임대차 계약 | 4 |
 | einen Rechtsanwalt hinzuziehen | 변호사를 선임해 동석시키다 | 15 |
 | einen Sender unter dem Auto anbringen | 차 밑에 발신기를 붙이다 | 5 |
@@ -77,6 +78,7 @@
 | die Einwilligung widerrufen | 동의를 철회하다 | 15 |
 | eine Einwilligungserklärung unterschreiben | 동의서에 서명하다 | 10 |
 | eine Engstelle nutzen | 좁은 지점(병목)을 활용하다 | 5 |
+| Entschuldigen Sie bitte | 실례합니다 | 15 |
 | Etiketten auf demselben Geld | 같은 돈에 붙은 라벨 | 12 |
 | etwas an einen Server weiterleiten | 무엇을 서버로 전달하다 | 10 |
 | etwas aus dem Zusammenhang reißen | 맥락에서 떼어 내다 | 2 |
@@ -84,7 +86,6 @@
 | etwas im Gegenlicht prüfen | 투과광으로 검사하다 | 7 |
 | etwas im Protokoll festhalten | 무엇을 기록으로 남기다 | 6 |
 | etwas mit Streiflicht fotografieren | 사광으로 촬영하다 | 7 |
-| etwas unauffällig beschaffen | 무엇을 눈에 띄지 않게 구하다 | 11 |
 
 ## F
 
@@ -92,7 +93,6 @@
 |---|---|---|
 | ein forensisches Image ziehen | 포렌식 이미지를 만들다 | 10 |
 | die förmliche Vernehmung | 정식 조사 | 13 |
-| die Freigabe unterschreiben | 승인에 서명하다 | 13 |
 | ein freiwilliges Gespräch | 자발적인 대화 | 8 |
 | die Funkstille | 무연락 상태 | 11 |
 
@@ -103,12 +103,11 @@
 | Gäste überprüfen | 손님을 확인하다 | 12 |
 | Gegenstand vertraulicher Verhandlungen sein | 비공개 협상의 대상이다 | 8 |
 | das Gepäck abstellen | 짐을 맡기다 | 3 |
-| das Gepäck aufgeben | 수하물을 부치다 | 11 |
+| Gepäck aufgeben | 수하물을 부치다 | 11 |
 | ein Gerät kompromittieren | 기기를 침해하다 | 10 |
 | das Geschäftsgeheimnis | 영업 비밀 | 8 |
 | die Gesellschafterliste | 사원(주주) 명부 | 2 |
 | getrennt bezahlen | 따로 계산하다 | 10 |
-| getrennt oder zusammen zahlen | 따로 또는 같이 계산하다 | 2 |
 | das Grundstück verlassen | 부지를 떠나다 | 13 |
 | ein Gutachten erstellen | 감정서를 작성하다 | 7,14 |
 | gute Besserung wünschen | 빨리 낫기를 빌다 | 6 |
@@ -129,16 +128,16 @@
 
 | Deutsch | 한국어 | 화 |
 |---|---|---|
+| Ich verspreche es. | 약속할게. | 14 |
 | im Diplomatengepäck befördern | 외교 행낭으로 운반하다 | 12 |
 | im Protokoll festhalten | 조서에 기록하다 | 14 |
 | sich im Schaufenster spiegeln | 쇼윈도에 비치다 | 5 |
-| in die Aufzeichnung einwilligen | 녹음에 동의하다 | 14,15 |
+| in die Aufzeichnung einwilligen | 녹음에 동의하다 | 15 |
 | in einer Gefahr schweben | 위험에 처하다 | 9 |
 | in umgekehrter Reihenfolge erzählen | 거꾸로 순서로 이야기하다 | 8 |
 | ein Indiz stützen | 정황 증거를 뒷받침하다 | 14 |
 | eine Information belastbar machen | 정보를 입증 가능하게 하다 | 12 |
 | ins Protokoll aufnehmen | 조서에 기록하다 | 13,15 |
-| ins Visier nehmen | 겨냥하다, 주시하다 | 2 |
 | Das ist nicht persönlich gemeint. | 개인적인 뜻은 아니다. | 1 |
 
 ## J
@@ -179,21 +178,23 @@
 
 | Deutsch | 한국어 | 화 |
 |---|---|---|
-| der Meldeschein | 숙박 신고서 | 3 |
+| sich melden | 연락하다 | 2 |
 | die Messabweichung | 계량 오차 | 6 |
 | mit einer Hypothese vereinbar sein | 가설과 양립하다 | 14 |
 | mit hoher Wahrscheinlichkeit nachträglich | 높은 개연성으로 사후에 작성된 | 7 |
 | mittelscharf | 중간 정도로 매운 | 8 |
+| Moment mal | 잠깐만요 | 15 |
 
 ## N
 
 | Deutsch | 한국어 | 화 |
 |---|---|---|
-| der Nachweis der Verwandtschaft | 친족 관계 증명 | 14 |
 | die Namen Dritter schwärzen | 제3자의 이름을 가리다 | 14 |
 | ein Nasenspray zum Abschwellen | 콧물을 가라앉히는 코 스프레이 | 6 |
-| eine Nebenabrede treffen | 부수 합의를 맺다 | 4,12 |
+| die Nebenabrede | 부수 합의 | 4 |
+| eine Nebenabrede treffen | 부가 합의를 하다 | 12 |
 | das Need-to-know-Prinzip | 알 필요 원칙 | 1 |
+| Das nehme ich zur Kenntnis | 그렇게 알아 두겠습니다 | 15 |
 | sich nicht lesen lassen | 속을 읽히지 않다 | 4 |
 | Nicht so hastig! | 조급해하지 마세요! | 6 |
 | ein nichtöffentlicher Anhang | 비공개 부속서 | 4,5 |
@@ -234,7 +235,6 @@
 | ein Rauchzeichen | 연기 신호(조짐) | 2 |
 | die Rechnung getrennt bezahlen | 계산서를 따로 내다 | 9 |
 | die Rechnung teilen | 계산을 나누다 | 10 |
-| das Rechtshilfeersuchen | 사법공조 요청 | 15 |
 | ein richterlicher Beschluss | 법관의 결정(영장) | 3 |
 
 ## S
@@ -244,8 +244,8 @@
 | die Schleuse | 수문(돈이 지나가는 통로를 가리키는 비유) | 15 |
 | der Schreibschutz | 쓰기 방지 | 10 |
 | das Schweigerecht ausüben | 묵비권을 행사하다 | 14 |
-| sich selbst belasten | 스스로를 불리하게 하다 | 3,13,15 |
-| die Sicherheitsplanung vorlegen | 안전 계획을 제출하다 | 11 |
+| sich selbst belasten | 스스로를 불리하게 하다 | 3,15 |
+| die Sicherheitsplanung durchgehen | 안전 계획을 짚어 보다 | 11 |
 | die Sicherheitsüberprüfung | 보안 신원 검증 | 1 |
 | das Sichtzeichen | 시각 신호 | 11 |
 | so nah an der Wahrheit wie möglich bleiben | 가능한 한 진실에 가깝게 유지하다 | 4 |
@@ -256,12 +256,11 @@
 
 | Deutsch | 한국어 | 화 |
 |---|---|---|
-| das Take-or-Pay | 인수 또는 지불(구매 의무) 조항 | 2 |
 | das Telefon ausschalten | 전화기를 끄다 | 5 |
 | der tote Briefkasten | 데드 드롭(죽은 우체통) | 5,6 |
 | die Tranche | (분할 지급의) 회차분 | 3 |
-| die Trennschärfe | 변별력 | 14 |
 | das Treuhandkonto | 수탁 계좌 | 12 |
+| Das tut mir leid. | 미안해. / 안됐다. | 14 |
 
 ## U
 
@@ -282,8 +281,6 @@
 | die Verbindungsprotokolle auswerten | 연결 로그를 분석하다 | 10 |
 | ein Verdacht ist kein Befund | 의심은 확인된 사실이 아니다 | 9 |
 | verfolgt werden | 미행당하다 | 5 |
-| die Vergabeordnung | 발주 규정 | 3 |
-| verjährt sein | 공소시효가 지나다 | 15 |
 | die Vermittlungskosten | 중개 비용 | 12 |
 | die Vermittlungsprovision | 중개 수수료 | 4 |
 | die Veröffentlichung vorziehen | 발행을 앞당기다 | 9 |
@@ -302,8 +299,8 @@
 | das Wasserzeichen | 워터마크 | 7 |
 | Widerspruch gegen die Verwertung einlegen | 사용에 이의를 제기하다 | 15 |
 | ein Widerspruch zwischen zwei Registern | 두 등록부 사이의 모순 | 2 |
-| Wie komme ich zum Uferweg? | 우퍼베크는 어떻게 가나요? | 15 |
-| der wirtschaftlich Berechtigte | 실질 소유자 | 2 |
+| Wie meinen Sie das? | 무슨 뜻입니까? | 15 |
+| Wie meinst du das? | 무슨 뜻이야? | 2 |
 | das Wort haben | 발언권을 갖다 | 8 |
 
 ## Z
@@ -311,17 +308,18 @@
 | Deutsch | 한국어 | 화 |
 |---|---|---|
 | Zahlen verstehen | 숫자를 이해하다 | 12 |
+| eine Zahlung freigeben | 지급을 승인하다 | 13 |
 | die Zahlungsflussanalyse | 자금 흐름 분석 | 3 |
-| ein Zeichen setzen / ein Bestätigungszeichen entfernen | 신호를 남기다 / 확인 표시를 제거하다 | 6 |
+| sich Zeit lassen | 서두르지 않다 | 14 |
 | das Zeitfenster einhalten | 시간대를 지키다 | 11 |
 | der Zeitstempel | 타임스탬프 | 10 |
 | die Zieladresse | 목적지 주소 | 10 |
 | das Zimmer durchsuchen | 방을 수색하다 | 11 |
 | zu Protokoll nehmen | 조서에 기록하다 | 1 |
 | das Zugriffsprotokoll | 접근 기록(로그) | 1 |
+| zum Ersatztreffpunkt gehen | 예비 접선 장소로 가다 | 11 |
 | zur Aussage verpflichtet sein | 진술 의무가 있다 | 15 |
 | zur Verfügung stellen | 제공하다 | 3 |
 | zurückdatieren | 날짜를 소급해 적다 | 6 |
-| zurücklegen | (물건을) 따로 빼 두다 | 1 |
 | der Zusatzvertrag | 부속 계약 | 15 |
 | zwei Bücher führen | 장부를 두 개 쓰다 | 12 |

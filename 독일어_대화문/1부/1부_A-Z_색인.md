@@ -1,6 +1,6 @@
 # 1부 A–Z 색인 (Schlüsselausdrücke)
 
-총 215개 표현 · 알파벳순
+총 213개 표현 · 알파벳순
 
 
 ## A
@@ -56,6 +56,7 @@
 
 | Deutsch | 한국어 | 화 |
 |---|---|---|
+| Darf ich etwas fragen? | 하나 여쭤도 될까요? | 14 |
 | der Deckname | 가명(암호명) | 11,15 |
 | den Abwasch machen | 설거지를 하다 | 11 |
 | den Beweis sichern | 증거를 보전하다 | 1 |
@@ -73,7 +74,6 @@
 | einen Antrag auf Einsicht stellen | 열람 신청을 하다 | 1,2 |
 | einen Beratungstermin vereinbaren | 상담 일정을 잡다 | 8 |
 | einen Fahrschein entwerten | 승차권에 개찰하다 | 12 |
-| einen Hinweis festhalten | 단서를 기록해 두다 | 14 |
 | einen Mengenrabatt geben | 묶음 할인을 해 주다 | 5 |
 | einen Prüfvorgang führen | 심사 단계의 사건을 다루다 | 13 |
 | einen Termin im Kalender haben | 일정표에 약속이 있다 | 6 |
@@ -85,13 +85,14 @@
 | der Erbschein | 상속 증서 | 8 |
 | der Ergänzungsband | 보충권(목록의 부록) | 5 |
 | ein Ermittlungsansatz | 수사의 단서 | 13 |
+| Es tut mir leid. | 정말 미안해요. | 15 |
 | etwas abgleichen | 대조하다 | 1 |
 | etwas als Beweismittel behandeln | 어떤 것을 증거로 취급하다 | 5 |
 | etwas auf einem Zettel notieren | 메모지에 적어 두다 | 11 |
 | etwas inoffiziell fragen | 비공식으로 묻다 | 12 |
 | etwas preisgeben | 무언가를 털어놓다 | 6 |
 | etwas ruhen lassen | 어떤 일을 그냥 덮어 두다 | 2 |
-| etwas von oben anordnen lassen | 위에서 지시가 내려오다 | 14 |
+| etwas von oben kommen | 위에서 지시가 내려오다 | 14 |
 | etwas zurücklegen lassen | 물건을 따로 보관해 달라고 하다 | 5 |
 | etwas zurücknehmen | 발언을 철회하다 | 6 |
 
@@ -100,7 +101,6 @@
 | Deutsch | 한국어 | 화 |
 |---|---|---|
 | feilschen | 값을 흥정하다 | 5 |
-| das Feld „Genehmigt durch" | 승인자 칸 | 14 |
 | das Findbuch | 색인집(자료 목록) | 1 |
 | die Flächenmasse | 평량(종이의 단위 면적당 무게) | 10 |
 | eine Frist zurücknehmen | 기한을 철회하다 | 13 |
@@ -128,6 +128,7 @@
 
 | Deutsch | 한국어 | 화 |
 |---|---|---|
+| Ich möchte sichergehen, dass … | …인지 확실히 해 두고 싶다 | 14 |
 | im Durchlicht betrachten | 투과광으로 관찰하다 | 10 |
 | im Einzelfall entscheiden | 개별 사안별로 결정하다 | 2 |
 | im Findbuch fehlen | 색인에서 빠져 있다 | 15 |
@@ -137,20 +138,20 @@
 | in Anwesenheit von Zeugen | 증인 입회하에 | 15 |
 | in Funkkontakt bleiben | 무전 연락을 유지하다 | 9 |
 | ein Indiz und kein Beweis | 증거가 아니라 정황 | 3 |
-| der inoffizielle Mitarbeiter | 비공식 협력자 | 15 |
 | ins Handgepäck nehmen | 기내 휴대 수하물로 가져가다 | 9 |
+| Das ist im Rahmen. | 그 정도는 괜찮아요. | 14 |
 | Das ist kein Zufall mehr. | 이건 더는 우연이 아니다. | 4 |
 
 ## J
 
 | Deutsch | 한국어 | 화 |
 |---|---|---|
+| jemandem Bescheid sagen | 누군가에게 알려 주다 | 4 |
 | jemandem Rückendeckung geben | 누구를 뒤에서 지원해 주다 | 13 |
 | jemanden abdecken | 누군가를 엄호하다 | 12 |
 | jemanden abschütteln | 누군가를 따돌리다 | 4 |
 | jemanden im Blick behalten | 누군가를 주시하다 | 12 |
 | jemanden im Blick haben | 누군가를 주시하다 | 4 |
-| jemanden in Sicherheit bringen | 누구를 안전한 곳으로 옮기다 | 14 |
 | jemanden unterbringen | 누군가를 은신처에 머물게 하다 | 12 |
 
 ## K
@@ -159,7 +160,6 @@
 |---|---|---|
 | die Karteikarte | 카드 색인 | 1 |
 | die Kaution zurückbekommen | 보증금을 돌려받다 | 8 |
-| die Kennziffer der Diensteinheit | 부서 식별 번호 | 15 |
 | die Kette lückenlos halten | 증거 사슬을 끊김 없이 유지하다 | 9 |
 | der Klarname | 실명 | 15 |
 | der Koinzidenzindex | 일치 지수 | 11 |
@@ -252,7 +252,7 @@
 | der Sondervermerk | 특별 기재 사항 | 12 |
 | Spalte für Spalte abgleichen | 열마다 대조하다 | 11 |
 | die Spenderliste | 기부자 명단 | 12 |
-| eine Spur ergeben | 단서를 제공하다 | 15 |
+| eine Spur | 하나의 흔적 | 15 |
 | eine Spur hinterlassen | 흔적을 남기다 | 2,5,14 |
 | die Spuren beseitigen | 흔적을 없애다 | 1 |
 | der Stand des Zählwerks | 계수기 수치 | 13 |
@@ -269,10 +269,9 @@
 |---|---|---|
 | eine Tageskarte lösen | 일일권을 끊다 | 7 |
 | eine Tarnidentität verwenden | 위장 신분을 사용하다 | 8 |
-| eine Tarnung aufrechterhalten | 위장을 유지하다 | 14 |
 | der Teilvorgang | 하위 문서(부분 사건 철) | 15 |
 | das Thema wechseln | 화제를 바꾸다 | 11 |
-| ein toter Briefkasten | 데드 드롭(비접촉 전달 장소) | 4,5 |
+| ein toter Briefkasten | 데드 드롭(비접촉 전달 장소) | 5 |
 | die Tracking-Kennung | 추적 식별자 | 3 |
 | Das Treffen ist geplatzt. | 만남이 무산됐다. | 4 |
 | das Treffkennwort | 접선 암호 | 15 |
@@ -283,6 +282,7 @@
 | Deutsch | 한국어 | 화 |
 |---|---|---|
 | das Übergabeprotokoll unterschreiben | 인계 조서에 서명하다 | 13 |
+| Das übernehme ich. | 그건 제가 맡을게요. | 14 |
 | die Überweisung als Beratungshonorar verbuchen | 송금을 자문료로 기장하다 | 7 |
 | unter einem Decknamen arbeiten | 가명으로 활동하다 | 1 |
 | unter vier Augen sprechen | 단둘이 이야기하다 | 14 |
@@ -299,7 +299,6 @@
 | sich verheddern | 말이 꼬이다, 얽히다 | 2 |
 | das Vernichtungsprotokoll | 폐기 조서 | 11 |
 | verpflichtet werden | 위촉되다 | 15 |
-| die Verpflichtungserklärung | 위촉 서약서 | 15 |
 | der Verwahrungsbruch | 보관 침해(형법 제133조) | 3 |
 | der Verweis auf die Kartei | 카드 목록 참조 | 15 |
 | eine vorläufige Auskunft erbitten | 잠정 회신을 요청하다 | 7 |
@@ -325,7 +324,6 @@
 | ein Zeuge und kein Informant | 정보원이 아닌 증인 | 12 |
 | ein Zimmer auf den Namen ... reservieren | ...의 이름으로 방을 예약하다 | 4 |
 | das Zugriffsprotokoll führen | 열람 기록부를 관리하다 | 13 |
-| das Zugriffsprotokoll löschen | 열람 기록을 삭제하다 | 14 |
 | zum Schweigen verpflichtet sein | 침묵할 의무가 있다 | 15 |
 | zur festen Zeit kommen | 정해진 시각에 오다 | 8 |
 | zur Verschwiegenheit verpflichtet sein | 비밀 유지 의무가 있다 | 7 |

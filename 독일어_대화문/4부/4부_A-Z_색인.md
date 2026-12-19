@@ -1,6 +1,6 @@
 # 4부 A–Z 색인 (Schlüsselausdrücke)
 
-총 228개 표현 · 알파벳순
+총 223개 표현 · 알파벳순
 
 
 ## A
@@ -19,7 +19,6 @@
 | die Arbeitskopie erstellen | 작업 사본을 만들다 | 10 |
 | auf Abruf bleiben | 대기 상태로 있다 | 14 |
 | auf das Thema ausweichen | 화제를 피하다 | 9 |
-| auf die Rückendeckung achten | 후방 지원을 챙기다 | 8 |
 | sich auf Ersitzung berufen | 취득시효를 주장하다 | 2 |
 | auf Nummer sicher gehen | 안전을 택하다 | 5 |
 | sich aufeinander abstimmen | 서로 조율하다 | 12 |
@@ -52,6 +51,7 @@
 | ein Beweisverwertungsverbot | 증거사용 금지 | 13 |
 | der Beweiswert | 증거 가치 | 11 |
 | die Briefkastenfirma | 우편함 회사(유령회사) | 4 |
+| Brot und Wurst kaufen | 빵과 소시지를 사다 | 9 |
 | der Buchcode | 북코드(책 암호) | 11 |
 
 ## C
@@ -70,11 +70,10 @@
 | den Ausweis vorzeigen | 신분증을 제시하다 | 5 |
 | den Briefkasten leeren | (데드 드롭의) 우편함을 회수하다 | 8 |
 | den Druck rausnehmen | 압박을 덜다 | 1 |
-| den Ermittlungsrichter anrufen | 수사판사에게 요청하다 | 1 |
-| den Fuhrpark | 차량 풀 | 12 |
 | den Funkdetektor einschalten | 무선 탐지기를 켜다 | 7 |
 | den Hashwert dokumentieren | 해시값을 기록하다 | 12 |
 | den Köder ignorieren | 미끼를 무시하다 | 1 |
+| den persönlichen Schmerz von der Sache trennen | 개인적 아픔과 사건을 분리하다 | 1 |
 | den Schlüsseltext besorgen | 열쇠가 되는 텍스트를 확보하다 | 11 |
 | den Schreibschutz anschließen | 쓰기 방지 장치를 연결하다 | 10 |
 | den Teufelsadvokaten spielen | 악마의 변호인 역할을 하다 | 15 |
@@ -86,8 +85,8 @@
 
 | Deutsch | 한국어 | 화 |
 |---|---|---|
+| einem Antrag stattgeben | 신청을 받아들이다 | 13 |
 | einen Anker haben | (검증 가능한) 닻을 두다 | 6 |
-| einen Antrag stattgeben | 신청을 받아들이다 | 13 |
 | einen Benutzerantrag einreichen | 이용 신청서를 제출하다 | 3 |
 | einen Haken einlegen | (미행 확인을 위해) 꺾어 돌다 | 5 |
 | einen Hashwert berechnen | 해시값을 계산하다 | 13 |
@@ -104,7 +103,6 @@
 | der Ersatzort | 대체 장소 | 14 |
 | die Ersatzzeit nutzen | 대체 시간을 활용하다 | 8 |
 | ein Etikett datieren | 라벨의 연대를 가늠하다 | 2 |
-| etwas als Sicherheit hinterlegen | 무언가를 담보로 임치하다 | 9 |
 | etwas entschlüsseln | 무언가를 해독하다 | 11 |
 | etwas gegen alle Belege abgleichen | 모든 증거와 대조하다 | 15 |
 | etwas im Protokoll vermerken | 무언가를 조서에 기록하다 | 10 |
@@ -122,11 +120,13 @@
 | das Findbuch | (아카이브) 색인집 | 3 |
 | freigestellt sein | 휴직(직무 면제) 상태이다 | 6 |
 | frisch aufgebrüht | 갓 내린 | 6 |
+| der Fuhrpark | 차량 풀 | 12 |
 
 ## G
 
 | Deutsch | 한국어 | 화 |
 |---|---|---|
+| ein Gedankenspiel | 사고 실험 | 6 |
 | gegen den guten Glauben argumentieren | 선의 취득 주장에 반박하다 | 9 |
 | sich gegenseitig benutzen | 서로를 이용하다 | 15 |
 | gegenseitige Geiselhaft | 상호 인질 관계 | 14 |
@@ -135,17 +135,19 @@
 | ein Gerät liegen lassen und dokumentieren | 기기를 그대로 두고 기록하다 | 7 |
 | gerichtsfest dokumentieren | 법정에서 통하게 기록하다 | 12 |
 | das Gespräch abbrechen | 면담을 중단하다 | 1 |
+| das Gespräch genehmigen | 면담을 허가하다 | 1 |
 | getrennt zahlen | 따로 계산하다 | 11 |
 | ein Gutachten mit Datum und Methode | 날짜와 방법이 명시된 감정서 | 2 |
 | gutgläubig erwerben | 선의로 취득하다 | 15 |
 | gutgläubig sein | 선의이다 | 2 |
-| gutgläubiger Eigentümer | 선의의 소유자 | 13 |
+| gutgläubige Eigentümerin | 선의의 소유자 | 13 |
 
 ## H
 
 | Deutsch | 한국어 | 화 |
 |---|---|---|
 | das Handy in eine Schutzhülle stecken | 휴대폰을 차폐 파우치에 넣다 | 9 |
+| ein Haus hüten | 집을 봐 주다 | 9 |
 | Herausgabeanspruch aus dem Eigentum | 소유권에 기한 인도 청구권 | 2 |
 | die Herkunft ungeklärt | 출처 불명 | 8 |
 | eine Hypothese verwerfen | 가설을 기각하다 | 15 |
@@ -162,8 +164,6 @@
 | in die Berufung gehen | 항소심으로 가다 | 13 |
 | in die Bücher eintragen | 대장에 기록하다 | 7 |
 | in die Spiegelung sehen | 반사된 모습을 보다 | 5 |
-| in einem Gedankenspiel | 사고 실험으로 | 6 |
-| in einem Hotel absteigen | 호텔에 투숙하다 | 9 |
 | in Untersuchungshaft sitzen | 미결 구금(구치소)에 있다 | 1 |
 | der Interessenkonflikt | 이해 상충 | 5 |
 
@@ -173,6 +173,7 @@
 |---|---|---|
 | jede Abfrage mit Datum und Uhrzeit dokumentieren | 모든 조회를 날짜와 시각과 함께 기록하다 | 3 |
 | jemanden beim Wort nehmen | 누군가의 말을 그대로 믿어 보다 | 14 |
+| jemanden durchstellen | 전화를 연결해 주다 | 9 |
 | jemanden frei erzählen lassen | 누군가를 자유롭게 이야기하게 하다 | 1 |
 | jemanden im Auge behalten | 누군가를 계속 주시하다 | 8 |
 
@@ -181,9 +182,10 @@
 | Deutsch | 한국어 | 화 |
 |---|---|---|
 | die Kanarienfalle | 카나리아 함정 | 12 |
+| kein Empfänger, sondern ein Rohr | 수취인이 아니라 통과 관 | 4 |
 | ein Kennzeichen abfragen | 번호판을 조회하다 | 12 |
 | die Kette der Besitzer | 소유자의 연쇄 | 2 |
-| die Klage erheben | 소를 제기하다 | 1 |
+| Klage erheben | 소를 제기하다 | 1 |
 | Klageabweisung beantragen | 청구기각을 신청하다 | 13 |
 | der Klartext | 평문 | 11 |
 | ein Köder sein | 미끼이다 | 6 |
@@ -208,7 +210,7 @@
 | Deutsch | 한국어 | 화 |
 |---|---|---|
 | die Metadaten auswerten | 메타데이터를 분석하다 | 10 |
-| mit dem Erstellungsdatum nicht vereinbar sein | 생성일과 양립할 수 없다 | 10 |
+| mit etwas nicht vereinbar sein | 무언가와 양립할 수 없다 | 10 |
 | mit Karte zahlen | 카드로 계산하다 | 5 |
 
 ## N
@@ -231,16 +233,13 @@
 
 | Deutsch | 한국어 | 화 |
 |---|---|---|
-| persönlichen Schmerz von der Sache trennen | 개인적 아픔과 사건을 분리하다 | 1 |
 | Plan B bereithalten | 플랜 B를 준비해 두다 | 9 |
-| die Plombe unversehrt lassen | 봉인을 온전히 두다 | 11 |
 | ein Protokoll schreiben | 기록(조서)을 작성하다 | 1 |
 
 ## Q
 
 | Deutsch | 한국어 | 화 |
 |---|---|---|
-| das Quartier hüten | 숙소(집)를 봐 주다 | 9 |
 | das Quartier wechseln | 숙소를 옮기다 | 8 |
 
 ## R
@@ -248,15 +247,12 @@
 | Deutsch | 한국어 | 화 |
 |---|---|---|
 | die Rechnung getrennt machen | 계산서를 따로 하다 | 15 |
-| die Rechnung getrennt zahlen | 계산을 따로 하다 | 5 |
 | eine rechtmäßige Quelle | 합법적 출처 | 5 |
 | die Rechtshilfe | 사법공조 | 6 |
-| das Rechtshilfeersuchen | 사법공조 요청 | 4 |
-| ein Rechtshilfeersuchen stellen | 사법공조를 요청하다 | 10 |
+| das Rechtshilfeersuchen | 사법공조 요청 | 4,10 |
 | eine Registraturnummer | 등록번호 | 3 |
-| rezeptfrei erhältlich sein | 처방전 없이 구입할 수 있다 | 12 |
-| ein Rohr statt ein Empfänger | 수취인이 아니라 통과 관 | 4 |
 | die Rollläden unten lassen | 덧문을 내려 두다 | 9 |
+| Rückendeckung geben | 후방 지원을 해 주다 | 8 |
 | Rückendeckung haben | 후방 지원이 있다 | 14 |
 | die Rückrufzeit | 재접촉 시각 | 14 |
 | die Rückseite des Gemäldes untersuchen | 그림 뒷면을 조사하다 | 2 |
@@ -266,15 +262,16 @@
 
 | Deutsch | 한국어 | 화 |
 |---|---|---|
+| die Sache im Hotel | 호텔에서 있었던 일 | 9 |
 | Schichtung (Layering) | 층 쌓기, 레이어링 | 4 |
 | die Schwächen des anderen kennen | 상대의 약점을 알다 | 15 |
-| Sicherheiten und Referenzwerte | 담보 및 기준 자산 | 9 |
 | die Sicherstellungsliste | 압수 목록 | 7 |
 | das Siegel ist unversehrt | 봉인이 온전하다 | 13 |
-| ein Signal prüfen | 신호를 확인하다 | 8 |
+| das Signal prüfen | 신호를 확인하다 | 8 |
 | das Signalwort | 신호어 | 14 |
 | so nah an der Wahrheit wie möglich | 가능한 한 진실에 가깝게 | 6 |
 | die Sperre aufheben | 열람 제한을 해제하다 | 11 |
+| eine Spur | 단서, 흔적 | 9 |
 | eine Spur belegen | 단서를 입증하다 | 11 |
 | die Stiftungsaufsicht | 재단감독청 | 4 |
 | die Stille aushalten | 침묵을 견디다 | 1 |
@@ -300,6 +297,7 @@
 | über Umwege | 우회 경로로 | 4 |
 | ein Übergabeprotokoll gegenzeichnen | 인수 조서에 부서하다 | 13 |
 | ein Übergabeprotokoll unterschreiben | 인계 조서에 서명하다 | 8 |
+| um die Rechnung bitten | 계산서를 요청하다 | 5 |
 | die undichte Stelle | 정보가 새는 곳 | 12 |
 | ein Urteil zustellen | 판결문을 송달하다 | 15 |
 
@@ -312,11 +310,9 @@
 | ein Verfahren abtrennen | 절차를 분리하다 | 15 |
 | das Verfahren beratend begleiten | 소송을 자문으로 동행하다 | 2 |
 | das Verfahren ist anhängig | 소송이 계류 중이다 | 1 |
-| das Verfahren stoppen | 절차를 중단시키다 | 5 |
+| ein Verfahren stoppen | 절차를 중단시키다 | 5 |
 | verfolgungsbedingter Entzug | 박해로 인한 (재산) 박탈 | 2,7,13 |
 | ein Vergleichsangebot ablehnen | 화해 제안을 거절하다 | 13 |
-| die Verkehrsdaten herausgeben | 통신 기록을 제공하다 | 9 |
-| Vermittlung über einen Dritten | 제3자를 통한 중개 | 9 |
 | die Versicherung ziehen | 보험을 꺼내 쓰다 | 14 |
 | der Verteiler | 배포 대상자 명단 | 5,6 |
 | die Vertrauensperson | 정보원 | 12 |
@@ -339,7 +335,6 @@
 
 | Deutsch | 한국어 | 화 |
 |---|---|---|
-| Zahlung über ein Drittkonto | 제3자 계좌를 통한 지불 | 8 |
 | ein Zimmer für vier Nächte buchen | 4박 방을 예약하다 | 7 |
 | ein Zimmer reservieren | 방을 예약하다 | 5 |
 | zu Protokoll nehmen | 조서에 남기다 | 13 |
