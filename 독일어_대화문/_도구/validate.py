@@ -78,8 +78,11 @@ def speak_check(lines):
         if run >= 3:
             errs.append('2단어 이하 턴이 3연속')
             break
-    if sum(1 for t in texts if PART.search(t)) / len(texts) < 0.35:
+    share = sum(1 for t in texts if PART.search(t)) / len(texts)
+    if share < 0.35:
         errs.append('구어 표지(ja/doch/mal/halt/also…) 포함 턴이 35% 미만')
+    if share > 0.60:
+        errs.append(f'구어 표지 포함 턴 {share:.0%} > 60% (과다: 다양하게, ja 남발 금지)')
     body = '\n'.join(texts)
     idx = [i for i, l in enumerate(lines) if l.startswith('## Sprechübung')]
     if not idx:
