@@ -28,29 +28,23 @@
 **HANNA:** Guten Morgen, Frau Lehmann. Ja, prima, danke.
 > 안녕하세요, 레만 씨. 네, 아주 잘 잤어요.
 
-**HANNA:** Nur die Straßenbahn hat mich um halb sechs geweckt. Aber daran gewöhne ich mich bestimmt.
-> 다만 5시 반에 트램 소리에 깼어요. 그래도 곧 익숙해질 거예요.
+**HANNA:** Nur die Bahn um halb sechs.
+> 5시 반 트램만요.
 
 **FRAU LEHMANN:** Ach ja, die erste Bahn hört man sogar bis in den Hof.
 > 아, 그래요, 첫 차 소리는 안뜰까지 들리거든요.
 
-**FRAU LEHMANN:** Möchten Sie Kaffee oder lieber Tee? Und Rührei oder Buffet?
-> 커피 드릴까요, 차 드릴까요? 그리고 스크램블 에그로 하실래요, 뷔페로 하실래요?
+**FRAU LEHMANN:** Also, Kaffee oder Tee, Frau Fischer?
+> 커피요, 차요, 피셔 씨?
 
-**HANNA:** Kaffee, bitte. Und ein Brötchen mit Käse reicht mir völlig.
-> 커피 부탁드려요. 치즈 넣은 빵 하나면 충분해요.
+**HANNA:** Kaffee, bitte. Und ein Käsebrötchen.
+> 커피 부탁드려요. 그리고 치즈 빵 하나요.
 
-**HANNA:** Ich muss heute pünktlich im Büro sein, es ist mein erster Tag als Freiwillige.
-> 오늘은 제시간에 사무실에 가야 해요. 자원봉사 첫날이거든요.
+**HANNA:** Heute ist ja mein erster Tag.
+> 오늘이 첫날이에요.
 
 **FRAU LEHMANN:** Ach, dann drücke ich Ihnen die Daumen!
 > 아, 그럼 행운을 빌게요!
-
-**FRAU LEHMANN:** Der erste Tag ist immer aufregend. Aber die Leute dort sind bestimmt nett.
-> 첫날은 늘 떨리죠. 하지만 거기 사람들은 분명 친절할 거예요.
-
-**HANNA:** Das hoffe ich auch. Ich bin gespannt, wen ich kennenlerne.
-> 저도 그러길 바라요. 누굴 만나게 될지 궁금해요.
 
 **FRAU LEHMANN:** Sie helfen im Wahlkampf mit? Mein Neffe sagt immer, die Jungen interessierten sich gar nicht mehr für Politik.
 > 선거 운동을 도우시는 거예요? 우리 조카는 요즘 젊은이들이 정치에 전혀 관심 없다고 늘 말하거든요.
@@ -67,11 +61,11 @@
 **HANNA:** Wirklich? Hat er seinen Namen genannt?
 > 정말요? 이름을 말했어요?
 
-**FRAU LEHMANN:** Nein, an der Tür wollte er ihn nicht sagen. Ich habe gesagt, ich gebe keine Auskünfte über meine Gäste.
-> 아뇨, 문 앞에서는 말하고 싶어 하지 않았어요. 손님에 대한 정보는 안 준다고 했죠.
+**FRAU LEHMANN:** Nein, ich habe auch nichts verraten.
+> 아뇨, 저도 아무 말 안 했어요.
 
-**HANNA:** Das war sehr aufmerksam, vielen Dank. Wie sah er denn aus?
-> 아주 세심하셨네요, 정말 고마워요. 어떻게 생겼었는지 기억나세요?
+**HANNA:** Danke, dass Sie nichts verraten haben. Wie sah er denn aus?
+> 아무 말 안 해 주셔서 고마워요. 어떻게 생겼었는지 기억나세요?
 
 **FRAU LEHMANN:** Mittelgroß, Mitte fünfzig vielleicht, graue Jacke und so eine dunkle Mütze.
 > 중간 키에 쉰다섯 살쯤, 회색 재킷에 어두운 모자를 썼어요.
@@ -82,49 +76,37 @@
 **HANNA:** Hamburg, aha. Vielleicht hat er sich einfach in der Adresse geirrt.
 > 함부르크라, 그렇군요. 그냥 주소를 잘못 안 걸지도 몰라요.
 
-**HANNA:** Machen Sie sich bitte keine Gedanken, Frau Lehmann.
-> 걱정하지 마세요, 레만 씨.
-
 **FRAU LEHMANN:** Wenn Sie meinen. Hier ist Ihr Kaffee, das Brötchen bringe ich gleich.
 > 그렇게 말씀하신다면요. 커피 여기 있고, 빵은 곧 가져올게요.
 
-**HANNA:** Danke schön. Eine Frage noch: Gibt es hinter dem Haus einen zweiten Ausgang?
-> 고맙습니다. 하나 더요. 집 뒤쪽에 두 번째 출구가 있나요?
-
-**HANNA:** Morgens möchte ich manchmal nicht durch den Vordereingang, wenn die Straßenbahn gerade kommt.
-> 아침에 트램이 막 올 때는 정문으로 나가고 싶지 않을 때가 있어서요.
+**HANNA:** Gibt es eigentlich einen zweiten Ausgang?
+> 두 번째 출구가 있나요?
 
 **FRAU LEHMANN:** Ja, durch den Hof, dann sind Sie in der Seitenstraße.
 > 네, 안뜰을 지나면 옆길로 나와요.
-
-**FRAU LEHMANN:** Das machen unsere Stammgäste auch oft. Da spart man ein paar Minuten.
-> 단골손님들도 자주 그렇게 해요. 몇 분 아낄 수 있거든요.
 
 ## Szene 2 — Haltestelle Albertplatz · 트램 정류장, 이른 아침
 
 **HANNA:** Entschuldigung, können Sie mir kurz helfen?
 > 실례합니다, 잠깐 도와주실 수 있나요?
 
-**HANNA:** Ich bin erst seit ein paar Tagen in Dresden. Welcher Automat verkauft hier Tageskarten?
-> 드레스덴에 온 지 며칠 안 됐어요. 어느 자동판매기에서 일일권을 파나요?
+**HANNA:** Welcher Automat verkauft denn Tageskarten?
+> 어느 자판기에서 일일권을 파나요?
 
 **PASSANTIN:** Der linke ist leider schon seit Wochen kaputt. Nehmen Sie den rechten.
 > 왼쪽 건 안타깝게도 몇 주째 고장이에요. 오른쪽 걸 쓰세요.
 
-**PASSANTIN:** Da wählen Sie erst die Zone aus, dann die Karte.
-> 거기서 먼저 구역을 고르고, 그다음에 승차권을 고르면 돼요.
+**PASSANTIN:** Na, erst die Zone, dann die Karte.
+> 먼저 구역, 그다음 승차권이에요.
 
 **HANNA:** Dresden ist doch eine einzige Zone, oder?
 > 드레스덴은 구역이 하나뿐이죠?
 
-**PASSANTIN:** Genau, Zone Dresden. Aber Vorsicht, bei dem Automaten muss man die Karte langsam einstecken.
-> 맞아요, 드레스덴 구역이에요. 그런데 조심하세요, 이 기계는 카드를 천천히 넣어야 해요.
+**PASSANTIN:** Genau. Aber Vorsicht: Karte langsam einstecken!
+> 맞아요. 그런데 조심하세요, 카드는 천천히 넣어요!
 
-**PASSANTIN:** Sonst bricht er ab.
-> 안 그러면 중단돼요.
-
-**HANNA:** Danke, das probiere ich. So, es hat geklappt, die Tageskarte kommt.
-> 고마워요, 해 볼게요. 자, 됐어요, 일일권이 나와요.
+**HANNA:** Danke. Na also, es klappt!
+> 고마워요. 자, 되네요!
 
 **HANNA:** Welche Bahn fährt von hier zum Hauptbahnhof?
 > 여기서 중앙역 가는 트램은 어느 거예요?
@@ -147,23 +129,11 @@
 **HANNA:** Das macht nichts. Dann sehe ich wenigstens etwas von der Stadt.
 > 괜찮아요. 그럼 적어도 도시를 좀 볼 수 있죠.
 
-**PASSANTIN:** Der Aushang dort drüben ist übrigens ziemlich alt.
-> 그건 그렇고 저기 게시판은 꽤 오래된 거예요.
+**PASSANTIN:** Na dann, viel Spaß in Dresden!
+> 그럼 드레스덴에서 즐겁게 지내세요!
 
-**PASSANTIN:** Die aktuellen Abfahrten sehen Sie besser in der App.
-> 현재 출발 시간은 앱에서 보는 게 나아요.
-
-**HANNA:** Gut, dass Sie das sagen. Dann schaue ich gleich in der App nach.
-> 알려 주셔서 다행이에요. 바로 앱으로 확인해 볼게요.
-
-**PASSANTIN:** Na dann, viel Spaß in Dresden. Und passen Sie auf Ihre Tasche auf.
-> 그럼 드레스덴에서 즐겁게 지내세요. 그리고 가방 조심하세요.
-
-**PASSANTIN:** In der Bahn wird manchmal geklaut.
-> 트램에서 가끔 도둑맞거든요.
-
-**HANNA:** Mach ich, danke. Ach, hinter Ihnen steht ein Mann mit Mütze, der ist auch schon die ganze Zeit hier.
-> 그럴게요, 고마워요. 아, 뒤에 모자 쓴 남자도 계속 여기 있었네요.
+**HANNA:** Ach, der Mann mit der Mütze steht schon die ganze Zeit hier.
+> 아, 모자 쓴 남자가 계속 여기 서 있었어요.
 
 **HANNA:** Wartet der auch auf die Sechs?
 > 그 사람도 6번을 기다리나요?
@@ -171,22 +141,28 @@
 **PASSANTIN:** Keine Ahnung, ich habe ihn noch nie gesehen.
 > 모르겠어요, 한 번도 본 적 없어요.
 
-**PASSANTIN:** Vielleicht wartet er auf jemanden, er schaut jedenfalls dauernd auf sein Handy.
-> 누굴 기다리나 봐요. 어쨌든 계속 휴대폰만 보고 있어요.
+**PASSANTIN:** Der schaut halt dauernd auf sein Handy.
+> 계속 휴대폰만 봐요.
 
 ## Szene 3 — Bäckerei in der Königsbrücker Straße · 빵집, 오전
 
 **HANNA:** Guten Morgen. Ich hätte gern zwei Mohnbrötchen und einen Kaffee zum Mitnehmen.
 > 안녕하세요. 양귀비씨 빵 두 개랑 테이크아웃 커피 한 잔 주세요.
 
-**BÄCKERIN:** Mohn ist leider schon ausgegangen. Ich habe noch Sesam oder Roggen.
-> 양귀비씨는 아쉽게도 떨어졌어요. 참깨나 호밀이 있어요.
+**BÄCKERIN:** Mohn ist aus, tja. Sesam oder Roggen?
+> 양귀비씨는 떨어졌어요. 참깨나 호밀은요?
 
-**HANNA:** Schade, Mohn mag ich eigentlich am liebsten.
-> 아쉽네요, 사실 양귀비씨를 제일 좋아하는데.
+**HANNA:** Schade, Mohn mag ich eigentlich.
+> 아쉽네요, 사실 양귀비씨를 좋아하는데.
 
-**HANNA:** Dann nehme ich zwei mit Sesam. Und eine Frage: Wie komme ich am schnellsten zur Löbtauer Straße?
-> 그럼 참깨로 두 개 주세요. 그리고 질문 하나요. 뢰프타우어 거리에는 어떻게 가야 제일 빨라요?
+**HANNA:** Dann nehme ich zwei mit Sesam.
+> 그럼 참깨로 두 개 주세요.
+
+**BÄCKERIN:** Klar. Sonst noch etwas?
+> 네. 더 필요하세요?
+
+**HANNA:** Ja, wie komme ich am schnellsten zur Löbtauer Straße?
+> 네, 뢰프타우어 거리에는 어떻게 가야 제일 빨라요?
 
 **BÄCKERIN:** Mit der Bahn bis zum Postplatz, dann ein Stück laufen.
 > 포스트플라츠까지 트램으로 가고 거기서 조금 걸으세요.
@@ -206,35 +182,23 @@
 **BÄCKERIN:** Also drei Euro sechzig. Zahlen Sie bar oder mit Karte?
 > 그러니까 3유로 60센트예요. 현금이세요, 카드세요?
 
-**HANNA:** Bar, hier sind vier Euro. Stimmt so.
-> 현금으로요, 4유로 여기 있어요. 거스름돈은 됐어요.
-
-**HANNA:** Trinken Sie heute auch noch einen Kaffee auf mich.
-> 오늘 커피 한 잔은 제가 사는 걸로 하세요.
-
-**BÄCKERIN:** Das ist lieb, danke.
-> 마음 써 주셔서 고마워요.
+**HANNA:** Bar, vier Euro. Stimmt so.
+> 현금이요, 4유로예요. 거스름돈은 됐어요.
 
 **BÄCKERIN:** Die Haltestelle am Postplatz ist übrigens ein bisschen unübersichtlich. Da gibt es oben und unten Bahnsteige.
 > 참고로 포스트플라츠 정류장은 좀 복잡해요. 위쪽과 아래쪽에 승강장이 있어서요.
 
-**BÄCKERIN:** Da verlaufen sich viele.
-> 많은 사람이 길을 헤매요.
-
 **HANNA:** Gut zu wissen. Dann gehe ich heute lieber früher los.
 > 알아 두면 좋겠네요. 그럼 오늘은 일찍 출발할게요.
 
-**HANNA:** Darf ich kurz an Ihrem Fenster stehen bleiben und meine Nachrichten lesen?
-> 창가에 잠깐 서서 메시지를 읽어도 될까요?
+**HANNA:** Darf ich mal kurz am Fenster stehen?
+> 창가에 잠깐 서 있어도 될까요?
 
 **BÄCKERIN:** Natürlich, das Fenster ist ja kein Privatbesitz.
 > 물론이죠, 창문은 사유물이 아니잖아요.
 
-**BÄCKERIN:** Aber vorsichtig, der Hund da vorne beißt nicht, er will nur Ihre Brötchen.
-> 하지만 조심하세요, 저기 개는 물진 않고 빵만 노려요.
-
-**HANNA:** Ich passe auf. Moment, der Mann draußen mit der grauen Jacke steht auch schon eine Weile da, oder täusche ich mich?
-> 조심할게요. 잠깐, 밖에 회색 재킷 입은 남자도 한참 서 있는 것 같은데, 제가 잘못 본 걸까요?
+**HANNA:** Moment, der Mann in der grauen Jacke da draußen.
+> 잠깐, 밖에 회색 재킷 입은 남자요.
 
 **BÄCKERIN:** Der war vorhin schon da, glaube ich. Gekauft hat er nichts.
 > 아까도 있었던 것 같아요. 아무것도 안 샀고요.
@@ -242,25 +206,22 @@
 **BÄCKERIN:** Manche stehen eben gern vor Bäckereien und riechen am Brot.
 > 어떤 사람들은 빵집 앞에 서서 빵 냄새 맡는 걸 좋아하죠.
 
-**HANNA:** Da haben Sie wahrscheinlich recht. Schönen Tag noch, bis zum nächsten Mal.
-> 아마 그렇겠죠. 좋은 하루 보내세요, 다음에 또 올게요.
+**HANNA:** Na ja, wohl. Schönen Tag noch!
+> 그렇겠죠. 좋은 하루 보내세요!
 
 **BÄCKERIN:** Ihnen auch, und viel Erfolg bei der neuen Arbeit.
 > 손님도요, 새 일 잘되길 바라요.
 
-**BÄCKERIN:** Den Hinterausgang finden Sie neben den Kühlschränken, falls Sie es eilig haben.
-> 급하시면 뒷문은 냉장고 옆에 있어요.
-
 ## Szene 4 — In der Straßenbahn Linie 6 · 트램 안, 오전
 
-**YUSUF:** Hey, du Frühaufsteherin, ich bin auf dem Weg ins Büro. Du hast ein komisches Gefühl, schreibst du?
-> 안녕, 일찍 일어난 친구, 난 사무실 가는 길이야. 이상한 느낌이 든다고 썼잖아?
+**YUSUF:** Du hast ein komisches Gefühl, ja?
+> 이상한 느낌이 든다며?
 
-**HANNA:** Hör zu: Ich telefoniere mit dir, als wärst du eine Freundin.
-> 잘 들어. 난 네가 친구인 것처럼 통화하는 거야.
+**HANNA:** Hör zu: Du spielst meine Freundin.
+> 잘 들어. 넌 내 친구 역할이야.
 
-**HANNA:** Die will wissen, wie mein erster Arbeitstag wird. Rede bitte entsprechend.
-> 그 친구가 내 첫 출근이 어떨지 궁금해하는 거지. 그에 맞게 말해 줘.
+**HANNA:** Frag bitte nach meinem ersten Tag.
+> 내 첫날에 대해 물어봐 줘.
 
 **YUSUF:** Verstanden. Ich bin deine alte Studienfreundin Jule.
 > 알겠어. 난 네 오랜 대학 친구 율레야.
@@ -289,14 +250,14 @@
 **HANNA:** Beide hatte ich erst im Rücken, dann vor mir.
 > 둘 다 처음엔 내 뒤에 있다가 나중엔 내 앞에 있었어.
 
-**YUSUF:** Dann übernehmen sie einander. Der Ältere beschattet aus der Distanz.
-> 그럼 서로 교대하는 거네. 나이 많은 쪽이 거리를 두고 미행해.
+**YUSUF:** Dann wechseln sie sich also ab.
+> 그럼 서로 교대하는 거네.
 
-**YUSUF:** Der Jüngere kommt nach vorn, sobald du abbiegst. Das ist Standard.
-> 네가 방향을 틀면 젊은 쪽이 앞으로 나와. 표준 방식이야.
+**YUSUF:** Der Ältere beschattet aus der Distanz, der Jüngere kommt nach vorn, sobald du abbiegst. Standard.
+> 나이 많은 쪽이 거리를 두고 미행하고, 네가 방향을 틀면 젊은 쪽이 앞으로 나와. 표준 방식이야.
 
-**HANNA:** Das dachte ich auch. Deshalb achte ich nicht auf die Jacken, sondern auf Gang und Haltung.
-> 나도 그렇게 생각했어. 그래서 재킷이 아니라 걸음걸이와 자세를 봐.
+**HANNA:** Eben, ich achte auf den Gang.
+> 맞아, 난 걸음걸이를 봐.
 
 **YUSUF:** Gut so. Jacken wechselt man in Minuten, den Gang nicht.
 > 잘하고 있어. 재킷은 몇 분이면 바꾸지만 걸음걸이는 못 바꾸지.
@@ -307,20 +268,14 @@
 **HANNA:** Einmal ist Zufall, zweimal ist Absicht, und beim dritten Mal ist es sicher.
 > 한 번은 우연, 두 번은 의도, 세 번째면 확실해.
 
-**YUSUF:** Ach, wie bei unserer Kaffeemaschine im Büro.
-> 아, 우리 사무실 커피 머신 같네.
+**HANNA:** Am Postplatz steige ich im letzten Moment aus.
+> 포스트플라츠에서 막판에 내릴 거야.
 
-**YUSUF:** Einmal fällt sie aus, zweimal ist es ein Muster, beim dritten Mal bestellen wir eine neue.
-> 한 번 고장 나면 우연, 두 번이면 패턴, 세 번째엔 새로 주문하지.
+**HANNA:** Wer mitkommt, den habe ich eben.
+> 같이 내리면 확인되는 거지.
 
-**HANNA:** Sehr witzig. Ich steige am Postplatz im letzten Moment aus, bevor die Türen zugehen.
-> 정말 웃기네. 나는 포스트플라츠에서 문이 닫히기 직전에 내릴 거야.
-
-**HANNA:** Wer mit mir aussteigt, den habe ich dann.
-> 나랑 같이 내리는 사람이 있으면 그 사람은 확인되는 거지.
-
-**YUSUF:** Besser nicht, Hanna. Dann wissen sie, dass du ihnen auf der Spur bist.
-> 그건 안 좋아, 한나. 그러면 네가 뒤를 쫓는다는 걸 알아챌 거야.
+**YUSUF:** Besser nicht, Hanna, sie merken es doch.
+> 그건 안 좋아, 한나, 알아챌 거야.
 
 **YUSUF:** Und morgen schicken sie jemand Besseren. Warum verhältst du dich nicht einfach wie eine normale Freiwillige?
 > 그리고 내일은 더 나은 사람을 보낼 거고. 그냥 평범한 자원봉사자처럼 행동하면 안 돼?
@@ -334,8 +289,8 @@
 **HANNA:** Ich steige zu früh aus und frage nach dem Weg.
 > 너무 일찍 내려서 길을 물어볼 거야.
 
-**YUSUF:** Okay, das klingt vernünftig. Und was macht Jule, wenn dich jemand verfolgt?
-> 좋아, 그건 합리적이네. 그럼 누가 널 따라오면 율레는 뭘 하지?
+**YUSUF:** Okay, das klingt vernünftig.
+> 좋아, 합리적이네.
 
 **YUSUF:** Soll ich Paul anrufen?
 > 폴한테 전화할까?
@@ -348,14 +303,11 @@
 
 ## Szene 5 — Altmarkt-Galerie, Damenabteilung · 백화점 의류 매장, 오전 늦게
 
-**VERKÄUFERIN:** Kann ich Ihnen helfen? Suchen Sie etwas Bestimmtes?
-> 도와드릴까요? 찾으시는 게 있나요?
+**VERKÄUFERIN:** Kann ich Ihnen helfen?
+> 도와드릴까요?
 
 **HANNA:** Ja, ich brauche dringend einen Schal und vielleicht eine leichte Jacke.
 > 네, 스카프가 급하게 필요하고 가벼운 재킷도 있으면 좋겠어요.
-
-**HANNA:** Meine Jacke ist leider zu warm, und im Büro soll es stickig sein.
-> 제 재킷은 너무 따뜻하고, 사무실이 답답하다고 하더라고요.
 
 **VERKÄUFERIN:** Da habe ich genau das Richtige. Diese gibt es in Beige und Dunkelblau.
 > 딱 맞는 게 있어요. 이건 베이지와 짙은 파랑이 있어요.
@@ -363,11 +315,11 @@
 **VERKÄUFERIN:** Beide sind aus Baumwolle. Wollen Sie anprobieren?
 > 둘 다 면이에요. 입어 보시겠어요?
 
-**HANNA:** Gern, die dunkelblaue in achtunddreißig. Gibt es dazu auch eine Mütze?
-> 좋아요, 38 사이즈 짙은 파랑으로요. 같이 쓸 모자도 있어요?
+**HANNA:** Gern, die dunkelblaue in achtunddreißig.
+> 좋아요, 38 사이즈 짙은 파랑으로요.
 
-**HANNA:** Eine, die sich leicht in der Tasche verstauen lässt.
-> 가방에 쉽게 넣을 수 있는 걸로요.
+**HANNA:** Gibt es dazu denn auch eine Mütze?
+> 같이 쓸 모자도 있어요?
 
 **VERKÄUFERIN:** Natürlich, wir haben Baskenmützen und flache Kappen.
 > 물론이죠, 베레모와 납작한 캡이 있어요.
@@ -375,8 +327,8 @@
 **VERKÄUFERIN:** Probieren Sie erst mal die Jacke. Die Kabinen sind hinten rechts.
 > 우선 재킷부터 입어 보세요. 탈의실은 뒤쪽 오른편이에요.
 
-**HANNA:** Danke. Entschuldigung, wo ist der Spiegel?
-> 고마워요. 실례지만 거울이 어디 있어요?
+**HANNA:** Entschuldigung, wo ist der Spiegel?
+> 실례지만 거울이 어디 있어요?
 
 **HANNA:** Ich möchte sehen, ob mir die Jacke auch von hinten steht.
 > 재킷이 뒤에서 봐도 어울리는지 보고 싶어서요.
@@ -399,8 +351,8 @@
 **VERKÄUFERIN:** Komisch, nicht wahr?
 > 이상하죠?
 
-**HANNA:** Allerdings. Gibt es hinten einen Ausgang, den Kundinnen nehmen dürfen?
-> 정말 그래요. 뒤쪽에 손님이 써도 되는 출구가 있나요?
+**HANNA:** Allerdings. Gibt es hinten einen Ausgang?
+> 정말 그래요. 뒤쪽에 출구가 있나요?
 
 **VERKÄUFERIN:** Offiziell nicht. Aber der Notausgang an der Kasse führt direkt zur Rolltreppe.
 > 공식적으로는 없어요. 하지만 계산대 옆 비상구가 에스컬레이터로 바로 이어져요.
@@ -411,31 +363,31 @@
 **HANNA:** Wunderbar. Dann nehme ich die Jacke, den Schal und die Kappe.
 > 잘됐네요. 그럼 재킷과 스카프와 캡을 살게요.
 
-**HANNA:** Die neue Jacke ziehe ich gleich an und lasse die alte in der Tüte.
-> 새 재킷은 바로 입고 헌 건 봉투에 넣어 둘게요.
+**HANNA:** Die neue Jacke trage ich doch gleich.
+> 새 재킷은 바로 입을게요.
 
 **VERKÄUFERIN:** Das macht zusammen neunundachtzig Euro. Den Bon in die Tasche?
 > 합계 89유로예요. 영수증은 가방에 넣어 드릴까요?
 
-**HANNA:** Ja, bitte, falls ich etwas umtauschen muss. Vielen Dank für die schnelle Hilfe.
-> 네, 부탁해요, 바꿀 일이 생길지 모르니까요. 빠르게 도와줘서 정말 고마워요.
+**HANNA:** Ja, bitte, für den Umtausch. Danke!
+> 네, 부탁해요, 교환할 수도 있으니까요. 고마워요!
 
 ## Szene 6 — Café am Postplatz · 카페, 한낮
 
 **HANNA:** Ich bin zweimal im Kreis gefahren, einmal mit der Elf, einmal mit der Neun.
 > 나 두 번 빙 돌아서 탔어, 한 번은 11번, 한 번은 9번으로.
 
-**HANNA:** Beide sind mir bis zur Kreuzung gefolgt, aber dann nicht mehr.
-> 둘 다 교차로까지는 따라왔는데 그다음엔 안 따라왔어.
+**HANNA:** Ja, bis zur Kreuzung, dann nicht mehr.
+> 교차로까지만, 그다음엔 아니야.
 
-**YUSUF:** Dann wissen sie, wohin du fährst, und müssen dir nicht mehr hinterher.
-> 그럼 네가 어디 가는지 아니까 더는 따라올 필요가 없는 거네.
+**YUSUF:** Dann kennen sie dein Ziel schon.
+> 그럼 네 목적지를 이미 아는 거네.
 
 **YUSUF:** Das heißt, jemand anderes hat die Zielinformation, nämlich dein Büro.
 > 즉 다른 누군가가 목적지 정보를 갖고 있다는 거야, 바로 네 사무실.
 
-**HANNA:** Genau. Ich habe das Kennzeichen des Kombis fotografiert, als ich vorbeiging.
-> 맞아. 지나가면서 왜건 번호판을 사진 찍었어.
+**HANNA:** Genau. Ich habe das Kennzeichen fotografiert.
+> 맞아. 번호판을 사진 찍었어.
 
 **HANNA:** Er stand an der Ecke zur Louisenstraße. Ich schicke dir das Bild über die sichere App.
 > 루이젠 거리 모퉁이에 서 있었어. 보안 앱으로 사진 보낼게.
@@ -455,9 +407,6 @@
 **HANNA:** Wachschutz Elbe. Und wer steckt dahinter?
 > 바흐슈츠 엘베라. 그 뒤에 누가 있어?
 
-**HANNA:** Ich möchte nicht noch jemanden sehen, der später im Büro auftaucht und so tut, als wüsste er von nichts.
-> 나중에 사무실에 나타나서 아무것도 모르는 척하는 사람을 또 보고 싶지 않아.
-
 **YUSUF:** Geschäftsführer ist offiziell ein Frührentner. Aber zwei der Gesellschafter standen früher in den Listen der Alten Kameraden.
 > 대표는 공식적으로 조기 퇴직자야. 그런데 주주 중 둘은 예전에 알테 카메라덴 명단에 올라 있었어.
 
@@ -467,8 +416,8 @@
 **YUSUF:** Einer davon war 1989 Offizier beim Ministerium für Staatssicherheit in Dresden.
 > 그중 한 명은 1989년에 드레스덴 국가보안부 장교였어.
 
-**HANNA:** Ein Offizier von damals in einer Sicherheitsfirma, das kann kein Zufall sein.
-> 그때의 장교가 경비 회사에 있다니, 우연일 리 없어.
+**HANNA:** Ein Offizier von damals? Kein Zufall.
+> 그때 장교가? 우연일 리 없어.
 
 **HANNA:** Wie lange gibt es die Firma schon?
 > 그 회사는 생긴 지 얼마나 됐어?
@@ -476,8 +425,8 @@
 **YUSUF:** Das prüfe ich noch im Handelsregister. Sobald ich ein Gründungsdatum habe, schicke ich es dir.
 > 상업 등기부에서 아직 확인 중이야. 설립일을 알면 보내 줄게.
 
-**HANNA:** Dann beschäftigt der Betrieb Altbekannte. Das passt zu dem, was wir in Berlin vermutet haben.
-> 그럼 그 업체는 낯익은 사람들을 쓰는 거네. 베를린에서 의심했던 것과 맞아떨어져.
+**HANNA:** Das passt zu unserer Berliner Vermutung.
+> 베를린에서의 의심과 맞아떨어져.
 
 **HANNA:** Der Wahlkampf bekommt Sicherheitsleute von Leuten, die das Beobachten gelernt haben.
 > 선거 운동이 감시를 배운 사람들에게서 경호 인력을 받는 거지.
@@ -488,8 +437,14 @@
 **YUSUF:** Wenn sie nur neue Mitarbeiter prüfen, ist das Routine. Wenn sie dich kennen, ist es ein Problem.
 > 새 직원을 확인하는 것뿐이면 일상 업무야. 널 알고 있다면 문제고.
 
-**HANNA:** Dazu fehlt mir der Beweis. Der Mann im Vorstellungsgespräch hat gesagt, er hätte mich schon irgendwo gesehen.
-> 그건 증거가 없어. 면접 때 그 남자가 날 어디선가 본 적 있다고 했거든.
+**HANNA:** Dazu fehlt mir halt der Beweis.
+> 그건 증거가 없어.
+
+**YUSUF:** Moment, und der Mann aus dem Vorstellungsgespräch?
+> 면접 때 그 남자는?
+
+**HANNA:** Der hat gesagt, er hätte mich schon irgendwo gesehen.
+> 나를 어디선가 본 적 있다고 했어.
 
 **HANNA:** Aber vielleicht meinte er nur eine Bekannte.
 > 하지만 그냥 아는 사람과 착각한 걸 수도 있지.
@@ -509,16 +464,13 @@
 **YUSUF:** Ich sage ihm, dass du schon zu spät zu deinem ersten Arbeitstag bist.
 > 네가 첫 출근에 벌써 늦었다고만 말할게.
 
-**HANNA:** Stimmt, es ist schon kurz nach elf. Danke, Yusuf.
-> 맞아, 벌써 11시 조금 넘었네. 고마워, 유수프.
-
-**HANNA:** Als Freundin Jule bist du übrigens richtig überzeugend.
-> 그런데 친구 율레 역할은 정말 설득력 있어.
+**HANNA:** Stimmt, schon kurz nach elf. Danke!
+> 맞아, 벌써 11시 넘었네. 고마워!
 
 ## Szene 7 — AZL-Wahlkreisbüro, Dresden-Friedrichstadt · 지구 사무소, 오전 늦게
 
-**TOBIAS:** Lena, willkommen im Chaos! Schön, dass es geklappt hat.
-> 레나, 혼돈의 세계에 온 걸 환영해요! 잘 풀려서 다행이에요.
+**TOBIAS:** Na, Lena, willkommen im Chaos!
+> 레나, 혼돈의 세계에 온 걸 환영해요!
 
 **TOBIAS:** Ich mache hier Social Media und die ganze IT. Wir duzen uns übrigens alle, das ist einfacher.
 > 저는 여기서 소셜 미디어랑 IT 전부를 맡아요. 그건 그렇고 우린 다들 말을 놓아요, 그게 편하거든요.
@@ -538,23 +490,23 @@
 **TOBIAS:** Und ganz hinten sitzt Sabine.
 > 그리고 맨 뒤에 자비네가 앉아 있어.
 
-**SABINE:** Guten Tag, Frau Fischer. Sabine Krug, ich bin für die Finanzen zuständig.
-> 안녕하세요, 피셔 씨. 자비네 크룩이에요, 재무를 맡고 있어요.
+**SABINE:** Also, Sabine Krug, ich mache die Finanzen.
+> 자비네 크룩이에요, 재무를 맡고 있어요.
 
 **SABINE:** Ich sage gleich Sie, solange wir uns nicht länger kennen, falls es Ihnen nichts ausmacht.
 > 서로 오래 알기 전까지는 존댓말을 쓸게요, 괜찮으시다면요.
 
-**HANNA:** Natürlich, das ist mir sogar lieber. Freut mich, Frau Krug.
-> 물론이죠, 오히려 그게 더 좋아요. 반가워요, 크룩 씨.
+**HANNA:** Natürlich, mir sogar lieber. Freut mich!
+> 물론이죠, 오히려 더 좋아요. 반가워요!
 
-**HANNA:** Womit kann ich Ihnen heute am besten helfen?
-> 오늘은 뭘 도와드리면 가장 좋을까요?
+**HANNA:** Wobei kann ich denn heute helfen?
+> 오늘은 뭘 도와드릴까요?
 
 **SABINE:** Heute müssen Sie vermutlich Briefe falten und Flyer sortieren.
 > 오늘은 아마 편지 접기랑 전단지 분류를 하셔야 할 거예요.
 
-**SABINE:** Die wichtigen Akten sind tabu. Das erkläre ich Ihnen später in Ruhe.
-> 중요한 서류는 건드리면 안 돼요. 그건 나중에 차분히 설명할게요.
+**SABINE:** Die wichtigen Akten sind eben tabu.
+> 중요한 서류는 건드리면 안 돼요.
 
 **TOBIAS:** Ich gebe dir noch den WLAN-Zugang und den Gästeaccount für den Drucker.
 > 와이파이 접속 정보랑 프린터용 게스트 계정도 줄게.
@@ -562,8 +514,8 @@
 **TOBIAS:** Das Passwort steht auf dem Zettel hier, aber bitte nicht fotografieren. Die Chefs sind da pingelig.
 > 비밀번호는 여기 쪽지에 있어, 하지만 사진은 찍지 마. 윗사람들이 그런 데 까다로워.
 
-**HANNA:** Alles klar, ich merke es mir. Wer kommt hier eigentlich alles vorbei?
-> 알겠어, 외워 둘게. 여기엔 도대체 누가 오가?
+**HANNA:** Wer kommt hier eigentlich vorbei?
+> 여기엔 도대체 누가 오가요?
 
 **TOBIAS:** Meist Ehrenamtliche und ab und zu jemand vom Landesverband.
 > 대개 자원봉사자들이고 가끔 주 지부 사람이 와.
@@ -571,8 +523,8 @@
 **TOBIAS:** Und die Sicherheitsleute, die manchmal in der Tür stehen. Nicht erschrecken, die sind harmlos.
 > 그리고 가끔 문 앞에 서 있는 경호 인력도 있어. 놀라지 마, 해롭지 않아.
 
-**HANNA:** Sicherheitsleute? Das hätte ich in einem Wahlkreisbüro nicht erwartet. Gibt es denn Drohungen?
-> 경호 인력이요? 지구 사무소에 있을 줄은 몰랐어요. 협박이라도 있었어요?
+**HANNA:** Sicherheitsleute? Gibt es denn Drohungen?
+> 경호 인력이요? 협박이라도 있었어요?
 
 **TOBIAS:** Vor ein paar Wochen hat jemand die Scheibe eingeworfen.
 > 몇 주 전에 누가 유리창을 깼어.
@@ -580,43 +532,34 @@
 **TOBIAS:** Seitdem will die Parteizentrale jemanden bei uns haben. Die schicken einen Dienst aus Hamburg, der macht auch die Streifen draußen.
 > 그 뒤로 당 본부가 우리 쪽에 사람을 두고 싶어 해. 함부르크 업체를 보내는데, 바깥 순찰도 해.
 
-**HANNA:** Das erklärt, warum ich vorhin einen Wagen mit Hamburger Kennzeichen gesehen habe.
-> 그래서 아까 함부르크 번호판 차를 본 거구나.
-
-**HANNA:** Ich dachte schon, ich hätte mich in der Stadt geirrt.
-> 도시를 잘못 알았나 했어.
+**HANNA:** Ach, deshalb der Wagen aus Hamburg!
+> 아, 그래서 함부르크 번호판 차가!
 
 **TOBIAS:** Ja, die stehen oft vorn an der Ecke. Aber lass dich nicht verunsichern, das ist alles Routine.
 > 응, 그 사람들은 앞 모퉁이에 자주 서 있어. 불안해하지 마, 다 일상이야.
 
-**TOBIAS:** Ich zeig dir noch die Küche. Da gibt es Kaffee und für Notfälle Schokolade.
-> 주방도 보여 줄게. 거기 커피랑 비상용 초콜릿이 있어.
-
 ## Szene 8 — Teeküche im Büro · 사무소 주방, 점심 무렵
 
-**SABINE:** Entschuldigen Sie, Frau Fischer, haben Sie vielleicht einen Moment?
-> 실례해요, 피셔 씨, 잠깐 시간 있어요?
+**SABINE:** Haben Sie vielleicht einen Moment?
+> 잠깐 시간 있어요?
 
-**SABINE:** Ich suche meine Brille, und die Kopierer machen mich heute wahnsinnig.
-> 안경을 찾는 중인데, 복사기 때문에 오늘 미칠 것 같아요.
+**SABINE:** Ach, ich suche meine Brille.
+> 안경을 찾고 있어요.
 
-**HANNA:** Natürlich. Ihre Brille liegt neben dem Telefon, ich habe sie vorhin dort gesehen.
-> 물론이죠. 안경은 전화기 옆에 있어요, 아까 거기서 봤어요.
+**HANNA:** Natürlich. Sie liegt neben dem Telefon.
+> 물론이죠. 전화기 옆에 있어요.
 
-**HANNA:** Soll ich sie holen, oder trinken Sie erst Ihren Tee aus?
-> 제가 가져올까요, 아니면 차부터 마시실래요?
+**HANNA:** Soll ich sie mal holen?
+> 제가 가져올까요?
 
 **SABINE:** Ach, wie dumm von mir. Danke.
 > 아, 내가 참 어리석네요. 고마워요.
 
-**SABINE:** Wissen Sie, hier ist alles ein bisschen unruhig. Seit Wochen kommen nur Pakete und Rechnungen.
-> 있잖아요, 여기는 다 좀 어수선해요. 몇 주째 택배랑 청구서만 와요.
+**SABINE:** Hier ist alles ein bisschen unruhig.
+> 여기는 다 좀 어수선해요.
 
-**SABINE:** Und keiner weiß mehr, was eigentlich bezahlt wurde.
-> 그리고 뭘 실제로 지불했는지 아무도 몰라요.
-
-**HANNA:** Das klingt anstrengend. Haben Sie bei den Finanzen Hilfe, oder machen Sie das allein?
-> 힘들겠네요. 재무는 도와주는 사람이 있어요, 아니면 혼자 하세요?
+**HANNA:** Machen Sie das eigentlich allein?
+> 그걸 혼자 하세요?
 
 **SABINE:** Eigentlich allein, mit einem Steuerberater aus der Kanzlei.
 > 사실 혼자예요, 사무소 세무사 한 분이랑요.
@@ -624,8 +567,8 @@
 **SABINE:** Aber vieles läuft über den Landesverband. Ich bekomme nur die fertigen Zahlen.
 > 하지만 많은 일이 주 지부를 통해서 돼요. 저는 완성된 숫자만 받아요.
 
-**HANNA:** Das ist sicher nicht einfach. Prüfen Sie die Beträge wenigstens gegen die Belege?
-> 쉽지 않겠어요. 적어도 금액을 영수증과 대조해 보시나요?
+**HANNA:** Prüfen Sie denn wenigstens die Belege?
+> 적어도 영수증은 확인하세요?
 
 **SABINE:** Wenn ich die Belege überhaupt bekomme.
 > 영수증을 받기라도 한다면요.
@@ -633,20 +576,20 @@
 **SABINE:** Meistens kommen sie erst Tage später, und manche gar nicht.
 > 대개 며칠 뒤에야 오고, 어떤 건 아예 안 와요.
 
-**HANNA:** Dann müssen Sie ja nur noch abheften. Das ist doch auch schon eine Menge Arbeit.
-> 그럼 철해 두는 일만 남는 거네요. 그것만으로도 일이 많잖아요.
+**HANNA:** Abheften ist doch auch viel Arbeit.
+> 철하는 것도 일이 많잖아요.
 
-**SABINE:** Ja, und die Zahlen stimmen manchmal nicht.
-> 네, 그리고 숫자가 가끔 안 맞아요.
+**SABINE:** Ja, die Zahlen stimmen manchmal nicht.
+> 네, 숫자가 가끔 안 맞아요.
 
-**SABINE:** Aber das sollte ich Ihnen gar nicht erzählen, entschuldigen Sie. Vergessen Sie das bitte.
-> 하지만 이런 건 말하면 안 되는데, 미안해요. 잊어 주세요.
+**SABINE:** Ach, das sollte ich nicht erzählen.
+> 아, 이런 건 말하면 안 되는데.
 
 **HANNA:** Keine Sorge, ich habe nichts gehört.
 > 걱정 마세요, 아무것도 못 들었어요.
 
-**HANNA:** Bei Zahlen ist das ganz normal: Irgendwo schleicht sich immer ein Fehler ein.
-> 숫자에서는 원래 그런 일이 흔해요. 어딘가엔 꼭 오류가 끼어들죠.
+**HANNA:** Bei Zahlen ist das halt normal.
+> 숫자에서는 흔한 일이에요.
 
 **SABINE:** Sie sind sehr freundlich. Hier gehen sonst alle schnell aneinander vorbei, jeder hat ein Telefon am Ohr.
 > 참 친절하시네요. 여기선 다들 서로 지나쳐 가기 바쁘고, 귀에 전화기를 붙이고 있어요.
@@ -654,23 +597,17 @@
 **HANNA:** Dann lade ich Sie bei Gelegenheit auf einen Tee oder Kaffee ein.
 > 그럼 기회 될 때 차나 커피 한잔 대접할게요.
 
-**HANNA:** Ich kenne in Dresden noch niemanden und freue mich über jedes nette Gespräch.
-> 드레스덴에 아직 아는 사람이 없어서 좋은 대화라면 다 반가워요.
+**SABINE:** Gern, vielleicht nächste Woche.
+> 좋아요, 아마 다음 주쯤요.
 
-**SABINE:** Gern, vielleicht nächste Woche. Heute muss ich die Quittungen noch in Ordner sortieren.
-> 좋아요, 아마 다음 주쯤요. 오늘은 영수증을 폴더에 분류해야 해요.
+**SABINE:** Heute sortiere ich erst Quittungen, dann kommt der Wirtschaftsprüfer vom Landesverband.
+> 오늘은 영수증을 분류해야 하고, 그다음에 주 지부 회계 감사인이 와요.
 
-**SABINE:** Und dann kommt der Wirtschaftsprüfer vom Landesverband.
-> 그리고 주 지부 회계 감사인이 와요.
+**HANNA:** Ich helfe doch gern beim Sortieren.
+> 분류하는 것 기꺼이 도울게요.
 
-**HANNA:** Wenn Sie wollen, helfe ich beim Sortieren, ich bin gut darin, Dinge nach Datum zu ordnen.
-> 원하시면 분류하는 걸 도울게요, 날짜순으로 정리하는 건 잘해요.
-
-**SABINE:** Vielleicht übermorgen. Zuerst muss ich fragen, ob die Chefs einverstanden sind.
-> 어쩌면 모레요. 먼저 윗분들이 동의하는지 물어봐야 해요.
-
-**SABINE:** Man darf hier keine Unterlagen ohne Genehmigung weitergeben.
-> 여기선 허가 없이 서류를 넘기면 안 되거든요.
+**SABINE:** Na ja, vielleicht übermorgen. Ich frage die Chefs.
+> 어쩌면 모레요. 윗분들께 물어볼게요.
 
 **HANNA:** Das verstehe ich. Sagen Sie mir einfach Bescheid, wenn es so weit ist.
 > 이해해요. 때가 되면 그냥 알려 주세요.
