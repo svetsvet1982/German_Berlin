@@ -797,7 +797,7 @@
    > 계산할 때 그냥 "잔돈은 괜찮아요" 하세요.
 5. Ist mein Zimmer bezugsfertig?
    > 제 방 입실 준비됐나요?
-6. Das war richtig, Wort für Wort.
+6. Richtig, Wort für Wort.
    > 정확했어요, 한 마디 한 마디.
 7. Ich vertraue Ihnen noch nicht, Herr Sauer.
    > 아직 믿지는 않아요, Sauer 씨.
@@ -807,7 +807,7 @@
    > 그렇게 학회가 끝날 때까지 시간을 벌어요.
 10. Ich sehe, dass Sie mir den Weg versperren.
    > 제 길을 막고 계신 게 보여요.
-11. Darf ich Sie zu einer Tasse Tee einladen?
+11. Aber darf ich Sie zu einer Tasse Tee einladen?
    > 차 한잔 하시겠어요?
 
 ### Antworten — 대답 바꿔 말하기
