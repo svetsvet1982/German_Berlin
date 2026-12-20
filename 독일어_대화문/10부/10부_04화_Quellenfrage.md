@@ -26,13 +26,13 @@
 **YUSUF:** Fast, ja. Aber nicht wegen des Rucksacks, sondern meines Gesichts.
 > 거의 그랬지. 근데 배낭 때문이 아니라 내 얼굴 때문이야.
 
-**HANNA:** Wegen deines Gesichts? Wie meinst du das?
-> 네 얼굴 때문이라고? 그게 무슨 말이야?
+**HANNA:** Moment, wie meinst du das?
+> 잠깐, 그게 무슨 말이야?
 
-**YUSUF:** Er fragte: Analyst oder Laptop-Tourist?
+**YUSUF:** Er fragte halt: Analyst oder Laptop-Tourist?
 > 분석가냐 노트북 관광객이냐고 묻더라.
 
-**HANNA:** Und was hast du geantwortet?
+**HANNA:** Und was hast du denn geantwortet?
 > 그래서 뭐라고 대답했어?
 
 **YUSUF:** Beides halt. Aber nur eins kann ich steuerlich absetzen.
@@ -44,17 +44,17 @@
 **YUSUF:** Er hat gelacht und mich durchgewinkt.
 > 웃으면서 통과시켜 줬어.
 
-**YUSUF:** Wie geht es dir, Hanna? Du siehst müde aus.
-> 넌 어때, 한나? 피곤해 보여.
+**YUSUF:** Du siehst müde aus. Alles gut?
+> 피곤해 보여. 괜찮아?
 
 **HANNA:** Ich schlafe seit drei Wochen schlecht, na ja.
 > 3주째 잠을 못 자, 뭐 그래.
 
-**HANNA:** Aber danke noch mal für die Nächte mit den Logdateien.
-> 그래도 로그 파일 붙잡고 보낸 밤들, 다시 한 번 고마워.
+**HANNA:** Danke noch mal für die Logdateien-Nächte.
+> 로그 파일 밤샘, 다시 한 번 고마워.
 
-**HANNA:** Ich weiß ja, dass du dafür ein Disziplinarverfahren riskiert hast.
-> 그것 때문에 징계 절차를 감수했다는 거 알고 있어.
+**HANNA:** Du hast ja ein Disziplinarverfahren riskiert.
+> 징계 절차까지 감수했잖아.
 
 **YUSUF:** Hör auf, das ist mir peinlich. Ich bin ja offiziell nur technische Amtshilfe für das CERT.
 > 그만해, 쑥스러워. 난 공식적으로 CERT에 대한 기술 직무공조일 뿐이야.
@@ -74,8 +74,8 @@
 **YUSUF:** Offiziell also Amtshilfe, inoffiziell dein Alibi.
 > 공식적으론 직무공조, 비공식적으론 네 알리바이.
 
-**HANNA:** Erst ins Hotel, Koffer loswerden. Dann ins CERT.
-> 먼저 호텔에서 가방 내려놓고, 그다음 CERT로.
+**HANNA:** Erst ins Hotel, dann ins CERT.
+> 먼저 호텔, 그다음 CERT로.
 
 **HANNA:** Mart Tamm erwartet uns um neun. Pünktlich sein ist doch Pflicht.
 > 마르트 탐이 9시에 기다려. 첫날부터 지각은 안 되잖아.
@@ -94,8 +94,8 @@
 **TAMM:** Guten Morgen. Mart Tamm, ich leite hier die Vorfallanalyse.
 > 안녕하세요. 마르트 탐입니다, 여기서 사건 분석을 맡고 있습니다.
 
-**HANNA:** Danke, dass Sie uns so kurzfristig empfangen.
-> 이렇게 급하게 맞아 주셔서 감사합니다.
+**HANNA:** Danke für den kurzfristigen Empfang.
+> 급하게 맞아 주셔서 감사합니다.
 
 **HANNA:** Sie haben die Verbreitung ja schon teils rekonstruiert.
 > 유포 경로를 이미 일부 재구성하셨다고요.
@@ -121,8 +121,8 @@
 **TAMM:** Darunter ein Zollbetrug bei Narva.
 > 그중엔 나르바 관세 사기도 있고요.
 
-**HANNA:** Wie hat Ihr Haus die Plattform bisher eingestuft?
-> 지금까지 귀 기관은 이 플랫폼을 어떻게 등급 분류했나요?
+**HANNA:** Wie hat Ihr Haus sie bisher eingestuft?
+> 귀 기관은 어떻게 등급 분류했나요?
 
 **TAMM:** Intern als «B2». Also meist zuverlässig, die Information wahrscheinlich zutreffend.
 > 내부적으론 「B2」예요. 대체로 신뢰할 만하고, 정보도 아마 사실이라는 뜻이죠.
@@ -142,14 +142,14 @@
 **HANNA:** Dann fragt sich doch, wie jemand an dieses Vertrauen gekommen ist.
 > 그럼 누군가 이 신뢰를 어떻게 얻었는지도 문제겠네요.
 
-**HANNA:** Kann ich mal die Liste der früheren Hinweise sehen?
-> 이전 제보 목록을 좀 볼 수 있을까요?
+**HANNA:** Kann ich mal die Hinweisliste sehen?
+> 제보 목록 좀 볼 수 있을까요?
 
 **TAMM:** Liegt bereit, mit Zeitpunkten und Quellen.
 > 준비돼 있어요, 시점과 출처까지.
 
-**TAMM:** Sie werden etwas Interessantes darin finden.
-> 흥미로운 걸 찾으실 거예요.
+**TAMM:** Da finden Sie doch etwas Interessantes.
+> 거기서 흥미로운 걸 찾으실 거예요.
 
 **YUSUF:** Ich fange technisch an. Wo steht eigentlich der Server?
 > 저는 기술 쪽부터요. 그런데 서버는 어디에 있나요?
@@ -213,8 +213,8 @@
 **YUSUF:** Ich habe beim Hereinkommen schon die Ausgänge gezählt.
 > 들어오면서 벌써 출입구를 세어 봤어.
 
-**HANNA:** Gut, dass du das auch getan hast.
-> 너도 그랬다니 다행이야.
+**HANNA:** Gut, dass du auch gezählt hast.
+> 너도 세어 봤다니 다행이야.
 
 **HANNA:** Den Platz am Fenster habe ich ja nicht zufällig gewählt.
 > 창가 자리를 괜히 고른 게 아니거든.
@@ -234,8 +234,8 @@
 **YUSUF:** Der Löffel ist zu klein. Also ein Punkt Abzug.
 > 숟가락이 너무 작아. 그래서 1점 깎아.
 
-**HANNA:** Dein System ist unbarmherzig und trotzdem völlig willkürlich.
-> 네 체계는 가차 없으면서 완전히 제멋대로야.
+**HANNA:** Dein System ist halt unbarmherzig, aber willkürlich.
+> 네 체계는 가차 없지만 제멋대로야.
 
 **HANNA:** Der Hering ist übrigens gut. Auch sieben Punkte!
 > 청어는 맛있어. 나도 7점!
@@ -281,8 +281,8 @@
 **TAMM:** Allerdings über vierzig Gigabyte, teils verschlüsselt.
 > 다만 40기가가 넘고 일부는 암호화됐어요.
 
-**YUSUF:** Vierzig Gigabyte? Das klingt doch nach einem gemütlichen Abend.
-> 40기가요? 아늑한 저녁이 되겠네요.
+**YUSUF:** Vierzig Gigabyte? Das klingt doch gemütlich.
+> 40기가요? 아늑하겠네요.
 
 **YUSUF:** Gib mir die Daten, ich suche erst mal die Anmeldungen rund um die Veröffentlichungen.
 > 데이터를 주세요. 먼저 게시 시점 전후의 로그인부터 찾을게요.
@@ -290,8 +290,8 @@
 **HANNA:** Achte auch mal auf Anmeldungen, die zu keinem früheren Hinweis passen.
 > 이전 제보 어디에도 안 맞는 로그인도 한번 봐.
 
-**HANNA:** Vertrauen baut man über Monate auf, nicht erst gestern.
-> 신뢰는 어제가 아니라 몇 달에 걸쳐 쌓는 거니까.
+**HANNA:** Das dauert eben Monate, nicht Tage.
+> 그건 며칠이 아니라 몇 달 걸리니까.
 
 **TAMM:** Interessant. Erst echte Hinweise liefern, dann im richtigen Moment eine Fälschung einschleusen.
 > 흥미롭네요. 먼저 진짜 제보를 주다가, 알맞은 순간에 위조를 끼워 넣는 거죠.
@@ -308,8 +308,8 @@
 **TAMM:** Deshalb bin ich vorsichtig. Zweimal war ein hübsches Muster nur Zufall.
 > 그래서 조심스러워요. 예쁜 패턴이 두 번이나 우연이었거든요.
 
-**YUSUF:** Das verstehe ich, Mart.
-> 이해해요, 마르트.
+**YUSUF:** Klar, das verstehe ich, Mart.
+> 당연히 이해해요, 마르트.
 
 **TAMM:** Vorsichtig, und manchmal zu langsam. Damit lebe ich eben.
 > 신중하고, 가끔은 너무 느리죠. 그건 그냥 안고 삽니다.
@@ -317,16 +317,16 @@
 **HANNA:** Dann belegen wir alles sauber. Jede Behauptung bekommt eine Quelle, jede Quelle eine Bewertung.
 > 그럼 깔끔하게 근거를 대면서 가죠. 모든 주장에 출처를, 모든 출처에 평가를요.
 
-**TAMM:** Einverstanden. Ich richte Ihnen Konten im internen Netz ein.
-> 동의합니다. 내부 네트워크 계정을 만들어 드릴게요.
+**TAMM:** Gut, ich richte Ihnen Konten ein.
+> 좋아요, 계정을 만들어 드릴게요.
 
 ## Szene 5 — CERT-Büro, Hannas Arbeitsplatz · CERT 사무실, 한나의 책상, 저녁 (Ostwind D-16)
 
 **HANNA:** Herr Tamm, haben Sie einen Moment?
 > 탐 씨, 잠깐 시간 되세요?
 
-**TAMM:** Gern. Setzen Sie sich einfach. Welche Zweifel haben Sie?
-> 그럼요. 편히 앉으세요. 어떤 의문이 있으신가요?
+**TAMM:** Gern. Welche Zweifel haben Sie denn?
+> 그럼요. 어떤 의문이 있으신가요?
 
 **HANNA:** Zuerst die Quelle. Die Einstufung B heißt: bisher meistens zuverlässig.
 > 먼저 출처요. B 등급은 지금까지 대체로 신뢰할 만했다는 뜻이죠.
@@ -376,11 +376,11 @@
 **HANNA:** Dazu Zeitangabe und Stimmspuren: Glaubwürdigkeit der Information, Stufe 5.
 > 거기에 시간 표기와 음성 흔적까지. 정보의 신빙성은 5단계예요.
 
-**TAMM:** Quelle C, Information 5. Harte Herabstufung gegenüber B2.
-> 출처 C, 정보 5. B2에서 큰 강등이네요.
+**TAMM:** Quelle C, Information 5. Hart.
+> 출처 C, 정보 5. 가혹하네요.
 
-**TAMM:** Wissen Sie, wie sehr Berlin daran hängt?
-> 베를린이 이 등급에 얼마나 의존하는지 아세요?
+**TAMM:** Berlin hängt aber sehr daran.
+> 베를린은 이 등급에 많이 의존하는데요.
 
 **HANNA:** Klar, aber Bewertung ist kein Gefallen.
 > 알아요, 하지만 평가는 호의가 아니에요.
@@ -391,8 +391,8 @@
 **TAMM:** Das sehe ich genauso. Übrigens, Sie sagen nach jedem Satz «Sie».
 > 저도 같은 생각이에요. 그나저나 문장마다 「Sie」라고 하시네요.
 
-**TAMM:** Wir haben einen halben Tag Datenmüll durchgesehen. Ich bin Mart.
-> 우린 반나절 데이터 쓰레기를 같이 뒤졌잖아요. 전 마르트예요.
+**TAMM:** Wir haben schon Datenmüll gewälzt. Ich bin Mart.
+> 우린 이미 데이터 쓰레기를 같이 뒤졌잖아요. 전 마르트예요.
 
 **HANNA:** Gern. Ich bin Hanna. Ab jetzt sage ich «du», ja?
 > 좋아요. 한나예요. 지금부터 말 놓을게요, 괜찮죠?
@@ -400,8 +400,8 @@
 **HANNA:** Und du siehst mir meine pedantische Art nach.
 > 그리고 내 꼼꼼한 성격은 너그러이 봐줘요.
 
-**TAMM:** Pedantisch ist in meinem Beruf ein Kompliment, Hanna.
-> 제 직업에서 꼼꼼하다는 건 칭찬이에요, 한나.
+**TAMM:** Pedantisch ist ein Kompliment, Hanna.
+> 꼼꼼하다는 건 칭찬이에요, 한나.
 
 **TAMM:** Schreib den Bericht so. Ich zeichne als zweiter Gutachter mit.
 > 그렇게 보고서를 쓰세요. 제가 두 번째 감정인으로 함께 서명할게요.
@@ -423,8 +423,8 @@
 **FALK:** Gut. Kommen wir zur Sache. Sie wollen die Plattform von B2 auf C5 herabstufen.
 > 좋아요. 본론으로 들어가죠. 플랫폼을 B2에서 C5로 강등하자는 거죠.
 
-**FALK:** Ihre Begründung: ein Zirkelbezug und Plausibilitätsüberlegungen.
-> 근거는 순환 인용과 개연성 판단이고요.
+**FALK:** Also: Zirkelbezug und Plausibilitätsüberlegungen.
+> 근거는 순환 인용과 개연성 판단이죠.
 
 **HANNA:** Ja, ein dritter Punkt: Veröffentlichung vor der Unterschrift. Und Tamm hat als zweiter Gutachter mitgezeichnet.
 > 네, 세 번째 근거는 서명 전 게시예요. 그리고 탐 씨가 두 번째 감정인으로 함께 서명했습니다.
@@ -453,14 +453,14 @@
 **FALK:** Bitte.
 > 말씀하세요.
 
-**YUSUF:** Wir haben die Logdateien erst gerade erhalten.
-> 로그 파일을 이제 막 받았어요.
+**YUSUF:** Die Logdateien sind ja ganz frisch.
+> 로그 파일이 아직 막 도착했어요.
 
 **YUSUF:** Mit ein, zwei Tagen liefere ich etwas Belastbares.
 > 하루 이틀이면 확실한 걸 드릴 수 있어요.
 
-**FALK:** Das ist der erste konstruktive Vorschlag. Zwei Tage.
-> 처음 나온 건설적인 제안이네요. 이틀이에요.
+**FALK:** Gut. Das ist konstruktiv. Zwei Tage.
+> 좋아요. 건설적이군요. 이틀 드리죠.
 
 **FALK:** Aber jeder Schritt muss dokumentiert sein, auch Gespräche mit estnischen Stellen.
 > 다만 에스토니아 측과의 대화까지 모든 단계를 기록하세요.
@@ -480,7 +480,7 @@
 **FALK:** Das habe ich nicht vor. Ich melde mich in zwei Tagen.
 > 그럴 생각은 없어요. 이틀 뒤에 연락하죠.
 
-**YUSUF:** Sie hat mir gerade eine Frist gegeben.
+**YUSUF:** Sie gab mir eben eine Frist.
 > 방금 나한테 기한을 줬어.
 
 **YUSUF:** Bei ihr gilt das schon als Zärtlichkeit.
@@ -494,7 +494,7 @@
 **HANNA:** Und die Blutwurst von heute Mittag? Erst gemeckert, dann zwei Portionen.
 > 점심때 순대는? 투덜대더니 두 접시나 먹었잖아.
 
-**YUSUF:** Das nennt man wissenschaftliche Neugier.
+**YUSUF:** Das nennt man eben wissenschaftliche Neugier.
 > 그걸 학문적 호기심이라고 불러.
 
 **YUSUF:** Sechs Komma fünf Punkte. Die Preiselbeeren bekommen Sonderpunkte.
@@ -506,7 +506,7 @@
 **YUSUF:** Ich genieße sie gar nicht. Ich tue nur so, damit du dich nicht schuldig fühlst.
 > 즐기는 거 아니야. 네가 죄책감 느끼지 않게 그런 척하는 거지.
 
-**YUSUF:** Du denkst die ganze Zeit an Falk und Konrad, oder?
+**YUSUF:** Du denkst doch die ganze Zeit an Falk und Konrad, oder?
 > 넌 계속 팔크와 콘라트 생각하고 있지?
 
 **HANNA:** Ja. Ich gehe die letzten Jahre durch wie eine Akte.
@@ -521,8 +521,8 @@
 **YUSUF:** Genau diese Frage soll Falk dir stellen lassen, damit du an dir zweifelst.
 > 팔크가 바로 그 질문을 네게 시키려는 거야, 스스로를 의심하게.
 
-**YUSUF:** Die Konrad-Akte macht dich nicht zur Verdächtigen, höchstens zur Geschädigten.
-> 콘라트 사건은 널 용의자로 만드는 게 아니라, 기껏해야 피해자로 만들어.
+**YUSUF:** Du bist doch höchstens Geschädigte, keine Verdächtige.
+> 넌 용의자가 아니라 기껏해야 피해자야.
 
 **HANNA:** Danke. Aber ein Geschädigter hat bei uns selten einen guten Ruf.
 > 고마워. 하지만 우리 쪽에선 피해자도 평판이 좋기 어려워.
@@ -533,10 +533,10 @@
 **YUSUF:** Dann arbeiten wir eben so sauber, dass niemand etwas anderes behaupten kann.
 > 그럼 아무도 다른 말을 못 하게 깨끗하게 일하면 되지.
 
-**YUSUF:** Deshalb unterstütze ich dein Aktenvermerkbuch.
+**YUSUF:** Genau deshalb unterstütze ich dein Aktenvermerkbuch.
 > 그래서 네 사무 메모 장부를 응원하는 거야.
 
-**HANNA:** Es ist nicht albern, es ist unser Schutzschild.
+**HANNA:** Nicht albern, es ist unser Schutzschild.
 > 우습지 않아, 우리의 방패야.
 
 **HANNA:** Ich fertige zu jedem Schritt einen Aktenvermerk an, auch zum Mittagessen mit Blutwurst.
@@ -545,7 +545,7 @@
 **YUSUF:** Schreib auch hin: Die Preiselbeeren waren das einzig Vernünftige.
 > 크랜베리가 유일하게 분별 있는 것이었다고도 적어 줘.
 
-**YUSUF:** Wann fangen wir morgen an?
+**YUSUF:** Wann fangen wir denn morgen an?
 > 내일은 몇 시에 시작해?
 
 **HANNA:** Um acht im CERT. Du nimmst die Zugriffsprotokolle, ich die Chronologie der Hinweise.
@@ -556,7 +556,7 @@
 
 ## Szene 8 — CERT-Analyseraum, spät abends · CERT 분석실, 늦은 밤 (Ostwind D-14)
 
-**YUSUF:** Mart, schau dir bitte diese Spalte an.
+**YUSUF:** Mart, schau mal diese Spalte an.
 > 마르트, 이 열 좀 봐요.
 
 **YUSUF:** Ich habe die Zugriffe nach Uhrzeit sortiert, und kurz vor jeder Veröffentlichung gibt es eine Häufung.
@@ -565,8 +565,8 @@
 **TAMM:** Das passt zu Hannas Vermutung: Jemand bereitet alles eine halbe Stunde vorher vor.
 > 한나의 추정과 맞네요. 누군가 30분 전에 모든 걸 준비하는 거죠.
 
-**TAMM:** Von welchen Adressen kommen diese Zugriffe?
-> 이 접속들은 어느 주소에서 오나요?
+**TAMM:** Von welchen Adressen denn?
+> 어느 주소에서요?
 
 **YUSUF:** Ein Teil läuft, wie erwartet, über einen Anonymisierungsdienst.
 > 일부는 예상대로 익명화 서비스를 거쳐요.
@@ -577,11 +577,11 @@
 **HANNA:** Ein Wartungskonto, für Veröffentlichungen? Das ist Missbrauch von Zugangsrechten.
 > 정비 계정이 게시에 쓰였다고요? 접근 권한 남용이에요.
 
-**HANNA:** Wie heißt das Konto?
+**HANNA:** Wie heißt das Konto denn?
 > 계정 이름이 뭐죠?
 
-**YUSUF:** Gleich. Wartungskonten sieht selten jemand an.
-> 곧 말할게요. 정비 계정은 아무도 잘 안 봐요.
+**YUSUF:** Gleich, die sieht ja selten jemand.
+> 곧요, 그건 아무도 잘 안 보니까요.
 
 **TAMM:** Leider die Regel. Niemand prüft ein Konto, das nur zum Aufräumen gedacht war.
 > 안타깝지만 통상이죠. 원래 정리용인 계정은 아무도 점검하지 않으니까요.
@@ -604,11 +604,11 @@
 **HANNA:** Wann wurde das Konto angelegt, und von wem?
 > 이 계정은 언제 누가 만들었어?
 
-**YUSUF:** Vor vierzehn Monaten, freigegeben von einem Administratorkonto desselben Anbieters.
-> 14개월 전에, 같은 업체의 관리자 계정이 승인했어.
+**YUSUF:** Vor vierzehn Monaten, freigegeben von einem Administratorkonto desselben Anbieters, ohne Antragsunterlagen.
+> 14개월 전에, 같은 업체의 관리자 계정이 신청 서류 없이 승인했어.
 
-**YUSUF:** Mehr sagt das Protokoll nicht. Die Antragsunterlagen fehlen.
-> 로그가 알려 주는 건 거기까지야. 신청 서류는 없어.
+**YUSUF:** Mehr sagt das Protokoll eben nicht.
+> 로그가 알려 주는 건 거기까지야.
 
 **TAMM:** Die Abgleichsliste ist fertig: «nl» steht nur für einen einzigen Dienstleister.
 > 대조 목록이 나왔어요. 「nl」은 딱 한 서비스 업체만 가리켜요.
@@ -634,7 +634,7 @@
 **YUSUF:** Deshalb habe ich nach einem Schlüsselfingerabdruck gesucht.
 > 그래서 키 지문을 찾아봤어요.
 
-**TAMM:** Und? Hast du einen gefunden?
+**TAMM:** Und? Hast du denn einen gefunden?
 > 그래서요? 찾았어요?
 
 **YUSUF:** Eine einzige Zeile in der Zugriffsliste vom dritten Hinweis.
@@ -648,7 +648,7 @@
 
 ## Szene 9 — Dachterrasse des CERT-Gebäudes · CERT 건물 옥상, 자정 무렵 (Ostwind D-14)
 
-**HANNA:** Ich brauche zwei Minuten frische Luft.
+**HANNA:** Ich brauche mal zwei Minuten frische Luft.
 > 바람 좀 쐬야겠어요, 2분만.
 
 **HANNA:** Starre ich noch länger auf diese Zeile, glaube ich ihr irgendwann blind.
@@ -696,8 +696,8 @@
 **YUSUF:** Hanna, Mart, kommt bitte schnell rein! Ich habe etwas gefunden.
 > 한나, 마르트, 빨리 들어와요! 찾은 게 있어요.
 
-**HANNA:** Was ist es? Eine weitere Zeile?
-> 뭐야? 다른 줄이 또 나왔어?
+**HANNA:** Was denn? Noch eine Zeile?
+> 뭔데? 줄이 또 있어?
 
 **YUSUF:** Dieselbe Zeile, nur von der anderen Seite.
 > 같은 줄인데, 반대편에서 본 거예요.
@@ -734,8 +734,8 @@
 **YUSUF:** Und was schreibst du als Empfehlung? Falk liest nur diese eine Zeile.
 > 권고안으론 뭐라고 쓸 거야? 팔크는 그 한 줄만 읽을 텐데.
 
-**HANNA:** Bis zur Klärung Stufe F, nicht beurteilbar.
-> 해명될 때까지 F 등급, 판단 불가.
+**HANNA:** Also: bis zur Klärung Stufe F.
+> 그러니까 해명될 때까지 F 등급.
 
 **HANNA:** Niemand darf ihre Informationen ohne unabhängige Bestätigung weiterverwenden.
 > 독립적 확인 없이는 아무도 그 정보를 더 쓰지 못하게 하고.
@@ -755,7 +755,7 @@
 **YUSUF:** Gut, dass wir vier Augen sind. Leg dich ein paar Stunden hin.
 > 눈이 네 개라 다행이야. 몇 시간이라도 눈 좀 붙여.
 
-**YUSUF:** Die Zeile läuft uns nicht weg.
+**YUSUF:** Die Zeile läuft uns doch nicht weg.
 > 그 줄은 도망가지 않아.
 
 **HANNA:** Gleich. Aber die Zeile geht mir nicht aus dem Kopf.
@@ -769,8 +769,8 @@
 ### Nachsprechen — 따라 말하기 (짧은 문장 → 긴 문장 순)
 1. Danke schön.
    > 감사합니다.
-2. Wie meinst du das?
-   > 그게 무슨 말이야?
+2. Moment, wie meinst du das?
+   > 잠깐, 그게 무슨 말이야?
 3. Zusammen, bitte. Kann ich mit Karte zahlen?
    > 함께 할게요. 카드로 계산할 수 있나요?
 4. Herr Tamm, haben Sie einen Moment?

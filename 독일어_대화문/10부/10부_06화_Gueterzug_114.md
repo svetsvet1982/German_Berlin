@@ -773,6 +773,26 @@
 **HANNA:** Du bist kein Praktikant, du bist mein Alibi mit Tastatur. Gute Nacht.
 > 넌 인턴이 아니라 키보드 달린 내 알리바이야. 잘 자.
 
+## Schlüsselausdrücke (핵심 표현)
+
+| # | Deutsch | 한국어 |
+|---|---|---|
+| 1 | die Sperrmeldung | 운행 중단 공지 |
+| 2 | die Wagenliste | 화차 목록 |
+| 3 | eine Zeitleiste erstellen | 타임라인을 작성하다 |
+| 4 | Zeitstempel normalisieren | 시각 표기를 정규화하다 |
+| 5 | die Korrelation von Protokollen | 로그의 상관분석 |
+| 6 | der Fernzugang | 원격 접속 |
+| 7 | die Zugangsdaten abgreifen | 접속 정보를 빼내다 |
+| 8 | sich seitlich durch das Netz bewegen | 네트워크 안에서 횡이동하다 |
+| 9 | der Sprungrechner | 점프 호스트(중간 경유 컴퓨터) |
+| 10 | der Hashwert | 해시 값 |
+| 11 | das Übergabeprotokoll | 인수 인계 기록 |
+| 12 | die Montage (Bild) | 합성 이미지 |
+| 13 | der Versatz | (시각의) 어긋남, 오프셋 |
+| 14 | der Auftraggeber | 의뢰인(발주자) |
+| 15 | getrennt zahlen | 따로 계산하다 |
+
 ## Sprechübung (말하기 연습)
 
 ### Nachsprechen — 따라 말하기 (대체로 짧은 문장 → 긴 문장 순)
@@ -808,26 +828,6 @@
 | Wann hat der Zug die Stelle passiert? | Eine halbe Stunde vorher. | Schon vor sieben Uhr. | 열차는 언제 그 지점을 지났어요? / 30분 전에요. · 7시 전에 이미요. |
 | Dürfen wir die Protokolle ansehen? | Ja, aber nur auf dem getrennten Rechner. | Gern, es wird alles protokolliert. | 기록을 봐도 될까요? / 네, 분리된 컴퓨터에서만요. · 그럼요, 전부 기록됩니다. |
 | Warum ist das Foto eine Montage? | Der Text wurde neu eingefügt. | Weil jemand nur die Aufschrift verändert hat. | 사진은 왜 합성이에요? / 글자를 새로 넣었어요. · 누군가 문구만 바꿨거든요. |
-
-## Schlüsselausdrücke (핵심 표현)
-
-| # | Deutsch | 한국어 |
-|---|---|---|
-| 1 | die Sperrmeldung | 운행 중단 공지 |
-| 2 | die Wagenliste | 화차 목록 |
-| 3 | eine Zeitleiste erstellen | 타임라인을 작성하다 |
-| 4 | Zeitstempel normalisieren | 시각 표기를 정규화하다 |
-| 5 | die Korrelation von Protokollen | 로그의 상관분석 |
-| 6 | der Fernzugang | 원격 접속 |
-| 7 | die Zugangsdaten abgreifen | 접속 정보를 빼내다 |
-| 8 | sich seitlich durch das Netz bewegen | 네트워크 안에서 횡이동하다 |
-| 9 | der Sprungrechner | 점프 호스트(중간 경유 컴퓨터) |
-| 10 | der Hashwert | 해시 값 |
-| 11 | das Übergabeprotokoll | 인수 인계 기록 |
-| 12 | die Montage (Bild) | 합성 이미지 |
-| 13 | der Versatz | (시각의) 어긋남, 오프셋 |
-| 14 | der Auftraggeber | 의뢰인(발주자) |
-| 15 | getrennt zahlen | 따로 계산하다 |
 
 ## 화 끝 한 줄 (Cliffhanger)
 침입 경로의 끝, 의뢰인 칸에 적힌 이름은 「Pregel-Kontor, Kaliningrad」였다.
