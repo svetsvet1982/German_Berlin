@@ -20,6 +20,7 @@
 | sich an etwas erinnern | 무언가를 기억하다 | 6 |
 | Anfangsverdacht | 초기 혐의 | 11 |
 | Angaben abgleichen | 진술을 서로 대조하다 | 4 |
+| die Angaben bestätigen | 진술을 확인해 주다 | 4 |
 | Angriffsfläche bieten | 공격받을 빌미를 주다 | 4 |
 | der Anrufbeantworter springt an | 자동응답기가 켜지다 | 15 |
 | der Arbeitsauftrag | 작업 지시서 | 9 |
@@ -290,7 +291,6 @@
 | über keine Befugnisse verfügen | 권한이 없다 | 5 |
 | das Übergabeprotokoll | 인계 조서 | 7 |
 | ein Übergabeprotokoll unterschreiben | 인수 조서에 서명하다 | 5 |
-| das Übergabeprotokoll Zeile für Zeile durchgehen | 인계 조서를 한 줄씩 점검하다 | 11 |
 | überprüfbare Angaben machen | 검증 가능한 진술을 하다 | 4 |
 | die Überwachungserkennungsroute | 감시 탐지 루트 | 9 |
 | unter Beobachtung verschwinden | 감시 아래에서 사라지다 | 1 |
@@ -324,6 +324,7 @@
 | Deutsch | 한국어 | 화 |
 |---|---|---|
 | eine Zeile bewusst leer lassen | 줄 하나를 일부러 비워 두다 | 3 |
+| Zeile für Zeile durchgehen | 한 줄씩 점검하다 | 11 |
 | sich Zeit lassen | 서두르지 않다, 천천히 하다 | 13 |
 | sich Zeit nehmen | 시간을 들이다 | 15 |
 | die Zeitleiste abgleichen | 시간표를 대조하다 | 1 |
@@ -332,7 +333,6 @@
 | das Zimmer wechseln | 방을 바꾸다 | 9 |
 | sich zu erkennen geben | 신분을 밝히다 | 5 |
 | das Zugriffsprotokoll | 열람(접근) 기록 | 1 |
-| zur Ausreise stempeln | 출국 도장을 찍다 | 4 |
 | zur Vorsicht | 신중을 기해, 만일을 위해 | 13 |
 | zusammenbrechen | 쓰러지다 | 5 |
 | zwei unabhängige Quellen | 독립된 두 개의 출처 | 1,12 |

@@ -48,7 +48,7 @@
 **YUSUF:** Warum denn?
 > 왜요?
 
-**KONRAD:** Na ja, jeder hat ein Recht darauf, zu wissen, was gefragt wird und warum.
+**KONRAD:** Na ja, jeder hat das Recht zu wissen, was gefragt wird und warum.
 > 각자가 무엇을 왜 묻는지 알 권리가 있으니까.
 
 **HANNA:** Und wenn jemand eine Frage nicht beantworten will? Das ist keine rhetorische Frage, ich möchte es nur vorher festlegen.
@@ -66,7 +66,7 @@
 **YUSUF:** Und wer liest das Protokoll später? Ich möchte halt wissen, wem ich meine Antworten anvertraue.
 > 그럼 그 기록은 나중에 누가 읽나요? 제 대답을 누구에게 맡기는 건지 알고 싶어서요.
 
-**KONRAD:** Also: Das Protokoll geht in die Sicherheitsakte. Nur die Personalabteilung und ich lesen es.
+**KONRAD:** Das Protokoll geht in die Sicherheitsakte. Nur die Personalabteilung und ich lesen es.
 > 기록은 보안 서류철에 들어가고, 인사과와 저만 읽습니다.
 
 **YUSUF:** Moment, wer sitzt denn dabei?
@@ -75,7 +75,7 @@
 **KONRAD:** Wer als zweite Person dabeisitzt, hört eben mit. In die Akten der anderen schaut niemand.
 > 두 번째 인원으로 앉는 사람은 함께 듣습니다. 다른 사람의 서류철은 아무도 들여다보지 않습니다.
 
-**YUSUF:** Das klingt fair. Und wer fragt wen? Ich hoffe, ich bekomme jemanden mit Humor.
+**YUSUF:** Das klingt fair. Und wer fragt wen? Hoffentlich bekomme ich jemanden mit Humor.
 > 공정하게 들리네요. 그리고 누가 누구에게 묻죠? 유머 있는 사람이 걸리면 좋겠는데요.
 
 **KONRAD:** Es gilt das Vier-Augen-Prinzip. Und niemand befragt jemanden, mit dem er eng befreundet ist. Das schützt euch genauso wie das Verfahren.
@@ -96,7 +96,7 @@
 **KONRAD:** Ich weiß, Hanna. Aber wir haben doch vier Wochen mit jemandem gearbeitet, den keiner richtig kannte. Das darf uns nicht noch einmal passieren.
 > 알아, 한나. 하지만 우리는 4주 동안 아무도 제대로 알지 못한 사람과 일했어. 그런 일이 또 일어나선 안 돼.
 
-**YUSUF:** Eines möchte ich mal festhalten: Wenn ich gleich ernst gucke, liegt das am Koffeinmangel.
+**YUSUF:** Eines möchte ich festhalten: Wenn ich gleich ernst gucke, liegt das am Koffeinmangel.
 > 한 가지만 기록해 두고 싶은데요. 제가 곧 심각한 얼굴을 한다면 그건 카페인 부족 때문입니다.
 
 **YUSUF:** Nicht am schlechten Gewissen.
@@ -134,7 +134,7 @@
 **HANNA:** Ich weiß, dass er teuer ist. Aber sonst kommt mir halt alles wieder zu nah.
 > 비싼 거 알아. 하지만 안 그러면 모든 게 다시 너무 가까이 와.
 
-**YUSUF:** Dann leih dir doch was von mir. Ich habe genug Nähe für uns beide.
+**YUSUF:** Dann leih dir doch was von mir. Ich habe Nähe für uns beide.
 > 그럼 내 걸 좀 빌려 가. 나한테는 우리 둘이 쓸 만큼의 친밀감이 있으니까.
 
 **HANNA:** Kleine Raten? Na gut.
@@ -208,7 +208,7 @@
 **KONRAD:** Das Protokoll führt Frau Dr. Voss aus der Personalabteilung. Es wird nichts aufgezeichnet. Haben Sie dazu Fragen?
 > 조서는 인사과의 포스 박사가 작성하고, 녹음은 하지 않습니다. 이에 대해 질문 있습니까?
 
-**HANNA:** Keine, Herr Weiß. Ich habe die Belehrung gelesen. Ich bestätige, dass ich freiwillig teilnehme.
+**HANNA:** Keine, Herr Weiß. Ich habe die Belehrung gelesen. Ich bestätige, meine freiwillige Teilnahme.
 > 없습니다, 바이스 부장님. 고지 사항은 읽었습니다. 자발적으로 참여함을 확인합니다.
 
 **KONRAD:** Gut. Ich beginne mit der Sicherheitserklärung von vor drei Jahren. Hat sich seitdem etwas geändert? Familienstand, Wohnsitz, enge Kontakte?
@@ -247,7 +247,7 @@
 **KONRAD:** Und Konten im Ausland?
 > 해외 계좌는요?
 
-**HANNA:** Konten im Ausland gibt es nicht. Zuwendungen bekomme ich höchstens als Blumen zum Geburtstag.
+**HANNA:** Konten im Ausland gibt es nicht. Zuwendungen bekomme ich höchstens Blumen zum Geburtstag.
 > 해외 계좌는 없습니다. 증여라고 해 봐야 생일에 받은 꽃 정도입니다.
 
 **KONRAD:** Dann zu den Dingen, die man gern überspringt.
@@ -360,10 +360,10 @@
 **HANNA:** Verstanden, dann lasse ich ihn weg.
 > 알겠습니다, 그럼 빼겠습니다.
 
-**KONRAD:** Eine letzte Frage: Würden Sie uns Einsicht in Ihre privaten Geräte geben, falls nötig?
+**KONRAD:** Letzte Frage: Würden Sie uns Einsicht in Ihre privaten Geräte geben, falls nötig?
 > 마지막 질문입니다. 필요해지면 개인 기기를 열람하게 해 주시겠습니까?
 
-**YUSUF:** Ja, mit schriftlicher Einwilligung und unter Beteiligung des Datenschutzes, wie es das Verfahren vorsieht.
+**YUSUF:** Ja, mit schriftlicher Einwilligung und unter Beteiligung des Datenschutzes, wie vorgesehen.
 > 네, 절차에 규정된 대로 서면 동의와 정보보호 담당자 참여 아래서요.
 
 **KONRAD:** Gut. Sonst noch etwas?
@@ -372,7 +372,7 @@
 **YUSUF:** Mein Name soll sauber bleiben, und das geht nur mit Transparenz. Einen Interessenkonflikt verneine ich übrigens ausdrücklich.
 > 제 이름이 깨끗하게 남기를 원하고, 그건 투명성으로만 가능해요. 이해충돌은 분명히 부인합니다.
 
-**KONRAD:** Ihre Antworten sind eigentlich konsistent, Herr Demir. Ich sehe keinen Widerspruch zu den Unterlagen.
+**KONRAD:** Ihre Antworten sind konsistent, Herr Demir. Ich sehe keinen Widerspruch zu den Unterlagen.
 > 답변이 일관되고 서류와 모순도 보이지 않습니다, 데미르 씨.
 
 **YUSUF:** Danke, Herr Weiß.

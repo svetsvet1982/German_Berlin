@@ -18,97 +18,97 @@
 
 ## Szene 1 — Café gegenüber der Bank, zweiter Stock · 목요일 오전 일곱 시 반, 창가 테이블
 
-**JUDITH:** Guten Morgen, Hanna. Ich habe dir ja einen Platz am Fenster reserviert.
+**JUDITH:** Guten Morgen, Hanna. Ich habe dir einen Platz am Fenster reserviert.
 > 좋은 아침, 한나. 창가 자리를 잡아 놨어.
 
-**HANNA:** Guten Morgen. Du siehst ja aus, als hättest du kaum geschlafen.
+**HANNA:** Guten Morgen. Du siehst aus, als hättest du kaum geschlafen.
 > 좋은 아침. 거의 못 잔 얼굴인데.
 
-**JUDITH:** Ach, das stimmt. Ich habe bis ein Uhr auf das Fax aus Bern gewartet.
-> 아, 맞아. 새벽 한 시까지 베른에서 오는 팩스를 기다렸어.
+**JUDITH:** Das stimmt. Ich habe bis ein Uhr auf das Fax aus Bern gewartet.
+> 맞아. 새벽 한 시까지 베른에서 오는 팩스를 기다렸어.
 
-**HANNA:** Und? Ist es denn gekommen?
+**HANNA:** Und? Ist es gekommen?
 > 그래서? 왔어?
 
-**JUDITH:** Ja, endlich. Die Zürcher Staatsanwaltschaft hat die Verfügung erlassen. Die Bank ist auch schon informiert.
-> 응, 드디어. 취리히 검찰청이 처분서를 발부했어. 은행에도 이미 통지했고.
+**JUDITH:** Endlich. Die Zürcher Staatsanwaltschaft hat die Verfügung erlassen. Die Bank ist auch informiert.
+> 드디어. 취리히 검찰청이 처분서를 발부했어. 은행에도 통지했고.
 
-**HANNA:** Na, das ist eine gute Nachricht.
+**HANNA:** Das ist eine gute Nachricht.
 > 그거 좋은 소식이네.
 
-**JUDITH:** Von hier sieht man ja den Eingang und die Straße in beide Richtungen. Das ist im Grunde ein Logenplatz.
+**JUDITH:** Von hier sieht man den Eingang und die Straße in beide Richtungen. Das ist im Grunde ein Logenplatz.
 > 여기서는 입구와 양쪽 길이 다 보여. 말하자면 특등석이야.
 
-**HANNA:** Gut, dann kann ich den Eingang von hier aus observieren. Aber erst bestelle ich etwas, sonst fallen wir auf.
-> 좋아, 그럼 여기서 입구를 감시할 수 있겠네. 하지만 먼저 뭘 주문할게, 안 그러면 눈에 띄니까.
+**HANNA:** Dann kann ich den Eingang von hier aus observieren. Aber erst bestelle ich etwas, sonst fallen wir auf.
+> 그럼 여기서 입구를 감시할 수 있겠네. 하지만 먼저 뭘 주문할게, 안 그러면 눈에 띄니까.
 
 **HANNA:** Möchtest du auch einen Kaffee?
 > 너도 커피 마실래?
 
-**JUDITH:** Ja, einen großen Milchkaffee und ein Croissant.
-> 응, 큰 밀크커피랑 크루아상.
+**JUDITH:** Einen großen Milchkaffee und ein Croissant.
+> 큰 밀크커피랑 크루아상.
 
-**JUDITH:** Ohne Frühstück prüfe ich eben nichts.
+**JUDITH:** Ohne Frühstück prüfe ich nichts.
 > 아침 안 먹고는 아무것도 검토 안 해.
 
-**HANNA:** Dann also zwei Milchkaffee, ein Croissant und ein Brötchen mit Schinken. Zahlen wir zusammen oder getrennt?
+**HANNA:** Dann zwei Milchkaffee, ein Croissant und ein Brötchen mit Schinken. Zahlen wir zusammen oder getrennt?
 > 그럼 밀크커피 두 잔, 크루아상 하나, 햄 빵 하나. 같이 낼까, 따로 낼까?
 
-**JUDITH:** Zusammen, das geht ja auf die Dienststelle. Ich schreibe «Besprechung vor Ort» auf die Quittung.
+**JUDITH:** Zusammen, das geht auf die Dienststelle. Ich schreibe «Besprechung vor Ort» auf die Quittung.
 > 같이, 부서 경비로 처리할 거야. 영수증에 «현장 회의»라고 적을게.
 
-**HANNA:** Das ist ja sogar die Wahrheit.
+**HANNA:** Das ist sogar die Wahrheit.
 > 그건 사실이기도 하네.
 
-**HANNA:** Also, zum Plan: Der Notar kommt um neun Uhr. Wann sind wir auf Posten?
+**HANNA:** Zum Plan: Der Notar kommt um neun Uhr. Wann sind wir auf Posten?
 > 이제 계획이야. 공증인은 아홉 시에 와. 우리는 언제부터 위치에 있지?
 
 **JUDITH:** Wir sind doch schon auf Posten.
 > 우린 벌써 위치에 있잖아.
 
-**JUDITH:** Ich führe ein Protokoll mit Uhrzeit, Beobachtung und Beobachter, jede Zeile mit Datum. Fotos machen wir keine, die Rechtslage ist ja zu unsicher.
+**JUDITH:** Ich führe ein Protokoll mit Uhrzeit, Beobachtung und Beobachter, jede Zeile mit Datum. Fotos machen wir keine, die Rechtslage ist zu unsicher.
 > 시각, 관찰 내용, 관찰자를 적은 기록을 작성할 거야, 줄마다 날짜를 넣어서. 사진은 안 찍어, 법적으로 너무 불확실하니까.
 
-**HANNA:** Einverstanden. Ich schreibe auch mal handschriftlich mit, nur Zeit und Kürzel.
+**HANNA:** Einverstanden. Ich schreibe auch handschriftlich mit, nur Zeit und Kürzel.
 > 동의해. 나는 손으로 시각과 약어만 적을게.
 
 **HANNA:** Und was ist mit der Ablösung?
 > 교대는 어떻게 해?
 
-**JUDITH:** Eine Kollegin der Kantonspolizei sitzt unten in der Bäckerei. Sie bleibt ja in Funkkontakt und greift nur ein, wenn die Verfügung gebrochen wird.
+**JUDITH:** Eine Kollegin der Kantonspolizei sitzt unten in der Bäckerei. Sie bleibt in Funkkontakt und greift nur ein, wenn die Verfügung gebrochen wird.
 > 칸톤 경찰 동료가 아래 빵집에 앉아 있어. 무전 연락을 유지하다가, 처분서를 위반할 때만 개입해.
 
-**HANNA:** Hat sie die Verfügung denn dabei?
+**HANNA:** Hat sie die Verfügung dabei?
 > 그분이 처분서를 갖고 있어?
 
-**JUDITH:** Ja, eine beglaubigte Abschrift. Sie weiß genau, wann sie handeln darf.
-> 응, 인증 사본이야. 언제 나서도 되는지 정확히 알고 있어.
+**JUDITH:** Eine beglaubigte Abschrift. Sie weiß genau, wann sie handeln darf.
+> 인증 사본이야. 언제 나서도 되는지 정확히 알고 있어.
 
-**HANNA:** Gut, das beruhigt mich.
-> 좋아, 안심이야.
+**HANNA:** Das beruhigt mich.
+> 안심이야.
 
-**HANNA:** Gut. Dann bin ich nicht die Einzige, die um diese Uhrzeit ihr Brötchen verteidigt.
-> 좋아. 이 시각에 빵을 지키는 게 나 혼자만은 아니네.
+**HANNA:** Dann bin ich nicht die Einzige, die um diese Uhrzeit ihr Brötchen verteidigt.
+> 이 시각에 빵을 지키는 게 나 혼자만은 아니네.
 
-**HANNA:** Ach, da kommt der Kaffee. Danke!
-> 아, 커피 나왔네. 고맙습니다!
+**HANNA:** Da kommt der Kaffee. Danke!
+> 커피 나왔네. 고맙습니다!
 
 **JUDITH:** Stimmt so, ich runde auf.
 > 거스름돈은 됐어요, 올림해서 낼게요.
 
-**HANNA:** Übrigens, Judith: Heidi hat gestern Abend angerufen, und zwar nicht dienstlich.
+**HANNA:** Judith: Heidi hat gestern Abend angerufen, und zwar nicht dienstlich.
 > 유디트, 하나 더 있어. 하이디가 어젯밤에 전화했는데, 업무용이 아니었어.
 
-**JUDITH:** Ach so? Was wollte sie?
-> 아, 그래? 뭐라는데?
+**JUDITH:** Wie bitte? Was wollte sie?
+> 뭐라는데?
 
-**HANNA:** Ich soll mal um Viertel nach neun bei ihr vorbeikommen, wegen der Schlüsselübergabe für mein Fach.
+**HANNA:** Ich soll um Viertel nach neun bei ihr vorbeikommen, wegen der Schlüsselübergabe für mein Fach.
 > 아홉 시 십오 분에 자기한테 들르래, 내 금고 열쇠 인계 때문에.
 
-**JUDITH:** Das ist doch ein Risiko. Der Notar könnte dich später wiedererkennen.
+**JUDITH:** Das ist ein Risiko. Der Notar könnte dich später wiedererkennen.
 > 그건 위험해. 공증인이 나중에 널 알아볼 수 있어.
 
-**HANNA:** Ich weiß. Aber wenn ich absage, wird Heidi doch misstrauisch.
+**HANNA:** Ich weiß. Aber wenn ich absage, wird Heidi misstrauisch.
 > 알아. 하지만 내가 거절하면 하이디가 의심할 거야.
 
 **HANNA:** Sie ist heute eben die wichtigste Person. Ich bleibe in der Kundenhalle und verhalte mich unauffällig.
@@ -116,16 +116,16 @@
 
 ## Szene 2 — Café, zweiter Stock · 오전 아홉 시 전후, 관찰 기록
 
-**JUDITH:** Also: Acht Uhr fünfundfünfzig. Ich notiere: Eine Person im grauen Mantel mit Aktenkoffer nähert sich von rechts. Alter circa sechzig, schlank, zielstrebig.
+**JUDITH:** Acht Uhr fünfundfünfzig. Ich notiere: Eine Person im grauen Mantel mit Aktenkoffer nähert sich von rechts. Alter circa sechzig, schlank, zielstrebig.
 > 여덟 시 오십오 분. 기록할게. 회색 코트에 서류가방을 든 사람이 오른쪽에서 다가온다. 나이 육십 정도, 마른 체형, 거침없는 걸음.
 
-**HANNA:** Ja, das ist er. Er bleibt auf die Minute vor der Tür stehen und prüft seine Uhr.
+**HANNA:** Das ist er. Er bleibt auf die Minute vor der Tür stehen und prüft seine Uhr.
 > 그 사람이야. 정확히 분 단위로 문 앞에 서서 시계를 확인해.
 
-**HANNA:** Genau so hat Heidi ihn beschrieben: ein Mann, der Sekunden zählt.
+**HANNA:** So hat Heidi ihn beschrieben: ein Mann, der Sekunden zählt.
 > 하이디가 말한 그대로네. 초를 세는 남자.
 
-**JUDITH:** Also stimmt die Beschreibung.
+**JUDITH:** Dann stimmt die Beschreibung.
 > 그럼 묘사가 맞네.
 
 **JUDITH:** Neun Uhr null null. Die Person klingelt, die Tür öffnet sich. Sie betritt die Bank, ohne zu zögern. Kein Begleiter.
@@ -134,23 +134,23 @@
 **HANNA:** Er trägt den Aktenkoffer links, also die rechte Hand frei zum Händeschütteln. Das lernen viele Anwälte, ohne es zu merken.
 > 서류가방은 왼손에 들었어, 악수하려고 오른손을 비운 거지. 많은 변호사들이 모르는 새 몸에 익히는 습관이야.
 
-**JUDITH:** Ich dokumentiere ja nur, was ich sehe, nicht, was du daraus schließt.
+**JUDITH:** Ich dokumentiere nur, was ich sehe, nicht, was du daraus schließt.
 > 나는 내가 본 것만 기록해, 네가 거기서 추론한 건 안 적어.
 
-**JUDITH:** Das ist eben der Unterschied zwischen Protokoll und Meinung.
+**JUDITH:** Das ist der Unterschied zwischen Protokoll und Meinung.
 > 그게 바로 기록과 의견의 차이야.
 
-**HANNA:** Klar. Ich schreibe privat mit, nur für mich.
-> 알아. 나는 나만 보려고 따로 적을게.
+**HANNA:** Ich schreibe privat mit, nur für mich.
+> 나는 나만 보려고 따로 적을게.
 
-**HANNA:** Es ist jetzt schon neun Uhr zwei, und er ist drin.
+**HANNA:** Es ist jetzt neun Uhr zwei, und er ist drin.
 > 지금 아홉 시 이 분이고, 그는 안에 들어갔어.
 
-**JUDITH:** Die Kollegin unten bleibt in Funkkontakt und meldet: keine weiteren Personen im Eingangsbereich. Sie ist ja unsere Ablösung, falls es länger dauert.
+**JUDITH:** Die Kollegin unten bleibt in Funkkontakt und meldet: keine weiteren Personen im Eingangsbereich. Sie ist unsere Ablösung, falls es länger dauert.
 > 아래 동료가 무전으로 알려 와. 입구 쪽에 다른 사람은 없대. 오래 걸리면 그분이 우리의 교대 인원이야.
 
-**HANNA:** Gut. Und die Straße?
-> 좋아. 길은 어때?
+**HANNA:** Und die Straße?
+> 길은 어때?
 
 **JUDITH:** Ja, ungewöhnlich ruhig.
 > 응, 이상하게 조용해.
@@ -158,25 +158,25 @@
 **HANNA:** Donnerstagmorgen in Zürich, die Pendler sind schon bei der Arbeit. Hier hört man nur Tauben und Straßenbahnen.
 > 취리히의 목요일 아침이니까, 출근한 사람들은 이미 일하고 있겠지. 들리는 건 비둘기와 트램 소리뿐이야.
 
-**JUDITH:** Gut, dann schreibe ich auch das auf: Verkehr gering, Sicht ungehindert.
-> 좋아, 그것도 적을게. 차량 통행 적음, 시야 양호.
+**JUDITH:** Dann schreibe ich auch das auf: Verkehr gering, Sicht ungehindert.
+> 그것도 적을게. 차량 통행 적음, 시야 양호.
 
-**JUDITH:** Wann gehst du denn hinüber?
+**JUDITH:** Wann gehst du hinüber?
 > 언제 건너갈 거야?
 
-**HANNA:** Na, in zehn Minuten, damit ich nicht direkt hinter ihm hineingehe.
+**HANNA:** In zehn Minuten, damit ich nicht direkt hinter ihm hineingehe.
 > 십 분 뒤에, 그의 바로 뒤에 들어가지 않으려고.
 
-**HANNA:** Ich will ja so wirken, als hätte ich einen eigenen Termin.
+**HANNA:** Ich will so wirken, als hätte ich einen eigenen Termin.
 > 나는 내 약속이 따로 있는 것처럼 보이고 싶어.
 
 **JUDITH:** Dein Handy bleibt auf stumm, aber eingeschaltet. Wenn etwas nicht stimmt, schreibst du mir ein Wort: «Regen».
 > 네 휴대폰은 무음으로, 하지만 켜 둬. 뭔가 이상하면 한 단어만 보내. «비».
 
-**HANNA:** Regen? Das klingt ja fast glaubwürdig.
+**HANNA:** Regen? Das klingt fast glaubwürdig.
 > 비? 꽤 그럴듯하게 들리네.
 
-**HANNA:** Na dann, ich gehe. Daumen drücken!
+**HANNA:** Dann gehe ich. Daumen drücken!
 > 그럼 갈게. 행운을 빌어 줘!
 
 **JUDITH:** Neun Uhr zwölf. Beobachterin Becker verlässt den Beobachtungsposten und überquert die Straße.
@@ -187,28 +187,28 @@
 
 ## Szene 3 — Kundenhalle der Privatbank · 오전 아홉 시 십오 분, 은행 로비
 
-**HEIDI:** Frau Dr. Berger, guten Morgen, wie schön, dass Sie pünktlich sind. Also, bitte nehmen Sie dort drüben Platz, ich bin gleich bei Ihnen.
+**HEIDI:** Frau Dr. Berger, guten Morgen, wie schön, dass Sie pünktlich sind. Bitte nehmen Sie dort drüben Platz, ich bin gleich bei Ihnen.
 > 베르거 박사님, 안녕하세요, 시간 맞춰 오셔서 기쁘네요. 저쪽에 앉아 주세요, 곧 오겠습니다.
 
-**HEIDI:** Moment, ich bringe noch einen Kunden zum Tresorraum.
-> 잠깐만요, 고객 한 분을 금고실로 모셔다 드리고 올게요.
+**HEIDI:** Ich bringe noch einen Kunden zum Tresorraum.
+> 고객 한 분을 금고실로 모셔다 드리고 올게요.
 
-**HANNA:** Ja, natürlich, lassen Sie sich Zeit. Ich habe ja eine Zeitung dabei.
-> 네, 물론이죠, 천천히 하세요. 신문을 가져왔거든요.
+**HANNA:** Natürlich, lassen Sie sich Zeit. Ich habe eine Zeitung dabei.
+> 물론이죠, 천천히 하세요. 신문을 가져왔거든요.
 
 **POHL:** Guten Morgen. Entschuldigen Sie, ist dieser Platz frei?
 > 안녕하세요. 실례합니다, 이 자리 비어 있나요?
 
-**POHL:** Ich warte nur auf meinen Schlüssel, die Formalitäten dauern ja wie immer einen Augenblick.
+**POHL:** Ich warte nur auf meinen Schlüssel, die Formalitäten dauern wie immer einen Augenblick.
 > 열쇠를 기다릴 뿐인데, 절차는 늘 잠깐씩 걸리네요.
 
-**HANNA:** Ja, bitte, setzen Sie sich ruhig.
-> 네, 그럼요, 편하게 앉으세요.
+**HANNA:** Bitte, setzen Sie sich ruhig.
+> 그럼요, 편하게 앉으세요.
 
-**HANNA:** Ich warte auch. Ich bin zum ersten Mal hier und lerne noch das System kennen.
+**HANNA:** Ich warte auch. Ich bin neu hier und lerne noch das System kennen.
 > 저도 기다려요. 여기는 처음이라 아직 방식을 익히는 중이에요.
 
-**POHL:** Dann sind Sie bei Frau Brunner ja in guten Händen. Sie ist gewissenhaft und diskret, das schätze ich an dieser Bank.
+**POHL:** Dann sind Sie bei Frau Brunner in guten Händen. Sie ist gewissenhaft und diskret, das schätze ich an dieser Bank.
 > 그럼 브루너 씨에게 맡기면 안심이죠. 꼼꼼하고 신중한 분이라, 이 은행의 그 점이 마음에 듭니다.
 
 **POHL:** Mein Name ist Pohl, Ansgar Pohl.
@@ -217,19 +217,19 @@
 **HANNA:** Katharina Berger, freut mich.
 > 카타리나 베르거예요, 반갑습니다.
 
-**HANNA:** Sie klingen, als wären Sie schon länger Kunde.
+**HANNA:** Sie klingen, als wären Sie länger Kunde.
 > 오래된 고객처럼 말씀하시네요.
 
-**POHL:** Ja, seit über zwanzig Jahren.
-> 네, 이십 년이 넘었죠.
+**POHL:** Seit über zwanzig Jahren.
+> 이십 년이 넘었죠.
 
-**POHL:** Ich vertrete mehrere Mandanten, die ihre Unterlagen sicher verwahrt wissen wollen. Und Sie? Sie sind doch, wenn ich recht höre, aus Süddeutschland.
+**POHL:** Ich vertrete mehrere Mandanten, die ihre Unterlagen sicher verwahrt wissen wollen. Und Sie? Sie sind, wenn ich recht höre, aus Süddeutschland.
 > 서류를 안전하게 보관하고 싶어 하는 의뢰인 몇 분을 대리하고 있습니다. 그럼 당신은요? 제가 듣기로는 남독일 분이시죠?
 
-**HANNA:** Ja, aus München, aber ich habe in Freiburg studiert.
+**HANNA:** Aus München, aber ich habe in Freiburg studiert.
 > 뮌헨 출신이고, 공부는 프라이부르크에서 했어요.
 
-**HANNA:** Ich bin Historikerin und verwalte gerade einen Nachlass, deshalb bin ich eben in der Schweiz.
+**HANNA:** Ich bin Historikerin und verwalte gerade einen Nachlass, deshalb bin ich in der Schweiz.
 > 역사학자인데 지금 상속 재산을 관리하고 있어서 스위스에 있어요.
 
 **POHL:** Eine Historikerin, wie angenehm! Ich interessiere mich selbst für Zeitgeschichte. Die Stiftung, deren Interessen ich teilweise vertrete, widmet sich ja der Forschung auf diesem Gebiet.
@@ -238,126 +238,126 @@
 **HANNA:** Das klingt interessant. Die Quellenlage ist da wohl schwierig.
 > 흥미롭네요. 그 분야는 사료 상황이 분명 어렵겠죠.
 
-**POHL:** Ach, Sie haben ein feines Gespür für das Wesentliche. Es ist immer die Quellenlage, nicht wahr?
+**POHL:** Sie haben ein feines Gespür für das Wesentliche. Es ist immer die Quellenlage, nicht wahr?
 > 본질을 보는 감각이 섬세하시군요. 늘 사료가 문제죠, 그렇지 않습니까?
 
-**POHL:** Übrigens, hier ist meine Karte, falls Sie einmal Fragen zur Stiftungsarbeit haben.
-> 참, 이건 제 명함입니다, 재단 일에 대해 궁금한 점이 있으면 쓰세요.
+**POHL:** Hier ist meine Karte, falls Sie einmal Fragen zur Stiftungsarbeit haben.
+> 이건 제 명함입니다, 재단 일에 대해 궁금한 점이 있으면 쓰세요.
 
-**HANNA:** Danke, das ist sehr zuvorkommend. Ich hebe sie mal auf, auch wenn ich nicht weiß, ob ich sie je brauche.
+**HANNA:** Danke, das ist sehr zuvorkommend. Ich hebe sie auf, auch wenn ich nicht weiß, ob ich sie je brauche.
 > 감사합니다, 정말 친절하세요. 보관해 둘게요, 쓸 일이 있을지는 모르겠지만요.
 
-**POHL:** Wer weiß. Wir kennen uns doch nicht, nicht wahr, Frau Dr. Berger?
+**POHL:** Wer weiß. Wir kennen uns nicht, nicht wahr, Frau Dr. Berger?
 > 누가 알겠습니까. 우리, 서로 모르는 사이죠, 베르거 박사님?
 
-**POHL:** Ich habe das Gefühl, Ihr Gesicht schon einmal gesehen zu haben, vielleicht auf einer Tagung.
+**POHL:** Ich habe das Gefühl, Ihr Gesicht einmal gesehen zu haben, vielleicht auf einer Tagung.
 > 어딘가 얼굴을 본 적이 있는 느낌이에요, 아마 학회였을까요.
 
-**HANNA:** Möglich, ich besuche manchmal Fachtagungen in München und Heidelberg. Aber ein Gesicht wie meines vergisst man ja schnell, glauben Sie mir.
+**HANNA:** Möglich, ich besuche manchmal Fachtagungen in München und Heidelberg. Aber ein Gesicht wie meines vergisst man schnell, glauben Sie mir.
 > 그럴 수 있어요, 가끔 뮌헨과 하이델베르크의 학술 대회에 가거든요. 하지만 제 얼굴은 금방 잊혀요, 믿어 주세요.
 
-**POHL:** Das bezweifle ich. Aber ich will Sie ja nicht aufhalten.
+**POHL:** Das bezweifle ich. Aber ich will Sie nicht aufhalten.
 > 그건 의심스럽군요. 하지만 붙잡아 두진 않겠습니다.
 
-**POHL:** Ach, da kommt Frau Brunner mit meinem Schlüssel. Es war mir eine Freude.
-> 아, 브루너 씨가 제 열쇠를 들고 오네요. 즐거웠습니다.
+**POHL:** Da kommt Frau Brunner mit meinem Schlüssel. Es war mir eine Freude.
+> 브루너 씨가 제 열쇠를 들고 오네요. 즐거웠습니다.
 
 **HANNA:** Mir auch, Herr Dr. Pohl. Einen schönen Tag.
 > 저도요, 폴 박사님. 좋은 하루 보내세요.
 
 ## Szene 4 — Kopierraum im Untergeschoss · 오전 아홉 시 사십 분, 은행 지하 복사실
 
-**HEIDI:** Frau Dr. Berger, entschuldigen Sie, aber ich muss Sie mal kurz bitten, mit nach unten zu kommen.
+**HEIDI:** Frau Dr. Berger, entschuldigen Sie, aber ich muss Sie kurz bitten, mit nach unten zu kommen.
 > 베르거 박사님, 죄송하지만 잠깐 아래로 같이 가 주셔야 해요.
 
-**HEIDI:** Die Compliance-Leiterin hat es ja angewiesen, und die Verfügung deckt Ihre Anwesenheit.
+**HEIDI:** Die Compliance-Leiterin hat es angewiesen, und die Verfügung deckt Ihre Anwesenheit.
 > 준법감시 책임자가 지시했고, 처분서가 당신의 참석을 뒷받침해요.
 
-**HANNA:** Ach so, ich verstehe. Dann bin ich nicht nur Kundin, sondern Zeugin?
+**HANNA:** Ich verstehe. Dann bin ich nicht nur Kundin, sondern Zeugin?
 > 알겠어요. 그럼 저는 고객이 아니라 입회인인가요?
 
 **HEIDI:** Genau, als Zeugin.
 > 맞아요, 입회인으로요.
 
-**HEIDI:** Ja. Das durfte ich Ihnen gestern nicht sagen, und in der Halle auch nicht.
-> 네. 어제는 말씀드릴 수 없었고, 로비에서도 안 됐어요.
+**HEIDI:** Das durfte ich Ihnen gestern nicht sagen, und in der Halle auch nicht.
+> 어제는 말씀드릴 수 없었고, 로비에서도 안 됐어요.
 
-**HEIDI:** Ich bin ja sehr aufgeregt, verzeihen Sie. So etwas habe ich noch nie gemacht.
+**HEIDI:** Ich bin sehr aufgeregt, verzeihen Sie. So etwas habe ich noch nie gemacht.
 > 너무 긴장돼서 죄송해요. 이런 건 처음이에요.
 
-**HANNA:** Das merkt man Ihnen doch nicht an, und ich bin dankbar für Ihre Verantwortung.
+**HANNA:** Das merkt man Ihnen nicht an, und ich bin dankbar für Ihre Verantwortung.
 > 티가 안 나요, 책임을 져 주셔서 고맙습니다.
 
 **HANNA:** Was genau müssen wir tun?
 > 정확히 뭘 해야 하죠?
 
-**HEIDI:** Der Herr ist ja mit dem Ordner aus dem Fach in die Einsichtskabine gegangen.
+**HEIDI:** Der Herr ist mit dem Ordner aus dem Fach in die Einsichtskabine gegangen.
 > 그분이 금고에서 꺼낸 파일철을 들고 열람 부스로 들어갔어요.
 
-**HANNA:** Ach so, in die Kabine?
-> 아, 열람 부스로요?
+**HANNA:** In die Kabine?
+> 열람 부스로요?
 
-**HEIDI:** Eben, vor zwei Minuten, hat sein Telefon geklingelt, und er ist nach oben ins Foyer gegangen, weil unten kein Empfang ist.
-> 방금, 이 분 전에 그분 전화가 울려서, 아래는 신호가 안 잡혀 위 로비로 올라갔어요.
+**HEIDI:** Vor zwei Minuten, hat sein Telefon geklingelt, und er ist nach oben ins Foyer gegangen, weil unten kein Empfang ist.
+> 이 분 전에 그분 전화가 울려서, 아래는 신호가 안 잡혀 위 로비로 올라갔어요.
 
-**HANNA:** Moment, der Ordner liegt jetzt unbeaufsichtigt in der Kabine?
-> 잠깐만요, 파일철이 지금 부스에 방치돼 있다고요?
+**HANNA:** Der Ordner liegt jetzt unbeaufsichtigt in der Kabine?
+> 파일철이 지금 부스에 방치돼 있다고요?
 
-**HEIDI:** Ja, aber nur für wenige Minuten.
-> 네, 하지만 몇 분뿐이에요.
+**HEIDI:** Aber nur für wenige Minuten.
+> 하지만 몇 분뿐이에요.
 
-**HEIDI:** Er liegt auf dem Tisch. Die Kabine hat ja einen Bankschlüssel, aus Sicherheitsgründen.
+**HEIDI:** Er liegt auf dem Tisch. Die Kabine hat einen Bankschlüssel, aus Sicherheitsgründen.
 > 책상 위에 있어요. 부스에는 보안상 은행 열쇠가 있고요.
 
-**HEIDI:** Die Verfügung erlaubt uns ja, bis zu drei Seiten zu kopieren. Wir versiegeln die Kopien und übergeben sie der zuständigen Behörde.
+**HEIDI:** Die Verfügung erlaubt uns, bis zu drei Seiten zu kopieren. Wir versiegeln die Kopien und übergeben sie der zuständigen Behörde.
 > 처분서는 최대 세 쪽까지 복사해도 된다고 허용해요. 사본은 봉인해서 담당 기관에 넘기고요.
 
 **HANNA:** Und die Compliance-Leiterin? Ist sie hier?
 > 준법감시 책임자는요? 여기 계세요?
 
-**HEIDI:** Sie steht draußen vor der Tür und hält Wache. Sie unterschreibt das Protokoll, ich auch, und Sie ja als Zeugin ebenfalls.
+**HEIDI:** Sie steht draußen vor der Tür und hält Wache. Sie unterschreibt das Protokoll, ich auch, und Sie als Zeugin ebenfalls.
 > 문밖에서 망을 보고 계세요. 그분이 기록에 서명하고, 저도, 입회인인 당신도 서명해요.
 
-**HEIDI:** Bitte lesen Sie genau, was Sie unterschreiben.
+**HEIDI:** Bitte lesen Sie sorgfältig, was Sie unterschreiben.
 > 서명하기 전에 꼼꼼히 읽어 주세요.
 
-**HANNA:** Das hatte ich ohnehin vor. Na, fangen wir an, die Zeit läuft.
+**HANNA:** Das hatte ich ohnehin vor. Fangen wir an, die Zeit läuft.
 > 어차피 그럴 생각이었어요. 시작하죠, 시간이 가요.
 
-**HEIDI:** Also, es ist neun Uhr dreiundvierzig. Ich öffne die Kabine.
+**HEIDI:** Es ist neun Uhr dreiundvierzig. Ich öffne die Kabine.
 > 아홉 시 사십삼 분이에요. 부스를 열게요.
 
 **HANNA:** Neun Uhr dreiundvierzig, notiert.
 > 아홉 시 사십삼 분, 적었어요.
 
-**HANNA:** Ach, ich sehe den Ordner: grau, roter Rücken, und mehrere Blätter, vergilbt an den Rändern.
+**HANNA:** Ich sehe den Ordner: grau, roter Rücken, und mehrere Blätter, vergilbt an den Rändern.
 > 파일철이 보여요. 회색에 빨간 등, 가장자리가 누렇게 바랜 종이 몇 장이요.
 
-**HEIDI:** Die Blätter sind eng mit Zahlen beschrieben. Ich lese nichts, ich kopiere eben nur.
+**HEIDI:** Die Blätter sind eng mit Zahlen beschrieben. Ich lese nichts, ich kopiere nur.
 > 종이에 숫자가 빽빽해요. 읽지 않고 복사만 할게요.
 
-**HEIDI:** Es sind die ersten drei Seiten, wie in der Verfügung steht. Mehr darf ich ja nicht.
+**HEIDI:** Es sind die ersten drei Seiten, wie in der Verfügung steht. Mehr darf ich nicht.
 > 처분서에 쓰인 대로 처음 세 쪽이에요. 그 이상은 안 돼요.
 
-**HANNA:** Genau so ist es richtig. Wir legen die Blätter in derselben Reihenfolge zurück. Und fassen Sie sie bitte nur an den Rändern an.
+**HANNA:** So ist es richtig. Wir legen die Blätter in derselben Reihenfolge zurück. Und fassen Sie sie bitte nur an den Rändern an.
 > 그게 맞아요. 종이를 같은 순서로 되돌려 놓아야 해요. 그리고 가장자리만 만져 주세요.
 
 **HEIDI:** Ja, ich habe mir die Lage gemerkt, die Ecken waren bündig. Die erste Kopie ist fertig. Moment, das Gerät rattert so laut.
 > 네, 위치를 기억해 뒀어요, 모서리가 가지런했거든요. 첫 장 복사 끝났어요. 잠깐, 기계가 너무 시끄럽네요.
 
-**HANNA:** Ich helfe mal beim Ordnen. Dritte Seite, dann alles in den Umschlag?
+**HANNA:** Ich helfe beim Ordnen. Dritte Seite, dann alles in den Umschlag?
 > 정리를 도울게요. 세 번째 장 하고, 전부 봉투에 넣나요?
 
-**HEIDI:** Ja, ich versiegle ihn mit dem Bankstempel und schreibe Datum und Uhrzeit auf das Siegel.
-> 네, 은행 도장으로 봉인하고 봉인에 날짜와 시각을 적어요.
+**HEIDI:** Ich versiegle ihn mit dem Bankstempel und schreibe Datum und Uhrzeit auf das Siegel.
+> 은행 도장으로 봉인하고 봉인에 날짜와 시각을 적어요.
 
 **HEIDI:** Also, wir alle drei unterschreiben quer über der Klebekante. Neun Uhr neunundvierzig, fertig.
 > 우리 셋이 접착면을 가로질러 서명해요. 아홉 시 사십구 분, 끝났어요.
 
-**HANNA:** Danke, Frau Brunner. Das war ja professionell.
+**HANNA:** Danke, Frau Brunner. Das war professionell.
 > 고맙습니다, 브루너 씨. 정말 전문가다웠어요.
 
-**HEIDI:** Ich zittere noch, aber es ist ja richtig, was wir tun. Bitte gehen Sie jetzt, ich muss den Raum wieder herrichten.
+**HEIDI:** Ich zittere noch, aber es ist richtig, was wir tun. Bitte gehen Sie jetzt, ich muss den Raum wieder herrichten.
 > 아직 떨리지만, 우리가 하는 일은 옳아요. 이제 나가 주세요, 방을 다시 정리해야 해요.
 
 ## Szene 5 — Kundenhalle und Café · 오전 열 시 전후, 봉투 인계
@@ -365,31 +365,31 @@
 **HEIDI:** Hier ist der Umschlag, Frau Becker. Ich darf Sie jetzt so nennen, denn ich weiß, dass das nicht Ihr richtiger Name ist.
 > 여기 봉투예요, 베커 씨. 이제 그렇게 불러도 되죠, 그게 진짜 이름이 아니라는 걸 아니까요.
 
-**HEIDI:** Das hat mir die Compliance-Leiterin ja nach dem Ende gesagt.
+**HEIDI:** Das hat mir die Compliance-Leiterin nach dem Ende gesagt.
 > 준법감시 책임자가 끝난 뒤에 말해 줬거든요.
 
 **HANNA:** Dann schulde ich Ihnen eine Erklärung.
 > 그럼 설명을 드려야겠네요.
 
-**HEIDI:** Ach, das ist doch nicht nötig.
-> 어머, 그럴 필요 없어요.
+**HEIDI:** Das ist nicht nötig.
+> 그럴 필요 없어요.
 
-**HANNA:** Ja, ich heiße Hanna Becker, und ich arbeite für eine deutsche Bundesbehörde.
-> 네, 제 이름은 한나 베커이고 독일 연방 기관에서 일해요.
+**HANNA:** Ich heiße Hanna Becker, und ich arbeite für eine deutsche Bundesbehörde.
+> 제 이름은 한나 베커이고 독일 연방 기관에서 일해요.
 
-**HEIDI:** Ach, eine Bundesbehörde?
-> 어머, 연방 기관이요?
+**HEIDI:** Eine Bundesbehörde?
+> 연방 기관이요?
 
-**HANNA:** «Frau Dr. Berger» war eben eine Rolle. Ich lege sie jetzt ab, und es tut mir leid.
+**HANNA:** «Frau Dr. Berger» war eine Rolle. Ich lege sie jetzt ab, und es tut mir leid.
 > «베르거 박사»는 역할이었어요. 이제 그 역할을 벗겠습니다, 죄송해요.
 
-**HEIDI:** Ehrlich gesagt, ich war wütend, als ich es erfuhr.
-> 솔직히 알았을 땐 화가 났어요.
+**HEIDI:** Ich war wütend, als ich es erfuhr.
+> 알았을 땐 화가 났어요.
 
-**HEIDI:** Dann dachte ich mir: Ich habe Ihnen ja nichts gegeben, was ich nicht auch einem Gericht geben würde.
+**HEIDI:** Dann dachte ich mir: Ich habe Ihnen nichts gegeben, was ich nicht auch einem Gericht geben würde.
 > 그러다 생각했죠. 법원에도 줄 수 있는 것 외엔 아무것도 드리지 않았다고요.
 
-**HEIDI:** Das beruhigt mich schon.
+**HEIDI:** Das beruhigt mich.
 > 그래서 마음이 놓여요.
 
 **HANNA:** Das freut mich zu hören.
@@ -398,46 +398,46 @@
 **HANNA:** Sie haben nichts getan, was gegen Ihre Pflichten verstieß. Ihre Hilfe war echt. Die Rolle war nur ein Mittel, um ins Gespräch zu kommen.
 > 당신 의무에 어긋난 일은 하나도 하지 않았어요. 도움은 진심이었고, 역할은 대화를 시작하기 위한 수단일 뿐이었어요.
 
-**HANNA:** Ich sorge schon dafür, dass Ihr Name nirgends auftaucht.
+**HANNA:** Ich sorge dafür, dass Ihr Name nirgends auftaucht.
 > 당신 이름이 어디에도 나오지 않게 하겠습니다.
 
-**HEIDI:** Danke. Der Herr kommt ja gleich zurück, um den Ordner wieder einzuschließen. Ich muss hinunter, bevor er etwas merkt.
+**HEIDI:** Danke. Der Herr kommt gleich zurück, um den Ordner wieder einzuschließen. Ich muss hinunter, bevor er etwas merkt.
 > 감사해요. 그분이 곧 파일철을 다시 넣으러 돌아와요. 눈치채기 전에 내려가야 해요.
 
-**JUDITH:** Gut, danke, Frau Brunner, wir nehmen den Umschlag in Empfang.
+**JUDITH:** Danke, Frau Brunner, wir nehmen den Umschlag in Empfang.
 > 고맙습니다, 브루너 씨, 봉투는 저희가 받겠습니다.
 
-**JUDITH:** Hanna, gibst du mir mal das Siegel? Ich schreibe die Übergabe ins Protokoll. Nur so bleibt die Kette lückenlos.
+**JUDITH:** Hanna, gibst du mir das Siegel? Ich schreibe die Übergabe ins Protokoll. Nur so bleibt die Kette lückenlos.
 > 한나, 봉인을 줄래? 인계를 기록에 적을게. 그래야 증거 사슬이 끊기지 않아.
 
-**HANNA:** Hier, bitte. Das Siegel ist ja unversehrt, Datum und Uhrzeit stehen drauf. Alle drei Unterschriften sind quer über die Klebekante gesetzt.
+**HANNA:** Hier, bitte. Das Siegel ist unversehrt, Datum und Uhrzeit stehen drauf. Alle drei Unterschriften sind quer über die Klebekante gesetzt.
 > 여기. 봉인은 멀쩡하고 날짜와 시각이 적혀 있어. 서명 세 개 모두 접착면을 가로질러 있어.
 
-**JUDITH:** Moment, ich prüfe kurz, ob alle lesbar sind und das Siegel nirgends Risse hat.
-> 잠깐, 서명이 다 읽히는지, 봉인에 갈라진 곳은 없는지 볼게.
+**JUDITH:** Ich prüfe kurz, ob alle lesbar sind und das Siegel nirgends Risse hat.
+> 서명이 다 읽히는지, 봉인에 갈라진 곳은 없는지 볼게.
 
-**HANNA:** Sieh nach. Heidis Unterschrift ist halt die schwächste, sie hat noch gezittert.
+**HANNA:** Sieh nach. Heidis Unterschrift ist die schwächste, sie hat noch gezittert.
 > 확인해 봐. 하이디의 서명이 제일 약해, 아직 떨고 있었거든.
 
-**JUDITH:** Perfekt. Umschlag übernommen um zehn Uhr zwei. Ich öffne ihn also erst bei der Kantonspolizei, im Beisein einer Beamtin.
+**JUDITH:** Perfekt. Umschlag übernommen um zehn Uhr zwei. Ich öffne ihn erst bei der Kantonspolizei, im Beisein einer Beamtin.
 > 완벽해. 봉투 인수 시각 열 시 이 분. 칸톤 경찰서에서, 경찰관이 있는 자리에서만 열 거야.
 
-**JUDITH:** So kann später doch niemand zweifeln.
+**JUDITH:** So kann später niemand zweifeln.
 > 그러면 나중에 아무도 의심할 수 없지.
 
-**HANNA:** Dann gehen wir. Der Notar kommt gleich heraus. Ich möchte ja nicht auf der Straße stehen, wenn er mich noch einmal sieht.
+**HANNA:** Dann gehen wir. Der Notar kommt gleich heraus. Ich möchte nicht auf der Straße stehen, wenn er mich noch einmal sieht.
 > 그럼 가자. 공증인이 곧 나올 거야. 그가 날 다시 볼 때 길에 서 있고 싶지 않아.
 
 **JUDITH:** Dritter Stock, Kommissarin Gerber wartet schon.
 > 삼층에서 게르버 경감이 기다려.
 
-**JUDITH:** Hast du die Nummern schon gesehen?
-> 첫 장의 숫자들은 이미 봤어?
+**JUDITH:** Hast du die Nummern gesehen?
+> 첫 장의 숫자들은 봤어?
 
-**JUDITH:** Ich konnte nicht hinschauen, ich habe ja nur auf die Uhr geachtet.
+**JUDITH:** Ich konnte nicht hinschauen, ich habe nur auf die Uhr geachtet.
 > 난 시계 보느라 볼 수가 없었어.
 
-**HANNA:** Nur flüchtig, ja. Es sind mehrere Zahlenreihen, nichts, was wie ein Name aussieht.
+**HANNA:** Nur flüchtig. Es sind mehrere Zahlenreihen, nichts, was wie ein Name aussieht.
 > 잠깐만 봤어. 숫자 줄이 여러 개고, 이름처럼 보이는 건 없어.
 
 **HANNA:** Aber das ist doch keine gewöhnliche Liste, da bin ich sicher.

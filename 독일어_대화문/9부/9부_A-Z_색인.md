@@ -1,6 +1,6 @@
 # 9부 A–Z 색인 (Schlüsselausdrücke)
 
-총 219개 표현 · 알파벳순
+총 215개 표현 · 알파벳순
 
 
 ## A
@@ -73,9 +73,7 @@
 | den Bahnsteig wechseln | 승강장을 바꾸다 | 10 |
 | den Dienstweg einhalten | 공식 경로를 지키다 | 4,15 |
 | den Durchsuchungsbeschluss übergeben | 수색 영장을 전달하다 | 15 |
-| den Fahrschein entwerten | 승차권을 개표하다 | 2 |
 | den Kreis klein halten | 아는 사람의 범위를 좁게 유지하다 | 10 |
-| den Rückzugsweg sichern | 퇴로를 확보하다 | 1 |
 | den Überblick über die Zeit verlieren | 시간 감각을 잃다 | 8 |
 | die dienstliche Anhörung | 직무 청문 | 3 |
 | der Dienstweg | 공식 경로(지휘 계통) | 8 |
@@ -110,7 +108,6 @@
 | etwas ins Protokoll aufnehmen | ~를 조서에 넣다 | 9 |
 | etwas nicht belegen können | 어떤 것을 증거로 뒷받침할 수 없다 | 11 |
 | etwas notieren | 기록해 두다 | 8 |
-| etwas ohne Rezept bekommen | 처방전 없이 받다 | 1 |
 | etwas schwarz auf weiß finden | 무언가를 문서로 확인하다 | 13 |
 | etwas zur Anzeige bringen | 고발하다 | 7 |
 | etwas zur Kenntnis nehmen | 인지하다, 접수하다 | 2 |
@@ -175,7 +172,6 @@
 | jemandem ausweichen | ~를 피하다 | 8 |
 | jemandem den Rücken decken | 후방을 엄호하다, 뒤를 봐 주다 | 1 |
 | jemandem den Weg versperren | 누군가의 길을 막다 | 6 |
-| jemandem die Stimme versagt | 목소리가 안 나오다 | 1 |
 | jemandem folgen / beschattet werden | 누군가를 미행하다 / 미행당하다 | 10 |
 | jemandem verzeihen | 누군가를 용서하다 | 11 |
 | jemanden belasten | 누군가를 불리하게 만들다(혐의를 씌우다) | 5 |
@@ -240,7 +236,7 @@
 
 | Deutsch | 한국어 | 화 |
 |---|---|---|
-| die Quelle führen | 정보원을 관리하다 | 1 |
+| die Quellenführung | 정보원 담당(관리) | 1 |
 | Quellenkritik üben | 사료(출처) 비판을 하다 | 13 |
 | die Quittung für den Empfang | 수령 확인서(영수증) | 4 |
 
@@ -257,6 +253,7 @@
 | eine rote Fahne | 위험 신호 | 5 |
 | eine Route durch Umwege prüfen | 우회로를 이용해 경로를 점검하다 | 10 |
 | eine Rückstellprobe aufbewahren | 보관용 시료를 보존하다 | 9 |
+| der Rückzugsweg | 퇴로 | 1 |
 
 ## S
 
@@ -270,7 +267,7 @@
 | sich Sorgen machen | 걱정하다 | 11 |
 | die Spuren einer Fadenheftung | 실제본의 흔적 | 2 |
 | die Spuren verwischen | 흔적을 지우다 | 4 |
-| die Spurensicherung rufen | 감식팀을 부르다 | 1 |
+| die Spurensicherung | 감식팀 | 1 |
 | der Stifter | (신탁) 설정자, 설립자 | 12 |
 | stimmt so | 잔돈은 괜찮아요(팁을 포함해 맞게 내다) | 6 |
 
@@ -278,7 +275,6 @@
 
 | Deutsch | 한국어 | 화 |
 |---|---|---|
-| der Tarifbereich | (대중교통의) 요금 구역 | 2 |
 | ein Tauschgeschäft | 맞바꾸기 거래 | 8 |
 | der Treugeber | 신탁 설정자 | 13 |
 | der Treuhänder / die Treuhänderin | 수탁자 | 12 |
@@ -306,7 +302,7 @@
 | die Verkehrsdaten auswerten | 통신 기록(접속 기록)을 분석하다 | 5 |
 | der Verlust von Verschlusssachen | 비밀 문서의 상실 | 3 |
 | die Verpflichtungserklärung unterschreiben | 서약서에 서명하다 | 10,11 |
-| die Verschlusssache einstufen | 비밀 문서로 등급을 매기다 | 2 |
+| die Verschlusssache | 비밀 문서 | 2 |
 | die Verschwiegenheit gegenüber Mandanten | 의뢰인에 대한 비밀유지 | 12 |
 | Versetz dich noch einmal in dieses Zimmer. | 그 방으로 다시 돌아가 보세요. | 11 |
 | eine Verständigung treffen | 합의(양형 거래)를 맺다 | 14 |

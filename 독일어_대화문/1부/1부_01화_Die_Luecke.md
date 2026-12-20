@@ -19,34 +19,34 @@
 
 ## Szene 1 — Magazin, Stasi-Unterlagen-Archiv Lichtenberg · 베를린 리히텐베르크 보관소 서고, 수요일 아침
 
-**INES:** Tobias, kannst du mal bitte kommen?
-> 토비아스, 잠깐 와 줄래요?
+**INES:** Tobias, kannst du bitte kommen?
+> 토비아스, 와 줄래요?
 
-**TOBIAS:** Klar, Ines, ich bin gleich bei dir. Ich sortiere nur noch schnell die Bestellzettel für die Lesesaalausleihe.
-> 물론이죠, 이네스, 곧 갈게요. 열람실 대출 신청서만 얼른 정리하고요.
+**TOBIAS:** Ich komme gleich, Ines. Ich sortiere nur noch schnell die Bestellzettel für die Lesesaalausleihe.
+> 곧 갈게요, 이네스. 열람실 대출 신청서만 얼른 정리하고요.
 
-**INES:** Danke. Ich stehe hier im Gang C schon seit zwanzig Minuten und komme einfach nicht weiter.
-> 고마워요. 저는 C 통로에서 벌써 이십 분째 서 있는데 도무지 진도가 안 나가요.
+**INES:** Danke. Ich stehe hier im Gang C seit zwanzig Minuten und komme nicht weiter.
+> 고마워요. 저는 C 통로에서 이십 분째 서 있는데 진도가 안 나가요.
 
-**TOBIAS:** Ach so? Woran hängt es denn?
-> 아, 그래요? 뭐가 문제인데요?
+**TOBIAS:** Wie bitte? Woran hängt es?
+> 네? 뭐가 문제인데요?
 
-**INES:** Wir machen ja gerade die jährliche Bestandsprüfung. Auf meiner Liste muss hier eine Akte stehen.
-> 지금 연례 재고 조사 중이잖아요. 제 목록에는 여기 서류가 하나 있어야 해요.
+**INES:** Wir machen gerade die jährliche Bestandsprüfung. Auf meiner Liste muss hier eine Akte stehen.
+> 지금 연례 재고 조사 중이에요. 제 목록에는 여기 서류가 하나 있어야 해요.
 
-**TOBIAS:** Welche denn?
+**TOBIAS:** Welche?
 > 어떤 건데요?
 
-**INES:** Die Nummer 4471 aus dem Jahrgang 68. Aber im Regal ist sie halt nicht.
+**INES:** Die Nummer 4471 aus dem Jahrgang 68. Aber im Regal steht sie nicht.
 > 68년도 4471번이요. 그런데 서가에 없어요.
 
 **TOBIAS:** Dann steht sie wahrscheinlich nur falsch einsortiert zwei Regale weiter.
 > 그럼 아마 두 칸 옆에 잘못 꽂혀 있겠죠.
 
-**TOBIAS:** Das passiert doch ständig.
-> 그런 일은 늘 있잖아요.
+**TOBIAS:** Das passiert ständig.
+> 그런 일은 늘 있죠.
 
-**INES:** Das habe ich zuerst auch gedacht, also habe ich die ganze Reihe von vorn bis hinten durchgesehen.
+**INES:** Das habe ich zuerst auch gedacht, deshalb habe ich die ganze Reihe von vorn bis hinten durchgesehen.
 > 저도 처음엔 그렇게 생각했어요, 그래서 그 줄 전체를 앞에서 뒤까지 확인했고요.
 
 **TOBIAS:** Und? Nichts?
@@ -58,8 +58,8 @@
 **TOBIAS:** Hm, das ist komisch. Hast du schon im Findbuch nachgeschaut?
 > 음, 이상하네요. 색인집은 이미 봤어요?
 
-**TOBIAS:** Vielleicht wurde die Akte ja umsigniert.
-> 혹시 서류 번호가 바뀐 건지도 모르잖아요.
+**TOBIAS:** Vielleicht wurde die Akte umsigniert.
+> 혹시 서류 번호가 바뀐 건지도 몰라요.
 
 **INES:** Das ist mein nächster Schritt. Ich gehe jetzt in mein Büro und prüfe die Kartei.
 > 그게 제 다음 단계예요. 지금 제 사무실로 가서 카드 색인을 확인할게요.
@@ -67,25 +67,25 @@
 **INES:** Und du schaust bitte noch mal im Zwischenlager nach, ob dort ein Karton ohne Beschriftung steht.
 > 그리고 토비아스는 임시 보관실에 라벨 없는 상자가 있는지 한 번 더 봐 줘요.
 
-**TOBIAS:** Mache ich. Aber ich war da heute Morgen schon.
-> 그렇게 할게요. 그런데 오늘 아침에 이미 갔었어요.
+**TOBIAS:** Mache ich. Aber heute Morgen war ich dort.
+> 그렇게 할게요. 그런데 오늘 아침에 갔었어요.
 
-**TOBIAS:** Da war eigentlich nichts Auffälliges.
-> 눈에 띄는 건 사실 없었어요.
+**TOBIAS:** Da war nichts Auffälliges.
+> 눈에 띄는 건 없었어요.
 
 **INES:** Trotzdem bitte noch einmal. Bei einer Akte aus diesem Bestand verlasse ich mich nicht auf »wird schon passen«.
 > 그래도 한 번 더 부탁해요. 이 소장 구역 서류라면 "어떻게든 맞겠지" 하고 넘어가고 싶지 않아요.
 
-**TOBIAS:** Soll ich mal die Fahrstuhlnische prüfen?
-> 승강기 옆 공간도 한번 볼까요?
+**TOBIAS:** Soll ich die Fahrstuhlnische prüfen?
+> 승강기 옆 공간도 볼까요?
 
-**TOBIAS:** Da stellen die Kollegen ja manchmal Kartons ab, wenn der Wagen zu voll ist.
+**TOBIAS:** Da stellen die Kollegen manchmal Kartons ab, wenn der Wagen zu voll ist.
 > 카트가 가득 차면 동료들이 거기에 상자를 놓아 두기도 하거든요.
 
-**INES:** Ja, bitte auch dort. Und schreib auf, was du findest, mit Uhrzeit.
-> 네, 거기도요. 그리고 찾은 건 시각과 함께 적어 둬요.
+**INES:** Bitte auch dort. Und schreib auf, was du findest, mit Uhrzeit.
+> 거기도 부탁해요. 그리고 찾은 건 시각과 함께 적어 둬요.
 
-**TOBIAS:** Mit Uhrzeit? Wozu denn?
+**TOBIAS:** Mit Uhrzeit? Wozu?
 > 시각까지요? 왜요?
 
 **INES:** Damit wir später nachvollziehen können, wer wo gewesen ist.
@@ -94,24 +94,24 @@
 **TOBIAS:** In Ordnung. Entschuldige, wenn ich nervös klinge. Ich habe heute halt nur schlecht geschlafen.
 > 알겠어요. 제가 불안해 보이면 미안해요. 오늘 잠을 잘 못 잤어요.
 
-**INES:** Das ist doch kein Problem. Sag mir Bescheid, sobald du etwas findest.
+**INES:** Das ist kein Problem. Sag mir Bescheid, sobald du etwas findest.
 > 괜찮아요. 뭔가 찾으면 바로 알려 줘요.
 
 **TOBIAS:** Auch bei einer Kleinigkeit?
 > 아주 사소한 거라도요?
 
-**INES:** Gerade dann. Ich will doch alles wissen.
+**INES:** Gerade dann. Ich will alles wissen.
 > 오히려 그럴 때요. 전부 알고 싶거든요.
 
 ## Szene 2 — Büro von Ines · 이네스의 사무실, 같은 날 오전
 
-**INES:** Das gibt es doch nicht. Im Findbuch ist die Nummer 4471/68 auch nicht mehr verzeichnet.
+**INES:** Das gibt es nicht. Im Findbuch ist die Nummer 4471/68 auch nicht mehr verzeichnet.
 > 말도 안 돼. 색인집에도 4471/68이 더는 없어.
 
 **INES:** Die Zeile springt einfach auf 4472. Und die Karteikarte ist auch weg.
 > 줄이 그냥 4472로 건너뛰어. 게다가 카드도 사라졌어.
 
-**INES:** Man sieht im Kasten ja noch die Lücke. Die Nachbarkarten sind nach vorn gerutscht.
+**INES:** Man sieht im Kasten die Lücke noch. Die Nachbarkarten sind nach vorn gerutscht.
 > 상자 안에 빈자리가 그대로 보여. 이웃 카드들이 앞으로 밀려 있어.
 
 **INES:** Einen Ausleihvermerk gibt es auch nicht. Bei ordnungsgemäßer Entnahme stünden dort Name, Datum und Unterschrift.
@@ -129,20 +129,20 @@
 **INES:** Bei der Bestandsprüfung ist uns eine Akte aufgefallen.
 > 재고 조사 중에 서류 한 건이 눈에 띄었습니다.
 
-**KONRAD:** Was ist denn damit?
+**KONRAD:** Was ist damit?
 > 그 서류가 어떻다는 거죠?
 
 **INES:** Sie ist weder im Regal noch im Findbuch noch in der Kartei zu finden.
 > 서가에도 색인집에도 카드 색인에도 없습니다.
 
-**KONRAD:** Sie wurde also nicht nur verlegt?
+**KONRAD:** Sie wurde nicht nur verlegt?
 > 그러니까 단순히 잘못 놓인 게 아니라는 거군요?
 
-**KONRAD:** Also hat jemand die Spuren beseitigt.
-> 그러니까 누군가 흔적을 없앤 거네요.
+**KONRAD:** Dann hat jemand die Spuren beseitigt.
+> 그렇다면 누군가 흔적을 없앤 거네요.
 
-**INES:** Genau das befürchte ich.
-> 바로 그게 걱정됩니다.
+**INES:** Das befürchte ich.
+> 그게 걱정됩니다.
 
 **INES:** Und unsere Leitung will die Sache nicht an die große Glocke hängen.
 > 게다가 저희 기관장은 이 일을 크게 떠벌리지 않기를 원합니다.
@@ -150,10 +150,10 @@
 **INES:** Deshalb habe ich mich direkt an Sie gewandt.
 > 그래서 직접 귀하께 연락드렸습니다.
 
-**KONRAD:** Das war vernünftig. Der Bestand enthält ja auch Berichte über Kontakte nach Westberlin.
+**KONRAD:** Das war vernünftig. Der Bestand enthält auch Berichte über Kontakte nach Westberlin.
 > 현명하셨습니다. 그 소장 구역에는 서베를린과의 접촉 보고도 들어 있어요.
 
-**KONRAD:** Das berührt ja unsere Zuständigkeit im Rahmen der Amtshilfe.
+**KONRAD:** Das berührt unsere Zuständigkeit im Rahmen der Amtshilfe.
 > 그래서 직무공조의 틀에서 저희 소관과 닿습니다.
 
 **INES:** Dann darf ich Sie um eine Kollegin bitten, die sich mit Akten auskennt?
@@ -162,8 +162,8 @@
 **INES:** Ich will keine Fremden, die unsere Regale durchwühlen. Aber jemand muss sich halt ansehen, wie die Lücke entstanden ist.
 > 낯선 사람들이 서가를 뒤지는 건 원치 않습니다. 하지만 이 틈이 어떻게 생겼는지 봐 줄 사람이 필요합니다.
 
-**KONRAD:** Heute Nachmittag schicke ich also Hanna Becker.
-> 그럼 오늘 오후에 한나 베커를 보내겠습니다.
+**KONRAD:** Heute Nachmittag schicke ich deshalb Hanna Becker.
+> 그래서 오늘 오후에 한나 베커를 보내겠습니다.
 
 **INES:** Und wie ist sie so?
 > 어떤 분인가요?
@@ -171,30 +171,30 @@
 **KONRAD:** Gründlich, diskret und geduldig, auch mit Papier.
 > 꼼꼼하고 신중하고, 종이 앞에서도 인내심이 있는 사람입니다.
 
-**INES:** Das klingt genau richtig, Herr Weiß.
-> 딱 맞는 분 같네요, 바이스 씨.
+**INES:** Das klingt richtig, Herr Weiß.
+> 맞는 분 같네요, 바이스 씨.
 
 **KONRAD:** Gern geschehen. Dann bis heute Nachmittag.
 > 별말씀을요. 그럼 오늘 오후에 뵙죠.
 
 ## Szene 3 — BND-Zentrale, Büro von Konrad · BND 본부 콘라트의 사무실, 같은 날 정오 무렵
 
-**KONRAD:** Hanna, setz dich bitte. Das Telefonat mit dem Archiv habe ich schon hinter mir.
+**KONRAD:** Hanna, setz dich bitte. Das Telefonat mit dem Archiv habe ich hinter mir.
 > 한나, 앉아. 보관소와의 통화는 이미 마쳤어.
 
 **HANNA:** Dann bin ich ganz Ohr. Yusuf kommt übrigens mit, ich habe ihn gebeten.
 > 그럼 귀 기울여 듣겠습니다. 참, 유수프도 같이 와요, 제가 부탁했어요.
 
-**YUSUF:** Ich wollte nur mal wissen, ob es in Lichtenberg eine Kantine gibt.
+**YUSUF:** Ich wollte nur wissen, ob es in Lichtenberg eine Kantine gibt.
 > 저는 리히텐베르크에 구내식당이 있는지만 물어봤어요.
 
-**YUSUF:** Ich finde, Probleme löst man eben besser nach einem Mittagessen.
-> 문제는 기본적으로 점심을 먹고 나서 풀어야 더 잘 풀린다고 생각하거든요.
+**YUSUF:** Ich finde, Probleme löst man besser nach einem Mittagessen.
+> 문제는 점심을 먹고 나서 풀어야 더 잘 풀린다고 생각하거든요.
 
-**KONRAD:** Es gibt eine, Yusuf. Du wirst sie schon noch kennenlernen.
+**KONRAD:** Es gibt eine, Yusuf. Du wirst sie bald kennenlernen.
 > 있어, 유수프. 곧 알게 될 거야.
 
-**KONRAD:** Also, zuerst die Fakten: In Lichtenberg fehlt eine Akte, die 4471/68.
+**KONRAD:** Zuerst die Fakten: In Lichtenberg fehlt eine Akte, die 4471/68.
 > 먼저 사실부터: 리히텐베르크에서 서류 한 건, 4471/68이 사라졌어.
 
 **HANNA:** Fehlt sie im Regal?
@@ -203,16 +203,16 @@
 **KONRAD:** Im Regal, im Findbuch und in der Kartei, alles gleichzeitig.
 > 서가, 색인집, 카드 색인 전부 동시에.
 
-**YUSUF:** Die Akte ist also abgehauen und hat sich vorher noch selbst aus dem Telefonbuch gestrichen.
-> 그러니까 서류가 도망갔고, 도망가기 전에 전화번호부에서 스스로 이름까지 지웠다는 거네요.
+**YUSUF:** Die Akte ist abgehauen und hat sich vorher noch selbst aus dem Telefonbuch gestrichen.
+> 서류가 도망갔고, 도망가기 전에 전화번호부에서 스스로 이름까지 지웠다는 거네요.
 
-**YUSUF:** Das nenne ich mal einen Abgang.
+**YUSUF:** Das nenne ich einen Abgang.
 > 이게 바로 퇴장이죠.
 
-**HANNA:** Na danke, Yusuf. Konrad, wer weiß davon?
+**HANNA:** Danke, Yusuf. Konrad, wer weiß davon?
 > 고마워, 유수프. 콘라트, 이 일을 누가 알고 있죠?
 
-**HANNA:** Und wer hatte eigentlich zuletzt Zugriff?
+**HANNA:** Und wer hatte zuletzt Zugriff?
 > 그리고 마지막으로 접근한 사람은요?
 
 **KONRAD:** Bisher nur die Archivarin Ines Lorenz, ein Kollege aus dem Lesesaal und die Leitung.
@@ -221,25 +221,25 @@
 **KONRAD:** Die Leitung hat uns den Fall ja im Rahmen der Amtshilfe übergeben.
 > 기관장이 직무공조의 틀에서 우리에게 이 사건을 넘겼어.
 
-**HANNA:** Warum denn an uns?
+**HANNA:** Warum an uns?
 > 왜 하필 우리한테요?
 
-**KONRAD:** Sie weiß ja nicht, ob es ein Diebstahl, ein Versehen oder ein Eingriff von innen ist.
+**KONRAD:** Sie weiß nicht, ob es ein Diebstahl, ein Versehen oder ein Eingriff von innen ist.
 > 도난인지 실수인지 내부의 개입인지 모르니까.
 
-**KONRAD:** Und sie will die Sache eben nicht an die große Glocke hängen.
+**KONRAD:** Und sie will die Sache nicht an die große Glocke hängen.
 > 그리고 이 일을 크게 떠벌리고 싶어 하지도 않고.
 
-**HANNA:** Und was wissen wir eigentlich über den Inhalt der Akte?
+**HANNA:** Und was wissen wir über den Inhalt der Akte?
 > 그럼 서류 내용에 대해선 뭘 알고 있나요?
 
 **HANNA:** Wenn ich eine Lücke untersuche, möchte ich schon wissen, was dort gestanden haben könnte.
 > 틈을 조사하려면, 거기에 뭐가 있었을지는 알아야 하니까요.
 
-**KONRAD:** Das ist ja der unangenehme Teil. Wir wissen es nicht.
+**KONRAD:** Das ist der unangenehme Teil. Wir wissen es nicht.
 > 그게 껄끄러운 부분이야. 우리도 몰라.
 
-**KONRAD:** Ohne Karteikarte gibt es eben keinen Titel und keinen Verfasser.
+**KONRAD:** Ohne Karteikarte gibt es keinen Titel und keinen Verfasser.
 > 카드가 없으니 제목도 작성자도 없어.
 
 **HANNA:** Gar nichts?
@@ -251,7 +251,7 @@
 **YUSUF:** Dann haben wir eine Nummer ohne Inhalt. Und vermutlich sucht jemand den Inhalt ohne die Nummer.
 > 그럼 내용 없는 번호가 있는 거고, 아마 누군가는 번호 없이 내용을 찾겠죠.
 
-**YUSUF:** Das ist ja schon Kafka.
+**YUSUF:** Das ist fast Kafka.
 > 이건 거의 카프카네요.
 
 **KONRAD:** Fast. Bei Kafka verlieren die Leute ja nur ihre Akten. Hier fehlt auch der Beweis, dass es sie je gab.
@@ -260,19 +260,19 @@
 **KONRAD:** Hanna, ich möchte, dass du dir das heute Nachmittag mal ansiehst. Still, ohne dass der Lesesaal etwas merkt.
 > 한나, 오늘 오후에 가서 확인해 줘. 조용히, 열람실이 눈치채지 못하게.
 
-**HANNA:** Klar, mache ich.
-> 물론이죠, 그럴게요.
+**HANNA:** Mache ich.
+> 그럴게요.
 
 **HANNA:** Verstanden. Ich nehme mir Ines Lorenz als Ansprechpartnerin.
 > 알겠습니다. 이네스 로렌츠를 담당자로 삼을게요.
 
-**HANNA:** Ich gleiche erst mal das Findbuch ab.
+**HANNA:** Ich gleiche zuerst das Findbuch ab.
 > 먼저 색인집부터 대조할게요.
 
 **YUSUF:** Und wenn sie nie wieder auftaucht?
 > 끝내 안 나타나면요?
 
-**YUSUF:** Dann müssen wir ja erklären, wie man etwas sucht, das offiziell nie existiert hat.
+**YUSUF:** Dann müssen wir erklären, wie man etwas sucht, das offiziell nie existiert hat.
 > 그럼 공식적으로 존재한 적 없는 걸 어떻게 찾는지 설명해야 해요.
 
 **HANNA:** Dann suchen wir eben den Menschen, der sie hat verschwinden lassen.

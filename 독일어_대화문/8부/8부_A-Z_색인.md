@@ -15,9 +15,8 @@
 | die Anfrage abweisen | 문의를 거절하다 | 6 |
 | Angaben zur Person machen | 인적 사항을 진술하다 | 10 |
 | auf dem Dienstweg geltend machen | 업무 경로로 주장·제기하다 | 15 |
-| auf den Dienstweg gehen | 업무 경로를 따라 진행되다 | 14 |
 | sich auf Dokumente statt auf Zusagen verlassen | 약속이 아니라 문서에 의지하다 | 9 |
-| sich auf eine Weisung berufen | 지시를 근거로 내세우다 | 15 |
+| sich auf eine Vorgabe berufen | 지침을 근거로 내세우다 | 15 |
 | auf sein Recht zu schweigen berufen | 묵비권을 행사하다 | 10 |
 | auf Zeit spielen | 시간을 끌다 | 11 |
 | die Auflagen erfüllen | (석방) 조건을 이행하다 | 13 |
@@ -36,6 +35,7 @@
 | der Beipackzettel | 복용 설명서 | 2 |
 | berufsbegleitend promovieren | 일하면서 박사 학위를 밟다 | 2 |
 | der Beschatter | 미행자 | 3 |
+| Bescheid geben | 알려 주다 | 2 |
 | ein Bestätigungsprotokoll vereinbaren | 확인 프로토콜을 약속하다 | 9 |
 | eine Besuchsgenehmigung erteilen | 접견 허가를 내주다 | 12 |
 | Beteiligung statt bloßer Zeugenschaft | 단순 목격이 아닌 가담 | 4 |
@@ -48,7 +48,6 @@
 
 | Deutsch | 한국어 | 화 |
 |---|---|---|
-| die Datenveränderung | 데이터 변조(형법 제303a조) | 14 |
 | dem Dienstgeheimnis unterliegen | 직무상 비밀에 해당하다 | 12 |
 | dem Haftrichter vorgeführt werden | 영장 판사 앞에 인치되다 | 10 |
 | den Beweiswert mindern | 증명력을 떨어뜨리다 | 4 |
@@ -56,9 +55,9 @@
 | den Fahrschein entwerten | 승차권을 개찰하다 | 3 |
 | den Haftbefehl aufheben | 구속영장을 취소하다 | 13 |
 | den Hashwert vergleichen | 해시 값을 비교하다 | 8 |
-| den Kreis verengen | 범위를 좁히다 | 14 |
 | den Namen laut vorlesen | 이름을 소리 내어 읽다 | 7 |
 | den Platz tauschen | 자리를 바꾸다 | 4 |
+| den Raum reservieren | 방을 예약하다 | 14 |
 | den Schlüssel übergeben | 열쇠를 넘기다 | 7 |
 | den Schreibblocker verwenden | 쓰기 방지 장치를 사용하다 | 8 |
 | den Termin annehmen | 약속을 받아들이다 | 2 |
@@ -79,7 +78,6 @@
 | einen besseren Preis machen | 더 좋은 가격을 제시하다 | 5 |
 | einen Haftbefehl erlassen | 체포영장을 발부하다 | 10 |
 | einen Herausgabeantrag stellen | 인도 신청을 하다 | 8 |
-| einen Raum reservieren | 방을 예약하다 | 14 |
 | einen sauberen Bruch machen | 깔끔하게 따돌리다(경로를 끊다) | 3 |
 | einen Termin bei jemandem haben | ~와 약속이 있다 | 1 |
 | einen unabhängigen Gutachter hinzuziehen | 독립된 감정인을 참여시키다 | 8 |
@@ -100,7 +98,6 @@
 | Deutsch | 한국어 | 화 |
 |---|---|---|
 | eine Falle stellen | 함정을 놓다 | 11,14 |
-| die Fassung variieren | 판본을 변형하다 | 14 |
 | feilschen | 흥정하다 | 5 |
 | die Findbücher durchsehen | 검색 도구(목록)를 살펴보다 | 5 |
 | Fingerabdrücke vermeiden | 지문을 남기지 않다 | 4 |
@@ -115,7 +112,6 @@
 
 | Deutsch | 한국어 | 화 |
 |---|---|---|
-| die Gästemeldung | 숙박자 신고 | 2 |
 | ein Gedächtnisprotokoll anfertigen | 기억 기록을 작성하다 | 14 |
 | eine Gegenfrage stellen | 되묻다 | 11 |
 | gelöschte Dateien wiederherstellen | 삭제된 파일을 복구하다 | 8 |
@@ -150,6 +146,7 @@
 | in der Zentralkartei suchen | 중앙 색인에서 찾다 | 1 |
 | in einem Verfahren verwertbar sein | 절차에서 증거로 쓸 수 있다 | 8 |
 | das Internetarchiv | 인터넷 아카이브 | 5 |
+| Ist das möglich? | 가능할까요? | 2 |
 
 ## J
 
@@ -170,9 +167,10 @@
 | die Kaution bar bezahlen | 보증금을 현금으로 내다 | 7 |
 | kein Blick nach hinten | 뒤돌아보지 않기 | 3 |
 | keine diplomatische Immunität genießen | 외교 면책이 없다 | 9 |
+| keine Spuren hinterlassen | 흔적을 남기지 않다 | 14 |
 | die konsularische Vertretung benachrichtigen | 영사 대표부에 통지하다 | 10 |
 | ein Konto mit Vollzugriff | 전체 접근 권한이 있는 계정 | 8 |
-| das Kürzel zuordnen | 약어를 (사람·부서에) 대응시키다 | 14 |
+| der Kreis wird enger | 범위가 좁혀지다 | 14 |
 
 ## L
 
@@ -194,15 +192,17 @@
 | die Metadaten auslesen | 메타데이터를 읽어 내다 | 13 |
 | der Mieter zahlt per Dauerauftrag | 세입자가 정기이체로 낸다 | 7 |
 | mit Zeitstempel und Prüfsumme | 시각 표시와 체크섬과 함께 | 5 |
+| Moment, … / Wie meinen Sie das? | 잠깐, … / 무슨 말씀이세요? | 2 |
+| Moment, wie meinen Sie das? | 잠깐, 무슨 뜻이세요? | 3 |
 
 ## N
 
 | Deutsch | 한국어 | 화 |
 |---|---|---|
-| nach dem Weg fragen | 길을 묻다 | 3 |
 | nach dem WLAN fragen | 와이파이에 대해 묻다 | 8 |
 | eine Nachricht bleibt aus | 문자가 오지 않는다 | 9 |
 | Namen laut vorlesen | 이름을 소리 내어 읽다 | 6 |
+| die Namen vorlesen | 이름을 소리 내어 읽다 | 15 |
 | die Nebenkosten sind inklusive | 관리비가 포함이다 | 7 |
 | sich nicht festlegen | 못 박지 않다 | 11 |
 | nicht öffentlich zugänglich | 일반에 공개되지 않는 | 3 |
@@ -237,7 +237,6 @@
 
 | Deutsch | 한국어 | 화 |
 |---|---|---|
-| die Rechnung begleichen | 청구서를 정산하다 | 2 |
 | die Rechnung mitbringen | 계산서를 가져오다 | 4 |
 | das Recht auf ein faires Verfahren | 공정한 재판을 받을 권리 | 12 |
 | ein Recht in Anspruch nehmen | 권리를 행사하다 | 10 |
@@ -275,6 +274,7 @@
 
 | Deutsch | 한국어 | 화 |
 |---|---|---|
+| über den Dienstweg gehen | 업무 경로를 따라 진행되다 | 14 |
 | über einen zweiten Kanal rückbestätigen | 두 번째 채널로 재확인하다 | 12 |
 | das Übergabeprotokoll | 인계 기록 | 4 |
 | Übergepäck bezahlen | 초과 수하물 요금을 내다 | 15 |
@@ -295,6 +295,7 @@
 |---|---|---|
 | die Verantwortung übernehmen | 책임을 지다 | 6 |
 | der Verantwortungsnebel | 책임의 안개 | 5 |
+| die Verbindungsliste durchsehen | 연락 목록을 살펴보다 | 14 |
 | der verbogene Typenhebel | 휘어진 활자 막대 | 1 |
 | die Verletzung des Dienstgeheimnisses | 직무상 비밀 누설 | 14 |
 | der Verschwiegenheitspflicht unterliegen | 비밀유지 의무의 대상이다 | 9 |
@@ -311,13 +312,13 @@
 | wahrscheinlich statt belegt | 입증이 아닌 유력 | 5 |
 | das Wasserzeichen | 워터마크 | 1 |
 | Wenn ich Sie richtig verstehe | 제가 제대로 이해했다면 | 6 |
-| das Wiederherstellungsprotokoll | 복원 로그 | 15 |
 | der wirtschaftlich Berechtigte | 실질 소유자 | 7 |
 
 ## Z
 
 | Deutsch | 한국어 | 화 |
 |---|---|---|
+| die Zeichensetzung variieren | 문장 부호를 변형하다 | 14 |
 | der Zeitstempel | 타임스탬프(시각 기록) | 13 |
 | ein Zimmer reservieren | 방을 예약하다 | 9 |
 | zu etwas keine Angaben machen | ~에 관해 진술하지 않다 | 11 |
@@ -328,5 +329,4 @@
 | die Zugriffsbeschränkung auf Feldebene | 필드 단위 접근 제한 | 1 |
 | Zuletzt gespeichert von | 마지막 저장자 | 13 |
 | zum Mitnehmen | 포장해 가는 | 6 |
-| zum Zweck der konservatorischen Sicherung | 보존 처리를 목적으로 | 2 |
 | eine Zusatzvereinbarung abschließen | 부속 합의를 체결하다 | 12 |
