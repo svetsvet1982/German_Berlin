@@ -20,455 +20,749 @@
 
 ## Szene 1 — Zug, Baarerstraße, vor dem Bürohaus · 추크 바러슈트라세, 사무실 건물 앞, 새벽
 
-**KELLER:** Guten Morgen, Frau Becker, Frau Maier. Sie kommen gerade rechtzeitig. Wir sind seit vier Uhr im dritten Stock, und es sieht besser aus, als ich nach dem Anruf befürchtet hatte.
-> 안녕하세요, 베커 씨, 마이어 검사님. 마침 딱 맞게 오셨어요. 우리는 새벽 4시부터 3층에 있었는데, 전화를 받고 걱정했던 것보다는 나은 상황입니다.
+**KELLER:** Guten Morgen, Frau Becker, Frau Maier. Sie kommen genau richtig.
+> 안녕하세요, 베커 씨, 마이어 검사님. 딱 맞게 오셨어요.
 
-**JUDITH:** Das ist eine gute Nachricht. Wie viele Kartons konnte die Polizei sicherstellen, bevor sie im Hof verschwunden sind?
-> 좋은 소식이네요. 마당에서 사라지기 전에 경찰이 상자를 몇 개나 확보했나요?
+**JUDITH:** Guten Morgen. Wie sieht es denn aus?
+> 안녕하세요. 상황이 어떤가요?
 
-**KELLER:** Dreiundzwanzig Kartons standen bereits im Hof, davon waren elf noch nicht im Wagen. Im Büro lief der Aktenvernichter noch, als die Kollegen kamen, ein halber Papierkorb war schon zu Streifen geschreddert. Alles, was nicht zerstört war, haben wir versiegelt.
-> 마당에 상자 23개가 나와 있었고 그중 11개는 아직 차에 실리지 않았어요. 경찰이 도착했을 때 사무실에서는 파쇄기가 아직 돌고 있었고, 휴지통 절반 분량은 이미 가늘게 잘려 있었어요. 파쇄되지 않은 건 전부 봉인했습니다.
+**KELLER:** Besser, als ich nach dem Anruf befürchtet hatte. Wir sind seit vier Uhr im dritten Stock.
+> 전화 받고 걱정했던 것보다 나아요. 새벽 4시부터 3층에 있었어요.
 
-**HANNA:** Versiegelt heißt, niemand darf die Kartons öffnen, bis ein Gericht entschieden hat. Verstehe ich richtig, dass der Inhaber der Unterlagen die Siegelung verlangen kann?
-> 봉인했다는 건 법원이 판단하기 전까지 아무도 상자를 열 수 없다는 뜻이군요. 서류 소지자가 봉인을 요구할 수 있는 거죠, 제가 맞게 이해했나요?
+**JUDITH:** Das ist eine gute Nachricht. Wie viele Kartons hat die Polizei sichergestellt?
+> 좋은 소식이네요. 경찰이 상자를 몇 개 확보했나요?
 
-**KELLER:** Ganz genau. Wer Unterlagen herausgeben soll, kann Siegelung verlangen, weil er sich auf ein Geheimhaltungsinteresse beruft. Dann darf die Staatsanwaltschaft nicht hineinschauen, bis das Zwangsmaßnahmengericht über die Entsiegelung entschieden hat. Das ist sein gutes Recht, und wir halten es ein.
-> 정확합니다. 서류를 내놓아야 하는 사람은 비밀 유지 이익을 주장하며 봉인을 요구할 수 있어요. 그러면 강제처분법원이 봉인 해제를 결정할 때까지 검찰이 들여다볼 수 없습니다. 그의 정당한 권리이고 우리는 이를 지킵니다.
+**KELLER:** Dreiundzwanzig standen schon im Hof, elf davon noch nicht im Wagen.
+> 마당에 23개가 나와 있었고, 11개는 아직 차에 안 실렸어요.
 
-**JUDITH:** Dann kommt es darauf an, dass die Entsiegelung schnell erfolgt. Was ist mit den elf Kartons im Hof, wurden die ebenfalls versiegelt?
-> 그럼 봉인 해제가 빨리 이뤄지는 게 관건이네요. 마당의 상자 11개도 마찬가지로 봉인됐나요?
+**HANNA:** Und im Büro? Lief der Aktenvernichter noch?
+> 사무실은요? 파쇄기가 아직 돌고 있었나요?
 
-**KELLER:** Die elf Kartons stehen unter polizeilicher Verwahrung, mit Sicherstellungsprotokoll und Fotos. Der Treuhänder hat auch für sie Siegelung beantragt, das nehme ich vorerst hin. Wichtig ist, dass wir lückenlos belegen, in welchem Zustand und an welchem Ort sie gefunden wurden.
-> 11개 상자는 경찰 보관 중이고 확보 조서와 사진이 있어요. 신탁 관리인은 이것들에 대해서도 봉인을 신청했는데 일단 받아들였습니다. 중요한 건 어떤 상태로 어디에서 발견됐는지 빈틈없이 입증하는 거예요.
+**KELLER:** Ja, als die Kollegen kamen. Ein halber Papierkorb war schon geschreddert.
+> 네, 동료들이 도착했을 때요. 휴지통 절반은 이미 잘려 있었어요.
 
-**HANNA:** Das erinnert mich an die Beweiskette, die wir in Berlin einhalten. Jede Hand, durch die ein Karton geht, muss dokumentiert sein, sonst bestreitet die Verteidigung später, dass der Inhalt echt ist.
-> 베를린에서 지키는 증거 연쇄가 떠오르네요. 상자가 거쳐 가는 모든 손이 기록돼야 해요, 그렇지 않으면 나중에 변호인이 내용의 진정성을 부인합니다.
+**HANNA:** Ach so. Und was ist mit den Kartons?
+> 아, 그렇군요. 상자들은 어떻게 됐나요?
 
-**KELLER:** So ist es. Mein Kollege führt das Protokoll, jeder Karton hat eine Nummer und ein Siegelband mit Unterschrift. Kommen Sie, ich zeige Ihnen oben, was der Aktenvernichter nicht mehr geschafft hat.
-> 그렇습니다. 제 동료가 조서를 쓰고 상자마다 번호와 서명이 된 봉인 띠가 있어요. 올라오세요, 파쇄기가 미처 처리하지 못한 걸 위에서 보여 드릴게요.
+**KELLER:** Alles, was nicht zerstört war, haben wir versiegelt.
+> 파쇄되지 않은 건 전부 봉인했어요.
 
-**HANNA:** Darf ich mir die geschredderten Reste ansehen? Es kommt sehr darauf an, ob der Aktenvernichter Streifen oder Partikel geschnitten hat. Streifen lassen sich unter Umständen rekonstruieren.
-> 파쇄된 잔해를 봐도 될까요? 파쇄기가 띠 모양으로 잘랐는지 입자 모양으로 잘랐는지가 매우 중요해요. 띠 모양은 경우에 따라 복원할 수 있거든요.
+**HANNA:** Moment, versiegelt heißt, niemand darf sie öffnen?
+> 잠깐만요, 봉인했다는 건 아무도 못 연다는 뜻인가요?
 
-**KELLER:** Es sind Streifen von etwa sechs Millimetern Breite. Mein Kollege von der Forensik meint, dass man mit Software und viel Geduld einen Teil der Seiten wieder zusammensetzen kann. Er hat zwei Säcke mitgenommen.
-> 폭 6밀리미터 정도의 띠예요. 포렌식 동료는 소프트웨어와 많은 인내심이 있으면 일부 페이지를 다시 맞출 수 있다고 해요. 자루 두 개를 가져갔어요.
+**KELLER:** Genau. Bis ein Gericht über die Entsiegelung entschieden hat.
+> 맞아요. 법원이 봉인 해제를 결정할 때까지요.
 
-**JUDITH:** Das heißt, selbst wenn jemand die Nacht über Papier vernichtet hat, bleibt eine Chance. Hat der Treuhänder verstanden, was das für ihn bedeutet?
-> 밤새 서류를 파기했더라도 가능성은 남는다는 뜻이네요. 신탁 관리인은 그게 자신에게 무엇을 의미하는지 이해했나요?
+**HANNA:** Kann der Inhaber die Siegelung denn einfach verlangen?
+> 서류 소지자가 봉인을 그냥 요구할 수 있나요?
 
-**KELLER:** Ich glaube, er hat es in dem Moment begriffen, als die Polizisten die Säcke zugebunden haben. Er sitzt seitdem sehr still am Schreibtisch und wartet auf seinen Anwalt.
-> 경찰이 자루 입구를 묶는 순간 깨달은 것 같아요. 그 뒤로 아주 조용히 책상에 앉아 변호사를 기다리고 있어요.
+**KELLER:** Ja, wenn er sich auf ein Geheimhaltungsinteresse beruft. Das ist sein gutes Recht.
+> 네, 비밀 유지 이익을 내세우면요. 그의 정당한 권리예요.
 
-**HANNA:** Dann gehen wir hinein. Ich möchte mir ansehen, wie der Raum aufgebaut ist, wo die Schränke stehen und welche Akten zuletzt bewegt wurden. Staub verrät oft mehr als ein Protokoll.
-> 그럼 들어가죠. 방이 어떻게 생겼는지, 캐비닛이 어디 있고 어떤 서류가 마지막으로 움직였는지 보고 싶어요. 먼지가 조서보다 더 많은 걸 알려 줄 때가 많아요.
+**JUDITH:** Dann muss die Entsiegelung eben schnell gehen. Und die elf Kartons im Hof?
+> 그럼 봉인 해제가 빨리 돼야겠네요. 마당의 11개는요?
 
-**KELLER:** Das gefällt mir. Bitte fotografieren Sie nichts selbst, mein Kollege dokumentiert jeden Schritt. Aber sagen Sie mir, was Ihnen auffällt, und ich lasse es in die Skizze eintragen.
-> 마음에 들어요. 직접 사진은 찍지 마세요, 제 동료가 모든 단계를 기록합니다. 하지만 눈에 띄는 걸 말씀해 주시면 도면에 넣게 할게요.
+**KELLER:** Die stehen bei der Polizei, mit Sicherstellungsprotokoll und Fotos.
+> 경찰이 보관 중이고 확보 조서와 사진이 있어요.
+
+**JUDITH:** Hat der Treuhänder dafür auch Siegelung verlangt?
+> 신탁 관리인이 그것도 봉인을 요구했나요?
+
+**KELLER:** Ja, das nehme ich erst mal hin. Wichtig ist, dass wir den Fundort lückenlos belegen.
+> 네, 일단 받아들였어요. 발견 장소를 빈틈없이 입증하는 게 중요해요.
+
+**HANNA:** Das kenne ich aus Berlin: Jede Hand muss dokumentiert sein.
+> 베를린에서도 그래요. 거치는 모든 손이 기록돼야 하죠.
+
+**KELLER:** Genau. Jeder Karton hat eine Nummer und ein Siegelband mit Unterschrift.
+> 맞아요. 상자마다 번호와 서명된 봉인 띠가 있어요.
+
+**HANNA:** Darf ich mir die Reste ansehen? Streifen kann man ja manchmal rekonstruieren.
+> 잔해를 봐도 될까요? 띠 모양은 가끔 복원할 수 있잖아요.
+
+**KELLER:** Es sind Streifen, etwa sechs Millimeter breit. Die Forensik hat zwei Säcke mitgenommen.
+> 폭 6밀리미터쯤의 띠예요. 포렌식팀이 자루 두 개를 가져갔어요.
+
+**JUDITH:** Also bleibt eine Chance. Hat der Treuhänder das schon begriffen?
+> 그럼 가능성은 남네요. 신탁 관리인은 이미 알아챘나요?
+
+**KELLER:** Ich glaube schon. Er sitzt seitdem ganz still da und wartet auf seinen Anwalt.
+> 그런 것 같아요. 그 뒤로 아주 조용히 앉아 변호사를 기다려요.
+
+**HANNA:** Dann gehen wir hinein. Staub verrät oft mehr als ein Protokoll.
+> 그럼 들어가죠. 먼지는 조서보다 더 많은 걸 알려 줄 때가 많아요.
+
+**KELLER:** Klar, aber bitte fotografieren Sie nichts selbst. Sagen Sie mir einfach, was Ihnen auffällt.
+> 좋아요, 단 직접 사진은 찍지 마세요. 눈에 띄는 걸 말씀해 주세요.
 
 ## Szene 2 — Dritter Stock, Büro der Treuhandgesellschaften · 3층, 신탁회사 사무실
 
-**TREUHÄNDER:** Ich möchte zu Protokoll geben, dass ich der Maßnahme widerspreche und gegen die Beschlagnahme Beschwerde einlege. Meine Mandanten haben ein berechtigtes Interesse an der Vertraulichkeit ihrer Unterlagen.
-> 이 조치에 이의가 있고 압수에 대해 이의신청을 한다는 점을 조서에 남기고 싶습니다. 제 의뢰인들은 서류의 기밀에 대한 정당한 이익이 있어요.
+**TREUHÄNDER:** Ich widerspreche der Maßnahme und lege Beschwerde ein. Das möchte ich im Protokoll haben.
+> 이 조치에 이의를 제기하고 이의신청합니다. 조서에 남겨 주세요.
 
-**KELLER:** Ihr Widerspruch ist vermerkt, Herr Verwaltungsrat. Wir haben Ihnen den Durchsuchungsbefehl und die Rechtsmittelbelehrung ausgehändigt. Erklären Sie mir bitte noch, warum heute Nacht um zehn Uhr ein Aktenvernichter in Ihrem Büro lief.
-> 이의는 기록됐습니다, 이사님. 수색 영장과 불복 절차 안내서를 드렸어요. 그런데 왜 어젯밤 10시에 사무실에서 파쇄기가 돌았는지 설명해 주세요.
+**KELLER:** Das ist vermerkt, Herr Verwaltungsrat. Die Rechtsmittelbelehrung haben Sie ja bekommen.
+> 기록됐습니다, 이사님. 불복 절차 안내서는 받으셨죠.
 
-**TREUHÄNDER:** Das ist eine ganz normale Archivbereinigung. Wir sind gesetzlich verpflichtet, Unterlagen nach zehn Jahren zu vernichten, und der Termin lag zufällig auf diesem Abend.
-> 아주 정상적인 문서 정리예요. 법적으로 10년이 지난 서류는 폐기해야 하고, 그 날짜가 마침 어젯밤이었던 겁니다.
+**TREUHÄNDER:** Ja, den Durchsuchungsbefehl auch. Meine Mandanten haben ein Interesse an Vertraulichkeit.
+> 네, 수색 영장도요. 제 의뢰인들은 기밀 유지에 이익이 있어요.
 
-**JUDITH:** Das ist merkwürdig, denn die gesetzliche Aufbewahrungsfrist beträgt in der Schweiz zehn Jahre, nicht dass man nach zehn Jahren vernichten muss. Man darf es danach, aber man muss es nicht. Und warum gerade die Handakten der letzten drei Jahre?
-> 이상하네요. 스위스의 법정 보존 기간이 10년이라는 건 10년 후 반드시 폐기해야 한다는 뜻이 아니에요. 그 이후엔 폐기해도 되지만 의무는 아니죠. 그리고 왜 하필 최근 3년 치 기록입니까?
+**KELLER:** Verstehe. Aber erklären Sie mir mal, warum heute Nacht um zehn ein Aktenvernichter lief.
+> 알겠어요. 그런데 왜 어젯밤 10시에 파쇄기가 돌았는지 설명해 보세요.
 
-**TREUHÄNDER:** Ich möchte dazu jetzt nichts mehr sagen. Ich verweise auf mein Aussageverweigerungsrecht und bitte um Beiziehung eines Rechtsbeistands.
-> 이제 이에 대해선 더 말하고 싶지 않습니다. 진술 거부권을 행사하고 변호인 선임을 요청합니다.
+**TREUHÄNDER:** Das war eine ganz normale Archivbereinigung. Nach zehn Jahren muss man vernichten.
+> 아주 정상적인 문서 정리였어요. 10년 지나면 폐기해야 하니까요.
 
-**KELLER:** Das ist Ihr Recht, und ich werde Ihnen die Gelegenheit geben. Ich sage Ihnen aber, was ich gesehen habe: Auf dem Tisch lag ein Stapel mit Formularen zur Feststellung der wirtschaftlich berechtigten Person, und drei davon trugen Ihre Unterschrift. Ich empfehle Ihnen, sich zu überlegen, wie Sie das in Ihren Aussagen später erklären wollen.
-> 그건 당신의 권리이고 기회를 드리겠어요. 하지만 제가 본 것을 말씀드리죠. 탁자 위에 실질 소유자 확인 서식이 쌓여 있었고 그중 세 장에 당신의 서명이 있었어요. 나중에 진술에서 이를 어떻게 설명할지 생각해 보시길 권합니다.
+**JUDITH:** Moment, wie meinen Sie das? Zehn Jahre ist die Aufbewahrungsfrist.
+> 잠깐만요, 무슨 말씀이죠? 10년은 보존 기간이에요.
 
-**TREUHÄNDER:** Ich habe diese Formulare auf Anweisung unterzeichnet. Ich bin nur ein Dienstleister und habe nie selbst über Gelder verfügt.
-> 저는 지시에 따라 그 서식에 서명했습니다. 저는 서비스 제공자일 뿐이고 직접 자금을 처분한 적이 없어요.
+**JUDITH:** Danach darf man vernichten, aber man muss nicht. Und warum gerade die letzten drei Jahre?
+> 그 후에 폐기해도 되지만 의무는 아니에요. 그런데 왜 하필 최근 3년 치죠?
 
-**HANNA:** Wessen Anweisung, wenn ich fragen darf? Sie müssen den Namen nicht jetzt nennen, aber überlegen Sie, wie es für Sie aussieht, wenn drei andere Personen später aussagen, Sie hätten die Entscheidungen getroffen.
-> 누구의 지시인지 여쭤 봐도 될까요? 지금 이름을 대실 필요는 없지만, 세 명의 다른 사람이 나중에 당신이 결정을 내렸다고 진술한다면 당신 처지가 어떻게 보일지 생각해 보세요.
+**TREUHÄNDER:** Dazu sage ich nichts mehr. Ich berufe mich auf mein Aussageverweigerungsrecht.
+> 이에 대해선 더 말하지 않겠어요. 진술 거부권을 행사합니다.
 
-**TREUHÄNDER:** Ich werde mit meinem Anwalt sprechen. Mehr kann ich Ihnen im Moment nicht sagen.
-> 변호사와 상의하겠습니다. 지금은 더 말씀드릴 수 없어요.
+**KELLER:** Das ist Ihr gutes Recht. Aber ich sage Ihnen, was ich gesehen habe.
+> 당신의 정당한 권리예요. 하지만 제가 본 걸 말씀드리죠.
 
-**KELLER:** Gut. Dann verfahren wir so: Herr Verwaltungsrat, Sie dürfen telefonieren, aber nicht mit den Gesellschaften selbst. Ein Polizeibeamter bleibt dabei. Wir sehen uns heute Nachmittag zur ersten Befragung.
-> 좋아요. 그럼 이렇게 합시다. 이사님은 전화할 수 있지만 해당 회사들과는 안 됩니다. 경찰관이 동석합니다. 오늘 오후 첫 신문에서 뵙죠.
+**KELLER:** Auf dem Tisch lag ein Stapel Formulare zur wirtschaftlich berechtigten Person. Drei trugen Ihre Unterschrift.
+> 탁자에 실질 소유자 확인 서식이 쌓여 있었고, 세 장에 당신 서명이 있었어요.
+
+**TREUHÄNDER:** Das habe ich auf Anweisung unterschrieben. Ich bin doch nur Dienstleister.
+> 지시에 따라 서명했어요. 저는 서비스 제공자일 뿐입니다.
+
+**HANNA:** Wessen Anweisung, wenn ich fragen darf?
+> 누구의 지시인지 여쭤 봐도 될까요?
+
+**TREUHÄNDER:** Ich spreche erst mit meinem Anwalt.
+> 먼저 변호사와 얘기하겠습니다.
+
+**HANNA:** Sie müssen den Namen nicht jetzt nennen. Aber überlegen Sie mal, wie das aussieht.
+> 지금 이름을 대실 필요는 없어요. 하지만 어떻게 보일지 한번 생각해 보세요.
+
+**HANNA:** Wenn drei andere später sagen, Sie hätten entschieden, stehen Sie allein da.
+> 세 사람이 나중에 당신이 결정했다고 하면 혼자가 됩니다.
+
+**TREUHÄNDER:** Mehr kann ich im Moment nicht sagen.
+> 지금은 더 말씀드릴 수 없어요.
+
+**KELLER:** Gut. Dann verfahren wir so: Sie dürfen telefonieren, aber nicht mit den Gesellschaften.
+> 좋아요. 그럼 이렇게 하죠. 전화는 되지만 회사들과는 안 됩니다.
+
+**KELLER:** Ein Polizist bleibt dabei. Wir sehen uns heute Nachmittag zur Befragung.
+> 경찰관이 동석합니다. 오늘 오후 신문에서 뵙죠.
 
 ## Szene 3 — Bahnhof Zug, Bäckerei · 추크 역 빵집
 
-**HANNA:** Guten Morgen. Ich hätte gern einen Kaffee mit Milch und ein Gipfeli, bitte. Und für meine Kollegin einen Tee. Welche Sorten haben Sie?
-> 안녕하세요. 우유 넣은 커피 한 잔과 기펠리 하나 주세요. 동료에게는 차를 부탁해요. 어떤 종류가 있나요?
+**HANNA:** Guten Morgen. Ich hätte gern einen Kaffee mit Milch und ein Gipfeli, bitte.
+> 안녕하세요. 우유 넣은 커피 한 잔과 기펠리 하나 주세요.
 
-**BÄCKERIN:** Wir haben Schwarztee, Pfefferminze, Kamille und Früchtetee. Das Gipfeli gibt es mit Butter oder mit Schinken-Käse-Füllung, wenn Sie etwas Herzhaftes wollen.
-> 홍차, 페퍼민트, 카모마일, 과일차가 있어요. 기펠리는 버터 맛이나 햄치즈 속이 있어요, 짭짤한 게 필요하시면요.
+**HANNA:** Und für meine Kollegin einen Tee. Welche Sorten haben Sie denn?
+> 동료에게는 차를 주세요. 어떤 종류가 있나요?
 
-**JUDITH:** Dann nehme ich einen Pfefferminztee und ein Gipfeli mit Schinken und Käse. Ich habe seit gestern Mittag nichts Richtiges gegessen und die ganze Nacht auf das Telefon gestarrt.
-> 그럼 페퍼민트 차와 햄치즈 기펠리로 할게요. 어제 점심 이후 제대로 먹은 게 없고 밤새 전화기만 쳐다봤어요.
+**BÄCKERIN:** Schwarztee, Pfefferminze, Kamille und Früchtetee.
+> 홍차, 페퍼민트, 카모마일, 과일차요.
 
-**BÄCKERIN:** Das macht zusammen elf Franken fünfzig. Wenn Sie hier essen, können Sie sich drüben ans Fenster setzen, der Platz ist gerade frei.
-> 합쳐서 11프랑 50입니다. 여기서 드실 거면 저쪽 창가 자리가 지금 비어 있어요.
+**JUDITH:** Dann nehme ich einen Pfefferminztee, bitte.
+> 그럼 페퍼민트 차로 할게요.
 
-**HANNA:** Kann ich mit Karte zahlen, oder nehmen Sie hier nur Bargeld?
-> 카드로 계산해도 되나요, 아니면 현금만 받으세요?
+**BÄCKERIN:** Das Gipfeli gibt es mit Butter oder mit Schinken und Käse. Was möchten Sie?
+> 기펠리는 버터나 햄치즈가 있어요. 어떤 걸로 하시겠어요?
 
-**BÄCKERIN:** Karte geht auch, halten Sie sie einfach an das Gerät. Ich bringe Ihnen alles gleich ans Fenster.
-> 카드도 돼요, 그냥 단말기에 대세요. 전부 바로 창가로 가져다 드릴게요.
+**JUDITH:** Mit Schinken und Käse, bitte. Ich habe seit gestern Mittag nichts Richtiges gegessen.
+> 햄치즈로 주세요. 어제 점심 이후 제대로 먹은 게 없어요.
 
-**HANNA:** Danke, dann setzen wir uns einen Moment. Es tut gut, nach dieser Nacht fünf Minuten lang etwas Normales zu tun. Wir haben uns den Kaffee verdient.
-> 고마워요, 그럼 잠깐 앉을게요. 이런 밤 뒤에 5분만이라도 평범한 일을 하니 좋네요. 이 커피는 우리가 받을 자격이 있어요.
+**BÄCKERIN:** Das macht zusammen elf Franken fünfzig.
+> 합쳐서 11프랑 50입니다.
 
-**JUDITH:** Ich hätte nicht gedacht, dass ich einmal gegen Morgengrauen in einem Schweizer Bahnhofscafé sitze, mit einem Gipfeli in der Hand und einem Durchsuchungsbefehl in der Tasche. Das ist ein seltsames Leben.
-> 새벽녘에 스위스 역 카페에 앉아 한 손에는 기펠리를, 주머니에는 수색 영장을 가지고 있게 될 줄은 몰랐어요. 묘한 삶이에요.
+**HANNA:** Kann ich mit Karte zahlen, oder nur bar?
+> 카드로 되나요, 현금만 되나요?
 
-**HANNA:** Aber ein sinnvolles. Heute entscheidet sich, ob die Kordon-Strukturen einen echten Riss bekommen. Frag mich bitte später noch einmal, ob ich diese Arbeit vermisse, wenn ich nicht mehr im Dienst bin.
-> 하지만 의미 있는 삶이에요. 오늘 코르도네 구조에 진짜 균열이 생기는지가 결정돼요. 내가 근무에서 빠지게 되면 이 일이 그리운지, 나중에 다시 물어봐 줘요.
+**BÄCKERIN:** Karte geht auch, einfach ans Gerät halten.
+> 카드도 돼요, 단말기에 대기만 하세요.
 
-**JUDITH:** Was erwartest du von der Befragung heute Nachmittag? Wird der Treuhänder etwas sagen, oder bleibt er bei seiner Linie?
-> 오늘 오후 신문에서 뭘 기대해요? 신탁 관리인이 뭔가 말할까요, 아니면 그의 입장을 고수할까요?
+**BÄCKERIN:** Wenn Sie hier essen, drüben am Fenster ist gerade frei. Ich bringe Ihnen alles.
+> 여기서 드시면 저쪽 창가가 비어 있어요. 제가 갖다 드릴게요.
 
-**HANNA:** Er hat Angst, und das ist ein gutes Zeichen. Wer nur Anweisungen ausführt, rechnet früh damit, dass er der Erste ist, der haften muss. Wenn Frau Keller ihm zeigt, dass sie das genauso sieht, könnte er reden.
-> 그는 겁을 먹었고 그건 좋은 신호예요. 지시를 수행했을 뿐인 사람은 자신이 제일 먼저 책임질 거라고 일찍 계산해요. 켈러 검사가 같은 생각이라는 걸 보여 주면 그가 입을 열 수도 있어요.
+**HANNA:** Danke, das ist nett. Dann setzen wir uns kurz.
+> 고마워요, 친절하시네요. 그럼 잠깐 앉을게요.
 
-**JUDITH:** Woran erkennst du, dass er Angst hat? Er wirkte auf mich eher verschlossen als nervös.
-> 그가 겁먹었다는 걸 어떻게 알죠? 제게는 초조하다기보다 입을 닫은 것처럼 보였는데요.
+**JUDITH:** Ehrlich gesagt, ich sitze selten gegen Morgengrauen in einem Bahnhofscafé.
+> 솔직히 새벽녘에 역 카페에 앉아 있는 일은 드물어요.
 
-**HANNA:** An den Kleinigkeiten. Bei der Frage nach der Anweisung hat er sofort auf seinen Anwalt verwiesen und die Hände nicht mehr vom Tisch genommen.
-> 사소한 점들로요. 지시에 대한 질문이 나오자 곧바로 변호사를 들먹였고, 손을 탁자에서 떼지 못했어요.
+**JUDITH:** Mit einem Gipfeli in der Hand und einem Durchsuchungsbefehl in der Tasche. Seltsames Leben.
+> 손엔 기펠리, 주머니엔 수색 영장이라니. 묘한 삶이에요.
 
-**JUDITH:** Und wenn er einen Handel will, sollten wir ihn nicht überstürzt annehmen. Ein Zeuge, der aus Angst redet, erzählt manchmal nur das, was wir hören wollen.
-> 그리고 거래를 원한다면 서두르지 말아야 해요. 겁이 나서 말하는 증인은 가끔 우리가 듣고 싶어 하는 것만 말하거든요.
+**HANNA:** Aber ein sinnvolles. Heute entscheidet sich, ob die Strukturen einen echten Riss bekommen.
+> 하지만 의미 있는 삶이에요. 오늘 그 구조에 진짜 균열이 생기는지 결정돼요.
 
-**HANNA:** Genau deshalb muss alles, was er sagt, an Belegen hängen. Aussage gegen Kontoauszug, Kontoauszug gegen Unterschrift. Erst wenn drei Dinge zusammenpassen, glaube ich an eine Spur.
-> 그래서 그가 하는 말은 모두 증거에 걸려 있어야 해요. 진술은 거래 내역과, 거래 내역은 서명과 대조하는 거죠. 세 가지가 맞아떨어져야 단서를 믿어요.
+**JUDITH:** Was erwartest du von der Befragung? Wird er reden?
+> 신문에서 뭘 기대해요? 그가 말할까요?
+
+**HANNA:** Vielleicht. Er hat Angst, und das ist ein gutes Zeichen.
+> 어쩌면요. 그는 겁을 먹었고 그건 좋은 신호예요.
+
+**JUDITH:** Woran siehst du das? Er wirkte auf mich eher verschlossen.
+> 어떻게 알아요? 제겐 입을 닫은 걸로 보였어요.
+
+**HANNA:** An Kleinigkeiten. Bei der Frage nach der Anweisung hat er sofort den Anwalt genannt.
+> 사소한 것들요. 지시에 대한 질문에 곧바로 변호사를 댔어요.
+
+**HANNA:** Und seine Hände sind nicht mehr vom Tisch gegangen.
+> 그리고 손을 탁자에서 떼지 못했어요.
+
+**JUDITH:** Na ja, einen Handel sollten wir trotzdem nicht überstürzen.
+> 그래도 거래를 서둘러 받아들이면 안 돼요.
+
+**JUDITH:** Wer aus Angst redet, sagt manchmal nur, was wir hören wollen.
+> 겁나서 말하는 사람은 가끔 우리가 듣고 싶은 말만 해요.
+
+**HANNA:** Genau. Alles muss an Belegen hängen: Aussage gegen Kontoauszug, Kontoauszug gegen Unterschrift.
+> 맞아요. 모든 건 증거에 걸려야 해요. 진술은 거래 내역과, 거래 내역은 서명과요.
+
+**HANNA:** Erst wenn drei Dinge zusammenpassen, glaube ich an eine Spur.
+> 세 가지가 맞아떨어져야 단서라고 믿어요.
 
 ## Szene 4 — Bank Rhein & Limmat, Compliance-Raum · 라인 앤 림마트 은행 컴플라이언스실, 오전
 
-**ZUMSTEG:** Die Verfügung des Zwangsmaßnahmengerichts ist seit sieben Uhr dreißig bei uns eingegangen. Ich habe unsere Rechtsabteilung zugezogen, und wir sperren die elf Konten, die darin aufgeführt sind, mit sofortiger Wirkung.
-> 강제처분법원의 처분이 7시 30분부터 우리에게 도착했어요. 법무팀을 불렀고, 처분에 열거된 계좌 11개를 즉시 동결합니다.
+**ZUMSTEG:** Die Verfügung ist seit sieben Uhr dreißig bei uns eingegangen.
+> 처분은 7시 30분부터 저희에게 접수돼 있어요.
 
-**KELLER:** Danke, Herr Zumsteg. Können Sie uns bestätigen, dass zwischen dem Eingang der Verfügung und der Sperre keine Zahlung mehr ausgeführt wurde? Die Gegenseite wird genau das später prüfen.
-> 감사합니다, 춤슈테크 씨. 처분이 도착한 뒤 동결되기까지 어떤 송금도 실행되지 않았음을 확인해 주실 수 있나요? 상대측이 나중에 정확히 그걸 검증할 거예요.
+**KELLER:** Danke, Herr Zumsteg. Und die Konten?
+> 감사합니다, 춤슈테크 씨. 계좌는요?
 
-**ZUMSTEG:** Ich kann es Ihnen schriftlich bestätigen. Zwischen sieben Uhr dreißig und sieben Uhr zweiunddreißig lief eine Überweisung über zweihundertvierzigtausend Franken, die ich gestoppt habe. Sie lag im Freigabeprozess und war noch nicht gebucht.
-> 서면으로 확인해 드릴 수 있어요. 7시 30분에서 32분 사이에 24만 프랑 송금이 진행 중이었고 제가 중지시켰습니다. 승인 절차에 있었고 아직 기장되지 않은 상태였어요.
+**ZUMSTEG:** Die elf Konten aus der Verfügung sperren wir mit sofortiger Wirkung. Die Rechtsabteilung ist dabei.
+> 처분에 나온 11개 계좌를 즉시 동결합니다. 법무팀도 함께 있어요.
 
-**KELLER:** Bitte nennen Sie in der Bestätigung die genaue Uhrzeit des Verfügungseingangs und den Namen des Mitarbeiters, der die Sperre ausgelöst hat.
-> 확인서에 결정문이 접수된 정확한 시각과 동결을 실행한 직원의 이름을 적어 주세요.
+**KELLER:** Können Sie bestätigen, dass nach dem Eingang keine Zahlung mehr lief? Die Gegenseite prüft das genau.
+> 접수 후 송금이 실행되지 않았다고 확인해 주실 수 있나요? 상대측이 정확히 검증할 거예요.
 
-**ZUMSTEG:** Selbstverständlich, beides steht im Systemprotokoll, und ich lege Ihnen einen Auszug bei.
-> 물론입니다, 둘 다 시스템 기록에 있고 발췌본을 첨부하겠습니다.
+**ZUMSTEG:** Schriftlich, ja. Zwischen sieben Uhr dreißig und zweiunddreißig lief eine Überweisung über zweihundertvierzigtausend Franken.
+> 서면으로 가능해요. 7시 30분에서 32분 사이에 24만 프랑 송금이 진행 중이었어요.
 
-**JUDITH:** Hätte die Überweisung ausgeführt werden können, wenn Sie später reagiert hätten? Es wäre gut zu wissen, wohin das Geld gehen sollte.
-> 더 늦게 대응했다면 그 송금이 실행될 수 있었나요? 그 돈이 어디로 가려던 것인지 알면 좋겠어요.
+**ZUMSTEG:** Ich habe sie gestoppt. Sie war noch nicht gebucht.
+> 제가 중지시켰어요. 아직 기장되지 않았습니다.
 
-**ZUMSTEG:** Ja, sie wäre innerhalb von Minuten gebucht worden. Der Empfänger ist eine Gesellschaft in Dubai, die laut Auftrag ein Beratungshonorar erhalten sollte. Das Muster kennen wir schon: runde Summe, vage Beschreibung, Zielland mit wenig Transparenz.
-> 네, 몇 분 안에 기장됐을 거예요. 수취인은 두바이의 회사로, 지시서에는 자문 보수를 받는 것으로 돼 있어요. 우리가 이미 아는 패턴이에요, 딱 떨어지는 금액, 모호한 설명, 투명성이 낮은 목적지 국가요.
+**KELLER:** Bitte schreiben Sie die genaue Uhrzeit hinein und den Namen des Mitarbeiters.
+> 정확한 시각과 직원 이름을 적어 주세요.
 
-**HANNA:** Ist es möglich, dass jemand versucht hat, vor der Sperre noch einen letzten Betrag in Sicherheit zu bringen? Das würde zeigen, dass der Auftraggeber über die Verfügung informiert war.
-> 동결 전에 누군가 마지막 금액을 빼내려 한 걸까요? 그렇다면 지시자가 처분을 알고 있었다는 뜻이 되겠네요.
+**ZUMSTEG:** Selbstverständlich. Beides steht im Systemprotokoll, einen Auszug lege ich bei.
+> 물론입니다. 둘 다 시스템 기록에 있고 발췌본을 첨부하겠습니다.
 
-**ZUMSTEG:** Das kann ich nicht ausschließen. Der Auftrag kam über das E-Banking, und die Anmeldung erfolgte nicht von der üblichen Adresse. Ich lasse die IP-Daten sichern und kann sie Frau Keller übergeben, sobald sie es anordnet.
-> 배제할 수 없어요. 지시는 전자 뱅킹으로 들어왔고 접속이 평소 주소에서 이뤄지지 않았습니다. IP 기록을 보전해 두었고, 켈러 검사가 명령하는 즉시 넘겨 드릴 수 있어요.
+**JUDITH:** Wäre die Überweisung ausgeführt worden, wenn Sie später reagiert hätten?
+> 더 늦게 대응했다면 송금이 실행됐을까요?
 
-**KELLER:** Das ordne ich hiermit an. Bitte machen Sie mir eine Aufstellung aller Zahlungen der letzten vierundzwanzig Stunden, eingegangene wie ausgegangene, mit Uhrzeit, Betrag und Gegenpartei.
-> 지금 명령합니다. 지난 24시간의 모든 입출금을 시각, 금액, 상대방과 함께 목록으로 만들어 주세요.
+**ZUMSTEG:** Ja, innerhalb von Minuten. Der Empfänger ist eine Gesellschaft in Dubai.
+> 네, 몇 분 안에요. 수취인은 두바이의 회사예요.
 
-**ZUMSTEG:** Ich lasse das von unserer Forensikabteilung zusammenstellen. Es dauert etwa eine Stunde, und ich übergebe die Datei verschlüsselt auf einem Datenträger, dessen Prüfsumme wir beide im Protokoll festhalten.
-> 포렌식 부서에서 정리하게 하겠습니다. 한 시간쯤 걸리고, 암호화한 저장매체로 드리며 그 체크섬을 우리 둘이 조서에 기록하겠습니다.
+**JUDITH:** Und wofür?
+> 무슨 명목이었죠?
 
-**HANNA:** Diese Prüfsumme ist eine kleine Sache, aber sie verhindert später den Streit, ob an der Datei etwas verändert wurde. Danke, dass Sie so sorgfältig arbeiten, Herr Zumsteg.
-> 체크섬은 작은 일이지만 나중에 파일이 변조됐는지를 두고 다투는 일을 막아 줘요. 이렇게 꼼꼼히 일해 주셔서 감사합니다, 춤슈테크 씨.
+**ZUMSTEG:** Beratungshonorar, laut Auftrag. Das Muster kennen wir: runde Summe, vage Beschreibung, intransparentes Zielland.
+> 지시서상 자문 보수요. 익숙한 패턴이에요. 딱 떨어지는 금액, 모호한 설명, 불투명한 국가.
 
-**JUDITH:** Herr Zumsteg, noch eine Verständnisfrage. Wenn ein Konto gesperrt ist, kann der Inhaber dann noch Einzahlungen bekommen, oder blockiert die Sperre auch den Eingang?
-> 춤슈테크 씨, 이해를 돕는 질문이 하나 더 있어요. 계좌가 동결되면 소유자가 입금은 받을 수 있나요, 아니면 동결이 입금도 막나요?
+**HANNA:** Eigentlich heißt das: Jemand wusste von der Verfügung?
+> 그렇다면 누군가 처분을 알고 있었다는 뜻일까요?
 
-**ZUMSTEG:** Eingänge werden gutgeschrieben, aber der Betrag ist sofort ebenfalls gesperrt. Niemand kann darüber verfügen, auch nicht der Treuhänder und auch nicht wir als Bank, solange das Gericht nicht anders entscheidet.
-> 입금은 기장되지만 그 금액도 즉시 동결됩니다. 법원이 달리 결정하기 전까지는 신탁 관리인도 은행인 저희도 처분할 수 없어요.
+**ZUMSTEG:** Ausschließen kann ich das nicht. Der Auftrag kam per E-Banking, nicht von der üblichen Adresse.
+> 배제할 수 없어요. 지시가 전자 뱅킹으로 들어왔고 평소 주소가 아니었어요.
 
-**KELLER:** Und für die Betroffenen heißt das: Sie dürfen Beschwerde einlegen und erhalten dann ein rechtliches Gehör. Eine Sperre ist ein vorläufiger Eingriff, keine Verurteilung. Das darf niemand vergessen, auch wir nicht.
-> 당사자에게 그건 이의를 제기하면 청문 기회를 얻는다는 뜻이에요. 동결은 잠정적 개입이지 유죄 판결이 아니죠. 누구도, 우리도 이를 잊어서는 안 됩니다.
+**ZUMSTEG:** Ich lasse die IP-Daten sichern. Frau Keller bekommt sie, sobald sie es anordnet.
+> IP 기록은 보전해 두었어요. 켈러 검사가 명령하면 바로 드리겠습니다.
 
-**HANNA:** Dieser Gedanke ist mir wichtig. Wir ermitteln gegen ein System, das jahrzehntelang nicht gesehen werden wollte, aber der Rechtsstaat verlangt auch von uns Genauigkeit. Sonst würden wir uns auf dieselbe Stufe stellen.
-> 그 생각이 제겐 중요해요. 우리는 수십 년간 보이지 않으려 했던 체계를 수사하고 있지만 법치국가는 우리에게도 정확성을 요구해요. 그러지 않으면 같은 수준으로 내려가는 거죠.
+**KELLER:** Das ordne ich hiermit an. Und machen Sie mir bitte eine Aufstellung der letzten vierundzwanzig Stunden.
+> 지금 명령합니다. 그리고 지난 24시간의 입출금 목록을 만들어 주세요.
+
+**KELLER:** Mit Uhrzeit, Betrag und Gegenpartei, ein- und ausgehend.
+> 시각, 금액, 상대방을 포함해서 입출금 모두요.
+
+**ZUMSTEG:** Das dauert etwa eine Stunde. Die Datei bekommen Sie verschlüsselt auf einem Datenträger.
+> 한 시간쯤 걸려요. 암호화한 저장매체로 드리겠습니다.
+
+**ZUMSTEG:** Die Prüfsumme halten wir beide im Protokoll fest.
+> 체크섬은 우리 둘이 조서에 기록하겠습니다.
+
+**HANNA:** Die Prüfsumme ist eine Kleinigkeit, aber sie verhindert späteren Streit. Danke, Herr Zumsteg.
+> 체크섬은 작은 일이지만 나중의 다툼을 막아요. 감사합니다, 춤슈테크 씨.
+
+**JUDITH:** Noch eine Verständnisfrage: Bekommt ein gesperrtes Konto noch Einzahlungen?
+> 이해를 돕는 질문 하나요. 동결된 계좌도 입금을 받나요?
+
+**ZUMSTEG:** Eingänge werden gutgeschrieben, aber sofort mitgesperrt. Niemand kann darüber verfügen.
+> 입금은 기장되지만 곧바로 같이 동결돼요. 아무도 처분할 수 없어요.
+
+**ZUMSTEG:** Auch wir als Bank nicht, solange das Gericht nicht anders entscheidet.
+> 은행인 저희도, 법원이 달리 결정하기 전에는 못 해요.
+
+**KELLER:** Und für die Betroffenen gilt: Sie dürfen Beschwerde einlegen. Eine Sperre ist keine Verurteilung.
+> 당사자는 이의를 제기할 수 있어요. 동결은 유죄 판결이 아닙니다.
+
+**HANNA:** Das ist mir wichtig. Der Rechtsstaat verlangt auch von uns Genauigkeit.
+> 그게 중요해요. 법치국가는 우리에게도 정확성을 요구해요.
 
 ## Szene 5 — Personalrestaurant der Bank · 은행 직원 식당, 점심
 
-**JUDITH:** Entschuldigung, was ist das Tagesmenü heute? Ich habe die Tafel nicht richtig lesen können.
-> 실례합니다, 오늘의 메뉴가 뭐죠? 칠판을 제대로 읽지 못했어요.
+**JUDITH:** Entschuldigung, was gibt es heute als Tagesmenü? Ich konnte die Tafel nicht lesen.
+> 실례합니다, 오늘의 메뉴가 뭐죠? 칠판을 못 읽었어요.
 
-**KANTINE:** Heute gibt es Gemüselasagne mit Salat oder Kalbsgeschnetzeltes mit Nudeln. Als Vorspeise haben wir eine Kürbissuppe. Das Menü kostet dreizehn Franken fünfzig mit Salat oder Suppe.
-> 오늘은 채소 라자냐와 샐러드, 또는 송아지 게슈네첼테와 면이에요. 전채로는 호박 수프가 있고요. 메뉴는 샐러드나 수프 포함 13프랑 50입니다.
+**KANTINE:** Gemüselasagne mit Salat oder Kalbsgeschnetzeltes mit Nudeln.
+> 채소 라자냐와 샐러드, 또는 송아지 게슈네첼테와 면이에요.
 
-**JUDITH:** Dann nehme ich die Lasagne mit Salat. Hanna, was möchtest du?
-> 그럼 저는 라자냐와 샐러드로 할게요. 한나, 뭐 먹을래요?
+**KANTINE:** Als Vorspeise gibt es Kürbissuppe. Das Menü kostet dreizehn Franken fünfzig.
+> 전채는 호박 수프예요. 메뉴는 13프랑 50입니다.
 
-**HANNA:** Ich nehme die Kürbissuppe als Vorspeise und das Geschnetzelte mit Nudeln, aber bitte ohne Pilze. Ich vertrage keine. Und ein Glas Wasser ohne Kohlensäure dazu.
-> 전채로 호박 수프, 메인은 게슈네첼테에 면으로 할게요. 단, 버섯은 빼 주세요, 잘 못 먹어요. 그리고 탄산 없는 물 한 잔 주세요.
+**JUDITH:** Dann nehme ich die Lasagne mit Salat. Und du, Hanna?
+> 그럼 라자냐와 샐러드로 할게요. 한나는요?
 
-**KANTINE:** Das lässt sich machen, ich nehme die Pilze heraus. Zahlen können Sie dort an der Kasse mit der Besucherkarte, die Sie am Empfang bekommen haben. Guten Appetit.
-> 가능해요, 버섯은 빼 드릴게요. 계산은 저쪽 계산대에서 접수처에서 받은 방문자 카드로 하세요. 맛있게 드세요.
+**HANNA:** Die Kürbissuppe und das Geschnetzelte mit Nudeln, bitte. Aber ohne Pilze, ich vertrage keine.
+> 호박 수프와 게슈네첼테에 면 주세요. 버섯은 빼 주세요, 잘 못 먹어요.
 
-**JUDITH:** Und das Wasser für meine Kollegin, ist das im Menüpreis enthalten?
-> 그리고 제 동료의 물은 메뉴 가격에 포함인가요?
+**KANTINE:** Das lässt sich machen. Möchten Sie noch etwas trinken?
+> 그렇게 해 드릴게요. 음료도 하시겠어요?
 
-**KANTINE:** Nein, das Wasser kostet extra, zwei Franken fünfzig. Die Kasse bucht es mit auf die Karte.
-> 아니요, 물은 별도로 2프랑 50이에요. 계산대에서 카드로 같이 처리돼요.
+**HANNA:** Ja, ein Glas Wasser ohne Kohlensäure, bitte.
+> 네, 탄산 없는 물 한 잔 주세요.
 
-**JUDITH:** Man merkt, dass wir in einer Bank sind. Selbst die Kantine hat ein Zugangskontrollsystem. Ich habe mir sagen lassen, dass hier jeden Tag zweihundert Mitarbeiter essen.
-> 은행이라는 게 느껴지네요. 구내식당마저 출입 통제 시스템이 있어요. 매일 직원 200명이 여기서 먹는다고 들었어요.
+**JUDITH:** Ist das Wasser im Menüpreis drin?
+> 물은 메뉴 가격에 포함인가요?
 
-**HANNA:** Und alle schauen so, als hätten sie nichts mit unserem Fall zu tun. Ich frage mich, wie viele von ihnen heute früh gemerkt haben, dass es elf gesperrte Konten gibt.
-> 그리고 모두 우리 사건과 아무 상관 없다는 표정이에요. 오늘 아침 동결된 계좌가 11개라는 걸 알아챈 사람이 몇 명이나 될지 궁금하네요.
+**KANTINE:** Nein, zwei Franken fünfzig extra. Gezahlt wird an der Kasse mit der Besucherkarte.
+> 아니요, 2프랑 50 별도예요. 계산대에서 방문자 카드로 하세요.
 
-**JUDITH:** Ich glaube, sehr wenige. Das ist das Gute an strikt getrennten Zuständigkeiten, aber es ist auch das Gefährliche, weil es Leuten wie dem Treuhänder in Zug über Jahre Deckung gegeben hat.
-> 아주 적을 거예요. 담당이 엄격히 분리돼 있다는 건 좋은 점이지만, 추크의 신탁 관리인 같은 사람에게 수년간 엄호가 돼 준 것이기도 해서 위험하기도 해요.
+**JUDITH:** Man merkt, dass wir in einer Bank sind. Sogar die Kantine hat Zugangskontrolle.
+> 은행이라는 게 느껴져요. 식당에도 출입 통제가 있네요.
 
-**HANNA:** Genau, Arbeitsteilung schützt Systeme und Täter gleichermaßen. Iss deine Lasagne, bevor sie kalt wird. Um halb zwei kommt Yusuf auf den Bildschirm, und ich möchte vorher kurz nachdenken.
-> 맞아요, 분업은 시스템도 가해자도 똑같이 보호해요. 라자냐 식기 전에 먹어요. 1시 반에 유수프가 화면에 나오고, 그 전에 잠깐 생각을 정리하고 싶어요.
+**HANNA:** Und alle schauen, als hätten sie mit uns nichts zu tun.
+> 그리고 다들 우리와 상관없다는 표정이에요.
 
-**JUDITH:** Ja, aber das ist nur die eine Seite der Medaille. Wo ist der Kantinenkaffee? Ich brauche einen, bevor es mit Yusuf losgeht, sonst verstehe ich die Hälfte der Grafik nicht.
-> 맞아요, 그건 동전의 한쪽 면일 뿐이고요. 구내식당 커피는 어디 있죠? 유수프와 시작하기 전에 필요해요, 안 그러면 그래프의 절반은 이해 못 할 거예요.
+**HANNA:** Wie viele haben wohl bemerkt, dass elf Konten gesperrt sind?
+> 동결된 계좌가 11개라는 걸 몇 명이나 알아챘을까요?
 
-**HANNA:** Dort an der Maschine, mit dem Besucherausweis geht er sogar kostenlos. Bring mir bitte auch einen mit, ich habe in der Nacht nur einen halben Becher Tee getrunken.
-> 저기 기계 옆에 있고, 방문자 카드로 하면 무료예요. 내 것도 하나 가져다 줘요, 밤새 차를 반 잔밖에 못 마셨어요.
+**JUDITH:** Sehr wenige, glaube ich. Das ist eben die Folge strikt getrennter Zuständigkeiten.
+> 아주 적을 거예요. 담당이 엄격히 나뉜 결과죠.
+
+**JUDITH:** Das ist gut, aber auch gefährlich. Dem Treuhänder in Zug hat es jahrelang Deckung gegeben.
+> 좋은 점이지만 위험하기도 해요. 추크의 신탁 관리인에게 수년간 엄호가 됐어요.
+
+**HANNA:** Genau, Arbeitsteilung schützt Systeme und Täter. Iss, bevor die Lasagne kalt wird.
+> 맞아요, 분업은 시스템과 가해자를 보호해요. 라자냐 식기 전에 먹어요.
+
+**HANNA:** Um halb zwei kommt Yusuf auf den Bildschirm. Vorher will ich kurz nachdenken.
+> 1시 반에 유수프가 화면에 나와요. 그 전에 잠깐 생각하고 싶어요.
+
+**JUDITH:** Klar. Wo gibt es hier Kaffee? Sonst verstehe ich die Hälfte der Grafik nicht.
+> 그래요. 커피는 어디 있죠? 안 마시면 그래프 절반은 이해 못 해요.
+
+**HANNA:** Dort an der Maschine, mit dem Besucherausweis sogar umsonst.
+> 저기 기계 옆이에요, 방문자 카드면 무료예요.
+
+**HANNA:** Bring mir bitte auch einen mit. Ich hatte nur einen halben Becher Tee.
+> 내 것도 하나 가져다 줘요. 차를 반 잔밖에 못 마셨어요.
+
+**JUDITH:** Mache ich. Bin gleich zurück.
+> 그럴게요. 금방 올게요.
 
 ## Szene 6 — Videokonferenz mit Berlin · 베를린과의 화상 회의
 
-**YUSUF:** Hallo zusammen, ich sehe euch beide, aber mein Bild friert gerade immer wieder ein. Bei eingefrorenen Konten sollte wenigstens die Verbindung flüssig laufen, oder?
-> 안녕하세요 다들, 두 분이 보이는데 제 화면이 자꾸 멈춰요. 동결된 계좌가 있는 마당에 연결이라도 매끄러워야 하는 거 아닌가요?
+**YUSUF:** Hallo zusammen! Mein Bild friert gerade immer wieder ein.
+> 안녕하세요 다들! 제 화면이 자꾸 멈춰요.
 
-**HANNA:** Dein Witz hat sich gerade so eingefroren wie die Konten. Wie weit bist du mit den Kontodaten, die Frau Keller uns heute früh freigegeben hat?
-> 네 농담이 방금 계좌처럼 얼어붙었어. 켈러 검사가 오늘 아침 열어 준 계좌 데이터는 어디까지 했어?
+**YUSUF:** Bei eingefrorenen Konten sollte wenigstens die Verbindung laufen, oder?
+> 동결된 계좌가 있는 마당에 연결이라도 돼야 하지 않나요?
 
-**YUSUF:** Ich habe alle elf Konten in einer Graphdatenbank zusammengeführt. Das sind über viertausend Transaktionen in sechs Jahren. Ich teile jetzt meinen Bildschirm, dann seht ihr die Karte der Zahlungsflüsse.
-> 11개 계좌를 전부 그래프 데이터베이스에 통합했어요. 6년 동안 거래가 4천 건이 넘어요. 이제 화면을 공유할게요, 자금 흐름 지도를 보실 수 있어요.
+**HANNA:** Dein Witz ist auch gerade eingefroren. Wie weit bist du mit den Kontodaten?
+> 네 농담도 방금 얼어붙었어. 계좌 데이터는 어디까지 했어?
 
-**HANNA:** Das ist mehr, als ich erwartet hatte. Wie lange hast du gebraucht, bis alles in der Datenbank war?
-> 생각보다 많네. 전부 데이터베이스에 넣는 데 얼마나 걸렸어?
+**YUSUF:** Alle elf Konten sind in einer Graphdatenbank. Über viertausend Transaktionen in sechs Jahren.
+> 11개 계좌 모두 그래프 데이터베이스에 있어요. 6년간 거래 4천 건 이상이에요.
 
-**YUSUF:** Die halbe Nacht. Die Kontoauszüge kamen als PDF, ich musste sie erst in Tabellen umwandeln und dann von Hand auf Fehler prüfen.
-> 밤의 절반이요. 거래 내역이 PDF로 와서, 먼저 표로 변환하고 나서 손으로 오류를 확인해야 했어요.
+**HANNA:** Das ist mehr, als ich dachte. Wie lange hat das gedauert?
+> 생각보다 많네. 얼마나 걸렸어?
 
-**JUDITH:** Ich sehe es. Das sieht aus wie ein Spinnennetz mit drei Zentren. Kannst du uns erklären, was die Farben bedeuten?
-> 보여요. 중심 셋이 있는 거미줄 같네요. 색이 무슨 뜻인지 설명해 줄래요?
+**YUSUF:** Die halbe Nacht. Die Auszüge kamen als PDF, ich musste sie erst umwandeln.
+> 밤의 절반요. 내역이 PDF로 와서 먼저 변환해야 했어요.
 
-**YUSUF:** Klar. Rot sind Eingänge von Rechtsanwaltskanzleien, Blau sind Zahlungen an Stiftungen und gemeinnützige Vereine, Grün sind Auszahlungen an Privatpersonen. Die dicken Pfeile zeigen größere Summen, und was ihr hier seht, ist eine klare Hierarchie.
-> 물론이죠. 빨강은 법률사무소에서 들어온 입금, 파랑은 재단과 공익 단체로 나간 지급, 초록은 개인에게 나간 지급이에요. 굵은 화살표는 더 큰 금액이고, 여기서 보이는 건 분명한 위계예요.
+**YUSUF:** Dann habe ich alles von Hand auf Fehler geprüft. Ich teile jetzt den Bildschirm.
+> 그다음 손으로 오류를 확인했어요. 이제 화면을 공유할게요.
 
-**HANNA:** Dann beschreib mir den Weg von oben nach unten. Ich will wissen, wo das Geld herkommt und wo es verschwindet.
-> 그럼 위에서 아래로 가는 경로를 설명해 줘. 돈이 어디서 오고 어디로 사라지는지 알고 싶어.
+**JUDITH:** Ich sehe es. Das ist ein Spinnennetz mit drei Zentren. Was bedeuten die Farben?
+> 보여요. 중심 셋인 거미줄이네요. 색은 무슨 뜻이죠?
 
-**YUSUF:** Oben steht eine Berliner Kanzlei, hinter der wir den Notar vermuten. Sie überweist in Tranchen von jeweils neunzig- bis hunderttausend Franken, nie darüber, auf das Konto der Albis Fiduziar. Von dort geht das Geld an ein historisches Forschungsinstitut in Deutschland als Zuwendung für „wissenschaftliche Projekte".
-> 맨 위에는 우리가 공증인이 뒤에 있다고 의심하는 베를린의 법률사무소가 있어요. 한 번에 9만~10만 프랑씩, 절대 그 이상은 안 되게 알비스 피두치아 계좌로 보내요. 거기서 독일의 한 역사연구소로 "학술 프로젝트" 지원금 명목으로 나갑니다.
+**YUSUF:** Klar. Rot sind Eingänge von Kanzleien, Blau sind Zahlungen an Stiftungen und Vereine.
+> 물론이죠. 빨강은 법률사무소 입금, 파랑은 재단과 단체로의 지급이에요.
 
-**JUDITH:** Das Forschungsinstitut kennen wir aus der Akte, es ist eine der Tarnorganisationen des Kordon. Was passiert danach mit dem Geld?
-> 그 연구소는 서류에서 아는 곳이에요, 코르도네의 위장 조직 중 하나죠. 그 뒤로 돈은 어떻게 되나요?
+**YUSUF:** Grün sind Auszahlungen an Privatpersonen. Dicke Pfeile heißen größere Summen.
+> 초록은 개인에게 나간 지급이에요. 굵은 화살표는 더 큰 금액이고요.
 
-**YUSUF:** Das Institut hat wiederum eine Stiftung gegründet, die Eichhain-Stiftung, und die schüttet jährlich Fördergelder aus. Ein Großteil geht an einen Verein namens „Junges Erbe e. V.", der Jugendcamps und Wochenendseminare veranstaltet, mit sehr eigenem Geschichtsbild.
-> 연구소는 다시 재단을 세웠는데 아이히하인 재단이고, 매년 지원금을 지급해요. 대부분이 "융에스 에르베 e. V."라는 단체로 가고, 이 단체는 청소년 캠프와 주말 세미나를 여는데 역사관이 아주 독특해요.
+**HANNA:** Dann beschreib mir den Weg von oben nach unten. Wo kommt das Geld her?
+> 그럼 위에서 아래로 경로를 설명해 줘. 돈은 어디서 와?
 
-**HANNA:** Mit einem Geschichtsbild, das wir als verharmlosend und bei Bedarf als strafbar einstufen würden. Das Geld läuft also durch eine saubere Fassade bis in eine Struktur, die junge Menschen anspricht.
-> 우리라면 사태를 축소하는 것으로, 필요하면 처벌 대상으로 분류할 역사관이죠. 그러니까 돈이 깨끗한 외관을 거쳐 젊은 사람들에게 다가가는 조직까지 이어지는 거군요.
+**YUSUF:** Oben steht eine Berliner Kanzlei, hinter der wir den Notar vermuten.
+> 맨 위엔 공증인이 뒤에 있다고 의심되는 베를린 법률사무소가 있어요.
 
-**YUSUF:** Genau. Auf den Buchungsbelegen steht überall „Historische Forschungsförderung" oder „Bildungsarbeit". Auf dem Papier ist das alles gemeinnützig und steuerlich absetzbar, und so zahlt am Ende der deutsche Steuerzahler mit.
-> 맞아요. 전표마다 "역사 연구 지원"이나 "교육 활동"이라고 적혀 있어요. 서류상으로는 전부 공익이고 세금 공제도 돼서, 결국 독일 납세자도 같이 내는 셈이에요.
+**YUSUF:** Sie überweist Tranchen von neunzig- bis hunderttausend Franken, nie darüber, an die Albis Fiduziar.
+> 9만~10만 프랑씩, 절대 그 이상은 안 되게 알비스 피두치아로 보내요.
 
-**JUDITH:** Das ist ein zusätzliches Delikt, nämlich Steuerhinterziehung beziehungsweise unberechtigte Gemeinnützigkeit. Das bringt uns zur Frage, ob die Finanzverwaltung die Anerkennung als gemeinnützig widerrufen kann.
-> 추가 범죄죠, 세금 포탈 또는 부당한 공익 지위요. 그러면 세무당국이 공익 인정을 취소할 수 있느냐는 문제가 따라와요.
+**JUDITH:** Und von dort?
+> 거기서는요?
 
-**HANNA:** Dazu können wir später den Bundesrechnungshof und die Finanzbehörde anfragen. Yusuf, was ist mit den Auffälligkeiten? Du hattest mir vorhin geschrieben, dass du ein Muster entdeckt hast.
-> 그건 나중에 연방회계감사원과 세무 당국에 문의할 수 있어요. 유수프, 이상 징후는 어떻게 됐어? 아까 패턴을 발견했다고 썼잖아.
+**YUSUF:** Von dort an ein historisches Forschungsinstitut in Deutschland, angeblich für „wissenschaftliche Projekte".
+> 독일의 역사연구소로요, "학술 프로젝트" 명목으로요.
 
-**YUSUF:** Ja, es gibt drei. Erstens: Alle Eingänge liegen knapp unter der Meldeschwelle. Zweitens: Immer am letzten Werktag des Quartals wandert ein runder Betrag von der Albis zur Limmat Treuhand und wieder zurück, ohne dass sich etwas ändert. Drittens: Eine Zahlung an einen Vermittler taucht in jedem Quartal auf.
-> 네, 세 가지가 있어요. 첫째, 모든 입금이 보고 기준 바로 아래예요. 둘째, 매 분기 마지막 영업일에 알비스에서 림마트 신탁으로 딱 떨어지는 금액이 갔다가 아무것도 변하지 않은 채 되돌아와요. 셋째, 중개인에게 가는 지급이 분기마다 나타나요.
+**JUDITH:** Das Institut kennen wir aus der Akte. Eine Tarnorganisation des Kordon.
+> 그 연구소는 서류에서 알아요. 코르도네의 위장 조직이죠.
 
-**JUDITH:** Das zweite Muster ist ein klassisches Ringgeschäft, das nur dazu dient, Buchungen zu erzeugen. Und der Vermittler? Hast du einen Namen?
-> 두 번째는 장부 기록만 만들어 내는 전형적인 순환 거래군요. 그리고 중개인은요? 이름 있어요?
+**JUDITH:** Und was passiert danach mit dem Geld?
+> 그 뒤에 돈은 어떻게 되나요?
 
-**YUSUF:** Ich habe nur ein Kürzel, „D. L. Vermittlung", mit einer Provision von zwei Komma fünf Prozent. Wenn ich nicht ganz danebenliege, steht das D. für Dmitri, und das L. kennt ihr aus der Akte der dritten Staffel.
-> 약어만 있어요, "D. L. 중개", 수수료는 2.5퍼센트고요. 제가 크게 틀리지 않았다면 D는 드미트리이고, L은 세 번째 시즌 서류에서 아시는 그거예요.
+**YUSUF:** Das Institut hat die Eichhain-Stiftung gegründet. Die schüttet jährlich Fördergelder aus.
+> 연구소가 아이히하인 재단을 세웠고, 재단이 매년 지원금을 지급해요.
 
-**HANNA:** Dmitri Lenz. Der Energiemakler. Dann hängt sein Honorar an den Quartalsbewegungen, das heißt, er wird dafür bezahlt, Geld zu bewegen, nicht Güter. Das ist ein starkes Indiz für die Funktion als Mittelsmann.
-> 드미트리 렌츠. 에너지 중개인이죠. 그럼 그의 수수료는 분기별 움직임에 붙어 있다는 뜻이고, 상품이 아니라 돈을 옮기는 대가로 받는 거네요. 중개인 기능을 보여 주는 강한 정황 증거예요.
+**YUSUF:** Das meiste geht an den Verein „Junges Erbe e. V.". Der macht Jugendcamps mit sehr eigenem Geschichtsbild.
+> 대부분은 "융에스 에르베 e. V."로 가요. 역사관이 아주 독특한 청소년 캠프를 열어요.
 
-**HANNA:** Yusuf, bevor wir auflegen: Wie belastbar sind diese Daten vor Gericht? Wenn die Verteidigung fragt, ob du etwas verändert oder ergänzt hast, was antwortest du?
-> 유수프, 끊기 전에 하나만. 이 데이터는 법정에서 얼마나 신뢰할 수 있어? 변호인이 네가 뭔가 바꿨거나 보탰는지 물으면 뭐라고 답할 거야?
+**HANNA:** Ein Geschichtsbild, das wir als verharmlosend und notfalls als strafbar einstufen würden.
+> 우리라면 축소하는, 필요하면 처벌 대상인 역사관으로 분류할 거예요.
 
-**YUSUF:** Ich habe die Rohdaten schreibgeschützt kopiert und die Prüfsumme der Originaldatei im Protokoll vermerkt. Jede Auswertung läuft auf der Kopie, und ich dokumentiere jeden Filter, sodass ein Gutachter meine Arbeit Schritt für Schritt nachbauen kann.
-> 원본 데이터는 쓰기 방지로 복사했고 원본 파일의 체크섬을 조서에 기록했어요. 모든 분석은 사본에서 돌리고 필터 하나하나 문서화해서 감정인이 제 작업을 단계별로 재현할 수 있어요.
+**HANNA:** Also läuft das Geld durch eine saubere Fassade zu Jugendlichen.
+> 그러니까 돈이 깨끗한 외관을 거쳐 젊은 사람들에게 가는 거네요.
 
-**JUDITH:** Das ist genau das, was ein Richter hören will. Schreib mir die Zusammenfassung bitte als Gutachten mit Datum und Unterschrift, das ich der Akte beifügen kann.
-> 판사가 듣고 싶어 하는 바로 그거예요. 요약을 날짜와 서명이 있는 감정서로 써서 보내 줘요, 기록에 첨부할 수 있게요.
+**YUSUF:** Genau. Auf den Belegen steht überall „Historische Forschungsförderung" oder „Bildungsarbeit".
+> 맞아요. 전표마다 "역사 연구 지원"이나 "교육 활동"이라고 적혀 있어요.
 
-**YUSUF:** Mache ich. Ach ja, Hanna, noch etwas Privates: Dein Chef hat mir heute Morgen ausrichten lassen, dass ich nicht mehr mit dir kommunizieren soll, solange die Anhörung läuft. Ich habe ihm gesagt, ich hätte ein technisches Problem mit meinem Mikrofon.
-> 할게요. 아, 한나, 사적인 얘기 하나만. 오늘 아침 네 상관이 청문이 진행되는 동안은 너와 소통하지 말라고 전하게 했어. 마이크에 기술적 문제가 있다고 말해 뒀지.
+**YUSUF:** Auf dem Papier ist alles gemeinnützig und steuerlich absetzbar. Am Ende zahlt der Steuerzahler mit.
+> 서류상 전부 공익이고 세금 공제돼요. 결국 납세자도 같이 내는 셈이에요.
 
-**HANNA:** Danke, aber bring dich meinetwegen nicht in Schwierigkeiten. Wenn du die Daten liefern musst, tu es über die Staatsanwaltschaft, damit nichts den Anschein eines privaten Weges hat.
-> 고맙지만 나 때문에 곤란해지지 마. 데이터를 넘겨야 하면 검찰을 통해 해, 사적 경로처럼 보이는 일이 없도록.
+**JUDITH:** Das ist ein zusätzliches Delikt: unberechtigte Gemeinnützigkeit. Kann das Finanzamt sie widerrufen?
+> 추가 범죄죠, 부당한 공익 지위요. 세무서가 그걸 취소할 수 있나요?
 
-**YUSUF:** Verstanden. Ich hänge mich jetzt aus, bevor mein Bild wieder einfriert. Und, Hanna, pass auf dich auf. Es gibt Tage, an denen man die falsche Tür aufmacht.
-> 알겠어. 화면이 또 얼기 전에 나갈게. 그리고 한나, 몸조심해. 잘못된 문을 여는 날이 있으니까.
+**HANNA:** Das fragen wir später die Finanzbehörde. Yusuf, du hattest ein Muster entdeckt?
+> 그건 나중에 세무 당국에 물어보죠. 유수프, 패턴을 발견했다며?
+
+**YUSUF:** Ja, sogar drei. Erstens: Alle Eingänge liegen knapp unter der Meldeschwelle.
+> 네, 세 가지예요. 첫째, 모든 입금이 신고 기준 바로 아래예요.
+
+**YUSUF:** Zweitens: Am letzten Werktag jedes Quartals wandert ein runder Betrag von der Albis zur Limmat Treuhand und zurück.
+> 둘째, 매 분기 마지막 영업일에 딱 떨어지는 금액이 알비스에서 림마트 신탁으로 갔다 돌아와요.
+
+**YUSUF:** Drittens: Jedes Quartal geht eine Zahlung an einen Vermittler.
+> 셋째, 분기마다 중개인에게 지급이 나가요.
+
+**JUDITH:** Das zweite ist ein klassisches Ringgeschäft, nur um Buchungen zu erzeugen. Hast du einen Namen?
+> 두 번째는 장부만 만드는 전형적인 순환 거래네요. 이름은 있어요?
+
+**YUSUF:** Nur ein Kürzel: „D. L. Vermittlung", zwei Komma fünf Prozent Vermittlungsprovision.
+> 약어뿐이에요. "D. L. 중개", 중개 수수료 2.5퍼센트요.
+
+**YUSUF:** Das D. steht wohl für Dmitri. Das L. kennt ihr aus der Akte der dritten Staffel.
+> D는 아마 드미트리고, L은 세 번째 시즌 서류에서 아실 거예요.
+
+**HANNA:** Dmitri Lenz. Der Energiemakler. Er wird also dafür bezahlt, Geld zu bewegen, nicht Güter.
+> 드미트리 렌츠, 에너지 중개인이죠. 상품이 아니라 돈을 옮기고 받는 거네요.
+
+**HANNA:** Yusuf, noch was: Wie belastbar sind die Daten vor Gericht?
+> 유수프, 하나만 더. 이 데이터는 법정에서 얼마나 믿을 만해?
+
+**YUSUF:** Ich habe die Rohdaten schreibgeschützt kopiert und die Prüfsumme im Protokoll vermerkt.
+> 원본을 쓰기 방지로 복사하고 체크섬을 조서에 기록했어요.
+
+**YUSUF:** Jede Auswertung läuft auf der Kopie, und jeden Filter dokumentiere ich.
+> 분석은 전부 사본에서 하고 필터마다 문서화해요.
+
+**JUDITH:** Genau das will ein Richter hören. Schreib mir bitte ein Gutachten mit Datum und Unterschrift.
+> 판사가 딱 듣고 싶어 하는 말이에요. 날짜와 서명이 든 감정서를 써 줘요.
+
+**YUSUF:** Mache ich. Ach ja, Hanna: Dein Chef will nicht, dass ich mit dir rede.
+> 할게요. 아, 한나, 네 상관이 나더러 너랑 말하지 말래.
+
+**YUSUF:** Ich habe gesagt, mein Mikrofon sei kaputt.
+> 마이크가 고장 났다고 해 뒀어.
+
+**HANNA:** Danke, aber bring dich nicht in Schwierigkeiten. Liefer die Daten über die Staatsanwaltschaft.
+> 고맙지만 곤란해지지 마. 데이터는 검찰을 통해 넘겨.
+
+**YUSUF:** Verstanden. Ich häng mich aus, bevor das Bild wieder einfriert. Pass auf dich auf, Hanna.
+> 알겠어. 화면이 또 얼기 전에 나갈게. 몸조심해, 한나.
 
 ## Szene 7 — Befragungsraum der Kantonspolizei Zug · 추크 주 경찰 신문실, 오후
 
-**KELLER:** Herr Verwaltungsrat, Sie hatten mit Ihrem Anwalt Gelegenheit zu sprechen. Ich möchte Ihnen nun eine Frage stellen, auf die Sie nicht antworten müssen. Aber überlegen Sie bitte, was für Sie spricht und was nicht.
-> 이사님, 변호사와 상의하실 기회가 있었죠. 이제 대답하지 않아도 되는 질문을 하나 드리겠습니다. 하지만 무엇이 당신에게 유리하고 무엇이 아닌지 생각해 보세요.
+**KELLER:** Herr Verwaltungsrat, Sie hatten Gelegenheit, mit Ihrem Anwalt zu sprechen.
+> 이사님, 변호사와 상의할 기회가 있었죠.
 
-**TREUHÄNDER:** Mein Anwalt rät mir, zu schweigen. Ich möchte aber eines klarstellen: Ich habe nie gewusst, was die Beteiligten mit dem Geld vorhatten.
-> 변호사는 침묵하라고 조언합니다. 하지만 하나는 분명히 하고 싶어요. 관련자들이 그 돈으로 무엇을 하려는지 저는 전혀 몰랐습니다.
+**KELLER:** Ich stelle jetzt eine Frage, die Sie nicht beantworten müssen. Es ist Ihr Aussageverweigerungsrecht.
+> 지금 대답하지 않아도 되는 질문을 하겠습니다. 진술 거부권이 있으니까요.
 
-**KELLER:** Das kann sein. Die Frage ist aber, ob Sie es hätten wissen müssen. Wer über zehn Jahre dreimal im Jahr dieselbe Summe zwischen denselben Gesellschaften verschiebt, hat vermutlich ein Bild davon, wozu das gut ist.
-> 그럴 수 있죠. 하지만 문제는 알았어야 했느냐입니다. 10년 동안 같은 금액을 같은 회사들 사이에서 1년에 세 번씩 옮긴 사람이라면, 그게 무슨 소용인지 대략 그림이 있었을 거예요.
+**TREUHÄNDER:** Mein Anwalt rät mir zu schweigen. Eines möchte ich aber klarstellen.
+> 변호사는 침묵하라고 합니다. 하지만 하나는 분명히 하고 싶어요.
 
-**TREUHÄNDER:** Ich bin Treuhänder, das heißt, ich erhalte Aufträge und führe sie aus. Ich habe meine Pflicht zur Sorgfalt erfüllt, indem ich die Formulare eingeholt habe.
-> 저는 신탁 관리인이고, 의뢰를 받아 수행합니다. 서식을 징구함으로써 주의 의무를 다했어요.
+**TREUHÄNDER:** Ich habe nie gewusst, was die Beteiligten mit dem Geld vorhatten.
+> 관련자들이 그 돈으로 뭘 하려는지 전혀 몰랐어요.
 
-**HANNA:** Und die Formulare enthalten den Namen „H. Weber". Hat Sie je jemand gebeten, diesen Namen nicht zu überprüfen? Das ist nicht die Frage, ob Sie etwas Falsches getan haben, sondern ob man Sie zu einer Unterlassung gebracht hat.
-> 그런데 서식에는 "H. 베버"라는 이름이 적혀 있어요. 누가 이 이름을 확인하지 말라고 부탁한 적이 있나요? 잘못된 일을 했느냐가 아니라 누군가 당신이 확인하지 않도록 만든 적이 있느냐는 질문이에요.
+**KELLER:** Das kann sein. Aber hätten Sie es wissen müssen?
+> 그럴 수 있죠. 하지만 알았어야 하지 않나요?
 
-**TREUHÄNDER:** Ich kann dazu nichts sagen. Aber ich bitte Sie festzuhalten, dass ich kooperieren will, sobald ich weiß, dass mein Schutz gewährleistet ist.
-> 이에 대해선 말씀드릴 수 없어요. 하지만 제 보호가 보장되는 것을 알게 되면 협조하고 싶다는 점은 기록해 주세요.
+**KELLER:** Wer zehn Jahre lang dreimal jährlich dieselbe Summe zwischen denselben Firmen verschiebt, hat doch ein Bild davon.
+> 10년간 같은 금액을 같은 회사들 사이에서 1년에 세 번 옮긴 사람이라면 대략 그림이 있었겠죠.
 
-**KELLER:** Das halte ich fest. Herr Verwaltungsrat, ich lasse Ihnen eine Abschrift Ihrer Aussage zukommen und bitte Sie, sie in Ruhe zu lesen. Ihr Angebot nehme ich ernst, aber es bindet weder Sie noch mich.
-> 기록하겠습니다. 이사님, 진술 사본을 보내 드릴 테니 차분히 읽어 보세요. 당신의 제안은 진지하게 받아들이지만, 그것이 당신도 저도 구속하지는 않습니다.
+**TREUHÄNDER:** Ich bin Treuhänder. Ich führe Aufträge aus und habe die Formulare eingeholt.
+> 저는 신탁 관리인이에요. 의뢰를 수행했고 서식을 징구했어요.
 
-**KELLER:** Wir haben noch dreißig Minuten bis zur Besprechung mit dem Gericht. Hat jemand eine Frage zu den Beschlüssen, bevor wir hinfahren? Ich möchte nicht, dass sich einer von uns später schlecht vorbereitet fühlt.
-> 법원과의 회의까지 30분 남았어요. 가기 전에 결정문에 관해 질문 있는 사람 있나요? 나중에 누구도 준비가 부족했다고 느끼지 않았으면 해요.
+**HANNA:** Auf den Formularen steht der Name „H. Weber". Hat Sie je jemand gebeten, ihn nicht zu prüfen?
+> 서식에 "H. 베버"라는 이름이 있어요. 누가 이걸 확인하지 말라고 부탁한 적 있나요?
 
-**JUDITH:** Ich hätte eine Frage zur Beschwerdefrist. Gilt die Frist von zehn Tagen ab Zustellung oder ab Vollzug der Maßnahme?
-> 이의신청 기간에 관한 질문이에요. 10일 기간은 송달 시점부터인가요, 집행 시점부터인가요?
+**HANNA:** Es geht nicht darum, ob Sie etwas Falsches getan haben, sondern ob man Sie zum Wegsehen gebracht hat.
+> 잘못했느냐가 아니라 누가 외면하게 만들었느냐를 묻는 거예요.
 
-**KELLER:** Ab Zustellung der Verfügung. Bei Maßnahmen, die ohne vorherige Anhörung vollzogen wurden, beginnt sie mit der Mitteilung an den Betroffenen. Ich habe das im Protokoll vermerkt, damit niemand später behaupten kann, wir hätten die Frist verkürzt.
-> 처분 송달부터예요. 사전 청문 없이 집행된 조치는 당사자에게 통지된 때부터 시작됩니다. 나중에 우리가 기간을 줄였다고 주장하지 못하도록 조서에 적어 두었어요.
+**TREUHÄNDER:** Dazu kann ich nichts sagen. Aber halten Sie bitte fest, dass ich kooperieren will.
+> 그건 말씀드릴 수 없어요. 하지만 협조하고 싶다는 건 기록해 주세요.
+
+**TREUHÄNDER:** Sobald ich weiß, dass mein Schutz gewährleistet ist.
+> 제 보호가 보장되는 걸 알게 되면요.
+
+**KELLER:** Das halte ich fest. Ich nehme Ihr Angebot ernst, aber es bindet weder Sie noch mich.
+> 기록하겠습니다. 제안은 진지하게 받지만 당신도 저도 구속하지 않아요.
+
+**KELLER:** Eine Abschrift Ihrer Aussage schicke ich Ihnen. Lesen Sie sie in Ruhe.
+> 진술 사본을 보내 드립니다. 차분히 읽어 보세요.
+
+**KELLER:** Wir haben noch dreißig Minuten bis zum Gericht. Hat jemand Fragen zu den Beschlüssen?
+> 법원까지 30분 남았어요. 결정문에 질문 있나요?
+
+**JUDITH:** Ja, eine zur Beschwerdefrist. Gilt die Frist von zehn Tagen ab Zustellung oder ab Vollzug?
+> 네, 이의신청 기간요. 10일은 송달부터인가요, 집행부터인가요?
+
+**KELLER:** Ab Zustellung. Das steht auch in der Rechtsmittelbelehrung.
+> 송달부터예요. 불복 절차 안내서에도 있어요.
+
+**JUDITH:** Und bei Maßnahmen ohne vorherige Anhörung?
+> 사전 청문 없이 집행된 조치는요?
+
+**KELLER:** Da beginnt sie mit der Mitteilung an den Betroffenen. Ich habe es im Protokoll vermerkt.
+> 당사자에게 통지된 때부터예요. 조서에 적어 뒀어요.
+
+**KELLER:** Dann kann niemand später behaupten, wir hätten die Frist verkürzt.
+> 그러면 나중에 우리가 기간을 줄였다고 주장할 수 없죠.
 
 ## Szene 8 — Kellers Büro, Zürich, später Nachmittag · 취리히 켈러 검사 사무실, 늦은 오후
 
-**KELLER:** Setzen Sie sich, Frau Becker, Frau Maier. Ich habe Tee gekocht, und ich muss sagen, ich habe selten einen Tag erlebt, an dem so viel gleichzeitig gelang und so viel gleichzeitig hätte misslingen können.
-> 앉으세요, 베커 씨, 마이어 검사님. 차를 끓였어요. 이렇게 많은 일이 한꺼번에 성공했고 동시에 이렇게 많은 일이 틀어질 수도 있었던 날은 드물었다고 말씀드려야겠네요.
+**KELLER:** Setzen Sie sich, Frau Becker, Frau Maier. Ich habe Tee gekocht.
+> 앉으세요, 베커 씨, 마이어 검사님. 차를 끓였어요.
 
-**JUDITH:** Das stimmt. Ohne den Anruf von Herrn Zumsteg hätten wir morgen nur leere Büros gefunden. Wie schätzen Sie die Chancen für die Entsiegelung ein?
-> 맞아요. 춤슈테크 씨의 전화가 없었다면 내일 빈 사무실밖에 없었을 거예요. 봉인 해제의 가능성은 어떻게 보시나요?
+**KELLER:** Selten ist an einem Tag so viel gelungen und hätte so viel misslingen können.
+> 하루에 이렇게 많은 일이 성공하고 또 틀어질 수도 있던 건 드물어요.
 
-**KELLER:** Gut, weil unsere Begründung konkret ist. Der Richter wird wahrscheinlich in vierzehn Tagen entscheiden. Der Treuhänder hat zwar Beschwerde eingelegt, aber ich glaube nicht, dass sie durchkommt.
-> 좋다고 봅니다, 우리 근거가 구체적이니까요. 판사는 아마 2주 안에 결정할 거예요. 신탁 관리인이 이의를 제기했지만 받아들여질 것 같지 않아요.
+**JUDITH:** Das stimmt. Ohne Herrn Zumstegs Anruf hätten wir leere Büros gefunden.
+> 맞아요. 춤슈테크 씨의 전화가 없었다면 빈 사무실만 봤을 거예요.
 
-**JUDITH:** Und was passiert in den vierzehn Tagen mit den versiegelten Kartons? Bleiben sie bei der Polizei?
-> 그리고 그 14일 동안 봉인된 상자들은 어떻게 되나요? 경찰이 보관하나요?
+**JUDITH:** Wie stehen die Chancen für die Entsiegelung?
+> 봉인 해제 가능성은 어떤가요?
 
-**KELLER:** Sie lagern in einem gesicherten Raum der Kantonspolizei, und jeder Zutritt wird protokolliert. Niemand geht allein hinein.
-> 주 경찰의 보안 구역에 보관되고, 출입은 전부 기록됩니다. 아무도 혼자 들어가지 않아요.
+**KELLER:** Gut, unsere Begründung ist konkret. Der Richter entscheidet wohl in vierzehn Tagen.
+> 좋아요, 우리 근거가 구체적이니까요. 판사는 아마 2주 안에 결정할 거예요.
 
-**HANNA:** Frau Keller, ich möchte mich noch einmal für Ihre Arbeit bedanken. Sie haben uns mit der Sperrung, der Siegelung und der Sicherung der Videoaufnahmen in knapp einem Tag mehr gegeben als in anderen Ländern in einem Monat.
-> 켈러 검사님, 다시 한번 업무에 감사드려요. 동결, 봉인, 영상 보전을 하루도 안 돼 해 주셔서 다른 나라에서 한 달 걸릴 일보다 많은 것을 주셨어요.
+**KELLER:** Der Treuhänder hat Beschwerde eingelegt, aber ich glaube nicht, dass sie durchkommt.
+> 신탁 관리인이 이의를 제기했지만 받아들여질 것 같지 않아요.
 
-**KELLER:** Danke, das höre ich gern. Und ich möchte etwas vorschlagen: Wir haben in den letzten zwei Tagen miteinander gearbeitet wie Kolleginnen. Ich heiße Marlies, und wenn es Ihnen recht ist, sagen wir du.
-> 고마워요, 기분 좋은 말이에요. 그리고 제안이 하나 있어요. 지난 이틀간 우리는 동료처럼 일했어요. 저는 마를리스예요, 괜찮다면 말을 놓죠.
+**JUDITH:** Was passiert in den vierzehn Tagen mit den Kartons? Bleiben sie bei der Polizei?
+> 14일 동안 상자들은 어떻게 되나요? 경찰이 보관하나요?
 
-**HANNA:** Gerne. Ich bin Hanna, und Judith kennst du ja schon. Es erleichtert vieles, wenn man in so einer Lage nicht ständig über Titel nachdenken muss.
-> 좋아요. 저는 한나이고 유디트는 이미 아시죠. 이런 상황에서 직함을 계속 신경 쓰지 않아도 되면 많은 게 수월해져요.
+**KELLER:** Ja, in einem gesicherten Raum der Kantonspolizei. Jeder Zutritt wird protokolliert.
+> 네, 주 경찰의 보안 구역에요. 출입은 모두 기록돼요.
 
-**KELLER:** Genau, in der Schweiz dauert es manchmal Jahre, bis man sich duzt, aber in einer Nacht mit Aktenvernichtern geht es schneller. Hanna, ich habe noch eine Frage, die mit dem Fall nur mittelbar zu tun hat.
-> 맞아요, 스위스에서는 말을 놓기까지 몇 년 걸릴 때도 있지만 파쇄기가 도는 밤에는 더 빨리 되네요. 한나, 사건과 간접적으로만 관련된 질문이 하나 있어요.
+**KELLER:** Niemand geht allein hinein. Das Sicherstellungsprotokoll liegt dort auch.
+> 아무도 혼자 안 들어가요. 확보 조서도 거기 있어요.
+
+**HANNA:** Frau Keller, ich möchte mich bedanken. In einem Tag haben Sie mehr erreicht als andere Länder in einem Monat.
+> 켈러 검사님, 감사드려요. 하루 만에 다른 나라가 한 달 걸릴 일보다 많이 해 주셨어요.
+
+**HANNA:** Sperrung, Siegelung, Videosicherung, alles in knapp einem Tag.
+> 동결, 봉인, 영상 보전까지 하루도 안 돼서요.
+
+**KELLER:** Danke, das höre ich gern. Und ich möchte etwas vorschlagen.
+> 고마워요, 기분 좋네요. 그리고 하나 제안할게요.
+
+**KELLER:** Wir haben zwei Tage wie Kolleginnen gearbeitet. Ich heiße Marlies. Wenn es Ihnen recht ist, sagen wir du.
+> 이틀간 우리는 동료처럼 일했어요. 저는 마를리스예요. 괜찮다면 말을 놓죠.
+
+**HANNA:** Gerne. Ich bin Hanna. Judith kennst du ja schon.
+> 좋아요. 저는 한나예요. 유디트는 이미 아시죠.
+
+**HANNA:** Das erleichtert vieles, wenn man nicht ständig über Titel nachdenkt.
+> 직함을 신경 쓰지 않아도 되면 많은 게 수월해지네요.
+
+**KELLER:** Genau. In der Schweiz dauert das oft Jahre, aber in einer Nacht mit Aktenvernichtern geht es schneller.
+> 맞아요. 스위스에선 몇 년 걸리기도 하지만 파쇄기 도는 밤엔 더 빠르네요.
+
+**KELLER:** Hanna, ich habe noch eine Frage, die nur mittelbar mit dem Fall zu tun hat.
+> 한나, 사건과 간접적으로만 관련된 질문이 하나 있어.
 
 **HANNA:** Frag nur.
-> 물어봐도 돼요.
+> 물어봐.
 
-**KELLER:** Du hast gestern gesagt, dass du die Aussage von Lenk bestätigt hast. Heute habe ich in einer Pressemeldung gelesen, dass gegen eine BND-Mitarbeiterin ein Disziplinarverfahren eingeleitet worden ist. Ich möchte nicht neugierig sein, aber falls das du bist, muss ich wissen, ob es deine Glaubwürdigkeit beeinflusst.
-> 어제 렌크의 진술을 확인했다고 했죠. 오늘 보도자료에서 BND 여직원에게 징계 절차가 시작됐다는 걸 읽었어요. 캐묻고 싶진 않지만 그게 당신이라면 신빙성에 영향을 주는지 알아야 해요.
+**KELLER:** In einer Pressemeldung stand, gegen eine BND-Mitarbeiterin läuft ein Disziplinarverfahren.
+> 보도자료에 BND 여직원 징계 절차가 시작됐다고 나왔어.
 
-**HANNA:** Die Frage ist berechtigt. Ja, es läuft ein Verfahren, und es hat mit der Weitergabe von Informationen an die Bundesanwaltschaft zu tun, nicht mit dem Inhalt meiner Aussagen. Judith kann dir das Aktenzeichen und die rechtliche Einordnung gerne geben.
-> 타당한 질문이에요. 네, 절차가 진행 중이고, 검찰에 정보를 넘긴 것과 관련이 있지 제 진술 내용과는 상관없어요. 유디트가 사건번호와 법적 분류를 기꺼이 알려 줄 수 있어요.
+**KELLER:** Ich will nicht neugierig sein. Aber falls du das bist, muss ich wissen, ob es deine Glaubwürdigkeit betrifft.
+> 캐묻고 싶진 않지만 너라면 신빙성에 영향이 있는지 알아야 해.
 
-**JUDITH:** Ich schicke dir morgen früh ein Schreiben, das erklärt, dass die Ermittlungen unabhängig vom Disziplinarverfahren geführt werden. Die Verteidigung wird das aufgreifen, aber wir können es entkräften.
-> 내일 아침 수사가 징계 절차와 독립적으로 진행된다는 걸 설명하는 서신을 보낼게요. 변호인이 이걸 문제 삼겠지만 우리는 반박할 수 있어요.
+**HANNA:** Die Frage ist berechtigt. Ja, es läuft ein Verfahren.
+> 타당한 질문이야. 응, 절차가 진행 중이야.
+
+**HANNA:** Es geht um die Weitergabe von Informationen an die Bundesanwaltschaft, nicht um meine Aussagen.
+> 검찰에 정보를 넘긴 일이지 내 진술 내용은 아니야.
+
+**JUDITH:** Ich schicke dir morgen früh ein Schreiben. Die Ermittlungen laufen unabhängig vom Disziplinarverfahren.
+> 내일 아침 서신을 보낼게요. 수사는 징계 절차와 독립적으로 진행된다고요.
+
+**JUDITH:** Die Verteidigung wird es aufgreifen, aber wir können es entkräften.
+> 변호인이 문제 삼겠지만 우리는 반박할 수 있어요.
 
 ## Szene 9 — Bank Rhein & Limmat, Tresorraum · 라인 앤 림마트 은행, 금고실, 저녁
 
-**ZUMSTEG:** Frau Becker, Frau Keller, Frau Maier, ich muss Sie noch kurz um Aufmerksamkeit bitten. Bei der Durchsicht unserer Schließfachverzeichnisse bin ich auf etwas gestoßen, das ich Ihnen vor der Auswertung zeigen wollte.
-> 베커 씨, 켈러 검사님, 마이어 검사님, 잠깐만 주의를 부탁드려요. 대여 금고 목록을 검토하다가 분석 전에 보여 드리고 싶은 것을 발견했습니다.
+**ZUMSTEG:** Frau Becker, Frau Keller, Frau Maier, ich muss Sie noch kurz um Aufmerksamkeit bitten.
+> 베커 씨, 켈러 검사님, 마이어 검사님, 잠깐만 주목해 주세요.
 
 **KELLER:** Wir hören, Herr Zumsteg. Sie sehen blass aus. Ist es etwas Gravierendes?
 > 듣고 있어요, 춤슈테크 씨. 안색이 창백하네요. 심각한 건가요?
 
-**ZUMSTEG:** Es betrifft eines der Schließfächer, Nummer vierhundertsiebzehn im Untergeschoss. Das Fach wird seit dreiundzwanzig Jahren im Voraus bezahlt, immer in bar, jeweils für zwei Jahre. Und die Mieterin trägt den Namen „R. Becker".
-> 대여 금고 중 하나, 지하 417번에 관한 거예요. 그 금고는 23년째 선불로, 항상 현금으로, 한 번에 2년씩 임대료가 지불됐어요. 그리고 임차인 이름이 "R. 베커"로 되어 있습니다.
+**ZUMSTEG:** Ich bin bei den Schließfächern auf etwas gestoßen. Das wollte ich Ihnen vor der Auswertung zeigen.
+> 대여 금고 목록에서 뭔가 발견했어요. 분석 전에 보여 드리고 싶었어요.
 
-**JUDITH:** Becker? Hanna, ist das ein Zufall? Das ist ein häufiger Name, aber im Zusammenhang mit der Initiale ...
-> 베커라고요? 한나, 우연일까요? 흔한 이름이지만 이니셜과 함께 나오니까...
+**ZUMSTEG:** Es ist das Schließfach Nummer vierhundertsiebzehn im Untergeschoss.
+> 지하 417번 금고예요.
 
-**HANNA:** Meine Mutter heißt Renate Becker. Die Initiale stimmt, der Nachname stimmt. Aber ich habe sie nie mit einem Schweizer Bankfach in Verbindung gebracht, und ich weiß, dass sie nie Geld ins Ausland gebracht hat.
-> 제 어머니 이름은 레나테 베커예요. 이니셜도 맞고 성도 맞아요. 하지만 스위스 은행 금고와 어머니를 연결해 본 적이 한 번도 없고, 어머니가 해외로 돈을 옮긴 적이 없다는 것도 알아요.
+**ZUMSTEG:** Es wird seit dreiundzwanzig Jahren im Voraus bezahlt, immer bar, jeweils für zwei Jahre.
+> 23년째 선불로, 항상 현금으로, 한 번에 2년씩 지불됐어요.
 
-**KELLER:** Hanna, ich möchte nichts unterstellen. Das Fach könnte auch auf eine ganz andere Person lauten. Wir müssen die Unterschriftenkarte und die Ausweiskopie prüfen, bevor wir irgendeine Folgerung ziehen.
-> 한나, 아무것도 단정하고 싶지 않아요. 그 금고가 전혀 다른 사람 명의일 수도 있어요. 어떤 결론을 내리기 전에 서명 카드와 신분증 사본을 확인해야 합니다.
+**ZUMSTEG:** Und die Mieterin heißt „R. Becker".
+> 그리고 임차인 이름이 "R. 베커"예요.
 
-**ZUMSTEG:** Die Karte liegt im Archiv, und ich hole sie, sobald die Verfügung auch das Schließfach umfasst. Es steht bislang nicht in der Liste der elf Konten. Ich habe sie noch nicht angefasst, und ich werde sie nicht anfassen, bevor Frau Keller es mir ausdrücklich erlaubt.
-> 카드는 보관소에 있고 처분이 금고까지 포함하는 즉시 가져오겠어요. 금고는 아직 11개 계좌 목록에 없습니다. 아직 손대지 않았고, 켈러 검사가 명시적으로 허락하기 전에는 손대지 않겠어요.
+**JUDITH:** Becker? Hanna, ist das Zufall? Der Name ist häufig, aber mit der Initiale ...
+> 베커요? 한나, 우연일까요? 흔한 이름이지만 이니셜까지...
 
-**KELLER:** Das ist richtig so. Ich beantrage die Erweiterung der Verfügung noch heute Abend. Hanna, ich will ehrlich sein: Wenn das Fach auf deine Mutter lautet, werde ich dich aus der Auswertung heraushalten müssen, um dich zu schützen.
-> 올바른 처리예요. 오늘 저녁 안에 처분 확대를 신청할게요. 한나, 솔직히 말할게요. 금고가 네 어머니 명의라면 너를 보호하기 위해서라도 분석에서 빼야 할 거예요.
+**HANNA:** Meine Mutter heißt Renate Becker. Die Initiale stimmt, der Nachname auch.
+> 제 어머니 이름이 레나테 베커예요. 이니셜도 성도 맞아요.
 
-**HANNA:** Ich verstehe. Ich bestehe nur darauf, dabei zu sein, wenn man es öffnet. Das ist nicht Ermittlungsinteresse, sondern ich will es mit eigenen Augen sehen, bevor ich irgendetwas zu meiner Mutter sage.
-> 이해해요. 열 때 입회하게만 해 주세요. 수사상 이익이 아니라, 어머니께 무슨 말이든 하기 전에 제 눈으로 직접 보고 싶어서예요.
+**HANNA:** Aber ich habe sie nie mit einem Schweizer Bankfach in Verbindung gebracht.
+> 하지만 어머니를 스위스 은행 금고와 연결해 본 적이 없어요.
 
-**JUDITH:** Wir finden dafür eine Lösung, die kein Verfahren gefährdet. Hanna, ich bleibe an deiner Seite, und du schreibst heute Abend keine Nachricht an deine Mutter, egal wie groß die Versuchung ist.
-> 절차를 위태롭게 하지 않는 방법을 찾을 거예요. 한나, 곁에 있을게요. 그리고 오늘 저녁에는 아무리 유혹이 커도 어머님께 메시지를 보내지 마요.
+**KELLER:** Hanna, ich will nichts unterstellen. Es könnte eine ganz andere Person sein.
+> 한나, 단정하고 싶지 않아. 전혀 다른 사람일 수도 있어.
 
-**HANNA:** Ich möchte Sie bitten, Herr Zumsteg, die Karte nicht allein zu holen. Nehmen Sie bitte zwei Zeugen mit, und lassen Sie einen Polizisten dabeisein, sonst verlieren wir den Wert des Beweismittels.
-> 춤슈테크 씨, 카드를 혼자 가져오지 말아 주세요. 증인 두 명을 데려가고 경찰관 한 명도 동석시키세요, 안 그러면 증거로서 가치를 잃어요.
+**KELLER:** Wir müssen erst die Unterschriftenkarte und die Ausweiskopie prüfen.
+> 먼저 서명 카드와 신분증 사본을 확인해야 해.
 
-**ZUMSTEG:** So hatte ich es vor. Das Archiv hat zwei Schlüssel, einen habe ich und einen die Leiterin der Sicherheit, und ohne beide Schlüssel öffnet sich die Tür nicht. Das ist unser Vier-Augen-Prinzip.
-> 그럴 생각이었습니다. 보관소 열쇠는 두 개이고 하나는 제가, 하나는 보안 책임자가 갖고 있어서 둘 다 없으면 문이 열리지 않아요. 우리의 4인 원칙입니다.
+**ZUMSTEG:** Die Karte liegt im Archiv. Ich hole sie, sobald die Verfügung auch das Schließfach umfasst.
+> 카드는 보관소에 있어요. 처분이 금고도 포함하면 가져오겠습니다.
 
-**KELLER:** Dann machen wir es morgen früh um acht Uhr, in meiner Anwesenheit und mit Videoaufzeichnung. Hanna, du wartest im Nebenraum, und ich hole dich, sobald wir wissen, wie die Unterschrift aussieht.
-> 그럼 내일 아침 8시에 제가 입회하고 영상 녹화하며 하죠. 한나, 너는 옆방에서 기다려, 서명이 어떻게 생겼는지 알게 되면 데리러 갈게.
+**ZUMSTEG:** Es steht noch nicht in der Liste der elf Konten. Ich habe es nicht angefasst.
+> 금고는 아직 11개 계좌 목록에 없어요. 손대지 않았습니다.
+
+**KELLER:** Richtig so. Ich stelle heute Abend einen Antrag auf Erweiterung der Verfügung.
+> 올바른 처리예요. 오늘 저녁 처분 확대를 신청할게요.
+
+**KELLER:** Und ich will ehrlich sein, Hanna: Wenn es auf deine Mutter lautet, halte ich dich aus der Auswertung heraus.
+> 솔직히 말할게, 한나. 네 어머니 명의면 너를 분석에서 빼야 해.
+
+**KELLER:** Das ist zu deinem Schutz.
+> 널 보호하기 위해서야.
+
+**HANNA:** Ich verstehe. Ich bestehe nur darauf, dabei zu sein, wenn man es öffnet.
+> 이해해. 열 때 입회하게만 해 줘.
+
+**HANNA:** Das ist kein Ermittlungsinteresse. Ich will es mit eigenen Augen sehen, bevor ich meiner Mutter etwas sage.
+> 수사상 이익이 아니야. 어머니께 말하기 전에 내 눈으로 보고 싶어.
+
+**JUDITH:** Wir finden eine Lösung, die kein Verfahren gefährdet. Ich bleibe an deiner Seite.
+> 절차를 위태롭게 하지 않는 방법을 찾을게요. 곁에 있을게요.
+
+**JUDITH:** Und schreib heute Abend bitte keine Nachricht an deine Mutter, egal wie groß die Versuchung ist.
+> 그리고 오늘 저녁엔 유혹이 커도 어머님께 메시지 보내지 마요.
+
+**HANNA:** Herr Zumsteg, holen Sie die Karte bitte nicht allein. Nehmen Sie zwei Zeugen und einen Polizisten mit.
+> 춤슈테크 씨, 카드를 혼자 가져오지 마세요. 증인 두 명과 경찰관 한 명을 데려가세요.
+
+**ZUMSTEG:** So hatte ich es vor. Das Archiv hat zwei Schlüssel, einen ich, einen die Leiterin der Sicherheit.
+> 그럴 생각이었어요. 열쇠는 두 개, 하나는 제가, 하나는 보안 책임자가 갖고 있어요.
+
+**ZUMSTEG:** Ohne beide öffnet sich die Tür nicht. Das ist unser Vier-Augen-Prinzip.
+> 둘 다 없으면 문이 안 열려요. 우리의 4인 원칙입니다.
+
+**KELLER:** Dann machen wir es morgen um acht, mit Videoaufzeichnung. Hanna, du wartest im Nebenraum.
+> 그럼 내일 8시에 영상 녹화하며 하죠. 한나, 넌 옆방에서 기다려.
+
+**KELLER:** Ich hole dich, sobald wir wissen, wie die Unterschrift aussieht.
+> 서명이 어떻게 생겼는지 알게 되면 데리러 갈게.
 
 ## Szene 10 — Hotelbar am Limmatquai, spätabends · 리마트 강변 호텔 바, 늦은 밤
 
-**JUDITH:** Du hast kaum etwas gegessen. Ich habe an der Bar einen Tee bestellt und für dich einen Kamillentee, du wirst heute Nacht sowieso nicht gut schlafen.
-> 거의 먹지 않았어요. 바에서 차를 시켰고 당신 몫으로 카모마일 차도 주문했어요, 어차피 오늘 밤은 잘 못 잘 거예요.
+**JUDITH:** Du hast kaum etwas gegessen. Ich habe dir einen Kamillentee bestellt.
+> 거의 안 먹었네요. 카모마일 차를 시켜 놨어요.
 
-**HANNA:** Danke. Ich versuche, nicht zu viel zu denken, aber ich sehe immer wieder diese Zeile im Verzeichnis: „R. Becker, Fach 417". Meine Mutter hat nie ein Auslandskonto gehabt, das hätte ich gemerkt.
-> 고마워요. 너무 생각하지 않으려 하는데 목록의 그 줄이 계속 보여요, "R. 베커, 417번 금고". 어머니는 외국 계좌를 가진 적이 없어요, 그랬다면 제가 알았을 거예요.
+**JUDITH:** Du schläfst heute Nacht sowieso nicht gut.
+> 어차피 오늘 밤은 잘 못 잘 거예요.
 
-**JUDITH:** Hättest du es gemerkt? Verzeih mir die Frage, aber du hast selbst gesagt, dass du über ihre Zeit in der DDR lange nichts gewusst hast. Menschen halten Dinge zurück, nicht aus Bosheit, sondern weil sie sich schämen.
-> 알았을까요? 이런 질문 미안해요, 하지만 어머님의 동독 시절에 관해 오랫동안 몰랐다고 당신이 직접 말했잖아요. 사람들은 악의가 아니라 부끄러워서 숨기기도 해요.
+**HANNA:** Danke. Ich sehe immer wieder diese Zeile: „R. Becker, Fach 417".
+> 고마워요. 그 줄이 계속 보여요. "R. 베커, 417번 금고".
 
-**HANNA:** Das stimmt, und genau das macht mir Angst. Ich habe Seidels Aussage gelesen und weiß, was meine Mutter damals unterschrieben hat. Aber ein Konto, über Jahre mit Bargeld bezahlt, das ist ein anderes Kaliber.
-> 맞아요, 바로 그게 무서워요. 자이델의 진술을 읽었고 어머니가 그때 무엇에 서명했는지 알아요. 하지만 몇 년 동안 현금으로 지불한 금고는 차원이 다른 일이에요.
+**HANNA:** Meine Mutter hatte nie ein Auslandskonto. Das hätte ich gemerkt.
+> 어머니는 외국 계좌가 없었어요. 알았을 거예요.
 
-**JUDITH:** Vielleicht ist es gar nicht ihre Unterschrift. Vielleicht hat jemand ihren Namen benutzt, genau wie der Name „H. Weber" auf den Formularen. Wer mit falschen Identitäten arbeitet, nimmt gern echte Namen, die man später nicht sofort prüft.
-> 어쩌면 어머님의 서명이 아닐 수도 있어요. "H. 베버"가 서식에 쓰였듯 누군가 어머님 이름을 도용했을 수도 있죠. 가짜 신분으로 일하는 사람은 나중에 바로 확인되지 않는 실제 이름을 즐겨 쓰거든요.
+**JUDITH:** Hättest du das? Verzeih die Frage, aber über ihre DDR-Zeit hast du lange nichts gewusst.
+> 그랬을까요? 미안한 질문이지만 동독 시절엔 오랫동안 몰랐잖아요.
 
-**HANNA:** Das ist eine Möglichkeit, und ich klammere mich daran, ehrlich gesagt. Aber ich werde auch dem anderen Fall ins Auge sehen müssen, wenn die Karte morgen etwas zeigt, das ich nicht erwarte.
-> 가능성 중 하나고, 솔직히 저는 거기에 매달리고 있어요. 하지만 내일 카드가 예상 못 한 것을 보여 주면 다른 경우도 똑바로 마주해야겠죠.
+**JUDITH:** Menschen verschweigen Dinge, nicht aus Bosheit, sondern aus Scham.
+> 사람들은 악의가 아니라 부끄러워서 숨겨요.
 
-**JUDITH:** Dann machen wir es so, wie wir es immer machen: Wir lesen, was auf dem Papier steht, und nicht, was wir fürchten. Ich bin morgen um acht im Raum, und du wartest nebenan, wie Marlies gesagt hat.
-> 그럼 늘 하던 대로 해요. 두려워하는 것이 아니라 종이에 적힌 것을 읽는 거예요. 저는 내일 8시에 그 방에 있을 테니 당신은 마를리스가 말한 대로 옆방에서 기다려요.
+**HANNA:** Stimmt, und das macht mir ja gerade Angst. Ich kenne Seidels Aussage.
+> 맞아요, 그래서 무서운 거예요. 자이델의 진술을 알아요.
 
-**HANNA:** Einverstanden. Weißt du, es ist merkwürdig: Gestern Abend noch habe ich mich gefragt, ob ich nach dem Verfahren überhaupt noch beim Dienst bleibe. Heute weiß ich nur, dass ich diese Sache zu Ende bringen muss.
-> 동의해요. 이상하죠, 어제 저녁까지는 절차가 끝나면 근무를 계속할지 자문했어요. 오늘은 이 일을 끝까지 해야 한다는 것만 알겠어요.
+**HANNA:** Aber ein Schließfach, über Jahre bar bezahlt, ist ein anderes Kaliber.
+> 하지만 몇 년간 현금으로 낸 금고는 차원이 달라요.
 
-**JUDITH:** Das ist ein guter Zustand, um eine Nacht zu überstehen. Trink deinen Tee, und wenn du reden möchtest, klopf an die Wand, ich bin nebenan.
-> 밤을 넘기기에 좋은 상태예요. 차 마셔요, 얘기하고 싶으면 벽을 두드려요, 저는 옆방에 있어요.
+**JUDITH:** Vielleicht ist es nicht ihre Unterschrift. Vielleicht hat jemand ihren Namen benutzt, wie bei „H. Weber".
+> 어쩌면 어머님 서명이 아닐 거예요. "H. 베버"처럼 이름을 도용했을 수도 있죠.
 
-**HANNA:** Es hilft, dass jemand nebenan ist. Ich bin es gewohnt, solche Nächte allein durchzustehen.
-> 옆에 누가 있다는 게 도움이 돼요. 이런 밤은 혼자 버티는 게 익숙했거든요.
+**JUDITH:** Wer falsche Identitäten nutzt, nimmt gern echte Namen, die man nicht sofort prüft.
+> 가짜 신분을 쓰는 사람은 바로 확인 안 되는 진짜 이름을 즐겨 써요.
 
-**JUDITH:** Diesmal musst du es nicht allein tun. Und wenn du schlafen kannst, schlaf, die Karte läuft dir morgen nicht weg.
-> 이번에는 혼자 안 해도 돼요. 그리고 잘 수 있으면 자요, 그 카드는 내일 어디 도망가지 않으니까요.
+**HANNA:** Das ist eine Möglichkeit, und ich klammere mich, ehrlich gesagt, daran.
+> 가능성 중 하나고, 솔직히 거기에 매달리고 있어요.
 
-**HANNA:** Danke, Judith. Für den Tee, für die Geduld, für das mit der Nachricht an meine Mutter. Ich schreibe ihr nicht, versprochen, und ich rufe sie erst an, wenn ich weiß, wonach ich fragen muss.
-> 고마워요, 유디트. 차도, 인내심도, 어머니께 메시지 보내지 말라는 말도요. 약속해요, 안 쓸게요, 무엇을 물어야 하는지 알기 전에는 전화하지 않을 거예요.
+**HANNA:** Aber wenn die Unterschriftenkarte morgen etwas Unerwartetes zeigt, muss ich es auch ansehen.
+> 하지만 내일 서명 카드가 뜻밖의 것을 보여 주면 그것도 봐야죠.
 
-**JUDITH:** Das ist klug. Eine Frage zur falschen Zeit kann mehr zerstören als ein langes Schweigen. Gute Nacht, Hanna.
-> 현명해요. 때를 잘못 고른 질문은 긴 침묵보다 더 많은 것을 부술 수 있어요. 잘 자요, 한나.
+**JUDITH:** Dann machen wir es wie immer: Wir lesen, was auf dem Papier steht, nicht, was wir fürchten.
+> 그럼 늘 하던 대로 해요. 두려운 게 아니라 종이에 적힌 걸 읽는 거예요.
 
-**HANNA:** Gute Nacht. Und falls du in den nächsten Stunden etwas von Marlies hörst, weck mich bitte, egal um wie viel Uhr. Ich möchte nicht, dass ich von dieser Karte erst am Morgen erfahre.
-> 잘 자요. 그리고 앞으로 몇 시간 안에 마를리스에게 소식이 오면 몇 시든 깨워 줘요. 그 카드에 관해 아침에야 알고 싶지 않아요.
+**JUDITH:** Ich bin morgen um acht im Raum, und du wartest nebenan.
+> 내일 8시에 제가 방에 있고 당신은 옆방에서 기다려요.
+
+**HANNA:** Einverstanden. Gestern habe ich noch überlegt, ob ich nach dem Verfahren im Dienst bleibe.
+> 동의해요. 어제까지는 절차 후 근무를 계속할지 고민했어요.
+
+**HANNA:** Heute weiß ich nur, dass ich das zu Ende bringen muss.
+> 오늘은 이 일을 끝내야 한다는 것만 알아요.
+
+**JUDITH:** Das ist ein guter Zustand für eine Nacht. Und wenn du reden willst, klopf an die Wand.
+> 밤을 넘기기에 좋은 상태예요. 얘기하고 싶으면 벽을 두드려요.
+
+**HANNA:** Es hilft, dass jemand nebenan ist. Solche Nächte habe ich sonst allein verbracht.
+> 옆에 누가 있다는 게 도움이 돼요. 이런 밤은 보통 혼자 보냈어요.
+
+**JUDITH:** Diesmal nicht. Und schlaf, wenn du kannst. Die Karte läuft dir nicht weg.
+> 이번엔 아니에요. 잘 수 있으면 자요. 카드는 도망 안 가요.
+
+**HANNA:** Danke, Judith. Ich schreibe ihr nicht, versprochen.
+> 고마워요, 유디트. 어머니께 안 쓸게요, 약속해요.
+
+**HANNA:** Ich rufe sie erst an, wenn ich weiß, wonach ich fragen muss.
+> 무엇을 물어야 하는지 알기 전에는 전화하지 않을 거예요.
+
+**JUDITH:** Das ist klug. Eine Frage zur falschen Zeit zerstört mehr als langes Schweigen. Gute Nacht, Hanna.
+> 현명해요. 때를 잘못 고른 질문은 긴 침묵보다 더 많은 걸 부숴요. 잘 자요, 한나.
+
+**HANNA:** Gute Nacht. Falls Marlies sich meldet, weck mich bitte, egal um wie viel Uhr.
+> 잘 자요. 마를리스에게 소식 오면 몇 시든 깨워 줘요.
 
 ## Schlüsselausdrücke (핵심 표현)
 
@@ -488,6 +782,41 @@
 | 12 | das Schließfach | 대여 금고 |
 | 13 | die Unterschriftenkarte | 서명 카드 |
 | 14 | einen Antrag auf Erweiterung der Verfügung stellen | 처분 확대를 신청하다 |
+
+## Sprechübung (말하기 연습)
+
+### Nachsprechen — 따라 말하기 (대체로 짧은 문장 → 긴 문장 순)
+1. Frag nur.
+   > 물어봐.
+2. Und wofür?
+   > 무슨 명목이었죠?
+3. Kann ich mit Karte zahlen, oder nur bar?
+   > 카드로 되나요, 현금만 되나요?
+4. Das macht zusammen elf Franken fünfzig.
+   > 합쳐서 11프랑 50입니다.
+5. Ist das Wasser im Menüpreis drin?
+   > 물은 메뉴 가격에 포함인가요?
+6. Moment, versiegelt heißt, niemand darf sie öffnen?
+   > 잠깐만요, 봉인했다는 건 아무도 못 연다는 뜻인가요?
+7. Wessen Anweisung, wenn ich fragen darf?
+   > 누구의 지시인지 여쭤 봐도 될까요?
+8. Ich habe sie gestoppt. Sie war noch nicht gebucht.
+   > 제가 중지시켰어요. 아직 기장되지 않았습니다.
+9. Bitte schreiben Sie die genaue Uhrzeit hinein und den Namen des Mitarbeiters.
+   > 정확한 시각과 직원 이름을 적어 주세요.
+10. Ich bin morgen um acht im Raum, und du wartest nebenan.
+   > 내일 8시에 제가 방에 있고 당신은 옆방에서 기다려요.
+11. Wir haben noch dreißig Minuten bis zum Gericht. Hat jemand Fragen zu den Beschlüssen?
+   > 법원까지 30분 남았어요. 결정문에 질문 있나요?
+
+### Antworten — 대답 바꿔 말하기
+| Frage (질문) | Antwort A | Antwort B | 한국어 (질문 / 대답) |
+|---|---|---|---|
+| Wann sehen wir uns zur Befragung? | Heute Nachmittag. | Wir sehen uns heute Nachmittag zur Befragung. | 신문에서 언제 만나죠? / 오늘 오후요. · 오늘 오후 신문에서 만나요. |
+| Wo liegt das Schließfach? | Im Untergeschoss. | Im Untergeschoss, Nummer vierhundertsiebzehn. | 금고는 어디 있죠? / 지하에요. · 지하 417번이에요. |
+| Wie viel kostet das Menü? | Dreizehn Franken fünfzig. | Das Menü kostet dreizehn Franken fünfzig. | 메뉴는 얼마예요? / 13프랑 50이에요. · 메뉴는 13프랑 50입니다. |
+| Warum haben Sie die Überweisung gestoppt? | Wegen der Verfügung. | Weil die Verfügung seit sieben Uhr dreißig eingegangen war. | 왜 송금을 중지했나요? / 처분 때문에요. · 처분이 7시 30분부터 접수돼 있었기 때문이에요. |
+| Wer hat die Datei kopiert? | Yusuf. | Yusuf hat sie schreibgeschützt kopiert. | 파일은 누가 복사했죠? / 유수프요. · 유수프가 쓰기 방지로 복사했어요. |
 
 ## 화 끝 한 줄 (Cliffhanger)
 금고 417번의 임차인 "R. Becker"는 23년째 같은 방식으로 임대료를 내 왔고, 한나는 그 이니셜이 우연이길 바랐다.
