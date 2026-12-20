@@ -52,8 +52,8 @@
 **KONRAD:** Also eine Lücke von zwei Minuten. Gibt es Anzeichen für einen Kampf?
 > 그러니까 2분의 공백이군요. 몸싸움의 흔적은 있습니까?
 
-**HANNA:** Nein, keine Spuren. Kein umgestürzter Stuhl, kein Blut, nichts.
-> 아니요, 흔적 없습니다. 쓰러진 의자도 피도 아무것도 없어요.
+**HANNA:** Nein, keine Spuren, ehrlich. Kein Blut.
+> 아니요, 정말 흔적 없어요. 피도 없고요.
 
 **KONRAD:** Na, wirklich nichts?
 > 정말 아무것도 없습니까?
@@ -73,8 +73,8 @@
 **YUSUF:** Ja, die Klingelkamera zeigt um 21:33 Uhr einen dunklen Kombi, Kennzeichen nicht lesbar.
 > 네, 초인종 카메라에 21시 33분 어두운 왜건이 찍혔는데 번호판은 읽을 수 없습니다.
 
-**KONRAD:** Danke. Was hat er an Gegenständen zurückgelassen?
-> 고맙습니다. 그가 남긴 물건은 무엇입니까?
+**KONRAD:** Danke. Was hat er zurückgelassen?
+> 고맙습니다. 그가 뭘 남겼습니까?
 
 **HANNA:** Zwei Dinge. Einen Schlüsselanhänger mit Gravur, der auf der Flurkommode lag.
 > 두 가지입니다. 복도 서랍장 위에 있던 각인 새겨진 열쇠고리요.
@@ -94,8 +94,8 @@
 **KONRAD:** Der untere Rand ist abgerissen, wenn ich das Foto richtig sehe.
 > 사진을 제대로 본 거라면 종이 아랫부분이 찢겨 있군요.
 
-**HANNA:** Richtig. Dort stand wohl noch eine vierte Zeile.
-> 맞습니다. 거기에 아마 네 번째 줄이 더 있었을 겁니다.
+**HANNA:** Genau, wohl eine vierte Zeile.
+> 맞아요, 아마 네 번째 줄이 있었을 겁니다.
 
 **KONRAD:** Hm, das merken wir uns.
 > 음, 기억해 두죠.
@@ -109,11 +109,11 @@
 **KONRAD:** Oder der Zeuge hat es für uns hingelegt. Beide Lesarten sind gleich wahrscheinlich.
 > 아니면 증인이 우리를 위해 놓아 둔 걸 수도 있죠. 두 해석은 똑같이 개연성이 있습니다.
 
-**KONRAD:** Das «Linienbuch» soll die Fluchtwege der Nachkriegszeit dokumentieren.
-> «Linienbuch»는 전후 도피 경로를 기록했다고 합니다.
+**KONRAD:** Das «Linienbuch» zeigt wohl Nachkriegs-Fluchtwege.
+> «Linienbuch»는 전후 도피 경로를 담은 듯합니다.
 
-**HANNA:** Und das Hilfswerk Sankt Ansgar hat diese Wege damals finanziert.
-> 그리고 구호 단체 «Sankt Ansgar»가 당시 그 경로들에 자금을 댔습니다.
+**HANNA:** Sankt Ansgar hat sie ja finanziert.
+> «Sankt Ansgar»가 그 경로에 자금을 댔잖아요.
 
 **HANNA:** Über sein Konto sind ja die Gelder aus dem Aktenhandel geflossen.
 > 문서 거래 대금도 그 단체 계좌로 흘러 들어갔고요.
@@ -130,17 +130,17 @@
 **KONRAD:** So sehe ich es auch. Sie haben die Befugnis, im Ausland danach zu suchen.
 > 저도 그렇게 봅니다. 해외에서 이걸 찾을 권한을 드립니다.
 
-**KONRAD:** Die Rückendeckung der Abteilung haben Sie. Sind Sie bereit?
-> 부서의 지원은 받으실 겁니다. 준비되셨습니까?
+**KONRAD:** Rückendeckung haben Sie. Sind Sie bereit?
+> 지원은 받으실 겁니다. 준비되셨습니까?
 
-**HANNA:** Ja, Herr Weiß. Ich fliege so bald wie möglich.
-> 네, 바이스 씨. 가능한 한 빨리 출발하겠습니다.
+**HANNA:** Ja, Herr Weiß. Ich fliege bald.
+> 네, 바이스 씨. 곧 출발하겠습니다.
 
 **YUSUF:** Die Zeitleiste lege ich Ihnen bis zum Mittag auf den Tisch, Frau Becker.
 > 시간표는 점심때까지 책상에 올려 두겠습니다, 베커 씨.
 
-**YUSUF:** Dann haben Sie wenigstens etwas Ordentliches im Gepäck.
-> 그러면 적어도 짐 속에 제대로 된 게 하나는 있겠죠.
+**YUSUF:** Dann haben Sie halt was Ordentliches.
+> 그러면 적어도 제대로 된 게 하나는 있겠죠.
 
 ## Szene 2 — Flur vor dem Besprechungsraum · 회의 직후 복도
 
@@ -162,8 +162,8 @@
 **KONRAD:** Das Protokoll hatte eine Lücke. Das werde ich im Bericht deutlich machen.
 > 규정에 빈틈이 있었던 거야. 보고서에서 그걸 분명히 할게.
 
-**HANNA:** Danke. Trotzdem fühlt es sich merkwürdig an.
-> 고마워요. 그래도 기분이 이상해요.
+**HANNA:** Danke, aber komisch ist es schon.
+> 고마워요. 그래도 이상하긴 해요.
 
 **HANNA:** Einen Menschen, den man gerade noch gesehen hat, und plötzlich ist da ein leerer Platz.
 > 방금까지 본 사람이 갑자기 빈자리가 되어 버렸으니까요.
@@ -174,8 +174,8 @@
 **HANNA:** Du sagst das, als wüsstest du schon, wo es liegt.
 > 너 마치 그게 어디 있는지 아는 것처럼 말한다.
 
-**KONRAD:** Ich wünschte, es wäre so. Ich weiß nur eins:
-> 그랬으면 좋겠다. 내가 아는 건 이것뿐이야.
+**KONRAD:** Ich wünschte es. Ich weiß eins:
+> 그랬으면. 내가 아는 건 하나야.
 
 **KONRAD:** Wir landen am Ende immer bei den Unterlagen, nie bei den Behauptungen.
 > 우리는 결국 늘 주장이 아니라 서류에 닿는다는 것.
@@ -192,8 +192,8 @@
 **KONRAD:** Natürlich. Und jetzt geh, sonst verpasst du noch deinen Flug.
 > 물론이지. 이제 가, 안 그러면 비행기 놓치겠다.
 
-**HANNA:** Mein Flug geht erst heute Abend. Aber ich muss noch packen.
-> 내 비행기는 오늘 저녁에야 출발해. 그래도 짐을 싸야 해.
+**HANNA:** Mein Flug geht doch erst abends.
+> 내 비행기는 저녁에야 떠나잖아.
 
 **KONRAD:** Dann geh zuerst zu ihm. Er sitzt schon seit dem Morgen im Büro und baut die Matrix um.
 > 그럼 먼저 그에게 가 봐. 아침부터 사무실에서 매트릭스를 고치고 있어.
@@ -209,14 +209,14 @@
 **YUSUF:** Links Uhrzeit, Ort und Quelle, ganz rechts bewerte ich, wie sicher die Information ist.
 > 왼쪽엔 시각, 장소, 출처, 맨 오른쪽엔 정보가 얼마나 확실한지 평가해 뒀어.
 
-**HANNA:** Gut. Und wie bewertest du die einzelnen Zeilen?
-> 좋아. 각 줄은 어떻게 평가해?
+**HANNA:** Gut. Wie bewertest du die Zeilen?
+> 좋아. 줄은 어떻게 평가해?
 
 **HANNA:** Ich möchte nicht, dass eine Vermutung plötzlich wie eine Tatsache aussieht.
 > 추측이 갑자기 사실처럼 보이는 건 싫거든.
 
-**YUSUF:** Ich nutze drei Stufen: gesichert, wahrscheinlich und Annahme.
-> 세 단계를 써. 확실함, 개연성 있음, 가정.
+**YUSUF:** Eben drei Stufen: gesichert, wahrscheinlich, Annahme.
+> 딱 세 단계야. 확실함, 개연성 있음, 가정.
 
 **HANNA:** Okay, verstanden.
 > 알겠어, 이해했어.
@@ -287,8 +287,8 @@
 **YUSUF:** «CC» heißt Casilla de Correo, also Postfach. Und Retiro ist ein Stadtteil in Buenos Aires.
 > «CC»는 Casilla de Correo, 즉 사서함이야. 레티로는 부에노스아이레스의 지구고.
 
-**YUSUF:** Der Anhänger ist der Schlüssel zu einem Postfach.
-> 이 열쇠고리는 사서함 열쇠야.
+**YUSUF:** Der Anhänger ist also ein Postfachschlüssel.
+> 그러니 이 열쇠고리는 사서함 열쇠야.
 
 **HANNA:** Das passt zum ersten Hafen auf dem Zettel. Buenos Aires ist also kein Zufall.
 > 쪽지 맨 위 항구와 맞네. 그럼 부에노스아이레스는 우연이 아니야.
@@ -310,8 +310,8 @@
 **HANNA:** Mit Butter, ich habe einen langen Flug vor mir. Kann ich mit Karte zahlen?
 > 버터 넣어 주세요, 긴 비행이 앞에 있어서요. 카드로 결제할 수 있나요?
 
-**BARISTA:** Natürlich, einfach hier auflegen. Das macht sieben Euro zwanzig.
-> 물론이죠, 여기에 대세요. 7유로 20센트입니다.
+**BARISTA:** Klar, einfach auflegen. Sieben Euro zwanzig.
+> 물론이죠, 그냥 대세요. 7유로 20센트입니다.
 
 **HANNA:** Gut, danke.
 > 좋아요, 고맙습니다.
@@ -337,19 +337,19 @@
 **HANNA:** Dann schick mir deine Fragen lieber vor dem Schlafengehen. Ich antworte, sobald ich kann.
 > 그럼 질문은 자기 전에 보내. 가능해지는 대로 답할게.
 
-**BARISTA:** Ein großer Milchkaffee mit Brezel, bitte schön. Guten Flug!
-> 큰 밀크커피랑 프레첼 나왔습니다. 좋은 비행 되세요!
+**BARISTA:** Ihr Milchkaffee mit Brezel. Guten Flug!
+> 밀크커피와 프레첼 나왔습니다. 좋은 비행 되세요!
 
-**HANNA:** Danke. Dir auch einen ruhigen Abend, Yusuf.
-> 고마워요. 너도 평온한 저녁 보내, 유수프.
+**HANNA:** Danke, dir auch, Yusuf.
+> 고마워요, 너도, 유수프.
 
 **HANNA:** Und trink nicht zu viel Kaffee, sonst schickst du mir um drei Uhr nachts Nachrichten.
 > 커피 너무 많이 마시지 마, 안 그러면 새벽 세 시에 메시지 보낼 테니까.
 
 ## Szene 5 — Im Flugzeug, Umstieg Frankfurt–Buenos Aires · 야간 비행 중
 
-**FLUGBEGLEITERIN:** Möchten Sie zum Abendessen lieber das Hähnchen oder die Pasta?
-> 저녁 식사로 닭고기와 파스타 중 어느 쪽이 좋으세요?
+**FLUGBEGLEITERIN:** Hähnchen oder Pasta zum Abendessen?
+> 저녁은 닭고기와 파스타 중 뭐로 하시겠어요?
 
 **HANNA:** Dann nehme ich die Pasta. Könnten Sie mir bitte ein Wasser bringen, ohne Kohlensäure?
 > 그럼 파스타로 할게요. 탄산 없는 물도 가져다주시겠어요?
@@ -383,8 +383,8 @@
 
 ## Szene 6 — Flughafen Ezeiza, Wechselstube · 부에노스아이레스, 이른 아침 환전소
 
-**HANNA:** Guten Morgen. Ich würde gern zweihundert Euro in Pesos wechseln.
-> 안녕하세요. 200유로를 페소로 바꾸고 싶은데요.
+**HANNA:** Guten Morgen. Zweihundert Euro wechseln, bitte.
+> 안녕하세요. 200유로 환전해 주세요.
 
 **HANNA:** Welchen Kurs bieten Sie heute an?
 > 오늘 환율은 얼마인가요?
@@ -413,7 +413,7 @@
 **ANGESTELLTER:** Ja, kein Problem.
 > 네, 문제없어요.
 
-**HANNA:** Bekomme ich dafür eine Quittung, bitte?
+**HANNA:** Bekomme ich dafür eine Quittung?
 > 영수증도 받을 수 있을까요?
 
 **ANGESTELLTER:** Selbstverständlich. Hier ist der Beleg, und das sind Ihre Pesos in kleinen Scheinen.
@@ -431,8 +431,8 @@
 **ANGESTELLTER:** Na, dann ist ja alles gut.
 > 그럼 다 잘됐네요.
 
-**ANGESTELLTER:** Links durch die Schiebetür, dort steht ein Schalter.
-> 왼쪽 자동문으로 나가면 창구가 하나 있어요.
+**ANGESTELLTER:** Links, durch die Schiebetür, ein Schalter.
+> 왼쪽 자동문으로 나가면 창구가 있어요.
 
 **ANGESTELLTER:** Dort zahlen Sie vorab einen Festpreis und bekommen einen Zettel für den Fahrer.
 > 거기서 정액 요금을 선불로 내면 기사에게 줄 쪽지를 줍니다.
@@ -457,11 +457,11 @@
 **JONAS:** Na, komm, ich nehm den Koffer.
 > 자, 캐리어 이리 줘.
 
-**HANNA:** Schön, dich nach so langer Zeit wiederzusehen.
-> 이렇게 오랜만에 보니 반갑다.
+**HANNA:** Schön, dich mal wiederzusehen!
+> 오랜만에 보니 반갑다!
 
-**JONAS:** Gleichfalls. Gib mir deinen Koffer, ich nehme ihn.
-> 나도야. 캐리어 이리 줘, 내가 들게.
+**JONAS:** Gleichfalls. Gib her, ich trage ihn.
+> 나도야. 이리 줘, 내가 들게.
 
 **JONAS:** Musst du vor der Fahrt noch etwas erledigen? Geld, SIM-Karte, etwas essen?
 > 출발 전에 처리할 거 있어? 돈, 유심, 먹을 거?
@@ -560,14 +560,14 @@
 **JONAS:** Bevor wir ankommen, erkläre ich dir kurz, wie die Fächer in Retiro funktionieren.
 > 도착하기 전에 레티로 사서함이 어떻게 돌아가는지 설명할게.
 
-**JONAS:** Jedes Fach hat eine Nummer und ein Zugriffsprotokoll.
-> 각 사서함에는 번호와 열람 기록이 있어.
+**JONAS:** Jedes Fach hat ja ein Zugriffsprotokoll.
+> 사서함마다 열람 기록이 있잖아.
 
 **HANNA:** Aha, das hilft uns.
 > 아하, 도움이 되겠네.
 
-**HANNA:** Dann kann ich Yusufs Zeitleiste mit diesem Protokoll abgleichen.
-> 그럼 유수프의 시간표를 그 기록과 대조할 수 있겠네.
+**HANNA:** Also gleiche ich die Zeitleiste ab.
+> 그럼 시간표를 대조할 수 있겠네.
 
 **HANNA:** Wurde das Fach nach Dienstag 21:31 Uhr geöffnet, hat jemand nach dem Verschwinden gehandelt.
 > 화요일 21시 31분 이후에 열렸다면 누가 실종 뒤에 움직인 거야.
@@ -611,8 +611,8 @@
 **MATEO:** Entschuldigung, wir sind gleich da. Dort vorn sehen Sie die Filiale, das gelbe Gebäude neben dem Bahnhof.
 > 실례합니다, 곧 도착해요. 저기 앞에 역 옆 노란 건물이 지점입니다.
 
-**MATEO:** Soll ich an der Ecke halten oder direkt davor?
-> 모퉁이에서 설까요, 바로 앞에서 설까요?
+**MATEO:** Soll ich an der Ecke halten?
+> 모퉁이에서 설까요?
 
 **HANNA:** An der Ecke, bitte. Die letzten Meter gehen wir zu Fuß.
 > 모퉁이에서 세워 주세요. 마지막 몇 미터는 걸어갈게요.
@@ -623,16 +623,16 @@
 **JONAS:** Und wenn wir in einer Stunde noch hier sind, warte bitte auf uns. Ich bezahle die Wartezeit.
 > 한 시간 뒤에도 우리가 여기 있으면 기다려 줘. 대기 시간은 내가 낼게.
 
-**MATEO:** Abgemacht. Ich stehe dort drüben im Schatten.
-> 약속했어요. 저는 저기 그늘에 서 있겠습니다.
+**MATEO:** Abgemacht. Ich stehe dort im Schatten.
+> 약속했어요. 저기 그늘에 서 있을게요.
 
 ## Szene 10 — Postamt Retiro, Schalterraum der Postfachanlage · 사서함실, 열람 기록 확인
 
 **JONAS:** Guten Tag, Frau Pereyra. Das ist meine Kollegin Frau Becker, von der ich gesprochen habe.
 > 안녕하세요, 페레이라 씨. 제가 말씀드린 동료 베커 씨입니다.
 
-**JONAS:** Sie hat eine Frage zu Fach 1187.
-> 1187번 사서함에 대해 질문이 있습니다.
+**JONAS:** Es geht um Fach 1187.
+> 1187번 사서함 건입니다.
 
 **PEREYRA:** Guten Tag, Herr Kraft, guten Tag, Frau Becker. Mein Deutsch ist ein wenig eingerostet.
 > 안녕하세요, 크라프트 씨, 베커 씨. 제 독일어가 좀 녹슬었어요.
@@ -682,8 +682,8 @@
 **HANNA:** Genau. Jemand hat es geleert, kaum zwanzig Minuten nachdem man ihn geholt hatte.
 > 맞아. 그를 데려간 지 20분도 안 돼 누군가 비운 거지.
 
-**HANNA:** Ist das Fach heute leer, Frau Pereyra?
-> 사서함은 오늘 비어 있나요, 페레이라 씨?
+**HANNA:** Ist das Fach denn heute leer?
+> 사서함은 오늘 비어 있나요?
 
 **PEREYRA:** Ja, mein Kollege hat es bei der Routinekontrolle gesehen. Leer, bis auf einen Staubfleck.
 > 네, 동료가 정기 점검 때 봤어요. 먼지 자국 하나만 빼고 비었습니다.
@@ -756,8 +756,8 @@
 **JONAS:** Und wir sind die dritte.
 > 그리고 우리가 세 번째고.
 
-**HANNA:** Ich hoffe nur, dass wir nicht die letzte sind.
-> 우리가 마지막이 아니길 바랄 뿐이야.
+**HANNA:** Hoffentlich sind wir nicht die Letzten.
+> 우리가 마지막이 아니길 바라.
 
 **HANNA:** Ruf Konrad an. Das Fach ist leer, aber das Protokoll war sehr beredt.
 > 콘라트에게 전화해. 사서함은 비었지만 기록은 아주 많은 걸 말해 줬다고.
@@ -765,13 +765,13 @@
 **HANNA:** Und wir brauchen eine Nacht, um zu überlegen, wo ein alter Mann mit Stock in dieser Stadt Deutsch spricht.
 > 그리고 지팡이 든 노인이 이 도시 어디서 독일어를 쓰는지 생각할 하룻밤이 필요하다고.
 
-**JONAS:** Mache ich. Aber erst bringe ich dich ins Hotel.
-> 그럴게. 하지만 먼저 호텔로 데려다줄게.
+**JONAS:** Klar, mach ich. Erst ins Hotel.
+> 그럴게. 먼저 호텔로 가자.
 
 **JONAS:** Du musst schlafen, sonst nützt uns deine Matrix morgen nichts.
 > 넌 자야 해, 안 그러면 내일 네 매트릭스가 소용없어.
 
-**HANNA:** Einverstanden. Ein Bett, eine Dusche und zwei Stunden Schlaf.
+**HANNA:** Einverstanden. Bett, Dusche, zwei Stunden Schlaf.
 > 동의해. 침대, 샤워, 두 시간 잠.
 
 **JONAS:** Danach sprechen wir über den nächsten Schritt. Ich habe da einen Ansatz.
@@ -786,8 +786,8 @@
 **JONAS:** Noch nicht genau, ich rufe heute Abend dort an.
 > 아직 정확히는 몰라, 오늘 저녁에 전화해 볼게.
 
-**HANNA:** Das ist ein guter Anfang. Gehen wir.
-> 좋은 시작이야. 가자.
+**HANNA:** Na gut, ein Anfang. Gehen wir.
+> 그래, 시작은 됐네. 가자.
 
 ## Schlüsselausdrücke (핵심 표현)
 
@@ -830,7 +830,7 @@
    > 기록에는 열쇠 번호만 있고 사람은 안 나옵니다.
 9. Welchen Kurs bieten Sie heute an?
    > 오늘 환율은 얼마인가요?
-10. Ich schreibe das aber nur als Annahme in meine Tabelle.
+10. Ich schreibe das aber nur als Annahme in meine Tabelle, solange wir keine Zeitstempel haben.
    > 하지만 표에는 가정으로만 적을게.
 11. Dort zahlen Sie vorab einen Festpreis und bekommen einen Zettel für den Fahrer.
    > 거기서 정액 요금을 선불로 내면 기사에게 줄 쪽지를 줍니다.
