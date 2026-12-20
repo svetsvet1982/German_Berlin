@@ -42,11 +42,11 @@
 **HANNA:** Klar, jeden Morgen aus denselben drei Winkeln.
 > 물론이죠, 매일 아침 같은 세 각도에서요.
 
-**HANNA:** Eine Reinigungskraft räumt vielleicht auf. Aber sie liest eben nicht.
-> 청소하는 분은 정리는 해도 읽지는 않으니까요.
+**HANNA:** Putzen ja, lesen eben nicht.
+> 청소는 해도 읽지는 않으니까요.
 
-**WRONSKA:** Eben. Ich rate Ihnen, Warschau noch heute zu verlassen.
-> 그렇죠. 오늘 안에 바르샤바를 떠나시길 권합니다.
+**WRONSKA:** Eben. Verlassen Sie Warschau noch heute.
+> 그렇죠. 오늘 안에 바르샤바를 떠나세요.
 
 **HANNA:** Heute schon? Wer beobachtet mich denn?
 > 오늘 당장요? 누가 저를 감시하는 건가요?
@@ -54,20 +54,20 @@
 **WRONSKA:** Zwei Seiten, wenn ich mich nicht täusche. Hallmanns Leute, und vielleicht noch jemand anderes.
 > 제 짐작이 맞다면 두 쪽이에요. 할만 소장의 사람들, 그리고 어쩌면 다른 누군가.
 
-**HANNA:** Das Zweite beunruhigt mich mehr.
-> 두 번째가 더 마음에 걸려요.
+**HANNA:** Das Zweite beunruhigt mich doch mehr.
+> 두 번째가 아무래도 더 마음에 걸려요.
 
 **HANNA:** Wer im Zimmer war, hat nichts durchwühlt. Er hat gezielt nachgesehen.
 > 방에 들어온 사람은 뒤지지 않았어요. 정확히 확인했죠.
 
-**WRONSKA:** Das ist ein präziser Gedanke. Er gefällt mir ebenso wenig wie Ihnen.
-> 정확한 생각이네요. 저도 당신만큼 마음에 들지 않습니다.
+**WRONSKA:** Genau. Mir gefällt das auch nicht.
+> 맞아요. 저도 마음에 들지 않아요.
 
 **WRONSKA:** Aber ich will Sie nicht nur warnen. Erinnern Sie sich an die Lücke in der Kartei?
 > 하지만 경고만 하려는 건 아니에요. 색인의 공백을 기억하시죠?
 
-**HANNA:** Natürlich. Karte 4417, mit dem Verweis auf Vollmer, E.
-> 물론이죠. 폴머, E.로 가는 참조가 있던 4417번 카드요.
+**HANNA:** Klar: Karte 4417, Vollmer, E.
+> 그럼요. 4417번 카드, 폴머 E.요.
 
 **HANNA:** Das Gesamtverzeichnis nennt meinen Großvater Verwaltungsrat. Zur Karte selbst gibt es nichts mehr.
 > 전체 목록에는 외조부가 행정참사관으로 나와요. 카드 자체에 대해서는 더 남은 게 없고요.
@@ -84,19 +84,19 @@
 **WRONSKA:** Jānis Ozols. Über dreißig Jahre Archivar, er kennt jeden Karton.
 > 야니스 오졸스예요. 30년 넘게 아키비스트였고 모든 상자를 알죠.
 
-**WRONSKA:** Vor drei Jahren hat man ihn schneller pensioniert, als er wollte.
-> 3년 전에 본인이 원한 것보다 빨리 퇴직시켰어요.
+**WRONSKA:** Vor drei Jahren schon pensioniert, zu früh.
+> 3년 전에, 본인 뜻보다 일찍 퇴직시켰죠.
 
 **WRONSKA:** Er schrieb mir damals, er bewahre etwas, das ihm nicht gehört.
 > 그때 제게, 자기 것이 아닌 무언가를 지키고 있다고 썼습니다.
 
-**HANNA:** Das klingt nach einem Mann mit Gewissen und mit einem Problem.
+**HANNA:** Das klingt ja nach einem Mann mit Gewissen und mit einem Problem.
 > 양심도 있고 문제도 있는 사람처럼 들리네요.
 
 **WRONSKA:** Beides stimmt. Einer Behörde würde er nicht antworten, einer Enkelin schon eher.
 > 둘 다 맞아요. 관청에는 답하지 않겠지만 손녀라면 다를 수 있죠.
 
-**HANNA:** Dann sagen Sie ihm bitte die Wahrheit. Ich will die Papiere nicht zudecken.
+**HANNA:** Dann sagen Sie ihm bitte die Wahrheit. Ich will die Papiere ja nicht zudecken.
 > 그럼 사실대로 전해 주세요. 저는 이 서류를 덮으려는 게 아니라고요.
 
 **WRONSKA:** Das richte ich aus. Er steht dann mit grünem Schal am Zeitungskiosk. Das Wort dazu ist "Karton".
@@ -114,8 +114,8 @@
 **WRONSKA:** Nur ein altes Tastentelefon, höchstens zweimal im Monat. Anrufe sind also das Schlechteste.
 > 낡은 버튼식 전화기뿐이고 한 달에 많아야 두 번 켜요. 그러니 전화가 제일 나빠요.
 
-**HANNA:** Na gut, dann verzichte ich und warte auf Ihre Nachricht.
-> 그럼 포기하고 박사님의 연락을 기다리겠습니다.
+**HANNA:** Na gut, ich warte auf Nachricht.
+> 알겠어요, 연락을 기다릴게요.
 
 **WRONSKA:** Klug. Auf Eile reagiert er mit Rückzug, auf Geduld manchmal mit Vertrauen.
 > 현명하네요. 서두르면 물러서고, 인내에는 가끔 신뢰로 답하는 분이에요.
@@ -128,17 +128,17 @@
 **WRONSKA:** Hier hört uns niemand zu, solange wir gehen.
 > 걷는 동안은 아무도 우리 말을 못 들어요.
 
-**HANNA:** Den Mann vor Ihrem Haus habe ich auch gesehen.
-> 박사님 건물 앞의 남자는 저도 봤어요.
+**HANNA:** Den Mann habe ich auch gesehen.
+> 그 남자는 저도 봤어요.
 
-**WRONSKA:** Grauer Mantel, Zeitung? Er steht seit gestern dort.
-> 회색 코트에 신문이죠? 어제부터 서 있어요.
+**WRONSKA:** Grauer Mantel, Zeitung? Seit gestern, ja.
+> 회색 코트에 신문이죠? 어제부터 있어요, 맞아요.
 
-**HANNA:** Und er hat nie umgeblättert.
-> 한 번도 넘기지 않더군요.
+**HANNA:** Und er hat ja nie umgeblättert.
+> 게다가 한 번도 안 넘기더군요.
 
-**WRONSKA:** Eben. Deshalb gebe ich Ihnen Ozols' Adresse nicht in die Hand.
-> 그래서예요. 오졸스 씨 주소를 손에 쥐여 드리지 않는 거죠.
+**WRONSKA:** Eben. Darum keine Adresse auf Papier.
+> 그래서예요. 주소는 종이로 안 드려요.
 
 **HANNA:** Sie wollen also einen toten Briefkasten benutzen.
 > 그러니까 데드 드롭을 쓰시려는 거군요.
@@ -149,29 +149,29 @@
 **WRONSKA:** Wir begegnen uns nicht, und niemand kann beweisen, dass etwas den Besitzer gewechselt hat.
 > 우리는 만나지 않고, 뭔가 건네졌다는 것도 아무도 증명할 수 없죠.
 
-**HANNA:** Und wo? Ein Schließfach am Hauptbahnhof?
-> 어디에요? 중앙역 사물함인가요?
+**HANNA:** Wo denn? Ein Schließfach am Bahnhof?
+> 어디에요? 역 사물함인가요?
 
-**WRONSKA:** Lieber nicht. Dort hängen Kameras, und das Personal erinnert sich.
-> 아니요. 카메라가 있고, 직원들이 기억하니까요.
+**WRONSKA:** Eher nicht, dort hängen halt Kameras.
+> 아니요, 거긴 카메라가 있으니까요.
 
 **HANNA:** Stimmt, jede Öffnung wird ja protokolliert.
 > 맞아요, 열 때마다 기록이 남죠.
 
-**WRONSKA:** Der Ort muss alltäglich sein, damit niemand auffällt, der länger bleibt.
-> 장소는 일상적이어야 오래 머무는 사람도 눈에 띄지 않아요.
+**WRONSKA:** Ein Ort muss eben alltäglich sein.
+> 장소는 일상적이어야 하거든요.
 
-**HANNA:** Ein Laden, in dem man stöbert, also.
-> 그러니까 사람들이 둘러보는 가게군요.
+**HANNA:** Also ein Laden zum Stöbern.
+> 그러니까 둘러보는 가게군요.
 
 **WRONSKA:** Genau. Ein Antiquariat nahe der Altstadt, Regal Geschichte, dritte Reihe von unten.
 > 맞아요. 구시가지 근처 고서점, 역사 코너 아래에서 세 번째 줄입니다.
 
-**WRONSKA:** Dort steht ein dicker Band über die Besatzungsverwaltung. Den kauft seit Jahren niemand.
+**WRONSKA:** Dort steht ein dicker Band über die Besatzungsverwaltung. Den kauft seit Jahren eben niemand.
 > 점령 행정을 다룬 두꺼운 책이 있는데 몇 년째 아무도 안 사요.
 
-**WRONSKA:** In den Einband habe ich einen Umschlag geklebt.
-> 표지 안쪽에 봉투를 붙여 뒀습니다.
+**WRONSKA:** Im Einband klebt halt ein Umschlag.
+> 표지 안쪽에 봉투가 붙어 있어요.
 
 **HANNA:** Den Band kaufe ich einfach in bar. Uns hat nie jemand zusammen gesehen.
 > 그 책은 그냥 현금으로 사면 되겠네요. 우리가 함께 있는 걸 본 사람도 없고요.
@@ -179,8 +179,8 @@
 **HANNA:** Und die Fingerabdrücke auf dem Umschlag?
 > 봉투의 지문은요?
 
-**WRONSKA:** Ich arbeite beruflich mit Baumwollhandschuhen. Bei mir fällt das nicht auf.
-> 직업상 면장갑을 끼고 일해서 저는 눈에 안 띄어요.
+**WRONSKA:** Ich trage beruflich ja Baumwollhandschuhe.
+> 직업상 면장갑을 끼니까요.
 
 **WRONSKA:** Das Papier ist auch nicht vom Institut, sondern aus einem Laden ohne Kundenkarten.
 > 종이도 연구소 것이 아니라 회원카드가 없는 가게에서 산 거예요.
@@ -188,11 +188,11 @@
 **HANNA:** Dann nehme ich den Umschlag in der Tüte aus dem Einband. Ich will Fingerabdrücke vermeiden.
 > 그럼 봉투는 쇼핑백 안에서 표지에서 떼어 낼게요. 지문을 남기고 싶지 않아요.
 
-**WRONSKA:** Vernünftig. Nur am Rand anfassen und gleich einstecken.
-> 합리적이에요. 가장자리만 잡고 바로 넣으세요.
+**WRONSKA:** Gut. Nur am Rand anfassen.
+> 좋아요. 가장자리만 잡으세요.
 
-**HANNA:** Und wenn der Laden den Band vorher verkauft?
-> 가게에서 그 전에 책을 팔아 버리면요?
+**HANNA:** Und wenn er schon weg ist?
+> 그 책이 벌써 팔렸으면요?
 
 **WRONSKA:** Dafür gibt es einen Ersatzort. Im Café gegenüber, zweiter Tisch am Fenster, unter der Platte.
 > 그걸 위한 대체 장소가 있어요. 맞은편 카페 창가 두 번째 테이블 아래입니다.
@@ -215,22 +215,22 @@
 **WRONSKA:** Nicht gern. Man trägt es, weil sonst niemand dazu bereit ist.
 > 기꺼이가 아니에요. 달리 아무도 지려 하지 않아서 지는 거죠.
 
-**HANNA:** Ich hoffe, ich bin Ihnen das Vertrauen wert.
-> 그 신뢰에 값하는 사람이길 바랍니다.
+**HANNA:** Ich will Ihr Vertrauen schon verdienen.
+> 그 신뢰를 꼭 얻고 싶어요.
 
 **WRONSKA:** Das werden wir sehen. Die Zugverbindung schreibe ich später auf, aber buchen Sie selbst, in bar am Schalter.
 > 두고 보죠. 열차 편은 나중에 적어 드릴게요. 다만 예약은 직접, 창구에서 현금으로 하세요.
 
 ## Szene 3 — Antiquariat · 구시가지 고서점, 점심 무렵
 
-**BUCHHAENDLER:** Guten Tag, willkommen. Schauen Sie sich ruhig um.
-> 안녕하세요, 어서 오세요. 편히 둘러보세요.
+**BUCHHAENDLER:** Willkommen, schauen Sie sich mal um.
+> 어서 오세요, 한번 둘러보세요.
 
 **HANNA:** Danke. Ich suche etwas zur Verwaltung im besetzten Osteuropa. Gibt es etwas Älteres auf Deutsch?
 > 감사합니다. 점령 동유럽의 행정에 관한 책을 찾아요. 독일어로 된 오래된 책이 있나요?
 
-**BUCHHAENDLER:** Da vorn im Regal steht ein dicker Band über die Zivilverwaltung.
-> 저 앞 선반에 민정 행정을 다룬 두꺼운 책이 있어요.
+**BUCHHAENDLER:** Dort vorn steht ein dicker Band.
+> 저 앞에 두꺼운 책이 있어요.
 
 **BUCHHAENDLER:** Er ist schwer und nicht ganz billig, aber der Einband ist noch gut.
 > 무겁고 값도 좀 나가지만 표지는 아직 상태가 좋아요.
@@ -267,8 +267,8 @@
 **VERKAEUFERIN:** Möchten Sie einen Sitzplatz, einen Liegeplatz oder ein Schlafwagenabteil?
 > 좌석, 쿠셰트, 침대칸 중 어느 쪽으로 하시겠어요?
 
-**HANNA:** Ein Sitzplatz am Fenster reicht. Ich habe Arbeit dabei.
-> 창가 좌석이면 충분해요. 일거리를 가져왔거든요.
+**HANNA:** Ein Fensterplatz reicht schon.
+> 창가 좌석이면 충분해요.
 
 **HANNA:** Ich brauche halt etwas Licht zum Lesen.
 > 책 읽을 불빛이 좀 필요해서요.
@@ -291,8 +291,8 @@
 **HANNA:** Moment, noch eine Frage. Bekomme ich bei Verspätung etwas erstattet?
 > 잠깐, 하나만 더요. 연착하면 일부 환불받나요?
 
-**VERKAEUFERIN:** Ab sechzig Minuten können Sie einen Antrag stellen.
-> 60분 이상이면 신청할 수 있어요.
+**VERKAEUFERIN:** Ab sechzig Minuten, ja, per Antrag.
+> 60분부터요, 신청하시면 돼요.
 
 **VERKAEUFERIN:** Der Beleg steht hinten auf der Reservierung. Heben Sie ihn also gut auf.
 > 증빙은 예약표 뒷면에 있으니 잘 보관하세요.
@@ -309,16 +309,16 @@
 **HANNA:** Zwanzig Minuten vorher. Alles klar.
 > 20분 전이요. 알겠습니다.
 
-**VERKAEUFERIN:** Sonst gilt die Reservierung eventuell nicht. Gute Reise!
-> 그러지 않으면 예약이 무효일 수 있어요. 즐거운 여행 되세요!
+**VERKAEUFERIN:** Sonst verfällt sie halt. Gute Reise!
+> 안 그러면 무효가 돼요. 즐거운 여행 되세요!
 
-**HANNA:** Vielen Dank, Ihnen noch einen schönen Tag.
-> 정말 감사합니다. 좋은 하루 보내세요.
+**HANNA:** Danke, Ihnen auch einen schönen Tag.
+> 감사합니다, 좋은 하루 보내세요.
 
 ## Szene 5 — Im Zug, Abteil, vor der Abfahrt · 열차 안, 출발 전 화상 통화
 
-**INES:** Hanna, endlich! Ich sitze seit zehn Minuten vor dem Bildschirm.
-> 한나, 드디어! 10분째 화면 앞에 앉아 있었어.
+**INES:** Endlich! Ich warte schon zehn Minuten.
+> 드디어! 10분째 기다렸어.
 
 **INES:** Im Archiv ist heute die Hölle los, aber das Thema geht vor.
 > 오늘 보관소가 아수라장이지만 이 일이 먼저니까.
@@ -350,8 +350,8 @@
 **INES:** Und wie sie seitdem aufbewahrt wurde. Das nennt man die Provenienzkette.
 > 그 뒤 어떻게 보관됐는지도. 이걸 출처 사슬이라고 해.
 
-**INES:** Gibt es in der Kette eine Lücke, mindert das den Beweiswert.
-> 사슬에 빈틈이 있으면 증명력이 떨어져.
+**INES:** Eine Lücke mindert eben den Beweiswert.
+> 빈틈이 있으면 증명력이 떨어지는 거지.
 
 **HANNA:** Verstehe. Dann schreibe ich in Riga sofort auf, wie ich an jede Seite komme.
 > 알겠어. 그럼 리가에서 각 페이지를 어떻게 입수했는지 바로 적을게.
@@ -368,7 +368,7 @@
 **INES:** Und wenn dein Zeuge erklärt, wann und wie er sie bekam, ist das ein Teil der Kette.
 > 증인이 언제 어떻게 받았는지 진술하면 그것도 사슬의 한 고리고.
 
-**HANNA:** Dann frage ich Herrn Ozols auch nach der Geschichte jedes Kartons.
+**HANNA:** Dann frage ich Herrn Ozols doch auch nach der Geschichte jedes Kartons.
 > 그럼 오졸스 씨에게 상자 하나하나의 이력도 물어봐야겠네.
 
 **HANNA:** Wer hat ihn geöffnet, wer hat ihn zuletzt gesehen?
@@ -380,26 +380,26 @@
 **INES:** Fass nur an, was du musst, und trag bei alten Papieren Handschuhe, um Fingerabdrücke zu vermeiden.
 > 꼭 필요한 것만 만지고, 오래된 종이엔 지문을 남기지 않게 장갑을 껴.
 
-**HANNA:** Das klingt nach einem Merkblatt, das ich mir einrahmen sollte.
-> 액자에 넣어 걸어야 할 안내문 같네.
+**HANNA:** Das Merkblatt rahme ich ja ein!
+> 그 안내문은 액자에 넣어야겠네!
 
-**INES:** Ich schicke dir eins zum Ausdrucken. Einrahmen musst du es nicht.
-> 인쇄용으로 보내 줄게. 액자에 넣을 필요는 없어.
+**INES:** Klar, ich schick dir eins.
+> 물론이지, 하나 보내 줄게.
 
 **INES:** Noch etwas: Ein Digitalisat ohne Herkunftsnachweis ist für ein Gericht kaum mehr als ein Hinweis.
 > 하나 더. 출처 증명이 없는 디지털 사본은 법원엔 단서 이상이 되기 어려워.
 
-**HANNA:** Ach so. Und wenn ich Glück habe?
+**HANNA:** Ach so. Und mit Glück?
 > 아, 그렇구나. 운이 좋으면?
 
 **INES:** Dann ist es ein sehr guter Hinweis.
 > 그럼 아주 좋은 단서겠지.
 
-**HANNA:** Danke, Ines. Ich rufe dich an, sobald ich in Riga bin.
-> 고마워, 이네스. 리가에 도착하면 전화할게.
+**HANNA:** Ich ruf dich in Riga mal an.
+> 리가에서 전화할게.
 
-**INES:** Mach ich. Pass auf dich auf. Du klingst müde.
-> 그럴게. 몸조심해. 목소리가 피곤해 보여.
+**INES:** Pass gut auf dich auf, ja?
+> 몸조심해, 알았지?
 
 **HANNA:** Eine Sache noch, bevor wir in den Tunnel fahren. Soll ich beim Fotografieren den Hintergrund mit aufnehmen?
 > 터널에 들어가기 전에 하나만. 사진 찍을 때 배경도 같이 찍어야 해?
@@ -410,13 +410,13 @@
 **INES:** Dann kann niemand behaupten, das Foto stamme von woanders.
 > 그러면 아무도 다른 곳에서 찍은 사진이라고 주장할 수 없어.
 
-**HANNA:** Ich schlafe im Zug, versprochen. Bis bald.
-> 열차에서 잘게, 약속해. 곧 또 연락할게.
+**HANNA:** Ich schlafe ja, versprochen. Bis bald.
+> 잘게, 약속해. 곧 또 연락할게.
 
 ## Szene 6 — Großraumwagen, Platz 62 · 열차 객실, 출발 직후 좌석 교환
 
-**MITREISENDE:** Entschuldigen Sie bitte, dass ich Sie anspreche.
-> 말 걸어서 죄송합니다.
+**MITREISENDE:** Entschuldigung, darf ich Sie mal ansprechen?
+> 실례지만, 잠깐 말 걸어도 될까요?
 
 **MITREISENDE:** Ich sitze eigentlich auf Platz sechzig, meine Tochter auf dreiundsechzig, hinter Ihnen.
 > 저는 원래 60번이고 딸은 63번, 선생님 뒤에 앉았어요.
@@ -430,23 +430,23 @@
 **MITREISENDE:** Ein Gangplatz, zwei Reihen vor Ihnen. Dafür sitzen wir dann beide nebeneinander.
 > 통로 쪽이고 두 줄 앞이에요. 대신 우리 둘이 나란히 앉게 되고요.
 
-**MITREISENDE:** Meine Tochter ist erst sechs und hat Angst im Dunkeln.
+**MITREISENDE:** Meine Tochter ist doch erst sechs und hat Angst im Dunkeln.
 > 딸이 이제 여섯 살인데 어두운 데서 무서워해요.
 
 **HANNA:** Ach so. Dann bleiben Sie sitzen, ich frage die Schaffnerin.
 > 아, 그렇군요. 그럼 앉아 계세요. 승무원에게 물어볼게요.
 
-**HANNA:** Es sollte registriert werden, damit mir niemand den Platz streitig macht.
+**HANNA:** Das sollte schon registriert werden, damit mir niemand den Platz streitig macht.
 > 누가 제 자리를 다투지 않게 기록해 두는 게 좋겠어요.
 
-**MITREISENDE:** Sie sind sehr freundlich. Ich fahre sonst nie nachts.
-> 정말 친절하시네요. 평소엔 밤에 안 다니는데.
+**MITREISENDE:** Ach, wie freundlich von Ihnen!
+> 아, 정말 친절하시네요!
 
-**MITREISENDE:** Aber meine Mutter liegt in Riga im Krankenhaus.
-> 어머니가 리가 병원에 계셔서요.
+**MITREISENDE:** Ich fahre sonst nie nachts. Aber meine Mutter liegt in Riga im Krankenhaus.
+> 평소엔 밤에 안 다니는데, 어머니가 리가 병원에 계셔서요.
 
-**HANNA:** Das tut mir leid. Hoffentlich geht es ihr bald besser.
-> 안됐네요. 곧 나아지시길 바랍니다.
+**HANNA:** Oh, das tut mir leid.
+> 아, 안됐네요.
 
 **SCHAFFNERIN:** Guten Abend, die Fahrkarten bitte. Ach, Sie möchten den Platz tauschen?
 > 안녕하세요, 승차권 검사합니다. 아, 자리를 바꾸시려고요?
@@ -477,7 +477,7 @@
 
 ## Szene 7 — Speisewagen · 식당칸, 밤 열 시경
 
-**KELLNER:** Guten Abend, der Tisch am Fenster ist frei.
+**KELLNER:** Guten Abend, der Fenstertisch ist frei.
 > 안녕하세요, 창가 테이블이 비어 있어요.
 
 **KELLNER:** Möchten Sie die Karte, oder wissen Sie schon, was Sie nehmen?
@@ -489,8 +489,8 @@
 **HANNA:** Was empfehlen Sie heute Abend?
 > 오늘 저녁엔 뭘 추천하세요?
 
-**KELLNER:** Verständlich, bei der Hitze im Wagen vergisst man das Essen.
-> 그러실 만하죠. 객차가 더우면 먹는 것도 잊게 되니까요.
+**KELLNER:** Klar, bei Hitze vergisst man das.
+> 그럴 만하죠, 더우면 잊게 되니까요.
 
 **KELLNER:** Möchten Sie drinnen sitzen oder am Fenster, wo es kühler ist?
 > 안쪽이 좋으세요, 아니면 더 시원한 창가가 좋으세요?
@@ -498,8 +498,8 @@
 **HANNA:** Am Fenster, bitte. Ich schaue beim Nachdenken gern hinaus.
 > 창가로요. 생각할 땐 밖을 내다보는 걸 좋아해서요.
 
-**HANNA:** Auch wenn es nur dunkle Felder sind.
-> 어두운 들판뿐이더라도요.
+**HANNA:** Es sind halt nur dunkle Felder.
+> 어두운 들판뿐이긴 하지만요.
 
 **KELLNER:** Die Rote-Bete-Suppe ist sehr gut, und die Teigtaschen mit Pilzen sind frisch.
 > 비트 수프가 아주 맛있고, 버섯 만두도 갓 만든 거예요.
@@ -510,8 +510,8 @@
 **HANNA:** Dann nehme ich beides. Und einen schwarzen Tee mit Zitrone.
 > 그럼 둘 다 주세요. 그리고 레몬 넣은 홍차도요.
 
-**HANNA:** Gibt es dazu auch etwas Süßes?
-> 곁들일 달콤한 것도 있나요?
+**HANNA:** Gibt's dazu denn was Süßes?
+> 곁들일 단 것도 있나요?
 
 **KELLNER:** Mohnkuchen oder Apfelkuchen, beide aus dem Haus.
 > 양귀비 케이크와 사과 케이크가 있고, 둘 다 직접 만든 거예요.
@@ -522,8 +522,8 @@
 **HANNA:** Dann bitte den Apfelkuchen. Könnten Sie die Rechnung gleich mitbringen, wenn Sie das Essen servieren?
 > 그럼 사과 케이크로요. 음식 가져오실 때 계산서도 같이 가져다 주실 수 있나요?
 
-**HANNA:** Ich möchte danach noch arbeiten.
-> 먹고 나서 일을 더 해야 해서요.
+**HANNA:** Ich will danach halt noch arbeiten.
+> 먹고 나서 일을 더 하고 싶어서요.
 
 **KELLNER:** Selbstverständlich. Soll ich die Rechnung als Beleg für eine Dienstreise ausstellen?
 > 물론이죠. 계산서를 출장용 영수증으로 발행해 드릴까요?
@@ -540,8 +540,8 @@
 **HANNA:** Złoty, ich habe noch Münzen. Ich zahle in bar. Der Rest ist für Sie.
 > 즈워티로요. 동전이 아직 있어요. 현금으로 낼게요. 나머지는 가지세요.
 
-**KELLNER:** Sehr freundlich, vielen Dank. Genießen Sie das Essen.
-> 정말 친절하시네요, 감사합니다. 맛있게 드세요.
+**KELLNER:** Sehr freundlich! Guten Appetit.
+> 정말 친절하시네요! 맛있게 드세요.
 
 **HANNA:** Bis wann ist der Speisewagen heute Nacht offen?
 > 식당칸은 오늘 밤 몇 시까지 여나요?
@@ -549,8 +549,8 @@
 **KELLNER:** Bis Mitternacht. Danach klingeln Sie am Wagenende, ich bin im Nebenabteil.
 > 자정까지요. 그 뒤엔 객차 끝 벨을 눌러 주세요. 옆 칸에 있을게요.
 
-**HANNA:** Gut, dann komme ich später noch einmal.
-> 좋아요, 그럼 나중에 한 번 더 올게요.
+**HANNA:** Gut, dann komme ich später wieder.
+> 좋아요, 나중에 다시 올게요.
 
 ## Szene 8 — Großraumwagen, nachts · 한밤 객실, 외조부의 서명을 발견하다
 
@@ -593,14 +593,14 @@
 **WRONSKA:** Die Haken müssen wir vorsichtig lesen. Meist heißt das nur: geprüft und erfasst.
 > 체크 표시는 조심스럽게 읽어야 해요. 보통은 확인되고 등록됐다는 뜻이죠.
 
-**WRONSKA:** Das heißt nicht automatisch, dass die Person verschleppt wurde.
-> 그 사람이 끌려갔다는 뜻은 아니에요.
+**WRONSKA:** Verschleppt heißt das also nicht.
+> 끌려갔다는 뜻은 아니에요.
 
 **HANNA:** Ich will nichts besser machen, als es ist. Sie wurden erfasst, damit man sie findet.
 > 실제보다 낫게 만들고 싶진 않아요. 그들은 찾아낼 수 있게 등록된 거예요.
 
-**HANNA:** Und seine Schrift steht neben den Namen, nicht darunter.
-> 그리고 그의 글씨는 이름 아래가 아니라 바로 옆에 있어요.
+**HANNA:** Seine Schrift steht neben den Namen.
+> 그의 글씨는 이름 옆에 있어요.
 
 **WRONSKA:** Notieren Sie auch Tinte und Papier. Ein Gutachter wird die Tinte datieren wollen.
 > 잉크와 종이도 적어 두세요. 감정인이 잉크의 연대를 따지려 할 거예요.
@@ -626,8 +626,8 @@
 **HANNA:** Meine Großmutter hat nie darüber gesprochen. Meine Mutter weiß nur, dass er nach dem Krieg lange weg war.
 > 할머니는 한 번도 말씀하지 않으셨어요. 어머니는 그가 전쟁 뒤 오래 떠나 있었다는 것만 알아요.
 
-**HANNA:** Von Riga hat er danach nie wieder geredet.
-> 그 뒤로 리가 얘기는 한 번도 안 했대요.
+**HANNA:** Von Riga sprach er nie wieder.
+> 리가 얘기는 다시 안 했대요.
 
 **WRONSKA:** Familien schweigen aus vielen Gründen. Aus Scham, aus Unwissen, um das Kind zu schützen.
 > 가족이 침묵하는 이유는 많아요. 수치심, 무지, 아이를 보호하려는 마음.
@@ -644,14 +644,14 @@
 **WRONSKA:** Wer den Namen Ihres Großvaters sehen darf, entscheiden allein Sie.
 > 누가 당신 외조부의 이름을 볼 수 있는지는 오로지 당신이 정해요.
 
-**HANNA:** Danke für diese Haltung, sie ist selten. Gute Nacht.
-> 그런 태도에 감사해요, 드문 일이에요. 안녕히 주무세요.
+**HANNA:** Danke, das ist selten. Gute Nacht.
+> 고마워요, 드문 일이에요. 안녕히 주무세요.
 
 **WRONSKA:** Gute Nacht. Und denken Sie in Riga daran: Ozols sagt oft das Gegenteil von dem, was er meint.
 > 안녕히 주무세요. 리가에서는 오졸스 씨가 의도와 반대로 말할 때가 많다는 걸 잊지 마세요.
 
-**HANNA:** Dann dämpfe ich meine trockene Art ein wenig.
-> 그럼 제 건조한 말투를 좀 누그러뜨리죠.
+**HANNA:** Dann bin ich eben etwas milder.
+> 그럼 제가 좀 더 부드러워지죠.
 
 ## Szene 9 — Großraumwagen, früher Morgen · 이른 아침 객실, 종점 직전
 
@@ -756,7 +756,7 @@
 **HANNA:** Und ich steige in kein Auto. Das verstehen Sie sicher.
 > 그리고 차에는 타지 않아요. 이해하시겠죠.
 
-**UNBEKANNTE:** Natürlich, das wäre auch mein Rat.
+**UNBEKANNTE:** Klar, das wäre auch mein Rat.
 > 물론이죠, 저도 그렇게 권하려던 참이에요.
 
 **UNBEKANNTE:** Und noch etwas, Frau Becker. Sie waren nicht die Einzige, die an diesem Bahnhof gewartet hat.

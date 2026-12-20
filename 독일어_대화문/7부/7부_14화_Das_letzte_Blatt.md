@@ -60,8 +60,11 @@
 **MARCHETTI:** Und wo ist er denn dann?
 > 그럼 어디 있는데?
 
-**YUSUF:** Seine Kreditkarte wurde gestern Nachmittag in einem Genueser Hotel belastet, drei Straßen vom Alten Hafen.
-> 어제 오후에 제노바 호텔에서 그의 카드가 결제됐어, 구항구에서 세 블록 거리야.
+**YUSUF:** Seine Kreditkarte wurde gestern belastet.
+> 어제 그의 카드가 결제됐어.
+
+**YUSUF:** Ein Genueser Hotel, drei Straßen vom Alten Hafen.
+> 제노바 호텔이야, 구항구에서 세 블록 거리.
 
 **MARCHETTI:** Der Herr Direktor wollte also schneller sein.
 > 그러니까 이사님이 더 빨리 움직이려 했군.
@@ -140,8 +143,11 @@
 **VERWALTER:** Jedes Jahr im Januar, ja, aus Liechtenstein.
 > 매년 1월에, 리히텐슈타인에서요.
 
-**VERWALTER:** Hundertachtzig im Monat, Beleg «Stiftung St. Anker». Gefragt habe ich nie.
-> 한 달에 백팔십, 증빙은 «성 닻 재단». 한 번도 안 물었어요.
+**VERWALTER:** Hundertachtzig im Monat.
+> 한 달에 백팔십이에요.
+
+**VERWALTER:** Beleg «Stiftung St. Anker». Gefragt habe ich nie.
+> 증빙은 «성 닻 재단». 한 번도 안 물었어요.
 
 **MARCHETTI:** Diese Stiftung ist übrigens im Handelsregister gelöscht, seit über zehn Jahren.
 > 그런데 그 재단은 십 년도 넘게 상업등기부에서 말소돼 있어요.
@@ -164,8 +170,11 @@
 **HANNA:** Wie sah er denn aus? War er allein?
 > 어떻게 생겼어요? 혼자였어요?
 
-**VERWALTER:** Allein, zu Fuß, Anfang sechzig. Teure Uhr, saubere Schuhe.
-> 혼자, 걸어서, 육십 초반. 비싼 시계에 깨끗한 신발이요.
+**VERWALTER:** Allein, zu Fuß, Anfang sechzig.
+> 혼자, 걸어서, 육십 초반.
+
+**VERWALTER:** Teure Uhr, saubere Schuhe.
+> 비싼 시계에 깨끗한 신발이요.
 
 **VERWALTER:** Eine Visitenkarte hat er nicht dagelassen.
 > 명함은 안 남겼어요.
@@ -288,8 +297,11 @@
 **HANNA:** Mit Rückenwind. Ich fotografiere erst mal, dann öffne ich den Deckel.
 > 순풍을 타고요. 찍고 나서 뚜껑을 열게.
 
-**HANNA:** Drei Stapel mit grünem Band. Obenauf ein Päckchen in Wachstuch.
-> 녹색 끈으로 묶은 더미 셋. 맨 위에 밀랍 천에 싼 꾸러미.
+**HANNA:** Drei Stapel mit grünem Band.
+> 녹색 끈으로 묶은 더미 셋.
+
+**HANNA:** Obenauf ein Päckchen in Wachstuch.
+> 맨 위에 밀랍 천에 싼 꾸러미.
 
 **YUSUF:** Ach, Wachstuch, klassisch. Päckchen zuerst separat sichern.
 > 아, 밀랍 천, 전형적이네. 꾸러미부터 따로 보관해.
@@ -318,8 +330,11 @@
 **HANNA:** Unter dem Buch liegen doch auch Fotos.
 > 책 밑에 사진도 있어.
 
-**HANNA:** Männer auf einem Kai, Frauen mit Koffern, ein Kind mit Teddy. Nur Daten, keine Namen.
-> 부두의 남자들, 가방 든 여자들, 곰 인형 든 아이. 날짜만 있고 이름은 없어.
+**HANNA:** Männer auf einem Kai, Frauen mit Koffern, ein Kind mit Teddy.
+> 부두의 남자들, 가방 든 여자들, 곰 인형 든 아이.
+
+**HANNA:** Nur Daten, keine Namen.
+> 날짜만 있고 이름은 없어.
 
 **YUSUF:** Mir reichen Daten, ich gleiche ab.
 > 날짜면 충분해, 대조할게.
@@ -751,7 +766,7 @@
    > 임대료는 누가 내고, 언제부터인가요?
 4. Ist die Santa Lucia pünktlich?
    > 산타 루치아호는 제시간에 와?
-5. Sagen Sie mir nur noch, wie Sie mich benachrichtigen, wenn alles vorbei ist.
+5. Ach, sagen Sie mir nur noch, wie Sie mich benachrichtigen, wenn alles vorbei ist.
    > 다 끝나면 어떻게 알려 주실지만 말해 주세요.
 6. Ich möchte eine Quittung.
    > 영수증 주세요.
