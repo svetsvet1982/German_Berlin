@@ -367,8 +367,8 @@
 **HANNA:** Und dann?
 > 그다음엔?
 
-**JUDITH:** Ich rechne mit Entlassung unter Auflagen, wenn wir die Fluchtgefahr entkräften.
-> 도주 우려를 해소하면 조건부 석방을 예상해.
+**JUDITH:** Ich rechne damit, dass es die Untersuchungshaft aufhebt, wenn wir die Fluchtgefahr entkräften.
+> 도주 우려를 해소하면 법원이 미결 구금을 해제할 거라고 봐.
 
 ## Szene 5 — Besuchsraum · 접견실, 점심 무렵
 
@@ -508,8 +508,8 @@
 **PETRAUSKAITE:** Also ein Tausch: Freiheit gegen Beweismittel.
 > 그러니까 자유와 증거물의 교환이군요.
 
-**PETRAUSKAITE:** Auf welcher Rechtsgrundlage kann man sämtliche Unterlagen verlangen, nicht nur die des Verfahrens?
-> 어떤 법적 근거로 절차의 대상만이 아니라 서류 일체를 요구할 수 있습니까?
+**PETRAUSKAITE:** Das Recht auf ein faires Verfahren gilt auch hier. Auf welcher Grundlage verlangt man sämtliche Unterlagen?
+> 여기서도 공정한 재판을 받을 권리가 있습니다. 무슨 근거로 서류 일체를 요구합니까?
 
 **KOWAL:** Den Vorschlag macht die Staatsanwaltschaft, nicht das Gericht. Bei vollständiger Vorlage setze ich das Verfahren aus, die Auflagen bleiben minimal.
 > 제안은 법원이 아니라 검찰이 합니다. 완전히 제출되면 절차를 중지하고 조건은 최소로 둡니다.
@@ -532,16 +532,16 @@
 **KOWAL:** Wozu denn?
 > 무엇 때문에요?
 
-**REUTER:** Frau Becker spricht mit ihrer Verteidigerin, und wir klären in Berlin, wer die Herausgabe genehmigen darf.
-> 베커 씨는 변호인과 협의하고, 저희는 베를린에서 누가 제출을 승인할 수 있는지 확인합니다.
+**REUTER:** Frau Becker spricht mit ihrer Verteidigerin. Wir klären in Berlin, wer die Herausgabe genehmigt und ob eine Zusatzvereinbarung nötig ist.
+> 베커 씨는 변호인과 협의하고, 저희는 베를린에서 제출 승인자와 부속 합의 필요성을 확인합니다.
 
 **KOWAL:** Bis morgen um neun. Danach entscheidet ohnehin der Haftrichter, und ich mache keine Zusage, die ich nicht halten kann.
 > 내일 아홉 시까지입니다. 그 뒤엔 어차피 영장 판사가 결정하고, 지킬 수 없는 약속은 하지 않습니다.
 
 ## Szene 8 — Besuchsraum · 접견실, 오후 다섯 시
 
-**PETRAUSKAITE:** Der Vorschlag ist eigentlich günstiger als erwartet, aber die Bedingung ist schwer.
-> 제안은 사실 예상보다 유리하지만 조건이 무겁습니다.
+**PETRAUSKAITE:** Der Vorschlag ist eigentlich günstiger als erwartet. Die Fluchtgefahr ist kein Thema mehr, aber die Bedingung ist schwer.
+> 제안은 사실 예상보다 유리합니다. 도주 우려는 문제가 아니지만 조건이 무겁습니다.
 
 **HANNA:** Schwer? Wieso denn?
 > 무겁다고요? 왜요?
@@ -552,14 +552,14 @@
 **HANNA:** Und wenn ich nicht zustimme? Dann sitze ich halt hier, während draußen jemand Beweise verschwinden lässt.
 > 동의하지 않으면요? 그럼 여기 앉아 있는 동안 바깥에선 누군가 증거를 없애겠죠.
 
-**PETRAUSKAITE:** Die Entscheidung nehme ich Ihnen nicht ab. Behandeln Sie die Berichte aber getrennt.
-> 결정을 대신할 생각은 없습니다. 다만 보고서는 따로 다루세요.
+**PETRAUSKAITE:** Das Rechtsgutachten hilft hier nur begrenzt. Behandeln Sie die Berichte aber getrennt.
+> 의견서는 여기선 한계가 있습니다. 그러니 보고서는 따로 다루세요.
 
 **HANNA:** Moment, wie meinen Sie das?
 > 잠깐, 무슨 뜻이죠?
 
-**PETRAUSKAITE:** Eigene Notizen ja, dienstliche nicht.
-> 개인 메모는 되고 업무 보고서는 안 됩니다.
+**PETRAUSKAITE:** Eigene Notizen dürfen Sie herausgeben. Dienstliche unterliegen dem Dienstgeheimnis.
+> 개인 메모는 제출해도 됩니다. 업무 보고서는 직무상 비밀이에요.
 
 **HANNA:** Und die Kopien aus den Archiven? Die gehören den Familien, nicht mir und nicht dem Dienst.
 > 그럼 보관소 사본은요? 그건 유족들의 것이지 제 것도 기관 것도 아닙니다.
@@ -585,8 +585,8 @@
 **PETRAUSKAITE:** Das müssen wir wissen, bevor wir etwas versprechen. Haben Sie denn eine Idee?
 > 약속하기 전에 알아야 합니다. 짚이는 곳이 있나요?
 
-**HANNA:** Ja, alles ging täglich auf einen gesicherten Server. Die Zugangsdaten habe ich bewusst nicht mitgenommen.
-> 네, 전부 매일 보안 서버로 갔어요. 접속 정보는 일부러 가져오지 않았고요.
+**HANNA:** Ja, alles ging täglich auf einen gesicherten Server. Ohne Zugangsberechtigung komme ich nicht ran, die Daten habe ich nicht dabei.
+> 네, 전부 매일 보안 서버로 갔어요. 접근 권한이 없으면 못 들어가고, 접속 정보도 없어요.
 
 ## Szene 9 — Besprechungszimmer des Konsulats · 영사관 회의실, 저녁 일곱 시
 
@@ -699,8 +699,8 @@
 
 ## Szene 11 — Besuchsraum · 접견실, 밤 아홉 시
 
-**HANNA:** Frau Reuter, Sie haben heute zwölf Stunden hier verbracht. Ich möchte Ihnen wirklich danken.
-> Reuter 씨, 오늘 열두 시간을 여기서 보내셨어요. 정말 감사드리고 싶어요.
+**HANNA:** Frau Reuter, Ihre Besuchsgenehmigung gilt nur heute, und Sie waren zwölf Stunden hier. Ich danke Ihnen wirklich.
+> Reuter 씨, 접견 허가는 오늘뿐인데 열두 시간을 계셨네요. 정말 감사합니다.
 
 **REUTER:** Danken Sie mir, wenn Sie draußen sind. Das Auswärtige Amt hat sich gemeldet, die Antwort ist kurz.
 > 밖에 나가시면 감사하세요. 외교부가 연락해 왔고 답은 짧습니다.
@@ -744,8 +744,8 @@
 **HANNA:** Tun Sie das, und bitten Sie sie, die Liste der Berechtigten unauffällig zu besorgen. Wer sie anfordert, fällt in Berlin auf.
 > 그렇게 해 주세요. 권한자 명단을 눈에 띄지 않게 구해 달라고요. 요청하는 사람은 베를린에서 눈에 띄니까요.
 
-**REUTER:** Ich richte es aus. Schlafen Sie gut, Frau Becker, morgen früh um neun stehen wir wieder vor dem Gericht.
-> 전하겠습니다. 푹 주무세요, 베커 씨. 내일 아침 아홉 시에 다시 법원 앞에 섭니다.
+**REUTER:** Ich richte es aus. Schlafen Sie gut, Frau Becker. Morgen wechseln Sie die Unterkunft und nehmen das Prepaid-Gerät mit.
+> 전하겠습니다. 푹 주무세요, 베커 씨. 내일 숙소를 옮기고 선불 기기를 챙기세요.
 
 **HANNA:** Dann muss die Antwort außerhalb dieser Mauern liegen. Ich muss wohl lernen, wie man ein Passwort ohne Tastatur findet.
 > 그럼 답은 이 담장 바깥에 있어야겠죠. 키보드 없이 비밀번호를 찾는 법을 배워야겠어요.
@@ -786,14 +786,14 @@
 6. Würden Sie die Rechnung bitte auf das Konsulat ausstellen?
    > 계산서는 영사관 앞으로 발행해 주시겠어요?
 7. Moment, was heißt »sämtliche Unterlagen«?
-   > 잠깐만요, '서류 일체'가 정확히 뭘 뜻합니까?
+   > 잠깐만요, '서류 일체'가 뭘 뜻합니까?
 8. Ich habe in den letzten Tagen viel an Opa Vollmer gedacht.
    > 요 며칠 외할아버지 Vollmer를 많이 생각했어요.
 9. Immer Rückbestätigung über einen zweiten Kanal.
-   > 두 번째 채널로 재확인하기 전에는 약속하지 않습니다.
+   > 항상 두 번째 채널로 재확인하세요.
 10. Wir bitten um Bedenkzeit bis morgen.
-   > 내일 아침까지 숙고 시간을 요청합니다.
-11. Ich bin darauf vorbereitet. Sagen Sie es bitte so, wie es in der Mitteilung steht.
+   > 내일까지 숙고 시간을 요청합니다.
+11. Ich bin schon vorbereitet. Sagen Sie es bitte so, wie es in der Mitteilung steht.
    > 마음의 준비는 했습니다. 통지문에 적힌 그대로 말씀해 주세요.
 12. Dann nehme ich Suppe für Ordnung und Schirm für Gefahr.
    > 그럼 이상 없음은 '수프', 위험은 '우산'으로 하죠.
