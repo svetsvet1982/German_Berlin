@@ -19,7 +19,7 @@
 
 ## Szene 1 — Hannas Wohnung in Berlin · 베를린 한나의 집, 이른 아침(영상통화)
 
-**YUSUF:** Guten Morgen, Hanna. Du siehst aus, als hättest du die Nacht über einem Gästebuch gebrütet.
+**YUSUF:** Guten Morgen, Hanna. Du siehst ja aus, als hättest du die Nacht über einem Gästebuch gebrütet.
 > 좋은 아침, 한나. 밤새 방명록 위에서 끙끙댄 얼굴이네.
 
 **HANNA:** Stimmt, genau das habe ich getan.
@@ -28,7 +28,7 @@
 **HANNA:** Ich habe Papas Gästebuch fotografiert.
 > 아빠 방명록을 찍어 놨어.
 
-**HANNA:** Besonders die Seite mit «In stiller Anteilnahme» und einer Unterschrift, die man nicht lesen kann.
+**HANNA:** Besonders die Seite mit «In stiller Anteilnahme» und einer Unterschrift, die man eben nicht lesen kann.
 > 특히 «고요한 애도 속에»라고만 적고 읽을 수 없는 서명이 있는 쪽이야.
 
 **YUSUF:** Und hast du das mal mit den Randnotizen aus der Stiftungsliste verglichen?
@@ -37,13 +37,13 @@
 **HANNA:** Ja. Die Sieben mit dem Querstrich, das «g» mit der offenen Schleife.
 > 응. 가로줄 그은 7, 열린 고리의 g.
 
-**HANNA:** Auch die Zeilen laufen am Ende nach oben. Es ist ziemlich eindeutig dieselbe Hand.
+**HANNA:** Auch die Zeilen laufen am Ende nach oben. Es ist echt ziemlich eindeutig dieselbe Hand.
 > 줄 끝도 위로 올라가. 같은 손이라는 게 꽤 분명해.
 
-**HANNA:** Aber ich bin keine Schriftgutachterin.
+**HANNA:** Aber ich bin ja keine Schriftgutachterin.
 > 하지만 나는 필적 감정사가 아니야.
 
-**YUSUF:** Hast du deine Mutter gefragt, ob sie den Schreiber kennt?
+**YUSUF:** Hast du deine Mutter eigentlich gefragt, ob sie den Schreiber kennt?
 > 어머니께 그 글 쓴 사람을 아시는지 여쭤봤어?
 
 **HANNA:** Klar. Sie weiß nur, dass der Mann groß war und eine ruhige Stimme hatte.
@@ -55,7 +55,7 @@
 **YUSUF:** Also nur ein Anhaltspunkt, kein Beweis.
 > 그럼 정황일 뿐 증거는 아니네.
 
-**YUSUF:** Judith sagt dir, vor Gericht zählt ein Gutachten und nicht dein gutes Auge.
+**YUSUF:** Judith sagt dir doch: Vor Gericht zählt ein Gutachten und nicht dein gutes Auge.
 > 주디트는 법정에선 네 좋은 눈이 아니라 감정서가 중요하다고 할 거야.
 
 **HANNA:** Sie hat recht, klar.
@@ -67,7 +67,7 @@
 **HANNA:** «c/o Falk & Partners, Lincoln's Inn Fields, London», neben dem «Lindenhof Charitable Trust».
 > «Lindenhof Charitable Trust» 옆의 «c/o Falk & Partners, Lincoln's Inn Fields, 런던».
 
-**YUSUF:** Falk! Der Name geistert seit Wochen durch die Notar-Spur.
+**YUSUF:** Falk! Der Name geistert doch seit Wochen durch die Notar-Spur.
 > 팔크! 그 이름은 몇 주째 노타르 단서에서 맴돌았잖아.
 
 **YUSUF:** Willst du das wirklich auf eigene Faust verfolgen?
@@ -85,16 +85,16 @@
 **HANNA:** Ich sage nichts, bevor ich es belegen kann, Yusuf.
 > 증명할 수 있기 전엔 아무 말도 안 해, 유수프.
 
-**HANNA:** Du kennst meine Flugzeiten. Und falls Konrad anruft, sag, ich sei bei meiner Mutter.
+**HANNA:** Du kennst ja meine Flugzeiten. Und falls Konrad anruft, sag, ich sei bei meiner Mutter.
 > 비행 시간은 알잖아. 그리고 콘라트가 전화하면 어머니 댁에 있다고 말해 줘.
 
 **YUSUF:** Ist ja nicht mal gelogen.
 > 거짓말도 아니네.
 
-**YUSUF:** Ich schicke dir alles zu Falk und dem Trust über das verschlüsselte Postfach, noch bevor du landest.
+**YUSUF:** Ich schicke dir übrigens alles zu Falk und dem Trust über das verschlüsselte Postfach, noch bevor du landest.
 > 팔크와 신탁에 대해 찾은 건 전부 암호화 사서함으로 네 착륙 전에 보낼게.
 
-**HANNA:** Danke. Trotzdem fühlt es sich nicht gut an, Konrad zu umgehen.
+**HANNA:** Danke. Trotzdem fühlt es sich eigentlich nicht gut an, Konrad zu umgehen.
 > 고마워. 그래도 콘라트를 피해 가는 건 기분이 좋지 않아.
 
 **HANNA:** Er saß an meinem Krankenhausbett.
@@ -103,13 +103,13 @@
 **YUSUF:** Ich weiß. Aber du hast gesagt, nur bis du etwas belegen kannst. Dafür decke ich dich gern.
 > 알아. 하지만 뭔가 입증할 수 있을 때까지만이라고 했잖아. 그동안은 기꺼이 엄호할게.
 
-**HANNA:** Und denk dran, Aldous erfährt nur, was sie für die Recherche braucht.
+**HANNA:** Und denk mal dran, Aldous erfährt nur, was sie für die Recherche braucht.
 > 그리고 알더스는 조사에 필요한 것만 알게 해야 해.
 
 **HANNA:** Sie ist Historikerin, keine Kollegin.
 > 역사학자지 동료가 아니니까.
 
-**YUSUF:** Verstanden. Ich sage ihr nur, du arbeitest an einem Rechercheprojekt zu Nachkriegsstiftungen.
+**YUSUF:** Verstanden, also sage ich ihr nur, du arbeitest an einem Rechercheprojekt zu Nachkriegsstiftungen.
 > 알겠어. 전후 재단 연구 프로젝트를 한다고만 전할게.
 
 **YUSUF:** Soll ich Judith vorwarnen, dass du Dokumente aus dem Ausland mitbringst?
@@ -118,7 +118,7 @@
 **HANNA:** Ja, aber nur ihr, mündlich.
 > 응, 그분께만, 말로.
 
-**HANNA:** Die Dokumente müssen später vor Gericht gelten, also mit Herkunftsnachweis, Datum und Abrufprotokoll.
+**HANNA:** Die Dokumente müssen später ja vor Gericht gelten, also mit Herkunftsnachweis, Datum und Abrufprotokoll.
 > 문서는 나중에 법정에서 쓸 수 있어야 하니 출처 증명, 날짜, 열람 기록이 있어야 해.
 
 **YUSUF:** Alles klar. Gute Reise!
@@ -132,7 +132,7 @@
 **HANNA:** Ich möchte nach King's Cross. Welche Karte brauche ich?
 > 킹스크로스로 가고 싶어요. 어떤 표가 필요하죠?
 
-**MITARBEITER:** Sie können einfach mit der kontaktlosen Bankkarte durch die Sperre gehen. Das ist am günstigsten.
+**MITARBEITER:** Sie können halt einfach mit der kontaktlosen Bankkarte durch die Sperre gehen. Das ist am günstigsten.
 > 비접촉 은행 카드로 개찰구를 그냥 통과하시면 돼요. 그게 가장 저렴해요.
 
 **MITARBEITER:** Oder am Automaten dort drüben.
@@ -147,7 +147,7 @@
 **MITARBEITER:** Die meisten ausländischen Karten gehen schon, aber es kann teurer werden. Wegen der Wechselgebühren.
 > 대부분의 외국 카드는 되지만 더 비쌀 수 있어요. 환전 수수료 때문에요.
 
-**MITARBEITER:** Für einen Tag lohnt sich eher die Tageskarte für die Zonen eins bis sechs.
+**MITARBEITER:** Für einen Tag lohnt sich also eher die Tageskarte für die Zonen eins bis sechs.
 > 하루라면 1~6존 일일권이 더 나아요.
 
 **HANNA:** Gilt die Tageskarte auch in Bussen, oder nur in der U-Bahn?
@@ -183,7 +183,7 @@
 **HANNA:** Jetzt vierzehn fünfzig. Schon besser.
 > 이제 14파운드 50펜스네요. 훨씬 낫네요.
 
-**HANNA:** Ich zahle mit Karte, und die Fahrkarte kommt unten heraus?
+**HANNA:** Ich zahle mal mit Karte, und die Fahrkarte kommt unten heraus?
 > 카드로 결제하면 표가 아래로 나오나요?
 
 **MITARBEITER:** Genau. Und lassen Sie die Karte nicht im Automaten stecken, das passiert vielen.
@@ -236,7 +236,7 @@
 **ALDOUS:** Das Wort «Treuhand» hat in meiner Familie einen sehr schlechten Klang.
 > «신탁(Treuhand)»이라는 말은 우리 가족에게 아주 나쁜 울림이 있어요.
 
-**HANNA:** Dann begleitet Sie dieses Wort schon sehr lange. Das klingt nach einer schweren Last.
+**HANNA:** Dann begleitet Sie dieses Wort ja schon sehr lange. Das klingt nach einer schweren Last.
 > 그럼 그 말이 아주 오래전부터 박사님을 따라다녔겠네요. 무거운 짐 같아요.
 
 **ALDOUS:** Seit meiner Kindheit, ja. Heute höre ich es nicht mehr nur mit Schmerz.
@@ -245,10 +245,10 @@
 **ALDOUS:** Ich will es endlich verstehen.
 > 마침내 이해하고 싶거든요.
 
-**HANNA:** Dann verstehe ich, warum Sie mir helfen. Ich will Ihnen nichts abverlangen, was Sie belastet.
+**HANNA:** Dann verstehe ich eigentlich gut, warum Sie mir helfen. Ich will Ihnen nichts abverlangen, was Sie belastet.
 > 그럼 왜 도와주시는지 이해돼요. 박사님을 힘들게 하는 일은 요구하지 않겠어요.
 
-**ALDOUS:** Das ist rücksichtsvoll. Aber ich suche seit dreißig Jahren nach dem Weg, den das Geld meiner Großeltern genommen hat.
+**ALDOUS:** Das ist rücksichtsvoll. Aber ich suche doch seit dreißig Jahren nach dem Weg, den das Geld meiner Großeltern genommen hat.
 > 배려 고마워요. 하지만 저는 30년째 조부모님 돈이 간 길을 찾고 있어요.
 
 **ALDOUS:** Wenn Sie mir dabei helfen, tun Sie mir einen Gefallen.
@@ -268,7 +268,7 @@
 **ALDOUS:** Richtig, ein Trust ist keine juristische Person. Er ist ein Rechtsverhältnis.
 > 맞아요, 신탁은 법인이 아니에요. 법률관계죠.
 
-**ALDOUS:** Jemand, der Stifter, überträgt Vermögen auf einen Treuhänder. Der soll es für bestimmte Begünstigte verwalten.
+**ALDOUS:** Jemand, der Stifter, überträgt Vermögen auf einen Treuhänder. Der soll es halt für bestimmte Begünstigte verwalten.
 > 설정자라는 누군가가 수탁자에게 재산을 이전하고, 수탁자가 특정 수익자를 위해 관리하는 거예요.
 
 **HANNA:** Auf dem Papier gehört es dem Treuhänder?
@@ -283,7 +283,7 @@
 **ALDOUS:** Deshalb ist Rückverfolgung so mühsam.
 > 그래서 거슬러 추적하기가 번거로워요.
 
-**HANNA:** Dann suchen wir den Treuhänder. Gibt es dazu einen Eintrag in der Datenbank?
+**HANNA:** Dann suchen wir den Treuhänder. Gibt es dazu denn einen Eintrag in der Datenbank?
 > 그럼 수탁자를 찾아야겠네요. 데이터베이스에 항목이 있나요?
 
 **ALDOUS:** Als Wohltätigkeitsorganisation steht er im Register der Charities. Hier, gegründet 1952.
@@ -295,7 +295,7 @@
 **HANNA:** Also keine natürliche Person genannt?
 > 그럼 자연인은 명시 안 되나요?
 
-**ALDOUS:** Zumindest nicht an dieser Stelle. Aber jede englische Gesellschaft hat Direktoren.
+**ALDOUS:** Zumindest nicht an dieser Stelle. Aber jede englische Gesellschaft hat ja Direktoren.
 > 적어도 이 자리에서는요. 하지만 영국 회사는 다 이사가 있어요.
 
 **ALDOUS:** Die stehen im Handelsregister. Schauen wir mal nach «Marlowe Nominees».
@@ -310,7 +310,7 @@
 **ALDOUS:** Ein Mann mit zwei Rollen: Anwalt und Direktor einer Treuhandgesellschaft.
 > 두 가지 역할을 가진 남자네요. 변호사이자 신탁 회사 이사.
 
-**ALDOUS:** Das ist üblich. So handelt nach außen nur die Gesellschaft, nicht der Mensch dahinter.
+**ALDOUS:** Das ist üblich. So handelt nach außen eben nur die Gesellschaft, nicht der Mensch dahinter.
 > 흔한 일이에요. 겉으로는 사람이 아니라 회사만 행동하죠.
 
 **HANNA:** Wo erfahren wir, wer profitiert?
@@ -328,10 +328,10 @@
 **ALDOUS:** Falk würde Widerspruch einlegen.
 > 팔크라면 이의를 제기할 거예요.
 
-**HANNA:** Dann brauchen wir einen anderen Weg. Was könnte trotzdem öffentlich sein?
+**HANNA:** Gut, dann brauchen wir einen anderen Weg. Was könnte trotzdem öffentlich sein?
 > 그럼 다른 길이 필요해요. 그래도 공개일 만한 건 뭘까요?
 
-**ALDOUS:** Das Grundbuchamt, das «Land Registry». Wenn ein Trust Immobilien besitzt, wird das Eigentum eingetragen.
+**ALDOUS:** Das Grundbuchamt, das «Land Registry». Wenn ein Trust Immobilien besitzt, wird das Eigentum ja eingetragen.
 > 토지등기소, «랜드 레지스트리»요. 신탁이 부동산을 가지면 소유가 등기돼요.
 
 **ALDOUS:** Oft liegt auch die Urkunde bei, mit der das Grundstück übertragen wurde.
@@ -343,7 +343,7 @@
 **ALDOUS:** Ein Haus in Hampstead.
 > 햄프스테드에 집이 한 채 있어요.
 
-**ALDOUS:** Ich bestelle die Eigentumsurkunde und die Übertragungsurkunde. Das kostet ein paar Pfund.
+**ALDOUS:** Ich bestelle mal die Eigentumsurkunde und die Übertragungsurkunde. Das kostet ein paar Pfund.
 > 소유 증서와 이전 증서를 주문할게요. 몇 파운드 들어요.
 
 **ALDOUS:** Oft innerhalb eines Tages, elektronisch.
@@ -372,7 +372,7 @@
 **HANNA:** Ja, gern, das gehört wohl dazu. Zahlen wir später zusammen oder getrennt?
 > 네, 좋아요, 원래 같이 나오겠죠. 계산은 나중에 같이 할까요, 따로 할까요?
 
-**ALDOUS:** Das klären wir nachher, ich lade Sie ein. Danke, das wäre alles.
+**ALDOUS:** Das klären wir nachher, ich lade Sie ja ein. Danke, das wäre alles.
 > 그건 나중에 정하고, 제가 초대할게요. 감사합니다, 그게 다예요.
 
 **ALDOUS:** Ach, könnten wir einen Tisch hinten am Fenster haben? Dann hätten wir etwas Ruhe.
@@ -381,13 +381,13 @@
 **KELLNERIN:** Der Tisch am Fenster ist frei, gehen Sie einfach hin. Die Getränke bringe ich gleich.
 > 창가 자리가 비어 있으니 그냥 가 앉으세요. 음료는 곧 가져다드릴게요.
 
-**ALDOUS:** So, jetzt haben wir etwas Zeit. Ich glaube, wir sollten uns duzen, wenn wir zusammen essen.
+**ALDOUS:** Also, jetzt haben wir etwas Zeit. Ich glaube, wir sollten uns duzen, wenn wir zusammen essen.
 > 자, 이제 시간이 좀 있네요. 같이 식사하는 김에 말을 놓는 게 좋겠어요.
 
 **ALDOUS:** Ich heiße Miriam.
 > 저는 미리암이라고 해요.
 
-**HANNA:** Gern. Ich bin Hanna. Das fühlt sich richtig an, nachdem du mir so viel aus deiner Familie erzählt hast.
+**HANNA:** Klar, gern. Ich bin Hanna. Das fühlt sich richtig an, nachdem du mir so viel aus deiner Familie erzählt hast.
 > 좋아요. 저는 한나예요. 가족 이야기를 이렇게 해 주셨으니 그게 맞는 것 같아요.
 
 **ALDOUS:** Weißt du, am schwierigsten war immer der Unterschied zwischen Schuld und Verantwortung.
@@ -422,7 +422,7 @@
 **YUSUF:** Hanna, ich bin's. Ich habe mich durch die britischen Register gewühlt.
 > 한나, 나야. 영국 등기부를 뒤져 봤어.
 
-**YUSUF:** Die Direktorenliste von «Marlowe Nominees» passt zu dem, was ich erwartet habe. Aber bei der Telefonnummer wird es interessant.
+**YUSUF:** Die Direktorenliste von «Marlowe Nominees» passt zu dem, was ich erwartet habe. Aber bei der Telefonnummer wird es echt interessant.
 > «말로 노미니스» 이사 명단은 예상대로야. 그런데 전화번호가 흥미로워.
 
 **HANNA:** Welche Nummer? Die im Firmeneintrag?
@@ -541,13 +541,13 @@
 **FALK:** Es bewahrt Familienvermögen über Generationen. Ich verstehe, dass Historiker darin ein Hindernis sehen.
 > 가족 자산을 여러 세대에 걸쳐 보존하죠. 역사가들이 그걸 장애물로 보는 건 이해합니다.
 
-**ALDOUS:** Mir geht es nicht um Hindernisse, sondern um den Weg des Vermögens.
+**ALDOUS:** Mir geht es doch nicht um Hindernisse, sondern um den Weg des Vermögens.
 > 장애물이 아니라 재산이 흐른 경로가 목적이에요.
 
 **ALDOUS:** Stammt ein Teil aus Besitz, der 1942 entzogen wurde, ist das eine moralische und womöglich rechtliche Frage.
 > 일부가 1942년에 빼앗은 재산에서 나온 것이라면 도덕적이고 어쩌면 법적인 문제예요.
 
-**FALK:** «Moralisch» respektiere ich, aber als Anwalt kann ich es nicht verwalten.
+**FALK:** «Moralisch» respektiere ich, aber als Anwalt kann ich es eben nicht verwalten.
 > «도덕적»이라는 범주는 존중하지만 변호사로서는 다룰 수 없습니다.
 
 **FALK:** Rechtlich besteht der Trust seit über siebzig Jahren, ohne dass je ein Gericht ihn beanstandet hätte.
@@ -585,13 +585,13 @@
 **HANNA:** Er hat meine Stimme wohl in einer Telefonaufnahme gehört.
 > 통화 녹음에서 내 목소리를 들었을 거야.
 
-**HANNA:** Aber er kann es nicht belegen, und ich habe nichts gesagt, was nicht stimmt.
+**HANNA:** Aber er kann es nicht belegen, und ich habe ja nichts gesagt, was nicht stimmt.
 > 하지만 입증할 수 없고, 나는 사실이 아닌 말은 하지 않았어.
 
 **ALDOUS:** «Frau Berger» stimmt aber nicht.
 > «베르거 씨»는 사실이 아니지만.
 
-**ALDOUS:** Aber ich verstehe, dass man in deinem Beruf Namen nicht einfach hergibt.
+**ALDOUS:** Aber ich verstehe schon, dass man in deinem Beruf Namen nicht einfach hergibt.
 > 하지만 네 직업에선 이름을 그냥 내주지 않는 거 이해해.
 
 **HANNA:** Es war eine Arbeitsbezeichnung, kein Betrug. Meinen richtigen Namen sage ich Falk später, wenn die Zeit kommt.
@@ -627,7 +627,7 @@
 **ALDOUS:** Also bei mir, in Hampstead.
 > 그럼 우리 집, 햄프스테드에서.
 
-**ALDOUS:** Mein Arbeitszimmer hat nur ein Fenster zum Garten, und die Nachbarn sind alte Professoren, die früh schlafen.
+**ALDOUS:** Mein Arbeitszimmer hat nur ein Fenster zum Garten, und die Nachbarn sind ja alte Professoren, die früh schlafen.
 > 서재엔 정원 쪽 창문 하나뿐이고 이웃들은 일찍 자는 늙은 교수들이야.
 
 **ALDOUS:** Heute Nachmittag, zwischen drei und vier.
@@ -645,7 +645,7 @@
 **HANNA:** Wie sicher bist du, dass das vor Gericht verwertbar wäre? Ich muss später mit einer Staatsanwältin sprechen.
 > 이게 법정에서 증거로 쓰일 수 있다고 얼마나 확신해? 나중에 검사와 얘기해야 해서.
 
-**ALDOUS:** Öffentliche Register sind unproblematisch. Wichtig ist, dass wir genau protokollieren, wer wann bestellt hat.
+**ALDOUS:** Öffentliche Register sind doch unproblematisch. Wichtig ist, dass wir genau protokollieren, wer wann bestellt hat.
 > 공개 등기부는 문제없어. 중요한 건 누가 언제 주문했는지 정확히 기록하는 거야.
 
 **ALDOUS:** Und die Originaldatei nicht verändern.
@@ -677,7 +677,7 @@
 **ALDOUS:** Mach das. Die Nummer steht oben rechts auf dem Deckblatt, der Stempel ist gut zu erkennen.
 > 그렇게 해. 번호는 표지 오른쪽 위에 있고, 도장도 선명해.
 
-**HANNA:** Danke. Yusuf ist über das verschlüsselte Telefon zugeschaltet. Ist das in Ordnung für dich?
+**HANNA:** Danke. Yusuf ist über das verschlüsselte Telefon zugeschaltet. Ist das okay für dich?
 > 고마워. 유수프가 암호화 전화로 연결돼서 듣고 있어. 괜찮아?
 
 **YUSUF:** Hallo, Frau Dr. Aldous. Ich halte mich zurück und frage nur, wenn Hanna mich ruft.
@@ -698,13 +698,13 @@
 **ALDOUS:** Hier, Seite fünfzehn: «Schedule 2, Class of Beneficiaries».
 > 여기, 15쪽, «스케줄 2, 수익자 범주».
 
-**HANNA:** Lies bitte laut vor, Miriam. Ich will jedes Wort hören.
+**HANNA:** Lies bitte mal laut vor, Miriam. Ich will jedes Wort hören.
 > 소리 내어 읽어 줘, 미리암. 한 마디씩 듣고 싶어.
 
 **ALDOUS:** «Die Begünstigten sind die Nachkommen des Ludwig Hollweg in gerader Linie, sowie dessen Adoptivkinder und deren Abkömmlinge.»
 > «수익자는 루트비히 홀베크의 직계 후손과 그의 입양 자녀 및 그 후손이다.»
 
-**ALDOUS:** Auch adoptierte Personen sind begünstigt. Das ist in einem solchen Trust ungewöhnlich.
+**ALDOUS:** Auch adoptierte Personen sind begünstigt. Das ist in einem solchen Trust schon ungewöhnlich.
 > 입양된 사람도 수익자야. 이런 신탁에선 드문 일이지.
 
 **HANNA:** Einzelpersonen genannt, oder nur die Kategorie?
@@ -761,7 +761,7 @@
 **HANNA:** Initialen sind keine Identität, und Geburtsjahre teilen sich Tausende. Wir brauchen Dokumente, die den Namen ausschreiben.
 > 이니셜은 신원이 아니고 출생 연도는 수천 명이 공유해. 이름을 풀어 쓴 문서가 필요해.
 
-**ALDOUS:** Dafür gibt es einen Weg. Wer 1971 adoptiert wurde, hat einen Adoptionsbeschluss.
+**ALDOUS:** Dafür gibt es einen Weg. Wer 1971 adoptiert wurde, hat ja einen Adoptionsbeschluss.
 > 방법이 있어. 1971년에 입양됐다면 입양 결정문이 있어.
 
 **ALDOUS:** Meistens gibt es auch einen ergänzten Eintrag im Geburtenregister, und im Standesamt kenne ich jemanden.
@@ -773,10 +773,10 @@
 **HANNA:** Wir tun dabei bitte nichts, was gegen Gesetze oder Datenschutz verstößt.
 > 그 과정에서 법이나 개인정보 보호에 어긋나는 일은 하지 말자.
 
-**HANNA:** Wenn du Zweifel hast, sag es mir. Dann gehen wir den offiziellen Weg, auch wenn es länger dauert.
+**HANNA:** Wenn du Zweifel hast, sag es mir. Dann gehen wir halt den offiziellen Weg, auch wenn es länger dauert.
 > 의심이 들면 말해 줘. 오래 걸려도 공식 절차로 가자.
 
-**ALDOUS:** Das klingt nach jemandem, der weiß, dass ein Beweis nur so gut ist wie der Weg dorthin. Ich bin einverstanden.
+**ALDOUS:** Das klingt ehrlich nach jemandem, der weiß, dass ein Beweis nur so gut ist wie der Weg dorthin. Ich bin einverstanden.
 > 증거는 얻은 경로만큼만 좋다는 걸 아는 사람의 말처럼 들리네. 동의해.
 
 ## Sprechübung (말하기 연습)
