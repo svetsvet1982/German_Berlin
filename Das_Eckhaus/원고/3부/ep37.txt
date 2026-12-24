@@ -29,7 +29,7 @@ Herr Brückner: Drittens: Lassen Sie jemanden mitschreiben. Datum, Uhrzeit, jede
 Kalle: Meine Tochter. Und Frau Schulze. Sie hat schon seit halb neun einen Block auf dem Tisch liegen und schaut auf die Uhr. || 제 딸이요. 그리고 슐체 부인이요. 여덟 시 반부터 메모장을 테이블에 올려놓고 시계만 보고 계세요.
 Herr Brückner: Frau Schulze? Dann brauchen Sie mich eigentlich gar nicht. Rufen Sie mich danach an, egal wie spät es wird. Viel Glück. || 슐체 부인이요? 그럼 사실 저는 필요 없겠네요. 끝나고 전화 주세요, 아무리 늦어져도요. 행운을 빌어요.
 Jana: Papa, du bist ganz blass. Trink einen Schluck Wasser. Du hast heute Morgen auch nichts gegessen, das habe ich genau gesehen. || 아빠, 얼굴이 하얗게 질렸어. 물 한 모금 마셔. 오늘 아침에 아무것도 안 먹은 거 내가 다 봤어.
-Kalle: Ick bin nich blass. Ick bin … konzentriert. Det ist ein Unterschied, auch wenn man ihn von außen nicht sieht. || 안 질렸어. 나는… 집중하는 거야. 밖에서 보기엔 티가 안 나도 그건 엄연히 다른 거야.
+Kalle: Ick bin nich blass. Ick bin … konzentriert. Det is ein Unterschied, auch wenn man ihn von außen nicht sieht. || 안 질렸어. 나는… 집중하는 거야. 밖에서 보기엔 티가 안 나도 그건 엄연히 다른 거야.
 Frau Schulze: Ich habe einen Block und drei Stifte. Falls einer leer ist. Und meine Lesebrille. Die zweite, falls die erste beschlägt. || 나는 메모장이랑 펜 세 자루 가져왔어요. 하나 안 나올 때를 대비해서요. 그리고 돋보기도요. 첫 번째 게 김 서리면 쓸 두 번째 것까지요.
 Kalle: Frau Schulze, Sie sind besser vorbereitet als die Bundeswehr. Wenn Sie jetzt noch einen Helm aufsetzen, ergebe ich mich freiwillig. || 슐체 부인, 연방군보다 준비를 더 잘하셨네요. 이제 헬멧까지 쓰시면 제가 자진해서 항복하겠습니다.
 Frau Schulze: Die Bundeswehr ist nicht mein Maßstab, Herr Kowalski. Mein Maßstab ist das Finanzamt, und dort war man noch gründlicher. || 연방군은 내 기준이 아니에요, 코발스키 씨. 내 기준은 세무서예요. 거긴 훨씬 더 꼼꼼했거든요.
@@ -56,7 +56,7 @@ Jana: Wie genau? Ich würde gern die einzelnen Schritte hören, nicht nur schön
 Dr. Albrecht: Das erkläre ich Ihnen gern. Es ist ein gutes Projekt. Für alle. Davon bin ich überzeugt. Sonst würde ich nicht persönlich hier sitzen. || 기꺼이 설명드리겠습니다. 좋은 프로젝트예요. 모두에게요. 저는 그렇게 확신합니다. 그렇지 않다면 제가 직접 여기 앉아 있지 않겠죠.
 Frau Schulze: Das sagen alle, die ein Projekt haben. In dreißig Jahren habe ich noch niemanden getroffen, der sein eigenes Projekt schlecht fand. || 프로젝트 있는 사람들은 다 그렇게 말하죠. 삼십 년 동안 자기 프로젝트가 나쁘다고 하는 사람은 한 번도 못 만나 봤어요.
 ## Ein gutes Projekt | 좋은 프로젝트
-Dr. Albrecht: Erstens: Wir sanieren das Dach. Noch in diesem Herbst. Mit Dämmung. Herr Wolff hat geschrieben, dass es im Sommer im dritten Stock fünfunddreißig Grad hatte. Das ist nicht akzeptabel. || 첫째, 지붕을 수리합니다. 올가을 안에요. 단열까지 해서요. 볼프 씨가 여름에 5층이 35도였다고 썼더군요. 그건 용납할 수 없는 일입니다.
+Dr. Albrecht: Erstens: Wir sanieren das Dach. Noch in diesem Herbst. Mit Dämmung. Herr Wolff hat geschrieben, dass es im Sommer im dritten Stock fünfunddreißig Grad hatte. Das ist nicht akzeptabel. || 첫째, 지붕을 수리합니다. 올가을 안에요. 단열까지 해서요. 볼프 씨가 여름에 4층이 35도였다고 썼더군요. 그건 용납할 수 없는 일입니다.
 Frau Schulze: Das stimmt. Wann genau? Wir haben schon zu oft gehört, dass etwas „bald" gemacht wird, und dann ist nichts passiert. || 그건 맞아요. 정확히 언제요? 뭔가 „곧" 하겠다는 말은 너무 많이 들었는데, 그러고 나선 아무 일도 없었거든요.
 Dr. Albrecht: Ab Oktober. Vor dem ersten Regen. Das zahlen wir. Das ist Instandhaltung. Die Mieter müssen dafür keinen Cent zusätzlich bezahlen. || 10월부터요. 첫 비가 오기 전에. 비용은 저희가 냅니다. 그건 유지 보수니까요. 세입자분들은 그걸로 한 푼도 더 내실 필요가 없습니다.
 Kalle: Das … das ist gut. Ehrlich. Darauf warten wir hier schon seit Jahren, und die alte Verwaltung hat uns immer nur vertröstet. || 그건… 좋네요. 솔직히요. 여기서 몇 년째 기다리던 일이에요. 옛날 관리회사는 늘 다음에, 다음에 하고 미루기만 했거든요.
@@ -105,8 +105,8 @@ Dr. Albrecht: Es gibt viele Fahrradwerkstätten in Berlin, Herr Fischer. Ich bin
 Tobi: Es gibt viele. Aber keine, die Rollatoren umsonst repariert. Fragen Sie mal im Kiez herum, dann werden Sie das schnell merken. || 많죠. 그런데 보행 보조기를 공짜로 고쳐 주는 데는 없어요. 동네에 한번 물어보세요. 금방 아실 거예요.
 Dr. Albrecht: Das ist sehr ehrenwert. Wirklich. Aber Ehre steht nicht im Mietvertrag. || 아주 존경할 만한 일이네요. 진심으로요. 하지만 명예는 임대 계약서에 적혀 있지 않습니다.
 Tobi: Nein. Nur die Miete. Das habe ich jetzt verstanden. Schade eigentlich, denn die Ehre wäre bei mir viel höher als die Miete. || 그렇죠. 월세만 적혀 있죠. 이제 알겠네요. 사실 아쉬워요. 나한텐 명예가 월세보다 훨씬 높았을 텐데.
-Edith: Doktor Albrecht? Darf ich Ihnen auch eine Frage stellen? Ich bin die Mieterin aus dem dritten Stock. Die mit den fünfunddreißig Grad. || 알브레히트 박사님? 나도 하나 물어봐도 될까요? 나는 5층 세입자예요. 35도였던 그 집.
-Dr. Albrecht: Frau Krüger. Natürlich. Herr Wolff hat von Ihnen erzählt. Achtundsiebzig Stufen. Er war sehr beeindruckt, dass Sie die jeden Tag gehen. || 크뤼거 부인. 물론이죠. 볼프 씨가 부인 얘기를 했습니다. 계단 일흔여덟 개. 그걸 매일 오르내리신다는 데 아주 감탄하더군요.
+Edith: Doktor Albrecht? Darf ich Ihnen auch eine Frage stellen? Ich bin die Mieterin aus dem dritten Stock. Die mit den fünfunddreißig Grad. || 알브레히트 박사님? 나도 하나 물어봐도 될까요? 나는 4층 세입자예요. 35도였던 그 집.
+Dr. Albrecht: Frau Krüger. Natürlich. Herr Wolff hat von Ihnen erzählt. Achtundsiebzig Stufen. Er war sehr beeindruckt, dass Sie die jeden Tag steigen. || 크뤼거 부인. 물론이죠. 볼프 씨가 부인 얘기를 했습니다. 계단 일흔여덟 개. 그걸 매일 오르내리신다는 데 아주 감탄하더군요.
 Edith: Achtundsiebzig. Wenn Sie den Aufzug bauen: Bin ich dann noch da, um ihn zu benutzen? Oder ist er dann für jemand anderen? || 일흔여덟 개. 엘리베이터를 지으면요, 그때도 내가 여기 있어서 그걸 탈 수 있을까요? 아니면 그건 다른 사람을 위한 걸까요?
 Dr. Albrecht: … Das ist eine sehr gute Frage, Frau Krüger. Ich kann sie heute nicht beantworten. Und ich möchte Ihnen nichts versprechen, was ich nicht halten kann. || …아주 좋은 질문입니다, 크뤼거 부인. 오늘은 대답해 드릴 수가 없네요. 그리고 지키지 못할 약속은 드리고 싶지 않습니다.
 Edith: Das habe ich mir gedacht. Danke für die Ehrlichkeit. Das ist mehr, als die alte Hausverwaltung gegeben hat. || 그럴 줄 알았어요. 솔직하게 말해 줘서 고마워요. 옛날 관리회사보다는 나으니까요.
@@ -125,7 +125,7 @@ Frau Schulze: Drittens. Und das ist die wichtigste Frage. Würde Nordwert das Ha
 Dr. Albrecht: An die Mieter? … Wie meinen Sie das? Mit dieser Frage habe ich heute wirklich nicht gerechnet. || 세입자들한테요? …무슨 뜻이죠? 오늘 그런 질문이 나올 줄은 정말 몰랐습니다.
 Frau Schulze: So, wie ich es gesagt habe. Ich habe es aufgeschrieben. Mit Datum. Sie können die Frage gern noch einmal lesen, wenn Sie möchten. || 말한 그대로예요. 적어 왔어요. 날짜까지. 원하시면 질문을 다시 한번 읽어 보셔도 돼요.
 Dr. Albrecht: … Frau Schulze, wir sind ein Investor. Wir kaufen Häuser, um sie zu entwickeln. Nicht, um sie sofort wieder zu verkaufen. Aber in meinem Beruf gilt: Alles hat einen Preis. || …슐체 씨, 저희는 투자자입니다. 집을 사는 건 개발하기 위해서지, 바로 되팔기 위해서가 아닙니다. 하지만 제 업계엔 이런 말이 있죠. 모든 것엔 가격이 있다.
-Frau Schulze: Dann notiere ich: „Alles hat einen Preis." Sieben September, zehn Uhr achtundvierzig. Und ich unterstreiche es zweimal. || 그럼 적어 두죠. „모든 것엔 가격이 있다." 9월 7일, 10시 48분. 그리고 밑줄 두 번 쳐 둘게요.
+Frau Schulze: Dann notiere ich: „Alles hat einen Preis." Siebter September, zehn Uhr achtundvierzig. Und ich unterstreiche es zweimal. || 그럼 적어 두죠. „모든 것엔 가격이 있다." 9월 7일, 10시 48분. 그리고 밑줄 두 번 쳐 둘게요.
 ## Nach dem Besuch | 방문이 끝나고
 Kalle: Er ist weg. Puh. Ick brauche einen Schnaps. Um elf Uhr morgens. Meine Hände zittern, als hätte ich drei Stunden Fässer geschleppt. || 갔다. 휴. 나 술 한잔해야겠다. 아침 열한 시인데. 손이 떨려, 세 시간 동안 맥주 통이라도 나른 것처럼.
 Jana: Du brauchst Wasser, Papa. Und dann rufen wir Herrn Brückner an. Er hat gesagt, wir sollen uns gleich danach melden. || 아빠는 물이 필요해. 그다음에 브뤼크너 씨한테 전화하자. 끝나면 바로 연락하라고 했잖아.

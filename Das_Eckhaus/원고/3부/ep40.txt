@@ -14,7 +14,7 @@
 #cast: Bine | 비네 로렌츠 · 45세
 #cast: Tobi | 토비 피셔 · 31세
 #read: 은행 상담의 격식체: „Ich würde gern einen Kredit beantragen." „Was benötigen Sie dafür von mir?" — würde, benötigen 같은 정중한 동사를 부드럽게.
-#read: 숫자와 비율: „viertausend Euro netto", „vier Komma acht Prozent Zinsen", „eine Laufzeit von zehn Jahren" — Prozent, Laufzeit에 강세.
+#read: 숫자와 비율: „viertausend Euro netto", „ungefähr sechs Prozent Zinsen", „eine Laufzeit von zehn Jahren" — Prozent, Laufzeit에 강세.
 #read: 거절을 들을 때의 침묵: 퀸 씨의 „Leider …" 다음에 칼레는 한 박자 쉬고 대답한다. 실망은 큰 소리보다 짧은 숨으로.
 #read: Kreditwürdigkeit [kʁeˈdiːtˌvʏʁdɪçkaɪ̯t], Bürgschaft [ˈbʏʁkʃaft], Tilgung [ˈtɪlɡʊŋ].
 #note: 금융 어휘: der Kredit / das Darlehen(대출) / die Zinsen(이자) / die Tilgung(원금 상환) / die Rate(분할 상환금) / die Laufzeit(만기) / die Sicherheit(담보) / die Bürgschaft(보증) / die Kreditwürdigkeit / Bonität(신용도) / die BWA(Betriebswirtschaftliche Auswertung, 사업 손익 보고서) / der Steuerbescheid(세금 고지서).
@@ -23,7 +23,7 @@
 #note: Genossenschaftsanteile finanzieren: 개인이 출자금을 대출로 마련하기는 어렵다. 그래서 협동조합 매입은 보통 조합 자체가 공익 은행이나 지방 개발은행에서 대출을 받고, 조합원 출자는 연대 기금과 직접 대출로 보충한다.
 #note: 나이와 대출: 은행은 은퇴 전 상환 완료를 선호한다. 58세에 10년 만기 대출은 68세에 끝나는데, 연금 소득이 사업 소득보다 낮을 것으로 예상되면 승인이 어렵다.
 ## Ein Ordner statt eines Schuhkartons | 신발 상자 대신 서류철
-Jana: Papa, hast du alles? Steuerbescheid der letzten zwei Jahre? Ohne den brauchen wir gar nicht erst hinzugehen. || 아빠, 다 챙겼어? 최근 이 년 치 세금 고지서? 그거 없으면 아예 갈 필요도 없어.
+Jana: Papa, hast du alles? Steuerbescheide der letzten zwei Jahre? Ohne den brauchen wir gar nicht erst hinzugehen. || 아빠, 다 챙겼어? 최근 이 년 치 세금 고지서? 그거 없으면 아예 갈 필요도 없어.
 Kalle: Hier. Im Ordner. Im blauen Ordner. Nicht im Schuhkarton. Den Schuhkarton hab ick gestern Abend feierlich in den Keller gebracht. || 여기. 서류철에. 파란 서류철에. 신발 상자 말고. 신발 상자는 어젯밤에 엄숙하게 지하실로 보냈다.
 Jana: Ich bin stolz auf dich. BWA? Die betriebswirtschaftliche Auswertung vom Steuerberater? Die wollen sie bestimmt als Erstes sehen. || 아빠 자랑스럽다. BWA는? 세무사가 만든 사업 손익 보고서? 그건 분명 제일 먼저 보자고 할 거야.
 Kalle: Auch im Ordner. Der Steuerberater hat geweint. Vor Freude. Er hat gesagt, das ist das erste Mal in zwanzig Jahren, dass er nicht suchen musste. || 그것도 서류철에. 세무사가 울더라. 기뻐서. 이십 년 만에 처음으로 안 찾아도 됐대.
@@ -61,7 +61,7 @@ Frau Kühn: Sie sind sehr gut vorbereitet. Das sehe ich selten. Darf ich kurz du
 ## Zahlen | 숫자
 Frau Kühn: Ihr Umsatz ist stabil. Ungefähr hundertzwanzigtausend im Jahr. Nach allen Kosten bleiben Ihnen etwa vierzehntausend. Vor der Steuer. || 매출은 안정적이네요. 연간 약 십이만 유로. 모든 비용을 빼고 나면 세전 약 만 사천 유로가 남으시고요.
 Kalle: Ja. Das stimmt. Leider. Es klingt immer weniger, wenn jemand anders es laut sagt. || 네. 맞아요. 안타깝게도요. 다른 사람이 소리 내어 말하면 늘 더 적게 들리네요.
-Frau Kühn: Das sind gut tausendzweihundert im Monat. Davon leben Sie. Und Sie zahlen Ihre Wohnungsmiete, Ihre Krankenversicherung, Ihre Altersvorsorge. || 한 달에 천이백 유로 남짓이네요. 그걸로 생활하시는 거고요. 거기서 주택 월세, 건강보험, 노후 대비까지 내시는 거죠.
+Frau Kühn: Das sind knapp tausendzweihundert im Monat. Davon leben Sie. Und Sie zahlen Ihre Wohnungsmiete, Ihre Krankenversicherung, Ihre Altersvorsorge. || 한 달에 천이백 유로가 조금 안 되네요. 그걸로 생활하시는 거고요. 거기서 주택 월세, 건강보험, 노후 대비까지 내시는 거죠.
 Kalle: Altersvorsorge … Ich habe eine kleine Rentenversicherung. Seit zweitausendfünf. Und ich bin gesetzlich versichert. Als Selbstständiger. || 노후 대비라… 작은 연금 보험이 하나 있어요. 2005년부터요. 그리고 자영업자로 공적 보험에 들어 있고요.
 Frau Kühn: Wenn ich Ihnen vierzigtausend Euro leihe, mit einer Laufzeit von zehn Jahren und einem Zinssatz von ungefähr sechs Prozent, wäre Ihre monatliche Rate etwa vierhundertfünfzig Euro. || 제가 사만 유로를 빌려드린다면, 만기 십 년에 금리 약 6퍼센트로, 매달 상환금은 약 사백오십 유로가 될 거예요.
 Jana: Vierhundertfünfzig von tausendzweihundert. Das sind fast vierzig Prozent. Dann bleibt zum Leben ja kaum noch etwas übrig. || 천이백 중에 사백오십. 거의 40퍼센트네요. 그럼 생활비로는 거의 아무것도 안 남잖아요.
@@ -69,14 +69,14 @@ Frau Kühn: Genau. Und in zehn Jahren sind Sie achtundsechzig. Dann ist der Kred
 Kalle: Und wenn nicht alles gut geht? Ich frage lieber gleich, bevor ich mir zu viel Hoffnung mache. || 잘 안 풀리면요? 괜히 희망을 너무 품기 전에 바로 물어보는 게 낫겠네요.
 Frau Kühn: Das ist meine Frage an Sie, Herr Kowalski. Ihr Mietvertrag für die Kneipe endet Ende zweitausendsiebenundzwanzig. Was passiert danach? || 그게 제가 코발스키 씨께 드리는 질문이에요. 가게 임대 계약이 2027년 말에 끝나잖아요. 그다음엔 어떻게 되나요?
 Kalle: Wenn die Genossenschaft das Haus kauft, bekomme ich einen neuen Vertrag. Einen langen. Von uns selbst. || 협동조합이 집을 사면 새 계약을 받게 되죠. 긴 계약으로요. 우리 스스로한테서요.
-Frau Kühn: Und wenn die Genossenschaft das Haus nicht kauft? Das muss ich leider auch fragen, so unangenehm es ist. || 그럼 협동조합이 집을 못 사면요? 불편하시겠지만 그것도 안타깝게 여쭤봐야 해요.
+Frau Kühn: Und wenn die Genossenschaft das Haus nicht kauft? Das muss ich leider auch fragen, so unangenehm es ist. || 그럼 협동조합이 집을 못 사면요? 불편하시겠지만 그것도 여쭤봐야 해요.
 Kalle: … Dann vielleicht nicht. Dann will Nordwert ein Café. Mit Hafermilch und ohne mich. || …그럼 아닐 수도 있죠. 그럼 노르트베르트는 카페를 원하고요. 귀리 우유는 있고 저는 없는.
 Frau Kühn: Sie sehen das Problem. Ich gebe Ihnen einen Kredit für Anteile an einem Haus, das noch niemand gekauft hat. Für eine Kneipe, deren Vertrag vielleicht in fünfzehn Monaten endet. Bei einem Einkommen, das sehr knapp ist. Und mit einem Kreditnehmer, der in neun Jahren in Rente geht. || 문제가 보이시죠. 아직 아무도 사지 않은 집의 출자금을 위해 대출을 해 드리는 거예요. 계약이 어쩌면 열다섯 달 뒤에 끝날 가게를 위해서요. 아주 빠듯한 소득으로요. 그리고 구 년 뒤면 은퇴할 대출자에게요.
 ## Leider | 안타깝게도
 Frau Kühn: Herr Kowalski, ich bedaure, Ihnen mitteilen zu müssen, dass wir Ihnen diesen Kredit leider nicht anbieten können. Nicht in dieser Form. || 코발스키 씨, 이런 말씀을 드리게 되어 유감입니다만, 안타깝게도 이 대출은 해 드릴 수가 없습니다. 이런 형태로는요.
 Kalle: … Das habe ich befürchtet. Trotzdem ist es bitter, wenn man es wirklich hört. || …그럴까 봐 걱정했어요. 그래도 실제로 들으니 씁쓸하네요.
 Frau Kühn: Ich möchte Ihnen das ehrlich erklären. Ihre Unterlagen sind hervorragend. Ihre Kneipe ist ein guter Betrieb. Aber das Risiko ist für die Bank zu hoch. Das entspricht nicht unseren Kriterien. || 솔직하게 설명드리고 싶어요. 서류는 훌륭해요. 가게도 좋은 사업체고요. 하지만 은행 입장에서 위험이 너무 커요. 저희 기준에 맞지 않아요.
-Kalle: Fünfundzwanzig Jahre. Nie eine Rate zu spät. Nie Schulden. Und dann sagt die Bank nein. Na toll. || 이십오 년이에요. 상환금 한 번도 늦은 적 없고. 빚진 적도 없고. 그런데 은행이 안 된대. 참 잘됐네요.
+Kalle: Fünfundzwanzig Jahre. Nie eine Rate zu spät. Nie Schulden. Und dann sagt die Bank nein. Na toll. || 이십오 년이에요. 상환금 한 번도 늦은 적 없고. 빚진 적도 없고. 그런데 은행이 안 된다네요. 참 잘됐네요.
 Jana: Papa. Bitte. Frau Kühn kann doch nichts dafür. || 아빠. 제발. 퀸 씨 탓이 아니잖아.
 Kalle: Entschuldigung. Det … das war nicht gegen Sie, Frau Kühn. Das war gegen … gegen alles. || 죄송합니다. 그건… 퀸 씨한테 한 말이 아니에요. 그건… 모든 것에 대해 한 말이에요.
 Frau Kühn: Ich kann Ihre Enttäuschung verstehen. Glauben Sie mir. Ich sitze hier jeden Tag und sage zu guten Menschen nein. Das ist der schwerste Teil meiner Arbeit. || 실망하신 거 이해해요. 정말이에요. 저는 매일 여기 앉아서 좋은 분들께 안 된다고 말해요. 그게 제 일에서 제일 힘든 부분이에요.
@@ -96,14 +96,14 @@ Jana: Sie hat nicht nein gesagt, Papa. Sie hat gesagt: nicht in dieser Form. Das
 Kalle: Du redest schon wie Frau Schulze. Fehlt nur noch, dass du dir die Uhrzeit aufschreibst. || 너 벌써 슐체 부인처럼 말한다. 이제 시간만 받아 적으면 되겠네.
 Jana: Das nehme ich als Kompliment. Und die Uhrzeit habe ich übrigens schon im Handy notiert. || 칭찬으로 받을게. 그리고 시간은 이미 휴대폰에 적어 놨어.
 Kalle: Weißt du, was das Schlimmste war? Nicht das Nein. Sondern als sie gesagt hat: in neun Jahren Rente. Ick hab mich plötzlich alt gefühlt. So alt wie der Giraffatitan im Museum. || 제일 끔찍했던 게 뭔지 알아? 안 된다는 말이 아니라, 구 년 뒤면 은퇴한다는 말이었어. 갑자기 늙은 느낌이 들더라. 박물관에 있는 기라파티탄만큼.
-Jana: Du bist nicht alt. Du bist achtundfünfzig. Du hast heute Hochdeutsch gesprochen. Fast eine Stunde lang. Das ist jünger als je zuvor. || 아빠 안 늙었어. 쉰여덟이야. 오늘 표준어로 말했잖아. 거의 한 시간 동안. 그게 이제까지 중 제일 젊어 보였어.
+Jana: Du bist nicht alt. Du bist achtundfünfzig. Du hast heute Hochdeutsch gesprochen. Fast eine Stunde lang. So jung warst du noch nie. || 아빠 안 늙었어. 쉰여덟이야. 오늘 표준어로 말했잖아. 거의 한 시간 동안. 그게 이제까지 중 제일 젊어 보였어.
 Kalle: Und bei „Na toll" war ick wieder Berliner. Det hab ick genau gehört, auch wenn du so tust, als wär nüscht gewesen. || 근데 „참 잘됐네요"에서 다시 베를린 사람이 됐지. 너는 아무 일 없었던 척하지만, 나는 똑똑히 들었다.
 Jana: „Na toll" ist Hochdeutsch, Papa. Das ist nur Ironie. Die versteht man in ganz Deutschland. || „Na toll"은 표준어야, 아빠. 그건 그냥 반어법이야. 독일 어디서든 다 알아들어.
 Kalle: Jana … ick hab mir überlegt … Wenn ick die vierzigtausend nicht bekomme, dann bin ick eine Last. Für die Genossenschaft. Dann sollte ick vielleicht doch die dreißigtausend von Albrecht nehmen. Und gehen. Damit die anderen es leichter haben. || 야나… 생각해 봤는데… 내가 사만 유로를 못 구하면 협동조합한테 짐이 되잖아. 그럼 차라리 알브레히트의 삼만 유로를 받고 나가는 게 나을지도 몰라. 다른 사람들이 편하게.
 Jana: Papa! Nein! Du hast gestern den Brief abgeschickt. Mit „Ich habe darüber nachgedacht". Das kannst du doch jetzt nicht einfach vergessen! || 아빠! 안 돼! 어제 편지 보냈잖아. „생각해 봤습니다"라고 써서. 그걸 이제 와서 그냥 잊을 순 없잖아!
 Kalle: Der Brief ist erst unterwegs. Er ist noch nich angekommen. Theoretisch könnte ick also noch alles ändern. || 편지는 아직 가는 중이야. 아직 도착 안 했어. 그러니까 이론적으로는 아직 다 바꿀 수 있다고.
 Jana: Dann komme ich dir mit etwas anderem zuvor. Ich habe fünfzehntausend Euro gespart. Für eine Wohnung. Irgendwann. Die gebe ich in die Genossenschaft. Für die Ecke. || 그럼 내가 다른 걸로 먼저 막을게. 나 만 오천 유로 모아 놨어. 언젠가 집 사려고. 그거 협동조합에 낼게. 가게를 위해서.
-Kalle: Nein. Det ist dein Geld. Für dein Leben. Dafür hast du jahrelang gespart, das nehme ick dir nicht weg. || 안 돼. 그건 네 돈이야. 네 인생을 위한. 그걸 몇 년이나 모았는데, 내가 뺏을 순 없어.
+Kalle: Nein. Det is dein Geld. Für dein Leben. Dafür hast du jahrelang gespart, das nehme ick dir nicht weg. || 안 돼. 그건 네 돈이야. 네 인생을 위한. 그걸 몇 년이나 모았는데, 내가 뺏을 순 없어.
 Jana: Die Ecke ist mein Leben, Papa. Das habe ich in der Langen Nacht der Museen gemerkt. Vor Nofretete. Um Mitternacht. || 가게가 내 인생이야, 아빠. 박물관의 긴 밤에 알았어. 네페르티티 앞에서. 자정에.
 Kalle: … Vor einer Königin mit einem Auge. Und die hat dir das gesagt, ganz ohne ein Wort? || …눈 하나 있는 왕비 앞에서. 그 왕비가 말 한마디 없이 그걸 알려 줬다고?
 Jana: Mit einem Auge sieht man manchmal klarer. Das hat Can gesagt. Und ich glaube, er hat recht. || 눈 하나로 가끔 더 똑똑히 보인대. 잔이 그랬어. 그리고 나는 걔 말이 맞다고 생각해.
@@ -122,8 +122,8 @@ Edith: Für mich ist es gestern. Deshalb sage ich: Eine Bank, die nein sagt, ist
 Bine: Kalle, ich habe auch etwas gespart. Nicht viel. Dreitausend. Für Finns Studium. Aber Finn weiß noch nicht, ob er studiert. || 칼레, 나도 모아 둔 게 좀 있어. 많진 않아. 삼천 유로. 핀 대학 등록금으로. 근데 핀은 아직 대학 갈지도 모르잖아.
 Kalle: Bine, nein. Nicht dein Geld. Du arbeitest dafür jeden Tag hinter meiner Theke, das weiß ick doch. || 비네, 안 돼. 네 돈은 안 돼. 그거 매일 내 카운터 뒤에서 일해서 번 거잖아. 내가 다 알아.
 Bine: Nicht als Geschenk. Als Direktkredit. Jannik hat das erklärt. Ab fünfhundert Euro. Ich bekomme es zurück. Mit ein bisschen Zinsen. Besser als auf meinem Sparbuch. || 선물로 주는 게 아니야. 직접 대출로. 야니크가 설명해 줬잖아. 오백 유로부터. 돌려받는 거야. 이자도 조금 붙여서. 내 예금 통장보다 나아.
-Tobi: Und ich mache eine Spendentour. Mit dem Lastenrad. Durch den ganzen Kiez. Mit einem Schild: „Rettet die Ecke." Und einer Spendendose. || 그리고 저는 모금 투어를 할게요. 화물자전거 타고요. 동네 곳곳을 돌면서. „„Zur Ecke"를 구해 주세요"라는 팻말이랑 모금함 들고요.
-Kalle: „Rettet die Ecke"? Wie ein Tierheim? Ick bin doch keine Katze. Und ick will auch nicht, dass die Leute Mitleid mit mir haben. || „„Zur Ecke"를 구해 주세요"? 무슨 동물 보호소처럼? 내가 고양이도 아니고. 사람들이 날 불쌍하게 보는 것도 싫다.
+Tobi: Und ich mache eine Spendentour. Mit dem Lastenrad. Durch den ganzen Kiez. Mit einem Schild: „Rettet die Ecke." Und einer Spendendose. || 그리고 저는 모금 투어를 할게요. 화물자전거 타고요. 동네 곳곳을 돌면서. „‚Zur Ecke'를 구해 주세요"라는 팻말이랑 모금함 들고요.
+Kalle: „Rettet die Ecke"? Wie ein Tierheim? Ick bin doch keine Katze. Und ick will auch nicht, dass die Leute Mitleid mit mir haben. || „‚Zur Ecke'를 구해 주세요"? 무슨 동물 보호소처럼? 내가 고양이도 아니고. 사람들이 날 불쌍하게 보는 것도 싫다.
 Edith: Krümel wurde auch gerettet. Und er ist sehr glücklich. Mitleid war das nicht, Kalle, das war Liebe. || 크뤼멜도 구조됐잖아. 그리고 아주 행복해하고. 그건 동정이 아니었어, 칼레. 사랑이었지.
 Tobi: Dann eben: „Rettet das Eckhaus." Für alle. Nicht nur für dich. Das klingt sowieso besser auf einem Schild. || 그럼 „에케하우스를 구해 주세요"로 하죠. 모두를 위해서요. 칼레만이 아니라. 어차피 팻말엔 그게 더 보기 좋아요.
 Kalle: … Ihr seid alle verrückt. Det wisst ihr, oder? Völlig verrückt, jeder Einzelne von euch. || …너희 다 미쳤어. 알지? 완전히 미쳤어, 한 명도 빠짐없이.
@@ -145,7 +145,7 @@ Frau Schulze: Und sie hat noch etwas gesagt. Der Bezirk prüft das Vorkaufsrecht
 Derya: Bis Ende Oktober vier Komma zwei Millionen? Das ist in vier Wochen! Wie soll das denn gehen? || 10월 말까지 사백이십만을요? 그건 사 주 뒤예요! 그게 어떻게 가능해요?
 Jannik: Nicht alles. Die Finanzierung muss nicht fertig sein. Aber der Bezirk braucht eine Zusage. Von einer Bank. Dass sie finanzieren würde. || 전부는 아니에요. 자금 조달이 다 끝나 있을 필요는 없어요. 그래도 구청은 확약이 필요해요. 은행이 대출해 줄 거라는 확약이요.
 Kalle: Und unsere Bank hat gerade nein gesagt. Besser hätte das Timing ja nicht sein können. || 그리고 우리 은행은 방금 안 된다고 했지. 타이밍 한번 기가 막히네.
-Jana: Deine Bank, Papa. Nicht unsere. Frau Kühn hat uns eine andere geschickt. Eine Bank für Gemeinwohl. || 아빠 은행이지, 아빠. 우리 은행이 아니라. 퀸 씨가 다른 은행을 알려 줬잖아. 공익 은행이요.
+Jana: Deine Bank, Papa. Nicht unsere. Frau Kühn hat uns eine andere geschickt. Eine Bank für Gemeinwohl. || 아빠 은행이지, 아빠. 우리 은행이 아니라. 퀸 씨가 다른 은행을 알려 줬잖아. 공익 은행 말이야.
 Jannik: Die kenne ich! Drei von den sieben Häusern haben dort ihren Kredit bekommen. Ich rufe morgen an. Um acht. || 거기 알아요! 일곱 건물 중 세 곳이 거기서 대출을 받았어요. 내일 전화할게요. 여덟 시에.
 Frau Schulze: Mit Datum und Uhrzeit, Herr Huber. Und schreiben Sie auf, mit wem Sie gesprochen haben. || 날짜랑 시간 적어서요, 후버 씨. 그리고 누구랑 통화했는지도 적어 두세요.
 Jannik: Mit Datum und Uhrzeit, Frau Schulze. Ich habe es gelernt. Spätestens seit der Sache mit dem Müll. || 날짜랑 시간 적어서요, 슐체 부인. 배웠어요. 늦어도 그 쓰레기 사건 이후로는요.
