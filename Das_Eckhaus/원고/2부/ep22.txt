@@ -10,7 +10,7 @@
 #cast: Leon | 레온 베르크만 · 41세, 제품 총괄(Head of Product), 야나의 상사
 #cast: Kalle | 칼레 코발스키 · 58세
 #cast: Edith | 에디트 크뤼거 · 83세, 전직 BVG 버스 기사
-#read: 의견 문장의 강세: „Ich SEHE das anders." „Da muss ich wiDERsprechen." „Das finde ich NICHT gut." — 동의하지 않는 핵심 단어에 힘을 준다.
+#read: 의견 문장의 강세: „Ich SEHE das anders." „Da muss ich widerSPREchen." „Das finde ich NICHT gut." — 동의하지 않는 핵심 단어에 힘을 준다.
 #read: 영어 업무 용어는 독일어 리듬으로: Meeting [ˈmiːtɪŋ], Feedback [ˈfiːtbɛk], Deadline [ˈdɛtlaɪ̯n], Stand-up, Tool.
 #read: Betriebsrat [bəˈtʁiːpsˌʁaːt], Umstrukturierung [ˈʊmʃtʁʊktuˌʁiːʁʊŋ] — 긴 단어의 강세는 첫 요소에.
 #read: 말 끊기와 되찾기: „Darf ich kurz …" „Lass mich bitte ausreden." — 상대가 끼어들어도 문장을 끝까지 유지하는 연습.
@@ -21,17 +21,17 @@
 #note: 조심스러운 거절: Das kann ich so nicht machen. / Da bin ich nicht der Richtige / die Richtige. / Ich brauche Bedenkzeit. / Darauf möchte ich mich nicht festlegen.
 ## Ein Stand-up, das nicht endet | 끝나지 않는 아침 회의
 Jana: Guten Morgen, alle. Stand-up. Fünfzehn Minuten. Jeder sagt kurz: Was gestern, was heute, wo hängt es. Tarik? || 다들 좋은 아침. 아침 회의 시작할게. 십오 분. 각자 짧게 말해 줘. 어제 한 일, 오늘 할 일, 막힌 데. 타릭?
-Tarik: Gestern: Bugfix bei den Überweisungen. Heute: Tests. Es hängt an der Freigabe vom Security-Team. Die antworten seit Donnerstag nicht. Ich habe schon drei Mal nachgefragt. || 어제는 송금 쪽 버그 수정. 오늘은 테스트. 보안팀 승인에서 막혀 있어. 목요일부터 답이 없어. 벌써 세 번이나 다시 물어봤는데.
+Tarik: Gestern: Bugfix bei den Überweisungen. Heute: Tests. Es hängt an der Freigabe vom Security-Team. Die antworten seit Donnerstag nicht. Ich habe schon dreimal nachgefragt. || 어제는 송금 쪽 버그 수정. 오늘은 테스트. 보안팀 승인에서 막혀 있어. 목요일부터 답이 없어. 벌써 세 번이나 다시 물어봤는데.
 Jana: Okay, ich schreibe denen. Wenn sie bis morgen nicht antworten, rufe ich direkt an. Svenja? || 알았어, 내가 그쪽에 메일 쓸게. 내일까지 답 없으면 직접 전화할게. 스베냐?
 Svenja: Gestern habe ich die neuen Screens fertig gemacht. Aber ich habe eine Frage zum Design. Die Farbe vom Button. Blau oder grün? Ich kann mich einfach nicht entscheiden. || 어제 새 화면 디자인 마쳤어. 근데 디자인 관련해서 질문이 있어. 버튼 색깔. 파란색, 초록색? 도무지 결정을 못 하겠어.
 Tarik: Blau. Grün sieht aus wie eine Werbung für Biogemüse. Wir sind eine Bank-App, kein Hofladen. || 파란색. 초록색은 유기농 채소 광고 같아. 우린 은행 앱이지 농장 직판장이 아니잖아.
-Svenja: Grün ist positiver. Studien zeigen, dass Leute bei grün eher klicken. Und genau das wollen wir doch, oder? || 초록색이 더 긍정적이야. 연구 결과를 보면 사람들은 초록색일 때 더 많이 눌러. 그리고 우리가 원하는 게 바로 그거잖아, 안 그래?
+Svenja: Grün ist positiver. Studien zeigen, dass Leute bei Grün eher klicken. Und genau das wollen wir doch, oder? || 초록색이 더 긍정적이야. 연구 결과를 보면 사람들은 초록색일 때 더 많이 눌러. 그리고 우리가 원하는 게 바로 그거잖아, 안 그래?
 Tarik: Welche Studien? Von wem? Ich glaube nur, was ich selbst gelesen habe. || 무슨 연구? 누가 했는데? 난 내가 직접 읽은 것만 믿어.
 Svenja: Ich schicke dir den Link. Gleich nach dem Meeting, damit du endlich Ruhe gibst. || 링크 보내 줄게. 회의 끝나자마자. 그래야 네가 좀 조용해지지.
 Tarik: Schick mir lieber gleich die ganze Studie. Nicht nur die Zusammenfassung. In Zusammenfassungen steht immer nur das, was man hören will. || 차라리 연구 전체를 보내 줘. 요약만 말고. 요약에는 늘 듣고 싶은 말만 쓰여 있거든.
 Jana: Leute, das ist kein Thema fürs Stand-up. Lasst uns das offline klären. Sonst sitzen wir um elf immer noch hier. || 얘들아, 그건 아침 회의 주제가 아니야. 끝나고 따로 얘기하자. 안 그러면 열한 시에도 여기 앉아 있을 거야.
 Svenja: Aber wir müssen es heute entscheiden. Die Deadline ist Mittwoch. Und ohne Farbe kann ich die Screens nicht abgeben. || 그래도 오늘 정해야 해. 마감이 수요일이야. 그리고 색깔 없이는 화면을 넘길 수가 없어.
-Jana: Gut. Wer ist für blau? … Zwei. Für grün? … Drei. Und einer enthält sich. Dann grün. Sind alle einverstanden? || 좋아. 파란색 찬성? …두 명. 초록색? …세 명. 그리고 한 명 기권. 그럼 초록색. 다들 동의해?
+Jana: Gut. Wer ist für Blau? … Zwei. Für Grün? … Drei. Und einer enthält sich. Dann Grün. Sind alle einverstanden? || 좋아. 파란색 찬성? …두 명. 초록색? …세 명. 그리고 한 명 기권. 그럼 초록색. 다들 동의해?
 Tarik: Einverstanden. Aber ich möchte festhalten, dass ich dagegen war. Ich sehe das immer noch anders. || 동의해. 근데 나는 반대했다는 거 기록해 두고 싶어. 난 여전히 생각이 달라.
 Jana: Ist notiert. Wir müssen das aber noch mit dem Marketing abstimmen. Und mit Leon. Erst dann ist es wirklich entschieden. || 기록했어. 근데 이건 마케팅팀이랑 레온이랑도 아직 조율해야 해. 그래야 진짜로 결정된 거야.
 Svenja: Mit dem Marketing? Warum denn mit dem Marketing? Es ist doch nur ein Button. Ein kleiner, runder Button. || 마케팅팀이랑? 왜 마케팅팀이랑? 그냥 버튼 하나잖아. 조그맣고 동그란 버튼.
@@ -44,13 +44,13 @@ Jana: Klar. Worum geht es? Wenn es um den Button geht, haben wir schon abgestimm
 Leon: Um eine Idee aus dem Management. Ihr habt sicher schon gehört: Wir testen ein KI-Tool. Für den Kundenservice. || 경영진에서 나온 아이디어 때문에. 들었겠지만, 우리 AI 도구를 테스트해. 고객 상담용으로.
 Svenja: Ein Chatbot? Den haben wir doch schon. Den hasst jeder. Die Kunden schreiben nach zwei Sätzen nur noch „Mensch, bitte!". || 챗봇이요? 그거 이미 있잖아요. 다들 그거 싫어해요. 고객들은 두 문장만 지나면 „사람 바꿔 주세요!"라고만 쓴다고요.
 Leon: Nicht so einer. Ein neues System. Es beantwortet E-Mails, es telefoniert, es versteht Dialekte. Sogar Sächsisch. || 그런 거 말고. 새 시스템이야. 이메일에 답하고, 전화도 받고, 사투리도 알아들어. 작센 사투리까지.
-Tarik: Sogar Sächsisch? Dann ist es klüger als ich. Ich verstehe Sächsisch nicht mal, wenn jemand ganz langsam spricht. || 작센 사투리까지요? 그럼 나보다 똑똑하네. 나는 누가 아주 천천히 말해도 작센 사투리를 못 알아듣는데.
+Tarik: Sogar Sächsisch? Dann ist es klüger als ich. Ich verstehe Sächsisch nicht mal, wenn jemand ganz langsam spricht. || 작센 사투리까지요? 그럼 저보다 똑똑하네요. 저는 누가 아주 천천히 말해도 작센 사투리를 못 알아듣는데요.
 Leon: Das Management will, dass ihr die Integration macht. In der App. Bis September. Ich weiß, dass das ambitioniert ist. || 경영진은 너희가 그걸 앱에 연동해 주길 원해. 9월까지. 빠듯하다는 건 알아.
 Jana: Und die Kolleginnen im Kundenservice? Was passiert mit ihnen? Das sind zwölf Leute. Mit denen essen wir jeden Tag zu Mittag. || 그럼 고객 상담팀 동료들은요? 그 사람들은 어떻게 돼요? 열두 명인데요. 매일 같이 점심 먹는 사람들이에요.
 Leon: Das ist noch nicht entschieden. Vielleicht bekommen sie andere Aufgaben. Es gibt in der Firma genug zu tun. || 그건 아직 결정 안 됐어. 다른 업무를 맡게 될 수도 있고. 회사에 할 일은 충분히 많아.
 Svenja: Vielleicht. Oder vielleicht nicht. Das Wort „vielleicht" höre ich in letzter Zeit ziemlich oft. || 그럴 수도 있겠죠. 아니면 아닐 수도 있고요. 요즘 „그럴 수도"라는 말을 꽤 자주 듣네요.
 Leon: Svenja, ich verstehe deine Sorge. Aber ich bin der Meinung, dass KI die Arbeit leichter macht. Nicht überflüssig. || 스베냐, 걱정하는 건 이해해. 그래도 내 생각엔 AI는 일을 쉽게 만들지, 필요 없게 만드는 게 아니야.
-Tarik: Da muss ich widersprechen. Bei meiner letzten Firma haben sie genau das gesagt. Und sechs Monate später gab es den Kundenservice nicht mehr. || 그건 반대예요. 제 전 직장에서도 딱 그렇게 말했어요. 그리고 여섯 달 뒤에 고객 상담팀이 사라졌죠.
+Tarik: Da muss ich widersprechen. Bei meiner letzten Firma haben sie genau das gesagt. Und sechs Monate später gab es den Kundenservice nicht mehr. || 거기엔 반대할 수밖에 없네요. 제 전 직장에서도 딱 그렇게 말했어요. 그리고 여섯 달 뒤에 고객 상담팀이 사라졌죠.
 Leon: Das war eine andere Firma. Man kann das nicht einfach vergleichen, Tarik. || 그건 다른 회사였잖아. 그걸 그냥 비교할 순 없어, 타릭.
 Tarik: Lass mich bitte ausreden. Mit den gleichen Folien. Wörtlich. „KI macht die Arbeit leichter." Ich habe die Präsentation noch. || 끝까지 말하게 해 주세요. 똑같은 슬라이드로요. 글자 그대로요. „AI는 일을 쉽게 만든다." 그 발표 자료 아직 갖고 있어요.
 Jana: Leon, ich finde, wir sollten zuerst mit dem Kundenservice sprechen. Bevor wir etwas bauen. Sie kennen die Kunden. Wir nicht. || 레온, 제 생각엔 뭘 만들기 전에 고객 상담팀이랑 먼저 얘기해야 할 것 같아요. 그 사람들이 고객을 알아요. 우리는 모르고요.
@@ -77,7 +77,7 @@ Svenja: Und wer organisiert das? Wer traut sich? Die Firma wird sauer sein. Ich 
 Tarik: Ich. Und wer die Wahl vorbereitet, hat einen besonderen Kündigungsschutz. Das ist Gesetz. Deshalb mache ich den ersten Schritt. || 내가. 그리고 선거를 준비하는 사람은 특별 해고 보호를 받아. 법으로. 그래서 내가 첫걸음을 떼는 거야.
 Jana: Tarik, ich bin Teamleiterin. Ich sitze zwischen euch und Leon. Wenn ich mitmache, ist das … schwierig. Das musst du verstehen. || 타릭, 나는 팀장이야. 너희랑 레온 사이에 끼어 있다고. 내가 같이 하면 그건… 어려워. 그건 이해해 줘야 해.
 Tarik: Teamleiter dürfen auch wählen. Du bist keine leitende Angestellte. Du bist eine von uns. Ob du willst oder nicht. || 팀장도 투표할 수 있어. 너는 임원급이 아니야. 우리 중 한 명이라고. 네가 원하든 원하지 않든.
-Jana: Ich weiß nicht, ob ich eine von euch bin. Ich weiß gerade gar nicht, wo ich bin. Manchmal fühle ich mich wie zwischen zwei Stühlen. || 내가 너희 중 한 명인지 모르겠어. 지금은 내가 어디에 있는지조차 모르겠어. 가끔은 두 의자 사이에 끼어 있는 기분이야.
+Jana: Ich weiß nicht, ob ich eine von euch bin. Ich weiß gerade gar nicht, wo ich bin. Manchmal habe ich das Gefühl, ich sitze zwischen den Stühlen. || 내가 너희 중 한 명인지 모르겠어. 지금은 내가 어디에 있는지조차 모르겠어. 가끔은 이러지도 저러지도 못하는 기분이야.
 Svenja: Jana, du bist die Einzige hier, die uns fragt, bevor sie entscheidet. Das ist dein Platz. Bei uns, nicht oben. || 야나, 여기서 결정하기 전에 우리한테 물어보는 사람은 너뿐이야. 그게 네 자리야. 위가 아니라 우리 곁.
 Jana: Danke, Svenja. Ich brauche Bedenkzeit. Gebt mir eine Woche. Ich will nichts entscheiden, was ich später bereue. || 고마워, 스베냐. 생각할 시간이 필요해. 일주일만 줘. 나중에 후회할 결정은 하고 싶지 않아.
 Tarik: Eine Woche. Okay. Aber die Tabelle mit den Namen wartet nicht. Das solltest du nicht vergessen. || 일주일. 좋아. 근데 이름 적힌 표는 기다려 주지 않아. 그건 잊지 마.
@@ -88,10 +88,10 @@ Leon: Ehrlich, Jana. Das Management plant eine Umstrukturierung. Bis Ende des Ja
 Jana: Also stimmt das Gerücht. Fünfzehn Prozent. Das hat sich heute Mittag schon ziemlich herumgesprochen. || 그럼 소문이 맞네요. 15퍼센트. 오늘 점심때 벌써 꽤 퍼졌어요.
 Leon: Woher … Okay. Ungefähr. Und jedes Team muss einen Beitrag leisten. Auch deins. Da gibt es leider keine Ausnahmen. || 어디서… 그래. 대략 그래. 그리고 모든 팀이 기여해야 해. 네 팀도. 안타깝지만 예외는 없어.
 Jana: Einen Beitrag. Was heißt das genau? Bitte sag es mir direkt, ohne Umwege. || 기여요. 그게 정확히 무슨 뜻이에요? 돌려 말하지 말고 바로 말해 줘요.
-Leon: Ich brauche von dir bis Freitag zwei Namen. Aus deinem Team. Leute, die man … woanders einsetzen kann. Oder nicht verlängert. || 금요일까지 네 팀에서 이름 두 개가 필요해. 다른 곳에… 배치할 수 있는 사람. 아니면 계약을 연장하지 않을 사람.
+Leon: Ich brauche von dir bis Freitag zwei Namen. Aus deinem Team. Leute, die man … woanders einsetzen kann. Oder deren Vertrag man nicht verlängert. || 금요일까지 네 팀에서 이름 두 개가 필요해. 다른 곳에… 배치할 수 있는 사람. 아니면 계약을 연장하지 않을 사람.
 Jana: Du willst, dass ich zwei Leute aussuche? Die gehen müssen? Leute, mit denen ich jeden Tag zusammenarbeite? || 저보고 두 사람을 고르라는 거예요? 나가야 할 사람을요? 매일 같이 일하는 사람들 중에서요?
 Leon: Ich will, dass du eine Empfehlung gibst. Du kennst dein Team am besten. Deshalb frage ich dich und niemand anderen. || 추천을 해 달라는 거야. 네 팀은 네가 제일 잘 알잖아. 그래서 다른 사람 말고 너한테 묻는 거야.
-Jana: Genau deshalb kann ich das nicht. Leon, das kann ich so nicht machen. Das finde ich nicht gut, und das weißt du auch. || 바로 그래서 못 해요. 레온, 그건 이렇게는 못 해요. 그건 좋지 않다고 생각해요, 그리고 당신도 알잖아요.
+Jana: Genau deshalb kann ich das nicht. Leon, das kann ich so nicht machen. Das finde ich nicht gut, und das weißt du auch. || 바로 그래서 못 해요. 레온, 그건 이렇게는 못 해요. 그건 좋지 않다고 생각해요, 레온도 알잖아요.
 Leon: Jana, wenn du es nicht machst, macht es jemand anders. Jemand, der dein Team nicht kennt. Ist das besser? || 야나, 네가 안 하면 다른 누군가가 하게 돼. 네 팀을 모르는 사람이. 그게 더 나아?
 Jana: Das ist unfair. Du gibst mir die Wahl zwischen schlecht und schlechter. So eine Wahl ist eigentlich gar keine Wahl. || 그건 불공평해요. 저한테 나쁜 것과 더 나쁜 것 중에 고르라는 거잖아요. 그런 선택은 사실 선택도 아니에요.
 Leon: Willkommen im Management. So fühle ich mich seit drei Monaten. Glaub mir, ich schlafe auch nicht besonders gut. || 관리자 세계에 온 걸 환영해. 나는 석 달째 그렇게 느끼고 있어. 내 말 믿어, 나도 잠을 잘 못 자.
@@ -130,7 +130,7 @@ Jana: Wie war das? Als einzige Frau? Ich stelle mir das ziemlich schwer vor. || 
 Edith: Am Anfang haben die Männer gelacht. Eine Busfahrerin im Betriebsrat. Dann habe ich das Klo erkämpft. Danach hat keiner mehr gelacht. || 처음엔 남자들이 웃었지. 버스 기사 여자가 노사협의회에 들어왔다고. 그다음엔 내가 화장실을 쟁취했어. 그 뒤로는 아무도 안 웃었지.
 Jana: Das Klo? Sie meinen eine richtige Toilette? || 화장실이요? 진짜 화장실 말씀이세요?
 Edith: Es gab auf dem ganzen Hof keine Damentoilette. Wir waren elf Fahrerinnen. Wir mussten in die Kneipe gegenüber gehen. In der Pause. || 차고지 전체에 여자 화장실이 하나도 없었어. 여자 기사가 열한 명이었는데. 쉬는 시간에 맞은편 술집까지 가야 했지.
-Kalle: Und die Kneipe hat sich gefreut. Elf Kaffee am Tag. Det wär 'n Geschäft für mich gewesen. || 그리고 그 술집은 좋아했겠네요. 하루에 커피 열한 잔. 나한테도 꽤 괜찮은 장사였을 텐데.
+Kalle: Und die Kneipe hat sich gefreut. Elf Kaffee am Tag. Det wär 'n Geschäft für mich gewesen. || 그리고 그 술집은 좋아했겠네요. 하루에 커피 열한 잔. 저한테도 꽤 괜찮은 장사였을 텐데요.
 Edith: Der Wirt hat sich gefreut. Wir nicht. Nach einem Jahr hatten wir eine Toilette. Mit Spiegel. Mein größter Sieg. || 주인은 좋아했지. 우리는 아니었고. 일 년 뒤에 화장실이 생겼어. 거울까지 달린. 내 최대의 승리였지.
 Jana: Und was haben Sie noch gemacht? Bestimmt nicht nur Toiletten erkämpft. || 또 뭘 하셨어요? 분명 화장실만 쟁취하신 건 아니겠죠.
 Edith: Die Schichtpläne. Früher hat der Chef sie allein gemacht. Wer ihm nicht gefallen hat, bekam die Nachtschicht. Jedes Wochenende. Mit dem Betriebsrat musste er uns fragen. Dann war es gerechter. || 근무표. 예전엔 반장이 혼자 짰어. 반장 마음에 안 드는 사람은 주말마다 야간 근무를 받았고. 노사협의회가 생기니까 우리한테 물어봐야 했지. 그러니까 더 공평해졌어.
