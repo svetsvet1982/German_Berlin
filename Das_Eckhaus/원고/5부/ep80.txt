@@ -23,7 +23,7 @@
 #read: 생일 축하: „Herzlichen Glückwunsch zum Geburtstag!" „Alles Gute!" — 자정 0시 정각에. 그 전에는 절대 말하지 않는다. 금기를 지키는 긴장감.
 #read: 1년 회고: 과거 시제가 이어진다. „Vor einem Jahr hatte ich keine Wohnung. Vor einem Jahr wusste niemand …" — 'Vor einem Jahr'를 반복하며 리듬을.
 #read: Einbürgerungsurkunde [ˈaɪ̯nbʏʁɡəʁʊŋsˌʔuːɐ̯kʊndə], Bekenntnis [bəˈkɛntnɪs], Rotes Rathaus [ˈʁoːtəs ˈʁaːtˌhaʊ̯s], Vorfeiern [ˈfoːɐ̯ˌfaɪ̯ɐn].
-#note: Einbürgerungsfeier(귀화 기념식): 베를린은 붉은 시청(Rotes Rathaus)에서 정기적으로 귀화 기념식을 연다. 새 시민들은 기본법 존중과 자유민주적 기본 질서에 대한 신앙 고백(Bekenntnis)과 선언을 하고 귀화 증서(Einbürgerungsurkunde)를 받는다. 2024년 국적법 개정 이후 귀화자가 크게 늘었다.
+#note: Einbürgerungsfeier(귀화 기념식): 베를린은 붉은 시청(Rotes Rathaus)에서 정기적으로 귀화 기념식을 연다. 새 시민들은 기본법 존중과 자유민주적 기본 질서에 대한 선서(Bekenntnis)와 선언을 하고 귀화 증서(Einbürgerungsurkunde)를 받는다. 2024년 국적법 개정 이후 귀화자가 크게 늘었다.
 #note: 생일 미리 축하 금기: 독일에서는 생일 전에 축하하면(vorfeiern, vorgratulieren) 불운이 온다는 미신이 널리 퍼져 있다. 그래서 자정이 되기를 기다렸다가 'Reinfeiern'(생일 속으로 들어가며 축하하기)을 한다. 늦게 축하하는 것(nachträglich gratulieren)은 괜찮다.
 #note: 축하 표현: Herzlichen Glückwunsch! / Alles Gute zum Geburtstag! / Ich wünsche dir alles Liebe. / Bleib, wie du bist. (지금처럼만 있어 줘) / Auf die nächsten … Jahre! / Nachträglich alles Gute! (늦었지만 축하해)
 #note: 1년 회고 표현: Vor einem Jahr … / Seitdem hat sich viel verändert. / Wer hätte gedacht, dass …? (…일 줄 누가 알았겠어?) / Im Rückblick … (돌아보면) / Das hätte ich mir nie träumen lassen. (꿈도 꾸지 못했다)
@@ -49,7 +49,7 @@ Staatssekretärin: Liebe neue Mitbürgerinnen und Mitbürger, liebe Familien und
 Hüseyin: … Hier. Ich bin hier. || …여기요. 여기 있습니다.
 Staatssekretärin: Herr Yıldız, Sie haben Berlin neunundvierzig Jahre lang mitgebaut. Ohne mitbestimmen zu dürfen. Ab heute dürfen Sie. Willkommen. Und, wenn ich das sagen darf: Entschuldigung, dass es so lange gedauert hat. || 이을드즈 씨, 당신은 사십구 년 동안 베를린을 함께 지었습니다. 함께 결정할 권리도 없이요. 오늘부터는 가능합니다. 환영합니다. 그리고, 이 말을 해도 된다면, 이렇게 오래 걸려서 죄송합니다.
 Ayşe: … Sie hat sich entschuldigt. Eine Staatssekretärin. Vor zweihundert Menschen. || …사과했어요. 차관이요. 이백 명 앞에서요.
-Staatssekretärin: Und jetzt bitte ich Sie alle, sich zu erheben. Und mir nachzusprechen. Das Bekenntnis. || 이제 모두 일어나 주시기 바랍니다. 그리고 저를 따라 말씀해 주십시오. 신앙 고백입니다.
+Staatssekretärin: Und jetzt bitte ich Sie alle, sich zu erheben. Und mir nachzusprechen. Das Bekenntnis. || 이제 모두 일어나 주시기 바랍니다. 그리고 저를 따라 말씀해 주십시오. 선서입니다.
 Hüseyin: „Ich erkläre feierlich, dass ich das Grundgesetz und die Gesetze der Bundesrepublik Deutschland achten und alles unterlassen werde, was ihr schaden könnte." || „나는 독일 연방 공화국의 기본법과 법률을 존중하며, 이에 해가 될 수 있는 모든 일을 하지 않을 것을 엄숙히 선언합니다."
 Can: Er hat es auswendig gesagt. Ohne Zettel. Mama. Er hat nicht vorgelesen. || 외워서 말했어요. 쪽지 없이요. 엄마. 읽은 게 아니에요.
 Staatssekretärin: Herr Hüseyin Yıldız. Ihre Einbürgerungsurkunde. Herzlichen Glückwunsch. Sie sind Deutscher. Und Sie bleiben Türke. Beides. || 휘세인 이을드즈 씨. 귀화 증서입니다. 축하드립니다. 당신은 독일 시민입니다. 그리고 튀르키예 시민으로도 남습니다. 둘 다요.
@@ -64,7 +64,7 @@ Can: Und als Zweites? || 그럼 두 번째는요?
 Hüseyin: Als Zweites gehe ich nach Hause. In die Ecke. Und schreibe meinen Namen auf die Wählerliste. Für die nächste Wahl. Bezirk. Land. Bund. Alle. Ich will alle wählen. Neunundvierzig Jahre nachholen. || 두 번째로는 집에 갈 거야. 크나이페로. 그리고 선거인 명부에 내 이름을 올릴 거야. 다음 선거를 위해서. 구청. 주. 연방. 전부. 전부 다 투표하고 싶어. 사십구 년 치를 만회하려고.
 Edith: Hüseyin. Darf ich Ihnen gratulieren? Jetzt? Das ist nicht vor dem Geburtstag. Das ist nach der Urkunde. || 휘세인 씨. 축하해도 될까요? 지금요? 이건 생일 전이 아니잖아요. 증서 받은 다음이니까요.
 Hüseyin: Sie dürfen. Und morgen darf ich Ihnen gratulieren. Aber nicht heute. Morgen. Um null Uhr. Das ist Ihre Regel. Ich halte mich daran. Jetzt erst recht. Als Deutscher. || 하셔도 돼요. 그리고 내일은 내가 축하해 드릴게요. 오늘 말고요. 내일요. 영 시에요. 그게 당신 규칙이잖아요. 지킬게요. 이제는 더더욱이요. 독일 사람으로서요.
-Edith: Herzlichen Glückwunsch, Herr Yıldız. Nein. Hüseyin. Darf ich jetzt Hüseyin sagen? Wo du Deutscher bist? || 축하해요, 이을드즈 씨. 아니다. 휘세인. 이제 휘세인이라고 불러도 될까요? 독일 사람이 됐으니까?
+Edith: Herzlichen Glückwunsch, Herr Yıldız. Nein. Hüseyin. Darf ich jetzt Hüseyin sagen? Jetzt, wo du Deutscher bist? || 축하해요, 이을드즈 씨. 아니다. 휘세인. 이제 휘세인이라고 불러도 될까요? 독일 사람이 됐으니까?
 Hüseyin: Du durftest es schon vorher, Edith. Seit neunzehnhunderteinundachtzig. Seit du meiner Frau Deutsch beigebracht hast. Du hast nur nie gefragt. || 전부터 그래도 됐어요, 에디트. 1981년부터요. 당신이 내 아내한테 독일어를 가르쳐 준 그때부터요. 묻지 않았을 뿐이지.
 Can: Edith! Morgen bist du vierundachtzig! Dann sage ich … || 에디트 할머니! 내일이면 할머니 여든넷이에요! 그럼 제가…
 Edith: Nein! Can! Nicht! Nichts sagen! Nicht vor null Uhr! || 안 돼! 잔! 하지 마! 아무 말도 하지 마! 영 시 전엔 안 돼!
@@ -88,17 +88,17 @@ Paul: Für dich und für mich. Zu Giselas Grab. Erste Klasse. Mit Platz für die
 Edith: Erste Klasse. Ich bin in meinem ganzen Leben noch nie erste Klasse gefahren. Fünfundzwanzig Jahre BVG. Und nie erste Klasse. Danke. Alle. Danke. || 1등석이라. 나 평생 1등석은 한 번도 안 타 봤어. BVG 이십오 년. 그런데 1등석은 한 번도. 고마워. 모두들. 고마워.
 ## Sonntagmorgen am Fenster | 일요일 아침, 창가에서
 Edith: Ingrid. Es klopft. Am Fenster. Wer klopft am Fenster? Im dritten Stock hat nie jemand ans Fenster geklopft. || 잉그리트. 누가 두드려. 창문을. 누가 창문을 두드리는 거야? 4층에선 아무도 창문을 두드린 적이 없는데.
-Frau Schulze: Das ist der Vorteil vom Erdgeschoss. Und der Nachteil. Es ist Herr Lehmann. Mit Blumen. Durchs Fenster. || 그게 1층의 장점이야. 그리고 단점이고. 레만 씨야. 꽃 들고. 창문으로.
+Frau Schulze: Das ist der Vorteil vom Erdgeschoss. Und der Nachteil. Es ist Frau Lehmann. Mit Blumen. Durchs Fenster. || 그게 1층의 장점이야. 그리고 단점이고. 레만 부인이야. 꽃 들고. 창문으로.
 Herr Pietsch: Und hinter ihm stehe ich. Mit einem Kuchen. Bienenstich. Meine Tochter hat ihn gebacken. Ich habe nur getragen. Das zählt auch. || 그리고 그 뒤에 내가 서 있지. 케이크 들고. 비넨슈티히. 딸이 구웠어. 난 들고 오기만 했고. 그것도 치는 거야.
-Edith: Herr Pietsch! Kommen Sie rein. Durch die Tür. Bitte. Nicht durchs Fenster. Wir sind zu alt für Fenster. || 피치 씨! 들어오세요. 문으로요. 제발요. 창문 말고요. 우리 창문 넘기엔 너무 늙었잖아요.
-Herr Pietsch: Ich wollte nur einmal sehen, wie es von außen aussieht. Mein altes Fenster. Mit Ihren Gardinen. Blau. Es sieht aus, als hätte das Fenster endlich jemanden gefunden. || 그냥 한번 보고 싶었어요, 밖에서 어떻게 보이는지. 내 옛날 창문이요. 당신 커튼이 달린. 파란색. 창문이 마침내 누군가를 찾은 것 같아 보여요.
+Edith: Günter! Komm rein. Durch die Tür. Bitte. Nicht durchs Fenster. Wir sind zu alt für Fenster. || 귄터! 들어와. 문으로. 제발. 창문 말고. 우리 창문 넘기엔 너무 늙었잖아.
+Herr Pietsch: Ich wollte nur einmal sehen, wie es von außen aussieht. Mein altes Fenster. Mit deinen Gardinen. Blau. Es sieht aus, als hätte das Fenster endlich jemanden gefunden. || 그냥 한번 보고 싶었어, 밖에서 어떻게 보이는지. 내 옛날 창문. 네 커튼이 달린. 파란색. 창문이 마침내 누군가를 찾은 것 같아 보여.
 Frau Schulze: Edith, bis zehn Uhr haben siebzehn Leute geklopft. Ich habe eine Strichliste geführt. Zwei Nachbarn aus der Nummer vierzehn kannten dich nicht einmal. Sie haben nur die Girlande gesehen. || 에디트, 열 시까지 열일곱 명이 두드렸어. 내가 바를 정 자로 적어 놨지. 14번지 이웃 둘은 너를 알지도 못하더라. 화환만 보고 온 거야.
 Edith: Siebzehn. Im dritten Stock kam an meinem dreiundachtzigsten Geburtstag niemand vor dem Mittag. Weil es achtundsiebzig Stufen waren. Für alle. Nicht nur für mich. || 열일곱. 4층에선 여든셋 생일에 점심 전엔 아무도 안 왔어. 일흔여덟 계단이었으니까. 모두에게. 나한테만이 아니라.
 ## Bornholmer Brücke | 보른홀머 다리
 Karin: Tante Edith! Herzlichen Glückwunsch! Nachträglich! Wir sind ja erst um zwölf angekommen. Mittags. Nachträglich ist erlaubt, oder? || 이모! 생신 축하드려요! 늦었지만요! 우리 열두 시에야 왔잖아요. 낮 열두 시에요. 늦게 축하하는 건 괜찮죠?
 Edith: Nachträglich ist immer erlaubt, Karin. Nur vorher nicht. Lukas! Du bist ja … du bist größer als ich! Seit November! || 늦게 하는 건 언제든 괜찮아, 카린. 미리 하는 것만 안 돼. 루카스! 너… 나보다 크구나! 11월보다 더!
 Lukas: Zwölf Zentimeter seit November. Sagt Mama. Und ich habe die Gitarre mitgebracht. Wie versprochen. Für die Brücke. || 11월부터 12센티 컸대요. 엄마가 그래요. 그리고 기타 가져왔어요. 약속한 대로요. 다리에서 치려고요.
-Edith: Dann sind wir hier. Bornholmer Straße. Die Bösebrücke. Hier hat deine Oma gestanden. Am neunten November neunzehnhundertneunundachtzig. Mitten auf der Brücke. Mit einem Kettchen in der Hand. Dieses hier. || 그럼 여기야. 보른홀머 거리. 뵈제 다리. 여기 네 할머니가 서 있었어. 1989년 11월 9일에. 다리 한가운데. 손에 목걸이를 들고. 바로 이거.
+Edith: Da sind wir. Bornholmer Straße. Die Bösebrücke. Hier hat deine Oma gestanden. Am neunten November neunzehnhundertneunundachtzig. Mitten auf der Brücke. Mit einem Kettchen in der Hand. Dieses hier. || 자, 다 왔다. 보른홀머 거리. 뵈제 다리. 여기 네 할머니가 서 있었어. 1989년 11월 9일에. 다리 한가운데. 손에 목걸이를 들고. 바로 이거.
 Lukas: Oma hat nie davon erzählt. Nie richtig. Sie hat immer gesagt: Frag Edith. Edith kann besser erzählen. || 할머니는 한 번도 얘기 안 해 주셨어요. 제대로는요. 늘 그러셨어요. 에디트한테 물어봐. 에디트가 이야기를 더 잘해.
 Edith: Dann erzähle ich. Von Anfang an. Neunzehnhunderteinundsechzig. Der dreizehnte August. Deine Oma war einundzwanzig. Und sie ist nicht gesprungen. Wegen elf Kindern. || 그럼 내가 얘기해 줄게. 처음부터. 1961년. 8월 13일. 네 할머니는 스물한 살이었어. 그리고 뛰어내리지 않았지. 아이 열한 명 때문에.
 Lukas: Wegen elf Kindern? Welche Kinder? || 아이 열한 명 때문에요? 무슨 아이들이요?
