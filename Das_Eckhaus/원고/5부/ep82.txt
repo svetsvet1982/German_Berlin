@@ -18,11 +18,11 @@
 #cast: Jana | 야나 코발스키 · 34세
 #cast: Derya | 데르야 이을드즈 · 40세
 #cast: Can | 잔 이을드즈 · 11세
-#read: 혼인 선언: „Ja, ich will." — 짧고 분명하게. 담당 공무원의 질문은 격식 있게, 길게 이어지다가 마지막 동사에서 멈춘다: „… so antworten Sie mit Ja."
+#read: 혼인 선언: „Ja, ich will." — 짧고 분명하게. 담당 공무원의 질문은 격식 있게, 길게 이어지다가 마지막 동사에서 멈춘다: „… Dann antworten Sie mit Ja."
 #read: 축사: „Liebe Miriam, lieber Kofi, liebe Familien, liebe Gäste!" — 호칭을 하나씩 부르며 잠깐씩 쉰다. 건배는 „Auf das Brautpaar!" 다 같이 잔을 든다.
 #read: Standesamt [ˈʃtandəsˌʔamt], Trauzeugin [ˈtʁaʊ̯ˌtsɔɪ̯ɡɪn], Brautpaar [ˈbʁaʊ̯tˌpaːɐ̯], Landwehrkanal [ˈlantveːɐ̯kaˌnaːl].
-#note: 독일 결혼식: 법적 혼인은 구청 혼인 신고소(Standesamt)에서만 성립한다. 교회 결혼식은 선택이다. 증인(Trauzeuge/Trauzeugin)은 1999년 이후 법적 필수가 아니지만 대부분 둔다. 성은 한쪽 성을 같이 쓰거나 각자 유지하거나, 이중 성(Doppelname)을 쓸 수 있다.
-#note: 결혼 축하 표현: Herzlichen Glückwunsch zur Hochzeit! / Alles Gute für eure gemeinsame Zukunft! / Ich wünsche euch viel Glück und alles Liebe. / Auf das Brautpaar! (신랑 신부를 위하여!) / Ein Hoch auf … ! / Mögt ihr … (…하기를, 축복의 접속법)
+#note: 독일 결혼식: 법적 혼인은 구청 혼인 신고소(Standesamt)에서만 성립한다. 교회 결혼식은 선택이다. 증인(Trauzeuge/Trauzeugin)은 1998년 이후 법적 필수가 아니지만 대부분 둔다. 성은 한쪽 성을 같이 쓰거나 각자 유지하거나, 이중 성(Doppelname)을 쓸 수 있다.
+#note: 결혼 축하 표현: Herzlichen Glückwunsch zur Hochzeit! / Alles Gute für eure gemeinsame Zukunft! / Ich wünsche euch viel Glück und alles Liebe. / Auf das Brautpaar! (신랑 신부를 위하여!) / Ein Hoch auf … ! / Möget ihr … (…하기를, 축복의 접속법)
 #note: 발코니 발전기(Balkonkraftwerk): 2024년부터 세입자가 집주인에게 설치를 요구할 권리가 생겼고, 출력 한도는 800와트로 올랐다. 콘센트에 꽂기만 하면 되는 소형 태양광 장치다.
 #note: 란트베어 운하(Landwehrkanal): 크로이츠베르크와 노이쾰른 사이를 흐르는 운하. 마이바흐 강변(Maybachufer)에는 화요일과 금요일에 튀르키예 장터가 선다. 운하 위로는 낮은 다리가 많아 배가 지날 때 고개를 숙여야 한다.
 ## Sieben Uhr, der Balkon | 일곱 시, 발코니
@@ -32,11 +32,11 @@ Miriam: Sie tut nicht so. Sie steht hinter der Gardine. Im Bademantel. Und sieht
 Tobi: Kein Traum. Ein Geschenk. Vom Vorstand. Einstimmig. Zwei Module. Achthundert Watt. Ihr müsst nur noch einstecken. Der Stecker ist euer Part. Das soll das Brautpaar machen. Zusammen. || 꿈 아니에요. 선물이에요. 이사회에서요. 만장일치로. 모듈 두 장. 팔백 와트. 꽂기만 하면 돼요. 플러그는 두 사람 몫이에요. 신랑 신부가 해야 돼요. 같이요.
 Kofi: Zusammen einstecken. Das ist das romantischste Elektrogerät, das ich je gesehen habe. Miriam. Komm raus. In deinem Bademantel. Das Haus hat uns die Sonne geschenkt. || 같이 꽂으라니. 이렇게 낭만적인 전기 제품은 처음 봐. 미리암. 나와. 그 가운 입은 채로. 집이 우리한테 햇빛을 선물했어.
 Miriam: Eins, zwei, drei … Es leuchtet. Ein grünes Licht. Und da steht eine Zahl. Zwölf Watt. Nur zwölf? || 하나, 둘, 셋… 불 들어왔다. 초록 불이야. 그리고 숫자가 떠. 십이 와트. 겨우 십이?
-Herr Pietsch: Es ist sieben Uhr morgens. Die Sonne ist noch hinter der Nummer vierzehn. Um elf, wenn ihr Ja sagt, sind es fünfhundert. Ich habe es gerechnet. Mit Jannik. || 아침 일곱 시잖아요. 해가 아직 14번지 뒤에 있어요. 열한 시에 두 사람이 ‚예' 할 때쯤이면 오백 와트가 될 거예요. 계산했어요. 야니크랑.
+Herr Pietsch: Es ist sieben Uhr morgens. Die Sonne ist noch hinter der Nummer vierzehn. Um elf, wenn ihr Ja sagt, sind es fünfhundert. Ich habe es gerechnet. Mit Jannik. || 아침 일곱 시잖아. 해가 아직 14번지 뒤에 있어. 열한 시에 너희가 ‚예' 할 때쯤이면 오백 와트가 될 거야. 계산해 봤어. 야니크랑.
 Kofi: Und wie war Samstag? Ich hatte Nachtdienst. Mein letzter vor der Hochzeit. Ich habe die Abstimmung verpasst. || 그런데 토요일은 어떻게 됐어요? 저 야간 근무였거든요. 결혼 전 마지막 근무요. 투표를 놓쳤어요.
 Tobi: Einunddreißig zu zwei. Für das Dach. Achtundzwanzig Kilowatt. Ab Juni. Hans Brandt hat auf dem Gerüst getanzt. Mit achtzig. Fast wäre er runtergefallen. Frau Schulze hat ihn am Gürtel festgehalten. || 31 대 2요. 지붕 찬성이요. 28킬로와트. 6월부터요. 한스 브란트 할아버지가 비계 위에서 춤을 췄어요. 여든에요. 하마터면 떨어질 뻔했어요. 슐체 할머니가 허리띠를 붙잡았고요.
 Frau Schulze: Ich habe ihn nicht festgehalten. Ich habe den Haftungsfall verhindert. Guten Morgen. Ich habe die Tür gehört. Und das grüne Licht gesehen. Von gegenüber. || 붙잡은 거 아니야. 배상 책임 사고를 막은 거지. 좋은 아침. 문소리 들었어. 그리고 초록 불도 봤고. 맞은편에서.
-Miriam: Frau Schulze! Wie war es? Am Sonntag? In Lichtenberg? Wir haben alle gewartet. Aber niemand wollte fragen. || 슐체 할머니! 어땠어요? 일요일에요? 리히텐베르크에서요? 우리 다 기다렸어요. 그런데 아무도 묻고 싶지 않았어요.
+Miriam: Frau Schulze! Wie war es? Am Sonntag? In Lichtenberg? Wir haben alle gewartet. Aber niemand wollte fragen. || 슐체 할머니! 어땠어요? 일요일에요? 리히텐베르크에서요? 우리 다 기다렸어요. 그런데 아무도 먼저 물어보지 못했어요.
 Frau Schulze: Ich bin ausgestiegen. Am Nöldnerplatz. Renate stand am Bahnsteig. Mit Sandra. Sie hat die blaue Bluse sofort erkannt. Sie hat gesagt: Die ist dir zu eng geworden. Und dann haben wir drei Stunden Kaffee getrunken. Und nicht ein einziges Mal über Mamas Wohnung geredet. Erst ganz am Ende. Fünf Minuten. Das hat gereicht. || 내렸어. 뇔트너 광장에서. 레나테가 승강장에 서 있었어. 잔드라랑. 파란 블라우스를 바로 알아보더라. 그러더라. 너한테 작아졌네. 그러고는 세 시간 동안 커피를 마셨어. 엄마 집 얘기는 한 번도 안 했고. 맨 마지막에야. 오 분. 그걸로 충분했어.
 Kofi: Das freut mich. Ehrlich. Das ist das beste Hochzeitsgeschenk nach dem Kraftwerk. || 기뻐요. 진심으로요. 발전기 다음으로 최고의 결혼 선물이에요.
 Frau Schulze: Das ist kein Geschenk für euch. Das ist eine Information. Aber ihr dürft sie behalten. || 그건 너희한테 주는 선물이 아니야. 정보지. 그래도 가져도 돼.
@@ -57,7 +57,7 @@ Edith: Kofi, deine Krawatte. Komm her. So. Werner hat bei unserer Hochzeit auch 
 Kofi: Danke, Edith. Danke, dass du meine Trauzeugin bist. Ich hätte meinen Kumpel aus Hamburg fragen können. Aber er ist in Litauen. Und du hast mir im April dein Bett gegeben. Drei Tage. Das ist mehr als ein Kumpel. || 고마워, 에디트. 내 증인이 되어 줘서. 함부르크 친구한테 부탁할 수도 있었어. 그런데 걔는 리투아니아에 있거든. 그리고 넌 4월에 나한테 네 침대를 내줬잖아. 사흘이나. 그건 친구 이상이야.
 Standesbeamtin: Guten Tag. Ich darf Sie alle herzlich begrüßen. Wir sind heute hier, um die Ehe zwischen Frau Miriam Stein und Herrn Kofi Mensah zu schließen. Die Trauzeuginnen bitte nach vorne. Frau Hanna Stein. Und Frau Edith Krüger. || 안녕하세요. 여러분 모두를 진심으로 환영합니다. 오늘 우리는 미리암 슈타인 씨와 코피 멘사 씨의 혼인을 성립시키기 위해 이 자리에 모였습니다. 증인분들은 앞으로 나와 주십시오. 한나 슈타인 씨. 그리고 에디트 크뤼거 씨.
 Edith: Hier. Ich bin hier. Ich gehe ohne Stock. Heute ausnahmsweise. || 여기요. 여기 있어요. 지팡이 없이 갈게요. 오늘만 예외로요.
-Standesbeamtin: Frau Stein, Herr Mensah. Sie haben sich gemeinsam entschieden, einen Weg zu gehen. In guten und in schweren Zeiten. Herr Mensah, Sie sind Rettungssanitäter. Sie wissen, wie schwer Zeiten werden können. Frau Stein, Sie sind Musiklehrerin. Sie wissen, dass man auch schwere Stücke zu zweit besser spielt. || 슈타인 씨, 멘사 씨. 두 분은 함께 한 길을 걷기로 결정하셨습니다. 좋은 때에도, 힘든 때에도. 멘사 씨, 당신은 구급대원입니다. 시간이 얼마나 힘들어질 수 있는지 아시겠지요. 슈타인 씨, 당신은 음악 교사입니다. 어려운 곡도 둘이 연주하면 더 낫다는 걸 아시겠지요.
+Standesbeamtin: Frau Stein, Herr Mensah. Sie haben sich gemeinsam entschieden, einen Weg zu gehen. In guten und in schweren Zeiten. Herr Mensah, Sie sind Rettungssanitäter. Sie wissen, wie schwer Zeiten werden können. Frau Stein, Sie sind Musiklehrerin. Sie wissen, dass man auch schwere Stücke zu zweit besser spielt. || 슈타인 씨, 멘사 씨. 두 분은 함께 한 길을 걷기로 결정하셨습니다. 좋은 때에도, 힘든 때에도. 멘사 씨, 당신은 구급대원입니다. 삶이 얼마나 힘들어질 수 있는지 아시겠지요. 슈타인 씨, 당신은 음악 교사입니다. 어려운 곡도 둘이 연주하면 더 낫다는 걸 아시겠지요.
 Ruth: Sie hat sich vorbereitet. Kwame. Sie hat sich wirklich vorbereitet. Das hat bei uns in Kassel keiner gemacht. Neunzehnhundertneunzig. Da hat der Beamte nur die Namen vorgelesen. || 준비를 해 왔네요. 크와메 씨. 정말로 준비를 했어요. 1990년 우리 카셀에선 아무도 그런 거 안 했는데. 그땐 공무원이 이름만 읽었어요.
 Kwame: Bei uns in Hamburg hat der Beamte meinen Namen dreimal falsch ausgesprochen. Neunzehnhundertneunzig auch. Diese hier hat „Mensah" richtig gesagt. Beim ersten Mal. Das merke ich mir. || 우리 함부르크에선 공무원이 내 이름을 세 번이나 틀리게 발음했어요. 그것도 1990년이었지. 이분은 ‚멘사'를 제대로 말했어요. 한 번에. 그건 기억해 둘게요.
 Standesbeamtin: Herr Kofi Mensah. Ich frage Sie: Wollen Sie mit der hier anwesenden Frau Miriam Stein die Ehe eingehen? Dann antworten Sie mit Ja. || 코피 멘사 씨. 묻겠습니다. 여기 있는 미리암 슈타인 씨와 혼인하기를 원하십니까? 그렇다면 ‚예'라고 대답해 주십시오.
@@ -74,7 +74,7 @@ Edith: „Edith Krüger." In meiner besten Schrift. Wie auf meinem ersten BVG-Au
 ## Maybachufer, Einsteigen | 마이바흐 강변, 승선
 Jana: Der Markt ist heute. Dienstag. Das Boot liegt direkt hinter den Ständen. Wir müssen durch den Markt. Mit Brautkleid. || 오늘 장 서는 날이에요. 화요일이잖아요. 배가 노점 바로 뒤에 대 있어요. 장터를 지나가야 돼요. 웨딩드레스 입고요.
 Miriam: Das ist kein Brautkleid. Das ist ein blaues Kleid. Von Ayşe genäht. Aus demselben Stoff wie Ediths Gardinen. Ich wollte etwas aus dem Haus tragen. || 웨딩드레스 아니야. 파란 원피스야. 아이셰 아주머니가 지어 주셨어. 에디트 커튼이랑 같은 천으로. 집에서 나온 걸 입고 싶었거든.
-Edith: Darum hat es mir so bekannt ausgesehen. Ich dachte, ich habe es schon mal irgendwo gesehen. Am Fenster. || 그래서 그렇게 낯익어 보였구나. 어디서 본 것 같았어. 창가에서.
+Edith: Darum hat es mir so bekannt ausgesehen. Ich dachte, ich hätte es schon mal irgendwo gesehen. Am Fenster. || 그래서 그렇게 낯익어 보였구나. 어디서 본 것 같았어. 창가에서.
 Derya: Mama hat drei Meter übrig gehabt. Sie hat gesagt: Für eine Gardine zu wenig. Für eine Braut genau richtig. || 엄마가 3미터 남았었대요. 그러더라고요. 커튼 하기엔 모자라고. 신부한테는 딱 맞는다고.
 Kofi: Hier. Der Gemüsehändler. Er winkt. Er kennt mich. Ich habe ihn letzten Sommer mit Hitzschlag ins Krankenhaus gefahren. Er schenkt uns … Kirschen? Im April? || 여기. 채소 장수 아저씨. 손 흔드신다. 나 아시는 분이야. 작년 여름에 일사병 걸리셔서 내가 병원에 모셔다드렸거든. 우리한테… 체리를 주시네? 4월에?
 Jana: Aus der Türkei. Die ersten. Er sagt: Für das Brautpaar, damit die Ehe süß bleibt. Und ihr sollt ihm den Kern zurückgeben. Für Glück. Das sagt er jedenfalls. || 튀르키예산이에요. 첫물이래요. 결혼 생활이 달콤하게 이어지라고 신랑 신부한테 주는 거래요. 그리고 씨는 아저씨한테 돌려드려야 한대요. 행운을 위해서요. 아저씨 말로는 그렇대요.
@@ -91,7 +91,7 @@ Kwame: Liebe Miriam, lieber Kofi, liebe Familie Stein, liebe Nachbarn. Ich bin i
 Edith: Auf das Brautpaar! Und Kopf runter! Brücke! || 신랑 신부를 위하여! 그리고 고개 숙여! 다리야!
 Ruth: Welche Brücke ist das? Die ist ja so niedrig, dass ich die Steine anfassen könnte. || 이건 무슨 다리예요? 너무 낮아서 돌을 만질 수 있겠어요.
 Edith: Die Admiralbrücke. Da sitzen im Sommer abends dreihundert junge Leute mit Bier. Und singen. Und die Anwohner schreiben Beschwerden. Ingrid kennt die Beschwerden. || 아드미랄 다리예요. 여름 저녁이면 젊은이 삼백 명이 맥주 들고 앉아 있어요. 노래도 부르고요. 그러면 주민들이 항의 편지를 쓰죠. 잉그리트가 그 항의 편지들을 알아요.
-Frau Schulze: Ich habe nie über die Admiralbrücke geschrieben. Die ist in Kreuzberg. Nicht mein Bezirk. Ich beschwere mich nur zuständig. || 아드미랄 다리에 대해선 한 번도 안 썼어. 그건 크로이츠베르크야. 내 구가 아니야. 나는 관할 안에서만 항의해.
+Frau Schulze: Ich habe nie über die Admiralbrücke geschrieben. Die ist in Kreuzberg. Nicht mein Bezirk. Ich beschwere mich nur, wo ich zuständig bin. || 아드미랄 다리에 대해선 한 번도 안 썼어. 그건 크로이츠베르크야. 내 구가 아니야. 나는 관할 안에서만 항의해.
 Ruth: Darf ich auch etwas sagen? Ich habe nichts aufgeschrieben. Liebe Miriam. Als du sieben warst, hast du gesagt, du heiratest nie. Weil man dann nur noch Wäsche macht. Ich habe dich nicht korrigiert. Kofi, du machst bitte die Hälfte der Wäsche. Damit meine Tochter nicht recht behält. || 나도 한마디 해도 될까요? 나는 아무것도 안 적어 왔어요. 사랑하는 미리암. 일곱 살 때 너는 절대 결혼 안 한다고 했지. 결혼하면 빨래만 하게 된다고. 나는 바로잡아 주지 않았어. 코피, 빨래 반은 꼭 해 주게. 우리 딸 말이 맞아 버리지 않도록.
 Kofi: Mehr als die Hälfte. Ich wasche nachts. Nach dem Dienst. Dann ist die Maschine morgens fertig. || 반 넘게 할게요. 저는 밤에 빨래해요. 근무 끝나고요. 그러면 아침에 세탁기가 끝나 있죠.
 Miriam: Das stimmt. Er wäscht um sieben Uhr morgens. Frau Schulze hat sich zweimal beschwert. || 그건 맞아요. 이 사람 아침 일곱 시에 빨래해요. 슐체 할머니가 두 번이나 항의하셨어요.
@@ -99,7 +99,7 @@ Frau Schulze: Dreimal. Aber das dritte Mal habe ich zurückgenommen. Als ich wus
 ## Unter der Brücke: ein Lied | 다리 아래: 노래 한 곡
 Can: Miriam! Guck nach oben! Auf der Brücke! Das ist deine Klasse! Die Vier b! || 미리암 선생님! 위를 보세요! 다리 위에요! 선생님 반이에요! 4학년 B반이요!
 Miriam: Was … Das sind … das sind meine Kinder! Was macht ihr hier? Es ist Dienstag! Ihr habt Mathe! || 뭐… 저건… 우리 반 애들이잖아! 너희 여기서 뭐 해? 화요일이잖아! 수학 시간이잖아!
-Hanna: Die Schulleiterin hat es erlaubt. Als Ausflug. Thema: Wasser und Brücken in Neukölln. Sachkunde. Ich habe es organisiert. Mit Can. Und mit deiner Kollegin. Sie wusste seit drei Wochen Bescheid. || 교장 선생님이 허락하셨어. 현장 학습으로. 주제는 노이쾰른의 물과 다리. 사회 과목. 내가 준비했어. 잔이랑. 그리고 네 동료 선생님이랑. 그 선생님은 삼 주 전부터 알고 있었어.
+Hanna: Die Schulleiterin hat es erlaubt. Als Ausflug. Thema: Wasser und Brücken in Neukölln. Sachunterricht. Ich habe es organisiert. Mit Can. Und mit deiner Kollegin. Sie wusste seit drei Wochen Bescheid. || 교장 선생님이 허락하셨어. 현장 학습으로. 주제는 노이쾰른의 물과 다리. 사회 수업이야. 내가 준비했어. 잔이랑. 그리고 네 동료 선생님이랑. 그 선생님은 삼 주 전부터 알고 있었어.
 Can: Ich habe den Kindern gesagt, wann das Boot kommt. Ich habe die Zeit mit Frau Schulzes Uhr gerechnet. Atomuhr. Vierzehn Uhr zwölf. Sie sind pünktlich. || 제가 애들한테 배가 언제 오는지 알려 줬어요. 슐체 할머니 시계로 시간을 계산했어요. 원자시계로요. 열네 시 십이 분. 애들이 딱 맞춰 왔어요.
 Miriam: Sie singen. Sie singen das Lied. Das, was wir im Winter geübt haben. Für das Konzert. „Der Mond ist aufgegangen". Mitten am Tag. Bei Sonne. || 노래한다. 그 노래를 불러. 우리가 겨울에 연습했던 거. 연주회용으로. „달이 떠올랐네". 한낮에. 햇빛 아래서.
 Kofi: Sie singen falsch. Die zweite Stimme ist zu hoch. Und es ist das Schönste, was ich je gehört habe. Miriam. Du weinst. || 음정 틀린다. 둘째 성부가 너무 높아. 그리고 내가 들어 본 것 중에 제일 아름다워. 미리암. 너 울고 있어.
@@ -147,7 +147,7 @@ Jana: Doch. Ab Juni. In der Ecke. Das wird die erste neue Regel. || 있어요. 6
 Miriam: Kofi. Guck mal. Das Display. Es leuchtet noch. Im Dunkeln. || 코피. 이것 좀 봐. 화면. 아직 켜져 있어. 어둠 속에서.
 Kofi: Null Watt. Natürlich. Es ist Nacht. Aber da steht noch die Tageszahl. Zwei Komma acht Kilowattstunden. Heute. An unserem Hochzeitstag. || 영 와트. 당연하지. 밤이니까. 그래도 오늘 하루 숫자는 아직 떠 있어. 2.8킬로와트시. 오늘. 우리 결혼식 날.
 Miriam: Was kann man mit zwei Komma acht Kilowattstunden machen? || 2.8킬로와트시로 뭘 할 수 있어?
-Kofi: Jannik hat es mir aufgeschrieben. Für alle Fälle. Eine Waschmaschine laufen lassen. Um sieben Uhr morgens. Zweimal. Und Frau Schulze beschwert sich nicht. Weil die Sonne bezahlt hat. || 야니크가 적어 줬어. 혹시 몰라서. 세탁기 한 번 돌리기. 아침 일곱 시에. 두 번. 그리고 슐체 할머니는 항의 안 하셔. 햇빛이 냈으니까.
+Kofi: Jannik hat es mir aufgeschrieben. Für alle Fälle. Eine Waschmaschine laufen lassen. Um sieben Uhr morgens. Zweimal. Und Frau Schulze beschwert sich nicht. Weil die Sonne bezahlt hat. || 야니크가 적어 줬어. 혹시 몰라서. 세탁기 돌리기. 아침 일곱 시에. 두 번. 그리고 슐체 할머니는 항의 안 하셔. 햇빛이 냈으니까.
 Miriam: Herr Mensah. Sie sind ein Romantiker. || 멘사 씨. 당신은 낭만주의자군요.
 Kofi: Frau Stein. Oder Frau Mensah? Oder Frau Stein-Mensah? Wir haben es heute auf dem Formular angekreuzt. Und ich habe vergessen, was. || 슈타인 씨. 아니면 멘사 씨? 아니면 슈타인-멘사 씨? 오늘 서류에 체크했는데. 뭐에 했는지 까먹었어.
 Miriam: Jeder behält seinen. Stein und Mensah. Und das Kind bekommt … das entscheiden wir im November. Mit Frau Schulze. Und mit Can. Für das Archiv. || 각자 자기 걸 그대로 쓰기로 했어. 슈타인이랑 멘사. 그리고 아기는… 그건 11월에 정하자. 슐체 할머니랑. 그리고 잔이랑. 기록 보관소를 위해서.
