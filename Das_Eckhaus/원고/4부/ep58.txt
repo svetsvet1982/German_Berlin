@@ -10,7 +10,7 @@
 #cast: Jana | 야나 코발스키 · 34세
 #cast: Frau Lehmann | 카트야 레만 · 52세, 고용센터 상담원
 #cast: Edith | 에디트 크뤼거 · 83세
-#cast: Frau Weber | 카트린 베버 · 70대, 베저 거리 주민, 연금 생활자
+#cast: Frau Wegener | 에리카 베게너 · 70대, 베저 거리 주민, 연금 생활자
 #cast: Kofi | 코피 멘사 · 35세, 구급대원
 #cast: Tobi | 토비 피셔 · 31세
 #cast: Wojtek | 보이텍 · 50대, 노숙인, 폴란드 출신 전직 건설 노동자
@@ -52,17 +52,17 @@ Edith: Wie viele kommen heute? Es sieht aus, als würde die Schlange bis auf die
 Frau Lehmann: Hundertvierzig. Letztes Jahr waren es achtzig. Vor drei Jahren fünfzig. Wir haben seit Oktober eine Warteliste. Zum ersten Mal. Wer neu kommt, muss sechs Wochen warten. || 백사십 명이요. 작년엔 팔십 명이었어요. 삼 년 전엔 오십 명이었고요. 10월부터 대기 명단이 생겼어요. 처음으로요. 새로 오는 사람은 여섯 주를 기다려야 해요.
 Edith: Sechs Wochen. Für Joghurt, der morgen abläuft. Das ist doch absurd, Katja, das kann man niemandem erklären. || 여섯 주라. 내일 만료되는 요구르트를 받으려고. 말도 안 돼요, 카트야. 누구한테도 설명할 수가 없잖아요.
 Frau Lehmann: Ich sehe viele davon im Jobcenter. Am Vormittag sitzen sie bei mir am Schreibtisch. Am Nachmittag stehen sie hier in der Schlange. Manche erkennen mich. Dann gucken wir beide weg. Aus Höflichkeit. || 그중 많은 사람을 고용센터에서 봐요. 오전엔 제 책상 앞에 앉아 있고. 오후엔 여기 줄 서 있죠. 몇몇은 저를 알아봐요. 그러면 둘 다 눈을 돌려요. 예의상요.
-Frau Weber: Guten Tag. Weber. Ich habe … ich habe eine Nummer. Neunundachtzig. Man hat mir gesagt, ich soll hier warten, bis ich aufgerufen werde. || 안녕하세요. 베버예요. 저… 번호 받았어요. 89번이요. 이름 부를 때까지 여기서 기다리라고 하더라고요.
-Edith: Frau Weber? Aus der Weserstraße? Sie haben uns im Oktober zwanzig Euro gegeben. Für die Genossenschaft. In Tobis Lastenrad. || 베버 부인? 베저 거리에 사시는? 10월에 우리한테 20유로 주셨잖아요. 협동조합에요. 토비 화물 자전거에다가요.
-Frau Weber: … Ja. Das war ich. Frau Krüger, bitte. Sagen Sie es niemandem. Dass ich hier bin. Meine Rente ist neunhundertvierzig Euro. Die Miete ist sechshundertzehn. Seit die Heizkosten gestiegen sind … Ich schäme mich so. || …네. 저였어요. 크뤼거 부인, 제발요. 아무한테도 말하지 마세요. 제가 여기 왔다는 거요. 제 연금이 구백사십 유로예요. 월세가 육백십이고요. 난방비가 오른 뒤로… 너무 부끄러워요.
-Edith: Frau Weber. Sie haben zwanzig Euro gegeben. Von neunhundertvierzig. Das ist mehr als zwei Prozent. Herr Albrecht hat uns sechzigtausend angeboten. Von vielen Millionen. Das ist weniger als ein Prozent. Wer muss sich hier schämen? || 베버 부인. 부인은 구백사십 유로에서 20유로를 내셨어요. 그건 2퍼센트가 넘어요. 알브레히트 씨는 우리한테 6만 유로를 제안했죠. 수백만 유로 중에서요. 그건 1퍼센트도 안 돼요. 여기서 누가 부끄러워해야 하죠?
-Frau Weber: … So habe ich das noch nie gesehen. Vielleicht kann ich dann heute Nacht besser schlafen. || …그렇게는 한 번도 생각해 본 적이 없네요. 그럼 오늘 밤엔 좀 더 잘 잘 수 있을지도 모르겠어요.
-Frau Lehmann: Frau Weber, hier. Ihre Tüte. Mit dem guten Joghurt. Und, wenn Sie möchten: Kommen Sie nächste Woche in mein Büro. Nicht als Kundin. Es gibt Wohngeld. Und Heizkostenzuschuss. Viele wissen es nicht. Ich helfe Ihnen beim Antrag. || 베버 부인, 여기요. 부인 봉투예요. 좋은 요구르트 넣었어요. 그리고 괜찮으시면 다음 주에 제 사무실로 오세요. 고객으로 말고요. 주거 보조금이 있어요. 난방비 지원도요. 많은 분이 모르세요. 신청하는 거 도와드릴게요.
-Frau Weber: Danke. Sie sind … Sie sind sehr freundlich. Für das Jobcenter. || 고마워요. 정말… 정말 친절하시네요. 고용센터 사람치고는요.
+Frau Wegener: Guten Tag. Wegener. Ich habe … ich habe eine Nummer. Neunundachtzig. Man hat mir gesagt, ich soll hier warten, bis ich aufgerufen werde. || 안녕하세요. 베게너예요. 저… 번호 받았어요. 89번이요. 이름 부를 때까지 여기서 기다리라고 하더라고요.
+Edith: Frau Wegener? Aus der Weserstraße? Sie haben uns im Oktober zwanzig Euro gegeben. Für die Genossenschaft. In Tobis Lastenrad. || 베게너 부인? 베저 거리에 사시는? 10월에 우리한테 20유로 주셨잖아요. 협동조합에요. 토비 화물 자전거에다가요.
+Frau Wegener: … Ja. Das war ich. Frau Krüger, bitte. Sagen Sie es niemandem. Dass ich hier bin. Meine Rente ist neunhundertvierzig Euro. Die Miete ist sechshundertzehn. Seit die Heizkosten gestiegen sind … Ich schäme mich so. || …네. 저였어요. 크뤼거 부인, 제발요. 아무한테도 말하지 마세요. 제가 여기 왔다는 거요. 제 연금이 구백사십 유로예요. 월세가 육백십이고요. 난방비가 오른 뒤로… 너무 부끄러워요.
+Edith: Frau Wegener. Sie haben zwanzig Euro gegeben. Von neunhundertvierzig. Das ist mehr als zwei Prozent. Herr Albrecht hat uns sechzigtausend angeboten. Von vielen Millionen. Das ist weniger als ein Prozent. Wer muss sich hier schämen? || 베게너 부인. 부인은 구백사십 유로에서 20유로를 내셨어요. 그건 2퍼센트가 넘어요. 알브레히트 씨는 우리한테 6만 유로를 제안했죠. 수백만 유로 중에서요. 그건 1퍼센트도 안 돼요. 여기서 누가 부끄러워해야 하죠?
+Frau Wegener: … So habe ich das noch nie gesehen. Vielleicht kann ich dann heute Nacht besser schlafen. || …그렇게는 한 번도 생각해 본 적이 없네요. 그럼 오늘 밤엔 좀 더 잘 잘 수 있을지도 모르겠어요.
+Frau Lehmann: Frau Wegener, hier. Ihre Tüte. Mit dem guten Joghurt. Und, wenn Sie möchten: Kommen Sie nächste Woche in mein Büro. Nicht als Kundin. Es gibt Wohngeld. Und Heizkostenzuschuss. Viele wissen es nicht. Ich helfe Ihnen beim Antrag. || 베게너 부인, 여기요. 부인 봉투예요. 좋은 요구르트 넣었어요. 그리고 괜찮으시면 다음 주에 제 사무실로 오세요. 고객으로 말고요. 주거 보조금이 있어요. 난방비 지원도요. 많은 분이 모르세요. 신청하는 거 도와드릴게요.
+Frau Wegener: Danke. Sie sind … Sie sind sehr freundlich. Für das Jobcenter. || 고마워요. 정말… 정말 친절하시네요. 고용센터 사람치고는요.
 Frau Lehmann: Das höre ich oft. Ich nehme es als Kompliment. Für mich. Nicht für das Jobcenter. || 그 말 자주 들어요. 칭찬으로 받을게요. 저한테 하는 칭찬으로요. 고용센터 말고요.
 Edith: Katja. Sie sind gar nicht so skeptisch, wie Sie immer tun. || 카트야. 늘 그러는 척하는 것만큼 회의적이진 않네요.
 Frau Lehmann: Doch. Ich bin skeptisch gegenüber Systemen. Nicht gegenüber Menschen. Das ist ein Unterschied. Joghurt, Edith. Die Schlange wird länger. || 아니에요. 회의적이에요. 제도에 대해서요. 사람에 대해서가 아니라. 그건 달라요. 요구르트요, 에디트. 줄이 길어지고 있어요.
-Edith: Joghurt. Ja. Links morgen, rechts übermorgen. Und Katja? Ich habe Frau Weber nichts versprochen. Aber ich werde niemandem etwas sagen. || 요구르트. 그래요. 왼쪽 내일, 오른쪽 모레. 그리고 카트야? 베버 부인한테 약속은 안 했지만, 아무한테도 말 안 할 거예요.
+Edith: Joghurt. Ja. Links morgen, rechts übermorgen. Und Katja? Ich habe Frau Wegener nichts versprochen. Aber ich werde niemandem etwas sagen. || 요구르트. 그래요. 왼쪽 내일, 오른쪽 모레. 그리고 카트야? 베게너 부인한테 약속은 안 했지만, 아무한테도 말 안 할 거예요.
 Frau Lehmann: Ich weiß. Deshalb habe ich Sie zum Sortieren eingeteilt. Und nicht an die Ausgabe. An der Ausgabe muss man vergessen können. Sie vergessen nie etwas. || 알아요. 그래서 에디트를 분류 담당으로 배치한 거예요. 배급대 말고요. 배급대에선 잊을 줄 알아야 하거든요. 에디트는 아무것도 안 잊잖아요.
 ## Der Wärmebus | 온기 버스
 Kofi: Erste Regel: Wir zwingen niemanden. Zweite Regel: Wir fragen, bevor wir helfen. Dritte Regel: Wir sagen „Sie". Immer. Auch wenn jemand zwanzig ist. Respekt ist das Erste, was man auf der Straße verliert. Wir geben ihn zurück. || 첫 번째 규칙, 아무도 강요하지 않는다. 두 번째 규칙, 돕기 전에 묻는다. 세 번째 규칙, 존댓말을 쓴다. 언제나. 상대가 스무 살이라도. 거리에서 제일 먼저 잃는 게 존중이야. 우리는 그걸 돌려주는 거고.

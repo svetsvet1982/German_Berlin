@@ -3,7 +3,7 @@
 #title: Urlaubspläne
 #ko: 휴가 계획 · 비행기냐 기차냐, 그리고 못 쓰는 휴가
 #level: B1~B2
-#setting: 7월 첫 주. 다음 주부터 베를린의 여름방학이 시작된다. 데르야의 휴가 신청은 병동 인력 부족으로 반려됐고, 잔은 학교에서 배운 '비행 수치(Flugscham)'와 할머니 할아버지의 튀르키예행 계획 사이에서 고민한다. 크나이페에서는 25년째 휴가를 안 가는 칼레와, 엘베강 자전거길을 꿈꾸는 토비가 서로에게 훈수를 둔다. 표현 초점: 접속법 2식(würde, hätte, wäre, könnte), 선택과 타협.
+#setting: 7월 첫 주. 다음 주부터 베를린의 여름방학이 시작된다. 데르야의 휴가 신청은 병동 인력 부족으로 반려됐고, 잔은 학교에서 배운 '비행 수치(Flugscham)'와 할머니 할아버지의 튀르키예행 계획 사이에서 고민한다. 크나이페에서는 2019년 이후 한 번도 휴가를 안 간 칼레와, 엘베강 자전거길을 꿈꾸는 토비가 서로에게 훈수를 둔다. 표현 초점: 접속법 2식(würde, hätte, wäre, könnte), 선택과 타협.
 #cast: Derya | 데르야 이을드즈 · 40세, 간호사
 #cast: Frau Brandt | 우테 브란트 · 55세, 데르야 병동의 수간호사(Stationsleitung)
 #cast: Can | 잔 이을드즈 · 10세
@@ -60,7 +60,7 @@ Can: Ich weiß nicht. In der Schule haben wir über das Klima gesprochen. Frau W
 Derya: Ein ganzes Jahr? Das ist vielleicht ein bisschen übertrieben. Aber Fliegen ist schlecht für das Klima. Das stimmt. || 일 년 내내? 그건 좀 과장일 수도 있어. 그래도 비행기가 기후에 나쁜 건 맞아.
 Can: Linh fliegt zwölf Stunden. Nach Vietnam. Ist das dann zwölf Jahre Autofahren? Dann dürfte sie ja nie wieder in ein Auto steigen. || 린은 베트남까지 열두 시간 비행기 타. 그럼 그건 십이 년 동안 차 타는 거야? 그럼 린은 다시는 차를 타면 안 되겠네.
 Derya: Ich glaube, so kann man nicht rechnen. Und Linhs Familie sieht ihre Großeltern sonst nie. Für sie ist das kein Luxus, sondern Familie. || 그렇게 계산할 수는 없을 것 같아. 그리고 린네 가족은 그렇게 안 하면 조부모님을 아예 못 봐. 그 집엔 사치가 아니라 가족 일이야.
-Can: Und meine Familie in Kayseri? Die habe ich seit drei Jahren nicht gesehen. Tante Fatma hat ein Baby bekommen. Ich habe es nur auf Fotos gesehen. || 그럼 카이세리에 있는 우리 가족은? 삼 년 동안 못 봤어. 파트마 이모할머니네 아기도 사진으로만 봤어.
+Can: Und meine Familie in Kayseri? Die habe ich seit drei Jahren nicht gesehen. Tante Fatma hat ein Urenkelkind bekommen. Ich habe es nur auf Fotos gesehen. || 그럼 카이세리에 있는 우리 가족은? 삼 년 동안 못 봤어. 파트마 이모할머니네 증손주도 사진으로만 봤어.
 Derya: Siehst du? So einfach ist es nicht. Das ist kein Schwarz und Weiß. Manchmal muss man zwischen zwei richtigen Dingen wählen. || 거봐. 그렇게 간단한 문제가 아니야. 흑백으로 나눌 수 있는 게 아니야. 가끔은 둘 다 옳은 것 중에서 골라야 해.
 Can: Was würdest du machen? Wenn du ich wärst? Sag einfach, was richtig ist, Mama. || 엄마라면 어떻게 할 거야? 엄마가 나라면? 그냥 뭐가 맞는지 말해 줘, 엄마.
 Derya: Wenn ich du wäre … Ich würde Dede und Anneanne fragen, was sie denken. Am Sonntag. Die Entscheidung kann ich dir nicht abnehmen. || 엄마가 너라면… 할아버지 할머니께 어떻게 생각하시는지 여쭤볼 거야. 일요일에. 결정은 엄마가 대신해 줄 수 없어.

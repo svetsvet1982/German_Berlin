@@ -3,10 +3,10 @@
 #title: CSD
 #ko: 크리스토퍼 스트리트 데이 · 무지개 깃발이 걸린 크나이페
 #level: B1~B2
-#setting: 7월 25일 토요일, 베를린 CSD(크리스토퍼 스트리트 데이) 퍼레이드 날. 칼레는 처음으로 가게 앞에 무지개 깃발을 건다. 옆 동 1층의 이웃 부부 미리암과 코피, 그리고 화물자전거를 퍼레이드 차량처럼 꾸민 토비와 그의 남자친구 말테가 들른다. 저녁엔 퍼레이드를 마친 사람들로 가게가 꽉 차고, 불쾌한 손님 한 명 때문에 칼레가 단호해진다. 표현 초점: 행사 어휘, 수동태 입문(werden + 과거분사), 감탄.
+#setting: 7월 25일 토요일, 베를린 CSD(크리스토퍼 스트리트 데이) 퍼레이드 날. 칼레는 처음으로 가게 앞에 무지개 깃발을 건다. 옆 동 2층의 이웃 부부 미리암과 코피, 그리고 화물자전거를 퍼레이드 차량처럼 꾸민 토비와 그의 남자친구 말테가 들른다. 저녁엔 퍼레이드를 마친 사람들로 가게가 꽉 차고, 불쾌한 손님 한 명 때문에 칼레가 단호해진다. 표현 초점: 행사 어휘, 수동태 입문(werden + 과거분사), 감탄.
 #cast: Kalle | 칼레 코발스키 · 58세
 #cast: Bine | 비네 로렌츠 · 45세
-#cast: Miriam | 미리암 슈타인 · 33세, 옆 동 1층 이웃, 초등학교 음악 교사
+#cast: Miriam | 미리암 슈타인 · 33세, 옆 동 2층 이웃, 초등학교 음악 교사
 #cast: Kofi | 코피 멘사 · 35세, 미리암의 파트너, 가나계 독일인, 함부르크 출신 구급대원
 #cast: Tobi | 토비 피셔 · 31세
 #cast: Malte | 말테 · 33세, 토비의 남자친구, 정원사
@@ -49,7 +49,7 @@ Kofi: Wir haben uns nicht getraut, etwas zu sagen. Frau Schulze war so … beein
 Kalle: Beeindruckend ist das richtige Wort. Geht ihr heute zum CSD? Oder habt ihr bei der Hitze was Besseres vor? || 인상적이라는 말이 딱이네. 오늘 CSD 가? 아니면 이 더위에 더 좋은 계획이라도 있어?
 Miriam: Natürlich. Meine Schwester ist lesbisch. Sie läuft mit ihrem Verein. Und meine Schüler haben mich gefragt, ob ich Fotos mache. Für den Musikunterricht. || 당연하죠. 우리 언니가 레즈비언이에요. 자기 단체랑 같이 행진해요. 그리고 우리 반 아이들이 사진 찍어 오냐고 물어봤어요. 음악 수업용으로요.
 Bine: Für den Musikunterricht? Was hat denn der CSD mit Musik zu tun? || 음악 수업용이요? CSD가 음악이랑 무슨 상관이에요?
-Miriam: Wir hören am Montag Lieder vom CSD. Von Queen bis Kim Wilde. Ich bin Musiklehrerin. In der Grundschule. Die Kinder lieben diese Lieder, auch wenn sie nicht alles verstehen. || 월요일에 CSD 노래들을 들을 거예요. 퀸부터 킴 와일드까지요. 저 음악 교사예요. 초등학교에서요. 아이들은 다 이해하진 못해도 그 노래들을 정말 좋아해요.
+Miriam: Wir hören nach den Ferien Lieder vom CSD. Von Queen bis Kim Wilde. Ich bin Musiklehrerin. In der Grundschule. Die Kinder lieben diese Lieder, auch wenn sie nicht alles verstehen. || 방학 끝나면 CSD 노래들을 들을 거예요. 퀸부터 킴 와일드까지요. 저 음악 교사예요. 초등학교에서요. 아이들은 다 이해하진 못해도 그 노래들을 정말 좋아해요.
 Kofi: Und ich muss leider arbeiten. Ich bin Rettungssanitäter. Wir sind heute mit sechs Wagen beim Umzug. Wegen der Hitze, wegen der Leute, die zu viel trinken. || 그리고 저는 안타깝게도 일해야 해요. 구급대원이거든요. 오늘 퍼레이드에 구급차 여섯 대가 나가요. 더위 때문에, 너무 많이 마시는 사람들 때문에요.
 Kalle: Ein Sanitäter! Dann kennst du dich ja mit Umfallen aus. Meine Tochter ist neulich umgefallen. Auf meinem Fest. Mitten in meiner Rede. || 구급대원! 그럼 쓰러지는 거에 대해선 잘 알겠네. 우리 딸이 얼마 전에 쓰러졌거든. 내 잔치에서. 내가 연설하는 도중에.
 Kofi: Ich habe davon gehört. Derya hat es erzählt. Wie geht es ihr? Ich hoffe, sie nimmt sich jetzt genug Zeit zum Erholen. || 들었어요. 데르야가 얘기해 줬어요. 따님은 좀 어때요? 이제 충분히 쉬고 계시면 좋겠네요.
@@ -119,7 +119,7 @@ Tobi: Wir sind zurück! Wir haben es geschafft! Zwei Stunden, fünf Kilometer, n
 Malte: Und Frau Krüger hat gewinkt wie eine Königin. Alle haben gejubelt. Sie wurde hundertmal fotografiert. || 그리고 크뤼거 부인이 여왕처럼 손을 흔드셨어요. 다들 환호했고요. 사진을 백 번은 찍히셨을 거예요.
 Bine: Wo ist sie jetzt? Ist sie gut nach Hause gekommen? Bei der Hitze habe ich mir Sorgen gemacht. || 지금은 어디 계셔? 집엔 잘 들어가셨어? 이 더위에 걱정했어.
 Tobi: Oben. Sie schläft. Sie hat gesagt, das war der beste Samstag seit neunzehnhundertneunundachtzig. || 위층에요. 주무세요. 1989년 이후로 제일 좋은 토요일이었대요.
-Miriam: Ich habe tausend Fotos gemacht. Meine Schüler werden ausrasten. Am Montag wird im Musikunterricht bestimmt nur noch darüber geredet. || 저는 사진을 천 장은 찍었어요. 우리 반 애들 난리 나겠어요. 월요일 음악 시간엔 분명 그 얘기만 할 거예요.
+Miriam: Ich habe tausend Fotos gemacht. Meine Schüler werden ausrasten. Nach den Ferien wird im Musikunterricht bestimmt nur noch darüber geredet. || 저는 사진을 천 장은 찍었어요. 우리 반 애들 난리 나겠어요. 방학 끝나고 음악 시간엔 분명 그 얘기만 할 거예요.
 Kalle: Was trinkt ihr? Erste Runde geht aufs Haus. Für alle, die laufen mussten. Und für alle, die fahren durften. || 뭐 마실래? 첫 잔은 서비스야. 걸어야 했던 사람들 다. 그리고 자전거 타고 간 사람들도 다.
 Malte: Eine Berliner Weiße. Grün. Wie Frau Krüger. Das ist ab heute auch mein Getränk. || 베를리너 바이세요. 초록색으로요. 크뤼거 부인처럼요. 오늘부터 이게 제 술이에요.
 Tobi: Kalle, die Flagge da draußen. Die haben heute viele Leute gesehen. Drei haben mich gefragt, ob das hier eine queere Kneipe ist. || 칼레, 밖에 걸린 깃발이요. 오늘 많은 사람이 봤어요. 세 명이나 여기가 퀴어 크나이페냐고 물어보더라고요.

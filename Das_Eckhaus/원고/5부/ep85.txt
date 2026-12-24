@@ -16,7 +16,7 @@
 #cast: Postkartenhändlerin | 옛 엽서 상인 · 60대
 #cast: Renate | 레나테 크라우제 · 66세, 슐체 부인의 언니
 #cast: Oksana | 옥사나 코발렌코 · 10세, 잔의 반 친구
-#cast: Mykyta | 미키타 코발렌코 · 10세, 옥사나의 쌍둥이 동생
+#cast: Mykyta | 미키타 코발렌코 · 11세, 옥사나의 쌍둥이 동생
 #cast: Derya | 데르야 이을드즈 · 40세
 #cast: Jana | 야나 코발스키 · 34세
 #cast: Kunde | 손님 · 30대, 수염 기른 젊은이
@@ -33,7 +33,7 @@ Kalle: Also. Der erste Stand der Eckhaus eG. Tisch eins: Keller. Tisch zwei: Dac
 Frau Schulze: Tisch drei ist der größte. Das sagt viel über unser Haus. || 3번 탁자가 제일 크네. 우리 집에 대해 많은 걸 말해 주는구나.
 Herr Pietsch: Das hier kenne ich. Eine Kohlenschaufel. Neunzehnhundertachtzig. Meine. Die habe ich zweitausendeins in den Keller gestellt. Für den Fall, dass die Gasheizung kaputtgeht. Sie ist nie kaputtgegangen. Gerda ist treu. || 이건 내가 알아. 석탄 삽이야. 1980년. 내 거야. 2001년에 지하실에 둔 거지. 가스 난방이 고장 날 때를 대비해서. 한 번도 고장 안 났어. 게르다는 충직하거든.
 Tobi: Und das? Drei grüne Kacheln. Mit Muster. Wie Blätter. || 그럼 이건요? 초록색 타일 세 장. 무늬가 있네요. 나뭇잎처럼.
-Herr Pietsch: Vom Kachelofen. Vorderhaus, dritter Stock. Neunzehnhunderteinundneunzig abgerissen. Ich habe drei Kacheln aufgehoben. Falls jemand mal wissen will, wie es früher warm war. || 타일 난로에서 나온 거야. 앞 동 4층. 1991년에 뜯어냈지. 타일 세 장은 남겨 뒀어. 혹시 누가 예전엔 어떻게 따뜻했는지 알고 싶어 할까 봐.
+Herr Pietsch: Vom Kachelofen. Vorderhaus, dritter Stock. Neunzehnhundertvierundneunzig abgerissen. Ich habe drei Kacheln aufgehoben. Falls jemand mal wissen will, wie es früher warm war. || 타일 난로에서 나온 거야. 앞 동 4층. 1994년에 뜯어냈지. 타일 세 장은 남겨 뒀어. 혹시 누가 예전엔 어떻게 따뜻했는지 알고 싶어 할까 봐.
 Can: Die verkaufen wir nicht. Die kommen ins Archiv. || 그건 안 팔아요. 기록 보관소에 넣을 거예요.
 Frau Schulze: Can. Das Archiv ist kein Ausweg für alles, was wir nicht verkaufen wollen. Sonst haben wir keinen Stand. Wir haben ein Museum. || 잔. 기록 보관소가 팔기 싫은 물건마다 빠져나갈 구멍이 되면 안 돼. 그러면 좌판이 아니라 박물관이 되잖아.
 Can: Dann eine Kachel. Eine fürs Archiv. Zwei verkaufen wir. Kompromiss. || 그럼 타일 한 장만요. 한 장은 기록 보관소에요. 두 장은 팔고요. 타협이에요.

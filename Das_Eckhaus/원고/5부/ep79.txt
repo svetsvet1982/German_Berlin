@@ -3,13 +3,13 @@
 #title: Tobi expandiert
 #ko: 토비, 공방을 넓히다 · 십 년 계약과 첫 번째 견습생
 #level: B2~C1
-#setting: 4월 16일 금요일. 협동조합이 집주인이 된 뒤 첫 상가 계약. 칼레가 12월에 약속했던 대로, 토비의 공방은 10년 계약을 받는다. 그리고 지하 뒤쪽의 빈 큰 방까지. 토비는 화물 자전거 대여를 시작하고, 처음으로 견습생(Azubi)을 뽑으려 한다. 지원자는 둘. 하르키우에서 온 열여섯 살 아르템 코발렌코, 그리고 아비투어를 그만둔 열일곱 살 레오니 베르거. 그런데 수공업 회의소에서 전화가 온다. 견습생을 가르치려면 지도자 자격증(Ausbildereignung)이 있어야 한다. 난독증이 있는 토비는 시험이 무섭다. 표현 초점: 면접 화법(질문과 자기소개), 직업 교육 제도 어휘, 두려움 고백과 격려, 사업 계획 설명.
+#setting: 4월 16일 금요일. 협동조합이 집주인이 된 뒤 첫 상가 계약. 칼레가 10월에 약속했던 대로, 토비의 공방은 10년 계약을 받는다. 그리고 지하 뒤쪽의 빈 큰 방까지. 토비는 화물 자전거 대여를 시작하고, 처음으로 견습생(Azubi)을 뽑으려 한다. 지원자는 둘. 하르키우에서 온 열여섯 살 아르템 코발렌코, 그리고 아비투어를 그만둔 열일곱 살 레오니 베르거. 그런데 수공업 회의소에서 전화가 온다. 견습생을 가르치려면 지도자 자격증(Ausbildereignung)이 있어야 한다. 난독증이 있는 토비는 시험이 무섭다. 표현 초점: 면접 화법(질문과 자기소개), 직업 교육 제도 어휘, 두려움 고백과 격려, 사업 계획 설명.
 #cast: Tobi | 토비 피셔 · 31세
 #cast: Kalle | 칼레 코발스키 · 58세, 이사
 #cast: Jana | 야나 코발스키 · 34세, 이사
 #cast: Derya | 데르야 이을드즈 · 40세, 이사
 #cast: Wojtek | 보이텍 · 50대
-#cast: Frau Weber | 카트린 베버 · 70대, 베저 거리 주민
+#cast: Frau Wegener | 에리카 베게너 · 70대, 베저 거리 주민
 #cast: Artem | 아르템 코발렌코 · 16세, 하르키우 출신
 #cast: Leonie | 레오니 베르거 · 17세, 아비투어 중퇴
 #cast: Malte | 말테 · 33세, 토비의 남자친구
@@ -49,26 +49,26 @@ Can: Die gelben Gardinen sind gelb vom Kohlenstaub? Das muss ich Edith sagen! ||
 Herr Pietsch: Sie weiß es. Sie will es nur nicht zugeben. Sie sagt lieber, sie sind von Frau Lindemann. Das ist die schönere Geschichte. || 알고 있어. 인정하기 싫을 뿐이지. 린데만 부인 거라고 말하는 쪽이 더 좋은 거지. 그게 더 아름다운 이야기니까.
 Wojtek: Und der Schacht? Kann man ihn noch öffnen? Für die Lastenräder? Dann muss niemand die Räder durch das Treppenhaus tragen. || 그럼 그 투입구는요? 아직 열 수 있어요? 화물 자전거용으로요? 그럼 아무도 자전거를 계단으로 날라야 할 필요가 없잖아요.
 Tobi: Der Schacht ist zu klein für Lastenräder. Aber daneben ist die alte Tür zum Hof. Die ist zugemauert. Seit den Neunzigern. Wenn wir die öffnen … || 투입구는 화물 자전거엔 너무 작아요. 그런데 그 옆에 안마당으로 나가는 옛날 문이 있어요. 90년대부터 벽돌로 막혀 있는 거요. 그걸 열면…
-Herr Pietsch: Die habe ich zugemauert. Neunzehnhunderteinundneunzig. Als die Gasheizung kam. Herr Wendt hat gesagt: Wir brauchen keine Kohlentür mehr. Ich habe drei Tage gemauert. Und jetzt soll ich sie wieder aufmachen? || 그거 내가 막았어. 1991년에. 가스 난방 들어왔을 때. 벤트 씨가 그러더라. 이제 석탄 문은 필요 없다고. 사흘 동안 벽돌을 쌓았지. 그런데 이제 그걸 다시 열라고?
+Herr Pietsch: Die habe ich zugemauert. Neunzehnhundertvierundneunzig. Als die Gasheizung kam. Herr Wendt hat gesagt: Wir brauchen keine Kohlentür mehr. Ich habe drei Tage gemauert. Und jetzt soll ich sie wieder aufmachen? || 그거 내가 막았어. 1994년에. 가스 난방 들어왔을 때. 벤트 씨가 그러더라. 이제 석탄 문은 필요 없다고. 사흘 동안 벽돌을 쌓았지. 그런데 이제 그걸 다시 열라고?
 Tobi: Ja. Bitte. Für zehn Lastenräder. Und für Bruno. Damit er rein und raus kann. || 네. 부탁해요. 화물 자전거 열 대를 위해서요. 그리고 브루노를 위해서요. 드나들 수 있게요.
 Herr Pietsch: … Gut. Ich mache sie auf. Wojtek, du hilfst. Wir sind beide Bauarbeiter. Einer hat sie zugemacht. Einer macht sie mit auf. Das ist gerecht. || …좋아. 열어 줄게. 보이텍, 자네가 도와줘. 우리 둘 다 건설 일 하던 사람이잖아. 한 사람이 막았고. 한 사람이 같이 연다. 그게 공평하지.
 Wojtek: Und die Steine? Was machen wir mit den Steinen? || 그럼 벽돌은요? 벽돌은 어떻게 해요?
 Herr Pietsch: Die heben wir auf. Für das Hochbeet im Hof. Für Malte. Er wollte schon lange ein Hochbeet. Für Tomaten. Aus Kellersteinen von neunzehnhundertacht. Das wird das älteste Hochbeet in Neukölln. || 그건 남겨 두자. 안마당 높은 화단 만들게. 말테를 위해서. 오래전부터 높은 화단을 원했거든. 토마토 키우려고. 1908년 지하 벽돌로. 노이쾰른에서 제일 오래된 높은 화단이 되겠지.
 Can: Und unter den Steinen? Ist da auch ein Zettel? Wie unter der Diele? || 그럼 벽돌 밑에요? 거기도 쪽지 있어요? 마룻장 밑처럼요?
-Herr Pietsch: Nein. Ich habe neunzehnhunderteinundneunzig keinen Zettel geschrieben. Ich war jung. Ich dachte, das Haus steht für immer. Und niemand wirft jemanden raus. Ich habe mich geirrt. Fast. Dieses Mal schreibe ich einen. Wenn wir fertig sind. || 아니. 1991년엔 쪽지를 안 썼어. 젊었으니까. 이 집은 영원히 서 있고. 아무도 누구를 쫓아내지 않을 거라고 생각했지. 내가 틀렸어. 거의. 이번엔 쓸게. 다 끝나면.
+Herr Pietsch: Nein. Ich habe neunzehnhundertvierundneunzig keinen Zettel geschrieben. Ich war jung. Ich dachte, das Haus steht für immer. Und niemand wirft jemanden raus. Ich habe mich geirrt. Fast. Dieses Mal schreibe ich einen. Wenn wir fertig sind. || 아니. 1994년엔 쪽지를 안 썼어. 젊었으니까. 이 집은 영원히 서 있고. 아무도 누구를 쫓아내지 않을 거라고 생각했지. 내가 틀렸어. 거의. 이번엔 쓸게. 다 끝나면.
 ## Der erste Verleih | 첫 번째 대여
 Wojtek: Drei Lastenräder. Stehen im Hof. Geputzt. Geölt. Mit Namen. Tobi hat sie getauft. „Gisela." „Monika." Und „Gerda". || 화물 자전거 세 대. 안마당에 서 있어. 닦았고. 기름칠했고. 이름도 있어. 토비가 지었어. „기젤라." „모니카." 그리고 „게르다".
 Tobi: Nach den Frauen, die nicht mehr da sind. Und die das Haus getragen haben. Jede auf ihre Weise. Gerda ist die stärkste. Sie hat einen Motor. Wie Herr Pietschs Gerda. Die Heizung. || 이제 여기 없는 여자분들 이름이에요. 그리고 각자 방식으로 이 집을 떠받쳤던 분들이요. 게르다가 제일 힘세요. 모터가 달렸거든요. 피치 할아버지의 게르다처럼요. 그 보일러요.
-Frau Weber: Guten Tag. Herr Fischer? Ich habe auf Facebook gelesen, man kann hier ein Lastenrad leihen. Für einen Vormittag. Ich muss Blumenerde holen. Zwanzig Liter. Vom Baumarkt. Und meine Arme sind siebzig. || 안녕하세요. 피셔 씨? 페이스북에서 봤어요. 여기서 화물 자전거를 빌릴 수 있다고요. 오전 한나절만요. 화분 흙 사러 가야 해서요. 20리터요. 건축 자재점에서요. 그런데 내 팔이 일흔 살이라서요.
-Tobi: Frau Weber! Sie sind die erste Kundin. Die allererste. Wie viel kostet … ich habe den Preis noch nicht festgelegt. Jana? || 베버 부인! 첫 손님이세요. 진짜 첫 번째요. 얼마냐면… 아직 가격을 안 정했네. 야나 누나?
+Frau Wegener: Guten Tag. Herr Fischer? Ich habe auf Facebook gelesen, man kann hier ein Lastenrad leihen. Für einen Vormittag. Ich muss Blumenerde holen. Zwanzig Liter. Vom Baumarkt. Und meine Arme sind siebzig. || 안녕하세요. 피셔 씨? 페이스북에서 봤어요. 여기서 화물 자전거를 빌릴 수 있다고요. 오전 한나절만요. 화분 흙 사러 가야 해서요. 20리터요. 건축 자재점에서요. 그런데 내 팔이 일흔 살이라서요.
+Tobi: Frau Wegener! Sie sind die erste Kundin. Die allererste. Wie viel kostet … ich habe den Preis noch nicht festgelegt. Jana? || 베게너 부인! 첫 손님이세요. 진짜 첫 번째요. 얼마냐면… 아직 가격을 안 정했네. 야나 누나?
 Jana: Für Mitglieder: zwei Euro pro Stunde. Für Nachbarn: drei. Für Touristen: sechs. Und für Menschen mit Wohngeld: kostenlos. Das haben wir im Vorstand beschlossen. Gestern. Mit Katja. || 조합원은 시간당 2유로. 이웃은 3유로. 관광객은 6유로. 그리고 주거 보조금 받는 사람은 무료. 그거 어제 이사회에서 정했어. 카트야 아주머니랑.
-Frau Weber: Mit Wohngeld? Ich bekomme seit Januar Wohngeld. Frau Lehmann hat mir geholfen. Mit dem Antrag. Vierundachtzig Euro im Monat. Und Heizkostenzuschuss. || 주거 보조금이요? 나 1월부터 주거 보조금 받아요. 레만 부인이 도와줬어요. 신청하는 거요. 한 달에 팔십사 유로. 그리고 난방비 지원도요.
+Frau Wegener: Mit Wohngeld? Ich bekomme seit Januar Wohngeld. Frau Lehmann hat mir geholfen. Mit dem Antrag. Vierundachtzig Euro im Monat. Und Heizkostenzuschuss. || 주거 보조금이요? 나 1월부터 주거 보조금 받아요. 레만 부인이 도와줬어요. 신청하는 거요. 한 달에 팔십사 유로. 그리고 난방비 지원도요.
 Tobi: Dann ist es für Sie kostenlos. Und Sie bekommen Gisela. Das ist die mit der breitesten Kiste. Da passen vierzig Liter rein. Und ein Hund. Wenn man will. || 그럼 부인한텐 무료예요. 그리고 기젤라를 드릴게요. 짐칸이 제일 넓은 거요. 40리터는 들어가요. 그리고 개 한 마리도요. 원하면요.
-Frau Weber: Kostenlos. Herr Fischer, ich habe Ihnen im Oktober zwanzig Euro gegeben. In Ihr Lastenrad. Für die Genossenschaft. Und jetzt leiht mir die Genossenschaft ein Lastenrad. Kostenlos. Das ist … das ist ein Kreislauf. || 무료라. 피셔 씨, 10월에 내가 당신 화물 자전거에 20유로를 넣었잖아요. 협동조합에요. 그런데 이제 협동조합이 나한테 화물 자전거를 빌려주네요. 무료로요. 그건… 그건 순환이네요.
+Frau Wegener: Kostenlos. Herr Fischer, ich habe Ihnen im Oktober zwanzig Euro gegeben. In Ihr Lastenrad. Für die Genossenschaft. Und jetzt leiht mir die Genossenschaft ein Lastenrad. Kostenlos. Das ist … das ist ein Kreislauf. || 무료라. 피셔 씨, 10월에 내가 당신 화물 자전거에 20유로를 넣었잖아요. 협동조합에요. 그런데 이제 협동조합이 나한테 화물 자전거를 빌려주네요. 무료로요. 그건… 그건 순환이네요.
 Wojtek: Wie Wasser. Das hat Lea Can erklärt. Am Kanal. Wasser kommt immer zurück. Als Regen. || 물처럼요. 레아가 잔한테 설명해 줬대요. 운하에서요. 물은 늘 돌아온대요. 비가 되어서요.
 Tobi: Wojtek, zeig ihr, wie man bremst. Und wie man um die Kurve fährt. Mit Last. Das ist anders als ohne. || 보이텍 아저씨, 부인한테 브레이크 잡는 거랑 커브 도는 거 보여 드려요. 짐 실었을 때요. 짐 없을 때랑은 달라요.
 Wojtek: Langsam in die Kurve. Nicht lenken. Lehnen. Wie mit einem Leben, in dem man etwas trägt. || 커브엔 천천히 들어가요. 핸들 돌리지 말고. 몸을 기울여요. 뭔가를 짊어지고 사는 인생처럼요.
-Frau Weber: Sie sind ein Philosoph, junger Mann. || 철학자시네요, 젊은이.
+Frau Wegener: Sie sind ein Philosoph, junger Mann. || 철학자시네요, 젊은이.
 Wojtek: Ich bin dreiundfünfzig. Und Fahrradmechaniker. Seit drei Wochen. Vorher war ich Bauarbeiter. Und vorher ein Mann unter einer Brücke. Da wird man Philosoph. Oder verrückt. Ich habe Glück gehabt. || 나 쉰셋이에요. 그리고 자전거 정비공이에요. 3주째요. 그 전엔 건설 노동자였고요. 그 전엔 다리 밑 남자였고요. 거기선 철학자가 되거나. 아니면 미치거나 하죠. 나는 운이 좋았어요.
 ## Bewerbung eins: Artem | 지원자 1: 아르템
 Tobi: Guten Tag. Setzen Sie sich. Bitte. Sie sind … Herr Kovalenko? Artem Kovalenko? || 안녕하세요. 앉으세요. 어서요. 그러니까… 코발렌코 씨? 아르템 코발렌코 씨?
@@ -127,7 +127,7 @@ Tobi: Dreißig Prozent Auslastung. Jana, du rechnest wie bei Zahlwerk. || 가동
 Jana: Nur dass ich diesmal weiß, für wen ich rechne. Für eine Siebzehnjährige mit einem Peugeot von neunzehnhundertachtzig. Das ist ein besseres Produkt. || 이번엔 누구를 위해 계산하는지 안다는 것만 빼고. 1980년산 푸조를 가진 열일곱 살짜리를 위해서. 그게 더 좋은 제품이야.
 ## Ein Anruf von der Handwerkskammer | 수공업 회의소에서 온 전화
 Herr Hamann: Herr Fischer? Hamann. Handwerkskammer Berlin. Ausbildungsberatung. Sie haben letzte Woche angefragt. Ob Sie ausbilden dürfen. Ich habe Ihre Unterlagen geprüft. || 피셔 씨? 하만입니다. 베를린 수공업 회의소. 직업 교육 상담이요. 지난주에 문의하셨죠. 견습생을 가르쳐도 되는지요. 서류 검토했습니다.
-Tobi: Ja. Und? Darf ich? Ich habe einen Gesellenbrief. Zweitausendsechzehn. Und neun Jahre Berufserfahrung. Und eine eigene Werkstatt. Seit gestern mit zehn Jahren Vertrag. || 네. 그래서요? 해도 돼요? 저 숙련공 자격증 있어요. 2016년 거요. 그리고 경력 구 년이요. 그리고 제 공방도 있고요. 어제부터 십 년 계약이에요.
+Tobi: Ja. Und? Darf ich? Ich habe einen Gesellenbrief. Zweitausendsechzehn. Und elf Jahre Berufserfahrung. Und eine eigene Werkstatt. Seit gestern mit zehn Jahren Vertrag. || 네. 그래서요? 해도 돼요? 저 숙련공 자격증 있어요. 2016년 거요. 그리고 경력 십일 년이요. 그리고 제 공방도 있고요. 어제부터 십 년 계약이에요.
 Herr Hamann: Das ist alles sehr gut. Aber Ihnen fehlt die Ausbildereignung. Die AdA-Prüfung. Ohne die dürfen Sie keinen Azubi ausbilden. Es sei denn, ein anderer Betrieb übernimmt die fachliche Verantwortung. Im Verbund. || 그건 다 아주 좋아요. 그런데 직업 교육 지도자 자격이 없으시네요. AdA 시험이요. 그게 없으면 견습생을 가르칠 수 없어요. 다른 사업장이 전문적인 책임을 맡지 않는 한은요. 공동 교육으로요.
 Tobi: Die AdA-Prüfung. Ist das … ist das schriftlich? || AdA 시험이요. 그거… 그거 필기예요?
 Herr Hamann: Schriftlich und praktisch. Die schriftliche dauert drei Stunden. Multiple Choice. Und Fallbeispiele. Mit eigenen Texten. || 필기랑 실기요. 필기는 세 시간이에요. 객관식이랑요. 그리고 사례 문제요. 직접 글을 써야 하는 거요.

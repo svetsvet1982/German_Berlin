@@ -3,9 +3,9 @@
 #title: Touristen am Kanal
 #ko: 운하의 관광객들 · 빈집에서 들려온 바퀴 소리
 #level: B1~B2
-#setting: 7월 셋째 주 토요일 새벽 한 시. 몇 달째 비어 있던 앞 동 4층 집에서 캐리어 바퀴 소리와 웃음소리가 들린다. 단기 숙박 플랫폼으로 그 집을 빌린 아일랜드인 리엄과 스페인인 소피아다. 다음 날 아침 두 사람은 칼레의 크나이페에서 아침을 먹고, 이웃들은 관광객을 두고 갈린다. 21화에서 넬레가 낸 신고 덕분에 구청 담당자가 확인하러 온다. 일요일 저녁엔 에디트가 두 사람을 운하 벤치에서 만난다. 표현 초점: 찬반과 양가감정 표현, 일반화와 그 반박.
+#setting: 7월 셋째 주 토요일 새벽 한 시. 몇 달째 비어 있던 앞 동 5층 집에서 캐리어 바퀴 소리와 웃음소리가 들린다. 단기 숙박 플랫폼으로 그 집을 빌린 아일랜드인 리엄과 스페인인 소피아다. 다음 날 아침 두 사람은 칼레의 크나이페에서 아침을 먹고, 이웃들은 관광객을 두고 갈린다. 21화에서 넬레가 낸 신고 덕분에 구청 담당자가 확인하러 온다. 일요일 저녁엔 에디트가 두 사람을 운하 벤치에서 만난다. 표현 초점: 찬반과 양가감정 표현, 일반화와 그 반박.
 #cast: Frau Schulze | 잉그리트 슐체 · 62세
-#cast: Frau Lehmann | 카트야 레만 · 52세, 앞 동 4층(빈집 바로 옆집)
+#cast: Frau Lehmann | 카트야 레만 · 52세, 앞 동 5층(빈집 바로 옆집)
 #cast: Liam | 리엄 · 30세, 아일랜드 더블린에서 온 관광객, 독일어를 조금 함
 #cast: Sofia | 소피아 · 28세, 스페인 발렌시아에서 온 관광객, 리엄의 여자 친구, 독일어를 잘함
 #cast: Kalle | 칼레 코발스키 · 58세
@@ -86,9 +86,9 @@ Tobi: Was? Die Hausverwaltung vermietet die leeren Wohnungen selbst? An Touriste
 Frau Schulze: Das weiß ich nicht. Ich weiß nur: gleiche Adresse. Vielleicht ein Zufall. Vielleicht nicht. Ohne Beweise sollten wir vorsichtig sein. || 그건 몰라요. 같은 주소라는 것만 알아요. 우연일 수도 있고. 아닐 수도 있고요. 증거 없이는 조심해야 해요.
 Kalle: Dann wissen wir auch, warum die Wohnungen so lange leer stehen. Für Touristen sind sie mehr wert. Hundertachtzig pro Nacht! Det sind über fünftausend im Monat! || 그럼 그 집들이 왜 그렇게 오래 비어 있었는지도 알겠네요. 관광객한테 빌려주면 더 남으니까. 하룻밤에 180! 한 달이면 오천 유로가 넘어요!
 Frau Lehmann: Und die Erben? Wissen die das? Oder verdient da jemand hinter ihrem Rücken Geld? || 그럼 상속인들은요? 그 사람들은 알아요? 아니면 누가 그 사람들 몰래 돈을 버는 거예요?
-Frau Schulze: Gute Frage. Vielleicht nicht. Wir haben ihnen vor drei Wochen geschrieben. Noch keine Antwort. Ich schreibe heute noch einmal. Mit diesen Fotos. || 좋은 질문이에요. 모를 수도 있죠. 삼 주 전에 편지를 보냈는데 아직 답이 없어요. 오늘 다시 쓸게요. 이 사진들이랑 같이요.
+Frau Schulze: Gute Frage. Vielleicht nicht. Wir haben ihnen vor über einem Monat geschrieben. Noch keine Antwort. Ich schreibe heute noch einmal. Mit diesen Fotos. || 좋은 질문이에요. 모를 수도 있죠. 한 달도 더 전에 편지를 보냈는데 아직 답이 없어요. 오늘 다시 쓸게요. 이 사진들이랑 같이요.
 Tobi: Und wir müssen es dem Bezirksamt sagen. Sofort. Bevor die nächsten Gäste mit ihren Koffern kommen. || 그리고 구청에도 알려야 해요. 당장요. 다음 손님들이 캐리어 끌고 오기 전에요.
-Frau Schulze: Das Bezirksamt weiß es schon. Es gibt eine Meldung. Seit drei Wochen. Von einer Frau Nele Hartmann. || 구청은 이미 알아요. 신고가 들어가 있어요. 삼 주 전부터요. 넬레 하르트만이라는 분이 했어요.
+Frau Schulze: Das Bezirksamt weiß es schon. Es gibt eine Meldung. Seit über einem Monat. Von einer Frau Nele Hartwig. || 구청은 이미 알아요. 신고가 들어가 있어요. 한 달도 더 전부터요. 넬레 하르트비히라는 분이 했어요.
 Kalle: Nele! Die Frau aus Pauls Schlange! Die hat also wirklich gemacht, wat sie gesagt hat. || 넬레! 파울이 줄에서 만난 그 사람! 정말 말한 대로 했구먼.
 Frau Schulze: Und ich habe heute Morgen angerufen. Um acht. Sie haben gesagt, heute kommt jemand. Am Samstag. Ausnahmsweise. || 그리고 오늘 아침 여덟 시에 제가 전화했어요. 오늘 누가 온대요. 토요일인데도요. 예외적으로요.
 ## Besuch vom Bezirksamt | 구청에서 온 손님

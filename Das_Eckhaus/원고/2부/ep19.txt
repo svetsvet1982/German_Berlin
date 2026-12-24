@@ -10,7 +10,7 @@
 #cast: Frau Schulze | 잉그리트 슐체 · 62세
 #cast: Tobi | 토비 피셔 · 31세
 #cast: Derya | 데르야 이을드즈 · 40세
-#cast: Frau Lehmann | 카트야 레만 · 52세, Vorderhaus 4층 세입자, 고용센터(Jobcenter) 상담원, 회의적인 성격
+#cast: Frau Lehmann | 카트야 레만 · 52세, Vorderhaus 5층 세입자, 고용센터(Jobcenter) 상담원, 회의적인 성격
 #cast: Edith | 에디트 크뤼거 · 83세
 #read: 접속법 1식 3인칭 단수는 -e로 끝난다: sie habe [ˈhaːbə], er sei [zaɪ̯], sie dürfe, er wisse. 평서문 어미 -t(hat, ist, darf, weiß)와 대비해 읽는다.
 #read: 소문의 sollen은 강세 없이: „Nordwert SOLL …"이 아니라 „Nordwert soll in FRIEDrichshain …" — 정보 부분에 힘을 준다.
@@ -53,14 +53,14 @@ Paul: Sie hat gesagt, die Eigentümer seien „in Gesprächen". Mehr könne sie 
 Frau Lehmann: Na also. Die Verträge sind sicher. Dann ist doch alles gut. Ich verstehe nicht ganz, warum wir uns deshalb alle hier versammeln müssen. || 그거 봐요. 계약은 안전하대잖아요. 그럼 다 괜찮은 거죠. 왜 그 때문에 다 같이 여기 모여야 하는지 잘 모르겠어요.
 Kalle: „In Gesprächen" heißt aber: Es gibt Gespräche. Also stimmt der Zettel. Wenn da nüscht los wäre, hätte sie einfach „nein" gesagt. || 그런데 „협의 중"이라는 건 협의가 있다는 뜻이잖아요. 그러니까 쪽지 내용이 맞는 거죠. 아무 일도 없다면 그냥 „아니요"라고 했겠죠.
 Frau Lehmann: Oder es heißt gar nichts. Hausverwaltungen sagen immer so etwas. Glauben Sie mir, ich kenne diese Sprache aus meinem Beruf. || 아니면 아무 뜻도 없거나요. 관리회사들은 늘 그런 말을 하잖아요. 제 말 믿으세요, 저는 일 때문에 그런 말투를 잘 알아요.
-Frau Schulze: Frau Lehmann, Sie wohnen im Vorderhaus, oder? Im vierten Stock? Ich glaube, wir kennen uns bisher nur vom Sehen. || 레만 씨, 앞 동 사시죠? 4층이요? 지금까지는 얼굴만 아는 사이였던 것 같네요.
+Frau Schulze: Frau Lehmann, Sie wohnen im Vorderhaus, oder? Im vierten Stock? Ich glaube, wir kennen uns bisher nur vom Sehen. || 레만 씨, 앞 동 사시죠? 5층이요? 지금까지는 얼굴만 아는 사이였던 것 같네요.
 Frau Lehmann: Seit acht Jahren. Ich arbeite beim Jobcenter. Ich höre jeden Tag Gerüchte. Die meisten sind falsch. Deshalb bin ich vorsichtig, bevor ich etwas glaube. || 팔 년째요. 저는 고용센터에서 일해요. 매일 소문을 들어요. 대부분은 틀린 얘기죠. 그래서 뭘 믿기 전에 조심하는 거예요.
 Frau Schulze: Das verstehe ich. Deshalb sammeln wir Fakten. Herr Hoffmann, hat die Frau am Telefon noch etwas gesagt? Jede Kleinigkeit kann wichtig sein. || 이해해요. 그래서 우리가 사실을 모으는 거예요. 호프만 씨, 전화받은 그 여자분이 또 뭐라고 했어요? 사소한 것 하나하나가 중요할 수 있어요.
 Paul: Ja. Einer Nachbarin hat sie gesagt, es werde bald eine „Begehung" geben. Mitte Juni. Man werde die Mieter informieren. || 네. 어떤 이웃한테는 곧 „현장 점검"이 있을 거라고 했대요. 6월 중순에요. 세입자들에게 알릴 거라고요.
 Edith: Mitte Juni. Der fünfzehnte. Wie auf meinem Zettel. Ich habe mir das Datum im Kalender rot angestrichen. || 6월 중순. 15일. 내 쪽지에 쓰인 대로네. 달력에 그 날짜를 빨갛게 표시해 뒀어요.
 Frau Lehmann: Was für ein Zettel? Ich habe nur einen bekommen. Im Briefkasten, wie alle anderen auch, dachte ich. || 무슨 쪽지요? 저는 하나밖에 못 받았는데요. 다른 사람들처럼 우편함으로요, 그런 줄 알았어요.
 Edith: Ich habe zwei bekommen. Der zweite lag unter meiner Tür. Mit dem Namen des Käufers. Ich habe ihn aufgehoben, falls jemand ihn sehen möchte. || 나는 두 장 받았어요. 두 번째는 내 집 문 밑에 있었어요. 매수인 이름이랑 같이요. 보고 싶은 분이 있을까 봐 간직해 뒀어요.
-Frau Lehmann: Unter Ihrer Tür? Im dritten Stock? Das ist ja unheimlich. Dann muss jemand extra bis ganz nach oben gegangen sein. || 문 밑에요? 4층인데요? 그거 섬뜩하네요. 그럼 누군가 일부러 맨 위층까지 올라갔다는 거잖아요.
+Frau Lehmann: Unter Ihrer Tür? Im vierten Stock? Das ist ja unheimlich. Dann muss jemand extra bis ganz nach oben gegangen sein. || 문 밑에요? 5층인데요? 그거 섬뜩하네요. 그럼 누군가 일부러 맨 위층까지 올라갔다는 거잖아요.
 ## Tobi in Britz | 브리츠에 간 토비
 Frau Schulze: Zweiter Punkt. Herr Fischer, Sie waren am Sonntag in Britz. Erzählen Sie bitte, was Sie dort herausgefunden haben. || 두 번째 안건. 피셔 씨, 일요일에 브리츠에 다녀왔죠. 거기서 알아낸 걸 말해 주세요.
 Tobi: Ja. Ich habe die Adresse von Herrn Pietschs Tochter gefunden. Eine Reihenhaussiedlung. Sehr ordentlich. Sehr ruhig. Lauter gleiche Gartenzäune. || 네. 피치 씨 딸 주소를 찾았어요. 연립주택 단지였어요. 아주 깔끔하고. 아주 조용하고요. 똑같은 정원 울타리들뿐이었어요.
@@ -68,7 +68,7 @@ Bine: Und? War er da? Hast du selbst mit ihm gesprochen? Mach's nicht so spannen
 Tobi: Nein. Die Tochter hat aufgemacht. Sie hat gesagt, ihr Vater sei zur Kur. In Bad Kissingen. Für drei Wochen. Sie war freundlich, aber ziemlich kurz angebunden. || 아니. 딸이 문을 열었어. 아버지는 요양 가셨대. 바트 키싱엔에. 삼 주 동안. 친절하긴 했는데 말을 꽤 짧게 끊더라.
 Derya: Zur Kur? Seit wann? Das klingt fast ein bisschen zu passend, finde ich. || 요양? 언제부터? 제 생각엔 좀 너무 딱 맞아떨어지는 것 같은데요.
 Tobi: Seit zehn Tagen, hat sie gesagt. Sie wusste das sofort, ohne nachzudenken, als hätte sie die Antwort schon vorbereitet. || 열흘 전부터래요. 생각도 안 하고 바로 대답하더라고요, 대답을 미리 준비해 둔 것처럼요.
-Frau Schulze: Seit zehn Tagen. Der erste Zettel kam vor einer Woche. Der zweite vor sechs Tagen. Ich habe mir die Daten genau aufgeschrieben. || 열흘 전부터라. 첫 번째 쪽지는 일주일 전에 왔어요. 두 번째는 엿새 전이고. 날짜를 정확히 적어 뒀어요.
+Frau Schulze: Seit zehn Tagen. Und die Zettel kamen vor sechs Tagen. Alle am selben Morgen. Ich habe mir die Daten genau aufgeschrieben. || 열흘 전부터라. 쪽지들은 엿새 전에 왔어요. 전부 같은 날 아침에요. 날짜를 정확히 적어 뒀어요.
 Kalle: Dann kann er es nicht gewesen sein. Er war in Bad Kissingen. Von da aus schiebt keener Zettel unter unsere Türen. || 그럼 그 사람일 리가 없네요. 바트 키싱엔에 있었으니까. 거기서 우리 집 문 밑으로 쪽지를 밀어 넣을 사람은 없죠.
 Frau Schulze: Wenn er wirklich in Bad Kissingen ist. Wir wissen nur, was die Tochter erzählt hat, Herr Kowalski. || 정말로 바트 키싱엔에 있다면요. 우리가 아는 건 딸이 한 말뿐이에요, 코발스키 씨.
 Tobi: Es gibt noch etwas. Ich habe die Tochter nach der Schreibmaschine gefragt. Ganz nebenbei. Ich wollte nicht, dass sie misstrauisch wird. || 하나 더 있어요. 딸한테 타자기에 대해 물어봤어요. 지나가는 말처럼요. 의심하게 만들고 싶지 않았거든요.
@@ -129,12 +129,12 @@ Frau Lehmann: Könnten Sie Ihre Kollegin fragen, ob sie mit uns spricht? Ich wü
 Derya: Das mache ich. Sie hat bestimmt Zeit. Sie ist froh, wenn jemand zuhört. Ich schreibe ihr noch heute Abend. || 그럴게요. 분명 시간 낼 거예요. 누가 들어 주면 좋아할 거예요. 오늘 저녁에 바로 문자할게요.
 Frau Lehmann: Gut. Dann sind es keine Gerüchte mehr. Dann sind es Zeugen. Und mit Zeugen kann man wirklich etwas anfangen. || 좋아요. 그러면 더 이상 소문이 아니죠. 증인이 되는 거예요. 그리고 증인이 있으면 정말 뭔가를 할 수 있죠.
 Derya: Und Ihre Kinder? Wie alt sind sie? Mein Sohn ist zehn. Er ist oft unten im Hof, vielleicht haben sie sich schon gesehen. || 그런데 아이들은요? 몇 살이에요? 우리 아들은 열 살이에요. 걔가 자주 안마당에 나가 있으니까 어쩌면 벌써 마주쳤을지도 몰라요.
-Frau Lehmann: Elf und vierzehn. Vielleicht kennen sie sich ja vom Hof. Kommen Sie doch mal mit Can auf einen Kaffee. Vierter Stock, vorne. || 열한 살이랑 열네 살이요. 어쩌면 안마당에서 서로 알지도 몰라요. 언제 잔이랑 커피 마시러 오세요. 앞 동 4층이에요.
+Frau Lehmann: Elf und vierzehn. Vielleicht kennen sie sich ja vom Hof. Kommen Sie doch mal mit Can auf einen Kaffee. Vierter Stock, vorne. || 열한 살이랑 열네 살이요. 어쩌면 안마당에서 서로 알지도 몰라요. 언제 잔이랑 커피 마시러 오세요. 앞 동 5층이에요.
 Paul: Das war gut, oder? Siebzehn von siebzehn. Ich hätte nie gedacht, dass sich alle so schnell einig werden. || 잘된 거죠? 열일곱 명 중 열일곱 명. 다들 이렇게 빨리 합의할 줄은 정말 몰랐어요.
 Edith: Das war sehr gut. Frau Schulze hätte Bürgermeisterin werden sollen. Sie hat alle reden lassen und trotzdem nie den Faden verloren. || 아주 잘됐지요. 슐체 부인은 시장이 됐어야 했어요. 모두에게 말할 기회를 주면서도 한 번도 흐름을 놓치지 않았어요.
 Derya: Und Frau Lehmann hat sich gerade bei mir entschuldigt. Am Anfang war ich sauer auf sie. Jetzt mag ich sie fast. || 그리고 레만 씨가 방금 저한테 사과했어요. 처음엔 화가 났는데, 이제는 거의 좋아졌어요.
 Edith: Sie hat Angst. Wie wir alle. Sie zeigt es nur anders. Mit Fragen statt mit Tränen. Und sich zu entschuldigen ist auch eine Art Mut. || 그 사람도 무서운 거예요. 우리 모두처럼. 다르게 보여 줄 뿐이지. 눈물 대신 질문으로. 그리고 사과하는 것도 일종의 용기예요.
-Paul: Sie hat gesagt, sie habe zwei Kinder. Ich wusste nicht mal, dass im vierten Stock Kinder wohnen. Wir wohnen im selben Haus und kennen uns nicht. || 애가 둘 있다고 했잖아요. 4층에 애들이 사는 줄도 몰랐어요. 같은 집에 살면서 서로를 몰라요.
+Paul: Sie hat gesagt, sie habe zwei Kinder. Ich wusste nicht mal, dass im vierten Stock Kinder wohnen. Wir wohnen im selben Haus und kennen uns nicht. || 애가 둘 있다고 했잖아요. 5층에 애들이 사는 줄도 몰랐어요. 같은 집에 살면서 서로를 몰라요.
 Edith: Früher kannten sich alle. Man hat sich im Treppenhaus gegrüßt. Man hat Eier geliehen. Heute weiß man oft nicht einmal, wie die Nachbarn heißen. || 예전엔 다들 서로 알았어요. 계단에서 인사하고. 달걀을 빌려주고. 요즘엔 이웃 이름조차 모르는 경우가 많죠.
 Paul: Vielleicht ist das das Gute an diesem Zettel. Jetzt reden wir miteinander. Auch wenn der Grund eigentlich ein trauriger ist. || 어쩌면 그게 이 쪽지의 좋은 점일지도 몰라요. 이제 우리가 서로 이야기하잖아요. 이유는 사실 슬픈 거지만요.
 Edith: Herr Hoffmann, Sie sind auch ein Optimist. Wie Can. Das ist gut so, einer muss es ja sein in diesem Haus. || 호프만 씨도 낙관주의자네요. 잔처럼. 그것도 좋아요, 이 집에서 누군가는 그래야 하니까.
