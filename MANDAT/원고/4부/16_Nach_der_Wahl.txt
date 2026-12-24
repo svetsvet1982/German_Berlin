@@ -110,7 +110,7 @@ BRETTSCHNEIDER: Es hat eine Logik, Herr Faller. Der Bundestag bleibt bei sechshu
 > 논리가 있는 거예요, 팔러 씨. 연방의회가 630석으로 유지되잖아요. 우리 모두 그걸 원했고요.
 FALLER: Ich wollte es für die anderen, Herr Brettschneider. Nicht für mich.
 > 나는 다른 사람들 얘기인 줄 알았죠, 브레트슈나이더 대표님. 내 얘기가 아니라.
-SELIN: Die Bewegung Heimat erklärt gerade, das Ergebnis sei „durch Manipulation zustande gekommen". Sie verweisen auf die SMS.
+SELIN: Die Bewegung Heimat erklärt gerade, das Ergebnis sei „durch Manipulation zustande gekommen". Sie verweist auf die SMS.
 > 베궁 하이마트가 방금 결과가 '조작으로 만들어졌다'고 발표했어. 그 문자를 근거로 들고 있어.
 TOBIAS: Die SMS sollte Menschen vom Wählen abhalten. Und am Ende haben mehr Menschen gewählt als je zuvor. Das ist das Gegenteil von Manipulation.
 > 그 문자는 사람들이 투표하지 못하게 하려던 거잖아. 그런데 결국 그 어느 때보다 많은 사람이 투표했어. 그건 조작의 정반대야.
@@ -124,7 +124,7 @@ REUTER: Frau Sommer. Ich gratuliere Ihnen. Knapp, aber eindeutig. Sie sind die s
 > 조머 후보님. 축하드립니다. 아슬아슬하지만 분명합니다. 당신이 제1당입니다.
 HENRIKE: Danke, Herr Reuter. Sie haben einen fairen Wahlkampf geführt. Bis auf ein paar Tage.
 > 고맙습니다, 로이터 후보님. 공정한 선거전을 치르셨어요. 며칠만 빼면요.
-REUTER: Ich weiß, welche Tage Sie meinen. Ich habe dafür die Verantwortung. Darüber reden wir, wenn wir uns sehen. Und ich denke, wir sollten uns sehen. Bald.
+REUTER: Ich weiß, welche Tage Sie meinen. Dafür trage ich die Verantwortung. Darüber reden wir, wenn wir uns sehen. Und ich denke, wir sollten uns sehen. Bald.
 > 어느 며칠을 말씀하시는지 압니다. 그건 제 책임입니다. 만나면 그 얘기를 하죠. 그리고 우리는 만나야 할 것 같습니다. 곧.
 HENRIKE: Sie bieten Gespräche an?
 > 대화를 제안하시는 건가요?
@@ -160,8 +160,8 @@ KATHARINA: Ich denke, dass du die Antwort schon weißt. Und dass du Angst davor 
 > 넌 이미 답을 알고 있고, 그게 두렵다고 생각해.
 HENRIKE: Ja. Ich habe Angst. Nicht vor Reuter. Vor der Frage, ob ich das kann. Ein Land mit vierundachtzig Millionen Menschen. Mit einem Partner, der mich bis heute Abend bekämpft hat.
 > 응. 두려워. 로이터가 아니라. 내가 이걸 할 수 있을까 하는 질문이. 8천4백만 명의 나라. 오늘 저녁까지 나랑 싸우던 파트너와 함께.
-TOBIAS: Sie haben in Hessen mit einer Stimme Mehrheit regiert. Mit zwei Partnern, die sich gehasst haben. Das hier sind siebzig Stimmen. Mit einem Partner, der Sie im Fernsehen respektiert hat.
-> 헤센에선 한 표 과반으로 통치하셨잖아요. 서로 미워하는 파트너 둘과 함께. 이번엔 일흔 표예요. 텔레비전에서 후보님을 존중했던 파트너 하나와.
+TOBIAS: Sie haben in Hessen mit einer Stimme Mehrheit regiert. Mit zwei Partnern, die sich gehasst haben. Das hier sind über sechzig Stimmen. Mit einem Partner, der Sie im Fernsehen respektiert hat.
+> 헤센에선 한 표 과반으로 통치하셨잖아요. 서로 미워하는 파트너 둘과 함께. 이번엔 예순 표가 넘어요. 텔레비전에서 후보님을 존중했던 파트너 하나와.
 HENRIKE: Das klingt bei Ihnen immer so einfach, Herr Wendt.
 > 벤트 씨가 말하면 늘 참 쉽게 들려요.
 TOBIAS: Es ist nicht einfach. Es ist nur ausgerechnet.
@@ -186,7 +186,7 @@ TOBIAS: Hundertzweiundneunzig Sitze für uns. Hundertneunundachtzig für Reuter.
 > 우리 192석. 로이터 189석. 합쳐서 381석. 확실한 과반.
 UTE: Null Komma vier Prozent. Det sind ungefähr hundertachtzigtausend Menschen. Ein Stadion und ein bisschen.
 > 0.4퍼센트. 그게 대략 18만 명이야. 축구장 하나하고 조금 더.
-KATHARINA: Hundertachtzigtausend. Ungefähr so viele Türen hat Selin in Neukölln nicht geklingelt. Aber fast.
+KATHARINA: Hundertachtzigtausend. An ungefähr so vielen Türen hat Selin in Neukölln nicht geklingelt. Aber fast.
 > 18만. 셀린이 노이쾰른에서 그만큼 초인종을 누르진 않았지. 하지만 거의.
 
 ## 해결·설득 — EIN MANDAT
@@ -238,8 +238,8 @@ KRÖGER: Katharina, Kröger hier, aus Spandau. Wollte nur sagen: Glückwunsch. U
 > 카타리나, 슈판다우의 크뢰거야. 그냥 축하한다고. 그리고 공장 아직 돌아가. 계약엔 5년이었는데, 이제 6년째야. 그때 너희가 범인이 아니라 해법을 찾자고 했잖아. 맞는 말이었어. 또 보자.
 CLARA: Katharina, Clara. Mein Vater hätte heute Abend gesagt: Endlich jemand, der rechnet, bevor er redet. Und dann hätte er sich geärgert, dass es keine Ebersbach war. Ich bin stolz auf euch. Ruf mich an, wenn du wieder in Hanau bist.
 > 카타리나, 클라라야. 우리 아버지라면 오늘 밤 이렇게 말했을 거야. 드디어 말하기 전에 계산하는 사람이 나왔군. 그러고는 그게 에버스바흐 집안 사람이 아니라서 짜증 냈겠지. 너희가 자랑스러워. 하나우 오면 전화해.
-PAUL: Katharina, Paul. Glückwunsch aus Frankfurt. Kurze Info: Wir haben drei neue Mandate. Eines davon ist die Prüfung des Sondervermögens im Bund. Ausgeschrieben, ordentlich, mit Schwellenwert. Ich habe gesagt, wir übernehmen es nur, wenn du zurückkommst. Komm zurück.
-> 카타리나, 폴이야. 프랑크푸르트에서 축하해. 짧게 알릴게. 새 수임 건이 세 개 들어왔어. 그중 하나가 연방 특별기금 감사야. 공개 입찰로, 정식으로, 기준 금액까지 맞춰서. 네가 돌아오면 맡겠다고 했어. 돌아와.
+PAUL: Katharina, Paul. Glückwunsch aus Frankfurt. Kurze Info: Wir haben drei neue Mandate. Eines davon ist die Prüfung des Sondervermögens im Bund. Ausgeschrieben, ordentlich, oberhalb des EU-Schwellenwerts. Ich habe gesagt, wir übernehmen es nur, wenn du zurückkommst. Komm zurück.
+> 카타리나, 폴이야. 프랑크푸르트에서 축하해. 짧게 알릴게. 새 수임 건이 세 개 들어왔어. 그중 하나가 연방 특별기금 감사야. 공개 입찰로, 정식으로, EU 기준 금액을 넘는 규모로. 네가 돌아오면 맡겠다고 했어. 돌아와.
 LORENZ: Katharina. Ich gratuliere. Du hast gewonnen, und ich habe etwas gelernt. Für mich ein schlechtes Geschäft, für das Land ein gutes. Wenn du irgendwann einen Gegner brauchst, der dich besser macht, weißt du, wo du mich findest. Gute Nacht.
 > 카타리나. 축하해. 너는 이겼고, 나는 뭔가를 배웠어. 나한텐 나쁜 거래고, 나라한텐 좋은 거래지. 언젠가 너를 더 낫게 만들 상대가 필요하면, 내가 어디 있는지 알 거야. 잘 자.
 KATHARINA: Gute Nacht, Jan-Hendrik.
@@ -262,8 +262,8 @@ HANA: Frau Aydın! Ich habe Ihre Analysen aus dem Wahlkampf gelesen. Alle. Auch 
 > 아이든 씨! 선거 때 분석 자료 다 읽었어요. 전부요. 부록까지요.
 SELIN: Dann sind Sie die Zweite, die die Anhänge liest. Der Erste ist jetzt Staatssekretär im Finanzministerium und schickt mir jeden Morgen um sechs eine Zahl, die nicht stimmt. — Kommen Sie, wir trinken einen Kaffee, und ich erkläre Ihnen den Plan für die erste Woche.
 > 그럼 부록을 읽은 두 번째 사람이네요. 첫 번째 사람은 지금 재무부 차관인데, 매일 아침 여섯 시에 틀린 숫자를 하나씩 보내와요. — 가요, 커피 한잔하면서 첫 주 계획을 설명해 드릴게요.
-KATHARINA: Guten Morgen, Frau Becker. Katharina Brandt. Ich muss um eins in Berlin beim Bundesrechnungshof sein. Nur ein Rat für den ersten Tag: Lassen Sie sich von Frau Aydın nicht alles erklären. Fragen Sie.
-> 좋은 아침이에요, 베커 씨. 카타리나 브란트예요. 한 시까지 베를린 연방감사원에 가야 해서요. 첫날 조언 하나만 할게요. 아이든 씨가 다 설명하게 두지 마세요. 질문하세요.
+KATHARINA: Guten Morgen, Frau Becker. Katharina Brandt. Ich muss um eins in Bonn beim Bundesrechnungshof sein. Nur ein Rat für den ersten Tag: Lassen Sie sich von Frau Aydın nicht alles erklären. Fragen Sie.
+> 좋은 아침이에요, 베커 씨. 카타리나 브란트예요. 한 시까지 본의 연방감사원에 가야 해서요. 첫날 조언 하나만 할게요. 아이든 씨가 다 설명하게 두지 마세요. 질문하세요.
 HANA: Dann frage ich gleich. Warum heißt die erste Akte auf meinem Tisch „Mandat"?
 > 그럼 바로 질문할게요. 제 책상 위 첫 번째 파일 이름이 왜 '위임'이에요?
 SELIN: Weil jeder Auftrag hier eins ist. Ein Kunde, ein Land, eine Wählerin — sie vertrauen uns etwas an, für eine Zeit, und wir müssen es jeden Tag zurückverdienen. Das gilt für uns. Und für die Kanzlerin zuerst. Wir haben mit ihr eine Katze namens Adenauer aus dem Hochwasser getragen. Danach sagt man sich die Wahrheit.
