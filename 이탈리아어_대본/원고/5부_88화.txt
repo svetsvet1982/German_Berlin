@@ -11,7 +11,7 @@
 @cast FERRARO | 시공사 현장 소장, 지붕을 약속한 날 끝낸 사람, 50대
 @cast SETTIMIO | 3층, 첫 세입자, 84세
 @cast ELISA | 1층, 협동조합 이사(회계), 생후 8일 된 안나의 엄마, 34세
-@note 지붕은 5월 22일에 끝났다. 하지만 페라로는 옥상 안뜰 쪽 경사면 끝에 기와 한 장을 일부러 비워 두었다. 2127년에 열릴 병을 넣을 자리. 협동조합은 병을 안나가 태어날 때까지 기다리기로 했다. 그리고 6월의 마지막 일요일, '건물 전체 잔치(festa per tutto il palazzo)'. 오후 네 시부터 일곱 시까지 모든 집이 문을 연다. 동네 누구라도 들어와 계단을 오르고, 문 안을 들여다볼 수 있다. 해가 질 때 옥상에서 병을 봉한다.
+@note 지붕은 5월 21일에 끝났다. 하지만 페라로는 옥상 안뜰 쪽 경사면 끝에 기와 한 장을 일부러 비워 두었다. 2127년에 열릴 병을 넣을 자리. 협동조합은 병을 안나가 태어날 때까지 기다리기로 했다. 그리고 6월의 마지막 일요일, '건물 전체 잔치(festa per tutto il palazzo)'. 오후 네 시부터 일곱 시까지 모든 집이 문을 연다. 동네 누구라도 들어와 계단을 오르고, 문 안을 들여다볼 수 있다. 해가 질 때 옥상에서 병을 봉한다.
 
 # 장면 1 — IL PROGRAMMA
 > 오전 9시. 바. 일요일. 프랑코가 칠판에 프로그램을 쓰고, 로레다나가 그 앞에 서서 글자 하나하나를 손가락으로 짚어 본다 || 오전 9시. 바. 일요일. 프랑코가 칠판에 프로그램을 쓰고, 로레다나가 그 앞에 서서 글자 하나하나를 손가락으로 짚어 본다
@@ -81,7 +81,7 @@ FERRARO: Quello dei tetti. Ero io. Secondo da sinistra. In piedi. Con il maglion
 > 로레다나가 사진을 들어 옆으로 비스듬히 눈에 가져간다. 오래 || 로레다나가 사진을 들어 옆으로 비스듬히 눈에 가져간다. 오래
 LOREDANA: ... Massimiliano. Massimiliano Ferraro. Il bambino dei tetti. Lei è... Lei mi ha rifatto il tetto. Il bambino della nota ha rifatto il tetto della maestra. || … 마시밀리아노. 마시밀리아노 페라로. 지붕 그리던 아이. 당신이… 당신이 내 지붕을 다시 했네. 벌점 받은 아이가 선생님 지붕을 다시 했어.
 FERRARO: Non volevo dirglielo. A maggio. Avevo paura che lei mi desse un'altra nota. Per i ritardi. || 말씀 안 드리려고 했어요. 5월에. 또 벌점 주실까 봐 무서웠어요. 늦었다고.
-LOREDANA: Non ha fatto ritardi. Il ventidue maggio. Senza «circa». È la prima volta che lei mi consegna un compito in orario. In quarantatré anni. || 안 늦었잖아. 5월 22일. «대략» 없이. 당신이 나한테 숙제를 제때 낸 건 처음이네. 43년 만에.
+LOREDANA: Non ha fatto ritardi. Il ventuno maggio. Un giorno prima. Senza «circa». È la prima volta che lei mi consegna un compito in orario. In quarantatré anni. || 안 늦었잖아. 5월 21일. 하루 일찍. «대략» 없이. 당신이 나한테 숙제를 제때 낸 건 처음이네. 43년 만에.
 FRANCO: Allora, signora? Uno o due biscotti? Si è riconosciuto. || 그럼, 로레다나 씨? 비스킷 하나예요, 두 개예요? 자기를 알아봤잖아요.
 LOREDANA: Tre. Uno perché si è riconosciuto. Uno per il tetto. E uno per la nota. Gliela tolgo. Adesso. Ufficialmente. Massimiliano, la nota del millenovecentottantaquattro è annullata. || 세 개. 하나는 알아봐서. 하나는 지붕 값. 그리고 하나는 벌점 값. 취소해 줄게. 지금. 공식적으로. 마시밀리아노, 1984년 벌점은 무효야.
 FERRARO: Signora maestra. Posso dirle una cosa? Ho fatto il geometra perché lei ha smesso di mettermi le note. Mio padre voleva che facessi il tettaiolo come lui. Lei ha detto a mia madre, al colloquio: «Il ragazzo disegna i tetti come se ci abitasse sopra. Lo faccia studiare». Mia madre me l'ha detto vent'anni dopo. || 선생님. 하나 말씀드려도 돼요? 제가 측량 기사가 된 건 선생님이 벌점을 그만 주셔서예요. 아버지는 자기처럼 지붕장이 되길 바라셨어요. 선생님이 학부모 면담 때 우리 엄마한테 그러셨대요. «이 애는 지붕 위에 사는 것처럼 지붕을 그려요. 공부시키세요». 엄마가 20년 뒤에 말해 줬어요.

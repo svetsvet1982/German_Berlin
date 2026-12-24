@@ -5,13 +5,13 @@
 @ko 여기 누가 대장이야?
 @where 비아 델 칸토네 7번지 현관과 2층 / 바 일 칸토네(첫 정기 총회) / 2층 계단참
 @level B2~C1
-@setting 4월 1일 수요일 오전 / 4월 4일 토요일 저녁 6시~밤 10시
+@setting 4월 1일 목요일 오전 / 4월 4일 일요일 저녁 6시~밤 10시
 @cast NADIA | 협동조합 부이사장, 40세
 @cast LOREDANA | 2층 세입자, 은퇴한 초등 교사, 66세
 @cast PINA | 2층으로 돌아온 세입자, 리타의 어머니, 81세
 @cast ELISA | 협동조합 이사(회계), 약사, 임신 28주, 33세
 @cast FRANCO | 협동조합 이사장, 62세
-@note 4월 1일, 피나 파브리가 52년을 살다 '거주 안 함'으로 쫓겨났던 2층 집으로 돌아온다. 같은 날 아침 시모네는 베를린행 비행기를 탔다. 그리고 4월 4일 토요일, 소유주가 된 뒤 첫 '평범한' 정기 총회. 안건은 시시해 보인다. 계단 청소, 옥상 빨래, 현관 자전거. 나디아는 줄리아의 말을 떠올린다. "적 없는 협동조합은 싸울 거야."
+@note 4월 1일, 피나 파브리가 52년을 살다 '거주 안 함'으로 쫓겨났던 2층 집으로 돌아온다. 같은 날 아침 시모네는 베를린행 비행기를 탔다. 그리고 4월 4일 일요일, 소유주가 된 뒤 첫 '평범한' 정기 총회. 안건은 시시해 보인다. 계단 청소, 옥상 빨래, 현관 자전거. 나디아는 줄리아의 말을 떠올린다. "적 없는 협동조합은 싸울 거야."
 
 # 장면 1 — IL RITORNO DI PINA
 > 4월 1일 오전 10시. 현관. 리타가 작은 여행 가방 두 개를 내려놓는다. 지팡이를 짚은 할머니가 우편함 앞에 멈춰 선다 || 4월 1일 오전 10시. 현관. 리타가 작은 여행 가방 두 개를 내려놓는다. 지팡이를 짚은 할머니가 우편함 앞에 멈춰 선다
@@ -50,7 +50,7 @@ PINA: ... Loredana. Hai scritto un articolo per me? || … 로레다나. 나 때
 LOREDANA: Ho scritto un articolo per chiunque. Ma pensavo a te. È il mestiere della maestra. Scrivere per tutti pensando a uno. || 누구를 위해서든 쓴 거야. 근데 언니 생각하면서 썼지. 그게 선생 일이야. 한 사람을 생각하면서 모두를 위해 쓰는 거.
 
 # 장면 3 — L'ORDINE DEL GIORNO
-> 4월 4일 토요일 저녁 6시. 바. 첫 정기 총회. 칠판에 안건 다섯 개. 조합원 열네 명, 피나 포함 열다섯. 시모네는 베를린에서 아직 안 왔다 || 4월 4일 토요일 저녁 6시. 바. 첫 정기 총회. 칠판에 안건 다섯 개. 조합원 열네 명, 피나 포함 열다섯. 시모네는 베를린에서 아직 안 왔다
+> 4월 4일 일요일 저녁 6시. 바. 첫 정기 총회. 칠판에 안건 다섯 개. 조합원 열네 명, 피나 포함 열다섯. 시모네는 베를린에서 아직 안 왔다 || 4월 4일 일요일 저녁 6시. 바. 첫 정기 총회. 칠판에 안건 다섯 개. 조합원 열네 명, 피나 포함 열다섯. 시모네는 베를린에서 아직 안 왔다
 NADIA: Buonasera. Prima assemblea ordinaria della Cooperativa Il Cantone. Da proprietari. Ordine del giorno: uno, pulizia delle scale. Due, il bucato sul lastrico solare. Tre, le biciclette nell'androne. Quattro, gli orari di silenzio. Cinque, varie. || 안녕하세요. 협동조합 일 칸토네 첫 정기 총회. 소유자로서. 안건: 하나, 계단 청소. 둘, 옥상 빨래. 셋, 현관 자전거. 넷, 정숙 시간. 다섯, 기타.
 FRANCO: Sembra facile. Dopo un fondo immobiliare, le scale sono niente. || 쉬워 보이네. 부동산 펀드 다음에 계단쯤이야.
 LOREDANA: Franco, non hai mai fatto una riunione di condominio. Il fondo era più facile. Il fondo era uno. Qui siamo quindici. || 프랑코, 넌 공동 주택 회의를 한 번도 안 해 봤구나. 펀드가 더 쉬웠어. 펀드는 하나였잖아. 여긴 열다섯 명이야.

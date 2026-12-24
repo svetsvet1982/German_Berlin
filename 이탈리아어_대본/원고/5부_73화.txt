@@ -5,7 +5,7 @@
 @ko 대답
 @where 바 일 칸토네 / 2층과 3층 사이 계단 / 베를린(화상) / 이튿날 아침의 바
 @level B2~C1
-@setting 3월 30일 월요일 밤 11시 58분~3월 31일 화요일 아침 7시
+@setting 3월 30일 화요일 밤 11시 58분~3월 31일 수요일 아침 7시
 @cast FRANCO | 바 주인, 협동조합 이사장, 61세
 @cast NADIA | 협동조합 부이사장, 40세
 @cast SABATINI | 협동조합 측 변호사, 엘레나, 54세
@@ -98,8 +98,8 @@ FRANCO: ... Non me l'aveva mai detto. Che sua madre ha abitato nella casa dei So
 SETTIMIO: Dopo la guerra si è spostata al secondo. Perché era più grande. E perché nessuno tornava. Ci è stata fino al settantotto. Io sono rimasto al terzo. Con Teresa. Poi al secondo sono venuti altri. E nell'ottantaquattro Loredana. || 전쟁 끝나고 2층으로 옮기셨어. 더 넓었고. 아무도 돌아오지 않았으니까. 78년까지 거기 계셨지. 난 3층에 남았고. 테레사랑. 그다음 2층엔 다른 사람들이 왔다가. 84년에 로레다나가 왔지.
 FRANCO: Per questo la chiave. Per questo l'ha tenuta. || 그래서 열쇠를. 그래서 간직하신 거군요.
 SETTIMIO: Mia madre diceva: «Abitiamo nella casa di qualcuno che deve tornare. Teniamola pulita». Per trentaquattro anni l'ha tenuta pulita. Per qualcuno che non è mai tornato. || 어머니가 그러셨지. «우린 돌아와야 할 누군가의 집에 사는 거야. 깨끗하게 지키자». 34년 동안 깨끗하게 지키셨어. 끝내 돌아오지 않은 누군가를 위해.
-FRANCO: Rachele. || 라헬레.
-SETTIMIO: Rachele. Forse. Se il museo trova qualcuno... domani il palazzo è nostro. Ma la casa del secondo piano... in un certo senso... non sarà mai solo nostra. || 라헬레. 어쩌면. 박물관이 누군가를 찾으면… 내일 건물은 우리 거야. 근데 2층 집은… 어떤 의미에선… 절대 우리만의 것이 아닐 거야.
+FRANCO: Rachele. || 라켈레.
+SETTIMIO: Rachele. Forse. Se il museo trova qualcuno... domani il palazzo è nostro. Ma la casa del secondo piano... in un certo senso... non sarà mai solo nostra. || 라켈레. 어쩌면. 박물관이 누군가를 찾으면… 내일 건물은 우리 거야. 근데 2층 집은… 어떤 의미에선… 절대 우리만의 것이 아닐 거야.
 FRANCO: Allora la teniamo pulita. Come sua madre. || 그럼 깨끗하게 지키죠. 영감님 어머님처럼.
 SETTIMIO: È proprio questo. Una cooperativa a proprietà indivisa. Nessuno la possiede. Tutti la custodiscono. Mia madre l'aveva capito nel quarantaquattro. Senza statuto. || 바로 그거야. 나눌 수 없는 공동 소유 협동조합. 아무도 소유하지 않아. 다들 지키지. 우리 어머니는 44년에 그걸 알았어. 정관도 없이.
 FRANCO: Sua madre. E Anna. E la madre di Lecce. Tutte madri, Sor Settimio. Le madri l'avevano capito prima di tutti. || 영감님 어머님. 그리고 안나. 그리고 레체의 어머니. 다 어머니들이에요, 영감님. 어머니들은 누구보다 먼저 알았네요.
@@ -132,7 +132,7 @@ NADIA: Buonanotte, consulente di Berlino. Torna presto. Anche solo per caso. || 
 GIULIA: Per caso. Certo. Sessanta euro. || 그냥. 그렇지. 60유로.
 
 # 장면 6 — ALLE SETTE
-> 3월 31일 화요일 아침 6시 55분. 프랑코가 셔터를 올린다. 평소처럼. 마흔한 개 전구는 꺼져 있다. 칠판엔 어젯밤 누군가 쓴 글씨: «Il trentuno si firma» || 3월 31일 화요일 아침 6시 55분. 프랑코가 셔터를 올린다. 평소처럼. 마흔한 개 전구는 꺼져 있다. 칠판엔 어젯밤 누군가 쓴 글씨: «Il trentuno si firma»
+> 3월 31일 수요일 아침 6시 55분. 프랑코가 셔터를 올린다. 평소처럼. 마흔한 개 전구는 꺼져 있다. 칠판엔 어젯밤 누군가 쓴 글씨: «Il trentuno si firma» || 3월 31일 수요일 아침 6시 55분. 프랑코가 셔터를 올린다. 평소처럼. 마흔한 개 전구는 꺼져 있다. 칠판엔 어젯밤 누군가 쓴 글씨: «Il trentuno si firma»
 SETTIMIO: Buongiorno. Il solito. || 안녕. 늘 먹던 걸로.
 FRANCO: Il solito. Macchiato. Cornetto semplice. Sette e zero zero. Come ogni giorno. || 늘 드시던 걸로. 마키아토. 기본 코르네토. 7시 정각. 매일처럼.
 SETTIMIO: Come ogni giorno. Anche oggi che compriamo un palazzo. || 매일처럼. 우리가 건물 사는 오늘도.

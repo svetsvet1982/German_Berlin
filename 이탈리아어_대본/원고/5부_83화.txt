@@ -5,13 +5,13 @@
 @ko 이사
 @where 오스티엔세 셰어하우스 / 비아 델 칸토네 7번지 계단 / 4층 교수의 집 / 작은 테라스
 @level B2~C1
-@setting 5월 23일 토요일 오전 8시~밤 11시
+@setting 5월 22일 토요일 오전 8시~밤 11시
 @cast DAVIDE | 카피라이터, 6월부터 레가쿠프 홍보 담당, 27세
 @cast GIACOMO | 다비데의 오스티엔세 룸메이트, 프로그래머, 29세
 @cast RICCARDO | 시모네 수리점 견습생, 트럭 운전, 21세
 @cast SIMONE | 1층 스쿠터·자전거 수리공, 31세
 @cast NADIA | 4층 이웃, 협동조합 부이사장, 40세
-@note 지붕 공사는 5월 22일 금요일 오후 5시에 끝났다. '대략' 없이. 페라로는 약속을 지켰다. 그다음 날 아침, 다비데가 이사한다. 오스티엔세의 방 셋 셰어하우스에서 테스타초 4층, 재작년 성탄절에 세상을 떠난 교수가 살던 집으로. 상자 열한 개, 전자 드럼 하나, 할머니의 빨간 털실 속옷 한 벌. 트럭은 또다시 'ATAC 기사 친구의 처남' 것. 운전은 리카르도.
+@note 지붕 공사는 5월 21일 금요일 오후 5시에 끝났다. 기한보다 하루 먼저, '대략' 없이. 페라로는 약속을 지켰다. 그다음 날 아침, 다비데가 이사한다. 오스티엔세의 방 셋 셰어하우스에서 테스타초 4층, 재작년 성탄절에 세상을 떠난 교수가 살던 집으로. 상자 열한 개, 전자 드럼 하나, 할머니의 빨간 털실 속옷 한 벌. 트럭은 또다시 'ATAC 기사 친구의 처남' 것. 운전은 리카르도.
 
 # 장면 1 — LE REGOLE DI GIACOMO
 > 오전 8시. 오스티엔세 비아 조반니 다 엠폴리 4층. 다비데의 방은 상자로 가득하다. 자코모가 냉장고 문에 붙은 규칙표를 떼어 든다 || 오전 8시. 오스티엔세 비아 조반니 다 엠폴리 4층. 다비데의 방은 상자로 가득하다. 자코모가 냉장고 문에 붙은 규칙표를 떼어 든다
@@ -136,7 +136,7 @@ DAVIDE: Lo so. È di tutti. Per questo è la prima porta che sento mia. || 알�
 NADIA: Questa frase. Scrivila. Per la Legacoop. Per il primo comunicato. Il primo giugno. || 그 문장. 적어 둬. 레가쿠프용으로. 첫 보도자료에. 6월 1일에.
 DAVIDE: «La prima porta che sento mia è di tutti». Troppo lunga. Per un comunicato. || «처음으로 내 것 같은 문은 모두의 것이다». 너무 길어요. 보도자료로는.
 NADIA: Allora accorciala. Sei un copywriter. || 그럼 줄여. 카피라이터잖아.
-DAVIDE: «Casa mia. Di tutti». Tre parole. Con il punto in mezzo. || «내 집. 모두의». 세 단어. 가운데 마침표 하나.
+DAVIDE: «Casa mia. Di tutti». Quattro parole. Con il punto in mezzo. || «내 집. 모두의». 네 단어. 가운데 마침표 하나.
 NADIA: Il professore avrebbe detto che è latino. Corto e con il verbo sottinteso. || 교수님이라면 라틴어 같다고 하셨을 거야. 짧고 동사는 생략하고.
 DAVIDE: Allora domani gli chiedo il permesso. Al gradino. Lo calpesto. Se canta, è un sì. || 그럼 내일 허락받을게요. 계단한테. 밟아서. 노래하면 승낙이에요.
 NADIA: Canta sempre. È un gradino ottimista. Come Franco. || 늘 노래해. 낙천적인 계단이거든. 프랑코 씨처럼.
@@ -155,7 +155,7 @@ DAVIDE: Nonna, la vicina dice che le mutande di lana sono arrivate. Intatte. Son
 > 할머니가 뭐라고 길게 말한다. 다비데가 웃는다 || 할머니가 뭐라고 길게 말한다. 다비데가 웃는다
 NADIA: (dal muro) Cosa ha detto? || (벽 너머로) 뭐라셔?
 DAVIDE: Ha detto: «Brava la vicina. Sposatela». || «그 이웃 착하구나. 결혼해라» 그러셨어요.
-NADIA: (dal muro) Dille che ho quarant'anni, un figlio di quattordici, un esame di latino e la vicepresidenza di una cooperativa. Non ho tempo per sposarmi. Ma la ringrazio. || (벽 너머로) 나 마흔 살이고, 열네 살 아들 있고, 라틴어 시험 있고, 협동조합 부이사장이라고 전해. 결혼할 시간 없어. 근데 감사하다고.
+NADIA: (dal muro) Dille che ho quarant'anni, un figlio di quasi quattordici, un esame di latino e la vicepresidenza di una cooperativa. Non ho tempo per sposarmi. Ma la ringrazio. || (벽 너머로) 나 마흔 살이고, 곧 열네 살 되는 아들 있고, 라틴어 시험 있고, 협동조합 부이사장이라고 전해. 결혼할 시간 없어. 근데 감사하다고.
 DAVIDE: Nonna, la vicina ringrazia. Ma è impegnata. Con la cooperativa. ... Sì, nonna. La cooperativa è come un marito. Ma con più riunioni. || 할머니, 이웃이 감사하대요. 근데 바쁘대요. 협동조합 때문에. … 네, 할머니. 협동조합은 남편 같은 거예요. 회의가 더 많을 뿐.
 > 벽 너머에서 두 번의 노크 || 벽 너머에서 두 번의 노크
 NADIA: (dal muro) Due colpi. Una parola. Di' a tua nonna: «Salve». In latino. Vuol dire «stai bene». Ce l'ho sul quaderno. || (벽 너머로) 두 번. 단어 하나. 할머니께 전해. «살베». 라틴어로. «잘 지내»라는 뜻이야. 공책에 있어.

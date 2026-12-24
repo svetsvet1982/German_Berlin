@@ -45,7 +45,7 @@ RANIERI: Non ti scusare. Lo sapevo da giugno. Da quella mail sullo schermo condi
 GIULIA: Lo sapevi? E non hai detto niente? || 알고 있었어요? 근데 아무 말도 안 했어요?
 RANIERI: Ti ho detto una cosa. «Se resti, voglio che resti perché lo scegli». Ricordi? || 한 가지는 말했죠. «남는다면, 스스로 선택해서 남았으면 한다». 기억나요?
 GIULIA: Me lo ricordo. E io ho scelto di partire. || 기억해요. 그리고 나는 떠나기로 선택했어요.
-RANIERI: E io rispetto la scelta. Il preavviso è di quarantacinque giorni. Con le ferie che non hai mai preso... ne hai ventidue. Quindi il tuo ultimo giorno di lavoro vero è... il diciotto dicembre. || 그리고 난 그 선택을 존중해요. 예고 기간은 45일이에요. 한 번도 안 쓴 휴가가… 22일 있으니까. 그럼 실제 마지막 근무일은… 12월 18일이네요.
+RANIERI: E io rispetto la scelta. Il preavviso è di sessanta giorni. Con le ferie che non hai mai preso... ne hai ventidue. Quindi il tuo ultimo giorno di lavoro vero è... il diciotto dicembre. || 그리고 난 그 선택을 존중해요. 예고 기간은 60일이에요. 한 번도 안 쓴 휴가가… 22일 있으니까. 그럼 실제 마지막 근무일은… 12월 18일이네요.
 GIULIA: Il diciotto dicembre. Prima di Natale. || 12월 18일. 크리스마스 전.
 RANIERI: Prima di Natale. Così puoi passare il Natale con tuo padre. Prima di Berlino. || 크리스마스 전. 그럼 아버지랑 크리스마스를 보낼 수 있겠네요. 베를린 가기 전에.
 GIULIA: Con mio padre. Se mi parla ancora. Abbiamo litigato. Per questo. || 아빠랑. 아직 나랑 말을 한다면요. 우리 싸웠어요. 이것 때문에.
@@ -151,7 +151,7 @@ FEDERICA: Sette è un numero fortunato. A Napoli. Mia nonna lo diceva. || 7은 �
 GIULIA: Allora speriamo che tua nonna avesse ragione. || 그럼 언니 할머니 말이 맞았길 바라자.
 
 @points
-- 사직 화법: «Mi sono dimessa», «Ho premuto il bottone», «Il preavviso è di quarantacinque giorni», «il mio ultimo giorno di lavoro», «Volevo dirtelo io. Prima della notifica». 결정을 말하는 문장은 단정하게, 뒤에 붙는 망설임은 낮게.
+- 사직 화법: «Mi sono dimessa», «Ho premuto il bottone», «Il preavviso è di sessanta giorni», «il mio ultimo giorno di lavoro», «Volevo dirtelo io. Prima della notifica». 결정을 말하는 문장은 단정하게, 뒤에 붙는 망설임은 낮게.
 - 격려의 표현: «Brava. Adesso respira», «Copi te stesso. Si chiama crescere», «Ti dico solo che la porta resta aperta». 부드럽고 따뜻한 톤.
 - 후회와 망설임: «Mi dispiace. Non sapevo che...», «Ieri sera ero sicura... E adesso non lo so più», «Dipende dal giorno». 반과거(ero sicura, mi piaceva)와 현재(non lo so)의 대비.
 - 후회 표현: «Cosa rimpiangerò tra dieci anni?», «Non me ne pento. Ma ci penso», «Avrei dovuto andare a Bologna?»(조건법 과거), «Se avessi parlato prima con lui, adesso sarebbe più facile»(혼합 가정문).

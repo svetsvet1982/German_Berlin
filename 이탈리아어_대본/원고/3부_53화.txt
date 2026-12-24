@@ -45,7 +45,7 @@ LOREDANA: Lo immagino. Ma non lo so. E se lo sapessi, non lo direi. Certe storie
 SETTIMIO: Hai ragione. In questo palazzo si sa tutto. Ma certe cose si sanno in silenzio. || 네 말이 맞다. 이 건물에선 다 알지. 근데 어떤 건 조용히 아는 거야.
 LOREDANA: Guarda lo schermo. B quarantuno. Si va veloci, oggi. || 화면 보세요. B41. 오늘은 빨리 가네요.
 SETTIMIO: Si va veloci perché è mercoledì. Il lunedì è peggio. Il lunedì tutti hanno fatto qualcosa di stupido nel weekend. || 수요일이라 빨리 가는 거야. 월요일이 더 나빠. 월요일엔 다들 주말에 바보짓을 하고 오거든.
-LOREDANA: Come saltare dal divano a ottantatré anni? || 여든셋에 소파에서 벌떡 일어나는 거라든가요?
+LOREDANA: Come saltare dalla sedia del bar a ottantatré anni? || 여든셋에 바 의자에서 벌떡 일어나는 거라든가요?
 SETTIMIO: Quella non è una cosa stupida. È tifo. È diverso. || 그건 바보짓이 아니야. 응원이지. 그건 달라.
 LOREDANA: Per il menisco è uguale. || 반월상 연골한텐 똑같아요.
 
@@ -54,7 +54,7 @@ LOREDANA: Per il menisco è uguale. || 반월상 연골한텐 똑같아요.
 FERRI: Rinaldi Settimio? Prego, si accomodi. Lei è la figlia? || 리날디 세티미오 씨? 들어오세요, 앉으세요. 따님이세요?
 LOREDANA: No, sono la vicina. Ma faccio le veci della figlia. Il figlio è a Torino. || 아니요, 이웃이에요. 근데 딸 노릇 하는 중이에요. 아드님은 토리노에 있어요.
 FERRI: Va benissimo. A Roma i vicini sono parenti. Allora, signor Rinaldi. Mi racconti. Cosa è successo al ginocchio? || 아주 좋네요. 로마에선 이웃이 친척이죠. 자, 리날디 씨. 말씀해 보세요. 무릎이 어떻게 되셨어요?
-SETTIMIO: Il derby. Sono saltato dal divano. E ho sentito «crac». Come un grissino. || 더비. 소파에서 벌떡 일어났지. 그리고 «뚝» 소리가 났어. 그리시니처럼.
+SETTIMIO: Il derby. Sono saltato dalla sedia. Al bar. E ho sentito «crac». Come un grissino. || 더비. 바 의자에서 벌떡 일어났지. 그리고 «뚝» 소리가 났어. 그리시니처럼.
 FERRI: Un grissino. Molto preciso. Ha fatto qualche esame? || 그리시니요. 아주 정확하네요. 검사 받으신 거 있어요?
 LOREDANA: Sì, l'ecografia. Al Fatebenefratelli, all'Isola Tiberina. Gratis, per gli anziani. Ecco il referto. E la lettera del dottor Morelli. || 네, 초음파요. 티베리나 섬 파테베네프라텔리 병원에서요. 노인은 무료였어요. 여기 판독지요. 그리고 모렐리 선생님 소견서요.
 FERRI: Perfetto. Vedo che è organizzata. Allora... dall'ecografia e dalla visita: lesione del menisco mediale. E un'artrosi. Di grado moderato. Non è grave, per la sua età. || 완벽하네요. 준비를 잘하셨네요. 자… 초음파랑 진찰로 보면, 내측 반월상 연골 파열. 그리고 관절염이요. 중등도. 연세에 비하면 심하지 않아요.
@@ -156,7 +156,7 @@ FRANCO: E tuo figlio? Alessio? C'era, oggi? || 그리고 아들은? 알레시오
 TIZIANA: In ultima fila. Con Sofia. Non l'aveva mai sentita, questa storia. Aveva dodici anni. Si ricorda solo che un giorno abbiamo cambiato casa. Con due valigie. E che io piangevo e ridevo insieme. || 맨 뒷줄에. 소피아랑. 이 얘기 처음 들었어요. 그때 열두 살이었거든요. 어느 날 가방 두 개 들고 이사했다는 것만 기억해요. 그리고 제가 울면서 웃었다는 거.
 FRANCO: E cosa ti ha detto? || 그래서 뭐래?
 TIZIANA: Niente. Mi ha abbracciato. Poi ha detto: «Mà, domani ti insegno a guidare. Ho la patente da tre mesi». || 아무 말도요. 안아 줬어요. 그러고는 «엄마, 내일 운전 가르쳐 줄게. 나 면허 딴 지 석 달 됐어» 그러더라고요.
-FRANCO: Guidare? Tu? Dopo ventisette anni? || 운전? 네가? 27년 만에?
+FRANCO: Guidare? Tu? Dopo vent'anni? || 운전? 네가? 20년 만에?
 TIZIANA: Perché no? Non sono pericolosa. Non lo sono mai stata. Me l'hanno fatto credere. || 왜요? 저 위험한 사람 아니에요. 한 번도 그런 적 없어요. 그렇게 믿게 만든 거죠.
 FRANCO: Allora prendi la Panda. È vecchia, fa «tac tac tac». Ma è paziente. Come me. || 그럼 판다 가져가. 낡았고 «탁탁탁» 소리 나. 근데 참을성 있어. 나처럼.
 TIZIANA: La Panda di Franco. Con me al volante. Testaccio non è pronta. || 프랑코 씨 판다. 제가 운전대 잡고. 테스타초가 아직 준비가 안 됐어요.

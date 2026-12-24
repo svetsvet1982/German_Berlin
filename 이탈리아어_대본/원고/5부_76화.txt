@@ -5,7 +5,7 @@
 @ko 지붕 위의 패널
 @where 1층 엘리사와 마르코의 집 / 건물 옥상 / 산 미켈레 거리의 문화재 감독청 사무실
 @level B2~C1
-@setting 4월 7일 화요일 밤 / 4월 9일 목요일 오전
+@setting 4월 7일 수요일 밤 / 4월 9일 금요일 오전
 @cast ELISA | 협동조합 이사(회계), 약사, 임신 28주, 33세
 @cast MARCO | 엘리사의 남편, IT 기술자, 조합원, 35세
 @cast RAHIM | 나디아의 아버지, 다카의 다리 기술자 출신, 68세
@@ -14,7 +14,7 @@
 @note 건물의 에너지 등급은 G. 카스텔라니가 보낸 9월 보고서엔 '지붕 전면 보수 필요, 15만 유로'라고 적혀 있다. 엘리사는 지붕을 고치는 김에 태양광 패널을 올리고, 동네와 함께 재생에너지 공동체(CER)를 만들자는 파일을 만들었다. 마르코는 숫자를 확인한다. 문제는 하나. 테스타초는 아우렐리아누스 성벽 안, 유네스코 세계유산 구역이다. 지붕에 무엇을 올리든 문화재 감독청의 허가가 필요하다. 이 회차의 수치와 절차는 극 중 설정이다.
 
 # 장면 1 — IL FILE DEL TETTO
-> 화요일 밤 9시. 1층 부엌. 엘리사가 소파에 다리를 올리고 노트북을 배 위에 얹었다. 마르코, 라힘, 나디아 || 화요일 밤 9시. 1층 부엌. 엘리사가 소파에 다리를 올리고 노트북을 배 위에 얹었다. 마르코, 라힘, 나디아
+> 수요일 밤 9시. 1층 부엌. 엘리사가 소파에 다리를 올리고 노트북을 배 위에 얹었다. 마르코, 라힘, 나디아 || 수요일 밤 9시. 1층 부엌. 엘리사가 소파에 다리를 올리고 노트북을 배 위에 얹었다. 마르코, 라힘, 나디아
 ELISA: Allora. «Tetto_Cantone_v3». Tre parti. Uno: il tetto va rifatto comunque. Perde da tre anni. Impermeabilizzazione, guaina, coppi rotti. Centocinquantamila. Due: se lo rifacciamo, possiamo mettere i pannelli solari. Tre: con i pannelli, possiamo fare una comunità energetica. Con il quartiere. || 자. «Tetto_Cantone_v3». 세 부분. 하나: 지붕은 어차피 다시 해야 해요. 3년째 새요. 방수, 방수막, 깨진 기와. 15만. 둘: 다시 하는 김에 태양광 패널을 올릴 수 있어요. 셋: 패널이 있으면 에너지 공동체를 만들 수 있어요. 동네랑.
 MARCO: Una comunità energetica. Spiegala a tuo padre, Nadia. Io la spiego male. Faccio l'informatico. Per me è un database con dei pannelli. || 에너지 공동체. 나디아 누나, 아버님께 설명해 드려요. 전 설명을 못해요. IT 하는 사람이라. 저한텐 패널 달린 데이터베이스예요.
 NADIA: Papà, funziona così. Noi produciamo energia sul tetto. Con il sole. Quella che non usiamo, la condividiamo con chi abita vicino. Il bar di fronte, la scuola di Samir, la parrocchia. Chi fa parte della comunità riceve un incentivo. Lo Stato paga l'energia condivisa. || 아빠, 이렇게 돼요. 우리가 지붕에서 에너지를 만들어요. 햇빛으로. 우리가 안 쓰는 건 근처 사는 사람들이랑 나눠요. 맞은편 바, 사미르 학교, 성당. 공동체에 들어온 사람들은 보조금을 받아요. 나눈 에너지만큼 국가가 돈을 줘요.
@@ -55,10 +55,10 @@ MARCO: Il rumore dei martelli è il rumore di un tetto che non perde più. È un
 ELISA: Lo dici tu, che lavori a Ostiense dalle otto alle sei. || 그건 오스티엔세에서 여덟 시부터 여섯 시까지 일하는 당신이니까 하는 말이지.
 RAHIM: E se la Soprintendenza dice no? A tutti e due? || 그럼 감독청이 둘 다 안 된다고 하면?
 ELISA: Allora rifacciamo il tetto. Con i coppi. Come nel millenovecentoventi. E restiamo in classe G. Con il sole che passa sopra di noi senza fermarsi. || 그럼 지붕만 고치죠. 기와로. 1920년처럼. 그리고 G 등급으로 남는 거예요. 햇빛은 우리 위를 그냥 지나가고.
-NADIA: Andiamo a chiedere. Giovedì. Di persona. Come con il Campidoglio. Le cose si chiedono a voce. || 물어보러 가요. 목요일에. 직접. 캄피돌리오 때처럼. 일은 말로 물어보는 거예요.
+NADIA: Andiamo a chiedere. Venerdì. Di persona. Come con il Campidoglio. Le cose si chiedono a voce. || 물어보러 가요. 금요일에. 직접. 캄피돌리오 때처럼. 일은 말로 물어보는 거예요.
 
 # 장면 3 — SUL TETTO
-> 수요일 오후 5시. 옥상. 안뜰 쪽 빨랫줄 두 개에 아기 우주복 대신 수건이 걸려 있다. 라힘이 줄자를 꺼내고, 마르코가 휴대폰 나침반을 켠다 || 수요일 오후 5시. 옥상. 안뜰 쪽 빨랫줄 두 개에 아기 우주복 대신 수건이 걸려 있다. 라힘이 줄자를 꺼내고, 마르코가 휴대폰 나침반을 켠다
+> 목요일 오후 5시. 옥상. 안뜰 쪽 빨랫줄 두 개에 아기 우주복 대신 수건이 걸려 있다. 라힘이 줄자를 꺼내고, 마르코가 휴대폰 나침반을 켠다 || 목요일 오후 5시. 옥상. 안뜰 쪽 빨랫줄 두 개에 아기 우주복 대신 수건이 걸려 있다. 라힘이 줄자를 꺼내고, 마르코가 휴대폰 나침반을 켠다
 RAHIM: La falda sul cortile guarda a sud. Sud-ovest. Trenta gradi di inclinazione. È perfetta. La migliore che si possa avere a Roma. || 안뜰 쪽 경사면이 남쪽을 보고 있어. 남서쪽. 경사 30도. 완벽해. 로마에서 가질 수 있는 최고야.
 MARCO: E dalla strada si vede? || 그럼 길에서 보여요?
 RAHIM: Dalla strada no. Il cortile è chiuso. Solo da dentro. E dalle finestre dei palazzi dietro. E... dal Monte dei Cocci. || 길에선 안 보여. 안뜰은 막혀 있으니까. 안에서만. 그리고 뒤쪽 건물 창문에서. 그리고… 몬테 데이 코치에서.
@@ -68,13 +68,13 @@ ELISA: Dal Monte dei Cocci si vedono centinaia di antenne paraboliche. Condizion
 RAHIM: Perché quelle sono state messe senza chiedere. Noi chiediamo. Chi chiede, riceve la risposta. Chi non chiede, riceve la multa. Dopo. Forse. || 그건 묻지도 않고 달았으니까. 우린 묻잖아. 묻는 사람은 대답을 받지. 안 묻는 사람은 벌금을 받고. 나중에. 아마도.
 MARCO: È ingiusto. || 불공평해요.
 RAHIM: È la burocrazia. È ingiusta in tutti i paesi. In Bangladesh è ingiusta e lenta. In Italia è ingiusta, lenta e bella. Per i vostri tetti. || 그게 관료제야. 어느 나라에서나 불공평해. 방글라데시에선 불공평하고 느리지. 이탈리아에선 불공평하고 느리고 아름답고. 너희 지붕 때문에.
-NADIA: Papà, sei sicuro che non vuoi venire giovedì? Alla Soprintendenza? Tu parli la loro lingua. La lingua dei muri. || 아빠, 목요일에 안 갈 거예요? 감독청에? 아빠는 그 사람들 언어를 하잖아요. 벽의 언어.
+NADIA: Papà, sei sicuro che non vuoi venire venerdì? Alla Soprintendenza? Tu parli la loro lingua. La lingua dei muri. || 아빠, 금요일에 안 갈 거예요? 감독청에? 아빠는 그 사람들 언어를 하잖아요. 벽의 언어.
 RAHIM: Io sono un negoziante, per l'Italia. Senza il timbro dell'albo. Ci vada Morganti. Lui ha il timbro. Io ho solo gli occhi. || 이탈리아한텐 난 가게 주인이야. 협회 도장 없는. 모르간티가 가야지. 그 사람은 도장이 있잖아. 난 눈만 있고.
 ELISA: Morganti è in Sardegna. Fino a maggio. Un ponte. Ironico, no? || 모르간티 씨는 사르데냐에 있어요. 5월까지. 다리 공사. 아이러니하죠?
 RAHIM: ... Un ponte. Allora vengo. Ma parlo solo se mi chiedono. E porto i disegni. Fatti a mano. Come a Dacca. || … 다리라. 그럼 갈게. 근데 물어볼 때만 말할 거야. 그리고 그림 가져갈게. 손으로 그린 거. 다카에서처럼.
 
 # 장면 4 — IN ATTESA
-> 목요일 오전 9시 40분. 감독청 복도. 나무 벤치. 엘리사가 배를 받치고 앉아 있다. 마르코는 노트북, 라힘은 둘둘 만 도면, 나디아는 공책 || 목요일 오전 9시 40분. 감독청 복도. 나무 벤치. 엘리사가 배를 받치고 앉아 있다. 마르코는 노트북, 라힘은 둘둘 만 도면, 나디아는 공책
+> 금요일 오전 9시 40분. 감독청 복도. 나무 벤치. 엘리사가 배를 받치고 앉아 있다. 마르코는 노트북, 라힘은 둘둘 만 도면, 나디아는 공책 || 금요일 오전 9시 40분. 감독청 복도. 나무 벤치. 엘리사가 배를 받치고 앉아 있다. 마르코는 노트북, 라힘은 둘둘 만 도면, 나디아는 공책
 MARCO: Ho stampato tutto. Tre copie. Il file di Elisa, la relazione di Castellani, le foto del tetto. E una simulazione dal Monte dei Cocci. Fatta con il drone di un collega. || 다 출력했어요. 세 부. 엘리사 파일, 카스텔라니 보고서, 지붕 사진. 그리고 몬테 데이 코치에서 본 시뮬레이션. 동료 드론으로 찍은 거.
 NADIA: Un drone? Sul Monte dei Cocci? È permesso? || 드론? 몬테 데이 코치에서? 그거 허가된 거야?
 MARCO: ... Non chiedere. || … 묻지 마요.
@@ -90,7 +90,7 @@ RAHIM: Te lo racconto dopo. Adesso ci chiamano. Senti. «Hossain». Hanno detto 
 NADIA: Hanno detto «Hossain». È anche il mio. || «호사인»이라고 했잖아요. 제 이름이기도 해요.
 RAHIM: Lo so. Ma per una volta faccio finta che sia il mio. Solo il mio. Ingegnere Hossain. || 알아. 근데 한 번만 내 거인 척할게. 내 것만. 엔지니어 호사인.
 # 장면 5 — LA SOPRINTENDENZA
-> 목요일 오전 10시. 산 미켈레 거리, 옛 산 미켈레 아 리파 건물 안 감독청 사무실. 높은 천장, 서류 더미, 창밖으로 테베레강. 건축가 리치가 안경 너머로 라힘의 손그림을 본다 || 목요일 오전 10시. 산 미켈레 거리, 옛 산 미켈레 아 리파 건물 안 감독청 사무실. 높은 천장, 서류 더미, 창밖으로 테베레강. 건축가 리치가 안경 너머로 라힘의 손그림을 본다
+> 금요일 오전 10시. 산 미켈레 거리, 옛 산 미켈레 아 리파 건물 안 감독청 사무실. 높은 천장, 서류 더미, 창밖으로 테베레강. 건축가 리치가 안경 너머로 라힘의 손그림을 본다 || 금요일 오전 10시. 산 미켈레 거리, 옛 산 미켈레 아 리파 건물 안 감독청 사무실. 높은 천장, 서류 더미, 창밖으로 테베레강. 건축가 리치가 안경 너머로 라힘의 손그림을 본다
 RICCI: Disegni a mano. Non ne vedo da quindici anni. Adesso arriva tutto in PDF. Con i render. Con le persone finte e gli alberi finti. || 손그림. 15년 만에 보네요. 요즘은 다 PDF로 와요. 렌더링이랑. 가짜 사람들, 가짜 나무들이랑.
 NADIA: Le persone finte le abbiamo già viste. In un dépliant. A novembre. Avevano messo una pianta sopra la crepa della camera di mio figlio. || 가짜 사람들은 이미 봤어요. 책자에서. 11월에. 우리 아들 방 금 간 자리에 화분을 그려 놨더라고요.
 RICCI: Via del Cantone sette? Il fondo che voleva frazionare? Me lo ricordo. Avevano chiesto un parere preliminare a gennaio. Per «suite storiche». Con lucernari sul tetto. Gli avevamo detto di no. Ancora prima della vostra perizia. || 비아 델 칸토네 7번지? 분할하려던 펀드? 기억나요. 1월에 사전 의견을 요청했었죠. «역사적 스위트룸»용으로. 지붕에 천창 내서. 안 된다고 했어요. 여러분 감정서보다도 먼저.
