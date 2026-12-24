@@ -24,7 +24,7 @@ Herr Nguyen: Derya! Du hast auch einen Termin? Um vier? Ich dachte, ich bin heut
 Derya: Um Viertel nach vier. Minh, wie war es bei dir? Du warst gerade drin, oder? Du siehst ziemlich entspannt aus. || 네 시 십오 분. 민, 너는 어땠어? 방금 들어갔다 나왔지? 꽤 편안해 보이네.
 Herr Nguyen: Ja. Linh ist sehr gut. Sie geht aufs Gymnasium. Ohne Probeunterricht. Frau Wagner hat gesagt, ihr Durchschnitt ist eins Komma acht. || 응. 린은 아주 잘한대. 김나지움에 갈 거래. 시험수업 없이. 바그너 선생님이 평균이 1.8이래.
 Derya: Eins Komma acht! Glückwunsch! Und Klassensprecherin ist sie auch. Du musst ja platzen vor Stolz. || 1.8! 축하해! 반장이기까지 하고. 자랑스러워서 터질 것 같겠다.
-Herr Nguyen: Ja. Sie hat Can geschlagen. Elf zu vierzehn. Ich hoffe, er ist nicht böse. Linh hatte danach fast ein schlechtes Gewissen. || 응. 잔을 이겼지. 11 대 14로. 잔이 화나지 않았으면 좋겠는데. 린은 그러고 나서 거의 미안해하더라.
+Herr Nguyen: Ja. Sie hat Can geschlagen. Vierzehn zu elf. Ich hoffe, er ist nicht böse. Linh hatte danach fast ein schlechtes Gewissen. || 응. 잔을 이겼지. 14 대 11로. 잔이 화나지 않았으면 좋겠는데. 린은 그러고 나서 거의 미안해하더라.
 Derya: Can? Er ist stolz auf sie. Er sagt: Linh ist die beste Klassensprecherin der Welt. Weil sie seinen Fußball gekauft hat. || 잔이? 린을 자랑스러워해. 린이 세상에서 제일 좋은 반장이래. 자기 축구공을 사 줬다고.
 Herr Nguyen: Der Fußball war von der Klassenkasse. Linh hat drei Wochen dafür gekämpft. Mit Frau Wagner. || 그 축구공은 학급비로 산 거야. 린이 바그너 선생님이랑 삼 주를 싸워서 얻어 냈지.
 Hüseyin: Guten Tag. Ich bin der Opa von Can. Hüseyin Yıldız. Sie sind der Vater von der Klassensprecherin? Ich habe schon viel von Ihrer Tochter gehört. || 안녕하세요. 잔 할아버지입니다. 휘세인 이을드즈예요. 반장 아버님이세요? 따님 얘기는 많이 들었습니다.
@@ -34,17 +34,17 @@ Herr Nguyen: Mein Vater hat das auch mit mir gemacht. In Hanoi. Mit dem Abakus. 
 Derya: Warum Glück? Hat Frau Wagner etwas gesagt? Jetzt machst du mich wirklich nervös, Minh. || 왜 행운이야? 바그너 선생님이 뭐라고 했어? 이제 진짜 긴장되잖아, 민.
 Herr Nguyen: Nein. Aber sie war sehr ernst heute. Sie hatte bei allen eine Mappe mit Zahlen. Bei mir war es gut. Aber sie hat zweimal geseufzt. Bei anderen Namen. || 아니. 그래도 오늘 표정이 아주 진지했어. 모든 학생 숫자가 적힌 서류철이 있었고. 나는 괜찮았지. 근데 다른 이름들 볼 때 두 번이나 한숨을 쉬더라.
 Derya: Zweimal geseufzt. Na toll. Genau das wollte ich vor meinem Termin hören. || 두 번이나 한숨을. 참 잘됐다. 상담 직전에 딱 듣고 싶던 말이네.
-Hüseyin: Ein Seufzer ist kein Urteil, Derya. In der Fabrik hat mein Meister jeden Tag geseufzt. Und ich war trotzdem der Schnellste. || 한숨이 판결은 아니야, 데르야. 공장에서 우리 반장은 매일 한숨을 쉬었어. 그래도 할아버지가 제일 빨랐지.
+Hüseyin: Ein Seufzer ist kein Urteil, Derya. In der Fabrik hat mein Meister jeden Tag geseufzt. Und ich war trotzdem der Schnellste. || 한숨이 판결은 아니야, 데르야. 공장에서 우리 반장은 매일 한숨을 쉬었어. 그래도 내가 제일 빨랐지.
 Herr Nguyen: Tschüss, ihr beiden. Und Derya? Wenn es schwierig wird: Ruf mich an. Linh kann Can helfen. Sie ist gut in Mathe. Und streng. || 잘 있어, 두 사람. 그리고 데르야? 어려워지면 전화해. 린이 잔을 도와줄 수 있어. 수학 잘하거든. 그리고 엄격하고.
 Derya: Danke, Minh. Ich glaube, Can mag lieber Dede als Linh. Beim Rechnen. Aber ich merke es mir trotzdem. || 고마워, 민. 계산할 땐 잔은 린보다 할아버지를 더 좋아할 것 같아. 그래도 기억해 둘게.
-Herr Nguyen: Das verstehe ich. Linh schimpft. Dede wahrscheinlich nicht. Bei mir zu Hause schimpft sie übrigens auch. || 이해해. 린은 혼내거든. 할아버님은 아마 안 그러실 거고. 참고로 린은 집에서 나한테도 혼내.
+Herr Nguyen: Das verstehe ich. Linh schimpft. Dede wahrscheinlich nicht. Bei mir zu Hause schimpft sie übrigens auch. || 이해해. 린은 혼내거든. 할아버님은 아마 안 그러실 거고. 참고로 린은 집에서 나한테도 잔소리해.
 ## Frau Wagner | 바그너 선생님
 Lea: Frau Yıldız? Bitte, kommen Sie herein. Und Sie sind … Herr Yıldız? Der Großvater? || 이을드즈 씨? 들어오세요. 그리고 이분은… 이을드즈 씨? 할아버님이시죠?
 Hüseyin: Guten Tag, Frau Lehrerin. Ich bin gekommen, weil mein Enkel mir alles erzählt. Aber nicht seine Noten. || 안녕하세요, 선생님. 손자가 저한테 모든 걸 얘기하는데 성적만은 안 얘기해서 왔습니다.
 Lea: Das kenne ich. Setzen Sie sich bitte. Frau Yıldız … Derya … ich weiß gar nicht, wie ich Sie hier nennen soll. || 그런 경우 많아요. 앉으세요. 이을드즈 씨… 데르야… 여기서는 뭐라고 불러야 할지 모르겠네요.
 Derya: Hier bin ich Frau Yıldız. Auf dem Dach war ich Derya. Wie Sie gesagt haben. Eine Superheldin mit zwei Namen. || 여기선 이을드즈예요. 옥상에선 데르야였고요. 선생님이 말씀하신 대로요. 이름이 두 개인 슈퍼 히어로처럼요.
 Lea: Gut. Dann bleibe ich Frau Wagner. Für eine halbe Stunde. Danach können wir wieder normal reden. || 좋아요. 그럼 저도 바그너 선생님으로 있을게요. 삼십 분 동안. 그다음엔 다시 편하게 얘기해요.
-Hüseyin: Sie sind die Frau von Paul, oder? Der junge Mann mit der Lampe? Er grüßt mich immer so freundlich auf der Straße. || 파울 그 젊은이 여자 친구시죠? 스탠드 가진 그 젊은이요? 길에서 늘 아주 친절하게 인사하더군요.
+Hüseyin: Sie sind die Freundin von Paul, oder? Der junge Mann mit der Lampe? Er grüßt mich immer so freundlich auf der Straße. || 파울 그 젊은이 여자 친구시죠? 스탠드 가진 그 젊은이요? 길에서 늘 아주 친절하게 인사하더군요.
 Lea: … Wir kennen uns, ja. Aber heute geht es um Can. Herr Yıldız. || …아는 사이인 건 맞아요. 그래도 오늘은 잔 얘기를 해야죠. 이을드즈 씨.
 Hüseyin: Natürlich. Entschuldigung. In meinem Alter fragt man alles. Und meine Tochter guckt mich jetzt schon böse an. || 물론이죠. 죄송합니다. 제 나이쯤 되면 뭐든 물어보게 되네요. 딸이 벌써 저를 째려보고 있군요.
 Lea: Ich fange mit dem Positiven an. Can ist ein sehr aufmerksamer Schüler. Er fragt viel. Manchmal zu viel. Aber immer klug. Und er ist sehr hilfsbereit. || 좋은 점부터 말씀드릴게요. 잔은 아주 주의 깊은 학생이에요. 질문을 많이 해요. 가끔은 너무 많이요. 그래도 늘 영리한 질문이에요. 그리고 남을 아주 잘 도와요.
@@ -59,7 +59,7 @@ Lea: Und jetzt muss ich leider über Zahlen sprechen. Sie wissen, dass im Januar
 Derya: Ja. Wegen der Oberschule. Gymnasium oder Sekundarschule. Davon reden die anderen Eltern schon seit Wochen. || 네. 중학교 진학 때문에요. 김나지움이냐 통합 중등학교냐. 다른 부모들은 벌써 몇 주째 그 얘기뿐이에요.
 Lea: Genau. Für die Prognose zählen die Noten aus dem zweiten Halbjahr der fünften Klasse und dem ersten Halbjahr der sechsten Klasse. Deutsch, Mathe und Englisch zählen doppelt. Dazu Naturwissenschaften und Gesellschaftswissenschaften. || 맞아요. 진학 예측에는 5학년 2학기랑 6학년 1학기 성적이 반영돼요. 독일어, 수학, 영어는 두 배로 계산하고요. 거기에 자연과학이랑 사회 과목이 들어가요.
 Hüseyin: Und welche Note braucht man? Für das Gymnasium? Bei uns früher hat man das gar nicht so genau gerechnet. || 그럼 몇 점이 필요해요? 김나지움에 가려면요? 우리 때는 그렇게까지 꼼꼼하게 계산하지 않았는데요.
-Lea: Seit letztem Jahr braucht man einen Durchschnitt von zwei Komma zwei oder besser. Sonst muss das Kind einen Probeunterricht machen. Einen ganzen Tag. An einem Gymnasium. Mit Aufgaben in Deutsch und Mathe. || 작년부터 평균 2.2 이상이 필요해요. 그렇지 않으면 아이가 시험수업을 받아야 하고요. 하루 종일요. 김나지움에 가서. 독일어랑 수학 과제로요.
+Lea: Seit letztem Jahr braucht man einen Durchschnitt von zwei Komma zwei oder besser. Sonst muss das Kind einen Probeunterricht machen. Einen ganzen Tag. An einem Gymnasium. Mit Aufgaben in Deutsch und Mathe. || 작년부터 평균 2.2 이하여야 해요. 그렇지 않으면 아이가 시험수업을 받아야 하고요. 하루 종일요. 김나지움에 가서. 독일어랑 수학 과제로요.
 Derya: Und wo steht Can? Bitte sagen Sie es mir direkt, ich halte das aus. || 그럼 잔은 어디쯤이에요? 바로 말씀해 주세요. 견딜 수 있어요.
 Lea: Im fünften Schuljahr, zweites Halbjahr: Deutsch zwei, Englisch zwei, NaWi zwei, GeWi eins. Und Mathe … Mathe drei. || 5학년 2학기, 독일어 2, 영어 2, 과학 2, 사회 1. 그리고 수학은… 수학은 3이에요.
 Hüseyin: Drei? In Mathe? Mein Can? Der rechnet doch schneller als ich, und ich war vierzig Jahre in der Fabrik! || 3이요? 수학에서요? 우리 잔이요? 그 애는 공장에서 사십 년 일한 저보다도 계산이 빠른데요!
@@ -67,7 +67,7 @@ Lea: Herr Yıldız, Can hatte von April bis August kein Mathe. Die Lehrerin war 
 Derya: Und das zählt jetzt doppelt? Für die Prognose? Das ist doch nicht gerecht. || 그런데 그게 지금 두 배로 계산된다고요? 진학 예측에서요? 그건 공평하지 않잖아요.
 Lea: Leider ja. Wenn Can im ersten Halbjahr der sechsten Klasse in Mathe eine Zwei bekommt, liegt sein Durchschnitt ungefähr bei zwei Komma eins. Dann geht es. Wenn er eine Drei behält, liegt er bei zwei Komma vier. || 안타깝게도 그래요. 잔이 6학년 1학기에 수학 2를 받으면 평균이 대략 2.1이 돼요. 그럼 돼요. 3이 그대로면 2.4가 되고요.
 Derya: Zwei Komma vier. Dann muss er zum Probeunterricht. Ein einziges Fach entscheidet also über so viel. || 2.4. 그럼 시험수업을 받아야 하네요. 과목 하나가 그렇게 많은 걸 결정하는 거네요.
-Lea: Dann muss er zum Probeunterricht. Im Februar. Ich mache mir allerdings ein bisschen Sorgen. Nicht wegen seines Könnens. Sondern wegen der Zeit. Bis Ende Januar sind es nur noch drei Monate. || 그럼 시험수업을 받아야 해요. 2월에요. 다만 저는 조금 걱정이 돼요. 잔의 실력 때문이 아니라 시간 때문에요. 1월 말까지 석 달밖에 안 남았거든요.
+Lea: Ja, dann muss er zum Probeunterricht. Im Februar. Ich mache mir allerdings ein bisschen Sorgen. Nicht wegen seines Könnens. Sondern wegen der Zeit. Bis Ende Januar sind es nur noch drei Monate. || 네, 그럼 시험수업을 받아야 해요. 2월에요. 다만 저는 조금 걱정이 돼요. 잔의 실력 때문이 아니라 시간 때문에요. 1월 말까지 석 달밖에 안 남았거든요.
 ## Woran es hapert | 아직 부족한 것
 Hüseyin: Frau Lehrerin, was fehlt ihm? In Mathe? Ganz genau? Dann weiß ich, woran wir abends arbeiten müssen. || 선생님, 수학에서 잔한테 뭐가 부족해요? 정확히요? 그래야 저녁마다 뭘 연습해야 할지 알죠.
 Lea: Rechnen kann er sehr gut. Im Kopf ist er der Schnellste in der Klasse. Das ist bestimmt von Ihnen. || 계산은 아주 잘해요. 암산은 반에서 제일 빨라요. 분명 할아버님 덕분이겠죠.
@@ -104,14 +104,14 @@ Can: Das stimmt nicht! Ich lese immer … Okay. Manchmal nicht. Eigentlich zieml
 Hüseyin: Ab heute lesen wir zusammen. Ich lese vor. Du hörst bis zum Ende zu. Und dann rechnest du. Jeden Abend um sieben. Wie immer. Aber länger. || 오늘부터 같이 읽자. 할아버지가 읽어 줄게. 너는 끝까지 듣고. 그다음에 계산하는 거야. 매일 저녁 일곱 시에. 늘 하던 대로. 대신 더 길게.
 Can: Und du lernst dabei Deutsch für deinen Test? Dann bin ich ja auch ein bisschen dein Lehrer! || 그러면 할아버지도 시험 볼 독일어를 공부하는 거예요? 그럼 저도 조금은 할아버지 선생님이네요!
 Hüseyin: Genau. Wir helfen uns gegenseitig. Wie eine Genossenschaft. Jeder gibt, was er kann. || 그렇지. 서로 돕는 거야. 협동조합처럼. 각자 할 수 있는 걸 내놓는 거지.
-Can: Eine Genossenschaft aus zwei Leuten? Geht das überhaupt, oder braucht man dafür mehr? || 두 사람짜리 협동조합이요? 그게 되긴 해요? 아니면 더 많이 있어야 해요?
+Can: Eine Genossenschaft aus zwei Leuten? Geht das überhaupt, oder braucht man dafür mehr? || 두 사람짜리 협동조합이요? 그게 되긴 해요? 아니면 사람이 더 많아야 해요?
 Derya: Die kleinste Genossenschaft in Berlin. Mit zwei Mitgliedern und einem Telefon. || 베를린에서 제일 작은 협동조합이지. 조합원 두 명에 전화기 하나.
 Lea: Derya? Herr Yıldız? Darf ich noch etwas sagen? Jetzt nicht als Frau Wagner. Als Lea. || 데르야? 이을드즈 씨? 하나만 더 말해도 될까요? 이제 바그너 선생님 말고 레아로서요.
-Derya: Bitte. Lea. Die halbe Stunde ist ja ohnehin vorbei. || 그래요. 레아. 어차피 삼십 분은 지났으니까.
+Derya: Bitte. Lea. Die halbe Stunde ist ja ohnehin vorbei. || 그래, 레아. 어차피 삼십 분은 지났으니까.
 Lea: Wenn das Haus verkauft wird und ihr umziehen müsst, verliert Can nicht nur eine Wohnung. Er verliert Edith, Tobi, Kalle. Und vielleicht diese Schule. Mitten im wichtigsten Jahr. Deshalb … Ich habe gestern mit Paul gesprochen. Ich möchte einen Direktkredit geben. Tausend Euro. Für die Genossenschaft. || 집이 팔려서 이사를 가야 하면, 잔은 집만 잃는 게 아니에요. 에디트 할머니, 토비 씨, 칼레 씨를 잃게 되죠. 어쩌면 이 학교까지. 가장 중요한 해 한가운데에서요. 그래서… 어제 파울이랑 얘기했어요. 직접 대출을 하고 싶어요. 천 유로요. 협동조합을 위해서요.
 Derya: Lea … das musst du nicht. Du bist doch erst seit August Lehrerin. || 레아… 그럴 필요 없어. 8월에 선생님이 된 지 얼마 안 됐잖아.
 Lea: Ich habe fünf Jahre Joghurt getestet. Ich habe gespart. Und jetzt weiß ich, wofür. || 오 년 동안 요구르트를 검사했잖아요. 돈 모아 뒀어요. 그리고 이제 그 돈을 어디에 써야 할지 알겠어요.
-Can: Frau Wagner gibt Geld für unser Haus? Dann muss ich in Mathe eine Zwei bekommen. Sonst ist das peinlich. || 바그너 선생님이 우리 집을 위해 돈을 낸다고요? 그럼 저 수학에서 2 받아야겠다. 안 그러면 창피하잖아요.
+Can: Frau Wagner gibt Geld für unser Haus? Dann muss ich in Mathe eine Zwei bekommen. Sonst ist das peinlich. || 바그너 선생님이 우리 집을 위해 돈을 낸다고요? 그럼 저 수학에서 2 받아야겠네요. 안 그러면 창피하잖아요.
 Lea: Das ist die beste Motivation, die ich je gehört habe. Aber Can: Hier bin ich Frau Wagner. Und Frau Wagner will, dass du die Textaufgaben bis zum Ende liest. Auch ohne Geld. || 그건 내가 들어 본 것 중 최고의 동기 부여구나. 그래도 잔, 여기서는 나 바그너 선생님이야. 그리고 바그너 선생님은 돈이 없어도 네가 문장제 문제를 끝까지 읽길 바라.
 Can: Bis zum Ende. Versprochen. Mit Ausrufezeichen! Und ohne vorher schon zu rechnen! || 끝까지요. 약속해요. 느낌표까지! 그리고 미리 계산하지 않고요!
 ## Sieben Uhr abends, am Telefon | 저녁 일곱 시, 전화로
@@ -122,7 +122,7 @@ Can: Das ist Kalle! Das ist bestimmt Kalle! Dreiundvierzig mal eins zwanzig ist 
 Hüseyin: Halt! Can! Ich bin noch nicht fertig. Bis zum Ende. Genau das hat Frau Wagner gemeint. || 잠깐! 잔! 아직 안 끝났어. 끝까지. 바그너 선생님이 말한 게 바로 그거야.
 Can: Oh. Ja. Entschuldigung. Weiter. Ich halte jetzt den Mund, bis du fertig bist. || 아. 맞다. 죄송해요. 계속하세요. 할아버지 다 읽을 때까지 입 다물고 있을게요.
 Hüseyin: „… Am Abend hat er noch sieben Flaschen übrig. Wie viel Gewinn hat er gemacht?" || „…저녁에 일곱 병이 남았다. 그는 얼마의 이익을 냈는가?"
-Can: Sieben übrig! Das hätte ich vergessen. Also hat er nur sechsunddreißig verkauft. Nicht dreiundvierzig. || 일곱 병이 남았대! 그거 까먹을 뻔했다. 그러니까 서른여섯 병만 판 거네요. 마흔세 병이 아니라.
+Can: Sieben übrig! Das hätte ich vergessen. Also hat er nur sechsunddreißig verkauft. Nicht dreiundvierzig. || 일곱 병이 남았대! 그거 까먹을 뻔했어요. 그러니까 서른여섯 병만 판 거네요. 마흔세 병이 아니라.
 Hüseyin: Siehst du? Das war die Falle. Die Falle steht immer am Ende. Wie im Leben. || 거봐. 그게 함정이었어. 함정은 늘 끝에 있단다. 인생처럼.
 Can: Sechsunddreißig mal drei achtzig sind … hundertsechsunddreißig achtzig. Minus dreiundvierzig mal eins zwanzig … einundfünfzig sechzig. Gewinn: fünfundachtzig Euro zwanzig! || 서른여섯 곱하기 3.80은… 136.80. 빼기 마흔셋 곱하기 1.20… 51.60. 이익은 85유로 20센트!
 Hüseyin: Richtig! Bravo! Und jetzt du. Lies du mir eine Aufgabe vor. Ich will üben. Für meinen Test. || 정답! 잘했다! 이제 네 차례야. 네가 할아버지한테 문제 하나 읽어 줘. 할아버지도 연습해야지. 시험 대비해서.
@@ -132,7 +132,7 @@ Can: Richtig, Dede! Noch eine? Bitte, nur noch eine ganz kleine! || 정답이에
 Hüseyin: Noch eine. Aber dann Schluss. Deine Mutter sagt, du musst um neun schlafen. Und ich auch. Ich stehe um fünf auf. || 하나 더. 그다음엔 끝이야. 엄마가 너 아홉 시엔 자야 한대. 할아버지도. 할아버지는 다섯 시에 일어나잖아.
 Can: Dede? Wir sind ein gutes Team. Die kleinste Genossenschaft in Berlin. Aber bestimmt die schlauste. || 할아버지? 우리 좋은 팀이에요. 베를린에서 제일 작은 협동조합이요. 그래도 분명 제일 똑똑한 협동조합이에요.
 ## Abends in der Ecke | 저녁, 크나이페에서
-Paul: Na? Wie war der Elternsprechtag? Vierzehn Gespräche? Du siehst aus, als hättest du einen Marathon hinter dir. || 그래? 학부모 상담일은 어땠어? 상담 열네 번? 마라톤 뛰고 온 사람 같아.
+Paul: Na? Wie war der Elternsprechtag? Vierzehn Gespräche? Du siehst aus, als hättest du einen Marathon hinter dir. || 왔어? 학부모 상담일은 어땠어? 상담 열네 번? 마라톤 뛰고 온 사람 같아.
 Lea: Vierzehn Gespräche. Zehn gute, drei schwierige, eines mit einem Vater, der mich angeschrien hat. Weil sein Sohn eine Vier in Deutsch hat. || 상담 열네 번. 좋은 게 열 번, 어려운 게 세 번, 그리고 한 번은 아들이 독일어에서 4를 받았다고 나한테 소리 지르는 아버지랑.
 Paul: Angeschrien? Warum? Was hast du denn gesagt, dass er so wütend wurde? || 소리를 질렀다고? 왜? 네가 뭐라고 했길래 그렇게 화를 냈어?
 Lea: Er hat gesagt, ich bin keine richtige Lehrerin. Ich bin ja nur eine Quereinsteigerin. Eine Chemikerin, die Kinder unterrichtet. || 내가 진짜 선생님이 아니래. 그냥 경력 전환 교사일 뿐이라고. 애들 가르치는 화학자라고.
@@ -145,5 +145,5 @@ Kalle: Und wie war es bei Can? Ist er gut? Du kannst es mir ruhig sagen, ick ver
 Lea: Das darf ich dir nicht sagen, Kalle. Datenschutz. Aber ich darf sagen: Sein Opa ist der beste Nachhilfelehrer, den ich kenne. Und er wird bald Deutscher. || 그건 말해 줄 수 없어요, 칼레. 개인 정보 보호예요. 그래도 이건 말할 수 있어요. 잔 할아버지는 내가 아는 최고의 과외 선생님이에요. 그리고 곧 독일 사람이 될 거고요.
 Kalle: Hüseyin wird Deutscher? Det muss ick sofort aufschreiben. Auf die Tafel. Ganz oben, in großen Buchstaben. || 휘세인이 독일 사람이 된다고? 이건 당장 칠판에 써야겠다. 맨 위에, 큰 글씨로.
 Lea: Und Paul? Ich habe Derya von dem Direktkredit erzählt. Tausend Euro. Bist du sauer, dass ich es vor dir gesagt habe? || 그리고 파울? 데르야한테 직접 대출 얘기했어. 천 유로. 너보다 먼저 말해서 서운해?
-Paul: Sauer? Ich gebe auch fünfhundert. Sobald die Vermieterin mir die zu viel gezahlte Miete zurückgibt. Mit Zinsen. Dann gebe ich ihr Geld an das Eckhaus weiter. Das ist doch gerecht, oder? || 서운하냐고? 나도 오백 낼 거야. 집주인이 초과로 낸 월세를 돌려주는 대로. 이자까지 해서. 그럼 그 돈을 에케하우스로 보내는 거지. 그게 공평하잖아, 안 그래?
+Paul: Sauer? Ich gebe auch fünfhundert. Sobald der Vermieter mir die zu viel gezahlte Miete zurückgibt. Mit Zinsen. Dann gebe ich sein Geld an das Eckhaus weiter. Das ist doch gerecht, oder? || 서운하냐고? 나도 오백 낼 거야. 집주인이 초과로 낸 월세를 돌려주는 대로. 이자까지 해서. 그럼 그 돈을 에케하우스로 보내는 거지. 그게 공평하잖아, 안 그래?
 Kalle: Det is die schönste Rache, die ick je gehört habe. Und die höflichste noch dazu. || 그건 내가 들어 본 것 중에 제일 멋진 복수다. 게다가 제일 정중하기까지 하고.

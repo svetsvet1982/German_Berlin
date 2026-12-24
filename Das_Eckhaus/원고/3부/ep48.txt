@@ -17,7 +17,7 @@
 #read: 기억의 어조: 장면을 그리듯 현재처럼 생생하게 말했다가(„Ich stehe da, und …"), 다시 과거형으로 돌아온다. 이야기꾼의 리듬.
 #read: Stolperstein [ˈʃtɔlpɐˌʃtaɪ̯n], Pogromnacht [poˈɡʁoːmˌnaxt], Grenzübergang [ˈɡʁɛntsʔyːbɐˌɡaŋ], Herzinsuffizienz [ˈhɛʁtsʔɪnzʊfiˌtsi̯ɛnts].
 #read: 군중의 외침 재현: „Tor auf! Tor auf!" — 박자를 맞춰 두 번씩.
-#note: Plusquamperfekt(과거완료) = hatte/war + 과거분사. 과거 이야기 속에서 그보다 더 먼저 일어난 일. „Als ich ankam, hatte das Tor sich schon geöffnet." (내가 도착했을 때 문은 이미 열려 있었다) / nachdem + 과거완료: „Nachdem Schabowski gesprochen hatte, liefen alle los."
+#note: Plusquamperfekt(과거완료) = hatte/war + 과거분사. 과거 이야기 속에서 그보다 더 먼저 일어난 일. „Als ich ankam, hatte sich das Tor schon geöffnet." (내가 도착했을 때 문은 이미 열려 있었다) / nachdem + 과거완료: „Nachdem Schabowski gesprochen hatte, liefen alle los."
 #note: 9. November: 1918년 공화국 선포, 1938년 나치가 유대인 상점과 회당을 불태운 포그롬의 밤, 1989년 장벽 붕괴가 모두 이날이다. 그래서 독일에서는 '운명의 날(Schicksalstag)'이라 부르며 기쁨과 추모를 함께 한다.
 #note: Stolpersteine = 예술가 귄터 뎀니히가 1992년 시작한 프로젝트. 나치 희생자가 마지막으로 자유롭게 살던 집 앞 보도에 이름과 생몰 정보를 새긴 10cm 놋쇠 판을 박는다. 11월 9일 즈음 시민들이 닦는다.
 #note: Bornholmer Straße = 1989년 11월 9일 밤 23시 30분경 가장 먼저 열린 국경 검문소. 동독 정부 대변인 샤보프스키의 기자 회견("Das tritt nach meiner Kenntnis … sofort, unverzüglich.") 이후 몰려든 시민들의 압력으로 열렸다.
@@ -31,7 +31,7 @@ Can: „Hier wohnte Ruth Rosenthal. Jahrgang neunzehnhundertacht." Und … „Hi
 Edith: Die Familie aus dem ersten Stock. Ich habe dir im Mai von ihnen erzählt. Am achten Mai. Du hast damals sehr genau zugehört. || 2층에 살던 가족이야. 5월에 너한테 얘기했지. 5월 8일에. 그때 아주 귀 기울여 들었지.
 Can: Die, bei denen alle weggeguckt haben. Und keiner hat ihnen geholfen, obwohl alle im selben Haus gewohnt haben. || 다들 외면했던 그 가족이요. 다들 같은 집에 살았는데 아무도 안 도와줬어요.
 Edith: Ja. Diese Steine sind seit zweitausendelf hier. Ich habe sie beantragt. Für meine Mutter. Sie wollte es immer. Aber sie hat sich nicht getraut. Ihr Leben lang nicht. || 그래. 이 돌들은 2011년부터 여기 있어. 내가 신청했지. 우리 어머니를 위해서. 어머니가 늘 원하셨거든. 그런데 평생 용기를 내지 못하셨어.
-Paul: Sie haben die Steine beantragt? Das wusste ich gar nicht. Wie macht man so etwas überhaupt? || 이 돌들을 신청하셨다고요? 전혀 몰랐어요. 그런 건 대체 어떻게 하는 거예요?
+Paul: Du hast die Steine beantragt? Das wusste ich gar nicht. Wie macht man so etwas überhaupt? || 이 돌들을 신청하셨다고요? 전혀 몰랐어요. 그런 건 대체 어떻게 하는 거예요?
 Edith: Mit achtundsechzig. Nach Werners Tod. Ich dachte: Wenn nicht jetzt, wann dann? Und jedes Jahr am neunten November putze ich sie. Mit Werners alter Zahnbürste und einem Tuch. || 예순여덟에. 베르너가 세상을 떠난 뒤에. 지금 아니면 언제 하겠나 싶었지. 그리고 매년 11월 9일에 이걸 닦아. 베르너가 쓰던 칫솔이랑 천으로.
 Can: Darf ich putzen? Den Stein von David? Er war fünf. Ich mache ganz langsam, damit nichts kaputtgeht. || 제가 닦아도 돼요? 다비드 돌이요? 다섯 살이었잖아요. 아무것도 망가지지 않게 아주 천천히 할게요.
 Edith: Natürlich. Vorsichtig. Erst nass, dann mit der Bürste. In kleinen Kreisen. Dann sieht man die Buchstaben wieder ganz klar. || 그럼. 조심해서. 먼저 적시고, 그다음에 칫솔로. 작은 원을 그리면서. 그러면 글자가 다시 아주 또렷하게 보여.
@@ -52,7 +52,7 @@ Paul: Wer war es? Wer ruft denn an so einem Abend an? || 누구였어요? 그런
 Edith: Gisela. Aus einer Telefonzelle. In Prenzlauer Berg. Sie war an dem Tag in Ost-Berlin. Zu einer Fortbildung. An der Charité. Wie früher. Sie hatte bei einer Kollegin übernachtet. Sie hat geschrien: Edith! Hast du es gehört? Hast du es gehört? || 기젤라였어. 공중전화에서. 프렌츨라우어 베르크에서. 그날 언니는 동베를린에 와 있었거든. 연수 때문에. 샤리테에서. 옛날처럼. 동료 집에서 묵고 있었대. 소리를 지르더라. 에디트! 들었어? 들었냐고?
 Can: Sie war in Berlin? Am neunten November? Zufällig? Das ist ja wie im Märchen. || 베를린에 계셨어요? 11월 9일에요? 우연히요? 완전 동화 같아요.
 Edith: Zufällig. Oder nicht. Gisela hat immer gesagt: So etwas ist kein Zufall. Das ist ein Geschenk. Sie hat gesagt: Ich gehe zur Bornholmer Straße. Da ist die Brücke. Da ist der nächste Übergang. Komm auf die andere Seite. || 우연히. 아니면 아닐 수도 있고. 기젤라는 늘 그랬어. 그런 건 우연이 아니라 선물이라고. 언니가 그러더라. 나 보른홀머 거리로 갈게. 거기 다리가 있어. 제일 가까운 검문소야. 너는 반대편으로 와.
-Paul: Und Sie sind losgegangen? Mitten in der Nacht? Ohne zu wissen, was passiert? || 그래서 출발하셨어요? 한밤중에요? 무슨 일이 생길지도 모르면서요?
+Paul: Und du bist losgegangen? Mitten in der Nacht? Ohne zu wissen, was passiert? || 그래서 출발하셨어요? 한밤중에요? 무슨 일이 생길지도 모르면서요?
 Edith: Werner hat den alten Opel genommen. Ganz Kreuzberg war auf der Straße. Wir haben eine Stunde gebraucht, von hier bis Wedding. Die letzten zwei Kilometer bin ich gerannt. In Hausschuhen. Werner ist mit meinen Schuhen hinterhergelaufen. || 베르너가 낡은 오펠을 몰고 나갔지. 크로이츠베르크 사람들이 전부 거리로 나와 있었어. 여기서 베딩까지 한 시간이나 걸렸지. 마지막 2킬로미터는 내가 뛰어갔어. 실내화 신고. 베르너가 내 신발을 들고 뒤에서 쫓아왔고.
 Can: In Hausschuhen! Wie Frau Schulze im Bademantel! Das muss total lustig ausgesehen haben. || 실내화 신고요! 목욕 가운 입은 슐체 아주머니처럼요! 완전 웃겨 보였겠다.
 Edith: Hausmantel, Can. Frau Schulze sagt immer Hausmantel. Nächste Station: Frankfurter Allee. Wir müssen raus. Der Rest kommt auf dem Rückweg. || 실내 가운이란다, 잔. 슐체 부인은 늘 실내 가운이라고 해. 다음 역 프랑크푸르터 알레. 내려야 해. 나머지는 돌아오는 길에 해 줄게.
@@ -87,18 +87,18 @@ Paul: Bei der Genossenschaft. Das hilft bei der Genossenschaft. Das ist genau da
 ## Bornholmer Straße | 보른홀머 거리
 Can: Edith, wir sind da! Die Brücke! Ist das die Brücke? Sie sieht ganz normal aus. || 에디트 할머니, 다 왔어요! 다리예요! 이게 그 다리예요? 그냥 평범해 보이는데요.
 Edith: Das ist sie. Die Bösebrücke. Damals war hier der Grenzübergang. Mit Lampen, Soldaten und einem Tor. Heute fährt hier die Straßenbahn. || 그래. 뵈제 다리야. 그땐 여기가 검문소였어. 조명이랑 군인이랑 문이 있었지. 지금은 여기로 노면 전차가 다니고.
-Paul: Und wo haben Sie gestanden? Neunzehnhundertneunundachtzig? Kann man die Stelle noch erkennen? || 그럼 어디 서 계셨어요? 1989년에요? 그 자리를 아직 알아볼 수 있어요?
+Paul: Und wo hast du gestanden? Neunzehnhundertneunundachtzig? Kann man die Stelle noch erkennen? || 그럼 어디 서 계셨어요? 1989년에요? 그 자리를 아직 알아볼 수 있어요?
 Edith: Hier. Genau hier. Auf der Westseite. Es waren schon tausend Menschen da, als ich ankam. Alle haben auf die andere Seite geguckt. Und auf der anderen Seite waren noch mehr Menschen. Zehntausend. Und alle haben gerufen: „Tor auf! Tor auf!" || 여기. 바로 여기. 서쪽 편에. 내가 도착했을 때 벌써 천 명이 와 있었어. 다들 반대편을 쳐다보고 있었지. 그리고 반대편엔 사람이 더 많았어. 만 명은 됐지. 그리고 다들 외쳤어. „문 열어! 문 열어!"
 Can: Tor auf! Tor auf! So laut? Oder noch lauter? || 문 열어! 문 열어! 이렇게 크게요? 아니면 더 크게요?
 Edith: Genau so. Und um halb zwölf hat ein Offizier das Tor aufgemacht. Er hatte keine Befehle mehr bekommen. Er wusste nicht, was er tun sollte. Und dann kamen sie. Alle. Laufend. Weinend. Lachend. In Trabis, zu Fuß, mit Kinderwagen. || 바로 그렇게. 그리고 열한 시 반에 한 장교가 문을 열었어. 더 이상 명령이 오지 않았던 거야. 뭘 해야 할지 몰랐던 거지. 그리고 사람들이 왔어. 모두가. 뛰면서. 울면서. 웃으면서. 트라반트 타고, 걸어서, 유모차 밀면서.
-Paul: Und Gisela? Wie haben Sie Gisela gefunden? Unter Tausenden? Ohne Handy? || 그럼 기젤라 할머니는요? 수천 명 속에서 어떻게 찾으셨어요? 휴대폰도 없이요?
+Paul: Und Gisela? Wie hast du Gisela gefunden? Unter Tausenden? Ohne Handy? || 그럼 기젤라 할머니는요? 수천 명 속에서 어떻게 찾으셨어요? 휴대폰도 없이요?
 Edith: Ich habe gerufen. „Gisela! Gisela!" Wie eine Verrückte. Und dann habe ich ein Lied gehört. Ganz leise. Durch den ganzen Lärm. Das Lied, das sie mir im Keller vorgesungen hat. Neunzehnhundertfünfundvierzig. „Weißt du, wie viel Sternlein stehen". Sie hat es gesungen. Damit ich sie finde. || 소리쳤지. „기젤라! 기젤라!" 미친 사람처럼. 그런데 노래가 들렸어. 아주 작게. 그 엄청난 소음을 뚫고. 1945년 지하실에서 언니가 나한테 불러 주던 노래였어. „하늘에 별이 몇 개인지 아니". 언니가 그걸 부르고 있었던 거야. 내가 자기를 찾을 수 있게.
 Can: … Das Lied aus dem Keller. Das Lied kenne ich doch. || …지하실의 그 노래. 그 노래 저 알아요.
 Edith: Sie stand mitten auf der Brücke. Mit einem kleinen Kettchen in der Hand. Sie hatte es am Morgen in der Charité gekauft. Für meinen Geburtstag im April. Sie hat es mir an der Brücke umgehängt. Fünf Monate zu früh. Und gesagt: Das ist kein Vorher-Gratulieren. Das ist ein Nachher-Gratulieren. Für achtundzwanzig Jahre. || 언니는 다리 한가운데 서 있었어. 손에 작은 목걸이를 들고. 그날 아침 샤리테에서 산 거래. 4월 내 생일 선물로. 다리에서 그걸 내 목에 걸어 줬어. 다섯 달이나 일찍. 그러고는 그러는 거야. 이건 미리 축하하는 게 아니야. 늦게 축하하는 거야. 이십팔 년 치를.
-Paul: Das Kettchen. Das Sie jeden Tag tragen. Das wusste ich nicht. Jetzt verstehe ich, warum. || 그 목걸이. 매일 하시는 그거요. 몰랐어요. 이제 왜 그런지 알겠어요.
+Paul: Das Kettchen. Das du jeden Tag trägst. Das wusste ich nicht. Jetzt verstehe ich, warum. || 그 목걸이. 매일 하시는 그거요. 몰랐어요. 이제 왜 그런지 알겠어요.
 Edith: Dieses hier. Seit siebenunddreißig Jahren. Komm, Can. Wir rufen Gisela an. Von der Brücke. Das machen wir jedes Jahr. Seit sie im Heim ist. || 바로 이거야. 서른일곱 해 동안. 이리 와, 잔. 기젤라한테 전화하자. 다리 위에서. 언니가 요양원에 간 뒤로 해마다 이렇게 해.
 Gisela: Edith? Bist du auf der Brücke? Ich sehe die Straßenbahn. Halt das Handy ein bisschen höher, damit ich alles sehe. || 에디트? 다리 위에 있니? 노면 전차가 보이네. 다 보이게 휴대폰 좀 더 높이 들어 봐.
-Edith: Ich bin auf der Brücke, Gisela. Mit meinem geliehenen Enkel. Er hat heute das Lied gehört. Die Geschichte. Alles. || 다리 위에 있어, 언니. 내 빌린 손주랑 같이. 오늘 그 노래 이야기를 들었어. 그 이야기를. 전부 다.
+Edith: Ich bin auf der Brücke, Gisela. Mit meinem geliehenen Enkel. Er hat heute das Lied gehört. Die Geschichte. Alles. || 다리 위에 있어, 언니. 내 빌린 손주랑 같이. 오늘 그 노래를 들었어. 그 이야기도. 전부 다.
 Gisela: Dann sing es für ihn. Leise. So wie damals. Ich singe mit. Aus Cottbus. Meine Stimme ist nicht mehr so wie früher. || 그럼 그 애한테 불러 줘. 조용히. 그때처럼. 나도 같이 부를게. 코트부스에서. 내 목소리는 예전 같지 않지만.
 ## Rückweg in der S-Bahn | 돌아오는 S반에서
 Can: Paul, wo war dein Papa am neunten November? Neunzehnhundertneunundachtzig? Hast du ihn schon mal gefragt? || 파울 형, 형 아빠는 11월 9일에 어디 계셨어요? 1989년에요? 물어본 적 있어요?
@@ -110,7 +110,7 @@ Edith: Herr Hoffmann, hier ist Edith. Und was haben Sie gehört? Im Radio? Das i
 Rolf: Frau Krüger! Wir haben um Mitternacht gehört, dass die Grenze offen ist. Und wir dachten: Jetzt kommt der Befehl. Jetzt müssen wir nach Berlin. Mit Waffen. Wir hatten Angst. Große Angst. || 크뤼거 부인! 자정에 국경이 열렸다는 걸 들었어요. 그리고 생각했죠. 이제 명령이 떨어지겠구나. 이제 베를린으로 가야겠구나. 총을 들고. 무서웠어요. 정말 무서웠죠.
 Can: Und? Kam der Befehl? Musstet ihr wirklich nach Berlin fahren? || 그래서요? 명령이 왔어요? 정말 베를린에 가야 했어요?
 Rolf: Nie. Es kam kein Befehl. Gar nichts. Am Morgen hat unser Leutnant gesagt: Jungs, ich weiß auch nicht, was los ist. Geht frühstücken. Das war das Ende der DDR für mich. Ein Frühstück. || 안 왔어. 명령은 오지 않았단다. 아무것도. 아침에 우리 소위가 그러더라. 얘들아, 나도 무슨 일인지 모르겠다. 아침이나 먹으러 가라. 그게 나한테는 동독의 끝이었어. 아침 식사 한 끼.
-Paul: Das hast du mir nie erzählt, Papa. Siebenundzwanzig Jahre lang nicht. Ich hätte es wissen wollen. || 그 얘기 저한테 한 번도 안 하셨잖아요, 아빠. 이십칠 년 동안이나. 알고 싶었을 텐데요.
+Paul: Das hast du mir nie erzählt, Papa. Siebenundzwanzig Jahre lang nicht. Ich hätte es wissen wollen. || 그 얘기 저한테 한 번도 안 하셨잖아요, 아빠. 이십칠 년 동안이나. 알고 싶었어요.
 Rolf: Du hast nie gefragt. Und ich habe gedacht, es interessiert niemanden. Ein Soldat, der nichts gemacht hat. Keine Heldengeschichte. || 네가 안 물어봤잖아. 그리고 아무도 관심 없을 줄 알았지. 아무것도 안 한 군인 이야기니까. 영웅담도 아니고.
 Edith: Doch, Herr Hoffmann. Das ist eine Heldengeschichte. Einer, der nicht geschossen hat. Davon gab es viele in dieser Nacht. Ohne sie hätte ich meine Schwester nicht wiedergefunden. || 아니에요, 호프만 씨. 그게 영웅담이에요. 총을 쏘지 않은 사람 이야기. 그날 밤엔 그런 사람이 많았어요. 그 사람들이 없었다면 나는 언니를 다시 찾지 못했을 거예요.
 Rolf: … Das hat mir noch nie jemand gesagt. Danke, Frau Krüger. Ich muss wieder an die Arbeit. Paul, ruf öfter an. Auch unter der Woche. || …그런 말은 아무도 해 준 적이 없어요. 고맙습니다, 크뤼거 부인. 다시 일하러 가야겠네요. 파울, 자주 전화해라. 평일에도.
@@ -127,9 +127,9 @@ Kalle: Keine Treppen. Und du wohnst im dritten Stock. Achtundsiebzig Stufen. Det
 Edith: Seit zweiundfünfzig Jahren. Und jetzt soll ich jeden Tag einen Berg besteigen. Sagt der Arzt. Ich hätte mir schönere Berge gewünscht. || 오십이 년째지. 그리고 이제는 매일 산 하나씩 오르는 셈이래. 의사 말로는. 더 멋진 산이었으면 좋았을걸.
 Paul: Kalle, du hast im Oktober etwas gesagt. Über die Wohnung von Herrn Pietsch. Im Erdgeschoss. || 칼레, 10월에 뭐라고 하셨잖아요. 피치 씨 집에 대해서요. 1층이요.
 Kalle: Ick habe gesagt: Wenn das Haus uns gehört. Dann bekommt Edith die Wohnung. Ohne Treppen. Und det jilt immer noch. || 내가 그랬지. 집이 우리 것이 되면 에디트가 그 집을 받는다고. 계단 없이. 그 말 아직도 유효해.
-Edith: Und bis dahin? Bis Januar? Bis Nordwert seine Klage zurückzieht? Oder nicht? So lange kann ich nicht jeden Tag einen Berg besteigen. || 그럼 그때까지는? 1월까지는? 노르트베르트가 소송을 거둘 때까지는? 아니면 안 거둘 수도 있고? 그때까지 매일 산을 오를 순 없어.
+Edith: Und bis dahin? Bis Januar? Bis Nordwert aufgibt? Oder nicht? So lange kann ich nicht jeden Tag einen Berg besteigen. || 그럼 그때까지는? 1월까지는? 노르트베르트가 포기할 때까지는? 아니면 포기 안 할 수도 있고? 그때까지 매일 산을 오를 순 없어.
 Kalle: Bis dahin trägt dich Paul. Oder Tobi. Oder ick. Jeden Tag. Achtundsiebzig Stufen. Det verspreche ick dir. || 그때까진 파울이 업고 다니지. 아니면 토비가. 아니면 내가. 매일. 계단 일흔여덟 개. 약속할게.
-Edith: Du kannst mich nicht tragen, Kalle. Du hast selbst Knie. Und du hast eine Kneipe, die dich braucht. || 너는 나 못 업어, 칼레. 너도 무릎이 있잖아. 그리고 너를 필요로 하는 가게도 있잖아.
+Edith: Du kannst mich nicht tragen, Kalle. Du hast selbst Knie. Und du hast eine Kneipe, die dich braucht. || 너는 나 못 업어, 칼레. 너도 무릎이 성치 않잖아. 그리고 너를 필요로 하는 가게도 있잖아.
 Can: Dann tragen wir dich zusammen. Alle. Wie eine Genossenschaft. Jeder ein paar Stufen. Das ist doch fair. || 그럼 다 같이 업어 드려요. 모두가요. 협동조합처럼요. 한 사람이 계단 몇 개씩. 그럼 공평하잖아요.
 Edith: Achtundsiebzig Stufen geteilt durch … wie viele sind wir? || 계단 일흔여덟 개를… 우리가 몇 명이지? 몇으로 나누면 되나?
 Can: Dreizehn. Dann sind es sechs Stufen pro Person. Das hat Frau Wagner uns beigebracht. Teilen ohne Rest. || 열세 명이요. 그럼 한 사람당 여섯 계단이에요. 바그너 선생님이 가르쳐 줬어요. 나머지 없이 나누기요.
@@ -141,7 +141,7 @@ Edith: Er erzählt es dir zu Hause. Alles. Er hat heute mehr Geschichte gehört 
 Derya: Und das Herz? Was hat der Kardiologe gesagt? Ehrlich, Edith. Ich bin Krankenschwester. Mir kannst du nichts vormachen. || 심장은요? 심장 전문의가 뭐래요? 솔직하게요, 에디트. 저 간호사잖아요. 저한텐 아무것도 못 숨겨요.
 Edith: Leicht bis mittelgradig. Pumpfunktion eingeschränkt. Neue Tabletten. Kontrolle in drei Monaten. Und keine Treppen. Ich habe mir alles gemerkt. || 경증에서 중등도. 펌프 기능 저하. 새 약. 석 달 뒤 재검사. 그리고 계단 금지. 다 외워 뒀어.
 Derya: Das ist nicht schlimm. Das ist gut behandelbar. Aber die Tabletten nimmst du jeden Morgen. Ich kontrolliere das. Mit einer Liste an deinem Kühlschrank. || 나쁘지 않아요. 치료 잘 되는 거예요. 그래도 약은 매일 아침 드셔야 해요. 제가 확인할게요. 냉장고에 목록 붙여 놓고요.
-Frau Schulze: Und ich schreibe das Attest ab. Für die Akte der Genossenschaft. Mit Datum und Stempel. Dringender Wohnungswechsel aus medizinischen Gründen. Das ist ein Argument. Auch für den Bezirk. || 그리고 저는 진단서를 베껴 둘게요. 협동조합 서류철용으로. 날짜와 도장까지. 의학적 사유로 인한 긴급 주거 이전. 그건 근거가 돼요. 구청한테도요.
+Frau Schulze: Und ich schreibe das Attest ab. Für die Akte der Genossenschaft. Mit Datum und Stempel. Dringender Wohnungswechsel aus medizinischen Gründen. Das ist ein Argument. Auch für den Bezirk. || 그리고 나는 진단서를 베껴 둘게요. 협동조합 서류철용으로. 날짜와 도장까지. 의학적 사유로 인한 긴급 주거 이전. 그건 근거가 돼요. 구청한테도요.
 Kalle: Frau Schulze, Sie machen aus allem eine Akte. Sogar aus einem Herzen. Det hätte ick mir denken können. || 슐체 부인, 당신은 뭐든 서류철로 만드는군요. 심장까지. 짐작했어야 했는데.
 Frau Schulze: Gerade aus einem Herzen, Herr Kowalski. Herzen vergisst man sonst so schnell. Akten nicht. || 심장이니까 더더욱이죠, 코발스키 씨. 심장은 금방 잊히거든요. 서류는 안 그래요.
 Edith: Das ist das Schönste, was Sie je gesagt haben, Ingrid. Und ich vergesse es bestimmt nicht. || 그건 당신이 지금까지 한 말 중에 제일 아름다운 말이에요, 잉그리트. 그리고 나는 분명 잊지 않을 거예요.

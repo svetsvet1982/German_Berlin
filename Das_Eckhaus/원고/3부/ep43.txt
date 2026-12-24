@@ -14,7 +14,7 @@
 #cast: Can | 잔 이을드즈 · 10세
 #read: 증상 설명의 리듬: „Ich bekomme schlecht Luft, | wenn ich die Treppe hochgehe." — 증상 → 상황 순서로, 쉼표에서 숨.
 #read: 의료 단어: Kurzatmigkeit [ˈkʊʁtsʔaːtmɪçkaɪ̯t], geschwollen [ɡəˈʃvɔlən], Knöchel [ˈknœçl̩], Kardiologe [kaʁdi̯oˈloːɡə], Überweisung [ˌyːbɐˈvaɪ̯zʊŋ].
-#read: 숫자와 퍼센트: „zwei Komma neun Prozent", „drei Komma eins Prozent" — Komma를 또박또박.
+#read: 숫자와 퍼센트: „zwei Komma neun Prozent", „drei Komma drei Prozent" — Komma를 또박또박.
 #read: 의사의 차분한 설명: 문장을 짧게 나누고, 중요한 단어 앞에서 잠깐 멈춘다. „Das ist … wahrscheinlich nichts Schlimmes. | Aber wir müssen es abklären."
 #note: 증상 설명: Ich habe Schmerzen in … / Mir ist schwindlig. / Ich bekomme schlecht Luft. / Meine Beine sind geschwollen. / Seit wann? Seit zwei Wochen. / Es wird schlimmer, wenn … / Es tut weh, wenn …
 #note: 보험 어휘: die gesetzliche Krankenversicherung(공적 건강보험) / die Krankenkasse(보험공단) / der Beitragssatz(보험료율, 14.6%) / der Zusatzbeitrag(공단마다 다른 추가보험료, 2026년 평균 약 2.9%) / die Zuzahlung(본인 부담금) / die Versichertenkarte(보험 카드).
@@ -27,14 +27,14 @@ Edith: Seit zweiundfünfzig Jahren dieselbe. Maybachufer. Dritter Stock. Seitenf
 Frau Kaya: Gut. Nehmen Sie bitte noch einen Moment Platz. Es dauert ungefähr zwanzig Minuten. Ich weiß, das ist lang, aber heute geht es leider nicht schneller. || 네. 조금만 더 앉아 계세요. 이십 분 정도 걸려요. 길다는 거 알지만 오늘은 안타깝게도 더 빨리는 안 돼요.
 Derya: Zwanzig Minuten? Wir hatten einen Termin um acht. Wir sind extra pünktlich gekommen, obwohl Frau Krüger heute Morgen dreimal zu Hause bleiben wollte. || 이십 분이요? 여덟 시 예약이었는데요. 크뤼거 부인이 오늘 아침에 세 번이나 집에 있겠다고 하셨는데도 일부러 시간 맞춰 왔단 말이에요.
 Frau Kaya: Ich weiß. Heute sind drei Notfälle gekommen. Ohne Termin. Und eine Ärztin ist krank. Frau Doktor Nowak arbeitet heute für zwei. || 알아요. 오늘 예약 없이 응급 환자가 세 명이나 왔어요. 그리고 의사 한 분이 아프세요. 노박 선생님이 오늘 두 사람 몫을 하고 계세요.
-Derya: Für zwei. Wie bei uns auf der Station. Da arbeitet auch jeder für zwei, und am Ende ist trotzdem keiner zufrieden. || 두 사람 몫이라. 우리 병동이랑 똑같네. 거기서도 다들 두 사람 몫을 하는데, 그래도 결국 아무도 만족 못 해요.
+Derya: Für zwei. Wie bei uns auf der Station. Da arbeitet auch jeder für zwei, und am Ende ist trotzdem keiner zufrieden. || 두 사람 몫이라. 우리 병동이랑 똑같네요. 거기서도 다들 두 사람 몫을 하는데, 그래도 결국 아무도 만족 못 해요.
 Edith: Derya, du musst nicht mitkommen. Ich bin dreiundachtzig, nicht drei. Ich bin bis jetzt auch allein zu jedem Arzt gegangen. || 데르야, 같이 안 와도 돼. 나 여든셋이지 세 살이 아니야. 지금까지도 의사한테는 다 혼자 다녔어.
 Derya: Doch, ich muss. Weil Sie sonst sagen: Alles gut, Frau Doktor. Und dann wieder nach Hause gehen. Ich kenne Sie. || 아니요, 와야 해요. 안 그러면 „다 괜찮아요, 선생님" 하고 그냥 집에 가실 거잖아요. 제가 부인을 알아요.
 Edith: Hm. Da hast du vielleicht recht. Du kennst mich besser, als mir manchmal lieb ist. || 흠. 네 말이 맞을지도 모르겠네. 가끔은 내가 원하는 것보다 더 잘 알지.
 Derya: Was ist das für ein Brief in Ihrer Tasche? Der von der Krankenkasse? Sie halten ihn schon die ganze Zeit fest. || 가방에 든 그 편지는 뭐예요? 건강보험공단에서 온 거요? 아까부터 계속 꼭 쥐고 계시네요.
 Edith: Ja. Gestern gekommen. Ich habe ihn nicht verstanden. Wieder so ein Amtsdeutsch. Lies du mal. Ich habe ihn zweimal gelesen. || 응. 어제 왔어. 이해를 못 했어. 또 그 공문 독일어야. 네가 읽어 봐. 두 번이나 읽었는데.
 Derya: „Sehr geehrte Frau Krüger, wir informieren Sie über die Anpassung des Zusatzbeitrags zum ersten Januar. Der Zusatzbeitrag steigt von zwei Komma neun auf drei Komma drei Prozent." || „존경하는 크뤼거 님, 1월 1일 자 추가보험료 조정에 대해 안내드립니다. 추가보험료가 2.9퍼센트에서 3.3퍼센트로 인상됩니다."
-Edith: Was heißt das? Für mich? Ich verstehe nur Prozent. Sag es mir bitte in Euro, nicht in Prozent. || 그게 무슨 뜻이야? 나한테는? 퍼센트밖에 모르겠어. 퍼센트 말고 유로로 말해 줘.
+Edith: Was heißt das? Für mich? Ich verstehe nur Prozent. Sag es mir bitte in Euro, nicht in Prozent. || 그게 무슨 뜻이야? 나한테는? 퍼센트라는 말밖에 못 알아듣겠어. 퍼센트 말고 유로로 말해 줘.
 Derya: Das heißt: Sie bezahlen ab Januar ein bisschen mehr für die Krankenversicherung. Von Ihrer Rente. Ungefähr … vier Euro im Monat. || 1월부터 건강보험료를 조금 더 내신다는 뜻이에요. 연금에서요. 대략… 한 달에 4유로쯤이요.
 Edith: Vier Euro. Und die Miete soll um hundertsiebzig steigen. Und der Strom ist teurer. Und das Brot. Vier Euro hier, zehn Euro da. Am Ende ist die Rente weg. || 4유로. 그리고 월세는 170이 오를 거라고 하고. 전기세도 비싸지고. 빵값도. 여기서 4유로, 저기서 10유로. 결국 연금이 다 사라지지.
 Derya: Ich weiß. Bei mir ist es auch so. Und im Krankenhaus sagen sie: Die Kassen haben kein Geld. Die Kliniken haben kein Geld. Und wir haben kein Personal. Niemand hat irgendetwas. || 알아요. 저도 그래요. 그리고 병원에선 그래요. 공단도 돈이 없고, 병원도 돈이 없고, 우리는 사람이 없다고요. 아무도 아무것도 없어요.
@@ -42,7 +42,7 @@ Edith: Nur Briefe. Briefe haben alle. Das Papier wird jedes Jahr mehr, aber kein
 Frau Kaya: Frau Krüger? Sie können jetzt reinkommen. Zimmer zwei. Frau Doktor Nowak wartet schon auf Sie. Die Begleitung darf gern mitkommen. || 크뤼거 부인? 이제 들어오세요. 2번 방이요. 노박 선생님이 기다리고 계세요. 같이 오신 분도 들어오셔도 돼요.
 ## Im Sprechzimmer | 진료실에서
 Dr. Nowak: Guten Morgen, Frau Krüger. Und Frau Yıldız! Schön, Sie zu sehen. Wie geht es Jana Kowalski? Sie war im Juli bei mir. || 좋은 아침이에요, 크뤼거 부인. 그리고 이을드즈 씨! 반가워요. 야나 코발스키 씨는 어때요? 7월에 저한테 왔었죠.
-Derya: Besser. Viel besser. Sie geht im Oktober zur Therapie. Und sie macht wieder Pausen. || 나아졌어요. 훨씬요. 10월부터 상담 치료 받으러 다녀요. 그리고 다시 쉴 줄도 알게 됐고요.
+Derya: Besser. Viel besser. Sie geht seit Oktober zur Therapie. Und sie macht wieder Pausen. || 나아졌어요. 훨씬요. 10월부터 상담 치료 받으러 다녀요. 그리고 다시 쉴 줄도 알게 됐고요.
 Dr. Nowak: Das freut mich sehr. Und Sie, Frau Krüger? Was führt Sie zu mir? Sie waren seit dem Frühling nicht mehr hier. || 정말 다행이네요. 그럼 크뤼거 부인은요? 어디가 불편해서 오셨어요? 봄 이후로 안 오셨죠.
 Edith: Es ist nichts Schlimmes, Frau Doktor. Ich bin nur ein bisschen müde. Im Herbst ist doch jeder müde, das gehört zum Alter dazu. || 심각한 건 아니에요, 선생님. 그냥 조금 피곤할 뿐이에요. 가을엔 다들 피곤하잖아요, 나이 들면 다 그래요.
 Derya: Frau Krüger … Bitte sagen Sie es ihr richtig. Sonst sage ich es, und dann klingt es schlimmer. || 크뤼거 부인… 제대로 말씀하세요. 안 그러면 제가 말할 건데, 그럼 더 심각하게 들릴 거예요.
@@ -55,13 +55,13 @@ Dr. Nowak: Darf ich mal sehen? … Ja. Das sehe ich. Und jetzt höre ich Ihr Her
 Edith: Und? Ist es noch da? Mein Herz? Ich frage nur, weil es sich in letzter Zeit so schwer anfühlt. || 그래서요? 아직 있어요? 내 심장? 요즘 너무 무겁게 느껴져서 묻는 거예요.
 Dr. Nowak: Es ist da. Und es schlägt. Aber es klingt ein bisschen müde. Wie Sie. Ich möchte ein EKG machen. Jetzt gleich. Und Blut abnehmen. || 있어요. 그리고 뛰고 있어요. 그런데 조금 지쳐 있는 소리예요. 부인처럼요. 심전도 검사를 하고 싶어요. 지금 바로요. 그리고 피도 뽑고요.
 Edith: Ist das schlimm? Sagen Sie es mir bitte ehrlich, ich bin alt genug für die Wahrheit. || 그게 심각한 거예요? 솔직히 말해 줘요, 진실을 들을 만큼은 나이 먹었으니까.
-Dr. Nowak: Das ist wahrscheinlich nichts Schlimmes. Aber wir müssen es abklären. Bei Ihrem Alter kann es sein, dass das Herz nicht mehr so stark pumpt. Das nennt man Herzschwäche. Das kann man behandeln. Gut behandeln. || 아마 심각한 건 아닐 거예요. 그래도 확인은 해 봐야 해요. 연세가 있으시면 심장이 예전만큼 세게 펌프질을 못 할 수도 있거든요. 그걸 심부전이라고 해요. 치료할 수 있어요. 잘 치료할 수 있어요.
+Dr. Nowak: Das ist wahrscheinlich nichts Schlimmes. Aber wir müssen es abklären. In Ihrem Alter kann es sein, dass das Herz nicht mehr so stark pumpt. Das nennt man Herzschwäche. Das kann man behandeln. Gut behandeln. || 아마 심각한 건 아닐 거예요. 그래도 확인은 해 봐야 해요. 연세가 있으시면 심장이 예전만큼 세게 펌프질을 못 할 수도 있거든요. 그걸 심부전이라고 해요. 치료할 수 있어요. 잘 치료할 수 있어요.
 Derya: Ich habe es mir gedacht. Seit dem Sommer. Ich habe gesehen, wie Sie auf der Treppe stehen bleiben und so tun, als ob Sie etwas suchen. || 그럴 거라고 생각했어요. 여름부터요. 계단에서 멈춰 서서 뭘 찾는 척하시는 거 다 봤어요.
 Edith: Und du hast nichts gesagt? Du bist doch Krankenschwester, du hättest es mir sagen können. || 그런데 아무 말도 안 했어? 간호사잖아, 나한테 말해 줄 수도 있었잖아.
 Derya: Ich habe Sie hierhergebracht. Das war mein Satz. Wenn ich etwas gesagt hätte, hätten Sie nur gelacht und Tee gekocht. || 여기로 모셔 왔잖아요. 그게 제 말이었어요. 제가 말했으면 그냥 웃으면서 차나 끓이셨을 거예요.
 ## Die elektronische Patientenakte | 전자 환자기록
 Dr. Nowak: Das EKG ist fertig. Ich speichere es in Ihrer elektronischen Patientenakte. Dann kann der Kardiologe es später sehen. Ohne Papier. || 심전도 끝났어요. 부인 전자 환자기록에 저장할게요. 그러면 나중에 심장 전문의도 볼 수 있어요. 종이 없이요.
-Edith: In meiner was? Das Wort ist ja länger als mein Name. Sagen Sie das bitte noch einmal, aber langsam. || 내 뭐에요? 그 단어가 내 이름보다 기네요. 한 번만 더, 천천히 말해 줘요.
+Edith: In meiner was? Das Wort ist ja länger als mein Name. Sagen Sie das bitte noch einmal, aber langsam. || 내 뭐요? 그 단어가 내 이름보다 기네요. 한 번만 더, 천천히 말해 줘요.
 Dr. Nowak: In Ihrer elektronischen Patientenakte. Der ePA. Seit dem letzten Jahr hat jeder gesetzlich Versicherte so eine Akte. Automatisch. Darin sind Ihre Befunde, Ihre Medikamente, Ihre Arztbriefe. || 전자 환자기록이요. ePA라고 하죠. 작년부터 공적 보험 가입자는 다 그런 기록이 있어요. 자동으로요. 거기에 검사 결과, 약, 진료 소견서가 들어가요.
 Edith: Automatisch? Mich hat niemand gefragt. Bei der Bank musste ich früher für jede Kleinigkeit unterschreiben, und hier geht es um mein Herz. || 자동으로요? 아무도 나한테 안 물어봤는데요. 예전엔 은행에서 사소한 것 하나에도 서명해야 했는데, 이건 내 심장 문제잖아요.
 Dr. Nowak: Ihre Krankenkasse hat Ihnen einen Brief geschrieben. Letztes Jahr. Wenn man nicht widerspricht, bekommt man sie. || 공단에서 작년에 편지를 보냈을 거예요. 거부하지 않으면 생기는 거예요.
@@ -71,7 +71,7 @@ Edith: Und wer kann das alles sehen? Meine ganze Akte? Auch Nordwert? Die wissen
 Dr. Nowak: Nein! Nur Ärzte, Apotheken und Krankenhäuser, bei denen Sie behandelt werden. Und Sie selbst. Mit einer App. Wenn Sie möchten. || 아니요! 부인이 진료받는 의사, 약국, 병원만요. 그리고 부인 본인이요. 앱으로요. 원하시면요.
 Edith: Mit einer App. Can wird sich freuen. Noch etwas, was er mir zeigen kann. Er erklärt geduldiger als jeder Brief von der Kasse. || 앱으로라. 잔이 좋아하겠네. 나한테 가르쳐 줄 게 또 생겼으니. 그 애는 공단 편지보다 훨씬 참을성 있게 설명해 주거든요.
 Dr. Nowak: Sie können auch jederzeit widersprechen. Dann wird die Akte gelöscht. Das ist Ihr Recht. || 언제든 거부하실 수도 있어요. 그러면 기록이 삭제돼요. 그건 부인 권리예요.
-Edith: Nein. Wenn das hilft, dass der Herzarzt mein EKG sieht, dann soll sie bleiben. Ich habe in meinem Leben genug Papier verloren. || 아니요. 심장 의사가 내 심전도를 보는 데 도움이 된다면 그냥 둬요. 나는 평생 잃어버린 종이가 충분히 많으니까요.
+Edith: Nein. Wenn das hilft, dass der Herzarzt mein EKG sieht, dann soll sie bleiben. Ich habe in meinem Leben genug Papier verloren. || 아니요. 심장 의사가 내 심전도를 보는 데 도움이 된다면 그냥 둬요. 평생 잃어버린 종이만 해도 충분하니까요.
 ## Vier Monate | 넉 달
 Dr. Nowak: Ich schreibe Ihnen eine Überweisung zum Kardiologen. Er macht einen Ultraschall vom Herzen. Dann wissen wir mehr. Bis dahin bekommen Sie ein Medikament. Gegen das Wasser in den Beinen. || 심장 전문의한테 가는 의뢰서를 써 드릴게요. 심장 초음파를 할 거예요. 그러면 더 많이 알 수 있죠. 그때까지는 약을 드릴게요. 다리에 찬 물을 빼 주는 약이요.
 Edith: Wann kann ich zum Kardiologen? Nächste Woche? Ich möchte das lieber schnell hinter mich bringen. Warten macht mich nervöser als jede Untersuchung. || 심장 전문의한테는 언제 갈 수 있어요? 다음 주에요? 그냥 빨리 끝내 버리고 싶어요. 기다리는 게 어떤 검사보다 더 초조하거든요.
@@ -96,7 +96,7 @@ Apothekerin: Nur am Morgen. Sonst müssen Sie die ganze Nacht auf die Toilette. 
 Edith: Die ganze Nacht auf die Toilette. Mit achtundsiebzig Stufen dazwischen? Dann nehme ich sie um sechs Uhr. Ganz früh. || 밤새 화장실에. 그 사이에 계단 일흔여덟 개까지 있는데? 그럼 여섯 시에 먹을게요. 아주 일찍.
 Derya: Die Toilette ist in der Wohnung, Edith. Nicht im Treppenhaus. Schon seit Jahren, das haben Sie mir selbst erzählt. || 화장실은 집 안에 있잖아요, 에디트. 계단에 있는 게 아니라. 벌써 몇 년째요, 직접 말씀해 주셨잖아요.
 Edith: Ich weiß. Neunzehnhundertvierundsiebzig war sie noch auf halber Treppe. Ich habe sie nie vergessen. || 알아. 1974년엔 화장실이 계단 중간에 있었어. 그건 한 번도 못 잊었지.
-Apothekerin: Das macht fünf Euro Zuzahlung. Haben Sie eine Befreiung? Dann müssten Sie heute leider bezahlen, aber Sie können das später zurückbekommen. || 본인 부담금 5유로예요. 면제증 있으세요? 그럼 오늘은 아쉽지만 내셔야 하는데, 나중에 돌려받으실 수 있어요.
+Apothekerin: Das macht fünf Euro Zuzahlung. Haben Sie eine Befreiung? Sonst müssten Sie heute leider bezahlen, aber Sie können das später zurückbekommen. || 본인 부담금 5유로예요. 면제증 있으세요? 없으시면 오늘은 아쉽지만 내셔야 하는데, 나중에 돌려받으실 수 있어요.
 Derya: Noch nicht. Aber das beantragen wir. Bei ihrer Kasse. Sie zahlt schon viel für andere Medikamente. Für den Blutdruck. Und für die Knie. || 아직요. 그래도 신청할 거예요. 공단에요. 다른 약값으로도 이미 많이 내고 계시거든요. 혈압 약이랑 무릎 약이요.
 Apothekerin: Dann sammeln Sie alle Quittungen. Wenn die Zuzahlungen mehr als ein Prozent Ihrer Rente sind, bekommen Sie den Rest zurück. Hier ist ein Heft. Für die Quittungen. || 그럼 영수증을 전부 모아 두세요. 본인 부담금이 연금의 1퍼센트를 넘으면 나머지는 돌려받으실 수 있어요. 여기 수첩이요. 영수증 모아 두시라고요.
 Edith: Ein Heft für Quittungen. Frau Schulze wird mich beneiden. Sie sammelt ihre Quittungen seit Jahren in Ordnern, nach Datum sortiert. || 영수증 수첩이라. 슐체 부인이 부러워하겠네. 그 사람은 몇 년째 영수증을 날짜순으로 서류철에 모으거든요.
@@ -108,7 +108,7 @@ Derya: Ich habe beides. Edith, soll ich für Sie sprechen? Manchmal sprechen die
 Edith: Nein. Ich spreche selbst. Ich kann das. Ich habe fünfundzwanzig Jahre mit Fahrgästen gesprochen. Dann schaffe ich auch eine Telefonstimme. || 아니. 내가 직접 말할게. 할 수 있어. 이십오 년 동안 승객들이랑 얘기했잖아. 그러니 전화 목소리 하나쯤은 감당할 수 있어.
 Telefonstimme: Guten Tag. Was kann ich für Sie tun? Ich höre Sie gut, sprechen Sie bitte ruhig und langsam. || 안녕하세요. 무엇을 도와드릴까요? 잘 들립니다. 천천히 편하게 말씀하세요.
 Edith: Guten Tag. Krüger, Edith. Ich brauche einen Termin beim Kardiologen. Dringend. Meine Hausärztin hat mir einen Code gegeben. || 안녕하세요. 크뤼거, 에디트예요. 심장 전문의 예약이 필요해요. 급하게요. 가정의가 코드를 줬어요.
-Telefonstimme: Bitte nennen Sie mir den Code. Langsam bitte, Buchstabe für Buchstabe, damit ich nichts falsch eintippe. || 코드를 불러 주세요. 잘못 입력하지 않도록 한 글자씩 천천히 부탁드려요.
+Telefonstimme: Bitte nennen Sie mir den Code. Langsam bitte, Zeichen für Zeichen, damit ich nichts falsch eintippe. || 코드를 불러 주세요. 잘못 입력하지 않도록 한 글자씩 천천히 부탁드려요.
 Edith: B, sieben, vier, K, neun, zwei, eins, drei. Soll ich es noch einmal wiederholen? Das K wie Kreuzberg. || B, 7, 4, K, 9, 2, 1, 3. 한 번 더 불러 드릴까요? K는 크로이츠베르크의 K요.
 Telefonstimme: Danke. Ich habe einen Termin für Sie. Am neunten November. Um vierzehn Uhr. In einer Praxis in Lichtenberg. Frankfurter Allee. || 감사합니다. 예약 하나 잡아 드릴 수 있어요. 11월 9일. 14시. 리히텐베르크의 병원이에요. 프랑크푸르터 알레요.
 Edith: Am neunten November? Ausgerechnet an dem Tag? Wissen Sie eigentlich, was das für ein Tag ist? || 11월 9일이요? 하필 그날이요? 그게 무슨 날인지 아세요?
@@ -119,12 +119,12 @@ Edith: Nichts. Ich nehme den Termin. Danke, junger Mann. Sie haben mir einen sch
 Derya: Am neunten November. In Lichtenberg. Edith, an dem Tag wollten Sie doch Can die Geschichte vom Mauerfall erzählen. || 11월 9일. 리히텐베르크. 에디트, 그날 잔한테 장벽 무너진 이야기 해 주기로 하셨잖아요.
 Edith: Dann erzähle ich sie in der U-Bahn. Auf dem Weg nach Lichtenberg. Und auf dem Rückweg. Es ist eine lange Geschichte. || 그럼 지하철에서 해 주지. 리히텐베르크 가는 길에. 그리고 돌아오는 길에. 긴 이야기니까.
 ## Zurück in der Ecke | 다시 크나이페에서
-Kalle: Na? Was hat die Ärztin gesagt? Du siehst … nachdenklich aus, Edith. Erzähl ma, ick hab den janzen Vormittag an dich jedacht. || 그래? 의사가 뭐래? 너… 생각이 많아 보인다, 에디트. 얘기 좀 해 봐, 오전 내내 네 생각 했다.
+Kalle: Na? Was hat die Ärztin gesagt? Du siehst … nachdenklich aus, Edith. Erzähl ma, ick hab den janzen Vormittag an dich jedacht. || 어때? 의사가 뭐래? 너… 생각이 많아 보인다, 에디트. 얘기 좀 해 봐, 오전 내내 네 생각 했다.
 Edith: Mein Herz ist müde, Kalle. Es pumpt nicht mehr so gut. Sie nennen es Herzschwäche. || 내 심장이 지쳤대, 칼레. 예전만큼 펌프질을 못 한대. 심부전이라고 부르더라.
 Kalle: Herzschwäche? Du? Du hast das stärkste Herz in ganz Neukölln. Det gloob ick nich, die haben sich bestimmt verhört. || 심부전? 네가? 노이쾰른에서 제일 강한 심장을 가진 네가? 못 믿겠다, 그 사람들이 분명 잘못 들은 거야.
 Edith: Stark und müde. Beides geht. Ich habe ein Medikament. Und am neunten November einen Termin. In Lichtenberg. || 강하면서도 지칠 수 있어. 둘 다 돼. 약을 받았어. 그리고 11월 9일에 예약이 있어. 리히텐베르크에서.
 Kalle: In Lichtenberg? Da kam Monika her. Ick fahre dich hin. Ick mache an dem Tag zu. Keene Widerrede. || 리히텐베르크? 모니카 고향이잖아. 내가 데려다줄게. 그날은 가게 문 닫을게. 토 달지 마.
-Edith: Du machst nicht zu, Kalle. Du hast mir fünfundzwanzig Jahre lang jeden Tag Tee gekocht. Du machst einen Tag nicht zu. Can kommt mit. Und Paul. || 문 닫지 마, 칼레. 이십오 년 동안 하루도 빠짐없이 나한테 차를 끓여 줬잖아. 하루도 문 닫지 마. 잔이 같이 갈 거야. 그리고 파울도.
+Edith: Du machst nicht zu, Kalle. Du hast mir fünfundzwanzig Jahre lang jeden Tag Tee gekocht. Du machst auch an diesem einen Tag nicht zu. Can kommt mit. Und Paul. || 문 닫지 마, 칼레. 이십오 년 동안 하루도 빠짐없이 나한테 차를 끓여 줬잖아. 그날 하루도 문 닫지 마. 잔이 같이 갈 거야. 그리고 파울도.
 Derya: Und die achtundsiebzig Stufen? Edith, Sie sollten im Moment nicht jeden Tag hochgehen. Nicht mit dem Wasser in den Beinen. || 그리고 계단 일흔여덟 개요? 에디트, 지금은 매일 올라가시면 안 돼요. 다리에 물이 찬 채로는요.
 Edith: Wo soll ich denn sonst wohnen? Im Erdgeschoss ist nur die Kneipe. Und die leere Wohnung von Herrn Pietsch. || 그럼 내가 어디 살아? 1층엔 가게밖에 없어. 그리고 피치 씨가 살던 빈집이랑.
 Kalle: … Die leere Wohnung von Pietsch. Erdgeschoss hinten. Zwei Zimmer. Keine einzige Stufe. Komisch, dass ick da nich früher dran jedacht habe. || …피치 씨 빈집이라. 1층 뒤쪽. 방 두 개. 계단 하나 없는. 희한하네, 왜 진작 그 생각을 못 했나 몰라.
