@@ -37,10 +37,10 @@ Jana: Okay. Was willst du kochen? Hast du schon einen Plan? || 좋아. 뭘 만�
 Kalle: Klassiker. Bulette, Currywurst, Kartoffelsuppe, Soljanka. Und heute machen wir eine Probe. || 클래식한 거. 불레테, 커리부어스트, 감자 수프, 솔랸카. 그리고 오늘 시식을 해 보는 거야.
 Jana: Eine Probe? Mit wem? Heute ist doch niemand hier außer uns. || 시식? 누구랑? 오늘은 우리 말고 아무도 없잖아.
 Kalle: Mit den Profis. Sie kommen um zwölf. Und die haben alle großen Hunger. || 전문가들이랑. 열두 시에 와. 그리고 다들 엄청 배고플 거야.
-Jana: Lass mich raten. Bine, Tobi und Frau Krüger. Wer sonst? || 맞혀 볼게. 비네, 토비, 그리고 크뤼거 부인. 그 말고 누가 있겠어?
+Jana: Lass mich raten. Bine, Tobi und Frau Krüger. Wer sonst? || 맞혀 볼게. 비네, 토비, 그리고 크뤼거 부인. 그 밖에 누가 있겠어?
 Kalle: Die besten Testesser von ganz Neukölln. Ehrlich, streng und immer hungrig. || 노이쾰른 최고의 시식단이지. 솔직하고, 깐깐하고, 늘 배고프고.
 ## Mit oder ohne Darm? | 껍질 있는 거, 없는 거?
-Bine: Mahlzeit! Es riecht nach Currywurst. Bis auf die Straße! Ich habe es schon an der Ecke gerochen. || 점심 먹으러 왔어요! 커리부어스트 냄새가 나네. 길까지 나! 모퉁이에서부터 냄새가 났어.
+Bine: Mahlzeit! Es riecht nach Currywurst. Bis auf die Straße! Ich habe es schon an der Ecke gerochen. || 점심시간이다! 커리부어스트 냄새가 나네. 길까지 나! 모퉁이에서부터 냄새가 났어.
 Tobi: Ich habe heute extra nicht gefrühstückt. Mein Bauch macht schon seit einer Stunde Geräusche. || 오늘 일부러 아침도 안 먹었어요. 배에서 한 시간 전부터 꼬르륵 소리가 나요.
 Edith: Und ich habe meine Zähne mitgebracht. Die guten. Die nehme ich nur bei besonderen Gelegenheiten. || 그리고 나는 이도 챙겨 왔어요. 좋은 걸로. 특별한 날에만 끼는 거예요.
 Kalle: Setzt euch. Erste Runde: Currywurst. Hier, probiert mal. Aber ehrlich sein, bitte! || 앉아. 첫 번째, 커리부어스트. 자, 먹어 봐. 대신 솔직하게 말해 줘!
@@ -71,7 +71,7 @@ Kalle: Zu salzig? Wirklich? Ick hab doch nur eine Prise genommen. || 짜요? 정
 Edith: Für mich. Mein Arzt sagt: weniger Salz. Für andere ist sie bestimmt richtig. || 나한테는요. 의사가 소금 줄이래요. 다른 사람한텐 분명 딱 맞을 거예요.
 Bine: Für mich ist sie perfekt. Nicht zu salzig, nicht zu fade. So muss eine Bulette sein. || 나한텐 완벽해. 너무 짜지도 않고 싱겁지도 않고. 불레테는 이래야지.
 Tobi: Ich finde sie auch perfekt. Mit Senf ist sie noch besser. Gibt es noch mehr Senf? || 저도 완벽해요. 겨자 바르면 더 맛있어요. 겨자 더 있어요?
-Kalle: Mittelscharfer Senf. Aus Bautzen. Nur der beste. Hier, nimm so viel du willst. || 중간 매운맛 겨자. 바우첸 거야. 최고만 쓰지. 자, 먹고 싶은 만큼 먹어.
+Kalle: Mittelscharfer Senf. Aus Bautzen. Nur der beste. Hier, nimm, so viel du willst. || 중간 매운맛 겨자. 바우첸 거야. 최고만 쓰지. 자, 먹고 싶은 만큼 먹어.
 Jana: Papa, was kostet eine Bulette? Für dich, im Einkauf? Das müssen wir genau wissen. || 아빠, 불레테 하나에 얼마 들어? 재료값으로. 그걸 정확히 알아야 해.
 Kalle: Mit Fleisch, Ei, Zwiebel und Schrippe? Ungefähr einen Euro sechzig. || 고기, 달걀, 양파, 빵 다 해서? 대충 1유로 60센트.
 Jana: Und mit Kartoffelsalat? Der kostet ja auch etwas. || 감자 샐러드까지 하면? 그것도 돈이 들잖아.
@@ -86,7 +86,7 @@ Kalle: Vegan? In meiner Kneipe? Det is ne Eckkneipe, keen Café in Mitte. || 비
 Jana: Papa, die Hälfte von meinen Kollegen isst kein Fleisch. Und die arbeiten alle hier im Kiez. || 아빠, 우리 회사 동료 절반이 고기를 안 먹어. 그리고 다 이 동네에서 일해.
 Tobi: Ich esse auch wenig Fleisch. Nur hier bei Kalle. Seine Bulette ist eine Ausnahme. || 저도 고기 잘 안 먹어요. 여기 칼레네서만 먹죠. 칼레 불레테는 예외예요.
 Kalle: Du isst kein Fleisch? Seit wann? Und warum erfahre ick det erst heute? || 너 고기 안 먹어? 언제부터? 근데 왜 그걸 오늘에서야 알게 되냐?
-Tobi: Seit zwei Jahren. Fast keins. Wegen dem Klima. Und weil es billiger ist. || 이 년 됐어요. 거의 안 먹어요. 기후 때문에요. 그리고 더 싸니까요.
+Tobi: Seit zwei Jahren. Fast keins. Wegen des Klimas. Und weil es billiger ist. || 이 년 됐어요. 거의 안 먹어요. 기후 때문에요. 그리고 더 싸니까요.
 Jana: Ich habe etwas mitgebracht. Eine Bulette aus Linsen. Ich habe sie gestern gemacht. Probiert mal. || 내가 뭘 좀 가져왔어. 렌틸콩 불레테. 어제 만들었어. 먹어 봐.
 Bine: Aus Linsen? Hm. Okay. Ich probiere. Aber ich verspreche nichts. || 렌틸콩으로? 흠. 좋아. 먹어 볼게. 근데 약속은 못 해.
 Edith: Ich auch. Mit dreiundachtzig probiert man alles einmal. Wer weiß, wie oft man noch die Chance hat. || 나도요. 여든셋이면 뭐든 한 번은 먹어 보는 거지. 기회가 얼마나 더 있을지 누가 알아요.
@@ -98,7 +98,7 @@ Edith: Herr Kowalski, probieren Sie doch mal. Nur ein kleines Stück, das tut ni
 Kalle: Na gut. Ein kleines Stück. Aber nur, weil Sie es sind, Frau Krüger. … Hm. || 좋아요. 아주 조금만. 부인이 하라니까 하는 거예요, 크뤼거 부인. …흠.
 Jana: Und? Sag schon, Papa. Wir warten alle. || 그래서? 빨리 말해, 아빠. 다들 기다리잖아.
 Kalle: Sie ist … nicht schlecht. Mit Senf vielleicht sogar gut. || 이거… 나쁘지 않네. 겨자 바르면 오히려 맛있을지도.
-Jana: Hast du das gehört, Bine? Er hat „gut" gesagt. Das hat er noch nie über etwas Veganes gesagt. || 들었어, 비네? 아빠가 „맛있다"고 했어. 비건 음식한테 그런 말 한 거 처음이야.
+Jana: Hast du das gehört, Bine? Er hat „gut" gesagt. Das hat er noch nie über etwas Veganes gesagt. || 들었어, 비네? 아빠가 „맛있다"고 했어. 비건 음식에 대해 그런 말 한 거 처음이야.
 Bine: Ich habe es gehört. Ich bin Zeugin. Und Tobi und Frau Krüger auch. || 들었지. 내가 증인이야. 토비랑 크뤼거 부인도 들었고.
 Kalle: Ich habe „vielleicht" gesagt. „Vielleicht gut". Mit Senf. Det ist ein großer Unterschied. || 나는 „어쩌면"이라고 했어. „어쩌면 맛있다". 겨자 바르면. 그건 큰 차이야.
 ## Wie bei Muttern | 엄마 손맛처럼
@@ -130,7 +130,7 @@ Jana: Früher war das Fleisch billiger. Und es gab keinen Mindestlohn. Die Zeite
 Bine: Ich finde sieben fünfzig fair. Am Kotti kostet sie acht. Und dort ist sie nicht so gut. || 7유로 50이면 괜찮은 것 같아. 코티에선 8유로 해. 그리고 거긴 이렇게 맛있지도 않아.
 Jana: Bulette mit Kartoffelsalat: acht fünfzig. Linsenbulette: auch acht fünfzig. || 불레테와 감자 샐러드, 8유로 50. 렌틸콩 불레테도 8유로 50.
 Kalle: Gleicher Preis? Linsen sind doch billiger als Fleisch! Det versteh ick nich. || 같은 가격? 렌틸콩이 고기보다 싸잖아! 그건 이해가 안 되네.
-Jana: Ja. Aber die Arbeit ist gleich. Und so verdienst du mehr. Das ist ganz normale Rechnung. || 응. 근데 일은 똑같잖아. 그리고 이렇게 하면 더 남아. 아주 평범한 계산이야.
+Jana: Ja. Aber die Arbeit ist gleich. Und so verdienst du mehr. Das ist eine ganz normale Rechnung. || 응. 근데 일은 똑같잖아. 그리고 이렇게 하면 더 남아. 아주 평범한 계산이야.
 Tobi: Das ist clever. Jana, du solltest eine Kneipe haben. Du kannst besser rechnen als wir alle. || 그거 영리하네요. 야나, 크나이페 하나 차려야겠다. 우리 누구보다 계산을 잘하잖아.
 Jana: Nein, danke. Ich habe schon genug Arbeit. Mein Chef ruft sogar am Feiertag an. || 아니, 됐어. 일은 이미 충분해. 우리 사장은 공휴일에도 전화한다고.
 Kalle: Und die Suppen? Soljanka und Kartoffelsuppe? Wat nehmen wir dafür? || 그럼 수프는? 솔랸카랑 감자 수프는? 그건 얼마 받지?

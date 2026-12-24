@@ -26,7 +26,7 @@ Paul: Guten Abend, Frau Krüger! Morgen ist Ihr Geburtstag, oder? Alles Gute! He
 Edith: Halt! Halt, halt, halt! Junger Mann, was machen Sie da? Sind Sie verrückt geworden? || 잠깐! 잠깐, 잠깐! 젊은이, 지금 뭐 하는 거예요? 정신이 나갔어요?
 Paul: Ich … gratuliere Ihnen? Das macht man doch so, oder? || 저… 축하드리는 건데요? 원래 그렇게 하는 거 아니에요?
 Edith: Heute ist der siebzehnte April. Mein Geburtstag ist morgen. Am achtzehnten. Nicht heute. || 오늘은 4월 17일이에요. 내 생일은 내일이고요. 18일. 오늘이 아니라.
-Paul: Ja, deshalb sage ich ja: morgen. Alles Gute für morgen. Ich dachte, das ist besonders nett. || 네, 그래서 말씀드리잖아요. 내일요. 내일을 위해 축하드려요. 그게 특히 친절한 건 줄 알았어요.
+Paul: Ja, deshalb sage ich ja: morgen. Alles Gute für morgen. Ich dachte, das ist besonders nett. || 네, 그래서 말씀드리잖아요. 내일요. 내일 일 미리 축하드리는 거예요. 그게 특히 친절한 건 줄 알았어요.
 Edith: Man gratuliert nie vorher. Nie! Das bringt Unglück. Das weiß doch jedes Kind. || 미리 축하하는 거 아니에요. 절대로! 그건 불운을 불러요. 그건 애들도 다 아는데.
 Paul: Wirklich? Das wusste ich nicht. In Cottbus … ach, in Cottbus ist das bestimmt auch so. || 정말요? 그건 몰랐어요. 코트부스에선… 아, 코트부스도 분명 그렇겠네요.
 Edith: In ganz Deutschland ist das so. Auch in Cottbus. Da bin ich mir ganz sicher. || 독일 전체가 다 그래요. 코트부스도요. 그건 내가 아주 확실히 알아요.
@@ -39,11 +39,11 @@ Edith: So. Jetzt habe ich wieder eine Chance auf dreiundachtzig. Gerade noch ein
 Paul: Glauben Sie das wirklich, Frau Krüger? An Glück und Unglück? || 그거 정말 믿으세요, 크뤼거 부인? 행운이랑 불운 같은 거요?
 Edith: Nein. Aber mit zweiundachtzig macht man keine Experimente. Man ist lieber vorsichtig. || 아니요. 하지만 여든둘에는 실험 같은 거 안 하는 거예요. 조심하는 게 낫지요.
 Paul: Kommen morgen viele Leute? Oder feiern Sie ganz klein? || 내일 사람들 많이 와요? 아니면 아주 조촐하게 하세요?
-Edith: Herr Kowalski macht Kaffee und Kuchen im Hof. Um drei. Sie sind natürlich eingeladen. Bringen Sie gute Laune mit. || 코발스키 씨가 안마당에서 커피랑 케이크를 준비한대요. 세 시에. 당신도 당연히 초대예요. 기분 좋게만 와요.
+Edith: Herr Kowalski macht Kaffee und Kuchen im Hof. Um drei. Sie sind natürlich eingeladen. Bringen Sie gute Laune mit. || 코발스키 씨가 안마당에서 커피랑 케이크를 준비한대요. 세 시에. 호프만 씨도 당연히 초대받은 거예요. 기분 좋게만 와요.
 Paul: Danke! Dann gratuliere ich morgen. Zum richtigen Zeitpunkt. Diesmal mache ich alles richtig. || 감사합니다! 그럼 내일 축하드릴게요. 제때에요. 이번엔 다 제대로 할게요.
-Edith: Ab null Uhr dürfen Sie. Aber bitte nicht klingeln. Ich schlafe dann. Morgen um drei ist früh genug. || 자정부터는 해도 돼요. 대신 초인종은 누르지 마요. 그때는 자고 있으니까. 내일 세 시면 충분히 일러요.
+Edith: Ab null Uhr dürfen Sie. Aber bitte nicht klingeln. Ich schlafe dann. Morgen um drei ist früh genug. || 자정부터는 해도 돼요. 대신 초인종은 누르지 마요. 그때는 자고 있으니까. 내일 세 시에 해도 충분해요.
 ## Samstag, Viertel vor drei | 토요일, 두 시 사십오 분
-Kalle: Bine, der Tisch steht schief. Links ist er höher. Da rutschen ja die Tassen runter. || 비네, 테이블이 기울었어. 왼쪽이 더 높아. 그러다 잔이 미끄러지겠다.
+Kalle: Bine, der Tisch steht schief. Links ist er höher. Da rutschen ja die Tassen runter. || 비네, 테이블이 기울었어. 왼쪽이 더 높아. 그러다 찻잔이 미끄러지겠다.
 Bine: Der Hof ist schief, Kalle. Nicht der Tisch. Der Hof war schon immer schief. || 안마당이 기운 거야, 칼레. 테이블 말고. 안마당은 원래부터 기울었어.
 Kalle: Dann leg einen Bierdeckel drunter. Davon haben wir ja genug in der Kneipe. || 그럼 맥주 받침을 하나 끼워. 가게에 그건 넘치게 있잖아.
 Bine: Schon gemacht. Zwei Bierdeckel. Jetzt steht er gerade. Was gibt es für Kuchen? || 벌써 했지. 받침 두 개. 이제 똑바로 서. 케이크는 뭐 있어?
@@ -78,7 +78,7 @@ Can: Sie haben doch erst eine Karte bekommen. Das zählt doch nicht. || 아직 �
 Edith: Dann ist sie die schönste und die erste. Das zählt doppelt. || 그럼 제일 예쁘고 첫 번째 카드구나. 그럼 두 배로 쳐 줘야지.
 Derya: Und hier ist noch eine Kleinigkeit von uns. Tee aus Rize. Vom Schwarzen Meer. Der ist sehr stark. || 그리고 이건 저희가 드리는 작은 선물이에요. 리제 차예요. 흑해 지방 거요. 아주 진해요.
 Edith: Türkischer Tee! Den trinke ich gern. Danke, ihr Lieben. Mit ein bisschen Zucker ist er am besten. || 튀르키예 차! 이거 좋아하는데. 고마워요, 다들. 설탕 조금 넣으면 제일 맛있지.
-Kalle: So, Frau Krüger, setzen Sie sich. Hier, der Ehrenplatz. Mit Kissen. Den hab ick extra aus der Kneipe geholt. || 자, 크뤼거 부인, 앉으세요. 여기 상석이에요. 쿠션도 있어요. 일부러 가게에서 가져왔어요.
+Kalle: So, Frau Krüger, setzen Sie sich. Hier, der Ehrenplatz. Mit Kissen. Det hab ick extra aus der Kneipe geholt. || 자, 크뤼거 부인, 앉으세요. 여기 상석이에요. 쿠션도 있어요. 일부러 가게에서 가져왔어요.
 Edith: Ein Kissen? Bin ich eine Königin? So etwas habe ich ja noch nie bekommen. || 쿠션까지? 내가 여왕이에요? 이런 대접은 처음 받아 보네.
 Bine: Heute schon. Heute sind Sie die Königin vom Hinterhof. Und wir sind Ihre Diener. || 오늘은 그래요. 오늘은 뒷마당의 여왕님이에요. 그리고 우리는 여왕님의 신하고요.
 Edith: Dann möchte ich als Königin Kaffee. Mit viel Milch. Und ein Stück Käsekuchen dazu. || 그럼 여왕으로서 커피를 명하노라. 우유 많이. 치즈케이크 한 조각도 곁들여서.
@@ -87,7 +87,7 @@ Kalle: Kommt sofort, Majestät. Der Kaffee ist schon fertig. || 바로 대령합
 Paul: Herzlichen Glückwunsch, Frau Krüger. Heute zum richtigen Zeitpunkt. Ich habe extra bis heute gewartet. || 생신 축하드려요, 크뤼거 부인. 오늘은 제때 하는 거예요. 일부러 오늘까지 기다렸어요.
 Edith: Danke, Herr Hoffmann. Und gestern? Was war gestern? || 고마워요, 호프만 씨. 그럼 어제는요? 어제는 무슨 일이 있었죠?
 Paul: Gestern habe ich nichts gesagt. Gar nichts. Nur „Guten Abend", sonst nichts. || 어제는 아무 말도 안 했어요. 하나도요. „안녕하세요"뿐, 다른 말은 없었어요.
-Edith: Sehr gut. Sie lernen schnell. Aus Ihnen wird noch ein richtiger Berliner. || 아주 좋아요. 빨리 배우네. 당신 진짜 베를린 사람 되겠어요.
+Edith: Sehr gut. Sie lernen schnell. Aus Ihnen wird noch ein richtiger Berliner. || 아주 좋아요. 빨리 배우네. 호프만 씨는 진짜 베를린 사람이 되겠어요.
 Can: Frau Krüger, wann sind Sie geboren? Das ist schon lange her, oder? || 크뤼거 할머니, 언제 태어나셨어요? 엄청 오래전이죠?
 Edith: Am achtzehnten April neunzehnhundertdreiundvierzig. In Berlin-Wedding. Im Norden von Berlin. || 1943년 4월 18일. 베를린 베딩에서. 베를린 북쪽이야.
 Can: Neunzehnhundertdreiundvierzig! Da war ja noch Krieg! Das haben wir in der Schule gehört. || 1943년이요! 그때는 아직 전쟁 중이었잖아요! 학교에서 들었어요.
@@ -117,7 +117,7 @@ Gisela: Du bist drei Jahre jünger. Du bleibst immer die Kleine. Daran ändert s
 Edith: Wie geht es dir? Wie ist das Essen im Heim? Bekommst du genug? || 언니는 어때? 요양원 밥은 어때? 충분히 먹어?
 Gisela: Das Essen ist schlecht. Aber die Pflegerinnen sind gut. Und Karin besucht mich jeden Sonntag. Das ist das Wichtigste. || 밥은 별로야. 그래도 간병인들은 좋아. 그리고 카린이 일요일마다 와. 그게 제일 중요하지.
 Edith: Karin ist da? Meine Nichte? Heute, an einem Samstag? || 카린이 와 있어? 내 조카딸? 오늘, 토요일에?
-Gisela: Sie steht neben mir. Und ihr Sohn Lukas auch. Dein Großneffe. Sie sind extra heute gekommen. || 내 옆에 있어. 걔 아들 루카스도. 네 조카손주. 오늘 일부러 왔어.
+Gisela: Sie steht neben mir. Und ihr Sohn Lukas auch. Dein Großneffe. Sie sind heute extra gekommen. || 내 옆에 있어. 걔 아들 루카스도. 네 조카손주. 오늘 일부러 왔어.
 Edith: Lukas! Wie groß ist er jetzt? Kinder wachsen ja so schnell. || 루카스! 이제 얼마나 컸어? 애들은 정말 빨리 크잖아.
 Gisela: Größer als sein Vater. Er ist fünfzehn. Er sagt: Alles Gute, Tante Edith! Er winkt dir. || 아빠보다 더 커. 열다섯 살이야. 에디트 이모할머니, 축하드린대! 너한테 손 흔들고 있어.
 Edith: Danke, Lukas! Gisela, um meinen Hals hängt noch dein Kettchen. Von neunzehnhundertneunundachtzig. Siehst du es? || 고마워, 루카스! 언니, 내 목에 아직 언니 목걸이 걸려 있어. 1989년에 준 거. 보여?
@@ -136,7 +136,7 @@ Frau Schulze: Sehr schön gesagt, Frau Krüger. Auf Ihr Wohl! Und auf viele weit
 Bine: Auf Edith! Auf die Königin vom Hinterhof! Prost, alle zusammen! || 에디트를 위하여! 뒷마당의 여왕님을 위하여! 다 같이 건배!
 Edith: Und noch etwas: Wer Geburtstag hat, gibt einen aus. Herr Kowalski, ich bezahle den Kaffee. Für alle. || 그리고 하나 더. 생일인 사람이 한턱내는 거예요. 코발스키 씨, 커피값은 내가 낼게요. 모두 다요.
 Kalle: Auf keinen Fall. Heute bezahlen Sie nüscht. Det kommt gar nicht in Frage. || 절대 안 돼요. 오늘은 한 푼도 안 내세요. 그건 말도 안 돼요.
-Edith: Doch. Das ist Tradition. Mit Traditionen spielt man nicht. Das haben Sie gestern gesehen. Fragen Sie Herrn Hoffmann. || 내야지요. 그게 전통이에요. 전통 가지고 장난치는 거 아니에요. 어제 봤잖아요. 호프만 씨한테 물어봐요.
+Edith: Doch. Das ist Tradition. Mit Traditionen spielt man nicht. Das hat Herr Hoffmann gestern gelernt. Fragen Sie ihn. || 내야지요. 그게 전통이에요. 전통 가지고 장난치는 거 아니에요. 호프만 씨가 어제 배웠어요. 호프만 씨한테 물어봐요.
 Kalle: Okay. Dann bezahlen Sie einen Kaffee. Einen. Und den Rest bezahlt die Ecke. Det ist mein letztes Wort. || 좋아요. 그럼 커피 한 잔만 내세요. 딱 한 잔. 나머지는 우리 가게가 낼게요. 이게 제 마지막 말이에요.
 Edith: Abgemacht. Frau Schulze, Ihr Käsekuchen ist der beste in ganz Neukölln. Das sage ich nicht nur, weil heute mein Geburtstag ist. || 그렇게 하죠. 슐체 부인, 부인 치즈케이크가 노이쾰른에서 제일 맛있어요. 오늘이 내 생일이라서 하는 말이 아니에요.
 Frau Schulze: Danke. Es gibt noch zwei Stücke. Ich habe gezählt. Zwei Stücke, nicht mehr. || 고마워요. 아직 두 조각 남았어요. 세어 봤어요. 두 조각, 그 이상은 없어요.

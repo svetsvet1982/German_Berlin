@@ -15,7 +15,7 @@
 #note: Das Fahrrad ist weg. / Es ist gestohlen worden. / Jemand hat es geklaut. — '없어졌다'의 세 단계. klauen은 구어, stehlen은 표준어.
 #note: sein + 과거분사(이동·상태 변화): ist gefahren, ist gekommen, ist passiert, ist verschwunden, bin aufgestanden. haben + 과거분사(그 밖의 대부분): habe abgeschlossen, hat gesehen, haben gekauft.
 #note: Anzeige erstatten = (경찰에) 신고하다. 베를린 경찰은 온라인 신고소(Internetwache)에서 자전거 도난 신고를 받는다. 이때 Rahmennummer(차대 번호)와 Kaufbeleg(구매 영수증)이 중요하다.
-#note: anschließen an + 4격 = ~에 묶다. „Ich habe es nur abgeschlossen, nicht angeschlossen." — 잠그기만 하고 고정물에 묶지는 않았다는 뜻. 도난 신고에서 자주 나오는 구별이다.
+#note: anschließen an + 3격/4격 = ~에 묶다(am Bügel / an den Bügel). „Ich habe es nur abgeschlossen, nicht angeschlossen." — 잠그기만 하고 고정물에 묶지는 않았다는 뜻. 도난 신고에서 자주 나오는 구별이다.
 #note: Mist! — 가벼운 탄식. 아이도 어른 앞에서 쓸 수 있는 수준이다. [속어]가 아니다.
 ## Halb acht im Hof | 일곱 시 반, 안마당
 Can: Mama! Mama, komm schnell! Bitte, komm sofort in den Hof, es ist wichtig! || 엄마! 엄마, 빨리 와 봐! 제발, 지금 바로 안마당으로 와, 중요한 일이야!
@@ -23,14 +23,14 @@ Derya: Can, was ist los? Ich bin gerade erst nach Hause gekommen. Ich habe noch 
 Can: Mein Fahrrad ist weg! Es ist einfach verschwunden, Mama! || 내 자전거가 없어졌어! 그냥 사라져 버렸어, 엄마!
 Derya: Weg? Bist du sicher? Hast du wirklich gut geguckt? || 없어졌다고? 확실해? 진짜 잘 찾아봤어?
 Can: Ja! Gestern Abend hat es hier gestanden. Neben dem Baum. Ich habe es selbst hier hingestellt. || 응! 어젯밤엔 여기 있었어. 나무 옆에. 내가 직접 여기 세워 뒀어.
-Derya: Vielleicht hat es jemand nur woanders hingestellt. Das passiert im Hof manchmal. || 누가 그냥 다른 데로 옮겨 놨을 수도 있잖아. 안마당에선 가끔 그러잖아.
+Derya: Vielleicht hat es jemand nur woanders hingestellt. Das passiert im Hof manchmal. || 누가 그냥 다른 데로 옮겨 놨을 수도 있잖아. 안마당에선 가끔 그런 일이 있어.
 Can: Nein, Mama. Ich habe überall gesucht. Im ganzen Hof. Schon seit zehn Minuten. || 아니야, 엄마. 다 찾아봤어. 안마당 전부. 벌써 십 분째야.
 Derya: Auch hinten, bei den Mülltonnen? Da stehen manchmal alte Räder. || 뒤쪽 쓰레기통 옆에도? 거기 가끔 낡은 자전거들이 있잖아.
 Can: Auch da. Und im Keller. Es ist nicht da. Es ist nirgends, Mama. || 거기도. 지하실도. 없어. 어디에도 없어, 엄마.
 Derya: Hast du es gestern abgeschlossen? Denk bitte genau nach. || 어제 자물쇠는 채웠어? 잘 생각해 봐.
 Can: Ja, natürlich! Mit dem neuen Schloss. Das ist ein ganz dickes Schloss. || 응, 당연하지! 새 자물쇠로. 아주 두꺼운 자물쇠야.
 Derya: Und hast du es auch angeschlossen? Am Bügel? Das ist wichtig, Can. || 그리고 거치대에도 묶었어? 그게 중요해, 잔.
-Can: Am Bügel war kein Platz mehr. Da standen schon fünf Räder. Deshalb habe ich es zum Baum gestellt. || 거치대엔 자리가 없었어. 벌써 자전거 다섯 대가 있었거든. 그래서 나무 옆에 세운 거야.
+Can: Am Bügel war kein Platz mehr. Da standen schon fünf Räder. Deshalb habe ich es neben den Baum gestellt. || 거치대엔 자리가 없었어. 벌써 자전거 다섯 대가 있었거든. 그래서 나무 옆에 세운 거야.
 Derya: Also hast du es nur abgeschlossen. Nicht angeschlossen. Nicht am Bügel und nicht am Baum. || 그러니까 자물쇠만 채우고, 어디에 묶지는 않았구나. 거치대에도, 나무에도.
 Can: Ist das schlimm? Das Schloss war doch zu. || 그게 큰일이야? 자물쇠는 잠겨 있었잖아.
 Derya: Na ja. Dann kann man das Rad einfach wegtragen. Ein Kinderrad ist nicht so schwer. || 글쎄. 그러면 자전거를 그냥 들고 갈 수 있거든. 어린이 자전거는 그렇게 무겁지 않잖아.
@@ -39,7 +39,7 @@ Derya: Ich weiß, mein Schatz. Das tut mir so leid. Komm her, ich drücke dich m
 Can: Opa wird traurig sein. Oder böse. Vielleicht kauft er mir nie wieder etwas. || 할아버지가 슬퍼하실 거야. 아니면 화내시거나. 다시는 아무것도 안 사 주실지도 몰라.
 Derya: Opa ist nicht böse auf dich. Komm, wir fragen Tobi. Seine Werkstatt ist schon offen. Er kennt sich mit Fahrrädern aus. || 할아버지는 너한테 화 안 내셔. 가자, 토비한테 물어보자. 공방 벌써 열었어. 토비는 자전거를 잘 알잖아.
 ## In der Werkstatt | 공방에서
-Tobi: Guten Morgen, ihr zwei! So früh schon wach? Ich habe gerade erst Kaffee gekocht. || 좋은 아침, 두 사람! 벌써 이렇게 일찍 일어났어요? 나 방금 커피 끓였는데.
+Tobi: Guten Morgen, ihr zwei! So früh schon wach? Ich habe gerade erst Kaffee gekocht. || 좋은 아침, 두 사람! 벌써 이렇게 일찍 일어났어요? 나 방금 커피 끓였는데요.
 Derya: Ich bin noch gar nicht im Bett gewesen. Nachtschicht. Die ganze Nacht im Krankenhaus. || 나는 아직 잠자리에도 못 들어갔어요. 밤 근무였거든요. 밤새 병원에 있었어요.
 Tobi: Oh. Und du, Can? Warum guckst du so traurig? Hast du schlecht geschlafen? || 아이고. 그럼 넌, 잔? 왜 그렇게 시무룩해? 잠 못 잤어?
 Can: Mein Fahrrad ist gestohlen worden. Heute Nacht. Hier bei uns im Hof. || 내 자전거 도둑맞았어요. 어젯밤에. 바로 여기 우리 안마당에서요.
@@ -51,24 +51,24 @@ Tobi: Hm. Das passiert leider oft. In Berlin werden jeden Tag viele Räder gekla
 Can: Jeden Tag? Wie viele? Zehn? Zwanzig? || 매일요? 몇 대나요? 열 대? 스무 대?
 Tobi: Sehr viele. Mehr als hundert, glaube ich. Genau weiß ich es nicht. || 엄청 많아. 백 대도 넘을걸, 아마. 정확히는 몰라.
 Can: Mehr als hundert! Und die Polizei macht nichts? Das ist doch nicht fair! || 백 대도 넘게요! 그런데 경찰은 아무것도 안 해요? 그건 불공평하잖아요!
-Tobi: Die Polizei kann nicht überall sein. Aber wir machen trotzdem eine Anzeige. Das ist wichtig, auch für die Versicherung. || 경찰이 모든 곳에 있을 순 없지. 그래도 우리는 신고는 할 거야. 그게 중요해, 보험 때문에도.
+Tobi: Die Polizei kann nicht überall sein. Aber wir machen trotzdem eine Anzeige. Das ist wichtig, auch für die Versicherung. || 경찰이 모든 곳에 있을 순 없지. 그래도 신고는 할 거야. 그게 중요해, 보험 때문에도.
 Derya: Müssen wir dafür zur Wache gehen? Ich bin so müde. Ich kann kaum noch stehen. || 그거 하려면 경찰서에 가야 해요? 나 너무 피곤한데. 서 있기도 힘들어요.
 Tobi: Nein, das geht online. Bei der Internetwache. Ich habe das schon oft gemacht. Es dauert nur zwanzig Minuten. || 아니요, 온라인으로 돼요. 인터넷 신고소에서요. 나 그거 여러 번 해 봤어요. 이십 분이면 돼요.
 Derya: Für deine Kunden? Machst du das für sie? || 손님들 때문에요? 손님들 대신 해 줘요?
 Tobi: Für meine Kunden. Und zweimal für mich. Leider. || 손님들 때문에요. 그리고 두 번은 내 거였고요. 안타깝게도요.
 Can: Dir haben sie auch ein Rad geklaut? Du bist doch Fahrradmechaniker! Du hast doch die besten Schlösser! || 아저씨도 자전거 도둑맞았어요? 자전거 정비사잖아요! 제일 좋은 자물쇠도 있잖아요!
 Tobi: Auch Mechaniker haben Pech. Komm, setz dich. Wir machen das zusammen. Hier ist mein Laptop. || 정비사도 운 나쁠 때가 있지. 이리 와, 앉아. 같이 하자. 여기 내 노트북이야.
-Derya: Danke, Tobi. Du rettest meinen Morgen. Ohne dich würde ich jetzt einfach weinen. || 고마워요, 토비. 덕분에 내 아침이 살았네요. 당신 없었으면 그냥 울었을 거예요.
+Derya: Danke, Tobi. Du rettest mir den Morgen. Ohne dich würde ich jetzt einfach weinen. || 고마워요, 토비. 덕분에 내 아침이 살았네요. 토비 아니었으면 그냥 울었을 거예요.
 ## Frau Schulze hat etwas gesehen | 슐체 부인이 뭔가를 봤다
 Frau Schulze: Guten Morgen. Ist etwas passiert? Ich habe Rufe im Hof gehört. Ich war gerade am Briefkasten. || 좋은 아침이에요. 무슨 일 있어요? 안마당에서 소리치는 걸 들었는데요. 마침 우편함에 갔다 오던 길이에요.
 Derya: Guten Morgen, Frau Schulze. Cans Fahrrad ist gestohlen worden. Heute Nacht, hier im Hof. || 안녕하세요, 슐체 부인. 잔의 자전거를 도둑맞았어요. 어젯밤에, 여기 안마당에서요.
 Frau Schulze: Oh nein. Das tut mir leid, Can. Das war doch dein neues Fahrrad, oder? || 저런. 안됐구나, 잔. 그거 네 새 자전거였지?
 Can: Danke, Frau Schulze. Ja, das war mein neues. Ganz neu. || 고맙습니다, 슐체 부인. 네, 새 거였어요. 완전 새 거요.
 Frau Schulze: Wann ist das passiert? Heute Nacht? Oder schon gestern Abend? || 언제 그랬대요? 어젯밤에요? 아니면 벌써 어제저녁에요?
-Derya: Wahrscheinlich. Gestern Abend um acht war es noch da. Can hat es selbst gesehen. || 아마도요. 어제저녁 여덟 시에는 아직 있었거든요. 잔이 직접 봤대요.
+Derya: Wahrscheinlich heute Nacht. Gestern Abend um acht war es noch da. Can hat es selbst gesehen. || 아마 밤사이에요. 어제저녁 여덟 시에는 아직 있었거든요. 잔이 직접 봤대요.
 Frau Schulze: Hm. Ich bin heute Nacht um zwei aufgestanden. Krümel wollte etwas essen. Er ist sehr laut, wenn er Hunger hat. || 음. 내가 어젯밤 두 시에 일어났어요. 크뤼멜이 뭘 먹고 싶어 해서요. 배고프면 아주 시끄럽거든요.
 Tobi: Und? Haben Sie etwas gesehen? Vielleicht ist das wichtig für uns. || 그래서요? 뭐 보셨어요? 우리한테 중요할 수도 있어요.
-Frau Schulze: Ich habe aus dem Fenster geguckt. Die Haustür zum Hof war offen. Ganz offen. Das hat mich sehr geärgert. || 창밖을 내다봤어요. 안마당으로 가는 현관문이 열려 있었어요. 활짝요. 그게 아주 화가 났어요.
+Frau Schulze: Ich habe aus dem Fenster geguckt. Die Haustür zum Hof war offen. Ganz offen. Das hat mich sehr geärgert. || 창밖을 내다봤어요. 안마당으로 가는 현관문이 열려 있었어요. 활짝요. 그래서 아주 화가 났어요.
 Derya: Die Haustür war offen? Um zwei Uhr nachts? Dann kann ja jeder in den Hof kommen. || 현관문이 열려 있었다고요? 새벽 두 시에요? 그럼 아무나 안마당에 들어올 수 있잖아요.
 Frau Schulze: Ja. Das Schloss ist seit Wochen kaputt. Ich habe der Hausverwaltung schon drei E-Mails geschrieben. Sehr höflich, natürlich. || 네. 자물쇠가 몇 주째 고장이에요. 관리회사에 벌써 이메일을 세 번이나 보냈어요. 물론 아주 정중하게요.
 Tobi: Und? Was hat die Hausverwaltung geantwortet? Kommt bald jemand? || 그래서요? 관리회사에서 뭐라고 답했어요? 곧 누가 온대요?
@@ -82,7 +82,7 @@ Frau Schulze: Und schreiben Sie bitte auch: Das Schloss ist kaputt. Seit Wochen.
 Derya: Das schreiben wir auch, Frau Schulze. Ganz bestimmt. Danke, dass Sie uns helfen. || 그것도 쓸게요, 슐체 부인. 꼭이요. 도와주셔서 고마워요.
 ## Die Anzeige | 신고서
 Tobi: So. Hier ist die Seite von der Polizei. Wir klicken auf „Diebstahl". Dann kommen ein paar Fragen. || 자. 여기가 경찰 사이트예요. „절도"를 누르고요. 그러면 질문이 몇 개 나와요.
-Can: Darf ich tippen? Ich bin schnell auf der Tastatur. || 제가 입력해도 돼요? 저 자판 빨리 쳐요.
+Can: Darf ich tippen? Ich kann ganz schnell tippen. || 제가 입력해도 돼요? 저 자판 빨리 쳐요.
 Tobi: Klar. Erste Frage: Wann ist es passiert? Schreib die Zeit so genau wie möglich. || 그럼. 첫 번째 질문. 언제 일어났나요? 시간은 최대한 정확하게 써.
 Can: Gestern Abend nach acht. Oder heute Nacht. Genau weiß ich es ja nicht. || 어제저녁 여덟 시 이후요. 아니면 어젯밤이요. 정확히는 모르잖아요.
 Tobi: Dann schreib: zwischen zwanzig Uhr und sieben Uhr dreißig. Um halb acht hast du es ja gesucht. || 그럼 이렇게 써. 20시부터 7시 30분 사이. 일곱 시 반에 네가 찾았으니까.
@@ -102,7 +102,7 @@ Tobi: Ehrlich, Can? Meistens nicht. Aber manchmal schon. Ich habe das schon erle
 Can: Dann hoffe ich auf manchmal. Ganz fest. || 그럼 저는 가끔에 걸게요. 아주 굳게요.
 Tobi: Das ist die richtige Einstellung. So denken gute Mechaniker auch. || 그게 바로 올바른 자세야. 좋은 정비사들도 그렇게 생각하지.
 ## Ein Anruf bei Opa | 할아버지에게 전화
-Derya: Ich rufe jetzt Opa an. Wegen dem Kaufbeleg. Er ist morgens immer schon früh wach. || 지금 할아버지한테 전화할게. 영수증 때문에. 할아버지는 아침에 늘 일찍 일어나시잖아.
+Derya: Ich rufe jetzt Opa an. Wegen des Kaufbelegs. Er ist morgens immer schon früh wach. || 지금 할아버지한테 전화할게. 영수증 때문에. 할아버지는 아침에 늘 일찍 일어나시잖아.
 Can: Sagst du ihm, dass das Rad weg ist? Sofort, am Telefon? || 자전거 없어졌다고 말할 거야? 지금 바로, 전화로?
 Derya: Das muss ich, Can. Aber du kannst auch selbst mit ihm sprechen. Vielleicht ist das besser. || 말해야지, 잔. 그런데 네가 직접 말씀드려도 돼. 그게 더 나을지도 몰라.
 Can: Ich habe Angst. Er hat so viel Geld dafür bezahlt. Und ich habe nicht gut aufgepasst. || 무서워. 할아버지가 그거 사느라 돈 엄청 많이 쓰셨잖아. 그런데 내가 잘 안 지켰고.
@@ -111,8 +111,8 @@ Can: Hat man ihm auch schon mal ein Rad geklaut? Das hat er mir nie erzählt. ||
 Derya: Ich glaube, dreimal. Einmal sogar direkt vor der Moschee. Das hat er mir einmal erzählt. || 세 번일걸. 한 번은 심지어 모스크 바로 앞에서. 할아버지가 한번 얘기해 주셨어.
 Can: Vor der Moschee? Das ist ja frech! Wer macht denn so was? || 모스크 앞에서? 진짜 뻔뻔하다! 누가 그런 짓을 해?
 Derya: Sehr frech. Also: Er versteht dich. Willst du anrufen? Du musst nicht, aber du kannst. || 아주 뻔뻔하지. 그러니까 할아버지는 널 이해하실 거야. 전화해 볼래? 꼭 안 해도 되지만, 해도 돼.
-Can: Okay. Aber du bleibst neben mir. Die ganze Zeit, Mama. || 알았어. 대신 엄마 옆에 있어. 계속, 엄마.
-Derya: Ich bleibe neben dir. Hier, es klingelt schon. Du schaffst das. || 옆에 있을게. 여기, 벌써 신호 간다. 넌 할 수 있어.
+Can: Okay. Aber du bleibst bei mir. Die ganze Zeit, Mama. || 알았어. 대신 엄마 옆에 있어. 계속, 엄마.
+Derya: Ich bleibe bei dir. Hier, es klingelt schon. Du schaffst das. || 옆에 있을게. 여기, 벌써 신호 간다. 넌 할 수 있어.
 Can: Hallo, Dede? Ich bin's, Can. … Ja, mir geht's gut. Aber … ich muss dir etwas sagen. || 여보세요, 할아버지? 저 잔이에요. … 네, 저 잘 지내요. 그런데… 말씀드릴 게 있어요.
 Derya: Sag es einfach. Ganz ruhig. Er hört dir zu. || 그냥 말해. 천천히. 할아버지가 들어 주실 거야.
 Can: Mein Fahrrad ist gestohlen worden. Ich habe es nur abgeschlossen. Nicht angeschlossen. … Wirklich? Du bist nicht böse? … Okay. Ja. Ich frage Mama. || 제 자전거 도둑맞았어요. 자물쇠만 채우고 어디에 묶지는 않았어요. … 정말요? 화 안 나셨어요? … 네. 알았어요. 엄마한테 물어볼게요.
@@ -132,7 +132,7 @@ Tobi: Klar. Du lernst, wie man Bremsen einstellt. Und wie man einen Reifen wechs
 Can: Mama, darf ich? Bitte! Bitte, bitte, bitte! || 엄마, 해도 돼? 제발! 제발, 제발, 제발!
 Derya: Wenn du deine Hausaufgaben vorher machst, ja. Erst die Schule, dann die Werkstatt. || 숙제 먼저 하면, 그래. 학교가 먼저고, 그다음이 공방이야.
 Can: Ich mache sie heute schon. Alle! Sogar Mathe! || 오늘 벌써 다 할게. 전부! 수학까지!
-Derya: Das habe ich noch nie gehört. Tobi, du bist ein Zauberer. Wie machst du das? || 그런 말은 처음 듣네. 토비, 당신 마법사예요. 어떻게 한 거예요?
+Derya: Das habe ich noch nie gehört. Tobi, du bist ein Zauberer. Wie machst du das? || 그런 말은 처음 듣네. 토비, 완전 마법사네요. 어떻게 한 거예요?
 Tobi: Kein Zauberer. Nur ein Mechaniker mit einem rostigen Fahrrad. Und mit viel Geduld. || 마법사 아니에요. 녹슨 자전거 가진 정비사일 뿐이죠. 인내심이 많은 정비사요.
 Can: Und das neue Rad schließe ich immer an. Am Bügel. Versprochen. Auch wenn ich warten muss. || 그리고 새 자전거는 꼭 거치대에 묶을게요. 약속해요. 기다려야 해도요.
 Tobi: Und wir machen eine Codierung. Dann steht deine Nummer direkt auf dem Rahmen. Das sieht jeder sofort. || 그리고 각인도 하자. 그러면 네 번호가 차체에 바로 새겨지거든. 누구든 바로 알아볼 수 있어.
