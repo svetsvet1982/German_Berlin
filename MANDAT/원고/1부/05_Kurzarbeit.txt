@@ -99,7 +99,7 @@ TOBIAS: Wir haben mit einem Faktor von null Komma fünf gerechnet. Ein halbes Mo
 > 계수 0.5로 계산했습니다. 근속 연수 1년당 월급 절반입니다.
 ROTHER: Null Komma fünf. Als hier in Marienfelde das letzte Werk zugemacht hat, gab's eins Komma zwei.
 > 0.5라. 지난번 여기 마리엔펠데에서 공장 하나 문 닫을 땐 1.2였어요.
-TOBIAS: Diese Firma hatte damals keine elf Wochen Liquidität.
+TOBIAS: Diese Firma hatte damals nicht nur noch elf Wochen Liquidität.
 > 그때 그 회사는 유동성이 11주밖에 안 남은 상황은 아니었죠.
 ROTHER: Ach, und jetzt sind wir schuld, dass die Kasse leer ist?
 > 아, 그럼 이제 금고가 빈 게 우리 탓이란 거요?
@@ -170,11 +170,11 @@ SCHULZE: Da war ich noch in der Schule. Aber hier kennt jeder die Geschichte. Sa
 SELIN: Mit Namen?
 > 이름까지?
 SCHULZE: Nicht mit Namen, aber mit Abteilungen. Jeder wusste, wer gemeint war. Detlefs Bruder war auf der Liste.
-> 이름은 아니고, 부서별로. 그래도 누군지 다 알았지. 데틀레프 형이 그 명단에 있었어.
+> 이름은 아니고, 부서별로. 그래도 누군지 다 알았지. 데틀레프의 형이 그 명단에 있었어.
 SELIN: Oh.
 > 아.
 SCHULZE: Und weißt du, was das Schlimmste war? Danach hat ihn keiner mehr gefragt. Er war nur noch eine Zeile.
-> 그리고 제일 최악이 뭐였는지 알아? 그 뒤로 아무도 그분한테 묻지 않았대. 그냥 한 줄이 돼 버린 거야.
+> 그리고 제일 나빴던 게 뭐였는지 알아? 그 뒤로 아무도 그분한테 묻지 않았대. 그냥 한 줄이 돼 버린 거야.
 SELIN: Darf ich dir sagen, was wir eigentlich vorhaben — ohne Prozente? In zwei Sätzen?
 > 우리가 사실 뭘 하려는 건지 말해도 될까 — 퍼센트 없이? 두 문장으로?
 SCHULZE: Zwei Sätze. Mehr hast du nicht.
@@ -255,13 +255,13 @@ TOBIAS: Ich schreibe es mir auf. In eine Tabelle.
 > 적어 둘게. 표에다.
 SELIN: Jana sagt, die Currywurst war heute wirklich gut. Die zehn Prozent haben also gestimmt.
 > 야나가 그러는데 오늘 커리부어스트가 진짜 맛있었대. 10퍼센트는 맞았네.
-KATHARINA: Moment, Frankfurt ruft an. — Brandt? … Mainlogistik? … Seit wann ist die Strecke gesperrt?
-> 잠깐, 프랑크푸르트 전화야. — 브란트입니다. …마인로지스틱이요? …언제부터 구간이 폐쇄됐다고요?
+KATHARINA: Moment, Frankfurt ruft an. — Brandt? … Mainlogistik? … Wie lange ist die Strecke gesperrt?
+> 잠깐, 프랑크푸르트 전화야. — 브란트입니다. …마인로지스틱이요? …구간이 얼마 동안 폐쇄된다고요?
 KATHARINA: … Fünf Monate? Und die Kunden? … Gut, ich bin morgen früh da.
 > …5개월이요? 그럼 고객들은요? …알겠습니다, 내일 아침에 가겠습니다.
 TOBIAS: Lass mich raten. Die Bahn.
 > 맞혀 볼게. 철도지.
-KATHARINA: Ein Logistiker am Osthafen. Eine wichtige Güterstrecke wird generalsaniert, und die Lieferungen kommen nicht mehr an.
+KATHARINA: Ein Logistiker am Osthafen. Eine wichtige Güterstrecke wird generalsaniert, und die Lieferungen kommen nicht mehr pünktlich an.
 > 오스트하펜의 물류회사야. 주요 화물 노선이 전면 보수에 들어가서 배송이 더 이상 제때 도착을 못 한대.
 SELIN: Dann fahren wir mit dem ICE nach Frankfurt? Hoffentlich ist der pünktlich.
 > 그럼 ICE 타고 프랑크푸르트 가? 제시간에 오면 좋겠다.

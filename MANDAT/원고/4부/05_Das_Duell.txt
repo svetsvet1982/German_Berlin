@@ -52,8 +52,8 @@ TOBIAS: Dann sage ich es Ihnen. Und dann entscheiden Sie, ob Sie mich noch haben
 > 그럼 말씀드리죠. 그다음엔 그래도 제가 필요하신지 장관님이 결정하시면 됩니다.
 FALLER: Charmant. Noch einer von der Sorte.
 > 상냥하시군. 같은 부류가 또 하나 왔네.
-SELIN: Herr Faller, das ist Tobias. Tobias, das ist Herr Faller. Ihr werdet euch hassen und dann sehr gut zusammenarbeiten.
-> 팔러 씨, 이쪽은 토비아스예요. 토비아스, 이분은 팔러 씨. 둘이 서로 싫어하다가 엄청 잘 맞을 거야.
+SELIN: Herr Faller, das ist Tobias. Tobias, das ist Herr Faller. Sie werden sich hassen und dann sehr gut zusammenarbeiten.
+> 팔러 씨, 이쪽은 토비아스예요. 토비아스, 이분은 팔러 씨. 두 분, 서로 싫어하다가 엄청 잘 맞으실 거예요.
 TOBIAS: Wie viel Zeit haben wir bis zum Duell?
 > 토론까지 시간이 얼마나 있어?
 KATHARINA: Achtundsechzig Stunden. Die Themen stehen fest: Haushalt und Schuldenbremse, Schule und Lehrermangel, Verkehr.
@@ -94,7 +94,7 @@ TOBIAS: Und ich bin seit zwölf Minuten hier. Das gleicht sich aus.
 > 그리고 저는 여기 온 지 12분 됐죠. 그걸로 비기는 거예요.
 HENRIKE: Wie schließen wir sie?
 > 어떻게 메우죠?
-TOBIAS: Es gibt drei Wege. Weniger versprechen, Subventionen streichen, oder den Spielraum nutzen, den die Länder seit der Reform der Schuldenbremse haben. Seitdem dürfen sie zusammen bis zu null Komma fünfunddreißig Prozent des BIP strukturell an Krediten aufnehmen.
+TOBIAS: Es gibt drei Wege. Weniger versprechen, Subventionen streichen, oder den Spielraum nutzen, den die Länder seit der Reform der Schuldenbremse haben. Seitdem dürfen sie zusammen strukturelle Kredite von bis zu null Komma fünfunddreißig Prozent des BIP aufnehmen.
 > 세 가지 방법이 있어요. 덜 약속하거나, 보조금을 없애거나, 부채제동장치 개혁 이후 주들에 생긴 여지를 쓰는 거죠. 그 뒤로 주들은 합쳐서 GDP의 0.35퍼센트까지 구조적 차입을 할 수 있어요.
 SELIN: Und Albrecht wird genau das „Schuldenmacherei" nennen.
 > 그리고 알브레히트는 바로 그걸 '빚잔치'라고 부르겠죠.
@@ -174,7 +174,7 @@ TOBIAS: Einundvierzig.
 > 41분이요.
 HENRIKE: Und warum haben Sie so lange gezögert, Herr Wendt? Frau Brandt hat Sie vor Monaten gefragt.
 > 그런데 왜 그렇게 오래 망설이셨어요, 벤트 씨? 브란트 씨가 몇 달 전에 물어봤다던데요.
-TOBIAS: Weil ich aus Leipzig komme. Ich habe als Kind viele Politiker gesehen, die Versprechen gemacht haben, und dann hat niemand nachgerechnet. Ich wollte nicht einer von denen werden, die rechnen und trotzdem schweigen.
+TOBIAS: Weil ich aus Leipzig komme. Ich habe als Kind viele Politiker gesehen, die Versprechen gegeben haben, und dann hat niemand nachgerechnet. Ich wollte nicht einer von denen werden, die rechnen und trotzdem schweigen.
 > 제가 라이프치히 출신이라서요. 어릴 때 약속만 하고 아무도 계산하지 않는 정치인을 많이 봤어요. 계산해 놓고도 입 다무는 사람 중 하나가 되고 싶지 않았어요.
 HENRIKE: Und was hat Sie umgestimmt?
 > 그럼 뭐가 마음을 바꿨어요?
@@ -194,7 +194,7 @@ HENRIKE: Dann fange ich mit meinem eigenen an.
 > 그럼 내 차부터 시작하지.
 KESSLER: Guten Abend und herzlich willkommen zum Duell. Thomas Albrecht, Henrike Sommer — die ersten neunzig Sekunden gehören dem Haushalt. Herr Albrecht, Sie beginnen.
 > 안녕하십니까, 토론에 오신 것을 환영합니다. 토마스 알브레히트 후보, 헨리케 조머 후보. 처음 90초는 예산입니다. 알브레히트 후보부터 시작하시죠.
-ALBRECHT: Danke. Die Hessen haben ein Recht darauf zu wissen: Diese Landesregierung hat in fünf Jahren vierzigtausend Industriearbeitsplätze verloren, und Frau Sommer war die zuständige Ministerin. Jetzt will sie auch noch Schulden machen. Schulden von heute sind die Steuern unserer Kinder.
+ALBRECHT: Danke. Die Hessen haben ein Recht darauf, zu wissen: Diese Landesregierung hat in fünf Jahren vierzigtausend Industriearbeitsplätze verloren, und Frau Sommer war die zuständige Ministerin. Jetzt will sie auch noch Schulden machen. Schulden von heute sind die Steuern unserer Kinder.
 > 감사합니다. 헤센 시민들은 알 권리가 있습니다. 이 주 정부는 5년 동안 산업 일자리 4만 개를 잃었고, 조머 후보가 그 담당 장관이었습니다. 이제는 빚까지 내겠답니다. 오늘의 빚은 우리 아이들의 세금입니다.
 HENRIKE: Herr Albrecht, eine Korrektur, dann komme ich zu Ihrer eigentlichen Frage. Laut Statistischem Landesamt sind es vierzehntausend, nicht vierzigtausend. Und im selben Zeitraum sind einunddreißigtausend neue Industriearbeitsplätze entstanden. Jede einzelne verlorene Stelle ist eine zu viel. Aber die Zahl ist falsch.
 > 알브레히트 후보님, 하나만 바로잡고 본론으로 가겠습니다. 주 통계청에 따르면 4만이 아니라 1만 4천입니다. 그리고 같은 기간에 산업 일자리 3만 1천 개가 새로 생겼습니다. 사라진 일자리는 하나하나가 다 아픕니다. 하지만 그 숫자는 틀렸습니다.
@@ -263,4 +263,4 @@ FALLER: Willkommen im Wahlkampf, Herr Wendt. Ich hasse Sie übrigens immer noch 
 TOBIAS: Das ist in Ordnung, Herr Faller. Bei mir dauert Sympathie auch immer etwas länger.
 > 괜찮습니다, 팔러 씨. 저도 호감이 생기는 데는 늘 좀 오래 걸려요.
 SELIN: Neue Sonntagsfrage, gerade reingekommen: Neue Mitte neunzehn Prozent. Albrecht fünfundzwanzig. Noch neunundzwanzig Tage.
-> 새 일요 여론조사, 방금 들어왔어요. 노이에 미테 19퍼센트. 알브레히트 25. 아직 29일 남았어요.
+> 새 '이번 일요일이 선거라면' 조사, 방금 들어왔어요. 노이에 미테 19퍼센트. 알브레히트 25. 아직 29일 남았어요.

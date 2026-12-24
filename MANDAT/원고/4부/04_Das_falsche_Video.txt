@@ -24,12 +24,12 @@ SELIN: Zeig mal. Spiel es langsam ab. Viertelgeschwindigkeit.
 > 보여 줘. 느리게 틀어 봐. 4분의 1 속도로.
 HENRIKE: „Wer über siebzig ist, sollte sich gut überlegen, ob er die Zukunft anderer mitbestimmen will." — Das ist meine Stimme. Das ist mein Gesicht. Und ich habe diesen Satz nie gesagt.
 > '일흔이 넘은 분들은 남의 미래를 함께 결정하고 싶은지 잘 생각해 보셔야 합니다.' — 제 목소리예요. 제 얼굴이고요. 그런데 저는 이 문장을 한 번도 말한 적이 없어요.
-KATHARINA: Wo ist das aufgenommen?
+KATHARINA: Wo wurde das aufgenommen?
 > 어디서 찍힌 거죠?
 HENRIKE: Der Hintergrund ist die Industrie- und Handelskammer in Darmstadt. Da war ich im Frühjahr. Ich habe über Fachkräfte gesprochen.
 > 배경은 다름슈타트 상공회의소예요. 봄에 갔었어요. 숙련 인력에 대해 연설했죠.
 SELIN: Dann haben sie echtes Bildmaterial genommen und den Ton ausgetauscht. Die Lippen sind nachträglich angepasst. Achte auf die Zähne, Jonas. Sie verschwimmen bei jedem „S".
-> 그럼 진짜 영상을 가져다가 소리를 바꿔치기한 거야. 입술은 나중에 맞춘 거고. 이 봐, 요나스. 'ㅅ' 발음할 때마다 이가 뭉개져.
+> 그럼 진짜 영상을 가져다가 소리를 바꿔치기한 거야. 입술은 나중에 맞춘 거고. 이빨을 잘 봐, 요나스. 'ㅅ' 발음할 때마다 이가 뭉개져.
 JONAS: Krass. Ohne Zeitlupe sieht man das nicht.
 > 대박. 슬로모션 아니면 안 보이네요.
 FALLER: Die Telefone stehen nicht mehr still. Der Seniorenverband will eine Stellungnahme, und drei Ortsvorsitzende fragen, ob wir die Kandidatin austauschen.
@@ -178,10 +178,10 @@ FALLER: Ein Erklärvideo. Gegen eine Lawine.
 > 설명 영상이라. 눈사태를 상대로.
 SELIN: Ein Erklärvideo, ein Gutachten, eine Anzeige, und drei Meldungen bei den Plattformen. Die müssen nach dem Digital Services Act reagieren. Bei Wahlen erst recht.
 > 설명 영상, 감정서, 고소장, 그리고 플랫폼 세 곳에 신고. 디지털서비스법에 따라 대응해야 하거든요. 선거 때는 더더욱.
-HENRIKE: Und die Anzeige stelle ich persönlich, mit meinem Namen. Man soll sehen, dass wir uns das nicht gefallen lassen.
+HENRIKE: Und die Anzeige erstatte ich persönlich, mit meinem Namen. Man soll sehen, dass wir uns das nicht gefallen lassen.
 > 그리고 고소는 제가 직접, 제 이름으로 할게요. 우리가 이걸 그냥 넘기지 않는다는 걸 보여 줘야죠.
-KATHARINA: Gut. Aber ohne Pressefoto vor der Polizeiwache. Die Anzeige ist für das Gericht, nicht für die Kamera.
-> 좋아요. 하지만 경찰서 앞 기념사진은 빼고요. 고소는 법원을 위한 거지, 카메라를 위한 게 아니에요.
+KATHARINA: Gut. Aber ohne Pressefoto vor der Polizeiwache. Die Anzeige ist für die Staatsanwaltschaft, nicht für die Kamera.
+> 좋아요. 하지만 경찰서 앞 기념사진은 빼고요. 고소는 검찰을 위한 거지, 카메라를 위한 게 아니에요.
 
 ## 해결·설득 — NICHT VERSTECKEN
 LEHNER: Frau Aydın, Sandra Lehner, Wahlintegritätsteam. Wir haben Ihre Meldung erhalten. Danke für das Gutachten, das macht es uns leichter.
@@ -217,7 +217,7 @@ HENRIKE: Kommen Sie zu mir hoch, bitte. Wie heißen Sie?
 WILKE: Wilke. Horst Wilke. Und ich komme nicht hoch, um Ihnen die Hand zu schütteln.
 > 빌케. 호르스트 빌케요. 그리고 당신이랑 악수하려고 올라가는 거 아니오.
 HENRIKE: Das müssen Sie auch nicht. Herr Wilke, mein Vater war Lokführer in Kassel. Er wäre jetzt achtzig. Glauben Sie im Ernst, ich würde ihm sagen, dass seine Stimme nichts mehr zählt?
-> 그러실 필요 없어요. 빌케 씨, 제 아버지는 카셀에서 기관사셨어요. 살아 계셨다면 지금 여든이세요. 제가 정말로 아버지께 당신 표는 이제 아무 의미 없다고 말하겠어요?
+> 그러실 필요 없어요. 빌케 씨, 제 아버지는 카셀에서 기관사셨어요. 살아 계셨다면 지금 여든이셨을 거예요. 제가 정말로 아버지께 당신 표는 이제 아무 의미 없다고 말하겠어요?
 WILKE: Ich habe es doch gesehen. Mit eigenen Augen.
 > 내가 봤단 말이오. 내 눈으로.
 HENRIKE: Sie haben etwas gesehen, das jemand gebaut hat, um genau Sie wütend zu machen. Bitte schauen Sie auf die Leinwand. Links ist das Original aus Darmstadt. Rechts die Fälschung.
@@ -247,10 +247,10 @@ JONAS: Der Clip von Herrn Wilke auf der Bühne hat schon dreihunderttausend Aufr
 SELIN: Und unser Erklärvideo „So erkennen Sie eine Fälschung" wird von Lehrerinnen in Schulen gezeigt. Das war nicht geplant.
 > 그리고 우리 설명 영상 '가짜를 알아보는 법'을 학교 선생님들이 수업에서 틀고 있어. 계획에 없던 일이야.
 LEONIE: Die Sonntagsfrage ist da. Neue Mitte: dreizehn Prozent. Bei den über Fünfundsechzigjährigen sind wir wieder da, wo wir vor dem Video waren.
-> 일요 여론조사 나왔어요. 노이에 미테 13퍼센트. 65세 이상에서도 영상 전 수준으로 돌아왔어요.
+> '이번 일요일이 선거라면' 조사(존탁스프라게) 나왔어요. 노이에 미테 13퍼센트. 65세 이상에서도 영상 전 수준으로 돌아왔어요.
 FALLER: Dreizehn. Und ohne Entschuldigung. Ich gebe zu, ich lag falsch.
 > 13. 사과도 없이. 인정하죠, 제가 틀렸습니다.
-KATHARINA: Sie lagen nicht falsch, Herr Faller. Sie haben die Gefühle ernst genommen. Das hat die Ministerin auf der Bühne getan. Nur ohne sich schuldig zu machen.
+KATHARINA: Sie lagen nicht falsch, Herr Faller. Sie haben die Gefühle ernst genommen. Das hat die Ministerin auf der Bühne getan. Nur ohne eine Schuld auf sich zu nehmen.
 > 틀리지 않으셨어요, 팔러 씨. 감정을 진지하게 받아들이셨잖아요. 장관님이 무대에서 한 게 그거예요. 다만 죄를 뒤집어쓰지 않고요.
 JONAS: Frau Brandt? Danke, dass Sie Nein gesagt haben. Zu meinem Video.
 > 브란트 씨? 제 영상에 '안 된다'고 해 주셔서 고마워요.

@@ -105,8 +105,8 @@ TOBIAS: Herr Zhou, eine Frage aus reiner Neugier: Warum bieten Sie dreißig Proz
 > 저우 씨, 순수한 호기심에서 묻는 건데요. 왜 시세보다 30퍼센트나 더 주시려는 거죠?
 ZHOU: Weil Ihr Kurs zu niedrig ist. Und weil ich nicht will, dass Ihre Aktionäre Nein sagen.
 > 당신네 주가가 너무 낮으니까요. 그리고 당신네 주주들이 거절하길 원치 않으니까.
-KATHARINA: Wir brauchen eine Woche, Herr Zhou. Der Aufsichtsrat muss zustimmen, und bei einer Kapitalerhöhung auch die Hauptversammlung oder das genehmigte Kapital.
-> 일주일이 필요합니다, 저우 씨. 감사회가 승인해야 하고, 증자라면 주주총회 승인이나 수권자본도 필요하니까요.
+KATHARINA: Wir brauchen eine Woche, Herr Zhou. Der Aufsichtsrat muss zustimmen, und eine Kapitalerhöhung braucht einen Beschluss der Hauptversammlung oder genehmigtes Kapital.
+> 일주일이 필요합니다, 저우 씨. 감사회가 승인해야 하고, 증자에는 주주총회 결의나 수권자본이 필요하니까요.
 ZHOU: Eine Woche. Und Frau Dr. Brandt — die Batterie in Ihrem Telefon ist leer. Ich kenne das Gefühl. Bei Ebersbach ist es gerade dasselbe, nur mit Geld.
 > 일주일이라. 그리고 브란트 박사님, 휴대폰 배터리가 다 됐네요. 저도 그 기분 압니다. 지금 에버스바흐가 딱 그렇죠. 돈이 바닥난 거만 다를 뿐.
 
@@ -143,8 +143,8 @@ CLARA: Vier Monate. Das ist lang, aber kein Grund, Nein zu sagen. Die Banken hab
 > 4개월. 길긴 하지만 거절할 이유는 아니에요. 은행 건도 몇 주씩 걸렸잖아요.
 KONRAD: Clara, es geht nicht um vier Monate. Es geht um die Patente. Dein Großvater hat nach dem Krieg mit drei Drehbänken und einem Patent angefangen. Das Patent hing gerahmt in seinem Büro.
 > 클라라, 4개월이 문제가 아니야. 특허가 문제지. 네 할아버지는 전쟁이 끝나고 선반 세 대와 특허 하나로 시작하셨어. 그 특허를 액자에 넣어서 사무실에 걸어 두셨지.
-CLARA: Und heute hängt im Büro eine Liquiditätsplanung, die im Januar rot wird. Papa, Patente kann man nicht essen.
-> 그리고 오늘 그 사무실엔 1월이면 적자로 돌아서는 유동성 계획이 걸려 있죠. 아빠, 특허는 먹을 수가 없어요.
+CLARA: Und heute hängt im Büro eine Liquiditätsplanung, die im Sommer rot wird. Papa, Patente kann man nicht essen.
+> 그리고 오늘 그 사무실엔 여름이면 적자로 돌아서는 유동성 계획이 걸려 있죠. 아빠, 특허는 먹을 수가 없어요.
 KONRAD: Und Geld kann man nicht zurückkaufen, wenn das Wissen weg ist.
 > 그리고 기술이 떠나 버리면 돈으로 되사 올 수도 없지.
 CLARA: Du willst lieber pleitegehen, als mit einem Chinesen Geschäfte zu machen. Sag es doch einfach.
@@ -177,8 +177,8 @@ CLARA: Herr Wendt, Sie haben vor drei Monaten mit fünf Banken um achtzig Millio
 > 벤트 이사님, 석 달 전에 은행 다섯 곳과 8,000만을 놓고 싸우셨죠. 지금은 누군가 보증도 없이 그 두 배를 주겠다고 해요. 이런 기회가 몇 번이나 오겠어요?
 KATHARINA: Frau Ebersbach, ich glaube nicht, dass Sie falschliegen, was das Geld angeht. Ich glaube, Sie liegen falsch, was den Preis angeht.
 > 에버스바흐 씨, 돈에 관해서라면 당신이 틀렸다고 생각하지 않아요. 제가 보기에 당신이 틀린 건 그 대가예요.
-CLARA: Und was schlagen Sie vor? Herrn Zhou wegschicken und im Januar wieder bei der Mainbank betteln?
-> 그럼 당신 제안은 뭔데요? 저우 씨를 돌려보내고 1월에 다시 마인방크에 가서 구걸하자고요?
+CLARA: Und was schlagen Sie vor? Herrn Zhou wegschicken und im Sommer wieder bei der Mainbank betteln?
+> 그럼 당신 제안은 뭔데요? 저우 씨를 돌려보내고 여름에 다시 마인방크에 가서 구걸하자고요?
 KATHARINA: Nein. Ich schlage vor, dass wir ihm etwas anderes verkaufen als unsere Zukunft. Und ich hätte gern, dass Sie mit am Tisch sitzen. Sie kennen ihn besser als jeder von uns.
 > 아니요. 우리 미래 말고 다른 걸 그분께 팔자는 거예요. 그리고 당신이 그 테이블에 같이 앉아 주셨으면 해요. 당신이 우리 누구보다 그분을 잘 아니까요.
 
@@ -264,4 +264,4 @@ KATHARINA: Das ist doch eine gute Nachricht.
 SELIN: Er sagt, es gibt nur ein Problem: Niemand ist da, der sie bedienen kann. Herr Matuschek ist krank, und für die zwei Azubistellen gab es genau einen Bewerber.
 > 문제가 딱 하나 있대. 그걸 다룰 사람이 없대. 마투셰크 씨는 아프고, 견습생 두 자리에 지원자가 딱 한 명이었대.
 KONRAD: Willkommen in Deutschland, Frau Aydın. Wir haben Maschinen, Geld, Patente — und keine Hände.
-> 독일에 온 걸 환영해요, 아이든 씨. 기계도 있고, 돈도 있고, 특허도 있는데 일손이 없죠.
+> 이게 독일이에요, 아이든 씨. 기계도 있고, 돈도 있고, 특허도 있는데 일손이 없죠.

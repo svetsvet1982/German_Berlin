@@ -49,8 +49,8 @@ LEON: Ehrlich gesagt … ich weiß nicht einmal genau, wie man ein Zahnrad macht
 > 솔직히 말하면… 저는 기어를 어떻게 만드는지도 잘 몰라요.
 PIETSCH: Das musst du auch nicht wissen. Dafür gibt es die Ausbildung. Was hast du für einen Abschluss?
 > 몰라도 돼. 그걸 배우라고 견습이 있는 거니까. 졸업은 뭘로 했어?
-LEON: Den erweiterten Hauptschulabschluss. In Mathe hatte ich eine Vier. Aber ich repariere seit drei Jahren die Mopeds von allen Jungs bei uns im Block.
-> 확장 하우프트슐레 졸업장요. 수학은 4점이었어요. 그래도 3년째 우리 동네 애들 오토바이는 제가 다 고쳐요.
+LEON: Die erweiterte Berufsbildungsreife. In Mathe hatte ich eine Vier. Aber ich repariere seit drei Jahren die Mopeds von allen Jungs bei uns im Block.
+> 확장 직업교육 기초 자격(eBBR)요. 옛날로 치면 하우프트슐레 졸업장이에요. 수학은 4점이었어요. 그래도 3년째 우리 동네 애들 오토바이는 제가 다 고쳐요.
 SELIN: Wie viele Mopeds?
 > 몇 대나요?
 LEON: Keine Ahnung. Dreißig? Vierzig? Und den Rasenmäher von meiner Oma.
@@ -119,7 +119,7 @@ SELIN: Guten Morgen, Herr Kröger. Wir bestellen niemanden. Wir suchen Kollegen.
 > 안녕하세요, 크뢰거 씨. 아무도 주문하지 않아요. 동료를 찾는 거예요.
 KRÖGER: Kollegen, die weniger kosten?
 > 돈이 덜 드는 동료?
-SELIN: Kollegen, die genau so viel kosten wie alle anderen. Nach Tarif. Das steht in meinem Konzept auf der ersten Seite.
+SELIN: Kollegen, die genauso viel kosten wie alle anderen. Nach Tarif. Das steht in meinem Konzept auf der ersten Seite.
 > 다른 모든 사람과 똑같이 드는 동료요. 단체협약 임금으로. 제 기획안 첫 페이지에 써 있어요.
 KRÖGER: Gut. Dann haben wir das geklärt. Ich habe nichts gegen Leute aus Pune. Ich habe was gegen Lohndumping. Das ist ein Unterschied.
 > 좋아요. 그럼 그건 정리됐네. 난 푸네 사람들한테 반감 없어요. 임금 덤핑에 반감이 있는 거지. 그건 다른 얘기예요.
@@ -209,7 +209,7 @@ KRÖGER: … Dann kann ich es in der Kantine erklären.
 > …그럼 구내식당에서 설명할 수 있겠네.
 BODE: Zwei Millionen für vierzig Wohnungen auf zehn Jahre. Und die Miete?
 > 40세대, 10년에 200만이라. 월세는요?
-SELIN: Die normale Miete, zahlt der Mieter selbst. Sie haben einen Mieter, der zehn Jahre bleibt, und einen Zuschuss, mit dem Sie den zweiten Bauabschnitt ein Jahr früher beginnen können.
+SELIN: Die normale Miete — die zahlt der Mieter selbst. Sie haben einen Mieter, der zehn Jahre bleibt, und einen Zuschuss, mit dem Sie den zweiten Bauabschnitt ein Jahr früher beginnen können.
 > 일반 월세를 세입자가 직접 내요. 보데 씨는 10년 동안 머무를 세입자를 얻고, 2단계 공사를 1년 앞당길 보조금을 얻으시는 거죠.
 TOBIAS: Zwei Millionen, auf zehn Jahre verteilt. Das ist weniger als das, was uns die verpackte Schleifmaschine in einem halben Jahr an entgangenem Umsatz kostet. Ich bin einverstanden.
 > 10년에 걸쳐 200만. 비닐에 싸인 연삭기 때문에 반년 동안 놓치는 매출보다 적네. 나는 찬성.

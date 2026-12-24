@@ -46,7 +46,7 @@ KALTENBACH: Frau Dr. Brandt, sind Sie schon vor Ort? Henning Kaltenbach, Taunus 
 > 브란트 박사님, 벌써 현장에 계십니까? 타우누스 캐피털의 헤닝 칼텐바흐입니다. 전화로 참여하지만 듣고 있겠습니다.
 KATHARINA: Guten Morgen, Herr Kaltenbach. Wir sind gerade angekommen. Fassen Sie die Eckdaten bitte noch einmal für alle zusammen?
 > 안녕하세요, 칼텐바흐 씨. 방금 도착했습니다. 모두를 위해 핵심 조건을 한 번 더 정리해 주시겠어요?
-KALTENBACH: Gern. Finanzierungsrunde Series B, vierzig Millionen Euro. Wir führen die Runde an. Die Bewertung vor dem Geld: dreihundertzwanzig Millionen.
+KALTENBACH: Gern. Finanzierungsrunde Series B, vierzig Millionen Euro. Wir führen die Runde an. Die Pre-Money-Bewertung: dreihundertzwanzig Millionen.
 > 그러죠. 시리즈 B 투자 라운드, 4천만 유로. 저희가 라운드를 주도합니다. 투자 전 기업가치는 3억 2천만.
 TOBIAS: Bei zwölf Millionen jährlich wiederkehrendem Umsatz. Das ist mehr als das Sechsundzwanzigfache.
 > 연간 반복매출 1,200만에 대해서요. 26배가 넘네요.
@@ -64,7 +64,7 @@ BEHRENDT: Abo. Die Firmen zahlen pro Jahr, je nach Größe, zwischen zwanzigtaus
 > 구독이요. 기업들이 규모에 따라 연 단위로 내요. 2만에서 100만 유로 사이. 고객 140곳, 연 성장률 180퍼센트.
 SELIN: Und wie viele Kunden kündigen?
 > 해지하는 고객은 얼마나 돼요?
-BEHRENDT: Fast keiner. Unsere Netto-Umsatzbindung liegt bei hundertdreißig Prozent. Die Kunden bleiben und kaufen mehr.
+BEHRENDT: Fast keiner. Unsere Net Revenue Retention liegt bei hundertdreißig Prozent. Die Kunden bleiben und kaufen mehr.
 > 거의 없어요. 순매출유지율이 130퍼센트예요. 고객이 남아서 더 많이 사요.
 TOBIAS: Hundertdreißig. Das wäre sehr gut.
 > 130이라. 그렇다면 아주 좋네요.
@@ -248,9 +248,9 @@ KATHARINA: Wie ist dein Eindruck, Selin?
 > 셀린, 인상이 어때?
 SELIN: Ana ist großartig. Die Technik ist echt. Und das Team ist so, wie ich mir Berlin immer gewünscht habe.
 > 아나는 대단해. 기술은 진짜야. 그리고 팀은 내가 늘 바라던 베를린 그 자체야.
-KATHARINA: Pass auf. Wenn man etwas mag, schaut man schlechter hin.
+KATHARINA: Pass auf. Wenn man etwas mag, schaut man weniger genau hin.
 > 조심해. 뭔가를 좋아하게 되면, 덜 꼼꼼히 보게 돼.
-SELIN: Ich weiß. Deshalb schaue ich jetzt doppelt hin.
+SELIN: Ich weiß. Deshalb schaue ich jetzt doppelt genau hin.
 > 알아. 그래서 지금 두 배로 보고 있어.
 SELIN: … Komisch.
 > …이상하다.

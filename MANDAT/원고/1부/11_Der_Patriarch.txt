@@ -24,8 +24,8 @@ LORENZ: Herr Wendt, Ihre Witze lassen Sie bitte im Auto. Konrad Ebersbach hat ke
 > 벤트 씨, 농담은 차에 두고 내리세요. 콘라트 에버스바흐는 유머가 없어요. 회사가 있지.
 KATHARINA: Was sollten wir sonst noch über ihn wissen?
 > 그분에 대해 또 알아야 할 게 있어요?
-LORENZ: Er ist der dritte Ebersbach an der Spitze. Mit siebzig ist er vom Vorstand in den Aufsichtsrat gewechselt, aber er entscheidet immer noch alles. Und er mag keine Berater.
-> 경영을 맡은 세 번째 에버스바흐야. 일흔에 이사회에서 감사회로 옮겼지만, 여전히 모든 걸 결정해. 그리고 컨설턴트를 싫어하지.
+LORENZ: Er ist der dritte Ebersbach an der Spitze. Mit einundsiebzig ist er vom Vorstand in den Aufsichtsrat gewechselt, aber er entscheidet immer noch alles. Und er mag keine Berater.
+> 경영을 맡은 세 번째 에버스바흐야. 일흔하나에 이사회에서 감사회로 옮겼지만, 여전히 모든 걸 결정해. 그리고 컨설턴트를 싫어하지.
 SELIN: Aber Sie kennt er doch seit zwanzig Jahren.
 > 그래도 로렌츠 씨는 20년째 아시잖아요.
 LORENZ: Eben. Mich mag er. Berater nicht.
@@ -70,7 +70,7 @@ TOBIAS: Dann wissen Sie auch, dass die Nettoverschuldung bei vierhundertzwanzig 
 > 그럼 순부채가 4억 2천만이라는 것도 아시겠죠. 그리고 매출의 42퍼센트인 산업 부문이 이익을 거의 다 낸다는 것도요.
 KONRAD: Weiter.
 > 계속하시오.
-SELIN: Und die Eigentümerstruktur: Die Familie hält sechzig Prozent der Aktien. Alle davon liegen bis heute bei Ihnen persönlich — Ihre Tochter Clara und Ihr Sohn Philipp sind nur als künftige Erben beteiligt.
+SELIN: Und die Eigentümerstruktur: Die Familie hält sechzig Prozent der Aktien. Sie liegen bis heute vollständig bei Ihnen persönlich — Ihre Tochter Clara und Ihr Sohn Philipp sind nur als künftige Erben beteiligt.
 > 그리고 소유 구조입니다. 가족이 주식의 60퍼센트를 갖고 있습니다. 그 전부가 지금까지 에버스바흐 씨 개인 명의이고, 따님 클라라 씨와 아드님 필립 씨는 장래 상속인으로만 관련돼 있습니다.
 KONRAD: Sie haben gut recherchiert.
 > 조사를 잘했군요.
@@ -114,8 +114,8 @@ KATHARINA: Mit Verlaub, Herr Ebersbach: Genau das ist das Problem.
 > 외람된 말씀이지만, 에버스바흐 씨, 바로 그게 문제입니다.
 KONRAD: Wie bitte?
 > 뭐라고요?
-KATHARINA: Sie sind vierundsiebzig. Sie haben den Vorstand vor vier Jahren verlassen, aber Ihr Nachfolger ist nach drei Jahren gegangen. Nach einem Streit mit Ihnen. Wer soll Chef dieser Firma werden, solange Sie jede Entscheidung selbst treffen?
-> 일흔넷이십니다. 4년 전에 이사회를 떠나셨지만, 후임자는 3년 만에 떠났습니다. 에버스바흐 씨와 다툰 뒤에요. 에버스바흐 씨가 모든 결정을 직접 내리시는 한, 누가 이 회사의 수장이 되겠습니까?
+KATHARINA: Sie sind vierundsiebzig. Sie haben den Vorstand vor drei Jahren verlassen, aber Ihr Nachfolger ist nach drei Jahren gegangen. Nach einem Streit mit Ihnen. Wer soll Chef dieser Firma werden, solange Sie jede Entscheidung selbst treffen?
+> 일흔넷이십니다. 3년 전에 이사회를 떠나셨지만, 후임자는 3년 만에 떠났습니다. 에버스바흐 씨와 다툰 뒤에요. 에버스바흐 씨가 모든 결정을 직접 내리시는 한, 누가 이 회사의 수장이 되겠습니까?
 KONRAD: Laubach ist gegangen, weil er die Firma nicht verstanden hat.
 > 라우바흐는 회사를 이해하지 못해서 떠난 거요.
 KATHARINA: Vielleicht. Oder weil er sie nicht führen durfte.

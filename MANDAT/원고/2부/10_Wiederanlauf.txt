@@ -17,7 +17,7 @@ cast: LENZ | Dr. Lenz · 연방정보보안청(BSI) 담당관 (가상 인물)
 cast: WALLENSTEIN | Wallenstein · 최대 완성차 고객사 구매 총괄 (가상)
 cast: OBERLE | Frank Oberle · 영업 총괄 (50)
 cast: MONIKA | Monika Schäfer · 이사회 비서실장
-note: ※ NIS2 지침을 반영한 독일 개정 BSI법은 기업의 '경영진(Geschäftsleitung)'에게 직접 책임을 지웁니다. 경영진은 사이버보안 위험관리 조치를 승인하고 그 이행을 감독해야 하며, 정기적으로 교육(Schulung)을 받아야 합니다. 의무를 어기면 회사는 물론 경영진 개인도 손해배상 책임을 질 수 있고, '중요 기관'에는 최대 700만 유로 또는 전 세계 매출의 1.4퍼센트 중 큰 금액의 과징금이 부과될 수 있습니다. 공격 경로로는 피싱으로 빼낸 비밀번호와 패치하지 않은 보안 취약점(Sicherheitslücke)이 가장 흔합니다. 독일 자동차 업계는 협력업체에 TISAX라는 정보보안 평가 인증을 요구합니다. 사무실 IT와 공장 설비 네트워크(OT)를 분리하는 것도 기본 대책입니다. 표현 초점: der Wiederanlauf, die Sicherheitslücke, die Schulung, der Schaden, Aus Fehlern lernen kostet weniger als sie zu wiederholen.
+note: ※ NIS2 지침을 반영한 독일 개정 BSI법은 기업의 '경영진(Geschäftsleitung)'에게 직접 책임을 지웁니다. 경영진은 사이버보안 위험관리 조치를 승인하고 그 이행을 감독해야 하며, 정기적으로 교육(Schulung)을 받아야 합니다. 의무를 어기면 회사는 물론 경영진 개인도 손해배상 책임을 질 수 있고, '중요 기관'에는 최대 700만 유로 또는 전 세계 매출의 1.4퍼센트 중 큰 금액의 과징금이 부과될 수 있습니다. 공격 경로로는 피싱으로 빼낸 비밀번호와 패치하지 않은 보안 취약점(Sicherheitslücke)이 가장 흔합니다. 독일 자동차 업계는 협력업체에 TISAX라는 정보보안 평가 인증을 요구합니다. 사무실 IT와 공장 설비 네트워크(OT)를 분리하는 것도 기본 대책입니다. 표현 초점: der Wiederanlauf, die Sicherheitslücke, die Schulung, der Schaden, Aus Fehlern lernen kostet weniger, als sie zu wiederholen.
 next: 2부 11화 — «Panzer oder Windräder»(탱크냐 풍차냐) — 베를린의 방산 박람회. 군용 차량 변속기라는 대형 수주 기회가 찾아온다. 그러나 Konrad의 아버지는 "에버스바흐는 무기를 만들지 않는다"고 했다. 일자리 600개냐, 가문의 원칙이냐.
 
 ## 도입 — SPANDAU, TAG EINUNDZWANZIG
@@ -126,7 +126,7 @@ KATHARINA: Sie würden es ohnehin im Protokoll finden. Ich möchte nicht, dass S
 LENZ: Das schützt Sie nicht vor möglichen Konsequenzen. Bei wichtigen Einrichtungen sind Bußgelder bis zu sieben Millionen oder eins Komma vier Prozent des weltweiten Umsatzes möglich. Und der Vorstand kann persönlich haften.
 > 그런다고 가능한 처분에서 보호받는 건 아닙니다. 중요 기관에는 최대 700만 유로나 전 세계 매출의 1.4퍼센트까지 과징금이 가능해요. 그리고 이사회가 개인적으로 책임질 수도 있습니다.
 TOBIAS: Eins Komma vier Prozent von eins Komma zwei Milliarden. Das wären knapp siebzehn Millionen. Danke für diese Zahl, Herr Dr. Lenz, sie hat mir gerade noch gefehlt.
-> 12억의 1.4퍼센트면 1,700만 가까이네요. 그 숫자 고맙습니다, 렌츠 박사님. 딱 그게 아쉬웠거든요.
+> 12억의 1.4퍼센트면 1,700만 가까이네요. 그 숫자 고맙습니다, 렌츠 박사님. 마침 딱 그게 필요했거든요.
 LENZ: Das Gesetz kennt aber auch die Frage, was ein Unternehmen danach tut. Das wird in meine Bewertung einfließen.
 > 하지만 법은 기업이 그 이후에 무엇을 하느냐도 봅니다. 그건 제 평가에 반영될 거예요.
 SATTLER: Was es danach tut, ist doch klar. Die Frau aus dem Einkauf, die auf den Link geklickt hat, muss gehen. Wer klickt, fliegt. Das muss jeder im Haus verstehen.
@@ -204,7 +204,7 @@ KATHARINA: Und drittens: Ein Unternehmen, das gerade angegriffen wurde und offen
 WALLENSTEIN: … Nein.
 > …모릅니다.
 KATHARINA: Wir schon. Bei uns wissen Sie es.
-> 저희는 알아요. 저희 경우엔 아시잖아요.
+> 저희는 받았죠. 그리고 저희에 대해서는 다 알고 계시고요.
 WALLENSTEIN: Sie sind eine anstrengende Verhandlungspartnerin, Frau Dr. Brandt. Gut. Die Entscheidung über die dreißig Prozent setze ich bis zum TISAX-Ergebnis aus. Und meinem Vorstand schicke ich Ihren Forensikbericht.
 > 피곤한 협상 상대시군요, 브란트 박사님. 좋습니다. 30퍼센트에 대한 결정은 TISAX 결과가 나올 때까지 보류하죠. 그리고 우리 이사회에는 귀사 포렌식 보고서를 보내겠습니다.
 KATHARINA: Danke. — Und jetzt zu uns. Tobias, das IT-Budget.
@@ -267,5 +267,5 @@ OBERLE: Ich wollte es Ihnen zuerst sagen. Sie wissen ja, was sein Vater immer ge
 > 박사님께 먼저 말씀드리려고 했어요. 회장님 아버님이 늘 하시던 말씀, 아시잖아요.
 KATHARINA: Nein. Was hat er gesagt?
 > 아니요. 뭐라고 하셨는데요?
-OBERLE: «Ebersbach baut keine Waffen.» Es hängt in Hanau an der Wand im Treppenhaus. Seit neunzehnhundertzweiundfünfzig.
-> «에버스바흐는 무기를 만들지 않는다.» 하나우 본사 계단 벽에 걸려 있어요. 1952년부터.
+OBERLE: «Ebersbach baut keine Waffen.» Es hängt in Hanau an der Wand im Treppenhaus. Seit neunzehnhundertzweiundsechzig.
+> «에버스바흐는 무기를 만들지 않는다.» 하나우 본사 계단 벽에 걸려 있어요. 1962년부터.

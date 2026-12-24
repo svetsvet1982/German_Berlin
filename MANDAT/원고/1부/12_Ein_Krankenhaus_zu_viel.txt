@@ -68,7 +68,7 @@ TOBIAS: Was passiert unter der Mindestmenge?
 > 최소 건수에 못 미치면 어떻게 돼요?
 SEIDEL: Dann dürfen die Kassen die Operation nicht mehr bezahlen. Aus gutem Grund: Wer etwas selten macht, macht es schlechter.
 > 그럼 건강보험이 그 수술비를 더 이상 낼 수 없어요. 이유가 있죠. 드물게 하는 사람은 덜 잘하니까요.
-SELIN: Herzkatheter: Tegel hat keinen Katheter rund um die Uhr. Herzinfarkte werden nachts nach Spandau gefahren. Neun Kilometer.
+SELIN: Herzkatheter: Tegel hat kein Katheterlabor rund um die Uhr. Herzinfarkte werden nachts nach Spandau gefahren. Neun Kilometer.
 > 심도자술: 테겔엔 24시간 심도자실이 없어요. 심근경색 환자는 밤엔 슈판다우로 이송돼요. 9킬로미터.
 KATHARINA: Und was macht Tegel gut?
 > 그럼 테겔이 잘하는 건 뭔가요?
@@ -132,8 +132,8 @@ BRANDL: Henning, hör auf. So kommen wir nicht weiter.
 > 헨닝, 그만해. 이렇게는 한 발짝도 못 나가.
 ALBERS: Monika, du weißt genau, was hier passiert. Erst nehmen sie uns die Knie, dann die Bäuche, dann die Betten. Und am Ende ist Tegel ein Parkhaus.
 > 모니카, 무슨 일이 벌어지는지 너도 잘 알잖아. 처음엔 무릎을 가져가고, 그다음엔 복부 수술, 그다음엔 병상. 결국 테겔은 주차장이 될 거야.
-BRANDL: Herr Professor Albers, bei allem Respekt: Mir laufen jeden Monat drei Pflegekräfte weg. Nicht wegen der Reform. Wegen der Nachtdienste.
-> 알버스 교수님, 존경을 담아 말씀드리지만, 저는 매달 간호사가 세 명씩 떠나요. 개혁 때문이 아니라 야간 근무 때문에요.
+BRANDL: Henning, bei allem Respekt: Mir laufen jeden Monat drei Pflegekräfte weg. Nicht wegen der Reform. Wegen der Nachtdienste.
+> 헨닝, 미안하지만 이건 말해야겠어. 나는 매달 간호사가 세 명씩 떠나. 개혁 때문이 아니라 야간 근무 때문에.
 KATHARINA: Frau Brandl, was genau ist mit den Nachtdiensten?
 > 브란들 씨, 야간 근무가 정확히 어떤가요?
 BRANDL: Auf einer Station mit zweiunddreißig Patienten sind nachts zwei Pflegekräfte. Manchmal eine. Wer das ein Jahr macht, geht zu einer Leasingfirma oder in die Schweiz.
@@ -202,7 +202,7 @@ KATHARINA: Deshalb schlagen wir vor: Tegel wird nicht geschlossen, sondern umgeb
 > 그래서 저희는 이렇게 제안합니다. 테겔은 문을 닫는 게 아니라 개편됩니다. 개혁이 규정한 '부문 통합 진료 기관', 즉 구민을 위한 보건 센터로요.
 HAASE: Was heißt das konkret?
 > 구체적으로 무슨 뜻이죠?
-TOBIAS: Konkret: Die Notaufnahme bleibt rund um die Uhr und wird sogar größer. Dazu kommen sechzig Betten für Kurzlieger und Geriatrie, ambulante Operationen, Facharztpraxen im Haus und Pflege nach dem Krankenhaus.
+TOBIAS: Konkret: Die Notaufnahme bleibt rund um die Uhr geöffnet und wird sogar größer. Dazu kommen sechzig Betten für Kurzlieger und Geriatrie, ambulante Operationen, Facharztpraxen im Haus und Pflege nach dem Krankenhaus.
 > 구체적으로는 이렇습니다. 응급실은 24시간 그대로 남고, 오히려 커집니다. 거기에 단기 입원과 노인의학용 병상 60개, 외래 수술, 원내 전문의 진료실, 그리고 퇴원 후 돌봄이 더해집니다.
 TOBIAS: Die großen geplanten Operationen — Knie, Hüfte, Herzkatheter — gehen nach Spandau. Neun Kilometer, mit einem Shuttle für Patienten und Angehörige.
 > 예정된 큰 수술 — 무릎, 고관절, 심도자술 — 은 슈판다우로 갑니다. 9킬로미터, 환자와 보호자를 위한 셔틀과 함께요.

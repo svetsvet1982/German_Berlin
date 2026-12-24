@@ -81,9 +81,9 @@ SELIN: Wieso kennst du seinen Stil?
 KATHARINA: Weil ich seine Reden seit drei Tagen lese. Und weil dieser Satz klingt wie jemand, den ich kenne. „Höflich und tödlich" ist eine Handschrift.
 > 사흘째 그 사람 연설을 읽고 있으니까. 그리고 이 문장이 내가 아는 누군가처럼 들려서. '정중하면서 치명적'인 건 필체야.
 HENRIKE: Wessen Handschrift?
-> 누구의 필체요?
+> 누구 필체야?
 KATHARINA: Das sage ich, wenn ich sicher bin.
-> 확실해지면 말할게요.
+> 확실해지면 말할게.
 TOBIAS: Wenn sie das sagt, ist sie schon sicher. Sie will es nur nicht laut sagen.
 > 저렇게 말하면 이미 확실한 거예요. 소리 내서 말하고 싶지 않을 뿐이죠.
 BRETTSCHNEIDER: Frau Sommer, die Zeit läuft. Was brauchen Sie, um sich zu entscheiden?
@@ -109,7 +109,7 @@ HENRIKE: Ich packe nichts. Ich denke nach.
 FALLER: Wer nachdenkt, hat schon halb gepackt. Ich kenne dich, Henrike.
 > 생각하는 사람은 벌써 반쯤 짐을 싼 거야. 나 너 알아, 헨리케.
 KATHARINA: Er hat nicht ganz unrecht.
-> 팔러 씨 말이 아주 틀린 건 아니에요.
+> 팔러 씨 말이 아주 틀린 건 아니야.
 
 ## 갈등 — FÜNF JAHRE VERSPROCHEN
 HENRIKE: Katharina, du auch?
@@ -209,7 +209,7 @@ LORENZ: Nein. Ich bin dein Gegner, Katharina, nicht dein Feind. Das ist ein Unte
 KATHARINA: Ich kenne ihn immer noch. Ein Gegner hält sich an Regeln. Hältst du dich an Regeln?
 > 지금도 알아요. 상대는 규칙을 지키죠. 당신은 규칙을 지켜요?
 LORENZ: An die Gesetze, immer. An die Regeln des Anstands — so gut, wie es in einem Wahlkampf eben geht. Mehr verspreche ich nicht. Und du solltest dir auch nicht mehr versprechen.
-> 법은 언제나. 품위의 규칙은, 선거운동에서 가능한 만큼은. 그 이상은 약속 안 해. 그리고 너도 너 자신한테 그 이상은 약속하지 않는 게 좋을 거야.
+> 법은 언제나. 품위의 규칙은, 선거운동에서 가능한 만큼은. 그 이상은 약속 안 해. 그리고 너도 그 이상은 기대하지 않는 게 좋을 거야.
 KATHARINA: Das ist genau der Satz, mit dem du früher die Grenze verschoben hast. Ein bisschen, jedes Mal.
 > 그게 바로 예전에 당신이 선을 옮길 때 쓰던 문장이에요. 매번 조금씩.
 LORENZ: Vielleicht. Und vielleicht hast du recht gehabt, damals. Das gebe ich nicht gern zu. Aber diesmal geht es nicht um einen Beratervertrag. Es geht darum, wer dieses Land regiert. Reuter wäre ein guter Kanzler. Ich glaube das wirklich.
@@ -220,8 +220,8 @@ LORENZ: Dann haben wir beide einen Grund, früh aufzustehen. Ein Rat, kostenlos,
 > 그럼 우리 둘 다 일찍 일어날 이유가 있네. 공짜 조언 하나. 어차피 안 받아들일 테니까. 베를린은 좀 더 큰 비스바덴이 아니야. 여기선 기자마다 네 당 안에 취재원이 세 명씩 있어. 그리고 그중 적어도 한 명은 나랑 얘기하지.
 KATHARINA: Danke. Und einer kostenlos zurück: Henrike lässt sich nicht vorführen. Sie hat gelernt, Fehler zuzugeben. Dagegen gibt es keine Strategie.
 > 고마워요. 나도 공짜로 하나 돌려줄게요. 헨리케는 망신당하지 않아요. 잘못을 인정하는 법을 배웠거든요. 그것엔 맞설 전략이 없어요.
-LORENZ: Jede Stärke ist eine Strategie, Katharina. Man muss sie nur lange genug ansehen.
-> 모든 강점은 전략이 될 수 있어, 카타리나. 충분히 오래 들여다보기만 하면.
+LORENZ: Gegen jede Stärke gibt es eine Strategie, Katharina. Man muss sie nur lange genug ansehen.
+> 어떤 강점에도 맞설 전략은 있어, 카타리나. 충분히 오래 들여다보기만 하면.
 KATHARINA: Dann schau gut hin, Jan-Hendrik. Sie hält länger, als du denkst.
 > 그럼 잘 봐요, 얀헨드릭. 당신 생각보다 오래 버틸 테니까.
 LORENZ: Wir sehen uns im Fernsehstudio. Grüß Tobias. Und sag Selin, ihre Grafiken sind immer noch die besten in der Stadt.
@@ -236,7 +236,7 @@ TOBIAS: Lorenz berät Reuter? Dann wissen sie jetzt, wie wir denken.
 > 로렌츠가 로이터를 자문한다고? 그럼 이제 저쪽이 우리 생각을 다 아는 거네.
 SELIN: Sie wissen, wie wir vor einem Jahr gedacht haben. Wir haben uns verändert. Er nicht.
 > 1년 전에 우리가 어떻게 생각했는지를 알지. 우리는 변했어. 그 사람은 안 변했고.
-KATHARINA: Das hoffe ich. Henrike hat es auch.
+KATHARINA: Das hoffe ich. Und Henrike auch.
 > 그러길 바라. 헨리케도 변했고.
 HENRIKE: Ich höre meinen Namen. — Der Parteivorstand hat einstimmig entschieden. Ich bin Kanzlerkandidatin der Neuen Mitte. Und ich bleibe Ministerpräsidentin von Hessen, bis die Wähler entscheiden.
 > 내 이름이 들리네. — 당 집행부가 만장일치로 결정했어요. 나는 노이에 미테 총리 후보예요. 그리고 유권자가 결정할 때까지 헤센 주총리로 남아요.

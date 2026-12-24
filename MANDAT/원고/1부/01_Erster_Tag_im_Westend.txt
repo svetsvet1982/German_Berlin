@@ -133,7 +133,7 @@ KATHARINA: Vielleicht. Vielleicht geht es aber auch um sechstausend Mitarbeiter.
 > 그럴지도요. 하지만 직원 6천 명이 걸린 문제일 수도 있죠.
 LORENZ: Katharina, sieh dir die Zahlen an. Die Mainbank ist zu klein, um allein zu überleben. Die Kosten sind zu hoch, und die Zinsen sinken wieder.
 > 카타리나, 숫자를 봐. 마인방크는 혼자 살아남기엔 너무 작아. 비용은 너무 높고, 금리는 다시 내려가고 있어.
-TOBIAS: Die Zahlen sind gemischt. Die Kosten sind hoch, das stimmt. Aber das Geschäft mit dem Mittelstand ist sehr profitabel.
+TOBIAS: Die Zahlen sind nicht eindeutig. Die Kosten sind hoch, das stimmt. Aber das Geschäft mit dem Mittelstand ist sehr profitabel.
 > 숫자는 엇갈립니다. 비용이 높은 건 맞아요. 하지만 중견기업 대상 영업은 수익성이 아주 좋습니다.
 LORENZ: Herr Wendt, ich kenne diese Zahlen seit zwanzig Jahren. Diese Bank braucht einen Partner.
 > 벤트 씨, 나는 그 숫자를 20년째 봐 왔어요. 이 은행은 파트너가 필요해요.
@@ -223,12 +223,12 @@ SELIN: Und welche Option empfehlen wir?
 > 그럼 우리는 어떤 선택지를 권하나요?
 KATHARINA: Das ist die richtige Frage. Was meinen Sie, Frau Aydın?
 > 그게 바로 맞는 질문이에요. 아이든 씨 생각은 어때요?
-SELIN: Ich … ich glaube, wir können heute noch nichts empfehlen. Wir haben nur öffentliche Daten. Wir sollten sagen: Wir prüfen alle drei Optionen in vier Wochen, und dann empfehlen wir.
+SELIN: Ich … ich glaube, wir können heute noch nichts empfehlen. Wir haben nur öffentliche Daten. Wir sollten sagen: Wir prüfen alle drei Optionen innerhalb von vier Wochen, und dann empfehlen wir.
 > 저는… 오늘은 아직 아무것도 권할 수 없다고 생각해요. 공개 데이터밖에 없으니까요. 이렇게 말해야 할 것 같아요. 4주 안에 세 가지를 모두 검토하고, 그다음에 권고하겠다고.
 TOBIAS: Mutig. Ein Pitch ohne Empfehlung.
 > 대담하네요. 권고 없는 피치라니.
 KATHARINA: Nicht ohne Empfehlung. Mit einer klaren Empfehlung für den Weg. Der Vorstand soll sehen: Wir verkaufen ihm keine fertige Antwort. Wir finden die richtige.
-> 권고가 없는 게 아니야. 길에 대한 분명한 권고가 있는 거지. 이사회가 알아야 해요. 우리는 정해진 답을 파는 게 아니라, 맞는 답을 찾는다는 걸.
+> 권고가 없는 게 아니야. 길에 대한 분명한 권고가 있는 거지. 이사회가 봐야 해. 우리는 정해진 답을 파는 게 아니라, 맞는 답을 찾는다는 걸.
 TOBIAS: Lorenz wird das nicht gefallen. Er will die Fusion auf Folie zwei.
 > 로렌츠는 마음에 안 들어 할 거야. 합병을 2번 슬라이드에 넣고 싶어 하니까.
 KATHARINA: Lorenz bekommt seine Fusion. Auf Folie zwölf, als Option drei. Mit allen Zahlen.
@@ -251,7 +251,7 @@ TOBIAS: Nervös?
 > 긴장돼요?
 SELIN: Sehr. Ist das normal?
 > 많이요. 이거 정상이에요?
-KATHARINA: Völlig normal. Ich mache diesen Beruf seit zwölf Jahren und bin immer noch nervös. Das ist gut. Dann ist man wach.
+KATHARINA: Völlig normal. Ich mache diesen Job seit zwölf Jahren und bin immer noch nervös. Das ist gut. Dann ist man wach.
 > 완전히 정상이에요. 저도 이 일을 12년째 하는데 아직도 긴장해요. 그게 좋은 거예요. 그래야 정신이 깨어 있거든요.
 TOBIAS: Frau Aydın — übrigens: Unter uns im Team können wir uns gern duzen. Ich bin Tobias.
 > 아이든 씨, 그런데요. 우리 팀끼리는 편하게 말 놓아도 돼요. 저는 토비아스예요.

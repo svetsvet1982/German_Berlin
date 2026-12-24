@@ -50,8 +50,8 @@ TOBIAS: Das weiß ich in sechs Stunden. Vielleicht in acht. Jedes Szenario häng
 > 여섯 시간 뒤에 알 수 있어. 어쩌면 여덟 시간. 모든 시나리오가 미국에 대한 가정에 걸려 있어.
 KATHARINA: Wir haben keine acht Stunden. Ich rufe Holzapfel an. Selin, organisier bitte eine Videokonferenz mit New Jersey.
 > 여덟 시간은 없어. 홀츠아펠한테 전화할게. 셀린, 뉴저지랑 화상회의 좀 잡아 줘.
-SELIN: Dort ist es jetzt halb zwölf mittags. Herr Kurtz ist sicher im Büro.
-> 거긴 지금 낮 열한 시 반이야. 쿠르츠 씨는 분명 사무실에 있을 거야.
+SELIN: Dort ist es jetzt halb zwölf am Vormittag. Herr Kurtz ist sicher im Büro.
+> 거긴 지금 오전 열한 시 반이야. 쿠르츠 씨는 분명 사무실에 있을 거야.
 HOLZAPFEL: Frau Dr. Brandt, ich habe es gesehen. Sagen Sie mir, dass wir morgen nicht mit einer veralteten Präsentation vor dem Aufsichtsrat stehen.
 > 브란트 박사, 나도 봤어요. 내일 감사회 앞에 낡은 발표 자료를 들고 서지 않을 거라고 말해 줘요.
 KATHARINA: Das verspreche ich Ihnen. Morgen um zehn haben Sie eine aktualisierte Empfehlung.
@@ -120,7 +120,7 @@ KATHARINA: Und wenn wir gar keine neue Zahl haben, fragen sie nach dem Zoll, und
 > 그리고 새 숫자가 아예 없으면 관세에 대해 물을 텐데, 우린 빈손으로 서 있게 돼.
 TOBIAS: Lieber leere Hände als falsche Zahlen.
 > 틀린 숫자보다는 빈손이 나아.
-KATHARINA: Das ist keine Wahl, Tobias. Holzapfel braucht morgen eine Antwort.
+KATHARINA: Das ist keine Option, Tobias. Holzapfel braucht morgen eine Antwort.
 > 그건 선택지가 아니야, 토비아스. 홀츠아펠은 내일 답이 필요해.
 TOBIAS: Holzapfel braucht eine richtige Antwort. Eine schnelle braucht er nicht.
 > 홀츠아펠한테 필요한 건 맞는 답이야. 빠른 답이 아니라.
@@ -146,9 +146,9 @@ KATHARINA: Das ist unfair.
 > 그건 불공평해.
 TOBIAS: Vielleicht. Aber es ist wahr.
 > 그럴지도. 하지만 사실이야.
-KATHARINA: Ich mache das, weil am Ende mein Name auf der ersten Folie steht. Wenn es schiefgeht, steht im Partnerausschuss niemand für dich. Ich stehe für alle.
+KATHARINA: Ich mache das, weil am Ende mein Name auf der ersten Folie steht. Wenn es schiefgeht, steht im Partnerausschuss niemand für dich gerade. Ich stehe für alle gerade.
 > 내가 이러는 건 결국 첫 슬라이드에 내 이름이 들어가기 때문이야. 일이 틀어지면 파트너 위원회에서 아무도 너를 대신해 서 주지 않아. 내가 모두를 대신해서 서는 거야.
-TOBIAS: Dann lass uns wenigstens unsere Arbeit machen, damit du für etwas Richtiges stehst.
+TOBIAS: Dann lass uns wenigstens unsere Arbeit machen, damit du für etwas Richtiges geradestehst.
 > 그럼 최소한 우리가 우리 일을 하게 해 줘. 네가 맞는 것을 위해 설 수 있게.
 BIRGIT: Kaffee. Und ein Teller Laugenbrezeln. Ich stelle ihn genau zwischen Sie beide. Das nennt man Diplomatie.
 > 커피요. 그리고 라우겐브레첼 한 접시. 두 분 딱 가운데에 놓을게요. 이런 걸 외교라고 하죠.

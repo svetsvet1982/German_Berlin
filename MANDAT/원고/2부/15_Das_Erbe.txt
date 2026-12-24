@@ -25,7 +25,7 @@ MONIKA: Frau Dr. Brandt? Hier ist Monika Schäfer. Entschuldigen Sie die Uhrzeit
 KATHARINA: Frau Schäfer. Ist es Herr Ebersbach?
 > 셰퍼 씨. 에버스바흐 회장님이세요?
 MONIKA: Er ist heute Nacht gestorben. Um drei Uhr zwanzig, zu Hause. Er wollte nicht im Krankenhaus bleiben. Clara war bei ihm.
-> 오늘 밤에 돌아가셨어요. 세 시 이십 분, 댁에서요. 병원에 계시기 싫어하셨거든요. 클라라가 곁에 있었어요.
+> 오늘 새벽에 돌아가셨어요. 세 시 이십 분, 댁에서요. 병원에 계시기 싫어하셨거든요. 클라라가 곁에 있었어요.
 KATHARINA: … Danke, dass Sie mich angerufen haben. Wie geht es Ihnen?
 > …전화해 주셔서 고마워요. 셰퍼 씨는 괜찮으세요?
 MONIKA: Ich habe einunddreißig Jahre lang jeden Morgen um halb acht seinen Kaffee gekocht. Morgen koche ich keinen. Ich weiß noch nicht, wie das geht.
@@ -194,7 +194,7 @@ ALBERS: Er kannte Corvalis. — Leonie, Ihrer.
 > Corvalis를 알았으니까요. — 레오니, 당신 편지예요.
 LEONIE: «Liebe Leonie. Wenn du das liest, hat jemand Geld geboten. Wahrscheinlich viel. Du darfst verkaufen. Es ist jetzt dein Erbe, nicht meines.»
 > «사랑하는 레오니. 네가 이걸 읽고 있다면 누군가 돈을 제시했겠지. 아마 큰돈을. 팔아도 된다. 이제 그건 내 것이 아니라 너의 유산이니까.»
-LEONIE: «Aber verkauf die Leute nicht mit. Ein Käufer, der die Aktien will, aber nicht die Menschen, die sie wert machen, ist kein Käufer, sondern ein Abrissunternehmer. Dein Opa.»
+LEONIE: «Aber verkauf die Leute nicht mit. Ein Käufer, der die Aktien will, aber nicht die Menschen, die sie wertvoll machen, ist kein Käufer, sondern ein Abrissunternehmer. Dein Opa.»
 > «하지만 사람들까지 함께 팔지는 마라. 주식은 원하면서 그 주식의 가치를 만드는 사람들은 원하지 않는 인수자는 인수자가 아니라 철거업자다. 할아버지가.»
 CLARA: Das ist seine Handschrift. «Abrissunternehmer.» Das hat er über jeden zweiten Banker gesagt.
 > 아버지 필체예요. «철거업자.» 은행가 두 명 중 한 명한테는 그렇게 말씀하셨죠.

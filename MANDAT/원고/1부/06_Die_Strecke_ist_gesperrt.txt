@@ -91,7 +91,7 @@ BECKER: Das ist das Komische. Mit dem Schiff ist es am billigsten. Etwa vierhund
 > 그게 이상한 점이에요. 배가 제일 싸요. 약 480유로. 그런데 배는 느리고, 드레슬러 사장님은 배를 안 좋아하세요.
 KATHARINA: Warum nicht?
 > 왜요?
-BECKER: Vor drei Jahren war im Sommer Niedrigwasser am Rhein. Die Schiffe konnten nur halb beladen fahren, und wir hatten einen Engpass für sechs Wochen. Das hat er nicht vergessen.
+BECKER: Vor drei Jahren war im Sommer Niedrigwasser am Rhein. Die Schiffe konnten nur halb beladen fahren, und wir hatten sechs Wochen lang einen Engpass. Das hat er nicht vergessen.
 > 3년 전 여름에 라인강 수위가 낮았거든요. 배들이 짐을 절반만 싣고 다닐 수 있었고, 저희는 6주 동안 병목에 걸렸어요. 사장님은 그걸 못 잊으세요.
 SELIN: Darf ich mir Ihre Daten der letzten drei Jahre ansehen? Jeden Container, jede Strecke, jede Verspätung?
 > 지난 3년 치 데이터를 봐도 될까요? 컨테이너 하나하나, 노선 하나하나, 지연 하나하나요?
@@ -101,7 +101,7 @@ SELIN: Perfekt.
 > 완벽해요.
 TOBIAS: Sie müssen wissen, Frau Becker: Andere Menschen freuen sich auf das Wochenende. Frau Aydın freut sich auf hunderttausend Zeilen.
 > 알아 두세요, 베커 씨. 다른 사람들은 주말을 기다리죠. 아이든 씨는 10만 줄을 기다려요.
-BECKER: Dann sind wir zwei. Endlich schaut sich jemand meine Tabellen an.
+BECKER: Dann sind wir schon zu zweit. Endlich schaut sich jemand meine Tabellen an.
 > 그럼 저랑 같네요. 드디어 누가 제 표를 봐 주는군요.
 KATHARINA: Und wer ist Ihr wichtigster Kunde?
 > 가장 중요한 고객은 누군가요?
@@ -111,7 +111,7 @@ TOBIAS: Ein Drittel des Umsatzes bei einem einzigen Kunden. Das ist kein Kunde m
 > 매출의 3분의 1이 고객 한 곳에서 나온다. 그건 더 이상 고객이 아니라 집중 리스크예요.
 
 ## 장면 2 — „DANN KAUFEN WIR EBEN LKW"
-DRESSLER: Frau Becker, ist das Frau Dr. Gerlach auf Leitung zwei? Stellen Sie sie laut. — Frau Dr. Gerlach, guten Tag.
+DRESSLER: Frau Becker, ist das Frau Dr. Gerlach auf Leitung zwei? Stellen Sie auf Lautsprecher. — Frau Dr. Gerlach, guten Tag.
 > 베커 씨, 2번 회선 게를라흐 박사님이죠? 스피커로 돌려 줘요. — 게를라흐 박사님, 안녕하십니까.
 GERLACH: Herr Dressler, ich mache es kurz. In den letzten drei Wochen sind elf Lieferungen zu spät angekommen. Zwei davon so spät, dass eine Anlage in Basel stillstand.
 > 드레슬러 씨, 짧게 말하겠습니다. 지난 3주 동안 배송 열한 건이 늦게 도착했어요. 그중 두 건은 너무 늦어서 바젤의 설비 하나가 멈췄고요.
@@ -237,8 +237,8 @@ DRESSLER: Herr Wendt, Sie haben gestern gesagt, der Lkw ist die schnellste Lösu
 > 벤트 씨, 어제는 트럭이 가장 빠른 해결책이라고 했잖아요.
 TOBIAS: Gestern hatte ich noch nicht mit Frau Aydın und hunderttausend Zeilen gerechnet. Ich lasse mich gern von Daten widerlegen. Von Menschen weniger gern.
 > 어제는 아직 아이든 씨와 10만 줄을 함께 계산하기 전이었죠. 저는 데이터한테 반박당하는 건 좋아합니다. 사람한테 반박당하는 건 덜 좋아하지만요.
-DRESSLER: Frau Becker, verbinden Sie mich mit Frau Dr. Gerlach. — Und, Yvonne: Ruf den Händler an und sag die Lkw ab. Vorerst.
-> 베커 씨, 게를라흐 박사님 연결해 줘요. — 그리고 이본, 딜러한테 전화해서 트럭 취소한다고 해. 일단은.
+DRESSLER: Frau Becker, verbinden Sie mich mit Frau Dr. Gerlach. — Und, Yvonne: Rufen Sie den Händler an und sagen Sie die Lkw ab. Vorerst.
+> 베커 씨, 게를라흐 박사님 연결해 줘요. — 그리고 이본, 딜러한테 전화해서 트럭은 취소한다고 해 줘요. 일단은.
 
 ## 마무리 — EIN NAME AUS DEM WESTEN
 GERLACH: Herr Dressler, das ist der erste Plan seit drei Wochen, der nach Planung aussieht. Schicken Sie mir die Zahlen. Und wer hat das gemacht?

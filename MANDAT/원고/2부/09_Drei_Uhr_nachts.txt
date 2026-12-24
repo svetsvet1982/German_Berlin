@@ -91,9 +91,9 @@ SELIN: Erstens das BSI. Als wichtige Einrichtung nach dem neuen BSI-Gesetz müss
 > 첫째, BSI. 개정된 BSI법상 중요 기관이라서 중대한 보안 사고는 24시간 안에 조기 경보로, 72시간 안에 상세하게 신고해야 해요.
 SELIN: Zweitens die Datenschutzaufsicht in Wiesbaden, weil personenbezogene Daten betroffen sind. Auch zweiundsiebzig Stunden. Drittens die Börse: Ein Produktionsstopp in allen Werken ist eine Insiderinformation.
 > 둘째, 개인정보가 관련돼 있으니 비스바덴의 개인정보 감독기관. 이것도 72시간. 셋째, 증시. 전 공장 생산 중단은 내부자 정보예요.
-TOBIAS: Also eine Ad-hoc-Meldung. Vor Börsenbeginn.
+TOBIAS: Also eine Ad-hoc-Meldung. Vor Handelsbeginn.
 > 그럼 수시공시. 장 시작 전에.
-SELIN: Und viertens: die Polizei. Das ist keine Pflicht, aber ohne Anzeige wird niemand ermittelt.
+SELIN: Und viertens: die Polizei. Das ist keine Pflicht, aber ohne Anzeige ermittelt niemand.
 > 그리고 넷째, 경찰. 의무는 아니지만 고소하지 않으면 아무도 수사하지 않아요.
 BEHRENS: Die Zentralstelle für Internetkriminalität bei der Generalstaatsanwaltschaft in Frankfurt hat einen Bereitschaftsdienst. Frau Dr. Morgenroth ist in der Leitung.
 > 프랑크푸르트 검찰청 인터넷범죄 대응 중앙부서에 당직 체계가 있습니다. 모르겐로트 검사님이 연결돼 계세요.
@@ -191,7 +191,7 @@ KATHARINA: Ich habe entschieden. Wir zahlen nicht. Und wir sagen es offen.
 > 결정했어요. 우리는 돈을 내지 않습니다. 그리고 그 사실을 공개적으로 말할 거예요.
 TOBIAS: Das kostet uns mindestens dreizehn Millionen mehr.
 > 그러면 최소 1,300만이 더 들어.
-KATHARINA: Ich weiß. Und deshalb brauchen wir bis sieben Uhr einen Plan, der jeden einzelnen dieser Millionen kleiner macht. Herr Behrens, was läuft ohne Netz?
+KATHARINA: Ich weiß. Und deshalb brauchen wir bis sieben Uhr einen Plan, der jede einzelne dieser Millionen kleiner macht. Herr Behrens, was läuft ohne Netz?
 > 알아. 그래서 일곱 시까지 그 수백만 하나하나를 줄일 계획이 필요해. 베렌스 씨, 네트워크 없이 돌아가는 게 뭐예요?
 BEHRENS: Die Maschinen selbst. Sie bekommen nur keine Aufträge mehr vom Leitsystem. Wenn jemand die Programme von Hand lädt, laufen sie.
 > 기계 자체는요. 관리 시스템에서 작업 지시만 못 받을 뿐이에요. 누가 프로그램을 수동으로 올리면 돌아갑니다.
@@ -261,7 +261,7 @@ YILDIZ: … Frau Dr. Brandt? Ist das wahr mit den Personalakten? Dann weiß ja b
 > …브란트 박사님? 인사 기록 얘기 사실이에요? 그럼 내가 얼마나 자주 아팠는지 곧 인터넷 전체가 알게 되겠네요.
 KATHARINA: Es ist möglich, Herr Yıldız. Und es tut mir leid. Aber Sie haben es von mir gehört und nicht aus dem Darknet.
 > 그럴 수도 있어요, 이을드즈 씨. 그리고 정말 미안해요. 하지만 다크웹이 아니라 저한테서 들으신 거예요.
-YILDIZ: Na ja. Ich war in sechsundzwanzig Jahren elf Tage krank. Da kann ich mit leben. — Wo sollen wir hin?
+YILDIZ: Na ja. Ich war in sechsundzwanzig Jahren elf Tage krank. Damit kann ich leben. — Wo sollen wir hin?
 > 뭐, 26년 동안 열하루 아팠어요. 그 정도면 괜찮아요. — 우린 어디로 가면 돼요?
 NOWAK: Frau Dr. Brandt, Spandau hier. Wir haben gerade unsere Bestände gezählt. Und wir haben im Keller noch etwas gefunden.
 > 브란트 박사님, 슈판다우입니다. 방금 재고를 다 셌습니다. 그리고 지하실에서 뭘 하나 더 찾았어요.
