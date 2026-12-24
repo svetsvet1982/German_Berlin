@@ -21,7 +21,7 @@ next: 3부 5화 — «Ein Umweg zu viel»(하나 많은 우회로) — 시험실
 UTE: Paul? Hier ist Ute aus Berlin. Ist das Frankfurter Büro schon eröffnet, oder steht ihr noch zwischen Kartons?
 > 파울? 베를린의 우테예요. 프랑크푸르트 사무실은 문 열었어요, 아니면 아직 상자 사이에 서 있어요?
 PAUL: Zwischen Kartons, aber mit Kaffee. Und Frau Hennig: Sie nennen mich Paul, aber ich soll weiter «Frau Hennig» sagen?
-> 상자 사이지만 커피는 있습니다. 그런데 헤니히 씨, 저는 파울이라고 부르시면서 저는 계속 '헤니히 씨'라고 해야 합니까?
+> 상자 사이지만 커피는 있습니다. 그런데 헤니히 씨, 저를 파울이라고 부르시면서 저는 계속 '헤니히 씨'라고 해야 합니까?
 UTE: Probezeit, Herr Doktor. In Berlin ist das so. Ihr Klient ist übrigens schon unten. Er wollte nicht mal am Empfang seinen Namen sagen.
 > 수습 기간이잖아요, 박사님. 베를린에선 그래요. 그런데 고객은 벌써 아래층에 왔어요. 안내데스크에서도 이름을 안 밝히려 하더라고요.
 ALBERS: Dr. Georg Albers. Entschuldigen Sie die Geheimniskrämerei. Ich bin Vorsitzender des Aufsichtsrats der Vellmann Composites AG, und niemand im Vorstand weiß, dass ich hier bin.
@@ -80,7 +80,7 @@ SELIN: Sie sind perfekt. Zweihundertzwölf Bescheinigungen der letzten achtzehn 
 > 완벽해. 지난 18개월 동안 성적서 212장, 전부 합격, 전부 거의 똑같은 수치. 편차가 시험기관 기준판보다도 작아.
 KATHARINA: Erklär das bitte für jemanden, der keine Statistik studiert hat.
 > 통계 공부 안 한 사람한테 설명해 줘.
-SELIN: Wenn man echte Platten beschießt, schwanken die Ergebnisse. Material ist nie ganz gleich, Munition auch nicht. Hier schwankt fast nichts. Und bei den letzten Ziffern kommen die Fünf und die Null fast doppelt so oft vor, wie sie dürften.
+SELIN: Wenn man echte Platten beschießt, schwanken die Ergebnisse. Material ist nie ganz gleich, Munition auch nicht. Hier schwankt fast nichts. Und bei den letzten Ziffern kommen die Fünf und die Null fast doppelt so oft vor, wie statistisch zu erwarten wäre.
 > 진짜 판에 사격하면 결과가 흔들려. 재료는 절대 완전히 같지 않고 탄약도 마찬가지거든. 근데 여긴 거의 안 흔들려. 그리고 끝자리에 5와 0이 나와야 할 빈도의 거의 두 배로 나와.
 PAUL: Menschen, die Zahlen erfinden, mögen runde Zahlen. Das ist bei Zollerklärungen genauso.
 > 숫자를 지어내는 사람들은 딱 떨어지는 숫자를 좋아하죠. 세관 신고서도 똑같습니다.
@@ -116,10 +116,10 @@ VELLMANN: Frau Dr. Brandt, ich habe größten Respekt vor Ihrer Arbeit bei Ebers
 > 브란트 박사님, 에버스바흐에서 하신 일엔 깊은 존경을 표합니다. 하지만 여기서 저희가 변속기 얘기를 하는 게 아니라는 건 이해하시겠죠. 저희는 군인의 생명을 지킵니다.
 KATHARINA: Genau deshalb sind wir hier, Herr Dr. Vellmann.
 > 바로 그래서 저희가 여기 있는 겁니다, 벨만 박사님.
-VELLMANN: Unsere Lieferverträge mit dem Bundesamt für Ausrüstung sind als Verschlusssache eingestuft. Unsere Lieferanten unterliegen Vertraulichkeitsvereinbarungen. Und unsere Prüfverfahren sind Betriebsgeheimnisse.
-> 연방 조달청과의 공급 계약은 비밀로 분류돼 있습니다. 공급업체들은 비밀유지 약정을 맺고 있고, 시험 절차는 영업비밀입니다.
-PAUL: Verschlusssache, Stufe «Nur für den Dienstgebrauch», wenn ich richtig informiert bin. Wir haben alle drei die entsprechende Verpflichtung unterschrieben. Ich darf sogar höhere Stufen einsehen.
-> 제가 알기로는 대외비 등급이죠. 저희 셋 다 해당 서약서에 서명했습니다. 저는 그보다 높은 등급도 열람할 수 있고요.
+VELLMANN: Unsere Lieferverträge mit dem Beschaffungsamt der Bundeswehr sind als Verschlusssache eingestuft. Unsere Lieferanten unterliegen Vertraulichkeitsvereinbarungen. Und unsere Prüfverfahren sind Betriebsgeheimnisse.
+> 연방군 조달청과의 공급 계약은 비밀로 분류돼 있습니다. 공급업체들은 비밀유지 약정을 맺고 있고, 시험 절차는 영업비밀입니다.
+PAUL: Verschlusssache, Stufe «Nur für den Dienstgebrauch», wenn ich richtig informiert bin. Wir haben alle die entsprechende Verpflichtung unterschrieben. Ich darf sogar höhere Stufen einsehen.
+> 제가 알기로는 대외비 등급이죠. 저희 모두 해당 서약서에 서명했습니다. 저는 그보다 높은 등급도 열람할 수 있고요.
 VELLMANN: Es geht nicht nur um Formalien, Herr Asante. Es geht um nationale Sicherheit. Je weniger Menschen wissen, woher unser Material kommt, desto besser.
 > 형식만의 문제가 아닙니다, 아산테 씨. 국가 안보의 문제예요. 저희 재료가 어디서 오는지 아는 사람이 적을수록 좋습니다.
 TOBIAS: Das sehen die Investoren beim Börsengang vermutlich anders. Im Prospekt steht auf Seite zweiundachtzig, Ihre Lieferkette sei «diversifiziert und resilient».
@@ -224,7 +224,7 @@ BRENNER: Ich … darf Ihnen dazu nichts sagen.
 > 저는… 그것에 대해 아무 말도 할 수 없어요.
 KATHARINA: Herr Dr. Vellmann, wir bitten um eine Kopie des Änderungsprotokolls der letzten neunzig Tage. Heute, bevor irgendetwas automatisch gelöscht wird.
 > 벨만 박사님, 최근 90일 치 변경 기록 사본을 요청합니다. 오늘이요. 뭔가가 자동으로 지워지기 전에.
-VELLMANN: Das Protokoll ist ein technisches Systemfile. Es enthält keine relevanten Informationen.
+VELLMANN: Das Protokoll ist eine technische Systemdatei. Es enthält keine relevanten Informationen.
 > 그 기록은 기술적인 시스템 파일입니다. 관련 정보는 들어 있지 않아요.
 KATHARINA: Dann kostet es Sie nichts, es uns zu geben. Herr Dr. Vellmann, ich mache Ihnen einen Vorschlag. Wir sichern die Daten gemeinsam, Ihre IT und unsere Forensikerin, mit Prüfsumme und Protokoll. Niemand kann später sagen, wir hätten etwas verändert, und niemand kann sagen, Sie hätten etwas verschwinden lassen.
 > 그럼 주셔도 손해 볼 게 없으시겠죠. 벨만 박사님, 제안을 하나 드리겠습니다. 귀사 IT 팀과 저희 포렌식 담당이 함께 데이터를 확보하는 겁니다. 체크섬과 기록을 남겨서요. 나중에 누구도 저희가 뭔가를 바꿨다고 말할 수 없고, 누구도 박사님이 뭔가를 없앴다고 말할 수 없게요.
@@ -257,7 +257,7 @@ PAUL: Frau Aydın, haben Sie heute im Labor Ihren Mantel abgelegt?
 SELIN: Ja, in der Garderobe. Warum?
 > 네, 옷걸이에요. 왜요?
 PAUL: Dann schauen Sie in die rechte Tasche. Herr Brenner stand zwei Minuten zu lange an der Garderobe.
-> 그럼 오른쪽 주머니를 보세요. 브레너 씨가 옷걸이 앞에 2분이나 너무 오래 서 있었거든요.
+> 그럼 오른쪽 주머니를 보세요. 브레너 씨가 옷걸이 앞에 2분이나 더 오래 서 있었거든요.
 SELIN: … Ein Zettel. Eine Handynummer und ein Satz: «Nicht im Werk. Nicht am Telefon. Café am Mainufer, Samstag, zehn Uhr. Nur Sie.»
 > …쪽지네요. 휴대폰 번호와 한 문장. '공장에선 안 됨. 전화로도 안 됨. 마인강변 카페, 토요일 열 시. 당신 혼자만.'
 KATHARINA: Nur du? Das gefällt mir nicht.

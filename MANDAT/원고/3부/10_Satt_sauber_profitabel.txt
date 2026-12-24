@@ -145,7 +145,7 @@ NOWAK: Dann entscheide ich, wer warten muss. Jede Nacht. Und morgens schreibe ic
 > 그럼 제가 누가 기다려야 할지 정해요. 매일 밤이요. 그리고 아침엔 기록지에 다 괜찮았다고 써요. '괜찮지 않음'을 적을 칸이 없거든요.
 SELIN: Warum bleiben Sie?
 > 왜 계속 일하세요?
-NOWAK: Wegen Herrn Baumann. Und weil ich weiß, dass nach mir die nächste Leihkraft kommt, die ihn nicht kennt. Aber ich habe eine Bewerbung bei einem Krankenhaus laufen. Dort zahlen sie vierhundert Euro mehr und haben nachts zu dritt.
+NOWAK: Wegen Herrn Baumann. Und weil ich weiß, dass nach mir die nächste Leihkraft kommt, die ihn nicht kennt. Aber ich habe eine Bewerbung bei einem Krankenhaus laufen. Dort zahlen sie vierhundert Euro mehr und arbeiten nachts zu dritt.
 > 바우만 씨 때문에요. 그리고 제가 떠나면 그분을 모르는 다음 파견 인력이 올 걸 아니까요. 하지만 병원에 지원서를 내 놨어요. 거긴 400유로를 더 주고 밤에 셋이서 일해요.
 LINDQVIST: Frau Dr. Brandt, ich habe gehört, Ihre Kollegin hat eine Nacht in einem unserer ehemaligen Häuser verbracht. Sehr eindrucksvoll. Aber anekdotisch.
 > 브란트 박사님, 동료분이 저희 옛 시설에서 하룻밤을 보냈다고 들었습니다. 아주 인상적이네요. 하지만 일화에 불과하죠.
@@ -200,7 +200,7 @@ TOBIAS: Nur auf dem Papier. Lassen Sie mich zwei Hebel zeigen, die der Insolvenz
 GROTHE: Das ist richtig. Dieses Sonderkündigungsrecht steht mir zu.
 > 맞습니다. 그 특별 해지권은 제게 있습니다.
 TOBIAS: Zweitens: Zahlungen an nahestehende Gesellschaften vor der Insolvenz können angefochten werden, wenn die Kette damals schon in Schieflage war. Die Managementgebühren der letzten vier Jahre machen allein elf Millionen aus.
-> 둘째, 파산 전에 특수관계 회사에 지급한 돈은, 체인이 그때 이미 기울어 있었다면 취소를 청구할 수 있습니다. 최근 4년 경영 수수료만 1,100만 유로예요.
+> 둘째, 파산 전에 특수관계 회사에 지급한 돈은, 체인이 그때 이미 기울어 있었다면 부인권을 행사할 수 있습니다. 최근 4년 경영 수수료만 1,100만 유로예요.
 LINDQVIST: Das ist absurd. Die Gebühren wurden vertraglich vereinbart.
 > 터무니없군요. 그 수수료는 계약으로 합의된 겁니다.
 PAUL: Mit sich selbst, Herr Lindqvist. Auf beiden Seiten des Vertrags hat derselbe Geschäftsführer derselben Holding unterschrieben. Wir haben die Unterschriften verglichen.
@@ -212,7 +212,7 @@ KATHARINA: Ein dritter Weg. Der Insolvenzverwalter verhandelt mit der Schwesterg
 WEBER: Das stimmt. Wir haben Haus Ahorn und die anderen fünf Häuser wegen der Mieten ausgeschlossen, nicht wegen der Pflege. Bei fünfundzwanzig Prozent weniger Miete übernehmen wir alle dreiundzwanzig.
 > 맞습니다. 하우스 아호른과 나머지 다섯 곳은 요양 때문이 아니라 임대료 때문에 뺐어요. 임대료가 25퍼센트 낮아지면 23곳 전부를 인수하겠습니다.
 HANSEN: Zu welchem Preis?
-> 얼마에요?
+> 얼마예요?
 WEBER: Achtundvierzig Millionen. Und wir verpflichten uns vertraglich zu dem Personalschlüssel, der mit den Kassen vereinbart ist: nachts zwei Fachkräfte in jedem Haus, mit unabhängiger Kontrolle.
 > 4,800만 유로. 그리고 요양보험과 합의된 인력 기준을 계약으로 약속합니다. 모든 시설에 야간 전문 인력 두 명, 독립적인 점검과 함께.
 HANSEN: Achtundvierzig statt zweiundsechzig. Dann fehlen immer noch vierzehn Millionen.
@@ -242,7 +242,7 @@ KESSLER: Und meine Mutter? Haus Ahorn?
 WEBER: Ihre Mutter bleibt in ihrem Zimmer, Frau Kessler. Das schreibe ich Ihnen gern auf.
 > 어머님은 지금 방에 그대로 계십니다, 케슬러 씨. 원하시면 글로 써 드릴게요.
 KESSLER: … Frau Aydın, ich war ungerecht zu Ihnen. Sie hatten recht mit der Nacht. Ich wollte es nur nicht hören, weil ich keine andere Wahl hatte.
-> …아이든 씨, 제가 당신한테 부당했어요. 그 밤에 대해선 당신이 옳았어요. 다른 선택지가 없어서 듣고 싶지 않았을 뿐이에요.
+> …아이든 씨, 제가 아이든 씨한테 부당했어요. 그 밤에 대해선 아이든 씨가 옳았어요. 다른 선택지가 없어서 듣고 싶지 않았을 뿐이에요.
 
 ## 마무리 — EINE SUPPE UND EIN SONNTAG
 SELIN: Sie mussten nichts hören, Frau Kessler. Sie haben drei Jahre lang jeden Sonntag hingesehen.
