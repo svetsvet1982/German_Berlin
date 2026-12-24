@@ -25,16 +25,16 @@ Tobi: Gute Arbeit braucht Zeit. Guck mal. Das hier ist der Bremszug. || 좋은 �
 Can: Der dünne Draht? Der sieht aber nicht sehr stark aus. || 저 가는 철사요? 그렇게 튼튼해 보이지는 않는데요.
 Tobi: Genau. Wenn du den Hebel ziehst, zieht der Draht die Bremse zusammen. Hier, die Bremsbeläge. Die drücken auf das Rad. || 맞아. 레버를 당기면 철사가 브레이크를 조여. 여기, 브레이크 패드. 이게 바퀴를 눌러.
 Can: Und dann hält das Rad an. Auch wenn ich ganz schnell fahre? || 그러면 자전거가 멈추고요. 아주 빨리 달릴 때도요?
-Tobi: Dann hält das Rad an. Die Beläge sind neu. Den Bremszug muss ich noch fest machen. Mit dieser Schraube. Ohne die Schraube bremst gar nichts. || 그러면 멈추지. 패드는 새 거야. 브레이크 줄은 아직 단단히 조여야 해. 이 나사로. 이 나사가 없으면 브레이크가 전혀 안 들어.
+Tobi: Dann hält das Rad an. Die Beläge sind neu. Den Bremszug muss ich noch festmachen. Mit dieser Schraube. Ohne die Schraube bremst gar nichts. || 그러면 멈추지. 패드는 새 거야. 브레이크 줄은 아직 단단히 조여야 해. 이 나사로. 이 나사가 없으면 브레이크가 전혀 안 들어.
 Can: Kann ich das machen? Ich weiß schon, wie man einen Schraubenschlüssel hält. || 제가 해도 돼요? 렌치 잡는 법은 이제 알아요.
 Tobi: Später. Erst muss ich das richtig einstellen. Nicht zu fest, nicht zu locker. Das ist wichtig. || 나중에. 먼저 제대로 조절해야 해. 너무 세지도 너무 느슨하지도 않게. 그게 중요해.
 Can: Wie lange dauert das? Eine Stunde? Oder geht es schneller? || 얼마나 걸려요? 한 시간이요? 아니면 더 빨라요?
 Tobi: Zehn Minuten. Oh … warte. Mein Handy. Ein Kunde. Den Namen kenne ich. || 십 분. 아… 잠깐만. 전화다. 손님이야. 아는 이름이네.
 Can: Jetzt? Genau jetzt, wo wir fast fertig sind? || 지금요? 거의 다 됐는데 하필 지금요?
-Tobi: Ich muss rangehen. Der Mann wartet seit Dienstag auf sein Rad. Zwei Minuten, Can. Fass nichts an! || 받아야 돼. 그분이 화요일부터 자전거를 기다리고 있거든. 이 분만, 잔. 아무것도 만지지 마!
+Tobi: Ich muss rangehen. Der Mann wartet seit Dienstag auf sein Rad. Zwei Minuten, Can. Fass nichts an! || 받아야 돼. 그분이 화요일부터 자전거를 기다리고 있거든. 2분만, 잔. 아무것도 만지지 마!
 Can: Okay … Ich setze mich hier auf die Kiste und warte. || 네… 여기 상자 위에 앉아서 기다릴게요.
 Tobi: Hallo? Ja, Fischer hier. Ja, das Rad ist fertig. Nein, die Rechnung … Moment, ich gehe kurz raus. || 여보세요? 네, 피셔입니다. 네, 자전거 다 됐어요. 아니요, 청구서는… 잠깐만요, 잠시 밖으로 나갈게요.
-Can: Zwei Minuten. Ich warte. Ich warte … Die Bremse sieht doch gut aus. Der Hebel geht. Nur eine kleine Runde. Im Hof. Im Hof ist es zu eng. Nur bis zum Kanal. Und zurück. Tobi merkt es gar nicht. Wo ist mein Helm? … Egal. Nur eine Minute. || 이 분. 기다릴게요. 기다리는 중… 브레이크 괜찮아 보이는데. 레버도 움직이고. 딱 한 바퀴만. 안마당에서. 안마당은 너무 좁다. 운하까지만. 그리고 돌아오는 거야. 토비 아저씨는 눈치도 못 챌 거야. 헬멧 어디 있지? …몰라. 딱 일 분만.
+Can: Zwei Minuten. Ich warte. Ich warte … Die Bremse sieht doch gut aus. Der Hebel geht. Nur eine kleine Runde. Im Hof. Im Hof ist es zu eng. Nur bis zum Kanal. Und zurück. Tobi merkt es gar nicht. Wo ist mein Helm? … Egal. Nur eine Minute. || 2분. 기다릴게요. 기다리는 중… 브레이크 괜찮아 보이는데. 레버도 움직이고. 딱 한 바퀴만. 안마당에서. 안마당은 너무 좁다. 운하까지만. 그리고 돌아오는 거야. 토비 아저씨는 눈치도 못 챌 거야. 헬멧 어디 있지? …몰라. 딱 일 분만.
 Tobi: … ja, das macht dann achtundsechzig Euro. Ja, bis heute Nachmittag. Tschüss! Can, wir können … Can? || …네, 그럼 68유로입니다. 네, 오늘 오후까지요. 안녕히 계세요! 잔, 이제 할 수… 잔?
 ## Am Kanal | 운하에서
 Can: Wow! Das Rad fährt super! Schnell! Viel schneller als mein altes Rad! || 와! 자전거 잘 나간다! 빠르다! 옛날 자전거보다 훨씬 빨라!
@@ -89,7 +89,7 @@ Can: Mama, mir geht's gut. Nur das Knie. Und der Ellbogen. Wirklich, es ist nich
 Derya: Hast du dir den Kopf gestoßen? Ehrlich, Can! Lüg mich jetzt nicht an. || 머리 부딪쳤어? 솔직하게, 잔! 지금 거짓말하면 안 돼.
 Can: Nein. Der Kopf ist okay. Wirklich. Ich bin auf das Knie gefallen. || 아니. 머리는 괜찮아. 진짜야. 무릎으로 넘어졌어.
 Derya: Ist dir schwindlig? Ist dir schlecht? Siehst du alles normal? || 어지러워? 속이 안 좋아? 다 제대로 보여?
-Can: Nein. Mir ist nur peinlich. Alle Leute am Kanal haben mich gesehen. || 아니. 그냥 창피해. 운하에 있던 사람들이 다 봤어.
+Can: Nein. Mir ist das nur peinlich. Alle Leute am Kanal haben mich gesehen. || 아니. 그냥 창피해. 운하에 있던 사람들이 다 봤어.
 Derya: Peinlich ist nicht gefährlich. Hattest du deinen Helm auf? || 창피한 건 위험한 게 아니야. 헬멧은 썼어?
 Can: … Nein. Ich habe ihn nicht gesucht. || …아니. 안 찾았어.
 Derya: Can! Wir haben darüber hundertmal gesprochen! Ohne Helm fährst du nicht! Nie! || 잔! 우리 그 얘기 백 번은 했잖아! 헬멧 없이는 안 타! 절대로!
