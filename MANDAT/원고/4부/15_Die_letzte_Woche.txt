@@ -65,7 +65,7 @@ KATHARINA: Das ist kein Zufall. Das ist gezielt.
 > 우연이 아니야. 겨냥한 거야.
 SELIN: Und es ist eine Straftat. Wählertäuschung, Paragraf hundertacht a. Wer durch Täuschung bewirkt, dass jemand nicht wählt, macht sich strafbar.
 > 그리고 범죄야. 유권자 기만, 형법 108조 a. 속임수로 누군가 투표하지 못하게 하면 처벌받아.
-TOBIAS: Und sie ist billig. Vierzigtausend SMS kosten weniger als ein einziges Großplakat am Alexanderplatz.
+TOBIAS: Und es ist billig. Vierzigtausend SMS kosten weniger als ein einziges Großplakat am Alexanderplatz.
 > 그리고 싸지. 문자 4만 통이 알렉산더플라츠 대형 광고판 하나보다 싸.
 TOBIAS: Wer steckt dahinter?
 > 누가 배후야?
@@ -89,8 +89,8 @@ KATHARINA: Herr Faller, ich höre, Sie sind gerade in Berlin angekommen.
 > 팔러 씨, 방금 베를린에 도착하셨다고 들었어요.
 FALLER: Für die letzte Woche. Henrike hat mich gebeten. Und ich sage Ihnen: Ein Zettel mit Logo würde uns hier vielleicht zweitausend Stimmen bringen.
 > 마지막 한 주 동안이요. 헨리케가 부탁했어요. 그리고 말씀드리죠. 로고 달린 쪽지면 여기서 2천 표쯤은 가져올 수 있을 겁니다.
-SELIN: Und uns den Vorwurf einbringen, wir hätten eine Wahlfälschung für Werbung missbraucht. Ohne Logo hilft es allen. Auch denen, die Reuter wählen.
-> 그리고 선거 방해를 홍보에 악용했다는 비난도 가져오겠죠. 로고가 없으면 모두에게 도움이 돼요. 로이터를 찍을 사람들한테도요.
+SELIN: Und uns den Vorwurf einbringen, wir hätten eine Wählertäuschung für Werbung missbraucht. Ohne Logo hilft es allen. Auch denen, die Reuter wählen.
+> 그리고 유권자 기만 사건을 홍보에 악용했다는 비난도 가져오겠죠. 로고가 없으면 모두에게 도움이 돼요. 로이터를 찍을 사람들한테도요.
 FALLER: Allen. Auch der Bewegung Heimat.
 > 모두에게라. 베궁 하이마트한테도.
 HENRIKE: Auch der Bewegung Heimat, Bernd. Ein Wahlrecht ist kein Parteiprogramm.
@@ -109,7 +109,7 @@ HENRIKE: Gut. Und ich sage morgen in jedem Interview nur einen Satz dazu: Prüfe
 > 좋아요. 그리고 내일 모든 인터뷰에서 이 문제엔 한 문장만 말할게요. 휴대폰 말고 투표 안내문을 확인하세요.
 TOBIAS: Gut. Und jetzt die zweite Hälfte des Problems: Selbst wer die Warnung sieht, ist verunsichert. Verunsicherte Menschen bleiben gern zu Hause.
 > 좋아. 이제 문제의 나머지 절반. 경고를 본 사람도 불안해해. 불안한 사람들은 그냥 집에 있기 쉬워.
-SELIN: Deshalb Briefwahl. Man kann sie noch bis Freitag achtzehn Uhr beantragen. Persönlich im Bezirkswahlamt sogar gleich vor Ort wählen. Dann muss am Sonntag niemand ein Wahllokal suchen.
+SELIN: Deshalb Briefwahl. Man kann sie noch bis Freitag achtzehn Uhr beantragen. Persönlich im Bezirkswahlamt kann man sogar gleich vor Ort wählen. Dann muss am Sonntag niemand ein Wahllokal suchen.
 > 그래서 우편투표야. 금요일 18시까지는 아직 신청할 수 있어. 구 선거관리 사무소에 직접 가면 그 자리에서 바로 투표할 수도 있고. 그럼 일요일에 아무도 투표소를 찾아 헤맬 필요가 없어.
 KATHARINA: Dann haben wir zwei Tage. Und zehntausend Türen.
 > 그럼 우리한텐 이틀이 있네. 그리고 문 만 개.
@@ -165,7 +165,7 @@ FALLER: Frau Brandt, wenn darin wirklich ein Angriff für Samstag steht, müssen
 > 브란트 씨, 거기 정말 토요일 공격이 들어 있다면 우리가 알아야 합니다. 살 필요는 없어요. 보기만 하면 돼요.
 TOBIAS: Ansehen ist kaufen. Nur ohne Quittung.
 > 보는 게 사는 거예요. 영수증만 없을 뿐이지.
-FALLER: Herr Wendt, das ist naiv. Die andere Seite hat Henrikes E-Mail beschnitten und an die Presse gegeben. Und Sie wollen jetzt Gentleman spielen?
+FALLER: Herr Wendt, das ist naiv. Die andere Seite hat Henrikes E-Mail beschnitten und an die Presse gegeben. Und Sie wollen jetzt den Gentleman spielen?
 > 벤트 씨, 그건 순진한 겁니다. 저쪽은 헨리케 이메일을 잘라서 언론에 넘겼어요. 그런데 이제 신사인 척하시겠다고요?
 SELIN: Wir wissen nicht, wer die E-Mail beschnitten hat. Wir wissen nicht, wer die SMS geschickt hat. Wir wissen nur, was wir tun. Das ist das Einzige, was wir kontrollieren.
 > 이메일을 누가 잘랐는지 우리는 몰라요. 문자를 누가 보냈는지도 몰라요. 우리는 우리가 뭘 하는지만 알아요. 그게 우리가 통제할 수 있는 유일한 거예요.
@@ -261,7 +261,7 @@ HENRIKE: Katharina, wenn wir am Sonntag verlieren — war es das wert? Das Nein 
 > 카타리나, 일요일에 우리가 지면 — 그럴 가치가 있었을까? 크롤에 대한 거절, 로렌츠한테 건 전화, 로고 없는 쪽지들?
 KATHARINA: Wenn wir verlieren, verlieren wir mit allem, was wir sind. Wenn wir gewinnen, gewinnen wir mit allem, was wir sind. Das ist das Einzige, was ich mir versprochen habe, als ich bei Hellweg gekündigt habe: dass ich jeden Morgen in den Spiegel sehen kann.
 > 지면 우리 모습 그대로 지는 거고, 이기면 우리 모습 그대로 이기는 거야. 그게 Hellweg에 사표 낼 때 나 자신한테 한 유일한 약속이야. 매일 아침 거울을 볼 수 있는 사람이 되겠다고.
-TOBIAS: Und ich habe meiner Mutter am Sonntag versprochen, dass ich anrufe. Egal, wie es ausgeht.
+TOBIAS: Und ich habe meiner Mutter versprochen, dass ich am Sonntag anrufe. Egal, wie es ausgeht.
 > 그리고 나는 일요일에 엄마한테 전화하겠다고 약속했어. 결과가 어떻든.
 SELIN: Meine Mutter hat mir zwölf Börek für den Wahlabend eingepackt. Für alle.
 > 우리 엄마는 선거 날 밤 먹으라고 뵈렉 열두 개 싸 줬어. 다 같이 먹으라고.

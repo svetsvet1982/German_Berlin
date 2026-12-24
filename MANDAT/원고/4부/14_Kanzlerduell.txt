@@ -62,8 +62,8 @@ SEIDEL: Herr Reuter, wie bezahlen Sie das?
 > 로이터 후보, 그 비용은 어떻게 마련합니까?
 REUTER: Durch Wachstum. Wenn die Wirtschaft wächst, steigen die Steuereinnahmen. Das hat in der Geschichte dieses Landes immer funktioniert.
 > 성장을 통해서입니다. 경제가 성장하면 세수가 늘어납니다. 이 나라 역사에서 늘 그래 왔습니다.
-TOBIAS: Nicht immer. Aber manchmal. Fair genug.
-> 늘은 아니지. 가끔은. 그 정도면 공정하네.
+TOBIAS: Nicht immer. Aber manchmal. Das lasse ich gelten.
+> 늘은 아니지. 가끔은. 그 정도는 인정해 줄게.
 KATHARINA: Du wirst milde, Tobias.
 > 토비아스, 너 관대해졌다.
 TOBIAS: Ich werde gerecht. Er hat ein Argument. Es ist nur zu optimistisch.
@@ -210,8 +210,8 @@ REUTER: Dann will ich ehrlich antworten. Ja, die Einsatzbereitschaft ist zu nied
 > 그럼 저도 정직하게 답하겠습니다. 네, 가동률은 너무 낮습니다. 저도 거기에 책임이 있습니다. 조달이 너무 오래 걸리는데, 그건 시스템의 결함입니다. 저는 그걸 고치지 못했습니다.
 KAMPMANN: Das ist ein ungewöhnliches Eingeständnis, Herr Reuter.
 > 이례적인 인정이네요, 로이터 후보.
-REUTER: Frau Sommer hat heute Abend die Messlatte für Ehrlichkeit gelegt. Ich will nicht darunter bleiben.
-> 조머 후보가 오늘 밤 정직의 기준을 세웠습니다. 저도 그 밑에 머물고 싶지 않습니다.
+REUTER: Frau Sommer hat heute Abend die Messlatte für Ehrlichkeit hoch gelegt. Ich will nicht darunter bleiben.
+> 조머 후보가 오늘 밤 정직의 기준을 높여 놓았습니다. 저도 그 밑에 머물고 싶지 않습니다.
 SELIN: Und jetzt steigt Reuter auch. Plus elf. Die Leute belohnen beide.
 > 이제 로이터도 올라. 플러스 11. 사람들이 둘 다한테 상을 주고 있어.
 TOBIAS: Zum ersten Mal in diesem Wahlkampf gewinnen alle.
@@ -263,6 +263,6 @@ LORENZ: Katharina. Gute Nacht. Wir sehen uns am Wahlabend. Auf verschiedenen Par
 KATHARINA: Gute Nacht, Jan-Hendrik.
 > 잘 자요, 얀헨드릭.
 SELIN: Neue Sonntagsfrage kommt Donnerstag. Bis dahin: noch einundzwanzig Tage. Und morgen fange ich mit dem Haustürwahlkampf an. In Neukölln.
-> 새 일요 여론조사는 목요일에 나와. 그때까지 아직 21일. 그리고 나는 내일부터 호별 방문 시작해. 노이쾰른에서.
+> 새 '이번 일요일이 선거라면' 조사는 목요일에 나와. 그때까지 아직 21일. 그리고 나는 내일부터 호별 방문 시작해. 노이쾰른에서.
 KATHARINA: Zu Hause.
 > 고향에서네.

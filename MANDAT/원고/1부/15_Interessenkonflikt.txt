@@ -24,7 +24,7 @@ TOBIAS: Warte, bis Katharina da ist. Ich will es nur einmal erklären. Zweimal s
 SELIN: So schlimm?
 > 그렇게 심각해?
 TOBIAS: Schlimmer. Und das Schlimmste: Es ist sauber abgelegt. Mit Datum und Unterschrift.
-> 더 심각해. 그리고 제일 최악은, 깔끔하게 정리돼 있다는 거야. 날짜와 서명까지.
+> 더 심각해. 그리고 제일 나쁜 건, 깔끔하게 정리돼 있다는 거야. 날짜와 서명까지.
 KATHARINA: Ich bin da. Ich war mit Konrad und Clara essen. Die Familienverfassung hat jetzt zwölf Artikel. Philipp hat elf davon angefochten.
 > 나 왔어. 콘라트랑 클라라랑 저녁 먹었어. 가족 헌장은 이제 조항이 열두 개야. 필립이 그중 열한 개에 이의를 제기했고.
 TOBIAS: Setz dich, Katharina.
@@ -185,7 +185,7 @@ KATHARINA: Ich will, dass du es selbst in Ordnung bringst. Du legst das Corvalis
 > 당신이 직접 바로잡길 원해요. 코르발리스 수임을 내려놓고, 내일 콘라트한테 직접 당신이 한 일을 말해요. 그리고 보고서는 저한테서 받으시는 거예요. 제 버전, 그대로.
 LORENZ: Und dann?
 > 그다음엔?
-KATHARINA: Dann geht die Compliance ihrem Verfahren nach, und Konrad entscheidet, ob er Hellweg noch vertraut. Das ist seine Entscheidung, nicht unsere.
+KATHARINA: Dann leitet die Compliance ihr Verfahren ein, und Konrad entscheidet, ob er Hellweg noch vertraut. Das ist seine Entscheidung, nicht unsere.
 > 그다음엔 컴플라이언스가 절차대로 하고, 콘라트가 Hellweg를 아직 신뢰할지 결정하겠죠. 그건 그분이 정할 일이지, 우리가 정할 일이 아니에요.
 LORENZ: Das wäre das Ende meiner Karriere. Nach dreißig Jahren.
 > 그러면 내 경력은 끝이야. 30년 만에.
