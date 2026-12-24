@@ -101,7 +101,7 @@ SETTIMIO: Allora mi siedo su quella di tutte. Con rispetto. || 그럼 모두의 
 # 장면 5 — LA PROVA
 > 4시 40분. 성당 옆 계단. 티치아나가 휴대폰 메모를 보다가 지운다. 세티미오가 옆에 앉는다 || 4시 40분. 성당 옆 계단. 티치아나가 휴대폰 메모를 보다가 지운다. 세티미오가 옆에 앉는다
 SETTIMIO: Cara, vuoi un consiglio da uno che oggi ha parlato per un'ora e dodici minuti? Domenica. Al telefono di Loredana. || 얘야, 일요일에 로레다나 휴대폰에 대고 1시간 12분 떠든 사람의 충고 하나 들을래?
-TIZIANA: Mi hanno detto. Il Mattatoio. Samir ha mandato il riassunto a tutti. Alle otto meno un quarto. || 들었어요. 마타토이오. 사미르가 다들한테 요약 보냈어요. 7시 45분에.
+TIZIANA: Me l'hanno detto. Il Mattatoio. Samir ha mandato il riassunto a tutti. Alle otto meno un quarto. || 들었어요. 마타토이오. 사미르가 모두한테 요약 보냈어요. 7시 45분에.
 SETTIMIO: Allora ecco il consiglio. Non guardare la gente. Guarda una persona sola. Io guardavo i biscotti. Tu guarda... chi vuoi tu. || 그럼 충고 들어. 사람들 보지 마. 한 사람만 봐. 난 과자를 봤어. 넌… 보고 싶은 사람을 봐.
 TIZIANA: Chi guardo? Franco? Si emoziona. Mio figlio? Mi emoziono io. || 누굴 봐요? 프랑코 씨? 울컥할 거예요. 아들? 제가 울컥하고요.
 SETTIMIO: Guarda la panchina. Lei non si emoziona. È di legno. E di vernice. Resiste agli idioti. || 벤치를 봐. 벤치는 울컥 안 해. 나무잖아. 그리고 페인트고. 바보들도 버틴다며.
@@ -127,13 +127,13 @@ TIZIANA: Un giorno di febbraio ho chiamato questo numero. Millecinquecentoventid
 > 아이들 몇 명이 팻말을 든 손을 내린다. 듣고 있다 || 아이들 몇 명이 팻말을 든 손을 내린다. 듣고 있다
 TIZIANA: Al centro antiviolenza c'era una volontaria. Il giovedì pomeriggio. Si chiamava Anna. Anna Ceccarelli. La moglie di Franco. Molti di voi la ricordano. Lei mi ha trovato un avvocato. E poi mi ha trovato un lavoro. Dietro un bancone. Dove nessuno mi controllava gli orari. Anzi, dove potevo arrivare cinque minuti in ritardo. E nessuno mi faceva niente. || 반폭력 센터에 자원봉사자가 한 분 있었어요. 목요일 오후마다요. 이름이 안나였어요. 안나 체카렐리. 프랑코 씨 아내요. 많은 분들이 기억하실 거예요. 그분이 변호사를 찾아 줬어요. 그리고 일자리도 찾아 줬어요. 카운터 뒤에. 아무도 제 시간을 검사하지 않는 곳에. 아니, 5분 늦어도 되는 곳에. 그리고 아무도 저한테 아무 짓도 안 하는 곳에.
 > 누군가 박수를 치기 시작한다. 티치아나가 손을 들어 멈춘다 || 누군가 박수를 치기 시작한다. 티치아나가 손을 들어 멈춘다
-TIZIANA: Non applaudite me. Applaudite quella signora del telefono. E le donne che non hanno ancora chiamato. Questa panchina è per loro. Sedetevi qui. Leggete il numero. Fotografatelo. Mandatelo a una amica. Anche se pensate che non serve. A volte serve. A me è servito. Grazie. || 저 말고 그 전화 속 여자분한테 박수 쳐 주세요. 그리고 아직 전화하지 못한 여자들한테요. 이 벤치는 그들을 위한 거예요. 여기 앉으세요. 번호를 읽으세요. 사진 찍으세요. 친구한테 보내세요. 소용없다고 생각해도요. 가끔은 소용이 있어요. 저한텐 있었어요. 고맙습니다.
+TIZIANA: Non applaudite me. Applaudite quella signora del telefono. E le donne che non hanno ancora chiamato. Questa panchina è per loro. Sedetevi qui. Leggete il numero. Fotografatelo. Mandatelo a un'amica. Anche se pensate che non serva. A volte serve. A me è servito. Grazie. || 저 말고 그 전화 속 여자분한테 박수 쳐 주세요. 그리고 아직 전화하지 못한 여자들한테요. 이 벤치는 그들을 위한 거예요. 여기 앉으세요. 번호를 읽으세요. 사진 찍으세요. 친구한테 보내세요. 소용없다고 생각해도요. 가끔은 소용이 있어요. 저한텐 있었어요. 고맙습니다.
 
 # 장면 7 — DOPO
 > 사람들이 흩어진다. 벤치 위에 아이들이 빨간 종이 신발을 올려 둔다 || 사람들이 흩어진다. 벤치 위에 아이들이 빨간 종이 신발을 올려 둔다
 FRANCO: Tiziana. || 티치아나.
 TIZIANA: Franco, scusa. Non ti ho chiesto il permesso. Per Anna. Per dire il suo nome. || 프랑코 씨, 미안해요. 허락 안 받았어요. 안나 언니 얘기. 이름 말하는 거.
-FRANCO: Non sapevo che faceva la volontaria. Il giovedì pomeriggio. Diceva che andava dalla sorella. A Monteverde. Per sette anni. Il giovedì «dalla sorella». || 자원봉사하는 줄 몰랐어. 목요일 오후에. 처제네 간다고 했거든. 몬테베르데에. 7년 동안. 목요일엔 «언니네».
+FRANCO: Non sapevo che facesse la volontaria. Il giovedì pomeriggio. Diceva che andava dalla sorella. A Monteverde. Per sette anni. Il giovedì «dalla sorella». || 자원봉사하는 줄 몰랐어. 목요일 오후에. 처형네 간다고 했거든. 몬테베르데에. 7년 동안. 목요일엔 «언니네».
 TIZIANA: Non lo sapevi? Davvero? Lei mi aveva detto: «Franco non deve sapere. Sennò si preoccupa e viene a fare la guardia con la scopa». || 몰랐어요? 정말요? 언니가 그랬어요. «프랑코는 알면 안 돼. 알면 걱정해서 빗자루 들고 경비 서러 올 거야».
 FRANCO: Avrei fatto proprio così. Con la scopa. Anna mi conosceva meglio di me. || 딱 그랬을 거야. 빗자루 들고. 안나는 나보다 나를 더 잘 알았어.
 TIZIANA: E poi è stata lei a dirmi: «Vieni al bar. Franco cerca qualcuno. Non è vero, ma lo convinco». E ti ha convinto. || 그리고 언니가 그랬어요. «바로 와. 프랑코가 사람 구하고 있어. 사실은 아닌데, 내가 설득할게». 그리고 설득했죠.
@@ -145,7 +145,7 @@ SETTIMIO: Franco. Siediti. Qui. Sulla panchina di tutte. Anche tu. || 프랑코.
 FRANCO: Perché adesso? Perché me lo dici adesso, Tiziana? || 왜 지금? 왜 지금 말하는 거야, 티치아나?
 TIZIANA: Perché ha detto «se un giorno serve». E oggi serve. Tu devi decidere entro lunedì. Cinquantamila euro. Il bar. Anna ha venduto un anello per tenere aperta quella porta. E per tenermi dentro. Io non ti dico cosa fare. Ma adesso lo sai. || 언니가 «언젠가 필요하면» 그랬으니까요. 그리고 오늘이 필요한 날이에요. 월요일까지 정해야 하잖아요. 5만 유로. 바. 안나 언니는 그 문을 열어 두려고 반지를 팔았어요. 그리고 저를 그 안에 두려고. 어떻게 하라고는 안 할게요. 근데 이제 아시잖아요.
 FRANCO: ... Adesso lo so. || … 이제 알아.
-LOREDANA: Franco, hai la cravatta storta. || 프랑코, 넥타이 삐뚤어졌어.
+LOREDANA: Franco, hai la cravatta storta. || 프랑코, 넥타이 삐뚤어졌어요.
 FRANCO: Lasciala storta. Anna me la sistemava sempre. Oggi la lascio così. || 그냥 둬요. 안나가 늘 고쳐 줬어요. 오늘은 이대로 둘래요.
 
 # 장면 8 — LA SERA

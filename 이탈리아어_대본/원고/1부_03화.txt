@@ -32,7 +32,7 @@ TIZIANA: Al bar nuovo in piazza. Lì il caffè costa un euro e dieci. || 광장�
 FRANCO: Un euro e dieci e fa schifo. || 1유로 10에 맛은 엉망이지.
 TIZIANA: Sì, ma costa un euro e dieci. || 그래, 그래도 1유로 10이잖아.
 GIULIA: Buongiorno! Papà, un caffè al volo, per favore. Ho la metro alle otto e venti. || 좋은 아침! 아빠, 커피 빨리 한 잔만. 여덟 시 20분에 지하철 타야 돼.
-FRANCO: Giulia! Arrivi giusta. Ho bisogno di te. || 줄리아! 딱 맞춰 왔네. 네가 필요해.
+FRANCO: Giulia! Arrivi giusto in tempo. Ho bisogno di te. || 줄리아! 딱 맞춰 왔네. 네가 필요해.
 GIULIA: Di me? Alle sette e mezza? Cosa è successo? || 내가? 일곱 시 반에? 무슨 일인데?
 TIZIANA: Tuo padre vuole il caffè a un euro e cinquanta. || 너희 아빠가 커피를 1유로 50으로 하겠대.
 GIULIA: Un euro e cinquanta? Papà! Siamo a Testaccio, non in via Condotti! || 1유로 50? 아빠! 여긴 테스타초지, 콘도티 거리가 아니라고!
@@ -47,7 +47,7 @@ GIULIA: Va bene, centotrenta. Ventisei euro diviso centotrenta... venti centesim
 TIZIANA: Venti centesimi! E lo vendiamo a un euro e venti. Dov'è il problema? || 20센트! 근데 1유로 20에 판다고. 뭐가 문제야?
 FRANCO: Il problema è tutto il resto. Il latte, lo zucchero, i bicchieri d'acqua. || 문제는 나머지 전부야. 우유, 설탕, 물컵.
 GIULIA: E la luce. La macchina del caffè è accesa dodici ore. || 그리고 전기. 커피 머신이 열두 시간 켜져 있잖아.
-FRANCO: Brava. La bolletta della luce è più alta dell'anno scorso. Molto più alta. || 잘했어. 전기 요금이 작년보다 높아. 훨씬 높아.
+FRANCO: Brava. La bolletta della luce è più alta dell'anno scorso. Molto più alta. || 바로 그거야. 전기 요금이 작년보다 높아. 훨씬 높아.
 GIULIA: Poi c'è l'affitto del locale. E lo stipendio di Tiziana. || 그다음은 가게 월세. 그리고 티치아나 월급.
 TIZIANA: Ah, adesso è colpa mia? || 아, 이젠 내 탓이야?
 GIULIA: No, Tizià, sei la cosa più importante. Sei un costo importante. || 아니, 티치아, 언니가 제일 중요하지. 중요한 비용이야.
@@ -92,7 +92,7 @@ DAVIDE: No, sono di Reggio Calabria. Dormo da un amico, qui sopra, al terzo pian
 SETTIMIO: Al terzo piano? Da Luca? Allora siamo vicini. Io sono Settimio. || 3층? 루카네? 그럼 이웃이구먼. 나는 세티미오야.
 DAVIDE: Piacere, Davide. Dormo sul divano di Luca da tre settimane. || 반갑습니다, 다비데예요. 루카네 소파에서 3주째 자고 있어요.
 TIZIANA: Tre settimane su un divano? Povera schiena. || 소파에서 3주? 허리 불쌍해라.
-DAVIDE: La schiena sta male, sì. Ma una stanza a Roma costa settecento euro. || 허리가 아프긴 해요. 근데 로마에선 방 하나가 700유로예요.
+DAVIDE: La schiena mi fa male, sì. Ma una stanza a Roma costa settecento euro. || 허리가 아프긴 해요. 근데 로마에선 방 하나가 700유로예요.
 GIULIA: Settecento è poco. Io pago novecento per un monolocale alla Garbatella. || 700이면 싼 거예요. 저는 가르바텔라 원룸에 900 내요.
 DAVIDE: Novecento? Per un monolocale? A Reggio con novecento euro affitti una villa. || 900이요? 원룸에? 레조에선 900유로면 저택을 빌려요.
 FRANCO: E a Reggio quanto costa un caffè? || 그럼 레조에선 커피가 얼마예요?
@@ -136,7 +136,7 @@ SETTIMIO: Ho cambiato idea. Alla mia età si può. || 마음 바꿨어. 내 나�
 DAVIDE: Allora anch'io pago un sospeso. Quando trovo un lavoro fisso. || 그럼 저도 하나 맡겨 둘게요. 정규직 구하면요.
 TIZIANA: Quando trovi un lavoro fisso, ne paghi dieci. || 정규직 구하면 열 잔 내.
 DAVIDE: Affare fatto. Ma potrebbe passare tanto tempo. || 좋아요. 근데 한참 걸릴지도 몰라요.
-SETTIMIO: Il caffè aspetta, ragazzo. Il caffè aspetta sempre. || 커피는 기다려 주네, 젊은이. 커피는 늘 기다려 줘.
+SETTIMIO: Il caffè aspetta, ragazzo. Il caffè aspetta sempre. || 커피는 기다려 준다네, 젊은이. 커피는 늘 기다려 줘.
 GIULIA: Papà, io scappo. La metro! Ciao a tutti! || 아빠, 나 간다. 지하철! 다들 안녕!
 FRANCO: Ciao, amore. E il caffè? Non l'hai bevuto! || 잘 가, 우리 딸. 커피는? 안 마셨잖아!
 GIULIA: Mettilo nel sospeso! || 맡겨 둔 커피에 넣어 둬!

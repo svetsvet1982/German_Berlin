@@ -48,7 +48,7 @@ SETTIMIO: Vediamo... Una radio! Una radio nuova! || 어디 보자… 라디오! 
 LOREDANA: La sua è rotta da un mese. La sento dal piano di sotto. Fa un rumore terribile. || 영감님 라디오 고장 난 지 한 달 됐잖아요. 아래층에서 다 들려요. 소리가 끔찍해요.
 SETTIMIO: Fa «crrr» quando parlano. Ma io la ascolto lo stesso. || 사람들이 말할 때 «지지직» 하지. 그래도 난 그냥 들어.
 LOREDANA: Adesso non fa più «crrr». E ha i tasti grandi. Per i suoi occhi. || 이제 «지지직» 안 해요. 버튼도 커요. 영감님 눈에 맞게.
-SETTIMIO: Grazie, Loredana. Davvero. È un regalo bellissimo. || 고마워요, 로레다나. 정말이야. 아주 멋진 선물이야.
+SETTIMIO: Grazie, Loredana. Davvero. È un regalo bellissimo. || 고마워요, 로레다나. 정말로요. 아주 멋진 선물이에요.
 LOREDANA: Prego. Così di notte dormo anch'io. || 천만에요. 이러면 밤에 나도 잘 수 있겠죠.
 
 # 장면 2 — LA FAMIGLIA
@@ -102,18 +102,18 @@ FRANCO: E trovavate dei pezzi delle anfore? || 그럼 항아리 조각도 찾았
 SETTIMIO: Certo! Ne trovavamo tantissimi. Ne avevo una scatola piena sotto il letto. || 그럼! 엄청 많이 찾았지. 침대 밑에 한 상자 가득 있었어.
 SAMIR: Ce l'ha ancora? La scatola? || 아직 갖고 계세요? 그 상자요?
 SETTIMIO: No, purtroppo. Quando ci siamo sposati, mia moglie l'ha buttata. «O i cocci o io», ha detto. || 아니, 안타깝게도. 결혼하고 나서 집사람이 버렸어. «조각이냐 나냐» 하더라고.
-LOREDANA: E lei ha scelto la moglie. Giusto. || 그리고 아내를 고르셨죠. 잘하셨어요.
+LOREDANA: E lei ha scelto la moglie. Giusto. || 그래서 아내를 고르셨군요. 잘하셨어요.
 SETTIMIO: Ho scelto la moglie. La scelta migliore della mia vita. || 아내를 골랐지. 내 인생 최고의 선택이었어.
 SAMIR: E da grande? Che lavoro ha fatto? || 어른이 돼서는요? 무슨 일 하셨어요?
 SETTIMIO: Il mio primo lavoro è stato al Mattatoio. Qui, a Testaccio. A sedici anni. || 첫 직장은 마타토이오, 도축장이었어. 바로 여기 테스타초. 열여섯 살에.
-SAMIR: Il Mattatoio? Dove adesso c'è l'università e i musei? || 마타토이오요? 지금 대학교랑 미술관 있는 데요?
+SAMIR: Il Mattatoio? Dove adesso ci sono l'università e i musei? || 마타토이오요? 지금 대학교랑 미술관 있는 데요?
 SETTIMIO: Proprio lì. Una volta c'erano le mucche, adesso ci sono gli studenti. || 바로 거기. 예전엔 소들이 있었고, 지금은 학생들이 있지.
 FRANCO: Gli studenti sono più tranquilli delle mucche? || 학생들이 소보다 얌전해요?
 SETTIMIO: Più o meno uguali. || 거의 비슷해.
 SAMIR: E dopo il Mattatoio? || 마타토이오 다음엔요?
 SETTIMIO: Nel 1975 il Mattatoio ha chiuso. Sono andato ai Mercati Generali, sulla via Ostiense. Fino alla pensione. || 1975년에 마타토이오가 문을 닫았어. 오스티엔세 거리의 중앙 도매시장으로 갔지. 은퇴할 때까지.
 SAMIR: Quindi lei ha sempre lavorato qui vicino. || 그럼 늘 이 근처에서 일하셨네요.
-SETTIMIO: Sempre. Io Testaccio l'ho lasciata solo due volte. Per il viaggio di nozze e per il servizio militare. || 늘. 테스타초를 떠난 건 딱 두 번이야. 신혼여행이랑 군 복무.
+SETTIMIO: Sempre. Io Testaccio l'ho lasciato solo due volte. Per il viaggio di nozze e per il servizio militare. || 늘. 테스타초를 떠난 건 딱 두 번이야. 신혼여행이랑 군 복무.
 LOREDANA: Dove siete andati in viaggio di nozze? || 신혼여행은 어디로 가셨어요?
 SETTIMIO: A Napoli. Dai genitori di mia moglie. Non era proprio un viaggio. || 나폴리. 집사람 부모님 댁에. 여행이라고 하긴 좀 그렇지.
 FRANCO: Romantico, Sor Settimio. || 낭만적이시네요, 영감님.

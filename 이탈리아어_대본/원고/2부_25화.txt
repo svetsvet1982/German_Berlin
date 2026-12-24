@@ -48,7 +48,7 @@ GIACOMO: Buongiorno. Giacomo. Ho la stanza qui accanto. Sono... il ventiduesimo 
 DAVIDE: Ti capisco. Anche noi siamo stanchi. Lavori da casa? || 이해해요. 우리도 지쳤어요. 집에서 일해요?
 GIACOMO: Sì, faccio il programmatore. Lavoro da casa quattro giorni su cinque. Per questo cerco un coinquilino tranquillo. Molto tranquillo. || 네, 프로그래머예요. 주 5일 중 4일 재택이에요. 그래서 조용한 룸메이트를 찾아요. 아주 조용한.
 RICCARDO: Io sono tranquillissimo. Studio ingegneria. Sto sempre sui libri. || 전 엄청 조용해요. 공학 공부해요. 맨날 책만 봐요.
-DAVIDE: Ehi! Anch'io sono tranquillo. Lavoro tutto il giorno fuori. Torno solo per dormire. || 야! 나도 조용해요. 하루 종일 밖에서 일해요. 자러만 들어와요.
+DAVIDE: Ehi! Anch'io sono tranquillo. Lavoro tutto il giorno fuori. Torno solo per dormire. || 야! 저도 조용해요. 하루 종일 밖에서 일해요. 자러만 들어와요.
 GIACOMO: E la sera? Musica? Amici? Feste? || 저녁엔요? 음악? 친구? 파티?
 DAVIDE: Niente feste. Una volta, per il compleanno di un amico, ho fatto un po' di rumore. E una signora mi ha insegnato il regolamento condominiale. Non lo dimenticherò mai. || 파티 없어요. 한 번 친구 생일 때 좀 시끄럽게 한 적 있어요. 그랬더니 어떤 부인이 관리 규약을 가르쳐 줬어요. 절대 못 잊을 거예요.
 GIACOMO: Mi piace questa signora. || 그 부인 마음에 드네요.
@@ -65,7 +65,7 @@ OTTAVI: Lasciatemi i documenti, il telefono, e dove lavorate. Vi chiamo stasera.
 
 # 장면 3 — SUL MARCIAPIEDE
 RICCARDO: Una scrittura privata. Tu cosa ne pensi? || 사적인 계약서라. 형은 어떻게 생각해요?
-DAVIDE: Penso che sia un modo elegante per dire «affitto in nero». Giulia mi ha spiegato. Se il contratto non è registrato, la residenza non la puoi mettere. || 그건 «무신고 월세»를 우아하게 말하는 방법 같아. 줄리아 누나가 설명해 줬어. 계약이 신고 안 되면 주소 이전을 못 해.
+DAVIDE: Penso che sia un modo elegante per dire «affitto in nero». Giulia me l'ha spiegato. Se il contratto non è registrato, la residenza non la puoi mettere. || 그건 «무신고 월세»를 우아하게 말하는 방법 같아. 줄리아 누나가 설명해 줬어. 계약이 신고 안 되면 주소 이전을 못 해.
 RICCARDO: Ma la stanza è bellissima. Due finestre. Il letto nuovo. Quattrocentocinquanta tutto incluso. Dove la trovi un'altra così? || 근데 방은 엄청 좋잖아요. 창문 둘. 새 침대. 다 포함해서 450. 이런 데를 어디서 또 구해요?
 DAVIDE: Da nessuna parte. È questo il problema. Le stanze belle e regolari non esistono. O sono belle, o sono regolari. || 아무 데도 없지. 그게 문제야. 좋으면서 정식인 방은 존재하지 않아. 좋거나, 정식이거나.
 RICCARDO: E tu cosa scegli? Se ti chiama? || 그럼 형은 뭘 골라요? 전화 오면요?
@@ -77,13 +77,13 @@ DAVIDE: Ma no! Se ti chiama, prendila tu. Sei più giovane. Hai più bisogno di 
 RICCARDO: Più bisogno di libertà? Io ho una mamma che mi cucina la carbonara ogni domenica. Tu hai un divano. Non c'è paragone. || 자유가 더 필요하다고요? 전 일요일마다 카르보나라 해 주는 엄마가 있어요. 형은 소파가 있고요. 비교가 안 되죠.
 DAVIDE: La carbonara della mamma, la domenica. Senza panna? || 일요일마다 엄마표 카르보나라. 생크림 없이?
 RICCARDO: Senza panna. È romana. || 생크림 없이요. 로마 엄마예요.
-DAVIDE: Allora resta a casa, Riccardo. Davvero. Niente stanza vale la carbonara della mamma. || 그럼 집에 있어, 리카르도. 진짜로. 어떤 방도 엄마표 카르보나라만 한 가치는 없어.
+DAVIDE: Allora resta a casa, Riccardo. Davvero. Nessuna stanza vale la carbonara della mamma. || 그럼 집에 있어, 리카르도. 진짜로. 어떤 방도 엄마표 카르보나라만 한 가치는 없어.
 RICCARDO: Ah, ah! Va bene. Allora io mi ritiro. Lo chiamo e gli dico che non mi interessa più. || 하하! 좋아요. 그럼 전 빠질게요. 전화해서 이제 관심 없다고 할게요.
 DAVIDE: Davvero? Lo faresti per me? || 정말? 나를 위해서?
-RICCARDO: Per te e per tua nonna. E perché mi hai difeso con Simone, quel giorno, davanti al pronto soccorso. || 형이랑 형 할머니를 위해서요. 그리고 그날 응급실 얘기 나왔을 때 시모네 아저씨 앞에서 제 편 들어 줬잖아요.
+RICCARDO: Per te e per tua nonna. E perché mi hai difeso con Simone, quel giorno, davanti al pronto soccorso. || 형이랑 형 할머니를 위해서요. 그리고 그날 응급실 앞에서 시모네 아저씨한테 제 편 들어 줬잖아요.
 DAVIDE: Io? Non ho detto niente quel giorno. Non c'ero. || 내가? 그날 난 아무 말도 안 했어. 거기 없었는데.
 RICCARDO: Ah, no? Allora era Luca. Siete tutti uguali, voi del palazzo. Gentili e stanchi. || 아, 아니에요? 그럼 루카 형이었나. 그 건물 사람들은 다 똑같아요. 친절하고 지쳐 있고.
-DAVIDE: Gentili e stanchi. Lo scrivo sul gruppo. È il nostro motto. || 친절하고 지쳐 있다. 단톡방에 써야겠다. 우리 표어야.
+DAVIDE: Gentili e stanchi. Lo scrivo nel gruppo. È il nostro motto. || 친절하고 지쳐 있다. 단톡방에 써야겠다. 우리 표어야.
 
 # 장면 4 — UNA GRANITA ALL'ANGOLO
 RICCARDO: Ho bisogno di qualcosa di freddo. Una granita? Offro io. Con i soldi delle ripetizioni. || 시원한 게 필요해요. 그라니타 어때요? 제가 살게요. 과외비로요.
@@ -94,8 +94,8 @@ RICCARDO: E oggi eri in fila con venti persone per una stanza a Ostiense. || 그
 DAVIDE: L'ironia non mi sfugge. Scrivo le frasi che mi fregano. || 아이러니는 나도 알아. 나를 엿 먹이는 문장을 내가 쓰고 있지.
 RICCARDO: E Simone? Ti ha detto niente? Mi ha chiamato la settimana scorsa. Mi ha chiesto se d'estate voglio lavorare in officina. Due pomeriggi a settimana. || 시모네 아저씨는요? 형한테 뭐 얘기했어요? 지난주에 저한테 전화하셨어요. 여름에 가게에서 일할 생각 있냐고요. 일주일에 오후 두 번.
 DAVIDE: Davvero? E tu? || 정말? 그래서 넌?
-RICCARDO: Ho detto sì. Prima di capire quanto paga. Paga poco. Ma imparo. E mi piace di più dei libri. || 한다고 했어요. 얼마 주는지 알기도 전에요. 조금 줘요. 근데 배우잖아요. 그리고 책보다 좋아요.
-DAVIDE: Allora ci vedremo spesso. L'officina è sotto il palazzo. Anche se io a agosto me ne vado all'Ostiense. || 그럼 자주 보겠네. 가게가 그 건물 아래잖아. 나는 8월에 오스티엔세로 떠나긴 하지만.
+RICCARDO: Ho detto di sì. Prima di capire quanto paga. Paga poco. Ma imparo. E mi piace di più dei libri. || 한다고 했어요. 얼마 주는지 알기도 전에요. 조금 줘요. 근데 배우잖아요. 그리고 책보다 좋아요.
+DAVIDE: Allora ci vedremo spesso. L'officina è sotto il palazzo. Anche se io ad agosto me ne vado all'Ostiense. || 그럼 자주 보겠네. 가게가 그 건물 아래잖아. 나는 8월에 오스티엔세로 떠나긴 하지만.
 GIACOMO: Ah! Il ventuno e il ventidue. Vi siete rifugiati qui anche voi. || 아! 스물한 번이랑 스물두 번. 둘도 여기로 피신 왔네요.
 DAVIDE: Giacomo! Ti siedi con noi? È troppo caldo per stare in casa? || 자코모! 같이 앉을래요? 집에 있기엔 너무 덥죠?
 GIACOMO: In casa ci sono trentuno gradi. Ottavi non vuole mettere il condizionatore. Dice che consuma troppo. || 집 안이 31도예요. 오타비 씨가 에어컨을 안 달아 줘요. 전기를 너무 먹는대요.
@@ -111,7 +111,7 @@ DAVIDE: Niente! Nella banda del paese. Anni fa. Non ho più la batteria. Neanche
 GIACOMO: Meno male. Regola numero sette: niente strumenti musicali. || 다행이네요. 규칙 7번: 악기 금지.
 RICCARDO: Ci sono dodici regole e una è sugli strumenti musicali? || 규칙이 열두 개인데 그중 하나가 악기예요?
 GIACOMO: Dopo il ragazzo di Bari, sì. Ogni regola ha la sua storia. Come le leggi. || 바리 청년 이후로요. 규칙마다 사연이 있어요. 법처럼요.
-DAVIDE: Come i regolamenti condominiali. Lo sapevo. Ovunque vado, trovo una Loredana. || 관리 규약처럼. 알았어. 어디를 가든 로레다나가 한 명씩 있네.
+DAVIDE: Come i regolamenti condominiali. Lo sapevo. Ovunque vada, trovo una Loredana. || 관리 규약처럼. 알았어. 어디를 가든 로레다나가 한 명씩 있네.
 
 # 장면 5 — LA TELEFONATA DELLA SERA
 > 저녁 7시, 루카의 소파. 다비데의 휴대폰이 울린다 || 저녁 7시, 루카의 소파. 다비데의 휴대폰이 울린다
@@ -140,8 +140,8 @@ DAVIDE: Sono io. Dal primo agosto. || 저예요. 8월 1일부터요.
 GIACOMO: Bene. Ti mando subito le regole della casa. Sono dodici. In un file condiviso. Con i turni delle pulizie. || 좋아요. 집 규칙 바로 보낼게요. 열두 개예요. 공유 파일로요. 청소 당번표도 같이요.
 DAVIDE: Le famose dodici regole. Compresa la numero sette. || 그 유명한 규칙 열두 개. 7번 포함해서요.
 GIACOMO: La numero uno: le scarpe si tolgono all'ingresso. La numero due: dopo le dieci di sera, silenzio. La numero tre... || 1번: 신발은 현관에서 벗는다. 2번: 밤 열 시 이후엔 정숙. 3번…
-DAVIDE: Giacomo, scusa... mandamele per scritto. Le leggo con calma. Stasera. || 자코모, 미안한데… 글로 보내 줘요. 오늘 밤에 천천히 읽을게요.
-GIACOMO: Per scritto. Ottimo. Mi piaci già. || 글로. 좋아요. 벌써 마음에 드네요.
+DAVIDE: Giacomo, scusa... mandamele per iscritto. Le leggo con calma. Stasera. || 자코모, 미안한데… 글로 보내 줘요. 오늘 밤에 천천히 읽을게요.
+GIACOMO: Per iscritto. Ottimo. Mi piaci già. || 글로. 좋아요. 벌써 마음에 드네요.
 DAVIDE: Grazie. A presto. || 고마워요. 곧 봐요.
 > 다비데가 휴대폰을 내려놓는다. 소파의 부러진 스프링이 삐걱댄다 || 다비데가 휴대폰을 내려놓는다. 소파의 부러진 스프링이 삐걱댄다
 DAVIDE: Due finestre. Il letto nuovo. Dodici regole. E niente residenza. Nonna, la stanza c'è. Più o meno. || 창문 두 개. 새 침대. 규칙 열두 개. 그리고 주소 이전은 안 되고. 할머니, 방은 생겼어요. 대충은요.
@@ -149,7 +149,7 @@ DAVIDE: Due finestre. Il letto nuovo. Dodici regole. E niente residenza. Nonna, 
 @points
 - 시간 압박 어휘: «Svelti, per favore, svelti!», «Non ho tutto il giorno!», «Avete cinque minuti», «Devo decidere entro stasera», «Ho altre diciotto persone che aspettano». 집주인의 대사는 빠르고 끊어서, 압박감이 느껴지게.
 - 감정 표현: «Benvenuto all'inferno», «Che strategia», «Mi piace questa signora», «Lo faresti per me?», «Mia? Davvero?». 놀람·감사·체념의 억양을 구분해서.
-- 설득과 양보: «Prendila tu», «Ma no! Se ti chiama, prendila tu», «Allora io mi ritiro», «Niente stanza vale la carbonara della mamma». 명령형 + 대명사 결합(prendila, mandamele)을 한 단어처럼.
+- 설득과 양보: «Prendila tu», «Ma no! Se ti chiama, prendila tu», «Allora io mi ritiro», «Nessuna stanza vale la carbonara della mamma». 명령형 + 대명사 결합(prendila, mandamele)을 한 단어처럼.
 - 서수: «Sei il ventunesimo», «il ventiduesimo saluto», «Primo... Secondo... Terzo», «La numero uno... La numero due».
 - 이중자음: «cravatta», «scrittura», «concorrenti», «affitto», «interessato», «ritiro»(홑), «programmatore»[mm].
 - 'qu'와 'gu': «coinquilino»[kw], «quattrocentocinquanta»[kw], «Giacomo»[dʒ] — 'qu'는 늘 [kw]로 미끄러지듯.

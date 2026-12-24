@@ -38,7 +38,7 @@ NADIA: Tu hai visto qualcuno stanotte? || 어젯밤에 누구 본 거 있어요?
 SIMONE: No, io sono andato via alle nove. Ma sono arrivato presto stamattina, alle sette. || 아뇨, 전 아홉 시에 갔어요. 대신 오늘 아침엔 일찍, 일곱 시에 왔고요.
 NADIA: E alle sette c'era la bici? || 일곱 시엔 자전거가 있었어요?
 SIMONE: Non lo so. Non ci ho fatto caso. Mi dispiace. || 모르겠어요. 신경을 안 썼어요. 죄송해요.
-NADIA: Va bene, non è colpa tua. Samir, adesso vai a scuola. || 괜찮아요, 당신 잘못 아니에요. 사미르, 이제 학교 가.
+NADIA: Va bene, non è colpa tua. Samir, adesso vai a scuola. || 괜찮아요, 시모네 잘못 아니에요. 사미르, 이제 학교 가.
 SAMIR: A piedi? Così arrivo tardi! || 걸어서? 그럼 늦잖아!
 NADIA: Allora prendi il tram. E corri. || 그럼 트램 타. 그리고 뛰어.
 SAMIR: E la bici? Chi la cerca? || 그럼 자전거는? 누가 찾아?
@@ -98,7 +98,7 @@ NADIA: No. Non ci ho mai pensato. || 아뇨. 생각도 못 해 봤어요.
 APPUNTATO: Come quasi tutti. Ecco, signora. Legga con calma. || 거의 다들 그렇죠. 여기요, 부인. 천천히 읽어 보세요.
 NADIA: «Il giorno... la signora Hossain dichiara che...» Va bene. È tutto giusto. || «…일, 호사인 부인은 …라고 진술함…» 네. 다 맞아요.
 APPUNTATO: Firmi qui. E qui. Grazie. || 여기 서명하세요. 여기도요. 감사합니다.
-SAMIR: Scusi, una domanda. Se la trovate, mi chiamate? || 저기요, 질문 하나요. 찾으면 전화해 주세요?
+SAMIR: Scusi, una domanda. Se la trovate, mi chiamate? || 저기요, 질문 하나요. 찾으면 저한테 전화해 주실 거예요?
 APPUNTATO: Chiamiamo la mamma. Il numero è sulla denuncia. Va bene? || 엄마한테 전화할게. 번호가 신고서에 있어. 됐지?
 SAMIR: Va bene. Grazie. || 네. 감사합니다.
 APPUNTATO: Di niente. E la prossima volta, un lucchetto serio. A U, di acciaio. || 천만에. 그리고 다음엔 제대로 된 자물쇠를. U자형 강철로.
@@ -116,8 +116,8 @@ SIMONE: Di tutto. Anche bici usate. E a volte... non sono proprio usate, sono ru
 NADIA: Davvero? Lo sanno tutti e nessuno fa niente? || 정말요? 다 아는데 아무도 아무것도 안 해요?
 SIMONE: Qualcuno fa qualcosa. Ma le bici sono tante. Domenica ci andiamo insieme, se volete. || 누군가는 하죠. 근데 자전거가 너무 많아요. 원하면 일요일에 같이 가요.
 SAMIR: Sì! Mamma, possiamo? || 좋아요! 엄마, 가도 돼?
-NADIA: Domenica... va bene. Ma se la troviamo, non facciamo niente da soli. Chiamiamo i carabinieri. || 일요일이라… 그래. 근데 찾더라도 우리끼리 아무것도 하지 마. 카라비니에리를 부르는 거야.
-SIMONE: Certo. Niente film d'azione. || 물론이죠. 액션 영화는 없어요.
+NADIA: Domenica... va bene. Ma se la troviamo, non facciamo niente da soli. Chiamiamo i carabinieri. || 일요일이라… 그래. 근데 찾더라도 우리끼리 아무것도 하지 말자. 카라비니에리를 부르는 거야.
+SIMONE: Certo. Niente film d'azione. || 물론이죠. 액션 영화 찍기는 없어요.
 SAMIR: Peccato. || 아쉽다.
 NADIA: Samir! || 사미르!
 SAMIR: Scherzo! Scherzo, mamma. || 농담이야! 농담, 엄마.
@@ -133,7 +133,7 @@ NADIA: Quanto costa? || 얼마예요?
 SIMONE: Normalmente quaranta. Per Samir, trenta. || 원래는 40. 사미르한텐 30.
 SAMIR: Trenta euro per un lucchetto? È tantissimo! || 자물쇠 하나에 30유로? 엄청 비싸요!
 SIMONE: Meno di una bici nuova, campione. Fidati. || 새 자전거보단 싸지, 챔피언. 믿어.
-NADIA: Ha ragione Simone. Grazie, davvero. Per tutto. || 시모네 말이 맞아. 정말 고마워요. 전부 다.
+NADIA: Ha ragione Simone. Grazie, davvero. Per tutto. || 시모네 말이 맞아. 정말 고마워요. 전부 다요.
 SIMONE: Ma figurati. Siamo vicini, no? A domenica, allora. Alle otto? || 무슨 말씀을. 이웃이잖아요. 그럼 일요일에 봐요. 여덟 시?
 SAMIR: Alle otto? Di domenica? || 여덟 시요? 일요일에?
 SIMONE: Le bici rubate si vendono presto, Samir. Alle dieci sono già sparite. Di nuovo. || 훔친 자전거는 일찍 팔려, 사미르. 열 시면 이미 사라져. 또다시.

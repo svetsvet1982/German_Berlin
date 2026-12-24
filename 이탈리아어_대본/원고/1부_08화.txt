@@ -40,7 +40,7 @@ LOREDANA: Se si muove. Quando ha paura, non si muove per ore. || 움직이면요
 SAMIR: Quanti anni ha? || 몇 살이에요?
 LOREDANA: Sei. L'ho preso alla colonia della Piramide. Era piccolissimo, malato. || 여섯 살. 피라미데 군락에서 데려왔어. 아주 작고 아팠지.
 DAVIDE: Allora conosce la strada per la Piramide. || 그럼 피라미데 가는 길을 알겠네요.
-LOREDANA: Non credo. Aveva due mesi. Ma... non si sa mai. || 그렇진 않을 거예요. 두 달이었으니까. 그래도… 모르는 일이죠.
+LOREDANA: Non credo. Aveva due mesi. Ma... non si sa mai. || 그렇진 않을 거예요. 그땐 두 달밖에 안 됐었으니까요. 그래도… 모르는 일이죠.
 SAMIR: Andiamo! Comincia la missione «Nerone»! || 가요! «네로네» 작전 시작!
 
 # 장면 2 — NEL PALAZZO
@@ -61,7 +61,7 @@ LOREDANA: Fuori. Con le macchine, i motorini, i cani... Oddio. || 밖이라니. 
 SAMIR: Facciamo un cartello! Come nei film. «Cercasi gatto». || 전단지 만들어요! 영화처럼요. «고양이를 찾습니다».
 DAVIDE: Bella idea. Io ho una foto di Nerone? No... || 좋은 생각이야. 나한테 네로네 사진 있나? 없네…
 LOREDANA: Io ne ho trecento. Sul telefono. Ecco, questa è la più bella. || 나한테 삼백 장 있어요. 휴대폰에. 여기, 이게 제일 예뻐요.
-SAMIR: Che bello! Sembra una pantera piccola. || 멋지다! 작은 표범 같아요.
+SAMIR: Che bello! Sembra una piccola pantera. || 멋지다! 작은 흑표범 같아요.
 DAVIDE: Scriviamo: «Smarrito gatto nero. Maschio, sei anni. Macchia bianca sotto il collo. Collare rosso». || 이렇게 쓰자. «검은 고양이를 잃어버렸습니다. 수컷, 여섯 살. 목 밑에 하얀 점. 빨간 목걸이».
 SAMIR: E «Ricompensa»? Nei film c'è sempre «Ricompensa». || 그리고 «사례금»은요? 영화엔 늘 «사례금»이 있잖아요.
 LOREDANA: Ricompensa: una torta. Fatta da me. || 사례금: 케이크 하나. 내가 직접 만든 거.
@@ -104,7 +104,7 @@ SAMIR: L'aiuto io. Quante crocchette per gatto? || 제가 도와드릴게요. �
 LOREDANA: Una manciata. Così. Né di più, né di meno. || 한 줌. 이렇게. 더도 말고 덜도 말고.
 
 # 장면 5 — DI NUOVO A CASA
-SETTIMIO: Loredana! Finalmente! La cerco da un'ora! || 로레다나! 드디어! 한 시간째 찾았어!
+SETTIMIO: Loredana! Finalmente! La cerco da un'ora! || 로레다나! 드디어! 한 시간째 찾았어요!
 LOREDANA: Settimio? Mi cerca? Perché? || 세티미오? 나를 찾았다고요? 왜요?
 SETTIMIO: Guardi chi c'è in casa mia. Sul mio letto. || 우리 집에 누가 있는지 봐요. 내 침대 위에.
 LOREDANA: Nerone? Nerone! È da lei? || 네로네? 네로네! 영감님 집에 있어요?
@@ -123,7 +123,7 @@ SAMIR: E la ricompensa? La torta? || 그럼 사례금은요? 케이크요?
 LOREDANA: La torta la faccio lo stesso. Per tutti. Per Davide, per Samir e per Settimio. || 케이크는 그래도 만들게. 다 같이 먹게. 다비데, 사미르, 그리고 세티미오를 위해서.
 SETTIMIO: Per me? Io non ho fatto niente. Ho solo dormito. || 나를 위해? 난 아무것도 안 했는데. 잠만 잤어.
 DAVIDE: È il modo migliore di cercare un gatto. Dormire e aspettare. || 그게 고양이 찾는 제일 좋은 방법이에요. 자면서 기다리기.
-SAMIR: Devo togliere il cartello dalla chat! Le mamme stanno già cercando un gatto nero in tutta Testaccio! || 단톡방에서 전단지 내려야겠다! 엄마들이 벌써 테스타초 전체에서 까만 고양이를 찾고 있어요!
+SAMIR: Devo togliere il cartello dalla chat! Le mamme stanno già cercando un gatto nero in tutto Testaccio! || 단톡방에서 전단지 내려야겠다! 엄마들이 벌써 테스타초 전체에서 까만 고양이를 찾고 있어요!
 
 LOREDANA: Toglilo, toglilo. E scrivi «Trovato! Grazie a tutti». || 내려, 내려. 그리고 «찾았어요! 다들 고마워요»라고 써.
 SAMIR: «Trovato a casa del vicino, sopra una radio». Scrivo anche questo? || «이웃집 라디오 위에서 찾음». 이것도 쓸까요?
@@ -138,15 +138,15 @@ SETTIMIO: Il derby! Me n'ero dimenticato. Con tutta questa storia del gatto. || 
 DAVIDE: Io vengo. Il mio primo derby a Roma. || 저 갈 거예요. 로마에서 보는 첫 더비예요.
 SETTIMIO: Il tuo primo derby? E per chi tifi? || 첫 더비라고? 그럼 어느 팀 응원하나?
 DAVIDE: Per la Reggina. Ma stasera... per la Roma. Per educazione. || 레지나요. 근데 오늘 저녁엔… 로마요. 예의상.
-SETTIMIO: Bravo. L'educazione prima di tutto. || 잘했어. 예의가 먼저지.
+SETTIMIO: Bravo. L'educazione prima di tutto. || 잘 생각했어. 예의가 먼저지.
 LOREDANA: Io non vengo. Resto a casa con Nerone. E chiudo tutte le finestre. || 난 안 가요. 네로네랑 집에 있을 거예요. 그리고 창문 다 닫고.
-SETTIMIO: E io? Stanotte dormo da solo con la radio. || 그럼 나는? 오늘 밤엔 라디오랑 혼자 자네.
+SETTIMIO: E io? Stanotte dormo da solo con la radio. || 그럼 나는? 오늘 밤엔 라디오랑 나 혼자 자는 거야?
 LOREDANA: Settimio, Nerone può venire a trovarla domani. Per un'ora. Con la porta aperta. || 세티미오, 네로네가 내일 놀러 갈 수 있어요. 한 시간 동안. 문 열어 놓고요.
 
 @points
 - 장소 전치사 리듬: «sotto il letto», «dentro l'armadio», «dietro il divano», «sopra la libreria», «tra le scatole», «vicino al muro», «davanti a». 전치사와 관사를 붙여(sotto il → [ˈsotto il]) 한 호흡에.
 - 외모 묘사: «È tutto nero», «una macchiolina bianca sotto il collo», «Grandi e gialli», «un collare rosso con un campanellino». 형용사 어미(-o/-a/-i/-e)를 명사에 맞춰 분명히.
-- 지소사 «macchiolina», «campanellino», «fratellino», «piccolissimo» — 끝 '-ino/-ina'에 부드럽게 강세.
+- 지소사 «macchiolina», «campanellino», «fratellino» — 끝 '-ino/-ina'에 부드럽게 강세. 절대최상급 «piccolissimo»와 구별.
 - 이중자음: «gatto», «sotto», «collo», «collare», «campanellino», «piccione», «cespugli»(홑)와 대비. 'cc'는 [ttʃ].
 - 'gli' 소리: «gialli», «cespugli», «Gli occhi», «famiglia» — [ʎ]를 길게.
 - 'sc'와 'sch': «scappato», «scatole»[sk] ↔ «sci»(이 화엔 없음). «nascosto»[sk].

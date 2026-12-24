@@ -27,8 +27,8 @@ SIMONE: E poi, Franco, con le nuove regole della Fascia Verde, questa macchina t
 FRANCO: Non me ne parlare. Ogni anno dicono una data, poi la spostano. Io aspetto. || 그 얘기는 하지 마. 매년 날짜를 정했다가 또 미뤄. 난 기다릴 거야.
 GIULIA: Papà, guarda la strada. C'è traffico sull'Appia. || 아빠, 길 봐. 아피아 도로 막혀.
 FRANCO: Traffico di domenica. Tutta Roma va ai Castelli. || 일요일 정체지. 로마 사람 다 카스텔리 가잖아.
-TIZIANA: Tutta Roma e noi. Io ho fame. Ho fatto colazione alle sette. || 로마 사람 다랑 우리. 나 배고파. 아침을 일곱 시에 먹었어.
-GIULIA: Allora prima tappa: Ariccia. La porchetta. || 그럼 첫 번째 정류장: 아리차. 포르케타.
+TIZIANA: Tutta Roma e noi. Io ho fame. Ho fatto colazione alle sette. || 로마 사람 전부에 우리까지. 나 배고파. 아침을 일곱 시에 먹었어.
+GIULIA: Allora prima tappa: Ariccia. La porchetta. || 그럼 첫 번째 코스: 아리차. 포르케타.
 TIZIANA: Sì! La porchetta di Ariccia è la migliore del mondo. || 좋아! 아리차 포르케타가 세계 최고야.
 SIMONE: Del mondo? Hai mangiato la porchetta in tutto il mondo? || 세계 최고? 전 세계 포르케타를 다 먹어 봤어요?
 TIZIANA: Non serve. Lo so e basta. || 그럴 필요 없어. 그냥 아는 거야.
@@ -50,7 +50,7 @@ TIZIANA: Buongiorno! Quattro panini con la porchetta, per favore. || 안녕하�
 FRANCO: Per me con tanta crosta. La crosta mi piace di più. || 난 껍질 많이. 난 껍질이 더 좋아.
 GIULIA: Per me poca crosta. È troppo dura. Mi piace la parte morbida. || 난 껍질 조금. 너무 딱딱해. 난 부드러운 부분이 좋아.
 SIMONE: Io prendo quello che viene. Mi piace tutto. || 전 나오는 대로요. 다 좋아요.
-TIZIANA: Ecco. Assaggiate. Allora? Com'è? || 여기. 맛 봐. 어때? 맛이 어때?
+TIZIANA: Ecco. Assaggiate. Allora? Com'è? || 여기. 맛봐. 어때? 맛이 어때?
 FRANCO: Mmm. Saporita. Salata al punto giusto. || 음. 감칠맛 있네. 간이 딱 맞아.
 GIULIA: Per me è un po' troppo salata. Ma buonissima. || 나한텐 좀 짜. 근데 엄청 맛있어.
 SIMONE: La crosta è croccante. Senti come fa? «Crac». || 껍질이 바삭해요. 소리 들려요? «바삭».
@@ -81,10 +81,10 @@ FRANCO: Un litro di bianco. Della casa. Frascati. Fresco. || 화이트 1리터. 
 TIZIANA: E da mangiare? Abbiamo la porchetta. Cosa prendiamo ancora? || 먹을 건? 포르케타는 있고. 뭘 더 시킬까?
 GIULIA: Le olive, il pecorino, il salame... e le coppiette. || 올리브, 페코리노, 살라미… 그리고 코피에테.
 SIMONE: Le coppiette? Cosa sono? || 코피에테요? 그게 뭐예요?
-GIULIA: Carne secca, piccante. Si mangiano con il vino. Fanno venire sete. || 말린 고기인데 매워. 와인이랑 먹는 거야. 목마르게 만들어.
+GIULIA: Carne secca, piccante. Si mangiano con il vino. Fanno venire sete. || 말린 고기인데 매워. 와인이랑 먹는 거야. 먹으면 목이 말라.
 SIMONE: Allora sono pericolose. Più sete, più vino. || 그럼 위험하네요. 목마를수록 와인을 더 마시니까.
 FRANCO: Esatto. È il loro lavoro. || 바로 그거야. 그게 걔들 일이지.
-TIZIANA: Ecco il vino. Assaggia, Simone. || 와인 왔다. 맛 봐, 시모네.
+TIZIANA: Ecco il vino. Assaggia, Simone. || 와인 왔다. 맛봐, 시모네.
 SIMONE: Mmm. È fresco. Leggero. Un po' amaro alla fine. || 음. 시원하네요. 가볍고. 끝에 살짝 쓴맛이 나요.
 FRANCO: Amaro? Non è amaro. È secco. || 쓰다고? 쓴 게 아니야. 드라이한 거야.
 SIMONE: Secco, amaro... Per me è la stessa cosa. Io bevo la birra. || 드라이, 쓴맛… 저한텐 그게 그거예요. 전 맥주 마셔요.
@@ -101,7 +101,7 @@ SIMONE: Il vino è amaro! || 와인은 쓰잖아요!
 FRANCO: È secco! || 드라이하다니까!
 TIZIANA: Basta, voi due. Siete come Franco e Maurizio al derby. || 그만해, 둘 다. 더비 때 프랑코랑 마우리치오 같아.
 GIULIA: Papà, a te cosa piace di più? Di tutto questo? || 아빠, 아빠는 이 중에 뭐가 제일 좋아?
-FRANCO: Di tutto questo? Mi piace stare qui con voi. Il resto è contorno. || 이 중에서? 너희랑 여기 있는 게 좋아. 나머진 다 곁들이지.
+FRANCO: Di tutto questo? Mi piace stare qui con voi. Il resto è contorno. || 이 중에서? 너희랑 여기 있는 게 좋아. 나머진 다 곁들이고.
 TIZIANA: Che romantico. Franco, sei ubriaco? || 낭만적이네. 프랑코, 취했어?
 FRANCO: Due bicchieri. Non sono ubriaco. Sono contento. || 두 잔이야. 안 취했어. 기분이 좋은 거지.
 GIULIA: E chi guida al ritorno? || 그럼 돌아갈 땐 누가 운전해?
@@ -120,7 +120,7 @@ GIULIA: Guardate che tramonto. Il lago sembra d'oro. || 노을 좀 봐. 호수�
 TIZIANA: Che bello. E lassù c'è Castel Gandolfo. Il palazzo del Papa. || 예쁘다. 그리고 저 위에 카스텔 간돌포가 있어. 교황님 궁전.
 SIMONE: Il Papa viene qui d'estate, no? || 교황님이 여름에 여기 오시죠?
 FRANCO: Dipende dal Papa. Qualcuno sì, qualcuno no. Anche i Papi hanno i loro gusti. || 교황님마다 달라. 어떤 분은 오시고, 어떤 분은 안 오시고. 교황님들도 취향이 있지.
-GIULIA: Papà, ti ricordi quando venivamo qui io, te e la mamma? Facevamo il bagno nel lago. || 아빠, 나랑 아빠랑 엄마랑 여기 오던 거 기억나? 호수에서 수영했잖아.
+GIULIA: Papà, ti ricordi quando venivamo qui io, tu e la mamma? Facevamo il bagno nel lago. || 아빠, 나랑 아빠랑 엄마랑 여기 오던 거 기억나? 호수에서 수영했잖아.
 FRANCO: Me lo ricordo. Tu avevi paura dei pesci. Gridavi: «Mi mordono i piedi!». || 기억나지. 넌 물고기를 무서워했어. «발 물어!» 하고 소리 질렀지.
 GIULIA: Mi mordevano davvero! || 진짜로 물었다니까!
 FRANCO: Erano pesci piccolissimi. Ti facevano il solletico. || 아주 쪼그만 물고기들이었어. 간지럼 태운 거야.

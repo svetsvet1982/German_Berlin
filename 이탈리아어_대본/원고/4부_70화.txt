@@ -35,7 +35,7 @@ DAVIDE: Buonasera, Testaccio! Buonasera, signore e signori, bambini, cani e picc
 > 박수와 휘파람 || 박수와 휘파람
 DAVIDE: Io sono Davide. Calabrese. Disoccupato. Ex batterista della banda della Madonna di Reggio. E stasera, per la prima volta nella mia vita, presentatore. Mi pagano in amatriciana. || 저는 다비데입니다. 칼라브리아 출신. 실업자. 레조 성모 축제 악단 전직 드러머. 그리고 오늘 밤, 생애 처음으로 사회자. 출연료는 아마트리치아나로 받습니다.
 TIZIANA: Mezza porzione! Ti ho visto mangiare. || 반 그릇이야! 너 먹는 거 봤어.
-DAVIDE: Mezza porzione. La crisi colpisce anche i presentatori. Allora. Le regole. Le spiega la nostra notaia ufficiale. Samir! || 반 그릇. 경제 위기는 사회자도 피해 가지 않네요. 자. 규칙. 오늘의 공식 공증인이 설명해 드립니다. 사미르!
+DAVIDE: Mezza porzione. La crisi colpisce anche i presentatori. Allora. Le regole. Le spiega il nostro notaio ufficiale. Samir! || 반 그릇. 경제 위기는 사회자도 피해 가지 않네요. 자. 규칙. 오늘의 공식 공증인이 설명해 드립니다. 사미르!
 SAMIR: Buonasera. Regola uno: per ogni canzone di Sanremo, chi vuole scommette sulla posizione in classifica. La scommessa costa un mattone. Cinquecento euro. O mezzo. O un quarto. || 안녕하세요. 규칙 1번. 산레모 노래마다 원하는 사람은 순위에 걸어요. 거는 값은 벽돌 한 장. 500유로. 아니면 반 장. 아니면 4분의 1장.
 DAVIDE: Chiaro? Chiaro. Avanti, notaio. Le altre regole. || 아시겠죠? 아시겠죠. 계속하세요, 공증인님. 다른 규칙들.
 SAMIR: ... Regola due: se un cantante stona, chi lo sente per primo urla «Stonato!» e compra mezzo mattone. Regola tre: ogni volta che Sor Settimio dice «ai miei tempi le canzoni erano più belle», un quarto di mattone. Lo paga lui. || … 규칙 2번. 가수가 음 이탈하면 제일 먼저 들은 사람이 «음 이탈!» 외치고 벽돌 반 장 사기. 규칙 3번. 세티미오 할아버지가 «내 젊을 땐 노래가 더 좋았지» 하실 때마다 벽돌 4분의 1장. 할아버지가 내요.
@@ -116,7 +116,7 @@ SAMIR: Sor Settimio. La canzone dice: «Le chiavi di casa non si danno a chiunqu
 SETTIMIO: È una canzonetta. Le canzonette dicono cose ovvie. Ma a volte le cose ovvie sono le più difficili da fare. || 유행가야. 유행가는 뻔한 말을 하지. 근데 가끔은 뻔한 게 제일 하기 어려워.
 SAMIR: Ho scritto al museo del Portico d'Ottavia. Per i figli dei Sonnino. Mi hanno risposto ieri. || 포르티코 도타비아 박물관에 편지 썼어요. 손니노 집 아이들 때문에요. 어제 답장이 왔어요.
 SETTIMIO: Ti hanno risposto? Così presto? || 답장이 왔어? 그렇게 빨리?
-SAMIR: Hanno detto che cercano. Che ci vuole tempo. Che negli archivi ci sono molti Sonnino. Che è un cognome comune nel Ghetto. Ma che una ricerca di un ragazzo di tredici anni è... «la cosa più bella che ci è arrivata quest'anno». || 찾고 있대요. 시간이 걸린대요. 기록 보관소엔 손니노가 많대요. 게토에선 흔한 성이래요. 근데 열세 살짜리의 조사는… «올해 받은 것 중 제일 아름다운 일»이래요.
+SAMIR: Hanno detto che cercano. Che ci vuole tempo. Che negli archivi ci sono molti Sonnino. Che è un cognome comune nel Ghetto. Ma che una ricerca di un ragazzo di tredici anni è... «la cosa più bella che ci sia arrivata quest'anno». || 찾고 있대요. 시간이 걸린대요. 기록 보관소엔 손니노가 많대요. 게토에선 흔한 성이래요. 근데 열세 살짜리의 조사는… «올해 받은 것 중 제일 아름다운 일»이래요.
 SETTIMIO: Piano. Ti avevo detto: piano. Le cose vecchie si rompono. || 천천히. 내가 말했잖아. 천천히. 오래된 건 깨져.
 SAMIR: Vado piano. Ho scritto una lettera sola. Con la penna. Non una email. Come lei ai giornali. || 천천히 하고 있어요. 편지 딱 한 통 썼어요. 펜으로. 이메일 말고. 할아버지가 신문사에 쓰시는 것처럼.
 SETTIMIO: Con la penna. Bravo. Le cose importanti si scrivono con la penna. Le email sono per il fondo. || 펜으로. 잘했다. 중요한 건 펜으로 쓰는 거야. 이메일은 펀드나 쓰는 거고.
@@ -134,7 +134,7 @@ SETTIMIO: ... Mezzo mattone. Per Teresa stonata. È il mattone più bello della 
 SIMONE: Davide! Guarda la televisione! Il vincitore! || 다비데! 텔레비전 봐! 우승자!
 DAVIDE: Il vincitore di Sanremo è... Matteo Riviera! «Le chiavi di casa»! || 산레모 우승자는… 마테오 리비에라! 「집 열쇠」!
 SIMONE: Primo! L'avevo detto! Mezzo mattone vinto! Cioè... vinto per la cooperativa. Io ho perso mezzo mattone. Ma ho vinto. È complicato. || 1위! 내가 말했잖아! 반 장 땄다! 아니… 협동조합이 딴 거지. 난 반 장 잃은 거고. 근데 이긴 거야. 복잡하네.
-SAMIR: È una cooperativa. È sempre complicato. Ma alla fine vince tutti. || 협동조합이잖아요. 늘 복잡해요. 근데 결국 다 같이 이겨요.
+SAMIR: È una cooperativa. È sempre complicato. Ma alla fine vincono tutti. || 협동조합이잖아요. 늘 복잡해요. 근데 결국 다 같이 이겨요.
 
 # 장면 9 — L'ULTIMA LAMPADINA
 > 새벽 0시 40분. 손님들이 하나둘 돌아간다. 칠판엔 '41,300'. 전구 스물일곱 개, 그리고 시모네가 급히 단 열네 개 || 새벽 0시 40분. 손님들이 하나둘 돌아간다. 칠판엔 '41,300'. 전구 스물일곱 개, 그리고 시모네가 급히 단 열네 개

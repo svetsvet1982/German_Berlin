@@ -28,11 +28,11 @@ NADIA: E Settimio? È già alla finestra. Alle sei e mezza. Chi l'ha chiamato? |
 FRANCO: Nessuno. Ha detto che non riusciva a dormire. Che ha sognato il Mattatoio. Che quando sogna il Mattatoio, il giorno dopo succede qualcosa. || 아무도요. 잠이 안 왔대요. 마타토이오 꿈을 꾸셨대요. 마타토이오 꿈을 꾸면 다음 날 무슨 일이 생긴대요.
 SABATINI: Gli dica di non parlare. Per favore. || 말씀하지 마시라고 해 주세요. 제발요.
 FRANCO: Gliel'ho detto. Ha detto: «Io non parlo. Io guardo. A ottantatré anni si guarda meglio di quanto si parla». || 말씀드렸어요. «난 말 안 해. 보기만 해. 여든셋엔 말하는 것보다 보는 게 낫지» 그러시더라고요.
-NADIA: Eccoli. Due persone. Una coda grigia. Sono in anticipo. || 왔어요. 두 사람. 회색 코트. 일찍 왔네요.
+NADIA: Eccoli. Due persone. Un cappotto grigio. Sono in anticipo. || 왔어요. 두 사람. 회색 코트. 일찍 왔네요.
 SABATINI: I milanesi arrivano sempre cinque minuti prima. Per vedere chi arriva in ritardo. || 밀라노 사람들은 늘 5분 일찍 와요. 누가 늦게 오나 보려고.
 FRANCO: Allora sono romani. Lo diciamo anche noi. || 그럼 로마 사람이네요. 우리도 그렇게 말하는데.
 # 장면 2 — IL PRIMO CAFFÈ
-> 아침 6시 55분. 셔터가 끝까지 올라간다. 회색 코트의 여자가 인도에 서 있다. 옆에 카스텔라니. 창가 자리엔 세티미오가 '우연히' 일찍 와 있다 || 아침 6시 55분. 셔터가 올라간다. 회색 코트의 여자가 이미 인도에 서 있다. 옆에 카스텔라니. 창가 자리엔 세티미오가 '우연히' 일찍 와 있다
+> 아침 6시 55분. 셔터가 끝까지 올라간다. 회색 코트의 여자가 인도에 서 있다. 옆에 카스텔라니. 창가 자리엔 세티미오가 '우연히' 일찍 와 있다 || 아침 6시 55분. 셔터가 끝까지 올라간다. 회색 코트의 여자가 인도에 서 있다. 옆에 카스텔라니. 창가 자리엔 세티미오가 '우연히' 일찍 와 있다
 GALLI: Buongiorno. Galli. Lei è il signor Ceccarelli. Il presidente. || 안녕하세요. 갈리입니다. 체카렐리 씨죠. 이사장님.
 FRANCO: Buongiorno, dottoressa. Il presidente da bancone. Prego, entri. Cosa le faccio? || 안녕하세요, 갈리 대표님. 카운터 이사장입니다. 들어오세요. 뭘 드릴까요?
 GALLI: Un caffè. Normale. || 커피. 그냥 보통으로.
@@ -78,7 +78,7 @@ GALLI: Va bene. Le faccio una proposta seria. Tre milioni e duecentomila. Per l'
 FRANCO: Tre e due. Non abbiamo tre e due. Abbiamo... quanto abbiamo, Nadia? || 320만. 우린 320만 없어요. 우린… 얼마 있지, 나디아?
 NADIA: I nostri conti tornano a due e sei. Con la garanzia del Comune. Che arriva il cinque marzo. Se arriva. || 우리 계산은 260만에서 맞아요. 시청 보증이 있을 때. 3월 5일에 나와요. 나온다면.
 GALLI: Due e sei. Sono seicentomila di differenza. Non è un dettaglio. || 260만. 60만 차이네요. 사소한 게 아니죠.
-SABATINI: Dottoressa, il vostro immobile vi costa ogni mese. Interessi sul finanziamento. Spese legali. Il sottoscritto avvocato, per esempio, che non intende fermarsi. Le ho preparato una tabella. Quanto vi costa ogni mese di attesa. || 대표님, 그쪽 부동산은 매달 비용이 들어요. 대출 이자. 소송비. 예컨대 멈출 생각이 없는 이 변호사 같은 비용. 표를 준비했어요. 기다리는 한 달마다 얼마가 드는지.
+SABATINI: Dottoressa, il vostro immobile vi costa ogni mese. Interessi sul finanziamento. Spese legali. La sottoscritta avvocata, per esempio, che non intende fermarsi. Le ho preparato una tabella. Quanto vi costa ogni mese di attesa. || 대표님, 그쪽 부동산은 매달 비용이 들어요. 대출 이자. 소송비. 예컨대 멈출 생각이 없는 이 변호사 같은 비용. 표를 준비했어요. 기다리는 한 달마다 얼마가 드는지.
 GALLI: Lei mi fa una tabella dei miei costi? || 제 비용 표를 만들어 오셨다고요?
 SABATINI: L'ha fatta una consulente di Berlino. Ieri sera. Dopo le otto no, ha una regola. L'ha fatta alle sette e cinquantanove. || 베를린의 컨설턴트가 만들었어요. 어젯밤에. 여덟 시 이후엔 안 해요, 규칙이 있거든요. 7시 59분에 만들었죠.
 GALLI: ... Quarantamila euro al mese. Più o meno. Avete ragione. Più o meno. Due e nove. Ultima. || … 한 달에 4만 유로. 대충. 맞네요. 대충. 290만. 마지막이에요.
@@ -86,7 +86,7 @@ NADIA: Due e sei. Ultima anche la nostra. Non perché non vogliamo. Perché non 
 GALLI: Tutto è strategia, signora. Anche la matematica. || 모든 게 전략이에요, 호사인 씨. 수학도요.
 FRANCO: Dottoressa, posso dire una cosa? Non sono un avvocato. Sono un barista. || 대표님, 한마디 해도 될까요? 전 변호사가 아니에요. 바리스타예요.
 GALLI: Dica. || 하세요.
-FRANCO: In trent'anni ho imparato una cosa. Quando un cliente non può pagare, puoi fare due cose. Puoi mandarlo via. E perdi il cliente. Oppure gli metti il caffè sul conto. E un giorno, quando può, ti paga. Con gli interessi. Non in soldi. In fedeltà. Simone mi deve tre anni di caffè. Ma quando sono andato in banca a dicembre, quaranta persone hanno comprato un mattone perché Simone ha detto «Franco è uno di noi». Questo non sta nella tabella. || 30년 동안 하나 배웠어요. 손님이 돈을 못 낼 때 할 수 있는 건 두 가지예요. 내쫓을 수 있죠. 그럼 손님을 잃어요. 아니면 커피를 장부에 달아 두는 거예요. 그러면 언젠가, 낼 수 있을 때, 갚아요. 이자 붙여서. 돈이 아니라. 의리로. 시모네는 저한테 3년 치 커피값을 빚졌어요. 근데 12월에 제가 곤란할 때, 시모네가 «프랑코는 우리 사람이야» 하니까 마흔 명이 벽돌을 샀어요. 이건 표에 없죠.
+FRANCO: In trent'anni ho imparato una cosa. Quando un cliente non può pagare, puoi fare due cose. Puoi mandarlo via. E perdi il cliente. Oppure gli metti il caffè sul conto. E un giorno, quando può, ti paga. Con gli interessi. Non in soldi. In fedeltà. Simone mi deve tre anni di caffè. Ma quando sono andato in banca a dicembre, quaranta persone hanno comprato un mattone perché Simone ha detto «Franco è uno di noi». Questo non sta nella tabella. || 30년 동안 하나 배웠어요. 손님이 돈을 못 낼 때 할 수 있는 건 두 가지예요. 내쫓을 수 있죠. 그럼 손님을 잃어요. 아니면 커피를 장부에 달아 두는 거예요. 그러면 언젠가, 낼 수 있을 때, 갚아요. 이자 붙여서. 돈이 아니라. 의리로. 시모네는 저한테 3년 치 커피값을 빚졌어요. 근데 12월에 제가 은행에 갔을 때, 시모네가 «프랑코는 우리 사람이야» 하니까 마흔 명이 벽돌을 샀어요. 이건 표에 없죠.
 GALLI: È una bella storia. Ma i miei investitori non accettano le storie al posto dei soldi. || 좋은 이야기네요. 하지만 제 투자자들은 돈 대신 이야기를 받지 않아요.
 FRANCO: No. Ma accettano la reputazione. Un fondo che vende un palazzo di Testaccio a un albergo, dopo aver cacciato un vecchio di ottantatré anni con le medagliette del Mattatoio... finisce sui giornali. Anche a Milano. Anche a Torino. Anche dagli insegnanti in pensione. || 그렇죠. 근데 평판은 받죠. 마타토이오 인식표 든 여든셋 노인을 쫓아내고 테스타초 건물을 호텔에 판 펀드는… 신문에 나요. 밀라노에서도. 토리노에서도. 은퇴 교사들한테도.
 GALLI: È una minaccia, presidente? || 협박인가요, 이사장님?
@@ -97,7 +97,7 @@ FRANCO: No. È un fatto. Come dice l'avvocata. Andiamo ai fatti. || 아니요. �
 NADIA: Dottor Castellani. Lei non ha detto niente. In un'ora. || 카스텔라니 씨. 한 시간 동안 아무 말도 안 하셨네요.
 CASTELLANI: Non è il mio ruolo, oggi. Oggi decide lei. Io porto la borsa. || 오늘은 제 역할이 아니에요. 오늘은 대표님이 정해요. 전 가방 들고 다니는 사람이고요.
 SABATINI: E se potesse dire una cosa? Una sola? Fuori ruolo? || 만약 한마디 할 수 있다면요? 딱 하나? 역할 밖에서?
-CASTELLANI: ... Fuori ruolo. Mio nonno vendeva il pesce a Campo de' Fiori. Quando hanno trasformato la piazza, lui ha firmato. Ha preso i soldi. Ed è morto al Torrino, senza sapere cosa fare la mattina. L'ho detto al presidente a novembre. Non l'avevo mai detto a nessuno. Neanche a mia moglie. || … 역할 밖에서. 우리 할아버지는 캄포 데 피오리에서 생선을 팔았어요. 광장이 바뀔 때 서명했죠. 돈을 받았고요. 그러고 토리노 동네에서 돌아가셨어요. 아침에 뭘 해야 할지 모른 채로. 11월에 이사장님께 말씀드렸죠. 그 전엔 아무한테도 말한 적 없었어요. 아내한테도요.
+CASTELLANI: ... Fuori ruolo. Mio nonno vendeva il pesce a Campo de' Fiori. Quando hanno trasformato la piazza, lui ha firmato. Ha preso i soldi. Ed è morto al Torrino, senza sapere cosa fare la mattina. L'ho detto al presidente a novembre. Non l'avevo mai detto a nessuno. Neanche a mia moglie. || … 역할 밖에서. 우리 할아버지는 캄포 데 피오리에서 생선을 팔았어요. 광장이 바뀔 때 서명했죠. 돈을 받았고요. 그러고 로마 남쪽 신시가지 토리노(Torrino)에서 돌아가셨어요. 아침에 뭘 해야 할지 모른 채로. 11월에 이사장님께 말씀드렸죠. 그 전엔 아무한테도 말한 적 없었어요. 아내한테도요.
 FRANCO: E adesso? || 그래서 지금은요?
 CASTELLANI: Adesso, la dottoressa Galli ha un margine. Lei non ve lo dirà. Io non ve lo posso dire. Ma vi dico questo: non fermatevi a due e sei. E non andate a due e nove. La verità sta in mezzo. Come sempre. A Roma e a Milano. || 지금, 갈리 대표님은 여유가 있어요. 대표님은 말하지 않을 거고. 저도 말씀드릴 수 없어요. 하지만 이건 말할게요. 260에서 멈추지 마세요. 그리고 290까지 가지도 마세요. 진실은 가운데 있어요. 늘 그렇듯이. 로마에서나 밀라노에서나.
 SABATINI: Lei sta tradendo il suo datore di lavoro? || 고용주를 배신하시는 거예요?
@@ -162,7 +162,7 @@ NADIA: Lo scrivo nel quaderno. Pagina trentuno. «Sanremo al Cantone». || 공�
 - 협상 화법: «Le dico subito: non è un'offerta. È una provocazione», «Siamo pari. Possiamo cominciare a parlare», «Andiamo ai fatti. Uno... Due... Tre...», «Questa è davvero l'ultima». 숫자 다음 쉼, 단호한 끝음.
 - 양보·반박: «Il permesso è sospeso, non negato» ↔ «E i fondi cambiano scadenza?», «Tutto è strategia, signora. Anche la matematica».
 - 정중한 압박과 거리: «È una minaccia, presidente?» — «No. È un fatto.» Lei 체계의 긴장.
-- 접속법·가정: «E se potesse dire una cosa?», «Tuo nonno sarebbe contento», «Non ci giudichi troppo in fretta».
+- 접속법·가정: «E se potesse dire una cosa?», «prima che lo dicesse», «Non ci giudichi troppo in fretta».
 - 비교: «Il nostro "ultima" è matematica. Il vostro è strategia», «La verità sta in mezzo».
 - 커피 주문 어휘: «lungo, ristretto, macchiato, al vetro, in tazza grande, corretto, d'orzo, decaffeinato, shakerato».
 - 이중자음: «trattativa»[tt], «caparra»[rr], «rogito»(홑), «preliminare»(홑), «provocazione»(홑), «fedeltà»(홑), «shakerato».

@@ -18,14 +18,14 @@ GIULIA: Ti sentiamo, Stefano. Buongiorno. || 들려요, 스테파노. 좋은 아
 FEDERICA: Buongiorno. Scusate, ho la telecamera spenta. Mio figlio ha la febbre ed è qui accanto a me. || 좋은 아침이에요. 죄송해요, 카메라 꺼 놨어요. 아들이 열이 나서 바로 옆에 있어요.
 RANIERI: Nessun problema, Federica. Andrea? Ci sei? || 괜찮아요, 페데리카. 안드레아? 있어요?
 ANDREA: Ci sono! Scusate, sono in treno. Ti sento a scatti. Tra cinque minuti entriamo in galleria. || 있어요! 죄송해요, 기차예요. 끊겨서 들려요. 5분 뒤에 터널 들어가요.
-RANIERI: In treno? Alle nove e mezza? || 기차? 아홉 시 반에?
+RANIERI: In treno? Alle nove e mezza? || 기차에서요? 아홉 시 반에?
 ANDREA: Il regionale delle sette e quaranta da Frosinone. Era in ritardo di cinquanta minuti. Come sempre il giovedì. || 프로시노네에서 오는 7시 40분 지역 열차요. 50분 늦었어요. 목요일엔 늘 그래요.
 RANIERI: Ecco. Questo è un buon esempio per cominciare. Avete letto tutti la mail di ieri sera? || 그래요. 시작하기 좋은 예네요. 어젯밤 메일 다들 읽었죠?
 GIULIA: L'abbiamo letta. Alle undici di sera. Grazie per l'orario. || 읽었어요. 밤 열한 시에. 시간 배려 고마워요.
 RANIERI: Non l'ho mandata io, Giulia. È arrivata da Milano. Dall'amministratore delegato. || 내가 보낸 거 아니에요, 줄리아. 밀라노에서 온 거예요. CEO한테서.
 FEDERICA: Allora è vero? Dal primo settembre tutti in ufficio, cinque giorni su cinque? || 그럼 사실이에요? 9월 1일부터 다들 사무실로, 주 5일 전부?
 RANIERI: È vero. L'azienda ritiene che la presenza in ufficio migliori la collaborazione, la cultura aziendale e la produttività. || 사실이에요. 회사는 사무실 출근이 협업, 기업 문화, 생산성을 높인다고 보고 있어요.
-ANDREA: La produttività? Io in treno perdo quattro ore al giorno. Quattro ore che oggi lavoro da casa. || 생산성이요? 전 기차에서 하루 네 시간을 날려요. 지금은 집에서 일하는 네 시간이요.
+ANDREA: La produttività? Io in treno perdo quattro ore al giorno. Quattro ore che oggi passo a lavorare, da casa. || 생산성이요? 전 기차에서 하루 네 시간을 날려요. 지금은 집에서 일하는 네 시간이요.
 RANIERI: Lo capisco, Andrea. Ma... || 이해해요, 안드레아. 근데…
 ANDREA: Pronto? Mi sentite? Sto entrando in galler... || 여보세요? 들려요? 터널 들어가는 중…
 GIULIA: L'abbiamo perso. || 놓쳤네요.
@@ -52,7 +52,7 @@ GIULIA: Allora perché cambiare una cosa che funziona? Se un sistema dà risulta
 RANIERI: Perché la logica non è solo nei numeri. Milano dice che i giovani non imparano se non vedono i colleghi più esperti. || 논리가 숫자에만 있는 건 아니라서요. 밀라노 쪽은 젊은 직원들이 선배를 직접 보지 않으면 배우지 못한다고 해요.
 GIULIA: Su questo, in parte, sono d'accordo. I giovani hanno bisogno dell'ufficio. Ma non cinque giorni. Due giorni ben organizzati valgono più di cinque giorni con le cuffie in testa. || 그 부분은 일부 동의해요. 젊은 직원들은 사무실이 필요해요. 근데 닷새는 아니에요. 잘 짜인 이틀이 헤드폰 쓰고 있는 닷새보다 나아요.
 FEDERICA: Le cuffie in testa! È verissimo. In ufficio tutti fanno le call con le cuffie. Dalla scrivania. Ognuno nella sua bolla. || 헤드폰 쓰고! 정말 맞아요. 사무실에서도 다들 자기 책상에서 헤드폰 끼고 화상 회의를 해요. 각자 자기 거품 속에서요.
-RANIERI: Ah, ecco Andrea. È riapparso. Andrea, ci senti? || 아, 안드레아 돌아왔네. 안드레아, 들려요?
+RANIERI: Ah, ecco Andrea. È riapparso. Andrea, ci senti? || 아, 안드레아 돌아왔네요. 안드레아, 들려요?
 ANDREA: Vi sento! Sono uscito dalla galleria. Cosa mi sono perso? || 들려요! 터널에서 나왔어요. 제가 뭘 놓쳤어요?
 GIULIA: Federica ha due figli e non vuole un'eccezione. Io ho i dati e una metafora sulle sedie. Stefano annota. || 페데리카는 애가 둘인데 예외는 싫대. 나는 데이터랑 의자 비유가 있고. 스테파노는 적고 계셔.
 ANDREA: Perfetto. Posso dire la mia? || 완벽하네요. 제 의견 말해도 돼요?
@@ -67,11 +67,11 @@ ANDREA: Allora sono tornato a vivere dai miei, a Frosinone. Novanta chilometri. 
 RANIERI: E con cinque giorni? || 닷새면요?
 ANDREA: Con cinque giorni, sono quattro ore di treno al giorno. Venti ore a settimana. Più l'abbonamento: centoquaranta euro al mese. Più i ritardi. Il regionale è in ritardo quasi tutti i giorni. || 닷새면 하루에 기차 네 시간이에요. 일주일에 스무 시간. 거기에 정기권이 한 달에 140유로. 거기에 연착까지. 지역 열차는 거의 매일 늦어요.
 FEDERICA: Venti ore a settimana in treno. È un secondo lavoro. Non pagato. || 일주일에 기차에서 스무 시간. 두 번째 직장이네요. 무급의.
-ANDREA: E allora io, sinceramente, se dal primo settembre devo venire cinque giorni... comincio a cercare un altro lavoro. Un'azienda che lascia lo smart working. Ce ne sono. || 그래서 솔직히, 9월 1일부터 닷새 나와야 한다면… 다른 일자리를 찾기 시작할 거예요. 재택근무 유지하는 회사요. 그런 데 있어요.
+ANDREA: E allora io, sinceramente, se dal primo settembre devo venire cinque giorni... comincio a cercare un altro lavoro. Un'azienda che mantiene lo smart working. Ce ne sono. || 그래서 솔직히, 9월 1일부터 닷새 나와야 한다면… 다른 일자리를 찾기 시작할 거예요. 재택근무 유지하는 회사요. 그런 데 있어요.
 RANIERI: Andrea, questa è una cosa seria da dire in una riunione. || 안드레아, 회의에서 하기엔 심각한 말이에요.
 ANDREA: Lo so. Ma è più onesto dirla adesso che a settembre. Con la lettera di dimissioni. || 알아요. 근데 9월에 사직서로 말하는 것보단 지금 말하는 게 더 솔직하잖아요.
 > 잠시 침묵. 누군가 키보드를 두드리는 소리 || 잠시 침묵. 누군가 키보드를 두드리는 소리
-RANIERI: Va bene. Apprezzo la sincerità. Davvero. Allora, facciamo un punto. Cosa proponete, concretamente? || 좋아요. 솔직함은 고마워요. 정말로요. 그럼 정리해 봅시다. 구체적으로 뭘 제안해요?
+RANIERI: Va bene. Apprezzo la sincerità. Davvero. Allora, facciamo il punto. Cosa proponete, concretamente? || 좋아요. 솔직함은 고마워요. 정말로요. 그럼 정리해 봅시다. 구체적으로 뭘 제안해요?
 GIULIA: Propongo un test. Tre mesi. Da settembre a novembre. Tre giorni in ufficio, due a casa. Giorni fissi, uguali per tutto il team. Così ci vediamo davvero. Non a caso. || 시범 운영을 제안해요. 석 달. 9월부터 11월까지. 사무실 사흘, 집 이틀. 요일은 고정해서 팀 전체가 똑같이. 그래야 우연이 아니라 진짜로 서로 만나죠.
 FEDERICA: E nei giorni in ufficio, le riunioni si fanno in sala. Non dalla scrivania con le cuffie. || 그리고 사무실 나오는 날엔 회의를 회의실에서 해요. 책상에서 헤드폰 끼고 하는 게 아니라.
 ANDREA: E a dicembre guardiamo i risultati. Progetti, scadenze, soddisfazione dei clienti. Se i numeri peggiorano, si cambia. Se migliorano, si continua. || 그리고 12월에 결과를 봐요. 프로젝트, 마감, 고객 만족도. 숫자가 나빠지면 바꾸고, 좋아지면 계속해요.
@@ -101,7 +101,7 @@ ANDREA: A dopo. Scusa, Giulia. Davvero. || 이따 봐요. 미안해요, 줄리�
 GIULIA: Non fa niente, Andrea. || 괜찮아, 안드레아.
 RANIERI: Siamo soli. Giulia, non ti chiedo niente. Non sono affari miei. Ma ti dico una cosa, da capo e da persona. || 우리 둘만 남았네요. 줄리아, 아무것도 묻지 않을게요. 내 일이 아니니까. 근데 상사로서, 그리고 한 사람으로서 하나만 말할게요.
 GIULIA: Dimmi. || 말씀하세요.
-RANIERI: Se vai via, mi dispiace. Sei la persona migliore che ho. Ma se resti, voglio che resti perché lo scegli. Non perché non hai alternative. || 떠나면 아쉬울 거예요. 당신은 내가 가진 최고의 사람이에요. 근데 남는다면, 다른 길이 없어서가 아니라 스스로 선택해서 남았으면 해요.
+RANIERI: Se vai via, mi dispiace. Sei la persona migliore che abbia. Ma se resti, voglio che resti perché lo scegli. Non perché non hai alternative. || 떠나면 아쉬울 거예요. 당신은 내가 가진 최고의 사람이에요. 근데 남는다면, 다른 길이 없어서가 아니라 스스로 선택해서 남았으면 해요.
 GIULIA: Stefano... non me l'aspettavo. || 스테파노… 그런 말 들을 줄 몰랐어요.
 RANIERI: Neanch'io. È la call. Le call rendono sinceri. Nessuno ti guarda negli occhi. || 나도요. 화상 회의 때문이에요. 화상 회의는 사람을 솔직하게 만들어요. 아무도 눈을 마주치지 않으니까.
 GIULIA: Allora lo dico anch'io, sinceramente. Il colloquio è a Berlino. Il nove luglio. Non ho ancora detto di sì. || 그럼 저도 솔직하게 말할게요. 면접은 베를린에서 해요. 7월 9일에. 아직 간다고 안 했어요.
@@ -120,13 +120,13 @@ GIULIA: «Dear Giulia, we would love to invite you...» Il nove luglio. || «친
 FEDERICA: Giulia? Sono Federica. Hai cinque minuti? Mio figlio dorme, finalmente. || 줄리아? 나 페데리카. 5분 있어? 우리 아들이 드디어 잠들었어.
 GIULIA: Certo. Come sta? La febbre? || 그럼요. 아이는 어때요? 열은요?
 FEDERICA: Trentotto. Scende. Ma non ti chiamo per lui. Ti chiamo per la notifica. || 38도. 내려가고 있어. 근데 애 때문에 전화한 거 아니야. 그 알림 때문에 전화했어.
-GIULIA: Ah. Lo sapevo. Anche tu pensi che sono una traditrice? || 아. 그럴 줄 알았어요. 언니도 내가 배신자라고 생각해요?
+GIULIA: Ah. Lo sapevo. Anche tu pensi che sia una traditrice? || 아. 그럴 줄 알았어요. 언니도 내가 배신자라고 생각해요?
 FEDERICA: Ma che traditrice! Ti voglio raccontare una cosa. Otto anni fa mi hanno offerto un lavoro ad Amsterdam. Stipendio doppio. Ufficio sul canale. || 배신자는 무슨! 얘기해 줄 게 있어서 그래. 8년 전에 나 암스테르담에서 일자리 제안을 받았어. 월급 두 배. 운하 옆 사무실.
 GIULIA: E non sei andata. || 그런데 안 갔군요.
 FEDERICA: Non sono andata. Ero incinta del primo. Mio marito aveva appena aperto il suo studio a Roma. Mia madre era malata. Tre ragioni buone. || 안 갔지. 첫째를 임신 중이었어. 남편은 막 로마에 사무실을 열었고. 엄마는 아프셨고. 좋은 이유 세 개.
 GIULIA: E ti sei pentita? || 후회해요?
 FEDERICA: Non lo so. Certi giorni sì. Quando pago la baby-sitter. Certi giorni no. Quando mia madre, guarita, porta i bambini al parco. || 모르겠어. 어떤 날은 해. 베이비시터 비용 낼 때. 어떤 날은 안 해. 다 나으신 엄마가 애들 데리고 공원 갈 때.
-GIULIA: Quindi cosa mi consigli? || 그럼 저한테 뭘 조언해요?
+GIULIA: Quindi cosa mi consigli? || 그럼 저한테 어떤 조언을 해 줄 거예요?
 FEDERICA: Niente. È questo il punto. Nessuno ti può consigliare. Ma vai al colloquio. Almeno saprai cosa stai rifiutando. O cosa stai scegliendo. || 아무것도. 그게 요점이야. 아무도 조언해 줄 수 없어. 근데 면접은 가 봐. 적어도 네가 뭘 거절하는지 알게 될 거야. 아니면 뭘 선택하는지.
 GIULIA: Anche Stefano ha detto così. || 스테파노도 그렇게 말했어요.
 FEDERICA: Stefano? Davvero? Allora oggi è un giorno strano. Il capo dice cose sensate. || 스테파노가? 정말? 그럼 오늘은 이상한 날이네. 상사가 말이 되는 소리를 하다니.

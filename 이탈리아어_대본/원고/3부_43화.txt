@@ -88,13 +88,13 @@ CHIARA: Forse perché gli ho detto una cosa. || 내가 뭘 좀 말해서 그런�
 DAVIDE: Che cosa? || 뭘?
 CHIARA: Che ho chiesto al mio capo di togliermi dal dossier di via del Cantone. Che non volevo più lavorarci. || 우리 상사한테 비아 델 칸토네 서류철에서 빼 달라고 했다고. 더는 그 일 하기 싫다고.
 DAVIDE: Davvero? E il capo? || 정말? 상사는?
-CHIARA: Ha detto di no. Ha detto: «Sei la persona che conosce meglio la zona». Gli ho detto che proprio per questo non posso. Ha detto che ci pensa. || 안 된대. «네가 그 지역을 제일 잘 안다»면서. 그래서 바로 그래서 못 하겠다고 했어. 생각해 보겠대.
+CHIARA: Ha detto di no. Ha detto: «Sei la persona che conosce meglio la zona». Gli ho detto che proprio per questo non posso. Ha detto che ci pensa. || 안 된대. «네가 그 지역을 제일 잘 안다»면서. 그래서 바로 그 때문에 못 하겠다고 했지. 생각해 보겠대.
 DAVIDE: Chiara... rischi il lavoro? || 키아라… 일자리 위험한 거 아니야?
 CHIARA: Un po'. Il mio contratto è a tempo indeterminato. Non mi possono mandare via per questo. Ma possono rendermi la vita difficile. Spostarmi. Non darmi più progetti. || 조금. 난 정규직이야. 이걸로 날 내보낼 순 없어. 근데 생활을 어렵게 만들 순 있지. 부서를 옮기거나. 프로젝트를 안 주거나.
 DAVIDE: Non dovevi farlo. Per me. || 안 그래도 됐는데. 나 때문에.
 CHIARA: Non l'ho fatto per te. L'ho fatto per me. Ogni volta che aprivo il file, vedevo «piano terra, bar, 112 metri quadri». E pensavo al barista che mi chiama «la milanese del Campari». || 너 때문에 한 거 아니야. 나 때문에 한 거야. 파일 열 때마다 «1층, 바, 112제곱미터»가 보였어. 그리고 날 «캄파리 밀라노 아가씨»라고 부르는 바 주인 생각이 났지.
 GIACOMO: Scusate se interrompo. Io sono Giacomo. Il coinquilino. Quello delle regole. || 끼어들어서 미안해요. 자코모예요. 룸메이트. 규칙 만든 사람.
-CHIARA: Ah, il famoso Giacomo! Regola numero due: silenzio dopo le dieci. Davide mi ha parlato di te. Al telefono. Dopo le dieci. A bassa voce. || 아, 그 유명한 자코모! 규칙 2번: 열 시 이후 정숙. 다비데가 당신 얘기 했어요. 전화로. 열 시 넘어서. 작은 목소리로.
+CHIARA: Ah, il famoso Giacomo! Regola numero due: silenzio dopo le dieci. Davide mi ha parlato di te. Al telefono. Dopo le dieci. A bassa voce. || 아, 그 유명한 자코모! 규칙 2번: 열 시 이후 정숙. 다비데가 자코모 씨 얘기 했어요. 전화로. 열 시 넘어서. 작은 목소리로.
 GIACOMO: Almeno a bassa voce. Progressi. Piacere, Chiara. C'è una torta di Ivan in frigo. Nel mio ripiano. Prendetene un pezzo. È un'eccezione. || 작은 목소리로라도. 발전이네요. 반가워요, 키아라. 냉장고에 이반 케이크 있어요. 내 칸에. 한 조각씩 먹어요. 예외예요.
 
 # 장면 5 — UN'IDEA DA DISOCCUPATO
@@ -114,7 +114,7 @@ CHIARA: No. Tu sei uno che sa riconoscere una frase che fa piangere. È un lavor
 GIACOMO: E io so fare i siti. Gratis, per una cooperativa. Sabato e domenica, quando non lavoro con l'India. || 그리고 난 사이트를 만들 줄 알아. 협동조합이면 공짜로. 인도랑 일 안 하는 토요일이랑 일요일에.
 DAVIDE: Davvero? Tu? || 정말? 네가?
 GIACOMO: Regola numero quindici: «Se un coinquilino ha un'idea buona, si aiuta». L'ho appena inventata. In verde. || 규칙 15번: «룸메이트가 좋은 아이디어가 있으면 돕는다». 방금 만들었어. 초록색으로.
-DAVIDE: E il nome del sito? Se facciamo una raccolta fondi, serve un nome. Corto. Che si ricorda. || 그리고 사이트 이름은? 모금을 하려면 이름이 필요해. 짧고. 기억에 남는.
+DAVIDE: E il nome del sito? Se facciamo una raccolta fondi, serve un nome. Corto. Che si ricordi. || 그리고 사이트 이름은? 모금을 하려면 이름이 필요해. 짧고. 기억에 남는.
 CHIARA: «Salva il Cantone». Punto it. || «칸토네를 구하라». 닷 잇.
 GIACOMO: Troppo triste. Sembra un ospedale. «Salva». Come se fosse malato. || 너무 슬퍼. 병원 같아. «구하라». 아픈 사람처럼.
 DAVIDE: «Il Cantone resta». Come ha scritto Franco sulla lavagna. Senza punto di domanda. || «칸토네는 남는다». 프랑코가 칠판에 쓴 것처럼. 물음표 없이.
@@ -126,7 +126,7 @@ CHIARA: Aspettate. Prima di raccogliere soldi, la cooperativa deve esistere. Con
 DAVIDE: Hai ragione. Prima la cooperativa. Poi la campagna. Un passo alla volta. Lo dice anche l'avvocata. || 맞아. 먼저 협동조합. 그다음에 캠페인. 한 걸음씩. 변호사님도 그렇게 말해.
 GIACOMO: Il dominio lo compro lo stesso. Prima che lo prenda il fondo. Per fare un sito «Il Cantone resta... come lobby». || 도메인은 그래도 살게. 펀드가 채 가기 전에. «칸토네는 남는다… 로비로»라는 사이트를 만들기라도 하면 어떡해.
 CHIARA: Ah, ah! Il fondo non è così cinico. || 하하! 펀드가 그렇게까지 냉소적이진 않아.
-GIACOMO: Tu lavori per loro. Lo sai meglio di noi. || 넌 그쪽 일을 하잖아. 우리보다 잘 알겠지.
+GIACOMO: Tu lavori per loro. Lo sai meglio di noi. || 그쪽 일 하시잖아요. 우리보다 잘 아시겠죠.
 
 # 장면 6 — LA VERITÀ DI CHIARA
 CHIARA: Davide, posso dirti una cosa? Una cosa che non è nel dossier. Che posso dire. || 다비데, 하나 말해도 돼? 서류철에 없는 거. 말해도 되는 거.
@@ -147,11 +147,11 @@ DAVIDE: Regola numero due. Anche di giorno? || 규칙 2번. 낮에도?
 GIACOMO: Regola numero due bis. In verde. Per le call con il Giappone. || 규칙 2-2번. 초록색으로. 일본이랑 화상 회의할 때용.
 
 @points
-- 서류·제도 질문: «Cosa vuol dire "involontaria"?», «Tu quante ne hai?», «E quanto mi danno?», «E per quanto tempo?», «Ce li hai, duemiladuecento?». 질문 → 짧은 대답 → 다음 질문의 빠른 리듬.
+- 서류·제도 질문: «"Stato di disoccupazione involontaria". Cioè?», «Tu quante ne hai?», «E quanto mi danno?», «E per quanto tempo?», «Ce li hai, duemiladuecento?». 질문 → 짧은 대답 → 다음 질문의 빠른 리듬.
 - 고용 형태 어휘: contratto a termine, tempo indeterminato, stage non pagato, partita IVA forfettaria, acconto, contributi, disoccupazione involontaria, NASpI, requisiti, settimane di contributi.
 - 불안의 표현: «E se sbaglio qualcosa? Se mi chiamano? Se mi mandano la Finanza?», «Adesso sono ufficialmente un disoccupato», «rischi il lavoro?». se로 시작하는 걱정 질문을 점점 빠르게.
 - 퍼센트·금액: «il settantacinque per cento», «il quindici per cento», «duemiladuecento», «millecinquecento», «settantotto settimane», «centododici metri quadri».
-- 이중자음: «disoccupazione», «assicurazione», «acconto», «anticipo»(홑), «commercialista», «interessi», «stage»(영어 [steidʒ]), «moneta»(홑).
+- 이중자음: «disoccupazione», «assicurazione», «acconto», «anticipo»(홑), «commercialista», «interessi», «stage»(프랑스어식 [staːʒ]), «moneta»(홑).
 - 대구의 문장: «Tu dipendente, io disoccupato. Il contratto a termine e la partita IVA. Le due facce della stessa moneta.» — 리듬을 살려 끊어서.
 - 키아라의 조심스러운 말투: «Io non ho detto questo. Io ho detto una cosa che sanno tutti.» — 낮고 또박또박, 의미를 담아서.
 

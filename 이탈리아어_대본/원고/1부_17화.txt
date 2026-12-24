@@ -23,7 +23,7 @@ TIZIANA: Mio figlio non sbaglia i servizi. Mio figlio è un campione. || 우리 
 GIULIA: Ha vinto la squadra laziale. Maurizio ha festeggiato come allo scudetto. || 라치오 팀이 이겼지. 마우리치오 아저씨는 리그 우승한 것처럼 축하했고.
 SIMONE: Permesso! È aperto? Cioè, è chiuso, ma è aperto per gli amici? || 실례해요! 열었어요? 그러니까, 닫았는데 친구들한텐 열려 있어요?
 FRANCO: Entra, Simone. Siediti. Prendi una birra dal frigo. Stasera facciamo i conti. || 들어와, 시모네. 앉아. 냉장고에서 맥주 하나 꺼내. 오늘 밤엔 장부 정리해.
-SIMONE: I conti? Allora vado via. Io odio i conti. Ho i miei. || 장부요? 그럼 갈게요. 저 장부 싫어해요. 제 것도 있어요.
+SIMONE: I conti? Allora vado via. Io odio i conti. Ho i miei. || 장부요? 그럼 갈게요. 저 장부 싫어해요. 제 것만으로도 벅차요.
 GIULIA: Resta. Tu hai un'attività. Ci puoi aiutare. || 있어. 너도 가게 하잖아. 우릴 도와줄 수 있어.
 SIMONE: Va bene. Ma solo con la birra. Senza birra i numeri mi fanno paura. || 알았어요. 근데 맥주랑만요. 맥주 없으면 숫자가 무서워요.
 
@@ -45,7 +45,7 @@ FRANCO: Settemila al mese. Forse di più, adesso che il caffè è aumentato. || 
 GIULIA: Settemila. Seconda voce: l'affitto del locale. || 7천. 두 번째 항목: 가게 월세.
 FRANCO: Duemilacento al mese. All'Ente. Da sei anni non è cambiato. Per fortuna. || 한 달에 2100. 기관에 내. 6년째 안 올랐어. 다행히도.
 TIZIANA: E poi io. Terza voce. La voce più bella. || 그리고 나. 세 번째 항목. 제일 아름다운 항목.
-GIULIA: Lo stipendio di Tiziana, con i contributi... || 티치아나 월급, 4대 보험료 포함해서…
+GIULIA: Lo stipendio di Tiziana, con i contributi... || 티치아나 월급, 사회보험료 포함해서…
 FRANCO: Duemila. Più o meno. || 2천. 대략.
 TIZIANA: Duemila per voi. Per me sono milleduecento in tasca. Il resto va allo Stato. || 너희한텐 2천이지. 나한텐 손에 쥐는 게 1200이야. 나머진 나라로 가고.
 SIMONE: È sempre così. Lo Stato è il tuo socio più grande. Ma non lavora mai al bancone. || 늘 그렇죠. 나라가 제일 큰 동업자예요. 근데 카운터에선 절대 일을 안 하죠.
@@ -63,9 +63,9 @@ GIULIA: Allora, più o meno... Totale uscite: sedicimila, sedicimilacinquecento 
 SIMONE: E le entrate erano diciottomila. Quindi... || 그리고 매출이 1만 8천이었으니까…
 GIULIA: Quindi restano millecinquecento, duemila euro al mese. Per papà. || 그러니까 남는 게 한 달에 1500, 2000유로야. 아빠 몫으로.
 FRANCO: Per settanta ore di lavoro alla settimana. || 일주일에 70시간 일해서.
-SIMONE: Settanta ore? Fa... sette euro all'ora. Meno di un caffè e mezzo a te stesso. || 70시간이요? 그러면… 시간당 7유로네요. 자기한테 커피 한 잔 반 값도 안 되는.
+SIMONE: Settanta ore? Fa... sette euro all'ora. Poco più di cinque dei tuoi caffè. || 70시간이요? 그러면… 시간당 7유로네요. 프랑코네 커피 다섯 잔 남짓이에요.
 FRANCO: Ecco perché volevo il caffè a un euro e cinquanta. || 그래서 내가 커피를 1유로 50으로 하려고 했던 거야.
-GIULIA: Ho capito, papà. Ho capito. Scusa se a marzo ti ho detto di no. || 알았어, 아빠. 알았어. 3월에 안 된다고 해서 미안해.
+GIULIA: Ho capito, papà. Ho capito. Scusa se ad aprile ti ho detto di no. || 알았어, 아빠. 알았어. 4월에 안 된다고 해서 미안해.
 FRANCO: Non importa. Con il caffè sospeso abbiamo fatto una cosa bella. Anche i conti devono avere un cuore. || 괜찮아. 맡겨 둔 커피로 좋은 일 했잖아. 장부에도 마음이 있어야지.
 
 # 장면 4 — LE IDEE
@@ -77,7 +77,7 @@ TIZIANA: Il bar nuovo in piazza fa il brunch la domenica. È sempre pieno. || �
 FRANCO: Il brunch? Che cos'è il brunch? || 브런치? 브런치가 뭐야?
 GIULIA: È colazione e pranzo insieme. Alle undici. Uova, pancake, avocado... || 아침이랑 점심을 합친 거야. 열한 시에. 달걀, 팬케이크, 아보카도…
 FRANCO: L'avocado? Al Cantone? Sopra il mio cadavere. || 아보카도? 칸토네에서? 내 눈에 흙이 들어가기 전엔 안 돼.
-TIZIANA: Va bene, niente avocado. Ma un pranzo veloce, a mezzogiorno? Per gli uffici della zona. Primo piatto, acqua e caffè. Dodici euro. || 알았어, 아보카도는 빼고. 근데 점심에 빨리 먹는 점심 메뉴는? 동네 사무실 사람들 상대로. 파스타 하나, 물, 커피. 12유로.
+TIZIANA: Va bene, niente avocado. Ma un pranzo veloce, a mezzogiorno? Per gli uffici della zona. Primo piatto, acqua e caffè. Dodici euro. || 알았어, 아보카도는 빼고. 근데 정오에 빨리 먹는 점심 메뉴는? 동네 사무실 사람들 상대로. 파스타 하나, 물, 커피. 12유로.
 GIULIA: Questa è una buona idea. Intorno ci sono tre uffici e l'università. || 그거 좋은 생각이다. 근처에 사무실 세 곳이랑 대학이 있잖아.
 FRANCO: Un primo piatto. E chi cucina? Io faccio il caffè, non la carbonara. || 파스타라. 그럼 요리는 누가 해? 난 커피를 만들지, 카르보나라는 안 만들어.
 TIZIANA: Io. Io cucino. Due mariti, due divorzi, ma la mia amatriciana non l'ha mai criticata nessuno. || 나. 내가 요리해. 남편 둘, 이혼 둘이지만 내 아마트리치아나엔 아무도 토 단 적 없어.
@@ -110,7 +110,7 @@ FRANCO: Se Davide suona, la gente balla. Se la gente balla, la gente beve. Se la
 GIULIA: Se la gente beve, tu fai i conti. Ho capito, papà. || 사람들이 마시면 아빠가 장부를 계산하겠지. 알았어, 아빠.
 SIMONE: E la porchetta? Chi la paga? Un maiale intero costa. || 포르케타는요? 누가 내요? 통돼지 비싸요.
 FRANCO: La porchetta la pago io. Trent'anni sono trent'anni. Se non spendo per i trent'anni, quando spendo? || 포르케타는 내가 낼게. 30년은 30년이야. 30주년에 안 쓰면 언제 써?
-TIZIANA: Al funerale, se continui a fare il padel con Maurizio. || 장례식 때 쓰겠지, 마우리치오랑 계속 파델 치면.
+TIZIANA: Al funerale, se continui a giocare a padel con Maurizio. || 장례식 때 쓰겠지, 마우리치오랑 계속 파델 치면.
 FRANCO: Spiritosa. || 재밌네.
 GIULIA: Papà, se facciamo la festa, voglio fare una cosa per la mamma. || 아빠, 잔치하면 엄마를 위해 뭔가 하고 싶어.
 FRANCO: Cosa? || 뭘?
@@ -123,14 +123,14 @@ FRANCO: I conti no. I conti li nascondiamo. || 장부는 안 돼. 장부는 숨�
 
 # 장면 6 — IL FUTURO
 SIMONE: Franco, posso fare una domanda seria? || 프랑코, 진지한 질문 하나 해도 돼요?
-FRANCO: Dopo una birra, le domande serie sono pericolose. Ma fai. || 맥주 한 병 마시고 진지한 질문은 위험한데. 해 봐.
+FRANCO: Dopo una birra, le domande serie sono pericolose. Ma fai pure. || 맥주 한 병 마시고 진지한 질문은 위험한데. 해 봐.
 SIMONE: Tra dieci anni? Il Cantone ci sarà ancora? || 10년 뒤에요? 칸토네가 아직 있을까요?
 FRANCO: Se la salute regge, se l'Ente non alza l'affitto, se il caffè non arriva a tre euro... sì. Ci sarà. || 건강이 버텨 주고, 기관이 월세를 안 올리고, 커피가 3유로까지 안 가면… 있지. 있을 거야.
 TIZIANA: Troppi «se». || '만약'이 너무 많네.
 FRANCO: La vita di un barista è fatta di «se». || 바 주인의 인생은 '만약'으로 이루어져 있어.
 GIULIA: E dopo? Quando non ce la farai più? || 그다음엔? 아빠가 더 못 하게 되면?
 FRANCO: Dopo... non lo so. Una volta pensavo che un giorno il bar sarebbe stato tuo. Ma tu hai il tuo lavoro. E forse un giorno partirai. || 그다음엔… 모르겠다. 예전엔 언젠가 이 바가 네 것이 될 거라고 생각했지. 근데 넌 네 일이 있잖아. 그리고 언젠가 떠날지도 모르고.
-GIULIA: Partire? Chi ha detto partire? || 떠난다고? 누가 떠난대?
+GIULIA: Partire? Chi ha parlato di partire? || 떠난다고? 누가 떠난대?
 FRANCO: Nessuno. Ma ti conosco. Quando parli di Berlino, ti brillano gli occhi. || 아무도. 근데 난 널 알아. 베를린 얘기할 때 네 눈이 반짝여.
 GIULIA: Papà... || 아빠…
 FRANCO: Non dico niente. Non adesso. Stasera facciamo i conti del bar. I conti della vita li facciamo un'altra volta. || 아무 말 안 할게. 지금은. 오늘 밤엔 바 장부를 정리하는 거야. 인생 장부는 다음에 하자.
@@ -148,7 +148,7 @@ GIULIA: Se la schiena non si alza, la apro io. Promesso. || 허리 때문에 못
 - 실현 가능 조건문(periodo ipotetico della realtà): «Se il tempo è bello, facciamo la festa in strada», «Se lo chiedi domani, forse sì», «Se Davide suona, la gente balla», «Se non spendo per i trent'anni, quando spendo?», «Se la salute regge... ci sarà». se절과 주절 사이에서 짧게 쉬고, 주절에 무게를 둔다.
 - 연쇄 조건의 리듬: «Se Davide suona, la gente balla. Se la gente balla, la gente beve. Se la gente beve...» — 점점 빨라지다가 마지막 '...'에서 멈춘다.
 - 큰 금액과 서수 항목: «diciottomila», «sedicimilacinquecento», «duemilacento», «milleduecento», «duecentoquaranta», «Prima voce... Seconda voce... Sesta voce».
-- 이중자음: «commercialista», «commissioni», «saracinesca»(홑), «zuccheriera»[ttsukke-], «ingrandita»(홑), «settimana», «assicurazione», «affitto».
+- 이중자음: «commercialista», «commissioni», «saracinesca»(홑), «zuccheriera»[tsukkeˈrjɛːra], «ingrandita»(홑), «settimana», «assicurazione», «affitto».
 - «saracinesca»는 'ci'[tʃ] + 'sca'[ska] → sa-ra-tʃi-NE-ska. 'sc' 뒤가 a/o/u면 [sk](«scusa», «sconto»), e/i면 [ʃ](«scendere», «pesce»).
 - 'gl'·'gn': «guadagno»[ɲɲ], «voglio»[ʎʎ], «figlio» — 이 화의 «guadagno»를 또렷이.
 - 감정의 전환: 숫자를 읽을 때는 빠르고 사무적으로, 안나와 사진 이야기에서는 속도를 늦추고 목소리를 낮춘다.

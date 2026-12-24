@@ -30,7 +30,7 @@ SAMIR: Lo chiamo! || 부를게!
 # 장면 2 — SIMONE
 SIMONE: Eccomi! Sono salito di corsa. Quattro piani. Senza ascensore. Fammi vedere. || 왔어요! 뛰어 올라왔어요. 4층을. 엘리베이터도 없이. 보여 주세요.
 NADIA: Qui. E in cucina. Da un'ora. E aumenta. || 여기요. 그리고 부엌에도. 한 시간째. 그리고 늘어나요.
-SIMONE: Mmm. Il soffitto è gonfio. L'intonaco si sta staccando. È l'acqua del tetto. Sopra di voi c'è solo il terrazzo e il tetto. Qualcosa lassù non funziona. || 음. 천장이 부풀었어요. 회반죽이 떨어지고 있어요. 지붕 물이에요. 이 위엔 옥상이랑 지붕밖에 없잖아요. 저 위에서 뭔가 고장 났어요.
+SIMONE: Mmm. Il soffitto è gonfio. L'intonaco si sta staccando. È l'acqua del tetto. Sopra di voi ci sono solo il terrazzo e il tetto. Qualcosa lassù non funziona. || 음. 천장이 부풀었어요. 회반죽이 떨어지고 있어요. 지붕 물이에요. 이 위엔 옥상이랑 지붕밖에 없잖아요. 저 위에서 뭔가 고장 났어요.
 NADIA: Le tegole? || 기와가?
 SIMONE: O le tegole, o la grondaia. Se la grondaia è piena di foglie, l'acqua non scende. E entra sotto le tegole. Salgo a vedere. || 기와 아니면 빗물받이요. 빗물받이가 낙엽으로 꽉 차면 물이 안 내려가요. 그럼 기와 밑으로 들어오죠. 올라가 볼게요.
 NADIA: Sul tetto? Con questa pioggia? Sei matto? || 지붕에? 이 빗속에? 미쳤어요?
@@ -62,7 +62,7 @@ NADIA: L'Esquilino non è lontano. Venti minuti di metro. Tommaso lo vedi lo ste
 SAMIR: Mamma... papà ha detto una cosa. Ad agosto, a Dacca. Ha detto che se perdiamo la casa, posso andare da lui. A studiare lì. In una scuola internazionale. || 엄마… 아빠가 뭐라고 했어. 8월에, 다카에서. 집을 잃으면 자기한테 와도 된대. 거기서 공부하라고. 국제 학교에서.
 NADIA: ... Ti ha detto questo? || … 아빠가 그렇게 말했어?
 SAMIR: Sì. Non te l'ho detto perché... non volevo che ti arrabbiavi. || 응. 엄마한테 말 안 한 건… 엄마가 화낼까 봐.
-NADIA: «Che ti arrabbiassi». Congiuntivo. E non mi arrabbio. Tuo padre ti vuole bene. A modo suo. E tu cosa vuoi? || «화낼까 봐»는 접속법으로. 그리고 엄마 화 안 내. 아빠는 너를 사랑해. 아빠 방식으로. 그래서 넌 뭘 원해?
+NADIA: «Che ti arrabbiassi». Congiuntivo. E non mi arrabbio. Tuo padre ti vuole bene. A modo suo. E tu cosa vuoi? || «ti arrabbiassi»라고 해야지. 접속법이야. 그리고 엄마 화 안 내. 아빠는 너를 사랑해. 아빠 방식으로. 그래서 넌 뭘 원해?
 SAMIR: Io voglio restare qui. A Testaccio. Con te. Con Sor Settimio. Con la chiave. In Bangladesh sono «l'italiano». Qui sono Samir. || 난 여기 남고 싶어. 테스타초에. 엄마랑. 세티미오 영감님이랑. 그 열쇠랑. 방글라데시에선 난 «이탈리아 애»야. 여기선 사미르고.
 NADIA: Allora restiamo. Faremo di tutto per restare. Con l'avvocata, con la cooperativa, con i secchi. || 그럼 남자. 남으려고 뭐든 할 거야. 변호사님이랑, 협동조합이랑, 양동이랑.
 SAMIR: Con i secchi? || 양동이랑?
@@ -108,7 +108,7 @@ NADIA: Se firmi, io ti capisco. Davvero. Hai trentun anni. Un'officina. Le tasse
 SIMONE: Lo so che mi capisci. Lo dicono tutti. Franco, tu, Settimio. Tutti mi capiscono. E più mi capiscono, più è difficile firmare. || 이해하는 거 알아요. 다들 그래요. 프랑코도, 당신도, 세티미오 영감님도. 다들 날 이해해요. 근데 다들 이해해 줄수록 서명하기가 더 어려워요.
 NADIA: Perché? || 왜요?
 SIMONE: Perché se tutti mi capiscono, non ho nessuno contro cui arrabbiarmi. E senza rabbia, firmare è più difficile. È come tradire qualcuno che ti abbraccia. || 다들 이해해 주면 화낼 상대가 없잖아요. 화가 없으면 서명하기가 더 어려워요. 날 안아 주는 사람을 배신하는 것 같아서요.
-NADIA: Allora mi arrabbio io con te, se vuoi. Così firmi più facilmente. || 그럼 내가 화내 줄까요, 원하면. 그럼 서명하기 쉬워지게.
+NADIA: Allora mi arrabbio io con te, se vuoi. Così firmi più facilmente. || 그럼 내가 화내 줄까요, 원하면. 그래야 서명하기 쉬워지죠.
 SIMONE: Ah, ah! No, grazie. Tu arrabbiata fai paura. Ho sentito come parlavi al call center. || 하하! 아뇨, 됐어요. 당신 화나면 무서워요. 콜센터에 말하는 거 들었어요.
 
 # 장면 5 — IL TECNICO
@@ -118,7 +118,7 @@ SIMONE: Ha fatto di più. Come il tuo Luca. Te l'avevo detto che i Luca sono cos
 SAMIR: È il tecnico reperibile! Dice che può mettere un telo sul tetto stasera. Per la pioggia. E lunedì cambia le tegole. || 비상 대기 기술자래요! 오늘 밤 지붕에 방수포를 덮을 수 있대요. 비 때문에. 그리고 월요일에 기와를 간대요.
 NADIA: Lunedì? Non tra dieci giorni lavorativi? || 월요일? 영업일 10일이 아니고?
 SAMIR: Lunedì. Ha detto: «Il ragazzo del call center ha insistito tanto. Ha detto che c'è una signora molto arrabbiata e un ragazzo con i libri bagnati». || 월요일. 그 아저씨가 그랬어요. «콜센터 청년이 엄청 졸랐어요. 엄청 화난 부인이랑 책이 젖은 아이가 있다고».
-NADIA: Il ragazzo con i libri bagnati. Sei tu. || 책 젖은 아이. 너네.
+NADIA: Il ragazzo con i libri bagnati. Sei tu. || 책 젖은 아이. 너구나.
 SAMIR: Sono io. Il guardiano dei secchi. Ho svuotato sette secchi. Sette! || 나야. 양동이 지킴이. 양동이 일곱 개 비웠어. 일곱 개!
 SIMONE: Sette secchi! Allora il titolo migliore te lo sei guadagnato. Da adesso sei... «il capitano dei secchi». || 양동이 일곱 개! 그럼 더 멋진 이름을 받을 자격이 있네. 이제부터 넌… «양동이 대장»이야.
 SAMIR: Capitano. Va bene. Meglio di guardiano. || 대장. 좋아요. 지킴이보단 낫네.
@@ -137,7 +137,7 @@ NADIA: Un panino di equazioni. Il nonno sarà contento. Più spesso, più matema
 SIMONE: Io vado. Ho lasciato l'officina aperta. Con questa pioggia, se entra l'acqua anche lì, perdo i motorini. || 나 갈게요. 가게를 열어 놓고 왔어요. 이 비에 거기까지 물 들어오면 스쿠터 다 잃어요.
 NADIA: Simone, aspetta. Grazie. Per stasera. Senza di te... || 시모네, 잠깐. 고마워요. 오늘 밤. 당신 없었으면…
 SIMONE: Senza di me, il capitano dei secchi ce l'avrebbe fatta lo stesso. || 나 없었어도 양동이 대장이 해냈을 거예요.
-NADIA: E per l'offerta... qualunque cosa decidi, io ti offro un caffè. Come Franco. || 그리고 제안 건은… 뭘 결정하든, 내가 커피 살게요. 프랑코처럼.
+NADIA: E per l'offerta... qualunque cosa tu decida, io ti offro un caffè. Come Franco. || 그리고 제안 건은… 뭘 결정하든, 내가 커피 살게요. 프랑코처럼.
 SIMONE: Lo so. È questo il problema. Siete tutti gentili. || 알아요. 그게 문제예요. 다들 친절하잖아요.
 SAMIR: Simone, una domanda. Se firmi con il fondo, il tetto lo riparano più in fretta? || 시모네 아저씨, 질문. 펀드랑 서명하면 지붕을 더 빨리 고쳐 줘요?
 SIMONE: ... Bella domanda, capitano. Non lo so. Forse il loro tetto sì. Il nostro no. || … 좋은 질문이다, 대장. 모르겠어. 그 사람들 지붕은 빨리 고쳐 줄지도 모르지. 우리 지붕은 아니고.

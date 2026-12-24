@@ -51,7 +51,7 @@ TIZIANA: Anvedi! Ha saltato più alto del Colosseo! || 저것 봐! 콜로세움�
 SETTIMIO: L'ho visto! L'ho visto tutto! Anche il salto! || 봤어! 다 봤어! 점프까지!
 MAURIZIO: Mortacci... || 젠장…
 FRANCO: Maurizio! Davanti a Sor Settimio! || 마우리치오! 세티미오 영감님 앞에서!
-MAURIZIO: Scusi, Sor Settimio. Mi è scappato. || 죄송합니다, 영감님. 입에서 새어 나왔어요.
+MAURIZIO: Scusi, Sor Settimio. Mi è scappato. || 죄송합니다, 영감님. 저도 모르게 튀어나왔어요.
 SETTIMIO: Non ti preoccupare. Ottantatré anni di derby. Ho sentito di peggio. Anche da me stesso. || 걱정 마. 더비 83년이야. 더 심한 것도 들었어. 내 입에서도.
 TIZIANA: Franco, guarda. Il signore della giacca blu. Ha scritto qualcosa quando abbiamo segnato. || 프랑코, 봐. 파란 재킷 아저씨. 우리 골 넣을 때 뭘 적었어.
 FRANCO: Scrive i gol? || 골을 적어?
@@ -112,7 +112,7 @@ MAURIZIO: Contropiede! Contropiede nostro! Corri! Corri! Tira! || 역습! 우리
 MAURIZIO: Gooool! Due a uno! Due a uno per noi! Al novantesimo! || 골~! 2대 1! 우리가 2대 1! 90분에!
 BARTOLI: Che gol! Che gol! || 무슨 골이야! 무슨 골이야!
 FRANCO: No... No... Al novantesimo. Come ad aprile. Ma al contrario. || 안 돼… 안 돼… 90분에. 4월처럼. 근데 거꾸로.
-SETTIMIO: Allora l'ho visto tutto. Anche la sconfitta. Ve l'avevo detto. Stasera guardo anche quando perdiamo. || 그럼 다 본 거야. 지는 것까지. 내가 말했지. 오늘 밤엔 질 때도 본다고.
+SETTIMIO: Allora ho visto tutto. Anche la sconfitta. Ve l'avevo detto. Stasera guardo anche quando perdiamo. || 그럼 다 본 거야. 지는 것까지. 내가 말했지. 오늘 밤엔 질 때도 본다고.
 TIZIANA: Fischio finale. Due a uno per la Lazio. || 경기 종료 휘슬. 라치오가 2대 1.
 MAURIZIO: Franco. Amico mio. Ti ricordi ad aprile? «Stessa sedia, stesso caffè, stesso risultato». Ecco. Stesso risultato. Al contrario. || 프랑코. 내 친구. 4월 기억나? «같은 의자, 같은 커피, 같은 결과». 거 봐. 같은 결과. 거꾸로.
 FRANCO: Rosico. Lo ammetto. Rosico tantissimo. || 배 아프다. 인정해. 엄청 배 아파.

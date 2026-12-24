@@ -13,7 +13,7 @@
 @note 사미르는 이제 중학교 마지막 학년이다. 12월이면 학교가 '진학 권고(consiglio orientativo)'를 내고, 1월엔 고등학교를 온라인으로 지원해야 한다. 오늘은 첫 학부모 면담. 나디아는 혼자 오려 했지만, 라힘 할아버지가 "수학 얘기가 나올 거다"라며 따라나섰다. 할아버지는 넥타이를 맸다.
 
 # 장면 1 — IN CORRIDOIO
-RAHIM: Nadia, sono in ordine? La cravatta è dritta? || 나디아, 나 괜찮니? 넥타이 바르니?
+RAHIM: Nadia, sono in ordine? La cravatta è dritta? || 나디아, 나 괜찮니? 넥타이 똑바르니?
 NADIA: Papà, è un colloquio con la professoressa. Non è un matrimonio. || 아빠, 선생님 면담이야. 결혼식이 아니라.
 RAHIM: In Bangladesh, quando andavo a parlare con i professori, mio padre si metteva la giacca. Il professore è come un giudice. || 방글라데시에선 내가 선생님 만나러 갈 때 우리 아버지가 재킷을 입었다. 선생님은 판사 같은 분이야.
 SAMIR: Nonno, qui i professori sono stanchi. Non sono giudici. Hanno trenta genitori in tre ore. || 할아버지, 여기 선생님들은 지쳐 있어요. 판사가 아니에요. 세 시간 동안 학부모 서른 명을 만나요.
@@ -42,7 +42,7 @@ DESANTIS: Non è grave, signor Hossain. Samir in matematica capisce. Ma è distr
 RAHIM: Salta i passaggi. Come suo nonno da giovane. Io facevo i ponti, al lavoro. Un ponte con un passaggio saltato cade. || 단계를 건너뛴다. 젊었을 때 할아버지랑 똑같네. 난 일할 때 다리를 지었어요. 단계 하나 건너뛴 다리는 무너지죠.
 SAMIR: Nonno, io non faccio ponti. Faccio le equazioni. || 할아버지, 저 다리 안 지어요. 방정식 풀어요.
 RAHIM: Le equazioni sono i ponti dei numeri. || 방정식은 숫자의 다리야.
-DESANTIS: Suo nonno ha ragione, Samir. E questa frase la rubo. Per le mie lezioni. || 할아버님 말씀이 맞아, 사미르. 그리고 그 말은 내가 훔쳐야겠다. 수업 때 쓰게.
+DESANTIS: Tuo nonno ha ragione, Samir. E questa frase la rubo. Per le mie lezioni. || 할아버님 말씀이 맞아, 사미르. 그리고 그 말은 내가 훔쳐야겠다. 수업 때 쓰게.
 
 # 장면 3 — LA CONDOTTA
 DESANTIS: Poi c'è la condotta. Quest'anno è cambiata la regola. Lo sapete? || 그리고 품행 점수가 있어요. 올해 규정이 바뀌었는데, 알고 계세요?
@@ -88,7 +88,7 @@ DESANTIS: E il finale... posso leggerlo? È breve. || 그리고 마지막 부분
 NADIA: La prego. || 부탁드려요.
 DESANTIS: «Adesso un fondo vuole comprare il mio palazzo. Forse un giorno tutti noi dovremo andare via. Ma io ho imparato una cosa dalla chiave dei Sonnino: una casa non finisce quando le persone vanno via. Finisce quando nessuno si ricorda più chi ci abitava. Per questo io scrivo. Per ricordare». || «지금 어떤 펀드가 우리 건물을 사려고 한다. 어쩌면 언젠가 우리 모두 떠나야 할지도 모른다. 하지만 나는 손니노네 열쇠에게서 한 가지를 배웠다. 집은 사람들이 떠날 때 끝나는 게 아니다. 거기 누가 살았는지 아무도 기억하지 못할 때 끝난다. 그래서 나는 쓴다. 기억하려고».
 > 긴 침묵 || 긴 침묵
-RAHIM: Questo... l'ha scritto lui? Il mio nipote? Quello con sei meno in matematica? || 이걸… 얘가 썼다고요? 내 손자가? 수학 6점 마이너스 받은 그 애가?
+RAHIM: Questo... l'ha scritto lui? Mio nipote? Quello con sei meno in matematica? || 이걸… 얘가 썼다고요? 내 손자가? 수학 6점 마이너스 받은 그 애가?
 DESANTIS: L'ha scritto lui. E il collegio dei docenti l'ha scelto. Il sedici ottobre la scuola fa una cerimonia per l'anniversario del rastrellamento del Ghetto. Con altre scuole del quartiere. Vorremmo che Samir leggesse il suo tema. Davanti a tutti. || 이 애가 썼어요. 그리고 교사 회의에서 이 글을 뽑았어요. 10월 16일에 학교가 게토 일제 검거 기념식을 해요. 동네 다른 학교들이랑 같이요. 사미르가 자기 작문을 읽어 줬으면 해요. 모두 앞에서.
 SAMIR: Davanti a tutti? Io? || 모두 앞에서요? 제가요?
 DESANTIS: Tu. E se vuoi, puoi invitare il signore della chiave. Sor Settimio. || 너. 그리고 원하면 그 열쇠 할아버지도 초대할 수 있어. 세티미오 할아버지.
@@ -105,10 +105,10 @@ RAHIM: Sette e mezzo. Con i sacchi di riso. || 7.5점. 쌀 포대로.
 # 장면 6 — DAVANTI ALLA SCUOLA
 NADIA: Papà, ti offro un caffè. Al Cantone. Dobbiamo raccontarlo a Settimio. || 아빠, 커피 살게. 칸토네에서. 세티미오 영감님한테 얘기해야지.
 RAHIM: Un caffè. Ma prima dimmi una cosa. Il palazzo. Il fondo. Febbraio. Come va? || 커피 좋지. 근데 먼저 하나만 말해 봐라. 건물. 펀드. 2월. 어떻게 돼 가니?
-NADIA: L'avvocata ha mandato la lettera. La disdetta è arrivata tre giorni tardi. Il fondo ha risposto che «si riserva di valutare». Cioè non sanno cosa dire. || 변호사님이 편지를 보냈어. 갱신 거절 통지가 사흘 늦게 왔다고. 펀드는 «검토할 권리를 유보한다»고 답했어. 그러니까 뭐라고 할지 모르는 거지.
+NADIA: L'avvocata ha mandato la lettera. La disdetta è arrivata con tre giorni di ritardo. Il fondo ha risposto che «si riserva di valutare». Cioè non sanno cosa dire. || 변호사님이 편지를 보냈어. 갱신 거절 통지가 사흘 늦게 왔다고. 펀드는 «검토할 권리를 유보한다»고 답했어. 그러니까 뭐라고 할지 모르는 거지.
 RAHIM: «Si riserva di valutare». Come la burocrazia italiana. Anche nel 1985 tutti si riservavano di valutare. || «검토할 권리를 유보한다». 이탈리아 관료주의 같구나. 1985년에도 다들 검토할 권리를 유보했지.
 SAMIR: E la cooperativa, nonno? La mamma ti ha detto della cooperativa? || 그럼 협동조합은요, 할아버지? 엄마가 협동조합 얘기했어요?
-RAHIM: Mi ha detto. Sessanta, settanta persone che comprano un palazzo insieme. Senza essere padroni. || 들었다. 예순, 일흔 명이 같이 건물을 산다고. 주인이 되지 않고.
+RAHIM: Me l'ha detto. Sessanta, settanta persone che comprano un palazzo insieme. Senza essere padroni. || 들었다. 예순, 일흔 명이 같이 건물을 산다고. 주인이 되지 않고.
 NADIA: Non sessanta. Dodici. Forse quindici. Ma sì. || 예순 명은 아니고. 열두 명. 어쩌면 열다섯. 근데 맞아.
 RAHIM: In Bangladesh si chiama «samiti». I villaggi lo fanno da sempre. Per le barche, per i pozzi, per il riso. Anche il mio negozio all'Esquilino... nel 1985 non l'ho aperto da solo. Eravamo sei famiglie. Ognuno ha messo quello che aveva. || 방글라데시에선 «샤미티»라고 한다. 마을마다 옛날부터 해 왔지. 배, 우물, 쌀을 위해서. 에스퀼리노 내 가게도… 1985년에 나 혼자 연 게 아니야. 여섯 가족이었어. 각자 가진 걸 냈지.
 NADIA: Sei famiglie? Il negozio? Non lo sapevo! || 여섯 가족? 그 가게가? 몰랐어!
@@ -125,7 +125,7 @@ RAHIM: Per me, comprare una casa insieme è come un matrimonio. Si promette di r
 > 열흘 뒤, 10월 16일 아침. 학교 안뜰. 학생들과 학부모, 동네 사람들. 맨 앞줄에 세티미오 영감이 지팡이를 짚고 앉아 있다 || 열흘 뒤, 10월 16일 아침. 학교 안뜰. 학생들과 학부모, 동네 사람들. 맨 앞줄에 세티미오 영감이 지팡이를 짚고 앉아 있다
 SAMIR: Mamma, mi tremano le gambe. Come Riccardo dopo il monopattino. || 엄마, 다리가 떨려. 킥보드 사고 났을 때 리카르도 형처럼.
 NADIA: È normale. Respira. Dentro e fuori. Come ha imparato Giulia. || 정상이야. 숨 쉬어. 들이쉬고 내쉬고. 줄리아 언니가 배운 것처럼.
-SAMIR: Davide mi ha detto un trucco. Quando sei nervoso, conti in quattro. Uno, due, tre, quattro. Come nella banda. || 다비데 형이 비법을 알려 줬어. 긴장되면 넷까지 세래. 하나, 둘, 셋, 넷. 악단에서처럼.
+SAMIR: Davide mi ha detto un trucco. Quando sei nervoso, conti fino a quattro. Uno, due, tre, quattro. Come nella banda. || 다비데 형이 비법을 알려 줬어. 긴장되면 넷까지 세래. 하나, 둘, 셋, 넷. 악단에서처럼.
 RAHIM: E io ti dico un altro trucco. Guarda una persona sola. Non tutti. Una. Quella che ti vuole bene. || 그리고 할아버지가 다른 비법을 알려 주마. 한 사람만 봐. 다 말고. 한 사람. 너를 아끼는 사람.
 SAMIR: Quale persona? || 어떤 사람이요?
 RAHIM: Sor Settimio. In prima fila. È venuto con il bastone. Ha messo la giacca della domenica. || 세티미오 영감님. 맨 앞줄에. 지팡이 짚고 오셨어. 주일 재킷까지 입으시고.

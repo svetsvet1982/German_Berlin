@@ -41,7 +41,7 @@ GIULIA: Papà! Questo non è un consiglio. È una truffa. || 아빠! 그건 조�
 FRANCO: Ha funzionato. Mi hanno chiesto la rivoluzione francese e io ho parlato della Roma del 1983. Quell'anno abbiamo vinto lo scudetto. Il professore era romanista. Quarantotto su sessanta. || 통했어. 프랑스 혁명을 물어봤는데 나는 1983년 로마 얘기를 했지. 그해 우리가 리그 우승했거든. 선생님이 로마 팬이었어. 60점 만점에 48점.
 ALESSIO: Quarantotto per la Roma. Ma io non so se la mia professoressa di storia è romanista. || 로마 덕에 48점. 근데 우리 역사 선생님이 로마 팬인지 모르겠어요.
 TIZIANA: La tua professoressa di storia è di Milano. Tifa Inter. Lascia stare. || 너희 역사 선생님은 밀라노 사람이야. 인테르 팬이고. 그만둬.
-GIULIA: Il mio consiglio, invece, è semplice: dormi. Stanotte non studiare. Quello che sai, sai. Quello che non sai, non lo impari in una notte. || 반대로 내 조언은 간단해. 자. 오늘 밤엔 공부하지 마. 아는 건 알고, 모르는 건 하룻밤에 못 배워.
+GIULIA: Il mio consiglio, invece, è semplice: dormi. Stanotte non studiare. Quello che sai, lo sai. Quello che non sai, non lo impari in una notte. || 반대로 내 조언은 간단해. 자. 오늘 밤엔 공부하지 마. 아는 건 알고, 모르는 건 하룻밤에 못 배워.
 ALESSIO: Tu hai dormito, la notte prima? || 누나는 전날 밤에 잤어요?
 GIULIA: No. Non ho chiuso occhio. Ho ripassato fino alle quattro. E il giorno dopo ho scritto un tema bruttissimo. || 아니. 한숨도 못 잤어. 네 시까지 복습했지. 그리고 다음 날 아주 형편없는 작문을 썼어.
 ALESSIO: Quindi il tuo consiglio è: fai il contrario di quello che ho fatto io. || 그러니까 누나 조언은 '내가 한 것과 반대로 해라'네요.
@@ -101,7 +101,7 @@ ALESSIO: «I» cornetti, mà. Non «le». Se sbagli così all'esame, ti bocciano
 TIZIANA: Ah, adesso mi correggi? La notte prima degli esami ti senti professore? || 아, 이제 날 고쳐 주시겠다? 시험 전날 밤이라 선생님 기분이야?
 ALESSIO: Mi sento pronto. Un po'. || 준비된 기분이야. 조금.
 SETTIMIO: Allora vai a dormire. Con il pronto in testa. È la cosa migliore. || 그럼 가서 자. 준비됐다는 생각을 머리에 담고. 그게 제일 좋아.
-GIULIA: Ah, una cosa, Franco. Lo dico qui perché lo sappiamo tutti domani. La stanza di Davide alla Piramide... la signora Bruni l'ha data a un'altra. Una specializzanda in medicina. Tempo indeterminato del papà, garanzia perfetta. || 아, 하나만, 아빠. 내일이면 다 알 테니까 여기서 말할게. 다비데 피라미데 방… 브루니 부인이 다른 사람한테 줬대. 의대 전공의한테. 아빠가 정규직이라 보증이 완벽하대.
+GIULIA: Ah, una cosa, papà. Lo dico qui, tanto domani lo sapremo tutti. La stanza di Davide alla Piramide... la signora Bruni l'ha data a un'altra. Una specializzanda in medicina. Tempo indeterminato del papà, garanzia perfetta. || 아, 하나만, 아빠. 내일이면 다 알 테니까 여기서 말할게. 다비데 피라미데 방… 브루니 부인이 다른 사람한테 줬대. 의대 전공의한테. 아빠가 정규직이라 보증이 완벽하대.
 FRANCO: Povero Davide. E adesso? || 불쌍한 다비데. 이제 어떡해?
 GIULIA: Adesso ricomincia. Ha già una lista di altre stanze. A inizio luglio ce n'è una a Ostiense. Dicono che ci saranno venti persone. || 이제 다시 시작이지. 벌써 다른 방 목록을 만들었대. 7월 초에 오스티엔세에 하나 있는데, 스무 명이 올 거래.
 ALESSIO: Venti persone per una stanza. E io mi lamento per un tema di italiano. || 방 하나에 스무 명이라. 그런데 나는 이탈리아어 작문 하나로 투덜대고 있네.
@@ -113,7 +113,7 @@ FRANCO: In bocca al lupo, Alessio! || 행운을 빈다, 알레시오!
 ALESSIO: Crepi! || 고마워요!
 
 # 장면 5 — IL GIORNO DOPO, ALLE DUE
-> 다음 날 오후 2시. 알레시오가 바로 뛰어 들어온다 || 다음 날 오후 2시. 알레시오가 바로 뛰어 들어온다
+> 다음 날 오후 2시. 알레시오가 바에 뛰어 들어온다 || 다음 날 오후 2시. 알레시오가 바에 뛰어 들어온다
 TIZIANA: Alessio! Allora? Com'è andata? Dimmi tutto! || 알레시오! 그래서? 어떻게 됐어? 다 말해 봐!
 ALESSIO: Mà, calma. Fammi respirare. Sei ore in un'aula senza aria condizionata. || 엄마, 진정해. 숨 좀 쉬자. 에어컨도 없는 교실에서 여섯 시간이었어.
 FRANCO: Siediti. Acqua fresca. Offre la casa. Allora? L'autore? Era Pirandello? || 앉아. 시원한 물. 가게에서 쏜다. 그래서? 작가는? 피란델로였어?
@@ -130,8 +130,8 @@ ALESSIO: Di lei. E della signora che fa le liste sulla lavagna. E di un bar che 
 FRANCO: Il Cantone all'esame di maturità... || 칸토네가 졸업시험에…
 ALESSIO: E alla fine ho scritto che una casa non è fatta di muri. È fatta delle persone che ci passano. E che se mandi via le persone, resta un albergo. || 그리고 마지막에 이렇게 썼어요. 집은 벽으로 만들어지는 게 아니다. 거기를 거쳐 가는 사람들로 만들어진다. 사람들을 내보내면 남는 건 호텔뿐이다.
 > 잠시 침묵 || 잠시 침묵
-TIZIANA: Alessio... Chi te l'ha insegnato a scrivere così? || 알레시오… 누가 그렇게 쓰는 걸 가르쳐 줬어?
-ALESSIO: Nessuno. L'ho sentito qui. Al bancone. Il bancone è fatto per le voci, no? || 아무도요. 여기서 들었어. 카운터에서. 카운터는 소문을 위해 있는 거라며?
+TIZIANA: Alessio... Chi ti ha insegnato a scrivere così? || 알레시오… 누가 그렇게 쓰는 걸 가르쳐 줬어?
+ALESSIO: Nessuno. L'ho sentito qui. Al bancone. Il bancone è fatto per le voci, no? || 아무도. 여기서 들었어. 카운터에서. 카운터는 소문을 위해 있는 거라며?
 SETTIMIO: Le voci, sì. Ma tu hai preso quelle vere. || 소문을 위해서지. 근데 넌 그중에 진짜를 골라냈구나.
 FRANCO: Settimio, sta piangendo? || 영감님, 우세요?
 SETTIMIO: Non piango. Mi è entrato il caffè negli occhi. || 안 울어. 커피가 눈에 들어갔어.

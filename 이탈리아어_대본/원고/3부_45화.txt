@@ -13,7 +13,7 @@
 @note 더비 날 밤, 세티미오 영감은 '지는 것까지 다 보고' 일어서다 오른쪽 무릎이 꺾였다. 일주일째 계단이 고문이다. 오늘 아침, 나디아가 병원 오전 근무를 바꿔 영감님을 모시고 가정의 모렐리 선생에게 간다. 대기실엔 이미 열네 명이 앉아 있다.
 
 # 장면 1 — LA SALA D'ATTESA
-NADIA: Quattordici persone. E l'ambulatorio ha aperto da dieci minuti. || 열네 명. 진료실 문 연 지 10분밖에 안 됐는데.
+NADIA: Quattordici persone. E l'ambulatorio è aperto da dieci minuti. || 열네 명. 진료실 문 연 지 10분밖에 안 됐는데.
 SETTIMIO: Prima c'era il dottor Ferretti. Da lui c'erano sempre tre persone. Leggeva il giornale tra un paziente e l'altro. || 예전엔 페레티 선생이 있었지. 그 양반한텐 늘 세 명뿐이었어. 환자 사이사이에 신문을 읽었다고.
 NADIA: Il dottor Ferretti è andato in pensione tre anni fa. E nessuno l'ha sostituito. I suoi pazienti li hanno divisi tra gli altri medici. La dottoressa Morelli ne ha presi seicento in più. || 페레티 선생님은 3년 전에 은퇴하셨어요. 그리고 아무도 그 자리를 안 채웠고요. 그분 환자들을 다른 의사들한테 나눠 줬어요. 모렐리 선생님이 600명을 더 맡으셨죠.
 SETTIMIO: Seicento in più? E quanti ne ha in tutto? || 600명이나 더? 그럼 다 해서 몇 명이야?
@@ -28,7 +28,7 @@ SETTIMIO: Eccomi. Piano. Non correte. Il ginocchio non corre più. || 나 여기
 MORELLI: Buongiorno, Settimio. E lei è la sua... nipote? || 안녕하세요, 세티미오 씨. 이분은… 손녀분이세요?
 NADIA: La vicina. Nadia. Del quarto piano. Lavoro all'ospedale, come mediatrice. Oggi faccio da nipote. || 이웃이에요. 나디아. 4층 사는. 병원에서 문화중재자로 일해요. 오늘은 손녀 노릇 해요.
 MORELLI: La conosco di vista. Mi ha aiutato una volta con una paziente del Bangladesh. Grazie. Allora, Settimio. Cosa succede? || 얼굴은 알아요. 방글라데시 환자 때문에 한 번 도와주셨죠. 고마워요. 그럼, 세티미오 씨. 어디가 불편하세요?
-SETTIMIO: Il ginocchio. Il destro. Domenica di una settimana fa. Mi sono alzato dalla sedia, al bar, dopo il derby. E ho sentito «crac». || 무릎이요. 오른쪽. 지지난 주 일요일에. 바에서 더비 끝나고 의자에서 일어났는데. «뚝» 소리가 났어요.
+SETTIMIO: Il ginocchio. Il destro. L'altra domenica. Mi sono alzato dalla sedia, al bar, dopo il derby. E ho sentito «crac». || 무릎이요. 오른쪽. 지지난 주 일요일에. 바에서 더비 끝나고 의자에서 일어났는데. «뚝» 소리가 났어요.
 MORELLI: Dopo il derby. Avevamo perso, vero? || 더비 끝나고요. 졌죠, 아마?
 SETTIMIO: Due a uno. Al novantesimo. Forse il ginocchio era triste anche lui. || 2대 1. 90분에. 무릎도 슬펐나 봐요.
 MORELLI: Può darsi. Mi descriva il dolore. Dove le fa male? E come? || 그럴 수도 있죠. 통증을 설명해 주세요. 어디가 아파요? 어떻게요?
@@ -39,7 +39,7 @@ MORELLI: Ha preso qualcosa per il dolore? || 진통제 드셨어요?
 SETTIMIO: Una pastiglia della signora Loredana. Bianca. Non so il nome. E il ghiaccio. E un po' di vino. Ma poco. || 로레다나 부인이 준 알약 하나. 하얀 거. 이름은 몰라요. 그리고 얼음. 그리고 와인 조금. 근데 조금만.
 MORELLI: Il vino no, Settimio. Con la pastiglia della pressione, no. || 와인은 안 돼요, 세티미오 씨. 혈압약 드시면서 안 돼요.
 SETTIMIO: Me lo dicono tutti. Il Ministero, Nadia, lei. Siete tutti contro il vino. || 다들 그 소리야. 보건부도, 나디아도, 선생도. 다들 와인 반대편이구먼.
-MORELLI: Allora. Probabilmente è il menisco. O l'artrosi che si è infiammata. Alla sua età è normale. Ma serve una visita ortopedica. E una risonanza magnetica. Le scrivo l'impegnativa. || 자. 아마 반월상 연골일 거예요. 아니면 관절염에 염증이 생겼거나. 연세에 비하면 흔한 일이에요. 근데 정형외과 진료가 필요해요. 그리고 MRI도요. 진료 의뢰서 써 드릴게요.
+MORELLI: Allora. Probabilmente è il menisco. O l'artrosi che si è infiammata. Alla sua età è normale. Ma serve una visita ortopedica. E una risonanza magnetica. Le scrivo l'impegnativa. || 자. 아마 반월상 연골일 거예요. 아니면 관절염에 염증이 생겼거나. 그 연세엔 흔한 일이에요. 근데 정형외과 진료가 필요해요. 그리고 MRI도요. 진료 의뢰서 써 드릴게요.
 NADIA: Con quale priorità, dottoressa? || 우선순위는 어떻게 써 주실 거예요, 선생님?
 MORELLI: Ecco, vede, lei lavora in ospedale. Sa come funziona. Allora. Se scrivo «P», programmabile, la visita deve essere entro centoventi giorni. Se scrivo «D», differibile, entro trenta. Se scrivo «B», breve, entro dieci. || 거 보세요, 병원에서 일하시니 아시네요. 그러니까. «P», 계획 가능으로 쓰면 120일 안에 진료해야 해요. «D», 연기 가능으로 쓰면 30일 안. «B», 단기로 쓰면 10일 안.
 SETTIMIO: Scriva «B». Dieci giorni. || «B»라고 써요. 10일.
@@ -64,7 +64,7 @@ SETTIMIO: In tutta la regione nessuno guarda un ginocchio per otto mesi. Ma il f
 OPERATRICE: Come, signore? || 네, 선생님?
 SETTIMIO: Niente, cara. Una cosa mia. || 아무것도 아니야, 아가씨. 내 얘기야.
 NADIA: Signora Marina, io lavoro in ospedale. Lo so che quando il sistema non trova posti entro i tempi della priorità, esiste un percorso di garanzia. Può metterci in lista per quello? || 마리나 씨, 저 병원에서 일해요. 우선순위 기한 안에 자리를 못 찾으면 보장 절차가 있다는 거 알아요. 거기 명단에 올려 주실 수 있어요?
-OPERATRICE: Lei è informata. Sì, posso inserire la richiesta. La azienda sanitaria dovrebbe ricontattarvi con una data entro i tempi. Ma... non le prometto niente. Ci sono tante richieste. || 잘 아시네요. 네, 신청을 넣어 드릴 수 있어요. 보건 당국에서 기한 안의 날짜로 다시 연락을 드려야 하죠. 근데… 약속은 못 드려요. 신청이 너무 많아서요.
+OPERATRICE: Lei è informata. Sì, posso inserire la richiesta. L'azienda sanitaria dovrebbe ricontattarvi con una data entro i tempi. Ma... non le prometto niente. Ci sono tante richieste. || 잘 아시네요. 네, 신청을 넣어 드릴 수 있어요. 보건 당국에서 기한 안의 날짜로 다시 연락을 드려야 하죠. 근데… 약속은 못 드려요. 신청이 너무 많아서요.
 NADIA: Lo inserisca, per favore. E intanto prenoti luglio. Così se non chiamano, almeno abbiamo luglio. || 넣어 주세요. 그리고 일단 7월로 예약해 주세요. 연락이 안 오면 적어도 7월은 있으니까요.
 OPERATRICE: Fatto. Ventidue luglio, ore otto e quaranta, Ostia. E la richiesta di garanzia è inserita. Altro? || 됐습니다. 7월 22일 오전 8시 40분, 오스티아. 그리고 보장 절차 신청도 넣었어요. 더 필요하신 거 있으세요?
 SETTIMIO: Sì. Mi dica una cosa, signorina. Lei a che ora finisce di lavorare? || 응. 하나만 말해 봐요, 아가씨. 아가씨는 몇 시에 일이 끝나요?
@@ -117,7 +117,7 @@ MORELLI: Posso. È la verità. E la verità, finché faccio il medico, la scrivo
 # 장면 6 — LE SCALE
 > 오후 1시 반, 비아 델 칸토네 7번지 계단 || 오후 1시 반, 비아 델 칸토네 7번지 계단
 NADIA: Giovedì. Al Fatebenefratelli. Sull'isola Tiberina. Gratis. La dottoressa ha telefonato. || 목요일. 파테베네프라텔리 병원. 티베리나 섬에 있는. 무료로. 선생님이 전화하셨어요.
-SETTIMIO: L'isola Tiberina? L'ospedale sull'isola? Lì sono nato quasi. Mia madre ha avuto le doglie, poi ha detto: «No, nasco a casa». E sono nato al terzo piano. || 티베리나 섬? 섬에 있는 그 병원? 나 거기서 태어날 뻔했어. 어머니가 진통이 왔는데 «아니, 집에서 낳을래» 하셨대. 그래서 3층에서 태어났지.
+SETTIMIO: L'isola Tiberina? L'ospedale sull'isola? Lì ci sono quasi nato. Mia madre ha avuto le doglie, poi ha detto: «No, partorisco a casa». E sono nato al terzo piano. || 티베리나 섬? 섬에 있는 그 병원? 나 거기서 태어날 뻔했어. 어머니가 진통이 왔는데 «아니, 집에서 낳을래» 하셨대. 그래서 3층에서 태어났지.
 NADIA: Allora giovedì torna dove doveva nascere. || 그럼 목요일엔 태어날 뻔한 곳으로 가시는 거네요.
 SETTIMIO: Ottantatré anni dopo. Con un ginocchio rotto. Che giro lungo. || 83년 뒤에. 망가진 무릎으로. 긴 여행이었구먼.
 NADIA: E la dottoressa ha detto un'altra cosa. Lei, Sor Settimio, è un «anziano fragile». Per il servizio. || 그리고 선생님이 하나 더 말씀하셨어요. 영감님은 «거동 불편 노인»이래요. 그 진료 기준으로.
@@ -127,7 +127,7 @@ SETTIMIO: Fragile... Va bene. Per il servizio, sono fragile. Per il fondo, no. P
 NADIA: Per il fondo, lei è «un paziente che sta meglio nel suo ambiente». Lo scrive la dottoressa. In un certificato. Per l'avvocata. || 펀드 앞에선 영감님은 «자기 생활 환경에서 더 잘 지내는 환자»예요. 선생님이 써 주신대요. 진단서에. 변호사님 보시라고.
 SETTIMIO: Il mio ambiente. Questo palazzo. Queste scale. Che adesso mi fanno male. Ma sono le mie scale. || 내 생활 환경. 이 건물. 이 계단. 지금은 날 아프게 하지만. 그래도 내 계단이야.
 NADIA: Le facciamo insieme. Un gradino alla volta. Come ha fatto a Ferragosto. || 같이 올라가요. 한 칸씩. 페라고스토 때처럼.
-SETTIMIO: Un gradino alla volta. Come la cooperativa. Come l'avvocata ha detto. Tutto, a Roma, si fa un gradino alla volta. Tranne il fondo. Il fondo prende l'ascensore. || 한 칸씩. 협동조합처럼. 변호사가 말한 것처럼. 로마에선 뭐든 한 칸씩이야. 펀드만 빼고. 펀드는 엘리베이터를 타지.
+SETTIMIO: Un gradino alla volta. Come la cooperativa. Come ha detto l'avvocata. Tutto, a Roma, si fa un gradino alla volta. Tranne il fondo. Il fondo prende l'ascensore. || 한 칸씩. 협동조합처럼. 변호사가 말한 것처럼. 로마에선 뭐든 한 칸씩이야. 펀드만 빼고. 펀드는 엘리베이터를 타지.
 NADIA: Ma qui l'ascensore non c'è. || 근데 여긴 엘리베이터가 없잖아요.
 SETTIMIO: Appunto. Per questo vinceremo noi. || 그러니까. 그래서 우리가 이길 거야.
 
@@ -152,13 +152,13 @@ OPERATRICE: Allora le confermo. Venticinque novembre, ore dieci e quindici, Sant
 SETTIMIO: Grazie a lei, Marina. Venga a prenderne un altro. Quando vuole. Al Cantone. Il caffè c'è. Finché c'è il Cantone. || 고마워요, 마리나. 또 마시러 와요. 언제든. 칸토네로. 커피는 있어. 칸토네가 있는 한.
 
 @points
-- 증상 설명: «Mi fa male qui, dentro», «Quando salgo le scale», «Come una pugnalata», «È gonfio», «Riesce a piegarlo?», «Mi gira la testa»(26화). 의사의 질문(«Dove le fa male? E come?»)은 차분하게, 환자의 대답은 생생하게.
+- 증상 설명: «Qui, dentro», «Quando salgo le scale», «Come una pugnalata», «È gonfio», «Riesce a piegarlo?», «Mi gira la testa»(26화). 의사의 질문(«Dove le fa male? E come?»)은 차분하게, 환자의 대답은 생생하게.
 - Lei 격식체 의료 대화: «Mi descriva il dolore», «Provi. Piano», «Le scrivo l'impegnativa», «Mi dica il codice», «Come posso aiutarla?».
 - 비용 비교: «Lo stesso medico. Lo stesso ospedale. Lo stesso ginocchio. Otto mesi di differenza. Centottanta euro di differenza.» — 반복 대구를 또박또박.
 - 날짜·기간: «entro centoventi giorni / trenta / dieci», «il ventidue luglio, ore otto e quaranta», «otto mesi e mezzo».
 - 알파벳 읽기(납세자 번호): «R-N-L-S-T-M» — 이탈리아 알파벳 명칭(erre, enne, elle, esse, ti, emme)으로.
 - 이중자음: «pugnalata»[ɲɲ], «gonfio»(홑), «menisco»(홑 sc[sk]), «impegnativa»[ɲɲ], «differibile», «programmabile», «intramoenia»(홑), «Fatebenefratelli»[ll].
-- 'gn': «pugnalata», «impegnativa», «bisogna», «ingegnere» — 이 화의 'gn'을 길게.
+- 'gn': «pugnalata», «impegnativa» — 이 화의 'gn'을 길게.
 
 @notes
 - 'medico di base' 가정의. 의사 1인당 등록 환자 상한이 있으나, 은퇴자를 대신할 의사가 없어 상한을 넘기는 일이 흔하다. 'bando andato deserto' 공모에 지원자가 없음.

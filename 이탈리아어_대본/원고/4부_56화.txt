@@ -27,7 +27,7 @@ RAHIM: Testarda. Come sua madre. A otto anni ha scritto una lettera al sindaco p
 LOREDANA: E il sindaco ha risposto? || 그래서 시장이 답장했어요?
 RAHIM: No. Ma dopo sei mesi è arrivata la panchina. Nadia dice che è stata lei. Io dico che è stato il caso. Non lo sapremo mai. || 아니요. 근데 여섯 달 뒤에 벤치가 왔어요. 나디아는 자기가 해낸 거래요. 난 우연이라고 하고. 영영 모를 거예요.
 FRANCO: Allora stasera ci prepariamo a una lettera al sindaco. || 그럼 오늘 밤엔 시장한테 보낼 편지를 각오해야겠네요.
-RAHIM: Peggio. Stasera Nadia vuole comprare il cortile. || 더 해요. 오늘 밤 나디아는 마당을 사고 싶어 해요.
+RAHIM: Peggio. Stasera Nadia vuole comprare il cortile. || 더 심해요. 오늘 밤 나디아는 마당을 사고 싶어 해요.
 > 셔터를 두드리는 소리. 나디아와 발렌티가 함께 들어온다 || 셔터를 두드리는 소리. 나디아와 발렌티가 함께 들어온다
 # 장면 2 — IL QUADERNO
 > 뒷방. 커피 머신 소리가 벽 너머로 들린다. 테이블 위에 공책 한 권, 계산기, 바 공책에서 찢은 종이들 || 뒷방. 커피 머신 소리가 벽 너머로 들린다. 테이블 위에 공책 한 권, 계산기, 바 공책에서 찢은 종이들
@@ -63,22 +63,22 @@ FRANCO: Senza raccomandazioni? A Roma? Allora è davvero una rivoluzione. || 연
 LOREDANA: Quindi il palazzo esce dal mercato. Per sempre. || 그러니까 건물이 시장에서 빠져나오는 거네. 영원히.
 NADIA: Esatto. Esce dal mercato. Come... come una casa che smette di essere un investimento e torna a essere una casa. || 맞아요. 시장에서 빠져나와요. 마치… 투자 상품이기를 그만두고 다시 집이 되는 것처럼요.
 VALENTI: A Milano ci sono cooperative così che esistono da più di cento anni. Sono sopravvissute a due guerre, al fascismo, al boom, alla crisi del duemilaotto. I soci sono i bisnipoti dei fondatori. E pagano canoni che a Milano sembrano un miracolo. || 밀라노엔 그런 협동조합이 백 년 넘게 있어요. 전쟁 두 번, 파시즘, 경제 호황, 2008년 위기를 다 버텼어요. 조합원들은 창립자들의 증손주들이에요. 그리고 밀라노에선 기적 같은 사용료를 내고 있죠.
-RAHIM: A Dacca, quando ero ragazzo, mio padre e i suoi fratelli hanno costruito una casa insieme. Tre piani. Uno per famiglia. Nessuno poteva vendere il suo piano senza gli altri. Ci sono ancora i miei cugini dentro. Sessant'anni dopo. È la stessa idea. Senza la parola italiana. || 내가 젊었을 때 다카에서, 우리 아버지랑 형제들이 집을 같이 지었어. 3층짜리. 한 층에 한 가족씩. 아무도 다른 사람들 없이 자기 층을 팔 수 없었지. 지금도 내 사촌들이 거기 살아. 60년이 지났는데. 같은 생각이야. 이탈리아 말만 없을 뿐.
+RAHIM: A Dacca, quando ero ragazzo, mio padre e i suoi fratelli hanno costruito una casa insieme. Tre piani. Uno per famiglia. Nessuno poteva vendere il suo piano senza gli altri. Ci sono ancora i miei cugini dentro. Sessant'anni dopo. È la stessa idea. Senza la parola italiana. || 내가 젊었을 때 다카에서, 우리 아버지랑 형제들이 집을 같이 지었어요. 3층짜리. 한 층에 한 가족씩. 아무도 다른 사람들 동의 없이 자기 층을 팔 수 없었죠. 지금도 내 사촌들이 거기 살아요. 60년이 지났는데. 같은 생각이에요. 이탈리아 말만 없을 뿐.
 NADIA: Papà, non me l'avevi mai raccontato. || 아빠, 그 얘기 한 번도 안 해 줬잖아요.
 RAHIM: Non me l'avevi mai chiesto. || 네가 한 번도 안 물어봤잖아.
 FRANCO: Questa frase. Quest'anno la dicono proprio tutti. || 그 말. 올해는 정말 다들 하네요.
-LOREDANA: E i soldi? Perché è bello, Nadia. È bellissimo. Ma io ho insegnato matematica alle elementari per trentacinque anni. Le cose bellissime di solito costano. || 그럼 돈은? 좋긴 해, 나디아. 정말 좋아. 근데 난 35년 동안 초등학교에서 수학도 가르쳤어. 아주 좋은 건 보통 비싸.
+LOREDANA: E i soldi? Perché è bello, Nadia. È bellissimo. Ma io ho insegnato matematica alle elementari per trentacinque anni. Le cose bellissime di solito costano. || 그럼 돈은? 좋긴 해, 나디아. 정말 좋아. 근데 난 35년 동안 초등학교에서 수학을 가르쳤어. 아주 좋은 건 보통 비싸.
 
 # 장면 4 — I NUMERI DI LOREDANA
 NADIA: I soldi. Ecco. Dottoressa, mi corregga se sbaglio. Una banca, per un'operazione così, non presta mai il cento per cento. Vuole che noi mettiamo una parte. || 돈. 자. 지점장님, 틀리면 고쳐 주세요. 은행은 이런 거래에 백 퍼센트를 빌려주지 않아요. 우리가 일부를 내길 원하죠.
 VALENTI: Corretto. Di solito tra il venti e il trenta per cento. Più è alto, più la banca è tranquilla. E più il tasso è basso. || 맞아요. 보통 20에서 30퍼센트 사이. 높을수록 은행이 안심하고요. 금리도 낮아지고요.
 FRANCO: E il tasso, adesso, com'è? Dopo tutto quello che hanno fatto in Europa? || 금리는 요즘 어때요? 유럽에서 그 난리를 친 다음에?
 VALENTI: Più basso di due anni fa. Più alto di cinque anni fa. Come sempre: dipende da quando sei nato. || 2년 전보단 낮고. 5년 전보단 높고. 늘 그렇듯이, 언제 태어났느냐에 달렸죠.
-LOREDANA: Facciamo un'ipotesi. Prendo il foglio. Diciamo che il fondo, a marzo, accetta tre milioni e mezzo. Più le tasse, il notaio, i lavori urgenti... diciamo quattro milioni in tutto. Il trenta per cento fa... un milione e duecentomila. || 가정을 해 보자. 종이 좀 줘. 3월에 펀드가 350만에 응한다고 치자. 거기에 세금, 공증인, 급한 공사… 다 합쳐서 400만이라고 치자. 30퍼센트면… 120만.
+LOREDANA: Facciamo un'ipotesi. Prendo il foglio. Diciamo che il fondo, a marzo, accetta tre milioni e mezzo. Più le tasse, il notaio, i lavori urgenti... diciamo quattro milioni in tutto. Il trenta per cento fa... un milione e duecentomila. || 가정을 해 보자. 종이 꺼낼게. 3월에 펀드가 350만에 응한다고 치자. 거기에 세금, 공증인, 급한 공사… 다 합쳐서 400만이라고 치자. 30퍼센트면… 120만.
 FRANCO: Un milione e duecentomila. Abbiamo un milione e duecentomila? || 120만. 우리한테 120만이 있어요?
 LOREDANA: Io ho quarantamila euro. Te l'ho detto a settembre. Erano per il funerale, per il posto accanto a Gianni e per Nerone. Il funerale può aspettare. Gianni pure. Nerone no, ma lui mangia poco. || 나는 4만 유로 있어. 9월에 말했잖아. 장례식이랑 잔니 옆자리랑 네로네 몫이었지. 장례식은 기다려도 돼. 잔니도. 네로네는 안 되지만, 걔는 조금 먹어.
 FRANCO: Loredana, no. Il tuo funerale no. Non posso accettarlo. || 로레다나, 안 돼요. 장례식 돈은 안 돼요. 받을 수 없어요.
-LOREDANA: Non sei tu che accetti. È la cooperativa. E io, da morta, preferisco un palazzo salvato che una lapide di marmo. Gianni sarebbe d'accordo. Anche lui odiava il marmo. Diceva che è freddo. || 받는 건 네가 아니야. 협동조합이지. 그리고 난 죽어서 대리석 묘비보다 지켜 낸 건물이 더 좋아. 잔니도 동의할 거야. 그 사람도 대리석 싫어했어. 차갑다고.
+LOREDANA: Non sei tu che accetti. È la cooperativa. E io, da morta, preferisco un palazzo salvato a una lapide di marmo. Gianni sarebbe d'accordo. Anche lui odiava il marmo. Diceva che è freddo. || 받는 건 네가 아니야. 협동조합이지. 그리고 난 죽어서 대리석 묘비보다 지켜 낸 건물이 더 좋아. 잔니도 동의할 거야. 그 사람도 대리석 싫어했어. 차갑다고.
 NADIA: Sor Settimio settemila. Io quattromila. Luca e Matteo hanno detto quindicimila, dopo l'unione civile. Elisa e Marco diecimila, forse. Franco... || 세티미오 영감님 7천. 저 4천. 루카랑 마테오는 시민 결합 끝나면 1만 5천이래요. 엘리사랑 마르코는 1만, 어쩌면. 프랑코 씨는…
 FRANCO: Io ho il bar. E un conto in banca che la qui presente conosce meglio di me. || 난 바가 있지. 그리고 여기 계신 분이 나보다 더 잘 아는 계좌 하나.
 VALENTI: Quindicimila, più o meno. Mi scusi la franchezza. || 1만 5천 정도요. 솔직하게 말해서 죄송해요.
@@ -128,7 +128,7 @@ RAHIM: Il secondo è domani. Domani è un altro giorno. Lo dite anche voi italia
 LOREDANA: «Via col vento». Lo diceva Rossella O'Hara. L'ho visto con Gianni undici volte. || «바람과 함께 사라지다». 스칼렛 오하라가 한 말이죠. 잔니랑 열한 번 봤어요.
 FRANCO: Allora... sì. Il primo pilone. Sì. Ma a una condizione. || 그럼… 좋아요. 첫 번째 기둥. 좋아요. 근데 조건이 하나 있어요.
 NADIA: Quale? || 뭔데요?
-FRANCO: Che il primo mattone lo compro io. Il numero uno. Con i soldi della mancia di dicembre. E che sul mattone c'è scritto «Anna». || 첫 번째 벽돌은 내가 사는 거. 1번. 12월 팁으로. 그리고 그 벽돌엔 «안나»라고 쓰는 거.
+FRANCO: Che il primo mattone lo compri io. Il numero uno. Con i soldi della mancia di dicembre. E che sul mattone ci sia scritto «Anna». || 첫 번째 벽돌은 내가 사는 거. 1번. 12월 팁으로. 그리고 그 벽돌엔 «안나»라고 쓰는 거.
 NADIA: ... Va bene. Il mattone numero uno. «Anna». || … 좋아요. 벽돌 1번. «안나».
 VALENTI: Io compro il numero due. A titolo personale. Non come banca. La banca non può. Valenti sì. E mia madre il tre. Così finalmente capisce di cosa parlava la mia tesi. || 전 2번을 살게요. 개인 자격으로. 은행으로서가 아니라. 은행은 못 해요. 발렌티는 할 수 있죠. 그리고 우리 엄마가 3번. 그래야 드디어 제 논문이 무슨 얘기였는지 아시겠죠.
 LOREDANA: Il quattro è mio. E il cinque è di Settimio. Lo so già. Non gliel'ho chiesto, ma lo so. In questo palazzo... || 4번은 내 거. 그리고 5번은 세티미오 씨 거. 이미 알아. 안 물어봤지만 알아. 이 건물에선…
@@ -138,11 +138,11 @@ NADIA: ...nessuno sa niente e tutti sanno tutto. Allora. Mille mattoni. Meno cin
 > 밤 11시 10분. 마르모라타 거리. 나디아가 아버지를 버스 정류장까지 바래다준다. 가로등 아래 둘의 입김 || 밤 11시 10분. 마르모라타 거리. 나디아가 아버지를 버스 정류장까지 바래다준다. 가로등 아래 둘의 입김
 RAHIM: Il settantacinque passa tra sei minuti. Dice l'app. Io non ci credo, ma dice così. || 75번 버스가 6분 뒤에 온대. 앱이 그래. 난 안 믿지만, 그렇대.
 NADIA: Papà... sono stata ridicola? Stasera? Con i mattoni? || 아빠… 나 우스웠어? 오늘 밤에? 벽돌 얘기로?
-RAHIM: Ridicola? Franco ha smesso di ridere. Una direttrice di banca ha comprato un mattone. Una maestra in pensione ha dato i soldi del suo funerale. Tu chiami questo ridicolo? || 우스웠냐고? 프랑코가 웃음을 그쳤어. 은행 지점장이 벽돌을 한 장 샀고. 은퇴한 선생님이 장례식 돈을 내놨어. 그걸 우습다고 하니?
+RAHIM: Ridicola? Franco ha smesso di ridere. Una direttrice di banca ha comprato un mattone. Una maestra in pensione ha dato i soldi del suo funerale. E questo lo chiami ridicolo? || 우스웠냐고? 프랑코가 웃음을 그쳤어. 은행 지점장이 벽돌을 한 장 샀고. 은퇴한 선생님이 장례식 돈을 내놨어. 그걸 우습다고 하니?
 NADIA: Non la banca. Valenti. A titolo personale. || 은행 말고. 발렌티 씨. 개인 자격으로.
 RAHIM: Le banche sono fatte di persone. Come i palazzi. L'hai detto tu. Più o meno. || 은행도 사람으로 만들어져. 건물처럼. 네가 그랬잖아. 대충.
 NADIA: Ho paura, papà. Se non ce la facciamo, ho fatto sperare tutti. E poi li ho delusi. Samir per primo. || 무서워, 아빠. 못 해내면 모두한테 희망만 준 거잖아. 그러고는 실망시키고. 사미르부터.
-RAHIM: Nel millenovecentoottantacinque io ho lasciato Dacca con due valigie e il diploma di ingegnere. Tutti mi dicevano: «In Italia non ce la farai». Avevano ragione, in un certo senso. Non ho mai fatto l'ingegnere qui. || 1985년에 난 가방 두 개랑 엔지니어 학위 하나 들고 다카를 떠났어. 다들 그랬지. «이탈리아에선 못 해낼 거다». 어떤 의미에선 그 사람들 말이 맞았어. 여기선 한 번도 엔지니어로 일하지 못했으니까.
+RAHIM: Nel millenovecentottantacinque io ho lasciato Dacca con due valigie e il diploma di ingegnere. Tutti mi dicevano: «In Italia non ce la farai». Avevano ragione, in un certo senso. Non ho mai fatto l'ingegnere qui. || 1985년에 난 가방 두 개랑 엔지니어 학위 하나 들고 다카를 떠났어. 다들 그랬지. «이탈리아에선 못 해낼 거다». 어떤 의미에선 그 사람들 말이 맞았어. 여기선 한 번도 엔지니어로 일하지 못했으니까.
 NADIA: Papà... || 아빠…
 RAHIM: Ma ho fatto te. E il negozio. E Samir, in parte. Il ponte non è arrivato dove volevo. È arrivato da un'altra parte. Ma è arrivato. Non tutti i progetti finiscono come il disegno. Ma senza disegno non comincia niente. || 근데 널 키웠지. 그리고 가게도. 그리고 사미르도, 어느 정도는. 다리가 내가 원한 데까지 가진 못했어. 다른 데로 갔지. 근데 건너가긴 했어. 모든 설계가 그림대로 끝나는 건 아니야. 근데 그림이 없으면 아무것도 시작 안 돼.
 NADIA: Il quaderno è il disegno. || 공책이 그림이구나.

@@ -11,7 +11,7 @@
 @cast RICCARDO | 시모네 수리점 견습생, 트럭 운전, 21세
 @cast SIMONE | 1층 스쿠터·자전거 수리공, 31세
 @cast NADIA | 4층 이웃, 협동조합 부이사장, 40세
-@note 지붕 공사는 5월 22일 금요일 오후 5시에 끝났다. '대략' 없이. 페라로는 약속을 지켰다. 그다음 날 아침, 다비데가 이사한다. 오스티엔세의 방 셋 셰어하우스에서 테스타초 4층, 지난 성탄절에 세상을 떠난 교수가 살던 집으로. 상자 열한 개, 전자 드럼 하나, 할머니의 빨간 털실 속옷 한 벌. 트럭은 또다시 'ATAC 기사 친구의 처남' 것. 운전은 리카르도.
+@note 지붕 공사는 5월 22일 금요일 오후 5시에 끝났다. '대략' 없이. 페라로는 약속을 지켰다. 그다음 날 아침, 다비데가 이사한다. 오스티엔세의 방 셋 셰어하우스에서 테스타초 4층, 재작년 성탄절에 세상을 떠난 교수가 살던 집으로. 상자 열한 개, 전자 드럼 하나, 할머니의 빨간 털실 속옷 한 벌. 트럭은 또다시 'ATAC 기사 친구의 처남' 것. 운전은 리카르도.
 
 # 장면 1 — LE REGOLE DI GIACOMO
 > 오전 8시. 오스티엔세 비아 조반니 다 엠폴리 4층. 다비데의 방은 상자로 가득하다. 자코모가 냉장고 문에 붙은 규칙표를 떼어 든다 || 오전 8시. 오스티엔세 비아 조반니 다 엠폴리 4층. 다비데의 방은 상자로 가득하다. 자코모가 냉장고 문에 붙은 규칙표를 떼어 든다
@@ -23,7 +23,7 @@ GIACOMO: Quella sì. Domani è domenica. Ivan cucina lo stesso. Ha detto: «Davi
 DAVIDE: Vengo. Con il tram. E porto il dolce. La crostata di Pina. Con le visciole. || 갈게. 트램 타고. 그리고 디저트 가져갈게. 피나 할머니 크로스타타. 비숄라 넣은 거.
 GIACOMO: E la cauzione. Novecento euro. Ottavi me l'ha data ieri. In contanti. Come a luglio. Ma con la ricevuta. Da quando abbiamo registrato il contratto, fa le ricevute. Anche per il caffè. || 그리고 보증금. 900유로. 오타비 씨가 어제 줬어. 현금으로. 7월처럼. 근데 영수증이랑 같이. 계약 신고한 뒤로는 영수증을 써. 커피까지.
 DAVIDE: Ottavi con le ricevute. È una conversione. Come Castellani. || 영수증 쓰는 오타비 씨. 회개했네. 카스텔라니처럼.
-GIACOMO: Davide. Una cosa. Prima che arrivi il furgone. Mi dispiace che te ne vai. Davvero. Eri il peggior coinquilino della mia vita. Ma anche il più simpatico. || 다비데. 하나만. 트럭 오기 전에. 너 가는 거 아쉬워. 진짜로. 내 인생 최악의 룸메이트였어. 근데 제일 재밌기도 했고.
+GIACOMO: Davide. Una cosa. Prima che arrivi il furgone. Mi dispiace che te ne vada. Davvero. Eri il peggior coinquilino della mia vita. Ma anche il più simpatico. || 다비데. 하나만. 트럭 오기 전에. 너 가는 거 아쉬워. 진짜로. 내 인생 최악의 룸메이트였어. 근데 제일 재밌기도 했고.
 DAVIDE: Grazie, Giacomo. Tu sei stato il migliore. E il più noioso. Il tuo file delle regole mi ha insegnato a leggere i regolamenti. Senza di te non avrei capito lo statuto della cooperativa. || 고마워, 자코모. 넌 최고였어. 그리고 제일 지루했고. 네 규칙 파일 덕분에 규정 읽는 법을 배웠어. 너 아니었으면 협동조합 정관도 이해 못 했을 거야.
 GIACOMO: Allora ti faccio un ultimo regalo. Regola numero quattordici. La scrivo adesso. In verde. «Chi se ne va, torna la domenica». || 그럼 마지막 선물 하나 줄게. 14번 규칙. 지금 쓸게. 초록색으로. «떠난 사람은 일요일에 돌아온다».
 DAVIDE: Quattordici regole. Come i soci della cooperativa. Prima di Pina. || 규칙 열넷. 피나 할머니 오기 전 협동조합 조합원 수처럼.
@@ -43,7 +43,7 @@ RICCARDO: Ti porto in una casa migliore. Con un terrazzino. E senza regole. || �
 DAVIDE: Senza regole? Al Cantone? Ci sono il regolamento del bucato, l'orario del silenzio, il turno delle scale, il pedale della batteria dopo le dieci, e Loredana. Loredana vale dodici regole da sola. || 규칙이 없다고? 칸토네에? 빨래 규정, 정숙 시간, 계단 청소 당번, 열 시 이후 드럼 페달, 그리고 로레다나 씨가 있어. 로레다나 씨 혼자 규칙 열두 개야.
 GIACOMO: Allora ti troverai bene. Sei abituato. || 그럼 잘 지내겠네. 익숙하잖아.
 DAVIDE: Giacomo, vieni anche tu? A Testaccio? Per vedere la casa? || 자코모, 너도 올래? 테스타초에? 집 구경하러?
-GIACOMO: No. Io sabato pulisco. Il tuo bagno. Domenica arriva il nuovo coinquilino. Una studentessa di Bari. Le ho già mandato le regole. Tutte e quattordici. Ha risposto con un pollice. || 아니. 난 토요일엔 청소해. 네 욕실. 일요일에 새 룸메이트 와. 바리에서 온 여대생. 벌써 규칙 보냈어. 열네 개 전부. 엄지 이모티콘으로 답하더라.
+GIACOMO: No. Io il sabato pulisco. Il tuo bagno. Domenica arriva il nuovo coinquilino. Una studentessa di Bari. Le ho già mandato le regole. Tutte e quattordici. Ha risposto con un pollice. || 아니. 난 토요일엔 청소해. 네 욕실. 일요일에 새 룸메이트 와. 바리에서 온 여대생. 벌써 규칙 보냈어. 열네 개 전부. 엄지 이모티콘으로 답하더라.
 RICCARDO: Un pollice. Brutto segno. Vuol dire che non le ha lette. || 엄지 하나. 안 좋은 신호예요. 안 읽었다는 뜻이에요.
 GIACOMO: Lo so. Ma ha un contratto registrato. Al catasto. Con la cedolare secca. È più di quanto avesse Davide a luglio. || 알아. 근데 신고된 계약서가 있어. 등기소에. 단일세율로. 다비데가 7월에 가졌던 것보다 많지.
 DAVIDE: A luglio avevo un divano, una scrittura privata e novecento euro in una busta. Adesso ho un contratto con una cooperativa. E una quota. Due quote, a rate. || 7월엔 소파 하나, 사문서 하나, 봉투에 든 900유로가 다였지. 이젠 협동조합이랑 계약서가 있어. 그리고 지분. 지분 두 개, 할부로.
@@ -89,7 +89,7 @@ NADIA: È murata. Non si può portare via. Il professore l'aveva fatta fare nel 
 DAVIDE: ... Lei l'ha trovato. || … 누나가 발견했구나.
 NADIA: Io l'ho trovato. Samir non lo sa. Non gliel'ho mai detto. Il professore gli insegnava le parole latine. Sulle scale. «Inquilino. Da incolere. Abitare dentro». Samir pensa di averlo letto in un dizionario. || 내가 발견했어. 사미르는 몰라. 한 번도 말 안 했어. 교수님이 계단에서 사미르한테 라틴어 단어를 가르쳐 주셨거든. «inquilino. incolere에서. 안에 산다». 사미르는 사전에서 읽은 줄 알아.
 SIMONE: Nadia... || 누나…
-NADIA: Va bene. Era tanto tempo fa. Due anni. Davide, guarda. In fondo alla libreria. Nell'ultimo ripiano. C'è una busta. L'ho vista quando ho pulito per te. Non l'ho aperta. C'è scritto: «Per chi abiterà qui dopo di me». || 괜찮아. 오래전 일이야. 2년. 다비데, 봐. 책장 맨 끝에. 맨 아래 칸에. 봉투가 하나 있어. 너 오기 전에 청소하다 봤어. 안 열었어. 이렇게 써 있어. «내 다음에 여기 살 사람에게».
+NADIA: Va bene. Era tanto tempo fa. Due anni. Davide, guarda. In fondo alla libreria. Nell'ultimo ripiano. C'è una busta. L'ho vista quando ho pulito per te. Non l'ho aperta. C'è scritto: «Per chi abiterà qui dopo di me». || 괜찮아. 오래전 일이야. 2년. 다비데, 봐. 책장 맨 끝에. 맨 아래 칸에. 봉투가 하나 있어. 너 오기 전에 청소하다 봤어. 안 열었어. 이렇게 쓰여 있어. «내 다음에 여기 살 사람에게».
 > 다비데가 봉투를 연다. 손글씨 한 장 || 다비데가 봉투를 연다. 손글씨 한 장
 DAVIDE: «Caro inquilino che verrai. Tre cose. Uno: la finestra del bagno si apre tirando su, non spingendo. Due: il terzo gradino del terrazzino scricchiola; non è rotto, canta. Tre: in questa casa ho letto per quarant'anni. Leggi anche tu. Il mondo è più grande di quattro piani, ma quattro piani bastano per leggerlo tutto. Prof. Giulio Ferrandi». || «앞으로 올 세입자에게. 세 가지. 하나: 욕실 창문은 미는 게 아니라 위로 당겨서 연다. 둘: 테라스 세 번째 계단은 삐걱댄다. 부서진 게 아니라 노래하는 거다. 셋: 난 이 집에서 40년 동안 책을 읽었다. 너도 읽어라. 세상은 4층보다 크지만, 그걸 다 읽는 데는 4층이면 충분하다. 줄리오 페란디 교수».
 RICCARDO: «Il terzo gradino non è rotto, canta». || «세 번째 계단은 부서진 게 아니라 노래한다».
@@ -115,7 +115,7 @@ GIACOMO: Bene. Io vado. Ivan aspetta. Domani alle otto. Con la crostata. Regola 
 DAVIDE: Giacomo. Aspetta. Prima di andare. Prendi un caffè. Dal pacchetto aperto. Così lo finiamo e la regola sei è salva. || 자코모. 잠깐. 가기 전에. 커피 한잔해. 뜯은 봉지로. 그럼 다 마셔서 6번 규칙이 지켜지잖아.
 GIACOMO: Il primo caffè nella casa nuova. Lo prendo. Ma con la ricevuta. || 새집 첫 커피. 마실게. 근데 영수증이랑 같이.
 RICCARDO: Ve lo faccio io! La moka è nello scatolone uno! Cucina! L'ho portato io! So dov'è! || 제가 끓일게요! 모카포트는 1번 상자에 있어요! 부엌! 제가 날랐어요! 어딨는지 알아요!
-SIMONE: Allora fallo. E dopo smonti lo scatolone. Il cartone va nel bidone giallo. Non nel cortile. Lo dice Loredana. || 그럼 끓여. 그리고 나서 상자 접어. 골판지는 노란 통에. 안뜰 말고. 로레다나 씨 말씀이야.
+SIMONE: Allora fallo. E dopo smonti lo scatolone. Il cartone va nel bidone giallo. Non nel cortile. Lo dice Loredana. || 그럼 끓여. 그러고 나서 상자 접어. 골판지는 노란 통에. 안뜰 말고. 로레다나 씨 말씀이야.
 DAVIDE: Il primo giorno e ho già una regola di Loredana. Il cartone nel bidone giallo. La scrivo. Sulla porta del frigo. Come a Ostiense. || 첫날인데 벌써 로레다나 씨 규칙이 하나 생겼네요. 골판지는 노란 통. 적어 둘게요. 냉장고 문에. 오스티엔세처럼.
 GIACOMO: Vedi? Le regole ti seguono. Sono come i gatti. Ti trovano sempre. || 봐? 규칙이 널 따라다녀. 고양이 같은 거야. 늘 너를 찾아내.
 
@@ -154,7 +154,7 @@ NADIA: (dal muro) Dille anche delle mutande! Quelle rosse! Le ho viste nello sca
 DAVIDE: Nonna, la vicina dice che le mutande di lana sono arrivate. Intatte. Sono già al loro posto. Sul termosifone. A maggio. Per sicurezza. || 할머니, 이웃이 털실 속옷 무사히 도착했대요. 멀쩡하게. 벌써 제자리에 있어요. 라디에이터 위에. 5월에. 만일을 위해.
 > 할머니가 뭐라고 길게 말한다. 다비데가 웃는다 || 할머니가 뭐라고 길게 말한다. 다비데가 웃는다
 NADIA: (dal muro) Cosa ha detto? || (벽 너머로) 뭐라셔?
-DAVIDE: Ha detto: «Brava la vicina. Sposatela». || «그 이웃 착하구나. 결혼해라» 그러셔요.
+DAVIDE: Ha detto: «Brava la vicina. Sposatela». || «그 이웃 착하구나. 결혼해라» 그러셨어요.
 NADIA: (dal muro) Dille che ho quarant'anni, un figlio di quattordici, un esame di latino e la vicepresidenza di una cooperativa. Non ho tempo per sposarmi. Ma la ringrazio. || (벽 너머로) 나 마흔 살이고, 열네 살 아들 있고, 라틴어 시험 있고, 협동조합 부이사장이라고 전해. 결혼할 시간 없어. 근데 감사하다고.
 DAVIDE: Nonna, la vicina ringrazia. Ma è impegnata. Con la cooperativa. ... Sì, nonna. La cooperativa è come un marito. Ma con più riunioni. || 할머니, 이웃이 감사하대요. 근데 바쁘대요. 협동조합 때문에. … 네, 할머니. 협동조합은 남편 같은 거예요. 회의가 더 많을 뿐.
 > 벽 너머에서 두 번의 노크 || 벽 너머에서 두 번의 노크

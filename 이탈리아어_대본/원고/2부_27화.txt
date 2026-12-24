@@ -32,7 +32,7 @@ SIMONE: Buongiorno! Che succede? Giulia, sembri una che ha perso il treno. || �
 GIULIA: Ho perso la metro. Tutta. Per tutto il giorno. E alle dieci devo essere all'Eur. || 지하철을 놓쳤어. 통째로. 하루 종일. 근데 열 시까지 에우르에 가야 돼.
 SIMONE: All'Eur? E io alle dieci devo consegnare un motorino all'Eur! In viale Europa. A un cliente. || 에우르? 나도 열 시까지 에우르에 스쿠터 배달해야 돼! 비알레 에우로파에. 손님한테.
 FRANCO: Ecco! Il destino! Simone, la porti tu. || 그거 봐! 운명이야! 시모네, 네가 데려다줘.
-SIMONE: Sul motorino del cliente? No, quello lo devo guidare io. Ma posso prendere il mio. La Vespa. Lei viene con me, e il cliente... || 손님 스쿠터에? 아니, 그건 내가 몰고 가야 돼. 근데 내 거 타면 돼. 베스파. 줄리아가 나랑 타고, 손님 건…
+SIMONE: Sul motorino del cliente? No, quello lo devo guidare io. Ma posso prendere il mio. La Vespa. Lei viene con me, e il cliente... || 손님 스쿠터에요? 아뇨, 그건 제가 몰고 가야 돼요. 근데 제 거 타면 돼요. 베스파. 줄리아가 저랑 타고, 손님 건…
 GIULIA: Due motorini e due persone. Tu ne guidi uno. Chi guida l'altro? || 스쿠터 두 대에 사람 둘. 네가 한 대 몰고. 다른 건 누가 몰아?
 SIMONE: Tu sai guidare il motorino? || 너 스쿠터 탈 줄 알아?
 GIULIA: Ho la patente. Ma non guido un motorino dal liceo. E con la gonna... || 면허는 있어. 근데 고등학교 이후로 스쿠터 안 몰아 봤어. 그리고 치마 입고…
@@ -92,12 +92,12 @@ GIULIA: Tu hai mai pensato di andare via da Roma? Di lavorare da un'altra parte?
 SIMONE: Io? Mai. Io sono di Torpignattara. Mio nonno era meccanico, mio padre era meccanico. Io sono meccanico. Il motorino è romano. Dove vado? || 나? 한 번도. 난 토르피냐타라 출신이야. 할아버지도 수리공, 아빠도 수리공. 나도 수리공. 스쿠터는 로마 거야. 어딜 가?
 GIULIA: E se qualcuno ti offrisse il doppio? A Berlino, per esempio? || 근데 누가 두 배를 준다고 하면? 예를 들어 베를린에서?
 SIMONE: A Berlino? Ah. Ecco. È questa la storia lunga? || 베를린? 아. 그렇구나. 이게 그 긴 얘기야?
-GIULIA: Non dirlo a nessuno. Mio padre non lo sa. Il nove luglio ho fatto il colloquio. È andato bene. Molto bene. Aspetto la risposta. || 아무한테도 말하지 마. 아빠는 몰라. 7월 9일에 면접 봤어. 잘 됐어. 아주 잘. 답을 기다리는 중이야.
+GIULIA: Non dirlo a nessuno. Mio padre non lo sa. Il nove luglio ho fatto il colloquio. È andato bene. Molto bene. Aspetto la risposta. || 아무한테도 말하지 마. 아빠는 몰라. 7월 9일에 면접 봤어. 잘됐어. 아주 잘. 답을 기다리는 중이야.
 SIMONE: E tu? Cosa vuoi tu? || 그래서 넌? 넌 뭘 원하는데?
 GIULIA: Non lo so. Ogni giorno una risposta diversa. Ieri volevo partire. Stamattina, con lo sciopero, volevo partire di più. || 모르겠어. 매일 답이 달라. 어제는 떠나고 싶었어. 오늘 아침엔 파업 때문에 더 떠나고 싶었고.
 SIMONE: E adesso? Sulla Vespa, sul ponte, con il Tevere sotto? || 지금은? 베스파 위, 다리 위, 밑엔 테베레강이 흐르는데?
 GIULIA: Adesso... adesso è bello. Non lo so perché. È tutto bloccato, sono in ritardo, ho la gonna sporca. Ma è bello. || 지금은… 지금은 좋아. 왜인지 모르겠어. 다 막혀 있고, 늦었고, 치마는 더러워졌는데. 근데 좋아.
-SIMONE: È Roma. Ti fa arrabbiare tutto il giorno. Poi ti mette un tramonto. O un ponte. E tu la perdoni. || 그게 로마야. 하루 종일 화나게 하다가, 노을 하나 보여 주지. 아니면 다리 하나. 그럼 용서하게 돼.
+SIMONE: È Roma. Ti fa arrabbiare tutto il giorno. Poi ti regala un tramonto. O un ponte. E tu la perdoni. || 그게 로마야. 하루 종일 화나게 하다가, 노을 하나 보여 주지. 아니면 다리 하나. 그럼 용서하게 돼.
 GIULIA: Non è un tramonto. Sono le nove e mezza di mattina. || 노을 아니야. 아침 아홉 시 반이야.
 SIMONE: Anche la mattina funziona. Guarda il fiume. || 아침에도 통해. 강을 봐.
 GIULIA: Hai ragione. Funziona. Maledetta. || 맞아. 통하네. 망할 도시.
@@ -111,7 +111,7 @@ GIULIA: Oddio! Tienilo! Come sono i capelli? || 세상에! 이거 가져가! 머
 SIMONE: Sinceramente? Come quelli di Riccardo dopo il casco. Ma vai così. Sei bellissima lo stesso. || 솔직히? 헬멧 벗은 리카르도 머리 같아. 근데 그냥 가. 그래도 예뻐.
 GIULIA: ... Grazie. Davvero. Per tutto. || … 고마워. 정말로. 전부 다.
 SIMONE: Vai! E chiamami dopo. Ti riporto io a Testaccio. Alle cinque, quando ripartono i mezzi, non ti voglio vedere in fila a Termini. || 가! 그리고 끝나면 전화해. 테스타초까지 데려다줄게. 다섯 시에 대중교통 다시 다녀도 테르미니에서 줄 서 있는 건 보기 싫어.
-GIULIA: E il tuo cliente? Il motorino? || 너 손님은? 스쿠터는?
+GIULIA: E il tuo cliente? Il motorino? || 네 손님은? 스쿠터는?
 SIMONE: Lo chiamo. Gli racconto la verità: «Ho salvato una presentazione». Se è romano, capisce. || 전화할게. 사실대로 말하지 뭐. «발표 하나를 구했다». 로마 사람이면 이해할 거야.
 GIULIA: E se è di Milano? || 밀라노 사람이면?
 SIMONE: Allora gli offro il caffè gratis per un mese. Da tuo padre. || 그럼 한 달 공짜 커피를 주지 뭐. 너희 아빠 가게에서.

@@ -15,7 +15,7 @@
 
 # 장면 1 — SUL TRAM
 > 오후 2시 15분. 넷이 테스타초에서 트램을 타고 프라티로 간다. 창밖으로 테베레강 || 오후 2시 15분. 넷이 테스타초에서 트램을 타고 프라티로 간다. 창밖으로 테베레강
-ELISA: Ho preso mezza giornata di permesso. La titolare della farmacia mi ha chiesto perché. Le ho detto: «Fondo una cooperativa». Ha pensato che scherzavo. || 반차 냈어요. 약국 사장님이 왜냐고 묻더라고요. «협동조합 세우러 가요» 했더니. 농담하는 줄 알았대요.
+ELISA: Ho preso mezza giornata di permesso. La titolare della farmacia mi ha chiesto perché. Le ho detto: «Fondo una cooperativa». Ha pensato che scherzassi. || 반차 냈어요. 약국 사장님이 왜냐고 묻더라고요. «협동조합 세우러 가요» 했더니. 농담하는 줄 알았대요.
 FRANCO: Io ho lasciato il bar a Tiziana. Con un biglietto: «Se arriva Castellani, digli che sono dal notaio. Così si preoccupa». || 난 바를 티치아나한테 맡겼어. 쪽지 써 놓고. «카스텔라니 오면 나 공증인한테 갔다고 해. 걱정하게».
 LOREDANA: Franco, sei diventato perfido. Mi piace. || 프랑코, 너 못돼졌다. 마음에 들어.
 NADIA: Ho portato tutto. Lo statuto con le correzioni di Loredana. Le fotocopie dei documenti. La delega di Luca. E un panino. Per Franco. Quando è nervoso ha fame. || 다 챙겨 왔어요. 로레다나 씨가 고친 정관. 서류 사본. 루카 위임장. 그리고 파니노 하나. 프랑코 씨 거요. 긴장하면 배고파하시잖아요.
@@ -64,12 +64,12 @@ ELISA: Ma nemmeno il fondo. Nemmeno il prossimo Castellani. Nessuno. || 근데 �
 LOREDANA: È come piantare un albero sapendo che non ti siederai mai alla sua ombra. Lo dice un proverbio greco. Lo scrivevo alla lavagna l'ultimo giorno di scuola. || 그늘에 앉지 못할 걸 알면서 나무를 심는 거랑 같네. 그리스 속담이야. 학년 마지막 날 칠판에 쓰곤 했지.
 BENEDETTI: Bellissimo. Se vuole, lo metto nel preambolo. Gli statuti di solito sono noiosi. Questo, almeno, avrà una prima riga bella. || 아름답네요. 원하시면 전문에 넣을게요. 정관은 보통 지루하잖아요. 이건 적어도 첫 줄은 아름답겠네요.
 NADIA: È la cosa che preferisco di tutto lo statuto. È l'articolo che ci protegge da noi stessi. || 정관 전체에서 제일 좋아하는 부분이에요. 우리 자신으로부터 우리를 지켜 주는 조항이죠.
-BENEDETTI: Ben detto. Le persone cambiano. I nipoti cambiano. Gli articoli restano. Articolo nove: le quote. Ogni socio sottoscrive una quota di duecentocinquanta euro. È il minimo. Poi c'è il prestito sociale, i soci sovventori, i finanziamenti. Ma per nascere bastano cinque persone e milleduecentocinquanta euro. || 좋은 말씀이네요. 사람은 변하죠. 손주들은 변하고요. 조항은 남아요. 제9조, 출자금. 조합원마다 250유로를 출자해요. 최소 금액이에요. 그다음엔 조합원 대여금, 후원 조합원, 자금 조달이 있고요. 근데 태어나는 데는 다섯 명이랑 1250유로면 충분해요.
+BENEDETTI: Ben detto. Le persone cambiano. I nipoti cambiano. Gli articoli restano. Articolo nove: le quote. Ogni socio sottoscrive una quota di duecentocinquanta euro. È il minimo. Poi ci sono il prestito sociale, i soci sovventori, i finanziamenti. Ma per nascere bastano cinque persone e milleduecentocinquanta euro. || 좋은 말씀이네요. 사람은 변하죠. 손주들은 변하고요. 조항은 남아요. 제9조, 출자금. 조합원마다 250유로를 출자해요. 최소 금액이에요. 그다음엔 조합원 대여금, 후원 조합원, 자금 조달이 있고요. 근데 태어나는 데는 다섯 명이랑 1250유로면 충분해요.
 FRANCO: Milleduecentocinquanta euro per nascere. Meno di un mese di affitto del bar. || 태어나는 데 1250유로. 바 월세 한 달 치도 안 되네.
 BENEDETTI: Più il mio onorario. Ma quello lo dividete in cinque. E vi ho fatto lo sconto. La dottoressa Valenti mi ha detto che siete «scomodi». A me la gente scomoda piace. È più interessante. || 거기에 제 수수료요. 그건 다섯이서 나누시고요. 할인도 해 드렸어요. 발렌티 지점장이 여러분이 «골치 아픈 사람들»이라고 하더라고요. 전 골치 아픈 사람들이 좋아요. 더 재밌거든요.
 FRANCO: Dottore, una domanda pratica. Il canone. Quanto pagheremo? Più di adesso? Meno? || 공증인님, 실질적인 질문 하나요. 사용료요. 얼마나 내게 돼요? 지금보다 많이? 적게?
 BENEDETTI: Notaia. Ma non importa, me lo dicono tutti. Il canone lo decide l'assemblea dei soci. Deve coprire il mutuo, le spese, le manutenzioni, un fondo per gli imprevisti. Non un euro di più. Di solito, all'inizio, è simile all'affitto. Dopo vent'anni, quando il mutuo è pagato, scende. Molto. || 여자 공증인이에요. 상관없어요, 다들 그러니까. 사용료는 조합원 총회가 정해요. 대출, 관리비, 보수 공사, 비상금을 감당해야 하고. 1유로도 더 받지 않아요. 보통 처음엔 월세랑 비슷하고요. 20년 뒤 대출을 다 갚으면 내려가요. 많이.
-LOREDANA: Mi scusi, notaia. Gliel'avevo detto, Franco. Avevi letto il nome sulla targa. «Notaio Benedetti Maria Grazia». || 죄송해요, 공증인님. 내가 말했잖아, 프랑코. 명패에 이름 있었잖아. «공증인 베네데티 마리아 그라치아».
+LOREDANA: Mi scusi, notaia. Te l'avevo detto, Franco. Il nome era sulla targa. «Notaio Benedetti Maria Grazia». || 죄송해요, 공증인님. 내가 말했잖아, 프랑코. 명패에 이름 있었잖아. «공증인 베네데티 마리아 그라치아».
 FRANCO: Ho letto «notaio». E mi sono messo a sudare. Il resto non l'ho visto. Mi scusi. || «공증인»만 읽었어요. 그러고 땀이 나기 시작했죠. 나머진 못 봤어요. 죄송해요.
 BENEDETTI: Si figuri. Ci sono abituata da trentadue anni. Il titolo, purtroppo, è rimasto al maschile più a lungo di noi. || 괜찮아요. 32년째 익숙해요. 직함은 안타깝게도 우리보다 더 오래 남성형으로 남아 있었죠.
 ELISA: E se un socio non paga il canone? Se perde il lavoro? || 조합원이 사용료를 못 내면요? 직장을 잃으면요?
@@ -79,7 +79,7 @@ NADIA: «Non con una raccomandata da Milano». Questa la scrivo nel quaderno. ||
 # 장면 4 — IL NOME
 BENEDETTI: Allora. Il nome. Avete delle proposte? || 자. 이름. 제안하실 거 있으세요?
 FRANCO: «Il Cantone». Semplice. Come il bar. Come la strada. Tutti lo conoscono già. || «일 칸토네». 간단하죠. 바처럼. 거리처럼. 다들 벌써 알아요.
-LOREDANA: Troppo semplice. Sembra il bar che compra il palazzo. La gente penserà che è tuo. Che ti sei arricchito. || 너무 간단해. 바가 건물을 사는 것 같잖아. 사람들이 네 거라고 생각할 거야. 네가 부자 됐다고.
+LOREDANA: Troppo semplice. Sembra il bar che compra il palazzo. La gente penserà che sia tuo. Che ti sia arricchito. || 너무 간단해. 바가 건물을 사는 것 같잖아. 사람들이 네 거라고 생각할 거야. 네가 부자 됐다고.
 FRANCO: Arricchito? Io? Con un conto da quindicimila euro? || 부자요? 제가요? 1만 5천 유로짜리 계좌로?
 NADIA: Io avevo pensato «Mille Mattoni». È già il nome della raccolta. E dice chi siamo: tanti, piccoli, uno accanto all'altro. || 전 «천 장의 벽돌»을 생각했어요. 이미 모금 이름이잖아요. 그리고 우리가 누군지 말해 주고요. 많고, 작고, 서로 옆에 붙어 있는.
 ELISA: È bello. Ma se tra dieci anni compriamo un secondo palazzo? E un terzo? Saremo «Mille Mattoni» con tremila mattoni? || 예뻐요. 근데 10년 뒤에 두 번째 건물을 사면요? 세 번째도? 벽돌 삼천 장 갖고 «천 장의 벽돌»이에요?
@@ -94,7 +94,7 @@ LOREDANA: Seconda dietro chi? || 누구 다음 2등?
 ELISA: Dietro un ragazzo che adesso fa l'influencer. Vende integratori. Io vendo integratori veri. In farmacia. Quindi alla fine ho vinto io. || 지금 인플루언서 하는 남자애요. 영양제 팔아요. 전 진짜 영양제 팔아요. 약국에서. 그러니까 결국 제가 이겼죠.
 
 # 장면 5 — IL CONSIGLIO
-BENEDETTI: Ora gli organi. Con cinque soci vi consiglio un consiglio di amministrazione di tre persone. Un presidente, un vicepresidente, un consigliere. Durano tre anni. Chi si candida? || 이제 기관이요. 조합원 다섯이면 이사회는 세 명을 권해요. 이사장, 부이사장, 이사. 임기는 3년. 누가 나서실래요?
+BENEDETTI: Ora gli organi. Con cinque soci vi suggerisco un consiglio di amministrazione di tre persone. Un presidente, un vicepresidente, un consigliere. Durano tre anni. Chi si candida? || 이제 기관이요. 조합원 다섯이면 이사회는 세 명을 권해요. 이사장, 부이사장, 이사. 임기는 3년. 누가 나서실래요?
 FRANCO: Presidente Nadia. Non si discute. L'idea è sua. Il quaderno è suo. Il coraggio è suo. || 이사장은 나디아. 토 달 거 없어요. 아이디어도 나디아 거고. 공책도 나디아 거고. 용기도 나디아 거예요.
 NADIA: No, Franco. Il presidente deve essere uno che il quartiere conosce. Che vede tutti i giorni. Al bancone. Io sono «quella del quarto piano». Tu sei Franco. || 아니요, 프랑코 씨. 이사장은 동네가 아는 사람이어야 해요. 매일 보는 사람. 카운터에서. 전 «4층 그 여자»예요. 프랑코 씨는 프랑코고요.
 FRANCO: Io? Presidente? Io non so fare le riunioni. Io so fare i caffè. || 내가? 이사장? 난 회의할 줄 몰라. 커피 탈 줄만 알지.
@@ -102,8 +102,8 @@ LOREDANA: Le riunioni le fa Nadia. Come vicepresidente. Tu fai il presidente. Ci
 FRANCO: Un presidente da bancone. || 카운터 이사장.
 ELISA: Un presidente che conosce il caffè di tutti. È un curriculum. || 모든 사람 커피 취향을 아는 이사장. 그것도 경력이죠.
 FRANCO: E il caffè dei nemici. Castellani lo prende amaro. Senza zucchero. Si vede che è un uomo triste. || 적들 커피 취향도 알지. 카스텔라니는 쓴 걸로 마셔. 설탕 없이. 슬픈 사람인 게 티 나.
-BENEDETTI: È più comune di quanto pensi. Molte cooperative storiche sono nate in un'osteria. E il terzo consigliere? || 생각보다 흔해요. 오래된 협동조합 상당수가 선술집에서 태어났거든요. 그럼 세 번째 이사는요?
-LOREDANA: Io sono troppo vecchia. Tre anni... Nel ventinove ne avrò sessantanove. Va bene, non sono troppo vecchia. Ma sono troppo pignola. Litigherei con tutti sulla punteggiatura. || 난 너무 늙었어. 3년이면… 29년엔 예순아홉이네. 알았어, 너무 늙진 않았어. 근데 너무 깐깐해. 문장 부호 갖고 다들이랑 싸울걸.
+BENEDETTI: È più comune di quanto pensiate. Molte cooperative storiche sono nate in un'osteria. E il terzo consigliere? || 생각보다 흔해요. 오래된 협동조합 상당수가 선술집에서 태어났거든요. 그럼 세 번째 이사는요?
+LOREDANA: Io sono troppo vecchia. Tre anni... Nel ventinove ne avrò sessantanove. Va bene, non sono troppo vecchia. Ma sono troppo pignola. Litigherei con tutti sulla punteggiatura. || 난 너무 늙었어. 3년이면… 29년엔 예순아홉이네. 알았어, 너무 늙진 않았어. 근데 너무 깐깐해. 문장 부호 갖고 모두랑 싸울걸.
 NADIA: Elisa. Tu. Sei la più giovane. Sei precisa. Sei una farmacista: non sbagli mai una dose. E tra sei mesi avrai il motivo più forte di tutti per far funzionare questa cosa. || 엘리사. 너. 제일 젊고. 꼼꼼하고. 약사잖아. 용량 한 번 안 틀리지. 그리고 여섯 달 뒤엔 이 일을 해내야 할 제일 강한 이유가 생기잖아.
 ELISA: Io... non so. Ve l'ho detto. Ho paura di sbagliare. Marco dice che una casa in cooperativa è come un affitto per sempre. Che non lasci niente ai figli. || 저… 모르겠어요. 말했잖아요. 잘못할까 봐 무서워요. 마르코는 협동조합 집은 평생 월세 같은 거래요. 자식한테 아무것도 못 남긴다고.
 LOREDANA: Elisa, posso dirti una cosa da maestra? Io ho visto trentacinque anni di bambini. Sai cosa ricordano, da grandi? Non se la casa era dei genitori o in affitto. Ricordano se hanno dovuto cambiare scuola. Se hanno perso gli amici. Se la mamma piangeva per i soldi. || 엘리사, 선생으로서 한마디 해도 될까? 난 35년 동안 아이들을 봤어. 커서 뭘 기억하는지 알아? 집이 부모 거였는지 월세였는지가 아니야. 전학을 가야 했는지를 기억해. 친구를 잃었는지. 엄마가 돈 때문에 울었는지.
@@ -121,10 +121,10 @@ BENEDETTI: «...letto, confermato e sottoscritto». Ecco. Chi firma per primo? |
 NADIA: Il presidente. Franco. || 이사장이요. 프랑코 씨.
 FRANCO: ... Dammi la penna. No, aspetta. Ho la mia. || … 펜 줘. 아니, 잠깐. 내 거 있어.
 LOREDANA: La tua penna? Da quando hai una penna tua? || 네 펜? 언제부터 네 펜이 있었어?
-FRANCO: Da stamattina. Me l'ha data Settimio. Una delle sue due. Quella che non si rompe. Ha detto: «Oggi firmi. Con questa. È quella del Mattatoio. Ha scritto i pesi di sedicimila bestie. Può scrivere anche il tuo nome». || 오늘 아침부터. 세티미오 영감님이 줬어. 두 자루 중 하나. 안 고장 나는 거. «오늘은 서명해라. 이걸로. 마타토이오 펜이다. 짐승 만 육천 마리 무게를 적었어. 네 이름도 쓸 수 있을 거다» 그러셨어.
+FRANCO: Da stamattina. Me l'ha data Settimio. Una delle sue due. Quella che non si rompe. Ha detto: «Oggi firmi. Con questa. È quella del Mattatoio. Ha scritto i pesi di sedicimila bestie. Può scrivere anche il tuo nome». || 오늘 아침부터. 세티미오 영감님이 주셨어. 두 자루 중 하나. 안 고장 나는 거. «오늘은 서명해라. 이걸로. 마타토이오 펜이다. 짐승 만 육천 마리 무게를 적었어. 네 이름도 쓸 수 있을 거다» 그러셨어.
 ELISA: Sedicimila bestie? Davvero? || 짐승 만 육천 마리요? 진짜요?
 FRANCO: Non lo so. Settimio esagera. Ma la penna funziona. Ecco. «Franco Ceccarelli». Dritto. Non storto. La prima firma dritta della mia vita. || 몰라. 영감님은 과장하시니까. 근데 펜은 잘 나와. 자. «프랑코 체카렐리». 똑바로. 삐뚤지 않게. 내 인생 첫 똑바른 서명이야.
-NADIA: «Nadia Hossain». Nata a Roma. Come dice la mia carta d'identità. || «나디아 호사인». 로마 출생. 내 신분증에 적힌 대로.
+NADIA: «Nadia Hossain». Nata a Roma. Come dice la mia carta d'identità. || «나디아 호사인». 로마 출생. 제 신분증에 적힌 대로요.
 LOREDANA: «Loredana Bianchini, vedova Marini». Con la punteggiatura giusta. || «로레다나 비앙키니, 마리니 미망인». 문장 부호 정확하게.
 ELISA: «Elisa Conti». E per delega, «Luca Fiorentino». Due firme. Una per me. Una per chi salva vite. || «엘리사 콘티». 그리고 위임으로 «루카 피오렌티노». 서명 두 개. 하나는 저, 하나는 생명 구하는 사람.
 BENEDETTI: E io. «Benedetti, notaio». Ecco fatto. Signori, la Cooperativa Il Cantone esiste. Da oggi, quindici dicembre, ore sedici e quarantadue. Adesso c'è l'iscrizione al registro delle imprese e all'albo delle cooperative. Ci penso io. Due settimane. || 그리고 저. «베네데티, 공증인». 다 됐습니다. 여러분, 협동조합 일 칸토네가 존재합니다. 오늘, 12월 15일, 16시 42분부터요. 이제 기업 등록부랑 협동조합 명부에 등록하는 일이 남았어요. 제가 할게요. 2주요.
@@ -155,7 +155,7 @@ LOREDANA: Indispensabile. Alla mia età. Va bene, corro. Ma piano. || 없어선 
 - 법률 문서 낭독: «La cooperativa ha scopo mutualistico e non ha fini di lucro», «le riserve sono indivisibili», «letto, confermato e sottoscritto». 공증인의 낭독은 또박또박, 쉼표마다 짧게 멈추기. 일상 대화와 문어체의 전환.
 - 정의·규정하기: «Si propone di...», «Ogni socio sottoscrive una quota di...», «Durano tre anni», «Lo statuto prevede che...».
 - 망설임·두려움 표현: «Non so se ce la faccio», «Ho paura di sbagliare», «se non te la senti».
-- 접속법: «Non c'è niente che non c'entri», «prevede che i figli dei soci abbiano la precedenza», «È più comune di quanto pensi».
+- 접속법: «Non c'è niente che non c'entri», «prevede che i figli dei soci abbiano la precedenza», «È più comune di quanto pensiate».
 - 조건법: «Litigherei con tutti sulla punteggiatura», «Senza di lei non avremmo neanche cominciato»(조건법 과거).
 - 축하의 말: «Auguri, tesoro», «Congratulazioni. Siete i primi».
 - 이중자음: «statuto»(홑), «sottoscritto»[tt][tt], «indivisibili»(홑), «consigliera»[ʎʎ], «onorario»(홑), «pignola»[ɲɲ], «affitto».

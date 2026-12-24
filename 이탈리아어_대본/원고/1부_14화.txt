@@ -43,7 +43,7 @@ LUCA: Dormo tre ore e poi vado. Il Primo Maggio è sacro. || 세 시간 자고 �
 DAVIDE: Luca fa l'infermiere. Al pronto soccorso. Lavora più di tutti noi messi insieme. || 루카는 간호사예요. 응급실에서. 우리 다 합친 것보다 더 일해요.
 FRANCO: Il pronto soccorso! Allora il caffè è offerto. Per gli eroi. || 응급실! 그럼 커피는 서비스다. 영웅들한테는.
 LUCA: Grazie, Franco. Ma io non sono un eroe. Sono un infermiere stanco con uno stipendio piccolo. || 고마워요, 프랑코. 근데 저 영웅 아니에요. 월급 적은 지친 간호사예요.
-FRANCO: Quanto guadagna un infermiere, se posso chiedere? || 간호사는 얼마 버나, 물어봐도 되면?
+FRANCO: Quanto guadagna un infermiere, se posso chiedere? || 물어봐도 될지 모르겠는데, 간호사는 얼마나 버나?
 LUCA: Io prendo milleseicento euro al mese. Con le notti e i festivi. || 저는 한 달에 1600유로 받아요. 야간이랑 휴일 수당 포함해서요.
 GIULIA: Milleseicento? Dopo tre anni di università e il pronto soccorso? || 1600? 대학 3년 다니고 응급실에서 일하는데?
 LUCA: Milleseicento. Un mio collega è andato in Svizzera. Lì prende il triplo. || 1600요. 동료 하나는 스위스로 갔어요. 거기선 세 배 받아요.
@@ -55,7 +55,7 @@ FRANCO: Io non scherzo. Sulla carbonara non scherzo mai. || 농담 아닌데. �
 
 # 장면 2 — PIAZZA SAN GIOVANNI
 DAVIDE: Ammazza quanta gente! Non si vede la fine della piazza! || 세상에 사람 엄청 많다! 광장 끝이 안 보여요!
-LUCA: Te l'avevo detto. Più di centomila persone. Tienimi d'occhio, altrimenti ci perdiamo. || 내가 말했잖아. 10만 명이 넘어. 날 잘 보고 있어, 안 그러면 잃어버려.
+LUCA: Te l'avevo detto. Più di centomila persone. Tienimi d'occhio, altrimenti ci perdiamo. || 내가 말했잖아. 10만 명이 넘어. 날 잘 보고 있어, 안 그러면 서로 잃어버려.
 GIULIA: Eccomi! Vi ho trovati! Sono qui! || 나 왔어! 찾았다! 여기야!
 DAVIDE: Giulia! Sei venuta! E la folla? E il mal di schiena? || 줄리아! 왔네요! 사람 많은 건요? 허리는요?
 GIULIA: Ho preso un antidolorifico. E ho messo le scarpe da ginnastica. Sono pronta. || 진통제 먹었어. 운동화도 신었고. 준비 끝.
@@ -68,7 +68,7 @@ DAVIDE: Chi sono? Non li conosco. || 누구야? 난 모르는데.
 LUCA: Sono di Napoli. Cantano in napoletano e in italiano. Senti che ritmo! || 나폴리 출신이야. 나폴리어랑 이탈리아어로 불러. 리듬 좀 들어 봐!
 GIULIA: Mmm. Non male. Mi piace la voce di lei. || 음. 나쁘지 않네. 여자 보컬 목소리 좋다.
 DAVIDE: A me piace di più il batterista. Guarda come suona! || 난 드러머가 더 좋아요. 연주하는 것 좀 봐요!
-LUCA: Tu preferisci sempre la batteria. Da quando suonavi nella banda del paese. || 넌 늘 드럼이 더 좋다지. 동네 밴드에서 칠 때부터.
+LUCA: Tu preferisci sempre la batteria. Da quando suonavi nella banda del paese. || 넌 늘 드럼이 더 좋다지. 동네 악단에서 칠 때부터.
 GIULIA: Suonavi la batteria, Davide? Non lo sapevo! || 드럼 쳤어요, 다비데? 몰랐네!
 DAVIDE: Nella banda del paese. Alle processioni. Per la Madonna. Non era proprio rock. || 동네 악단에서요. 성모 행렬 때요. 록은 아니었죠.
 GIULIA: Ah, ah! Il batterista della Madonna! || 하하! 성모님의 드러머!
@@ -81,19 +81,19 @@ DAVIDE: Cosa scrive? || 뭐라고 썼어요?
 GIULIA: «Giulia, per lunedì mattina mi serve la presentazione aggiornata. Grazie e buona festa». || «줄리아, 월요일 아침까지 업데이트한 발표 자료 필요해요. 고마워요, 좋은 휴일 보내요».
 LUCA: «Buona festa»! Che ironia. || «좋은 휴일 보내요»라니! 아이러니하네.
 DAVIDE: E tu cosa fai? Rispondi? || 그래서 어떻게 할 거예요? 답장해요?
-GIULIA: Non lo so. Se rispondo adesso, lui pensa che io lavoro anche il Primo Maggio. Se non rispondo, lunedì mi guarda male. || 모르겠어. 지금 답장하면 내가 노동절에도 일하는 줄 알 거고. 답장 안 하면 월요일에 째려볼 거고.
+GIULIA: Non lo so. Se rispondo adesso, lui pensa che io lavori anche il Primo Maggio. Se non rispondo, lunedì mi guarda male. || 모르겠어. 지금 답장하면 내가 노동절에도 일하는 줄 알 거고. 답장 안 하면 월요일에 째려볼 거고.
 LUCA: Allora non rispondere. Oggi è la festa dei lavoratori. Anche la tua. || 그럼 답장하지 마요. 오늘은 노동자의 날이에요. 줄리아의 날이기도 하고요.
 GIULIA: Facile per te. Il tuo capo non ti scrive alle sei di sera. || 너야 쉽지. 너희 상사는 저녁 여섯 시에 메일 안 보내잖아.
-LUCA: No. Il mio capo mi chiama alle tre di notte. «Manca un infermiere, puoi venire?». || 네. 우리 상사는 새벽 세 시에 전화해요. «간호사 한 명 비는데 올 수 있어?»
+LUCA: No. Il mio capo mi chiama alle tre di notte. «Manca un infermiere, puoi venire?». || 네, 안 보내죠. 대신 새벽 세 시에 전화해요. «간호사 한 명 비는데 올 수 있어?»
 DAVIDE: E io? Il mio contratto scade a settembre. Il mio capo non mi scrive proprio. Forse è peggio. || 그럼 저는요? 제 계약은 9월에 끝나요. 우리 상사는 아예 연락을 안 해요. 그게 더 나쁠지도요.
 GIULIA: Che bel trio. Un'infermiera stanca, un precario e una manager con il telefono che vibra. || 멋진 트리오네. 지친 간호사, 비정규직, 그리고 휴대폰 진동 울리는 매니저.
-LUCA: Infermiere. Io sono un uomo. || 간호사(남자)요. 저 남자예요.
+LUCA: Infermiere. Io sono un uomo. || '남자' 간호사요. 저 남자라고요.
 GIULIA: Scusa! Infermiere. La stanchezza è la stessa. || 미안! 남자 간호사. 피곤한 건 똑같지.
 
 # 장면 3 — LA SERA
 DAVIDE: Sentite questa canzone! La conoscono tutti! || 이 노래 들어 봐요! 다들 아는 노래예요!
 LUCA: È una vecchia gloria! Te l'avevo detto! || 왕년의 스타다! 내가 말했잖아!
-GIULIA: Questa la cantava mio padre. Sulle spalle. Cioè, io ero sulle spalle. Lui cantava. || 이거 우리 아빠가 부르던 거야. 목말 태우고. 그러니까, 내가 목마 타고. 아빠가 부르고.
+GIULIA: Questa la cantava mio padre. Sulle spalle. Cioè, io ero sulle spalle. Lui cantava. || 이거 우리 아빠가 부르던 거야. 목말 태우고. 그러니까, 내가 목말 타고. 아빠가 부르고.
 DAVIDE: Allora cantala tu. Adesso. Per tuo padre. || 그럼 누나가 불러요. 지금. 아빠를 위해서.
 GIULIA: Io? No, io canto malissimo. || 내가? 아니, 나 노래 엄청 못해.
 LUCA: Non importa. Qui cantano tutti male. Centomila persone stonate. È bellissimo. || 상관없어요. 여기선 다 못 불러요. 음치 10만 명. 그게 멋진 거예요.
@@ -146,7 +146,7 @@ GIULIA: Non lo dirò mai ad alta voce. Ma sì. Mi è piaciuto. || 절대 크게 
 - 선호 표현: «Preferisco i concerti con i posti a sedere», «Preferisco aspettare», «Tu preferisci sempre la batteria», «io odio la folla», «la adoravi», «Mi piacciono tantissimo», «A me piace di più il batterista». preferire는 -isc- 동사(prefe-RI-sco).
 - 반과거로 어린 시절 회상: «Ti portavo sulle spalle», «vedevo tutto dall'alto», «tu cantavi», «suonavi nella banda».
 - 숫자·돈: «milleseicento euro al mese», «il triplo», «più di centomila persone», «alle tre di notte», «fino all'una».
-- 이중자음: «spalle», «batteria», «batterista», «ritmo»(홑), «pazienti», «Svizzera»[tts], «carbonara»(홑), «sacco». 'zz'와 'z' 구별.
+- 이중자음: «spalle», «batteria», «batterista», «ritmo»(홑), «pazienti», «Svizzera»[tts], «carbonara»(홑), «folla». 'zz'와 'z' 구별.
 - 'g'의 세 소리: «San Giovanni», «ginnastica», «giorno»[dʒ] ↔ «gloria», «gruppo», «guadagna»[g] ↔ «guadagna»의 'gn'[ɲɲ]. 한 단어 안에서 [g]와 [ɲ]가 함께 나온다.
 - 아이러니·한숨의 억양: «"Buona festa"! Che ironia.», «Che bel trio.» — 칭찬하는 말투로 비꼬기, 끝을 길게 끌어내린다.
 - 군중 속 외치기: «Eccomi! Vi ho trovati! Sono qui!»는 문장마다 끝을 위로 던지듯.

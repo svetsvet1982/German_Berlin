@@ -45,7 +45,7 @@ CASTELLANI: Permesso? Buonasera. Il signor Marini? || 실례합니다. 안녕하
 SIMONE: Sono io. E lei è... il signore della cravatta. Quello della foto. || 접니다. 그리고 당신은… 넥타이 그분. 사진 그분.
 CASTELLANI: Guido Castellani. Oggi con la cravatta, purtroppo. Ho una riunione dopo. Posso rubarle dieci minuti? || 귀도 카스텔라니입니다. 오늘은 안타깝게도 넥타이를 맸네요. 이따 회의가 있어서요. 10분만 시간 내주실 수 있을까요?
 SIMONE: Dieci minuti li ho. Oggi ho tanto tempo. Troppo. || 10분은 있어요. 오늘은 시간이 많아요. 너무 많아요.
-CASTELLANI: Ho notato. Il suo contratto, signor Marini. L'ho letto. Lo ha firmato nel 2021. Prima scadenza: marzo. || 눈치챘습니다. 마리니 씨 계약, 읽어 봤어요. 2021년에 서명하셨더군요. 첫 만료: 3월.
+CASTELLANI: Ho notato. Il suo contratto, signor Marini. L'ho letto. Lo ha firmato nel 2021. Prima scadenza: marzo. || 그래 보이네요. 마리니 씨 계약, 읽어 봤어요. 2021년에 서명하셨더군요. 첫 만료: 3월.
 SIMONE: Lo so. Il bar ha ricevuto la lettera. Io no. Mi chiedevo perché. || 알아요. 바는 편지를 받았는데. 저는 안 받았어요. 왜인지 궁금했어요.
 CASTELLANI: Perché per lei abbiamo un'idea diversa. Una proposta. Posso? || 마리니 씨한텐 다른 생각이 있어서요. 제안이요. 말씀드려도 될까요?
 SIMONE: Proponga. Ma le dico subito: io non firmo niente da solo. Abbiamo un patto. Nel palazzo. || 하세요. 근데 미리 말해 두죠. 전 혼자서는 아무것도 서명 안 해요. 약속이 있거든요. 건물 사람들이랑.
@@ -68,7 +68,7 @@ CASTELLANI: I dettagli si sistemano. Ci pensi. Ecco il mio biglietto. Lo stesso 
 SIMONE: E gli altri? Franco, Nadia, Loredana, Settimio? Anche a loro offrite di restare? || 그럼 다른 사람들은요? 프랑코, 나디아, 로레다나, 세티미오? 그분들한테도 남으라고 제안해요?
 CASTELLANI: A loro offriamo altre soluzioni. Lei è diverso, signor Marini. Lei ci serve. || 그분들한텐 다른 해결책을 드리죠. 마리니 씨는 달라요. 저희한테 필요한 분이니까요.
 SIMONE: «Ci serve». Ecco. Grazie per la sincerità. || «필요한 분». 그렇군요. 솔직하게 말해 줘서 고마워요.
-CASTELLANI: Buona serata. E... complimenti per il ventilatore di agosto. Ne ho sentito parlare. || 좋은 저녁 보내세요. 그리고… 8월 선풍기 칭찬해요. 얘기 들었습니다.
+CASTELLANI: Buona serata. E... complimenti per il ventilatore di agosto. Ne ho sentito parlare. || 좋은 저녁 보내세요. 그리고… 8월 선풍기 일은 훌륭했어요. 얘기 들었습니다.
 SIMONE: Anche questo dai cartelli sui pali? || 그것도 전봇대 전단지에서요?
 CASTELLANI: No. Questo dal signor Ceccarelli. Al bancone. È un uomo che parla bene di tutti. Anche di chi non è presente. || 아뇨. 그건 체카렐리 씨한테서요. 카운터에서. 그분은 누구 얘기든 좋게 하더군요. 자리에 없는 사람 얘기까지.
 
@@ -87,7 +87,7 @@ RICCARDO: E io? Se tu dici no e chiudi, io dove imparo? || 그럼 저는요? 형
 SIMONE: Ecco. Questa è la domanda vera. Non la mia. La tua. || 그거야. 그게 진짜 질문이야. 내 질문 말고. 네 질문.
 RICCARDO: Scusa. Non volevo metterti in difficoltà. || 미안해요. 곤란하게 하려던 건 아니었어요.
 SIMONE: Non mi metti in difficoltà. Sei onesto. È per questo che ti ho preso. Vai a casa. Studia. Domani hai l'esame di analisi. || 곤란하게 한 거 아니야. 넌 솔직해. 그래서 널 데려온 거고. 집에 가. 공부해. 내일 해석학 시험이잖아.
-RICCARDO: Analisi due. Me lo ricordi? || 해석학 2. 기억하고 있었어요?
+RICCARDO: Analisi due. Te lo sei ricordato? || 해석학 2. 기억하고 있었어요?
 SIMONE: Hai scritto «ANALISI» sulla lavagna dell'officina. In rosso. Con tre punti esclamativi. || 가게 칠판에 «해석학»이라고 써 놨잖아. 빨간색으로. 느낌표 세 개 붙여서.
 
 # 장면 4 — GIULIA
@@ -102,7 +102,7 @@ SIMONE: Contratto nuovo. Sei anni. Gli attrezzi pagati. Uno stipendio fisso. In 
 GIULIA: Niente motorini sul marciapiede. Loredana sarebbe felice. || 인도에 스쿠터 금지라. 로레다나 부인이 좋아하시겠다.
 SIMONE: Loredana sarebbe felice per i motorini. E triste per tutto il resto. || 로레다나 부인은 스쿠터 때문엔 좋아하시겠지. 나머지 전부 때문엔 슬퍼하실 거고.
 GIULIA: E tu? Cosa pensi? || 그래서 넌? 어떻게 생각해?
-SIMONE: Penso che è la stessa cosa che ti offre Berlino. Più soldi, più sicurezza. In cambio di una cosa. || 베를린이 너한테 제안하는 거랑 똑같다는 생각. 돈 더, 안정 더. 대신 뭔가 하나를 내주고.
+SIMONE: Penso che sia la stessa cosa che ti offre Berlino. Più soldi, più sicurezza. In cambio di una cosa. || 베를린이 너한테 제안하는 거랑 똑같다는 생각. 돈 더, 안정 더. 대신 뭔가 하나를 내주고.
 GIULIA: In cambio di cosa? || 뭘 내주고?
 SIMONE: Io, del nome di mio nonno. Tu... non lo so. Di qualcosa. Lo sai tu. || 나는 할아버지 이름. 너는… 모르겠어. 뭔가를. 그건 네가 알겠지.
 GIULIA: Io in cambio di mio padre. Del bar. Del quartiere. Di... non lo so neanch'io. || 나는 아빠를 내주는 거지. 바를. 동네를. 그리고… 나도 모르겠어.
@@ -110,7 +110,7 @@ SIMONE: Di qualcuno? || 누군가를?
 GIULIA: ... Forse. || … 어쩌면.
 > 잠시 침묵. 둘 다 수플리를 먹는다 || 잠시 침묵. 둘 다 수플리를 먹는다
 SIMONE: Il quindici ottobre. Mancano due settimane. || 10월 15일. 2주 남았네.
-GIULIA: Tredici giorni. Li conto. Come Davide conta in quattro quando è nervoso. || 13일. 세고 있어. 다비데가 긴장하면 넷까지 세는 것처럼.
+GIULIA: Tredici giorni. Li conto. Come Davide conta fino a quattro quando è nervoso. || 13일. 세고 있어. 다비데가 긴장하면 넷까지 세는 것처럼.
 SIMONE: E Castellani mi dà fino al trenta novembre. Tu decidi prima di me. || 그리고 카스텔라니는 나한테 11월 30일까지 줬어. 네가 나보다 먼저 정하네.
 GIULIA: Allora se io decido di partire, tu firmi? E se io resto, tu dici di no? || 그럼 내가 떠나기로 하면 넌 서명할 거야? 내가 남으면 넌 거절하고?
 SIMONE: Non ho detto questo. || 그렇게 말 안 했어.
@@ -131,7 +131,7 @@ CASTELLANI: È una posizione... insolita. Ma la rispetto. Può farla vedere. Non
 SIMONE: Grazie. Allora ci risentiamo prima del trenta novembre. Dopo il comitato. || 고마워요. 그럼 11월 30일 전에 다시 연락드릴게요. 위원회 끝나고요.
 CASTELLANI: Signor Marini, posso darle un consiglio? Non da fondo. Da uomo. || 마리니 씨, 조언 하나 드려도 될까요? 펀드로서 말고. 한 남자로서.
 SIMONE: Me lo dica. || 하세요.
-CASTELLANI: La lealtà è una bella cosa. Ma a volte, alla fine, quelli per cui sei stato leale firmano prima di te. Ci pensi. || 의리는 좋은 거죠. 하지만 가끔은 결국 내가 의리를 지킨 사람들이 나보다 먼저 서명하기도 합니다. 생각해 보세요.
+CASTELLANI: La lealtà è una bella cosa. Ma a volte, alla fine, quelli con cui sei stato leale firmano prima di te. Ci pensi. || 의리는 좋은 거죠. 하지만 가끔은 결국 내가 의리를 지킨 사람들이 나보다 먼저 서명하기도 합니다. 생각해 보세요.
 SIMONE: Ci penso. E lei pensi a un'altra cosa, dottore. Mio nonno diceva che un bullone si stringe meglio in due. Uno tiene, l'altro gira. Buona serata. || 생각해 볼게요. 그리고 선생님도 하나 생각해 보세요. 우리 할아버지가 볼트는 둘이서 조여야 더 잘 조여진다고 했어요. 하나는 잡고, 하나는 돌리고. 좋은 저녁 보내세요.
 > 전화를 끊는다 || 전화를 끊는다
 GIULIA: Un bullone si stringe meglio in due. Tuo nonno era un poeta. || 볼트는 둘이서 조여야 더 잘 조여진다. 너희 할아버지 시인이셨네.

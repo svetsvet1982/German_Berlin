@@ -15,7 +15,7 @@
 
 # 장면 1 — L'ARRIVO
 CASTELLANI: Buongiorno. Il signor Ceccarelli, immagino? Guido Castellani. Tevere Living. Piacere. || 안녕하십니까. 체카렐리 씨 맞으시죠? 귀도 카스텔라니입니다. 테베레 리빙. 반갑습니다.
-FRANCO: Buongiorno. Piacere... mio. Si accomodi. || 안녕하세요. 반갑… 습니다. 앉으세요.
+FRANCO: Buongiorno. Piacere... mio. Si accomodi. || 안녕하세요. 반갑…습니다. 앉으세요.
 CASTELLANI: Grazie. Che bel locale. Davvero. Questo bancone di marmo è originale? || 감사합니다. 정말 멋진 가게네요. 진심입니다. 이 대리석 카운터 원래 것인가요?
 FRANCO: Del 1996. Il marmo l'ha scelto mia moglie. A Tivoli. || 1996년 거예요. 대리석은 우리 집사람이 골랐어요. 티볼리에서.
 CASTELLANI: Si vede. Ha gusto. Un pezzo di storia del quartiere. || 티가 나네요. 안목이 있으셨어요. 동네 역사의 한 조각이죠.
@@ -31,7 +31,7 @@ LOREDANA: Lei sa molte cose di noi. || 우리에 대해 아는 게 많네요.
 CASTELLANI: È il mio lavoro. Prima di comprare un palazzo, studiamo chi ci abita. Con rispetto. || 그게 제 일입니다. 건물을 사기 전에 거기 사는 분들을 살펴봅니다. 존중하는 마음으로요.
 SETTIMIO: Con rispetto. E poi ci propone la casa di riposo. Con rispetto. || 존중하는 마음으로. 그러고는 나한테 양로원을 제안하고. 존중하는 마음으로.
 CASTELLANI: Lei è il signor Settimio. Il residente più storico. Nato qui, mi dicono. Nel 1943. || 세티미오 씨군요. 가장 오래된 주민. 여기서 태어나셨다고 들었습니다. 1943년에.
-SETTIMIO: Mi dicono, mi dicono. Chi glielo dice tutte queste cose? || 들었다, 들었다. 누가 이런 걸 다 말해 주는 거요?
+SETTIMIO: Mi dicono, mi dicono. Chi gliele dice, tutte queste cose? || 들었다, 들었다. 누가 이런 걸 다 말해 주는 거요?
 CASTELLANI: I documenti dell'Ente, signor Settimio. Niente di misterioso. || 기관 서류입니다, 세티미오 씨. 수상한 건 하나도 없어요.
 SETTIMIO: Ah. I documenti. Certo. Nei documenti c'è tutto, tranne quello che conta. || 아. 서류라. 그렇겠지. 서류엔 다 있지, 중요한 것만 빼고.
 CASTELLANI: E quella foto dietro la cassa? Testaccio negli anni cinquanta? || 그리고 계산대 뒤 저 사진은요? 50년대 테스타초인가요?
@@ -49,7 +49,7 @@ CASTELLANI: Allora, vorrei essere chiaro e trasparente. Posso spiegarvi il proge
 LOREDANA: La ascoltiamo. Ma prima una domanda. Le dispiace se prendo appunti? || 듣겠어요. 근데 먼저 질문 하나. 메모해도 괜찮을까요?
 CASTELLANI: Si figuri. Anzi, mi fa piacere. || 물론이죠. 오히려 좋습니다.
 LOREDANA: Bene. Proceda. || 좋아요. 계속하세요.
-CASTELLANI: Il palazzo ha centosei anni. Ha bisogno di lavori importanti. Il tetto, le tubature, l'impianto elettrico. Non ci sono l'ascensore né l'isolamento. L'Ente non ha mai investito un euro. || 이 건물은 106년 됐습니다. 큰 공사가 필요해요. 지붕, 배관, 전기 설비. 엘리베이터도 단열도 없습니다. 기관은 한 푼도 투자한 적이 없죠.
+CASTELLANI: Il palazzo ha centosei anni. Ha bisogno di lavori importanti. Il tetto, le tubature, l'impianto elettrico. Non c'è l'ascensore, non c'è l'isolamento. L'Ente non ha mai investito un euro. || 이 건물은 106년 됐습니다. 큰 공사가 필요해요. 지붕, 배관, 전기 설비. 엘리베이터도 단열도 없습니다. 기관은 한 푼도 투자한 적이 없죠.
 FRANCO: Su questo ha ragione. Il tetto perde da tre anni. || 그건 맞는 말이에요. 지붕은 3년째 새요.
 CASTELLANI: Ecco. Noi vogliamo investire tre milioni di euro. Rifare tutto. Ascensore, pannelli solari, una terrazza vivibile. Rendere il palazzo moderno, sicuro, sostenibile. || 그렇죠. 저희는 300만 유로를 투자하려 합니다. 다 새로 하는 거죠. 엘리베이터, 태양광 패널, 쓸 만한 옥상 테라스. 건물을 현대적이고, 안전하고, 지속 가능하게.
 LOREDANA: Sostenibile per chi? || 누구에게 지속 가능하죠?
@@ -65,7 +65,7 @@ TIZIANA: Non lascio niente. Ecco il resto. Settanta centesimi. || 아무것도 �
 # 장면 3 — LE PROPOSTE
 CASTELLANI: Signor Ceccarelli, il suo contratto. Lo so, la lettera è dura. Il diniego di rinnovo. Ma la legge le riconosce un'indennità per la perdita dell'avviamento. Diciotto mensilità. || 체카렐리 씨, 계약 말입니다. 압니다, 편지가 가혹했죠. 갱신 거절. 하지만 법은 영업권 상실에 대한 보상금을 인정합니다. 18개월 치 월세요.
 FRANCO: Diciotto mensilità? Cos'è? || 18개월 치? 그게 뭐예요?
-CASTELLANI: Se il proprietario non rinnova a un negozio, deve pagare diciotto mesi di affitto. Lei paga duemilacento euro. Diciotto per duemilacento fa... trentasettemila e ottocento euro. || 소유주가 가게 계약을 갱신하지 않으면 18개월 치 월세를 지급해야 합니다. 2100유로 내시죠. 18 곱하기 2100은… 3만 7천8백 유로.
+CASTELLANI: Se il proprietario non rinnova il contratto a un negozio, deve pagare diciotto mesi di affitto. Lei paga duemilacento euro. Diciotto per duemilacento fa... trentasettemila e ottocento euro. || 소유주가 가게 계약을 갱신하지 않으면 18개월 치 월세를 지급해야 합니다. 2100유로 내시죠. 18 곱하기 2100은… 3만 7천8백 유로.
 FRANCO: Trentasettemila euro. Per trent'anni. || 3만 7천 유로. 30년에 대해.
 CASTELLANI: Ma noi vogliamo fare di più. Se lei lascia i locali entro marzo, invece che a settembre del prossimo anno, le offriamo cinquantamila euro. Subito. Con un bonifico. || 하지만 저희는 더 해 드리고 싶습니다. 내년 9월 대신 3월까지 가게를 비워 주시면 5만 유로를 드리겠습니다. 즉시. 계좌 이체로.
 TIZIANA: Cinquantamila. Franco... || 5만. 프랑코…
@@ -104,7 +104,7 @@ LOREDANA: Grave per chi? Per noi è stato utile. Numero cinque. L'ultima. Se tut
 > 침묵 || 침묵
 CASTELLANI: Signora, noi rispettiamo la legge. I contratti scadono. Ognuno alla sua data. Il signor Ceccarelli a settembre del prossimo anno. La signora Hossain a febbraio. Lei nel 2028. Noi possiamo aspettare. Siamo un fondo. Il tempo per noi non è un problema. || 부인, 저희는 법을 지킵니다. 계약은 만료되죠. 각자 날짜에. 체카렐리 씨는 내년 9월. 호사인 씨는 2월. 부인은 2028년. 저희는 기다릴 수 있습니다. 펀드니까요. 시간은 저희한테 문제가 아니에요.
 SETTIMIO: Il tempo per voi non è un problema. Per me sì. Per me il tempo è l'unico problema. || 당신들한텐 시간이 문제가 아니지. 나한텐 문제야. 나한텐 시간이 유일한 문제지.
-CASTELLANI: Per questo le offriamo una soluzione adesso, signor Settimio. Con tutto il rispetto. || 그래서 지금 해결책을 드리는 겁니다, 세티미오 씨. 모든 존경을 담아서요.
+CASTELLANI: Per questo le offriamo una soluzione adesso, signor Settimio. Con tutto il rispetto. || 그래서 지금 해결책을 드리는 겁니다, 세티미오 씨. 충분히 존중하는 마음으로요.
 
 # 장면 5 — UNA FRASE DI TROPPO
 CASTELLANI: Posso dire una cosa, da romano? Fuori dai documenti? || 로마 사람으로서 한마디 해도 될까요? 서류는 빼고?

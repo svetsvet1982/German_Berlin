@@ -15,19 +15,19 @@
 # 장면 1 — IL PIANO
 GIULIA: Papà, un aperitivo, per favore. Analcolico. Domani lavoro. || 아빠, 아페리티보 하나. 무알코올로. 내일 일해.
 DAVIDE: Domani lavori? Ma domani è il Natale di Roma! || 내일 일한다고요? 내일 로마 생일이잖아요!
-GIULIA: Il Natale di Roma non è festa. Solo per i romani nel cuore. Non per i capi. || 로마 생일은 공휴일이 아니에요. 로마 사람 마음속에서만 공휴일이지. 상사들한텐 아니고.
+GIULIA: Il Natale di Roma non è festa. Solo per i romani nel cuore. Non per i capi. || 로마 생일은 공휴일이 아니야. 로마 사람 마음속에서만 공휴일이지. 상사들한텐 아니고.
 DAVIDE: Peccato. Io pensavo di andare al Circo Massimo. C'è la parata, no? || 아쉽네요. 전 치르코 마시모에 갈 생각이었는데. 행렬 있잖아요?
-GIULIA: Il corteo storico. Con i gladiatori, i legionari, le vestali... || 역사 행렬이요. 검투사, 로마 군단병, 베스타 여사제들까지…
+GIULIA: Il corteo storico. Con i gladiatori, i legionari, le vestali... || 역사 행렬이야. 검투사, 로마 군단병, 베스타 여사제들까지…
 SAMIR: Io vengo! Io voglio vedere i gladiatori! || 저 갈래요! 검투사 보고 싶어요!
 GIULIA: Samir! Che ci fai qui? Non hai i compiti? || 사미르! 여기서 뭐 해? 숙제 없어?
-SAMIR: Ho finito. Sono venuto a prendere il gelato. La mamma ha detto sì. || 다 했어요. 젤라토 사러 왔어요. 엄마가 된대요.
+SAMIR: Ho finito. Sono venuto a prendere il gelato. La mamma ha detto di sì. || 다 했어요. 젤라토 사러 왔어요. 엄마가 된대요.
 DAVIDE: A che ora comincia il corteo? || 행렬은 몇 시에 시작해요?
-GIULIA: Di solito nel pomeriggio. Verso le cinque, credo. || 보통 오후에요. 다섯 시쯤일 거예요.
+GIULIA: Di solito nel pomeriggio. Verso le cinque, credo. || 보통 오후에. 다섯 시쯤일 거야.
 SAMIR: Alle cinque io sono libero! La scuola finisce all'una e mezza. || 다섯 시면 저 시간 돼요! 학교가 한 시 반에 끝나요.
 DAVIDE: Anch'io. Domani lavoro da casa. Alle cinque chiudo il computer e scappo. || 저도요. 내일은 재택근무예요. 다섯 시에 컴퓨터 끄고 튀어 나갈게요.
 GIULIA: Beati voi. Io domani ho una riunione alle quattro. Finirà alle cinque e mezza. Forse. || 좋겠다. 난 내일 네 시에 회의가 있어. 다섯 시 반에 끝날 거야. 아마도.
 DAVIDE: Allora vieni dopo. Ti aspettiamo. Ci vediamo al Circo Massimo alle sei. || 그럼 끝나고 와요. 기다릴게요. 여섯 시에 치르코 마시모에서 만나요.
-GIULIA: Ci proverò. Ma non prometto niente. Le mie riunioni non finiscono mai in orario. || 해 볼게요. 근데 약속은 못 해요. 내 회의는 절대 제시간에 안 끝나요.
+GIULIA: Ci proverò. Ma non prometto niente. Le mie riunioni non finiscono mai in orario. || 해 볼게. 근데 약속은 못 해. 내 회의는 절대 제시간에 안 끝나.
 SETTIMIO: Di cosa parlate, ragazzi? Del Natale di Roma? || 무슨 얘기들 하나, 젊은이들? 로마 생일?
 SAMIR: Sor Settimio! Domani andiamo a vedere i gladiatori! Viene anche lei? || 세티미오 영감님! 내일 검투사 보러 가요! 영감님도 오실래요?
 SETTIMIO: Io? Al Circo Massimo? Con la folla? No, grazie. L'ho visto tante volte. || 나? 치르코 마시모에? 사람 바글바글한 데? 아니, 됐어. 여러 번 봤어.
@@ -39,7 +39,7 @@ SAMIR: Ma quanti anni ha Roma? || 근데 로마는 몇 살이에요?
 SETTIMIO: Bella domanda. Giulia, tu sei brava con i numeri. || 좋은 질문이다. 줄리아, 넌 숫자에 강하잖아.
 GIULIA: Allora... Roma è nata nel 753 avanti Cristo. Più duemilaventisei... || 그러니까… 로마는 기원전 753년에 태어났잖아. 거기에 2026을 더하면…
 DAVIDE: Duemilasettecentosettantanove! || 2779!
-GIULIA: Esatto. Domani Roma compie duemilasettecentosettantanove anni. || 맞아요. 내일 로마는 2779살이 돼요.
+GIULIA: Esatto. Domani Roma compie duemilasettecentosettantanove anni. || 맞아. 내일 로마는 2779살이 돼.
 SAMIR: Duemila... cosa? È un numero impossibile da dire! || 이천… 뭐요? 말하기 불가능한 숫자예요!
 SETTIMIO: Per questo non si dice. Si dice solo «auguri, Roma». || 그래서 말 안 하는 거야. 그냥 «축하해, 로마»라고만 하지.
 DAVIDE: Ma è vero? Romolo, Remo, la lupa... È una storia vera? || 근데 그거 진짜예요? 로물루스, 레무스, 늑대… 실화예요?
@@ -119,7 +119,7 @@ SAMIR: Che vista! Si vede tutto! Le colonne, gli archi... || 경치 대박! 다 
 GIULIA: Quelli sono i Fori Imperiali. E là in fondo il Colosseo. Mia madre mi portava qui da piccola. || 저게 포리 임페리알리야. 저기 끝에 콜로세움이고. 엄마가 어릴 때 날 여기 데려오곤 했어.
 DAVIDE: Ogni anno, il ventuno aprile? || 매년, 4월 21일에요?
 GIULIA: Ogni anno. Diceva: «Questa è casa nostra. La casa più vecchia del mondo». || 매년. 엄마가 그랬어. «여기가 우리 집이야. 세상에서 제일 오래된 집».
-DAVIDE: Bella frase. Io a Reggio non ho mai avuto una vista così. Avevo lo Stretto. || 멋진 말이네요. 전 레조에선 이런 경치 가져 본 적 없어요. 해협이 있었죠.
+DAVIDE: Bella frase. Io a Reggio non ho mai avuto una vista così. Avevo lo Stretto. || 멋진 말이네요. 레조에선 이런 경치는 못 봤어요. 대신 해협이 있었죠.
 GIULIA: Lo Stretto di Messina? Ma è bellissimo! || 메시나 해협? 그것도 엄청 아름답잖아!
 DAVIDE: È bellissimo. Ma il lavoro non si vede, dallo Stretto. Per questo sono venuto qui. || 아름다워요. 근데 해협에선 일자리가 안 보여요. 그래서 여기 왔어요.
 SAMIR: Io sono nato qui. A Roma. Al San Giovanni. || 저는 여기서 태어났어요. 로마에서. 산조반니 병원에서요.
@@ -143,7 +143,7 @@ SAMIR: Non andare via, Giulia. Chi mi porta a vedere la lupa, l'anno prossimo? |
 - 추측의 미래: «Quello lì sarà un buttafuori» «~일 거다» — 미래형으로 현재 추측.
 - 큰 수: «duemilasettecentosettantanove», «duecentocinquantamila», «settecentocinquantatré»(753). 덩어리로 끊어 읽기: duemila / settecento / settantanove.
 - 시간 표현: «verso le cinque», «all'una e mezza», «alle sei e dieci», «in orario», «in ritardo», «in tempo». 'all'una'는 단수 관사(l'una) 주의.
-- 이중자음: «gladiatori»(홑), «legionari»(홑) ↔ «vestali»(홑) / «sacro», «fuoco» ↔ «elmo», «commercialista»(mm), «passeggiata»(ss, gg), «buttafuori»(tt), «spade».
+- 이중자음: «commercialista»(mm), «passeggiata»(ss, gg), «buttafuori»(tt), «Ammazza»(mm, zz)를 길게 ↔ «gladiatori», «legionari», «vestali», «spade»(모두 홑자음)와 대비.
 - 'gl'과 'gli': «gladiatori»는 [gl](뒤에 a), «gli» 는 [ʎ]. 대비해 읽기.
 - 감탄 억양: «Ammazza! Sono centinaia.», «Che forti!» — 첫 단어를 높이 튕기고 뒤를 내린다.
 

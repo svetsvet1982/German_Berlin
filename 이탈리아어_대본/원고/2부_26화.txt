@@ -14,7 +14,7 @@
 @note 보건부는 오늘 로마에 폭염 3단계 '적색 경보(bollino rosso)'를 내렸다. 사흘째다. 밤에도 기온이 27도 아래로 내려가지 않는다. 1920년에 지은 건물의 꼭대기 층들은 오븐처럼 달아올랐고, 칸토네의 낡은 에어컨은 하루 종일 쉬지 않고 돈다.
 
 # 장면 1 — IL FORNO
-TIZIANA: Franco, io mi sciolgo. Sono un gelato. Un gelato al pistacchio dimenticato al sole. || 프랑코, 나 녹고 있어. 나 아이스크림이야. 햇볕에 잊혀진 피스타치오 아이스크림.
+TIZIANA: Franco, io mi sciolgo. Sono un gelato. Un gelato al pistacchio dimenticato al sole. || 프랑코, 나 녹고 있어. 나 아이스크림이야. 햇볕 아래 잊힌 피스타치오 아이스크림.
 FRANCO: E io sono la macchina del caffè. Novanta gradi da stamattina. || 그럼 난 커피 머신이다. 아침부터 90도야.
 TIZIANA: Fuori ci sono trentanove gradi. All'ombra. Al sole non lo so. Nessuno ha il coraggio di misurarli. || 밖이 39도야. 그늘에서. 햇볕에선 모르겠어. 아무도 잴 용기가 없어.
 FRANCO: Il telegiornale dice che è il luglio più caldo degli ultimi cento anni. Lo dicono ogni anno. E ogni anno è vero. || 뉴스에서 지난 백 년 중 제일 더운 7월이래. 매년 그 말을 해. 그리고 매년 맞아.
@@ -27,7 +27,7 @@ TIZIANA: Il gatto ha capito tutto. Le piastrelle sono la cosa più fresca della 
 LOREDANA: E i gatti della Piramide? Stamattina alle sei sono andata a portare l'acqua. Tre ciotole grandi. Alle nove erano già calde. || 그럼 피라미데 고양이들은요? 오늘 아침 여섯 시에 물을 갖다줬어요. 큰 그릇 세 개. 아홉 시에 벌써 뜨뜻해졌더라고요.
 FRANCO: Alle sei? Lei è andata alla Piramide alle sei? || 여섯 시에요? 여섯 시에 피라미데에 가셨어요?
 LOREDANA: Alle nove si muore. Anche per una gattara. Davide mi ha aiutato con le bottiglie, prima di andare al lavoro. || 아홉 시면 죽어요. 고양이 돌보는 사람도요. 다비데가 출근 전에 물병 나르는 걸 도와줬어요.
-TIZIANA: Che bravo ragazzo. Peccato che ad agosto se ne va all'Ostiense. || 착한 청년이에요. 8월에 오스티엔세로 간다니 아쉽네요.
+TIZIANA: Che bravo ragazzo. Peccato che ad agosto se ne vada all'Ostiense. || 착한 청년이에요. 8월에 오스티엔세로 간다니 아쉽네요.
 LOREDANA: Lo so. Mi mancherà. Anche se fa rumore. || 알아요. 보고 싶을 거예요. 시끄럽긴 해도.
 FRANCO: E Sor Settimio? L'ha visto stamattina? Di solito alle sette è qui per il macchiato. Oggi non è venuto. || 세티미오 영감님은요? 오늘 아침에 보셨어요? 보통 일곱 시면 마키아토 드시러 오시는데. 오늘은 안 오셨어요.
 LOREDANA: Non è venuto? || 안 오셨다고요?
@@ -69,7 +69,7 @@ SETTIMIO: Va meglio. Mi sono bevuto un fiume. Adesso devo andare in bagno ogni d
 NADIA: È normale. È il segnale che funziona. || 정상이에요. 효과가 있다는 신호예요.
 LOREDANA: Settimio, così non può andare avanti. Lei non può stare qui da solo, con trentaquattro gradi in casa, per tutto luglio e agosto. || 세티미오, 이대로는 안 돼요. 7월이랑 8월 내내 33, 34도인 집에 혼자 있을 순 없어요.
 SETTIMIO: E dove vado? A Torino da mio figlio? Lì fa caldo uguale. E mia nuora cucina con il burro. || 그럼 어디 가? 토리노 아들네? 거기도 똑같이 더워. 그리고 며느리가 버터로 요리해.
-FRANCO: Al bar. Viene al bar. Dalle undici alle sei. Sotto il condizionatore, nel posto del sindaco. || 바로 오세요. 바로요. 열한 시부터 여섯 시까지. 에어컨 밑에, 시장님 자리에.
+FRANCO: Al bar. Viene al bar. Dalle undici alle sei. Sotto il condizionatore, nel posto del sindaco. || 바에 오세요. 바에요. 열한 시부터 여섯 시까지. 에어컨 밑에, 시장님 자리에.
 SETTIMIO: Tutti i giorni? Ti rovino gli affari. Un vecchio seduto tutto il giorno con un bicchiere d'acqua. || 매일? 내가 장사 망쳐. 노인네가 물 한 잔 놓고 하루 종일 앉아 있으면.
 FRANCO: Lei non mi rovina niente. Lei è il mio cliente da trent'anni. E poi la gente entra se vede qualcuno seduto. Lei è pubblicità. || 아무것도 안 망쳐요. 영감님은 30년째 제 손님이에요. 그리고 누가 앉아 있는 게 보여야 사람들이 들어와요. 영감님이 광고예요.
 NADIA: Ottima idea. E non solo per Settimio. La signora Pina non c'è, ma ci sono altri anziani nel quartiere. Al secondo piano del palazzo di fronte c'è una signora di novantun anni. Sola. || 좋은 생각이에요. 그리고 영감님만이 아니라요. 피나 부인은 안 계시지만 동네에 다른 노인분들이 있잖아요. 맞은편 건물 2층엔 아흔한 살 할머니가 혼자 사세요.
@@ -108,7 +108,7 @@ SETTIMIO: Allora anche il Ministero ce l'ha con me. || 그럼 보건부도 나�
 
 TIZIANA: Sor Settimio, ma davvero una volta faceva meno caldo? O è che noi ci lamentiamo di più? || 세티미오 영감님, 근데 정말 옛날엔 덜 더웠어요? 아니면 우리가 더 투덜대는 거예요?
 SETTIMIO: Faceva caldo. Ma ad agosto. Due settimane, tre. Poi a settembre arrivava il temporale e finiva. Adesso comincia a giugno e finisce a ottobre. || 더웠지. 근데 8월에. 2주, 3주. 그러다 9월에 소나기 오면 끝났어. 요즘은 6월에 시작해서 10월에 끝나.
-LOREDANA: E di notte si dormiva. Si apriva la finestra e entrava il ponentino. Il vento del mare. || 그리고 밤엔 잠을 잤죠. 창문을 열면 '포넨티노'가 들어왔어요. 바다에서 오는 바람.
+LOREDANA: E di notte si dormiva. Si apriva la finestra ed entrava il ponentino. Il vento del mare. || 그리고 밤엔 잠을 잤죠. 창문을 열면 '포넨티노'가 들어왔어요. 바다에서 오는 바람.
 TIZIANA: Il ponentino! Mia nonna ne parlava sempre. Io non l'ho mai sentito. || 포넨티노! 우리 할머니가 늘 얘기했어요. 난 한 번도 못 느껴 봤어요.
 SETTIMIO: Adesso il ponentino si è perso tra i palazzi. E di notte ci sono ventotto gradi. Le chiamano «notti tropicali». A Roma! || 이젠 포넨티노가 건물들 사이에서 길을 잃었어. 그리고 밤에도 28도야. «열대야»라고 부르지. 로마에서!
 FRANCO: E noi da ragazzi come facevamo? Andavamo ai nasoni. Bevevi, ti bagnavi la testa, ripartivi. || 우린 어릴 때 어떻게 했어요? 나소니에 갔죠. 마시고, 머리 적시고, 다시 뛰어갔죠.
@@ -132,11 +132,11 @@ FRANCO: Cosa c'è? Un'altra voce? || 뭔데? 또 소문이야?
 TIZIANA: No. Non è una voce. È il sito del fondo. Tevere Living. C'è una pagina nuova. «Prossimamente». || 아니. 소문 아니야. 펀드 사이트야. 테베레 리빙. 새 페이지가 생겼어. «곧 공개».
 LOREDANA: Mi faccia vedere. «Testaccio Corner Living. Diciotto appartamenti di design nel cuore autentico di Roma. Terrazza panoramica con piscina. Prossimamente». || 보여 줘요. «테스타초 코너 리빙. 로마의 진짜 심장부에 있는 디자인 아파트 열여덟 채. 수영장 딸린 전망 테라스. 곧 공개».
 NADIA: Una foto... Ma quello è il nostro palazzo! Con la facciata gialla! E il portone! || 사진이… 근데 저거 우리 건물이잖아요! 노란 외벽! 그리고 현관!
-FRANCO: È il nostro palazzo. Ma senza il bar. Al posto del Cantone c'è scritto «Lobby & Concierge». || 우리 건물 맞아. 근데 바가 없어. 칸토네 자리에 «로비 & 컨시어지»라고 써 있어.
+FRANCO: È il nostro palazzo. Ma senza il bar. Al posto del Cantone c'è scritto «Lobby & Concierge». || 우리 건물 맞아. 근데 바가 없어. 칸토네 자리에 «로비 & 컨시어지»라고 쓰여 있어.
 SETTIMIO: Diciotto appartamenti? Noi siamo sette. Come fanno a diventare diciotto? || 열여덟 채? 우린 일곱 집인데. 어떻게 열여덟이 돼?
 LOREDANA: Li tagliano. Ogni appartamento diventa due o tre monolocali. Per i turisti. || 쪼개는 거죠. 집 하나를 원룸 두세 개로. 관광객용으로.
 TIZIANA: E la piscina? Dove la mettono la piscina? || 그럼 수영장은? 수영장은 어디다 둬?
-NADIA: Sul terrazzo. Dove la signora Loredana stende i panni. Dove abbiamo cercato Nerone. || 옥상에. 로레다나 부인이 빨래 너는 데. 우리가 네로네 찾던 데.
+NADIA: Sul terrazzo. Dove la signora Loredana stende i panni. Dove abbiamo cercato Nerone. || 옥상에요. 로레다나 부인이 빨래 너는 데. 우리가 네로네 찾던 데요.
 SETTIMIO: Una piscina sul tetto. E io con i piedi nella bacinella al terzo piano. || 지붕엔 수영장. 그리고 나는 3층에서 대야에 발 담그고.
 FRANCO: Non è ancora detto. «Prossimamente» non vuol dire niente. || 아직 정해진 거 아니에요. «곧 공개»는 아무 뜻도 없어요.
 LOREDANA: Vuol dire una cosa, signor Ceccarelli. Vuol dire che loro hanno già deciso. E noi stiamo ancora facendo le liste. || 한 가지 뜻은 있죠, 체카렐리 씨. 그 사람들은 이미 결정했다는 거예요. 그런데 우리는 아직 목록만 만들고 있고요.
@@ -154,7 +154,7 @@ SETTIMIO: Datemi un bicchiere d'acqua. Due litri. Mi serve. || 물 한 잔 줘. 
 - 마지막 장면의 홈페이지 문구 «Diciotto appartamenti di design nel cuore autentico di Roma»는 광고 성우처럼 매끄럽게 읽고, 이어지는 «Ma quello è il nostro palazzo!»에서 확 깨진다.
 
 @notes
-- 'bollino rosso' 보건부의 폭염 경보 3단계(초록·노랑·주황·빨강 중 최고 단계에 가까운 '빨강'). 사흘 이상 이어지면 고령자·만성질환자에게 위험하다.
+- 'bollino rosso' 보건부의 폭염 경보 3단계(초록·노랑·주황·빨강 중 가장 높은 단계인 '빨강'). 사흘 이상 이어지면 고령자·만성질환자에게 위험하다.
 - 'piano caldo' 지자체·보건소의 폭염 대책. 혼자 사는 노인에게 전화하는 서비스 등이 있다.
 - 'centodiciotto (118)' 구급 의료 번호(현재는 112 통합 번호도 사용). 'guardia medica' 야간·휴일 의료 서비스.
 - 'persiane' 덧창. 로마 사람들은 낮에 덧창을 닫아 집을 어둡고 시원하게 유지한다.

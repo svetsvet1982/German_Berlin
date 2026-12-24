@@ -40,7 +40,7 @@ CRISTIANO: Qui il prezzo medio è sui venti, ventidue euro al metro quadro. Per 
 SAMIR: Milleseicento, millesettecentosessanta. Lo so fare a mente. || 1600, 1760. 암산할 수 있어요.
 CRISTIANO: Bravo! Sei veloce. Fai l'agente da grande? || 잘하네! 빠르구나. 커서 중개인 할래?
 SAMIR: No. Faccio l'avvocato. Per gli inquilini. || 아니요. 변호사 할 거예요. 세입자 편.
-CRISTIANO: Ah. Allora siamo da parti diverse del tavolo. Però sei simpatico lo stesso. || 아. 그럼 우린 테이블 반대편이네. 그래도 넌 귀엽다.
+CRISTIANO: Ah. Allora siamo dalle parti opposte del tavolo. Però sei simpatico lo stesso. || 아. 그럼 우린 테이블 반대편이네. 그래도 넌 귀엽다.
 NADIA: E quali documenti servono? Per un contratto normale? || 그럼 어떤 서류가 필요해요? 보통 계약에?
 CRISTIANO: Di solito i proprietari chiedono: contratto a tempo indeterminato, le ultime tre buste paga, il CUD. Lo stipendio deve essere almeno tre volte l'affitto. Poi tre mensilità di deposito cauzionale. E la nostra provvigione: una mensilità, più IVA. || 보통 집주인들이 요구하는 건 정규직 계약서, 최근 3개월 급여 명세서, 원천징수 영수증이에요. 월급이 적어도 월세의 세 배는 돼야 하고요. 그리고 보증금 석 달 치. 그리고 저희 중개 수수료: 한 달 치, 부가세 별도.
 NADIA: Tre volte l'affitto? Se l'affitto è milleseicento, devo guadagnare quasi cinquemila euro al mese? || 월세의 세 배요? 월세가 1600이면 한 달에 거의 5000유로를 벌어야 해요?
@@ -72,7 +72,7 @@ NADIA: Una lettera di presentazione? Per affittare una casa? || 자기소개서?
 CRISTIANO: Funziona, sa? I proprietari hanno paura. Della morosità. Degli sfratti che durano due anni. Vogliono vedere una faccia tranquilla. || 효과 있어요, 아세요? 집주인들은 무서워해요. 월세 체납을. 2년씩 걸리는 퇴거 소송을. 편안해 보이는 얼굴을 보고 싶어 해요.
 SAMIR: Mamma ha una faccia tranquilla. Tranne quando chiama il call center. || 엄마는 편안한 얼굴이에요. 콜센터에 전화할 때만 빼고요.
 NADIA: Samir! || 사미르!
-CRISTIANO: Il ragazzo è sincero. Senta, signora, c'è anche il canone concordato. Il tre più due. Costa meno, il proprietario paga meno tasse. Ma sono pochissimi. E spariscono in un giorno. || 아이가 똑똑하네요. 저기, 부인, 협정 임대료라는 것도 있어요. 3+2 계약. 더 싸고, 집주인은 세금을 덜 내요. 근데 아주 드물어요. 그리고 하루 만에 없어져요.
+CRISTIANO: Il ragazzo è sincero. Senta, signora, c'è anche il canone concordato. Il tre più due. Costa meno, il proprietario paga meno tasse. Ma sono pochissimi. E spariscono in un giorno. || 아이가 솔직하네요. 저기, 부인, 협정 임대료라는 것도 있어요. 3+2 계약. 더 싸고, 집주인은 세금을 덜 내요. 근데 아주 드물어요. 그리고 하루 만에 없어져요.
 NADIA: Perché spariscono? || 왜 없어져요?
 CRISTIANO: Perché a Roma ci sono più persone che cercano che case che si affittano. Molte più. || 로마엔 세놓는 집보다 집 구하는 사람이 더 많으니까요. 훨씬 더.
 DAVIDE: E perché ci sono poche case da affittare? In una città così grande? || 그럼 세놓는 집은 왜 적어요? 이렇게 큰 도시에?
@@ -92,7 +92,7 @@ CRISTIANO: Questo è arrivato martedì. Un fondo. Tevere Living. Cercano agenzie
 NADIA: Ventiquattro unità. Il nostro palazzo ha otto appartamenti. || 24세대. 우리 건물은 여덟 가구예요.
 DAVIDE: Otto appartamenti divisi in tre fanno ventiquattro. Stanze. Non case. || 여덟 가구를 셋으로 나누면 스물넷이죠. 방이요. 집이 아니라.
 SAMIR: Mamma... questa foto. Questo è il nostro portone. Con il numero sette. E quella finestra al quarto piano... è camera mia. Con la crepa. Hanno messo una pianta al posto della crepa. || 엄마… 이 사진. 우리 현관이야. 7번 붙은 거. 그리고 4층 저 창문… 내 방이야. 금 간 데. 금 간 자리에 화분을 그려 놨어.
-NADIA: Hanno disegnato una pianta sopra la crepa. Sopra camera di mio figlio. || 금 위에 화분을 그려 놨네. 내 아들 방 위에.
+NADIA: Hanno disegnato una pianta sopra la crepa. Sopra la camera di mio figlio. || 금 위에 화분을 그려 놨네. 내 아들 방 위에.
 CRISTIANO: È un rendering. Lo fanno con il computer. Le persone sono finte. Le piante sono finte. || 렌더링이에요. 컴퓨터로 만든 거예요. 사람도 가짜고. 화분도 가짜고.
 DAVIDE: Le persone sono finte. Le persone vere chi le mette? || 사람도 가짜. 진짜 사람들은 누가 넣어요?
 CRISTIANO: Ragazzo, io ti capisco. Io sono nato a Testaccio. Mia nonna abitava in via Galvani. Adesso io abito a Pomezia. Perché qui non me lo posso permettere. Vendo case che non posso comprare. || 젊은이, 이해해요. 나도 테스타초에서 태어났어요. 우리 할머니가 갈바니 거리에 사셨어요. 지금 난 포메치아에 살아요. 여기선 감당이 안 되니까. 난 내가 살 수 없는 집을 팔아요.
@@ -139,7 +139,7 @@ RAHIM: Il disegno è fatto da chi vende. Non da chi costruisce. È diverso. Un v
 NADIA: Papà, potresti scriverlo? Quello che hai visto? Per l'avvocata? || 아빠, 그걸 써 줄 수 있어요? 본 거? 변호사님한테 드리게?
 RAHIM: Io non sono iscritto all'albo qui. In Italia sono un negoziante. Il mio diploma è di un altro paese. Per l'Italia io non sono ingegnere. || 난 여기서 기술사 등록이 안 돼 있어. 이탈리아에선 가게 주인이야. 내 학위는 다른 나라 거고. 이탈리아한텐 난 엔지니어가 아니야.
 SAMIR: Ma tu sei ingegnere. Lo sei lo stesso. || 그래도 할아버지는 엔지니어잖아요. 그래도 엔지니어예요.
-RAHIM: Lo sono qui dentro. Nella testa. Ma la carta dice negoziante. Però conosco una persona. L'ingegnere Morganti. Compra il riso da me da quindici anni. Gli faccio vedere le foto. Lui può firmare. || 여기 안에선 그렇지. 머릿속에선. 근데 서류엔 가게 주인이라고 돼 있어. 그래도 아는 사람이 하나 있다. 모르간티 엔지니어. 15년째 우리 가게에서 쌀을 사. 그 사람한테 사진을 보여 줄게. 그 사람은 서명할 수 있어.
+RAHIM: Lo sono qui dentro. Nella testa. Ma la carta dice negoziante. Però conosco una persona. L'ingegner Morganti. Compra il riso da me da quindici anni. Gli faccio vedere le foto. Lui può firmare. || 여기 안에선 그렇지. 머릿속에선. 근데 서류엔 가게 주인이라고 돼 있어. 그래도 아는 사람이 하나 있다. 모르간티 엔지니어. 15년째 우리 가게에서 쌀을 사. 그 사람한테 사진을 보여 줄게. 그 사람은 서명할 수 있어.
 NADIA: Grazie, papà. || 고마워요, 아빠.
 RAHIM: Non ringraziarmi. Mangia. Sei pallida. Ti ho messo da parte il riso basmati. E i dolci per Samir. || 고마워하지 마. 먹어. 얼굴이 창백해. 바스마티 쌀 따로 챙겨 놨다. 사미르 과자도.
 SAMIR: Nonno, posso dirti un segreto? Papà ha detto che se perdiamo la casa, posso andare a Dacca. Alla scuola internazionale. || 할아버지, 비밀 하나 말해도 돼요? 아빠가 그랬어요. 우리가 집을 잃으면 다카로 와도 된다고. 국제 학교로.

@@ -51,7 +51,7 @@ VALENTI: Circa cinquecento euro al mese. Su ventiquattromila euro lordi all'anno
 > 침묵 || 침묵
 FRANCO: Quindi è no. || 그러니까 안 된다는 거네요.
 VALENTI: Per un prestito personale di sessantamila euro... è no. Mi dispiace. Davvero. || 6만 유로 개인 대출은… 안 됩니다. 죄송해요. 정말로요.
-FRANCO: Trent'anni di conto corrente. Mai un giorno in rosso. E la risposta è no. || 30년 동안 당좌 계좌를 썼어요. 단 하루도 마이너스 안 났고요. 그런데 대답이 안 된다네요.
+FRANCO: Trent'anni di conto corrente. Mai un giorno in rosso. E la risposta è no. || 30년 동안 거래했어요. 계좌가 단 하루도 마이너스 난 적 없고요. 그런데 대답이 안 된다네요.
 VALENTI: Lo so. E le giuro che non dipende da me. Dipende da un algoritmo. A Milano. Io inserisco i dati e lui risponde. || 압니다. 그리고 맹세코 제가 정하는 게 아니에요. 알고리즘이 정해요. 밀라노에서. 제가 자료를 넣으면 그게 대답하죠.
 FRANCO: Un algoritmo. Il dottor Marchetti non aveva l'algoritmo. Aveva gli occhi. Mi ha guardato e ha detto: «Ceccarelli, tu il caffè lo sai fare. Ti do i soldi». || 알고리즘이라. 마르케티 씨한텐 알고리즘이 없었어요. 눈이 있었죠. 날 보더니 «체카렐리, 넌 커피 내릴 줄 아는구나. 돈 빌려줄게» 하더라고요.
 VALENTI: Erano altri tempi. Il dottor Marchetti oggi non potrebbe fare il direttore. || 그땐 다른 시절이었죠. 마르케티 씨는 요즘이었으면 지점장을 못 했을 거예요.
@@ -70,7 +70,7 @@ FRANCO: Più si vive, più si lavora. E quando si vive senza lavorare? || 오래
 VALENTI: Dopo. Un po'. Ma con i suoi contributi... non le posso dare il numero preciso. Deve chiedere all'INPS. Con lo SPID. || 그 뒤에요. 조금은요. 근데 체카렐리 씨 납입액으로는… 정확한 숫자는 말씀 못 드려요. INPS에 물어보셔야 해요. SPID로.
 GIULIA: L'ho già guardato, papà. Ieri sera. Sul sito. Con il tuo SPID. || 내가 벌써 봤어, 아빠. 어젯밤에. 사이트에서. 아빠 SPID로.
 FRANCO: Con il mio SPID? Quando ce l'ho fatto lo SPID? || 내 SPID로? 내가 언제 SPID를 만들었어?
-GIULIA: Ad aprile. Insieme a Sor Settimio. In posta. Con Samir. Te lo ricordi? Hai fatto la fila per un'ora e hai detto che era la cosa più bella che ti era successa in un mese. || 4월에. 세티미오 영감님이랑 같이. 우체국에서. 사미르랑. 기억 안 나? 한 시간 줄 서고는 한 달 동안 제일 좋은 일이었다고 했잖아.
+GIULIA: Ad aprile. Insieme a Sor Settimio. In posta. Con Samir. Te lo ricordi? Hai fatto la fila per un'ora e hai detto che era la cosa più bella che ti fosse successa in un mese. || 4월에. 세티미오 영감님이랑 같이. 우체국에서. 사미르랑. 기억 안 나? 한 시간 줄 서고는 한 달 동안 제일 좋은 일이었다고 했잖아.
 FRANCO: Ah, sì. La fila. E quanto prendo? || 아, 그래. 그 줄. 그래서 얼마 받는데?
 GIULIA: Circa novecentoquaranta euro al mese. Tra sei anni. || 한 달에 940유로쯤. 6년 뒤에.
 FRANCO: Novecentoquaranta. Come Settimio. Più o meno. Dopo quarant'anni di lavoro. || 940. 세티미오 영감님이랑 비슷하네. 40년 일하고.
@@ -118,16 +118,16 @@ SETTIMIO: Benvenuto nel club. Anche a me hanno detto no. Nel 1985. Volevo compra
 GIULIA: Davvero? L'Ente vendeva? || 정말요? 기관이 팔았어요?
 SETTIMIO: Per due anni. Poi ha smesso. Io avevo i soldi per la metà. La banca mi ha detto: «Lei lavora ai Mercati Generali. Lavoro precario». Precario! Trent'anni di lavoro. || 2년 동안. 그러고는 그만뒀지. 난 절반 값은 있었어. 은행이 그러더라. «중앙 도매시장에서 일하시죠. 불안정한 직업이네요». 불안정하대! 30년을 일했는데.
 FRANCO: E poi? || 그래서요?
-SETTIMIO: E poi niente. Teresa ha detto: «Pazienza. La casa non è nostra sulla carta. Ma è nostra nella vita». E abbiamo continuato a pagare l'affitto. Quarantun anni. || 그래서 아무것도. 테레사가 그랬지. «괜찮아. 서류상으론 우리 집이 아니어도, 삶에선 우리 집이야». 그리고 계속 월세를 냈어. 41년.
+SETTIMIO: E poi niente. Teresa ha detto: «Pazienza. La casa non è nostra sulla carta. Ma è nostra nella vita». E abbiamo continuato a pagare l'affitto. Quarantun anni. || 그러고는 끝이었지. 테레사가 그랬지. «괜찮아. 서류상으론 우리 집이 아니어도, 삶에선 우리 집이야». 그리고 계속 월세를 냈어. 41년.
 GIULIA: Quarantun anni di affitto. Avrebbe pagato la casa tre volte. || 41년 월세. 집값을 세 번은 냈겠네요.
 SETTIMIO: Quattro. L'ho calcolato una sera. Poi ho smesso di calcolare. Fa male. || 네 번. 어느 날 저녁에 계산해 봤어. 그러고는 계산을 그만뒀지. 아프거든.
 FRANCO: E adesso un fondo ci ha comprati tutti. Con la sua casa dentro. Pagata quattro volte. || 그런데 이제 펀드가 우리를 다 샀어요. 네 번이나 값을 치른 영감님 집까지 통째로.
-SETTIMIO: Ecco perché la cooperativa mi piace. Non per diventare padrone. Io non voglio essere padrone di niente. Voglio solo che la casa resti a chi la vive. Come diceva Teresa. Nella vita, non sulla carta. || 그래서 협동조합이 마음에 들어. 주인이 되려는 게 아니야. 난 아무것도 주인이 되고 싶지 않아. 집이 거기 사는 사람한테 남았으면 할 뿐이지. 테레사 말처럼. 서류가 아니라 삶에서.
+SETTIMIO: Ecco perché la cooperativa mi piace. Non per diventare padrone. Io non voglio essere padrone di niente. Voglio solo che la casa resti a chi la vive. Come diceva Teresa. Nella vita, non sulla carta. || 그래서 협동조합이 마음에 들어. 주인이 되려는 게 아니야. 난 그 무엇의 주인도 되고 싶지 않아. 집이 거기 사는 사람한테 남았으면 할 뿐이지. 테레사 말처럼. 서류가 아니라 삶에서.
 GIULIA: «Nella vita, non sulla carta». È esattamente la proprietà indivisa. Nessuno è padrone. Tutti ci vivono. || «서류가 아니라 삶에서». 그게 정확히 공동 소유예요. 아무도 주인이 아니고. 모두가 거기 살죠.
-SETTIMIO: Allora Teresa era più avanti di tutti. Anche delle banche. || 그럼 테레사가 다들보다 앞서 있었구먼. 은행보다도.
+SETTIMIO: Allora Teresa era più avanti di tutti. Anche delle banche. || 그럼 테레사가 누구보다 앞서 있었구먼. 은행보다도.
 FRANCO: E la direttrice della banca ha scritto una tesi su questo. Centotrenta pagine. || 그리고 은행 지점장이 그걸로 논문을 썼대요. 130쪽.
 SETTIMIO: E tu, Giulia? Berlino ti ha risposto? Il mese in più? || 그리고 줄리아, 넌? 베를린에서 답 왔니? 한 달 더 달라는 거?
-GIULIA: Mi ha risposto il giorno dopo la festa. «No problem. We wait until October 15th». Sono molto gentili, i tedeschi. Fa quasi paura. || 잔치 다음 날 답이 왔어요. «괜찮아요. 10월 15일까지 기다릴게요». 독일 사람들 엄청 친절해요. 거의 무서울 정도로.
+GIULIA: Mi ha risposto il giorno dopo la festa. «No problem. We can wait until October 15th». Sono molto gentili, i tedeschi. Fa quasi paura. || 잔치 다음 날 답이 왔어요. «괜찮아요. 10월 15일까지 기다릴게요». 독일 사람들 엄청 친절해요. 거의 무서울 정도로.
 SETTIMIO: Quando qualcuno è troppo gentile, ti vuole davvero. Vale per i tedeschi e per le donne. || 누가 너무 친절하면 정말로 너를 원하는 거야. 독일 사람한테도, 여자한테도 통하는 얘기지.
 FRANCO: Sor Settimio! || 영감님!
 SETTIMIO: Cosa ho detto? Teresa era gentilissima con me. Per due anni. Poi mi ha sposato. || 내가 뭘? 테레사도 나한테 엄청 친절했어. 2년 동안. 그러고는 나랑 결혼했지.

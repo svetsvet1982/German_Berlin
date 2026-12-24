@@ -16,7 +16,7 @@
 # 장면 1 — CHIUSO PER FERIE
 TIZIANA: Franco, hai visto? Anche il fornaio ha chiuso. Fino al trentuno. Il cartello dice: «Chiuso per ferie. Buone vacanze a tutti». || 프랑코, 봤어? 빵집도 닫았어. 31일까지. 종이에 «휴가로 문 닫음. 모두 즐거운 휴가 보내세요»래.
 FRANCO: E i cornetti chi me li porta? || 그럼 코르네토는 누가 갖다줘?
-TIZIANA: Un forno di Ostiense. Più caro. E più piccoli. Li ho già ordinati. || 오스티엔세 빵집. 더 비싸. 더 작고. 벌써 주문했어.
+TIZIANA: Un forno dell'Ostiense. Più caro. E più piccoli. Li ho già ordinati. || 오스티엔세 빵집. 더 비싸. 더 작고. 벌써 주문했어.
 FRANCO: Più cari e più piccoli. Come tutto, quest'anno. || 더 비싸고 더 작고. 올해 다 그렇지 뭐.
 TIZIANA: Franco, e noi? Quando chiudiamo? Tutta Roma è in vacanza. Noi siamo gli unici scemi aperti. || 프랑코, 그럼 우리는? 우린 언제 닫아? 로마 전체가 휴가인데. 문 연 바보는 우리뿐이야.
 FRANCO: Noi non siamo scemi. Siamo un servizio pubblico. Sor Settimio ha bisogno del macchiato. I turisti hanno bisogno dell'acqua. E chi resta a Roma ha bisogno di qualcuno che resta. || 우린 바보 아니야. 공공 서비스야. 세티미오 영감님은 마키아토가 필요하고, 관광객은 물이 필요하고, 로마에 남은 사람은 같이 남은 누군가가 필요해.
@@ -40,8 +40,8 @@ FRANCO: Il caro voli. Ne parlano al telegiornale tutte le estati. E tutte le est
 SIMONE: E il traghetto? Ho guardato anche il traghetto. Con il motorino. Duecento euro. E dodici ore. || 배는요? 배도 봤어요. 스쿠터 싣고. 200유로. 그리고 열두 시간.
 DAVIDE: E il treno? Io ho portato mia nonna in treno. Da Scilla a Roma. Undici ore. Ma costava meno. || 기차는요? 저는 할머니를 기차로 모셔 왔어요. 실라에서 로마까지. 열한 시간. 근데 더 쌌어요.
 ROSA: Undici ore. Ma con il panino al pesce spada. E una signora di Cosenza che mi ha raccontato tutta la sua vita. Tre matrimoni. È stato un bel viaggio. || 열한 시간. 근데 황새치 파니노 들고. 그리고 코센차에서 온 부인이 자기 인생 얘길 다 해 줬어. 결혼만 세 번. 좋은 여행이었다.
-SIMONE: Buonasera, signora! Lei è la nonna di Davide? Quella della finestra? || 안녕하세요, 할머님! 다비데 할머니세요? 그 창문 얘기의?
-ROSA: Sono io. Quella della finestra. Ormai mi conoscono tutti a Testaccio così. || 나야. 그 창문 얘기의. 이제 테스타초에선 다들 나를 그렇게 알아.
+SIMONE: Buonasera, signora! Lei è la nonna di Davide? Quella della finestra? || 안녕하세요, 할머님! 다비데 할머니세요? 그 창문 할머니?
+ROSA: Sono io. Quella della finestra. Ormai mi conoscono tutti a Testaccio così. || 나야. 그 창문 할머니. 이제 테스타초에선 다들 나를 그렇게 알아.
 DAVIDE: Nonna è famosa. Più di me. || 할머니가 유명해요. 저보다 더.
 SIMONE: Allora, nonna, mi dica lei. Vado in Sicilia a trecentoventi euro, o resto a Roma? || 그럼 할머님, 말씀해 주세요. 320유로 내고 시칠리아 가요, 아니면 로마에 남아요?
 ROSA: Dipende. Il cugino è simpatico? || 경우에 따라 다르지. 사촌이 좋은 사람이냐?
@@ -62,7 +62,7 @@ DAVIDE: Io andrei... a casa. A Scilla. Ma non per due giorni. Per sempre. Con un
 ROSA: Davidù... || 다비두…
 DAVIDE: Ma il lavoro vero a Scilla non c'è. Quindi il gioco non vale. || 근데 실라엔 진짜 일자리가 없어요. 그러니까 이 게임은 무효예요.
 TIZIANA: Il gioco vale sempre. È un gioco. E lei, signora Rosa? || 게임은 늘 유효해. 게임이잖아. 할머님은요?
-ROSA: Io? Io andrei a Stoccarda. A vedere la fabbrica dove ha lavorato mio marito. Lui non me l'ha mai fatta vedere. Diceva che era brutta. Ma io voglio vedere dove stava, quando io lo aspettavo. || 나? 나는 슈투트가르트에 가겠어. 우리 영감이 일했던 공장 보러. 한 번도 안 보여 줬거든. 못생긴 데라고. 근데 내가 기다리던 동안 그 양반이 어디 있었는지 보고 싶어.
+ROSA: Io? Io andrei a Stoccarda. A vedere la fabbrica dove ha lavorato mio marito. Lui non me l'ha mai fatta vedere. Diceva che era brutta. Ma io voglio vedere dove stava, quando io lo aspettavo. || 나? 나는 슈투트가르트에 가겠어. 우리 영감이 일했던 공장 보러. 한 번도 안 보여 줬거든. 보기 흉한 데라고. 근데 내가 기다리던 동안 그 양반이 어디 있었는지 보고 싶어.
 > 잠시 침묵 || 잠시 침묵
 SIMONE: Questo gioco è diventato triste. || 이 게임 슬퍼졌네요.
 TIZIANA: I giochi d'agosto diventano sempre tristi. Fa troppo caldo per essere allegri. || 8월 게임은 늘 슬퍼져. 즐겁기엔 너무 덥거든.
@@ -71,7 +71,7 @@ TIZIANA: Io? In un albergo di lusso. A Capri. Dove qualcuno mi porta il caffè a
 FRANCO: Il caffè a letto. Ecco. È il sogno di tutti i baristi. Che qualcuno lo faccia a noi. || 침대로 커피. 그렇지. 바 주인들의 꿈이야. 누가 우리한테 해 주는 거.
 
 # 장면 4 — LE ALTERNATIVE
-SIMONE: Va bene, sogniamo meno. Vacanze vere, ma che costano poco. Idee? || 좋아요, 꿈은 좀 줄이고. 진짜 휴가인데 싼 거. 아이디어 있어요?
+SIMONE: Va bene, sogniamo meno. Vacanze vere, ma che costino poco. Idee? || 좋아요, 꿈은 좀 줄이고. 진짜 휴가인데 싼 거. 아이디어 있어요?
 DAVIDE: Il lago di Bracciano. Un'ora di treno. L'acqua è pulita e si vede il castello. Me l'ha detto Giacomo. || 브라차노 호수. 기차로 한 시간. 물도 깨끗하고 성도 보여요. 자코모가 알려 줬어요.
 TIZIANA: Bracciano! Ci andavo da ragazza con il motorino. Due ore di curve. Tornavo nera di sole e di smog. || 브라차노! 어릴 때 스쿠터 타고 갔었는데. 커브길 두 시간. 햇볕이랑 매연 때문에 새까매져서 돌아왔지.
 SIMONE: Oppure il campeggio. A Sabaudia. Una tenda costa venti euro a notte. Il mare è bellissimo. Le dune, il promontorio... || 아니면 캠핑. 사바우디아에서. 텐트 하나가 1박에 20유로예요. 바다가 정말 예뻐요. 모래 언덕, 곶…
@@ -110,7 +110,7 @@ ROSA: Io porto il pesce spada. Ho portato due chili in valigia. Nel ghiaccio. ||
 DAVIDE: Nonna! Hai portato il pesce spada in treno? Per undici ore? || 할머니! 기차에 황새치를 싣고 왔어? 열한 시간 동안?
 ROSA: Certo. A Roma il pesce non sa di niente. Lo sanno tutti. || 그럼. 로마 생선은 아무 맛도 안 나. 다들 알아.
 FRANCO: Signora, questa frase a Roma è pericolosa. Ma per il pesce spada la perdono. || 할머님, 로마에서 그런 말은 위험해요. 근데 황새치 때문에 용서해 드릴게요.
-TIZIANA: Io porto la mia amatriciana. Fredda non è buona. Allora faccio le polpette. || 난 아마트리치아나 가져갈게. 식으면 맛없으니까. 그럼 미트볼을 만들게.
+TIZIANA: Io porterei la mia amatriciana. Ma fredda non è buona. Allora faccio le polpette. || 내 아마트리치아나를 가져가고 싶은데, 식으면 맛없어. 그럼 미트볼을 만들게.
 SIMONE: Io porto la birra. E un ventilatore. Ne ho uno in officina. Gigante. || 전 맥주 가져갈게요. 그리고 선풍기. 가게에 하나 있어요. 거대한 거.
 FRANCO: E io porto il caffè. Con la moka. Come Sor Settimio. || 그리고 나는 커피 가져갈게. 모카포트로. 세티미오 영감님처럼.
 
@@ -129,17 +129,17 @@ FRANCO: Il pescivendolo del mercato è chiuso per ferie. Fino al trentuno. || �
 ROSA: Allora due chili. E tanto pane. Il pane romano almeno è buono? || 그럼 2킬로. 그리고 빵을 많이. 로마 빵은 그래도 맛있지?
 TIZIANA: Il fornaio è chiuso anche lui. Pane di Ostiense. Più caro e più piccolo. || 빵집도 닫았어요. 오스티엔세 빵이에요. 더 비싸고 더 작아요.
 ROSA: Roma ad agosto è come un paese abbandonato. Ma con i monumenti. || 8월의 로마는 버려진 마을 같구나. 유적만 있는.
-SIMONE: È la definizione perfetta. La scrivo sul gruppo. || 완벽한 정의네요. 단톡방에 써야겠다.
+SIMONE: È la definizione perfetta. La scrivo nel gruppo. || 완벽한 정의네요. 단톡방에 써야겠다.
 TIZIANA: Allora è deciso? Ferragosto sul terrazzo. Alle otto. Ognuno porta qualcosa. || 그럼 결정된 거지? 페라고스토 옥상에서. 여덟 시. 각자 하나씩.
-FRANCO: Deciso. Se Loredana dice sì. || 결정. 로레다나가 좋다고 하면.
-TIZIANA: Dirà sì. Con il cappuccino giusto, tutti dicono sì. || 좋다고 할 거야. 제대로 된 카푸치노면 다들 좋다고 해.
+FRANCO: Deciso. Se Loredana dice di sì. || 결정. 로레다나가 좋다고 하면.
+TIZIANA: Dirà di sì. Con il cappuccino giusto, tutti dicono di sì. || 좋다고 할 거야. 제대로 된 카푸치노면 다들 좋다고 해.
 
 # 장면 7 — LA SERA
 ROSA: Franco, una cosa. Prima, nel gioco. Buenos Aires. Il tango. || 프랑코, 하나만. 아까 게임에서. 부에노스아이레스. 탱고.
 FRANCO: Lo so. Ho detto troppo. || 알아요. 말이 너무 많았죠.
-ROSA: No. Ha detto la cosa giusta. Senta una vecchia. Quando mio marito è morto, avevamo un viaggio in programma. A Lourdes. Non ci siamo mai andati. || 아니. 맞는 말을 했어요. 늙은이 말 좀 들어요. 우리 영감이 죽었을 때, 우린 여행 계획이 있었어. 루르드로. 결국 못 갔지.
+ROSA: No. Ha detto la cosa giusta. Senta una vecchia. Quando mio marito è morto, avevamo un viaggio in programma. A Lourdes. Non ci siamo mai andati. || 아니. 맞는 말을 했어요. 늙은이 말 좀 들어요. 우리 영감이 죽었을 때, 우린 여행 계획이 있었어요. 루르드로. 결국 못 갔죠.
 FRANCO: Mi dispiace. || 유감이에요.
-ROSA: Tre anni dopo ci sono andata da sola. Con il pullman della parrocchia. E ho portato la sua foto nella borsa. È stato il viaggio più bello della mia vita. || 3년 뒤에 혼자 갔어. 성당 버스 타고. 그 양반 사진을 가방에 넣고. 내 인생에서 제일 좋은 여행이었어.
+ROSA: Tre anni dopo ci sono andata da sola. Con il pullman della parrocchia. E ho portato la sua foto nella borsa. È stato il viaggio più bello della mia vita. || 3년 뒤에 혼자 갔어요. 성당 버스 타고. 그 양반 사진을 가방에 넣고. 내 인생에서 제일 좋은 여행이었어요.
 FRANCO: Con la foto. || 사진을 갖고.
 ROSA: Con la foto. Lei vada a Buenos Aires, un giorno. Con la foto di Anna. Non adesso. Quando il palazzo è salvo. Ma ci vada. || 사진을 갖고. 당신도 언젠가 부에노스아이레스에 가요. 안나 사진을 갖고. 지금 말고. 건물이 무사하면. 그래도 꼭 가요.
 FRANCO: E il bar? Chi apre la mattina? || 그럼 바는요? 아침엔 누가 열어요?
@@ -151,7 +151,7 @@ ROSA: Non a me. Alla foto. || 나한테 말고. 사진한테 약속해요.
 @points
 - 조건법 현재: «Vorrei una settimana», «Dove andreste?», «Io andrei in Giappone», «Andrei a Buenos Aires», «Potremmo fare qualcosa insieme». 바람과 제안의 부드러운 톤으로. 어미 -rei/-resti/-rebbe/-remmo/-reste/-rebbero를 또렷이.
 - 비현실 가정: «Se i soldi non fossero un problema, dove andreste?» — se + 접속법 반과거 + 조건법. se절 다음에 쉬고 질문으로 올린다.
-- 선택·타협: «Ma ad agosto no. A settembre», «Ci sto», «Allora no», «Potremmo...», «Deciso. Se Loredana dice sì». 짧은 결정의 말은 단호하게.
+- 선택·타협: «Ma ad agosto no. A settembre», «Ci sto», «Allora no», «Potremmo...», «Deciso. Se Loredana dice di sì». 짧은 결정의 말은 단호하게.
 - 비교: «Più cari e più piccoli», «Il mare a settembre è più bello. E costa la metà», «da sessanta a trecentoventi».
 - 이중자음: «cornetti», «traghetto», «ventilatore»(홑), «polpette», «moka»(홑), «rampe»(홑), «abbandonato», «pullman».
 - 'sc': «pesce»[ʃ], «pescivendolo»[ʃ] ↔ «scemi»[ʃ](sce), «scusare»[sk].

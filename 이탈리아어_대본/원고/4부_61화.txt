@@ -29,7 +29,7 @@ SHIRIN: Questo lo dico in bengalese nella testa. Poi traduco. Dieci secondi. Gli
 RAHIM: Per questo non è mai voluta venire al bar di Franco. In quarant'anni. Nemmeno per un caffè. || 그래서 40년 동안 프랑코네 바에 한 번도 안 가려고 했지. 커피 한 잔도.
 SHIRIN: Al bar si parla veloce. E si ride. E io non capisco perché ridono. Allora rido anche io. In ritardo. Come una stupida. || 바에선 빨리 말하잖아. 그리고 웃어. 난 왜 웃는지 몰라. 그래서 나도 웃어. 늦게. 바보처럼.
 NADIA: Ammu, al Cantone ridono di tutto. Anche delle cose che non fanno ridere. Nessuno se ne accorge, se ridi in ritardo. || 엄마, 칸토네에선 다 웃어. 안 웃긴 것도. 늦게 웃어도 아무도 몰라.
-SHIRIN: Io me ne accorgo. Basta così. A tavola. Il biryani si fredda. Il biryani freddo è un insulto alla nonna. || 나는 알아. 됐어. 식탁으로. 비리야니 식는다. 식은 비리야니는 할머니한테 대한 모욕이야.
+SHIRIN: Io me ne accorgo. Basta così. A tavola. Il biryani si fredda. Il biryani freddo è un insulto alla nonna. || 나는 알아. 됐어. 식탁으로. 비리야니 식는다. 식은 비리야니는 할머니에 대한 모욕이야.
 
 # 장면 2 — IL BIRYANI
 > 식탁. 커다란 냄비를 열자 김이 오른다. 양고기와 감자, 사프란 밥. 라힘이 접시를 돌린다 || 식탁. 커다란 냄비를 열자 김이 오른다. 양고기와 감자, 사프란 밥. 라힘이 접시를 돌린다
@@ -68,8 +68,8 @@ RUMANA: Chiedeva di ridurre gli anni. Per diventare italiani, uno straniero deve
 SAMIR: E io? Io sono italiano? Io sono nato al San Giovanni. || 그럼 저는요? 전 이탈리아 사람이에요? 산조반니 병원에서 태어났는데.
 NADIA: Tu sei italiano dalla nascita. Perché io sono italiana. Io lo sono diventata a diciotto anni. Perché sono nata qui e ci ho vissuto sempre. Ho fatto la domanda il giorno del mio compleanno. || 넌 태어날 때부터 이탈리아 사람이야. 엄마가 이탈리아 사람이니까. 엄마는 열여덟 살에 됐어. 여기서 태어나서 계속 살았으니까. 생일날 신청했어.
 RUMANA: Io no. Io sono arrivata a tre anni. Da Dacca. Ho fatto qui l'asilo, le elementari, il liceo, l'università. La Sapienza. Ho votato per la prima volta a ventitré anni. Per vent'anni ho avuto il permesso di soggiorno. Rinnovato in questura. In fila alle sei di mattina. Con la mamma. || 난 아니야. 세 살 때 왔어. 다카에서. 여기서 유치원, 초등학교, 고등학교, 대학교를 다녔어. 사피엔차 대학. 처음 투표한 게 스물세 살 때야. 20년 동안 체류 허가증으로 살았어. 경찰청에서 갱신하면서. 새벽 여섯 시부터 줄 서서. 엄마랑.
-SAMIR: Vent'anni in fila. Per essere quello che eri già. || 20년 동안 줄 서기. 이미 그런 사람이 되려고.
-RUMANA: Esatto, Samir. Per essere quello che ero già. Romana. Io sogno in romanesco. Mi arrabbio in romanesco. Ma sulla carta, per vent'anni, ero «cittadina del Bangladesh». || 맞아, 사미르. 이미 그런 사람이 되려고. 로마 사람. 난 로마 사투리로 꿈꿔. 로마 사투리로 화내고. 근데 서류상으로는 20년 동안 «방글라데시 국민»이었어.
+SAMIR: Vent'anni in fila. Per essere quello che eri già. || 20년 동안 줄 서기. 이미 그런 사람이었는데, 그게 되려고.
+RUMANA: Esatto, Samir. Per essere quello che ero già. Romana. Io sogno in romanesco. Mi arrabbio in romanesco. Ma sulla carta, per vent'anni, ero «cittadina del Bangladesh». || 맞아, 사미르. 이미 그런 사람이었는데, 그게 되려고. 로마 사람. 난 로마 사투리로 꿈꿔. 로마 사투리로 화내고. 근데 서류상으로는 20년 동안 «방글라데시 국민»이었어.
 SHIRIN: Rumana, non parlare di politica a tavola. Il biryani si offende. || 루마나, 식탁에서 정치 얘기 하지 마. 비리야니가 기분 나빠해.
 RUMANA: Khala, il biryani è politica. Viene da Dacca e si mangia a Roma. Più politico di così. || 이모, 비리야니가 정치예요. 다카에서 와서 로마에서 먹잖아요. 이보다 더 정치적인 게 어딨어요.
 

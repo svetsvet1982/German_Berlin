@@ -26,7 +26,7 @@ DAVIDE: Il mio? Non l'ho ancora messo. Sono qui da dieci giorni. || 내 거? 아
 ROSA: E la posta? Dove ti arriva la posta? || 그럼 우편물은? 우편물은 어디로 오니?
 DAVIDE: La posta... ancora a Scilla. A casa vostra. Ho la residenza lì. || 우편물은… 아직 실라로 와. 할머니네 집으로. 주소가 거기로 돼 있어.
 ROSA: Allora devi spostarla. Tuo nonno diceva sempre: «Un uomo senza residenza è un uomo senza casa». Anche se ha due finestre. || 그럼 옮겨야지. 네 할아버지가 늘 그랬다. «주소 없는 남자는 집 없는 남자다». 창문이 두 개라도.
-DAVIDE: Lo so, nonna. Stamattina vado all'anagrafe. Al Municipio. C'è lo sportello aperto anche ad agosto. || 알아, 할머니. 오늘 아침에 주민센터 가. 구청에. 8월에도 창구 연대.
+DAVIDE: Lo so, nonna. Stamattina vado all'anagrafe. Al Municipio. C'è lo sportello aperto anche ad agosto. || 알아, 할머니. 오늘 아침에 주민센터 가. 구청에. 8월에도 창구가 열려 있대.
 ROSA: Vengo con te. Voglio vedere come funziona Roma. || 나도 같이 가마. 로마가 어떻게 돌아가는지 보고 싶다.
 DAVIDE: Nonna, è una fila lunga. Fa caldo. || 할머니, 줄이 길어. 덥고.
 ROSA: Io ho fatto la fila per il pane nel 1943. A Scilla. Con le bombe. Una fila all'anagrafe non mi fa paura. || 난 1943년에 빵 사려고 줄 섰다. 실라에서. 폭탄 떨어지는데. 주민센터 줄 따위 안 무서워.
@@ -42,13 +42,13 @@ DAVIDE: No. Ha detto: «È più semplice». || 아니. «그게 간단하다»�
 ROSA: «È più semplice». Anche tuo zio Pasquale, quando vendeva il pesce senza scontrino, diceva «è più semplice». Poi è arrivata la Finanza. Non era più semplice. || «그게 간단하다». 네 파스콸레 삼촌도 영수증 없이 생선 팔 때 «그게 간단하다» 했지. 그러다 재무경찰이 왔다. 더는 간단하지 않더라.
 DAVIDE: Lo so, nonna. Lo sapevo anche quel giorno. Ma c'erano venti persone in fila. E tu arrivavi il dieci agosto. || 알아, 할머니. 그날도 알았어. 근데 줄 선 사람이 스무 명이었어. 그리고 할머니가 8월 10일에 오는데.
 ROSA: Allora è colpa mia? || 그럼 할머니 탓이냐?
-DAVIDE: No! È colpa mia. Volevo una finestra da farti vedere. Ho detto sì senza pensare. || 아니! 내 탓이야. 할머니한테 보여 줄 창문이 갖고 싶었어. 생각도 안 하고 하겠다고 했어.
+DAVIDE: No! È colpa mia. Volevo una finestra da farti vedere. Ho detto di sì senza pensare. || 아니! 내 탓이야. 할머니한테 보여 줄 창문이 갖고 싶었어. 생각도 안 하고 하겠다고 했어.
 ROSA: Una finestra. Per me. Davidù... || 창문이라. 나 때문에. 다비두…
 DAVIDE: E adesso cosa faccio? Senza residenza a Roma non posso avere il medico di base. Non posso votare qui. E se Ottavi domani mi manda via, non ho niente in mano. Neanche un foglio. || 이제 어떡하지? 로마에 주소 없으면 가정의도 못 정해. 여기서 투표도 못 하고. 그리고 오타비가 내일 나가라고 하면 나한텐 아무것도 없어. 종이 한 장도.
 ROSA: Una cosa ce l'hai. Ce l'hai in mano adesso. Il telefono. Chiama qualcuno che sa. || 하나는 있지. 지금 손에 있잖니. 휴대폰. 아는 사람한테 전화해.
 DAVIDE: Chi? || 누구한테?
 ROSA: Non lo so. Tu sei di Roma adesso. Io sono di Scilla. A Scilla chiamerei il prete. || 나야 모르지. 넌 이제 로마 사람이잖니. 난 실라 사람이고. 실라에선 신부님한테 전화하겠지만.
-DAVIDE: Il prete no. Ma... Giulia mi ha dato un numero. Uno sportello del sindacato inquilini. Qui vicino, a San Paolo. Il martedì mattina sono aperti anche ad agosto. || 신부님은 아니고. 근데… 줄리아 누나가 번호를 하나 줬어. 세입자 노조 상담 창구. 여기 근처 산파올로에. 화요일 아침엔 8월에도 연대.
+DAVIDE: Il prete no. Ma... Giulia mi ha dato un numero. Uno sportello del sindacato inquilini. Qui vicino, a San Paolo. Il martedì mattina sono aperti anche ad agosto. || 신부님은 아니고. 근데… 줄리아 누나가 번호를 하나 줬어. 세입자 노조 상담 창구. 여기 근처 산파올로에. 화요일 아침엔 8월에도 문을 연대.
 ROSA: Oggi è martedì. Andiamo. || 오늘 화요일이다. 가자.
 DAVIDE: Nonna, hai novant'anni e trentaquattro gradi. || 할머니, 아흔에 34도야.
 ROSA: E tu hai ventisette anni e nessun contratto. Chi sta peggio? || 넌 스물일곱에 계약서도 없지. 누가 더 딱하냐?
@@ -62,7 +62,7 @@ MARTA: E l'avete firmata, questa scrittura privata? || 그 사적인 계약서�
 DAVIDE: Sì. Un foglio. Eccolo. C'è scritto il mio nome, il suo, l'indirizzo, la cifra. E le firme. || 네. 종이 한 장이요. 여기요. 제 이름, 그 사람 이름, 주소, 금액. 그리고 서명이요.
 MARTA: Bene. Questo è importante. Questa è una prova. E i pagamenti? Bonifico? || 좋아요. 이게 중요해요. 이게 증거예요. 그리고 돈은요? 계좌 이체요?
 DAVIDE: Contanti. Novecento di cauzione e quattrocentocinquanta per agosto. Senza ricevuta. || 현금이요. 보증금 900에 8월 월세 450. 영수증 없이요.
-MARTA: Senza ricevuta. Peccato. Ma ci sono altri modi. Qualcuno l'ha visto pagare? Messaggi? || 영수증이 없다니. 아쉽네요. 근데 다른 방법이 있어요. 돈 내는 걸 본 사람 있어요? 메시지는요?
+MARTA: Senza ricevuta. Peccato. Ma ci sono altri modi. Qualcuno ti ha visto pagare? Messaggi? || 영수증이 없다니. 아쉽네요. 근데 다른 방법이 있어요. 돈 내는 걸 본 사람 있어요? 메시지는요?
 DAVIDE: Ah, sì! Ho un messaggio. Lui mi ha scritto: «Lunedì porti la cauzione, novecento, in contanti». E poi: «Ricevuto, grazie». || 아, 네! 메시지가 있어요. 그 사람이 이렇게 보냈어요. «월요일에 보증금 900 현금으로 가져와요». 그다음에 «받았어요, 고마워요».
 MARTA: Perfetto. Fai uno screenshot. Anzi, tre. Mettili in tre posti diversi. || 완벽해요. 화면 캡처해 둬요. 아니, 세 번. 세 군데에 나눠서 저장해요.
 ROSA: Ecco. Lo vedi? Il telefono serve. || 거 봐라. 휴대폰이 쓸모 있지.
@@ -75,7 +75,7 @@ DAVIDE: Ridurre l'affitto? || 월세를 깎아요?
 MARTA: In certi casi. Non prometto niente. Ogni caso è diverso. Ma prima di tutto: si parla. Con calma. Una lettera. Gentile, ma chiara. «Le chiedo di registrare il contratto entro trenta giorni». || 경우에 따라서요. 약속은 못 해요. 사안마다 달라요. 근데 무엇보다 먼저, 대화부터 해요. 차분하게. 편지 한 통. 정중하지만 분명하게. «30일 안에 계약을 신고해 주시기 바랍니다».
 DAVIDE: E se si arrabbia? Se mi manda via? Ho già dormito quattro mesi su un divano. || 화내면요? 저를 내쫓으면요? 저 벌써 넉 달을 소파에서 잤어요.
 MARTA: Se ti manda via perché chiedi un tuo diritto, sarebbe un problema grosso per lui. Molto più grosso che per te. Il fisco non scherza con gli affitti in nero. || 권리를 요구했다고 내쫓으면 그 사람한테 큰 문제가 될 거예요. 당신보다 훨씬 큰 문제요. 세무 당국은 무신고 월세에 관대하지 않아요.
-ROSA: Vede, signora? È come diceva mio marito. La legge è come il mare. Calma per chi sa nuotare. || 들었냐? 우리 영감이 하던 말 그대로네. 법은 바다 같다. 헤엄칠 줄 아는 사람한테는 잔잔하다.
+ROSA: Vede, signora? È come diceva mio marito. La legge è come il mare. Calma per chi sa nuotare. || 거 보세요? 우리 영감이 하던 말 그대로네요. 법은 바다 같다. 헤엄칠 줄 아는 사람한테는 잔잔하다.
 MARTA: Suo marito era un uomo saggio, signora. || 남편분이 현명한 분이셨네요, 할머님.
 ROSA: Era un pescatore. È lo stesso. || 어부였어요. 그게 그거죠.
 
@@ -89,7 +89,7 @@ DAVIDE: Lo so. Ma senza residenza non posso avere il medico. E io lavoro, pago, 
 OTTAVI: Registrare il contratto? Così io pago le tasse e tu paghi di più. È questo che vuoi? Pensaci bene, Greco. Con la registrazione l'affitto diventa cinquecentocinquanta. || 계약을 신고하라고? 그럼 나는 세금을 내고 당신은 더 내게 되는데. 그걸 원해요? 잘 생각해요, 그레코 씨. 신고하면 월세가 550이 돼요.
 DAVIDE: Cinquecentocinquanta? || 550이요?
 MARTA: Non può aumentarlo così. Il contratto firmato dice quattrocentocinquanta. Digli che hai già parlato con il sindacato inquilini. || 그렇게 마음대로 못 올려요. 서명한 계약서엔 450이라고 돼 있잖아요. 세입자 노조랑 이미 상담했다고 말해요.
-DAVIDE: Signor Ottavi, il foglio che abbiamo firmato dice quattrocentocinquanta. E sono qui con il sindacato inquilini. Hanno detto che la legge è chiara. || 오타비 씨, 우리가 서명한 종이엔 450이라고 써 있어요. 그리고 저 지금 세입자 노조에 와 있어요. 법이 분명하대요.
+DAVIDE: Signor Ottavi, il foglio che abbiamo firmato dice quattrocentocinquanta. E sono qui con il sindacato inquilini. Hanno detto che la legge è chiara. || 오타비 씨, 우리가 서명한 종이엔 450이라고 쓰여 있어요. 그리고 저 지금 세입자 노조에 와 있어요. 법이 분명하대요.
 OTTAVI: Il sindacato. Ah. Ho capito. || 노조라. 아. 알겠어요.
 > 긴 침묵 || 긴 침묵
 OTTAVI: Senta, Greco. Facciamo così. A settembre, quando torno dal mare, vediamo. Con calma. Va bene? || 이봐요, 그레코 씨. 이렇게 합시다. 9월에 바다에서 돌아가면 봅시다. 차분하게. 됐어요?
@@ -113,7 +113,7 @@ MARTA: Trentatré domande? Mi piace già questa signora. Chi è la vostra avvoca
 DAVIDE: L'avvocata Sabatini. Ma è in ferie fino a settembre. || 사바티니 변호사요. 근데 9월까지 휴가예요.
 MARTA: Elena Sabatini? È bravissima. È stata mia praticante, trent'anni fa. Le scrivo io. Non per farla tornare dalle ferie. Ma perché a settembre vi riceva per primi. || 엘레나 사바티니? 아주 유능해요. 30년 전에 내 밑에서 수습했어요. 내가 연락할게요. 휴가에서 돌아오라는 게 아니라, 9월에 여러분을 제일 먼저 만나라고.
 DAVIDE: Davvero? Lei farebbe questo per noi? || 정말요? 저희를 위해 그렇게 해 주시겠어요?
-MARTA: Lo faccio per me. Ho visto troppi palazzi svuotarsi. Uno alla volta. Vorrei vederne uno che resiste. || 나를 위해서 하는 거예요. 너무 많은 건물이 비어 가는 걸 봤어요. 한 명씩. 버티는 건물 하나쯤은 보고 싶어요.
+MARTA: Lo faccio per me. Ho visto troppi palazzi svuotarsi. Uno alla volta. Vorrei vederne uno che resista. || 나를 위해서 하는 거예요. 너무 많은 건물이 비어 가는 걸 봤어요. 한 명씩. 버티는 건물 하나쯤은 보고 싶어요.
 ROSA: Signora Marta, venga a Scilla, un giorno. Le faccio il pesce spada. || 마르타 씨, 언젠가 실라에 오세요. 황새치 해 드릴게요.
 MARTA: Ci vengo, signora. Quando il palazzo di suo nipote avrà vinto. || 갈게요, 할머님. 손자분 건물이 이기면요.
 ROSA: Allora ci vediamo presto. I calabresi non perdono. Al massimo, pareggiano. || 그럼 곧 보겠네요. 칼라브리아 사람은 지지 않아요. 기껏해야 비기지.
@@ -150,7 +150,7 @@ ROSA: Lo sa tutta l'Italia. Solo gli svizzeri non lo sanno. Me l'ha detto Luca. 
 - 법적 표현 입문: «registrare il contratto», «l'Agenzia delle Entrate», «entro trenta giorni», «una prova», «una ricevuta», «un bonifico», «hai diritto a chiedere», «la legge sta dalla parte dell'inquilino», «fare una segnalazione», «essere in regola». 용어는 또박또박, 설명은 쉬운 말로 이어서.
 - 주장과 근거: «Il foglio che abbiamo firmato dice quattrocentocinquanta», «Ho un messaggio», «Sono qui con il sindacato inquilini». 근거를 말할 때는 사실만, 감정 없이 평평하게.
 - 수동 표현: «che il contratto venga registrato» — venire + 과거분사(동작 수동).
-- 조건법: «sarebbe un problema grosso per lui», «A Scilla chiamerei il prete», «Lei farebbe questo per noi?», «Vorrei vederne uno che resiste».
+- 조건법: «sarebbe un problema grosso per lui», «A Scilla chiamerei il prete», «Lei farebbe questo per noi?», «Vorrei vederne uno che resista».
 - 남부 할머니의 말투: «Davidù»(이름 끝 잘라 부르기), «figlio mio», «figlia mia». 로사의 대사는 짧고 단단하게, 속담처럼.
 - 이중자음: «affitto», «ricevuta»(홑), «tasse», «detrazioni»(홑), «avvocato», «praticante»(홑), «Ottavi»(tt), «pescatore»(홑), «settembre».
 - 긴 침묵 뒤 오타비의 «Senta, Greco. Facciamo così.»는 목소리가 낮아지고 갑자기 정중해진다 — 겁먹은 사람의 말투.

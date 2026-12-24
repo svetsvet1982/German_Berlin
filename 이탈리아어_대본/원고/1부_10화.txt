@@ -39,7 +39,7 @@ SETTIMIO: Scritto. E non lo dico a nessuno. Neanche a Loredana. || 입력했어.
 SAMIR: Adesso vede tutte queste icone? Quella verde con il fumetto sono i messaggi. La tocchi. || 이 아이콘들 다 보이세요? 말풍선 있는 초록색이 문자예요. 그걸 누르세요.
 SETTIMIO: Toccata. Mamma mia. Quanti messaggi! Chi mi scrive tutte queste cose? || 눌렀어. 세상에. 문자가 왜 이렇게 많아! 누가 나한테 이런 걸 다 보내?
 SAMIR: Vediamo. Ventisette messaggi non letti. || 어디 봐요. 안 읽은 문자가 스물일곱 개예요.
-SETTIMIO: Ventisette? E io pensavo che nessuno mi scriveva. || 스물일곱? 난 아무도 나한테 안 보내는 줄 알았는데.
+SETTIMIO: Ventisette? E io pensavo che nessuno mi scrivesse. || 스물일곱? 난 아무도 나한테 안 보내는 줄 알았는데.
 
 # 장면 2 — LE TRUFFE
 SAMIR: Leggiamo il primo. «Poste Italiane: il tuo pacco è in giacenza. Paga uno euro e novantanove qui». E poi c'è un link. || 첫 번째 읽어 봐요. «포스테 이탈리아네: 고객님의 택배가 보관 중입니다. 여기서 1.99유로를 결제하세요». 그리고 링크가 있어요.
@@ -66,11 +66,11 @@ SAMIR: E il terzo messaggio... «Ciao nonno, ho cambiato numero. Mi serve un fav
 SETTIMIO: Martina? È Martina! Ha cambiato numero? || 마르티나? 마르티나야! 번호 바꿨대?
 SAMIR: Aspetti! Martina come la chiama? «Nonno»? || 잠깐만요! 마르티나는 영감님을 뭐라고 불러요? «할아버지»요?
 SETTIMIO: No. Mi chiama «nonno Setti». Da quando era piccola. || 아니. «세티 할아버지»라고 불러. 어릴 때부터.
-SAMIR: Visto? Questo dice solo «nonno». E chiede un favore urgente. Urgente! || 봤죠? 이건 그냥 «할아버지»래요. 그리고 급한 부탁이래요. 급한!
+SAMIR: Visto? Questo dice solo «nonno». E chiede un favore urgente. Urgente! || 봤죠? 이건 그냥 «할아버지»래요. 그리고 급한 부탁이래요. 급하대요!
 SETTIMIO: Regola numero due. Fretta. Truffa. || 규칙 2번. 급하다. 사기다.
 SAMIR: Bravissimo! E regola numero tre: se un parente chiede soldi per messaggio, lei lo chiama al numero vecchio. || 아주 잘하셨어요! 그리고 규칙 3번: 가족이 문자로 돈을 달라고 하면 예전 번호로 전화하세요.
 SETTIMIO: Chiamo Martina al suo numero. E lei mi dice la verità. || 마르티나한테 원래 번호로 전화한다. 그럼 진실을 말해 주겠지.
-SAMIR: Esatto. Adesso cancelliamo questi tre. Tocchi qui, tenga premuto... e cancelli. || 맞아요. 이제 이 세 개 지워요. 여기 누르고, 꾹 누르고 계시다가… 지우세요.
+SAMIR: Esatto. Adesso cancelliamo questi tre. Tocchi qui, tenga premuto... e cancelli. || 맞아요. 이제 이 세 개 지워요. 여기에 손가락을 대고 꾹 누른 채로 계시다가… 지우세요.
 SETTIMIO: Cancellati! Ah, che soddisfazione. Come buttare la spazzatura. || 지웠다! 아, 속 시원하다. 쓰레기 버리는 것 같네.
 
 # 장면 3 — LO SPID
@@ -105,7 +105,7 @@ NADIA: Vuole il chip. Per la sicurezza. Le carte di carta sono troppo facili da 
 SETTIMIO: Nessuno vuole falsificare un vecchio di ottantatré anni. || 아무도 여든세 살 늙은이를 위조하고 싶어 하지 않아.
 NADIA: Non si sa mai. Allora, dobbiamo prendere un appuntamento al Municipio. Per la carta elettronica. || 모르는 일이죠. 그러니까 구청에 예약을 해야 해요. 전자 신분증 때문에요.
 SETTIMIO: Un appuntamento? E come si prende? Con il telefono? || 예약? 그건 어떻게 하는데? 전화로?
-NADIA: Con il sito del Comune. Lo faccio io, adesso, dal mio telefono. Lei mi dà il codice fiscale. || 시청 사이트로요. 제가 지금 제 휴대폰으로 할게요. 영감님은 납세자 번호만 주세요.
+NADIA: Sul sito del Comune. Lo faccio io, adesso, dal mio telefono. Lei mi dà il codice fiscale. || 시청 사이트로요. 제가 지금 제 휴대폰으로 할게요. 영감님은 납세자 번호만 주세요.
 SETTIMIO: Il codice fiscale. È sulla tessera sanitaria. Eccola. Questa è di plastica, almeno. || 납세자 번호. 건강보험증에 있어. 여기. 이건 그래도 플라스틱이야.
 NADIA: Perfetto. Vediamo... Il primo appuntamento libero è il quindici giugno. || 좋아요. 어디 보자… 제일 빠른 예약이 6월 15일이에요.
 SETTIMIO: Giugno? Quasi due mesi! E nel frattempo? || 6월? 두 달 가까이! 그동안은?
@@ -122,11 +122,11 @@ NADIA: Ha ragione lui. È una lingua difficile, quella. || 쟤 말이 맞아요.
 SETTIMIO: Samir, un'ultima cosa. Come si manda un messaggio? Uno vero. A Martina. || 사미르, 마지막으로 하나만. 문자는 어떻게 보내? 진짜 문자. 마르티나한테.
 SAMIR: Scriverlo è difficile, con le lettere piccole. Facciamo un messaggio vocale. È più facile. || 글자가 작아서 쓰는 건 어려워요. 음성 메시지 해요. 그게 더 쉬워요.
 SETTIMIO: Vocale? Con la voce? Come una telefonata? || 음성? 목소리로? 전화처럼?
-SAMIR: Quasi. Tenga premuto questo microfono e parli. Quando lascia il dito, il messaggio parte. || 거의요. 이 마이크를 꾹 누르고 말씀하세요. 손가락 떼면 메시지가 가요.
-SETTIMIO: Premo e parlo. Lascio e parte. Va bene. Ehm. Pronto? Martina? || 누르고 말한다. 떼면 간다. 좋아. 음. 여보세요? 마르티나?
+SAMIR: Quasi. Tenga premuto questo microfono e parli. Quando stacca il dito, il messaggio parte. || 거의요. 이 마이크를 꾹 누르고 말씀하세요. 손가락 떼면 메시지가 가요.
+SETTIMIO: Premo e parlo. Stacco e parte. Va bene. Ehm. Pronto? Martina? || 누르고 말한다. 떼면 간다. 좋아. 음. 여보세요? 마르티나?
 SAMIR: Non deve dire «pronto»! Non è una telefonata! || «여보세요»라고 안 하셔도 돼요! 전화가 아니에요!
 SETTIMIO: Ah. Ricomincio. «Martina, sono nonno Setti. Non ho cambiato numero. Non ho bisogno di soldi. Ti voglio bene. Ciao». || 아. 다시. «마르티나, 세티 할아버지다. 번호 안 바꿨다. 돈 필요 없다. 사랑한다. 안녕».
-SAMIR: Perfetto! Lasci il dito. Partito! || 완벽해요! 손가락 떼세요. 갔어요!
+SAMIR: Perfetto! Stacchi il dito. Partito! || 완벽해요! 손가락 떼세요. 갔어요!
 NADIA: Che bello, Sor Settimio. Il suo primo messaggio vocale. || 멋져요, 영감님. 첫 음성 메시지네요.
 SETTIMIO: E adesso? Cosa succede? || 그럼 이제? 어떻게 되는데?
 SAMIR: Adesso aspettiamo. A Londra sono le cinque. Forse lavora. || 이제 기다려요. 런던은 다섯 시예요. 일하는 중일 수도 있어요.
@@ -141,11 +141,11 @@ SAMIR: Domani? Una cosa al giorno, ragazzo mio. || 내일요? 하루에 하나�
 SETTIMIO: Anvedi questo! Mi rubi le frasi! Vieni qua, ti do un pezzo di torta. || 이 녀석 좀 봐라! 내 말을 훔쳐 가네! 이리 와, 케이크 한 조각 줄게.
 
 @points
-- Lei 명령형과 tu 명령형 대비: 사미르→세티미오 «Prenda», «Tocchi», «Scriva», «Guardi», «Ascolti», «Tenga premuto», «Lasci il dito», «cancelli» (-a/-i 어미) ↔ 세티미오→사미르 «Entra», «Dammi una penna», «Vieni qua», «Prenota»(나디아에게, tu). 두 형태를 소리 내어 짝지어 연습.
-- 부정 명령: tu는 «Non toccare» 꼴(동사원형), Lei는 «Non tocchi». 화에선 규칙으로 «mai toccare i link»처럼 원형을 쓴다.
+- Lei 명령형과 tu 명령형 대비: 사미르→세티미오 «Prenda», «Tocchi», «Scriva», «Guardi», «Ascolti», «Tenga premuto», «Stacchi il dito», «cancelli» (-a/-i 어미) ↔ 세티미오→사미르 «Entra», «Dammi una penna», «Vieni qua», «Prenota»(나디아에게, tu). 두 형태를 소리 내어 짝지어 연습.
+- 부정 명령: tu는 «Non toccare» 꼴(동사원형), Lei는 «Non tocchi». 이 화에선 규칙으로 «mai toccare i link»처럼 원형을 쓴다.
 - 서수 나열 «Primo... Secondo... Terzo...», «regola numero uno/due/tre» — 각 서수 뒤에 짧게 쉬어 목록 억양을 만든다.
 - 'c/ch, g/gh': «tocchi»[ˈtɔkki], «cancelli»[tʃ], «chiama», «chip»(영어식 [tʃip]), «giacenza»[dʒ], «graffio»[g].
-- 이중자음: «messaggi», «appuntamento», «falsificare»(홑), «soddisfazione», «affetto», «Pronto»(홑 t). 'zz'는 «soddisfazione»의 'zi'처럼 [tts].
+- 이중자음: «messaggi», «appuntamento», «falsificare»(홑), «soddisfazione», «carezza», «Pronto»(홑 t). 'zz'는 «soddisfazione»의 'zi'처럼 [tts].
 - 날짜·숫자: «il tre agosto», «il quindici giugno», «entro ventiquattro ore», «uno e novantanove».
 - 놀람과 안도의 억양 대비: «Perdo la pensione? In ventiquattro ore? Oddio!»(점점 높게) ↔ «Calma, Sor Settimio.»(낮고 느리게).
 

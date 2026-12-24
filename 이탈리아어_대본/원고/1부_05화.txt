@@ -25,7 +25,7 @@ NADIA: Mi fido. Ma controllo. || 믿지. 근데 확인은 해.
 ROBERTA: Nadia! Buongiorno! Meno male che ti vedo. || 나디아! 좋은 아침! 마침 잘 만났다.
 NADIA: Ciao, Roberta. Buongiorno. Cosa succede? || 안녕, 로베르타. 좋은 아침. 무슨 일이야?
 ROBERTA: Hai letto la chat della classe ieri sera? || 어젯밤에 반 단톡방 읽었어?
-NADIA: La chat? No. Ieri sera ho dormito alle dieci. Ero stanchissima. || 단톡방? 아니. 어젯밤엔 열 시에 잤어. 엄청 피곤했거든.
+NADIA: La chat? No. Ieri sera sono andata a letto alle dieci. Ero stanchissima. || 단톡방? 아니. 어젯밤엔 열 시에 잤어. 엄청 피곤했거든.
 ROBERTA: Duecento messaggi! Duecento! || 메시지 이백 개야! 이백 개!
 NADIA: Duecento? Ma su cosa? || 이백 개? 대체 무슨 얘기로?
 ROBERTA: Sulla gita a Firenze. Le date, i soldi, il pullman... || 피렌체 수학여행 얘기. 날짜, 돈, 버스…
@@ -49,8 +49,8 @@ ROBERTA: Terzo: alcune famiglie non ce la fanno a pagare. E qui è cominciata la
 NADIA: Che discussione? || 무슨 논쟁?
 ROBERTA: Qualcuno dice: «Allora non si fa la gita». Qualcuno dice: «Paghiamo noi per loro». || 누구는 «그럼 수학여행 하지 말자», 누구는 «우리가 대신 내자».
 NADIA: E tu cosa ne pensi? || 넌 어떻게 생각해?
-ROBERTA: Io penso che la scuola ha un fondo per queste cose. Ne parlo con la preside. || 난 학교에 이런 일 쓰는 기금이 있다고 생각해. 교장 선생님이랑 얘기해 볼게.
-NADIA: Brava. E io ci metto qualcosa, se serve. Non tanto, ma qualcosa. || 잘했다. 필요하면 나도 좀 보탤게. 많이는 못 하지만 조금은.
+ROBERTA: Io penso che la scuola abbia un fondo per queste cose. Ne parlo con la preside. || 난 학교에 이런 일 쓰는 기금이 있다고 생각해. 교장 선생님이랑 얘기해 볼게.
+NADIA: Brava. E io ci metto qualcosa, se serve. Non tanto, ma qualcosa. || 좋은 생각이야. 필요하면 나도 좀 보탤게. 많이는 못 하지만 조금은.
 ROBERTA: Grazie. Lo sapevo. Devo scappare, ho il treno per l'ufficio. Ciao! || 고마워. 그럴 줄 알았어. 나 가야 돼, 회사 가는 기차 타야 해. 안녕!
 
 # 장면 2 — ORE 13:40
@@ -69,7 +69,7 @@ NADIA: Un foglio? Per un telefono? || 서류? 휴대폰 하나에?
 PAOLO: Eh sì. Quest'anno sono severissimi. Il telefono non si può usare per niente. Neanche nell'intervallo. || 응. 올해는 엄청 엄격해. 휴대폰은 아예 못 써. 쉬는 시간에도.
 NADIA: Neanche nell'intervallo? Neanche per chiamare a casa? || 쉬는 시간에도? 집에 전화하는 것도?
 PAOLO: Per chiamare a casa c'è il telefono della segreteria. Come ai nostri tempi. || 집에 전화하려면 행정실 전화가 있어. 우리 때처럼.
-NADIA: Ai nostri tempi non avevamo il telefono. Avevamo i gettoni. || 우리 땐 휴대폰도 없었지. 공중전화 토큰이 있었잖아.
+NADIA: Ai nostri tempi non avevamo il cellulare. Avevamo i gettoni. || 우리 땐 휴대폰도 없었지. 공중전화 토큰이 있었잖아.
 PAOLO: Io me li ricordo, i gettoni! Ne avevo sempre uno in tasca. || 나 그거 기억나, 토큰! 주머니에 늘 하나씩 있었는데.
 NADIA: Ma secondo te è giusto? Vietare il telefono tutto il giorno? || 근데 네 생각엔 그게 맞아? 하루 종일 휴대폰을 금지하는 거?
 PAOLO: Sinceramente? Sì. Da quando c'è il divieto, Tommaso parla di più con i compagni. || 솔직히? 응. 금지되고 나서 토마소가 친구들이랑 얘기를 더 해.
@@ -89,14 +89,14 @@ NADIA: Hai ragione. Roberta è la nostra salvezza. E i compiti? Anche Tommaso ne
 PAOLO: Tantissimi. Ieri tre esercizi di matematica, un riassunto e venti verbi inglesi. || 엄청 많아. 어제는 수학 문제 셋, 요약 하나, 영어 동사 스무 개.
 NADIA: Samir ci mette due ore ogni sera. A volte tre. || 사미르는 매일 저녁 두 시간 걸려. 가끔 세 시간.
 PAOLO: E tu lo aiuti? || 넌 도와줘?
-NADIA: Con l'italiano e l'inglese sì. Con la matematica... ci prova suo nonno. || 국어랑 영어는. 수학은… 할아버지가 시도하셔.
+NADIA: Con l'italiano e l'inglese sì. Con la matematica... ci prova suo nonno. || 국어랑 영어는. 수학은… 할아버지가 해 보시긴 해.
 PAOLO: Il nonno? || 할아버지가?
 NADIA: Mio padre era ingegnere in Bangladesh. Qui ha aperto un negozio di alimentari. Ma i numeri li ama ancora. || 우리 아빠가 방글라데시에선 엔지니어였어. 여기선 식료품점을 열었고. 그래도 아직 숫자를 사랑하셔.
 PAOLO: Un ingegnere che vende il riso e i ceci. || 쌀이랑 병아리콩 파는 엔지니어라.
 NADIA: E le spezie. Le migliori di Roma. Ma alla cassa fa i conti a mente, senza calcolatrice. || 그리고 향신료. 로마 최고야. 그런데 계산대에선 계산기 없이 암산으로 해.
 PAOLO: Beato Samir. Io con le frazioni sono un disastro. E sulla gita? Ne avete parlato stamattina? || 사미르는 좋겠다. 난 분수만 나오면 엉망이야. 수학여행은? 오늘 아침에 얘기했어?
 NADIA: Sì. Duecentottanta euro. Tu che ne pensi? || 응. 280유로. 넌 어떻게 생각해?
-PAOLO: Penso che sono tanti. Io sono freelance. Questo mese ho fatturato poco. || 많다고 생각해. 난 프리랜서잖아. 이번 달엔 청구한 게 별로 없어.
+PAOLO: Penso che siano tanti. Io sono freelance. Questo mese ho fatturato poco. || 많다고 생각해. 난 프리랜서잖아. 이번 달엔 청구한 게 별로 없어.
 NADIA: Roberta parla con la preside. C'è un fondo della scuola. || 로베르타가 교장 선생님이랑 얘기한대. 학교 기금이 있대.
 PAOLO: Speriamo. Non voglio che Tommaso resti a casa. Tutti vanno e lui no? No. || 그랬으면 좋겠다. 토마소가 집에 남는 건 싫어. 다 가는데 걔만 안 간다고? 안 되지.
 NADIA: Non resterà a casa. Ci pensiamo insieme. || 집에 안 남을 거야. 같이 방법 생각해 보자.
@@ -114,7 +114,7 @@ NADIA: Tu sai già tutto dei Romani? || 넌 로마 사람들에 대해 벌써 �
 SAMIR: Abito a Roma, mamma. || 엄마, 나 로마에 살잖아.
 PAOLO: Ha ragione lui, eh. Ciao, Samir. || 쟤 말이 맞네. 안녕, 사미르.
 SAMIR: Buongiorno, signor Paolo. Anche Tommaso è nei guai? || 안녕하세요, 파올로 아저씨. 토마소도 혼났어요?
-PAOLO: Tommaso è stato nei guai venerdì. Oggi tocca a te. Coraggio! || 토마소는 금요일에 혼났지. 오늘은 네 차례야. 힘내라!
+PAOLO: Tommaso è finito nei guai venerdì. Oggi tocca a te. Coraggio! || 토마소는 금요일에 혼났지. 오늘은 네 차례야. 힘내라!
 NADIA: Hai compiti per domani? || 내일 숙제 있어?
 SAMIR: Sì. Una ricerca sui Romani. Proprio su Testaccio. || 응. 로마 사람들에 대한 조사. 바로 테스타초에 대해서.
 NADIA: Su Testaccio? Cosa c'è da scrivere su Testaccio? || 테스타초? 테스타초에 대해 쓸 게 뭐가 있어?
@@ -142,7 +142,7 @@ NADIA: Stasera glielo dici a voce. È più bello. Andiamo. || 오늘 저녁에 �
 - 의무·허가·금지 표현의 강세: «Bisogna pagare», «si deve fare», «non si può usare», «Lo può usare», «Vietare». 의무 동사와 핵심 동사 두 곳에 힘을 준다.
 - ci/ne 입문: «ci metto qualcosa»(거기에 보태다), «Ci pensiamo insieme»(그것에 대해 생각하다), «Ne hanno rubate tre»(그중 셋), «Ne parlo con la preside», «Che ne pensi?», «Ne avevo sempre uno». 'ne'는 앞 동사와 붙여 한 덩어리로.
 - 날짜·기간: «dal quindici al diciassette maggio», «entro il trenta aprile», «fino a venerdì». 'dal/al'의 관사 결합을 또렷하게.
-- 이중자음: «messaggi», «spento», «zaino»의 z[dz], «gettoni», «campanella», «intervallo», «briscola»(홑자음)와 대비. 'gg'는 [ddʒ].
+- 이중자음: «messaggi», «classe», «zaino»의 z[dz], «gettoni», «campanella», «intervallo», «briscola»(홑자음)와 대비. 'gg'는 [ddʒ].
 - 'gli' 결합 대명사: «Gliel'hanno preso»[ʎelˈlanno], «glielo dici». 'gli' 소리를 부드럽게 미끄러뜨린다.
 - 엄마의 단호한 억양: «Mi fido. Ma controllo.» «Io vinco sempre.» — 짧게 끊고 끝을 내린다. 사미르의 항의 «Mamma, no!»는 높고 길게.
 - 학교 어휘 낭독: diario, merenda, tuta, campanella, intervallo, banco, vicepreside, segreteria, rappresentante di classe, gita.

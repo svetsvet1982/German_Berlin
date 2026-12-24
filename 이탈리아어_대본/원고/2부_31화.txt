@@ -39,7 +39,7 @@ ANDREA: Non muori. Mia sorella ha gli attacchi di panico. È così. Sembra di mo
 > 몇 분이 흐른다 || 몇 분이 흐른다
 GIULIA: Va... va un po' meglio. Il cuore rallenta. || 좀… 좀 나아졌어. 심장이 느려져.
 ANDREA: Brava. Bevi un po' d'acqua. Non il caffè. L'acqua. || 잘했어요. 물 좀 마셔요. 커피 말고. 물.
-GIULIA: Andrea, non dirlo a nessuno. Non voglio che pensino che non ce la faccio. || 안드레아, 아무한테도 말하지 마. 내가 감당 못 한다고 생각하는 거 싫어.
+GIULIA: Andrea, non dirlo a nessuno. Non voglio che pensino che non ce la faccia. || 안드레아, 아무한테도 말하지 마. 내가 감당 못 한다고 생각하는 거 싫어.
 ANDREA: Giulia, tu non ce la fai. È questo il punto. Nessuno ce la farebbe. Tre persone in una, sei caffè, cinque ore di sonno. || 누나, 누나는 감당 못 하고 있어요. 그게 요점이에요. 아무도 감당 못 해요. 혼자 세 사람 몫, 커피 여섯 잔, 잠 다섯 시간.
 GIULIA: Ma la slide... || 근데 슬라이드…
 ANDREA: La slide la finisco io. Tu vai a casa. Adesso. Chi chiamo? Dammi il telefono. || 슬라이드는 제가 끝낼게요. 누나는 집에 가요. 지금. 누구한테 전화할까요? 휴대폰 줘요.
@@ -50,7 +50,7 @@ ANDREA: Con le mani che tremano? No. C'è scritto «Papà» nei preferiti. Lo ch
 FRANCO: Pronto, amore? Che c'è? Non mi chiami mai di pomeriggio. || 여보세요, 우리 딸? 무슨 일이야? 오후엔 전화 안 하잖아.
 ANDREA: Buongiorno. Mi scusi. Sono Andrea, un collega di Giulia. Giulia sta bene. Cioè... adesso sta meglio. Ha avuto un malore. || 안녕하세요. 실례합니다. 줄리아 동료 안드레아예요. 줄리아는 괜찮아요. 그러니까… 지금은 좀 나아졌어요. 갑자기 몸이 안 좋았어요.
 FRANCO: Un malore? Che malore? Dov'è? Arrivo! || 몸이 안 좋았다고? 어떻게? 어디야? 지금 갈게!
-ANDREA: È qui, in ufficio. All'Eur. Non riusciva a respirare. Credo sia un attacco di panico. Adesso respira. Ma non deve prendere la metro da sola. || 여기 사무실이요. 에우르에요. 숨을 못 쉬었어요. 공황 발작 같아요. 지금은 숨 쉬어요. 근데 혼자 지하철 타면 안 돼요.
+ANDREA: È qui, in ufficio. All'Eur. Non riusciva a respirare. Credo sia un attacco di panico. Adesso respira. Ma non deve prendere la metro da sola. || 여기 사무실이요. 에우르요. 숨을 못 쉬었어요. 공황 발작 같아요. 지금은 숨 쉬어요. 근데 혼자 지하철 타면 안 돼요.
 FRANCO: Arrivo. Venti minuti. Chiudo il bar. || 갈게. 20분. 바 닫고.
 GIULIA: Papà, no! Non chiudere il bar per me! È agosto, è pieno di turisti! || 아빠, 안 돼! 나 때문에 바 닫지 마! 8월이라 관광객 가득하잖아!
 FRANCO: Il bar chiude. Sono trent'anni che è aperto. Per un pomeriggio chiude. Tu non ti muovere. || 바는 닫는다. 30년 동안 열었어. 오후 한나절 닫는다고 안 망해. 넌 움직이지 마.
@@ -68,7 +68,7 @@ LUCA: Il panico non arriva a chi ha paura, Franco. Spesso arriva a chi è stanco
 GIULIA: Io non sono stanca. Io sono... abituata. || 나 안 지쳤어. 나는… 익숙한 거야.
 LUCA: Quante ore dormi? || 몇 시간 자요?
 GIULIA: Cinque. Più o meno. || 다섯 시간. 대충.
-LUCA: Quanti caffè? || 커피는 몇 잔요?
+LUCA: Quanti caffè? || 커피는 몇 잔이요?
 GIULIA: Oggi sei. Di solito quattro. || 오늘은 여섯 잔. 보통은 네 잔.
 LUCA: Quanti giorni di ferie quest'anno? || 올해 휴가는 며칠 썼어요?
 GIULIA: ... Zero. || … 0일.
@@ -79,7 +79,7 @@ LUCA: Primo: è meglio che domani tu vada dal medico di base. Ti visita, ti fa f
 GIULIA: Di malattia? Non posso. Il progetto... || 병가? 안 돼. 프로젝트가…
 LUCA: Secondo: ti consiglio di spegnere il telefono di lavoro. Non per finta. Per davvero. Come Samir a scuola. || 둘째, 업무용 휴대폰 끄는 걸 권해요. 끈 척 말고. 진짜로. 학교에 있는 사미르처럼.
 FRANCO: Lo facciamo. Glielo tengo io. Nel cassetto della cassa. || 그렇게 할게. 내가 맡아 둘게. 계산대 서랍에.
-LUCA: Terzo: dovresti parlare con qualcuno. Uno psicologo. Non perché sei matta. Perché hai bisogno di posare le cose. Da qualche parte. || 셋째, 누군가랑 얘기를 해야 해요. 심리 상담사요. 미쳐서가 아니라, 짐을 어딘가에 내려놓아야 하니까요.
+LUCA: Terzo: dovresti parlare con qualcuno. Uno psicologo. Non perché tu sia matta. Perché hai bisogno di posare le cose. Da qualche parte. || 셋째, 누군가랑 얘기를 해야 해요. 심리 상담사요. 미쳐서가 아니라, 짐을 어딘가에 내려놓아야 하니까요.
 GIULIA: Uno psicologo. A Roma costa settanta euro all'ora. || 심리 상담사. 로마에선 시간당 70유로야.
 LUCA: C'è il bonus psicologo. E c'è il consultorio. E ci sono io, gratis, al terzo piano. Ma io non sono uno psicologo. Sono uno che ascolta, mentre beve una birra. || 심리 상담 지원금이 있어요. 그리고 상담소도 있고. 그리고 3층에 공짜로 제가 있어요. 근데 전 상담사가 아니에요. 맥주 마시면서 들어 주는 사람이죠.
 FRANCO: Allora anch'io sono uno psicologo. Da trent'anni. Al bancone. || 그럼 나도 상담사야. 30년째. 카운터에서.
@@ -95,7 +95,7 @@ GIULIA: Papà... ti devo dire una cosa. Da tanto tempo. || 아빠… 할 말이 
 FRANCO: Berlino. || 베를린.
 GIULIA: Come lo sai? || 어떻게 알아?
 FRANCO: Te l'ho detto a maggio. Quando parli di Berlino, ti brillano gli occhi. E poi a giugno, la «newsletter di un'azienda tedesca». E a luglio, ai Castelli, guardavi fuori dalla finestra come tua madre. Io faccio il barista. Il mio lavoro è capire le persone prima che parlino. || 5월에 말했잖아. 너 베를린 얘기할 때 눈이 반짝인다고. 그리고 6월엔 «독일 회사 뉴스레터». 그리고 7월엔 카스텔리에서 너희 엄마처럼 창밖을 보고 있었지. 난 바 주인이야. 사람들이 말하기 전에 알아채는 게 내 일이야.
-GIULIA: Ho fatto un colloquio. Il nove luglio. A Berlino. È andato bene. Mi pagano il doppio. Aspetto la risposta. E non so cosa voglio. || 면접 봤어. 7월 9일에. 베를린에서. 잘 됐어. 월급 두 배래. 답을 기다리는 중이야. 근데 내가 뭘 원하는지 모르겠어.
+GIULIA: Ho fatto un colloquio. Il nove luglio. A Berlino. È andato bene. Mi pagano il doppio. Aspetto la risposta. E non so cosa voglio. || 면접 봤어. 7월 9일에. 베를린에서. 잘됐어. 월급 두 배래. 답을 기다리는 중이야. 근데 내가 뭘 원하는지 모르겠어.
 FRANCO: E per questo dormi cinque ore. E bevi sei caffè. E non prendi le ferie. Perché porti tutto da sola. Il lavoro, Berlino, il palazzo, il bar, io. || 그래서 다섯 시간 자고. 커피 여섯 잔 마시고. 휴가도 안 쓰고. 다 혼자 지고 있으니까. 일, 베를린, 건물, 바, 그리고 나까지.
 GIULIA: Anche tu. Soprattutto tu. Se parto, chi ti aiuta con i conti? Con il fondo? Con la festa dei trent'anni? || 아빠도. 특히 아빠. 내가 떠나면 장부는 누가 도와줘? 펀드는? 30주년 잔치는?
 FRANCO: Giulia. Ascoltami bene. Non sei tu che devi portare me. Sono io che devo portare te. Sono io il padre. Da sempre. || 줄리아. 잘 들어. 네가 날 업고 가는 게 아니야. 내가 널 업고 가야 하는 거야. 아빠는 나야. 처음부터.
@@ -125,13 +125,13 @@ FRANCO: Al secondo gol dormiva già. Il terzo me lo sono raccontato da solo. || 
 GIULIA: È Andrea. Rispondo. Il telefono personale vale, no? || 안드레아야. 받을게. 개인 휴대폰은 괜찮잖아?
 ANDREA: Giulia? Come stai? Non ti chiamo per il lavoro. Giuro. || 누나? 좀 어때요? 일 때문에 전화한 거 아니에요. 맹세해요.
 GIULIA: Sto meglio. Grazie per ieri. Davvero. Senza di te... non so. || 나아졌어. 어제 고마웠어. 진심이야. 너 아니었으면… 모르겠어.
-ANDREA: Ho fatto quello che fa mia sorella. Respirare insieme. E la slide l'ho mandata alle cinque meno un quarto. Il cliente ha detto «perfetta». || 우리 누나한테 하는 대로 한 거예요. 같이 숨 쉬기. 그리고 슬라이드는 4시 45분에 보냈어요. 고객이 «완벽하다»고 했어요.
+ANDREA: Ho fatto quello che faccio con mia sorella. Respirare insieme. E la slide l'ho mandata alle cinque meno un quarto. Il cliente ha detto «perfetta». || 우리 누나한테 하는 대로 한 거예요. 같이 숨 쉬기. 그리고 슬라이드는 4시 45분에 보냈어요. 고객이 «완벽하다»고 했어요.
 GIULIA: Perfetta? Era la mia slide a metà! || 완벽하다고? 내가 반만 만든 슬라이드였는데!
 ANDREA: Era a metà. Io ho fatto l'altra metà. Il cliente non ha visto la differenza. Forse sono pronto per qualcosa di più. || 반이었죠. 나머지 반은 제가 했어요. 고객은 차이를 못 봤어요. 어쩌면 저 더 큰 일 할 준비가 됐나 봐요.
 GIULIA: Forse sì. Forse più di quanto pensassi. || 그런가 봐. 내가 생각한 것보다 더.
 ANDREA: E un'altra cosa. Laura ti ha cercata. La Colombo. Non gliel'ho detto io, giuro. Ha visto la malattia nel sistema. Mi ha detto di dirti una cosa. || 그리고 하나 더요. 라우라가 누나를 찾았어요. 콜롬보요. 제가 말한 거 아니에요, 맹세해요. 시스템에서 병가를 봤대요. 누나한테 전할 말이 있대요.
 GIULIA: Cosa? || 뭔데?
-ANDREA: «Dille che non deve rispondere a questo messaggio. E che a settembre, quando torna, il team avrà una persona in più. L'ho chiesto a Milano. Mi hanno detto sì». || «답장할 필요 없다고 전해 줘요. 그리고 9월에 돌아오면 팀에 한 사람이 더 있을 거라고. 밀라노에 요청했고, 된다고 했어요».
+ANDREA: «Dille che non deve rispondere a questo messaggio. E che a settembre, quando torna, il team avrà una persona in più. L'ho chiesto a Milano. Mi hanno detto di sì». || «답장할 필요 없다고 전해 줘요. 그리고 9월에 돌아오면 팀에 한 사람이 더 있을 거라고. 밀라노에 요청했고, 된다고 했어요».
 GIULIA: Una persona in più? Davvero? || 한 사람 더? 정말?
 ANDREA: Davvero. Forse il tuo attacco di panico ha fatto più di tre mesi di riunioni. || 정말이요. 누나 공황 발작이 석 달 회의보다 더 많은 걸 해냈나 봐요.
 GIULIA: Che modo terribile di ottenere le cose. || 일을 얻어 내는 방법치곤 참 끔찍하다.
@@ -150,7 +150,7 @@ FRANCO: Nel cassetto della cassa. Sotto gli scontrini. Insieme a Berlino. || 계
 - 증상 서술(관계절): «Ho sentito il cuore che batteva fortissimo. Poi il petto che si stringeva. Poi le mani che formicolavano.» — 감각 동사 + 명사 + che절. 문장마다 숨이 가빠지듯 빨라지게.
 - 조언 표현: «è meglio che domani tu vada dal medico»(è meglio che + 접속법), «ti consiglio di spegnere», «dovresti parlare con qualcuno», «È meglio che tu decida per te». 조언하는 사람은 차분하고 낮게.
 - 공황 장면의 호흡: «Dentro... e fuori. Piano.» — 실제로 숨을 쉬면서 읽는다. 말줄임표마다 한 박자.
-- 감정 고백: «Ho paura. Mi sento morire», «Non voglio che pensino che non ce la faccio»(접속법), «Non sono io che devi portare... Sono io che devo portare te»(강조 구문 È ... che).
+- 감정 고백: «Ho paura. Mi sento morire», «Non voglio che pensino che non ce la faccia»(접속법), «Non sei tu che devi portare me. Sono io che devo portare te»(강조 구문 È ... che).
 - 'farcela' 활용: «non ce la faccio», «Nessuno ce la farebbe», «Non ce la faccio più» — 'ce la'를 붙여 한 덩어리로.
 - 이중자음: «formicolano»(홑), «stringe»(홑), «petto», «attacco», «elettrocardiogramma»[mm], «abituata»(홑), «ingegnere»[ɲɲ], «addormentavo»[dd].
 - 마지막 장면은 속삭이듯. 프랑코의 긴 대사(«Non sono solo. Ho Tiziana...»)는 이름마다 작은 미소를 넣어 리듬을 만든다.

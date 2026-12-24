@@ -29,7 +29,7 @@ DAVIDE: Allora com'è la finestra di una stanza da cinquecento euro? || 그럼 5
 GIULIA: Piccola. Sul cortile. E di fronte c'è il muro del palazzo accanto. || 작아. 안뜰 쪽으로 나 있고. 맞은편엔 옆 건물 벽이 있지.
 DAVIDE: Alla nonna basta che ci sia la luce. || 할머니는 빛만 들어오면 돼요.
 LUCA: E tu? A te cosa basta? || 너는? 너한텐 뭐면 돼?
-DAVIDE: A me basta una porta che si chiude. E un letto che non è un divano. || 저한텐 닫히는 문 하나랑 소파가 아닌 침대 하나면 돼요.
+DAVIDE: A me basta una porta che si chiude. E un letto che non è un divano. || 난 닫히는 문 하나랑 소파가 아닌 침대 하나면 돼.
 
 # 장면 2 — GLI ANNUNCI
 GIULIA: Ecco, ho messo i filtri. Stanza singola, massimo cinquecento euro, zona sud. Trentadue annunci. || 자, 필터 걸었어. 싱글 룸, 최대 500유로, 남부 지역. 매물 서른두 개.
@@ -73,7 +73,7 @@ DAVIDE: Tu russi come un trattore, Luca. Ma sei mio amico. Uno sconosciuto che r
 GIULIA: Basta, voi due. Andiamo avanti. Ne mancano ventisette. || 그만해, 둘 다. 계속하자. 스물일곱 개 남았어.
 LUCA: Prova quelli senza agenzia. I privati, a volte, sono più flessibili. || 중개소 안 끼는 데로 해 봐. 개인 집주인들이 가끔 더 유연해.
 GIULIA: Ecco. Annuncio numero diciassette. Privato. «Signora affitta stanza singola a persona seria e tranquilla. Piramide. Quattrocentonovanta. Contratto regolare». || 여기. 열일곱 번째 매물. 개인. «성실하고 조용한 분께 싱글 룸 세 놓습니다. 피라미데. 490. 정식 계약».
-DAVIDE: Piramide! Vicinissimo! Contratto regolare! E «persona seria e tranquilla»... sono io! || 피라미데! 엄청 가깝네! 정식 계약! 그리고 «성실하고 조용한 분»… 저잖아요!
+DAVIDE: Piramide! Vicinissimo! Contratto regolare! E «persona seria e tranquilla»... sono io! || 피라미데! 엄청 가깝네요! 정식 계약! 그리고 «성실하고 조용한 분»… 저잖아요!
 LUCA: Tranquillo? Tu? Chiedi alla signora Loredana. || 조용하다고? 네가? 로레다나 부인한테 물어봐.
 DAVIDE: Quella sera era il tuo compleanno! Non conta! || 그날 밤은 네 생일이었잖아! 그건 안 쳐!
 GIULIA: C'è un numero di telefono. Chiama. Adesso. Prima che lo prenda qualcun altro. || 전화번호 있다. 전화해. 지금. 딴 사람이 채 가기 전에.
@@ -120,7 +120,7 @@ DAVIDE: Un quartiere di Scilla. Con le case sul mare. La signora c'è stata in v
 LUCA: Ah, il fattore Calabria! Hai usato il fascino del sud! || 아, 칼라브리아 효과! 남부의 매력을 써먹었구나!
 DAVIDE: Non ho usato niente. È successo. Ma domani ci sono altre otto persone. || 아무것도 안 써먹었어. 그냥 그렇게 됐어. 근데 내일 다른 사람이 여덟 명 와.
 GIULIA: Otto persone. E tu sei il primo, alle sette. Questo è un vantaggio. || 여덟 명이라. 근데 넌 일곱 시 첫 번째잖아. 그게 유리한 거야.
-DAVIDE: Lei vuole la busta paga. La mia busta paga dice millecento euro e «contratto a tempo determinato». || 급여명세서를 원하세요. 제 명세서엔 1100유로에 «기간제 계약»이라고 써 있어요.
+DAVIDE: Lei vuole la busta paga. La mia busta paga dice millecento euro e «contratto a tempo determinato». || 급여명세서를 원하세요. 제 명세서엔 1100유로에 «기간제 계약»이라고 쓰여 있어요.
 LUCA: Quattrocentonovanta più cinquanta di spese. Cinquecentoquaranta. Su millecento è quasi la metà. || 490에 관리비 50. 540. 1100 중에 거의 절반이네.
 DAVIDE: Lo so. Mi resteranno cinquecentosessanta euro per vivere. Per mangiare, per l'abbonamento della metro, per il telefono... || 알아. 생활비로 560유로 남겠지. 먹고, 지하철 정기권 끊고, 휴대폰 요금 내고…
 GIULIA: Ed è così per quasi tutti i ragazzi della tua età a Roma. La metà dello stipendio va nell'affitto. || 로마에서 네 나이 애들은 거의 다 그래. 월급 절반이 월세로 나가.

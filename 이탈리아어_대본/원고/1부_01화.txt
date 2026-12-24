@@ -19,12 +19,12 @@ FRANCO: Eccoci. Sono le sette. Si apre. || 자, 일곱 시다. 문 열자.
 > 프랑코가 불을 하나씩 켠다 || 프랑코가 불을 하나씩 켠다
 FRANCO: Allora, macchina accesa, luci accese... e la lavagna? || 자, 커피 머신 켰고, 불 켰고… 칠판은?
 TIZIANA: Buongiorno, Franco! Scusa, scusa, sono in ritardo. || 좋은 아침, 프랑코! 미안, 미안, 나 늦었지.
-FRANCO: Cinque minuti, Tiziana. Come sempre. || 5분이야, 티치아나. 늘 그렇듯.
+FRANCO: Cinque minuti, Tiziana. Come sempre. || 5분 늦었어, 티치아나. 늘 그렇듯.
 TIZIANA: Non è colpa mia. Il tram non passava. || 내 탓 아니야. 트램이 안 왔다니까.
-FRANCO: Il tram non passa mai quando servi tu, eh? || 트램은 꼭 네가 필요할 때만 안 오더라, 응?
+FRANCO: Il tram non passa mai quando serve a te, eh? || 트램은 꼭 네가 필요할 때만 안 오더라, 응?
 TIZIANA: Esatto. È un complotto. Dammi il grembiule. || 맞아. 음모야. 앞치마 줘.
 FRANCO: È lì, sulla sedia. I cornetti sono arrivati? || 저기 의자 위에 있어. 코르네토는 왔어?
-TIZIANA: Sì, la cassetta è fuori, davanti alla porta. || 응, 상자가 문 앞에 밖에 있어.
+TIZIANA: Sì, la cassetta è fuori, davanti alla porta. || 응, 상자는 밖에, 문 앞에 있어.
 FRANCO: Fuori? Mo' li porto dentro, prima che passa un gabbiano. || 밖에? 지금 들여놓을게, 갈매기가 지나가기 전에.
 TIZIANA: Quanti sono oggi? || 오늘은 몇 개야?
 FRANCO: Trenta normali, venti integrali, dieci alla crema. || 일반 서른 개, 통밀 스무 개, 크림 열 개.
@@ -32,7 +32,7 @@ TIZIANA: E i maritozzi? || 마리토초는?
 FRANCO: Dodici. Il martedì ne vendiamo pochi. || 열두 개. 화요일엔 별로 안 팔려.
 TIZIANA: Allora scrivo sulla lavagna: «Oggi maritozzi con la panna». || 그럼 칠판에 쓸게. «오늘은 생크림 마리토초».
 FRANCO: Brava. E scrivi grande. La gente non porta gli occhiali. || 잘했어. 크게 써. 사람들이 안경을 안 쓰고 다녀서.
-TIZIANA: Va bene, capo. Fatto. || 알겠어요, 사장님. 됐어.
+TIZIANA: Va bene, capo. Fatto. || 네네, 사장님. 다 썼어.
 FRANCO: Perfetto. La porto fuori. Uh, che freddo stamattina. || 완벽해. 밖에 내놓을게. 어, 오늘 아침 춥네.
 TIZIANA: Freddo? Ci sono dodici gradi, Franco. || 춥다고? 12도야, 프랑코.
 FRANCO: Per un romano dodici gradi sono il Polo Nord. || 로마 사람한테 12도면 북극이야.
@@ -58,7 +58,7 @@ SETTIMIO: Scherzo, scherzo. Io sono della Roma dal 1950. || 농담이야, 농담
 TIZIANA: Ecco il macchiato. Attento, è caldo. || 마키아토 여기요. 조심하세요, 뜨거워요.
 SETTIMIO: Grazie, cara. Quanto ti devo? || 고맙네, 아가씨. 얼마 줘야 하지?
 TIZIANA: Due euro e venti. || 2유로 20센트요.
-SETTIMIO: Due e venti? Ieri era due euro. || 2유로 20? 어제는 2유로였는데.
+SETTIMIO: Due e venti? Ieri erano due euro. || 2유로 20? 어제는 2유로였는데.
 FRANCO: Ieri il cornetto era normale. Oggi è integrale. || 어제는 일반 코르네토였죠. 오늘은 통밀이에요.
 SETTIMIO: Ah, il cornetto integrale costa di più? || 아, 통밀 코르네토가 더 비싼가?
 FRANCO: Venti centesimi in più. La farina integrale costa. || 20센트 더요. 통밀가루가 비싸요.
@@ -84,7 +84,7 @@ SIMONE: Ecco i soldi, Franco. Uno e cinquanta per il doppio, giusto? || 돈 여�
 FRANCO: Giusto. Lo scontrino lo vuoi? || 맞아. 영수증 줄까?
 SIMONE: No, grazie. Ho già un cassetto pieno di scontrini. || 아뇨, 됐어요. 서랍이 이미 영수증으로 꽉 찼어요.
 FRANCO: Lo devo fare comunque. È la legge. || 그래도 끊어야 돼. 법이야.
-SIMONE: Allora lo butto io. Così siamo tutti contenti. || 그럼 제가 버릴게요. 그럼 다 행복하죠.
+SIMONE: Allora lo butto io. Così siamo tutti contenti. || 그럼 제가 버릴게요. 그러면 다들 만족이죠.
 FRANCO: Senti, Simone, una cosa. I motorini sul marciapiede... || 저기, 시모네, 하나만. 인도에 세워 둔 스쿠터들 말인데…
 SIMONE: Lo so, lo so. Tre motorini. Li sposto dopo. || 알아요, 알아요. 스쿠터 세 대. 이따 옮길게요.
 FRANCO: Non per me. Per la signora Loredana. Lo sai com'è. || 나 때문이 아니야. 로레다나 부인 때문이지. 어떤 분인지 알잖아.
@@ -94,7 +94,7 @@ SIMONE: Eh, lo so com'è. || 에휴, 어떤 분인지 알죠.
 LOREDANA: Buongiorno. || 안녕하세요.
 FRANCO: Signora Loredana! Buongiorno. Che piacere. || 로레다나 부인! 안녕하세요. 반갑습니다.
 LOREDANA: Il piacere è suo, signor Ceccarelli. Io sono arrabbiata. || 반가운 건 그쪽이죠, 체카렐리 씨. 저는 화가 났어요.
-FRANCO: Già alle otto meno un quarto? || 벌써요, 여덟 시 15분 전인데?
+FRANCO: Già alle otto meno un quarto? || 여덟 시 15분 전부터 벌써요?
 LOREDANA: Alle otto meno un quarto c'è già un motorino davanti al portone. || 여덟 시 15분 전인데 벌써 현관 앞에 스쿠터가 있어요.
 SIMONE: Scusi, signora. È mio. Lo sposto subito. || 죄송합니다, 부인. 제 거예요. 바로 옮길게요.
 LOREDANA: Lei dice «subito» tutti i giorni, signor Marini. || 마리니 씨는 날마다 «바로»라고 하시죠.
@@ -106,11 +106,11 @@ LOREDANA: No, grazie, non offra. Io pago sempre. || 아뇨, 됐어요, 대접하
 FRANCO: Come vuole. Cosa le preparo? || 원하시는 대로요. 뭘 준비해 드릴까요?
 LOREDANA: Un cappuccino senza schiuma. E poco caldo. || 거품 없는 카푸치노요. 너무 뜨겁지 않게.
 TIZIANA: Senza schiuma e tiepido. Subito, signora. || 거품 없이 미지근하게요. 바로 해 드릴게요, 부인.
-LOREDANA: Grazie, Tiziana. Lei almeno ascolta. || 고마워요, 티치아나. 당신은 그래도 말을 들어 주네요.
+LOREDANA: Grazie, Tiziana. Lei almeno ascolta. || 고마워요, 티치아나. 티치아나 씨는 그래도 말을 들어 주네요.
 SETTIMIO: Buongiorno, Loredana. Come sta il gatto? || 좋은 아침이오, 로레다나. 고양이는 어떤가?
 LOREDANA: Buongiorno, Settimio. Nerone sta benissimo. Mangia più di me. || 안녕하세요, 세티미오. 네로네는 아주 잘 지내요. 저보다 많이 먹어요.
 SETTIMIO: E i gatti della Piramide? Ci va ancora? || 피라미데 고양이들은? 아직도 가나?
-LOREDANA: Ogni mattina alle nove. Sono ventidue gatti. Qualcuno li deve aiutare. || 매일 아침 아홉 시에요. 스물두 마리예요. 누군가는 도와야죠.
+LOREDANA: Ogni mattina alle nove. Sono ventidue gatti. Qualcuno li deve aiutare. || 매일 아침 아홉 시예요. 스물두 마리예요. 누군가는 도와야죠.
 TIZIANA: Ecco il cappuccino, signora. Senza schiuma. || 카푸치노 여기요, 부인. 거품 없이요.
 LOREDANA: Mmm. Va bene. Quanto? || 음. 괜찮네요. 얼마예요?
 TIZIANA: Un euro e ottanta. || 1유로 80센트요.
@@ -129,13 +129,13 @@ FRANCO: Perché, Sor Settimio? || 왜요, 영감님?
 SETTIMIO: Perché quando non succede niente, va tutto bene. || 아무 일도 안 일어날 땐 다 괜찮은 거니까.
 TIZIANA: Che filosofo, stamattina. || 오늘 아침엔 철학자시네요.
 SETTIMIO: Alla mia età si diventa filosofi. O si diventa sordi. || 내 나이가 되면 철학자가 되거나 귀가 먹지.
-FRANCO: Lei è tutte e due, Sor Settimio. || 영감님은 둘 다세요.
+FRANCO: Lei è tutti e due, Sor Settimio. || 영감님은 둘 다세요.
 SETTIMIO: Come? Non ho sentito. || 뭐라고? 못 들었어.
 TIZIANA: Ecco, appunto! || 거 봐요, 바로 그거예요!
-SETTIMIO: Io vado, ragazzi. Grazie del caffè. A domani. || 난 가 보겠네. 젊은이들. 커피 고맙네. 내일 보세.
+SETTIMIO: Io vado, ragazzi. Grazie del caffè. A domani. || 난 가 보겠네, 젊은이들. 커피 고맙네. 내일 보세.
 TIZIANA: A domani, Sor Settimio. Stesso orario? || 내일 봬요, 영감님. 같은 시간에요?
 SETTIMIO: Stesso orario, stesso cornetto. Ma normale, eh. Costa di meno. || 같은 시간, 같은 코르네토. 근데 일반으로, 응. 더 싸니까.
-FRANCO: Ah, ecco! Ha vinto la crisi! || 아, 그거 봐! 경제 위기가 이겼네!
+FRANCO: Ah, ecco! Ha vinto la crisi! || 아, 그럼 그렇지! 경제 위기가 이겼네요!
 SETTIMIO: La crisi vince sempre, Franco. Ma noi siamo ancora qua. || 위기는 늘 이기지, 프랑코. 그래도 우린 아직 여기 있잖나.
 FRANCO: Siamo ancora qua. Sempre al Cantone. || 아직 여기 있죠. 언제나 칸토네에.
 TIZIANA: Franco, il prossimo cliente. Due turisti. || 프랑코, 다음 손님. 관광객 두 명이야.

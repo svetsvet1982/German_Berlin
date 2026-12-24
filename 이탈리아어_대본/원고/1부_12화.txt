@@ -18,14 +18,14 @@ GIULIA: Sono garofani. Il venticinque aprile si portano i garofani rossi. || 카
 SAMIR: Perché proprio qui? Alla Piramide? || 왜 하필 여기예요? 피라미데에?
 FRANCO: Perché qui, nel settembre del 1943, i romani hanno combattuto contro i tedeschi. Soldati e gente normale. Insieme. || 여기서 1943년 9월에 로마 사람들이 독일군이랑 싸웠거든. 군인이랑 보통 사람들이. 같이.
 SAMIR: Gente normale? Come noi? || 보통 사람들이요? 우리 같은?
-FRANCO: Come noi. Operai, ragazzi, anche qualche donna. Molti erano di Testaccio. || 우리 같은. 노동자, 청년, 여자들도 몇 명. 대부분 테스타초 사람이었어.
+FRANCO: Come noi. Operai, ragazzi, anche qualche donna. Molti erano di Testaccio. || 우리 같은. 노동자, 청년, 여자들도 몇 명. 테스타초 사람이 많았어.
 SETTIMIO: Mio padre era qui. Quel giorno. || 우리 아버지가 여기 계셨어. 그날.
 GIULIA: Davvero, Sor Settimio? Non ce l'ha mai detto. || 정말요, 세티미오 영감님? 한 번도 말씀 안 하셨잖아요.
 SETTIMIO: Non me l'avete mai chiesto. || 너희가 한 번도 안 물어봤잖아.
 SAMIR: E cosa faceva? Combatteva? || 그럼 아버지는 뭘 하셨어요? 싸우셨어요?
 SETTIMIO: No. Portava l'acqua ai feriti. Lavorava al Mattatoio, come me dopo. Aveva un carretto. || 아니. 다친 사람들한테 물을 날랐지. 나중에 나처럼 마타토이오에서 일했어. 수레가 하나 있었거든.
 FRANCO: Con il carretto, in mezzo alla battaglia? || 수레를 끌고 싸움 한복판에요?
-SETTIMIO: In mezzo alla battaglia. Mia madre era a casa con me. Io avevo cinque mesi. Piangevo, lei diceva. Piangevo tutto il giorno. || 싸움 한복판에. 어머니는 나랑 집에 계셨고. 난 다섯 달이었어. 울었대, 어머니 말로는. 하루 종일 울었대.
+SETTIMIO: In mezzo alla battaglia. Mia madre era a casa con me. Io avevo cinque mesi. Piangevo, lei diceva. Piangevo tutto il giorno. || 싸움 한복판에. 어머니는 나랑 집에 계셨고. 난 태어난 지 다섯 달이었고. 울었대, 어머니 말로는. 하루 종일 울었대.
 GIULIA: Aveva paura anche lei. || 영감님도 무서웠던 거죠.
 SETTIMIO: Forse. O avevo fame. A quei tempi tutti avevano fame. || 그랬겠지. 아니면 배가 고팠거나. 그땐 다들 배가 고팠어.
 SAMIR: Guardate, mettono una corona sotto la lapide. || 보세요, 기념비 아래에 화환을 놓아요.
@@ -69,7 +69,7 @@ SETTIMIO: Sì. Al secondo piano, dove adesso abita Loredana, c'era una famiglia 
 GIULIA: Una famiglia ebrea? Qui? || 유대인 가족이요? 여기에?
 SETTIMIO: Erano venuti dal Ghetto. Lui faceva il sarto. Mia madre era amica della moglie. Si scambiavano il sale, lo zucchero... || 게토에서 이사 왔었어. 남편은 재단사였고. 우리 어머니가 그 부인이랑 친구였어. 소금이며 설탕이며 서로 나눠 쓰고…
 SAMIR: E cosa è successo? || 그래서 어떻게 됐어요?
-SETTIMIO: Il sedici ottobre del 1943 i tedeschi hanno preso gli ebrei di Roma. Più di mille persone. In una mattina. || 1943년 10월 16일에 독일군이 로마의 유대인들을 잡아갔어. 천 명이 넘게. 하루 아침에.
+SETTIMIO: Il sedici ottobre del 1943 i tedeschi hanno preso gli ebrei di Roma. Più di mille persone. In una mattina. || 1943년 10월 16일에 독일군이 로마의 유대인들을 잡아갔어. 천 명이 넘게. 하루아침에.
 FRANCO: Il rastrellamento del Ghetto. || 게토 일제 검거네요.
 SETTIMIO: Quella mattina i Sonnino erano dalla sorella di lui, al Ghetto. Erano andati la sera prima, per la cena dello Shabbat. E non sono più tornati. || 그날 아침 손니노네는 남편 누이 집에, 게토에 가 있었어. 전날 저녁 샤바트 만찬에 갔던 거야. 그리고 다시는 돌아오지 못했어.
 SAMIR: Nessuno? || 아무도요?
@@ -93,7 +93,7 @@ FRANCO: Il venticinque aprile è la festa di tutta l'Italia. Ma Roma è stata li
 SAMIR: Ah, ecco. Non capivo perché. || 아, 그렇구나. 왜 그런지 몰랐어요.
 SETTIMIO: Mia madre era alla finestra con me in braccio. Un soldato americano le ha tirato una tavoletta di cioccolata. || 어머니가 날 안고 창가에 계셨대. 미군 하나가 초콜릿 한 판을 던져 줬대.
 GIULIA: Che bello! Una tavoletta di cioccolata! || 멋져요! 초콜릿 한 판이라니!
-SETTIMIO: Ma lei non sapeva prenderla. La cioccolata è caduta in strada. E un ragazzino l'ha presa ed è scappato. || 근데 어머니가 받을 줄 몰랐대. 초콜릿이 길에 떨어졌어. 그리고 웬 꼬마가 주워서 도망갔지.
+SETTIMIO: Ma lei non è riuscita a prenderla. La cioccolata è caduta in strada. E un ragazzino l'ha presa ed è scappato. || 근데 어머니가 받질 못했대. 초콜릿이 길에 떨어졌어. 그리고 웬 꼬마가 주워서 도망갔지.
 SAMIR: No! E lei? || 안 돼! 그럼 어머니는요?
 SETTIMIO: Lei rideva. Rideva e piangeva. Diceva: «Era la prima cioccolata in tre anni, e l'ha mangiata un altro». || 웃으셨대. 웃다가 울다가. «3년 만의 첫 초콜릿이었는데 딴 사람이 먹었다» 하시면서.
 FRANCO: E suo padre? Era uscito dalla cantina? || 아버지는요? 지하 창고에서 나오셨어요?

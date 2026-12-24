@@ -16,7 +16,7 @@
 # 장면 1 — LA CRAVATTA
 > 오전 9시. 3층 루카의 집. 거울 앞에서 루카가 넥타이와 씨름한다. 마테오는 이미 다 입었다. 다비데가 소파에 앉아 있다. 1년 전 그가 자던 바로 그 소파 || 오전 9시. 3층 루카의 집. 거울 앞에서 루카가 넥타이와 씨름한다. 마테오는 이미 다 입었다. 다비데가 소파에 앉아 있다. 1년 전 그가 자던 바로 그 소파
 LUCA: Non ci riesco. Faccio le flebo a un paziente che si muove alle tre di notte. Ma il nodo della cravatta no. || 못 하겠어. 새벽 세 시에 움직이는 환자한테 링거는 놓는데. 넥타이 매듭은 못 하겠어.
-MATTEO: Vieni qui. Te lo faccio io. Ho fatto la cravatta a trecento studenti. Il giorno della maturità. Ogni anno. || 이리 와. 내가 해 줄게. 학생 삼백 명 넥타이 매 줬어. 졸업 시험 날. 해마다.
+MATTEO: Vieni qui. Te lo faccio io. Ho fatto il nodo della cravatta a trecento studenti. Il giorno della maturità. Ogni anno. || 이리 와. 내가 해 줄게. 학생 삼백 명 넥타이 매 줬어. 졸업 시험 날. 해마다.
 DAVIDE: Io su questo divano ho dormito cinque mesi. Con la molla rotta. E oggi ci sono seduto come testimone. È una carriera. || 나 이 소파에서 다섯 달 잤어. 스프링 부러진 채로. 그리고 오늘은 증인으로 앉아 있네. 출세했지.
 LUCA: La molla è ancora rotta. Non l'abbiamo mai aggiustata. Era il tuo ricordo. || 스프링 아직 부러져 있어. 한 번도 안 고쳤어. 네 추억이잖아.
 DAVIDE: Simone me l'aveva promesso. «La aggiusto io». Da settembre. || 시모네 씨가 약속했었는데. «내가 고칠게». 9월부터.
@@ -34,7 +34,7 @@ LUCA: Li hai tu. Nella tasca sinistra. Te li ho dati ieri sera. Alle undici. Hai
 DAVIDE: ... La tasca del cuore. Questa giacca non ha la tasca del cuore. Ce l'aveva quella di ieri. || … 심장 쪽 주머니. 이 재킷엔 심장 쪽 주머니가 없어. 어제 입은 거엔 있었는데.
 MATTEO: Davide. Dov'è la giacca di ieri? || 다비데. 어제 재킷 어디 있어?
 DAVIDE: Al quarto piano. Nel mio appartamento nuovo. Che non è ancora mio. Sulla sedia. Torno subito. Quattro piani. Venti secondi. || 4층에. 내 새 집에. 아직 내 거 아니지만. 의자 위에. 금방 갔다 올게. 4층. 20초.
-LUCA: Vai. E se la Soprintendenza ti ferma sulle scale, dì che porti gli anelli. || 가. 감독청이 계단에서 잡으면 반지 가지러 간다고 해.
+LUCA: Vai. E se la Soprintendenza ti ferma sulle scale, di' che porti gli anelli. || 가. 감독청이 계단에서 잡으면 반지 가지러 간다고 해.
 
 # 장면 2 — LA PIAZZA
 > 오전 10시 반. 캄피돌리오 광장. 바닥의 열두 꼭짓점 별. 하객들이 모여 있다. 로레다나가 초록색 챙 넓은 모자를 쓰고 나타난다 || 오전 10시 반. 캄피돌리오 광장. 바닥의 열두 꼭짓점 별. 하객들이 모여 있다. 로레다나가 초록색 챙 넓은 모자를 쓰고 나타난다
@@ -46,7 +46,7 @@ LOREDANA: A Santa Maria Liberatrice. Davanti alla panchina rossa. Che allora non
 DAVIDE: L'acqua delle fontanelle romane dà coraggio? || 로마 수도꼭지 물이 용기를 줘요?
 LOREDANA: L'acqua dei nasoni dà tutto. Coraggio, fresco, raffreddore. Dipende da quanta ne bevi. || 나소네 물은 다 줘. 용기, 시원함, 감기. 얼마나 마시느냐에 따라.
 DAVIDE: Allora oggi Luca ne doveva bere un litro. || 그럼 오늘 루카 씨는 1리터는 마셨어야 했네요.
-ELISA: No, Luca ha bevuto un caffè di Franco. Doppio. L'ho visto alle otto. Basta e avanza. || 아니다, 루카 씨는 프랑코 씨 커피 마셨어요. 더블로. 여덟 시에 봤어요. 충분하고도 남죠.
+ELISA: No, Luca ha bevuto un caffè di Franco. Doppio. L'ho visto alle otto. Basta e avanza. || 아니에요, 루카 씨는 프랑코 씨 커피 마셨어요. 더블로. 여덟 시에 봤어요. 충분하고도 남죠.
 LOREDANA: Una regina di Testaccio. Con l'artrite di Pina in prestito. Elisa, tu come stai? Trentadue settimane. Non dovresti stare in piedi. || 테스타초 여왕. 피나 언니 관절염까지 빌려 쓴. 엘리사, 넌 괜찮아? 32주잖아. 서 있으면 안 되는데.
 ELISA: Sto benissimo. Ho solo una paura. Che qualcuno mi chieda dell'asilo nido. || 아주 좋아요. 무서운 게 딱 하나 있어요. 누가 어린이집 얘기 물어볼까 봐요.
 DAVIDE: Perché? || 왜요?
@@ -79,7 +79,7 @@ MATTEO: Uniti. Civilmente. Con la o giusta. || 결합했다. 시민적으로. �
 > 다비데가 반지 상자를 꺼낸다. 단순한 은반지 두 개 || 다비데가 반지 상자를 꺼낸다. 단순한 은반지 두 개
 DAVIDE: Gli anelli. Dalla tasca del cuore. Della giacca giusta. || 반지. 심장 쪽 주머니에서. 맞는 재킷에서.
 MATTEO: Li ha fatti un orefice di via Marmorata. Lo stesso che... nel diciannove... ha comprato un anello di fidanzamento da una signora che voleva pagare una barista. || 마르모라타 거리 금은방에서 만들었어. 그 사람이… 19년에… 바리스타 월급 주려던 어떤 부인한테서 약혼반지를 산 그 금은방.
-LUCA: L'orefice di Anna. Ce l'ha detto Franco. Ha detto: «Andate da lui. Ha le mani buone. E una memoria lunga». || 안나 아주머니의 금은방. 프랑코 아저씨가 알려 줬어. «그 사람한테 가. 손이 좋아. 그리고 기억력도 길고» 그러셨어.
+LUCA: L'orefice di Anna. Ce l'ha detto Franco. Ha detto: «Andate da lui. Ha le mani buone. E una memoria lunga». || 안나 아주머니의 금은방. 프랑코 아저씨가 알려 줬어. «그 사람한테 가. 손이 좋아. 그리고 오래 기억하지» 그러셨어.
 LOREDANA: Un anello venduto per tenere aperto un bar. Due anelli fatti per tenere aperta una casa. Lo stesso banco. Lo stesso orefice. In questo quartiere niente si perde. Si trasforma. || 바 문을 열어 두려고 판 반지 하나. 집 문을 열어 두려고 만든 반지 둘. 같은 작업대. 같은 금은방. 이 동네에선 아무것도 사라지지 않아. 모양만 바뀌지.
 DAVIDE: Lavoisier. Lo studiavo a Reggio. «Nulla si crea, nulla si distrugge». || 라부아지에. 레조에서 배웠어. «아무것도 생겨나지 않고, 아무것도 사라지지 않는다».
 LOREDANA: Bravo. Otto. Avresti preso dieci se l'avessi detto in francese. || 잘했어. 8점. 프랑스어로 했으면 10점이었을 거야.
@@ -157,7 +157,7 @@ LUCA: Trentacinque anni. Ne avrò sessantaquattro. Tu sessantacinque. Pagheremo 
 MATTEO: Alle quattro di mattina tu sarai in pensione. Dormirai. || 새벽 네 시면 넌 은퇴해서 자고 있겠지.
 LUCA: Allora mi sveglierò apposta. || 그럼 일부러 깰게.
 MATTEO: Luca. Davide. Il discorso. Lo sapevi? Dei cuori? || 루카. 다비데. 축사. 알고 있었어? 하트 얘기?
-LUCA: No. Non sapevo che ci vedeva. Pensavo che dormisse. Russava. || 아니. 우리를 보는 줄 몰랐어. 자는 줄 알았지. 코 골았거든.
+LUCA: No. Non sapevo che ci vedesse. Pensavo che dormisse. Russava. || 아니. 우리를 보는 줄 몰랐어. 자는 줄 알았지. 코 골았거든.
 MATTEO: Russava per finta. Per lasciarci soli. Me l'ha detto Loredana. Al bar. Dopo il discorso. || 일부러 코 곤 거래. 우리 둘만 있게 하려고. 로레다나 씨가 말해 줬어. 바에서. 축사 끝나고.
 LUCA: Come lo sa Loredana? || 로레다나 씨는 그걸 어떻게 알아?
 MATTEO: In questo palazzo... || 이 건물에선…

@@ -16,7 +16,7 @@
 # 장면 1 — IL RITORNO DI PINA
 > 4월 1일 오전 10시. 현관. 리타가 작은 여행 가방 두 개를 내려놓는다. 지팡이를 짚은 할머니가 우편함 앞에 멈춰 선다 || 4월 1일 오전 10시. 현관. 리타가 작은 여행 가방 두 개를 내려놓는다. 지팡이를 짚은 할머니가 우편함 앞에 멈춰 선다
 PINA: La mia cassetta. Ancora con il mio nome. «Fabbri». Scritto a mano. Da mio marito. Aldo. Nel settantaquattro. Non l'hanno cambiata. || 내 우편함. 아직 내 이름이 있네. «파브리». 손으로 쓴 거. 우리 남편이. 알도가. 74년에. 안 바꿨구나.
-LOREDANA: Non l'hanno cambiata perché io non l'ho permesso. L'ente voleva mettere una targhetta di plastica. Ho detto: «Quella è la calligrafia di Aldo Fabbri. Si tocca sul mio cadavere». || 안 바꾼 건 내가 못 하게 했기 때문이야. 기관에서 플라스틱 명패를 붙이려고 했거든. 내가 그랬지. «그건 알도 파브리의 글씨예요. 내 시체를 밟고 넘어가세요».
+LOREDANA: Non l'hanno cambiata perché io non l'ho permesso. L'ente voleva mettere una targhetta di plastica. Ho detto: «Quella è la calligrafia di Aldo Fabbri. Si tocca solo passando sul mio cadavere». || 안 바꾼 건 내가 못 하게 했기 때문이야. 기관에서 플라스틱 명패를 붙이려고 했거든. 내가 그랬지. «그건 알도 파브리의 글씨예요. 내 시체를 밟고 넘어가세요».
 PINA: Loredana! Loredana mia! Sei invecchiata! || 로레다나! 우리 로레다나! 너 늙었다!
 LOREDANA: E tu sei ringiovanita. Frosinone ti ha fatto bene. Bentornata, Pina. Dopo due anni. || 언니는 젊어졌네. 프로시노네가 잘 맞았나 봐. 다시 온 거 환영해, 피나 언니. 2년 만에.
 PINA: Due anni e tre mesi. Li ho contati. Ogni giorno. Come si contano i giorni in ospedale. Per uscire. || 2년 3개월. 셌어. 매일. 병원에서 날 세듯이. 나가려고.
@@ -54,7 +54,7 @@ LOREDANA: Ho scritto un articolo per chiunque. Ma pensavo a te. È il mestiere d
 NADIA: Buonasera. Prima assemblea ordinaria della Cooperativa Il Cantone. Da proprietari. Ordine del giorno: uno, pulizia delle scale. Due, il bucato sul lastrico solare. Tre, le biciclette nell'androne. Quattro, gli orari di silenzio. Cinque, varie. || 안녕하세요. 협동조합 일 칸토네 첫 정기 총회. 소유자로서. 안건: 하나, 계단 청소. 둘, 옥상 빨래. 셋, 현관 자전거. 넷, 정숙 시간. 다섯, 기타.
 FRANCO: Sembra facile. Dopo un fondo immobiliare, le scale sono niente. || 쉬워 보이네. 부동산 펀드 다음에 계단쯤이야.
 LOREDANA: Franco, non hai mai fatto una riunione di condominio. Il fondo era più facile. Il fondo era uno. Qui siamo quindici. || 프랑코, 넌 공동 주택 회의를 한 번도 안 해 봤구나. 펀드가 더 쉬웠어. 펀드는 하나였잖아. 여긴 열다섯 명이야.
-ELISA: Punto uno. Le scale. Fino a marzo le pulizie le pagava l'ente. Un'impresa. Due volte a settimana. Centottanta euro al mese. Adesso le paghiamo noi. Oppure... || 1번. 계단. 3월까진 청소를 기관이 냈어요. 업체로. 일주일에 두 번. 한 달 180유로. 이젠 우리가 내요. 아니면…
+ELISA: Punto uno. Le scale. Fino a marzo le pulizie le pagava l'ente. Un'impresa. Due volte a settimana. Centottanta euro al mese. Adesso le paghiamo noi. Oppure... || 1번. 계단. 3월까진 청소비를 기관이 냈어요. 업체로. 일주일에 두 번. 한 달 180유로. 이젠 우리가 내요. 아니면…
 FRANCO: Oppure? || 아니면?
 ELISA: Oppure le facciamo noi. A turno. E risparmiamo duemilacentosessanta euro all'anno. Che servono per il tetto. || 아니면 우리가 직접 해요. 돌아가면서. 그럼 1년에 2160유로 아껴요. 그건 지붕에 쓸 수 있고요.
 LOREDANA: A turno. Io ho sessantasei anni. Pina ottantuno. Settimio ottantaquattro tra dieci giorni. Con il menisco. Chi pulisce quattro piani di scale? || 돌아가면서. 난 예순여섯. 피나 언니는 여든하나. 세티미오 씨는 열흘 뒤면 여든넷. 반월상 연골 다쳤고. 누가 4층 계단을 청소해?
@@ -73,7 +73,7 @@ PINA: Tutti insieme. Ognuno quello che può. I giovani i piani alti. I vecchi l'
 
 # 장면 4 — CHI COMANDA?
 > 저녁 7시 반. 2번 안건. 분위기가 달아올랐다 || 저녁 7시 반. 2번 안건. 분위기가 달아올랐다
-ELISA: Punto due. Il bucato sul lastrico. Loredana ha sempre vietato di stendere. Ma adesso il lastrico è di tutti. E io tra tre mesi avrò un neonato. Sapete quanti panni lava un neonato? Settantadue body alla settimana. L'ho letto. || 2번. 옥상 빨래. 로레다나 씨가 늘 빨래 너는 걸 금지했죠. 근데 이젠 옥상이 모두의 거예요. 그리고 전 석 달 뒤면 신생아가 생겨요. 신생아 빨래가 얼마나 되는지 아세요? 일주일에 우주복 일흔두 벌. 읽었어요.
+ELISA: Punto due. Il bucato sul lastrico. Loredana ha sempre vietato di stendere. Ma adesso il lastrico è di tutti. E io tra tre mesi avrò un neonato. Sapete quanti panni sporca un neonato? Settantadue body alla settimana. L'ho letto. || 2번. 옥상 빨래. 로레다나 씨가 늘 빨래 너는 걸 금지했죠. 근데 이젠 옥상이 모두의 거예요. 그리고 전 석 달 뒤면 신생아가 생겨요. 신생아 빨래가 얼마나 되는지 아세요? 일주일에 우주복 일흔두 벌. 읽었어요.
 LOREDANA: Il bucato sul lastrico rovina l'impermeabilizzazione. L'acqua gocciola. Le mollette cadono. E i piccioni... non vi dico i piccioni. || 옥상 빨래는 방수층을 망쳐. 물이 떨어지고. 빨래집게가 떨어지고. 그리고 비둘기들… 비둘기는 말도 마.
 ELISA: E dove stendo? In casa? Al primo piano non c'è sole. Mai. || 그럼 어디다 널어요? 집 안에? 1층엔 해가 안 들어요. 절대로.
 LOREDANA: Con l'asciugatrice. || 건조기 쓰면 되지.
@@ -85,7 +85,7 @@ LOREDANA: Adesso chi comanda? Chi comanda qui? Il presidente? La vicepresidente?
 > 정적. 아무도 대답하지 않는다 || 정적. 아무도 대답하지 않는다
 PINA: Nessuno comanda, Loredana. || 아무도 대장 아니야, 로레다나.
 LOREDANA: Pina, tu non c'eri. Due anni. Non sai. || 언니는 없었잖아. 2년 동안. 몰라.
-PINA: Non c'ero due anni. Ma c'ero cinquantadue. E so una cosa: in questo palazzo non ha mai comandato nessuno. Neanche l'ente. Si chiedeva. Si chiedeva a Teresa se si poteva cantare. Si chiedeva a me se si poteva stendere sul mio balcone. Si chiedeva a te se si poteva stendere sul lastrico. E tu dicevi di no. Ma la domanda c'era. || 2년은 없었지. 근데 52년은 있었어. 그리고 하나 알아. 이 건물에선 아무도 대장인 적이 없었어. 기관도. 물어봤지. 테레사한테 노래해도 되냐고 물었고. 나한테 내 발코니에 빨래 널어도 되냐고 물었고. 너한테 옥상에 빨래 널어도 되냐고 물었어. 그리고 넌 안 된다고 했지. 근데 질문은 있었어.
+PINA: Non ci sono stata per due anni. Ma ci sono stata per cinquantadue. E so una cosa: in questo palazzo non ha mai comandato nessuno. Neanche l'ente. Si chiedeva. Si chiedeva a Teresa se si poteva cantare. Si chiedeva a me se si poteva stendere sul mio balcone. Si chiedeva a te se si poteva stendere sul lastrico. E tu dicevi di no. Ma la domanda c'era. || 2년은 없었지. 근데 52년은 있었어. 그리고 하나 알아. 이 건물에선 아무도 대장인 적이 없었어. 기관도. 물어봤지. 테레사한테 노래해도 되냐고 물었고. 나한테 내 발코니에 빨래 널어도 되냐고 물었고. 너한테 옥상에 빨래 널어도 되냐고 물었어. 그리고 넌 안 된다고 했지. 근데 질문은 있었어.
 LOREDANA: E allora? || 그래서?
 PINA: E allora adesso la domanda la fa Elisa. Con un bambino in arrivo. Settantadue body. E tu cosa rispondi? Da maestra. Non da responsabile del lastrico. || 그래서 이젠 엘리사가 묻는 거야. 아기가 곧 태어나는. 우주복 일흔두 벌. 그럼 넌 뭐라고 대답할래? 선생으로서. 옥상 책임자 말고.
 LOREDANA: ... || …
@@ -94,7 +94,7 @@ LOREDANA: ... Due fili. Sul lato del cortile. Con le mollette di legno, non di p
 ELISA: Va bene. Va benissimo. Grazie. || 좋아요. 아주 좋아요. 고마워요.
 LOREDANA: Non ringraziarmi. Ringrazia il bambino. Io a un bambino non so dire di no. Neanche a uno che non è ancora nato. || 나한테 고마워하지 마. 아기한테 고마워해. 난 아기한텐 '안 돼'를 못 해. 아직 안 태어난 아기한테도.
 FRANCO: Allora non votiamo? || 그럼 투표 안 해?
-NADIA: Votiamo lo stesso. Così è scritto. Ma la decisione l'ha già presa Loredana. Come sempre. Solo che stavolta l'ha presa dopo una domanda. || 그래도 투표해요. 그래야 기록에 남으니까요. 근데 결정은 로레다나 씨가 이미 했어요. 늘 그랬듯이. 이번엔 질문을 받고 나서 했다는 것만 달라요.
+NADIA: Votiamo lo stesso. Così resta scritto. Ma la decisione l'ha già presa Loredana. Come sempre. Solo che stavolta l'ha presa dopo una domanda. || 그래도 투표해요. 그래야 기록에 남으니까요. 근데 결정은 로레다나 씨가 이미 했어요. 늘 그랬듯이. 이번엔 질문을 받고 나서 했다는 것만 달라요.
 
 # 장면 5 — LE BICICLETTE E IL SILENZIO
 NADIA: Punto tre. Le biciclette nell'androne. Da quando Simone ha fatto la Settimana delle riparazioni, nell'androne ci sono undici biciclette di clienti. In attesa. Non si passa. || 3번. 현관 자전거. 시모네가 수리 주간 한 뒤로 현관에 손님 자전거가 열한 대 있어요. 대기 중인 거. 지나갈 수가 없어요.
@@ -141,7 +141,7 @@ PINA: Sei quella che nell'ottantaquattro è arrivata con Gianni e una valigia di
 LOREDANA: ... Io non stonavo. || … 난 음 이탈 안 했어.
 PINA: Stonavi. Un po' meno di Teresa. Ma stonavi. Poi Gianni è morto. E tu sei diventata la responsabile del lastrico, delle regole, delle virgole. Perché le regole non muoiono. || 했어. 테레사보단 조금 덜. 그래도 했지. 그러다 잔니가 죽었고. 넌 옥상 책임자, 규칙 책임자, 쉼표 책임자가 됐지. 규칙은 죽지 않으니까.
 LOREDANA: ... || …
-PINA: Va bene, le regole. Servono. Ma stasera Elisa ti ha chiesto un posto al sole. E per un minuto tu hai pensato che ti toglieva qualcosa. Non ti toglieva niente. Ti chiedeva di essere di nuovo quella ragazza di ventiquattro anni. Quella che puliva le scale senza che nessuno glielo chiedesse. || 규칙 좋지. 필요해. 근데 오늘 밤 엘리사가 햇볕 드는 자리를 달라고 했을 때. 넌 1분 동안 그 애가 뭘 뺏어 간다고 생각했잖아. 아무것도 안 뺏어. 다시 그 스물네 살 여자애가 되어 달라는 거였지. 아무도 시키지 않았는데 계단을 청소하던 그 애.
+PINA: Va bene, le regole. Servono. Ma stasera Elisa ti ha chiesto un posto al sole. E per un minuto tu hai pensato che ti toglieva qualcosa. Non ti toglieva niente. Ti chiedeva di essere di nuovo quella ragazza di ventiquattro anni. Quella che puliva le scale senza che nessuno glielo chiedesse. || 규칙 좋지. 필요해. 근데 오늘 밤 엘리사가 햇볕 드는 자리를 달라고 했을 때. 넌 1분 동안 그 애가 뭘 뺏어 간다고 생각했잖아. 아무것도 뺏는 게 아니었어. 다시 그 스물네 살 여자애가 되어 달라는 거였지. 아무도 시키지 않았는데 계단을 청소하던 그 애.
 LOREDANA: Pina, sei tornata da quattro giorni e mi fai la predica. || 언니, 돌아온 지 나흘 만에 나한테 설교하는 거야.
 PINA: Ho ottantun anni. Non ho tempo di aspettare la settimana prossima. || 난 여든하나야. 다음 주까지 기다릴 시간이 없어.
 LOREDANA: ... Sabato mattina. Le scale. Tutti insieme. Porto la radio. Quella che mi ha regalato Settimio non la uso. Ha i bottoni troppo grandi. Porto quella di Gianni. || … 토요일 아침. 계단. 다 같이. 라디오 가져갈게. 세티미오 씨가 선물한 건 안 써. 버튼이 너무 커. 잔니 거 가져갈게.

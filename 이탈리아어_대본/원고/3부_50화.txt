@@ -75,7 +75,7 @@ SETTIMIO: Una scatola? Gino? Quel tirchio? In sessantasette anni non mi ha mai r
 PATRIZIA: Allora sarà la prima volta. E l'ultima. || 그럼 처음이겠네요. 그리고 마지막이고요.
 
 # 장면 4 — AL VERANO
-> 베라노 묘지. 긴 사이프러스 길. 프랑코는 파트리치아와 앞서 걸어갔다. 세티미오는 로레다나의 팔을 잡고 천천히 걷는다 || 베라노 묘지. 긴 사이프러스 길. 프랑코는 차에 남았다. 세티미오는 로레다나의 팔을 잡고 천천히 걷는다
+> 베라노 묘지. 긴 사이프러스 길. 프랑코는 파트리치아와 앞서 걸어갔다. 세티미오는 로레다나의 팔을 잡고 천천히 걷는다 || 베라노 묘지. 긴 사이프러스 길. 프랑코는 파트리치아와 앞서 걸어갔다. 세티미오는 로레다나의 팔을 잡고 천천히 걷는다
 LOREDANA: Piano, Settimio. Non c'è fretta. Qui nessuno corre. || 천천히요, 세티미오 씨. 서두를 거 없어요. 여기선 아무도 안 뛰어요.
 SETTIMIO: Lo so. È l'unico posto di Roma dove non c'è traffico. || 알지. 로마에서 차 안 막히는 유일한 곳이야.
 LOREDANA: Settimio! Al cimitero! || 세티미오 씨! 묘지에서!
@@ -107,7 +107,7 @@ PATRIZIA: «Non subito». Papà avrebbe riso. || «금방은 말고». 아빠가
 LOREDANA: Ecco. Abbiamo fatto la cosa difficile. || 봐요. 우리 어려운 걸 했어요.
 
 # 장면 6 — LA SCATOLA
-> 묘지 입구 근처 벤치. 프랑코는 차를 가지러 갔다. 파트리치아가 낡은 구두 상자를 들고 온다 || 장례가 끝난 뒤, 묘지 입구 근처 벤치. 파트리치아가 낡은 구두 상자를 들고 온다
+> 장례가 끝난 뒤, 묘지 입구 근처 벤치. 프랑코는 차를 가지러 갔다. 파트리치아가 낡은 구두 상자를 들고 온다 || 장례가 끝난 뒤, 묘지 입구 근처 벤치. 프랑코는 차를 가지러 갔다. 파트리치아가 낡은 구두 상자를 들고 온다
 PATRIZIA: Ecco. È una scatola da scarpe. Del calzolaio di via Marmorata. Papà ci teneva tutto. || 여기요. 신발 상자예요. 마르모라타 거리 구두 가게 거. 아빠는 여기에 다 넣어 뒀어요.
 SETTIMIO: Del calzolaio Pace. Chiuso nell'ottantotto. Gino non buttava niente. || 파체 구둣방. 88년에 문 닫았지. 지노는 아무것도 안 버렸어.
 PATRIZIA: Niente. Abbiamo svuotato la casa tre anni fa, quando è entrato in RSA. Quaranta sacchi. Ma questa no. Questa l'ha voluta tenere sul comodino. || 아무것도요. 3년 전 요양원 들어갈 때 집을 비웠어요. 자루 마흔 개. 근데 이건 아니었어요. 이건 침대 옆 탁자에 두고 싶어 했어요.
@@ -156,7 +156,7 @@ SETTIMIO: Io sono l'ultimo della squadra. Gli ultimi devono essere romantici. Se
 
 @points
 - 애도의 표현: «Mi dispiace tanto», «Condoglianze», «Sentite condoglianze», «Le faccio le mie condoglianze»(존칭), «Che la terra gli sia lieve». 목소리를 낮추고 속도를 늦춘다. 'condoglianze'의 [ʎʎ]를 또렷하게.
-- 죽음을 부드럽게 말하기: «se n'è andato», «non ce l'ha fatta», «se ne va nel sonno». 'è morto'보다 완곡한 표현.
+- 죽음을 부드럽게 말하기: «se n'è andato», «non ce l'ha fatta», «se n'è andato... nel sonno». 'è morto'보다 완곡한 표현.
 - 반과거로 사람을 그리기: «Rideva sempre ai funerali», «Diceva che piangere è facile», «Prendeva il caffè corretto» — 습관과 성격.
 - 조건법 과거: «Gino avrebbe riso», «Gli sarebbe piaciuto» — 떠난 사람의 반응을 상상하는 문형.
 - 접속법: «Prima che cadessi», «Prima che non resti più nessuno», «Che la terra gli sia lieve»(기원).

@@ -15,11 +15,11 @@
 
 # 장면 1 — LO SPELACCHIETTO
 > 아침 7시. 공휴일이지만 바는 연다. 프랑코가 창고에서 먼지 쌓인 상자를 끌고 나온다 || 아침 7시. 공휴일이지만 바는 연다. 프랑코가 창고에서 먼지 쌓인 상자를 끌고 나온다
-TIZIANA: No. Ti prego, Franco. Non lui. Non di nuovo. || 안 돼요. 제발요, 프랑코 씨. 그건 안 돼요. 또는 안 돼요.
+TIZIANA: No. Ti prego, Franco. Non lui. Non di nuovo. || 안 돼요. 제발요, 프랑코 씨. 그거 말고요. 또 그거라니요.
 FRANCO: Lui chi? È il nostro albero. Trent'anni di onorato servizio. Dal novantasei. || 그거라니? 우리 트리야. 30년 명예로운 근무. 96년부터.
-TIZIANA: Trent'anni, e si vede. Gli mancano metà dei rami. L'anno scorso un cliente mi ha chiesto se era un albero o un attaccapanni. || 30년, 그리고 티가 나요. 가지 반이 없잖아요. 작년에 어떤 손님이 그게 트리냐 옷걸이냐고 물었어요.
-FRANCO: I clienti sono ingrati. Questo albero ha visto tre papi, due euro e una pandemia. Merita rispetto. || 손님들은 은혜를 몰라. 이 트리는 교황 셋, 화폐 두 개, 팬데믹 하나를 봤어. 존중받아야 해.
-TIZIANA: Merita la pensione. Nel quartiere lo chiamano «lo Spelacchietto». Come quello di Piazza Venezia. Quello che era diventato famoso in tutto il mondo perché perdeva gli aghi. || 은퇴해야죠. 동네에선 «스펠라키에토»라고 불러요. 베네치아 광장 그 트리처럼요. 잎이 다 빠져서 전 세계에 유명해진 그거요.
+TIZIANA: Trent'anni, e si vede. Gli mancano metà dei rami. L'anno scorso un cliente mi ha chiesto se era un albero o un attaccapanni. || 30년이라 티가 나요. 가지 반이 없잖아요. 작년에 어떤 손님이 그게 트리냐 옷걸이냐고 물었어요.
+FRANCO: I clienti sono ingrati. Questo albero ha visto tre papi, due monete e una pandemia. Merita rispetto. || 손님들은 은혜를 몰라. 이 트리는 교황 셋, 화폐 두 개, 팬데믹 하나를 봤어. 존중받아야 해.
+TIZIANA: Merita la pensione. Nel quartiere lo chiamano «lo Spelacchietto». Come quello di Piazza Venezia. Quello che era diventato famoso in tutto il mondo perché perdeva gli aghi. || 은퇴해야죠. 동네에선 «스펠라키에토»라고 불러요. 베네치아 광장 그 트리처럼요. 잎이 다 빠져서 전 세계에서 유명해진 그거요.
 FRANCO: Spelacchio era vero, almeno. Un abete vero. Il mio è di plastica. La plastica non muore. È immortale. Come l'amore. || 스펠라키오는 그래도 진짜였어. 진짜 전나무. 내 건 플라스틱이야. 플라스틱은 안 죽어. 불멸이지. 사랑처럼.
 TIZIANA: Come le microplastiche. || 미세 플라스틱처럼요.
 FRANCO: Tiziana, dall'Immacolata all'Epifania io non litigo. È una regola. Me l'ha insegnata Anna. Un mese di tregua. || 티치아나, 성모 축일부터 주님 공현 대축일까지 난 안 싸워. 규칙이야. 안나가 가르쳐 줬어. 한 달 휴전.
@@ -43,7 +43,7 @@ SETTIMIO: Con questo ginocchio? Piazza di Spagna sarà un formicaio. Lo guardo i
 FRANCO: Sor Settimio, e il presepe? Lo fa quest'anno? || 영감님, 프레세페는요? 올해 만드세요?
 SETTIMIO: Il presepe lo faceva Teresa. Napoletana. Aveva i pastori di San Gregorio Armeno. Quelli veri. Fatti a mano. Da quindici anni sono in una scatola. Sotto il letto. || 프레세페는 테레사가 만들었지. 나폴리 사람이니까. 산 그레고리오 아르메노 인형들이 있었어. 진짜배기. 손으로 만든 거. 15년째 상자 속에 있어. 침대 밑에.
 TIZIANA: Quindici anni sotto il letto? Poveri pastori. Senza vedere la luce. || 15년이나 침대 밑에요? 불쌍한 인형들. 햇빛도 못 보고.
-SETTIMIO: Anch'io sono stato quindici anni senza vedere la luce. Dopo Teresa. Poi è arrivato questo palazzo che volevano vendere. E mi sono svegliato. Il fondo mi ha fatto un favore, alla fine. Ma non glielo dite. || 나도 15년 동안 햇빛을 못 봤어. 테레사 떠난 뒤로. 그러다 사람들이 팔겠다는 이 건물 일이 생겼지. 그래서 깨어났어. 결국 펀드가 나한테 좋은 일 한 셈이야. 근데 그 사람들한텐 말하지 마.
+SETTIMIO: Anch'io sono stato quindici anni senza vedere la luce. Dopo Teresa. Poi è arrivata la faccenda del palazzo che volevano vendere. E mi sono svegliato. Il fondo mi ha fatto un favore, alla fine. Ma non glielo dite. || 나도 15년 동안 햇빛을 못 봤어. 테레사 떠난 뒤로. 그러다 사람들이 팔겠다는 이 건물 일이 생겼지. 그래서 깨어났어. 결국 펀드가 나한테 좋은 일 한 셈이야. 근데 그 사람들한텐 말하지 마.
 
 # 장면 3 — SULLA VIA OSTIENSE
 > 오전 9시 반. 오스티엔세 거리. 다비데가 화분 아래쪽을, 사미르가 꼭대기를 들고 걷는다. 지나가는 사람들이 돌아본다 || 오전 9시 반. 오스티엔세 거리. 다비데가 화분 아래쪽을, 사미르가 꼭대기를 들고 걷는다. 지나가는 사람들이 돌아본다
@@ -51,7 +51,7 @@ DAVIDE: Fermiamoci un attimo. Questo vaso pesa più di una batteria. E io di bat
 SAMIR: Davide, a Natale torni in Calabria? Da tua nonna? || 형, 크리스마스에 칼라브리아 가요? 할머니한테?
 DAVIDE: Il ventitré. Con il pullman notturno. Sette ore. Il treno costa il triplo, sotto le feste. Arrivo a Reggio alle sei di mattina e mia nonna mi aspetta sveglia. Con le zeppole. || 23일에. 야간 버스로. 일곱 시간. 명절엔 기차가 세 배야. 새벽 여섯 시에 레조에 도착하면 할머니가 깨어서 기다리셔. 제폴레 튀겨 놓고.
 SAMIR: E dopo? A gennaio? Torni qui? || 그다음엔요? 1월엔? 여기로 돌아와요?
-DAVIDE: Torno. La NASpI finisce a giugno. Fino ad allora cerco. Ho fatto quaranta candidature da ottobre. Tre colloqui. Zero offerte. Un'agenzia mi ha detto che l'intelligenza artificiale scrive più veloce di me. Io ho risposto: «Più veloce sì. Meglio no». Non mi hanno richiamato. || 돌아와. 실업 급여는 6월에 끝나. 그때까지 찾아보는 거지. 10월부터 지원서 마흔 군데. 면접 세 번. 제안은 0. 한 회사는 인공지능이 나보다 빨리 쓴다더라. 내가 «빠르긴 하죠. 더 잘 쓰진 않아요» 그랬어. 다시 연락 안 왔어.
+DAVIDE: Torno. La NASpI finisce a giugno. Fino ad allora cerco. Ho mandato quaranta candidature da ottobre. Tre colloqui. Zero offerte. Un'agenzia mi ha detto che l'intelligenza artificiale scrive più veloce di me. Io ho risposto: «Più veloce sì. Meglio no». Non mi hanno richiamato. || 돌아와. 실업 급여는 6월에 끝나. 그때까지 찾아보는 거지. 10월부터 지원서를 마흔 군데 냈어. 면접 세 번. 제안은 0. 한 회사는 인공지능이 나보다 빨리 쓴다더라. 내가 «빠르긴 하죠. 더 잘 쓰진 않아요» 그랬어. 다시 연락 안 왔어.
 SAMIR: Però la Settimana delle riparazioni l'hai scritta tu. E ha funzionato. Ventitré biciclette. || 근데 수리 주간은 형이 썼잖아요. 그리고 통했고요. 자전거 스물세 대.
 DAVIDE: Quella l'ho scritta in dieci minuti. Gratis. Per Simone. È strano: le cose che faccio gratis funzionano. Quelle per cui mi pagano no. || 그건 10분 만에 썼어. 공짜로. 시모네 씨를 위해. 이상하지. 공짜로 하는 건 통하고. 돈 받고 하는 건 안 통해.
 SAMIR: Forse perché quelle gratis le scrivi per persone che conosci. || 공짜로 하는 건 아는 사람들한테 쓰니까 그런 거 아닐까요.
@@ -70,7 +70,7 @@ SAMIR: L'ho letto. Ogni anno in Italia si buttano milioni di alberi dopo le fest
 TIZIANA: Samir, tu a tredici anni dici cose che io ho capito a quaranta. || 사미르, 넌 열세 살에 내가 마흔에 깨달은 말을 하는구나.
 SAMIR: Le ho imparate da Sor Settimio. E da mia madre. E da Internet. In quest'ordine. || 세티미오 할아버지한테 배웠어요. 그리고 엄마한테. 그리고 인터넷. 이 순서대로요.
 FRANCO: E dove lo mettete? || 그럼 어디다 둘 건데?
-SAMIR: Nell'androne. Tra le cassette delle lettere e la scala. Ho chiesto il permesso a tutti. Con un foglio. Firmato. Tutti hanno detto sì. Tranne la signora Loredana. || 현관에요. 우편함이랑 계단 사이에요. 다들한테 허락 받았어요. 종이에. 서명으로요. 다 좋다고 했어요. 로레다나 할머니만 빼고요.
+SAMIR: Nell'androne. Tra le cassette delle lettere e la scala. Ho chiesto il permesso a tutti. Con un foglio. Firmato. Tutti hanno detto sì. Tranne la signora Loredana. || 현관에요. 우편함이랑 계단 사이에요. 모두한테 허락받았어요. 종이에. 서명으로요. 다 좋다고 했어요. 로레다나 할머니만 빼고요.
 FRANCO: Loredana ha detto no? || 로레다나가 안 된다고 했어?
 SAMIR: Ha detto: «Sì, a condizione che». E poi ha scritto dodici condizioni. Numero uno: l'albero non deve bloccare il passaggio. Numero due: niente luci che lampeggiano, perché le fanno venire il mal di testa. Numero sette: gli aghi li pulisce chi li fa cadere. || «좋아, 단 조건이 있어» 그러셨어요. 그러고는 조건을 열두 개 쓰셨어요. 1번: 트리가 통로를 막으면 안 된다. 2번: 깜빡이는 전구 금지, 머리 아프시대요. 7번: 떨어진 잎은 떨어뜨린 사람이 치운다.
 DAVIDE: Come le regole di Giacomo. Dodici. Ormai è il numero ufficiale delle regole a Roma. || 자코모 규칙처럼요. 열두 개. 이제 로마에선 그게 규칙의 공식 개수예요.
@@ -79,8 +79,8 @@ DAVIDE: Lo stiamo imparando. Una regola alla volta. || 배우는 중이에요. �
 SAMIR: E poi c'è la regola più importante. Quella che ho deciso io. Ogni famiglia porta una decorazione. Una sola. Ma deve avere una storia. Come nel compito del Mattatoio. Niente palline comprate al supermercato. || 그리고 제일 중요한 규칙이 있어요. 제가 정한 거예요. 집마다 장식 하나씩 가져오기. 하나만요. 근데 이야기가 있어야 해요. 마타토이오 숙제처럼요. 마트에서 산 공은 안 돼요.
 FRANCO: Allora io porto una pallina del novantasei. Una delle nove. Ha una storia lunga trent'anni. || 그럼 난 96년 공 하나 가져갈게. 아홉 개 중 하나. 30년짜리 이야기가 있지.
 TIZIANA: Franco! E lo Spelacchietto? Rimane con otto olive? || 프랑코 씨! 그럼 스펠라키에토는요? 올리브 여덟 개로 버텨요?
-FRANCO: Otto è un bel numero. È più di sette. Per i napoletani porta fortuna anche l'otto, Federica direbbe. || 여덟도 좋은 숫자야. 일곱보다 많잖아. 나폴리 사람들한텐 여덟도 행운이라고 페데리카가 그럴걸.
-TIZIANA: E tu chi la conosce, Federica? || 프랑코 씨가 페데리카를 어떻게 알아요?
+FRANCO: Otto è un bel numero. È più di sette. Per i napoletani porta fortuna anche l'otto, direbbe Federica. || 여덟도 좋은 숫자야. 일곱보다 많잖아. 나폴리 사람들한텐 여덟도 행운이라고 페데리카가 그럴걸.
+TIZIANA: E tu come la conosci, Federica? || 프랑코 씨가 페데리카를 어떻게 알아요?
 FRANCO: Giulia me ne parla. Ogni tanto. Alle otto meno uno. Siamo tornati a parlare, un po'. Un messaggio alla volta. || 줄리아가 얘기해 줘. 가끔. 8시 1분 전에. 우리 다시 얘기하기 시작했어, 조금씩. 문자 하나씩.
 TIZIANA: Un messaggio alla volta. Come i cornetti in forno: uno alla volta, sennò si bruciano. || 문자 하나씩. 오븐에 넣는 코르네토처럼요. 하나씩, 안 그러면 타요.
 SAMIR: Signor Franco, allora lei porta la pallina di settembre? Me lo segno nella lista. || 프랑코 아저씨, 그럼 9월 공 가져오시는 거죠? 명단에 적을게요.
@@ -99,12 +99,12 @@ FRANCO: E a Natale? Cosa fa quest'anno? Viene Claudio da Torino? || 그럼 크�
 SETTIMIO: Claudio viene il ventisei. Con la moglie. E Martina, forse, da Londra. Se trova il volo. Il ventiquattro e il venticinque... non lo so ancora. || 클라우디오는 26일에 와. 며느리랑. 그리고 마르티나도, 아마, 런던에서. 비행기 구하면. 24일이랑 25일은… 아직 모르겠어.
 FRANCO: Il ventiquattro lo passa da me. La Vigilia. Cenone di pesce. Come ogni anno da quando non c'è Teresa. Non si discute. || 24일은 저희 집에서 보내세요. 성탄 전야. 생선 만찬. 테레사 할머니 떠나신 뒤로 해마다 그랬잖아요. 토 달지 마세요.
 SETTIMIO: E Giulia? Ci sarà Giulia, quest'anno? || 그럼 줄리아는? 올해 줄리아도 오니?
-FRANCO: Non lo so. Gliel'ho chiesto. Ha detto: «Ci penso». Da Giulia, «ci penso» è già metà sì. O metà no. Dipende dal giorno. || 모르겠어요. 물어봤어요. «생각해 볼게» 그랬어요. 줄리아가 «생각해 볼게» 하면 반은 '응'이에요. 아니면 반은 '아니'거나. 날에 따라 달라요.
+FRANCO: Non lo so. Gliel'ho chiesto. Ha detto: «Ci penso». Detto da Giulia, «ci penso» è già mezzo sì. O mezzo no. Dipende dal giorno. || 모르겠어요. 물어봤어요. «생각해 볼게» 그랬어요. 줄리아가 «생각해 볼게» 하면 반은 '응'이에요. 아니면 반은 '아니'거나. 날에 따라 달라요.
 TIZIANA: Franco, cucinerai il capitone? Come Anna? || 프랑코 씨, 장어 요리할 거예요? 안나 언니처럼?
 FRANCO: Il capitone no. Anna lo comprava vivo, al mercato. E lo uccideva lei. Io non ho mai avuto il coraggio. Faccio il baccalà fritto. Il baccalà è già morto. È più facile per tutti. || 장어는 안 돼. 안나는 시장에서 산 채로 사 왔어. 그리고 직접 잡았지. 난 그럴 용기가 없었어. 바칼라 튀김 할 거야. 바칼라는 이미 죽어 있잖아. 다들 편하지.
 SETTIMIO: Shh. Parla il Papa. Zitti tutti. Anche le macchine del caffè. || 쉿. 교황님 말씀하신다. 다들 조용. 커피 머신도.
 > 텔레비전에서 교황의 목소리. 바 안이 잠시 조용하다. 세티미오가 십자 성호를 긋는다 || 텔레비전에서 교황의 목소리. 바 안이 잠시 조용하다. 세티미오가 십자 성호를 긋는다
-TIZIANA: Ha parlato di chi non ha una casa. Delle famiglie che non arrivano a fine mese. Ha detto Roma, tre volte. || 집 없는 사람들 얘기 하셨어요. 월말까지 못 버티는 가족들 얘기도. 로마라고 세 번 말씀하셨어요.
+TIZIANA: Ha parlato di chi non ha una casa. Delle famiglie che non arrivano a fine mese. Ha detto Roma, tre volte. || 집 없는 사람들 얘기하셨어요. 월말까지 못 버티는 가족들 얘기도. 로마라고 세 번 말씀하셨어요.
 SETTIMIO: Tre volte Roma. Ha detto anche Testaccio? || 로마를 세 번. 테스타초라고도 하셨어?
 FRANCO: No, Sor Settimio. Testaccio no. || 아니요, 영감님. 테스타초는 안 하셨어요.
 SETTIMIO: Peccato. La prossima volta gli scrivo. Come ai giornali. || 아쉽네. 다음엔 편지 써야겠다. 신문사처럼.
@@ -147,10 +147,10 @@ FRANCO: Ma a chi lo vendono? A un altro fondo? Peggiore? || 근데 누구한테 
 DAVIDE: Non lo dice. C'è solo un'ultima riga. «Eventuali manifestazioni di interesse potranno essere indirizzate all'advisor incaricato». Con un indirizzo email. A Milano. || 그건 안 나와요. 마지막 줄 하나만 있어요. «관심 의향은 담당 자문사로 보내 주시기 바랍니다». 이메일 주소랑. 밀라노.
 TIZIANA: «Manifestazioni di interesse». Cioè: chi lo vuole comprare, si faccia avanti. || «관심 의향». 그러니까, 살 사람은 나서라는 거네요.
 SAMIR: Chiunque? Anche... noi? || 아무나요? 우리도…?
-FRANCO: Noi? Samir. Questo palazzo vale quattro milioni e duecentomila euro. Noi abbiamo un bar con un albero di plastica. E ventitré biciclette da riparare. || 우리? 사미르. 이 건물은 420만 유로짜리야. 우린 플라스틱 트리 하나 있는 바 하나 갖고 있고. 고칠 자전거 스물세 대.
+FRANCO: Noi? Samir. Questo palazzo vale quattro milioni e duecentomila euro. Noi abbiamo un bar con un albero di plastica. E ventitré biciclette da riparare. || 우리? 사미르. 이 건물은 420만 유로짜리야. 우리한텐 플라스틱 트리 하나 있는 바 하나뿐이야. 그리고 고칠 자전거 스물세 대.
 SAMIR: Mamma ha un'idea. Me l'ha detto ieri sera. Ha detto: «Dopo l'Immacolata». Oggi è l'Immacolata. Quindi... domani. || 엄마한테 아이디어가 있어요. 어젯밤에 그랬어요. «성모 축일 지나고». 오늘이 성모 축일이에요. 그러니까… 내일이요.
-SETTIMIO: Domani. A Roma il miracolo arriva sempre il giorno dopo la festa. Quando nessuno lo aspetta. || 내일. 로마에선 기적은 늘 축일 다음 날 와. 아무도 안 기다릴 때.
-FRANCO: Non dire miracoli. Durante la tregua i miracoli portano male. Come Castellani. || 기적 같은 소리 마세요. 휴전 중에 기적은 재수 없어요. 카스텔라니처럼.
+SETTIMIO: Domani. A Roma il miracolo arriva sempre il giorno dopo la festa. Quando nessuno lo aspetta. || 내일. 로마에선 기적이 늘 축일 다음 날 와. 아무도 안 기다릴 때.
+FRANCO: Non parli di miracoli. Durante la tregua i miracoli portano male. Come Castellani. || 기적 같은 소리 마세요. 휴전 중에 기적은 재수 없어요. 카스텔라니처럼.
 TIZIANA: Franco, sei tu che l'hai nominato, stavolta. || 프랑코 씨, 이번엔 사장님이 그 이름 꺼냈어요.
 FRANCO: ... Accendiamo le luci. Quelle che non lampeggiano. Regola numero due. || … 불 켜자. 안 깜빡이는 걸로. 규칙 2번.
 > 현관 트리에 따뜻한 노란 불빛이 켜진다. 꼭대기의 판지 별이 천천히 돈다 || 현관 트리에 따뜻한 노란 불빛이 켜진다. 꼭대기의 판지 별이 천천히 돈다

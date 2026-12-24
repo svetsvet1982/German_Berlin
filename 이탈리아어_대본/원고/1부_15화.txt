@@ -60,7 +60,7 @@ SIMONE: No, guarda. È rotta da tempo. C'è lo scotch sopra. || 아니, 봐. 깨
 RICCARDO: Ah. Sì. È vero. || 아. 네. 맞아요.
 LUCA: Quindi: marciapiede, velocità, freno finito, niente casco. Quattro errori in due metri. || 그러니까 인도 주행, 과속, 닳은 브레이크, 헬멧 없음. 2미터 동안 실수 네 개.
 RICCARDO: Detto così sembro un criminale. || 그렇게 말하니까 제가 범죄자 같네요.
-SIMONE: Non sei un criminale. Sei uno studente. Ma uno studente fortunato. Pensa se c'era una macchina. || 범죄자 아니야. 학생이지. 근데 운 좋은 학생이야. 차가 있었다고 생각해 봐.
+SIMONE: Non sei un criminale. Sei uno studente. Ma uno studente fortunato. Pensa se ci fosse stata una macchina. || 범죄자 아니야. 학생이지. 근데 운 좋은 학생이야. 차가 있었다고 생각해 봐.
 RICCARDO: Ci penso. Mi tremano ancora le gambe. || 생각하고 있어요. 아직도 다리가 떨려요.
 
 # 장면 3 — LE REGOLE NUOVE
@@ -99,7 +99,7 @@ RICCARDO: Quaranta. Va bene. Li ho. Cioè, li ho quasi. Ne ho trentacinque. || 4
 SIMONE: Trentacinque. Va bene. E gli altri cinque? || 35라. 좋아. 나머지 5유로는?
 RICCARDO: Gli altri cinque... ve li porto domani? || 나머지 5유로는… 내일 갖다 드려도 돼요?
 SIMONE: No. Gli altri cinque li paghi in un altro modo. Domani vieni e mi aiuti a riparare il freno del tuo monopattino. Così impari. || 아니. 나머지 5유로는 다른 방식으로 갚아. 내일 와서 네 킥보드 브레이크 고치는 거 도와. 그럼 배우기도 하고.
-RICCARDO: Davvero? Mi insegni? || 정말요? 가르쳐 주세요?
+RICCARDO: Davvero? Mi insegni? || 정말요? 가르쳐 주시게요?
 SIMONE: Ti insegno. Se una cosa la ripari con le tue mani, poi la rispetti di più. || 가르쳐 줄게. 자기 손으로 고친 물건은 더 아끼게 되거든.
 SAMIR: E io? Posso venire anch'io a imparare? || 저는요? 저도 배우러 와도 돼요?
 SIMONE: Tu vieni a riprendere la bici. Domani alle cinque è pronta. || 넌 자전거 찾으러 와. 내일 다섯 시면 다 돼.
@@ -141,14 +141,14 @@ SAMIR: Pregava come Davide nella banda della Madonna. || 다비데 형이 성모
 SIMONE: Che c'entra Davide adesso? Riccardo, metti la pastiglia nuova. Così. E stringi. || 다비데가 여기서 왜 나와? 리카르도, 새 패드 끼워. 이렇게. 그리고 조여.
 RICCARDO: Fatto. Mi piace questo lavoro. Davvero. È più bello delle ripetizioni di matematica. || 됐어요. 이 일 재밌네요. 진짜로요. 수학 과외보다 재밌어요.
 SIMONE: Davvero? Cosa studi all'università? || 정말? 대학에선 뭐 공부해?
-RICCARDO: Ingegneria meccanica. Al secondo anno. Ma i libri non mi piacciono. Mi piacciono le mani. || 기계공학이요. 2학년이에요. 근데 책은 별로예요. 손으로 하는 게 좋아요.
+RICCARDO: Ingegneria meccanica. Al secondo anno. Ma i libri non mi piacciono. Mi piace lavorare con le mani. || 기계공학이요. 2학년이에요. 근데 책은 별로예요. 손으로 하는 게 좋아요.
 SIMONE: Allora tieni il mio numero. Se un giorno ho bisogno di un ragazzo in officina, ti chiamo. Con il casco, eh. || 그럼 내 번호 받아 둬. 언젠가 가게에 일손이 필요하면 전화할게. 헬멧 쓰고 오는 걸로.
 
 @points
 - 원인·이유 표현: «Non l'hai visto perché andavi sul marciapiede», «Siccome c'era una buca enorme, sono salito sul marciapiede», «Perché la strada era piena di buche», «Quindi sei sceso all'improvviso». siccome는 문장 앞, perché는 문장 뒤에 오는 경향. 이유절은 한 호흡에, 결과절은 또렷이.
 - 부상·고장 어휘: ginocchio, sbucciatura, graffio, sanguina, brucia, fianco, rotto / ruota storta, catena uscita, freno finito, luce rotta.
 - 반과거(진행 배경)와 근과거(사건): «Andavo piano», «venivo dall'altra parte», «andavo veloce» ↔ «sono salito», «sono sceso», «sono caduto», «si è rotta».
-- 이중자음: «ginocchio»[kkj], «botto», «freno»(홑), «cassetta», «cerotto», «raddrizzo»[ddrittso], «obbligatorio», «assicurazione», «marciapiede»(홑 c[tʃ]).
+- 이중자음: «ginocchio»[kkj], «botto», «freno»(홑), «cassetta», «cerotto», «raddrizzo»[radˈdrittso], «obbligatorio», «assicurazione», «marciapiede»(홑 c[tʃ]).
 - 'gl' 소리: «Gli altri cinque», «gli altri»[ʎ] ↔ 'g'+모음 «gamba»[g], «ginocchio»[dʒ]. 'gli'를 'li'로 흘리지 않게.
 - 다급한 외침 «Ahi! Ahia!», «Oddio! Scusa! Scusa!» 와 안심시키는 «Piano.», «Non ti muovere!»의 대비 — 다친 사람에게는 낮고 느리게.
 - 숫자: «venti all'ora», «qualche centinaio di euro», «trecento euro al mese», «dieci euro al mese», «a rate».

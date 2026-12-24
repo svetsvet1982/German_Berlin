@@ -16,8 +16,8 @@ GIACOMO: Davide. Hai un minuto? || 다비데. 잠깐 시간 있어요?
 DAVIDE: Buongiorno, Giacomo. Domenica mattina. Sì, ho un minuto. Anche due. || 좋은 아침, 자코모. 일요일 아침이네요. 네, 1분 있어요. 2분도 있어요.
 GIACOMO: Il frigorifero. Ripiano centrale. Di chi è il ripiano centrale? || 냉장고. 가운데 칸. 가운데 칸 누구 거죠?
 DAVIDE: Ehm... tuo? || 음… 자코모 거?
-GIACOMO: Mio. Regola numero quattro. «Ogni coinquilino ha il suo ripiano». Il tuo è quello in basso. E nel mio ripiano adesso c'è una vaschetta di pesce spada. Avvolta in una busta di plastica. Che odora. || 내 거예요. 규칙 4번. «룸메이트마다 자기 칸이 있다». 당신 건 맨 아래 칸이고. 그런데 지금 내 칸에 황새치 통이 하나 있어요. 비닐봉지에 싸서. 냄새가 나는.
-DAVIDE: È di mia nonna! È l'ultimo pezzo. Quello del Ferragosto. Nel mio ripiano non c'era spazio. || 우리 할머니 거예요! 마지막 조각이에요. 페라고스토 때 거. 내 칸엔 자리가 없었어요.
+GIACOMO: Mio. Regola numero quattro. «Ogni coinquilino ha il suo ripiano». Il tuo è quello in basso. E nel mio ripiano adesso c'è una vaschetta di pesce spada. Avvolta in una busta di plastica. Che puzza. || 내 거예요. 규칙 4번. «룸메이트마다 자기 칸이 있다». 당신 건 맨 아래 칸이고. 그런데 지금 내 칸에 황새치 통이 하나 있어요. 비닐봉지에 싸서. 냄새가 나는.
+DAVIDE: È di mia nonna! È l'ultimo pezzo. Quello di Ferragosto. Nel mio ripiano non c'era spazio. || 우리 할머니 거예요! 마지막 조각이에요. 페라고스토 때 거. 내 칸엔 자리가 없었어요.
 GIACOMO: Non c'era spazio perché ci sono sei birre. E una torta. || 자리가 없었던 건 맥주 여섯 병이랑 케이크가 있어서죠.
 DAVIDE: La torta me l'ha regalata la signora Loredana. Per il trasloco. Non potevo buttarla. || 케이크는 로레다나 부인이 이사 선물로 준 거예요. 버릴 수가 없었어요.
 GIACOMO: Non ti chiedo di buttarla. Ti chiedo di rispettare i ripiani. Ho scritto le regole apposta. Per evitare queste discussioni. || 버리라는 게 아니에요. 칸을 지켜 달라는 거죠. 이런 말다툼 피하려고 일부러 규칙을 써 놓은 거예요.
@@ -76,7 +76,7 @@ DAVIDE: Si può. È un diritto. Perché? || 할 수 있어요. 권리예요. 왜
 # 장면 4 — IL PERMESSO DI SOGGIORNO
 IVAN: Perché a novembre mi scade il permesso di soggiorno. Devo rinnovarlo in Questura. E per rinnovarlo serve un indirizzo. Un indirizzo vero. Con un contratto registrato. O una dichiarazione del proprietario. || 11월에 내 체류 허가가 만료돼요. 경찰청에서 갱신해야 하고요. 갱신하려면 주소가 필요해요. 진짜 주소요. 신고된 계약서가 있는. 아니면 집주인 확인서라도.
 GIACOMO: E tu... non ce l'hai? || 그럼… 없어요?
-IVAN: Ce l'ho a casa di mio cugino. A Tor Bella Monaca. Un posto dove non abito. Mio cugino ha detto sì, una volta. Ma adesso sua moglie non vuole più. Ha paura dei controlli. || 사촌 집으로 해 놨어요. 토르 벨라 모나카에. 내가 살지도 않는 데요. 사촌이 한 번은 해 줬는데, 이제 사촌 아내가 싫대요. 단속이 무섭대요.
+IVAN: Ce l'ho a casa di mio cugino. A Tor Bella Monaca. Un posto dove non abito. Mio cugino ha detto di sì, una volta. Ma adesso sua moglie non vuole più. Ha paura dei controlli. || 사촌 집으로 해 놨어요. 토르 벨라 모나카에. 내가 살지도 않는 데요. 사촌이 한 번은 해 줬는데, 이제 사촌 아내가 싫대요. 단속이 무섭대요.
 DAVIDE: Quindi a novembre... || 그럼 11월에…
 IVAN: A novembre, se non ho un indirizzo, il permesso diventa un problema. E se il permesso è un problema, il lavoro è un problema. Sono qui da otto anni. Lavoro in cucina da otto anni. Pago le tasse. Il mio ristorante sì, mi fa la busta paga. || 11월에 주소가 없으면 체류 허가가 문제가 돼요. 체류 허가가 문제가 되면 일도 문제가 되고요. 여기 온 지 8년이에요. 8년째 주방에서 일해요. 세금도 내요. 우리 식당은 그래도 급여명세서를 줘요.
 GIACOMO: Il ristorante ti fa la busta paga e la casa no. || 식당은 명세서를 주는데 집은 안 주고.
@@ -84,7 +84,7 @@ IVAN: Esatto. Ho chiesto a Ottavi, l'anno scorso. Mi ha detto: «Se vuoi il cont
 > 침묵 || 침묵
 GIACOMO: Non lo sapevo, Ivan. Tre anni che abitiamo insieme. Non me l'hai mai detto. || 몰랐어요, 이반. 3년이나 같이 살았는데. 한 번도 말 안 했잖아요.
 IVAN: Non me l'hai mai chiesto. || 한 번도 안 물어봤잖아요.
-DAVIDE: Ancora questa frase. || 또 그 말이네.
+DAVIDE: Ancora questa frase. || 또 그 말이네요.
 GIACOMO: Io pensavo... pensavo che stavamo tutti bene. Senza contratto. Con il prezzo basso. Che fosse un vantaggio per tutti. || 나는… 다들 괜찮은 줄 알았어요. 계약서 없이. 싼 값에. 다들 득 보는 줄 알았죠.
 IVAN: Per te è un vantaggio. Tu sei italiano. Hai la residenza dai tuoi genitori a Latina. Il medico. Tutto. Per me è un buco. Un buco dove posso cadere. || 당신한텐 득이죠. 이탈리아 사람이니까. 라티나 부모님 집에 주소가 있고. 가정의도 있고. 다 있죠. 나한텐 구멍이에요. 내가 빠질 수 있는 구멍.
 GIACOMO: Ho capito. Ho capito adesso. || 알겠어요. 이제 알겠어요.
@@ -97,7 +97,7 @@ IVAN: Tre persone. Uno italiano, uno calabrese, uno moldavo. || 세 사람. 이�
 DAVIDE: Ehi! Anch'io sono italiano! || 어이! 나도 이탈리아 사람이에요!
 IVAN: Lo so. Scherzo. Ho imparato l'ironia dai romani. || 알아요. 농담이에요. 로마 사람들한테 아이러니를 배웠어요.
 GIACOMO: Va bene. Va bene. Lo faccio. Per Ivan. E... anche per me. In tre anni non ho mai avuto il medico qui. Quando ho avuto la febbre, sono andato a Latina. In treno. Con trentanove. || 좋아요. 좋아. 할게요. 이반을 위해서. 그리고… 나를 위해서도. 3년 동안 여기서 가정의가 없었어요. 열났을 때 라티나까지 갔어요. 기차 타고. 39도로.
-DAVIDE: Con trentanove? In treno? || 39도로? 기차를?
+DAVIDE: Con trentanove? In treno? || 39도로요? 기차 타고요?
 GIACOMO: Regola numero zero: non dare fastidio al proprietario. Era la regola più importante. L'avevo scritta solo nella testa. || 규칙 0번: 집주인을 귀찮게 하지 않는다. 제일 중요한 규칙이었어요. 머릿속에만 적어 놨던 거죠.
 DAVIDE: Allora la cancelliamo. La regola numero zero. || 그럼 지우죠. 규칙 0번.
 GIACOMO: Cancellata. Ma le altre dodici restano. || 지웠어요. 근데 나머지 열두 개는 그대로예요.
@@ -115,7 +115,7 @@ GIACOMO: In verde? Sul mio file ci sono solo il nero e il rosso. || 초록색? �
 IVAN: Adesso c'è anche il verde. Il colore delle cose buone. || 이제 초록도 있어요. 좋은 일의 색.
 
 # 장면 6 — LA CENA NUMERO TREDICI
-IVAN: Il pesce spada è pronto. E ho fatto anche le plăcinte. Le torte salate della mia nonna. Con il formaggio. || 황새치 다 됐어요. 그리고 플러친테도 만들었어요. 우리 할머니식 짭짤한 파이요. 치즈 넣어서.
+IVAN: Il pesce spada è pronto. E ho fatto anche le plăcinte. Le torte salate di mia nonna. Con il formaggio. || 황새치 다 됐어요. 그리고 플러친테도 만들었어요. 우리 할머니식 짭짤한 파이요. 치즈 넣어서.
 GIACOMO: Anche tu hai una nonna con le ricette non scritte? || 당신도 레시피 안 적어 둔 할머니가 있어요?
 IVAN: Tutte le nonne del mondo hanno le ricette non scritte. È una regola internazionale. || 세상 할머니들은 다 레시피를 안 적어요. 국제 규칙이에요.
 DAVIDE: Mmm! Buonissime. Giacomo, assaggia. || 음! 엄청 맛있다. 자코모, 먹어 봐요.
@@ -132,7 +132,7 @@ GIACOMO: Allora guardala e pensa al pesce spada. Funziona. Io adesso penso solo 
 
 # 장면 7 — LA LETTERA
 > 밤 10시 50분, 거실. 세 사람이 노트북 앞에 앉아 있다 || 밤 10시 50분, 거실. 세 사람이 노트북 앞에 앉아 있다
-DAVIDE: Allora, leggo. «Gentile signor Ottavi, noi sottoscritti, inquilini dell'appartamento di via Giovanni da Empoli, le chiediamo di registrare i contratti di locazione entro trenta giorni, come previsto dalla legge». || 자, 읽을게요. «존경하는 오타비 씨, 아래 서명한 우리 지오반니 다 엠폴리 거리 아파트 세입자들은 법이 정한 대로 30일 안에 임대 계약을 신고해 주실 것을 요청합니다».
+DAVIDE: Allora, leggo. «Gentile signor Ottavi, noi sottoscritti, inquilini dell'appartamento di via Giovanni da Empoli, le chiediamo di registrare i contratti di locazione entro trenta giorni, come previsto dalla legge». || 자, 읽을게요. «존경하는 오타비 씨, 아래 서명한 우리 조반니 다 엠폴리 거리 아파트 세입자들은 법이 정한 대로 30일 안에 임대 계약을 신고해 주실 것을 요청합니다».
 GIACOMO: «Come previsto dalla legge». Suona bene. Serio. || «법이 정한 대로». 좋네요. 진지해.
 IVAN: E «gentile». È importante. Anche quando sei arrabbiato, scrivi «gentile». Me l'ha insegnato il capo cuoco. || 그리고 «존경하는». 그게 중요해요. 화가 나도 «존경하는»이라고 쓰는 거예요. 주방장이 가르쳐 줬어요.
 DAVIDE: «Restiamo disponibili per un incontro. Cordiali saluti. Davide Greco, Giacomo Ferri, Ivan Rusu». || «만남에 응할 준비가 되어 있습니다. 진심을 담아. 다비데 그레코, 자코모 페리, 이반 루수».

@@ -25,7 +25,7 @@ DON PAOLO: Tu porti le pentole. Sono dodici. Da trenta litri. La signora Marisa 
 SIMONE: Perché non ho ancora quarant'anni. Tra nove anni mi lamento anche io. || 아직 마흔이 안 돼서 그래요. 9년 뒤엔 저도 투덜댈 거예요.
 DON PAOLO: Davide, tu ai piatti. Lavaggio. È il posto più importante. Se si fermano i piatti, si ferma tutto. Come il cuore. || 다비데, 넌 설거지. 그게 제일 중요한 자리야. 접시가 멈추면 다 멈춰. 심장처럼.
 DAVIDE: Il posto più importante e nessuno ti vede. Come il copywriter. || 제일 중요한데 아무도 안 보는 자리. 카피라이터처럼요.
-DON PAOLO: E Samir, tu al pane. All'ingresso di ogni tavolo. Un cestino per tavolo. E se qualcuno ne chiede di più, glielo dai. Senza contare. Oggi non si conta. || 그리고 사미르, 넌 빵. 테이블마다 입구에. 바구니 하나씩. 누가 더 달라고 하면 줘. 세지 말고. 오늘은 세는 날이 아니야.
+DON PAOLO: E Samir, tu al pane. All'ingresso. E un cestino per tavolo. E se qualcuno ne chiede di più, glielo dai. Senza contare. Oggi non si conta. || 그리고 사미르, 넌 빵. 입구에서. 그리고 테이블마다 바구니 하나씩. 누가 더 달라고 하면 줘. 세지 말고. 오늘은 세는 날이 아니야.
 SAMIR: Senza contare? Io conto tutto. Anche i cornetti del signor Franco. || 세지 말라고요? 저 다 세요. 프랑코 아저씨 코르네토까지.
 DON PAOLO: Lo so. Me l'ha detto tua madre. Per questo ti ho messo al pane. È il tuo esercizio. || 알아. 너희 엄마가 말해 줬어. 그래서 빵 담당 시킨 거야. 그게 너의 연습이야.
 > 신부가 부엌으로 들어간다. 셋이 테이블에 종이 식탁보를 깐다 || 신부가 부엌으로 들어간다. 셋이 테이블에 종이 식탁보를 깐다
@@ -71,14 +71,14 @@ SAMIR: Ha detto niente domande sul perché. Non ha detto niente saluti. || 왜 �
 SIMONE: ... Hai ragione. Tienimi la pentola. No, è troppo pesante. Mettila giù. Piano. || … 네 말이 맞다. 냄비 좀 들어 줘. 아니, 너무 무거워. 내려놔. 천천히.
 
 # 장면 4 — AL TAVOLO SETTE
-SIMONE: Sandro? Sono Simone. Simone Lanza. Il figlio di Rino. Il compagno di banco di Fabio. Si ricorda? || 산드로 아저씨? 저 시모네예요. 시모네 란차. 리노 아들. 파비오 짝꿍. 기억하세요?
+SIMONE: Sandro? Sono Simone. Simone Marini. Il figlio di Rino. Il compagno di banco di Fabio. Si ricorda? || 산드로 아저씨? 저 시모네예요. 시모네 마리니. 리노 아들. 파비오 짝꿍. 기억하세요?
 SANDRO: Simone... il piccoletto con le ginocchia sbucciate. Quello che smontava le biciclette degli altri. Ti ho riconosciuto subito. Ma non volevo... insomma. Non così. || 시모네… 무릎 까진 꼬맹이. 남의 자전거 분해하던 녀석. 바로 알아봤어. 근데 그게… 그러니까. 이런 식으론 싫었어.
 SIMONE: Io sono contento di vederla. Davvero. Non importa dove. || 전 뵈어서 반가워요. 진짜로요. 어디서든 상관없어요.
 SANDRO: Ti va di sederti un minuto? Se il prete non si arrabbia. || 잠깐 앉을래? 신부님이 화 안 내시면.
 SIMONE: Il prete ha detto che siete ospiti. Con gli ospiti ci si siede. || 신부님이 손님이라고 하셨어요. 손님하곤 같이 앉는 거죠.
 SANDRO: Ospiti. Bella parola. Io ho fatto il cameriere trentadue anni. Ho servito gli ospiti. Adesso sono io l'ospite. La vita ha il senso dell'umorismo. Un umorismo romano. Cattivo. || 손님. 좋은 말이네. 난 32년 웨이터 일을 했어. 손님들을 대접했지. 이젠 내가 손님이네. 인생도 유머 감각이 있어. 로마식 유머. 짓궂은.
 SIMONE: E Fabio? Come sta? || 파비오는요? 잘 지내요?
-SANDRO: Fabio è a Dublino. Da sei anni. Fa l'informatico. Mi manda i soldi, quando può. Ma ha due bambini e l'affitto a Dublino è peggio che qui. Non gli dico niente. Lui pensa che lavoro ancora. || 파비오는 더블린에 있어. 6년째. 컴퓨터 일 하지. 여유 있을 때 돈 보내 줘. 근데 애가 둘이고 더블린 월세는 여기보다 더해. 아무 말 안 했어. 아직 내가 일하는 줄 알아.
+SANDRO: Fabio è a Dublino. Da sei anni. Fa l'informatico. Mi manda i soldi, quando può. Ma ha due bambini e l'affitto a Dublino è peggio che qui. Non gli dico niente. Lui pensa che io lavori ancora. || 파비오는 더블린에 있어. 6년째. 컴퓨터 일 하지. 여유 있을 때 돈 보내 줘. 근데 애가 둘이고 더블린 월세는 여기보다 더해. 아무 말 안 했어. 아직 내가 일하는 줄 알아.
 SIMONE: Non lavora più? || 이젠 일 안 하세요?
 SANDRO: La trattoria ha chiuso a marzo. Dopo cinquant'anni. Il proprietario dei muri l'ha venduta. Adesso c'è un locale di sushi «fusion». Io ho cinquantanove anni. Per la pensione me ne mancano otto. Nessuno assume un cameriere di cinquantanove anni. Con la schiena così. || 식당이 3월에 문 닫았어. 50년 만에. 건물주가 팔았거든. 지금은 «퓨전» 스시집이야. 난 쉰아홉이고. 연금까진 8년 남았어. 아무도 쉰아홉 살 웨이터는 안 써. 허리도 이 모양인데.
 SIMONE: E la casa? || 그럼 집은요?
@@ -86,7 +86,7 @@ SANDRO: La casa c'è ancora. Una stanza. In subaffitto. Quattrocento euro. Con l
 SIMONE: Il ragazzo si chiama Samir. Conta tutto, di solito. Oggi gli hanno chiesto di non contare. Per lui è un sacrificio enorme. || 그 애 이름은 사미르예요. 보통은 다 세요. 오늘은 세지 말라고 해서. 그 애한텐 엄청난 희생이에요.
 SANDRO: Allora ringrazialo da parte mia. E tu? Cosa fai, adesso? Ancora biciclette? || 그럼 내 대신 고맙다고 해 줘. 너는? 요즘 뭐 하니? 아직 자전거?
 SIMONE: Biciclette e motorini. Ho un'officina a Testaccio. In un palazzo che stiamo provando a comprare. Con una cooperativa. È una storia lunga. || 자전거랑 스쿠터요. 테스타초에 수리점이 있어요. 우리가 사 보려는 건물에요. 협동조합으로. 얘기가 길어요.
-SANDRO: Comprare un palazzo. Il figlio di Rino. Tuo padre sarebbe fiero. Lui diceva sempre: «I Lanza non hanno mai avuto niente di loro. Neanche la bicicletta». || 건물을 산다. 리노 아들이. 너희 아빠가 자랑스러워하겠다. 늘 그랬거든. «란차 집안은 자기 거라곤 가져 본 적이 없어. 자전거 한 대도».
+SANDRO: Comprare un palazzo. Il figlio di Rino. Tuo padre sarebbe fiero. Lui diceva sempre: «I Marini non hanno mai avuto niente di loro. Neanche la bicicletta». || 건물을 산다. 리노 아들이. 너희 아빠가 자랑스러워하겠다. 늘 그랬거든. «마리니 집안은 자기 거라곤 가져 본 적이 없어. 자전거 한 대도».
 SIMONE: Non sarà nostro, neanche quello. Sarà di tutti. Ma almeno nessuno ce lo toglie. || 그것도 우리 건 아닐 거예요. 모두의 거죠. 그래도 적어도 아무도 뺏어 가진 못해요.
 
 # 장면 5 — I PIATTI
@@ -138,13 +138,13 @@ DON PAOLO: Adesso sì. || 이제는 돼.
 SAMIR: Perché ogni anno vengono più persone? Se lei aiuta, e la Caritas aiuta, e Sant'Egidio aiuta... perché aumentano invece di diminuire? || 왜 해마다 사람이 더 와요? 신부님도 돕고, 카리타스도 돕고, 산테지디오도 돕는데… 왜 줄지 않고 늘어요?
 DON PAOLO: ... Questa è la domanda che mi faccio anch'io. Ogni dicembre. Noi diamo da mangiare. Ma non decidiamo gli affitti. Né gli stipendi. Né chi compra i palazzi. Noi curiamo la febbre. Non la malattia. || … 그건 나도 하는 질문이야. 12월마다. 우린 먹을 걸 줘. 근데 월세를 정하진 못하지. 월급도. 누가 건물을 사는지도. 우린 열을 내리는 거야. 병을 고치는 게 아니라.
 SAMIR: E la malattia chi la cura? || 그럼 병은 누가 고쳐요?
-DON PAOLO: Forse... una cooperativa che compra un palazzo e lo toglie dal mercato. Per sempre. Forse. Ma non dirlo al vescovo. Pensa che io faccio troppa politica. || 어쩌면… 건물을 사서 시장에서 영원히 빼내는 협동조합이. 어쩌면. 근데 주교님한텐 말하지 마. 내가 정치를 너무 한다고 생각하시거든.
+DON PAOLO: Forse... una cooperativa che compra un palazzo e lo toglie dal mercato. Per sempre. Forse. Ma non dirlo al vescovo. Pensa che io faccia troppa politica. || 어쩌면… 건물을 사서 시장에서 영원히 빼내는 협동조합이. 어쩌면. 근데 주교님한텐 말하지 마. 내가 정치를 너무 한다고 생각하시거든.
 SAMIR: Domanda numero quarantuno... no, aspetti, quella l'ho già pensata per dopo. Questa la segno come quarantuno bis. || 질문 41번… 아니, 잠깐만요, 그건 나중 걸로 생각해 둔 게 있어요. 이건 41-2번으로 적을게요.
 # 장면 8 — IN OFFICINA
 > 오후 5시. 시모네의 수리점. 셋이 지친 몸으로 앉아 있다. 세티미오의 낡은 스쿠터가 분해되어 있다 || 오후 5시. 시모네의 수리점. 셋이 지친 몸으로 앉아 있다. 세티미오의 낡은 스쿠터가 분해되어 있다
 SAMIR: Posso contare adesso? È finita la mensa. || 이제 세도 돼요? 급식 끝났잖아요.
 SIMONE: Adesso puoi. || 이제 돼.
-SAMIR: Duecentoventisei ospiti. Seicentoottanta pezzi di pane. Quattordici bambini. Tre cani. Un signore che ha cantato «Roma nun fa' la stupida stasera». E Sandro. Uno. || 손님 이백이십육 명. 빵 육백팔십 개. 아이 열네 명. 개 세 마리. «로마여, 오늘 밤 바보처럼 굴지 마»를 부른 아저씨 한 명. 그리고 산드로 아저씨. 한 명.
+SAMIR: Duecentoventisei ospiti. Seicentottanta pezzi di pane. Quattordici bambini. Tre cani. Un signore che ha cantato «Roma nun fa' la stupida stasera». E Sandro. Uno. || 손님 이백이십육 명. 빵 육백팔십 개. 아이 열네 명. 개 세 마리. «로마여, 오늘 밤 바보처럼 굴지 마»를 부른 아저씨 한 명. 그리고 산드로 아저씨. 한 명.
 DAVIDE: Perché Sandro lo conti a parte? || 산드로 아저씨는 왜 따로 세?
 SAMIR: Perché lui l'abbiamo cambiato. Forse. Gli altri li abbiamo solo sfamati. Anche quello è importante. Ma è diverso. || 그 아저씨는 우리가 바꿨으니까요. 아마도. 다른 분들은 그냥 배부르게만 해 드렸고요. 그것도 중요해요. 근데 그건 달라요.
 DAVIDE: Samir, sei sicuro di avere tredici anni? || 사미르, 너 진짜 열세 살 맞아?
@@ -161,7 +161,7 @@ SIMONE: Puoi contare i pezzi. Ma se ne avanza qualcuno alla fine, non dirlo a So
 - 규칙 제시와 금지: «Regola numero uno: qui non ci sono "poveri". Ci sono ospiti», «non si fanno domande», «Oggi non si conta» — 비인칭 'si'로 공동체 규범 말하기.
 - 통계 말하기: «quasi sei milioni in povertà assoluta», «uno su dieci», «statisticamente», «Quaranta in più. In un anno.»
 - 가정문(구어 대 문어): «se non c'era la Settimana..., a dicembre ero io»(구어 반과거 가정) vs «Tuo padre sarebbe fiero», «Mio padre riderebbe e poi piangerebbe».
-- 접속법: «Come se ti conoscesse», «Prima che... », «Se il prete non si arrabbia»(직설법 현재 가정).
+- 접속법: «Come se ti conoscesse», «Pensa che io faccia troppa politica», «Se il prete non si arrabbia»(직설법 현재 가정).
 - 제안 화법: «Non gli fai una domanda. Gli fai un'offerta», «Venga domani alle undici. Chieda di Franco. Gli dica: ...» — Lei 명령형 연속.
 - 산드로의 대사는 담담하게, 자조는 웃음기 섞어. «La vita ha il senso dell'umorismo. Un umorismo romano. Cattivo.»
 - 이중자음: «pentole»(홑), «pagnotte»[tt], «sbucciate»[ttʃ], «subaffitto»[ff][tt], «sacrificio»(홑), «pezzi»[tts], «piccoletto»[kk][tt].
