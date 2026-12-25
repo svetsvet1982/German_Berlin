@@ -21,7 +21,7 @@
 **KONRAD:** Also, setzt euch bitte. Es eilt.
 > 자, 앉아 주세요. 급해요.
 
-**KONRAD:** Hanna, was ist am Freitag passiert?
+**KONRAD:** Hanna, was ist am Freitag eigentlich passiert?
 > 한나, 금요일에 무슨 일이 있었지?
 
 **HANNA:** Also, Sabine hatte den Umschlag wie vereinbart im dritten Regal hinterlegt.
@@ -36,7 +36,7 @@
 **HANNA:** Im Staub eine saubere Kante, genau in der Größe eines Umschlags. Jemand war vor mir da.
 > 먼지 위에 봉투 크기만 한 깨끗한 자국이요. 누군가 저보다 먼저 왔던 거예요.
 
-**YUSUF:** Die Bibliotheksdaten helfen uns nicht, oder?
+**YUSUF:** Die Bibliotheksdaten helfen uns wohl nicht, oder?
 > 도서관 기록은 도움이 안 되죠?
 
 **YUSUF:** Ich habe gestern die Zugangsdaten durchgesehen. Aber das Regal liegt ohne Kamera und ohne Kartenleser.
@@ -81,8 +81,8 @@
 **JUDITH:** Ich muss da etwas einwenden.
 > 한 가지 이의가 있어요.
 
-**JUDITH:** Doch ein Indiz, kein Beweis.
-> 하지만 증거가 아니라 정황이에요.
+**JUDITH:** Das bleibt aber ein Indiz, kein Beweis.
+> 하지만 이건 증거가 아니라 정황일 뿐이에요.
 
 **KONRAD:** Das sehe ich genauso, Frau Maier. Wir dichten damit nur unsere eigenen Wege ab, wir klagen niemanden an.
 > 저도 같은 생각입니다, 마이어 검사님. 우리 경로를 막을 뿐이지 누구도 고발하지 않아요.
@@ -93,10 +93,10 @@
 **KONRAD:** Sechs Empfänger, also sechs Fassungen.
 > 수신자 여섯, 그러니 버전도 여섯이야.
 
-**KONRAD:** Genau: Bundesanwaltschaft, Paul, Verbindungsstelle.
-> 맞아, 연방검찰, 폴, 연락 창구.
+**KONRAD:** Darunter sind die Bundesanwaltschaft, Paul und die Verbindungsstelle.
+> 그중에 연방검찰, 폴, 연락 창구가 있어.
 
-**KONRAD:** Die arbeiten uns beim Verbotsantrag zu.
+**KONRAD:** Die arbeiten uns ja beim Verbotsantrag zu.
 > 그쪽은 금지 신청 때 우리에게 자료를 대 줘.
 
 **YUSUF:** Sechs Fassungen, gleicher Inhalt, anderer Klang. Das kann ich bauen, aber ich brauche klare Regeln.
@@ -110,16 +110,13 @@
 
 ## Szene 2 — Büro des Abteilungsleiters · 분석부장실, 오전
 
-**HANNA:** Ach, es geht um Paul, oder?
-> 아, 폴 얘기지?
-
-**HANNA:** Soll ich ihn nicht schonen?
-> 그를 봐주지 말라는 거야?
+**HANNA:** Ach, es geht um Paul, oder? Soll ich ihn nicht schonen?
+> 아, 폴 얘기죠? 그를 그냥 봐줘야 하는 거 아닌가요?
 
 **KONRAD:** Im Gegenteil. Du erklärst ihm persönlich, was wir tun, bevor er es von jemand anderem hört.
 > 반대야. 다른 사람에게서 듣기 전에 네가 직접 설명해 줘.
 
-**KONRAD:** Ein gekränkter Verbündeter ist eben schlimmer.
+**KONRAD:** Ein gekränkter Verbündeter ist schlimmer.
 > 상처받은 동맹이 더 나빠.
 
 **HANNA:** Das klingt vernünftig. Aber sag mir ehrlich, Konrad: Sitzt die undichte Stelle bei uns im Haus?
@@ -128,25 +125,22 @@
 **KONRAD:** Ich halte alles für möglich. Gerade deshalb ist mir dieser Test lieber als jedes Bauchgefühl.
 > 나는 모든 걸 가능하다고 봐. 그래서 이 테스트가 어떤 직감보다 나아.
 
-**KONRAD:** Dann misstrauen wir uns eben weniger.
+**KONRAD:** Dann misstrauen wir uns weniger.
 > 그럼 서로 덜 의심하게 되지.
 
 **HANNA:** Und wenn der Test etwas ergibt, was wir lieber nicht wüssten?
 > 그리고 테스트가 차라리 몰랐으면 싶은 걸 보여 주면요?
 
-**KONRAD:** Lieber eine unbequeme Wahrheit, ehrlich.
+**KONRAD:** Ehrlich, lieber eine unbequeme Wahrheit.
 > 솔직히 불편한 진실이 낫지.
 
-**HANNA:** Gut. Ich rede heute mit Paul.
-> 좋아요. 오늘 폴과 얘기할게요.
-
-**HANNA:** Sie wartet auf ein Zeichen, dass es ihr gut geht. Ich kann ihr nicht mal sagen, was mit dem Umschlag ist.
-> 자신이 안전하다는 신호를 기다려요. 저는 봉투가 어떻게 됐는지조차 말해 줄 수 없고요.
+**HANNA:** Gut. Ich rede heute mit Paul. Und Sabine wartet auf ein Zeichen, dass es ihr gut geht. Ich kann ihr nicht mal sagen, was mit dem Umschlag ist.
+> 좋아요. 오늘 폴과 얘기할게요. 그리고 사비네는 자기가 괜찮다는 신호를 기다려요. 저는 봉투가 어떻게 됐는지조차 말해 줄 수 없고요.
 
 **KONRAD:** Sag ihr, dass die Kopien in Sicherheit sind. Das stimmt ja, wir haben die Scans aus Dresden.
 > 사본은 안전하다고 말해. 사실이잖아, 드레스덴에서 받은 스캔본이 있어.
 
-**KONRAD:** Verloren sind nur die Originale.
+**KONRAD:** Verloren sind ja nur die Originale.
 > 잃은 건 원본뿐이야.
 
 **HANNA:** Das genügt nicht, wenn Judith sagt, dass sie vor Gericht Originale braucht.
@@ -163,10 +157,10 @@
 **YUSUF:** Okay, ich habe eine Tabelle gebaut.
 > 좋아요, 표를 만들었어요.
 
-**YUSUF:** Daneben stehen die Änderungsstellen.
+**YUSUF:** Daneben stehen schon die Änderungsstellen.
 > 옆 열에는 바꿀 지점들이 있어요.
 
-**YUSUF:** Ich schlage drei Arten vor, ja.
+**YUSUF:** Ich schlage drei Arten vor.
 > 세 종류를 제안해요.
 
 **HANNA:** Lass hören. Aber bitte verständlich.
@@ -178,7 +172,7 @@
 **YUSUF:** Zweitens Zahlen. Wo im Original 214 Spenden stehen, steht mal 212, mal 216.
 > 둘째는 숫자예요. 원본에 후원금 214건이면 어떤 버전은 212, 어떤 버전은 216이에요.
 
-**YUSUF:** Aber die Summe bleibt plausibel.
+**YUSUF:** Aber die Summe bleibt schon plausibel.
 > 그래도 합계는 그럴듯해요.
 
 **HANNA:** Und die dritte Art?
@@ -220,25 +214,25 @@
 **YUSUF:** Auf Papier, im Tresor der Abteilung.
 > 종이로, 부서 금고에요.
 
-**YUSUF:** Altmodisch ist eben manchmal genau richtig.
+**YUSUF:** Altmodisch ist manchmal genau richtig.
 > 구식이 딱 맞을 때도 있죠.
 
-**HANNA:** Dann sind wir uns einig.
-> 그럼 합의됐네.
+**HANNA:** Gut, dann sind wir uns einig.
+> 좋아, 그럼 합의됐네.
 
 **HANNA:** Verschick erst nach ihrem Okay.
 > 그녀가 승인한 뒤에만 보내.
 
-## Szene 4 — U-Bahn-Station Hauptbahnhof, Berlin · 저녁, 환승 소동 (일상)
+## Szene 4 — U-Bahn-Station Hauptbahnhof, Berlin · 이른 오후, 환승 소동 (일상)
 
 **YUSUF:** Hanna, warte! Wir müssen auf die U5 umsteigen, nicht auf die U55!
-> 한나, 잠깐! U5로 갈아타야지 U55가 아니야!
+> 한나, 잠깐! U5로 갈아타야 해요, U55가 아니에요!
 
 **HANNA:** Wieso? Wo ist der Unterschied?
 > 왜? 뭐가 달라?
 
 **YUSUF:** Die U55 hält doch nicht dort.
-> U55는 거기 서지도 않아.
+> U55는 거기 서지도 않아요.
 
 **HANNA:** Dann sag mir doch endlich, auf welchem Bahnsteig wir stehen.
 > 그럼 지금 어느 승강장에 있는지 좀 말해 줘.
@@ -247,34 +241,34 @@
 > 노선도 글씨가 정말 너무 작아.
 
 **YUSUF:** Wir sind auf Gleis eins, die Bahn kommt gleich.
-> 우린 1번 승강장이고 열차가 곧 와.
+> 우린 1번 승강장이에요, 열차가 곧 와요.
 
 **YUSUF:** Ich muss mal einen Fahrschein kaufen.
-> 나 승차권 좀 사야 해.
+> 저 승차권 좀 사야 해요.
 
-**HANNA:** Beim Nachrichtendienst und Monatskarte vergessen? Echt?
+**HANNA:** Du arbeitest beim Nachrichtendienst und vergisst die Monatskarte? Echt?
 > 정보기관에서 정기권을 잊었다고? 진짜?
 
 **HANNA:** Ich erzähle es nie jemandem. Klar.
 > 아무한테도 말 안 해. 물론.
 
-**YUSUF:** Sehr witzig. Ich habe nur einen Zehner.
-> 웃기네. 난 10유로 지폐뿐이야.
+**YUSUF:** Sehr witzig. Ich habe ja nur einen Zehner.
+> 웃기네요. 10유로 지폐뿐이에요.
 
 **YUSUF:** Hast du mal Kleingeld?
-> 잔돈 좀 있어?
+> 잔돈 좀 있어요?
 
 **HANNA:** Zwei Euro fünfzig. Ein Ticket AB kostet drei fünfzig.
 > 2유로 50센트야. AB 1회권은 3유로 50센트.
 
-**HANNA:** Der gibt doch kein Wechselgeld! Typisch.
-> 거긴 잔돈도 안 줘! 역시.
+**HANNA:** Der Automat gibt doch kein Wechselgeld! Typisch.
+> 이 발매기는 잔돈도 안 줘! 역시.
 
 **YUSUF:** Dann eben der mit Kartenleser.
-> 그럼 카드 리더 있는 걸로.
+> 그럼 카드 리더 있는 걸로 할게요.
 
 **YUSUF:** Ein Moment, ich bin gleich zurück. Halt mir bitte den Platz an der Tür frei.
-> 잠깐만, 금방 올게. 문 쪽 자리 좀 맡아 줘.
+> 잠깐만요, 금방 올게요. 문 쪽 자리 좀 맡아 줘요.
 
 **HANNA:** Schnell, wir kommen sonst zu spät.
 > 빨리, 안 그럼 늦어.
@@ -283,10 +277,10 @@
 > 어머니께 가야 해.
 
 **YUSUF:** So, geschafft. Aber der Kontrolleur schaut komisch.
-> 됐다. 근데 검표원이 이상하게 봐.
+> 됐어요. 근데 검표원이 이상하게 봐요.
 
 **YUSUF:** Hoffentlich glaubt er mir doch.
-> 날 믿어 주면 좋겠네.
+> 절 믿어 주면 좋겠네요.
 
 **HANNA:** Zeig ihm einfach deinen gestempelten Fahrschein.
 > 그냥 도장 찍힌 승차권을 보여 줘.
@@ -295,19 +289,19 @@
 > 그래도 캐물으면 공무원이고 근무 중이라고 말해.
 
 **YUSUF:** Nein danke, das klingt nach Dienstmarke.
-> 사양할게, 신분증 보이는 것 같잖아.
+> 사양할게요, 신분증 보이는 것 같잖아요.
 
 **YUSUF:** Ich bin doch lieber unauffällig.
-> 난 눈에 안 띄는 게 좋아.
+> 전 눈에 안 띄는 게 좋아요.
 
 **HANNA:** Stimmt, eine meiner besseren Lehren. Einsteigen!
-> 맞아, 내 나은 가르침이지. 타!
+> 맞아, 내가 가르친 것 중 괜찮은 거지. 타!
 
 **YUSUF:** Sag mal, und wenn nichts passiert?
-> 있잖아, 아무 일도 없으면?
+> 있잖아요, 아무 일도 없으면요?
 
-**YUSUF:** Dann haben wir wochenlang gebastelt, um zu erfahren, dass wir nichts erfahren.
-> 몇 주 동안 만들고도 아무것도 모른다는 사실만 알게 되는 거잖아.
+**YUSUF:** Dann haben wir so viel gebastelt, nur um zu erfahren, dass wir nichts erfahren.
+> 그렇게 공들여 만들고도 아무것도 모른다는 사실만 알게 되는 거잖아요.
 
 **HANNA:** Dann ist die Lücke eben woanders.
 > 그럼 구멍은 다른 데 있는 거지.
@@ -332,8 +326,8 @@
 **PAUL:** Ein Kanarienvogel-Dokument also. Und mein Team ist eine der Stellen, die man damit prüft.
 > 카나리아 문서라는 거네. 내 팀이 그걸로 검증하는 대상 중 하나고.
 
-**PAUL:** Nicht persönlich nehmen? Na ja, schwer.
-> 개인적으로 받지 말라고? 음, 어렵군.
+**PAUL:** Und ich soll das nicht persönlich nehmen? Na ja, schwer.
+> 그리고 개인적으로 받아들이지 말라고? 음, 어렵군.
 
 **HANNA:** Ich verstehe das. Deshalb sage ich es dir selbst, bevor du es woanders hörst.
 > 이해해. 그래서 다른 데서 듣기 전에 내가 직접 말하는 거야.
@@ -350,8 +344,8 @@
 **HANNA:** Dann siehst du, dass wir es ernst meinen. Konrad hat sein eigenes Team mit eingeplant.
 > 그럼 우리가 진지하다는 걸 알겠지. 콘라트는 자기 팀도 포함시켰어.
 
-**PAUL:** Gut, dabei. Aber eine Bedingung.
-> 좋아, 참여할게. 단 조건이 있어.
+**PAUL:** Gut, dabei. Aber eine Bedingung stelle ich.
+> 좋아, 참여할게. 단 조건을 하나 걸게.
 
 **PAUL:** Ich will wissen, wie viele Leute in meinem Team die Fassung bekommen.
 > 내 팀에서 몇 명이 그 버전을 받는지 알고 싶어.
@@ -362,8 +356,8 @@
 **HANNA:** Das ist ein guter Gedanke. Ich notiere die drei Namen in unserer Zuordnung.
 > 좋은 생각이야. 세 명 이름을 우리 배정표에 적을게.
 
-**HANNA:** Die Namen kennen eben nur wir drei.
-> 그 이름은 우리 셋만 알아.
+**HANNA:** Die Namen stehen dann nur im Tresor.
+> 그 이름은 금고에만 남아.
 
 **PAUL:** Und taucht ein Satz aus meiner Fassung draußen auf, will ich es als Erster erfahren.
 > 그리고 내 버전의 문장이 바깥에 나타나면 내가 제일 먼저 알고 싶어.
@@ -371,7 +365,7 @@
 **PAUL:** Vor dem Bericht an die Amtsleitung. Ich will nicht über Umwege davon hören.
 > 청 지도부에 보고하기 전에. 돌고 돌아서 듣고 싶지 않아.
 
-**HANNA:** Versprochen, das ist nur fair.
+**HANNA:** Versprochen, das ist ja nur fair.
 > 약속해, 공정한 요구야.
 
 **PAUL:** Eitelkeit ist ein schlechter Ratgeber, das habe ich gelernt. Aber trink deinen Kaffee aus, ich zahle die Runde.
@@ -397,13 +391,13 @@
 **JUDITH:** „Die Rückflüsse stützen den Verdacht einer verdeckten Parteienfinanzierung“ ist zu nah an einer Wertung.
 > "환류는 은폐된 정당 자금 조달 혐의를 뒷받침한다"는 평가에 너무 가까워요.
 
-**JUDITH:** Das gehört nicht in ein Arbeitspapier.
+**JUDITH:** Das gehört ja nicht in ein Arbeitspapier.
 > 업무 문서에 들어갈 문장이 아니에요.
 
 **HANNA:** Dann formulieren wir sachlicher: „Die Rückflüsse sind mit dem Verdacht einer verdeckten Finanzierung vereinbar.“
 > 그럼 더 사실적으로 쓸게요. "환류는 은폐된 자금 조달 혐의와 양립 가능하다."
 
-**HANNA:** Das stellt eben nur Fakten fest.
+**HANNA:** Das stellt nur Tatsachen fest.
 > 그냥 사실만 진술하는 거죠.
 
 **JUDITH:** Das ist besser. Nehmt genau diesen Satz als Kanarienvogel-Satz für die Parlamentsfassung.
@@ -415,7 +409,7 @@
 **HANNA:** Einverstanden. Noch eine Frage zur Beweisverwertung, Judith.
 > 동의해요. 증거 사용에 관해 하나 더 물을게요, 유디트.
 
-**HANNA:** Hätten wir später einen Treffer, kann man den in einem Verfahren verwenden?
+**HANNA:** Wenn wir später einen Treffer haben, kann man den in einem Verfahren verwenden?
 > 나중에 일치하는 결과가 나오면 절차에서 쓸 수 있나요?
 
 **JUDITH:** Nur sehr eingeschränkt. Es ist ein Hinweis auf einen Verbreitungsweg.
@@ -454,7 +448,7 @@
 > 지금으로선 그 이상 보장 못 해. 그래도 서면으로 확인받아 뒀어.
 
 **HANNA:** Und die Verbindungsstelle? Schon gelesen?
-> 연락 창구는요? 벌써 읽었어요?
+> 연락 창구는? 벌써 읽었어?
 
 **YUSUF:** Ja, gestern Nachmittag. Es gab eine kurze Rückfrage zu den Zahlen.
 > 네, 어제 오후에요. 숫자에 대한 짧은 질문이 있었어요.
@@ -463,12 +457,12 @@
 > 제가 답했어요. 그 외엔 아무것도, 제가 볼 수 있는 전달도 없어요.
 
 **HANNA:** Dann heißt es abwarten. Das ist die schwierigste Disziplin in unserem Beruf.
-> 그럼 기다려야죠. 우리 직업에서 가장 어려운 훈련이에요.
+> 그럼 기다려야지. 우리 직업에서 가장 어려운 훈련이야.
 
-**HANNA:** Eben nichts tun, obwohl man will.
+**HANNA:** Nichts tun, obwohl man will.
 > 하고 싶은데도 아무것도 안 하는 것.
 
-**YUSUF:** Ich fühle mich wie vor einem Angelhaken, der nicht zuckt. Soll ich uns einen Tee machen?
+**YUSUF:** Ich fühle mich wie an einer Angel, an der nichts zuckt. Soll ich uns einen Tee machen?
 > 안 움직이는 낚싯대 앞에 앉은 기분이에요. 차 끓일까요?
 
 **HANNA:** Gern, aber stark, bitte. Ich habe die letzte Nacht kaum geschlafen.
@@ -489,22 +483,22 @@
 **PAUL:** Und im Rückblick war das die wichtigste Lektion. Wer ungeduldig wird, macht Fehler.
 > 돌이켜 보면 그게 가장 중요한 교훈이었지. 조급하면 실수를 해.
 
-**PAUL:** Auf Fehler wartet der Gegner eben.
+**PAUL:** Auf Fehler wartet der Gegner.
 > 상대는 실수만 기다리니까.
 
 **YUSUF:** Ach, ich warte lieber mit Kuchen.
-> 아, 난 케이크와 기다릴래요.
+> 아, 난 케이크 먹으면서 기다릴래요.
 
-**YUSUF:** In der Kantine gibt es heute Apfelstrudel. Beeilen wir uns, ist noch einer da.
+**YUSUF:** In der Kantine gibt es heute Apfelstrudel. Wenn wir uns beeilen, ist noch einer da.
 > 구내식당에 오늘 사과 슈트루델이 있어요. 서두르면 아직 남아 있을 거예요.
 
 ## Szene 8 — Nachrichtenstudio und Analyseraum · 사흘 뒤, AZL 기자회견 중계
 
 **YUSUF:** Hanna, schau auf den Bildschirm! Die Pressekonferenz von Ostermann läuft gerade.
-> 한나, 화면 봐! 오스터만 기자회견이 방금 시작됐어.
+> 한나, 화면 봐요! 오스터만 기자회견이 방금 시작됐어요.
 
 **YUSUF:** Das klingt echt verdächtig vertraut.
-> 정말 수상할 만큼 귀에 익어.
+> 정말 수상할 만큼 귀에 익어요.
 
 **HANNA:** Mach lauter. Ich will jedes Wort hören und gleichzeitig mitschreiben.
 > 소리 키워. 한 마디도 놓치지 않고 들으면서 받아 적을 거야.
@@ -515,8 +509,8 @@
 **YUSUF:** „Aber diese Rückflüsse sind mit dem Verdacht einer verdeckten Finanzierung vereinbar, mehr nicht, und das ist keine Tatsache.“
 > "하지만 이 환류는 은폐된 자금 조달 혐의와 양립 가능하다는 것일 뿐 그 이상이 아니며, 사실이 아닙니다."
 
-**HANNA:** Das ist wörtlich unser Satz!
-> 우리 문장 그대로야!
+**HANNA:** Er zitiert wörtlich unseren Satz!
+> 우리 문장을 그대로 인용하고 있어!
 
 **HANNA:** „Vereinbar mit dem Verdacht“ steht nur in einer einzigen Fassung. Das kann kein Zufall sein.
 > "혐의와 양립 가능하다"는 표현은 단 하나의 버전에만 있어. 우연일 수 없어.
@@ -536,7 +530,7 @@
 **HANNA:** Nein, hol sie wirklich. Wir verlassen uns nicht auf unser Gedächtnis.
 > 아니, 정말로 가져와. 기억에 의존하지 않아.
 
-**HANNA:** Paul, setz dich mal, ganz blass.
+**HANNA:** Paul, setz dich mal hin, du bist ganz blass.
 > 폴, 앉아 봐, 얼굴이 하얘.
 
 **PAUL:** Das kommt vom Kaffee. Und von der Erwartung, gleich der Idiot zu sein.
@@ -626,15 +620,15 @@
 > 그럼 집에 가서 자. 내일은 영웅적인 네가 아니라 깨어 있는 네가 필요해.
 
 **HANNA:** Ich bin nicht heldenhaft, ich bin nur stur. Aber du hast recht, ein ausgeruhter Kopf sieht mehr.
-> 영웅적인 게 아니라 고집이 센 것뿐이에요. 하지만 맞아요, 쉰 머리가 더 많이 봐요.
+> 영웅적인 게 아니라 고집이 센 것뿐이에요. 하지만 맞아요, 푹 쉰 머리가 더 많이 보죠.
 
 **KONRAD:** Das ist der Satz, den ich dir vor zehn Jahren beigebracht habe.
 > 그건 내가 10년 전에 가르쳐 준 문장이야.
 
 **HANNA:** Ich kenne ihn nicht nur, ich zitiere ihn bei jeder Gelegenheit. Gute Nacht, Konrad.
-> 기억할 뿐 아니라 기회 있을 때마다 인용해요. 잘 자요, 콘라트.
+> 알 뿐 아니라 기회 있을 때마다 인용해요. 잘 자요, 콘라트.
 
-## Szene 10 — Telefonat, Hannas Wohnung · abends, 한나 집에서 사비네와 통화
+## Szene 10 — Telefonat, BND-Zentrale · abends, 한나 사무실에서 사비네와 통화
 
 **SABINE:** Frau Becker, ich bin es. Ich rufe von einer Telefonzelle am Hauptbahnhof an, so wie Sie es gesagt haben.
 > 베커 씨, 저예요. 말씀하신 대로 중앙역 공중전화에서 걸어요.
@@ -684,7 +678,7 @@
 **HANNA:** Das glaubt Ihnen jeder, und wahrscheinlich ist es auch wahr.
 > 누구나 믿을 거고 아마 사실이기도 할 거예요.
 
-**SABINE:** Das ist es, ja. Ich schlafe schlecht, ich esse kaum.
+**SABINE:** Das stimmt schon. Ich schlafe schlecht, ich esse kaum.
 > 맞아요. 잠도 못 자고 먹지도 못해요.
 
 **SABINE:** Frau Becker, noch etwas: Die Kiste stand nicht zufällig im Keller. Sie sollte dort verschwinden.
@@ -714,31 +708,31 @@
 ## Szene 11 — Analyseraum, spät abends · 늦은 밤, 분석실
 
 **YUSUF:** Du bist noch hier? Ich dachte, du bist längst bei deiner Mutter.
-> 아직 여기 있어? 벌써 어머님 댁에 간 줄 알았는데.
+> 아직 여기 있었어요? 벌써 어머님 댁에 간 줄 알았는데요.
 
 **YUSUF:** Es ist halb zehn. Selbst die Putzfrau hat schon Feierabend.
-> 9시 반이야. 청소 아주머니도 퇴근하셨어.
+> 9시 반이에요. 청소 아주머니도 퇴근하셨어요.
 
-**HANNA:** Ich habe Renate abgesagt, na ja.
-> 레나테에게 취소했어, 음.
+**HANNA:** Ich habe meiner Mutter abgesagt.
+> 어머니께 취소했어.
 
 **HANNA:** Aber mir lässt die Frage keine Ruhe, wer im Büro der Verbindungsstelle die Fassung F gelesen hat.
 > 하지만 연락 창구에서 F 버전을 읽은 사람이 누군지가 머릿속에서 안 떠나.
 
 **YUSUF:** Ich habe die Lesebestätigung noch einmal geöffnet. Sie kam aus dem Postfach des Büros.
-> 열람 확인을 다시 열어 봤어. 사무실 공용 우편함에서 왔어.
+> 열람 확인을 다시 열어 봤어요. 사무실 공용 우편함에서 왔어요.
 
 **YUSUF:** Nicht von einer persönlichen Adresse. Es kann also jeder gewesen sein, der Zugriff hat.
-> 개인 주소가 아니야. 그러니까 접근 권한이 있는 사람이면 누구든 가능해.
+> 개인 주소가 아니에요. 그러니까 접근 권한이 있는 사람이면 누구든 가능해요.
 
 **HANNA:** Wie viele Leute sind das?
 > 그게 몇 명이야?
 
 **YUSUF:** Laut Zugriffsliste sieben. Zwei sind Praktikanten, einer ist im Urlaub.
-> 접근 목록에 따르면 일곱 명이야. 둘은 인턴이고 한 명은 휴가 중이고.
+> 접근 목록에 따르면 일곱 명이에요. 둘은 인턴이고 한 명은 휴가 중이고요.
 
 **YUSUF:** Bleiben vier, die ernsthaft infrage kommen.
-> 그러니 현실적으로 의심할 사람은 넷이야.
+> 그러니 현실적으로 의심할 사람은 넷이에요.
 
 **HANNA:** Vier, und nur eine ist die Person, die uns interessiert.
 > 넷, 그리고 우리가 관심 있는 사람은 그중 하나고.
@@ -747,10 +741,10 @@
 > 느낌 이상의 근거가 생기기 전에는 이름을 입에 올리고 싶지 않아.
 
 **YUSUF:** Das ist vernünftig. Aber ich muss dir etwas sagen, und es ist unangenehm.
-> 합리적이야. 하지만 불편한 얘기를 해야 해.
+> 합리적이네요. 하지만 불편한 얘기를 해야 해요.
 
 **YUSUF:** In der Zugriffsliste steht an dritter Stelle ein Name, den du gut kennst.
-> 접근 목록 세 번째에 네가 잘 아는 이름이 있어.
+> 접근 목록 세 번째에 한나가 잘 아는 이름이 있어요.
 
 **HANNA:** Sag ihn nicht, ich weiß schon.
 > 말하지 마, 이미 알아.
@@ -759,10 +753,10 @@
 > 깨끗하게 입증하기 전에는 네 입으로 듣고 싶지 않아.
 
 **YUSUF:** Okay. Ich schreibe ihn nirgends auf.
-> 알았어. 어디에도 적지 않을게.
+> 알았어요. 어디에도 적지 않을게요.
 
 **YUSUF:** Aber vergiss nicht: Ein Name auf einer Liste ist kein Name auf einer Anklage.
-> 하지만 잊지 마. 목록에 있는 이름은 공소장에 있는 이름이 아니야.
+> 하지만 잊지 마요. 목록에 있는 이름은 공소장에 있는 이름이 아니에요.
 
 **HANNA:** Das hat Judith heute schon in anderen Worten gesagt. Ich halte mich daran, versprochen.
 > 오늘 유디트도 다른 말로 같은 얘기를 했어. 지킬게, 약속해.
@@ -771,16 +765,16 @@
 > 그래도 개운치 않은 느낌은 남아.
 
 **YUSUF:** Dann machen wir Folgendes: Morgen früh lege ich mit Judith den Antrag auf die Verbindungsdaten auf.
-> 그럼 이렇게 하자. 내일 아침 유디트와 함께 연결 데이터 신청서를 올릴게.
+> 그럼 이렇게 해요. 내일 아침 유디트와 함께 연결 데이터 신청서를 올릴게요.
 
 **YUSUF:** Erst Zahlen, dann reden wir mal.
-> 숫자 먼저, 그다음 얘기하자.
+> 숫자 먼저, 그다음에 얘기해요.
 
 **HANNA:** Einverstanden. Und jetzt schick mich nach Hause, bevor ich in jedem Namen eine Verschwörung sehe.
 > 동의해. 이제 나를 집에 보내 줘, 이름마다 음모가 보이기 시작하기 전에.
 
 **YUSUF:** Geh. Ich mache das Licht aus. Und nimm den Schirm mit, draußen regnet es wie im November.
-> 가. 내가 불 끌게. 우산 챙겨, 밖에 11월처럼 비가 와.
+> 가요. 제가 불 끌게요. 우산 챙겨요, 밖에 11월처럼 비가 와요.
 
 **HANNA:** Danke, Yusuf. Für den Schirm und für das, was du nicht gesagt hast.
 > 고마워, 유수프. 우산이랑, 네가 말하지 않은 것에 대해서도.
@@ -801,7 +795,7 @@
 6. Sagen Sie ihm eben die Wahrheit.
    > 그냥 사실대로 말하세요.
 7. Ich muss mal einen Fahrschein kaufen.
-   > 나 승차권 좀 사야 해.
+   > 저 승차권 좀 사야 해요.
 8. Das ist ein guter Gedanke.
    > 좋은 생각이야.
 9. Wir verlassen uns nicht auf unser Gedächtnis.

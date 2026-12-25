@@ -29,8 +29,8 @@
 **HANNA:** Pünktlichkeit gehört eben zu meinem Beruf.
 > 시간을 지키는 건 제 직업의 일부죠.
 
-**HANNA:** Und das Duzen lassen Sie nicht.
-> 그리고 말 놓는 건 못 버리시네요.
+**HANNA:** Und das Duzen wollen Sie sich nicht abgewöhnen.
+> 그리고 말 놓는 버릇은 못 고치시겠네요.
 
 **REHM:** Abgewöhnen? Ich fange erst an, Johanna!
 > 고치다니? 이제 막 시작인걸, 요한나!
@@ -59,8 +59,8 @@
 **HANNA:** Also, wir fliegen nach Riad, Direktflug um elf Uhr.
 > 그러니까 리야드행 11시 직항편이에요.
 
-**HANNA:** Ja, hier ist mein Reisepass, die Buchungsnummer steht drauf.
-> 네, 여권 여기 있고 예약 번호는 거기 적혀 있어요.
+**HANNA:** Hier ist mein Reisepass, die Buchungsnummer steht drauf.
+> 여권 여기 있고 예약 번호는 거기 적혀 있어요.
 
 **AGENTIN:** Vielen Dank. Möchten Sie einen Gang- oder einen Fensterplatz?
 > 감사합니다. 통로 쪽과 창가 쪽 중 어느 좌석을 원하세요?
@@ -83,10 +83,10 @@
 ## Szene 2 — Am Gate H 12 · 보안 검색 후 게이트 앞 대기 구역
 
 **YUSUF:** Hallo, Hanna. Die Leitung ist sauber, sprich normal.
-> 안녕, 한나. 회선이 깨끗하니 평소처럼 말해.
+> 안녕하세요, 한나. 회선이 깨끗하니 평소처럼 말해요.
 
 **YUSUF:** Wie weit ist die Reisegesellschaft?
-> 여행 일행은 어디까지 왔어?
+> 여행 일행은 어디까지 왔어요?
 
 **HANNA:** Na ja, wir sitzen am Gate, alle elf Personen sind vollzählig.
 > 뭐, 게이트에 앉아 있고 열한 명 모두 모였어.
@@ -95,16 +95,16 @@
 > 렘은 이십 년 알고 지낸 것처럼 말을 놓아.
 
 **YUSUF:** Ach, der Charmeur.
-> 아, 매력남이네.
+> 아, 매력남이네요.
 
-**HANNA:** Kessler ist glatt wie Eis.
-> 케슬러는 얼음처럼 매끈해.
+**HANNA:** Kessler ist halt glatt wie Eis.
+> 케슬러는 원래 얼음처럼 매끈해.
 
 **YUSUF:** Klingt nach einem gemütlichen Betriebsausflug!
-> 아주 아늑한 회사 야유회 같네!
+> 아주 아늑한 회사 야유회 같네요!
 
 **YUSUF:** Hast du die Legende noch mal durchgesehen?
-> 신분 설정은 다시 훑어봤어?
+> 신분 설정은 다시 훑어봤어요?
 
 **HANNA:** Klar. Johanna Lehner, zwölf Jahre Compliance-Beratung.
 > 물론. 요한나 레너, 컴플라이언스 자문 12년.
@@ -116,7 +116,7 @@
 > 이력 날짜는 자다가도 외울 수 있어.
 
 **YUSUF:** Gut. Bei Faisal nur zuhören.
-> 좋아. 파이살한테는 듣기만 해.
+> 좋아요. 파이살한테는 듣기만 해요.
 
 **HANNA:** Eben. Deshalb will ich ihn nicht ausfragen.
 > 그러니까. 그래서 캐묻지 않을 거야.
@@ -125,13 +125,13 @@
 > 그럼, 자기 말로 이야기하게 할 거야.
 
 **YUSUF:** Warum eigentlich? Fragen ist doch einfacher.
-> 근데 왜? 질문하는 게 더 쉽잖아.
+> 근데 왜요? 질문하는 게 더 쉽잖아요.
 
 **HANNA:** Bei Befragungen sagt man nur, was man für sicher hält.
 > 질문을 받으면 안전하다고 여기는 것만 말해.
 
 **YUSUF:** Ach so. Ihr nennt das kognitives Interview, stimmt's?
-> 아, 그렇구나. 너희는 그걸 인지 면담이라고 부르지?
+> 아, 그렇군요. 그쪽에서는 그걸 인지 면담이라고 부르죠?
 
 **HANNA:** Genau. Zuerst baut man Vertrauen auf.
 > 맞아. 먼저 신뢰를 쌓아.
@@ -140,13 +140,13 @@
 > 그다음 자유롭게 이야기하게 하고 열린 질문을 해.
 
 **YUSUF:** Und Suggestivfragen?
-> 그럼 유도 질문은?
+> 그럼 유도 질문은요?
 
 **HANNA:** Tabu. Sie verfälschen die Erinnerung.
 > 금물이야. 기억을 왜곡하거든.
 
 **YUSUF:** Ach, dann viel Erfolg! Melde dich heute Abend kurz.
-> 아, 그럼 행운을 빌어! 오늘 저녁에 짧게 연락해 줘.
+> 아, 그럼 행운을 빌어요! 오늘 저녁에 짧게 연락해 줘요.
 
 **HANNA:** Mache ich, ich schicke dir ein verabredetes Zeichen.
 > 그럴게, 약속한 신호를 보낼게.
@@ -231,14 +231,14 @@
 **KESSLER:** Sie haben wohl recht. Beim Abendessen erwähne ich es nicht.
 > 맞는 말씀 같아요. 저녁 식사 때는 꺼내지 않겠습니다.
 
-**KESSLER:** Einverstanden. Danke für das offene Gespräch.
-> 동의합니다. 솔직한 대화 감사합니다.
+**KESSLER:** Danke für das offene Gespräch.
+> 솔직한 대화 감사합니다.
 
 **HANNA:** Gern geschehen. Bestellen Sie mir bitte ein Wasser?
 > 천만에요. 물 한 잔 부탁해 주시겠어요?
 
-**HANNA:** Ich habe die Klingel nicht erreicht.
-> 호출 버튼에 손이 닿지 않아서요.
+**HANNA:** Ich komme an die Klingel nicht mal heran.
+> 호출 버튼에 손이 닿지도 않아서요.
 
 **KESSLER:** Selbstverständlich. Wir landen übrigens in einer Stunde.
 > 물론이죠. 참고로 한 시간 뒤에 착륙합니다.
@@ -272,14 +272,14 @@
 **HANNA:** Ist das Frühstück im Preis enthalten? Und wann wird es serviert?
 > 조식은 요금에 포함되어 있나요? 몇 시에 제공되나요?
 
-**EMPFANG:** Ja, frühstück ist inbegriffen, von sechs bis zehn Uhr im Erdgeschoss.
+**EMPFANG:** Ja, Frühstück ist inbegriffen, von sechs bis zehn Uhr im Erdgeschoss.
 > 네, 조식은 포함이에요, 6시부터 10시까지 1층에서요.
 
 **HANNA:** Kann ich nachts den Service anrufen?
 > 밤에 서비스에 전화할 수 있나요?
 
-**EMPFANG:** Also, der Tresor ist im Schrank, die Nummer steht auf dem Telefon.
-> 그러니까 금고는 옷장에 있고 번호는 전화기에 적혀 있어요. 직원은 24시간 대기해요.
+**EMPFANG:** Ja, rund um die Uhr. Der Tresor ist im Schrank, die Nummer steht auf dem Telefon.
+> 네, 24시간 가능해요. 금고는 옷장에 있고 번호는 전화기에 적혀 있어요.
 
 **HANNA:** Gut, danke schön.
 > 좋아요, 감사합니다.
@@ -287,8 +287,8 @@
 **REHM:** Johanna, du bist ja schon durch! Hier gibt es nur Tee und Wasser.
 > 요한나, 벌써 끝났네! 여긴 차랑 물밖에 없대.
 
-**REHM:** Nicht mal ein Sonderangebot an der Bar!
-> 바에 특별 할인조차 없다니!
+**REHM:** Nicht mal ein Gläschen an der Bar!
+> 바에 술 한 잔조차 없다니!
 
 **HANNA:** Na ja, das passt zum Programm. Morgen um neun müssen wir fit sein.
 > 뭐, 일정에 딱 맞네요. 내일 9시엔 말짱해야 하니까요.
@@ -313,10 +313,10 @@
 **HANNA:** Ist hier noch ein Platz frei?
 > 여기 자리 남았나요?
 
-**KESSLER:** Morgen! Neben mir ist frei.
-> 좋은 아침입니다! 제 옆이 비어 있어요.
+**KESSLER:** Morgen! Neben mir ist frei. Gut geschlafen?
+> 좋은 아침입니다! 제 옆이 비어 있어요. 잘 주무셨나요?
 
-**HANNA:** Doch, danke. Nur die Klimaanlage war laut.
+**HANNA:** Ja, danke. Nur die Klimaanlage war laut.
 > 네, 감사해요. 에어컨 소리만 컸어요.
 
 **HANNA:** Erst Kaffee, dann vielleicht ein Omelett. Gibt es eine Eierstation?
@@ -364,8 +364,8 @@
 **KESSLER:** Ein schwarzer Kaffee und ein Glas Wasser, mehr nicht.
 > 블랙커피 한 잔과 물 한 잔이면 됩니다.
 
-**HANNA:** Dann bringe ich Kaffee und eine Dattel dazu.
-> 그럼 커피랑 대추야자도 하나 가져올게요.
+**HANNA:** Dann bringe ich Kaffee, Wasser und eine Dattel dazu.
+> 그럼 커피랑 물, 대추야자도 하나 가져올게요.
 
 **HANNA:** In fünf Minuten bin ich zurück, dann gehen wir zum Wagen.
 > 5분 뒤에 돌아올게요, 그다음에 같이 차로 가요.
@@ -464,8 +464,8 @@
 **HANNA:** Wie kam es dazu, dass Sie das Schreiben an Isarwerk geschickt haben?
 > 이자르베르크에 서신을 보내게 된 경위가 어떻게 되나요?
 
-**FAISAL:** Ja, das ist eine vorsichtige Frage, Frau Lehner.
-> 네, 조심스러운 질문이네요, 레너 씨.
+**FAISAL:** Das ist eine vorsichtige Frage, Frau Lehner.
+> 조심스러운 질문이네요, 레너 씨.
 
 **FAISAL:** Ich weiß nicht, ob ich sie im Foyer beantworten sollte, wo uns jeder hören kann.
 > 누구나 들을 수 있는 로비에서 답해도 될지 모르겠어요.
@@ -556,8 +556,8 @@
 **HANNA:** Also, wir haben über Hamburg geplaudert und über das Verfahren, mehr nicht.
 > 그러니까 함부르크 얘기랑 절차 얘기를 나눴을 뿐이에요.
 
-**HANNA:** Na ja, er liest gründlich, und ich habe ihm gesagt, dass wir offen antworten.
-> 뭐, 꼼꼼하게 읽는 분이라서, 우리가 솔직하게 답변할 거라고 말씀드렸어요.
+**HANNA:** Außerdem liest er gründlich, und ich habe ihm gesagt, dass wir offen antworten.
+> 그리고 꼼꼼하게 읽는 분이라서, 우리가 솔직하게 답변할 거라고 말씀드렸어요.
 
 **KESSLER:** Gut, das war klug. Es entspricht auch dem, was ich dem Vorstand versprochen habe.
 > 좋습니다, 현명하셨네요. 제가 이사회에 약속한 내용과도 일치합니다.
@@ -565,7 +565,7 @@
 **KESSLER:** Ich hoffe nur, dass Herr Rehm in seinen Gesprächen nicht zu viel verspricht.
 > 다만 렘 씨가 면담에서 너무 많은 것을 약속하지 않기를 바랄 뿐입니다.
 
-**HANNA:** Na ja, dann bitten wir ihn, uns vor jedem Gespräch kurz zu informieren.
+**HANNA:** Dann bitten wir ihn, uns vor jedem Gespräch kurz zu informieren.
 > 뭐, 그럼 면담 전마다 우리에게 짧게 알려 달라고 부탁하죠.
 
 **HANNA:** Das hilft auch für meinen Prüfvermerk.
@@ -580,7 +580,7 @@
 **KESSLER:** So ist er nun mal.
 > 원래 그런 분이니까요.
 
-**HANNA:** Na ja, dann halten wir wenigstens fest, was wir wissen und was nicht.
+**HANNA:** Dann halten wir wenigstens fest, was wir wissen und was nicht.
 > 뭐, 그럼 우리가 아는 것과 모르는 것이라도 기록해 둡시다.
 
 **HANNA:** Klar, ich schreibe ein Gedächtnisprotokoll und schicke es Ihnen heute Abend.
@@ -658,7 +658,7 @@
 > 자문가로서 어떤 서류를 근거로 삼아도 되는지 알아야 해서요.
 
 **REHM:** Du fragst wie ein Staatsanwalt, mein Schatz.
-> 검사처럼 묻는구나, 아가씨.
+> 검사처럼 묻는구나, 얘야.
 
 **REHM:** Ich sage nur: Papier ist geduldig. Manche Unterschrift steht früher auf dem Blatt, als es gedruckt wird.
 > 난 이 말만 하겠어. 종이는 참을성이 많아. 어떤 서명은 종이가 인쇄되기도 전에 찍혀 있지.
@@ -690,10 +690,10 @@
 ## Szene 10 — Hotelzimmer, vierter Stock · 호텔 4층 객실, 밤
 
 **YUSUF:** Da bist du ja! Ich habe eine halbe Stunde auf dein Zeichen gewartet.
-> 드디어 왔네! 네 신호를 반 시간이나 기다렸어.
+> 드디어 왔네요! 신호를 반 시간이나 기다렸어요.
 
 **YUSUF:** Wie war der Tag in Riad?
-> 리야드에서의 하루는 어땠어?
+> 리야드에서의 하루는 어땠어요?
 
 **HANNA:** Lang, höflich und aufschlussreich.
 > 길고, 예의 바르고, 많은 걸 알게 됐어.
@@ -702,16 +702,16 @@
 > 파이살 알라시디가 이전 계약 부록에서 한 장이 빠진 걸 눈치챘대.
 
 **YUSUF:** Ach, dein kognitives Interview wirkt!
-> 아, 네 인지 면담이 통했네!
+> 아, 인지 면담이 통했네요!
 
 **HANNA:** Das passt zu unserer Anlage 7.
 > 우리가 가진 Anlage 7과 맞아떨어져.
 
 **YUSUF:** Also hat er dasselbe Phantom gesehen wie wir!
-> 그러니까 우리와 같은 유령을 본 거네!
+> 그러니까 우리와 같은 유령을 본 거네요!
 
 **YUSUF:** Und Rehm? Hat er sich an deinem Teller bedient oder an deinen Nerven?
-> 렘은? 네 접시를 건드렸어, 아니면 네 신경을 건드렸어?
+> 렘은요? 접시를 건드렸어요, 아니면 신경을 건드렸어요?
 
 **HANNA:** An meinen Nerven, aber gewollt.
 > 신경을 건드렸는데, 일부러 그랬어.
@@ -723,19 +723,19 @@
 > 케슬러는 입찰 배제가 두려운지 바로 얼버무렸어.
 
 **YUSUF:** Tja, typisch.
-> 역시나.
+> 정말 그답네요.
 
 **YUSUF:** Also, dann haben wir zwei Spuren: einen ehrlichen Prüfer und einen bezahlten kleinen Beamten.
-> 그러니까 그럼 단서가 두 개네. 정직한 감사관과, 매수당한 말단 직원.
+> 그럼 단서가 두 개네요. 정직한 감사관과, 매수당한 말단 직원.
 
-**YUSUF:** Weißt du schon, wer der Sachbearbeiter ist?
-> 그 실무 담당자가 누군지는 벌써 알아?
+**YUSUF:** Weißt du schon, wer der Sachbearbeiter eigentlich ist?
+> 그 실무 담당자가 대체 누군지는 벌써 알아요?
 
 **HANNA:** Noch nicht. Faisal darf ich nicht direkt danach fragen.
 > 아직. 파이살에게 직접 물어서는 안 돼.
 
 **YUSUF:** Klar, das wäre zu auffällig.
-> 그래, 너무 눈에 띄겠지.
+> 그래요, 너무 눈에 띄겠죠.
 
 **HANNA:** Sonst merkt er, dass ich mehr weiß, als ich sagen dürfte.
 > 안 그러면 내가 말해선 안 될 만큼 많이 안다는 걸 알아챌 거야.
@@ -744,10 +744,10 @@
 > 그가 스스로 말을 꺼낼 때까지 기다려야 해.
 
 **YUSUF:** Dann schlaf erst mal, morgen sehen wir weiter.
-> 그럼 일단 자, 내일 다시 보자.
+> 그럼 일단 자요, 내일 다시 봐요.
 
 **YUSUF:** Aber sag mir eins: War Rehms Satz ein Versprecher?
-> 하나만 말해 줘. 렘의 그 말이 말실수였어?
+> 하나만 말해 줘요. 렘의 그 말이 말실수였어요?
 
 **HANNA:** Nein, Rehm verspricht sich nie.
 > 아니, 렘은 말실수를 하지 않아.
@@ -756,10 +756,10 @@
 > 뭐, 내가 알기를 바랐던 거야. 난 그 이유를 알아내고 싶어.
 
 **YUSUF:** Vielleicht will er dich testen.
-> 어쩌면 널 시험하는 걸 수도 있어.
+> 어쩌면 한나를 시험하는 걸 수도 있어요.
 
 **YUSUF:** Wenn du die Information weitergibst, weiß er, auf welchem Weg sie nach draußen geht.
-> 네가 그 정보를 전달하면 그게 어느 길로 새 나가는지 알게 될 테니까.
+> 그 정보를 전달하면 그게 어느 길로 새 나가는지 알게 될 테니까요.
 
 **HANNA:** Das habe ich auch überlegt. Deshalb schreibe ich es heute Nacht nur auf Papier, nicht in unser Netz.
 > 나도 그 생각을 했어. 그래서 오늘 밤엔 우리 망이 아니라 종이에만 적을 거야.
@@ -768,13 +768,16 @@
 > 종이는 뭐든 받아 주지만 적어도 내 손에 있으니까. 그중 뭐가 보고서에 들어갈지는 내일 정할게.
 
 **YUSUF:** Vernünftig. Hast du eigentlich etwas gegessen?
-> 현명하네. 그런데 뭘 먹기는 했어?
+> 현명하네요. 그런데 뭘 먹기는 했어요?
+
+**HANNA:** Ja, beim Abendessen, keine Sorge.
+> 응, 저녁 먹었어, 걱정 마.
 
 **YUSUF:** Dann gute Nacht, Frau Lehner.
-> 그럼 잘 자, 레너 씨.
+> 그럼 잘 자요, 레너 씨.
 
 **YUSUF:** Morgen früh schicke ich dir die Übersicht, wer im Amt zeichnungsberechtigt ist.
-> 내일 아침에 조달청에서 서명 권한이 있는 사람 목록을 보내 줄게.
+> 내일 아침에 조달청에서 서명 권한이 있는 사람 목록을 보내 줄게요.
 
 ## Schlüsselausdrücke (핵심 표현)
 

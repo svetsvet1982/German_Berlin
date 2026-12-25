@@ -1,7 +1,7 @@
 # 8부 12화 — Zwölf Stunden (열두 시간)
 
 - 시즌: 8부 «Das schwarze Archiv» · 12/15화
-- 무대: 빌뉴스 — 구금 시설 접견실, 독일 총영사관 회의실
+- 무대: 빌뉴스 — 구금 시설 접견실, 검찰 회의실
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 안전가옥 수칙(석방 후 은신과 이동 규칙)
 - 일상 대화 장면: Szene 2 (어머니와 통화: 안부, 식사, 날씨)
@@ -12,7 +12,7 @@
 - **HANNA** — BND 요원. 이 화에서 처음으로 건조한 유머가 멈추고, 어머니와 외조부 이야기를 한다.
 - **RENATE** — 한나의 어머니(60대 후반, 퇴직 교사, 판코브 거주). "아는 만큼만" 말한다.
 - **REUTER** — 독일 영사관 법률담당 Sabine Reuter. 관료적이지만 한나 편.
-- **JUDITH** — 법무부 법률가 Judith Maier. 독일 측 법률 의견서를 보낸다.
+- **JUDITH** — 법무부 법률가 유디트 마이어. 독일 측 법률 의견서를 보낸다.
 - **BERZINA** — 리가 탐사 기자 Ilze Bērziņa. 기사 공개로 압박한다.
 - **PETRAUSKAITE** — 한나의 변호인 Rasa Petrauskaitė.
 - **WACHE** — 접견 시설 근무 경찰관.
@@ -38,9 +38,9 @@
 > 그게 뭔가요?
 
 **REUTER:** Erst ein Telefonat mit Ihrer Familie, dann Frau Maier vom Justizministerium.
-> 먼저 가족과 통화하고, 그다음 법무부 Maier 씨와 연결합니다.
+> 먼저 가족과 통화하고, 그다음 법무부 마이어 씨와 연결합니다.
 
-**REUTER:** Und nachmittags die Staatsanwaltschaft, halt.
+**REUTER:** Und nachmittags die Staatsanwaltschaft.
 > 그리고 오후엔 검찰이고요.
 
 **HANNA:** Wann ist denn das Telefonat? Ich möchte mich innerlich darauf vorbereiten.
@@ -55,7 +55,7 @@
 **REUTER:** Ein Beamter muss allerdings dabei sein.
 > 다만 교도관 한 명이 입회해야 합니다.
 
-**HANNA:** Klar. Und was sagt Berlin? Man kenne mich nicht, hieß es.
+**HANNA:** Verstanden. Und was sagt Berlin? Man kenne mich nicht, hieß es.
 > 알겠어요. 베를린은 뭐라던가요? 저를 모른다고 했잖아요.
 
 **REUTER:** Das Auswärtige Amt hat eben bestätigt: Die Auskunft kam aus dem Dienstweg des Nachrichtendienstes.
@@ -64,7 +64,7 @@
 **HANNA:** Und wer hat sie denn gegeben?
 > 그럼 누가 답했는데요?
 
-**REUTER:** Einen Namen nennt man mir nicht, halt nur die Stelle: eine Sicherheitsabteilung.
+**REUTER:** Einen Namen nennt man mir nicht, nur die Stelle: eine Sicherheitsabteilung.
 > 이름은 안 알려 주고 부서만 알려 줬어요. 보안 부서입니다.
 
 **HANNA:** Eine Sicherheitsabteilung. Ein bequemes Wort, hinter dem sich viele Zimmer verstecken können.
@@ -124,7 +124,7 @@
 > 한나, 다행이다! 이틀 동안 계속 걸어 봤단다.
 
 **RENATE:** Ich dachte schon: wieder eine Dienstreise, von der ich nichts wissen darf.
-> 내가 모르게 해야 하는 출장이겠거니 했지.
+> 또 내가 알면 안 되는 출장이겠거니 했지.
 
 **HANNA:** Doch, es ist eine Dienstreise. Aber es läuft nicht wie geplant.
 > 맞아요, 출장이에요. 그런데 계획대로는 아니에요.
@@ -189,8 +189,8 @@
 **HANNA:** Wegen Vorwürfen zu meiner Arbeit.
 > 제 업무와 관련된 혐의로요.
 
-**HANNA:** Eine Anwältin und eine Botschaftsbeamtin helfen mir. Du solltest es doch von mir hören.
-> 변호사와 대사관 직원이 도와줘요. 엄마가 저한테서 직접 들었으면 했어요.
+**HANNA:** Eine Anwältin und eine Konsulatsbeamtin helfen mir. Du solltest es doch von mir hören.
+> 변호사와 영사관 직원이 도와줘요. 엄마가 저한테서 직접 들었으면 했어요.
 
 **RENATE:** Du sagst das so ruhig.
 > 너무 차분하게 말하는구나.
@@ -260,8 +260,8 @@
 **HANNA:** Gut. Ich will dich nicht belasten.
 > 좋아요. 엄마를 힘들게 하고 싶진 않아요.
 
-**HANNA:** Du hast ja dein ganzes Leben mit dem Namen Vollmer verbracht.
-> 엄마는 평생 Vollmer라는 이름과 함께 사셨잖아요.
+**HANNA:** Du hast ja dein ganzes Leben mit dieser Last gelebt.
+> 엄마는 평생 이 짐을 안고 사셨잖아요.
 
 **RENATE:** Ich trage mit, wenn du mich lässt. Das ist eben der Preis dafür, deine Mutter zu sein.
 > 네가 허락한다면 같이 질게. 그게 네 엄마라는 것의 값이야.
@@ -299,13 +299,13 @@
 > 지금 제게 휴식은 가장 위험한 제안이에요.
 
 **REUTER:** Gut, dann verbinde ich Frau Maier.
-> 알겠어요, 그럼 Maier 씨를 연결할게요.
+> 알겠어요, 그럼 마이어 씨를 연결할게요.
 
 **REUTER:** Sie hat ein Rechtsgutachten erstellt und möchte es Ihnen vorab erläutern.
 > 법률 의견서를 작성해 두었고 사전에 설명하고 싶어 합니다.
 
 **JUDITH:** Hanna, hier ist Judith. Ich habe eben erst gehört, was bei dir los ist.
-> 한나, 나 Judith야. 네가 어떤 상황인지 방금 들었어.
+> 한나, 나 유디트야. 네가 어떤 상황인지 방금 들었어.
 
 **JUDITH:** Ich hätte dich ja gern früher angerufen. Wie geht es dir?
 > 더 일찍 전화하고 싶었어. 어때?
@@ -414,11 +414,8 @@
 **HANNA:** Er ist nur leiser, nach dem Gespräch mit meiner Mutter. Ich hätte ihn gern zurück.
 > 조용해졌을 뿐이에요, 어머니와 통화한 뒤라서요. 돌아왔으면 좋겠어요.
 
-**REUTER:** Dann essen Sie erst mal.
-> 그럼 우선 드세요.
-
-**REUTER:** Stimmt, hungrig verhandelt niemand gut.
-> 맞아요, 배고프면 협상이 안 되죠.
+**REUTER:** Dann essen Sie erst mal. Hungrig verhandelt niemand gut.
+> 그럼 우선 드세요. 배고프면 협상이 안 되죠.
 
 ## Szene 6 — Besuchsraum · 접견실, 오후 한 시
 
@@ -458,8 +455,8 @@
 **BERZINA:** Die nenne ich beide nicht.
 > 둘 다 밝히지 않아.
 
-**HANNA:** Nenne auch meinen Namen bitte nicht. Der ist halt gerade eine Währung für andere.
-> 내 이름도 쓰지 말아 줘. 지금 내 이름은 남들이 쓰는 화폐나 같아.
+**HANNA:** Nenne auch meinen Namen bitte nicht. Der ist gerade eine Währung für andere.
+> 내 이름도 쓰지 말아 줘. 지금 내 이름은 남들한테 화폐 같은 거야.
 
 **BERZINA:** Nur, dass eine deutsche Staatsangehörige festgehalten wird. Der Druck holt dich schneller raus als jede Eingabe.
 > 독일 국적자가 억류됐다고만 쓸게. 그 압력이 어떤 청원보다 빨리 널 꺼내 줘.
@@ -535,8 +532,8 @@
 **REUTER:** Frau Becker spricht mit ihrer Verteidigerin. Wir klären in Berlin, wer die Herausgabe genehmigt und ob eine Zusatzvereinbarung nötig ist.
 > 베커 씨는 변호인과 협의하고, 저희는 베를린에서 제출 승인자와 부속 합의 필요성을 확인합니다.
 
-**KOWAL:** Bis morgen um neun. Danach entscheidet ohnehin der Haftrichter, und ich mache keine Zusage, die ich nicht halten kann.
-> 내일 아홉 시까지입니다. 그 뒤엔 어차피 영장 판사가 결정하고, 지킬 수 없는 약속은 하지 않습니다.
+**KOWAL:** Bis morgen um neun. Danach geht die Sache ohnehin an den Haftrichter, und ich mache keine Zusage, die ich nicht halten kann.
+> 내일 아홉 시까지입니다. 그 뒤엔 어차피 사건이 영장 판사에게 넘어가고, 지킬 수 없는 약속은 하지 않습니다.
 
 ## Szene 8 — Besuchsraum · 접견실, 오후 다섯 시
 
@@ -585,10 +582,10 @@
 **PETRAUSKAITE:** Das müssen wir wissen, bevor wir etwas versprechen. Haben Sie denn eine Idee?
 > 약속하기 전에 알아야 합니다. 짚이는 곳이 있나요?
 
-**HANNA:** Ja, alles ging täglich auf einen gesicherten Server. Ohne Zugangsberechtigung komme ich nicht ran, die Daten habe ich nicht dabei.
+**HANNA:** Ja, alles ging täglich auf einen gesicherten Server. Ohne Zugangsberechtigung komme ich nicht ran, die Zugangsdaten habe ich nicht dabei.
 > 네, 전부 매일 보안 서버로 갔어요. 접근 권한이 없으면 못 들어가고, 접속 정보도 없어요.
 
-## Szene 9 — Besprechungszimmer des Konsulats · 영사관 회의실, 저녁 일곱 시
+## Szene 9 — Besuchsraum · 접견실, 저녁 일곱 시
 
 **REUTER:** Ich habe ein inoffizielles Merkblatt vorbereitet, falls das Gericht Sie morgen freilässt. Es fasst zusammen, was man beachten sollte.
 > 법원이 내일 석방한다면 쓰실 비공식 안내문을 만들었습니다. 유의할 점을 정리했어요.
@@ -664,7 +661,7 @@
 **HANNA:** Ilze, hier ist Hanna. Mit meiner Anwältin habe ich gesprochen, also hör zu.
 > Ilze, 나 한나야. 변호사와 이야기했으니 들어 봐.
 
-**BERZINA:** Ich höre. Mein Redakteur sitzt schon neben mir und trommelt halt auf den Tisch.
+**BERZINA:** Ich höre. Mein Chefredakteur sitzt schon neben mir und trommelt auf den Tisch.
 > 듣고 있어. 편집장이 벌써 옆에서 책상을 두드리고 있어.
 
 **HANNA:** Veröffentliche die Kartei und die Lücke im Archiv, aber lass die Festnahme weg.
@@ -741,8 +738,8 @@
 **REUTER:** Ihre Frage gebe ich weiter.
 > 질문은 전하겠습니다.
 
-**HANNA:** Tun Sie das, und bitten Sie sie, die Liste der Berechtigten unauffällig zu besorgen. Wer sie anfordert, fällt in Berlin auf.
-> 그렇게 해 주세요. 권한자 명단을 눈에 띄지 않게 구해 달라고요. 요청하는 사람은 베를린에서 눈에 띄니까요.
+**HANNA:** Tun Sie das, und bitten Sie darum, die Liste der Berechtigten unauffällig zu besorgen. Wer sie anfordert, fällt in Berlin auf.
+> 그렇게 해 주세요. 권한자 명단을 눈에 띄지 않게 구해 달라고 부탁해 주세요. 요청하는 사람은 베를린에서 눈에 띄니까요.
 
 **REUTER:** Ich richte es aus. Schlafen Sie gut, Frau Becker. Morgen wechseln Sie die Unterkunft und nehmen das Prepaid-Gerät mit.
 > 전하겠습니다. 푹 주무세요, 베커 씨. 내일 숙소를 옮기고 선불 기기를 챙기세요.

@@ -18,17 +18,14 @@
 
 ## Szene 1 — Café in der Altstadt · 구시가지 카페, 이른 아침
 
-**BERZINA:** Guten Morgen, Frau Becker. Ich habe gut geschlafen.
-> 좋은 아침이에요, 베커 씨. 저는 잘 잤어요.
-
-**BERZINA:** Das heißt wohl, ich mache mir nicht genug Sorgen. Und Ihre Nacht?
-> 걱정이 부족하다는 뜻이겠죠. 당신 밤은 어땠어요?
+**BERZINA:** Guten Morgen, Frau Becker. Ich habe gut geschlafen. Das heißt wohl, ich mache mir nicht genug Sorgen. Und Ihre Nacht?
+> 좋은 아침이에요, 베커 씨. 저는 잘 잤어요. 걱정이 부족하다는 뜻이겠죠. 베커 씨 밤은 어땠어요?
 
 **HANNA:** Kurz, aber nützlich.
 > 짧았지만 쓸모 있었어요.
 
-**HANNA:** Eigentlich habe ich nur das Gespräch mit Herrn Ozols durchdacht.
-> 사실 오졸스 씨와의 대화를 곱씹었을 뿐이에요.
+**HANNA:** Eigentlich habe ich nur das Gespräch mit Herrn Ozols vorbereitet.
+> 사실 오졸스 씨와 나눌 대화를 준비했을 뿐이에요.
 
 **BERZINA:** Ach so. Und Ihr Plan?
 > 아, 그렇군요. 계획은요?
@@ -54,11 +51,8 @@
 **KELLNERIN:** Gern. Der Kuchen ist übrigens frisch, mit Walnüssen. Mit Sahne oder ohne?
 > 네. 참고로 케이크는 갓 구웠고 호두가 들어갔어요. 크림은 넣을까요, 뺄까요?
 
-**HANNA:** Ohne Sahne, bitte. Der Kuchen ist ja ein Geschenk.
-> 크림은 빼 주세요. 선물이거든요.
-
-**HANNA:** Er verträgt so etwas vielleicht nicht.
-> 그분이 그런 건 못 드실지도 몰라서요.
+**HANNA:** Ohne Sahne, bitte. Der Kuchen ist ja ein Geschenk. Er verträgt so etwas vielleicht nicht.
+> 크림은 빼 주세요. 선물이거든요. 그분이 그런 건 못 드실지도 몰라서요.
 
 **HANNA:** Könnten Sie die Rechnung gleich mitbringen? Wir haben ja nicht viel Zeit.
 > 계산서도 같이 가져다주시겠어요? 시간이 많지 않으니까요.
@@ -66,35 +60,23 @@
 **KELLNERIN:** Klar. Das macht zwölf Euro vierzig. Bar oder Karte?
 > 그럼요. 12.40유로예요. 현금이세요, 카드세요?
 
-**BERZINA:** Moment, das übernehme ich!
-> 잠깐만요, 제가 낼게요!
+**BERZINA:** Moment, das übernehme ich! Ich bin an der Reihe. Das war gestern auf dem Markt so verabredet. Stimmt so.
+> 잠깐만요, 제가 낼게요! 제 차례예요. 어제 시장에서 그렇게 정했잖아요. 잔돈은 됐어요.
 
-**BERZINA:** Ich bin an der Reihe. Das war gestern auf dem Markt so verabredet. Stimmt so.
-> 제 차례예요. 어제 시장에서 그렇게 정했잖아요. 잔돈은 됐어요.
-
-**HANNA:** Na gut, danke.
-> 그럼 고마워요.
-
-**HANNA:** Also, Frau Bērziņa, vor der Fahrt erkläre ich Ihnen mein Vorgehen. Ich werde Herrn Ozols nicht verhören.
-> 자, 베르지냐 씨, 출발 전에 제 방식을 설명할게요. 저는 오졸스 씨를 심문하지 않을 거예요.
+**HANNA:** Na gut, danke. Also, Frau Bērziņa, vor der Fahrt erkläre ich Ihnen mein Vorgehen. Ich werde Herrn Ozols nicht verhören.
+> 그럼 고마워요. 자, 베르지냐 씨, 출발 전에 제 방식을 설명할게요. 저는 오졸스 씨를 심문하지 않을 거예요.
 
 **BERZINA:** Wirklich? Ungewöhnlich für eine Behörde.
 > 정말요? 관청치고는 이례적이네요.
 
-**HANNA:** Bei Vorwürfen wird man eben defensiv.
-> 비난받으면 누구나 방어적이 되거든요.
-
-**HANNA:** Deshalb will ich eben eine offene Frage stellen und mit seinem Beruf beginnen.
-> 그래서 열린 질문을 하고, 그분의 직업 이야기부터 시작하려는 거예요.
+**HANNA:** Bei Vorwürfen wird man eben defensiv. Deshalb will ich eine offene Frage stellen und mit seinem Beruf beginnen.
+> 비난받으면 누구나 방어적이 되거든요. 그래서 열린 질문을 하고, 그분의 직업 이야기부터 시작하려는 거예요.
 
 **BERZINA:** Also nicht: „Warum haben Sie die Kopien versteckt?“
 > 그러니까 "왜 사본을 숨기셨나요?"는 아니라는 거죠?
 
-**HANNA:** Genau. Eher: „Erzählen Sie mir, wie Sie diese Bestände kennengelernt haben.“
-> 맞아요. 오히려 "이 소장분을 어떻게 알게 되셨는지 들려주세요"예요.
-
-**HANNA:** Ein Warum klingt eben nach Anklage.
-> '왜'는 아무래도 고발처럼 들리거든요.
+**HANNA:** Genau. Eher: „Erzählen Sie mir, wie Sie diese Bestände kennengelernt haben.“ Ein Warum klingt eben nach Anklage.
+> 맞아요. 오히려 "이 소장분을 어떻게 알게 되셨는지 들려주세요"예요. '왜'는 아무래도 고발처럼 들리거든요.
 
 **BERZINA:** Und wenn er mal schweigt?
 > 그분이 가끔 입을 다물면요?
@@ -143,8 +125,8 @@
 **HANNA:** Klar. Hier ist mein Reisepass.
 > 그럼요. 여기 제 여권이에요.
 
-**HANNA:** Darf ich fragen, wie es Herrn Ozols geht? Er ist ja erst vor zwei Tagen eingezogen.
-> 오졸스 씨는 어떠신가요? 이틀 전에 입소하셨잖아요.
+**HANNA:** Darf ich fragen, wie es Herrn Ozols geht? Er ist ja erst vor drei Tagen eingezogen.
+> 오졸스 씨는 어떠신가요? 사흘 전에 입소하셨잖아요.
 
 **PFLEGERIN:** Körperlich geht es ihm gut. Nur der Blutdruck ist zu hoch.
 > 건강은 괜찮아요. 혈압만 높아요.
@@ -202,11 +184,8 @@
 **HANNA:** Guten Morgen, Herr Ozols. Hanna Becker.
 > 안녕하세요, 오졸스 씨. 한나 베커예요.
 
-**HANNA:** Der Eindruck täuscht nicht, ich habe die Nacht schon im Zug verbracht, die Hälfte im Speisewagen.
-> 맞게 보셨어요. 밤을 정말 열차에서 보냈고, 절반은 식당칸에 있었어요.
-
-**HANNA:** Übrigens, ich habe Ihnen Honigkuchen mitgebracht.
-> 참, 꿀케이크를 가져왔어요.
+**HANNA:** Der Eindruck täuscht nicht, ich war vorgestern Nacht im Zug und habe den Schlaf noch nicht nachgeholt. Übrigens, ich habe Ihnen Honigkuchen mitgebracht.
+> 맞게 보셨어요. 그저께 밤에 열차에 있었고 아직 잠을 다 못 채웠어요. 참, 꿀케이크를 가져왔어요.
 
 **OZOLS:** Honigkuchen? Da hat jemand ja eine bedenkliche Vorstellung von mir.
 > 꿀케이크요? 누군가 저를 꽤 우려스럽게 생각하는군요.
@@ -215,10 +194,10 @@
 > 어서 앉으세요. 신문은 어차피 위장용으로 놓아 둔 거예요.
 
 **HANNA:** Ich will Ihnen ja nichts vorspielen. Ich möchte Sie nur kennenlernen.
-> 연기하려는 게 아니에요. 그저 당신을 알고 싶어요.
+> 연기하려는 게 아니에요. 그저 오졸스 씨를 알고 싶어요.
 
-**HANNA:** Sie bestimmen, wie viel Sie erzählen. Ist eine Frage zu viel, sagen Sie es halt.
-> 얼마나 이야기할지는 당신이 정하세요. 질문이 버거우면 그냥 말씀하세요.
+**HANNA:** Sie bestimmen, wie viel Sie erzählen. Ist eine Frage zu viel, sagen Sie es einfach.
+> 얼마나 이야기할지는 오졸스 씨가 정하세요. 질문이 버거우면 그냥 말씀하세요.
 
 **OZOLS:** Ein höflicher Anfang. Ich war über dreißig Jahre Archivar und misstraue höflichen Anfängen.
 > 정중한 시작이네요. 30년 넘게 아키비스트였고, 정중한 시작은 의심해요.
@@ -235,7 +214,7 @@
 **OZOLS:** Ich bin mit Papier aufgewachsen.
 > 저는 종이와 함께 자랐어요.
 
-**OZOLS:** Mein Vater war Buchbinder. Als Kind dachte ich eben, jedes Buch sei ein kleines Haus, in dem jemand wohnt.
+**OZOLS:** Mein Vater war Buchbinder. Als Kind dachte ich, jedes Buch sei ein kleines Haus, in dem jemand wohnt.
 > 아버지가 제본공이셨어요. 어릴 땐 책 한 권이 누군가 사는 작은 집이라고 생각했죠.
 
 **HANNA:** Oh, wie schön! Ein kleines Haus, in dem jemand wohnt.
@@ -256,20 +235,14 @@
 **OZOLS:** Sie fragen ruhig, aber Sie schweigen ja sehr geschickt. Das tut man nicht, wenn man nur freundlich sein will.
 > 침착하게 묻고 능숙하게 침묵하시네요. 그냥 친절하려는 사람은 그러지 않아요.
 
-**HANNA:** Dann haben Sie mich ja durchschaut. Menschen erzählen viel mehr, wenn man ihnen Zeit lässt.
-> 간파하셨네요. 시간을 주면 사람들은 훨씬 많이 이야기해요.
-
-**HANNA:** Aber ich zwinge Sie doch zu nichts.
-> 하지만 아무것도 강요하지 않잖아요.
+**HANNA:** Dann haben Sie mich ja durchschaut. Menschen erzählen viel mehr, wenn man ihnen Zeit lässt. Aber ich zwinge Sie doch zu nichts.
+> 간파하셨네요. 시간을 주면 사람들은 훨씬 많이 이야기해요. 하지만 아무것도 강요하지 않잖아요.
 
 **OZOLS:** Dass Sie das zugeben, rechne ich Ihnen an. Nehmen Sie doch ein Stück Kuchen, sonst misstraue ich dem Geschenk.
 > 그걸 인정하시니 높이 사요. 케이크 한 조각 드세요, 아니면 선물을 의심하게 되니까요.
 
-**HANNA:** Dann gern. Schmeckt wirklich nach Honig.
-> 그럼 기꺼이요. 정말 꿀 맛이 나네요.
-
-**HANNA:** Na ja, ich habe Ihren Aufsatz von 2019 gelesen, über die Verantwortung von Archiven.
-> 사실 2019년에 쓰신 기록원의 책임에 관한 글을 읽었어요.
+**HANNA:** Dann gern. Schmeckt wirklich nach Honig. Ich habe Ihren Aufsatz von 2019 gelesen, über die Verantwortung von Archiven.
+> 그럼 기꺼이요. 정말 꿀 맛이 나네요. 사실 2019년에 쓰신 기록원의 책임에 관한 글을 읽었어요.
 
 **OZOLS:** Ach, dieser Aufsatz. Der hat mir mehr Ärger eingebracht als eine Kündigung.
 > 아, 그 논문요. 해고보다 더한 곤란을 안겼죠.
@@ -284,7 +257,7 @@
 > 누가 그런 말을 했죠? 브론스카 박사겠군요, 짐작이 가요.
 
 **HANNA:** Wir haben nur über Fachliches geschrieben. Sie hält große Stücke auf Sie und hat sich wohl all die Jahre Sorgen gemacht.
-> 전문적인 이야기만 주고받았어요. 박사님은 당신을 높이 평가하고, 그동안 내내 걱정하셨던 것 같아요.
+> 전문적인 이야기만 주고받았어요. 박사님은 오졸스 씨를 높이 평가하고, 그동안 내내 걱정하셨던 것 같아요.
 
 **OZOLS:** Sorgen sind die Währung der Archivare. Sagen Sie ihr, ich esse Kartoffeln und keine Papiere.
 > 걱정은 아키비스트들의 통화죠. 저는 감자를 먹고 서류는 안 먹는다고 전해 주세요.
@@ -300,8 +273,8 @@
 **SCHWESTER:** Dazu den Überweisungsschein. Und Ihr Name?
 > 의뢰서도요. 그리고 성함은요?
 
-**OZOLS:** Also: Jānis Ozols, mit Punkt über dem J, ob Sie es glauben oder nicht.
-> 야니스 오졸스예요, J 위에 점이 있는. 믿기 어렵겠지만요.
+**OZOLS:** Also: Jānis Ozols, mit Strich über dem a, ob Sie es glauben oder nicht.
+> 야니스 오졸스예요, a 위에 가로선이 있는. 믿기 어렵겠지만요.
 
 **OZOLS:** Mein Termin ist um vierzehn Uhr dreißig, beim Hausarzt, wegen des Blutdrucks.
 > 예약은 14시 30분이고, 혈압 때문에 주치의에게 가요.
@@ -324,11 +297,8 @@
 **HANNA:** Ach so, verstehe.
 > 아, 그렇군요.
 
-**OZOLS:** Ich sitze eigentlich lieber ein bisschen länger hier, als die Fahrt noch einmal zu machen.
-> 이 길을 한 번 더 오느니 조금 더 앉아 있는 쪽이 나아요.
-
-**OZOLS:** Aber ich halte Sie ja auf.
-> 그런데 제가 붙잡고 있잖아요.
+**OZOLS:** Ich sitze eigentlich lieber ein bisschen länger hier, als die Fahrt noch einmal zu machen. Aber ich halte Sie ja auf.
+> 이 길을 한 번 더 오느니 조금 더 앉아 있는 쪽이 나아요. 그런데 제가 붙잡고 있잖아요.
 
 **HANNA:** Sie halten mich nicht auf.
 > 붙잡으시는 게 아니에요.
@@ -387,19 +357,16 @@
 > 오늘 질문을 많이 하셨지만 고발하는 건 하나도 없었어요. 일부러인가요?
 
 **HANNA:** Ja, das ist Absicht. Ich weiß ungefähr, was Sie getan haben und was man Ihnen angetan hat.
-> 네, 일부러예요. 당신이 뭘 했고 무슨 일을 겪었는지는 대략 알아요.
+> 네, 일부러예요. 오졸스 씨가 뭘 했고 무슨 일을 겪었는지는 대략 알아요.
 
 **HANNA:** Was ich nicht weiß, ist, was es für Sie bedeutet hat. Das macht mich neugierig.
-> 모르는 건 그게 당신에게 어떤 의미였느냐예요. 그게 궁금해요.
+> 모르는 건 그게 오졸스 씨에게 어떤 의미였느냐예요. 그게 궁금해요.
 
 **OZOLS:** Eine große Frage für ein Wartezimmer. Na gut: 2013 hat man mir eine neue Abteilung vorgesetzt, „Bestandsschutz“.
 > 대기실에서 하기엔 큰 질문이네요. 좋아요. 2013년에 '소장분 보호'라는 새 부서가 제 위에 놓였어요.
 
-**OZOLS:** Ich sollte Anfragen zu Akten aus der Besatzungszeit mit einer festen Formel beantworten.
-> 점령기 문서에 대한 문의에는 정해진 문구로 답해야 했어요.
-
-**OZOLS:** „Zu Ihrer Anfrage liegen keine Unterlagen vor.“
-> "귀하의 문의와 관련된 서류는 보유하고 있지 않습니다."
+**OZOLS:** Ich sollte Anfragen zu Akten aus der Besatzungszeit mit einer festen Formel beantworten. „Zu Ihrer Anfrage liegen keine Unterlagen vor.“
+> 점령기 문서에 대한 문의에는 정해진 문구로 답해야 했어요. "귀하의 문의와 관련된 서류는 보유하고 있지 않습니다."
 
 **HANNA:** Wenn ich Sie richtig verstehe, haben Sie diese Briefe geschrieben.
 > 제가 제대로 이해했다면, 그 편지들을 쓰셨군요.
@@ -416,8 +383,8 @@
 **HANNA:** Und dann haben Sie aufgehört?
 > 그리고 그만두셨나요?
 
-**OZOLS:** Nein, ich bin gegangen worden. Aber vorher hatte ich schon angefangen zu kopieren.
-> 아뇨, 쫓겨났어요. 하지만 그 전에 이미 복사를 시작했죠.
+**OZOLS:** Nein, erst vor drei Jahren hat man mich in den Ruhestand geschickt, zu früh. Aber vorher hatte ich schon angefangen zu kopieren.
+> 아뇨, 3년 전에야 저를 일찍 퇴직시켰어요. 하지만 그 전에 이미 복사를 시작했죠.
 
 **OZOLS:** Nicht alles, das ging nicht. Das Kopiergerät im Keller hat bei der Hälfte der Blätter die Ränder abgeschnitten.
 > 전부는 못 했어요. 지하 복사기가 장 절반의 가장자리를 잘라 냈거든요.
@@ -425,8 +392,8 @@
 **HANNA:** Ach, deshalb kann man bei manchen Blättern die Seitenzahl nicht lesen.
 > 그래서 어떤 장은 쪽번호를 읽을 수 없군요.
 
-**OZOLS:** Genau. Der Rest liegt in Kartons in einem Keller, dessen Schloss man gestern ausgewechselt hat.
-> 맞아요. 나머지는 지하실 상자에 있는데, 그 자물쇠를 어제 바꿨어요.
+**OZOLS:** Genau. Der Rest liegt in Kartons in einem Keller, dessen Schloss man vor drei Tagen ausgewechselt hat.
+> 맞아요. 나머지는 지하실 상자에 있는데, 그 자물쇠를 사흘 전에 바꿨어요.
 
 **HANNA:** Darf ich fragen, was Ihnen am schwersten gefallen ist?
 > 무엇이 가장 힘드셨는지 여쭤봐도 될까요?
@@ -455,11 +422,8 @@
 **OZOLS:** Ihre Tochter war bei der Beerdigung, und ich habe mich nicht hingewagt. Das meine ich eben mit „nicht ruhig schlafen“.
 > 따님이 장례식에 있었는데 저는 감히 못 갔어요. 편히 못 잔다는 건 그런 뜻이에요.
 
-**HANNA:** Ich glaube Ihnen, ehrlich.
-> 진심으로 믿어요.
-
-**HANNA:** Dass Sie dieses Blatt nicht herausgeben durften, macht Sie nicht zu dem, der es entfernt hat. Sie sind derjenige, der kopiert hat.
-> 그 장을 내줄 수 없었다고 당신이 그걸 없앤 사람이 되진 않아요. 당신은 복사한 사람이에요.
+**HANNA:** Ich glaube Ihnen, ehrlich. Dass Sie dieses Blatt nicht herausgeben durften, macht Sie nicht zu dem, der es entfernt hat. Sie sind derjenige, der kopiert hat.
+> 진심으로 믿어요. 그 장을 내줄 수 없었다고 오졸스 씨가 그걸 없앤 사람이 되진 않아요. 오졸스 씨는 복사한 사람이에요.
 
 **OZOLS:** Danke. Das hat lange keiner gesagt.
 > 고맙습니다. 오랫동안 아무도 말해 주지 않았어요.
@@ -467,11 +431,8 @@
 **OZOLS:** Sie fragen nicht nach den Kopien.
 > 사본에 대해선 안 물으시네요.
 
-**HANNA:** Ja, ich warte. Sie entscheiden, wann Sie mir vertrauen. Bis dahin höre ich zu.
-> 네, 기다려요. 언제 저를 믿을지는 당신이 정하세요. 그때까지는 들을게요.
-
-**HANNA:** So lässt sich eben Vertrauen aufbauen.
-> 그렇게 신뢰를 쌓는 거죠.
+**HANNA:** Ja, ich warte. Sie entscheiden, wann Sie mir vertrauen. Bis dahin höre ich zu. So lässt sich eben Vertrauen aufbauen.
+> 네, 기다려요. 언제 저를 믿을지는 오졸스 씨가 정하세요. 그때까지는 들을게요. 그렇게 신뢰를 쌓는 거죠.
 
 **OZOLS:** Dann erzähle ich Ihnen mal etwas anderes. Ich habe Familien kennengelernt, deren Anfragen ich abgewiesen habe.
 > 그럼 다른 이야기를 할게요. 제가 문의를 거절한 가족들을 알게 됐어요.
@@ -571,11 +532,8 @@
 **OZOLS:** Anna war die Schwester jener Frau, die mich damals um den Namen ihres Bruders gebeten hat.
 > 안나는 그때 제게 오빠의 이름을 물은 그분의 언니예요.
 
-**BERZINA:** Anna Zālīte? Dann ist das ja die Familie, die ich damals in meinem Artikel nicht nennen durfte.
-> 안나 잘리테요? 제가 그때 기사에서 이름을 밝히지 못한 가족이네요.
-
-**BERZINA:** Ich habe ihre Enkelin kennengelernt.
-> 그 손녀를 만난 적이 있어요.
+**BERZINA:** Anna Zālīte? Dann ist das ja die Familie, die ich damals in meinem Artikel nicht nennen durfte. Ich habe ihre Enkelin kennengelernt.
+> 안나 잘리테요? 제가 그때 기사에서 이름을 밝히지 못한 가족이네요. 그 손녀를 만난 적이 있어요.
 
 **HANNA:** Aufschreiben werde ich sie nicht, solange Sie es nicht erlauben.
 > 허락하시기 전에는 적지 않을게요.
@@ -589,11 +547,11 @@
 **OZOLS:** Und Sie, Frau Becker? Haben Sie denn einen Namen für mich? Ein bisschen Gegenseitigkeit wäre schön.
 > 베커 씨는요? 제게 말할 이름이 있나요? 상호성이 조금은 있어야죠.
 
-**HANNA:** Na ja: Eberhard Vollmer, Verwaltungsrat, mein Großvater. Er hat Namen wie diese mit einem Haken versehen.
-> 에버하르트 폴머, 행정참사관, 제 외조부예요. 이런 이름들에 체크 표시를 한 사람이죠.
+**HANNA:** Einen, ja: Eberhard Vollmer, Verwaltungsrat, mein Großvater. Er hat Namen wie diese mit einem Haken versehen.
+> 있어요. 에버하르트 폴머, 행정참사관, 제 외조부예요. 이런 이름들에 체크 표시를 한 사람이죠.
 
 **HANNA:** Ich sage es, damit Sie mir nichts anvertrauen, ohne dass ich mich zuerst offenbart habe.
-> 제가 먼저 밝히지 않고 당신의 비밀을 받고 싶지 않아서요.
+> 제가 먼저 밝히지 않고 오졸스 씨의 비밀을 받고 싶지 않아서요.
 
 **OZOLS:** Vollmer. Ach, ich kenne das Zeichen: ein rundes V und ein kleiner Haken, auf Dutzenden Blättern.
 > 폴머. 그 표시를 알아요. 둥근 V에 작은 체크 표시, 수십 장에 있었죠.
@@ -618,11 +576,8 @@
 
 ## Szene 7 — Ozols' Zimmer, gegen Ende des Besuchs · 오졸스의 방, 방문이 끝날 무렵
 
-**PFLEGERIN:** Entschuldigung, ich bringe Tee.
-> 실례합니다, 차를 가져왔어요.
-
-**PFLEGERIN:** Ich wollte nicht stören, Herr Ozols. Aber es ist doch gleich Abendessen, und Ihre Tabletten fehlen noch.
-> 방해하려던 건 아니에요, 오졸스 씨. 그런데 곧 저녁이고 약을 아직 안 드셨잖아요.
+**PFLEGERIN:** Entschuldigung, ich bringe Tee. Ich wollte nicht stören, Herr Ozols. Aber es ist doch gleich Abendessen, und Ihre Tabletten fehlen noch.
+> 실례합니다, 차를 가져왔어요. 방해하려던 건 아니에요, 오졸스 씨. 그런데 곧 저녁이고 약을 아직 안 드셨잖아요.
 
 **OZOLS:** Danke, ich nehme sie gleich.
 > 고마워요, 곧 먹을게요.
@@ -630,7 +585,7 @@
 **OZOLS:** Stellen Sie den Tee dorthin, und sagen Sie in der Küche, ich habe heute ausnahmsweise Besuch zum Essen, falls die Damen bleiben wollen.
 > 차는 저기 놓아 주시고, 부엌에는 오늘 예외적으로 손님과 식사한다고 전해 주세요, 두 분이 계시고 싶다면요.
 
-**BERZINA:** Könnten Sie uns mal sagen, wann der Bus nach Mežaparks zurück in die Stadt fährt?
+**BERZINA:** Könnten Sie uns mal sagen, wann der Bus von Mežaparks in die Stadt fährt?
 > 메자파르크스에서 시내로 가는 버스가 몇 시인지 알려 주시겠어요?
 
 **PFLEGERIN:** Alle zwanzig Minuten, vor dem Tor.
@@ -654,8 +609,8 @@
 **HANNA:** Oh, das ist mehr, als ich zu hoffen gewagt habe. Darf ich fragen, warum Sie mir vertrauen?
 > 감히 바라던 것보다 많네요. 왜 저를 믿으시는지 여쭤봐도 될까요?
 
-**OZOLS:** Weil Sie keine einzige Frage gestellt haben, auf die ich mit Ja oder Nein hätte antworten können.
-> 예, 아니오로 답할 수 있는 질문을 단 하나도 하지 않으셨으니까요.
+**OZOLS:** Weil Sie keine einzige Frage gestellt haben, bei der ich mich hätte verteidigen müssen.
+> 제가 방어해야 하는 질문을 단 하나도 하지 않으셨으니까요.
 
 **OZOLS:** Wer so fragt, will nicht gewinnen, sondern wissen. Hier, im Schrank, unter den Hemden.
 > 그렇게 묻는 사람은 이기려는 게 아니라 알려는 거죠. 여기, 장롱 안 셔츠 밑에 있어요.
@@ -666,7 +621,7 @@
 **HANNA:** Ein „Warum“ klingt nach Rechtfertigung.
 > '왜'는 변명을 요구하는 것처럼 들려요.
 
-**HANNA:** Eben: „Wie war das für Sie?“ öffnet eine Tür. „Warum haben Sie das getan?“ stellt jemanden davor.
+**HANNA:** „Wie war das für Sie?“ öffnet eine Tür. „Warum haben Sie das getan?“ stellt jemanden davor.
 > "그건 당신에게 어땠나요?"는 문을 열고, "왜 그렇게 하셨나요?"는 사람을 문 앞에 세워요.
 
 **BERZINA:** Aha, ein Umschlag. Fest zugeklebt, ohne Absender.
@@ -701,8 +656,8 @@
 
 ## Szene 8 — Haltestelle vor dem Zentrum · 요양 센터 앞 정류장, 저녁
 
-**BERZINA:** Das war echt das bemerkenswerteste Gespräch, das ich je mit ihm geführt habe.
-> 그와 나눈 대화 중 가장 놀라웠어요.
+**BERZINA:** Das war echt das bemerkenswerteste Gespräch, das ich je bei ihm miterlebt habe.
+> 그분 곁에서 본 대화 중 가장 놀라웠어요.
 
 **BERZINA:** Und ich kenne ihn schon seit acht Jahren. Wie haben Sie das gemacht?
 > 8년이나 알아 왔는데요. 어떻게 하신 거죠?
@@ -713,23 +668,14 @@
 **HANNA:** Ich habe Fragen gestellt, die er nicht abwehren musste. Und nichts beschönigt, weder bei ihm noch bei mir.
 > 그분이 막을 필요 없는 질문을 했고, 그분에 대해서도 저에 대해서도 아무것도 미화하지 않았어요.
 
-**BERZINA:** Sie haben zum ersten Mal den Namen Ihres Großvaters genannt, vor einem Mann, der ihn kannte.
-> 처음으로 외조부의 이름을, 그를 알던 사람 앞에서 말씀하셨어요.
-
-**BERZINA:** Hatten Sie Angst?
-> 무섭지 않았어요?
+**BERZINA:** Sie haben zum ersten Mal den Namen Ihres Großvaters genannt, vor einem Mann, der ihn kannte. Hatten Sie Angst?
+> 처음으로 외조부의 이름을, 그를 알던 사람 앞에서 말씀하셨어요. 무섭지 않았어요?
 
 **HANNA:** Ein bisschen mehr als sonst, ja. Aber meine Familie ist keine Privatsache mehr, wenn ich diese Arbeit ernst nehme.
 > 평소보다 조금 더요. 하지만 이 일을 진지하게 하면 가족은 더는 사적인 문제가 아니에요.
 
-**BERZINA:** Das höre ich in Interviews selten. Wenn Sie Hilfe brauchen, ich kann auch zuhören.
-> 인터뷰에서는 좀처럼 못 듣는 말이에요. 도움이 필요하면, 저도 들을 줄 알아요.
-
-**BERZINA:** Ich bin nicht nur Journalistin.
-> 저는 기자만은 아니에요.
-
-**HANNA:** Mehr als bei einem Verhör, ehrlich gesagt.
-> 솔직히 심문 때보다 더요.
+**BERZINA:** Das höre ich in Interviews selten. Wenn Sie Hilfe brauchen, ich kann auch zuhören. Ich bin nicht nur Journalistin.
+> 인터뷰에서는 좀처럼 못 듣는 말이에요. 도움이 필요하면, 저도 들을 줄 알아요. 저는 기자만은 아니에요.
 
 **HANNA:** Ein Zeuge erzählt eben nur dann Dinge, die er nie jemandem erzählt hat, wenn auch das Gegenüber etwas riskiert.
 > 증인은 상대도 뭔가를 걸었다고 느낄 때에만 아무에게도 안 한 이야기를 해요.
@@ -737,11 +683,8 @@
 **BERZINA:** Ich muss wohl lernen, das Schweigen auszuhalten. Ich frage zu schnell und fasse zu früh zusammen.
 > 저도 침묵을 견디는 법을 배워야겠어요. 너무 빨리 묻고 너무 일찍 요약해요.
 
-**HANNA:** Zusammenfassen ja, aber erst am Ende.
-> 요약도 좋지만 마지막에 하는 거예요.
-
-**HANNA:** Dann sagt man halt: „Wenn ich Sie richtig verstehe, haben Sie jahrelang kopiert und gewartet.“
-> 그럴 땐 "제가 제대로 이해했다면, 몇 해 동안 복사하며 기다리신 거죠"라고 해요.
+**HANNA:** Zusammenfassen ja, aber erst am Ende. Dann sagt man zum Beispiel: „Wenn ich Sie richtig verstehe, haben Sie jahrelang kopiert und gewartet.“
+> 요약도 좋지만 마지막에 하는 거예요. 그럴 땐 "제가 제대로 이해했다면, 몇 해 동안 복사하며 기다리신 거죠"라고 해요.
 
 **BERZINA:** Dann fühlt er sich gehört?
 > 그러면 자기 말이 들렸다고 느끼겠네요?
@@ -767,8 +710,8 @@
 **HANNA:** Ich nehme heute Abend den letzten Bus, dann bin ich morgen früh dort.
 > 오늘 밤 마지막 버스를 탈 거예요. 그러면 내일 아침에 도착해요.
 
-**HANNA:** Den Umschlag trage ich am Körper, nicht im Koffer, und ich öffne ihn erst im Zug, klar.
-> 봉투는 가방이 아니라 몸에 지니고, 열차에서야 열겠어요.
+**HANNA:** Den Umschlag trage ich am Körper, nicht im Koffer, und ich öffne ihn erst im Bus.
+> 봉투는 가방이 아니라 몸에 지니고, 버스에서야 열겠어요.
 
 **BERZINA:** Seien Sie vorsichtig, Frau Becker.
 > 조심하세요, 베커 씨.
@@ -776,11 +719,8 @@
 **BERZINA:** Wer das Schloss ausgetauscht hat, hat wohl auch jemanden, der nachsieht, wer Herrn Ozols besucht.
 > 자물쇠를 바꾼 사람이라면 누가 오졸스 씨를 찾아오는지 살필 사람도 뒀을 거예요.
 
-**HANNA:** Ja, das nehme ich an. Danke für den Fisch, den Kuchen, die Fahrt und das Vertrauen.
-> 저도 그렇게 생각해요. 생선, 케이크, 동행, 신뢰, 다 고마워요.
-
-**HANNA:** Ich melde mich aus Vilnius.
-> 빌뉴스에서 연락할게요.
+**HANNA:** Ja, das nehme ich an. Danke für den Kaffee, die Begleitung und das Vertrauen. Ich melde mich aus Vilnius.
+> 저도 그렇게 생각해요. 커피, 동행, 신뢰, 다 고마워요. 빌뉴스에서 연락할게요.
 
 ## Schlüsselausdrücke (핵심 표현)
 

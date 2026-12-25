@@ -53,8 +53,8 @@
 **REHM:** An der Theke links gibt es alles. Sag dem Kellner, die Rechnung geht auf unser Zimmerkonto.
 > 왼쪽 카운터에 다 있어. 계산은 우리 객실 계정에 달라고 말해.
 
-**HANNA:** Na prima, danke.
-> 잘됐네요, 고마워요.
+**HANNA:** Na ja, nett von Ihnen.
+> 뭐, 친절하시네요.
 
 **HANNA:** Danke, aber meinen Kaffee zahle ich lieber selbst.
 > 감사하지만 제 커피는 제가 낼게요.
@@ -62,8 +62,8 @@
 **HANNA:** Bei Reisekosten bin ich halt penibel. Das gehört zu meinem Beruf.
 > 출장비엔 제가 좀 까다로워서요. 직업이거든요.
 
-**REHM:** Aber lass dir Zeit.
-> 하지만 천천히 와.
+**REHM:** Wie du willst. Aber lass dir Zeit.
+> 좋을 대로 해. 하지만 천천히 와.
 
 **HANNA:** Ein Cappuccino, bitte, mit wenig Milchschaum.
 > 카푸치노 한 잔 부탁드려요, 우유 거품은 조금만요.
@@ -145,17 +145,17 @@
 **REHM:** Na ja, Anlage 7 wurde neu gesetzt. Die Tabelle war verrutscht.
 > 글쎄, Anlage 7은 다시 편집했어. 표가 틀어져 있었거든.
 
-**HANNA:** Moment, wie meinst du das?
+**HANNA:** Moment, wie meinen Sie das?
 > 잠깐, 무슨 뜻이에요?
 
-**HANNA:** Moment, neu gesetzt heißt doch, dass jemand den Text berührt hat.
-> 잠깐만요, 다시 편집했다는 건 누군가 텍스트를 건드렸다는 거잖아요.
+**HANNA:** Aber neu gesetzt heißt doch, dass jemand den Text berührt hat.
+> 하지만 다시 편집했다는 건 누군가 텍스트를 건드렸다는 거잖아요.
 
 **HANNA:** Das muss ich im Prüfvermerk festhalten, schon aus Gewohnheit.
 > 그건 습관상 검토 메모에 기록해 둬야 해요.
 
 **REHM:** Neu gesetzt heißt gar nichts! Der Junge hat nur ein Layout gerade gerückt.
-> 새로 조판했다는 건 아무 의미 없어! 이 애는 레이아웃만 바로잡았을 뿐이야.
+> 새로 조판했다는 건 아무 의미 없어! 그 친구는 레이아웃만 바로잡았을 뿐이야.
 
 **HANNA:** Na gut, das prüfe ich eben.
 > 좋아요, 그건 제가 확인하죠.
@@ -178,8 +178,8 @@
 **HANNA:** Keine Sorge, ich bin rechtzeitig fertig. Eine Sache noch.
 > 걱정 마세요, 제시간에 끝낼게요. 하나만 더요.
 
-**REHM:** Na dann, gut so.
-> 그럼 됐어, 좋아.
+**REHM:** Was denn noch?
+> 또 뭔데?
 
 **HANNA:** Dürfte ich den Stick nach dem Gegenlesen vernichten, statt ihn zurückzugeben?
 > 대조해서 읽은 뒤에 메모리를 돌려주지 않고 폐기해도 될까요?
@@ -202,19 +202,19 @@
 > 어제 저녁 3판과 오늘 아침 최종본이야. 암호화해서 둘 다 보낼게.
 
 **YUSUF:** Ich sehe sie schon, beide kommen an. Moment, ich öffne noch nichts.
-> 벌써 보여, 둘 다 도착하고 있어. 잠깐, 아직 아무것도 안 열게.
+> 벌써 보여요, 둘 다 도착하고 있어요. 잠깐, 아직 아무것도 안 열게요.
 
 **HANNA:** Gut, ich warte mal ab.
 > 좋아, 기다릴게.
 
 **YUSUF:** Erst berechne ich die Prüfsumme der unveränderten Dateien.
-> 먼저 변경되지 않은 파일의 체크섬부터 계산할게.
+> 먼저 변경되지 않은 파일의 체크섬부터 계산할게요.
 
 **HANNA:** Wozu genau? Ist das nicht Routine?
 > 정확히 뭐 때문에? 그냥 일상 절차 아니야?
 
 **YUSUF:** Doch, aber so können wir später beweisen, dass wir nichts verfälscht haben.
-> 맞아, 하지만 그래야 나중에 우리가 아무것도 조작하지 않았다는 걸 증명할 수 있어.
+> 맞아요, 하지만 그래야 나중에 우리가 아무것도 조작하지 않았다는 걸 증명할 수 있어요.
 
 **HANNA:** Genau, die Beweiskette muss lückenlos sein.
 > 맞아, 증거 연속성은 빈틈없어야 해.
@@ -222,95 +222,95 @@
 **HANNA:** Und wann ich die Dateien kopiert habe.
 > 파일을 언제 복사했는지도.
 
-**YUSUF:** Gut, dass du das gemacht hast. Ich notiere im Protokoll, mit welchem Programm ich rechne.
-> 잘했어. 나도 어떤 프로그램으로 계산했는지 기록서에 적어 둘게.
+**YUSUF:** Gut, dass du daran denkst. Ich notiere im Protokoll, mit welchem Programm ich rechne.
+> 잘 챙겼어요. 나도 어떤 프로그램으로 계산했는지 기록서에 적어 둘게요.
 
 **YUSUF:** Eben. So, hier ist der Hashwert der Version 3, SHA-256.
-> 바로 그거야. 자, 3판의 해시값이야, SHA-256.
+> 바로 그거예요. 자, 3판의 해시값이에요, SHA-256.
 
 **YUSUF:** Er beginnt mit 4f2a und endet mit c91e.
-> 4f2a로 시작해서 c91e로 끝나.
+> 4f2a로 시작해서 c91e로 끝나요.
 
 **YUSUF:** Die Endfassung beginnt mit 9b07 und endet mit 2d53.
-> 최종본은 9b07로 시작해서 2d53으로 끝나.
+> 최종본은 9b07로 시작해서 2d53으로 끝나요.
 
 **HANNA:** Dann sind die Dateien nicht identisch. Das war zu erwarten, wegen des neuen Deckblatts.
 > 그럼 두 파일은 동일하지 않네. 새 표지 때문에 예상했던 일이야.
 
 **YUSUF:** Ein Hash sagt nur, dass sich irgendetwas geändert hat, nicht was.
-> 해시는 뭔가 바뀌었다는 것만 알려 주고, 무엇인지는 몰라.
+> 해시는 뭔가 바뀌었다는 것만 알려 주고, 무엇인지는 몰라요.
 
 **YUSUF:** Deshalb vergleiche ich den Text Seite für Seite und lese dann die Metadaten aus.
-> 그래서 텍스트를 쪽별로 비교하고 그다음에 메타데이터를 읽어 볼게.
+> 그래서 텍스트를 쪽별로 비교하고 그다음에 메타데이터를 읽어 볼게요.
 
 **HANNA:** Welche Metadaten denn? Autor und Änderungsdatum kenne ich.
 > 어떤 메타데이터? 작성자랑 수정 날짜는 아는데.
 
 **YUSUF:** Auch das Programm, die Versionsnummer und den Benutzernamen der letzten Speicherung. Dazu die Bearbeitungszeit.
-> 사용된 프로그램, 버전 번호, 마지막 저장 사용자 이름도 있어. 편집 시간도.
+> 사용된 프로그램, 버전 번호, 마지막 저장 사용자 이름도 있어요. 편집 시간도요.
 
 **YUSUF:** In Word-Dateien steckt oft ein Änderungsverlauf, den viele vergessen zu löschen.
-> 워드 파일엔 변경 이력이 남아 있는 경우가 많은데, 지우는 걸 잊는 사람이 많아.
+> 워드 파일엔 변경 이력이 남아 있는 경우가 많은데, 지우는 걸 잊는 사람이 많아요.
 
 **HANNA:** Und bei PDF? Die Mappe ist als PDF auf dem Stick. Ich dachte, da ist alles eingefroren.
 > PDF는? 자료철이 메모리에 PDF로 있는데, 거기선 다 고정된 줄 알았어.
 
 **YUSUF:** Nur, wenn man es richtig exportiert. Bei diesem steht im Feld Ersteller noch das Originaldokument.
-> 제대로 내보냈을 때만 그래. 이 파일은 작성자 필드에 원본 문서가 아직 남아 있어.
+> 제대로 내보냈을 때만 그래요. 이 파일은 작성자 필드에 원본 문서가 아직 남아 있어요.
 
 **YUSUF:** Das hilft uns.
-> 그게 우리한테 도움이 돼.
+> 그게 우리한테 도움이 돼요.
 
 **HANNA:** Dann sag mir, was du siehst. Ich schreibe mit und notiere die Zeitstempel in deiner und in meiner Zeitzone.
 > 그럼 뭐가 보이는지 말해 줘. 내가 받아 적으면서 타임스탬프를 네 시간대와 내 시간대로 기록할게.
 
 **YUSUF:** Die Version 3 wurde gestern um 21.40 Uhr deutscher Zeit erstellt. Autor ist Kesslers Assistentin.
-> 3판은 어제 독일 시간 21시 40분에 만들어졌어. 작성자는 케슬러의 비서야.
+> 3판은 어제 독일 시간 21시 40분에 만들어졌어요. 작성자는 케슬러의 비서예요.
 
 **HANNA:** Aha. Und die Endfassung?
 > 그렇군. 최종본은?
 
 **YUSUF:** Die Endfassung wurde heute Nacht um 2.14 Uhr zuletzt gespeichert.
-> 최종본은 오늘 밤 2시 14분에 마지막으로 저장됐어.
+> 최종본은 오늘 밤 2시 14분에 마지막으로 저장됐어요.
 
 **HANNA:** Und von wem?
 > 누가 저장했는데?
 
 **YUSUF:** Von einem Benutzer mit dem Kürzel ahallmann.
-> 사용자 약칭 ahallmann이야.
+> 사용자 약칭 ahallmann이에요.
 
 **HANNA:** Hallmann? Das ist der Stiftungsanwalt aus der Kanzlei des Notars.
 > 할만? 공증인 로펌의 재단 담당 변호사잖아.
 
 **YUSUF:** Genau, derselbe.
-> 맞아, 그 사람이야.
+> 맞아요, 그 사람이에요.
 
 **YUSUF:** Jetzt der Textvergleich. Das Deckblatt ist wirklich neu.
-> 이제 텍스트 비교야. 표지는 정말 새것이야.
+> 이제 텍스트 비교예요. 표지는 정말 새것이에요.
 
 **HANNA:** Na los, was ist anders?
 > 어서, 뭐가 달라?
 
 **YUSUF:** Aber Seite 41 bis 44 sind komplett ausgetauscht. Das ist Anlage 7.
-> 그런데 41쪽에서 44쪽은 통째로 교체됐어. Anlage 7이야.
+> 그런데 41쪽에서 44쪽은 통째로 교체됐어요. Anlage 7이에요.
 
 **HANNA:** Und was fehlt dort?
 > 거기서 뭐가 빠졌는데?
 
 **YUSUF:** Die Tabelle mit dem Provisionssatz.
-> 수수료율 표.
+> 수수료율 표요.
 
 **HANNA:** Was steht stattdessen auf der Seite?
 > 대신 그 쪽에는 뭐라고 적혀 있어?
 
 **YUSUF:** Nur ein Satz: Die Beratung wird pauschal vergütet, eine erfolgsabhängige Vergütung ist nicht vorgesehen.
-> 문장 하나뿐이야. 자문은 정액으로 보수가 지급되고 성과 연동 보수는 없다고.
+> 문장 하나뿐이에요. 자문은 정액으로 보수가 지급되고 성과 연동 보수는 없다고요.
 
 **HANNA:** Moment, wirklich nur das?
 > 잠깐, 정말 그것뿐이야?
 
 **YUSUF:** Das ist genau das Gegenteil von Sabines Version von Anlage 7.
-> 사비네가 준 Anlage 7과 정확히 정반대야.
+> 사비네가 준 Anlage 7과 정확히 정반대예요.
 
 **HANNA:** Also lügt die Version fürs Amt, und Sabines Version ist die ehrliche.
 > 그러니까 조달청용 판본이 거짓이고, 사비네의 판본이 사실이라는 거네.
@@ -319,34 +319,34 @@
 > 법정에서도 버틸 수 있게 기록해야 해.
 
 **YUSUF:** Mache ich. Ich lege ein Protokoll an, mit Prüfsummen, Zeitstempeln und Namen der Tools.
-> 내가 할게. 체크섬, 타임스탬프, 도구 이름이 담긴 기록서를 만들게.
+> 내가 할게요. 체크섬, 타임스탬프, 도구 이름이 담긴 기록서를 만들게요.
 
 **HANNA:** Klar, danke dir.
 > 그래, 고마워.
 
 **YUSUF:** Dann kann Judith entscheiden, wie wir es verwenden.
-> 그러면 주디트가 어떻게 쓸지 결정할 수 있어.
+> 그러면 유디트가 어떻게 쓸지 결정할 수 있어요.
 
 **HANNA:** Judith wird fragen, ob die Dateien vor Gericht überhaupt verwertbar sind.
-> 주디트는 이 파일들이 법정에서 쓸 수 있는지 물을 거야.
+> 유디트는 이 파일들이 법정에서 쓸 수 있는지 물을 거야.
 
 **HANNA:** Ich habe sie ja nicht offiziell bekommen, sondern von Rehm selbst.
 > 공식 경로가 아니라 렘에게서 직접 받았으니까.
 
 **YUSUF:** Das ist ihr Punkt, nicht unserer. Ich halte nur fest, dass du die Datei freiwillig und offen erhalten hast.
-> 그건 우리 몫이 아니라 그쪽 몫이야. 네가 파일을 자발적이고 공개적으로 받았다는 것만 적어 둘게.
+> 그건 우리 몫이 아니라 그쪽 몫이에요. 한나가 파일을 자발적이고 공개적으로 받았다는 것만 적어 둘게요.
 
 **HANNA:** Gut. Gibt es Hinweise, dass jemand die Datei nachträglich manipuliert hat? Etwa durch ein anderes Erstellungsdatum?
 > 좋아. 누가 나중에 생성 날짜 같은 걸 바꿔서 파일을 조작한 흔적은 있어?
 
 **YUSUF:** Nein. Die internen Zeitangaben und die Dateisystemzeiten passen zusammen.
-> 아니. 파일 내부의 시간 정보와 파일 시스템 시간이 일치해.
+> 아니요. 파일 내부의 시간 정보와 파일 시스템 시간이 일치해요.
 
 **HANNA:** Ach, immerhin das.
 > 아, 그나마 다행이네.
 
 **YUSUF:** Wer so sauber arbeitet, verwischt keine Spuren. Er rechnet damit, dass niemand nachsieht.
-> 이렇게 깔끔하게 하는 사람은 흔적을 지우려는 게 아니야. 아무도 확인하지 않을 거라고 믿는 거지.
+> 이렇게 깔끔하게 하는 사람은 흔적을 지우려는 게 아니에요. 아무도 확인하지 않을 거라고 믿는 거죠.
 
 **HANNA:** Und genau das ist sein Fehler. Danke, Yusuf.
 > 바로 그게 그의 실수야. 고마워, 유수프.
@@ -384,7 +384,7 @@
 > 그 밑에서는요?
 
 **FAISAL:** Genügen die Unterschrift des Sachbearbeiters und die Gegenzeichnung eines Kollegen aus derselben Abteilung.
-> 담당자의 서명과 같은 부서 동료의 부서(副署)면 충분합니다.
+> 담당자의 서명과 같은 부서 동료의 연서면 충분합니다.
 
 **HANNA:** Ach so. Wenn jemand einen großen Auftrag in viele kleine Verträge zerlegt, bleibt jeder unter der Schwelle.
 > 아, 그렇군요. 누가 큰 계약을 여러 작은 계약으로 쪼개면 각각이 기준액 아래에 머물겠네요.
@@ -416,7 +416,7 @@
 **FAISAL:** Meistens mit Schweigen. Und das Schweigen ist in unserem Haus eine deutliche Antwort.
 > 대개 침묵으로요. 그리고 우리 기관에서 침묵은 분명한 대답입니다.
 
-**FAISAL:** Offiziell wird niemand bestraft. Er wird bei der nächsten Aufgabe eben einfach nicht mehr gefragt.
+**FAISAL:** Offiziell wird niemand bestraft. Er wird bei der nächsten Aufgabe einfach nicht mehr gefragt.
 > 공식적으로 처벌받는 사람은 없습니다. 다음 업무에서 그냥 더는 찾지 않을 뿐이죠.
 
 **FAISAL:** Und die Beförderung bleibt dann aus.
@@ -438,7 +438,7 @@
 > 그럼 여기선 예의 자체가 감독에 위험이군요. 바꿀 방법을 찾으셨나요?
 
 **FAISAL:** Ich schlage eine zweite, unabhängige Gegenzeichnung außerhalb der Abteilung vor.
-> 부서 밖의 독립적인 두 번째 부서를 제안합니다.
+> 부서 밖의 독립적인 두 번째 연서를 제안합니다.
 
 **HANNA:** Und das würde helfen?
 > 그게 도움이 될까요?
@@ -447,10 +447,10 @@
 > 절차는 느려지겠지만, 담당자가 상사의 기분이 아니라 규칙에 묶여 있다고 말할 수 있겠죠.
 
 **FAISAL:** Ich reiche meine Bedenken bald schriftlich ein, ganz offiziell, damit sie nicht in einer Schublade verschwinden.
-> 곧 공식적으로 서면 제출을 할 겁니다, 서랍 속으로 사라지지 않도록.
+> 제 우려를 곧 공식적으로 서면 제출할 겁니다, 서랍 속으로 사라지지 않도록.
 
 **HANNA:** Das ist klug, wirklich.
-> 현명하신 거예요, 정말로요.
+> 현명한 판단이세요, 정말로요.
 
 **HANNA:** Ich habe gehört, dass Sie nicht ganz allein sind. Gibt es Kollegen, auf die Sie sich verlassen können?
 > 완전히 혼자는 아니라고 들었어요. 믿을 만한 동료가 있나요?
@@ -467,7 +467,7 @@
 **FAISAL:** Wenn der erste Sachbearbeiter ohne Furcht sagen kann, dass er ein Dokument nicht unterschreibt.
 > 말단 담당자가 두려움 없이 어떤 문서에 서명하지 않겠다고 말할 수 있게 되는 때요.
 
-**HANNA:** Eben, das wäre ein Anfang.
+**HANNA:** Ja, das wäre ein Anfang.
 > 그래요, 시작이 되겠네요.
 
 **HANNA:** Das nehme ich gern zur Kenntnis. Ich gebe Ihre Worte in meinem Bericht wortgetreu wieder.
@@ -499,11 +499,14 @@
 **HÄNDLER:** Guten Tag, Madame, willkommen! Frischer Kardamom aus Indien, der beste der Stadt.
 > 안녕하세요, 마담, 어서 오세요! 인도산 신선한 카르다몸, 도시 최고예요.
 
-**HÄNDLER:** Für Sie nur achtzig Riyal das Kilo.
-> 손님께는 킬로에 80리얄만 받겠습니다.
+**HÄNDLER:** Für Sie nur hundert Riyal das Kilo.
+> 손님께는 킬로에 100리얄만 받겠습니다.
 
-**HANNA:** Achtzig Riyal ist mir zu viel. Layla, kannst du ihm sagen, dass ich nur hundert Gramm brauche?
-> 80리얄은 너무 비싸요. 레일라, 100그램만 필요하다고 말해 줄래요?
+**HANNA:** Hundert Riyal ist mir zu viel.
+> 100리얄은 너무 비싸요.
+
+**HANNA:** Layla, können Sie ihm sagen, dass ich nur hundert Gramm brauche und fünf Riyal zahle?
+> 레일라, 100그램만 필요하고 5리얄만 내겠다고 전해 주시겠어요?
 
 **LAYLA:** Ich sage es ihm, aber fünf sind für hundert Gramm sehr wenig.
 > 전해 드릴게요, 하지만 100그램에 5리얄은 너무 적어요.
@@ -532,8 +535,8 @@
 **HÄNDLER:** Bitte sehr, heißer Tee mit Minze und viel Zucker.
 > 자, 뜨거운 민트 차에 설탕을 듬뿍 넣었습니다.
 
-**HANNA:** Schöner Spruch! Hoffentlich gilt er auch beim Wiegen. Layla, was kostet der Safran?
-> 멋진 속담이네요! 무게 잴 때도 통하면 좋겠어요. 레일라, 사프란은 얼마예요?
+**HANNA:** Danke, sehr lecker! Hoffentlich ist er beim Wiegen genauso großzügig. Layla, was kostet der Safran?
+> 고마워요, 맛있네요! 무게 잴 때도 이만큼 후하면 좋겠어요. 레일라, 사프란은 얼마예요?
 
 **LAYLA:** Ein Gramm kostet vierzig Riyal. Er zeigt Ihnen die Fäden unter der Lampe.
 > 1그램에 40리얄이래요. 램프 아래에서 암술을 보여 준대요.
@@ -660,8 +663,8 @@
 **HANNA:** Ach, das wusste ich nicht.
 > 아, 그건 몰랐어요.
 
-**HANNA:** Gut zu wissen. Dann bin ich bei Höflichkeit zweimal gut beraten, im Büro und im Taxi.
-> 알아 두면 좋겠네요. 사무실에서도 택시에서도 예의에 대해 좋은 조언을 받은 셈이군요.
+**HANNA:** Gut zu wissen. Dann bin ich bei Höflichkeit zweimal gut beraten, im Teesalon und im Taxi.
+> 알아 두면 좋겠네요. 찻집에서도 택시에서도 예의에 관해 좋은 조언을 들은 셈이네요.
 
 ## Szene 7 — Hotelbar und Lobby, Abend · 호텔 로비 라운지, 저녁
 
@@ -728,31 +731,31 @@
 > 표지만 다르게 해서.
 
 **YUSUF:** Dann ist es mehr als ein Einzelfall. Dieselbe Unterlage in zwei Ländern, das ist ein Muster, keine Ausnahme.
-> 그럼 단발성이 아니네. 같은 자료를 두 나라에서 쓴다면 예외가 아니라 패턴이야.
+> 그럼 단발성이 아니네요. 같은 자료를 두 나라에서 쓴다면 예외가 아니라 패턴이에요.
 
-**HANNA:** Doch, genau das fürchte ich.
+**HANNA:** Ja, genau das fürchte ich.
 > 맞아, 나도 그게 걱정이야.
 
-**HANNA:** Genau. Und der Benutzer ahallmann? Kannst du seine Metadaten mit früheren Spuren vergleichen?
-> 맞아. 그럼 사용자 ahallmann은? 그의 메타데이터를 이전 흔적과 비교할 수 있어?
+**HANNA:** Und der Benutzer ahallmann? Kannst du seine Metadaten mit früheren Spuren vergleichen?
+> 그럼 사용자 ahallmann은? 그의 메타데이터를 이전 흔적과 비교할 수 있어?
 
 **YUSUF:** Ich habe schon angefangen. In zwei öffentlichen Ausschreibungen aus Polen und Rumänien steckt dasselbe Kürzel.
-> 벌써 시작했어. 폴란드와 루마니아의 공개 입찰 서류 두 건에 같은 약칭이 있어.
+> 벌써 시작했어요. 폴란드와 루마니아의 공개 입찰 서류 두 건에 같은 약칭이 있어요.
 
 **YUSUF:** Beide Male wurde Anlage 7 nachträglich ersetzt.
-> 두 번 다 Anlage 7이 나중에 교체됐어.
+> 두 번 다 Anlage 7이 나중에 교체됐어요.
 
 **HANNA:** Also doch ein Muster.
-> 결국 역시 패턴이네.
+> 역시 패턴이네.
 
 **HANNA:** Dann ist Anlage 7 eine Art Ware, vorbereitet und je nach Kunde angepasst.
 > 그럼 Anlage 7은 일종의 상품이네, 미리 준비해서 고객에 맞춰 손본.
 
 **YUSUF:** Genau, so sieht es aus.
-> 맞아, 그런 셈이지.
+> 맞아요, 그런 셈이죠.
 
 **YUSUF:** Und Ankara ist die nächste Station. Konrad schlägt bestimmt vor, dass du weiterreist.
-> 앙카라가 다음 정거장이야. 콘라트가 분명 네게 이어서 가라고 할 거야.
+> 앙카라가 다음 정거장이에요. 콘라트가 분명 이어서 가라고 할 거예요.
 
 **HANNA:** Na ja, das war zu erwarten.
 > 뭐, 예상했던 일이야.
@@ -761,7 +764,7 @@
 > 파이살에게 내용 언급 없이 짧은 감사 인사만 쓸 거야. 그러면 그가 안심하지.
 
 **YUSUF:** Und was machen wir mit dem Stick? Der ist ja unser wichtigstes Beweisstück aus Riad.
-> 그럼 메모리는? 리야드에서 얻은 가장 중요한 증거물이잖아.
+> 그럼 메모리는요? 리야드에서 얻은 가장 중요한 증거물이잖아요.
 
 **HANNA:** Er kommt in einen Umschlag, mit Datum und Unterschrift versiegelt, und bleibt im Hoteltresor, bis ich mit Konrad gesprochen habe.
 > 봉투에 넣어 날짜와 서명으로 봉인하고, 콘라트와 이야기하기 전까지 금고에 둘게.
@@ -770,13 +773,13 @@
 > 두 번째 사본은 내일 암호화해서 보낼게.
 
 **YUSUF:** Perfekt. Wenn Judith fragt, wer den Umschlag wann geöffnet hat, ist die Beweiskette lückenlos.
-> 완벽해. 주디트가 누가 언제 봉투를 열었는지 물어도 증거 연속성이 빈틈없겠어.
+> 완벽해요. 유디트가 누가 언제 봉투를 열었는지 물어도 증거 연속성이 빈틈없겠어요.
 
 **HANNA:** Eben, das ist der Sinn der Übung. Rehm hält mich für eine Beraterin, die Papier liebt.
 > 맞아, 그게 이 절차의 의미야. 렘은 날 종이를 사랑하는 자문가로 여기거든.
 
 **YUSUF:** Dann ist alles geregelt. Schlaf diesmal wirklich, gestern hattest du nur vier Stunden.
-> 그럼 다 정리됐네. 이번엔 정말 자, 어제도 네 시간밖에 못 잤잖아.
+> 그럼 다 정리됐네요. 이번엔 정말 자요, 어제도 네 시간밖에 못 잤잖아요.
 
 **HANNA:** Mein Zeitstempel verrät mich also auch. Gute Nacht, Yusuf, und danke fürs Protokoll.
 > 내 타임스탬프가 나까지 폭로하는군. 잘 자, 유수프, 기록서 고마워.
@@ -794,7 +797,7 @@
 | 7 | das Protokoll anlegen | 기록서를 작성하다 |
 | 8 | die Stückelung | 분할 발주(계약 쪼개기) |
 | 9 | eine Schwelle unterschreiten | 기준액 아래에 머물다 |
-| 10 | die Gegenzeichnung | 부서(副署), 상급·동료의 연서 |
+| 10 | die Gegenzeichnung | 연서(副署), 동료·상급의 추가 서명 |
 | 11 | einen Preis aushandeln | 가격을 흥정하다 |
 | 12 | den Prüfvermerk festhalten | 검토 메모에 기록하다 |
 | 13 | etwas zur Kenntnis nehmen | 알아 두다, 인지하다 |
@@ -818,7 +821,7 @@
 7. Danke, aber meinen Kaffee zahle ich lieber selbst.
    > 감사하지만 제 커피는 제가 낼게요.
 8. Ein Hash sagt nur, dass sich irgendetwas geändert hat, nicht was.
-   > 해시는 뭔가 바뀌었다는 것만 알려 주고, 무엇인지는 몰라.
+   > 해시는 뭔가 바뀌었다는 것만 알려 주고, 무엇인지는 몰라요.
 9. Acht Riyal und ein Tee, das ist mein letztes Angebot.
    > 8리얄에 차 한 잔, 이게 마지막 제안이에요.
 10. Das muss ich im Prüfvermerk festhalten, schon aus Gewohnheit.
@@ -826,50 +829,12 @@
 11. Dann zeigt sich das leicht.
    > 그럼 쉽게 드러나겠네요.
 12. Ich schlage eine zweite, unabhängige Gegenzeichnung außerhalb der Abteilung vor.
-   > 부서 밖의 독립적인 두 번째 부서를 제안합니다.
+   > 부서 밖의 독립적인 두 번째 연서를 제안합니다.
 
 ### Antworten — 대답 바꿔 말하기
 | Frage (질문) | Antwort A | Antwort B | 한국어 (질문 / 대답) |
 |---|---|---|---|
-| Was sagt ein Hash über zwei Dateien? | Dass sich etwas geändert hat. | Nur, dass sie nicht identisch sind, nicht was anders ist. | 해시는 두 파일에 대해 뭘 알려 줘? / 뭔가 바뀌었다는 것. · 동일하지 않다는 것만, 뭐가 다른지는 아니야. |
-| Wo steht der Drucker? | Dahinten, bitte. | Der Drucker steht dahinten. | 프린터는 어디 있어요? / 저쪽이에요. · 프린터는 저쪽에 있어요. |
-| Wie handelt man auf dem Markt? | Man nennt die Hälfte des Preises. | Der Händler nennt viel, man nennt die Hälfte, und dann trifft man sich in der Mitte. | 시장에선 어떻게 흥정해요? / 가격의 절반을 불러요. · 상인이 높게 부르면 절반을 부르고 중간에서 만나요. |
-| Warum ist Anlage 7 auffällig? | Seite 41 bis 44 sind ausgetauscht. | Weil dort die Tabelle mit dem Provisionssatz fehlt. | Anlage 7은 왜 눈에 띄어요? / 41~44쪽이 교체됐어요. · 수수료율 표가 빠져 있어서요. |
-| Was möchten Sie trinken? | Einen Cappuccino, bitte. | Mit wenig Milchschaum, bitte. | 뭘 드시겠어요? / 카푸치노 부탁드려요. · 우유 거품은 조금만 부탁드려요. |
-| Wann kann Layla morgen kommen? | Ab zwei Uhr. | Sie hat einen halben Tag frei und kommt ab zwei Uhr. | 레일라는 내일 언제 올 수 있어요? / 2시부터요. · 반나절이 비어서 2시부터 올 수 있어요. |
-
-## Sprechübung (말하기 연습)
-
-### Nachsprechen — 따라 말하기 (대체로 짧은 문장 → 긴 문장 순)
-1. Die Datteltorte ist heute besonders frisch.
-   > 오늘은 대추야자 케이크가 특히 신선합니다.
-2. Alles klar, danke.
-   > 알겠어요, 감사합니다.
-3. Genau, die Beweiskette muss lückenlos sein.
-   > 맞아, 증거 연속성은 빈틈없어야 해.
-4. Das nennen wir Stückelung.
-   > 우리는 그걸 분할 발주라고 부릅니다.
-5. Darf ich Ihnen einen Tee bestellen?
-   > 차를 주문해 드려도 될까요?
-6. Hat sich außer dem Deckblatt wirklich nichts verändert?
-   > 표지 말고 정말 아무것도 안 바뀌었어요?
-7. Danke, aber meinen Kaffee zahle ich lieber selbst.
-   > 감사하지만 제 커피는 제가 낼게요.
-8. Ein Hash sagt nur, dass sich irgendetwas geändert hat, nicht was.
-   > 해시는 뭔가 바뀌었다는 것만 알려 주고, 무엇인지는 몰라.
-9. Acht Riyal und ein Tee, das ist mein letztes Angebot.
-   > 8리얄에 차 한 잔, 이게 마지막 제안이에요.
-10. Das muss ich im Prüfvermerk festhalten, schon aus Gewohnheit.
-   > 그건 습관상 검토 메모에 기록해 둬야 해요.
-11. Dann zeigt sich das leicht.
-   > 그럼 쉽게 드러나겠네요.
-12. Ich schlage eine zweite, unabhängige Gegenzeichnung außerhalb der Abteilung vor.
-   > 부서 밖의 독립적인 두 번째 부서를 제안합니다.
-
-### Antworten — 대답 바꿔 말하기
-| Frage (질문) | Antwort A | Antwort B | 한국어 (질문 / 대답) |
-|---|---|---|---|
-| Was sagt ein Hash über zwei Dateien? | Dass sich etwas geändert hat. | Nur, dass sie nicht identisch sind, nicht was anders ist. | 해시는 두 파일에 대해 뭘 알려 줘? / 뭔가 바뀌었다는 것. · 동일하지 않다는 것만, 뭐가 다른지는 아니야. |
+| Was sagt ein Hash über zwei Dateien? | Dass sich etwas geändert hat. | Nur, dass sie nicht identisch sind, nicht was anders ist. | 해시는 두 파일에 대해 뭘 알려 주나요? / 뭔가 바뀌었다는 것이에요. · 동일하지 않다는 것만 알려 주고, 뭐가 다른지는 몰라요. |
 | Wo steht der Drucker? | Dahinten, bitte. | Der Drucker steht dahinten. | 프린터는 어디 있어요? / 저쪽이에요. · 프린터는 저쪽에 있어요. |
 | Wie handelt man auf dem Markt? | Man nennt die Hälfte des Preises. | Der Händler nennt viel, man nennt die Hälfte, und dann trifft man sich in der Mitte. | 시장에선 어떻게 흥정해요? / 가격의 절반을 불러요. · 상인이 높게 부르면 절반을 부르고 중간에서 만나요. |
 | Warum ist Anlage 7 auffällig? | Seite 41 bis 44 sind ausgetauscht. | Weil dort die Tabelle mit dem Provisionssatz fehlt. | Anlage 7은 왜 눈에 띄어요? / 41~44쪽이 교체됐어요. · 수수료율 표가 빠져 있어서요. |

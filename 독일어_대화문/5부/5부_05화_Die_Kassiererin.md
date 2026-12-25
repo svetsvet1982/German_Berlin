@@ -54,7 +54,7 @@
 > 이번 주 후원금을 다시 계산해 봤어요. 영수증이 네 장 부족해요.
 
 **HANNA:** Vier Belege fehlen. Wie fühlt sich das für Sie an?
-> 영수증이 네 장 없다고요. 그게 어떤 기분이세요?
+> 영수증이 네 장 없다고요. 그러면 기분이 어떠세요?
 
 **SABINE:** Unruhig. Ich bin seit achtzehn Jahren Buchhalterin, und bei mir stimmt es immer.
 > 불안해요. 저는 18년째 회계를 하고 있는데, 제 쪽에선 늘 맞았어요.
@@ -95,12 +95,12 @@
 > 물론이지. 먼저 전화해 줘서 좋아. 무슨 일이야?
 
 **HANNA:** Sabine Krug will heute Mittag mit mir essen gehen. Sie will über ihre Zahlen sprechen.
-> 자빈 크룩이 오늘 점심에 같이 먹자고 해. 자기 숫자 이야기를 하고 싶대.
+> 자비네 크룩이 오늘 점심에 같이 먹자고 해. 자기 숫자 이야기를 하고 싶대.
 
-**JUDITH:** Verstehe. Dann sage ich dir halt gleich, wo die rechtlichen Grenzen liegen.
+**JUDITH:** Verstehe. Dann sage ich dir gleich, wo die rechtlichen Grenzen liegen.
 > 알겠어. 그럼 법적 한계가 어디인지 바로 말해 줄게.
 
-**HANNA:** Ich bohre nicht nach. Ich gebe ihr halt Raum, damit sie von selbst erzählt.
+**HANNA:** Ich bohre nicht nach. Ich gebe ihr einfach Raum, damit sie von selbst erzählt.
 > 캐묻지도 않아. 그녀가 스스로 말하도록 그냥 공간을 줄 거야.
 
 **JUDITH:** Genau das ist der Punkt. Was sie freiwillig sagt, kannst du später als Spontanäußerung wiedergeben.
@@ -137,13 +137,13 @@
 > 알겠어. 그럼 내가 진짜 누구냐고 물으면?
 
 **JUDITH:** Dann wechselst du das Thema und rufst mich sofort an. Paul bricht das Gespräch dann ab.
-> 그럼 화제를 돌리고 바로 나한테 전화해. 그러면 파울이 면담을 중단시킬 거야.
+> 그럼 화제를 돌리고 바로 나한테 전화해. 그러면 폴이 면담을 중단시킬 거야.
 
 **PAUL:** Ich bin auch in der Leitung. Darf ich kurz ergänzen?
 > 나도 통화에 있어. 잠깐 덧붙여도 될까?
 
 **HANNA:** Klar, Paul, bitte.
-> 물론이지, 파울, 말해.
+> 물론이지, 폴, 말해.
 
 **PAUL:** Schreib abends einen Gedächtnisvermerk. Wörtlich, soweit du dich erinnerst, mit Uhrzeit.
 > 저녁에 기억 메모를 써. 기억나는 한 그대로, 시각도 같이.
@@ -180,7 +180,7 @@
 **TOBIAS:** Ungefähr hundertfünfzig.
 > 대략 150명.
 
-**HANNA:** Alle oder eben nur Ehrenamtliche?
+**HANNA:** Namensschilder für alle oder nur für Ehrenamtliche?
 > 이름표는 전원이야, 아니면 그냥 자원봉사자만?
 
 **TOBIAS:** Nur für unsere Leute, also vielleicht zwanzig.
@@ -199,7 +199,7 @@
 > 아, 그렇구나. 그런데 정산은 누가 해? 너희가 직접?
 
 **TOBIAS:** Nein, die Zahlen kommen aus dem Landesverband. Sabine trägt sie nur ein.
-> 아니, 숫자는 주 지부에서 와. 자빈은 입력만 해.
+> 아니, 숫자는 주 지부에서 와. 자비네은 입력만 해.
 
 **TOBIAS:** Ich mache nur die Technik. Mit Zahlen habe ich nichts am Hut, und ehrlich gesagt bin ich froh darüber.
 > 나는 기술만 맡아. 숫자엔 관여 안 하고, 솔직히 그게 다행이야.
@@ -214,7 +214,7 @@
 > 또 함부르크네. 하지만 정당에선 그게 당연한가 보지.
 
 **TOBIAS:** Stimmt, normal ist das. Aber Sabine wird nervös, wenn die anrufen.
-> 맞아, 흔한 일이야. 그래도 그쪽이 전화하면 자빈이 불안해해.
+> 맞아, 흔한 일이야. 그래도 그쪽이 전화하면 자비네가 불안해해.
 
 **HANNA:** Wie meinst du das?
 > 그게 무슨 뜻이야?
@@ -263,7 +263,7 @@
 **KELLNER:** Sehr gern. Zusammen oder getrennt?
 > 알겠습니다. 계산은 같이 하시겠어요, 따로 하시겠어요?
 
-**HANNA:** Zusammen, bitte. Ich lade sie ein.
+**HANNA:** Zusammen, bitte. Ich lade Sie ein.
 > 같이요. 제가 초대할게요.
 
 **SABINE:** Ach, das müssen Sie nicht.
@@ -297,7 +297,7 @@
 > 인상적이네요. 그런데 왜 지금 이 정당에서 일하시는지 여쭤봐도 될까요?
 
 **SABINE:** Ich brauchte nach der Trennung eine Stelle. Und die war eben frei.
-> 이혼 뒤에 일자리가 필요했어요. 그 자리가 마침 비어 있었고요.
+> 별거 뒤에 일자리가 필요했어요. 그 자리가 마침 비어 있었고요.
 
 **SABINE:** Das klingt unromantisch, aber so war es. Mein Mann ist ausgezogen, ich habe zwei Kinder.
 > 낭만적이지 않게 들리겠지만 그랬어요. 남편은 나갔고 아이가 둘이에요.
@@ -358,10 +358,10 @@
 **HANNA:** Das war aufmerksam. Und dann?
 > 세심하셨네요. 그다음엔요?
 
-**SABINE:** Nichts. Ich habe es der Kanzlei gemeldet, aber ich solle mich auf meine Aufgaben konzentrieren.
+**SABINE:** Nichts. Ich habe es der Kanzlei gemeldet, aber man sagte mir, ich solle mich auf meine Aufgaben konzentrieren.
 > 아무것도요. 법무 사무소에 보고했는데, 제 업무에만 집중하라고 했어요.
 
-**SABINE:** Seitdem ruft dort jede Woche jemand an. Er fragt, ob ich «alles wie vereinbart» abgelegt habe.
+**SABINE:** Seitdem ruft von dort jede Woche jemand an. Er fragt, ob ich «alles wie vereinbart» abgelegt habe.
 > 그 뒤로 매주 누가 전화해요. «합의대로 전부 정리했는지» 물어요.
 
 **HANNA:** «Alles wie vereinbart.» Was heißt das?
@@ -408,8 +408,8 @@
 **HANNA:** Klar, gern. Was denn?
 > 물론이죠. 뭔데요?
 
-**SABINE:** Ich möchte Ihnen etwas zeigen. Aber ich gebe es Ihnen nicht, rein fachlich, sozusagen.
-> 보여 드리고 싶은 게 있어요. 드리지는 않고요, 말하자면 순수하게 업무적으로요.
+**SABINE:** Ich möchte Ihnen etwas zeigen. Aber ich gebe es Ihnen nicht, ich zeige es nur.
+> 보여 드리고 싶은 게 있어요. 하지만 드리지는 않고 보여 드리기만 할게요.
 
 **HANNA:** Natürlich. Ich bleibe hinter Ihnen stehen und fasse nichts an.
 > 물론이죠. 뒤에 서서 아무것도 만지지 않을게요.
@@ -463,7 +463,7 @@
 > 방해해서 미안. 프린터 설정 좀 확인해야 해서.
 
 **TOBIAS:** Sabine, Hamburg hat angerufen. Ruf zurück.
-> 자빈, 함부르크에서 전화 왔어. 다시 전화해.
+> 자비네, 함부르크에서 전화 왔어. 다시 전화해.
 
 **SABINE:** Das mache ich nach Feierabend. Sonst werde ich mit den Abrechnungen nicht fertig.
 > 퇴근하고 할게요. 안 그러면 정산이 안 끝나요.
@@ -504,13 +504,13 @@
 > 네, 바로 그거예요. 제가 하는 말보다 더 잘 정리해 주셨네요.
 
 **SABINE:** Sie sind mir sehr sympathisch, Frau Fischer. Wollen wir uns nicht duzen? Ich heiße Sabine.
-> 피셔 씨가 정말 편해요. 우리 말 놓지 않을래요? 저는 자빈이에요.
+> 피셔 씨가 참 마음에 들어요. 우리 말 놓지 않을래요? 저는 자비네예요.
 
 **HANNA:** Sehr gern. Ich bin Lena.
-> 기꺼이요. 저는 레나예요.
+> 좋아요, 그러죠. 난 레나야.
 
 **HANNA:** Aber wir sollten uns nicht in der Teeküche beim Reden erwischen lassen. Das fällt auf.
-> 그런데 주방에서 이야기하다 들키면 안 되겠어요. 눈에 띄니까요.
+> 그런데 주방에서 이야기하다 들키면 안 되겠다. 눈에 띄니까.
 
 **SABINE:** Da hast du recht. Ich gehe nach Feierabend noch einmal ins Hinterhaus. Willst du mitkommen?
 > 맞아, 그렇네. 퇴근하고 뒷건물에 한 번 더 갈 거야. 같이 갈래?
@@ -540,7 +540,7 @@
 > 좋아. 6시에 뒷문.
 
 **TOBIAS:** Bitte macht das Licht in der Küche aus. Und Sabine, lass den Schlüssel für die Kartons beim Hausmeister.
-> 주방 불 좀 꺼 줘. 그리고 자빈, 상자 방 열쇠는 관리인에게 맡겨 둬.
+> 주방 불 좀 꺼 줘. 그리고 자비네, 상자 방 열쇠는 관리인에게 맡겨 둬.
 
 **SABINE:** Der Schlüssel bleibt bis morgen früh bei mir. Ich gebe ihn dem Hausmeister direkt.
 > 열쇠는 내일 아침까지 나한테 있어. 관리인에게 직접 줄게.
@@ -550,13 +550,13 @@
 **SABINE:** So, hier ist es. Entschuldige, es riecht ein bisschen nach Keller.
 > 자, 여기야. 미안, 약간 지하실 냄새가 나.
 
-**SABINE:** Die Kartons stehen halt dort an der Wand, sechs Reihen, mit Datum und Buchstabencode.
+**SABINE:** Die Kartons stehen dort an der Wand, sechs Reihen, mit Datum und Buchstabencode.
 > 상자들은 벽 쪽에 여섯 줄로 있고, 날짜와 문자 코드가 붙어 있어.
 
 **HANNA:** Nach Monat oder nach Absender?
 > 월별이야, 발신자별이야?
 
-**SABINE:** Nach Eingangsdatum, aber nicht den Code.
+**SABINE:** Nach Eingangsdatum, nicht nach dem Code.
 > 접수 날짜별이야, 코드는 아니고.
 
 **HANNA:** Ach so? Ist das nicht ungewöhnlich?
@@ -589,8 +589,8 @@
 **SABINE:** Was mir Angst macht, merke ich.
 > 겁나는 건 기억해.
 
-**SABINE:** Ehrlich gesagt hat er auch gesagt, es wäre nicht gut, wenn ich mit der Presse spreche.
-> 솔직히 말하면, 기자와 이야기하는 건 좋지 않을 거라고도 했어.
+**SABINE:** Außerdem hat er gesagt, es wäre nicht gut, wenn ich mit der Presse spreche.
+> 그리고 기자와 이야기하는 건 좋지 않을 거라고도 했어.
 
 **SABINE:** Da habe ich zum ersten Mal gemerkt, dass etwas nicht stimmt.
 > 그때 처음으로 뭔가 이상하다는 걸 알았어.
@@ -613,7 +613,7 @@
 ## Szene 9 — Hinterhof und Straße · 마당과 거리, 저녁 늦게
 
 **HANNA:** Paul, ich hab's von ihr selbst.
-> 파울, 그녀 본인한테 들었어.
+> 폴, 그녀 본인한테 들었어.
 
 **PAUL:** Moment, was genau?
 > 잠깐, 정확히 뭘?
@@ -625,7 +625,7 @@
 > 그럼 어디로 가는데?
 
 **HANNA:** Das weiß Sabine nicht.
-> 자빈도 몰라.
+> 자비네도 몰라.
 
 **PAUL:** Das ist ein Problem. Das Material gehört der Partei, nicht Frau Krug.
 > 문제네. 그 자료는 크룩 씨가 아니라 당의 소유야.
@@ -707,8 +707,8 @@
 **FRAU LEHMANN:** Übrigens, der graue Wagen steht heute nicht mehr vor dem Haus.
 > 그런데 오늘은 회색 차가 집 앞에 없어요.
 
-**FRAU LEHMANN:** Vielleicht hat sich Ihr Herr von gestern doch in der Adresse geirrt.
-> 어제 그분이 정말 주소를 잘못 알았나 봐요.
+**FRAU LEHMANN:** Vielleicht hat sich Ihr Herr von neulich doch in der Adresse geirrt.
+> 얼마 전 그분이 정말 주소를 잘못 알았나 봐요.
 
 **HANNA:** Danke, dass Sie aufgepasst haben. Gute Nacht, Frau Lehmann.
 > 신경 써 주셔서 고마워요. 안녕히 주무세요, 레만 씨.
@@ -719,7 +719,7 @@
 **HANNA:** Schieß los.
 > 말해 봐.
 
-**YUSUF:** Der Containerdienst hat also für morgen früh einen Auftrag, sieben Uhr dreißig.
+**YUSUF:** Der Containerdienst hat für morgen früh einen Auftrag, sieben Uhr dreißig.
 > 컨테이너 업체에 내일 아침 7시 30분 의뢰가 있어.
 
 **HANNA:** Oh nein. Wofür denn?
@@ -744,7 +744,7 @@
 > 내일 6시에 사무실에 가면 누가 언제 오는지 볼 수 있어.
 
 **HANNA:** Ich bin um sechs dort. Sabine muss ihre Entscheidung treffen.
-> 6시에 거기 있을게. 자빈이 결정을 내려야 해.
+> 6시에 거기 있을게. 자비네가 결정을 내려야 해.
 
 **HANNA:** Ich habe ihr versprochen, sie nicht zu drängen. Das wird eine lange Nacht.
 > 재촉하지 않겠다고 약속했어. 긴 밤이 되겠네.
@@ -758,11 +758,8 @@
 **PAUL:** Sie greifen nicht ein. Sie notieren nur, wer wann kommt und geht.
 > 개입은 안 하고, 누가 언제 오가는지만 기록할 거야.
 
-**HANNA:** Gut, dann habe ich eine zweite Zeitleiste neben meiner eigenen.
-> 좋아, 그러면 내 기록 옆에 두 번째 시간표가 생기네.
-
-**HANNA:** Wie meinst du das?
-> 무슨 뜻이야?
+**HANNA:** Gut, dann habe ich eine zweite Zeitleiste neben meiner eigenen. Warum ist das so wichtig?
+> 좋아, 그러면 내 기록 옆에 두 번째 시간표가 생기네. 그게 왜 그렇게 중요해?
 
 **PAUL:** Ungenaue Vermerke sind vor Gericht wertlos.
 > 부정확한 메모는 법정에서 가치가 없어.

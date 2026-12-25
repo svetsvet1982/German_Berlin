@@ -21,17 +21,11 @@
 
 ## Szene 1 — Hotelrestaurant · 이튿날 아침 호텔 식당
 
-**KELLNER:** Guten Morgen, Señora. Das große Frühstück mit Medialunas?
-> 좋은 아침입니다, 손님. 메디알루나 나오는 큰 아침 식사로 하시겠어요?
+**KELLNER:** Guten Morgen, Señora. Das große Frühstück mit Medialunas? Oder lieber nur Kaffee und Toast?
+> 좋은 아침입니다, 손님. 메디알루나 나오는 큰 아침 식사로 하시겠어요? 아니면 커피와 토스트만 드릴까요?
 
-**KELLNER:** Oder lieber nur Kaffee und Toast?
-> 아니면 커피와 토스트만 드릴까요?
-
-**HANNA:** Guten Morgen. Das große Frühstück, bitte.
-> 안녕하세요. 큰 아침 식사로 주세요.
-
-**HANNA:** Und einen Café con leche dazu. Ich habe heute einen langen Tag.
-> 카페 콘 레체도요. 오늘은 긴 하루가 될 것 같아서요.
+**HANNA:** Guten Morgen. Das große Frühstück, bitte. Und einen Café con leche dazu. Ich habe heute einen langen Tag.
+> 안녕하세요. 큰 아침 식사로 주세요. 카페 콘 레체도요. 오늘은 긴 하루가 될 것 같아서요.
 
 **KELLNER:** Sehr gern. Ihr Begleiter hat einen Tisch am Fenster reserviert, er kommt gleich.
 > 알겠습니다. 동행하시는 분이 창가 자리를 잡아 두셨고, 곧 오실 겁니다.
@@ -54,32 +48,26 @@
 **HANNA:** Und? Was sagt Konrad?
 > 그래서? 콘라트는 뭐래?
 
-**JONAS:** Ja. Erst die Unterlagen, dann die Menschen.
-> 응. 먼저 서류, 그다음에 사람이래.
+**JONAS:** Er sagt: Erst die Unterlagen, dann die Menschen.
+> 이렇대. 먼저 서류, 그다음에 사람.
 
 **HANNA:** Wie meint er das, eigentlich?
 > 그게 정확히 무슨 뜻이야?
 
-**JONAS:** Wir sollen halt nicht gleich den Alten suchen, sondern erst klären, wer er sein könnte.
+**JONAS:** Wir sollen nicht gleich den Alten suchen, sondern erst klären, wer er sein könnte.
 > 노인부터 바로 찾지 말고, 먼저 그가 누구일 수 있는지 알아내래.
 
-**HANNA:** Das ist vernünftig. Grauer Mantel, heller Hut, über neunzig.
+**HANNA:** Das ist vernünftig. Grauer Mantel, heller Hut, wohl über neunzig.
 > 합리적이야. 회색 외투에 밝은 모자, 아마 아흔 살이 넘었겠지.
 
 **HANNA:** Das könnte doch jeder sein.
 > 누구든 그일 수 있잖아.
 
-**JONAS:** Eben. Darum fangen wir bei den alten Einwanderungsunterlagen an.
-> 그러니까. 그래서 옛 이민 서류부터 시작하는 거야.
+**JONAS:** Eben. Darum fangen wir bei den alten Einwanderungsunterlagen an. Das Konsulat hat Akten aus der Nachkriegszeit. Um zehn haben wir einen Termin.
+> 그러니까. 그래서 옛 이민 서류부터 시작하는 거야. 영사과에 전후 시기 문서가 있잖아. 10시에 약속을 잡아 놨어.
 
-**JONAS:** Das Konsulat hat Akten aus der Nachkriegszeit. Um zehn haben wir einen Termin.
-> 영사과에 전후 시기 문서가 있잖아. 10시에 약속을 잡아 놨어.
-
-**HANNA:** Gut. Aber vorher will ich sichergehen, dass uns niemand folgt.
-> 좋아. 하지만 그 전에 아무도 우리를 안 따라오는지 확인하고 싶어.
-
-**HANNA:** Der alte Mann von Retiro soll uns ja nicht folgen.
-> 레티로의 그 노인이 우리를 따라오면 안 되잖아.
+**HANNA:** Gut. Aber vorher will ich sichergehen, dass uns niemand folgt. Der alte Mann von Retiro soll uns ja nicht folgen.
+> 좋아. 하지만 그 전에 아무도 우리를 안 따라오는지 확인하고 싶어. 레티로의 그 노인이 우리를 따라오면 안 되잖아.
 
 **JONAS:** Na, dann gehen wir eine Detektionsroute.
 > 그럼 탐지 루트를 걷자.
@@ -114,7 +102,7 @@
 > 쇼윈도 유리로 뒤에 오는 사람이 보여.
 
 **JONAS:** Hinter dir kommen eine Frau mit Kinderwagen und zwei Studenten.
-> 네 뒤로 유모차 끈 여자와 대학생 둘이 와.
+> 네 뒤로 유모차 미는 여자와 대학생 둘이 와.
 
 **JONAS:** Und ein junger Mann in blauer Jacke. Er schaut nur aufs Handy.
 > 그리고 파란 재킷의 젊은 남자. 휴대전화만 보고 있어.
@@ -137,8 +125,8 @@
 **JONAS:** Der Mann in Blau holt sich ja ein Eis.
 > 파란 재킷 남자는 아이스크림을 사네.
 
-**HANNA:** Ein Eis um zehn? Na ja, noch kein Verdacht.
-> 10시에 아이스크림? 뭐, 아직 의심은 아니야.
+**HANNA:** Ein Eis um neun? Na ja, noch kein Verdacht.
+> 9시에 아이스크림? 뭐, 아직 의심은 아니야.
 
 **HANNA:** Ich geh in die Buchhandlung.
 > 서점에 들어가 볼게.
@@ -146,7 +134,7 @@
 **JONAS:** Der junge Mann geht übrigens in die andere Richtung, zum Hafen.
 > 그리고 그 젊은 남자는 반대 방향, 항구 쪽으로 가.
 
-**HANNA:** Dann streiche ich ihn eben vorläufig.
+**HANNA:** Dann streiche ich ihn vorläufig.
 > 그럼 일단 지워 둘게.
 
 **HANNA:** Ich blättere in einem Buch über deutsche Einwanderung.
@@ -155,7 +143,7 @@
 **JONAS:** Achte am Bahnsteig auf jeden, der erst den zweiten Zug nimmt.
 > 승강장에선 첫 열차 대신 두 번째 열차를 타는 사람을 봐.
 
-**HANNA:** Ich lasse den ersten Zug halt fahren. Nur eine ältere Dame bleibt bei mir.
+**HANNA:** Ich lasse den ersten Zug fahren. Nur eine ältere Dame bleibt bei mir.
 > 첫 열차는 그냥 보낼게. 나이 든 부인만 내 옆에 남았어.
 
 **JONAS:** Die Dame ist sauber. Aber der Mann in Blau kam ohne Eis wieder vorbei.
@@ -172,11 +160,8 @@
 **LINDE:** Guten Tag, Frau Becker, Herr Kraft. Bitte nehmen Sie Platz.
 > 안녕하세요, 베커 씨, 크라프트 씨. 앉으세요.
 
-**LINDE:** Ich habe Ihren Antrag gelesen. Die Prüfung braucht allerdings Zeit.
-> 신청서는 읽어 봤습니다. 다만 심사에는 시간이 걸립니다.
-
-**LINDE:** Akteneinsicht ist eben kein Routinevorgang.
-> 열람은 원래 일상 업무가 아니거든요.
+**LINDE:** Ich habe Ihren Antrag gelesen. Die Prüfung braucht allerdings Zeit. Akteneinsicht ist kein Routinevorgang.
+> 신청서는 읽어 봤습니다. 다만 심사에는 시간이 걸립니다. 열람은 원래 일상 업무가 아니거든요.
 
 **HANNA:** Das verstehe ich, Frau Linde. Darf ich kurz erklären, was wir suchen?
 > 이해합니다, 린데 씨. 저희가 찾는 걸 잠깐 설명드려도 될까요?
@@ -238,25 +223,16 @@
 **JONAS:** Das wäre ein Anfang. Dürfen wir fotografieren?
 > 그건 시작이 되겠네요. 사진을 찍어도 되나요?
 
-**LINDE:** Nein, bitte nur abschreiben.
-> 아니요, 베껴 쓰기만 해 주세요.
-
-**LINDE:** Fotos erlaubt nur die Abteilungsleitung. Ich bringe das Findbuch in den Lesesaal, vorher hole ich noch jemanden.
-> 사진은 과장님만 허가할 수 있어요. 검색 목록은 열람실로 가져가고, 그 전에 한 분을 모셔 올게요.
+**LINDE:** Nein, bitte nur abschreiben. Fotos erlaubt nur die Abteilungsleitung. Ich bringe das Findbuch in den Lesesaal, vorher hole ich noch jemanden.
+> 아니요, 베껴 쓰기만 해 주세요. 사진은 과장님만 허가할 수 있어요. 검색 목록은 열람실로 가져가고, 그 전에 한 분을 모셔 올게요.
 
 ## Szene 4 — Lesesaal der Konsularabteilung · 열람실, 사법 연락관 합류
 
-**LUCIA:** Guten Morgen, Frau Linde. Frau Becker, Herr Kraft, ich bin Lucía Ferrando.
-> 안녕하세요, 린데 씨. 베커 씨, 크라프트 씨, 루시아 페라도입니다.
+**LUCIA:** Guten Morgen, Frau Linde. Frau Becker, Herr Kraft, ich bin Lucía Ferrando. Ich bin Verbindungsfrau der argentinischen Bundesjustiz. Ich hoffe, ich störe nicht.
+> 안녕하세요, 린데 씨. 베커 씨, 크라프트 씨, 루시아 페라도입니다. 아르헨티나 연방 사법부 연락관입니다. 방해가 되지 않았으면 합니다.
 
-**LUCIA:** Ich bin Verbindungsfrau der argentinischen Bundesjustiz. Ich hoffe, ich störe nicht.
-> 아르헨티나 연방 사법부 연락관입니다. 방해가 되지 않았으면 합니다.
-
-**HANNA:** Im Gegenteil, wir freuen uns. Hanna Becker.
-> 오히려 반갑습니다. 한나 베커입니다.
-
-**HANNA:** Ich vertrete die Bundesrepublik in einer Untersuchung zu den Fluchtwegen der Nachkriegszeit.
-> 전후 도피 경로를 다루는 조사에서 연방공화국을 대표하고 있습니다.
+**HANNA:** Im Gegenteil, wir freuen uns. Hanna Becker. Ich vertrete die Bundesrepublik in einer Untersuchung zu den Fluchtwegen der Nachkriegszeit.
+> 오히려 반갑습니다. 한나 베커입니다. 전후 도피 경로를 다루는 조사에서 연방공화국을 대표하고 있습니다.
 
 **LUCIA:** Das hat Herr Kraft schon angedeutet. Mein Großvater kam 1938 aus Hamburg.
 > 크라프트 씨가 이미 귀띔했어요. 제 할아버지는 1938년 함부르크에서 오셨습니다.
@@ -359,7 +335,7 @@
 **HANNA:** Versprochen. Ein Findbuch ist wie eine Landkarte ohne Ortsnamen.
 > 약속드립니다. 검색 목록은 지명 없는 지도 같아요.
 
-**HANNA:** Aber sie zeigt eben Lücken: 1951 bis 1953 fehlen auffällig viele Einträge.
+**HANNA:** Aber sie zeigt Lücken: 1951 bis 1953 fehlen auffällig viele Einträge.
 > 그래도 빈틈은 보여요. 1951~1953년엔 항목이 눈에 띄게 많이 빠져 있죠.
 
 **LINDE:** Ist mir aufgefallen. Ich vermerke es im Vorgang, dann bleibt eine Spur.
@@ -407,7 +383,7 @@
 > 그럼요, 여기 있습니다.
 
 **BIBLIOTHEKARIN:** Gut, danke. Herr Sauerbrunn kommt in fünf Minuten.
-> 좋아요, 감사합니다. 자우어브룬 씨는 5분 뒤에 오세요.
+> 좋아요, 감사합니다. 자우어브룬 씨는 5분 뒤에 오실 거예요.
 
 **BIBLIOTHEKARIN:** Warten Sie im Lesezimmer, hinten links.
 > 뒤쪽 왼편 열람실에서 기다리세요.
@@ -441,11 +417,8 @@
 **EMIL:** Guten Tag, die Herrschaften. Sie sind also Frau Becker und Herr Kraft?
 > 안녕하세요, 여러분. 그러니까 베커 씨와 크라프트 씨시군요?
 
-**EMIL:** Verzeihen Sie die Verspätung. Ein Schüler hatte eine Frage zur Konjunktion.
-> 늦어서 죄송합니다. 한 학생이 접속사에 대해 물었어요.
-
-**EMIL:** Konjunktionen lassen sich eben nicht abkürzen.
-> 접속사는 줄여서 설명할 수가 없거든요.
+**EMIL:** Verzeihen Sie die Verspätung. Ein Schüler hatte eine Frage zur Konjunktion. Konjunktionen lassen sich eben nicht abkürzen.
+> 늦어서 죄송합니다. 한 학생이 접속사에 대해 물었어요. 접속사는 줄여서 설명할 수가 없거든요.
 
 **HANNA:** Guten Tag, Herr Sauerbrunn. Wir wissen es zu schätzen, dass Sie sich Zeit nehmen.
 > 안녕하세요, 자우어브룬 씨. 시간 내 주셔서 감사합니다.
@@ -459,11 +432,8 @@
 **HANNA:** Wir untersuchen, wie Menschen ohne Papiere nach dem Krieg Pässe bekamen.
 > 전쟁 후 서류 없는 사람들이 어떻게 여권을 받았는지 조사 중입니다.
 
-**HANNA:** Dabei taucht Sankt Ansgar auf.
-> 그러다 «Sankt Ansgar»가 나옵니다.
-
-**HANNA:** Mehr darf ich nicht sagen, aber nichts Falsches.
-> 더는 말씀드릴 수 없지만, 틀린 말은 안 합니다.
+**HANNA:** Dabei taucht Sankt Ansgar auf. Mehr darf ich nicht sagen, aber nichts Falsches.
+> 그러다 «Sankt Ansgar»가 나옵니다. 더는 말씀드릴 수 없지만, 틀린 말은 안 합니다.
 
 **EMIL:** Ehrlich gesagt, gnädige Frau: Den Satz glaube ich gern.
 > 솔직히 말해, 부인, 그 말씀은 기꺼이 믿겠습니다.
@@ -474,7 +444,7 @@
 **HANNA:** Wo, wissen Sie das noch?
 > 어디였는지 아직 기억하세요?
 
-**EMIL:** Aus dem Stand nicht, tja. Mein Gedächtnis arbeitet gründlich.
+**EMIL:** Aus dem Stand nicht. Mein Gedächtnis arbeitet gründlich.
 > 즉석에선 어렵군요. 제 기억은 철저히 일합니다.
 
 **JONAS:** Grenzen wir es mal ein: frühe Fünfzigerjahre, vermutlich Gemeindeblätter oder Jahrbücher.
@@ -489,7 +459,7 @@
 **HANNA:** Dürfen wir Sie vorher auf einen Kaffee einladen? Die Bibliothekarin empfahl ein Café.
 > 그 전에 커피 한 잔 사 드려도 될까요? 사서분이 카페를 추천하셨어요.
 
-**EMIL:** Eine liebenswürdige Einladung, klar. Die Jahrbücher nehme ich im Rollwagen mit.
+**EMIL:** Eine liebenswürdige Einladung, gern. Die Jahrbücher nehme ich im Rollwagen mit.
 > 고마운 초대군요. 연감은 카트에 실어 가져가죠.
 
 ## Szene 8 — Café an der Ecke · 모퉁이 카페, 카페 콘 레체와 연감
@@ -521,14 +491,11 @@
 **HANNA:** Dann sind Sie ja ein Zeitzeuge. Erinnern Sie sich an die Menschen ohne Papiere?
 > 그럼 시대의 증인이시네요. 서류 없는 사람들이 기억나세요?
 
-**EMIL:** Nach dem Krieg geboren,. Aber als Kind habe ich es gespürt.
+**EMIL:** Nach dem Krieg geboren. Aber als Kind habe ich es gespürt.
 > 전쟁 뒤에 태어났어요. 그래도 아이 때 느꼈습니다.
 
-**EMIL:** Man flüsterte über Familien, bei denen abends fremde Männer aßen.
-> 저녁에 낯선 남자들이 식사하던 집들에 대해 수군거렸죠.
-
-**EMIL:** Meine Mutter verbot das Fragen eben.
-> 어머니는 묻는 걸 아예 금하셨어요.
+**EMIL:** Man flüsterte über Familien, bei denen abends fremde Männer aßen. Meine Mutter verbot das Fragen.
+> 저녁에 낯선 남자들이 식사하던 집들에 대해 수군거렸죠. 어머니는 묻는 걸 아예 금하셨어요.
 
 **JONAS:** Haben Sie es später versucht?
 > 나중에 알아보려고 해 보셨어요?
@@ -536,7 +503,7 @@
 **EMIL:** Ja, als Archivar. Aber vorsichtig.
 > 네, 기록 담당자로서요. 조심스럽게.
 
-**EMIL:** Wo jeder jeden kennt, ist Wahrheit halt manchmal eine Zumutung.
+**EMIL:** Wo jeder jeden kennt, ist Wahrheit manchmal eine Zumutung.
 > 다 서로 아는 곳에선 진실이 때로 부담이죠.
 
 **EMIL:** Man will den Nachbarn nicht bloßstellen, der einem Holz brachte.
@@ -545,7 +512,7 @@
 **HANNA:** Das kann ich nachvollziehen. Und doch fragen die Nachkommen der Opfer, ob jemand hingesehen hat.
 > 이해합니다. 그래도 희생자 후손들은 누가 눈여겨봤는지 묻고 있어요.
 
-**EMIL:** Ein berechtigter Vorwurf,. Den muss ich mir gefallen lassen.
+**EMIL:** Ein berechtigter Vorwurf. Den muss ich mir gefallen lassen.
 > 정당한 비난이에요. 감수해야죠.
 
 **EMIL:** Als Erklärung, nicht als Entschuldigung.
@@ -554,11 +521,8 @@
 **KELLNERIN:** So, schon alles da. Noch etwas?
 > 자, 다 나왔어요. 더 필요하세요?
 
-**HANNA:** Danke, genau das war's. Dürfen wir jetzt die Anzeigen ansehen?
-> 고맙습니다, 이게 전부예요. 이제 광고를 봐도 될까요?
-
-**HANNA:** Ich suche Werbung für eine Beratungsstelle.
-> 상담소 광고를 한번 찾아볼게요.
+**HANNA:** Danke, genau das war's. Dürfen wir jetzt die Anzeigen ansehen? Ich suche Werbung für eine Beratungsstelle.
+> 고맙습니다, 이게 전부예요. 이제 광고를 봐도 될까요? 상담소 광고를 한번 찾아볼게요.
 
 ## Szene 9 — Dasselbe Café, am Tisch · 같은 카페 테이블, 광고와 사진
 
@@ -595,7 +559,7 @@
 **HANNA:** Entweder kein Gemeindefoto, oder man wollte unerkannt bleiben. Darf ich es umdrehen?
 > 공동체 사진이 아니거나, 알려지기 싫었겠죠. 뒤집어 봐도 될까요?
 
-**EMIL:** Aber, nur mit Handschuhen. Hier, nehmen Sie.
+**EMIL:** Aber ja, nur mit Handschuhen. Hier, nehmen Sie.
 > 그럼요, 장갑을 끼고서요. 자, 이거 쓰세요.
 
 **HANNA:** Ach, auf der Rückseite ist ein runder Stempel, verblasst.
@@ -610,7 +574,7 @@
 **JONAS:** Auf einem Foto aus Buenos Aires heißt das ja: Die Verbindung lief in beide Richtungen.
 > 부에노스아이레스 사진에 있다는 건 연결이 양방향이었다는 뜻이야.
 
-**HANNA:** Das stand in der abgerissenen Zeile.
+**HANNA:** Das stand wohl in der abgerissenen Zeile.
 > 찢긴 줄에 아마 그게 있었을 거야.
 
 **HANNA:** Das ist erst mal eine Annahme.
@@ -632,18 +596,18 @@
 > 제가 아는 한 없습니다. 아, 있군요. 월요일에 나이 든 신사가 도서실에 왔어요.
 
 **EMIL:** Er fragte nach dem Archiv, sehr höflich, mit hellem Hut.
-> 기록실을 물었고, 아주 공손했고, 밝은 모자를 썼대요.
+> 기록실을 물었고, 아주 공손했고, 밝은 모자를 썼어요.
 
 **JONAS:** Ein heller Hut? Hanna, das ist doch der Mann von der Post.
 > 밝은 모자? 한나, 우체국의 그 남자잖아.
 
-**HANNA:** Eine Annahme,. Aber Muster mag ich nicht.
+**HANNA:** Eine Annahme. Aber Muster mag ich nicht.
 > 가정일 뿐이야. 그래도 패턴은 싫어.
 
 **HANNA:** Rufen Sie uns an, wenn er wiederkommt, ja?
 > 그분이 다시 오면 저희에게 전화해 주시겠어요?
 
-**EMIL:** Das mache ich,. Ich biete ihm Tee an, damit er bleibt.
+**EMIL:** Das mache ich. Ich biete ihm Tee an, damit er bleibt.
 > 그러죠. 차를 권해서 그분이 머물게 하겠습니다.
 
 ## Szene 10 — Straße vor der Schule · 학교 앞 거리, 귀로 점검
@@ -654,7 +618,7 @@
 **HANNA:** Ja, aber diesmal ändern wir die Reihenfolge: Bus statt U-Bahn.
 > 응, 하지만 이번엔 순서를 바꿔서 지하철 대신 버스야.
 
-**HANNA:** Wir steigen eben zwei Haltestellen später aus und gehen zurück.
+**HANNA:** Wir steigen zwei Haltestellen später aus und gehen zurück.
 > 두 정거장 뒤에 내려서 되돌아 걷는 거지.
 
 **JONAS:** Gut. Die Haltestelle beobachte ich. Du gehst zur Ecke und wartest wie auf ein Taxi.
@@ -688,24 +652,21 @@
 > 자 가자. 요나스, 오늘 저녁 항만청 지인에게 물어봐 줘.
 
 **HANNA:** Gab es in den Fünfzigern eigentlich eine Linie Buenos Aires–Genua?
-> 50년대에 부에노스아이레스–제노바 노선이 있었는지.
+> 50년대에 부에노스아이레스–제노바 노선이 정말 있었는지 말이야.
 
 **JONAS:** Klar, er ist Hobbyhistoriker.
 > 그래, 취미 역사가니까.
 
-**HANNA:** Frag eben auch, ob es Passagierlisten mit Sondervermerken gab.
+**HANNA:** Frag auch, ob es Passagierlisten mit Sondervermerken gab.
 > 특별 기재가 있는 승객 명부도 있었는지 물어봐.
 
 ## Szene 11 — Hotelzimmer · 저녁, 호텔 방 서랍
 
-**HANNA:** Der Schlüssel geht fast zu leicht.
-> 열쇠가 너무 쉽게 돌아가.
+**HANNA:** Der Schlüssel geht fast zu leicht. Bleib mal kurz im Flur, Jonas.
+> 열쇠가 너무 쉽게 돌아가. 잠깐 복도에 있어 줘, 요나스.
 
-**HANNA:** Bleib mal kurz im Flur, Jonas.
-> 잠깐 복도에 있어 줘, 요나스.
-
-**JONAS:** Was ist los?
-> 무슨 일이야?
+**JONAS:** Stimmt etwas nicht?
+> 뭔가 이상해?
 
 **HANNA:** Vielleicht, ja. Ich habe heute früh einen Faden in die Schublade gelegt, der herausfällt, wenn jemand sie aufzieht.
 > 어쩌면. 오늘 아침 서랍에 실을 넣어 뒀어, 누가 열면 떨어지게.
@@ -731,14 +692,11 @@
 **HANNA:** Die Hafennamen, die Fachnummer und «Genua».
 > 항구 이름들, 사서함 번호, 그리고 «Genua».
 
-**HANNA:** Alles in meiner Handschrift, eben heute Mittag im Café.
+**HANNA:** Alles in meiner Handschrift, heute Mittag im Café aufgeschrieben.
 > 전부 내 필체야, 오늘 점심 카페에서 적었어.
 
-**JONAS:** Dann weiß er ja, was wir wissen.
-> 그럼 그자도 우리가 아는 걸 아네.
-
-**JONAS:** Er weiß auch, wo du wohnst.
-> 네가 어디 묵는지도 알고.
+**JONAS:** Dann weiß er ja, was wir wissen. Er weiß auch, wo du wohnst.
+> 그럼 그자도 우리가 아는 걸 아네. 네가 어디 묵는지도 알고.
 
 **HANNA:** Genau das war wohl der Zweck. Ich frage an der Rezeption nach.
 > 바로 그게 목적이었겠지. 프런트에 물어볼게.
@@ -749,7 +707,7 @@
 **JONAS:** Klar, ich besorge dir ein Zimmer in einem Haus, das ich kenne.
 > 그래, 내가 아는 곳에 방을 구해 줄게.
 
-**JONAS:** Pack nur das Nötigste ein. Der Rest bleibt eben hier.
+**JONAS:** Pack nur das Nötigste ein. Der Rest bleibt hier.
 > 꼭 필요한 것만 싸. 나머진 그냥 여기 두고.
 
 **HANNA:** Okay. Den Faden lege ich zurück.
@@ -761,11 +719,8 @@
 **JONAS:** Glaubst du, er kommt wieder? Er hat doch alles gelesen.
 > 그가 또 올까? 다 읽었을 텐데.
 
-**HANNA:** Eben nur das, was ich aufgeschrieben habe, nicht, was ich denke.
-> 내가 적은 것만이지, 내가 생각한 건 아니야.
-
-**HANNA:** Dass der Stempel auf der Rückseite ein Anker ist, habe ich ja nicht notiert.
-> 뒷면 도장이 닻이라는 건 적지 않았잖아.
+**HANNA:** Nur das, was ich aufgeschrieben habe, nicht, was ich denke. Dass der Stempel auf der Rückseite ein Anker ist, habe ich ja nicht notiert.
+> 내가 적은 것만이지, 내가 생각한 건 아니야. 뒷면 도장이 닻이라는 건 적지 않았잖아.
 
 **HANNA:** Der Anker könnte wohl auf dem Briefkopf des Hilfswerks sein.
 > 그 닻이 구호 단체 편지 머리글에 있을 수도 있어.
@@ -788,17 +743,17 @@
 |---|---|---|
 | 1 | eine Detektionsroute gehen | 감시 탐지 루트를 걷다 |
 | 2 | einen Kontrollpunkt einplanen | 통제 지점을 계획에 넣다 |
-| 3 | ein Gesicht zweimal sehen | 같은 얼굴을 두 번 보다 |
+| 3 | ein Gesicht ist Zufall, zwei sind ein Verdacht | 한 번은 우연, 두 번은 의심 |
 | 4 | auf die Liste der Annahmen setzen | 가정 목록에 올리다 |
-| 5 | Akteneinsicht beantragen | 문서 열람을 신청하다 |
+| 5 | Akteneinsicht ist kein Routinevorgang | 문서 열람은 일상 업무가 아니다 |
 | 6 | der Dienstweg | 공식 업무 경로 |
 | 7 | ein förmliches Ersuchen vorlegen | 공식 요청서를 제출하다 |
 | 8 | die Schutzfrist | 보호 기간 |
 | 9 | die Schwärzung | (개인정보) 가림 처리 |
 | 10 | im Rahmen der Amtshilfe | 직무 공조의 범위에서 |
 | 11 | das Findbuch | 검색 목록(기록물 색인) |
-| 12 | eine Fotografie lose einlegen | 사진을 낱장으로 끼워 두다 |
-| 13 | die Rückseite mit dem Stempel | 도장이 찍힌 뒷면 |
+| 12 | eine lose eingelegte Fotografie | 낱장으로 끼워 둔 사진 |
+| 13 | auf der Rückseite ein runder Stempel | 뒷면에 찍힌 둥근 도장 |
 | 14 | die Bildunterschrift | 사진 설명 |
 | 15 | sich in das Besucherbuch eintragen | 방문자 명부에 이름을 적다 |
 

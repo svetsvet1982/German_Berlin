@@ -16,7 +16,7 @@
 - **GISELA** — Gisela Hartl, 80대, 교구 식당 자원봉사자. 한나·안젤름에게 Sie, 토마스에게는 du로 말한다.
 - **HÄNDLERIN** — 중앙시장의 과일 상인.
 
-## Szene 1 — Küche des Pfarrhauses · 교구 사택 주방, 월요일 아침
+## Szene 1 — Küche des Pfarrhauses · 교구 사택 주방, 이튿날 아침
 
 **GISELA:** Guten Morgen! Sind Sie die beiden vom Pfarrbüro?
 > 안녕하세요! 교구 사무실에 오셨던 두 분인가요?
@@ -27,7 +27,7 @@
 **GISELA:** Ach, der kleine Tomás! Du warst so mager, ich habe dir immer ein Brot zugesteckt.
 > 아, 꼬마 토마스! 너 너무 말라서 내가 늘 빵을 슬쩍 쥐여 줬지.
 
-**TOMAS:** Stimmt, Sie verkauften Oma Eier, oder?
+**TOMAS:** Stimmt, Sie haben Oma Eier verkauft, oder?
 > 맞아요, 할머니께 달걀도 파셨죠, 그렇죠?
 
 **GISELA:** Klar. Und die junge Dame?
@@ -43,7 +43,7 @@
 > 휴가라, 그렇군요. 제가 말이 많지만, 신부님은 어디도 안 가셨어요.
 
 **HANNA:** Ach wirklich? Wo ist er dann?
-> 어머, 정말요? 그럼 어디 계세요?
+> 아, 정말요? 그럼 어디 계세요?
 
 **GISELA:** Im Gästezimmer, seit zwei Nächten schon.
 > 손님방에요, 벌써 이틀 밤째예요.
@@ -75,13 +75,13 @@
 **HANNA:** Wissen Sie denn, wer angerufen hat?
 > 누가 전화했는지 아세요?
 
-**GISELA:** Nein, eben nur: jemand aus Europa.
-> 아니요, 유럽에서 누군가라는 것뿐이에요.
+**GISELA:** Nein, nur dass es jemand aus Europa war.
+> 아니요, 유럽에서 누군가였다는 것뿐이에요.
 
 **GISELA:** Aber ich habe nichts gesagt, verstehen Sie?
 > 하지만 저는 아무 말도 안 했어요, 아시겠죠?
 
-**HANNA:** Klar, Frau Hartl. Sagen Sie ihm nur, dass Frau Keller zehn Minuten bittet.
+**HANNA:** Natürlich, Frau Hartl. Sagen Sie ihm nur, dass Frau Keller zehn Minuten bittet.
 > 물론이죠, 하르틀 부인. 켈러가 십 분만 부탁한다고만 전해 주세요.
 
 **GISELA:** Das kann ich tun. Setzen Sie sich, ich bringe ihm gleich den Kaffee.
@@ -119,19 +119,19 @@
 **ANSELM:** Das hieß wohl "Hilfswerk Sankt Ansgar".
 > 아마 "성 안스가르 구호회"였을 거예요.
 
-**HANNA:** Sie erinnern sich genau, Pater. Damals waren Sie doch noch ein Kind.
-> 정확히 기억하시네요, 신부님. 그땐 어린아이셨을 텐데요.
+**HANNA:** Sie erinnern sich genau, Pater. Damals waren Sie doch noch gar nicht geboren.
+> 정확히 기억하시네요, 신부님. 그땐 태어나기도 전이셨을 텐데요.
 
 **ANSELM:** Ja, 1983 wurde ich hier Priester.
 > 네, 1983년에 여기서 사제가 됐어요.
 
-**ANSELM:** Mein Vorgänger gab sie mir halt.
+**ANSELM:** Mein Vorgänger gab sie mir einfach.
 > 전임자가 그냥 넘겨줬어요.
 
 **HANNA:** Und wofür wurden die Spenden verwendet? In der Chronik steht nur "Hilfe für Heimatlose".
 > 그 기부금은 어디에 쓰였나요? 연대기엔 "고향 잃은 이들을 위한 도움"뿐이에요.
 
-**ANSELM:** Essen, Medizin, ein paar Betten halt.
+**ANSELM:** Essen, Medizin, ein paar Betten.
 > 음식, 약, 침대 몇 개 정도요.
 
 **ANSELM:** Man darf das nicht mit heutigen Augen sehen. Damals haben Menschen gehungert.
@@ -158,16 +158,16 @@
 **TOMAS:** Danke, Pater. Johanna, ich lese dir die Einträge vor, du schreibst die Beträge auf.
 > 감사합니다, 신부님. 요한나, 내가 기재를 읽을 테니 넌 금액을 적어.
 
-**TOMAS:** Fang mal mit 1951 an.
-> 1951년부터 한번 시작해.
+**TOMAS:** Fang mal mit 1951 an. Erstes Quartal: Eingang aus Genua, achtzehntausendvierhundert Dollar.
+> 1951년부터 한번 시작해. 1분기: 제노바에서 입금, 18,400달러.
 
-**HANNA:** Gut. Eingang aus Genua, achtzehntausendvierhundert Dollar? Habe ich das richtig verstanden?
-> 좋아. 제노바에서 입금, 18,400달러? 내가 맞게 이해했어?
+**HANNA:** Gut, ich schreibe achtzehntausendvierhundert Dollar auf. Habe ich das richtig verstanden?
+> 좋아, 18,400달러라고 적을게. 내가 맞게 이해했어?
 
 **TOMAS:** Genau. Dazu der Vermerk "Spende für Heimatlose, laut Schreiben des Hilfswerks".
 > 맞아. 메모는 "고향 잃은 이들을 위한 기부, 구호회 서한에 따름"이야.
 
-**TOMAS:** Zweites und drittes: eben derselbe Betrag.
+**TOMAS:** Zweites und drittes: genau derselbe Betrag.
 > 2분기와 3분기도 똑같은 금액이야.
 
 **HANNA:** Und der Vermerk? Immer gleich, ja?
@@ -217,8 +217,8 @@
 **GISELA:** Sieben Enkel, und zwei Urenkel, ja.
 > 손주 일곱에 증손자 둘이에요, 네.
 
-**GISELA:** Er heißt Matías, aber meine Tochter ruft ihn Matti. Ich zeige Ihnen später ein Foto.
-> 이름은 마티아스인데 딸은 마티라고 불러요. 나중에 사진 보여 드릴게요.
+**GISELA:** Einer der Urenkel heißt Matías, aber meine Tochter ruft ihn Matti. Ich zeige Ihnen später ein Foto.
+> 증손자 한 명은 이름이 마티아스인데 딸은 마티라고 불러요. 나중에 사진 보여 드릴게요.
 
 **HANNA:** Sehr gern. Darf ich Sie etwas fragen? Wie lange leben Sie schon hier?
 > 아주 기꺼이요. 하나 여쭤봐도 될까요? 여기서 얼마나 사셨어요?
@@ -300,7 +300,7 @@
 **HÄNDLERIN:** Sie haben noch Staub auf den Schuhen. Und die Dame hält ihre Tasche wie jemand, der gerade ankam.
 > 신발에 먼지가 묻어 있고, 이분은 막 도착한 사람처럼 가방을 들고 있어요.
 
-**HÄNDLERIN:** Das sehe ich eben jeden Tag.
+**HÄNDLERIN:** Das sehe ich jeden Tag.
 > 매일 보는 모습이거든요.
 
 **HANNA:** Gute Beobachtung. Ich nehme zwei Papayas und ein Kilo Mangos, bitte. Was macht das zusammen?
@@ -309,8 +309,8 @@
 **HÄNDLERIN:** Fünfzigtausend Guaraníes. Für Sie dreißigtausend, weil Sie so höflich fragen.
 > 5만 과라니예요. 공손하게 물으시니 3만만 받을게요.
 
-**HANNA:** Das ist sehr freundlich, danke. Hier sind dreißigtausend, der Rest ist für die Mühe.
-> 정말 친절하시네요. 여기 3만이고 나머지는 수고비예요.
+**HANNA:** Das ist sehr freundlich, danke. Hier sind dreißigtausend. Vielen Dank für den guten Preis.
+> 정말 친절하시네요. 여기 3만이에요. 좋은 가격에 감사해요.
 
 **TOMAS:** Na, siehst du? So macht man Freunde.
 > 봐, 이렇게 친구를 사귀는 거야.
@@ -329,13 +329,13 @@
 **TOMAS:** Schau dir mal diese Randnotizen an. Im dritten Quartal 1951 wechselt die Handschrift.
 > 이 여백 메모 좀 봐. 1951년 3분기에 필체가 바뀌어.
 
-**TOMAS:** Erst Tinte, dann halt Bleistift, gerade.
+**TOMAS:** Erst Tinte, dann Bleistift, gerade.
 > 처음엔 잉크, 그다음엔 연필, 반듯하게.
 
 **HANNA:** Das ist wichtig. Entweder hat der Kassenwart gewechselt, oder jemand hat die Seiten nachträglich geändert.
 > 중요해. 회계 담당이 바뀌었거나, 누가 나중에 페이지를 고쳤거나 둘 중 하나야.
 
-**HANNA:** Wir müssen beides halt trennen.
+**HANNA:** Wir müssen beides auseinanderhalten.
 > 둘을 그냥 구별해야 해.
 
 **TOMAS:** Und wie? Ich sehe nur, dass die Bleistiftzahlen ordentlicher aussehen.
@@ -350,7 +350,7 @@
 **HANNA:** Ein ehrlicher Wechsel hat einen Moment, in dem alte und neue Schrift nebeneinander stehen.
 > 정직한 교체에는 옛 필체와 새 필체가 나란히 있는 순간이 있어.
 
-**HANNA:** Hier gibt es eben keinen Übergang.
+**HANNA:** Hier gibt es keinen Übergang.
 > 여긴 이행이 아예 없어.
 
 **TOMAS:** Ach so. Das heißt, jemand hat die Bücher frisiert?
@@ -362,7 +362,7 @@
 **HANNA:** Einen Schnitt zwischen September und Oktober 1951, danach nur Beträge, die glatt auf hundert Dollar enden.
 > 1951년 9월과 10월 사이의 단절, 그 뒤엔 100달러 단위로 딱 떨어지는 금액뿐이라는 것.
 
-**HANNA:** Der Rest ist halt Interpretation.
+**HANNA:** Der Rest ist Interpretation.
 > 나머지는 그냥 해석이야.
 
 **TOMAS:** Du bist die Einzige, die bei einem Verdacht zuerst fragt, was man beweisen kann.
@@ -377,11 +377,11 @@
 **TOMAS:** Erledigt. Und das Datum? Ich habe das Gefühl, da wusste jemand, dass die Bücher mal geprüft werden könnten.
 > 적었어. 날짜는? 그때 누군가 장부가 언젠가 검토될 수 있다는 걸 알았다는 느낌이야.
 
-**HANNA:** Das ist nur eine Arbeitshypothese, eben.
+**HANNA:** Das ist nur eine Arbeitshypothese.
 > 그건 작업 가설일 뿐이야.
 
 **HANNA:** Lass uns die folgenden zwei Jahre noch mal lesen und nach Quittungen ohne Gegenzeichnung suchen.
-> 이후 이 년 치를 다시 읽고 반대 서명 없는 영수증을 찾아보자.
+> 이후 이 년 치를 다시 읽고 연서 없는 영수증을 찾아보자.
 
 **TOMAS:** Gut, ich lese die Belege vor, du notierst die Nummer.
 > 좋아, 내가 증빙을 읽을 테니 넌 번호를 적어.
@@ -436,7 +436,7 @@
 **HANNA:** Genau, ein fester Verteilungsschlüssel.
 > 맞아, 고정된 배분 키지.
 
-**HANNA:** Nur "Sammelkonto L", ohne Verwendungszweck, halt.
+**HANNA:** Nur "Sammelkonto L", ohne Verwendungszweck.
 > "수집 계좌 L"뿐이고 사용 목적은 없어.
 
 **HANNA:** Jemand hat die Summe jedes Quartal abgezweigt, bevor das Geld bei der Gemeinde war.
@@ -457,7 +457,7 @@
 **TOMAS:** Dann ist der Pater selbst die Gegenprobe. Er hat die Bücher geführt.
 > 그럼 검증은 신부님 본인이네. 장부를 맡았으니까.
 
-**HANNA:** Na ja, er übernahm sie nur.
+**HANNA:** Na ja, er hat sie nur übernommen.
 > 글쎄, 물려받았을 뿐이야.
 
 **HANNA:** Aber er hat sie jahrzehntelang verwahrt und verängstigt reagiert, als wir Genua erwähnten.
@@ -591,8 +591,8 @@
 **ANSELM:** Ja, in der Sakristei: eine Blechkassette.
 > 네, 성구실에 양철 상자가 있어요.
 
-**ANSELM:** Seit 1983 habe ich sie nie geöffnet. Mein Vorgänger sagte, sie gehöre nicht zur Gemeinde.
-> 1983년부터 한 번도 열지 않았습니다. 전임자가 교구 것이 아니라고 했거든요.
+**ANSELM:** Seit 1983 habe ich sie kaum geöffnet. Mein Vorgänger sagte, sie gehöre nicht zur Gemeinde.
+> 1983년부터 거의 열어 본 적이 없습니다. 전임자가 교구 것이 아니라고 했거든요.
 
 **ANSELM:** Darin liegen zwei Blätter, die er jeden Winter geprüft hat.
 > 안에 두 장이 있고, 전임자는 해마다 겨울에 그걸 점검했어요.
@@ -708,7 +708,7 @@
 **TOMAS:** Johanna, Frau Hartl hat eben angerufen. Sie klang ganz verwirrt.
 > 요한나, 방금 하르틀 부인이 전화했어. 완전히 당황한 목소리였어.
 
-**TOMAS:** Sie redet halt so schnell.
+**TOMAS:** Sie redet ja immer so schnell.
 > 워낙 빨리 말하시잖아.
 
 **HANNA:** Gib mir das Telefon. Frau Hartl, hier ist Johanna Keller. Erzählen Sie bitte langsam, was passiert ist.
@@ -756,8 +756,8 @@
 **HANNA:** Ich glaube nicht an Zufälle, die so gut in einen Zeitplan passen.
 > 일정에 이렇게 잘 들어맞는 우연은 안 믿어.
 
-**HANNA:** Frau Hartl, ich fahre jetzt nach San Lorenzo. Würden Sie mich dort zu ihm bringen?
-> 하르틀 부인, 지금 산 로렌소로 갈게요. 저를 신부님께 데려다 주시겠어요?
+**HANNA:** Frau Hartl, ich fahre jetzt nach San Lorenzo. Wie heißt die Klinik, und wo frage ich nach ihm?
+> 하르틀 부인, 지금 산 로렌소로 갈게요. 병원 이름이 뭐고 어디서 신부님을 찾으면 되나요?
 
 ## Sprechübung (말하기 연습)
 
@@ -796,7 +796,7 @@
 
 | # | Deutsch | 한국어 |
 |---|---|---|
-| 1 | die Spendenbücher sichten | 기부 장부를 검토하다 |
+| 1 | die Kassenbücher sichten | 회계 장부를 검토하다 |
 | 2 | eine Differenz feststellen | 차액을 확인하다 |
 | 3 | ein fester Verteilungsschlüssel | 고정된 배분 키 |
 | 4 | Geld abzweigen | 돈을 빼돌리다 |

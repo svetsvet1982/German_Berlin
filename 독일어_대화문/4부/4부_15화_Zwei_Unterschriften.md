@@ -39,7 +39,7 @@
 > 그림이 정말 반환된다는 거죠?
 
 **LINDNER:** Ja, Frau Beermann. Das Gericht hat Ihnen das Bild zugesprochen.
-> 네, 베어만 부인. 법원이 그림을 부인께 인정했습니다.
+> 네, 베어만 씨. 법원이 그림을 베어만 씨에게 인정했습니다.
 
 **LINDNER:** Und es hat ausdrücklich festgestellt, dass es ein erzwungener Verkauf war.
 > 그리고 강요된 매각이었다고 명시적으로 확인했습니다.
@@ -74,8 +74,8 @@
 **MARQUARDT:** Verzeihung! Ich bin ja nur ungeduldig.
 > 죄송합니다! 성급했을 뿐이에요.
 
-**MARQUARDT:** Im Interesse meiner Mandantin geht es eben um mehr als ein Bild.
-> 의뢰인의 이익이 걸린 건 어차피 그림 하나 이상이라서요.
+**MARQUARDT:** Im Interesse meiner Mandantin geht es um mehr als ein Bild.
+> 의뢰인의 이익이 걸린 건 그림 하나 이상이라서요.
 
 **FRICKE:** Genau darauf wollte ich noch kommen.
 > 바로 그 점을 말하려던 참입니다.
@@ -96,7 +96,7 @@
 > 이로써 기일을 마칩니다.
 
 **FRICKE:** Frau Beermann, ich wünsche Ihnen alles Gute. Ich hoffe, das Bild hängt bald wieder dort, wo es hingehört.
-> 베어만 부인, 건승을 빕니다. 그림이 곧 제자리에 걸리기를 바랍니다.
+> 베어만 씨, 건승을 빕니다. 그림이 곧 제자리에 걸리기를 바랍니다.
 
 **MIRIAM:** Ich danke Ihnen, Frau Vorsitzende. Heute denke ich auch an die Menschen, die kein Gericht mehr finden konnten.
 > 감사합니다, 재판장님. 오늘은 법원을 찾아갈 수조차 없었던 사람들도 생각하고 있어요.
@@ -107,7 +107,7 @@
 ## Szene 2 — Gerichtsflur · 복도, 선고 직후
 
 **MARQUARDT:** Frau Becker, Frau Maier, einen Moment!
-> 베커 씨, 마이어 검사님, 잠깐만요!
+> 베커 씨, 마이어 씨, 잠깐만요!
 
 **MARQUARDT:** Ich möchte Ihnen beiden doch gratulieren, auch wenn Sie das nicht erwarten.
 > 두 분께 축하드리고 싶습니다, 기대하진 않으셨겠지만요.
@@ -118,10 +118,10 @@
 **JUDITH:** Die Berufung ist doch schon formuliert.
 > 항소 이유서도 이미 쓰여 있겠죠.
 
-**MARQUARDT:** Sie kennen mich eben, Frau Maier.
-> 저를 잘 아시는군요, 마이어 검사님.
+**MARQUARDT:** Sie kennen mich, Frau Maier.
+> 저를 잘 아시는군요, 마이어 씨.
 
-**MARQUARDT:** Ich gebe zu, das Bild ist verloren. Aber über das Vermögen der Stiftung hat das Gericht eben nichts entschieden.
+**MARQUARDT:** Ich gebe zu, das Bild ist verloren. Aber über das Vermögen der Stiftung hat das Gericht nichts entschieden.
 > 그림이 넘어간 건 인정합니다. 하지만 법원은 재단 재산에 대해선 아무것도 결정하지 않았어요.
 
 **HANNA:** Meinen Sie die Erträge der Achtzigerjahre?
@@ -130,7 +130,7 @@
 **HANNA:** Die stehen doch im Hauptbuch.
 > 그건 원장에 적혀 있잖아요.
 
-**MARQUARDT:** Ich meine halt alles, was die Stiftung rechtmäßig erworben hat.
+**MARQUARDT:** Ich meine alles, was die Stiftung rechtmäßig erworben hat.
 > 재단이 적법하게 취득한 전부를 말합니다.
 
 **MARQUARDT:** Das Bild war ein Fehler der Vergangenheit. Der Rest ist doch Eigentum der Stiftung.
@@ -170,7 +170,7 @@
 > 그건 예의가 아니라 메시지였어. 그는 테스머가 사라졌다는 걸 알고 있었어.
 
 **HANNA:** Ja, und er wollte, dass wir wissen, dass er es weiß.
-> 응, 그리고 그는 우리가 그걸 알기를 원했지.
+> 응, 그리고 그는 자기가 안다는 걸 우리가 알기를 원했지.
 
 **HANNA:** Ich schreibe es ja in meinen Vermerk, mit Uhrzeit und Wortlaut.
 > 시각과 문구를 같이 메모에 적어 둘게.
@@ -185,12 +185,12 @@
 > 혼자 가고 싶지 않아서요.
 
 **HANNA:** Gern, Frau Beermann. Ich komme um vier, vorher besprechen wir im Büro noch die Lage.
-> 기꺼이요, 베어만 부인. 4시에 갈게요, 그 전에 사무실에서 상황 회의를 하고요.
+> 기꺼이요, 베어만 씨. 4시에 갈게요, 그 전에 사무실에서 상황 회의를 하고요.
 
 ## Szene 3 — Besprechungsraum · BND 회의실, 오전 11시 30분
 
-**KONRAD:** Guten Morgen zusammen. Wir haben ein Urteil, das erste Ziel ist erreicht.
-> 모두 좋은 아침. 판결이 나왔고 첫 목표는 달성했다.
+**KONRAD:** Guten Tag zusammen. Wir haben ja ein Urteil, das erste Ziel ist erreicht.
+> 모두 안녕. 판결이 나왔고 첫 목표는 달성했다.
 
 **KONRAD:** Aber wir haben auch einen Mann verloren.
 > 하지만 한 사람을 잃기도 했지.
@@ -210,7 +210,7 @@
 **PAUL:** Na gut, dann fang an. Aber ich spiele den Teufelsadvokaten bei der unbequemen Hypothese.
 > 좋아, 시작해. 대신 불편한 가설에서는 내가 악마의 변호인을 맡을게.
 
-**YUSUF:** Das ist eben Pauls Art, nett zu sein.
+**YUSUF:** Das ist Pauls Art, nett zu sein.
 > 그게 파울식 친절이지.
 
 **YUSUF:** Hanna, die Tafel ist schon fertig.
@@ -234,7 +234,7 @@
 **KONRAD:** Gut formuliert. Jetzt die Belege.
 > 잘 정리했다. 이제 증거다.
 
-**KONRAD:** Was haben wir wirklich?
+**KONRAD:** Was haben wir denn wirklich?
 > 우리가 실제로 가진 건 뭐지?
 
 **YUSUF:** Beleg eins: das Hauptbuch aus Zürich, mit zwei Unterschriften pro Eintrag.
@@ -244,12 +244,12 @@
 > K는 재단으로 지급을 승인하고요.
 
 **YUSUF:** Das A steht für eine frühere Staatssicherheitsstelle und quittiert den Eingang von Akten.
-> A는 구 국가보위부 계열 부서로 서류 입수를 확인해요.
+> A는 구 슈타지 계열 부서로 서류 입수를 확인해요.
 
 **PAUL:** Das spricht auf den ersten Blick für Hypothese eins: Die Kordon zahlt, die Kameraden liefern.
-> 얼핏 보면 가설 1에 유리하군. 코르도네가 지급하고 동지들이 납품하니까.
+> 얼핏 보면 가설 1에 유리하군. 코르도네가 지급하고 카메라덴이 납품하니까.
 
-**HANNA:** Nur dass die A-Unterschrift eben nicht bloß quittiert.
+**HANNA:** Nur dass die A-Unterschrift nicht bloß quittiert.
 > 다만 A 서명은 확인만 하는 게 아니에요.
 
 **HANNA:** Bei neun Einträgen steht sie vorn.
@@ -259,7 +259,7 @@
 > 그게 정확히 무슨 뜻이지?
 
 **HANNA:** Wer zuerst unterschreibt, stellt die Bedingung. Neunmal ließen die Kameraden das Geld erst freigeben.
-> 먼저 서명하는 쪽이 조건을 걸죠. 동지들이 아홉 번이나 돈을 먼저 풀게 했어요.
+> 먼저 서명하는 쪽이 조건을 걸죠. 카메라덴이 아홉 번이나 돈을 먼저 풀게 했어요.
 
 **YUSUF:** Das ist Beleg zwei.
 > 그게 증거 2예요.
@@ -268,10 +268,10 @@
 > 증거 3은 카나리아 함정이고요. 변형을 셋 뿌렸죠.
 
 **YUSUF:** Zwei kamen am selben Abend zur selben Stunde zurück: die von Falk und die der Kameraden.
-> 둘, 곧 팔크 쪽과 동지들 쪽이 같은 날 저녁 같은 시각에 돌아왔어요.
+> 둘, 곧 팔크 쪽과 카메라덴 쪽이 같은 날 저녁 같은 시각에 돌아왔어요.
 
 **PAUL:** Vielleicht haben Falk und die Kameraden ja dieselbe Quelle. Das wäre Hypothese eins.
-> 팔크와 동지들이 같은 출처를 공유할 수도 있지. 그럼 가설 1이야.
+> 팔크와 카메라덴이 같은 출처를 공유할 수도 있지. 그럼 가설 1이야.
 
 **HANNA:** Möglich. Der Verein reagierte aber nie.
 > 가능해요. 하지만 협회는 한 번도 반응하지 않았어요.
@@ -282,11 +282,11 @@
 **YUSUF:** Dann schreibe ich also bei Hypothese eins ein Minus, bei drei ein Plus.
 > 그럼 가설 1에는 마이너스, 가설 3에는 플러스를 적을게.
 
-**YUSUF:** Beleg vier ist Tessmer selbst, seine Aussage vom Dienstag.
-> 증거 4는 테스머 본인, 화요일의 진술이야.
+**YUSUF:** Beleg vier ist Tessmer selbst, seine Aussage im Vereinsheim.
+> 증거 4는 테스머 본인, 클럽하우스에서 한 진술이야.
 
 **HANNA:** Er sagte, die Kordon nehme die Papiere, und die Kameraden verbrauchten das Geld.
-> 코르도네는 서류를 가져가고 동지들은 돈을 쓴다고 했어요.
+> 코르도네는 서류를 가져가고 카메라덴은 돈을 쓴다고 했어요.
 
 **HANNA:** Beide haben ja eine Versicherung in der Schublade. Das passt zu keiner einseitigen Hypothese.
 > 서로 상대의 서랍에 보험을 쥐고 있고요. 일방적인 가설과는 맞지 않죠.
@@ -295,12 +295,12 @@
 > 그는 이해관계가 있잖아.
 
 **PAUL:** Ich bleibe beim Teufelsadvokaten: Er lenkt uns bewusst zu Hypothese drei, damit wir die Kameraden nicht als Täter sehen.
-> 악마의 변호인을 계속 할게. 우리가 동지들을 가해자로 보지 않게 일부러 가설 3으로 유도했을 수도 있어.
+> 악마의 변호인을 계속 할게. 우리가 카메라덴을 가해자로 보지 않게 일부러 가설 3으로 유도했을 수도 있어.
 
-**KONRAD:** Ein guter Einwand, Paul. Deshalb gewichten wir Beleg vier eben niedriger.
+**KONRAD:** Ein guter Einwand, Paul. Deshalb gewichten wir Beleg vier niedriger.
 > 좋은 반론이다, 파울. 그래서 증거 4는 비중을 낮게 둔다.
 
-**KONRAD:** Unterschriften lassen sich nicht ändern.
+**KONRAD:** Unterschriften lassen sich ja nicht ändern.
 > 서명은 나중에 고칠 수 없지.
 
 **KONRAD:** Was sagt Beleg fünf?
@@ -316,7 +316,7 @@
 > 마르쿠아르트는 오늘 아침 이미 알고 있었죠.
 
 **PAUL:** Dann fließen Informationen beiderseits zur Kordon. Aber sie weiß auch Dinge über die Kameraden. Das spricht für gegenseitige Nutzung.
-> 그럼 정보가 양쪽에서 코르도네로 흐르는 거네. 하지만 코르도네도 동지들에 관해 아는 게 있어. 상호 이용을 가리키지.
+> 그럼 정보가 양쪽에서 코르도네로 흐르는 거네. 하지만 코르도네도 카메라덴에 관해 아는 게 있어. 상호 이용을 가리키지.
 
 **HANNA:** Sehen wir uns mal die Matrix an.
 > 매트릭스를 보죠.
@@ -330,7 +330,7 @@
 **YUSUF:** Hypothese drei hat nirgends ein Minus.
 > 가설 3은 어느 열에도 마이너스가 없어.
 
-**YUSUF:** Bleibt eben die am wenigsten widerlegte.
+**YUSUF:** Bleibt die am wenigsten widerlegte.
 > 그러면 가장 덜 반박된 가설이 남지.
 
 **PAUL:** Hm. Zu sauber, finde ich.
@@ -352,7 +352,7 @@
 > 둘 다 가설 3으로 설명이 돼요.
 
 **HANNA:** Er arbeitet für die Kordon, hat aber Verbindungen zum Verein. Und der hat eigene Interessen an den Kameraden.
-> 그는 코르도네의 수주자지만 협회와도 연결돼 있고, 협회는 동지들에게 자체 이해관계가 있어요.
+> 그는 코르도네의 수주자지만 협회와도 연결돼 있고, 협회는 카메라덴에게 자체 이해관계가 있어요.
 
 **YUSUF:** Dann setze ich ihn mal auf die Liste der Beobachteten. Ich nenne sie die Wartebank.
 > 그럼 지켜보는 목록에 올릴게요. 저는 그걸 대기석이라고 불러요.
@@ -371,7 +371,7 @@
 **JUDITH:** Entschuldigt die Verspätung. Ich habe mit der Geschäftsstelle gesprochen.
 > 늦어서 미안. 사무과와 이야기하고 왔어.
 
-**JUDITH:** Das Urteil wird heute noch zugestellt.
+**JUDITH:** Das Urteil wird ja heute noch zugestellt.
 > 판결문은 오늘 중에 송달돼.
 
 **JUDITH:** Erst dann beginnt die Berufungsfrist von einem Monat.
@@ -380,13 +380,13 @@
 **KONRAD:** Legt Marquardt denn fristgerecht Berufung ein?
 > 마르쿠아르트가 기한 내에 항소하겠죠?
 
-**JUDITH:** Ja, aber nur zum Restvermögen.
-> 그래, 다만 나머지 재산에 한해서야.
+**JUDITH:** Ja, aber es geht ihm nur um das Restvermögen.
+> 그래, 다만 그의 관심은 나머지 재산뿐이야.
 
 **PAUL:** Und das Bild selbst?
 > 그럼 그림 자체는?
 
-**JUDITH:** Die Herausgabe wird er kaum anfechten.
+**JUDITH:** Die Herausgabe wird er wohl kaum anfechten.
 > 인도는 거의 다투지 않을 거야.
 
 **JUDITH:** Sonst lenkt er die Aufmerksamkeit auf die Stiftung, die ja nicht gutgläubig erworben hat.
@@ -449,7 +449,7 @@
 **HANNA:** Das war ja zu erwarten.
 > 예상했던 일이에요.
 
-**HANNA:** Ich bereite einen Vermerk vor. Wir behandeln ihn weiter als Zeugen in Gefahr.
+**HANNA:** Ich bereite mal einen Vermerk vor. Wir behandeln ihn weiter als Zeugen in Gefahr.
 > 메모를 준비할게요. 그를 계속 위험에 처한 증인으로 취급하죠.
 
 ## Szene 5 — Konrads Büro · 분석부장실, 오후 2시 30분
@@ -496,17 +496,17 @@
 **KONRAD:** Er sagte doch, er bewahre den Ordner weder in Zürich noch in Berlin auf.
 > 그는 서류철을 취리히에도 베를린에도 두지 않는다고 했어.
 
-**KONRAD:** Ein Mann, der dreißig Jahre überlebt hat, legt eben nicht alles an einen Ort.
+**KONRAD:** Ein Mann, der dreißig Jahre überlebt hat, legt nicht alles an einen Ort.
 > 30년을 살아남은 사람은 한곳에 다 두지 않는 법이야.
 
 **HANNA:** Du kennst solche Menschen gut.
 > 이런 사람들을 잘 아시네요.
 
-**KONRAD:** Man begegnet ihnen in meinem Beruf eben zu oft.
+**KONRAD:** Man begegnet ihnen in meinem Beruf zu oft.
 > 내 직업에선 너무 자주 마주치지.
 
 **KONRAD:** Ich bitte dich nur um eines: Fahr heute mit Frau Beermann zum Bild.
-> 하나만 부탁하마. 오늘 베어만 부인과 그림을 보러 가라.
+> 하나만 부탁하마. 오늘 베어만 씨과 그림을 보러 가라.
 
 **KONRAD:** Und denk mal an etwas anderes als an Dokumente. Du hast es dir verdient.
 > 그리고 서류 말고 다른 걸 생각해 봐. 그럴 자격이 있어.
@@ -534,7 +534,7 @@
 **MIRIAM:** Mein Großvater sagte, hinter diesem Fenster habe seine Mutter immer auf ihn gewartet, wenn er spät aus der Schule kam.
 > 할아버지는 학교에서 늦게 오면 그 창문 뒤에서 어머니가 늘 기다리셨다고 했어요.
 
-**HANNA:** Ich sehe es.
+**HANNA:** Ja, ich sehe es.
 > 보여요.
 
 **HANNA:** Es sieht aus, als schaute dort jemand auf den Hof hinunter.
@@ -547,12 +547,12 @@
 > 누구에게 감사하는지 모르면서도 감사드려요.
 
 **HANNA:** Danken Sie doch Frau Kowalski, Herrn Lindner und Frau Maier.
-> 코발스키 씨와 린트너 박사님, 마이어 검사님께 감사하세요.
+> 코발스키 씨와 린트너 박사님, 마이어 씨께 감사하세요.
 
 **HANNA:** Und danken Sie sich selbst. Ohne Ihre Beharrlichkeit wäre nichts ans Licht gekommen.
-> 부인 자신에게도요. 끈기가 없었다면 아무것도 드러나지 않았을 거예요.
+> 본인에게도요. 끈기가 없었다면 아무것도 드러나지 않았을 거예요.
 
-**MIRIAM:** Ich überlasse das Bild der Galerie eben als Dauerleihgabe.
+**MIRIAM:** Ich überlasse das Bild der Galerie als Dauerleihgabe.
 > 이 그림은 갤러리에 장기 대여하겠어요.
 
 **MIRIAM:** Aber unter meinem Namen, mit dem Namen meines Großvaters und der ganzen Geschichte auf dem Schild.
@@ -573,17 +573,17 @@
 **MIRIAM:** Ja, das glaube ich auch. Würden Sie mir einen Gefallen tun?
 > 네, 저도 그렇게 믿어요. 부탁 하나 들어주시겠어요?
 
-**MIRIAM:** Bestellen Sie uns später in der Kantine einen Tee? Meine Beine sind heute nicht die besten.
-> 나중에 구내식당에서 차를 주문해 주실래요? 오늘은 다리가 별로 좋지 않아서요.
+**MIRIAM:** Bestellen Sie mir bitte in der Kantine einen Tee? Meine Beine sind heute nicht die besten.
+> 구내식당에서 차 한 잔 주문해 주실래요? 오늘은 다리가 별로 좋지 않아서요.
 
 **HANNA:** Natürlich. Setzen Sie sich einen Augenblick auf die Bank.
 > 물론이죠. 잠시 벤치에 앉아 계세요.
 
-**HANNA:** Ich bringe Ihnen den Tee. Mit Zitrone, wenn ich mich richtig erinnere?
-> 차를 가져다드릴게요. 레몬 넣은 걸로, 제가 기억하는 게 맞죠?
+**HANNA:** Ich bringe Ihnen den Tee. Pfefferminze, wenn ich mich richtig erinnere?
+> 차를 가져다드릴게요. 페퍼민트로, 제가 기억하는 게 맞죠?
 
-**MIRIAM:** Ja, mit Zitrone und ohne Zucker.
-> 네, 레몬 넣고 설탕은 빼고요.
+**MIRIAM:** Ja, genau, Pfefferminze.
+> 네, 맞아요, 페퍼민트요.
 
 **MIRIAM:** Sie haben ein gutes Gedächtnis.
 > 기억력이 좋으시네요.
@@ -591,11 +591,11 @@
 **MIRIAM:** Besser als manche Archive.
 > 몇몇 기록 보관소보다 낫군요.
 
-**HANNA:** Das ist halt mein Beruf, und ein bisschen Gewohnheit. Ich bin gleich zurück.
+**HANNA:** Das ist mein Beruf, und ein bisschen Gewohnheit. Ich bin gleich zurück.
 > 그게 제 직업이고 조금은 습관이에요. 금방 돌아올게요.
 
 **LINDNER:** Frau Beermann, wenn Sie einverstanden sind, setze ich die Übergabe für Donnerstag an. Das Urteil ist dann zugestellt.
-> 베어만 부인, 동의하신다면 인도를 목요일로 잡겠습니다. 그때면 판결문도 송달된 뒤예요.
+> 베어만 씨, 동의하신다면 인도를 목요일로 잡겠습니다. 그때면 판결문도 송달된 뒤예요.
 
 **LINDNER:** Der Restaurator prüft vorher den Rahmen.
 > 복원사가 먼저 액자를 점검하고 싶어 합니다.
@@ -647,8 +647,8 @@
 **YUSUF:** Apropos Ehrensache: Du schuldest mir noch zwei Kaffees von der Wette.
 > 명예 문제 말이 나왔으니, 내기에서 커피 두 잔 빚이 있어.
 
-**YUSUF:** Die Kaffeekasse bleibt offen. Ich habe sie schon in meine Tabelle eingetragen.
-> 커피 상자는 아직 열려 있어. 이미 내 표에 적어 놨지.
+**YUSUF:** Die Kaffees bleiben offen. Ich habe sie schon in meine Tabelle eingetragen.
+> 커피 빚은 아직 남아 있어. 이미 내 표에 적어 놨지.
 
 **HANNA:** Dann führen wir eben eine Regel ein.
 > 그럼 규칙을 하나 만들자.
@@ -666,13 +666,13 @@
 > 음료 두 잔 나왔습니다. 수프는 곧 나옵니다. 빵도 드릴까요?
 
 **HANNA:** Ja, gern. Ein Körbchen mit dunklem Brot und Butter.
-> 네, 좋아요. 어두운 빵과 버터 한 바구니요.
+> 네, 좋아요. 흑빵과 버터 한 바구니요.
 
 **HANNA:** Und jetzt stoßen wir mal an, Yusuf: auf Frau Beermann und auf das Bild.
-> 그리고 건배하자, 유수프. 베어만 부인과 그림을 위해.
+> 그리고 건배하자, 유수프. 베어만 씨과 그림을 위해.
 
 **YUSUF:** Auf Frau Beermann, und auf das Fenster.
-> 베어만 부인과 창문을 위해.
+> 베어만 씨과 창문을 위해.
 
 **YUSUF:** Und auf Tessmer, damit er irgendwo wieder seine Brille findet.
 > 그리고 테스머가 어디선가 안경을 다시 찾도록.
@@ -695,22 +695,22 @@
 **KELLNER:** Aber sicher, ein Tropfen steiermärkisches Kürbiskernöl, wie es sich gehört.
 > 물론이죠, 슈타이어마르크산 호박씨유 한 방울, 제대로 곁들여 드리겠습니다.
 
-**YUSUF:** Und nachher: Ich zahle mein Schnitzel, du deinen Zander, und die Kaffeekasse regeln wir morgen im Büro.
-> 그리고 나중에 나는 슈니첼 값, 넌 잔더 값을 내고, 커피 상자는 내일 사무실에서 정산하자.
+**YUSUF:** Und nachher: Ich zahle mein Schnitzel, du deinen Zander, und die Kaffees regeln wir morgen im Büro.
+> 그리고 나중에 나는 슈니첼 값, 넌 잔더 값을 내고, 커피는 내일 사무실에서 정산하자.
 
 ## Szene 8 — U-Bahn · 지하철, 밤 9시 30분
 
 **YUSUF:** Das war ja ein gutes Essen, auch wenn ich kein Dessert bekommen habe.
 > 좋은 식사였어, 디저트는 못 먹었지만.
 
-**YUSUF:** Wir machen die Rechnung getrennt, aber die Wette behalte ich schon im Kopf.
-> 계산서는 따로 하지만 내기는 내가 기억해 둘 거야.
+**YUSUF:** Wir haben getrennt gezahlt, aber die Wette behalte ich im Kopf.
+> 계산은 따로 했지만 내기는 내가 기억해 둘 거야.
 
 **HANNA:** Du bist ja ein nachtragender Mensch.
 > 넌 뒤끝이 길구나.
 
-**HANNA:** Steigst du am Alexanderplatz um, oder fährst du bis Pankow?
-> 알렉산더 광장에서 갈아타? 아니면 판코브까지 가?
+**HANNA:** Steigst du am Alexanderplatz um, oder fährst du weiter?
+> 알렉산더 광장에서 갈아타? 아니면 계속 가?
 
 **YUSUF:** Ich steige am Alexanderplatz in die Linie fünf um und fahre bis Friedrichsfelde.
 > 알렉산더 광장에서 5호선으로 갈아타고 프리드리히스펠데까지 가.
@@ -727,7 +727,7 @@
 **HANNA:** Ja, aber nur kurz. Sie soll wissen, dass ich nicht böse bin.
 > 응, 하지만 잠깐만. 내가 화나지 않았다는 걸 알려 주고 싶어서.
 
-**HANNA:** Was Tessmer über meinen Vater erzählt hat, sage ich ihr eben noch nicht.
+**HANNA:** Was Tessmer über meinen Vater erzählt hat, sage ich ihr noch nicht.
 > 테스머가 아버지에 관해 한 이야기는 아직 말하지 않을 거야.
 
 **YUSUF:** Sie erfährt es irgendwann von dir, Hanna.
@@ -760,7 +760,7 @@
 **HANNA:** Mache ich. Grüß deine Schwester von mir, falls sie noch wach ist.
 > 그럴게. 네 여동생이 아직 깨어 있으면 안부 전해 줘.
 
-**YUSUF:** Sie ist eine Nachteule.
+**YUSUF:** Sie ist eben eine Nachteule.
 > 올빼미거든.
 
 **YUSUF:** Sie wartet bestimmt schon, um mich auszufragen.
@@ -849,17 +849,17 @@
 **HANNA:** Wir tauschen die Unterlagen offen aus, und Judith prüft, was verwertbar ist.
 > 서류는 투명하게 교환하고 쓸 수 있는 건 유디트가 검토해.
 
-**HANNA:** Die Konkurrenz bleibt halt unter uns, nicht zwischen den Behörden.
+**HANNA:** Die Konkurrenz bleibt unter uns, nicht zwischen den Behörden.
 > 경쟁은 우리 사이에서만 하고, 기관끼리 하면 안 되지.
 
-**YUSUF:** Ein weiser Satz. Den notiere ich mir unter «Zitate des Tages» für die Kaffeekasse.
-> 현명한 말이야. 커피 상자 장부의 «오늘의 명언» 칸에 적어 둘게.
+**YUSUF:** Ein weiser Satz. Den notiere ich mir in meiner Tabelle unter «Zitate des Tages».
+> 현명한 말이야. 내 표의 «오늘의 명언» 칸에 적어 둘게.
 
 **YUSUF:** Und was schreiben wir in die Überschrift? Das Urteil, die Rückgabe oder das hier?
 > 제목에는 뭐라고 쓸까? 판결, 반환, 아니면 이거?
 
-**HANNA:** Wir schreiben beides.
-> 둘 다 쓰자.
+**HANNA:** Wir schreiben alles auf.
+> 전부 쓰자.
 
 **HANNA:** Das Bild ist zurückgekehrt, aber das Geld, das aus ihm gemacht wurde, fließt gerade erst in die Politik.
 > 그림은 돌아왔지만 그 그림으로 만든 돈은 이제 막 정치로 흘러들기 시작했어.
@@ -896,7 +896,7 @@
 | Frage (질문) | Antwort A | Antwort B | 한국어 (질문 / 대답) |
 |---|---|---|---|
 | Und das Bild selbst? | Die Herausgabe wird er kaum anfechten. | Das Bild wird er wohl nicht anfechten. | 그럼 그림 자체는? / 인도는 거의 다투지 않을 거야. |
-| Legt Marquardt denn fristgerecht Berufung ein? | Ja, aber nur zum Restvermögen. | Davon gehe ich aus, nur zum Restvermögen. | 마르쿠아르트가 기한 내에 항소하겠죠? / 그래, 나머지 재산에 한해서. |
+| Legt Marquardt denn fristgerecht Berufung ein? | Ja, aber es geht ihm nur um das Restvermögen. | Davon gehe ich aus, ihm geht es nur um das Restvermögen. | 마르쿠아르트가 기한 내에 항소하겠죠? / 그래, 다만 그의 관심은 나머지 재산뿐이야. |
 | Wohin ist sie denn gegangen? | An einen eingetragenen Verein in Berlin-Mitte. | An einen Verein in der Nähe des Regierungsviertels. | 어디로 갔어? / 베를린 미테의 등기 협회로. |
 | Wer wusste davon? | Nur vier Namen, alle im Haus. | Niemand außerhalb des Hauses. | 누가 알았죠? / 사내 네 명뿐이었어요. |
 | Haben Sie reserviert? | Nein, wir haben nicht reserviert. | Nein, aber ein Fenstertisch wäre großartig. | 예약하셨나요? / 아니요, 예약 안 했어요. |

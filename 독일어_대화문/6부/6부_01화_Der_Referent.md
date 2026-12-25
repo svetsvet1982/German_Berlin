@@ -33,7 +33,7 @@
 **HANNA:** Also, du meinst die Stelle über Oskar Brandt, oder?
 > 오스카 브란트에 관한 대목이지, 맞지?
 
-**HANNA:** Der Bericht nennt ihn Sympathisanten, mehr nicht.
+**HANNA:** Der Bericht nennt ihn einen Sympathisanten, mehr nicht.
 > 보고서는 그를 동조자로만 적었어.
 
 **KONRAD:** Genau. Wir haben nichts Handfestes in der Hand.
@@ -57,7 +57,7 @@
 **KONRAD:** Und auch keine Aktennotiz, die später jemand gegen uns verwendet.
 > 나중에 우리를 겨냥할 기록도 남기지 마.
 
-**HANNA:** Verstanden. Wer weiß davon?
+**HANNA:** Verstanden. Wer weiß denn davon?
 > 알겠어. 누가 알고 있어?
 
 **KONRAD:** Du, ich und Yusuf. Mehr nicht.
@@ -69,25 +69,25 @@
 **KONRAD:** Vorher nicht.
 > 그전엔 안 돼.
 
-**HANNA:** Klingt vernünftig. Und wenn mich jemand in München beobachtet?
+**HANNA:** Klingt vernünftig. Und wenn mich jemand in München doch beobachtet?
 > 합리적이네. 뮌헨에서 누가 날 지켜보면?
 
 **KONRAD:** Dann brich ab, ruf mich an.
 > 그럼 중단하고 전화해.
 
-**KONRAD:** Keine Akte ist das Risiko wert.
-> 어떤 파일도 그 위험만큼 가치 없어.
+**KONRAD:** Keine Akte ist so ein Risiko wert.
+> 어떤 서류도 그만한 위험을 감수할 가치는 없어.
 
 **KONRAD:** Du bist mir wichtiger.
 > 네가 더 중요해.
 
-**HANNA:** Danke! Ich melde mich heute Abend.
+**HANNA:** Danke! Ich melde mich schon heute Abend.
 > 고마워! 오늘 저녁에 연락할게.
 
 **KONRAD:** Tu das. Und iss vorher etwas Vernünftiges.
 > 그래. 그리고 가기 전에 제대로 된 걸 먹어.
 
-**KONRAD:** Zugessen ist nämlich eine Beleidigung.
+**KONRAD:** Das Essen im Zug ist nämlich eine Beleidigung.
 > 기차 음식은 모욕이거든.
 
 ## Szene 2 — Yusufs Arbeitsplatz · 베를린, 같은 날 오전
@@ -95,8 +95,8 @@
 **YUSUF:** Da bist du ja! Kaffee? Lieber nicht.
 > 왔구나! 커피? 안 마시는 게 좋아.
 
-**YUSUF:** Das ist ein Kichererbsen-Experiment.
-> 볶은 병아리콩 실험이거든.
+**YUSUF:** Das ist halt ein Kichererbsen-Experiment.
+> 병아리콩 실험이거든.
 
 **HANNA:** Danke. Und? Was hast du gefunden?
 > 고마워. 그래서 뭘 찾았어?
@@ -116,13 +116,13 @@
 **HANNA:** Und alle drei betreffen München?
 > 세 개 다 뮌헨 관련이야?
 
-**YUSUF:** Alle drei. Immer Donnerstag oder Freitag.
+**YUSUF:** Alle drei, ja. Immer Donnerstag oder Freitag.
 > 전부. 항상 목요일이나 금요일이야.
 
 **YUSUF:** Offiziell war er im Wahlkreisbüro. Das Diensthandy war aber in Funkzellen im Münchner Norden.
 > 공식적으론 지역구 사무실이었는데 업무 폰은 뮌헨 북부 기지국에 있었어.
 
-**HANNA:** Ach, wie sicher ist das? Ohne Beschluss nimmt kein Gericht Funkzellendaten.
+**HANNA:** Wie sicher ist das? Ohne Beschluss nimmt kein Gericht Funkzellendaten.
 > 얼마나 확실해? 영장 없이는 법원이 기지국 데이터를 안 받아.
 
 **YUSUF:** Ich weiß: ein Hinweis, kein Beweis.
@@ -143,8 +143,8 @@
 **HANNA:** Gut, wer so auf eine Abrechnung verzichtet, will keine Spuren hinterlassen.
 > 정산을 포기하는 사람은 흔적을 남기고 싶지 않은 거네.
 
-**YUSUF:** Oder er ist sparsam. Aber ich habe seine Kaffeeausgaben gesehen.
-> 아니면 알뜰하거나. 근데 그의 커피 지출을 봤어, 알뜰하진 않더라.
+**YUSUF:** Oder er ist sparsam. Aber ich habe seine Kaffeeausgaben gesehen, sparsam ist anders.
+> 아니면 알뜰하거나. 근데 그 사람 커피 지출을 봤는데, 알뜰하진 않더라.
 
 **HANNA:** Mit wem trifft er sich denn?
 > 누구를 만나는데?
@@ -155,13 +155,13 @@
 **YUSUF:** Ich vermute schon die Isarwerk Wehrtechnik GmbH, einen Rüstungshersteller aus dem Münchner Norden.
 > 뮌헨 북부의 방산업체 이자르베르크 베어테흐닉 유한회사 같아.
 
-**YUSUF:** Die haben Exportgenehmigungen für Optronik.
+**YUSUF:** Die haben ja Exportgenehmigungen für Optronik.
 > 광학 장비 수출 허가가 있어.
 
 **HANNA:** Also dann schaue ich mir an, wer dort ein- und ausgeht.
 > 그럼 누가 드나드는지 볼게.
 
-**HANNA:** Schick mir alles zu Isarwerk, bitte.
+**HANNA:** Schick mir doch alles zu Isarwerk, bitte.
 > 이자르베르크 자료는 다 보내 줘.
 
 **YUSUF:** Schon in der Warteschlange. Und Hanna, pass auf dich auf.
@@ -178,7 +178,7 @@
 **FREMDE:** Der hat schon ganz andere Leute zur Verzweiflung gebracht.
 > 이 기계는 벌써 많은 사람을 절망시켰어요.
 
-**HANNA:** Gern. Ich will zum Gärtnerplatz.
+**HANNA:** Gern. Ich will eigentlich zum Gärtnerplatz.
 > 네. 게르트너플라츠로 가려고요.
 
 **HANNA:** Brauche ich eine Einzelfahrt oder eine Tageskarte?
@@ -190,7 +190,7 @@
 **FREMDE:** Eine Einzelfahrt kostet etwas über drei Euro.
 > 편도는 3유로 조금 넘어요.
 
-**FREMDE:** Tageskarte lohnt sich ab Fahrt drei.
+**FREMDE:** Eine Tageskarte lohnt sich ja ab Fahrt drei.
 > 일일권은 세 번째 승차부터 이득이에요.
 
 **HANNA:** Ja, heute und morgen mehrmals, auch nach Freimann.
@@ -214,7 +214,7 @@
 **FREMDE:** Sonst ist er ungültig, und die Kontrolleure sind gnadenlos.
 > 안 하면 무효고, 검표원들은 가차 없어요.
 
-**HANNA:** Danke, das hätte ich glatt vergessen.
+**HANNA:** Danke, das hätte ich ja glatt vergessen.
 > 고마워요, 깜빡할 뻔했어요.
 
 **HANNA:** In Berlin kauft man ja online.
@@ -240,7 +240,7 @@
 **HANNA:** Ich stehe ja am Marienplatz. Bis jetzt ist nichts aufgefallen.
 > 마리엔플라츠에 있어. 지금까진 눈에 띄는 게 없어.
 
-**HANNA:** Ach, du kennst die Regel: Einmal ist Zufall, zweimal ist Gewohnheit, dreimal ist Absicht.
+**HANNA:** Du kennst die Regel: Einmal ist Zufall, zweimal ist Gewohnheit, dreimal ist Absicht.
 > 규칙 알잖아. 한 번은 우연, 두 번은 습관, 세 번은 의도.
 
 **HANNA:** Gut, ich merke mir jedes Gesicht, das mir zweimal begegnet.
@@ -258,10 +258,10 @@
 **HANNA:** Also, zurück geht es über eine Straße mit langen, geraden Sichtlinien.
 > 돌아올 땐 시야가 길고 곧은 거리로.
 
-**HANNA:** Na ja, wer mir folgt, fällt auf oder verliert mich.
+**HANNA:** Wer mir folgt, fällt auf oder verliert mich.
 > 따라오는 사람은 눈에 띄거나 날 놓쳐.
 
-**YUSUF:** Und die Schaufenster? Spiegeln die nicht?
+**YUSUF:** Und die Schaufenster? Spiegeln die denn nicht?
 > 쇼윈도는? 거기 비치지 않아?
 
 **HANNA:** Stimmt, aber nur bei Tageslicht und mit etwas Geduld.
@@ -271,7 +271,7 @@
 > 신발 가게 앞에서 진열품을 보는 척해.
 
 **HANNA:** Gut, bleibt jemand dreimal an derselben Stelle stehen, notiere ich es.
-> 누가 같은 자리에서 세 번 멈추면 적어 둬.
+> 누가 같은 자리에서 세 번 멈추면 적어 둘 거야.
 
 **YUSUF:** Das ist schon das Gegenteil von meiner Arbeit. Ich suche Muster in Daten, du in Menschen.
 > 내 일의 정반대네. 나는 데이터에서, 너는 사람에게서 패턴을 찾아.
@@ -288,13 +288,13 @@
 **HANNA:** Die sehen eher nach Touristen aus.
 > 관광객 같아 보여.
 
-**YUSUF:** Merk dir trotzdem die Jacken. Am Viktualienmarkt wäre es kein Zufall mehr.
+**YUSUF:** Merk dir die Jacken trotzdem mal. Am Viktualienmarkt wäre es kein Zufall mehr.
 > 그래도 재킷은 기억해. 빅투알리엔마르크트에 또 나타나면 우연이 아니야.
 
 **HANNA:** Genau. Jetzt bleibe ich an einem Blumenstand stehen.
 > 맞아. 이제 꽃 가판대 앞에 서 있을게.
 
-**HANNA:** Na ja, wer mich beschattet, muss vorbei oder stehen bleiben.
+**HANNA:** Wer mich beschattet, muss vorbei oder stehen bleiben.
 > 미행하는 사람은 지나치거나 서야 해.
 
 **YUSUF:** Und? Irgendwas?
@@ -359,7 +359,7 @@
 **HANNA:** Ich habe einen leichten Schlaf.
 > 잠귀가 밝아서요.
 
-**EMPFANG:** Das lässt doch sich einrichten. Zimmer 412 im vierten Stock, mit Blick auf den Innenhof.
+**EMPFANG:** Das lässt sich einrichten. Zimmer 412 im vierten Stock, mit Blick auf den Innenhof.
 > 그렇게 해 드릴게요. 4층 412호, 안뜰이 보여요.
 
 **EMPFANG:** Aufzug links, hier die Schlüsselkarte.
@@ -371,7 +371,7 @@
 **HANNA:** Aber nennen Sie bitte nicht meine Zimmernummer.
 > 그런데 객실 번호는 말하지 말아 주세요.
 
-**EMPFANG:** Selbstverständlich, Diskretion gehört zu unserem Haus. Erwarten Sie Besuch?
+**EMPFANG:** Selbstverständlich, Diskretion gehört zu unserem Haus. Erwarten Sie denn Besuch?
 > 물론입니다, 비밀 보장은 기본이에요. 방문객이 오시나요?
 
 **HANNA:** Nein, im Gegenteil. Ich möchte mich erholen und nicht gestört werden.
@@ -391,7 +391,7 @@
 **YUSUF:** Eine Stunde ohne Nachricht, ehrlich nervös.
 > 한 시간째 소식이 없어서 정말 불안했어.
 
-**HANNA:** Ich bin halt im Hotel, Zimmer 412, Hofseite.
+**HANNA:** Ich bin im Hotel, Zimmer 412, Hofseite.
 > 호텔 412호, 안뜰 쪽이야.
 
 **HANNA:** Die Frau im dunklen Mantel ist mir auf der zweiten Schleife nicht mehr begegnet.
@@ -415,7 +415,7 @@
 **HANNA:** Ich habe doch zweimal Tempo und Richtung gewechselt, Rolltreppe zurück, Seitenstraße.
 > 두 번 속도와 방향을 바꿨어. 에스컬레이터 거꾸로, 골목길로.
 
-**HANNA:** Niemand hat zu deutlich reagiert.
+**HANNA:** Eigentlich hat niemand zu deutlich reagiert.
 > 누구도 너무 티 나게 반응하진 않았어.
 
 **YUSUF:** Also sind sie sehr gut, oder es gibt sie nicht.
@@ -433,7 +433,7 @@
 **HANNA:** Morgen prüfe ich es mit einer anderen Erkennungsrunde zum Treffpunkt.
 > 내일은 다른 탐지 루트로 약속 장소에 가서 확인할게.
 
-**YUSUF:** Und Konrad? Sagst du es ihm?
+**YUSUF:** Und Konrad? Sagst du es ihm denn?
 > 콘라트에겐? 말할 거야?
 
 **HANNA:** Gut, ich sage ihm die Wahrheit: Ein Verdacht, aber nichts Greifbares.
@@ -454,11 +454,8 @@
 **HANNA:** Wir haben schon genug Grauzonen.
 > 회색지대는 이미 충분해.
 
-**YUSUF:** Ach, wie immer die Stimme der Vernunft. Gute Nacht, Hanna.
-> 늘 이성의 목소리네. 잘 자, 한나.
-
-**YUSUF:** Gute Nacht, und schließ zweimal ab.
-> 잘 자, 문은 두 번 잠가.
+**YUSUF:** Wie immer die Stimme der Vernunft. Gute Nacht, Hanna, und schließ zweimal ab.
+> 늘 이성의 목소리네. 잘 자, 한나, 문은 두 번 잠가.
 
 ## Szene 7 — Ein Café im Glockenbachviertel · 뮌헨 글로켄바흐, 목요일 오전
 
@@ -471,13 +468,13 @@
 **HANNA:** Milchkaffee und Butterhörnchen, bitte.
 > 밀크커피와 버터 크루아상 주세요.
 
-**HANNA:** Also, könnte ich den Tisch am Fenster haben, wenn er frei ist?
+**HANNA:** Könnte ich den Tisch am Fenster haben, wenn er frei ist?
 > 창가 테이블이 비어 있으면 앉아도 될까요?
 
 **KELLNER:** Der ist frei, setzen Sie sich.
 > 비어 있어요, 앉으세요.
 
-**KELLNER:** Also, wollen Sie die Zeitung dazu? Die liegt auf dem Tresen.
+**KELLNER:** Wollen Sie die Zeitung dazu? Die liegt auf dem Tresen.
 > 신문도 드릴까요? 카운터에 있어요.
 
 **HANNA:** Gern, danke. Kennen Sie das Haus gegenüber?
@@ -504,19 +501,16 @@
 **HANNA:** Nein, ich bin nur neugierig. Ich schreibe an einem Artikel über Beratungsfirmen in München.
 > 아니요, 궁금해서요. 뮌헨 컨설팅 회사들에 관한 기사를 쓰고 있어요.
 
-**KELLNER:** Dann sind Sie hier richtig.
+**KELLNER:** Dann sind Sie hier genau richtig.
 > 그럼 잘 오셨어요.
 
-**YUSUF:** Hanna, hörst du mich? Ich habe Oskars Zug geprüft.
-> 한나, 들려? 오스카의 열차를 확인했어.
-
-**YUSUF:** Na ja, er kam um 8:47 Uhr am Hauptbahnhof an, mit einem Rollkoffer, allein.
-> 8시 47분에 중앙역 도착, 캐리어 하나, 혼자야.
+**YUSUF:** Hanna, hörst du mich? Ich habe Oskars Zug geprüft: Er kam um 8:47 Uhr am Hauptbahnhof an, mit einem Rollkoffer, allein.
+> 한나, 들려? 오스카의 열차를 확인했어. 8시 47분에 중앙역 도착, 캐리어 하나, 혼자야.
 
 **HANNA:** Danke. Ich sehe ihn gerade auf der anderen Straßenseite.
 > 고마워. 지금 길 건너편에 보여.
 
-**HANNA:** Er steht doch vor dem Eingang, trägt einen dunkelblauen Mantel und schaut oft nach hinten.
+**HANNA:** Er steht vor dem Eingang, trägt einen dunkelblauen Mantel und schaut oft nach hinten.
 > 입구 앞에 감청색 코트 차림으로 서서 자주 뒤를 봐.
 
 **YUSUF:** Also dann ist er selbst vorsichtig. Wer Verfolger fürchtet, hat meistens einen Grund.
@@ -590,7 +584,7 @@
 **KESSLER:** Darum unterstützen wir seit Jahren Fachpolitiker, im Rahmen des Erlaubten, versteht sich.
 > 그래서 수년째 전문 정치인들을 허용되는 범위 안에서 지원해 왔죠.
 
-**OSKAR:** Im Rahmen des Erlaubten. Ein schöner Ausdruck.
+**OSKAR:** Im Rahmen des Erlaubten. Das ist ja ein schöner Ausdruck.
 > 허용되는 범위 안에서라. 멋진 표현이네요.
 
 **KESSLER:** Ich bin doch Kaufmann, kein Jurist. Mir genügt es, wenn Ihr Büro und unsere Rechtsabteilung dasselbe lesen.
@@ -646,8 +640,8 @@
 **HANNA:** Dick. DIN A4, drei bis vier Zentimeter, mit Metallklammer.
 > 두꺼웠어. A4에 3~4센티미터, 금속 클립으로 봉했고.
 
-**HANNA:** Oskar hat unterschrieben und ihn sofort in die Aktentasche gesteckt.
-> 오스카는 서명하고 바로 서류가방에 넣었어.
+**HANNA:** Oskar hat eine Empfangsbestätigung unterschrieben und den Umschlag sofort in die Aktentasche gesteckt.
+> 오스카는 수령 확인서에 서명하고 봉투를 바로 서류가방에 넣었어.
 
 **YUSUF:** Eine Empfangsbestätigung? Das ist merkwürdig.
 > 수령 확인서라고? 이상한데.
@@ -655,16 +649,16 @@
 **YUSUF:** Also, wer Schmiergeld übergibt, lässt dafür keine Quittung unterschreiben.
 > 뇌물을 건네는 사람은 영수증에 서명을 안 받아.
 
-**HANNA:** Das habe ja ich auch gedacht. Es spricht eher für Unterlagen mit rechtlichem Gewicht.
+**HANNA:** Das habe ich auch gedacht. Es spricht eher für Unterlagen mit rechtlichem Gewicht.
 > 나도 그렇게 생각했어. 법적 비중이 있는 서류 쪽이야.
 
-**HANNA:** Ach, vielleicht ein Vertrag oder ein Gutachten. Oder ein Druckmittel gegen ihn.
+**HANNA:** Vielleicht ein Vertrag oder ein Gutachten. Oder ein Druckmittel gegen ihn.
 > 계약서나 감정서일 수도, 그를 겨냥한 압박 수단일 수도 있어.
 
 **YUSUF:** Oder beides. Ein selbst unterzeichnetes Beweisstück hält ihn fester als jede Drohung.
 > 아니면 둘 다. 본인이 서명한 증거물은 어떤 협박보다 단단히 붙잡아.
 
-**HANNA:** Das ist eben der unangenehme Gedanke. Wenn er ein Mitwisser ist, dann ein freiwilliger.
+**HANNA:** Das ist der unangenehme Gedanke. Wenn er ein Mitwisser ist, dann ein freiwilliger.
 > 그게 불편한 점이야. 공범이라면 자발적이겠지.
 
 **HANNA:** Also, wenn er ein Opfer ist, wurde er sehr geschickt in die Lage gebracht.
@@ -676,11 +670,11 @@
 **HANNA:** Ja. Im Biergarten saß ein Mann am Nachbartisch, der in dieselbe Richtung schaute wie ich.
 > 응. 비어가르텐 옆 테이블 남자가 나와 같은 방향을 보고 있었어.
 
-**HANNA:** Beweisen kann ich nichts, ehrlich.
-> 증명은 못 해, 정말로.
+**HANNA:** Beweisen kann ich auch hier nichts.
+> 여기서도 증명은 못 해.
 
-**HANNA:** Ich notiere Zeit, Ort und Kleidung.
-> 시간, 장소, 옷차림을 적어 둬.
+**HANNA:** Ich habe Zeit, Ort und Kleidung notiert.
+> 시간, 장소, 옷차림은 적어 뒀어.
 
 **YUSUF:** Also dann ist es noch kein Befund. Aber Konrad wollte, dass du anrufst, wenn etwas auffällt.
 > 아직 확정은 아니네. 그래도 콘라트는 눈에 띄는 게 있으면 전화하라고 했잖아.
@@ -688,11 +682,11 @@
 **HANNA:** Na ja, ich rufe ihn nachher an und schildere nur, was ich gesehen habe.
 > 이따 전화해서 본 것만 설명할게.
 
-**YUSUF:** Wie willst du denn das herausfinden? Oskar fragen kannst du schlecht.
-> 어떻게 알아낼 건데? 오스카에게 물을 순 없잖아.
+**YUSUF:** Und wie willst du herausfinden, ob er Mitwisser oder Opfer ist? Oskar fragen kannst du schlecht.
+> 그럼 그가 공범인지 피해자인지 어떻게 알아낼 건데? 오스카에게 물을 순 없잖아.
 
 **HANNA:** Nein, aber ich kann das Unternehmen fragen, das ihn beschenkt hat.
-> 안 되지, 하지만 그를 대접한 회사엔 물을 수 있어.
+> 안 되지, 하지만 그에게 선물을 건넨 회사엔 물을 수 있어.
 
 **HANNA:** Isarwerk hat sicher einen Messetermin. Such mir bitte den nächsten.
 > 이자르베르크는 분명 박람회가 있을 거야. 다음 일정을 찾아 줘.
@@ -706,7 +700,7 @@
 **YUSUF:** Mein Spezialgebiet. Gib mir einen Tag.
 > 내 전문 분야야. 하루만 줘.
 
-**YUSUF:** Also dann gehörst du einer Beratungsfirma an, die es auf dem Papier seit Jahren gibt.
+**YUSUF:** Dann gehörst du einer Beratungsfirma an, die es auf dem Papier seit Jahren gibt.
 > 그러면 서류상 몇 년 전부터 있던 컨설팅 회사 소속이 돼.
 
 **HANNA:** Danke, Yusuf. Ich gehe ins Hotel und mache Notizen, bevor ich Konrad anrufe.
@@ -741,7 +735,7 @@
 **HANNA:** Ein dicker Umschlag, A4, mit Metallklammer. Oskar hat eine Empfangsbestätigung unterschrieben.
 > 두꺼운 A4 봉투에 금속 클립. 오스카는 수령 확인서에 서명했어.
 
-**KONRAD:** Das ist eben formal sauber und spricht eher gegen einen Bestechungsfall.
+**KONRAD:** Das ist formal sauber und spricht eher gegen einen Bestechungsfall.
 > 형식상 깔끔하니 뇌물 사건과는 오히려 반대야.
 
 **KONRAD:** Trotzdem ist es ein Anhaltspunkt. Hast du die Unterlagen gesehen?
@@ -750,7 +744,7 @@
 **HANNA:** Nein, nur von außen. Näher kam ich nicht heran, ohne aufzufallen.
 > 아니, 겉만. 눈에 띄지 않고는 더 못 갔어.
 
-**HANNA:** Und mir ist wahrscheinlich jemand gefolgt, aber ich habe keinen Beweis.
+**HANNA:** Und mir ist wohl jemand gefolgt, aber ich habe keinen Beweis.
 > 그리고 누가 날 따라온 것 같은데 증거는 없어.
 
 **HANNA:** Zweimal dieselbe Frau, einmal ein Mann am Nachbartisch.
@@ -759,10 +753,10 @@
 **KONRAD:** Also, das gefällt mir nicht. Willst du es beenden und zurückkommen?
 > 마음에 안 드는군. 끝내고 돌아오고 싶어?
 
-**HANNA:** Nein. Weitermachen, aber vorsichtiger.
+**HANNA:** Nein. Weitermachen, aber eben vorsichtiger.
 > 아니. 계속할게, 더 조심스럽게.
 
-**HANNA:** Nächste Woche ist eine Messe, dafür brauche ich eine Tarnidentität.
+**HANNA:** Nächste Woche ist ja eine Messe, dafür brauche ich eine Tarnidentität.
 > 다음 주 박람회에 위장 신분이 필요해.
 
 **KONRAD:** Gut. Aber du gehst nicht allein vor, ich stimme jeden Schritt mit Yusuf ab.
@@ -771,10 +765,10 @@
 **KONRAD:** Und eins noch: Wenn du dich beobachtet fühlst, vertrau dem Unbehagen.
 > 그리고 하나 더. 감시당하는 느낌이 들면 그 불편함을 믿어.
 
-**KONRAD:** Die Besten in unserem Beruf sind die, die ihrem Gefühl trauen.
+**KONRAD:** Die Besten in unserem Beruf sind eben die, die ihrem Gefühl trauen.
 > 우리 직업에서 가장 뛰어난 사람들은 자기 직감을 믿는 사람들이야.
 
-**HANNA:** Das werde doch ich. Danke, Konrad, dass du mir den Rücken freihältst.
+**HANNA:** Das werde ich. Danke, Konrad, dass du mir den Rücken freihältst.
 > 그럴게. 내 뒤를 받쳐 줘서 고마워, 콘라트.
 
 **KONRAD:** Dafür bin ich da. Schlaf gut, und schließ die Tür ab.
@@ -793,7 +787,7 @@
 | 7 | die Empfangsbestätigung unterschreiben | 수령 확인서에 서명하다 |
 | 8 | im Rahmen des Erlaubten | 허용되는 범위 안에서 |
 | 9 | den Fahrschein entwerten | 승차권을 개찰하다 |
-| 10 | auf eine Rechnung verzichten | 정산을 포기하다 |
+| 10 | auf eine Abrechnung verzichten | 정산을 포기하다 |
 | 11 | jemandem den Rücken freihalten | 누군가의 뒤를 받쳐 주다 |
 | 12 | die Tarnidentität | 위장 신분 |
 | 13 | der Beschluss | (법원의) 결정·영장 |

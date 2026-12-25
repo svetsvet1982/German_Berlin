@@ -78,7 +78,7 @@
 **PETRAUSKAITE:** Sagen Sie unterwegs nichts. Und unterschreiben Sie nichts, bevor ich neben Ihnen sitze.
 > 가는 동안 아무 말도 하지 마세요. 제가 옆에 앉기 전에는 서명도 하지 마시고요.
 
-**HANNA:** Klar, das habe ich vor. Und erwähnen Sie bitte die Botschaft, wenn Sie mit der Staatsanwaltschaft telefonieren.
+**HANNA:** Selbstverständlich, das habe ich vor. Und erwähnen Sie bitte die Botschaft, wenn Sie mit der Staatsanwaltschaft telefonieren.
 > 물론 그럴 생각입니다. 그리고 검찰과 통화하실 때 대사관 이야기도 꼭 해 주세요.
 
 **FRONT:** Soll ich Ihr Gepäck aufbewahren, Frau Wagner? Die Rechnung klären wir später.
@@ -90,7 +90,7 @@
 **HANNA:** Und niemand betritt das Zimmer. Nur meine Anwältin oder die Polizei mit Durchsuchungsbeschluss.
 > 그리고 아무도 방에 들이지 마세요. 제 변호사나 수색영장을 가진 경찰만요.
 
-**FRONT:** Klar, mache ich. Ich notiere es im Übergabebuch, damit auch die Nachtschicht Bescheid weiß.
+**FRONT:** Gern, mache ich. Ich notiere es im Übergabebuch, damit auch die Nachtschicht Bescheid weiß.
 > 알겠습니다. 야간 근무자도 알도록 인수인계 장부에 적어 두겠어요.
 
 **HANNA:** Danke, das beruhigt mich schon.
@@ -108,7 +108,7 @@
 > 물론이죠. 그 목록을 받을 수 있나요?
 
 **HANNA:** Und kann ich sie gegenzeichnen?
-> 그리고 제가 서명으로 확인할 수 있나요?
+> 그리고 제가 연서할 수 있나요?
 
 **WACHE:** Ja, klar. Das Protokoll wird Ihnen vorgelesen und übersetzt, bevor Sie unterschreiben.
 > 네, 물론입니다. 조서는 서명 전에 낭독되고 통역됩니다.
@@ -167,7 +167,7 @@
 **SIMKUS:** Also: Festnahme um zehn Uhr fünfunddreißig, Belehrung ab elf Uhr fünf.
 > 그러니까 체포는 열 시 삼십오 분, 고지는 열한 시 오 분부터입니다.
 
-**SIMKUS:** Beides steht schon im Protokoll, ja.
+**SIMKUS:** Beides steht schon im Protokoll.
 > 둘 다 이미 조서에 있습니다.
 
 **HANNA:** Genau, das ist präzise. Ich schätze Genauigkeit, auch wenn sie sich heute gegen mich richtet.
@@ -262,7 +262,7 @@
 **HANNA:** Zu meiner Tätigkeit sage ich aber ausdrücklich, dass ich nichts erklären kann, ja?
 > 하지만 제 업무에 대해서는 아무것도 설명할 수 없다고 분명히 말하겠습니다.
 
-**PETRAUSKAITE:** Genau so formulieren wir es. Ich berufe mich auf mein Recht zu schweigen.
+**PETRAUSKAITE:** Genau so formulieren wir es. Sagen Sie: Ich berufe mich auf mein Recht zu schweigen.
 > 바로 그렇게 표현합시다. "묵비권을 행사하겠습니다"라고 하세요.
 
 **HANNA:** Es ist ein Unterschied, ob man schweigt oder lügt. Den möchte ich in den nächsten Tagen sehr deutlich halten.
@@ -318,10 +318,10 @@
 **HANNA:** Ein Foto des Ausweises? Hm. Das hat jemand aufgenommen, bevor ich ihn der Rezeption gezeigt habe.
 > 신분증 사진이요? 음. 제가 프런트에 보여 주기 전에 누군가 찍은 거네요.
 
-**HANNA:** Beiläufig gesagt, ja, keine Aussage.
+**HANNA:** Beiläufig gesagt, keine Aussage.
 > 그냥 흘린 말이에요, 진술은 아니고요.
 
-**SIMKUS:** Klar, ich notiere nichts, was Sie nicht ausdrücklich als Aussage bezeichnen.
+**SIMKUS:** Gewiss, ich notiere nichts, was Sie nicht ausdrücklich als Aussage bezeichnen.
 > 물론이죠, 진술이라고 명시하지 않은 것은 기록하지 않겠습니다.
 
 **SIMKUS:** Gut. Die Vernehmung ist für heute beendet. Sie werden in den Gewahrsam gebracht.
@@ -374,7 +374,7 @@
 **SIMKUS:** Nur die Milchglasscheibe. Nachts wird das Licht gedimmt, nicht ganz ausgeschaltet.
 > 불투명 유리뿐입니다. 밤에는 조명이 꺼지지 않고 어두워지기만 합니다.
 
-**SIMKUS:** Vorschrift wegen der Kontrollgänge, halt.
+**SIMKUS:** Das ist Vorschrift wegen der Kontrollgänge.
 > 순찰 확인 때문에 규정이 그렇습니다.
 
 **HANNA:** Ach so. Die Zeit vergeht in so einem Raum nach anderen Regeln, nicht wahr?
@@ -436,7 +436,7 @@
 **PETRAUSKAITE:** Etwa vier Euro, auf die Kostennote.
 > 사 유로쯤이고, 비용 명세서에 올릴게요.
 
-**PETRAUSKAITE:** Klar, Sie bekommen später eine Rechnung, wie jeder andere Mandant auch.
+**PETRAUSKAITE:** Natürlich, Sie bekommen später eine Rechnung, wie jeder andere Mandant auch.
 > 물론 다른 의뢰인과 똑같이 나중에 청구서를 받으실 거예요.
 
 **HANNA:** Dann ist die Buchhaltung im Kopf beruhigt. Danke, dass Sie überhaupt ans Essen gedacht haben.
@@ -457,7 +457,7 @@
 ## Szene 7 — Besucherraum · 접견실, 이어서
 
 **HANNA:** Also, jetzt zur Frage, die mich am meisten beschäftigt.
-> 그럼 이제 저를 가장 괴롭히는 문제입니다.
+> 그럼 이제 저를 가장 괴롭히는 문제로 넘어가죠.
 
 **HANNA:** Wie gehen wir mit dem Vorwurf der unerlaubten Ausfuhr um?
 > 불법 반출 혐의는 어떻게 다루나요?
@@ -496,10 +496,10 @@
 > 관대한 제안이지만 그를 끌어들이고 싶지 않아요. 그의 가족이 그렇게 오래 헛되이 기다렸으니까요.
 
 **HANNA:** Er trägt schon genug.
-> 그는 이미 짐이 충분히 커요.
+> 그는 이미 짊어진 게 충분해요.
 
 **PETRAUSKAITE:** Er hat ausdrücklich gesagt, es sei freiwillig.
-> 그는 자발적인 일이라고 분명히 말했잖아요.
+> 그는 자발적인 일이라고 분명히 말했습니다.
 
 **PETRAUSKAITE:** Wir sollten das Angebot nicht ausschlagen, ohne seine Beweggründe zu kennen.
 > 동기를 모른 채 제안을 거절하는 것은 좋지 않아요.
@@ -519,7 +519,7 @@
 **HANNA:** Wer kommt denn? Es ist ein Unterschied, ob ein Konsul oder ein Sachbearbeiter erscheint.
 > 누가 오나요? 영사가 오는 것과 실무 담당자가 오는 것은 다르니까요.
 
-**PETRAUSKAITE:** Nur jemand von der Rechtsabteilung, halt.
+**PETRAUSKAITE:** Nur jemand von der Rechtsabteilung.
 > 법무 쪽 사람이라고만 했어요.
 
 **PETRAUSKAITE:** Ich nehme an, es ist die Juristin vom Konsulat, die ich schon vom Telefon kenne.
@@ -688,7 +688,7 @@
 > 그러니까 당신 기록을 읽고 외교부와 통화했습니다.
 
 **REUTER:** Ich muss Ihnen etwas sagen, das Sie nicht gern hören. Sie sollen es von mir erfahren, nicht aus der Zeitung.
-> 듣기 싫으실 말씀을 드려야 합니다. 신문이 아니라 제게서 들으시길 바랍니다.
+> 듣기 싫으실 말씀을 드려야 합니다. 신문 기사가 아니라 제게서 들으시길 바랍니다.
 
 **HANNA:** Ich höre zu, klar. Ich bin Schlimmeres gewohnt als ein schlechtes Telefonat.
 > 듣고 있습니다. 나쁜 통화보다 더 나쁜 일에도 익숙합니다.
@@ -697,7 +697,7 @@
 > 베를린에 공식적으로, 구금된 자국민으로서 당신에 대해 문의했습니다.
 
 **REUTER:** Man hat geantwortet: Dort kennt niemand eine Hanna Becker, die in ihrem Auftrag reist. Genau so.
-> 이렇게 답이 왔습니다. 거기서는 당신 같은 업무로 출장 중인 한나 베커라는 사람을 아무도 모른다고요. 정확히 그렇습니다.
+> 이렇게 답이 왔습니다. 거기서는 베를린의 위임으로 일하는 한나 베커라는 사람을 아무도 모른다고요. 정확히 그렇습니다.
 
 **HANNA:** Sagen Sie das bitte noch einmal. Ich möchte sicher sein, dass ich Sie richtig verstanden habe.
 > 한 번만 더 말씀해 주세요. 제가 제대로 이해했는지 확실히 하고 싶습니다.
@@ -752,8 +752,8 @@
 **REUTER:** Das andere kommt nicht ins Protokoll.
 > 다른 건 조서에 올리지 않겠습니다.
 
-**HANNA:** Eine letzte Bitte noch, Frau Reuter.
-> 마지막 부탁입니다, Reuter 씨.
+**HANNA:** Noch ein Gedanke zur Anhörung morgen.
+> 내일 심문에 대해 한 가지만 더요.
 
 **HANNA:** Vor dem Haftrichter will ich nicht so wirken, als hätte ich nichts zu verbergen. Das wäre doch unglaubwürdig.
 > 영장 판사 앞에서 숨길 게 없는 것처럼 보이고 싶지는 않습니다. 오히려 믿음이 가지 않을 테니까요.
@@ -819,7 +819,7 @@
 | # | Deutsch | 한국어 |
 |---|---|---|
 | 1 | vorläufig festnehmen | 임시 체포하다 |
-| 2 | einen Haftbefehl erlassen | 체포영장을 발부하다 |
+| 2 | Ein Haftbefehl liegt vor | 체포영장이 나와 있다 |
 | 3 | auf sein Recht zu schweigen berufen | 묵비권을 행사하다 |
 | 4 | die Aussage verweigern | 진술을 거부하다 |
 | 5 | Angaben zur Person machen | 인적 사항을 진술하다 |
@@ -829,7 +829,7 @@
 | 9 | unter Auflagen freilassen | 조건을 붙여 석방하다 |
 | 10 | Fluchtgefahr und Verdunkelungsgefahr | 도주 우려와 증거인멸 우려 |
 | 11 | Akteneinsicht beantragen | 기록 열람을 신청하다 |
-| 12 | ein Protokoll gegenzeichnen | 조서에 서명하여 확인하다 |
+| 12 | eine Liste gegenzeichnen | 목록에 연서하다 |
 | 13 | etwas aktenkundig machen | 기록으로 남기다 |
 | 14 | ein Recht in Anspruch nehmen | 권리를 행사하다 |
 | 15 | der Grundsatz der Verhältnismäßigkeit | 비례의 원칙 |

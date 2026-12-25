@@ -5,7 +5,7 @@
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 통신 메타데이터 분석 — 법적 허가 범위 안에서 접속·통화 시각의 상관관계를 분석하되, 상관과 인과를 구분한다
 - 일상 대화 장면: Szene 3 (판코브 주간 시장에서 장보기, 어머니 Renate와 Yusuf)
-- 이전 화 요약: 카나리아 문서의 표현이 AZL 기자회견에서 인용되었고, 그 표현은 의회 연락 창구로 보낸 F 버전에만 있었다. Judith가 연결 데이터 신청을 시작했다.
+- 이전 화 요약: 카나리아 문서의 표현이 AZL 기자회견에서 인용되었고, 그 표현은 의회 연락 창구로 보낸 F 버전에만 있었다. 유디트가 연결 데이터 신청을 시작했다.
 - 다음 화 후크: 외부 서버가 에어푸르트의 한 보안업체 소유임이 드러난다.
 
 ## 등장인물
@@ -15,7 +15,7 @@
 - **RENATE** — 한나의 어머니, 퇴직 교사. 시장에서 민감한 질문을 피한다.
 - **HÄNDLER** — 시장의 채소 가게 상인.
 
-## Szene 1 — Besprechungsraum, BND-Zentrale · 월요일 오전, 법적 범위 설명
+## Szene 1 — Besprechungsraum, BND-Zentrale · 토요일 오전, 법적 범위 설명
 
 **JUDITH:** Guten Morgen. Bevor Yusuf eine Zeile öffnet, sage ich mal kurz, wo die Grenzen liegen.
 > 좋은 아침이에요. 유수프가 한 줄이라도 열기 전에 한계가 어디인지 짧게 말해 둘게요.
@@ -35,13 +35,13 @@
 **YUSUF:** Moment, wie meinst du das?
 > 잠깐, 무슨 말이에요?
 
-**JUDITH:** Genau. Keine Inhalte, keine Standortdaten, und nichts, was über die letzten drei Wochen hinausgeht.
-> 맞아요. 내용도 위치 정보도 안 되고, 최근 3주를 넘는 것도 안 돼요.
+**JUDITH:** Das heißt: keine Inhalte, keine Standortdaten, und nichts, was über die letzten drei Wochen hinausgeht.
+> 즉, 내용도 위치 정보도 안 되고, 최근 3주를 넘는 것도 안 돼요.
 
 **YUSUF:** Ach so. Ich sehe, wer wann mit wem verbunden war, aber nicht, was gesagt wurde.
 > 아, 그렇군요. 누가 언제 누구와 연결됐는지만 보고, 무슨 말이 오갔는지는 못 보는 거네요.
 
-**YUSUF:** Das ist eben, als sähe ich den Briefumschlag, aber nie den Brief.
+**YUSUF:** Das ist, als sähe ich den Briefumschlag, aber nie den Brief.
 > 봉투는 보되 편지는 절대 못 보는 셈이에요.
 
 **JUDITH:** Ein gutes Bild. Und noch etwas: Die Konten sind ja pseudonymisiert.
@@ -50,7 +50,7 @@
 **HANNA:** Pseudonymisiert? Also gibt es keine Klarnamen?
 > 가명 처리요? 그러니까 실명은 없다는 거죠?
 
-**JUDITH:** Richtig, nur Kennungen wie
+**JUDITH:** Richtig, nur Kennungen wie „K-17“.
 > 맞아요, "K-17" 같은 식별자만요.
 
 **JUDITH:** Ein Pseudonym auflösen ist ein zweiter Schritt. Dafür braucht es eine eigene Anordnung.
@@ -118,14 +118,11 @@
 **YUSUF:** Eben nicht. Das Parlamentsnetz schreibt Ortszeit, der externe Server koordinierte Weltzeit. Im Sommer sind das zwei Stunden Unterschied.
 > 아니에요. 의회 네트워크는 현지 시각, 외부 서버는 협정 세계시로 기록해요. 여름엔 두 시간 차이예요.
 
-**HANNA:** Ach so, zwei Stunden also.
-> 아, 그러니까 두 시간이네.
+**HANNA:** Ach so, zwei Stunden. Klassischer Fehler.
+> 아, 그러니까 두 시간이네. 전형적인 실수야.
 
-**HANNA:** Ach, klassischer Fehler. Und danach?
-> 아, 전형적인 실수네. 그다음은?
-
-**YUSUF:** Na ja, wer das vergisst, sieht Zusammenhänge, die es gar nicht gibt.
-> 이걸 잊으면 존재하지 않는 연관이 보이거든요.
+**YUSUF:** Ja, wer das vergisst, sieht Zusammenhänge, die es gar nicht gibt.
+> 맞아요, 이걸 잊으면 존재하지 않는 연관이 보이거든요.
 
 **YUSUF:** Danach filtere ich auf die Kennungen aus dem Büro der Verbindungsstelle.
 > 그다음엔 연락 창구 사무실의 식별자만 걸러요.
@@ -148,8 +145,8 @@
 **YUSUF:** Ja, eine Anmeldung am Rechnerpool, auf die kurz darauf eine Verbindung nach draußen folgt.
 > 네, 컴퓨터 풀 로그인 직후에 바깥으로 연결이 이어지는 거요.
 
-**HANNA:** Und wenn jemand einfach viel surft? Das erklärt den Abdruck doch auch.
-> 그런데 그냥 인터넷을 많이 쓰는 거라면? 그것도 그 흔적을 설명하잖아.
+**HANNA:** Und wenn jemand einfach viel surft? Das erklärt das Muster doch auch.
+> 그런데 그냥 인터넷을 많이 쓰는 거라면? 그것도 그 패턴을 설명하잖아.
 
 **YUSUF:** Genau deshalb schaue ich auf die Regelmäßigkeit. Zufall wiederholt sich nicht alle vier Minuten.
 > 그래서 규칙성을 봐요. 우연은 4분마다 반복되지 않아요.
@@ -169,8 +166,8 @@
 **YUSUF:** Außerdem schulde ich deiner Mutter ja noch eine Antwort zu ihrer Schachaufgabe.
 > 게다가 어머님께 체스 문제 답도 아직 못 드렸어요.
 
-**HANNA:** Dann pack mal den Laptop ein, bevor jemand merkt, dass du nie in der Mittagspause bist.
-> 그럼 노트북 챙겨, 네가 점심시간에 한 번도 안 나간다는 걸 누가 알아채기 전에.
+**HANNA:** Dann sperr den Laptop weg und komm, bevor jemand merkt, dass du nie Mittagspause machst.
+> 그럼 노트북은 잠가 두고 와, 네가 점심시간에 한 번도 안 쉰다는 걸 누가 알아채기 전에.
 
 ## Szene 3 — Wochenmarkt in Pankow · Samstag, 판코브 주간 시장 (일상)
 
@@ -180,7 +177,7 @@
 **HANNA:** Hallo, Mama. Ich habe Yusuf mitgebracht, der hat Heißhunger auf Frischluft.
 > 안녕하세요, 엄마. 유수프를 데려왔어요, 신선한 공기에 굶주려서요.
 
-**YUSUF:** Guten Morgen, Frau Becker. Darf ich Ihnen was tragen?
+**YUSUF:** Guten Tag, Frau Becker. Darf ich Ihnen was tragen?
 > 안녕하세요, 베커 여사님. 뭐 들어 드릴까요?
 
 **RENATE:** Gern, Yusuf. Wir brauchen zwei Kilo festkochende Kartoffeln, Dill und ein Bund Radieschen.
@@ -195,7 +192,7 @@
 **RENATE:** Ja, in ihrer Handschrift. Ach, da ist schon der Stand.
 > 응, 할머니 글씨로. 아, 가판대가 저기 있구나.
 
-**HÄNDLER:** Guten Morgen, die Herrschaften! Die Kartoffeln sind ganz frisch, aus Brandenburg. Was darf es sein?
+**HÄNDLER:** Guten Tag, die Herrschaften! Die Kartoffeln sind ganz frisch, aus Brandenburg. Was darf es sein?
 > 안녕하세요, 손님들! 감자는 아주 신선해요, 브란덴부르크산이에요. 뭘 드릴까요?
 
 **RENATE:** Zwei Kilo festkochende Kartoffeln, bitte. Und ein Kilo Äpfel für einen Kuchen.
@@ -213,11 +210,8 @@
 **HÄNDLER:** Zwei Euro achtzig. Sonst noch etwas?
 > 2유로 80센트요. 또 필요한 건요?
 
-**RENATE:** Gut, das passt schon.
-> 좋아요, 괜찮네요.
-
-**RENATE:** Ja, einen Bund Dill und einen Bund Radieschen. Was macht das zusammen?
-> 네, 딜 한 단하고 무 한 단이요. 전부 얼마죠?
+**RENATE:** Gut, das passt schon. Dazu noch einen Bund Dill und einen Bund Radieschen. Was macht das zusammen?
+> 좋아요, 괜찮네요. 거기에 딜 한 단하고 무 한 단 더 주세요. 전부 얼마죠?
 
 **HÄNDLER:** Kartoffeln sechs Euro, Äpfel zwei achtzig, Dill und Radieschen drei. Also elf Euro achtzig.
 > 감자 6유로, 사과 2.80, 딜과 무 3유로예요. 그러니 11유로 80센트입니다.
@@ -282,14 +276,14 @@
 **RENATE:** Ein schönes Angebot, aber nicht heute. Heute Abend kommt meine Nachbarin zum Tee.
 > 좋은 제안이지만 오늘은 말고. 오늘 저녁엔 이웃이 차 마시러 와.
 
-**HANNA:** Dann komme ich morgen. Aber, Mama: Das Thema geht nicht weg, nur weil wir es nicht ansprechen.
-> 그럼 내일 갈게요. 그래도 엄마, 얘기를 안 한다고 이 문제가 사라지진 않아요.
+**HANNA:** Dann komme ich am Montag. Aber, Mama: Das Thema geht nicht weg, nur weil wir es nicht ansprechen.
+> 그럼 월요일에 갈게요. 그래도 엄마, 얘기를 안 한다고 이 문제가 사라지진 않아요.
 
 **RENATE:** Ich weiß, mein Kind. Aber lass mich erst mal mit meinem Geburtstag glücklich sein, ja?
 > 알아, 얘야. 하지만 우선 내 생일은 행복하게 보내게 해 줘, 알겠지?
 
-**HANNA:** Na gut. Dann eben morgen.
-> 알겠어요. 그럼 내일요.
+**HANNA:** Na gut. Dann eben am Montag.
+> 알겠어요. 그럼 월요일에요.
 
 ## Szene 4 — Analysekeller, BND-Zentrale · 몇 시간 뒤, 상관 분석
 
@@ -305,11 +299,11 @@
 **YUSUF:** Nein, es ist wirklich so. Von 41 Anmeldungen folgt in 33 Fällen innerhalb von vier Minuten eine Verbindung.
 > 아니요, 정말 그래요. 41건 로그인 중 33건은 4분 안에 연결이 이어져요.
 
-**HANNA:** Immer zum selben Server?
-> 항상 같은 서버로?
+**HANNA:** Wie viel ist das in Prozent?
+> 퍼센트로는 얼마야?
 
-**YUSUF:** Genau, etwa achtzig Prozent.
-> 맞아요, 약 80퍼센트예요.
+**YUSUF:** Etwa achtzig Prozent.
+> 약 80퍼센트예요.
 
 **HANNA:** Wirklich? So hoch schon?
 > 정말? 벌써 그렇게 높아?
@@ -338,11 +332,8 @@
 **YUSUF:** Ehrlich gesagt macht mich das ein bisschen wütend. Wir haben ein Muster, aber keinen Namen.
 > 솔직히 좀 화가 나요. 패턴은 있는데 이름이 없어요.
 
-**HANNA:** Das verstehe ich, ehrlich.
-> 그 마음 이해해, 정말.
-
-**HANNA:** Wütend ist okay, aber nicht am Bildschirm. Wie sicher ist es derselbe Server?
-> 화나는 건 괜찮지만 화면 앞에선 안 돼. 같은 서버라는 게 얼마나 확실해?
+**HANNA:** Das verstehe ich. Wütend ist okay, aber nicht am Bildschirm. Wie sicher ist es derselbe Server?
+> 그 마음 이해해. 화나는 건 괜찮지만 화면 앞에선 안 돼. 같은 서버라는 게 얼마나 확실해?
 
 **YUSUF:** Ziemlich sicher. Immer dieselbe Adresse.
 > 꽤 확실해요. 항상 같은 주소예요.
@@ -361,7 +352,7 @@
 
 ## Szene 5 — Büro der Bundesanwaltschaft · Nachmittag, 연방검찰 사무실
 
-**JUDITH:** Eine sehr schöne Grafik, ja. Gerade das macht mich vorsichtig.
+**JUDITH:** Eine sehr schöne Grafik. Gerade das macht mich vorsichtig.
 > 아주 보기 좋은 그래프네요. 바로 그래서 조심스러워요.
 
 **JUDITH:** Schöne Grafiken verführen dazu, mehr herauszulesen, als drinsteht. Was sehen wir, und was nicht?
@@ -445,16 +436,16 @@
 > 솔직히 둘 다야. 유디트 말이 맞지만 손이 묶인 채 달리는 기분이야.
 
 **YUSUF:** Na ja, das kenne ich.
-> 아, 그건 나도 알아.
+> 아, 그건 저도 알아요.
 
 **HANNA:** Und meine Mutter ist eben gerade ein Fall für sich.
 > 그리고 어머니는 지금 별개의 문제고.
 
 **YUSUF:** Sie wollte dir ausweichen, das habe ich gesehen. Aber sie hat dir auch nicht widersprochen.
-> 어머님이 피하려 하신 건 나도 봤어. 하지만 반박도 안 하셨어.
+> 어머님이 피하려 하신 건 저도 봤어요. 하지만 반박도 안 하셨어요.
 
 **YUSUF:** Das ist nicht dasselbe wie leugnen.
-> 그건 부인하는 거랑 같지 않아.
+> 그건 부인하는 거랑 같지 않아요.
 
 **HANNA:** Kann sein. Ich will nur nicht, dass mir die Wahrheit in zwei Wochen aus einem Aktenordner vorgelesen wird.
 > 그럴 수도. 2주 뒤에 진실을 서류철에서 읽어 주는 건 싫을 뿐이야.
@@ -463,13 +454,13 @@
 > 어머니한테서 직접 듣고 싶어.
 
 **YUSUF:** Dann gib ihr Zeit. Wer vierzig Jahre geschwiegen hat, braucht ein paar Tage für den ersten Satz.
-> 그럼 시간을 드려. 40년을 침묵한 분은 첫 문장에 며칠이 필요해.
+> 그럼 시간을 드려요. 40년을 침묵한 분은 첫 문장에 며칠이 필요해요.
 
 **HANNA:** Du kannst gut trösten, wenn du willst. Was bestellst du, bevor die Küche schließt?
 > 마음만 먹으면 위로를 잘하네. 주방 닫기 전에 뭐 시킬 거야?
 
 **YUSUF:** Die Linsensuppe mit Würstchen. Du solltest auch was essen, du hattest heute nur Kaffee und einen halben Apfel.
-> 소시지 든 렌틸콩 수프요. 너도 뭐 좀 먹어, 오늘 커피랑 사과 반쪽뿐이었잖아.
+> 소시지 든 렌틸콩 수프요. 한나도 뭐 좀 먹어요, 오늘 커피랑 사과 반쪽뿐이었잖아요.
 
 **HANNA:** Dann nehme ich dasselbe. Danach schauen wir uns den Server hinter den roten Punkten an.
 > 그럼 나도 같은 걸로. 그다음에 빨간 점 뒤의 서버를 보자.
@@ -478,34 +469,31 @@
 > 그럼요, 렌틸콩 수프 두 개요.
 
 **HANNA:** Weißt du eigentlich, was mir an Judith gefällt? Sie sagt mir, wenn ich zu schnell denke.
-> 유디트의 어떤 점이 좋은지 알아? 내가 너무 빨리 생각하면 말해 줘.
+> 유디트의 어떤 점이 좋은지 알아? 내가 너무 빨리 생각하면 말해 주거든.
 
 **HANNA:** Alle anderen nicken nur.
 > 다른 사람들은 고개만 끄덕이거든.
 
 **YUSUF:** Und nervt dich das nie? Man hat eine Spur, und jemand sagt, erst die Formulare.
-> 짜증 나지 않아? 단서가 있는데 누가 먼저 서식부터 채우라고 하면.
+> 짜증 나지 않아요? 단서가 있는데 누가 먼저 서식부터 채우라고 하면요.
 
 **HANNA:** Doch, sehr. Aber ein fehlendes Formular kostet uns später den ganzen Fall.
-> 아주 나지. 하지만 빠진 서식 하나가 나중에 사건 전체를 잃게 해.
+> 그럼, 아주 짜증 나. 하지만 빠진 서식 하나가 나중에 사건 전체를 잃게 해.
 
 **HANNA:** Das habe ich bei einem früheren Einsatz erlebt, und das vergesse ich nicht.
 > 예전 작전에서 그걸 겪었고 잊지 못해.
 
 **YUSUF:** Dann trinken wir auf die Formulare. Auf die Linsensuppe und die Formulare, die uns retten.
-> 그럼 서식을 위해 건배하자. 렌틸콩 수프와 우리를 구해 주는 서식을 위해.
+> 그럼 서식을 위해 건배해요. 렌틸콩 수프와 우리를 구해 주는 서식을 위해서요.
 
-**HANNA:** Auf die Formulare, genau!
-> 서식을 위해, 좋아!
+**HANNA:** Auf die Formulare, genau! Mit Leitungswasser, aber gern.
+> 서식을 위해, 좋아! 수돗물이지만 좋아.
 
-**HANNA:** Mit Leitungswasser, aber gern. Eins noch: Wenn die Pseudonyme aufgelöst werden und es jemand ist, den wir kennen?
-> 수돗물이지만 좋아. 하나 더. 가명이 해제됐는데 우리가 아는 사람이면?
-
-**HANNA:** Dann will ich nicht die Erste sein, die es merkt.
-> 그럼 내가 제일 먼저 알게 되는 건 싫어.
+**HANNA:** Eins noch: Wenn die Pseudonyme aufgelöst werden und es jemand ist, den wir kennen? Dann will ich nicht die Erste sein, die es merkt.
+> 하나 더. 가명이 해제됐는데 우리가 아는 사람이면? 그럼 내가 제일 먼저 알게 되는 건 싫어.
 
 **YUSUF:** Dann erfahren wir es halt zu zweit, gleichzeitig. Wir teilen den Schreck, das ist ein fairer Deal.
-> 그럼 우리 둘이 동시에 알고 놀람을 나누는 거야. 공평한 거래지.
+> 그럼 우리 둘이 동시에 알고 놀람을 나누는 거예요. 공평한 거래죠.
 
 ## Szene 7 — Analysekeller · später Abend, 서버 소유자 추적
 
@@ -518,11 +506,11 @@
 **YUSUF:** Genau. Ein Hosting-Anbieter in Thüringen.
 > 맞아요. 튀링겐의 호스팅 업체예요.
 
-**HANNA:** Thüringen, ach. Dann könnte es Erfurt sein, wo das nächste Kapitel ohnehin spielt.
-> 튀링겐이라. 그럼 어차피 다음 장의 무대인 에어푸르트일 수 있겠네.
+**HANNA:** Thüringen, aha. Und wem gehört er?
+> 튀링겐이라. 그럼 그 서버는 누구 거야?
 
-**YUSUF:** Möglich. Aber der Anbieter vermietet den Server nur.
-> 가능해요. 하지만 업체는 서버를 임대만 해요.
+**YUSUF:** Das wissen wir noch nicht. Der Anbieter vermietet den Server nur.
+> 아직 몰라요. 업체는 서버를 임대만 해요.
 
 **YUSUF:** Den Mieter finden wir nur mit einer Bestandsdatenauskunft, die müsste die Staatsanwaltschaft beantragen.
 > 임차인은 가입자 정보 조회로만 알 수 있고, 그건 검찰이 신청해야 해요.
@@ -557,11 +545,11 @@
 **YUSUF:** Und in einer Fußnote steht übrigens ein Gesellschafter, der mir bekannt vorkommt.
 > 그리고 각주에 낯익은 주주가 하나 있어요.
 
-**HANNA:** Nicht die Nummer, sondern der Name?
-> 번호가 아니라 이름이?
+**HANNA:** Bekannt? Woher?
+> 낯익다고? 어디서?
 
-**YUSUF:** Der Name. Es ist die Holding aus den Unterlagen der Alten Kameraden aus Dresden.
-> 이름이에요. 드레스덴 옛 동지들 문서에 나온 지주회사예요.
+**YUSUF:** Es ist die Holding aus den Unterlagen der Alten Kameraden aus Dresden.
+> 드레스덴 «카메라덴» 문서에 나온 지주회사예요.
 
 **YUSUF:** Damals, als Seidel zum ersten Mal in den Akten stand.
 > 자이델이 처음 기록에 등장했을 때요.
@@ -577,8 +565,8 @@
 
 ## Szene 8 — Telefonat, Hannas Wohnung · Sonntagabend, 어머니와의 통화
 
-**HANNA:** Hallo, Mama. Ich wollte nur hören, ob du gut nach Hause gekommen bist.
-> 엄마, 잘 들어가셨는지 목소리 듣고 싶었어요.
+**HANNA:** Hallo, Mama. Ich wollte nur hören, wie es dir geht.
+> 엄마, 어떻게 지내시는지 목소리 듣고 싶었어요.
 
 **HANNA:** Und dein Rücken, geht's besser?
 > 허리는 좀 나아지셨어요?
@@ -681,7 +669,7 @@
 **JUDITH:** Auch dieses Ergebnis ist nur so gut wie die Genauigkeit, mit der wir es beschreiben.
 > 이 결과도 우리가 얼마나 정확히 서술하느냐만큼만 가치가 있어요.
 
-**HANNA:** Mache ich noch heute. Yusuf kommt mit und prüft die technischen Teile, bevor ich unterschreibe.
+**HANNA:** Mache ich noch heute. Yusuf prüft die technischen Teile, bevor ich unterschreibe.
 > 오늘 중에 할게요. 서명하기 전에 유수프가 기술적인 부분을 확인해 줄 거예요.
 
 **YUSUF:** Klar. Ich bringe die Rennsteig-Unterlagen aus dem Handelsregister mit.
@@ -781,7 +769,7 @@
 | 8 | die Bestandsdatenauskunft | 가입자(사용자) 정보 조회 |
 | 9 | auf dieselbe Zeitzone bringen | 같은 시간대로 맞추다 |
 | 10 | die Wahrscheinlichkeit, keine Gewissheit | 개연성일 뿐 확실성이 아님 |
-| 11 | ein Muster erkennen | 패턴을 알아보다 |
+| 11 | ein Muster haben | 패턴을 갖고 있다 |
 | 12 | den Zufallsfund verwerten | 우연히 발견한 것을 활용하다 |
 | 13 | die umgekehrte Namensauflösung | 역방향 이름 조회 |
 | 14 | als eilbedürftig kennzeichnen | 긴급으로 표시하다 |

@@ -29,8 +29,8 @@
 **CEM:** Ich bin Cem, ich fahre und übersetze diese Woche für Sie.
 > 저는 젬이고 이번 주 운전과 통역을 맡았어요.
 
-**HANNA:** Ach, sehr erfreut.
-> 아, 반가워요.
+**HANNA:** Sehr erfreut.
+> 반가워요.
 
 **HANNA:** Ihr Schild fällt ja auf.
 > 팻말이 정말 눈에 띄네요.
@@ -38,8 +38,8 @@
 **HANNA:** Ist denn viel Verkehr auf der Straße?
 > 도로는 많이 막혀요?
 
-**CEM:** Es geht, am Nachmittag ist es noch ruhig. Aber bleiben wir doch bitte beim Du, ja?
-> 그런 대로요, 오후엔 아직 한산해요. 그런데 우리 그냥 말 놓읍시다, 괜찮죠?
+**CEM:** Es geht, am Nachmittag ist es noch ruhig. Aber sagen wir doch bitte du zueinander, ja?
+> 그럭저럭요, 오후엔 아직 한산해요. 그런데 우리 그냥 말 편하게 하죠, 괜찮죠?
 
 **HANNA:** Wieso denn?
 > 왜요?
@@ -48,7 +48,7 @@
 > 존댓말 쓰면 관공서에 있는 기분이라서요, 저는 공무원이 아니거든요.
 
 **HANNA:** Na gut, gern. Ich bin Johanna.
-> 좋아요, 그래요. 나는 요하나예요.
+> 좋아요, 그래요. 저는 요하나예요.
 
 **HANNA:** Du sprichst übrigens richtig gut Deutsch. Hast du in Deutschland gelebt?
 > 그나저나 독일어 정말 잘하네요. 독일에서 살았어요?
@@ -92,8 +92,8 @@
 **HANNA:** Ach so, klar.
 > 아, 그렇군요.
 
-**CEM:** Die Agentur vermittelt nur die Kunden. Deshalb kenne ich dein Hotel schon, die Leute dort grüßen mich mit Namen.
-> 에이전시는 손님만 연결해 줘요. 그래서 호텔도 이미 알아요, 거기 사람들은 저를 이름으로 불러요.
+**CEM:** Die Agentur vermittelt nur die Kunden. Dein Hotel kenne ich schon, die Leute dort grüßen mich mit Namen.
+> 에이전시는 손님만 연결해 줘요. 호텔도 이미 알아요, 거기 사람들은 저를 이름으로 불러요.
 
 **HANNA:** Das beruhigt mich. In einer fremden Stadt will ich wenigstens einen Menschen kennen, der den Weg weiß.
 > 마음이 놓이네요. 낯선 도시에선 적어도 길을 아는 사람 한 명은 알고 싶거든요.
@@ -102,7 +102,7 @@
 > 이제 둘이네요. 앙카라는 이스탄불처럼 엽서 같은 도시는 아니지만 나름의 비밀이 있어요.
 
 **HANNA:** Mit Geheimnissen kenne ich mich aus, das ist eigentlich mein Beruf als Beraterin.
-> 비밀이라면 좀 알아요, 사실 컨설턴트인 내 직업이거든요.
+> 비밀이라면 좀 알아요, 사실 컨설턴트로서 제 일이거든요.
 
 **CEM:** Wie meinst du das?
 > 무슨 말이에요?
@@ -122,14 +122,8 @@
 **CEM:** Abgemacht. Morgen früh hole ich dich um halb zehn an der Rezeption ab.
 > 좋아요. 내일 아침 아홉 시 반에 프런트에서 데리러 올게요.
 
-**HANNA:** Gut, bis morgen.
-> 좋아요, 내일 봐요.
-
-**HANNA:** Halb zehn passt mir. Sag mal, gibt es bei der Behörde ein Kopiergeschäft in der Nähe?
-> 아홉 시 반 좋아요. 그런데 관청 근처에 복사 가게 있어요?
-
-**HANNA:** Morgen muss ich Unterlagen kopieren.
-> 내일 서류를 복사해야 해서요.
+**HANNA:** Gut, halb zehn passt mir. Bis morgen.
+> 좋아요, 아홉 시 반이면 돼요. 내일 봐요.
 
 ## Szene 2 — Hotel Güven Palas · 호텔 프런트와 객실, 저녁
 
@@ -151,8 +145,8 @@
 **HANNA:** Prima, das passt.
 > 좋아요, 딱이에요.
 
-**HANNA:** Wunderbar, danke. Ich brauche außerdem eine Quittung für die Vorauszahlung.
-> 좋아요, 감사합니다. 그리고 선결제에 대한 영수증이 필요해요.
+**HANNA:** Danke. Ich brauche außerdem eine Quittung für die Vorauszahlung.
+> 고마워요. 그리고 선결제에 대한 영수증이 필요해요.
 
 **REZEPTIONIST:** Die bekommen Sie bei der Abreise mit der Gesamtrechnung.
 > 그건 출발하실 때 총 청구서와 함께 드립니다.
@@ -164,10 +158,10 @@
 > 네, 부탁해요, 그거면 돼요. 집에서 출장비 정산할 때 편하겠어요.
 
 **YUSUF:** Hallo Hanna, bist du gut angekommen?
-> 안녕, 한나, 잘 도착했어?
+> 안녕하세요, 한나. 잘 도착했어요?
 
 **YUSUF:** Ich hab dich zwei Stunden auf der Flugkarte verfolgt und mir sogar einen Kaffee gegönnt.
-> 두 시간 동안 비행 경로를 따라가면서 커피까지 사 마셨어.
+> 두 시간 동안 비행 경로를 따라가면서 커피까지 사 마셨어요.
 
 **HANNA:** Echt? Wie lieb.
 > 진짜? 고마워.
@@ -176,19 +170,19 @@
 > 다 괜찮아, 지금 방에서 짐 풀고 있어. 엘리프 탄르베르디에 대해 뭘 찾았어?
 
 **YUSUF:** Sie hat in Mannheim Betriebswirtschaft studiert, danach in Ankara die Prüfungslaufbahn gemacht.
-> 만하임에서 경영학을 공부했고, 그다음 앙카라에서 감사직 경력을 밟았어.
+> 만하임에서 경영학을 공부했고, 그다음 앙카라에서 감사직 경력을 밟았어요.
 
 **HANNA:** Ach, in Mannheim?
 > 아, 만하임에서?
 
-**YUSUF:** Seit neun Jahren Prüferin dort, ja.
-> 거기서 구 년째 감사관이야.
+**YUSUF:** In Ankara ist sie seit neun Jahren Prüferin.
+> 앙카라에서 구 년째 감사관이에요.
 
 **HANNA:** Und sonst?
 > 그리고 또?
 
 **YUSUF:** Es gibt zwei interne Beschwerden von ihr über Honorarposten. Beide wurden abgelegt, ohne dass jemand geantwortet hätte.
-> 보수 항목에 대한 내부 이의 제기가 두 건 있어. 둘 다 아무도 답하지 않고 서류철로 들어갔어.
+> 보수 항목에 대한 내부 이의 제기가 두 건 있어요. 둘 다 아무도 답하지 않고 서류철로 들어갔어요.
 
 **HANNA:** Und niemand hat geantwortet?
 > 아무도 답을 안 했다고?
@@ -197,25 +191,25 @@
 > 리야드의 파이살 얘기랑 맞네. 질문하고도 보상 못 받는 사람은 아주 용감하거나 아주 외롭지.
 
 **YUSUF:** Oder beides. Social Media gibt es bei ihr nicht, nur ein altes Foto von einer Alumni-Feier.
-> 둘 다일 수도. 소셜 미디어는 없고, 동문회 오래된 사진 한 장뿐이야.
+> 둘 다일 수도 있어요. 소셜 미디어는 없고, 동문회 오래된 사진 한 장뿐이에요.
 
-**HANNA:** Dann hat sie halt Gründe.
+**HANNA:** Dann hat sie ihre Gründe.
 > 그럼 이유가 있겠지.
 
 **HANNA:** Wir haben beide einen Auftrag, aber keine von uns kann ihn über den Dienstweg erledigen.
 > 우리 둘 다 맡은 일이 있지만, 누구도 공식 경로로는 처리 못 해.
 
 **YUSUF:** Dann mach ihr den Rückzug leicht. Wenn sie nach dem ersten Gespräch abbrechen will, darfst du nicht drängeln.
-> 그럼 그녀가 쉽게 물러서게 해 줘. 첫 대화 뒤에 그만두고 싶어 해도 재촉하면 안 돼.
+> 그럼 그녀가 쉽게 물러서게 해 줘요. 첫 대화 뒤에 그만두고 싶어 해도 재촉하면 안 돼요.
 
 **HANNA:** Hatte ich auch nicht vor. Wer lange allein prüft, merkt sofort, wenn jemand Druck macht.
 > 그럴 생각 없었어. 오래 혼자 감사해 온 사람은 누가 압박하면 바로 알아차리지.
 
 **YUSUF:** Und nehmt euch Zeit für das Erkennungszeichen. Sonst steht ihr morgen zwei Meter voneinander entfernt und wisst nicht, ob ihr euch trauen könnt.
-> 그리고 식별 신호에 시간을 들여. 안 그러면 내일 이 미터 거리에서 서로 믿어도 되는지 모를 거야.
+> 그리고 식별 신호에 시간을 들여요. 안 그러면 내일 이 미터 거리에서 서로 믿어도 되는지 모를 거예요.
 
 **HANNA:** Genau darüber wollte ich mit dir sprechen. Morgen gehe ich erst ganz normal als Beraterin mit Termin in die Lobby.
-> 바로 그 얘기 하고 싶었어. 내일은 먼저 평범하게 약속 있는 컨설턴트로 로비에 가고, 나머지는 그다음이야.
+> 바로 그 얘기 하고 싶었어. 내일은 우선 평범하게 약속 있는 컨설턴트로 로비에 들어갈 거야.
 
 ## Szene 3 — Hotel-Restaurant · 조식, 다음 날 아침
 
@@ -258,14 +252,14 @@
 **HANNA:** Und handelt man im Restaurant auch um den Preis?
 > 식당에서도 값을 흥정해요?
 
-**CEM:** Nein, nur Basar und Taxi, eben.
+**CEM:** Nein, nur auf dem Basar und im Taxi.
 > 아니요, 바자르랑 택시만요.
 
 **HANNA:** Ach so, okay.
 > 아, 알겠어요.
 
 **CEM:** Im Restaurant zahlst du, was auf der Karte steht, und gibst vielleicht zehn Prozent Trinkgeld.
-> 식당에선 메뉴판대로 내고, 맛있었으면 십 퍼센트쯤 팁을 줘요.
+> 식당에선 메뉴판대로 내고, 팁은 아마 십 퍼센트쯤 줘요.
 
 **HANNA:** Gut zu wissen. Wir müssen heute um zehn Uhr bei der Behörde sein.
 > 알아 두면 좋겠네요. 오늘 열 시에 관청에 가 있어야 해요.
@@ -440,7 +434,7 @@
 > 중개인이 제 앙카라 초대장에서 그 이름을 언급했는데, 누군지는 말 안 했어요.
 
 **ELIF:** Auf keiner unserer Listen. Aber auf drei Belegen steht ein Kürzel, »E.W.«, als Gegenzeichnung eines Treuhänders.
-> 저희 명단엔 없어요. 하지만 증빙 세 장에 수탁자의 부서로 »E.W.« 약자가 있어요.
+> 저희 명단엔 없어요. 하지만 증빙 세 장에 수탁자의 부서(副署)인 »E.W.« 약자가 있어요.
 
 **ELIF:** Ein Treuhänder zeichnet nur gegen, wenn er Geld verwaltet, das ihm nicht gehört.
 > 수탁자는 자기 돈이 아닌 돈을 관리할 때만 부서하죠.
@@ -462,8 +456,8 @@
 **ELIF:** Legen wir kurz fest, wie wir in Kontakt bleiben, ohne dass es nach Kontakt aussieht.
 > 연락처럼 보이지 않게 연락하는 방법을 잠깐 정해 둡시다.
 
-**HANNA:** Ich schlage ein Erkennungszeichen vor. Morgen im Bazar trage ich einen grünen Schal über dem linken Arm.
-> 식별 신호를 제안해요. 내일 바자르에서 초록 스카프를 왼팔에 걸게요.
+**HANNA:** Ich schlage ein Erkennungszeichen vor. Heute Nachmittag im Bazar trage ich einen grünen Schal über dem linken Arm.
+> 식별 신호를 제안해요. 오늘 오후 바자르에서 초록 스카프를 왼팔에 걸게요.
 
 **ELIF:** Gut, das fällt auf, ohne aufzufallen. Ich habe eine gelbe Einkaufstasche und eine Zeitung unter dem Arm.
 > 좋아요, 눈에 띄면서도 튀지 않네요. 저는 노란 장바구니에 신문을 끼겠어요.
@@ -502,7 +496,7 @@
 > 아, 그냥 부딪히는 거군요.
 
 **ELIF:** Ich lasse Ihnen eine Zeitschrift fallen, in der etwas steckt, und Sie heben sie höflich für mich auf.
-> 제가 뭔가 끼운 잡지를 떨어뜨리면 당신이 정중하게 주워 주세요.
+> 제가 뭔가 끼운 잡지를 떨어뜨리면 레너 씨가 정중하게 주워 주세요.
 
 **HANNA:** Ein klassischer Brush Contact also. Und wenn jemand dabei hinschaut?
 > 고전적인 브러시 컨택이네요. 그때 누가 쳐다보면요?
@@ -513,13 +507,13 @@
 **HANNA:** Das gefällt mir, sehr gut gedacht. Um wie viel Uhr treffen wir uns am Nachmittag?
 > 마음에 들어요, 아주 좋은 생각이에요. 오후 몇 시에 만나죠?
 
-**ELIF:** Fünfzehn Uhr, da ist's eben voll.
+**ELIF:** Fünfzehn Uhr, da ist es voll.
 > 열다섯 시요, 그때 붐비거든요.
 
 **HANNA:** Gut, fünfzehn Uhr.
 > 좋아요, 열다섯 시요.
 
-**ELIF:** Bis dahin besuchen Sie bitte noch den offiziellen Termin mit der Leitung, damit niemand sagt, Sie seien grundlos hier gewesen.
+**ELIF:** Bis dahin nehmen Sie bitte noch den offiziellen Termin mit der Leitung wahr, damit niemand sagt, Sie seien grundlos hier gewesen.
 > 그때까지 부서장과의 공식 면담을 마치세요, 이유 없이 왔다는 말이 안 나오게요.
 
 **HANNA:** Worüber soll ich mit Ihrem Abteilungsleiter reden? Ich will weder lügen noch zu viel erzählen.
@@ -529,7 +523,7 @@
 > 자문 기준과 납품업체 컴플라이언스 교육 얘기를 하세요.
 
 **ELIF:** Das ist Ihr Fach und klingt nach Routine. Es erklärt auch Ihre Fragen zur Vergütung, falls später jemand nachhakt.
-> 당신 전문 분야고 일상처럼 들려요. 나중에 누가 캐물어도 보수 질문이 설명되고요.
+> 레너 씨 전문 분야고 일상처럼 들려요. 나중에 누가 캐물어도 보수 질문이 설명되고요.
 
 ## Szene 7 — Taxi · 앙카라 시내, 정오 무렵
 
@@ -545,11 +539,8 @@
 **HANNA:** Hallo, zum Ulus-Bazar bitte. Läuft das Taxameter?
 > 안녕하세요, 울루스 바자르로 가 주세요. 미터기 켜져 있나요?
 
-**TAXIFAHRER:** Taksimetre bozuk, hanım. Yirmi beş lira veririm, çok ucuz, söz veriyorum.
+**TAXIFAHRER:** Taksimetre bozuk, hanım. Yirmi beş lira olur, çok ucuz, söz veriyorum.
 > 미터기가 고장 났어요, 손님. 이십오 리라에 모시겠습니다, 아주 싸요, 약속해요.
-
-**HANNA:** Moment, was sagt er?
-> 잠깐, 뭐라고 하는 거죠?
 
 **HANNA:** Tut mir leid, ich verstehe kein Türkisch. Das Taxameter ist kaputt, oder?
 > 죄송해요, 터키어를 몰라요. 미터기가 고장 났다는 거죠?
@@ -608,13 +599,13 @@
 > 고맙습니다, 손님! 필요한 게 있으면 여기 있을게요. 즐거운 쇼핑 되세요!
 
 **YUSUF:** Ich höre dich im Ohr, Hanna. Siehst du Elif schon?
-> 이어폰으로 들려, 한나. 엘리프 벌써 보여?
+> 이어폰으로 들려요, 한나. 엘리프 벌써 보여요?
 
 **HANNA:** Ja, dort steht Elif mit der gelben Tasche, die Zeitung in der linken Hand. Also ist alles sicher.
 > 응, 저기 엘리프가 노란 가방 들고 신문을 왼손에 들고 있어. 그러니 안전해.
 
 **YUSUF:** Gut, dann los.
-> 좋아, 그럼 가.
+> 좋아요, 그럼 시작해요.
 
 **ELIF:** Entschuldigung, meine Zeitschrift ist hinuntergefallen. Das passiert mir hier jedes Mal, die Gasse ist viel zu eng.
 > 실례합니다, 제 잡지가 떨어졌네요. 올 때마다 이래요, 골목이 너무 좁아서요.
@@ -622,49 +613,49 @@
 **HANNA:** Kein Problem, ich hebe sie gern für Sie auf. Bitte schön, hier ist sie.
 > 괜찮아요, 기꺼이 주워 드릴게요. 자, 여기 있어요.
 
-**ELIF:** Gern geschehen, wir helfen doch alle einmal. Auf Wiedersehen und einen schönen Aufenthalt in Ankara.
-> 천만에요, 누구나 한 번쯤 도움받잖아요. 안녕히 가세요, 앙카라에서 즐거운 시간 보내세요.
+**ELIF:** Vielen Dank, wir helfen uns doch alle einmal. Auf Wiedersehen und einen schönen Aufenthalt in Ankara.
+> 정말 고마워요, 누구나 한 번쯤 서로 돕잖아요. 안녕히 가세요, 앙카라에서 즐거운 시간 보내세요.
 
 **HANNA:** Hörst du, Yusuf? In der Zeitschrift steckt tatsächlich ein dünner Umschlag, kaum dicker als eine Postkarte.
-> 들려, 유수프? 잡지 안에 정말 엽서보다 겨우 두꺼운 얇은 봉투가 있어.
+> 들려, 유수프? 잡지 안에 정말 엽서와 거의 다를 바 없는 얇은 봉투가 있어.
 
 **YUSUF:** Gut, bleib ruhig.
-> 그래, 침착해.
+> 좋아요, 침착해요.
 
 ## Szene 9 — Hotelzimmer 614 · 호텔 객실, 늦은 오후
 
 **YUSUF:** So, dann los, ich bin bereit. Schick mir die Fotos der Seiten über den verschlüsselten Kanal von heute früh.
-> 자, 시작하자, 준비됐어. 오늘 아침 설정한 암호화 채널로 페이지 사진을 보내 줘.
+> 자, 시작해요, 준비됐어요. 오늘 아침 설정한 암호화 채널로 페이지 사진을 보내 줘요.
 
 **HANNA:** Ich schicke die Bilder jetzt, sechs Seiten, alles Auszüge aus den Zahlungsanweisungen.
 > 지금 사진 보낼게, 여섯 장이고 전부 지급 지시서 발췌본이야.
 
 **YUSUF:** Angekommen, ich sehe sie. Die Referenznummern folgen einem Muster.
-> 도착했어, 보여. 참조번호에 규칙이 있어.
+> 도착했어요, 보여요. 참조번호에 규칙이 있어요.
 
 **HANNA:** Na, und?
 > 그래서?
 
 **YUSUF:** Dreistellige Vertragsnummer, Bindestrich, dann immer dieselbe Endung. Die taucht in Rehms Münchner Verträgen wieder auf.
-> 세 자리 계약 번호, 하이픈, 그리고 항상 같은 끝번호야. 렘의 뮌헨 계약서에도 나와.
+> 세 자리 계약 번호, 하이픈, 그리고 항상 같은 끝번호예요. 렘의 뮌헨 계약서에도 나와요.
 
 **HANNA:** Moment, das heißt, die Nummern in Ankara und München gehören zum selben Nummernkreis?
 > 잠깐, 그럼 앙카라와 뮌헨 번호가 같은 번호 체계라는 거야?
 
 **YUSUF:** Genau. Das ist kein Zufall, sondern ein gemeinsames System.
-> 맞아. 우연이 아니라 공통 체계야.
+> 맞아요. 우연이 아니라 공통 체계예요.
 
 **HANNA:** Ach, also ein System.
 > 아, 그러니까 하나의 체계네.
 
 **YUSUF:** Jetzt kommt der Teil, der dir nicht gefallen wird. In zwei Zahlungsanweisungen ist die Unterschrift durch einen Stempel ersetzt.
-> 이제 네 마음에 안 들 부분이야. 지급 지시서 두 건에서 서명이 도장으로 바뀌어 있어.
+> 이제 마음에 안 들 부분이에요. 지급 지시서 두 건에서 서명이 도장으로 바뀌어 있어요.
 
 **HANNA:** Na los, sag schon.
 > 어서 말해 봐.
 
-**YUSUF:** Ein Faksimile, auf beiden Seiten pixelgenau identisch.
-> 모사 서명인데, 양쪽이 픽셀 단위로 똑같아.
+**YUSUF:** Ein Faksimile, in beiden Anweisungen pixelgenau identisch.
+> 모사 서명인데, 두 건 모두 픽셀 단위로 똑같아요.
 
 **HANNA:** Echt? Beide?
 > 정말? 둘 다?
@@ -672,35 +663,35 @@
 **HANNA:** Also kopiert, nicht gezeichnet.
 > 그럼 그린 게 아니라 복사한 거네.
 
-**HANNA:** Die Seite ist eine Kopie, und die Kopie wurde vermutlich noch woanders hergestellt.
-> 이 페이지는 사본이고, 그 사본도 아마 다른 곳에서 만들어졌겠지.
+**HANNA:** Die Seite ist eine Kopie, und die Vorlage wurde vermutlich woanders hergestellt.
+> 이 페이지는 사본이고, 원본 서식은 아마 다른 곳에서 만들어졌겠지.
 
 **YUSUF:** So sehe ich es auch. Wenn Elif recht hat, wurden die Belege in einem Schwung fabriziert, also wirklich aus einem Guss.
-> 나도 그렇게 봐. 엘리프 말이 맞다면 증빙들은 한꺼번에, 정말 한 번에 만들어진 거야.
+> 저도 그렇게 봐요. 엘리프 말이 맞다면 증빙들은 한꺼번에, 정말 한 번에 만들어진 거예요.
 
 **YUSUF:** Ich vergleiche Schriftart und Zeilenabstände mit den Münchner Verträgen. Das dauert eine Weile.
-> 글꼴과 줄 간격을 뮌헨 계약서와 비교해 볼게. 시간이 좀 걸려.
+> 글꼴과 줄 간격을 뮌헨 계약서와 비교해 볼게요. 시간이 좀 걸려요.
 
-**HANNA:** Wie sicher bist du, dass der Stempel wirklich kopiert ist und nur nicht gleich aussieht?
+**HANNA:** Wie sicher bist du, dass der Stempel wirklich kopiert ist und nicht bloß ähnlich aussieht?
 > 그 도장이 그냥 비슷한 게 아니라 정말 복사됐다고 얼마나 확신해?
 
 **YUSUF:** Eine echte Unterschrift schwankt immer ein wenig in Druck und Winkel.
-> 진짜 서명은 압력과 각도가 항상 조금씩 흔들려.
+> 진짜 서명은 압력과 각도가 항상 조금씩 흔들려요.
 
 **YUSUF:** Zweimal pixelgenau dasselbe Bild ist praktisch ausgeschlossen, wenn jemand von Hand gestempelt hat.
-> 손으로 찍었다면 픽셀 단위로 똑같은 그림이 두 번 나오는 건 사실상 불가능해.
+> 손으로 찍었다면 픽셀 단위로 똑같은 그림이 두 번 나오는 건 사실상 불가능해요.
 
 **HANNA:** Mach das bitte in Ruhe. Ich bestelle mir derweil etwas aufs Zimmer.
 > 천천히 해 줘. 그동안 룸서비스 시킬게.
 
 **YUSUF:** Iss was Richtiges, sonst sprichst du morgen mit Elif nur noch in Rätseln.
-> 제대로 된 걸 먹어, 안 그러면 내일 엘리프에게 수수께끼로만 말하게 돼.
+> 제대로 된 걸 먹어요, 안 그러면 내일 엘리프에게 수수께끼로만 말하게 돼요.
 
 **YUSUF:** Übrigens, ich habe Cems Hintergrund geprüft, soweit das ohne Unterlagen geht.
-> 그리고 서류 없이 가능한 범위에서 젬의 배경도 확인했어.
+> 그리고 서류 없이 가능한 범위에서 젬의 배경도 확인했어요.
 
 **YUSUF:** Keine Auffälligkeiten. Ein Führerschein, ein kleines Fahrunternehmen, zwei Kinder.
-> 특이 사항 없어. 운전면허, 작은 운송업체, 아이 둘.
+> 특이 사항 없어요. 운전면허, 작은 운송업체, 아이 둘이에요.
 
 **HANNA:** Ach, das ist gut.
 > 아, 다행이네.
@@ -712,24 +703,24 @@
 > 바로 확인해 줘서 고마워. 그를 이렇게 가까이 두는 게 마음이 놓여.
 
 **YUSUF:** Ruhig sein heißt nicht unvorsichtig sein. Gib ihm nur so viel Information, wie er für seinen Job braucht.
-> 마음 놓는다고 방심하면 안 돼. 일에 필요한 만큼만 알려 줘.
+> 마음 놓는다고 방심하면 안 돼요. 일에 필요한 만큼만 알려 줘요.
 
 **YUSUF:** Adressen und Uhrzeiten, aber keine Namen und keine Papiere.
-> 주소와 시간까지만, 이름이나 서류는 주지 마.
+> 주소와 시간까지만, 이름이나 서류는 주지 마요.
 
-**YUSUF:** Gut. In einer Stunde schicke ich dir den Abgleich der Schriftarten, und du isst endlich was.
-> 좋아. 한 시간 뒤 글꼴 대조 결과 보낼게, 넌 이제 정말 뭐 좀 먹어.
+**YUSUF:** In einer Stunde schicke ich dir den Abgleich der Schriftarten, und du isst endlich was.
+> 한 시간 뒤 글꼴 대조 결과 보낼게요, 이제 정말 뭐 좀 먹어요.
 
 ## Szene 10 — Hotelhalle · 호텔 로비와 전화, 저녁
 
 **REZEPTIONIST:** Frau Lehner, ein Anruf für Sie, aber die Dame wollte keinen Namen nennen.
 > 레너 씨, 전화가 와 있는데 상대 여성분이 이름을 밝히지 않았습니다.
 
-**HANNA:** Ach, wer denn?
-> 아, 누구죠?
+**HANNA:** Ach, ohne Namen?
+> 아, 이름도 없이요?
 
-**REZEPTIONIST:** Soll ich ihn in die Kabine neben dem Eingang durchstellen?
-> 입구 옆 부스로 연결해 드릴까요?
+**REZEPTIONIST:** Ja. Soll ich den Anruf in die Kabine neben dem Eingang durchstellen?
+> 네. 입구 옆 부스로 연결해 드릴까요?
 
 **HANNA:** Ja, gern, danke. Dort ist es ruhiger.
 > 네, 부탁해요, 고마워요. 거기가 더 조용하니까요.

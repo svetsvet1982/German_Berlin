@@ -18,11 +18,8 @@
 
 ## Szene 1 — Besprechungsraum, BND-Zentrale · 베를린, 이른 아침 브리핑
 
-**KONRAD:** Guten Morgen zusammen. Setzt euch bitte, wir haben viel zu besprechen.
-> 모두 좋은 아침. 앉아요, 논의할 게 많으니까.
-
-**KONRAD:** Und wir haben nur sechzig Tage Zeit. Ich fasse kurz zusammen, wo wir nach dem vierten Fall stehen.
-> 그런데 시간은 육십 일뿐이야. 네 번째 사건 이후 우리가 어디에 서 있는지 짧게 정리할게.
+**KONRAD:** Guten Morgen zusammen. Setzt euch bitte, wir haben viel zu besprechen. Und wir haben nur sechzig Tage Zeit. Ich fasse kurz zusammen, wo wir nach dem vierten Fall stehen.
+> 모두 좋은 아침. 앉아요, 논의할 게 많으니까. 그런데 시간은 육십 일뿐이야. 네 번째 사건 이후 우리가 어디에 서 있는지 짧게 정리할게.
 
 **HANNA:** Darf ich mit dem Wichtigsten anfangen?
 > 가장 중요한 것부터 말해도 될까요?
@@ -33,7 +30,7 @@
 **HANNA:** Wir wissen jetzt ja sicher, dass der Kordon und die Alten Kameraden einander benutzen.
 > 이제 코르도네와 옛 동지들이 서로를 이용한다는 건 확실해요.
 
-**YUSUF:** Ach so, und wer liefert was?
+**YUSUF:** Okay, und wer liefert was?
 > 아, 그럼 누가 뭘 대는데요?
 
 **HANNA:** Der Kordon: Geld und juristische Tarnung.
@@ -69,7 +66,7 @@
 **HANNA:** Das heißt?
 > 그게 무슨 뜻이야?
 
-**YUSUF:** Die Partei will gerade eben möglichst viel Geld und möglichst wenig Aufmerksamkeit.
+**YUSUF:** Die Partei will gerade möglichst viel Geld und möglichst wenig Aufmerksamkeit.
 > 이 정당은 지금 돈은 최대한 많이, 주목은 최대한 적게 받고 싶은 거예요.
 
 **HANNA:** Wobei wir ja nichts gegen eine Partei als solche tun, solange sie nicht verboten ist.
@@ -85,7 +82,7 @@
 > 그걸 섞으면 결국 절차에 해가 돼.
 
 **JUDITH:** Dazu gehört doch auch, dass wir nur benutzen, was vor Gericht Bestand hat.
-> 그래서 법정에서 버틸 것만 쓴다는 것도 포함돼.
+> 거기엔 법정에서 버틸 것만 쓴다는 것도 포함돼.
 
 **YUSUF:** Und das heißt konkret?
 > 구체적으로는 어떻게요?
@@ -224,11 +221,8 @@
 **HANNA:** Dann sind die Namen eben erfunden, oder jemand hat echte Identitäten benutzt.
 > 그럼 이름을 지어냈거나 누가 진짜 신원을 도용한 거네.
 
-**YUSUF:** Oder beides. Ich bleibe mal an den Adressen dran und prüfe, welche Straßen existieren.
-> 아니면 둘 다. 난 주소를 계속 파면서 어떤 도로가 실제로 있는지 확인할게.
-
-**YUSUF:** Du kümmerst dich um die Konten, und heute Nachmittag tauschen wir uns aus, okay?
-> 넌 계좌를 맡아, 그리고 오늘 오후에 서로 공유하자, 알았지?
+**YUSUF:** Oder beides. Ich bleibe mal an den Adressen dran und prüfe, welche Straßen existieren. Du kümmerst dich um die Konten, und heute Nachmittag tauschen wir uns aus, okay?
+> 아니면 둘 다. 난 주소를 계속 파면서 어떤 도로가 실제로 있는지 확인할게. 넌 계좌를 맡아, 그리고 오늘 오후에 서로 공유하자, 알았지?
 
 **HANNA:** Einverstanden.
 > 좋아.
@@ -241,7 +235,7 @@
 **BERATERIN:** Ja, bitte? Wie kann ich helfen?
 > 네, 말씀하세요. 어떻게 도와드릴까요?
 
-**HANNA:** Aber ich weiß nicht, ob ich extra einen machen muss oder ob Sie jetzt kurz Zeit haben.
+**HANNA:** Ich weiß nur nicht, ob ich extra einen machen muss oder ob Sie jetzt kurz Zeit haben.
 > 일부러 예약해야 하는지, 아니면 지금 잠깐 시간이 되시는지 모르겠어요.
 
 **BERATERIN:** Wenn es nicht allzu lange dauert, kann ich Ihnen sofort helfen. Worum geht es denn?
@@ -322,25 +316,25 @@
 > 그런데도 이 기부들은 아무도 신고하지 않았거나 신경 쓰지 않은 모양이야.
 
 **JUDITH:** Das kann schon daran liegen, dass die Zahlungen über viele Banken liefen.
-> 지불이 여러 은행으로 나뉘어 있었기 때문일 수 있어.
+> 입금이 여러 은행으로 나뉘어 있었기 때문일 수 있어.
 
 **HANNA:** Ach, deshalb hat keine Bank eine Verdachtsmeldung erstattet?
 > 아, 그래서 어느 은행도 의심거래보고를 하지 않은 거구나?
 
 **JUDITH:** Keine einzelne Bank sieht das ganze Bild. Nur die Partei am Ende der Kette hätte alle Eingänge gesehen.
-> 한 은행도 전체 그림을 못 봐. 사슬 끝의 정당만 모든 입금을 볼 수 있었을 거야.
+> 어느 한 은행도 전체 그림을 못 봐. 사슬 끝의 정당만 모든 입금을 볼 수 있었을 거야.
 
 **HANNA:** Und hat die Partei die Einzelspenden denn im Rechenschaftsbericht angegeben?
 > 그러면 정당은 개별 기부를 회계보고서에 신고했어?
 
-**JUDITH:** Ja, das ist der springende Punkt. Der Rechenschaftsbericht für dieses Jahr ist noch nicht abgegeben.
+**JUDITH:** Das ist der springende Punkt. Der Rechenschaftsbericht für dieses Jahr ist noch nicht abgegeben.
 > 그게 핵심이야. 올해 회계보고서는 아직 제출되지 않았어.
 
 **HANNA:** Moment, ab wann muss man anzeigen?
 > 잠깐, 언제부터 신고해야 하는데?
 
-**JUDITH:** Spenden über einer bestimmten Höhe müssen aber unverzüglich angezeigt und später mit Namen veröffentlicht werden.
-> 하지만 일정 금액을 넘는 기부는 지체 없이 신고해야 하고 나중에 이름이 공개돼.
+**JUDITH:** Spenden über einer bestimmten Höhe müssen unverzüglich angezeigt und später mit Namen veröffentlicht werden.
+> 일정 금액을 넘는 기부는 지체 없이 신고해야 하고 나중에 이름이 공개돼.
 
 **HANNA:** Und darunter?
 > 그 밑이면?
@@ -375,8 +369,8 @@
 **HANNA:** Von der Begründung also?
 > 이유서에 달렸다는 거네?
 
-**JUDITH:** Mit einer sauberen Auswertung und drei, vier belastbaren Beispielen geht es also in einer Woche.
-> 깔끔한 분석과 탄탄한 사례 서너 개가 있으면 일주일 안에 돼.
+**JUDITH:** Genau: Mit einer sauberen Auswertung und drei, vier belastbaren Beispielen geht es in einer Woche.
+> 맞아, 깔끔한 분석과 탄탄한 사례 서너 개가 있으면 일주일 안에 돼.
 
 **HANNA:** Und ohne?
 > 없으면?
@@ -411,8 +405,8 @@
 **HANNA:** Die Spur muss eben von der Spende zurück zum eigentlichen Geldgeber führen.
 > 흔적이 기부에서 실제 자금 제공자로 거슬러 올라가야 해.
 
-**JUDITH:** Das nennt man, die Mittelherkunft nachweisen. Wenn dir das gelingt, haben wir etwas, das vor Gericht Bestand hat.
-> 그걸 자금 출처를 입증한다고 해. 그게 되면 법정에서 버티는 걸 갖게 되는 거야.
+**JUDITH:** Das nennt man den Nachweis der Mittelherkunft. Wenn dir das gelingt, haben wir etwas, das vor Gericht Bestand hat.
+> 그걸 자금 출처 입증이라고 해. 그게 되면 법정에서 버틸 증거를 갖게 되는 거야.
 
 ## Szene 5 — Kantine der BND-Zentrale · Mittagspause
 
@@ -495,7 +489,7 @@
 > 회사가 취합 창구라고? 그럼 정당은 그 회사가 넘겨주는 것만 보게 되고, 나중에 몰랐다고 주장할 수 있겠네.
 
 **YUSUF:** So ist es. Iss mal deine Suppe, danach schauen wir ins Handelsregister.
-> 그렇지. 수프 먹어, 식사 후에 상업등기부를 보자.
+> 그렇지. 수프 먹어, 먹고 나서 상업등기부를 보자.
 
 ## Szene 6 — Yusufs Büro · früher Nachmittag, Registerauszug
 
@@ -529,8 +523,8 @@
 **HANNA:** Die Spur führt ins Leere, und genau so soll es sein.
 > 흔적이 허공으로 끝나게, 딱 그렇게 만든 거야.
 
-**YUSUF:** Aber ihm ist ein Fehler passiert.
-> 그런데 그 사람이 실수를 했어.
+**YUSUF:** Aber dem, der das gebaut hat, ist ein Fehler passiert.
+> 그런데 이걸 짠 사람이 실수를 했어.
 
 **HANNA:** Was für ein Fehler?
 > 무슨 실수?
@@ -541,8 +535,8 @@
 **HANNA:** Und wer ist das?
 > 그게 누군데?
 
-**YUSUF:** Er hat die Gründungsurkunde beurkundet. Den Namen der Kanzlei schicke ich dir gleich.
-> 그가 설립 증서를 공증했어. 법률사무소 이름은 곧 보내 줄게.
+**YUSUF:** Er hat die Gründungsurkunde beurkundet. Den Namen der Kanzlei kann ich im Scan noch nicht lesen.
+> 그가 설립 증서를 공증했어. 법률사무소 이름은 스캔에서 아직 읽을 수 없어.
 
 **HANNA:** Moment mal, eine Gründung vor einem Notar ist doch nichts Besonderes. Jede GmbH wird so gegründet.
 > 잠깐만, 공증인 앞에서 설립하는 게 특별한 건 아니잖아. 모든 유한회사가 그렇게 설립되는데.
@@ -553,7 +547,7 @@
 **HANNA:** Ach, das ist schon interessanter.
 > 아, 그건 좀 더 흥미롭네.
 
-**YUSUF:** Bei einigen sitzt sie doch sogar als Zustellungsbevollmächtigte im Register.
+**YUSUF:** Bei einigen steht sie sogar als Zustellungsbevollmächtigte im Register.
 > 몇 곳에선 송달 대리인으로 등기돼 있기까지 해.
 
 **HANNA:** Das heißt, wer die Gesellschaft ernsthaft prüft, landet erst mal bei der Kanzlei, nicht beim Geldgeber.
@@ -574,8 +568,8 @@
 **YUSUF:** Zypern, Malta und die Schweiz.
 > 키프로스, 몰타, 스위스야.
 
-**HANNA:** Warum nur so wenig?
-> 왜 그렇게 적게?
+**HANNA:** Und über welche Beträge?
+> 금액은 얼마였어?
 
 **YUSUF:** Jeweils unter zehntausend Euro. Damit galt das Konto als »aktiv«, und erst danach kamen eben die vielen Kleinbeträge.
 > 각각 만 유로 미만이고. 그걸로 계좌가 「활성」으로 분류됐고, 그 뒤에야 수많은 소액이 들어왔어.
@@ -585,14 +579,14 @@
 
 ## Szene 7 — Konrads Büro · später Nachmittag, Teambildung
 
-**KONRAD:** Kommt herein, setzt euch. Ich habe in der Zwischenzeit mit der Amtsleitung gesprochen.
-> 들어와서 앉아요. 그사이 기관 수뇌부와 얘기했어.
+**KONRAD:** Kommt herein, setzt euch. Ich habe in der Zwischenzeit mit der Amtsleitung gesprochen: Wir bekommen ein kleines, festes Team.
+> 들어와서 앉아요. 그사이 기관 수뇌부와 얘기했는데, 작고 고정된 팀을 받게 돼.
 
 **HANNA:** Ein festes Team? Das klingt gut.
 > 고정 팀이요? 좋네요.
 
-**KONRAD:** Wir bekommen ein kleines, festes Team. Dafür brauche ich also eure ehrliche Einschätzung.
-> 작고 고정된 팀을 받게 돼. 그러려면 너희의 솔직한 평가가 필요해.
+**KONRAD:** Ja, und dafür brauche ich eure ehrliche Einschätzung.
+> 그래, 그러려면 너희의 솔직한 평가가 필요해.
 
 **HANNA:** Gern. Ich fasse die Lage kurz zusammen, Konrad. Viele kleine Spenden, ein Sammelkonto bei einer Gesellschaft ohne echten Eigentümer.
 > 그럼요. 상황을 짧게 요약할게요, 콘라트. 소액 기부가 많고, 실제 소유자 없는 회사의 취합 계좌가 있어요.
@@ -639,17 +633,14 @@
 **HANNA:** Dann beantragen wir den richterlichen Beschluss für das Empfängerkonto. Und drittens die Menschen. Dafür brauche ich wahrscheinlich Paul vom Verfassungsschutz.
 > 그럼 수취 계좌에 대한 법관 결정을 신청하는 거네요. 그리고 셋째, 사람들. 그건 헌법보호청의 파울이 필요할 것 같아요.
 
-**KONRAD:** Wieso Inland?
-> 왜 국내죠?
+**KONRAD:** Wieso den Verfassungsschutz?
+> 왜 헌법보호청이지?
 
 **HANNA:** Einiges davon spielt sich ja im Inland ab.
 > 일부는 국내에서 벌어지니까요.
 
-**KONRAD:** Das sehe ich genauso. Ich rufe ihn selbst an. Zwischen den Diensten läuft vieles besser, wenn die Leitung den ersten Schritt macht.
-> 나도 같은 생각이야. 내가 직접 전화할게. 기관들 사이에선 윗선이 먼저 나서면 훨씬 잘 풀려.
-
-**KONRAD:** Judith, kannst du die Unterlagen für den Antrag bis übermorgen vorbereiten?
-> 유디트, 신청 서류를 모레까지 준비할 수 있겠어?
+**KONRAD:** Das sehe ich genauso. Ich rufe ihn selbst an, das läuft besser von oben. Judith, kannst du die Unterlagen für den Antrag bis übermorgen vorbereiten?
+> 나도 같은 생각이야. 내가 직접 전화할게, 윗선이 하는 게 더 잘 풀려. 유디트, 신청 서류를 모레까지 준비할 수 있겠어?
 
 **JUDITH:** Bis übermorgen ist knapp, aber machbar. Yusuf muss mir nur die drei besten Beispiele noch heute Abend schicken.
 > 모레까지면 빠듯하지만 가능해요. 유수프가 가장 좋은 사례 세 개를 오늘 저녁 보내 주기만 하면요.
@@ -661,7 +652,7 @@
 > 이름, 금액, 시각, 그리고 왜 눈에 띄는지에 대한 짧은 설명. 그리고 자금 출처를 입증할 수 있어야 해. 안 그러면 근거가 얇아져.
 
 **YUSUF:** Ich schicke dir die toten Spender.
-> 알겠어. 죽은 기부자들을 보낼게.
+> 죽은 기부자들을 보낼게.
 
 **KONRAD:** Ach so? Warum gerade die?
 > 아 그래? 왜 하필 그들이지?
@@ -752,11 +743,11 @@
 **HANNA:** Wir gehen gemeinsam. Er sollte es von uns beiden hören. Mit dem Ausdruck in der Hand, nicht als Gerücht über den Flur.
 > 같이 가자. 우리 둘에게서 듣는 게 좋아. 복도 소문이 아니라 출력물을 손에 들고.
 
-**YUSUF:** Und danach gehen wir etwas essen. Du hast mittags nur Suppe gegessen. Außerdem habe ich Konrad versprochen, dass ich auf dich aufpasse.
-> 그리고 그 뒤엔 뭘 먹으러 가자. 점심에 수프만 먹었잖아. 게다가 내가 콘라트에게 널 챙기겠다고 약속했거든.
+**YUSUF:** Aber erst gehen wir etwas essen. Du hast mittags nur Suppe gegessen. Außerdem habe ich Konrad versprochen, dass ich auf dich aufpasse.
+> 근데 먼저 뭘 먹으러 가자. 점심에 수프만 먹었잖아. 게다가 내가 콘라트에게 널 챙기겠다고 약속했거든.
 
-**HANNA:** Das hat er dir nicht wirklich gesagt. Aber gut, einverstanden. Ein Teller Nudeln kann nicht schaden.
-> 콘라트가 진짜로 그런 말은 안 했을 텐데. 뭐 좋아, 동의해. 파스타 한 접시쯤은 해롭지 않겠지.
+**HANNA:** Das hast du ihm nie versprochen. Aber gut, einverstanden. Ein Teller Nudeln kann nicht schaden.
+> 콘라트에게 그런 약속 한 적 없잖아. 뭐 좋아, 동의해. 파스타 한 접시쯤은 해롭지 않겠지.
 
 ## Szene 9 — Nudelrestaurant am Heinrichplatz · Abend, Essen
 
@@ -766,11 +757,8 @@
 **HANNA:** Zugig ist in Ordnung, Hauptsache, wir sitzen. Könnten wir bitte gleich die Speisekarte und zwei Gläser Leitungswasser bekommen?
 > 외풍은 괜찮아요, 앉을 수만 있으면요. 바로 메뉴판과 수돗물 두 잔을 받을 수 있을까요?
 
-**KELLNER:** Natürlich, kommt sofort.
-> 물론이죠, 곧 가져올게요.
-
-**KELLNER:** Die Tagesempfehlung ist Pasta mit Pilzen und Rucola. Dazu gibt es ein Glas Hauswein zum halben Preis.
-> 오늘의 추천은 버섯과 루콜라 파스타예요. 하우스 와인 한 잔을 반값에 드리고요.
+**KELLNER:** Natürlich, kommt sofort. Die Tagesempfehlung ist Pasta mit Pilzen und Rucola. Dazu gibt es ein Glas Hauswein zum halben Preis.
+> 물론이죠, 곧 가져올게요. 오늘의 추천은 버섯과 루콜라 파스타예요. 하우스 와인 한 잔을 반값에 드리고요.
 
 **YUSUF:** Hanna, hör zu: Halber Preis ist ein Angebot, das ich nicht ablehnen kann. Ich nehme die Pasta mit Pilzen und ein Glas Wein.
 > 한나, 들어 봐. 반값은 거절할 수 없는 제안이야. 난 버섯 파스타에 와인 한 잔 할게.
@@ -840,8 +828,8 @@
 **HANNA:** Einverstanden. Soll ich morgen früh gleich mit dem Antrag für das Empfängerkonto beginnen?
 > 동의해요. 내일 아침 바로 수취 계좌 신청서 작업에 들어갈까요?
 
-**KONRAD:** Ja, und danach rufst du Paul an. Du weißt, wie die Reihenfolge lautet: erst die Konten, dann die Menschen.
-> 그래, 그리고 나서 파울에게 전화해. 순서는 알지, 먼저 계좌, 그다음 사람들.
+**KONRAD:** Ja, und danach rufe ich Paul an. Du weißt, wie die Reihenfolge lautet: erst die Konten, dann die Menschen.
+> 그래, 그러고 나서 내가 파울에게 전화할게. 순서는 알지, 먼저 계좌, 그다음 사람들.
 
 **HANNA:** Weil sie sonst ja wissen, dass wir das Geld gefunden haben.
 > 안 그러면 우리가 돈을 찾았다는 걸 그들이 알게 되니까요.

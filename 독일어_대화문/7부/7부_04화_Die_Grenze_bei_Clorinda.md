@@ -111,8 +111,8 @@
 **TOMAS:** Hanna! Oder soll ich besser Johanna sagen?
 > 한나! 아니, 요한나라고 할까?
 
-**TOMAS:** Die Fahrkarten habe ich schon, aber die Frau am Schalter will die Namen noch mal hören.
-> 표는 벌써 있는데, 창구 분이 이름을 다시 듣고 싶대.
+**TOMAS:** Die Fahrkarten habe ich schon, aber die Frau am Schalter will die Passnummern noch mal hören.
+> 표는 벌써 있는데, 창구 분이 여권 번호를 다시 듣고 싶대.
 
 **HANNA:** Johanna reicht, Tomás. Ich freue mich, dass du da bist. Jonas hat gesagt, du fährst die Strecke schon seit Jahren.
 > 요한나면 돼, 토마스. 와 줘서 반가워. 요나스가 그러던데, 이 구간을 몇 년째 다닌다며.
@@ -141,8 +141,8 @@
 **TOMAS:** Das ist halt ihre nette Art zu sagen: Bring Geduld mit. Wir haben Sandwiches, Mate und einen Vorrat an schlechten Witzen.
 > 인내심을 챙기라는 친절한 표현이지. 샌드위치, 마테차, 그리고 형편없는 농담 비축분이 있어.
 
-**HANNA:** Die Witze bewahren wir besser für den Notfall auf. Danke schön, wir nehmen die beiden Tickets.
-> 농담은 비상시를 위해 아껴 두자. 감사합니다, 표 두 장 받을게요.
+**HANNA:** Die Witze bewahren wir besser für den Notfall auf. Danke schön, das machen wir.
+> 농담은 비상시를 위해 아껴 두자. 감사합니다, 그렇게 할게요.
 
 **VERKÄUFERIN:** Bitte sehr. Der Bus fährt in vierzig Minuten von Bahnsteig zwölf. Fensterplatz ist die Elf, der Gangplatz die Zwölf. Gute Fahrt!
 > 여기요. 버스는 40분 뒤 12번 승강장에서 출발해요. 창가는 11번, 통로는 12번이에요. 즐거운 여행 되세요!
@@ -150,8 +150,8 @@
 **TOMAS:** Du nimmst eben das Fenster, dann siehst du noch etwas von Argentinien.
 > 넌 창가에 앉아, 그럼 아르헨티나를 조금이라도 보잖아.
 
-**HANNA:** Ach, du Schläfer!
-> 아, 이 잠꾸러기!
+**HANNA:** Wie großzügig von dir.
+> 참 너그럽네.
 
 **TOMAS:** Ich schlafe sowieso überall.
 > 난 어차피 아무 데서나 자니까.
@@ -209,14 +209,14 @@
 **HANNA:** Mein Fahrer und Dolmetscher, Tomás Benítez.
 > 제 운전사 겸 통역사, 토마스 베니테스예요.
 
-**HANNA:** Ich habe ihn eben über eine Agentur in Asunción gebucht. Wir haben uns erst heute Abend am Terminal getroffen.
+**HANNA:** Ich habe ihn über eine Agentur in Asunción gebucht. Wir haben uns erst heute Abend am Terminal getroffen.
 > 아순시온의 에이전시를 통해 구했어요. 오늘 저녁 터미널에서 처음 만났고요.
 
 **TOMAS:** Perfekt, ganz ohne Zögern. Übrigens stimmt das sogar.
 > 완벽해, 망설임도 없고. 게다가 실제로 사실이야.
 
-**HANNA:** Echt? Schon vor drei Tagen?
-> 진짜? 벌써 3일 전에?
+**HANNA:** Echt? Stimmt das wirklich?
+> 진짜? 정말 사실이야?
 
 **TOMAS:** Ich habe mich bei der Agentur wirklich registriert. Jonas hat das vor drei Tagen erledigt.
 > 에이전시에 정말 등록돼 있어. 요나스가 3일 전에 처리했지.
@@ -230,7 +230,7 @@
 **TOMAS:** Du denkst wie meine Großmutter. Die hat auch nie etwas erfunden, was man nachrechnen konnte.
 > 우리 할머니 같네. 할머니도 따져 볼 수 있는 건 절대 지어내지 않았어.
 
-**TOMAS:** Bei uns gab es eben aber auch Papiere, die gar nichts verraten haben.
+**TOMAS:** Bei uns gab es aber auch Papiere, die gar nichts verraten haben.
 > 근데 우리 집엔 아무것도 말해 주지 않는 서류도 있었어.
 
 **HANNA:** Wie meinst du das?
@@ -284,7 +284,7 @@
 > 물론이죠! 치파 없이는 도착 못 해요, 불문율이에요.
 
 **HANNA:** Dann halte ich mich eben an das Gesetz. Tomás, kann ich dich etwas fragen, das nicht zur Legende gehört?
-> 그럼 그 법을 따라야죠. 토마스, 커버 스토리와 상관없는 걸 물어봐도 돼?
+> 그럼 그 법을 따라야지. 토마스, 커버 스토리와 상관없는 걸 물어봐도 돼?
 
 **TOMAS:** Klar, frag alles. Aber die Hälfte von deiner Suppe gehört mir.
 > 물론, 뭐든 물어봐. 대신 네 수프 반은 내 거야.
@@ -319,7 +319,7 @@
 **KELLNERIN:** Natürlich, ich bringe sie gleich.
 > 물론이죠, 곧 가져올게요.
 
-**KELLNERIN:** Ich sehe, Sie sind das nicht zum ersten Mal unterwegs.
+**KELLNERIN:** Ich sehe, Sie sind nicht zum ersten Mal unterwegs.
 > 처음 다니시는 게 아니군요.
 
 ## Szene 5 — Warteschlange vor der Grenzstation Clorinda · 클로린다 국경 대기줄, 새벽 다섯 시
@@ -360,8 +360,8 @@
 **PASSAGIERIN:** Und der junge Mann dort, ist das Ihr Sohn?
 > 그리고 저 청년은 아드님인가요?
 
-**TOMAS:** Nein, Frau Klassen, ich bin eben ihr Fahrer.
-> 아뇨, 클라센 부인, 전 이분 운전사예요.
+**TOMAS:** Nein, Frau Klassen, ich bin nur ihr Fahrer.
+> 아뇨, 클라센 부인, 전 이분 운전사일 뿐이에요.
 
 **TOMAS:** Für einen Sohn sehe ich wohl zu alt aus, für einen Ehemann zu jung, nicht wahr?
 > 아들이기엔 늙고 남편이기엔 어려 보이죠, 그렇죠?
@@ -381,7 +381,7 @@
 **TOMAS:** Ich bin in Asunción aufgewachsen, aber sonntags gab es immer Kartoffelsalat.
 > 전 아순시온에서 컸지만 일요일엔 늘 감자 샐러드였어요.
 
-**PASSAGIERIN:** Siehst du, so etwas ist Heimat. Ach, die Schlange bewegt sich.
+**PASSAGIERIN:** Sehen Sie, so etwas ist Heimat. Ach, die Schlange bewegt sich.
 > 그렇죠, 그런 게 고향이에요. 아, 줄이 움직이네요.
 
 **PASSAGIERIN:** Ich wünsche Ihnen eine gute Reise und viel Erfolg mit Ihrer Chronik.
@@ -439,11 +439,8 @@
 **BEAMTERIN:** Aus welchem Grund reisen Sie nach Paraguay, Frau Keller?
 > 켈러 씨, 무슨 이유로 파라과이에 오셨죠?
 
-**HANNA:** Guten Morgen. Ich bin freie Übersetzerin.
-> 안녕하세요. 전 프리랜서 번역가예요.
-
-**HANNA:** Ich soll für den Kastner Verlag in Leipzig eine Gemeindechronik im Pfarrarchiv von Asunción sichten.
-> 라이프치히 카스트너 출판사를 위해 아순시온 교구 기록 보관소의 연대기를 열람해야 해요.
+**HANNA:** Ich bin freie Übersetzerin und soll für den Kastner Verlag in Leipzig eine Gemeindechronik im Pfarrarchiv von Asunción sichten.
+> 전 프리랜서 번역가고, 라이프치히 카스트너 출판사를 위해 아순시온 교구 기록 보관소의 연대기를 열람해야 해요.
 
 **BEAMTERIN:** Haben Sie ein Einladungsschreiben oder einen Auftrag? Ich brauche ein Dokument, das den Aufenthaltszweck belegt.
 > 초청장이나 위임장이 있나요? 체류 목적을 증명하는 서류가 필요해요.
@@ -478,7 +475,7 @@
 **HANNA:** Mein Fahrer und Dolmetscher, Herr Benítez.
 > 제 운전사 겸 통역사 베니테스 씨예요.
 
-**HANNA:** Ich habe ihn eben über eine Agentur in Asunción gebucht und gestern Abend zum ersten Mal getroffen.
+**HANNA:** Ich habe ihn über eine Agentur in Asunción gebucht und gestern Abend zum ersten Mal getroffen.
 > 아순시온 에이전시로 구했고 어젯밤 처음 만났어요.
 
 **BEAMTERIN:** Das werde ich nachprüfen.
@@ -508,8 +505,8 @@
 **HANNA:** Gut, danke.
 > 좋아요, 감사합니다.
 
-**BEAMTERIN:** Hier steht eine Notiz von einem Verlag, und Sie sagten, die Nummer klingele dort. Ich rufe jetzt an.
-> 여기 출판사 메모가 있고 거기 번호가 울린다 하셨죠. 지금 전화할게요.
+**BEAMTERIN:** Hier steht die Nummer des Verlags auf Ihrer Visitenkarte. Ich rufe jetzt dort an.
+> 여기 명함에 출판사 번호가 있네요. 지금 거기로 전화할게요.
 
 **HANNA:** Bitte, tun Sie das. Die Lektorin heißt Frau Brandl.
 > 그러세요. 편집자 이름은 브란들 씨예요.
@@ -558,11 +555,8 @@
 **TOMAS:** Ein kleiner Fehler, aber genau solche Fehler suchen sie. Wie korrigiert man sich, ohne dass es nach Lüge klingt?
 > 작은 실수지만 그런 걸 찾아내거든. 거짓말처럼 안 들리게 어떻게 정정해?
 
-**HANNA:** Man korrigiert sich ruhig und ohne Erklärung, wie ein müder Reisender. Wer sich zu lange rechtfertigt, wirkt unglaubwürdig.
-> 차분하게, 설명 없이, 피곤한 여행자처럼 정정하는 거야. 너무 오래 변명하면 믿음이 안 가.
-
-**HANNA:** Und er verwickelt sich gerade in Widersprüche.
-> 게다가 그러다 모순에 빠지고.
+**HANNA:** Man korrigiert sich ruhig und ohne Erklärung, wie ein müder Reisender. Wer sich zu lange rechtfertigt, wirkt unglaubwürdig und verwickelt sich schnell in Widersprüche.
+> 차분하게, 설명 없이, 피곤한 여행자처럼 정정하는 거야. 너무 오래 변명하면 믿음이 안 가고 금방 모순에 빠져.
 
 **TOMAS:** Und bei der Frau in Paraguay? Bei den Nächten warst du sehr schnell.
 > 파라과이 여직원 때는? 밤 수 물을 때 아주 빨랐어.
@@ -595,7 +589,7 @@
 > 국경은 아냐. 오히려 사무실에서 기다리는 게.
 
 **HANNA:** Ein Mann, der seit Jahrzehnten weiß, was auf diesen Blättern steht, wird nicht gern gefragt.
-> 수십 년간 그 장에 뭐가 적혔는지 아는 사람은 질문받기 싫어해.
+> 수십 년간 그 낱장에 뭐가 적혔는지 아는 사람은 질문받기 싫어해.
 
 **TOMAS:** Dann fragen wir höflich. Meine Mutter sagt: Mit Höflichkeit kommt man in jedes Haus.
 > 그럼 공손히 묻자. 우리 엄마는 공손하면 어느 집이든 들어간다고 해.
@@ -623,11 +617,8 @@
 **TOMAS:** Also, ich nehme Chipa guazú. Das ist wie ein Maisauflauf mit Käse. Probier es, Johanna. Es ist praktisch Teil der Staatsverfassung.
 > 그럼 난 치파 과수. 치즈 넣은 옥수수 그라탱 같은 거야. 먹어 봐, 요한나. 사실상 헌법의 일부야.
 
-**HANNA:** Ich nehme das Gleiche.
-> 난 같은 걸로.
-
-**HANNA:** Na, wenn es zur Verfassung gehört, möchte ich nichts Illegales tun.
-> 그럼 헌법이라면 불법은 저지르고 싶지 않으니까.
+**HANNA:** Ich nehme das Gleiche. Na, wenn es zur Verfassung gehört, möchte ich nichts Illegales tun.
+> 난 같은 걸로. 헌법의 일부라면 불법은 저지르고 싶지 않으니까.
 
 **TOMAS:** Dann ein Saft dazu? Papaya oder Orange? Der Orangensaft kommt direkt vom Baum hinter dem Markt.
 > 그럼 주스도? 파파야나 오렌지? 오렌지 주스는 시장 뒤 나무에서 바로 와.
@@ -724,8 +715,8 @@
 **SEKRETÄRIN:** Er sprach sehr gut Deutsch. Der Pater ist danach schnell gegangen, mit einer Reisetasche.
 > 독일어를 아주 잘했고, 그 뒤 신부님은 여행 가방을 들고 서둘러 나갔어요.
 
-**TOMAS:** Das ist doch wirklich merkwürdig, finden Sie nicht? Morgens noch für die Messe eingeplant, und nachmittags verschwindet er?
-> 정말 이상하죠, 안 그래요? 아침엔 미사 예정이던 사람이 오후에 사라지다니요?
+**TOMAS:** Das ist doch wirklich merkwürdig, finden Sie nicht? Für die Messe am Sonntag noch eingeplant, und gestern Nachmittag verschwindet er?
+> 정말 이상하죠, 안 그래요? 일요일 미사에 아직 잡혀 있는 사람이 어제 오후에 사라지다니요?
 
 **SEKRETÄRIN:** Ich möchte nicht über den Pater sprechen, das steht mir nicht zu. Wenn Sie wollen, kommen Sie nächste Woche wieder.
 > 신부님에 대해 말하고 싶지 않아요, 제 몫이 아니에요. 원하시면 다음 주에 다시 오세요.
@@ -739,8 +730,8 @@
 **HANNA:** Na ja, sag es ruhig.
 > 그래, 말해 봐.
 
-**TOMAS:** Wer geht ausgerechnet einen Tag nach dem Anruf eines Unbekannten in den Urlaub?
-> 하필 모르는 사람 전화 하루 뒤에 누가 휴가를 가?
+**TOMAS:** Wer geht ausgerechnet nach dem Anruf eines Unbekannten in den Urlaub?
+> 하필 모르는 사람 전화 직후에 누가 휴가를 가?
 
 **HANNA:** Tja, jemand, der nicht gefunden werden will, oder jemand, der gewarnt worden ist.
 > 글쎄, 찾아지기 싫은 사람이거나 경고받은 사람이지.
@@ -748,8 +739,8 @@
 **HANNA:** Ruf Jonas an, Tomás.
 > 요나스에게 전화해, 토마스.
 
-**HANNA:** Er soll mal herausfinden, wer gestern von Europa aus in dieses Büro telefoniert hat.
-> 어제 유럽에서 이 사무실로 전화한 사람이 누군지 알아내라고 해.
+**HANNA:** Er soll mal herausfinden, wer gestern in dieses Büro telefoniert hat.
+> 어제 이 사무실로 전화한 사람이 누군지 알아내라고 해.
 
 ## Sprechübung (말하기 연습)
 ### Nachsprechen — 따라 말하기 (대체로 짧은 문장 → 긴 문장 순)
@@ -780,7 +771,7 @@
 |---|---|---|---|
 | Wie heißt Hannas Tarnname? | Johanna Keller. | Sie nennt sich Johanna Keller, Übersetzerin aus Leipzig. | 한나의 가명은 뭐예요? / 요한나 켈러요. · 라이프치히 번역가 요한나 켈러라고 해요. |
 | Wie lange bleibt Johanna in Paraguay? | Elf Tage. | Elf Tage, aber nur sechs Nächte im Hotel. | 요한나는 파라과이에 얼마나 머물러요? / 11일이요. · 11일인데 호텔은 6박만 잡았어요. |
-| Was bekommt Hanna an der Grenze? | Einen Einreisestempel. | Den Stempel, nachdem der Verlag bestätigt hat. | 한나는 국경에서 뭘 받아요? / 입국 도장이요. · 출판사가 확인해 준 뒤 도장을 받아요. |
+| Was bekommt Hanna an der Grenze? | Einen Einreisestempel. | Den Stempel, nachdem der Verlag es bestätigt hat. | 한나는 국경에서 뭘 받아요? / 입국 도장이요. · 출판사가 확인해 준 뒤 도장을 받아요. |
 | Warum ist Pater Anselm nicht da? | Er ist im Urlaub. | Er ist seit gestern im Urlaub, sagt die Sekretärin. | 안젤름 신부는 왜 없어요? / 휴가 중이에요. · 어제부터 휴가라고 비서가 말해요. |
 | Wer hat gestern im Pfarrbüro angerufen? | Ein Bekannter des Paters. | Ein Unbekannter, der sehr gut Deutsch sprach. | 어제 교구 사무실에 누가 전화했어요? / 신부님 지인이요. · 독일어를 아주 잘하는 모르는 사람이요. |
 
@@ -788,7 +779,7 @@
 
 | # | Deutsch | 한국어 |
 |---|---|---|
-| 1 | die Legende aufbauen | 커버 스토리를 구성하다 |
+| 1 | eine Legende lernen | 커버 스토리를 외우다 |
 | 2 | so nah an der Wahrheit bleiben wie möglich | 가능한 한 진실에 가깝게 머물다 |
 | 3 | sich in Widersprüche verwickeln | 모순에 빠지다 |
 | 4 | Angriffsfläche bieten | 공격받을 빌미를 주다 |

@@ -5,7 +5,7 @@
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 감시 연락 절차(안전 신호, 정기 확인 메시지, 연락 두절 시 행동 규칙)
 - 일상 대화 장면: Szene 8·12 (호텔 체크인, 로비에서 짐 맡기기와 택시 호출)
-- 이전 화 요약: 한나와 유수프는 컨소시엄 서버 백업에서 삭제된 파일을 복구했고, 여섯 번의 삭제 밤을 수행한 작업 계정 RZ-3071-4가 BND 내부 계정 형식과 검증 숫자 규칙까지 같다는 것을 확인했다. 유수프는 공증인에게 두 번째 사본을 맡기기로 했다.
+- 이전 화 요약: 한나와 유수프는 연구소 서버 백업에서 삭제된 파일을 복구했고, 여섯 번의 삭제 밤을 수행한 작업 계정 RZ-3071-4가 BND 내부 계정 형식과 검증 숫자 규칙까지 같다는 것을 확인했다. 유수프는 공증인에게 두 번째 사본을 맡기기로 했다.
 - 다음 화 후크: 호텔 로비에서 경찰관 두 명이 한나를 기다리고 있다.
 
 ## 등장인물
@@ -30,8 +30,8 @@
 **PETRAUSKAITE:** Ach ja, Andrius hat Sie angekündigt.
 > 아, 안드리우스가 연락이 올 거라고 했어요.
 
-**HANNA:** Ach, entschuldigen Sie den frühen Anruf.
-> 아, 이른 시간에 죄송합니다.
+**HANNA:** Entschuldigen Sie den frühen Anruf.
+> 이른 시간에 죄송합니다.
 
 **PETRAUSKAITE:** Kein Problem. Worum geht es denn?
 > 괜찮아요. 무슨 일이죠?
@@ -60,11 +60,11 @@
 **PETRAUSKAITE:** Ja, alles, womit Sie sich ausgewiesen haben: Pässe, Ausweise, Hotel- und Mietbestätigung.
 > 네, 신분 확인에 쓰신 건 전부요. 여권, 신분증, 호텔·임대 확인서.
 
-**HANNA:** Und Notizen über meine Arbeit, ja?
-> 업무 메모는요, 그것도요?
+**HANNA:** Und Arbeitsnotizen?
+> 업무 메모도요?
 
-**PETRAUSKAITE:** Genau, keine, auch nicht elektronisch.
-> 맞아요, 전자 형태도 안 돼요.
+**PETRAUSKAITE:** Nein, keine, auch nicht elektronisch.
+> 아뇨, 하나도요, 전자 형태도 안 돼요.
 
 **HANNA:** Schon klar, kein Telefon.
 > 알겠어요, 휴대폰은 안 가져갈게요.
@@ -78,7 +78,7 @@
 **PETRAUSKAITE:** Und wie hat er denn gefragt?
 > 어떻게 물었대요?
 
-**HANNA:** Ganz höflich, eben ohne Namen.
+**HANNA:** Ganz höflich, aber ohne Namen.
 > 아주 정중하게, 이름은 안 밝히고요.
 
 **PETRAUSKAITE:** Dann haben wir keine Zeit zu verlieren. Bis zehn sprechen Sie mit niemandem darüber.
@@ -147,13 +147,13 @@
 > 어떤 교육도 대비시켜 주지 못하지만 우리가 준비할 수는 있어요. 먼저 하나요. 기록 보관소에서 문서를 가져온 적이 있나요?
 
 **HANNA:** In Riga hat mir Herr Ozols einen Umschlag mit Kopien gegeben. Die Originale habe ich nicht ausgeführt. Ich habe sie fotografiert und hier gelassen.
-> 리가에서 올스 씨가 사본이 든 봉투를 줬어요. 원본은 반출하지 않았어요. 촬영해서 이 나라에 두었어요.
+> 리가에서 오졸스 씨가 사본이 든 봉투를 줬어요. 원본은 반출하지 않았어요. 촬영해서 이 나라에 두었어요.
 
 **PETRAUSKAITE:** Gut, das ist ein sauberer Unterschied. Wann und wo haben Sie den Umschlag bekommen?
 > 좋아요, 깔끔한 구분이에요. 봉투는 언제 어디서 받았죠?
 
 **HANNA:** Vorgestern, in Herrn Ozols' Wohnzimmer. Die Journalistin Bērziņa war Zeugin.
-> 그저께 올스 씨 거실에서요. 기자 베르진야가 증인이었어요.
+> 그저께 오졸스 씨 거실에서요. 기자 베르진야가 증인이었어요.
 
 **PETRAUSKAITE:** Ich mache mir Notizen. Eines vorab: Sie genießen in Litauen keine diplomatische Immunität.
 > 메모할게요. 먼저 하나. 당신은 리투아니아에서 외교 면책이 없어요.
@@ -215,7 +215,7 @@
 > 하지만 말하지 않으면 왜 기록을 찾았는지 설명할 수 없잖아요.
 
 **PETRAUSKAITE:** Dafür gibt es die schriftliche Erklärung. Ich reiche eine Verteidigungsschrift ein. Darin steht, dass Sie im Interesse von Opferfamilien recherchiert haben.
-> 그래서 서면 진술서가 있어요. 제가 변호서를 제출할게요. 거기에 희생자 가족의 이익을 위해 조사했다고 쓸 거예요.
+> 그래서 서면 진술서가 있어요. 제가 변론서를 제출할게요. 거기에 희생자 가족의 이익을 위해 조사했다고 쓸 거예요.
 
 **HANNA:** Gut, keine Fangfragen. Das gefällt mir.
 > 좋네요, 함정 질문이 없다니. 마음에 들어요.
@@ -235,14 +235,14 @@
 **PETRAUSKAITE:** Ja, eher eine Meldeauflage. Dafür brauchen wir einen festen Wohnsitz.
 > 네, 오히려 출석 신고 조건이죠. 그러려면 고정 거주지가 필요해요.
 
-**HANNA:** Ein fester Ort? Ungewohnt, halt.
+**HANNA:** Ein fester Ort? Ungewohnt für mich.
 > 고정된 장소라니, 낯설긴 해요.
 
 **PETRAUSKAITE:** Wer sich festlegt, wirkt glaubwürdig.
 > 자리를 잡은 사람은 신뢰를 줘요.
 
-**HANNA:** Gut, das übernehme ich. Ich bleibe in der Wohnung in Žvėrynas, für einen Monat gemietet.
-> 좋아요, 받아들일게요. 한 달 계약한 즈베리나스 아파트에 머물게요.
+**HANNA:** Gut, das übernehme ich. Ich behalte die Wohnung in Žvėrynas, für einen Monat gemietet.
+> 좋아요, 받아들일게요. 한 달 계약한 즈베리나스 아파트를 유지할게요.
 
 ## Szene 4 — Kanzlei Petrauskaitė · 위임 계약과 연락 절차
 
@@ -276,13 +276,13 @@
 **HANNA:** Daran habe ich auch schon gedacht. Ich werde ein Zimmer reservieren, ein Hotel ist besser.
 > 저도 생각했어요. 방을 예약할게요, 호텔이 나아요.
 
-**HANNA:** Wenigstens gibt es dort Kameras, halt.
+**HANNA:** Wenigstens gibt es dort Kameras.
 > 적어도 거긴 카메라가 있으니까요.
 
 **PETRAUSKAITE:** Sehr gut. Jetzt zu einem Bestätigungsprotokoll, das ich mit Mandanten in Ihrer Lage vereinbare.
 > 아주 좋아요. 이제 당신 같은 의뢰인들과 맺는 확인 프로토콜 이야기를 할게요.
 
-**HANNA:** Ich höre zu, ja. Ihre Variante will ich hören.
+**HANNA:** Ich höre zu. Ihre Variante will ich hören.
 > 듣고 있어요. 변호사님 방식을 듣고 싶어요.
 
 **PETRAUSKAITE:** Erstens: Sie schicken mir täglich um acht, vierzehn und zwanzig Uhr das Wort «Tulpe». Zweitens: In Bedrängnis schreiben Sie «Tulpen», im Plural.
@@ -368,16 +368,16 @@
 **HANNA:** Ich mache von meinem Recht zu schweigen Gebrauch. Klingt eigentlich wie aus einem Lehrbuch.
 > 진술 거부권을 행사하겠습니다. 사실 교과서에 나오는 문장 같아요.
 
-**PETRAUSKAITE:** Gerade deshalb funktioniert er. Er ist so langweilig, dass er keine Angriffsfläche bietet. Dritte Frage: Kennen Sie Herrn Ozols aus Riga persönlich?
-> 그래서 효과가 있어요. 너무 지루해서 공격할 틈을 주지 않거든요. 세 번째 질문입니다. 리가의 올스 씨를 개인적으로 아십니까?
+**PETRAUSKAITE:** Gerade deshalb funktioniert er. Er ist so langweilig, dass er keine Angriffsfläche bietet. Nächste Frage: Kennen Sie Herrn Ozols aus Riga persönlich?
+> 그래서 효과가 있어요. 너무 지루해서 공격할 틈을 주지 않거든요. 다음 질문입니다. 리가의 오졸스 씨를 개인적으로 아십니까?
 
 **HANNA:** Dazu sage ich nichts. Ich verweigere die Aussage, soweit sie Dritte betrifft.
 > 그 점은 말하지 않겠습니다. 제3자와 관련된 한도에서 진술을 거부합니다.
 
 **PETRAUSKAITE:** Ausgezeichnet, das schützt auch Herrn Ozols. Ich schreibe Ihnen die drei Kernsätze auf eine Karte.
-> 훌륭해요, 올스 씨도 보호돼요. 세 가지 핵심 문장을 카드에 적어 드릴게요.
+> 훌륭해요, 오졸스 씨도 보호돼요. 세 가지 핵심 문장을 카드에 적어 드릴게요.
 
-**HANNA:** Danke, die Karte steckt im Mantel.
+**HANNA:** Danke, ich stecke sie ein.
 > 감사해요, 카드는 코트에 넣을게요.
 
 **PETRAUSKAITE:** Noch etwas: Unterschreiben Sie nichts ohne mich, auch kein Protokoll «zur Kenntnisnahme».
@@ -397,8 +397,8 @@
 **HANNA:** Rasa war genau, ruhig und eindeutig. Ich habe die Vollmacht unterschrieben, auch den Mandatsvertrag. Heute ziehe ich ins Hotel.
 > 라사는 정확하고 차분하고 명확했어. 위임장에도 위임 계약서에도 서명했어. 오늘 호텔로 옮겨.
 
-**ANDRIUS:** Das ist doch vernünftig. Gestern hat ein Polizist wieder in der Schule angerufen. Diesmal hat er ausdrücklich nach dir gefragt.
-> 합리적이야. 어제 경찰이 학교에 다시 전화했어. 이번엔 분명히 너에 대해 물었어.
+**ANDRIUS:** Das ist doch vernünftig. Heute früh hat ein Polizist wieder in der Schule angerufen. Diesmal hat er ausdrücklich nach dir gefragt.
+> 합리적이야. 오늘 아침 경찰이 학교에 다시 전화했어. 이번엔 분명히 너에 대해 물었어.
 
 **HANNA:** Echt? Und was hat die Sekretärin gesagt?
 > 정말? 비서는 뭐라고 했어?
@@ -487,7 +487,7 @@
 > 정확히 맞는 대응이었어요. 번호나 명함을 남겼나요?
 
 **JONAITIS:** Nein, nichts. Sie kommen vielleicht wieder.
-> 아뇨, 아무것도요. 어쩌면 다시 올 거래요.
+> 아뇨, 아무것도요. 어쩌면 다시 올지도 몰라요.
 
 **HANNA:** Danke, das hilft mir sehr. Können Sie mir mal schriftlich bestätigen, dass ich heute ausziehe? Schlüssel und Fernbedienung lasse ich hier.
 > 큰 도움이 돼요. 제가 오늘 퇴실한다는 걸 서면으로 확인해 주실 수 있나요? 열쇠와 리모컨은 여기 두고 갈게요.
@@ -510,8 +510,8 @@
 **JONAITIS:** Klar, das kann ich mit gutem Gewissen sagen. Alles Gute, Frau Becker, passen Sie auf sich auf.
 > 떳떳하게 말할 수 있겠네요. 모든 일이 잘되길 바랍니다, 베커 씨, 조심하세요.
 
-**JONAITIS:** Freundliche gibt es, aber nicht nur.
-> 친절한 사람도 있지만 그뿐은 아니에요.
+**JONAITIS:** Freundlich heißt nicht immer gut.
+> 친절하다고 다 좋은 뜻은 아니에요.
 
 ## Szene 8 — Hotel «Neris» · 호텔 프런트, 체크인
 
@@ -551,7 +551,7 @@
 **HANNA:** Noch etwas: Kann ich mein Gepäck im Gepäckraum lassen? Und meine drei Hemden reinigen?
 > 하나 더요. 짐을 보관실에 맡겨도 될까요? 그리고 셔츠 세 벌을 세탁할 수 있나요?
 
-**EMPFANG:** Ja. Abends in den Beutel aus dem Schrank, vor die Tür hängen. Am nächsten Abend ist sie zurück. Ein Hemd kostet zwei Euro fünfzig.
+**EMPFANG:** Ja. Abends in den Beutel aus dem Schrank, vor die Tür hängen. Am nächsten Abend sind sie zurück. Ein Hemd kostet zwei Euro fünfzig.
 > 네. 저녁에 옷장 봉투에 넣어 문 앞에 거세요. 다음 날 저녁에 돌려 드려요. 셔츠 한 벌에 2유로 50센트예요.
 
 **HANNA:** Gut, fair. Gibt es in der Nähe eine Apotheke? Ich habe mir einen Husten eingefangen.
@@ -606,7 +606,7 @@
 **HANNA:** Mir geht es gut, Konrad, wirklich. Ich bin müde, aber unverletzt. Und das Zimmer riecht nach neuem Teppich. Danke, dass du dir Sorgen machst.
 > 난 괜찮아요, 콘라트, 정말로. 피곤하지만 다치지 않았어요. 방에서는 새 카펫 냄새가 나요. 걱정해 줘서 고마워요.
 
-**KONRAD:** Hör zu, ich will doch, dass du noch diese Woche nach Berlin zurückkommst.
+**KONRAD:** Hör zu, ich will, dass du noch diese Woche nach Berlin zurückkommst.
 > 들어 봐, 난 네가 이번 주 안에 베를린으로 돌아왔으면 해.
 
 **KONRAD:** Ich lasse dir ein Ticket schicken. Im Haus sorgt man für deine Sicherheit.
@@ -621,8 +621,8 @@
 **KONRAD:** Aber ich weiß auch, wann ein Auftrag für einen Einzelnen zu groß wird. Dieser ist es.
 > 하지만 임무가 한 사람에게 너무 커지는 때도 알아. 이번이 그래.
 
-**HANNA:** Ich bin nicht allein. Ich habe einen Anwalt, Yusuf und Judith im Rücken.
-> 혼자가 아니에요. 변호사도 있고 유수프도, 뒤에 주디트도 있어요.
+**HANNA:** Ich bin nicht allein. Ich habe eine Anwältin und Menschen im Rücken, denen ich vertraue.
+> 혼자가 아니에요. 변호사도 있고, 믿는 사람들도 뒤에 있어요.
 
 **HANNA:** Und ich habe Menschen getroffen, die seit dreißig Jahren auf eine Antwort warten.
 > 그리고 30년 동안 답을 기다려 온 사람들을 만났어요.
@@ -667,13 +667,13 @@
 > 그리고 부탁이야. 되돌릴 수 없는 결정을 하기 전에 나에게 전화해.
 
 **HANNA:** Versprochen. Du hast mich ja nie im Stich gelassen. Gute Nacht, Konrad.
-> 약속해요. 당신은 날 저버린 적이 없어요. 잘 자요, 콘라트.
+> 약속해요. 날 저버린 적이 없잖아요. 잘 자요, 콘라트.
 
 **KONRAD:** Schlaf gut, mein Kind. Entschuldige, die Gewohnheit werde ich nicht los.
 > 잘 자, 얘야. 미안, 이 버릇은 못 고쳐.
 
 **HANNA:** Ach, schon gut. Ist mir recht.
-> 아, 괜찮아요. 나는 좋아요.
+> 아, 괜찮아요. 싫지 않아요.
 
 ## Szene 11 — Hotel «Neris», Zimmer 512 · 밤, 20시 확인과 정리
 
@@ -683,7 +683,7 @@
 **PETRAUSKAITE:** Notiert, und das unterliegt meiner Verschwiegenheitspflicht. Welche zwei Dinge denn?
 > 기록했어요. 이 일은 제 비밀유지 의무의 대상이에요. 어떤 두 가지죠?
 
-**HANNA:** Ihr Protokoll funktioniert eben, und mein Arbeitgeber macht sich Sorgen.
+**HANNA:** Ihr Protokoll funktioniert, und mein Arbeitgeber macht sich Sorgen.
 > 변호사님의 프로토콜이 작동한다는 것과 고용주가 걱정한다는 거예요.
 
 **PETRAUSKAITE:** Gut. Wird er Sie formell unterstützen?
@@ -695,7 +695,7 @@
 **PETRAUSKAITE:** Dann bleibt es dabei: Verlassen Sie sich auf Dokumente statt auf Zusagen. Fragen Sie schriftlich nach, wer für Ihre Rechtsvertretung zuständig ist.
 > 그럼 그대로예요. 약속이 아니라 문서에 의지하세요. 누가 법적 대리를 맡는지 서면으로 물어보세요.
 
-**HANNA:** Mach ich morgen früh, ja.
+**HANNA:** Mache ich morgen früh.
 > 내일 아침에 쓸게요.
 
 **HANNA:** Mir ist heute etwas aufgefallen: Ich habe erstmals überlegt, mit wem ich wirklich offen sprechen kann. Es sind nicht viele.
@@ -716,7 +716,7 @@
 **HANNA:** Ihre Karte liegt in der Manteltasche, bei der Karte mit den Kernsätzen. Sie haben mir mehr als ein Mandat gegeben, nämlich eine Vorgehensweise.
 > 명함은 외투 주머니에 있어요, 핵심 문장 카드와 함께요. 위임 이상을 주셨어요, 바로 대응 방식을요.
 
-**PETRAUSKAITE:** Das ist halt mein Beruf. Und essen Sie bitte etwas Ordentliches, bevor Sie schlafen.
+**PETRAUSKAITE:** Das ist mein Beruf. Und essen Sie bitte etwas Ordentliches, bevor Sie schlafen.
 > 그게 제 일이죠. 그리고 자기 전에 제대로 드세요.
 
 **HANNA:** Ich bestelle mir eine Suppe aufs Zimmer, versprochen. Gute Nacht.
@@ -742,7 +742,7 @@
 **HANNA:** Danke, genau darauf habe ich gewartet. Kann ich meine große Tasche kurz bei Ihnen lassen?
 > 감사해요, 그걸 기다렸어요. 큰 가방을 잠깐 맡겨도 될까요?
 
-**HANNA:** Ich komme heute Nachmittag zurück, ja.
+**HANNA:** Ich komme heute Nachmittag zurück.
 > 오후에 돌아와요.
 
 **EMPFANG:** Gern. Sie können das Gepäck im Gepäckraum lassen, hinter dem Empfang. Ich gebe Ihnen einen Zettel mit Nummer und schreibe Namen und Zimmer dazu.
@@ -760,11 +760,11 @@
 **EMPFANG:** Wird gemacht. Ach, Frau Becker, noch etwas, bevor Sie gehen. In der Sitzgruppe warten seit zwanzig Minuten zwei Herren. Sie sagten, es sei dienstlich.
 > 알겠습니다. 아, 베커 씨, 나가시기 전에 하나만요. 응접 좌석에서 신사 두 분이 20분째 기다리고 있어요. 업무라고 했어요.
 
-**HANNA:** Moment, was für Ausweise?
-> 잠깐요, 어떤 신분증이었어요?
+**HANNA:** Moment, haben sie sich ausgewiesen?
+> 잠깐요, 신분을 밝혔나요?
 
-**EMPFANG:** Polizeiausweise, beide in Uniform unter dem Mantel. Sie suchen Sie, denn sie haben Ihren Namen genannt, bevor ich ihn erwähnt hatte.
-> 경찰 신분증이었고 둘 다 코트 안에 제복을 입었어요. 제가 말하기도 전에 베커 씨 이름을 댔으니 찾는 거예요.
+**EMPFANG:** Ja, Polizeiausweise, beide in Uniform unter dem Mantel. Sie suchen Sie, denn sie haben Ihren Namen genannt, bevor ich ihn erwähnt hatte.
+> 네, 경찰 신분증이었고 둘 다 코트 안에 제복을 입었어요. 제가 말하기도 전에 베커 씨 이름을 댔으니 찾는 거예요.
 
 **EMPFANG:** Ich habe ja nichts verraten, wie gewünscht. Aber ich glaube, sie warten auf Sie.
 > 부탁하신 대로 아무것도 알리지 않았어요. 하지만 베커 씨를 기다리는 것 같아요.

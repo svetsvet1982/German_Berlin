@@ -42,11 +42,11 @@
 **WACHTMEISTER:** Die tragen sich unten am Schalter ein. Der Saal ist heute ja fast voll.
 > 아래 창구에서 이름을 적습니다. 오늘은 법정이 거의 찼거든요.
 
-**MIRIAM:** Guten Morgen, Frau Becker. Ich bin heute eben nervöser, als ich dachte.
-> 좋은 아침이에요, 베커 씨. 저는 오늘 생각보다 훨씬 긴장돼요.
+**MIRIAM:** Guten Morgen, Frau Becker. Ich bin heute nervöser, als ich dachte.
+> 좋은 아침이에요, 베커 씨. 저는 오늘 생각보다 더 긴장돼요.
 
 **HANNA:** Das verstehe ich gut, Frau Beermann.
-> 충분히 이해합니다, 베어만 부인.
+> 충분히 이해합니다, 베어만 씨.
 
 **HANNA:** Nach so vielen Jahren sitzen Sie zum ersten Mal in diesem Saal, und alle schauen auf Sie.
 > 그 오랜 세월 끝에 처음 그 법정에 앉으시는 데다, 모두가 쳐다볼 테니까요.
@@ -58,7 +58,7 @@
 > 그러니 좀 마음이 놓이네요.
 
 **MIRIAM:** Na ja, dann trinke ich vorher wenigstens einen Tee. Gibt es hier eigentlich einen Kiosk, der nicht nur Automatenkaffee verkauft?
-> 뭐, 그럼 적어도 그전에 차 한잔은 마실래요. 여기 자판기 커피 말고 파는 매점이 있긴 한가요?
+> 뭐, 그럼 적어도 그전에 차 한잔은 마실래요. 여기 자판기 커피 말고 다른 것도 파는 매점이 있긴 한가요?
 
 **LINDNER:** Klar, dort hinten, neben der Garderobe.
 > 그럼요, 저쪽 옷 보관소 옆에 있어요.
@@ -90,8 +90,8 @@
 **VERKÄUFERIN:** Beides geht schon. Das macht zusammen elf Euro vierzig.
 > 둘 다 돼요. 합쳐서 11유로 40센트예요.
 
-**VERKÄUFERIN:** Mit Karte erst ab zehn Euro, aber das haben Sie ja knapp geschafft.
-> 카드는 10유로부터인데, 아슬아슬하게 넘으셨네요.
+**VERKÄUFERIN:** Mit Karte erst ab zehn Euro, aber das haben Sie ja geschafft.
+> 카드는 10유로부터인데, 넘으셨네요.
 
 **LINDNER:** Das übernehme ich, wie versprochen.
 > 약속대로 제가 내겠습니다.
@@ -99,13 +99,13 @@
 **MIRIAM:** Das ist ja wirklich nett.
 > 정말 친절하시네요.
 
-**LINDNER:** Wenn wir heute gewinnen, bezahlt Ihre Seite das Mittagessen, einverstanden?
-> 오늘 이기면 점심은 그쪽에서 내시는 걸로, 어떠세요?
+**LINDNER:** Wenn wir heute gewinnen, zahlen Sie das Mittagessen, einverstanden?
+> 오늘 이기면 점심은 베커 씨가 사시는 걸로, 어떠세요?
 
 **HANNA:** Abgemacht. Ich gehe jetzt nach oben zu Judith.
 > 좋아요. 저는 이제 위층 유디트에게 가 볼게요.
 
-**HANNA:** Wir wollen die Unterlagen eben noch einmal in Ruhe durchgehen.
+**HANNA:** Wir wollen die Unterlagen noch einmal in Ruhe durchgehen.
 > 서류를 한 번 더 차분히 점검하려고요.
 
 ## Szene 2 — Zeugenzimmer · 증인 대기실, 아침 9시
@@ -150,7 +150,7 @@
 > 그리고 독일 쪽에 인계될 때 봉인은 온전했어.
 
 **HANNA:** Ich habe es selbst geprüft, und du hast das Übergabeprotokoll gegengezeichnet.
-> 내가 직접 확인했고, 네가 인수 조서에 부서했지.
+> 내가 직접 확인했고, 네가 인수 조서에 확인 서명했지.
 
 **JUDITH:** Stimmt. Danach lag die Kiste im Tresorraum der Staatsanwaltschaft, mit Zutrittsliste und Kamera.
 > 맞아. 그 뒤 상자는 검찰청 금고실에 출입 명부와 카메라와 함께 있었어.
@@ -170,7 +170,7 @@
 **HANNA:** Und er hat von jeder Datei einen Hashwert berechnet.
 > 그리고 파일마다 해시값을 계산했어.
 
-**JUDITH:** Das ist halt unsere Versicherung.
+**JUDITH:** Das ist unsere Versicherung.
 > 그게 우리 보험이야.
 
 **JUDITH:** Wenn Marquardt also behauptet, jemand habe etwas verändert, legen wir die Prüfsummen von damals neben die von heute.
@@ -182,8 +182,8 @@
 **HANNA:** Und die Metadaten? Die Datei mit dem Stiftungsverzeichnis wurde ja nachträglich erstellt.
 > 메타데이터는? 재단 목록 파일은 나중에 만들어졌잖아.
 
-**JUDITH:** Das legen wir nur vor, wenn das Gericht ausdrücklich danach fragt. Es ist ein Nebenpunkt, der uns nicht den Überblick verlieren lassen soll.
-> 법원이 직접 묻는 경우에만 내놓을 거야. 그건 부수적 쟁점이라 우리가 전체 윤곽을 놓치게 하면 안 돼.
+**JUDITH:** Das legen wir nur vor, wenn das Gericht ausdrücklich danach fragt. Es ist ein Nebenpunkt, über den wir den Überblick nicht verlieren dürfen.
+> 법원이 직접 묻는 경우에만 내놓을 거야. 그건 부수적 쟁점이라, 그것 때문에 전체 윤곽을 놓치면 안 돼.
 
 **HANNA:** Alles klar, dann lasse ich es.
 > 알았어, 그럼 안 꺼낼게.
@@ -209,12 +209,12 @@
 > 베어만 대 «츠뵐프 린덴» 재단 및 하펠슈타트 시립 갤러리 사건의 구두변론을 개시합니다. 당사자들의 출석을 확인하겠습니다.
 
 **LINDNER:** Für die Klägerin erscheinen Frau Beermann persönlich und ich, Rechtsanwalt Dr. Lindner.
-> 원고를 대리해 베어만 부인 본인과 변호사 린트너 박사가 출석했습니다.
+> 원고를 대리해 베어만 씨 본인과 변호사 린트너 박사가 출석했습니다.
 
 **LINDNER:** Wir beantragen die Herausgabe des Gemäldes «Der blaue Hof» an die Erbengemeinschaft.
 > 그림 «푸른 안뜰»을 상속인 공동체에 인도할 것을 신청합니다.
 
-**MARQUARDT:** Für die Stiftung erscheint Dr. Marquardt. Wir beantragen also Klageabweisung.
+**MARQUARDT:** Für die Stiftung erscheint Dr. Marquardt. Wir beantragen Klageabweisung.
 > 재단 측으로는 마르쿠아르트 박사가 출석했습니다. 청구기각을 신청합니다.
 
 **MARQUARDT:** Die Stiftung ist ja seit Jahrzehnten gutgläubige Eigentümerin, die Galerie nur Leihnehmerin.
@@ -232,11 +232,11 @@
 **FRICKE:** Das nehme ich zu Protokoll.
 > 그 점은 조서에 남기겠습니다.
 
-**FRICKE:** Die Kammer klärt eben, ob der Verkauf 1938 ein verfolgungsbedingter Entzug war. Und wie das Bild später in den Besitz der Stiftung kam.
+**FRICKE:** Die Kammer klärt, ob der Verkauf 1938 ein verfolgungsbedingter Entzug war. Und wie das Bild später in den Besitz der Stiftung kam.
 > 재판부는 1938년의 매각이 박해로 인한 강제 박탈이었는지 규명합니다. 그리고 그림이 이후 어떻게 재단 소유가 되었는지도요.
 
 **LINDNER:** Dazu legen wir als Anlage K 14 das sogenannte Hauptbuch vor, gefunden im Tresorhaus in Zürich.
-> 이를 위해 취리히 금고 하우스에서 발견된 이른바 원장을 첨부 K 14로 제출합니다.
+> 이를 위해 취리히 금고 시설에서 발견된 이른바 원장을 첨부 K 14로 제출합니다.
 
 **LINDNER:** Es dokumentiert den Weg des Bildes über die Stiftung bis in die Achtzigerjahre.
 > 그 장부는 재단을 거쳐 1980년대에 이르는 그림의 경로를 기록하고 있습니다.
@@ -281,7 +281,7 @@
 > 정당한 권리입니다.
 
 **FRICKE:** Frau Beermann, bitte treten Sie vor. Sie können jederzeit eine Pause erbitten.
-> 베어만 부인, 앞으로 나와 주세요. 언제든 휴정을 요청하실 수 있습니다.
+> 베어만 씨, 앞으로 나와 주세요. 언제든 휴정을 요청하실 수 있습니다.
 
 ## Szene 4 — Sitzungssaal 143 · 원고 본인 진술
 
@@ -292,7 +292,7 @@
 > 평생 아이들에게 바이올린을 가르쳤습니다. 미술 거래와는 한 번도 관계가 없었어요.
 
 **LINDNER:** Frau Beermann, was wissen Sie denn über das Bild «Der blaue Hof» aus Ihrer Familie?
-> 베어만 부인, 가족에게서 그림 «푸른 안뜰»에 관해 무엇을 알고 계십니까?
+> 베어만 씨, 가족에게서 그림 «푸른 안뜰»에 관해 무엇을 알고 계십니까?
 
 **MIRIAM:** Ach, das ist schnell erzählt.
 > 아, 금방 말씀드릴 수 있어요.
@@ -316,13 +316,13 @@
 > 구매자는 가치의 일부만 치렀고, 나머지는 수수료라는 명목으로 챙겼다고 합니다.
 
 **LINDNER:** Das war also ein verfolgungsbedingter Entzug, wie Sie es sehen?
-> 그러니까 부인이 보시기에 박해로 인한 강제 박탈이었다는 거군요?
+> 그러니까 베어만 씨가 보시기에 박해로 인한 강제 박탈이었다는 거군요?
 
 **MIRIAM:** Ja, so sehe ich es, und so hat es mir meine Familie erzählt.
 > 네, 저는 그렇게 보고, 가족도 그렇게 말해 줬습니다.
 
 **MARQUARDT:** Darf ich eine Zwischenfrage stellen, Frau Beermann? Haben Sie diese Zahlen aus eigener Wahrnehmung, oder beruhen sie auf Erzählungen Ihrer Familie?
-> 중간 질문을 해도 될까요, 베어만 부인? 그 수치들은 직접 보신 것인가요, 아니면 가족에게서 들은 이야기에 근거한 것인가요?
+> 중간 질문을 해도 될까요, 베어만 씨? 그 수치들은 직접 보신 것인가요, 아니면 가족에게서 들은 이야기에 근거한 것인가요?
 
 **MIRIAM:** Ich war damals nicht geboren, Herr Dr. Marquardt, das ist doch selbstverständlich.
 > 그때 저는 태어나기 전이었죠, 마르쿠아르트 박사님, 당연한 일 아닙니까.
@@ -331,7 +331,7 @@
 > 하지만 이주 서류철과 운송업체 영수증이 제게 있습니다. 둘 다 소장 제출 때부터 법원에 있습니다.
 
 **FRICKE:** Das stimmt, die Anlagen K 3 und K 4. Möchten Sie noch etwas sagen, das Ihnen persönlich wichtig ist, Frau Beermann?
-> 맞습니다, 첨부 K 3과 K 4입니다. 개인적으로 중요하다고 생각하시는 점을 더 말씀하시겠습니까, 베어만 부인?
+> 맞습니다, 첨부 K 3과 K 4입니다. 개인적으로 중요하다고 생각하시는 점을 더 말씀하시겠습니까, 베어만 씨?
 
 **MIRIAM:** Ja. Mir geht es nicht um den Wert des Bildes, es ist ja kein berühmtes Gemälde.
 > 네. 저는 그림의 가치에는 관심이 없습니다, 유명한 작품도 아니니까요.
@@ -340,7 +340,7 @@
 > 제 가족의 이름이 다시 그림 곁에 적히기를 바랍니다. 가질 자격이 없었던 재단의 이름이 아니라요.
 
 **LINDNER:** Danke, Frau Beermann. Ich habe keine weiteren Fragen.
-> 감사합니다, 베어만 부인. 더 드릴 질문은 없습니다.
+> 감사합니다, 베어만 씨. 더 드릴 질문은 없습니다.
 
 **MARQUARDT:** Nur eine Frage zur Sache. Wussten Sie schon vor dem Verfahren, dass die Stiftung das Bild verwahrt?
 > 사안에 관해 하나만 묻겠습니다. 소송 전에 재단이 그림을 보관한다는 걸 알고 계셨나요?
@@ -351,11 +351,11 @@
 **MIRIAM:** Erst durch die Forschung von Frau Kowalski, der Provenienzforscherin. Und durch einen Hinweis, dessen Herkunft ich nicht kenne.
 > 출처 연구자 코발스키 씨의 연구로 처음 알았습니다. 그리고 어디서 온 건지 모르는 제보로요.
 
-**MIRIAM:** Ich habe eben nicht danach gefragt. Ich wollte keinen Dank schuldig bleiben, den ich nicht erwidern kann.
+**MIRIAM:** Ich habe nicht danach gefragt. Ich wollte keinen Dank schuldig bleiben, den ich nicht erwidern kann.
 > 저는 묻지 않았어요. 갚을 수 없는 신세를 지고 싶지 않았거든요.
 
 **FRICKE:** Danke, Frau Beermann. Sie können sich wieder setzen.
-> 감사합니다, 베어만 부인. 자리로 돌아가셔도 됩니다.
+> 감사합니다, 베어만 씨. 자리로 돌아가셔도 됩니다.
 
 **FRICKE:** Wir machen zwanzig Minuten Pause, danach folgt Frau Dr. Voss.
 > 20분 휴정하고, 이어서 포스 박사님 차례입니다.
@@ -363,7 +363,7 @@
 ## Szene 5 — Flur vor dem Saal · 복도, 휴정 중
 
 **LINDNER:** Das haben Sie ausgezeichnet gemacht, Frau Beermann. Besonders der letzte Satz hat bei der Vorsitzenden ja Wirkung gezeigt.
-> 아주 잘하셨어요, 베어만 부인. 특히 마지막 문장이 재판장님께 인상을 남긴 것 같습니다.
+> 아주 잘하셨어요, 베어만 씨. 특히 마지막 문장이 재판장님께 인상을 남긴 것 같습니다.
 
 **MIRIAM:** Ach, wirklich? Das freut mich.
 > 아, 정말요? 기쁘네요.
@@ -393,16 +393,16 @@
 > 그래요, 그럼 침착할게요.
 
 **VOSS:** Frau Beermann, einen Moment, bitte.
-> 베어만 부인, 잠시만요.
+> 베어만 씨, 잠시만요.
 
 **VOSS:** Ich habe Ihre Aussage sehr ernst genommen, auch wenn wir heute auf unterschiedlichen Seiten sitzen.
-> 오늘 우리가 서로 다른 편에 앉아 있어도 부인의 진술을 매우 진지하게 들었습니다.
+> 오늘 우리가 서로 다른 편에 앉아 있어도 베어만 씨의 진술을 매우 진지하게 들었습니다.
 
 **MIRIAM:** Das ist freundlich, Frau Dr. Voss. Ich habe nichts gegen Sie persönlich.
 > 감사해요, 포스 박사님. 저는 개인적으로 박사님께 불만이 없어요.
 
 **MIRIAM:** Ich habe nur etwas dagegen, dass mein Bild so lange nur im Archiv genannt wurde, aber nie bei mir.
-> 제 그림이 그렇게 오래 문서에서만 불리고 제게는 오지 못한 게 문제죠.
+> 제 그림이 그렇게 오래 기록에서만 언급되고 제게는 오지 않은 게 문제예요.
 
 **VOSS:** Das kann ich gut verstehen.
 > 그건 충분히 이해해요.
@@ -435,7 +435,7 @@
 > 맞는 말씀이세요. 아무것도 미화하지 않겠다고 약속드릴게요.
 
 **LINDNER:** Dann bis gleich im Saal. Frau Beermann, nehmen Sie neben mir Platz.
-> 그럼 잠시 후 법정에서 뵙겠습니다. 베어만 부인, 제 옆에 앉으세요.
+> 그럼 잠시 후 법정에서 뵙겠습니다. 베어만 씨, 제 옆에 앉으세요.
 
 **MIRIAM:** Ja, ich komme gleich.
 > 네, 곧 갈게요.
@@ -448,7 +448,7 @@
 
 ## Szene 6 — Sitzungssaal 143 · 갤러리 관장 진술
 
-**FRICKE:** Wir setzen die Verhandlung also fort. Frau Dr. Voss, Sie sind als Leiterin der Galerie geladen.
+**FRICKE:** Wir setzen die Verhandlung fort. Frau Dr. Voss, Sie sind als Leiterin der Galerie geladen.
 > 변론을 속행합니다. 포스 박사님, 갤러리 책임자로 소환되셨습니다.
 
 **FRICKE:** Ich weise Sie auf Ihre Wahrheitspflicht hin. Wie ist das Gemälde in Ihre Sammlung gekommen?
@@ -484,7 +484,7 @@
 **MARQUARDT:** War die Stiftung nicht gutgläubige Eigentümerin?
 > 그렇다면 재단은 선의의 소유자 아니었습니까?
 
-**VOSS:** Ich kann nur sagen, dass die Stiftung uns eben keine Lücken genannt hat.
+**VOSS:** Ich kann nur sagen, dass die Stiftung uns keine Lücken genannt hat.
 > 재단이 저희에게 공백을 알려 주지 않았다고만 말씀드릴 수 있습니다.
 
 **VOSS:** Ob das Absicht war, kann ich nicht beurteilen. Wir haben sie nie danach gefragt.
@@ -532,7 +532,7 @@
 > 원장은 봉인 번호 0417이 붙은 상자에 있었습니다. 개봉 전에 봉인은 온전했습니다.
 
 **HANNA:** Die Kiste wurde in meiner Gegenwart fotografiert, geöffnet und wieder versiegelt. Bei der Übergabe an Frau Maier habe ich den Empfang quittiert.
-> 제 입회하에 상자를 촬영하고 열고 다시 봉인했습니다. 마이어 검사에게 인계할 때 제가 수령 확인을 했습니다.
+> 제 입회하에 상자를 촬영하고 열고 다시 봉인했습니다. 마이어 씨에게 인계할 때 제가 수령 확인을 했습니다.
 
 **FRICKE:** Gibt es dafür ein schriftliches Übergabeprotokoll?
 > 그에 대한 서면 인수 조서가 있습니까?
@@ -616,12 +616,12 @@
 > 그럼 더 질문 없습니다.
 
 **FRICKE:** Danke, Frau Becker. Sie sind entlassen, bleiben aber bitte im Haus.
-> 감사합니다, 베커 씨. 퇴정해도 좋으나 건물 안에 계셔 주세요.
+> 감사합니다, 베커 씨. 퇴정하셔도 좋습니다만 건물 안에 계셔 주세요.
 
 ## Szene 8 — Sitzungssaal 143 · 증거 결정
 
 **FRICKE:** Die Kammer hat die Einwände gegen die Verwertung geprüft. Das Rechtshilfeersuchen war förmlich, die Übergabe ist protokolliert, die Prüfsummen sind gegengezeichnet.
-> 재판부는 활용에 대한 이의를 검토했습니다. 사법공조 요청은 공식적이었고 인계는 조서에 기록되었으며 체크섬은 부서되었습니다.
+> 재판부는 활용에 대한 이의를 검토했습니다. 사법공조 요청은 공식적이었고 인계는 조서에 기록되었으며 체크섬은 공동 서명되었습니다.
 
 **FRICKE:** Ein Beweisverwertungsverbot sehe ich nicht.
 > 증거사용 금지는 인정되지 않습니다.
@@ -653,7 +653,7 @@
 **MARQUARDT:** Dann beantrage ich, dass auch mein Sachverständiger Einsicht in die Zürcher Unterlagen bekommt, damit Waffengleichheit besteht.
 > 그렇다면 무기 대등을 위해 저희 감정인에게도 취리히 서류 열람을 허용해 주실 것을 신청합니다.
 
-**FRICKE:** Dazu höre ich also die Gegenseite.
+**FRICKE:** Dazu höre ich die Gegenseite.
 > 그에 대해 상대방 의견을 듣겠습니다.
 
 **JUDITH:** Dagegen haben wir eigentlich nichts, solange ein Justizbediensteter dabei ist. Außerdem muss jede Einsichtnahme im Journal vermerkt werden.
@@ -676,8 +676,8 @@
 **HANNA:** Oh, danke.
 > 어머, 감사합니다.
 
-**HANNA:** Danke, Herr Dr. Marquardt. Ich habe ja nur beschrieben, was geschehen ist.
-> 감사합니다, 마르쿠아르트 박사님. 저는 일어난 일을 서술했을 뿐입니다.
+**HANNA:** Ich habe ja nur beschrieben, was geschehen ist, Herr Dr. Marquardt.
+> 저는 일어난 일을 서술했을 뿐입니다, 마르쿠아르트 박사님.
 
 **HANNA:** Das ist keine Kunst, es ist Pflicht.
 > 재주가 아니라 의무이지요.
@@ -686,12 +686,12 @@
 > 겸손하시고 정확하시군요. 모두의 시간과 소란을 줄일 제안을 하나 드려도 될까요.
 
 **HANNA:** Dann sprechen Sie bitte mal mit Herrn Dr. Lindner und Frau Beermann.
-> 그렇다면 린트너 박사님과 베어만 부인께 말씀하세요.
+> 그렇다면 린트너 박사님과 베어만 씨께 말씀하세요.
 
 **HANNA:** Ich bin ja nur Zeugin und kann keine Verhandlungen führen.
 > 저는 증인일 뿐 협상을 할 수 없습니다.
 
-**MARQUARDT:** Das werde ich auch tun. Ich wollte Ihnen die Eckpunkte eben zuerst nennen.
+**MARQUARDT:** Das werde ich auch tun. Ich wollte Ihnen die Eckpunkte nur zuerst nennen.
 > 그렇게 하겠습니다. 다만 요점을 먼저 말씀드리고 싶었습니다.
 
 **MARQUARDT:** Sie wissen ja, wie weit das Gericht gehen kann. Die Stiftung wäre bereit, das Gemälde freizugeben.
@@ -719,12 +719,12 @@
 > 서두르지 마세요. 판결은 길어질 수 있고 항소로 갈 수도 있습니다.
 
 **MARQUARDT:** Und Sie sind nicht mehr jung, verzeihen Sie die Offenheit.
-> 그리고 이런 말씀 죄송하지만, 부인은 이제 젊지 않으시니까요.
+> 그리고 이런 말씀 죄송하지만, 베어만 씨는 이제 젊지 않으시니까요.
 
 **MIRIAM:** Das ist ja unerhört.
 > 참 무례하시네요.
 
-**LINDNER:** Das war eben unnötig, Herr Kollege.
+**LINDNER:** Das war unnötig, Herr Kollege.
 > 그건 불필요한 말씀이셨습니다, 동료 변호사님.
 
 **LINDNER:** Wir lehnen das Vergleichsangebot ab. Über die Rückgabe selbst sind wir aber schon gesprächsbereit.
@@ -789,7 +789,7 @@
 **HANNA:** Wie sah er aus?
 > 어떻게 생겼던가요?
 
-**WACHTMEISTER:** Ein älterer Herr, großgewachsen, grauer Mantel, sehr aufrecht. Er sagte, die Nachricht gelte nur für Sie, und er habe es sich schwer überlegt.
+**WACHTMEISTER:** Ein älterer Herr, großgewachsen, grauer Mantel, sehr aufrecht. Er sagte, die Nachricht gelte nur für Sie, und er habe es sich lange überlegt.
 > 나이 든 신사였고, 키가 크고 회색 코트를 입었으며 자세가 아주 곧았습니다. 메시지는 오직 베커 씨께만 해당되고, 오래 고민한 끝에 맡기는 거라고 했어요.
 
 **JUDITH:** Lass mich raten: ein Fall für deinen Dienst, nicht für das Gericht?
@@ -805,7 +805,7 @@
 > 아, 정말?
 
 **JUDITH:** W. T. Wolfgang Tessmer. Also kommt der Mann aus der Mappe doch als Erster aus der Deckung.
-> W. T. 볼프강 테스머. 그러니까 서류철 속 그 남자가 가장 먼저 엄폐물에서 나온 사람이군.
+> W. T. 볼프강 테스머. 그러니까 서류철 속 그 남자가 가장 먼저 숨어 있던 데서 나온 사람이군.
 
 **JUDITH:** Willst du das denn allein machen?
 > 혼자 할 거야?
@@ -816,7 +816,7 @@
 **JUDITH:** Gut so.
 > 잘 생각했어.
 
-**HANNA:** Aber ich gehe nicht ohne Absicherung hin. Zuerst rufe ich also Konrad an.
+**HANNA:** Aber ich gehe nicht ohne Absicherung hin. Zuerst rufe ich Konrad an.
 > 하지만 대비 없이 가지는 않을 거야. 먼저 콘라트에게 전화할게.
 
 **JUDITH:** Gut. Sag ihm bitte, dass ich die Karte als Beweismittel sichern lasse, mit Eingangsvermerk und Uhrzeit.
@@ -834,7 +834,7 @@
 **JUDITH:** Eins noch. Wenn Tessmer wirklich redet, wird Marquardt das merken.
 > 하나만 더. 테스머가 정말 말하기 시작하면 마르쿠아르트가 알아챌 거야.
 
-**JUDITH:** Dann wird sein Angebot von heute Nachmittag plötzlich also sehr dringend.
+**JUDITH:** Dann wird sein Angebot von heute Nachmittag plötzlich sehr dringend.
 > 그러면 오늘 오후의 제안이 갑자기 아주 다급해질 거야.
 
 **HANNA:** Genau das macht mich vorsichtig.
@@ -852,7 +852,7 @@
 **HANNA:** Das stimmt sogar. Ich hole mir auf dem Weg einen Döner.
 > 사실이야. 가는 길에 되너를 하나 사 먹을게.
 
-**HANNA:** Danach schreibe ich den Vermerk für Konrad, noch heute Abend, klar.
+**HANNA:** Danach schreibe ich den Vermerk für Konrad, noch heute Abend.
 > 그러고 나서 오늘 저녁 안에 콘라트에게 보낼 메모를 쓸게.
 
 **JUDITH:** Dann bis bald, Frau Zeugin. Ruf mich an, falls an der Karte etwas nicht stimmt.
@@ -867,7 +867,7 @@
 |---|---|---|
 | 1 | die Beweiskette lückenlos belegen | 증거 사슬을 빈틈없이 입증하다 |
 | 2 | das Siegel ist unversehrt | 봉인이 온전하다 |
-| 3 | ein Übergabeprotokoll gegenzeichnen | 인수 조서에 부서하다 |
+| 3 | ein Übergabeprotokoll gegenzeichnen | 인수 조서에 확인 서명하다 |
 | 4 | einen Hashwert berechnen | 해시값을 계산하다 |
 | 5 | die Aussagegenehmigung erteilen | 진술 허가를 내주다 |
 | 6 | die Wahrheitspflicht | 진실 의무 |
@@ -897,7 +897,7 @@
 6. Beweisrechtlich zählt doch nur, ob wir die Beweiskette lückenlos belegen können.
    > 증거법상으로는 우리가 증거 사슬을 빈틈없이 입증할 수 있느냐만 중요해.
 7. Ich habe es selbst geprüft, und du hast das Übergabeprotokoll gegengezeichnet.
-   > 내가 직접 확인했고, 네가 인수 조서에 부서했지.
+   > 내가 직접 확인했고, 네가 인수 조서에 확인 서명했지.
 8. Bleiben Sie bitte mal bei dem, was in Ihren Akten steht.
    > 기록에 있는 그대로만 말씀해 주세요.
 9. Mein Großvater Salomon hat es 1931 bei der Malerin Lotte Wessely gekauft.

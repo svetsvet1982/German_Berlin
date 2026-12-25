@@ -20,17 +20,17 @@
 **TOMAS:** Du bist heute auffallend still, Johanna.
 > 오늘따라 유난히 조용하네, 요한나.
 
-**TOMAS:** Na, denkst du an den Pater?
-> 그래서, 신부님 생각 중이야?
+**TOMAS:** Na, denkst du an den Pater oder an Frau Hartl?
+> 그래서, 신부님 생각이야, 아니면 하르틀 부인 생각이야?
 
-**HANNA:** Beides, eigentlich. Sie war ein Kind.
-> 사실 둘 다야. 부인은 어린애였어.
+**HANNA:** Beides, eigentlich. Sie war damals ein Kind.
+> 사실 둘 다야. 부인은 그때 어린애였어.
 
 **HANNA:** Frage ich falsch, bestätigt sie meine Annahmen.
 > 내가 잘못 물으면 부인은 내 추측을 그냥 확인해 줄 뿐이야.
+
 **TOMAS:** Ach so, verstehe.
 > 아, 알겠어.
-
 
 **TOMAS:** Ist das so schlimm? Wenn sie ja sagt, dann sagt sie ja.
 > 그게 그렇게 나빠? 그렇다고 하면 그런 거지.
@@ -44,43 +44,43 @@
 **TOMAS:** Ach so. Und wie vermeidest du das?
 > 아, 그렇구나. 그럼 어떻게 피해?
 
-**TOMAS:** Ich dachte, man fragt halt einfach.
+**TOMAS:** Ich dachte, man fragt einfach.
 > 난 그냥 묻는 건 줄 알았지.
 
-**HANNA:** Fast richtig, nur eben viel später.
+**HANNA:** Fast richtig, nur viel später.
 > 거의 맞아, 근데 훨씬 나중에 해.
 
 **HANNA:** Zuerst mal den Kontext wiederherstellen.
 > 먼저 맥락부터 복원하게 해.
 
-**HANNA:** Erst dann soll sie also alles berichten, auch Unwichtiges.
+**HANNA:** Erst dann soll sie alles berichten, auch Unwichtiges.
 > 그다음에야 하찮은 것까지 모두 말하게 해.
 
 **TOMAS:** Und danach?
 > 그다음엔?
 
-**HANNA:** Dann alles in umgekehrter Reihenfolge, eben.
-> 그다음엔 전부 역순으로, 그냥 그렇게.
+**HANNA:** Dann alles in umgekehrter Reihenfolge.
+> 그다음엔 전부 역순으로.
 
 **HANNA:** Später soll sie die Perspektive wechseln.
 > 나중엔 한번 관점을 바꿔 보게 해.
 
-**HANNA:** Das nennt man eben kognitives Interview.
+**HANNA:** Das nennt man kognitives Interview.
 > 그걸 인지 면담이라고 해.
+
 **TOMAS:** Aha, klingt logisch.
 > 아하, 말 되네.
-
 
 **TOMAS:** Das klingt anstrengend, hm.
 > 힘들겠다, 흠.
 
-**HANNA:** Deshalb mache ich es halt langsam.
-> 그래서 천천히 하는 거야, 쉬면서.
+**HANNA:** Deshalb mache ich es langsam.
+> 그래서 천천히 하는 거야.
 
 **HANNA:** Ich unterbreche sie nie, klar.
 > 절대 끊지 않아, 당연히.
 
-**HANNA:** Unterbrechen ist eben der größte Fehler.
+**HANNA:** Unterbrechen ist der größte Fehler.
 > 끊는 게 가장 큰 실수거든.
 
 ## Szene 2 — Telefonat aus der Klinik · 병원에서 걸려 온 전화, 같은 차 안
@@ -100,8 +100,8 @@
 **ANSELM:** Die Ärzte sagen, es war eine Herzrhythmusstörung. Nicht lebensgefährlich, also keine Sorge.
 > 의사들 말로는 부정맥이었답니다. 생명에 지장은 없으니 걱정 마세요.
 
-**ANSELM:** Ich habe gestern etwas vergessen zu sagen, eben.
-> 어제 잊고 말씀 못 드린 게 있어서요.
+**ANSELM:** Ich habe bei unserem Gespräch etwas vergessen zu sagen.
+> 대화 때 잊고 말씀 못 드린 게 있어서요.
 
 **HANNA:** Ich höre.
 > 듣고 있습니다.
@@ -110,7 +110,7 @@
 > 그 전화는 저만 찾는 게 아니었어요.
 
 **ANSELM:** Er wollte also wissen, ob die zwei Blätter noch da sind.
-> 그러니까 아순시온의 두 장이 아직 있는지 알고 싶어 했어요.
+> 그러니까 두 장이 아직 있는지 알고 싶어 했어요.
 
 **HANNA:** Moment, er kannte also die Zahl der Blätter?
 > 잠깐요, 그럼 장 수를 알고 있었다는 거네요?
@@ -120,9 +120,9 @@
 
 **ANSELM:** Er sagte, er sei von einer Stiftung, wohl im Auftrag eines Notars.
 > 재단 소속이고 아마 공증인의 의뢰라고 했습니다.
+
 **HANNA:** Hm, das notiere ich mir.
 > 흠, 적어 둘게요.
-
 
 **ANSELM:** Sein Deutsch war gut, fast zu gut, ohne jeden Akzent.
 > 독일어가 좋았어요, 거의 지나치게요. 억양이 전혀 없었습니다.
@@ -156,26 +156,26 @@
 
 ## Szene 3 — Gartenhaus der Familie Hartl · 하르틀 가의 정원, 오후 세 시
 
-**GISELA:** Da sind Sie ja! Ich dachte, der Bus hätte Sie verloren.
-> 오셨네요! 버스가 두 분을 잃어버린 줄 알았어요.
+**GISELA:** Da sind Sie ja! Ich dachte, die Straße hätte Sie verschluckt.
+> 오셨네요! 길이 두 분을 삼켜 버린 줄 알았어요.
 
-**HANNA:** Guten Tag! Eine Kuhherde hat uns aufgehalten, na ja.
+**HANNA:** Guten Tag! Eine Kuhherde hat uns aufgehalten.
 > 안녕하세요! 소 떼가 막아서 늦었어요.
 
 **HANNA:** Hier, Blumen! Tomás sagt, das gehört dazu.
 > 여기 꽃이요! 토마스가 그래야 한다더군요.
 
-**GISELA:** Setz dich, es gibt Streuselkuchen mit Guave und Tee.
-> 앉아 봐, 구아바 슈트로이젤 케이크랑 차가 있어.
+**GISELA:** Setzt euch, es gibt Streuselkuchen mit Guave und Tee.
+> 다들 앉아요, 구아바 슈트로이젤 케이크랑 차가 있어요.
 
-**TOMAS:** Danke! Heute bin ich brav, klar.
-> 고맙습니다! 오늘은 얌전히 먹을게요, 물론이죠.
+**TOMAS:** Danke! Heute bin ich brav.
+> 고맙습니다! 오늘은 얌전히 먹을게요.
 
 **TOMAS:** Ich habe es Johanna versprochen. Na ja, eigentlich nicht, aber ich sage es.
 > 요한나한테 약속했거든요. 사실은 안 했지만 그렇게 말해 두는 거예요.
 
 **GISELA:** Ihr seid wie Enkel, nur braver.
-> 너희는 손주 같아, 더 얌전할 뿐이지.
+> 둘 다 손주 같네요, 더 얌전할 뿐이지만요.
 
 **HANNA:** Große Familie! Haben Sie ein Foto dabei?
 > 어머, 대가족이네요! 사진 있으세요?
@@ -185,9 +185,9 @@
 
 **HANNA:** Wunderbar. Matti hat doch Ihre Augen.
 > 멋져요. 마티가 부인 눈을 닮았네요.
+
 **GISELA:** Ach was, nur Höflichkeit!
 > 아유, 그냥 예의죠!
-
 
 **GISELA:** Das sagt die Familie auch, aber das ist Höflichkeit.
 > 가족들도 그러지만 아마 예의일 거예요.
@@ -198,11 +198,11 @@
 **HANNA:** Honig, bitte. Also, vorab noch etwas.
 > 꿀로 주세요. 그럼, 미리 말씀드릴 게 있어요.
 
-**HANNA:** Ich arbeite für eine Bundesbehörde und möchte Sie also als Zeitzeugin befragen.
+**HANNA:** Ich arbeite für eine Bundesbehörde und möchte Sie als Zeitzeugin befragen.
 > 저는 연방 기관에서 일하고, 부인을 시대 증인으로 면담하고 싶어요.
 
-**HANNA:** Freiwillig, und jederzeit Schluss, klar.
-> 자발적이고, 언제든 그만할 수 있어요, 물론이죠.
+**HANNA:** Freiwillig, und jederzeit Schluss.
+> 자발적이고, 언제든 그만할 수 있어요.
 
 **GISELA:** Ich dachte mir, dass Sie mehr als eine Übersetzerin sind.
 > 번역가 이상이라고 짐작했어요.
@@ -226,9 +226,9 @@
 
 **GISELA:** Wenn es sein muss. Ich klinge wie eine Kuh.
 > 필요하다면요. 어차피 소 울음 같지만요.
+
 **HANNA:** Ach, das passt schon.
 > 아, 괜찮아요.
-
 
 **HANNA:** Ich stelle Ihnen offene Fragen. Man kann nicht mit Ja oder Nein antworten.
 > 열린 질문을 드릴 거예요. 예, 아니오로는 답할 수 없는 질문이요.
@@ -274,20 +274,20 @@
 **GISELA:** Die Tür war grün, aber die Farbe blätterte ab.
 > 문은 초록색이었는데 페인트가 벌써 벗겨지고 있었어요.
 
-**GISELA:** Drinnen roch es also nach Holzkohle und Zwiebeln.
+**GISELA:** Drinnen roch es nach Holzkohle und Zwiebeln.
 > 안에서는 숯과 양파 냄새가 났어요.
 
-**GISELA:** Vater flickte einen Schuh, Mutter summte am Herd, na ja.
+**GISELA:** Vater flickte einen Schuh, Mutter summte am Herd.
 > 아버지는 신발을 꿰매고 어머니는 아궁이 앞에서 흥얼거리셨죠.
 
 **HANNA:** Mal in Ruhe: Was liegt auf dem Tisch?
 > 차분히 해 봐요. 탁자 위엔 뭐가 있나요?
 
 **GISELA:** Brot unter einem Tuch, und eine Lampe.
-> 아, 천을 덮은 빵과 램프요.
+> 천을 덮은 빵과 램프요.
+
 **HANNA:** Genau, weiter so.
 > 좋아요, 계속하세요.
-
 
 **HANNA:** Und was hören Sie draußen?
 > 밖에서는 뭐가 들리나요?
@@ -301,19 +301,19 @@
 **GISELA:** Weil die Männer kamen, nach Einbruch der Dunkelheit.
 > 아, 남자들이 왔으니까요, 어두워진 뒤에요.
 
-**GISELA:** Sie klopften nicht, sie warteten eben auf die Lampe.
+**GISELA:** Sie klopften nicht, sie warteten auf die Lampe.
 > 문도 안 두드리고 램프를 기다렸어요.
 
 **HANNA:** Erzählen Sie weiter, auch Kleines. Wie sahen sie aus?
 > 계속하세요, 사소한 것도요. 어떻게 생겼나요?
 
-**GISELA:** Alle müde, na ja. Gute Mäntel, dreckige Schuhe.
+**GISELA:** Alle müde. Gute Mäntel, dreckige Schuhe.
 > 다들 지쳐 있었어요. 외투는 좋고 신발은 더러웠고요.
+
 **HANNA:** Aha. Und weiter?
 > 아하. 그리고요?
 
-
-**GISELA:** Einer trug eine Brille, mit Draht geflickt, ja.
+**GISELA:** Einer trug eine Brille, mit Draht geflickt.
 > 한 사람은 철사로 고친 안경을 썼어요.
 
 **HANNA:** Was war anders an ihrer Sprache?
@@ -328,19 +328,16 @@
 **HANNA:** Und was passierte denn im Haus?
 > 그럼 집 안에서는 무슨 일이 있었나요?
 
-**GISELA:** Mutter gab ihnen halt Suppe, Vater brachte sie zum Schuppen.
+**GISELA:** Mutter gab ihnen Suppe, Vater brachte sie zum Schuppen.
 > 어머니는 수프를 주고 아버지는 헛간으로 데려갔어요.
 
 **GISELA:** Morgens waren sie meist fort. Mal blieb ein Taschentuch.
 > 아침엔 대개 사라졌고, 가끔 손수건이 남았어요.
-**HANNA:** Moment, ein Taschentuch?
-> 잠깐, 손수건이요?
 
+**HANNA:** Moment, ein Taschentuch? Wissen Sie noch, was auf den Taschentüchern stand?
+> 잠깐, 손수건이요? 그 손수건에 뭐가 적혀 있었는지 기억나세요?
 
-**HANNA:** Wissen Sie noch, was auf den Taschentüchern stand?
-> 그 손수건에 뭐가 적혀 있었는지 기억나세요?
-
-**GISELA:** Verschnörkelte Buchstaben, na ja. Welche, weiß ich nicht.
+**GISELA:** Verschnörkelte Buchstaben. Welche, weiß ich nicht.
 > 장식체 글자였어요. 어떤 글자인지는 몰라요.
 
 **HANNA:** Sie sind nicht sicher, also schreibe ich "Buchstaben, nicht mehr erinnerlich".
@@ -379,7 +376,7 @@
 > 1951년이었어요. 아니면 1953년? 아니, 아무래도 1951년이에요.
 
 **GISELA:** Im Jahr danach kam ich in die dritte Klasse, oder die vierte?
-> 그다음 해에 벌써 3학년이 됐거든요, 아니면 4학년이었나?
+> 그다음 해에 3학년이 됐어요, 아니면 4학년이었나?
 
 **HANNA:** Suchen wir einen Anker, ein sicheres Ereignis.
 > 한번 앵커를 찾아봐요, 확실한 사건이요.
@@ -398,9 +395,9 @@
 
 **GISELA:** Davor, ganz. Wir holten noch altes Wasser.
 > 그 전이에요, 확실해요. 아직 옛 우물물을 길었어요.
+
 **HANNA:** Gut, das ist ein Anker.
 > 좋아요, 그게 앵커네요.
-
 
 **HANNA:** Dann versuchen wir mal etwas anderes: rückwärts erzählen.
 > 그럼 한번 다르게 해 봐요. 거꾸로 이야기해 보세요.
@@ -431,14 +428,14 @@
 
 **GISELA:** Herr Kohn, Salomon. Er hatte ja einen Laden an der Hauptstraße.
 > 콘 씨요, 잘로몬. 큰길 가에 가게가 있었어요.
+
 **HANNA:** Aha. Weiter, bitte.
 > 아하. 계속해 주세요.
-
 
 **GISELA:** Eine Nummer auf dem Arm. Niemand fragte.
 > 팔에 번호가 있었죠. 아무도 묻지 않았어요.
 
-**TOMAS:** Auch aus Europa? Nur aus anderem Grund.
+**TOMAS:** Auch aus Europa, nur aus einem anderen Grund?
 > 그분도 유럽에서 왔겠네요? 이유만 달랐지만요.
 
 **GISELA:** Ja, ein ganz anderer. Er kam 1948, nach den Lagern, hat man später geflüstert.
@@ -452,14 +449,14 @@
 
 **GISELA:** Er ließ das Werkzeug fallen und löschte das Licht.
 > 공구를 떨어뜨리고 불을 껐어요.
+
 **TOMAS:** Echt? Und dann?
 > 진짜요? 그다음엔요?
-
 
 **GISELA:** Der Laden blieb zu, und nach einer Woche war er weg.
 > 가게는 닫혀 있었고 일주일 뒤엔 사라졌어요.
 
-**GISELA:** Die Uhren lagen eben noch da, jede mit Namenszettel.
+**GISELA:** Die Uhren lagen noch da, jede mit Namenszettel.
 > 시계들이 그대로 있었어요, 각각 이름 쪽지가 붙어서요.
 
 **HANNA:** Hat jemand ihn gesucht?
@@ -485,7 +482,7 @@
 **GISELA:** Schreiben Sie mal: Salomon Kohn, Uhrmacher.
 > 적어 주세요, 잘로몬 콘, 시계공.
 
-**HANNA:** Klar. Ich gebe es an Miriam Adler in Buenos Aires weiter.
+**HANNA:** Natürlich. Ich gebe es an Miriam Adler in Buenos Aires weiter.
 > 그럼요. 부에노스아이레스의 미리암 아들러 씨께 전하겠습니다.
 
 **GISELA:** Sie fragen doch nach den anderen Nachbarn, nicht wahr?
@@ -505,9 +502,9 @@
 
 **HANNA:** Wussten die Weidners denn, wer?
 > 바이트너 가족은 누군지 알았나요?
+
 **GISELA:** Na ja, wer weiß.
 > 글쎄요, 누가 알겠어요.
-
 
 **GISELA:** Sie sagten, es gehe an Bedürftige. Frau Weidner wollte es so sehen.
 > 어려운 이들에게 간다고 했어요. 부인은 그렇게 보고 싶었겠죠.
@@ -519,10 +516,10 @@
 > 그 문장은 흔히 나와요. 지금은 어떻게 들리나요?
 
 **GISELA:** Sehr bequem. Trotzdem mochte ich Frau Weidner.
-> 아, 아주 편리하죠. 그래도 부인을 좋아했어요.
+> 아주 편리하죠. 그래도 부인을 좋아했어요.
+
 **HANNA:** Ja, genau das meine ich.
 > 네, 바로 그 말이에요.
-
 
 **GISELA:** Das macht es so schwierig: Nachbarn mit Körben, keine Monster.
 > 그래서 어려워요. 괴물이 아니라 바구니를 든 이웃이었으니까요.
@@ -536,8 +533,8 @@
 **GISELA:** Keiner hat beides je zusammengebracht, tja.
 > 아무도 둘을 이은 적이 없지요, 참.
 
-**GISELA:** Das versöhnt mich schon, Frau Keller.
-> 그게 저를 위로해요, 켈러 씨.
+**GISELA:** Dass Sie das so sehen, versöhnt mich schon, Frau Keller.
+> 그렇게 봐 주시니 위로가 돼요, 켈러 씨.
 
 **TOMAS:** Darf ich etwas fragen, das nicht ins Protokoll gehört?
 > 조서와 상관없는 걸 하나 여쭤봐도 될까요?
@@ -554,7 +551,7 @@
 **GISELA:** Was hat dein Großvater hier getan?
 > 네 할아버지는 여기서 뭘 하셨니?
 
-**TOMAS:** Er brannte Ziegel und sprach nie über früher.
+**TOMAS:** Er hat Ziegel gebrannt und nie über früher gesprochen.
 > 벽돌을 구우셨고 예전 얘기는 안 하셨어요.
 
 **GISELA:** Dann kam er wohl an, statt zu fliehen.
@@ -572,8 +569,8 @@
 **TOMAS:** Dann ist es gut, dass du so genau fragst, Johanna.
 > 그럼 네가 그렇게 꼼꼼히 묻는 게 다행이야, 요한나.
 
-**TOMAS:** Mein Großvater würde dich mögen, doch er schwiege.
-> 우리 할아버지는 말없이도 널 좋아하셨을 거야.
+**TOMAS:** Mein Großvater würde dich mögen, doch er würde schweigen.
+> 우리 할아버지는 널 좋아하셨겠지만 아무 말도 안 하셨을 거야.
 
 **HANNA:** Gut, danke. Noch ein Versuch, wenn Sie nicht zu müde sind.
 > 좋아요, 감사합니다. 너무 피곤하지 않으시면 하나만 더요.
@@ -592,7 +589,7 @@
 **HANNA:** Was fällt Ihrem Vater an ihm auf?
 > 아버지는 그에게서 뭐가 눈에 띄나요?
 
-**GISELA:** Ein brauner Koffer, zwei Schnallen, nie aus der Hand, also.
+**GISELA:** Ein brauner Koffer, zwei Schnallen, nie aus der Hand.
 > 갈색 가방, 버클 두 개, 손에서 안 놓아요.
 
 **GISELA:** Und ein Ring mit dunklem Stein.
@@ -602,7 +599,7 @@
 > 아버지는 "저 사람은 잃을 게 있겠지"라고 생각해요.
 
 **GISELA:** Es war alles da, keiner hat gesucht.
-> 다 거기 있었는데 아무도 찾지 않았어.
+> 다 거기 있었는데 아무도 찾지 않았어요.
 
 **HANNA:** Es lag im Gedächtnis, wir suchten nur den Schlüssel.
 > 기억 속에 있었고 우리는 열쇠만 찾았을 뿐이에요.
@@ -619,7 +616,7 @@
 **GISELA:** Sehen Sie den mit dem Hut in der Hand?
 > 모자를 손에 든 이 사람 보이세요?
 
-**HANNA:** Ich sehe ihn. Er steht abseits, die Hand auf einem Koffer, ja.
+**HANNA:** Ich sehe ihn. Er steht abseits, die Hand auf einem Koffer.
 > 보여요. 떨어져 서서 가방에 손을 얹고 있네요.
 
 **HANNA:** Moment, die Schnalle passt zu Ihrer Beschreibung.
@@ -627,9 +624,9 @@
 
 **GISELA:** Genau, das ist er. Der mit dem Ring. Nie vergessen.
 > 맞아요, 이 사람이에요. 반지 낀 사람. 잊을 수 없어요.
+
 **HANNA:** Moment, ich notiere das.
 > 잠깐, 적어 둘게요.
-
 
 **GISELA:** Er gab mir ein Bonbon, mit einem Blick wie Almosen.
 > 한번 사탕을 줬는데 자선 베푸는 눈빛이었어요.
@@ -640,7 +637,7 @@
 **HANNA:** Hasselbach. Wissen Sie den Vornamen?
 > 하셀바흐. 이름은 아세요?
 
-**GISELA:** Nein, nur "der Hasselbach". Nur ihn nannten sie beim Nachnamen, eben.
+**GISELA:** Nein, nur "der Hasselbach". Nur ihn nannten sie beim Nachnamen.
 > 아니요, "하셀바흐"뿐이에요. 그 사람만 성으로 불렀어요.
 
 **TOMAS:** Dürfen wir das Foto fotografieren, Frau Hartl? Wir geben es sofort zurück.
@@ -667,7 +664,7 @@
 > 네, "1951년 또는 1952년"만 빼고요. 1952년이에요, 확실해요.
 
 **GISELA:** Im Jahr danach kamen die Heuschrecken, und ich war in der vierten Klasse.
-> 그다음 해에 메뚜기 떼가 왔고 저는 이미 4학년이었으니까요.
+> 그다음 해에 메뚜기 떼가 왔고 저는 4학년이었으니까요.
 
 **HANNA:** Gut, dann schreibe ich "1952, laut Zeugin, Anker: Brunnenbohrung und Heuschreckenplage".
 > 좋아요, "1952년, 증인에 따르면, 앵커: 우물 굴착과 메뚜기 떼 재해"라고 적을게요.
@@ -711,7 +708,7 @@
 > 스스로가 아니라 우리가 공간을 줬기 때문이야.
 
 **HANNA:** Ich habe sie nie unterbrochen, nichts vorgegeben.
-> 한 번도 끊지 않았고 아무것도 제시하지 않았어, 당연히.
+> 한 번도 끊지 않았고 아무것도 제시하지 않았어.
 
 **HANNA:** Wenn nichts erwartet wird, erinnert man sich an mehr.
 > 기대가 없다고 느끼면 더 많이 기억하게 돼.
@@ -719,11 +716,11 @@
 **TOMAS:** Und was fängst du mit "dem Hasselbach" an?
 > 그럼 그 "하셀바흐"로 이제 뭘 할 거야?
 
-**HANNA:** Foto geht gleich an Yusuf, klar.
-> 사진은 바로 유수프에게 보낼 거야, 당연히.
+**HANNA:** Das Foto geht gleich an Yusuf.
+> 사진은 바로 유수프에게 보낼 거야.
 
 **HANNA:** Er gleicht den Namen mit Listen und Akten ab.
-> 이름을 승객 명단과 영사관 기록과 대조할 거야.
+> 이름을 명단과 기록과 대조할 거야.
 
 **HANNA:** Und Jonas fragt mal bei der Bundesanwaltschaft nach einem Hasselbach in Lima.
 > 그리고 요나스가 연방검찰에 리마의 하셀바흐를 문의해 볼 거야.
@@ -735,16 +732,16 @@
 > 그럼 나는 빠지는 거야?
 
 **HANNA:** Ich würde dich ja gern behalten.
-> 널 계속 함께하게 하고 싶어.
+> 널 계속 곁에 두고 싶어.
 
-**HANNA:** Du kannst eben nicht nur fahren, auch zuhören. Das hast du gezeigt.
+**HANNA:** Du kannst nicht nur fahren, du kannst auch zuhören. Das hast du gezeigt.
 > 넌 운전만이 아니라 들을 줄도 알아. 오늘 보여 줬어.
 
-**TOMAS:** Dann überlege ich es mir, aber erst nach dem Kuchen, na.
-> 그럼 생각해 볼게, 케이크 먹고 나서, 당연하지.
+**TOMAS:** Dann überlege ich es mir, aber erst nach dem Kuchen.
+> 그럼 생각해 볼게, 케이크 먹고 나서.
 
-**TOMAS:** Der Pater kriegt, was ich übrig lasse, eben.
-> 신부님은 내가 남기는 걸 받으실 거야, 뭐.
+**TOMAS:** Der Pater kriegt, was ich übrig lasse.
+> 신부님은 내가 남기는 걸 받으실 거야.
 
 **HANNA:** Tomás.
 > 토마스.
@@ -755,8 +752,8 @@
 **HANNA:** Hasselbach, Lima, Koffer: schon was.
 > 하셀바흐, 리마, 가방. 단서네.
 
-**HANNA:** Wenn Frau Hartl sich nicht irrt, wurde 1952 ein Mann aus diesem Dorf zum Anfang einer Spur, die wir erst jetzt lesen können.
-> 하르틀 부인이 틀리지 않았다면 1952년 이 마을의 한 남자가 우리가 이제야 읽을 수 있는 흔적의 시작이 된 거야.
+**HANNA:** Wenn Frau Hartl sich nicht irrt, kam 1952 ein Mann durch dieses Dorf, der zum Anfang einer Spur wurde, die wir erst jetzt lesen können.
+> 하르틀 부인이 틀리지 않았다면 1952년 이 마을을 지나간 한 남자가 우리가 이제야 읽을 수 있는 흔적의 시작이 된 거야.
 
 ## Sprechübung (말하기 연습)
 
@@ -805,7 +802,7 @@
 | 6 | keine Suggestivfragen stellen | 암시적 질문을 하지 않다 |
 | 7 | jemanden nicht unterbrechen | 말을 끊지 않다 |
 | 8 | einen Anker suchen | 시간 기준이 될 앵커 사건을 찾다 |
-| 9 | eine Gedächtnislücke | 기억의 공백 |
+| 9 | die Lücken füllen | 빈틈을 채우다 |
 | 10 | sich an etwas erinnern | 무언가를 기억하다 |
 | 11 | als Zeitzeugin befragen | 시대 증인으로 면담하다 |
 | 12 | eine Aussage protokollieren | 진술을 조서에 기록하다 |

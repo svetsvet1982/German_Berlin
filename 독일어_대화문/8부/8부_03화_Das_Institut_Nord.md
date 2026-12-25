@@ -92,8 +92,8 @@
 **PASSANT:** Gern geschehen. Ach ja, da kommt die Bahn!
 > 천만에요. 아, 전차가 오네요!
 
-**HANNA:** Danke, den kann ich brauchen.
-> 고마워요, 그런 응원이 필요했어요.
+**HANNA:** Danke, die nehme ich gleich.
+> 고마워요, 저걸 탈게요.
 
 ## Szene 2 — Empfang des Instituts Nord · 모코토프스카 거리의 건물, 로비
 
@@ -134,7 +134,7 @@
 > 그럼요. 다섯 시 반 직전이에요.
 
 **HANNA:** Dritter Stock, ach so. Ich nehme lieber die Treppe.
-> 사 층이군요, 아. 저는 계단으로 갈게요.
+> 아, 사 층이군요. 저는 계단으로 갈게요.
 
 **ASSISTENTIN:** Gern. Aber die Treppe ist steil.
 > 그러세요. 근데 계단은 가팔라요.
@@ -186,10 +186,10 @@
 **HANNA:** Echt? Mir ist das nie aufgefallen. Ich achte auf Fußnoten.
 > 정말요? 저는 한 번도 못 봤네요. 각주를 보는 편이라서요.
 
-**HALLMANN:** Na, verzeihen Sie die Abschweifung. Schön, dass Sie Frau Wrońska gefragt haben.
-> 자, 곁길로 샌 걸 양해해 주세요. 브론스카 박사에게 문의하셨다니 반갑습니다.
+**HALLMANN:** Verzeihen Sie die Abschweifung. Schön, dass Sie Frau Wrońska gefragt haben.
+> 곁길로 샌 걸 양해해 주세요. 브론스카 박사에게 문의하셨다니 반갑습니다.
 
-**HALLMANN:** Sie ist eine verdiente Kollegin, halt manchmal ungeduldig.
+**HALLMANN:** Sie ist eine verdiente Kollegin, nur manchmal ungeduldig.
 > 공이 많은 동료인데, 가끔 좀 조급하죠.
 
 **HANNA:** Ich fand sie sehr hilfsbereit.
@@ -201,8 +201,8 @@
 **HALLMANN:** Das stimmt, wir haben 2014 die Duplikate zur Sicherung übernommen.
 > 맞습니다, 2014년에 복제본을 보존을 위해 인수했어요.
 
-**HALLMANN:** Der Zustand war eben bedenklich: Schimmel, Säurefraß, ein Albtraum für Restauratoren.
-> 상태가 정말 우려스러웠어요. 곰팡이, 산성 부식, 복원가에겐 악몽이죠.
+**HALLMANN:** Der Zustand war damals bedenklich: Schimmel, Säurefraß, ein Albtraum für Restauratoren.
+> 당시 상태가 우려스러웠어요. 곰팡이, 산성 부식, 복원가에겐 악몽이죠.
 
 **HANNA:** Dann sind sie inzwischen sicher restauriert und digitalisiert?
 > 그럼 지금쯤 안전하게 복원되고 디지털화됐겠네요?
@@ -263,14 +263,14 @@
 **HALLMANN:** Manchmal liegen zur gesuchten Person leider keine Unterlagen vor.
 > 찾는 인물에 관한 문서가 없는 경우도 안타깝게 있어요.
 
-**HANNA:** Den Satz kenne ich doch aus den Briefen der Angehörigen.
-> 그 문장은 유족들의 편지에서 본 적이 있어요.
+**HANNA:** Den Satz habe ich doch schon einmal gehört.
+> 그 문장은 전에 들어 본 적이 있어요.
 
 **HANNA:** »Zu Ihrer Anfrage liegen keine Unterlagen vor.«
 > '문의하신 사안에 관한 문서는 없습니다.'
 
-**HALLMANN:** Das ist halt eine juristisch saubere Standardformulierung.
-> 법적으로 깔끔한 표준 문구일 뿐이에요.
+**HALLMANN:** Das ist eine juristisch saubere Standardformulierung.
+> 법적으로 깔끔한 표준 문구예요.
 
 **HALLMANN:** Wollen Sie etwa andeuten, dass wir die Wahrheit verbergen?
 > 혹시 저희가 진실을 감춘다는 말씀이세요?
@@ -397,10 +397,10 @@
 ## Szene 6 — Mokotowska-Straße · 저녁 여섯 시 반, 건물 앞과 인근 골목, 전화 통화
 
 **YUSUF:** Na, wie war es?
-> 그래, 어땠어?
+> 그래, 어땠어요?
 
 **YUSUF:** Du klingst, als kämst du aus einer Besprechung mit einem sehr höflichen Hai.
-> 아주 공손한 상어와 회의하고 나온 사람 같은 목소리야.
+> 아주 공손한 상어와 회의하고 나온 사람 같은 목소리예요.
 
 **HANNA:** Treffend. Er hat mich kein einziges Mal bedroht.
 > 딱 맞아. 한 번도 위협하지 않았어.
@@ -412,7 +412,7 @@
 > 그리고 린데만의 수염 얘기를 했고.
 
 **YUSUF:** Moment, Lindemann hat gar keinen Bart. Hat er dich geprüft?
-> 잠깐, 린데만은 수염이 없어. 너를 떠본 거야?
+> 잠깐, 린데만은 수염이 없어요. 한나를 떠본 거예요?
 
 **HANNA:** Genau. Er wollte mein Nicken sehen.
 > 맞아. 내가 끄덕이는지 보려던 거야.
@@ -424,7 +424,7 @@
 > 내색을 안 했는데, 그게 말다툼보다 더 불안해.
 
 **YUSUF:** Dann behandle ab sofort alles so, als würdest du beobachtet.
-> 그럼 지금부터 감시당하는 걸로 간주해.
+> 그럼 지금부터 감시당하는 걸로 간주해요.
 
 **HANNA:** Da ist noch etwas. Vor dem Haus stand ein Mann in einem grauen Mantel.
 > 하나 더 있어. 건물 앞에 회색 외투를 입은 남자가 서 있었어.
@@ -433,10 +433,10 @@
 > 한 시간 전에도 거기 있었고 같은 신문을 읽고 있어.
 
 **YUSUF:** Einmal ist Zufall, zweimal ein Muster, dreimal eine Beobachtung.
-> 한 번은 우연, 두 번은 패턴, 세 번은 감시야.
+> 한 번은 우연, 두 번은 패턴, 세 번은 감시예요.
 
 **YUSUF:** Du brauchst eine dritte Sichtung, ohne dass er merkt, dass du ihn prüfst.
-> 세 번째 목격이 필요해, 네가 확인하는 걸 눈치채지 못하게.
+> 세 번째 목격이 필요해요, 확인하는 걸 눈치채지 못하게요.
 
 **HANNA:** Dann plane ich eben eine Route, die natürlich aussieht.
 > 그럼 자연스러워 보이는 경로를 짤게.
@@ -445,22 +445,22 @@
 > 정류장, 쇼핑, 전차, 다른 곳에서 내려서 한 바퀴.
 
 **YUSUF:** Wichtig: An jedem Kontrollpunkt brauchst du einen harmlosen Grund zum Stehenbleiben.
-> 중요해. 각 확인 지점마다 멈춰 서도 이상하지 않을 이유가 있어야 해.
+> 중요해요. 각 확인 지점마다 멈춰 서도 이상하지 않을 이유가 있어야 해요.
 
 **YUSUF:** Schaufenster, Schuhe binden, Handy. Kein Blick nach hinten, nutze Spiegelungen.
-> 쇼윈도, 신발 끈, 휴대폰. 뒤돌아보지 말고 반사를 이용해.
+> 쇼윈도, 신발 끈, 휴대폰. 뒤돌아보지 말고 반사를 이용해요.
 
 **HANNA:** Schaufenster gibt es ja genug.
 > 쇼윈도는 충분하잖아.
 
 **HANNA:** Außerdem muss ich ohnehin Lutschtabletten nachkaufen.
-> 게다가 어차피 목캔디를 더 사야 해.
+> 게다가 어차피 빨아 먹는 알약을 더 사야 해.
 
 **YUSUF:** Dann hast du ja sogar einen echten Grund.
-> 그럼 진짜 이유까지 있잖아.
+> 그럼 진짜 이유까지 있네요.
 
-**YUSUF:** Die beste Tarnung ist halt ein echtes Vorhaben.
-> 최고의 위장은 진짜로 하려던 일이지.
+**YUSUF:** Die beste Tarnung ist ein echtes Vorhaben.
+> 최고의 위장은 진짜로 하려던 일이죠.
 
 **HANNA:** Spiegelungen kenne ich: Fensterscheiben, Autotüren, die Kuppel der Haltestelle.
 > 반사는 알아. 창유리, 자동차 문, 정류장 지붕.
@@ -468,11 +468,11 @@
 **HANNA:** Ich schicke dir den Ablauf, klar?
 > 진행 순서를 보낼게, 알겠지?
 
-**YUSUF:** Mach das. Und lass das Telefon im Flugmodus, schalte es nicht aus.
-> 그렇게 해. 전화는 끄지 말고 비행기 모드로 둬.
+**YUSUF:** Mach das. Und lass das Telefon eingeschaltet, mach es nicht aus.
+> 그렇게 해요. 전화는 끄지 말고 켜 둬요.
 
 **YUSUF:** Wenn du verschwindest, will ich wenigstens den letzten Punkt wissen.
-> 네가 사라져도 마지막 지점은 알고 싶으니까.
+> 사라져도 마지막 지점은 알고 싶으니까요.
 
 **HANNA:** Ich sage dir Bescheid, bevor ich es tue. Jetzt gehe ich los, drück mir die Daumen.
 > 하기 전에 말해 줄게. 이제 출발해, 행운을 빌어 줘.
@@ -524,14 +524,14 @@
 **FAHRGAST:** Den habe ich noch nie gesehen.
 > 저 사람은 한 번도 못 봤어요.
 
-**FAHRGAST:** Vielleicht fährt er halt gern Straßenbahn. Manche machen das zum Zeitvertreib.
+**FAHRGAST:** Vielleicht fährt er einfach gern Straßenbahn. Manche machen das zum Zeitvertreib.
 > 그냥 전차 타는 걸 좋아하는지도 몰라요. 시간 때우려고 그러는 사람도 있어요.
 
 **HANNA:** Möglich. Eine seltsame Gegend für ein Hobby, aber gut, ich will niemanden verdächtigen.
 > 그럴 수도 있겠네요. 취미치고는 이상한 동네지만, 아무도 의심하고 싶진 않아요.
 
-**FAHRGAST:** Gern. Passen Sie auf Ihre Tasche auf.
-> 별말씀을요. 가방 조심하세요.
+**FAHRGAST:** Wie Sie meinen. Passen Sie auf Ihre Tasche auf.
+> 그러시죠. 가방 조심하세요.
 
 **FAHRGAST:** In vollen Bahnen ist man eben nicht immer allein.
 > 붐비는 전차에선 늘 혼자 있는 게 아니니까요.
@@ -547,26 +547,26 @@
 **HANNA:** Ich habe ihn dreimal gesehen: am Institut, in der Bahn, jetzt an der Rolltreppe.
 > 세 번 봤어. 연구소 앞, 전차, 그리고 지금 에스컬레이터에서.
 
-**HANNA:** Dasselbe graue Jackett, nur ein Handy statt der Zeitung.
-> 같은 회색 재킷에 신문 대신 휴대폰이야.
+**HANNA:** Derselbe graue Mantel, nur ein Handy statt der Zeitung.
+> 같은 회색 외투에 신문 대신 휴대폰이야.
 
 **YUSUF:** Dann ist es also bestätigt. Und er ist wohl nicht allein.
-> 그럼 확정이네. 아마 혼자가 아닐 거야.
+> 그럼 확정이네요. 아마 혼자가 아닐 거예요.
 
 **YUSUF:** Na, ein einzelner Beschatter fällt meist auf. Wer hat dich noch nicht gesehen?
-> 한 명짜리 미행자는 보통 눈에 띄거든. 아직 너를 못 본 사람은 누구야?
+> 한 명짜리 미행자는 보통 눈에 띄거든요. 아직 한나를 못 본 사람은 누구예요?
 
 **HANNA:** Eine Frau im roten Schal ist an der Haltestelle ausgestiegen. In der Bahn habe ich sie nicht gesehen.
 > 정류장에서 빨간 스카프 여자가 내렸어. 전차 안에선 못 봤던 사람이야.
 
-**HANNA:** In der Parfümerie, nichts gekauft.
-> 향수 매장에서 아무것도 안 샀어.
+**HANNA:** Jetzt ist sie in der Parfümerie, hat nichts gekauft.
+> 지금은 향수 매장에 있는데 아무것도 안 샀어.
 
 **YUSUF:** Also ein klassisches Zweier-Team. Einer vorne, die andere im Hintergrund.
-> 그러니까 전형적인 이인 조네. 한 명은 앞, 다른 한 명은 뒤에서.
+> 그러니까 전형적인 이인 조네요. 한 명은 앞, 다른 한 명은 뒤에서요.
 
 **YUSUF:** Du brauchst keine dramatische Flucht, sondern einen sauberen Bruch.
-> 극적인 도주는 필요 없고, 깔끔하게 끊는 게 필요해.
+> 극적인 도주는 필요 없고, 깔끔하게 끊는 게 필요해요.
 
 **HANNA:** Dann gehe ich hinten durch den Personaleingang raus, wie ein Lieferant.
 > 그럼 배달원처럼 직원 출입구로 뒤로 나갈게.
@@ -575,28 +575,28 @@
 > 뒷문 표지가 붙어 있잖아, 납품 업체가 거기로 들어오니까.
 
 **YUSUF:** Aber nicht rennen. Wer rennt, hat etwas zu verbergen.
-> 하지만 뛰지는 마. 뛰는 사람은 숨길 게 있는 사람이야.
+> 하지만 뛰지는 마요. 뛰는 사람은 숨길 게 있는 사람이에요.
 
 **YUSUF:** Geh gelassen, nimm eine Einkaufstüte mit, und bieg erst in der Seitenstraße ab.
-> 느긋하게 걷고, 쇼핑백을 들고, 옆 골목에서 꺾어.
+> 느긋하게 걷고, 쇼핑백을 들고, 옆 골목에서 꺾어요.
 
 **HANNA:** Die Tüte kaufe ich gleich hier. Mit dem Logo des Kaufhauses sehe ich aus wie jeder andere.
 > 쇼핑백은 여기서 사 둘게. 백화점 로고가 있으면 다른 손님처럼 보일 거야.
 
 **YUSUF:** Mach noch ein Foto vom Mann, ohne dass er es merkt.
-> 눈치채지 못하게 그 남자 사진도 한 장 찍어.
+> 눈치채지 못하게 그 남자 사진도 한 장 찍어요.
 
 **YUSUF:** Nicht ins Gesicht, nur Mantel und Schuhe, das reicht zum Abgleich.
-> 얼굴 말고 외투와 신발만, 대조에는 충분해.
+> 얼굴 말고 외투와 신발만요, 대조에는 충분해요.
 
 **HANNA:** Nur Mantel und Schuhe, klar. Das Gesicht lasse ich raus.
 > 외투와 신발만, 알겠어. 얼굴은 뺄게.
 
 **YUSUF:** Genau. Halte das Telefon so, als würdest du eine Nachricht lesen.
-> 맞아. 메시지를 읽는 것처럼 폰을 들어.
+> 맞아요. 메시지를 읽는 것처럼 폰을 들어요.
 
 **YUSUF:** Dann sieht es ganz natürlich aus.
-> 그러면 아주 자연스러워 보여.
+> 그러면 아주 자연스러워 보여요.
 
 **HANNA:** Ich spiegle ihn in der Schaufensterscheibe und mache das Bild über die Hand.
 > 쇼윈도 유리에 비친 모습을 손 쪽으로 해서 찍을게.
@@ -605,10 +605,10 @@
 > 뒤돌아보지 않을게, 약속해. 밖에 나가면 연락할게.
 
 **YUSUF:** Und wechsle in der Seitenstraße dreimal die Richtung, bevor du Richtung Hotel gehst.
-> 옆 골목에 들어가면 호텔 쪽으로 가기 전에 방향을 세 번 바꿔.
+> 옆 골목에 들어가면 호텔 쪽으로 가기 전에 방향을 세 번 바꿔요.
 
 **YUSUF:** Lieber ein Umweg zu viel.
-> 우회가 하나 많은 게 나아.
+> 우회가 하나 많은 게 나아요.
 
 **HANNA:** Okay, bis gleich, ich lege auf.
 > 알겠어, 곧 보자, 끊을게.
@@ -666,8 +666,8 @@
 **HANNA:** Ich habe es ja nicht eingereicht, nur vorgezeigt.
 > 제출한 게 아니라 보여 줬을 뿐이야.
 
-**HANNA:** Und der Herr Doktor hat es ohnehin durchschaut.
-> 게다가 소장은 어차피 눈치챘어.
+**HANNA:** Und Frau Wrońska hat es ohnehin durchschaut.
+> 게다가 브론스카 박사는 어차피 눈치챘어.
 
 **JUDITH:** Dann nimm es bitte als Warnung. Ich schicke dir noch die rechtlichen Punkte.
 > 그럼 경고로 받아들여 줘. 법적 쟁점은 따로 보낼게.
@@ -676,7 +676,7 @@
 > 그때까지 가짜 머리글 문서도, 보호 구역 안 촬영도 안 돼.
 
 **HANNA:** Ich nehme das ernst. Gerade bin ich weniger vorsichtig, als ich sein sollte.
-> 진지하게 받아들일게. 지금은 내가 마땅한 것보다 덜 조심스러워.
+> 진지하게 받아들일게. 지금은 내가 조심해야 할 만큼 조심하지 못하고 있어.
 
 **JUDITH:** Das ist keine Schande. Es geht ja auch um deine Familie.
 > 부끄러운 일은 아니야. 네 가족이 걸린 일이기도 하니까.
@@ -723,10 +723,10 @@
 > 손님도요. 빨리 나으세요, 기침 소리가 들려요.
 
 **YUSUF:** Hanna, bist du schon im Zimmer? Ich habe die Eigentümerabfrage.
-> 한나, 벌써 방이야? 소유 조회 결과가 나왔어.
+> 한나, 벌써 방이에요? 소유 조회 결과가 나왔어요.
 
 **YUSUF:** Das Haus gehört einer Stiftung in Zürich, der »Stiftung Nordhafen«.
-> 그 건물은 취리히의 '북쪽 항구 재단' 소유야.
+> 그 건물은 취리히의 '노르트하펜 재단' 소유예요.
 
 **HANNA:** Nordhafen. Den Namen kenne ich.
 > 노르트하펜. 그 이름 알아.
@@ -735,16 +735,16 @@
 > 그런데 잠깐, 지금 방에 있는데 뭔가 이상해.
 
 **YUSUF:** Was meinst du? Siehst du jemanden?
-> 무슨 말이야? 누가 보여?
+> 무슨 말이에요? 누가 보여요?
 
-**HANNA:** Nein, niemand. Aber heute Morgen habe ich die Kopie der Leihjournal-Seite parallel zur Tischkante gelegt.
-> 아니, 아무도. 그런데 오늘 아침 대출 장부 사본을 책상 모서리와 나란히 놨어.
+**HANNA:** Nein, niemand. Aber heute Nachmittag habe ich die Kopie der Leihjournal-Seite parallel zur Tischkante gelegt.
+> 아니, 아무도. 그런데 오늘 오후에 대출 장부 사본을 책상 모서리와 나란히 놨어.
 
 **HANNA:** Den Kugelschreiber genau darauf. Jetzt liegt das Blatt schräg, und der Stift daneben.
 > 볼펜은 그 위에 정확히. 지금은 종이가 비스듬하고 펜은 그 옆에 있어.
 
 **YUSUF:** Fass nichts mehr an. Hast du die Seite vorher fotografiert?
-> 더는 만지지 마. 그 전에 사진은 찍어 놨어?
+> 더는 만지지 마요. 그 전에 사진은 찍어 놨어요?
 
 **HANNA:** Habe ich. Ich lege das Foto neben das Blatt.
 > 찍어 놨어. 사진을 종이 옆에 대 볼게.
@@ -762,7 +762,7 @@
 > 그 사본에 대해 누가 알았지?
 
 **YUSUF:** Frau Wrońska, Judith, ich und wer im Institut den Fotoapparat gehört hat. Sonst niemand.
-> 브론스카 박사, 유디트, 나, 그리고 연구소에서 촬영음을 들었을 사람. 그 밖엔 없어.
+> 브론스카 박사, 유디트, 나, 그리고 연구소에서 촬영음을 들었을 사람요. 그 밖엔 없어요.
 
 **HANNA:** Dann ist jemand von außerhalb ins Zimmer gekommen, ohne Spur im Schlüsselprotokoll.
 > 그럼 외부의 누군가가 열쇠 기록에 흔적 없이 방에 들어왔다는 거네.
@@ -771,10 +771,10 @@
 > 객실 청소가 아니야.
 
 **YUSUF:** Das passt nicht zu einem Zufallstäter. Der kennt das Hotel und dich.
-> 우연한 범인으로는 안 맞아. 호텔도 너도 아는 사람이야.
+> 우연한 범인으로는 안 맞아요. 호텔도 한나도 아는 사람이에요.
 
 **YUSUF:** Schlaf heute nicht mit der Tasche unter dem Kopfkissen, sondern griffbereit.
-> 오늘은 가방을 베개 밑 말고 바로 집을 수 있는 곳에 둬.
+> 오늘은 가방을 베개 밑 말고 바로 집을 수 있는 곳에 둬요.
 
 **HANNA:** Ich schlafe heute ohnehin nicht. Morgen früh rufe ich Frau Wrońska an, aber nicht vom Hotel aus.
 > 어차피 오늘은 못 자. 내일 아침 브론스카 박사에게 전화할 건데, 호텔에선 안 해.
@@ -805,7 +805,7 @@
 11. Wenn es Unterlagen gibt und es heißt, es gebe keine: Das ist ein Widerspruch.
    > 문서가 있는데 없다고 하면 그건 모순이에요.
 12. Ich nehme das ernst. Gerade bin ich weniger vorsichtig, als ich sein sollte.
-   > 진지하게 받아들일게. 지금은 내가 마땅한 것보다 덜 조심스러워.
+   > 진지하게 받아들일게. 지금은 내가 조심해야 할 만큼 조심하지 못하고 있어.
 
 ### Antworten — 대답 바꿔 말하기
 | Frage (질문) | Antwort A | Antwort B | 한국어 (질문 / 대답) |
@@ -821,7 +821,7 @@
 
 | # | Deutsch | 한국어 |
 |---|---|---|
-| 1 | den Fahrschein entwerten | 승차권을 개찰하다 |
+| 1 | sofort entwerten | 바로 개찰하다 |
 | 2 | das Tagesticket | 일일 승차권 |
 | 3 | Moment, wie meinen Sie das? | 잠깐, 무슨 뜻이세요? |
 | 4 | aus Gründen der Bewahrung | 보존상의 이유로 |
@@ -829,7 +829,7 @@
 | 6 | Zu Ihrer Anfrage liegen keine Unterlagen vor | 문의하신 사안에 관한 문서는 없습니다 |
 | 7 | die Legende ist dünn | 커버가 허술하다 |
 | 8 | der Beschatter | 미행자 |
-| 9 | an einem Kontrollpunkt stehen bleiben | 확인 지점에서 멈춰 서다 |
+| 9 | ein harmloser Grund zum Stehenbleiben | 멈춰 서도 이상하지 않을 이유 |
 | 10 | einen sauberen Bruch machen | 깔끔하게 따돌리다(경로를 끊다) |
 | 11 | die Beweisverwertung | 증거 사용(증거 활용) |
 | 12 | die förmliche Rechtshilfe | 정식 사법 공조 |

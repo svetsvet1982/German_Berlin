@@ -12,7 +12,7 @@
 - **HANNA** — Hanna Becker, BND 요원. 처음으로 장부를 손에 쥐게 된다.
 - **MARCHETTI** — Giulio Marchetti, 제노바 경찰관. 한나와 du. 절차로 선수를 치는 인물.
 - **VERWALTER** — 구항구 창고 거리 관리인. 어머니가 남티롤 출신이라 독일어를 한다. Sie.
-- **HASSELBACH** — Rolf Hasselbach, 리마 독일어 학교 이사이자 코르도네 연락책. 매끄럽고 법적 표현을 선호. Sie.
+- **HASSELBACH** — Rolf Hasselbach, 리마 독일어 학교 이사이자 코르돈 연락책. 매끄럽고 법적 표현을 선호. Sie.
 - **KONRAD** — Konrad Weiß, BND 분석부장. 한나와 du(사적 통화).
 - **YUSUF** — Yusuf Demir, BND 데이터·사이버 분석가. 한나와 du.
 
@@ -27,23 +27,20 @@
 **MARCHETTI:** Schlüssel versiegelt im Tresor, Protokoll haben wir unterschrieben.
 > 열쇠는 금고에 봉인돼 있고 조서에도 서명했어.
 
-**HANNA:** Danke, das ist die Hauptsache. Yusuf, bist du schon online?
-> 고마워, 그게 제일 중요해. 유수프, 벌써 접속했어?
-
-**HANNA:** Hast du die Fotos der Gravur schon?
-> 각인 사진은 벌써 봤어?
+**HANNA:** Danke, das ist die Hauptsache. Yusuf, bist du schon online? Hast du die Fotos der Gravur schon?
+> 고마워, 그게 제일 중요해. 유수프, 벌써 접속했어? 각인 사진은 벌써 봤어?
 
 **YUSUF:** Bin da. Mit schlechtem Kaffee, na ja.
-> 나 여기 있어. 맛없는 커피랑, 뭐.
+> 나 여기 있어요. 맛없는 커피랑, 뭐.
 
 **YUSUF:** Zur Gravur: Es ist dieselbe Werkstattmarke wie auf dem Schlüsselanhänger aus München. Ein kleiner Anker in einem Kreis.
-> 각인 말인데, 뮌헨에서 나온 열쇠고리와 같은 공방 표식이야. 원 안의 작은 닻이지.
+> 각인 말인데요, 뮌헨에서 나온 열쇠고리와 같은 공방 표식이에요. 원 안의 작은 닻이죠.
 
 **HANNA:** Wer hat sie denn gemacht?
 > 누가 만들었는데?
 
 **YUSUF:** Ein Schlüsseldienst in der Via del Campo. Der hat schon in den Sechzigern zugemacht.
-> 비아 델 캄포의 열쇠 가게야. 1960년대에 이미 문을 닫았어.
+> 비아 델 캄포의 열쇠 가게예요. 1960년대에 이미 문을 닫았어요.
 
 **HANNA:** Also derselbe Handwerker, dieselbe Organisation.
 > 그러니까 같은 장인, 같은 조직이네.
@@ -52,28 +49,28 @@
 > 또 뭐가 있어?
 
 **YUSUF:** Oh, etwas Unangenehmes. Rolf Hasselbach hat vorgestern in Lima eingecheckt.
-> 아, 불쾌한 소식이야. 롤프 하셀바흐가 그저께 리마에서 체크인했어.
+> 아, 불쾌한 소식이에요. 롤프 하셀바흐가 그저께 리마에서 체크인했어요.
 
 **YUSUF:** In den Flieger nach Frankfurt ist er aber nicht gestiegen.
-> 그런데 프랑크푸르트행 비행기엔 타지 않았어.
+> 그런데 프랑크푸르트행 비행기엔 타지 않았어요.
 
 **MARCHETTI:** Und wo ist er denn dann?
 > 그럼 어디 있는데?
 
 **YUSUF:** Seine Kreditkarte wurde gestern belastet.
-> 어제 그의 카드가 결제됐어.
+> 어제 그의 카드가 결제됐어요.
 
 **YUSUF:** Ein Genueser Hotel, drei Straßen vom Alten Hafen.
-> 제노바 호텔이야, 구항구에서 세 블록 거리.
+> 제노바 호텔이에요, 구항구에서 세 블록 거리.
 
 **MARCHETTI:** Der Herr Direktor wollte also schneller sein.
 > 그러니까 이사님이 더 빨리 움직이려 했군.
 
-**YUSUF:** Frühstück um halb acht, danach eben nichts mehr.
+**YUSUF:** Frühstück um halb acht, danach nichts mehr.
 > 일곱 시 반 아침 식사, 그 뒤론 아무것도 없어.
 
 **YUSUF:** Das Handy ist aus. Das macht ein Profi eben.
-> 휴대전화는 꺼져 있어. 프로는 그렇게 하거든.
+> 휴대전화는 꺼져 있어요. 프로는 그렇게 하거든요.
 
 **HANNA:** Ein ausgeschaltetes Handy ist ja keine Straftat, aber es ist eine Entscheidung.
 > 꺼진 휴대전화는 범죄는 아니지만 하나의 결정이야.
@@ -112,18 +109,15 @@
 > 안 그러면 하셀바흐가 갑자기 등 뒤에 서는데 아무도 누가 어디 있는지 몰라.
 
 **YUSUF:** Ich bin Teil des Verfahrens? Ach, großartig!
-> 내가 절차의 일부라고? 아, 멋져!
+> 내가 절차의 일부라고요? 아, 멋지네요!
 
 **HANNA:** Ehrenplatz im Protokoll, Yusuf. Na, los jetzt!
 > 유수프, 조서에 명예 자리야. 자, 가자!
 
 ## Szene 2 — Beim Verwalter · 창고 거리 관리인 사무실
 
-**VERWALTER:** Buongiorno, ich meine: Guten Morgen. Meine Mutter kam aus Meran, deshalb spreche ich Deutsch.
-> 부온조르노, 아니, 좋은 아침입니다. 어머니가 메란 출신이라 독일어를 합니다.
-
-**VERWALTER:** Sie suchen den alten Lagerraum, ja?
-> 옛 창고를 찾으시죠?
+**VERWALTER:** Buongiorno, ich meine: Guten Morgen. Meine Mutter kam aus Meran, deshalb spreche ich Deutsch. Sie suchen den alten Lagerraum, ja?
+> 부온조르노, 아니, 좋은 아침입니다. 어머니가 메란 출신이라 독일어를 합니다. 옛 창고를 찾으시죠?
 
 **MARCHETTI:** Genau den. Kommissar Marchetti, Polizei. Das ist meine Kollegin aus Berlin.
 > 바로 그겁니다. 경찰의 마르케티 경감입니다. 이쪽은 베를린에서 온 동료고요.
@@ -158,8 +152,8 @@
 **VERWALTER:** Gestern kam ein Herr. Grauer Mantel, fremder Akzent.
 > 어제 신사가 왔어요. 회색 외투에 낯선 억양이었어요.
 
-**VERWALTER:** Er wollte halt eine Kopie und bot fünfhundert Euro.
-> 그는 사본을 원했고 오백 유로를 제안했어요.
+**VERWALTER:** Er wollte eine Kopie vom Schlüssel und bot fünfhundert Euro.
+> 그는 열쇠 사본을 원했고 오백 유로를 제안했어요.
 
 **HANNA:** Und Sie?
 > 그래서 당신은요?
@@ -170,14 +164,8 @@
 **HANNA:** Wie sah er denn aus? War er allein?
 > 어떻게 생겼어요? 혼자였어요?
 
-**VERWALTER:** Allein, zu Fuß, Anfang sechzig.
-> 혼자, 걸어서, 육십 초반.
-
-**VERWALTER:** Teure Uhr, saubere Schuhe.
-> 비싼 시계에 깨끗한 신발이요.
-
-**VERWALTER:** Eine Visitenkarte hat er nicht dagelassen.
-> 명함은 안 남겼어요.
+**VERWALTER:** Allein, zu Fuß, Anfang sechzig. Teure Uhr, saubere Schuhe. Eine Visitenkarte hat er nicht dagelassen.
+> 혼자, 걸어서, 육십 초반. 비싼 시계에 깨끗한 신발이요. 명함은 안 남겼어요.
 
 **HANNA:** Die Beschreibung passt, danke. Wie lange steht das Reisebüro schon leer?
 > 설명이 맞아요, 고맙습니다. 여행사는 얼마나 비어 있었나요?
@@ -203,8 +191,8 @@
 **MARCHETTI:** Dann rufen Sie die Staatsanwaltschaft an. Sie folgten ja nur dem Beschluss.
 > 그럼 검찰에 연락하세요. 당신은 결정을 따랐을 뿐이니까요.
 
-**HANNA:** Das glauben viele, ja. Können wir jetzt zum Tor?
-> 많은 사람이 그렇게 믿죠. 이제 문으로 가도 될까요?
+**HANNA:** Danke, das klärt es. Können wir jetzt zum Tor?
+> 고맙습니다, 정리됐네요. 이제 문으로 가도 될까요?
 
 **VERWALTER:** Klar, aber eine Bedingung: Ich will als Helfer in die Akten.
 > 기꺼이요, 조건이 하나 있어요. 도운 사람으로 기록에 올라가고 싶어요.
@@ -232,10 +220,10 @@
 **MARCHETTI:** Gefahr: Licht aus, du rufst laut.
 > 위험: 불이 꺼지고 네가 크게 외쳐.
 
-**MARCHETTI:** Mehr Zeit: Schal also zweimal über die Schulter.
+**MARCHETTI:** Mehr Zeit: Schal zweimal über die Schulter.
 > 시간 더 필요: 스카프를 어깨 위로 두 번.
 
-**HANNA:** Dazu brauchen wir halt ein Codewort.
+**HANNA:** Dazu brauchen wir noch ein Codewort.
 > 거기에 전화용 암호 문구도 필요해.
 
 **MARCHETTI:** Na, wie wäre es mit der Santa Lucia, dem Bild an Reuss' Wand?
@@ -251,22 +239,19 @@
 > 십 분 뒤에 전화할게, 그게 확인 시간이야. 안 받으면 순찰차가 가.
 
 **YUSUF:** Rückenwind ist das schönste Codewort.
-> 순풍은 제일 예쁜 암호야.
+> 순풍은 제일 예쁜 암호예요.
 
 **YUSUF:** Meldet euch alle fünf Minuten kurz, auch wenn nichts ist. Sonst werde ich halt nervös.
-> 아무 일 없어도 오 분마다 짧게 보고해 줘. 안 그러면 불안해져.
+> 아무 일 없어도 오 분마다 짧게 보고해 주세요. 안 그러면 불안해져요.
 
 **HANNA:** Wir melden uns, klar.
 > 보고할게, 그럼.
 
-**YUSUF:** Kurzer Funktest, klar, bevor es knackt.
+**YUSUF:** Kurzer Funktest, bevor es knackt.
 > 지직거리기 전에 짧은 무전 테스트.
 
-**HANNA:** Hier Hanna. Ich höre dich klar und deutlich, Yusuf.
-> 한나야. 유수프, 또렷하게 들려.
-
-**HANNA:** Vor dem Tor: eine Riesenpfütze.
-> 문 앞에 거대한 물웅덩이가 있어.
+**HANNA:** Hier Hanna. Ich höre dich klar und deutlich, Yusuf. Vor dem Tor: eine Riesenpfütze.
+> 한나야. 유수프, 또렷하게 들려. 문 앞에 거대한 물웅덩이가 있어.
 
 **HANNA:** Also los. Erst Fotos von Kette und Schloss.
 > 그럼 시작하자. 먼저 사슬과 자물쇠 사진.
@@ -283,7 +268,7 @@
 > 소금과 낡은 가죽 냄새, 안쪽에 궤가 있어.
 
 **YUSUF:** Hat die Truhe denn ein Schloss?
-> 궤에 자물쇠가 있어?
+> 궤에 자물쇠가 있어요?
 
 **HANNA:** Ja, ein Vorhängeschloss mit kleinem Anker.
 > 닻이 새겨진 맹꽁이 자물쇠야.
@@ -304,7 +289,7 @@
 > 맨 위에 밀랍 천에 싼 꾸러미.
 
 **YUSUF:** Ach, Wachstuch, klassisch. Päckchen zuerst separat sichern.
-> 아, 밀랍 천, 전형적이네. 꾸러미부터 따로 보관해.
+> 아, 밀랍 천, 전형적이네요. 꾸러미부터 따로 보관하세요.
 
 **HANNA:** Genau. Ich löse das Tuch vorsichtig.
 > 맞아. 천을 조심스럽게 풀게.
@@ -313,7 +298,7 @@
 > 그 밑에 얇은 책, «선로 장부, 7~9쪽».
 
 **YUSUF:** Der Raum ist übrigens erstaunlich trocken.
-> 그런데 창고가 놀랍도록 건조해.
+> 그런데 창고가 놀랍도록 건조해요.
 
 **HANNA:** Ein Messgerät läuft noch. Jemand hat den Raum gepflegt.
 > 측정기가 아직 돌아가. 누가 이 창고를 관리해 왔어.
@@ -325,25 +310,22 @@
 > 적을게. 두 번째 출입 경로의 단서일 뿐, 특정인 주장은 아님.
 
 **YUSUF:** Ich frage mal die Hafenverwaltung.
-> 항만 관리국에 한번 물어볼게.
+> 항만 관리국에 한번 물어볼게요.
 
-**HANNA:** Unter dem Buch liegen doch auch Fotos.
-> 책 밑에 사진도 있어.
-
-**HANNA:** Männer auf einem Kai, Frauen mit Koffern, ein Kind mit Teddy.
-> 부두의 남자들, 가방 든 여자들, 곰 인형 든 아이.
+**HANNA:** Unter dem Buch liegen doch auch Fotos. Männer auf einem Kai, Frauen mit Koffern, ein Kind mit Teddy.
+> 책 밑에 사진도 있어. 부두의 남자들, 가방 든 여자들, 곰 인형 든 아이.
 
 **HANNA:** Nur Daten, keine Namen.
 > 날짜만 있고 이름은 없어.
 
 **YUSUF:** Mir reichen Daten, ich gleiche ab.
-> 날짜면 충분해, 대조할게.
+> 날짜면 충분해요, 대조할게요.
 
-**HANNA:** Klar, mache ich. Das Kind mit dem Teddy schaut direkt in die Kamera und lächelt nicht.
-> 알겠어. 곰 인형 든 아이가 카메라를 똑바로 보고 웃지 않아.
+**HANNA:** Gut, danke. Das Kind mit dem Teddy schaut direkt in die Kamera und lächelt nicht.
+> 고마워. 곰 인형 든 아이가 카메라를 똑바로 보고 웃지 않아.
 
-**MARCHETTI:** Darum verlieren wir keine Seite. Die Fotos führe ich separat im Protokoll.
-> 그래서 한 쪽도 잃으면 안 돼. 사진은 조서에 별도로 올릴게.
+**MARCHETTI:** Wir verlieren keine Seite. Die Fotos führe ich separat im Protokoll.
+> 한 쪽도 잃으면 안 돼. 사진은 조서에 별도로 올릴게.
 
 **HANNA:** Gut. Das Buch kommt zuletzt in den Beutel. Sieben, acht, neun. Kein Blatt fehlt.
 > 좋아. 책은 마지막에 봉투에 넣을게. 칠, 팔, 구. 빠진 장은 없어.
@@ -352,13 +334,13 @@
 > 그럼 마지막 세 장이 있네. 하지만 조심해, 한나. 골목 끝에 누가 서 있어.
 
 **YUSUF:** Grauer Mantel, Aktentasche, Blick auf euer Tor.
-> 회색 외투, 서류 가방, 너희 문을 보고 있어.
+> 회색 외투, 서류 가방, 두 분 문을 보고 있어요.
 
-**YUSUF:** Das ist Hasselbach, ganz klar. Ich bin zu fünfundneunzig Prozent sicher.
-> 하셀바흐야. 구십오 퍼센트 확신해.
+**YUSUF:** Das ist wohl Hasselbach. Ich bin zu fünfundneunzig Prozent sicher.
+> 아마 하셀바흐예요. 구십오 퍼센트 확신해요.
 
-**HANNA:** Ich schiebe den Schal einmal: Vorsicht, noch keine Gefahr.
-> 스카프를 한 번 넘길게. 주의야, 아직 위험은 아냐.
+**HANNA:** Ich schiebe den Schal zweimal: Ich brauche mehr Zeit, noch keine Gefahr.
+> 스카프를 두 번 넘길게. 시간이 더 필요해, 아직 위험은 아냐.
 
 **HANNA:** Giulio, bleib mal an der Tür. Ich fotografiere die Blätter und versiegele den Beweisbeutel.
 > 줄리오, 문에 있어. 낱장을 찍고 증거 봉투를 봉인할게.
@@ -374,11 +356,8 @@
 **HASSELBACH:** Ich komme als Stiftungsrat, um den Raum zu prüfen. Jemand war schon vor mir hier.
 > 재단 이사로 창고를 확인하러 왔는데, 누가 먼저 다녀갔군요.
 
-**MARCHETTI:** Dieser Raum unterliegt einem Beschluss zur Beweissicherung.
-> 이 창고는 증거 보전 결정 대상입니다.
-
-**MARCHETTI:** Sie dürfen eben nicht hinein. Bitte einen Schritt zurück.
-> 들어가실 수 없습니다. 한 걸음 물러나 주세요.
+**MARCHETTI:** Dieser Raum unterliegt einem Beschluss zur Beweissicherung. Sie dürfen nicht hinein. Bitte einen Schritt zurück.
+> 이 창고는 증거 보전 결정 대상입니다. 들어가실 수 없습니다. 한 걸음 물러나 주세요.
 
 **HASSELBACH:** Gut, den Beschluss bitte, mit Beglaubigung.
 > 결정문을 제시해 주세요, 인증 사본으로.
@@ -425,7 +404,7 @@
 **HANNA:** Beweismittel zu vernichten ist in beiden Ländern strafbar. Dann sind Sie Beschuldigter.
 > 증거 인멸은 양국 모두에서 처벌돼요. 그러면 피의자가 되고요.
 
-**MARCHETTI:** Für uns ist es eben ein Beweismittel.
+**MARCHETTI:** Für uns ist es ein Beweismittel.
 > 저희에겐 증거물입니다.
 
 **MARCHETTI:** Ich notiere, dass Sie am Tor waren und auf Anordnung gegangen sind.
@@ -438,21 +417,18 @@
 > 변호사님께 드릴 검찰청 주소예요.
 
 **YUSUF:** Er geht Richtung Via Gramsci und telefoniert schon.
-> 비아 그람시 쪽으로 가면서 벌써 전화해.
+> 비아 그람시 쪽으로 가면서 벌써 전화해요.
 
 ## Szene 6 — Die Beweismittel sichern · 증거 보전
 
-**MARCHETTI:** Er ist weg, kommt aber ja in einer Stunde mit Anwalt wieder.
-> 그는 갔지만 한 시간 안에 변호사와 돌아올 거야.
-
-**MARCHETTI:** Er beantragt einen Nachtragsliquidator und vertritt stur seine Rechtsauffassung.
-> 그는 추가 청산인을 신청하고 끝까지 자기 법적 견해를 고집하겠지.
+**MARCHETTI:** Er ist weg, kommt aber vermutlich mit Anwalt wieder. Er beantragt einen Nachtragsliquidator und vertritt stur seine Rechtsauffassung.
+> 그는 갔지만 아마 변호사와 돌아올 거야. 그는 추가 청산인을 신청하고 끝까지 자기 법적 견해를 고집하겠지.
 
 **MARCHETTI:** Wie viele Blätter denn noch?
 > 아직 몇 장이나 남았어?
 
-**HANNA:** In der Truhe liegen noch zwei Stapel Rechnungen und Quittungen. Etwa dreihundert Blatt.
-> 궤에 청구서와 영수증 더미가 둘 더 있어. 대략 삼백 장이야.
+**HANNA:** In der Truhe liegen noch drei Stapel Rechnungen und Quittungen. Etwa dreihundert Blatt.
+> 궤에 청구서와 영수증 더미가 셋 더 있어. 대략 삼백 장이야.
 
 **HANNA:** Ich fotografiere die Truhe von oben und beschrifte die Stapel.
 > 궤를 위에서 찍고 더미에 이름표를 붙일게.
@@ -460,17 +436,14 @@
 **MARCHETTI:** Ich rufe mal die Spurensicherung.
 > 감식팀을 부를게.
 
-**MARCHETTI:** Ich notiere: Eintritt zehn Uhr vierzig, Fund des Linienbuchs.
-> 적을게. 입장 열 시 사십 분, 선로 장부 발견.
-
-**MARCHETTI:** Hasselbach kam um zehn Uhr fünfzig und ging um elf Uhr zehn.
-> 하셀바흐는 열 시 오십 분에 왔고 열한 시 십 분에 떠났어.
+**MARCHETTI:** Ich notiere: Eintritt zehn Uhr vierzig, Fund des Linienbuchs. Hasselbach kam um zehn Uhr fünfzig und ging um elf Uhr zehn.
+> 적을게. 입장 열 시 사십 분, 선로 장부 발견. 하셀바흐는 열 시 오십 분에 왔고 열한 시 십 분에 떠났어.
 
 **HANNA:** Ich berührte das Buch erst nach den Fotos.
 > 사진을 찍은 뒤에야 책을 만졌어.
 
-**MARCHETTI:** Als Gegenleistung lade ich dich doch auf einen Espresso ein.
-> 대가로 에스프레소 한 잔 살게.
+**MARCHETTI:** Sauber. Als Gegenleistung lade ich dich nachher auf einen Espresso ein.
+> 깔끔해. 그 보답으로 이따 에스프레소 살게.
 
 **HANNA:** Gut, Gegenleistung angenommen, sobald die Wache steht.
 > 대가는 받을게, 경비가 서면.
@@ -478,26 +451,20 @@
 **MARCHETTI:** Wer fährt den Beutel, wer unterschreibt?
 > 누가 봉투를 옮기고 누가 서명해?
 
-**HANNA:** Du übergibst, ich unterschreibe als Zeugin.
-> 네가 인계하고 나는 입회인으로 서명해.
+**HANNA:** Du übergibst, ich unterschreibe als Zeugin. Zwei Unterschriften im Labor, so halten wir die Beweiskette lückenlos.
+> 네가 인계하고 나는 입회인으로 서명해. 실험실엔 서명 두 개, 그래야 증거 연쇄를 빈틈없이 유지할 수 있어.
 
-**HANNA:** Zwei Unterschriften im Labor. So hält die Beweiskette lückenlos.
-> 실험실엔 서명 두 개. 그래야 증거 연쇄가 빈틈없이 유지돼.
+**HANNA:** Yusuf, was sagt denn Hasselbachs Telefon?
+> 유수프, 하셀바흐 전화는 뭐래?
 
-**HANNA:** Einverstanden. Yusuf, was sagt denn Hasselbachs Telefon?
-> 동의해. 유수프, 하셀바흐 전화는 뭐래?
-
-**YUSUF:** Mailand, eine Kanzlei, und die Schweiz.
-> 밀라노의 법무법인, 그리고 스위스.
-
-**YUSUF:** Mehr darf ich ohne Anordnung nicht abrufen. Den Kanzleinamen kenne ich aber schon.
-> 명령 없이는 더 조회 못 해. 하지만 사무실 이름은 이미 알아.
+**YUSUF:** Mailand, eine Kanzlei, und die Schweiz. Mehr darf ich ohne Anordnung nicht abrufen. Den Kanzleinamen kenne ich aber schon.
+> 밀라노의 법무법인, 그리고 스위스요. 명령 없이는 더 조회 못 해요. 하지만 사무실 이름은 이미 알아요.
 
 **HANNA:** Dann schließt sich der Kreis. Die Kanzlei besucht Reuss, Hasselbach besucht den Lagerraum, beide auf Anweisung derselben Stelle.
 > 그럼 고리가 닫히네. 법무법인은 로이스를, 하셀바흐는 창고를 찾아갔고, 둘 다 같은 곳의 지시야.
 
 **HANNA:** Judith nimmt das ins Rechtshilfeersuchen auf.
-> 유디트가 사법공조 요청서에 넣게 하자.
+> 유디트가 사법공조 요청서에 넣을 거야.
 
 **MARCHETTI:** Den Mietvertrag in Kopie habe ich übrigens dabei.
 > 그런데 임대 계약서 사본은 내가 갖고 있어.
@@ -507,17 +474,14 @@
 **MARCHETTI:** Zwei Espressi und eine Focaccia mit Rosmarin, geteilt, bitte.
 > 에스프레소 두 잔과 로즈마리 포카치아 하나를 나눠서 주세요.
 
-**HANNA:** Die Focaccia riecht herrlich, ja.
+**HANNA:** Die Focaccia riecht herrlich.
 > 포카치아 냄새가 정말 좋다.
 
 **HANNA:** Erzähl mir mal etwas Banales, Giulio.
 > 평범한 얘기 좀 해 줘, 줄리오.
 
-**MARCHETTI:** Dann erzähle ich von meiner Mutter. Sie ruft sonntags an.
-> 그럼 어머니 얘기를 할게. 일요일마다 전화하셔.
-
-**MARCHETTI:** Sie fragt, ob ich endlich eine Frau habe, die mich zähmt.
-> 날 길들여 줄 여자가 생겼냐고 물으셔.
+**MARCHETTI:** Dann erzähle ich von meiner Mutter. Sie ruft sonntags an. Sie fragt, ob ich endlich eine Frau habe, die mich zähmt.
+> 그럼 어머니 얘기를 할게. 일요일마다 전화하셔. 날 길들여 줄 여자가 생겼냐고 물으셔.
 
 **HANNA:** Und was sagt sie denn dazu?
 > 그러면 뭐라셔?
@@ -537,8 +501,8 @@
 **HANNA:** Mein Beruf ist ja normal, nur die Kunden nicht.
 > 내 직업은 평범한데 고객만 특이해.
 
-**HANNA:** Hoffentlich hält er uns für Touristen. Mit Beweisbeutel unterm Arm klappt das kaum.
-> 관광객으로 봐 주면 좋겠다. 팔 밑에 증거 봉투가 있으면 어렵겠지만.
+**HANNA:** Hoffentlich hält uns der Barmann für Touristen. Mit Beweisbeutel unterm Arm klappt das kaum.
+> 바텐더가 우리를 관광객으로 봐 주면 좋겠다. 팔 밑에 증거 봉투가 있으면 어렵겠지만.
 
 **HANNA:** Wie spät ist es eigentlich?
 > 몇 시야?
@@ -567,15 +531,15 @@
 > 첫 장은 번호 칠, 모서리에 닻, 그 밑에 이름과 날짜.
 
 **YUSUF:** Ich gleiche das Bild mit den Seiten eins bis sechs ab.
-> 이미지를 1~6쪽과 대조할게.
+> 이미지를 1~6쪽과 대조할게요.
 
 **YUSUF:** Dieselbe Handschrift, dieselbe Tinte, dasselbe Raster. Eine Fälschung wäre sehr gründlich.
-> 같은 필체, 잉크, 괘선이야. 위조라면 아주 치밀했겠어.
+> 같은 필체, 잉크, 괘선이에요. 위조라면 아주 치밀했겠어요.
 
 **HANNA:** Blatt acht: Schiffsnamen, Abfahrtsdaten, Passagierzahlen.
 > 8쪽엔 배 이름, 출항일, 승객 수가 있어.
 
-**HANNA:** Blatt neun ist eben ein Kassenbuch: «Spenden» rein, «Reisekosten» raus.
+**HANNA:** Blatt neun ist dagegen ein Kassenbuch: «Spenden» rein, «Reisekosten» raus.
 > 9쪽은 출납부야. «기부»가 들어오고 «여행 비용»이 나가.
 
 **MARCHETTI:** Das passt genau zu Reuss. Gold und Kunst wurden als Geschäft verbucht.
@@ -594,16 +558,16 @@
 > 그 길은 너희가 이미 따라갔지.
 
 **HANNA:** Also schließt sich der Bogen: Buenos Aires, Asunción, Lima, hier.
-> 그럼 호가 이어졌네. 부에노스아이레스, 아순시온, 리마, 여기.
+> 그럼 이 흐름이 한 바퀴 돌았네. 부에노스아이레스, 아순시온, 리마, 여기.
 
 **MARCHETTI:** Triumph kommt selten, wenn man Namen liest. Ich spüre vor allem, dass wir den Menschen auf diesen Seiten etwas schulden.
-> 이름을 읽을 땐 승리감이 잘 안 와. 나도 이 쪽들의 사람들에게 빚을 졌다는 느낌이 먼저 들어.
+> 이름을 읽을 땐 승리감이 잘 안 와. 우리가 이 쪽들의 사람들에게 빚을 졌다는 느낌이 먼저 들어.
 
 **HANNA:** Also machen wir es richtig: erst dokumentieren, dann Schlüsse ziehen.
 > 그럼 제대로 하자. 먼저 기록하고 결론은 나중에.
 
 **YUSUF:** Elf von vierzehn Kürzeln auf Blatt neun passen zu Miriams Lücken.
-> 9쪽 약어 열네 개 중 열한 개가 미리암의 공백과 맞아.
+> 9쪽 약어 열네 개 중 열한 개가 미리암의 공백과 맞아요.
 
 **HANNA:** Das sage ich ihr schon persönlich.
 > 그건 내가 직접 말할 거야.
@@ -615,7 +579,7 @@
 > 한나, 내 말 들려? 유수프의 메시지를 읽었어.
 
 **HANNA:** Ja, Konrad. Wir haben das Linienbuch, Blatt sieben bis neun, vollständig.
-> 응, 콘라트. 선로 장부 7~9쪽을 온전히 확보했어요.
+> 네, 콘라트. 선로 장부 7~9쪽을 온전히 확보했어요.
 
 **HANNA:** Die Beweiskette ist lückenlos. Ich begreife es noch gar nicht, ehrlich.
 > 증거 연쇄는 빈틈없어요. 아직 실감이 안 나요.
@@ -626,11 +590,8 @@
 **KONRAD:** Aber jetzt reicht es. Bring das Buch nach Berlin und komm zurück.
 > 하지만 이제 충분해. 책을 베를린으로 가져오고 돌아와.
 
-**HANNA:** Klar, sobald ich das Buch übergeben habe. Vorher will ich morgen früh zu Reuss.
-> 책을 넘기는 대로요. 그 전에 내일 아침 로이스 씨에게 가고 싶어요.
-
-**HANNA:** Er hat etwas über meine Familie angedeutet.
-> 그가 제 가족에 대해 뭔가 내비쳤어요.
+**HANNA:** Klar, sobald ich das Buch übergeben habe. Vorher will ich morgen früh zu Reuss. Er hat etwas über meine Familie angedeutet.
+> 책을 넘기는 대로요. 그 전에 내일 아침 로이스 씨에게 가고 싶어요. 그가 제 가족에 대해 뭔가 내비쳤어요.
 
 **KONRAD:** Deine Familie? Ach, ein privater Umweg.
 > 네 가족? 아, 사적인 우회로네.
@@ -649,17 +610,14 @@
 **MARCHETTI:** Ich rufe Frau Maier in Berlin an. Sie soll die Fundumstände schildern.
 > 베를린의 마이어 씨에게 전화할게. 발견 경위를 설명해야 해.
 
-**HANNA:** Gut, aber nichts über das Siegel mit dem Adler, bevor ich es verstehe.
-> 하지만 내가 이해하기 전엔 독수리 도장 얘기는 하지 마.
-
-**HANNA:** Judith würde es gleich in den Antrag schreiben.
-> 유디트가 바로 신청서에 쓸 거야.
+**HANNA:** Gut, aber sag ihr noch nichts Voreiliges, bevor ich die letzte Seite gesehen habe. Judith würde jede Vermutung gleich in den Antrag schreiben.
+> 좋아, 하지만 내가 마지막 쪽을 보기 전엔 성급한 얘기는 하지 마. 유디트는 추측도 바로 신청서에 쓸 거야.
 
 **YUSUF:** Scan fertig, auch mit UV-Aufnahmen.
-> 스캔 끝, 자외선 사진도 있어.
+> 스캔 끝, 자외선 사진도 있어요.
 
 **YUSUF:** Mit den sechs anderen Blättern verglichen: Die Nummern laufen lückenlos von eins bis neun.
-> 다른 여섯 장과 대조했어. 번호가 일부터 구까지 빠짐없이 이어져. 전체 한 벌이야.
+> 다른 여섯 장과 대조했어요. 번호가 일부터 구까지 빠짐없이 이어져요.
 
 **HANNA:** Gut, danke, Yusuf. Ich sehe mir die letzte Seite mit der Lupe an.
 > 고마워, 유수프. 마지막 쪽을 확대경으로 볼게.
@@ -670,20 +628,14 @@
 **MARCHETTI:** Ein Adler? Doch kein italienisches Siegel.
 > 독수리? 이탈리아 인장이 아니야.
 
-**HANNA:** «Standesamt Berlin-Mitte der Hauptstadt der DDR.»
-> «동독 수도 베를린 미테 호적청.»
-
-**HANNA:** Darunter: siebter Mai neunzehnhundertfünfundfünfzig, Registernummer.
-> 그 밑에 1955년 5월 7일, 등록 번호.
-
-**HANNA:** Das ist ein Stempel des Standesamts, nicht der Kirche und nicht des Hilfswerks.
-> 교회도 구호 단체도 아니고 호적청의 도장이야.
+**HANNA:** «Standesamt Berlin-Mitte der Hauptstadt der DDR.» Darunter: siebter Mai neunzehnhundertfünfundfünfzig, Registernummer. Das ist ein Stempel des Standesamts, nicht der Kirche und nicht des Hilfswerks.
+> «동독 수도 베를린 미테 호적청.» 그 밑에 1955년 5월 7일, 등록 번호. 교회도 구호 단체도 아니고 호적청의 도장이야.
 
 **YUSUF:** Das kann doch nicht sein! Ein Stempel aus Ost-Berlin?
-> 말도 안 돼! 동베를린 도장이라고?
+> 말도 안 돼요! 동베를린 도장이라고요?
 
 **YUSUF:** Entweder später beschriftet, oder wir hatten die Verbindung nicht auf dem Schirm.
-> 나중에 덧썼거나, 우리가 염두에 두지 못한 연결이 있었다는 거지.
+> 나중에 덧썼거나, 우리가 염두에 두지 못한 연결이 있었다는 거죠.
 
 **HANNA:** Daneben steht eine Beglaubigung, darunter «K.-H. W.».
 > 그 옆에 인증 문구가 있고 그 밑에 «K.-H. W.»가 있어.
@@ -691,11 +643,8 @@
 **MARCHETTI:** Hanna, alles in Ordnung? Sag mal, ist die Santa Lucia pünktlich?
 > 한나, 괜찮아? 산타 루치아호는 제시간에 와?
 
-**HANNA:** Nur mit Verspätung. Ernsthaft, Giulio.
-> 늦게만 와. 진지해, 줄리오.
-
-**HANNA:** Ich muss die Buchstaben mal mit einer Akte vergleichen.
-> 이 글자들을 서류와 대조해야 해.
+**HANNA:** Nur mit Verspätung, aber keine Gefahr, Giulio. Ich bin nur sprachlos. Ich muss die Buchstaben mal mit einer Akte vergleichen.
+> 늦게만 와. 위험은 아니야, 줄리오. 그냥 말문이 막혔어. 이 글자들을 서류와 대조해야 해.
 
 **HANNA:** Yusuf, speise Initialen und Stempel in die Berliner Archive ein.
 > 유수프, 머리글자와 도장을 베를린 기록 보관소에 넣어 줘.
@@ -710,10 +659,10 @@
 > 인증은 소유도 가해도 아니야. 그렇게 주장하는 건 불성실해.
 
 **YUSUF:** Ich schicke die Anfrage an Ines, sie kennt dort die Findmittel.
-> 이네스에게 요청을 보낼게, 거기 검색 도구를 잘 알아.
+> 이네스에게 요청을 보낼게요, 거기 검색 도구를 잘 알아요.
 
 **YUSUF:** Aber sag: Weißt du schon, wer das ist?
-> 그런데 말해 봐. 그게 누군지 벌써 알겠어?
+> 그런데 말해 봐요. 그게 누군지 벌써 알겠어요?
 
 **HANNA:** Ich habe eine Ahnung, die ich nicht aussprechen will, bevor sie überprüft ist.
 > 확인되기 전엔 말하고 싶지 않은 예감이 있어.
@@ -722,7 +671,7 @@
 > 그러니 콘라트에겐 아직 말하지 마.
 
 **YUSUF:** Ines braucht bis morgen Mittag.
-> 이네스는 내일 정오까지 걸린대.
+> 이네스는 내일 정오까지 걸린대요.
 
 **HANNA:** Sag ihr also nur: «Beamte des Standesamts Berlin-Mitte, Mai neunzehnhundertfünfundfünfzig, Initialen K.-H. W.»
 > 이렇게만 전해. «1955년 5월 베를린 미테 호적청 공무원, 머리글자 K.-H. W.»
@@ -731,7 +680,7 @@
 > 나머지는 내일 쓸게.
 
 **YUSUF:** Mache ich. Du bist doch nicht allein.
-> 그렇게 할게. 너는 혼자가 아니야.
+> 그렇게 할게요. 혼자가 아니에요.
 
 **MARCHETTI:** Ich fahre dich morgen um acht, ohne Fragen. Die Focaccia bringe ich mit.
 > 내일 여덟 시에 질문 없이 데려다줄게. 포카치아도 가져갈게.

@@ -25,7 +25,7 @@
 > 직접 나와 주셔서 감사합니다.
 
 **MARCHETTI:** Willkommen in Genua. Nach dem Flug aus Lima brauchen Sie wohl eher ein Bett als eine Begrüßung.
-> 제노바에 오신 걸 환영합니다. 리마에서 오신 비행 뒤라면 인사보다 침대가 더 필요하시겠죠.
+> 제노바에 오신 걸 환영합니다. 리마에서 날아오셨으니 인사보다 침대가 더 필요하시겠죠.
 
 **HANNA:** Ein Bett kommt ja später. Zuerst möchte ich wissen, wie weit Ihre Kollegen mit der Anfrage sind.
 > 침대는 나중이에요. 먼저 동료분들이 요청을 어디까지 처리했는지 알고 싶습니다.
@@ -60,8 +60,8 @@
 **HANNA:** Sie sind gut informiert. Drei Blätter eines Dokuments, das ich Linienbuch nenne.
 > 정보가 빠르시군요. 제가 «선로 장부»라고 부르는 문서의 낱장 세 장이에요.
 
-**MARCHETTI:** Aha, und das dritte?
-> 아하, 그럼 세 번째는요?
+**MARCHETTI:** Aha, und davon ist nichts mehr da?
+> 아하, 그럼 남은 건 하나도 없나요?
 
 **HANNA:** Eine Kopie ist gerettet, zum Glück.
 > 다행히 사본은 건졌어요.
@@ -110,11 +110,8 @@
 **HANNA:** Ein Stempel mit Kreuz als Universalschlüssel? Das klingt doch fast zu einfach. Hat später jemand das Schreiben auf Echtheit geprüft?
 > 십자가 도장이 만능열쇠라니, 너무 간단하게 들리네요. 나중에 누가 그 서한의 진위를 확인했나요?
 
-**MARCHETTI:** Nicht dass ich wüsste. Das Schreiben war echt, und das war das Perfide.
-> 제가 아는 한 없습니다. 서한은 진짜였고, 그게 교활한 점이었죠.
-
-**MARCHETTI:** Es bestätigte nur, dass das Hilfswerk existiert, nicht, wen es begleitete.
-> 구호회가 존재한다는 것만 확인해 줬지, 누구를 데려가는지는 아니었으니까요.
+**MARCHETTI:** Nicht dass ich wüsste. Das Schreiben war echt, und das war das Perfide. Es bestätigte nur, dass das Hilfswerk existiert, nicht, wen es begleitete.
+> 제가 아는 한 없습니다. 서한은 진짜였고, 그게 교활한 점이었죠. 구호회가 존재한다는 것만 확인해 줬지, 누구를 데려가는지는 아니었으니까요.
 
 **HANNA:** Ein Schreiben allein macht doch noch keinen Reisepass. Wer hat die Ausweise ausgestellt?
 > 하지만 추천서만으로 여권이 되진 않죠. 신분증은 누가 발급했나요?
@@ -164,16 +161,13 @@
 **HANNA:** Das ist genau der Treffer, auf den ich gehofft habe. Wie heißt die Firma, und wo hatte sie ihr Büro?
 > 제가 바라던 적중이에요. 회사 이름이 뭐고 사무실은 어디였죠?
 
-**MARCHETTI:** Spedizioni Ravano, in einem Haus an der Via Gramsci, gegenüber den Hafenarkaden.
-> 스페디치오니 라바노, 그라시 거리의 건물이고 항구 아케이드 맞은편입니다.
-
-**MARCHETTI:** Die Firma wurde Anfang der Sechzigerjahre aufgelöst, das Gebäude steht aber noch.
-> 회사는 육십 년대 초에 해산됐지만 건물은 아직 서 있어요.
+**MARCHETTI:** Spedizioni Ravano, in einem Haus an der Via Gramsci, gegenüber den Hafenarkaden. Die Firma wurde Anfang der Sechzigerjahre aufgelöst, das Gebäude steht aber noch.
+> 스페디치오니 라바노, 그라시 거리의 건물이고 항구 아케이드 맞은편입니다. 회사는 육십 년대 초에 해산됐지만 건물은 아직 서 있어요.
 
 ## Szene 3 — Questura, Videokonferenzraum · 같은 날 오전, 화상 통화
 
-**YUSUF:** Guten Morgen, oder bei dir wohl eher schon Mittag. Hanna, du siehst aus, als hättest du zwei Kontinente und eine Bordmahlzeit überlebt.
-> 좋은 아침, 아니 너한테는 거의 점심이겠네. 한나, 두 대륙과 기내식을 견뎌 낸 얼굴이야.
+**YUSUF:** Guten Morgen, Hanna. Du siehst aus, als hättest du zwei Kontinente und eine Bordmahlzeit überlebt.
+> 좋은 아침, 한나. 두 대륙과 기내식을 견뎌 낸 얼굴이야.
 
 **HANNA:** Genau so fühle ich mich auch.
 > 정확히 그런 기분이야.
@@ -196,23 +190,17 @@
 **YUSUF:** Das namenlose Bild aus Buenos Aires. Ich lege es neben drei Archivaufnahmen aus den Jahren 1948 bis 1951.
 > 부에노스아이레스의 이름 없는 사진 말이야. 1948~1951년 보관 사진 세 장 옆에 놓을게.
 
-**HANNA:** Klar, ich schicke es dir jetzt. Man sieht eine Gruppe vor einer Mauer, dahinter einen Kran.
-> 지금 보낼게. 담벼락 앞에 사람들이 있고, 뒤에 기중기가 하나 있어.
+**HANNA:** Man sieht eine Gruppe vor einer Mauer, dahinter einen Kran.
+> 담벼락 앞에 사람들이 있고, 뒤에 기중기가 하나 있어.
 
 **HANNA:** Oben rechts ein Turm, breites Dach.
 > 오른쪽 위에 넓은 지붕의 탑이 있어.
 
-**YUSUF:** Hab es. Der Turm ist interessant, er wirkt wie ein Glockenturm, kein Fabrikschornstein.
-> 받았어. 탑이 흥미로워. 공장 굴뚝이 아니라 종탑 같아.
+**YUSUF:** Hab es. Der Turm ist interessant, er wirkt wie ein Glockenturm, kein Fabrikschornstein. Gibt es denn am Alten Hafen eine Kirche mit so einem Dach?
+> 받았어. 탑이 흥미로워. 공장 굴뚝이 아니라 종탑 같아. 구항구에 이런 지붕의 교회가 있나요?
 
-**YUSUF:** Gibt es denn am Alten Hafen eine Kirche mit so einem Dach?
-> 구항구에 이런 지붕의 교회가 있나요?
-
-**MARCHETTI:** Zeigen Sie die Vergrößerung noch einmal. Ja, das ist San Marco al Molo.
-> 확대한 걸 다시 보여 주세요. 네, 산 마르코 알 몰로입니다.
-
-**MARCHETTI:** Der Turm ist nicht mehr vollständig, aber das flache Zeltdach erkennt man sofort.
-> 탑이 온전하진 않지만 납작한 천막 지붕은 바로 알아봅니다.
+**MARCHETTI:** Zeigen Sie die Vergrößerung noch einmal. Ja, das ist San Marco al Molo. Der Turm ist nicht mehr vollständig, aber das flache Zeltdach erkennt man sofort.
+> 확대한 걸 다시 보여 주세요. 네, 산 마르코 알 몰로입니다. 탑이 온전하진 않지만 납작한 천막 지붕은 바로 알아봅니다.
 
 **YUSUF:** Wunderbar, ein fester Punkt!
 > 훌륭해요, 기준점이네요!
@@ -227,7 +215,7 @@
 > 마음에 들어요. 옛 도면의 탑 높이와 사진 속 각도로 계산할게요.
 
 **YUSUF:** Ich gebe einen Fehlerbereich an.
-> 오차 범위로 알려 줄게.
+> 오차 범위도 같이 알려 드릴게요.
 
 **HANNA:** Und der Kran? Gehörte er zur Spedition, hätten wir einen zweiten Beweis.
 > 뒤의 기중기는? 운송사 것이면 두 번째 근거가 생기는데.
@@ -244,8 +232,8 @@
 **MARCHETTI:** Das reicht für meinen zweiten Cappuccino.
 > 제 두 번째 카푸치노에 딱 맞네요.
 
-**MARCHETTI:** Ich hole Ihnen auch einen.
-> 베커 씨 것도 가져올게요.
+**MARCHETTI:** Ich hole Ihnen auch einen Kaffee.
+> 베커 씨께도 커피 한 잔 가져다 드릴게요.
 
 **HANNA:** Ich nehme ihn schwarz und ohne Zucker. Yusuf, dokumentiere bitte jeden Schritt deiner Methode, mit Quelle und Datum.
 > 블랙에 설탕 없이 할게요. 유수프, 네 방법의 모든 단계를 출처와 날짜까지 기록해 줘.
@@ -254,7 +242,7 @@
 > 나중에 법정에 가면 사진이 어디서 왔는지 내가 해명하고 싶지 않아.
 
 **YUSUF:** Schon dabei. Quellenangabe, Abrufdatum und Prüfsumme, du kennst mich doch. Ich bin der einzige Mensch, der Metadaten liebt.
-> 벌써 하고 있어. 출처, 열람 날짜, 해시값까지. 나 알잖아. 메타데이터를 사랑하는 유일한 인간이라고.
+> 벌써 하고 있어. 출처, 열람 날짜, 체크섬까지. 나 알잖아. 메타데이터를 사랑하는 유일한 인간이라고.
 
 ## Szene 4 — Bar am Porto Antico · 구항구 바, 늦은 오전
 
@@ -264,7 +252,7 @@
 **BARISTA:** Ich spreche ein bisschen Deutsch, meine Frau kommt aus Stuttgart.
 > 저 독일어 조금 해요. 아내가 슈투트가르트 출신이거든요.
 
-**HANNA:** Guten Tag. Einen doppelten Espresso, bitte, und dazu halt ein Stück Focaccia. Ist die mit Zwiebeln oder nur mit Salz und Öl?
+**HANNA:** Guten Tag. Einen doppelten Espresso, bitte, und dazu ein Stück Focaccia. Ist die mit Zwiebeln oder nur mit Salz und Öl?
 > 안녕하세요. 에스프레소 더블 한 잔이랑 포카치아 한 조각 주세요. 양파 들어간 건가요, 아니면 소금과 기름뿐인가요?
 
 **BARISTA:** Beide Sorten, ganz frisch. Die klassische mit Salz und Olivenöl ist die bessere.
@@ -283,7 +271,7 @@
 > 밖에 앉으세요. 이런 날씨엔 테라스가 항구에서 제일 좋아요.
 
 **HANNA:** Danke. Die Sonne ist erstaunlich mild. Ich hatte eigentlich mit Nebel gerechnet.
-> 고맙습니다. 오늘 햇살이 놀랍도록 부드럽네요. 비행 후라 사실 안개를 각오했거든요.
+> 고맙습니다. 오늘 햇살이 놀랍도록 부드럽네요. 사실 안개를 예상했거든요.
 
 **HAENDLER:** Das täuscht doch, Signora. Heute Nacht kommt der Scirocco, und dann regnet es, dass die Möwen den Schirm aufspannen.
 > 속지 마세요, 시뇨라. 오늘 밤 시로코가 불면 갈매기들이 우산을 펴야 할 만큼 비가 와요.
@@ -327,13 +315,13 @@
 **HAENDLER:** Für Freunde von Giulio: Freundschaftspreise.
 > 줄리오의 친구분껜 우정 가격이죠.
 
-**HAENDLER:** Nehmen Sie ruhig eine Tüte mit. Aus Sizilien, süßer als mein Schwiegersohn.
-> 한 봉지 가져가세요, 시뇨라. 시칠리아산이고 우리 사위보다 달아요.
+**HAENDLER:** Nehmen Sie ruhig eine Tüte Orangen mit. Aus Sizilien, süßer als mein Schwiegersohn.
+> 오렌지 한 봉지 가져가세요. 시칠리아산이고 우리 사위보다 달아요.
 
 **HANNA:** Na, dann nehme ich eine Tüte, Herr Marchetti. Wenigstens eine Ermittlung, die mit Vitaminen beginnt.
 > 그럼 한 봉지 살게요, 마르케티 씨. 적어도 비타민으로 시작하는 수사네요.
 
-## Szene 5 — Via Gramsci · 옛 해운 사무실 건물, 정오 무렵
+## Szene 5 — Via Gramsci · 옛 해운 사무실 건물, 한낮
 
 **MARCHETTI:** Da wären wir. Sehen Sie das Relief über dem Eingang?
 > 도착했습니다. 입구 위 부조 보이시나요?
@@ -365,14 +353,11 @@
 **INHABERIN:** Buongiorno, kann ich helfen? Ich habe gesehen, wie Sie mein Schaufenster fotografieren.
 > 부온조르노, 도와 드릴까요? 제 진열창을 찍으시는 걸 봤어요.
 
-**INHABERIN:** Wenn Sie etwas kaufen möchten, gerne, ja. Aber wenn Sie von der Steuerbehörde sind, rufe ich meinen Mann an.
+**INHABERIN:** Wenn Sie etwas kaufen möchten, gerne. Aber wenn Sie von der Steuerbehörde sind, rufe ich meinen Mann an.
 > 사실 거면 좋지만, 세무서에서 오셨다면 남편에게 전화하겠어요.
 
-**MARCHETTI:** Keine Sorge, Signora, ich bin's, Giulio.
-> 걱정 마세요, 부인, 접니다, 줄리오.
-
-**MARCHETTI:** Die Dame ist eine Kollegin aus Deutschland. Wir interessieren uns für dieses Haus.
-> 이쪽은 독일에서 온 동료인데, 이 건물에 관심이 있어요.
+**MARCHETTI:** Keine Sorge, Signora Bruno, ich bin's, Giulio. Die Dame ist eine Kollegin aus Deutschland. Wir interessieren uns für dieses Haus.
+> 걱정 마세요, 브루노 부인, 접니다, 줄리오. 이쪽은 독일에서 온 동료인데, 이 건물에 관심이 있어요.
 
 **HANNA:** Guten Tag, Frau Bruno. Gibt es denn im Haus noch Räume aus der Zeit der Spedition Ravano?
 > 안녕하세요, 브루노 부인. 건물에 라바노 운송사 시절의 공간이 아직 있나요?
@@ -387,16 +372,13 @@
 > 아, 그렇군요. 자물쇠는요?
 
 **INHABERIN:** Das Schloss ist neu, im Frühjahr ausgetauscht. Jemand hatte versucht, es aufzubrechen.
-> 자물쇠는 새것이에요. 봄에 교체했어요. 누가 따려고 했거든요.
+> 자물쇠는 새것이에요. 봄에 교체했어요. 누가 억지로 열려고 했거든요.
 
 **HANNA:** Jemand hat versucht, die Tür aufzubrechen? Wissen Sie eigentlich, wann das war? Und wurde Anzeige erstattet?
-> 누가 문을 따려고 했다고요? 언제였는지 아세요? 신고는 하셨나요?
+> 누가 문을 억지로 열려고 했다고요? 언제였는지 아세요? 신고는 하셨나요?
 
-**INHABERIN:** Vor etwa zwei Monaten, glaube ich. Die Verwaltung hat es der Versicherung gemeldet.
-> 두 달쯤 전일 거예요. 관리회사가 보험사에는 알렸어요.
-
-**INHABERIN:** Zur Polizei sind sie nicht gegangen, es ist ja nichts gestohlen worden.
-> 경찰에는 안 갔어요. 뭘 훔쳐 간 건 없었으니까요.
+**INHABERIN:** Vor etwa zwei Monaten, glaube ich. Die Verwaltung hat es der Versicherung gemeldet. Zur Polizei sind sie nicht gegangen, es ist ja nichts gestohlen worden.
+> 두 달쯤 전일 거예요. 관리회사가 보험사에는 알렸어요. 경찰에는 안 갔어요. 뭘 훔쳐 간 건 없었으니까요.
 
 **MARCHETTI:** Das erfahre ich jetzt zum ersten Mal, und das gefällt mir wenig.
 > 저는 이걸 처음 듣는데, 별로 마음에 안 드는군요.
@@ -417,7 +399,7 @@
 > 그렇게 하세요. 저는 13시 10분에 건물 앞에 있었다는 메모를 쓰겠습니다.
 
 **MARCHETTI:** Man weiß ja nie.
-> 누가 기억해야 할지 모르니까요.
+> 혹시 모르니까요.
 
 ## Szene 6 — Kellergeschoss · 지하 창고, 오후
 
@@ -507,8 +489,8 @@
 **YUSUF:** In Lima hast du doch das Nummernsystem der Schiffskarten entschlüsselt: Buchstabe, Jahr, Laufnummer.
 > 리마에서 승선권의 번호 체계를 풀었잖아. 문자, 연도, 일련번호.
 
-**HANNA:** Genau. Auf dem Fuß des dritten Blattes steht ein Verweis: Mappe vier bis sechs, G, neunzehnhundertsiebenundvierzig, Schrägstrich null sechs zwölf.
-> 맞아. 세 번째 장 하단에 참조가 있어. «4~6번 폴더, G, 1947, 사선 0612».
+**HANNA:** Genau. Auf dem Fuß des dritten Blattes steht ein Verweis: Blätter vier bis sechs, G, neunzehnhundertsiebenundvierzig, Schrägstrich null sechs zwölf.
+> 맞아. 세 번째 장 하단에 참조가 있어. «낱장 4~6, G, 1947, 사선 0612».
 
 **HANNA:** Ich lese dir die Nummern vor.
 > 번호를 읽어 줄게.
@@ -534,11 +516,8 @@
 **YUSUF:** Gut so. Ich speichere deine Aufnahme mit Zeitstempel und lege die Prüfsumme dazu.
 > 좋아. 네 사진을 타임스탬프와 함께 저장하고 체크섬을 표 옆에 붙일게.
 
-**MARCHETTI:** Verzeihen Sie, wenn ich dazwischengehe. Heißt das also, die fehlenden Blätter sind eine Art Index?
-> 끼어들어서 죄송합니다. 그럼 빠진 낱장들은 일종의 색인이라는 뜻입니까?
-
-**MARCHETTI:** Sie sagen, wo die Listen sind, nicht, wie die Reise verlief?
-> 여정 자체가 아니라 명부가 어디 있는지 알려 주는 거고요?
+**MARCHETTI:** Verzeihen Sie, wenn ich dazwischengehe. Heißt das also, die fehlenden Blätter sind eine Art Index? Sie sagen, wo die Listen sind, nicht, wie die Reise verlief?
+> 끼어들어서 죄송합니다. 그럼 빠진 낱장들은 일종의 색인이라는 뜻입니까? 여정 자체가 아니라 명부가 어디 있는지 알려 주는 거고요?
 
 **HANNA:** Das ist meine Arbeitshypothese, ja. Das Linienbuch scheint ein Findbuch zu sein.
 > 제 작업 가설이 그래요. «선로 장부»는 찾아보기 장부 같아요.
@@ -635,19 +614,13 @@
 **MARCHETTI:** Die hat es sicher schon ihrer Schwester erzählt. Ich nehme es mit Humor, aber ich mache nachher eine Liste.
 > 아마 벌써 언니나 여동생에게 말했을 겁니다. 유머로 받아들이지만 이따가 명단은 만들죠.
 
-**HANNA:** Ja, tun Sie das, und sagen Sie bitte nichts Unnötiges.
-> 그렇게 해 주시고, 불필요한 말은 하지 마세요.
-
-**HANNA:** Ab jetzt gilt für diese Spur: so wenige Mitwisser wie möglich.
-> 이제부터 이 단서는 아는 사람이 최대한 적어야 해요.
+**HANNA:** Ja, tun Sie das, und sagen Sie bitte nichts Unnötiges. Ab jetzt gilt für diese Spur: so wenige Mitwisser wie möglich.
+> 그렇게 해 주시고, 불필요한 말은 하지 마세요. 이제부터 이 단서는 아는 사람이 최대한 적어야 해요.
 
 ## Szene 9 — Vor dem Haus, später Abend · 건물 앞 골목, 비 오기 전
 
-**MARCHETTI:** So, die Beamten haben die Kisten abgeholt, und die Protokolle sind unterschrieben.
-> 자, 경찰관들이 상자를 가져갔고 조서에도 서명이 끝났습니다.
-
-**MARCHETTI:** Signor Lupo hat sich gerade in Richtung Bar verabschiedet, mit bemerkenswertem Tempo.
-> 루포 씨는 방금 바 쪽으로 눈에 띄는 속도로 사라졌고요.
+**MARCHETTI:** So, die Beamten haben die Kisten abgeholt, und die Protokolle sind unterschrieben. Signor Lupo hat sich gerade in Richtung Bar verabschiedet, mit bemerkenswertem Tempo.
+> 자, 경찰관들이 상자를 가져갔고 조서에도 서명이 끝났습니다. 루포 씨는 방금 바 쪽으로 눈에 띄는 속도로 사라졌고요.
 
 **HANNA:** Er hat sich die Stunde verdient.
 > 그분은 그 시간을 누릴 자격이 있어요.
@@ -661,11 +634,11 @@
 **MARCHETTI:** Und wenn ich fragen darf: Haben Sie etwas dagegen, dass wir uns duzen?
 > 그리고 여쭤봐도 될까요, 말을 편하게 놓아도 괜찮겠습니까?
 
-**MARCHETTI:** Nach einem Tag in einem Keller mit Fußspuren und Karteikarten finde ich das Sie ein wenig steif.
-> 발자국과 카드가 있는 지하실에서 하루를 보낸 뒤라 «Sie»가 좀 뻣뻣하게 느껴져서요.
+**MARCHETTI:** Nach einem Tag in einem Keller mit Fußspuren und Passagierlisten finde ich das Sie ein wenig steif.
+> 발자국과 승객 명부가 있는 지하실에서 하루를 보낸 뒤라 «Sie»가 좀 뻣뻣하게 느껴져서요.
 
 **HANNA:** Im Gegenteil, gern. Ich bin Hanna.
-> 오히려 좋아요. 나는 한나예요.
+> 오히려 좋아. 나는 한나야.
 
 **HANNA:** Und ich fürchte, ich habe heute mehr deutsche Bürokratie in italienische Hände gelegt, als es einem Gast zusteht.
 > 그리고 오늘 손님 몫보다 더 많은 독일식 관료주의를 이탈리아 손에 맡긴 것 같아 걱정이야.
@@ -700,11 +673,8 @@
 **HANNA:** Ach, wirklich?
 > 아, 정말?
 
-**MARCHETTI:** Er sagte immer, nachts liefen Schiffe aus, über die man nicht sprach.
-> 밤에 출항한 배들이 있었는데 그 얘긴 하지 않았다고 늘 말씀하셨어.
-
-**MARCHETTI:** Ich habe nie gefragt, und jetzt ist er tot.
-> 나는 한 번도 묻지 않았고, 이제 할아버지는 돌아가셨지.
+**MARCHETTI:** Er sagte immer, nachts liefen Schiffe aus, über die man nicht sprach. Ich habe nie gefragt, und jetzt ist er tot.
+> 밤에 출항한 배들이 있었는데 그 얘긴 하지 않았다고 늘 말씀하셨어. 나는 한 번도 묻지 않았고, 이제 할아버지는 돌아가셨지.
 
 **HANNA:** Das tut mir leid. Aber vielleicht ist das hier eine Art, die Frage doch noch zu stellen.
 > 안됐네. 하지만 어쩌면 이게 그 질문을 던지는 방법일지도 몰라.
@@ -726,11 +696,8 @@
 **YUSUF:** Vierzig Meter von eurer Fassade entfernt.
 > 너희가 본 외벽에서 사십 미터 거리야.
 
-**HANNA:** Danke, das passt ja zu allem, was ich heute gesehen habe.
-> 고마워, 오늘 본 모든 것과 맞아떨어져.
-
-**HANNA:** Die Menschen standen also fast vor dem Büroeingang, als jemand sie fotografierte.
-> 그러니까 사람들은 누가 찍는 동안 사실상 사무실 입구 앞에 서 있었던 거구나.
+**HANNA:** Danke, das passt ja zu allem, was ich heute gesehen habe. Die Menschen standen also fast vor dem Büroeingang, als jemand sie fotografierte.
+> 고마워, 오늘 본 모든 것과 맞아떨어져. 그러니까 사람들은 누가 찍는 동안 사실상 사무실 입구 앞에 서 있었던 거구나.
 
 **YUSUF:** Und wer fotografiert, hat meistens eine Verbindung zum Ort. Finden wir den Fotografen, kennen wir vielleicht auch die Gruppe.
 > 그리고 사진을 찍는 사람은 대개 그 장소와 연결돼 있지. 찍은 사람을 찾으면 그 무리도 알 수 있을지 몰라.
@@ -762,7 +729,7 @@
 **HANNA:** Klar. Ich will wissen, wer in Genua vor mir war.
 > 있지. 나보다 먼저 제노바에 누가 있었는지 알고 싶어.
 
-**HANNA:** Wer vier Wochen vor mir einen kleinen Anker auf einen Zettel malt, will halt, dass man ihn bemerkt. Und das nehme ich persönlich.
+**HANNA:** Wer vier Wochen vor mir einen kleinen Anker auf einen Zettel malt, will eben, dass man ihn bemerkt. Und das nehme ich persönlich.
 > 나보다 4주 앞서 쪽지에 작은 닻을 그려 넣는 사람은 누군가 알아채길 바라는 거야. 그리고 난 그걸 개인적으로 받아들여.
 
 **YUSUF:** Dann sorg dafür, dass er es bereut. Aber bitte erst nach dem Frühstück. Vor dem Frühstück ermittelt es sich schlecht.
@@ -772,13 +739,13 @@
 > 약속할게. 잘 자, 유수프.
 
 **MARCHETTI:** Hanna, entschuldige die späte Störung, ich stehe unten an der Rezeption. Die Hausverwaltung hat gerade zurückgerufen, und das solltest du sofort hören.
-> 한나, 늦게 방해해서 미안해. 지금 프런트 아래에 있어. 방금 관리회사가 전화를 줬는데 바로 들어 보는 게 좋겠어.
+> 한나, 늦게 방해해서 미안해. 지금 프런트에 있어. 방금 관리회사가 전화를 줬는데 바로 들어 보는 게 좋겠어.
 
 **HANNA:** Ich komme runter. Was ist los?
 > 내려갈게. 무슨 일이야?
 
-**MARCHETTI:** Der Schlüssel zum Kellerschloss ist ja nie ausgegeben worden. Aber das Entnahmeprotokoll belegt eine Eintragung.
-> 지하실 자물쇠 열쇠는 한 번도 나간 적이 없는데 반출 기록지에는 기재가 있어.
+**MARCHETTI:** Laut Verwaltung ist der Schlüssel zum Kellerschloss nie an Dritte ausgegeben worden. Aber im Entnahmeprotokoll steht eine Eintragung.
+> 관리회사 말로는 지하실 열쇠가 제3자에게 나간 적이 없는데 반출 기록지에는 기재가 있어.
 
 **MARCHETTI:** Die Verwaltung führt ein Besucherbuch für den Keller. Der letzte Besucher hat sich mit demselben Schnörkel eingetragen, sogar mit demselben Anker.
 > 관리회사는 지하실 방문 장부를 따로 두는데, 마지막 방문자도 같은 갈겨쓴 선에 같은 닻까지 그려 서명했대.
@@ -801,11 +768,11 @@
 | 3 | stichprobenartig geprüft werden | 표본 추출식으로 확인되다 |
 | 4 | den Schattenwurf berechnen | 그림자 길이를 계산하다 |
 | 5 | einen festen Punkt als Ankerpunkt nehmen | 기준점으로 삼다 |
-| 6 | ein Fundortprotokoll anlegen | 발견 장소 조서를 작성하다 |
+| 6 | ein Fundortprotokoll schreiben | 발견 장소 조서를 쓰다 |
 | 7 | unter Zeugen öffnen | 증인 앞에서 열다 |
 | 8 | etwas an Ort und Stelle fotografieren | 그 자리에서 촬영하다 |
 | 9 | die Kette wird lückenlos | 연쇄 기록이 빈틈없다 |
-| 10 | eine Arbeitshypothese aufstellen | 작업 가설을 세우다 |
+| 10 | meine Arbeitshypothese | 나의 작업 가설 |
 | 11 | ein Entnahmeprotokoll | 반출 기록지 |
 | 12 | Eindrücke im Papier mit Streiflicht auswerten | 종이에 눌린 자국을 사광으로 분석하다 |
 | 13 | die Spur ist greifbar | 단서가 손에 잡힐 듯하다 |
@@ -822,7 +789,7 @@
 3. Wirklich niemand?
    > 정말 아무도요?
 4. Man weiß ja nie.
-   > 누가 기억해야 할지 모르니까요.
+   > 혹시 모르니까요.
 5. Ach so. Und das Schloss?
    > 아, 그렇군요. 자물쇠는요?
 6. Was war denn in den Kisten?

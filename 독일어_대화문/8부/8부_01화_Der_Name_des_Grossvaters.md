@@ -18,13 +18,13 @@
 ## Szene 1 — Warschau Centralna · 비 내리는 오전, 중앙역 앞 택시 승강장
 
 **YUSUF:** Na, bist du heil in Warschau angekommen?
-> 그래, 무사히 바르샤바에 도착했어?
+> 무사히 바르샤바에 도착했어요?
 
 **HANNA:** Ja, angekommen. Vierzig Minuten Verspätung nur.
 > 응, 도착했어. 겨우 사십 분 늦었어.
 
 **YUSUF:** Für die Bahn ist das doch pünktlich.
-> 철도로서는 정시나 마찬가지지.
+> 철도로서는 정시나 마찬가지죠.
 
 **HANNA:** Eben. Ich stehe vor dem Hauptbahnhof und warte aufs Taxi.
 > 그러게. 중앙역 앞에서 택시를 기다리는 중이야.
@@ -33,10 +33,10 @@
 > 비 오고, 줄은 길고, 트렁크는 바퀴 하나를 잃었어.
 
 **YUSUF:** Ein Koffer mit drei Rädern passt zu deiner Laune.
-> 바퀴 세 개짜리 트렁크는 네 기분이랑 딱이네.
+> 바퀴 세 개짜리 트렁크는 기분이랑 딱이네요.
 
 **YUSUF:** Hast du die Adresse vom Institut noch?
-> 연구소 주소는 아직 있어?
+> 연구소 주소는 아직 있어요?
 
 **HANNA:** Klar. Institut für Erinnerung und Dokumentation, in der Altstadt.
 > 물론. 구시가지의 기억·기록 연구소.
@@ -45,7 +45,7 @@
 > 열한 시에 역사가 브론스카 박사와 약속이 있어.
 
 **YUSUF:** Und was hast du ihr geschrieben? Doch nicht, dass du vom BND kommst?
-> 그분께 뭐라고 썼어? 설마 BND에서 간다고 쓴 건 아니지?
+> 그분께 뭐라고 썼어요? 설마 BND에서 간다고 쓴 건 아니죠?
 
 **HANNA:** Natürlich nicht. Ich komme als Privatperson.
 > 물론 아니지. 개인 자격으로 가.
@@ -57,7 +57,7 @@
 > 사실인 문장이 제일 오래 가거든.
 
 **YUSUF:** Hanna, ich frage nur einmal. Geht es dir gut?
-> 한나, 한 번만 물을게. 너 괜찮아?
+> 한나, 한 번만 물을게요. 괜찮아요?
 
 **HANNA:** Ich habe seit Asunción kaum geschlafen, aber ich funktioniere.
 > 아순시온 이후로 거의 못 잤지만 기능은 해.
@@ -66,10 +66,10 @@
 > 사흘 뒤에 다시 물어봐.
 
 **YUSUF:** Abgemacht. Ich sitze die ganze Woche an der Datenbank der Besatzungsakten.
-> 약속. 이번 주 내내 점령기 문서 데이터베이스 앞에 있을게.
+> 약속해요. 이번 주 내내 점령기 문서 데이터베이스 앞에 있을게요.
 
 **YUSUF:** Ruf mich einfach jederzeit an.
-> 언제든 그냥 전화해.
+> 언제든 그냥 전화해요.
 
 **HANNA:** Danke. Da kommt schon ein Taxi.
 > 고마워. 택시가 벌써 온다.
@@ -78,7 +78,7 @@
 > 면담 끝나고 연락할게.
 
 **YUSUF:** Und kauf dir einen neuen Koffer, bevor du auch die anderen Räder verlierst.
-> 그리고 나머지 바퀴도 잃기 전에 새 트렁크 사.
+> 그리고 나머지 바퀴도 잃기 전에 새 트렁크 사요.
 
 **HANNA:** Versprochen. Du hörst von mir.
 > 약속해. 곧 연락할게.
@@ -149,7 +149,7 @@
 > 그럼 맛있게 드시고 바르샤바에서 좋은 하루 보내세요.
 
 **HANNA:** Danke, Ihnen auch. Den brauche ich wohl.
-> 고맙습니다, 당신도요. 저는 그런 하루가 필요할 것 같아요.
+> 고맙습니다, 그쪽도요. 저는 그런 하루가 필요할 것 같아요.
 
 ## Szene 3 — Institut für Erinnerung und Dokumentation · 오전 열한 시, 열람실 접수대
 
@@ -192,7 +192,7 @@
 **HANNA:** Guten Tag, Frau Doktor. Danke, dass Sie sich so kurzfristig Zeit nehmen.
 > 안녕하세요, 박사님. 이렇게 급하게 시간을 내 주셔서 감사합니다.
 
-**WRONSKA:** Das ist halt mein Beruf.
+**WRONSKA:** Das ist mein Beruf.
 > 그게 제 일이니까요.
 
 **WRONSKA:** Sie suchen den Namen Ihres Großvaters, schrieben Sie.
@@ -245,7 +245,7 @@
 **HANNA:** Ein kluges System. Dann suche ich in der Zentralkartei unter V, Vollmer.
 > 영리한 체계네요. 그럼 중앙 색인에서 V, 폴머를 찾을게요.
 
-**WRONSKA:** Bitte tragen Sie die Baumwollhandschuhe, die Karten sind halt empfindlich.
+**WRONSKA:** Bitte tragen Sie die Baumwollhandschuhe, die Karten sind empfindlich.
 > 면장갑을 끼세요, 카드가 약합니다.
 
 **WRONSKA:** Ich lese mit, wenn Sie nichts dagegen haben.
@@ -304,7 +304,7 @@
 **HANNA:** Da bin ich schon gespannt.
 > 벌써 궁금하네요.
 
-**WRONSKA:** Unter Kollegen nennen wir einen Bestand halt «Das schwarze Archiv».
+**WRONSKA:** Unter Kollegen nennen wir einen Bestand «Das schwarze Archiv».
 > 동료들끼리는 한 소장 자료를 '검은 기록'이라고 불러요.
 
 **WRONSKA:** Ein Spitzname, keine offizielle Bezeichnung.
@@ -388,12 +388,12 @@
 > 목재 성분이 든 종이고 살짝 누레졌어요.
 
 **WRONSKA:** Der Rand passt zur Säure im Papier. Das spricht für die vierziger Jahre.
-> 가장자리는 종이 속 산성과 맞아요. 오십 년대보다 사십 년대 쪽이에요.
+> 가장자리는 종이 속 산성과 맞아요. 사십 년대 쪽이라는 뜻이에요.
 
 **HANNA:** Und die Schrift? Sie wirkt gleichmäßig, aber eckig.
 > 글씨는요? 고른데 약간 각져 보여요.
 
-**WRONSKA:** Das ist eben Maschinenschrift, keine Handschrift.
+**WRONSKA:** Das ist Maschinenschrift, keine Handschrift.
 > 손글씨가 아니라 타자 글씨예요.
 
 **WRONSKA:** Sehen Sie das kleine «e», das tiefer sitzt als die anderen?
@@ -444,13 +444,13 @@
 **WRONSKA:** Ich lege mich ungern fest, bevor ich mehr weiß.
 > 더 알기 전엔 단정하고 싶지 않아요.
 
-## Szene 7 — Lesesaal, Videoanruf · 노트북 화면 속 베를린의 유숩
+## Szene 7 — Lesesaal, Videoanruf · 노트북 화면 속 베를린의 유수프
 
-**YUSUF:** Hallo zusammen, hört ihr mich?
-> 안녕하세요 두 분, 제 목소리 들리세요?
+**YUSUF:** Hallo zusammen, kann man mich hören?
+> 안녕하세요 여러분, 제 목소리 들리나요?
 
 **YUSUF:** Na, Hanna, du siehst aus, als hättest du zwei Tage im Archiv gelebt.
-> 한나, 이틀 동안 문서고에서 산 사람 같아.
+> 한나, 이틀 동안 문서고에서 산 사람 같아요.
 
 **HANNA:** Ich bin ja erst seit zwei Stunden hier, aber danke.
 > 겨우 두 시간째야, 아무튼 고마워.
@@ -474,10 +474,10 @@
 > 이웃 카드에 상호 참조 '폴머, E.'가 있어.
 
 **YUSUF:** Moment. Im digitalen Verzeichnis gibt es 4417.
-> 잠깐만. 디지털 목록엔 4417번이 있어.
+> 잠깐만요. 디지털 목록엔 4417번이 있어요.
 
 **YUSUF:** «Vollmer, Eberhard, Verwaltungsrat, Abteilung Innere Verwaltung, Distrikt Warschau».
-> '폴머, 에버하르트, 행정참사관, 내무행정부, 바르샤바 관구'야.
+> '폴머, 에버하르트, 행정참사관, 내무행정부, 바르샤바 관구'예요.
 
 **HANNA:** Also gibt es den Eintrag, nur die Karte nicht.
 > 그러니까 항목은 있는데 카드만 없는 거네.
@@ -498,15 +498,15 @@
 > 디지털 파일에서 가렸다고? 이상하네.
 
 **YUSUF:** Das nennt man eben «Zugriffsbeschränkung auf Feldebene».
-> '필드 단위 접근 제한'이라고 해.
+> '필드 단위 접근 제한'이라고 해요.
 
 **YUSUF:** Jemand mit höherer Berechtigung hat das Feld gesperrt.
-> 더 높은 권한을 가진 사람이 그 필드를 잠근 거야.
+> 더 높은 권한을 가진 사람이 그 필드를 잠근 거예요.
 
 **YUSUF:** Ich versuche, die Bearbeiterkennung zu finden.
-> 수정자 식별 정보를 찾아볼게.
+> 수정자 식별 정보를 찾아볼게요.
 
-**WRONSKA:** Bitte nur Informationen, die uns auch ein ordentlicher Antrag liefern würde, okay?
+**WRONSKA:** Bitte nur Informationen, die uns auch ein ordentlicher Antrag liefern würde.
 > 정식 신청으로도 얻을 수 있는 정보만 가져가 주세요.
 
 **WRONSKA:** Ich will nicht, dass hier jemand die Regeln verbiegt.
@@ -600,14 +600,14 @@
 
 ## Szene 9 — Hotelzimmer · 저녁, 한나의 방, 전화
 
-**YUSUF:** Ich habe was gefunden, ja.
-> 뭔가 찾았어.
+**YUSUF:** Ich habe was gefunden.
+> 뭔가 찾았어요.
 
 **YUSUF:** Die Bearbeiterkennung ist nicht lesbar.
-> 수정자 식별 정보는 못 읽어.
+> 수정자 식별 정보는 못 읽어요.
 
 **YUSUF:** Aber die letzte Änderung lässt sich schon eingrenzen: zwischen 2013 und 2016.
-> 하지만 마지막 수정 시기는 좁힐 수 있어, 2013년에서 2016년 사이.
+> 하지만 마지막 수정 시기는 좁힐 수 있어요, 2013년에서 2016년 사이.
 
 **HANNA:** In dieser Zeit ging der Bestand vom Institut an ein Konsortium, sagt Wrońska.
 > 브론스카 말로는 그때 자료가 연구소에서 컨소시엄으로 넘어갔대.
@@ -616,19 +616,19 @@
 > 맞아떨어질 수 있겠다.
 
 **YUSUF:** Dann sehe ich mir als Nächstes mal die Übertragungsurkunde an.
-> 그럼 다음엔 이관 증서를 볼게.
+> 그럼 다음엔 이관 증서를 볼게요.
 
 **YUSUF:** Solche Papiere liegen selten in einer öffentlichen Datenbank.
-> 그런 문서는 공개 데이터베이스에 잘 안 올라오지만.
+> 그런 문서는 공개 데이터베이스에 잘 안 올라오지만요.
 
 **HANNA:** Vielleicht klärt Wrońska das morgen. Hoffentlich hält sie uns nicht für Eindringlinge.
 > 브론스카가 내일 알려 줄지도 몰라. 우리를 침입자로 안 보면 좋겠다.
 
 **YUSUF:** Du bist ja Expertin fürs Eindringen und lächelst trotzdem höflich.
-> 넌 침입 전문가인데도 공손하게 웃잖아.
+> 침입 전문가인데도 공손하게 웃잖아요.
 
 **YUSUF:** Wie war der Tag, ganz privat?
-> 아주 사적으로 오늘은 어땠어?
+> 아주 사적으로 오늘은 어땠어요?
 
 **HANNA:** Seltsam. Ich habe zum ersten Mal den Namen meines Großvaters in einer amtlichen Liste gelesen.
 > 이상했어. 처음으로 외조부의 이름을 공문서 목록에서 읽었거든.
@@ -637,10 +637,10 @@
 > 내 첫 생각이 철자가 맞는지였어.
 
 **YUSUF:** Das ist doch keine Kälte, sondern ein Schutzreflex.
-> 그건 냉정함이 아니라 방어 반사야.
+> 그건 냉정함이 아니라 방어 반사예요.
 
 **YUSUF:** Du prüfst eben Dokumente, wenn du nicht weißt, wohin mit den Gefühlen.
-> 감정을 어디 둘지 모를 때 넌 문서를 검토하지.
+> 감정을 어디 둘지 모를 때 문서를 검토하잖아요.
 
 **HANNA:** Danke für die Diagnose, Herr Doktor Demir.
 > 진단 고마워요, 데미르 박사님.
@@ -652,10 +652,10 @@
 > 거기에 철 담즙 잉크와 잘려 나간 워터마크.
 
 **YUSUF:** Dann prüfen wir morgen die Schriftproben. Und ruf Renate nicht an, bevor du mehr weißt.
-> 그럼 내일 글씨 견본을 확인하자. 그리고 더 알기 전엔 레나테 아주머니께 전화하지 마.
+> 그럼 내일 글씨 견본을 확인해요. 그리고 더 알기 전엔 레나테 아주머니께 전화하지 마요.
 
 **YUSUF:** In solchen Nächten greift man ja schnell zum Telefon.
-> 이런 밤엔 전화기를 금방 집게 되니까.
+> 이런 밤엔 전화기를 금방 집게 되니까요.
 
 **HANNA:** Daran habe ich auch gedacht. Meine Mutter erzählt eh nur, was sie will.
 > 나도 생각했어. 엄마는 어차피 하고 싶은 말만 하셔.
@@ -664,13 +664,13 @@
 > 그리고 아직 물어볼 만한 질문도 없어.
 
 **YUSUF:** Dann schlaf mal, Hanna. Und iss etwas, nicht nur Kuchen.
-> 그럼 자, 한나. 케이크만 먹지 말고 뭐라도 먹어.
+> 그럼 자요, 한나. 케이크만 먹지 말고 뭐라도 먹어요.
 
 **HANNA:** Woher weißt du denn das mit dem Kuchen?
 > 케이크는 어떻게 알았어?
 
 **YUSUF:** Du hast mir die Kaffeehausquittung fotografiert.
-> 카페 영수증을 나한테 사진으로 보냈잖아.
+> 카페 영수증을 나한테 사진으로 보냈잖아요.
 
 **HANNA:** Stimmt. Ich vergesse manchmal, dass ich mit einem Datenanalysten befreundet bin.
 > 맞다. 가끔 데이터 분석가와 친구라는 걸 잊어.
@@ -680,7 +680,7 @@
 **WRONSKA:** Guten Morgen, Frau Becker. Haben Sie gut geschlafen?
 > 좋은 아침입니다, 베커 씨. 잘 주무셨어요?
 
-**WRONSKA:** Sie wirken wohl etwas blass.
+**WRONSKA:** Sie wirken etwas blass.
 > 안색이 창백해 보여요.
 
 **HANNA:** Die Matratze war fest, die Gedanken noch fester. Aber ich bin schon bereit.
@@ -744,7 +744,7 @@
 > 고맙습니다. 하나 더요.
 
 **HANNA:** Wann wurde die Karte eigentlich zuletzt gezogen?
-> 그 카드가 마지막으로 열람된 건 언제인가요?
+> 그 카드가 마지막으로 뽑힌 건 언제인가요?
 
 **WRONSKA:** In meinen Aufzeichnungen im Frühjahr, vor etwa zwei Jahren.
 > 제 기록으로는 약 이 년 전 봄이에요.
@@ -791,8 +791,8 @@
    > 어떤 문구요?
 2. Moment, die Siebzehn fehlt.
    > 잠깐, 17이 없어요.
-3. Ich habe was gefunden, ja.
-   > 뭔가 찾았어.
+3. Ich habe was gefunden.
+   > 뭔가 찾았어요.
 4. Gibt es hier WLAN?
    > 여기 와이파이 있나요?
 5. Ich komme als Privatperson.

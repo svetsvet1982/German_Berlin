@@ -116,8 +116,8 @@
 **YUSUF:** Sind schon an der Rezeption, in einem Umschlag auf den Namen Lehner.
 > 벌써 프런트에 있어, 레너 이름의 봉투 안에.
 
-**HANNA:** Die Dame hat nur gelächelt. Hier bekomme jeder sein Paket diskret, hat sie gesagt.
-> 직원이 웃기만 하더라. 여기선 누구나 소포를 은밀하게 받는다고 했어.
+**HANNA:** Gut, dann hole ich sie gleich unten ab.
+> 좋아, 그럼 지금 내려가서 받아 올게.
 
 ## Szene 2 — Ein Telefonat mit Judith · 호텔 객실, 같은 날 아침
 
@@ -298,7 +298,7 @@
 > 홀 중앙 안내 데스크에서요. 직원들이 부스에 대신 전화해 줘요.
 
 **HANNA:** Tja, das spart die Suche im Gedränge.
-> 글쎄, 북적이는 곳에서 찾아다니지 않아도 되겠네요.
+> 그러게요, 북적이는 곳에서 찾아다니지 않아도 되겠네요.
 
 **HOSTESS:** Eben. Nach zwölf Uhr bildet sich dort allerdings auch eine Schlange.
 > 맞아요. 다만 12시 넘으면 거기도 줄이 생겨요.
@@ -327,7 +327,7 @@
 > 아, 고마워요. 여기는 안내가 너무 엉망이에요.
 
 **HANNA:** Eben, Sie sind nicht von hier, oder?
-> 바로 이 지역 분은 아니시죠?
+> 그러게요, 이 지역 분은 아니시죠?
 
 **NADINE:** Doch, sogar sehr. Ich arbeite bei einer Münchner Wirtschaftszeitung.
 > 아뇨, 완전히 이 지역 사람이에요. 뮌헨 경제지에서 일해요.
@@ -460,11 +460,8 @@
 **KESSLER:** Sogar ein Audit, ohne Beanstandung.
 > 감사도 받았고 지적 사항은 없었습니다.
 
-**HANNA:** Sehr gut. Und wie gehen Sie mit Vermittlern um, die Provisionen erhalten?
-> 아주 좋네요. 수수료를 받는 중개인은 어떻게 다루세요?
-
-**HANNA:** Na ja, das ist erfahrungsgemäß die kritischste Stelle.
-> 뭐, 경험상 그게 가장 위험한 지점이에요.
+**HANNA:** Sehr gut. Und wie gehen Sie mit Vermittlern um, die Provisionen erhalten? Das ist erfahrungsgemäß die kritischste Stelle.
+> 아주 좋네요. 수수료를 받는 중개인은 어떻게 다루세요? 경험상 거기가 가장 위험한 지점이에요.
 
 **KESSLER:** Da sprechen Sie ein heikles Thema an, Frau Lehner. Wir arbeiten nur mit etablierten, jahrelang geprüften Beratern.
 > 민감한 주제를 건드리시네요, 레너 씨. 우리는 수년간 검증된 컨설턴트들과만 일합니다.
@@ -573,7 +570,7 @@
 > 맞아요, 하지만 「부속서 7」이라고 했고 불안하게 주위를 둘러봤어요.
 
 **NADINE:** Tja, das heißt meistens: etwas zu verbergen.
-> 글쎄, 대개 숨길 게 있다는 뜻이죠.
+> 음, 그건 대개 숨길 게 있다는 뜻이죠.
 
 **HANNA:** Hat er einen Namen genannt?
 > 이름도 하나 말했어요?
@@ -600,7 +597,7 @@
 > 경고 고마워. 나는 읽지 않은 건 절대 서명 안 해.
 
 **NADINE:** Eben, dann bist du die Einzige hier. Bis bald, Johanna.
-> 바로 그럼 여기서 너뿐이겠네. 곧 또 봐, 요한나.
+> 맞아, 그럼 여기서 너뿐이겠네. 곧 또 봐, 요한나.
 
 ## Szene 8 — Noch einmal Judith · 박람회장 출구 앞 벤치, 저녁(전화)
 
@@ -679,7 +676,7 @@
 > 아마 모든 컨설턴트에게 하는 칭찬이겠죠.
 
 **REHM:** Das macht er nicht, er ist knausrig mit Komplimenten. Bei dir gibt er sich offenbar Mühe. Ein sehr gutes Zeichen.
-> 그는 안 그래, 칭찬에 인색하거든. 당신에겐 공을 들이는 모양이야. 아주 좋은 신호지.
+> 그는 안 그래, 칭찬에 인색하거든. 너한테는 공을 들이는 모양이야. 아주 좋은 신호지.
 
 **HANNA:** Dann nehme ich es als Kompliment, auch wenn ich nicht weiß, wofür.
 > 그럼 무엇 때문인지 몰라도 칭찬으로 받아들일게요.
@@ -690,8 +687,8 @@
 **HANNA:** Ich bin vor allem neugierig. Ich sehe oft Verträge, die ordentlich aussehen und es nicht sind.
 > 저는 무엇보다 호기심이 많아요. 멀쩡해 보이지만 그렇지 않은 계약을 자주 봐요.
 
-**HANNA:** Na ja, Sie wirken, als wüssten Sie Bescheid.
-> 뭐, 잘 아는 분으로 보여요.
+**HANNA:** Na ja, Sie wirken, als wüssten Sie, wie man es richtig macht.
+> 뭐, 제대로 하는 법을 아는 분으로 보여요.
 
 **REHM:** Richtig machen, ha! Mein Kind, wichtig ist nicht, was im Vertrag steht, sondern wie dick er ist.
 > 제대로라, 하하! 아가씨, 중요한 건 계약서 내용이 아니라 두께야.
@@ -708,8 +705,8 @@
 **REHM:** Der Rest ist Dekoration, aber gute Dekoration.
 > 나머지는 장식이야, 하지만 좋은 장식이지.
 
-**HANNA:** Als Beraterin sage ich: Ohne Compliance-Management-System ist Dekoration ein Risiko.
-> 컨설턴트로서 말하자면, 컴플라이언스 관리 체계 없는 장식은 위험이에요.
+**HANNA:** Als Beraterin sage ich: Ohne Compliance-Management-System ist Dekoration ein Haftungsrisiko.
+> 컨설턴트로서 말하자면, 컴플라이언스 관리 체계 없는 장식은 책임 리스크예요.
 
 **REHM:** Haftung, schon wieder so ein Wort für Leute, die nie verhandelt haben. Aber ich mag dich, du sagst, was du denkst.
 > 책임, 또 협상 안 해 본 사람들 단어로군. 하지만 마음에 들어, 생각을 말하니까.

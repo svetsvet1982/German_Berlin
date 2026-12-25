@@ -51,11 +51,11 @@
 **MARCHETTI:** Also ein Beschluss. Dauert halt ewig.
 > 그럼 결정이 필요하네. 어차피 오래 걸려.
 
-**HANNA:** Wir haben doch eine Gefahr, oder?
-> 그래도 위험 요소는 있잖아?
+**HANNA:** Wir haben doch einen Grund zur Eile, oder?
+> 그래도 서둘러야 할 이유는 있잖아?
 
-**MARCHETTI:** Doch, jemand könnte sie verschwinden lassen.
-> 맞아, 누가 없애 버릴 수 있어.
+**MARCHETTI:** Doch, jemand könnte die Unterlagen verschwinden lassen.
+> 맞아, 누가 서류를 없애 버릴 수 있어.
 
 **HANNA:** Judith schaltet sich um neun zu. Ihren Entwurf kennst du ja noch nicht.
 > 유디트가 아홉 시에 연결해. 초안은 아직 못 봤잖아.
@@ -78,11 +78,11 @@
 **HANNA:** Also ein Verfahren gegen Unbekannt. Verdacht auf kriminelle Vereinigung und Geldwäsche.
 > 그러니까 불특정인을 상대로 한 절차야. 범죄 단체와 자금세탁 혐의로.
 
-**MARCHETTI:** Und die Verjährung? Genau da!
-> 시효는? 바로 거기야!
+**MARCHETTI:** Und die Verjährung? Da liegt doch das Problem.
+> 시효는? 거기가 문제잖아.
 
 **HANNA:** Beides sind Dauerdelikte, solange die Gelder fließen. Und die Stasi-Gelder liefen erst vor wenigen Jahren über das Hilfswerk-Konto.
-> 둘 다 계속범이라 자금이 흐르는 한 괜찮아. 슈타지 판매금도 몇 년 전에야 구호회 계좌를 거쳤고.
+> 둘 다 계속범이라 자금이 흐르는 한 괜찮아. 슈타지 자금도 몇 년 전에야 구호회 계좌를 거쳤고.
 
 **MARCHETTI:** Unser Anker, klar. Jetzt Kaffee.
 > 그게 우리의 닻이지. 자, 커피.
@@ -107,13 +107,13 @@
 **JUDITH:** Hanna, bitte mal den Sachverhalt.
 > 한나, 사실관계부터 해 줘.
 
-**HANNA:** Gestern, am vierten Ermittlungstag, haben wir im Keller der Via Gramsci Kiste fünf geöffnet.
-> 어제 수사 나흘째에 그라시 거리 지하에서 5번 상자를 열었어.
+**HANNA:** Gestern haben wir im Keller der Via Gramsci Kiste fünf geöffnet.
+> 어제 그라시 거리 지하에서 5번 상자를 열었어.
 
 **JUDITH:** Und was lag darin?
 > 그래서 안에 뭐가 있었어?
 
-**HANNA:** Passagierlisten von 1947 bis 1951, also. Dazu ein Entnahmeprotokoll.
+**HANNA:** Passagierlisten von 1947 bis 1951. Dazu ein Entnahmeprotokoll.
 > 1947년부터 1951년까지의 승객 명부야. 그리고 반출 기록지.
 
 **JUDITH:** War das Protokoll aktuell?
@@ -122,7 +122,7 @@
 **HANNA:** Ja, zuletzt vor vier Wochen ausgefüllt.
 > 응, 마지막 기재가 4주 전이야.
 
-**JUDITH:** Wichtig ist, dass Sie die Mappen nicht entnommen haben. So schließen wir Veränderungen aus.
+**JUDITH:** Wichtig ist, dass die Mappen nicht entnommen wurden. So schließen wir Veränderungen aus.
 > 중요한 건 폴더를 꺼내지 않았다는 점이에요. 그래야 변형 가능성이 배제됩니다.
 
 **JUDITH:** Wer war eigentlich dabei?
@@ -181,8 +181,8 @@
 **PASTORE:** Na, das höre ich gern. Ich habe heute dreiunddreißig Akten gestempelt.
 > 그건 반가운 말이네. 오늘 서른세 건에 도장 찍었어.
 
-**MARCHETTI:** Das ist Frau Becker aus Berlin. Sie spricht echt besser Deutsch als wir zwei Italienisch.
-> 이쪽은 베를린에서 온 베커 씨야. 우리 둘이 이탈리아어 하는 것보다 독일어를 잘해.
+**MARCHETTI:** Das ist Frau Becker aus Berlin. Sie spricht kaum Italienisch, also reden wir Deutsch.
+> 이쪽은 베를린에서 온 베커 씨야. 이탈리아어는 거의 못 해서 독일어로 얘기할 거야.
 
 **PASTORE:** Freut mich, Frau Becker. Ich habe in Wien studiert, mein Deutsch klingt halt wie ein falscher Walzer.
 > 반갑습니다, 베커 씨. 빈에서 공부했는데 제 독일어는 잘못 춘 왈츠 같아요.
@@ -246,11 +246,8 @@
 
 ## Szene 4 — Kanzlei des Gerichts · 법원 서기과 사무실, 이른 오후
 
-**PASTORE:** So, jetzt zum Geschäft. Sie bringen eine Europäische Ermittlungsanordnung, richtig?
-> 자, 이제 본론입니다. 유럽 수사 명령을 가져오셨죠?
-
-**PASTORE:** Dann zeigen Sie mir bitte zuerst das Original mit Unterschrift und Siegel.
-> 그럼 먼저 서명과 직인이 있는 원본을 보여 주세요.
+**PASTORE:** So, jetzt zum Geschäft. Sie bringen eine Europäische Ermittlungsanordnung, richtig? Dann zeigen Sie mir bitte zuerst das Original mit Unterschrift und Siegel.
+> 자, 이제 본론입니다. 유럽 수사 명령을 가져오셨죠? 그럼 먼저 서명과 직인이 있는 원본을 보여 주세요.
 
 **HANNA:** Hier, das Original der Bundesanwaltschaft, unterzeichnet von Frau Maier. Dazu die beglaubigte Übersetzung, die Anlagen eins bis sieben und ein Verzeichnis mit Seitenzahlen.
 > 여기 연방검찰 원본이고 마이어 씨가 서명했어요. 인증 번역본, 첨부 1~7번, 쪽수 붙은 목록도 있어요.
@@ -267,20 +264,14 @@
 **HANNA:** Eine im Präsidium, eine in Berlin, eine bei mir. Das war's.
 > 경찰청에 하나, 베를린에 하나, 제게 하나. 그게 다예요.
 
-**PASTORE:** Gut. Ich brauche noch Ihre Personalien und Ihre Eigenschaft bei der Übergabe.
-> 좋아요. 인적 사항과 인계 시 자격도 필요합니다.
-
-**PASTORE:** Sagen wir: Überbringerin der ausstellenden Behörde, ohne Beteiligung an der Ermittlung.
-> 수사 참여 없는 발급 기관의 전달자라고 하죠.
+**PASTORE:** Gut. Ich brauche noch Ihre Personalien und Ihre Eigenschaft bei der Übergabe. Sagen wir: Überbringerin der ausstellenden Behörde, ohne Beteiligung an der Ermittlung.
+> 좋아요. 인적 사항과 인계 시 자격도 필요합니다. 수사 참여 없는 발급 기관의 전달자라고 하죠.
 
 **HANNA:** Das passt. Darf ich bitten, meine Dienststelle im Eingangsvermerk nicht zu nennen?
 > 맞습니다. 접수 기록에 제 소속 기관은 적지 말아 주시겠어요?
 
-**PASTORE:** Das lässt sich einrichten, solange die Anordnung alles Nötige enthält.
-> 가능해요, 명령 자체에 필요한 게 다 있는 한은요.
-
-**PASTORE:** Moment, ich stempele. So, Aktenzeichen sieben-vierzehn, Schrägstrich sechsundzwanzig.
-> 잠깐, 도장 찍을게요. 자, 사건번호 714/26입니다.
+**PASTORE:** Das lässt sich einrichten, solange die Anordnung alles Nötige enthält. Moment, ich stempele. So, Aktenzeichen sieben-vierzehn, Schrägstrich sechsundzwanzig.
+> 가능해요, 명령 자체에 필요한 게 다 있는 한은요. 잠깐, 도장 찍을게요. 자, 사건번호 714/26입니다.
 
 **HANNA:** Notiert, danke.
 > 적었어요, 고마워요.
@@ -329,17 +320,11 @@
 **PASTORE:** Sie sind ja schneller informiert als mein Postkorb. Einsicht gebe ich trotzdem nicht, bevor die Richterin entschieden hat.
 > 제 우편함보다 정보가 빠르시군요. 그래도 판사님이 결정하기 전엔 열람은 안 됩니다.
 
-**VITALE:** Das akzeptiere ich vollkommen. Ich möchte nur meine Position hinterlegen.
-> 전적으로 받아들입니다. 제 입장만 남기고 싶습니다.
+**VITALE:** Das akzeptiere ich vollkommen. Ich möchte nur meine Position hinterlegen. Frau Becker, wenn ich richtig informiert bin, sind Sie die Überbringerin?
+> 전적으로 받아들입니다. 제 입장만 남기고 싶습니다. 베커 씨, 제가 알기로 당신이 전달자시죠?
 
-**VITALE:** Frau Becker, wenn ich richtig informiert bin, sind Sie die Überbringerin?
-> 베커 씨, 제가 알기로 당신이 전달자시죠?
-
-**HANNA:** Das stimmt, Herr Vitale. Über den Inhalt darf ich nicht sprechen.
-> 맞습니다, 비탈레 씨. 내용은 말씀드릴 수 없어요.
-
-**HANNA:** Ihre Position höre ich mir aber an, soweit das Gericht es zulässt.
-> 하지만 법원이 허용하는 범위에서 입장은 듣겠습니다.
+**HANNA:** Das stimmt, Herr Vitale. Über den Inhalt darf ich nicht sprechen. Ihre Position höre ich mir aber an, soweit das Gericht es zulässt.
+> 맞습니다, 비탈레 씨. 내용은 말씀드릴 수 없어요. 하지만 법원이 허용하는 범위에서 입장은 듣겠습니다.
 
 **VITALE:** Das genügt. Erstens: Das Hilfswerk wurde 1998 im Vereinsregister gelöscht. Ein Verfahren gegen eine nicht mehr bestehende Körperschaft entbehrt jeder Grundlage.
 > 충분합니다. 첫째, 구호회는 1998년 사단 등기부에서 말소됐습니다. 존재하지 않는 단체를 상대로 한 절차는 근거가 없습니다.
@@ -378,7 +363,7 @@
 > 박사님, 판사님은 그 논거를 이미 압니다. 정보보호는 당사자를 보호하지 증거를 보호하지 않아요.
 
 **PASTORE:** Versiegelt verwahrt ist die Gefahr kleiner als in einem Keller, in dem jemand das Schloss aufbrechen wollte.
-> 봉인 보관이면 자물쇠를 따려던 사람이 있던 지하실보다 위험이 작아요.
+> 봉인 보관이면 자물쇠를 억지로 열려던 사람이 있던 지하실보다 위험이 작아요.
 
 **VITALE:** Eine Wertung, die ich respektiere, aber anfechten werde. Ich behalte mir ein Rechtsmittel ausdrücklich vor.
 > 존중하는 평가지만 이의를 제기하겠습니다. 불복 권리를 명시적으로 유보합니다.
@@ -400,13 +385,13 @@
 **HANNA:** Den Nachlass hat er auch sehr früh ausgespielt, als läge er längst bereit.
 > 유산 얘기도 아주 일찍 꺼냈어, 오래전에 준비한 것처럼.
 
-**HANNA:** Und er hat nicht gefragt, was in den Mappen steht. Nur, wer sie bekommt, also.
-> 그리고 폴더에 뭐가 있는지는 안 묻고 누가 받는지만 물었어.
+**HANNA:** Und er hat nie gefragt, was in den Mappen steht. Er sprach nur davon, wem sie gehören.
+> 그리고 폴더에 뭐가 있는지는 한 번도 안 물었어. 누구 소유인지만 말했지.
 
-**MARCHETTI:** Wer nur nach dem Empfänger fragt, kennt den Inhalt. Das schreibe ich mir auf.
-> 수신자만 묻는 사람은 내용을 아는 거지. 적어 둘게.
+**MARCHETTI:** Wer nur über den Besitzer redet, kennt den Inhalt. Das schreibe ich mir auf.
+> 소유자 얘기만 하는 사람은 내용을 아는 거지. 적어 둘게.
 
-**HANNA:** Ich auch, halt nur als Beobachtung.
+**HANNA:** Ich auch, nur als Beobachtung.
 > 나도, 그냥 관찰로만.
 
 **MARCHETTI:** Eben. Ein Vorwurf ohne Beleg ist wie ein Schirm ohne Stoff.
@@ -415,11 +400,8 @@
 **HANNA:** Ich rufe mal Judith an.
 > 유디트에게 전화해 볼게.
 
-**JUDITH:** Ich bin schon im Bild, Hanna. Giulios Kollege hat mir den Verlauf geschickt.
-> 이미 알고 있어, 한나. 줄리오의 동료가 경과를 보냈어.
-
-**JUDITH:** Löschung des Vereins, Eigentum Dritter, Datenschutz. Stimmt das?
-> 사단 말소, 제3자 소유권, 정보보호. 맞지?
+**JUDITH:** Ich bin schon im Bild, Hanna. Giulios Kollege hat mir den Verlauf geschickt. Löschung des Vereins, Eigentum Dritter, Datenschutz. Stimmt das?
+> 이미 알고 있어, 한나. 줄리오의 동료가 경과를 보냈어. 사단 말소, 제3자 소유권, 정보보호. 맞지?
 
 **HANNA:** Genau, und ein Rechtsmittel vorbehalten.
 > 맞아, 그리고 불복 권리도 유보했어.
@@ -442,11 +424,8 @@
 **JUDITH:** Ja, das ist der richtige Kompromiss.
 > 응, 그게 맞는 타협이야.
 
-**JUDITH:** Übrigens: Er hat die Stiftung in Vaduz erwähnt. Das ist die erste dokumentierte Verbindung zu einer aktiven Struktur.
-> 참, 그가 바두츠 재단을 언급했어. 활동 중인 조직과의 첫 문서화된 연결이야.
-
-**JUDITH:** Eben. Ich nehme sie in einen Aktenvermerk auf.
-> 맞아. 기록 메모에 넣을게.
+**JUDITH:** Übrigens: Er hat die Stiftung in Vaduz erwähnt. Das ist die erste dokumentierte Verbindung zu einer aktiven Struktur. Ich nehme sie in einen Aktenvermerk auf.
+> 참, 그가 바두츠 재단을 언급했어. 활동 중인 조직과의 첫 문서화된 연결이야. 기록 메모에 넣을게.
 
 **MARCHETTI:** Frau Maier, falls die Richterin mal befristet: Mit wie vielen Tagen sollten wir rechnen?
 > 마이어 씨, 판사가 기한을 두면 며칠로 예상해야 합니까?
@@ -483,11 +462,8 @@
 **HANNA:** Jetzt zur Übergabe. Gehen wir das Protokoll mal Zeile für Zeile durch, damit keine Lücke bleibt?
 > 이제 인계야. 빈틈이 없게 조서를 한 줄씩 살펴볼까?
 
-**MARCHETTI:** Gern. Zeile eins: Fundort Keller Via Gramsci, siebzehn Uhr vierzig, von mir an Agente Conti.
-> 좋아. 1행: 발견 장소 그라시 거리 지하, 17시 40분, 내가 콘티 순경에게 인계.
-
-**MARCHETTI:** Zeile zwei: Transport im Dienstwagen, Kennzeichen eingetragen, Ankunft achtzehn Uhr fünfundzwanzig.
-> 2행: 업무 차량 운송, 번호판 기재, 도착 18시 25분.
+**MARCHETTI:** Gern. Zeile eins: Fundort Keller Via Gramsci, siebzehn Uhr vierzig, von mir an Agente Conti. Zeile zwei: Transport im Dienstwagen, Kennzeichen eingetragen, Ankunft achtzehn Uhr fünfundzwanzig.
+> 좋아. 1행: 발견 장소 그라시 거리 지하, 17시 40분, 내가 콘티 순경에게 인계. 2행: 업무 차량 운송, 번호판 기재, 도착 18시 25분.
 
 **HANNA:** Und dazwischen stand die Kiste doch nie unbeaufsichtigt im Wagen?
 > 그 사이 상자가 차에 방치된 적은 없고?
@@ -505,7 +481,7 @@
 > 좋아. 그럼 도중에 누가 상자에 손댔다고 주장 못 하겠네. 그래도 그 종이들은 보여 줘.
 
 **MARCHETTI:** Bitte sehr, mit Datum und Dienstnummer. Getrennt unterschrieben, damit keiner abschreibt.
-> 여기, 날짜와 근무 번호까지. 서로 베끼지 않게 따로 서명했어.
+> 여기, 날짜와 직원 번호까지. 서로 베끼지 않게 따로 서명했어.
 
 **HANNA:** Wie lange bewahrt ihr die Kameraaufnahmen eigentlich auf?
 > 카메라 녹화는 대체 얼마나 보관해?
@@ -531,11 +507,8 @@
 **HANNA:** Genau. Und das Verfahren dazu, damit ein Sachverständiger ihn nachrechnen kann.
 > 맞아. 그리고 감정인이 다시 계산하도록 방식도 적어.
 
-**HANNA:** Beweisführung heißt eben: Ein Fremder wiederholt meine Schritte und kommt zum selben Ergebnis.
-> 증명이란 낯선 사람이 내 단계를 반복해 같은 결과에 이른다는 뜻이야.
-
-**HANNA:** Na ja, eben Sorgfalt. Ein schlechtes Protokoll macht jeden guten Fund wertlos.
-> 그냥 꼼꼼함이지. 나쁜 조서는 좋은 발견도 쓸모없게 만들어.
+**HANNA:** Beweisführung heißt eben: Ein Fremder wiederholt meine Schritte und kommt zum selben Ergebnis. Na ja, eben Sorgfalt. Ein schlechtes Protokoll macht jeden guten Fund wertlos.
+> 증명이란 낯선 사람이 내 단계를 반복해 같은 결과에 이른다는 뜻이야. 그냥 꼼꼼함이지. 나쁜 조서는 좋은 발견도 쓸모없게 만들어.
 
 ## Szene 8 — Telefonat und Flur · 법원 서기과 전화, 이튿날 오전
 
@@ -578,11 +551,8 @@
 **HANNA:** Gut, das gibt uns Luft. Eine praktische Frage: Wie kommen wir an die Meldedaten?
 > 좋아요, 숨 돌릴 시간이 생겼네요. 실무 질문이에요. 주민등록 정보는 어떻게 얻죠?
 
-**PASTORE:** Über das Einwohnermeldeamt, wenn man ein berechtigtes Interesse glaubhaft macht.
-> 주민등록 사무소를 통해서요, 정당한 이익을 소명하면요.
-
-**PASTORE:** Die Richterin hat die Auskunft für Personen über neunzig genehmigt. Zur Zeugensicherung.
-> 판사님이 아흔 넘은 사람들에 대한 조회를 허가했어요. 증인 보호 목적으로요.
+**PASTORE:** Über das Einwohnermeldeamt, wenn man ein berechtigtes Interesse glaubhaft macht. Die Richterin hat die Auskunft für Personen über neunzig genehmigt. Zur Zeugensicherung.
+> 주민등록 사무소를 통해서요, 정당한 이익을 소명하면요. 판사님이 아흔 넘은 사람들에 대한 조회를 허가했어요. 증인 보호 목적으로요.
 
 **HANNA:** Dann finden wir ja vielleicht die letzten lebenden Zeugen, bevor es zu spät ist.
 > 그럼 너무 늦기 전에 마지막 생존 증인을 찾을 수도 있겠네요.
@@ -616,11 +586,8 @@
 **HANNA:** Wir suchen Personen, die vielleicht in der Region leben. Steht ein Name nicht im Register, brauchen wir die Info, ob er gelöscht oder verstorben gemeldet ist.
 > 이 지역에 살지도 모를 사람들을 찾아요. 이름이 없으면 말소인지 사망 신고인지도 필요해요.
 
-**MARCHETTI:** Ich darf die Antwort mitnehmen, wenn ich den Empfang quittiere.
-> 수령 서명을 하면 답을 가져갈 수 있습니다.
-
-**MARCHETTI:** Frau Becker sieht sie nur im Beisein der Staatsanwaltschaft. So lautet der Beschluss.
-> 베커 씨는 검찰 입회하에서만 봅니다. 결정문이 그래요.
+**MARCHETTI:** Ich darf die Antwort mitnehmen, wenn ich den Empfang quittiere. Frau Becker sieht sie nur im Beisein der Staatsanwaltschaft. So lautet der Beschluss.
+> 수령 서명을 하면 답을 가져갈 수 있습니다. 베커 씨는 검찰 입회하에서만 봅니다. 결정문이 그래요.
 
 **HANNA:** Dann warte ich im Gang. Ich will später nicht erklären müssen, warum ich zu früh hineingeschaut habe.
 > 그럼 복도에서 기다릴게요. 왜 일찍 들여다봤는지 나중에 해명하고 싶지 않아요.
@@ -640,11 +607,8 @@
 **HANNA:** Eine lebt noch. Wie heißt die Person, und wo wohnt sie?
 > 한 명이 살아 있다고. 이름이 뭐고 어디 살아?
 
-**MARCHETTI:** Anton Reuss, geboren 1934 in Genua. Sohn einer deutschen Mutter und eines italienischen Hafenarbeiters, eben.
-> 안톤 로이스, 1934년 제노바 출생. 독일인 어머니와 이탈리아 항만 노동자 아버지의 아들이야.
-
-**MARCHETTI:** In der Passagierliste steht er als Bote der Spedition. Mit dreizehn, wohlgemerkt.
-> 승객 명부엔 운송사 심부름꾼으로 나와. 열세 살에, 눈여겨봐.
+**MARCHETTI:** Anton Reuss, geboren 1934 in Genua. Sohn einer deutschen Mutter und eines italienischen Hafenarbeiters. In der Passagierliste steht er als Bote der Spedition. Mit dreizehn, wohlgemerkt.
+> 안톤 로이스, 1934년 제노바 출생. 독일인 어머니와 이탈리아 항만 노동자 아버지의 아들이야. 승객 명부엔 운송사 심부름꾼으로 나와. 열세 살에, 눈여겨봐.
 
 **HANNA:** Ein Junge von dreizehn, der Passagierlisten trug. Und heute?
 > 열세 살 소년이 승객 명부를 날랐네. 지금은?
@@ -661,8 +625,8 @@
 **HANNA:** Ein Notar. Der Titel taucht zu oft auf, als dass ich an Zufall glaube. Wann war das?
 > 공증인이라. 그 직함이 너무 자주 나와서 우연이라고 못 믿겠어. 언제였어?
 
-**MARCHETTI:** Vor drei Wochen, ungefähr als jemand den Zettel im Keller ausgefüllt hat. Kein Zufall, oder?
-> 3주 전, 누군가 지하실 쪽지를 채운 때쯤이야. 우연이 아니지?
+**MARCHETTI:** Vor drei Wochen, kurz nach dem Eintrag auf dem Zettel im Keller. Kein Zufall, oder?
+> 3주 전, 지하실 쪽지 기재 직후야. 우연이 아니지?
 
 **MARCHETTI:** Das Heim gibt den Besucherbogen heraus, aber nur auf schriftliche Anfrage der Staatsanwaltschaft.
 > 요양원은 방문자 기록지를 내주겠대, 검찰의 서면 요청이 있을 때만.
@@ -673,11 +637,8 @@
 **MARCHETTI:** Das steht nicht im Bogen, aber die Stationsleiterin kann es sagen.
 > 기록지엔 없지만 병동 팀장이 말해 줄 수 있어.
 
-**HANNA:** Dann bitte ich Frau Greco, die Anfrage heute in ihrem Namen zu formulieren.
-> 그럼 그레코 검사님께 오늘 검사님 명의로 요청서를 써 달라고 할게.
-
-**HANNA:** Ohne offiziellen Weg gehe ich weder ins Heim noch an die Akte.
-> 공식 경로 없이는 요양원에도 기록에도 안 가.
+**HANNA:** Dann bitte ich Frau Greco, die Anfrage heute in ihrem Namen zu formulieren. Ohne offiziellen Weg gehe ich weder ins Heim noch an die Akte.
+> 그럼 그레코 검사님께 오늘 검사님 명의로 요청서를 써 달라고 할게. 공식 경로 없이는 요양원에도 기록에도 안 가.
 
 ## Szene 10 — Hafenpromenade und Telefon · 항구 산책로와 전화, 저녁
 
@@ -705,11 +666,8 @@
 **MARCHETTI:** Das Schönste daran: Man kann dem Bösen mit Formularen beikommen, wenn man gründlich genug ist.
 > 가장 좋았던 건 충분히 철저하면 서식으로도 악을 이길 수 있다는 거야.
 
-**JUDITH:** Hanna, hörst du mich? Frau Greco hat mir die Bestätigung geschickt.
-> 한나, 들려? 그레코 검사님이 확인서를 보냈어.
-
-**JUDITH:** Die Anfrage ans Pflegeheim ging heute Nachmittag raus. Die Antwort kommt voraussichtlich morgen früh.
-> 요양원 요청서는 오늘 오후에 나갔어. 답은 내일 아침에 올 거야.
+**JUDITH:** Hanna, hörst du mich? Frau Greco hat mir die Bestätigung geschickt. Die Anfrage ans Pflegeheim ging heute Nachmittag raus. Die Antwort kommt voraussichtlich morgen früh.
+> 한나, 들려? 그레코 검사님이 확인서를 보냈어. 요양원 요청서는 오늘 오후에 나갔어. 답은 내일 아침에 올 거야.
 
 **HANNA:** Sehr gut. Hast du schon etwas über die Stiftung in Vaduz gefunden?
 > 아주 좋아. 바두츠 재단에 대해 뭔가 찾았어?
@@ -726,14 +684,11 @@
 **JUDITH:** Mehr kann ich am Telefon nicht sagen. Ich bringe es dir in sicherer Form.
 > 전화로는 더 못 말해. 안전한 방식으로 가져다줄게.
 
-**HANNA:** Verstehe. Dann treffen wir uns morgen früh auf dem Weg nach Sori.
-> 알겠어. 그럼 내일 아침 소리로 가는 길에 만나자.
+**HANNA:** Verstehe. Dann sprechen wir morgen früh noch einmal. Vor dem Gespräch mit der Stationsleiterin sollten wir dieselbe Version der Fakten haben.
+> 알겠어. 그럼 내일 아침에 다시 얘기하자. 팀장과 얘기하기 전에 같은 사실관계를 공유하자.
 
-**HANNA:** Vor dem Gespräch mit der Stationsleiterin sollten wir dieselbe Version der Fakten haben.
-> 팀장과 얘기하기 전에 같은 사실관계를 공유하자.
-
-**JUDITH:** Gut. Aber red nicht zu früh.
-> 좋아. 하지만 너무 일찍 말하지 마.
+**JUDITH:** Gut. Aber dräng ihn nicht.
+> 좋아. 하지만 그를 재촉하지 마.
 
 **JUDITH:** Anton Reuss ist unser letzter Zeuge. Er braucht jemanden, der ihm zuhört, nicht einen, der ihn verhört.
 > 안톤 로이스는 마지막 증인이야. 그를 신문할 사람이 아니라 들어 줄 사람이 필요해.
@@ -756,8 +711,8 @@
 **HANNA:** Nur, wenn ich das Pesto-Eis probieren darf, das mir die Kanzlistin empfohlen hat.
 > 서기관이 추천한 페스토 아이스크림도 맛볼 수 있다면.
 
-**MARCHETTI:** Morgen fahren wir nach Sori, mit offenen Fenstern und leeren Händen. Wir hören ihm nur zu.
-> 내일은 창문을 열고 빈손으로 소리에 가자. 그의 말을 듣기만 하자.
+**MARCHETTI:** Wenn er bereit ist, fahren wir nach Sori, mit offenen Fenstern und leeren Händen. Wir hören ihm nur zu.
+> 그가 준비되면 창문을 열고 빈손으로 소리에 가자. 그의 말을 듣기만 하자.
 
 ## Schlüsselausdrücke (핵심 표현)
 
@@ -777,7 +732,7 @@
 | 12 | Widerspruch einlegen | 이의를 제기하다 |
 | 13 | die Verhältnismäßigkeit wahren | 비례성을 지키다 |
 | 14 | der Beweiswert | 증거 가치 |
-| 15 | einen Hashwert berechnen | 해시값을 계산하다 |
+| 15 | mit einem Hashwert versehen | 해시값을 붙이다 |
 
 ## Sprechübung (말하기 연습)
 
@@ -796,8 +751,8 @@
    > 맞아, 급해. 하지만 먼저 식사부터.
 7. Aha, Vier-Augen-Prinzip. Genau das zählt.
    > 아하, 이중 확인 원칙이네. 그게 중요해.
-8. Wer nur nach dem Empfänger fragt, kennt den Inhalt.
-   > 수신자만 묻는 사람은 내용을 아는 거지.
+8. Wer nur über den Besitzer redet, kennt den Inhalt.
+   > 소유자 얘기만 하는 사람은 내용을 아는 거지.
 9. Ich, Frau Becker, Hausmeister Lupo als Zeuge und später zwei Kollegen.
    > 저, 베커 씨, 증인으로 관리인 루포 씨, 나중에 동료 두 명입니다.
 10. Gehen wir das Protokoll mal Zeile für Zeile durch, damit keine Lücke bleibt?

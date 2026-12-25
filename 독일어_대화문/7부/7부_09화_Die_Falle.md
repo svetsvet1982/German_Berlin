@@ -6,7 +6,7 @@
 - 첩보 기술: 안전가옥 수칙과 이동 중단 절차(Bewegungsstopp), 보안 사고 기록
 - 일상 대화 장면: Szene 1 (호텔 프런트에서 방 교환 요청), Szene 3 (약국에서 감기약 사기)
 - 이전 화 요약: 한나는 학자 «Dr. Lena Roth»로 하셀바흐를 만났고, 그는 말실수로 «Notar»를 언급했다. 호텔로 돌아오니 서류 가방이 바뀌어 있었고 세 번째 낱장이 사라졌다.
-- 다음 화 후크: 사본 속 낱장 3매의 마지막 줄 «Genua – Anker»(제노바—닻)가 출발 항구를 가리킨다.
+- 다음 화 후크: 촬영본 속 세 번째 낱장 뒷면의 연필 글씨 «Genua – Anker»(제노바—닻)가 길의 시작이자 끝을 가리킨다.
 
 ## 등장인물
 - **HANNA** — BND 요원. 커버가 흔들린 상태에서 선택해야 한다.
@@ -57,8 +57,8 @@
 **HANNA:** Ach so. Und sonst?
 > 아, 그렇군요. 그리고 또요?
 
-**REZEPTIONIST:** Na ja, um elf Uhr dreißig ein Techniker wegen des Safes.
-> 음, 열한 시 삼십 분에 금고 때문에 기술자가 왔네요.
+**REZEPTIONIST:** Und um elf Uhr dreißig ein Techniker wegen des Safes.
+> 그리고 열한 시 삼십 분에 금고 때문에 기술자가 왔네요.
 
 **HANNA:** Ein Techniker um halb zwölf? Man hatte mir doch gesagt, er komme erst am Nachmittag.
 > 열한 시 반에 기술자요? 오후에야 온다고 들었는데요.
@@ -90,11 +90,8 @@
 **REZEPTIONIST:** Wir haben Zimmer vierhundertachtzehn, ruhig und mit Hofblick. Nur einen Balkon gibt es nicht.
 > 418호가 있어요, 조용하고 안뜰 전망이에요. 다만 발코니는 없어요.
 
-**HANNA:** Das ist doch kein Nachteil. Ich nehme es.
-> 그건 단점 아니에요. 그 방으로 할게요.
-
-**HANNA:** Kann ich die Rechnung später bezahlen? Und buchen Sie die Nacht bitte unter einem anderen Namen.
-> 계산은 나중에 해도 될까요? 그리고 오늘 밤은 다른 이름으로 예약해 주세요.
+**HANNA:** Das ist doch kein Nachteil. Ich nehme es. Kann ich die Rechnung später bezahlen? Und buchen Sie die Nacht bitte unter einem anderen Namen.
+> 그건 단점 아니에요. 그 방으로 할게요. 계산은 나중에 해도 될까요? 그리고 오늘 밤은 다른 이름으로 예약해 주세요.
 
 **REZEPTIONIST:** Unter anderem Namen? Das ist ungewöhnlich. Ich brauche dafür einen Ausweis zum Vergleich.
 > 다른 이름으로요? 흔치 않네요. 그러려면 대조용 신분증이 필요해요.
@@ -125,8 +122,8 @@
 **HANNA:** Nein, nur ein Blatt ist weg. Und mein Cover ist halt angekratzt.
 > 아니요, 낱장 하나만 없어졌어요. 그리고 제 커버가 긁혔고요.
 
-**KONRAD:** Das ist mehr als angekratzt. Wenn Hasselbach nachgeprüft hat, weiß er, dass die Universität dich nicht kennt.
-> 긁힌 정도가 아니야. 하셀바흐가 확인했다면 대학이 너를 모른다는 걸 알아.
+**KONRAD:** Das ist mehr als angekratzt. Hasselbach hat vermutlich nachgeprüft, und dann hält deine Legende nicht mehr lange.
+> 긁힌 정도가 아니야. 하셀바흐가 아마 확인했을 테고, 그러면 네 커버는 오래 못 가.
 
 **HANNA:** Ich weiß. Deshalb ziehe ich um.
 > 알아요. 그래서 이사하는 거예요.
@@ -146,8 +143,8 @@
 **KONRAD:** Ja. Niemand würde dir einen Vorwurf machen, im Gegenteil. Du hast mehr erreicht, als wir erwarten konnten.
 > 그래. 누구도 너를 탓하지 않아, 오히려 그 반대야. 우리가 기대한 것보다 더 해냈어.
 
-**HANNA:** Das ist nett. Aber Blatt drei ist weg, und wir wissen ja nicht, was darauf steht.
-> 친절하시네요. 하지만 세 번째 낱장이 없어졌고, 거기 뭐가 있는지 모르잖아요.
+**HANNA:** Das ist nett. Aber Blatt drei ist weg, und das Original lässt sich nicht ersetzen.
+> 친절하시네요. 하지만 세 번째 낱장이 없어졌고, 원본은 대체할 수 없잖아요.
 
 **HANNA:** Wenn ich jetzt gehe, gehen sie in die nächste Stadt und räumen auch dort auf.
 > 지금 떠나면 그들은 다음 도시에서 또 치울 거예요.
@@ -193,11 +190,8 @@
 **APOTHEKERIN:** Buenos días. Was darf es denn sein?
 > 안녕하세요. 뭐가 필요하세요?
 
-**HANNA:** Guten Morgen. Ich habe seit gestern Halsschmerzen und trockenen Husten.
-> 안녕하세요. 어제부터 목이 아프고 마른기침이 나요.
-
-**HANNA:** Ich glaube, ich bekomme auch Schnupfen. Haben Sie etwas dagegen?
-> 콧물도 날 것 같아요. 뭐 좋은 약이 있나요?
+**HANNA:** Guten Morgen. Ich habe seit gestern Halsschmerzen und trockenen Husten. Ich glaube, ich bekomme auch Schnupfen. Haben Sie etwas dagegen?
+> 안녕하세요. 어제부터 목이 아프고 마른기침이 나요. 콧물도 날 것 같아요. 뭐 좋은 약이 있나요?
 
 **APOTHEKERIN:** Haben Sie denn Fieber?
 > 열이 있나요?
@@ -208,14 +202,11 @@
 **APOTHEKERIN:** Und Gliederschmerzen?
 > 몸살은요?
 
-**HANNA:** Nein. Ich bin erst vor drei Tagen in Lima angekommen, vermutlich ist es das Klima.
-> 아니요. 리마에 온 지 사흘밖에 안 됐으니 아마 기후 때문이겠죠.
+**HANNA:** Nein. Ich bin erst vor zwei Tagen in Lima angekommen, vermutlich ist es das Klima.
+> 아니요. 리마에 온 지 이틀밖에 안 됐으니 아마 기후 때문이겠죠.
 
-**APOTHEKERIN:** Das ist häufig bei Besuchern. Ich gebe Ihnen Lutschtabletten für den Hals.
-> 아, 방문객에게 흔해요. 목에는 사탕형 알약을 드릴게요.
-
-**APOTHEKERIN:** Dazu einen Saft gegen den Husten und ein Spray für die Nase.
-> 기침에는 시럽, 코에는 스프레이를 드릴게요.
+**APOTHEKERIN:** Das ist häufig bei Besuchern. Ich gebe Ihnen Lutschtabletten für den Hals. Dazu einen Saft gegen den Husten und ein Spray für die Nase.
+> 방문객에게 흔해요. 목에는 사탕형 알약을 드릴게요. 기침에는 시럽, 코에는 스프레이를 드릴게요.
 
 **HANNA:** Wie oft nehme ich die Lutschtabletten?
 > 알약은 얼마나 자주 먹나요?
@@ -226,11 +217,8 @@
 **HANNA:** Und der Saft? Wie oft und wann?
 > 시럽은요? 얼마나 자주, 언제 먹나요?
 
-**APOTHEKERIN:** Dreimal täglich einen Esslöffel, am besten nach dem Essen.
-> 그러니까 하루 세 번 한 큰술, 식후가 가장 좋아요.
-
-**APOTHEKERIN:** Und trinken Sie viel Tee, am besten mit Muña, einem Kraut aus den Anden.
-> 그리고 차를 많이 드세요, 안데스 허브인 무냐 차가 좋아요.
+**APOTHEKERIN:** Dreimal täglich einen Esslöffel, am besten nach dem Essen. Und trinken Sie viel Tee, am besten mit Muña, einem Kraut aus den Anden.
+> 하루 세 번 한 큰술, 식후가 가장 좋아요. 그리고 차를 많이 드세요, 안데스 허브인 무냐 차가 좋아요.
 
 **HANNA:** Ach so. Hilft das wirklich?
 > 아, 그래요? 정말 도움이 되나요?
@@ -242,7 +230,7 @@
 > 시럽을 알약과 같이 먹어도 되나요?
 
 **APOTHEKERIN:** Besser nicht. Lassen Sie eine halbe Stunde dazwischen, sonst überfordern Sie den Magen.
-> 안 하는 게 좋아요. 그냥 그 사이에 30분은 두세요, 안 그러면 위에 무리가 가요.
+> 안 하는 게 좋아요. 그 사이에 30분은 두세요, 안 그러면 위에 무리가 가요.
 
 **HANNA:** Und der Tee?
 > 차는요?
@@ -259,11 +247,8 @@
 **APOTHEKERIN:** Brauchen Sie eine Quittung?
 > 영수증 필요하세요?
 
-**HANNA:** Ja, bitte, mit Datum und Stempel. Meine Buchhaltung ist streng.
-> 네, 날짜와 도장 있는 걸로요. 제 경리가 엄격해서요.
-
-**HANNA:** Haben Sie übrigens auch Pflaster? Ich habe mich gestern an einem Papierrand geschnitten.
-> 그런데 반창고도 있나요? 어제 종이 모서리에 베였거든요.
+**HANNA:** Ja, bitte, mit Datum und Stempel. Meine Buchhaltung ist streng. Haben Sie übrigens auch Pflaster? Ich habe mich gestern an einem Papierrand geschnitten.
+> 네, 날짜와 도장 있는 걸로요. 제 회계팀이 엄격해서요. 그런데 반창고도 있나요? 어제 종이 모서리에 베였거든요.
 
 **APOTHEKERIN:** Natürlich, eine kleine Packung. Gute Besserung, Señora, und trinken Sie genug.
 > 그럼요, 작은 한 갑 드릴게요. 쾌유를 빌어요, 세뇨라, 물 충분히 드시고요.
@@ -285,11 +270,8 @@
 **HANNA:** Moment, heißt das, ich nehme keine Termine außerhalb der gesicherten Räume wahr?
 > 잠깐, 보안 구역 밖 일정은 잡지 않는다는 뜻이야?
 
-**JONAS:** Genau. Du ziehst in die Unterkunft, die die Botschaft für solche Fälle hat.
-> 맞아. 대사관이 이런 경우에 쓰는 숙소로 옮겨.
-
-**JONAS:** Keine festen Zeiten, keine Muster. Jede Fahrt über zwei verschiedene Routen.
-> 고정 시간도 패턴도 없고, 이동은 매번 두 경로 중 하나로 해.
+**JONAS:** Genau. Du ziehst in die Unterkunft, die die Botschaft für solche Fälle hat. Keine festen Zeiten, keine Muster. Jede Fahrt über zwei verschiedene Routen.
+> 맞아. 대사관이 이런 경우에 쓰는 숙소로 옮겨. 고정 시간도 패턴도 없고, 이동은 매번 두 경로 중 하나로 해.
 
 **HANNA:** Und wenn ich das Haus verlasse?
 > 집을 나설 땐?
@@ -297,26 +279,17 @@
 **JONAS:** Dann sagst du mir vorher Bescheid.
 > 그럼 미리 나한테 알려.
 
-**HANNA:** Klar. Und die Kommunikation? Ich möchte Valeria Quispe nicht gefährden.
-> 알았어. 그럼 통신은? 발레리아 키스페를 위험하게 하고 싶지 않아.
+**HANNA:** Klar. Und die Kommunikation? Ich möchte Valeria Quispe nicht gefährden. Sie ist unsere wichtigste Verbindung zu den Originalen.
+> 알았어. 그럼 통신은? 발레리아 키스페를 위험하게 하고 싶지 않아. 그분은 원본으로 가는 가장 중요한 연결이잖아.
 
-**HANNA:** Sie ist unsere wichtigste Verbindung zu den Originalen.
-> 그분은 원본으로 가는 가장 중요한 연결이잖아.
-
-**JONAS:** Sie bekommt eine eigene Notfallnummer, die auf meinem Gerät läuft, nicht auf deinem.
-> 그분에게는 내 기기로 연결되는 전용 비상 번호를 줄 거야.
-
-**JONAS:** Du rufst sie nur über mich an, und nie zweimal am selben Tag.
-> 넌 나를 통해서만 걸고, 같은 날 두 번은 안 돼, 알았지?
+**JONAS:** Sie bekommt eine eigene Notfallnummer, die auf meinem Gerät läuft, nicht auf deinem. Du rufst sie nur über mich an, und nie zweimal am selben Tag.
+> 그분에게는 내 기기로 연결되는 전용 비상 번호를 줄 거야. 넌 나를 통해서만 걸고, 같은 날 두 번은 안 돼, 알았지?
 
 **HANNA:** Das ist vernünftig. Und Hasselbach? Er hat vermutlich Kopien meiner Notizen gesehen.
 > 합리적이야. 그리고 하셀바흐는? 그는 아마 내 메모 사본을 봤을 거야.
 
-**JONAS:** Die Notizen waren verschlüsselt, soweit ich weiß.
-> 메모는 내가 알기로 암호화돼 있었어.
-
-**JONAS:** Aber wir müssen davon ausgehen, dass er Namen kennt: Quispe, Kraft, vielleicht Ferrando.
-> 하지만 그가 이름들, 키스페, 크라프트, 어쩌면 페라리까지 안다고 가정해야 해.
+**JONAS:** Die Notizen waren verschlüsselt, soweit ich weiß. Aber wir müssen davon ausgehen, dass er Namen kennt: Quispe, Kraft, vielleicht Ferrando.
+> 메모는 내가 알기로 암호화돼 있었어. 하지만 그가 이름들, 키스페, 크라프트, 어쩌면 페란도까지 안다고 가정해야 해.
 
 **HANNA:** Also, was heißt das?
 > 그럼 그게 무슨 뜻이야?
@@ -333,11 +306,8 @@
 **JONAS:** Einen Block vor dem Café steigen wir aus. Dann gehen wir halt zu Fuß einen Umweg und schauen, ob jemand dieselbe Richtung nimmt.
 > 카페 한 블록 전에서 내려. 그다음 돌아서 걸으며 같은 방향으로 오는 사람이 있나 봐.
 
-**HANNA:** Eine Überwachungserkennungsroute also. Gut, aber nicht über den Plaza Mayor.
-> 감시 탐지 루트네. 좋아, 하지만 광장은 안 돼.
-
-**HANNA:** Dort ist zu viel Betrieb und zu viele Kameras.
-> 거긴 사람도 너무 많고 카메라도 너무 많잖아.
+**HANNA:** Eine Überwachungserkennungsroute also. Gut, aber nicht über den Plaza Mayor. Dort ist zu viel Betrieb und zu viele Kameras.
+> 감시 탐지 루트네. 좋아, 하지만 광장은 안 돼. 거긴 사람도 너무 많고 카메라도 너무 많잖아.
 
 **JONAS:** Dann über die Seitenstraßen hinter der Kirche. Da gibt es zwei Durchgänge.
 > 좋아, 그럼 교회 뒤쪽 골목으로. 통로가 두 군데 있어.
@@ -366,11 +336,8 @@
 **JONAS:** Zeitpunkt, Ablauf, betroffene Gegenstände, Zeugen. Ohne die Meldung steht später nur dein Wort da.
 > 시각, 경위, 해당 물품, 목격자. 이게 없으면 나중에 네 말만 남잖아.
 
-**HANNA:** Ich diktiere dir die Fakten. Um neun Uhr zehn Zimmerservice, um elf Uhr dreißig ein Techniker.
-> 물론, 사실을 불러 줄게. 아홉 시 십 분 객실 청소, 열한 시 삼십 분 기술자.
-
-**HANNA:** Um fünfzehn Uhr zwanzig habe ich den Tausch entdeckt.
-> 그리고 열다섯 시 이십 분에 바꿔치기를 발견했지.
+**HANNA:** Ich diktiere dir die Fakten. Um neun Uhr zehn Zimmerservice, um elf Uhr dreißig ein Techniker. Um fünfzehn Uhr zwanzig habe ich den Tausch entdeckt.
+> 물론, 사실을 불러 줄게. 아홉 시 십 분 객실 청소, 열한 시 삼십 분 기술자. 그리고 열다섯 시 이십 분에 바꿔치기를 발견했지.
 
 **JONAS:** Schreib auch die Merkmale der falschen Tasche auf. Naht, Geruch, Gewicht.
 > 가짜 가방의 특징도 좀 적어. 박음질, 냄새, 무게.
@@ -401,17 +368,11 @@
 **HANNA:** Schau mal: zwei Zimmer, eine kleine Küche, ein Fenster zum Innenhof. Sogar ein Wasserkocher.
 > 봐, 방 두 개, 작은 부엌, 안뜰로 난 창문. 전기 주전자까지 있어.
 
-**JONAS:** Die Regeln hängen an der Tür. Kein Licht am Fenster, wenn es dunkel ist.
-> 규칙은 문에 붙어 있어. 어두울 때 창가 불을 켜면 안 돼.
+**JONAS:** Die Regeln hängen an der Tür. Kein Licht am Fenster, wenn es dunkel ist. Keine Gäste, keine Post. Der Hausmeister kommt nur nach vorheriger Ankündigung.
+> 규칙은 문에 붙어 있어. 어두울 때 창가 불을 켜면 안 돼. 손님도 우편물도 없고, 관리인은 사전 통지 후에만 와.
 
-**JONAS:** Keine Gäste, keine Post. Der Hausmeister kommt nur nach vorheriger Ankündigung.
-> 손님도 우편물도 없고, 관리인은 사전 통지 후에만 와.
-
-**HANNA:** Ich lese sie. Ich liebe Regeln, wenn sie zu meiner Sicherheit beitragen.
-> 읽어 볼게. 규칙은 내 안전에 도움이 되면 좋아해.
-
-**HANNA:** Hast du das Notfallpaket gesehen? Das mit den Papieren?
-> 비상 꾸러미 벌써 봤어? 서류 들어 있는 거.
+**HANNA:** Ich lese sie. Ich liebe Regeln, wenn sie zu meiner Sicherheit beitragen. Hast du das Notfallpaket gesehen? Das mit den Papieren?
+> 읽어 볼게. 규칙은 내 안전에 도움이 되면 좋아해. 비상 꾸러미 벌써 봤어? 서류 들어 있는 거.
 
 **JONAS:** Im Schrank unter der Spüle. Ein zweiter Pass, etwas Bargeld in drei Währungen.
 > 그럼, 싱크대 아래 수납장에. 두 번째 여권, 세 가지 통화의 현금 약간.
@@ -429,7 +390,7 @@
 > 무냐로 부탁해. 약사가 추천했거든. 정말 만병통치인지 모르겠지만.
 
 **JONAS:** Wirkt er auch gegen Ärger mit Direktoren? Dann nehme ich zwei Beutel.
-> 아, 지배인들과의 골칫거리에도 듣나? 그럼 티백 두 개 넣을게.
+> 이사들과의 골칫거리에도 듣나? 그럼 티백 두 개 넣을게.
 
 **HANNA:** Ich glaube nicht, aber wir probieren es aus. Jonas, eine Frage: Wann hast du entschieden, dass es eine Falle war?
 > 아닐 것 같지만 한번 시험해 보자. 요나스, 질문 하나. 언제 함정이라고 판단했어?
@@ -465,10 +426,10 @@
 > 두 번째는?
 
 **JONAS:** Nudeln mit Tomatensoße. Die gibt es morgen, wenn du brav bist.
-> 토마토 소스 파스타지, 당연히. 얌전히 굴면 내일 먹게 해 줄게.
+> 토마토 소스 파스타야. 얌전히 굴면 내일 먹게 해 줄게.
 
-**HANNA:** Dann bin ich ab jetzt brav. Gib mir den Teller, und sag mir, wann wir zur Botschaft müssen.
-> 그럼 지금부터 그냥 얌전히 있을게. 접시 줘, 그리고 언제 대사관에 가야 하는지 말해 줘.
+**HANNA:** Dann bin ich ab jetzt brav. Gib mir den Teller, und sag mir, wann wir zum Café müssen.
+> 그럼 지금부터 얌전히 있을게. 접시 줘, 그리고 언제 카페로 가야 하는지 말해 줘.
 
 **JONAS:** Um vier holt uns der Wagen ab, bis dahin essen wir in Ruhe.
 > 네 시에 차가 데리러 와, 그러니 그때까지는 느긋하게 먹자.
@@ -517,13 +478,13 @@
 > 이해해요, 정말로, 죄송합니다. 어제 제 호텔 방에서 세 번째 낱장을 도둑맞았어요.
 
 **VALERIA:** Gestohlen? Das ist ernst.
-> 도난요? 아, 심각하네요.
+> 도난요? 심각하네요.
 
 **HANNA:** Ich komme, um Sie zu warnen. Und eigentlich auch, um zu fragen, ob Ihre Fotos noch existieren.
 > 경고드리려고 왔어요. 그리고 사실 촬영본이 아직 있는지도 묻고 싶었어요.
 
-**VALERIA:** Ja, die gibt es. Ich habe sie gestern Abend im Archivsystem abgelegt, mit Zeitstempel und Hashwert.
-> 네, 있어요. 어젯밤 보관 시스템에 시각 기록과 해시값과 함께 저장했어요.
+**VALERIA:** Ja, die gibt es. Ich habe sie vorgestern Abend im Archivsystem abgelegt, mit Zeitstempel und Hashwert.
+> 네, 있어요. 그제 밤에 보관 시스템에 시각 기록과 해시값과 함께 저장했어요.
 
 **VALERIA:** Zweifach gespeichert, also einmal im Haus und einmal in einem externen Rechenzentrum.
 > 이중으로 저장했어요, 그러니까 하나는 내부에, 하나는 외부 데이터 센터에요.
@@ -532,7 +493,7 @@
 > 그럼 적어도 사본은 있네요. 원본이 계속 사라진 채라면 증거 가치는 어떤가요?
 
 **VALERIA:** Eingeschränkt. Ein Foto ist keine Urkunde.
-> 제한적이에요, 뭐. 사진은 문서 원본이 아니니까요.
+> 제한적이에요. 사진은 문서 원본이 아니니까요.
 
 **VALERIA:** Es belegt nur, dass das Blatt zu einem bestimmten Zeitpunkt in einem bestimmten Zustand existierte.
 > 특정 시점에 특정 상태로 낱장이 존재했음을 보여 줄 뿐이죠.
@@ -540,17 +501,11 @@
 **HANNA:** Also nützt es uns kaum?
 > 그럼 거의 쓸모없나요?
 
-**VALERIA:** Doch. Mit Protokoll, Hashwert und Übergabedokument ist es ein starkes Indiz.
-> 아니에요. 조서, 해시값, 인계 서류가 있으면 강한 정황이에요.
+**VALERIA:** Doch. Mit Protokoll, Hashwert und Übergabedokument ist es ein starkes Indiz. Und es zeigt, dass jemand das Original beiseitegeschafft hat.
+> 아니에요. 조서, 해시값, 인계 서류가 있으면 강한 정황이에요. 그리고 누군가 원본을 치웠다는 것도 보여 줘요.
 
-**VALERIA:** Und es zeigt, dass jemand das Original beiseitegeschafft hat.
-> 그리고 누군가 원본을 치웠다는 것도 보여 줘요.
-
-**JONAS:** Das ist wichtig. Frau Quispe, damit werden Sie auch zur Zeugin.
-> 중요해요. 키스페 씨, 그러면 당신도 증인이 되는 거죠.
-
-**JONAS:** Wir haben Mittel, Sie zu schützen, aber Sie müssen uns sagen, wenn Ihnen etwas auffällt.
-> 보호할 수단이 있지만 이상한 점이 있으면 알려 주셔야 합니다.
+**JONAS:** Das ist wichtig. Frau Quispe, damit werden Sie auch zur Zeugin. Wir haben Mittel, Sie zu schützen, aber Sie müssen uns sagen, wenn Ihnen etwas auffällt.
+> 중요해요. 키스페 씨, 그러면 당신도 증인이 되는 거죠. 보호할 수단이 있지만 이상한 점이 있으면 알려 주셔야 합니다.
 
 **VALERIA:** Mir ist heute schon etwas aufgefallen. Gegen elf Uhr rief ein Mann im Archiv an.
 > 오늘 이미 눈에 띈 게 있어요. 열한 시쯤 어떤 남자가 보관소에 전화했어요.
@@ -561,17 +516,11 @@
 **HANNA:** Und was haben Sie geantwortet?
 > 뭐라고 대답하셨어요?
 
-**VALERIA:** Dass das Archiv nur Auskünfte zu Beständen gibt, nicht zu Besuchern.
-> 보관소는 소장 자료 정보만 주고 방문객 정보는 안 준다고요.
+**VALERIA:** Dass das Archiv nur Auskünfte zu Beständen gibt, nicht zu Besuchern. Er soll sich schriftlich an die Leitung wenden. Dann habe ich aufgelegt.
+> 보관소는 소장 자료 정보만 주고 방문객 정보는 안 준다고요. 소장에게 서면으로 문의하라고 했어요. 그러고 그냥 끊었죠.
 
-**VALERIA:** Er soll sich schriftlich an die Leitung wenden. Dann habe ich aufgelegt.
-> 소장에게 서면으로 문의하라고 했어요. 그러고 그냥 끊었죠.
-
-**HANNA:** Das war genau richtig. Frau Quispe, ich muss mich bei Ihnen für etwas anderes entschuldigen.
-> 정확히 옳았어요. 키스페 씨, 다른 일로 사과드려야 해요.
-
-**HANNA:** Ich habe Sie in Gefahr gebracht, ohne es vorher zu sagen.
-> 미리 말하지 않고 당신을 위험에 빠뜨렸잖아요.
+**HANNA:** Das war genau richtig. Frau Quispe, ich muss mich bei Ihnen für etwas anderes entschuldigen. Ich habe Sie in Gefahr gebracht, ohne es vorher zu sagen.
+> 정확히 옳았어요. 키스페 씨, 다른 일로 사과드려야 해요. 미리 말하지 않고 당신을 위험에 빠뜨렸잖아요.
 
 **VALERIA:** Unsinn. Die Entscheidung habe ich selbst getroffen, als ich das Blatt gefunden habe.
 > 말도 안 돼요. 낱장을 발견했을 때 제가 직접 결정한 거잖아요.
@@ -579,8 +528,8 @@
 **VALERIA:** Und wenn wir schon über Gefahr reden: Könnten wir bitte aufhören, uns zu siezen?
 > 그리고 위험 얘기를 하는 김에, 서로 존댓말은 그만하면 안 될까요?
 
-**VALERIA:** Nach drei Tagen und einem Ceviche fühle ich mich nicht mehr wie eine Fremde.
-> 사흘과 세비체 한 접시 이후엔 낯선 사람이 아니잖아요.
+**VALERIA:** Nach zwei Tagen und einem Ceviche fühle ich mich nicht mehr wie eine Fremde.
+> 이틀과 세비체 한 접시 이후엔 낯선 사람이 아니잖아요.
 
 **HANNA:** Sehr gern. Ich bin Hanna.
 > 그래, 기꺼이. 난 한나야.
@@ -591,11 +540,8 @@
 **HANNA:** Zuerst möchte ich sie sehen. Ich war nur einen Moment mit dem Blatt allein und habe die Rückseite nicht ganz gelesen.
 > 우선 보고 싶어. 낱장과 단둘이 있었던 건 잠깐이라 뒷면은 다 읽지 못했어.
 
-**VALERIA:** Das Café gehört einem Freund meines Vaters, deshalb kenne ich alle Ausgänge.
-> 이 카페는 아버지 친구 분 거라 출구를 다 알아.
-
-**VALERIA:** Hinten durch die Küche kommt man in eine Seitengasse, falls du schnell weg musst.
-> 참고로 뒤쪽 부엌을 지나면 뒷골목으로 나가, 급히 나가야 하면.
+**VALERIA:** Das Café gehört einem Freund meines Vaters, deshalb kenne ich alle Ausgänge. Hinten durch die Küche kommt man in eine Seitengasse, falls du schnell weg musst.
+> 이 카페는 아버지 친구 분 거라 출구를 다 알아. 참고로 뒤쪽 부엌을 지나면 뒷골목으로 나가, 급히 나가야 하면.
 
 **HANNA:** Danke, das behalte ich. Und wie viel Zeit haben wir?
 > 고마워, 기억해 둘게. 시간은 얼마나 있지?
@@ -605,17 +551,11 @@
 
 ## Szene 8 — Café, Fortsetzung · 같은 카페, 이어서
 
-**VALERIA:** Also, ich habe die Aufnahmen auf dem Tablet. Vorderseite zuerst.
-> 자, 태블릿에 촬영본이 있어. 먼저 앞면이야.
+**VALERIA:** Also, ich habe die Aufnahmen auf dem Tablet. Vorderseite zuerst. Du siehst die Spalten: Schiff, Datum, Ticketnummer, Abfertigung.
+> 자, 태블릿에 촬영본이 있어. 먼저 앞면이야. 칸이 보이지, 선박, 날짜, 승선권 번호, 처리 주체.
 
-**VALERIA:** Du siehst die Spalten: Schiff, Datum, Ticketnummer, Abfertigung.
-> 칸이 보이지, 선박, 날짜, 승선권 번호, 처리 주체. 다른 낱장들과 같아.
-
-**HANNA:** Ach ja, in der Spalte «Abfertigung» stehen Kürzel: SV, HSA, K.
-> 아, 그래, «처리 주체» 칸에 약어가 있어. SV, HSA, K.
-
-**HANNA:** Das K taucht mehrmals auf. Weißt du, wofür es stehen könnte?
-> K가 여러 번 나와. 혹시 뭘 뜻하는지 알아?
+**HANNA:** Ach ja, in der Spalte «Abfertigung» stehen Kürzel: SV, HSA, K. Das K taucht mehrmals auf. Weißt du, wofür es stehen könnte?
+> 아, 그래, «처리 주체» 칸에 약어가 있어. SV, HSA, K. K가 여러 번 나와. 혹시 뭘 뜻하는지 알아?
 
 **VALERIA:** SV ist der Schulverein, HSA ist das Hilfswerk. Aber K, tja, weiß ich nicht.
 > SV는 학교 협회, HSA는 구호 단체야. 근데 K는, 글쎄, 모르겠어.
@@ -650,23 +590,20 @@
 **JONAS:** Die Linie ist ein Kreis.
 > 그러니 선이 아니라 원이야.
 
-**HANNA:** Oder die Schreiberin dieser Zeile will eben, dass wir das glauben.
+**HANNA:** Oder der Schreiber dieser Zeile will eben, dass wir das glauben.
 > 아니면 이 줄을 쓴 사람이 우리가 그렇게 믿기를 바라는 거지.
 
 **HANNA:** Jemand hat das ja mit Bleistift hinzugefügt, nachträglich, sehr klein, an einer Stelle, wo man es leicht übersieht.
 > 누군가 연필로, 나중에, 아주 작게, 쉽게 지나칠 자리에 덧붙였잖아.
 
-**VALERIA:** Passt zu meinem Befund von gestern.
-> 어제 내 소견과 맞아.
+**VALERIA:** Passt zu meinem Befund von vorgestern.
+> 그제 내 소견과 맞아.
 
 **VALERIA:** Die Randnotiz mit Hasselbachs Namen ist auch eine spätere Hand. Das Blatt hat halt mehrere Schichten.
-> 하셀바흐 이름의 여백 메모도 후대 손글씨야. 이 낱장에는 그냥 여러 층이 있어.
+> 하셀바흐 이름의 여백 메모도 후대 손글씨야. 이 낱장에는 여러 층이 있어.
 
-**HANNA:** Mehrere Schichten, mehrere Schreiber, mehrere Absichten. Na ja, die schönste und schlimmste Nachricht zugleich.
-> 여러 층, 여러 필자, 여러 의도라. 음, 가장 좋고 가장 나쁜 소식이야.
-
-**HANNA:** Ich schicke sie heute Konrad, verschlüsselt.
-> 오늘 콘라트에게 암호화해서 보낼게.
+**HANNA:** Mehrere Schichten, mehrere Schreiber, mehrere Absichten. Das ist die schönste und schlimmste Nachricht zugleich. Ich schicke Konrad heute eine Beschreibung davon, verschlüsselt.
+> 여러 층, 여러 필자, 여러 의도라. 가장 좋으면서 가장 나쁜 소식이야. 오늘 콘라트에게 그 설명을 암호화해서 보낼게.
 
 **JONAS:** Warte damit doch, bis wir in der Unterkunft sind.
 > 숙소에 도착할 때까지 기다려.
@@ -680,11 +617,8 @@
 **VALERIA:** Wenn mir etwas zustößt, soll jemand Zugriff haben, der sie richtig verwendet.
 > 나한테 무슨 일이 생기면 제대로 쓸 사람이 접근할 수 있어야 해.
 
-**HANNA:** Gut, wir regeln das über Jonas und die Botschaft, mit einem schriftlichen Vermerk.
-> 좋아, 요나스와 대사관을 통해 서면 기록으로 정리하자.
-
-**HANNA:** Dann ist es ein Vorgang, nicht nur ein Vertrauensversprechen.
-> 그러면 신뢰의 약속이 아니라 정식 절차가 돼.
+**HANNA:** Gut, wir regeln das über Jonas und die Botschaft, mit einem schriftlichen Vermerk. Dann ist es ein Vorgang, nicht nur ein Vertrauensversprechen.
+> 좋아, 요나스와 대사관을 통해 서면 기록으로 정리하자. 그러면 신뢰의 약속이 아니라 정식 절차가 돼.
 
 ## Szene 9 — Unterkunft, spätabends · 숙소, 늦은 밤
 
@@ -697,11 +631,8 @@
 **JONAS:** Na, lass hören.
 > 그래, 들어 보자.
 
-**HANNA:** Wir verlassen Lima eben in den nächsten achtundvierzig Stunden, nicht überstürzt, sondern geplant.
-> 앞으로 48시간 안에 리마를 떠나는 거야, 서두르지 않고 계획에 따라.
-
-**HANNA:** Der Weg geht ja nach Genua, und ich möchte vor Hasselbach dort sein.
-> 길은 제노바로 이어지고, 하셀바흐보다 먼저 거기 있고 싶어.
+**HANNA:** Wir verlassen Lima eben in den nächsten achtundvierzig Stunden, nicht überstürzt, sondern geplant. Der Weg geht ja nach Genua, und ich möchte vor Hasselbach dort sein.
+> 앞으로 48시간 안에 리마를 떠나는 거야, 서두르지 않고 계획에 따라. 길은 제노바로 이어지고, 하셀바흐보다 먼저 거기 있고 싶어.
 
 **JONAS:** Hasselbach ist nicht der Einzige.
 > 하셀바흐만이 아니야.
@@ -712,14 +643,14 @@
 **HANNA:** Das hatte ich auch bedacht. Deshalb muss die Reise eben über die Botschaft laufen, mit einem Namen, der nicht in Hotellisten steht.
 > 나도 생각했어. 그래서 이동은 호텔 명단에 없는 이름으로 대사관을 통해 해야 해.
 
-**HANNA:** Und ich will ja Marchetti anrufen, den italienischen Polizeiverbindungsmann, den Lucía uns empfohlen hat.
-> 그리고 루시아가 추천한 이탈리아 경찰 연락관 마르케티에게 전화할 거잖아.
+**HANNA:** Und ich will ja Marchetti kontaktieren, den italienischen Polizeiverbindungsmann, den Lucía uns empfohlen hat.
+> 그리고 루시아가 추천한 이탈리아 경찰 연락관 마르케티에게 연락할 거잖아.
 
 **JONAS:** Marchetti spricht Deutsch, guter Ruf.
 > 마르케티는 독일어를 하고 평판이 좋아.
 
-**JONAS:** Gut, ich schreibe ihm morgen früh über einen sicheren Kanal.
-> 좋아, 내일 아침 안전한 채널로 그에게 연락할게.
+**JONAS:** Ich schreibe ihm morgen früh über einen sicheren Kanal.
+> 내일 아침 안전한 채널로 그에게 연락할게.
 
 **HANNA:** Gut. Schreib ihm bitte nur, dass es um eine Anfrage zu Hafenunterlagen geht.
 > 좋아. 항만 문서에 관한 문의라고만 써 줘.
@@ -734,7 +665,7 @@
 > 내가 거절했는데, 이제 그게 용감한 건지 그냥 고집인지 모르겠어.
 
 **JONAS:** Beides, würde ich sagen. Aber du hast doch Gisela Hartl, Miriam Adler und diese Namenlosen im Hinterkopf. Du hast ihnen etwas versprochen.
-> 둘 다지. 하지만 넌 기젤라 하르틀과 미리암 아들러, 이름 없는 이들을 마음에 두고 있잖아. 말없이 그들에게 약속했어.
+> 둘 다지. 하지만 넌 기젤라 하르틀과 미리암 아들러, 이름 없는 이들을 마음에 두고 있잖아. 그들에게 뭔가 약속했잖아.
 
 **HANNA:** Das stimmt. Wenn ich jetzt gehe, wird aus ihren Aussagen nur Papier.
 > 맞아. 지금 떠나면 그들의 진술은 종이에 그치겠지.
@@ -766,11 +697,8 @@
 **HANNA:** Genau. Ich rufe morgen früh Lucía an, damit sie Marchetti informiert.
 > 맞아. 내일 아침 루시아에게 전화해서 마르케티에게 알리도록 할게.
 
-**JONAS:** Dann schlafen wir jetzt, und morgen früh machen wir den Plan für Genua.
-> 그럼 이제 자고, 내일 아침에 제노바 계획을 짜자.
-
-**JONAS:** Ich schlafe im anderen Zimmer, die Tür bleibt einen Spalt offen.
-> 나는 다른 방에서 자고, 문은 조금 열어 둘게.
+**JONAS:** Dann schlafen wir jetzt, und morgen früh machen wir den Plan für Genua. Ich schlafe im anderen Zimmer, die Tür bleibt einen Spalt offen.
+> 그럼 이제 자고, 내일 아침에 제노바 계획을 짜자. 나는 다른 방에서 자고, 문은 조금 열어 둘게.
 
 **HANNA:** Gute Nacht, Jonas. Und danke für den Tee, er hat wirklich geholfen.
 > 잘 자, 요나스. 차 고마워, 정말 도움이 됐어.
@@ -783,7 +711,7 @@
 | # | Deutsch | 한국어 |
 |---|---|---|
 | 1 | das Zimmer wechseln | 방을 바꾸다 |
-| 2 | sich an einem Zimmer zu schaffen machen | 방에서 몰래 손을 대다 |
+| 2 | sich in einem Zimmer zu schaffen machen | 방에서 몰래 손을 대다 |
 | 3 | der Generalschlüssel | 마스터키 |
 | 4 | der Arbeitsauftrag | 작업 지시서 |
 | 5 | den Bewegungsstopp anordnen | 이동 중단을 지시하다 |

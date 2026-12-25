@@ -79,13 +79,13 @@
 **KELLNERIN:** Soll ich es jetzt getrennt buchen?
 > 그럼 따로 계산하는 걸로 할까요?
 
-**YUSUF:** Aber gut. Dann bringe ich wenigstens den Kuchen mit meiner Gesundheit in Verbindung.
-> 뭐 좋아요. 그럼 적어도 케이크는 제 건강과 연결해서 계산하죠.
+**YUSUF:** Aber gut. Dann kann ich wenigstens den Kuchen als Forschungsausgabe verbuchen.
+> 뭐 좋아요. 그럼 적어도 케이크는 연구비로 처리할 수 있겠네요.
 
 ## Szene 2 — Café Lindenhof · kurz danach, Begrüßung am Tisch
 
 **CLARA:** Da seid ihr ja. Yusuf, schön, dich zu sehen. Und Sie müssen Frau Becker sein. Clara Voigt, wir kennen uns noch nicht.
-> 왔네. 유수프, 널 보니 반갑다. 그리고 당신이 베커 씨겠군요. 클라라 포크트예요, 우린 아직 서로 모르죠.
+> 왔네. 유수프, 널 보니 반갑다. 그리고 베커 씨 맞으시죠. 클라라 포크트예요, 우린 아직 서로 모르죠.
 
 **HANNA:** Guten Morgen, Frau Voigt. Freut mich. Yusuf hat erzählt, Sie recherchieren ja seit Wochen über automatisierte Konten im Netz.
 > 안녕하세요, 포크트 씨. 반가워요. 유수프가 몇 주째 온라인 자동화 계정을 취재 중이시라고 하더군요.
@@ -111,14 +111,14 @@
 **CLARA:** Das ist ein ungewöhnlicher Start für ein Gespräch beim Kaffee. Und welche Spielregeln wären das?
 > 커피 한잔 하는 자리의 시작치곤 특이하네요. 그 규칙이란 게 뭔가요?
 
-**JUDITH:** Erstens bleibt also alles auf öffentlich zugängliche Daten beschränkt. Zweitens geben wir keine Informationen über laufende Ermittlungen weiter.
+**JUDITH:** Erstens bleibt alles auf öffentlich zugängliche Daten beschränkt. Zweitens geben wir keine Informationen über laufende Ermittlungen weiter.
 > 첫째, 논의는 공개적으로 접근 가능한 데이터로 한정해요. 둘째, 진행 중인 수사 정보는 넘기지 않아요.
 
 **CLARA:** Und drittens?
 > 그리고 셋째는요?
 
 **JUDITH:** Drittens verlangen wir von Ihnen weder Quellen noch Namen.
-> 셋째, 우리는 당신에게 취재원이나 이름을 요구하지 않아요.
+> 셋째, 우리는 기자님께 취재원이나 이름을 요구하지 않아요.
 
 **CLARA:** Das klingt fair. Genau das brauche ich auch. Man soll mir später nicht vorwerfen, ich sei ein Werkzeug der Behörden.
 > 공정하게 들리네요. 저한테도 꼭 필요한 조건이에요. 나중에 제가 당국의 도구였다는 비난을 받고 싶지 않거든요.
@@ -283,7 +283,7 @@
 **CLARA:** Sonst bleibt die Aktivität gleich.
 > 다른 날엔 활동이 그대로예요.
 
-**HANNA:** Das ist interessant. Jemand arbeitet also nach dem sächsischen Feiertagskalender. Das ist ein schöner Fingerabdruck, so wenige Orte betrifft das.
+**HANNA:** Das ist interessant. Jemand arbeitet also nach dem sächsischen Feiertagskalender. Das ist ein schöner Fingerabdruck, denn das betrifft nur wenige Regionen.
 > 흥미롭네요. 누군가 작센주 공휴일 달력에 따라 일하는 거예요. 해당되는 곳이 얼마 안 되니 아주 좋은 지문이에요.
 
 **YUSUF:** Ich würde mal gern prüfen, ob es eine Schichtstruktur gibt.
@@ -316,11 +316,8 @@
 **HANNA:** Frau Voigt, warum haben Sie sich eigentlich für dieses Thema entschieden? Es gibt Dutzende Geschichten, die weniger Ärger bringen.
 > 포크트 씨, 그런데 왜 하필 이 주제를 택하셨어요? 덜 골치 아픈 이야기가 수십 개는 있을 텐데요.
 
-**CLARA:** Na ja, weil meine Großmutter in den Neunzigern noch Zeitungen gelesen hat, in denen jemand schrieb, was man sagen darf.
-> 제 할머니가 구십 년대까지도 무엇을 말해도 되는지 누군가 써 놓은 신문을 읽으셨기 때문이에요.
-
-**CLARA:** Ich will nicht wieder in so einer Welt landen, nur eben mit Algorithmen statt Zensoren.
-> 검열관 대신 알고리즘이 있을 뿐 다시 그런 세상이 되는 걸 원치 않아요.
+**CLARA:** Weil meine Großmutter in den Neunzigern Zeitungen las, in denen jemand schrieb, was man sagen darf. Ich will nicht wieder in so einer Welt landen, nur mit Algorithmen statt Zensoren.
+> 제 할머니가 구십 년대에 무엇을 말해도 되는지 누군가 써 놓은 신문을 읽으셨기 때문이에요. 검열관 대신 알고리즘이 있을 뿐 다시 그런 세상이 되는 걸 원치 않아요.
 
 ## Szene 5 — Yusufs Büro in der BND-Zentrale · Nachmittag, Netzwerkgraph
 
@@ -390,10 +387,7 @@
 **HANNA:** Redaktion ist schon ein hübsches Wort für eine Fabrik, die Meinungen herstellt. Gibt es weitere Anhaltspunkte, wo diese Redaktion sitzt?
 > 편집실은 의견을 찍어 내는 공장에 어울리는 예쁜 이름이네. 그 편집실이 어디 있는지 다른 단서도 있어?
 
-**YUSUF:** Die Uhrzeitmuster passen zu Mitteleuropa, die Feiertage zu Sachsen.
-> 시각 패턴은 중부 유럽에, 공휴일은 작센에 맞아.
-
-**YUSUF:** Einige Konten benutzen Redewendungen, die eher im Osten üblich sind. Das ist schwach, aber es passt ins Bild.
+**YUSUF:** Die Uhrzeitmuster passen zu Mitteleuropa, die Feiertage zu Sachsen. Einige Konten benutzen Redewendungen, die eher im Osten üblich sind. Das ist schwach, aber es passt ins Bild.
 > 일부는 동쪽에서 더 흔한 관용구를 써. 약한 근거지만 그림엔 맞아.
 
 **HANNA:** Mir fehlt eigentlich noch die organisatorische Seite. Jemand bezahlt diese Leute und besorgt Rechner, Verträge, Räume. Wie kommen wir an die Firma?
@@ -477,16 +471,13 @@
 > 꽤 흥미롭네.
 
 **YUSUF:** Einer erwähnt sogar einen Vorgesetzten, der früher bei der Staatssicherheit gewesen sei.
-> 한 명은 전직 국가보위부 출신 상관까지 언급했고.
+> 한 명은 예전에 슈타지에 있었던 상관까지 언급했고.
 
 **HANNA:** Das ist schon stark, aber noch kein Beweis. Es gibt viele Firmen, die Ehemalige aufgebaut haben und die heute ganz anständig arbeiten.
 > 강력하지만 아직 증거는 아니야. 옛 인사들이 세웠지만 지금은 아주 정직하게 일하는 회사도 많잖아.
 
-**YUSUF:** Natürlich nicht. Ich markiere es eben als Hypothese, als nicht belegt.
-> 물론이지. 그래서 가설로, 입증되지 않았다고 표시할게.
-
-**YUSUF:** Vielleicht ist es auch eine falsche Fährte, das müssen wir offen halten.
-> 어쩌면 거짓 단서일 수도 있어, 열어 둬야 해.
+**YUSUF:** Natürlich nicht. Ich markiere es eben als Hypothese, als nicht belegt. Vielleicht ist es auch eine falsche Fährte, das müssen wir offen halten.
+> 물론이지. 그래서 가설로, 입증되지 않았다고 표시할게. 어쩌면 거짓 단서일 수도 있어, 열어 둬야 해.
 
 **HANNA:** Okay, das lassen wir offen.
 > 좋아, 그건 열어 두자.
@@ -523,8 +514,8 @@
 **HANNA:** Für heute reicht der Einzelfahrschein. Bezahlen können Sie mit Karte oder Münzen.
 > 오늘은 일회권으로 충분해요. 카드나 동전으로 결제하시면 돼요.
 
-**FAHRGAST:** Ach, jetzt klappt's, danke! Auf welchem Gleis fährt die U8 nach Hermannstraße?
-> 아, 이제 되네요, 고마워요! U8 헤르만슈트라세행은 몇 번 승강장이죠?
+**FAHRGAST:** Ach, jetzt klappt's, danke! Auf welchem Gleis fährt die U6 Richtung Alt-Mariendorf?
+> 아, 이제 되네요, 고마워요! U6 알트마리엔도르프 방면은 몇 번 승강장이죠?
 
 **HANNA:** Eine Ebene tiefer, dann links, da hängt ein Schild. Gute Fahrt!
 > 한 층 아래로 내려가 왼쪽이에요, 표지판이 걸려 있어요. 즐거운 여행 되세요!
@@ -583,18 +574,18 @@
 > 이미지 역검색도 마찬가지야. 공개적으로 접근 가능한 데이터 분석이지 감시가 아니야.
 
 **YUSUF:** Und was ist mit den Konten selbst? Wenn ich die Betreiber herausfinden will, müsste ich auf Daten der Plattformen zugreifen.
-> 그럼 계정 자체는요? 운영자를 알아내려면 플랫폼의 데이터에 접근해야 하는데요.
+> 그럼 계정 자체는? 운영자를 알아내려면 플랫폼의 데이터에 접근해야 하는데요.
 
 **JUDITH:** Das geht eben nur über ein förmliches Auskunftsersuchen an die Plattformen.
 > 그건 플랫폼에 대한 정식 정보 제공 요청으로만 가능해.
 
 **YUSUF:** Und was braucht man dafür?
-> 그러려면 뭐가 필요해요?
+> 그러려면 뭐가 필요해?
 
 **JUDITH:** Dafür brauche ich eine Rechtsgrundlage und einen konkreten Verdacht. Ich bereite das vor. Aber die Plattformen sitzen teils im Ausland und antworten langsam.
 > 법적 근거와 구체적인 혐의가 필요해. 내가 준비할게. 하지만 플랫폼들은 일부 외국에 있어서 응답이 느려.
 
-**HANNA:** Und wenn sie nicht antwortet?
+**HANNA:** Und wenn keine Antwort kommt?
 > 그리고 답이 안 오면?
 
 **JUDITH:** Dann erinnere ich halt nach einer Woche schriftlich. Ich dokumentiere jeden Versuch, damit später niemand sagen kann, wir hätten nichts unternommen.
@@ -603,17 +594,17 @@
 **HANNA:** Wie lange müssen wir damit rechnen?
 > 얼마나 걸릴 걸로 봐야 해?
 
-**JUDITH:** Realistisch sind also zwei bis drei Wochen. Wenn die Betreiber ihre Spuren verwischen, ist das sehr lang.
+**JUDITH:** Realistisch sind zwei bis drei Wochen. Wenn die Betreiber ihre Spuren verwischen, ist das sehr lang.
 > 현실적으로는 이 주에서 삼 주야. 운영자들이 흔적을 지우면 아주 긴 시간이지.
 
 **YUSUF:** Zwei bis drei Wochen? Das ist lang.
-> 이 주에서 삼 주요? 길어요.
+> 이 주에서 삼 주? 길다.
 
 **JUDITH:** Deshalb schlage ich einen zweiten Weg vor: Wir bitten die zuständige Landesbehörde, die Firma in Dresden formal zu überprüfen.
 > 그래서 두 번째 길을 제안해. 담당 주 관청에 드레스덴 회사를 공식 점검해 달라고 요청하는 거야.
 
 **YUSUF:** Das wäre doch ein Signal an die Firma. Dann wissen die, dass jemand ihr Netzwerk im Visier hat.
-> 하지만 그건 회사에 신호가 될 텐데요. 그럼 누가 자기들 네트워크를 겨냥한다는 걸 알게 되잖아요.
+> 하지만 그건 회사에 신호가 될 텐데. 그럼 누가 자기들 네트워크를 겨냥한다는 걸 알게 되잖아.
 
 **JUDITH:** Ja, deshalb rate ich zum Warten.
 > 맞아, 그래서 기다리라고 권하는 거야.
@@ -624,14 +615,14 @@
 **JUDITH:** Zuerst brauchen wir einen Beleg, dass Aktivität von dort ausgeht, der nicht aus Spekulation kommt.
 > 먼저 거기서 활동이 나온다는, 추측이 아닌 근거가 필요해.
 
-**HANNA:** Dann ist die Frage eben, wie wir die Verbindung nach Dresden anders belegen. Yusuf, könnte man einen Standort verraten, ohne die Betreiber direkt zu überprüfen?
-> 그럼 질문은 드레스덴 연결을 달리 어떻게 입증하느냐야. 유수프, 운영자를 직접 조사하지 않고 위치를 드러낼 수 있을까?
+**HANNA:** Dann ist die Frage eben, wie wir die Verbindung nach Dresden anders belegen. Yusuf, könnte man einen Standort ermitteln, ohne die Betreiber direkt zu überprüfen?
+> 그럼 질문은 드레스덴 연결을 달리 어떻게 입증하느냐야. 유수프, 운영자를 직접 조사하지 않고 위치를 알아낼 수 있을까?
 
 **YUSUF:** Vielleicht. Manche Systeme zeigen ja bei Beiträgen Zeitzone und Browser-Typ an.
 > 어쩌면요. 일부 시스템은 게시물에 시간대와 브라우저 종류를 표시해요.
 
-**HANNA:** Aha, und wie?
-> 아하, 어떻게?
+**HANNA:** Aha, und sonst?
+> 아하, 그리고 또?
 
 **YUSUF:** Oder sie lassen Rückschlüsse auf das Netzwerk zu. Mit einer richterlichen Anordnung könnte ich das auswerten, ohne dass die Firma es merkt.
 > 아니면 네트워크를 추정할 수 있게 해요. 법관의 명령이 있으면 회사가 모르게 분석할 수 있고요.
@@ -642,34 +633,34 @@
 **YUSUF:** Ich suche dabei auch die Knotenpunkte der Cluster, die zuerst posten.
 > 그때 군집에서 가장 먼저 글을 올리는 결절점도 찾을게요.
 
-**JUDITH:** Dann formuliere ich also zwei getrennte Anträge. Einen für die Plattformdaten und einen für eine vorsichtige technische Analyse mit den Zeitstempeln.
+**JUDITH:** Dann formuliere ich zwei getrennte Anträge. Einen für die Plattformdaten und einen für eine vorsichtige technische Analyse mit den Zeitstempeln.
 > 그럼 두 개의 별도 신청서를 쓸게. 하나는 플랫폼 데이터용, 하나는 타임스탬프를 쓰는 신중한 기술 분석용이야.
 
 **YUSUF:** Und was brauchst du von mir?
-> 그럼 저한테 뭐가 필요해요?
+> 그럼 나한테 뭐가 필요해?
 
 **JUDITH:** Ich brauche von dir bis morgen Mittag eine knappe Begründung.
 > 내일 정오까지 네 간결한 소명서가 필요해.
 
 **YUSUF:** Bekommst du, klar. Ich schreibe die Methode so auf, dass sie jeder prüfen kann, der kein Informatiker ist.
-> 줄게요. 방법은 정보 전문가가 아니어도 누구든 검증할 수 있게 적을게요.
+> 줄게. 방법은 정보 전문가가 아니어도 누구든 검증할 수 있게 적을게.
 
 ## Szene 9 — Imbiss an der Friedrichstraße · Abend, Abendessen im Stehen
 
 **VERKÄUFER:** Guten Abend, was darf es sein? Heute haben wir Dönerteller, Falafel im Fladenbrot und eine ganz gute Linsensuppe.
 > 안녕하세요, 뭘 드릴까요? 오늘은 도너 접시, 팔라펠 샌드위치, 그리고 꽤 괜찮은 렌즈콩 수프가 있어요.
 
-**YUSUF:** Ich nehme also einmal Falafel im Fladenbrot, mit allem. Aber bitte nur wenig scharfe Soße. Mein Magen ist heute nicht auf meiner Seite.
+**YUSUF:** Ich nehme einmal Falafel im Fladenbrot, mit allem. Aber bitte nur wenig scharfe Soße. Mein Magen ist heute nicht auf meiner Seite.
 > 팔라펠 샌드위치 하나요, 전부 넣어서요. 그런데 매운 소스는 조금만요. 오늘은 제 위장이 제 편이 아니라서요.
 
 **VERKÄUFER:** Kein Problem. Und für die Dame?
-> 문제없어요. 그럼 아가씨께는요?
+> 문제없어요. 그럼 일행분께는요?
 
 **HANNA:** Ich hätte gern mal die Linsensuppe, ohne Brot, und ein Glas Ayran. Können wir hier im Stehen essen, oder muss man drinnen sitzen?
 > 전 렌즈콩 수프를 빵 없이, 그리고 아이란 한 잔 주세요. 여기서 서서 먹어도 되나요, 아니면 안에 앉아야 하나요?
 
 **VERKÄUFER:** Stehtisch am Fenster, da ist noch frei. Das macht zusammen elf Euro dreißig. Wenn Sie nächste Woche wiederkommen, bekommen Sie mit dieser Karte einen Tee gratis.
-> 창가 스탠딩 테이블이 아직 비어 있어요. 합쳐서 십일 유로 삼십이에요. 다음 주에 다시 오시면 이 카드로 차 한 잔을 무료로 드려요.
+> 창가 스탠딩 테이블이 아직 비어 있어요. 합쳐서 십일 유로 삼십 센트예요. 다음 주에 다시 오시면 이 카드로 차 한 잔을 무료로 드려요.
 
 **YUSUF:** Hanna, siehst du? Diese Stammkundenkarte ist doch ein viel ehrlicheres System als alle Spendenkonten, die wir kennen.
 > 한나, 봤어? 이 단골 카드는 우리가 아는 모든 기부 계좌보다 훨씬 정직한 시스템이야.
@@ -692,23 +683,23 @@
 **YUSUF:** Versprochen, bis zum letzten Bissen.
 > 약속해, 마지막 한 입까지는.
 
-**HANNA:** Na los, frag.
-> 자, 물어봐.
+**HANNA:** Gut. Worüber reden wir dann?
+> 좋아. 그럼 무슨 얘기를 해?
 
 **YUSUF:** Erzähl mir lieber mal, was dich an dieser Clara beeindruckt hat. Ich habe gesehen, wie du sie angeschaut hast.
-> 차라리 클라라의 어떤 점이 인상적이었는지 말해 줘. 네가 그녀를 어떻게 봤는지 봤거든.
+> 차라리 클라라의 어떤 점이 인상적이었는지 말해 줘. 네가 클라라를 어떻게 쳐다봤는지 봤거든.
 
 **HANNA:** Dass sie ihre Grenzen so klar gezogen hat.
-> 그녀가 경계를 그렇게 분명히 그은 거.
+> 클라라가 경계를 그렇게 분명히 그은 거.
 
 **YUSUF:** Und das hat dir gefallen?
 > 그게 마음에 들었어?
 
 **HANNA:** Sie wollte keine Spielfigur sein, und das respektiere ich, auch wenn es unsere Arbeit komplizierter macht.
-> 말이 되고 싶지 않다고 했고, 우리 일이 복잡해져도 그건 존중해.
+> 장기말이 되고 싶지 않다고 했고, 우리 일이 복잡해져도 그건 존중해.
 
 **YUSUF:** Das passt zu ihr. Sie hat mir mal gesagt, sie traue keinem Dienst, auch uns nicht.
-> 그녀답네. 언젠가 어떤 정보기관도, 우리도 믿지 않는다고 했어.
+> 클라라답네. 언젠가 어떤 정보기관도, 우리도 믿지 않는다고 했어.
 
 **HANNA:** Ach, wirklich?
 > 아, 정말?
@@ -733,8 +724,8 @@
 **HANNA:** Guten Morgen, Frau Voigt.
 > 좋은 아침이에요, 포크트 씨.
 
-**CLARA:** Ihre Kollegin Frau Maier hat mir ihre Durchwahl gegeben, falls ich etwas Wichtiges hätte.
-> 동료이신 마이어 씨가 중요한 게 생기면 쓰라고 직통번호를 알려 줬어요.
+**CLARA:** Ihre Kollegin Frau Maier hat mir Ihre Durchwahl gegeben, falls ich etwas Wichtiges hätte.
+> 동료이신 마이어 씨가 중요한 게 생기면 쓰라고 베커 씨 직통번호를 알려 줬어요.
 
 **HANNA:** Kein Problem, ich bin schon im Büro. Was haben Sie denn?
 > 괜찮아요, 이미 사무실에 있어요. 뭘 찾으셨어요?
@@ -748,8 +739,8 @@
 **CLARA:** Das Ergebnis ist eindeutig: Drei Schreibstile wiederholen sich in allen Clustern.
 > 결과는 분명해요. 모든 군집에서 글쓰기 문체 세 가지가 반복돼요.
 
-**HANNA:** Drei Stile bei mehreren hundert Konten? Echt? Dann stecken hinter allem vermutlich nur wenige Autoren, die sich abwechseln.
-> 수백 개 계정에 문체가 셋이라고요? 그럼 모든 것의 뒤에는 번갈아 쓰는 소수의 작성자만 있겠네요.
+**HANNA:** Drei Stile bei über hundert Konten? Dann stecken hinter allem vermutlich nur wenige Autoren, die sich abwechseln.
+> 백 개 넘는 계정에 문체가 셋이라고요? 그럼 모든 것의 뒤에는 번갈아 쓰는 소수의 작성자만 있겠네요.
 
 **CLARA:** Das ist halt meine Vermutung. Einer schreibt kurze, scharfe Sätze mit viel Ironie, einer lange, belehrende Sätze.
 > 그게 제 추측이에요. 한 명은 아이러니가 많은 짧고 날카로운 문장, 한 명은 길고 훈계하는 문장을 써요.
@@ -763,8 +754,8 @@
 **HANNA:** Das ist ein Fingerabdruck im Schreibverhalten, den man nicht so leicht ablegt. Und dazu passen die Schläferkonten und die Schichtstruktur, die Yusuf gefunden hat.
 > 쉽게 벗어 버릴 수 없는 글쓰기의 지문이네요. 그리고 잠자는 계정들과 유수프가 찾은 교대 구조와도 맞아요.
 
-**CLARA:** Genau, das ist die Idee.
-> 맞아요, 바로 그거예요.
+**CLARA:** Genau, so sehe ich das auch.
+> 맞아요, 저도 그렇게 봐요.
 
 **HANNA:** Die Frage ist, ob die Leute wissen, wofür sie arbeiten, oder ob sie nur Texte nach Vorgabe abliefern.
 > 문제는 그 사람들이 무엇을 위해 일하는지 아는지, 아니면 정해진 대로 글을 납품하는지예요.
@@ -782,7 +773,7 @@
 > 그렇다면 나중에 절차가 열리면 증인일 수도 있겠네요. 하지만 지금 결정할 일은 아니에요.
 
 **CLARA:** Richtig. Noch etwas: Ich werde mich in den nächsten Tagen kaum melden können, weil ich nach Erfurt reise.
-> 맞아요. 하나 더. 앞으로 며칠은 에어푸르트에 가야 해서 연락이 거의 안 될 거예요.
+> 맞아요. 하나 더. 앞으로 며칠은 에르푸르트에 가야 해서 연락이 거의 안 될 거예요.
 
 **HANNA:** Kein Problem, ich verstehe.
 > 문제없어요, 이해해요.
@@ -793,7 +784,7 @@
 **HANNA:** Das nehme ich doch gern. Danke für Ihre Offenheit. Eine Zusammenarbeit zwischen uns bleibt schwierig, aber sie lohnt sich.
 > 기꺼이 받을게요. 솔직하게 대해 주셔서 감사해요. 우리 사이의 협력은 계속 어렵겠지만 가치가 있어요.
 
-**CLARA:** Wir werden sehen. Machen Sie es gut, Frau Becker. Und sagen Sie Yusuf, er soll seinen Kaffee nicht schon wieder beschweren.
+**CLARA:** Wir werden sehen. Machen Sie es gut, Frau Becker. Und sagen Sie Yusuf, er soll sich nicht schon wieder über seinen Kaffee beschweren.
 > 두고 보죠. 잘 지내세요, 베커 씨. 그리고 유수프에게 커피 가지고 또 투덜대지 말라고 전해 주세요.
 
 **HANNA:** Mache ich. Und sollten Sie etwas Verdächtiges bemerken, melden Sie sich bitte sofort.
@@ -807,8 +798,8 @@
 **HANNA:** Ich bin noch hier und trinke den dritten Tee des Abends. Was ist es denn?
 > 아직 여기서 오늘 저녁 세 번째 차를 마시고 있어. 뭔데?
 
-**YUSUF:** Clara hat mir doch vor einer Stunde einen Auszug aus einem öffentlichen Forum geschickt.
-> 클라라가 한 시간 전에 공개 포럼 발췌를 보냈어.
+**YUSUF:** Judith hat mir vor einer Stunde einen Auszug aus einem öffentlichen Forum weitergeleitet, den Clara ihr geschickt hat.
+> 유디트가 한 시간 전에 클라라가 보낸 공개 포럼 발췌를 나한테 전달해 줬어.
 
 **HANNA:** Was für ein Auszug?
 > 무슨 발췌야?
@@ -825,8 +816,8 @@
 **HANNA:** Und die Uhrzeit?
 > 그리고 시각은?
 
-**YUSUF:** Und der Zeitstempel des Fehlers passt zu der Schicht, die wir gestern abgegrenzt haben: dreiundzwanzig Uhr vierzig.
-> 그리고 오류의 타임스탬프는 우리가 어제 구분한 교대조와 맞아. 이십삼 시 사십 분.
+**YUSUF:** Der Zeitstempel des Fehlers passt zu der Schicht, die wir gestern abgegrenzt haben: dreiundzwanzig Uhr vierzig.
+> 오류의 타임스탬프는 우리가 어제 구분한 교대조와 맞아. 이십삼 시 사십 분.
 
 **HANNA:** Nachts um dreiundzwanzig Uhr vierzig sitzt also jemand in Dresden vor dem Rechner.
 > 그러니까 밤 이십삼 시 사십 분에 누군가 드레스덴에서 컴퓨터 앞에 앉아 있다는 거네.
@@ -870,8 +861,8 @@
 **YUSUF:** Ich habe den Eindruck, da sitzt gerade jemand, der noch nicht weiß, dass wir ihn bemerkt haben.
 > 아직 우리가 자기를 알아챘다는 걸 모르는 누군가가 지금 앉아 있다는 느낌이야.
 
-**HANNA:** Dann sollte er es eben noch eine Weile nicht erfahren. Wir fahren übermorgen nach Dresden, ohne dass jemand es erwartet.
-> 그럼 한동안은 몰라야지. 모레 우린 아무도 예상하지 못하게 드레스덴으로 간다.
+**HANNA:** Dann sollte er es eben noch eine Weile nicht erfahren. Wir fahren bald nach Dresden, ohne dass jemand es erwartet.
+> 그럼 한동안은 몰라야지. 곧 우린 아무도 예상하지 못하게 드레스덴으로 간다.
 
 ## Sprechübung (말하기 연습)
 
@@ -906,7 +897,7 @@
 |---|---|---|---|
 | Was darf es sein? | Einen Cappuccino und ein Stück Apfelkuchen, bitte. | Ein Stück Apfelkuchen und einen Cappuccino, bitte. | 뭘 드릴까요? / 카푸치노 하나와 사과 케이크 한 조각 주세요. / 사과 케이크 한 조각과 카푸치노 하나 주세요. |
 | Kartenzahlung oder bar? | Karte, bitte. Getrennt, wenn das mal geht. | Mit Karte, bitte, und getrennt. | 카드로 하시겠어요, 현금으로 하시겠어요? / 카드로요, 가능하면 따로요. / 카드로 따로 부탁해요. |
-| Wie lange müssen wir damit rechnen? | Realistisch sind also zwei bis drei Wochen. | Mit zwei bis drei Wochen müsst ihr rechnen. | 얼마나 걸릴 걸로 봐야 해? / 현실적으로는 이 주에서 삼 주야. / 이 주에서 삼 주는 각오해야 해. |
+| Wie lange müssen wir damit rechnen? | Realistisch sind zwei bis drei Wochen. | Mit zwei bis drei Wochen müsst ihr rechnen. | 얼마나 걸릴 걸로 봐야 해? / 현실적으로는 이 주에서 삼 주야. / 이 주에서 삼 주는 각오해야 해. |
 | Und die anderen? | Bei vier gehören die Fotos tatsächlich einer realen Person in einem anderen Land. | Vier Fotos stammen von einer echten Person im Ausland. | 그럼 나머지는요? / 네 장은 실제로 다른 나라 실존 인물의 사진이었어요. / 네 장은 외국의 진짜 사람 사진이에요. |
 | Wer ist dort Geschäftsführer? | Offiziell halt ein Lutz Brandl, Jahrgang neunzehnhundertsiebzig. | Lutz Brandl, geboren neunzehnhundertsiebzig. | 거기 대표가 누구야? / 공식적으로는 루츠 브란들이고 천구백칠십 년생이야. / 루츠 브란들, 천구백칠십 년생이야. |
 | Und der Standort ist wo? | Die Kennung weist auf ein Netz in Dresden hin. | In Dresden, bei einem dortigen Anbieter. | 그래서 위치가 어디야? / 식별자는 드레스덴의 한 네트워크를 가리켜. / 드레스덴, 그곳의 한 사업자야. |

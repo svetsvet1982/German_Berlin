@@ -30,7 +30,7 @@
 **KONRAD:** Und? Von wem ist sie denn?
 > 그래서? 누가 보냈지?
 
-**HANNA:** Von Wolfgang Tessmer. Er will eben nur mit mir sprechen.
+**HANNA:** Von Wolfgang Tessmer. Er will nur mit mir sprechen.
 > 볼프강 테스머요. 저하고만 이야기하겠대요.
 
 **KONRAD:** Tessmer? Doch nicht der Mann aus der Akte der Alten Kameraden?
@@ -48,7 +48,7 @@
 **HANNA:** Mir geht es genauso. Was steckt denn dahinter?
 > 저도 마찬가지예요. 뭐가 숨어 있을까요?
 
-**HANNA:** Entweder hat er Angst, oder er will halt etwas verkaufen.
+**HANNA:** Entweder hat er Angst, oder er will etwas verkaufen.
 > 겁이 났거나, 뭘 팔고 싶거나 둘 중 하나겠죠.
 
 **KONRAD:** Und die dritte Möglichkeit?
@@ -57,7 +57,7 @@
 **HANNA:** Er will uns jemanden zeigen, den wir besser nicht sehen sollen.
 > 우리가 보지 않는 게 나은 사람을 보여 주려는 거죠.
 
-**KONRAD:** Alle drei sind plausibel. Deshalb gehen wir eben mit Plan hin.
+**KONRAD:** Alle drei sind plausibel. Deshalb gehen wir mit einem Plan hin.
 > 셋 다 그럴듯해. 그러니까 계획을 세워서 가자.
 
 **HANNA:** Einverstanden. Und deine Bedingung?
@@ -120,13 +120,13 @@
 **KONRAD:** Moment mal, du hast Sie gesagt. Wir sind doch unter uns.
 > 잠깐, «당신»이라고 했구나. 우리끼리인데.
 
-**HANNA:** Oh, Entschuldige, das war ein Versprecher.
+**HANNA:** Oh, entschuldige, das war ein Versprecher.
 > 아, 미안해요, 말실수였어요.
 
 **KONRAD:** Schon gut, ich nehme es als Kompliment. Also, was brauchst du von mir?
 > 괜찮아, 칭찬으로 받아들이마. 그래서 나한테 필요한 게 뭐니?
 
-**HANNA:** Also, ich brauche eine Genehmigung für einen Treffpunkt außerhalb der Stadtmitte.
+**HANNA:** Ich brauche eine Genehmigung für einen Treffpunkt außerhalb der Stadtmitte.
 > 시내 중심 밖 접선 장소의 승인이요.
 
 **HANNA:** Am besten ein Ort, den Tessmer nicht seit Jahren kennt.
@@ -135,8 +135,8 @@
 **KONRAD:** Dann nimm doch die Gartenanlage in Köpenick. Dort gibt es ein Vereinsheim mit Café.
 > 그럼 쾨페닉 정원 단지를 쓰렴. 거기 클럽하우스에 카페가 있어.
 
-**KONRAD:** Ja, unauffällig und am Wochentag fast leer. Man sieht jeden, der kommt.
-> 응, 눈에 띄지 않고 평일엔 거의 비어 있지. 오는 사람은 다 보여.
+**KONRAD:** Unauffällig und am Wochentag fast leer. Man sieht jeden, der kommt.
+> 눈에 띄지 않고 평일엔 거의 비어 있지. 오는 사람은 다 보여.
 
 **HANNA:** Gut, das passt. Ich verabrede mich für heute um halb vier.
 > 딱 맞네요. 오늘 3시 30분으로 약속 잡을게요.
@@ -198,7 +198,7 @@
 > 전화가 없으면 15분 뒤에 경보로 간주해.
 
 **HANNA:** Und wenn er es mal vergisst? Er ist alt und zerstreut.
-> 한 번 잊어버리면? 늙고 정신도 없잖아.
+> 한 번 잊어버리면? 나이도 많고 정신도 없잖아.
 
 **YUSUF:** Dann gilt die Ersatzzeit: einundzwanzig Uhr.
 > 그럼 21시 대체 시각이 적용돼.
@@ -209,31 +209,31 @@
 **YUSUF:** Klar: hinter dem Baumarkt in Biesdorf.
 > 물론이지. 비에스도르프 건축자재 마트 뒤야.
 
-**YUSUF:** Taucht er dort nicht auf, gilt er eben als verschwunden.
+**YUSUF:** Taucht er dort nicht auf, gilt er als verschwunden.
 > 거기에도 안 나타나면 사라진 걸로 보는 거야.
 
 **HANNA:** Gut. Die Nummer darf nicht auf den Dienst deuten. Hast du die Prepaid-Karte?
 > 좋아. 번호가 우리 기관을 암시하면 안 돼. 선불 유심은 있어?
 
-**YUSUF:** Natürlich, über drei Zwischenstationen gekauft. Das Gerät steckt noch originalverpackt.
+**YUSUF:** Natürlich, über drei Zwischenstationen gekauft. Das Gerät ist noch originalverpackt.
 > 당연하지, 중간 경유지 세 곳을 거쳐 샀어. 단말기도 아직 포장 그대로야.
 
-**HANNA:** Dann fehlt nur noch die Wette. Du hast doch bestimmt wieder eine Kaffeekasse eröffnet.
-> 그럼 내기만 남았네. 분명 또 커피값 내기 열었겠지.
+**HANNA:** Dann fehlt nur noch die Wette. Du hast doch bestimmt wieder um den Kaffee gewettet.
+> 그럼 내기만 남았네. 분명 또 커피 내기 걸었겠지.
 
 **YUSUF:** Selbstverständlich! Ich wette, Tessmer verlangt schon in zehn Minuten eine Gegenleistung.
 > 당연하지! 테스머가 10분 안에 대가를 요구한다는 데 걸게.
 
-**YUSUF:** Hast du recht, zahle ich beide Kaffees diese Woche. Sonst du.
+**YUSUF:** Hast du recht, zahle ich diese Woche beide Kaffees. Sonst zahlst du.
 > 네가 맞으면 이번 주 커피 두 잔은 내가 내. 아니면 네가 내고.
 
 **HANNA:** Ich nehme die Wette an. Aber er verlangt zuerst eine Garantie, kein Geld.
 > 내기 받을게. 하지만 그는 돈이 아니라 보증부터 요구할걸.
 
-**HANNA:** Ein Mann wie er traut ja keinem Versprechen, das nicht schriftlich ist.
-> 그런 사람은 서면이 아닌 약속은 하나도 안 믿으니까.
+**HANNA:** Ein Mann wie er traut ja keinem Papier, das man ihm hinhält.
+> 그런 사람은 내미는 서류는 하나도 안 믿으니까.
 
-**YUSUF:** Dann bring ihm eben nichts Schriftliches.
+**YUSUF:** Dann bring ihm nichts Schriftliches mit.
 > 그럼 서면 같은 건 절대 가져가지 마.
 
 **YUSUF:** Und wenn ich «Brille» sage, heißt das: Alles ruhig, bleib sitzen.
@@ -248,12 +248,12 @@
 **HANNA:** Klar, hab ich. Danke, Yusuf!
 > 응, 외웠어. 고마워, 유수프!
 
-## Szene 3 — Vereinsheim · 쾨페닉 정원 단지 클럽하우스, 오후 3시
+## Szene 3 — Vereinsheim · 쾨페닉 정원 단지 클럽하우스, 오후 3시 반
 
 **PIETSCH:** Guten Tag, kommen Sie ruhig herein. Heute ist ja wenig los.
 > 안녕하세요, 편히 들어오세요. 오늘은 한산해요.
 
-**PIETSCH:** Die meisten Gärtner kommen halt erst am Wochenende. Was darf ich Ihnen bringen?
+**PIETSCH:** Die meisten Gärtner kommen erst am Wochenende. Was darf ich Ihnen bringen?
 > 정원사 대부분은 주말에나 와요. 뭘 가져다드릴까요?
 
 **HANNA:** Guten Tag. Ich hätte gern ein Kännchen Kaffee und ein Stück Apfelkuchen.
@@ -263,7 +263,7 @@
 > 생크림도 있나요?
 
 **PIETSCH:** Selbstverständlich, frisch geschlagen. Möchten Sie drinnen sitzen oder auf der Terrasse? Dort ist es jetzt sonnig.
-> 물론이죠, 갓 휘핀 겁니다. 안에 앉으시겠어요, 테라스가 좋으세요?
+> 물론이죠, 갓 휘핑한 겁니다. 안에 앉으시겠어요, 테라스가 좋으세요?
 
 **HANNA:** Ich nehme den Tisch am Fenster, dort in der Ecke.
 > 저쪽 구석 창가 자리로 할게요.
@@ -286,7 +286,7 @@
 **HANNA:** Vielen Dank. Sie müssen ihm nichts sagen, es ist ja eine Überraschung.
 > 정말 감사해요. 그분께는 아무 말씀 안 하셔도 돼요, 깜짝 만남이거든요.
 
-**PIETSCH:** Verstehe, ich bin diskret. Das gehört bei uns eben zum Verein.
+**PIETSCH:** Verstehe, ich bin diskret. Das gehört bei uns zum Verein.
 > 알겠어요, 입이 무거운 건 우리 모임의 미덕이죠.
 
 **PIETSCH:** Hier ist Ihr Kaffee, der Kuchen kommt gleich nach.
@@ -310,13 +310,13 @@
 > 두 바퀴예요, 테스머 씨. 세 번째에는 이미 버스 안에서 절 지켜보고 계셨죠.
 
 **TESSMER:** Dann hat man Sie gut ausgebildet. Nur nicht gut genug für ein ehrliches Gespräch.
-> 교육을 잘 받으셨군요. 다만 정직한 대화에는 충분치 않았지만.
+> 교육을 잘 받으셨군요. 다만 정직한 대화에는 충분하지 않았군요.
 
 **TESSMER:** Setzen Sie sich bitte. Ich laufe nicht davon, dafür bin ich ja zu alt.
 > 앉으세요. 도망치진 않습니다, 그러기엔 너무 늙었으니까요.
 
-**HANNA:** Danke. Zwei Dinge vorab: Erstens hören wir niemanden ab.
-> 고맙습니다. 먼저 두 가지요. 첫째, 아무도 도청하지 않습니다.
+**HANNA:** Danke. Zwei Dinge vorab: Erstens hört niemand von der anderen Seite mit.
+> 고맙습니다. 먼저 두 가지요. 첫째, 상대편 사람은 아무도 엿듣지 않습니다.
 
 **HANNA:** Zweitens schreibe ich nichts auf, solange Sie nicht zustimmen.
 > 둘째, 동의하지 않으시면 아무것도 받아 적지 않습니다.
@@ -339,8 +339,8 @@
 **HANNA:** Meine Mutter ist nicht Thema.
 > 어머니는 주제가 아닙니다.
 
-**HANNA:** Wenn Sie das wollen, sagen Sie es jetzt. Dann beenden wir das Treffen sofort.
-> 그걸 원하신다면 지금 말씀하세요. 그러면 바로 만남을 끝내겠습니다.
+**HANNA:** Wenn Sie so weitermachen, beende ich das Treffen sofort.
+> 계속 그러시면 바로 만남을 끝내겠습니다.
 
 **TESSMER:** Nur eine Beobachtung, kein Hebel. Also, wie lauten die Sätze?
 > 관찰일 뿐이고 지렛대는 아닙니다. 그래서 문장은 뭐죠?
@@ -429,15 +429,15 @@
 > 돈도 받았지만 무엇보다 보호였습니다.
 
 **TESSMER:** Ein alter Stasi-Offizier, der eine Sicherheitsfirma gründet, braucht Kunden und Genehmigungen.
-> 경비 회사를 세우려는 옛 보위부 장교에게는 고객과 허가가 필요하니까요.
+> 경비 회사를 세우려는 옛 슈타지 장교에게는 고객과 허가가 필요하니까요.
 
 **HANNA:** Das heißt, die Kordon kennt Ihre Vergangenheit, und Sie kennen ihre.
-> 그 말은 코르도네가 당신들 과거를 알고, 당신들도 그들 과거를 안다는 뜻이군요.
+> 그 말은 코르도네가 당신의 과거를 알고, 당신도 그들의 과거를 안다는 뜻이군요.
 
 **TESSMER:** So ist es eben. Jeder hat vom anderen etwas in der Schublade.
 > 그렇습니다. 서로 상대의 것을 서랍에 하나씩 갖고 있죠.
 
-**TESSMER:** Man nennt das Partnerschaft. Ich nenne es halt gegenseitige Geiselhaft.
+**TESSMER:** Man nennt das Partnerschaft. Ich nenne es gegenseitige Geiselhaft.
 > 사람들은 동반자 관계라고 하지만, 저는 상호 인질이라고 부릅니다.
 
 **HANNA:** Sie sagten, jeder habe etwas in der Schublade. Was haben Sie in Ihrer?
@@ -505,7 +505,7 @@
 **TESSMER:** Gerhard, von Anfang bis Ende.
 > 게르하르트요, 처음부터 끝까지.
 
-**TESSMER:** Ich habe die Berichte nur gesehen und abgezeichnet, weil man das eben tat.
+**TESSMER:** Ich habe die Berichte nur gesehen und abgezeichnet, weil man das damals so tat.
 > 저는 보고서를 보기만 했고 관례상 서명했습니다.
 
 **HANNA:** Was stand über meinen Vater darin, außer Terminen und Treffen?
@@ -533,19 +533,19 @@
 > 알아 두겠습니다. 지금은 더 파고들고 싶지 않아요.
 
 **HANNA:** Was Sie über Kordon und Kameraden sagten, ist wichtiger als meine persönliche Frage.
-> 코르도네와 동지들에 관한 말씀이 제 개인적인 질문보다 더 중요하니까요.
+> 코르도네와 카메라덴에 관한 말씀이 제 개인적인 질문보다 더 중요하니까요.
 
 **TESSMER:** Eine kluge Entscheidung, auch wenn sie wehtut. Sie haben sich im Griff.
 > 현명한 결정입니다, 아프더라도요. 자제력이 있으시군요.
 
-**HANNA:** Dann fasse ich also kurz zusammen.
+**HANNA:** Dann fasse ich kurz zusammen.
 > 그럼 간단히 정리해 보겠습니다.
 
 **HANNA:** Die Kordon kauft Ihre Akten und schützt Ihre Firma.
 > 코르도네는 당신들 기록을 사고 당신 회사를 보호합니다.
 
 **HANNA:** Die Kameraden kennen die Struktur der Kordon und besitzen eine Versicherung.
-> 동지들은 코르도네의 구조를 알고 보험을 갖고 있고요.
+> 카메라덴은 코르도네의 구조를 알고 보험을 갖고 있고요.
 
 **TESSMER:** Richtig. Die Versicherung wird nur gezogen, wenn man einen von uns zum Alleinschuldigen macht.
 > 맞습니다. 누군가 우리 중 하나를 유일한 책임자로 몰 때만 보험을 꺼냅니다.
@@ -573,14 +573,14 @@
 **YUSUF:** Du zahlst also die Kaffees.
 > 그러니 커피는 네가 내.
 
-**HANNA:** Er wollte kein Geld, sondern eine Gegenleistung. Das zählt eigentlich nicht.
-> 그는 돈이 아니라 대가를 요구했어. 정확히는 아니지.
+**HANNA:** Er wollte kein Geld, sondern eine Garantie. Das zählt eigentlich nicht.
+> 그는 돈이 아니라 보증을 요구했어. 엄밀히는 아니지.
 
 **HANNA:** Na gut, ich zahle.
 > 좋아, 내가 낼게.
 
-**YUSUF:** Übrigens: Er hat das Wort «Versicherung» dreimal benutzt. Menschen wiederholen, was sie fürchten.
-> 그가 «보험»이라는 말을 세 번 썼어. 사람은 두려운 걸 반복해서 말하거든.
+**YUSUF:** Übrigens: Er hat das Wort «Versicherung» zweimal benutzt. Menschen wiederholen, was sie fürchten.
+> 그가 «보험»이라는 말을 두 번 썼어. 사람은 두려운 걸 반복해서 말하거든.
 
 **HANNA:** Und Seidel hat er zweimal erwähnt, ohne dass ich fragte.
 > 그리고 묻지도 않았는데 자이델을 두 번 언급했지.
@@ -610,13 +610,13 @@
 > 그가 자이델의 송금 흔적을 제안했는데 제가 거절했어요.
 
 **HANNA:** Nicht heute. Der Fall ist wichtiger.
-> 오늘은 아니에요, 콘라트. 사건이 더 중요해요.
+> 오늘은 아니에요. 사건이 더 중요해요.
 
 **KONRAD:** Das nehme ich zur Kenntnis. Es war richtig, und ich bin ehrlich stolz auf dich.
 > 알아 두마. 옳은 판단이었고 나는 네가 정말 자랑스럽다.
 
-**KONRAD:** Komm ins Büro und schreib den Vermerk. Danach fährst du zu deiner Mutter.
-> 사무실로 와서 메모를 쓰고, 그다음엔 어머니께 가렴.
+**KONRAD:** Schreib den Vermerk später und fahr erst zu deiner Mutter.
+> 메모는 나중에 쓰고, 먼저 어머니께 가렴.
 
 **HANNA:** Mache ich. Sie wartet bestimmt schon.
 > 그럴게요. 분명 기다리고 계실 거예요.
@@ -627,7 +627,7 @@
 > 왔구나, 한나! 10분째 문 앞에 서 있었단다.
 
 **HANNA:** Hallo, Mama. Wo ist dein Schlüssel?
-> 안녕, 엄마. 왜? 열쇠는 어디 있고?
+> 안녕, 엄마. 열쇠는 어디 있어?
 
 **RENATE:** Ich finde ihn nicht. Die Nachbarin hat mir schon einen Tee angeboten.
 > 못 찾겠어. 옆집 아주머니가 벌써 차를 권했단다.
@@ -665,11 +665,11 @@
 **RENATE:** Im Schrank links, neben dem Pfeffer.
 > 왼쪽 찬장, 후추 옆에.
 
-**RENATE:** Hast du heute eigentlich etwas Neues erlebt, außer dem Gericht?
-> 법원 말고 오늘 새로운 일이라도 있었니?
+**RENATE:** Gibt es eigentlich etwas Neues, außer dem Gericht?
+> 법원 말고 새로운 일이라도 있니?
 
 **HANNA:** Ich habe einen Mann getroffen, der früher bei der Staatssicherheit war.
-> 예전에 국가보위부에 있던 남자를 만났어.
+> 예전에 슈타지에 있던 남자를 만났어.
 
 **HANNA:** Er hat kurz von Papa gesprochen. Ich habe nicht nachgefragt.
 > 아빠 이야기를 잠깐 했는데 더 묻지 않았어.
@@ -754,7 +754,7 @@
 **RENATE:** Wenn du so ernst schaust, erinnerst du mich an deinen Vater.
 > 그렇게 진지한 얼굴을 하면 네 아버지가 생각나.
 
-## Szene 10 — Hannas Wohnung und Tessmers Straße · 한나의 집과 테스머의 거리, 밤
+## Szene 10 — Hannas Wohnung, Biesdorf und Tessmers Straße · 한나의 집, 비에스도르프, 테스머의 거리, 저녁에서 밤
 
 **YUSUF:** Hanna, es ist schon neunzehn Uhr siebzehn. Die Rückrufzeit ist vorbei, von Tessmer kam nichts.
 > 한나, 벌써 19시 17분이야. 재접촉 시각이 지났는데 테스머에게서 아무것도 안 왔어.
@@ -762,8 +762,8 @@
 **YUSUF:** Das Gerät ist eingeschaltet, hat aber kein einziges Mal Kontakt zu einer Zelle aufgenommen.
 > 기기는 켜져 있는데 기지국에 한 번도 접속하지 않았어.
 
-**HANNA:** Dann gilt es als Alarm. Versuch es um einundzwanzig Uhr mit der Ersatzzeit, und sag Konrad Bescheid.
-> 그럼 경보 상황이야. 21시 대체 시각을 시도하고 콘라트에게 알려 줘.
+**HANNA:** Dann gilt es als Alarm. Sag Konrad Bescheid, und um einundzwanzig Uhr gilt die Ersatzzeit.
+> 그럼 경보 상황이야. 콘라트에게 알려 줘, 그리고 21시엔 대체 시각이 적용돼.
 
 **YUSUF:** Ist schon passiert. Ein Wagen fährt nach Marzahn. Bleib in der Nähe.
 > 이미 했어. 마르찬으로 차가 가고 있어. 가까이 있어.
@@ -796,7 +796,7 @@
 > 그리고 끊겼어. 신호는 어디서 왔지?
 
 **YUSUF:** Aus der Funkzelle direkt bei seiner Wohnung in Marzahn.
-> 마르찬의 그의 집 바로 옆 기지국에서.
+> 마르찬에 있는 그의 집 바로 옆 기지국에서.
 
 **KONRAD:** Hanna, hier ist Konrad. Die Kollegen sind in der Wohnung.
 > 한나, 콘라트다. 동료들이 집 안에 있어.
@@ -808,7 +808,7 @@
 > 그의 안경이요? 잠깐 내려놓은 것처럼요. 몸싸움 흔적은 있나요?
 
 **KONRAD:** Nein, nichts Auffälliges, nichts umgeworfen.
-> 아니, 눈에 띄는 건 없고 뒤집힌 것도 없다.
+> 아니, 눈에 띄는 건 없고 쓰러진 것도 없다.
 
 **KONRAD:** Der Mantel hängt an der Garderobe, die Schuhe stehen daneben. Nur er fehlt.
 > 코트는 옷걸이에 걸려 있고 신발도 그 옆에 있어. 본인만 없구나.
@@ -865,8 +865,8 @@
     > 그럼 자발적으로 간 게 아니네요.
 11. Bleibt der Anruf aus, gilt es nach fünfzehn Minuten als Alarm.
     > 전화가 없으면 15분 뒤에 경보로 간주해.
-12. Hast du heute eigentlich etwas Neues erlebt, außer dem Gericht?
-    > 법원 말고 오늘 새로운 일이라도 있었니?
+12. Gibt es eigentlich etwas Neues, außer dem Gericht?
+    > 법원 말고 새로운 일이라도 있니?
 
 ### Antworten — 대답 바꿔 말하기
 | Frage (질문) | Antwort A | Antwort B | 한국어 (질문 / 대답) |

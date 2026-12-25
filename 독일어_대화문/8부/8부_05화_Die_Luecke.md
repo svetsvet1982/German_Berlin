@@ -24,7 +24,7 @@
 > 저는 일제 베르지냐, 기자예요. 6년째 갑자기 무언가를 잃어버리는 기록원들에 관해 쓰고 있어요.
 
 **BERZINA:** Herr Ozols hat mich schon vor drei Tagen gebeten, Sie abzuholen.
-> 오졸스 씨가 사흘 전에 당신을 마중해 달라고 부탁했어요.
+> 오졸스 씨가 사흘 전에 베커 씨를 마중해 달라고 부탁했어요.
 
 **BERZINA:** Falls er es nicht selbst schafft.
 > 본인이 못 오게 되면요.
@@ -72,7 +72,7 @@
 > 그건 어떻게 아세요?
 
 **BERZINA:** Frau Wrońska schrieb ja, Sie arbeiten mit Kollegen, die digital viel können.
-> 브론스카 박사가, 당신이 디지털에 능한 동료들과 일한다고 썼어요.
+> 브론스카 박사님이, 베커 씨가 디지털에 능한 동료들과 일한다고 썼어요.
 
 **HANNA:** Na ja, ich sage nur, was ich verantworten kann.
 > 책임질 수 있는 만큼만 말씀드릴게요.
@@ -89,11 +89,8 @@
 **HANNA:** Am Bahnsteig stand ein Mann an der Säule. Er sah zu lange auf sein Telefon.
 > 승강장 기둥 옆에 남자가 있었어요. 휴대전화를 너무 오래 쳐다보더군요.
 
-**BERZINA:** Der mit dem braunen Rucksack. Er ist uns bis zur Treppe gefolgt.
-> 갈색 배낭 남자요. 계단까지 우리를 따라왔어요.
-
-**BERZINA:** Seine Jacke gleicht ja der des Mannes vor Ozols' Haus.
-> 재킷이 오졸스 씨 집 앞 남자의 것과 같아요.
+**BERZINA:** Der mit dem braunen Rucksack. Er ist uns bis zur Treppe gefolgt. Seine Jacke gleicht ja der des Mannes vor Ozols' Haus.
+> 갈색 배낭 남자요. 계단까지 우리를 따라왔어요. 재킷이 오졸스 씨 집 앞 남자의 것과 같아요.
 
 **HANNA:** Dann fahren wir eben nicht direkt.
 > 그럼 바로 가진 않겠어요.
@@ -125,12 +122,12 @@
 > 그럼 두 정류장 더 가서 내려요.
 
 **BERZINA:** An der Oper gibt es einen Durchgang durch ein Kaufhaus. Im Spiegel der Rolltreppe sehen wir, ob uns jemand folgt.
-> 백화점을 가로지르는 통로가 있어요. 에스컬레이터 거울로 누가 따라오는지 보이죠.
+> 오페라 극장 쪽에 백화점을 가로지르는 통로가 있어요. 에스컬레이터 거울로 누가 따라오는지 보이죠.
 
 **HANNA:** Sie kennen die Techniken ja ziemlich gut. Wer hat Ihnen das beigebracht?
 > 기술을 꽤 잘 아시네요. 누가 가르쳐 줬어요?
 
-**BERZINA:** Mein Chefredakteur. Er war früher eben beim Staatsfernsehen.
+**BERZINA:** Mein Chefredakteur. Er war früher beim Staatsfernsehen.
 > 편집장이요. 예전에 국영 방송에 있었어요.
 
 **BERZINA:** Damals verhörte man Rechercheure schon.
@@ -145,11 +142,8 @@
 **BERZINA:** Aber Vorsicht darf keine Ausrede für Schweigen sein. Daran halte ich mich, auch wenn ich manchmal Angst habe.
 > 하지만 신중함이 침묵의 핑계가 되면 안 된다고도 했어요. 무서울 때도 그 말은 지켜요.
 
-**HANNA:** Das ist die richtige Reihenfolge. Angst haben und trotzdem prüfen, was belegbar ist.
-> 올바른 순서예요. 두려워도 증명할 수 있는 것을 확인하는 거죠.
-
-**HANNA:** Ein weiser Mann. Und Herr Ozols? Wie war er, bevor er ging?
-> 현명한 분이네요. 오졸스 씨는요? 떠나기 전에 어땠어요?
+**HANNA:** Das ist die richtige Reihenfolge. Angst haben und trotzdem prüfen, was belegbar ist. Ein weiser Mann. Und Herr Ozols? Wie war er, bevor er ging?
+> 올바른 순서예요. 두려워도 증명할 수 있는 것을 확인하는 거죠. 현명한 분이네요. 오졸스 씨는요? 떠나기 전에 어땠어요?
 
 **BERZINA:** Ruhig, fast heiter. Er gab mir eine Dose Kekse.
 > 차분하고 거의 명랑했어요. 과자 통을 줬죠.
@@ -164,7 +158,7 @@
 > 그게 그분의 유머였다고 생각해요.
 
 **HANNA:** Frau Wrońska sagt, er verwechselt Humor mit Misstrauen. Hat er gesagt, wo die Seiten sind?
-> 브론스카 박사는 그분이 유머와 불신을 혼동한다고 했어요. 페이지가 어디 있는지는 말했나요?
+> 브론스카 박사님은 그분이 유머와 불신을 혼동한다고 했어요. 페이지가 어디 있는지는 말했나요?
 
 **BERZINA:** Nein. Nur: nicht dort, wo man sie sucht, und nicht dort, wo man sie fürchtet.
 > 아니요. 사람들이 찾는 곳에도, 두려워하는 곳에도 없다고만요.
@@ -173,7 +167,7 @@
 > 아마 기록원도 아파트도 아닐 거예요.
 
 **HANNA:** Dann zählt, wem er vertraut. Und Sie gehören offenbar dazu.
-> 그럼 중요한 건 그가 누굴 믿느냐인데, 당신이 그중 하나군요.
+> 그럼 중요한 건 그가 누굴 믿느냐인데, 베르지냐 씨가 그중 하나군요.
 
 **BERZINA:** Nicht zu früh vertrauen, ja?
 > 너무 일찍 믿진 마세요, 아시겠죠?
@@ -184,13 +178,10 @@
 **HANNA:** Gut so. Dann bleibt es bei der Methode: Wir belegen alles mit zwei unabhängigen Quellen.
 > 좋은 태도예요. 그럼 방식은 그대로예요. 모든 걸 독립된 출처 둘로 증명해요.
 
-**BERZINA:** Zwei reichen mir eigentlich selten. Ich hätte gern drei.
-> 저는 둘로는 잘 만족 못 해요. 셋이면 좋겠어요.
+**BERZINA:** Zwei reichen mir eigentlich selten. Ich hätte gern drei. Als Grundregel gut. Wir steigen hier aus!
+> 저는 둘로는 잘 만족 못 해요. 셋이면 좋겠어요. 기본 규칙으로는 좋아요. 여기서 내려요!
 
-**BERZINA:** Als Grundregel gut. Wir steigen hier aus!
-> 기본 규칙으로는 좋아요. 여기서 내려요!
-
-**HANNA:** Und wenn der Rucksack-Mann auftaucht, suchen wir eben Schuhe.
+**HANNA:** Und wenn der Rucksack-Mann auftaucht, tun wir eben, als suchten wir Schuhe.
 > 배낭 남자가 나타나면 그냥 신발을 찾는 척하죠.
 
 ## Szene 3 — Redaktion, kleines Büro · 편집실의 작은 사무실, 오전 열 시 반
@@ -199,9 +190,9 @@
 > 제 사무실에 어서 오세요. 사실은 창문 달린 창고예요.
 
 **BERZINA:** Setzen Sie sich doch. Kaffee oder Tee?
-> 의자를 찾으면 앉으세요. 커피요, 차요?
+> 자, 앉으세요. 커피요, 차요?
 
-**BERZINA:** Sonst verzeiht mir Ozols halt nie.
+**BERZINA:** Sonst verzeiht mir Ozols nie.
 > 안 그러면 오졸스 씨가 절대 용서 안 해요.
 
 **HANNA:** Kaffee, bitte, ohne Milch. Danke.
@@ -249,52 +240,40 @@
 **BERZINA:** Ich habe es versucht. Die Zuständigkeit wechselt zwischen Stadtverwaltung, Kulturministerium und einer Stiftung.
 > 해 봤어요. 관할이 시 행정부, 문화부, 재단 사이를 오가요.
 
-**BERZINA:** Immer ein anderer Ansprechpartner, ja.
+**BERZINA:** Immer ein anderer Ansprechpartner.
 > 매번 담당자가 다르더라고요.
 
-**HANNA:** Klassischer Verantwortungsnebel! Wie heißt sie denn?
-> 전형적인 책임의 안개군요! 이름이 뭐예요?
+**HANNA:** Klassischer Verantwortungsnebel! Gibt es einen Träger der Abteilung? Wie heißt er?
+> 전형적인 책임의 안개군요! 그 부서를 운영하는 주체가 있나요? 이름이 뭐예요?
 
 **BERZINA:** „Gesellschaft zur Förderung der Archivforschung im Nordosten Europas“.
 > '북동유럽 기록 연구 진흥 협회'예요.
 
 **BERZINA:** Mit dem Institut Nord in Warschau habe ich sie nie verbunden, bis Frau Wrońska mir schrieb.
-> 브론스카 박사가 편지하기 전까진 바르샤바 북방 연구소와 연결해 본 적이 없어요.
+> 브론스카 박사님이 편지하기 전까진 바르샤바 북방 연구소와 연결해 본 적이 없어요.
 
 **HANNA:** Dann notieren wir den Namen mal. Mein Kollege prüft ihn heute Nachmittag.
 > 그럼 이름을 적어 두죠. 제 동료가 오늘 오후에 확인할 거예요.
 
-**HANNA:** Aber zuerst will ich ja ins Archiv. Wie komme ich als Besucherin hinein?
-> 하지만 먼저 기록원에 들어가고 싶어요. 방문객으로 어떻게 들어가죠?
-
-**HANNA:** Mein Name soll ja nicht gleich auf einer Liste landen.
-> 제 이름이 곧바로 명단에 오르면 곤란해서요.
-
-**BERZINA:** Ich schreibe Ihnen Adresse und Öffnungszeiten auf. Um siebzehn Uhr schließt der Lesesaal.
-> 주소와 개관 시간을 적어 드릴게요. 열람실은 17시에 닫아요.
-
-**BERZINA:** Taschen bleiben im Schließfach.
-> 가방은 사물함에 두고 들어가요.
-
-**HANNA:** Dann nehme ich nur Block und Bleistift mit. Füller sind ja meist verboten.
-> 그럼 메모장과 연필만 가져갈게요. 만년필은 보통 금지잖아요.
+**HANNA:** Aber zuerst will ich ja ins Archiv. Wie komme ich als Besucherin hinein? Mein Name soll ja nicht gleich auf einer Liste landen.
+> 하지만 먼저 기록원에 들어가고 싶어요. 방문객으로 어떻게 들어가죠? 제 이름이 곧바로 명단에 오르면 곤란해서요.
 
 **BERZINA:** Öffentlich, also: anmelden, Ausweis, fertig.
 > 공개예요. 등록하고 신분증 보이면 끝이에요.
 
-**BERZINA:** Der Name landet halt irgendwo.
-> 이름은 어딘가 기록될 수밖에 없어요.
+**BERZINA:** Der Name landet halt irgendwo. Doktorandinnen fallen doch nicht auf.
+> 이름은 어딘가 기록될 수밖에 없어요. 박사과정생은 눈에 안 띄잖아요.
 
-**BERZINA:** Doktorandinnen fallen doch nicht auf.
-> 박사과정생은 눈에 안 띄잖아요.
+**BERZINA:** Ich schreibe Ihnen Adresse und Öffnungszeiten auf. Um siebzehn Uhr schließt der Lesesaal. Taschen bleiben im Schließfach.
+> 주소와 개관 시간을 적어 드릴게요. 열람실은 17시에 닫아요. 가방은 사물함에 두고 들어가요.
+
+**HANNA:** Dann nehme ich nur Block und Bleistift mit. Füller sind ja meist verboten.
+> 그럼 메모장과 연필만 가져갈게요. 만년필은 보통 금지잖아요.
 
 ## Szene 4 — Stadtarchiv, Lesesaal · 시 기록원 열람실, 정오 전
 
-**ARCHIVAR:** Guten Tag. Erstes Mal bei uns, ja?
-> 안녕하세요. 저희 쪽은 처음이신가요?
-
-**ARCHIVAR:** Dann brauche ich also Ihren Ausweis und das Formular für die Benutzung.
-> 그럼 신분증과 이용 신청서가 필요해요.
+**ARCHIVAR:** Guten Tag. Erstes Mal bei uns, ja? Dann brauche ich also Ihren Ausweis und das Formular für die Benutzung.
+> 안녕하세요. 저희 쪽은 처음이신가요? 그럼 신분증과 이용 신청서가 필요해요.
 
 **ARCHIVAR:** Wie lange wollen Sie denn arbeiten?
 > 얼마나 오래 열람하실 건가요?
@@ -305,28 +284,22 @@
 **HANNA:** Ich schreibe eine Doktorarbeit über Verwaltungsunterlagen der Besatzungszeit. Ich möchte die Findbücher zu 1941 bis 1944 durchsehen.
 > 점령기 행정 문서에 관한 박사 논문을 써요. 1941~44년 검색 도구를 살펴보고 싶습니다.
 
-**ARCHIVAR:** Die Findbücher gibt es hier halt nur digital. Die gedruckten werden gerade überarbeitet.
-> 검색 도구는 여기선 디지털로만 있어요. 인쇄본은 개정 작업 중이에요.
+**ARCHIVAR:** Die Findbücher gibt es hier halt nur digital. Die gedruckten werden gerade überarbeitet. Die Leseregister können Sie schon einsehen.
+> 검색 도구는 여기선 디지털로만 있어요. 인쇄본은 개정 작업 중이에요. 열람 대장은 보실 수 있어요.
 
-**ARCHIVAR:** Die Leseregister können Sie schon einsehen.
-> 열람 대장은 보실 수 있어요.
-
-**HANNA:** Das reicht mir fürs Erste. Kann ich die Benutzerordnung mitnehmen?
-> 우선은 충분해요. 이용 규정도 가져가도 될까요?
-
-**HANNA:** Fotografieren will ich eben regelkonform.
-> 사진도 규정대로 찍고 싶어서요.
+**HANNA:** Das reicht mir fürs Erste. Kann ich die Benutzerordnung mitnehmen? Fotografieren will ich nämlich regelkonform.
+> 우선은 충분해요. 이용 규정도 가져가도 될까요? 사진도 규정대로 찍고 싶어서요.
 
 **ARCHIVAR:** Natürlich. Fotografieren ohne Blitz ist erlaubt, aber nur für den eigenen wissenschaftlichen Gebrauch.
 > 물론이죠. 플래시 없는 촬영은 되지만 개인 학술용에 한해요.
 
-**ARCHIVAR:** Gesperrte Bestände sind tabu, also.
+**ARCHIVAR:** Gesperrte Bestände sind tabu.
 > 열람 제한 소장분은 촬영 금지예요.
 
 **HANNA:** Danke, das ist klar. Gibt es Bestände von 1941 bis 1944, die gesperrt sind?
 > 감사합니다, 명확하네요. 1941~44년 소장분 중 열람이 막힌 게 있나요?
 
-**ARCHIVAR:** Ein paar Bände, wegen Restaurierung, ja.
+**ARCHIVAR:** Ein paar Bände, wegen Restaurierung.
 > 일부 권은 복원 작업 때문에 막혀 있어요.
 
 **ARCHIVAR:** Wenn Sie mir die Signatur nennen, schaue ich nach, ob der Band im Haus oder im Außendepot ist.
@@ -341,11 +314,8 @@
 **HANNA:** Seit wann gibt es das denn?
 > 언제부터 있었나요?
 
-**ARCHIVAR:** Das weiß ich nicht genau. Ich arbeite erst seit zwei Jahren hier.
-> 정확히는 몰라요. 저는 여기 온 지 2년밖에 안 됐어요.
-
-**ARCHIVAR:** Fragen Sie mal die Leitung, ich gebe Ihnen die Nummer.
-> 지도부에 문의해 보세요, 번호를 드릴게요.
+**ARCHIVAR:** Das weiß ich nicht genau. Ich arbeite erst seit zwei Jahren hier. Fragen Sie mal die Leitung, ich gebe Ihnen die Nummer.
+> 정확히는 몰라요. 저는 여기 온 지 2년밖에 안 됐어요. 지도부에 문의해 보세요, 번호를 드릴게요.
 
 **HANNA:** Danke, das hilft mir sehr. Wo darf ich mich hinsetzen?
 > 감사합니다, 큰 도움이 돼요. 어디에 앉으면 될까요?
@@ -362,11 +332,8 @@
 **HANNA:** Darf ich sie denn über Mittag liegen lassen?
 > 점심시간에 그대로 둬도 되나요?
 
-**ARCHIVAR:** Bis zwölf Uhr, danach schließen wir den Saal für eine Stunde.
-> 12시까지예요. 그 뒤엔 한 시간 닫아요.
-
-**ARCHIVAR:** Wer nichts abgibt, dessen Register kommen in eine Mappe mit Namen in den Schrank.
-> 반납하지 않으면 이름을 붙인 폴더에 넣어 캐비닛에 둬요.
+**ARCHIVAR:** Bis zwölf Uhr, danach schließen wir den Saal für eine Stunde. Wer nichts abgibt, dessen Register kommen in eine Mappe mit Namen in den Schrank.
+> 12시까지예요. 그 뒤엔 한 시간 닫아요. 반납하지 않으면 이름을 붙인 폴더에 넣어 캐비닛에 둬요.
 
 **BERZINA:** Ich setze mich mal neben Sie.
 > 제가 옆에 앉을게요.
@@ -400,7 +367,7 @@
 **BERZINA:** Und feilschen Sie ruhig mal ein bisschen. Dann behandeln die Händler Sie nicht wie eine Touristin.
 > 그리고 흥정을 좀 하세요. 그러면 상인들이 관광객 취급을 안 해요.
 
-**HAENDLERIN:** Äpfel, ganz frisch vom Land, ja!
+**HAENDLERIN:** Äpfel, ganz frisch vom Land!
 > 사과요, 시골에서 막 온 거예요!
 
 **HAENDLERIN:** Die süßen kosten zwei Euro fünfzig das Kilo, die säuerlichen zwei Euro.
@@ -418,10 +385,10 @@
 **HAENDLERIN:** Mehr nicht, ich muss ja leben.
 > 더는 안 돼요, 저도 먹고살아야죠.
 
-**BERZINA:** Na, sehen Sie? Sogar ein Extra!
-> 거 보세요? 덤까지 줬어요!
+**BERZINA:** Na, sehen Sie? Sogar ein Rabatt!
+> 거 보세요? 할인까지 해 줬어요!
 
-**BERZINA:** Nur freundlich und ohne Eile, eben.
+**BERZINA:** Nur freundlich und ohne Eile, das ist das Geheimnis.
 > 친절하고 서두르지 않아야 돼요, 그게 비결이에요.
 
 **HANNA:** Beim Verhandeln ist es eigentlich dasselbe. Der andere soll das Gefühl haben, selbst zu entscheiden.
@@ -475,22 +442,19 @@
 **HANNA:** Frau Bērziņa, haben Sie Lust auf Räucherlachs auf Brot, bevor wir zurückgehen?
 > 베르지냐 씨, 돌아가기 전에 훈제 연어를 빵에 얹어 드시겠어요?
 
-**BERZINA:** Mit Vergnügen. Ehrlich, Ich habe seit gestern früh nichts Richtiges gegessen.
+**BERZINA:** Mit Vergnügen. Ehrlich gesagt, ich habe seit gestern früh nichts Richtiges gegessen.
 > 기꺼이요. 어제 아침부터 제대로 못 먹었어요.
 
 **BERZINA:** Heute zahlen Sie, beim nächsten Mal ich. So ist das in Riga üblich.
-> 오늘은 당신이, 다음엔 제가 내요. 리가에선 그게 관례예요.
+> 오늘은 베커 씨가, 다음엔 제가 내요. 리가에선 그게 관례예요.
 
 **HANNA:** Abgemacht! Bald gibt's schon was zu feiern.
 > 그렇게 해요! 곧 축하할 일이 생길 거예요.
 
 ## Szene 6 — Redaktion, am Nachmittag · 편집실, 오후, 화상 통화
 
-**YUSUF:** Hallo Hanna, hallo Frau Bērziņa. Zwei Frauen mit müden Augen und Brotkrümeln im Gesicht.
-> 안녕, 한나. 안녕하세요, 베르지냐 씨. 피곤한 눈에 빵 부스러기가 묻은 두 분이 보이네요.
-
-**YUSUF:** Wohl ein Markt, kein Verhör, oder?
-> 시장에 다녀오신 거죠, 심문이 아니라?
+**YUSUF:** Hallo Hanna, hallo Frau Bērziņa. Zwei Frauen mit müden Augen und Brotkrümeln im Gesicht. Wohl ein Markt, kein Verhör, oder?
+> 안녕하세요, 한나. 베르지냐 씨도 안녕하세요. 피곤한 눈에 빵 부스러기가 묻은 두 분이 보이네요. 시장에 다녀오신 거죠, 심문이 아니라?
 
 **HANNA:** Richtig. Yusuf, wir brauchen deine Hilfe.
 > 맞아. 유수프, 네 도움이 필요해.
@@ -499,64 +463,52 @@
 > 베르지냐 씨가 시 기록원에 관한 폴더 세 개를 갖고 있어. '소장분 보호' 신설 부서 뒤에 누가 있는지 알아내야 해.
 
 **YUSUF:** Dann fange ich mit offenen Quellen an. Das Handelsregister habe ich schon offen.
-> 그럼 공개 출처부터 시작할게. 상업등기부는 벌써 열어 놨어.
+> 그럼 공개 출처부터 시작할게요. 상업등기부는 벌써 열어 놨어요.
 
 **YUSUF:** Eine Gesellschaft zur Förderung der Archivforschung im Nordosten Europas, 2012 in Riga gegründet.
-> '북동유럽 기록 연구 진흥 협회'가 2012년 리가에서 설립돼 있어.
+> '북동유럽 기록 연구 진흥 협회'가 2012년 리가에서 설립돼 있어요.
 
 **YUSUF:** Zwei Personen im Vorstand habe ich auch schon in einer Stiftung in Warschau gefunden.
-> 이사회의 두 명은 바르샤바의 재단에서도 발견했고.
+> 이사회의 두 명은 바르샤바의 재단에서도 발견했어요.
 
 **HANNA:** Dann haben wir einen ersten Beleg für die Verbindung zum Institut Nord. Bist du sicher, dass es dieselben Personen sind?
 > 그럼 북방 연구소와의 연결에 대한 첫 증거네. 같은 사람이라고 확신해?
 
 **YUSUF:** Ich erkläre kurz, wie ich vorgehe, damit Frau Bērziņa mitschreiben kann.
-> 베르지냐 씨가 받아 적을 수 있게 내 방식을 짧게 말할게.
+> 베르지냐 씨가 받아 적을 수 있게 제 방식을 짧게 설명할게요.
 
-**YUSUF:** Erst mal suche ich unabhängige Quellen.
-> 일단 서로 독립된 출처를 찾아.
-
-**YUSUF:** Wenn zwei Quellen dasselbe sagen, aber voneinander abgeschrieben haben, zählt es eben nur einmal.
-> 두 출처가 같은 말을 해도 서로 베꼈다면 하나로 쳐.
+**YUSUF:** Erst mal suche ich unabhängige Quellen. Wenn zwei Quellen dasselbe sagen, aber voneinander abgeschrieben haben, zählt es eben nur einmal.
+> 일단 서로 독립된 출처를 찾아요. 두 출처가 같은 말을 해도 서로 베꼈다면 하나로 쳐요.
 
 **BERZINA:** Ein sinnvoller Maßstab. Er schützt vor dem Fehler, eine Zeitung mit ihrer eigenen Meldung zu bestätigen.
 > 합리적인 기준이에요. 신문을 그 신문의 보도로 입증하는 실수를 막아 주네요.
 
-**YUSUF:** Name und Geburtsjahr stimmen schon überein. Beide Einträge nennen dieselbe Notariatsadresse.
-> 이름과 출생 연도가 일치하고, 두 기록 다 같은 공증 사무소 주소를 적어.
-
-**YUSUF:** Ich würde sagen: wahrscheinlich, noch nicht belegt.
-> 나라면 '유력하다'고 하지, 아직 '입증됐다'고는 안 해.
+**YUSUF:** Name und Geburtsjahr stimmen schon überein. Beide Einträge nennen dieselbe Notariatsadresse. Ich würde sagen: wahrscheinlich, noch nicht belegt.
+> 이름과 출생 연도가 일치하고, 두 기록 다 같은 공증 사무소 주소를 적었어요. 저라면 '유력하다'고 하겠어요, 아직 '입증됐다'고는 안 하고요.
 
 **BERZINA:** Gut, dass Sie das trennen. Bei mir wird „wahrscheinlich“ oft schon als Tatsache gedruckt.
 > 그걸 구분하셔서 좋네요. 제 업계에선 '유력하다'가 곧잘 사실로 인쇄돼요.
 
 **YUSUF:** Als zweite Quelle nehme ich mal das Internetarchiv. Die Seite des Stadtarchivs wurde regelmäßig gespeichert.
-> 두 번째 출처는 인터넷 아카이브야. 시 기록원 사이트가 정기적으로 저장돼 있어.
+> 두 번째 출처는 인터넷 아카이브예요. 시 기록원 사이트가 정기적으로 저장돼 있어요.
 
-**YUSUF:** Ich habe einen Schnappschuss von 2011 und einen von 2018 geöffnet.
-> 2011년과 2018년 스냅샷을 열어 봤어.
-
-**YUSUF:** 2011 hat der Bestand zur Besatzungsverwaltung vierzehn Bände, zusammen 5.200 Blatt.
-> 2011년에는 점령 행정 소장분이 14권, 합쳐서 5,200장이야.
+**YUSUF:** Ich habe einen Schnappschuss von 2011 und einen von 2018 geöffnet. 2011 hat der Bestand zur Besatzungsverwaltung vierzehn Bände, zusammen 5.200 Blatt.
+> 2011년과 2018년 스냅샷을 열어 봤어요. 2011년에는 점령 행정 소장분이 14권, 합쳐서 5,200장이에요.
 
 **HANNA:** Und 2018?
 > 2018년은?
 
-**YUSUF:** Dreizehn Bände, rund 4.700 Blatt.
-> 13권, 약 4,700장이야.
-
-**YUSUF:** Ein Band und etwa fünfhundert Blatt fehlen. Kein Vermerk, kein Hinweis auf Kassation oder Restaurierung.
-> 한 권, 대략 500장이 빠졌어. 표기도 없고 폐기나 복원 설명도 없어.
+**YUSUF:** Dreizehn Bände, rund 4.700 Blatt. Ein Band und etwa fünfhundert Blatt fehlen. Kein Vermerk, kein Hinweis auf Kassation oder Restaurierung.
+> 13권, 약 4,700장이에요. 한 권, 대략 500장이 빠졌어요. 표기도 없고 폐기나 복원 설명도 없어요.
 
 **HANNA:** Das passt ja zu dem, was Frau Bērziņa aus den Leseregistern vermutet. Weißt du, wann sich die Angabe geändert hat?
 > 베르지냐 씨가 열람 대장에서 짐작한 것과 맞네. 표기가 언제 바뀌었는지는 알아?
 
 **YUSUF:** Zwischen Frühjahr 2013 und Herbst 2014. Im März 2013 stehen noch vierzehn Bände, im November 2014 schon dreizehn.
-> 2013년 봄과 2014년 가을 사이야. 2013년 3월엔 아직 14권, 2014년 11월엔 벌써 13권이야.
+> 2013년 봄과 2014년 가을 사이예요. 2013년 3월엔 아직 14권, 2014년 11월엔 벌써 13권이에요.
 
 **YUSUF:** Das ist also das Fenster. Beide Schnappschüsse schicke ich dir mit Zeitstempel und Prüfsumme.
-> 그게 그 시기야. 두 스냅샷은 시각 표시와 체크섬을 붙여 보낼게.
+> 그게 그 시기예요. 두 스냅샷은 시각 표시와 체크섬을 붙여 보낼게요.
 
 **BERZINA:** Das passt genau zu den Briefköpfen. Bis 2013 schrieb die Archivleitung, danach die neue Abteilung.
 > 편지 머리글과 맞아요. 2013년까지 기록원장이, 그 뒤엔 새 부서가 썼어요.
@@ -571,13 +523,13 @@
 > 뭐가 보여?
 
 **YUSUF:** Eine Halle im Gewerbegebiet. 2012 noch Brachfläche, ab 2014 ein Neubau mit Lieferrampe und Zaun.
-> 산업 지구의 창고야. 2012년엔 공터, 2014년부터 하역 경사로와 울타리가 있는 신축 건물이야.
+> 산업 지구의 창고예요. 2012년엔 공터, 2014년부터 하역 경사로와 울타리가 있는 신축 건물이에요.
 
 **YUSUF:** Laut Grundbuchauszug gehört sie einer GmbH. Deren einziger Gesellschafter ist übrigens die Gesellschaft aus dem Handelsregister.
-> 등기부 등본상 소유자는 유한회사고, 그 유일한 사원이 등기부의 그 법인이야.
+> 등기부 등본상 소유자는 유한회사고, 그 유일한 사원이 등기부의 그 법인이에요.
 
 **BERZINA:** Dann liegt das Außendepot also in der Hand derselben Stelle, die mit der Standardformel antwortet.
-> 그럼 외부 서고는 표준 문구로 답하던 바로 그 곳 손에 있군요.
+> 그럼 외부 서고는 표준 문구로 답하던 바로 그곳 손에 있군요.
 
 **YUSUF:** Ich habe alles mit Metadaten und Abrufdatum gespeichert. Ehrlich, nur öffentliche Quellen, keine Hintertür.
 > 전부 메타데이터와 조회 날짜와 함께 저장했어요. 공개 출처만 썼고 뒷문은 없어요.
@@ -586,13 +538,13 @@
 > 고마워, 유수프. 깔끔하고 믿을 만해. 지금은 근거 있는 의혹일 뿐, 누가 서류를 뺐는지에 대한 증거는 아니야.
 
 **YUSUF:** Genau. Aber den Rest könnt ihr an mein Gerüst hängen.
-> 맞아. 하지만 나머지는 내 골조에 걸 수 있어.
+> 맞아요. 하지만 나머지는 제 골조에 걸 수 있어요.
 
 **HANNA:** Dann halten wir mal fest: Abruf heute Nachmittag, durch dich, im Beisein einer Journalistin.
 > 그럼 기록해 두자. 오늘 오후에 네가 조회했고 기자가 입회했다고.
 
 **YUSUF:** Schon notiert, mit Uhrzeit und Rechnername. Ich bin ein bisschen stolz auf mein Protokoll.
-> 이미 시각과 컴퓨터 이름까지 적어 뒀어. 내 기록이 좀 자랑스러워.
+> 이미 시각과 컴퓨터 이름까지 적어 뒀어요. 제 기록이 좀 자랑스러워요.
 
 **YUSUF:** Und Frau Bērziņa, essen Sie bitte mal richtig? Sie sehen aus, als lebten Sie von Kaffee.
 > 그리고 베르지냐 씨, 제대로 한 끼 드세요. 커피로 사시는 얼굴이에요.
@@ -606,7 +558,7 @@
 > 이제 몇 년째 기대하면서 두려워한 부분이에요.
 
 **BERZINA:** Ich habe das Leseregister von 2009 bis 2015 vor mir. Sie haben dieselben Bände von der Archivarin bekommen.
-> 제 앞엔 2009~2015년 열람 대장이 있고, 당신도 같은 책들을 직원에게서 받았죠.
+> 제 앞엔 2009~2015년 열람 대장이 있고, 베커 씨도 같은 책들을 직원에게서 받았죠.
 
 **HANNA:** Gehen wir sie also nach demselben Schema durch: erst nach Datum, dann nach Bearbeiter, dann nach Signatur.
 > 같은 방식으로 훑죠. 먼저 날짜, 그다음 담당자, 그다음 분류번호순으로요.
@@ -647,8 +599,8 @@
 **BERZINA:** Ich habe ja auch die Seitenzählung im Findbuch geprüft. Jedes Blatt ist durchnummeriert.
 > 검색 도구의 번호도 확인했어요. 모든 장에 일련번호가 있어요.
 
-**BERZINA:** Die Blätter 4380 bis 4417 fehlen im digitalen Findbuch, ohne Vermerk. Davor und danach ist alles da.
-> 디지털 검색 도구에서 4380장부터 4417장이 표기 없이 빠져 있어요. 앞뒤는 다 있고요.
+**BERZINA:** Die Blätter 3918 bis 4417 fehlen im digitalen Findbuch, ohne Vermerk. Davor und danach ist alles da.
+> 디지털 검색 도구에서 3918장부터 4417장이 표기 없이 빠져 있어요. 앞뒤는 다 있고요.
 
 **HANNA:** Blatt 4417. Sagen Sie die Zahl noch einmal.
 > 4417번째 장. 그 숫자를 다시 말해 주세요.
@@ -684,13 +636,10 @@
 > 가해자, 방조자, 상속인, 아니면 지금 그걸로 사업하는 사람들일까요?
 
 **BERZINA:** Ehrlich gesagt macht es mich vorsichtig. Aber es macht Ihre Suche glaubwürdiger.
-> 솔직히 조심스러워져요. 하지만 당신의 추적이 더 믿을 만해져요.
+> 솔직히 조심스러워져요. 하지만 베커 씨의 추적이 더 믿을 만해져요.
 
-**HANNA:** Das Blatt fehlt also nicht zufällig.
-> 이 장은 우연히 빠진 게 아니에요.
-
-**HANNA:** Es verbindet ja die Kartei in Warschau mit dem Bestand in Riga. Jemand hat es an beiden Enden gekappt.
-> 바르샤바 색인과 리가 소장분을 잇는 고리인데, 누군가 양쪽 끝을 끊었어요.
+**HANNA:** Das Blatt fehlt also nicht zufällig. Es verbindet ja die Kartei in Warschau mit dem Bestand in Riga. Jemand hat es an beiden Enden gekappt.
+> 이 장은 우연히 빠진 게 아니에요. 바르샤바 색인과 리가 소장분을 잇는 고리인데, 누군가 양쪽 끝을 끊었어요.
 
 ## Szene 8 — Am Ufer der Daugava · 다우가바 강변, 밤
 
@@ -706,11 +655,8 @@
 **HANNA:** Morgen muss ich Herrn Ozols ja finden, wo immer sie ihn hingebracht haben.
 > 내일은 어디로 옮겨졌든 오졸스 씨를 찾아야 해요.
 
-**BERZINA:** Das Zentrum heißt übrigens „Haus am Wald“ und liegt in Mežaparks.
-> 센터 이름은 '숲 속의 집'이고 메자파르크스에 있어요.
-
-**BERZINA:** Ich habe vorhin angerufen. Besuche gehen schon ab zehn Uhr möglich.
-> 아까 전화했어요. 방문은 10시부터 가능해요.
+**BERZINA:** Das Zentrum heißt übrigens „Haus am Wald“ und liegt in Mežaparks. Ich habe vorhin angerufen. Besuche sind schon ab zehn Uhr möglich.
+> 센터 이름은 '숲 속의 집'이고 메자파르크스에 있어요. 아까 전화했어요. 방문은 10시부터 가능해요.
 
 **HANNA:** Und die Bedingungen?
 > 조건은요?
@@ -725,16 +671,13 @@
 > 책 두 권에 오졸스 씨를 인용했고, 그분이 제게 자주 편지했어요.
 
 **BERZINA:** Ich komme als Journalistin und alte Bekannte und stelle Sie als Kollegin aus Deutschland vor.
-> 제가 기자이자 오랜 지인으로 가고, 당신을 독일에서 온 동료로 소개할게요.
+> 제가 기자이자 오랜 지인으로 가고, 베커 씨를 독일에서 온 동료로 소개할게요.
 
 **BERZINA:** Zu zweit wirkt ein Besuch ja weniger bedrohlich als mit einem Team.
 > 둘이 가면 팀으로 가는 것보다 덜 위협적으로 보여요.
 
-**HANNA:** Gut, so machen wir es. Und ich gehe nicht mit leeren Händen.
-> 좋아요, 그렇게 해요. 그리고 빈손으론 안 가요.
-
-**HANNA:** Was mag er denn gern?
-> 그분은 뭘 좋아하세요?
+**HANNA:** Gut, so machen wir es. Und ich gehe nicht mit leeren Händen. Was mag er denn gern?
+> 좋아요, 그렇게 해요. 그리고 빈손으론 안 가요. 그분은 뭘 좋아하세요?
 
 **BERZINA:** Honigkuchen. Seine Mutter hat jeden Winter einen gebacken.
 > 꿀케이크요. 어머님이 겨울마다 구워 주셨대요.
@@ -749,7 +692,7 @@
 > 베르지냐 씨, 오늘 마지막 질문이에요. 왜 이렇게까지 하세요? 평판도 직장도 걸고 있잖아요.
 
 **BERZINA:** Meine Großmutter hat nach dem Krieg ihre Brüder gesucht und nie eine Antwort bekommen.
-> 할머니가 전쟁 뒤 오빠들을 찾았지만 답을 못 받았어요.
+> 할머니가 전쟁 뒤 형제들을 찾았지만 답을 못 받았어요.
 
 **BERZINA:** Auf dem Bescheid stand schon dieselbe Formel: „Es liegen keine Unterlagen vor.“
 > 통지서에 같은 문구가 있었어요. "보유한 서류가 없습니다."
@@ -761,7 +704,7 @@
 > 그럼 우리 공통점이 있네요.
 
 **HANNA:** Sie suchen die, die verschwunden sind. Ich suche den, der sie aufgeschrieben hat.
-> 당신은 사라진 사람들을, 저는 그들을 적은 사람을 찾아요.
+> 베르지냐 씨는 사라진 사람들을, 저는 그들을 적은 사람을 찾아요.
 
 **BERZINA:** Und dazwischen liegt eben eine Nummer, die jemand aus beiden Verzeichnissen genommen hat.
 > 그 사이에는 누군가 두 목록에서 빼낸 번호가 있고요.
@@ -769,11 +712,8 @@
 **BERZINA:** Morgen früh geht's los. Gute Nacht!
 > 내일 아침에 시작해요. 안녕히 주무세요!
 
-**HANNA:** Gute Nacht. Danke für den Fisch.
-> 안녕히 주무세요. 생선 고마워요.
-
-**HANNA:** Der Lachs war echt der beste.
-> 연어가 정말 최고였어요.
+**HANNA:** Gute Nacht. Danke für den Tipp mit dem Fischstand. Der Lachs war echt der beste.
+> 안녕히 주무세요. 생선 가게 알려 줘서 고마워요. 연어가 정말 최고였어요.
 
 ## Sprechübung (말하기 연습)
 
@@ -793,7 +733,7 @@
 7. Weißt du, wann sich die Angabe geändert hat?
    > 표기가 언제 바뀌었는지는 알아?
 8. Ich würde sagen: wahrscheinlich, noch nicht belegt.
-   > 나라면 '유력하다'고 하지, 아직 '입증됐다'고는 안 해.
+   > 저라면 '유력하다'고 하겠어요, 아직 '입증됐다'고는 안 하고요.
 9. Blatt 4417. Sagen Sie die Zahl noch einmal.
    > 4417번째 장. 그 숫자를 다시 말해 주세요.
 10. Ich wollte nur nicht lügen, falls Sie fragen.
@@ -817,11 +757,11 @@
 | 1 | die Lücke im Bestand | 소장분의 공백 |
 | 2 | das Leseregister einsehen | 열람 대장을 열람하다 |
 | 3 | eine unabhängige Quelle | 독립된 출처 |
-| 4 | im Handelsregister eingetragen sein | 상업등기부에 등재되어 있다 |
+| 4 | das Handelsregister offen haben | 상업등기부를 열어 두다(조회하다) |
 | 5 | der Grundbuchauszug | 등기부 등본 |
 | 6 | das Internetarchiv | 인터넷 아카이브 |
 | 7 | mit Zeitstempel und Prüfsumme | 시각 표시와 체크섬과 함께 |
-| 8 | wahrscheinlich statt belegt | 입증이 아닌 유력 |
+| 8 | wahrscheinlich, noch nicht belegt | 유력하지만 아직 입증되지 않음 |
 | 9 | die Findbücher durchsehen | 검색 도구(목록)를 살펴보다 |
 | 10 | die Signatur nennen | 분류번호를 말하다 |
 | 11 | feilschen | 흥정하다 |

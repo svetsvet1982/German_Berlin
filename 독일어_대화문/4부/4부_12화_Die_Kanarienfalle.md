@@ -16,7 +16,7 @@
 - **FALK** — Dr. Leon Falk, 방산 컨설턴트. 마지막 음성 메시지로만 등장한다.
 - **KELLNERIN** — 카페 종업원.
 - **APOTHEKERIN** — 약국 약사.
-- **KOLLEGE** — 관측 현장에서 무전으로 연결된 BND 동료. 가짜 창고 경비를 맡는다.
+- **KOLLEGE** — 관측 현장에서 무전으로 연결된 BND 동료. 야간 경비로 위장해 부지를 지킨다.
 
 ## Szene 1 — BND, Besprechungsraum · BND 회의실, 월요일 오전
 
@@ -42,7 +42,7 @@
 > 취리히에서 «푸른 그림이 있는» 금고를 연다는 게 사실이냐고.
 
 **HANNA:** Das war doch nicht öffentlich, oder?
-> 그건 공개된 게 아니었잖아, 그렇죠?
+> 그건 공개된 게 아니었잖아, 그렇지?
 
 **KONRAD:** Das kann er doch nur von innen haben.
 > 안쪽에서 들은 게 아니면 알 수 없겠구나.
@@ -59,7 +59,7 @@
 **KONRAD:** Dann brauchen wir einen Test. Was schwebt dir vor?
 > 그럼 시험이 필요하겠구나. 어떻게 하고 싶니?
 
-**HANNA:** Eine Kanarienfalle. Wir erfinden halt eine Köderinformation, die jemand weitergeben muss.
+**HANNA:** Eine Kanarienfalle. Wir erfinden eine Köderinformation, die jemand weitergeben muss.
 > 카나리아 함정이요. 누군가 전달할 수밖에 없는 미끼 정보를 만드는 거예요.
 
 **YUSUF:** Und zwar in drei Fassungen für drei Kanäle.
@@ -93,7 +93,7 @@
 > 그 창고가 실제로 있니?
 
 **HANNA:** Ja, das Lager gibt es wirklich.
-> 네, 있어요. 창고는 실제로 있어요.
+> 네, 창고는 실제로 있어요.
 
 **YUSUF:** Aber die Kiste ist ja leer, und das Gelände kontrollieren wir.
 > 하지만 상자는 비어 있고 부지는 우리가 통제해.
@@ -102,7 +102,7 @@
 > 좋다. 빈 창고는 내가 아는 가장 정직한 함정이야.
 
 **KONRAD:** Die Rechtsabteilung muss es aber gegenzeichnen. Ich lasse es heute noch prüfen.
-> 하지만 법무팀이 부서해야 해. 오늘 중에 검토하게 하마.
+> 하지만 법무팀이 연서해야 해. 오늘 중에 검토하게 하마.
 
 **YUSUF:** Ich bin dabei. Ich baue die Fassungen und die Verteilerliste.
 > 나도 해. 판본이랑 배포 명단은 내가 만들게.
@@ -175,7 +175,7 @@
 **HANNA:** Würde er es weitergeben, wenn du ihm von dem Lager erzählst?
 > 그에게 창고 얘기를 해 주면 그걸 전달할까?
 
-**PAUL:** Ja, aber nicht mir zuliebe. Er will Kreller gefallen. Ich verkaufe es ihm halt als Beobachtung, als hätte ich zufällig etwas gesehen.
+**PAUL:** Ja, aber nicht mir zuliebe. Er will Kreller gefallen. Ich verkaufe es ihm als Beobachtung, als hätte ich zufällig etwas gesehen.
 > 응, 하지만 나를 위해서는 아니야. Kreller의 마음에 들고 싶어 하거든. 우연히 뭘 본 것처럼 관찰로 포장해서 말할게.
 
 **HANNA:** Gut. Die Kistennummer ist die 17. Erwähne sie nur beiläufig.
@@ -187,8 +187,8 @@
 **HANNA:** Und der Termin?
 > 그리고 일정은?
 
-**PAUL:** Und der Transport ist also am Mittwoch um 22 Uhr, weil ich zufällig am Hof vorbeigefahren bin.
-> 그리고 내가 우연히 공단 옆을 지나갔으니 운송은 수요일 22시라고 할게.
+**PAUL:** Mittwoch um 22 Uhr. Ich sage, ich bin zufällig am Hof vorbeigefahren.
+> 수요일 22시. 우연히 공단 옆을 지나갔다고 말할게.
 
 **HANNA:** Genau so hatte ich es gedacht.
 > 정확히 그렇게 생각했어.
@@ -225,14 +225,11 @@
 **YUSUF:** Hier die Köderinformation: «Ich habe gehört, dass die entschlüsselten Unterlagen am Mittwoch gegen 22 Uhr in Kiste 14 verwahrt werden.»
 > 여기: «해독된 자료는 수요일 22시경 14번 상자에 보관된다고 들었습니다.»
 
-**YUSUF:** Dazu kommt: «im Gewerbehof Beusselstraße, so verlautet aus Kreisen des Gerichts.» Die 14 ist die einzige Kennung.
-> 이어서: «보이젤 거리 공단에서, 법원 주변 소식통에 따르면.» 14가 유일한 식별 표시야.
+**YUSUF:** Dazu kommt: «im Gewerbehof Beusselstraße, so verlautet aus Kreisen des Gerichts.» Die 14 ist die Kennung dieser Fassung.
+> 이어서: «보이젤 거리 공단에서, 법원 주변 소식통에 따르면.» 14가 이 판본의 식별 표시야.
 
-**HANNA:** Gut. Das klingt glaubwürdig.
-> 좋아. 믿을 만하게 들려.
-
-**HANNA:** Sehr gut. Der Verein bekommt Kiste 17, richtig?
-> 아주 좋아. 단체는 17번 상자지, 맞지?
+**HANNA:** Gut. Das klingt glaubwürdig. Der Verein bekommt Kiste 17, richtig?
+> 좋아. 믿을 만하게 들려. 단체는 17번 상자지, 맞지?
 
 **YUSUF:** Genau. Und die Alten Kameraden bekommen Kiste 21.
 > 맞아. 그리고 옛 동지들은 21번 상자야.
@@ -271,7 +268,7 @@
 > 물론이지. 법무팀이 벌써 검토했어.
 
 **YUSUF:** Im Vermerk steht: «Zulässig, solange keine Dritten falsch belastet werden und das Gelände unter amtlicher Kontrolle steht.»
-> 의견서에는 이렇게 있어. «제3자가 허위로 불리해지지 않고 부지가 공적 통제하에 있는 한 허용된다.»
+> 의견서에는 이렇게 있어. «제3자가 부당하게 혐의를 받지 않고 부지가 공적 통제하에 있는 한 허용된다.»
 
 **HANNA:** Dann dokumentieren wir also die Hashwerte und legen alles ins Beweismittelbuch. Das machen wir, bevor wir etwas versenden.
 > 그럼 해시값을 기록해서 전부 증거 장부에 넣자. 발송하기 전에 해 두는 거야.
@@ -362,8 +359,8 @@
 **HANNA:** Ja, genau.
 > 네, 맞아요.
 
-**APOTHEKERIN:** Zusammen mit der Packung hier macht das achtzehn Euro dreißig, wenn Sie bar zahlen.
-> 이 상자와 합쳐 현금이면 18유로 30센트예요.
+**APOTHEKERIN:** Zusammen mit der Packung hier macht das achtzehn Euro dreißig.
+> 이 상자와 합쳐 18유로 30센트예요.
 
 **HANNA:** Mit Karte, bitte. Kann ich auch eine Quittung für die Krankenkasse bekommen?
 > 카드로 할게요. 건강보험용 영수증도 받을 수 있을까요?
@@ -496,7 +493,7 @@
 > 아무것도. 아무도 막지 말고 질문에만 답하는 거야.
 
 **KOLLEGE:** Hier Wachposten. Das Tor ist zu, Halle sieben ist dunkel.
-> 경비 초소입니다. 정문은 닫혀 있고 7번 홀은 어둡습니다.
+> 경비 초소입니다. 정문은 닫혀 있고 7번 동은 어둡습니다.
 
 **HANNA:** Und die Stahlkiste?
 > 강철 상자는요?
@@ -594,7 +591,7 @@
 > 경비 초소입니다, 그 사람이 제게 옵니다. 공손하게 «14번 상자»를 묻습니다.
 
 **KOLLEGE:** Sie möchte die Halle ansehen, im Auftrag eines Beraters. Einen Namen nennt sie nicht.
-> 한 자문가의 위임으로 홀을 보고 싶다고 합니다. 이름은 밝히지 않습니다.
+> 한 자문가의 위임으로 창고동을 보고 싶다고 합니다. 이름은 밝히지 않습니다.
 
 **HANNA:** Vierzehn, das ist die Falk-Fassung. Zwei Kanäle, zwei Nummern, und beide sind zur selben Zeit am selben Ort.
 > 14번, Falk 판본이야. 두 경로, 두 번호가 같은 시각 같은 장소에 나타났어.
@@ -766,7 +763,7 @@
 > 예를 들면 그렇지.
 
 **HANNA:** Dafür brauche ich einen richterlichen Beschluss. Judith holt ihn, das dauert ja zwei bis drei Tage.
-> 그러려면 판사의 결정이 필요해요. Judith가 받아오는데 이삼 일 걸려요.
+> 그러려면 판사의 결정이 필요해요. 유디트가 받아오는데 이삼 일 걸려요.
 
 **KONRAD:** Dann nutze die Zeit für die Aufnahmen. Gerade bei der Zeitleiste zählt jede Minute.
 > 그럼 그 시간에 녹화물을 분석해. 특히 시간표에서는 1분 1분이 중요해.
@@ -780,13 +777,10 @@
 **KONRAD:** Du hast einen sauberen Versuchsaufbau gemacht. Die meisten hätten nach dem ersten Misserfolg aufgegeben.
 > 깔끔한 실험을 설계했어. 대부분은 첫 실패 후에 포기했을 거다.
 
-**HANNA:** Danke, das tut gut.
-> 고마워요, 힘이 되네요.
+**HANNA:** Danke, Konrad, das tut gut. Wie siehst du eigentlich so schnell, worauf es ankommt?
+> 고마워요, Konrad, 힘이 되네요. 어떻게 그렇게 빨리 핵심을 보시는 거예요?
 
-**HANNA:** Danke, Konrad. Wie siehst du eigentlich so schnell, worauf es ankommt?
-> 고마워요, Konrad. 어떻게 그렇게 빨리 핵심을 보시는 거예요?
-
-**KONRAD:** Das ist halt Erfahrung, mein Kind, und zu viele Jahre im Beruf.
+**KONRAD:** Das ist Erfahrung, mein Kind, und zu viele Jahre im Beruf.
 > 경험이란다, 얘야. 그리고 직업에서 보낸 너무 많은 세월이지.
 
 **KONRAD:** Geh jetzt nach Hause. Und iss etwas, bevor du die Kopfschmerztablette nimmst.
@@ -840,7 +834,7 @@
 > 초대처럼 들리지만, 우리를 알아챘다는 통지처럼도 들려.
 
 **HANNA:** Stimmt. Ich gehe aber nicht allein und nicht ohne Absprache mit Konrad und Judith.
-> 맞아. 하지만 혼자서는, 그리고 Konrad와 Judith와 상의 없이는 안 가.
+> 맞아. 하지만 혼자서는, 그리고 Konrad와 유디트와 상의 없이는 안 가.
 
 **HANNA:** Und ich gehe trotzdem. Ein Mann, der so sorgfältig spricht, sagt nichts ohne Absicht.
 > 그래도 갈 거야. 저렇게 신중하게 말하는 사람은 의도 없이 말하지 않아.
@@ -863,8 +857,8 @@
 **HANNA:** Wie großzügig von dir.
 > 참 후하기도 하네.
 
-**YUSUF:** Aber auf deine Rechnung, ja. Die Kaffeekasse bleibt geschlossen.
-> 하지만 네 부담으로. 커피값은 닫혀 있어.
+**YUSUF:** Aber auf deine Rechnung, ja. Ich zahle keinen Kaffee mehr.
+> 하지만 네 부담으로. 나는 이제 커피 안 사.
 
 ## Schlüsselausdrücke (핵심 표현)
 
@@ -906,7 +900,7 @@
    > 카메라는 창턱에 있어. 광각에 적외선이야.
 9. Und falls jemand nachfragt, sagen alle denselben Satz: «Interne Übung zur Informationssicherheit».
    > 그리고 누가 물으면 모두 같은 문장으로 답해요. «정보 보안을 위한 내부 훈련».
-10. Das ist halt Erfahrung, mein Kind, und zu viele Jahre im Beruf.
+10. Das ist Erfahrung, mein Kind, und zu viele Jahre im Beruf.
    > 경험이란다, 얘야. 그리고 직업에서 보낸 너무 많은 세월이지.
 11. Ich antworte, hier steht eine Kiste vierzehn, und ich frage nach dem Auftrag.
    > 여기엔 14번 상자가 있다고 답하고 의뢰서를 묻고 있습니다.

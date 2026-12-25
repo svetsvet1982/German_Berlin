@@ -24,10 +24,10 @@
 **HANNA:** Warum denn früher?
 > 왜 더 일찍요?
 
-**KONRAD:** Ich will eben vor den beiden Damen noch einmal selbst durch das Haus gehen.
+**KONRAD:** Ich will vor den beiden Damen noch einmal selbst durch das Haus gehen.
 > 두 분이 오기 전에 내가 직접 집을 한 번 둘러보고 싶어서.
 
-**HANNA:** Das hätte ich dir abgenommen. Ich habe das Haus gestern Abend schon abgenommen.
+**HANNA:** Das hätte ich auch für dich erledigen können. Ich habe das Haus gestern Abend schon abgenommen.
 > 그건 제가 해 드릴 수 있었는데요. 어제 저녁에 이미 인수 점검을 했어요.
 
 **HANNA:** Mit der Beamtin der Landespolizei.
@@ -42,7 +42,7 @@
 **HANNA:** Also, ein Reihenhaus am Stadtrand, drei Zimmer.
 > 외곽의 연립주택이에요, 방 세 개.
 
-**HANNA:** Frau Gutmann bekommt halt das Zimmer im Erdgeschoss. Treppen kann sie nicht mehr steigen.
+**HANNA:** Frau Gutmann bekommt das Zimmer im Erdgeschoss. Treppen kann sie nicht mehr steigen.
 > 구트만 부인은 1층 방을 쓰세요. 계단은 더 못 오르시거든요.
 
 **KONRAD:** Und Sabine?
@@ -70,7 +70,7 @@
 > 그럼 대체 누가 알아?
 
 **HANNA:** Ich, du, Judith, die Beamtin.
-> 저, 당신, 유디트, 직원이요.
+> 저, 콘라트, 유디트, 직원이요.
 
 **HANNA:** Sabine und Frau Gutmann erfahren die Adresse erst im Auto. Das habe ich mit Judith so vereinbart.
 > 사비네와 구트만 부인은 차에서야 주소를 알게 돼요. 유디트와 그렇게 합의했어요.
@@ -140,17 +140,17 @@
 **KONRAD:** Notiert. Und Brot, Käse und Wurst?
 > 적었어. 빵, 치즈, 소시지는?
 
-**HANNA:** Vollkornbrot, ein milder Käse, halt gekochter Schinken.
+**HANNA:** Vollkornbrot, ein milder Käse und gekochter Schinken.
 > 통곡물 빵, 순한 치즈, 삶은 햄이요.
 
 **HANNA:** Dazu Bananen, Birnen und Äpfel. Und Mineralwasser ohne Kohlensäure, die verträgt Frau Gutmann nicht.
 > 거기에 바나나, 배, 사과요. 탄산 없는 생수도요, 구트만 부인은 탄산을 못 드셔요.
 
-**KONRAD:** Du denkst an alles. Und die Apotheke, doch? Hat sie ihre Blutdrucktabletten dabei?
+**KONRAD:** Du denkst an alles. Und die Apotheke? Hat sie ihre Blutdrucktabletten dabei?
 > 하나하나 챙기네. 약국은? 혈압약은 갖고 계시지?
 
 **HANNA:** Ja, für zwei Wochen. Und die Landespolizei hat die Nummer des Hausarztes in Erfurt.
-> 네, 2주 치요. 그리고 주 경찰이 에어푸르트 가정의 번호를 갖고 있어요.
+> 네, 2주 치요. 그리고 주 경찰이 에어푸르트 주치의 번호를 갖고 있어요.
 
 **KASSIERERIN:** Guten Tag. Haben Sie eine Kundenkarte? Dann sind heute ein paar Artikel günstiger.
 > 안녕하세요. 회원 카드 있으세요? 있으면 오늘 몇 가지가 더 저렴해요.
@@ -196,16 +196,16 @@
 **HANNA:** Das verstehe ich, Sabine. Aber es ist doch kein Gefängnis. Sie können jederzeit gehen.
 > 이해해요, 사비네. 하지만 감옥은 아니에요. 원하면 언제든 가셔도 돼요.
 
-**HANNA:** Der Unterschied: Sie entscheiden eben selbst.
+**HANNA:** Der Unterschied: Sie entscheiden selbst.
 > 차이는 직접 결정한다는 거예요.
 
 **SABINE:** Dann erklären Sie mir bitte alles.
 > 그럼 전부 설명해 주세요.
 
-**HANNA:** Dann gehe ich jetzt mal mit Ihnen und Frau Gutmann die Hausordnung durch.
-> 그럼 지금 당신, 구트만 부인과 함께 하우스 규칙을 훑어볼게요.
+**HANNA:** Dann gehe ich jetzt mal mit Ihnen die Hausordnung durch. Frau Gutmann kommt erst am Nachmittag.
+> 그럼 지금 사비네 씨와 하우스 규칙을 훑어볼게요. 구트만 부인은 오후에 오세요.
 
-**HANNA:** Erstens die Tür: Hier klingelt halt niemand. Wenn es klingelt, öffnet keiner.
+**HANNA:** Erstens die Tür: Hier klingelt niemand. Wenn es klingelt, öffnet keiner.
 > 첫째, 문이요. 여기선 아무도 초인종을 누르지 않아요. 누르면 아무도 열지 않아요.
 
 **HANNA:** Berechtigte klopfen also zweimal kurz und einmal lang. Das ist unser Zeichen.
@@ -235,7 +235,7 @@
 **SABINE:** Sie wird sich ja bestimmt Sorgen machen.
 > 분명히 걱정할 거예요.
 
-**HANNA:** Wir haben ein Festnetztelefon, das nur ich bediene, klar. Wir rufen sie gemeinsam an.
+**HANNA:** Wir haben ein Festnetztelefon, das nur ich bediene. Wir rufen sie gemeinsam an.
 > 유선 전화가 있고 저만 쓸 수 있어요. 같이 언니께 전화해요.
 
 **HANNA:** Sie sagen einfach nur, dass Sie verreist sind und sich bald melden.
@@ -247,7 +247,7 @@
 **HANNA:** Drittens: Der Garten ist von der Straße ja nicht einzusehen. Trotzdem nur bei Dämmerung oder Dunkelheit, und ohne Licht.
 > 셋째, 정원은 길에서 안 보여요. 그래도 해 질 녘이나 어두울 때만, 불은 끄고 나가세요.
 
-**HANNA:** Am Tag bleibt die Terrassentür eben zu.
+**HANNA:** Am Tag bleibt die Terrassentür zu.
 > 낮에는 테라스 문을 닫아 두세요.
 
 **SABINE:** Gibt es einen Notfallplan?
@@ -256,7 +256,7 @@
 **HANNA:** Ja, also: Ich sage „Der Kuchen ist verbrannt“. Dann gehen wir sofort durch die Terrassentür zum Gartentor.
 > 네. 제가 "케이크가 탔어요"라고 하면 바로 테라스 문으로 해서 작은 문으로 가요.
 
-**HANNA:** Von dort geht's über den Fluchtweg zur Nebenstraße, genau. Da wartet ein Fahrzeug der Landespolizei.
+**HANNA:** Von dort geht's über den Fluchtweg zur Nebenstraße. Da wartet ein Fahrzeug der Landespolizei.
 > 거기서 퇴로를 따라 옆길로 가요. 주 경찰 차량이 기다리고 있어요.
 
 **HANNA:** Wir üben das gleich mal, ohne Hektik, damit es im Ernstfall automatisch geht.
@@ -265,13 +265,13 @@
 **SABINE:** „Der Kuchen ist verbrannt“. Nie wieder backe ich, ohne daran zu denken.
 > "케이크가 탔어요". 이제 케이크를 구울 때마다 생각나겠네요.
 
-**HANNA:** Viertens: Ich mache halt alle vier Stunden einen Rundgang und kontrolliere Türen und Fenster.
+**HANNA:** Viertens: Ich mache alle vier Stunden einen Rundgang und kontrolliere Türen und Fenster.
 > 넷째, 저는 네 시간마다 순찰하며 문과 창문을 점검해요.
 
 **HANNA:** Das trage ich ins Protokoll ein. Die Landespolizei ruft auch alle vier Stunden an.
 > 그건 기록장에 적어요. 주 경찰도 네 시간마다 전화해요.
 
-**HANNA:** Bleibt der Anruf aus, kommt dann in zehn Minuten jemand vorbei.
+**HANNA:** Bleibt der Anruf aus, kommt in zehn Minuten jemand vorbei.
 > 전화가 없으면 10분 안에 누군가 와요.
 
 **SABINE:** Das klingt gründlich. Ehrlich gesagt beruhigt es mich mehr, als ich dachte.
@@ -294,7 +294,7 @@
 **HANNA:** Sie machen überhaupt keine Umstände, Frau Gutmann. Kommen Sie, ich nehme Ihnen die Tasche ab.
 > 전혀 번거롭지 않아요, 구트만 부인. 이리 오세요, 가방은 제가 들게요.
 
-**HANNA:** Ihr Zimmer ist gleich links im Erdgeschoss, mit einem Bett mit hohem Kopfteil.
+**HANNA:** Ihr Zimmer ist gleich links im Erdgeschoss, dort steht ein Bett mit hohem Kopfteil.
 > 방은 1층 바로 왼쪽이고 머리 쪽이 높은 침대가 있어요.
 
 **GUTMANN:** Sehr aufmerksam. Und die Fenster? Ich schlafe schlecht, wenn kein Licht von der Straße kommt.
@@ -355,7 +355,7 @@
 > 토요일까지 방해받지 않도록 제가 책임질게요. 그건 이 약속에서 제 몫이에요.
 
 **GUTMANN:** Das glaube ich Ihnen. Hier soll mich niemand bevormunden, aber Sie tun es auch nicht.
-> 믿어요. 여기서 누가 날 어린애 취급하는 건 싫은데, 당신은 그러지 않는군요.
+> 믿어. 여기서 누가 날 어린애 취급하는 건 싫은데, 너는 그러지 않는구나.
 
 **GUTMANN:** Wer so auf einen Vorhang achtet, achtet auch auf die Menschen dahinter.
 > 커튼에 그렇게 신경 쓰는 사람은 그 뒤의 사람들도 살피는 법이지.
@@ -372,22 +372,22 @@
 > 차가 훌륭해요, 구트만 부인. 며칠 만에 처음으로 마음이 차분해요.
 
 **GUTMANN:** Reden Sie mit mir doch wie mit Ihrer Großmutter, Kind. Ich bin zu alt für Förmlichkeit.
-> 할머니께 하듯 말해 줘요, 얘야. 나는 격식 차리기엔 너무 늙었어.
+> 할머니한테 하듯 편하게 말하렴, 얘야. 나는 격식 차리기엔 너무 늙었어.
 
 **GUTMANN:** Was machen Sie eigentlich beruflich, wenn Sie nicht gerade Zeugin sind?
-> 증인을 하는 중이 아니면 직업이 뭐예요?
+> 증인 노릇을 안 할 때는 무슨 일을 하니?
 
 **SABINE:** Na ja, ich bin Buchhalterin. Ich zähle Zahlen, die andere mir geben, und prüfe, ob sie stimmen.
-> 회계사예요. 다른 사람이 주는 숫자를 세고 맞는지 확인해요.
+> 회계 담당이에요. 다른 사람이 주는 숫자를 세고 맞는지 확인해요.
 
 **SABINE:** Das ist alles, was ich kann.
 > 제가 할 수 있는 건 그게 다예요.
 
 **GUTMANN:** Das ist sehr viel. Die Leute, die damals das Unrecht organisiert haben, waren oft Buchhalter.
-> 아주 많은 거예요. 그때 불의를 조직한 사람들도 흔히 회계 담당이었어요.
+> 그건 아주 큰 일이란다. 그때 불의를 조직한 사람들도 흔히 회계 담당이었어.
 
 **GUTMANN:** Sie führten Listen und zählten Zahlen. Wer falsche Zahlen bemerkt, kann etwas aufhalten.
-> 명부를 만들고 숫자를 셌지요. 틀린 숫자를 알아차리는 사람이 무언가를 멈출 수 있어요.
+> 명부를 만들고 숫자를 셌지. 틀린 숫자를 알아차리는 사람이 무언가를 멈출 수 있단다.
 
 **SABINE:** Ich habe halt lange gebraucht, um zu merken, dass die Zahlen nicht stimmten.
 > 숫자가 맞지 않는다는 걸 알아채는 데 오래 걸렸어요.
@@ -396,31 +396,31 @@
 > 누군가에게 말하는 건 더 오래 걸렸고요.
 
 **GUTMANN:** Das ist doch menschlich.
-> 그건 인간적인 거예요.
+> 그건 인간적인 거란다.
 
 **GUTMANN:** Ich habe nach dem Krieg ja über dreißig Jahre gebraucht, bis ich meinen ersten Satz öffentlich gesagt habe.
-> 나는 전쟁이 끝나고 첫 문장을 공개적으로 말하기까지 30년이 넘게 걸렸어요.
+> 나는 전쟁이 끝나고 첫 문장을 공개적으로 말하기까지 30년이 넘게 걸렸단다.
 
 **GUTMANN:** Es geht eben nicht darum, wie schnell man ist, sondern dass man es tut.
-> 얼마나 빠르냐가 아니라 하느냐가 중요해요.
+> 얼마나 빠르냐가 아니라 하느냐가 중요하단다.
 
-**HANNA:** Darf ich fragen, was Sie damals doch zum Sprechen gebracht hat?
+**HANNA:** Darf ich fragen, was Sie damals schließlich zum Sprechen gebracht hat?
 > 그때 결국 말씀하시게 만든 게 뭐였는지 여쭤봐도 될까요?
 
-**GUTMANN:** Eine Schülerin, also. Sie fragte, ob es die Lager wirklich gab, weil ihr Großvater das für übertrieben hielt.
-> 한 여학생이에요. 자기 할아버지가 과장이라고 하는데 수용소가 정말 있었냐고 물었어요.
+**GUTMANN:** Eine Schülerin. Sie fragte, ob es die Lager wirklich gab, weil ihr Großvater das für übertrieben hielt.
+> 한 여학생이었어. 자기 할아버지가 과장이라고 하는데 수용소가 정말 있었냐고 물었지.
 
 **GUTMANN:** Ich hatte die Wahl: antworten oder schweigen. Ich habe geantwortet.
-> 나는 선택할 수 있었어요. 대답하거나 침묵하거나. 나는 대답했어요.
+> 나는 선택할 수 있었어. 대답하거나 침묵하거나. 나는 대답했단다.
 
 **SABINE:** Und was hat sie denn gesagt?
 > 그래서 그 애는 뭐라고 했어요?
 
 **GUTMANN:** „Danke“. Und später hat sie meine Geschichte mit ihren Kindern gelesen.
-> "고맙습니다"라고요. 그리고 나중에 자기 아이들과 내 이야기를 읽었어요.
+> "고맙습니다"라고 했지. 그리고 나중에 자기 아이들과 내 이야기를 읽었어.
 
 **GUTMANN:** Deshalb sitze ich jetzt hier und fürchte mich nicht vor einer Wahl, die nur ein paar Tage entfernt ist.
-> 그래서 지금 여기 앉아 며칠 뒤 선거를 두려워하지 않는 거예요.
+> 그래서 지금 여기 앉아 며칠 뒤 선거를 두려워하지 않는 거란다.
 
 **HANNA:** Das Abendbrot ist fertig: Brot, Käse und ein kleiner Salat. Ich hole es gleich.
 > 저녁 준비됐어요. 빵, 치즈, 작은 샐러드요. 곧 가져올게요.
@@ -429,7 +429,7 @@
 > 구트만 부인, 좋아하시는 치즈 종류가 있으세요?
 
 **GUTMANN:** Alles, was mild ist, klar. In meinem Alter verträgt der Magen keine Experimente.
-> 순한 건 뭐든요. 이 나이엔 위가 실험을 못 견뎌요.
+> 순한 건 뭐든 좋아. 이 나이엔 위가 실험을 못 견디거든.
 
 **GUTMANN:** Aber danke, Kind. Ein gedeckter Tisch ist eine Form von Respekt.
 > 하지만 고맙다, 얘야. 차려진 식탁은 존중의 한 형태란다.
@@ -437,7 +437,7 @@
 ## Szene 6 — Flur und Küche des Hauses · später Abend, 콘라트와의 통화
 
 **KONRAD:** Hanna, ich habe eben den Bericht der Landespolizei gelesen. Das Haus ist ruhig.
-> 한나, 방금 주 경찰 보고서를 읽었어. 집은 조용하더구나.
+> 한나, 방금 주 경찰 보고서를 읽었어. 집은 조용하더라.
 
 **KONRAD:** Umfeld unauffällig. Wie geht's euch?
 > 주변도 이상 없어. 다들 어때?
@@ -464,7 +464,7 @@
 > 그래서 뭐라고 했어?
 
 **HANNA:** Dass ich dich fragen muss. Ehrlich gesagt, ich bin versucht.
-> 당신께 물어봐야 한다고요. 솔직히 끌려요.
+> 콘라트에게 물어봐야 한다고 했어요. 솔직히 끌려요.
 
 **HANNA:** Ein Durchbruch, noch vor der Wahl.
 > 선거 전에 돌파구가 될 거예요.
@@ -475,7 +475,7 @@
 **KONRAD:** Wir nehmen nichts an, was uns auf einem inoffiziellen Weg zugesteckt wird, von niemandem.
 > 우리는 비공식 경로로 슬쩍 건네진 건 누구한테서도 받지 않아.
 
-**HANNA:** Auch wenn die Daten doch stimmen?
+**HANNA:** Auch wenn die Daten stimmen?
 > 데이터가 맞더라도요?
 
 **KONRAD:** Gerade dann.
@@ -487,10 +487,10 @@
 **KONRAD:** Schlimmer noch: Sabine macht sich strafbar, und wir würden die Beweiskette beschädigen, die Judith so sorgfältig aufbaut.
 > 더 나쁜 건 사비네가 처벌받을 수 있고, 유디트가 공들여 쌓는 증거 사슬을 우리가 훼손한다는 거야.
 
-**HANNA:** Und wenn die Liste halt verschwindet, bevor wir sie offiziell sichern?
+**HANNA:** Und wenn die Liste verschwindet, bevor wir sie offiziell sichern?
 > 우리가 공식 확보하기 전에 목록이 사라지면요?
 
-**KONRAD:** Dann sorgen wir eben dafür.
+**KONRAD:** Dann sorgen wir dafür, dass sie nicht verschwindet.
 > 그럼 사라지지 않게 하자.
 
 **KONRAD:** Judith beantragt eine Anordnung zur Herausgabe.
@@ -503,7 +503,7 @@
 > 최소 하루는 걸려요.
 
 **KONRAD:** Ja, aber es rettet den Fall.
-> 그래, 하지만 사건을 구해.
+> 그래, 하지만 사건을 살려.
 
 **KONRAD:** Lieber ein langsamer Weg, der hält, als ein schneller, der bricht. Das kennst du ja.
 > 부서지는 빠른 길보다 버티는 느린 길이 낫지. 너도 알잖아.
@@ -534,10 +534,10 @@
 **HANNA:** Als „Beratungshonorar“ an diesen Verein. Was für eine Beratung war das?
 > 그 협회에 "자문료"로요. 어떤 자문이었죠?
 
-**DMITRI:** Sie drehen da eben die Richtung um. Wir haben nichts überwiesen, wir haben ein Honorar erhalten.
+**DMITRI:** Sie drehen da die Richtung um. Wir haben nichts überwiesen, wir haben ein Honorar erhalten.
 > 방향을 거꾸로 보셨네요. 저희는 송금한 게 아니라 보수를 받았어요.
 
-**DMITRI:** Einen Teil haben wir halt an Subunternehmer weitergegeben. Das ist in unserer Branche üblich.
+**DMITRI:** Einen Teil haben wir an Subunternehmer weitergegeben. Das ist in unserer Branche üblich.
 > 일부는 하청에 넘겼고요. 우리 업계에선 흔한 일이에요.
 
 **HANNA:** Dann sagen Sie mir doch, wer Ihnen das Honorar bezahlt hat.
@@ -549,7 +549,7 @@
 **DMITRI:** Ich muss Ihnen meine Geschäftspartner nicht nennen, und ohne meinen Anwalt tue ich es auch nicht.
 > 사업 파트너를 말씀드릴 의무는 없고, 변호사 없이는 하지도 않을 겁니다.
 
-**DMITRI:** Aber ich kann Ihnen mal etwas anderes sagen, das Sie interessieren dürfte.
+**DMITRI:** Aber ich kann Ihnen etwas anderes sagen, das Sie interessieren dürfte.
 > 하지만 다른 걸 말씀드릴 수는 있어요, 관심 가지실 만한 걸요.
 
 **HANNA:** Ich höre zu.
@@ -558,7 +558,7 @@
 **DMITRI:** Ein alter Bekannter, Herr Seidel, lässt ausrichten, dass man nach der Wahl über die Akten sprechen könne.
 > 오랜 지인 자이델 씨가 선거 뒤에 그 서류들에 관해 이야기할 수 있다고 전해 달랍니다.
 
-**DMITRI:** Er meint eben die Dokumente, die in den Archiven fehlen. Ich bin nur der Briefträger.
+**DMITRI:** Er meint die Dokumente, die in den Archiven fehlen. Ich bin nur der Briefträger.
 > 보관소에서 사라진 문서들을 말하는 거예요. 저는 우편배달부일 뿐이에요.
 
 **HANNA:** Ein Angebot also. Und der Preis?
@@ -586,7 +586,7 @@
 > 생각해 보죠. 노르트콘토르가 공식적으로 정보 제공을 요청받을 때 누구와 말할지도요.
 
 **HANNA:** Auf Wiederhören.
-> 들어가세요.
+> 그럼 이만 끊을게요.
 
 **DMITRI:** Auf Wiederhören, Frau Becker. Es war wie immer ein Vergnügen.
 > 안녕히 계세요, 베커 씨. 늘 그렇듯 즐거웠습니다.
@@ -605,7 +605,7 @@
 **HANNA:** Doch, ich schlafe, nur in Schichten.
 > 자요, 교대로요.
 
-**HANNA:** Zwei Stunden schlafe ich, dann mache ich eben mache ich den Rundgang, dann schlafe ich wieder.
+**HANNA:** Zwei Stunden schlafe ich, dann mache ich den Rundgang, dann schlafe ich wieder.
 > 두 시간 자고, 순찰하고, 다시 자요.
 
 **HANNA:** Ab zwei Uhr steht ein Wagen der Landespolizei an der Nebenstraße, dann kann ich länger liegen.
@@ -614,7 +614,7 @@
 **SABINE:** Ich habe den ganzen Tag gegrübelt.
 > 하루 종일 곰곰이 생각했어요.
 
-**SABINE:** Eine Zahl passt halt nicht in meine Liste, und ich weiß nicht, was sie bedeutet.
+**SABINE:** Eine Zahl passt nicht in meine Liste, und ich weiß nicht, was sie bedeutet.
 > 제 목록에 맞지 않는 숫자가 하나 있는데 무슨 뜻인지 모르겠어요.
 
 **HANNA:** Dann schreiben Sie sie einfach auf und erzählen es mir morgen.
@@ -641,8 +641,8 @@
 **HANNA:** Gute Nacht, Sabine. Und wenn Sie etwas hören, rufen Sie mich, auch wenn Sie denken, es ist nichts.
 > 잘 자요, 사비네. 무슨 소리가 들리면 아무것도 아닐 것 같아도 저를 불러요.
 
-**HANNA:** Und wenn ich mein Handy ausschalten und wegschließen muss, dann ist das nur für Ihre Sicherheit.
-> 그리고 제가 휴대전화를 끄고 보관하는 건 전부 당신의 안전을 위해서예요.
+**HANNA:** Und dass ich Ihr Handy ausgeschaltet und weggeschlossen habe, ist nur für Ihre Sicherheit.
+> 그리고 제가 휴대전화를 끄고 보관한 건 전부 사비네 씨의 안전을 위해서예요.
 
 ## Szene 9 — Küche des Hauses · Samstagmorgen, 아침 식사
 
@@ -667,14 +667,14 @@
 **SABINE:** Ich möchte eigentlich, dass wir uns duzen. Nach diesen Tagen ist mir das Sie zu weit weg.
 > 우리 말을 놓았으면 좋겠어요. 이 며칠 뒤엔 존댓말이 너무 멀게 느껴져요.
 
-**HANNA:** Sehr gern, klar. Ich bin Hanna. Es ist mir eine Ehre, Sabine.
+**HANNA:** Sehr gern. Ich bin Hanna. Es ist mir eine Ehre, Sabine.
 > 기꺼이요. 저는 한나예요. 영광이에요, 사비네.
 
-**GUTMANN:** Ein schöner Moment, ja.
+**GUTMANN:** Ein schöner Moment.
 > 아름다운 순간이구나.
 
 **GUTMANN:** Ich habe mein Leben lang darauf geachtet, dass Menschen einander beim Namen nennen.
-> 평생 사람들이 서로 이름을 부르도록 신경 썼어요.
+> 평생 사람들이 서로 이름을 부르도록 신경 썼단다.
 
 **GUTMANN:** Wer den Namen kennt, kann nicht mehr so leicht wegsehen.
 > 이름을 아는 사람은 외면하기가 그렇게 쉽지 않거든.
@@ -762,7 +762,7 @@
 **SABINE:** Ich will es selbst herausfinden. Einmal im Leben habe ich eine Aufgabe, die nur ich lösen kann.
 > 직접 알아내고 싶어요. 제 인생에 한 번, 저만 풀 수 있는 과제예요.
 
-**HANNA:** Na dann geh nicht allein. Ich komme mit, sobald Frau Gutmann losgefahren ist.
+**HANNA:** Dann geh nicht allein. Ich komme mit, sobald Frau Gutmann losgefahren ist.
 > 그럼 혼자 가지 마. 구트만 부인이 출발하면 내가 같이 갈게.
 
 **SABINE:** Das geht nicht, du hast um zwei Uhr einen Termin in der Gedenkstätte. Der ist wichtiger.
@@ -771,8 +771,8 @@
 **SABINE:** Ich bin vorsichtig, versprochen. Ich rufe dich von der Festnetznummer an, sobald ich dort bin.
 > 조심할게요, 약속해요. 거기 도착하면 유선 번호로 전화할게요.
 
-**HANNA:** Dann nimm das Stichwort mit. Wenn etwas nicht stimmt, sagst du am Telefon nur: „Der Kuchen ist verbrannt“.
-> 그럼 암구호를 가져가. 뭔가 이상하면 전화로 "케이크가 탔어요"라고만 해.
+**HANNA:** Dann nimm das Notfallwort mit. Wenn etwas nicht stimmt, sagst du am Telefon nur: „Der Kuchen ist verbrannt“.
+> 그럼 비상 암호를 가져가. 뭔가 이상하면 전화로 "케이크가 탔어요"라고만 해.
 
 **SABINE:** Der Kuchen ist verbrannt. Gemerkt.
 > 케이크가 탔어요. 외웠어요.
@@ -825,10 +825,10 @@
    > 정원은요?
 7. Wie viele Zimmer hat das sichere Haus eigentlich, und wo schläft wer?
    > 이 안전가옥은 방이 몇 개고 누가 어디서 자지?
-8. Und wenn die Liste halt verschwindet, bevor wir sie offiziell sichern?
+8. Und wenn die Liste verschwindet, bevor wir sie offiziell sichern?
    > 우리가 공식 확보하기 전에 목록이 사라지면요?
-9. Dann gehe ich jetzt mal mit Ihnen und Frau Gutmann die Hausordnung durch.
-   > 그럼 지금 당신, 구트만 부인과 함께 하우스 규칙을 훑어볼게요.
+9. Dann gehe ich jetzt mal mit Ihnen die Hausordnung durch.
+   > 그럼 지금 사비네 씨와 하우스 규칙을 훑어볼게요.
 10. Darf ich Sie etwas Persönliches fragen?
    > 개인적인 걸 여쭤봐도 될까요?
 11. Möchten Sie eine Tüte oder haben Sie einen Beutel dabei?
@@ -839,7 +839,7 @@
 ### Antworten — 대답 바꿔 말하기
 | Frage (질문) | Antwort A | Antwort B | 한국어 (질문 / 대답) |
 |---|---|---|---|
-| Wer weiß eigentlich davon? | Ich, du, Judith und die Beamtin. | Nur wir vier. | 대체 누가 알아? / 저, 당신, 유디트, 직원이요. / 우리 넷뿐이에요. |
+| Wer weiß eigentlich davon? | Ich, du, Judith und die Beamtin. | Nur wir vier. | 대체 누가 알아? / 저, 콘라트, 유디트, 직원이요. / 우리 넷뿐이에요. |
 | Gibt es einen Notfallplan? | Ja, ich sage „Der Kuchen ist verbrannt“. | Ja, dann gehen wir durch die Terrassentür. | 비상시 계획이 있나요? / 네, "케이크가 탔어요"라고 말해요. / 네, 그럼 테라스 문으로 나가요. |
 | Haben Sie nachts nie Angst? | Doch, manchmal. | Schon, aber die Vorsicht hilft mir. | 밤에 무섭지 않으세요? / 가끔은요. / 그래도 신중함이 도와줘요. |
 | Wie viele Zimmer hat das Haus? | Drei Zimmer. | Es hat drei Zimmer. | 방이 몇 개야? / 방 세 개예요. / 방이 세 개 있어요. |

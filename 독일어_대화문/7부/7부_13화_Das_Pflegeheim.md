@@ -50,11 +50,8 @@
 **MARCHETTI:** Dreißig Jahre lang war er Lagerverwalter im Hafen. Danach hat er nie wieder ein Schiff betreten.
 > 삼십 년 동안 항구 창고 관리인이었어. 그 뒤로는 배에 다시 오르지 않았대.
 
-**HANNA:** Ach so.
-> 아, 그렇군.
-
-**HANNA:** Und seine Familie?
-> 가족은?
+**HANNA:** Ach so. Und seine Familie?
+> 아, 그렇군. 가족은?
 
 **MARCHETTI:** Seine Frau ist schon vor zwölf Jahren gestorben. Kinder gibt es keine.
 > 아내는 십이 년 전에 세상을 떠났고, 자녀는 없어.
@@ -118,14 +115,11 @@
 **HANNA:** Ja, genau. Hanna Becker.
 > 네, 맞아요. 한나 베커입니다.
 
-**SCHWESTER:** Er fragt schon dreimal nach Ihnen.
+**SCHWESTER:** Er hat schon dreimal nach Ihnen gefragt.
 > 벌써 세 번이나 찾으셨어요.
 
-**HANNA:** Ach, wirklich? Das rührt mich ein bisschen.
-> 아, 정말요? 조금 뭉클하네요.
-
-**HANNA:** Welche Formalitäten muss ich erledigen, bevor ich zu ihm darf?
-> 그분을 만나기 전에 어떤 절차를 거쳐야 하나요?
+**HANNA:** Ach, wirklich? Das rührt mich ein bisschen. Welche Formalitäten muss ich erledigen, bevor ich zu ihm darf?
+> 아, 정말요? 조금 뭉클하네요. 그분을 만나기 전에 어떤 절차를 거쳐야 하나요?
 
 **SCHWESTER:** Zuerst brauche ich einen Ausweis, bitte.
 > 먼저 신분증이 필요해요.
@@ -154,11 +148,8 @@
 **SCHWESTER:** Um halb eins. Wenn Sie um zwölf fertig sind, passt es genau.
 > 열두 시 반이에요. 열두 시까지 끝내시면 딱 맞아요.
 
-**HANNA:** Gut, ich plane eine Stunde ein. Eine Sache noch: Der Herr an der Tür ist ein Kollege von der Polizei in Genua.
-> 좋아요, 한 시간 잡을게요. 하나 더요. 문가의 분은 제노바 경찰 동료예요.
-
-**HANNA:** Er bleibt im Flur, okay?
-> 복도에 있을 거예요, 괜찮죠?
+**HANNA:** Gut, ich plane eine Stunde ein. Eine Sache noch: Der Herr an der Tür ist ein Kollege von der Polizei in Genua. Er bleibt im Flur, okay?
+> 좋아요, 한 시간 잡을게요. 하나 더요. 문가의 분은 제노바 경찰 동료예요. 복도에 있을 거예요, 괜찮죠?
 
 **SCHWESTER:** Das muss die Heimleitung entscheiden, aber sie hat es schon angekündigt.
 > 시설장이 결정할 일인데, 이미 안내는 받았어요.
@@ -178,7 +169,7 @@
 **HANNA:** Oder brauche ich dafür doch eine schriftliche Erlaubnis der Heimleitung?
 > 아니면 시설장의 서면 허가가 필요한가요?
 
-**SCHWESTER:** Nein, aber ich vermerke es halt im Pflegebericht. Das Formular liegt dort im Fach.
+**SCHWESTER:** Nein, aber ich vermerke es im Pflegebericht. Das Formular liegt dort im Fach.
 > 아뇨, 하지만 간호 기록에는 적어 둘게요. 양식은 저기 서류함에 있어요.
 
 **SCHWESTER:** Dann ist alles geregelt. Ihr Besucherausweis, bitte gut sichtbar tragen.
@@ -198,7 +189,7 @@
 **HANNA:** Was trinkt Herr Reuss denn?
 > 로이스 씨는 뭘 드세요?
 
-**SCHWESTER:** Pfefferminze, eben mit einem Löffel Honig.
+**SCHWESTER:** Pfefferminze, mit einem Löffel Honig.
 > 박하차요, 꿀 한 숟가락 넣고요.
 
 **HANNA:** Dann nehme ich dasselbe. Guter Anfang!
@@ -217,31 +208,22 @@
 > 평소엔 어떠세요?
 
 **SCHWESTER:** Nachts schläft er schlecht. Dann steht er am Fenster und schaut zum Hafen hinunter.
-> 하지만 밤에는 잘 못 주무세요. 창가에 서서 항구 쪽을 내려다보세요.
+> 밤에는 잘 못 주무세요. 창가에 서서 항구 쪽을 내려다보세요.
 
-**HANNA:** Hat er denn je gesagt, warum?
-> 이유를 말씀하신 적 있어요?
+**HANNA:** Hat er denn je gesagt, warum? Ich will nur behutsam sein.
+> 이유를 말씀하신 적 있어요? 조심스럽게 대하고 싶을 뿐이에요.
 
-**HANNA:** Ich will nur behutsam sein.
-> 조심스럽게 대하고 싶을 뿐이에요.
-
-**SCHWESTER:** Er sagt eben nur, er habe dort als Junge etwas getragen, das er nie hätte tragen dürfen.
+**SCHWESTER:** Er sagt nur, er habe dort als Junge etwas getragen, das er nie hätte tragen dürfen.
 > 어릴 때 거기서 절대 들고 다니면 안 되는 걸 날랐다고만 하세요.
 
 **SCHWESTER:** Mehr nicht. Nachfragen gehört sich halt nicht.
 > 그게 다예요. 캐묻는 건 예의가 아니죠.
 
-**HANNA:** Das war richtig so. Ich dränge ihn nicht, versprochen.
-> 그게 맞는 태도였어요. 다그치지 않겠다고 약속드릴게요.
+**HANNA:** Das war richtig so. Ich dränge ihn nicht, versprochen. Wird er müde, sage ich Bescheid.
+> 그게 맞는 태도였어요. 다그치지 않겠다고 약속드릴게요. 피곤해하시면 알려 드릴게요.
 
-**HANNA:** Wird er müde, sage ich Bescheid.
-> 피곤해하시면 알려 드릴게요.
-
-**SCHWESTER:** Das beruhigt mich. Hier ist Ihr Tee, mit Honig. Nehmen Sie auch einen Keks!
-> 안심이 되네요. 여기 차예요, 꿀 넣었어요. 과자도 드세요!
-
-**SCHWESTER:** Die Küche hat sie heute früh gebacken, sie sind nur etwas zu mürbe geraten.
-> 오늘 아침 주방에서 구웠는데, 조금 너무 부서지게 됐어요.
+**SCHWESTER:** Das beruhigt mich. Hier ist Ihr Tee, mit Honig. Nehmen Sie auch einen Keks! Die Küche hat sie heute früh gebacken, sie sind nur etwas zu mürbe geraten.
+> 안심이 되네요. 여기 차예요, 꿀 넣었어요. 과자도 드세요! 오늘 아침 주방에서 구웠는데, 조금 너무 부서지게 됐어요.
 
 **HANNA:** Bekommt Herr Reuss eigentlich oft Besuch?
 > 로이스 씨를 찾아오는 사람이 자주 있나요?
@@ -249,11 +231,8 @@
 **SCHWESTER:** Früher kam ja ein Nachbar am Sonntag. Der liegt jetzt selbst im Krankenhaus.
 > 예전엔 이웃이 일요일마다 왔어요. 그분도 지금은 입원 중이에요.
 
-**HANNA:** Der Arme.
-> 저런, 안됐네요.
-
-**HANNA:** Mürbe ist bei Keksen ein Kompliment.
-> 과자는 부서지는 게 칭찬이죠.
+**HANNA:** Der Arme. Mürbe ist bei Keksen ein Kompliment.
+> 저런, 안됐네요. 과자는 부서지는 게 칭찬이죠.
 
 **SCHWESTER:** Ha, das merke ich mir. Ich bringe jetzt die Tabletten hinüber, kommen Sie in fünf Minuten nach.
 > 하하, 기억해 둘게요. 약을 갖다 드릴 테니 오 분 뒤에 오세요.
@@ -275,11 +254,8 @@
 **REUSS:** Setzen Sie sich, der Stuhl ist hart, aber er hält. Ich stehe nicht mehr auf, die Knie machen nicht mehr mit.
 > 앉아요, 의자가 딱딱해도 튼튼해요. 나는 이제 일어서지 않아요, 무릎이 못 따라 줘서.
 
-**HANNA:** Guten Tag, Herr Reuss. Hanna Becker.
-> 안녕하세요, 로이스 씨. 한나 베커입니다.
-
-**HANNA:** Ich habe übrigens etwas aus Berlin mitgebracht: schlechtes Wetter. Dort hat es geregnet.
-> 그건 그렇고 베를린에서 선물을 가져왔어요, 나쁜 날씨요. 거기선 비가 왔거든요.
+**HANNA:** Guten Tag, Herr Reuss. Hanna Becker. Ich habe übrigens etwas aus Berlin mitgebracht: schlechtes Wetter. Dort hat es geregnet.
+> 안녕하세요, 로이스 씨. 한나 베커입니다. 그건 그렇고 베를린에서 선물을 가져왔어요, 나쁜 날씨요. 거기선 비가 왔거든요.
 
 **REUSS:** Hier regnet es ja seit Montag auch. Wir sagen aber nicht schlechtes Wetter, sondern Hafenwetter.
 > 여기도 월요일부터 비가 와요. 하지만 우린 나쁜 날씨 말고 항구 날씨라고 해요.
@@ -382,8 +358,8 @@
 **HANNA:** Wie lief so eine Übergabe denn ab?
 > 전달은 어떻게 이뤄졌나요?
 
-**REUSS:** Natürlich, alles war geregelt. Das war das Furchtbare daran: Es war so ordentlich.
-> 물론이죠, 모든 게 정해져 있었어요. 그게 끔찍한 점이었어요, 너무 질서정연했거든요.
+**REUSS:** Nach festen Regeln, alles war geregelt. Das war das Furchtbare daran: Es war so ordentlich.
+> 엄격한 규칙대로였어요, 모든 게 정해져 있었어요. 그게 끔찍한 점이었어요, 너무 질서정연했거든요.
 
 **REUSS:** Wir hatten Verstecke, die nur wir kannten: einen losen Ziegel, einen hohlen Pfosten, ein Fach hinter einem Heiligenbild.
 > 우리만 아는 은닉처가 있었어요. 헐거운 벽돌, 속이 빈 기둥, 성인 그림 뒤의 칸.
@@ -400,11 +376,8 @@
 **REUSS:** Der Pater hat mich nicht geschlagen. Er hat nur lange geschwiegen, und das war schlimmer.
 > 신부는 날 때리지 않았어요. 오래 침묵했는데, 그게 더 끔찍했지요.
 
-**HANNA:** Wussten Sie damals eigentlich, für wen die Papiere bestimmt waren?
-> 당시 그 서류가 누구를 위한 건지 알고 계셨어요?
-
-**HANNA:** Wer hat denn damit die Stadt verlassen?
-> 누가 그걸로 도시를 떠났나요?
+**HANNA:** Wussten Sie damals eigentlich, für wen die Papiere bestimmt waren? Wer hat denn damit die Stadt verlassen?
+> 당시 그 서류가 누구를 위한 건지 알고 계셨어요? 누가 그걸로 도시를 떠났나요?
 
 **REUSS:** Ich habe es geahnt. Manche Männer hatten Hände, die zu fein waren für Seeleute.
 > 짐작은 했어요. 어떤 남자들은 선원이라기엔 손이 너무 고왔어요.
@@ -433,7 +406,7 @@
 **REUSS:** Spenden nannte es der Pater. Aber ich habe die Beträge gesehen, wenn ich den Kasten zum Büro trug.
 > 신부는 기부라 불렀어요. 하지만 금고 상자를 사무실로 나를 때 액수를 봤지요.
 
-**REUSS:** Andere zahlten eben mit Schmuck, Kunst, Goldmünzen.
+**REUSS:** Andere zahlten mit Schmuck, Kunst, Goldmünzen.
 > 다른 이들은 보석, 예술품, 금화로 냈어요.
 
 **HANNA:** Das deckt sich mit den Hilfswerk-Konten. Sie sind ein direkter Zeuge für den Unterschied zwischen Hilfe und dem, was wirklich geschah.
@@ -524,8 +497,8 @@
 **REUSS:** Es geht schon, Kind. Wasser gern.
 > 괜찮아요, 아가씨. 물은 기꺼이요.
 
-**REUSS:** Wenn ich jetzt aufhöre, finde ich morgen den Mut nicht mehr. Dann bleibt alles im Schrank, wo es seit siebzig Jahren liegt.
-> 지금 그만두면 내일은 용기가 안 나요. 그럼 칠십 년 동안 놓인 장롱 속에 모든 게 그대로 남겠지요.
+**REUSS:** Wenn ich jetzt aufhöre, finde ich morgen den Mut nicht mehr. Dann bleibt alles im Dunkeln, wo es seit siebzig Jahren liegt.
+> 지금 그만두면 내일은 용기가 안 나요. 그럼 칠십 년 동안 놓여 있던 모든 게 어둠 속에 그대로 남겠지요.
 
 **REUSS:** Ich habe lange überlegt, ob ich es Ihnen sage. Ja, es gibt etwas.
 > 말해야 할지 오래 고민했어요. 네, 있어요.
@@ -546,7 +519,7 @@
 > 구항구의, 오래전에 없어진 여행사 뒤에 있는 창고 열쇠예요.
 
 **HANNA:** Und was liegt da eigentlich drin?
-> 그 창고에는 아시는 한 무엇이 있나요?
+> 그 안에는 대체 뭐가 있어요?
 
 **REUSS:** Genau weiß ich es nicht. Der Pater sagte, dort lägen die Bücher, die man nicht aus der Hand geben dürfe.
 > 정확히는 몰라요. 신부는 거기에 손에서 놓으면 안 되는 장부들이 있다고 했어요.
@@ -601,8 +574,8 @@
 
 ## Szene 8 — In der Kapelle · 예배당, 데드 드롭 회수
 
-**MARCHETTI:** Dem Pförtner sagte ich halt: Brandschutztüren.
-> 문지기에게 방화문 점검이라고 했어.
+**MARCHETTI:** Dem Pförtner sagte ich: Brandschutztüren.
+> 경비원에게 방화문 점검이라고 했어.
 
 **HANNA:** Na ja, du hättest wenigstens dein Notizbuch zücken können.
 > 뭐, 하다못해 수첩이라도 꺼냈어야지.
@@ -622,14 +595,11 @@
 **MARCHETTI:** Geputzt, oder jemand war hier?
 > 청소했거나, 누가 왔었다는 거야?
 
-**HANNA:** Genau. Erst Fotos, dann anfassen.
-> 맞아. 먼저 사진, 그다음 만지기.
+**HANNA:** Das klären wir gleich. Erst Fotos, dann anfassen.
+> 그건 곧 알게 돼. 먼저 사진, 그다음 만지기.
 
-**HANNA:** Gut. Ich ziehe die Handschuhe an. Die Leiste lässt sich nach oben schieben, wie er gesagt hat.
-> 좋아. 장갑을 낄게. 몰딩은 그가 말한 대로 위로 밀려 올라가.
-
-**HANNA:** Sie sitzt locker, aber ohne Kratzer. also keine Hebelspuren.
-> 헐겁지만 긁힌 데는 없어. 지렛대 흔적도 없고.
+**HANNA:** Gut. Ich ziehe die Handschuhe an. Die Leiste lässt sich nach oben schieben, wie er gesagt hat. Sie sitzt locker, aber ohne Kratzer, also keine Hebelspuren.
+> 좋아. 장갑을 낄게. 몰딩은 그가 말한 대로 위로 밀려 올라가. 헐겁지만 긁힌 데는 없어. 지렛대 흔적도 없고.
 
 **MARCHETTI:** Also keine Gewalt?
 > 그럼 강제로 연 건 아니네?
@@ -664,8 +634,8 @@
 **MARCHETTI:** So bleibt die Kette ja lückenlos dokumentiert.
 > 그러면 연쇄가 빠짐없이 기록돼.
 
-**HANNA:** Er liegt drin. Jetzt versiegelst du den Beweisbeutel, und wir unterschreiben beide quer über die Klebekante.
-> 들어갔어. 이제 네가 증거 봉투를 봉인하고, 우리 둘이 접착면에 걸쳐 서명하자.
+**HANNA:** Er liegt drin. Jetzt versiegeln wir den Beweisbeutel, und wir unterschreiben beide quer über die Klebekante.
+> 들어갔어. 이제 증거 봉투를 봉인하고, 우리 둘이 접착면에 걸쳐 서명하자.
 
 **HANNA:** Im Protokoll steht außerdem, dass Herr Reuss den Fundort selbst benannt und den Schlüssel freiwillig übergeben hat.
 > 조서에는 로이스 씨가 발견 장소를 스스로 알려 주고 열쇠를 자발적으로 넘겼다고도 쓸게.
@@ -683,7 +653,7 @@
 > 깊이 십사 센티미터, 몰딩에는 일 센티미터 여유가 있어.
 
 **HANNA:** Du bist gründlicher als mancher Gerichtsmediziner. Das Siegel klebe ich selbst auf, damit mein Name zuerst darauf steht.
-> 너 어떤 법의학자보다 철저하네. 봉인은 내가 직접 붙일게, 내 이름이 가장 먼저 오게.
+> 너 웬만한 법의학자보다 철저하네. 봉인은 내가 직접 붙일게, 내 이름이 가장 먼저 오게.
 
 **MARCHETTI:** Sauber. Ein Verteidiger fände kein Haar in der Suppe. Aber eins gefällt mir nicht.
 > 깔끔해. 변호인이 트집 잡을 데가 없어. 하지만 하나 마음에 안 들어.
@@ -697,11 +667,11 @@
 **HANNA:** Ich verabschiede mich offiziell von Herrn Reuss und gehe zur Vorsicht wie jede Besucherin durch den Haupteingang.
 > 나는 로이스 씨에게 공식적으로 작별하고, 만일을 위해 평범한 방문객처럼 정문으로 나갈게.
 
-**MARCHETTI:** Einverstanden. Aber lass den Beutel nicht aus den Augen, bis wir im Präsidium sind.
-> 동의해. 하지만 본서에 도착할 때까지 봉투에서 눈 떼지 마.
+**MARCHETTI:** Einverstanden. Den Beutel lasse ich nicht aus den Augen, bis wir im Präsidium sind.
+> 동의해. 본서에 도착할 때까지 봉투에서 눈 떼지 않을게.
 
-**HANNA:** Nicht zu poetisch! Bis gleich, Giulio.
-> 너무 시적으로는 쓰지 마! 곧 보자, 줄리오.
+**HANNA:** Gut. Bis gleich, Giulio.
+> 좋아. 곧 보자, 줄리오.
 
 ## Szene 9 — Zurück bei Reuss · 작별과 마지막 한마디
 

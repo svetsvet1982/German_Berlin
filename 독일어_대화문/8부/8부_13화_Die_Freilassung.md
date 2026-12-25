@@ -1,7 +1,7 @@
 # 8부 13화 — Die Freilassung (석방)
 
 - 시즌: 8부 «Das schwarze Archiv» · 13/15화
-- 무대: 빌뉴스(지방법원·환전소·버스터미널) → 국제 버스 → 리가(Ozols의 아파트)
+- 무대: 빌뉴스(지방법원·안드리우스의 집·환전소·버스터미널) → 국제 버스 → 리가(Ozols의 아파트)
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 메타데이터 분석(작성자·수정 시각·접근 경로) — 파일 속성과 복원 로그로 누가 언제 어떤 순서로 지웠는지 재구성
 - 일상 대화 장면: Szene 3 (환전소에서 잔돈 환전), Szene 4 (버스터미널 매표소와 국제 버스)
@@ -57,7 +57,7 @@
 > 14일 이내에 관련 서류 일체를 기록에 제출하셔야 합니다.
 
 **HANNA:** Klingt nach viel. Was heißt denn »einschlägig«?
-> 많게 들리네요. '관련'이 정확히 무슨 뜻이죠?
+> 많아 보이네요. '관련'이 정확히 무슨 뜻이죠?
 
 **PETRAUSKAITE:** Eben das ist das Problem. Die Klausel ist bewusst vage, das macht mir die größten Sorgen.
 > 바로 그게 문제예요. 일부러 모호하게 쓴 조항이라 가장 걱정됩니다.
@@ -86,8 +86,8 @@
 **HANNA:** Meine Adresse ist halt ein Koffer und die Hoffnung auf ein Zimmer in Riga.
 > 제 주소는 그냥 여행 가방과 리가에 방이 있을 거라는 희망이죠.
 
-**PETRAUSKAITE:** Nein, aber Herr Vaitkus will Ihre Adresse ja vorläufig bestätigen.
-> 안 되죠, 하지만 바이트쿠스 씨가 임시로 주소를 확인해 주겠대요.
+**PETRAUSKAITE:** Das genügt leider nicht, aber Herr Vaitkus will Ihre Adresse ja vorläufig bestätigen.
+> 그걸론 안 되죠, 하지만 바이트쿠스 씨가 임시로 주소를 확인해 주겠대요.
 
 **REUTER:** In Riga stellt Ihnen meine Kollegin eine Bescheinigung für die dortige Polizei aus.
 > 리가에서는 제 동료가 현지 경찰에 낼 증명서를 발급해 드립니다.
@@ -95,20 +95,14 @@
 **SIMKUS:** Frau Becker, Ihre Sachen liegen am Schalter bereit. Bitte bestätigen Sie die Liste mit Ihrer Unterschrift.
 > 베커 씨, 소지품이 창구에 준비돼 있습니다. 목록에 서명으로 확인해 주세요.
 
-**HANNA:** Ach, danke. Telefon, Notizbuch, Schal und ein halber Schokoriegel.
-> 아, 감사합니다. 전화기, 수첩, 목도리, 먹다 만 초코바.
-
-**HANNA:** Von dem Riegel gehe ich ehrlich gesagt nicht mehr aus.
-> 솔직히 초코바는 이미 포기했어요.
+**HANNA:** Ach, danke. Telefon, Notizbuch, Schal und ein halber Schokoriegel. Auf den Riegel habe ich ehrlich gesagt längst verzichtet.
+> 아, 감사합니다. 전화기, 수첩, 목도리, 먹다 만 초코바. 솔직히 초코바는 이미 포기했어요.
 
 **SIMKUS:** Der Riegel wurde protokollgemäß aufbewahrt. Er ist aber nicht mehr genießbar.
 > 초코바는 규정대로 보관됐습니다. 하지만 더는 먹을 수 없어요.
 
-**PETRAUSKAITE:** Mittags schicke ich Ihnen die Zusammenfassung.
-> 점심 무렵 요약을 보내 드리겠습니다.
-
-**PETRAUSKAITE:** Zwei Wochen: kein Wort zur Akte.
-> 2주 동안 기록에 관해 한마디도 하지 마세요.
+**PETRAUSKAITE:** Mittags schicke ich Ihnen die Zusammenfassung. Zwei Wochen: kein Wort zur Akte.
+> 점심 무렵 요약을 보내 드리겠습니다. 2주 동안 기록에 관해 한마디도 하지 마세요.
 
 **HANNA:** Klar. Wenn jemand fragt, verweise ich auf Sie.
 > 물론이죠. 누가 물으면 변호사님을 가리키겠습니다.
@@ -149,7 +143,7 @@
 > 어떤 사람을?
 
 **ANDRIUS:** Auf jemanden, der nicht sofort sagt: Keine Unterlagen. Du hast zugehört, das ist mehr als je zuvor.
-> 곧바로 '자료 없음' 하지 않을 사람. 넌 귀 기울였고, 그건 지금까지 중 가장 큰 거야.
+> 곧바로 '자료 없음' 하지 않을 사람. 넌 귀 기울였고, 그건 지금까지 어느 때보다 큰 일이야.
 
 **HANNA:** Dann lass uns das nicht verspielen. Hast du die Unterlagen schon zusammengesucht?
 > 그럼 헛되이 만들지 말자. 자료는 벌써 다 모았어?
@@ -188,7 +182,7 @@
 > 그걸로 뭘 하지?
 
 **HANNA:** Daraus bauen wir eben ein Zeitfenster für das Verschwinden.
-> 거기서 사라진 시점의 시간 구간을 만들 수 있어.
+> 그걸로 사라진 시기를 가늠할 시간 구간을 만들 수 있어.
 
 **ANDRIUS:** Ich nehme die Mappe mit nach Riga. Okay?
 > 서류철은 리가에 가져갈게. 괜찮지?
@@ -228,11 +222,8 @@
 **KASSIERER:** Also ungefähr 78,70 Euro, minus Gebühr. Ihren Ausweis, bitte?
 > 그러니 대략 78.70유로에서 수수료를 뺍니다. 신분증 부탁합니다.
 
-**HANNA:** Mein Reisepass liegt noch bei der Polizei.
-> 여권은 아직 경찰에 있어요.
-
-**HANNA:** Ich habe nur die Bescheinigung vom Gericht, mit Foto und Stempel. Genügt das?
-> 사진과 도장이 있는 법원 증명서뿐인데, 이걸로 되나요?
+**HANNA:** Mein Reisepass liegt noch bei der Polizei. Ich habe nur die Bescheinigung vom Gericht, mit Foto und Stempel. Genügt das?
+> 여권은 아직 경찰에 있어요. 사진과 도장이 있는 법원 증명서뿐인데, 이걸로 되나요?
 
 **KASSIERER:** Das genügt, danke. Ab einem Betrag muss ich eben die Identität prüfen.
 > 충분합니다. 일정 금액부터는 신원을 확인해야 해서요.
@@ -240,8 +231,8 @@
 **KASSIERER:** Entschuldigung, die Bescheinigung ist von heute. Sie waren wohl nicht lange im Land?
 > 실례지만 증명서가 오늘 날짜네요. 이 나라엔 오래 계시지 않았나 봐요?
 
-**HANNA:** Doch, eine Woche. Ich habe mehr Amtsstuben gesehen, als mir lieb war.
-> 아뇨, 일주일이요. 원하는 것보다 관청 사무실을 많이 봤죠.
+**HANNA:** Nein, eine Woche. Ich habe mehr Amtsstuben gesehen, als mir lieb war.
+> 네, 일주일이요. 바라던 것보다 관청 사무실을 많이 봤죠.
 
 **HANNA:** Könnten Sie mir bitte eine Quittung ausstellen? Das Konsulat will jeden Beleg.
 > 영수증을 발행해 주시겠어요? 영사관에서 모든 증빙을 원해서요.
@@ -278,8 +269,8 @@
 **SCHALTER:** Natürlich, ich stelle Ihnen gleich eine Quittung aus.
 > 물론이죠, 바로 영수증을 발행해 드릴게요.
 
-**ANDRIUS:** Willst du die Mappe wirklich behalten?
-> 서류철은 정말 갖고 있을 거야?
+**ANDRIUS:** Soll die Mappe wirklich bei mir bleiben?
+> 서류철은 정말 내가 계속 들고 있을까?
 
 **HANNA:** Klar. Die Originale bleiben am Körper, nur Kleidung kommt in den Laderaum.
 > 당연하지. 원본은 몸에 지니고 옷만 짐칸에 넣자.
@@ -287,16 +278,13 @@
 **HANNA:** Eine Faustregel aus meinem Beruf: Unersetzbares lässt man nie aus den Augen.
 > 내 직업의 경험칙이야. 대체할 수 없는 건 절대 눈에서 떼지 않아.
 
-**FAHRER:** Bitte einsteigen, wir fahren pünktlich los.
-> 탑승해 주세요, 정시에 출발합니다.
-
-**FAHRER:** Wenn die Heizung nicht passt, sagen Sie es mir vor der ersten Pause.
-> 난방이 안 맞으면 첫 휴식 전에 말씀해 주세요.
+**FAHRER:** Bitte einsteigen, wir fahren pünktlich los. Wenn die Heizung nicht passt, sagen Sie es mir vor der ersten Pause.
+> 탑승해 주세요, 정시에 출발합니다. 난방이 안 맞으면 첫 휴식 전에 말씀해 주세요.
 
 **ANDRIUS:** Hier ist es gerade richtig. Wer hat eigentlich die Sicherheitsleistung hinterlegt?
 > 여긴 딱 좋아. 그런데 보증금은 누가 공탁한 거야?
 
-**HANNA:** Das Konsulat, halt als Darlehen.
+**HANNA:** Das Konsulat, als Darlehen.
 > 영사관이, 대출 형식으로.
 
 **ANDRIUS:** Sag mal, wie war es drinnen wirklich? Du hast dir nichts anmerken lassen.
@@ -305,7 +293,7 @@
 **HANNA:** Die Zelle war nicht das Schlimmste.
 > 감방이 최악은 아니었어.
 
-**HANNA:** Schlimmer war eben: Mein Großvater hat auf der Täterseite unterschrieben.
+**HANNA:** Schlimmer war: Mein Großvater hat auf der Täterseite unterschrieben.
 > 더 힘든 건 외할아버지가 가해자 쪽에서 서명했다는 거였지.
 
 **ANDRIUS:** Mein Vater sagte immer: Man kann niemandem die Schuld seiner Vorfahren geben.
@@ -321,19 +309,19 @@
 > 좋은 말이야. 기억해 둘게.
 
 **YUSUF:** Hanna, bist du endlich draußen?
-> 한나, 드디어 나왔어?
+> 한나, 드디어 나왔어요?
 
 **YUSUF:** Ich habe dreimal geschrieben, es klingelt nur. Gefängnis oder leerer Akku?
-> 세 번 보냈는데 신호음만 가. 감옥이야, 배터리가 나간 거야?
+> 세 번 보냈는데 신호음만 가요. 감옥이에요, 배터리가 나간 거예요?
 
 **HANNA:** Beides! Ich bin frei, unter Auflagen. Die Auflagen erfülle ich schon: zweimal pro Woche bei der Polizei melden.
 > 둘 다! 조건부로 풀려났어. 조건은 이행할 거야, 일주일에 두 번 경찰에 신고하고.
 
 **YUSUF:** Gut, seit der Haftbefehl aufgehoben ist, habe ich Zeit: Ich habe die Serverkopie durchgesehen und die Metadaten ausgelesen.
-> 좋아, 영장이 취소된 뒤로 시간이 났어. 서버 사본을 훑고 메타데이터를 읽어 냈어.
+> 좋아요, 영장이 취소된 뒤로 시간이 났어요. 서버 사본을 훑고 메타데이터를 읽어 냈어요.
 
 **YUSUF:** Zum ersten Mal sieht etwas nicht nach Zufall aus. Die Auswertung kommt heute Abend.
-> 처음으로 우연 같지 않은 게 있어. 분석 결과는 오늘 저녁에 와.
+> 처음으로 우연 같지 않은 게 있어요. 분석 결과는 오늘 저녁에 와요.
 
 **HANNA:** Schick sie bitte nur verschlüsselt, nicht übers Konsulatsnetz. Erst müssen wir sie ja selbst verstehen.
 > 암호화해서만 보내, 영사관 망은 말고. 우리가 먼저 이해해야 하니까.
@@ -345,7 +333,7 @@
 > 보통 검문은 없지만 신분증은 바로 꺼낼 수 있게 두세요.
 
 **ANDRIUS:** Hast du etwas Schriftliches dabei? Ich mache mir doch plötzlich Sorgen wegen der Auflagen.
-> 서면 증명 같은 건 있어? 갑자기 조건 때문에 걱정이 돼.
+> 서면 증명 같은 건 갖고 있어? 갑자기 조건 때문에 걱정이 돼.
 
 **HANNA:** Klar, die Bescheinigung gilt fürs ganze Baltikum.
 > 물론, 증명서는 발트 전역에 유효해.
@@ -420,11 +408,11 @@
 
 ## Szene 6 — Ozols' Wohnzimmer, später Abend · 오졸스의 거실, 늦은 밤
 
-**WRONSKA:** Bei Herrn Ozols laufen die Seiten von eins bis sechzig, mit sieben Sprüngen. Bei Herrn Vaitkus dieselben.
-> 오졸스 씨 쪽은 1부터 60까지 일곱 군데 건너뛰는데, 바이트쿠스 씨 쪽도 같습니다.
+**WRONSKA:** Bei Herrn Vaitkus laufen die Seiten von eins bis sechzig, mit sieben Sprüngen. Bei Herrn Ozols gibt es keine Sprünge.
+> 바이트쿠스 씨 쪽은 1부터 60까지 일곱 군데 건너뛰는데, 오졸스 씨 쪽은 건너뛴 곳이 없습니다.
 
-**OZOLS:** Das ist kein Zufall. Meine Kopien stammen aus einem Satz von 2009.
-> 우연이 아닙니다. 제 사본은 2009년에 만든 한 벌에서 나왔어요.
+**OZOLS:** Meine Kopien stammen aus einem Satz von 2009.
+> 제 사본은 2009년에 만든 한 벌에서 나왔어요.
 
 **HANNA:** Waren die Seiten damals denn vollständig?
 > 그때 쪽은 온전했나요?
@@ -453,8 +441,8 @@
 **HANNA:** Ich habe eine Idee, wie wir die Lücke eingrenzen können.
 > 공백의 범위를 좁힐 방법이 떠올랐어요.
 
-**HANNA:** Sie war nach Straßen sortiert, nicht alphabetisch.
-> 거리 순이었지 알파벳순이 아니었어요.
+**HANNA:** Die Liste war nach Straßen sortiert, nicht alphabetisch.
+> 목록은 거리 순이었지 알파벳순이 아니었어요.
 
 **OZOLS:** Dann das Adressbuch von 1941, genau.
 > 그럼 1941년 주소록이죠, 맞아요.
@@ -465,8 +453,8 @@
 **WRONSKA:** Ich übernehme das Nordviertel. Fehlende Häuser markiere ich gelb.
 > 북쪽 구역은 제가 맡을게요. 빠진 집은 노랗게 표시하겠습니다.
 
-**HANNA:** Ich nehme das Südviertel. Andrius vergleicht die Namen mit den Notizen.
-> 저는 남쪽 구역을 맡을게요. 안드리우스는 이름을 메모와 대조해 줘.
+**HANNA:** Ich nehme das Südviertel. Andrius, du vergleichst die Namen mit den Notizen.
+> 저는 남쪽 구역을 맡을게요. 안드리우스, 넌 이름을 메모와 대조해 줘.
 
 **HANNA:** Herr Ozols, Sie behalten den Überblick.
 > 오졸스 씨는 전체를 총괄해 주세요.
@@ -486,7 +474,7 @@
 **HANNA:** Dann kannte also jemand die Anträge, noch bevor das Archiv sie bearbeitete.
 > 그럼 보관소가 처리하기도 전에 누군가 신청서를 알고 있었네요.
 
-**WRONSKA:** Oder man bekam sie eben automatisch gemeldet. Das ist Organisation, keine Vergesslichkeit.
+**WRONSKA:** Oder man bekam sie automatisch gemeldet. Das ist Organisation, keine Vergesslichkeit.
 > 아니면 자동으로 통보받았겠죠. 건망증이 아니라 조직의 문제예요.
 
 **WRONSKA:** Wir gleichen Löschdaten und Eingangsdaten ab.
@@ -498,8 +486,8 @@
 **ANDRIUS:** Die Antwort ist vom zweiten Mai.
 > 회신은 5월 2일자예요.
 
-**HANNA:** Knapp sieben Wochen. Findet Yusuf dasselbe Fenster in den Zeitstempeln, haben wir eine Beobachtung, die wir zur Akte reichen können.
-> 7주가 채 안 돼요. 유수프가 타임스탬프에서 같은 구간을 찾으면 기록에 제출할 관찰이 됩니다.
+**HANNA:** Gut sieben Wochen. Findet Yusuf dasselbe Fenster in den Zeitstempeln, haben wir eine Beobachtung, die wir zur Akte reichen können.
+> 7주 조금 넘네요. 유수프가 타임스탬프에서 같은 구간을 찾으면 기록에 제출할 관찰이 됩니다.
 
 **OZOLS:** Gut, dass ich nur Fotokopien aufbewahrt habe. Digital gäbe es nichts mehr zu vergleichen.
 > 사본만 보관해 온 게 다행이네요. 디지털이었다면 비교할 게 없었을 겁니다.
@@ -516,10 +504,10 @@
 ## Szene 7 — Videoanruf mit Yusuf · 유수프와의 화상 통화, 자정 무렵
 
 **YUSUF:** Habt ihr gegessen, oder lebt ihr schon von Papierstaub?
-> 다들 먹었어, 아니면 종이 먼지로 버티는 중이야?
+> 다들 드셨어요, 아니면 종이 먼지로 버티는 중이에요?
 
 **YUSUF:** Hoffentlich ist die Frage um halb zwölf nicht zu persönlich.
-> 밤 11시 반에 너무 사적인 질문이 아니면 좋겠네.
+> 밤 11시 반에 너무 사적인 질문이 아니면 좋겠네요.
 
 **HANNA:** Wir hatten Brot und Sprotten von Herrn Ozols. Erstaunlich gut übrigens.
 > 오졸스 씨가 주신 빵과 스프랫을 먹었어. 의외로 잘 어울려.
@@ -528,10 +516,10 @@
 > 뭘 찾았는지 보여 줘.
 
 **YUSUF:** Okay, Bildschirm geteilt. Das sind die Metadaten der Namenslisten.
-> 좋아, 화면 공유했어. 명단 파일의 메타데이터야.
+> 좋아요, 화면 공유했어요. 명단 파일의 메타데이터예요.
 
 **YUSUF:** Drei Felder sind wichtig: Erstellt am, Zuletzt gespeichert von und Zuletzt geändert am.
-> 중요한 항목은 셋이야. 작성일, 마지막 저장자, 마지막 수정일.
+> 중요한 항목은 셋이에요. 작성일, 마지막 저장자, 마지막 수정일.
 
 **WRONSKA:** Entschuldigung, ich bin keine Informatikerin.
 > 죄송하지만 저는 정보 전문가가 아닙니다.
@@ -545,38 +533,35 @@
 **YUSUF:** Sie erzählt eben, wann sie angelegt und mit welchem Konto sie verändert wurde.
 > 파일은 언제 만들어졌고 어느 계정으로 바뀌었는지 말해 줍니다.
 
-**HANNA:** Und was zeigt dein Aktendeckel?
-> 네 서류 표지는 뭘 보여 줘?
-
-**HANNA:** Also, wann wurde zuletzt geändert?
-> 그럼 마지막 수정은 언제야?
+**HANNA:** Und was zeigt dein Aktendeckel? Wann wurde zuletzt geändert?
+> 네 서류 표지는 뭘 보여 줘? 마지막 수정은 언제야?
 
 **YUSUF:** Alle sieben haben einen Zeitstempel zwischen zwei und halb vier nachts.
-> 일곱 개 모두 새벽 2시에서 3시 반 사이 타임스탬프야.
+> 일곱 개 모두 새벽 2시에서 3시 반 사이 타임스탬프예요.
 
-**YUSUF:** Nie tagsüber, nie am Wochenende, immer Wochen nach einem Antragseingang.
-> 낮도 주말도 없고, 항상 신청 접수 몇 주 뒤야.
+**YUSUF:** Nie tagsüber, immer am Monatsanfang, immer Wochen nach einem Antragseingang.
+> 낮에는 없고 항상 월초, 항상 신청 접수 몇 주 뒤예요.
 
 **ANDRIUS:** Und gibt es einen Namen dahinter?
 > 그럼 그 뒤에 이름이 있어?
 
 **YUSUF:** Nicht im Klartext. Zuletzt gespeichert von enthält halt ein Dienstkonto, kein Personenkonto.
-> 평문으론 없어. 마지막 저장자엔 개인 계정이 아니라 서비스 계정이 들어 있어.
+> 평문으론 없어요. 마지막 저장자엔 개인 계정이 아니라 서비스 계정이 들어 있어요.
 
-**YUSUF:** Immerhin ist sie überall gleich.
-> 그래도 어디서나 똑같아.
+**YUSUF:** Immerhin ist es überall dasselbe.
+> 그래도 어디서나 똑같아요.
 
-**HANNA:** Dann haben wir immerhin eine Handschrift, aber noch keine Hand.
+**HANNA:** Dann haben wir eine Handschrift, aber noch keine Hand.
 > 그럼 필체는 있는데 아직 손은 모르는 셈이네.
 
 **HANNA:** Und der Zugriffsweg? Von wo wurde gespeichert?
 > 접근 경로는? 어디서 저장됐어?
 
 **YUSUF:** Nicht vom Institutsserver, sondern per Fernwartung.
-> 연구소 서버가 아니라 원격 유지보수로.
+> 연구소 서버가 아니라 원격 유지보수로요.
 
 **YUSUF:** Jedes Mal über denselben Zwischenserver.
-> 매번 같은 중계 서버를 거쳤어.
+> 매번 같은 중계 서버를 거쳤어요.
 
 **WRONSKA:** Also hat jemand von außen die Listen bearbeitet?
 > 그러면 외부의 누군가가 목록을 손댔나요?
@@ -599,11 +584,11 @@
 **YUSUF:** Das versuche ich noch. Die Auftragsdefinition steht eben nicht in den Dateien.
 > 아직 시도 중이에요. 작업 정의는 파일 안에 없어요.
 
-**YUSUF:** Dafür habe ich das Wiederherstellungsprotokoll entschlüsselt. Dort steht, wer die Freigabe erteilt hat.
-> 대신 복원 로그를 해독했어요. 거기에 누가 승인을 내줬는지 적혀 있어요.
+**YUSUF:** Dafür habe ich das Wiederherstellungsprotokoll entschlüsselt. Es enthält die gelöschten Zeilen und auch, wer die Freigabe erteilt hat.
+> 대신 복원 로그를 해독했어요. 삭제된 줄들과 누가 승인을 내줬는지가 들어 있어요.
 
-**HANNA:** Und was steht dort? Lies es laut vor, damit alle es hören.
-> 거기 뭐라고 적혀 있어? 다 들을 수 있게 소리 내어 읽어 줘.
+**HANNA:** Dann lesen wir zuerst die Zeilen, damit alle sie hören.
+> 그럼 먼저 그 줄들을 읽자, 다 같이 들을 수 있게.
 
 ## Szene 8 — Die Namensliste wird vorgelesen · 복원된 이름 목록을 읽는 시간
 
@@ -614,7 +599,7 @@
 > 적어도 한 번은 소리 내어 읽어야 해요.
 
 **HANNA:** Das sehe ich genauso. Ich lese mal, und du korrigierst mich, Andrius.
-> 나도 같은 생각이에요. 내가 읽을게, 안드리우스는 고쳐 줘.
+> 나도 같은 생각이에요. 내가 읽을 테니 안드리우스, 틀리면 고쳐 줘.
 
 **ANDRIUS:** Klar, mach ich.
 > 그래, 그럴게.
@@ -687,7 +672,7 @@
 **WRONSKA:** Hat es Sie etwas gekostet, weil Ihr Großvater selbst auf so einer Liste unterschrieben hat?
 > 외조부께서 그런 목록에 서명하셨다는 점 때문에 힘들지 않으셨나요?
 
-**HANNA:** Doch, mehr, als ich zugeben wollte. Ich dachte, ich sei die Beobachterin, er die Vergangenheit.
+**HANNA:** Ja, mehr, als ich zugeben wollte. Ich dachte, ich sei die Beobachterin, er die Vergangenheit.
 > 네, 인정하고 싶은 것보다 더요. 저는 관찰자, 그분은 과거라고 생각했거든요.
 
 **WRONSKA:** Und dann, in Vilnius?
@@ -732,7 +717,7 @@
 ## Szene 10 — Videoanruf, zweiter Teil · 화상 통화 두 번째, 새벽
 
 **YUSUF:** Hanna, bist du noch wach? Das Wiederherstellungsprotokoll ließ mir keine Ruhe, ich habe es komplett durchgesehen.
-> 한나, 아직 안 자? 복원 로그가 마음에 걸려서 전부 훑어봤어.
+> 한나, 아직 안 잤어요? 복원 로그가 마음에 걸려서 전부 훑어봤어요.
 
 **HANNA:** Ich bin wach, ja. Dritter Tee, dank Herrn Ozols.
 > 깨어 있어. 오졸스 씨 덕에 세 번째 차야.
@@ -741,49 +726,49 @@
 > 항목이 몇 개고, 그중 몇 개가 같은 식별자야?
 
 **YUSUF:** Dreihundertzwölf Einträge, einhundertneunzehn davon mit demselben Kürzel im Freigabefeld, immer an der gleichen Stelle.
-> 312개 항목 중 119개가 승인 칸에 같은 약어를 갖고 있고 위치도 항상 같아.
+> 312개 항목 중 119개가 승인 칸에 같은 약어를 갖고 있고 위치도 항상 같아요.
 
 **HANNA:** Und das Kürzel lautet?
 > 그 약어가 뭔데?
 
 **YUSUF:** K-14. Buchstabe, Bindestrich, zwei Ziffern.
-> K-14. 알파벳, 하이픈, 숫자 두 자리.
+> K-14예요. 알파벳, 하이픈, 숫자 두 자리.
 
 **YUSUF:** Es taucht über zehn Jahre auf, immer bei einer Löschfreigabe, nie bei einer Wiederherstellung.
-> 10년 넘게 나오는데, 항상 삭제 승인에만 있고 복원에는 없어.
+> 10년 넘게 나오는데, 항상 삭제 승인에만 있고 복원에는 없어요.
 
 **HANNA:** Also ein Funktionsbezeichner. Hast du eine Idee, was es heißt?
 > 그럼 기능 식별자네. 무슨 뜻인지 짐작 가?
 
 **YUSUF:** Ich habe es mit unseren Referatskennungen abgeglichen, nichts gefunden.
-> 우리 과 식별자와 대조했는데 못 찾았어.
+> 우리 과 식별자와 대조했는데 못 찾았어요.
 
 **YUSUF:** Das Format erinnert mich eigentlich an die Dienstvorschrift, aber ich lege mich nicht fest.
-> 형식이 사실 근무 규정을 떠올리게 하는데, 단정하진 않을래.
+> 형식이 사실 근무 규정을 떠올리게 하는데, 단정하진 않을래요.
 
 **HANNA:** Das ist vernünftig. Alles in einen Vermerk mit Datum, nur an Judith und Paul, nicht an die Abteilung.
-> 합리적이야. 날짜 넣은 메모로 정리해서 주디트와 파울에게만 보내, 부서엔 말고.
+> 합리적이야. 날짜 넣은 메모로 정리해서 유디트와 폴에게만 보내, 부서엔 말고.
 
 **YUSUF:** Auch nicht an Konrad? Er hat gestern dreimal angerufen und gefragt, wie es dir geht.
-> 콘라트한테도? 어제 세 번 전화해서 네가 어떤지 물었어.
+> 콘라트한테도요? 어제 세 번 전화해서 한나가 어떤지 물었어요.
 
 **YUSUF:** Er klang ehrlich besorgt.
-> 정말 걱정하는 목소리였어.
+> 정말 걱정하는 목소리였어요.
 
 **HANNA:** Das sieht ihm ähnlich. Sag ihm: Mir geht's gut, ich melde mich, wenn ich etwas Belastbares habe.
 > 그다운 일이야. 나는 잘 지내고 확실한 게 생기면 연락한다고 전해.
 
 **YUSUF:** Verstanden. Noch etwas: Das Kürzel steht auch in der Kopfzeile eines internen Formulars.
-> 알겠어. 하나 더, 이 약어는 어떤 내부 서식의 머리글에도 있어.
+> 알겠어요. 하나 더, 이 약어는 어떤 내부 서식의 머리글에도 있어요.
 
-**HANNA:** Wie sieht sie aus? Schick sie mir jetzt auf die verschlüsselte Adresse.
+**HANNA:** Wie sieht es aus? Schick es mir jetzt auf die verschlüsselte Adresse.
 > 어떻게 생겼어? 지금 암호화된 주소로 보내 줘.
 
 **YUSUF:** Ist unterwegs. Ich habe dieses Format schon einmal gesehen, ganz sicher.
-> 보내는 중이야. 이 형식을 전에 본 적 있어, 거의 확실해.
+> 보내는 중이에요. 이 형식을 전에 본 적 있어요, 거의 확실해요.
 
 **YUSUF:** Wie ein Kollege, dessen Namen man auf der Zunge hat.
-> 이름이 입에서 맴도는 동료 같아.
+> 이름이 입에서 맴도는 동료 같아요.
 
 **HANNA:** Dann schlaf mal eine Stunde. Ich sortiere die einhundertneunzehn Einträge nach Datum und versuche, die Spur zurückzuverfolgen.
 > 그럼 한 시간 자. 나는 119개 항목을 날짜순으로 정렬하고 흔적을 거슬러 추적해 볼게.
@@ -828,7 +813,7 @@
 8. Hast du etwas Schriftliches dabei?
    > 서면 증명 같은 건 갖고 있어?
 9. Wie viele Einträge gibt es, und wie viele haben dieselbe Kennung?
-   > 그중 몇 개가 같은 식별자야?
+   > 항목이 몇 개고, 그중 몇 개가 같은 식별자야?
 10. Guten Tag, ich möchte gern Złoty in Euro wechseln.
    > 안녕하세요, 즐로티를 유로로 바꾸고 싶어요.
 11. Wenn Sie die Auflagen erfüllen, sind Sie heute frei.
@@ -842,7 +827,7 @@
 | Wie hoch ist der Kurs für den Złoty? | 4,32 Złoty pro Euro. | Etwa vier Złoty dreißig, plus zwei Euro Gebühr. | 즐로티 환율은 얼마야? / 1유로에 4.32즐로티. · 대략 4.3즐로티, 수수료 2유로 별도. |
 | Wo sitzen Hanna und Andrius im Bus? | In Reihe neun. | Am Fenster und am Gang, Reihe neun. | 한나와 안드리우스는 버스 어디에 앉아? / 9열. · 9열 창가와 통로 쪽. |
 | Wie oft muss sich Hanna bei der Polizei melden? | Zweimal pro Woche. | Zweimal, dort, wo sie gerade ist. | 한나는 얼마나 자주 경찰에 신고해야 해? / 일주일에 두 번. · 두 번, 머무는 곳에서. |
-| Welche Seite fehlt in Ozols' Sammlung? | Seite einundvierzig. | Die Seite einundvierzig, mit einem Namen. | 오졸스의 소장본에서 어느 쪽이 빠졌어? / 41쪽. · 이름이 적힌 41쪽. |
+| Welche Seite fehlt in der Mappe der Familie Vaitkus? | Seite einundvierzig. | Die Seite einundvierzig, mit einem Namen. | 바이트쿠스 가족의 서류철에서 어느 쪽이 빠졌어? / 41쪽. · 이름이 적힌 41쪽. |
 | Wann lief der Löschlauf? | Jeden ersten Sonntag im Monat. | Monatlich, am ersten Sonntag. | 삭제 일괄 작업은 언제 돌았어? / 매달 첫째 일요일. · 매달, 첫째 일요일에. |
 | Welches Kürzel steht im Freigabefeld? | K-14. | K-14, in einhundertneunzehn Einträgen. | 승인 칸에는 어떤 약어가 있어? / K-14. · K-14, 119개 항목에. |
 

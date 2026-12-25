@@ -5,7 +5,7 @@
 - 난이도: B2–C1 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 카운터 신문 대응(질문 의도 읽기, 시간 끌기)
 - 일상 대화 장면: Szene 1 (구금 시설 식당의 식사 줄서기)
-- 이전 화 요약: 한나는 빌뉴스에서 임시 체포되었고, 영장 판사 심문을 앞두고 있다. 영사관의 Reuter는 "베를린이 당신을 모른다고 했다"고 전했다. 변호인 Petrauskaitė와 함께 진술 통제 원칙을 세웠다.
+- 이전 화 요약: 한나는 빌뉴스에서 임시 체포되었고, 영장 판사의 심문에서 미결 구금이 명령되었다. 영사관의 Reuter는 "베를린이 당신을 모른다고 했다"고 전했다. 변호인 Petrauskaitė와 함께 진술 통제 원칙을 세웠다.
 - 다음 화 후크: 검사 Kowal이 "당신을 지우려는 사람은 당신의 상관들 중에 있다"고 암시한다.
 
 ## 등장인물
@@ -57,20 +57,20 @@
 **HANNA:** Setze ich mich danach einfach irgendwohin?
 > 식사 후엔 아무 데나 앉으면 되나요?
 
-**KOCH:** Klar, aber am Tisch links, der ist für Frauen reserviert.
-> 물론이죠, 다만 왼쪽 탁자예요. 여성용으로 정해져 있습니다.
+**KOCH:** Ja, aber nur am Tisch links, der ist für Frauen reserviert.
+> 네, 다만 왼쪽 탁자예요. 여성용으로 정해져 있습니다.
 
 **KOCH:** Das Tablett stellen Sie danach auf den Wagen neben dem Ausgang.
 > 식사 후에는 출구 옆 카트에 쟁반을 올려 두시고요.
 
 **HANNA:** Vielen Dank, das war sehr klar erklärt. Ein Protokoll muss ich dafür ja nicht ausfüllen.
-> 정말 고맙습니다, 아주 명확한 설명이었어요. 이걸 하자고 조서를 쓸 필요는 없겠네요.
+> 정말 고맙습니다, 아주 명확한 설명이었어요. 이런 일로 조서를 쓸 필요는 없겠죠.
 
 **KOCH:** Na ja, hier ist alles ein bisschen wie ein Protokoll. Aber das Essen ist wenigstens warm.
 > 뭐, 여기선 모든 게 조서 비슷하죠. 그래도 음식은 따뜻합니다.
 
-**HANNA:** Gibt es für das Frühstück eigentlich eine feste Zeit?
-> 아침 식사에는 정해진 시간이 있나요?
+**HANNA:** Wie lange gibt es hier eigentlich Frühstück?
+> 아침 식사는 언제까지 나오나요?
 
 **KOCH:** Bis acht Uhr zwanzig, dann holen die Aufseher die Wagen ab.
 > 여덟 시 이십 분까지예요. 그다음엔 교도관들이 카트를 가져갑니다.
@@ -184,7 +184,7 @@
 **HANNA:** Einzelne Fragen beantworte ich eben nicht.
 > 일부 질문에는 답하지 않을 겁니다.
 
-**KOWAL:** Klar, das ist Ihr Recht. Ich vermerke es im Protokoll.
+**KOWAL:** Selbstverständlich, das ist Ihr Recht. Ich vermerke es im Protokoll.
 > 물론입니다, 당신의 권리예요. 조서에 기재하겠습니다.
 
 **KOWAL:** Ich sage ganz offen: Eigentlich gilt diese Vernehmung nicht nur Ihrer Person, sondern einem größeren Sachverhalt.
@@ -208,8 +208,8 @@
 **KOWAL:** Ihr Name taucht in dieser Akte erst seit einer Woche auf.
 > 당신의 이름은 이 기록에 일주일 전에야 나타났습니다.
 
-**HANNA:** Na, dann haben wir etwas gemeinsam. Ich interessiere mich auch erst seit Kurzem für diese Unterlagen.
-> 그럼 공통점이 있네요. 저도 이 서류에 관심을 가진 지 얼마 안 됐습니다.
+**HANNA:** Na, dann geht es uns ähnlich. Ich interessiere mich auch erst seit Kurzem für diese Unterlagen.
+> 그럼 저도 마찬가지네요. 저도 이 서류에 관심을 가진 지 얼마 안 됐습니다.
 
 **HANNA:** Ich bitte darum, das zu Protokoll zu geben.
 > 이 점을 조서에 남겨 주시길 요청합니다.
@@ -291,28 +291,28 @@
 **PETRAUSKAITE:** Ich möchte anmerken: Bedenkzeit ist kein Zeichen von Unwahrheit. Die Prozessordnung sieht sie ausdrücklich vor.
 > 짚어 두겠습니다. 숙고 시간은 거짓의 징표가 아닙니다. 소송 규정이 명시적으로 정한 권리예요.
 
-**KOWAL:** Klar, das bestreite ich nicht, Frau Verteidigerin. Ich beschreibe nur, was mir seit Jahren auffällt.
+**KOWAL:** Gewiss, das bestreite ich nicht, Frau Verteidigerin. Ich beschreibe nur, was mir seit Jahren auffällt.
 > 부정하지 않습니다, 변호인님. 여러 해 동안 눈에 띈 점을 말할 뿐입니다.
 
 **HANNA:** Ich verberge etwas, Herr Staatsanwalt. Das, was ich verbergen muss, und ich tue es offen.
 > 저는 숨기는 게 있습니다, 검사님. 숨겨야 하는 것을, 공개적으로요.
 
-**HANNA:** Das ist halt der Unterschied.
+**HANNA:** Das ist der Unterschied.
 > 그게 바로 차이입니다.
 
 **KOWAL:** Ein bemerkenswerter Satz. Ich nehme ihn zur Kenntnis. Beantworten Sie jetzt bitte die Frage nach dem Zeitpunkt.
 > 눈에 띄는 문장이군요. 참고하겠습니다. 이제 시점에 대한 질문에 답해 주십시오.
 
-**HANNA:** Am Ankunftstag in Warschau, ja.
+**HANNA:** Am Ankunftstag in Warschau.
 > 바르샤바 도착 당일입니다.
 
-**HANNA:** Mehr kann ich dazu sagen, ohne Dritte zu belasten, nicht.
+**HANNA:** Mehr kann ich dazu nicht sagen, ohne Dritte zu belasten.
 > 제3자에게 부담을 지우지 않고는 더 말씀드릴 수 없습니다.
 
 ## Szene 5 — Vernehmungsraum · 신문실, 계속
 
 **KOWAL:** Dann bleiben wir bei Ihnen.
-> 그럼 당신 자신에게 머물죠.
+> 그럼 당신 이야기로 계속하죠.
 
 **KOWAL:** Sie sind Beamtin des Bundes. Haben Sie Unterlagen aus der Dienststelle mitgenommen, die den Zugang zum Institut erleichterten?
 > 당신은 연방 공무원입니다. 연구소 출입을 쉽게 해 준 서류를 소속 기관에서 가져온 적이 있습니까?
@@ -324,7 +324,7 @@
 > 첫째, 제가 연방 공무원이라는 것. 둘째, 제가 서류를 가져갔다는 것입니다.
 
 **KOWAL:** Gut aufgepasst. Dann formuliere ich neu.
-> 잘 알아보셨군요. 그럼 다시 묻겠습니다.
+> 주의 깊으시군요. 그럼 다시 묻겠습니다.
 
 **KOWAL:** Benutzten Sie fremde Dokumente?
 > 남의 문서를 쓰셨습니까?
@@ -338,7 +338,7 @@
 **KOWAL:** Gehört sie Ihnen?
 > 그건 당신 것입니까?
 
-**HANNA:** Dazu kann ich nur sagen, dass ich sie halt in der Hand hielt.
+**HANNA:** Dazu kann ich nur sagen, dass ich sie in der Hand hielt.
 > 그에 대해서는 제가 손에 들고 있었다는 것만 말할 수 있습니다.
 
 **HANNA:** Wer sie angefertigt hat und wozu, darf ich nicht erklären. Dazu verweigere ich die Aussage.
@@ -371,10 +371,10 @@
 > 잘 대응하고 계십니다. 질문의 문구가 아니라 방향을 읽고 계시네요.
 
 **HANNA:** Er stellt eben keine Frage ohne zwei Zwecke. Die erste will eine Antwort.
-> 목적이 두 개 아닌 질문이 없어요. 첫 질문은 답을 원하고,
+> 그는 목적이 둘 아닌 질문을 하지 않아요. 첫째 목적은 답을 얻는 것이고,
 
 **HANNA:** Die zweite will wissen, wie ich auf die erste reagiere.
-> 둘째는 제가 첫 질문에 어떻게 반응하는지 알고 싶어 합니다.
+> 둘째는 제가 그 질문에 어떻게 반응하는지 보는 것입니다.
 
 **PETRAUSKAITE:** Gut beobachtet. Die nächste Phase wird zeitlich dicht.
 > 잘 관찰하셨습니다. 다음 단계는 시간 면에서 촘촘할 겁니다.
@@ -385,7 +385,7 @@
 **HANNA:** Dann antworte ich nur auf Zeitpunkte, die ich sicher belegen kann.
 > 그럼 확실히 입증할 수 있는 시점에만 답하겠습니다.
 
-**HANNA:** Sonst habe ich halt keine Erinnerung.
+**HANNA:** Sonst habe ich keine Erinnerung.
 > 나머지는 기억이 없다고 하겠습니다.
 
 **PETRAUSKAITE:** Vorsicht. Wenn Sie sagen, Sie hätten keine Erinnerung, muss das stimmen.
@@ -445,7 +445,7 @@
 > 천천히 읽으세요, 시간은 있습니다.
 
 **HANNA:** Eine Angabe fehlt. Sie nennen keine Quelle für den Zeitpunkt des Verlassens.
-> 빠진 정보가 있습니다. 퇴실 시각의 출처가 없어요.
+> 빠진 정보가 있습니다. 떠난 시각의 출처가 없어요.
 
 **HANNA:** Auf welche Aufzeichnung stützt sich das?
 > 어떤 기록에 근거합니까?
@@ -583,11 +583,11 @@
 **HANNA:** Ich kann doch nicht auf ein Dokument antworten, dessen Herkunft ich nicht prüfen konnte.
 > 출처를 확인하지 못한 문서에는 답하고 싶지 않습니다.
 
-**KOWAL:** Zehn Minuten. Sie wollen auf Zeit spielen, Frau Becker.
-> 십 분 드립니다. 시간을 끌려는 거죠, 베커 씨.
+**KOWAL:** Sie wollen auf Zeit spielen, Frau Becker.
+> 시간을 끌려는 거죠, 베커 씨.
 
-**KOWAL:** Gut, ich lasse es zu. Ihr Antrag ist formell berechtigt.
-> 좋습니다, 허락하겠습니다. 신청이 형식상 정당하니까요.
+**KOWAL:** Gut, ich lasse es zu: zehn Minuten. Ihr Antrag ist formell berechtigt.
+> 좋습니다, 십 분 허락하겠습니다. 신청이 형식상 정당하니까요.
 
 **HANNA:** Ich will Zeit gewinnen, um richtig zu antworten, nicht um zu verschleppen.
 > 올바르게 답하려고 시간을 버는 겁니다. 지연시키려는 게 아니고요.
@@ -678,8 +678,8 @@
 **PETRAUSKAITE:** Gehen wir zurück in den Saal. Beantworten Sie die Frage zum Dokument so, wie Sie es mir gerade erklärt haben.
 > 방으로 돌아갑시다. 문서 질문에는 방금 제게 설명하신 대로 답하세요.
 
-**PETRAUSKAITE:** Klar, mit Quellen und ohne Zusatz.
-> 명확하게, 출처를 대고, 덧붙임 없이요.
+**PETRAUSKAITE:** Und zwar klar, mit Quellen und ohne Zusatz.
+> 그리고 명확하게, 출처를 대고, 덧붙임 없이요.
 
 ## Szene 11 — Vernehmungsraum · 신문실, 휴식 후 계속
 
@@ -829,7 +829,7 @@
 | 10 | sich nicht festlegen | 못 박지 않다 |
 | 11 | jemanden unter Druck setzen | ~에게 압력을 가하다 |
 | 12 | eine Falle stellen | 함정을 놓다 |
-| 13 | eine Hausdurchsuchung durchführen | 가택 수색을 실시하다 |
+| 13 | eine Durchsuchung erfolgt | 수색이 이루어지다 |
 | 14 | im Auftrag handeln | 위임을 받아 행동하다 |
 | 15 | zu Lasten einer Person gehen | ~에게 불리하게 작용하다 |
 

@@ -47,8 +47,8 @@
 
 **NADINE:** Rehm wollte ihn für ein Geschäft in der Golfregion gewinnen.
 > Rehm이 걸프 지역 사업에 그를 끌어들이려고 했어.
-**NADINE:** Tja, zum Beweis seiner Verbindungen hat er ein Blatt Papier gezeigt.
-> 음, 인맥을 증명한다며 종이 한 장을 보여 줬대.
+**NADINE:** Zum Beweis seiner Verbindungen hat er ein Blatt Papier gezeigt.
+> 인맥을 증명한다며 종이 한 장을 보여 줬대.
 
 **HANNA:** Moment, was für ein Blatt zeigt man denn bei einem Abendessen?
 > 잠깐, 저녁 식사에서 대체 어떤 종이를 보여 준다는 거야?
@@ -68,8 +68,8 @@
 **NADINE:** Genau so hat es mein Informant verstanden.
 > 정보원도 정확히 그렇게 이해했어.
 
-**NADINE:** Ach, er hat nämlich selbst Dreck am Stecken.
-> 아, 그 사람도 켕기는 구석이 있거든.
+**NADINE:** Er hat nämlich selbst Dreck am Stecken.
+> 그 사람도 켕기는 구석이 있거든.
 **NADINE:** Er fürchtet, dass sein Name auf dem Papier steht.
 > 종이에 자기 이름이 있을까 봐 겁내.
 
@@ -83,8 +83,8 @@
 
 **NADINE:** Das Foto ist aber unscharf.
 > 그런데 사진이 흐려.
-**NADINE:** Na ja, heute Vormittag dürfen wir es sauber ablichten.
-> 글쎄, 오늘 오전에 깨끗하게 촬영하게 해 준대.
+**NADINE:** Aber heute Vormittag dürfen wir es sauber ablichten.
+> 하지만 오늘 오전에 깨끗하게 촬영하게 해 준대.
 
 **HANNA:** Dann hat er das Original also gar nicht?
 > 그럼 원본은 아예 없는 거네?
@@ -103,9 +103,8 @@
 
 **HANNA:** Guten Morgen, ich hätte gern etwas gegen Kopfschmerzen.
 > 안녕하세요, 두통약을 하나 사고 싶어요.
-
-**HANNA:** Tja, ich habe keine Vorerkrankungen.
-> 음, 지병은 없어요.
+**HANNA:** Ich habe keine Vorerkrankungen.
+> 지병은 없어요.
 **HANNA:** Manche Mittel vertrage ich aber nicht auf nüchternen Magen.
 > 그런데 빈속에는 잘 안 받는 약이 있어요.
 
@@ -145,8 +144,8 @@
 **APOTHEKERIN:** Möchten Sie bar zahlen oder mit Karte?
 > 현금으로 하시겠어요, 카드로 하시겠어요?
 
-**HANNA:** Danke schön, mache ich. Einen schönen Tag noch.
-> 감사합니다, 그럴게요. 좋은 하루 보내세요.
+**HANNA:** Mit Karte, bitte. Danke schön, einen schönen Tag noch.
+> 카드로 할게요. 감사합니다, 좋은 하루 보내세요.
 
 ## Szene 3 — Fotostudio in Giesing · 사진 스튜디오에서 문서 촬영
 
@@ -195,17 +194,17 @@
 
 ## Szene 4 — Fotostudio, später · 전화로 Ines에게 촬영 지시를 받는 장면
 
-**INES:** Na ja, hallo Hanna, ich sitze im Lesesaal-Büro und habe dreißig Minuten.
-> 글쎄, 안녕 한나, 열람실 사무실인데 30분 있어.
+**INES:** Hallo, ich sitze im Lesesaal-Büro und habe dreißig Minuten.
+> 안녕, 열람실 사무실인데 30분 있어.
 
 **INES:** Was liegt denn vor euch?
 > 너희 앞에 뭐가 있어?
 
 **HANNA:** Ein Blatt, DIN A4, einseitig beschrieben.
-> A4 한 장, 한쪽 면만 쓰여 있어요.
+> A4 한 장, 한쪽 면만 쓰여 있어.
 
-**HANNA:** Tja, unten rechts ist ein violetter Stempel, oben eine Registriernummer.
-> 음, 오른쪽 아래에 보라색 도장, 위쪽에 등록 번호가 있어요.
+**HANNA:** Unten rechts ist ein violetter Stempel, oben eine Registriernummer.
+> 오른쪽 아래에 보라색 도장, 위쪽에 등록 번호가 있어.
 
 **INES:** Dann fotografiert zuerst das ganze Blatt, mit mindestens zwei Zentimetern Rand.
 > 그럼 먼저 종이 전체를 최소 2센티미터 여백을 두고 찍어.
@@ -214,7 +213,7 @@
 > 그다음에 도장, 번호, 글자체를 세부 촬영해.
 
 **HANNA:** Müssen wir an der Kamera etwas Bestimmtes einstellen?
-> 카메라에서 따로 설정할 게 있나요?
+> 카메라에서 따로 설정할 게 있어?
 
 **INES:** Also, schaltet den Blitz aus und nehmt eine feste Blende.
 > 그러니까 플래시는 끄고 조리개는 고정해.
@@ -263,9 +262,9 @@
 
 **HANNA:** Die Zugangsdaten gebe ich gleich durch.
 > 접속 정보는 곧 알려 줄게.
-**INES:** Also, das sehe ich genauso.
-> 그러니까 나도 같은 생각이야.
-**INES:** Schick es bitte auf mein privates Gerät.
+**INES:** Gut, so machen wir es.
+> 좋아, 그렇게 하자.
+**INES:** Schick sie bitte auf mein privates Gerät.
 > 내 개인 기기로 보내 줘.
 
 **INES:** Was nicht über den Dienstweg kam, will ich nicht in meinem Dienstnetz haben.
@@ -289,8 +288,8 @@
 **YUSUF:** Die Dateien sind bei Ines angekommen, die Prüfsummen stimmen.
 > 파일은 이네스에게 도착했고 체크섬도 맞아.
 
-**YUSUF:** Na ja, eine Kopie liegt außerdem auf unserem sicheren Server, falls die Verbindung nach Berlin abreißt.
-> 글쎄, 베를린과의 연결이 끊길 때를 대비해서 우리 보안 서버에도 사본을 뒀어.
+**YUSUF:** Außerdem liegt eine Kopie auf unserem sicheren Server, falls die Verbindung nach Berlin abreißt.
+> 그리고 베를린과의 연결이 끊길 때를 대비해서 우리 보안 서버에도 사본을 뒀어.
 
 **HANNA:** Wie läuft es eigentlich mit der Handschrift der Zypern-Direktoren?
 > 키프로스 이사들의 필체는 어떻게 돼 가?
@@ -319,7 +318,7 @@
 **HANNA:** Hat er in der Mail wieder du geschrieben?
 > 메일에서 또 말을 놓았어?
 
-**YUSUF:** Also, natürlich, mit Herzlichem Gruß und drei Ausrufezeichen.
+**YUSUF:** Also, natürlich, mit herzlichem Gruß und drei Ausrufezeichen.
 > 그러니까 당연하지, 진심 어린 인사와 느낌표 세 개까지 붙여서.
 
 **YUSUF:** Er will, dass du dich wie in einer Familie fühlst.
@@ -335,8 +334,8 @@
 
 ## Szene 6 — Hotelrezeption · 호텔 프런트에서 교통권 문의
 
-**HANNA:** Also, guten Abend. Ich möchte morgen mehrmals mit U-Bahn und Tram fahren.
-> 그러니까 안녕하세요. 내일 지하철과 트램을 여러 번 타려고 해요.
+**HANNA:** Guten Abend. Ich möchte morgen mehrmals mit U-Bahn und Tram fahren.
+> 안녕하세요. 내일 지하철과 트램을 여러 번 타려고 해요.
 
 **HANNA:** Was lohnt sich mehr, eine Tageskarte oder ein Streifenticket?
 > 하루권과 줄무늬 표 중에 어느 쪽이 더 이득인가요?
@@ -392,8 +391,8 @@
 **KELLNERIN:** Möchten Sie schon etwas zu trinken bestellen, während Sie in die Karte schauen?
 > 메뉴를 보시는 동안 마실 것부터 주문하시겠어요?
 
-**NADINE:** Na ja, ich nehme ein kleines Helles, bitte.
-> 글쎄, 저는 작은 헬레스 한 잔이요.
+**NADINE:** Ja, ich nehme ein kleines Helles, bitte.
+> 네, 저는 작은 헬레스 한 잔이요.
 
 **NADINE:** Und für meine Freunde zwei Apfelschorlen, wenn die beiden kein Bier wollen.
 > 그리고 친구들은 맥주를 안 마시면 사과 슈로 두 잔 주세요.
@@ -422,8 +421,8 @@
 **KELLNERIN:** Den müssten Sie extra bestellen, der kostet drei fünfzig.
 > 그건 따로 주문하셔야 하고 3유로 50센트예요.
 
-**KELLNERIN:** Dann wären das zwei Apfelschorlen, ein Helles, eine Kürbissuppe und eine Leberkässemmel mit Salat.
-> 그럼 사과 슈로 두 잔, 헬레스 한 잔, 호박 수프 하나, 샐러드 곁들인 레버케제 빵 하나군요.
+**KELLNERIN:** Dann wären das zwei Apfelschorlen, ein Helles, eine Kürbissuppe und eine Leberkässemmel.
+> 그럼 사과 슈로 두 잔, 헬레스 한 잔, 호박 수프 하나, 레버케제 빵 하나군요.
 
 **NADINE:** Genau. Und ich nehme den Schweinsbraten mit Knödel, der ist hier berühmt.
 > 맞아요. 저는 경단 곁들인 돼지고기 구이로 할게요, 여기 유명하거든요.
@@ -447,8 +446,8 @@
 
 ## Szene 8 — An der Isar · 이자르 강변을 걸으며 나딘과 윤리 문제를 논의
 
-**NADINE:** Ach, so, jetzt sind wir allein, nur die Enten hören zu.
-> 아, 자, 이제 우리뿐이야, 오리들만 듣고 있어.
+**NADINE:** So, jetzt sind wir allein, nur die Enten hören zu.
+> 자, 이제 우리뿐이야, 오리들만 듣고 있어.
 
 **NADINE:** Mein Informant sagt, Rehm habe auf dem Rückweg vom Abendessen einen Satz fallen lassen.
 > 정보원 말로는 Rehm이 저녁 식사 후 돌아가는 길에 한마디 흘렸대.
@@ -513,15 +512,15 @@
 
 **NADINE:** Wir sehen uns morgen.
 > 내일 보자.
-**NADINE:** Na ja, ich schicke dir die Telefonnummer meiner Kollegin im Handelsregister.
-> 글쎄, 상업등기소 내 동료 전화번호를 보내 줄게.
+**NADINE:** Übrigens, ich schicke dir die Telefonnummer meiner Kollegin im Handelsregister.
+> 참, 상업등기소 내 동료 전화번호를 보내 줄게.
 
 ## Szene 9 — Hotelzimmer, später am Abend · 전화로 Ines의 감정 결과를 듣는 장면
 
 **INES:** Zuerst das Papier: Der Vordruck gehört zu einer Formularserie aus den späten Siebzigerjahren.
-> 먼저 종이야.
+> 먼저 종이야. 이 양식은 70년대 후반 서식 시리즈에 속해.
 **INES:** Das Format passt genau.
-> 이 양식은 70년대 후반 서식 시리즈에 속하고 크기도 정확히 맞아.
+> 크기도 정확히 맞아.
 
 **HANNA:** Und die Schrift? Konntest du die Schreibmaschine identifizieren?
 > 글자는? 타자기를 특정할 수 있었어?
@@ -537,8 +536,8 @@
 **YUSUF:** Passt auch die Farbe des Stempels?
 > 도장 색도 맞아?
 
-**INES:** Auch die Lage stimmt.
-> 위치도 맞아.
+**INES:** Ja, die Farbe passt. Auch die Lage stimmt.
+> 응, 색도 맞아. 위치도 맞아.
 **INES:** Der Stempel sitzt immer rechts unten neben dem Verteiler, nie in der Mitte.
 > 도장은 항상 배포처 옆 오른쪽 아래에 있고 중앙에는 없어.
 
@@ -549,7 +548,7 @@
 > 그러니까 휴대폰 사진을 인쇄한 것으로는 나이를 읽을 수 없어.
 
 **INES:** Datieren kann man nur das Original, anhand von Fasern, Leimung und Alterung.
-> 연대 측정은 원본만 가능해, 섬유, 사이징, 노화를 보니까.
+> 연대 측정은 원본만 가능해, 섬유와 사이징과 노화 상태를 보고 하는 거라서.
 **HANNA:** Und die Registriernummer? Was sagt sie dir?
 > 그럼 등록 번호는? 뭘 말해 줘?
 
@@ -632,13 +631,13 @@
 > 한나, 늦은 시간에 미안해.
 
 **INES:** Ich habe mir die Rasterstruktur noch mal unter Vergrößerung angesehen. Es lässt mir keine Ruhe.
-> 망점 구조를 확대해서 다시 봤는데 마음이 놓이지 않아.
+> 망점 구조를 확대해서 다시 봤는데 계속 마음에 걸려.
 
 **HANNA:** Ich bin ohnehin wach. Was hast du gefunden?
 > 어차피 깨어 있어. 뭘 찾았어?
 
-**INES:** Na ja, an der linken Kante ist ein dunkler Streifen von einem früheren Kopiervorgang.
-> 글쎄, 왼쪽 가장자리에 이전 복사 과정에서 생긴 어두운 줄무늬가 있어.
+**INES:** Also, an der linken Kante ist ein dunkler Streifen von einem früheren Kopiervorgang.
+> 그러니까 왼쪽 가장자리에 이전 복사 과정에서 생긴 어두운 줄무늬가 있어.
 
 **INES:** Die Schrift ist außerdem zweimal minimal schräg.
 > 글자도 두 번 미세하게 기울어 있어.
@@ -707,8 +706,12 @@
 **HANNA:** Also, das schreibe ich auf, behandle es aber nicht als Tatsache, bevor wir es belegen können.
 > 그러니까 적어 두겠지만 입증하기 전까지는 사실로 다루지 않을 거야.
 
-**YUSUF:** Gute Nacht, Ines, und danke, dass du uns so geduldig geholfen hast.
-> 잘 자, 이네스, 참을성 있게 도와줘서 고마워.
+**INES:** Das herauszufinden ist eure Arbeit, nicht meine.
+> 그걸 알아내는 건 내가 아니라 너희 일이야.
+**INES:** Geht bitte sorgfältig mit diesen Kopien um.
+> 이 사본들을 조심스럽게 다뤄 줘.
+**INES:** Hinter jeder Nummer steckt ein Mensch, der vielleicht nie erfahren hat, dass seine Akte im Umlauf ist.
+> 모든 번호 뒤에는 자기 문서가 돌아다니는 줄 영영 모를 수도 있는 사람이 있으니까.
 
 **HANNA:** Ich leite den Befund morgen an Judith weiter.
 > 감정서는 내일 유디트에게 넘길게.
@@ -717,13 +720,8 @@
 
 **YUSUF:** Und ich hole uns morgen früh Brötchen, bevor wir zu Rehms Büro fahren.
 > 그리고 내일 아침 Rehm 사무실에 가기 전에 내가 빵을 사 올게.
-
-**INES:** Das herauszufinden ist eure Arbeit, nicht meine.
-> 그걸 알아내는 건 내가 아니라 너희 일이야.
-**INES:** Geht bitte sorgfältig mit diesen Kopien um.
-> 이 사본들을 조심스럽게 다뤄 줘.
-**INES:** Hinter jeder Nummer steckt ein Mensch, der vielleicht nie erfahren hat, dass seine Akte im Umlauf ist.
-> 모든 번호 뒤에는 자기 문서가 돌아다니는 줄 영영 모를 수도 있는 사람이 있으니까.
+**YUSUF:** Gute Nacht, Ines, und danke, dass du uns so geduldig geholfen hast.
+> 잘 자, 이네스, 참을성 있게 도와줘서 고마워.
 
 **HANNA:** Schlaf gut, Ines, und danke, dass du so spät noch gearbeitet hast.
 > 잘 자, 이네스, 이렇게 늦게까지 일해 줘서 고마워.
@@ -746,7 +744,7 @@
 | 12 | der Verteiler | 배포처(문서 수신처 목록) |
 | 13 | der Befund | 감정서, 소견 |
 | 14 | als Rückversicherung | 보험 삼아 |
-| 15 | Es lässt mir keine Ruhe. | 마음이 놓이지 않는다. |
+| 15 | Es lässt mir keine Ruhe. | 계속 마음에 걸린다. |
 
 ## Sprechübung (말하기 연습)
 
@@ -782,7 +780,7 @@
 | Was lohnt sich bei mehr als drei Fahrten? | Die Tageskarte. | Dann lohnt sich die Tageskarte. | 세 번 넘게 타면 뭐가 이득이에요? / 하루권이요. · 그럼 하루권이 이득이에요. |
 | Wie lange darf man die Tabletten nehmen, bevor man zum Arzt geht? | Bis zu drei Tage. | Länger als drei Tage nicht ohne Arzt. | 약은 병원 가기 전까지 얼마나 먹어도 돼요? / 사흘까지요. · 사흘 넘게는 의사 없이 안 돼요. |
 | Warum will Ines die Dateien nicht im Dienstnetz haben? | Sie kamen nicht über den Dienstweg. | Weil das nicht sauber über den Dienstweg kam. | 이네스는 왜 파일을 업무망에 두기 싫어해? / 정식 경로로 오지 않았어. · 정식 경로로 온 게 아니라서. |
-| Woran erkennt Ines eine Kopie der Kopie? | An der Rasterstruktur. | An einem Fleck, der sich zweimal wiederholt. | 이네스는 복사본의 복사본을 뭘로 알아봐? / 망점 구조로. · 두 번 반복되는 얼룩으로. |
+| Woran erkennt Ines eine Kopie der Kopie? | An der Rasterstruktur. | An der Schrift, die zweimal schräg ist. | 이네스는 복사본의 복사본을 뭘로 알아봐? / 망점 구조로. · 두 번 기울어진 글자로. |
 | Was steht im Befund? | Nur, was das Papier hergibt. | Echter Vordruck, echter Nummernkreis, mehrfach kopiert. | 감정서에는 뭐가 적혀? / 종이가 말해 주는 것만. · 진짜 양식, 진짜 번호대, 여러 번 복사됨. |
 
 ## 화 끝 한 줄 (Cliffhanger)

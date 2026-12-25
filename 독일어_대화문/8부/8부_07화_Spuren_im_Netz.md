@@ -6,12 +6,12 @@
 - 첩보 기술: 자금 추적(재단 계좌와 임대료 흐름 — 등기부·상업등기부 대조, 수취 계좌 추적)
 - 일상 대화 장면: Szene 2·3 (빌뉴스 숙소 구하기, 집주인과 전화, 열쇠 인수)
 - 이전 화 요약: 리가에서 Ozols는 한나에게 빌뉴스 주소가 적힌 봉투를 건넸다. 그는 피해자 가족을 위해 기록 사본을 지켜 왔고, Vaitkus 가족이 오랫동안 "기록 없음" 통보만 받아 왔다는 사실이 한나에게 무겁게 남았다.
-- 다음 화 후크: 한나의 신원 정보를 다크넷 게시판에 올린 쪽은 코르도네가 아니다. 게시물에는 BND 내부 접근 권한이 있어야 아는 정보가 들어 있다.
+- 다음 화 후크: 한나의 신원 정보를 다크넷 게시판에 올린 쪽은 코르돈가 아니다. 게시물에는 BND 내부 접근 권한이 있어야 아는 정보가 들어 있다.
 
 ## 등장인물
 - **HANNA** — Hanna Becker, BND 요원. 빌뉴스에 막 도착해 봉투 속 사본의 정체를 확인한다.
 - **YUSUF** — Yusuf Demir, BND 데이터·사이버 분석가, 한나의 친구. 화상으로 다크넷 게시물을 알린다.
-- **ANDRIUS** — Andrius Vaitkus, 빌뉴스 교사, 피해자 가족의 손자. 처음엔 Sie, 저녁에 du.
+- **ANDRIUS** — Andrius Vaitkus, 빌뉴스 교사, 피해자 가족의 손자. 처음엔 Sie, 시내 카페에서 du.
 - **JONAITIS** — 빌뉴스 아파트의 집주인. 사무적이지만 친절하다.
 - **VERKÄUFERIN** — 아파트 근처 빵집 점원.
 
@@ -24,10 +24,10 @@
 > 너무 추워서 커피가 벌써 얼음이 되기 시작해.
 
 **YUSUF:** Dann halt den Becher mal gut fest.
-> 그럼 컵을 꼭 잡아.
+> 그럼 컵 꼭 잡아요.
 
 **YUSUF:** Hast du den Umschlag von Ozols schon aufgemacht?
-> 올스한테 받은 봉투는 벌써 열어 봤어?
+> 오졸스한테 받은 봉투는 벌써 열어 봤어요?
 
 **HANNA:** Ja, im Zug. Fünfzehn Blätter.
 > 응, 기차에서. 열다섯 장이야.
@@ -36,16 +36,16 @@
 > 읽을 수 있는 건 절반쯤이야.
 
 **YUSUF:** Wieso denn das?
-> 왜 그런데?
+> 왜 그런데요?
 
 **HANNA:** Das Papier war halt an den Rändern feucht, und die Tinte ist verlaufen.
 > 종이 가장자리가 습했나 봐. 잉크도 번졌고.
 
 **YUSUF:** Dann scann sie doch noch heute in hoher Auflösung ein.
-> 그럼 오늘 안에 고해상도로 스캔해 둬.
+> 그럼 오늘 안에 고해상도로 스캔해 둬요.
 
 **YUSUF:** Mit Streiflicht liest man manchmal mehr.
-> 비스듬한 빛으로 보면 더 읽힐 때가 있어.
+> 비스듬한 빛으로 보면 더 읽힐 때가 있어요.
 
 **HANNA:** Mache ich, sobald ich ein Dach über dem Kopf habe.
 > 지붕 아래 들어가면 바로 할게.
@@ -54,37 +54,37 @@
 > 아직 숙소를 못 구했거든.
 
 **YUSUF:** Klar, in der Stadt ist ein Festival. Da sind alle Zimmer teuer.
-> 그럼, 시내에 축제가 있어서 방이 다 비싸.
+> 맞아요, 시내에 축제가 있어서 방이 다 비싸요.
 
 **YUSUF:** Such dir lieber eine kleine Wohnung.
-> 차라리 작은 아파트를 구해.
+> 차라리 작은 아파트를 구해요.
 
 **YUSUF:** Für zwei Wochen, das ist auch unauffälliger als ein Hotel.
-> 2주 정도로, 호텔보다 눈에 덜 띄기도 하고.
+> 2주 정도로, 호텔보다 눈에 덜 띄기도 하고요.
 
 **HANNA:** Na ja, ein Hotelregister ist ein sehr geduldiges Buch.
 > 그렇긴 해, 호텔 숙박부는 아주 참을성 있는 책이니까.
 
-**YUSUF:** Genau. Und noch was: Die Seitenzahlen springen von 212 auf 219.
-> 맞아. 그리고 하나 더, 쪽번호가 212에서 219로 건너뛰어.
+**YUSUF:** Genau. Und noch was: Die Seitenzahlen springen von 214 auf 222.
+> 맞아요. 그리고 하나 더, 쪽번호가 214에서 222로 건너뛰어요.
 
 **HANNA:** Also fehlen schon in der Kopie sieben Seiten.
 > 그러니까 사본에서 이미 일곱 쪽이 없다는 거네.
 
 **HANNA:** Entweder hat Ozols sie nie bekommen, oder jemand hat sie vorher herausgenommen.
-> 올스가 받은 적이 없거나, 누가 그 전에 빼냈거나.
+> 오졸스가 받은 적이 없거나, 누가 그 전에 빼냈거나.
 
 **YUSUF:** Hast du die Adresse von Andrius Vaitkus schon überprüft?
-> 안드리우스 바이트쿠스의 주소는 벌써 확인했어?
+> 안드리우스 바이트쿠스의 주소는 벌써 확인했어요?
 
 **HANNA:** Er unterrichtet an einem Gymnasium in Žirmūnai. Heute Nachmittag hat er Zeit.
 > 지르무나이의 김나지움에서 가르쳐. 오늘 오후에 시간이 된대.
 
 **YUSUF:** Sehr gut. Sag Bescheid, wenn du angekommen bist.
-> 아주 좋아. 도착하면 알려 줘.
+> 아주 좋아요. 도착하면 알려 줘요.
 
 **YUSUF:** Ich bin ab zehn online, solange mein Chef glaubt, ich arbeite an einer Tabelle.
-> 10시부터 온라인이야, 상사가 내가 표 하나 만지는 줄 아는 동안은.
+> 10시부터 온라인이에요, 상사가 내가 표 하나 만지는 줄 아는 동안은.
 
 **HANNA:** Na, dein Tabellen-Talent ist legendär.
 > 표 재능은 전설적이지.
@@ -231,7 +231,7 @@
 > 이 방 딱 좋은데요.
 
 **ANDRIUS:** Sie schrieben, Sie arbeiten im Auftrag einer Stelle in Deutschland, die sich für Opferakten interessiert.
-> 독일의 한 기관을 대신해 희생자 기록에 관심 있어 일한다고 쓰셨죠.
+> 희생자 기록에 관심 있는 독일의 한 기관을 위해 일한다고 쓰셨죠.
 
 **ANDRIUS:** Welche Stelle ist das denn?
 > 어떤 기관인가요?
@@ -264,10 +264,10 @@
 > 그분이 제게 한 이야기와 맞아요. 사라졌어야 할 사본을 지켰어요.
 
 **HANNA:** Leider sind die Blätter beschädigt, und sieben Seiten fehlen schon in dieser Kopie.
-> 안타깝게도 장들이 손상됐고, 이 사본에서도 이미 일곱 쪽이 없어요.
+> 안타깝게도 종이가 손상됐고, 이 사본에서도 이미 일곱 쪽이 없어요.
 
 **ANDRIUS:** Darf ich die Blätter ansehen?
-> 장들을 봐도 될까요?
+> 종이를 봐도 될까요?
 
 **ANDRIUS:** Manche Namen erkenne ich wohl schon, bevor ich sie lese.
 > 어떤 이름은 읽기도 전에 알아볼 것 같아요.
@@ -282,7 +282,7 @@
 > 옆에 이해 못 하겠는 메모가 있어요. 약어 하나와 숫자예요.
 
 **HANNA:** Das Kürzel kenne ich aus Warschau. Die Akte wurde einer Sachbearbeitung zugewiesen, die Zahl ist die Vorgangsnummer.
-> 그 약어는 바르샤바 색인에서 본 적 있어요. 서류가 담당 부서에 배정됐다는 뜻이고 숫자는 사건 번호예요.
+> 그 약어는 바르샤바에서 본 적 있어요. 서류가 담당 부서에 배정됐다는 뜻이고 숫자는 사건 번호예요.
 
 **ANDRIUS:** Also gab es irgendwo eine ganze Akte, und man hat sie nach dem Krieg zur Seite geschafft.
 > 그러니까 어딘가 완전한 서류철이 있었고 전쟁 뒤에 따로 치웠다는 거네요.
@@ -308,7 +308,7 @@
 > 필리모 거리의 집이고 1층에 가게가 있어요. 증조할머니가 문 앞에 서 계세요.
 
 **HANNA:** Wie hieß sie denn, Ihre Urgroßmutter?
-> 증조할머니 성함이 어떻게 되세요?
+> 증조할머니 성함이 뭐였어요?
 
 **HANNA:** Ich möchte die Menschen auf dem Foto nicht nur als Gesichter sehen, sondern mit Namen.
 > 사진 속 사람들을 얼굴로만이 아니라 이름과 함께 보고 싶어요.
@@ -344,10 +344,10 @@
 > 그럴 필요 없어요. 저도 사실 전혀 무관하진 않아요.
 
 **HANNA:** Mein Großvater hat Namen wie diese auf Listen geschrieben.
-> 제 외할아버지는 이런 이름들을 명단에 적은 사람이에요.
+> 제 할아버지는 이런 이름들을 명단에 적은 사람이에요.
 
 **ANDRIUS:** Es ändert nichts an dem, was die Seiten bedeuten. Aber wie ich Ihnen zuhöre, ändert es schon.
-> 이 장들이 뜻하는 바는 그대로지만, 당신 말을 듣는 방식은 달라지네요.
+> 이 기록들이 뜻하는 바는 그대로지만, 당신 말을 듣는 방식은 달라지네요.
 
 **HANNA:** Ich will nichts rechtfertigen. Diese Namen sollen zurück in ein Register, das auch Ihre Familie einsehen darf.
 > 변명하려는 게 아니에요. 이 이름들이 당신 가족도 열람할 수 있는 기록부로 돌아오게 하고 싶어요.
@@ -361,7 +361,7 @@
 ## Szene 6 — Wohnung in Žvėrynas · 아파트, 저녁 화상 통화
 
 **YUSUF:** Hanna, bist du allein? Setz dich mal hin, ich muss dir was zeigen.
-> 한나, 혼자야? 앉아 봐, 보여 줄 게 있어.
+> 한나, 혼자예요? 앉아 봐요, 보여 줄 게 있어요.
 
 **HANNA:** Du übertreibst ständig, aber gut, ich sitze.
 > 넌 늘 과장하지만, 좋아, 앉았어.
@@ -370,10 +370,10 @@
 > 나 혼자야. 무슨 일이야?
 
 **YUSUF:** Ich habe eigentlich nur routinemäßig die üblichen Foren durchsucht.
-> 사실 그냥 습관으로 늘 보던 포럼들을 훑었어.
+> 사실 그냥 습관으로 늘 보던 포럼들을 훑었어요.
 
-**YUSUF:** Und da hat doch jemand ein Dossier über dich veröffentlicht, im Darknet.
-> 그런데 누가 다크넷에 네 신상 서류를 공개했어.
+**YUSUF:** Und da hat jemand ein Dossier über dich veröffentlicht, im Darknet.
+> 그런데 누가 다크넷에 네 신상 서류를 공개했어요.
 
 **HANNA:** Ein Dossier? Das klingt nicht gut. Was steht drin?
 > 신상 서류? 느낌이 안 좋은데. 뭐가 적혀 있어?
@@ -382,28 +382,28 @@
 > 언제부터 올라와 있었어?
 
 **YUSUF:** Seit etwa sechs Stunden. Dein echter Name, dein Geburtsdatum, die Adresse in Berlin.
-> 6시간쯤 됐어. 네 실명, 생년월일, 베를린 주소.
+> 6시간쯤 됐어요. 네 실명, 생년월일, 베를린 주소요.
 
 **YUSUF:** Dazu deine Tätigkeit beim Dienst und der Name, den du bei der Einreise nach Polen benutzt hast.
-> 거기에 정보국 근무와 폴란드 입국 때 쓴 이름까지.
+> 거기에 정보기관 근무와 폴란드 입국 때 쓴 이름까지 있어요.
 
 **HANNA:** Ehrlich, das ist schlimm. Den Decknamen kannte nur die Dienststelle und wer den Reiseantrag genehmigt hat.
 > 솔직히 심각해. 가명은 우리 부서와 출장 신청을 승인한 사람들만 알았어.
 
 **YUSUF:** Eben. Unten steht die Reisegenehmigungsnummer, im internen Format, das gibt es nur bei uns.
-> 바로 그거야. 맨 아래에 출장 승인 번호가 있는데 내부 형식이야, 우리 기관에만 있어.
+> 바로 그거예요. 맨 아래에 출장 승인 번호가 있는데 내부 형식이에요, 우리 기관에만 있고요.
 
 **HANNA:** Also kommt die Information aus unseren Systemen oder von jemandem mit Zugriff.
 > 그러니까 정보는 우리 시스템이나 접근 권한이 있는 누군가에게서 나왔다는 거네.
 
-**HANNA:** Also kein Zufall. Wer war das?
-> 그러니 우연이 아니야. 누가 한 거지?
+**HANNA:** Das war kein Zufall. Wer steckt dahinter?
+> 우연이 아니야. 누가 꾸민 거지?
 
 **YUSUF:** Das Konto ist zwei Tage alt, ein einziger Beitrag.
-> 계정은 이틀 됐고 글은 하나뿐이야.
+> 계정은 이틀 됐고 글은 하나뿐이에요.
 
 **YUSUF:** Den Eintrag habe ich schon gesichert, mit Zeitstempel und Prüfsumme.
-> 글은 벌써 타임스탬프와 체크섬을 붙여 보존해 뒀어.
+> 글은 벌써 타임스탬프와 체크섬을 붙여 보존해 뒀어요.
 
 **HANNA:** Gut, danke. Das ist ein Fehler, den man nicht zweimal machen kann.
 > 좋아, 고마워. 두 번은 못 하는 실수야.
@@ -415,10 +415,10 @@
 > 리가와 바르샤바에서 내가 발을 밟은 사람들이 이제 어디를 찾아야 하는지 알아.
 
 **YUSUF:** Genau das. Ich habe mit niemandem im Haus gesprochen, auch nicht mit Konrad.
-> 바로 그거야. 사내에서는 아무와도 얘기 안 했어, 콘라트하고도.
+> 바로 그거예요. 사내에서는 아무와도 얘기 안 했어요, 콘라트하고도.
 
 **YUSUF:** Soll ich die Meldekette einhalten?
-> 보고 체계를 지킬까?
+> 보고 체계를 지킬까요?
 
 **HANNA:** Noch nicht. Vielleicht führt die Spur ins Haus.
 > 아직은 아니야. 흔적이 기관 안으로 이어질지도 몰라.
@@ -427,10 +427,10 @@
 > 이틀만 줘.
 
 **YUSUF:** Zwei Tage gehen klar. Danach muss ich es melden.
-> 이틀은 괜찮아. 그 뒤엔 보고해야 해.
+> 이틀은 괜찮아요. 그 뒤엔 보고해야 해요.
 
 **YUSUF:** Und pass auf dich auf, Hanna. Ehrlich, ohne Witz.
-> 그리고 몸조심해, 한나. 진심이야, 농담 아니고.
+> 그리고 몸조심해요, 한나. 진심이에요, 농담 아니고.
 
 **HANNA:** Ich weiß, dass du es ernst meinst. Du hast zwei Sätze ohne Witz gesagt.
 > 진심인 거 알아. 방금 농담 없이 두 문장을 말했잖아.
@@ -438,40 +438,40 @@
 ## Szene 7 — Wohnung in Žvėrynas · 다음 날 아침, 자금 추적 시작
 
 **YUSUF:** Na ja, schlecht geschlafen, aber dafür etwas gefunden.
-> 뭐, 잠은 설쳤지만 대신 뭔가 찾았어.
+> 뭐, 잠은 설쳤지만 대신 뭔가 찾았어요.
 
 **YUSUF:** Erinnerst du dich an das Haus in der Pylimo-Straße? Ich habe heute früh den Grundbuchauszug von Andrius durchgesehen.
-> 필리모 거리 집 기억나? 오늘 새벽에 안드리우스의 등기부 등본을 훑어봤어.
+> 필리모 거리 집 기억나요? 오늘 새벽에 안드리우스의 등기부 등본을 훑어봤어요.
 
 **HANNA:** Er hat mir gestern erlaubt, den Auszug zu fotografieren.
-> 어제 등본 사진 찍어도 된다고 했어.
+> 그가 어제 등본 사진 찍어도 된다고 했어.
 
 **HANNA:** Das Grundbuch ist öffentlich, das dürfen wir also nutzen. Was steht drin?
 > 등기부는 공개 기록이니까 써도 돼. 뭐라고 적혀 있어?
 
 **YUSUF:** Das Haus wurde 1996 von der Stadt an eine «Nordlicht-Stiftung» übertragen.
-> 그 집은 1996년에 시에서 '노르트리히트 재단'으로 넘어갔어.
+> 그 집은 1996년에 시에서 '노르트리히트 재단'으로 넘어갔어요.
 
 **YUSUF:** Seit 2004 gehört es einer Gesellschaft, deren Gesellschafterin wiederum diese Stiftung ist.
-> 2004년부터는 그 재단이 사원인 회사 소유야.
+> 2004년부터는 그 재단이 지분을 가진 회사 소유예요.
 
 **HANNA:** Und wer mietet das Gebäude heute?
 > 지금은 누가 세 들어 있어?
 
 **YUSUF:** Im Handelsregister steht ein Hostel, betrieben von einer Einzelfirma.
-> 상업등기부에 개인 사업체가 운영하는 호스텔이 있어.
+> 상업등기부에 개인 사업체가 운영하는 호스텔이 있어요.
 
 **YUSUF:** Der Mieter zahlt jeden Monat per Dauerauftrag: 4.800 Euro, immer am Ersten.
-> 세입자가 매달 정기이체로 내, 4,800유로씩 매달 1일에.
+> 세입자가 매달 정기이체로 내요, 4,800유로씩 매달 1일에.
 
 **HANNA:** Und wohin fließt das Geld weiter? Irgendjemand muss den Gewinn ja kassieren.
 > 그 돈은 그다음 어디로 가? 수익은 누군가 받아야 하잖아.
 
-**YUSUF:** Das ist der spannende Teil. Die Gesellschaft überweist quartalsweise eine «Beratungsgebühr» nach Luxemburg.
-> 여기가 흥미로워. 그 회사는 분기마다 '자문 수수료'를 룩셈부르크로 보내.
+**YUSUF:** Das ist der spannende Teil. Die Gesellschaft überweist per Dauerauftrag monatlich eine «Beratungsgebühr» nach Luxemburg.
+> 여기가 흥미로워요. 그 회사는 매달 정기이체로 룩셈부르크에 '자문 수수료'를 보내요.
 
-**YUSUF:** Per Dauerauftrag überweist sie an eine Stiftung. Der Betrag ist fast die Miete, minus Nebenkosten.
-> 정기이체로 재단에 송금해. 금액이 월세에서 부대비용 뺀 값과 거의 같아.
+**YUSUF:** Empfänger ist eine Stiftung. Der Betrag ist fast die Miete, minus Nebenkosten.
+> 받는 곳은 재단이에요. 금액이 월세에서 부대비용 뺀 값과 거의 같아요.
 
 **HANNA:** Ach, eine hübsche Konstruktion!
 > 아, 꽤 예쁜 구조네!
@@ -480,32 +480,32 @@
 > 그 재단은 누가 운영해?
 
 **YUSUF:** Im Transparenzregister stehen zwei wirtschaftlich Berechtigte, beide Treuhänder.
-> 투명성 등기부에 실질 소유자 두 명이 있는데 둘 다 수탁인이야.
+> 투명성 등기부에 실질 소유자 두 명이 있는데 둘 다 수탁인이에요.
 
 **YUSUF:** Aber im Jahresbericht der Stiftung steht eine Fördersumme für ein Institut.
-> 그런데 재단 연차 보고서에 어느 연구소로 간 지원금이 있어.
+> 그런데 재단 연차 보고서에 어느 연구소로 간 지원금이 있어요.
 
 **HANNA:** Moment, lass mich raten: Institut Nord?
 > 잠깐, 맞혀 볼게. 북방 연구소?
 
 **YUSUF:** Richtig. Jedes Jahr 380.000 Euro für «Archivdienstleistungen».
-> 맞아. 매년 '기록 관리 용역' 명목으로 38만 유로.
+> 맞아요. 매년 '기록 관리 용역' 명목으로 38만 유로예요.
 
 **YUSUF:** Die Miete eines geraubten Hauses bezahlt also die Sperrung der Akten, die diese Familie beweisen würden.
-> 빼앗은 집의 월세가 그 가족을 증명할 기록의 봉인 비용을 대는 셈이야.
+> 빼앗은 집의 월세가 그 가족을 증명할 기록의 봉인 비용을 대는 셈이에요.
 
 **HANNA:** Das müssen wir doch sauber dokumentieren: Kontoverbindungen, Registerauszüge, Datum jeder Überweisung. Sonst nennt man es eine nette Theorie.
 > 이건 깔끔하게 문서화해야지. 계좌 정보, 등기부 등본, 이체 날짜. 안 그러면 근사한 이론이라고 부를 테니까.
 
 **YUSUF:** Schon dabei. Ich lege eine Tabelle an, mit Quelle, Abrufdatum und Link zum Register.
-> 벌써 하는 중이야. 출처, 조회 날짜, 등기부 링크가 있는 표를 만들게.
+> 벌써 하는 중이에요. 출처, 조회 날짜, 등기부 링크가 있는 표를 만들게요.
 
 **YUSUF:** Und ja, diesmal ist es wirklich eine Tabelle.
-> 그리고 맞아, 이번엔 진짜 표야.
+> 그리고 맞아요, 이번엔 진짜 표예요.
 
 ## Szene 8 — Café in der Altstadt · 시내 카페, 낮
 
-**ANDRIUS:** Frau Becker, ich habe den Mietvertrag aus der Kopie des Hostels bekommen.
+**ANDRIUS:** Frau Becker, ich habe vom Hostel eine Kopie des Mietvertrags bekommen.
 > 베커 씨, 호스텔 임대차 계약서 사본을 받았어요.
 
 **ANDRIUS:** Der Betreiber war mal mein Schüler. Er wollte nicht, dass ich lange suche.
@@ -591,8 +591,8 @@
 **ANDRIUS:** Ach so. Und was sagst du zu dem Dossier im Netz?
 > 아, 그렇구나. 그리고 인터넷에 올라온 서류는 어떻게 생각해?
 
-**HANNA:** Mir geht eigentlich nur eine Frage nicht aus dem Kopf: Das Dossier enthält Dinge, die nur wenige bei uns kennen.
-> 사실 질문 하나가 머리에서 안 떠나. 그 서류엔 우리 쪽 극소수만 아는 정보가 있어.
+**HANNA:** Mir geht eigentlich nur eins nicht aus dem Kopf: Das Dossier enthält Dinge, die nur wenige bei uns kennen.
+> 사실 한 가지가 머리에서 안 떠나. 그 서류엔 우리 쪽 극소수만 아는 정보가 있어.
 
 **HANNA:** Wer das veröffentlicht, will mich ja nicht aufhalten, sondern als Quelle entwerten.
 > 그걸 공개한 사람은 날 막으려는 게 아니라 정보원으로서 무력화하려는 거야.
@@ -604,10 +604,10 @@
 > 데이터가 암시하는 바를 말할 뿐이야.
 
 **HANNA:** Der Kordon kennt Namen von Leuten und Firmen. Eine Reisegenehmigungsnummer im internen Format hat er nur von uns.
-> 코르도네는 사람과 회사 이름은 알지만, 내부 형식의 출장 승인 번호는 우리한테서 나온 거야.
+> 코르돈은 사람과 회사 이름은 알지만, 내부 형식의 출장 승인 번호는 우리한테서 나온 거야.
 
-**ANDRIUS:** Dann sitzen die Gegner auch in deiner Behörde und drehen nachts den Schlüssel. Wie lebst du damit?
-> 그럼 적은 네 기관 안에도 앉아서 밤에 열쇠를 돌리는 거네. 어떻게 안고 살아?
+**ANDRIUS:** Dann sitzen die Gegner auch in deiner Behörde. Wie lebst du damit?
+> 그럼 적은 네 기관 안에도 있다는 거네. 어떻게 안고 살아?
 
 **HANNA:** Mit trockenem Humor und viel Tee.
 > 건조한 유머와 많은 차로.
@@ -627,16 +627,16 @@
 ## Szene 10 — Wohnung in Žvėrynas · 자정 직전, 마지막 화상 통화
 
 **YUSUF:** Hanna, ich bin's nochmal. Die Metadaten des Bildes habe ich ausgelesen.
-> 한나, 나야 또. 이미지 메타데이터를 읽어 냈어.
+> 한나, 나예요 또. 이미지 메타데이터를 읽어 냈어요.
 
 **HANNA:** Ich bin wach. Und?
 > 깨어 있어. 그래서?
 
 **YUSUF:** Ein Screenshot einer Reisegenehmigung.
-> 출장 승인서 스크린샷이야.
+> 출장 승인서 스크린샷이에요.
 
 **YUSUF:** Unten ist ein Stempel mit internem Dokumentenkürzel, den nur unser Antragssystem erzeugt.
-> 아래에 내부 문서 약어가 찍힌 스탬프가 있는데, 우리 신청 시스템만 만들어 내.
+> 아래에 내부 문서 약어가 찍힌 스탬프가 있는데, 우리 신청 시스템만 만들어 내요.
 
 **HANNA:** Also hat jemand das Dokument im System geöffnet und abfotografiert.
 > 그러니까 누가 시스템에서 문서를 열어 촬영했다는 거네.
@@ -645,13 +645,13 @@
 > 시간에 대한 단서는 있어?
 
 **YUSUF:** Laut Zeitstempel: Dienstagabend, 21:47 Uhr.
-> 타임스탬프로는 화요일 저녁 21시 47분이야.
+> 타임스탬프로는 화요일 저녁 21시 47분이에요.
 
 **YUSUF:** Da waren im Büro nur wenige Leute. Die Zugriffsliste habe ich noch nicht gesehen.
-> 그때 사무실엔 사람이 몇 없었어. 접근 목록은 아직 못 봤어.
+> 그때 사무실엔 사람이 몇 없었어요. 접근 목록은 아직 못 봤어요.
 
 **YUSUF:** Aber ich werde sie mir ansehen.
-> 하지만 볼 거야.
+> 하지만 볼 거예요.
 
 **HANNA:** Tu das, aber vorsichtig. Wenn du einen Abruf im Protokoll hinterlässt, merkt es jemand, der dort aufpasst.
 > 그래, 하지만 조심해서. 로그에 조회 흔적을 남기면 지켜보는 사람이 알아차려.
@@ -663,19 +663,19 @@
 > 그리고 타임스탬프를 꼭 두 번 확인해.
 
 **YUSUF:** Gut. Noch was: Die Person kannte nicht nur deine Reisedaten.
-> 좋아. 하나 더. 올린 사람은 네 출장 일정만 안 게 아니야.
+> 좋아요. 하나 더요. 올린 사람은 네 출장 일정만 안 게 아니에요.
 
 **YUSUF:** Sie erwähnte auch Riga, und das ging nur an einen kleinen Verteiler.
-> 리가도 언급했는데, 그건 아주 좁은 배포선에만 갔어.
+> 리가도 언급했는데, 그건 아주 좁은 배포선에만 갔어요.
 
 **HANNA:** Also war das nie für den Kordon bestimmt.
-> 그러니까 처음부터 코르도네를 위한 게 아니었네.
+> 그러니까 처음부터 코르돈을 위한 게 아니었네.
 
 **HANNA:** Er bekommt es von jemandem im Haus, der liest, was ich schreibe, und es weitergibt, wenn es nützt.
 > 그는 우리 기관 안에서 내가 쓴 걸 읽고 이득이 될 때 넘기는 사람에게서 받는 거야.
 
 **YUSUF:** Das fürchte ich auch. Ich habe noch keinen Beweis, nur diese Zahl, die Uhrzeit und das Format.
-> 나도 그게 걱정이야. 아직 증거는 없고 이 숫자와 시각과 형식뿐이야.
+> 나도 그게 걱정이에요. 아직 증거는 없고 이 숫자와 시각과 형식뿐이에요.
 
 **HANNA:** Ruh dich aus, Yusuf. Sicher den Eintrag noch mal, dann schauen wir morgen die Zugriffe an.
 > 쉬어, 유수프. 글을 한 번 더 보존해 두고, 내일 접근 기록을 같이 보자.
@@ -687,10 +687,10 @@
 > 이름으로 시작하는데 아마 아는 이름이야.
 
 **YUSUF:** Ich bin gespannt, ehrlich. Gute Nacht, Hanna.
-> 궁금해, 솔직히. 잘 자, 한나.
+> 궁금해요, 솔직히. 잘 자요, 한나.
 
 **YUSUF:** Und schließ die Tür zweimal ab.
-> 그리고 문은 두 번 잠가.
+> 그리고 문은 두 번 잠가요.
 
 ## Szene 11 — Bäckerei in Žvėrynas · 다음 날 이른 아침, 빵집과 아파트 앞
 
@@ -727,8 +727,8 @@
 **ANDRIUS:** Hanna, guten Morgen! Ich habe gestern nur das Wort geschickt, das wir ausgemacht hatten, ja?
 > 한나, 좋은 아침! 어제 약속한 그 단어만 보냈어, 알지?
 
-**HANNA:** Doch, «Brot» um 22:40 Uhr. Da ist mir ein Stein vom Herzen gefallen.
-> 봤지, 22시 40분에 '빵'을. 마음이 놓였어.
+**HANNA:** Ja, «Brot» um 22:40 Uhr. Da ist mir ein Stein vom Herzen gefallen.
+> 응, 22시 40분에 '빵'을. 마음이 놓였어.
 
 **HANNA:** Komm rein, ich habe Frühstück. Und übrigens, ich habe heute Nacht etwas gefunden.
 > 들어와, 아침 있어. 그리고 참, 간밤에 뭔가 찾았어.
@@ -774,7 +774,7 @@
 | 2 | die Kaution bar bezahlen | 보증금을 현금으로 내다 |
 | 3 | eine Quittung ausstellen | 영수증을 발급하다 |
 | 4 | die Nebenkosten sind inklusive | 관리비가 포함이다 |
-| 5 | den Schlüssel übergeben | 열쇠를 넘기다 |
+| 5 | den Schlüssel abholen | 열쇠를 받으러 가다 |
 | 6 | den Namen laut vorlesen | 이름을 소리 내어 읽다 |
 | 7 | einen Antrag stellen | 신청하다 |
 | 8 | ein Dossier veröffentlichen | 신상 서류를 공개하다 |
@@ -782,7 +782,7 @@
 | 10 | den Eintrag sichern | 게시물을 보존하다 |
 | 11 | der Mieter zahlt per Dauerauftrag | 세입자가 정기이체로 낸다 |
 | 12 | der wirtschaftlich Berechtigte | 실질 소유자 |
-| 13 | einen Auszug aus dem Grundbuch anfordern | 등기부 등본을 요청하다 |
+| 13 | den Auszug fotografieren | 등본을 사진으로 찍다 |
 | 14 | den Zeitstempel prüfen | 타임스탬프를 확인하다 |
 | 15 | per Dauerauftrag überweisen | 정기이체로 송금하다 |
 
@@ -798,11 +798,11 @@
 4. Könnten Sie mir beides quittieren?
    > 두 가지 다 영수증을 써 주시겠어요?
 5. Soll ich die Meldekette einhalten?
-   > 보고 체계를 지킬까?
+   > 보고 체계를 지킬까요?
 6. Ich bin allein. Was ist los?
    > 나 혼자야. 무슨 일이야?
 7. Laut Zeitstempel: Dienstagabend, 21:47 Uhr.
-   > 타임스탬프로는 화요일 저녁 21시 47분이야.
+   > 타임스탬프로는 화요일 저녁 21시 47분이에요.
 8. Kann ich die Kaution bar bezahlen?
    > 보증금은 현금으로 내도 되나요?
 9. Die Nebenkosten sind inklusive, auch Strom und Internet.
@@ -819,9 +819,9 @@
 |---|---|---|---|
 | Wie hoch ist die Miete der Wohnung? | 480 Euro im Monat. | Vierhundertachtzig Euro, mit Nebenkosten. | 아파트 월세는 얼마야? / 한 달에 480유로. · 480유로, 관리비 포함. |
 | Wie viel Kaution zahlt Hanna? | Dreihundert Euro. | 300 Euro, bar bei der Übergabe. | 한나는 보증금을 얼마 내? / 300유로. · 300유로, 인수할 때 현금으로. |
-| Wie viele Seiten fehlen in der Kopie? | Sieben. | Sieben Seiten, von 212 auf 219. | 사본에서 몇 쪽이 없어? / 일곱 쪽. · 일곱 쪽, 212에서 219로 건너뛰어. |
+| Wie viele Seiten fehlen in der Kopie? | Sieben. | Sieben Seiten, von 214 auf 222. | 사본에서 몇 쪽이 없어? / 일곱 쪽. · 일곱 쪽, 214에서 222로 건너뛰어. |
 | Wie viel zahlt der Mieter jeden Monat? | 4.800 Euro. | Viertausendachthundert Euro am Ersten. | 세입자는 매달 얼마를 내? / 4,800유로. · 매달 1일에 4,800유로. |
 | Wann wurde die Datei erzeugt? | Am Dienstagabend. | Um 21:47 Uhr, laut Zeitstempel. | 파일은 언제 만들어졌어? / 화요일 저녁에. · 타임스탬프상 21시 47분에. |
 
 ## 화 끝 한 줄 (Cliffhanger)
-한나의 신원을 다크넷에 올린 쪽은 코르도네가 아니었고, 게시물에 담긴 정보는 BND 내부에서만 열람할 수 있는 것이었다.
+한나의 신원을 다크넷에 올린 쪽은 코르돈이 아니었고, 게시물에 담긴 정보는 BND 내부에서만 열람할 수 있는 것이었다.

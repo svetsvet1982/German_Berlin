@@ -27,7 +27,7 @@
 > 좋은 아침, Yusuf. 거의 못 잤으니 내가 좀 까칠하게 들려도 이해해 줘.
 
 **YUSUF:** Keine Sorge, grantig ist mir eben lieber als gesprächig. Hast du die Fotos von Emils Hauptbuch hochgeladen?
-> 걱정 마, 까칠한 쪽이 낫지, 정말로. Emil의 장부 사진은 올렸어?
+> 걱정 마세요, 까칠한 쪽이 말 많은 것보다 낫거든요. Emil의 장부 사진은 올렸어요?
 
 **HANNA:** Alle hundertzwölf Seiten liegen auf dem sicheren Server.
 > 112쪽 전부 보안 서버에 올라가 있어.
@@ -36,10 +36,10 @@
 > 숫자는 읽을 수 있지만 화질은 완벽하지 않아.
 
 **YUSUF:** Sag mal, was sagt dein Bauchgefühl?
-> 그런데 네 직감은 뭐라고 해?
+> 그런데 직감은 뭐라고 해요?
 
-**YUSUF:** Also: aus Gewissen oder aus Berechnung?
-> 그러니까 양심에서야, 계산에서야?
+**YUSUF:** Handelt er aus Gewissen oder aus Berechnung?
+> 그는 양심에서 움직이는 걸까요, 계산에서일까요?
 
 **HANNA:** Genau deshalb lasse ich es nicht beim Bauchgefühl. Ich nehme das Schema aus der Ausbildung.
 > 바로 그래서 직감으로 끝내지 않을 거야. 교육 때 배운 틀을 쓸 거야.
@@ -48,10 +48,10 @@
 > 자, 돈, 이념, 강압, 자존심.
 
 **YUSUF:** Also, zuerst das Geld. Er hat nur eine bescheidene Rente und ein kleines Honorar als Treuhänder.
-> 자, 먼저 돈. 그는 소박한 연금과 수탁자로서 받는 적은 보수뿐이야.
+> 자, 먼저 돈이요. 그는 소박한 연금과 수탁자로서 받는 적은 보수뿐이에요.
 
 **YUSUF:** Keine Auslandskonten, jedenfalls keine bekannten.
-> 해외 계좌도 없어, 적어도 알려진 건.
+> 해외 계좌도 없어요, 적어도 알려진 건요.
 
 **HANNA:** Dann geht es also nicht um Geld. Er hat nicht mal nach einer Gegenleistung gefragt.
 > 그럼 돈 문제가 아니네. 그는 대가를 요구하지도 않았어.
@@ -60,16 +60,16 @@
 > 그저 법정에서 조서를 작성하며 증언하고 싶어 했을 뿐이잖아.
 
 **YUSUF:** Vielleicht will er nachher doch etwas.
-> 어쩌면 증언 뒤에 뭔가 바랄 수도 있잖아.
+> 어쩌면 증언 뒤에 뭔가 바랄 수도 있잖아요.
 
 **HANNA:** Möglich, deshalb habe ich ihn ja direkt gefragt. Er hat abgelehnt, er wolle nur gehört werden.
 > 가능하지, 그래서 직접 물어봤어. 그는 거절했고 그저 말을 들어 주길 바란다고 했어.
 
 **YUSUF:** Na ja, dann vielleicht Ideologie?
-> 글쎄, 그럼 이념일까?
+> 글쎄요, 그럼 이념일까요?
 
 **YUSUF:** Ein Ex-Stasi-Mann, der plötzlich den Rechtsstaat entdeckt, wirkt halt verdächtig.
-> 국가보안부 출신이 갑자기 법치국가를 발견했다니 수상쩍잖아.
+> 슈타지 출신이 갑자기 법치국가를 발견했다니 수상쩍잖아요.
 
 **HANNA:** Er war doch Buchhalter, kein Offizier.
 > 그는 장교가 아니라 경리였잖아.
@@ -81,10 +81,10 @@
 > 나는 수치심이라고 봐.
 
 **YUSUF:** Und das Ego denn?
-> 그럼 자존심은?
+> 그럼 자존심은요?
 
 **YUSUF:** Er hat gesagt, er rede nur mit dir.
-> 너하고만 이야기하겠다고 했잖아.
+> 자기하고만 이야기하겠다고 했잖아요.
 
 **HANNA:** Einerseits schmeichelt es mir, ehrlich gesagt.
 > 솔직히 한편으론 우쭐해지지.
@@ -93,7 +93,7 @@
 > 다른 한편으론 절차를 쥐고 싶은 사람이 할 법한 말이야.
 
 **YUSUF:** Aha, und der Name deiner Mutter?
-> 아하, 그리고 네 어머니 이름은?
+> 아하, 그리고 어머니 이름은요?
 
 **HANNA:** Er hat »Renate« gesagt, als würde er sie kennen. Dazu werde er nichts sagen.
 > "Renate"라고 하더라, 마치 아는 사람처럼. 그 일에 대해선 말하지 않겠대.
@@ -102,10 +102,10 @@
 > 그래서 평가서에는 "미해명"으로 적어 둘 거야.
 
 **YUSUF:** Gut so, ungeklärt ist ehrlicher als falsch geklärt. Bis Mittag schicke ich dir eine Tabelle mit allen übereinstimmenden Positionen.
-> 잘했어, 미해명이 잘못 해명하는 것보다 정직하지. 점심때까지 일치하는 항목 전부를 표로 보낼게.
+> 잘하셨어요, 미해명이 잘못 해명하는 것보다 정직하죠. 점심때까지 일치하는 항목 전부를 표로 보낼게요.
 
 **YUSUF:** Dann hast du bei den Zahlen ja wenigstens Boden unter den Füßen.
-> 그러면 적어도 숫자만큼은 단단한 발판이 생기겠지.
+> 그러면 적어도 숫자만큼은 단단한 발판이 생기겠죠.
 
 ## Szene 2 — Büro der Rechnungsprüfung, Ankara · 앙카라 조달 사무국 감사실, 오전
 
@@ -222,8 +222,8 @@
 **SCHALTER:** Boarding: fünfzehn Uhr, Gate zwölf.
 > 탑승은 15시, 12번 게이트예요.
 
-**HANNA:** Die sind schon in der Tasche. Noch eine Frage: Ein Bekannter fliegt Mittwochabend auch nach München.
-> 이미 가방에 있어요. 하나 더요. 지인이 수요일 저녁에 마찬가지로 뮌헨으로 가요.
+**HANNA:** Danke. Noch eine Frage: Ein Bekannter fliegt Mittwochabend auch nach München.
+> 고맙습니다. 하나 더요. 지인이 수요일 저녁에 마찬가지로 뮌헨으로 가요.
 
 **HANNA:** Kann man fremde Sitzplätze einsehen?
 > 다른 승객의 좌석을 볼 수 있나요?
@@ -266,11 +266,11 @@
 **HANNA:** Danke, dass ihr so kurzfristig Zeit habt. Konrad ist aus Berlin zugeschaltet, Paul sitzt neben mir.
 > 급하게 시간을 내 줘서 고마워. Konrad는 베를린에서 화상으로 연결돼 있고 Paul은 내 옆에 있어.
 
-**KONRAD:** Aber fang doch bitte mit deiner Methode an, nicht mit dem Ergebnis.
+**KONRAD:** Fang doch bitte mit deiner Methode an, nicht mit dem Ergebnis.
 > 결과 말고 방법부터 말해 줘.
 
-**KONRAD:** Woran machst du das denn fest?
-> 그걸 무엇을 근거로 판단해?
+**KONRAD:** Woran machst du Wolters Glaubwürdigkeit denn fest?
+> Wolter의 신빙성을 무엇을 근거로 판단해?
 
 **HANNA:** Ich habe also vier Motive geprüft: Geld, Ideologie, Zwang und Ego.
 > 그래서 네 가지 동기를 검토했어요. 돈, 이념, 강압, 자존심.
@@ -288,7 +288,7 @@
 > 누군가 보여 주고 싶은 숫자만 건네는 거라면?
 
 **HANNA:** Der Einwand ist berechtigt, klar.
-> 그 반론은 정당해요, 물론이죠.
+> 그 반론은 정당해, 물론이지.
 
 **HANNA:** Deshalb habe ich seine Zahlen mit einer unabhängigen Quelle abgeglichen.
 > 그래서 독립적인 출처와 대조했어.
@@ -309,7 +309,7 @@
 > 그럼 누군가 Rehm이나 재단이 드러나길 바라는 거죠.
 
 **HANNA:** Zum Beispiel die Alten Kameraden, die Rehm als Papierhändler nicht mehr brauchen.
-> 예를 들면 문서 장사꾼 Rehm이 더는 필요 없는 알테 카메라덴이요.
+> 예를 들면 문서 장사꾼 Rehm이 더는 필요 없는 카메라덴이요.
 
 **PAUL:** Dann sind wir halt Werkzeug im Machtkampf zweier Netzwerke.
 > 그럼 우리는 그냥 두 네트워크 권력 다툼의 도구가 되는 거야.
@@ -317,8 +317,8 @@
 **KONRAD:** Hanna, welche Kriterien nutzt du denn?
 > Hanna, 어떤 기준을 써?
 
-**HANNA:** Alle drei, ja. Konstanz: Seine Aussagen waren stimmig, auch als ich dieselbe Frage anders gestellt habe.
-> 세 가지 모두요. 일관성은, 같은 질문을 다르게 던져도 진술이 모순되지 않았어요.
+**HANNA:** Drei. Konstanz: Seine Aussagen waren stimmig, auch als ich dieselbe Frage anders gestellt habe.
+> 세 가지요. 일관성은, 같은 질문을 다르게 던져도 진술이 모순되지 않았어요.
 
 **HANNA:** Detailtreue: Er kannte Datum, Betrag und Buchungsnummer, ohne ins Buch zu schauen.
 > 세부는, 장부를 보지 않고도 날짜와 금액과 전표 번호를 알았어요.
@@ -329,8 +329,8 @@
 **KONRAD:** Gut, das ist solide, mehr als nur Bauchgefühl.
 > 좋아, 탄탄하구나, 단순한 직감 이상이야.
 
-**KONRAD:** Du musst ihn ja nur prüfen und schützen.
-> 너는 그를 검증하고 보호하기만 하면 돼.
+**KONRAD:** Sein Motiv musst du nicht beweisen, du musst ihn nur prüfen und schützen.
+> 동기를 증명할 필요는 없어, 그를 검증하고 보호하기만 하면 돼.
 
 **HANNA:** Das Motiv kann ich nur aus seinem Verhalten ableiten.
 > 동기는 그의 행동으로만 추론할 수 있어요.
@@ -388,8 +388,8 @@
 **ARZTHELFERIN:** Donnerstag in zwei Wochen, halb neun.
 > 2주 뒤 목요일 8시 30분이요.
 
-**ARZTHELFERIN:** Oder Mittwoch drei Tage später, zehn Uhr.
-> 아니면 사흘 뒤 수요일 10시요.
+**ARZTHELFERIN:** Oder Mittwoch, einen Tag davor, zehn Uhr.
+> 아니면 하루 앞선 수요일 10시요.
 
 **RENATE:** Dann nehme ich doch den Donnerstag um halb neun.
 > 그럼 목요일 8시 30분으로 할게요.
@@ -456,11 +456,11 @@
 **RENATE:** Und du? Isst du eigentlich vernünftig? Wann kommst du zurück nach Berlin?
 > 너는? 제대로 먹고 있어? 베를린에는 언제 돌아오니?
 
-**HANNA:** Ich esse, soweit ich dazu komme. Nächste Woche, glaube ich, aber das hängt von einem Termin am Donnerstag ab.
-> 시간 되는 대로 먹고 있어. 다음 주쯤인데, 목요일 일정에 달려 있어.
+**HANNA:** Ich esse, soweit ich dazu komme, hier gibt es ja Brezeln. Nächste Woche, glaube ich, aber das hängt von einem Termin am Donnerstag ab.
+> 시간 되는 대로 먹고 있어, 여기 프레첼도 있고. 다음 주쯤인데, 목요일 일정에 달려 있어.
 
-**RENATE:** Brezeln, schön. Dann baust du mir in der Küche gleich mal das neue Regal auf.
-> 프레첼 좋지. 그럼 새 선반도 부엌에서 바로 조립해 주렴.
+**RENATE:** Brezeln, schön. Wenn du zurück bist, baust du mir in der Küche gleich das neue Regal auf.
+> 프레첼 좋지. 돌아오면 새 선반도 부엌에서 바로 조립해 주렴.
 
 **HANNA:** Abgemacht. Mama, ich muss dich mal etwas fragen. Bitte leg nicht gleich auf.
 > 좋아. 엄마, 하나 물어볼 게 있는데 바로 끊지는 말아 줘.
@@ -474,8 +474,8 @@
 **RENATE:** Warum fragst du denn?
 > 왜 묻니?
 
-**HANNA:** Er kennt dich doch. Er hat deinen Vornamen genannt und gesagt, dazu könne er nichts sagen.
-> 그는 엄마를 알아. 엄마 이름을 말하고는 그 일에 대해 아무 말도 할 수 없다고 했어.
+**HANNA:** Er scheint dich zu kennen. Er hat deinen Vornamen genannt und gesagt, dazu könne er nichts sagen.
+> 그는 엄마를 아는 것 같아. 엄마 이름을 말하고는 그 일에 대해 아무 말도 할 수 없다고 했어.
 
 **HANNA:** Ich will halt nur wissen, ob ich mir Sorgen machen muss.
 > 걱정해야 하는지 그냥 알고 싶을 뿐이야.
@@ -515,7 +515,7 @@
 **JUDITH:** Grundsätzlich ja.
 > 원칙적으로는 가능해.
 
-**JUDITH:** Die frühere Tätigkeit betrifft halt die Glaubwürdigkeit, schließt ihn aber nicht aus.
+**JUDITH:** Die frühere Tätigkeit betrifft die Glaubwürdigkeit, schließt ihn aber nicht aus.
 > 과거 경력은 신빙성에 관련되지만 그를 배제하진 않아.
 
 **HANNA:** Das Auskunftsverweigerungsrecht, wenn er sich selbst belasten würde. Er hat die Zahlungen ja selbst gebucht.
@@ -530,7 +530,7 @@
 **HANNA:** Das lässt sich organisieren. Und Zeugenschutz? Er sollte nicht allein durch die Stadt laufen.
 > 마련할 수 있어. 그리고 증인 보호는? 그가 도시를 혼자 다니면 안 돼.
 
-**JUDITH:** Ein förmliches Zeugenschutzprogramm setzt voraus, dass er für ein Verfahren wegen einer schweren Straftat unverzichtbar ist. Dafür ist es eben zu früh.
+**JUDITH:** Ein förmliches Zeugenschutzprogramm setzt voraus, dass er für ein Verfahren wegen einer schweren Straftat unverzichtbar ist. Dafür ist es noch zu früh.
 > 정식 증인 보호 프로그램은 중대 범죄 절차에서 필수 불가결해야 가능해. 아직은 일러.
 
 **JUDITH:** Aber ich kann doch eine polizeiliche Begleitung zum Justizpalast veranlassen.
@@ -545,7 +545,7 @@
 **JUDITH:** Nach meinem Stand ist es eine Abschrift, also eine Kopie der Kopie.
 > 내가 아는 바로는 필사본, 그러니까 사본의 사본이야.
 
-**JUDITH:** Der Inhalt lässt sich zwar über den Zeugen einführen, aber der Beweiswert sinkt eben deutlich.
+**JUDITH:** Der Inhalt lässt sich zwar über den Zeugen einführen, aber der Beweiswert sinkt deutlich.
 > 내용은 증인을 통해 도입할 수 있지만 증명력은 그만큼 눈에 띄게 떨어져.
 
 **HANNA:** Dann braucht das Gericht eine zweite Säule: die Zahlungsunterlagen aus Ankara.
@@ -554,7 +554,7 @@
 **HANNA:** Dafür brauchen wir ja das Rechtshilfeersuchen, das ich Elif versprochen habe.
 > 그래서 내가 Elif에게 약속한 사법 공조 요청이 필요한 거지.
 
-**JUDITH:** Richtig, wir müssen den Dienstweg einhalten. Sonst gibt es halt Streit über ein Beweisverwertungsverbot.
+**JUDITH:** Richtig, wir müssen den Dienstweg einhalten. Sonst gibt es Streit über ein Beweisverwertungsverbot.
 > 맞아, 직무 경로를 지켜야 해. 아니면 증거사용금지를 두고 다툼이 생겨.
 
 **HANNA:** Wie lange dauert so ein Verfahren mit der Türkei denn normalerweise?
@@ -607,8 +607,8 @@
 **HANNA:** Dann sagen Sie, was Sie mir sagen wollten. Ich habe gleich noch einen Termin, aber ich höre ja zu.
 > 그럼 하려던 말씀을 하세요. 곧 다른 약속이 있지만 들을게요.
 
-**OSKAR:** Aber ich bin auch hineingezogen worden.
-> 하지만 저도 휘말렸어요.
+**OSKAR:** Ich bin hineingezogen worden.
+> 저는 휘말렸어요.
 
 **OSKAR:** Ich habe Dinge unterschrieben, ohne zu begreifen, wohin sie führen.
 > 어디로 이어지는지 모르는 채 서명한 것들이 있습니다.
@@ -616,20 +616,20 @@
 **HANNA:** Das ist ein schwerer Satz, Herr Brandt. Sie sagen »hineingezogen«. Von wem?
 > 무거운 말씀이네요, Brandt 씨. "휘말렸다"고 하셨죠. 누구에게요?
 
-**OSKAR:** Aber Sie haben ja meinen blauen Füller gesehen.
-> 제 파란 만년필은 보셨잖아요.
+**OSKAR:** Das ist schwer zu sagen. Sie haben ja meinen blauen Füller gesehen.
+> 말하기 어려워요. 제 파란 만년필은 보셨잖아요.
 
-**OSKAR:** Damit habe ich bei einem Umschlag unterschrieben, den ich nicht hätte annehmen dürfen. Das war halt ein Fehler.
-> 그걸로 받으면 안 됐던 봉투에 서명했습니다. 그건 그냥 실수였어요.
+**OSKAR:** Damit habe ich bei einem Umschlag unterschrieben, den ich nicht hätte annehmen dürfen. Das war ein Fehler.
+> 그걸로 받으면 안 됐던 봉투에 서명했습니다. 그건 실수였어요.
 
 **HANNA:** Wenn Sie mir etwas sagen wollen, dann bitte in einem Rahmen, der später verwertbar ist.
 > 제게 말씀하시려면 나중에 쓸 수 있는 틀 안에서 해 주세요.
 
 **HANNA:** Ich handle dienstlich und werde Ihre Äußerungen dokumentieren.
-> 저는 직무상 행동하고 있고 당신의 발언을 기록할 거예요.
+> 저는 직무상 행동하고 있고 말씀하신 내용을 기록할 거예요.
 
-**OSKAR:** Das verstehe ich, ich möchte es auch so. Hier ist also ein Zettel mit Datum und Uhrzeit eines Termins.
-> 이해합니다, 저도 그러고 싶어요. 그래서 만남의 날짜와 시각이 적힌 쪽지를 가져왔습니다.
+**OSKAR:** Das verstehe ich, ich möchte es auch so. Hier ist ein Zettel mit Datum und Uhrzeit eines Termins.
+> 이해합니다, 저도 그러고 싶어요. 만남의 날짜와 시각이 적힌 쪽지를 가져왔습니다.
 
 **HANNA:** Ich nehme den Zettel an, aber damit bestätige ich doch keine Zusage und keine Gegenleistung.
 > 쪽지는 받겠습니다. 하지만 그것이 어떤 약속이나 대가를 인정하는 건 아니에요.
@@ -661,25 +661,25 @@
 ## Szene 9 — Straße vor dem Café, München · 카페 앞 거리, 저녁(전화)
 
 **YUSUF:** Hanna, gute Nachrichten, zur Abwechslung. Ich habe Sabine Thalmann gefunden.
-> Hanna, 오랜만에 좋은 소식이야. Sabine Thalmann을 찾았어.
+> Hanna, 오랜만에 좋은 소식이에요. Sabine Thalmann을 찾았어요.
 
 **YUSUF:** Sie lebt, sie ist gesund und sitzt bei ihrer Schwester in Passau.
-> 살아 있고 건강하고 Passau의 언니 집에 있어.
+> 살아 있고 건강하고 Passau의 언니 집에 있어요.
 
 **HANNA:** Gott sei Dank. Ich habe mir seit der Sache im Englischen Garten Vorwürfe gemacht. Wie hast du sie denn gefunden?
 > 정말 다행이야. 영국정원 일 이후로 계속 자책했어. 어떻게 찾았어?
 
 **YUSUF:** Ganz unspektakulär: Isarwerk hat sie krankgemeldet, die Krankenkasse hat es bestätigt.
-> 전혀 대단하지 않아. Isarwerk가 그녀를 병가 처리했고 건강보험이 확인해 줬어.
+> 전혀 대단하지 않아요. Isarwerk가 그녀를 병가 처리했고 건강보험이 확인해 줬어요.
 
 **YUSUF:** Ihr Handy ist ins Wasser gefallen, deshalb war die Leitung tot. Ihre Schwester habe ich über die öffentliche Nummer des Hausarztes erreicht.
-> 휴대폰이 물에 빠져서 연락이 끊긴 거였어. 가정의의 공개 번호로 언니에게 연락했지.
+> 휴대폰이 물에 빠져서 연락이 끊긴 거였어요. 가정의의 공개 번호로 언니에게 연락했어요.
 
 **HANNA:** Und mit einer Bedrohung hat das echt nichts zu tun?
 > 그럼 위협과는 정말 아무 관련이 없는 거야?
 
 **YUSUF:** Sagt sie jedenfalls. Sie hatte eine schwere Grippe und wollte ohnehin Abstand von der Firma.
-> 적어도 그녀 말로는. 독감이 심했고 어차피 회사에서 거리를 두고 싶었대.
+> 적어도 그녀 말로는요. 독감이 심했고 어차피 회사에서 거리를 두고 싶었대요.
 
 **HANNA:** Ihr Zettel unter der Bank hat mir geholfen, mehr, als sie ahnt. Sag ihr bitte, dass wir sie vielleicht als Zeugin brauchen.
 > 벤치 밑에 둔 그녀의 쪽지는 그녀가 짐작하는 것보다 더 도움이 됐어. 어쩌면 증인으로 필요할 수 있다고 전해 줘.
@@ -688,16 +688,16 @@
 > 하지만 공식 경로로, 증인 조력 변호사와 함께.
 
 **YUSUF:** Warum klingst du eigentlich, als hättest du den Tag mit Behörden verbracht?
-> 근데 왜 하루 종일 관청에서 보낸 사람 같은 목소리야?
+> 근데 왜 하루 종일 관청에서 보낸 사람 같은 목소리예요?
 
-**HANNA:** Weil ich es habe. Ankara, Konrad, Paul, Judith, Oskar. Einer pro Stunde, und jeder wollte etwas anderes.
-> 실제로 그랬으니까. 앙카라, Konrad, Paul, Judith, Oskar. 한 시간에 한 명, 다들 원하는 게 달랐어.
+**HANNA:** Weil es stimmt. Seit Ankara: Konrad, Paul, Judith, Oskar. Einer nach dem anderen, und jeder wollte etwas anderes.
+> 맞으니까. 앙카라 이후로 Konrad, Paul, Judith, Oskar. 차례차례, 다들 원하는 게 달랐어.
 
 **YUSUF:** Oskar?
-> Oskar?
+> Oskar요?
 
 **YUSUF:** Was wollte der denn?
-> 걔는 뭘 원했는데?
+> 그 사람은 뭘 원했어요?
 
 **HANNA:** Er hat mir einen Zettel gegeben und gesagt, er sei hineingezogen worden.
 > 쪽지를 주면서 자기가 휘말렸다고 했어.
@@ -762,10 +762,10 @@
 > 학교 때처럼 손으로 적을게. 몸조심해, Hanna, 그분도.
 
 **YUSUF:** Ich habe mitgehört. Wolters Buchung habe ich geprüft: Die Passagierliste enthält nur einen leeren Eintrag.
-> 나도 같이 들었어. Wolter의 예약을 확인했는데 승객 명단에는 빈 항목 하나뿐이야.
+> 저도 같이 들었어요. Wolter의 예약을 확인했는데 승객 명단에는 빈 항목 하나뿐이에요.
 
 **YUSUF:** Wer ihn in der Maschine finden will, wird ihn nicht finden.
-> 기내에서 그를 찾으려는 사람은 찾을 수 없을 거야.
+> 기내에서 그를 찾으려는 사람은 찾을 수 없을 거예요.
 
 **HANNA:** Dann hat er also entweder Angst vor jemandem, der in München wartet, oder er bereitet etwas vor, das wir nicht kennen.
 > 그럼 뮌헨에서 기다리는 누군가를 두려워하거나, 우리가 모르는 걸 준비하고 있는 거네.
@@ -774,10 +774,10 @@
 > 둘 다 마음에 안 들어.
 
 **YUSUF:** Willkommen in unserem Beruf: Man glaubt dem Zeugen eben erst, wenn er wieder aufgetaucht ist.
-> 증인이 다시 나타나야 비로소 믿는 우리 직업에 온 걸 환영해.
+> 증인이 다시 나타나야 비로소 믿게 되는 우리 직업에 온 걸 환영해요.
 
 **YUSUF:** Die Tinte von Oskars Zettel schicke ich morgen früh ins Labor.
-> Oskar의 쪽지 잉크는 내일 아침 연구소에 보낼게.
+> Oskar의 쪽지 잉크는 내일 아침 연구소에 보낼게요.
 
 **HANNA:** Danke. Ich hole Emil morgen Abend am Flughafen ab, mit Polizeibegleitung, wie Judith es veranlasst hat.
 > 고마워. 내일 저녁 공항으로 Emil을 마중 나갈 거야, Judith가 마련한 경찰 동행과 함께.
@@ -833,7 +833,7 @@
 |---|---|---|---|
 | Wann ist Renates Check-up? | Am Donnerstag. | Am Donnerstag in zwei Wochen um halb neun. | 레나테의 체크업은 언제야? / 목요일에. · 2주 뒤 목요일 8시 30분에. |
 | Welchen Sitzplatz bekommt Hanna? | Einen Gangplatz. | Reihe sieben, Platz C, einen Gangplatz. | 한나는 어떤 좌석을 받아? / 통로 좌석. · 7열 C석, 통로 좌석. |
-| Wo ist Sabine Thalmann? | In Passau. | Bei ihrer Schwester in Passau. | Sabine은 어디 있어? / 파사우에. · 파사우의 언니 집에. |
+| Wo ist Sabine Thalmann? | In Passau. | Bei ihrer Schwester in Passau. | 자비네는 어디 있어? / 파사우에. · 파사우의 언니 집에. |
 | Was steht in Elifs Bericht? | Nur Belegbares. | Nur Zahlungen, Beträge und Abweichungen. | 엘리프의 보고서에는 뭐가 적혀 있어? / 입증 가능한 것만. · 지급, 금액, 불일치만. |
 | Wer führt das Reisebüro beim Bazar? | Herr Aksoy. | Herr Aksoy, im Büro beim Bazar. | 바자르 옆 여행사는 누가 운영해? / Aksoy 씨. · 바자르 옆 사무실의 Aksoy 씨. |
 | Was ist mit Wolters Platz? | Man kann ihn nicht einsehen. | Er steht in keinem Sitzplan und auf keiner Passagierliste. | Wolter의 좌석은 어때? / 열람할 수 없어. · 어떤 좌석 배치도에도 승객 명단에도 없어. |

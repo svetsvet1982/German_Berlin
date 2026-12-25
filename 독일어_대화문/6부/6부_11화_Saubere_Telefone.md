@@ -20,40 +20,40 @@
 ## Szene 1 — Hotelzimmer 614 · 호텔 객실, 이른 아침
 
 **YUSUF:** Guten Morgen, Hanna. Schlechte Nachrichten.
-> 좋은 아침, 한나. 안 좋은 소식이야.
+> 좋은 아침이에요, 한나. 안 좋은 소식이에요.
 
 **HANNA:** Na, das klingt nicht gut. Was ist los?
 > 아, 불안하게 들리네. 무슨 일이야?
 
 **YUSUF:** Dein Telefon hat heute Nacht um 3:12 Uhr eine Verbindung zu einem Server aufgebaut.
-> 네 휴대전화가 오늘 새벽 세 시 십이 분에 어떤 서버와 연결을 만들었어.
+> 휴대전화가 오늘 새벽 세 시 십이 분에 어떤 서버와 연결을 만들었어요.
 
 **YUSUF:** Ich kann den Server halt nicht zuordnen.
-> 그 서버가 뭔지 식별이 안 돼.
+> 그 서버가 뭔지 식별이 안 돼요.
 
 **HANNA:** Um drei habe ich doch geschlafen.
 > 세 시엔 나 자고 있었잖아.
 
 **YUSUF:** Das ist ja das Merkwürdige. Beim Einchecken hat es sich mit dem Hotel-WLAN verbunden, bevor du den Flugmodus eingeschaltet hast.
-> 그게 이상해. 체크인 때 비행기 모드를 켜기 전에 호텔 와이파이에 접속했어.
+> 그게 이상해요. 체크인 때 비행기 모드를 켜기 전에 호텔 와이파이에 접속했어요.
 
 **YUSUF:** Seitdem sendet es kleine Datenpakete, sobald es irgendein Netz findet.
-> 그때부터 네트워크만 찾으면 작은 데이터 패킷을 보내.
+> 그때부터 네트워크만 찾으면 작은 데이터 패킷을 보내요.
 
 **HANNA:** Könnte das nicht einfach ein Systemupdate sein? Telefone melden sich doch ständig beim Hersteller.
 > 그냥 시스템 업데이트 아닐까? 전화기는 늘 제조사에 접속하잖아.
 
 **YUSUF:** Dagegen spricht, dass die Zieladresse nicht dem Hersteller gehört.
-> 반대 근거는 목적지 주소가 제조사 것이 아니라는 거야.
+> 반대 근거는 목적지 주소가 제조사 것이 아니라는 거예요.
 
 **YUSUF:** Es ist ein Hosting-Anbieter, bei dem vor drei Wochen ein Konto aus Zypern angelegt wurde.
-> 삼 주 전에 키프로스에서 계정이 만들어진 호스팅 업체야.
+> 삼 주 전에 키프로스에서 계정이 만들어진 호스팅 업체예요.
 
 **HANNA:** Zypern? Schon wieder?
 > 키프로스? 또?
 
 **YUSUF:** Ja, das wird langsam peinlich.
-> 그래, 슬슬 민망해지네.
+> 네, 슬슬 민망해지네요.
 
 **HANNA:** Zufall ist das nicht mehr. Wenn jemand mein Telefon kennt, weiß er, wo ich bin und mit wem ich schreibe.
 > 더는 우연이 아니야. 누가 내 전화기를 안다면 내 위치와 연락 상대를 알아.
@@ -62,10 +62,10 @@
 > 그리고 내가 뭘 찍었는지도.
 
 **YUSUF:** Mindestens Standort und Kontakte, klar.
-> 적어도 위치와 연락처는 알겠지.
+> 적어도 위치와 연락처는 알겠죠.
 
 **YUSUF:** Bei den Fotos bin ich unsicher. Sie gingen verschlüsselt, aber benutz das Gerät trotzdem nicht mehr.
-> 사진은 확신 못 해. 암호화로 갔지만 그래도 그 기기는 이제 쓰지 마.
+> 사진은 확신 못 해요. 암호화로 갔지만 그래도 그 기기는 이제 쓰지 마요.
 
 **HANNA:** Dann schalte ich es ganz aus.
 > 그럼 완전히 꺼 둘게.
@@ -74,25 +74,25 @@
 > 내가 베를린에 돌아가면 분석해 줘. 뭐에 감염됐는지 알고 싶어.
 
 **YUSUF:** Klar. Jetzt gilt der Notfallplan.
-> 물론이지. 이제 비상 계획이야.
+> 물론이죠. 이제 비상 계획이에요.
 
 **YUSUF:** Du nutzt nur noch das saubere Gerät aus dem Koffer, das ich dir vor dem Abflug gegeben habe.
-> 출발 전에 내가 준, 짐 속 깨끗한 기기만 써.
+> 출발 전에 내가 준, 짐 속 깨끗한 기기만 써요.
 
 **HANNA:** Das liegt im Futteral mit der Abschirmung. Ich habe es noch nie angeschaltet, die Folie klebt noch auf dem Display.
 > 차폐 케이스에 있어. 한 번도 안 켰고 화면에 필름도 그대로야.
 
 **YUSUF:** Perfekt, dann ist es ja wirklich sauber.
-> 완벽해, 그럼 정말 깨끗하네.
+> 완벽해요, 그럼 정말 깨끗하네요.
 
 **YUSUF:** Sag mal, was ist gestern Abend im Teehaus passiert? Seit gestern Nachmittag habe ich nichts mehr von dir gehört.
-> 그런데 어젯밤 찻집에선 무슨 일이 있었어? 어제 오후 이후로 소식이 없었어.
+> 그런데 어젯밤 찻집에선 무슨 일이 있었어요? 어제 오후 이후로 소식이 없었어요.
 
 **HANNA:** Der Sachbearbeiter heißt Murat Kaya. Er war so nervös, dass er dreimal dasselbe Teeglas umrührte.
 > 실무 담당자는 무라트 카야야. 너무 긴장해서 같은 찻잔을 세 번이나 저었어.
 
 **YUSUF:** Und was hat er gesagt?
-> 그래서 뭐라고 했어?
+> 그래서 뭐라고 했어요?
 
 **HANNA:** Die Anweisungen zu den Zahlungen kommen immer per Boten von einem Treuhänder.
 > 지급 지시는 늘 수탁자가 보낸 배달원을 통해 온대.
@@ -101,7 +101,7 @@
 > 부속서류도 없이 그냥 서명한대.
 
 **YUSUF:** Ein Bote, der Papier bringt, und ein Mann, der unterschreibt, ohne zu lesen. Die klassische Konstruktion, bei der niemand etwas gewusst haben will.
-> 서류 가져오는 배달원과 읽지 않고 서명하는 사람이라. 아무도 몰랐다고 주장할 수 있는 전형적 구조네.
+> 서류 가져오는 배달원과 읽지 않고 서명하는 사람이라. 아무도 몰랐다고 주장할 수 있는 전형적 구조네요.
 
 **HANNA:** Er wirkte nicht wie ein Täter, eher wie jemand, der Angst hat, etwas falsch zu verstehen.
 > 가해자라기보다 뭘 잘못 이해할까 봐 두려워하는 사람 같았어.
@@ -110,7 +110,7 @@
 > 말하고 싶었지만 용기를 못 낸 것 같아.
 
 **YUSUF:** Dann gib ihm doch Zeit. Ein verängstigter Zeuge, den man drängt, widerruft am Ende alles.
-> 그럼 시간을 줘. 재촉당한 겁먹은 증인은 결국 다 철회해.
+> 그럼 시간을 줘요. 재촉당한 겁먹은 증인은 결국 다 철회해요.
 
 **HANNA:** Genau deshalb darf unsere Verbindung nicht abgehört werden.
 > 그래서 우리 연락이 도청되면 안 되는 거야.
@@ -121,28 +121,28 @@
 ## Szene 2 — Hotelzimmer 614 · 클린 기기 교체, 이어서
 
 **YUSUF:** Gut, dann der Reihe nach. Nimm zuerst die SIM-Karte aus dem alten Gerät.
-> 좋아, 차례대로 하자. 먼저 기존 기기에서 유심 칩을 빼.
+> 좋아요, 차례대로 해요. 먼저 기존 기기에서 유심 칩을 빼요.
 
 **YUSUF:** Beide Teile legst du getrennt in den Abschirmbeutel. Der blockiert alle Funksignale.
-> 두 부품은 따로 차폐 파우치에 넣어. 모든 전파 신호를 차단해.
+> 두 부품은 따로 차폐 파우치에 넣어요. 모든 전파 신호를 차단해요.
 
 **HANNA:** Na, und das neue Gerät?
 > 그럼 새 기기는?
 
 **YUSUF:** Es hat eine Prepaid-Karte, die auf keinen Namen läuft.
-> 누구 이름으로도 등록 안 된 선불 유심이 들어 있어.
+> 누구 이름으로도 등록 안 된 선불 유심이 들어 있어요.
 
 **YUSUF:** Schalte es erst an, wenn du mindestens zehn Minuten vom Hotel weg bist. So taucht es nie im Hotelnetz auf.
-> 호텔에서 최소 십 분 떨어지기 전엔 켜지 마. 그래야 호텔망에 안 나타나.
+> 호텔에서 최소 십 분 떨어지기 전엔 켜지 마요. 그래야 호텔망에 안 나타나요.
 
 **HANNA:** Verstanden. Und die verschlüsselte Messenger-App? Die ist wohl schon installiert.
 > 알겠어. 암호화 메신저 앱은? 이미 설치돼 있겠지.
 
 **YUSUF:** Ja, mit dem Konto von gestern.
-> 응, 어제 만든 계정으로.
+> 네, 어제 만든 계정으로요.
 
 **YUSUF:** Aber bevor du ihm traust, vergleichen wir die Sicherheitsnummern. Dann kann sich niemand dazwischenschalten.
-> 믿기 전에 안전 번호를 대조하자. 그럼 아무도 중간에 못 끼어들어.
+> 믿기 전에 안전 번호를 대조해요. 그럼 아무도 중간에 못 끼어들어요.
 
 **HANNA:** Dafür muss ich es ja einschalten.
 > 그러려면 켜야 하잖아.
@@ -151,10 +151,10 @@
 > 그럼 먼저 맞은편 카페에 앉을게.
 
 **YUSUF:** Nein, besser noch weiter weg. Ich schlage den Park vor.
-> 아니, 더 멀리가 좋아. 공원을 제안할게.
+> 아니요, 더 멀리가 좋아요. 공원을 제안할게요.
 
 **YUSUF:** Hotelnetze, Cafénetze, alles, wo viele im selben WLAN sind, meidest du. Nur mobile Daten.
-> 호텔망, 카페망처럼 사람 많은 와이파이는 피해. 모바일 데이터만 써.
+> 호텔망, 카페망처럼 사람 많은 와이파이는 피해요. 모바일 데이터만 써요.
 
 **HANNA:** Gut, dann gehe ich mit Cem los und schalte es im Park ein.
 > 좋아, 그럼 젬과 가서 공원에서 켤게.
@@ -163,13 +163,13 @@
 > 그럼 메시지엔 어떤 규칙이 있어?
 
 **YUSUF:** Erstens verschwindende Nachrichten, höchstens eine Stunde sichtbar.
-> 첫째, 사라지는 메시지, 최대 한 시간만 보여.
+> 첫째, 사라지는 메시지, 최대 한 시간만 보여요.
 
 **YUSUF:** Zweitens keine Namen, nur die vereinbarten Decknamen. Drittens keine Orte, nur Codewörter.
-> 둘째, 이름 말고 정한 가명만. 셋째, 장소 말고 암호 단어만.
+> 둘째, 이름 말고 정한 가명만. 셋째, 장소 말고 암호 단어만요.
 
 **YUSUF:** Und viertens nie ein Foto von einem Dokument, solange es nicht dringend ist.
-> 넷째, 급하지 않으면 문서 사진은 절대 안 돼.
+> 넷째, 급하지 않으면 문서 사진은 절대 안 돼요.
 
 **HANNA:** Klar, dasselbe brauche ich für Elif.
 > 좋아, 엘리프도 똑같이 필요해.
@@ -178,30 +178,30 @@
 > 안 그러면 그녀가 편하다고 일반 문자를 보내서 최고의 암호화도 소용없어.
 
 **YUSUF:** Genau, die Kette ist so stark wie ihr schwächstes Glied.
-> 맞아, 사슬은 가장 약한 고리만큼만 강하지.
+> 맞아요, 사슬은 가장 약한 고리만큼만 강하죠.
 
 **YUSUF:** Ich schicke dir mal eine kurze Anleitung in Alltagssprache, die sie in fünf Minuten versteht.
-> 오 분이면 이해할 쉬운 말로 된 짧은 안내서를 보낼게.
+> 오 분이면 이해할 쉬운 말로 된 짧은 안내서를 보낼게요.
 
 **HANNA:** Danke, das hilft mir echt. Noch eine Sache: Der Bote aus München oder jemand vom Hotel soll in meinem Zimmer nichts finden.
 > 고마워, 도움이 돼. 하나 더, 뮌헨 배달원이나 호텔 직원이 방에서 아무것도 못 찾아야 해.
 
 **YUSUF:** Und leg ein Haar oder einen Zettel in den Kofferspalt, wenn du gehst.
-> 나갈 때 가방 틈새에 머리카락이나 쪽지를 끼워 둬.
+> 나갈 때 가방 틈새에 머리카락이나 쪽지를 끼워 둬요.
 
 **HANNA:** Ich nehme einen Streifen Klebeband quer über die Naht am Reißverschluss. Wenn er morgen anders liegt, weiß ich Bescheid.
 > 지퍼 이음새에 비스듬히 테이프를 붙일게. 내일 다르게 놓여 있으면 알 수 있어.
 
 **YUSUF:** Mach vorher ein Foto davon, mit Datum im Bild.
-> 나가기 전에 날짜가 보이게 사진 찍어 둬.
+> 나가기 전에 날짜가 보이게 사진 찍어 둬요.
 
 ## Szene 3 — Apotheke am Kızılay-Platz · 약국, 오전
 
 **APOTHEKERIN:** Guten Morgen, willkommen. Sie sehen aus, als bräuchten Sie etwas gegen Kopfschmerzen.
 > 안녕하세요, 어서 오세요. 두통약이 필요하신 얼굴이네요.
 
-**HANNA:** Da hat Ihr Mann recht. Ich habe seit gestern Abend einen Druck hinter der Stirn.
-> 남편분 말씀이 맞아요. 어젯밤부터 이마 뒤가 눌려요.
+**HANNA:** Da haben Sie recht. Ich habe seit gestern Abend einen Druck hinter der Stirn.
+> 맞아요. 어젯밤부터 이마 뒤가 눌려요.
 
 **HANNA:** Wahrscheinlich sind es der Flug und die trockene Luft. Haben Sie etwas, das nicht müde macht?
 > 아마 비행과 건조한 공기 때문일 거예요. 졸리지 않은 약이 있나요?
@@ -215,8 +215,8 @@
 **HANNA:** Nein, eigentlich keine Allergien.
 > 아니요, 알레르기 없어요.
 
-**APOTHEKERIN:** Und nehmen Sie regelmäßig andere Medikamente?
-> 정기적으로 드시는 다른 약은요?
+**HANNA:** Und wie viel Wasser soll ich dazu trinken?
+> 그리고 물은 얼마나 마시면 돼요?
 
 **APOTHEKERIN:** Ein großes Glas genügt. Aber trinken Sie über den Tag ruhig mehr, bei unserem Klima.
 > 큰 컵 한 잔이면 돼요. 그래도 우리 기후에선 하루 종일 더 드세요.
@@ -271,8 +271,8 @@
 **CEM:** Ach, nein, ich nehme nicht ab.
 > 아니요, 안 받을래요.
 
-**CEM:** Gestern Abend, direkt nachdem wir in der Behörde waren, kam schon einmal ein Anruf von dieser Nummer.
-> 어제 저녁 관청에 다녀온 직후에 이 번호로 한 번 전화가 왔어요.
+**CEM:** Gestern Abend, direkt nachdem wir im Teehaus waren, kam schon einmal ein Anruf von dieser Nummer.
+> 어제 저녁 찻집에 다녀온 직후에 이 번호로 한 번 전화가 왔어요.
 
 **HANNA:** Und was wollte er?
 > 그래서 뭘 원했어요?
@@ -314,7 +314,7 @@
 > 그만두고 싶으면 이번 주 보수를 다 줄게요. 도왔다는 건 아무도 모를 거예요.
 
 **CEM:** Das ist sehr anständig von dir. Aber ich habe schon zugesagt.
-> 정말 정직하시네요. 하지만 이미 약속했어요.
+> 참 괜찮은 제안이에요. 하지만 이미 약속했어요.
 
 **CEM:** Ich lasse einen Kunden nicht hängen, nur weil ein Fremder droht. Ich möchte nur wissen, was ich ihm sagen soll.
 > 낯선 사람이 협박한다고 손님을 버리진 않아요. 다만 그에게 뭐라 할지 알고 싶어요.
@@ -331,7 +331,7 @@
 **HANNA:** Genau so. Speichere die Nummer unter einem harmlosen Namen, damit du sie wiedererkennst.
 > 맞아요. 번호는 나중에 알아보게 무해한 이름으로 저장해요.
 
-**CEM:** Danke, dass du mich eben nicht wie einen Informanten behandelst, sondern wie einen Menschen.
+**CEM:** Danke, dass du mich nicht wie einen Informanten behandelst, sondern wie einen Menschen.
 > 정보원이 아니라 사람으로 대해 줘서 고마워요.
 
 ## Szene 5 — Café Güneş · 카페, 정오 무렵
@@ -379,7 +379,7 @@
 > 그런데 호텔이나 관청 이름은 안 돼요.
 
 **CEM:** Dann schneide ich diese Zeile ab. Du heftest die Quittungen mit dem Datum in einen Umschlag.
-> 그럼 그 줄은 잘라 낼게요. 영수증은 날짜를 적어 봉투에 철해 두세요.
+> 그럼 그 줄은 잘라 낼게요. 영수증은 날짜를 적어 봉투에 철해 둬요.
 
 **HANNA:** Danke schön, die Suppe duftet ja wunderbar.
 > 고맙습니다, 수프 냄새가 정말 좋네요.
@@ -400,18 +400,18 @@
 > 낯선 사람에게 친절했다는 이유로 이런 일에 휘말리게 해서 미안해요.
 
 **CEM:** Du hast nichts getan. Die meisten Kunden fragen nicht mal nach meinem Namen.
-> 당신 잘못 아니에요. 대부분의 손님은 제 이름도 안 물어요.
+> 잘못한 거 없어요. 대부분의 손님은 제 이름도 안 물어요.
 
 **CEM:** Du hast gefragt, wie es mir geht. Das ist mehr, als ich in einem Jahr gehört habe.
-> 당신은 제 안부를 물었어요. 일 년 동안 들은 것보다 많아요.
+> 제 안부를 물어 줬잖아요. 일 년 동안 들은 것보다 많아요.
 
 ## Szene 6 — Gençlik-Park · 겐츨리크 공원 벤치, 오후 2시
 
 **ELIF:** Du bist pünktlich, das ist gut. Ich habe mir in der Mittagspause nur eine halbe Stunde freigenommen.
 > 제시간에 왔네, 좋아. 점심시간에 겨우 삼십 분만 빠져나왔어.
 
-**ELIF:** Bevor wir anfangen: Ich heiße Elif, und es wäre mir lieber, wenn wir uns duzen.
-> 시작하기 전에 말해 둘게. 내 이름은 엘리프고, 우리 말을 놓았으면 해.
+**ELIF:** Bevor wir anfangen: Es wäre mir lieber, wenn wir uns duzen.
+> 시작하기 전에 말해 둘게. 우리 말을 놓았으면 해.
 
 **HANNA:** Gern, ich bin Hanna. Mein richtiger Name, falls du ihn mal brauchst.
 > 좋아, 나는 한나야. 혹시 필요할 때를 위한 진짜 이름이야.
@@ -425,8 +425,8 @@
 **HANNA:** Das war halt Glück, glaub mir.
 > 그냥 운이었어, 정말이야.
 
-**ELIF:** Ja. Ich habe heute früh im Zahlungsarchiv gesucht, mit Murat Kayas Zugangsdaten.
-> 응. 오늘 아침 지급 기록 보관소를 무라트 카야의 접속 정보로 뒤졌어.
+**ELIF:** Schon möglich. Ich habe heute früh im Zahlungsarchiv gesucht, mit Murat Kayas Zugangsdaten.
+> 그럴 수도 있지. 오늘 아침 지급 기록 보관소를 무라트 카야의 접속 정보로 뒤졌어.
 
 **HANNA:** Wie bitte? Mit seinen Zugangsdaten?
 > 뭐라고? 그 사람 접속 정보로?
@@ -486,7 +486,7 @@
 > 열쇠는 목에 걸고 다녀.
 
 **HANNA:** Weiß sonst jemand vom Schließfach?
-> 사물함은 누가 또 알아?
+> 보관함은 누가 또 알아?
 
 **ELIF:** Niemand, nicht mal Murat.
 > 아무도, 무라트도 몰라.
@@ -526,14 +526,14 @@
 **HANNA:** Sehr gut. Jetzt vergleichen wir die Sicherheitsnummer, sechzig Ziffern für unser beider Geräte.
 > 아주 좋아. 이제 안전 번호를 대조하자, 우리 두 기기에 적용되는 육십 자리야.
 
-**HANNA:** Ich lese dir die ersten Blöcke vor. Du prüfst, ob sie auf deinem Display identisch sind.
-> 첫 블록들을 읽어 줄게. 네 화면과 똑같은지 확인해 줘.
+**HANNA:** Lies mir die ersten Blöcke vor. Ich prüfe, ob sie auf meinem Display identisch sind.
+> 첫 블록들을 읽어 줘. 내 화면과 똑같은지 확인할게.
 
 **ELIF:** Vierundzwanzig, siebzehn, null neun, dreiundachtzig, sechsundfünfzig. Stimmt das?
 > 이십사, 십칠, 영구, 팔십삼, 오십육. 맞아?
 
-**HANNA:** Ja, bis hierher identisch. Ich lese die restlichen Blöcke ab.
-> 응, 여기까지 똑같아. 나머지 블록도 읽을게.
+**HANNA:** Ja, bis hierher identisch. Lies mir bitte auch den Rest vor.
+> 응, 여기까지 똑같아. 나머지 블록도 읽어 줘.
 
 **HANNA:** Alle stimmen, also kein Abfangen.
 > 다 맞아, 그러니 가로챈 사람은 없어.
@@ -547,7 +547,7 @@
 **HANNA:** Dann schreibst du nichts mehr, bis wir uns gesehen haben.
 > 우리가 만날 때까지 아무것도 쓰지 마.
 
-**ELIF:** Verstanden. Wie eine falsche Bilanzsumme eben.
+**ELIF:** Verstanden. Wie bei einer falschen Bilanzsumme.
 > 알겠어. 틀린 대차대조표 합계처럼 말이지.
 
 **HANNA:** Genau. Jetzt die Regeln: Nachrichten löschen sich nach einer Stunde selbst.
@@ -586,19 +586,19 @@
 ## Szene 8 — Hotelzimmer 614 · 호텔 객실, 저녁
 
 **YUSUF:** Ich bin wieder da, Verbindung steht.
-> 다시 왔어, 연결됐어.
+> 다시 왔어요, 연결됐어요.
 
 **YUSUF:** Die Sicherheitsnummer ist dieselbe wie heute Morgen, also unverändert. Willkommen im sauberen Teil des Internets.
-> 안전 번호가 오늘 아침과 같으니 바뀐 게 없어. 인터넷의 깨끗한 구역에 온 걸 환영해.
+> 안전 번호가 오늘 아침과 같으니 바뀐 게 없어요. 인터넷의 깨끗한 구역에 온 걸 환영해요.
 
-**HANNA:** Danke. Ich habe das Hotel zweimal verlassen und bin zweimal zurückgekommen, bevor ich es angeschaltet habe.
-> 고마워. 켜기 전에 호텔을 두 번 나갔다가 두 번 돌아왔어.
+**HANNA:** Danke. Ich nutze es nur mit mobilen Daten und habe es nie im Hotel-WLAN angemeldet.
+> 고마워. 모바일 데이터로만 쓰고 호텔 와이파이엔 한 번도 안 붙였어.
 
-**HANNA:** Kam das Foto der Mail an?
-> 메일 사진은 도착했어?
+**HANNA:** Kam der Screenshot der Mail an?
+> 메일 스크린샷은 도착했어?
 
 **YUSUF:** Der Absender lief über einen Anonymisierungsdienst. Im Code steht aber eine Zeitzone, die nicht zu Ankara passt, sondern zu Mitteleuropa.
-> 발신자는 익명화 서비스를 거쳤지만 코드엔 앙카라가 아닌 중부 유럽 시간대가 있어.
+> 발신자는 익명화 서비스를 거쳤지만 코드엔 앙카라가 아닌 중부 유럽 시간대가 있어요.
 
 **HANNA:** Mitteleuropa, also München oder Wien.
 > 중부 유럽이면 뮌헨이나 빈이네.
@@ -607,34 +607,34 @@
 > 렘 쪽 누군가가 엘리프의 사무실을 지켜본다는 추측과 맞아.
 
 **YUSUF:** Oder jemand aus dem Umfeld der Stiftung. Apropos, ich habe die Lindenhof Treuhand Limited überprüft.
-> 아니면 재단 주변 사람일 수도. 그러고 보니 린덴호프 트로이한트 유한회사를 조사했어.
+> 아니면 재단 주변 사람일 수도 있어요. 그러고 보니 린덴호프 트로이한트 유한회사를 조사했어요.
 
 **YUSUF:** Gegründet vor sechs Jahren. Der Direktor ist ein Treuhänder aus Zug.
-> 육 년 전에 설립됐어. 이사는 추크의 수탁자야.
+> 육 년 전에 설립됐어요. 이사는 추크의 수탁자예요.
 
-**HANNA:** Alle wohl derselben Kanzlei zugeordnet?
+**HANNA:** Das läuft wohl alles über dieselbe Kanzlei?
 > 전부 같은 로펌과 연결되겠지?
 
 **HANNA:** Und wer sind die Gesellschafter?
 > 그럼 주주는 누구야?
 
 **YUSUF:** Hinter der Gesellschaft steht eine Stiftung in Liechtenstein. Ihre Begünstigten stehen nicht im Register.
-> 회사 뒤엔 리히텐슈타인 재단이 있어. 수익자는 등기부에 없어.
+> 회사 뒤엔 리히텐슈타인 재단이 있어요. 수익자는 등기부에 없어요.
 
 **YUSUF:** Aber der Stiftungsrat sitzt in derselben Straße wie die Münchner Kanzlei des Notars.
-> 그런데 재단 이사회는 노타르의 뮌헨 로펌과 같은 거리에 있어.
+> 그런데 재단 이사회는 공증인의 뮌헨 로펌과 같은 거리에 있어요.
 
 **YUSUF:** Und zwei Zeichnungsberechtigte sind identisch.
-> 서명권자 두 명도 동일해.
+> 서명권자 두 명도 동일해요.
 
 **HANNA:** Dann sind wir wieder bei der Kette aus München: Kanzlei, Stiftung, Briefkastenfirma, Rehm.
 > 그럼 뮌헨에서 본 사슬로 돌아왔네, 로펌, 재단, 페이퍼 컴퍼니, 렘.
 
-**HANNA:** Und hier endet sie im Zahlungsauftrag.
+**HANNA:** Und hier endet sie in der Zahlungsanweisung.
 > 그리고 여기서 지급 지시서로 끝나.
 
 **YUSUF:** Das heißt, Kordon sitzt auf der Geldseite, und es ist nicht mal besonders versteckt.
-> 그러니까 코르돈이 자금 쪽에 앉아 있고 특별히 숨기지도 않았다는 거네.
+> 그러니까 코르돈이 자금 쪽에 앉아 있고 특별히 숨기지도 않았다는 거네요.
 
 **HANNA:** Und das Papier, das ich eigentlich suche, ist nicht Geld.
 > 그리고 내가 정말 찾는 종이는 돈이 아니야.
@@ -643,21 +643,21 @@
 > 사람을 협박할 때 쓰는 서류야. 이 흐름엔 안 나오고 계약서 각주로만 나와.
 
 **YUSUF:** Dann gehört Emil Wolter dazu, wenn er derjenige ist, der alles aufgeschrieben hat.
-> 그럼 모든 걸 기록한 사람이 에밀 볼터라면 그가 핵심이야.
+> 그럼 모든 걸 기록한 사람이 에밀 볼터라면 그가 핵심이에요.
 
 **YUSUF:** Ich habe ihn nochmals geprüft. Bis 1990 war er in der Finanzabteilung der Hauptverwaltung Aufklärung.
-> 다시 조사했어. 그는 1990년까지 정찰총국 재정 부서에 있었어.
+> 다시 조사했어요. 그는 1990년까지 슈타지 대외정보총국(HVA) 재정 부서에 있었어요.
 
 **YUSUF:** Seitdem Berlin, auf dem Papier Rentner.
-> 그 뒤로 베를린, 서류상 연금 생활자.
+> 그 뒤로 베를린, 서류상 연금 생활자예요.
 
 **HANNA:** Auf dem Papier ein Rentner, im Alltag der Mann, der Verträge gegenzeichnet.
-> 서류상 연금 생활자, 일상에선 계약서를 부서하는 사람이네.
+> 서류상 연금 생활자, 일상에선 계약서를 부서(副署)하는 사람이네.
 
 **HANNA:** Das passt doch zu »E.W.«.
 > »E.W.«와도 맞잖아.
 
-## Szene 9 — Taxi · 택시 안, 밤 9시
+## Szene 9 — Auto · 자동차 안, 밤 9시
 
 **CEM:** Er hat doch angerufen, Johanna, vor zehn Minuten, genau wie besprochen.
 > 그가 전화했어요, 요하나, 십 분 전에요, 말한 대로 정확히요.
@@ -716,8 +716,8 @@
 **CEM:** Für Selin muss ich ein guter Vater sein. Das schließt ein, dass ich auch zu anderen anständig bin.
 > 셀린을 위해 좋은 아버지여야 해요. 그건 다른 사람에게도 올바르게 대한다는 뜻이에요.
 
-**HANNA:** Vielleicht erzähle ich dir den Anfang eines Tages bei einem Tee, wenn alles vorbei ist.
-> 모든 게 끝나면 언젠가 차 한 잔 하며 처음부터 얘기해 줄게요.
+**HANNA:** Vielleicht erzähle ich dir irgendwann bei einem Tee, wie alles angefangen hat, wenn alles vorbei ist.
+> 모든 게 끝나면 언젠가 차 한 잔 하며 어떻게 시작됐는지 얘기해 줄게요.
 
 **HANNA:** Dann stoßen wir auf Selins Gesundheit an.
 > 그때 셀린의 건강을 위해 건배해요.
@@ -727,8 +727,8 @@
 **REZEPTIONIST:** Gut, dass Sie kommen, Frau Lehner.
 > 오셔서 다행입니다, 레너 씨.
 
-**REZEPTIONIST:** Vor einer halben Stunde hat jemand diesen Umschlag für Sie abgegeben. Er wollte keinen Namen nennen.
-> 삼십 분 전에 누가 이 봉투를 맡겼어요. 이름은 말하지 않으려 했습니다.
+**REZEPTIONIST:** Vor einer halben Stunde hat ein Herr diesen Umschlag für Sie abgegeben. Er wollte keinen Namen nennen.
+> 삼십 분 전에 어떤 신사분이 이 봉투를 맡기셨어요. 이름은 말하지 않으려 했습니다.
 
 **HANNA:** Danke schön. Wie hat der Herr denn ausgesehen? Können Sie ihn beschreiben?
 > 감사합니다. 그 신사분은 어떻게 생겼나요? 설명해 주실 수 있어요?
@@ -764,28 +764,28 @@
 > 네, 좋아요, 차 한 주전자와 과자 조금요. 오늘 먹을 틈이 거의 없었어요.
 
 **YUSUF:** Hanna, ich bin ja noch im Kanal. Du hast gesagt, es sei ein Brief für dich.
-> 한나, 아직 채널에 있어. 너에게 온 편지라고 했지.
+> 한나, 아직 채널에 있어요. 한나에게 온 편지라고 했죠.
 
 **YUSUF:** Mach ihn bitte nicht in der Lobby auf. Nimm ihn mit nach oben und leg ihn auf den Tisch, bevor du ihn berührst.
-> 로비에선 열지 마. 위층으로 가져가 만지기 전에 탁자에 올려놔.
+> 로비에선 열지 마요. 위층으로 가져가 만지기 전에 탁자에 올려놔요.
 
 **HANNA:** Ich öffne ihn am Tisch und fotografiere den Umschlag von beiden Seiten, bevor ich etwas herausnehme.
 > 탁자에서 열고 뭘 꺼내기 전에 봉투 양면을 사진으로 찍을게.
 
 **YUSUF:** Ein Herr mit Hut, sagtest du?
-> 모자 쓴 신사라고 했지?
+> 모자 쓴 신사라고 했죠?
 
 **YUSUF:** Ich habe vorhin ein Foto von Emil Wolter aus dem Archiv gesehen. Da trägt er auch einen Hut.
-> 아까 기록 보관소에서 에밀 볼터 사진을 봤는데 그도 모자를 쓰고 있어.
+> 아까 기록 보관소에서 에밀 볼터 사진을 봤는데 그도 모자를 쓰고 있어요.
 
-**HANNA:** Dann sehe ich mir den Brief eben genau an.
-> 그럼 편지를 자세히 봐야지.
+**HANNA:** Dann sehe ich mir den Brief oben genau an.
+> 그럼 위에서 편지를 자세히 봐야지.
 
-**HANNA:** Auf dem Zettel steht in sauberer, steiler Handschrift: »Frau Becker, ich möchte mit Ihnen sprechen. Wolter.«
-> 쪽지에 깔끔하고 곧은 필체로 이렇게 적혀 있어. "베커 씨, 당신과 이야기하고 싶습니다. 볼터."
+**HANNA:** Ich habe ihn oben am Tisch geöffnet. Auf dem Zettel steht in sauberer, steiler Handschrift: »Frau Becker, ich möchte mit Ihnen sprechen. Wolter.«
+> 위층 탁자에서 열었어. 쪽지에 깔끔하고 곧은 필체로 이렇게 적혀 있어. "베커 씨, 당신과 이야기하고 싶습니다. 볼터."
 
 **YUSUF:** Frau Becker. Er schreibt doch deinen echten Namen, obwohl du in Ankara als Johanna Lehner eingecheckt bist.
-> 베커 씨. 앙카라엔 요하나 레너로 체크인했는데 네 진짜 이름을 쓰고 있어.
+> 베커 씨. 앙카라엔 요하나 레너로 체크인했는데 진짜 이름을 쓰고 있어요.
 
 ## Schlüsselausdrücke (핵심 표현)
 
@@ -793,7 +793,7 @@
 |---|---|---|
 | 1 | das saubere Gerät | 깨끗한 기기, 클린 기기 |
 | 2 | die Sicherheitsnummer vergleichen | 안전 번호를 대조하다 |
-| 3 | der verschlüsselte Kanal | 암호화 채널 |
+| 3 | die verschlüsselte Messenger-App | 암호화 메신저 앱 |
 | 4 | die Nachricht | 메시지, 전갈 |
 | 5 | die Kopie | 사본 |
 | 6 | die Zahlungsanweisung | 지급 지시서 |

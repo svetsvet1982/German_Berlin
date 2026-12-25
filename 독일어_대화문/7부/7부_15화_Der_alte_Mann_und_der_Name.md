@@ -35,11 +35,8 @@
 **HANNA:** Dann haben wir schon einen Bundesgenossen.
 > 그럼 벌써 동맹군이 생겼네.
 
-**HANNA:** Ich habe kaum geschlafen. Ich habe Fragen aufgeschrieben.
-> 거의 못 잤어. 질문을 적었거든.
-
-**HANNA:** Dann habe ich alle bis auf drei wieder gestrichen.
-> 그러고 세 개만 빼고 다 지웠어.
+**HANNA:** Ich habe kaum geschlafen. Ich habe Fragen aufgeschrieben. Dann habe ich alle bis auf drei wieder gestrichen.
+> 거의 못 잤어. 질문을 적었거든. 그러고 세 개만 빼고 다 지웠어.
 
 **MARCHETTI:** Gestrichen? Warum denn?
 > 지웠다고? 왜?
@@ -56,11 +53,8 @@
 **HANNA:** Ich will offene Fragen stellen und dann lange schweigen.
 > 열린 질문을 하고 그다음엔 오래 가만있을 거야.
 
-**MARCHETTI:** Das Schweigen aushalten ist halt schwer.
-> 침묵을 견디는 건 정말 어려워.
-
-**MARCHETTI:** Ich schaffe höchstens acht Sekunden.
-> 나는 길어야 팔 초야.
+**MARCHETTI:** Das Schweigen aushalten ist halt schwer. Ich schaffe höchstens acht Sekunden.
+> 침묵을 견디는 건 정말 어려워. 나는 길어야 팔 초야.
 
 **HANNA:** Und dann?
 > 그다음엔?
@@ -95,20 +89,14 @@
 **HANNA:** Was meldet eigentlich der Streifenwagen von heute Nacht?
 > 그런데 간밤 순찰차는 뭐래?
 
-**MARCHETTI:** Ruhige Nacht. Gegen drei hat ein Taxi gewendet.
-> 조용했어. 세 시쯤 택시가 방향을 돌렸어.
-
-**MARCHETTI:** Der Fahrer fragte nach einer Adresse. Das Kennzeichen ist unauffällig, eine Taxigenossenschaft.
-> 운전사가 주소를 물었대. 번호판은 택시 조합이라 수상할 게 없어.
+**MARCHETTI:** Ruhige Nacht. Gegen drei hat ein Taxi gewendet. Der Fahrer fragte nach einer Adresse. Das Kennzeichen ist unauffällig, eine Taxigenossenschaft.
+> 조용했어. 세 시쯤 택시가 방향을 돌렸어. 운전사가 주소를 물었대. 번호판은 택시 조합이라 수상할 게 없어.
 
 **HANNA:** Gut. Dann nehme ich mir zwei Minuten Zeit zum Atmen.
 > 좋아. 그럼 숨 고르게 이 분만 가질게.
 
-**MARCHETTI:** Nimm dir drei. Ich habe keinen anderen Termin, außer meiner Tante.
-> 삼 분 가져. 일정은 없어, 이모만 빼고.
-
-**MARCHETTI:** Den Zettel lässt du im Wagen, ich passe auf, auch vor meiner Tante.
-> 종이는 차에 두고 가, 내가 지킬게, 이모한테서도.
+**MARCHETTI:** Nimm dir drei. Ich habe keinen anderen Termin, außer meiner Tante. Den Zettel lässt du im Wagen, ich passe auf, auch vor meiner Tante.
+> 삼 분 가져. 일정은 없어, 이모만 빼고. 종이는 차에 두고 가, 내가 지킬게, 이모한테서도.
 
 ## Szene 2 — Am Empfang · 접수대
 
@@ -124,26 +112,14 @@
 **HANNA:** Ich habe eine Focaccia mitgebracht. Darf er die essen?
 > 포카치아를 가져왔어요. 드셔도 되나요?
 
-**SCHWESTER:** Ein Stück ist okay.
-> 한 조각은 괜찮아요.
+**SCHWESTER:** Ein Stück ist okay. Nur wenig Salz, sein Blutdruck ist halt launisch. Bleiben Sie bitte nur bis zum Mittagessen, wie gestern.
+> 한 조각은 괜찮아요. 소금만 적게요, 혈압이 좀 변덕스러워서요. 어제처럼 점심까지만 계셔 주세요.
 
-**SCHWESTER:** Nur wenig Salz, sein Blutdruck ist halt launisch.
-> 소금만 적게요, 혈압이 좀 변덕스러워서요.
+**HANNA:** Gut, das schaffe ich. Hat er eigentlich geschlafen?
+> 좋아요, 그건 지킬 수 있어요. 그런데 주무셨나요?
 
-**SCHWESTER:** Bleiben Sie bitte nur bis zum Mittagessen, wie gestern.
-> 어제처럼 점심까지만 계셔 주세요.
-
-**HANNA:** Gut, das schaffe ich.
-> 좋아요, 그건 지킬 수 있어요.
-
-**HANNA:** Hat er eigentlich geschlafen?
-> 그런데 주무셨나요?
-
-**SCHWESTER:** Kaum. Er stand wieder am Fenster.
-> 거의요. 또 창가에 서 계셨어요.
-
-**SCHWESTER:** Um vier fragte er, ob die Polizei noch vor der Tür steht.
-> 네 시에 경찰이 아직 문 앞에 있냐고 물으셨어요.
+**SCHWESTER:** Kaum. Er stand wieder am Fenster. Um vier fragte er, ob die Polizei noch vor der Tür steht.
+> 거의요. 또 창가에 서 계셨어요. 네 시에 경찰이 아직 문 앞에 있냐고 물으셨어요.
 
 **HANNA:** Und was haben Sie gesagt?
 > 뭐라고 하셨어요?
@@ -160,11 +136,8 @@
 **HANNA:** Wie ist er denn eigentlich? Erzählt er viel?
 > 그런데 어떤 분이세요? 말씀이 많으세요?
 
-**SCHWESTER:** Er spricht wenig, aber genau.
-> 말은 적지만 정확하세요.
-
-**SCHWESTER:** Gestern Abend war er ruhig, als hätte man ihm einen Stein vom Rücken genommen.
-> 어제 저녁엔 등에서 돌을 내려놓은 듯 평온하셨어요.
+**SCHWESTER:** Er spricht wenig, aber genau. Gestern Abend war er ruhig, als hätte man ihm einen Stein vom Rücken genommen.
+> 말은 적지만 정확하세요. 어제 저녁엔 등에서 돌을 내려놓은 듯 평온하셨어요.
 
 **HANNA:** Den Satz vergesse ich so schnell nicht.
 > 그 말은 오래 못 잊겠어요.
@@ -178,8 +151,8 @@
 **SCHWESTER:** Sie boten an, Herrn Reuss' Unterbringung auf Lebenszeit zu bezahlen.
 > 로이스 씨의 입소 비용을 평생 대겠다고요.
 
-**HANNA:** Freundlicher Druck. Hat sie zugesagt?
-> 친절한 압박이네요. 수락했나요?
+**HANNA:** Freundlicher Druck. Hat er zugesagt?
+> 친절한 압박이네요. 수락하셨나요?
 
 **SCHWESTER:** Nein. Der Vertrag läuft auf seinen Namen, Zusagen nur schriftlich.
 > 아니요. 계약은 본인 명의고 약속은 서면만 된대요.
@@ -201,32 +174,23 @@
 **HANNA:** Woher denn?
 > 그럼 어디서요?
 
-**REUSS:** Von diesem Baum.
-> 이 나무에서요.
+**REUSS:** Von diesem Baum. Den habe ich vor zwanzig Jahren selbst gepflanzt.
+> 이 나무에서요. 이십 년 전에 내가 직접 심었어요.
 
-**REUSS:** Den habe ich vor zwanzig Jahren selbst gepflanzt.
-> 이십 년 전에 내가 직접 심었어요.
-
-**HANNA:** Wirklich? Dann schmecken sie ja besonders.
-> 정말요? 그럼 더 맛있겠네요.
-
-**HANNA:** Die Focaccia habe ich auch dabei.
-> 포카치아도 가져왔어요.
+**HANNA:** Wirklich? Dann schmecken sie ja besonders. Die Focaccia habe ich auch dabei.
+> 정말요? 그럼 더 맛있겠네요. 포카치아도 가져왔어요.
 
 **REUSS:** Mit Rosmarin, das rieche ich schon.
 > 로즈마리군요, 벌써 냄새가 나요.
 
-**REUSS:** Meines schlägt heute eben Purzelbäume.
+**REUSS:** Mein Gedächtnis schlägt heute Purzelbäume.
 > 내 기억은 오늘 공중제비를 돌아요.
 
 **HANNA:** Wie war denn Ihre Nacht?
 > 밤은 어떠셨어요?
 
-**REUSS:** Zum ersten Mal seit Jahren habe ich nicht geträumt.
-> 몇 년 만에 처음 꿈을 안 꿨어요.
-
-**REUSS:** Auch das ist eben eine Antwort.
-> 그것도 하나의 대답이지요.
+**REUSS:** Zum ersten Mal seit Jahren habe ich nicht geträumt. Auch das ist eine Antwort.
+> 몇 년 만에 처음 꿈을 안 꿨어요. 그것도 하나의 대답이지요.
 
 **REUSS:** Ich dachte an die Mole, an Gerüche und Stimmen.
 > 방파제와 냄새와 목소리를 떠올렸어요.
@@ -237,11 +201,8 @@
 **HANNA:** Möchten Sie mir davon erzählen? Ich werde Sie nicht unterbrechen.
 > 이야기해 주시겠어요? 말씀을 끊지 않을게요.
 
-**REUSS:** Später. Erst essen wir eben.
-> 나중에요. 먼저 먹지요.
-
-**REUSS:** Schwere Dinge nie mit leerem Mund.
-> 무거운 얘긴 빈속에 안 해요.
+**REUSS:** Später. Erst essen wir. Schwere Dinge nie mit leerem Mund.
+> 나중에요. 먼저 먹지요. 무거운 얘긴 빈속에 안 해요.
 
 **HANNA:** Na gut, noch eine Feige.
 > 그럼 하나 더 먹죠.
@@ -273,22 +234,13 @@
 **HANNA:** Ihren Vater nennt sie nur «mein Vater». Den Vornamen kenne ich nicht.
 > 아버지는 «우리 아버지»라고만 해요. 이름은 몰라요.
 
-**REUSS:** Lindner, so, so. Das ist nicht der Name, den ich suche.
-> 린트너라, 그렇군요. 내가 찾는 이름이 아니에요.
-
-**REUSS:** Gut, dass Sie sitzen.
-> 앉아 계셔서 다행이에요.
-
-**REUSS:** Ich erzähle jetzt von Berlin.
-> 이제 베를린 이야기를 할게요.
+**REUSS:** Lindner, so, so. Das ist nicht der Name, den ich suche. Gut, dass Sie sitzen. Ich erzähle jetzt von Berlin.
+> 린트너라, 그렇군요. 내가 찾는 이름이 아니에요. 앉아 계셔서 다행이에요. 이제 베를린 이야기를 할게요.
 
 ## Szene 4 — Die Reise nach Berlin · 베를린 이야기
 
-**REUSS:** Frühjahr fünfundfünfzig. Ich war einundzwanzig.
-> 오십오 년 봄, 스물한 살이었어요.
-
-**REUSS:** Der Pater schickte mich nach Westberlin.
-> 신부가 서베를린으로 보냈어요.
+**REUSS:** Frühjahr fünfundfünfzig. Ich war einundzwanzig. Der Pater schickte mich nach Westberlin.
+> 오십오 년 봄, 스물한 살이었어요. 신부가 서베를린으로 보냈어요.
 
 **HANNA:** Und dann?
 > 그다음엔요?
@@ -341,14 +293,8 @@
 **HANNA:** Wie sah er denn aus? Ich brauche nur ein Bild.
 > 그는 어떻게 생겼나요? 그림이 필요할 뿐이에요.
 
-**REUSS:** Schmal, dunkelhaarig, im zu großen Mantel.
-> 마르고 검은 머리, 헐렁한 외투였어요.
-
-**REUSS:** Ein Muttermal am Kinn hatte er auch.
-> 턱에 점도 있었어요.
-
-**REUSS:** Beim Reden sah er immer zur Tür.
-> 말하며 늘 문을 봤어요.
+**REUSS:** Schmal, dunkelhaarig, im zu großen Mantel. Ein Muttermal am Kinn hatte er auch. Beim Reden sah er immer zur Tür.
+> 마르고 검은 머리, 헐렁한 외투였어요. 턱에 점도 있었어요. 말하며 늘 문을 봤어요.
 
 **HANNA:** Nannte er seinen Namen, oder haben Sie ihn irgendwo gelesen?
 > 이름을 말했나요, 어디선가 읽으셨나요?
@@ -369,10 +315,10 @@
 > 젊은 남자는 아내가 아이를 가졌다고 속삭였죠.
 
 **HANNA:** Wer war der Herr? Staatssicherheit?
-> 그 신사는 누구죠? 국가안전부요?
+> 그 신사는 누구죠? 슈타지요?
 
 **REUSS:** Keine Ahnung. Bezahlt oder bedroht, das weiß ich nicht.
-> 몰라요. 돈을 줬는지 협박했는지는 몰라요.
+> 몰라요. 돈을 줬는지 협박했는지는요.
 
 ## Szene 5 — Der Name · 이름
 
@@ -391,8 +337,8 @@
 **REUSS:** Er zeichnete alles mit «K.-H. W.», mit Schnörkel.
 > 서류마다 «K.-H. W.»와 장식 선으로 서명했어요.
 
-**REUSS:** Das sahen Sie ja gestern.
-> 어제 보셨잖아요.
+**REUSS:** Die Buchstaben kennen Sie wohl schon.
+> 그 머리글자는 이미 아시겠지요.
 
 **HANNA:** Also der Name meines Großvaters.
 > 그러니까 외할아버지의 이름이군요.
@@ -424,7 +370,7 @@
 **HANNA:** Ich zähle bis zehn. Hilft meistens.
 > 열까지 세요. 대개 도움이 돼요.
 
-**REUSS:** Bei mir hilft es halt nicht.
+**REUSS:** Bei mir hilft es nicht.
 > 나한테는 도움이 안 돼요.
 
 **HANNA:** Arbeitete Wendt eigentlich freiwillig?
@@ -433,11 +379,8 @@
 **HANNA:** Ich will ihn nicht entlasten, nur die Tatsache sauber halten.
 > 변호하려는 게 아니라 사실을 깨끗이 두려는 거예요.
 
-**REUSS:** Das weiß ich nicht, und ich erfinde nichts.
-> 몰라요, 지어내진 않아요.
-
-**REUSS:** Einmal sagte er: für mein Kind.
-> 한번은 아이를 위해서라고 했어요.
+**REUSS:** Das weiß ich nicht, und ich erfinde nichts. Einmal sagte er: für mein Kind.
+> 몰라요, 지어내진 않아요. 한번은 아이를 위해서라고 했어요.
 
 **REUSS:** Ein anderes Mal: man habe ihn dazu gebracht.
 > 다른 땐 그렇게 만들었다고요.
@@ -445,11 +388,8 @@
 **REUSS:** Beides kann wahr sein.
 > 둘 다 사실일 수 있어요.
 
-**HANNA:** Dass Sie nichts erfinden, ist mir wichtig.
-> 지어내지 않으시는 게 중요해요.
-
-**HANNA:** Sagen Sie nur, was Sie gehört haben.
-> 들으신 것만 말씀해 주세요.
+**HANNA:** Dass Sie nichts erfinden, ist mir wichtig. Sagen Sie nur, was Sie gehört haben.
+> 지어내지 않으시는 게 중요해요. 들으신 것만 말씀해 주세요.
 
 **REUSS:** Nur diese zwei Sätze. Er sah an mir vorbei, als spräche er mit jemand anderem.
 > 이 두 문장뿐이에요. 나를 지나쳐 남에게 말하듯 했어요.
@@ -501,17 +441,14 @@
 **SCHWESTER:** In einer Viertelstunde sehe ich nach Ihnen. Und die Tabletten, Herr Reuss!
 > 십오 분 뒤에 들를게요. 그리고 알약요, 로이스 씨!
 
-**REUSS:** Natürlich, ich bin ja folgsam.
-> 물론이죠, 난 순해요.
-
-**REUSS:** Nur beim Pater war ich es einmal zu sehr.
-> 신부에게만 한 번 너무 그랬죠.
+**REUSS:** Natürlich, ich bin ja folgsam. Nur beim Pater war ich es einmal zu sehr.
+> 물론이죠, 난 순해요. 신부에게만 한 번 너무 그랬죠.
 
 **HANNA:** Ihre Offenheit ist nicht selbstverständlich.
 > 솔직함은 당연한 게 아니에요.
 
-**REUSS:** Der Anwalt aus Mailand riet mir genau das, mit schönem Briefkopf.
-> 밀라노 변호사가 바로 그걸 권했어요, 멋진 편지지로요.
+**REUSS:** Der Anwalt aus Mailand riet mir das Gegenteil, mit schönem Briefkopf.
+> 밀라노 변호사는 반대로 권했어요, 멋진 편지지로요.
 
 **REUSS:** Aber Sie haben nicht gelockt, sondern gewartet. Dem vertraut man.
 > 하지만 당신은 꾀지 않고 기다렸죠. 그런 사람은 믿게 돼요.
@@ -563,16 +500,16 @@
 **REUSS:** In Berlin-Mitte traf ich dreimal einen jungen Mann, der sich Karl-Heinz Wendt nannte.
 > 베를린 미테에서 카를하인츠 벤트라는 젊은 남자를 세 번 만났어요.
 
-**REUSS:** Er gab mir eben die Sterbeurkunden aus dem Register.
+**REUSS:** Er gab mir die Sterbeurkunden aus dem Register.
 > 그는 등록부의 사망 증명서를 줬어요.
 
 **HANNA:** Wurden Sie denn bedroht oder bezahlt? Bitte antworten Sie, wie es war.
 > 협박당했나요, 보수를 받았나요? 있었던 그대로 답해 주세요.
 
-**REUSS:** Ich war jung und habe mich halt benutzen lassen. Das gehört mit in die Aussage.
+**REUSS:** Ich war jung und habe mich benutzen lassen. Das gehört mit in die Aussage.
 > 나는 젊었고 그냥 이용당했어요. 그것도 진술에 들어가야 해요.
 
-**REUSS:** Bedroht wurde ich nicht, ich wurde eben bezahlt: mit Essen, Bett und Zugehörigkeit.
+**REUSS:** Bedroht wurde ich nicht, ich wurde bezahlt: mit Essen, Bett und Zugehörigkeit.
 > 협박은 없었고 음식, 잠자리, 소속감으로 보수를 받았어요.
 
 **HANNA:** Ich halte fest: nicht bedroht, sondern entlohnt. Und die Urkunden?
@@ -587,8 +524,8 @@
 **HANNA:** Und für wen wurden diese Namen denn verwendet?
 > 그럼 그 이름들은 누구에게 쓰였나요?
 
-**REUSS:** Keinen, ehrlich gesagt. Ich sah Gesichter, hörte aber keine Namen.
-> 정말 하나도요. 얼굴은 봤지만 이름은 못 들었어요.
+**REUSS:** Für niemanden, den ich kannte, ehrlich gesagt. Ich sah Gesichter, hörte aber keine Namen.
+> 내가 아는 사람은 한 명도 없어요, 솔직히. 얼굴은 봤지만 이름은 못 들었어요.
 
 **HANNA:** Nur zur Klarstellung für das Protokoll: Sie konnten also nie einen Namen einer ausgereisten Person zuordnen?
 > 조서를 위한 확인입니다. 그러니까 출국한 사람과 이름을 연결해 본 적이 없으시죠?
@@ -619,7 +556,7 @@
 **MARCHETTI:** Ich wollte nicht stören. Wie geht es dir?
 > 방해하기 싫었어. 어때?
 
-**HANNA:** Ich weiß es noch nicht. Ich habe halt eine Aussage und einen Namen.
+**HANNA:** Ich weiß es noch nicht. Ich habe eine Aussage und einen Namen.
 > 아직 모르겠어. 진술 하나와 이름 하나가 있을 뿐이야.
 
 **HANNA:** Beides ist wahr, aber nicht in derselben Spalte.
@@ -637,14 +574,11 @@
 **HANNA:** Von einem Foto meiner Mutter. Sie sitzt als Kind auf dem Schoß eines Mannes.
 > 어머니 사진에서. 어머니가 아이로 한 남자의 무릎에 앉아 있어.
 
-**HANNA:** Sein Gesicht ist abgeschnitten. Ich habe das nie verstanden.
-> 얼굴은 잘려 있어. 한 번도 이해 못 했어.
+**HANNA:** Sein Gesicht ist oben abgeschnitten, nur Kinn und Mund sind zu sehen. Ich habe das nie verstanden.
+> 얼굴은 위쪽이 잘려서 턱과 입만 보여. 한 번도 이해 못 했어.
 
-**MARCHETTI:** Dann schreib es eben in zwei Spalten.
-> 그럼 그냥 두 칸으로 써.
-
-**MARCHETTI:** Hier, Wasser und ein Schokoriegel. Zehn Tage alt, aber verschlossen.
-> 여기, 물이랑 초코바. 열흘 지났지만 밀봉이야.
+**MARCHETTI:** Dann schreib es eben in zwei Spalten. Hier, Wasser und ein Schokoriegel. Zehn Tage alt, aber verschlossen.
+> 그럼 그냥 두 칸으로 써. 여기, 물이랑 초코바. 열흘 지났지만 밀봉이야.
 
 **HANNA:** Zehn Tage alt, aber verschlossen. Genau so fühle ich mich.
 > 열흘 지났지만 밀봉이라. 딱 내 기분이야.
@@ -659,46 +593,46 @@
 > 그럼, 아래서 차 마시고 있을게. 한 마디면 돼.
 
 **YUSUF:** Hanna, da bist du ja! Wie war es?
-> 한나, 왔구나! 어땠어?
+> 한나, 왔네요! 어땠어요?
 
 **YUSUF:** Übrigens, Ines hat sich schon gemeldet. Das Findbuch lag zufällig auf ihrem Tisch.
-> 그건 그렇고 이네스가 벌써 연락했어. 탐색 목록이 마침 책상에 있었대.
+> 그건 그렇고 이네스가 벌써 연락했어요. 탐색 목록이 마침 책상에 있었대요.
 
 **HANNA:** Sag es mir so, wie du es verstanden hast. Karl-Heinz Wendt, stimmt's?
 > 이해한 그대로 말해 줘. 카를하인츠 벤트, 맞지?
 
 **YUSUF:** Ja. Geboren neunzehnhundertdreißig, von einundfünfzig bis einundsechzig im Standesamt Berlin-Mitte beschäftigt.
-> 응. 1930년생이고 51년부터 61년까지 베를린 미테 호적청에서 근무했어.
+> 네. 1930년생이고 51년부터 61년까지 베를린 미테 호적청에서 근무했어요.
 
 **YUSUF:** Seine Frau hieß Ingrid, die Tochter Renate, geboren im Februar sechsundfünfzig.
-> 아내는 잉그리트, 딸은 레나테, 56년 2월생이야.
+> 아내는 잉그리트, 딸은 레나테, 56년 2월생이에요.
 
-**HANNA:** Das passt also zu Reuss.
-> 그러니 로이스 씨 말과 맞네.
+**HANNA:** Renate. Das passt also zu Reuss.
+> 레나테라. 그러니 로이스 씨 말과 맞네.
 
 **YUSUF:** Es tut mir leid, Hanna. Im August einundsechzig kam Wendt nicht mehr zur Arbeit.
-> 유감이야, 한나. 61년 8월부터 벤트는 출근하지 않았어.
+> 유감이에요, 한나. 61년 8월부터 벤트는 출근하지 않았어요.
 
 **YUSUF:** In den Akten steht «Verbleib ungeklärt». Die Notiz dazu ist geschwärzt.
-> 기록엔 «행방 불명확»이라 있어. 메모는 검게 칠해져 있고.
+> 기록엔 «행방 불명확»이라 있어요. 메모는 검게 칠해져 있고요.
 
 **HANNA:** Geschwärzt. Natürlich. Da wollte jemand etwas schützen.
 > 검게 칠해졌다고. 당연하지. 누군가 뭔가 보호하려 한 거야.
 
 **YUSUF:** Ich habe die Scans vom Linienbuch mal durch die Texterkennung laufen lassen.
-> 선로 장부 스캔을 문자 인식으로 한번 돌려 봤어.
+> 선로 장부 스캔을 문자 인식으로 한번 돌려 봤어요.
 
 **YUSUF:** Ganz unten steht ja nur ein Buchstabe.
-> 맨 아래엔 글자 하나뿐이야.
+> 맨 아래엔 글자 하나뿐이에요.
 
 **HANNA:** Welcher denn?
 > 어떤 글자인데?
 
 **YUSUF:** Ein R mit Punkt, in der Handschrift von K.-H. W.
-> 점 찍힌 R이야, K.-H. W.의 필체로.
+> 점 찍힌 R이에요, K.-H. W.의 필체로요.
 
 **YUSUF:** Das kann eigentlich alles bedeuten. Ich will dir keine Angst machen.
-> 사실 뭐든 뜻할 수 있어. 겁주고 싶진 않아.
+> 사실 뭐든 뜻할 수 있어요. 겁주고 싶진 않아요.
 
 ## Szene 9 — Der letzte Eintrag · 마지막 줄
 
@@ -709,19 +643,16 @@
 > 유수프, 어머니께 전화해 봐야 해. 베를린까지 기다릴 수 없어.
 
 **YUSUF:** Dann mach das, aber ruhig, ohne zu beschuldigen, ja?
-> 그럼 해, 하지만 차분하게, 비난 없이, 알았지?
+> 그럼 해요, 하지만 차분하게, 비난 없이, 알았죠?
 
 **HANNA:** Hallo, Mama, ich bin's, Hanna. Ich wollte eben nur hören, wie es dir geht.
 > 엄마, 나 한나야. 그냥 잘 지내는지 듣고 싶었어.
 
-**HANNA:** Mama, ich versuche es noch mal. Ich habe etwas über Opa erfahren, über deinen Vater.
-> 엄마, 다시 해 볼게. 외할아버지, 엄마 아버지에 대해 알게 된 게 있어.
+**HANNA:** Mama, ich versuche es noch mal. Ich habe etwas über Opa erfahren, über deinen Vater. Du sollst es von mir hören, nicht von einer Akte. Ruf zurück, egal wie spät.
+> 엄마, 다시 해 볼게. 외할아버지, 엄마 아버지에 대해 알게 된 게 있어. 서류 말고 나에게서 듣게 하고 싶어. 얼마나 늦든 전화해 줘.
 
-**HANNA:** Du sollst es von mir hören, nicht von einer Akte. Ruf zurück, egal wie spät.
-> 서류 말고 나에게서 듣게 하고 싶어. 얼마나 늦든 전화해 줘.
-
-**MARCHETTI:** Ich habe dich gehört, ich stand ja im Flur. Sie ging nicht ran?
-> 들었어, 복도에 있었잖아. 안 받으셔?
+**MARCHETTI:** Ich habe dich gehört, ich kam gerade die Treppe hoch. Sie ging nicht ran?
+> 들었어, 마침 계단을 올라오는 길이었어. 안 받으셔?
 
 **HANNA:** Nein, der Anrufbeantworter springt an. Sonst geht sie immer ran, das ist merkwürdig.
 > 아니, 자동응답기가 켜져. 보통은 받으시는데, 이상해.
@@ -741,11 +672,8 @@
 **HANNA:** Nein. Ich weiß eben nicht, ob ein Name oder ein Buchstabe hineingehört.
 > 아니. 이름이 들어갈지 글자가 들어갈지 모르겠거든.
 
-**MARCHETTI:** Dann lass sie halt leer, bis du mit deiner Mutter gesprochen hast.
-> 그럼 어머니와 얘기할 때까지 그냥 비워 둬.
-
-**MARCHETTI:** Eine Zeile, die bewusst offen bleibt, ist auch eine Aussage.
-> 일부러 열어 둔 줄도 하나의 진술이야.
+**MARCHETTI:** Dann lass sie halt leer, bis du mit deiner Mutter gesprochen hast. Eine Zeile, die bewusst offen bleibt, ist auch eine Aussage.
+> 그럼 어머니와 얘기할 때까지 그냥 비워 둬. 일부러 열어 둔 줄도 하나의 진술이야.
 
 **HANNA:** Ich habe ehrlich Angst, sie falsch zu füllen. Schreibe ich, was ich weiß, schreibe ich meine Familie in den Bericht.
 > 솔직히 틀리게 채울까 봐 무서워. 아는 걸 쓰면 가족을 보고서에 적는 거야.
@@ -757,10 +685,10 @@
 > 이해해. 아버지가 그랬어, 깨끗이 일한 사람은 나중에 숨을 필요 없다고.
 
 **MARCHETTI:** Du hast die Aussage ja mit allen Zweifeln aufgezeichnet. Mehr kann keiner verlangen.
-> 넌 모든 의심까지 진술을 기록했잖아. 그 이상은 아무도 요구 못 해.
+> 넌 모든 의심까지 담아 진술을 기록했잖아. 그 이상은 아무도 요구 못 해.
 
-**HANNA:** Deine Tante klingt weise. Gehen wir zu Herrn Reuss, ich will mich verabschieden.
-> 이모님 현명하시네. 로이스 씨께 가자, 작별 인사를 하고 싶어.
+**HANNA:** Dein Vater klingt weise. Gehen wir zu Herrn Reuss, ich will mich verabschieden.
+> 아버님 현명하시네. 로이스 씨께 가자, 작별 인사를 하고 싶어.
 
 **REUSS:** Sie wollen schon gehen, Frau Becker? Dann sage ich, was ich meiner Frau gesagt hätte.
 > 벌써 가시려고요, 베커 씨? 그럼 아내에게 했을 말을 해 줄게요.

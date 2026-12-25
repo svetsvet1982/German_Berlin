@@ -59,7 +59,7 @@
 **HANNA:** Ja, doch, da ist noch mehr.
 > 네, 사실 더 있어요.
 
-**HANNA:** Ja. Ich habe gestern ein Haar zwischen Tür und Rahmen gelegt. Heute Morgen war es weg.
+**HANNA:** Ich habe gestern ein Haar zwischen Tür und Rahmen gelegt. Heute Morgen war es weg.
 > 네. 어제 문과 문틀 사이에 머리카락을 끼워 놨는데 오늘 아침엔 없었어요.
 
 **LUKAS:** Gut. Und dann?
@@ -89,9 +89,6 @@
 **LUKAS:** Richtig, das habe ich im Kopf. Wer steckt Ihrer Meinung nach dahinter?
 > 맞습니다, 염두에 두고 있어요. 누가 뒤에 있다고 보세요?
 
-**HANNA:** Eben. Darum die Vorsicht.
-> 그래서 조심하는 거예요.
-
 **HANNA:** Ein privater Sicherheitsdienst aus Rehms Umfeld, vielleicht. Oder eine Vorsichtsmaßnahme des Hotels oder eines Amtes.
 > 렘 주변이 고용한 민간 경비일 수도 있고, 호텔이나 관청의 예방 조치일 수도 있어요.
 
@@ -101,8 +98,8 @@
 **HANNA:** Na ja, Vorsicht schadet nie.
 > 뭐, 조심해서 나쁠 건 없죠.
 
-**LUKAS:** Sie kommen in eine unserer Wohnungen im Diplomatenviertel. Können Sie in zwei Stunden unauffällig auschecken?
-> 외교 구역의 저희 거처로 가시게 됩니다. 두 시간 안에 눈에 띄지 않게 체크아웃할 수 있나요?
+**LUKAS:** Sie kommen in eine unserer Wohnungen im Diplomatenviertel. Können Sie bis elf Uhr unauffällig auschecken?
+> 외교 구역의 저희 거처로 가시게 됩니다. 11시까지 눈에 띄지 않게 체크아웃할 수 있나요?
 
 **HANNA:** Klar. Ich habe sowieso eine Ausrede, die Klimaanlage ist laut.
 > 그럼요. 어차피 구실이 있어요, 에어컨이 시끄럽거든요.
@@ -163,11 +160,8 @@
 **REHM:** Gut, gut, ich frage nicht weiter. Gib mir aber deine neue Adresse.
 > 좋아, 더 안 물어볼게. 그래도 새 주소는 알려 줘.
 
-**HANNA:** Danke, das ist nett.
-> 고마워요, 친절하시네요.
-
-**HANNA:** Nett, aber den Kaffee hole ich mir lieber selbst. Die Adresse gebe ich Herrn Kessler.
-> 친절하시지만 커피는 제가 직접 살게요. 주소는 케슬러 씨께 드릴게요.
+**HANNA:** Das ist nett, Herr Rehm, aber die Adresse gebe ich Herrn Kessler.
+> 친절하시네요, 렘 씨. 하지만 주소는 케슬러 씨께 드릴게요.
 
 **KESSLER:** Eine vernünftige Lösung. Schicken Sie mir Straße und Hausnummer per Nachricht.
 > 합리적입니다. 도로명과 번지를 메시지로 보내 주세요.
@@ -190,14 +184,14 @@
 **KESSLER:** Na ja, Hauptsache pünktlich.
 > 뭐, 제시간에만 오세요.
 
-**KESSLER:** Gehen Sie die Uhrzeiten für heute Nachmittag bitte noch einmal durch.
-> 오늘 오후 시간표를 한 번 더 확인해 주세요.
+**KESSLER:** Gehen Sie die Uhrzeiten für morgen bitte noch einmal durch.
+> 내일 시간표를 한 번 더 확인해 주세요.
 
-**KESSLER:** Der Wagen zum Amt fährt um 14 Uhr ab. Ich möchte, dass wir vollzählig sind.
-> 조달청행 차는 14시에 출발합니다. 전원이 모이길 바랍니다.
+**KESSLER:** Der Wagen zum Flughafen fährt morgen um zwölf Uhr ab. Ich möchte, dass wir vollzählig sind.
+> 공항행 차는 내일 12시에 출발합니다. 전원이 모이길 바랍니다.
 
-**HANNA:** Ich bin zehn Minuten vorher in der Lobby. Kommt etwas dazwischen, schreibe ich sofort.
-> 10분 전에 로비에 있을게요. 무슨 일 생기면 바로 연락드릴게요.
+**HANNA:** Ich komme direkt zum Flughafen und bin pünktlich dort. Kommt etwas dazwischen, schreibe ich sofort.
+> 저는 공항으로 바로 가서 제시간에 도착할게요. 무슨 일 생기면 바로 연락드릴게요.
 
 **REHM:** Ach, ich glaube dir sogar, und das ist bei mir selten.
 > 아, 난 네 말을 믿어, 내겐 드문 일이지.
@@ -228,8 +222,8 @@
 **HANNA:** Alles klar, das merke ich mir.
 > 알겠어요, 기억할게요.
 
-**HANNA:** Verstanden. Was sind die wichtigsten Regeln?
-> 알겠어요. 가장 중요한 규칙은 뭔가요?
+**HANNA:** Gut. Was sind die wichtigsten Regeln?
+> 좋아요. 가장 중요한 규칙은 뭔가요?
 
 **LUKAS:** Erstens: Tagsüber bleiben die Fenster zu. Die Vorhänge ziehen Sie vor der Dunkelheit zu.
 > 첫째, 낮에는 창문을 닫아 두고 어두워지기 전에 커튼을 칩니다.
@@ -291,8 +285,8 @@
 **HANNA:** Und die fünfte Regel?
 > 다섯 번째 규칙은요?
 
-**LUKAS:** Die Abfallentsorgung. Papier und Notizen kommen in den Reißwolf im Arbeitszimmer.
-> 쓰레기 처리입니다. 종이와 메모는 서재의 파쇄기에 넣으세요.
+**LUKAS:** Die Abfallentsorgung. Müll kommt nie vor die Tür. Papier und Notizen kommen in den Reißwolf im Arbeitszimmer.
+> 쓰레기 처리입니다. 쓰레기는 절대 문 밖에 내놓지 않습니다. 종이와 메모는 서재의 파쇄기에 넣으세요.
 
 **HANNA:** Ach, der Müll. Na ja.
 > 아, 쓰레기요. 글쎄요.
@@ -350,8 +344,8 @@
 **HANNA:** Prima, dann ist alles da.
 > 좋네요, 다 있군요.
 
-**HANNA:** Nein, Tomaten sind in Ordnung. Und die Bettwäsche? Liegt sie im Schlafzimmerschrank?
-> 아니요, 토마토 괜찮아요. 침구는 침실 옷장에 있나요?
+**HANNA:** Und die Bettwäsche? Liegt sie im Schlafzimmerschrank?
+> 침구는 침실 옷장에 있나요?
 
 **LUKAS:** Ja, im obersten Fach. Ein zweiter Schlüssel hängt hinter dem Spiegel im Flur.
 > 네, 맨 위 칸에요. 두 번째 열쇠는 복도 거울 뒤에 걸려 있습니다.
@@ -359,8 +353,8 @@
 **HANNA:** Alles klar, danke.
 > 알겠어요, 고마워요.
 
-**HANNA:** Alles klar. Ich lege mich kurz hin, bevor um zwanzig Uhr die erste Verbindung ansteht.
-> 알겠어요. 저녁 8시 첫 연락 전에 잠깐 눕고 싶어요.
+**HANNA:** Dann lege ich mich kurz hin, bevor um zwanzig Uhr die erste Verbindung ansteht.
+> 그럼 저녁 8시 첫 연락 전에 잠깐 눕고 싶어요.
 
 **HANNA:** Könnten Sie mir das Schlafzimmerfenster zeigen?
 > 침실 창문을 보여 주시겠어요?
@@ -389,14 +383,11 @@
 **LUKAS:** Eine Sache noch: Hören Sie nachts ein Geräusch, bleiben Sie im Raum.
 > 한 가지 더. 밤에 소리가 들리면 방 안에 계세요.
 
-**HANNA:** Ja, bitte, sagen Sie.
-> 네, 말씀하세요.
-
 **HANNA:** Gut, dass Sie das sagen. Ich habe einen leichten Schlaf.
 > 말씀해 주셔서 다행이에요. 제가 잠귀가 밝거든요.
 
-**LUKAS:** Eben. Ich fahre jetzt und melde mich um zwanzig Uhr.
-> 그렇죠. 이제 가겠습니다, 저녁 8시에 연락드릴게요.
+**LUKAS:** Gut. Ich fahre jetzt und melde mich um zwanzig Uhr.
+> 좋습니다. 이제 가겠습니다, 저녁 8시에 연락드릴게요.
 
 ## Szene 5 — Arbeitszimmer, Videokonferenz · 안전가옥 서재, 저녁 8시 화상 통화
 
@@ -442,32 +433,20 @@
 **HANNA:** Ja, das Kürzel ahallmann steht für den Stiftungsanwalt aus der Kanzlei des Notars.
 > 맞아요, ahallmann은 공증인 로펌의 재단 담당 변호사예요.
 
-**KONRAD:** Hallmann, ach ja. Und weiter?
-> 할만, 아 그래. 그리고?
+**KONRAD:** Hallmann, ach ja. Beunruhigend, aber bleiben wir genau. Ein Kürzel ist kein Beweis, dass er den Text selbst geschrieben hat.
+> 할만, 아 그래. 불안하지만 정확하게 가자. 약칭이 그가 직접 썼다는 증거는 아니야.
 
-**KONRAD:** Beunruhigend, aber bleiben wir genau. Ein Kürzel ist kein Beweis, dass er den Text selbst geschrieben hat.
-> 불안하지만 정확하게 가자. 약칭이 그가 직접 썼다는 증거는 아니야.
-
-**HANNA:** Klar, das sehe ich auch.
-> 맞아요, 저도 그렇게 봐요.
-
-**HANNA:** Ist mir bewusst. In meinem Vermerk steht es als Indiz, nicht als Tatsache.
-> 알아요. 제 메모에는 사실이 아니라 정황으로 적었어요.
+**HANNA:** Klar, das sehe ich auch. In meinem Vermerk steht es als Indiz, nicht als Tatsache.
+> 맞아요, 저도 그렇게 봐요. 제 메모에는 사실이 아니라 정황으로 적었어요.
 
 **KONRAD:** Sauber gearbeitet. Trotzdem ein Rat: Fass die Anwälte in München vorerst nicht an.
 > 깔끔하게 일했구나. 그래도 조언하마. 당분간 뮌헨 변호사들은 건드리지 마.
 
-**HANNA:** Danke, das ist mir wichtig.
-> 고마워요, 제겐 중요해요.
+**HANNA:** Verstehe ich, danke. Judith muss ohnehin zuerst sagen, ob wir das Material verwenden dürfen.
+> 이해해요, 고마워요. 어차피 유디트가 먼저 자료를 써도 되는지 말해 줘야 해요.
 
-**HANNA:** Verstehe ich. Judith muss ohnehin zuerst sagen, ob wir das Material verwenden dürfen.
-> 이해해요. 어차피 주디트가 먼저 자료를 써도 되는지 말해 줘야 해요.
-
-**KONRAD:** Eben, erst Judith.
-> 그래, 먼저 주디트지.
-
-**KONRAD:** Genau. Jetzt zu dir: Du hast zwei Möglichkeiten.
-> 맞아. 이제 네 얘기야. 선택지는 둘이다.
+**KONRAD:** Eben, erst Judith. Jetzt zu dir: Du hast zwei Möglichkeiten.
+> 그래, 먼저 유디트지. 이제 네 얘기야. 선택지는 둘이다.
 
 **KONRAD:** Entweder du brichst ab und fliegst morgen heim, oder du folgst Rehms Spur nach Ankara.
 > 임무를 중단하고 내일 귀국하든지, 렘의 흔적을 따라 앙카라로 가든지.
@@ -478,11 +457,8 @@
 **HANNA:** Ich möchte nach Ankara, aber nur mit einer klaren Sicherheitsabsprache.
 > 앙카라로 가고 싶지만 분명한 안전 협의가 있어야 해요.
 
-**KONRAD:** Gut, dann besprechen wir Details.
-> 좋아, 그럼 세부를 정하자.
-
-**KONRAD:** Dann machen wir es so: Lukas begleitet dich bis zum Flughafen.
-> 그럼 이렇게 하자. 루카스가 공항까지 동행한다.
+**KONRAD:** Gut, dann machen wir es so: Lukas begleitet dich bis zum Flughafen.
+> 좋아, 그럼 이렇게 하자. 루카스가 공항까지 동행한다.
 
 **HANNA:** Gut, das klingt sicher.
 > 좋아요, 안전하게 들려요.
@@ -493,11 +469,8 @@
 **HANNA:** Einverstanden. Und meine Tarnung? Rehm hat mich gestern angesprochen, als ich ihn telefonieren hörte.
 > 동의해요. 제 위장은요? 어제 렘의 통화를 들었을 때 그가 말을 걸었어요.
 
-**KONRAD:** Ach ja, die Tarnung.
-> 아 그래, 위장 말이지.
-
-**KONRAD:** Bleib bei Johanna Lehner, sie hat sich bewährt. Sei weiter ein bisschen langweilig und gründlich.
-> 요한나 레너로 계속 가. 잘 통했으니까. 계속 약간 지루하고 꼼꼼하게 있어라.
+**KONRAD:** Ach ja, die Tarnung. Bleib bei Johanna Lehner, sie hat sich bewährt. Sei weiter ein bisschen langweilig und gründlich.
+> 아 그래, 위장 말이지. 요한나 레너로 계속 가. 잘 통했으니까. 계속 약간 지루하고 꼼꼼한 사람으로 있어.
 
 **HANNA:** Na ja, langweilig kann ich.
 > 뭐, 지루한 건 자신 있어요.
@@ -508,7 +481,7 @@
 **KONRAD:** Das sagt sich so leicht. Aber merk dir eines: Fühlst du dich in Ankara unsicher, brich ab.
 > 말은 쉽지. 그래도 하나만 기억해라. 앙카라에서 불안하면 중단해라.
 
-**HANNA:** Doch, ich verspreche es.
+**HANNA:** Ja, ich verspreche es.
 > 네, 약속할게요.
 
 **KONRAD:** Gut. Und iss etwas Ordentliches, nicht nur Tee und Datteln. Gute Nacht, Hanna.
@@ -519,14 +492,14 @@
 **FAISAL:** Frau Lehner, hier spricht Faisal Al-Rashidi. Verzeihen Sie den Anruf auf dieser Nummer.
 > 레너 씨, 파이살 알라시디입니다. 이 번호로 전화드려 죄송합니다.
 
-**FAISAL:** Ihre Hotelrezeption sagte, Sie seien umgezogen. Ich habe Ihre Nachricht mit der Nummer erhalten.
+**FAISAL:** Die Hotelrezeption sagte, Sie seien umgezogen. Ich habe Ihre Nachricht mit der Nummer erhalten.
 > 호텔 프런트에서 이사하셨다더군요. 보내 주신 메시지의 번호로 연락드렸습니다.
 
 **HANNA:** Guten Morgen, Herr Al-Rashidi. Sie müssen sich nicht entschuldigen.
 > 좋은 아침입니다, 알라시디 씨. 사과하실 필요 없어요.
 
-**FAISAL:** Danke, gut. Mein Bericht ist fertig.
-> 감사합니다, 잘 지냅니다. 보고서를 마쳤습니다.
+**FAISAL:** Das ist freundlich. Mein Bericht ist fertig.
+> 친절하시군요. 보고서를 마쳤습니다.
 
 **HANNA:** Ach, schon fertig? Sehr gut.
 > 아, 벌써요? 잘됐네요.
@@ -540,26 +513,20 @@
 **FAISAL:** Sachlich. Ich beschreibe, was fehlt, was sich widerspricht und welche Fragen offen blieben.
 > 사실에 입각해서요. 무엇이 빠졌고 무엇이 모순되고 어떤 질문이 답이 없는지 씁니다.
 
-**HANNA:** Klar, das ist professionell.
-> 그렇죠, 전문적이에요.
-
-**HANNA:** Das ist die klügste Form. Haben Sie inzwischen etwas beobachtet, das Sie beunruhigt?
-> 가장 현명한 방식이에요. 그동안 불안한 걸 관찰하셨나요?
+**HANNA:** Klar, das ist professionell, die klügste Form. Haben Sie inzwischen etwas beobachtet, das Sie beunruhigt?
+> 그렇죠, 전문적이고 가장 현명한 방식이에요. 그동안 불안한 걸 관찰하셨나요?
 
 **FAISAL:** Ja. Ein Kollege vom Sicherheitsdienst des Amtes sagt, jemand habe nach den deutschen Gästen gefragt.
 > 네. 청 보안 부서 동료가 누군가 독일 손님들에 대해 물었다고 합니다.
 
-**HANNA:** Ach, wirklich? Wer denn?
-> 아, 정말요? 누구요?
-
-**HANNA:** Danke für Ihre Offenheit. Wissen Sie, wann und wie die Anfrage kam?
-> 솔직하게 말씀해 주셔서 감사합니다. 문의가 언제, 어떻게 왔는지 아시나요?
+**HANNA:** Ach, wirklich? Danke für Ihre Offenheit. Wissen Sie, wann und wie die Anfrage kam?
+> 아, 정말요? 솔직하게 말씀해 주셔서 감사합니다. 문의가 언제, 어떻게 왔는지 아시나요?
 
 **FAISAL:** Vorgestern Nachmittag, telefonisch, bei der Pforte.
 > 그저께 오후에 수위실로 전화로요.
 
-**HANNA:** Aha. Und was wollte er?
-> 그렇군요. 뭘 원했죠?
+**HANNA:** Aha. Und was wollte die Person?
+> 그렇군요. 그 사람이 뭘 원했죠?
 
 **FAISAL:** Die Person nannte sich Berater. Sie wollte wissen, in welchem Hotel die Delegation wohnt.
 > 자문가라고 하더군요. 대표단이 어느 호텔에 묵는지 알고 싶어 했습니다.
@@ -582,11 +549,8 @@
 **FAISAL:** Das werde ich. Die Unterlagen lasse ich in dreifacher Ausfertigung an verschiedenen Orten hinterlegen.
 > 그러겠습니다. 서류는 3부로 각기 다른 곳에 보관합니다.
 
-**HANNA:** Gut, das beruhigt mich.
-> 좋아요, 안심돼요.
-
-**HANNA:** Das beruhigt mich. Brauchen Sie mal einen deutschen Ansprechpartner, schreiben Sie bitte an die Adresse auf meiner Visitenkarte.
-> 안심이 되네요. 독일 쪽 연락 상대가 필요하시면 명함에 있는 주소로 써 주세요.
+**HANNA:** Gut, das beruhigt mich. Brauchen Sie mal einen deutschen Ansprechpartner, schreiben Sie bitte an die Adresse auf meiner Visitenkarte.
+> 좋아요, 안심이 되네요. 독일 쪽 연락 상대가 필요하시면 명함에 있는 주소로 써 주세요.
 
 **FAISAL:** Gern. Ich wünsche Ihnen eine gute Reise.
 > 알겠습니다. 즐거운 여행 되세요.
@@ -602,11 +566,8 @@
 **HANNA:** Nach Ankara. Ich habe nur diesen Koffer.
 > 앙카라로요. 이 캐리어 하나뿐이에요.
 
-**SCHALTER:** Gut, danke.
-> 네, 감사합니다.
-
-**SCHALTER:** Danke, der Koffer wiegt 19 Kilo. Gangplatz oder Fensterplatz?
-> 감사합니다, 캐리어는 19킬로입니다. 통로석이세요, 창가석이세요?
+**SCHALTER:** Gut, danke. Der Koffer wiegt 19 Kilo. Gangplatz oder Fensterplatz?
+> 네, 감사합니다. 캐리어는 19킬로입니다. 통로석이세요, 창가석이세요?
 
 **HANNA:** Einen Gangplatz bitte, falls noch einer frei ist. Ich stehe gern auf.
 > 남아 있다면 통로석으로 부탁드려요. 일어나는 걸 좋아해서요.
@@ -674,49 +635,46 @@
 **NACHBARIN:** Dürfen wir kurz die Bordkarten vergleichen?
 > 탑승권을 잠깐 비교해 봐도 될까요?
 
-**HANNA:** Natürlich. Bei mir steht 14C, bei Ihnen 14D? Dann sitzen wir nebeneinander.
-> 그럼요. 제 건 14C, 그쪽은 14D인가요? 그럼 나란히 앉네요.
+**HANNA:** Natürlich. Bei mir steht 14C, bei Ihnen 14A? Dann sitzen wir in derselben Reihe.
+> 그럼요. 제 건 14C, 그쪽은 14A인가요? 그럼 같은 열에 앉네요.
 
 **NACHBARIN:** Stimmt, ich habe zu schnell gelesen. Wenn Sie am Fenster sitzen möchten, tausche ich gern.
 > 맞네요, 너무 빨리 읽었어요. 창가가 좋으시면 기꺼이 바꿔 드릴게요.
 
-**HANNA:** Ach, kein Problem.
-> 아, 괜찮아요.
+**HANNA:** Nett, aber ich sitze lieber am Gang. Bleiben wir bei unseren Plätzen.
+> 친절하시네요, 전 통로석이 편해요. 각자 자리 그대로 가죠.
 
-**HANNA:** Nett, aber ich sitze lieber am Gang. Wenn Sie wollen, tausche ich mit Ihnen auf 14A.
-> 친절하시네요, 전 통로석이 편해요. 원하시면 14A로 바꿔 드릴게요.
+**NACHBARIN:** Ach, wirklich? Das ist nett von Ihnen.
+> 어머, 정말요? 고마워요.
 
-**NACHBARIN:** Ach, wirklich? Das wäre toll.
-> 어머, 정말요? 그럼 좋죠.
-
-**NACHBARIN:** Das hilft mir sehr, danke. Ich gehe gleich zum Schalter und lasse die Plätze ändern.
-> 큰 도움이 돼요, 감사합니다. 바로 카운터에 가서 좌석을 바꿀게요.
+**NACHBARIN:** Danke fürs Vergleichen. Schönen Flug!
+> 같이 비교해 줘서 고마워요. 즐거운 비행 되세요!
 
 ## Szene 8 — Gate B 7, Warteraum · B7 게이트 대기 구역, 탑승 직전
 
 **YUSUF:** Hanna, kurze Meldung. Die Mitschrift deiner Aufzeichnungen aus dem Business Center ist gesichert.
-> 한나, 짧게 보고할게. 비즈니스 센터 기록 사본은 안전하게 저장했어.
+> 한나, 짧게 보고할게요. 비즈니스 센터 기록 사본은 안전하게 저장했어요.
 
 **HANNA:** Danke, Yusuf. Was sagt Judith zur Verwertbarkeit?
-> 고마워, 유수프. 주디트는 증거 사용 가능성에 대해 뭐래?
+> 고마워, 유수프. 유디트는 증거 사용 가능성에 대해 뭐래?
 
 **YUSUF:** Na ja, es ist kompliziert.
-> 음, 좀 복잡해.
+> 음, 좀 복잡해요.
 
 **YUSUF:** Es hängt davon ab, wie die Unterlagen rechtmäßig beschafft wurden.
-> 서류를 합법적으로 어떻게 입수했느냐에 달렸대.
+> 서류를 합법적으로 어떻게 입수했느냐에 달렸대요.
 
 **HANNA:** Ach so. Und wie lange?
 > 아, 그래. 얼마나 걸려?
 
 **YUSUF:** Sie prüft, ob deine offene Kopie als freiwillige Übergabe gilt. Das dauert ein paar Tage.
-> 네 공개 사본이 자발적 인도로 인정되는지 검토 중이야. 며칠 걸려.
+> 한나의 공개 사본이 자발적 인도로 인정되는지 검토 중이에요. 며칠 걸려요.
 
 **HANNA:** Und bis dahin rühren wir die Originale nicht an?
 > 그럼 그때까지 원본은 건드리지 않는 거지?
 
 **YUSUF:** Genau. Ich arbeite nur mit Kopien samt Prüfsumme.
-> 맞아. 체크섬이 붙은 사본으로만 작업해.
+> 맞아요. 체크섬이 붙은 사본으로만 작업해요.
 
 **HANNA:** Gut, so ist es sauber.
 > 좋아, 그래야 깔끔하지.
@@ -725,55 +683,49 @@
 > 그럼 증명 못 하는 건 증거가 아니라 단서로 다루자.
 
 **YUSUF:** So sehe ich es auch. Noch etwas: Der Mann mit der blauen Jacke hat das Hotel offenbar nicht verlassen.
-> 나도 그래. 하나 더. 파란 재킷의 남자는 호텔을 안 떠난 것 같아.
+> 저도 그래요. 하나 더요. 파란 재킷의 남자는 호텔을 안 떠난 것 같아요.
 
 **HANNA:** Ach, der ist noch da?
 > 아, 아직 거기 있어?
 
-**HANNA:** Gute Idee. Wir sollten wissen, ob er zu Rehm gehört.
-> 좋은 생각이야. 그가 렘 쪽 사람인지 알아야 해.
+**HANNA:** Dann sollten wir wissen, ob er zu Rehm gehört.
+> 그럼 그가 렘 쪽 사람인지 알아야 해.
 
-**YUSUF:** Das weiß er besser als wir. Ach ja, dein Handy hat eine Nachricht von Rehm bekommen.
-> 우리보다 잘 알아. 아, 네 휴대폰에 렘의 메시지가 왔어.
+**YUSUF:** Das weiß wohl nur Rehm. Ach ja, dein Handy hat eine Nachricht von Rehm bekommen.
+> 그건 렘만 알겠죠. 아, 한나 휴대폰에 렘의 메시지가 왔어요.
 
 **HANNA:** Moment, mein Handy ist doch im Flugmodus. Wie sieht dein Filter dann die Nachricht?
 > 잠깐, 내 휴대폰은 비행기 모드인데. 네 필터가 어떻게 메시지를 봐?
 
 **YUSUF:** Das ist das zweite Gerät, verbunden mit dem Mobilfunknetz am Flughafen.
-> 공항 이동통신망에 연결된 두 번째 기기야.
+> 공항 이동통신망에 연결된 두 번째 기기예요.
 
 **HANNA:** Ach so, das zweite Gerät.
 > 아, 두 번째 기기구나.
 
 **YUSUF:** Ich habe die Weiterleitung nur für Rehms Nachrichten eingerichtet. So übersehen wir nichts.
-> 렘의 메시지만 전달되게 설정했어. 그러면 놓치는 게 없지.
+> 렘의 메시지만 전달되게 설정했어요. 그러면 놓치는 게 없죠.
 
 **HANNA:** Ich sehe sie schon. Ein Terminplan für Ankara, von Mittwoch bis Freitag.
 > 나도 보여. 수요일부터 금요일까지의 앙카라 일정표야.
 
-**YUSUF:** Na, was steht drin?
-> 그래, 뭐라고 쓰여 있어?
-
-**YUSUF:** Und die letzte Zeile? Mein Filter zeigt nur, dass der Anhang eine Zeile mehr hat als der Text.
-> 마지막 줄은? 필터엔 첨부가 본문보다 한 줄 더 많다는 것만 보여.
+**YUSUF:** Na, was steht drin? Und die letzte Zeile? Mein Filter zeigt nur, dass der Anhang eine Zeile mehr hat als der Text.
+> 그래서 뭐라고 쓰여 있어요? 마지막 줄은요? 필터엔 첨부가 본문보다 한 줄 더 많다는 것만 보여요.
 
 **HANNA:** Da steht: Wolter wartet schon in Ankara, Frau Lehner, bitte unbedingt pünktlich sein.
 > 이렇게 적혀 있어. 볼터 씨가 이미 앙카라에서 기다리니 꼭 시간을 지켜 주세요, 레너 씨.
 
 **YUSUF:** Wolter? Wie der Name in der Stiftungsliste aus München? Das kann kein Zufall sein.
-> 볼터? 뮌헨 재단 명단에 있던 이름? 우연일 리 없어.
+> 볼터? 뮌헨 재단 명단에 있던 이름? 우연일 리 없어요.
 
-**HANNA:** Eben, genau das denke ich.
-> 바로 내 생각이야.
-
-**HANNA:** Glaube ich auch nicht. Rehm hat mich angelockt.
-> 나도 그렇게 생각해. 렘이 날 유인한 거야.
+**HANNA:** Eben, genau das denke ich. Rehm hat mich angelockt.
+> 바로 내 생각이야. 렘이 날 유인한 거야.
 
 **HANNA:** Ich frage mich, ob er weiß, dass ich ihn durchschaue, oder ob er mich wirklich für eine Beraterin hält, die seine Hilfe braucht.
 > 그가 내가 자기를 꿰뚫어 보는 걸 아는지, 아니면 정말 도움이 필요한 자문가로 아는지 궁금해.
 
 **YUSUF:** Das erfahren wir in Ankara. Sei vorsichtig, Hanna.
-> 앙카라에서 알게 되겠지. 조심해, 한나.
+> 앙카라에서 알게 되겠죠. 조심해요, 한나.
 
 **HANNA:** Klar, ich bin vorsichtig.
 > 그래, 조심할게.
@@ -843,4 +795,4 @@
 | Warum hat Hanna das Hotel gewechselt? | Weil sie beobachtet wird. | Sie glaubt, dass sie seit gestern Abend beobachtet wird. | 한나는 왜 호텔을 옮겼어요? / 감시당하고 있어서요. · 어제 저녁부터 감시당한다고 생각해서요. |
 
 ## 화 끝 한 줄 (Cliffhanger)
-Rehm이 보낸 앙카라 일정표의 맨 아래 손글씨 한 줄에는 "Wolter씨가 이미 기다리고 있다"고 적혀 있었다.
+Rehm이 보낸 앙카라 일정표의 맨 아래 한 줄에는 "Wolter씨가 이미 기다리고 있다"고 적혀 있었다.

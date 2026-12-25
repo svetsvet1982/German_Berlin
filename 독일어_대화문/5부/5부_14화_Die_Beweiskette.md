@@ -10,7 +10,7 @@
 
 ## 등장인물
 - **HANNA** — BND 요원. 증거 목록의 작성 책임자.
-- **JUDITH** — Judith Maier, 연방검찰/법무부 법률가. 증거능력과 절차를 점검한다.
+- **JUDITH** — 유디트 Maier, 연방검찰/법무부 법률가. 증거능력과 절차를 점검한다.
 - **INES** — Ines Lorenz, 문서 보관소 아키비스트. 봉인과 문서 번호 체계를 검증한다.
 - **PAUL** — 연방헌법보호청(BfV) 방첩 담당. 금지 절차의 정치적 활용에 급한 편이다.
 - **KONRAD** — BND 분석부장. 신중한 입장에서 조율한다.
@@ -31,46 +31,46 @@
 **JUDITH:** Mit Nummer, Fundort und Sicherstellungszeit.
 > 번호, 발견 장소, 보전 시각과 함께요.
 
-**HANNA:** Klar. Es sind vier Gruppen.
-> 물론이지. 네 그룹이야.
+**HANNA:** Klar. Es sind drei Gruppen.
+> 물론이지. 세 그룹이야.
 
-**HANNA:** Also, die Kontenbewegungen der Spenden und die Belege aus Dresden. Dazu die Protokolle der Wahlnacht und die Unterlagen zum Drucker.
-> 기부금 계좌 거래와 드레스덴 영수증. 그리고 선거날 밤 로그와 프린터 자료야.
+**HANNA:** Also, die Kontenbewegungen der Spenden. Dann die Belege aus Dresden samt den Unterlagen zum Drucker. Dazu die Protokolle der Wahlnacht.
+> 기부금 계좌 거래. 그다음 드레스덴 영수증과 프린터 자료. 그리고 선거날 밤 로그야.
 
-**JUDITH:** Dem Drucker, der die falschen Quittungen erzeugt hat?
+**JUDITH:** Der Drucker, der die falschen Quittungen erzeugt hat?
 > 위조 영수증을 만든 그 프린터요?
 
 **HANNA:** Genau der.
 > 바로 그거야.
 
-**JUDITH:** Ich sage kurz, worauf es mir ankommt. Ein Gericht fragt bei jedem Stück dasselbe.
+**JUDITH:** Ich sage mal kurz, worauf es mir ankommt. Ein Gericht fragt bei jedem Stück dasselbe.
 > 제게 중요한 걸 짧게 말할게요. 법원은 물건마다 똑같이 물어요.
 
-**JUDITH:** Na ja, wer hat es wann gefunden? Wer hatte es danach in der Hand? Und woher wissen wir, dass es nicht verändert wurde?
+**JUDITH:** Nämlich: Wer hat es wann gefunden? Wer hatte es danach in der Hand? Und woher wissen wir, dass es nicht verändert wurde?
 > 누가 언제 발견했나? 이후 누가 손에 쥐었나? 그리고 변조되지 않았다는 걸 어떻게 알죠?
 
-**INES:** Im Archiv ist das nicht anders. Wir vermerken Herkunft, Zustand und jede Entnahme.
+**INES:** Im Archiv ist das ja nicht anders. Wir vermerken Herkunft, Zustand und jede Entnahme.
 > 보관소도 마찬가지예요. 출처, 상태, 반출을 다 적어요.
 
-**INES:** Klar, eine Lücke wirft zuerst unsere Glaubwürdigkeit zurück, nicht die der Akte.
+**INES:** Eine Lücke stellt zuerst unsere Glaubwürdigkeit infrage, nicht die der Akte.
 > 빈틈은 문서가 아니라 우리 신뢰도를 먼저 흔들어요.
 
-**HANNA:** Dann muss jedes Stück seine Geschichte erzählen. Lückenlos, von der Sicherstellung bis zu diesem Tisch.
+**HANNA:** Dann muss eben jedes Stück seine Geschichte erzählen. Lückenlos, von der Sicherstellung bis zu diesem Tisch.
 > 그럼 모든 물건이 자기 이야기를 들려줘야 해. 보전부터 이 탁자까지 빈틈없이.
 
 **JUDITH:** Genau. Und taucht eine Lücke auf, verstecken wir sie nicht. Wir benennen sie, erklären sie und dokumentieren die Erklärung.
 > 맞아요. 그리고 빈틈이 나오면 숨기지 않아요. 이름 붙이고, 설명하고, 그 설명을 문서화해요.
 
-**HANNA:** Das schafft Vertrauen, auch bei einem skeptischen Gericht.
+**HANNA:** Das schafft ja Vertrauen, auch bei einem skeptischen Gericht.
 > 그게 회의적인 법원에서도 신뢰를 만들지.
 
-**INES:** Siegelmarken habe ich dabei, nummeriert.
+**INES:** Siegelmarken habe ich schon dabei, nummeriert.
 > 번호 붙은 봉인 스티커를 가져왔어요.
 
 **INES:** Dazu Umschläge aus säurefreiem Papier.
 > 무산성 종이 봉투도요.
 
-**INES:** Genau, packen wir etwas neu, schreibe ich die alte und die neue Nummer ins Protokoll.
+**INES:** Packen wir etwas neu, schreibe ich die alte und die neue Nummer ins Protokoll.
 > 다시 포장하면 이전 번호와 새 번호를 기록에 적을게요.
 
 **HANNA:** Danke, Ines. Die Reihenfolge lege ich so fest: Erst die Finanzdaten, dann die Quittungen, dann die Erfurter Protokolle.
@@ -79,11 +79,11 @@
 **HANNA:** Zum Schluss die Zusammenführung.
 > 마지막으로 종합.
 
-**JUDITH:** Ach, vernünftig. Ich unterzeichne jede Seite des Prüfprotokolls. Verlangt später jemand Wiederholungen, will ich nicht raten müssen.
+**JUDITH:** Vernünftig. Ich unterzeichne jede Seite des Prüfprotokolls. Verlangt später jemand Wiederholungen, will ich nicht raten müssen.
 > 합리적이에요. 검토 기록부 매 쪽에 서명할게요. 나중에 누가 재현을 요구해도 추측하긴 싫어요.
 
-**HANNA:** Zweifel? Sag es bitte sofort.
-> 의심이 들면 바로 말해 줘.
+**HANNA:** Zweifel? Sag es bitte sofort, ja?
+> 의심이 들면 바로 말해 줘, 알았지?
 
 **JUDITH:** Mache ich. Auch bei einer Siegelnummer.
 > 그럴게요. 봉인 번호도 마찬가지고요.
@@ -91,11 +91,11 @@
 **INES:** Eine praktische Frage: Wer führt das Protokoll? Es sollte jemand sein, der jeden Beweis selbst gesehen hat.
 > 실무적인 질문이에요. 누가 기록을 맡나요? 모든 증거를 직접 본 사람이어야 해요.
 
-**HANNA:** Das übernehme ich. Judith prüft gegen.
-> 내가 맡을게. Judith가 대조 검토하고.
+**HANNA:** Das übernehme ich schon. Judith, du prüfst gegen und bestätigst die Siegel.
+> 내가 맡을게. 유디트, 네가 대조 검토하고 봉인을 확인해 줘.
 
-**HANNA:** Also, du bestätigst die Siegel, und Paul oder Konrad zeichnen später ab.
-> 너는 봉인을 확인하고, Paul이나 Konrad가 나중에 서명해.
+**HANNA:** Paul oder Konrad zeichnen später ab.
+> 폴이나 콘라트가 나중에 서명할 거야.
 
 **JUDITH:** Dann können wir anfangen. Das erste Stück, bitte laut. Was ist es, und wo war es?
 > 그럼 시작하죠. 첫 번째 물건, 소리 내어 부탁해요. 그게 뭐고 어디 있었죠?
@@ -103,10 +103,10 @@
 ## Szene 2 — Berlin, Imbissstand an der Chausseestraße · 새벽 세 시 십 분, 소시지 노점
 
 **HANNA:** Ich brauche eine Pause. Ich lese nur noch Buchstaben, keine Wörter. Hast du Hunger, Judith? Dort leuchtet ein Imbisswagen.
-> 쉬어야겠어. 단어는 안 읽히고 글자만 보여. 배고파, Judith? 저기 소시지 트럭에 불이 켜져 있어.
+> 쉬어야겠어. 단어는 안 읽히고 글자만 보여. 배고파, 유디트? 저기 소시지 트럭에 불이 켜져 있어.
 
 **JUDITH:** Eine heiße Wurst um drei Uhr nachts? Die bereue ich morgen. Aber heute Nacht ist sie genau richtig. Los!
-> 새벽 세 시에 뜨거운 소시지요? 내일 후회하겠네요. 하지만 오늘 밤엔 딱이에요. 가요!
+> 새벽 세 시에 뜨거운 소시지? 내일 후회하겠네. 하지만 오늘 밤엔 딱이야. 가자!
 
 **VERKÄUFER:** Guten Morgen, die Damen. So früh schon unterwegs? Was darf es sein? Currywurst, Bockwurst, heiße Frikadellen?
 > 안녕하세요. 이른 시간부터 나오셨네요. 뭘 드릴까요? 커리부어스트, 보크부어스트, 뜨거운 미트볼?
@@ -123,7 +123,7 @@
 **JUDITH:** Die nehme ich, mit Brötchen und scharfem Senf. Dazu einen Tee ohne Zucker, sonst schlafe ich am Stehtisch ein.
 > 그걸로 할게요, 빵이랑 매운 겨자 곁들여서요. 설탕 없는 차도요. 안 그러면 서서 자겠어요.
 
-**VERKÄUFER:** Sehr gern. Lange Nacht gehabt?
+**VERKÄUFER:** Sehr gern. Na, lange Nacht gehabt?
 > 기꺼이요. 긴 밤이었어요?
 
 **VERKÄUFER:** Bei mir ist heute viel los. Die Wahl hat wohl alle wach gehalten.
@@ -135,57 +135,48 @@
 **HANNA:** Was bekommen Sie zusammen?
 > 합쳐서 얼마예요?
 
-**VERKÄUFER:** Dreizehn Euro fünfzig. Bar oder Karte?
-> 13유로 50센트예요. 현금이요, 카드요?
+**VERKÄUFER:** Dreizehn Euro fünfzig. Bar oder Karte? Karte geht auch, nur langsam.
+> 13유로 50센트예요. 현금이요, 카드요? 카드도 되는데 좀 느려요.
 
-**VERKÄUFER:** Karte geht auch, nur langsam.
-> 카드도 되는데 좀 느려요.
-
-**JUDITH:** Ich habe bar. Hier, stimmt so.
-> 현금 있어요. 여기요, 잔돈은 됐어요.
-
-**JUDITH:** Danke, so schnell um diese Zeit!
-> 이 시간에 빨라서 감사해요!
+**JUDITH:** Ich habe bar. Hier, stimmt so. Danke, so schnell um diese Zeit!
+> 현금 있어요. 여기요, 잔돈은 됐어요. 이 시간에 빨라서 감사해요!
 
 **HANNA:** Weißt du, was komisch ist? Der Wagen belegt jede Zahlung mit einem Bon. Und wir rekonstruieren drüben jedes Papier mühsam.
 > 웃긴 게 뭔지 알아? 이 트럭은 결제마다 영수증으로 남기는데. 우린 저쪽에서 종이 한 장씩 힘들게 재구성하고 있잖아.
 
-**JUDITH:** Berufskrankheit, eben. Kein Gericht fragt, wie die Wurst war. Aber jedes fragt, wer wann bezahlt hat.
-> 직업병이죠. 법원은 소시지가 맛있었는지는 안 물어요. 하지만 누가 언제 지불했는지는 늘 물어요.
+**JUDITH:** Berufskrankheit. Kein Gericht fragt, wie die Wurst war. Aber jedes fragt, wer wann bezahlt hat.
+> 직업병이지. 법원은 소시지가 맛있었는지는 안 물어. 하지만 누가 언제 지불했는지는 늘 물어.
 
 **HANNA:** Stimmt, essen wir schnell.
 > 맞아, 빨리 먹자.
 
-**JUDITH:** Einverstanden, aber in Ruhe.
-> 좋아요, 하지만 천천히요.
-
-**JUDITH:** Die Beweise laufen uns nicht weg.
-> 증거가 도망가진 않으니까요.
+**JUDITH:** Einverstanden, aber in Ruhe. Die Beweise laufen uns nicht weg.
+> 좋아, 하지만 천천히. 증거가 도망가진 않으니까.
 
 ## Szene 3 — Berlin, Besprechungsraum · 새벽 세 시 오십 분, 금융 자료 점검
 
-**KONRAD:** Also, entschuldigt, dass ich so spät komme. Ich habe mit dem Ministerium telefoniert. Die Gespräche waren, sagen wir, nicht sehr ermutigend.
+**KONRAD:** Entschuldigt, dass ich so spät komme. Ich habe mit dem Ministerium telefoniert. Die Gespräche waren, sagen wir, nicht sehr ermutigend.
 > 늦게 와서 미안. 장관실과 통화했어. 대화는 별로 고무적이지 않았어.
 
 **KONRAD:** Wo steht ihr bei den Finanzdaten?
 > 금융 자료는 어디까지 왔지?
 
-**HANNA:** Wir haben die Kontenbewegungen aus der Anfrage von Anfang des Monats.
-> 이달 초 요청에서 나온 계좌 거래가 있어.
+**HANNA:** Wir haben ja die Kontenbewegungen aus der Anfrage von Anfang des Monats.
+> 이달 초 요청에서 나온 계좌 거래가 있어요.
 
 **HANNA:** Na ja, mehrere hundert Kleinspenden, über wenige Konten eingezahlt und an die AZL weitergeleitet.
-> 소액 기부 수백 건이 몇 개 계좌로 들어와 AZL로 넘어갔어.
+> 소액 기부 수백 건이 몇 개 계좌로 들어와 AZL로 넘어갔어요.
 
 **JUDITH:** Entscheidend ist die Rechtsgrundlage. Wie hat die Bank die Daten herausgegeben? Gab es einen Beschluss des Ermittlungsrichters, oder war es freiwillig?
 > 중요한 건 법적 근거예요. 은행이 어떻게 자료를 줬죠? 수사판사의 결정이 있었나요, 아니면 자발적이었나요?
 
-**HANNA:** Ein Beschluss. Das Original liegt vor, mit Aktenzeichen und Datum.
+**HANNA:** Ein Beschluss. Das Original liegt ja vor, mit Aktenzeichen und Datum.
 > 결정문이 있었어. 사건 번호와 날짜가 있는 원본이야.
 
 **HANNA:** Zwei Bankmitarbeiter haben die Herausgabe gegengezeichnet.
 > 은행 직원 두 명이 제출을 연서했어.
 
-**JUDITH:** Klar, dann will ich das Original selbst sehen. Stimmen Aktenzeichen und Datum mit dem Bankprotokoll überein?
+**JUDITH:** Gut, dann will ich das Original selbst sehen. Stimmen Aktenzeichen und Datum mit dem Bankprotokoll überein?
 > 그럼 원본을 직접 보고 싶어요. 사건 번호와 날짜가 은행 기록과 일치하나요?
 
 **HANNA:** Ja, schon verglichen. Beides stimmt.
@@ -197,40 +188,37 @@
 **YUSUF:** Sie stimmen mit dem Eingang überein.
 > 수신 때 값과 일치해요.
 
-**JUDITH:** Genau, bitte nicht nur vorlesen, sondern ins Protokoll legen, mit Zeitstempel. Und notiere, mit welchem Verfahren du sie berechnet hast.
+**JUDITH:** Gut, bitte nicht nur vorlesen, sondern ins Protokoll legen, mit Zeitstempel. Und notiere, mit welchem Verfahren du sie berechnet hast.
 > 읽기만 하지 말고 시각 기록과 함께 기록부에 넣어 줘. 어떤 방식으로 계산했는지도 적어 두고.
 
-**YUSUF:** Mache ich. Standardverfahren, auf zwei unabhängigen Rechnern wiederholt. Beide Ergebnisse stimmen Zeichen für Zeichen überein.
+**YUSUF:** Mache ich, klar. Standardverfahren, auf zwei unabhängigen Rechnern wiederholt. Beide Ergebnisse stimmen Zeichen für Zeichen überein.
 > 그럴게요. 표준 방식으로, 독립된 컴퓨터 두 대에서 반복했어요. 두 결과가 한 글자도 다르지 않아요.
 
 **KONRAD:** Sehr gut. Hanna, was zeigen die Konten inhaltlich? Wir müssen bald erklären, was an den Spenden unzulässig war.
 > 아주 좋아. Hanna, 계좌는 내용상 뭘 보여 주지? 곧 기부의 어떤 점이 부적법했는지 설명해야 해.
 
 **HANNA:** Bei mehreren hundert Spenden passen Name und Adresse nicht zu realen Personen. Ein Teil der angeblichen Spender war schon verstorben.
-> 수백 건에서 이름과 주소가 실제 인물과 안 맞아. 기부자라던 일부는 이미 사망한 사람이었어.
+> 수백 건에서 이름과 주소가 실제 인물과 안 맞아요. 기부자라던 일부는 이미 사망한 사람이었어요.
 
 **KONRAD:** Also klassische Strohmannspenden?
 > 그러니까 전형적인 스트로맨 기부네?
 
 **HANNA:** Genau, und zusammen ein sechsstelliger Betrag.
-> 맞아, 합치면 여섯 자리 금액이야.
+> 맞아요, 합치면 여섯 자리 금액이에요.
 
-**JUDITH:** Darauf stützt sich das Parteiengesetz.
-> 정당법이 바로 그걸 근거로 해요.
+**JUDITH:** Hier greift ja das Parteiengesetz.
+> 여기서 정당법이 적용돼요.
 
-**JUDITH:** Ach, die Partei hat im Rechenschaftsbericht falsche Angaben zur Herkunft der Mittel gemacht. Das ist ein eigener Verstoß, unabhängig vom Verbotsverfahren.
+**JUDITH:** Die Partei hat im Rechenschaftsbericht falsche Angaben zur Herkunft der Mittel gemacht. Das ist ein eigener Verstoß, unabhängig vom Verbotsverfahren.
 > 정당은 정치자금 보고서에 자금 출처를 허위로 기재했어요. 금지 절차와 무관한 독립된 위반이에요.
 
 **KONRAD:** Das ist wichtig. Sonst heißt es, wir erledigten eine Partei mit juristischen Tricks. Hier geht es um schlichten Rechtsbruch bei der Finanzierung.
 > 중요해. 안 그러면 법적 수법으로 정당을 제거한다고 할 테니까. 여기선 그냥 자금 조달상의 법 위반이야.
 
-**HANNA:** Dann trage ich Gruppe eins ein.
-> 그럼 그룹 1로 기재할게.
+**HANNA:** Dann trage ich Gruppe eins ein. Mit Beschluss, Prüfsumme und Zeitstempel. Einwände?
+> 그럼 그룹 1로 기재할게. 결정문, 해시값, 시각 기록과 함께. 이의 있어?
 
-**HANNA:** Mit Beschluss, Prüfsumme und Zeitstempel. Einwände?
-> 결정문, 해시값, 시각 기록과 함께. 이의 있어?
-
-**JUDITH:** Keine. Gruppe eins ist sauber.
+**JUDITH:** Keine. Gruppe eins ist also sauber.
 > 없어요. 그룹 1은 깨끗해요.
 
 ## Szene 4 — Berlin, Beweismittelraum · 새벽 네 시 사십 분, 영수증 점검
@@ -238,7 +226,7 @@
 **INES:** Also, jetzt zu den Belegen aus Dresden. Umschläge eins bis sieben sind geprüft. Siegelmarken intakt, Nummern stimmen mit der Übergabeliste überein.
 > 이제 드레스덴 영수증이에요. 봉투 1번부터 7번까지 확인했어요. 봉인 스티커는 온전하고 번호는 인계 목록과 맞아요.
 
-**INES:** Auch die Unterschriften sind lesbar.
+**INES:** Auch die Unterschriften sind übrigens lesbar.
 > 서명도 읽을 수 있어요.
 
 **JUDITH:** Klingt gut. Aber bei Umschlag vier habe ich ein Problem.
@@ -248,10 +236,10 @@
 > 목록엔 14시 30분, 봉투엔 15시 10분이에요. 이 사십 분 차이는 어떻게 설명되나요?
 
 **HANNA:** Das war in Dresden, in der Hektik nach Sabines Hinweis. Ich habe die Belege um vierzehn Uhr dreißig übernommen.
-> 드레스덴에서 Sabine의 귀띔 뒤 정신없을 때였어. 14시 30분에 영수증을 인수했어.
+> 드레스덴에서 자비네의 귀띔 뒤 정신없을 때였어. 14시 30분에 영수증을 인수했어.
 
-**HANNA:** Also, das Siegel habe ich erst beim Einpacken im Auto gesetzt, und dort die Zeit falsch eingetragen.
-> 봉인은 차에서 포장할 때 했고, 거기서 시각을 잘못 적었어.
+**HANNA:** Also, das Siegel habe ich erst beim Einpacken im Auto gesetzt, und dort die Zeit in der Liste falsch eingetragen.
+> 봉인은 차에서 포장할 때 했고, 거기서 목록에 시각을 잘못 적었어.
 
 **JUDITH:** Keine Katastrophe. Aber ich ändere es nicht stillschweigend. Eine Korrektur ohne Vermerk wäre schlimmer als der Fehler, sie sähe nach Fälschung aus.
 > 재앙은 아니에요. 하지만 조용히 고치진 않을 거예요. 기록 없는 수정은 오류보다 나빠요, 위조처럼 보이니까요.
@@ -262,7 +250,7 @@
 **INES:** Die alte Eintragung bleibt lesbar, durchgestrichen.
 > 원래 기재는 줄을 그어 읽을 수 있게 두고,
 
-**INES:** Also, daneben steht die richtige Zeit, mit Datum, Unterschrift und Begründung.
+**INES:** Und daneben steht die richtige Zeit, mit Datum, Unterschrift und Begründung.
 > 옆에 맞는 시각을 날짜, 서명, 사유와 함께 적어요.
 
 **HANNA:** Mache ich sofort. Zusätzlich habe ich die Standortdaten des Dienstwagens. Sie zeigen, wann der Wagen ankam und wann er weiterfuhr.
@@ -275,10 +263,10 @@
 > 짧은 서면 설명도 필요해요. 그 사십 분 동안 무슨 일이 있었죠?
 
 **HANNA:** Ich schreibe sie gleich. Ich habe die Belege im Wagen gesichtet. Kurz fotografiert, dann in den Umschlag gelegt.
-> 바로 쓸게요. 차 안에서 영수증을 살펴봤어요. 잠깐 사진 찍고 봉투에 넣었어요.
+> 바로 쓸게. 차 안에서 영수증을 살펴봤어. 잠깐 사진 찍고 봉투에 넣었어.
 
-**HANNA:** Na ja, es war immer jemand vom Team dabei, und ich habe den Wagen nicht verlassen.
-> 늘 팀원이 있었고 저는 차를 떠나지 않았어요.
+**HANNA:** Es war immer jemand vom Team dabei, und ich habe den Wagen nicht verlassen.
+> 늘 팀원이 있었고 나는 차를 떠나지 않았어.
 
 **INES:** Dann nehme ich den Vermerk mit Seitennummer in die Siegelakte auf. Wer künftig hineinschaut, sieht Fehler und Korrektur zusammen.
 > 그럼 정정 기록을 쪽 번호와 함께 봉인 기록철에 넣을게요. 앞으로 보는 사람은 오류와 정정을 함께 봐요.
@@ -286,34 +274,34 @@
 **JUDITH:** Gut. Jetzt zum Inhalt: das Sachverständigengutachten von letzter Woche. Danach stammen die Quittungen vom selben Drucker, mit demselben Toner.
 > 좋아요. 이제 내용입니다. 지난주 감정서요. 영수증은 같은 프린터, 같은 토너로 만들어졌다고요.
 
-**JUDITH:** Ist das Original hier?
+**JUDITH:** Ist das Original denn hier?
 > 원본이 여기 있나요?
 
 **INES:** Ja, mit Unterschrift und Stempel.
 > 네, 서명과 직인이 있어요.
 
-**INES:** Die Vergleichsproben hat sie selbst entnommen.
-> 비교 시료도 직접 채취했어요.
+**INES:** Die Gutachterin hat die Vergleichsproben selbst entnommen.
+> 감정인이 비교 시료도 직접 채취했어요.
 
-**INES:** Klar, Messmethode und Fehlerquote stehen auch drin. Das stärkt Ihre Argumente bei Gericht.
+**INES:** Messmethode und Fehlerquote stehen auch drin. Das stärkt Ihre Argumente bei Gericht.
 > 측정 방법과 오차율도 적혀 있어서 법정에서 논거가 강해져요.
 
 **HANNA:** Gibt es eine Kopie zum Arbeiten? Das Original soll nicht ständig angefasst werden.
 > 작업용 사본이 있어? 원본을 계속 만지면 안 되니까.
 
 **INES:** Klar, ich fertige eine beglaubigte Kopie an. Das Original bleibt versiegelt im Umschlag, mit Zugriffsliste.
-> 그럼요, 인증 사본을 만들게요. 원본은 열람 목록과 함께 봉인된 채 봉투에 둬요.
+> 그래, 인증 사본을 만들게. 원본은 열람 목록과 함께 봉인된 채 봉투에 둘게.
 
-**JUDITH:** Dann ist Gruppe zwei vollständig.
+**JUDITH:** Dann ist Gruppe zwei also vollständig.
 > 그럼 그룹 2는 완성이에요.
 
-**JUDITH:** Genau, Berichtigungsvermerk, Standortdaten, Gutachten, und ich sehe keine offene Stelle mehr.
-> 정정 기록, 위치 자료, 감정서가 있고 열린 곳은 더 안 보여요.
+**JUDITH:** Mit Berichtigungsvermerk, Standortdaten und Gutachten sehe ich keine offene Stelle mehr.
+> 정정 기록, 위치 자료, 감정서가 있으니 열린 곳은 더 안 보여요.
 
 **HANNA:** Noch eine Frage zu den Fotos aus dem Wagen. Nehmen wir sie als Beweisstück auf, oder sind sie nur meine Arbeitsnotiz?
 > 차에서 찍은 사진에 대해 하나 더 물을게. 증거물로 올릴까, 아니면 그냥 내 작업 메모일까?
 
-**JUDITH:** Ach, nehmen wir sie auf, mit Aufnahmezeit aus den Metadaten. Sie belegen den Zustand der Umschläge vor dem Versiegeln.
+**JUDITH:** Ja, nehmen wir sie auf, mit Aufnahmezeit aus den Metadaten. Sie belegen den Zustand der Umschläge vor dem Versiegeln.
 > 올리죠. 메타데이터의 촬영 시각과 함께요. 봉인 전 봉투 상태를 증명해 줘요.
 
 **INES:** Dann vergebe ich die Nummer vier-a und verweise auf die Umschlagnummer. So bleiben Foto und Original in der Akte verbunden.
@@ -321,25 +309,25 @@
 
 ## Szene 5 — Berlin, Besprechungsraum · 새벽 다섯 시 이십 분, 에어푸르트 기록
 
-**PAUL:** Also, entschuldigt die Verspätung. Die Straßen waren frei, die Kontrollen am Eingang nicht.
+**PAUL:** Entschuldigt die Verspätung. Die Straßen waren frei, die Kontrollen am Eingang nicht.
 > 늦어서 미안. 길은 비었는데 입구 검문은 아니었어.
 
 **PAUL:** Ich habe die Erfurter Protokolle dabei, versiegelt, mit Unterschrift des Landeswahlleiters.
 > 에어푸르트 기록을 봉인한 채, 주 선거관리위원장 서명과 함께 가져왔어.
 
-**JUDITH:** Also, danke, Paul. Ich will die Übergabekette sehen. Wer hat die Datenträger gesichert, wer versiegelt, wer transportiert?
-> 고마워요, Paul. 인계 사슬을 보고 싶어요. 누가 저장 매체를 확보하고, 봉인하고, 운반했죠?
+**JUDITH:** Danke, Paul. Ich will mal die Übergabekette sehen. Wer hat die Datenträger gesichert, wer versiegelt, wer transportiert?
+> 고마워요, 폴. 인계 사슬을 보고 싶어요. 누가 저장 매체를 확보하고, 봉인하고, 운반했죠?
 
 **PAUL:** Gesichert hat Yusuf, zusammen mit der Stellvertreterin des Landeswahlleiters. Versiegelt haben beide. Den Transport habe ich begleitet, ohne den Wagen zu verlassen.
 > 확보는 Yusuf가 주 선거관리위원장의 부위원장과 함께 했어. 두 사람이 봉인했고, 나는 차를 떠나지 않고 운송에 동행했어.
 
-**HANNA:** Und die Rechtsgrundlage für den Zugriff?
-> 접근의 법적 근거는요?
+**HANNA:** Und was ist eigentlich die Rechtsgrundlage für den Zugriff?
+> 그런데 접근의 법적 근거는 뭐야?
 
 **HANNA:** Wir waren nicht als Ermittler dort, sondern auf Einladung des Landeswahlamts. Das muss klar in den Papieren stehen.
-> 우리는 수사관이 아니라 선거관리청의 초청으로 거기 있었어요. 서류에 분명히 적혀 있어야 해요.
+> 우리는 수사관이 아니라 선거관리청의 초청으로 거기 있었어. 서류에 분명히 적혀 있어야 해.
 
-**PAUL:** Also, steht dort. Herr Pollak hat schriftlich zugestimmt, Amtshilfe zu leisten. Im Übergabeprotokoll steht, dass die Daten freiwillig herausgegeben wurden.
+**PAUL:** Das steht dort. Herr Pollak hat schriftlich zugestimmt, Amtshilfe zu leisten. Im Übergabeprotokoll steht, dass die Daten freiwillig herausgegeben wurden.
 > 적혀 있어. Pollak 씨가 서면으로 직무 공조에 동의했어. 인계 확인서엔 데이터가 자발적으로 제공됐다고 있어.
 
 **YUSUF:** Ich bin wieder dabei. Ich habe die Prüfsummen der Erfurter Abbilder verglichen. Mit denen von gestern Nacht. Alle neun Werte stimmen überein.
@@ -349,15 +337,15 @@
 > 이동 중 바뀐 건 없어요.
 
 **JUDITH:** Sehr gut. Bitte noch eine kurze Beschreibung, wie die Abbilder gezogen wurden.
-> 아주 좋아요. 이미지를 어떻게 떴는지 짧게 설명해 주세요.
+> 아주 좋아. 이미지를 어떻게 떴는지 짧게 설명해 줘.
 
-**JUDITH:** Also, Werkzeuge, Version, Schreibschutz. Wer die Methode nicht versteht, glaubt dem Ergebnis nicht.
-> 도구, 버전, 쓰기 방지요. 방법을 이해 못 하면 결과를 안 믿어요.
+**JUDITH:** Werkzeuge, Version, Schreibschutz. Wer die Methode nicht versteht, glaubt dem Ergebnis nicht.
+> 도구, 버전, 쓰기 방지. 방법을 이해 못 하면 결과를 안 믿어.
 
 **YUSUF:** Schreibe ich auf, in einfachen Sätzen, damit auch ein Richter folgen kann. Soll ich erklären, warum wir den Angriff nur abgemildert haben?
 > 판사도 따라올 수 있게 쉬운 문장으로 쓸게요. 우리가 공격을 멈추지 못하고 완화만 한 이유도 설명할까요?
 
-**KONRAD:** Ja, bitte. Je ehrlicher wir sind, was nicht gelang, desto glaubwürdiger ist alles andere.
+**KONRAD:** Ja, bitte. Je ehrlicher wir mit dem umgehen, was nicht gelang, desto glaubwürdiger ist alles andere.
 > 응, 부탁해. 못한 것에 정직할수록 나머지가 더 믿을 만해져.
 
 **HANNA:** Na ja, dann ist Gruppe drei vollständig, ich trage sie ein. Es fehlt die Verknüpfung der Gruppen, die eigentliche Kette.
@@ -368,34 +356,31 @@
 
 ## Szene 6 — Berlin, Besprechungsraum · 새벽 여섯 시, 증거능력 점검
 
-**JUDITH:** Klar, bevor wir über Politik reden, brauche ich eine Antwort auf eine reine Rechtsfrage.
+**JUDITH:** Bevor wir über Politik reden, brauche ich eine Antwort auf eine reine Rechtsfrage.
 > 정치 얘기 전에 순수한 법적 질문에 답이 필요해요.
 
 **JUDITH:** Sind unsere Beweise verwertbar? Ich gehe jeden Schritt durch, ihr sagt, was ich übersehe.
 > 우리 증거를 쓸 수 있나요? 제가 한 단계씩 짚을 테니 놓친 걸 말해 주세요.
 
-**HANNA:** Klar, beginnen wir mit den Konten.
-> 좋아, 계좌부터 시작하자.
-
-**HANNA:** Dort war die Rechtsgrundlage am klarsten.
-> 거기가 법적 근거가 가장 분명했어.
+**HANNA:** Klar, beginnen wir mit den Konten. Dort war die Rechtsgrundlage am klarsten.
+> 좋아, 계좌부터 시작하자. 거기가 법적 근거가 가장 분명했어.
 
 **JUDITH:** Kontodaten: Beschluss des Ermittlungsrichters, Herausgabe durch die Bank, unveränderte Prüfsumme. Kein Beweisverwertungsverbot, und kein Angriffspunkt für die Verteidigung.
 > 계좌 자료는 수사판사의 결정, 은행의 제출, 불변의 해시값. 증거사용금지 사유도, 방어 측이 공격할 지점도 없어요.
 
-**PAUL:** Genau, dann Dresden. Der heikle Punkt: Hanna kam als Freiwillige ins Büro.
+**PAUL:** Dann Dresden. Der heikle Punkt: Hanna kam als Freiwillige ins Büro.
 > 그다음 드레스덴. 민감한 점은 Hanna가 자원봉사자로 사무실에 들어갔다는 거야.
 
 **PAUL:** Die Verteidigung könnte von Täuschung sprechen.
 > 방어 측은 기만이라고 주장할 수 있어.
 
 **JUDITH:** Habe ich geprüft. Hanna hat niemanden zu einer Straftat angestiftet. Sie hat nur Belege genommen, die Sabine Krug freiwillig herausgab.
-> 검토했어요. Hanna는 누구도 범죄로 부추기지 않았어요. Sabine Krug가 자발적으로 내놓은 영수증만 받았죠.
+> 검토했어요. Hanna는 누구도 범죄로 부추기지 않았어요. 자비네 Krug가 자발적으로 내놓은 영수증만 받았죠.
 
-**JUDITH:** Täuschung allein macht nichts unverwertbar.
+**JUDITH:** Täuschung allein macht ja nichts unverwertbar.
 > 기만만으로는 아무것도 못 쓰게 되지 않아요.
 
-**HANNA:** Ach, ich habe nie auf private Räume oder Daten zugegriffen, die mir nicht offen standen.
+**HANNA:** Ich habe doch nie auf private Räume oder Daten zugegriffen, die mir nicht offen standen.
 > 나는 열려 있지 않은 사적 공간이나 데이터에 접근한 적 없어.
 
 **HANNA:** Ich habe nur in dem Büro gearbeitet, in dem ich eingesetzt war.
@@ -404,8 +389,8 @@
 **JUDITH:** Das dokumentiere ich ausdrücklich.
 > 그걸 명시적으로 기록할게요.
 
-**JUDITH:** Also, auch, dass Sabine Krug aus eigenem Antrieb übergab und als Zeugin zur Verfügung steht.
-> Sabine Krug가 스스로 넘겼고 증인으로 나설 수 있다는 점도요.
+**JUDITH:** Und auch, dass Sabine Krug aus eigenem Antrieb übergab und als Zeugin zur Verfügung steht.
+> 자비네 Krug가 스스로 넘겼고 증인으로 나설 수 있다는 점도요.
 
 **JUDITH:** Ohne Zeugin wäre der Beleg schwächer.
 > 증인이 없으면 증거가 약해져요.
@@ -419,7 +404,7 @@
 **JUDITH:** Amtshilfe, Protokoll, Gegenzeichnung. Kein Beweisverwertungsverbot.
 > 직무 공조, 기록, 연서. 증거사용금지는 없어요.
 
-**JUDITH:** Dafür stehe ich jederzeit ein.
+**JUDITH:** Dafür stehe ich ja jederzeit ein.
 > 그건 언제든 제가 보증해요.
 
 **HANNA:** Also, dann ist die Erhebung der Beweise rechtlich sauber. Wir haben keine Abkürzung genommen, die uns angreifbar macht.
@@ -437,7 +422,7 @@
 **PAUL:** Nur damit es gesagt ist: Ich unterschreibe die Prüfung der Erfurter Gruppe mit.
 > 말해 두자면, 에어푸르트 그룹 검토에 나도 서명할게.
 
-**PAUL:** Also, ich habe die Siegel bei der Übergabe selbst unbeschädigt gesehen.
+**PAUL:** Ich habe die Siegel bei der Übergabe selbst unbeschädigt gesehen.
 > 인계 때 봉인이 온전한 걸 직접 봤어.
 
 **KONRAD:** Gut, dann hat jede Gruppe mindestens zwei Zeugen für den Zustand.
@@ -458,9 +443,9 @@
 > 즉시 금지 절차에 들어가야 해. 대중이 무엇을 상대하는지 보도록.
 
 **JUDITH:** Paul, das ist nicht unsere Entscheidung.
-> Paul, 그건 우리가 결정할 일이 아니에요.
+> 폴, 그건 우리가 결정할 일이 아니에요.
 
-**JUDITH:** Na ja, antragsberechtigt sind nur Bundestag, Bundesrat und Bundesregierung. Das Bundesverfassungsgericht entscheidet. Wir liefern höchstens Material.
+**JUDITH:** Antragsberechtigt sind nur Bundestag, Bundesrat und Bundesregierung. Das Bundesverfassungsgericht entscheidet. Wir liefern höchstens Material.
 > 신청 자격은 연방의회, 연방참사원, 연방정부에만 있어요. 결정은 연방헌법재판소가 해요. 우리는 기껏해야 자료를 제공할 뿐이에요.
 
 **PAUL:** Ich weiß. Aber es zählt, wann und wie wir liefern. Warten wir Wochen, geraten die Beweise ins Gerede.
@@ -472,11 +457,11 @@
 **KONRAD:** Klar, ich verstehe dich, sehe es aber anders. Geben wir die Unterlagen jetzt politisch weiter, wird die Debatte hitzig.
 > 이해하지만 나는 다르게 봐. 지금 정치권에 넘기면 논쟁이 뜨거워져.
 
-**KONRAD:** Die Beweise würden Teil eines Wahlkampfs, der gerade erst vorbei ist.
+**KONRAD:** Die Beweise würden ja Teil eines Wahlkampfs, der gerade erst vorbei ist.
 > 증거가 막 끝난 선거전의 일부가 돼 버려.
 
-**PAUL:** Genau, und schweigen wir, entsteht der Eindruck, wir hielten Material zurück. Das spielt denen in die Hände, die sagen, der Staat verberge etwas.
-> 우리가 침묵하면 자료를 쥐고 있다는 인상이 생겨. 국가가 숨긴다고 말하는 이들에게 유리해져.
+**PAUL:** Aber schweigen wir, entsteht der Eindruck, wir hielten Material zurück. Das spielt denen in die Hände, die sagen, der Staat verberge etwas.
+> 하지만 우리가 침묵하면 자료를 쥐고 있다는 인상이 생겨. 국가가 숨긴다고 말하는 이들에게 유리해져.
 
 **JUDITH:** Ich mache einen Vorschlag: Wir trennen die Wege. Die finanziellen Verstöße gehen als Strafsache an die zuständige Staatsanwaltschaft.
 > 제안할게요. 길을 분리해요. 자금 위반은 형사 사건으로 관할 검찰에 넘겨요.
@@ -484,11 +469,11 @@
 **JUDITH:** Das ist unser ordentlicher Weg. Ob daraus ein Verbotsantrag wird, entscheiden die Antragsberechtigten.
 > 그게 정식 경로예요. 금지 신청이 나올지는 신청권자가 결정해요.
 
-**KONRAD:** Ach, das gefällt mir. Rechtlich korrekt, ohne dass jemand von Politik sprechen kann.
+**KONRAD:** Das gefällt mir schon. Rechtlich korrekt, ohne dass jemand von Politik sprechen kann.
 > 마음에 들어. 법적으로 올바르고 정치를 했다는 말도 못 하지.
 
 **PAUL:** Aber ein Strafverfahren dauert Jahre, Judith.
-> 하지만 형사 절차는 몇 년 걸려, Judith.
+> 하지만 형사 절차는 몇 년 걸려, 유디트.
 
 **PAUL:** Ein Verbotsantrag ist eine politische Willenserklärung.
 > 금지 신청은 정치적 의사표시야.
@@ -514,7 +499,7 @@
 **PAUL:** Gut, ich beuge mich der Mehrheit.
 > 알겠어, 다수에 따를게.
 
-**PAUL:** Aber ich lasse protokollieren, dass ich einen früheren Weg für sinnvoll hielt.
+**PAUL:** Aber ich lasse schon protokollieren, dass ich einen früheren Weg für sinnvoll hielt.
 > 하지만 내가 더 이른 경로가 타당하다고 봤다는 건 기록해 줘.
 
 **PAUL:** Falls man später Verantwortliche sucht.
@@ -525,8 +510,8 @@
 
 ## Szene 8 — Berlin, Archivraum · 새벽 일곱 시 이십 분, 일련번호 대조
 
-**INES:** Also, ich habe die Seriennummern der falschen Quittungen mit der Stiftungsliste aus dem vierten Teil verglichen.
-> 위조 영수증 일련번호를 4부 재단 명부와 비교했어요.
+**INES:** Also, ich habe die Seriennummern der falschen Quittungen mit der Stiftungsliste von damals verglichen.
+> 위조 영수증 일련번호를 당시 재단 명부와 비교했어요.
 
 **INES:** Die Struktur ist identisch. Gleiche Stellenzahl, gleiche Prüfziffer, gleiche Blockreihenfolge.
 > 구조가 같아요. 자릿수, 검증 숫자, 블록 순서까지요.
@@ -538,10 +523,10 @@
 > 단순한 유사성 이상이 있어?
 
 **INES:** Ja, die Prüfziffer. Ihre Formel steht in keiner öffentlichen Norm. Ich fand sie im Stiftungsregister von damals, handschriftlich am Rand erklärt.
-> 네, 검증 숫자요. 그 공식은 어떤 공개 표준에도 없어요. 당시 재단 대장 여백에 손글씨로 설명돼 있었어요.
+> 응, 검증 숫자야. 그 공식은 어떤 공개 표준에도 없어. 당시 재단 대장 여백에 손글씨로 설명돼 있었어.
 
 **INES:** Dieselbe Formel steckt in den Quittungen.
-> 영수증에도 같은 공식이 쓰였어요.
+> 영수증에도 같은 공식이 쓰였어.
 
 **JUDITH:** Ein starker Hinweis. Trotzdem nenne ich es ein Indiz, kein Beweis. Wer hatte Zugang zum Register, und wer kannte die Formel?
 > 강한 단서예요. 그래도 증거가 아니라 정황이라고 부를게요. 누가 대장에 접근할 수 있었고 누가 공식을 알았죠?
@@ -549,28 +534,28 @@
 **INES:** Das Register lag in Zürich im Schließfach, das wir gemeinsam geöffnet haben.
 > 대장은 취리히 금고에 있었고 우리가 함께 열었죠.
 
-**INES:** Na ja, außerhalb dieses Kreises kannten die Formel nur die Verwalter der Stiftung. Einer von ihnen unterschrieb die Mietverträge für die Drucker.
+**INES:** Außerhalb dieses Kreises kannten die Formel nur die Verwalter der Stiftung. Einer von ihnen unterschrieb die Mietverträge für die Drucker.
 > 그 밖에서 공식을 아는 건 재단 관리인들뿐이에요. 그중 한 명이 프린터 임대 계약서에 서명했어요.
 
 **HANNA:** Wie lautet der Name auf den Mietverträgen? Ich will ihn vorlesen, damit er im Protokoll steht, nicht nur in meinem Kopf.
 > 임대 계약서의 이름이 뭐야? 내 머릿속만이 아니라 기록에 남게 읽고 싶어.
 
-**INES:** Also, Rechtsanwalt Dr. Veit Harmsen, als Vertreter einer Stiftung mit Sitz in Berlin.
-> 변호사 Dr. Veit Harmsen이에요, 베를린에 본사를 둔 한 재단의 대리인으로요.
+**INES:** Rechtsanwalt Dr. Veit Harmsen, als Vertreter einer Stiftung mit Sitz in Berlin.
+> 변호사 Dr. Veit Harmsen이야, 베를린에 본사를 둔 한 재단의 대리인으로.
 
 **INES:** Dieselbe Stiftung taucht im Register auf.
-> 같은 재단이 대장에도 나와요.
+> 같은 재단이 대장에도 나와.
 
-**KONRAD:** Harmsen. Dann ist Der Notar kein Schatten mehr. Er hat Namen, Adresse und Kanzlei. Das ändert, was wir von ihm verlangen dürfen.
+**KONRAD:** Harmsen. Dann ist Der Notar ja kein Schatten mehr. Er hat Namen, Adresse und Kanzlei. Das ändert, was wir von ihm verlangen dürfen.
 > Harmsen. 그럼 Der Notar는 더 이상 그림자가 아니네. 이름, 주소, 로펌이 있어. 우리가 요구할 수 있는 게 달라져.
 
-**HANNA:** Genau, für mich ist er kein Unbekannter. In Zürich war er Dr. Ansgar Pohl, angeblich Anwalt aus Frankfurt.
+**HANNA:** Für mich ist er eigentlich kein Unbekannter. In Zürich war er Dr. Ansgar Pohl, angeblich Anwalt aus Frankfurt.
 > 나한테 그는 낯설지 않아. 취리히에선 프랑크푸르트 변호사 Dr. Ansgar Pohl이었어.
 
 **HANNA:** Das war ein Deckname. Harmsen ist sein echter Name.
 > 그건 가명이었고 Harmsen이 진짜 이름이야.
 
-**JUDITH:** Ach, ich bereite den Antrag auf Durchsuchung der Kanzlei und der Stiftungsbüros vor.
+**JUDITH:** Ich bereite den Antrag auf Durchsuchung der Kanzlei und der Stiftungsbüros vor.
 > 로펌과 재단 사무실 수색 신청서를 준비할게요.
 
 **JUDITH:** Wegen des Anwaltsprivilegs muss ich vorsichtig sein, aber was zur Tat gehört, ist nicht geschützt.
@@ -588,7 +573,7 @@
 **INES:** Einverstanden. Und wir sollten festhalten, wer in dieser Stiftung zum Opfer wurde. Das sind keine abstrakten Summen, sondern gestohlene Biografien.
 > 동의해요. 이 재단에서 피해를 입은 사람들도 기록해야 해요. 추상적인 액수가 아니라 빼앗긴 삶이에요.
 
-**HANNA:** Das gehört in jeden Abschlussbericht.
+**HANNA:** Das gehört doch in jeden Abschlussbericht.
 > 모든 종합 보고서에 들어가야 해.
 
 **HANNA:** Also, die Zahlen sind die Spur, aber die Menschen sind der Grund, warum wir ihr folgen.
@@ -611,8 +596,8 @@
 **HANNA:** Also, ein bisschen Luft schadet nicht. Willst du auch einen Kaffee, Ines?
 > 바람 좀 쐬는 게 해롭진 않아. 너도 커피 마실래, Ines?
 
-**HANNA:** Zwei Becher aus dem Automaten. Der wird nicht besser, aber die Aussicht schon.
-> 자판기 컵 두 잔이야. 자판기는 나아지지 않지만 풍경은 좋네.
+**HANNA:** Zwei Becher aus dem Automaten. Der Kaffee wird nicht besser, aber die Aussicht schon.
+> 자판기 커피 두 잔이야. 커피 맛은 그대로지만 풍경은 좋네.
 
 **INES:** Gern, danke. Schön, die Stadt zu sehen, bevor sie weiß, was passiert ist. Unten fahren die ersten Busse, und niemand ahnt etwas.
 > 고마워, 좋아. 무슨 일이 있었는지 모르는 도시를 보는 게 좋네. 아래로 첫 버스가 지나가고 아무도 눈치 못 채.
@@ -641,7 +626,7 @@
 **INES:** Man erkennt sie dort, wo sie mit etwas Echtem nicht zusammenpasst. Und das Echte müssen wir nach allen Regeln der Kunst aufbewahren.
 > 진짜와 맞지 않는 곳에서 드러나. 그리고 그 진짜를 모든 규칙에 맞게 보관해야 해.
 
-**HANNA:** Genau, ich bin froh, dass du dabei bist. Heute Nacht habe ich gemerkt, wie sehr ich Leute brauche, die gegenlesen und widersprechen.
+**HANNA:** Ich bin froh, dass du dabei bist. Heute Nacht habe ich gemerkt, wie sehr ich Leute brauche, die gegenlesen und widersprechen.
 > 네가 함께해서 다행이야. 오늘 밤 알았어. 대조해 읽고 반대해 줄 사람이 얼마나 필요한지.
 
 **INES:** Dann sage ich dir etwas, das du ungern hörst. Du hast zweimal Frühstück ausgelassen und eine Wurst gegessen, die du morgen bereust.
@@ -650,19 +635,16 @@
 **INES:** Das ist nicht nur juristisch riskant.
 > 법적으로만 위험한 게 아니야.
 
-**HANNA:** Touché. Ich esse ein Brötchen.
-> 한 방 먹었네. 빵 하나 먹을게.
+**HANNA:** Touché. Ich esse ein Brötchen. Ein richtiges, nicht aus dem Automaten.
+> 한 방 먹었네. 빵 하나 먹을게. 자판기 말고 제대로 된 걸로.
 
-**HANNA:** Ein richtiges, nicht aus dem Automaten.
-> 자판기 말고 제대로 된 걸로.
-
-**INES:** Ach, ich halte dich dabei fest und trage es in die Akte ein. Gruppe vier: Hannas Frühstück, mit Datum und Unterschrift.
+**INES:** Ich halte dich dabei fest und trage es in die Akte ein. Gruppe vier: Hannas Frühstück, mit Datum und Unterschrift.
 > 확실히 지키게 하고 기록철에 적어 둘게. 그룹 4, Hanna의 아침 식사, 날짜와 서명과 함께.
 
 ## Szene 10 — Berlin, Besprechungsraum · 아침 여덟 시, 사슬의 종합
 
 **JUDITH:** Dann fügen wir jetzt zusammen. Ich zeichne die Kette an die Wand. Spenden, Kanzlei, Stiftung, Drucker, Quittungen, Wahlnacht. Hanna, du liest vor.
-> 이제 합쳐 보죠. 사슬을 벽에 그릴게요. 기부금, 로펌, 재단, 프린터, 영수증, 선거날 밤. Hanna, 읽어 주세요.
+> 이제 합쳐 보죠. 사슬을 벽에 그릴게요. 기부금, 로펌, 재단, 프린터, 영수증, 선거날 밤. Hanna, 읽어 줘.
 
 **HANNA:** Also, erstens: Die Spenden laufen über Konten, deren Inhaber zu einer Stiftung gehören.
 > 첫째. 기부금은 계좌를 거치고 명의자들은 한 재단에 속해.
@@ -673,10 +655,10 @@
 **INES:** Zweitens: Die falschen Quittungen entstanden auf einem Drucker.
 > 둘째. 위조 영수증은 한 프린터로 만들어졌어요.
 
-**INES:** Denselben Mietvertrag hat derselbe Anwalt unterzeichnet.
-> 같은 변호사가 그 임대 계약에 서명했고,
+**INES:** Den Mietvertrag für diesen Drucker hat der Anwalt unterzeichnet, der die Stiftung vertritt.
+> 그 프린터의 임대 계약은 재단을 대리하는 변호사가 서명했고,
 
-**INES:** Also, und die Seriennummern folgen der Formel aus dem Register. Das ist Gruppe zwei.
+**INES:** Und die Seriennummern folgen der Formel aus dem Register. Das ist Gruppe zwei.
 > 일련번호는 대장의 공식을 따라요. 이게 그룹 2예요.
 
 **PAUL:** Drittens: In der Wahlnacht wurden Spuren gelegt, die auf Kranich Sicherheit zeigen.
@@ -688,23 +670,23 @@
 **JUDITH:** Jetzt die entscheidende Frage: Was verbindet das Beobachterkonto mit den ersten beiden Gruppen?
 > 이제 결정적인 질문입니다. 참관인 계정을 앞의 두 그룹과 잇는 건 뭘까요?
 
-**JUDITH:** Also, Herr Pollak hat uns heute Morgen per Kurier einen Hinweis aus Erfurt geschickt.
-> Pollak 씨가 오늘 아침 전령으로 에어푸르트의 단서를 보냈어요.
+**JUDITH:** Dazu hat uns Herr Pollak heute Morgen per Kurier einen Hinweis aus Erfurt geschickt.
+> 거기에 대해 Pollak 씨가 오늘 아침 전령으로 에어푸르트의 단서를 보냈어요.
 
-**KONRAD:** Ich habe das Schreiben gerade gelesen.
+**KONRAD:** Ich habe das Schreiben eben gelesen.
 > 방금 서한을 읽었어.
 
 **KONRAD:** Die Rechteerweiterung des Kontos vor vier Tagen kam nicht übers reguläre Formular.
 > 나흘 전 계정 권한 확장은 정규 양식으로 온 게 아니야.
 
-**KONRAD:** Na ja, sie kam per E-Mail aus dem Bundestagsbüro, mit der Bitte um schnelle Bearbeitung.
+**KONRAD:** Sie kam per E-Mail aus dem Bundestagsbüro, mit der Bitte um schnelle Bearbeitung.
 > 연방 의회 사무실의 이메일로, 빠른 처리 부탁과 함께 왔어.
 
 **HANNA:** Und wer ist der Absender? Steht ein Name im Schreiben, oder nur die Adresse des Büros?
 > 발신자는 누구죠? 서한에 이름이 있나요, 사무실 주소만 있나요?
 
-**KONRAD:** Klar, der Name steht dort. Es ist die Büroleitung eines Abgeordnetenbüros. Die Anfrage wurde mit dem persönlichen Zugangscode eines Mitarbeiters bestätigt.
-> 이름이 있어. 한 의원 사무실의 사무실장이야. 요청은 한 직원의 개인 접속 코드로 확인됐어.
+**KONRAD:** Ja, der Name steht dort. Es ist der Büroleiter eines Abgeordnetenbüros. Die Anfrage wurde mit seinem persönlichen Zugangscode bestätigt.
+> 이름이 있어. 한 의원 사무실의 사무실장이야. 요청은 그의 개인 접속 코드로 확인됐어.
 
 **KONRAD:** Er betreut auch die Besucherlisten.
 > 그는 방문자 명단도 맡아.
@@ -712,7 +694,7 @@
 **JUDITH:** Dann prüfen wir, ob der Name in den anderen Gruppen wieder auftaucht.
 > 그럼 이 이름이 다른 그룹에도 나오는지 보죠.
 
-**JUDITH:** Genau, ich erinnere an die Besucherliste mit dem Umschlag und dem anonymen Schreiben.
+**JUDITH:** Ich erinnere an die Besucherliste mit dem Umschlag und dem anonymen Schreiben.
 > 익명 서한 봉투가 문제 됐던 방문자 명단을 상기시킬게요.
 
 **JUDITH:** Und an das Beratungsmandat der Kanzlei.
@@ -721,7 +703,7 @@
 **HANNA:** In der Besucherliste steht dieser Name als Gastgeber. Im Beratungsmandat der Kanzlei Harmsen steht er als Ansprechpartner im parlamentarischen Raum.
 > 방문자 명단에 이 이름이 접대 담당자로 있어. Harmsen 로펌 자문 위임엔 의회 쪽 연락 담당자로 있어.
 
-**HANNA:** Ach, zweimal derselbe Mann, in zwei Gruppen, die nichts miteinander zu tun haben sollten.
+**HANNA:** Zweimal derselbe Mann, in zwei Gruppen, die nichts miteinander zu tun haben sollten.
 > 서로 상관없어야 할 두 그룹에 같은 남자가 두 번이야.
 
 **PAUL:** Und ein dritter Treffer im Zugangscode.
@@ -743,7 +725,7 @@
 > 그럼 기록에 남도록 이름을 소리 내어 말하자. Oskar Brandt.
 
 **KONRAD:** Hier hören wir auf zu deuten. Judith, wie geht es verfahrensrechtlich weiter?
-> 여기서 해석은 멈추자. Judith, 절차상 어떻게 이어지지?
+> 여기서 해석은 멈추자. 유디트, 절차상 어떻게 이어지지?
 
 **KONRAD:** Und was muss heute noch geschehen?
 > 그리고 오늘 안에 뭘 해야 하지?
@@ -766,11 +748,11 @@
 **PAUL:** Ich lasse die Besucherlisten des Parlaments unter Verschluss nehmen, bevor jemand sie bereinigt.
 > 누가 정리하기 전에 의회 방문자 명단을 봉인하게 하겠어.
 
-**JUDITH:** Na ja, dann treffen wir uns heute Mittag. Hanna, du solltest ausschlafen.
-> 그럼 오늘 점심때 모이죠. Hanna, 잠을 자 둬요.
+**JUDITH:** Dann treffen wir uns heute Mittag. Hanna, du solltest ausschlafen.
+> 그럼 오늘 점심때 모이죠. Hanna, 잠 좀 자 둬.
 
 **JUDITH:** Dein Gespräch mit ihm wird die schwierigste Aufgabe der Woche.
-> 그와의 대화가 이번 주 가장 어려운 일이 될 테니까요.
+> 너와 그의 대화가 이번 주 가장 어려운 일이 될 테니까.
 
 ## Sprechübung (말하기 연습)
 
@@ -780,7 +762,7 @@
 2. Bar oder Karte?
    > 현금이요, 카드요?
 3. Die Beweise laufen uns nicht weg.
-   > 증거가 도망가진 않으니까요.
+   > 증거가 도망가진 않으니까.
 4. Aber bei Umschlag vier habe ich ein Problem.
    > 그런데 4번 봉투에 문제가 있어요.
 5. Sag mal, wie fühlst du dich nach dieser Nacht?
@@ -805,7 +787,7 @@
 |---|---|---|---|
 | Was darf es sein? | Eine Currywurst mit Pommes, bitte. | Die vegetarische Bratwurst, mit scharfem Senf. | 뭘 드릴까요? / 커리부어스트에 감자튀김이요. · 채식 소시지에 매운 겨자요. |
 | Bar oder Karte? | Ich habe bar. | Karte, bitte. | 현금이요, 카드요? / 현금 있어요. · 카드로요. |
-| Wie erklärt sich die Differenz? | Ich habe die Zeit beim Einpacken falsch eingetragen. | Das war die Hektik nach Sabines Hinweis. | 이 차이는 어떻게 설명되죠? / 포장할 때 시각을 잘못 적었어요. · Sabine의 귀띔 뒤 정신없었어요. |
+| Wie erklärt sich die Differenz? | Ich habe die Zeit beim Einpacken falsch eingetragen. | Das war die Hektik nach Sabines Hinweis. | 이 차이는 어떻게 설명되죠? / 포장할 때 시각을 잘못 적었어요. · 자비네의 귀띔 뒤 정신없었어요. |
 | Wer hat die Datenträger gesichert? | Yusuf, zusammen mit der Stellvertreterin. | Das haben Yusuf und die Stellvertreterin gemacht. | 누가 저장 매체를 확보했죠? / Yusuf가 부위원장과 함께요. · Yusuf와 부위원장이 했어요. |
 | Wie fühlst du dich nach dieser Nacht? | Müde, aber nicht unzufrieden. | Erschöpft, aber ich mag es, wenn Papier etwas beweist. | 이 밤 지나고 기분이 어때? / 피곤하지만 불만은 없어. · 지쳤지만 종이가 증명할 때가 좋아. |
 | Wann wurde der Umschlag versiegelt? | Erst beim Einpacken im Auto. | Um fünfzehn Uhr zehn, nicht um vierzehn Uhr dreißig. | 봉투는 언제 봉인됐죠? / 차에서 포장할 때요. · 14시 30분이 아니라 15시 10분이에요. |

@@ -24,7 +24,7 @@
 > 좋은 아침이에요! 여기서 묵었어요.
 
 **REZEPTION:** Na, wie war die Nacht?
-> 그래, 밤은 어떠셨어요?
+> 밤은 어떠셨어요?
 
 **HANNA:** Ganz gut. Aber ich möchte in ein günstigeres Zimmer wechseln. Ist das möglich?
 > 괜찮았어요. 그런데 좀 더 저렴한 방으로 옮기고 싶어요. 가능할까요?
@@ -69,7 +69,7 @@
 > 네, 부탁드려요. 숙박자 신고를 위해 정보를 입력해야 해서요.
 
 **REZEPTION:** Auf Ihren privaten Namen, ja?
-> 개인 이름으로 할까요, 네?
+> 개인 이름으로 하면 되죠?
 
 **HANNA:** Ja, bitte, auf Hanna Becker, ohne Firmenangabe.
 > 네, 한나 베커로, 회사 표기는 빼고요.
@@ -77,7 +77,7 @@
 **REZEPTION:** Moment, darf ich fragen, warum ohne Firma?
 > 잠깐만요, 왜 회사 표기는 빼는지 여쭤봐도 될까요?
 
-**HANNA:** Ich reise halt als Studentin. Keine Rechnung an eine Behörde, bitte.
+**HANNA:** Ich reise als Studentin. Keine Rechnung an eine Behörde, bitte.
 > 학생 신분으로 여행 중이라서요. 관청으로 청구서는 보내지 말아 주세요.
 
 **REZEPTION:** Na klar, kein Problem. Hier ist Ihr Schlüssel.
@@ -92,8 +92,8 @@
 **REZEPTION:** Moment, wie meinen Sie das?
 > 잠깐, 무슨 말씀이세요?
 
-**HANNA:** Mein Koffer hat seit gestern eben nur noch drei Räder.
-> 트렁크 바퀴가 어제부터 세 개뿐이거든요.
+**HANNA:** Mein Koffer hat seit der Anreise nur noch drei Räder.
+> 트렁크 바퀴가 도착한 뒤로 세 개뿐이거든요.
 
 **REZEPTION:** Oh, das tut mir leid. Ich rufe einen Mitarbeiter.
 > 아, 안됐네요. 도와줄 직원을 부를게요.
@@ -115,29 +115,29 @@
 
 ## Szene 2 — Auf der Straße · 길가 벤치, 전화로 커버 정리
 
-**YUSUF:** Also, die Unterlagen sind raus.
-> 자, 서류는 보냈어.
+**YUSUF:** Also, die Unterlagen sind seit gestern Abend raus.
+> 자, 서류는 어제 저녁에 보내 뒀어요.
 
 **HANNA:** Und wer ist eigentlich mein Betreuer?
 > 그런데 내 지도교수는 누구야?
 
 **YUSUF:** Ein Professor in Berlin, den es wirklich gibt.
-> 베를린의 교수인데, 실제로 있는 사람이야.
+> 베를린의 교수인데, 실제로 있는 사람이에요.
 
 **YUSUF:** Er fragt nie nach, er ist gerade in Kalifornien.
-> 그 사람은 절대 안 물어, 지금 캘리포니아에 있거든.
+> 그 사람은 절대 안 물어요, 지금 캘리포니아에 있거든요.
 
 **HANNA:** Ach so, praktisch. Wie viel davon ist erfunden und wie viel wahr?
 > 아, 편하네. 그중 얼마가 지어낸 거고 얼마가 사실이야?
 
 **YUSUF:** Die Universität ist echt, das Fach stimmt, dein Studium auch.
-> 대학교는 진짜고 전공도 맞고, 네 학업도 맞아.
+> 대학교는 진짜고 전공도 맞고, 학업도 맞아요.
 
 **HANNA:** Na, und was ist erfunden?
 > 그래, 뭐가 지어낸 거야?
 
 **YUSUF:** Eben nur, dass du promovierst.
-> 네가 박사 논문을 쓴다는 것만.
+> 박사 논문을 쓴다는 것만요.
 
 **HANNA:** Eine gute Legende eben: so viel Wahrheit wie möglich, so wenig Lüge wie nötig.
 > 그게 좋은 커버지. 가능한 한 많은 진실, 꼭 필요한 만큼의 거짓.
@@ -149,49 +149,49 @@
 > '점령 지역의 행정 기구, 1939~1945'.
 
 **YUSUF:** Also breit genug, dass du alles lesen darfst.
-> 그러니까 뭐든 읽을 수 있을 만큼 넓어.
+> 그러니까 뭐든 읽을 수 있을 만큼 넓어요.
 
-**YUSUF:** Und halt eng genug, dass niemand nach den Namen fragt.
-> 그리고 이름을 왜 모으냐고 아무도 안 물을 만큼 좁고.
+**YUSUF:** Und eng genug, dass niemand nach den Namen fragt.
+> 그리고 이름을 왜 모으냐고 아무도 안 물을 만큼 좁고요.
 
-**HANNA:** Ach, ein hübscher Satz! Hoffentlich lernt sie ihn nicht auswendig.
-> 아, 멋진 문장이네! 그분이 그걸 외우지 않으면 좋겠다.
+**HANNA:** Ach, ein hübscher Satz! Hoffentlich lernt Frau Wrońska ihn nicht auswendig.
+> 아, 멋진 문장이네! 브론스카 박사가 그걸 외우지 않으면 좋겠다.
 
 **YUSUF:** Sie ist ja Historikerin, Behauptungen lesen ist ihr Beruf.
-> 그분은 역사가잖아, 주장을 읽는 게 직업이야.
+> 그분은 역사가잖아요, 주장을 읽는 게 직업이에요.
 
 **YUSUF:** Also, mach dich auf Fragen gefasst. Welches Archiv hatten Sie zuvor besucht?
-> 자, 질문에 대비해. 이전에 어느 문서고에 갔었느냐 같은 거.
+> 자, 질문에 대비하세요. 이전에 어느 문서고에 갔었느냐 같은 거요.
 
 **HANNA:** Na, da habe ich Glück. In Potsdam habe ich zwei Wochen gearbeitet.
 > 아, 그건 운이 좋네. 포츠담에서 이 주 동안 일했거든.
 
 **YUSUF:** Siehst du, die beste Lüge hast du schon einmal erlebt.
-> 거 봐, 최고의 거짓말은 이미 겪어 본 거야.
+> 거 봐요, 최고의 거짓말은 이미 겪어 본 거예요.
 
-**YUSUF:** Aber lüg halt nicht zu fein, sonst klingt es nach Drehbuch.
-> 하지만 너무 정교하게 꾸미진 마, 대본처럼 들리니까.
+**YUSUF:** Aber lüg nicht zu fein, sonst klingt es nach Drehbuch.
+> 하지만 너무 정교하게 꾸미진 마요, 대본처럼 들리니까요.
 
 **HANNA:** Dann beschreibe ich nur, was ich gesehen habe: den Lesesaal, die Karteikästen, den Geruch.
 > 그럼 본 것만 묘사할게. 열람실, 카드 상자, 그 냄새.
 
 **YUSUF:** Genau. Was man selbst gesehen hat, muss man nicht auswendig lernen.
-> 맞아. 직접 본 건 외울 필요가 없어.
+> 맞아요. 직접 본 건 외울 필요가 없어요.
 
 **HANNA:** Und wenn sie doch nach meiner Familie fragt?
 > 그래도 가족에 대해 물으면?
 
 **YUSUF:** Na, dann sag ruhig die Wahrheit über deinen Großvater.
-> 그땐 외조부 얘기는 사실대로 해.
+> 그땐 외조부 얘기는 사실대로 해요.
 
 **YUSUF:** Das musst du nicht spielen.
-> 그건 연기하지 않아도 돼.
+> 그건 연기하지 않아도 돼요.
 
 **HANNA:** Ich weiß. Genau davor habe ich ein bisschen Angst.
 > 알아. 바로 그게 좀 무서워.
 
 **YUSUF:** Dann trink vorher einen Tee.
-> 그럼 그 전에 차를 마셔.
+> 그럼 그 전에 차를 마셔요.
 
 **HANNA:** Stimmt, ich hole mir gleich etwas gegen die Erkältung.
 > 맞아, 곧 감기약을 사 올게.
@@ -204,7 +204,7 @@
 **APOTHEKERIN:** Haben Sie denn Fieber oder Husten?
 > 열이나 기침이 있으세요?
 
-**HANNA:** Kein Fieber, halt nur abends Husten.
+**HANNA:** Kein Fieber, nur abends Husten.
 > 열은 없고, 그냥 저녁에만 기침해요.
 
 **HANNA:** Was gibt es denn ohne Rezept?
@@ -287,7 +287,7 @@
 **WRONSKA:** Da liegt eben das Problem. Ins Magazin darf nur, wer als Wissenschaftler registriert ist.
 > 바로 그게 문제예요. 서고는 학자로 등록된 사람만 들어갈 수 있어요.
 
-**WRONSKA:** Eine private Familienforscherin darf halt nur in den Lesesaal.
+**WRONSKA:** Eine private Familienforscherin darf nur in den Lesesaal.
 > 개인 가족 연구자는 열람실까지만 가능해요.
 
 **HANNA:** Dann muss ich doch noch etwas nachtragen.
@@ -299,8 +299,8 @@
 **HANNA:** Ich bin nicht nur Enkelin. Ich schreibe auch an einer Doktorarbeit.
 > 저는 손녀일 뿐 아니라 박사 논문도 쓰고 있어요.
 
-**WRONSKA:** Interessant. Gestern waren Sie noch Beamtin, und heute Doktorandin?
-> 흥미롭네요. 어제는 공무원이셨는데, 오늘은 박사과정생이라고요?
+**WRONSKA:** Interessant. Vorgestern waren Sie noch Beamtin, und heute Doktorandin?
+> 흥미롭네요. 그저께는 공무원이셨는데, 오늘은 박사과정생이라고요?
 
 **HANNA:** Das ist eigentlich kein Widerspruch. Ich promoviere berufsbegleitend.
 > 사실 모순은 아니에요. 일하면서 학위를 밟고 있어요.
@@ -447,14 +447,14 @@
 **HANNA:** Ach so. Und jetzt?
 > 아, 그렇군요. 지금은요?
 
-**MAGAZINER:** Sind sie halt nicht mehr hier.
+**MAGAZINER:** Sind sie nicht mehr hier.
 > 지금은 여기 없어요.
 
-**WRONSKA:** Herr Nowak, würden Sie Frau Becker bitte erklären, wo sie hingekommen sind?
-> 노박 씨, 어디로 갔는지 베커 씨께 설명해 주시겠어요?
+**WRONSKA:** Würden Sie Frau Becker bitte erklären, wo sie hingekommen sind?
+> 베커 씨께 어디로 갔는지 설명해 주시겠어요?
 
-**MAGAZINER:** Sie wurden vor einigen Jahren abgeholt, vom Institut Nord.
-> 몇 해 전에 북방 연구소가 실어 갔어요.
+**MAGAZINER:** Sie wurden vor zehn Jahren abgeholt, vom Institut Nord.
+> 십 년 전에 북방 연구소가 실어 갔어요.
 
 **MAGAZINER:** Es gab einen Ordner mit dem Übergabeprotokoll. Die Kisten habe ich selbst verladen.
 > 인수인계 의사록 철이 있었어요. 상자는 제가 직접 실었고요.
@@ -462,8 +462,8 @@
 **HANNA:** Wissen Sie noch, welcher Tag das eigentlich war?
 > 그날이 정확히 언제였는지 기억하세요?
 
-**MAGAZINER:** Ein Donnerstag im November, na ja, kurz vor dem ersten Frost.
-> 십일월의 목요일, 그러니까 첫서리 직전이었어요.
+**MAGAZINER:** Ein Donnerstag im November, kurz vor dem ersten Frost.
+> 십일월의 목요일, 첫서리 직전이었어요.
 
 **MAGAZINER:** Ich habe es damals in meinem Kalender notiert, wegen der Überstunden.
 > 초과 근무 때문에 그때 달력에 적어 뒀어요.
@@ -504,7 +504,7 @@
 > 잠깐, 여기 있네요. '컨소시엄 북방 연구소에 인계, 상자 36개'.
 
 **HANNA:** Und daneben, genau: Dr. F. Hallmann.
-> 그리고 옆에, 맞아요, 프리드리히 할만 박사 서명이에요.
+> 그리고 옆에, 맞아요, F. 할만 박사요.
 
 **WRONSKA:** Ja, Friedrich Hallmann, der Leiter.
 > 네, 소장인 프리드리히 할만이에요.
@@ -628,10 +628,10 @@
 > 무례하지 않고서는 거절할 수 없잖아.
 
 **YUSUF:** Moment, wie hat er so schnell von dir erfahren?
-> 잠깐, 그렇게 빨리 어떻게 너를 알았대?
+> 잠깐만요, 그렇게 빨리 어떻게 알았대요?
 
 **YUSUF:** Wrońskas Benutzerbuch ist doch intern.
-> 브론스카 박사의 이용자 장부는 내부용이잖아.
+> 브론스카 박사의 이용자 장부는 내부용이잖아요.
 
 **HANNA:** Er sagt, sein Büro gleiche die Einträge ab. Kann ja stimmen.
 > 자기 사무실이 기재를 대조한대. 맞을 수도 있지.
@@ -640,43 +640,43 @@
 > 하지만 이렇게 시간 딱 맞는 우연은 안 믿어.
 
 **YUSUF:** Dann nimm den Termin an, aber geh als die Person, die die Legende erlaubt.
-> 그럼 약속은 받아들이되 커버가 허락하는 인물로서 가.
+> 그럼 약속은 받아들이되 커버가 허락하는 인물로서 가요.
 
 **YUSUF:** Keine Wahrheit mehr, als du schon preisgegeben hast.
-> 이미 밝힌 것 이상의 진실은 말하지 마.
+> 이미 밝힌 것 이상의 진실은 말하지 마요.
 
 **HANNA:** Wrońska weiß schon einen Teil. Sie vermutet den Nachrichtendienst.
 > 브론스카는 이미 일부를 알아. 정보기관일 거라고 짐작해.
 
 **YUSUF:** Ach so. Das ist nicht schlimm, solange sie dichthält.
-> 아, 그렇구나. 입만 다물어 주면 나쁘지 않아.
+> 아, 그렇군요. 입만 다물어 주면 나쁘지 않아요.
 
 **YUSUF:** Will sie dir denn schaden?
-> 그분이 너를 해치려는 거야?
+> 그분이 해치려는 거예요?
 
 **HANNA:** Nein. Sie hat einen Grund, mir zu helfen: Vergessen verhindern.
 > 아니. 도울 이유는 있어, 잊혀지는 걸 막는 거지.
 
-**HANNA:** Ich vertraue ihr, soweit man das nach zwei Tagen kann.
-> 이틀 만에 가능한 만큼은 믿고 있어.
+**HANNA:** Ich vertraue ihr, soweit man das nach drei Tagen kann.
+> 사흘 만에 가능한 만큼은 믿고 있어.
 
 **YUSUF:** Dann schick mir die Adresse in der Mokotowska-Straße. Ich suche heraus, wem das Haus gehört.
-> 그럼 모코토프스카 거리 주소 보내 줘. 그 건물이 누구 소유인지 찾아볼게.
+> 그럼 모코토프스카 거리 주소 보내 줘요. 그 건물이 누구 소유인지 찾아볼게요.
 
 **HANNA:** Mache ich gleich. Und schau bitte, ob Hallmann in einem Register mit einer Stiftung verbunden ist.
 > 바로 보낼게. 그리고 할만이 등기부에서 어떤 재단과 연결돼 있는지도 봐 줘.
 
 **YUSUF:** Klar. Ich schreibe dir die Ergebnisse, bevor du reingehst.
-> 알았어. 들어가기 전에 결과 보내 줄게.
+> 알았어요. 들어가기 전에 결과 보내 줄게요.
 
 **HANNA:** Bitte nur als kurze Notiz, ich lese sie ja unterwegs.
 > 짧은 메모로만 부탁해, 어차피 가면서 읽을 거야.
 
 **YUSUF:** Drei Zeilen, nicht mehr.
-> 세 줄만, 그 이상은 안 돼.
+> 세 줄만요, 그 이상은 안 돼요.
 
 **YUSUF:** Und jetzt beantworte meine Frage: Wie fühlst du dich?
-> 이제 내 질문에 답해 줘. 기분이 어때?
+> 이제 내 질문에 답해 줘요. 기분이 어때요?
 
 **HANNA:** Wie jemand, der gleich mit dem Mann spricht, der vielleicht Tausende Namen versteckt hat.
 > 어쩌면 수천 명의 이름을 숨겼을 사람과 곧 이야기할 사람 같아.
@@ -685,10 +685,10 @@
 > 그러니까 피곤한데 동시에 깨어 있어.
 
 **YUSUF:** Genau, das ist die richtige Mischung. Trink noch einen Tee und nimm die Lutschtabletten mit.
-> 맞아, 딱 맞는 조합이야. 차 한 잔 더 마시고 알약도 챙겨.
+> 맞아요, 딱 맞는 조합이에요. 차 한 잔 더 마시고 빨아 먹는 알약도 챙겨요.
 
 **YUSUF:** Sonst hustest du ihm ins Gesicht.
-> 안 그러면 그 사람 얼굴에 대고 기침하게 돼.
+> 안 그러면 그 사람 얼굴에 대고 기침하게 돼요.
 
 **HANNA:** Dein Rat zur Erkältung ist besser als mancher Rat zur Strategie.
 > 감기에 대한 네 조언이 어떤 전략 조언보다 낫다.
@@ -719,8 +719,8 @@
 **WRONSKA:** Hallmann redet gern lange und freundlich. Am Ende hat er nichts gesagt, und Sie alles.
 > 할만은 길고 상냥하게 말하길 좋아해요. 끝나면 그는 아무 말도 안 했는데 당신은 다 말한 상태가 돼요.
 
-**HANNA:** Das kenne ich von manchen Chefs. Ich höre halt mehr zu, als ich rede.
-> 몇몇 상사에게서 겪어 봤어요. 말하기보다 더 들을게요.
+**HANNA:** Das kenne ich von manchen Chefs. Ich höre meist mehr zu, als ich rede.
+> 몇몇 상사에게서 겪어 봤어요. 저는 말하기보다 듣는 편이에요.
 
 **WRONSKA:** Fragen Sie ihn nach der Digitalisierung.
 > 디지털화에 대해 물어보세요.
@@ -785,7 +785,7 @@
 |---|---|---|---|
 | Bis wann gibt es Frühstück? | Bis zehn Uhr. | Das gibt es bis zehn Uhr, neben der Rezeption. | 아침 식사는 몇 시까지예요? / 열 시까지요. · 열 시까지, 프런트 옆에서요. |
 | Wie lange darf ich das Spray benutzen? | Nicht länger als sieben Tage. | Bitte höchstens sieben Tage. | 스프레이는 얼마나 써도 되나요? / 칠 일까지요. · 최대 칠 일만요. |
-| Wann sagen Sie wegen der Verlängerung Bescheid? | Am Vorabend, bis zehn Uhr. | Bis zehn Uhr am Vorabend. | 연장은 언제까지 알려야 하나요? / 전날 열 시까지요. · 전날 밤 열 시까지요. |
+| Wann muss ich wegen der Verlängerung Bescheid geben? | Am Vorabend, bis zehn Uhr. | Bis zehn Uhr am Vorabend. | 연장은 언제까지 알려야 하나요? / 전날 열 시까지요. · 전날 밤 열 시까지요. |
 | Wo ist die Signatur der Karte zu finden? | Auf dem Regal, mit vier Teilen. | Sie steht am Regal und hat vier Teile. | 카드 청구기호는 어디 있어요? / 서가에, 네 부분이에요. · 서가에 있고 네 부분이에요. |
 | Warum hat man die Unterlagen übergeben? | Zur konservatorischen Sicherung. | Wegen der Feuchtigkeitsschäden im Keller. | 문서를 왜 넘겼어요? / 보존 처리를 위해서요. · 지하의 습기 피해 때문에요. |
 | Wann ist der Termin bei Hallmann? | Um siebzehn Uhr dreißig. | Heute um halb sechs. | 할만과 약속은 언제예요? / 열일곱 시 삼십 분이에요. · 오늘 다섯 시 반이에요. |

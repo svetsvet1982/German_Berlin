@@ -28,25 +28,25 @@
 > 좋은 아침! 자, 판본 다 됐어?
 
 **YUSUF:** Klar, fertig. Alles dieselbe Anlage 7.
-> 그럼, 다 됐어. 전부 같은 별지 7이야.
+> 그럼요, 다 됐어요. 전부 같은 별지 7이에요.
 
 **PAUL:** Dasselbe Preisblatt, dieselben Zahlen?
 > 가격표도 숫자도 똑같다는 거야?
 
 **YUSUF:** Genau, nur die Fußnote ist anders.
-> 맞아, 각주만 달라.
+> 맞아요, 각주만 달라요.
 
 **PAUL:** Zeig mal. In Fassung A steht „zuzüglich Nebenkosten“.
 > 어디 보자. A판에는 "부대비용 별도"라고 되어 있네.
 
 **YUSUF:** In B steht „nebst Auslagen“ und in C „zuzüglich Spesen nach Aufwand“.
-> B판은 "경비 포함", C판은 "실비 정산 경비 별도"야.
+> B판은 "경비 포함", C판은 "실비 정산 경비 별도"예요.
 
 **PAUL:** Das fällt wirklich keinem sofort auf.
 > 정말 아무도 바로 눈치채지 못하겠다.
 
 **HANNA:** Eben. Das Zitat verrät die Fassung.
-> 그래서야. 인용문이 판본을 드러내.
+> 바로 그거야. 인용문이 판본을 드러내.
 
 **PAUL:** Also ist die Abweichung das Wasserzeichen?
 > 그러니까 그 차이가 워터마크라는 거네?
@@ -55,13 +55,13 @@
 > 맞아, 각자 다른 판본을 받아.
 
 **YUSUF:** Und ich habe in der digitalen Fassung A noch etwas versteckt.
-> 그리고 나는 디지털 A판에 하나 더 숨겨 놨어.
+> 그리고 저는 디지털 A판에 하나 더 숨겨 놨어요.
 
 **PAUL:** Ach so? Was denn?
 > 아, 그래? 뭘?
 
 **YUSUF:** Ein winziges Bild. Es meldet sich bei unserem Server, sobald jemand öffnet.
-> 아주 작은 이미지야. 누가 열면 우리 서버에 신호를 보내.
+> 아주 작은 이미지예요. 누가 열면 우리 서버에 신호를 보내요.
 
 **PAUL:** Heikel, ja. Gut, dass Judith kommt.
 > 민감하긴 해. Judith가 와서 다행이야.
@@ -76,13 +76,13 @@
 > 익명으로, "참고용"이라는 메모를 붙여서.
 
 **YUSUF:** Und B?
-> B판은?
+> B판은요?
 
 **HANNA:** B geht an Rehms Vorzimmer, persönlich.
 > B판은 Rehm 비서실로, 본인 앞으로.
 
 **YUSUF:** Dann bleibt C für Isarwerk.
-> 그럼 C판은 Isarwerk 몫이네.
+> 그럼 C판은 Isarwerk 몫이네요.
 
 **PAUL:** Wir brauchen ja einen Absender, der nicht auf uns zurückführt.
 > 우리에게 거슬러 오지 않는 발신인이 필요하잖아.
@@ -93,11 +93,11 @@
 **HANNA:** Dagegen habe ich Bedenken. Wenn die Falle zuschnappt, soll niemand sofort an mich denken.
 > 그건 걱정돼. 함정이 작동했을 때 바로 나를 떠올리면 안 되거든.
 
-**HANNA:** A und C laufen über ein Postfach in der Innenstadt. B übergebe ich selbst als Johanna Lehner.
-> A판과 C판은 시내 사서함으로 보내. B판만 내가 Johanna Lehner로서 직접 전해.
+**HANNA:** A und C laufen über ein Postfach in der Innenstadt. B schicke ich selbst als Einschreiben, mit Absender Johanna Lehner.
+> A판과 C판은 시내 사서함으로 보내. B판만 내가 Johanna Lehner 이름으로 직접 등기로 보내.
 
 **YUSUF:** Mutig, aber verständlich. Rehm rechnet halt mit ihr.
-> 대담하지만 이해돼. Rehm은 어차피 그녀가 올 거라고 생각하니까.
+> 대담하지만 이해돼요. Rehm은 어차피 그녀가 올 거라고 생각하니까요.
 
 **PAUL:** Wie lange geben wir der Falle?
 > 함정에 시간을 얼마나 주지?
@@ -109,7 +109,7 @@
 > 거기선 모든 걸 당일에 나눠 준다고 그가 말해 줬어.
 
 **YUSUF:** Ich überwache den Server, und wenn es blinkt, sage ich Bescheid.
-> 서버를 감시하다가 깜박이면 알려 줄게.
+> 서버를 감시하다가 깜박이면 알릴게요.
 
 **PAUL:** Und ich rede vorher mit Judith. Ohne sie fasse ich kein Papier an.
 > 나는 그 전에 Judith와 얘기할게. 그녀 없이는 종이 한 장 안 건드려.
@@ -146,14 +146,14 @@
 **JUDITH:** Na dann, zur Sache. Ich habe den Plan gestern bis spät gelesen.
 > 자, 본론으로. 어젯밤 늦게까지 계획을 읽었어.
 
-**JUDITH:** Ja, mit einer Bedingung: Wir beobachten ein bestehendes Leck, wir bauen kein neues.
-> 응, 조건 하나만: 기존의 누설 지점을 관찰하는 거지 새로 만드는 게 아니야.
+**JUDITH:** Grundsätzlich ist das machbar, mit einer Bedingung: Wir beobachten ein bestehendes Leck, wir bauen kein neues.
+> 원칙적으로 가능해, 조건 하나만: 기존의 누설 지점을 관찰하는 거지 새로 만드는 게 아니야.
 
 **HANNA:** Genau. Aber wo ist die Grenze?
 > 맞아. 그런데 한계는 어디야?
 
-**HANNA:** Das Papier gibt es ja nicht.
-> 그 서류는 원래 없는 거잖아.
+**HANNA:** Das Papier ist ja nur eine Kopie mit anderer Fußnote.
+> 그 서류는 각주만 다른 사본일 뿐이잖아.
 
 **JUDITH:** Die erste Grenze ist die Urkundenfälschung.
 > 첫 번째 한계는 문서 위조야.
@@ -164,11 +164,11 @@
 **JUDITH:** Wir geben eine Kopie des echten Inhalts weiter und ändern nur eine Fußnote. Wir behaupten ja nicht, es stamme von Isarwerk.
 > 진짜 내용의 사본을 건네고 각주만 바꿔. Isarwerk에서 나왔다고 주장하는 건 아니잖아.
 
-**HANNA:** Also keine Täuschung. Zweite Grenze?
-> 그럼 기망은 아니네. 두 번째 한계는?
+**HANNA:** Also keine Täuschung.
+> 그럼 기망은 아니네.
 
-**HANNA:** Was ist mit der Tatprovokation?
-> 함정수사는 어때?
+**HANNA:** Und was ist mit der Tatprovokation?
+> 그럼 함정수사는 어때?
 
 **JUDITH:** Genau, die ist wichtig. Wir dürfen niemanden zu etwas verleiten, was er sonst nicht getan hätte.
 > 맞아, 그게 중요해. 원래 하지 않았을 일을 하도록 누구도 유인해선 안 돼.
@@ -236,7 +236,7 @@
 > 아, 책 한 권과 서류 몇 장이요. 1킬로쯤요.
 
 **HANNA:** Für meine Mutter, sie hat Geburtstag.
-> 어머니께요, 곧 생신이세요.
+> 어머니께요, 생신이라서요.
 
 **POSTBEAMTIN:** Ein Kilo kostet sieben neunundzwanzig. Möchten Sie es denn versichern?
 > 1킬로는 7유로 29센트예요. 보험은 드시겠어요?
@@ -247,8 +247,8 @@
 **POSTBEAMTIN:** Normalerweise übermorgen, spätestens am Samstag.
 > 보통 모레, 늦어도 토요일이에요.
 
-**HANNA:** Natürlich, hier ist der Zettel. Ich zahle alles zusammen mit Karte, geht das?
-> 물론이죠, 여기 메모요. 전부 합쳐서 카드로 계산할게요, 되나요?
+**HANNA:** Gut, danke. Ich zahle alles zusammen mit Karte, geht das?
+> 좋아요, 감사합니다. 전부 합쳐서 카드로 계산할게요, 되나요?
 
 **POSTBEAMTIN:** Selbstverständlich. Das macht sechzehn Euro neunundsiebzig.
 > 물론이죠. 16유로 79센트입니다.
@@ -291,8 +291,8 @@
 **OSKAR:** Die vertreten übrigens auch die Stiftung Lindenhof, wie ich seit Kurzem weiß.
 > 참, 최근에야 알았는데 린덴호프 재단도 대리하더군요.
 
-**OSKAR:** Ja, das ist wohl ein Verbindungsstück.
-> 네, 아마 연결 고리겠죠.
+**OSKAR:** Das ist wohl ein Verbindungsstück.
+> 아마 연결 고리겠죠.
 
 **HANNA:** Heute Morgen kam bei Ihnen doch ein anonymer Brief mit einem Preisblatt an. Haben Sie ihn gesehen?
 > 오늘 아침 가격표가 든 익명 편지가 왔죠? 보셨나요?
@@ -306,8 +306,8 @@
 **OSKAR:** Wie alle Verträge an die Kanzlei. Ich habe mir nichts dabei gedacht, das müssen Sie mir glauben.
 > 모든 계약서처럼 로펌으로요. 아무 생각 없이 했어요, 믿어 주세요.
 
-**HANNA:** Ich glaube Ihnen, soweit ich weiß.
-> 아는 한 믿어요.
+**HANNA:** Ich glaube Ihnen, soweit ich das beurteilen kann.
+> 제가 판단하는 한 믿어요.
 
 **HANNA:** Ich muss aber festhalten: Das Dokument ist eben über Ihre Büroroutine zu Hallmann gelangt.
 > 하지만 문서가 사무실 일과를 거쳐 Hallmann 쪽으로 간 건 기록해야 해요.
@@ -354,13 +354,13 @@
 > 의연하게 들리네. Rehm 앞에서도 그러길 바라. Yusuf한테서 연락 왔어?
 
 **YUSUF:** Ich habe euch im Ohr. Es hat geblinkt, und zwar kräftig.
-> 두 사람 다 들려. 깜박였어, 그것도 세게.
+> 두 분 다 들려요. 깜박였어요, 그것도 세게요.
 
 **YUSUF:** Fassung A: elf Uhr zweiundvierzig geöffnet.
-> A판이 11시 42분에 열렸어.
+> A판이 11시 42분에 열렸어요.
 
 **YUSUF:** Und zwar von einem Anschluss im Netz der Kanzlei in der Maximilianstraße.
-> 막시밀리안 거리 로펌 네트워크의 접속에서야.
+> 막시밀리안 거리 로펌 네트워크의 접속에서요.
 
 **PAUL:** Das bestätigt, was Brandt gesagt hat. Dann ist Hallmann die Endstation der Fassung A.
 > Brandt가 한 말이 확인되네. 그럼 Hallmann이 A판의 종착지야.
@@ -375,19 +375,19 @@
 > B판과 C판을 좀 기다려 보자.
 
 **YUSUF:** Dazu habe ich was. Der Postbote hat die Einschreiben heute Morgen zugestellt.
-> 그건 내가 알아. 집배원이 오늘 아침 등기를 배달했어.
+> 그건 제가 알아요. 집배원이 오늘 아침 등기를 배달했어요.
 
 **YUSUF:** Bei Fassung B, an Rehm persönlich, liegt der Rückschein schon vor.
-> Rehm 본인 앞으로 간 B판은 반송 확인서가 벌써 왔어.
+> Rehm 본인 앞으로 간 B판은 반송 확인서가 벌써 왔어요.
 
 **PAUL:** Und wer hat quittiert?
 > 누가 수령 확인을 했어?
 
 **YUSUF:** Eine Frau Weidner aus Rehms Vorzimmer, um halb zehn.
-> Rehm 비서실의 Weidner 씨, 9시 30분에.
+> Rehm 비서실의 Weidner 씨요, 9시 30분에요.
 
 **YUSUF:** Weitergegeben? Das sagt er nicht.
-> 전달했는지는 확인서에 없어.
+> 전달했는지는 확인서에 없어요.
 
 **HANNA:** Also konzentrieren wir uns auf die Kanzlei. Paul, kannst du die Eingangshalle im Blick behalten?
 > 그럼 로펌에 집중하자. Paul, 로비를 지켜봐 줄 수 있어?
@@ -395,8 +395,8 @@
 **HANNA:** Ich gehe rein, frage nach Hallmann.
 > 내가 들어가서 Hallmann을 찾을게.
 
-**PAUL:** Ohne Judiths Zustimmung darf ich das eben nicht. Und Konrad hat gesagt, du sollst dich fernhalten.
-> Judith 동의 없이는 못 해. 그리고 Konrad가 가까이 가지 말라고 했어.
+**PAUL:** Ohne Judiths Zustimmung darf ich dort nichts offiziell tun. Und Konrad hat gesagt, du sollst dich fernhalten.
+> Judith 동의 없이는 거기서 공식적으로 아무것도 못 해. 그리고 Konrad가 가까이 가지 말라고 했어.
 
 **PAUL:** Wenn du gehst, dann nur als harmlose Besucherin, ein paar Minuten.
 > 가려면 무해한 방문객으로 몇 분만이야.
@@ -465,8 +465,8 @@
 
 ## Szene 7 — Café Viktualienmarkt, München · 빅투알리엔 시장 옆 카페, 늦은 오후
 
-**REHM:** Johanna! Oder soll ich sagen: wie auch immer du wirklich heißt? Setz dich, ich habe dir schon einen Cappuccino bestellt.
-> Johanna! 아니면 진짜 이름이 뭐든 그렇게 불러야 하나? 앉아, 카푸치노는 이미 시켜 놨어.
+**REHM:** Johanna! Oder soll ich sagen: wie auch immer Sie wirklich heißen? Setzen Sie sich, ich habe Ihnen schon einen Cappuccino bestellt.
+> Johanna! 아니면 진짜 이름이 뭐든 그렇게 불러야 하오? 앉으시오, 카푸치노는 이미 시켜 놨소.
 
 **HANNA:** Guten Tag. Was meinen Sie denn?
 > 안녕하세요. 무슨 말씀이세요?
@@ -474,14 +474,14 @@
 **HANNA:** Ich heiße Johanna Lehner, das steht auf jedem Papier, das ich Ihnen gegeben habe.
 > 저는 Johanna Lehner이고, 제가 드린 모든 서류에 그렇게 적혀 있어요.
 
-**REHM:** Papier ist geduldig, Mädel. Das weißt du doch selbst.
-> 종이는 참을성이 많지, 아가씨. 너도 알잖아.
+**REHM:** Papier ist geduldig, Mädel. Das wissen Sie doch selbst.
+> 종이는 참을성이 많소, 아가씨. 당신도 알잖소.
 
 **REHM:** Heute kam ein Brief, Anlage 7.
-> 오늘 편지가 왔어, 별지 7이 든.
+> 오늘 편지가 왔소, 별지 7이 든.
 
 **REHM:** In der Berufsliste fehlt ausgerechnet Lehner.
-> 직업 명부에 하필 Lehner가 빠져 있어.
+> 직업 명부에 하필 Lehner가 빠져 있소.
 
 **HANNA:** Dann haben Sie wohl in der falschen Liste nachgesehen.
 > 그럼 잘못된 명단을 보셨나 봐요.
@@ -490,25 +490,25 @@
 > 명부는 원래 빈틈이 많아요.
 
 **REHM:** Hübsch gesagt. Ich bin ein alter Fuchs, Hanna.
-> 말 예쁘게 하는군. 나는 늙은 여우야, Hanna.
+> 말 예쁘게 하는구려. 나는 늙은 여우요, Hanna.
 
-**REHM:** Ja, ich sage Hanna, denn das ist wohl dein Name. Wir sind hier nicht im Theater.
-> 그래, Hanna라고 부를게, 그게 네 이름일 테니까. 여기가 극장은 아니잖아.
+**REHM:** Ja, ich sage Hanna, denn das ist wohl Ihr Name. Wir sind hier nicht im Theater.
+> 그렇소, Hanna라고 부르겠소, 그게 당신 이름일 테니까. 여기가 극장은 아니잖소.
 
 **HANNA:** Wenn Sie das glauben, dann sagen Sie doch, was Sie wollen. Ich habe nicht viel Zeit.
 > 그렇게 믿으신다면 원하는 걸 말씀해 주세요. 시간이 많지 않아요.
 
-**REHM:** Ach, ich drohe nicht, ich bin Geschäftsmann. Ich biete dir einen Handel an.
-> 아, 나는 위협 안 해, 사업가니까. 거래를 제안하지.
+**REHM:** Ach, ich drohe nicht, ich bin Geschäftsmann. Ich biete Ihnen einen Handel an.
+> 아, 나는 위협 안 하오, 사업가니까. 거래를 제안하겠소.
 
-**REHM:** Du vergisst Wolter, und ich zeige dir meine ganze Papierschachtel, ohne Zählpixel und Fußnoten.
-> 너는 Wolter를 잊고, 나는 내 서류 상자 전부를 보여 줘, 계수 픽셀도 각주도 없이.
+**REHM:** Sie vergessen Wolter, und ich zeige Ihnen meine ganze Papierschachtel, ohne Zählpixel und Fußnoten.
+> 당신은 Wolter를 잊고, 나는 내 서류 상자 전부를 보여 주겠소, 계수 픽셀도 각주도 없이.
 
 **HANNA:** Welcher Wolter? Und was sind Zählpixel?
 > 어느 Wolter요? 그리고 계수 픽셀이 뭐죠?
 
 **REHM:** Ich habe einen Freund, der solche Spielzeuge sofort erkennt. Papier erkennt Papier.
-> 그런 장난감을 바로 알아보는 친구가 있어. 서류는 서류를 알아보지.
+> 그런 장난감을 바로 알아보는 친구가 있소. 서류는 서류를 알아보지.
 
 **HANNA:** Ein Angebot? Dann bitte konkret.
 > 제안이라면 구체적으로요.
@@ -516,26 +516,26 @@
 **HANNA:** Was bieten Sie, was verlangen Sie?
 > 뭘 주시고 뭘 원하세요?
 
-**REHM:** Du bekommst die Originale, nicht die Kopien. Die ganze Reihe eben, mit dem Katalogzeichen.
-> 너는 사본이 아니라 원본을 받아. 카탈로그 기호가 붙은 전체 시리즈를.
+**REHM:** Sie bekommen die Originale, nicht die Kopien. Die ganze Reihe eben, mit dem Katalogzeichen.
+> 당신은 사본이 아니라 원본을 받소. 카탈로그 기호가 붙은 전체 시리즈를.
 
-**REHM:** Auch etwas über deine Mutter.
-> 네 어머니에 관한 것도.
+**REHM:** Auch etwas über Ihre Mutter.
+> 당신 어머니에 관한 것도.
 
 **HANNA:** Und dafür?
 > 그 대신 뭘요?
 
 **REHM:** Dafür kommt Wolter morgen nicht.
-> 대신 Wolter는 내일 안 와.
+> 대신 Wolter는 내일 안 오오.
 
 **HANNA:** Das klingt nach Zeugenbeeinflussung, Herr Rehm. Und Sie sagen es mir ins Gesicht.
 > 증인 영향력 행사처럼 들려요, Rehm 씨. 그걸 제 얼굴에 대고 말씀하시네요.
 
 **REHM:** Ich sage ja gar nichts. Ich bin ein einsamer Mann im Café und trinke Kaffee.
-> 나는 아무 말도 안 해. 카페에서 커피 마시는 외로운 남자일 뿐이야.
+> 나는 아무 말도 안 하오. 카페에서 커피 마시는 외로운 남자일 뿐이오.
 
-**REHM:** Du hast kein Mikrofon und kein Protokoll. Ich streite alles ab.
-> 너한테는 마이크도 조서도 없어. 나는 전부 부인할 거야.
+**REHM:** Sie haben kein Mikrofon und kein Protokoll. Ich streite alles ab.
+> 당신에게는 마이크도 조서도 없소. 나는 전부 부인할 거요.
 
 **HANNA:** Dann lassen wir es halt dabei. Ich verspreche nichts, ich verheimliche nichts.
 > 그럼 그냥 여기까지 하죠. 저는 아무것도 약속하지 않고 숨기지도 않아요.
@@ -543,11 +543,11 @@
 **HANNA:** Meine Antwort ist nein. Genau so, wie Sie sie jetzt hören.
 > 제 대답은 거절이에요. 지금 들으신 그대로요.
 
-**REHM:** Schade. Überleg's dir bis heute Abend.
-> 아쉽군. 오늘 저녁까지 생각해 봐.
+**REHM:** Schade. Überlegen Sie es sich bis heute Abend.
+> 아쉽구려. 오늘 저녁까지 생각해 보시오.
 
 **REHM:** Wer morgen im Saal sitzt, kann sich heute Abend noch anders entscheiden.
-> 내일 법정에 앉을 사람도 오늘 저녁엔 마음을 바꿀 수 있어.
+> 내일 법정에 앉을 사람도 오늘 저녁엔 마음을 바꿀 수 있소.
 
 ## Szene 8 — Außenstelle München, Büro · 뮌헨 지부 사무실, 저녁(Judith·Paul·Konrad 화상)
 
@@ -618,10 +618,10 @@
 > B판이 오전에 도착했는데 오후에 벌써 계수 픽셀 얘기를 하잖아.
 
 **YUSUF:** Das ist mir auch aufgefallen. B war auf Papier, ohne Pixel.
-> 나도 눈에 띄었어. B판은 종이였고 픽셀이 없었어.
+> 저도 눈에 띄었어요. B판은 종이였고 픽셀이 없었어요.
 
 **YUSUF:** Also weiß er es von A oder von jemandem, der ihm erzählt, was bei uns läuft.
-> 그러니 A판에 대해서거나 우리 쪽 일을 말해 주는 누군가를 통해 아는 거야.
+> 그러니 A판에 대해서거나 우리 쪽 일을 말해 주는 누군가를 통해 아는 거예요.
 
 **JUDITH:** Ernster Gedanke, aber nicht laut weiterspinnen.
 > 심각한 생각이지만 소리 내어 키우진 말자.
@@ -748,7 +748,7 @@
 > 그리고 제 허락 없이는 누구도 Wolter 씨에게 안내되지 않게 해 주세요.
 
 **REZEPTION:** Ich mache gleich eine Kopie. Nur Sie und die beiden Polizisten haben ja Zugang.
-> 바로 복사해 드릴게요. 당신과 두 경찰관만 출입할 수 있어요.
+> 바로 복사해 드릴게요. Becker 씨와 두 경찰관만 출입할 수 있어요.
 
 **HANNA:** Und wenn jemand wieder fragt, sagen Sie bitte, Sie hätten keinen solchen Gast.
 > 또 누가 물으면 그런 손님은 없다고 말해 주세요.

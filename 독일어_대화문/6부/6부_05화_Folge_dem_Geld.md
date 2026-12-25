@@ -16,7 +16,7 @@
 - **BANKANGESTELLTE** — 은행 창구 직원.
 - **VERKÄUFERIN** — 빵집 점원.
 
-## Szene 1 — Kanzleiflur in der Maxvorstadt · 뮌헨 로펌 복도, 월요일 아침
+## Szene 1 — Kanzleiflur in der Maxvorstadt · 뮌헨 로펌 복도, 화요일 아침
 
 **JUDITH:** Guten Morgen, Hanna.
 > 좋은 아침, 한나.
@@ -105,8 +105,8 @@
 **YUSUF:** Bezahlt wird von der Isarwerk Wehrtechnik, regelmäßig als Beratungshonorar.
 > 지급자는 이자르베르크 방산기술이고 정기적으로 자문료 명목이에요.
 
-**YUSUF:** Na ja, der Empfänger ist die Zypern-Gesellschaft.
-> 글쎄, 수취인은 키프로스 회사고요.
+**YUSUF:** Und der Empfänger ist die Zypern-Gesellschaft.
+> 그리고 수취인은 키프로스 회사고요.
 
 **YUSUF:** Die Beträge liegen immer knapp unter den internen Genehmigungsgrenzen.
 > 금액은 항상 내부 승인 한도 바로 아래예요.
@@ -120,7 +120,7 @@
 > 그러니까 그 자체로는 금지가 아니야.
 
 **HANNA:** Auffällig wird sie durch die Regelmäßigkeit und die fehlende Gegenleistung.
-> 규칙적이고 검증할 수 있는 반대급부가 없다는 점에서 눈에 띄는 거지.
+> 규칙적이라는 점과 반대급부가 없다는 점에서 눈에 띄는 거지.
 
 **JUDITH:** Richtig. Bei Beratungsverträgen frage ich immer: Was ist geliefert worden?
 > 맞아. 자문 계약에서는 항상 묻지. 무엇이 납품됐는가?
@@ -149,11 +149,11 @@
 **HANNA:** Und wohin fließt das Geld von dort aus weiter?
 > 그럼 키프로스에서 돈은 어디로 흘러가?
 
-**YUSUF:** Stimmt, im Durchschnitt elf Tage.
-> 맞아요, 평균 열하루요.
+**YUSUF:** Im Durchschnitt nach elf Tagen.
+> 평균 열하루 뒤에 넘어가요.
 
-**YUSUF:** Dann geht es als Darlehen an eine Gesellschaft in Luxemburg, eine S.à r.l. im dortigen Handelsregister und Transparenzregister.
-> 그다음 대여금 형태로 룩셈부르크의 회사, 그곳 상업등기부와 투명성 등기부의 S.à r.l.로 가요.
+**YUSUF:** Dann geht es als Darlehen an eine S.à r.l. in Luxemburg, die im dortigen Handels- und Transparenzregister steht.
+> 그다음 대여금 형태로 룩셈부르크의 S.à r.l.로 가요. 그곳 상업등기부와 투명성 등기부에 올라 있는 회사예요.
 
 **JUDITH:** Na ja, ein Darlehen, das nie zurückgezahlt wird, ist ein klassisches Mittel zur Verschleierung.
 > 글쎄, 상환되지 않는 대여금은 자금을 흐리는 전형적인 수법이야.
@@ -186,20 +186,20 @@
 > 이사회에는 누가 있어?
 
 **YUSUF:** Ach, das weiß ich noch nicht.
-> 아, 아직 몰라.
+> 아, 아직 몰라요.
 **YUSUF:** Die Satzung ist öffentlich, die Namen der Vorstände nicht.
-> 정관은 공개인데 이사들 이름은 아니야.
+> 정관은 공개인데 이사들 이름은 아니에요.
 
 **YUSUF:** Also, ich habe aber einen Hinweis auf einen Rechtsanwalt der Kanzlei, die dem Notar nahesteht.
-> 그러니까 다만 공증인과 가까운 로펌의 변호사에 관한 단서는 있어.
+> 그러니까 다만 공증인과 가까운 로펌의 변호사에 관한 단서는 있어요.
 
 ## Szene 3 — Bankfiliale am Stachus · 은행 창구에서 송금 문의
 
 **HANNA:** Guten Tag, ich habe eine Frage zu einer Auslandsüberweisung.
 > 안녕하세요, 해외 송금에 대해 여쭙고 싶어요.
 
-**HANNA:** Na ja, mein Kunde möchte Geld nach Luxemburg schicken und weiß nicht, wie lange das dauert.
-> 글쎄, 제 고객이 룩셈부르크로 돈을 보내려는데 얼마나 걸리는지 몰라요.
+**HANNA:** Mein Kunde möchte Geld nach Luxemburg schicken und weiß nicht, wie lange das dauert.
+> 제 고객이 룩셈부르크로 돈을 보내려는데 얼마나 걸리는지 몰라요.
 
 **BANKANGESTELLTE:** Guten Tag. Im Euro-Raum läuft das über SEPA. Normalerweise ist das Geld am nächsten Geschäftstag da.
 > 안녕하세요. 유로 지역은 SEPA로 처리돼서 보통 다음 영업일에 도착해요.
@@ -297,11 +297,11 @@
 **YUSUF:** Und wie steht es mit der Unterschrift unter der Gründungsurkunde?
 > 설립 증서 서명은 어떻게 돼 있나요?
 
-**JUDITH:** Also, ein Rechtsanwalt der Kanzlei hat sie beglaubigt, die wir als Notar-Kanzlei bezeichnen.
-> 그러니까 우리가 공증인 로펌이라 부르는 사무소의 변호사가 인증했어.
+**JUDITH:** Also, ein Rechtsanwalt der Kanzlei, die dem Notar nahesteht, hat sie beglaubigt.
+> 그러니까 공증인과 가까운 로펌의 변호사가 인증했어.
 
-**JUDITH:** Der Name lautet Hallmann.
-> 증서의 이름은 할만이야.
+**JUDITH:** Der Name des Anwalts lautet Hallmann.
+> 그 변호사 이름은 할만이야.
 
 **HANNA:** Dann ist die Verbindung zum Notar nicht mehr nur ein Verdacht.
 > 그럼 공증인과의 연결은 더 이상 의심만이 아니네.
@@ -314,8 +314,8 @@
 **YUSUF:** Dann brauchen wir mehr als einen Namen auf einer Urkunde.
 > 그럼 증서의 이름 이상이 필요하겠네요.
 
-**YUSUF:** Na ja, wir brauchen den Nachweis, dass er wusste, woher das Geld kam und wohin es sollte.
-> 글쎄, 돈이 어디서 와서 어디로 가는지 그가 알았다는 증명이 필요해요.
+**YUSUF:** Und wir brauchen den Nachweis, dass er wusste, woher das Geld kam und wohin es sollte.
+> 그리고 돈이 어디서 와서 어디로 가는지 그가 알았다는 증명이 필요해요.
 
 **JUDITH:** Das nennt man Vorsatz.
 > 그걸 고의라고 해.
@@ -370,7 +370,7 @@
 > 그러니까 좋은 질문이야. 형법 108e조는 의원에 관한 거야.
 
 **JUDITH:** Ein Büroleiter fällt nicht automatisch darunter.
-> 사무실 책임자는 그냥 포함되지 않아.
+> 사무실장이라고 해서 자동으로 포함되지는 않아.
 
 **JUDITH:** Na ja, je nach Aufgabe kann er aber als Amtsträger oder besonders Verpflichteter gelten.
 > 글쎄, 하지만 업무에 따라 공무원이나 특별 의무자로 볼 수 있어.
@@ -386,13 +386,13 @@
 **JUDITH:** Ich brauche den Zeitpunkt der Spende, den Betrag, den Zweck.
 > 기부 시점, 금액, 목적이 필요해.
 
-**JUDITH:** Tja, vor allem brauche ich die Frage, ob damals eine Entscheidung anstand, die der Spender beeinflussen wollte, etwa eine Ausfuhrgenehmigung.
-> 음, 무엇보다 그때 기부자가 영향을 주고 싶어 할 결정, 예컨대 수출 허가가 걸려 있었는지가 필요해.
+**JUDITH:** Vor allem muss ich wissen, ob damals eine Entscheidung anstand, die der Spender beeinflussen wollte, etwa eine Ausfuhrgenehmigung.
+> 무엇보다 그때 기부자가 영향을 주고 싶어 할 결정, 예컨대 수출 허가가 걸려 있었는지 알아야 해.
 
 **HANNA:** Das lässt sich herausfinden.
 > 그건 알아낼 수 있을 거야.
 
-**HANNA:** Also, oskar hat im Frühjahr einen Antrag für den Haushaltsausschuss vorbereitet.
+**HANNA:** Also, Oskar hat im Frühjahr einen Antrag für den Haushaltsausschuss vorbereitet.
 > 그러니까 오스카는 봄에 예산위원회 안건을 준비했어.
 **JUDITH:** Dann notiere ich mir das Datum.
 > 그럼 날짜를 적어 둘게.
@@ -427,8 +427,8 @@
 **YUSUF:** Mein Vorschlag: Wir markieren diese Unterscheidung im Diagramm farblich.
 > 제안이 있어요. 이 구분을 도식에 색으로 표시하죠.
 
-**YUSUF:** Ach, grün ist belegt, Gelb ist plausibel, Rot ist reine Vermutung.
-> 아, 초록은 입증됨, 노랑은 그럴듯함, 빨강은 순전한 추측.
+**YUSUF:** Grün ist belegt, gelb ist plausibel, rot ist reine Vermutung.
+> 초록은 입증됨, 노랑은 그럴듯함, 빨강은 순전한 추측.
 
 ## Szene 6 — Flur vor dem Besprechungsraum · Paul과 BfV 파일
 
@@ -444,10 +444,10 @@
 > 글쎄, 내 사촌이라니, 반갑네.
 
 **HANNA:** Judith, das ist Paul Hartmann vom Bundesamt für Verfassungsschutz, Spionageabwehr.
-> 유디트, 이쪽은 연방헌법보호청 방첩 분야의 파울 하르트만이야.
+> 유디트, 이쪽은 연방헌법보호청 방첩 분야의 폴 하르트만이야.
 
-**HANNA:** Tja, paul, das ist Judith Maier, Juristin im Auftrag der Bundesanwaltschaft.
-> 음, 파울, 이쪽은 연방검찰 소속 법률가 유디트 마이어야.
+**HANNA:** Tja, Paul, das ist Judith Maier, Juristin im Auftrag der Bundesanwaltschaft.
+> 음, 폴, 이쪽은 연방검찰 소속 법률가 유디트 마이어야.
 
 **JUDITH:** Freut mich, Herr Hartmann.
 > 만나서 반갑습니다, 하르트만 씨.
@@ -484,7 +484,7 @@
 **HANNA:** Ihr beobachtet die Stiftung schon länger?
 > 그러니까 너희가 재단을 오래전부터 관찰했다고?
 
-**PAUL:** Ich durfte nicht, Hanna.
+**PAUL:** Ich durfte nicht darüber sprechen, Hanna.
 > 얘기할 수 없었어, 한나.
 **PAUL:** Tja, auch jetzt gehe ich ein Risiko ein.
 > 음, 지금도 위험을 감수하고 있어.
@@ -504,9 +504,9 @@
 > 아, 내가 과장과 이야기하기 전까지는 어떤 것도 콘라트에게나 너희 업무 경로로 가면 안 돼.
 
 **HANNA:** Das kann ich nicht versprechen, Paul.
-> 그건 약속할 수 없어, 파울.
+> 그건 약속할 수 없어, 폴.
 
-**HANNA:** Also, konrad ist mein Vorgesetzter. Ich habe eine Berichtspflicht, die ich nicht einfach ausblenden kann.
+**HANNA:** Also, Konrad ist mein Vorgesetzter. Ich habe eine Berichtspflicht, die ich nicht einfach ausblenden kann.
 > 그러니까 콘라트는 내 상관이고 보고 의무가 있어서 그냥 지울 수는 없어.
 
 **PAUL:** Dann sag ihm das Nötigste.
@@ -565,7 +565,7 @@
 > 고맙습니다, 마찬가지로요.
 
 **HANNA:** Sag mal, Yusuf, glaubst du, dass Paul uns wirklich alles zeigt?
-> 있잖아 유수프, 파울이 정말 우리에게 전부 보여 줄 거라고 생각해?
+> 있잖아 유수프, 폴이 정말 우리에게 전부 보여 줄 거라고 생각해?
 
 **HANNA:** Oder behält er etwas für sich?
 > 아니면 뭔가 숨길까?
@@ -587,8 +587,8 @@
 **PAUL:** So, hier ist meine Liste.
 > 자, 제 목록입니다.
 
-**PAUL:** Ach, Sie enthält zweiundvierzig Zahlungen an Organisationen im weiteren Umfeld der Stiftung, mit Datum, Betrag und Verwendungszweck.
-> 아, 재단 주변 단체들로 간 42건의 지급이 날짜, 금액, 목적과 함께 들어 있습니다.
+**PAUL:** Sie enthält zweiundvierzig Zahlungen an Organisationen im weiteren Umfeld der Stiftung, mit Datum, Betrag und Verwendungszweck.
+> 재단 주변 단체들로 간 42건의 지급이 날짜, 금액, 목적과 함께 들어 있습니다.
 
 **JUDITH:** Danke. Die größte Einzelzahlung geht an einen Verein für Zeitgeschichte.
 > 감사합니다. 가장 큰 단일 지급은 현대사 협회로 가는군요.
@@ -599,8 +599,8 @@
 **PAUL:** Neben der Stiftung Lindenhof gab es zwei Privatspender.
 > 린덴호프 재단 외에 개인 기부자가 두 명 있었습니다.
 
-**YUSUF:** Meinst du Dmitri Lenz?
-> 드미트리 렌츠 말이에요?
+**YUSUF:** Ist einer davon Dmitri Lenz?
+> 그중 한 명이 드미트리 렌츠예요?
 
 **PAUL:** Genau den.
 > 바로 그 사람이야.
@@ -612,7 +612,7 @@
 > 제3자를 통해 낸다는 메모만 있어.
 
 **YUSUF:** Weißt du, wer der Dritte ist?
-> 그 제3자가 누군지 알아?
+> 그 제3자가 누군지 아세요?
 
 **PAUL:** Na ja, leider nicht. Der Vermerk nennt keinen Namen.
 > 글쎄, 아쉽게도 몰라. 비고에 이름은 없어.
@@ -620,11 +620,11 @@
 **HANNA:** Wie bei der Stückelung müssen wir das festhalten, auch wenn es allein nichts heißt.
 > 분할 지급처럼 그것만으로는 의미가 없더라도 기록해 둬야 해.
 
-**HANNA:** Tja, dmitri taucht immer an den Rändern auf, nie in der Mitte.
+**HANNA:** Tja, Dmitri taucht immer an den Rändern auf, nie in der Mitte.
 > 음, 드미트리는 항상 가장자리에 나타나고 중심에는 없어.
 
 **JUDITH:** Gerade das macht ihn für die Ermittlung nützlich, wenn man ihn richtig befragt.
-> 바로 그래서 올바르게 신문하면 수사에 유용해요.
+> 바로 그래서 올바르게 신문하면 수사에 유용해.
 
 **PAUL:** Also, ich habe noch etwas mitgebracht.
 > 그러니까 다른 것도 가져왔어.
@@ -635,14 +635,14 @@
 **HANNA:** Ach, zeig mir bitte die Liste.
 > 아, 목록을 보여 줘.
 
-**PAUL:** Hier. Sie ist alphabetisch geordnet, nach Eintritt und Austritt.
-> 여기. 알파벳순으로, 가입과 탈퇴 순서로 정리돼 있어.
+**PAUL:** Hier. Sie ist chronologisch geordnet, nach Eintritt und Austritt.
+> 여기. 시간순으로, 가입과 탈퇴 시점별로 정리돼 있어.
 
 **YUSUF:** Also, ich scanne sie gleich ein und gleiche sie mit den Gesellschaftern der Luxemburger Firma ab.
 > 그러니까 바로 스캔해서 룩셈부르크 회사 사원들과 대조할게요.
 
-**JUDITH:** Machen Sie das, aber legen Sie vorher eine Kopie mit Datum und Uhrzeit ab.
-> 그렇게 하세요, 하지만 그 전에 날짜와 시각이 찍힌 사본을 보관하세요.
+**JUDITH:** Mach das, aber leg vorher eine Kopie mit Datum und Uhrzeit ab.
+> 그렇게 해, 하지만 그 전에 날짜와 시각이 찍힌 사본을 보관해.
 
 **PAUL:** Na ja, guter Hinweis. Ich habe sie als Papierausdruck mitgebracht, damit es keine digitale Spur im BfV-Netz gibt.
 > 글쎄, 좋은 지적입니다. BfV 네트워크에 디지털 흔적이 남지 않도록 종이로 가져왔습니다.
@@ -698,7 +698,7 @@
 > 음, 데이터 대조를 마쳤는데 결과가 이상해요.
 
 **YUSUF:** Zwei Namen aus Pauls Liste tauchen in unseren Daten auf.
-> 파울 목록의 이름 둘이 우리 데이터에 나와요.
+> 폴 목록의 이름 둘이 우리 데이터에 나와요.
 
 **HANNA:** Wer sind die beiden? Lies sie bitte laut vor.
 > 그 둘은 누구야? 소리 내어 읽어 줘.
@@ -751,14 +751,14 @@
 
 **HANNA:** Ach, ich kann ihn nicht einordnen.
 > 아, 어디서인지 모르겠어.
-**JUDITH:** Also, treuhänder ohne Stimmrecht heißt: Er verwaltet Geld, entscheidet aber nicht.
+**JUDITH:** Also, Treuhänder ohne Stimmrecht heißt: Er verwaltet Geld, entscheidet aber nicht.
 > 그러니까 의결권 없는 수탁자는 돈을 관리하지만 결정하지는 않는다는 뜻이야.
 
 **YUSUF:** Seinem Alter nach muss er Mitte sechzig sein, also schon in der DDR erwachsen.
 > 나이로 보면 60대 중반이라 이미 동독에서 성인이었다는 얘기죠.
 
-**PAUL:** Ich rufe heute Abend noch jemanden bei der Behörde für historische Personenakten an.
-> 오늘 저녁에 역사 인물 기록을 다루는 기관의 사람에게 전화할게.
+**PAUL:** Ich rufe heute noch jemanden bei der Behörde für historische Personenakten an.
+> 오늘 안에 역사 인물 기록을 다루는 기관의 사람에게 전화할게.
 
 **HANNA:** Tu das, aber ohne meinen Namen.
 > 그렇게 해 줘, 하지만 내 이름은 빼고.
@@ -776,7 +776,7 @@
 > 그리고 잊지 마, 더 알기 전에는 이 이름이 베를린 보고서에 나오면 안 돼.
 
 **HANNA:** Ich werde Konrad nicht anlügen, Paul.
-> 콘라트에게 거짓말하지는 않을 거야, 파울.
+> 콘라트에게 거짓말하지는 않을 거야, 폴.
 
 **HANNA:** Ich sage ihm: Wir prüfen noch.
 > 아직 검토 중이라고 말할 거야.
@@ -848,7 +848,7 @@
 | Wie lange dauert eine SEPA-Überweisung normalerweise? | Bis zum nächsten Geschäftstag. | Meist ist das Geld am nächsten Geschäftstag da. | SEPA 송금은 보통 얼마나 걸려요? / 다음 영업일까지요. · 대개 다음 영업일에 도착해요. |
 | Was ist ein wirtschaftlich Berechtigter? | Die Person hinter einer Firma. | Wem die Firma am Ende gehört oder wer sie kontrolliert. | 실질 수익자가 뭐예요? / 회사 뒤에 있는 사람이요. · 결국 그 회사를 소유하거나 지배하는 사람이에요. |
 | Wo ist Emil Wolter eingetragen? | Im Vorstand der Stiftung. | Als Treuhänder, ohne Stimmrecht. | 에밀 볼터는 어디에 등록돼 있어? / 재단 이사회에. · 의결권 없는 수탁자로. |
-| Was bekommt Paul von Judith? | Eine Empfangsbestätigung. | Er unterschreibt eine Empfangsbestätigung. | 파울은 유디트에게 뭘 받아? / 수령 확인서요. · 수령 확인서에 서명해요. |
+| Was unterschreibt Paul für Judith? | Eine Empfangsbestätigung. | Er unterschreibt eine Empfangsbestätigung. | 폴은 유디트를 위해 뭘 서명해? / 수령 확인서요. · 수령 확인서에 서명해요. |
 
 ## 화 끝 한 줄 (Cliffhanger)
 재단 이사 명단의 마지막 줄에는 "Emil Wolter, Treuhänder"라는 이름이 적혀 있고, 한나는 어디서 들었는지 기억하지 못한다.

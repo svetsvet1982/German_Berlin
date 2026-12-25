@@ -20,7 +20,7 @@
 - **SEKRETARIAT** — 등기소 접수 직원.
 ## Szene 1 — Café Einspänner · 뮌헨 슈바빙, 화요일 오전 9시 반
 
-**KELLNER:** Guten Morgen. Sie sind die Dame, die zu Herrn Rehm gehört?
+**KELLNER:** Guten Morgen. Sie sind doch die Dame, die zu Herrn Rehm gehört?
 > 좋은 아침입니다. 렘 씨 일행이신가요?
 
 **HANNA:** Ja, genau. Guten Morgen.
@@ -38,10 +38,10 @@
 **KELLNER:** Klar. Kamille, Pfefferminze oder Assam.
 > 물론이죠. 카모마일, 페퍼민트, 아삼이요.
 
-**KELLNER:** Den Assam empfehle ich eben.
+**KELLNER:** Den Assam empfehle ich.
 > 아삼을 추천해요.
 
-**HANNA:** Dann nehme ich den, bitte.
+**HANNA:** Dann nehme ich eben den, bitte.
 > 그럼 그걸로 할게요.
 
 **REHM:** Johanna, da bist du ja! Pünktlich auf die Minute, das gefällt mir.
@@ -50,7 +50,7 @@
 **REHM:** Setz dich, die Rühreier sind gleich da. Ich habe dir den Platz mit dem Rücken zur Wand freigehalten.
 > 앉아, 스크램블드에그가 곧 나와. 벽을 등지는 자리를 맡아 뒀어.
 
-**REHM:** Der beste Platz, ja, glaub mir.
+**REHM:** Der beste Platz, glaub mir.
 > 제일 좋은 자리야, 믿어.
 
 **HANNA:** Guten Morgen. Wie aufmerksam, danke.
@@ -59,7 +59,7 @@
 **HANNA:** Also, ich dachte, den Platz mögen eher Leute, die Grund zur Vorsicht haben.
 > 그러니까 그 자리는 조심해야 할 이유가 있는 사람이 선호한다고 생각했는데요.
 
-**REHM:** Vorsicht ist das Salz im Geschäft, Kind. Und fang bitte nicht wieder mit dem Sie an.
+**REHM:** Vorsicht ist ja das Salz im Geschäft, Kind. Und fang bitte nicht wieder mit dem Sie an.
 > 조심성은 사업의 소금이야, 아가씨. 그리고 제발 또 존댓말은 하지 마.
 
 **REHM:** Wir hatten uns doch geeinigt. Matthias und Johanna, das macht die Verhandlung kürzer.
@@ -74,26 +74,26 @@
 **REHM:** Und die wäre?
 > 그게 뭔데?
 
-**HANNA:** Wer Mandanten duzt, verliert die Distanz.
+**HANNA:** Wer Mandanten duzt, verliert eben die Distanz.
 > 의뢰인에게 말을 놓으면 거리를 잃거든요.
 
 **REHM:** Ha, eine mit Prinzipien. Gut, ich akzeptiere es, aber ich siez dich nicht, damit das klar ist.
 > 하, 원칙이 있는 사람이네. 좋아, 받아들이지, 하지만 나는 존댓말 안 해, 분명히 해 두자고.
 
-**REHM:** Iss, bevor die Eier kalt werden. Dann erkläre ich dir, wie die Welt funktioniert.
+**REHM:** Iss mal, bevor die Eier kalt werden. Dann erkläre ich dir, wie die Welt funktioniert.
 > 계란 식기 전에 먹어. 그러면 세상이 어떻게 돌아가는지 설명해 줄게.
 
 **HANNA:** Wie funktioniert sie denn?
 > 어떻게 돌아가는데요?
 
-**REHM:** Erst Vertrauen, dann Papier, eben.
+**REHM:** Erst Vertrauen, dann Papier.
 > 먼저 신뢰, 그다음 서류야.
 
 **REHM:** Vertrauen durch Jahre, Papier durch Notare.
 > 신뢰는 세월로, 서류는 공증인으로.
 
-**REHM:** Ach, ich habe in dreißig Jahren vierzehn Beratungsverträge mit Isarwerk abgeschlossen.
-> 아, 30년 동안 이자르베르크와 자문 계약을 열네 건 맺었어.
+**REHM:** Ach, ich habe in den letzten elf Jahren vierzehn Beratungsverträge mit Isarwerk abgeschlossen.
+> 아, 최근 11년 동안 이자르베르크와 자문 계약을 열네 건 맺었어.
 
 **HANNA:** Vierzehn? Mit demselben Unternehmen?
 > 열네 건이요? 같은 회사와?
@@ -101,7 +101,7 @@
 **REHM:** Genau, und jeder so dick wie ein Telefonbuch. Die Behörden lieben das.
 > 맞아, 하나하나가 전화번호부처럼 두꺼워. 관청은 그걸 좋아하지.
 
-**HANNA:** Das klingt nach enger Bindung, ja.
+**HANNA:** Das klingt ja nach enger Bindung.
 > 긴밀한 관계로 들리네요.
 
 **REHM:** Eng, aber nicht ungesund. Jedes Projekt hat seinen eigenen Vertrag.
@@ -110,13 +110,13 @@
 **REHM:** Wärmebild, Fahrzeugelektronik, Munitionszünder, Wartung, Schulung, Marktstudie.
 > 열화상, 차량 전자장비, 신관, 정비, 교육, 시장 조사.
 
-**REHM:** Trennung nach Sparten schützt vor Haftung und macht die Abrechnung übersichtlich.
+**REHM:** Trennung nach Sparten schützt eben vor Haftung und macht die Abrechnung übersichtlich.
 > 사업 부문별로 나누면 책임을 막고 정산이 투명해져.
 
 **HANNA:** Und wer prüft, ob die Beratung wirklich erbracht wurde?
 > 그럼 자문이 실제로 이루어졌는지는 누가 검증해요?
 
-**HANNA:** Ein Berater, der nur kassiert, ist ein Risiko für beide Seiten, ja.
+**HANNA:** Ein Berater, der nur kassiert, ist doch ein Risiko für beide Seiten.
 > 돈만 받는 컨설턴트는 양쪽에 위험이에요.
 
 **REHM:** Sehr gute Frage, die würde mir ein guter Jurist stellen. Dafür gibt es Tätigkeitsberichte.
@@ -125,7 +125,7 @@
 **REHM:** Ich schreibe sie, Isarwerk bestätigt.
 > 내가 쓰고 이자르베르크가 확인해.
 
-**REHM:** Am Ende landet alles im Ordner, den die Wirtschaftsprüfer jedes Jahr mit Hingabe überfliegen, eben.
+**REHM:** Am Ende landet alles im Ordner, den die Wirtschaftsprüfer jedes Jahr mit Hingabe überfliegen.
 > 마지막엔 감사인이 매년 정성껏 훑어보는 폴더에 들어가.
 
 **HANNA:** Überfliegen heißt, sie lesen nicht. Das ist ein Risiko, falls jemand genauer hinsieht.
@@ -137,26 +137,26 @@
 **REHM:** Aber genug von der Arbeit, du hast kaum etwas gegessen. Was hältst du von München?
 > 하지만 일 얘기는 그만, 거의 먹지도 않았잖아. 뮌헨은 어떻게 생각해?
 
-**HANNA:** Man weiß hier schnell, wer wen kennt. Das macht die Arbeit leichter, aber auch riskanter.
+**HANNA:** Man weiß hier ja schnell, wer wen kennt. Das macht die Arbeit leichter, aber auch riskanter.
 > 누가 누구를 아는지 금방 알게 되죠. 일은 쉬워지지만 위험도 커져요.
 
 **REHM:** Tja, das ist das Wahrste, was ich seit Tagen gehört habe.
-> 글쎄, 며칠 사이 들은 말 중 제일 맞는 말이야.
+> 허, 며칠 사이 들은 말 중 제일 맞는 말이야.
 
 **REHM:** Ich lade dich heute Nachmittag in mein Büro ein. Maximilianstraße, vierter Stock, ohne Aufzug.
 > 오늘 오후에 내 사무실로 초대할게. 막시밀리안 거리 4층, 엘리베이터 없어.
 
-**REHM:** Wer meine Papiere will, muss schwitzen.
+**REHM:** Wer meine Papiere will, muss halt schwitzen.
 > 내 서류를 보려면 땀을 흘려야지.
 
-**HANNA:** Dann bringe ich besser Wechselschuhe mit. Um wie viel Uhr?
+**HANNA:** Dann bringe ich wohl besser Wechselschuhe mit. Um wie viel Uhr?
 > 그럼 갈아 신을 신발을 가져오는 게 낫겠네요. 몇 시에요?
 
 **REHM:** Drei Uhr. Und trink deinen Tee, bevor er kalt wird.
 > 3시. 그리고 차 식기 전에 마셔.
 
-**REHM:** Eben, der Assam hier ist besser als die meisten Verträge, die ich kenne.
-> 바로 여기 아삼은 내가 아는 계약서 대부분보다 나아.
+**REHM:** Der Assam hier ist übrigens besser als die meisten Verträge, die ich kenne.
+> 여기 아삼은 내가 아는 계약서 대부분보다 나아.
 
 ## Szene 2 — In Rehms Büro · 뮌헨 막시밀리안 거리, 같은 날 오후 3시
 
@@ -178,10 +178,10 @@
 **REHM:** Gruber, du erzählst schon wieder Interna!
 > 그루버, 또 내부 사정을 떠벌리는군!
 
-**REHM:** Johanna, komm herein, setz dich in den Sessel am Fenster, halt.
+**REHM:** Johanna, komm herein, setz dich in den Sessel am Fenster.
 > 요한나, 들어와, 창가 안락의자에 앉아.
 
-**REHM:** Das ist mein Reich. Hier entscheidet sich das meiste, was nie in der Zeitung steht.
+**REHM:** Das ist mein Reich. Hier entscheidet sich eben das meiste, was nie in der Zeitung steht.
 > 여기가 내 왕국이야. 신문에 안 나오는 대부분이 여기서 결정되지.
 
 **HANNA:** Ein beeindruckendes Büro. So viele Ordner! Ist das alles Isarwerk?
@@ -190,7 +190,7 @@
 **REHM:** Genau, nur diese Wand, vierzehn Ordner, jeder mit einer Nummer auf dem Rücken.
 > 맞아, 이쪽 벽만이야, 열네 개 바인더, 각각 등에 번호가 있어.
 
-**REHM:** Sieh dir an, wie dick sie sind. Wer so etwas vorweisen kann, ist wie ein Arzt mit Diplom an der Wand.
+**REHM:** Sieh dir mal an, wie dick sie sind. Wer so etwas vorweisen kann, ist wie ein Arzt mit Diplom an der Wand.
 > 얼마나 두꺼운지 봐. 이런 걸 내보일 수 있는 사람은 벽에 졸업장 걸린 의사 같아.
 
 **HANNA:** Darf ich einen davon in die Hand nehmen? Ich möchte sehen, wie Sie Ihre Verträge strukturieren.
@@ -202,7 +202,7 @@
 **REHM:** Zweihundertdreißig Seiten, mit den Anlagen 1 bis 13. Jede Anlage ist von einem Notar beglaubigt.
 > 230쪽이고 부속서 1부터 13까지 있어. 부속서마다 공증인이 인증했지.
 
-**HANNA:** Zweihundertdreißig Seiten für einen Beratungsvertrag! Hier, Paragraf vier, die Vergütung, doch.
+**HANNA:** Zweihundertdreißig Seiten für einen Beratungsvertrag! Hier, Paragraf vier, die Vergütung.
 > 자문 계약서가 230쪽이라니요! 여기 제4조, 보수가 있네요.
 
 **HANNA:** Zwölf Prozent, fällig bei Genehmigungserteilung.
@@ -229,20 +229,20 @@
 **HANNA:** Bei öffentlich zugänglichem Wissen sehe ich das auch so. Wo beginnt der Zugang, den man nur gegen Gegenleistung bekommt?
 > 공개된 지식이라면 저도 그렇게 봐요. 대가를 치러야만 얻는 접근권은 어디서 시작하죠?
 
-**REHM:** Doch, das ist eine Grauzone, und ich liebe Grauzonen. Dort wird das Geld verdient.
-> 그래도 그건 회색지대고, 나는 회색지대를 사랑해. 거기서 돈이 벌리거든.
+**REHM:** Genau da ist die Grauzone, und ich liebe Grauzonen. Dort wird das Geld verdient.
+> 바로 거기가 회색지대고, 나는 회색지대를 사랑해. 거기서 돈이 벌리거든.
 
 **REHM:** Weißt du, was meine Verträge so sicher macht? Sie sind so umfangreich, dass kein Prüfer sagen kann, es fehle etwas.
 > 내 계약서가 왜 안전한지 알아? 너무 방대해서 어떤 감사인도 뭐가 빠졌다고 못 해.
 
-**REHM:** Ein dicker Vertrag ist ein Panzer.
+**REHM:** Ein dicker Vertrag ist eben ein Panzer.
 > 두꺼운 계약서는 갑옷이야.
 
 **HANNA:** Und wenn doch etwas fehlt? In diesem Ordner sind die Seiten nach Anlage 5 nicht mehr durchnummeriert.
 > 그래도 뭔가 빠지면요? 이 바인더는 부속서 5 이후로 쪽번호가 이어지지 않아요.
 
-**REHM:** Also, du hast Augen wie ein Falke. Das ist ein Layoutfehler der Druckerei.
-> 그러니까 매 같은 눈이로군. 인쇄소의 편집 오류야.
+**REHM:** Na, du hast Augen wie ein Falke. Das ist ein Layoutfehler der Druckerei.
+> 허, 매 같은 눈을 가졌구나. 인쇄소의 편집 오류야.
 
 **REHM:** Die Nummerierung wurde zweimal zurückgesetzt. Korrigiert haben wir es nie, weil es niemand bemerkt hat.
 > 번호가 두 번 초기화됐지. 아무도 눈치채지 못했으니 한 번도 안 고쳤어.
@@ -250,7 +250,7 @@
 **HANNA:** Und Anlage sieben? Im Verzeichnis ist sie aufgeführt, im Ordner steht dort nur ein Trennblatt.
 > 그럼 부속서 7은요? 목록엔 있는데 바인더 그 자리엔 구분 용지뿐이에요.
 
-**REHM:** Anlage sieben ist vertraulich und liegt beim Notar, aus Gründen des Wettbewerbs, klar.
+**REHM:** Anlage sieben ist vertraulich und liegt beim Notar, aus Gründen des Wettbewerbs.
 > 부속서 7은 기밀이라 경쟁상의 이유로 공증인에게 보관돼 있어.
 
 **REHM:** Das ist Standard, ich habe nichts zu verbergen. Gruber, bring uns bitte einen Kaffee!
@@ -267,8 +267,8 @@
 **HANNA:** Na ja, dann nehme ich zwei Brezeln und ein Stück Apfelstrudel, bitte. Zum Mitnehmen.
 > 뭐, 그럼 프레첼 두 개랑 사과 슈트루델 한 조각 주세요. 포장으로요.
 
-**GRUBER:** Frau Lehner, Sie auch hier? Ich hole mir jeden Tag um fünf einen Hefezopf.
-> 레너 씨, 여기서 또 만나네요? 저는 매일 5시에 효모 땋은 빵을 사요.
+**GRUBER:** Frau Lehner, Sie auch hier? Ich hole mir ja jeden Tag um fünf einen Hefezopf.
+> 레너 씨, 여기서 또 만나네요? 저는 매일 5시에 땋은 빵을 사요.
 
 **GRUBER:** Das ist mein kleines Laster. Herr Rehm weiß nichts davon, er hält mich für diszipliniert.
 > 제 작은 악습이에요. 렘 씨는 모르세요, 절제하는 사람인 줄 알아요.
@@ -291,11 +291,11 @@
 **HANNA:** Mit Karte, bitte. Und eine Quittung.
 > 카드로요. 영수증도 주세요.
 
-**GRUBER:** Sie sind aber sorgfältig. Herr Rehm sammelt auch jede Quittung.
+**GRUBER:** Sie sind ja sorgfältig. Herr Rehm sammelt auch jede Quittung.
 > 꼼꼼하시네요. 렘 씨도 영수증을 전부 모아요.
 
-**GRUBER:** Ein Mensch ohne Belege ist ein Mensch ohne Gedächtnis, sagt er, ja.
-> 증빙 없는 사람은 기억 없는 사람이라고 하시면서요.
+**GRUBER:** Ein Mensch ohne Belege ist ein Mensch ohne Gedächtnis, sagt er immer.
+> 증빙 없는 사람은 기억 없는 사람이라고 늘 하세요.
 
 **HANNA:** Da hat er recht. Arbeiten Sie schon lange für ihn?
 > 맞는 말이네요. 그분 밑에서 오래 일하셨어요?
@@ -306,7 +306,7 @@
 **GRUBER:** Seit elf Jahren. Ich dachte erst, es sei nur ein Übergang nach meinem Umzug aus Rostock.
 > 11년째예요. 처음엔 로스토크에서 이사 온 뒤 잠깐 있는 자리라고 생각했죠.
 
-**GRUBER:** Dann bin ich geblieben. Er ist anstrengend, aber großzügig, und er vergisst nie einen Geburtstag.
+**GRUBER:** Dann bin ich eben geblieben. Er ist anstrengend, aber großzügig, und er vergisst nie einen Geburtstag.
 > 그러다 남았어요. 힘든 분이지만 인심이 후하고 생일을 한 번도 안 잊어요.
 
 **HANNA:** Dann hat er wenigstens einen Vorzug. Mussten Sie viele Verträge selbst tippen?
@@ -356,7 +356,7 @@
 **SEKRETARIAT:** Für Zypern fragen Sie beim Registrar of Companies in Nikosia an. Das geht aber online.
 > 키프로스는 니코시아의 Registrar of Companies에 문의하세요. 온라인으로 돼요.
 
-**HANNA:** Das hatte ich befürchtet. Gibt es ein deutsches Register, in dem sie vorkommen könnte?
+**HANNA:** Das hatte ich schon befürchtet. Gibt es ein deutsches Register, in dem sie vorkommen könnte?
 > 그럴까 봐 걱정했어요. 이 회사가 나올 만한 독일 등기소가 있나요?
 
 **HANNA:** Zum Beispiel als Gesellschafterin?
@@ -365,7 +365,7 @@
 **SEKRETARIAT:** Ja, in der Gesellschafterliste einer GmbH, beim Handelsregister hinterlegt.
 > 네, 상업등기소에 보관되는 유한회사의 사원 명부에요.
 
-**SEKRETARIAT:** Wenn Sie wissen, welche GmbH, rufen Sie die Liste für ein paar Euro ab, eben.
+**SEKRETARIAT:** Wenn Sie wissen, welche GmbH, rufen Sie die Liste für ein paar Euro ab.
 > 어느 회사인지 아시면 몇 유로로 명부를 조회하실 수 있어요.
 
 **HANNA:** Das ist hilfreich. Und das Transparenzregister, mit den wirtschaftlich Berechtigten?
@@ -377,7 +377,7 @@
 **SEKRETARIAT:** Nur noch eingeschränkt, seit einem Urteil des Europäischen Gerichtshofs. Man braucht ein berechtigtes Interesse.
 > 유럽사법재판소 판결 이후 제한적으로만요. 정당한 이해관계가 있어야 해요.
 
-**SEKRETARIAT:** Journalisten und Organisationen gegen Geldwäsche haben es, Privatpersonen meist nicht, halt.
+**SEKRETARIAT:** Journalisten und Organisationen gegen Geldwäsche haben es, Privatpersonen meist nicht.
 > 기자와 자금세탁 방지 단체는 되지만 일반인은 대부분 안 돼요.
 
 **HANNA:** Klar, dann bleibt mir die Beantragung über meine Berufsgruppe. Danke für die klare Auskunft.
@@ -394,11 +394,11 @@
 **YUSUF:** Ich teile jetzt meinen Bildschirm. Siehst du die Tabelle?
 > 이제 화면 공유할게. 표 보여?
 
-**YUSUF:** Tja, das sind die vierzehn Verträge aus Rehms Büro, mit allen öffentlich auffindbaren Angaben.
-> 글쎄, 렘 사무실에서 본 열네 건 계약이야, 공개적으로 찾을 수 있는 정보 전부 넣었어.
+**YUSUF:** Also, das sind die vierzehn Verträge aus Rehms Büro, mit allen öffentlich auffindbaren Angaben.
+> 자, 렘 사무실에서 본 열네 건 계약이야, 공개적으로 찾을 수 있는 정보 전부 넣었어.
 
-**HANNA:** Eben, ich sehe sie. Der Vertragspartner rechts ist bei allen vierzehn identisch.
-> 바로 보여. 오른쪽 상대방이 열네 건 모두 똑같네.
+**HANNA:** Ja, ich sehe sie. Der Vertragspartner rechts ist bei allen vierzehn identisch.
+> 응, 보여. 오른쪽 상대방이 열네 건 모두 똑같네.
 
 **YUSUF:** Genau. «Aphrodite Consulting Services Limited», eingetragen in Limassol, Zypern.
 > 맞아. 「아프로디테 컨설팅 서비스 유한회사」, 키프로스 리마솔 등기야.
@@ -418,13 +418,13 @@
 **HANNA:** Das ist ein klassisches Briefkasten-Muster.
 > 전형적인 페이퍼 컴퍼니 패턴이야.
 
-**YUSUF:** Doch, und es wird noch dünner. Keine Angestellten, keine Betriebsstätte.
-> 그래도 더 얇아져. 직원도 영업장도 없어.
+**YUSUF:** Ja, und es wird noch dünner. Keine Angestellten, keine Betriebsstätte.
+> 맞아, 더 얇아져. 직원도 영업장도 없어.
 
-**YUSUF:** Die Adresse teilen sich zwölf Firmen.
+**YUSUF:** Die Adresse teilen sich schon zwölf Firmen.
 > 주소는 열두 회사가 공유해.
 
-**YUSUF:** Drei Direktoren, alle Treuhänder einer Kanzlei in Limassol, die Firmen gründet, doch.
+**YUSUF:** Drei Direktoren, alle Treuhänder einer Kanzlei in Limassol, die Firmen gründet.
 > 이사는 셋인데 전부 회사 설립 전문 리마솔 법무법인의 수탁자야.
 
 **HANNA:** Dann verwalten sie nur das Konto. Wer ist der wirtschaftlich Berechtigte?
@@ -478,11 +478,11 @@
 **YUSUF:** Tja, nur grobe. Isarwerk weist knapp vier Millionen Euro Beratungsaufwand aus.
 > 글쎄, 대략적인 것만. 이자르베르크는 400만 유로 가까운 자문 비용을 계상했어.
 
-**YUSUF:** Eben, das deckt sich ungefähr mit den zwölf Prozent Erfolgshonorar aus Rehms Verträgen.
-> 바로 렘 계약서의 12퍼센트 성공 보수와 대충 일치해.
+**YUSUF:** Das deckt sich übrigens ungefähr mit den zwölf Prozent Erfolgshonorar aus Rehms Verträgen.
+> 그게 렘 계약서의 12퍼센트 성공 보수와 대충 일치하기도 해.
 
-**YUSUF:** Genau, ich vermute, das Geld landet in Limassol und wandert von dort weiter.
-> 맞아, 돈이 리마솔에 모였다가 거기서 흘러간다고 봐.
+**YUSUF:** Darum vermute ich schon, das Geld landet in Limassol und wandert von dort weiter.
+> 그래서 돈이 리마솔에 모였다가 거기서 흘러간다고 봐.
 
 **HANNA:** Das ist eine Hypothese, kein Beweis. Judith soll nicht sagen, wir hätten zu schnell geschlossen.
 > 가설이지 증거는 아니야. 유디트가 우리가 너무 빨리 결론 냈다고 하면 안 되잖아.
@@ -490,13 +490,13 @@
 **YUSUF:** Ich schreibe es als Arbeitshypothese.
 > 작업 가설로 쓰고 있어.
 
-**YUSUF:** Jeder Schritt ist offen nachvollziehbar, nur die Schlussfolgerung ist meine, klar.
+**YUSUF:** Jeder Schritt ist offen nachvollziehbar, nur die Schlussfolgerung ist ja meine.
 > 모든 단계는 공개적으로 추적 가능하고, 결론만 내 거야.
 
 ## Szene 6 — Flugdaten · 호텔 객실, 수요일 오후 늦게
 
-**HANNA:** Du hast gesagt, du hast noch etwas, das nicht im Handelsregister steht. Was ist es?
-> 등기부에 없는 게 더 있다고 했잖아. 그게 뭐야?
+**HANNA:** Gibt es noch etwas, das nicht im Handelsregister steht?
+> 등기부에 없는 게 더 있어?
 
 **YUSUF:** Flugdaten. Rehm fliegt häufiger, als ein Mann seines Alters sollte.
 > 항공 데이터야. 렘은 그 나이 남자치고는 너무 자주 비행해.
@@ -504,13 +504,13 @@
 **YUSUF:** Meistens Linienflüge. Die Buchungen habe ich nicht.
 > 대부분 정기편이야. 예약은 못 봐.
 
-**YUSUF:** Doch, aber öffentliche Flugverfolgungsdienste zeigen, wann Privatmaschinen starten und landen.
-> 그래도 하지만 공개 항공 추적 서비스는 전용기가 언제 뜨고 내리는지 보여 줘.
+**YUSUF:** Aber öffentliche Flugverfolgungsdienste zeigen, wann Privatmaschinen starten und landen.
+> 하지만 공개 항공 추적 서비스는 전용기가 언제 뜨고 내리는지 보여 줘.
 
 **HANNA:** Hat er denn eine Privatmaschine?
 > 그가 전용기를 갖고 있어?
 
-**YUSUF:** Nein, aber eine Maschine einer Münchner Charterfirma flog neunmal in drei Jahren, ja.
+**YUSUF:** Nein, aber eine Maschine einer Münchner Charterfirma flog neunmal in drei Jahren.
 > 아니, 하지만 뮌헨 전세기 회사의 항공기가 3년간 아홉 번 날았어.
 
 **YUSUF:** Von Oberpfaffenhofen nach Larnaka.
@@ -537,7 +537,7 @@
 **YUSUF:** Ach, ich habe nur offene Quellen benutzt. Judith kann jede Zeile nachprüfen.
 > 아, 공개 출처만 썼어. 유디트가 한 줄 한 줄 검증할 수 있어.
 
-**HANNA:** Dann zieh keine Schlussfolgerung ohne Quelle.
+**HANNA:** Dann zieh mal keine Schlussfolgerung ohne Quelle.
 > 그럼 출처 없는 결론은 내리지 마.
 
 **HANNA:** Nur Daten und Quellen, kein Jargon.
@@ -572,8 +572,8 @@
 **NADINE:** Laut Handelsregisterauszug ist er Prokurist.
 > 등기 등본상 지배인이야.
 
-**NADINE:** Wichtiger: Der Betriebsratsvorsitzende hat mir anonym erzählt, die Beraterkosten sind stark gestiegen, eben.
-> 더 중요한 건, 노동조합 위원장이 익명으로 자문 비용이 급증했다고 말했어.
+**NADINE:** Wichtiger: Der Betriebsratsvorsitzende hat mir anonym erzählt, die Beraterkosten sind stark gestiegen.
+> 더 중요한 건, 종업원 평의회 위원장이 익명으로 자문 비용이 급증했다고 말했어.
 
 **HANNA:** Wie stark? Hast du eine Zahl?
 > 얼마나? 숫자는 있어?
@@ -581,8 +581,8 @@
 **NADINE:** Von zwei auf vier Millionen in vier Jahren.
 > 4년 사이에 200만에서 400만으로.
 
-**NADINE:** Eben, der Betriebsrat hat im Aufsichtsrat nachgefragt. Die Antwort war «strategische Positionierung am Weltmarkt».
-> 바로 노동자 대표가 감사회에 물었어. 답은 「세계 시장에서의 전략적 입지 확보」였대.
+**NADINE:** Der Betriebsrat hat dann im Aufsichtsrat nachgefragt. Die Antwort war «strategische Positionierung am Weltmarkt».
+> 종업원 평의회가 그래서 감사회에 물었어. 답은 「세계 시장에서의 전략적 입지 확보」였대.
 
 **HANNA:** Ein schöner Satz, der nichts sagt. Dasselbe Muster habe ich heute auch gefunden.
 > 아무 말도 안 하는 멋진 문장이네. 나도 오늘 같은 패턴을 찾았어.
@@ -614,7 +614,7 @@
 **NADINE:** Wann hören wir wieder voneinander?
 > 언제 다시 연락할까?
 
-**HANNA:** Wenn ich Neues habe, rufe ich an, wie versprochen, auch wenn ich ungern telefoniere, halt.
+**HANNA:** Wenn ich Neues habe, rufe ich an, wie versprochen, auch wenn ich ungern telefoniere.
 > 새로운 게 생기면 약속대로 전화할게, 통화는 싫어하지만.
 
 ## Szene 8 — Der Supermarkt · 뮌헨 슈바빙 슈퍼마켓, 수요일 밤
@@ -632,7 +632,7 @@
 > 카드로요. 여기 탄산 없는 물도 있나요?
 
 **KASSIERER:** Im dritten Gang, rechts, unten. Die Flaschen lege ich gern beiseite.
-> 3번 통로 오른쪽 아래에 있어요. 병은 따로 두었다 바꿔 드릴게요.
+> 3번 통로 오른쪽 아래에 있어요. 병은 제가 따로 빼 둘게요.
 
 **HANNA:** Freundlich, aber ich behalte sie. Danke, bis bald vielleicht.
 > 친절하시네요, 하지만 그냥 가져갈게요. 감사해요, 또 볼지도 몰라요.
@@ -643,7 +643,7 @@
 ## Szene 9 — Ein Anruf am späten Abend · 호텔 객실, 수요일 밤 10시
 
 **REHM:** Johanna, ich hoffe, ich störe nicht. Du bist doch eine, die auch abends arbeitet.
-> 요한나, 방해하지 않았길 바라. 당신은 저녁에도 일하는 사람이잖아.
+> 요한나, 방해하지 않았길 바라. 너는 저녁에도 일하는 사람이잖아.
 
 **HANNA:** Guten Abend, Herr Rehm. Ich lese gerade, also keine Störung.
 > 안녕하세요, 렘 씨. 책을 읽고 있어서 방해는 아니에요.
@@ -652,7 +652,7 @@
 > 제 번호는 어떻게 아셨어요?
 
 **REHM:** Von deiner Visitenkarte, Kind. Die hast du mir vorgestern in der Bar gegeben, schon vergessen?
-> 당신 명함에서지, 아가씨. 그저께 바에서 줬잖아, 벌써 잊었어?
+> 네 명함에서지, 아가씨. 그저께 바에서 줬잖아, 벌써 잊었어?
 
 **REHM:** Ich habe heute Nachmittag mit Gruber gesprochen. Ihr habt einen Kaffee getrunken, sagt sie.
 > 오늘 오후에 그루버와 이야기했어. 둘이 커피를 마셨다더군.
@@ -661,7 +661,7 @@
 > 네, 제과점에서 우연히 만났어요.
 
 **HANNA:** Sie ist sehr sympathisch und hat von Ihrer Großzügigkeit gesprochen.
-> 아주 호감 가는 분이고 당신의 후한 마음에 대해 얘기하더군요.
+> 아주 호감 가는 분이고 렘 씨의 후한 마음에 대해 얘기하더군요.
 
 **REHM:** Gruber redet gern, das ist ihr Charme. Ich weiß eben gern, mit wem meine Leute reden.
 > 그루버는 말이 많은데 그게 매력이지. 내 사람들이 누구와 이야기하는지 알고 싶은 것뿐이야.
@@ -672,23 +672,23 @@
 **HANNA:** Ich verstehe. Dann sage ich Ihnen auch, mit wem ich spreche, wenn es wichtig ist.
 > 이해해요. 그럼 중요할 땐 제가 누구와 이야기하는지도 말씀드릴게요.
 
-**HANNA:** Das wäre fair.
+**HANNA:** Das wäre doch fair.
 > 그게 공정하겠죠.
 
-**REHM:** Du lernst schnell. Ich rufe an, weil ich dich übermorgen zum Abendessen einladen möchte.
+**REHM:** Du lernst ja schnell. Ich rufe an, weil ich dich übermorgen zum Abendessen einladen möchte.
 > 빨리 배우는군. 모레 저녁 식사에 초대하려고 전화했어.
 
 **REHM:** Ein paar Freunde aus Wien und Zürich möchten gern eine Compliance-Expertin kennenlernen.
 > 비엔나와 취리히에서 온 친구 몇 명이 컴플라이언스 전문가를 알고 싶어 해.
 
-**HANNA:** Das ist freundlich. Welche Branche sind diese Freunde?
+**HANNA:** Das ist freundlich. Aus welcher Branche sind diese Freunde?
 > 친절하시네요. 그 친구분들은 무슨 업계예요?
 
 **REHM:** Banken, Stiftungen, Anwälte. Sehr honorig.
 > 은행, 재단, 변호사. 아주 점잖아.
 
 **REHM:** Du wirst sie mögen, denn du stellst die Fragen, die sie sich nie stellen würden.
-> 당신은 그들을 좋아하게 될 거야, 그들이 스스로에게 절대 안 던지는 질문을 던지니까.
+> 너는 그들을 좋아하게 될 거야, 그들이 스스로에게 절대 안 던지는 질문을 던지니까.
 
 **HANNA:** Das klingt nach einem interessanten Abend. Ich prüfe meinen Kalender und melde mich morgen.
 > 흥미로운 저녁이 될 것 같네요. 일정을 확인하고 내일 연락드릴게요.
@@ -696,7 +696,7 @@
 **REHM:** Tu das. Und, Johanna, eine Kleinigkeit: Wenn du Fragen zu meinen Verträgen hast, frag mich.
 > 그렇게 해. 그리고 요한나, 사소한 일인데 내 계약서에 질문이 있으면 나한테 물어.
 
-**REHM:** Fragen, die man bei Dritten stellt, kommen immer irgendwie bei mir an, doch.
+**REHM:** Fragen, die man bei Dritten stellt, kommen immer irgendwie bei mir an.
 > 제삼자에게 하는 질문은 어떻게든 항상 내게 도착하거든.
 
 **HANNA:** Danke für den Hinweis. Ich bin dann wohl besser auf der Hut. Gute Nacht, Herr Rehm.
@@ -707,8 +707,8 @@
 
 ## Szene 10 — Der fehlende Anhang · 호텔 객실, 수요일 밤
 
-**YUSUF:** Doch, ich habe noch eine Sache, die dir gefallen wird.
-> 그래도 하나 더 있는데 마음에 들 거야.
+**YUSUF:** Ich habe da noch eine Sache, die dir gefallen wird.
+> 하나 더 있는데 마음에 들 거야.
 
 **YUSUF:** Also, du hast mir gestern Fotos der Vertragsseiten aus Rehms Büro geschickt.
 > 그러니까 어제 렘 사무실에서 찍은 계약서 사진을 보내 줬잖아.
@@ -734,13 +734,13 @@
 **HANNA:** Rehm hat gesagt, sie sei vertraulich.
 > 렘은 기밀이라고 했어.
 
-**YUSUF:** Wer bei einem so dicken Vertrag sechzehn Seiten herausnimmt, hat gute Gründe, klar.
+**YUSUF:** Wer bei einem so dicken Vertrag sechzehn Seiten herausnimmt, hat gute Gründe.
 > 이렇게 두꺼운 계약서에서 16쪽을 빼는 사람은 좋은 이유가 있어.
 
 **YUSUF:** Das ist der Teil, der fehlt.
 > 그게 빠진 부분이야.
 
-**HANNA:** Kessler hat dieselbe Anlage am Telefon erwähnt, nach Nadines Bericht, ja.
+**HANNA:** Kessler hat dieselbe Anlage am Telefon erwähnt, nach Nadines Bericht.
 > 나딘의 말로는 케슬러도 전화로 같은 부속서를 언급했어.
 
 **HANNA:** Es gibt also mindestens zwei Menschen, die darüber nur flüstern.
@@ -782,7 +782,7 @@
 **YUSUF:** Leuchtet ein. Gut, ich suche weiter.
 > 납득돼. 좋아, 계속 찾을게.
 
-**YUSUF:** Aber Hanna, wenn es diese Schrift ist, reden wir nicht mehr nur über Beratungsverträge, eben.
+**YUSUF:** Aber Hanna, wenn es diese Schrift ist, reden wir nicht mehr nur über Beratungsverträge.
 > 하지만 한나, 이 필체가 맞다면 우리는 더 이상 자문 계약만 이야기하는 게 아니야.
 
 ## Schlüsselausdrücke (핵심 표현)
@@ -791,7 +791,7 @@
 |---|---|---|
 | 1 | der Beratungsvertrag | 자문 계약 |
 | 2 | das Erfolgshonorar | 성공 보수 |
-| 3 | die Anlage zum Vertrag | 계약 부속서 |
+| 3 | die Anlage | (계약) 부속서 |
 | 4 | der Handelsregisterauszug | 상업등기 등본 |
 | 5 | die Gesellschafterliste | (유한회사) 사원 명부 |
 | 6 | das Transparenzregister | 투명성 등기부 |
@@ -799,7 +799,7 @@
 | 8 | die Briefkastenfirma | 페이퍼 컴퍼니 |
 | 9 | das Konnossement | 선하증권 |
 | 10 | die Ausfuhranmeldung | 수출 신고 |
-| 11 | in einer Grauzone arbeiten | 회색지대에서 일하다 |
+| 11 | die Grauzone | 회색지대 |
 | 12 | die Arbeitshypothese | 작업 가설 |
 | 13 | die Schlussfolgerung | 결론·추론 |
 | 14 | auf der Hut sein | 경계하다 |
@@ -839,7 +839,7 @@
 | Zahlen Sie bar oder mit Karte? | Mit Karte, bitte. | Bar, bitte, und eine Quittung dazu. | 현금이세요, 카드세요? / 카드로 할게요. · 현금으로요, 영수증도 주세요. |
 | Möchten Sie Wasser, Kaffee oder einen Keks? | Ein Wasser wäre wunderbar, danke. | Einen Kaffee, bitte. | 물, 커피, 쿠키 드릴까요? / 물 한 잔이면 좋겠어요. · 커피 주세요. |
 | Um wie viel Uhr? | Drei Uhr. | Um drei, nachmittags. | 몇 시에요? / 3시요. · 오후 3시요. |
-| Wie lange arbeiten Sie schon für ihn? | Seit elf Jahren. | Schon elf Jahre, ja. | 그분 밑에서 얼마나 일하셨어요? / 11년째예요. · 벌써 11년이에요. |
+| Wie lange arbeiten Sie schon für ihn? | Seit elf Jahren. | Schon elf Jahre. | 그분 밑에서 얼마나 일하셨어요? / 11년째예요. · 벌써 11년이에요. |
 | Wie alt ist die Firma? | Elf Jahre. | Vor elf Jahren gegründet. | 그 회사는 얼마나 됐어? / 11년이야. · 11년 전에 설립됐어. |
 | Kann ich dort selbst nachsehen? | Nur mit berechtigtem Interesse. | Leider nur eingeschränkt. | 제가 직접 열람할 수 있나요? / 정당한 이해관계가 있을 때만요. · 유감스럽지만 제한적으로만요. |
 

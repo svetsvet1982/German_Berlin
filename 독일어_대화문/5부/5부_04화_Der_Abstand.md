@@ -5,7 +5,7 @@
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 감시 탐지(Surveillance detection route) — 의미 있는 정차, 병목 지점 활용, 같은 얼굴의 반복 확인, 트램 막판 하차, 복장 변화
 - 일상 대화 장면: Szene 2 (트램 정류장에서 길 묻기·승차권 구입), Szene 3 (빵집에서 길 묻기·주문)
-- 이전 화 요약: 한나는 BfV의 Paul과 협의하고 Judith의 법적 검토를 거쳐 시민 자원봉사자 «Lena Fischer»로 위장해 드레스덴의 AZL 지구 사무소에 투입되기로 했다. 면접관이 이력서를 보며 "어디서 본 적 있는데요"라고 말했지만 그녀는 자원봉사 자리를 얻었다.
+- 이전 화 요약: 한나는 BfV의 Paul과 협의하고 유디트의 법적 검토를 거쳐 시민 자원봉사자 «Lena Fischer»로 위장해 드레스덴의 AZL 지구 사무소에 투입되기로 했다. 면접관이 이력서를 보며 "어디서 본 적 있는데요"라고 말했지만 그녀는 자원봉사 자리를 얻었다.
 - 다음 화 후크: 사무소 서랍 속에서 Seidel의 이름이 적힌 오래된 메모가 나온다.
 
 ## 등장인물
@@ -59,7 +59,7 @@
 > 맞는 말씀이에요. 그건 그렇고, 어제 저녁에 어떤 남자가 찾았어요.
 
 **HANNA:** Wirklich? Hat er seinen Namen genannt?
-> 정말요? 이름을 말했어요?
+> 정말요? 이름을 말했나요?
 
 **FRAU LEHMANN:** Nein, ich habe auch nichts verraten.
 > 아뇨, 저도 아무 말 안 했어요.
@@ -96,7 +96,7 @@
 **PASSANTIN:** Der linke ist leider schon seit Wochen kaputt. Nehmen Sie den rechten.
 > 왼쪽 건 안타깝게도 몇 주째 고장이에요. 오른쪽 걸 쓰세요.
 
-**PASSANTIN:** Na, erst die Zone, dann die Karte.
+**PASSANTIN:** Also erst die Zone, dann die Karte.
 > 먼저 구역, 그다음 승차권이에요.
 
 **HANNA:** Dresden ist doch eine einzige Zone, oder?
@@ -206,8 +206,8 @@
 **BÄCKERIN:** Manche stehen eben gern vor Bäckereien und riechen am Brot.
 > 어떤 사람들은 빵집 앞에 서서 빵 냄새 맡는 걸 좋아하죠.
 
-**HANNA:** Na ja, wohl. Schönen Tag noch!
-> 그렇겠죠. 좋은 하루 보내세요!
+**HANNA:** Na ja, kann sein. Schönen Tag noch!
+> 그럴 수도 있죠. 좋은 하루 보내세요!
 
 **BÄCKERIN:** Ihnen auch, und viel Erfolg bei der neuen Arbeit.
 > 손님도요, 새 일 잘되길 바라요.
@@ -372,13 +372,13 @@
 **HANNA:** Ja, bitte, für den Umtausch. Danke!
 > 네, 부탁해요, 교환할 수도 있으니까요. 고마워요!
 
-## Szene 6 — Café am Postplatz · 카페, 한낮
+## Szene 6 — Café am Postplatz · 카페, 오전 11시 무렵
 
 **HANNA:** Ich bin zweimal im Kreis gefahren, einmal mit der Elf, einmal mit der Neun.
 > 나 두 번 빙 돌아서 탔어, 한 번은 11번, 한 번은 9번으로.
 
-**HANNA:** Ja, bis zur Kreuzung, dann nicht mehr.
-> 교차로까지만, 그다음엔 아니야.
+**HANNA:** Sie sind mir nur bis zur Kreuzung gefolgt, dann nicht mehr.
+> 교차로까지만 따라왔고, 그다음엔 아니야.
 
 **YUSUF:** Dann kennen sie dein Ziel schon.
 > 그럼 네 목적지를 이미 아는 거네.
@@ -408,7 +408,7 @@
 > 바흐슈츠 엘베라. 그 뒤에 누가 있어?
 
 **YUSUF:** Geschäftsführer ist offiziell ein Frührentner. Aber zwei der Gesellschafter standen früher in den Listen der Alten Kameraden.
-> 대표는 공식적으로 조기 퇴직자야. 그런데 주주 중 둘은 예전에 알테 카메라덴 명단에 올라 있었어.
+> 대표는 공식적으로 조기 퇴직자야. 그런데 주주 중 둘은 예전에 «옛 동지들» 명단에 올라 있었어.
 
 **HANNA:** Und?
 > 그리고?
@@ -456,7 +456,7 @@
 > 그리고 단독 행동은 하지 말래. 인용하자면 "영웅 놀음 말고 메모만."
 
 **HANNA:** Das klingt nach ihm. Sag ihm, ich halte mich an die Dienstvorschrift, solange sie mir nicht im Weg steht.
-> 폴답네. 규정이 방해되지 않는 한 근무 규정을 따른다고 전해 줘.
+> 폴답네. 방해만 안 되면 근무 규정을 따르겠다고 전해 줘.
 
 **YUSUF:** Das richte ich lieber nicht aus, sonst bekommt er Kopfschmerzen.
 > 그건 전하지 않는 게 낫겠어, 안 그러면 폴이 두통 생겨.
@@ -485,12 +485,12 @@
 > 괜찮아, 첫날엔 누구나 헤매.
 
 **TOBIAS:** Komm, ich zeige dir den Raum. Hier vorne ist der Empfang, dahinter die Wahlkampfzentrale.
-> 와, 방을 보여 줄게. 여기 앞쪽이 접수대고 그 뒤가 선거 운동 본부야.
+> 자, 방을 보여 줄게. 여기 앞쪽이 접수대고 그 뒤가 선거 운동 본부야.
 
 **TOBIAS:** Und ganz hinten sitzt Sabine.
 > 그리고 맨 뒤에 자비네가 앉아 있어.
 
-**SABINE:** Also, Sabine Krug, ich mache die Finanzen.
+**SABINE:** Sabine Krug, ich mache die Finanzen.
 > 자비네 크룩이에요, 재무를 맡고 있어요.
 
 **SABINE:** Ich sage gleich Sie, solange wir uns nicht länger kennen, falls es Ihnen nichts ausmacht.
@@ -713,7 +713,7 @@
 > 감시자가 셋이 아니라 둘이었다고 얼마나 확신해?
 
 **HANNA:** Es waren drei, wenn ich die Frau mit dem Rucksack mitzähle. Und ich zähle sie mit.
-> 배낭 멘 여자를 센다면 셋이야. 그리고 난 센다고 봐.
+> 배낭 멘 여자를 센다면 셋이야. 그리고 난 세고 있어.
 
 **HANNA:** Der Ältere beschattet, der Jüngere übernimmt, und die Frau sichert die Haltestellen.
 > 나이 많은 쪽이 미행하고 젊은 쪽이 인계받고, 여자는 정류장을 확인해.
@@ -837,7 +837,7 @@
 | Wie viel macht das zusammen mit dem Kaffee? | Drei Euro sechzig. | Das macht drei Euro sechzig. | 커피랑 합쳐서 얼마예요? / 3유로 60센트예요. |
 | Welche Bahn fährt von hier zum Hauptbahnhof? | Die Elf fährt direkt dorthin. | Mit der Elf, die fährt direkt. | 여기서 중앙역 가는 트램은 어느 거예요? / 11번이 직통으로 가요. |
 | Wie sah er denn aus? | Mittelgroß, Mitte fünfzig, mit dunkler Mütze. | Mitte fünfzig, graue Jacke und dunkle Mütze. | 어떻게 생겼었어요? / 중간 키에 쉰다섯쯤, 어두운 모자를 썼어요. · 쉰다섯쯤에 회색 재킷, 어두운 모자예요. |
-| Was ist der Halter des Kombis? | Eine Wachschutz Elbe GmbH aus Hamburg. | Die Firma heißt Wachschutz Elbe, aus Hamburg. | 왜건 소유자는 누구야? / 함부르크의 바흐슈츠 엘베 유한회사야. |
+| Wer ist der Halter des Kombis? | Eine Wachschutz Elbe GmbH aus Hamburg. | Die Firma heißt Wachschutz Elbe, aus Hamburg. | 왜건 소유자는 누구야? / 함부르크의 바흐슈츠 엘베 유한회사야. |
 | Wo liegt das alte Zeug? | Im Schrank hinter dir, in den unteren Schubladen. | In den unteren Schubladen im Schrank. | 오래된 물건은 어디 있어? / 네 뒤 캐비닛 아래쪽 서랍에 있어. |
 
 ## 화 끝 한 줄 (Cliffhanger)

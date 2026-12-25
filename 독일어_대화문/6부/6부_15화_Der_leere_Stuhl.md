@@ -38,20 +38,20 @@
 **HANNA:** Ja, der sieht ziemlich alt aus.
 > 응, 꽤 낡아 보이네.
 
-**PAUL:** Der hat mal mein Geld geschluckt.
-> 저거 한번 내 돈을 삼켰어.
+**PAUL:** Der hat mal mein Geld geschluckt, ohne Beleg.
+> 저거 한번 내 돈을 삼켰어, 영수증도 없이.
 
-**PAUL:** Genau, ohne Beleg. Nimm die Karte.
-> 맞아, 영수증도 없이. 카드로 해.
+**PAUL:** Nimm die Karte.
+> 카드로 해.
 
 **HANNA:** Mach ich. Wie lange dauert die Verhandlung?
 > 그럴게. 심리는 얼마나 걸려?
 
-**PAUL:** Also zwei bis drei Stunden, eher mehr.
-> 그러니까 두세 시간, 더 걸릴 수도.
+**PAUL:** Zwei bis drei Stunden, eher mehr.
+> 두세 시간, 더 걸릴 수도 있어.
 
-**PAUL:** Eben. Nimm den Tagestarif.
-> 그렇지. 하루권으로 해.
+**PAUL:** Nimm den Tagestarif.
+> 하루권으로 해.
 
 **AUTOMAT:** Bitte geben Sie Ihr Kennzeichen ein und bestätigen Sie mit der grünen Taste. Der Tagestarif beträgt achtzehn Euro. Bitte stecken Sie Ihre Karte ein.
 > 번호판을 입력하고 녹색 버튼으로 확인해 주세요. 하루권 요금은 18유로입니다. 카드를 꽂아 주세요.
@@ -71,8 +71,8 @@
 **HANNA:** Dann habe ich die Nachtschicht im Hotel angerufen. Keine Nachfrage, keine Fremden.
 > 그다음 호텔 야간 근무자에게 전화했어. 문의도 낯선 사람도 없었대.
 
-**PAUL:** Na ja, trotzdem traue ich der Ruhe nicht.
-> 뭐, 그래도 이 고요함은 못 믿겠어.
+**PAUL:** Trotzdem traue ich der Ruhe nicht.
+> 그래도 이 고요함은 못 믿겠어.
 
 **HANNA:** Warum nicht?
 > 왜 못 믿는데?
@@ -101,7 +101,7 @@
 **HANNA:** Wahrscheinlich kein Zufall, klar. Komm, gehen wir hinauf.
 > 아마 우연이 아니겠지. 가자, 올라가자.
 
-## Szene 2 — Kantine im Justizpalast, München · 사법궁 구내식당, 아침 8시 반
+## Szene 2 — Kantine im Justizpalast, München · 사법궁 구내식당, 아침 8시 무렵
 
 **JUDITH:** Da bist du ja, Hanna. Ich habe schon einen Platz am Fenster.
 > 왔구나, Hanna. 창가 자리를 벌써 잡아 놨어.
@@ -226,7 +226,7 @@
 > 위협요? 아니요. 감시받는 느낌은 있지만 수십 년간 일상이었으니까요.
 
 **HANNA:** Beobachtet von wem? Doch nicht nur von den Beamten?
-> 누구에게 감시당해요? 경찰관들만은 아니죠?
+> 누구에게 감시당하시는 거죠? 경찰관들만은 아니죠?
 
 **EMIL:** Von den Beamten, das ist ihr Auftrag. Alles andere ist nur ein Gefühl.
 > 경찰관들에게요, 그게 임무니까요. 나머지는 느낌일 뿐입니다.
@@ -240,7 +240,7 @@
 **EMIL:** Jetzt soll mal jemand zusammenzählen. Kein Heldentum, keine Rache.
 > 이제는 누군가 한 번 합산해 줬으면 해요. 영웅심도 복수도 아닙니다.
 
-**HANNA:** Klar. Gilt Ihre Bedingung noch, dass nur ich das Buch bekomme?
+**HANNA:** Verstehe. Gilt Ihre Bedingung noch, dass nur ich das Buch bekomme?
 > 알겠어요. 저만 장부를 받는다는 조건은 여전히 유효한가요?
 
 **EMIL:** Ja, aus einem einfachen Grund. Sie sind die Tochter Ihrer Mutter.
@@ -250,7 +250,7 @@
 > 무슨 말씀이세요?
 
 **EMIL:** Ihre Mutter hat mal etwas getan, das ich nie vergessen habe. Mehr nach der Aussage, versprochen.
-> 어머님이 한때 제가 잊지 못할 일을 하셨어요. 더는 증언 뒤에, 약속드려요.
+> 어머님이 한때 제가 잊지 못할 일을 하셨어요. 자세한 얘기는 증언 뒤에, 약속드려요.
 
 **HANNA:** Dann warte ich. Frau Maier hat angeregt, dass Sie mir das Buch hier im Flur geben.
 > 그럼 기다릴게요. 검사 Maier 씨가 장부를 여기 복도에서 제게 주도록 권했어요.
@@ -268,15 +268,15 @@
 > 물론이죠. 복도 끝 모퉁이 왼쪽이에요. 경찰관이 동행할까요?
 
 **EMIL:** Nein, bitte nicht, das wäre mir peinlich. Halten Sie bitte Mantel und Brille?
-> 아니요, 부끄럽습니다. 외투와 안경 좀 들어 주시겠어요?
+> 아니요, 그건 민망합니다. 외투와 안경 좀 들어 주시겠어요?
 
 **EMIL:** Die Brille beschlägt eben, wenn ich nervös bin. Ich bin gleich zurück.
 > 긴장하면 안경에 김이 서려서요. 금방 돌아오겠습니다.
 
-## Szene 4 — Flur vor Saal 3 · 3호 법정 앞 복도, 몇 분 뒤
+## Szene 4 — Flur vor Saal 3 · 3호 법정 앞 복도, 십여 분 뒤
 
-**HANNA:** Paul, ich habe Emils Mantel und Brille. Er ist seit zwei Minuten weg.
-> Paul, Emil의 외투와 안경이 나한테 있어. 간 지 2분이야.
+**HANNA:** Paul, ich habe Emils Mantel und Brille. Er ist seit zwölf Minuten weg.
+> Paul, Emil의 외투와 안경이 나한테 있어. 간 지 12분이야.
 
 **PAUL:** Das ist doch ziemlich lang.
 > 꽤 길긴 하네.
@@ -296,8 +296,8 @@
 **HANNA:** Warte, ich gehe mal selbst. Du bleibst hier.
 > 기다려, 내가 직접 가 볼게. 넌 여기 있어.
 
-**HANNA:** Sag Judith, die Staatsanwältin soll bei Verzögerung zur Vorsitzenden gehen.
-> Judith에게 전해 줘. 지연되면 검사가 재판장에게 가 보라고.
+**HANNA:** Sag Judith, sie soll bei Verzögerung zur Vorsitzenden gehen.
+> Judith에게 전해 줘. 지연되면 재판장에게 가 보라고.
 
 **PAUL:** Verstanden. Ich höre mit.
 > 알았어. 같이 들을게.
@@ -308,8 +308,8 @@
 **WACHTMEISTER:** Entschuldigung, suchen Sie jemanden? Hier hinten ist nur der Zugang zu den Toiletten und zur Personaltreppe.
 > 실례합니다, 누구 찾으세요? 이 뒤는 화장실과 직원용 계단으로 가는 통로뿐이에요.
 
-**HANNA:** Hanna Becker, Dienstausweis. Vor drei Minuten ging ein älterer Herr hier hinein, grauer Anzug, braune Mappe.
-> Hanna Becker, 공무원증이에요. 3분 전에 회색 정장에 갈색 서류철을 든 연세 드신 신사가 들어갔어요.
+**HANNA:** Hanna Becker, Dienstausweis. Vor zwölf Minuten ging ein älterer Herr hier hinein, grauer Anzug, braune Mappe.
+> Hanna Becker, 공무원증이에요. 12분 전에 회색 정장에 갈색 서류철을 든 연세 드신 신사가 들어갔어요.
 
 **HANNA:** Haben Sie ihn gesehen?
 > 보셨나요?
@@ -361,8 +361,8 @@
 **SICHERHEIT:** Kamera zwei deckt den Flur eben bis zur Ecke ab.
 > 2번 카메라가 모퉁이까지 복도를 비춰요.
 
-**SICHERHEIT:** Acht Uhr einundfünfzig. Er geht gerade und langsam, ohne sich umzusehen.
-> 8시 51분. 곧게 천천히 걷고 주변을 둘러보지 않아요.
+**SICHERHEIT:** Acht Uhr einundfünfzig. Er geht gerade und langsam.
+> 8시 51분. 곧게 천천히 걸어요.
 
 **PAUL:** Ist das also die letzte Aufnahme von ihm?
 > 그럼 이게 그의 마지막 영상인가요?
@@ -424,7 +424,7 @@
 ## Szene 6 — Sicherheitszentrale, Videoanruf · 같은 경비실, 화상 연결
 
 **YUSUF:** Ich bin zugeschaltet. Judith hat die Freigabe geschickt, die Haustechnik die Türprotokolle. Ich baue euch eine Zeitleiste.
-> 연결됐어. Judith가 승인서를, 시설 관리가 문 기록을 보냈어. 시간표를 만들어 줄게.
+> 연결됐어요. Judith가 승인서를, 시설 관리가 문 기록을 보냈어요. 시간표를 만들어 드릴게요.
 
 **HANNA:** Also, Yusuf: erst die festen Punkte.
 > 자, Yusuf, 고정된 지점부터.
@@ -433,28 +433,28 @@
 > Emil은 대체 언제 건물에 도착했어?
 
 **YUSUF:** Haupteingang, acht Uhr dreiundzwanzig, laut Kamera eins. Mit zwei Beamten.
-> 정문, 8시 23분, 1번 카메라 기준이야. 경찰관 둘과 함께.
+> 정문, 8시 23분, 1번 카메라 기준이에요. 경찰관 둘과 함께요.
 
 **YUSUF:** Die Mappe? Wurde durchleuchtet, ja, nichts beanstandet.
-> 서류철? 엑스레이 검사했고 이상 없었어.
+> 서류철요? 엑스레이 검사했고 이상 없었어요.
 
 **HANNA:** Also eine Aktenmappe mit Papieren?
 > 그러니까 서류가 든 서류철이란 거지?
 
 **YUSUF:** Genau. Echt gefüllt, würde ich sagen.
-> 맞아. 내용물도 진짜였다고 봐.
+> 맞아요. 내용물도 진짜였다고 봐요.
 
 **YUSUF:** Acht Uhr einunddreißig erreicht er den Flur. Das Bild ist klar.
-> 8시 31분에 복도에 도착해. 화면은 선명해.
+> 8시 31분에 복도에 도착해요. 화면은 선명해요.
 
 **YUSUF:** Acht Uhr einundfünfzig geht er los. Vor der Ecke bleibt er kurz stehen, dann geht er hinein.
-> 8시 51분에 출발해. 모퉁이 앞에서 잠시 멈췄다가 들어가.
+> 8시 51분에 출발해요. 모퉁이 앞에서 잠시 멈췄다가 들어가요.
 
 **PAUL:** Er bleibt stehen? Das ist neu. Schaut er sich um oder spricht er mit jemandem?
 > 멈춘다고? 처음 듣는 얘기야. 둘러봐, 아니면 누구랑 얘기해?
 
 **YUSUF:** Er schaut nach oben, als suche er etwas, und nickt kurz, wie bei einem Zeichen.
-> 위쪽을 보며 뭔가 찾는 것 같더니 신호라도 받은 듯 짧게 끄덕여.
+> 위쪽을 보며 뭔가 찾는 것 같더니 신호라도 받은 듯 짧게 끄덕여요.
 
 **HANNA:** Ein Zeichen? Von wem, zu wem?
 > 신호? 누구한테서, 누구에게?
@@ -463,10 +463,10 @@
 > 그냥 스스로를 진정시키는 걸 수도 있어.
 
 **YUSUF:** Das kann ich nicht sagen.
-> 그건 말 못 해.
+> 그건 말 못 해요.
 
 **YUSUF:** Neun Uhr zwei vierzig: Jemand öffnet die Tür der Personaltreppe von innen, ohne Karte.
-> 9시 2분 40초, 누군가 카드 없이 직원용 계단 문을 안쪽에서 열어.
+> 9시 2분 40초, 누군가 카드 없이 직원용 계단 문을 안쪽에서 열어요.
 
 **PAUL:** Kamera drei im Treppenhaus ist außer Betrieb. Wir haben also nur eine Tür und einen verschwundenen Mann.
 > 계단실 3번 카메라는 작동하지 않아. 그러니까 문 하나와 사라진 남자뿐이야.
@@ -475,7 +475,7 @@
 > 정비 작업 날짜를 확인해 줘.
 
 **YUSUF:** Klar, mache ich. Ich melde mich.
-> 물론, 할게. 알려 줄게.
+> 물론이죠, 할게요. 곧 알려 드릴게요.
 
 **HANNA:** Entweder hat Emil die Tür selbst geöffnet, oder jemand hat sie ihm geöffnet.
 > Emil이 문을 직접 열었거나 누가 열어 준 거야.
@@ -484,19 +484,19 @@
 > 기록만으로는 안 보여.
 
 **YUSUF:** Doch, ein bisschen: Drucksensor am Griff.
-> 아니, 조금은 돼. 손잡이에 압력 센서가 있어.
+> 아뇨, 조금은 돼요. 손잡이에 압력 센서가 있어요.
 
 **YUSUF:** Von außen löst der Bügel aus, von innen der Not-Aus. Diesmal war es der Not-Aus, und der braucht nur eine Sekunde.
-> 바깥에서는 걸쇠, 안쪽에서는 비상 해제가 작동해. 이번엔 비상 해제였고 1초면 돼.
+> 바깥에서는 걸쇠, 안쪽에서는 비상 해제가 작동해요. 이번엔 비상 해제였고 1초면 돼요.
 
 **HANNA:** Also kein Beweis für Gewalt und keiner für Freiwilligkeit. Ist sonst jemand im Flur aufgetaucht?
 > 그러니까 강제의 증거도 자발의 증거도 없네. 그 밖에 복도에 나타난 사람은?
 
 **YUSUF:** Nein, aber zwei Dinge fallen auf. Erstens: Um neun Uhr zwei fünfunddreißig geht ein Reinigungsmann zur Personaltreppe.
-> 아니, 근데 눈에 띄는 게 둘 있어. 첫째, 9시 2분 35초에 청소 직원이 직원용 계단으로 가.
+> 아뇨, 근데 눈에 띄는 게 둘 있어요. 첫째, 9시 2분 35초에 청소 직원이 직원용 계단으로 가요.
 
-**YUSUF:** Zweitens, ach ja: Ausweis erst heute Morgen ausgestellt.
-> 둘째, 아 맞다, 출입증은 오늘 아침 발급이야.
+**YUSUF:** Zweitens, ach ja: Sein Ausweis wurde erst heute Morgen ausgestellt.
+> 둘째, 아 맞다, 그의 출입증은 오늘 아침에야 발급됐어요.
 
 **PAUL:** Ach so. Ich frage bei der Firma nach Ausweis- und Personalnummer und gebe es an die Polizei.
 > 아, 그렇군. 업체에 출입증과 인사 번호를 묻고 경찰에 넘길게.
@@ -525,7 +525,7 @@
 > 사라졌거나 납치됐다면 전혀 다른 상황이지.
 
 **PAUL:** Die Polizei hat doch schon eine Vermisstenmeldung aufgenommen.
-> 경찰이 이미 실종 신고를 접수했어, 특별 긴급으로.
+> 경찰이 이미 실종 신고를 접수했어.
 
 **PAUL:** Aber ohne Hinweise auf ein Verbrechen sind den Beamten die Hände gebunden.
 > 하지만 범죄 단서가 없으면 경찰관들은 손발이 묶여 있어.
@@ -536,8 +536,8 @@
 **JUDITH:** Na, was denn?
 > 그래, 뭔데?
 
-**HANNA:** Er hat mich um ein paar Sekunden getäuscht. Ich habe ihm die Mappe nicht erlaubt, er ist einfach gegangen.
-> 그가 몇 초 속인 셈이야. 서류철은 허락한 적 없는데 그냥 갔어.
+**HANNA:** Er hat mich um ein paar Sekunden getäuscht. Ich habe ihm die Mappe nicht abgenommen, er ist einfach damit gegangen.
+> 그가 몇 초 속인 셈이야. 내가 서류철을 받아 두지 않았고 그는 그냥 들고 갔어.
 
 **JUDITH:** Du hattest keinen Grund und keine Befugnis. Er ist Zeuge, kein Beschuldigter.
 > 붙잡을 이유도 권한도 없었어. 그는 증인이지 피의자가 아니야.
@@ -578,7 +578,7 @@
 > Ines, Hanna야. 네 도움이 좀 필요해.
 
 **INES:** Klar. Judith hat mir schon geschrieben.
-> 물론이지. Judith가 벌써 썼어.
+> 물론이지. Judith가 벌써 메시지를 보냈어.
 
 **INES:** Was ist mit dem Zeugen? Sie sprach von einem leeren Stuhl.
 > 증인은 어떻게 된 거야? 빈 의자라고 하던데.
@@ -604,11 +604,8 @@
 **HANNA:** Also die Lücke in unserem Katalog? Die Akte fehlt im Archiv?
 > 그러니까 우리 카탈로그의 공백? 그 문서가 보관소에 없다고?
 
-**INES:** Genau, dieselbe Reihe wie München.
-> 맞아, 뮌헨과 같은 열이야.
-
-**INES:** Dieselbe Serie, ganz sicher. Ja, die Reihe mit der Registrierung deiner Mutter.
-> 같은 시리즈야, 확실해. 그래, 네 어머니의 등록이 있는 열이야.
+**INES:** Genau, dieselbe Serie wie in München, ganz sicher. Es ist die Reihe mit der Registrierung deiner Mutter.
+> 맞아, 뮌헨과 같은 시리즈야, 확실해. 네 어머니의 등록이 있는 열이야.
 
 **HANNA:** Ich ahne es seit Tagen, aber es zu hören, ist etwas anderes.
 > 며칠 전부터 예감은 했지만 듣는 건 다르네.
@@ -702,13 +699,13 @@
 > 나 여기 있고 기록 담당자도 있어. Hanna, 장갑 끼고 보이는 걸 소리 내어 말해 줘.
 
 **HANNA:** Klar. Links außen: ein weißes Stofftaschentuch mit Monogramm E.W. Rechts: Bleistiftstummel und ein verpacktes Kaugummi.
-> 알았어. 왼쪽 바깥, E.W. 머리글자가 있는 흰 손수건. 오른쪽, 몽당연필과 포장된 껌.
+> 알겠어요. 왼쪽 바깥, E.W. 머리글자가 있는 흰 손수건이에요. 오른쪽, 몽당연필과 포장된 껌이요.
 
 **PAUL:** Ein ordentlicher Mann, klar. Und innen?
 > 단정한 사람이네, 정말. 안쪽은?
 
 **HANNA:** Innen links: eine Brieftasche mit vierzig Euro, Ausweis und Versichertenkarte.
-> 왼쪽 안주머니, 40유로, 신분증, 건강보험증이 든 지갑.
+> 왼쪽 안주머니에 40유로, 신분증, 건강보험증이 든 지갑이 있어요.
 
 **HANNA:** Dazu ein Foto, das ich nicht kenne: eine junge Frau, Anfang zwanzig, vor einem Haus mit Gartenzaun.
 > 그리고 모르는 사진, 정원 울타리 있는 집 앞의 이십대 초반 여자예요.
@@ -728,7 +725,7 @@
 **PAUL:** Und was ist eigentlich in der Innentasche rechts?
 > 그럼 오른쪽 안주머니엔 뭐가 있어?
 
-**HANNA:** Ein gefaltetes Blatt, doch, wie ein Kassenbon.
+**HANNA:** Ein gefaltetes Blatt, wie ein Kassenbon.
 > 접힌 종이예요, 영수증 같아요.
 
 **HANNA:** Ich falte es auf. Es ist eine Quittung, mit Datum, Stempel und Nummer.
@@ -755,8 +752,8 @@
 **PAUL:** Genua war ein Umschlagplatz für alle, die nach dem Krieg über das Meer verschwanden.
 > 제노바는 전쟁 뒤 바다를 건너 사라진 모든 사람들의 환적지였어.
 
-**HANNA:** Nein, musst du nicht. Judith, ich beantrage die Sicherung der Quittung und eine Dienstreise nach Genua.
-> 그렇죠. Judith, 영수증 보전과 제노바 출장을 신청할게요.
+**HANNA:** Judith, ich beantrage die Sicherung der Quittung und eine Dienstreise nach Genua.
+> Judith, 영수증 보전과 제노바 출장을 신청할게요.
 
 **HANNA:** Emil ist verschwunden, aber er hat mir, ob er wollte oder nicht, eine Richtung hinterlassen.
 > Emil은 사라졌지만 원했든 아니든 내게 방향을 남겼어요.
@@ -792,7 +789,7 @@
 |---|---|---|---|
 | Wie lange dauert die Verhandlung? | Zwei bis drei Stunden. | Zwei bis drei Stunden, eher mehr. | 심리는 얼마나 걸려? / 두세 시간. · 두세 시간, 더 걸릴 수도 있어. |
 | Wann hat er den Platz verlassen? | Um acht Uhr einundfünfzig. | Um acht Uhr einundfünfzig, laut Kamera zwei. | 그는 언제 자리를 떠났어? / 8시 51분에. · 8시 51분에, 2번 카메라 기준으로. |
-| Wo steht die Kamera, die nicht funktioniert? | Am Anfang der Personaltreppe. | Am Anfang der Personaltreppe, seit gestern Abend. | 작동 안 하는 카메라는 어디 있어? / 직원용 계단 입구에. · 직원용 계단 입구에, 어제 저녁부터. |
+| Wo steht die Kamera, die nicht funktioniert? | An der Personaltreppe. | An der Personaltreppe, seit gestern Abend. | 작동 안 하는 카메라는 어디 있어? / 직원용 계단에. · 직원용 계단에, 어제 저녁부터. |
 | Bis wann ist die Verhandlung unterbrochen? | Bis vierzehn Uhr. | Bis vierzehn Uhr, mehr geht nicht. | 심리는 언제까지 중단돼? / 14시까지. · 14시까지, 더는 안 돼. |
 | Was steht auf der Quittung? | Lagerhaus Nummer vier in Genua. | Lagerhaus Nummer vier in Genua, drei Monate im Voraus bezahlt. | 영수증에 뭐라고 적혀 있어? / 제노바 4번 창고. · 제노바 4번 창고, 3개월 선불. |
 
@@ -800,7 +797,7 @@
 
 | # | Deutsch | 한국어 |
 |---|---|---|
-| 1 | die Zeitleiste rekonstruieren | 시간표를 재구성하다 |
+| 1 | eine Zeitleiste bauen | 시간표를 만들다 |
 | 2 | das Zugangsprotokoll | 출입 기록 |
 | 3 | die Aufnahme sichern | 영상을 보존하다 |
 | 4 | der Fehlalarm | 오작동 경보 |
