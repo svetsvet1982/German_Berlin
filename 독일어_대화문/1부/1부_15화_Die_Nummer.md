@@ -27,7 +27,7 @@
 > 약속이 있으십니까?
 
 **HANNA:** Guten Tag. Frau Lorenz erwartet mich schon, Hanna Becker.
-> 안녕하세요. Lorenz 씨가 저를 기다리고 있어요, 한나 베커예요.
+> 안녕하세요. 로렌츠 씨가 저를 기다리고 있어요, 한나 베커예요.
 
 **HANNA:** Hier ist mein Dienstausweis, und der Besucherzettel ist schon ausgefüllt.
 > 여기 직무 신분증이고, 방문 용지는 이미 작성해 뒀어요.
@@ -66,7 +66,7 @@
 > 그럼 하나 빌릴게요. 부러지지 않은 것도 있나요?
 
 **PFÖRTNER:** Frau Lorenz hat immer einen Spitzer.
-> Lorenz 씨는 늘 연필깎이를 갖고 있어요.
+> 로렌츠 씨는 늘 연필깎이를 갖고 있어요.
 
 **PFÖRTNER:** Sie hütet ihn wie ihren Augapfel.
 > 눈동자처럼 아끼시죠.
@@ -81,7 +81,7 @@
 > 감사합니다, 좋은 하루 보내세요.
 
 **YUSUF:** Hanna, da bist du ja endlich! Ich habe Ines gesagt, sie soll nicht auf die Karte starren.
-> 한나, 드디어 왔네! Ines한테 카드 좀 그만 쳐다보라고 했어.
+> 한나, 드디어 왔네! 이네스한테 카드 좀 그만 쳐다보라고 했어.
 
 **YUSUF:** Sonst brennt sie ein Loch hinein.
 > 안 그러면 구멍이 나겠어.
@@ -90,7 +90,7 @@
 > 그나저나 나쁜 일일 거라고 미리 예감한 얼굴이야.
 
 **HANNA:** Ich habe nur eine Ahnung, Yusuf. Ahnungen sind eben das Gegenteil von Beweisen.
-> 예감만 있을 뿐이야, Yusuf. 예감은 증거의 반대말이야.
+> 예감만 있을 뿐이야, 유수프. 예감은 증거의 반대말이야.
 
 **HANNA:** Zeig mir mal, was du hast.
 > 가진 걸 보여 줘.
@@ -98,8 +98,8 @@
 **YUSUF:** Komm mal mit. Ich habe alles in vier Ordnern, auf Papier, mit Datum und Hashwert.
 > 따라와. 네 개 폴더에 종이로, 날짜와 해시값까지 갖춰 뒀어.
 
-**YUSUF:** Und ich habe es im Lesesaal wohl zu laut gesagt.
-> 열람실에서는 아마 너무 크게 말한 것 같지만.
+**YUSUF:** Und im Lesesaal muss ich leiser reden, sonst schimpft Ines.
+> 그리고 열람실에선 작게 말해야 해, 안 그러면 이네스가 화낼 거야.
 
 ## Szene 2 — Lesesaal · 열람실, 낮 12시 30분
 
@@ -121,7 +121,7 @@
 **HANNA:** Und woraus besteht sie?
 > 그건 뭐로 이뤄져 있어?
 
-**INES:** Sie besteht eben aus der laufenden Nummer und, nach dem Schrägstrich, der Kennziffer der Diensteinheit.
+**INES:** Sie besteht aus der laufenden Nummer und, nach dem Schrägstrich, der Kennziffer der Diensteinheit.
 > 일련번호와, 사선 뒤에 부서 식별 번호야.
 
 **HANNA:** Also der Einheit, die ihn führte?
@@ -170,10 +170,10 @@
 > 그러니까 학교·교육이란 거야?
 
 **INES:** Genau. Das passt zu einem Menschen aus dem Schulbereich.
-> 맞아. 학교 쪽 사람이라는 말과 맞아.
+> 맞아. 학교 쪽 사람이라는 것과 맞아떨어져.
 
 **HANNA:** Ines, was steht denn noch auf der Karte? Ich sehe ein Datum, aber ich kann es noch nicht lesen.
-> Ines, 카드에 또 뭐가 적혀 있어? 날짜가 보이는데 아직 못 읽겠어.
+> 이네스, 카드에 또 뭐가 적혀 있어? 날짜가 보이는데 아직 못 읽겠어.
 
 **INES:** „Verpflichtet am zwölften September neunzehnhundertneunundsiebzig."
 > "1979년 9월 12일 위촉됨."
@@ -202,7 +202,7 @@
 **HANNA:** Warum nicht sofort?
 > 왜 바로 안 말해?
 
-**INES:** Weil ich dir vorher eben etwas Wichtiges sagen muss, als Archivarin und als Freundin.
+**INES:** Weil ich dir vorher etwas Wichtiges sagen muss, als Archivarin und als Freundin.
 > 먼저 아키비스트로서, 친구로서 꼭 해야 할 중요한 말이 있어서야.
 
 **HANNA:** Sag es.
@@ -217,7 +217,7 @@
 **HANNA:** Und woran erkennt man das?
 > 그럼 그건 뭘 보고 알아?
 
-**INES:** An den Berichten selbst. Die liegen eben im Teilvorgang der Akte, nicht auf der Karte.
+**INES:** An den Berichten selbst. Die liegen im Teilvorgang der Akte, nicht auf der Karte.
 > 보고서 자체에서 드러나. 그건 카드가 아니라 문서철의 하위 문서에 있어.
 
 **HANNA:** Und genau diese Akte fehlt. Die Nummer, die wir seit Wochen suchen, ist der Teilvorgang zu dieser Karte.
@@ -227,7 +227,7 @@
 > 응. 보통 두 부분이 따라붙어.
 
 **INES:** Also: Teil eins mit der Verpflichtungserklärung und dem Lebenslauf, Teil zwei mit den Berichten.
-> 1부는 위촉 서약서와 이력서, 2부는 보고서들이야.
+> 1권은 위촉 서약서와 이력서, 2권은 보고서들이야.
 
 **HANNA:** Und beide liegen nicht im Regal?
 > 그 둘 다 서가에 없어?
@@ -254,7 +254,7 @@
 > 맞아. 그리고 둘 다 침묵할 의무가 있었어.
 
 **HANNA:** Das ist doch der Satz, den Falk in Dresden gesagt hat.
-> 드레스덴에서 Falk가 말한 문장이야.
+> 드레스덴에서 팔크가 말한 문장이야.
 
 **HANNA:** Die Leute, die heute dahinterstecken, benutzen also noch das alte Kennwort.
 > 지금 뒤에서 움직이는 사람들이 옛 암호를 그대로 쓰고 있다는 뜻이네.
@@ -266,7 +266,7 @@
 > 아직 아니야. 잠깐만 줘.
 
 **HANNA:** Yusuf, was haben deine Ordner ergeben, bevor Ines den Namen sagt?
-> Yusuf, Ines가 이름을 말하기 전에 네 폴더에서는 뭐가 나왔어?
+> 유수프, 이네스가 이름을 말하기 전에 네 폴더에서는 뭐가 나왔어?
 
 ## Szene 3 — Lesesaal, der Arbeitstisch · 열람실 작업 책상, 낮 1시
 
@@ -277,13 +277,13 @@
 > 4471/68이 색인에서 빠져 있고, 그 카드는 뽑혔어.
 
 **YUSUF:** Das hat Ines ja schon festgestellt.
-> 그건 Ines가 이미 확인했지.
+> 그건 이네스가 이미 확인했지.
 
 **INES:** Zweitens der Ergänzungsband von neunzehnhundertneunzig, Seite einhundertsiebzehn.
 > 둘째, 1990년판 색인 부록 117쪽이야.
 
 **INES:** Dort steht ja die Nummer mit dem Verweis auf die IM-Kartei. Daneben ist ein Bleistiftstrich von Frieda Kästner.
-> 거기 IM 카드 목록 참조와 함께 번호가 있어. 옆에는 Frieda Kästner의 연필 선이 있고.
+> 거기 IM 카드 목록 참조와 함께 번호가 있어. 옆에는 프리다 케스트너의 연필 선이 있고.
 
 **YUSUF:** Drittens die Zahlenliste aus Zürich. Wir haben die Spalten aufgelöst: Registriernummer, Namenskürzel, Betrag.
 > 셋째, 취리히 숫자 명부야. 열을 해독했어. 등록 번호, 이름 약칭, 금액.
@@ -331,7 +331,7 @@
 > 이 줄에는 연필로 덧붙인 물음표만 있어.
 
 **INES:** Ein Fragezeichen mit Bleistift. Das war doch Frieda Kästners Strich für alles, was sie noch klären wollte.
-> 연필로 쓴 물음표라. Frieda Kästner가 더 확인하고 싶은 모든 것에 쓰던 선이야.
+> 연필로 쓴 물음표라. 프리다 케스트너가 더 확인하고 싶은 모든 것에 쓰던 선이야.
 
 **INES:** Vielleicht hat sie die Liste ja einmal gesehen.
 > 어쩌면 그 명부를 한 번 봤을지도 몰라.
@@ -340,7 +340,7 @@
 > 그럼 가능해지는 대로 그녀에게 묻자. 깔끔하게 약속을 잡고 조서도 갖춰서.
 
 **HANNA:** Frieda hat uns schon einmal einen Zettel im Buch hinterlassen. Jetzt soll sie sagen, was sie damals gesehen hat.
-> Frieda는 이미 한 번 책 속에 쪽지를 남겼어. 이제는 그때 본 것을 말해 주길 바라.
+> 프리다는 이미 한 번 책 속에 쪽지를 남겼어. 이제는 그때 본 것을 말해 주길 바라.
 
 **INES:** Viertens die Karte selbst. Wenn wir die vier Quellen übereinanderlegen, zeigen alle auf dieselbe Nummer.
 > 넷째, 카드 자체야. 네 출처를 겹쳐 놓으면 모두 같은 번호를 가리켜.
@@ -360,7 +360,7 @@
 **YUSUF:** Okay, und ich fotografiere mit einem Maßstab daneben.
 > 알겠어. 나는 자를 옆에 두고 사진을 찍을게.
 
-**HANNA:** Gut. Dann sagt mir jetzt bitte den Klarnamen.
+**HANNA:** Gut. Dann sag mir jetzt bitte den Klarnamen.
 > 좋아. 그럼 이제 실명을 말해 줘.
 
 **HANNA:** Ich habe mir den Satz auf einem gelben Zettel zurechtgelegt. Ich will ihn nicht mehr aufschieben.
@@ -387,7 +387,7 @@
 ## Szene 4 — Hof des Archivs, Telefonat · 보관소 안뜰, 전화 통화, 낮 1시 40분
 
 **KONRAD:** Hanna, ich habe es schon von Yusuf gehört. Aber ich möchte es von dir hören.
-> 한나, Yusuf한테 들었어. 하지만 네 입으로 듣고 싶구나.
+> 한나, 유수프한테 들었어. 하지만 네 입으로 듣고 싶구나.
 
 **KONRAD:** Wo bist du gerade?
 > 지금 어디 있니?
@@ -396,7 +396,7 @@
 > 안뜰이에요, 자전거 거치대 뒤.
 
 **HANNA:** Die Registrierung gehört meiner Mutter, Konrad. Das Datum ist neunzehnhundertneunundsiebzig, und sie war dreiundzwanzig.
-> 등록이 우리 엄마 거예요, Konrad. 날짜는 1979년이고 엄마는 스물세 살이었어요.
+> 등록이 우리 엄마 거예요, 콘라트. 날짜는 1979년이고 엄마는 스물세 살이었어요.
 
 **KONRAD:** Das tut mir sehr leid. Atme erst mal tief durch, bevor wir etwas Dienstliches besprechen.
 > 정말 마음이 아프구나. 업무 얘기를 하기 전에 먼저 심호흡부터 해.
@@ -432,19 +432,19 @@
 > 그럼 그게 정확히 무슨 뜻이에요?
 
 **KONRAD:** Wir tragen das offen ein, und Judith prüft, was du weiter tun darfst.
-> 투명하게 기록하고, Judith가 네가 계속 할 수 있는 일을 검토할 거야.
+> 투명하게 기록하고, 유디트가 네가 계속 할 수 있는 일을 검토할 거야.
 
 **KONRAD:** Du bleibst im Team, nur dokumentiert. Bei Fragen zu deiner Mutter arbeiten andere.
 > 너는 팀에 남되 기록은 남겨. 네 어머니에 관한 부분은 다른 사람들이 맡아.
 
 **HANNA:** Und wenn Judith entscheidet, dass ich nichts mehr anfassen darf, was mit der Karte zu tun hat?
-> 그리고 Judith가 카드와 관련된 건 아무것도 만지지 말라고 결정하면요?
+> 그리고 유디트가 카드와 관련된 건 아무것도 만지지 말라고 결정하면요?
 
 **KONRAD:** Dann nimmst du die Entscheidung an und arbeitest an anderer Stelle weiter.
 > 그럼 그 결정을 받아들이고 다른 쪽에서 계속 일하면 돼.
 
 **KONRAD:** Es gibt genug zu tun. Und für uns bist du doch nicht nur wegen dieser einen Karte wichtig.
-> 할 일은 충분히 있어. 그리고 우리에게 너는 그 카드 한 장 때문에 중요한 사람이 아니야.
+> 할 일은 충분히 있어. 그리고 우리에게 너는 그 카드 한 장 때문에만 중요한 게 아니야.
 
 **HANNA:** Und meine Mutter? Ich will sie nicht von irgendeinem Beamten vorgeladen sehen, bevor ich mit ihr gesprochen habe.
 > 그럼 엄마는요? 제가 엄마와 얘기하기 전에 어떤 공무원이 엄마를 소환하는 건 원치 않아요.
@@ -459,7 +459,7 @@
 > 그리고 그 뒤에 몇 시든 전화해.
 
 **HANNA:** Danke, Konrad. Du bist der Einzige, der mir gerade keine Frage stellt, auf die ich keine Antwort habe.
-> 고마워요, Konrad. 지금 제가 답할 수 없는 질문을 하지 않는 분은 당신뿐이에요.
+> 고마워요, 콘라트. 지금 제가 답할 수 없는 질문을 하지 않는 사람은 콘라트뿐이에요.
 
 **KONRAD:** Das ist ja der Vorteil, wenn man alt ist: Man weiß, wann man schweigt.
 > 나이 든 사람의 장점이지. 언제 입 다물어야 하는지 아니까.
@@ -473,10 +473,10 @@
 > 다른 걸 하기 전에 카드부터 보관해야 해.
 
 **INES:** Frau Dreyer, die Leiterin, hat mir ihr Büro für zehn Minuten überlassen. Dort steht ja ein Tresor.
-> 관리자 Dreyer 씨가 사무실을 10분간 내줬어. 거기 금고가 있어.
+> 관리자 드라이어 씨가 사무실을 10분간 내줬어. 거기 금고가 있어.
 
 **YUSUF:** Okay, dann machen wir es so, wie Judith es uns beigebracht hat.
-> 그럼 Judith가 가르쳐 준 대로 하자.
+> 그럼 유디트가 가르쳐 준 대로 하자.
 
 **YUSUF:** Umschlag, Siegel, Protokoll, und jeder trägt seine Uhrzeit ein. Alles in Anwesenheit von Zeugen.
 > 봉투, 봉인, 조서, 그리고 각자 시각을 기재해. 전부 증인 입회하에.
@@ -488,10 +488,10 @@
 > 나중에 변호인이 딸이 카드를 만졌다고 말하게 하고 싶지 않아.
 
 **INES:** Das ist klug und tut trotzdem weh. Dann unterschreiben eben Yusuf und ich.
-> 현명한 판단인데 마음이 아프네. 그럼 Yusuf와 내가 서명할게.
+> 현명한 판단인데 마음이 아프네. 그럼 유수프와 내가 서명할게.
 
 **INES:** Yusuf, hier ist die Siegelnummer: null-null-neun-drei, die nächste nach Judiths letzter.
-> Yusuf, 봉인 번호는 0093이야. Judith의 마지막 번호 다음 거야.
+> 유수프, 봉인 번호는 0093이야. 유디트의 마지막 번호 다음 거야.
 
 **YUSUF:** Null-null-neun-drei, notiert. Karte in Folie, Folie in Umschlag, Umschlag zugeklebt.
 > 0093, 기록했어. 카드는 필름에, 필름은 봉투에, 봉투는 붙였어.
@@ -511,8 +511,8 @@
 **INES:** Und ich vermerke im Zugriffsprotokoll, wer die Karte zuletzt berührt hat.
 > 그리고 열람 기록부에 카드를 마지막으로 만진 사람을 적을게.
 
-**INES:** Das war ich, mit Handschuhen, um dreizehn Uhr fünfzig. Diesen Satz will ich nie wieder vergessen.
-> 나였고, 장갑 끼고 13시 50분이야. 다시는 잊고 싶지 않은 문장이야.
+**INES:** Das war ich, mit Handschuhen, um dreizehn Uhr sechsundfünfzig. Diesen Satz will ich nie wieder vergessen.
+> 나였고, 장갑 끼고 13시 56분이야. 다시는 잊고 싶지 않은 문장이야.
 
 **HANNA:** Die Nummer fehlt im Findbuch, aber die Karte steckt in der falschen Kartei. Das war doch kein Zufall.
 > 번호는 색인에 없는데 카드는 엉뚱한 목록에 꽂혀 있었어. 우연일 리 없어.
@@ -523,7 +523,7 @@
 **INES:** Genau das denke ich auch. Wer etwas vernichten will, wirft es weg.
 > 나도 그렇게 생각해. 없애려는 사람은 버려.
 
-**INES:** Wer es aufbewahren will, versteckt es. Das ist halt eine ganz andere Absicht.
+**INES:** Wer es aufbewahren will, versteckt es. Das ist eine ganz andere Absicht.
 > 보관하려는 사람은 숨겨. 그건 완전히 다른 의도야.
 
 **YUSUF:** Also hat jemand nicht gelöscht, sondern geparkt. Die Karte sollte später wieder auftauchen können.
@@ -539,7 +539,7 @@
 > 하지만 접선 암호는 아직 쓰이고 있어. 그것도 조서에 넣자.
 
 **INES:** Dann übergebe ich den Umschlag morgen früh an Judith, mit Übergabeprotokoll. Der Tresor bleibt bis dahin zu.
-> 그럼 내일 아침 Judith에게 인계 조서와 함께 봉투를 넘길게. 그때까지 금고는 잠가 둬.
+> 그럼 내일 아침 유디트에게 인계 조서와 함께 봉투를 넘길게. 금고는 그때까지 잠가 둘게.
 
 **INES:** Den Schlüssel trage ich am Hals.
 > 열쇠는 내 목에 걸고 있을게.
@@ -550,10 +550,10 @@
 ## Szene 6 — Kantine · 보관소 구내식당, 낮 2시
 
 **INES:** So, jetzt wird gegessen. Ich habe mit Yusuf gewettet, dass du die Suppe isst, wenn ich sie dir bestelle.
-> 자, 이제 먹자. Yusuf랑 내기했어. 내가 주문해 주면 네가 수프를 먹을 거라고.
+> 자, 이제 먹자. 유수프랑 내기했어. 내가 주문해 주면 네가 수프를 먹을 거라고.
 
 **HANNA:** Ich habe eigentlich keinen Hunger, Ines.
-> 배고프지 않아, Ines.
+> 배고프지 않아, 이네스.
 
 **HANNA:** Ich verliere ungern Wetten, auch fremde.
 > 나는 내기에 지는 걸 싫어해, 남의 내기여도.
@@ -586,7 +586,7 @@
 > 참, 뒷면에 대한 내 기록은 이미 철해 놨어.
 
 **HANNA:** Danke, Ines. Weißt du, was seltsam ist?
-> 고마워, Ines. 이상한 게 뭔지 알아?
+> 고마워, 이네스. 이상한 게 뭔지 알아?
 
 **HANNA:** Ich war überzeugt, dass ich schreien würde. Aber ich habe nur den Drang, Listen zu machen.
 > 소리를 지를 줄 알았는데, 목록을 만들고 싶은 충동만 들어.
@@ -601,13 +601,13 @@
 > 그럼 나한테 뭘 권하겠어? 매일 이런 걸 처음 읽는 사람들을 보잖아.
 
 **INES:** Entscheide nichts allein. Sprich zuerst mit deiner Mutter, dann mit Konrad, dann mit Judith.
-> 혼자 아무것도 결정하지 마. 먼저 어머니와, 그다음 Konrad, 그다음 Judith와 이야기해.
+> 혼자 아무것도 결정하지 마. 먼저 어머니와, 그다음 콘라트, 그다음 유디트와 이야기해.
 
 **INES:** Und iss den Rest der Suppe, bevor du fährst. Sonst besteht dein Kopf nur aus Zucker und Nerven.
 > 그리고 운전하기 전에 수프를 마저 먹어. 안 그러면 머리가 설탕과 신경으로만 차 있어.
 
 **HANNA:** Ines, warum bist du eigentlich Archivarin geworden? Das hast du mir nie erzählt.
-> Ines, 넌 왜 아키비스트가 됐어? 한 번도 말해 준 적 없잖아.
+> 이네스, 넌 왜 아키비스트가 됐어? 한 번도 말해 준 적 없잖아.
 
 **INES:** Weil mein Onkel in Leipzig einen Bericht über sich gelesen hat. Danach hat er nie wieder über Politik gesprochen.
 > 라이프치히에 사는 삼촌이 자신에 대한 보고서를 읽고, 그 뒤로 다시는 정치 얘기를 안 했어.
@@ -619,7 +619,7 @@
 > 그럼 생각보다 우린 비슷하네.
 
 **HANNA:** Na gut, ich esse die Suppe, damit Yusuf seine Wette gewinnt.
-> Yusuf가 내기에서 이기도록 수프를 먹을게.
+> 유수프가 내기에서 이기도록 수프를 먹을게.
 
 ## Szene 7 — Hannas Wagen · 한나의 차 안, 오후 4시
 
@@ -632,8 +632,8 @@
 **YUSUF:** Ich wollte nur sagen: Ich komme mit, wenn du willst.
 > 네가 원하면 같이 갈 수 있다고 말하려고.
 
-**YUSUF:** Ich kann vor dem Haus warten, Tee kochen oder schweigen. Ich kann sogar beides gleichzeitig.
-> 집 앞에서 기다릴 수도 있고, 차를 끓이거나 가만히 있을 수도 있어. 둘을 동시에 할 수도 있고.
+**YUSUF:** Ich kann vor dem Haus warten, Tee kochen oder schweigen. Ich kann sogar alles gleichzeitig.
+> 집 앞에서 기다릴 수도 있고, 차를 끓이거나 가만히 있을 수도 있어. 전부 동시에 할 수도 있고.
 
 **HANNA:** Danke, aber das muss ich allein machen.
 > 고마워, 하지만 혼자 해야 해.
@@ -651,7 +651,7 @@
 > 한 음절이라. 정확한 규칙이네.
 
 **HANNA:** Yusuf, eine Frage: Als du die Zahl vier-vier-sieben-eins zuerst gelesen hast, hat sie dir etwas gesagt?
-> Yusuf, 하나 물을게. 4471이라는 숫자를 처음 읽었을 때 뭔가 떠올랐어?
+> 유수프, 하나 물을게. 4471이라는 숫자를 처음 읽었을 때 뭔가 떠올랐어?
 
 **YUSUF:** Nur, dass sie nach Archiv aussieht. Warum? Hat sie dir etwas gesagt?
 > 보관소 번호처럼 보인다는 것뿐이야. 왜, 네게 뭔가 떠올랐어?
@@ -733,7 +733,7 @@
 **BLUMENFRAU:** Wer Tulpen mitbringt, dem wird ja selten etwas übel genommen.
 > 튤립을 가져가는 사람한테는 좀처럼 나쁜 감정을 갖지 않아요.
 
-## Szene 9 — Vor Renates Haus in Pankow · 판코브, Renate 집 앞 계단, 오후 5시 40분
+## Szene 9 — Vor Renates Haus in Pankow · 판코브, 레나테 집 앞 계단, 오후 5시 40분
 
 **HANNA:** Hallo, Mama, ich bin es. Ich habe Tulpen mitgebracht. Machst du mal auf?
 > 엄마, 나야. 튤립을 가져왔어. 문 열어 줄래?
@@ -798,7 +798,7 @@
 **HANNA:** Dann sag mir, wofür ich es halten soll, Mama.
 > 그럼 내가 뭐라고 생각해야 하는지 말해 줘, 엄마.
 
-**HANNA:** Ich habe nie gefragt, warum Papa bei der Stasi leise wurde. Und nie, warum die Schublade abgeschlossen war.
+**HANNA:** Ich habe nie gefragt, warum Papa still wurde, wenn es um die Stasi ging. Und nie, warum die Schublade abgeschlossen war.
 > 아빠가 슈타지 얘기만 나오면 왜 조용해지는지 한 번도 안 물었어. 서랍이 왜 잠겨 있었는지도 안 물었고.
 
 **RENATE:** Ich wollte nicht, dass du diese Last trägst. Ich dachte, wenn ich schweige, bleibt sie bei mir.
@@ -826,7 +826,7 @@
 > 누구를 배신했어, 엄마? 아빠에 대해 보고했어?
 
 **RENATE:** Nicht zwischen Tür und Angel, Hanna.
-> 문가에서 대충은 안 돼, 한나.
+> 그런 얘기를 문간에 서서 할 수는 없어, 한나.
 
 **RENATE:** Und nicht, bevor ich selbst die Akte gesehen habe. Ich weiß nicht mehr genau, was ich damals unterschrieben habe.
 > 내가 직접 문서를 보기 전에는 말하고 싶지 않아. 그때 내가 무엇에 서명했는지 정확히 기억이 안 나.

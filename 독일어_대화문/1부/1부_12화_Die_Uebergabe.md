@@ -29,7 +29,7 @@
 **HANNA:** Ach so? Worum geht es denn?
 > 그래요? 무슨 일인데요?
 
-**KONRAD:** Na ja, Tobias Wendt hat sich bei ihr gemeldet.
+**KONRAD:** Tobias Wendt hat sich bei ihr gemeldet.
 > 토비아스 벤트가 그녀에게 연락했어.
 
 **HANNA:** Der Tobias? Der seit Tagen krankgemeldet und nicht erreichbar war?
@@ -75,10 +75,10 @@
 > 바로 그게 이상해. 만날 장소를 말하지 않았어.
 
 **HANNA:** Wie bitte? Gar keinen?
-> 네? 하나도요?
+> 네? 아예 없어요?
 
-**KONRAD:** Du sollst heute um drei am Bahnhof Zoologischer Garten sein. Der Rest ergibt sich dann.
-> 오늘 세 시에 동물원역에 오라는 거야. 나머지는 그때 정해진대.
+**KONRAD:** Du sollst ja heute um drei am Bahnhof Zoologischer Garten sein. Der Rest ergibt sich dann.
+> 오늘 세 시에 동물원역에 오라는 거야. 나머지는 그때 가서 정해지겠지.
 
 **HANNA:** Ach so, schon um drei.
 > 아, 벌써 세 시네요.
@@ -86,7 +86,7 @@
 **HANNA:** Und woran erkennt er mich denn?
 > 그럼 그가 절 어떻게 알아봐요?
 
-**KONRAD:** Du sollst ein rotes Halstuch tragen. Das hat er ausdrücklich verlangt.
+**KONRAD:** Du sollst ein rotes Halstuch tragen. Das hat er ja ausdrücklich verlangt.
 > 빨간 목도리를 하래. 분명히 요구했어.
 
 **YUSUF:** Dann will er dich zuerst sehen, bevor er sich zeigt. Das ist schlau.
@@ -98,7 +98,7 @@
 **HANNA:** Ja, so sehe ich das auch.
 > 네, 저도 그렇게 봐요.
 
-**KONRAD:** Noch etwas: Ich will also keine Aufnahmegeräte, solange er nicht zugestimmt hat.
+**KONRAD:** Noch etwas: Ich will keine Aufnahmegeräte, solange er nicht zugestimmt hat.
 > 한 가지 더. 그가 동의하기 전에는 녹음 장비는 쓰지 않는다.
 
 **KONRAD:** Er ist rechtlich ein Zeuge und kein Informant, und so behandeln wir ihn.
@@ -122,7 +122,7 @@
 **HANNA:** Verstanden, Konrad. Ich nehme das rote Halstuch mit, das ich kaum getragen habe.
 > 알겠어요, 콘라트. 거의 안 한 빨간 목도리를 가져갈게요.
 
-**YUSUF:** Und ich nehme Sonnenbrille, Rucksack und mein unschuldigstes Gesicht mit. Das ist übrigens das schwierigste Teil der Ausrüstung.
+**YUSUF:** Und ich nehme Sonnenbrille, Rucksack und mein unschuldigstes Gesicht mit. Das ist übrigens der schwierigste Teil der Ausrüstung.
 > 나는 선글라스, 배낭, 그리고 제일 순진한 얼굴을 가져갈게요. 참고로 그게 장비 중에서 제일 어려워요.
 
 **KONRAD:** Na, dann kann ja nichts schiefgehen.
@@ -131,7 +131,7 @@
 
 ## Szene 2 — Analyseraum · BND 분석실, 정오 전
 
-**HANNA:** Gehen wir den Ablauf noch einmal durch. Ich fahre mit der S-Bahn bis Zoologischer Garten und steige an der Hardenbergstraße aus.
+**HANNA:** Gehen wir den Ablauf doch noch einmal durch. Ich fahre mit der S-Bahn bis Zoologischer Garten und steige an der Hardenbergstraße aus.
 > 진행 순서를 한 번 더 짚어 보자. 나는 S반으로 동물원역까지 가서 하르덴베르크 거리 쪽에서 내려.
 
 **HANNA:** Du bist schon eine Stunde früher vor Ort.
@@ -161,7 +161,7 @@
 **YUSUF:** Eine Frage zum Brush Contact: Wie läuft das ab, wenn er dir etwas zusteckt?
 > 브러시 컨택에 대해 하나 물을게. 그가 뭔가 슬쩍 건네면 어떻게 진행돼?
 
-**YUSUF:** Ich möchte nicht, dass du auf offener Straße einen Zettel fallen lässt.
+**YUSUF:** Ich möchte ja nicht, dass du auf offener Straße einen Zettel fallen lässt.
 > 네가 길 한복판에서 쪽지를 떨어뜨리는 건 곤란하거든.
 
 **HANNA:** Beim Brush Contact streifen sich zwei Personen im Vorbeigehen.
@@ -234,7 +234,7 @@
 > 그럼 가자, 안 그러면 전철 놓쳐.
 
 
-## Szene 3 — S-Bahnhof Zoologischer Garten · 동물원역, 오후 한 시 반
+## Szene 3 — S-Bahnhof Zoologischer Garten · 동물원역, 오후 두 시 무렵
 
 **HANNA:** Entschuldigung, können Sie mir kurz helfen?
 > 실례합니다, 잠깐 도와주실 수 있나요?
@@ -317,14 +317,14 @@
 **YUSUF:** Mit Darm bitte. Aber nicht zu scharf, ich arbeite gleich noch.
 > 껍질 있는 걸로요. 그런데 너무 맵지 않게요, 곧 일해야 해서요.
 
-**IMBISSMANN:** Und die Pommes? Ketchup, Mayo oder halt rot-weiß?
+**IMBISSMANN:** Und die Pommes? Ketchup, Mayo oder rot-weiß?
 > 감자튀김은요? 케첩, 마요네즈, 아니면 둘 다요?
 
 **YUSUF:** Nur Ketchup, bitte.
 > 케첩만 주세요.
 
-**IMBISSMANN:** Das macht sechs Euro vierzig, ja.
-> 알겠어요. 6유로 40센트예요.
+**IMBISSMANN:** Das macht sechs Euro vierzig.
+> 6유로 40센트예요.
 
 **IMBISSMANN:** Sie können gern am Stehtisch essen, wenn Sie keine Eile haben.
 > 급하지 않으시면 스탠딩 테이블에서 드셔도 돼요.
@@ -342,7 +342,7 @@
 > 저는 통계학자라서 세는 걸 좋아해요.
 
 **IMBISSMANN:** Ach, Statistiker? Das ist mal was.
-> 어머, 통계학자요? 별일이네요.
+> 어머, 통계학자요? 신기하네요.
 
 **YUSUF:** Gestern habe ich zum Spaß ausgerechnet, wie viele Currywürste so ein Stand im Jahr verkauft.
 > 어제는 심심풀이로 이런 가판대가 일 년에 커리부어스트를 몇 개 파는지 계산해 봤어요.
@@ -350,7 +350,7 @@
 **IMBISSMANN:** Ach was? Und? Sagen Sie bloß nicht, dass es zu wenige sind.
 > 어머, 그래서요? 너무 적다고는 하지 마세요.
 
-**IMBISSMANN:** Sonst kündige ich.
+**IMBISSMANN:** Sonst mache ich dicht.
 > 그러면 가게 접을 거예요.
 
 **YUSUF:** Keine Sorge, die Zahl ist beeindruckend.
@@ -368,20 +368,20 @@
 
 ## Szene 5 — Vor dem Bahnhof und im Tiergarten · 역 앞과 티어가르텐 입구, 오후 세 시
 
-**HANNA:** Es ist ja kühl heute, finden Sie nicht auch? Ich hätte eben einen dickeren Mantel anziehen sollen.
-> 오늘 쌀쌀하네요, 안 그래요? 더 두꺼운 코트를 입을 걸 그랬어요.
+**HANNA:** Es ist ja kühl heute. Ich hätte einen dickeren Mantel anziehen sollen.
+> 오늘 쌀쌀하네요. 더 두꺼운 코트를 입을 걸 그랬어요.
 
-**HANNA:** Da vorne ist doch der Eingang zum Tiergarten, oder?
-> 저 앞이 티어가르텐 입구 맞죠?
+**HANNA:** Da vorne ist der Eingang zum Tiergarten, glaube ich.
+> 저 앞이 티어가르텐 입구일 거예요.
 
 **TOBIAS:** Verzeihung, ich glaube, Sie haben etwas verloren. Ihre Handschuhe, schauen Sie. Sie sind Ihnen auf der Treppe aus der Tasche gerutscht.
-> 실례합니다, 뭘 흘리신 것 같아요. 장갑이요, 보세요. 계단에서 주머니에서 빠졌어요.
+> 실례합니다, 뭘 흘리신 것 같아요. 장갑이요, 보세요. 계단에서 주머니 밖으로 빠졌어요.
 
 **HANNA:** Oh, danke, das ist sehr aufmerksam.
 > 아, 고맙습니다, 정말 세심하시네요.
 
 **HANNA:** Die brauche ich noch, die Tage sind kalt geworden. Gehen Sie auch Richtung Park?
-> 이게 필요했어요, 요즘 추워졌잖아요. 공원 쪽으로 가세요?
+> 이게 꼭 필요해요, 요즘 추워졌잖아요. 공원 쪽으로 가세요?
 
 **TOBIAS:** Ja, ich gehe hier fast jeden Mittag spazieren, um den Kopf freizubekommen.
 > 네, 머리를 비우려고 거의 매일 점심에 여기서 산책해요.
@@ -440,7 +440,7 @@
 **TOBIAS:** Ja. Das Wetter ist besser als angekündigt, das beruhigt mich ein wenig.
 > 네. 날씨가 예보보다 좋아서 조금 안심이 돼요.
 
-**TOBIAS:** Als Kind habe ich hier mit meinem Großvater die Enten gefüttert.
+**TOBIAS:** Als Kind habe ich hier schon mit meinem Großvater die Enten gefüttert.
 > 어렸을 때 여기서 할아버지와 오리에게 먹이를 줬어요.
 
 **HANNA:** Das ist eine schöne Erinnerung.
@@ -473,8 +473,8 @@
 **TOBIAS:** Ich hatte Schulden, bei einer Bank, aber auch bei Menschen, denen man kein Geld schulden sollte.
 > 빚이 있었어요, 은행에도, 그리고 돈을 빚지면 안 되는 사람들에게도요.
 
-**TOBIAS:** Meine Ex-Frau, ein Autokredit, dann halt eine Spielgeschichte. Darüber rede ich lieber nicht.
-> 전처, 자동차 대출, 그다음엔 도박 문제요. 그건 말하고 싶지 않아요.
+**TOBIAS:** Meine Ex-Frau, ein Autokredit, dann Spielschulden. Darüber rede ich lieber nicht.
+> 전처, 자동차 대출, 그다음엔 도박 빚이요. 그건 말하고 싶지 않아요.
 
 **HANNA:** Das verstehe ich. Wer ist denn auf Sie zugekommen?
 > 이해해요. 그래서 누가 다가왔나요?
@@ -488,8 +488,8 @@
 **HANNA:** Ach, wirklich so genau?
 > 아, 정말 그렇게 정확히요?
 
-**HANNA:** Ach so. Und er hat angeboten, sie zu begleichen, gegen eine Gefälligkeit?
-> 아, 그랬군요. 그가 빚을 갚아 주겠다고 했나요, 호의를 대가로요?
+**HANNA:** Und er hat angeboten, sie zu begleichen, gegen eine Gefälligkeit?
+> 그가 빚을 갚아 주겠다고 했나요, 호의를 대가로요?
 
 **TOBIAS:** Nicht gleich. Zuerst bekam ich kleine Beträge als Prämien für Hinweise. Ich sollte sagen, wer in den Archiven nach bestimmten Namen fragt.
 > 바로는 아니었어요. 처음엔 소액을 정보 사례금으로 받았어요. 보관소에서 누가 특정 이름을 찾는지 알려 주는 거였어요.
@@ -506,11 +506,11 @@
 **TOBIAS:** Es waren eigentlich keine Befehle im Ton, eher sachliche Hinweise. Bestimmte Karteikarten seien «aus Sicherheitsgründen zu entfernen».
 > 어조는 명령이 아니라 사무적인 안내였어요. 특정 색인 카드는 «보안상의 이유로 제거해야 한다»는 식이었죠.
 
-**HANNA:** Und Sie haben es also gemacht?
+**HANNA:** Und Sie haben das getan?
 > 그래서 그걸 하신 거네요?
 
-**TOBIAS:** Und bestimmte Anträge von Besuchern sollte ich freundlich, aber ohne Eile behandeln. So war es auch bei dem Antrag von Reimer.
-> 그리고 특정 방문자의 신청은 친절하게 하되 서두르지 말고 처리하라고 했어요. 라이머의 신청서도 그렇게 처리됐어요.
+**TOBIAS:** Ja. Und bestimmte Anträge von Besuchern sollte ich freundlich, aber ohne Eile behandeln. So war es auch bei dem Antrag von Reimer.
+> 네. 그리고 특정 방문자의 신청은 친절하게 하되 서두르지 말고 처리하라고 했어요. 라이머의 신청서도 그렇게 처리됐어요.
 
 **HANNA:** Moment. Wer hat diese Anweisungen unterschrieben?
 > 잠깐만요. 누가 그 지시서에 서명했죠?
@@ -518,10 +518,10 @@
 **TOBIAS:** Das ist der Teil, den ich selbst nicht begreife.
 > 그 부분은 저도 이해가 안 돼요.
 
-**HANNA:** Moment, wie meinen Sie das?
-> 잠깐만요, 무슨 뜻이죠?
+**HANNA:** Wie meinen Sie das?
+> 무슨 뜻이죠?
 
-**TOBIAS:** Ich habe nie einen Namen gesehen, nur halt eine Paraphe, die wie ein kleines S aussieht.
+**TOBIAS:** Ich habe nie einen Namen gesehen, nur eine Paraphe, die wie ein kleines S aussieht.
 > 이름은 한 번도 못 봤고, 작은 S처럼 생긴 약식 서명만 봤어요.
 
 **TOBIAS:** Falk hat einmal gesagt: «Herr S. wünscht das so.» Wer das ist, weiß ich nicht.
@@ -563,8 +563,8 @@
 **TOBIAS:** Einverstanden. Ich trage dann meine graue Mütze in der Hand und die Zeitung unter dem linken Arm.
 > 동의해요. 그때 회색 모자를 손에 들고 신문은 왼팔 아래에 끼고 있을게요.
 
-**TOBIAS:** Wenn ich sie umtausche, liegt der Zettel zwischen den Seiten.
-> 신문을 바꿀 때 쪽지는 페이지 사이에 있을 거예요.
+**TOBIAS:** Wenn ich Ihnen die Zeitung gebe, liegt der Zettel zwischen den Seiten.
+> 신문을 드릴 때 쪽지는 페이지 사이에 있을 거예요.
 
 **HANNA:** Dann verstehen wir uns. Wir halten Abstand, und Sie laufen nicht, auch wenn es schwerfällt.
 > 그럼 서로 이해했네요. 거리를 두고, 힘들어도 뛰지는 마세요.
@@ -606,7 +606,7 @@
 > 그쪽도요. 그리고 장갑 잊지 마세요.
 
 **TOBIAS:** Die sehen wertvoll aus.
-> 값져 보이네요.
+> 비싸 보이네요.
 
 
 ## Szene 8 — Straße des 17. Juni · 대로변 버스 정류장, 오후 네 시 반
@@ -617,11 +617,11 @@
 **YUSUF:** Hast du die Zeitung?
 > 신문은 갖고 있어?
 
-**HANNA:** Hier, ungeöffnet. Der Brush Contact lief glatt, die Tasche war ja die ganze Zeit zu. Wie sah es bei dir aus? Hat jemand Tobias beachtet?
-> 여기, 안 열었어. 브러시 컨택은 깔끔했고 가방도 계속 닫혀 있었어. 네 쪽은 어땠어? 누가 토비아스를 눈여겨봤어?
+**HANNA:** Hier, ungeöffnet. Der Brush Contact lief glatt. Wie sah es bei dir aus? Hat jemand Tobias beachtet?
+> 여기, 안 열었어. 브러시 컨택은 깔끔했어. 네 쪽은 어땠어? 누가 토비아스를 눈여겨봤어?
 
-**YUSUF:** Eine Frau mit Kinderwagen ist doch zweimal denselben Weg gegangen.
-> 유모차 끈 여자가 같은 길을 두 번 지나갔어.
+**YUSUF:** Eine Frau mit Kinderwagen ist zweimal denselben Weg gegangen.
+> 유모차 끄는 여자가 같은 길을 두 번 지나갔어.
 
 **HANNA:** Ach so? Die hätte ich als Erste verdächtigt. Wer mit Kinderwagen im Kreis geht, hat entweder ein Baby oder ein Motiv.
 > 그래? 나라면 제일 먼저 의심했을 텐데. 유모차를 끌고 빙빙 도는 사람은 아기가 있거나 동기가 있거나 둘 중 하나지.
@@ -629,7 +629,7 @@
 **YUSUF:** Das habe ich auch gedacht. Aber sie hat die ganze Zeit telefoniert und sich nie umgedreht.
 > 나도 그렇게 생각했어. 그런데 내내 통화했고 한 번도 뒤돌아보지 않았어.
 
-**YUSUF:** Außerdem hat sie das Baby gestillt, glaub mir.
+**YUSUF:** Außerdem hat sie ja das Baby gestillt, glaub mir.
 > 게다가 아기한테 젖을 물렸어, 믿어.
 
 **HANNA:** Na ja, das klingt überzeugend.
@@ -644,17 +644,17 @@
 **YUSUF:** Ich denke, sie war ahnungslos. Das ist keine Garantie, aber mein Bauchgefühl sagt es.
 > 아무것도 몰랐던 것 같아. 보장은 아니지만 내 직감은 그래.
 
-**HANNA:** Dann war es sauber. Trotzdem fahren wir nicht direkt zurück, sondern mit zwei Umwegen.
-> 그럼 깨끗했네. 그래도 곧장 가지 말고 두 번 돌아서 가자.
+**HANNA:** Dann war es sauber. Trotzdem fährst du nicht direkt zurück, sondern mit zwei Umwegen.
+> 그럼 깨끗했네. 그래도 넌 곧장 가지 말고 두 번 돌아서 가.
 
-**HANNA:** Wer mitgelesen hat, was Tobias schreibt, soll uns nicht bis zur Pforte folgen.
-> 토비아스가 쓴 걸 엿본 사람이 있다면 정문까지 따라오게 하면 안 되니까.
+**HANNA:** Wer Tobias beobachtet, soll dir nicht bis zur Pforte folgen.
+> 토비아스를 지켜보는 사람이 있다면 정문까지 널 따라가게 하면 안 되니까.
 
-**YUSUF:** Klar. Wir steigen am Brandenburger Tor in die S-Bahn und wechseln zweimal.
-> 좋아. 브란덴부르크 문에서 S반을 타고 두 번 갈아타자.
+**YUSUF:** Klar. Ich steige am Brandenburger Tor in die S-Bahn und wechsle zweimal.
+> 좋아. 브란덴부르크 문에서 S반을 타고 두 번 갈아탈게.
 
-**YUSUF:** Und wir entwerten die Fahrscheine, bevor wir einsteigen, sonst wird es teuer.
-> 그리고 타기 전에 표를 개찰하자, 안 그러면 벌금 물어.
+**YUSUF:** Und ich entwerte den Fahrschein, bevor ich einsteige, sonst wird es teuer.
+> 그리고 타기 전에 표를 개찰할게, 안 그러면 벌금 물어.
 
 **HANNA:** Gut. Hast du noch deinen Einzelfahrschein?
 > 좋아. 일회권 아직 갖고 있어?
@@ -671,8 +671,8 @@
 **HANNA:** Dann hol mir nachher einen Tee, und wir sind quitt.
 > 그럼 나중에 차 한 잔 가져다줘, 그럼 비긴 거야.
 
-**HANNA:** Und steig bitte in die richtige Linie. Wir haben heute schon genug Aufsehen erregt.
-> 그리고 노선 제대로 타. 오늘은 이미 충분히 눈에 띄었으니까.
+**HANNA:** Und steig bitte in die richtige Linie, wir haben heute schon genug Aufsehen erregt. Ich muss um fünf noch zu Oskar, wir sehen uns bei Konrad.
+> 그리고 노선 제대로 타, 오늘은 이미 충분히 눈에 띄었으니까. 나는 다섯 시에 오스카를 만나야 하니까 콘라트 사무실에서 보자.
 
 
 ## Szene 9 — Café am Reichstagufer · 의사당 옆 카페, 오후 다섯 시
@@ -686,10 +686,10 @@
 **HANNA:** Einen Milchkaffee, bitte, und ein Glas Leitungswasser. Meine Verabredung kommt gleich, dann bestelle ich den Kuchen.
 > 카페라테 하나랑 수돗물 한 잔 주세요. 약속 상대가 곧 오니까 그때 케이크를 주문할게요.
 
-**OSKAR:** Hanna, entschuldige mal die Verspätung.
+**OSKAR:** Hanna, entschuldige die Verspätung.
 > 한나, 늦어서 미안.
 
-**OSKAR:** Auf dem Weg vom Paul-Löbe-Haus hat mich ein Journalist aufgehalten. Er wollte halt wissen, ob mein Chef zum Haushalt etwas sagt.
+**OSKAR:** Auf dem Weg vom Paul-Löbe-Haus hat mich ein Journalist aufgehalten. Er wollte wissen, ob mein Chef zum Haushalt etwas sagt.
 > 파울뢰베 하우스에서 오는 길에 기자 하나가 붙잡았어. 우리 의원이 예산에 대해 입장이 있는지 알고 싶어 했어.
 
 **HANNA:** Kein Problem, ich habe mir schon einen Kaffee bestellt. Du siehst müde aus, Oskar. Ist bei euch wieder Haushaltswoche?
@@ -704,8 +704,8 @@
 **HANNA:** Ja, bitte, leg los.
 > 그래, 어서 말해 봐.
 
-**HANNA:** Bitte. Ich bin gespannt, was ein Büro im Bundestag von mir will.
-> 그래. 연방 의회 사무실이 나한테 뭘 원하는지 궁금하네.
+**HANNA:** Ich bin gespannt, was ein Büro im Bundestag von mir will.
+> 연방 의회 사무실이 나한테 뭘 원하는지 궁금하네.
 
 **KELLNER:** Entschuldigung, möchten Sie auch etwas bestellen?
 > 실례합니다, 손님도 주문하시겠어요?
@@ -794,8 +794,8 @@
 **YUSUF:** Jedenfalls nicht auf eine Art, die ich erkennen würde. Das ist die ehrliche Formulierung.
 > 적어도 제가 알아볼 만한 방식으로는요. 솔직하게 말하면 그래요.
 
-**HANNA:** Bei mir auch nicht. Tobias hat bestätigt, dass er Schulden hatte. Falks Leute haben ihn mit kleinen Beträgen angefüttert.
-> 저도요. 토비아스가 빚이 있었다고 확인해 줬어요. 팔크 쪽 사람들이 소액으로 그를 길들였대요.
+**HANNA:** Bei mir auch nicht. Tobias hat bestätigt, dass er Schulden hatte. Falk hat ihn mit kleinen Beträgen angefüttert.
+> 저도요. 토비아스가 빚이 있었다고 확인해 줬어요. 팔크가 소액으로 그를 길들였대요.
 
 **HANNA:** Die Anweisungen kamen immer mit dem Stempel «Sondervermerk», und er erwähnte einen «Herrn S.».
 > 지시서는 항상 «특별 기재 사항» 도장이 찍혀 왔고, «S 씨»를 언급했어요.
@@ -803,11 +803,11 @@
 **KONRAD:** Herr S. schon wieder. Das ist das zweite Mal, dass diese Figur auftaucht. Hat er gesagt, wer die Anweisungen ausgestellt hat?
 > 또 S 씨로군. 이 인물이 나온 건 두 번째다. 그가 지시서를 누가 발행했는지 말하던가?
 
-**HANNA:** Nein, nur die Paraphe, die wie ein kleines S aussieht. Er will gar nicht wissen, wer dahintersteht. Das war sein Selbstschutz.
+**HANNA:** Nein, nur die Paraphe, die wie ein kleines S aussieht. Er wollte gar nicht wissen, wer dahintersteht. Das war sein Selbstschutz.
 > 아니요, 작은 S처럼 생긴 약식 서명만요. 누가 뒤에 있는지 알고 싶어 하지도 않았어요. 그게 그의 자기 보호였어요.
 
-**HANNA:** Er hat mich gebeten, ihn unterzubringen.
-> 그리고 자기를 은신시켜 달라고 부탁했어요.
+**HANNA:** Ich habe ihm angeboten, ihn unterzubringen, und er war erleichtert.
+> 그리고 은신처를 제안했더니 그는 안도했어요.
 
 **KONRAD:** Das bereite ich vor. Wir bringen ihn in einem sicheren Haus unter, sobald Judith den rechtlichen Rahmen geklärt hat.
 > 내가 준비하마. 유디트가 법적 틀을 정리하는 대로 안전가옥에 모시자.
@@ -881,10 +881,10 @@
 **HANNA:** Das passt zu der Geschichte, die er mir erzählt hat.
 > 그가 내게 해 준 이야기와 맞아.
 
-**KONRAD:** Gut. Morgen früh um neun sehen wir uns wieder. Bis dahin schlaft ihr bitte beide, auch wenn es schwerfällt.
+**KONRAD:** Gut. Morgen früh um neun sehen wir uns wieder. Bis dahin schlaft ihr doch bitte beide, auch wenn es schwerfällt.
 > 좋다. 내일 아침 아홉 시에 다시 보자. 그때까지 둘 다 자라, 힘들어도.
 
-**KONRAD:** Ein müder Kopf verwechselt Zufall mit Plan.
+**KONRAD:** Ein müder Kopf verwechselt eben Zufall mit Plan.
 > 피곤한 머리는 우연과 계획을 혼동하니까.
 
 

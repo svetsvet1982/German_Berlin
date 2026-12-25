@@ -63,7 +63,7 @@
 > 응, 그건 이미 사진 찍어 뒀어.
 
 **HANNA:** Dann trage ich ein, dass er schon da war. Und schalte es bitte nicht normal ein.
-> 그럼 그건 이미 있었다고 적을게. 그리고 평소처럼 켜지는 마.
+> 그럼 그건 이미 있었다고 적을게. 그리고 제발 평소처럼 켜지 마.
 
 **YUSUF:** Keine Sorge, ich bin altmodisch bei Beweisen.
 > 걱정 마, 증거에 관해서는 내가 구식이야.
@@ -198,8 +198,8 @@
 **HANNA:** Ich trage es ein. Und die erste Durchsicht? Du hast bestimmt nicht nur gewartet.
 > 기록할게. 첫 검토는? 기다리기만 하진 않았을 텐데.
 
-**YUSUF:** Natürlich nicht. Das Original blieb unter Schreibschutz, am Image läuft ein Dienst namens «Systemdienst Netzwerk».
-> 물론이지. 원본은 쓰기 방지 상태로 두었고, 이미지에는 「시스템 서비스 네트워크」라는 서비스가 돌고 있어.
+**YUSUF:** Natürlich nicht. Das Original blieb unter Schreibschutz, im Image steckt ein Dienst namens «Systemdienst Netzwerk».
+> 물론이지. 원본은 쓰기 방지 상태로 두었고, 이미지 안에 「시스템 서비스 네트워크」라는 서비스가 들어 있어.
 
 **HANNA:** Und was kann er denn?
 > 그래서 그게 뭘 할 수 있는데?
@@ -341,8 +341,8 @@
 **HANNA:** Na, danke dir.
 > 그래, 고마워.
 
-**YUSUF:** Entschuldigung, wir würden gern getrennt bezahlen. Meine Kollegin Suppe, Tee und Salat, ich den Grillteller.
-> 실례합니다, 저희는 따로 계산하고 싶어요. 동료는 수프, 차, 샐러드, 저는 그릴 플레이트요.
+**YUSUF:** Entschuldigung, wir würden gern getrennt bezahlen. Meine Kollegin Suppe, Tee und Salat, ich Tee und Grillteller.
+> 실례합니다, 저희는 따로 계산하고 싶어요. 동료는 수프, 차, 샐러드, 저는 차와 그릴 플레이트요.
 
 **WIRT:** Kein Problem, das kriege ich hin. Bar oder mit Karte? Der Kartenleser ist heute neu und noch etwas störrisch.
 > 문제없어요, 할 수 있어요. 현금인가요, 카드인가요? 카드 단말기를 오늘 바꿔서 아직 좀 고집을 부려요.
@@ -354,7 +354,7 @@
 > 아, 그렇게 말씀해 주시니 기쁘네요.
 
 **YUSUF:** Ich nehme die Karte und drücke die Daumen.
-> 나는 카드로 낼 테니 행운을 빌어 줘.
+> 나는 카드로 낼게, 제발 되길 빌어 보자.
 
 **HANNA:** Na, viel Glück.
 > 그래, 행운을 빌어.
@@ -363,7 +363,7 @@
 > 식사 뒤엔 본론인데 수프보다 입맛에 덜 맞을 거야. 참고로 수프는 어떤 검찰청의 계획보다 나았어.
 
 **HANNA:** Das kommt nicht ins Protokoll. Gehen wir, Konrad wartet um drei, und bis dahin will ich das Zielmuster haben.
-> 그건 프로토콜에 안 쓸게. 가자, 콘라트가 3시에 기다리고 그때까지 목적지 패턴을 파악하고 싶어.
+> 그건 프로토콜에 안 쓸게. 가자, 콘라트가 3시에 기다리니까 그때까지 목적지 패턴을 파악하고 싶어.
 
 ## Szene 5 — Forensik-Labor · Nachmittag
 
@@ -418,8 +418,8 @@
 **YUSUF:** Nein, aber es ist ein deutlicher Hinweis auf die Richtung.
 > 응, 하지만 방향에 대한 분명한 단서야.
 
-**KRANZ:** Mein Telefon hat also einem Mann in Sankt Petersburg berichtet? Das ist fast lächerlich. Ich habe doch nur über Zahlungsströme einer Stiftung geschrieben.
-> 내 전화기가 상트페테르부르크의 남자에게 보고하고 있었다고? 거의 우스꽝스러워. 난 재단의 자금 흐름에 관해 썼을 뿐인데.
+**KRANZ:** Mein Telefon hat also einem Energiehändler berichtet? Das ist fast lächerlich. Ich habe doch nur über Zahlungsströme einer Stiftung geschrieben.
+> 내 전화기가 에너지 거래 업체에 보고하고 있었다고? 거의 우스꽝스러워. 난 재단의 자금 흐름에 관해 썼을 뿐인데.
 
 **HANNA:** Genau deshalb sind sie nervös.
 > 바로 그래서 신경이 곤두선 거야.
@@ -496,7 +496,7 @@
 > 나도 똑같이 봐. 현장을 봐야 하지만 조용히. 생각해 둔 게 있나?
 
 **HANNA:** Ich schlage vor, dass ich nach Sankt Petersburg reise.
-> 제가 상트페테르부르크에 가는 걸 제안합니다.
+> 제가 상트페테르부르크에 가는 걸 제안해요.
 
 **KONRAD:** Allein reisen heißt auch, allein haften.
 > 혼자 간다는 건 혼자 책임진다는 뜻이야.
@@ -505,7 +505,7 @@
 > 하지만 그의 영역에서는 누가 그를 돕고 누구에게 복종하는지 보여요.
 
 **KONRAD:** Ich will eine Sicherheitsplanung, bevor ich unterschreibe. Der Weg ist aber elegant: Nächsten Monat gibt es dort ein öffentliches Energieforum, und Dmitri spricht regelmäßig.
-> 서명하기 전에 안전 계획을 내 줘. 하지만 길은 우아해. 다음 달 거기서 공개 에너지 포럼이 열리고 드미트리가 정기적으로 연사로 서.
+> 서명하기 전에 안전 계획을 내 줘. 하지만 방법은 영리해. 다음 달 거기서 공개 에너지 포럼이 열리고 드미트리가 정기적으로 연사로 서.
 
 **YUSUF:** Und du meinst, ausgerechnet er lädt sie dann ein? Das wäre doch zu schön, um wahr zu sein.
 > 그리고 하필 그가 한나를 초대한다고요? 너무 좋아서 사실 같지 않은데요.
@@ -608,11 +608,8 @@
 **KRANZ:** Eine Frage noch: Muss ich Anzeige erstatten? Ein Bekannter bei der Polizei sagt, ich soll sofort wegen Ausspähens von Daten melden.
 > 질문 하나 더. 내가 고소해야 해? 경찰에 아는 사람이 데이터 염탐으로 즉시 신고하라고 해.
 
-**HANNA:** Das ist dein gutes Recht, aber bitte warte noch eine Woche.
-> 네 정당한 권리지만 일주일만 기다려 줘.
-
-**HANNA:** Eine Anzeige weckt Aufmerksamkeit, dann räumen die Täter ihre Server leer. Judith berät dich dazu.
-> 고소는 주의를 끌고 그러면 범인들이 서버를 비워 버려. 주디트가 그에 대해 조언해 줄 거야.
+**HANNA:** Das ist dein gutes Recht, aber bitte warte noch eine Woche. Eine Anzeige weckt Aufmerksamkeit, dann räumen die Täter ihre Server leer. Judith berät dich dazu.
+> 네 정당한 권리지만 일주일만 기다려 줘. 고소는 주의를 끌고 그러면 범인들이 서버를 비워 버려. 유디트가 그에 대해 조언해 줄 거야.
 
 **KRANZ:** Okay, dann halte ich still.
 > 알겠어, 그럼 조용히 있을게.
@@ -676,8 +673,8 @@
 **HANNA:** Wird der Tee kalt, kehre ich um, versprochen.
 > 차가 식으면 돌아올게, 약속해.
 
-**YUSUF:** Das nehme ich ernst, ich erinnere Konrad daran. Gute Nacht, Hanna, und erhol dich vor der Reise.
-> 진지하게 받아들여서 콘라트에게 상기시킬게. 잘 자, 한나, 여행 전에 푹 쉬어.
+**YUSUF:** Das nehme ich ernst, ich erinnere Konrad daran. Und erhol dich vor der Reise, Hanna.
+> 진지하게 받아들여서 콘라트에게 상기시킬게. 그리고 한나, 여행 전에 푹 쉬어.
 
 ## Szene 9 — Hannas Büro · späterer Abend
 
@@ -774,10 +771,10 @@
 ## Szene 10 — Konrads Büro · nächster Morgen
 
 **HANNA:** Guten Morgen, Konrad. Die Einladung ist da, per Kurier, mit Wachssiegel.
-> 좋은 아침, 콘라트. 초청장이 왔어요, 특송으로 밀랍 봉인까지.
+> 안녕하세요, 콘라트. 초청장이 왔어요, 특송으로 밀랍 봉인까지.
 
-**KONRAD:** Schon? Das ging schneller, als ich dachte.
-> 벌써? 생각보다 빠르군.
+**KONRAD:** Schon? Dann haben sie es eilig.
+> 벌써? 서두르는군.
 
 **HANNA:** Dmitri persönlich lädt «Frau Weber» zum Energieforum ein, mit Visum und Hotel auf seine Kosten.
 > 드미트리가 직접 「베버 씨」를 에너지 포럼에 초대했어요, 비자와 호텔은 자기 비용으로요.
@@ -801,7 +798,7 @@
 > 그리고 본국 연락 담당으로 유수프를 두고 싶어요. 이틀간 보고가 없으면 경보를 울리게요.
 
 **KONRAD:** Einverstanden. Und Hanna, ich weiß, du brauchst keine Ratschläge, aber ich gebe dir trotzdem einen.
-> 동의해. 그리고 한나, 조언이 필요 없다는 건 알지만 하나만 할게.
+> 동의해. 그리고 한나, 조언이 필요 없다는 건 알지만 그래도 하나만 해 줄게.
 
 **HANNA:** Na, dann los.
 > 자, 말씀하세요.

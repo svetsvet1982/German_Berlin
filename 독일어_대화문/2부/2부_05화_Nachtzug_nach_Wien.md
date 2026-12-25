@@ -5,8 +5,8 @@
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 통신 규율(Kommunikationsdisziplin) — 일회용 폰(Burner-Telefon), 암호 메신저 설정, 연락 시간창·암구호, 첫 접촉 문장 준비
 - 일상 대화 장면: Szene 1 (Reisezentrum: 침대칸 예약 변경), Szene 3 (매점 장보기), Szene 4 (열차 승무원과 객실 안내), Szene 5 (식당차 주문과 옆자리 승객), Szene 10 (자동판매기 앞 행인)
-- 이전 화 요약: 팀이 미행당하고 있음을 한나와 Lotte가 알렉산더플라츠에서 확인했고, BND 감시 교관 Bernd Köhler가 차량 번호판을 추적해 사설 경호업체 «Altgefährten Sicherheitsservice»(빈 지사 있음)를 찾아냈다. 팀은 보안 규칙을 문서화했고 한나는 빈행을 결정했다.
-- 다음 화 후크: 빈에 도착하자마자 Efraim Landau가 먼저 문자를 보내 «Lindenhof»라는 단어를 알고 있다고 밝힌다. 한나가 보낸 편지에는 그 이름이 없었다.
+- 이전 화 요약: 팀이 미행당하고 있음을 한나와 Lotte가 알렉산더플라츠에서 확인했고, BND 감시 교관 BfV의 Paul Hartmann이 차량 번호판을 추적해 사설 경호업체 «Altgefährten Sicherheitsservice»(빈 지사 있음)를 찾아냈다. 팀은 보안 규칙을 문서화했고 한나는 빈행을 결정했다.
+- 다음 화 후크: 빈에 도착하자마자 Efraim Landau가 먼저 문자를 보내 «Lindenhof»라는 단어를 알고 있다고 밝힌다. Konrad가 쓴 편지에는 그 이름이 없었다.
 
 ## 등장인물
 - **HANNA** — Hanna Becker. BND 요원, 팀장. 빈으로 가는 중이며 어머니에게 처음으로 업무상의 거짓말을 한다.
@@ -73,7 +73,7 @@
 **HANNA:** Und die Rückfahrt? Muss ich die separat ändern lassen?
 > 그럼 귀로는요? 따로 변경해야 하나요?
 
-**BERATERIN:** Nein, die bleibt eben unverändert. Der Aufpreis gilt nur für heute Abend.
+**BERATERIN:** Nein, die bleibt unverändert. Der Aufpreis gilt nur für heute Abend.
 > 아니요, 그건 그대로예요. 추가 요금은 오늘 저녁 편에만 적용돼요.
 
 **HANNA:** Gut, dann nehme ich das Doppelabteil zur Alleinbenutzung.
@@ -177,7 +177,7 @@
 **YUSUF:** Der Kontaktplan. Zwei feste Zeitfenster für den Kontakt: morgens 7.30 bis 8 Uhr, abends 21.30 bis 22 Uhr.
 > 연락 계획이야. 고정 연락 시간창이 두 개 있어. 아침 7시 30분부터 8시, 저녁 21시 30분부터 22시.
 
-**YUSUF:** Dann schaltest du Gerät A eben kurz ein, höchstens zehn Minuten. Danach wieder aus.
+**YUSUF:** Dann schaltest du Gerät A kurz ein, höchstens zehn Minuten. Danach wieder aus.
 > 그때 기기 A를 잠깐, 길어야 십 분 켜. 그러고 다시 꺼.
 
 **HANNA:** Und außerhalb der Fenster?
@@ -201,13 +201,13 @@
 **HANNA:** Und beim Messenger?
 > 메신저는 어떻게 해?
 
-**YUSUF:** Da gelten drei Dinge. Erstens: Wir vergleichen die Sicherheitsnummer eben bei jedem neuen Kontakt.
+**YUSUF:** Da gelten drei Dinge. Erstens: Wir vergleichen die Sicherheitsnummer bei jedem neuen Kontakt.
 > 세 가지가 적용돼. 첫째, 새 연락처마다 보안 번호를 대조해.
 
 **YUSUF:** Zweitens verschwinden Nachrichten nach vierundzwanzig Stunden.
 > 둘째, 메시지는 스물네 시간 뒤 사라져.
 
-**YUSUF:** Drittens: Schreib halt nichts, was du nicht auch einem Richter vorlesen würdest.
+**YUSUF:** Drittens: Schreib nichts, was du nicht auch einem Richter vorlesen würdest.
 > 셋째, 판사 앞에서 읽어도 되는 말만 써.
 
 **HANNA:** Das dritte gefällt mir am besten.
@@ -231,7 +231,7 @@
 **HANNA:** Und wenn ich mal Internet brauche?
 > 인터넷이 필요할 때는?
 
-**YUSUF:** Dann nimmst du eben das mobile Netz über den Messenger. Aber sprich vorher mit mir.
+**YUSUF:** Dann nimmst du das mobile Netz über den Messenger. Aber sprich vorher mit mir.
 > 그럼 메신저로 모바일망을 써. 대신 먼저 나한테 말해.
 
 ## Szene 3 — Kiosk in der Haupthalle · 중앙역 홀 매점, 여행용 간식 사기
@@ -319,13 +319,13 @@
 **HANNA:** Kaffee mit Milch, bitte, und ein Brötchen mit Käse.
 > 우유 탄 커피랑 치즈 롤빵 부탁해요.
 
-**HANNA:** Können Sie mich bitte um halb acht wecken? Ich muss ja um acht Uhr telefonieren.
-> 일곱 시 반에 깨워 주실 수 있나요? 여덟 시에 통화를 해야 해서요.
+**HANNA:** Können Sie mich bitte um halb acht wecken? Ich muss ja um Viertel vor acht telefonieren.
+> 일곱 시 반에 깨워 주실 수 있나요? 일곱 시 사십오 분에 통화를 해야 해서요.
 
 **ZUGBEGLEITER:** Gern. Ich klopfe zweimal an.
 > 기꺼이요. 두 번 두드릴게요.
 
-**ZUGBEGLEITER:** Das Bett mache ich eben nach der Abfahrt fertig, wenn Sie möchten.
+**ZUGBEGLEITER:** Das Bett mache ich nach der Abfahrt fertig, wenn Sie möchten.
 > 침대는 출발 후에 원하시면 정리해 드릴게요.
 
 **HANNA:** Ja, bitte. Ich möchte vorher noch essen. Wo ist der Speisewagen?
@@ -393,7 +393,7 @@
 **REISENDE:** Dann gehen Sie doch unbedingt in ein Kaffeehaus! Nicht in eins aus dem Reiseführer.
 > 그럼 꼭 카페하우스에 가 보세요! 여행안내서에 나온 곳 말고요.
 
-**REISENDE:** Sondern in ein kleines. Die Kellner sind halt brummig, aber der Strudel ist noch warm.
+**REISENDE:** Sondern in ein kleines. Die Kellner sind zwar brummig, aber der Strudel ist noch warm.
 > 작은 곳으로요. 웨이터는 퉁명스럽지만 슈트루델은 아직 따뜻해요.
 
 **HANNA:** Und wo finde ich so eins?
@@ -408,7 +408,7 @@
 **REISENDE:** „Zum Lindwurm“, nahe dem Nestroyplatz.
 > “춤 린트부름”이에요, 네스트로이플라츠 근처고요.
 
-**REISENDE:** Dort lösen pensionierte Professoren eben Kreuzworträtsel. Niemand drängt Sie zu bestellen.
+**REISENDE:** Dort lösen pensionierte Professoren Kreuzworträtsel. Niemand drängt Sie zu bestellen.
 > 은퇴한 교수님들이 낱말 퍼즐을 풀어요. 아무도 주문을 재촉하지 않고요.
 
 **REISENDE:** Sagen Sie einfach: von Frau Zeman.
@@ -437,8 +437,8 @@
 **HANNA:** Mein Abteil hat doch tatsächlich ein Waschbecken mit zwei Wasserhähnen. Mehr Luxus als zu Hause!
 > 객실에 수도꼭지 두 개 달린 세면대도 있어. 우리 집보다 호화로워!
 
-**YUSUF:** Dein Codesatz stimmt, also ist alles in Ordnung. Ich habe zwanzig Minuten Zeit.
-> 암구호가 맞네, 그럼 다 괜찮은 거야. 나 이십 분 있어.
+**YUSUF:** Dein Codesatz stimmt, also ist alles in Ordnung. Ich habe zehn Minuten Zeit.
+> 암구호가 맞네, 그럼 다 괜찮은 거야. 나 십 분 있어.
 
 **HANNA:** Gerät A ist nur im Zeitfenster an. Die Sicherheitsnummer habe ich schon verglichen.
 > 기기 A는 시간창에만 켜 놨어. 보안 번호도 대조해 놨고.
@@ -447,7 +447,7 @@
 > 좋아, 위치 서비스는 꺼 뒀지? 그럼 진짜 문제로 가자.
 
 **YUSUF:** Dem ersten Satz für Efraim Landau. Konrad hat ihm geschrieben, aber ein Brief ist kein Gespräch.
-> 에프라임 랜다우에게 할 첫 문장. 콘라트가 편지를 썼지만 편지는 대화가 아니잖아.
+> 에프라임 란다우에게 할 첫 문장. 콘라트가 편지를 썼지만 편지는 대화가 아니잖아.
 
 **YUSUF:** Wie beginnst du?
 > 넌 어떻게 시작할 거야?
@@ -459,7 +459,7 @@
 > 물론, 읽어 봐.
 
 **HANNA:** „Guten Tag, Herr Landau, mein Name ist Hanna Becker. Herr Weiß hat Ihnen geschrieben.“
-> “안녕하세요, 랜다우 씨, 제 이름은 한나 베커입니다. 바이스 씨가 편지를 보냈을 겁니다.”
+> “안녕하세요, 란다우 씨, 제 이름은 한나 베커입니다. 바이스 씨가 편지를 보냈을 겁니다.”
 
 **HANNA:** „Ich möchte Sie nicht bitten, mir etwas zu geben, sondern mich anzuhören.“
 > “뭔가를 달라고 부탁드리려는 게 아니라 제 이야기를 들어 주십사 하는 겁니다.”
@@ -477,13 +477,13 @@
 > 좋아, 시작해.
 
 **YUSUF:** Frau Becker, ich habe Ihren Vorgesetzten gekannt, als er noch Referent war.
-> 베커 씨, 당신 상관을 그가 아직 실무관이던 시절부터 알았습니다.
+> 베커 씨, 당신의 상관을 아직 실무관이던 시절부터 알았습니다.
 
 **YUSUF:** Warum schickt er heute eine junge Frau, wenn er selbst kommen könnte?
 > 본인이 올 수 있는데 왜 오늘은 젊은 여성을 보내는 겁니까?
 
 **HANNA:** Weil ich diejenige bin, die die Arbeit macht, Herr Landau.
-> 일을 하는 사람이 저이기 때문입니다, 랜다우 씨.
+> 일을 하는 사람이 저이기 때문입니다, 란다우 씨.
 
 **HANNA:** Ich will Ihnen nichts versprechen, was ich nicht halten kann. Herr Weiß ist mein Vorgesetzter, aber die Verantwortung trage ich.
 > 지킬 수 없는 약속은 드리고 싶지 않습니다. 바이스 씨는 제 상관이지만 책임은 제가 집니다.
@@ -538,7 +538,7 @@
 **RENATE:** Wo bist du denn? Es rattert so.
 > 어디니? 덜컹거리는 소리가 나는데.
 
-**HANNA:** Im Zug, Mama. Ich fahre eben nach Wien, zu einer Fortbildung.
+**HANNA:** Im Zug, Mama. Ich fahre nach Wien, zu einer Fortbildung.
 > 기차 안이에요, 엄마. 빈으로 연수 가는 길이에요.
 
 **HANNA:** Drei Tage. Ich sage nur Bescheid.
@@ -557,15 +557,15 @@
 > 사과도 샀다고 했잖아요.
 
 **RENATE:** Ja, genau! Papa hat sie so lange festgehalten, dass der Verkäufer ihn für einen Kontrolleur hielt.
-> 맞아! 아빠가 사과를 너무 오래 쥐고 있어서 장사꾼이 검사관인 줄 알았대.
+> 맞아! 아빠가 사과를 너무 오래 쥐고 있어서 판매원이 검사관인 줄 알았지.
 
-**RENATE:** Bei wem ist sie denn nun?
+**RENATE:** Bei wem ist die Fortbildung denn nun?
 > 그런데 어디서 하는 거니?
 
 **HANNA:** Bei einer Partnerbehörde, na ja. Es geht um Zusammenarbeit bei Verwaltungsverfahren.
 > 협력 기관에서요. 행정 절차 협력에 관한 거예요.
 
-**HANNA:** Furchtbar langweilig, glaub mir. Ich sehe halt sehr viele Folien.
+**HANNA:** Furchtbar langweilig, glaub mir. Ich sehe sehr viele Folien.
 > 정말 지루해요, 믿으세요. 슬라이드를 아주 많이 볼 거예요.
 
 **RENATE:** Du klingst müde. Isst du genug?
@@ -639,7 +639,7 @@
 **HANNA:** Haben Sie vielleicht einen Tee?
 > 혹시 차 한 잔 있을까요?
 
-**ZUGBEGLEITER:** Ich habe Kamille und Pfefferminze. Die Pfefferminze schmeckt eben besser.
+**ZUGBEGLEITER:** Ich habe Kamille und Pfefferminze. Die Pfefferminze schmeckt besser.
 > 캐모마일과 페퍼민트가 있어요. 페퍼민트가 더 맛있죠.
 
 **HANNA:** Dann Pfefferminze, bitte.
@@ -696,7 +696,7 @@
 > 천만에요, 잘 되시길 바라요! 지하철 출구는 승강장 끝에서 오른쪽이에요.
 
 **HANNA:** Moment, mein Handy brummt. Eine Nachricht.
-> 잠깐, 휴대폰이 울리네. 메시지가 왔어.
+> 잠시만요, 휴대폰이 울리네요. 메시지가 왔어요.
 
 **EFRAIM:** Sehr geehrte Frau Becker, Herr Weiß hat mir Ihre Ankunft angekündigt. Ich nehme an, Sie lesen diese Nachricht auf dem Bahnsteig.
 > 존경하는 베커 씨, 바이스 씨가 당신의 도착을 알려 왔습니다. 이 메시지를 승강장에서 읽고 계시리라 짐작합니다.
@@ -820,7 +820,7 @@
 > 어떤 기기에도 저장돼 있지 않은지 확인하고 싶어.
 
 **HANNA:** Ich habe sie auswendig gelernt, in zwei Hälften. Das Papier habe ich in Berlin im Waschbecken verbrannt.
-> 반으로 나눠서 외웠어. 종이는 베를린에서 세면대에서 태웠어.
+> 반으로 나눠서 외웠어. 종이는 베를린에서 세면대 안에서 태웠어.
 
 **YUSUF:** Sehr gut, und sehr unfallträchtig. Nimm beim nächsten Mal eine Metallschale.
 > 아주 좋은데 사고 나기 쉬운 방법이야. 다음엔 금속 그릇을 써.
@@ -835,7 +835,7 @@
 > 그럴게. 연습한 첫 문장은 머릿속에 있어.
 
 **HANNA:** Ich will ihn Herrn Landau sagen, nicht schreiben. Geschriebene Sätze wirken kälter.
-> 랜다우 씨에게 쓰기보다 말하고 싶어. 적은 문장은 더 차갑게 느껴지거든.
+> 란다우 씨에게 쓰기보다 말하고 싶어. 적은 문장은 더 차갑게 느껴지거든.
 
 **YUSUF:** Das sehe ich auch so. Und wenn er schweigt, hältst du die Stille aus?
 > 나도 그렇게 생각해. 그가 침묵해도 그 침묵을 견딜 수 있어?
@@ -847,7 +847,7 @@
 > 좋아. 그리고 한나, 사적인 얘기 하나만.
 
 **YUSUF:** Das Gespräch mit deiner Mutter habe ich nicht gehört. Aber du klingst, als wäre es nicht leicht gewesen.
-> 어머니와 통화한 건 못 들었어. 그래도 쉽지 않았던 사람 같은 목소리야.
+> 어머니와 통화한 건 못 들었어. 그래도 쉽지 않았던 것 같은 목소리야.
 
 **HANNA:** Es war eine kleine Lüge, die sich groß anfühlt. Ich habe ein schlechtes Gewissen.
 > 작은 거짓말이었는데 크게 느껴져. 양심이 찔려.
@@ -929,4 +929,4 @@
 | Woran erkennst du denn, dass alles in Ordnung ist? | Am Codesatz: „Das Wetter ist schön“. | Wenn du sagst: „Das Wetter ist schön“. | 모든 게 괜찮은지 넌 어떻게 알아? / 암구호로, “날씨가 좋네”야. · “날씨가 좋네”라고 말하면 알아. |
 
 ## 화 끝 한 줄 (Cliffhanger)
-빈 서역에 내린 한나의 휴대폰에는 Efraim Landau의 문자가 와 있다. 한나의 편지에는 없던 단어, «Lindenhof»를 그가 이미 알고 있다.
+빈 서역에 내린 한나의 휴대폰에는 Efraim Landau의 문자가 와 있다. Konrad의 편지에는 없던 단어, «Lindenhof»를 그가 이미 알고 있다.

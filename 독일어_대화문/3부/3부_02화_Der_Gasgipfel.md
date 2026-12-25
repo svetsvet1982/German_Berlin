@@ -65,7 +65,7 @@
 **HANNA:** Gibt es sonst noch etwas?
 > 그 밖에 또 있어?
 
-**YUSUF:** Na ja, dazu das Transparenzregister für die wirtschaftlich Berechtigten. Aber das ist nur eingeschränkt einsehbar.
+**YUSUF:** Ja, dazu das Transparenzregister für die wirtschaftlich Berechtigten. Aber das ist nur eingeschränkt einsehbar.
 > 실질 소유자를 담은 투명성 등록부. 하지만 열람은 제한적이야.
 
 **HANNA:** Also drei Quellen, und ich achte auf Widersprüche.
@@ -84,7 +84,7 @@
 > 알겠어. 그리고 또?
 
 **YUSUF:** Notier dir immer die Quelle samt Abrufdatum, sonst glaubt dir Judith später kein Wort.
-> 열람 날짜가 붙은 출처를 항상 적어 둬, 안 그러면 주디트가 나중에 한 마디도 안 믿을 거야.
+> 열람 날짜가 붙은 출처를 항상 적어 둬, 안 그러면 유디트가 나중에 한 마디도 안 믿을 거야.
 
 **HANNA:** Quelle, Datum, Uhrzeit und ein Screenshot für alle Fälle. Klar.
 > 출처, 날짜, 시각, 만약을 위한 스크린샷까지. 알았어.
@@ -119,8 +119,8 @@
 **HANNA:** Das kann ich ziemlich gut.
 > 그건 꽤 잘하지.
 
-**YUSUF:** Iss was, da gibt's nur Schnittchen.
-> 뭐 좀 먹어, 거긴 카나페밖에 없대.
+**YUSUF:** Iss vorher was, da gibt's nur Schnittchen.
+> 미리 뭐 좀 먹어 둬, 거긴 카나페밖에 없대.
 
 **HANNA:** Moment, noch eine Frage: Was ist mit Impressum und Domaininformationen?
 > 잠깐, 질문 하나 더. 사이트 고지 정보랑 도메인 정보는?
@@ -285,11 +285,11 @@
 **OSKAR:** Herr Kühne ist heute Abend leider nicht dabei. Er hat sich ja kurzfristig abgemeldet.
 > 퀴네 실장님은 오늘 저녁 안타깝게도 참석하지 않으십니다. 갑자기 불참을 알려 오셨어요.
 
-**TESSMER:** Ach ja, richtig. Dann schicken Sie mir das Material, Brandt.
-> 아, 맞아요. 그럼 브란트가 자료를 보내 줘요.
+**TESSMER:** Ach ja, richtig. Dann schicken Sie Frau Becker das Material, Brandt.
+> 아, 맞아요. 그럼 브란트가 베커 씨에게 자료를 보내 드려요.
 
-**TESSMER:** Das lese ich am Wochenende.
-> 그건 주말에 읽을 테니.
+**TESSMER:** Das eilt nicht, das hat Zeit bis zum Wochenende.
+> 서두를 것 없어요, 주말까지면 됩니다.
 
 **HANNA:** Eine letzte Frage, falls Sie erlauben: Gab es im Verfahren eigentlich Kritik an der Preisgleitklausel?
 > 허락하신다면 마지막 질문 하나요. 절차 중에 가격 연동 조항을 비판한 의견이 있었나요?
@@ -371,13 +371,13 @@
 **HAASE:** Die genaue Gewichtung ist vertraulich, aber sie federt Schwankungen ab.
 > 정확한 가중치는 기밀이지만 변동을 완충하도록 설계되어 있어요.
 
-**HANNA:** Abfedert, also für wen? Lieferant, Betreiber oder Endkunde?
+**HANNA:** Sie federt ab, aber für wen? Lieferant, Betreiber oder Endkunde?
 > 누구를 위해 완충하나요? 공급자, 운영사, 아니면 최종 소비자?
 
 **HAASE:** Das hängt vom Szenario ab. Im Mittel federt sie für alle Beteiligten ab.
 > 시나리오에 따라 달라요. 평균적으로는 모든 참여자를 위해 완충합니다.
 
-**HAASE:** Jede Bewegung verhindern wir halt nicht.
+**HAASE:** Jede Bewegung verhindern wir natürlich nicht.
 > 모든 변동을 막을 수는 없는 거죠.
 
 **HANNA:** Das klingt gut für einen Prospekt.
@@ -402,7 +402,7 @@
 > 그래요, 그럼 칭찬으로 받아들이죠.
 
 **HAASE:** Mein Büro schickt Ihnen Kennzahlen.
-> 제 사무실에서 공개 지표를 보내 드릴게요.
+> 제 사무실에서 핵심 지표를 보내 드릴게요.
 
 **HANNA:** Das wäre freundlich. Darf ich Ihre Karte haben, damit ich mich bedanken kann?
 > 감사하겠습니다. 감사 인사를 드릴 수 있게 명함을 주시겠어요?
@@ -411,7 +411,7 @@
 > 물론이죠, 여기 있습니다.
 
 **HAASE:** Falls Sie fragen wollen, wer die Stiftung ist, die unser Beratungsprogramm unterstützt: Das sind engagierte Leute, die auf Klimaschutz achten.
-> 우리 자문 프로그램을 후원하는 재단이 누군지 물으시려면 바로 말씀드리죠. 기후보호에 신경 쓰는 열정적인 사람들입니다.
+> 우리 자문 프로그램을 후원하는 재단이 누구냐고 물으실까 봐 말씀드리면, 기후보호에 신경 쓰는 열정적인 사람들입니다.
 
 ## Szene 5 — Empfangstisch · 접수대 옆 게시판, 몇 분 뒤
 
@@ -541,7 +541,7 @@
 > 당신이 안심하기 전에는 쓰지 않고 읽기만 할게요.
 
 **OSKAR:** Nein, das wäre mir zu riskant.
-> 아니요, 그건 너무 위험했어요.
+> 아니요, 그건 너무 위험해요.
 
 **OSKAR:** Aber ich habe doch etwas anderes. Das lag in der Mappe, die ich für ihn vorbereiten sollte.
 > 대신 다른 게 있어요. 제가 그분 앞으로 준비하던 서류철에 끼어 있었어요.
@@ -648,7 +648,7 @@
 > 베를린에 로비스트가 몇 명인지 알아? 카페보다 많을 거야.
 
 **HANNA:** Mach es nicht spannender, als es ist. Ich bin doch zu hungrig für eine Einleitung.
-> 괜히 부풀리지 마. 서론을 들을 만큼 한가하지 않아.
+> 괜히 부풀리지 마. 배가 너무 고파서 서론은 못 듣겠어.
 
 **YUSUF:** Okay, okay. Setzen wir uns erst mal, dann reden wir.
 > 알았어, 알았어. 일단 앉자, 그러고 얘기하자.
@@ -682,7 +682,7 @@
 **HANNA:** Gestern Abend hat mir ja niemand den Namen einer Stiftung genannt, nur Frau Haase hat etwas angedeutet.
 > 어제 저녁에 재단 이름을 말해 준 사람은 없었고, 하제 씨의 암시만 있었어.
 
-**YUSUF:** Na ja, die Stiftung Klimaschutz Nord steht dort nicht, weder als Interessenvertreter noch als Auftraggeber.
+**YUSUF:** Die Stiftung Klimaschutz Nord steht dort nicht, weder als Interessenvertreter noch als Auftraggeber.
 > 북부 기후보호 재단은 거기에 이익 대변자로도 의뢰인으로도 없어.
 
 **YUSUF:** Auch ein ähnlicher Name fehlt. Ich habe es mit drei Schreibweisen versucht.
@@ -706,8 +706,8 @@
 **YUSUF:** Gegründet neunzehnhundertzweiundneunzig, Stammkapital fünfundzwanzigtausend Euro.
 > 1992년 설립에 자본금 2만 5천 유로야.
 
-**HANNA:** Geschäftsführer ist wohl Gerhard Seidel.
-> 대표이사는 아마 게르하르트 자이델이겠지.
+**HANNA:** Geschäftsführer ist dann wohl dieser G. Seidel von der Gästeliste.
+> 그럼 대표이사는 명단에 있던 그 G. 자이델이겠네.
 
 **HANNA:** Und wer sind die Gesellschafter? Gibt es eine veröffentlichte Gesellschafterliste?
 > 사원은 누구야? 공개된 사원 명부는 있어?
@@ -761,7 +761,7 @@
 > 응, 날짜, 시각, 링크, 스크린샷까지, 어제 네가 말한 그대로야.
 
 **YUSUF:** Judith wird schon zufrieden sein, und sie sagt bestimmt: «Das ist ordentlich, aber nicht genug».
-> 주디트가 만족할 거고, 분명 「정돈은 잘됐지만 충분치 않아」라고 하겠지.
+> 유디트가 만족할 거고, 분명 「정돈은 잘됐지만 충분치 않아」라고 하겠지.
 
 **HANNA:** Dann müssen wir zur Stiftung.
 > 그럼 재단에 가야겠어.
@@ -776,7 +776,7 @@
 > 며칠 걸리지만, 재단 명부에는 최소한 이사진과 정관이 나와.
 
 **HANNA:** Fordere sie doch bitte offiziell an, mit dem Briefkopf, den Judith bestätigt hat.
-> 주디트가 확인해 준 공문 양식으로 정식 신청해 줘.
+> 유디트가 확인해 준 공문 양식으로 정식 신청해 줘.
 
 **HANNA:** Dann kann später niemand behaupten, wir hätten Daten abgegriffen.
 > 그러면 나중에 우리가 정보를 빼돌렸다고 주장할 사람이 없어.
@@ -859,7 +859,7 @@
 > 가자, 오후가 길어.
 
 **YUSUF:** Soll ich Judith schon vorwarnen? Wir wollen in Schwerin Unterlagen anfordern.
-> 주디트에게 미리 알릴까? 우리가 슈베린에서 서류를 요청하려 한다고.
+> 유디트에게 미리 알릴까? 우리가 슈베린에서 서류를 요청하려 한다고.
 
 **YUSUF:** Sie braucht ja ein paar Tage, um den rechtlichen Rahmen zu klären.
 > 법적 틀을 확인하려면 며칠 필요할 거야.
@@ -915,7 +915,7 @@
 11. Es wäre unredlich, einzelne Vertragsklauseln aus dem Zusammenhang zu reißen.
    > 개별 계약 조항을 맥락에서 떼어 내는 건 부당하겠지요.
 12. Notier dir immer die Quelle samt Abrufdatum, sonst glaubt dir Judith später kein Wort.
-   > 열람 날짜가 붙은 출처를 항상 적어 둬, 안 그러면 주디트가 나중에 한 마디도 안 믿을 거야.
+   > 열람 날짜가 붙은 출처를 항상 적어 둬, 안 그러면 유디트가 나중에 한 마디도 안 믿을 거야.
 
 ### Antworten — 대답 바꿔 말하기
 | Frage (질문) | Antwort A | Antwort B | 한국어 (질문 / 대답) |

@@ -73,7 +73,7 @@
 **HANNA:** Und wozu die Wärmebildkamera?
 > 그럼 열화상 카메라는 뭐 하러 써?
 
-**BERND:** Jedes Gerät mit Akku erwärmt sich eben ein wenig. Ein Router leuchtet anders als ein Mikrofon in der Wand.
+**BERND:** Jedes Gerät mit Akku erwärmt sich ein wenig. Ein Router leuchtet anders als ein Mikrofon in der Wand.
 > 배터리 있는 기기는 조금씩 열이 나. 공유기는 벽 속 마이크와는 다르게 보여.
 
 **YUSUF:** Das heißt, wir müssen uns heute alle benehmen. Meine Taschenlampe könnte ihn erschrecken.
@@ -101,7 +101,7 @@
 > 나도 딱 그렇게 일해. 도청기가 있다면 내가 찾아내고, 없다면 아주 정돈된 방인 거고.
 
 
-## Szene 2 — Besprechungsraum der Sicherheitswohnung · 월요일 오전
+## Szene 2 — Besprechungsraum des Sicherheitshauses · 월요일 오전
 
 **BERND:** Hanna, komm bitte leise her. Der Analysator zeigt eine Quelle bei neunhundert Megahertz.
 > 한나, 조용히 이리 와 봐. 분석기가 900메가헤르츠에서 신호를 잡았어.
@@ -203,7 +203,7 @@
 > 그러지. 자, 서명 세 개에 날짜와 시각. 보관 사슬은 깔끔해.
 
 
-## Szene 3 — Büro der Sicherheitswohnung · 월요일 오전 늦게
+## Szene 3 — Büro des Sicherheitshauses · 월요일 오전 늦게
 
 **BERND:** Ich habe sie unter dem Mikroskop angesehen. Das Batteriefach hat frische Kratzer, und der Akku ist neu.
 > 현미경으로 봤어. 배터리 칸에 새 긁힌 자국이 있고, 배터리는 새것이야.
@@ -253,11 +253,11 @@
 **BERND:** Dann bleiben also Sven und Lotte.
 > 그럼 스벤과 로테가 남네.
 
-**HANNA:** Genau, und damit habe ich ein Problem, das ich ungern habe.
-> 그래, 그건 내가 달가워하지 않는 문제야.
+**HANNA:** Genau, und das ist ein Problem, das ich nicht haben wollte.
+> 그래, 그건 내가 피하고 싶던 문제야.
 
 **BERND:** Dann kopier das Safe-Protokoll noch heute und lass Judith die Kopie gegenzeichnen.
-> 그럼 금고 기록을 오늘 안에 복사해서 주디트에게 사본에 서명받아.
+> 그럼 금고 기록을 오늘 안에 복사해서 유디트에게 사본에 서명받아.
 
 **HANNA:** Gute Idee. Ich will keinen Zweifel aufkommen lassen, nicht einmal bei mir selbst.
 > 좋은 생각이야. 나 자신에 대해서조차 의심이 생기지 않게 하고 싶어.
@@ -341,7 +341,7 @@
 > 고맙습니다, 콘라트.
 
 
-## Szene 5 — Besprechungsraum der Sicherheitswohnung · 월요일 11시
+## Szene 5 — Besprechungsraum des Sicherheitshauses · 월요일 11시
 
 **HANNA:** Danke, dass ihr alle gekommen seid. Bitte legt die Telefone mal in die Metallbox an der Tür.
 > 모두 와 줘서 고마워요. 휴대폰은 문 옆 금속 상자에 넣어 주세요.
@@ -400,11 +400,11 @@
 **LOTTE:** Das stimmt leider.
 > 유감이지만 맞아요.
 
-**SVEN:** Ich habe nichts zu verbergen. Aber ich bin nicht begeistert, wenn man halt einen Kassenführer automatisch in den Verdacht rückt.
+**SVEN:** Ich habe nichts zu verbergen. Aber ich bin nicht begeistert, wenn man einen Kassenführer automatisch in den Verdacht rückt.
 > 난 숨길 게 없어. 하지만 금전을 맡았다는 이유로 자동으로 의심받는 건 달갑지 않아.
 
-**LOTTE:** Moment, Herr Albrecht. Ich habe den Zweitschlüssel nur auf Wunsch von Frau Becker bekommen und nie benutzt. Das Siegel auf meinem Schlüsselbund ist übrigens noch unversehrt.
-> 잠깐요, 알브레히트 씨. 저는 예비 열쇠를 베커 씨의 요청으로만 받았고 한 번도 안 썼어요. 참고로 제 열쇠고리 봉인은 아직 온전해요.
+**LOTTE:** Moment, Herr Albrecht. Ich habe den Zweitschlüssel nur mit Frau Beckers Genehmigung bekommen und nie benutzt. Das Siegel auf meinem Schlüsselbund ist übrigens noch unversehrt.
+> 잠깐요, 알브레히트 씨. 저는 예비 열쇠를 베커 씨의 승인으로만 받았고 한 번도 안 썼어요. 참고로 제 열쇠고리 봉인은 아직 온전해요.
 
 **SVEN:** Beruhigend, Frau Brenner. Aber Siegel kann man neu aufkleben, das weiß niemand besser als Sie.
 > 안심이 되네요, 브레너 박사님. 하지만 봉인은 다시 붙일 수도 있잖아요, 박사님이 누구보다 잘 아시죠.
@@ -418,7 +418,7 @@
 **LOTTE:** Doch, Herr Albrecht, genau gegen mich, aber ich nehme es fachlich. Wo waren Ihre Schlüssel in den letzten Wochen?
 > 아니요, 알브레히트 씨, 정확히 저를 겨냥한 말이었고, 전 전문적으로 받아들이겠어요. 최근 몇 주간 당신 열쇠는 어디 있었죠?
 
-**SVEN:** Eben in der Jackentasche, wie immer.
+**SVEN:** In der Jackentasche, wie immer.
 > 그야 재킷 주머니에, 항상 그렇듯이요.
 
 **PAUL:** Nur dort?
@@ -433,14 +433,14 @@
 **HANNA:** Was brauchst du von uns, Paul?
 > 우리에게 뭐가 필요해, 파울?
 
-**PAUL:** Jeder gibt also bis morgen eine schriftliche Erklärung zu seinen Schlüsseln ab. Frau Maier und ich nehmen sie entgegen.
+**PAUL:** Jeder gibt bis morgen eine schriftliche Erklärung zu seinen Schlüsseln ab. Frau Maier und ich nehmen sie entgegen.
 > 모두 내일까지 열쇠에 관한 서면 진술을 제출해 주세요. 마이어 검사님과 제가 받겠습니다.
 
 **EFRAIM:** Eine schriftliche Erklärung ist ein würdiges Verfahren. In meiner Jugend hat man Menschen für weniger auf einen Hof gestellt.
 > 서면 진술은 품위 있는 절차입니다. 제 젊은 시절에는 그보다 못한 일로 사람들을 마당에 세웠죠.
 
 **HANNA:** Danke, Efraim. Die Erklärungen müssen bis morgen Mittag bei Paul und Judith liegen.
-> 고마워요, 에프라임. 진술서는 내일 정오까지 파울과 주디트에게 제출돼야 해요.
+> 고마워요, 에프라임. 진술서는 내일 정오까지 파울과 유디트에게 제출돼야 해요.
 
 **EFRAIM:** Darf ich fragen, was die Maschine eigentlich gehört hat? Ich spreche abends manchmal laut mit mir selbst.
 > 그 기계가 정확히 무엇을 들었는지 물어도 될까요? 저는 저녁에 혼잣말을 크게 하는 버릇이 있거든요.
@@ -517,8 +517,8 @@
 **SCHLOSSER:** Zweihundertvierzig Euro, mit Anfahrt. Zahlen Sie bar oder mit Karte?
 > 출장비 포함 이백사십 유로입니다. 현금이신가요, 카드이신가요?
 
-**HANNA:** Mit Karte. Ich brauche bitte eine Quittung mit Firmenanschrift, der Dienstweg ist streng mit Belegen.
-> 카드로요. 상호 주소가 적힌 영수증이 필요해요, 업무용이라 증빙이 엄격하거든요.
+**HANNA:** Mit Karte. Ich brauche bitte eine Quittung mit Firmenanschrift, bei uns wird streng auf Belege geachtet.
+> 카드로요. 상호 주소가 적힌 영수증이 필요해요, 저희는 증빙을 엄격하게 따지거든요.
 
 **SCHLOSSER:** Kein Problem, hier ist der Beleg. Mein Geselle kommt gleich mit, wenn Sie schon vorfahren wollen.
 > 문제없어요, 영수증 여기 있습니다. 먼저 가 계시면 조수가 곧 같이 갈 겁니다.
@@ -545,7 +545,7 @@
 > 좋은 생각이네요. 일련번호도 영수증에 적어 주세요.
 
 **VERKAEUFER:** Guten Tag. Suchen Sie etwas Bestimmtes? Wir haben heute Batterien im Angebot, Fünferpack für drei Euro neunzig.
-> 안녕하세요. 찾는 물건 있으세요? 오늘 건전지 오 개들이 팩이 삼 유로 구십 센트에 특가입니다.
+> 안녕하세요. 찾는 물건 있으세요? 오늘 건전지 5개입 팩이 3유로 90센트에 특가입니다.
 
 **YUSUF:** Wir brauchen Knopfzellen, Typ CR2032. Und vier Mignon-Batterien für den Detektor.
 > 단추형 건전지 CR2032가 필요해요. 그리고 탐지기용 AA 건전지 네 개요.
@@ -569,7 +569,7 @@
 > 감사합니다, 빠르네요.
 
 
-## Szene 7 — Küche der Sicherheitswohnung · 월요일 오후
+## Szene 7 — Küche des Sicherheitshauses · 월요일 오후
 
 **LOTTE:** Hanna, hast du einen Moment? Setz dich, ich koche uns einen Tee.
 > 한나, 잠깐 시간 있어? 앉아, 차 끓여 줄게.
@@ -577,7 +577,7 @@
 **HANNA:** Gerne, Lotte. Ich wollte ohnehin mit dir reden.
 > 좋아, 로테. 나도 어차피 이야기하고 싶었어.
 
-**LOTTE:** Ich möchte eben nicht, dass wir in diesem Haus nur über die Köpfe der anderen reden.
+**LOTTE:** Ich möchte nicht, dass wir in diesem Haus nur über die Köpfe der anderen reden.
 > 이 집에서 남들 머리 위로만 이야기하고 싶지 않아.
 
 **HANNA:** Ich hoffe, du nimmst es nicht persönlich, dass ich dich vor den anderen erwähnen musste.
@@ -622,11 +622,11 @@
 **LOTTE:** Ich meine niemanden, ich beobachte nur. Wer in so einer Lage über Siegel scherzt, ist sehr sicher oder sehr nervös. Beides ist interessant.
 > 아무도 지목하지 않아, 관찰할 뿐이야. 이런 상황에서 봉인을 두고 농담하는 사람은 아주 자신 있거나 아주 초조해. 둘 다 흥미롭지.
 
-**HANNA:** Danke für den Tee und das offene Gespräch. Dein Zitat schreibe ich nicht ins Protokoll, aber ich merke es mir schon.
+**HANNA:** Danke für den Tee und das offene Gespräch. Deinen Hinweis schreibe ich nicht ins Protokoll, aber ich merke es mir schon.
 > 차와 솔직한 대화 고마워. 네 말은 조서에 적진 않겠지만 기억해 둘게.
 
 
-## Szene 8 — Büro der Sicherheitswohnung · 월요일 늦은 오후
+## Szene 8 — Büro des Sicherheitshauses · 월요일 늦은 오후
 
 **SVEN:** Hanna, störe ich? Ich wollte dir meine Schlüssel persönlich übergeben.
 > 한나, 방해되니? 내 열쇠를 직접 건네주려고 왔어.
@@ -691,14 +691,14 @@
 **SVEN:** Gern, die Protokolle werden mir recht geben. Ach, Hanna: Hast du Hunger? Ich habe einen halben Apfelkuchen dabei.
 > 좋아, 로그가 내 말이 맞다고 해 줄 거야. 아, 한나, 배고파? 사과 케이크 반 판이 있어.
 
-**HANNA:** Danke, ich verzichte. Aber das Rezept merke ich mir.
-> 고맙지만 사양할게. 하지만 레시피는 기억해 둘게.
+**HANNA:** Danke, ich habe gerade keinen Hunger. Aber heb mir ein Stück für morgen auf.
+> 고마운데 지금은 배고프지 않아. 내일 먹게 한 조각 남겨 둬.
 
 
 ## Szene 9 — Hannas Büro, BND-Zentrale · 월요일 저녁
 
 **PAUL:** Hanna, hast du fünf Minuten? Ich komme direkt von Judith und habe die Schlüsselübersicht ja dabei.
-> 한나, 오 분 있어? 주디트에게서 곧장 오는 길이고 열쇠 현황표를 가져왔어.
+> 한나, 오 분 있어? 유디트에게서 곧장 오는 길이고 열쇠 현황표를 가져왔어.
 
 **HANNA:** Klar, setz dich. Was steht drin?
 > 물론, 앉아. 뭐라고 되어 있어?
@@ -707,7 +707,7 @@
 > 금전함은 세 개. 거치대는 금전함 안에 하나, 베른트에게 하나. 문은 다섯 개.
 
 **HANNA:** Das deckt sich mit meiner Liste. Was sagt Judith zur rechtlichen Seite?
-> 내 목록과 일치해. 법적인 부분은 주디트가 뭐라고 해?
+> 내 목록과 일치해. 법적인 부분은 유디트가 뭐라고 해?
 
 **PAUL:** Das Abhören des nichtöffentlich gesprochenen Wortes ist nach Paragraph zweihunderteins Strafgesetzbuch ja strafbar.
 > 비공개로 한 말을 도청하는 건 형법 제201조에 따라 처벌 대상이래.
@@ -739,7 +739,7 @@
 **HANNA:** Und?
 > 그래서?
 
-**PAUL:** Bei Sven bleibt eben die Lücke von 1998 bis 2001 in Wien. Ich habe heute nachgefragt.
+**PAUL:** Bei Sven bleibt die Lücke von 1998 bis 2001 in Wien. Ich habe heute nachgefragt.
 > 스벤은 여전히 1998년부터 2001년까지 빈 시절이 비어 있어. 오늘 문의했어.
 
 **HANNA:** Was haben sie gesagt?
@@ -757,7 +757,7 @@
 **HANNA:** Einverstanden.
 > 동의해.
 
-**PAUL:** Wir sollten die Lücke eben nicht größer machen, als sie ist, und nicht kleiner.
+**PAUL:** Wir sollten die Lücke nicht größer machen, als sie ist, und nicht kleiner.
 > 그 공백을 실제보다 크게도 작게도 만들지 말자는 거지.
 
 **HANNA:** Hast du schon mit Lotte gesprochen?
@@ -781,7 +781,7 @@
 **HANNA:** Und das stört dich?
 > 그게 마음에 걸려?
 
-**PAUL:** Er kann alles belegen, und das macht mich eben nervös. Wer nichts zu verbergen hat, bringt selten ein Register mit.
+**PAUL:** Er kann alles belegen, und das macht mich nervös. Wer nichts zu verbergen hat, bringt selten ein Register mit.
 > 전부 증명할 수 있다는 게 나를 불안하게 해. 숨길 게 없는 사람은 색인을 들고 오는 경우가 드물거든.
 
 **HANNA:** Oder er ist einfach Buchhalter. Manche sortieren den Kühlschrank nach Haltbarkeitsdatum und betrügen trotzdem niemanden.
@@ -802,11 +802,11 @@
 **BERND:** Genau, sie sendet nur bei Sprache.
 > 맞아, 음성이 있을 때만 송신하니까.
 
-**HANNA:** Zeig mir mal die Zeiten. Dienstag zweiundzwanzig Uhr vierzehn bis zweiundzwanzig Uhr einundvierzig, richtig?
-> 시각을 보여 줘. 화요일 22시 14분부터 22시 41분까지, 맞지?
+**HANNA:** Zeig mir mal die Zeiten. Wann am Dienstag?
+> 시각을 보여 줘. 화요일은 언제야?
 
-**BERND:** Fast. Zweiundzwanzig Uhr dreizehn bis zweiundzwanzig Uhr vierzig, eine Minute früher.
-> 거의. 22시 13분부터 22시 40분까지야, 일 분 이르게.
+**BERND:** Zweiundzwanzig Uhr dreizehn bis zweiundzwanzig Uhr vierzig.
+> 22시 13분부터 22시 40분까지야.
 
 **HANNA:** Und Mittwoch und Donnerstag?
 > 수요일과 목요일은?
@@ -820,7 +820,7 @@
 **BERND:** Dann gibt es zwei Möglichkeiten.
 > 그럼 가능성이 두 가지야.
 
-**HANNA:** Entweder wurde Yusuf abgehört. Oder jemand kannte den Dienstplan und ließ sie eben mit Absicht in diesen Zeiten senden.
+**HANNA:** Entweder wurde Yusuf abgehört. Oder jemand kannte den Dienstplan und ließ sie mit Absicht in diesen Zeiten senden.
 > 유수프가 도청당했거나, 누군가 근무 일정을 알고 일부러 그 시간에 송신하게 했거나.
 
 **BERND:** Oder beides. Ich lasse das Gerät im Labor auf Sprachmuster prüfen.
@@ -833,7 +833,7 @@
 > 동료로서 경고 하나. 배신자가 팀 안에 있다면 이제 우리가 자신을 찾는 걸 알아. 예전처럼 행동하겠지만 더 조심할 거야.
 
 **HANNA:** Dann muss ich schneller sein, ohne unvorsichtig zu werden. Gute Nacht, Bernd, und danke für alles.
-> 그럼 신중함을 잃지 않으면서 더 빨라져야겠네. 잘 가, 베른트, 모든 것 고마워.
+> 그럼 신중함을 잃지 않으면서 더 빨라져야겠네. 잘 자, 베른트, 여러모로 고마워.
 
 
 ## Szene 11 — Videoverbindung, Analyseraum der BND-Zentrale · 월요일 밤
@@ -926,8 +926,8 @@
    > 난 특별히 누구도 불신하지 않아, 스벤.
 11. Ich habe das Funkprotokoll aus dem Spektrumanalysator ausgelesen.
    > 스펙트럼 분석기의 전파 기록을 읽어 냈어.
-12. Ich brauche bitte eine Quittung mit Firmenanschrift, der Dienstweg ist streng mit Belegen.
-   > 상호 주소가 적힌 영수증이 필요해요, 업무용이라 증빙이 엄격하거든요.
+12. Ich brauche bitte eine Quittung mit Firmenanschrift, bei uns wird streng auf Belege geachtet.
+   > 상호 주소가 적힌 영수증이 필요해요, 저희는 증빙을 엄격하게 따지거든요.
 
 ### Antworten — 대답 바꿔 말하기
 | Frage (질문) | Antwort A | Antwort B | 한국어 (질문 / 대답) |

@@ -96,7 +96,7 @@
 **HANNA:** Dann müssten wir den Schlüsseltext besorgen, und zwar genau dieselbe Ausgabe.
 > 그럼 열쇠가 되는 텍스트를, 그것도 정확히 같은 판본으로 확보해야 해.
 
-**YUSUF:** Das ist der Knackpunkt. Ohne den Text kriegst du einen Buchcode eben nicht auf.
+**YUSUF:** Das ist der Knackpunkt. Ohne den Text kriegst du einen Buchcode nicht auf.
 > 그게 핵심이야. 그 텍스트 없이는 북코드를 못 풀어.
 
 **YUSUF:** Mit dem Text ist er so einfach wie ein Telefonbuch.
@@ -111,7 +111,7 @@
 **YUSUF:** Ausgerechnet in der Zeit unseres Bildes.
 > 하필 우리 그림 시대네.
 
-**HANNA:** Das denke ich auch. Ich rufe Ines an, sie kennt sich mit Beständen eben besser aus als wir beide zusammen.
+**HANNA:** Das denke ich auch. Ich rufe Ines an, sie kennt sich mit Beständen besser aus als wir beide zusammen.
 > 나도 그렇게 생각해. Ines에게 전화할게, 소장 자료는 우리 둘을 합친 것보다 더 잘 알아.
 
 **YUSUF:** Und wenn sie nichts findet? Wenn die Auflage 1945 in irgendeinem Keller verbrannt ist?
@@ -132,7 +132,7 @@
 > 감사합니다. 메뉴판 두 개와 큰 물 한 병 주세요.
 
 **YUSUF:** Nach dem Scannen habe ich echt so einen Hunger, dass ich die Tischdecke essen könnte.
-> 스캔하고 나니 배가 너무 고파서 식탁보라도 먹을 수 있겠어요.
+> 스캔하고 나니 배가 너무 고파서 식탁보라도 먹을 수 있겠어.
 
 **KELLNER:** Lassen Sie sich Zeit.
 > 천천히 보세요.
@@ -180,13 +180,13 @@
 > 맛있게 드세요!
 
 **YUSUF:** Danke, das riecht köstlich. Wir zahlen getrennt, ja? Dann zahle ich nicht wieder deine Suppe mit.
-> 고마워요, 냄새가 맛있네요. 우리 따로 계산하자, 응? 또 네 국수까지 내가 내지 않게.
+> 고맙습니다, 냄새가 좋네요. 우리 따로 계산하자, 응? 또 네 국수까지 내가 내지 않게.
 
-**HANNA:** Das habe ich noch nie getan, aber meinetwegen.
-> 내가 그런 적은 없지만, 좋아.
+**HANNA:** Ich habe nie verlangt, dass du zahlst, aber meinetwegen.
+> 네가 내라고 한 적은 없지만, 좋아.
 
-**HANNA:** Und bevor ich es vergesse: Wer zahlt denn diese Woche die Kaffeekasse?
-> 그리고 잊기 전에, 이번 주 커피값은 누가 내?
+**HANNA:** Und bevor ich es vergesse: Wer zahlt denn diese Woche den Kaffee?
+> 그리고 잊기 전에, 이번 주 커피는 누가 사?
 
 **YUSUF:** Die Wette aus Zürich habe ich verloren, also bin ich dran.
 > 취리히 내기는 내가 졌으니까 내 차례야.
@@ -220,7 +220,7 @@
 **HANNA:** Natürlich. Wir sind dienstlich hier, halten uns aber an die Benutzungsordnung.
 > 물론이죠. 업무로 왔지만 열람 규정은 지킬게요.
 
-**HANNA:** Hier ist unser Ausweis, und das ist das Schreiben der Abteilung.
+**HANNA:** Hier sind unsere Ausweise, und das ist das Schreiben der Abteilung.
 > 여기 신분증과 부서 공문입니다.
 
 **EMPFANG:** Danke. Im Lesesaal gelten die üblichen Regeln: nur Bleistift, keine Getränke, keine Fotos ohne Genehmigung.
@@ -244,7 +244,7 @@
 **INES:** Hm, das sieht nach Katalog aus.
 > 흠, 도록처럼 보이네.
 
-**INES:** Aber «II» heißt wahrscheinlich nicht Band zwei, sondern eben zweite Auflage.
+**INES:** Aber «II» heißt wahrscheinlich nicht Band zwei, sondern zweite Auflage.
 > 하지만 «II»는 아마 제2권이 아니라 제2판일 거야.
 
 **YUSUF:** Und die unterscheidet sich oft von der ersten, oder?
@@ -266,7 +266,7 @@
 > 고마워. 그러려면 정식 신청서가 필요해, 아니면 전화만 하면 돼?
 
 **INES:** Bei Sonderbeständen gilt das Vier-Augen-Prinzip. Ich unterschreibe, und Herr Voigt zeichnet eben gegen.
-> 특별 소장 자료는 두 사람 확인 원칙이 있어. 내가 서명하고 Voigt 씨가 부서해.
+> 특별 소장 자료는 이중 확인 원칙이 있어. 내가 서명하고 Voigt 씨가 확인 서명을 해.
 
 **INES:** In zwanzig Minuten ist es da.
 > 이십 분 뒤면 와.
@@ -384,7 +384,7 @@
 > 그럼 시작해. 이번에도 말도 안 되는 결과가 아니길.
 
 **YUSUF:** Ergebnis! «12. März 1987, Hof an Treuhand Genf, einhundertvierzigtausend Franken, Gegenzeichnung K, Gegenzeichnung A.»
-> 결과야! «1987년 3월 12일, 안뜰 그림을 제네바 신탁에 인도, 십사만 프랑, K 부서, A 부서.»
+> 결과야! «1987년 3월 12일, 안뜰 그림을 제네바 신탁에 인도, 십사만 프랑, K 연서, A 연서.»
 
 **YUSUF:** Das ist ein vollständiger Eintrag.
 > 완전한 기재 하나야.
@@ -431,8 +431,8 @@
 **INES:** Genau, das erhöht auch den Beweiswert. Ich unterschreibe als Zeugin jede Seite der Konkordanz.
 > 맞아, 증거 가치도 올라가. 대조표의 모든 쪽에 증인으로 서명할게.
 
-**INES:** Bei dieser Beweislage lege ich meine Hand auch für Hanna ins Feuer.
-> 이런 증거 상황이면 한나를 위해서도 손을 불에 넣을 수 있어.
+**INES:** Bei dieser Beweislage lege ich meine Hand auch für euch ins Feuer.
+> 이런 증거 상황이면 너희를 위해서도 손에 장을 지질 수 있어.
 
 **YUSUF:** Hör auf, sonst werde ich rührselig.
 > 그만해, 안 그러면 감상적으로 될 거야.
@@ -464,7 +464,7 @@
 > 1987년부터 2019년까지 312건이야.
 
 **HANNA:** Und die Gegenzeichnungen?
-> 부서는?
+> 연서는?
 
 **YUSUF:** Zweihundertneunundachtzig tragen beide Zeichen, K und A. Zwanzig nur K, drei nur A.
 > 289건은 K와 A 둘 다 있어. 20건은 K만, 3건은 A만 있어.
@@ -484,7 +484,7 @@
 **YUSUF:** Ja, zwei Randnotizen mit einem Wort: «Vorbehalt».
 > 응, 한 단어짜리 가장자리 메모가 둘 있어. «유보».
 
-**YUSUF:** Jemand hat eben festgehalten, dass er der Buchung nicht ohne Weiteres zustimmt.
+**YUSUF:** Jemand hat festgehalten, dass er der Buchung nicht ohne Weiteres zustimmt.
 > 누군가 이 기재에 선뜻 동의하지 않는다고 적어 둔 거야.
 
 **INES:** Dann sind K und A Parteien.
@@ -494,7 +494,7 @@
 > 본래 은폐를 위한 책으로서는 이례적이야.
 
 **HANNA:** Weil beide Seiten einander ja nicht trauten und alles gegenzeichnen ließen.
-> 양쪽이 서로 믿지 못해서 모든 걸 부서하게 했으니까.
+> 양쪽이 서로 믿지 못해서 모든 걸 연서하게 했으니까.
 
 **HANNA:** Kontrolle als Versicherung, nicht als Vertrauen.
 > 신뢰가 아니라 보험으로서의 통제야.
@@ -502,7 +502,7 @@
 **YUSUF:** Gut formuliert, das kommt in den Bericht.
 > 잘 표현했네, 보고서에 넣을게.
 
-**YUSUF:** Die drei A-Einträge und die zwanzig K-Einträge markiere ich halt in einer eigenen Tabelle.
+**YUSUF:** Die drei A-Einträge und die zwanzig K-Einträge markiere ich in einer eigenen Tabelle.
 > A만 있는 세 건과 K만 있는 스무 건은 따로 표로 표시할게.
 
 **INES:** Ich prüfe in der Zwischenzeit meine Findmittel. Kommt das Zeichen A eigentlich irgendwo in den Beständen vor?
@@ -518,13 +518,13 @@
 > 단서는 깔끔하게 입증할 수 있어야 해, 아니면 짐작에 그쳐.
 
 **YUSUF:** Ich wette, A hat etwas mit Beschaffung zu tun.
-> 나는 A가 조달과 관련 있다에 걸겠어.
+> 나는 A가 조달과 관련 있다는 쪽에 걸겠어.
 
 **YUSUF:** Aber meine Wetten gewinnt ja nur Hanna, also schweige ich lieber.
 > 하지만 내 내기는 한나만 이기니까 가만히 있는 게 낫겠네.
 
-**HANNA:** Leg dich nicht mit der Kaffeekasse an.
-> 커피값 문제로 시비 걸지 마.
+**HANNA:** Du zahlst diese Woche den Kaffee, vergiss das nicht.
+> 이번 주 커피는 네가 사는 거 잊지 마.
 
 **HANNA:** Schreib nur auf, was wir belegen können.
 > 입증할 수 있는 것만 적어.
@@ -532,7 +532,7 @@
 ## Szene 7 — Archiv, Findmittel · 보관소 검색실, 밤 늦게
 
 **INES:** Ich habe es gefunden! Das Zeichen A mit einem kleinen Kreis steht in den Unterlagen einer Arbeitsgruppe.
-> 찾았어! 아래에 작은 원이 붙은 A 표시가 어떤 작업반 자료에 나와.
+> 찾았어! 작은 원이 붙은 A 표시가 어떤 작업반 자료에 나와.
 
 **INES:** Sie beschaffte in den Achtzigern Devisen. Ihre Tarnbezeichnung war ja «Arbeitsgruppe Außenbeschaffung».
 > 그 작업반은 팔십 년대에 외화를 조달했어. 위장 명칭은 «Arbeitsgruppe Außenbeschaffung»였고.
@@ -558,7 +558,7 @@
 **HANNA:** Genau, das Kuratorium von Zwölf Linden.
 > 맞아, «Zwölf Linden» 이사회야.
 
-**HANNA:** In der Satzung hat es drei Mitglieder, und jeder Beschluss braucht eben zwei Stimmen.
+**HANNA:** In der Satzung hat es drei Mitglieder, und jeder Beschluss braucht zwei Stimmen.
 > 정관상 세 명이고, 모든 결의에는 두 표가 필요해.
 
 **INES:** Also, dann sehe ich das Bild: K ist die Stiftung, A die frühere Dienststelle.
@@ -574,7 +574,7 @@
 > 이렇게 말하자. 표시들은 높은 개연성으로 그렇게 해석되지만 아직 이름은 없다.
 
 **YUSUF:** Das ist die Formulierung für Judith. Mit Vorbehalt, quasi.
-> Judith를 위한 표현이네. 말하자면 유보를 달아서.
+> 유디트를 위한 표현이네. 말하자면 유보를 달아서.
 
 **YUSUF:** Sie liebt Sätze, in denen Wahrscheinlichkeit und Beweis sauber getrennt sind.
 > 개연성과 증거가 깨끗이 구분된 문장을 좋아하거든.
@@ -589,7 +589,7 @@
 > 제한된 실명은 도움이 안 돼.
 
 **HANNA:** Aber wir können ja beim Beauftragten beantragen, die Sperre aufzuheben. Das macht Judith.
-> 하지만 담당관에게 열람 제한을 해제해 달라고 신청할 수 있어. 그건 Judith가 할 거야.
+> 하지만 담당관에게 열람 제한을 해제해 달라고 신청할 수 있어. 그건 유디트가 할 거야.
 
 **INES:** Ich bereite den Antrag vor und liefere die Fundstellen, damit sie ihn begründen kann.
 > 내가 신청서를 준비하고, 그녀가 사유서를 쓸 수 있게 출처를 줄게.
@@ -601,10 +601,10 @@
 > 동의해. 증거가 깨끗하게 유지되는 한 서두르지 않아.
 
 **HANNA:** Du hast uns heute einen großen Schritt weitergebracht, Ines.
-> 오늘 큰 걸음을 도와줬어, Ines.
+> 오늘 우리가 크게 한 걸음 나아가게 해 줬어, Ines.
 
 **INES:** Gern geschehen.
-> 별말씀을.
+> 천만에.
 
 ## Szene 8 — BND, Büro Konrad · 콘라트 사무실, 이튿날 아침
 
@@ -627,7 +627,7 @@
 > 그리고 Wessely의 그림은 많은 품목 중 하나였겠지. 쓰라린 일이야.
 
 **KONRAD:** Für Frau Beermann ist es das Bild ihrer Familie.
-> Beermann 부인에게는 가족의 그림이니까.
+> 베어만 씨에게는 가족의 그림이니까.
 
 **HANNA:** Ja, und deshalb dürfen wir es nicht wie einen Posten behandeln.
 > 네, 그래서 하나의 품목처럼 다뤄선 안 돼요.
@@ -636,10 +636,10 @@
 > 하지만 양쪽에서 누가 실을 당겼는지 궁금해요.
 
 **KONRAD:** Wie geht es Frau Beermann eigentlich? Weiß sie schon, dass das Bild gefunden wurde?
-> 그런데 Beermann 부인은 어떠시니? 그림이 발견됐다는 걸 벌써 아시니?
+> 그런데 베어만 씨는 어떠시니? 그림이 발견됐다는 걸 벌써 아시니?
 
 **HANNA:** Judith hat sie angerufen. Lange Stille.
-> Judith가 전화했어요. 한참 침묵하셨고요.
+> 유디트가 전화했어요. 한참 침묵하셨고요.
 
 **HANNA:** Dann sagte sie nur: «Mein Vater hat dieses Fenster jeden Morgen angeschaut.»
 > 그러고는 이렇게만 말씀하셨대요. «아버지가 이 창을 매일 아침 바라보셨어요.»
@@ -653,7 +653,7 @@
 **KONRAD:** Die Straßen der Zürcher Bankiers sind noch dieselben, nur die Messingschilder sind eben sauberer.
 > 취리히 은행가들의 골목은 그대로야, 놋쇠 간판만 더 깨끗해졌지.
 
-**HANNA:** Waren Sie damals selbst in Zürich?
+**HANNA:** Warst du damals selbst in Zürich?
 > 그때 직접 취리히에 계셨나요?
 
 **KONRAD:** Nur ein paar Wochen, auf Dienstreise, als junger Referent.
@@ -663,9 +663,9 @@
 > 그때는 서류보다 커피를 더 많이 마셨지. 그래도 몇 가지는 기억에 남는구나.
 
 **HANNA:** Ich möchte Judith vorschlagen, die Beschlagnahme des Buches und der beiden Datenträger zu beantragen.
-> Judith에게 장부와 데이터 매체 두 개의 압수를 신청하자고 제안하고 싶습니다.
+> 유디트에게 장부와 데이터 매체 두 개의 압수를 신청하자고 제안하고 싶습니다.
 
-**HANNA:** Dann gehört das Buch nicht mehr der Stiftung, sondern untersteht eben dem Gericht.
+**HANNA:** Dann gehört das Buch nicht mehr der Stiftung, sondern untersteht dem Gericht.
 > 그러면 장부는 재단 것이 아니라 법원의 관리하에 있게 돼요.
 
 **KONRAD:** Das ist klug. Lass die Transkription außerdem von einer unabhängigen Stelle bestätigen.
@@ -677,7 +677,7 @@
 **HANNA:** Das hat Ines schon angeboten. Sie unterschreibt als Zeugin der Konkordanz.
 > Ines가 이미 제안했어요. 대조표의 증인으로 서명하겠대요.
 
-**HANNA:** Die Staatsbibliothek bestätigt uns die Auflage.
+**HANNA:** Die Nationalbibliothek bestätigt uns die Auflage.
 > 국립도서관이 판본을 확인해 줄 거예요.
 
 **KONRAD:** Gut, dann steigt der Beweiswert.
@@ -728,7 +728,7 @@
 > Verein Wehrhafte Heimat.
 
 **HANNA:** Dann ist das Beermann-Bild also nicht nur ein Stück Geschichte, sondern das Startkapital einer Organisation, die heute noch aktiv ist.
-> 그럼 Beermann의 그림은 역사의 한 조각일 뿐 아니라 지금도 활동하는 조직의 창립 자본이야.
+> 그럼 베어만 씨의 그림은 역사의 한 조각일 뿐 아니라 지금도 활동하는 조직의 창립 자본이야.
 
 **YUSUF:** Sagen wir: ein Teil der Mittel.
 > 이렇게 말하자, 자금의 일부라고.
@@ -760,7 +760,7 @@
 **HANNA:** Sobald die Datei verschlüsselt liegt.
 > 파일이 암호화되는 대로.
 
-**HANNA:** Ich schreibe nur noch die Kette in drei Sätzen auf, dann bin ich halt weg.
+**HANNA:** Ich schreibe nur noch die Kette in drei Sätzen auf, dann bin ich weg.
 > 사슬을 세 문장으로만 적고 나면 가겠어.
 
 **YUSUF:** Und morgen zahle ich nicht nur den Kaffee, sondern auch deinen Cappuccino mit extra Schaum.
@@ -796,7 +796,7 @@
 > 삼십 년 동안 함께 일하면서 서로 믿지 않는 두 당사자라면 우연한 인연이 아니야. 계약이지.
 
 **YUSUF:** Dann rufen wir morgen früh also Judith an und beantragen, die Namenssperre aufzuheben.
-> 그럼 내일 아침 Judith에게 전화해서 실명 제한 해제를 신청하자.
+> 그럼 내일 아침 유디트에게 전화해서 실명 제한 해제를 신청하자.
 
 **YUSUF:** Und die Beschlagnahme, die beantragt sie ja gleich mit.
 > 그리고 압수 신청은 그녀가 같이 할 거고.
@@ -819,8 +819,8 @@
 **HANNA:** Da hast du recht. Bis morgen!
 > 맞아. 내일 보자!
 
-**HANNA:** Und danke fürs Mittagessen. Die halbe Frühlingsrolle war mein Anteil an der Wahrheit.
-> 그리고 점심 고마웠어. 스프링롤 반쪽이 진실에 대한 내 몫이었어.
+**HANNA:** Und danke für die Gesellschaft beim Mittagessen. Die halbe Frühlingsrolle war mein Anteil an der Wahrheit.
+> 그리고 점심 같이 해 줘서 고마웠어. 스프링롤 반쪽이 진실에 대한 내 몫이었어.
 
 **YUSUF:** Dann zahlen wir morgen wieder getrennt?
 > 그럼 내일도 따로 계산할까?
@@ -837,7 +837,7 @@
 | 3 | die zweite Auflage | 제2판 |
 | 4 | etwas entschlüsseln | 무언가를 해독하다 |
 | 5 | der Klartext | 평문 |
-| 6 | die Gegenzeichnung | 부서(副署) |
+| 6 | die Gegenzeichnung | 연서(連署) |
 | 7 | die Konkordanz anfertigen | 대조표를 작성하다 |
 | 8 | die Tarnbezeichnung | 위장 명칭 |
 | 9 | die Sperre aufheben | 열람 제한을 해제하다 |
@@ -879,7 +879,7 @@
 | Ist die Plombe noch unversehrt? | Ja, unversehrt. | Ja, die Nummer stimmt auch. | 봉인은 아직 온전해? / 응, 온전해. · 응, 번호도 맞아. |
 | Wie lange dauert das? | Eine Stunde. | Etwa eine Stunde, dann haben wir ein digitales Abbild. | 얼마나 걸려? / 한 시간. · 한 시간쯤, 그러면 디지털 사본이 생겨. |
 | Möchtest du auch eine Suppe, Yusuf? | Nein, ich nehme das Curry. | Nein danke, lieber das Curry mit Tofu und Reis. | 너도 국물 요리 먹을래? / 아니, 커리로 할게. · 아니, 두부 커리와 밥이 좋아. |
-| Brauchst du dafür einen offiziellen Antrag, oder reicht ein Anruf? | Ich unterschreibe, und Herr Voigt zeichnet gegen. | Es gilt das Vier-Augen-Prinzip. | 정식 신청서가 필요해, 전화면 돼? / 내가 서명하고 Voigt 씨가 부서해. · 두 사람 확인 원칙이 적용돼. |
+| Brauchst du dafür einen offiziellen Antrag, oder reicht ein Anruf? | Ich unterschreibe, und Herr Voigt zeichnet gegen. | Es gilt das Vier-Augen-Prinzip. | 정식 신청서가 필요해, 전화면 돼? / 내가 서명하고 Voigt 씨가 확인 서명을 해. · 이중 확인 원칙이 적용돼. |
 | Wer war denn in Genf die Gegenseite? | Nur die Bezeichnung «Alpina Treuhand». | Eine Person nennt das Buch nicht, nur die Alpina Treuhand. | 제네바의 상대방은 누구였어? / 명칭 «Alpina Treuhand»뿐이야. · 책에는 사람이 없고 Alpina Treuhand만 나와. |
 | Gibt es dazu Notizen am Rand? | Ja, zwei Randnotizen mit einem Wort. | Ja, zweimal steht dort «Vorbehalt». | 가장자리 메모가 있어? / 응, 한 단어짜리 메모가 둘. · 응, «Vorbehalt»가 두 번 있어. |
 

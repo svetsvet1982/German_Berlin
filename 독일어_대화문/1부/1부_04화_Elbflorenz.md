@@ -62,11 +62,11 @@
 **HANNA:** Ach so. Und zu Fuß?
 > 아, 그렇군요. 걸어가면요?
 
-**SCHALTER:** Klar, über die Prager Straße. Das dauert etwa zwanzig Minuten.
-> 물론이죠, 프라거 거리로요. 이십 분쯤 걸려요.
+**SCHALTER:** Das geht auch, über die Prager Straße. Das dauert etwa zwanzig Minuten.
+> 걸어서도 갈 수 있어요, 프라거 거리로요. 이십 분쯤 걸려요.
 
 **SCHALTER:** Mit kleinem Koffer geht das gut.
-> 작은 가방이면 걸어도 괜찮아요.
+> 작은 캐리어면 걸어도 괜찮아요.
 
 **HANNA:** Und wenn ich fahre, brauche ich dann eine normale Fahrkarte?
 > 그리고 트램을 탄다면 일반 승차권이 필요한가요?
@@ -125,7 +125,7 @@
 **YUSUF:** Pass gut auf dich auf, ich bin erreichbar.
 > 몸조심해, 난 연락 가능하니까.
 
-## Szene 2 — Hotel am Neumarkt, Rezeption · 구시가 호텔 프런트, 늦은 오후
+## Szene 2 — Hotel am Neumarkt, Rezeption · 구시가 호텔 프런트, 오후
 
 **HANNA:** Guten Tag, ich habe ein Zimmer auf den Namen Krämer reserviert. Sabine Krämer.
 > 안녕하세요, Krämer라는 이름으로 방을 예약했어요. Sabine Krämer입니다.
@@ -209,7 +209,7 @@
 > 에어슈케요? 그게 뭔가요?
 
 **EMPFANG:** Ein Dresdner Spezialkuchen mit Quark und Vanille.
-> 퀘제와 바닐라가 들어간 드레스덴 특산 케이크예요.
+> 쿼크 치즈와 바닐라가 들어간 드레스덴 특산 케이크예요.
 
 **HANNA:** Dann weiß ich ja, was ich bestelle. Vielen Dank für Ihre Hilfe.
 > 그럼 뭘 주문할지 정했네요. 도와주셔서 정말 감사합니다.
@@ -241,7 +241,7 @@
 > 그의 과거는? 1991년에 경비 회사를 세운 사람이 그전에 회계사였던 경우는 드물잖아.
 
 **YUSUF:** Stimmt. Ines hat seinen Namen im Findbuch der Bezirksverwaltung Dresden gefunden.
-> 맞아. Ines가 드레스덴 지역 관할 부서의 Findbuch에서 그의 이름을 찾았어.
+> 맞아. Ines가 드레스덴 지구 관청의 자료 색인(Findbuch)에서 그의 이름을 찾았어.
 
 **HANNA:** Ach so? Und was stand da?
 > 아, 그래? 뭐라고 적혀 있었어?
@@ -448,14 +448,11 @@
 **HANNA:** An der Brüstung, so, als würde er die Elbe fotografieren.
 > 난간 옆에서 엘베강을 찍는 척하면서.
 
-**YUSUF:** Mir ist langsam kalt, ja? Das ist schon der dritte Ort.
-> 나 슬슬 추워지는데, 알겠지? 벌써 세 번째 장소야.
+**HANNA:** Mir ist kalt, Yusuf. Das ist schon der dritte Ort.
+> 나 추워, Yusuf. 벌써 세 번째 장소야.
 
-**HANNA:** Genau. Das ist kein Zufall mehr.
-> 그렇지. 이건 더는 우연이 아니야.
-
-**YUSUF:** Aber woher wusste er das denn?
-> 근데 그가 그걸 어떻게 알았지?
+**YUSUF:** Verstanden, dann frage ich nicht nach. Das ist kein Zufall mehr. Aber woher wusste er, wo du bist?
+> 알았어, 더 안 물을게. 이건 더는 우연이 아니야. 근데 그가 네가 어디 있는지 어떻게 알았지?
 
 **HANNA:** Entweder wusste jemand, wann mein Zug ankommt. Oder er weiß, dass ich aus Berlin komme, und die Hotels sind halt überschaubar.
 > 누군가 내 기차 도착 시각을 알았거나, 내가 베를린에서 온 걸 알겠지. 호텔은 어차피 몇 개 안 되니까.
@@ -641,7 +638,7 @@
 **HANNA:** Da haben Sie recht. Dann warte ich in Ruhe.
 > 맞는 말씀이에요. 그럼 느긋하게 기다릴게요.
 
-## Szene 8 — Café, kurz nach vier · 같은 카페, 4시 반경
+## Szene 8 — Café, halb fünf · 같은 카페, 4시 반경
 
 **HANNA:** Yusuf, es ist halb fünf, und Frau Kästner ist nicht gekommen.
 > Yusuf, 네 시 반인데 Kästner 씨가 오지 않았어.
@@ -655,8 +652,8 @@
 **YUSUF:** Bleib mal noch eine Weile, vielleicht verspätet sie sich nur.
 > 조금만 더 있어 봐, 그냥 늦는 걸 수도 있어.
 
-**HANNA:** Ich warte. Ich habe schon oft in einem Café auf jemanden gewartet, der draußen steht und mich beobachtet.
-> 기다릴게. 밖에 서서 나를 관찰하는 누군가를 카페에서 기다려 본 적은 이미 많아.
+**HANNA:** Ich warte. Ich habe schon oft in einem Café gesessen, während mich draußen jemand beobachtet hat.
+> 기다릴게. 밖에서 누가 나를 관찰하는 동안 카페에 앉아 있어 본 적은 많아.
 
 **FRIEDA:** Frau Becker? Hier spricht Frieda Kästner. Bitte sagen Sie jetzt nichts Verräterisches.
 > Becker 씨? Frieda Kästner입니다. 지금은 의심 살 만한 말은 하지 마세요.
@@ -726,9 +723,6 @@
 **HANNA:** Entschuldigung, mir wurde gesagt, dass hier ein Umschlag für mich liegt.
 > 실례합니다, 여기 제 앞으로 온 봉투가 있다고 들었어요.
 
-**HANNA:** Er liegt auf den Namen Krämer.
-> Krämer라는 이름으로 와 있을 거예요.
-
 **KELLNERIN:** Ach, stimmt, die nette ältere Dame von heute Mittag.
 > 아, 맞아요, 오늘 점심에 오셨던 상냥한 어르신이요.
 
@@ -744,7 +738,7 @@
 **KELLNERIN:** Hier, bitte. Er ist ziemlich leicht, da kann nicht viel drin sein.
 > 여기 있어요. 아주 가벼워서 안에 든 건 많지 않을 거예요.
 
-**HANNA:** Ich zahle gleich. Das macht das Stück Eierschecke und den Milchkaffee, oder?
+**HANNA:** Ich zahle gleich. Das sind ein Stück Eierschecke und ein Milchkaffee, oder?
 > 바로 계산할게요. 에어슈케 한 조각이랑 라테, 맞죠?
 
 **KELLNERIN:** Genau, das macht sieben Euro vierzig. Zahlen Sie bar oder mit Karte?
@@ -774,8 +768,8 @@
 **YUSUF:** Mach das, und iss ein Brötchen.
 > 그렇게 해, 그리고 빵 좀 먹어.
 
-**YUSUF:** Du klingst schon wieder nach dem Kuchen, den du nicht mehr hast.
-> 이미 먹어 치운 케이크 이야기를 하는 사람 같은 목소리야.
+**YUSUF:** Du klingst schon wieder hungrig.
+> 벌써 또 배고픈 목소리네.
 
 ## Szene 10 — Hotelzimmer 312 · 호텔 방, 저녁 (화상통화)
 
@@ -806,8 +800,8 @@
 **HANNA:** "Zahlen Sie den Preis, ohne zu feilschen, und blättern Sie erst später darin." Unterschrieben: F. K.
 > "값은 흥정하지 말고 치르시고, 책장은 나중에 넘겨 보세요." 서명은 F. K.야.
 
-**YUSUF:** Eine Buchhandlung also. Ein klassischer toter Briefkasten, nur in Papierform.
-> 서점이라니, 종이로 된 고전적인 데드 드롭이네.
+**YUSUF:** Ein Antiquariat also. Ein klassischer toter Briefkasten, nur in Papierform.
+> 고서점이라니, 종이로 된 고전적인 데드 드롭이네.
 
 **YUSUF:** Eine Hausnummer hat sie nicht erwähnt.
 > 번지수는 적지도 않았어.
@@ -870,8 +864,8 @@
    > 내일 정오까지만 알려 주세요.
 5. Ein sauberer Befund ist auch ein Ergebnis.
    > 깨끗하다는 결과도 결과지.
-6. Genau. Das ist kein Zufall mehr.
-   > 그렇지. 이건 더는 우연이 아니야.
+6. Das ist kein Zufall mehr.
+   > 이건 더는 우연이 아니야.
 7. Ein Stück Eierschecke ohne Sahne, bitte.
    > 생크림 없는 에어슈케 한 조각 부탁해요.
 8. Ich habe Café, Tür und Straße im Blick, aber niemand mit Gehstock und grüner Tasche.

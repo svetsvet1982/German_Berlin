@@ -5,8 +5,8 @@
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1, 증거·법 용어 약 15%)
 - 첩보 기술: 증거 보관 사슬(Chain of Custody, Beweiskette) — 인수 목록, 번호 부여, 사진 기록, 봉인, 서명, 이동·보관 기록
 - 일상 대화 장면: Szene 1 (Hotelrezeption: 체크인), Szene 10 (Hotelrezeption: 방 소음 문제 해결)
-- 이전 화 요약: 한나는 야간열차로 빈 서역에 도착했고, 도착 직후 Efraim Landau가 보낸 문자에서 «Lindenhof»라는 단어를 그가 이미 알고 있음을 알았다. 한나의 편지에는 «Stiftungsfragen»이라는 말뿐이었다. Efraim은 한나가 쥐고 있는 전화기가 아닌 다른 전화로 정오에 연락하라고 요구했다.
-- 다음 화 후크: 상자에서 나온 1964년 «재단 후원자 명단» 속에 «M.»으로 서명된 편지 한 통이 있다. 같은 날 밤 Efraim은 한 여성 증인, 옛 재단 사무실 직원이었던 Helga Moser의 이름을 처음으로 입에 올린다.
+- 이전 화 요약: 한나는 야간열차로 빈 서역에 도착했고, 도착 직후 Efraim Landau가 보낸 문자에서 «Lindenhof»라는 단어를 그가 이미 알고 있음을 알았다. Konrad의 편지에는 «Stiftungsfragen»이라는 말뿐이었다. Efraim은 한나가 쥐고 있는 전화기가 아닌 다른 전화로 정오에 연락하라고 요구했다.
+- 다음 화 후크: 상자에서 나온 1964년 편지 한 통에는 «M.»이라는 서명뿐이다. 헤어지는 길에 Efraim은 한 여성 증인, 옛 재단 사무실 직원이었던 Helga Moser의 이름을 처음으로 입에 올린다.
 
 ## 등장인물
 - **HANNA** — Hanna Becker. BND 요원, 팀장. Efraim에게 Sie, Konrad·Ines·Lotte(이 화부터)·Yusuf에게 du.
@@ -16,6 +16,7 @@
 - **INES** — Ines Lorenz. 슈타지 문서 보관소 아키비스트, 한나의 조력자. 한나와 du(암호 메신저 음성 통화).
 - **YUSUF** — Yusuf Demir. BND 데이터·사이버 분석가. 저녁 연락 시간창에 등장.
 - **REZEPTIONIST** — 호텔 프런트 직원.
+- **OBER** — 카페 린트부름의 웨이터.
 
 ## Szene 1 — Hotelrezeption · 호텔 프런트, 아침 체크인
 
@@ -38,7 +39,7 @@
 > 아, 그래요? 언제부터요?
 
 **REZEPTIONIST:** Ab 14 Uhr geht es schon.
-> 14시부터는 확실히 체크인하실 수 있어요.
+> 14시부터는 가능해요.
 
 **HANNA:** Kein Problem. Kann ich mein Gepäck mal hierlassen?
 > 괜찮아요. 짐을 여기 맡겨도 될까요?
@@ -49,10 +50,10 @@
 **HANNA:** Danke. Ich hätte gern ein Einzelzimmer zum Innenhof.
 > 감사합니다. 안뜰 쪽 싱글룸으로 부탁드려요.
 
-**HANNA:** Bei Straßenlärm schlafe ich eben schlecht.
+**HANNA:** Bei Straßenlärm schlafe ich schlecht.
 > 거리 소음이 있으면 잠을 못 자거든요.
 
-**REZEPTIONIST:** Ich notiere es. Im dritten Stock ist noch eins frei, ja.
+**REZEPTIONIST:** Ich notiere es. Im dritten Stock ist noch eins frei.
 > 메모할게요. 삼 층에 하나 남아 있어요.
 
 **REZEPTIONIST:** Mit Schreibtisch und Safe. Das wäre also die 312.
@@ -73,7 +74,7 @@
 **HANNA:** Klar. Hier ist mein Ausweis. Bitte nur die erste Seite kopieren.
 > 그럼요. 여기 신분증이요. 첫 면만 복사해 주세요.
 
-**REZEPTIONIST:** Ich scanne ihn nur. Sie bekommen ihn gleich zurück, ja.
+**REZEPTIONIST:** Ich scanne ihn nur. Sie bekommen ihn gleich zurück.
 > 스캔만 할게요. 바로 돌려드려요.
 
 **HANNA:** Und ich habe um zwölf Uhr ein Telefonat. Gibt es einen ruhigen Platz?
@@ -91,7 +92,7 @@
 ## Szene 2 — Telefonkabine im Hotel · 호텔 전화 부스, 정오의 통화
 
 **EFRAIM:** Landau. Die Dame aus Berlin?
-> 랜다우입니다. 베를린에서 오신 분이죠?
+> 란다우입니다. 베를린에서 오신 분이죠?
 
 **HANNA:** Ja, Hanna Becker. Ich rufe vom Festnetz des Hotels an.
 > 네, 한나 베커입니다. 호텔 유선 전화로 걸고 있어요.
@@ -108,7 +109,7 @@
 **EFRAIM:** Eine Prüfungsfrage noch. Wie lautet der letzte Satz im Brief?
 > 검증 질문이 하나 있습니다. 편지의 마지막 문장은 무엇입니까?
 
-**HANNA:** Na ja, den kenne ich auswendig: „Ich bitte Sie um Ihr Urteil, nicht um Ihre Gefälligkeit.“
+**HANNA:** Den kenne ich auswendig: „Ich bitte Sie um Ihr Urteil, nicht um Ihre Gefälligkeit.“
 > 외우고 있어요. “저는 당신의 호의가 아니라 판단을 청합니다.”
 
 **EFRAIM:** Stimmt. Das ist sein Stil.
@@ -135,7 +136,7 @@
 **HANNA:** Soll ich etwas mitbringen?
 > 뭔가 가져갈까요?
 
-**EFRAIM:** Nichts, außer Geduld und Baumwollhandschuhen, eben.
+**EFRAIM:** Nichts, außer Geduld und Baumwollhandschuhen.
 > 인내심과 면장갑 외엔 아무것도요.
 
 **EFRAIM:** Und kommen Sie bitte allein.
@@ -154,7 +155,7 @@
 > 녹화는 하지 않습니다. 이해하셨습니까?
 
 **HANNA:** Verstanden. Bis fünfzehn Uhr, Herr Landau.
-> 알겠습니다. 열다섯 시에 뵙겠습니다, 랜다우 씨.
+> 알겠습니다. 열다섯 시에 뵙겠습니다, 란다우 씨.
 
 **EFRAIM:** Und seien Sie bitte pünktlich.
 > 그리고 제시간에 오십시오.
@@ -164,7 +165,7 @@
 **EFRAIM:** Treten Sie ein. Den Mantel bitte links.
 > 들어오세요, 베커 씨. 외투는 왼쪽에 거세요.
 
-**EFRAIM:** Rechts hängt mein Kater. Der hat halt Prinzipien.
+**EFRAIM:** Rechts hängt mein Kater. Der hat Prinzipien.
 > 오른쪽은 고양이 자리입니다. 원칙이 있는 녀석이죠.
 
 **HANNA:** Gut. Vielen Dank für den Empfang.
@@ -174,9 +175,9 @@
 > 차입니까, 커피입니까? 솔직히 차입니다.
 
 **HANNA:** Dann gern einen Tee. Wow, so viele Ordner!
-> 그럼 차로요. 바인더가 정말 많네요, 전부 라벨이 있고요!
+> 그럼 차로요. 바인더가 정말 많네요!
 
-**EFRAIM:** Ordnung ist eben das Einzige gegen das Vergessen.
+**EFRAIM:** Ordnung ist das Einzige gegen das Vergessen.
 > 질서는 망각에 맞서는 유일한 것이죠.
 
 **HANNA:** Seit wann sammeln Sie?
@@ -194,7 +195,7 @@
 **EFRAIM:** 1994 habe ich einer Behörde einen Ordner mit Aussagen übergeben.
 > 1994년에 한 관청에 증인 진술서 바인더를 넘겼습니다.
 
-**EFRAIM:** Drei Jahre später hieß es: Er sei halt verloren gegangen.
+**EFRAIM:** Drei Jahre später hieß es: Er sei verloren gegangen.
 > 삼 년 뒤 분실됐다고 하더군요.
 
 **HANNA:** Verloren? Wie meinen Sie das?
@@ -245,7 +246,7 @@
 **HANNA:** Und wer unterschreibt als Zeuge?
 > 증인으로는 누가 서명합니까?
 
-**EFRAIM:** Meine Nachbarin ist neunundachtzig. Ohne Brille liest sie halt nicht mehr.
+**EFRAIM:** Meine Nachbarin ist neunundachtzig. Ohne Brille liest sie nicht mehr.
 > 이웃 부인은 팔십구 세입니다. 안경 없이는 못 읽어요.
 
 **EFRAIM:** Ihre Kollegin kann als Sichtzeugin auftreten.
@@ -283,7 +284,7 @@
 **EFRAIM:** Einverstanden.
 > 동의합니다.
 
-**HANNA:** Ich öffne den Karton. Erste Mappe. Was ist denn darin?
+**HANNA:** Ich öffne die Kiste. Erste Mappe. Was ist denn darin?
 > 이제 상자를 엽니다. 첫 파일, 갈색 판지. 안에 뭐가 있죠?
 
 **EFRAIM:** Aussagen von Überlebenden, zwölf Blätter.
@@ -314,9 +315,9 @@
 > 두 날짜가 맞지 않는 곳을 눈여겨보세요.
 
 **HANNA:** Das markiere ich nie im Original, sondern auf einem Extrablatt.
-> 원본에는 표시 않고 별도 종이에 하겠습니다.
+> 원본에는 절대 표시하지 않고 별도 종이에 하겠습니다.
 
-**HANNA:** So bewahre ich eben die Ordnung der Quelle.
+**HANNA:** So bewahre ich die Ordnung der Quelle.
 > 그렇게 원래의 순서를 보존하는 거죠.
 
 **EFRAIM:** Sehr gut. Auf jeden Umschlag gehören Datum, Uhrzeit und Unterschrift.
@@ -335,7 +336,7 @@
 > 순서 자체가 정보라는 걸 아시는군요.
 
 **EFRAIM:** Und Mappe drei: zwanzig Originalbriefe, 1962 bis 1974.
-> 파일 3은 1962~1974년 수제지 원본 편지 스무 통입니다.
+> 파일 3은 1962~1974년 원본 편지 스무 통입니다.
 
 **HANNA:** Da holen wir besser unsere Kollegin dazu. Darf ich mal anrufen?
 > 그럼 동료를 연결하는 게 좋겠어요. 전화해도 될까요?
@@ -354,7 +355,7 @@
 **HANNA:** Na ja, das kann ich dir gerade nicht sagen. Entschuldige.
 > 지금은 말 못 해. 미안해.
 
-**HANNA:** Ich sichte Papiere und brauche halt deinen Rat.
+**HANNA:** Ich sichte Papiere und brauche deinen Rat.
 > 서류를 열람 중인데 네 조언이 필요해.
 
 **HANNA:** Wie dokumentiert ihr denn eine Übernahme, wenn nichts fehlen darf?
@@ -372,7 +373,7 @@
 **INES:** Zweitens: Jede Einheit bekommt eine Signatur, bevor sie bewegt wird.
 > 모든 단위는 옮기기 전에 고유 번호를 받아.
 
-**INES:** Drittens: Im Übergabeprotokoll steht der Zustand bei der Ankunft, eben.
+**INES:** Drittens: Im Übergabeprotokoll steht der Zustand bei der Ankunft.
 > 셋째, 인수 목록에는 도착 시 상태를 적어.
 
 **HANNA:** Das machen wir schon. Aber der Besitzer behält die Kiste vorerst.
@@ -397,19 +398,19 @@
 > 봉인을 붙일 땐 번호를 둘 다 적어.
 
 **HANNA:** Und wenn ein Siegelstreifen einreißt?
-> 봉인 띠가 붙이다가 찢어지면?
+> 봉인 띠를 붙이다 찢어지면?
 
 **INES:** Dann dokumentierst du den Fehler und klebst den Streifen mit ein.
 > 실수를 기록하고 그 띠도 같이 붙여.
 
-**INES:** Und dann nimmst du eben einen neuen.
-> 그다음 번호의 새 띠를 써.
+**INES:** Und dann nimmst du einen neuen.
+> 그러고 새 띠를 써.
 
 **HANNA:** Ach so. Das notiere ich mir. Danke, Ines.
 > 아, 그렇구나. 적어 둘게. 고마워, 이네스.
 
 **INES:** Gern. Und denk dran: Baumwolle, kein Latex.
-> 천만에. 그리고 조심해. 면장갑이야, 라텍스 말고.
+> 천만에. 그리고 기억해, 면이야, 라텍스 말고.
 
 **HANNA:** Habe ich schon an. Bis bald!
 > 이미 끼고 있어. 곧 보자!
@@ -417,7 +418,7 @@
 ## Szene 6 — Videoverbindung mit Lotte · 화상 통화, 파일 3 감정
 
 **LOTTE:** Guten Tag, Herr Landau, Lotte Brenner. Das Bild ist ja etwas dunkel.
-> 안녕하세요, 랜다우 씨, 로테 브레너 박사입니다. 화면이 조금 어둡네요.
+> 안녕하세요, 란다우 씨, 로테 브렌너 박사입니다. 화면이 조금 어둡네요.
 
 **LOTTE:** Richten Sie die Lampe doch von der Seite aufs Papier.
 > 램프를 옆에서 비스듬히 비춰 주세요.
@@ -435,19 +436,19 @@
 > 베커 씨, 모든 장을 비스듬한 빛으로 한 번씩 찍어 주세요.
 
 **HANNA:** Mache ich, Frau Brenner. Übrigens, eine Frage am Rande.
-> 그렇게 할게요, 브레너 박사님. 그런데 하나 여쭐게요.
+> 그렇게 할게요, 브렌너 박사님. 그런데 하나 여쭐게요.
 
 **HANNA:** Wir arbeiten schon über eine Woche zusammen. Sie sagen immer noch Frau Becker.
 > 일주일 넘게 함께 일하는데 아직 베커 씨라고 하시네요.
 
-**LOTTE:** Das war Absicht, aber jetzt eben nicht mehr.
+**LOTTE:** Das war Absicht, aber jetzt nicht mehr.
 > 의도였지만 이제는 아니에요.
 
 **LOTTE:** Ich wollte erst mal sehen, wie Sie arbeiten.
 > 먼저 어떻게 일하시는지 보고 싶었어요.
 
-**LOTTE:** Sie haben meine Befunde zwei Stunden lang protokolliert. Das reicht mir schon.
-> 두 시간 동안 제 소견을 기록하셨죠. 그거면 충분해요.
+**LOTTE:** Sie haben meine Befunde immer genau protokolliert. Das reicht mir schon.
+> 제 소견을 늘 꼼꼼히 기록하셨죠. 그거면 충분해요.
 
 **LOTTE:** Ich bin Lotte. Wir sagen du, okay?
 > 전 로테예요. 괜찮다면 우리 말을 놓죠.
@@ -459,12 +460,12 @@
 > 두 전문가가 종이 한 장 앞에서 말을 놓다니, 기록해 둘 만합니다.
 
 **HANNA:** Und jetzt das Papier. Was sagst du denn dazu?
-> 이제 종이 얘기예요. 어떻게 보여?
+> 이제 종이 얘기예요. 어떻게 보세요?
 
-**LOTTE:** Es ist stimmig. Die Faltung ist alt, die Kanten sind halt vergilbt.
+**LOTTE:** Es ist stimmig. Die Faltung ist alt, die Kanten sind vergilbt.
 > 일관성 있어요. 접힌 자국도 오래됐고 가장자리도 누렇고요.
 
-**LOTTE:** Die Tinte ist Eisengallustinte. Die wird mit der Zeit eben bräunlich.
+**LOTTE:** Die Tinte ist Eisengallustinte. Die wird mit der Zeit bräunlich.
 > 잉크는 철 갈로탄닌 잉크예요. 시간이 지나면 갈색이 되죠.
 
 **LOTTE:** Ich würde die Echtheit vorläufig bestätigen.
@@ -506,14 +507,14 @@
 **HANNA:** Dann nehmen wir den Brief als Nummer 3.14 auf. Ich fotografiere ihn dreimal.
 > 이 편지는 3.14번으로 올립니다. 세 번 촬영할게요.
 
-**HANNA:** Es ist 16.37 Uhr. Er kommt also in einen säurefreien Umschlag.
+**HANNA:** Es ist 16.37 Uhr. Er kommt in einen säurefreien Umschlag.
 > 16시 37분이에요. 무산 봉투에 넣을게요.
 
 **LOTTE:** Gut. Kein Klebeband, keine Heftklammer, keine Gummibänder.
 > 좋아. 테이프도 스테이플러도 고무줄도 안 돼.
 
-**LOTTE:** Die Empfehlung kommt heute Abend, ja.
-> 보관 권고는 오늘 저녁에 보낼게, 알았지?
+**LOTTE:** Die Empfehlung kommt heute Abend.
+> 보관 권고는 오늘 저녁에 보낼게.
 
 ## Szene 7 — Efraims Arbeitszimmer · 서재, 봉인과 서명
 
@@ -523,7 +524,7 @@
 **EFRAIM:** A-001 bis A-006. Keiner fehlt.
 > A-001부터 A-006까지, 빠진 건 없습니다.
 
-**HANNA:** Also verschließen wir den Karton mit A-001 und A-002.
+**HANNA:** Also verschließen wir die Kiste mit A-001 und A-002.
 > 그럼 상자는 A-001과 A-002로 봉인합니다.
 
 **HANNA:** Ich bringe das Siegel an. Sitzen die Streifen auch richtig?
@@ -548,16 +549,16 @@
 > 고마워, 로테. 이제 서명이에요.
 
 **HANNA:** Ich unterschreibe für die Sichtung vor Ort, Herr Landau als Eigentümer.
-> 열람 담당으로 제가, 소유자로서 랜다우 씨가 서명합니다.
+> 열람 담당으로 제가, 소유자로서 란다우 씨가 서명합니다.
 
-**HANNA:** Das Übergabeprotokoll hat zwölf Seiten. Ich paraphiere jede, klar.
+**HANNA:** Das Übergabeprotokoll hat zwölf Seiten. Ich paraphiere jede.
 > 인수 목록은 열두 쪽이고 쪽마다 제가 약식 서명을 합니다.
 
 **EFRAIM:** Ich unterschreibe doch mit vollem Namen, wie seit 1951.
 > 저는 1951년부터 해 온 대로 전체 이름으로 서명합니다.
 
 **EFRAIM:** Efraim Landau, Wien, 17.05 Uhr.
-> 에프라임 랜다우, 빈, 17시 05분.
+> 에프라임 란다우, 빈, 17시 05분.
 
 **LOTTE:** Fehlt nur deine Unterschrift, Hanna.
 > 그럼 한나, 네 서명만 남았어.
@@ -575,13 +576,13 @@
 > 상자는 어디 있습니까? 금고에, A-001과 A-002 봉인을 붙인 채요.
 
 **EFRAIM:** Wer sie öffnet, dokumentiert es. Das hänge ich an die Tür.
-> 여는 사람은 기록하게요. 문에 붙여 두겠습니다.
+> 여는 사람이 기록합니다. 문에 붙여 두겠습니다.
 
-**HANNA:** Das genügt vorläufig. Aber ein Tresor schützt halt nicht vor Bekannten.
+**HANNA:** Das genügt vorläufig. Aber ein Tresor schützt nicht vor Bekannten.
 > 당분간은 충분해요. 하지만 금고는 아는 사람은 못 막아요.
 
 **HANNA:** Niemand allein mit dem Schlüssel, ja?
-> 열쇠를 가진 채 누구도 혼자 두지 마세요, 네?
+> 열쇠 앞에 누구도 혼자 있지 않게 하세요, 네?
 
 **EFRAIM:** Meine Putzfrau ist achtundsiebzig. Die verdächtige ich doch nicht.
 > 청소해 주시는 분은 일흔여덟입니다. 의심 안 합니다.
@@ -665,14 +666,14 @@
 **HANNA:** Er hat mich geprüft. Erst die Echtheit der Person, dann die der Absicht.
 > 저를 검증하더군요. 먼저 사람의 진위, 그다음 의도의 진위요.
 
-**HANNA:** Na ja, wir haben die Kiste gesichtet, protokolliert und versiegelt.
+**HANNA:** Wir haben die Kiste gesichtet, protokolliert und versiegelt.
 > 상자는 열람하고 기록하고 봉인했어요.
 
 **KONRAD:** Gut gemacht. Und die Kiste?
 > 잘했다. 그래서 상자는?
 
 **HANNA:** Sie bleibt bei ihm, bis du und Judith ein Verfahren festgelegt habt.
-> 당신과 유디트가 절차를 정할 때까지 그의 곁에 있어요.
+> 콘라트와 유디트가 절차를 정할 때까지 그의 곁에 있어요.
 
 **KONRAD:** Ich rufe Judith heute Abend an.
 > 오늘 저녁 유디트에게 전화하마.
@@ -681,7 +682,7 @@
 > 압수나 임의 제출을 제안할 거다.
 
 **HANNA:** Freiwillige Herausgabe wäre mir lieber. Dann muss ich nichts mehr nachweisen.
-> 임의 제출이 낫겠어요. 그러면 그에게 따로 입증하지 않아도 되니까요.
+> 임의 제출이 낫겠어요. 그러면 더는 입증하지 않아도 되니까요.
 
 **KONRAD:** Und was war eigentlich sonst in der Kiste?
 > 진술서 말고 상자에는 뭐가 있었니?
@@ -705,7 +706,7 @@
 > 뭘, 연습이지. 삼십 년을 같은 책상에서 보냈으니까.
 
 **HANNA:** Herr Landau will keine Behörde im Haus, bevor das Verfahren klar ist.
-> 랜다우 씨는 절차가 분명해지기 전엔 집에 관청이 오는 걸 원치 않아요.
+> 란다우 씨는 절차가 분명해지기 전엔 집에 관청이 오는 걸 원치 않아요.
 
 **HANNA:** Er fragte auch, ob er als Zeuge vorgeladen wird. Er klang echt erleichtert.
 > 증인으로 소환되는지도 물었어요. 안도한 말투였어요.
@@ -775,7 +776,7 @@
 **REZEPTIONIST:** Zimmer 118 geht auch zum Hof. Ohne Lüftungsmotor, also ruhig.
 > 아래층 118호도 안뜰 쪽이에요. 환기 모터는 없고요.
 
-**REZEPTIONIST:** Es ist ein Doppelzimmer, aber ich berechne halt den Einzelpreis.
+**REZEPTIONIST:** Es ist ein Doppelzimmer, aber ich berechne nur den Einzelpreis.
 > 더블룸이지만 싱글 요금만 받겠습니다.
 
 **HANNA:** Das ist ein faires Angebot. Gut, ich nehme die 118.
@@ -829,9 +830,9 @@
 > 진짜? 나한테는 아직도 “데미르 씨”라고 하셔.
 
 **YUSUF:** Und was war so in der Kiste?
-> 상자에는 판지와 선의 말고 뭐가 있었어?
+> 그래서 상자에는 뭐가 들어 있었어?
 
-**HANNA:** Aussagen, Registerauszüge und Briefe, halt aus den Sechzigern.
+**HANNA:** Aussagen, Registerauszüge und Briefe aus den Sechzigern.
 > 진술서, 등기 발췌, 육십 년대 편지들.
 
 **HANNA:** In einem Brief läuft eine Zuwendung über Zürich. Unterschrieben mit „M.“
@@ -858,10 +859,10 @@
 **YUSUF:** Noch etwas? Du klingst, als ließest du noch eine Katze aus dem Sack.
 > 더 있어? 비밀을 하나 더 꺼낼 사람 같은 목소리야.
 
-**HANNA:** Na ja, im Gehen hat Herr Landau einen Namen genannt. Er stand nicht in der Kiste.
-> 음, 나오는 길에 랜다우 씨가 이름을 하나 말했어. 상자엔 없던 이름이야.
+**HANNA:** Im Gehen hat Herr Landau einen Namen genannt. Er stand nicht in der Kiste.
+> 나오는 길에 란다우 씨가 이름을 하나 말했어. 상자엔 없던 이름이야.
 
-**YUSUF:** Und wie heißt sie?
+**YUSUF:** Und wie lautet der Name?
 > 그래서 이름이 뭔데?
 
 **HANNA:** Helga Moser, achtzig oder älter. Sie hat damals im Stiftungsbüro gearbeitet.
@@ -911,7 +912,7 @@
 4. Ich bringe das Siegel an.
    > 봉인을 붙입니다.
 5. Wer sie öffnet, dokumentiert es.
-   > 여는 사람은 기록하게요.
+   > 여는 사람이 기록합니다.
 6. Darf ich mal vorlesen?
    > 읽어도 될까요?
 7. Ein Gericht kann ich nicht versprechen.
@@ -938,4 +939,4 @@
 | Wann bekomme ich mein Zimmer? | Ab 14 Uhr. | Ab 14 Uhr können Sie einchecken. | 객실은 언제 받나요? / 14시부터요. · 14시부터 체크인하실 수 있어요. |
 
 ## 화 끝 한 줄 (Cliffhanger)
-봉인된 상자 속 1964년 편지는 «M.»이라는 한 글자로만 서명돼 있고, 에프라임은 방금 처음으로 증인 한 사람, 헬가 모저의 이름을 입에 올린다.
+봉인된 상자 속 1964년 편지는 «M.»이라는 한 글자로만 서명돼 있고, 에프라임은 헤어지는 길에 처음으로 증인 한 사람, 헬가 모저의 이름을 입에 올린다.

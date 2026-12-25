@@ -96,8 +96,8 @@
 **JUDITH:** Stimmt so, ich runde auf.
 > 거스름돈은 됐어요, 올림해서 낼게요.
 
-**HANNA:** Judith: Heidi hat gestern Abend angerufen, und zwar nicht dienstlich.
-> 유디트, 하나 더 있어. 하이디가 어젯밤에 전화했는데, 업무용이 아니었어.
+**HANNA:** Noch etwas, Judith: Heidi hat gestern Abend angerufen, und zwar nicht dienstlich.
+> 주디트, 하나 더 있어. 하이디가 어젯밤에 전화했는데, 업무용이 아니었어.
 
 **JUDITH:** Wie bitte? Was wollte sie?
 > 뭐라는데?
@@ -297,7 +297,7 @@
 **HANNA:** In die Kabine?
 > 열람 부스로요?
 
-**HEIDI:** Vor zwei Minuten, hat sein Telefon geklingelt, und er ist nach oben ins Foyer gegangen, weil unten kein Empfang ist.
+**HEIDI:** Vor zwei Minuten hat sein Telefon geklingelt, und er ist nach oben ins Foyer gegangen, weil unten kein Empfang ist.
 > 이 분 전에 그분 전화가 울려서, 아래는 신호가 안 잡혀 위 로비로 올라갔어요.
 
 **HANNA:** Der Ordner liegt jetzt unbeaufsichtigt in der Kabine?
@@ -362,8 +362,8 @@
 
 ## Szene 5 — Kundenhalle und Café · 오전 열 시 전후, 봉투 인계
 
-**HEIDI:** Hier ist der Umschlag, Frau Becker. Ich darf Sie jetzt so nennen, denn ich weiß, dass das nicht Ihr richtiger Name ist.
-> 여기 봉투예요, 베커 씨. 이제 그렇게 불러도 되죠, 그게 진짜 이름이 아니라는 걸 아니까요.
+**HEIDI:** Hier ist der Umschlag, Frau Becker. Ich darf Sie jetzt so nennen, denn ich weiß, dass «Berger» nicht Ihr richtiger Name ist.
+> 여기 봉투예요, 베커 씨. 이제 그렇게 불러도 되죠, «베르거»가 진짜 이름이 아니라는 걸 아니까요.
 
 **HEIDI:** Das hat mir die Compliance-Leiterin nach dem Ende gesagt.
 > 준법감시 책임자가 끝난 뒤에 말해 줬거든요.
@@ -434,8 +434,8 @@
 **JUDITH:** Hast du die Nummern gesehen?
 > 첫 장의 숫자들은 봤어?
 
-**JUDITH:** Ich konnte nicht hinschauen, ich habe nur auf die Uhr geachtet.
-> 난 시계 보느라 볼 수가 없었어.
+**JUDITH:** Ich war ja nicht dabei und weiß nur, was im Protokoll steht.
+> 난 입회하지 않았으니 기록에 있는 것밖에 몰라.
 
 **HANNA:** Nur flüchtig. Es sind mehrere Zahlenreihen, nichts, was wie ein Name aussieht.
 > 잠깐만 봤어. 숫자 줄이 여러 개고, 이름처럼 보이는 건 없어.
@@ -445,8 +445,8 @@
 
 ## Szene 6 — Kantonspolizei, Besprechungsraum · 오전 열한 시, 봉투 개봉
 
-**JUDITH:** Frau Kommissarin, ich übergebe Ihnen also den versiegelten Umschlag. Die Übergabe ist protokolliert. Das Siegel ist unversehrt, bitte prüfen Sie es.
-> 경감님, 봉인된 봉투를 인계합니다. 인계는 기록돼 있어요. 봉인은 훼손되지 않았으니 확인해 주세요.
+**JUDITH:** Frau Kommissarin, ich lege Ihnen also den versiegelten Umschlag vor. Die Übernahme ist protokolliert. Das Siegel ist unversehrt, bitte prüfen Sie es.
+> 경감님, 봉인된 봉투를 보여 드립니다. 인수는 기록돼 있어요. 봉인은 훼손되지 않았으니 확인해 주세요.
 
 **HANNA:** Ja, ich bestätige: Ich war als Zeugin bei der Versiegelung anwesend.
 > 네, 확인합니다. 저는 봉인할 때 입회인으로 참석했습니다.
@@ -511,8 +511,8 @@
 **JUDITH:** Eine für Sie, eine für uns.
 > 한 부는 경찰 몫, 한 부는 저희 몫으로요.
 
-**JUDITH:** Und bitte einen Vermerk, dass der Umschlag ja ungeöffnet in Ihre Obhut kam.
-> 그리고 봉투가 열리지 않은 채 맡겨졌다는 메모도 부탁합니다.
+**JUDITH:** Und bitte einen Vermerk, dass der Umschlag bis zur Öffnung vor Ihren Augen ungeöffnet blieb.
+> 그리고 봉투가 경감님 앞에서 열기 전까지 열리지 않았다는 메모도 부탁합니다.
 
 **HANNA:** Und bitte lagern Sie die Seiten so, dass sie nicht noch mal angefasst werden. Bis die Staatsanwaltschaft über die Weitergabe entschieden hat.
 > 그리고 이 쪽들은 다시 만지지 않도록 보관해 주세요. 검찰이 전달 여부를 결정할 때까지요.
@@ -635,8 +635,8 @@
 **JUDITH:** Gut, dann unterschreib hier.
 > 좋아, 그럼 여기에 서명해.
 
-**JUDITH:** Gut. Du kannst den Umschlag nicht aufgeben, sonst riskieren wir einen Verlust des Beweismittels.
-> 좋아. 봉투를 부치면 안 돼, 증거물을 잃을 위험이 있으니까.
+**JUDITH:** Und noch etwas: Du kannst den Umschlag nicht aufgeben, sonst riskieren wir einen Verlust des Beweismittels.
+> 그리고 하나 더, 봉투를 부치면 안 돼, 증거물을 잃을 위험이 있으니까.
 
 **JUDITH:** Er muss ja ins Handgepäck, und zwar bei dir am Körper.
 > 기내 휴대 수하물이어야 하고, 네 몸에 지니고 있어야 해.
@@ -659,8 +659,8 @@
 **JUDITH:** Und gib bitte das Zimmer pünktlich ab, sonst berechnet das Hotel ja einen halben Tag extra.
 > 그리고 방은 제시간에 비워 줘, 안 그러면 호텔이 반나절 요금을 더 받아.
 
-**JUDITH:** Ich habe in Berlin ja noch Spesenbelege liegen, die ich nicht erklären kann.
-> 베를린에는 설명 못 할 경비 영수증이 아직 쌓여 있어.
+**JUDITH:** Ich checke auch gleich aus.
+> 나도 곧 체크아웃해.
 
 **HANNA:** Ich bin schon unten. Können Sie mir bitte ein Taxi zum Flughafen bestellen? In zwanzig Minuten, bitte.
 > 난 벌써 아래야. 저기요, 공항 가는 택시를 불러 주실 수 있나요? 이십 분 뒤로 부탁드려요.
@@ -671,8 +671,8 @@
 **HANNA:** Ach so, nach Bern.
 > 아, 베른으로.
 
-**JUDITH:** Wir treffen uns also später im Büro, bevor du zu Konrad gehst.
-> 나중에 사무실에서 만나자, 네가 콘라트에게 가기 전에.
+**JUDITH:** Wir sehen uns also später im Büro.
+> 그럼 나중에 사무실에서 보자.
 
 **HANNA:** Einverstanden. Ich komme direkt ins Büro, vorher gehe ich ja nur kurz zur Poststelle.
 > 동의해. 곧장 사무실로 갈게, 그전에 우편실에만 잠깐 들를 거야.
@@ -690,7 +690,7 @@
 > 무서웠지만 인용구처럼 다뤘어. 외우는 게 아니라 제대로 옮기는 거지.
 
 **HANNA:** Bis bald, Judith.
-> 곧 봐, 유디트.
+> 곧 봐, 주디트.
 
 ## Szene 9 — Flughafen Zürich, Wartebereich · 오후 네 시 반, 탑승 전 전화
 
@@ -715,8 +715,8 @@
 **ROTH:** Ach, das ist erfreulich.
 > 아, 다행이군요.
 
-**ROTH:** Das freut mich zu hören.
-> 반가운 소식이군요.
+**ROTH:** Danke, dass Sie mir Bescheid geben.
+> 알려 주셔서 감사합니다.
 
 **ROTH:** Ich sage dazu nichts weiter, denn ich weiß nichts. Das ist die beste Position, die ein Anwalt hier einnehmen kann.
 > 더 말씀드리진 않겠습니다, 아는 게 없으니까요. 변호사가 이 상황에서 취할 수 있는 최선의 입장이지요.
@@ -757,7 +757,7 @@
 ## Szene 10 — Gate A22 · 오후 다섯 시, 탑승 대기 중 전화
 
 **KONRAD:** Hanna, ich habe schon auf deinen Anruf gewartet. Judith hat mir die Kurzfassung geschickt.
-> 한나, 네 전화를 기다리고 있었어. 유디트가 요약본을 보냈어.
+> 한나, 네 전화를 기다리고 있었어. 주디트가 요약본을 보냈어.
 
 **KONRAD:** Aber ich möchte es eben von dir hören. Wie geht es dir?
 > 그래도 네게서 직접 듣고 싶어. 어때?
@@ -765,8 +765,8 @@
 **HANNA:** Na, müde, aber zufrieden.
 > 음, 피곤하지만 만족해.
 
-**HANNA:** Wir haben den Ordnerinhalt ja in beglaubigter Kopie: drei Seiten.
-> 파일철 내용을 인증 사본으로 받았어, 세 쪽이야.
+**HANNA:** Wir haben einen Auszug aus dem Ordner ja in beglaubigter Kopie: drei Seiten.
+> 파일철에서 발췌한 걸 인증 사본으로 받았어, 세 쪽이야.
 
 **HANNA:** Ein Raster aus Zahlenreihen, keine Namen, aber eine klare Struktur, die eben nach einem Code aussieht.
 > 숫자 줄로 된 표야, 이름은 없지만 코드처럼 보이는 분명한 구조가 있어.
@@ -786,7 +786,7 @@
 **HANNA:** Er hatte das Gefühl, mich von einer Tagung zu kennen. Aber ihm ist wohl nichts aufgefallen. Hoffe ich.
 > 학회에서 본 것 같다고 했지만, 아무것도 눈치채지 못했을 거야. 그러길 바라.
 
-**KONRAD:** Du hoffst, ich vertraue dir ja.
+**KONRAD:** Du hoffst, und ich vertraue dir.
 > 넌 바라고, 난 널 믿어.
 
 **KONRAD:** Er ist eben gefährlich, weil er höflich ist. Es hilft uns, dass er sich sicher fühlt. Sicherheit macht langsam.
@@ -795,8 +795,8 @@
 **HANNA:** Ja, das stimmt.
 > 응, 맞아.
 
-**HANNA:** Wie du sagst. Die Kopien sind ja im Handgepäck, am Körper.
-> 네 말대로야. 사본은 기내 짐 속, 몸에 지니고 있어.
+**HANNA:** Die Kopien sind ja im Handgepäck, am Körper.
+> 사본은 기내 짐 속, 몸에 지니고 있어.
 
 **HANNA:** Ich lande also gegen sieben in Berlin und fahre direkt ins Büro, um sie zu scannen und Yusuf zu geben.
 > 일곱 시쯤 베를린에 내려서, 곧장 사무실로 가서 스캔해 유수프에게 줄 거야.
@@ -819,8 +819,8 @@
 **KONRAD:** Fliegst du denn pünktlich?
 > 제시간에 뜨니?
 
-**HANNA:** Die Anzeige sagt pünktlich, aber das haben die Schweizer Bahnen gestern ja auch gesagt.
-> 전광판은 정시라는데, 스위스 철도도 어제 그렇게 말했어.
+**HANNA:** Die Anzeige sagt pünktlich, aber das haben die Schweizer Bahnen bei meiner Anreise ja auch gesagt.
+> 전광판은 정시라는데, 스위스 철도도 올 때 그렇게 말했어.
 
 **HANNA:** Ich glaube eben erst daran, wenn das Fahrwerk eingefahren ist.
 > 바퀴가 들어갈 때까지는 안 믿을래.
@@ -885,7 +885,7 @@
 | Hat sie die Verfügung denn dabei? | Ja, eine beglaubigte Abschrift. | Ja, sie hat eine beglaubigte Abschrift dabei. | 그분이 처분서를 갖고 있어? / 응, 인증 사본이야. / 응, 인증 사본을 갖고 있어. |
 | Wie lange dauert die Beglaubigung? | Eine halbe Stunde, wenn sie fleißig sind. | Etwa eine halbe Stunde. | 인증은 얼마나 걸려? / 부지런하면 삼십 분이야. / 대략 삼십 분이야. |
 | Hat Frau Brunner Schaden genommen? | Nein, sie hat sich vorbildlich verhalten. | Nein, sie war vorbildlich. | 브루너 씨는 피해를 입었나요? / 아니요, 모범적으로 행동하셨어요. / 아니요, 모범적이셨어요. |
-| Fliegst du denn pünktlich? | Die Anzeige sagt pünktlich, aber das haben die Schweizer Bahnen gestern ja auch gesagt. | Ja, laut Anzeige pünktlich. | 제시간에 뜨니? / 전광판은 정시라는데, 스위스 철도도 어제 그렇게 말했어. / 응, 전광판대로면 정시야. |
+| Fliegst du denn pünktlich? | Die Anzeige sagt pünktlich, aber das haben die Schweizer Bahnen bei meiner Anreise ja auch gesagt. | Ja, laut Anzeige pünktlich. | 제시간에 뜨니? / 전광판은 정시라는데, 스위스 철도도 올 때 그렇게 말했어. / 응, 전광판대로면 정시야. |
 
 ## 화 끝 한 줄 (Cliffhanger)
 명부는 이름 대신 숫자 열로만 적혀 있었고, Konrad는 한나에게 누구보다 먼저 자기 사무실로 오라고 했다.

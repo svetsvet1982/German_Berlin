@@ -41,7 +41,7 @@
 > 세 번도 좋지만 일곱 번이면 더 좋죠.
 
 **HANNA:** Echt? Siebenmal?
-> 진짜요? 정말요? 일곱 번이나요?
+> 진짜요? 일곱 번이나요?
 
 **TOMAS:** Eine Legende muss eben sitzen wie ein alter Mantel.
 > 위장 신분은 낡은 외투처럼 몸에 맞아야 해요.
@@ -104,7 +104,7 @@
 > 저는 변호사라 뭐든 둘 다라고 봅니다.
 
 **HANNA:** Also: Alena gibt ein Päckchen, aber keine Nummer und keine Adresse.
-> 알레나는 꾸러미는 주지만 번호도 주소도 주지 않는다.
+> 알레나는 꾸러미는 주지만 번호도 주소도 안 줘요.
 
 **HANNA:** Ändert sich das, ist das eben auch eine Information.
 > 이게 바뀌면 그것도 정보예요.
@@ -113,7 +113,7 @@
 > 좋아요. 호텔 문을 나서면 당신은 번역가, 저는 큰 사건을 맡은 변호사입니다.
 
 **HANNA:** Mein Tagessatz ist übrigens einhundertachtzig Euro, plus Spesen, minus Ihre Laune.
-> 제 일당은요? 180유로에 경비 더하기, 당신 기분 빼기요.
+> 참, 제 일당은 180유로예요. 경비는 별도, 당신 기분은 차감이고요.
 
 **TOMAS:** Frau Berger, ich überlege schon, Sie fest einzustellen.
 > 베르거 씨, 정규직으로 채용할까 고민되네요.
@@ -175,7 +175,7 @@
 > 현금이요. 500코루나짜리뿐이에요.
 
 **VERKÄUFERIN:** Kein Problem. Zweihundertsechzig zurück.
-> 문제없어요. 260 거슬러 드릴게요.
+> 문제없어요. 260코루나 거슬러 드릴게요.
 
 **VERKÄUFERIN:** Zur Kampa: Haltestelle Hellichova.
 > 캄파는 헬리호바 정류장이에요.
@@ -269,11 +269,11 @@
 **HANNA:** Sie bleibt sitzen. Ich atme auf.
 > 앉아 있어요. 한숨 돌렸네요.
 
-**HANNA:** Und wenn die Polizei fragt, was wir eigentlich an der Mauer machen?
-> 경찰이 우리가 담 옆에서 뭐 하냐고 물으면요?
+**HANNA:** Und wenn die Polizei fragt, was wir hier eigentlich machen?
+> 경찰이 우리가 여기서 뭐 하냐고 물으면요?
 
-**TOMAS:** Wir sagen die Wahrheit, aber nicht die ganze. Sie haben einen Ohrring verloren, und der Ziegel war Zufall.
-> 진실을 말하되 전부는 아니에요. 귀걸이를 잃어버렸고 벽돌은 우연이었다고요.
+**TOMAS:** Wir sagen die Wahrheit, aber nicht die ganze. Sie haben einen Ohrring verloren, und wir suchen ihn.
+> 진실을 말하되 전부는 아니에요. 귀걸이를 잃어버려서 찾고 있다고요.
 
 **TOMAS:** Eine Lüge hält man besser durch, wenn man dicht an der Wahrheit bleibt.
 > 거짓말은 진실에 가까울수록 더 오래 버텨요.
@@ -283,8 +283,8 @@
 
 ## Szene 4 — Kampa · 캄파 섬, 사전 답사
 
-**HANNA:** Wir sind eine Viertelstunde zu früh.
-> 우리 15분 일찍 왔어요.
+**HANNA:** Wir sind gut in der Zeit.
+> 시간은 넉넉해요.
 
 **HANNA:** Verschaffen wir uns also erst einen Überblick. Wo fangen wir an?
 > 먼저 전체를 파악하죠. 어디서 시작할까요?
@@ -304,7 +304,7 @@
 **TOMAS:** Wir drehen erst mal eine Runde, essen eine Kleinigkeit und beobachten, wer dort vorbeikommt.
 > 한 바퀴 돌고 간단히 먹으면서 누가 지나가는지 봅니다.
 
-**HANNA:** Klar, ich fotografiere wie eine Touristin, aber nur die Umgebung.
+**HANNA:** Klar, ich fotografiere wie eine Touristin, aber nur die Umgebung, nicht den Mast.
 > 물론이죠, 관광객처럼 찍되 주변만 찍을게요, 기둥은 말고요.
 
 **TOMAS:** Aber bitte keine Serienbilder. Ein Tourist knipst, ein Beobachter filmt.
@@ -432,7 +432,7 @@
 > 알겠어요. 선은 그대로예요.
 
 **HANNA:** Links sitzt eine Frau mit Kinderwagen, rechts ein Mann mit Hund. Beide waren schon auf meinen Fotos.
-> 왼쪽엔 유모차 여자, 오른쪽엔 개 데리고 온 남자요. 둘 다 제 사진에 이미 찍혔어요.
+> 왼쪽엔 유모차를 미는 여자, 오른쪽엔 개 데리고 온 남자요. 둘 다 제 사진에 이미 찍혔어요.
 
 **TOMAS:** Dann sind sie wohl Anwohner. Wer nach einer halben Stunde noch da ist, hat einfach Zeit.
 > 그럼 주민이겠네요. 30분 뒤에도 있는 사람은 그냥 한가한 거예요.
@@ -479,14 +479,14 @@
 **HANNA:** Trotzdem lasse ich die erste Bahn fahren.
 > 그래도 첫 차는 보낼게요.
 
-**TOMAS:** Sehr gut. Bei Zweifel brechen wir ab, ohne zu diskutieren.
+**TOMAS:** Sehr gut. Im Zweifel brechen wir ab, ohne zu diskutieren.
 > 아주 좋아요. 의심이 들면 토론 없이 중단합니다.
 
 **TOMAS:** Ich mache den dritten Kreidestrich.
 > 저는 세 번째 분필 선을 그을게요.
 
-**HANNA:** Ich steige in die zweite Bahn und entwerte die Karte.
-> 저는 두 번째 차를 타고 표를 개찰했어요.
+**HANNA:** Ich steige in die zweite Bahn und setze mich ans Fenster.
+> 저는 두 번째 차에 타서 창가에 앉아요.
 
 **HANNA:** Niemand ist hinter mir eingestiegen. Mir klopft das Herz echt bis zum Hals.
 > 제 뒤로 아무도 안 탔어요. 심장이 목까지 뛰어요.
@@ -556,7 +556,7 @@
 **HANNA:** Und das zweite Blatt?
 > 두 번째 장은요?
 
-**TOMAS:** Ein Auszug aus einem Ablageverzeichnis, also mit vier Spalten: Ablagenummer, Datum, Stichwort, Verbleib.
+**TOMAS:** Ein Auszug aus einem Ablageverzeichnis. Es hat vier Spalten: Ablagenummer, Datum, Stichwort, Verbleib.
 > 보관 목록 발췌예요. 네 열이 있죠. 보관 번호, 날짜, 키워드, 소재.
 
 **TOMAS:** Zum Beispiel: „3318/91, Transfer Wien, Sonderkonto, Verbleib Archiv Süd.“
@@ -613,13 +613,13 @@
 > 유디트, 한나예요. 보안 회선으로 걸었어. 2분 있어?
 
 **JUDITH:** Für dich immer, wenn es um den Fall geht. Was ist denn passiert?
-> 너라면 사건 때문일 땐 언제든. 무슨 일이야?
+> 사건 일이면 너한테는 언제든 시간 있지. 무슨 일이야?
 
 **HANNA:** Die erste Übergabe lief ohne Zwischenfall.
 > 첫 전달은 별일 없이 끝났어.
 
-**HANNA:** Es sind also eine Überweisungsanweisung von 1991 und ein Ablageverzeichnis.
-> 1991년 송금 지시서와 보관 목록이야.
+**HANNA:** Es sind eine Überweisungsanweisung von 1991, ein Ablageverzeichnis und ein Zettel von Alena.
+> 1991년 송금 지시서, 보관 목록, 그리고 알레나의 메모야.
 
 **HANNA:** Die Nummern haben das Format vierstellige Zahl, Schrägstrich, Jahr. Das kenne ich.
 > 번호는 네 자리, 슬래시, 연도 형식이야. 낯익은 형식이지.
@@ -630,7 +630,7 @@
 **JUDITH:** Das muss ich festhalten. Hast du Nummern gelesen, die zu deiner Familie gehören könnten?
 > 기록해 둬야겠어. 네 가족과 관련될 만한 번호를 읽었어?
 
-**HANNA:** Nein, ich habe nur das Schema erkannt und die Blätter eben sofort abgegeben.
+**HANNA:** Nein, ich habe nur das Schema erkannt und die Blätter sofort abgegeben.
 > 아니. 형식만 알아보고 바로 넘겼어.
 
 **HANNA:** Herr Vrba hat sie in Verwahrung. Ich habe nichts kopiert und nichts aus den Blättern notiert.
@@ -667,7 +667,7 @@
 > 꼭, 의무부과법에 따라 정식으로. 양식은 오늘 보낼게.
 
 **HANNA:** Übrigens stehen sechs von sieben Namen auf unserer Septett-Tafel. Nur Alena fehlt noch.
-> 참, 세븐 보드에 일곱 중 여섯 이름이 올라 있어. 알레나만 비었어.
+> 참, 셉텟 상황판에 일곱 중 여섯 이름이 올라 있어. 알레나만 비었어.
 
 **JUDITH:** Sieben Menschen sind eben sieben Risiken.
 > 일곱 사람은 일곱 가지 위험이야.
@@ -677,7 +677,7 @@
 
 ## Szene 9 — Gasthaus · 식당, 이른 저녁
 
-**TOMAS:** Ich habe uns übrigens einen Tisch in einer Gaststätte reserviert, die ich seit dreißig Jahren kenne.
+**TOMAS:** Ich habe uns einen Tisch in einer Gaststätte reserviert, die ich seit dreißig Jahren kenne.
 > 30년 알고 지낸 식당에 자리를 예약했어요.
 
 **TOMAS:** Die Kellnerin ist unhöflich, das Bier ist hervorragend. Und niemand hört zu.
@@ -711,7 +711,7 @@
 > 한나, 오늘 같은 날을 겪고 나니 존댓말이 우스워. 말 놓아도 될까?
 
 **HANNA:** Klar, gern. Das freut mich.
-> 물론이죠, 좋아. 기뻐.
+> 물론, 좋아. 기뻐.
 
 **TOMAS:** Du hast heute übrigens den Mund gehalten, als dir das Herz bis zum Hals schlug.
 > 참, 오늘 심장이 목까지 뛰는데도 입을 다물더라.
@@ -765,7 +765,7 @@
 > 맛있게 드셨어요? 490코루나예요.
 
 **TOMAS:** Ich übernehme das, als Auslagen für das Mandat. Hier sind fünfhundertfünfzig, der Rest ist für Sie.
-> 제가 낼게요, 사건 경비로요. 550 드릴게요, 나머지는 팁이에요.
+> 제가 낼게요, 사건 경비로요. 550코루나 드릴게요, 나머지는 팁이에요.
 
 ## Szene 10 — Kanzlei Vrba, Abend · 저녁, 사무실로 걸려 온 알레나의 전화
 

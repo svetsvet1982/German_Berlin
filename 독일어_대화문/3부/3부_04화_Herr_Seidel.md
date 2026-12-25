@@ -5,7 +5,7 @@
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 커버 스토리와 위장 신분 유지(Legende)
 - 일상 대화 장면: Szene 2 (베를린 사무실 임대 문의 전화: 월세, 보증금, 계약 기간)
-- 이전 화 요약: 한나와 Judith는 슈베린의 Stiftung Klimaschutz Nord에서 이체 사슬을 Seidel Energieberatung까지 추적했고, 「자문료」 합계가 가스관 건설 계획의 「가격 완충금」 항목과 정확히 일치함을 확인했다.
+- 이전 화 요약: 한나와 유디트는 슈베린의 Stiftung Klimaschutz Nord에서 이체 사슬을 Seidel Energieberatung까지 추적했고, 「자문료」 합계가 가스관 건설 계획의 「가격 완충금」 항목과 정확히 일치함을 확인했다.
 - 다음 화 후크: Seidel이 다음 주 「슈베린의 기술자」와의 만남을 주선하겠다고 제안한다.
 
 ## 등장인물
@@ -24,7 +24,7 @@
 > 좋은 아침이에요. 그러니까 오늘 시작이네요?
 
 **KONRAD:** Ja, heute um vier Uhr triffst du Gerhard Seidel, Hanna.
-> 그래, 오늘 네 시에 한나가 게르하르트 자이델을 만나.
+> 그래, 오늘 네 시에 게르하르트 자이델을 만나, 한나.
 
 **HANNA:** Dann gehen wir die Legende am besten gleich noch einmal durch.
 > 그럼 지금 바로 위장 신분을 한 번 더 점검하는 게 좋겠어요.
@@ -54,13 +54,10 @@
 > 전혀. 자이델이 널 검색하면 꽤 지루한 회사가 나올 거야.
 
 **HANNA:** Langweilig ist genau richtig.
-> 지루한 게 딱 맞죠.
+> 지루한 게 딱 좋아.
 
-**KONRAD:** Langweilig ist das beste Kompliment für eine Firma, die es offiziell gar nicht gibt.
-> 공식적으로는 존재하지 않는 회사에게 지루하다는 건 최고의 칭찬이지.
-
-**KONRAD:** Und merk dir den Grundsatz: Bleib so nah an der Wahrheit wie möglich.
-> 그리고 원칙을 기억해. 가능한 한 진실에 가깝게 유지해.
+**KONRAD:** Langweilig ist das beste Kompliment für eine Firma, die es offiziell gar nicht gibt. Und merk dir den Grundsatz: Bleib so nah an der Wahrheit wie möglich.
+> 공식적으로는 존재하지 않는 회사에게 지루하다는 건 최고의 칭찬이지. 그리고 원칙을 기억해. 가능한 한 진실에 가깝게 유지해.
 
 **HANNA:** Deshalb bleibt mein Vorname gleich, oder?
 > 그래서 제 이름도 그대로인 거죠?
@@ -154,11 +151,8 @@
 
 ## Szene 2 — Büro, Telefon · 사무실 임대 문의 전화, 같은 날 오전
 
-**HANNA:** Guten Tag, hier spricht Hanna Weber von der Nordlicht Energiehandel.
-> 안녕하세요, 노르트리히트 에너지거래의 한나 베버입니다.
-
-**HANNA:** Ich rufe wegen der Büroanzeige in Lichtenberg an, Hausnummer vierzehn, drittes Obergeschoss. Ist die Fläche noch frei?
-> 리히텐베르크 14번지 4층 사무실 광고를 보고 전화드렸어요. 아직 비어 있나요?
+**HANNA:** Guten Tag, hier spricht Hanna Weber von der Nordlicht Energiehandel. Ich rufe wegen der Büroanzeige in Lichtenberg an, Hausnummer vierzehn, drittes Obergeschoss. Ist die Fläche noch frei?
+> 안녕하세요, 노르트리히트 에너지거래의 한나 베버입니다. 리히텐베르크 14번지 4층 사무실 광고를 보고 전화드렸어요. 아직 비어 있나요?
 
 **MAKLERIN:** Guten Tag, Frau Weber. Ja, die ist noch frei.
 > 안녕하세요, 베버 씨. 네, 아직 비어 있어요.
@@ -270,8 +264,8 @@
 **HANNA:** Ich bin sie heute Morgen Satz für Satz durchgegangen. Ich zähle die Stockwerke und nehme die Treppe.
 > 오늘 아침에 한 문장씩 점검했어. 층수를 세고 계단으로 갈게.
 
-**YUSUF:** Mach das. Und Hanna: Vorhin hast du die Lippen zusammengepresst. Da dachte ich, dass du das schaffst.
-> 그렇게 해. 그리고 한나, 아까 입술을 꾹 다무는 걸 봤어. 그때 해낼 거라고 생각했어.
+**YUSUF:** Mach das. Und Hanna: Vorhin im Besprechungsraum hast du die Lippen zusammengepresst. Da wusste ich, dass du das schaffst.
+> 그렇게 해. 그리고 한나, 아까 회의실에서 입술을 꾹 다무는 걸 봤어. 그때 네가 해낼 거라는 걸 알았지.
 
 **HANNA:** Danke, Yusuf. Das tut gut.
 > 고마워, 유수프. 힘이 되네.
@@ -296,11 +290,8 @@
 **HANNA:** Bei uns in der Firma gibt es zum Glück nur eine Hanna Weber.
 > 저희 회사에는 다행히 한나 베버가 한 명뿐이에요.
 
-**SEIDEL:** Das beruhigt mich. Am Telefon sagten Sie, dass Sie in Berlin ein Büro aufbauen.
-> 안심이네요. 전화로 베를린에 사무소를 세우신다고 하셨죠.
-
-**SEIDEL:** Da sind Sie hier richtig. Lichtenberg ist günstig, und die Leute reden nicht so viel wie in Mitte.
-> 그럼 제대로 오셨어요. 리히텐베르크는 저렴하고, 사람들도 미테처럼 말이 많지 않아요.
+**SEIDEL:** Am Telefon sagten Sie, dass Sie in Berlin ein Büro aufbauen. Da sind Sie hier richtig. Lichtenberg ist günstig, und die Leute reden nicht so viel wie in Mitte.
+> 전화로 베를린에 사무소를 세우신다고 하셨죠. 그럼 제대로 오셨어요. 리히텐베르크는 저렴하고, 사람들도 미테처럼 말이 많지 않아요.
 
 **HANNA:** Ich habe heute früh schon wegen einer Fläche angerufen. Sechzig Quadratmeter, drei Räume.
 > 오늘 아침에 마침 한 곳에 전화해 봤어요. 60제곱미터, 방 세 개요.
@@ -317,11 +308,8 @@
 **HANNA:** Am liebsten hätte ich einen Mietvertrag mit Verlängerungsoption, dann bin ich flexibel.
 > 가능하면 연장 옵션이 있는 임대차 계약이면 좋겠어요. 그럼 유연하니까요.
 
-**SEIDEL:** Sehr vernünftig. Zu meiner Jugend wartete man zwölf Jahre auf eine Wohnung und noch länger auf ein Auto.
-> 아주 현명하세요. 제 젊을 땐 집 한 채에 12년, 자동차는 더 오래 기다렸어요.
-
-**SEIDEL:** Ich nannte das Planwirtschaft mit menschlichem Antlitz.
-> 저는 그걸 인간의 얼굴을 한 계획경제라고 불렀지요.
+**SEIDEL:** Sehr vernünftig. In meiner Jugend wartete man zwölf Jahre auf eine Wohnung und noch länger auf ein Auto. Ich nannte das Planwirtschaft mit menschlichem Antlitz.
+> 아주 현명하세요. 제 젊은 시절엔 집 한 채에 12년, 자동차는 더 오래 기다렸어요. 저는 그걸 인간의 얼굴을 한 계획경제라고 불렀지요.
 
 **HANNA:** Zwölf Jahre? Das kann ich mir kaum vorstellen. Haben Sie selbst so lange gewartet?
 > 12년이요? 거의 상상이 안 가요. 직접 그렇게 오래 기다리셨나요?
@@ -423,11 +411,8 @@
 
 ## Szene 6 — Seidel Energieberatung · 자이델 사무실, 이어서
 
-**SEIDEL:** Nun zu Ihrem Anliegen, Frau Weber. Sie suchen einen Vermittler für Liefermengen aus der Nordgas Transit.
-> 그럼 용건으로 들어가죠, 베버 씨. 노르트가스 트란지트의 공급 물량을 중개해 줄 사람을 찾으시죠.
-
-**SEIDEL:** Und zwar nicht für zwei Monate, sondern für mehrere Jahre. Ist das richtig?
-> 그것도 두 달이 아니라 몇 년 동안이고요. 맞습니까?
+**SEIDEL:** Nun zu Ihrem Anliegen, Frau Weber. Sie suchen einen Vermittler für Liefermengen aus der Nordgas Transit. Und zwar nicht für zwei Monate, sondern für mehrere Jahre. Ist das richtig?
+> 그럼 용건으로 들어가죠, 베버 씨. 노르트가스 트란지트의 공급 물량을 중개해 줄 사람을 찾으시죠. 그것도 두 달이 아니라 몇 년 동안이고요. 맞습니까?
 
 **HANNA:** Ja. Unsere Kunden in Brandenburg brauchen Planungssicherheit. Sie wollen einen Rahmenvertrag mit einer Preisgleitklausel, die nicht jedes Quartal neu verhandelt wird.
 > 네. 브란덴부르크의 고객들은 계획의 안정성이 필요해요. 분기마다 재협상하지 않는 가격 연동 조항이 있는 기본 계약을 원해요.
@@ -518,8 +503,8 @@
 
 ## Szene 7 — Im Transporter · 승합차 안, 한 시간 뒤
 
-**YUSUF:** Hast du das gehört? Erst die Preisgleitklausel, dann der »Nichtöffentliche Anhang«. »Nichtöffentlicher Anhang.« So beiläufig wie die Wettervorhersage!
-> 들었어요? 가격 연동 조항 얘기 다음에 바로 "비공개 부속서"래요. "비공개 부속서"래요. 날씨 예보처럼 아무렇지 않게요!
+**YUSUF:** Hast du das gehört? Erst die Preisgleitklausel, dann der »nichtöffentliche Anhang«, so beiläufig wie die Wettervorhersage!
+> 들었어요? 가격 연동 조항 얘기 다음에 바로 "비공개 부속서"래요. 날씨 예보처럼 아무렇지 않게요!
 
 **KONRAD:** Das war nicht beiläufig. Er sagt es, weil wir es hören sollen.
 > 아무렇지 않게 한 말이 아니야. 우리가 듣기를 바라서 말한 거지.
@@ -562,11 +547,8 @@
 **HANNA:** Ich verstehe, dass Sie vorsichtig sind. Papier ist geduldig, Herr Seidel. Ich brauche keinen Anhang. Ich brauche die Gewissheit, dass es nach der Unterschrift keine Überraschungen gibt.
 > 조심스러우신 건 이해해요. 종이는 참을성이 있죠, 자이델 씨. 저는 부속서가 필요한 게 아니에요. 서명한 뒤에 뜻밖의 일이 없다는 확신이 필요해요.
 
-**SEIDEL:** Überraschungen gibt es nur für Leute, die den Vertrag nicht selbst lesen. Sie lesen ihn, das sehe ich.
-> 놀랄 일은 계약서를 직접 읽지 않는 사람들에게나 생기죠. 읽으시는군요.
-
-**SEIDEL:** Sie haben Ihre Fragen auf einen Zettel geschrieben, aber Sie schauen nicht darauf.
-> 질문을 쪽지에 적어 두셨는데 쳐다보지도 않으세요.
+**SEIDEL:** Überraschungen gibt es nur für Leute, die den Vertrag nicht selbst lesen. Sie lesen ihn. Sie haben Ihre Fragen auf einen Zettel geschrieben, aber Sie schauen nicht darauf.
+> 놀랄 일은 계약서를 직접 읽지 않는 사람들에게나 생기죠. 읽으시는군요. 질문을 쪽지에 적어 두셨는데 쳐다보지도 않으세요.
 
 **HANNA:** Alte Gewohnheit. Wer sich Fragen aufschreibt, muss sie sich nicht merken und kann zuhören.
 > 오래된 습관이에요. 질문을 적어 두면 외울 필요가 없고, 그러면 들을 수 있으니까요.
@@ -580,11 +562,8 @@
 **SEIDEL:** Das ist mein größtes Betriebsgeheimnis, Frau Weber. Ich verrate es nur Leuten, die mir sympathisch sind.
 > 그게 제 가장 큰 영업 비밀입니다, 베버 씨. 호감 가는 사람에게만 알려 드려요.
 
-**HANNA:** Ein großes Lob, danke. Darf ich fragen, wer in Ihrem Netzwerk für die Technik der Leitung zuständig ist?
-> 큰 칭찬이네요, 감사합니다. 가스관의 기술 쪽은 누가 맡고 있는지 여쭤봐도 될까요?
-
-**HANNA:** Ich brauche jemanden für die Lastprofile.
-> 부하 곡선을 설명해 줄 사람이 필요해서요.
+**HANNA:** Ein großes Lob, danke. Darf ich fragen, wer in Ihrem Netzwerk für die Technik der Leitung zuständig ist? Ich brauche jemanden für die Lastprofile.
+> 큰 칭찬이네요, 감사합니다. 가스관의 기술 쪽은 누가 맡고 있는지 여쭤봐도 될까요? 부하 곡선을 설명해 줄 사람이 필요해서요.
 
 **SEIDEL:** Ah, die Technik. Ich bin Kaufmann.
 > 아, 기술이라. 저는 장사꾼이에요.
@@ -604,8 +583,8 @@
 **HANNA:** Na ja, ein Treffen genügt mir.
 > 뭐, 만남이면 충분해요.
 
-**SEIDEL:** Aber ich verspreche Ihnen ein Treffen, ganz ohne Verpflichtung.
-> 하지만 의무 없는 만남은 약속드리지요.
+**SEIDEL:** Dann verspreche ich Ihnen ein Treffen, ganz ohne Verpflichtung.
+> 그럼 의무 없는 만남을 약속드리지요.
 
 **HANNA:** Das ist großzügig. Kann ich mich darauf verlassen, dass es zustande kommt?
 > 후하시네요. 그 만남이 성사될 거라고 믿어도 될까요?
@@ -627,8 +606,8 @@
 **YUSUF:** Hanna, du bist raus, ich sehe dich. Geh links Richtung Bahnhof und dreh dich nicht um.
 > 한나, 나왔네, 보여. 왼쪽 역 방향으로 가고 돌아보지 마.
 
-**HANNA:** Ach so? Wo genau?
-> 그래? 정확히 어디?
+**HANNA:** Warum? Was ist los?
+> 왜? 무슨 일이야?
 
 **YUSUF:** Hinter dem Kiosk steht ein Mann, den ich nicht kenne.
 > 가판대 뒤에 모르는 남자가 서 있어.
@@ -636,8 +615,8 @@
 **HANNA:** Ich sehe ihn im Schaufenster. Er hält eine Zeitung und liest nicht darin. Ich gehe erst mal ganz normal bis zur Ampel.
 > 쇼윈도에 비쳐서 보여. 신문을 들고 있는데 읽지는 않네. 일단 신호등까지 평소처럼 걸어갈게.
 
-**YUSUF:** Und wenn er hinterherkommt, steigen wir in die Straßenbahn und machen einen Umweg.
-> 따라오면 트램을 타고 돌아가자.
+**YUSUF:** Und wenn er hinterherkommt, steigst du in die Straßenbahn und machst einen Umweg.
+> 따라오면 트램을 타고 돌아가.
 
 **HANNA:** Er bleibt stehen. Gut. Wahrscheinlich wartet er auf seine Frau. Trotzdem fahre ich nicht direkt zu euch.
 > 서 있기만 하네. 좋아. 아마 아내를 기다리는 남자겠지. 그래도 곧바로 두 분께 가진 않을게요.
@@ -660,7 +639,7 @@
 **YUSUF:** Kennzeichen aus Brandenburg, ich lasse es prüfen. Vielleicht Zufall, vielleicht nicht.
 > 브란덴부르크 번호판이야, 조회해 볼게. 우연일 수도, 아닐 수도 있어.
 
-**HANNA:** Dann notieren wir es als offene Beobachtung. Ich will nicht in jeden Schatten ein Gespenst legen, aber ich will auch keinen übersehen.
+**HANNA:** Dann notieren wir es als offene Beobachtung. Ich will nicht in jedem Schatten ein Gespenst sehen, aber ich will auch keinen übersehen.
 > 그럼 미확인 관찰로 적어 두죠. 그림자마다 유령을 상상하고 싶진 않지만, 하나라도 놓치고 싶지도 않아요.
 
 **KONRAD:** Genau, so machen wir es.
@@ -716,8 +695,8 @@
 **YUSUF:** Nebenbei, Hanna: Du bist ihm sympathisch. Das ist ein Kompliment und eine Warnung zugleich.
 > 참고로 한나, 넌 그에게 호감을 샀어. 칭찬이면서 경고야.
 
-**HANNA:** Na ja, das weiß ich.
-> 알아, 그건 나도 알아.
+**HANNA:** Ja, das habe ich gemerkt.
+> 응, 나도 느꼈어.
 
 **YUSUF:** Männer wie Seidel verschenken Sympathie nur, wenn sie etwas dafür bekommen.
 > 자이델 같은 사람은 대가가 있을 때만 호감을 나눠 줘.
@@ -765,7 +744,7 @@
 > 아쉽지만 그렇죠.
 
 **HANNA:** Ich habe auch aufgepasst, dass ich nie zugesagt habe, einen Rahmenvertrag zu unterschreiben. Eine Absichtserklärung wäre unser Problem, nicht seins.
-> 저도 계약서에 기본 계약에 서명하겠다고는 한 번도 말하지 않으려고 신경 썼어요. 의향서는 그의 문제가 아니라 우리 문제가 될 테니까요.
+> 저도 기본 계약에 서명하겠다고는 한 번도 말하지 않도록 신경 썼어요. 의향서는 그의 문제가 아니라 우리 문제가 될 테니까요.
 
 **YUSUF:** Sehr professionell. Ich hätte nach zehn Minuten den halben Konzern gekauft. Nur damit er mir noch einen Kaffee nachschenkt.
 > 아주 프로답네. 나였으면 10분 만에 그룹 절반을 사 버렸을 거야. 커피 한 잔 더 따라 주기만 한다면.
@@ -776,7 +755,7 @@
 ## Szene 11 — Hannas Wohnung · 한나의 집, 밤
 
 **KONRAD:** Hanna, ich rufe nur kurz an. Bist du gut angekommen?
-> 한나, 잠깐만 전화했어. 잘 도착했니?
+> 한나, 잠깐만 전화했어. 잘 도착했어?
 
 **HANNA:** Ja, ich bin zu Hause, die Tür ist zu, der Tee kocht.
 > 네, 집에 도착했고 문도 잠갔고 차도 끓이고 있어요.
@@ -787,11 +766,11 @@
 **HANNA:** Ich habe die Wohnung zweimal kontrolliert, bevor ich das Licht angemacht habe. Alte Gewohnheit.
 > 불을 켜기 전에 집 안을 두 번 확인했어요. 오래된 습관이에요.
 
-**KONRAD:** Keine schlechte Gewohnheit. Du hast heute gut gespielt, aber vergiss nicht:
-> 나쁜 습관은 아니야. 오늘 연기 잘했어. 하지만 잊지 마.
+**KONRAD:** Keine schlechte Gewohnheit. Du hast heute gut gespielt, aber eines vergiss nicht.
+> 나쁜 습관은 아니야. 오늘 연기 잘했어. 하지만 한 가지는 잊지 마.
 
-**HANNA:** Klar, ich weiß.
-> 알아요, 알고 있어요.
+**HANNA:** Ja, ich höre.
+> 네, 듣고 있어요.
 
 **KONRAD:** Wir tragen eine Legende, kein neues Leben. Sie ist ein Mantel, den man wieder auszieht.
 > 우리가 입는 건 새 삶이 아니라 위장 신분이야. 다시 벗는 외투지.

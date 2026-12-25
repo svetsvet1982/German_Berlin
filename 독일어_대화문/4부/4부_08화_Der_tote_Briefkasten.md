@@ -16,7 +16,7 @@
 - **HÄNDLERIN** — 시장 노점 상인.
 - **KASSIERERIN** — 우유 바 계산대 직원.
 
-## Szene 1 — Hotelzimmer 412, Vormittag · 호텔 412호, 오전
+## Szene 1 — Hotel, Frühstücksraum, Vormittag · 호텔 조식당, 오전
 
 **HANNA:** Hallo Yusuf, schön, dass du anrufst.
 > 안녕 유수프, 전화해 줘서 반가워.
@@ -24,8 +24,8 @@
 **YUSUF:** Na, wie war deine Nacht? Hast du gut geschlafen?
 > 그래, 밤은 어땠어? 잘 잤어?
 
-**HANNA:** Ja, ganz gut. Ich sitze gerade noch auf dem Bett.
-> 응, 꽤 잘 잤어. 지금도 침대에 앉아 있어.
+**HANNA:** Ja, ganz gut. Ich sitze gerade im Frühstücksraum, ganz hinten.
+> 응, 꽤 잘 잤어. 지금은 조식당 맨 뒷자리에 앉아 있어.
 
 **YUSUF:** Also, was hast du heute vor?
 > 그래서 오늘은 뭐 할 거야?
@@ -63,8 +63,8 @@
 **HANNA:** Also kein genervter Hotelangestellter.
 > 그러니까 짜증 난 호텔 직원은 아니네.
 
-**YUSUF:** Eben nicht. Billig, aber professionell eingebaut.
-> 그러니까. 싸구려지만 설치는 전문가 솜씨야.
+**YUSUF:** Nein. Billig, aber professionell eingebaut.
+> 아니야. 싸구려지만 설치는 전문가 솜씨야.
 
 **HANNA:** Und wohin sendet es?
 > 그럼 어디로 송신해?
@@ -91,7 +91,7 @@
 > 좋아. 그런데 콘라트는 벌써 너한테 연락했어?
 
 **HANNA:** Nein, ich habe nur kurz geschrieben. Hat er denn angerufen?
-> 아니, 짧게 써 보냈을 뿐이야. 그럼 걔가 전화했어?
+> 아니, 짧게 써 보냈을 뿐이야. 그럼 콘라트가 전화했어?
 
 **YUSUF:** Heute früh, ja. Du sollst dich melden, egal wie spät.
 > 오늘 아침에 했어. 몇 시든 연락하래.
@@ -119,8 +119,8 @@
 **HANNA:** Alles klar. Warum denn?
 > 알았어. 그런데 왜?
 
-**WRONA:** Hier kennt fast jeder jeden. Wer nicht weggeht, ist ein Fremder.
-> 여기선 거의 다 서로 알아. 안 떠나는 사람이 낯선 사람이야.
+**WRONA:** Hier kennt fast jeder jeden. Wer uns zuhört, ist ein Fremder.
+> 여기선 거의 다 서로 알아. 우리 얘기를 듣는 사람은 낯선 사람이야.
 
 **HANNA:** Verstanden. Ich brauche ohnehin Obst. Wo gibt es die besten Äpfel?
 > 알겠어. 어차피 과일이 필요했어. 사과는 어디가 제일 좋아?
@@ -159,10 +159,10 @@
 > 그럼요. 합쳐서 18즈워티 50그로시예요.
 
 **WRONA:** Guter Preis. Frag sie doch mal nach Quark.
-> 좋은 가격이야. 퀴르크도 한번 물어봐.
+> 좋은 가격이야. 쿼크도 한번 물어봐.
 
 **HANNA:** Haben Sie auch frischen Quark? Ich nähme gern ein Päckchen.
-> 신선한 퀴르크도 있나요? 한 팩 가져가고 싶어요.
+> 신선한 쿼크도 있나요? 한 팩 가져가고 싶어요.
 
 **HÄNDLERIN:** Von heute früh, noch ganz weich. Vier Złoty das Päckchen.
 > 오늘 아침 거라 아직 아주 부드러워요. 한 팩에 4즈워티예요.
@@ -182,7 +182,7 @@
 **WRONA:** Also, jetzt können wir reden. Sie versteht nur Touristendeutsch. Hast du den Umschlag gelesen?
 > 자, 이제 얘기해도 돼. 관광객용 독일어밖에 못 알아들어. 봉투는 읽었어?
 
-**HANNA:** Zweimal, im Bad. Danach habe ich es verbrannt, wie verlangt.
+**HANNA:** Zweimal, im Bad. Danach habe ich ihn verbrannt, wie verlangt.
 > 두 번, 욕실에서. 그다음에 요구한 대로 태웠어.
 
 **WRONA:** Und? Kannst du den Inhalt auswendig?
@@ -307,8 +307,8 @@
 **YUSUF:** Schon passiert. Die Seiten liegen als PDF im Ordner, mit Datum und Uhrzeit.
 > 이미 했어. 쪽들은 PDF로 폴더에 있고 날짜와 시각도 적어 뒀어.
 
-**HANNA:** Gut. Schreib bitte auch die genaue Adresse jeder Seite dazu.
-> 좋아. 각 페이지의 정확한 주소도 같이 적어 줘.
+**HANNA:** Gut. Schreib bitte auch die genaue URL jeder Seite dazu.
+> 좋아. 각 페이지의 정확한 URL도 같이 적어 줘.
 
 **YUSUF:** Mache ich schon, mit Hash und Protokoll. Darf ich Judith sagen, dass wir die Stiftung jetzt aus öffentlichen Quellen belegen können?
 > 이미 하고 있어, 해시값과 기록까지. 이제 재단을 공개 출처로 입증할 수 있다고 유디트에게 말해도 될까?
@@ -316,7 +316,7 @@
 **HANNA:** Ja, bitte, sag ihr Bescheid. Ich bekomme später noch Dokumente, über die ich noch nicht sprechen kann.
 > 응, 알려 줘. 나중에 문서도 더 받는데 아직 말할 수는 없어.
 
-**YUSUF:** Verstanden, ich frage nicht weiter. Übrigens hat die Treuhand-GmbH dieselbe Nummer wie eine Kanzlei in Berlin-Mitte.
+**YUSUF:** Verstanden, ich frage nicht weiter. Übrigens hat die Treuhand-GmbH dieselbe Telefonnummer wie eine Kanzlei in Berlin-Mitte.
 > 알겠어, 더 안 물을게. 그건 그렇고 신탁 유한회사가 베를린 미테의 어느 법률사무소와 같은 번호를 써.
 
 **HANNA:** Aha. Und weiter?
@@ -328,8 +328,8 @@
 **HANNA:** Das wäre ein weiterer Mosaikstein. Speichere erst alles sauber ab.
 > 또 하나의 모자이크 조각이 되겠네. 일단 전부 깔끔하게 저장해 줘.
 
-**YUSUF:** Klar. Und bring mal einen Kaffee mit.
-> 알았어. 그리고 커피도 한 잔 가져와.
+**YUSUF:** Klar. Und trink einen Kaffee auf mich.
+> 알았어. 그리고 내 몫으로 커피도 한 잔 마셔.
 
 ## Szene 4 — Milchbar «Pod Kopułą» · 우유 바, 점심
 
@@ -351,8 +351,8 @@
 **KASSIERERIN:** Eine säuerliche Roggensuppe mit Wurst und Ei. Gar nicht scharf.
 > 소시지와 계란이 든 새콤한 호밀 수프예요. 전혀 안 매워요.
 
-**HANNA:** Ach so, und die Pierogi?
-> 아, 그럼 피에로기는요?
+**HANNA:** Gut. Und die Pierogi?
+> 그렇군요. 피에로기는요?
 
 **KASSIERERIN:** Die Pierogi sind auch sehr mild, da kann nichts passieren.
 > 피에로기도 아주 순해서 문제없어요.
@@ -395,7 +395,7 @@
 **WRONA:** Wir haben noch drei Stunden. Ich schlage vor, wir gehen den Ablauf noch einmal durch.
 > 세 시간 남았어. 절차를 한 번 더 점검하자.
 
-**HANNA:** Einverstanden. Schritt eins: Ich fahre mit der Straßenbahn und steige zweimal um, ob mir jemand folgt.
+**HANNA:** Einverstanden. Schritt eins: Ich fahre mit der Straßenbahn und steige zweimal um, um zu sehen, ob mir jemand folgt.
 > 동의해. 첫 단계, 트램을 타고 두 번 갈아타면서 누가 따라오는지 봐.
 
 **WRONA:** Gut. Schritt zwei: Du prüfst das Signal, ohne zu zögern.
@@ -632,8 +632,8 @@
 **WRONA:** Gut gemacht! War es der Hohlraum?
 > 잘했어! 그 빈 공간이었어?
 
-**HANNA:** Der Hohlraum im Sockel war es also. Der Stein liegt wieder an seinem Platz.
-> 받침 속 빈 공간이 맞았네. 돌은 제자리에 되돌려 놨어.
+**HANNA:** Ja, der Hohlraum im Sockel. Der Stein liegt wieder an seinem Platz.
+> 응, 받침 속 빈 공간이었어. 돌은 제자리에 되돌려 놨어.
 
 **WRONA:** Jetzt das Band entfernen, dann weg. Geh in die andere Richtung zur Hauptstraße.
 > 이제 테이프를 떼고 떠나. 반대 방향으로 큰길까지 가.
@@ -647,11 +647,11 @@
 **HANNA:** Da kommt ein Hundebesitzer, aber nicht die Frau, sondern ein Mann mit Dackel.
 > 개 주인이 오는데 그 여자가 아니라 닥스훈트 데린 남자야.
 
-**WRONA:** Den kenne ich, der kommt seit Jahren. Du bist gut draußen. Also hast du den Briefkasten geleert?
-> 그 사람 알아, 몇 년째 와. 잘 빠져나왔어. 그러니까 우편함은 회수했지?
+**WRONA:** Den kenne ich, der kommt seit Jahren. Du bist gut draußen. Hast du auch nichts liegen lassen?
+> 그 사람 알아, 몇 년째 와. 잘 빠져나왔어. 빠뜨린 건 없지?
 
-**HANNA:** Ja, und alles liegt wieder an seinem Platz. Die Straßenbahn kommt gleich. Steig bitte in den nächsten Wagen.
-> 응, 전부 제자리에 돌려놨어. 트램이 곧 와. 제발 다음 칸에 타.
+**HANNA:** Nein, alles liegt wieder an seinem Platz. Die Straßenbahn kommt gleich. Steig bitte in den nächsten Wagen.
+> 응, 전부 제자리에 돌려놨어. 트램이 곧 와. 다음 칸에 타 줘.
 
 **WRONA:** Klar, damit uns niemand zusammen sieht. Wir lesen bei mir in der Küche, dort gibt es auch Tee.
 > 알았어, 같이 보이지 않게. 우리 집 부엌에서 읽자, 차도 있어.
@@ -694,8 +694,8 @@
 **HANNA:** Möglich. Fast überall steht «Herkunft ungeklärt».
 > 그럴 수 있어. 거의 다 «출처 불명»이라고 적혀 있어.
 
-**WRONA:** Dann bleibt die Frage, ob unser Bild darin vorkommt. Blättere doch mal zu siebenundachtzig. Da hat Zielinski einen Zettel eingelegt.
-> 그럼 우리 그림이 거기 나오는지가 문제야. 87년 쪽으로 넘겨 봐. 지엘린스키가 쪽지를 끼워 놨어.
+**WRONA:** Dann bleibt die Frage, ob unser Bild darin vorkommt. Blättere doch mal zum Jahr siebenundachtzig. Da hat Zielinski einen Zettel eingelegt.
+> 그럼 우리 그림이 거기 나오는지가 문제야. 87년 항목으로 넘겨 봐. 지엘린스키가 쪽지를 끼워 놨어.
 
 **HANNA:** Hier ist es! Nummer einundvierzig: «Wessely, Hof, blau, Öl, achtundsechzig mal zweiundachtzig, Herkunft ungeklärt».
 > 여기 있어! 41번: «베셀리, 안뜰, 파랑, 유채, 68×82, 출처 불명».
@@ -728,7 +728,7 @@
 > 그럼 원본은?
 
 **HANNA:** Das Original verwahrst du. Bei dir ist es am besten geschützt.
-> 원본은 네가 보관해. 네 쪽이 가장 안전해.
+> 원본은 네가 보관해. 네가 가지고 있는 게 가장 안전해.
 
 **WRONA:** Einverstanden. Ich schreibe ein Übergabeprotokoll, und wir unterschreiben es zusammen. Aber trink erst mal einen Schluck Tee.
 > 동의해. 인계 조서를 쓰고 같이 서명하자. 하지만 먼저 차 한 모금 마셔.
@@ -736,14 +736,14 @@
 **HANNA:** Jemand weiß bestimmt, dass ich es habe. Mit dem Namen Tessmer wird es unruhig.
 > 누군가 내가 그걸 가진 걸 분명 알아. 테스머 이름이 나가면 시끄러워질 거야.
 
-**WRONA:** Der Safe in meinem Büro hat einen Zahlencode und eine Kamera. Eine beglaubigte Abschrift geht an Frau Maier, also zwei Kopien.
-> 내 사무실 금고에는 숫자 암호와 카메라가 있어. 인증 필사본은 마이어 씨에게 가니까 두 부가 되고.
+**WRONA:** Der Safe in meinem Büro hat einen Zahlencode und eine Kamera. Eine beglaubigte Abschrift geht an Frau Maier, dann gibt es zwei Fassungen.
+> 내 사무실 금고에는 숫자 암호와 카메라가 있어. 인증 필사본은 마이어 씨에게 가고, 그러면 두 부가 있게 돼.
 
 **HANNA:** Das beruhigt mich. Ich bin heute mehr Straßenbahn gefahren als je zuvor.
 > 안심되네. 오늘 평생 처음 이만큼 트램을 탔어.
 
 **WRONA:** Das war nötig, und es hat sich gelohnt. Möchtest du ein Brot mit Quark? Der Käse vom Markt ist ja noch da.
-> 필요한 일이었고 보람 있었어. 퀴르크 바른 빵 먹을래? 시장 치즈도 아직 있잖아.
+> 필요한 일이었고 보람 있었어. 쿼크 바른 빵 먹을래? 시장 치즈도 아직 있잖아.
 
 ## Szene 10 — Straße vor Wronas Haus, Abend · 브로나의 집 앞 거리, 저녁
 
@@ -775,7 +775,7 @@
 > 더 있어. 갈색 코트 남자가 트램 카메라에 찍힌 것 같아. 정지 화면을 보낼게.
 
 **HANNA:** Wirklich? Moment, hier an der Ecke steht jemand, nicht weit vom Hauseingang.
-> 정말? 잠깐, 여기 모퉁이 입구에서 멀지 않은 곳에 누가 서 있어.
+> 정말? 잠깐, 여기 모퉁이에 누가 서 있어, 현관에서 멀지 않아.
 
 **YUSUF:** Wo denn genau?
 > 정확히 어디?
@@ -789,11 +789,11 @@
 **HANNA:** Sondern?
 > 그럼?
 
-**YUSUF:** Lass dich von Wrona nach oben bringen und ruf mich vom Treppenhaus an.
-> 브로나에게 위층으로 데려가 달라고 하고 계단에서 전화해.
+**YUSUF:** Lass dich von Wrona nach oben bringen und bleib im Treppenhaus am Apparat.
+> 브로나에게 위층으로 데려가 달라고 하고 계단에서 통화를 이어 가.
 
 **HANNA:** Ich bin bei ihr im Treppenhaus. Bis jetzt habe ich nur gedacht, dass mich jemand beobachtet.
-> 그녀 집 계단참이야. 지금까지는 누가 날 지켜본다고 생각만 했어.
+> 브로나 집 계단참이야. 지금까지는 누가 날 지켜본다고 생각만 했어.
 
 **YUSUF:** Und jetzt?
 > 그럼 지금은?
@@ -848,7 +848,7 @@
 3. Gleich da vorn, komm mal mit.
    > 바로 저기 앞이야, 따라와 봐.
 4. Haben Sie auch frischen Quark?
-   > 신선한 퀴르크도 있나요?
+   > 신선한 쿼크도 있나요?
 5. Wir müssen die Beweiskette sichern.
    > 증거 사슬을 확보해야 해.
 6. Wir treffen uns im Café wie geplant.

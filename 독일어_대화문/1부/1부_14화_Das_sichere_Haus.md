@@ -22,7 +22,7 @@
 **YUSUF:** Hanna, hörst du mich?
 > 한나, 들려?
 
-**HANNA:** Laut und klar. Wo steht er?
+**HANNA:** Laut und klar. Wo steht der Wagen?
 > 아주 또렷해. 차는 어디 있어?
 
 **YUSUF:** Der graue Wagen steht ja noch vor dem Haus. Kennzeichen B-QX 3306.
@@ -31,7 +31,7 @@
 **HANNA:** Wie viele Leute sitzen drin?
 > 안에 몇 명 타고 있어?
 
-**YUSUF:** Zwei. Die eine isst halt Sonnenblumenkerne, die andere schaut aufs Telefon.
+**YUSUF:** Zwei. Die eine isst Sonnenblumenkerne, die andere schaut aufs Telefon.
 > 두 명이야. 한 명은 해바라기씨를 먹고, 다른 한 명은 전화기를 보고 있어.
 
 **HANNA:** Gut. Dann gehe ich nicht durch die Vordertür, sondern durch den Hinterhof.
@@ -53,10 +53,10 @@
 > 자리를 만들어야 하니까. 차 안이 이미 꽉 찼잖아.
 
 **HANNA:** Herr Wendt, hier ist Becker. Öffnen Sie mal leise, und machen Sie kein Licht an.
-> Wendt 씨, Becker입니다. 조용히 열어 주시고 불은 켜지 마세요.
+> 벤트 씨, 베커입니다. 조용히 열어 주시고 불은 켜지 마세요.
 
 **TOBIAS:** Frau Becker? Sie schreiben doch nur.
-> Becker 씨? 문자만 하시잖아요.
+> 베커 씨? 문자만 하시잖아요.
 
 **TOBIAS:** Entschuldigung, ich bin ganz durcheinander. Ich habe mich seit zwei Tagen kaum aus der Wohnung getraut.
 > 죄송해요, 제가 정신이 없어서요. 이틀째 집 밖에 거의 못 나갔어요.
@@ -71,13 +71,13 @@
 > 좋아요. 꼭 필요한 것만요. 약, 신분증, 갈아입을 옷, 충전 케이블이요. 사진도 보관소 서류도 안 돼요.
 
 **TOBIAS:** Aber was ist denn mit Kafka? Mein Kater. Ich kann ihn nicht allein lassen.
-> 그런데 Kafka는요? 제 고양이예요. 혼자 둘 수 없어요.
+> 그런데 카프카는요? 제 고양이예요. 혼자 둘 수 없어요.
 
 **HANNA:** Gibt es denn jemanden im Haus, dem Sie vertrauen und der nicht viel fragt?
 > 이 건물에 믿을 만하고 질문을 많이 하지 않는 사람이 있나요?
 
 **TOBIAS:** Na, Frau Yıldız von unten. Sie hat einen Schlüssel.
-> 아래층의 Yıldız 씨요. 열쇠가 있어요.
+> 아래층의 일드즈 씨요. 열쇠가 있어요.
 
 **TOBIAS:** Sie füttert ihn manchmal.
 > 가끔 밥을 줘요.
@@ -101,7 +101,7 @@
 > 그래요. 주소도 번호도 적지 마세요.
 
 **TOBIAS:** Frau Yıldız fragt ohnehin nie nach.
-> Yıldız 씨는 원래 아무것도 안 물어요.
+> 일드즈 씨는 원래 아무것도 안 물어요.
 
 **HANNA:** Das ist ideal. Je weniger sie weiß, desto besser. Und jetzt bitte mal Ihr Handy.
 > 이상적이네요. 그분이 아는 게 적을수록 좋아요. 이제 휴대전화를 주세요.
@@ -109,7 +109,7 @@
 **TOBIAS:** Muss das sein? Da sind alle meine Kontakte drauf.
 > 꼭 그래야 하나요? 연락처가 다 들어 있는데요.
 
-**HANNA:** Es kommt halt in diese Schutzhülle. Sie blockiert das Signal.
+**HANNA:** Es kommt in diese Schutzhülle. Sie blockiert das Signal.
 > 이 보호 주머니에 넣을 거예요. 신호를 차단해 줘요.
 
 **TOBIAS:** Und wann bekomme ich es zurück?
@@ -121,9 +121,9 @@
 ## Szene 2 — Im Auto · 이동 중인 차 안, 같은 날 밤
 
 **HANNA:** Wir fahren nicht direkt, Herr Wendt.
-> 곧장 가지 않아요, Wendt 씨.
+> 곧장 가지 않아요, 벤트 씨.
 
-**HANNA:** Ich biege mehrmals ab und halte eben an Stellen, wo ein Verfolger auffallen müsste. Bitte wundern Sie sich nicht.
+**HANNA:** Ich biege mehrmals ab und halte an Stellen an, wo ein Verfolger auffallen müsste. Bitte wundern Sie sich nicht.
 > 여러 번 꺾고, 따라오는 차가 눈에 띌 만한 곳에서 멈출 거예요. 이상하게 여기지 마세요.
 
 **TOBIAS:** Das ist ja wie im Fernsehen. Ich dachte immer, das wird übertrieben.
@@ -136,13 +136,13 @@
 > 대부분은 기다리고, 꺾고, 또 꺾는 시간이에요.
 
 **YUSUF:** Hanna, hier Yusuf. Der Wagen steht übrigens noch vor dem Haus.
-> 한나, Yusuf야. 그 차는 아직 집 앞에 있어.
+> 한나, 유수프야. 그 차는 아직 집 앞에 있어.
 
 **HANNA:** Ist uns jemand gefolgt?
 > 누가 우릴 따라왔어?
 
 **YUSUF:** Nein, niemand. Aber auf der Frankfurter Allee war mal kurz ein dunkler Kombi im Bild.
-> 아니, 아무도. 그런데 프랑크푸르터 알레에서 잠깐 어두운 승합차가 보였어.
+> 아니, 아무도. 그런데 프랑크푸르터 알레에서 잠깐 어두운 색 왜건이 보였어.
 
 **HANNA:** Und was ist mit dem?
 > 그 차는 어때?
@@ -160,7 +160,7 @@
 > 알았어. 계속 지켜볼게.
 
 **TOBIAS:** Frau Becker, darf ich etwas fragen?
-> Becker 씨, 하나 여쭤도 될까요?
+> 베커 씨, 하나 여쭤도 될까요?
 
 **HANNA:** Natürlich, fragen Sie.
 > 그럼요, 물어보세요.
@@ -195,13 +195,13 @@
 **TOBIAS:** Ich unterschreibe, sobald wir da sind.
 > 도착하면 서명할게요.
 
-**TOBIAS:** Hauptsache, ich muss halt nicht in dieses Haus zurück, solange der graue Wagen davorsteht.
+**TOBIAS:** Hauptsache, ich nicht in dieses Haus zurück, solange der graue Wagen davorsteht.
 > 회색 차가 서 있는 동안만 그 집에 돌아가지 않아도 되면 그걸로 충분해요.
 
 ## Szene 3 — Köpenick, das sichere Haus · 쾨페니크 안전가옥, 밤 10시
 
 **HANNA:** Hier ist es. Ein Zweifamilienhaus mit Garten, ganz unscheinbar, und genau das ist der Sinn.
-> 여기예요. 정원 딸린 2세대 주택이고, 아주 평범해 보이죠.
+> 여기예요. 정원 딸린 2세대 주택이고, 아주 평범해 보이죠. 그게 바로 핵심이에요.
 
 **TOBIAS:** Das sieht ja fast gemütlich aus. Ich hatte Gitter und Neonlicht erwartet.
 > 꽤 아늑해 보이네요. 창살과 형광등을 예상했는데요.
@@ -242,7 +242,7 @@
 **TOBIAS:** Verstanden. Und Regel zwei?
 > 알겠어요. 규칙 2는요?
 
-**HANNA:** Das Telefon. Sie benutzen halt nur das Diensttelefon im Flur, und nur, wenn ich dabei bin.
+**HANNA:** Das Telefon. Sie benutzen nur das Diensttelefon im Flur, und nur, wenn ich dabei bin.
 > 전화예요. 복도의 업무용 전화만 쓰고, 그것도 제가 있을 때만이에요.
 
 **HANNA:** Also: kein privates Handy, keine Nachrichten, kein Internet, keine Fotos.
@@ -285,7 +285,7 @@
 > 그럼 우리가 구워요.
 
 **HANNA:** Regel vier: die Besucher. Außer mir, Yusuf Demir und Konrad Weiß kommt niemand herein.
-> 규칙 4, 방문객. 저와 Yusuf Demir, Konrad Weiß 말고는 아무도 못 들어와요.
+> 규칙 4, 방문객. 저와 유수프 데미르, 콘라트 바이스 말고는 아무도 못 들어와요.
 
 **HANNA:** Wenn es klingelt und Sie nicht wissen, wer es ist, öffnen Sie also nicht.
 > 초인종이 울리는데 누군지 모르면 열지 마세요.
@@ -306,7 +306,7 @@
 > 그리고 누가 물으면 제 이름을 뭐라고 하죠?
 
 **HANNA:** Hier sind Sie also Herr Weber, Untermieter. Sie erholen sich von einer Rückenoperation.
-> 여기서는 Weber 씨, 세입자고 허리 수술 후 요양 중이에요.
+> 여기서는 베버 씨, 세입자고 허리 수술 후 요양 중이에요.
 
 **HANNA:** Und ich bin eben Ihre Nichte. Üben Sie das im Kopf, bis es sich wie die Wahrheit anfühlt.
 > 저는 조카고요. 사실처럼 느껴질 때까지 머릿속으로 연습해 두세요.
@@ -323,10 +323,10 @@
 ## Szene 4 — Treppenhaus und Küche · 계단과 부엌, 화요일 아침 7시 50분
 
 **HANNA:** Guten Morgen, Herr Weber. Haben Sie halbwegs geschlafen?
-> 좋은 아침이에요, Weber 씨. 그럭저럭 주무셨어요?
+> 좋은 아침이에요, 베버 씨. 그럭저럭 주무셨어요?
 
-**TOBIAS:** Es geht, danke, Nichte. Das ist schon alles im Rahmen, glaube ich.
-> 그럭저럭요, 고마워요, 조카. 괜찮은 수준인 것 같아요.
+**TOBIAS:** Es geht, danke, Nichte.
+> 그럭저럭요, 고마워요, 조카.
 
 **TOBIAS:** Ich habe geschlafen wie ein Stein, der vom Berg gerollt ist. Jedes Geräusch hat mich geweckt.
 > 산에서 굴러 내려온 돌처럼 잤어요. 소리 하나하나에 깼고요.
@@ -334,23 +334,23 @@
 **HANNA:** Das gibt sich ja in der zweiten Nacht. Ich habe Brötchen geholt, mit Mohn und mit Sesam.
 > 둘째 밤이면 나아져요. 롤빵 사 왔어요, 양귀비씨 것과 참깨 것으로요.
 
-**TOBIAS:** Gern. Mein Kater fehlt mir auch. Er schläft sonst immer auf meinen Füßen.
-> 그럼요. 고양이도 보고 싶어요. 평소엔 늘 제 발 위에서 자거든요.
+**TOBIAS:** Gern. Nur mein Kater fehlt mir. Er schläft sonst immer auf meinen Füßen.
+> 그럼요. 고양이만 보고 싶어요. 평소엔 늘 제 발 위에서 자거든요.
 
 **HANNA:** Frau Yıldız füttert ihn doch. Er hat es bestimmt gut, besser als wir beide.
-> Yıldız 씨가 먹이를 주잖아요. 분명 잘 지낼 거예요. 아마 우리 둘보다 더요.
+> 일드즈 씨가 먹이를 주잖아요. 분명 잘 지낼 거예요. 아마 우리 둘보다 더요.
 
-**NACHBARIN:** Guten Morgen! Entschuldigen Sie die Störung, ich wohne eben oben. Pietsch, mein Name.
-> 안녕하세요! 방해해서 죄송해요, 위층에 사는 Pietsch예요.
+**NACHBARIN:** Guten Morgen! Entschuldigen Sie die Störung, ich wohne oben. Pietsch, mein Name.
+> 안녕하세요! 방해해서 죄송해요, 위층에 사는 피치예요.
 
 **HANNA:** Guten Morgen, Frau Pietsch. Was gibt's?
-> 안녕하세요, Pietsch 씨. 무슨 일이세요?
+> 안녕하세요, 피치 씨. 무슨 일이세요?
 
 **NACHBARIN:** Ich wollte nur sagen, dass morgen die Biotonne geleert wird. Die Leute vor Ihnen haben sie immer zu spät rausgestellt.
 > 내일 음식물 쓰레기통을 비운다고 알려 드리려고요. 전에 살던 분들은 항상 너무 늦게 내놓았거든요.
 
 **HANNA:** Ach so, vielen Dank. Ich bin die Nichte von Herrn Weber. Er wohnt nach einer Rückenoperation ein paar Wochen hier.
-> 아, 감사해요. 저는 Weber 씨의 조카예요. 허리 수술 후에 몇 주 여기 지내세요.
+> 아, 감사해요. 저는 베버 씨의 조카예요. 허리 수술 후에 몇 주 여기 지내세요.
 
 **NACHBARIN:** Ach, der Arme. Ich hatte vor Jahren einen Bandscheibenvorfall. Das vergisst man nicht.
 > 아이고, 안됐네요. 저도 몇 년 전에 디스크가 터졌는데, 그건 못 잊어요.
@@ -359,7 +359,7 @@
 > 시장에서 뭐 좀 사다 드릴까요? 목요일마다 늘 가거든요.
 
 **HANNA:** Das ist sehr nett, aber wir kommen zurecht. Wissen Sie, wann hier der gelbe Sack abgeholt wird?
-> 정말 친절하세요, 그래도 저희는 괜찮아요. 노란 봉투는 언제 가져가는지 아세요?
+> 정말 친절하세요, 그래도 저희는 괜찮아요. 노란 수거 봉투는 언제 가져가는지 아세요?
 
 **NACHBARIN:** Alle zwei Wochen, immer donnerstags. Den Plan hängt die Hausverwaltung ja unten im Flur aus.
 > 2주마다 목요일이에요. 계획표는 관리사무소가 아래 복도에 붙여 놓아요.
@@ -368,10 +368,10 @@
 > 좋네요, 그럼 거기서 확인할게요.
 
 **NACHBARIN:** Dann will ich nicht länger stören. Gute Besserung, Herr Weber!
-> 그럼 더 방해 안 할게요. 쾌유를 빌어요, Weber 씨!
+> 그럼 더 방해 안 할게요. 쾌유를 빌어요, 베버 씨!
 
 **TOBIAS:** Danke, Frau Pietsch. Schönen Tag noch.
-> 감사해요, Pietsch 씨. 좋은 하루 보내세요.
+> 감사해요, 피치 씨. 좋은 하루 보내세요.
 
 **HANNA:** Gut gemacht. Nicht einmal rot geworden.
 > 잘하셨어요. 얼굴도 안 빨개지셨네요.
@@ -380,7 +380,7 @@
 > 정말요? 저는 가슴이 두근거렸는데요.
 
 **HANNA:** Wir tun jetzt so, als hätte es nur ein nettes Gespräch über Mülltonnen gegeben.
-> 이제 쓰레기통 이야기만 오간 훈훈한 대화였다고 여기는 거예요.
+> 이제 쓰레기통 얘기만 오간 평범한 대화였다고 생각하는 거예요.
 
 **HANNA:** Und genau das war es auch.
 > 실제로도 그랬고요.
@@ -391,7 +391,7 @@
 ## Szene 5 — Supermarkt am S-Bahnhof · S반 역 앞 슈퍼마켓, 화요일 오전 11시
 
 **YUSUF:** Ich habe Tobias' Einkaufsliste bekommen. Der Mann hat einen unspektakulären Geschmack.
-> Tobias의 장보기 목록을 받았는데, 취향이 정말 평범해.
+> 토비아스의 장보기 목록을 받았는데, 취향이 정말 평범해.
 
 **HANNA:** Was steht denn drauf?
 > 뭐라고 적혀 있어?
@@ -408,8 +408,8 @@
 **HANNA:** Und sagen, sie war im Angebot.
 > 그리고 할인 상품이었다고 하자.
 
-**YUSUF:** Genau. Hast du schon gehört, wie es im Zentralmagazin war? Ich war mit Ines da, als Zeuge.
-> 맞아. 중앙 서고에서 어땠는지 들었어? 내가 Ines랑 증인으로 갔었거든.
+**YUSUF:** Genau. Hast du schon gehört, wie es im Zentralmagazin war? Ich bin für dich bei Ines eingesprungen, als Zeuge.
+> 맞아. 중앙 서고에서 어땠는지 들었어? 내가 네 대신 이네스랑 증인으로 갔었거든.
 
 **HANNA:** Nein, erzähl mal.
 > 아니, 얘기해 봐.
@@ -424,7 +424,7 @@
 > 응, B6는 안 된대. 위에서 내려온 규정인가 봐. 그래서 새 약속은 수요일 10시야.
 
 **HANNA:** Und Ines hat das einfach hingenommen?
-> 그래서 Ines는 그냥 받아들였어?
+> 그래서 이네스는 그냥 받아들였어?
 
 **YUSUF:** Sie hat ja höflich gelächelt und das Formular neu ausgefüllt.
 > 정중하게 웃으면서 서식을 다시 작성했어.
@@ -471,10 +471,10 @@
 ## Szene 6 — Wohnzimmer des sicheren Hauses · 안전가옥 거실, 화요일 오후 3시
 
 **HANNA:** Herr Wendt, ich möchte jetzt ein erstes Gespräch mit Ihnen führen.
-> Wendt 씨, 이제 첫 대화를 하고 싶어요.
+> 벤트 씨, 이제 첫 대화를 하고 싶어요.
 
 **HANNA:** Das ist noch keine formelle Vernehmung. Die macht später Frau Maier von der Bundesanwaltschaft.
-> 아직 정식 신문은 아니에요. 그건 나중에 연방검찰의 Maier 씨가 해요.
+> 아직 정식 신문은 아니에요. 그건 나중에 연방검찰의 마이어 씨가 해요.
 
 **HANNA:** Darf ich das Gespräch aufnehmen?
 > 대화를 녹음해도 될까요?
@@ -482,7 +482,7 @@
 **TOBIAS:** Ja, in Ordnung. Muss ich dabei etwas Besonderes beachten?
 > 네, 괜찮아요. 제가 특별히 유의할 게 있나요?
 
-**HANNA:** Nur eins: Sagen Sie, was Sie selbst gesehen oder getan haben. Gehörtes sagen Sie dazu.
+**HANNA:** Nur eins: Sagen Sie, was Sie selbst gesehen oder getan haben. Was Sie nur gehört haben, sagen Sie dazu.
 > 하나만요. 직접 보거나 한 일만 말씀하세요. 들은 것은 그렇다고 덧붙이고요.
 
 **TOBIAS:** Und wenn ich etwas nicht weiß?
@@ -513,7 +513,7 @@
 > 그래서 뭘 하라는 거였죠?
 
 **TOBIAS:** Die Zugriffsprotokolle für einen bestimmten Zeitraum löschen, aus Datenschutzgründen. Für den Namen Reimer, Lukas Reimer.
-> 특정 기간의 열람 기록을 개인정보 보호 사유로 삭제하라는 거였어요. 이름은 Reimer, Lukas Reimer였고요.
+> 특정 기간의 열람 기록을 개인정보 보호 사유로 삭제하라는 거였어요. 이름은 라이머, 루카스 라이머였고요.
 
 **HANNA:** Und wer hatte das genehmigt? Normalerweise steht da eine Unterschrift.
 > 그리고 누가 승인했죠? 보통 서명이 있잖아요.
@@ -528,7 +528,7 @@
 > 물어보셨나요?
 
 **TOBIAS:** Bei meinem Vorgesetzten, Herrn Kranz. Er hat nur die Schultern gezuckt.
-> 상관인 Kranz 씨한테요. 그는 어깨만 으쓱했어요.
+> 상관인 크란츠 씨한테요. 그는 어깨만 으쓱했어요.
 
 **TOBIAS:** Er sagte: „Das kommt von oben, machen Sie es einfach." Und ich habe es gemacht.
 > "위에서 온 거니 그냥 하세요"라고 했고, 저는 그렇게 했어요.
@@ -549,7 +549,7 @@
 > 제 집 냉장고 뒤, 비닐 파일 안에요.
 
 **HANNA:** Das ist sehr wichtig, Herr Wendt. Wir müssen es sichern, aber nur mit Protokoll und Zeugen.
-> 아주 중요해요, Wendt 씨. 확보해야 하는데, 조서와 증인을 갖춰서만 가능해요.
+> 아주 중요해요, 벤트 씨. 확보해야 하는데, 조서와 증인을 갖춰서만 가능해요.
 
 **HANNA:** Nur dann zählt es als Beweis. Bitte sagen Sie sonst niemandem, dass es dort liegt.
 > 그래야 증거로 인정돼요. 그게 거기 있다는 건 다른 누구에게도 말하지 마세요.
@@ -575,13 +575,13 @@
 ## Szene 7 — Küche des sicheren Hauses · 안전가옥 부엌, 화요일 저녁 7시
 
 **KONRAD:** Guten Abend, Hanna. Herr Wendt.
-> 안녕, 한나. Wendt 씨.
+> 안녕, 한나. 벤트 씨.
 
 **KONRAD:** Ich habe Streuselkuchen mitgebracht, vom Bäcker bei uns um die Ecke. Der ist besser als jedes Verhör.
-> 우리 동네 빵집 슈트로이젤 케이크를 가져왔어요. 어떤 신문보다 낫죠.
+> 우리 동네 빵집 슈트로이젤 케이크를 가져왔어요. 어떤 심문보다 낫죠.
 
 **TOBIAS:** Herr Weiß, das ist wirklich freundlich. Ich dachte, jemand von so weit oben hat dafür keine Zeit.
-> Weiß 부장님, 정말 친절하시네요. 그렇게 높은 분은 이런 일에 시간이 없을 줄 알았어요.
+> 바이스 부장님, 정말 친절하시네요. 그렇게 높은 분은 이런 일에 시간이 없을 줄 알았어요.
 
 **KONRAD:** Wer so viel am Schreibtisch sitzt wie ich, nutzt eben jede Gelegenheit, etwas Menschliches zu tun.
 > 저처럼 책상에만 앉아 있는 사람은 사람다운 일을 할 기회를 놓치지 않아요.
@@ -590,13 +590,13 @@
 > 앉으세요. 한나, 너도. 피곤해 보여.
 
 **HANNA:** Danke, Konrad. Ich habe ja nur zwei Nächte lang wenig geschlafen. Das ist im Rahmen.
-> 고마워요, Konrad. 두 밤 동안 조금 잤을 뿐이에요. 그 정도는 괜찮아요.
+> 고마워요, 콘라트. 두 밤 동안 조금 잤을 뿐이에요. 그 정도는 괜찮아요.
 
 **KONRAD:** „Im Rahmen" habe ich in meiner Laufbahn zu oft gehört, kurz bevor jemand zusammengebrochen ist.
 > "괜찮은 수준"이라는 말은 누가 쓰러지기 직전에 너무 자주 들었어.
 
 **KONRAD:** Wir reden gleich darüber. Herr Wendt, wie geht es Ihnen denn hier im sicheren Haus?
-> 곧 그 얘기를 하자. Wendt 씨, 이 안전가옥에서 어떠세요?
+> 곧 그 얘기를 하자. 벤트 씨, 이 안전가옥에서 어떠세요?
 
 **TOBIAS:** Es ist ruhiger, als ich dachte. Aber nachts höre ich jedes Knacken.
 > 생각보다 조용해요. 그런데 밤이면 삐걱 소리가 다 들려요.
@@ -623,16 +623,16 @@
 > 3주 동안 카드 게임을 하고 축구 얘기로 다퉜죠. 제 평생 가장 평화로운 작전이었어요.
 
 **TOBIAS:** Dann spiele ich gern Rommé, wenn Frau Becker mitmacht.
-> 그럼 Becker 씨가 함께하면 저도 기꺼이 하겠어요.
+> 그럼 베커 씨가 함께하면 저도 기꺼이 하겠어요.
 
 **HANNA:** Ich spiele schlecht, aber laut. Konrad, kann ich dich kurz unter vier Augen sprechen? Im Flur.
-> 저는 못하지만 시끄럽게 해요. Konrad, 잠깐 둘이 얘기할 수 있을까요? 복도에서요.
+> 저는 못하지만 시끄럽게 해요. 콘라트, 잠깐 둘이 얘기할 수 있을까요? 복도에서요.
 
 **KONRAD:** Natürlich. Herr Wendt, lassen Sie sich den Kuchen ja nicht von Hanna wegessen.
-> 물론이지. Wendt 씨, 한나에게 케이크를 빼앗기지 마세요.
+> 물론이지. 벤트 씨, 한나에게 케이크를 빼앗기지 마세요.
 
 **HANNA:** Ich höre doch alles, Konrad, auch deine Bemerkungen über meinen Appetit.
-> 다 들려요, Konrad. 제 식욕에 대한 말씀도요.
+> 다 들려요, 콘라트. 제 식욕에 대한 말씀도요.
 
 **HANNA:** Aber der Kuchen ist wirklich gut.
 > 하지만 케이크는 정말 맛있네요.
@@ -641,16 +641,16 @@
 > 그럼 이번만 네가 이기게 해 주지. 자, 뭐가 신경 쓰이니?
 
 **HANNA:** Pohl wusste, dass Tobias krank ist.
-> Pohl은 Tobias가 아프다는 걸 알았어요.
+> 폴은 토비아스가 아프다는 걸 알았어요.
 
-**HANNA:** Wenn das jemand aus dem Archiv gesagt hat, wissen wir halt nicht, wie viel er noch über uns weiß.
+**HANNA:** Wenn das jemand aus dem Archiv gesagt hat, wissen wir nicht, wie viel er noch über uns weiß.
 > 보관소의 누가 말했다면, 우리에 대해 얼마나 더 아는지 알 수 없어요.
 
 **HANNA:** Ich möchte die Besuche und die Wache streng dokumentieren, damit nichts später gegen uns verwendet werden kann.
 > 나중에 우리에게 불리하게 쓰이지 않도록 방문과 경비를 엄격하게 기록하고 싶어요.
 
 **KONRAD:** Gut so. Führ ein Besucherbuch und trag jeden Wechsel ein. Judith hat ja sicher Ähnliches gesagt.
-> 좋아. 방문 기록부를 만들고 교대마다 적어. Judith도 틀림없이 비슷하게 말했을 거야.
+> 좋아. 방문 기록부를 만들고 교대마다 적어. 유디트도 틀림없이 비슷하게 말했을 거야.
 
 **HANNA:** Wörtlich sogar. Danke fürs Kommen.
 > 거의 그대로요. 와 줘서 고마워요.
@@ -709,7 +709,7 @@
 > 큰 액수지만 범죄는 아니에요.
 
 **HANNA:** Wenn Sie aussagen, kann Frau Maier prüfen, ob die Annahme des Geldes strafmildernd gewertet wird.
-> 진술하시면 Maier 씨가 돈을 받은 일이 형 감경 요소가 될 수 있는지 검토할 수 있어요.
+> 진술하시면 마이어 씨가 돈을 받은 일이 형 감경 요소가 될 수 있는지 검토할 수 있어요.
 
 **HANNA:** Und es gibt ja Schuldnerberatungen, die mit solchen Fällen umgehen können.
 > 이런 사례를 다루는 채무 상담 기관도 있어요.
@@ -747,25 +747,25 @@
 **HANNA:** Und denken Sie an das Signalwort, falls nachts etwas ist.
 > 그리고 밤에 무슨 일이 있으면 신호어를 기억하세요.
 
-## Szene 9 — Vor dem Haus, in Yusufs Wagen · 집 앞 Yusuf의 차 안, 화요일 밤 11시 반
+## Szene 9 — Vor dem Haus, in Yusufs Wagen · 집 앞 유수프의 차 안, 화요일 밤 11시 반
 
 **YUSUF:** Na, hier, ich habe uns Döner mitgebracht, mit scharfer Soße.
-> 여기, 도네르 가져왔어, 매운 소스로.
+> 여기, 되너 케밥 가져왔어, 매운 소스로.
 
 **YUSUF:** Eine Nachtwache ohne Döner ist nach meiner Dienstvorschrift ja ein Verstoß.
-> 내 근무 규정상 도네르 없는 야간 경비는 위반이야.
+> 내 근무 규정상 되너 케밥 없는 야간 경비는 위반이야.
 
 **HANNA:** Deine Dienstvorschrift lese ich gern mal. Was hast du zum Kennzeichen herausgefunden?
 > 네 근무 규정은 한번 읽어 보고 싶네. 번호판은 뭘 알아냈어?
 
-**YUSUF:** Der Wagen gehört eben einer Leasinggesellschaft in Leipzig. Die hat ihn an „Linde Consulting“ vermietet.
+**YUSUF:** Der Wagen gehört einer Leasinggesellschaft in Leipzig. Die hat ihn an „Linde Consulting“ vermietet.
 > 그 차는 라이프치히 리스 회사 소유고, 그쪽이 “린데 컨설팅”에 빌려줬어.
 
 **HANNA:** Und wo sitzt die Firma?
 > 그 회사는 어디 있어?
 
 **YUSUF:** In Dresden, in derselben Straße wie Falk Sicherheitsdienste, nur drei Hausnummern weiter.
-> 드레스덴이야. Falk 보안 서비스와 같은 거리고, 번지수만 세 개 차이야.
+> 드레스덴이야. 팔크 보안 서비스와 같은 거리고, 번지수만 세 개 차이야.
 
 **HANNA:** Das ist ein Zufall, den ich nicht liebe. Aber es ist ja keine Antwort, nur ein Hinweis.
 > 마음에 안 드는 우연이네. 하지만 답이 아니라 단서일 뿐이야.
@@ -777,10 +777,10 @@
 > 그래서 등록부 발췌를 시각과 함께 저장하고 해시값도 바로 적어 놨어.
 
 **YUSUF:** Judith wird mich lieben.
-> Judith가 나를 사랑하게 될 거야.
+> 유디트가 나를 사랑하게 될 거야.
 
 **HANNA:** Sie liebt nur Menschen, die ihre Fußnoten richtig setzen. Hat Ines sich gemeldet?
-> 그녀는 각주를 제대로 다는 사람만 사랑해. Ines한테서 연락 왔어?
+> 그녀는 각주를 제대로 다는 사람만 사랑해. 이네스한테서 연락 왔어?
 
 **YUSUF:** Ja, um halb elf. Sie hat die Genehmigung für Mittwoch zehn Uhr bekommen.
 > 응, 10시 반에. 수요일 10시로 허가가 났대.
@@ -789,7 +789,7 @@
 > 그때까지 한숨도 못 잘 거래. 너도 가냐고 묻더라.
 
 **HANNA:** Ich bleibe bei Tobias im sicheren Haus. Aber sie soll mich anrufen, sobald sie drin ist.
-> 나는 안전가옥에서 Tobias 곁에 남을게. 그래도 들어가는 대로 전화하라고 해.
+> 나는 안전가옥에서 토비아스 곁에 남을게. 그래도 들어가는 대로 전화하라고 해.
 
 **HANNA:** Du fährst morgen früh zu ihr?
 > 내일 아침에 네가 그녀한테 가 줄래?
@@ -807,7 +807,7 @@
 > 그나저나 나를 방문 기록부에 적었어? 나 지금 문 앞에 앉아 있잖아.
 
 **HANNA:** Gleich nach dem Döner.
-> 도네르 먹고 나서 바로 할게.
+> 되너 케밥 먹고 나서 바로 할게.
 
 ## Szene 10 — Küche des sicheren Hauses · 안전가옥 부엌, 수요일 오전 10시 40분
 
@@ -818,7 +818,7 @@
 > 2분밖에 없어, 곧 감독자가 돌아와.
 
 **HANNA:** Hast du etwas gefunden? Yusuf ist doch bei dir?
-> 뭔가 찾았어? Yusuf가 곁에 있지?
+> 뭔가 찾았어? 유수프가 곁에 있지?
 
 **INES:** Ja, er fotografiert gerade neben mir.
 > 응, 지금 내 옆에서 촬영하고 있어.
@@ -844,23 +844,23 @@
 **HANNA:** Warum denn nicht?
 > 왜 안 돼?
 
-**INES:** Es gibt eine Registriernummer, einen Decknamen und ja, eine Handschrift auf der Rückseite.
+**INES:** Es gibt eine Registriernummer, einen Decknamen und eine Handschrift auf der Rückseite.
 > 등록 번호와 가명이 있고 뒷면에 손글씨가 있어.
 
 **INES:** Ich möchte, dass du es mit eigenen Augen siehst, nicht über eine Leitung. Das sage ich dir nur unter vier Augen.
 > 회선을 거치지 말고 네 눈으로 직접 봤으면 해. 그건 마주 보고서만 말할 거야.
 
 **HANNA:** Ines, sag mir wenigstens, ob ich mich setzen muss.
-> Ines, 적어도 내가 앉아야 하는지는 말해 줘.
+> 이네스, 적어도 내가 앉아야 하는지는 말해 줘.
 
 **INES:** Ich glaube ja. Komm bitte in den Lesesaal, wenn du kannst.
 > 응, 그런 것 같아. 가능하면 열람실로 와.
 
 **INES:** Ich lasse die Karte nicht aus den Augen, und Yusuf bleibt bei mir.
-> 카드에서 눈을 떼지 않을게. Yusuf도 내 곁에 있고.
+> 카드에서 눈을 떼지 않을게. 유수프도 내 곁에 있고.
 
 **HANNA:** Gut, ich komme. Yusuf soll Konrad Bescheid sagen, damit jemand bei Tobias bleibt, bis ich zurück bin.
-> 갈게. Yusuf에게 Konrad에게 알려 달라고 해. 내가 돌아올 때까지 누가 Tobias 곁에 있도록.
+> 갈게. 유수프에게 콘라트에게 알려 달라고 해. 내가 돌아올 때까지 누가 토비아스 곁에 있도록.
 
 **INES:** Mach ich. Fahr vorsichtig, bitte, Hanna.
 > 그렇게 할게. 조심해서 운전해, 한나.
@@ -897,7 +897,7 @@
 
 | Frage (질문) | Antwort A | Antwort B | 한국어 (질문 / 대답) |
 |---|---|---|---|
-| Haben Sie halbwegs geschlafen? | Es geht, danke. Alles im Rahmen. | Es geht, danke. | 그럭저럭 주무셨어요? / 그럭저럭요, 고마워요. 괜찮은 수준이에요. |
+| Haben Sie halbwegs geschlafen? | Es geht, danke. Jedes Geräusch hat mich geweckt. | Es geht, danke. | 그럭저럭 주무셨어요? / 그럭저럭요, 고마워요. 소리 하나하나에 깼어요. |
 | Darf ich das Gespräch aufnehmen? | Ja, in Ordnung. | Ja, gern. | 대화를 녹음해도 될까요? / 네, 괜찮아요. |
 | Wie viel ist es denn? | Es sind fast vierzigtausend Euro. | Fast vierzigtausend Euro. | 얼마나 되나요? / 거의 4만 유로예요. |
 | Brauchen Sie eine Tüte, oder haben Sie eine mit? | Eine Papiertüte, bitte. | Geben Sie mir bitte eine Papiertüte. | 봉투 필요하세요, 아니면 가져오셨어요? / 종이봉투 하나 주세요. |

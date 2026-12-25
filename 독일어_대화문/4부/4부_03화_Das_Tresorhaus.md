@@ -40,7 +40,7 @@
 **YUSUF:** Und was stand da?
 > 그래서 뭐라고 쓰여 있었어?
 
-**HANNA:** Zeile einunddreißig. Nur der Name, halt ohne Anschrift.
+**HANNA:** Zeile einunddreißig. Nur der Name, ohne Anschrift.
 > 31번째 줄. 이름만 있고, 주소는 없었어.
 
 **YUSUF:** Also steht die Stiftung, die der Stadt das Bild geschenkt hat, auch auf der Liste des Kordon-Umfelds?
@@ -145,7 +145,7 @@
 > 그럼 이용 규정을 읽었다는 서명을 여기 해 주세요.
 
 **HANNA:** Gern. Muss ich mein Gepäck abgeben?
-> 네. 짐은 맡겨야 하나요?
+> 그러죠. 짐은 맡겨야 하나요?
 
 **EMPFANG:** Ja, Taschen und Jacken bitte in das Schließfach dort.
 > 네, 가방과 재킷은 저쪽 사물함에 넣어 주세요.
@@ -248,7 +248,7 @@
 **INES:** Ich bin eigentlich vorsichtig mit «bewusst». Aber die Wahrscheinlichkeit ist hoch.
 > '고의'라는 말은 사실 조심하지만 가능성은 높아.
 
-**INES:** Und jetzt kommt eben der Grund, warum ich dich eingeladen habe.
+**INES:** Und jetzt kommt der Grund, warum ich dich eingeladen habe.
 > 그리고 이제 내가 널 부른 바로 그 이유가 나와.
 
 **HANNA:** Na, da bin ich gespannt.
@@ -305,8 +305,8 @@
 **INES:** Und nein, das ist keine Bevorzugung. Ich habe den Eilantrag selbst begründet.
 > 그리고 특혜는 아니야. 긴급 신청 사유를 내가 직접 썼어.
 
-**HANNA:** Aus Gefälligkeit machst du Verwaltungsakte.
-> 넌 호의를 행정 처분으로 만들어.
+**HANNA:** Du machst aus einer Gefälligkeit einen Verwaltungsakt.
+> 넌 호의를 행정 처분으로 만드는구나.
 
 **INES:** Das ist mein Beruf. Jetzt komm, ich habe seit sieben Uhr nichts gegessen.
 > 그게 내 직업이야. 이제 가자, 일곱 시부터 아무것도 못 먹었어.
@@ -371,7 +371,7 @@
 > '근대 거장' 부문 로트 번호 112번에 «푸른 안뜰»이 실려 있어.
 
 **LENA:** Dazu steht im Katalog: «Aus dem Besitz einer europäischen Stiftung».
-> 카탈로그에 주석이 있어. '유럽 어느 재단 소장품'.
+> 카탈로그에는 이렇게 적혀 있어. '유럽 어느 재단 소장품'.
 
 **HANNA:** Das ist doch unser Bild! Verkauft?
 > 우리 그림이잖아! 팔렸어?
@@ -421,8 +421,8 @@
 **KANTINE:** Linsensuppe, Lasagne und eine Quarkspeise, bitte schön. Guten Appetit.
 > 렌즈콩 수프, 라자냐, 크바르 푸딩 나왔습니다. 맛있게 드세요.
 
-**HANNA:** Danke. Die Suppe riecht gut, aber ich denke dauernd an die Lücke.
-> 고마워요. 수프 냄새는 좋은데 계속 그 공백 생각이 나.
+**HANNA:** Danke. Das Essen riecht gut, aber ich denke dauernd an die Lücke.
+> 고마워요. 음식 냄새는 좋은데 계속 그 공백 생각이 나.
 
 **INES:** Dann iss erst, denk später. Die besten Funde kommen eben nach dem Essen.
 > 그럼 먼저 먹고 나중에 생각해. 최고의 발견은 늘 식사 후에 오거든.
@@ -480,8 +480,8 @@
 **HANNA:** Das reicht schon. Danke, Ines.
 > 그거면 충분해. 고마워, 이네스.
 
-**INES:** Ehrlich gesagt, ich habe sie gefunden, weil ich Lücken nicht ertrage.
-> 솔직히 말하면, 난 공백을 못 견뎌서 이걸 찾았어.
+**INES:** Ehrlich gesagt, ich habe diese Lücke nur gefunden, weil ich Lücken nicht ertrage.
+> 솔직히 말하면, 난 공백을 못 견뎌서 이 공백을 찾아냈어.
 
 **INES:** Aber noch weniger ertrage ich, dass sie bewusst gelassen wurde. Das riecht nach einem Insider.
 > 하지만 누군가 일부러 남겼다는 건 더 못 견뎌. 사정을 아는 사람의 냄새가 나.
@@ -554,7 +554,7 @@
 **YUSUF:** Voigt Beteiligungs UG, haftungsbeschränkt, Sitz Berlin-Mitte.
 > 포이크트 참여 유한회사(UG), 베를린 미테 소재야.
 
-**YUSUF:** Ärgerlich: Zwei weitere Firmen sind halt Gesellschafter dieser UG. Eine ist die Falk Strategie GmbH.
+**YUSUF:** Ärgerlich: Zwei weitere Firmen sind Gesellschafter dieser UG. Eine ist die Falk Strategie GmbH.
 > 짜증 나는 건, 이 UG의 사원으로 다른 회사 둘이 있다는 거야. 그중 하나가 팔크 전략 유한회사야.
 
 **HANNA:** Falk Strategie? Den Namen kenne ich doch!
@@ -587,8 +587,8 @@
 **HANNA:** Tatsache und Verdacht trennen wir, klar?
 > 사실과 의심은 구분하는 거야, 알지?
 
-**YUSUF:** Ich weiß, ich weiß. Deshalb habe ich ja noch die zweite Neuigkeit.
-> 알아, 알아. 그래서 두 번째 소식이 있는 거야.
+**YUSUF:** Ich weiß, ich weiß. Deshalb kommt ja noch der Rest der zweiten Neuigkeit.
+> 알아, 알아. 그래서 두 번째 소식이 아직 안 끝났어.
 
 ## Szene 7 — Flur vor dem Analyseraum · 분석실 앞 복도
 
@@ -655,16 +655,16 @@
 **PAUL:** Und du sagst mir Bescheid, wenn du jemanden aus dem Verein triffst.
 > 그리고 넌 협회 사람을 만나면 내게 알려 줘.
 
-**HANNA:** Abgemacht. Und wenn du mir die nächste Pointe stiehlst, zahlst du die Kaffeekasse.
-> 합의. 그리고 다음 반전을 네가 가로채면 커피값은 네가 내.
+**HANNA:** Abgemacht. Und wenn du mir die nächste Pointe stiehlst, zahlst du den Kaffee.
+> 합의. 그리고 다음 반전을 네가 가로채면 커피는 네가 사.
 
 **PAUL:** Eine Drohung mit Augenmaß, na ja. Bis heute Abend!
 > 절제된 협박이네, 뭐. 오늘 저녁에 봐!
 
 ## Szene 8 — Analyseraum, Bildschirme · 분석실, 화면 앞
 
-**YUSUF:** Also, die zweite Neuigkeit: ein Fund im Vergabeportal von Havelstadt.
-> 그럼 두 번째 소식은 하벨슈타트 조달 포털에서 찾은 거야.
+**YUSUF:** Also, der Rest der zweiten Neuigkeit: ein Fund im Vergabeportal von Havelstadt.
+> 그럼 두 번째 소식의 나머지야. 하벨슈타트 조달 포털에서 찾은 거야.
 
 **YUSUF:** Ich habe mal «Galerie», «Gutachten» und «Provenienz» kombiniert. Treffer: ein Zuschlag im Vergabeportal.
 > '미술관', '감정', '출처'를 한번 조합했어. 결과는 조달 포털의 낙찰 공고였어.
@@ -690,11 +690,11 @@
 **HANNA:** Wozu braucht die Galerie denn Sicherheitsberater?
 > 미술관이 안보 컨설턴트를 왜 필요로 하지?
 
-**YUSUF:** Vielleicht weiß jemand eben, dass hinter dem Bild mehr steckt als Farbe auf Leinwand.
+**YUSUF:** Vielleicht weiß jemand, dass hinter dem Bild mehr steckt als Farbe auf Leinwand.
 > 누군가 이 그림 뒤에 캔버스 위 물감 이상의 뭔가가 있다는 걸 아는 거겠지.
 
-**YUSUF:** Die Vergabeakte habe ich schon angefordert, nach dem Informationsfreiheitsgesetz.
-> 입찰 서류는 이미 정보공개법에 따라 요청해 뒀어.
+**YUSUF:** Die Vergabeakte will ich nach dem Informationsfreiheitsgesetz anfordern.
+> 입찰 서류는 정보공개법에 따라 요청하려고 해.
 
 **HANNA:** Gut. Aber nenn mich nicht als Antragstellerin.
 > 좋아. 하지만 나를 신청인으로 쓰지 마.
@@ -705,7 +705,7 @@
 **YUSUF:** Ich nehme Dr. Lindner, der darf das ja, er vertritt die Klägerin.
 > 린트너 박사로 할게, 원고를 대리하니까 그분은 해도 되지.
 
-**YUSUF:** Und er schickt dem Galeriedirektor bestimmt gern ein bisschen Papier.
+**YUSUF:** Und er schickt der Galeriedirektorin bestimmt gern ein bisschen Papier.
 > 그리고 관장에게 종이를 좀 보내는 걸 기뻐할 거야.
 
 **HANNA:** Schick mir außerdem die Liste aller Veröffentlichungen von Falk Strategie.
@@ -765,10 +765,10 @@
 > 실질적 소유자와 입증된 건 '입증됨' 칸에, 나머지는 '미해결'에 넣는 거야, 알지?
 
 **YUSUF:** Und Frau Beermann? Erfährt sie schon etwas?
-> 그럼 베어만 부인은? 벌써 뭔가 알려 줄 거야?
+> 그럼 베어만 씨는? 벌써 뭔가 알려 줄 거야?
 
 **HANNA:** Sie erfährt es zuerst, das habe ich Frau Beermann versprochen.
-> 그분이 가장 먼저 알게 될 거야, 베어만 부인께 약속했거든.
+> 그분이 가장 먼저 알게 될 거야, 베어만 씨께 약속했거든.
 
 **HANNA:** Aber erst, wenn Judith und Dr. Lindner sagen, dass es prozessual verwertbar ist, und wir sicher sind.
 > 하지만 유디트와 린트너 박사가 소송에서 활용 가능하다고 하고, 우리가 확신할 때만이야.
@@ -852,4 +852,4 @@
 | 17 | Ihren Ausweis bitte | 신분증 보여 주세요 |
 
 ## 화 끝 한 줄 (Cliffhanger)
-Der Gesellschafter einer früheren Stiftungsrat-Firma verkauft derselben Galerie, die das Bild festhält, eine «gutachterliche Beratung»: Falk Strategie GmbH.
+Eine Gesellschafterin der Firma eines früheren Stiftungsrats verkauft derselben Galerie, die das Bild festhält, eine «gutachterliche Beratung»: die Falk Strategie GmbH.

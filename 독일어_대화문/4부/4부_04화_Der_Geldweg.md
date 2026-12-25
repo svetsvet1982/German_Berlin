@@ -28,11 +28,8 @@
 **YUSUF:** Klar. Deshalb schulde ich dir einen Kaffee, und du schuldest mir noch zwei von letzter Woche.
 > 당연하지. 그래서 내가 너한테 커피 한 잔 빚졌고, 너는 지난주 것 두 잔을 나한테 빚졌어.
 
-**HANNA:** Die Kaffeekasse führst du genauer als die Bundesbank ihre Bücher.
-> 커피 장부를 연방은행이 장부 쓰는 것보다 더 정확하게 쓰네.
-
-**HANNA:** Na gut, ich zahle heute zweimal. Aber nur, wenn du mir sagst, was du gefunden hast.
-> 좋아, 오늘 두 번 낼게. 대신 뭘 찾았는지 말해 줘야 해.
+**HANNA:** Die Kaffeekasse führst du genauer als die Bundesbank ihre Bücher. Ich zahle heute zweimal, aber nur, wenn du mir sagst, was du gefunden hast.
+> 커피 장부를 연방은행이 장부 쓰는 것보다 더 정확하게 쓰네. 좋아, 오늘 두 번 낼게. 대신 뭘 찾았는지 말해 줘야 해.
 
 **YUSUF:** Abgemacht. Du erinnerst dich doch an die Stiftung Zwölf Linden?
 > 합의. «Zwölf Linden» 재단 기억하지?
@@ -41,7 +38,7 @@
 > 물론이지. 상업등기부에 있잖아.
 
 **YUSUF:** Eben nicht. Stiftungen stehen dort gar nicht, sondern bei der Stiftungsaufsicht.
-> 아니, 바로 그게 아니야. 재단은 거기 없고 재단감독청에 등록돼.
+> 아니, 없어. 재단은 거기 말고 재단감독청에 등록돼.
 
 **HANNA:** Ach so. Und was hast du von der Stiftungsaufsicht bekommen?
 > 아, 그렇구나. 재단감독청에서 뭘 받았어?
@@ -65,7 +62,7 @@
 > 정말? 얼마나 되는데?
 
 **YUSUF:** Inzwischen liegt sie im Millionenbereich, ja.
-> 해마다 늘어서 지금은 수백만 유로 단위야.
+> 지금은 수백만 유로 단위야.
 
 **HANNA:** «Sonstige Aufwendungen» in Millionenhöhe. Da legt doch jeder Prüfer den Stift hin.
 > 수백만 유로짜리 «기타 지출»이라니. 감사인이라면 펜을 내려놓을 일이지.
@@ -94,17 +91,14 @@
 **HANNA:** Dann sagt uns das Register ja vor allem, wer bereit ist, seinen Namen herzugeben.
 > 그럼 등기부는 누가 이름을 빌려줬는지를 알려 주는 셈이네.
 
-**YUSUF:** Schön gesagt, ja. Er heißt Dr. Hellwig, Anwalt in einer kleinen Kanzlei in Charlottenburg.
-> 멋진 표현이야. 이름은 헬비히 박사, 샤를로텐부르크의 작은 법률사무소 변호사.
-
-**YUSUF:** Dazu kommen ja neun Vorstandsposten.
-> 게다가 이사직이 아홉 개나 더 있어.
+**YUSUF:** Schön gesagt, ja. Er heißt Dr. Hellwig, Anwalt in einer kleinen Kanzlei in Charlottenburg. Dazu hat er noch neun weitere Vorstandsposten.
+> 멋진 표현이야. 이름은 헬비히 박사, 샤를로텐부르크의 작은 법률사무소 변호사. 게다가 이사직이 아홉 개 더 있어.
 
 **HANNA:** Neun Vorstandsposten bei einem Anwalt, der kaum Mandanten hat? Das riecht doch nach Strohmann.
 > 고객도 거의 없는 변호사가 이사직 아홉 개라고? 바지사장 냄새가 나는데.
 
 **YUSUF:** Genau. Ich notiere den Namen für Judith.
-> 그러니까. 유디트 줄 이름으로 적어 둘게.
+> 그러니까. 유디트에게 전할 이름으로 적어 둘게.
 
 **HANNA:** Gut. Ich muss mal kurz weg. Meine Monatskarte läuft ab, und die Bank liegt in Moabit. Bin gleich wieder da.
 > 좋아. 나 잠깐 다녀올게. 월 정기권이 곧 끝나고, 은행은 모아비트에 있어. 금방 올게.
@@ -151,12 +145,12 @@
 > 몇 명까지요?
 
 **BERATERIN:** Ja, ein Erwachsener und drei Kinder.
-> 네, 성인 한 명과 아이 세 명까지 무료예요.
+> 네, 성인 한 명과 아이 세 명까지요.
 
 **HANNA:** Dann muss ich am Samstag keine zweite Karte kaufen. Das spart jedes Mal ein paar Euro.
 > 그럼 토요일에 두 번째 표를 안 사도 되네요. 그때마다 몇 유로 아끼겠어요.
 
-**BERATERIN:** Genau. Nur bei einer Kontrolle zeigen Sie Ihren Fahrschein vor. Die Begleitperson braucht keinen eigenen.
+**BERATERIN:** Genau. Bei einer Kontrolle zeigen Sie nur Ihren Fahrschein vor. Die Begleitperson braucht keinen eigenen.
 > 맞아요. 검표할 때 본인 승차권만 보여 주시면 돼요. 동행인은 따로 필요 없고요.
 
 **HANNA:** Ach, praktisch. Meine Mutter fährt gern mit, wenn wir samstags auf den Markt gehen.
@@ -207,10 +201,10 @@
 **BERATERIN:** Kein Problem. Ich drucke Ihnen eine Zeitkarte für eine Woche aus, die verrechnen wir mit dem neuen Vertrag.
 > 문제없어요. 일주일짜리 임시권을 뽑아 드릴게요. 새 계약에 정산해 둘 거예요.
 
-**HANNA:** Wunderbar. Dann bin ich lückenlos versichert, sozusagen.
+**HANNA:** Wunderbar. Dann bin ich lückenlos abgedeckt, sozusagen.
 > 잘됐네요. 그럼 말하자면 빈틈없이 보장받는 거네요.
 
-## Szene 3 — Compliance-Raum, Bank · late Vormittag, 은행 컴플라이언스실
+## Szene 3 — Compliance-Raum, Bank · später Vormittag, 은행 컴플라이언스실
 
 **JUDITH:** Guten Tag, Herr Nolte. Ich bin Judith Maier vom Bundesjustizministerium, das ist Hanna Becker, meine Beraterin.
 > 안녕하세요, 놀테 씨. 연방 법무부의 유디트 마이어이고, 이쪽은 제 자문역 한나 베커입니다.
@@ -221,7 +215,7 @@
 **JUDITH:** Danke. Zur Klarstellung: Der Beschluss deckt nur die Kontobewegungen der letzten zehn Jahre ab, nicht den Schriftverkehr.
 > 감사합니다. 분명히 해 두면, 이 결정은 최근 십 년의 계좌 거래만 포함하고 서신은 포함하지 않아요.
 
-**NOLTE:** Ich sage Ihnen gleich noch etwas. Wir haben vor drei Jahren eine Verdachtsmeldung abgegeben.
+**NOLTE:** Eines noch: Wir haben vor drei Jahren eine Verdachtsmeldung abgegeben.
 > 하나 더 말씀드리죠. 저희는 삼 년 전에 의심거래 보고를 제출했습니다.
 
 **HANNA:** An die Zentralstelle für Finanztransaktionsuntersuchungen?
@@ -257,7 +251,7 @@
 **JUDITH:** Das ist das klassische Durchlaufmuster. Die Stiftung ist kein Empfänger, sondern ein Rohr.
 > 전형적인 통과 패턴이네요. 재단은 수취인이 아니라 관일 뿐이에요.
 
-**JUDITH:** Wohin gingen denn die Abflüsse?
+**HANNA:** Wohin gingen denn die Abflüsse?
 > 빠져나간 돈은 어디로 갔나요?
 
 **NOLTE:** Auf ein Treuhandkonto der Kanzlei Hellwig. Von dort weiter an mehrere Gesellschaften.
@@ -272,11 +266,8 @@
 **HANNA:** Können Sie mir mal sagen, wer die größten Empfänger waren? Nach Summe, nicht nach Anzahl.
 > 가장 큰 수취인이 어디인지 말씀해 주실 수 있나요? 건수 말고 금액 기준으로요.
 
-**NOLTE:** Moment, ich habe die Liste hier.
-> 잠깐만요, 목록이 여기 있어요.
-
-**NOLTE:** An erster Stelle steht die Falk Strategie GmbH, knapp vier Millionen Euro über zehn Jahre.
-> 첫째는 «Falk Strategie GmbH»로, 십 년간 4백만 유로 가까이입니다.
+**NOLTE:** Moment, ich habe die Liste hier. An erster Stelle steht die Falk Strategie GmbH, knapp vier Millionen Euro über zehn Jahre.
+> 잠깐만요, 목록이 여기 있어요. 첫째는 «Falk Strategie GmbH»로, 십 년간 4백만 유로 가까이입니다.
 
 **HANNA:** Und an zweiter Stelle?
 > 둘째는요?
@@ -300,7 +291,7 @@
 > 하나 더요. 십 년보다 오래된 입금도 있나요?
 
 **NOLTE:** Das darf ich ohne Beschluss nicht.
-> 추가 결정 없이는 안 됩니다.
+> 결정 없이는 그건 안 됩니다.
 
 **HANNA:** Verstehe. Das ist völlig in Ordnung.
 > 이해해요. 전혀 문제없어요.
@@ -308,11 +299,8 @@
 **NOLTE:** Bestätigen kann ich aber schon, dass wir Kontounterlagen bis ins Jahr 1993 aufbewahren.
 > 다만 1993년까지 계좌 자료를 보관하고 있다는 건 확인해 드릴 수 있어요.
 
-**JUDITH:** Das ist ein deutlicher Hinweis. Ich beantrage morgen früh die Erweiterung.
-> 분명한 단서네요. 내일 아침에 확대를 신청하겠어요.
-
-**JUDITH:** Also, Herr Nolte, bitte schicken Sie uns die Unterlagen verschlüsselt, den Hash-Wert in einer separaten Mail.
-> 놀테 씨, 자료는 암호화해서 보내 주시고 해시값은 별도 메일로 부탁드려요.
+**JUDITH:** Das ist ein deutlicher Hinweis. Ich beantrage morgen früh die Erweiterung. Herr Nolte, schicken Sie uns die Unterlagen bitte verschlüsselt, den Hash-Wert separat.
+> 분명한 단서네요. 내일 아침에 확대를 신청하겠어요. 놀테 씨, 자료는 암호화해서, 해시값은 따로 보내 주세요.
 
 **NOLTE:** Warum getrennt, wenn ich fragen darf?
 > 왜 따로인지 여쭤 봐도 될까요?
@@ -334,11 +322,8 @@
 **HANNA:** Du freust dich mal wieder auf Tabellen? Ich freue mich eher aufs Mittagessen.
 > 넌 표가 반갑다고? 난 점심이 더 반가운데.
 
-**YUSUF:** Mittagessen ist vergänglich, Diagramme sind ewig. Also, schau her.
-> 점심은 사라지고 도표는 영원해. 자, 이쪽 봐.
-
-**YUSUF:** Also, links die Einnahmen der Stiftung: Auktionserlöse aus Kunstwerken, die in der Stiftung nie dokumentiert wurden.
-> 왼쪽은 재단 수입이야. 재단에는 기록된 적 없는 미술품의 경매 수익이지.
+**YUSUF:** Mittagessen ist vergänglich, Diagramme sind ewig. Also, links die Einnahmen der Stiftung: Auktionserlöse aus Kunstwerken, die in der Stiftung nie dokumentiert wurden.
+> 점심은 사라지고 도표는 영원해. 자, 왼쪽은 재단 수입이야. 재단에는 기록된 적 없는 미술품의 경매 수익이지.
 
 **HANNA:** Moment. Steht in den Katalogen denn der Verkäufer?
 > 잠깐. 카탈로그에 판매자가 나와?
@@ -382,8 +367,8 @@
 **YUSUF:** Eben. Das ist die Provision fürs Durchleiten.
 > 그러게. 중개 수수료야, 돈 전달하는 값.
 
-**HANNA:** Na ja, wieder kein Empfänger, sondern ein Rohr. Ein gutes Geschäft, wenn man nichts tun muss.
-> 그러네, 또 수취인이 아니라 관일 뿐이야. 아무것도 안 해도 되면 좋은 장사지.
+**HANNA:** Also wieder kein Empfänger, sondern ein Rohr. Ein gutes Geschäft, wenn man nichts tun muss.
+> 그러니까 또 수취인이 아니라 관일 뿐이야. 아무것도 안 해도 되면 좋은 장사지.
 
 **YUSUF:** Dazu kommt noch etwas aus der Gasleitung-Akte. Erinnerst du dich an die Briefkastenfirma in Zypern?
 > «가스관» 파일에서 나온 게 하나 더 있어. 키프로스의 유령회사 기억나?
@@ -406,11 +391,8 @@
 **YUSUF:** Jetzt fehlt eigentlich nur noch ein Name ganz oben auf der Tafel. Wer steuert das Ganze?
 > 이제 칠판 맨 위에 이름 하나만 있으면 돼. 누가 이걸 조종하지?
 
-**HANNA:** Das wissen wir noch nicht. Aber wir wissen, wer die Rechnungen schreibt.
-> 아직 몰라. 하지만 청구서를 누가 쓰는지는 알아.
-
-**HANNA:** Schreib also Falk groß in die Mitte und lass oben einen leeren Kasten, mit Bleistift.
-> 팔크를 가운데에 크게 쓰고 위에는 빈 상자를 연필로 남겨 둬.
+**HANNA:** Das wissen wir noch nicht. Aber wir wissen, wer die Rechnungen schreibt. Schreib Falk groß in die Mitte, oben ein leerer Kasten, mit Bleistift.
+> 아직 몰라. 하지만 청구서를 누가 쓰는지는 알아. 팔크를 가운데에 크게 쓰고, 위에는 빈 상자를 연필로 남겨 둬.
 
 ## Szene 5 — Spreeufer, Café am Wasser · später Nachmittag, 슈프레 강변 카페
 
@@ -429,11 +411,14 @@
 **PAUL:** Wir haben seit Monaten einen internen Bericht über den Verein Wehrhafte Heimat.
 > 우리는 몇 달째 «Wehrhafte Heimat» 협회에 대한 내부 보고서를 갖고 있어.
 
+**HANNA:** Und?
+> 그래서?
+
 **PAUL:** Gestern habe ich bei der Auswertung der Spenden etwas gefunden. Das wollte ich dir selbst sagen, nicht über den Dienstweg.
 > 어제 후원금을 분석하다가 뭔가 찾았어. 공식 경로 말고 너한테 직접 말하고 싶었어.
 
 **HANNA:** Hat es mal wieder mit Konten zu tun?
-> 계좌와 관련 있어?
+> 또 계좌 관련이야?
 
 **PAUL:** Ja. Die Kontonummer, auf die ein Großteil der «Spenden» geht, ist nicht die des Vereins, sondern ein Treuhandkonto, das wir nicht zuordnen konnten.
 > 응. «후원금» 대부분이 들어가는 계좌 번호는 협회 것이 아니라, 우리가 누구 건지 못 맞춘 신탁 계좌야.
@@ -450,20 +435,14 @@
 **PAUL:** Genau. Das Treuhandkonto der Kanzlei Hellwig, über das die Stiftung ihr Geld an Falk weiterleitet.
 > 그래. 재단이 팔크에게 돈을 넘기는 그 헬비히 사무소의 신탁 계좌야.
 
-**HANNA:** Moment. Also fließen zwei Ströme am selben Punkt zusammen?
-> 잠깐. 그러니까 두 흐름이 같은 지점에서 만난다고?
-
-**HANNA:** Das deckt sich mit Yusufs Diagramm. Und es ist eine zweite, unabhängige Quelle. Gut für Judith.
-> 유수프의 도표와 맞아떨어져. 게다가 독립된 두 번째 출처야. 유디트에게 좋은 일이지.
+**HANNA:** Moment. Also fließen zwei Ströme am selben Punkt zusammen? Das deckt sich mit Yusufs Diagramm. Und es ist eine zweite, unabhängige Quelle. Gut für Judith.
+> 잠깐. 그러니까 두 흐름이 같은 지점에서 만난다고? 유수프의 도표와 맞아떨어져. 게다가 독립된 두 번째 출처야. 유디트에게 좋은 일이지.
 
 **PAUL:** Die Quelle, die uns auf das Konto gebracht hat, halten wir eng. Sie weiß nicht, dass ihr Hinweis bei dir landet.
 > 그 계좌를 알려 준 출처는 철저히 보호하고 있어. 그 사람은 제보가 너한테 갈 줄 몰라.
 
-**HANNA:** Dann schreibe ich in meinen Vermerk eben nur, dass die Verknüpfung aus eurer Auswertung stammt.
-> 그럼 내 메모엔 연결 고리가 너희 분석에서 나왔다고만 적을게.
-
-**HANNA:** Du klingst, als wolltest du auf etwas hinaus. Spuck es aus, Paul.
-> 뭔가 말하려는 투인데. 털어놔, 파울.
+**HANNA:** Dann schreibe ich in meinen Vermerk nur, dass die Verknüpfung aus eurer Auswertung stammt. Du klingst, als wolltest du auf etwas hinaus. Raus damit, Paul.
+> 그럼 내 메모엔 연결 고리가 너희 분석에서 나왔다고만 적을게. 뭔가 말하려는 투인데. 말해 봐, 파울.
 
 **PAUL:** Ich möchte eigentlich keinen Wettlauf. Bei Seidel haben wir gesehen, was passiert, wenn keiner mit dem anderen redet.
 > 경쟁은 원치 않아. 자이델 때 서로 말 안 하면 어떻게 되는지 우리 둘 다 봤잖아.
@@ -474,11 +453,8 @@
 **PAUL:** Wir teilen freitags unsere Ergebnisse, ja?
 > 금요일마다 결과를 공유하자, 어때?
 
-**HANNA:** Gut, unter einer Bedingung. Deine Leute bringen die Mitgliederlisten und die Aussagen des Kassenwarts.
-> 좋아, 조건 하나. 너희는 회원 명단과 회계 담당자 진술을 가져와.
-
-**HANNA:** Meine Leute bringen die Auslandsbezüge. Fair?
-> 우리는 해외 관련 자료를 가져올게. 공평하지?
+**HANNA:** Gut, unter einer Bedingung. Deine Leute bringen die Mitgliederlisten und die Aussagen des Kassenwarts. Meine Leute bringen die Auslandsbezüge. Fair?
+> 좋아, 조건 하나. 너희는 회원 명단과 회계 담당자 진술을 가져와. 우리는 해외 관련 자료를 가져올게. 공평하지?
 
 **PAUL:** Fair. Aber ich verlange zwei Dinge. Erstens hältst du mich auf dem Laufenden, auch wenn du nach Brüssel reist.
 > 공평해. 그런데 두 가지를 요구할게. 첫째, 브뤼셀에 가도 계속 소식을 알려 줘.
@@ -492,7 +468,7 @@
 **HANNA:** Dann ist es kein Geheimnis. Zweitens?
 > 그럼 비밀도 아니네. 둘째는?
 
-**PAUL:** Die nächste Runde Kaffee geht eben auf dich. Yusuf hat mir von seiner Kaffeekasse erzählt.
+**PAUL:** Die nächste Runde Kaffee geht auf dich. Yusuf hat mir von seiner Kaffeekasse erzählt.
 > 다음 커피는 네가 사. 유수프가 커피 장부 얘기를 하더라.
 
 **HANNA:** Und?
@@ -513,7 +489,7 @@
 **PAUL:** Einverstanden. Und Yusuf soll einen Aktenvermerk schreiben.
 > 동의해. 그리고 유수프가 기록 메모를 쓰게 하자.
 
-## Szene 6 — Flur im Bundesjustizministerium · Abend, 법무부 복도
+## Szene 6 — Flur im Bundesjustizministerium · früher Abend, 법무부 복도
 
 **JUDITH:** Hanna, gut, dass ich dich erwische. Ich habe mit dem Referatsleiter gesprochen.
 > 한나, 마침 잘 만났네. 과장님이랑 얘기했어.
@@ -521,7 +497,7 @@
 **HANNA:** Und? Was sagt er denn zur Erweiterung?
 > 그래서? 확대에 대해 뭐래?
 
-**JUDITH:** Er sieht eigentlich gute Chancen. Morgen früh stelle ich den Antrag, auch für die Jahre vor 2015.
+**JUDITH:** Er sieht gute Chancen. Morgen früh stelle ich den Antrag, auch für die Jahre vor 2015.
 > 가능성 좋게 보더라. 내일 아침 신청할게, 2015년 이전 연도까지 포함해서.
 
 **HANNA:** Übrigens, wie weit kommen wir mit der Schweiz? Ich meine die Rechtshilfe.
@@ -545,7 +521,7 @@
 **HANNA:** Und was machen wir stattdessen?
 > 그럼 대신 뭘 하지?
 
-**JUDITH:** Wir arbeiten also besser mit der jüngeren Kette. Die Zahlungen an den Verein sind für uns entscheidend.
+**JUDITH:** Wir arbeiten besser mit der jüngeren Kette. Die Zahlungen an den Verein sind für uns entscheidend.
 > 더 최근의 사슬로 가는 게 나아. 협회로 간 돈이 우리한테 결정적이야.
 
 **HANNA:** Warum gerade die?
@@ -554,11 +530,8 @@
 **JUDITH:** Wegen der verfassungsfeindlichen Ziele dort.
 > 거기 헌법 적대적 목표가 의심되니까.
 
-**HANNA:** Verstanden. Dann sollten Paul und ich bei der Beweislage sauber getrennt arbeiten.
-> 알겠어. 그럼 파울과 나는 증거 쪽을 깔끔하게 분리해서 일해야겠네.
-
-**HANNA:** Er liefert für den Verein, wir fürs Ausland. Sonst greift ein Verteidiger die Verzahnung an.
-> 파울은 협회, 우리는 해외. 안 그러면 변호인이 그 얽힘을 공격할 거야.
+**HANNA:** Verstanden. Dann sollten Paul und ich sauber getrennt arbeiten: Er liefert für den Verein, wir fürs Ausland. Sonst greift ein Verteidiger die Verzahnung an.
+> 알겠어. 그럼 파울과 나는 증거 쪽을 깔끔하게 분리해서 일해야겠네. 파울은 협회, 우리는 해외. 안 그러면 변호인이 그 얽힘을 공격할 거야.
 
 **JUDITH:** Ja, das ist die richtige Überlegung. Dokumentiere bitte, wer wann welche Information bekommen hat.
 > 맞는 생각이야. 누가 언제 어떤 정보를 받았는지 기록해 줘.
@@ -570,19 +543,19 @@
 > 재판에서 쓸 것과는 분리해 둬. 그래야 증거 사슬이 깨끗하게 유지돼.
 
 **HANNA:** Mache ich. Das Protokoll kommt heute Abend.
-> 그럴게. 프로토콜은 오늘 저녁에 보낼게.
+> 그럴게. 기록은 오늘 저녁에 보낼게.
 
 **JUDITH:** Danke. Die Verdachtsmeldung der Bank von vor drei Jahren ist übrigens auch ein Baustein.
 > 고마워. 참, 삼 년 전 은행의 의심거래 보고도 하나의 근거가 돼.
 
 **HANNA:** Nur hat sie nie jemand beantwortet.
-> 다만 아무도 답해 주지 않았죠.
+> 다만 아무도 답해 주지 않았지.
 
 **JUDITH:** Stimmt. Aber sie belegt, dass der Verdacht nicht neu ist.
 > 맞아. 그래도 의심이 새로운 게 아니라는 건 입증해 줘.
 
-**HANNA:** Noch etwas: Konrad hat die Brüsseler Reise genehmigt. Brauchst du dazu etwas von mir?
-> 하나 더. 콘라트가 브뤼셀 출장을 승인했어. 그것 때문에 내게서 필요한 거 있어?
+**HANNA:** Noch etwas: Ich soll wohl nach Brüssel reisen. Konrad entscheidet heute Abend. Brauchst du dazu etwas von mir?
+> 하나 더. 나 브뤼셀에 가게 될 것 같아. 콘라트가 오늘 저녁에 결정해. 그것 때문에 내게서 필요한 거 있어?
 
 **JUDITH:** Ja, eine schriftliche Bestätigung, dass du als Zeugin nicht gegen Auflagen verstößt.
 > 응, 증인으로서 조건을 어기지 않는다는 서면 확인서.
@@ -593,13 +566,10 @@
 **JUDITH:** In Brüssel gelten teilweise andere Regeln. Die Verteidigung soll später nicht sagen, du hättest deine Zuständigkeit überschritten.
 > 브뤼셀은 일부 규칙이 달라. 나중에 변호인이 네가 권한을 넘었다고 못 하게 해야 해.
 
-**HANNA:** Alles klar. Ich bespreche das mit Konrad und schicke dir die Bestätigung morgen.
-> 알았어. 콘라트와 얘기해서 내일 확인서를 보낼게.
+**HANNA:** Alles klar. Ich bespreche das mit Konrad, morgen kommt die Bestätigung. Danke, Judith, für den Beschluss und für deine Geduld mit uns Geheimdienstlern.
+> 알았어. 콘라트와 얘기할게, 내일 확인서 보낼게. 유디트, 결정문이랑 우리 정보요원들을 참아 줘서 고마워.
 
-**HANNA:** Und danke, Judith, für den Beschluss und für deine Geduld mit uns Geheimdienstlern.
-> 그리고 유디트, 결정문이랑 우리 정보요원들을 참아 줘서 고마워.
-
-## Szene 7 — Büro des Abteilungsleiters, BND · früher Abend, 콘라트의 방
+## Szene 7 — Büro des Abteilungsleiters, BND · Abend, 콘라트의 방
 
 **KONRAD:** Komm herein, Hanna, setz dich. Yusuf hat mir das Diagramm gezeigt. Gute Arbeit.
 > 들어와, 한나. 앉아. 유수프가 도표를 보여 줬어. 잘했어.
@@ -616,13 +586,13 @@
 **KONRAD:** Und dann?
 > 그다음은?
 
-**HANNA:** Dann geht das Geld halt über das Treuhandkonto weiter. Das ist die Schichtung, Layering.
+**HANNA:** Dann geht das Geld über das Treuhandkonto weiter. Das ist die Schichtung, Layering.
 > 그다음 돈이 신탁 계좌를 거쳐 흘러가요. 그게 층 쌓기, 레이어링이에요.
 
 **KONRAD:** Und am Ende?
 > 끝에는?
 
-**HANNA:** Dann kommt es eben als «Beratungshonorar» zurück. Dem Geld folgen, wie du gesagt hast.
+**HANNA:** Dann kommt es als «Beratungshonorar» zurück. Dem Geld folgen, wie du gesagt hast.
 > «자문 보수»로 돌아와요. 말씀하신 대로 돈을 따라간 거죠.
 
 **KONRAD:** Wenn ein Kunstverfahren und ein beobachteter Verein am selben Konto zusammenlaufen, ist das doch kein Zufall. Was brauchst du als Nächstes?
@@ -646,17 +616,17 @@
 **KONRAD:** Das Europäische Forum für Verteidigungsbeschaffung in Brüssel. Drei Tage, rund vierhundert Teilnehmer.
 > 브뤼셀의 유럽 방위 조달 포럼이야. 사흘간, 참가자 약 사백 명.
 
+**HANNA:** Und wer kommt da alles hin?
+> 거기엔 누가 와요?
+
 **KONRAD:** Beschaffer aus Ministerien, Industrie, Berater. Ein ideales Umfeld, um mit Beratern zu reden, ohne aufzufallen.
 > 정부 조달 담당, 업계, 컨설턴트들이 와. 눈에 띄지 않고 컨설턴트들과 얘기하기 좋은 곳이지.
 
 **HANNA:** Und wer ist denn von uns dabei? Ich nehme an, ich fahre allein.
 > 우리 쪽에선 누가 가요? 저 혼자 가는 거죠?
 
-**KONRAD:** Allein, mit Yusuf in der Zentrale.
-> 혼자, 본부엔 유수프가 있고.
-
-**KONRAD:** Du bekommst eine Teilnehmerkarte als Vertreterin der Bundesregierung, ein Hotelzimmer in der Nähe und einen Rückreisetermin, den du verschieben kannst.
-> 연방정부 대표 자격의 참가증, 근처 호텔 방, 그리고 미룰 수 있는 귀국 일정도 줄게.
+**KONRAD:** Allein, Yusuf sitzt in der Zentrale. Du bekommst eine Teilnehmerkarte als Vertreterin der Bundesregierung, ein Hotelzimmer in der Nähe und einen verschiebbaren Rückreisetermin.
+> 혼자, 본부엔 유수프가 있고. 연방정부 대표 자격의 참가증, 근처 호텔 방, 그리고 미룰 수 있는 귀국 일정도 줄게.
 
 **HANNA:** Danke. Aber wer hat die Stiftung eigentlich aufgebaut? Wer ist der Kopf?
 > 고마워요. 그런데 재단은 누가 세웠을까요? 머리가 누구죠?
@@ -664,26 +634,29 @@
 **KONRAD:** Das ist die große Frage. Wir werden diese Person nicht sofort erreichen, sondern über Mittelsmänner.
 > 그게 큰 질문이야. 그 사람한테는 바로 못 닿고 중간자들을 통해서 가겠지.
 
+**HANNA:** Welche Mittelsmänner?
+> 어떤 중간자들이요?
+
 **KONRAD:** Wir kennen das Muster: ein Anwalt, ein Treuhänder, eine Briefkastenfirma, ein Berater. Jeder kennt nur den nächsten.
 > 패턴은 알지. 변호사, 신탁인, 유령회사, 컨설턴트. 각자 다음 사람만 알아.
 
 **HANNA:** Das erinnert mich an das Prinzip der Kordon-Strukturen. Was machen wir, wenn Falk nur seinen Abschnitt kennt?
 > 코르돈 구조의 원리가 떠오르네요. 팔크가 자기 구간만 알면 어떡하죠?
 
-**KONRAD:** Dann ist sein Abschnitt trotzdem ein Fenster. Aus jedem Abschnitt kann man den Rest schätzen.
-> 그래도 그 구간은 창문이야. 어느 구간에서든 나머지를 짐작할 수 있어.
-
-**KONRAD:** Du siehst sorgfältig hin, das ist dein größtes Talent.
-> 넌 꼼꼼히 보지, 그게 네 가장 큰 재능이야.
+**KONRAD:** Dann ist sein Abschnitt trotzdem ein Fenster. Aus jedem Abschnitt kann man den Rest schätzen. Du siehst sorgfältig hin, das ist dein größtes Talent.
+> 그래도 그 구간은 창문이야. 어느 구간에서든 나머지를 짐작할 수 있어. 넌 꼼꼼히 보지, 그게 네 가장 큰 재능이야.
 
 **HANNA:** Und wenn Falk nichts sagt?
 > 그런데 팔크가 아무 말도 안 하면요?
 
-**KONRAD:** Dann sagt uns sein Schweigen etwas. Du brauchst kein Geständnis, du brauchst eine lückenlose Beweiskette.
-> 그럼 침묵이 우리에게 뭔가 말해 주지. 자백은 필요 없고 빈틈없는 증거 사슬이 필요해.
+**KONRAD:** Dann sagt uns sein Schweigen etwas. Du brauchst kein Geständnis, du brauchst eine lückenlose Beweiskette. Alles andere ist Theater.
+> 그럼 침묵이 우리에게 뭔가 말해 주지. 자백은 필요 없고 빈틈없는 증거 사슬이 필요해. 나머지는 연극이야.
 
-**KONRAD:** Alles andere ist Theater. Du bist mir wichtiger als jede Spur, also pass auf dich auf.
-> 나머지는 연극이야. 넌 어떤 단서보다 중요하니까 몸조심해.
+**HANNA:** Verstanden.
+> 알겠어요.
+
+**KONRAD:** Du bist mir wichtiger als jede Spur, also pass auf dich auf.
+> 넌 어떤 단서보다 중요하니까 몸조심해.
 
 **HANNA:** Mache ich. Ich lasse mir von Yusuf noch das Programm schicken.
 > 그럴게요. 유수프에게 프로그램을 보내 달라고 할게요.
@@ -720,13 +693,10 @@
 **HANNA:** Er sagte es wie ein Geschenk.
 > 그는 선물처럼 말했어.
 
-**YUSUF:** Oder wie eine Falle. Ein Mann, der einen Teil deiner Familie beobachtet hat, schenkt dir plötzlich eine Spur.
-> 아니면 함정이겠지. 네 가족 일부를 감시했던 사람이 갑자기 단서를 선물하다니.
+**YUSUF:** Oder wie eine Falle. Ein Mann, der einen Teil deiner Familie beobachtet hat, schenkt dir plötzlich eine Spur. Solchen Geschenken traue ich nicht.
+> 아니면 함정이겠지. 네 가족 일부를 감시했던 사람이 갑자기 단서를 선물하다니. 그런 선물은 못 믿겠어.
 
-**YUSUF:** Solchen Geschenken traue ich nicht.
-> 그런 선물은 못 믿겠어.
-
-**HANNA:** Ich auch nicht. Deshalb prüfe ich eben jede Zeile dreimal.
+**HANNA:** Ich auch nicht. Deshalb prüfe ich jede Zeile dreimal.
 > 나도 그래. 그래서 한 줄씩 세 번 확인해.
 
 **YUSUF:** Und was hast du bisher gefunden?
@@ -735,7 +705,7 @@
 **HANNA:** Bisher passt alles zusammen. Das spricht dafür, dass er die Wahrheit gesagt hat, aber nicht dafür, dass er es gut mit uns meint.
 > 지금까진 다 맞아떨어져. 그가 사실을 말했다는 쪽엔 힘이 실리지만, 우리 편이라는 뜻은 아니야.
 
-**YUSUF:** Vielleicht will er halt jemanden loswerden. Wer zu lange schweigt, hat irgendwann einen Grund, einen anderen zu verraten.
+**YUSUF:** Vielleicht will er jemanden loswerden. Wer zu lange schweigt, hat irgendwann einen Grund, einen anderen zu verraten.
 > 누군가를 치워 버리고 싶은 건지도 몰라. 오래 입 다문 사람은 언젠가 남을 배신할 이유가 생겨.
 
 **HANNA:** Wie meinst du das?
@@ -744,20 +714,14 @@
 **YUSUF:** Ich lese das als Machtkampf.
 > 난 이걸 권력 다툼으로 읽어.
 
-**HANNA:** Das würde erklären, warum er den blauen Hof nennt und nicht den Namen eines Menschen.
-> 그러면 왜 사람 이름이 아니라 «푸른 농장»을 댔는지 설명되겠네.
-
-**HANNA:** Ein Bild belastet niemanden direkt.
-> 그림은 누구도 직접 몰아세우지 않으니까.
+**HANNA:** Das würde erklären, warum er den blauen Hof nennt und nicht den Namen eines Menschen. Ein Bild belastet niemanden direkt.
+> 그러면 왜 사람 이름이 아니라 «푸른 농장»을 댔는지 설명되겠네. 그림은 누구도 직접 몰아세우지 않으니까.
 
 **YUSUF:** Genau. Kunst ist neutral. Niemand wird schuldig, nur weil sein Name auf einer Rückseite steht.
 > 그래. 미술은 중립이야. 뒷면에 이름이 있다고 죄인이 되진 않지.
 
-**HANNA:** Das ist die Eleganz dieser Konstruktion. Deshalb müssen wir Stempel und Etiketten wie Verträge lesen.
-> 이 구조의 교묘함이 바로 그거지. 그래서 도장과 라벨을 계약서처럼 읽어야 해.
-
-**HANNA:** Hast du morgen mal Zeit für eine Namensliste aller Beteiligten in den Auktionskatalogen von 1987 bis heute?
-> 내일 1987년부터 지금까지 경매 카탈로그에 나온 관계자 이름 목록 만들 시간 있어?
+**HANNA:** Deshalb müssen wir Stempel und Etiketten wie Verträge lesen. Hast du morgen Zeit für eine Namensliste aller Beteiligten in den Auktionskatalogen von 1987 bis heute?
+> 그래서 도장과 라벨을 계약서처럼 읽어야 해. 내일 1987년부터 지금까지 경매 카탈로그에 나온 관계자 이름 목록 만들 시간 있어?
 
 **YUSUF:** Habe ich schon angefangen.
 > 벌써 시작했어.
@@ -774,11 +738,8 @@
 **YUSUF:** Mach ich. Und jetzt iss, deine Wurst wird kalt.
 > 그럴게. 이제 먹어, 소시지 식어.
 
-**HANNA:** Die nächste Wurst zahle ich.
-> 다음 소시지는 내가 낼게.
-
-**HANNA:** Aber nicht in die Kaffeekasse eintragen!
-> 대신 커피 장부엔 적지 마!
+**HANNA:** Die nächste Wurst zahle ich. Aber nicht in die Kaffeekasse eintragen!
+> 다음 소시지는 내가 낼게. 대신 커피 장부엔 적지 마!
 
 **YUSUF:** Keine Sorge, dafür gibt's ein Heft.
 > 걱정 마, 그건 따로 공책이 있어.
@@ -806,17 +767,11 @@
 **YUSUF:** Ich schreibe ein Protokoll mit Datum, Uhrzeit und einer salomonischen Formel für unterschiedliche Kaffeepreise.
 > 날짜, 시간, 그리고 서로 다른 커피 값을 위한 솔로몬식 공식을 넣어서 프로토콜 쓸게.
 
-**HANNA:** Du übertreibst.
-> 과장이 심하네.
+**HANNA:** Du übertreibst. Aber ich habe vorhin eine Nachricht von dir bekommen, mit einem Anhang. Was war das?
+> 과장이 심하네. 그런데 아까 네 메시지 받았어, 첨부 파일이 있던데. 그게 뭐야?
 
-**HANNA:** Aber ich habe vorhin eine Nachricht von dir bekommen, mit einem Anhang. Was war das?
-> 그런데 아까 네 메시지 받았어, 첨부 파일이 있던데. 그게 뭐야?
-
-**YUSUF:** Das Programm des Forums. Ich habe mal die Rednerliste für den zweiten Tag durchgeblättert.
-> 포럼 프로그램이야. 이틀째 연사 명단을 넘겨 봤어.
-
-**YUSUF:** Rate mal, wer um elf Uhr im Saal drei einen Vortrag hält.
-> 맞혀 봐, 열한 시에 3번 홀에서 누가 강연하는지.
+**YUSUF:** Das Programm des Forums. Ich habe die Rednerliste für den zweiten Tag durchgeblättert. Rate, wer um elf Uhr im Saal drei spricht.
+> 포럼 프로그램이야. 이틀째 연사 명단을 넘겨 봤어. 맞혀 봐, 열한 시에 3번 홀에서 누가 강연하는지.
 
 **HANNA:** Sag nicht, dass er es ist.
 > 설마 그 사람이라고 하지 마.
@@ -827,19 +782,13 @@
 **HANNA:** Und worüber?
 > 무슨 주제로?
 
-**YUSUF:** «Resilienz durch Vorausschau – wie Szenarien Beschaffung steuern».
-> «선견을 통한 회복력 — 시나리오가 조달을 움직이는 법».
+**YUSUF:** «Resilienz durch Vorausschau – wie Szenarien Beschaffung steuern». Ich habe den Abstract wirklich gelesen. Er klingt wie eine Werbebroschüre für Unsicherheit.
+> «선견을 통한 회복력 — 시나리오가 조달을 움직이는 법». 초록을 읽었는데 불안을 파는 홍보 책자 같아.
 
-**YUSUF:** Ich habe den Abstract wirklich gelesen. Er klingt wie eine Werbebroschüre für Unsicherheit.
-> 초록을 읽었는데 불안을 파는 홍보 책자 같아.
+**HANNA:** Ein Berater, der Krisen verkauft, auf einer Konferenz von Menschen, die Waffen kaufen. Fast zu passend, wie Absicht.
+> 위기를 파는 컨설턴트가 무기를 사는 사람들의 콘퍼런스에 서는구나. 너무 딱 맞아서 거의 의도 같아.
 
-**HANNA:** Ach, ein Berater, der Krisen verkauft, auf einer Konferenz von Menschen, die Waffen kaufen.
-> 위기를 파는 컨설턴트가 무기를 사는 사람들의 콘퍼런스에 서는구나.
-
-**HANNA:** Fast zu passend, wie Absicht.
-> 너무 딱 맞아서 거의 의도 같아.
-
-**YUSUF:** Oder er hat halt einen guten Vertrieb. Die U8 kommt, ich muss einsteigen.
+**YUSUF:** Oder er hat einen guten Vertrieb. Die U8 kommt, ich muss einsteigen.
 > 아니면 영업이 좋은 걸 수도 있지. U8 온다, 타야 해.
 
 **HANNA:** Warte mal kurz. Kannst du mir morgen noch etwas mitbringen?

@@ -174,8 +174,8 @@
 **INES:** Das klingt richtig, Herr Weiß.
 > 맞는 분 같네요, 바이스 씨.
 
-**KONRAD:** Gern geschehen. Dann bis heute Nachmittag.
-> 별말씀을요. 그럼 오늘 오후에 뵙죠.
+**KONRAD:** Dann bis heute Nachmittag, Frau Lorenz.
+> 그럼 오늘 오후에 뵙죠, 로렌츠 씨.
 
 ## Szene 3 — BND-Zentrale, Büro von Konrad · BND 본부 콘라트의 사무실, 같은 날 정오 무렵
 
@@ -301,8 +301,8 @@
 **HANNA:** Gern. Sie sind wohl Herr Wendt?
 > 네. 벤트 씨 맞으시죠?
 
-**HANNA:** Frau Lorenz sagte ja am Telefon, dass mich jemand nach oben begleitet.
-> 로렌츠 씨가 전화로 누가 저를 위층으로 안내해 줄 거라고 하셨어요.
+**HANNA:** Herr Weiß sagte mir, dass mich jemand nach oben begleitet.
+> 바이스 씨가 누가 저를 위층으로 안내해 줄 거라고 했어요.
 
 **TOBIAS:** Ja, Tobias Wendt. Ich arbeite eigentlich im Lesesaal.
 > 네, 토비아스 벤트입니다. 원래는 열람실에서 일해요.
@@ -335,7 +335,7 @@
 > 그런데 로렌츠 씨는 벌써 건물에 와 계신가요? 아니면 사무실에서 기다려야 하나요?
 
 **TOBIAS:** Sie wartet schon im ersten Stock. Den Gang entlang, dann links, die dritte Tür.
-> 이 층 위에서 기다리고 계세요. 복도를 따라가다 왼쪽, 세 번째 문입니다.
+> 위층에서 기다리고 계세요. 복도를 따라가다 왼쪽, 세 번째 문입니다.
 
 **TOBIAS:** Ich kann Sie leider nicht selbst hinbringen. Ich muss hier bleiben.
 > 안타깝게도 제가 직접 모셔다 드릴 순 없어요. 여기 있어야 하거든요.
@@ -350,7 +350,7 @@
 > 그리고 이렇게 빨리 오셔서 감사합니다.
 
 **HANNA:** Guten Tag, Frau Lorenz. Herr Weiß hat mir die Lage kurz geschildert.
-> 안녕하세요, 로렌츠 씨. 바이스 씨가 상황을 간단히 말해 줬어요.
+> 안녕하세요, 로렌츠 씨. 바이스 씨가 상황을 간단히 설명해 주셨어요.
 
 **HANNA:** Ich würde sie aber gern noch mal von Ihnen hören, von Anfang an und in Ruhe.
 > 그래도 처음부터 차분하게 직접 듣고 싶습니다.
@@ -367,7 +367,7 @@
 ## Szene 5 — Kantine des Archivs · 보관소 구내식당, 같은 날 오후
 
 **KANTINENFRAU:** Na, Frau Lorenz, heute spät dran? Es gibt nur noch Kartoffelsuppe mit Würstchen und die Gemüsepfanne mit Reis.
-> 어머, 로렌츠 씨, 오늘은 늦으셨네요? 이제 소시지 넣은 감자 수프하고 채소볶음 밥밖에 안 남았어요.
+> 어머, 로렌츠 씨, 오늘은 늦으셨네요? 이제 소시지 넣은 감자 수프하고 밥 곁들인 채소볶음밖에 안 남았어요.
 
 **INES:** Ich nehme mal die Kartoffelsuppe, bitte.
 > 저는 감자 수프로 할게요.
@@ -409,7 +409,7 @@
 > 좋아요. 보관소에서 식사하는 게 어떤 건지 궁금하네요.
 
 **INES:** Man gewöhnt sich daran. Die Suppe schmeckt hier übrigens besser als in der Zentrale des Bundesarchivs.
-> 익숙해져요. 참, 여기 수프는 연방 기록물 본부 건물 것보다 맛있어요.
+> 익숙해져요. 참, 여기 수프는 연방기록원 본부에서 먹는 것보다 맛있어요.
 
 **HANNA:** Dann hat sich der Weg schon gelohnt.
 > 그럼 이미 올 가치가 있었네요.
@@ -453,7 +453,7 @@
 > 그럼 한번 체계적으로 가 보죠.
 
 **HANNA:** Ich möchte also Findbuch, Kartei und Regal abgleichen, zwanzig Nummern in beide Richtungen.
-> 색인집, 카드 색인, 서가를 대조하고 싶습니다. 앞뒤로 스무 번까지요.
+> 색인집, 카드 색인, 서가를 대조하고 싶습니다. 앞뒤로 스무 번호씩요.
 
 **INES:** Das habe ich mir schon gedacht. Hier ist das gedruckte Findbuch von 1998.
 > 거의 짐작했어요. 여기 1998년 인쇄본 색인집이 있어요.
@@ -500,7 +500,7 @@
 **INES:** Moment, mir ist noch etwas aufgefallen.
 > 잠깐만요, 한 가지 더 눈에 띈 게 있어요.
 
-**INES:** Die Seiten sechsunddreißig und siebenunddreißig sind anders gedruckt. Die Schrift ist eben einen Hauch schmaler.
+**INES:** Die Seiten sechsunddreißig und siebenunddreißig sind anders gedruckt. Die Schrift ist einen Hauch schmaler.
 > 36쪽과 37쪽만 다르게 인쇄돼 있어요. 글자가 아주 살짝 가늘어요.
 
 **HANNA:** Das ist ein sehr wichtiger Hinweis. Dann wurden diese beiden Seiten wohl ersetzt.
@@ -524,7 +524,7 @@
 **INES:** Auf einem Zettel?
 > 메모지에요?
 
-**HANNA:** Auf einen gelben Notizzettel. Den übertrage ich am Abend eben in die Akte.
+**HANNA:** Auf einem gelben Notizzettel. Den übertrage ich am Abend in die Akte.
 > 노란 메모지에요. 저녁에 기록으로 옮길 겁니다.
 
 **INES:** Der gelbe Zettel gefällt mir schon.
@@ -542,7 +542,7 @@
 **INES:** Bitte folgen Sie mir. Wir nehmen ja die Wagen mit, dann müssen wir nichts tragen.
 > 따라오세요. 카트를 가져가면 들고 다닐 필요가 없어요.
 
-**INES:** Ich stelle die Kartons halt neben der Lücke auf den Tisch im Prüfraum.
+**INES:** Ich stelle die Kartons neben der Lücke auf den Tisch im Prüfraum.
 > 틈 옆 상자들을 점검실 탁자 위에 올려 둘게요.
 
 **HANNA:** Karton 4470 ist da, Karton 4472 auch. Aber schauen Sie mal.
@@ -551,8 +551,8 @@
 **INES:** Was sehen Sie denn?
 > 뭐가 보이세요?
 
-**HANNA:** Auf 4470 liegt der Staub gleichmäßig, auf 4472 ist er verwischt. Jemand hat ihn schon in letzter Zeit bewegt.
-> 4470 위 먼지는 고르게 쌓여 있는데 4472는 문질러진 흔적이 있어요. 최근에 누가 옮겼어요.
+**HANNA:** Auf 4470 liegt der Staub gleichmäßig, auf 4472 ist er verwischt. Jemand hat den Karton erst vor Kurzem bewegt.
+> 4470 위 먼지는 고르게 쌓여 있는데 4472는 문질러진 흔적이 있어요. 최근에 누가 상자를 옮겼어요.
 
 **INES:** Dann steckt unser Problem genau dazwischen. Ich notiere Position und Uhrzeit, bevor wir etwas anfassen.
 > 그럼 우리 문제가 바로 둘 사이에 있네요. 만지기 전에 위치와 시각을 적어 둘게요.
@@ -589,7 +589,7 @@
 **INES:** Das ist ein kluger Gedanke. Ich sortiere also nach Datum, neueste zuerst.
 > 영리한 생각이에요. 날짜순으로, 최신 항목부터 정렬할게요.
 
-**INES:** Merkwürdig. Für 4470 gibt es schon drei Einträge, für 4472 vier.
+**INES:** Merkwürdig. Für 4470 gibt es drei Einträge, für 4472 vier.
 > 이상해요. 4470은 기록이 세 건, 4472는 네 건이에요.
 
 **HANNA:** Und weiter?
@@ -646,8 +646,8 @@
 **HANNA:** Aber nur mit Ihrem schriftlichen Einverständnis, ja? Dann ist alles sauber dokumentiert.
 > 단, 모든 게 깔끔하게 기록되도록 서면 동의가 있어야 해요.
 
-**INES:** Klar, ich setze es gleich auf, mit Datum, Uhrzeit und Ihrer Unterschrift. Dann zeichne ich gegen.
-> 바로 작성할게요. 날짜, 시각, 서명을 넣고 제가 부서(副署)할게요.
+**INES:** Selbstverständlich, ich setze es gleich auf, mit Datum, Uhrzeit und Ihrer Unterschrift. Dann zeichne ich gegen.
+> 물론이죠, 바로 작성할게요. 날짜, 시각, 서명을 넣고 제가 함께 서명할게요.
 
 **INES:** Das hat noch jede Prüfung überstanden.
 > 어떤 감사도 견뎠어요.
@@ -658,7 +658,7 @@
 **HANNA:** Auch nicht den Kolleginnen, die Sie gut kennen.
 > 가까운 동료에게도요.
 
-**INES:** Einverstanden. Ab sofort sage ich eben nur noch, dass wir Bestände abgleichen.
+**INES:** Einverstanden. Ab sofort sage ich nur noch, dass wir Bestände abgleichen.
 > 알겠어요. 이제부터는 소장 구역을 대조 중이라고만 말할게요.
 
 **INES:** Darf ich Sie übrigens Hanna nennen, wenn wir länger zusammenarbeiten?
@@ -729,8 +729,8 @@
 **KONRAD:** Gut, aber bitte nur mit offenen Quellen. Wir arbeiten ja nur im Rahmen der Amtshilfe.
 > 좋아, 하지만 공개 정보로만 해. 우리는 직무공조의 틀에서만 움직이니까.
 
-**KONRAD:** Und Hanna, du gehst morgen noch mal hin, diesmal mit Tarnung.
-> 그리고 한나, 내일 다시 가는데 이번엔 위장 신분으로 가.
+**KONRAD:** Und Hanna, du gehst am Montag noch mal hin, diesmal mit Tarnung.
+> 그리고 한나, 월요일에 다시 가는데 이번엔 위장 신분으로 가.
 
 **HANNA:** Als Forscherin?
 > 연구자로요?
@@ -741,8 +741,8 @@
 **KONRAD:** Genau. Eine Doktorandin mit harmlosem Thema.
 > 맞아. 무해한 주제를 가진 박사과정생이야.
 
-**KONRAD:** Yusuf baut dir bis morgen früh die Unterlagen dazu.
-> 유수프가 내일 아침까지 서류를 만들어 줄 거야.
+**KONRAD:** Yusuf baut dir bis Montagfrüh die Unterlagen dazu.
+> 유수프가 월요일 아침까지 서류를 만들어 줄 거야.
 
 **YUSUF:** Ich gebe dir mal ein Thema, bei dem niemand nachfragt, weil es so langweilig klingt.
 > 아무도 캐묻지 않을 만큼 지루하게 들리는 주제를 줄게.
@@ -835,14 +835,14 @@
 **YUSUF:** Hallo, Hanna. Ich rufe nur mal kurz an. Bist du heil nach Hause gekommen?
 > 안녕, 한나. 잠깐 전화했어. 잘 들어갔어?
 
-**YUSUF:** Außerdem muss ich dir ja noch drei Namen schicken.
-> 그리고 이름 세 개를 보내야 해.
+**YUSUF:** Außerdem muss ich dir ja noch etwas zu dem Namen sagen.
+> 그리고 그 이름에 대해 할 말이 있어.
 
 **HANNA:** Na, ich stehe in der Küche und mache mir Rührei, falls dich das interessiert.
 > 부엌에서 스크램블 에그 만드는 중이야, 궁금하다면.
 
-**HANNA:** Welche Namen hast du?
-> 어떤 이름들이야?
+**HANNA:** Was hast du denn gefunden?
+> 뭘 찾았는데?
 
 **YUSUF:** Es gibt zwölf Lukas Reimers in Deutschland. Keiner davon schreibt eigentlich eine Doktorarbeit in Geschichte.
 > 독일에 루카스 라이머가 열두 명 있어. 역사학 박사 논문을 쓰는 사람은 없고.
@@ -862,8 +862,8 @@
 **YUSUF:** Ich habe übrigens auch die Adresse aus dem Antrag gesehen, die du mir geschickt hast.
 > 참, 네가 보내 준 신청서 속 주소도 봤어.
 
-**YUSUF:** Ich prüfe sie morgen früh, aber ich habe schon so ein Gefühl.
-> 내일 아침 확인할 건데, 벌써 느낌이 안 좋아.
+**YUSUF:** Ich prüfe sie in den nächsten Tagen, aber ich habe schon so ein Gefühl.
+> 며칠 안에 확인할 건데, 벌써 느낌이 안 좋아.
 
 **HANNA:** Behalte das Gefühl für dich, bis wir Belege haben.
 > 근거가 생길 때까지 그 느낌은 혼자 간직해.
@@ -877,7 +877,7 @@
 **YUSUF:** Warum hat man die Seiten im gedruckten Findbuch ausgetauscht? Man hätte doch alles verbrennen können.
 > 인쇄본 색인집 쪽은 왜 바꿔치기했을까? 그냥 전부 태워 버릴 수도 있었는데.
 
-**HANNA:** Weil verbrannte Seiten auffallen, ersetzte nicht.
+**HANNA:** Weil verbrannte Seiten auffallen und ausgetauschte nicht.
 > 불탄 쪽은 눈에 띄지만, 교체된 쪽은 안 띄니까.
 
 **YUSUF:** Moment, wie meinst du das?
@@ -961,7 +961,7 @@
 | Frage (질문) | Antwort A | Antwort B | 한국어 (질문 / 대답) |
 |---|---|---|---|
 | Hast du den Beweis gesichert? | Ja. Fotos im Streiflicht, die Seiten in einer säurefreien Mappe und eine Kopie der Benutzerliste. | Ja, ich habe alles fotografiert und die Seiten in eine Mappe gelegt. | 증거는 보전해 뒀어? / 응. 사광 사진, 산성 없는 폴더에 쪽들, 이용자 명단 사본까지. · 응, 다 찍고 폴더에 넣어 뒀어. |
-| Und wer hatte eigentlich zuletzt Zugriff? | Bisher nur die Archivarin Ines Lorenz, ein Kollege aus dem Lesesaal und die Leitung. | Nur Frau Lorenz, ein Kollege aus dem Lesesaal und die Leitung. | 그런데 마지막으로 접근한 사람이 누구죠? / 지금까지는 아키비스트 이네스 로렌츠, 열람실 동료 한 명, 그리고 관장뿐이에요. |
+| Und wer hatte eigentlich zuletzt Zugriff? | Bisher nur die Archivarin Ines Lorenz, ein Kollege aus dem Lesesaal und die Leitung. | Nur Frau Lorenz, ein Kollege aus dem Lesesaal und die Leitung. | 그런데 마지막으로 접근한 사람이 누구죠? / 지금까지는 아키비스트 이네스 로렌츠, 열람실 동료 한 명, 그리고 기관장뿐이에요. |
 | Zahlen Sie bar oder mit Karte? | Mit Karte, bitte. Dann sparen wir uns das Kleingeld. | Ich zahle lieber mit Karte, bitte. | 현금이세요, 카드세요? / 카드로 할게요. 잔돈 안 챙겨도 되니까요. · 카드로 낼게요. |
 | Soll ich mal die Fahrstuhlnische prüfen? | Ja, bitte auch dort. Und schreib auf, was du findest, mit Uhrzeit. | Ja, gern. Aber schreib bitte alles mit Uhrzeit auf. | 승강기 옆 공간도 볼까요? / 네, 거기도요. 찾은 건 시각과 함께 적어 줘요. · 네, 좋아요. 다만 전부 시각과 함께 적어 줘요. |
 | Haben Sie eine Bonuskarte? | Nein, die habe ich leider nicht dabei. | Nein, leider nicht. Aber geben Sie mir bitte noch eine Tüte. | 적립 카드 있으세요? / 아뇨, 지금 안 갖고 있어요. · 아뇨, 없어요. 그런데 봉투 하나 더 주세요. |

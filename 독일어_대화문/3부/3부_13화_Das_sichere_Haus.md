@@ -64,7 +64,7 @@
 **AUMANN:** Gut so. Das kaufen sie uns noch ein paar Stunden ab.
 > 잘했어. 몇 시간은 속아 줄 거야.
 
-**AUMANN:** Übrigens hat Sokolowa der Notrufnummer geschrieben. Sie will heute noch weg.
+**AUMANN:** Übrigens hat Sokolowa an die Notrufnummer geschrieben. Sie will heute noch weg.
 > 참, 소콜로바가 비상 번호로 메시지를 보냈어. 오늘 안에 떠나고 싶대.
 
 **HANNA:** Heute noch? Das ist ja riskant!
@@ -141,7 +141,7 @@
 **PAUL:** Frau Sokolowa, ich bin Paul Hartmann vom Bundesamt für Verfassungsschutz.
 > 소콜로바 씨, 연방헌법보호청의 파울 하르트만입니다.
 
-**PAUL:** Ab jetzt bin ich halt für Ihre Sicherheit mitverantwortlich.
+**PAUL:** Ab jetzt bin ich für Ihre Sicherheit mitverantwortlich.
 > 지금부터는 제가 당신의 안전을 함께 책임집니다.
 
 **SOKOLOWA:** Mein Koffer ist weg, aber mein Gedächtnis ist mitgekommen.
@@ -277,7 +277,7 @@
 **PAUL:** Regel drei, also das Ausgehen: Spaziergänge nur tagsüber und mit Begleitung.
 > 규칙 셋, 즉 외출이에요. 산책은 낮에, 동행이 있을 때만요.
 
-**PAUL:** Das Grundstück verlassen dürfen Sie nicht ohne Absprache, auch nicht mal zum Brötchenholen.
+**PAUL:** Das Grundstück verlassen dürfen Sie nicht ohne Absprache, nicht einmal zum Brötchenholen.
 > 협의 없이는 부지 밖으로 나가실 수 없어요. 빵 사러도 마찬가지예요.
 
 **SOKOLOWA:** Und wenn ich Luft brauche? Ich bin ja keine Gefangene.
@@ -305,10 +305,10 @@
 > 거기선 전부 적어 놓고도 아무도 못 읽게 했죠.
 
 **PAUL:** Bei der Wache wechseln wir uns ab. Heute Nacht übernimmt Hanna die erste Wache.
-> 경계 근무는 번갈아 서요. 오늘 밤 첫 근무는 한나가 맡고.
+> 경계 근무는 번갈아 서요. 오늘 밤 첫 근무는 한나가 맡고요.
 
 **PAUL:** Um zwei löse ich sie ab.
-> 두 시에 내가 교대할게.
+> 두 시에는 제가 교대하고요.
 
 **SOKOLOWA:** Danke. Ich klingle sicher nicht oft, Angst halte ich lieber allein aus.
 > 고마워요. 자주 누르진 않을 거예요. 두려움은 혼자 견디는 편이라서요.
@@ -372,7 +372,7 @@
 **SOKOLOWA:** Verstehe ich gut. Bei uns wird jede Abweichung dokumentiert.
 > 이해해요. 우리 쪽에서도 모든 차이를 기록하니까요.
 
-**SOKOLOWA:** Eine Frage noch: Dürfen die Vorhänge heute Nacht zu bleiben?
+**SOKOLOWA:** Eine Frage noch: Dürfen die Vorhänge heute Nacht zubleiben?
 > 하나만 더요. 오늘 밤 커튼을 닫아 둬도 되나요?
 
 **HANNA:** Sie müssen sie sogar schließen. Nachts sieht man doch Schatten von außen.
@@ -450,7 +450,7 @@
 > 죄송한데 큰 지폐밖에 없어요.
 
 **HANNA:** Schon gut, ich zahle bar. Hier sind neunzig, ich brauche nichts zurück.
-> 괜찮아, 내가 현금으로 낼게요. 여기 90유로예요, 거스름돈은 필요 없어요.
+> 괜찮아, 내가 현금으로 낼게. 여기 90유로요, 거스름돈은 필요 없어요.
 
 **KASSIERERIN:** Schönen Tag noch, und kommen Sie gut nach Hause.
 > 좋은 하루 보내세요. 집까지 조심히 가세요.
@@ -493,8 +493,8 @@
 **SOKOLOWA:** Später leitete ich die Verrechnungskonten-Abteilung.
 > 나중에는 정산 계정 부서를 맡았죠.
 
-**SOKOLOWA:** Wie umständlich der Titel klang, verstand ich eigentlich erst spät.
-> 직함이 얼마나 번거로웠는지는 사실 한참 뒤에야 알았어요.
+**SOKOLOWA:** Wofür der umständliche Titel stand, verstand ich eigentlich erst spät.
+> 그 번거로운 직함이 무엇을 뜻하는지는 사실 한참 뒤에야 알았어요.
 
 **HANNA:** Weil über diese Konten ja Geld floss, das niemand sehen sollte.
 > 그 계정으로 아무도 보면 안 되는 돈이 흘렀으니까요.
@@ -502,8 +502,8 @@
 **HANNA:** Wer hat die Zahlungen eigentlich freigegeben?
 > 그런데 그 지급은 누가 승인했어요?
 
-**SOKOLOWA:** Das kann ich schon heute Abend.
-> 그건 오늘 저녁에 바로 가능해요.
+**SOKOLOWA:** Das weiß ich ganz genau.
+> 그건 정확히 알아요.
 
 **SOKOLOWA:** Jede Freigabe hatte zwei Unterschriften: Dmitris und darüber eine mit blauer Tinte.
 > 승인마다 서명이 둘이었어요. 드미트리의 것과 그 위에 파란 잉크로 쓴 것.
@@ -520,20 +520,20 @@
 **SOKOLOWA:** Es war ein einziger Buchstabe mit Schnörkel: ein «F».
 > 꾸밈이 달린 글자 하나, «F»였어요.
 
-**SOKOLOWA:** Von Weitem sah er halt aus wie ein Vogel mit ausgebreiteten Flügeln.
+**SOKOLOWA:** Von Weitem sah er aus wie ein Vogel mit ausgebreiteten Flügeln.
 > 멀리서 보면 날개를 편 새처럼 보였죠.
 
 **HANNA:** Ein «F» wie Falke. Also stand der Deckname auf jeder Freigabe?
 > 팔케의 «F». 그럼 암호명이 승인서마다 있었다는 거네요?
 
-**SOKOLOWA:** Hunderte Male, jeden Monatsanfang. Im Büro hieß er eben «der Alte».
+**SOKOLOWA:** Hunderte Male, jeden Monatsanfang. Im Büro hieß er «der Alte».
 > 매달 초마다 수백 번이요. 사무실에선 그냥 «노인»이라고 불렀죠.
 
 **SOKOLOWA:** Er hat nie das Büro betreten. Die Papiere kamen per Kurier aus Berlin zurück.
 > 그는 사무실에 온 적이 없어요. 서류는 베를린에서 택배로 돌아왔고요.
 
-**HANNA:** Ach so. Dann hat er nie hier im Haus unterschrieben.
-> 아, 그렇군요. 그럼 그는 이쪽에서 직접 서명한 적이 없네요.
+**HANNA:** Ach so. Dann hat er nie vor Ort unterschrieben.
+> 아, 그렇군요. 그럼 그는 현지에서 직접 서명한 적이 없네요.
 
 ## Szene 8 — Garten hinter dem Haus · 안전가옥 정원, 저녁 식사 전 해 질 무렵
 
@@ -636,7 +636,7 @@
 > 저희는 사워크림을 곁들였지만 쿼크도 거의 같아요, 더 솔직할 뿐이죠.
 
 **HANNA:** Möchten Sie Tee dazu? Ich habe Earl Grey, aber auch frischen Kamillentee.
-> 차 드실래요? 제 얼그레이도 있고 갓 우린 캐모마일도 있어요.
+> 차 드실래요? 얼그레이도 있고 갓 우린 캐모마일도 있어요.
 
 **HANNA:** Kamille ist heute wohl klüger.
 > 오늘은 캐모마일이 더 현명하겠죠.
@@ -672,7 +672,7 @@
 > 하지만 불평은 안 해요. 여기선 적어도 아무도 캐묻지 않으니까요.
 
 **PAUL:** Morgen kaufen wir Dill. Der steht auf der Liste, direkt hinter Sicherheit und Quark.
-> 내일 딜을 사 올게요. 안전과 쿼크 바로 다음에 목록에 올라요.
+> 내일 딜을 사 올게요. 목록에는 안전과 쿼크 바로 다음에 적혀 있어요.
 
 **SOKOLOWA:** Darf ich nach dem Essen noch kurz in den Garten?
 > 식사 후에 잠깐 정원에 나가도 될까요?
@@ -687,7 +687,7 @@
 > 거의 외웠어요.
 
 **PAUL:** Na gut. Dann schlafen Sie gut, Frau Sokolowa.
-> 그럼 됐네요. 푹 주무세요, 소콜로바 씨.
+> 그렇군요. 그럼 푹 주무세요, 소콜로바 씨.
 
 ## Szene 10 — Wohnzimmer, spätabends · 안전가옥, 밤 10시 넘어 첫 본 조사
 
@@ -724,8 +724,8 @@
 **HANNA:** Das passt eben zu allem, was wir haben.
 > 그게 우리가 가진 모든 것과 딱 맞아요.
 
-**HANNA:** Noch etwas: Haben Sie eigentlich vor dem Abend jemandem meinen Namen genannt?
-> 하나 더요. 쪽지가 온 저녁 전에 누군가에게 제 이름을 말했어요?
+**HANNA:** Noch etwas: Haben Sie eigentlich jemandem meinen Namen genannt, bevor der Zettel kam?
+> 하나 더요. 쪽지가 오기 전에 누군가에게 제 이름을 말했어요?
 
 **SOKOLOWA:** Nein, ich schwöre es. Ich kannte ja nur «Frau Weber».
 > 아니요, 맹세해요. 전 «베버 씨»밖에 몰랐어요.
@@ -796,7 +796,7 @@
 > 좋아, 그럼 참석하되 방에 혼자 있진 마. 파울을 데려가.
 
 **KONRAD:** Und versprich mir, dass du dich ja ablösen lässt, wenn du müde bist.
-> 그리고 피곤하면 교대하겠다고 약속해.
+> 그리고 피곤하면 꼭 교대하겠다고 약속해.
 
 **HANNA:** Versprochen. Heute Nacht habe ich die Wache übernommen, um zwei löst Paul mich ab.
 > 약속해요. 오늘 밤은 제가 경계를 맡았고 두 시에 파울이 교대해요.
@@ -821,7 +821,7 @@
 **SOKOLOWA:** Es geht um die Freigabe-Mappe.
 > 승인서 서류철 얘기예요.
 
-**SOKOLOWA:** Dmitri hat sie nie in den Tresor gelegt. Sie lag halt in meinem Schrank.
+**SOKOLOWA:** Dmitri hat sie nie in den Tresor gelegt. Sie lag in meinem Schrank.
 > 드미트리는 그걸 금고에 넣은 적이 없어요. 제 캐비닛에 있었죠.
 
 **HANNA:** Und was haben Sie darin gesehen?
@@ -863,7 +863,7 @@
 **HANNA:** Morgen früh beginnt die förmliche Vernehmung. Ich will jedes Detail im Protokoll haben.
 > 내일 아침 정식 조사가 시작돼요. 모든 세부 사항이 조서에 있었으면 해요.
 
-**SOKOLOWA:** Dann schreibe ich also alles auf. Und wenn ich unterschreibe, dann nur die Wahrheit.
+**SOKOLOWA:** Dann schreibe ich alles auf. Und wenn ich unterschreibe, dann nur die Wahrheit.
 > 그럼 지금 전부 적어 둘게요. 그리고 서명한다면 사실만 서명할게요.
 
 ## Schlüsselausdrücke (핵심 표현)
@@ -879,7 +879,7 @@
 | 7 | die Wache übernehmen | 경계 근무를 맡다 |
 | 8 | jemanden ablösen | 누군가와 교대하다 |
 | 9 | auf der Durchreise sein | 지나가는 길이다 |
-| 10 | Kommen Sie gut nach Hause. | 집까지 잘 가세요. |
+| 10 | Kommen Sie gut nach Hause. | 집까지 조심히 가세요. |
 | 11 | eine Zahlung freigeben | 지급을 승인하다 |
 | 12 | der Deckname | 암호명 |
 | 13 | die förmliche Vernehmung | 정식 조사 |

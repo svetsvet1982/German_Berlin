@@ -62,8 +62,8 @@
 **YUSUF:** Na ja, ich lese halt gern. Vor allem Dinge, die nicht gelesen werden sollen.
 > 뭐, 읽는 건 좋아하니까요. 특히 읽히면 안 되는 것들을요.
 
-**HANNA:** Entschuldigung, also sieben Kaffee bitte, zwei davon mit Milch, dazu einen Tee mit Zitrone, eine Karaffe Wasser und etwas Gebäck.
-> 실례합니다, 커피 일곱 잔 부탁해요, 그중 두 잔은 우유 넣고요. 레몬차 한 잔, 물 한 병, 빵도 같이 주세요.
+**HANNA:** Entschuldigung, sechs Kaffee bitte, zwei davon mit Milch, dazu einen Tee mit Zitrone, eine Karaffe Wasser und etwas Gebäck.
+> 실례합니다, 커피 여섯 잔 부탁해요, 그중 두 잔은 우유 넣고요. 레몬차 한 잔, 물 한 병, 빵도 같이 주세요.
 
 **KELLNER:** Sehr gern. Soll ich alles in den Konferenzraum im ersten Stock bringen?
 > 알겠습니다. 전부 2층 회의실로 가져다드릴까요?
@@ -109,8 +109,8 @@
 **SVEN:** Übrigens, dürfen wir uns duzen? Wer Kaffee und Tafel teilt, braucht keinen Abstand.
 > 그나저나 우리 말 놓을까요? 커피와 칠판을 같이 쓰는 사람에겐 거리가 필요 없죠.
 
-**LOTTE:** Mit Hanna und Yusuf bin ich ja per Du, Herr Albrecht. Das genügt mir vorerst.
-> 한나와 유수프에게는 말을 놓고 있어요, 알브레히트 씨. 당분간은 그걸로 충분해요.
+**LOTTE:** Mit Hanna bin ich ja per Du, Herr Albrecht. Das genügt mir vorerst.
+> 한나와는 말을 놓고 있어요, 알브레히트 씨. 당분간은 그걸로 충분해요.
 
 **SVEN:** Klar, Frau Doktor! Ich sage du, Sie sagen Sie.
 > 물론이죠, 박사님! 저는 말을 놓고 박사님은 존댓말을 쓰세요.
@@ -199,7 +199,7 @@
 > 그 뒤에 누가 있나요?
 
 **ALENA:** Eine GmbH mit gleicher Anschrift am Neustädter Ufer, gleicher Telefonnummer und gleichem Geschäftsführer.
-> 같은 주소(노이슈태터 우퍼), 같은 전화번호, 같은 대표자를 가진 유한책임회사예요.
+> 노이슈태터 우퍼의 같은 주소, 같은 전화번호, 같은 대표자를 가진 유한책임회사예요.
 
 **TOMAS:** Wirklich? Das hat mir niemand gesagt.
 > 정말요? 아무도 말해 주지 않았어요.
@@ -453,8 +453,8 @@
 **KELLNER:** Guten Abend! Sie sind zu siebt?
 > 안녕하세요! 일곱 분이시죠?
 
-**ALENA:** Danke. Ich kenne das Lokal, hier hört nicht jeder mit.
-> 고마워요. 이 가게를 알아요, 여기선 아무나 엿듣지 못해요.
+**ALENA:** Ja, zu siebt. Ich kenne das Lokal, hier hört nicht jeder mit.
+> 네, 일곱 명이에요. 이 가게를 알아요, 여기선 아무나 엿듣지 못해요.
 
 **HANNA:** Setzen wir uns. Was möchten Sie trinken, Efraim? Hier gibt es einen guten Riesling aus Mähren.
 > 앉죠. 뭘 드시겠어요, 에프라임? 여기는 모라비아산 리슬링이 좋아요.
@@ -462,8 +462,8 @@
 **EFRAIM:** Ein Glas Riesling, gern. Zum Essen etwas Leichtes.
 > 리슬링 한 잔이면 좋겠어요. 식사는 가벼운 걸로요.
 
-**KELLNER:** Möchten Sie schon bestellen? Als Tagesgericht gibt es Rinderbrühe mit Leberknödeln, dazu gebratene Forelle oder für Vegetarier einen Pilzgulasch.
-> 주문하시겠어요? 오늘의 요리는 간 경단이 든 소고기 수프, 그 밖에 송어구이, 채식하시는 분께는 버섯 굴라시가 있어요.
+**KELLNER:** Möchten Sie schon bestellen? Als Suppe gibt es Rinderbrühe mit Leberknödeln, als Hauptgericht gebratene Forelle oder für Vegetarier ein Pilzgulasch.
+> 주문하시겠어요? 수프는 간 경단이 든 소고기 수프, 메인은 송어구이, 채식하시는 분께는 버섯 굴라시가 있어요.
 
 **TOMAS:** Ich nehme das Pilzgulasch, dazu Brot.
 > 저는 버섯 굴라시와 빵으로 할게요.
@@ -523,7 +523,7 @@
 > 현명한 분이네, 네 어머니.
 
 **KELLNER:** Die Forelle für Frau Becker, ohne Petersilie für Frau Brenner, das Gulasch für Herrn Vrba, das halbe für Frau Svobodová. Guten Appetit!
-> 송어는 베커 씨, 파슬리 없는 송어는 브레너 박사님, 굴라시는 브르바 씨, 반 인분은 스보보도바 씨입니다. 맛있게 드세요!
+> 송어는 베커 씨, 파슬리 없는 송어는 브레너 씨, 굴라시는 브르바 씨, 반 인분은 스보보도바 씨입니다. 맛있게 드세요!
 
 **HANNA:** Und bringen Sie uns später bitte die Rechnung, getrennt, wenn das möglich ist.
 > 그리고 나중에 계산서는 가능하면 따로따로 부탁합니다.
@@ -538,7 +538,7 @@
 > 그냥 둬, 유수프. 누구에게나 사생활이 있고, 그게 기록이 모르는 우리의 유일한 부분이야.
 
 **KELLNER:** Bitte schön, Ihre Rechnung. Frau Brenner: Forelle, Butter, Mineralwasser, einhundertdreißig Kronen. Herr Landau: Brühe, Riesling, Strudel, einhundertneunzig.
-> 계산서 여기 있습니다. 브레너 박사님은 송어, 버터, 생수 130코루나. 란다우 씨는 수프, 리슬링, 슈트루델 190코루나예요.
+> 계산서 여기 있습니다. 브레너 씨는 송어, 버터, 생수 130코루나. 란다우 씨는 수프, 리슬링, 슈트루델 190코루나예요.
 
 **KELLNER:** Herr Albrecht hat im Voraus bezahlt. Ein Mann draußen hat fünfhundert Kronen gegeben und gesagt, er müsse dringend weg.
 > 알브레히트 씨는 선불로 내셨어요. 밖에 있던 남자분이 500코루나를 주면서 급히 가야 한다고 하셨습니다.
@@ -576,7 +576,7 @@
 > 공증인이 신원을 한 번만 확인하면 드문 일이 아니에요.
 
 **LOTTE:** Ich habe Pixelränder gesehen, die auf eine Kopie deuten.
-> 확대해 보니 복사를 가리키는 픽셀 가장자리가 보였어요.
+> 복사를 가리키는 픽셀 가장자리가 보였어요.
 
 **LOTTE:** Aber das ist kein Beweis. Ich möchte das Original sehen.
 > 하지만 증거는 아니에요. 원본을 보고 싶어요.
@@ -596,8 +596,8 @@
 **HANNA:** Aber den Gedanken nehme ich mit. Alena, wie schnell werden Änderungen im Register eingetragen?
 > 하지만 그 생각은 가져갈게. 알레나, 등기부에는 변경이 얼마나 빨리 등록돼?
 
-**ALENA:** Fast sofort, der Zugriff ist offen.
-> 거의 즉시예요, 접근은 공개돼 있어요.
+**ALENA:** Normalerweise eine Woche, wie gesagt. Aber der Zugriff ist offen, ich sehe jeden Eintrag sofort.
+> 보통은 일주일이에요, 아까 말했듯이요. 하지만 접근은 공개라서 등록되면 바로 볼 수 있어요.
 
 **ALENA:** Ein Programm meldet mir neue Einträge zu bestimmten Namen.
 > 프로그램이 특정 이름의 새 등록을 알려 줘요.
@@ -725,10 +725,10 @@
 > 그때까지는 우리끼리만 알아.
 
 **YUSUF:** Verstanden, Chefin. Mein Mund ist ein Tresor, nur dass mein Tresor manchmal Witze macht.
-> 알겠어요, 팀장님. 제 입은 금고예요, 다만 가끔 농담을 하는 금고죠.
+> 알겠어, 대장. 내 입은 금고야, 다만 가끔 농담을 하는 금고지.
 
 **YUSUF:** Die Witze behalte ich auch.
-> 그 농담도 혼자만 알고 있을게요.
+> 그 농담도 나만 알고 있을게.
 
 **HANNA:** Die Rechnung getrennt, bitte. Das Trinkgeld lege ich dazu.
 > 계산서는 따로 부탁해요. 팁은 제가 얹을게요.
@@ -775,7 +775,7 @@
 > 고마워, 알레나. 오늘은 여기까지.
 
 **HANNA:** Morgen früh: Lotte die Stempel, Alena die Rückstellungsanträge, Yusuf die Datenbanken, Tomáš das Gesellschaftsrecht, Efraim die Aktenzeichen, Sven die Zahlen.
-> 내일 아침까지요. 로테는 도장, 알레나는 반환 신청, 유수프는 데이터베이스, 토마시는 회사법, 에프라임은 문서 번호, 스벤은 숫자예요.
+> 내일 아침 할 일이에요. 로테는 도장, 알레나는 반환 신청, 유수프는 데이터베이스, 토마시는 회사법, 에프라임은 문서 번호, 스벤은 숫자예요.
 
 **TOMAS:** Sven hat sich nicht abgemeldet.
 > 스벤은 퇴장 보고도 없이 갔어요.
@@ -786,14 +786,14 @@
 **HANNA:** Berechtigter Punkt. Ich trage ihn ein.
 > 정당한 지적이에요. 적어 넣을게요.
 
-**HANNA:** Und Sven schreibe ich heute Abend, dass wir sein Essen aufgehoben haben.
+**HANNA:** Und Sven schreibe ich noch heute Nacht, dass wir sein Essen aufgehoben haben.
 > 그리고 스벤에게는 오늘 밤 음식을 보관해 뒀다고 메시지를 보낼게요.
 
 **LOTTE:** Hanna, vorher gebe ich dir meinen alten Satz mit: Sehen Sie genau hin. Nicht nur auf Dokumente, auch auf Menschen.
 > 한나, 가기 전에 내 오래된 문장을 줄게. 자세히 보세요. 문서만이 아니라 사람도요.
 
 **HANNA:** Danke, Lotte. Gute Nacht, ihr alle.
-> 고마워요, 로테. 모두 잘 자요.
+> 고마워, 로테. 다들 잘 자요.
 
 ## Szene 10 — Konferenzraum · 상황판을 채우다
 
@@ -816,7 +816,7 @@
 > 오늘 모든 열에 얼굴이 생겼어. 내일 아침 마음에 걸리는 질문부터 시작할 거야.
 
 **HANNA:** Wer außer uns sieben und den drei Menschen in Berlin wusste von der Wiener Wohnung?
-> 우리 일곱 명과 베를린의 세 사람 말고 빈 아파트를 아는 사람이 또 누구인가.
+> 우리 일곱 명과 베를린의 세 사람 말고 빈 아파트를 또 누가 알았을까?
 
 **ALENA:** Das habe ich auch gedacht.
 > 나도 그렇게 생각했어.
@@ -830,8 +830,8 @@
 **HANNA:** Es ist eine Prüfung der Wege. Wer einen Weg bauen kann, muss wissen, wo es Löcher gibt.
 > 길을 점검하는 거야. 길을 놓을 줄 아는 사람은 어디에 구멍이 있는지도 알아야 해.
 
-**ALENA:** Gute Nacht, Hanna. Sag den anderen bitte, sie sollen mich nicht mehr Frau Doktor nennen, auch nicht im Scherz.
-> 잘 자, 한나. 다른 사람들에게 이제 농담으로라도 박사님이라 부르지 말라고 해 줘.
+**ALENA:** Bevor ich gehe, Hanna: Sag den anderen bitte, sie sollen mich nicht mehr Frau Doktor nennen, auch nicht im Scherz.
+> 가기 전에, 한나. 다른 사람들에게 이제 농담으로라도 박사님이라 부르지 말라고 해 줘.
 
 **HANNA:** Gern, doch noch etwas fürs Protokoll: Alle Funde von heute tragen wir getrennt ein, nach Quelle und Datum. Yusuf die Technik, ich den Rest.
 > 그럴게. 그런데 기록에 하나 더. 오늘의 모든 발견은 출처와 날짜별로 따로 기재해. 기술은 유수프가, 나머지는 내가 맡아.
@@ -869,7 +869,7 @@
 
 ### Nachsprechen — 따라 말하기
 1. Bitte keine Tassen, Yusuf.
-   > 머그잔은 제발 그만, 유수프.
+   > 컵은 안 돼, 유수프.
 2. Moment, da stimmt etwas nicht.
    > 잠깐, 뭔가 이상해요.
 3. Entschuldigt bitte, kurz.

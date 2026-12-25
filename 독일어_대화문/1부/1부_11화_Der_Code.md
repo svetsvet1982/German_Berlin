@@ -5,7 +5,7 @@
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 암호·코드북 해독(구조 분석과 키워드 대입)
 - 일상 대화 장면: Szene 3 (빵집·점심 주문), Szene 7 (마트 계산대), Szene 6 (어머니와 통화), Szene 8·9 (저녁 식사 요리와 설거지)
-- 이전 화 요약: 명부는 1970년대 동독 종이에 최근 레이저 프린터로 인쇄한 사본으로 감정됐다. 파울은 사본 대신 입회 하의 열람을 받아들였고, 유수프는 보정 사진에서 맨 아랫줄이 4471/68처럼 보인다고 했다.
+- 이전 화 요약: 명부는 1970년대 동독 종이에 최근 레이저 프린터로 인쇄한 사본으로 감정됐다. 파울은 사본 대신 입회 열람을 받아들였고, 유수프는 보정 사진에서 맨 아랫줄이 4471/68처럼 보인다고 했다.
 - 다음 화 후크: 해독된 열은 거의 전부 보관소에 실제로 있는 번호지만, 단 한 줄만 보관소에 없다 — 그리고 그 줄만 풀리지 않는다.
 
 ## 등장인물
@@ -33,7 +33,7 @@
 > 뭐, 훨씬 덜 신나잖아.
 
 **HANNA:** Ich nehme dich auch als Menschen, der recht hat. Und die gute Nachricht?
-> 나는 맞는 말을 하는 사람으로도 널 받아줄게. 그래서 좋은 소식은?
+> 나는 맞는 말을 하는 사람으로도 널 받아 줄게. 그래서 좋은 소식은?
 
 **YUSUF:** Mein Rechner hat über Nacht ja dieselbe Nummer herausgerechnet wie gestern.
 > 내 컴퓨터가 밤새 어제와 같은 번호를 계산해 냈어.
@@ -71,8 +71,8 @@
 **HANNA:** Dann gehen wir Spalte für Spalte vor und halten jede Auffälligkeit sofort fest.
 > 그럼 열마다 차례로 보면서 눈에 띄는 점은 바로바로 적어 두자.
 
-**YUSUF:** Einverstanden. Ich führe das Protokoll mit Uhrzeit, das hat sich schon in Zürich bewährt.
-> 동의해. 시간까지 적어서 기록을 쓸게. 취리히에서 이미 효과가 입증된 방식이니까.
+**YUSUF:** Einverstanden. Ich führe das Protokoll mit Uhrzeit, das hat sich schon bewährt.
+> 동의해. 시간까지 적어서 기록을 쓸게. 이미 효과가 입증된 방식이니까.
 
 **HANNA:** Ich lese vor, du schreibst mit. Spalte eins hat vier Ziffern, einen Schrägstrich und zwei Ziffern.
 > 내가 읽을 테니 네가 받아 적어. 첫 번째 열은 네 자리, 사선, 두 자리야.
@@ -323,14 +323,14 @@
 **YUSUF:** D, I, E, U, H, R, G, E, H, T, R, I, C, H, T, I, G. Das sind siebzehn!
 > D, I, E, U, H, R, G, E, H, T, R, I, C, H, T, I, G. 열일곱 글자야!
 
-**HANNA:** Moment mal, das klingt vertraut.
-> 잠깐, 낯익은 소리야.
+**HANNA:** Siebzehn, genau wie ich gehofft habe.
+> 열일곱, 내가 바란 대로야.
 
-**YUSUF:** Das war doch Falk in Dresden.
-> 이건 드레스덴에서 팔크가 한 말이잖아.
+**YUSUF:** Das war doch Falks Losung in Dresden.
+> 이건 드레스덴에서 팔크가 말한 암구호잖아.
 
-**HANNA:** Ja, er hat sie mir als Losung genannt, und ich habe sie auf einem Zettel notiert.
-> 맞아, 그가 암구호로 말했고 나는 메모지에 적어 놨어.
+**HANNA:** Ja, er hat sie mir genannt, und ich habe sie auf einem Zettel notiert.
+> 맞아, 그가 나한테 말해 줬고 나는 메모지에 적어 놨어.
 
 **YUSUF:** Wie hat er sie denn gesagt?
 > 그 사람이 어떻게 말하던데?
@@ -403,8 +403,8 @@
 **HANNA:** Gut. Halte bitte auch fest, dass wir die Losung nur aus Falks eigenem Mund kennen.
 > 좋아. 우리가 그 암구호를 팔크 본인의 입으로만 안다는 것도 적어 둬.
 
-**YUSUF:** Einverstanden, das schreibe ich getrennt auf. Übrigens ist der Druck überall gleich lang, das spricht für ein automatisches Verfahren.
-> 동의해, 따로 적어 둘게. 참, 인쇄 길이가 어디나 똑같은데, 자동화된 방식이라는 얘기야.
+**YUSUF:** Einverstanden, das schreibe ich getrennt auf. Übrigens ist das Layout überall identisch, das spricht für ein automatisches Verfahren.
+> 동의해, 따로 적어 둘게. 참, 서식이 어디나 똑같아서 자동화된 방식으로 보여.
 
 **HANNA:** Dann hat jemand ein polyalphabetisches Verfahren in ein kleines Programm gepackt. Ist das noch die Arbeit eines Archivars aus den Siebzigern?
 > 그럼 누군가 다표식 암호를 작은 프로그램으로 만들었다는 거네. 이게 아직도 칠십 년대 보관소 직원의 솜씨일까?
@@ -436,8 +436,8 @@
 **YUSUF:** Ich lasse die restlichen Zeilen weiterlaufen und gleiche übers Wochenende die Nummern mit Ines' Scans ab.
 > 나머지 줄은 계속 돌려 두고, 주말 동안 번호를 이네스의 스캔과 대조할게.
 
-**HANNA:** Mach das. Ich gehe nach Hause, bevor mir die Zahlen im Schlaf antworten. Am Montag bin ich zurück.
-> 그렇게 해. 숫자가 꿈속에서 대답하기 전에 집에 갈게. 월요일에 돌아올게.
+**HANNA:** Mach das. Ich gehe nach Hause, bevor mir die Zahlen im Schlaf antworten. Am Montag bin ich zurück, am Wochenende besuche ich meine Mutter.
+> 그렇게 해. 숫자가 꿈속에서 대답하기 전에 집에 갈게. 월요일에 돌아올게, 주말엔 어머니를 뵈러 가고.
 
 **YUSUF:** Grüß deine Mutter von mir!
 > 어머니께 안부 전해 줘!
@@ -477,11 +477,11 @@
 **HANNA:** Ich bringe trotzdem die Zutaten mit. Du hast mir ja vor Jahren versprochen, mir das Rezept beizubringen.
 > 그래도 재료는 사 갈게요. 몇 년 전에 레시피를 가르쳐 준다고 약속하셨잖아요.
 
-**RENATE:** Das habe ich wohl, ja. Dann schreib mir auf, was du kaufst. Brauchst du Lauch, oder habe ich noch welchen?
-> 그랬었지. 그럼 뭘 살지 적어 줘. 리크는 필요하니, 아니면 내가 아직 갖고 있니?
+**RENATE:** Das habe ich wohl, ja. Dann sag mir, was du kaufst. Brauchst du Lauch, oder habe ich noch welchen?
+> 그랬었지. 그럼 뭘 살지 말해 줘. 리크는 필요하니, 아니면 내가 아직 갖고 있니?
 
-**HANNA:** Ich nehme Lauch, Kartoffeln, Sahne und Petersilie mit. Salz, Pfeffer und Lorbeer hast du bestimmt zu Hause.
-> 리크, 감자, 생크림, 파슬리를 가져갈게요. 소금, 후추, 월계수 잎은 집에 있으실 거고요.
+**HANNA:** Ich nehme Lauch, Kartoffeln, Zwiebeln, Sahne und Petersilie mit. Salz, Pfeffer und Lorbeer hast du bestimmt zu Hause.
+> 리크, 감자, 양파, 생크림, 파슬리를 가져갈게요. 소금, 후추, 월계수 잎은 집에 있으실 거고요.
 
 **RENATE:** Ja, alles da. Frischer Tee auch.
 > 응, 전부 있어. 새 차도 있고.
@@ -500,8 +500,8 @@
 
 ## Szene 7 — Supermarkt · 슈퍼마켓 계산대, 토요일 오후
 
-**HANNA:** Entschuldigung, ich habe etwas Wichtiges vergessen. Wo finde ich Lauch?
-> 실례합니다, 중요한 걸 잊었어요. 리크는 어디 있나요?
+**HANNA:** Entschuldigung, mir fehlt noch etwas Wichtiges. Wo finde ich Lauch?
+> 실례합니다, 중요한 게 하나 빠졌어요. 리크는 어디 있나요?
 
 **KASSIERERIN:** Heute ausnahmsweise bei den Kräutern, links neben dem Kühlregal.
 > 오늘은 예외로 허브 옆에 있어요, 냉장 진열대 왼쪽이요.
@@ -509,8 +509,8 @@
 **HANNA:** Ach so, danke! Ich hatte die Gemüseabteilung schon zweimal abgesucht.
 > 아, 그렇군요, 고맙습니다! 채소 코너는 이미 두 번 찾아봤거든요.
 
-**KASSIERERIN:** Warten Sie, ich lasse Sie gleich durch. Hinter Ihnen steht ohnehin niemand.
-> 기다리세요, 바로 통과시켜 드릴게요. 어차피 뒤에 아무도 안 섰네요.
+**KASSIERERIN:** Holen Sie ihn ruhig, ich lasse Sie danach gleich durch. Hinter Ihnen steht ohnehin niemand.
+> 가져오세요, 그다음에 바로 계산해 드릴게요. 어차피 뒤에 아무도 안 섰네요.
 
 **HANNA:** Sehr nett, ich hole ihn schnell.
 > 정말 친절하세요, 얼른 가져올게요.
@@ -614,7 +614,7 @@
 > 완벽하지 않아도 절대 안 버려.
 
 **HANNA:** Er hätte sich gefreut, dass du sie noch benutzt. Ich freue mich auch, ehrlich gesagt.
-> 아빠도 아직 쓰시는 걸 기뻐했을 거예요. 저도 솔직히 기뻐요.
+> 엄마가 아직 쓰시는 걸 아빠도 기뻐했을 거예요. 저도 솔직히 기뻐요.
 
 **RENATE:** Komm, die Suppe ist gleich fertig. Den Abwasch machen wir danach zusammen.
 > 자, 수프가 곧 다 돼. 설거지는 그 뒤에 같이 하자.
@@ -639,8 +639,8 @@
 **RENATE:** In der zweiten Schublade, neben den Messern. Nimm bitte heißes Wasser, kalt wird der Topf nie sauber.
 > 두 번째 서랍, 칼 옆에 있어. 뜨거운 물을 써라, 찬물로는 냄비가 절대 안 깨끗해져.
 
-**HANNA:** Klar, mache ich. Du, Mama, ich habe diese Woche viel mit alten Registrierungsnummern aus den Sechzigern und Siebzigern zu tun.
-> 물론이죠. 엄마, 이번 주에는 육십, 칠십 년대 옛 등록 번호를 많이 다뤄요.
+**HANNA:** Klar, mache ich. Du, Mama, ich habe diese Woche viel mit alten Registrierungsnummern aus den Sechzigern bis Achtzigern zu tun.
+> 물론이죠. 엄마, 이번 주에는 육십 년대부터 팔십 년대까지의 옛 등록 번호를 많이 다뤄요.
 
 **RENATE:** Ach ja?
 > 아, 그러니?
@@ -673,7 +673,7 @@
 > 질문 하나만 더요. 아빠는 그때 일 얘기를 하셨어요? 저는 아침 식탁 위의 신문만 기억나요.
 
 **RENATE:** Dein Vater hat wenig erzählt, und ich habe wenig gefragt.
-> 네 아버지는 말씀이 적었고 나도 많이 묻지 않았어.
+> 네 아버지는 말수가 적었고 나도 많이 묻지 않았어.
 
 **HANNA:** Warum so wenig?
 > 왜 그렇게 적었어요?
@@ -712,7 +712,7 @@
 > 별말을, 얘야.
 
 **HANNA:** Beim Rezept nehme ich dich beim Wort: Nächstes Mal koche ich allein, und du kontrollierst nur.
-> 레시피 약속은 그대로 받아들일게요. 다음엔 제가 혼자 끓이고 엄마는 확인만 하세요.
+> 레시피 약속은 꼭 받아낼 거예요. 다음엔 제가 혼자 끓이고 엄마는 확인만 하세요.
 
 ## Szene 10 — Analyseraum · 분석실, 월요일 아침
 
@@ -728,8 +728,8 @@
 **HANNA:** Und die Nummern?
 > 번호는?
 
-**YUSUF:** Die Nummern der ersten Spalte habe ich Spalte für Spalte mit Ines' Findbuch-Scans abgeglichen.
-> 첫 번째 열의 번호를 이네스의 수색 목록 스캔과 열마다 대조했어.
+**YUSUF:** Die Nummern der ersten Spalte habe ich Zeile für Zeile mit Ines' Findbuch-Scans abgeglichen.
+> 첫 번째 열의 번호를 이네스의 수색 목록 스캔과 줄마다 대조했어.
 
 **HANNA:** Und? Wie viele passen?
 > 그래서? 몇 개가 맞아?
@@ -836,7 +836,7 @@
 | 6 | die Häufigkeit der Zeichen | 문자의 빈도 |
 | 7 | der Deckname | 가명(암호명) |
 | 8 | die Registrierungsnummer | 등록 번호 |
-| 9 | Spalte für Spalte abgleichen | 열마다 대조하다 |
+| 9 | Spalte für Spalte vorgehen | 열마다 차례로 살펴보다 |
 | 10 | als Hinweis festhalten | 단서로 기록해 두다 |
 | 11 | etwas auf einem Zettel notieren | 메모지에 적어 두다 |
 | 12 | das Vernichtungsprotokoll | 폐기 조서 |
@@ -856,8 +856,8 @@
    > 내가 읽을 테니 네가 받아 적어.
 5. Das ist völlig in Ordnung, danke.
    > 전혀 문제없어요, 고맙습니다.
-6. Warten Sie, ich lasse Sie gleich durch.
-   > 기다리세요, 바로 통과시켜 드릴게요.
+6. Holen Sie ihn ruhig, ich lasse Sie danach gleich durch.
+   > 가져오세요, 그다음에 바로 계산해 드릴게요.
 7. Lass uns lieber das Thema wechseln.
    > 차라리 화제를 바꾸자.
 8. Wie viele Buchstaben könnte es haben?
@@ -882,4 +882,4 @@
 | Und? Wie viele passen? | Hundertvierzig Nummern gibt es im Archiv. | Hundertvierzig von hundertdreiundvierzig. | 그래서? 몇 개가 맞아? / 백사십 개 번호는 보관소에 있어. · 백사십삼 중 백사십 개야. |
 
 ## 화 끝 한 줄 (Cliffhanger)
-해독된 143줄 중 보관소에 실제로 있는 번호가 140개이고, 풀리지 않는 단 한 줄만 보관소에 없는 번호 4471/68이었다.
+143줄 중 140줄은 보관소에 실제로 있는 번호, 두 줄은 폐기 기록이 있는 번호이고, 풀리지 않는 단 한 줄만 어디에도 없는 번호 4471/68이었다.

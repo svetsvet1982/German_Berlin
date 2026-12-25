@@ -30,7 +30,7 @@
 **KONRAD:** Er ist besser formuliert als manches, was wir selbst schreiben. Frau Maier hat ihn gestern Abend freigegeben.
 > 우리가 직접 쓰는 것보다 잘 쓰여 있더구나. 마이어 검사님이 어제 저녁에 승인했다.
 
-**HANNA:** Dann habe ich schon einen Experten.
+**HANNA:** Dann habe ich schon eine Expertin.
 > 그럼 전문가는 벌써 한 명 확보했네요.
 
 **KONRAD:** Und heute kommt der zweite, oder?
@@ -116,7 +116,7 @@
 **KELLNER:** Guten Morgen! Setzen Sie sich, wohin Sie möchten. Drinnen ist es ja ruhiger, draußen scheint die Sonne.
 > 안녕하세요! 원하시는 곳에 앉으세요. 안쪽이 더 조용하고 바깥엔 햇살이 있어요.
 
-**HANNA:** Danke. Wir nehmen den Tisch an der Wand. Ich erwarte noch jemanden.
+**HANNA:** Danke. Ich nehme den Tisch an der Wand. Ich erwarte noch jemanden.
 > 감사합니다. 벽 쪽 테이블로 할게요. 한 분을 더 기다리고 있어요.
 
 **SVEN:** Frau Becker? Sven Albrecht.
@@ -140,7 +140,7 @@
 **SVEN:** Einen Cappuccino und ein Stück Käsekuchen.
 > 카푸치노와 치즈 케이크 한 조각이요.
 
-**SVEN:** Und ein Glas Leitungswasser, bitte, ohne Eis. Ich habe Zahlen im Kopf, da brauche ich halt etwas Klares im Glas.
+**SVEN:** Und ein Glas Leitungswasser, bitte, ohne Eis. Ich habe Zahlen im Kopf, da brauche ich etwas Klares im Glas.
 > 그리고 얼음 없는 수돗물도 한 잔요. 머릿속에 숫자가 가득해서 잔 속은 맑은 게 필요해요.
 
 **HANNA:** Filterkaffee und ein Croissant, bitte.
@@ -177,7 +177,7 @@
 > 그래서 제 숫자들도 그를 좋아하죠.
 
 **SVEN:** Na ja, kommen wir zum Wesentlichen, sobald der Kaffee da ist.
-> 하지만 커피가 오면 본론으로 들어가죠.
+> 자, 커피가 오면 본론으로 들어가죠.
 
 ## Szene 3 — Das Gespräch, erster Teil · 같은 날 오전, 같은 카페
 
@@ -187,7 +187,7 @@
 **SVEN:** Eine Gruppe wofür?
 > 무슨 그룹이요?
 
-**HANNA:** Sie untersucht also ein Stiftungsgeflecht aus Zürcher Unterlagen.
+**HANNA:** Sie untersucht ein Stiftungsgeflecht aus Zürcher Unterlagen.
 > 취리히 자료로 드러난 재단 네트워크를 조사하는 그룹이에요.
 
 **HANNA:** Unabhängig, aber mit Rückendeckung der Bundesanwaltschaft.
@@ -235,8 +235,8 @@
 **HANNA:** Und Ihre Kollegen?
 > 동료들은요?
 
-**SVEN:** Aber ich habe mehr Fehler gefunden.
-> 하지만 제가 더 많은 오류를 찾았죠.
+**SVEN:** Die lachen darüber. Aber ich habe mehr Fehler gefunden.
+> 비웃죠. 하지만 제가 더 많은 오류를 찾았죠.
 
 **HANNA:** Genau die Haltung, die wir brauchen. Darf ich Ihnen eine gelöschte Zahlenreihe zeigen?
 > 바로 우리에게 필요한 태도예요. 지워진 숫자 열을 하나 보여 드려도 될까요?
@@ -250,7 +250,7 @@
 **SVEN:** Wie viele sind lesbar?
 > 몇 자리가 읽히죠?
 
-**HANNA:** Acht, ja. Vier fehlen.
+**HANNA:** Acht. Vier fehlen.
 > 여덟 자리요. 네 자리는 없어요.
 
 **SVEN:** Das Format kenne ich. Es ist das alte Kontenschema einer österreichischen Bank.
@@ -315,8 +315,8 @@
 **SVEN:** Und der dritte Punkt?
 > 세 번째 점은요?
 
-**HANNA:** Den kann ich Ihnen nicht abnehmen. Ich sage Ihnen ehrlich die Wahrheit: Es gibt ein Risiko.
-> 그건 덜어 드릴 수 없어요. 진실을 말씀드리면, 위험은 있습니다.
+**HANNA:** Den kann ich Ihnen nicht abnehmen. Ich sage Ihnen ehrlich: Es gibt ein Risiko.
+> 그건 덜어 드릴 수 없어요. 솔직히 말씀드리면, 위험은 있습니다.
 
 **HANNA:** Aber Ihr Name taucht in keinem öffentlichen Dokument auf. Ihre Tochter weiß nur, was Sie ihr erzählen.
 > 다만 선생님 이름은 어떤 공개 문서에도 나오지 않아요. 따님은 선생님이 말해 주는 만큼만 알게 됩니다.
@@ -351,7 +351,7 @@
 **HANNA:** Dann wissen Sie, dass wir es ernst nehmen. Was haben Sie in Wien gelernt, das Sie heute noch benutzen?
 > 그럼 우리가 진지하게 다룬다는 걸 아시겠네요. 빈에서 배운 것 중 지금도 쓰시는 게 있나요?
 
-**SVEN:** Dass Geld in Österreich eben eine Familie hat. Man fragt nicht, woher es kommt, sondern wer mit wem verwandt ist.
+**SVEN:** Dass Geld in Österreich eine Familie hat. Man fragt nicht, woher es kommt, sondern wer mit wem verwandt ist.
 > 오스트리아에서는 돈에도 가족이 있다는 거요. 어디서 왔는지 묻지 않고 누가 누구와 친척인지를 묻죠.
 
 **SVEN:** Dazu die Wiener Kaffeehauskultur. Wenn Sie Wien brauchen, bin ich nützlicher, als Sie denken.
@@ -369,13 +369,13 @@
 ## Szene 5 — Die Rechnung · 같은 날 오전, 같은 카페 (일상 장면)
 
 **NACHBARIN:** Hast du die Anzeige gesehen? Zwei Zimmer, zweiundsechzig Quadratmeter, Altbau, Kaltmiete neunhundertachtzig. Fast geschenkt!
-> 광고 봤어? 방 두 개, 62제곱미터, 구건물, 콜트미테 980. 거의 공짜야!
+> 광고 봤어? 방 두 개, 62제곱미터, 구건물, 기본 월세 980. 거의 공짜야!
 
-**NACHBAR:** Neunhundertachtzig kalt, ja. Dazu Nebenkosten, Heizung und die Kaution von drei Monatsmieten.
-> 콜트미테 980이지. 거기에 부대비용, 난방, 석 달치 보증금까지.
+**NACHBAR:** Neunhundertachtzig kalt, ja. Dazu Nebenkosten, Heizung und die Kaution von zwei Monatsmieten.
+> 기본 월세만 980이지. 거기에 부대비용, 난방, 두 달치 보증금까지.
 
-**NACHBAR:** Du zahlst fast tausendfünfhundert, bevor du den ersten Karton auspackst.
-> 첫 상자를 풀기도 전에 거의 1,500을 내야 해.
+**NACHBAR:** Du zahlst fast dreitausend, bevor du den ersten Karton auspackst.
+> 첫 상자를 풀기도 전에 거의 3,000을 내야 해.
 
 **SVEN:** Entschuldigen Sie, wenn ich mich einmische. Ich bin Rechnungsprüfer und kann nicht anders.
 > 끼어들어 미안해요. 전 회계 감사 일을 해서 어쩔 수 없네요.
@@ -389,8 +389,8 @@
 **NACHBARIN:** Ich nehme die Frage mit.
 > 그 질문 가져갈게요.
 
-**HANNA:** Er kann es eben nicht lassen. Er hat gerade eine Wohnung gerettet.
-> 이분은 그냥 참지를 못하세요. 방금 집 한 채를 구했네요.
+**HANNA:** Sie können es wohl nicht lassen. Sie haben gerade eine Wohnung gerettet.
+> 정말 참지를 못하시네요. 방금 집 한 채를 구하셨어요.
 
 **SVEN:** Berufskrankheit der Rechnungsprüfer. Bei einer falschen Summe juckt es mir in den Fingern.
 > 회계 감사인의 직업병이에요. 틀린 합계를 보면 손이 근질거려요.
@@ -407,8 +407,8 @@
 **HANNA:** Ich zahle bar. Hier, fünf Euro, der Rest ist ebenfalls für Sie.
 > 저는 현금으로 낼게요. 여기 5유로, 나머지도 가지세요.
 
-**SVEN:** Also, Frau Becker, ich möchte nicht gehen, ohne Ihnen eine Zusage in Aussicht zu stellen. Zwei Dinge möchte ich noch klären.
-> 베커 씨, 승낙을 암시하지 않고 가고 싶진 않아요. 두 가지만 더 정리하고 싶어요.
+**SVEN:** Also, Frau Becker, ich möchte nicht gehen, ohne Ihnen eine Zusage in Aussicht zu stellen. Drei Dinge möchte ich noch klären.
+> 베커 씨, 승낙을 암시하지 않고 가고 싶진 않아요. 세 가지만 더 정리하고 싶어요.
 
 **HANNA:** Würden Sie mich in einer Stunde in Ihrem Büro empfangen? Ich bringe den Kollegen mit, der die Rohdaten aufbereitet hat.
 > 한 시간 뒤에 사무실에서 맞아 주시겠어요? 원자료를 처리한 동료를 데려갈게요.
@@ -424,14 +424,14 @@
 **YUSUF:** Ich bin Yusuf, und ich entschuldige mich für den Schweiß. Drei Stockwerke ohne Aufzug sind für mich ein Härtefall.
 > 유수프예요, 땀 흘린 점 사과드려요. 엘리베이터 없는 3층은 제겐 극한 상황이에요.
 
-**SVEN:** Willkommen, Yusuf. Sag Du, ich bin Sven. Der Stuhl hier steht stabil, solange man nicht zu viel erzählt.
-> 어서 와, 유수프. 반말해, 난 스벤이야. 이 의자는 말을 너무 많이 하지 않으면 튼튼해.
+**SVEN:** Willkommen, Yusuf. Sag einfach du, ich bin Sven. Der Stuhl hier steht stabil, solange man nicht zu viel erzählt.
+> 어서 와, 유수프. 그냥 말 놔, 난 스벤이야. 이 의자는 말을 너무 많이 하지 않으면 튼튼해.
 
 **YUSUF:** Dann bin ich ja in Gefahr. Hier: das Infrarotbild, die Rohdaten, meine Rekonstruktion. Alle Schritte sind protokolliert.
 > 그럼 난 위험하네. 여기 적외선 영상, 원자료, 내 복원본이야. 모든 단계가 기록돼 있어.
 
 **SVEN:** Ich liebe dich dafür! Eine Rekonstruktion, die sagt, wie man sie widerlegt.
-> 정말 고마워! 어떻게 반박하는지까지 알려 주는 복원이라니.
+> 그래서 널 좋아한다니까! 어떻게 반박하는지까지 알려 주는 복원이라니.
 
 **SVEN:** Frau Becker, ich darf doch Hanna sagen? Mit so wenig Papier ist Förmlichkeit ein Luxus.
 > 베커 씨, 한나라고 불러도 될까요? 서류가 이렇게 적으면 격식은 사치예요.
@@ -454,8 +454,8 @@
 **SVEN:** Yusuf, hast du die Stiftungstabelle dabei?
 > 유수프, 재단 표 가져왔어?
 
-**YUSUF:** Hier. Sieben Stiftungen, siebenmal derselbe Name, den habe ich eben abgedeckt. Meine Chefin hat die Linien aufs Whiteboard zeichnen lassen.
-> 여기. 재단 일곱 곳, 같은 이름이 일곱 번, 이름은 가려 놨어. 팀장님이 화이트보드에 선을 그리게 했어.
+**YUSUF:** Hier. Sieben Stiftungen, siebenmal derselbe Name, den habe ich eben abgedeckt. Die Linien habe ich aufs Whiteboard gezeichnet, meine Chefin hat die Pfeile nummeriert.
+> 여기. 재단 일곱 곳, 같은 이름이 일곱 번, 이름은 가려 놨어. 선은 내가 화이트보드에 그렸고, 팀장님이 화살표에 번호를 붙였어.
 
 **HANNA:** Den Namen nennen wir erst nach der Verschwiegenheitserklärung, Herr Albrecht.
 > 이름은 비밀 유지 서약서 뒤에 말씀드리겠습니다, 알브레히트 씨.
@@ -472,8 +472,8 @@
 **SVEN:** C überweist achtzigtausend zurück an A, als «Rückzahlung». Siehst du? Das Geld ist im Kreis gelaufen, und jede Station hat etwas abgezweigt.
 > C가 8만을 A에 「상환」으로 돌려보내. 보여? 돈이 원을 돌았고 각 단계에서 조금씩 빠져나갔어.
 
-**YUSUF:** Das ist ja ein Kreisverkehr. Und niemand schaut, wie viele Autos am Ende aussteigen.
-> 로터리네. 그리고 마지막에 차가 몇 대 내리는지 아무도 안 봐.
+**YUSUF:** Das ist ja ein Kreisverkehr. Und niemand zählt, wie viele Autos am Ende wieder herauskommen.
+> 로터리네. 그리고 마지막에 차가 몇 대 나오는지 아무도 안 세.
 
 **SVEN:** Schöner Vergleich. Fachsprachlich heißt es Kreisgeschäft oder Round-Tripping.
 > 좋은 비유야. 전문 용어로는 순환 거래, 라운드 트리핑이라고 해.
@@ -481,7 +481,7 @@
 **HANNA:** Und wozu soll das gut sein?
 > 그건 무엇을 위한 거죠?
 
-**SVEN:** Es verschleiert eben Herkunft und Rechtsgrund. Jede Buchung ist unauffällig, nur im Ganzen sieht man: Das Geld kommt nirgends an.
+**SVEN:** Es verschleiert Herkunft und Rechtsgrund. Jede Buchung ist unauffällig, nur im Ganzen sieht man: Das Geld kommt nirgends an.
 > 출처와 법적 근거를 숨겨요. 각 거래는 눈에 띄지 않고 전체를 봐야 돈이 어디에도 도착하지 않는다는 게 보이죠.
 
 **HANNA:** Und warum braucht man dafür eine Stiftung in Wien?
@@ -501,8 +501,8 @@
 
 ## Szene 7 — Svens Bedingungen · 같은 날 이른 오후, Svens Büro
 
-**SVEN:** Also, zu den zwei Punkten aus dem Café. Zweitens: Die Kosten rechne ich selbst ab, ich will nicht zwei Monate auf die Erstattung warten.
-> 그럼 카페에서 예고한 두 가지입니다. 두 번째, 비용은 제가 직접 정산할게요. 환급을 두 달씩 기다리고 싶지 않아요.
+**SVEN:** Also, zu den drei Punkten aus dem Café. Erstens: Die Kosten rechne ich selbst ab, ich will nicht zwei Monate auf die Erstattung warten.
+> 그럼 카페에서 예고한 세 가지입니다. 첫 번째, 비용은 제가 직접 정산할게요. 환급을 두 달씩 기다리고 싶지 않아요.
 
 **HANNA:** Wie stellen Sie sich das vor?
 > 어떻게 하실 생각이세요?
@@ -543,8 +543,8 @@
 **SVEN:** Perfekt. Das ist wie eine Nebenkostenabrechnung: Jede Zeile hat einen Beleg.
 > 완벽해요. 부대비용 정산서처럼 한 줄 한 줄 영수증이 있는 거죠.
 
-**SVEN:** Der Tresor gehört ins Gruppenquartier, nicht zu mir. Ich brauche einen Schlüssel und eine Kopie für den Notfall.
-> 금고는 제 집이 아니라 그룹 거점에 있어야 해요. 열쇠와 비상용 사본이 필요하고요.
+**SVEN:** Zweitens: Der Tresor gehört ins Gruppenquartier, nicht zu mir. Ich brauche einen Schlüssel und eine Kopie für den Notfall.
+> 두 번째, 금고는 제 집이 아니라 그룹 거점에 있어야 해요. 열쇠와 비상용 사본이 필요하고요.
 
 **HANNA:** Wir bekommen voraussichtlich eine sichere Unterkunft in Lichtenberg. Wer dort einen Schlüssel erhält, entscheidet ja Herr Weiß.
 > 리히텐베르크에 안전한 거점을 얻을 예정이에요. 거기서 누가 열쇠를 받을지는 바이스 씨가 정해요.
@@ -555,8 +555,8 @@
 **HANNA:** Ja, und ich verlange eine Kopie der Liste der Schlüsselinhaber.
 > 네, 열쇠 소지자 명단 사본도 요구할게요.
 
-**YUSUF:** Und die letzte Bedingung, Sven? Hanna sagt, es gibt noch eine.
-> 그럼 마지막 조건은, 스벤? 한나가 하나 더 있다고 하던데.
+**YUSUF:** Und die letzte Bedingung, Sven? Du hattest drei angekündigt.
+> 그럼 마지막 조건은, 스벤? 세 가지라고 했잖아.
 
 **SVEN:** Die dritte ist die einfachste: Ich will alles lesen, was die Gruppe bekommt.
 > 세 번째가 가장 간단해. 그룹이 받는 모든 걸 읽고 싶어.
@@ -660,7 +660,7 @@
 > 그래서 뭐라고 답했니?
 
 **HANNA:** Ich habe ihm die Wahrheit gesagt und nichts schöngeredet. Das hat ihm gefallen.
-> 진실을 말했고 아무것도 미화하지 않았어요. 그는 그게 마음에 들었대요.
+> 진실을 말했고 아무것도 미화하지 않았어요. 그는 그걸 마음에 들어 했어요.
 
 **HANNA:** Er hat auch angeboten, nach Wien zu reisen, weil er dort noch Kontakte hat.
 > 빈에 아직 연락처가 있어서 직접 출장 가겠다고도 제안했어요.
@@ -675,7 +675,7 @@
 > 옳다, 보안상으로도. 하지만 그 연락처는 올바른 경로로 연결하면 쓸모가 있겠지.
 
 **HANNA:** Seine Reise muss ja über dich laufen, habe ich ihm gesagt. Er hat nur nach dem Zeitrahmen gefragt.
-> 그의 출장은 부장님을 거쳐야 한다고 말했어요. 그는 일정만 물었어요.
+> 그의 출장은 콘라트를 거쳐야 한다고 말했어요. 그는 일정만 물었어요.
 
 **KONRAD:** Gut. Ich bereite die Unterlagen vor, und du schickst ihm heute noch den Vertrag.
 > 좋다. 내가 서류를 준비할 테니 오늘 안에 그에게 계약서를 보내라.
@@ -730,8 +730,8 @@
 **LOTTE:** Ein Herr in Wien, Ende siebzig. Ich habe ihn vor zwanzig Jahren in einem Verfahren kennengelernt.
 > 빈에 사는 70대 후반 신사예요. 20년 전 어떤 소송에서 알게 됐어요.
 
-**LOTTE:** Er sammelte Dokumente, die andere für verloren hielten. Jedes Papier prüft er, als wäre es sein eigenes Gutachten.
-> 다른 사람들이 분실됐다고 여기던 문서를 모았어요. 손에 쥔 모든 종이를 자기 감정서처럼 검토하는 분이죠.
+**LOTTE:** Er sammelt Dokumente, die andere für verloren halten. Jedes Papier prüft er, als wäre es sein eigenes Gutachten.
+> 다른 사람들이 분실됐다고 여기는 문서를 모으는 분이에요. 손에 쥔 모든 종이를 자기 감정서처럼 검토하는 분이죠.
 
 **SVEN:** Ich kenne ihn aus meiner Wiener Zeit, man spricht ihn aus Respekt ungern an. Wenn jemand diese Stiftung kennt, dann er.
 > 저는 빈 시절에 알았어요. 존경심 때문에 말 걸기가 꺼려지는 분이죠. 이 재단을 아는 사람이 있다면 그분이에요.
@@ -749,7 +749,7 @@
 > 그리고 절대 이메일로 던지면 안 되는 질문이에요. 저라면 직접 찾아가겠어요.
 
 **SVEN:** Wenn du erlaubst, Hanna, sage ich dir mal, was ich als Erstes fragen würde.
-> 허락한다면, 한나, 제가 먼저 뭘 물을지 말해 줄게요.
+> 괜찮다면, 한나, 내가 제일 먼저 뭘 물을지 말해 줄게.
 
 **HANNA:** Gern. Was denn?
 > 그래. 뭔데?
@@ -757,7 +757,7 @@
 **SVEN:** «Wer hat 1958 die Rechnungen der Lindenhof-Stiftung unterschrieben?»
 > 「1958년에 린덴호프 재단의 계산서에 누가 서명했습니까?」
 
-**HANNA:** Das ist eine gute Frage, ja, vor allem wegen der Unterschriftsspur am unteren Rand.
+**HANNA:** Das ist eine gute Frage, vor allem wegen der Unterschriftsspur am unteren Rand.
 > 좋은 질문이에요, 특히 아래쪽 서명 흔적 때문에요.
 
 **HANNA:** Wir sprechen morgen im größeren Kreis darüber. Ich danke Ihnen beiden. Gute Nacht.
@@ -765,8 +765,8 @@
 
 ## Szene 10 — Die Septett-Tafel · 같은 날 밤, 3.17호실
 
-**YUSUF:** So, Chefin. Zwei Namen stehen auf der Tafel, fünf Kästchen sind noch leer. Brenner, Albrecht.
-> 자, 팀장님. 칠판에 이름이 둘이고 다섯 칸은 비어 있어요. 브렌너, 알브레히트.
+**YUSUF:** So, Chefin. Zwei Namen stehen auf der Tafel, drei Kästchen sind noch leer. Brenner, Albrecht.
+> 자, 팀장님. 칠판에 외부 전문가 이름이 둘이고 세 칸은 비어 있어요. 브렌너, 알브레히트.
 
 **HANNA:** Das dritte Kästchen füllen wir ja mit einem Mann in Wien. Den spreche ich vorsichtig an, wie ein Dokument, das sich auflösen könnte.
 > 세 번째 칸은 빈에 사는 한 남자로 채우게 될 거야. 부서질 수 있는 문서처럼 조심스럽게 접근할 거야.
@@ -792,8 +792,8 @@
 **YUSUF:** Es sei denn, du suchst schon wieder Probleme, wo keine sind. Das ist deine Berufskrankheit.
 > 문제없는 곳에서 또 문제를 찾는 거 아니면 말이야. 그건 네 직업병이기도 하고.
 
-**HANNA:** Vielleicht. Ich schreibe mir auf, dass ich mir das nicht merken will.
-> 어쩌면. 이걸 기억하고 싶지 않다고 적어 둘게.
+**HANNA:** Vielleicht. Ich schreibe es trotzdem auf, damit ich es später prüfen kann.
+> 어쩌면. 그래도 나중에 확인할 수 있게 적어 둘게.
 
 **YUSUF:** Soll ich dir mal verraten, was mir an Sven gefällt?
 > 스벤의 어떤 점이 마음에 드는지 말해 줄까?
@@ -824,8 +824,8 @@
 **HANNA:** Dann nehme ich das Roggenbrot, die Butter und den Sechserkarton.
 > 그럼 호밀빵, 버터, 여섯 개짜리 상자로 할게요.
 
-**HANNA:** Und eine Packung Kamillentee, bitte. Ich brauche vor dem Schlafen halt etwas Beruhigendes.
-> 자기 전에 진정되는 게 필요해서요.
+**HANNA:** Und eine Packung Kamillentee, bitte. Ich brauche vor dem Schlafen etwas Beruhigendes.
+> 그리고 캐모마일 차도 한 상자 주세요. 자기 전에 진정되는 게 필요해서요.
 
 **VERKÄUFER:** Kamille ist im obersten Regal. Das macht zusammen zwölf Euro dreißig. Bar oder mit Karte?
 > 캐모마일은 맨 위 선반에 있어요. 합해서 12유로 30센트예요. 현금이세요, 카드세요?

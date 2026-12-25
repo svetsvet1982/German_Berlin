@@ -1,10 +1,10 @@
 # 2부 8화 — Die Stiftungskarte (재단 지도)
 
 - 시즌: 2부 «Die Sieben» · 8/15화
-- 무대: 빈 카페(Kaffeehaus), 문구점, 빈 임시 작전실(안전 아파트)
+- 무대: 빈 카페(Kaffeehaus), 문구점, 슈퍼마켓, 빈 임시 작전실(안전 아파트)
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 네트워크 분석과 자금 흐름 지도화(Follow the money, Netzwerkanalyse) — 노드·엣지·중심성, 출처 등급 분류 체계
-- 일상 대화 장면: Szene 1 (빈 카페에서 Melange·Apfelstrudel 주문과 계산), Szene 3 (문구점에서 카드와 펜 구입)
+- 일상 대화 장면: Szene 1 (빈 카페에서 Melange·Apfelstrudel 주문과 계산), Szene 3 (문구점에서 카드와 펜 구입), Szene 9 (슈퍼마켓에서 장보기와 계산)
 - 이전 화 요약: 7화에서 한나와 Efraim은 증인 Helga Moser의 인지 면담에서 «금요일의 가방» 진술과 방문 기록장을 확보하고 봉인했다. 그날 밤 요양 아파트 앞에서 «옛 동지 안전 서비스» 스티커가 붙은 차량이 발견되었다.
 - 다음 화 후크: 지도의 끝에 프라하 소재 «Kanzlei Weiß-Kral»이 표기되고, Tomáš Vrba가 그 사무소 소속이었던 전력이 확인된다. 그는 동시에 팀에 필요한 전문가다.
 
@@ -41,19 +41,16 @@
 **HANNA:** Beim Frühstück bin ich bescheiden, aber den Apfelstrudel soll man hier probiert haben.
 > 아침은 간단히 먹는 편인데, 여기 사과 슈트루델은 꼭 먹어 봐야 한대요.
 
-**SVEN:** Also bestelle ich den Strudel für uns beide und einen kleinen Braunen.
-> 그럼 슈트루델은 둘이 먹을 걸로 시키고, 나는 작은 브라우너로 할게.
+**SVEN:** Dann nehme ich den Strudel auch und dazu einen kleinen Braunen.
+> 그럼 나도 슈트루델을 먹고, 작은 브라우너를 시킬게.
 
 **SVEN:** Entschuldigen Sie, Herr Ober! Zweimal Apfelstrudel mit Schlag, eine Melange, ein kleiner Brauner, zwei Wasser.
 > 실례합니다, 웨이터님! 휘핑크림 곁들인 사과 슈트루델 두 조각, 멜랑주, 작은 브라우너, 물 두 잔이요.
 
-**KELLNER:** Sehr gern, kommt sofort.
-> 알겠습니다, 바로 가져오겠습니다.
+**KELLNER:** Sehr gern, kommt sofort. Möchten Sie getrennt oder gemeinsam zahlen? Bei Gruppen muss ich das vorher wissen.
+> 알겠습니다, 바로 가져오겠습니다. 계산은 따로 하시나요, 함께 하시나요? 단체 손님은 미리 알아야 해서요.
 
-**KELLNER:** Möchten Sie getrennt oder gemeinsam zahlen? Bei Gruppen muss ich das eben vorher wissen.
-> 계산은 따로 하시나요, 함께 하시나요? 단체 손님은 미리 알아야 해서요.
-
-**SVEN:** Gemeinsam, bitte. Ich brauche halt eine Quittung mit Datum und Name des Lokals.
+**SVEN:** Gemeinsam, bitte. Ich brauche eine Quittung mit Datum und Name des Lokals.
 > 함께 부탁합니다. 그리고 날짜와 가게 이름이 적힌 제대로 된 영수증이 필요해요.
 
 **KELLNER:** Mit Datum und Stempel, verstanden.
@@ -74,8 +71,8 @@
 **SVEN:** Wir sagen doch du, Hanna! Das habe ich dir beim ersten Treffen angeboten, und ich bin hartnäckig.
 > 우린 말 놓기로 했잖아, 한나! 처음 만났을 때 제안했는데, 나는 끈질기거든.
 
-**HANNA:** Ach ja, richtig.
-> 아, 맞아요.
+**HANNA:** Ach ja, richtig. Entschuldige, ich gewöhne mich noch daran.
+> 아, 맞다. 미안, 아직 익숙해지는 중이야.
 
 **SVEN:** Die Reise war angenehm. Ich habe im Zug die Bankauszüge noch einmal durchgesehen.
 > 여행은 편했어. 기차에서 은행 거래 내역을 다시 훑어봤지.
@@ -86,8 +83,8 @@
 **SVEN:** Fast. Zahlen sind für mich wie ein Wiegenlied.
 > 거의. 나한테 숫자는 자장가 같거든.
 
-**HANNA:** Du hast recht, entschuldige. Ich gewöhne mich noch daran. Also gut, dann eben du. Da kommt unsere Bestellung, und der Strudel sieht gefährlich gut aus.
-> 맞아, 미안. 아직 익숙해지는 중이야. 그래, 그럼 말 놓을게. 주문한 게 나왔네, 슈트루델이 위험할 만큼 맛있어 보인다.
+**HANNA:** Also gut, dann eben du. Da kommt unsere Bestellung, und der Strudel sieht gefährlich gut aus.
+> 그래, 그럼 말 놓을게. 주문한 게 나왔네, 슈트루델이 위험할 만큼 맛있어 보인다.
 
 **KELLNER:** Bitte sehr: Melange, kleiner Brauner und zweimal Strudel mit Schlag. Das Wasser dazu, wie es sich gehört.
 > 여기 있습니다. 멜랑주, 작은 브라우너, 휘핑크림 곁들인 슈트루델 두 개요. 물은 격에 맞게 함께 드립니다.
@@ -104,22 +101,22 @@
 **SVEN:** Einverstanden, du bist die Chefin.
 > 알겠어, 네가 팀장이니까.
 
-**SVEN:** Herr Ober, zahlen bitte! Zehn Prozent Trinkgeld, wie hier eben üblich, aber getrennt auf dem Beleg.
-> 웨이터님, 계산해 주세요! 팁은 여기 관례대로 10퍼센트인데, 영수증에는 따로 표시해 주세요.
+**SVEN:** Herr Ober, zahlen bitte! Ich runde auf, wie hier üblich, aber das Trinkgeld bitte getrennt auf dem Beleg.
+> 웨이터님, 계산해 주세요! 여기 관례대로 올림해서 낼 건데, 팁은 영수증에 따로 표시해 주세요.
 
 **KELLNER:** Das macht vierundzwanzig Euro achtzig. Bei sechsundzwanzig Euro bedanke ich mich herzlich. Hier ist Ihre Quittung mit Stempel, wie gewünscht.
 > 24유로 80센트입니다. 26유로로 올려 주시면 고맙겠습니다. 요청하신 대로 도장 찍힌 영수증입니다.
 
 ## Szene 2 — Auf dem Weg zur Wohnung · 아파트로 가는 길, 오전
 
-**HANNA:** Paul hat heute Morgen angerufen. Also, das Kennzeichen des Wagens vor dem Seniorenheim gehört einer Leasinggesellschaft in Wiener Neustadt.
+**HANNA:** Paul hat heute Morgen angerufen. Das Kennzeichen des Wagens vor dem Seniorenheim gehört einer Leasinggesellschaft in Wiener Neustadt.
 > 오늘 아침에 폴이 전화했어. 요양원 앞 차량 번호판은 비너노이슈타트의 리스 회사 소유래.
 
 **SVEN:** Leasing, aha. Und der Mieter?
-> 리스라, 아하. 임차인은요?
+> 리스라, 아하. 임차인은?
 
 **HANNA:** Der Mieter ist ja eine Briefkastenfirma, und der Geschäftsführer ist offiziell ein Student.
-> 임차인은 우편함뿐인 작은 회사고, 대표는 공식적으로 대학생이야.
+> 임차인은 서류상 껍데기 회사고, 대표는 공식적으로 대학생이야.
 
 **SVEN:** Ein Student als Geschäftsführer? Na, ein klassisches Vehikel. Wer Geld verschieben will, sucht Leute, die nichts besitzen und nichts verlieren können.
 > 학생이 대표라니? 전형적인 수법이야. 돈을 옮기려는 사람은 가진 게 없어서 잃을 것도 없는 사람을 찾지.
@@ -134,7 +131,7 @@
 > 그래, 길은 절대 비밀스럽지 않으니까.
 
 **HANNA:** Erzähl mal, was noch?
-> 말해 봐요, 또 뭐가 있죠?
+> 말해 봐, 또 뭐가 있어?
 
 **SVEN:** Nur so viel: Es sind sieben Knoten und etwa dreißig Kanten. Einer der Knoten ist so still, dass man ihn fast überhört.
 > 이것만 말할게. 노드 일곱 개에 엣지 서른 개쯤인데, 그중 하나는 너무 조용해서 거의 못 듣고 지나쳐.
@@ -155,7 +152,7 @@
 > 아무도 금고를 지켜보지 않으면 어떻게 되는지 봤거든.
 
 **HANNA:** Was ist passiert, genau?
-> 정확히 무슨 일이 있었죠?
+> 정확히 무슨 일이 있었는데?
 
 **SVEN:** In einer Hamburger Reederei sind zwei Millionen verschwunden. Nicht durch einen großen Griff, sondern durch kleine Pauschalen, die keiner nachrechnete.
 > 함부르크의 한 선박 회사에서 200만이 사라졌어. 큰 손짓이 아니라, 아무도 다시 계산하지 않은 자잘한 정액 경비들 때문이었지.
@@ -183,7 +180,7 @@
 
 ## Szene 3 — Im Papierwarengeschäft · 문구점, 오전 늦게
 
-**YUSUF:** Also, Hanna, ich habe unten gegenüber ein Papiergeschäft gefunden. Kommst du kurz mit? Wir brauchen Karteikarten in vier Farben, wasserfeste Filzstifte, Wollfaden und Reißzwecken.
+**YUSUF:** Hanna, ich habe unten gegenüber ein Papiergeschäft gefunden. Kommst du kurz mit? Wir brauchen Karteikarten in vier Farben, wasserfeste Filzstifte, Wollfaden und Reißzwecken.
 > 한나, 길 건너편에 문구점을 찾았어. 잠깐 같이 갈래? 네 가지 색 카드, 방수 사인펜, 털실, 압정이 필요해.
 
 **HANNA:** Klar. Sven kocht inzwischen Kaffee und baut die Wand auf. Guten Tag, wir suchen Karteikarten im Format A6, wenn möglich in Gelb, Blau, Rot und Grün.
@@ -195,7 +192,7 @@
 **YUSUF:** Hundert pro Farbe wäre großzügig, aber wir wollen nichts nachkaufen müssen. Außerdem hätte ich gern vier Filzstifte, die nicht verschmieren, auch mit nassen Fingern.
 > 색마다 백 장이면 넉넉하지만, 다시 사러 오고 싶진 않아서요. 그리고 젖은 손가락으로 문질러도 번지지 않는 사인펜 네 자루도 주세요.
 
-**VERKÄUFERIN:** Dann empfehle ich diese hier, die sind eben dokumentenecht und wasserfest.
+**VERKÄUFERIN:** Dann empfehle ich diese hier, die sind dokumentenecht und wasserfest.
 > 그럼 이 제품을 추천해요. 문서용 잉크라 방수가 돼요.
 
 **YUSUF:** Gut, die nehmen wir.
@@ -213,11 +210,8 @@
 **YUSUF:** Ja, Sven hat uns für solche Ausgaben Bargeld mitgegeben. Hier bitte. Und eine Quittung bitte, sonst gibt es eine Standpauke von unserem Kassenführer.
 > 네, 이런 지출용으로 스벤이 현금을 줬어요. 여기 있습니다. 영수증도 주세요. 안 그러면 우리 회계 담당한테 호되게 혼나거든요.
 
-**VERKÄUFERIN:** Da haben Sie mein Mitgefühl.
-> 심심한 위로를 드려요.
-
-**VERKÄUFERIN:** Wechselgeld, Quittung und eine Tüte, bitte sehr. Viel Erfolg mit dem Projekt!
-> 여기 거스름돈, 영수증, 봉투예요. 프로젝트 잘되시길 바랄게요!
+**VERKÄUFERIN:** Da haben Sie mein Mitgefühl. Wechselgeld, Quittung und eine Tüte, bitte sehr. Viel Erfolg mit dem Projekt!
+> 심심한 위로를 드려요. 여기 거스름돈, 영수증, 봉투예요. 프로젝트 잘되시길 바랄게요!
 
 **YUSUF:** Auf dem Rückweg erzähle ich dir mal einen Witz, Hanna.
 > 돌아가는 길에 농담 하나 해 줄게, 한나.
@@ -229,7 +223,7 @@
 > 네트워크가 다른 네트워크에게 뭐라고 할까? "우린 연결돼 있지만 친척은 아니야." 뭐, 아직 다듬는 중이야.
 
 **HANNA:** Aber eigentlich hast du mir eine Idee gegeben: Wir unterscheiden die Fäden danach, ob eine Verbindung belegt oder nur vermutet ist.
-> 그래도 좋은 생각이 났어. 연결이 증빙된 건지 추정인지에 따라 실 색을 구분하자.
+> 그래도 좋은 생각이 났어. 연결이 증빙된 건지 추정인지에 따라 실을 구분하자.
 
 ## Szene 4 — Die Ordnung des Materials · 자료 분류 체계, 정오 전
 
@@ -237,7 +231,7 @@
 > 여러분, 늦어서 죄송합니다. 모저 부인에게 전화해야 했어요.
 
 **HANNA:** Kein Problem. Wie geht es ihr?
-> 괜찮아요. 어떠세요?
+> 괜찮아요. 부인은 어떠세요?
 
 **EFRAIM:** Sie hat die Nacht gut überstanden. Die Nachtschwester hat tatsächlich stündlich nach ihr gesehen.
 > 부인은 밤을 잘 보내셨습니다. 야간 간호사가 정말 한 시간마다 살펴봐 주었어요.
@@ -299,7 +293,7 @@
 > 여러분 안녕하세요, 제 목소리 들리나요? 연결이 약간 흔들리네요.
 
 **HANNA:** Ja, wir hören dich gut.
-> 네, 잘 들려요.
+> 응, 잘 들려.
 
 **LOTTE:** Hanna, ich sitze im Labor. Das Buch ist heute früh angekommen, mit intakter Kette.
 > 한나, 나 연구실이야. 방문 기록장은 오늘 아침에 왔고, 보관 사슬은 온전했어.
@@ -308,7 +302,7 @@
 > 고마워, 로테. 그게 다른 모든 것의 전제야.
 
 **LOTTE:** Eben, deshalb habe ich aufgepasst.
-> 그러니까요, 그래서 조심했어.
+> 그러니까, 그래서 조심했어.
 
 **HANNA:** Was hast du bisher herausgefunden?
 > 지금까지 뭘 알아냈어?
@@ -320,7 +314,7 @@
 > 아하, 잉크는?
 
 **LOTTE:** Die Tinte ist Eisengallustinte, leicht ausgeblichen, wie nach fünfzig Jahren Lagerung. Die Datierung ist also plausibel.
-> 잉크는 철 갈로산 잉크고 약간 바랬어. 오십 년 보관에 어울리는 정도야. 그러니 시기는 그럴듯해.
+> 잉크는 철 몰식자 잉크고 약간 바랬어. 오십 년 보관에 어울리는 정도야. 그러니 시기는 그럴듯해.
 
 **EFRAIM:** Verehrte Frau Dr. Brenner, die herausgerissene Randstelle auf der letzten Seite: Konnten Sie dort etwas erkennen?
 > 존경하는 브레너 박사님, 마지막 쪽에서 뜯겨 나간 가장자리 부분에서 무언가 알아보셨습니까?
@@ -358,8 +352,8 @@
 **HANNA:** Prima, danke dir.
 > 좋아, 고마워.
 
-**LOTTE:** Sobald ich mehr weiß, melde ich mich. Und wenn nicht, melde ich mich eben auch.
-> 더 알게 되면 연락할게. 모르는 게 있어도 연락할게.
+**LOTTE:** Sobald ich mehr weiß, melde ich mich. Und wenn nicht, melde ich mich trotzdem.
+> 더 알게 되면 연락할게. 새로 알아낸 게 없어도 연락할게.
 
 **YUSUF:** Das nenne ich zuverlässige Kommunikation.
 > 그게 바로 믿을 만한 소통이죠.
@@ -375,7 +369,7 @@
 **SVEN:** Daneben die Stiftung Alpenrose in Vaduz, Knoten zwei, und der Eichwald-Fonds in Zürich, Knoten drei.
 > 옆에는 파두츠의 알펜로제 재단이 노드 2, 취리히의 아이히발트 펀드가 노드 3이야.
 
-**EFRAIM:** „Alpenrose", das ist das Wort, das Frau Moser aus den Telefonaten erwähnt hat. Taucht er in beiden Quellen auf, gewinnt die Verbindung erheblich an Gewicht.
+**EFRAIM:** „Alpenrose", das ist das Wort, das Frau Moser aus den Telefonaten erwähnt hat. Taucht der Name in beiden Quellen auf, gewinnt die Verbindung erheblich an Gewicht.
 > "알펜로제", 모저 부인이 전화 통화에서 언급한 말입니다. 그 이름이 두 출처 모두에 나타난다면 이 연결의 비중이 상당히 커집니다.
 
 **SVEN:** Genau das habe ich gedacht. Die Alpenrose überweist seit den Siebzigern regelmäßig an Lindenhof, immer freitags. Das passt so gut, dass ich zuerst misstrauisch wurde.
@@ -433,7 +427,7 @@
 > 잠깐, 폴더에 있어. 거리는 달라도 우편번호와 우편함 대행 업체가 같아.
 
 **HANNA:** Echt, derselbe Dienst?
-> 정말요, 같은 서비스예요?
+> 정말, 같은 서비스야?
 
 **SVEN:** Ich setze ein Dreieck daneben: „Adresse mit Folgefrage". Eine Postadresse allein beweist nichts. Sie zeigt nur, wo ein Brief hinging, nicht, wer ihn las.
 > 옆에 삼각형을 붙일게. "후속 질문이 필요한 주소"라는 뜻이야. 주소 하나만으로는 아무것도 입증되지 않아. 편지가 어디로 갔는지만 보여 줄 뿐 누가 읽었는지는 알려 주지 않으니까.
@@ -441,8 +435,8 @@
 **HANNA:** Genau, deshalb bleibt es ein Dreieck und kein Kreis. Kreise sind für Belegtes.
 > 맞아, 그래서 원이 아니라 삼각형으로 남는 거지. 원은 증빙한 것들을 위한 거야.
 
-**YUSUF:** Dann haben wir schon vier Dreiecke. In einer Woche sieht die Wand aus wie die Tapete eines nervösen Geometrielehrers.
-> 그럼 삼각형이 벌써 네 개야. 일주일 뒤면 우리 벽은 예민한 기하학 선생님의 벽지 같겠어.
+**YUSUF:** Dann haben wir schon mehrere Dreiecke. In einer Woche sieht die Wand aus wie die Tapete eines nervösen Geometrielehrers.
+> 그럼 삼각형이 벌써 여러 개야. 일주일 뒤면 우리 벽은 예민한 기하학 선생님의 벽지 같겠어.
 
 ## Szene 7 — Die Quellen einstufen · 출처 등급 매기기, 이른 오후
 
@@ -450,7 +444,7 @@
 > 계속 그리기 전에 모저 부인의 진술을 형식에 맞게 등급 매겨 보고 싶어요. 가장 중요한 출처이고, 우리 체계가 실제 사례에서도 통하는지 보고 싶어서요.
 
 **YUSUF:** Eine gute Probe fürs Schema.
-> 스키마에 좋은 시험이네요.
+> 체계를 시험해 보기에 좋은 사례네.
 
 **HANNA:** Herr Landau, Sie haben mehr Erfahrung damit als wir alle.
 > 란다우 씨, 우리 모두를 합친 것보다 경험이 많으시죠.
@@ -468,7 +462,7 @@
 > 납득은 가지만, 진술은 일단 3, 즉 "사실일 수도 있음"으로 둘게요.
 
 **HANNA:** Warum denn drei?
-> 왜 하필 3점이죠?
+> 왜 3이죠?
 
 **SVEN:** Der Grund ist banal: Wir haben ihre Erinnerung und ein Zahlenmuster, aber keinen Beleg, der beides verbindet.
 > 이유는 단순해요. 부인의 기억과 숫자 패턴은 있지만, 둘을 이어 주는 증빙이 없어요.
@@ -492,7 +486,7 @@
 > 좋아요, 주석을 달아 "B2/3"으로 적읍시다. 중요한 건 예전 등급을 지우지 않고 등급을 바꿀 수 있다는 점이에요.
 
 **YUSUF:** Also nichts löschen, genau.
-> 그러니까 아무것도 안 지우는 거죠.
+> 그러니까 아무것도 안 지우는 거지.
 
 **HANNA:** Wer später fragt, warum wir Frau Moser geglaubt haben, muss es ja nachvollziehen können.
 > 나중에 왜 모저 부인의 말을 믿었는지 묻는 사람이 그 경로를 따라갈 수 있어야 해요.
@@ -524,7 +518,7 @@
 > 자, 여러분, 토론할 게 하나 있어.
 
 **HANNA:** Okay, dann schieß los.
-> 좋아요, 말해 봐요.
+> 좋아, 말해 봐.
 
 **YUSUF:** Wenn ich die Kanten nach Betrag und Häufigkeit gewichte, hat der Eichwald-Fonds, Knoten drei, die höchste Zentralität im ganzen Netz. Er hängt an fast allem.
 > 엣지에 금액과 빈도로 가중치를 주면 노드 3인 아이히발트 펀드가 전체 망에서 중심성이 가장 높아. 거의 모든 것에 붙어 있어.
@@ -533,13 +527,13 @@
 > 나도 봤어, 유수프. 그래도 노드 3은 당분간 작게 두자. 전부 몇 센트 단위의 소액이고 문서도 직원도 사무실도 없어.
 
 **YUSUF:** Cent-Beträge? Ja, schon.
-> 센트 단위요? 그렇긴 하죠.
+> 센트 단위라고? 그렇긴 해.
 
 **SVEN:** Das ist für mich Rauschen, wie ein Postfach, das alle benutzen.
 > 내 눈엔 소음이야. 모두가 쓰는 사서함 같은 거지.
 
 **EFRAIM:** Entschuldigen Sie, Herr Albrecht, wenn ich widerspreche. Ein Knoten, der verbunden ist und doch nichts tut, ist selten Rauschen.
-> 실례지만 알브레히트 씨, 반대 의견을 말씀드리겠습니다. 제 경험상 연결돼 있으면서 아무것도 하지 않는 노드는 소음인 경우가 드뭅니다.
+> 실례지만 알브레히트 씨, 반대 의견을 말씀드리겠습니다. 연결돼 있으면서 아무것도 하지 않는 노드는 소음인 경우가 드뭅니다.
 
 **SVEN:** Bitte, widersprechen Sie ruhig.
 > 얼마든지 반박하세요.
@@ -550,23 +544,23 @@
 **SVEN:** Ein ehrenwerter Gedanke, den nehme ich ernst.
 > 훌륭한 생각이고 진지하게 받아들이겠습니다.
 
-**SVEN:** Aber als Forensiker sage ich: Ein Muster, das ich nicht belegen kann, ist eben ein Gefühl, und Gefühle gehören nicht in die Bilanz.
+**SVEN:** Aber als Forensiker sage ich: Ein Muster, das ich nicht belegen kann, ist ein Gefühl, und Gefühle gehören nicht in die Bilanz.
 > 하지만 포렌식 전문가로서 말하자면, 입증할 수 없는 패턴은 느낌일 뿐이고 느낌은 결산서에 속하지 않아요.
 
 **HANNA:** Was schlägst du vor?
-> 어떻게 하자는 거죠?
+> 어떻게 하자는 거야?
 
 **SVEN:** Ich schlage vor, wir führen Knoten drei als „Beobachtungsfall".
-> 노드 3은 "관찰 대상"으로 관리하자고 제안합니다.
+> 노드 3은 "관찰 사례"로 관리하자고 제안해.
 
 **HANNA:** Ich verstehe beide Seiten. Mein Vorschlag: Wir hängen Knoten drei in seiner wahren Größe an die Wand, mit gelbem Rand für „unklar".
 > 두 쪽 다 이해해요. 제안합니다. 노드 3은 실제 크기로 벽에 걸고 "불명확"이라는 노란 테두리를 두릅시다.
 
 **YUSUF:** Gelb für unklar, das gefällt mir.
-> 노란색이 불명확이라니, 마음에 들어요.
+> 노란색이 불명확이라니, 마음에 들어.
 
-**HANNA:** Das Gewicht setzen wir erst mal auf niedrig, aber wir streichen ihn nicht.
-> 분석에서의 비중은 일단 낮게 두되 지우지는 않겠어요.
+**HANNA:** Das Gewicht setzen wir erst mal auf niedrig, aber wir streichen den Knoten nicht.
+> 비중은 일단 낮게 두되 노드는 지우지 않겠어요.
 
 **SVEN:** Einverstanden, das ist ein sauberer Kompromiss.
 > 동의해. 깔끔한 절충이야.
@@ -574,7 +568,7 @@
 **HANNA:** Gut, dann machen wir das.
 > 좋아요, 그렇게 하죠.
 
-**SVEN:** Gut, ich setze das Gewicht auf null Komma drei und notiere die Begründung. Das Änderungsprotokoll hält es fest.
+**SVEN:** Dann setze ich das Gewicht auf null Komma drei und notiere die Begründung. Das Änderungsprotokoll hält es fest.
 > 가중치를 0.3으로 두고 근거를 적을게. 변경 기록에 남을 거야.
 
 **YUSUF:** Ich bin damit nicht ganz glücklich, aber ich stimme zu.
@@ -583,14 +577,14 @@
 **YUSUF:** Ich lege mir eine eigene Notiz an, nur für den Fall. Man weiß ja nie, wann das Rauschen plötzlich laut wird.
 > 만약을 대비해 따로 메모를 하나 만들어 둘게. 소음이 언제 갑자기 커질지 모르니까.
 
-**SVEN:** Das ist das Schöne an einem Team: Wir sind sieben Augenpaare, jedes sieht etwas anderes.
-> 그게 팀의 장점이야. 일곱 쌍의 눈이 저마다 다른 걸 보니까.
+**SVEN:** Das ist das Schöne an einem Team: Irgendwann sind wir sieben Augenpaare, und jedes sieht etwas anderes.
+> 그게 팀의 장점이야. 언젠가 일곱 쌍의 눈이 저마다 다른 걸 보게 될 거야.
 
-**HANNA:** Noch sind wir nicht sieben, wir sind eben vier im Raum, dazu Lotte in Berlin.
+**HANNA:** Noch sind wir nicht sieben, wir sind vier im Raum, dazu Lotte in Berlin.
 > 아직 일곱은 아니야. 이 방에 넷, 베를린에 로테가 있지.
 
-**SVEN:** Ach so, natürlich. Lotte.
-> 아, 그렇지. 로테도.
+**SVEN:** Stimmt, Lotte zählt ja auch schon mit.
+> 맞아, 로테도 이미 한 명이지.
 
 **HANNA:** Aber der Gedanke stimmt. Das Septett-Blatt trage ich nach, wenn wir den nächsten Namen haben.
 > 하지만 생각은 옳아. 다음 이름이 확정되면 «Septett» 표를 채워 넣을게.
@@ -601,7 +595,7 @@
 > 오늘 저녁에 먹을 게 필요해.
 
 **YUSUF:** Stimmt, ich habe auch Hunger.
-> 맞아요, 저도 배고파요.
+> 맞아, 나도 배고파.
 
 **HANNA:** Ich will Sven und Herrn Landau nicht wieder ins Kaffeehaus schicken. Was kochen wir denn in einer Wohnung ohne Salzstreuer?
 > 스벤과 란다우 씨를 또 카페로 보내고 싶지 않아. 유수프, 소금통 하나 없는 집에서 우린 뭘 해 먹지?
@@ -610,16 +604,16 @@
 > 파스타, 토마토소스, 치즈 한 조각, 샐러드.
 
 **HANNA:** Das klingt schon mal gut.
-> 일단 괜찮게 들리네요.
+> 일단 괜찮게 들리네.
 
-**YUSUF:** Das ist halt die klassische Küche von Menschen, die zu viel arbeiten. Dazu eine Packung Reis, falls Herr Landau etwas Leichtes braucht.
+**YUSUF:** Das ist die klassische Küche von Menschen, die zu viel arbeiten. Dazu eine Packung Reis, falls Herr Landau etwas Leichtes braucht.
 > 일을 너무 많이 하는 사람들의 고전적인 요리지. 란다우 씨가 가볍게 드시고 싶을 때를 대비해 쌀도 한 봉지.
 
 **HANNA:** Vergiss die Zwiebeln nicht, und Olivenöl.
 > 양파 잊지 말고, 올리브 오일도.
 
 **YUSUF:** Zwiebeln, Öl, notiert.
-> 양파, 기름, 적었어요.
+> 양파, 기름, 적었어.
 
 **HANNA:** Und Wasser mit Kohlensäure für Sven. Er behauptet ja, das helfe beim Rechnen.
 > 그리고 스벤 몫으로 탄산수도. 계산하는 데 도움이 된다고 주장하더라.
@@ -640,7 +634,7 @@
 > 아쉽게도 없어요, 며칠만 시내에 머물러요. 현금으로 낼게요.
 
 **KASSIERERIN:** Schade, vielleicht beim nächsten Mal.
-> 아쉽네요, 다음에 하세요.
+> 아쉽네요, 다음 기회에요.
 
 **HANNA:** Könnten wir mal zwei Tüten bekommen? Und steht auf dem Kassenbon der Name des Geschäfts und das Datum?
 > 봉투 두 개 주실 수 있나요? 그리고 영수증에 가게 이름과 날짜가 나오나요?
@@ -652,9 +646,9 @@
 > 그럼 천 가방으로 할게요. 친환경이니까요.
 
 **HANNA:** Das stimmt eigentlich.
-> 사실 맞는 말이에요.
+> 그건 맞는 말이네.
 
-**YUSUF:** Außerdem ist sie ja eine Tarnung für die Karteikarten. Ein Mann mit Stofftasche ist praktisch unsichtbar.
+**YUSUF:** Außerdem taugt sie später als Tarnung für die Karteikarten. Ein Mann mit Stofftasche ist praktisch unsichtbar.
 > 게다가 나중에 카드 상자를 가리는 위장으로 쓸 수 있죠. 천 가방을 든 남자는 사실상 투명 인간이에요.
 
 **HANNA:** Na, du übertreibst, aber ich notiere die Idee. Danke schön, einen schönen Abend noch! Komm, Yusuf, wir haben eine Wand voller Geldflüsse zu bändigen.
@@ -663,7 +657,7 @@
 ## Szene 10 — Der fehlende Fachmann · 부족한 전문가, 늦은 오후
 
 **EFRAIM:** Ach, wenn ich die Karte ansehe, Frau Becker: Uns fehlt jemand.
-> 지도를 보니 베커 씨, 우리에게 없는 사람이 눈에 띕니다.
+> 지도를 보니 베커 씨, 우리에게 빠진 사람이 있습니다.
 
 **HANNA:** Wer denn, Herr Landau?
 > 누구죠, 란다우 씨?
@@ -671,8 +665,8 @@
 **EFRAIM:** Jemand, der Stiftungsrecht aus der Praxis kennt. Wir sehen ja Zahlen und Papiere, aber nicht, wie diese Konstruktionen juristisch gebaut wurden.
 > 실무에서 재단법을 아는 사람이요. 우리는 숫자와 서류는 보지만 이런 구조가 법적으로 어떻게 만들어졌는지는 못 봅니다.
 
-**HANNA:** Das dachte ich auch. Wir brauchen eben einen Juristen für Prager und internationales Stiftungsrecht.
-> 저도 그렇게 생각했어요. 프라하 법과 국제 재단법을 다루는 법률가가 필요해요.
+**HANNA:** Das dachte ich auch. Wir brauchen einen Juristen für tschechisches und internationales Stiftungsrecht.
+> 저도 그렇게 생각했어요. 체코와 국제 재단법을 다루는 법률가가 필요해요.
 
 **EFRAIM:** Eben. Das ist die Lücke.
 > 그렇습니다. 그게 빈틈이죠.
@@ -710,7 +704,7 @@
 **HANNA:** Welches Mandat war das?
 > 어떤 의뢰였죠?
 
-**EFRAIM:** Mehr weiß ich eben nicht, und ich behaupte nichts, was ich nicht belegen kann.
+**EFRAIM:** Mehr weiß ich nicht, und ich behaupte nichts, was ich nicht belegen kann.
 > 그 이상은 모르고, 입증할 수 없는 것은 주장하지 않겠습니다.
 
 **SVEN:** Wer aus so einem Büro austritt und trotzdem weiter praktiziert, ist sehr mutig oder sehr gut abgesichert. Beides macht ihn interessant, aber auch riskant.
@@ -726,9 +720,9 @@
 > 유디트가 적임자죠, 당연히.
 
 **HANNA:** Ohne ihre Freigabe sprechen wir mit Vrba nicht über Mandate.
-> 그녀의 승인 없이는 브르바와 의뢰 건에 대해 이야기하지 않아.
+> 유디트의 승인 없이는 브르바와 의뢰 건에 대해 이야기하지 않아.
 
-**YUSUF:** Dann bringe ich erst mal eine Liste möglicher Zeugnisverweigerungsrechte mit. Das ist je nach Land anders geregelt, und Tschechien hat eigene Ausnahmen.
+**YUSUF:** Dann bereite ich erst mal eine Liste möglicher Zeugnisverweigerungsrechte vor. Das ist je nach Land anders geregelt, und Tschechien hat eigene Ausnahmen.
 > 그럼 우선 가능한 증언거부권 목록을 준비할게. 나라마다 규정이 다르고 체코에는 자체 예외가 있거든.
 
 **HANNA:** Wir gehen gemeinsam vor wie bei allen anderen: Vetting zuerst, Kontakt danach. Yusuf, stell bitte mal zusammen, was öffentlich über Vrba bekannt ist: Verfahren, Veröffentlichungen, Mitgliedschaften.
@@ -766,20 +760,14 @@
 **HANNA:** Welcher Gedanke, wenn ich fragen darf?
 > 어떤 생각이었는지 여쭤도 될까요?
 
-**EFRAIM:** Es ist nur ein Gefühl.
-> 그저 느낌일 뿐입니다.
+**EFRAIM:** Es ist nur ein Gefühl: Dass ein Mensch, der Muster liebt, ausgerechnet dieses Muster schnell als Rauschen abtut.
+> 그저 느낌일 뿐입니다. 패턴을 좋아하는 사람이 하필 이 패턴은 아주 빨리 잡음으로 치부한다는 점입니다.
 
-**HANNA:** Ich habe es auch bemerkt, aber als analytische Vorsicht gedeutet.
-> 저도 알아챘지만 분석상의 신중함으로 해석했어요.
+**HANNA:** Hm, das ist ein Punkt. Ich habe es auch bemerkt, aber als analytische Vorsicht gedeutet.
+> 음, 일리가 있네요. 저도 알아챘지만 분석상의 신중함으로 해석했어요.
 
-**EFRAIM:** Dass ein Mensch, der Muster liebt, ausgerechnet dieses Muster schnell als Rauschen abtut.
-> 패턴을 사랑하는 사람이 하필 이 패턴은 아주 빨리 우연으로 치부한다는 점입니다.
-
-**HANNA:** Hm, das ist ein Punkt.
-> 음, 일리가 있네요.
-
-**EFRAIM:** Vielleicht will er eben nur keinen Fehler erlauben. Ich will Herrn Albrecht nicht Unrecht tun.
-> 하지만 실수를 하고 싶지 않아서일 수도 있어요. 알브레히트 씨에게 부당한 의심을 하고 싶지 않습니다.
+**EFRAIM:** Vielleicht will er auch nur keinen Fehler machen. Ich will Herrn Albrecht nicht Unrecht tun.
+> 어쩌면 그저 실수를 하고 싶지 않은 것일 수도 있어요. 알브레히트 씨에게 부당한 의심을 하고 싶지 않습니다.
 
 **HANNA:** Ich auch nicht. Knoten drei bleibt ein Beobachtungsfall, und Yusufs Notiz stört niemanden. Eine zweite Rechnung kann ja nie schaden, solange sie niemanden beschuldigt.
 > 저도 마찬가지예요. 3번 노드는 관찰 사례로 남고, 유수프의 메모도 방해가 되진 않아요. 아무도 비난하지 않는 한 두 번째 계산은 해가 될 게 없어요.
@@ -810,8 +798,8 @@
 **YUSUF:** Zweitausendsechzehn Austritt, dann eigene Kanzlei mit zwei Mitarbeitern, Strafverteidigung und Compliance.
 > 2016년 퇴사, 이후 직원 두 명의 자기 사무소를 열었고 형사 변호와 컴플라이언스 전문이야.
 
-**HANNA:** Das heißt, er kennt die Konstruktionen von innen. Gibt es denn öffentliche Spuren dazu?
-> 그 말은 구조를 내부에서 안다는 거네. 왜 떠났는지에 관한 공개 흔적이 있어?
+**HANNA:** Das heißt, er kennt die Konstruktionen von innen. Gibt es denn öffentliche Spuren zu seinem Weggang?
+> 그 말은 구조를 내부에서 안다는 거네. 그가 떠난 일에 관한 공개 흔적이 있어?
 
 **YUSUF:** Ein Interview von zweitausendzwanzig in einer Prager Fachzeitschrift.
 > 2020년 프라하 전문 잡지 인터뷰가 있어.
@@ -846,8 +834,8 @@
 **YUSUF:** Eben, das macht mir Sorgen.
 > 그러니까요, 그게 걱정이에요.
 
-**HANNA:** Schick mir die Kontaktdaten der Kanzlei. Wir laden ihn nicht ein, wir fahren zu ihm. Aber erst mal brauchen wir Judiths Genehmigung.
-> 그 사무소 연락처를 보내 줘. 초대하지 않고 우리가 찾아가야 해. 하지만 그 전에 유디트의 승인이 필요해.
+**HANNA:** Schick mir die Kontaktdaten seiner Kanzlei. Wir laden ihn nicht ein, wir fahren zu ihm. Aber erst mal brauchen wir Judiths Genehmigung.
+> 그의 사무소 연락처를 보내 줘. 초대하지 않고 우리가 찾아가야 해. 하지만 그 전에 유디트의 승인이 필요해.
 
 **YUSUF:** Schon passiert, ich habe ihr die Anfrage geschickt.
 > 이미 보냈어, 유디트에게 요청했어.
@@ -888,7 +876,7 @@
 |---|---|---|
 | 1 | eine Quittung verlangen | 영수증을 요구하다 |
 | 2 | gemeinsam zahlen | 함께 계산하다 |
-| 3 | die Geldflüsse nachverfolgen | 자금 흐름을 추적하다 |
+| 3 | das Netz aufzeichnen | 관계망을 그리다 |
 | 4 | Knoten und Kanten | 노드와 엣지 (관계도의 점과 선) |
 | 5 | das Vier-Augen-Prinzip | 이중 확인 원칙 |
 | 6 | ein Indiz, kein Beweis | 정황일 뿐 증거는 아니다 |

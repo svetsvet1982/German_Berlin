@@ -42,7 +42,7 @@
 **YUSUF:** Eben. Du schreibst an der Uni Leipzig eine Dissertation über die Brennstoffversorgung in Ost-Berliner Wohnbezirken in den sechziger Jahren.
 > 그러니까. 넌 라이프치히 대학에서 육십 년대 동베를린 주거 구역의 연료 공급에 관한 학위 논문을 쓰고 있어.
 
-**HANNA:** Wahnsinnig spannend,. Da fragt bestimmt niemand lange nach.
+**HANNA:** Wahnsinnig spannend. Da fragt bestimmt niemand lange nach.
 > 엄청 흥미진진하네. 아무도 오래 캐묻지 않겠어.
 
 **KONRAD:** Genau das ist die Idee. Guten Morgen, ihr zwei.
@@ -73,13 +73,13 @@
 > 누가 라이프치히에 전화하면, 비서가 네가 쿤체 교수 밑에서 박사 과정 중이라고 확인해 줘야 해.
 
 **YUSUF:** Professor Heribert Kunze, emeritiert, wohnt in Leipzig-Gohlis.
-> 하리베르트 쿤체 교수님, 명예교수, 라이프치히 고리스에 살아요.
+> 헤리베르트 쿤체 교수님, 명예교수, 라이프치히 골리스에 살아.
 
 **HANNA:** Und was bedeutet das für uns?
 > 그게 우리한테 무슨 의미야?
 
 **YUSUF:** Er mag keine Telefone.
-> 전화를 싫어하세요.
+> 전화를 싫어하셔.
 
 **HANNA:** Wer geht denn dann ans Telefon?
 > 그럼 누가 전화를 받아?
@@ -118,7 +118,7 @@
 > 응, 일상이야. 위장 신분은 사소한 데서 무너지거든.
 
 **HANNA:** Verstehe. Dann wohne ich also in Leipzig-Plagwitz und fahre mit der S-Bahn her. Zum Frühstück gibt es Haferbrei, den ich hasse, aber aus Prinzip esse.
-> 알겠어. 그럼 난 라이프치히 플라크비츠에 살고 S-반으로 오는 거네. 아침엔 오트밀인데, 싫어하지만 원칙상 먹어.
+> 알겠어. 그럼 난 라이프치히 플라크비츠에 살고 S-Bahn으로 오는 거네. 아침엔 오트밀인데, 싫어하지만 원칙상 먹어.
 
 **KONRAD:** Das gefällt mir. Ein kleines, wahres Detail ist glaubwürdiger als zehn glatte Antworten.
 > 마음에 들어. 작고 진짜인 세부가 매끈한 열 개의 대답보다 믿음직해.
@@ -144,7 +144,7 @@
 > 안녕하세요. 열람 신청을 하고 싶어요.
 
 **TOBIAS:** Guten Tag, Frau Becker — ach nein, Entschuldigung! Letzte Woche war eine Besucherin hier, die Ihnen ähnlich sieht.
-> 안녕하세요, 베커 씨, 아, 아니, 죄송해요! 지난주에 당신을 닮은 방문객이 왔었어요.
+> 안녕하세요, 베커 씨, 아, 아니, 죄송해요! 지난주에 손님을 닮은 방문객이 왔었어요.
 
 **HANNA:** Ach so. Ich heiße Winter, Hanna Winter, ich komme von der Universität Leipzig. Es gibt ja so viele Hannas.
 > 아, 그래요. 빈터, 한나 빈터예요, 라이프치히 대학에서 왔어요. 한나는 워낙 많잖아요.
@@ -164,7 +164,7 @@
 **TOBIAS:** Gern. Die stehen im Lesesaal im ersten Regal links.
 > 그럼요. 열람실 왼쪽 첫 번째 서가에 있어요.
 
-**HANNA:** Brauche ich denn sonst noch etwas?
+**HANNA:** Danke. Brauche ich denn sonst noch etwas?
 > 감사합니다. 그 밖에 필요한 게 있나요?
 
 **TOBIAS:** Ein Empfehlungsschreiben. Bei Forschungsanträgen eigentlich immer.
@@ -183,7 +183,7 @@
 > 좋아요. 사본을 잠깐 만들고 원본은 바로 돌려 드릴게요.
 
 **HANNA:** Danke, sehr freundlich. Arbeiten hier eigentlich viele Privatpersonen?
-> 감사합니다, 친절하시네요. 그런데 여기서 일하는 개인 연구자가 많아요?
+> 감사합니다, 친절하시네요. 그런데 여기서 연구하는 개인 연구자가 많나요?
 
 **TOBIAS:** Nicht so viele. Die müssen ein berechtigtes Interesse nachweisen und werden eigentlich strenger geprüft.
 > 그렇게 많진 않아요. 정당한 이해관계를 입증해야 하고, 원칙적으로 더 엄격하게 심사받아요.
@@ -244,8 +244,8 @@
 **HANNA:** Und was gilt sonst noch?
 > 그 밖에 또 뭐가 있나요?
 
-**INES:** Vor dem Verlassen müssen Sie ihn zur Kontrolle zeigen.
-> 나가기 전에 검사를 위해 보여 주셔야 해요.
+**INES:** Vor dem Verlassen müssen Sie den Laptop zur Kontrolle zeigen.
+> 나가기 전에 검사를 위해 노트북을 보여 주셔야 해요.
 
 **HANNA:** Alles klar, das verstehe ich.
 > 알겠어요, 이해해요.
@@ -315,7 +315,7 @@
 **INES:** So, jetzt ist niemand mehr im Haus, nur der Hausmeister, und der ist schwerhörig. Wie war Ihr erster Tag als Frau Winter?
 > 자, 이제 건물엔 아무도 없어요, 귀가 안 좋은 관리인뿐이에요. 빈터 씨로서의 첫날은 어땠어요?
 
-**HANNA:** Aufschlussreich,, vor allem durch das, was nicht gesagt wurde.
+**HANNA:** Aufschlussreich, vor allem durch das, was nicht gesagt wurde.
 > 시사하는 바가 컸어요, 특히 말해지지 않은 것에서요.
 
 **INES:** Was denn zum Beispiel?
@@ -336,7 +336,7 @@
 **HANNA:** Wissen Sie, warum?
 > 이유를 아세요?
 
-**INES:** Ich dachte, er hat Geldsorgen.
+**INES:** Ich dachte, er hätte Geldsorgen.
 > 아마 돈 걱정이 있는 것 같다고 생각했어요.
 
 **HANNA:** Das ist ja keine Anschuldigung. Wir sollten es nur mal im Kopf behalten.
@@ -381,8 +381,8 @@
 **INES:** Das überlasse ich ja Ihrem Kollegen mit den Datenbanken.
 > 그건 데이터베이스를 다루는 동료분께 맡길게요.
 
-**HANNA:** Gern, Yusuf kümmert sich darum. Frau Lorenz, wir arbeiten gut zusammen. Wollen wir uns abends duzen?
-> 좋아요, 유수프가 맡을 거예요. 로렌츠 씨, 우리 일 잘 맞네요. 저녁엔 말을 놓을까요?
+**HANNA:** Ja, Yusuf kümmert sich darum. Frau Lorenz, wir arbeiten gut zusammen. Wollen wir uns abends duzen?
+> 네, 유수프가 맡을 거예요. 로렌츠 씨, 우리 일 잘 맞네요. 저녁엔 말을 놓을까요?
 
 **INES:** Gern, aber nur hinter geschlossener Tür. Im Lesesaal bleiben wir beim Sie.
 > 좋아요, 다만 문을 닫은 곳에서만요. 열람실에서는 계속 존댓말을 쓰고요.
@@ -394,7 +394,7 @@
 > 맞아요. 난 이네스야.
 
 **HANNA:** Hanna. Und morgen komme ich wieder als Frau Winter, mit Haferbrei im Bauch und schlechter Laune über Fernwärme.
-> 한나야. 그리고 내일 아침엔 오트밀을 먹은 배와 지역난방에 대한 짜증을 안고 다시 빈터 씨로 올게.
+> 한나야. 그리고 내일도 오트밀을 먹은 배와 지역난방에 대한 짜증을 안고 다시 빈터 씨로 올게.
 
 ## Szene 5 — Bäckerei am Archiv · 보관소 옆 빵집, 화요일 점심
 
@@ -416,7 +416,7 @@
 **VERKÄUFERIN:** Alles klar. Das macht vier Euro zwanzig. Noch ein Stück Kuchen? Der Apfelkuchen ist ganz frisch.
 > 알겠어요. 사 유로 이십 센트예요. 케이크도 한 조각 드릴까요? 사과 케이크는 갓 구웠어요.
 
-**HANNA:** Verlockend, aber ich brauche heute eben einen klaren Kopf. Vielleicht morgen, wenn die Arbeit besser läuft.
+**HANNA:** Verlockend, aber ich brauche heute einen klaren Kopf. Vielleicht morgen, wenn die Arbeit besser läuft.
 > 솔깃하지만 오늘은 머리가 맑아야 해요. 일이 더 잘 풀리면 내일요.
 
 **VERKÄUFERIN:** Dann bis morgen. Zahlen Sie bar?
@@ -544,7 +544,7 @@
 > 오늘 저녁에 도수 없는 안경을 구할게요. 그리고 내일부터는 머리를 풀 거예요.
 
 **KONRAD:** Frag aber nicht direkt nach Reimer.
-> 좋아. 그리고 라이머에 대해 너무 직접적으로 묻지 마.
+> 다만 라이머에 대해서는 직접 묻지 마.
 
 **HANNA:** Warum denn nicht?
 > 왜 안 되죠?
@@ -638,7 +638,7 @@
 > 당근 일 킬로, 대파 두 대, 셀러리 하나 주세요. 한나, 감자 필요해? 집에 아직 있는데.
 
 **HANNA:** Ein Pfund nehme ich trotzdem mal mit. Und zwei Zwiebeln, bitte.
-> 그래도 반 킬로는 가져갈래. 양파도 두 개 주세요.
+> 그래도 반 킬로는 가져갈게요. 양파도 두 개 주세요.
 
 **GEMÜSEHÄNDLER:** Macht zusammen sieben Euro dreißig. Die Zwiebeln schenke ich Ihnen.
 > 합쳐서 칠 유로 삼십 센트예요. 양파는 그냥 드릴게요.
@@ -673,8 +673,8 @@
 **KÄSEFRAU:** Natürlich. Das macht vier Euro neunzig. Ein Stück Gouda zum Probieren gibt es dazu.
 > 물론이죠. 사 유로 구십 센트예요. 맛보시라고 고다 한 조각도 드릴게요.
 
-**RENATE:** So, damit haben wir alles. Komm, wir trinken einen Tee. Ich bin ganz kalt.
-> 자, 이걸로 다 샀어. 차 한잔 하자. 몸이 완전히 차가워졌어.
+**RENATE:** So, damit haben wir alles. Komm, wir trinken einen Tee. Mir ist ganz kalt.
+> 자, 이걸로 다 샀어. 차 한잔 하자. 나 너무 추워.
 
 **HANNA:** Gern. Ich lade dich ein. Am Teestand gibt es deinen Pfefferminztee.
 > 좋아. 내가 살게. 차 가판대에 엄마가 좋아하는 페퍼민트 차가 있어.
@@ -723,7 +723,7 @@
 **RENATE:** So, setz dich. Ich gieße dir erst mal einen Tee ein.
 > 자, 앉아. 우선 차를 한 잔 따라 줄게.
 
-**HANNA:** Soll ich schon das Brot schneiden?
+**HANNA:** Danke. Soll ich schon das Brot schneiden?
 > 고마워. 빵 먼저 썰까?
 
 **RENATE:** Ja, gern. Der Eintopf muss noch zehn Minuten ziehen.
@@ -797,8 +797,8 @@
 
 ## Szene 11 — Analyseraum · BND 분석실, 월요일 오전
 
-**YUSUF:** Guten Morgen, Hanna! Ich habe dein Wochenende unterbrochen, aber nur kurz. Ich habe die Adresse aus Reimers Antrag geprüft, die Wühlischstraße.
-> 좋은 아침, 한나! 네 주말을 방해했지만 잠깐이었어. 라이머 신청서에 있던 주소, 뷜리슈 거리를 확인했어.
+**YUSUF:** Guten Morgen, Hanna! Ich habe am Wochenende schon kurz nachgesehen. Ich habe die Adresse aus Reimers Antrag geprüft, die Wühlischstraße.
+> 좋은 아침, 한나! 주말에 잠깐 먼저 찾아봤어. 라이머 신청서에 있던 주소, 뷜리슈 거리를 확인했어.
 
 **HANNA:** Und? Wohnt dort ein Lukas Reimer, oder stehe ich bald vor einer Bäckerei?
 > 그래서? 거기 루카스 라이머가 살아, 아니면 곧 빵집 앞에 서게 되는 거야?
@@ -830,7 +830,7 @@
 **YUSUF:** Seit dem Tag nach seiner letzten Einsicht. Wer so sauber arbeitet, hat viel Erfahrung. Oder einen sehr guten Lehrer.
 > 마지막 열람 다음 날부터야. 이렇게 깔끔하게 일하는 사람은 경험이 많거나 아주 좋은 스승이 있었던 거야.
 
-**HANNA:** Oder halt einen Auftraggeber mit Geld.
+**HANNA:** Oder einen Auftraggeber mit Geld.
 > 아니면 돈 많은 의뢰인이거나.
 
 **YUSUF:** Wie kommst du denn darauf?

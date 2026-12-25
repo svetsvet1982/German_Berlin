@@ -31,8 +31,8 @@
 **EFRAIM:** Eben deshalb gehen wir ruhig vor. Ich mache das seit vierzig Jahren. Zeugen wissen fast immer mehr, als sie selbst glauben.
 > 바로 그래서 차분하게 갑니다. 저는 이 일을 사십 년째 하고 있어요. 증인은 거의 언제나 본인이 믿는 것보다 더 많이 압니다.
 
-**HANNA:** Also nehmen wir es ihnen wieder, wenn wir ungeduldig werden?
-> 그리고 우리가 조급해지면 그걸 다시 빼앗게 되는 거죠?
+**HANNA:** Und wir nehmen ihnen das wieder weg, wenn wir ungeduldig werden?
+> 그럼 우리가 조급해지면 그걸 도로 빼앗게 되는 거죠?
 
 **EFRAIM:** Genau. Das meiste davon.
 > 그렇습니다. 대부분을요.
@@ -55,7 +55,7 @@
 **HANNA:** Und drittens?
 > 셋째는요?
 
-**EFRAIM:** Dann bitten wir sie eben, es in anderer Reihenfolge oder aus anderem Blickwinkel zu schildern.
+**EFRAIM:** Dann bitten wir sie, es in anderer Reihenfolge oder aus anderem Blickwinkel zu schildern.
 > 다른 순서나 다른 관점에서 다시 설명해 달라고 청합니다.
 
 **HANNA:** Was darf ich denn auf keinen Fall tun? Ich fülle Lücken nämlich sofort.
@@ -114,8 +114,8 @@
 **APOTHEKERIN:** Danke. Einen Moment, bitte.
 > 감사합니다. 잠시만요.
 
-**APOTHEKERIN:** Guten Morgen. Dürfte ich mal fragen, ob Sie bevollmächtigt sind? Bei einem Blutdruckmittel will ich sichergehen, dass es auch ankommt.
-> 안녕하세요. 위임을 받으셨는지 여쭤봐도 될까요? 혈압약은 제대로 전달되는지 확실히 하고 싶어서요.
+**APOTHEKERIN:** Dürfte ich mal fragen, ob Sie bevollmächtigt sind? Bei einem Blutdruckmittel will ich sichergehen, dass es auch ankommt.
+> 위임을 받으셨는지 여쭤봐도 될까요? 혈압약은 제대로 전달되는지 확실히 하고 싶어서요.
 
 **EFRAIM:** Selbstverständlich. Frau Moser hat mir eine schriftliche Vollmacht ausgestellt. Ich lege sie gern vor, mit meinem Ausweis. Ist das so in Ordnung?
 > 물론입니다. 모저 부인이 서면 위임장을 써 주셨어요. 신분증과 함께 기꺼이 제시하겠습니다. 이렇게 괜찮을까요?
@@ -138,7 +138,7 @@
 **APOTHEKERIN:** Ach, das kenne ich.
 > 아, 그 마음 알아요.
 
-**APOTHEKERIN:** Da empfehle ich Ihnen mal Ibuprofen, vierhundert Milligramm. Immer nach dem Essen, höchstens dreimal täglich. Hält es länger als drei Tage an, gehen Sie zum Arzt.
+**APOTHEKERIN:** Da empfehle ich Ihnen Ibuprofen, vierhundert Milligramm. Immer nach dem Essen, höchstens dreimal täglich. Hält es länger als drei Tage an, gehen Sie zum Arzt.
 > 이부프로펜 400밀리그램을 추천해요. 항상 식후에, 하루 최대 세 번만 드세요. 사흘 넘게 계속되면 병원에 가세요.
 
 **HANNA:** Gut, danke. Haben Sie auch Hörgerätebatterien? Meine Bekannte hat ihre letzten gerade aufgebraucht.
@@ -147,7 +147,7 @@
 **APOTHEKERIN:** Wirklich? Dann ist es dringend.
 > 그래요? 그럼 급하겠네요.
 
-**APOTHEKERIN:** Natürlich. Größe zehn, gelber Aufkleber, im Sechserpack. Bei der falschen Größe passen sie nicht ins Fach. Soll ich sie denn dazupacken?
+**APOTHEKERIN:** Natürlich. Größe zehn, gelber Aufkleber, im Sechserpack. Bei der falschen Größe passen sie nicht ins Fach. Soll ich sie dazupacken?
 > 물론이죠. 10번 사이즈, 노란 스티커, 여섯 개들이요. 사이즈가 다르면 칸에 안 맞아요. 같이 넣어 드릴까요?
 
 **EFRAIM:** Ja, bitte. Ich sehe mir derweil die Preisschilder an. Erstaunlich, was das Altwerden an Nebenkosten bringt. Frau Moser hat nur eine bescheidene Pension.
@@ -207,13 +207,13 @@
 > 기꺼이, 바로 적겠습니다.
 
 **PFLEGERIN:** Dritter Stock, Tür dreihundertvierzehn. Der Aufzug ist links hinten.
-> 3층, 314호예요. 엘리베이터는 왼쪽 안쪽에 있어요.
+> 독일식 3층, 314호예요. 엘리베이터는 왼쪽 안쪽에 있어요.
 
 **EFRAIM:** Dreihundertvierzehn, merke ich mir.
 > 314호, 기억해 두겠습니다.
 
-**HANNA:** Danke. Dritter Stock, das ist für uns der vierte, nicht wahr? Ich verwechsle das jedes Mal.
-> 감사합니다. 3층이면 우리 식으로는 4층이죠? 저는 매번 헷갈려요.
+**HANNA:** Danke. Dritter Stock, das ist mit dem Erdgeschoss eigentlich der vierte, nicht wahr? Ich verwechsle das jedes Mal.
+> 감사합니다. 독일식 3층이면 1층까지 세는 한국식으로는 4층이죠? 저는 매번 헷갈려요.
 
 **PFLEGERIN:** Genau, wir zählen das Erdgeschoss nicht mit. Verlaufen Sie sich, fragen Sie einfach die Kollegin auf dem Flur. Sie kennt Frau Moser seit Jahren.
 > 맞아요, 저희는 1층을 세지 않거든요. 길을 잃으시면 복도의 동료에게 물어보세요. 모저 부인을 오래전부터 알아요.
@@ -295,7 +295,7 @@
 ## Szene 5 — Freie Erzählung · 자유 진술, 오전
 
 **HANNA:** Erzählen Sie einfach frei, woran Sie sich erinnern, auch wenn es unwichtig klingt. Ich unterbreche Sie nicht. Lassen Sie sich Zeit.
-> 기억나는 걸 사소하게 느껴지더라도 그냥 자유롭게 이야기해 주세요. 제가 끊지 않겠습니다. 천천히 하세요.
+> 기억나시는 건 무엇이든, 사소하게 느껴지더라도 그냥 자유롭게 이야기해 주세요. 제가 끊지 않겠습니다. 천천히 하세요.
 
 **HELGA:** Gut, dann fange ich mit dem Montag an. Montag war Posttag.
 > 좋아요, 그럼 월요일부터 할게요. 월요일은 우편의 날이었어요.
@@ -303,11 +303,8 @@
 **HELGA:** Ich habe die Briefe geöffnet, gestempelt und gestapelt: links die Rechnungen, rechts alles für den Herrn Direktor persönlich.
 > 편지를 열고, 도장 찍고, 쌓았어요. 왼쪽엔 청구서, 오른쪽엔 사장님이 직접 읽으실 것들이요.
 
-**HANNA:** Ach, eine feste Ordnung.
-> 아, 정해진 질서가 있었네요.
-
-**HANNA:** Und was geschah im Lauf der Woche?
-> 그럼 그 주에는 어떤 일이 있었나요?
+**HANNA:** Ach, eine feste Ordnung. Und was geschah im Lauf der Woche?
+> 아, 정해진 질서가 있었네요. 그럼 그 주에는 어떤 일이 있었나요?
 
 **HELGA:** Dienstags und mittwochs kamen Besucher, meistens Herren in dunklen Anzügen mit einer Mappe unter dem Arm.
 > 화요일과 수요일엔 방문객이 왔어요. 대개 서류철을 옆구리에 낀 어두운 정장의 신사들이었죠.
@@ -315,11 +312,8 @@
 **HELGA:** Ich musste sie ins Besuchsbuch eintragen, mit Uhrzeit und Namen. Das hatte der Herr Direktor ausdrücklich aufgetragen.
 > 시간과 이름을 방문 기록장에 적어야 했어요. 사장님이 분명히 시키신 일이었죠.
 
-**HANNA:** Ja, das ist wichtig.
-> 네, 중요한 일이네요.
-
-**HANNA:** Dazu komme ich später noch einmal. Und am Donnerstag?
-> 그건 나중에 다시 여쭤볼게요. 목요일엔요?
+**HANNA:** Ja, das ist wichtig. Dazu komme ich später noch einmal. Und am Donnerstag?
+> 네, 중요한 일이네요. 그건 나중에 다시 여쭤볼게요. 목요일엔요?
 
 **HELGA:** Da habe ich Briefe getippt. Manchmal rief ein Herr aus der Schweiz an.
 > 그날은 편지를 타자로 쳤어요. 가끔 스위스의 어떤 신사가 전화를 걸었죠.
@@ -348,8 +342,8 @@
 **HANNA:** Mit Schirm? Auch bei Sonne?
 > 우산을요? 해가 나도요?
 
-**HELGA:** Ja, immer. Als junge Frau fand ich das eben komisch.
-> 네, 늘요. 젊은 여자로서 그게 참 이상해 보였죠.
+**HELGA:** Ja, immer. Als junge Frau fand ich das komisch.
+> 네, 늘요. 젊은 여자 눈에는 그게 참 이상해 보였죠.
 
 **HANNA:** Sie sagten „eine Tasche". War es dieselbe schwarze Ledertasche? Eine offene Frage: Was sehen Sie, wenn Sie daran denken?
 > "가방"이라고 하셨죠. 같은 검은 가죽 가방이었나요? 열린 질문입니다. 떠올리면 무엇이 보이세요?
@@ -375,7 +369,7 @@
 ## Szene 6 — Perspektivwechsel · 순서와 관점 바꾸기, 오전
 
 **EFRAIM:** Frau Moser, darf ich eine Bitte äußern? Sie erzählten den Freitag von vorn nach hinten. Könnten Sie es diesmal in anderer Reihenfolge schildern, nämlich rückwärts?
-> 모저 부인, 부탁 하나 드려도 될까요? 금요일을 처음부터 끝으로 말씀해 주셨는데, 이번에는 다른 순서, 즉 거꾸로 설명해 주실 수 있을까요?
+> 모저 부인, 부탁 하나 드려도 될까요? 금요일을 처음부터 끝까지 순서대로 말씀해 주셨는데, 이번에는 다른 순서, 즉 거꾸로 설명해 주실 수 있을까요?
 
 **HELGA:** Rückwärts? Na, das ist ja ein merkwürdiger Wunsch.
 > 거꾸로요? 참, 별난 부탁이네요.
@@ -508,8 +502,8 @@
 **HELGA:** Dann zeige ich Ihnen eben das Buch. Es liegt in der Kommode, ganz unten unter den Tischdecken.
 > 그렇다면 장부를 보여 드릴게요. 서랍장 맨 아래, 식탁보 밑에 있어요.
 
-**HELGA:** Die habe ich seit zwanzig Jahren nicht benutzt. Würden Sie es mir mal holen, Fräulein Becker? Meine Knie machen heute nicht mit.
-> 그 식탁보는 이십 년째 쓰지 않았어요. 가져다주시겠어요, 베커 양? 오늘은 무릎이 말을 안 들어서요.
+**HELGA:** Die habe ich seit zwanzig Jahren nicht benutzt. Würden Sie es mir bitte holen, Fräulein Becker? Meine Knie machen heute nicht mit.
+> 그 식탁보는 이십 년째 쓰지 않았어요. 장부를 가져다주시겠어요, 베커 양? 오늘은 무릎이 말을 안 들어서요.
 
 **HANNA:** Natürlich, kein Problem. Ich fasse es nur mit diesen Handschuhen an. Erst lege ich es auf das Tuch, bevor wir etwas daraus ablesen.
 > 물론이죠, 문제없어요. 이 장갑을 끼고만 만지겠습니다. 내용을 읽기 전에 먼저 천 위에 올려 두겠습니다.
@@ -549,7 +543,7 @@
 **HELGA:** Ach, das waren die Herren aus Prag. Sie kamen alle paar Monate.
 > 프라하에서 온 신사들이에요. 몇 달에 한 번씩 왔죠.
 
-**HELGA:** Sie sagten halt nie viel, aber ihre Anzüge waren besser geschnitten als alle anderen. Ich habe sie die „Herren Doppel-W" genannt.
+**HELGA:** Sie sagten nie viel, aber ihre Anzüge waren besser geschnitten als alle anderen. Ich habe sie die „Herren Doppel-W" genannt.
 > 말은 별로 없었지만 양복이 누구보다 맵시 있었어요. 저는 그분들을 "더블 W 선생들"이라고 불렀답니다.
 
 **HANNA:** Doppel-W. Das notiere ich mir. Auf der letzten beschriebenen Seite fehlt am Rand ein Stück. Wissen Sie etwas darüber?
@@ -579,8 +573,8 @@
 **HANNA:** Das verspreche ich Ihnen schriftlich. Hier ist das Formular. Gegenstand, Zustand, Datum, Ort und die Namen aller Anwesenden. Lassen Sie sich Zeit beim Lesen.
 > 서면으로 약속드리겠습니다. 여기 서식입니다. 물건, 상태, 날짜, 장소, 그 자리에 있던 모든 사람의 이름이 들어 있어요. 천천히 읽어 보세요.
 
-**HELGA:** Moment, ich brauche meine Lesebrille. Ach, da ist sie ja. Alles sehr ordentlich, Fräulein Becker. Sie schreiben fast so genau wie meine alte Chefin.
-> 잠깐, 돋보기가 필요해요. 아, 여기 있네요. 전부 아주 깔끔해요, 베커 양. 제 옛 상사만큼이나 정확하게 쓰시네요.
+**HELGA:** Moment, ich brauche meine Lesebrille. Ach, da ist sie ja. Alles sehr ordentlich, Fräulein Becker. Sie formulieren fast so genau wie meine alte Chefin.
+> 잠깐, 돋보기가 필요해요. 아, 여기 있네요. 전부 아주 깔끔하네요, 베커 양. 서식을 제 옛 상사만큼이나 정확하게 만드셨어요.
 
 **HANNA:** Na, dann hat die Chefin offenbar gute Arbeit geleistet. Bitte hier unterschreiben. Dort unterschreibe ich als Zeugin, und Herr Landau als zweiter Zeuge.
 > 그렇다면 그 상사분이 일을 잘 가르치셨나 봐요. 여기에 서명해 주세요. 저기에는 제가 증인으로, 란다우 씨가 두 번째 증인으로 서명합니다.
@@ -614,14 +608,11 @@
 **LOTTE:** Lotte Brenner. Hanna, ich habe die Fotos gerade bekommen. Die Bildqualität ist ordentlich, aber verbindlich kann ich noch nichts sagen.
 > 로테 브레너입니다. 한나, 사진 방금 받았어. 화질은 괜찮지만 아직 확정적인 건 말할 수 없어.
 
-**LOTTE:** Sieh genau hin, wenn du das Heft einpackst. Achte auf die Klebestellen am Rand der letzten Seite.
-> 장부를 포장할 때 자세히 살펴봐. 마지막 쪽 가장자리의 접착 자국을 눈여겨봐.
+**LOTTE:** Achte auf die Klebestellen am Rand der letzten Seite. Sind die auf deinen Fotos zu sehen?
+> 마지막 쪽 가장자리의 접착 자국을 눈여겨봐. 네 사진에 찍혀 있어?
 
-**HANNA:** Klar, mache ich.
-> 알았어, 그럴게.
-
-**HANNA:** Das Heft liegt im Beweisbeutel und ist versiegelt, aber die Klebestellen habe ich fotografiert. Kannst du das Papier datieren, ohne dass wir etwas beschädigen?
-> 장부는 증거 봉투에 넣어 봉인했지만 접착 자국은 찍어 뒀어. 손상시키지 않고도 종이 연대를 판정할 수 있어?
+**HANNA:** Klar. Das Heft liegt im Beweisbeutel und ist versiegelt, aber die Klebestellen habe ich fotografiert. Kannst du das Papier datieren, ohne dass wir etwas beschädigen?
+> 물론이지. 장부는 증거 봉투에 넣어 봉인했지만 접착 자국은 찍어 뒀어. 손상시키지 않고도 종이 연대를 판정할 수 있어?
 
 **LOTTE:** Ja, mit Streiflicht und Mikroskop geht das meistens. Ich vergleiche die Fasern mit dem Papier aus Herrn Landaus Unterlagen.
 > 응, 사광 조명과 현미경이면 대부분 가능해. 란다우 씨 자료의 종이와 섬유를 비교할 거야.
@@ -639,13 +630,13 @@
 > 장부는 내일 아침 택배원을 통해 베를린으로 가고, 베커 씨가 공항까지 동행합니다.
 
 **LOTTE:** Morgen früh? Das passt mir.
-> 내일 아침? 난 괜찮아.
+> 내일 아침이요? 저는 괜찮습니다.
 
 **LOTTE:** Dann bin ich einverstanden, Herr Landau. Hanna, noch etwas: In den Lücken zwischen den Einträgen siehst du manchmal einen feinen Abdruck.
 > 그럼 동의합니다, 란다우 씨. 한나, 하나 더. 기록 사이 빈칸에서 가끔 가는 자국이 보일 거야.
 
 **LOTTE:** Die Seite darüber war beschrieben. Das kann sehr aufschlussreich sein.
-> 위 쪽에 글씨를 쓴 자국이야. 그게 아주 많은 걸 알려 줄 수 있어.
+> 윗장에 글씨가 쓰여 있었다는 흔적이야. 그게 아주 많은 걸 알려 줄 수 있어.
 
 **HANNA:** Aha, ein Abdruck.
 > 아하, 눌린 자국이라.
@@ -668,8 +659,8 @@
 **PAUL:** Das ist mehr, als ich erwartet habe. Ich frage heute Nachmittag bei der Auswertung, ob ein Prager Büro mit diesem Kürzel in unseren Akten steht.
 > 내가 기대한 것보다 많네. 오늘 오후에 분석 부서에 이 약칭의 프라하 사무소가 우리 기록에 있는지 물어볼게.
 
-**PAUL:** Darf ich mal fragen, ob sie bei einem Kontakt mit euch bleibt?
-> 그분이 앞으로도 너희와 연락을 이어 가시는지 물어봐도 될까?
+**PAUL:** Bleibt sie denn weiter mit euch in Kontakt? Darf ich das fragen?
+> 그분이 앞으로도 너희와 계속 연락하시는 거야? 물어봐도 될까?
 
 **HANNA:** Ja, sie hat zugestimmt, aber nur für Gespräche am Vormittag.
 > 응, 동의하셨는데 오전 면담만 가능해.
@@ -681,9 +672,9 @@
 > 그래, 당연하지.
 
 **PAUL:** Verstanden, es bleibt in meinem Kreis. Und Hanna: Pass heute Abend auf dich auf, auch wenn es nur Routine ist.
-> 알겠어, 내 범위 안에서만 다룰게. 그리고 한나, 오늘 저녁엔 몸조심해. 형식적인 말이라도.
+> 알겠어, 내 범위 안에서만 다룰게. 그리고 한나, 오늘 저녁엔 몸조심해. 별일 아닌 것 같아도 말이야.
 
-**PAUL:** Seit Berlin habe ich eben bei dieser Firma ein ungutes Gefühl.
+**PAUL:** Seit Berlin habe ich bei dieser Firma ein ungutes Gefühl.
 > 베를린 이후로 그 업체에 불안한 느낌이 들어.
 
 **HANNA:** Danke, Paul. Ich passe auf.
@@ -695,7 +686,7 @@
 > 어서 오세요, 손님들. 음료는 무엇으로 드릴까요? 점심 메뉴는 감자 샐러드를 곁들인 닭튀김, 아니면 갈색 버터를 얹은 시금치 경단이에요.
 
 **HANNA:** Ich nehme die Spinatknödel und ein stilles Wasser, bitte. Herr Landau, was empfehlen Sie denn? Sie kennen die Gegend besser als ich.
-> 저는 시금치 경단과 일반 생수로 할게요. 란다우 씨는 뭘 추천하세요? 이 동네는 저보다 잘 아시잖아요.
+> 저는 시금치 경단과 탄산 없는 물로 할게요. 란다우 씨는 뭘 추천하세요? 이 동네는 저보다 잘 아시잖아요.
 
 **EFRAIM:** Das Backhendl ist hier ausgezeichnet. Aber mein Magen verlangt im Alter Schonung.
 > 이 집 닭튀김은 훌륭합니다만, 이 나이에는 위가 순한 음식을 원해요.
@@ -728,7 +719,7 @@
 > 인상 깊은 대답이네요. 저는 숫자와 서류를 다루다가 이 직업에 왔어요. 가끔은 이 모든 걸 무엇을 위해 하는지 스스로 묻게 돼요.
 
 **EFRAIM:** Das ehrt Sie.
-> 그건 훌륭한 일입니다.
+> 그 마음이 존경스럽습니다.
 
 **EFRAIM:** Fragen Sie ruhig weiter, Frau Becker. Wer nicht mehr fragt, wird zynisch oder gefährlich.
 > 계속 물으셔도 좋습니다, 베커 씨. 더는 묻지 않는 사람은 냉소적이 되거나 위험해져요.
@@ -745,8 +736,8 @@
 **HANNA:** Ach so, Beobachtung.
 > 아, 관찰이었군요.
 
-**KELLNERIN:** So, einmal Spinatknödel, einmal Gemüsesuppe und ein Apfelsaft gespritzt. Guten Appetit! Getrennt oder zusammen?
-> 자, 시금치 경단, 채소 수프, 탄산 사과 주스입니다. 맛있게 드세요! 계산은 따로 하시나요, 함께 하시나요?
+**KELLNERIN:** So, einmal Spinatknödel, einmal Gemüsesuppe, ein stilles Wasser und ein Apfelsaft gespritzt. Guten Appetit! Getrennt oder zusammen?
+> 자, 시금치 경단, 채소 수프, 탄산 없는 물, 탄산수 섞은 사과 주스입니다. 맛있게 드세요! 계산은 따로 하시나요, 함께 하시나요?
 
 **HANNA:** Zusammen, bitte, ich übernehme die Rechnung. Danke, dass Sie sich Zeit genommen haben. Ich verstehe jetzt besser, warum Sie so ruhig bleiben.
 > 같이 해 주세요, 제가 계산하겠습니다. 시간 내 주셔서 감사합니다. 왜 그렇게 침착하신지 이제 더 잘 이해가 되네요.
@@ -762,7 +753,7 @@
 **EFRAIM:** Wir kommen übermorgen wieder, Frau Moser, selbstverständlich am Vormittag.
 > 모레 다시 오겠습니다, 모저 부인. 물론 오전에요.
 
-**EFRAIM:** Bis dahin ruhen Sie sich also aus und trinken viel Wasser. Das Heft ist bei uns in guten Händen, das schwöre ich Ihnen.
+**EFRAIM:** Bis dahin ruhen Sie sich aus und trinken viel Wasser. Das Heft ist bei uns in guten Händen, das schwöre ich Ihnen.
 > 그때까지 푹 쉬시고 물을 많이 드세요. 장부는 저희가 잘 맡아 두겠습니다. 맹세합니다.
 
 **HELGA:** Ach, das beruhigt mich.
@@ -780,13 +771,13 @@
 **HANNA:** Das freut mich, Frau Moser.
 > 기쁩니다, 모저 부인.
 
-**HANNA:** Also, Herr Landau, ich habe noch etwas im Hotel vergessen. Wir sollten uns heute Abend gegen neun noch einmal vergewissern, dass hier alles in Ordnung ist.
-> 란다우 씨, 호텔에 놓고 온 게 있어요. 오늘 저녁 아홉 시쯤 여기 다시 와서 모두 괜찮은지 확인하는 게 좋겠어요.
+**HANNA:** Kommen Sie, Herr Landau, Frau Moser soll sich ausruhen. Wir sollten uns heute Abend gegen neun noch einmal vergewissern, dass hier alles in Ordnung ist.
+> 란다우 씨, 모저 부인은 쉬시게 나가죠. 오늘 저녁 아홉 시쯤 여기 다시 와서 모두 괜찮은지 확인하는 게 좋겠어요.
 
 **EFRAIM:** Warum denn schon heute Abend?
 > 왜 하필 오늘 저녁이죠?
 
-**HANNA:** Mir gefällt halt nicht, dass die Pflegerin vorhin so nachdrücklich nach unseren Namen fragte.
+**HANNA:** Mir gefällt nicht, dass die Pflegerin vorhin so nachdrücklich nach unseren Namen fragte.
 > 아까 간병인이 우리 이름을 그렇게 집요하게 물은 게 마음에 걸려요.
 
 **EFRAIM:** Ein berechtigter Gedanke. Ich begleite Sie, ich kenne die Straße gut. In meinem Alter schläft man ohnehin schlecht.
@@ -857,7 +848,7 @@
 **EFRAIM:** Das nähme uns den einzigen Vorteil.
 > 그건 우리의 유일한 이점을 앗아 갑니다.
 
-**HANNA:** Genau deshalb gehen wir über den Hintereingang.
+**HANNA:** Darum gehen wir über den Hintereingang.
 > 그래서 뒷문으로 갑니다.
 
 **HANNA:** Die Pflegerin sagte, die Tür zum Wäschekeller bleibt bis zehn Uhr offen. Dort lasse ich einen Zettel für die Nachtschwester.
@@ -875,11 +866,8 @@
 **HANNA:** Ohne Namen und ohne Hinweis auf unsere Arbeit. So sieht es wie eine gewöhnliche Pflegeanweisung aus.
 > 이름도, 우리 일에 대한 언급도 없이요. 평범한 간호 지시처럼 보이게요.
 
-**EFRAIM:** Gut, das ist unauffällig.
-> 좋습니다, 눈에 띄지 않겠네요.
-
-**EFRAIM:** Gut. Und passen Sie auf sich auf, Frau Becker.
-> 좋습니다. 그리고 몸조심하세요, 베커 씨.
+**EFRAIM:** Gut, das ist unauffällig. Und passen Sie auf sich auf, Frau Becker.
+> 좋습니다, 눈에 띄지 않겠네요. 그리고 몸조심하세요, 베커 씨.
 
 ## Schlüsselausdrücke (핵심 표현)
 

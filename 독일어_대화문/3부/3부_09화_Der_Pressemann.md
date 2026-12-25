@@ -1,7 +1,7 @@
 # 3부 9화 — Der Pressemann (기자)
 
 - 시즌: 3부 «Gasleitung» · 9/15화
-- 무대: 베를린 크로이츠베르크 카페, 한나의 집, 전화·거리
+- 무대: 베를린 크로이츠베르크 카페, 한나의 집, 전화·거리, 연구실
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 출처 보호와 통제된 정보 공개(Quellenschutz, kontrollierte Weitergabe: 보도 약정 «unter drei», 확인 가능한 공개 사실만 확인, 정보의 미세 변형으로 유출 경로 식별)
 - 일상 대화 장면: Szene 2 (카페 주문과 계산), Szene 6 (Renate와 가스 요금 문의 통화)
@@ -19,8 +19,8 @@
 
 ## Szene 1 — Café in Kreuzberg · 크로이츠베르크의 카페, 월요일 오후
 
-**KRANZ:** Frau Becker, Herr Demir, schön, dass Sie gekommen sind.
-> 베커 씨, 데미르 씨, 와 주셔서 반갑습니다.
+**KRANZ:** Frau Becker, hallo Yusuf. Schön, dass Sie gekommen sind.
+> 베커 씨, 안녕 유수프. 와 주셔서 반갑습니다.
 
 **YUSUF:** Wir sind ja ein bisschen früh dran, aber du warst trotzdem schneller.
 > 우리가 좀 일찍 왔는데도 넌 더 빨랐네.
@@ -29,16 +29,13 @@
 > 그럼, 벌써 30분째 앉아 있었거든. 두 번째 커피도 거의 비었어.
 
 **YUSUF:** Wir können übrigens gern beim Du bleiben, Tobias. Wir kennen uns ja von der Podiumsdiskussion.
-> 그건 그렇고 우린 그냥 말 놓자, 토비아스. 토론회에서 이미 알던 사이잖아.
+> 그건 그렇고 우린 계속 말 놓고 지내자, 토비아스. 토론회에서 이미 알던 사이잖아.
 
 **KRANZ:** Gern, Yusuf. Frau Becker, mit Ihnen bleibe ich beim Sie, bis Sie etwas anderes sagen. Ich weiß ja, dass Sie vorsichtig sein müssen.
 > 좋아, 유수프. 베커 씨와는 다른 말씀이 있을 때까지 존댓말을 쓰겠습니다. 신중하셔야 한다는 건 알고 있습니다.
 
-**HANNA:** Gut, das ist ein vernünftiger Anfang.
-> 좋아요, 합리적인 시작이네요.
-
-**HANNA:** Ich sage gleich vorweg: Das hier ist eigentlich kein Interview. Meine Behörde hat dieses Treffen genehmigt.
-> 처음에 말해 두죠. 이건 인터뷰가 아닙니다. 우리 기관이 이 만남을 승인했어요.
+**HANNA:** Gut, das ist ein vernünftiger Anfang. Ich sage gleich vorweg: Das hier ist eigentlich kein Interview. Meine Behörde hat dieses Treffen genehmigt.
+> 좋아요, 합리적인 시작이네요. 처음에 말해 두죠. 이건 인터뷰가 아닙니다. 우리 기관이 이 만남을 승인했어요.
 
 **KRANZ:** Verstanden. Mein Aufnahmegerät habe ich absichtlich im Auto gelassen.
 > 알겠습니다. 녹음기는 일부러 차에 두고 왔어요.
@@ -87,8 +84,8 @@
 **KELLNER:** Heute gibt's Mohn- und Käsekuchen.
 > 오늘은 양귀비 씨 케이크와 치즈 케이크가 있어요.
 
-**HANNA:** Lindenblütenhonig klingt gut, der hilft bei Halsschmerzen. Ist der Kuchen von heute?
-> 린덴꽃 꿀 좋네요, 목 아플 때 도움이 되죠. 케이크는 오늘 만든 건가요?
+**HANNA:** Dann nehme ich den Käsekuchen. Ist der von heute?
+> 그럼 치즈 케이크로 할게요. 오늘 만든 건가요?
 
 **KELLNER:** Ja, frisch von heute Morgen. Der Mohnkuchen ist unser Klassiker.
 > 네, 오늘 아침에 만든 거예요. 양귀비 씨 케이크가 저희 대표 메뉴입니다.
@@ -96,7 +93,7 @@
 **YUSUF:** Dann nehme ich einen Cappuccino und den Mohnkuchen. Und Tobias, du bist eingeladen, ich bestehe darauf.
 > 그럼 저는 카푸치노에 양귀비 씨 케이크로 할게요. 그리고 토비아스, 넌 내가 낼게, 사양하지 마.
 
-**KRANZ:** Danke, aber wir trennen das halt lieber.
+**KRANZ:** Danke, aber wir trennen das lieber.
 > 고맙지만 따로 내는 게 낫겠어.
 
 **YUSUF:** Na gut, wie du willst.
@@ -134,7 +131,7 @@
 **HANNA:** Und was haben Sie bisher?
 > 그래서 지금까지 뭘 갖고 계세요?
 
-**KRANZ:** Zahlen und zwei ehemalige Mitarbeiter. Aber eben keinen Beleg dafür, dass das Geld im Kreis fließt.
+**KRANZ:** Zahlen und zwei ehemalige Mitarbeiter. Aber keinen Beleg dafür, dass das Geld im Kreis fließt.
 > 수치와 전직 직원 두 명이요. 하지만 돈이 순환한다는 증거는 없어요.
 
 **HANNA:** Dann sind wir bei der Frage, was ich Ihnen überhaupt sagen darf. Dokumente aus meinem Haus bestätige ich nicht.
@@ -188,14 +185,11 @@
 **KRANZ:** Warum denn das?
 > 왜 그래야 하죠?
 
-**HANNA:** Ich sage Ihnen dann schon, ob jemand dadurch in einer Gefahr schwebt.
+**HANNA:** Ich sage Ihnen dann schon, ob jemand dadurch in Gefahr schwebt.
 > 그러면 누군가 그 때문에 위험에 처하는지 말씀드릴게요.
 
-**KRANZ:** Ein Freigabeverfahren für Fakten? Ungewöhnlich.
-> 사실에 대한 승인 절차요? 이례적이네요.
-
-**KRANZ:** Ich muss das erst mal klären. Zensur lasse ich mir nicht auferlegen.
-> 상의해야겠어요. 검열은 받아들일 수 없습니다.
+**KRANZ:** Ein Freigabeverfahren für Fakten? Ungewöhnlich. Ich muss das erst mal klären. Zensur lasse ich mir nicht auferlegen.
+> 사실에 대한 승인 절차요? 이례적이네요. 상의해야겠어요. 검열은 받아들일 수 없습니다.
 
 **YUSUF:** Das ist keine Zensur, Tobias. Es geht um Leib und Leben. Du entscheidest weiter selbst, was du druckst. Aber du weißt dann, wen du gefährdest.
 > 검열이 아니야, 토비아스. 생명과 신체가 걸린 문제야. 뭘 실을지는 여전히 네가 정해. 다만 누구를 위험에 빠뜨리는지는 알게 되는 거지.
@@ -221,11 +215,8 @@
 **KRANZ:** Dort steht nur «Beratungsleistungen». Darf ich schreiben, dass sich die Honorare vervierfacht haben?
 > 거기엔 «자문 용역»이라고만 나와요. 보수가 네 배가 됐다고 써도 될까요?
 
-**HANNA:** Vierfach dürfen Sie schreiben, wenn Sie es in den öffentlichen Abschlüssen nachrechnen können.
-> 공개 결산서에서 직접 계산해 낼 수 있다면 «네 배»라고 쓰셔도 됩니다.
-
-**HANNA:** Ich kommentiere die Zahl nicht.
-> 그 수치는 논평하지 않습니다.
+**HANNA:** Vierfach dürfen Sie schreiben, wenn Sie es in den öffentlichen Abschlüssen nachrechnen können. Ich kommentiere die Zahl nicht.
+> 공개 결산서에서 직접 계산해 낼 수 있다면 «네 배»라고 쓰셔도 됩니다. 그 수치는 논평하지 않습니다.
 
 **KRANZ:** Das ist mehr, als ich erwartet hatte. Niemand wird die Herkunft erkennen.
 > 기대한 것 이상이네요. 아무도 출처를 알아채지 못할 겁니다.
@@ -236,28 +227,25 @@
 **KRANZ:** Der Name ist mir bekannt, ja.
 > 이름은 알고 있어요.
 
-**HANNA:** Eben. Aber er ist kein Thema für diesen Artikel.
-> 그러니까요. 하지만 이번 기사의 주제는 아닙니다.
+**HANNA:** Das dachte ich mir. Aber er ist kein Thema für diesen Artikel.
+> 그럴 줄 알았어요. 하지만 이번 기사의 주제는 아닙니다.
 
 **KRANZ:** Angekommen. Ich erwähne ihn nicht, auch nicht verklausuliert.
 > 알겠습니다. 그를 언급하지 않을게요, 돌려서도요.
 
 ## Szene 4 — Auf dem Rückweg · 돌아가는 길, 저녁
 
-**YUSUF:** Das war besser, als ich dachte.
-> 생각보다 나았어.
+**YUSUF:** Das war besser, als ich dachte. Ich hatte Angst vor lauter Fragen. Aber er hat sich an die Regeln gehalten.
+> 생각보다 나았어. 질문 공세가 걱정이었는데 그가 규칙을 지키더라.
 
-**YUSUF:** Ich hatte Angst vor lauter Fragen. Aber er hat sich an die Regeln gehalten.
-> 질문 공세가 걱정이었는데 그가 규칙을 지키더라.
-
-**HANNA:** Er ist fair, aber eben auch ehrgeizig. Das ist eine gefährliche Mischung. Deshalb möchte ich einen Kontrollmechanismus einbauen.
+**HANNA:** Er ist fair, aber auch ehrgeizig. Das ist eine gefährliche Mischung. Deshalb möchte ich einen Kontrollmechanismus einbauen.
 > 공정하지만 야심도 있어. 위험한 조합이야. 그래서 통제 장치를 하나 넣고 싶어.
 
 **YUSUF:** Meinst du eine Information, die wir mal leicht verändern, damit wir sehen, wo sie auftaucht?
 > 정보를 살짝 바꿔서 어디에 나타나는지 보자는 거야?
 
-**HANNA:** Genau. Ich habe ihm gesagt, vierfach dürfe er schreiben. In Wahrheit sind es aber nur dreieinhalb Mal so viel.
-> 맞아. 그에게 «네 배»라고 써도 된다고 했잖아. 하지만 실제로는 3.5배밖에 안 돼.
+**HANNA:** Genau. Ich habe ihm gesagt, vierfach dürfe er schreiben. Du hast großzügig gerundet, in Wahrheit sind es nur dreieinhalb Mal so viel.
+> 맞아. 그에게 «네 배»라고 써도 된다고 했잖아. 네가 넉넉하게 반올림한 거고, 실제로는 3.5배밖에 안 돼.
 
 **HANNA:** Steht im Artikel «vervierfacht», wissen wir, dass die Zahl von uns kam.
 > 기사에 «네 배»라고 나오면 그 수치가 우리에게서 나왔다는 걸 알 수 있어.
@@ -277,17 +265,14 @@
 **YUSUF:** Du testest also, ob er sorgfältig ist. Und ob jemand mitliest.
 > 그러니까 그가 꼼꼼한지 시험하는 거네. 그리고 누가 같이 읽는지도.
 
-**HANNA:** Ich nenne es kontrollierte Weitergabe.
-> 나는 그걸 통제된 정보 공개라고 불러.
-
-**HANNA:** Ich gebe also weniger, als ich weiß. So sehe ich, wo die Information hinläuft.
-> 아는 것보다 적게 줘. 그래야 정보가 어디로 흘러가는지 보이니까.
+**HANNA:** Ich nenne es kontrollierte Weitergabe. Ich gebe also weniger, als ich weiß. So sehe ich, wo die Information hinläuft.
+> 나는 그걸 통제된 정보 공개라고 불러. 아는 것보다 적게 줘. 그래야 정보가 어디로 흘러가는지 보이니까.
 
 **YUSUF:** Und wenn jemand sie klaut?
 > 그런데 누가 그걸 훔쳐 가면?
 
-**HANNA:** Eben, dann sehen wir es sofort.
-> 바로 그렇지, 그럼 즉시 보이는 거야.
+**HANNA:** Genau, dann sehen wir es sofort.
+> 맞아, 그럼 즉시 보이는 거야.
 
 **YUSUF:** Okay, überzeugt. Hoffentlich verzeiht Tobias uns das irgendwann.
 > 좋아, 설득됐어. 토비아스가 언젠가 우리를 용서해 주길 바라.
@@ -309,11 +294,8 @@
 **YUSUF:** «Klimaschutz im Kreis: Wohin fließen die Millionen der Stiftung Nord?» Und im ersten Absatz steht «vervierfacht».
 > «순환하는 기후 보호: 재단 노르트의 수백만 유로는 어디로 흘러가나?» 그리고 첫 문단에 «네 배로 늘었다»고 나와.
 
-**HANNA:** Dann hat er wohl nicht nachgerechnet, oder er hat die Zahl bewusst genommen.
-> 그럼 다시 계산하지 않았거나 일부러 가져다 쓴 거네.
-
-**HANNA:** Lies weiter. Steht Möllers Name irgendwo?
-> 계속 읽어 봐. 묄러 이름이 어디 나와?
+**HANNA:** Dann hat er wohl nicht nachgerechnet, oder er hat die Zahl bewusst genommen. Lies weiter. Steht Möllers Name irgendwo?
+> 그럼 다시 계산하지 않았거나 일부러 가져다 쓴 거네. 계속 읽어 봐. 묄러 이름이 어디 나와?
 
 **YUSUF:** Nein. Aber da ist ein Absatz über «einen Ingenieur aus der Versorgungswirtschaft».
 > 아니. 하지만 «에너지 공급업 엔지니어»에 관한 문단이 있어.
@@ -324,11 +306,8 @@
 **YUSUF:** Er hat ja Zweifel an der Preisformel. In Schwerin weiß jeder sofort, wer gemeint ist.
 > 가격 공식에 의문을 가졌대. 슈베린에선 누구나 곧바로 누군지 알아.
 
-**HANNA:** Genau das wollte ich vermeiden.
-> 내가 정확히 피하려던 거야.
-
-**HANNA:** Ruf Kranz an. Um halb zehn bin ich auf der Leitung, er schuldet mir eine Erklärung.
-> 크란츠에게 전화해. 9시 반에 통화할 테니 그는 나한테 해명할 의무가 있어.
+**HANNA:** Genau das wollte ich vermeiden. Ruf Kranz an. Um halb zehn bin ich auf der Leitung, er schuldet mir eine Erklärung.
+> 내가 정확히 피하려던 거야. 크란츠에게 전화해. 9시 반에 통화할 테니 그는 나한테 해명할 의무가 있어.
 
 **YUSUF:** Mache ich. Aber es gibt noch eine schlechte Nachricht. Möller hat sich nicht am Treffpunkt gemeldet, sein Handy ist aus.
 > 할게. 근데 나쁜 소식이 하나 더 있어. 묄러가 접선 장소에 연락하지 않았고 휴대전화도 꺼져 있어.
@@ -368,7 +347,7 @@
 **HANNA:** Von neunzig auf einhundertachtunddreißig? Das sind ja achtundvierzig mehr.
 > 90에서 138이라고? 48유로가 더 나가는 거네.
 
-**RENATE:** Eben! Das ist eine Frechheit. Ich wohne allein in einer kleinen Wohnung.
+**RENATE:** Genau! Das ist eine Frechheit. Ich wohne allein in einer kleinen Wohnung.
 > 그러니까! 뻔뻔하지. 나는 작은 집에 혼자 사는데.
 
 **HANNA:** Dass dich das aufregt, verstehe ich.
@@ -398,11 +377,11 @@
 **HANNA:** Steht der Zählerstand drin?
 > 계량기 수치도 쓰여 있어?
 
-**RENATE:** Ja, etwa vierzehntausend Kilowattstunden letztes Jahr. Ich heize halt gern, im Alter friert man.
+**RENATE:** Ja, etwa vierzehntausend Kilowattstunden letztes Jahr. Ich heize gern, im Alter friert man.
 > 응, 작년에 1만 4천 킬로와트시쯤. 난 난방을 좋아하잖아, 나이 들면 추위를 타.
 
 **HANNA:** Das ist schon viel für eine Wohnung, Mama. Hast du die Heizkörper entlüftet?
-> 집 하나에는 많은 양이야, 엄마. 라디에이터 공기는 뺐어?
+> 집 한 채치고는 많은 양이야, 엄마. 라디에이터 공기는 뺐어?
 
 **RENATE:** Die Heizkörper ja. Aber die Fenster schaffe ich allein nicht abzudichten.
 > 라디에이터는 했어. 근데 창문은 혼자서 못 막겠더라.
@@ -410,11 +389,8 @@
 **RENATE:** Kommst du am Wochenende mal vorbei? Dann können wir zusammen den Zähler ablesen.
 > 주말에 들를래? 그럼 같이 계량기를 읽을 수 있잖아.
 
-**HANNA:** Gern, ich bringe auch Dichtungsband mit.
-> 좋아, 틈막이 테이프도 가져갈게.
-
-**HANNA:** Sag mal, hast du heute schon Zeitung gelesen? Da steht ein Artikel über Gaspreise.
-> 그런데 오늘 신문 읽었어? 가스 요금에 관한 기사가 있어.
+**HANNA:** Gern, ich bringe auch Dichtungsband mit. Sag mal, hast du heute schon Zeitung gelesen? Da steht ein Artikel über Gaspreise.
+> 좋아, 틈막이 테이프도 가져갈게. 그런데 오늘 신문 읽었어? 가스 요금에 관한 기사가 있어.
 
 **RENATE:** Die kommt erst gegen zehn. Worum geht es denn?
 > 신문은 10시쯤에야 와. 무슨 내용인데?
@@ -425,8 +401,8 @@
 **RENATE:** Ach, und wer ist das?
 > 어머, 그게 누군데?
 
-**HANNA:** Gerhard Seidel, über siebzig. Er hat früher für den Staat gearbeitet.
-> 게르하르트 자이델, 일흔이 넘었고 예전에 국가를 위해 일했대.
+**HANNA:** Gerhard Seidel, über achtzig. Er hat früher für den Staat gearbeitet.
+> 게르하르트 자이델, 여든이 넘었고 예전에 국가를 위해 일했대.
 
 **RENATE:** ...Wie heißt der Mann?
 > ……그 남자 이름이 뭐라고?
@@ -438,7 +414,7 @@
 > 아니, 아니야, 옛 이웃이랑 헷갈렸나 봐. 끊어야겠다, 냄비가 넘쳐. 주말에 얘기하자.
 
 **HANNA:** Mama? Warte, ich wollte dir noch... Sie hat aufgelegt. Seit wann kocht bei ihr um acht Uhr morgens ein Topf?
-> 엄마? 잠깐, 아직 할 말이… 끊었네. 언제부터 엄마가 아침 8시에 냄비를 끓였다고?
+> 엄마? 잠깐, 아직 할 말이… 끊었네. 엄마가 언제부터 아침 8시에 냄비를 불에 올렸지?
 
 ## Szene 7 — Auf der Straße · 거리, 출근길
 
@@ -469,11 +445,8 @@
 **YUSUF:** Kranz hat übrigens zurückgerufen. Der Chefredakteur hat die Veröffentlichung vorgezogen, sagt er.
 > 그건 그렇고 크란츠가 다시 전화했어. 편집국장이 발행을 앞당겼다고 해.
 
-**HANNA:** Das ist eine Behauptung, die ich überprüfen werde.
-> 내가 확인해 볼 주장이야.
-
-**HANNA:** Ich rufe ihn jetzt zurück.
-> 지금 그에게 다시 전화할게.
+**HANNA:** Das ist eine Behauptung, die ich überprüfen werde. Ich rufe ihn jetzt zurück.
+> 내가 확인해 볼 주장이야. 지금 그에게 다시 전화할게.
 
 **YUSUF:** Gut, ich höre mit.
 > 좋아, 나도 들을게.
@@ -501,7 +474,7 @@
 **HANNA:** Warum denn das?
 > 왜 그랬죠?
 
-**KRANZ:** Er hatte gestern Abend halt einen Hinweis bekommen. Eine andere Zeitung arbeite am selben Thema.
+**KRANZ:** Er hatte gestern Abend einen Hinweis bekommen. Eine andere Zeitung arbeite am selben Thema.
 > 어제 저녁에 제보를 받았대요. 다른 신문이 같은 주제를 취재한다고요.
 
 **HANNA:** Und wann haben Sie es erfahren?
@@ -561,11 +534,8 @@
 **HANNA:** Und alles bleibt «unter drei».
 > 그리고 모든 건 «언더 쓰리»로 남는 거야.
 
-**KRANZ:** Klar, du hast mein Wort.
-> 물론이지, 약속할게.
-
-**KRANZ:** Und es tut mir leid, was mit deinem Ingenieur passiert ist.
-> 그리고 네 엔지니어에게 일어난 일은 미안해.
+**KRANZ:** Klar, du hast mein Wort. Und es tut mir leid wegen des Absatzes über den Ingenieur.
+> 물론이지, 약속할게. 그리고 엔지니어 문단에 대해서는 미안해.
 
 **KRANZ:** Die Rechnung im Café habe ich übrigens getrennt bezahlt, damit niemand denkt, ich sei gekauft.
 > 참고로 카페 계산서도 따로 냈어, 누가 내가 매수됐다고 생각하지 않게.
@@ -575,44 +545,44 @@
 **KONRAD:** Hanna, ich habe von dem Artikel gehört. Du musst dich nicht rechtfertigen, ich habe das Gespräch doch genehmigt.
 > 한나, 기사 얘기 들었어. 변명할 필요 없어, 그 대화는 내가 승인했잖아.
 
-**HANNA:** Danke, Konrad. Aber Möller schwebt in einer Gefahr, und er meldet sich nicht.
-> 고마워요, 콘라트. 하지만 묄러가 위험에 처했는데 연락이 없어요.
+**HANNA:** Danke, Konrad. Aber Möller schwebt in Gefahr, und er meldet sich nicht.
+> 고마워, 콘라트. 하지만 묄러가 위험에 처했는데 연락이 없어.
 
 **KONRAD:** Du hast alles richtig gemacht.
 > 넌 다 제대로 했어.
 
 **HANNA:** Meinst du wirklich?
-> 정말 그렇게 생각하세요?
+> 정말 그렇게 생각해?
 
 **KONRAD:** Ja. Deine kontrollierte Weitergabe war richtig. Fehler haben die gemacht, die den Text umgeschrieben haben.
 > 응. 네 통제된 정보 공개는 옳았어. 실수한 건 기사를 고쳐 쓴 쪽이야.
 
 **HANNA:** Ich möchte Möllers Wohnung beobachten lassen.
-> 묄러의 집을 감시하게 하고 싶어요.
+> 묄러의 집을 감시하게 하고 싶어.
 
 **KONRAD:** Von wem denn?
 > 누가 하는데?
 
 **HANNA:** Nur von Kollegen in Schwerin außerhalb unseres Kreises. Siehst du ein Problem?
-> 우리 모임 밖의 슈베린 동료들만요. 문제가 있다고 보세요?
+> 우리 모임 밖의 슈베린 동료들만. 문제가 있다고 봐?
 
 **KONRAD:** Nein, das ist verhältnismäßig, solange niemand ihn bedrängt. Ich unterschreibe heute noch.
 > 아니, 아무도 그를 압박하지 않는 한 비례적이야. 오늘 안에 서명할게.
 
 **HANNA:** Danke. Und noch etwas: Meine Mutter hat auf den Namen Seidel merkwürdig reagiert.
-> 고마워요. 그리고 한 가지 더. 우리 엄마가 자이델이라는 이름에 이상하게 반응했어요.
+> 고마워. 그리고 한 가지 더. 우리 엄마가 자이델이라는 이름에 이상하게 반응했어요.
 
 **KONRAD:** Ach? Inwiefern?
 > 아, 어떻게?
 
 **HANNA:** Sie hat aufgelegt. Ob das mit dem Fall zu tun hat, weiß ich nicht.
-> 전화를 끊었어요. 사건과 관련이 있는지는 모르겠어요.
+> 전화를 끊었어. 사건과 관련이 있는지는 모르겠어.
 
 **KONRAD:** Das kann Zufall sein, Hanna. Ich würde deine Mutter nicht hineinziehen, bevor wir mehr wissen.
 > 우연일 수 있어, 한나. 더 알기 전에는 어머니를 끌어들이지 않겠어.
 
 **HANNA:** Das sehe ich auch so. Ich besuche sie am Wochenende, aber nur als Tochter.
-> 저도 그렇게 생각해요. 주말에 찾아뵙지만 딸로서만 갈 거예요.
+> 나도 그렇게 생각해. 주말에 찾아가지만 딸로서만 갈 거야.
 
 **KONRAD:** Gut so.
 > 그래야지.
@@ -631,7 +601,7 @@
 **HANNA:** Das klingt doch gut.
 > 꽤 괜찮게 들리는데.
 
-**JUDITH:** Aber eben nur, solange er selbst nicht einer Straftat verdächtig ist.
+**JUDITH:** Aber nur, solange er selbst nicht einer Straftat verdächtig ist.
 > 하지만 본인이 범죄 혐의를 받지 않는 동안만이야.
 
 **HANNA:** Wenn jemand Kranz gezielt belastet, könnte man ihm das Recht also streitig machen?
@@ -646,11 +616,8 @@
 **JUDITH:** Bei allgemein zugänglichen Angaben nicht. Schreib trotzdem über jedes Gespräch einen Aktenvermerk.
 > 일반에 공개된 정보라면 아니야. 그래도 대화마다 기록은 남겨.
 
-**HANNA:** Mache ich noch heute.
-> 오늘 할게.
-
-**HANNA:** Und der Absatz über den Ingenieur? Darf man einen Artikel nachträglich verändern?
-> 그리고 엔지니어 문단은? 기사를 사후에 바꿔도 돼?
+**HANNA:** Mache ich noch heute. Und der Absatz über den Ingenieur? Darf man einen Artikel nachträglich verändern?
+> 오늘 할게. 그리고 엔지니어 문단은? 기사를 사후에 바꿔도 돼?
 
 **JUDITH:** Der Zugriff auf die Entwürfe ist schon als Ausspähen von Daten strafbar.
 > 초고에 접근하는 것 자체가 데이터 염탐으로 처벌돼.
@@ -664,11 +631,8 @@
 **HANNA:** Dann sollte Kranz Anzeige erstatten. Würdest du ihn beraten?
 > 그럼 크란츠가 고발해야겠네. 네가 자문해 줄래?
 
-**JUDITH:** Vertreten darf ich ihn nicht.
-> 대리할 수는 없어.
-
-**JUDITH:** Aber ich zeige ihm den Weg zu einem Fachanwalt für Medienrecht.
-> 하지만 미디어법 전문 변호사에게 가는 길은 알려 줄게.
+**JUDITH:** Vertreten darf ich ihn nicht. Aber ich zeige ihm den Weg zu einem Fachanwalt für Medienrecht.
+> 대리할 수는 없어. 하지만 미디어법 전문 변호사에게 가는 길은 알려 줄게.
 
 **HANNA:** Danke. Noch eine Frage zu Möller: Schadet ihm das Untertauchen später?
 > 고마워. 묄러에 대해 하나 더. 잠적하면 나중에 불리해질까?
@@ -702,8 +666,8 @@
 **HANNA:** Setz dich, ich mache Tee. Wie weit bist du mit Tobias' Festplatte?
 > 앉아, 차 끓일게. 토비아스 하드 디스크는 어디까지 됐어?
 
-**YUSUF:** Gern. Brot habe ich auch dabei, aber nur das helle.
-> 말해 줄게. 빵도 가져왔어, 흰 빵만.
+**YUSUF:** Gern, danke. Brot habe ich auch dabei, aber nur das helle.
+> 고마워. 빵도 가져왔어, 흰 빵만.
 
 **HANNA:** Du merkst dir wirklich alles.
 > 넌 정말 다 기억하는구나.
@@ -714,11 +678,8 @@
 **HANNA:** Und die Prüfsumme, hast du die notiert?
 > 체크섬은 적어 뒀어?
 
-**YUSUF:** Klar, und Judith hat eine Kopie.
-> 물론이지, 유디트가 사본도 갖고 있어.
-
-**YUSUF:** Beim Kopieren ist mir eins aufgefallen: Da tarnt sich etwas als Systemdienst.
-> 복사하다가 하나 눈에 띄었어. 뭔가 시스템 서비스로 위장하고 있어.
+**YUSUF:** Klar, und Judith hat eine Kopie. Beim Kopieren ist mir eins aufgefallen: Da tarnt sich etwas als Systemdienst.
+> 물론이지, 유디트가 사본도 갖고 있어. 복사하다가 하나 눈에 띄었어. 뭔가 시스템 서비스로 위장하고 있어.
 
 **HANNA:** Ach so? Zeig es mir morgen.
 > 아, 그래? 내일 보여 줘.
@@ -759,8 +720,8 @@
 **HANNA:** Einverstanden. Aber sag mir eins: Kam der Zugriff auf Kranz' Laptop aus unserem eigenen Haus?
 > 좋아. 하지만 하나만 말해 줘. 크란츠 노트북에 대한 접근이 우리 기관 내부에서 나왔을까?
 
-**YUSUF:** Noch nicht sicher, und das macht mir selbst Angst.
-> 아직 확실하지 않아, 나도 그게 무서워.
+**YUSUF:** Möglich ist es, und das macht mir selbst Angst.
+> 가능성은 있어, 나도 그게 무서워.
 
 **HANNA:** Ach so? Was spricht dagegen?
 > 그래? 반대 근거가 뭐야?
@@ -795,7 +756,7 @@
 **HANNA:** Über eine Strafanzeige gegen Unbekannt, ohne dass unser Haus als Anzeigender auftritt.
 > 우리 기관이 고발인으로 나서지 않는 선에서 성명불상자에 대한 형사 고발이야.
 
-## Szene 12 — Im Labor · 연구실, 저녁
+## Szene 12 — Im Labor · 연구실, 다음 날 저녁
 
 **YUSUF:** Ich habe Tobias' Laptop jetzt schon zwei Stunden unter der Lupe.
 > 토비아스의 노트북을 두 시간째 들여다봤어.
@@ -821,10 +782,10 @@
 **HANNA:** Klingt nach einem automatischen Abgleich. Wie lange läuft das schon?
 > 자동 동기화 같네. 얼마나 오래 돌았어?
 
-**YUSUF:** Seit dreieinhalb Wochen, also seit Beginn seiner Recherche.
-> 3주 반 전부터, 그러니까 그가 취재를 시작한 때부터야.
+**YUSUF:** Seit dreieinhalb Monaten, also fast seit Beginn seiner Recherche.
+> 3개월 반 전부터, 그러니까 거의 그가 취재를 시작한 때부터야.
 
-**HANNA:** Na, und was noch?
+**HANNA:** Und was noch?
 > 그래서, 또 뭐가 있어?
 
 **YUSUF:** Das Programm tarnt sich als Systemdienst.
@@ -848,11 +809,8 @@
 **YUSUF:** Die Struktur kenne ich von einer Firma, die Dmitri Lenz gehört.
 > 구조는 드미트리 렌츠 소유의 회사에서 본 적이 있어.
 
-**HANNA:** Dann sind wir schon wieder in Sankt Petersburg, nur auf anderem Weg.
-> 그럼 또 상트페테르부르크야, 다른 길로 왔을 뿐.
-
-**HANNA:** Dokumentiere alles für Judith, damit es später vor Gericht hält.
-> 유디트를 위해 전부 기록해 둬, 나중에 법정에서 버티도록.
+**HANNA:** Dann sind wir schon wieder in Sankt Petersburg, nur auf anderem Weg. Dokumentiere alles für Judith, damit es später vor Gericht hält.
+> 그럼 또 상트페테르부르크야, 다른 길로 왔을 뿐. 유디트를 위해 전부 기록해 둬, 나중에 법정에서 버티도록.
 
 ## Sprechübung (말하기 연습)
 
@@ -871,7 +829,7 @@
    > 계산서는 따로 낼 수 있을까요?
 7. Ein Verdacht ist kein Befund. Haben Sie einen Anhaltspunkt?
    > 의심은 확인된 사실이 아니에요. 근거가 있나요?
-8. Ich sage Ihnen dann schon, ob jemand dadurch in einer Gefahr schwebt.
+8. Ich sage Ihnen dann schon, ob jemand dadurch in Gefahr schwebt.
    > 그러면 누군가 그 때문에 위험에 처하는지 말씀드릴게요.
 9. Ich gebe also weniger, als ich weiß. So sehe ich, wo die Information hinläuft.
    > 아는 것보다 적게 줘. 그래야 정보가 어디로 흘러가는지 보이니까.
@@ -888,7 +846,7 @@
 | Und die zweite Regel? | Ich bestätige nur, was öffentlich belegbar ist. | Nur Fakten aus öffentlichen Quellen. | 두 번째 규칙은요? / 공개적으로 입증 가능한 것만 확인합니다. / 공개 출처의 사실만요. |
 | Wer hat das entschieden? | Der Chefredakteur hat die Veröffentlichung vorgezogen. | Der Chefredakteur, ich habe es erst um Mitternacht erfahren. | 누가 결정했나요? / 편집국장이 발행을 앞당겼어요. / 편집국장이요, 저는 자정에야 알았습니다. |
 | Kommst du am Wochenende mal vorbei? | Gern, ich bringe auch Dichtungsband mit. | Klar, dann lesen wir den Zähler zusammen ab. | 주말에 들를래? / 좋아, 틈막이 테이프도 가져갈게. / 그럼, 그때 같이 계량기를 읽자. |
-| Wie lange läuft das schon? | Seit dreieinhalb Wochen. | Etwa seit dem Beginn seiner Recherche. | 얼마나 오래 돌았어? / 3주 반 됐어. / 그가 취재를 시작한 무렵부터야. |
+| Wie lange läuft das schon? | Seit dreieinhalb Monaten. | Etwa seit dem Beginn seiner Recherche. | 얼마나 오래 돌았어? / 3개월 반 됐어. / 그가 취재를 시작한 무렵부터야. |
 
 ## Schlüsselausdrücke (핵심 표현)
 
@@ -899,7 +857,7 @@
 | 3 | etwas bestätigen | 무언가를 확인해 주다 |
 | 4 | kontrollierte Weitergabe | 통제된 정보 공개 |
 | 5 | die Veröffentlichung vorziehen | 발행을 앞당기다 |
-| 6 | in einer Gefahr schweben | 위험에 처하다 |
+| 6 | in Gefahr schweben | 위험에 처하다 |
 | 7 | der Abschlag | 선납금(월 분할 요금) |
 | 8 | der Arbeitspreis pro Kilowattstunde | 킬로와트시당 사용 단가 |
 | 9 | den Zähler ablesen | 계량기를 읽다 |

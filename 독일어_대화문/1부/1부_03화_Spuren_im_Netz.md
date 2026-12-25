@@ -179,8 +179,8 @@
 **YUSUF:** Klar, das führe ich.
 > 물론이지, 그건 내가 작성하고 있어.
 
-**HANNA:** Gründung 1996 heißt: Er war nach der Wende sofort selbstständig. Mit welchem Kapital?
-> 1996년 창업이면 통일 직후 바로 독립했다는 거네. 어떤 자본으로?
+**HANNA:** Gründung 1996 heißt: Er war schon wenige Jahre nach der Wende selbstständig. Mit welchem Kapital?
+> 1996년 창업이면 통일 몇 해 만에 독립했다는 거네. 어떤 자본으로?
 
 **YUSUF:** Das fragt sich niemand. Im Verbandsheft steht nur »langjährige Erfahrung im Sicherheitsbereich«.
 > 아무도 묻지 않아. 협회 책자엔 "보안 분야 다년간 경력"이라고만 나와.
@@ -213,10 +213,10 @@
 > 경비 회사에서?
 
 **YUSUF:** Die braucht so einen etwa so dringend wie einen Fahrradständer auf dem Mond.
-> 그런 직책이 필요한 건 달 위의 자전거 거치대만큼이나 급하지 않지.
+> 그런 회사엔 그런 직원이 달 위의 자전거 거치대만큼이나 필요 없지.
 
 **HANNA:** Außer man will wissen, wie ein Archiv von innen funktioniert. Das würde zum Fall passen.
-> 아카이브가 안에서 어떻게 돌아가는지 알고 싶은 게 아니라면요. 이번 사건과 맞아떨어지네.
+> 아카이브가 안에서 어떻게 돌아가는지 알고 싶다면 모를까. 이번 사건과 딱 맞네.
 
 **YUSUF:** Ich habe noch etwas. Ein öffentliches PDF der Firma nennt in den Dokumenteigenschaften als Autor »T.W.«.
 > 하나 더 있어. 회사의 공개 PDF 문서 속성에 작성자가 "T.W."로 적혀 있어.
@@ -336,7 +336,7 @@
 
 ## Szene 4 — U-Bahn, Linie 2 · U-Bahn 2호선 안, 같은 날 정오
 
-**YUSUF:** Also, die U2 ist meine Lieblingslinie. Sie fährt zuverlässig und hat Sitze.
+**YUSUF:** Die U2 ist meine Lieblingslinie. Sie fährt zuverlässig und hat Sitze.
 > U2는 내가 제일 좋아하는 노선이야. 믿을 만하고 앉을 자리도 있어.
 
 **HANNA:** Und sie bringt uns zur Mohrenstraße, wo es guten Kuchen gibt, stimmt's?
@@ -408,7 +408,7 @@
 **HANNA:** Schönes Schlusswort für diese Fahrt.
 > 이번 이동의 멋진 마무리 말이네.
 
-**YUSUF:** Also, nächste Station Mohrenstraße, Ausstieg in Fahrtrichtung rechts!
+**YUSUF:** Nächste Station Mohrenstraße, Ausstieg in Fahrtrichtung rechts!
 > 다음 정거장은 모렌 거리, 진행 방향 오른쪽으로 내립니다!
 
 ## Szene 5 — Café nahe dem Justizministerium · 법무부 근처 카페, 같은 날 정오
@@ -475,7 +475,7 @@
 **HANNA:** Ja, zwischen dem falschen Forscher und einer Dresdner Firma.
 > 응, 가짜 연구자와 드레스덴 회사 사이의 연결이야.
 
-**JUDITH:** Und ihr wollt eben wissen, was ihr damit tun dürft.
+**JUDITH:** Und ihr wollt wissen, was ihr damit tun dürft.
 > 그리고 그걸로 뭘 해도 되는지 알고 싶은 거고.
 
 **HANNA:** Genau. Kann der BND die Daten aus den Nutzungsprotokollen überhaupt verwenden?
@@ -488,7 +488,7 @@
 > 그럼 언제 제공할 수 있어요?
 
 **JUDITH:** Nur zu dem Zweck, für den sie erhoben wurden, oder bei einem begründeten Verdacht auf eine Straftat.
-> 수집한 목적에 한해서나 범죄에 대한 합리적 혐의가 있을 때만이에요.
+> 수집한 목적에 한해서나 범죄에 대한 합리적 혐의가 있을 때만이야.
 
 **YUSUF:** Haben wir den bei einer verschwundenen Akte? Wir haben ja nur eine Lücke, kein Bekennerschreiben.
 > 서류가 사라진 경우에 그게 있어요? 우리에겐 틈만 있지 범행 성명서는 없잖아요.
@@ -499,8 +499,8 @@
 **HANNA:** Welche?
 > 어떤 거?
 
-**JUDITH:** Also Verwahrungsbruch nach § 133, wenn amtlich verwahrte Unterlagen beiseitegeschafft werden.
-> 형법 제133조 보관 침해야, 공적으로 보관 중인 서류를 치웠을 때.
+**JUDITH:** Erstens Verwahrungsbruch nach § 133, wenn amtlich verwahrte Unterlagen beiseitegeschafft werden.
+> 첫째, 형법 제133조 보관 침해야, 공적으로 보관 중인 서류를 치웠을 때.
 
 **YUSUF:** Und die anderen?
 > 다른 건요?
@@ -541,8 +541,8 @@
 **YUSUF:** Wozu denn das?
 > 그건 왜요?
 
-**JUDITH:** Das ist später eben wichtig.
-> 나중에 비교형량할 때 중요하거든.
+**JUDITH:** Das ist später für die Interessenabwägung wichtig.
+> 나중에 이익 형량할 때 중요하거든.
 
 **HANNA:** Machen wir. Und was ist mit dem PDF mit dem Kürzel T.W. eigentlich?
 > 그렇게 할게. 그럼 T.W.가 있는 PDF는?
@@ -609,8 +609,8 @@
 **PAUL:** Das wäre schlecht für uns alle. Ich schlage vor: Wir tauschen, was nicht operativ ist.
 > 그러면 모두에게 나빠. 제안할게. 작전과 무관한 건 서로 교환하자.
 
-**HANNA:** Und, was genau?
-> 그리고, 정확히 뭔데?
+**HANNA:** Und was verlangst du dafür?
+> 그 대가로 뭘 원하는데?
 
 **PAUL:** Ihr haltet euch von Dresden fern, bis die Staatsanwaltschaft geklärt hat, wer wen führt.
 > 누가 누구를 지휘할지 검찰이 정할 때까지 너희는 드레스덴을 멀리해.
@@ -662,7 +662,7 @@
 **KONRAD:** Eben. Und Paul bittet um Zurückhaltung. Ich verstehe das, aber mit Warten werden wir ohne gemeinsame Operation nicht klüger.
 > 그렇지. 그리고 파울은 자제를 요청해. 이해하지만 공동 작전이 없는 한 기다린다고 더 영리해지지 않아.
 
-**YUSUF:** Und wenn wir da halt etwas durchkreuzen, woran das BfV seit einem Jahr arbeitet?
+**YUSUF:** Und wenn wir da etwas durchkreuzen, woran das BfV seit einem Jahr arbeitet?
 > 그런데 헌법보호청이 일 년째 하는 걸 우리가 가로막으면요?
 
 **KONRAD:** Berechtigt. Deshalb fährt Hanna nicht als Frau Winter, sondern als Beraterin für Archivsicherheit.
@@ -699,7 +699,7 @@
 > 그럼 누가 경고를 받았거나 정리했다는 거네. 사라지기 전에 저장해 뒀어?
 
 **YUSUF:** Ja, mit Zeitstempel und Prüfsumme, gestern Abend um dreiundzwanzig Uhr zwölf. Auf zwei getrennten Speichern.
-> 네, 타임스탬프와 체크섬과 함께 어제 밤 스물세 시 십이 분에요. 분리된 두 저장소에요.
+> 네, 타임스탬프와 체크섬과 함께 어젯밤 스물세 시 십이 분에요. 분리된 두 저장소에요.
 
 **KONRAD:** Ordentliche Arbeit, Yusuf. Hanna, wir haben ja keine Zeit zu verlieren, aber wir fahren trotzdem nicht blind los.
 > 훌륭해, 유수프. 한나, 지체할 시간은 없지만 그래도 눈 감고 출발하진 않아.
@@ -724,7 +724,7 @@
 **HANNA:** Haben die Nachbarn etwas gesehen? Vielleicht ist er einfach bei seiner Familie.
 > 이웃이 뭔가 봤어? 어쩌면 그냥 가족 곁에 있는 걸 수도 있어.
 
-**INES:** Die Nachbarin sagt, er ist schon gestern Abend mit einer Reisetasche aus dem Haus und in ein Taxi gestiegen.
+**INES:** Die Nachbarin sagt, er ist schon gestern Abend mit einer Reisetasche aus dem Haus gegangen und in ein Taxi gestiegen.
 > 이웃이 말하길 어젯밤 여행 가방을 들고 집을 나와 택시를 탔대.
 
 **HANNA:** Und sonst?
@@ -801,22 +801,22 @@
 **SCHALTERBEAMTER:** Laut Anzeige hat er zehn Minuten Verspätung, aber er holt meistens schon etwas auf.
 > 표시로는 십 분 지연인데 보통 조금 만회해요.
 
-**HANNA:** Gut. Diesmal fahre ich ja nicht mit ungültigem Fahrschein! Was macht das?
-> 좋아요. 이번엔 무효한 승차권으로 타는 게 아니니까요! 얼마예요?
+**HANNA:** Gut. Diesmal fährt hier jedenfalls niemand mit ungültigem Fahrschein! Was macht das?
+> 좋아요. 이번엔 적어도 무효한 승차권으로 타는 사람은 없겠네요! 얼마예요?
 
 **SCHALTERBEAMTER:** Das macht einunddreißig Euro neunzig.
 > 삼십일 유로 구십 센트입니다.
 
-**HANNA:** Ich zahle mit Karte. Brauche ich eine Quittung für die Reisekostenabrechnung? Ja, bitte, und markieren Sie Wagen und Platz.
-> 카드로 낼게요. 출장비 정산용 영수증이 필요한데요, 네, 주세요, 그리고 호차와 좌석도 표시해 주세요.
+**HANNA:** Ich zahle mit Karte. Und ich brauche eine Quittung für die Reisekostenabrechnung, bitte, und markieren Sie Wagen und Platz.
+> 카드로 낼게요. 출장비 정산용 영수증도 필요해요, 그리고 호차와 좌석도 표시해 주세요.
 
-**SCHALTERBEAMTER:** Selbstverständlich, hier ist alles, ja. Gleis vierzehn, in vierzig Minuten. Gute Reise!
+**SCHALTERBEAMTER:** Selbstverständlich, hier ist alles. Gleis vierzehn, in vierzig Minuten. Gute Reise!
 > 물론입니다, 여기 모두 있어요. 14번 승강장, 사십 분 뒤예요. 좋은 여행 되세요!
 
 **HANNA:** Danke. Noch eine Frage: Wo bekomme ich vor der Abfahrt einen Kaffee? Und gibt es einen Speisewagen?
 > 감사합니다. 하나만 더요. 출발 전에 커피는 어디서 사나요? 그리고 식당칸이 있나요?
 
-**SCHALTERBEAMTER:** Kaffee gibt es im Erdgeschoss, neben dem Blumenladen. Der Speisewagen fällt heute leider aus, ja.
+**SCHALTERBEAMTER:** Kaffee gibt es im Erdgeschoss, neben dem Blumenladen. Der Speisewagen fällt heute leider aus.
 > 커피는 일 층 꽃집 옆에서 살 수 있어요. 식당칸은 오늘 유감스럽게도 운행하지 않아요.
 
 **HANNA:** Und sonst? Gibt es etwas zu trinken im Zug?
@@ -831,7 +831,7 @@
 **SCHALTERBEAMTER:** Gern geschehen. Schönen Tag noch!
 > 천만에요. 좋은 하루 보내세요!
 
-**HANNA:** Also, Dresden, wir kommen! Und hoffentlich kommt uns Herr Wendt nicht zuvor.
+**HANNA:** Dresden, wir kommen! Und hoffentlich kommt uns Herr Wendt nicht zuvor.
 > 드레스덴, 간다! 그리고 부디 벤트 씨가 먼저 닿지 않기를.
 
 ## Schlüsselausdrücke (핵심 표현)

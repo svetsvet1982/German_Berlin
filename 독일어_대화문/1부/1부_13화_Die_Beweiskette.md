@@ -26,13 +26,13 @@
 **JUDITH:** Der Kaffee ist frisch, aber die Nachrichten sind leider nicht ganz so gut.
 > 커피는 막 내린 거야. 그런데 소식은 유감스럽게도 그만큼 좋진 않아.
 
-**HANNA:** Ach so? Bei dir heißt das meistens, dass es um einen Paragrafen geht.
+**HANNA:** Aha? Bei dir heißt das meistens, dass es um einen Paragrafen geht.
 > 그래? 너한테는 그게 대개 어떤 조항 얘기라는 뜻이잖아.
 
 **HANNA:** Welcher ist es diesmal?
 > 이번엔 어떤 조항이야?
 
-**JUDITH:** Diesmal ist es halt kein Paragraf, sondern ein Grundsatz: die Beweiskette.
+**JUDITH:** Diesmal ist es kein Paragraf, sondern ein Grundsatz: die Beweiskette.
 > 이번엔 조항이 아니라 원칙이야. 증거의 사슬.
 
 **HANNA:** Ach so, ein Grundsatz.
@@ -224,7 +224,7 @@
 **INES:** Hier, lies selbst. Ich habe es so oft gelesen, dass ich es fast auswendig kann.
 > 여기, 직접 읽어 봐. 하도 읽어서 거의 외울 정도야.
 
-**INES:** Es kommt eben von der Kanzlei Pohl und Wiedemann.
+**INES:** Das Schreiben kommt von der Kanzlei Pohl und Wiedemann.
 > 폴 앤 비데만 로펌에서 온 거야.
 
 **HANNA:** «Wir vertreten die Interessen einer Mandantschaft, die namentlich nicht genannt werden möchte.» Ein bemerkenswert eleganter Anfang für «Wir wollen Ihnen Angst machen».
@@ -405,7 +405,7 @@
 > 그래서 폴과는 몇 시야?
 
 **HANNA:** Um vierzehn Uhr, in seiner Kanzlei.
-> 오후 2시, 젠다르멘마르크트에 있는 그의 사무실이야.
+> 오후 2시, 그의 사무실이야.
 
 **HANNA:** Du bleibst bitte draußen. Aber ich erzähle dir alles, was nicht unter den Tisch fällt.
 > 너는 밖에 있어 줘. 대신 책상 밑으로 안 떨어진 건 전부 얘기해 줄게.
@@ -464,7 +464,7 @@
 **EMPFANG:** Den Gang entlang, letzte Tür links.
 > 복도를 따라 끝, 왼쪽 마지막 문입니다.
 
-**JUDITH:** Danke. Frau Lorenz, ab hier sprechen wir uns bitte mit Sie an.
+**JUDITH:** Danke. Frau Lorenz, ab hier siezen wir uns bitte.
 > 감사합니다. 로렌츠 씨, 여기서부터는 서로 존댓말로 하죠.
 
 **JUDITH:** Das ist kein Misstrauen, sondern Disziplin.
@@ -498,7 +498,7 @@
 > 그것도 의견을 한 번도 듣지 않고요.
 
 **JUDITH:** Herr Dr. Pohl, gegen Ihre Mandantschaft ist bei uns kein Ermittlungsverfahren anhängig.
-> 폴 박사님, 귀하의 의뢰인을 상대로 한 수사 절차는 저희에게 계류 중이지 않습니다.
+> 폴 박사님, 저희에게는 귀하의 의뢰인에 대한 수사 절차가 없습니다.
 
 **JUDITH:** Wir führen ja lediglich einen Prüfvorgang, und dabei ist Amtshilfe zwischen Behörden ausdrücklich vorgesehen.
 > 저희는 심사 단계의 사건만 다루고 있고, 그 과정에서 기관 간 직무 협조는 명시적으로 허용되어 있습니다.
@@ -542,7 +542,7 @@
 **HANNA:** Darf ich fragen, wer Ihre Mandantschaft über die Weitergabe unterrichtet hat? Ein Archiv erklärt solche Vorgänge normalerweise nicht Dritten.
 > 여쭤봐도 될까요, 누가 귀하의 의뢰인에게 그 전달 사실을 알려 줬습니까? 보관소는 보통 그런 일을 제삼자에게 설명하지 않습니다.
 
-**POHL:** Mandanten erzählen mir halt vieles, Frau Becker, und ich muss nicht jede Quelle offenlegen.
+**POHL:** Mandanten erzählen mir nun einmal vieles, Frau Becker, und ich muss nicht jede Quelle offenlegen.
 > 의뢰인들은 제게 많은 이야기를 하고, 저는 모든 출처를 밝힐 의무가 없습니다.
 
 **POHL:** Ich darf aber festhalten, dass auch andere Mitarbeiter des Archivs Rechte haben, zum Beispiel ein Herr Wendt, der leider seit Tagen erkrankt ist.
@@ -642,9 +642,9 @@
 > 그건 정보 제공이 아니라 명함이었어. 자기가 안다는 걸 우리가 알아주길 바랐던 거야.
 
 **INES:** Und was machen wir mit dem Brief und der Frist? Ich bin Archivarin, keine Angeklagte. Ich habe Angst, dass mein Dienstherr mich fallen lässt.
-> 그럼 그 편지와 기한은 어떻게 하지? 나는 아키비스트지 피고인이 아니야. 정치적으로 불편해지면 소속 기관이 나를 버릴까 봐 두려워.
+> 그럼 그 편지와 기한은 어떻게 하지? 나는 아키비스트지 피고인이 아니야. 소속 기관이 나를 버릴까 봐 두려워.
 
-**JUDITH:** Ich schicke also heute Nachmittag ein Schreiben an die Justiziarin deines Hauses und bitte um Rückendeckung.
+**JUDITH:** Ich schicke heute Nachmittag ein Schreiben an die Justiziarin deines Hauses und bitte um Rückendeckung.
 > 오늘 오후에 네 기관 법무 담당자에게 서한을 보내 지원을 요청할게.
 
 **JUDITH:** Ich gebe dir Rückendeckung. Du musst nichts allein beantworten.
@@ -678,7 +678,7 @@
 > "전화는 하지 마시고 짧게 문자만 주세요." 15시 31분에 발송됐네.
 
 **INES:** Oh nein, schon wieder dieser Wagen.
-> 아, 또 그 차라니.
+> 어머, 또 그 차야?
 
 **JUDITH:** Dann haben wir keinen Aufschub mehr. Tobias ist unser Ermittlungsansatz.
 > 그럼 더 미룰 수 없어. 토비아스가 우리의 수사 단서야.
@@ -755,7 +755,7 @@
 **JUDITH:** Der Scan hat einen Hashwert, eine Art digitalen Fingerabdruck. Ändert sich nur ein Zeichen, ändert sich der Wert komplett.
 > 스캔본에는 해시값이 있어, 일종의 디지털 지문이야. 글자 하나만 바뀌어도 값이 완전히 달라져.
 
-**JUDITH:** Ich notiere ihn jetzt halt im Protokoll, und Yusuf bestätigt ihn morgen früh noch einmal unabhängig.
+**JUDITH:** Ich notiere ihn jetzt im Protokoll, und Yusuf bestätigt ihn morgen früh noch einmal unabhängig.
 > 지금 조서에 적고, 내일 아침 유수프가 독립적으로 한 번 더 확인할 거야.
 
 **PAUL:** Na ja, das leuchtet mir ein.
@@ -776,8 +776,8 @@
 **PAUL:** Ich unterschreibe als Zeuge der Versiegelung. Hier.
 > 봉인 증인으로 서명할게. 여기.
 
-**PAUL:** Und ich habe dich im Protokoll als Vorsitzende der Maßnahme erwähnt, damit du nicht allein dastehst.
-> 그리고 너 혼자 서 있지 않게 조서에 조치 책임자로 너를 적어 뒀어.
+**PAUL:** Und in meinem Bericht vermerke ich dich als Leiterin der Maßnahme, damit du nicht allein dastehst.
+> 그리고 너 혼자 서 있지 않게 내 보고서에 네가 조치를 이끌었다고 적어 둘게.
 
 **JUDITH:** Danke, Paul. Also, das Siegel kommt jetzt auf die Verschlusskante.
 > 고마워, 파울. 이제 봉인을 봉투 접합부에 붙일게.
@@ -858,7 +858,7 @@
 > 응, 그거 정말 마음에 들어.
 
 **HANNA:** Ein guter Satz. Den verraten wir Judith nicht, sonst lässt sie ihn auf Tassen drucken.
-> 좋은 문장이야. 유디트한테는 말하지 말자, 안 그러면 머그컵에 인쇄하게 할 거야.
+> 좋은 문장이야. 유디트한테는 말하지 말자, 안 그러면 머그컵에 찍어 버릴 거야.
 
 **HANNA:** Wann kannst du in das Zentralmagazin?
 > 중앙 서고에는 언제 들어갈 수 있어?
@@ -929,7 +929,7 @@
 |---|---|---|---|
 | Was möchtest du trinken? | Einen Milchkaffee, bitte. | Ich nehme einen Milchkaffee. | 뭐 마실래? / 밀크 커피로 할게. |
 | Hast du denn etwas entnommen? | Nein. Ich habe nur Kopien gemacht. | Nein, ich habe nur kopiert. | 실제로 뭘 반출했어? / 아니, 사본만 만들었어. |
-| Wann ist denn der Termin bei Pohl? | Um vierzehn Uhr in seiner Kanzlei. | Um vierzehn Uhr am Gendarmenmarkt. | 폴과는 몇 시야? / 오후 2시, 그의 사무실이야. |
+| Wann ist denn der Termin bei Pohl? | Um vierzehn Uhr in seiner Kanzlei. | Um vierzehn Uhr, bei Dr. Pohl. | 폴과는 몇 시야? / 오후 2시, 그의 사무실이야. |
 | Was suchst du denn? | Die Querverweise im Ergänzungsband. | Die Querverweise von neunzehnhundertneunzig. | 뭘 찾고 있어? / 부록의 교차 참조야. |
 | Kriegst du das hin? | Ja, er ruft an, wenn er Angst hat. | Ich denke schon, ich kümmere mich darum. | 가능하겠어? / 응, 무서울 땐 전화해. |
 | Wer hat Ihre Mandantschaft unterrichtet? | Mandanten erzählen mir vieles. | Ich muss nicht jede Quelle offenlegen. | 누가 의뢰인에게 알렸죠? / 의뢰인들은 제게 많은 얘기를 합니다. |

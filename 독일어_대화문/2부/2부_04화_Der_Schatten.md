@@ -30,7 +30,7 @@
 **LOTTE:** Orangefarbene Rauten, seit den Siebzigern unberührt.
 > 주황색 마름모 무늬가 칠십 년대부터 그대로예요.
 
-**YUSUF:** Die Tapete ist Absicht, Frau Brenner.
+**YUSUF:** Die Tapete ist doch Absicht, Frau Brenner.
 > 벽지는 의도된 거예요, 브렌너 박사님.
 
 **LOTTE:** Absicht? Inwiefern?
@@ -39,7 +39,7 @@
 **YUSUF:** Also, wer hier reinkommt, soll denken, dass nie etwas verändert wurde.
 > 자, 여기 들어온 사람이 아무것도 안 바뀌었다고 생각하게 하려는 거죠.
 
-**YUSUF:** Dann schaut er nicht weiter hin.
+**YUSUF:** Dann schaut er ja nicht weiter hin.
 > 그러면 더 자세히 보지 않으니까요.
 
 **HANNA:** Genau. Offiziell gehört sie einer Hausverwaltung.
@@ -63,11 +63,11 @@
 **LOTTE:** Ach, aber einen mit Pflaumenmus nehme ich. Ist die Füllung nicht aus der Tüte?
 > 아, 그래도 자두잼 든 건 하나 집겠어요. 속이 봉지에서 짜낸 건 아니죠?
 
-**SVEN:** Handgerührt, ich habe extra nachgefragt.
+**SVEN:** Handgerührt, ich habe extra mal nachgefragt.
 > 손으로 저은 거예요, 일부러 물어봤어요.
 
-**SVEN:** Klar, wenn nicht, geben Sie mir die Rechnung zurück. Ich führe über alles Buch.
-> 물론, 아니면 계산서를 돌려주세요. 저는 모든 걸 장부에 적으니까요.
+**SVEN:** Wenn nicht, geben Sie mir die Rechnung zurück. Ich führe über alles Buch.
+> 아니면 계산서를 돌려주세요. 저는 모든 걸 장부에 적으니까요.
 
 **HANNA:** Gut. Dann zur Tagesordnung. Erstens die Lage, zweitens die Sicherheitsregeln, drittens Wien.
 > 좋아요. 그럼 안건입니다. 첫째 현황, 둘째 보안 규칙, 셋째 빈이에요.
@@ -78,11 +78,11 @@
 **YUSUF:** Klar. 1994, Wiener Firmenbuch, Privatstiftung.
 > 물론이지. 1994년, 빈 기업등기부, 민간재단이야.
 
-**YUSUF:** Im Vorstand: drei Leute, zwei Anwälte.
+**YUSUF:** Im Vorstand sitzen ja drei Leute, zwei Anwälte.
 > 이사회는 셋인데, 둘이 변호사야.
 
-**LOTTE:** Zwei Anwälte?
-> 변호사가 둘이요?
+**LOTTE:** Echt, zwei Anwälte?
+> 정말 변호사가 둘이요?
 
 **YUSUF:** Ja, beide Kanzleien tauchen auch in der Zürcher Treuhandkette auf.
 > 응, 두 법률사무소 모두 취리히 신탁 사슬에도 나와.
@@ -91,9 +91,9 @@
 > 잠깐, 그러니까 돈이 회전목마처럼 빙빙 돈다는 거야?
 
 **SVEN:** In Zürich einsteigen, in Wien eine Runde drehen, sauber aussteigen. Ich zeichne das gern auf.
-> 취리히에서 타고, 빈에서 한 바퀴 돌고, 깨끗해져서 내리는 거지. 그려 볼게, 원본 증빙을 보면.
+> 취리히에서 타고, 빈에서 한 바퀴 돌고, 깨끗해져서 내리는 거지. 내가 기꺼이 그려 볼게.
 
-**LOTTE:** Belege sind schön. Menschen sagen mehr.
+**LOTTE:** Belege sind schön. Menschen sagen doch mehr.
 > 증빙도 좋죠. 하지만 사람이 더 많이 말해요.
 
 **LOTTE:** Tja, wer erklärt uns die Sechziger- und Siebzigerjahre? Herr Landau, nehme ich an?
@@ -114,14 +114,14 @@
 **YUSUF:** Noch etwas: Eine Hausverwaltung in Wien vermietet Büros an genau diese zwei Kanzleien.
 > 하나 더. 빈의 건물관리회사가 바로 그 두 법률사무소에 사무실을 임대해.
 
-**LOTTE:** Also, und noch eine Anmerkung als Gutachterin. Die Urkunde von 1994 liegt auf Papier von 1999.
-> 그러니까 감정인으로서 하나 더요. 1994년 증서가 1999년산 종이에 인쇄돼 있어요.
+**LOTTE:** Und noch eine Anmerkung als Gutachterin. Die Urkunde von 1994 liegt auf Papier von 1999.
+> 그리고 감정인으로서 하나 더요. 1994년 증서가 1999년산 종이에 인쇄돼 있어요.
 
 **LOTTE:** Entweder neu ausgefertigt oder zurückdatiert.
 > 새로 작성됐거나 소급해서 날짜를 쓴 거예요.
 
 **HANNA:** Genau, das notieren wir als offene Frage. Klären wir in Wien mit Landau.
-> 맞아, 미해결 질문으로 적어 두죠. 빈에서 란다우 씨와 확인하고요.
+> 맞아요, 미해결 질문으로 적어 두죠. 빈에서 란다우 씨와 확인하고요.
 
 **HANNA:** Gutachten erst mit den Originalen.
 > 감정서는 원본이 있어야 써요.
@@ -131,7 +131,7 @@
 **HANNA:** Regel eins: Need-to-know. Jeder erfährt nur, was er für seine Aufgabe braucht.
 > 규칙 하나, 알 필요가 있는 사람만 안다. 각자 임무에 필요한 것만 알아요.
 
-**HANNA:** Das gilt auch untereinander.
+**HANNA:** Das gilt ja auch untereinander.
 > 우리끼리도 마찬가지예요.
 
 **LOTTE:** Moment. Ich darf Herrn Albrecht nicht sagen, welche Tinte ich gefunden habe?
@@ -143,7 +143,7 @@
 **HANNA:** Das ist der Grund, nicht Misstrauen.
 > 이유는 불신이 아니라 그거예요.
 
-**LOTTE:** Ungewohnt. In der Wissenschaft zeigt man Funde möglichst vielen.
+**LOTTE:** Ungewohnt. In der Wissenschaft zeigt man Funde doch möglichst vielen.
 > 낯서네요. 학문에서는 발견한 걸 가능한 한 많은 사람에게 보여 주거든요.
 
 **YUSUF:** Regel zwei, mein Lieblingsthema: Handys.
@@ -158,7 +158,7 @@
 **SVEN:** Und wenn meine Tochter anruft?
 > 딸이 전화하면요?
 
-**SVEN:** Sie ist sechzehn und glaubt, ich prüfe Rechnungen.
+**SVEN:** Sie ist ja sechzehn und glaubt, ich prüfe Rechnungen.
 > 열여섯 살이고 제가 계산서를 검토한다고 믿거든요.
 
 **HANNA:** Also, dann ist das privat. Du gehst vor die Tür und sagst nichts über unsere Arbeit.
@@ -185,14 +185,14 @@
 **HANNA:** Regel drei: die Teamkasse und die Schlüssel. Jeder bekommt einen Wohnungsschlüssel.
 > 규칙 셋, 팀 금고와 열쇠예요. 각자 집 열쇠를 하나씩 받아요.
 
-**HANNA:** Klar, der Kassenschrank im Flur hat zwei Schlösser. Einen Schlüssel bekommt Sven als Kassenführer.
-> 물론, 복도 금고장에는 자물쇠가 둘 있어요. 하나는 출납 담당인 스벤이 받고요.
+**HANNA:** Der Kassenschrank im Flur hat zwei Schlösser. Einen Schlüssel bekommt Sven als Kassenführer.
+> 복도 금고장에는 자물쇠가 둘 있어요. 하나는 출납 담당인 스벤이 받고요.
 
 **LOTTE:** Und den zweiten? Ich ahne es.
 > 두 번째는요? 짐작이 가네요.
 
-**HANNA:** Tja, das Vier-Augen-Prinzip: Geld wird nur ausgegeben, wenn zwei Personen dabei sind.
-> 글쎄, 네 눈 원칙이에요. 돈은 두 사람이 함께 있을 때만 지출해요.
+**HANNA:** Das Vier-Augen-Prinzip: Geld wird nur ausgegeben, wenn zwei Personen dabei sind.
+> 네 눈 원칙이에요. 돈은 두 사람이 함께 있을 때만 지출해요.
 
 **HANNA:** Nehmen Sie den zweiten, Frau Brenner?
 > 두 번째를 맡아 주시겠어요, 박사님?
@@ -200,7 +200,7 @@
 **LOTTE:** Gern. Ich gebe ungern Geld aus.
 > 기꺼이요. 저는 돈 쓰기 싫어하거든요.
 
-**LOTTE:** Ich halte jeden Beleg ins Licht.
+**LOTTE:** Ich halte jeden Beleg mal ins Licht.
 > 영수증은 전부 빛에 비춰 볼게요.
 
 ## Szene 3 — Imbiss am Bahnhof Lichtenberg · 리히텐베르크 역 앞 간이식당, 점심
@@ -208,8 +208,8 @@
 **YUSUF:** Guten Tag, ich hätte gern eine Currywurst mit Pommes. Die Soße bitte mittelscharf.
 > 안녕하세요, 커리부어스트에 감자튀김 주세요. 소스는 중간 매운맛으로요.
 
-**YUSUF:** Und für dich, Hanna?
-> 한나, 너는?
+**YUSUF:** Und was nimmst du denn, Hanna?
+> 한나, 너는 뭐 먹을래?
 
 **HANNA:** Einen Döner, ohne Zwiebeln, mit extra Salat. Und eine Apfelschorle, bitte.
 > 도너 하나요, 양파는 빼고 샐러드는 많이요. 그리고 사과 주스 탄산수 섞은 것 주세요.
@@ -232,7 +232,7 @@
 **IMBISSMANN:** Danke schön, das ist nett. Die Soße steht auf dem Tisch.
 > 감사합니다, 친절하시네요. 소스는 탁자 위에 있어요.
 
-**YUSUF:** Weißt du, was mir gefällt?
+**YUSUF:** Weißt du eigentlich, was mir gefällt?
 > 뭐가 마음에 드는지 알아?
 
 **HANNA:** Na, sag schon.
@@ -244,7 +244,7 @@
 **YUSUF:** Entweder ist er sehr höflich oder er hat ein dickes Fell.
 > 아주 공손하거나 가죽이 두껍거나 둘 중 하나야.
 
-**HANNA:** Gib ihnen Zeit. Lotte arbeitet seit Jahren allein mit ihrem Papier.
+**HANNA:** Gib ihnen doch Zeit. Lotte arbeitet seit Jahren allein mit ihrem Papier.
 > 시간을 줘. 로테는 오랫동안 종이랑 단둘이었잖아.
 
 **HANNA:** Sven mit seinen Zahlen. Eine Gruppe muss erst lernen, miteinander zu reden.
@@ -259,7 +259,7 @@
 **HANNA:** Iss, bevor die Pommes kalt werden.
 > 감자튀김 식기 전에 먹어.
 
-**YUSUF:** Kommst du heute Abend zu mir?
+**YUSUF:** Kommst du heute Abend mal vorbei?
 > 오늘 저녁 우리 집에 올래?
 
 **YUSUF:** Meine Mutter hat Unmengen Börek gemacht.
@@ -297,8 +297,8 @@
 **HANNA:** Nein, gar nicht. Am Alexanderplatz steigen Sie aus und folgen den Schildern.
 > 아뇨, 전혀요. 알렉산더플라츠에서 내려서 표지판을 따라가세요.
 
-**HANNA:** In drei Minuten sind Sie da.
-> 삼 분이면 도착해요.
+**HANNA:** Von dort sind Sie in drei Minuten zu Fuß am Fernsehturm.
+> 거기서 걸어서 삼 분이면 텔레비전 탑이에요.
 
 **TOURISTIN:** Und gilt mein Ticket überall?
 > 그리고 제 표는 어디서나 유효한가요?
@@ -312,7 +312,7 @@
 **TOURISTIN:** Gut, vielen Dank! Ich hatte schon Sorge, ich lande in Hönow.
 > 알겠어요, 정말 감사합니다! 회뇨브에 가게 되는 건 아닌가 걱정했어요.
 
-**HANNA:** Hönow ist die falsche Richtung. Ehrlich gesagt ist es hübscher, als man glaubt.
+**HANNA:** Hönow ist ja die falsche Richtung. Ehrlich gesagt ist es hübscher, als man glaubt.
 > 회뇨브는 반대 방향이에요. 솔직히 생각보다 예쁜 곳이기도 하지만요.
 
 **TOURISTIN:** Entschuldigung, noch einmal ich.
@@ -347,7 +347,7 @@
 **LOTTE:** Seit der Magdalenenstraße geht er mir nicht aus dem Kopf.
 > 막달레넨슈트라세 역부터 머릿속에서 떠나질 않아요.
 
-**HANNA:** Beschreiben Sie ihn. Nicht umdrehen!
+**HANNA:** Beschreiben Sie ihn mal. Nicht umdrehen!
 > 그를 묘사해 주세요. 뒤돌아보지 마세요!
 
 **LOTTE:** Dunkle Jacke, Basecap. Er stieg in den Nachbarwagen und steigt jetzt dort aus, genau wie ich.
@@ -395,8 +395,8 @@
 **HANNA:** Klar, ich bleibe zwei Minuten hinter Ihnen und sehe, wer folgt.
 > 물론, 저는 이 분쯤 뒤에서 누가 따라오는지 볼게요.
 
-**YUSUF:** Tja, ich habe euch beide in der Leitung, ich bin gerade in der Zentrale.
-> 글쎄, 두 사람 다 통화에 연결돼 있어. 나 지금 본부에 있어.
+**YUSUF:** Ich habe euch beide in der Leitung, ich bin gerade in der Zentrale.
+> 두 사람 다 통화에 연결돼 있어. 나 지금 본부에 있어.
 
 **YUSUF:** Soll ich die Kameras am Alexanderplatz abfragen?
 > 알렉산더플라츠 카메라를 조회할까?
@@ -413,8 +413,8 @@
 **HANNA:** Danke für den Tipp. Frau Brenner, ich lege auf, damit es nicht auffällt.
 > 알려 줘서 고마워. 브렌너 박사님, 눈에 띄지 않게 끊을게요.
 
-**HANNA:** Genau, wir treffen uns im Café im ersten Stock, wenn alles ruhig bleibt.
-> 맞아, 모든 게 조용하면 이층 카페에서 만나요.
+**HANNA:** Wir treffen uns im Café im ersten Stock, wenn alles ruhig bleibt.
+> 모든 게 조용하면 이층 카페에서 만나요.
 
 **LOTTE:** Frau Becker, ich bin im Kaufhaus. Der zweite Mann steht bei den Handtaschen.
 > 베커 씨, 저 백화점 안이에요. 두 번째 남자가 핸드백 쪽에 서 있어요.
@@ -448,8 +448,8 @@
 **HANNA:** Den Mann habe ich erst an der Frankfurter Allee bemerkt, dann am Alexanderplatz wieder.
 > 그 남자는 프랑크푸르터 알레에서 처음 눈에 띄었고, 알렉산더플라츠에서 또 봤어.
 
-**LOTTE:** Ich habe ihn schon an der Magdalenenstraße gesehen, Herr Köhler. Im Spiegel des Kiosks.
-> 저는 막달레넨슈트라세에서 이미 봤어요, 쾰러 씨. 가판대 유리에 비친 걸요.
+**LOTTE:** Ich habe ihn schon an der Magdalenenstraße gesehen, Herr Köhler. Am Alexanderplatz dann im Spiegel des Kiosks.
+> 저는 막달레넨슈트라세에서 이미 봤어요, 쾰러 씨. 알렉산더플라츠에서는 가판대 유리에 비친 모습으로요.
 
 **BERND:** Wie sah er aus? Signalement, bitte.
 > 어떻게 생겼죠? 인상착의를 부탁해요.
@@ -523,8 +523,8 @@
 **HANNA:** Gut. Können wir heute Abend sicher nach Hause?
 > 좋아. 오늘 밤 안전하게 집에 갈 수 있을까?
 
-**BERND:** Also, mit einer Regel: Niemand geht direkt heim. Nehmt zwei verschiedene Linien.
-> 그러니까 규칙 하나로요. 아무도 곧장 집에 가지 않는다. 서로 다른 노선 두 개를 타.
+**BERND:** Ja, mit einer Regel: Niemand geht direkt heim. Nehmt zwei verschiedene Linien.
+> 응, 규칙 하나만 지키면. 아무도 곧장 집에 가지 않는다. 서로 다른 노선 두 개를 타.
 
 **BERND:** Steigt einmal im letzten Moment aus und wieder ein. Und dreht euch nie demonstrativ um.
 > 한 번은 문이 닫히기 직전에 내렸다 다시 타고, 뒤를 일부러 돌아보지 마.
@@ -532,7 +532,7 @@
 **BERND:** Frau Brenner, ich bringe Sie persönlich zum Taxi.
 > 브렌너 박사님은 제가 직접 택시까지 모시겠습니다.
 
-**LOTTE:** Das ist freundlich, Herr Köhler. Mein Herz schlägt eben etwas schneller.
+**LOTTE:** Das ist freundlich, Herr Köhler. Mein Herz schlägt etwas schneller.
 > 친절하시네요, 쾰러 씨. 심장이 좀 빨리 뛰네요.
 
 **LOTTE:** Als nähme jemand meine Dokumente ernst.
@@ -558,8 +558,8 @@
 **BERND:** Hier: der Mützenmann am Alexanderplatz.
 > 여기, 알렉산더플라츠의 모자 쓴 남자예요.
 
-**BERND:** Na ja, hier derselbe zwei Tage zuvor, vor dem Archivgebäude. Und hier sein Ablöser.
-> 음, 여기는 이틀 전 기록물 보관소 건물 앞의 같은 남자, 이쪽은 교대한 사람이에요.
+**BERND:** Hier derselbe zwei Tage zuvor, vor dem Archivgebäude. Und hier sein Ablöser.
+> 여기는 이틀 전 기록물 보관소 건물 앞의 같은 남자, 이쪽은 교대한 사람이에요.
 
 **HANNA:** Zwei Tage zuvor? Das heißt, sie beobachteten uns schon vorher?
 > 이틀 전이라고? 그럼 그 전부터 우리를 관찰했다는 거야?
@@ -594,8 +594,8 @@
 **SVEN:** Und ich? Ich bin ja mit dem Fahrrad gekommen und habe dreimal angehalten.
 > 저는요? 자전거로 오면서 세 번 멈췄어요.
 
-**SVEN:** Tja, ich habe mich umgeschaut wie ein vorsichtiger Radfahrer. Niemand. Ich bin fast beleidigt.
-> 글쎄, 조심스러운 자전거 운전자처럼 둘러봤는데 아무도 없었어요. 거의 모욕당한 기분이에요.
+**SVEN:** Ich habe mich umgeschaut wie ein vorsichtiger Radfahrer. Niemand. Ich bin fast beleidigt.
+> 조심스러운 자전거 운전자처럼 둘러봤는데 아무도 없었어요. 거의 모욕당한 기분이에요.
 
 **BERND:** Sie sind neu, Herr Albrecht. Wer nicht auf der Liste steht, wird nicht beschattet.
 > 새로 오셨잖아요, 알브레히트 씨. 목록에 없는 사람은 미행당하지 않아요.
@@ -618,8 +618,8 @@
 **HANNA:** Paul, wir haben eine Regel: Handys in die Box.
 > 파울, 우리 규칙이 있어. 휴대폰은 상자에 넣어야 해.
 
-**PAUL:** Genau, das Telefon ist aus, ich habe es unten im Wagen gelassen.
-> 맞아, 전화기는 꺼서 아래 차에 두고 왔어.
+**PAUL:** Ich weiß, das Telefon ist aus, ich habe es unten im Wagen gelassen.
+> 알아, 전화기는 꺼서 아래 차에 두고 왔어.
 
 **HANNA:** Gut. Wer ist der Halter?
 > 좋아. 소유자가 누구야?
@@ -636,8 +636,8 @@
 **YUSUF:** Ist die Tür nach zehn Uhr abends offen, schreiben wir es ins Protokoll.
 > 밤 열 시 이후에 문이 열려 있으면 기록에 적자.
 
-**YUSUF:** Na ja, und ich habe zwei Klebesiegel an Fenster und Tür gemacht. Löst sie jemand ab, sehen wir es.
-> 음, 그리고 창문과 문에 접착 봉인 스티커를 두 개 붙였어. 누가 떼면 우리가 알아.
+**YUSUF:** Und ich habe zwei Klebesiegel an Fenster und Tür gemacht. Löst sie jemand ab, sehen wir es.
+> 그리고 창문과 문에 접착 봉인 스티커를 두 개 붙였어. 누가 떼면 우리가 알아.
 
 ## Szene 8 — Sicheres Haus Lichtenberg · 보안 규칙 문서화
 
@@ -665,8 +665,8 @@
 **SVEN:** Punkt zwei, mein Vorschlag: Jeder Heimweg beginnt mit einer Überprüfungsstrecke.
 > 둘째는 제 제안이에요. 집에 가는 길은 모두 검증 경로로 시작해요.
 
-**SVEN:** Klar, jeden Tag eine andere. Und wer etwas bemerkt, meldet es sofort.
-> 물론, 매일 다른 노선으로요. 그리고 뭔가 눈치챈 사람은 바로 보고하고요.
+**SVEN:** Jeden Tag eine andere. Und wer etwas bemerkt, meldet es sofort.
+> 매일 다른 노선으로요. 그리고 뭔가 눈치챈 사람은 바로 보고하고요.
 
 **LOTTE:** Auch wenn es falsch ist?
 > 틀린 걸로 드러나도요?
@@ -686,8 +686,8 @@
 **HANNA:** Punkt vier: Need-to-know wird protokolliert.
 > 넷째, 알 필요 원칙은 기록해.
 
-**HANNA:** Tja, jeder Informationsfluss über unser Treffen hinaus kommt in ein Verzeichnis.
-> 글쎄, 우리 회의 밖으로 나가는 정보는 전부 목록에 적어.
+**HANNA:** Jeder Informationsfluss über unser Treffen hinaus kommt in ein Verzeichnis.
+> 우리 회의 밖으로 나가는 정보는 전부 목록에 적어.
 
 **HANNA:** So sieht man, wer was wann erfahren hat.
 > 그러면 누가 언제 뭘 알게 됐는지 보여.
@@ -710,14 +710,14 @@
 **LOTTE:** Ich lese das Ganze noch einmal laut vor.
 > 전체를 한 번 더 소리 내어 읽어 볼게요.
 
-**LOTTE:** «Alle Teilnehmer verpflichten sich, Beobachtungen unverzüglich zu melden und auf private Kommunikation über dienstliche Themen zu verzichten.» Hier fehlt ein Komma.
-> “모든 참석자는 관찰한 바를 지체 없이 보고하고, 업무 주제에 관해서는 사적 통신을 삼갈 의무를 진다.” 여기 쉼표가 빠졌어요.
+**LOTTE:** «Alle Teilnehmer verpflichten sich Beobachtungen unverzüglich zu melden und auf private Kommunikation über dienstliche Themen zu verzichten.» Hier fehlt ein Komma.
+> “모든 참석자는 관찰한 바를 지체 없이 보고하고 업무 주제에 관해서는 사적 통신을 삼갈 의무를 진다.” 여기 쉼표가 빠졌어요.
 
 **YUSUF:** Das habe ich gesehen. Ich wollte Sie testen.
 > 봤어요. 시험해 보고 싶었어요.
 
-**YUSUF:** Genau, das erste Komma meines Lebens, das ich mit Absicht weggelassen habe.
-> 맞아, 제 인생에서 일부러 뺀 첫 쉼표네요.
+**YUSUF:** Es ist das erste Komma meines Lebens, das ich mit Absicht weggelassen habe.
+> 제 인생에서 일부러 뺀 첫 쉼표예요.
 
 **SVEN:** Entschuldigung, wenn ich störe. Ich habe das Telefon im Treppenhaus nur lautlos gestellt.
 > 방해해서 미안. 계단에서 전화기를 끈 게 아니라 무음으로만 해 놨어.
@@ -735,7 +735,7 @@
 > 그럴게. 명확한 규칙은 나한테 좋아.
 
 **SVEN:** In der Buchhaltung musste ich mein Vorgehen immer selbst erfinden.
-> 회계 일에서는 방법을 늘 제가 직접 만들어야 했거든.
+> 회계 일에서는 방법을 늘 내가 직접 만들어야 했거든.
 
 ## Szene 9 — Parkplatz vor dem Haus · 집 앞 주차장, 파울과 한나의 대화
 
@@ -769,8 +769,8 @@
 **PAUL:** Für Sicherheitsfirmen im Inland sind wir zuständig. Ihr stoßt als Auslandsdienst schnell an Grenzen.
 > 국내 경비업체는 우리 관할이야. 해외 정보기관인 너희는 금방 한계에 부딪히잖아.
 
-**HANNA:** Moment, Judith hat die Zuständigkeit geregelt.
-> 잠깐, 유디트가 관할을 정했어.
+**HANNA:** Aber Judith hat die Zuständigkeit geregelt.
+> 하지만 유디트가 관할을 정했어.
 
 **HANNA:** Inlandsfirmen observierst du, das stimmt. Die Reise nach Wien liegt bei uns.
 > 국내 업체 감시는 네 몫이 맞아. 빈 출장은 우리 몫이고.
@@ -787,8 +787,8 @@
 **HANNA:** Einverstanden. Abends ein Anruf, gesichertes Gerät.
 > 좋아. 저녁마다 보안 기기로 전화할게.
 
-**HANNA:** Na ja, und danke, dass du das Kennzeichen so schnell geprüft hast.
-> 뭐, 그리고 번호판을 그렇게 빨리 조회해 줘서 고마워.
+**HANNA:** Und danke, dass du das Kennzeichen so schnell geprüft hast.
+> 그리고 번호판을 그렇게 빨리 조회해 줘서 고마워.
 
 **PAUL:** Ach, ich habe es nicht für dich getan, sondern für den Fall.
 > 아, 너를 위해서가 아니라 사건을 위해서 한 일이야.
@@ -810,14 +810,14 @@
 **HANNA:** Erstaunlich gut. Sie sagt, endlich nehme jemand ihre Dokumente ernst.
 > 놀랍도록 괜찮으세요. 드디어 누가 자기 문서를 진지하게 대해 준다고 하시더라고요.
 
-**HANNA:** Klar, die Firma hat eine Zweigniederlassung in Wien und betreut Immobilien der Lindenhof-Stiftung.
-> 물론, 그 회사는 빈에 지사가 있고 린덴호프 재단 부동산을 관리해요.
+**HANNA:** Die Firma hat eine Zweigniederlassung in Wien und betreut Immobilien der Lindenhof-Stiftung.
+> 그 회사는 빈에 지사가 있고 린덴호프 재단 부동산을 관리해요.
 
-**HANNA:** Tja, ich will nach Wien. Die Zuständigkeit für Berlin haben wir mit Paul geregelt.
-> 글쎄, 빈에 가고 싶어요. 베를린 관할은 파울과 정리했고요.
+**HANNA:** Ich will nach Wien. Die Zuständigkeit für Berlin haben wir mit Paul geregelt.
+> 빈에 가고 싶어요. 베를린 관할은 파울과 정리했고요.
 
 **KONRAD:** Also, das habe ich mir gedacht. Fahr, aber nimm nur mit, was du brauchst.
-> 그러니까 그럴 줄 알았다. 가거라, 다만 필요한 것만 가져가.
+> 그럴 줄 알았다. 가거라, 다만 필요한 것만 가져가.
 
 **KONRAD:** Einen Koffer, ein sauberes Telefon und eine Geschichte, die du nicht erst im Zug erfindest.
 > 가방 하나, 깨끗한 전화기, 기차 안에서 처음 지어내지 않을 이야기.
@@ -831,8 +831,8 @@
 **HANNA:** Konrad, ich habe heute Abend wieder die Nummer im Notizbuch gesehen.
 > 콘라트, 오늘 밤 수첩에서 또 그 번호를 봤어요.
 
-**HANNA:** Genau, ich habe es sofort zugeklappt. Das Zumachen habe ich mir angewöhnt.
-> 맞아, 바로 덮었어요. 덮는 게 습관이 됐어요.
+**HANNA:** Ich habe es sofort zugeklappt. Das Zumachen habe ich mir angewöhnt.
+> 바로 덮었어요. 덮는 게 습관이 됐어요.
 
 **KONRAD:** Na ja, das ist keine Schande. Du führst die Gruppe und hältst dich an Judiths Bedingung.
 > 음, 부끄러운 일이 아니란다. 너는 팀을 이끌면서 유디트의 조건을 지키고 있어.
@@ -855,8 +855,8 @@
 **YUSUF:** Entschuldigt die Störung, Konrad hat mich in die Leitung geholt.
 > 끼어들어 미안, 콘라트가 나를 통화에 연결했어.
 
-**YUSUF:** Na ja, ich habe den Zug gefunden: Nachtzug am Donnerstag, 19.49 Uhr, Ankunft in Wien Freitagmorgen.
-> 뭐, 열차를 찾았어. 목요일 19시 49분 야간열차, 금요일 아침에 빈 도착이야.
+**YUSUF:** Ich habe den Zug gefunden: Nachtzug am Donnerstag, 19.49 Uhr, Ankunft in Wien Freitagmorgen.
+> 열차를 찾았어. 목요일 19시 49분 야간열차, 금요일 아침에 빈 도착이야.
 
 **YUSUF:** Soll ich eine Liegewagenkarte kaufen?
 > 침대 간이칸 표를 살까?
@@ -906,7 +906,7 @@
 | Was macht das zusammen? | Zwölf Euro fünfzig. | Das macht zwölf Euro fünfzig. | 합쳐서 얼마죠? / 12유로 50센트요. · 12유로 50센트입니다. |
 | Wohin kommen die Handys? | In die Metallbox neben der Tür. | In die Box, ausgeschaltet. | 휴대폰은 어디에 두죠? / 문 옆 금속 상자에요. · 상자에, 전원을 끄고요. |
 | Wer ist der Halter des Transporters? | Eine Berliner GmbH. | Der «Altgefährten Sicherheitsservice». | 화물차 소유자가 누구죠? / 베를린 유한회사예요. · «알트게퍼르텐 보안 서비스»예요. |
-| Wie kommt man zum Fernsehturm? | Mit der U5 bis zum Alexanderplatz. | Zehn Minuten mit der U5, dann den Schildern folgen. | 텔레비전 탑에는 어떻게 가죠? / U5로 알렉산더플라츠까지요. · U5로 간 뒤 표지판을 따라가요. |
+| Wie kommt man zum Fernsehturm? | Mit der U5 bis zum Alexanderplatz. | Fünfzehn Minuten mit der U5, dann den Schildern folgen. | 텔레비전 탑에는 어떻게 가죠? / U5로 알렉산더플라츠까지요. · U5로 십오 분 간 뒤 표지판을 따라가요. |
 
 ## Schlüsselausdrücke (핵심 표현)
 

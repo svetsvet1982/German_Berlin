@@ -5,7 +5,7 @@
 - 난이도: A2–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2)
 - 첩보 기술: 조사 면담 기법(인지 면담·침묵 활용)
 - 일상 대화 장면: Szene 6 (판코브 주말 시장에서 레나테와 장보기)
-- 이전 화 요약: — (3부 끝: 가스 중개인이 한나 아버지 Jürgen을 감시했던 전 슈타지 장교 Gerhard Seidel로 밝혀져 구속되었다.)
+- 이전 화 요약: — (3부 끝: 가스 중개인이 한나 아버지 Jürgen을 감시했던 전 슈타지 장교 Gerhard Seidel로 밝혀졌고, 한나는 그의 집에서 진술을 받았다.)
 - 다음 화 후크: «Der blaue Hof»를 조회하자 이미 소송이 계류 중이다.
 
 ## 등장인물
@@ -167,8 +167,8 @@
 **HANNA:** Wo denn?
 > 어디요?
 
-**SEIDEL:** Genau: um Viertel nach sechs in derselben Kneipe, mit einem Buch, das er nie las.
-> 음, 6시 15분, 늘 같은 술집이요. 읽지도 않는 책을 들고요.
+**SEIDEL:** Um Viertel nach sechs in derselben Kneipe, mit einem Buch, das er nie las.
+> 6시 15분, 늘 같은 술집이요. 읽지도 않는 책을 들고요.
 
 **SEIDEL:** Er wusste, dass jemand am Nebentisch saß. Einmal hat er uns sogar ein Bier ausgegeben.
 > 옆 테이블에 누가 앉은 걸 알았어요. 한번은 우리에게 맥주까지 샀죠.
@@ -224,8 +224,8 @@
 **YUSUF:** Na, und? Du siehst erledigt aus.
 > 어때? 지친 얼굴이네.
 
-**YUSUF:** Also: Hier, ein Kaffee aus dem Automaten. Schmeckt wie ein Stiefel, aber er ist heiß.
-> 음, 자판기 커피야. 장화 맛이지만 뜨겁긴 해.
+**YUSUF:** Hier, ein Kaffee aus dem Automaten. Schmeckt wie ein Stiefel, aber er ist heiß.
+> 자판기 커피야. 장화 맛이지만 뜨겁긴 해.
 
 **HANNA:** Danke, Yusuf. Er spielt mit mir.
 > 고마워, 유수프. 그가 나를 가지고 놀아.
@@ -266,8 +266,8 @@
 **YUSUF:** Und das heißt?
 > 그게 뭔데?
 
-**HANNA:** Genau: es beginnt nicht mit dem Thema, sondern mit dem Kontext.
-> 음, 주제가 아니라 맥락에서 시작해.
+**HANNA:** Es beginnt nicht mit dem Thema, sondern mit dem Kontext.
+> 주제가 아니라 맥락에서 시작해.
 
 **HANNA:** Also, er soll sich an eine Situation erinnern, die nichts mit dem Fall zu tun hat.
 > 음, 사건과 상관없는 상황을 떠올리게 하는 거야.
@@ -281,8 +281,8 @@
 **HANNA:** Ja. Ich muss die Stille aushalten.
 > 응. 침묵을 견뎌야 해.
 
-**HANNA:** Ja, wenn ich nach jedem Satz etwas sage, füllt er die Stille nicht aus.
-> 음, 문장마다 내가 말하면 그는 침묵을 채우지 않아.
+**HANNA:** Wenn ich nach jedem Satz etwas sage, füllt er die Stille nicht aus.
+> 문장마다 내가 말하면 그는 침묵을 채우지 않아.
 
 **HANNA:** Schweigen ist ein Werkzeug, aber nur, wenn man nicht zuerst nachgibt.
 > 침묵은 도구지만 내가 먼저 굴복하지 않을 때만 그래.
@@ -299,8 +299,8 @@
 **HANNA:** Auch das sagt mir doch etwas.
 > 그것도 내겐 뭔가를 알려 줘.
 
-**YUSUF:** Dann trink deinen Kaffee und atme. Und wenn du es versaust, zahlst du die Kaffeekasse.
-> 그럼 커피 마시고 숨 쉬어. 네가 망치면 커피값은 네가 내는 거야.
+**YUSUF:** Dann trink deinen Kaffee und atme. Und wenn du es versaust, zahlst du den Kaffee.
+> 그럼 커피 마시고 숨 쉬어. 네가 망치면 커피는 네가 사는 거야.
 
 **HANNA:** Abgemacht. Klappt es, zahlst du.
 > 좋아. 잘 되면 네가 내.
@@ -462,7 +462,7 @@
 > 견뎠지만 인정하고 싶은 것보다 더 많이 소모됐어요.
 
 **KONRAD:** Ach, das ist normal. Hör zu: Er hat dir den Satz wegen deiner Arbeit gegeben, nicht trotz deines Vaters.
-> 음, 정상이다. 잘 들어라. 그는 네 아버지에도 불구하고가 아니라 네 일 덕분에 그 문장을 줬다.
+> 음, 정상이다. 잘 들어라. 그는 네 아버지에도 불구하고 준 게 아니라 네 일 때문에 그 문장을 줬다.
 
 **KONRAD:** Du hast das Gespräch umgebaut, und das hat ihn geöffnet. Das ist dein Verdienst.
 > 네가 면담을 다시 설계했고 그게 그를 열었어. 그건 네 공이다.
@@ -494,8 +494,8 @@
 **HANNA:** Und was soll ich stattdessen tun?
 > 그럼 대신 뭘 하라는 거예요?
 
-**KONRAD:** Und eben: fahr zu deiner Mutter, kauf Gemüse und iss anständig.
-> 음, 어머니께 가서 채소도 사고 제대로 식사해라.
+**KONRAD:** Fahr zu deiner Mutter, kauf Gemüse und iss anständig.
+> 어머니께 가서 채소도 사고 제대로 식사해라.
 
 **HANNA:** Das war ein Befehl, oder?
 > 방금 건 명령이었죠?
@@ -614,7 +614,7 @@
 
 ## Szene 7 — Küche in Pankow · 판코브 레나테의 부엌, 토요일 오후
 
-**RENATE:** So, die festkochenden Kartoffeln sind geschält, die Suppe muss eine Stunde ziehen. Willst du solange Tee?
+**RENATE:** So, die festkochenden Kartoffeln sind geschält, die Suppe muss eine Stunde ziehen. Willst du in der Zwischenzeit einen Tee?
 > 자, 단단한 감자는 다 깠고 수프는 한 시간 끓여야 해. 그동안 차 마실래?
 
 **RENATE:** Du hast wieder dieses Gesicht wie als Kind, wenn du etwas fragen wolltest und dich nicht getraut hast.
@@ -803,8 +803,8 @@
 **HANNA:** Dann trag ihn zuerst in die Aktennotiz ein, bevor du die Tasse bestellst.
 > 그럼 머그컵 주문하기 전에 먼저 업무 메모에 적어 둬.
 
-**YUSUF:** Mach ich. Und eine Frage zum Schluss: Wer zahlt jetzt die Kaffeekasse, du oder ich?
-> 알았어. 마지막 질문, 이제 커피값은 누가 내? 너야 나야?
+**YUSUF:** Mach ich. Und eine Frage zum Schluss: Wer zahlt jetzt den Kaffee, du oder ich?
+> 알았어. 마지막 질문, 이제 커피는 누가 사? 너야 나야?
 
 **HANNA:** Das Gespräch ist gut gelaufen, also du.
 > 면담이 잘 풀렸으니까 네가 내.
@@ -888,11 +888,11 @@
 | Frage (질문) | Antwort A | Antwort B | 한국어 (질문 / 대답) |
 |---|---|---|---|
 | Wie willst du anfangen? | Mit dem Rahmen. | Ich führe ein kognitives Interview, erst der Rahmen. | 어떻게 시작할 거냐? / 틀부터요. |
-| Wissen Sie, wo er donnerstags saß? | In derselben Kneipe. | In einer Kneipe, um Viertel nach sechs. | 아버지는 목요일마다 어디 앉아 계셨죠? / 늘 같은 술집이요. |
+| Wissen Sie, wo er donnerstags saß? | In derselben Kneipe. | In einer Kneipe, um Viertel nach sechs. | 아버님이 목요일마다 어디 계셨는지 아십니까? / 늘 같은 술집이요. |
 | Sind die Äpfel aus der Region? | Ja, aus dem Havelland. | Ja, ganz frisch aus dem Havelland. | 사과는 이 지역 건가요? / 네, 하벨란트 산이에요. |
-| Und die Ermittlung? Darf ich nachgehen? | Ja, ich genehmige das. | Ja, aber am Wochenende ruhst du dich aus. | 푸른 안뜰을 추적해도 돼요? / 그래, 허가한다. |
+| Und die Ermittlung? Darf ich nachgehen? | Ja, ich genehmige das. | Ja, aber am Wochenende ruhst du dich aus. | 그럼 수사는요? 추적해도 돼요? / 그래, 허가한다. |
 | Wer ist die Klägerin? | Miriam Beermann. | Das ist Miriam Beermann. | 원고는 누구야? / 미리암 베어만이야. |
-| Wer zahlt jetzt die Kaffeekasse? | Du. | Du zahlst, das Gespräch ist gut gelaufen. | 이제 커피값은 누가 내? / 네가 내. |
+| Wer zahlt jetzt den Kaffee? | Du. | Du zahlst, das Gespräch ist gut gelaufen. | 이제 커피는 누가 사? / 네가 사. |
 
 ## 화 끝 한 줄 (Cliffhanger)
 «Der blaue Hof» ist kein Rätsel, das Seidel uns aufgegeben hat, sondern ein Prozess, der längst läuft, und die Klägerin heißt Beermann.

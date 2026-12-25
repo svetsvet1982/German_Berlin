@@ -13,7 +13,7 @@
 - **YUSUF** — Yusuf Demir, BND 데이터·사이버 분석가. 함정의 기술 설계를 맡는다.
 - **KONRAD** — Konrad Weiß, BND 분석부장. 한나의 멘토. 한나와는 du.
 - **PAUL** — Paul Hartmann, 연방헌법보호청(BfV) 방첩 담당. 한나와는 du.
-- **JUDITH** — Judith Maier, 연방검찰 법률가. 한나와는 Sie.
+- **JUDITH** — Judith Maier, 연방검찰 법률가. 한나와는 du.
 - **SVEN** — Sven Albrecht, 포렌식 회계사. 숫자 표의 편집을 맡는다.
 - **LOTTE** — Dr. Lotte Brenner, 문서 감정가.
 - **EFRAIM** — Efraim Landau, 빈의 은퇴한 나치 헌터.
@@ -33,7 +33,7 @@
 **YUSUF:** Setz dich. Also, was ist los?
 > 앉아. 그래서 무슨 일이야?
 
-**HANNA:** Wenn jemand aus unserem Kreis eben Informationen nach Wien weitergibt, will ich ihn finden, ohne irgendjemanden zu beschuldigen.
+**HANNA:** Wenn jemand aus unserem Kreis Informationen nach Wien weitergibt, will ich ihn finden, ohne irgendjemanden zu beschuldigen.
 > 우리 모임의 누군가가 빈으로 정보를 넘긴다면, 아무도 비난하지 않고 그 사람을 찾고 싶어.
 
 **YUSUF:** Hm. Lass mich raten: ein Kanarienvogel?
@@ -149,7 +149,7 @@
 **SERVICE:** Kaffee oder Tee?
 > 커피 드릴까요, 차 드릴까요?
 
-**HANNA:** Für mich also Kaffee mit Milch und eine Kanne Tee für den Tisch.
+**HANNA:** Für mich Kaffee mit Milch und eine Kanne Tee für den Tisch.
 > 저는 우유 넣은 커피, 그리고 테이블에 차 한 주전자요.
 
 **SERVICE:** Gern. Sonst noch etwas?
@@ -176,7 +176,7 @@
 **HANNA:** Aber nein. Setzen Sie sich doch.
 > 아니에요. 앉으세요.
 
-**EFRAIM:** Die Lüftung im dritten Stock ist ja ausgefallen.
+**EFRAIM:** Die Lüftung im dritten Stock ist heute Nacht ausgefallen.
 > 어젯밤 3층 환기 장치가 고장 났어요.
 
 **HANNA:** Wirklich? Und wo schlafen Sie jetzt?
@@ -192,7 +192,7 @@
 > 한나, 프런트에 같이 갈래? 네 체코어가 나보다 나아.
 
 **HANNA:** Mein Tschechisch besteht aus vier Sätzen, aber für ein Zimmer reicht es schon. Komm, wir gehen gleich.
-> 내 체코어는 네 문장이 전부지만 방 하나 바꾸는 덴 충분해. 가자, 바로 가.
+> 내 체코어는 문장 네 개가 전부지만 방 하나 바꾸는 덴 충분해. 가자, 지금 가.
 
 **REZEPTION:** Guten Morgen, wie kann ich helfen?
 > 좋은 아침입니다, 어떻게 도와드릴까요?
@@ -227,7 +227,7 @@
 **HANNA:** Und für Herrn Landau bitte auch etwas Ruhiges, möglichst nicht im Erdgeschoss.
 > 란다우 씨에게도 조용한 방으로 부탁해요, 가급적 1층은 피해서요.
 
-**REZEPTION:** Im zweiten Stock hätten wir also die 220, ein Eckzimmer mit Blick auf die Moldau.
+**REZEPTION:** Im zweiten Stock hätten wir die 220, ein Eckzimmer mit Blick auf die Moldau.
 > 2층에 220호가 있어요, 블타바강이 보이는 모서리 방이에요.
 
 **HANNA:** Das wäre doch sehr nett. Er sitzt am Fenster, der ältere Herr mit dem grauen Jackett.
@@ -250,11 +250,11 @@
 **PAUL:** Morgen, Hanna. Ich habe mir ein Brötchen geholt, das wird ein langes Gespräch.
 > 좋은 아침, 한나. 롤빵을 하나 사 왔어, 긴 이야기가 될 테니까.
 
-**JUDITH:** Guten Morgen, Frau Becker. Darf ich das Gespräch aufzeichnen und eine kurze Niederschrift anfertigen?
-> 좋은 아침입니다, 베커 씨. 통화를 녹음하고 간단한 기록을 작성해도 될까요?
+**JUDITH:** Guten Morgen, Hanna. Darf ich das Gespräch aufzeichnen und eine kurze Niederschrift anfertigen?
+> 좋은 아침, 한나. 통화를 녹음하고 간단한 기록을 작성해도 될까?
 
 **HANNA:** Natürlich, einverstanden.
-> 물론이죠, 동의합니다.
+> 물론, 동의해.
 
 **HANNA:** Kurz zur Lage: Am Mittwoch haben wir in Wien gesprochen, am Donnerstag wurde der Stiftungsvorstand ausgewechselt. Die Eintragung im Firmenbuch ging ungewöhnlich schnell.
 > 상황을 간단히 말씀드리면, 수요일에 빈에서 논의했고 목요일에 재단 이사진이 교체됐습니다. 기업등기부 등록이 이례적으로 빨랐어요.
@@ -280,56 +280,56 @@
 **PAUL:** Ein Kanarienvogel unter den eigenen Leuten? Altmodisch, aber er funktioniert. Nur verbraucht man damit Vertrauen, Hanna.
 > 자기 사람들 사이에 카나리아라니. 구식이지만 작동해. 다만 그걸로 신뢰가 닳아, 한나.
 
-**HANNA:** Das weiß ich, Paul. Am Ende erkläre ich es also offen, als Standardverfahren, nicht als Verdacht.
+**HANNA:** Das weiß ich, Paul. Am Ende erkläre ich es offen, als Standardverfahren, nicht als Verdacht.
 > 알아, 파울. 마지막에 의심이 아니라 표준 절차로서 공개적으로 설명할 거야.
 
 **JUDITH:** Dazu habe ich drei rechtliche Punkte. Erstens: Die Fassungen dürfen nur Informationen enthalten, die wir ohnehin offen ermitteln könnten.
-> 이에 대해 법적 사항이 세 가지 있습니다. 첫째, 버전에는 어차피 공개적으로 조사할 수 있는 정보만 담겨야 합니다.
+> 이에 대해 법적 사항이 세 가지 있어. 첫째, 버전에는 어차피 공개적으로 조사할 수 있는 정보만 담겨야 해.
 
 **JUDITH:** Zweitens müssen alle Teammitglieder vorher zur Verschwiegenheit verpflichtet sein.
-> 둘째, 팀원 전원이 사전에 비밀유지 의무를 지고 있어야 합니다.
+> 둘째, 팀원 전원이 사전에 비밀유지 의무를 지고 있어야 해.
 
 **HANNA:** Zu Punkt zwei: Herr Vrba und Frau Svobodová haben schon vorgestern unterschrieben.
-> 두 번째 항목은, 브르바 씨와 스보보도바 씨가 그제 서명했습니다.
+> 두 번째 항목은 브르바 씨와 스보보도바 씨가 그제 서명했어.
 
 **HANNA:** Herr Landau und Frau Brenner haben in Wien unterschrieben, Herr Albrecht in Berlin, Yusuf und ich sowieso. Alle sieben Unterschriften liegen in einer Mappe.
-> 란다우 씨와 브레너 박사는 빈에서, 알브레히트 씨는 베를린에서, 유수프와 저는 원래부터요. 일곱 서명이 전부 한 파일철에 있습니다.
+> 란다우 씨와 브레너 씨는 빈에서, 알브레히트 씨는 베를린에서, 유수프와 나는 원래부터야. 일곱 서명이 전부 한 파일철에 있어.
 
 **JUDITH:** Gut. Drittens: Ein Ergebnis ist ein Indiz, kein Beweis.
-> 좋습니다. 셋째, 결과는 정황이지 증거가 아닙니다.
+> 좋아. 셋째, 결과는 정황이지 증거가 아니야.
 
 **JUDITH:** Taucht eine Fassung irgendwo auf, kann sie auf mehreren Wegen dorthin gelangt sein. Wir dürfen daraus nur eine Spur ableiten, keine Schuld.
-> 버전이 어딘가에 나타나도 여러 경로로 도달했을 수 있습니다. 거기서 유죄가 아니라 단서만 얻을 수 있어요.
+> 버전이 어딘가에 나타나도 여러 경로로 도달했을 수 있어. 거기서 유죄가 아니라 단서만 얻을 수 있어.
 
-**HANNA:** Ich halte fest: Ein Treffer ist eine Spur, kein Beleg. Bitte nehmen Sie das in die Niederschrift auf.
-> 분명히 해 두겠습니다. 적중은 단서일 뿐 증거가 아닙니다. 이를 기록에 넣어 주세요.
+**HANNA:** Ich halte fest: Ein Treffer ist eine Spur, kein Beleg. Bitte nimm das in die Niederschrift auf.
+> 분명히 해 둘게. 적중은 단서일 뿐 증거가 아니야. 기록에 넣어 줘.
 
 **JUDITH:** Das mache ich gern.
-> 기꺼이 그렇게 하겠습니다.
+> 기꺼이 그렇게 할게.
 
 **KONRAD:** Gut, dann die kritische Frage: Wer stellt die Fassungen her, und wer verschickt sie?
 > 그럼 결정적인 질문이야. 버전은 누가 만들고 누가 보내지?
 
-**HANNA:** Yusuf erzeugt sie und speichert die Prüfsummen. Verschicken soll also Sven Albrecht, weil er ohnehin die Zahlentafel führt.
+**HANNA:** Yusuf erzeugt sie und speichert die Prüfsummen. Verschicken soll Sven Albrecht, weil er ohnehin die Zahlentafel führt.
 > 유수프가 만들고 체크섬을 저장합니다. 발송은 스벤 알브레히트가 해요. 원래 숫자 표를 관리하니까요.
 
 **PAUL:** Und der Versender kennt die Zuordnung. Das ist die Lücke: Ist er der, den wir suchen, haben wir ihm die Karten gegeben.
 > 그리고 발송자는 배정을 알아. 그게 허점이야. 그가 우리가 찾는 사람이면 우리가 직접 패를 쥐여 준 셈이지.
 
-**HANNA:** Deshalb lege ich die Zuordnung zusätzlich in einem versiegelten Umschlag bei Frau Maier ab. Yusuf sichert das Versandprotokoll getrennt.
-> 그래서 배정표는 봉인 봉투에 담아 마이어 씨에게 따로 맡길게. 유수프는 발송 기록을 따로 보관하고.
+**HANNA:** Deshalb lege ich die Zuordnung zusätzlich in einem versiegelten Umschlag bei Judith ab. Yusuf sichert das Versandprotokoll getrennt.
+> 그래서 배정표는 봉인 봉투에 담아 유디트에게 따로 맡길게. 유수프는 발송 기록을 따로 보관하고.
 
 **JUDITH:** Dann halten wir fest: Die Maßnahme ist verhältnismäßig, weil sie nur interne Dokumente betrifft.
-> 그럼 기록하겠습니다. 이 조치는 내부 문서만 다루므로 비례적입니다.
+> 그럼 기록할게. 이 조치는 내부 문서만 다루므로 비례적이야.
 
 **KONRAD:** Das klingt doch vernünftig.
 > 그거 꽤 합리적이네.
 
 **JUDITH:** Sie ist auf sieben Tage begrenzt, und das Ergebnis kommt zu mir, bevor jemand konfrontiert wird.
-> 기간은 7일로 제한되고, 누군가와 대질하기 전에 결과는 제게 와야 합니다.
+> 기간은 7일로 제한되고, 누군가와 대질하기 전에 결과는 나한테 와야 해.
 
-**HANNA:** Danke, Paul. Heute bereitet Yusuf die Fassungen vor, am Abend geht der Bericht an alle sieben.
-> 고마워, 파울. 오늘 유수프가 버전을 준비하고 저녁에 보고서가 일곱 명 모두에게 나가.
+**HANNA:** Danke, Judith. Heute bereitet Yusuf die Fassungen vor, am Abend geht der Bericht an alle sieben.
+> 고마워, 유디트. 오늘 유수프가 버전을 준비하고 저녁에 보고서가 일곱 명 모두에게 나가.
 
 ## Szene 4 — Hotelzimmer · 숫자 표 상의
 
@@ -408,8 +408,8 @@
 **SVEN:** Alles klar.
 > 알겠어.
 
-**HANNA:** Und Sven: Kein Wort davon im Team, okay? Nicht an Tomáš, nicht an Lotte, nicht einmal an Efraim.
-> 그리고 스벤, 팀에는 한마디도 하지 마. 토마시에게도, 로테에게도, 에프라임에게도.
+**HANNA:** Und Sven: Kein Wort davon im Team, okay? Nicht an Tomáš, nicht an Lotte, nicht an Alena, nicht einmal an Efraim.
+> 그리고 스벤, 팀에는 한마디도 하지 마. 토마시에게도, 로테에게도, 알레나에게도, 에프라임에게도.
 
 **SVEN:** Mein Mund ist ein Tresor, auch wenn ich sonst alles erzähle.
 > 내 입은 금고야, 평소엔 다 말하지만.
@@ -494,7 +494,7 @@
 > 알겠어.
 
 **TOMAS:** Eine Zwischenfrage zur Form: Warum steht in der Fußzeile »Entwurf« und nicht »Vertraulich«?
-> 형식에 관한 질문이 하나 있어요. 바닥글에 왜 "기밀"이 아니라 "초안"이죠?
+> 형식에 관한 질문이 하나 있어. 바닥글에 왜 "기밀"이 아니라 "초안"이야?
 
 **SVEN:** Das war meine Entscheidung, Tomáš. Ein Dokument, das »Vertraulich« schreit, wird halt gern kopiert.
 > 내 결정이었어, 토마시. "기밀"이라고 외치는 문서는 복사되기 쉬워.
@@ -503,7 +503,7 @@
 > 초안은 지루해 보이고, 지루한 건 아무도 전달하지 않아.
 
 **TOMAS:** Poetisch, für einen Mann mit Taschenrechner.
-> 계산기 든 사람치고 시적이네요.
+> 계산기 든 사람치고 시적이네.
 
 **HANNA:** Also: Fragen zur Form bitte direkt an mich, nicht im Chat.
 > 형식에 관한 질문은 채팅 말고 저에게 직접 해 주세요.
@@ -544,9 +544,9 @@
 > 그분을 20년 알았는데, 확인되지 않은 걸 준 적이 없습니다.
 
 **EFRAIM:** Ich habe nur ein Foto, mit ihrem Telefon gemacht. Frau Brenner, würden Sie es auf Formalia prüfen?
-> 사진만 있고 그분 휴대폰으로 찍은 겁니다. 브레너 박사님, 형식을 점검해 주시겠어요?
+> 사진만 있고 그분 휴대폰으로 찍은 겁니다. 브레너 씨, 형식을 점검해 주시겠어요?
 
-**LOTTE:** Gern. Das Foto zeigt also einen Kopfbogen, ein Aktenzeichen und einen Eingangsstempel vom Dienstag.
+**LOTTE:** Gern. Das Foto zeigt einen Kopfbogen, ein Aktenzeichen und einen Eingangsstempel vom Dienstag.
 > 그럴게요. 사진에는 편지지 머리글, 문서 번호, 화요일 수신 도장이 보여요.
 
 **LOTTE:** Ich kann nicht ausschließen, dass sie echt ist, aber ich kann es auch nicht beweisen.
@@ -561,8 +561,8 @@
 **SVEN:** Darf ich kurz etwas sagen? Das klingt nach einem Registerauszug mit Rundungen.
 > 잠깐 말해도 될까요? 반올림이 들어간 등기 발췌처럼 들려요.
 
-**ALENA:** Ich müsste im Register nachsehen, aber an genau diese Werte erinnere ich mich nicht.
-> 등기부를 확인해야겠지만, 정확히 이 수치는 기억나지 않아요.
+**ALENA:** Ich habe es gestern im Register geprüft, aber genau diese Werte habe ich dort nicht gesehen.
+> 어제 등기부에서 확인했는데, 정확히 이 수치는 거기서 못 봤어요.
 
 **ALENA:** Die Gründung steht dort doch am vierzehnten März, nicht am fünfzehnten.
 > 설립은 거기 3월 15일이 아니라 14일로 적혀 있어요.
@@ -577,10 +577,10 @@
 > 원본 숫자는 아니고 특정 버전의 숫자요. 4.3, 15, 3월 15일. 표를 확인할게요.
 
 **HANNA:** Bitte sofort, aber nicht laut. Nur Yusuf und ich öffnen die Tabelle, ihr holt in Ruhe einen Kaffee.
-> 바로 해 줘, 하지만 소리 내진 말고. 표는 유수프와 나만 열어요, 여러분은 편하게 커피를 가져오세요.
+> 바로 부탁해, 하지만 조용히. 표는 유수프와 나만 열 테니 여러분은 편하게 커피 마시고 와요.
 
 **TOMAS:** Das heißt höflich übersetzt: »Verlasst den Raum, ihr Verdächtigen.«
-> 정중하게 번역하면 "용의자들은 나가라"군요.
+> 정중하게 번역하면 "용의자들은 나가라"네.
 
 **TOMAS:** Ich hole Kaffee, komme aber zurück.
 > 커피는 가져오겠지만 돌아올 거야.
@@ -615,7 +615,7 @@
 > 내가 직접 뽑았고 너는 기록했어. 체크섬은 스벤이 토마시에게 보낸 파일과 맞아.
 
 **HANNA:** Dann steht es eins für Tomáš. Die Notiz kam am Dienstag an, nur einen Tag nach unserer Verteilung.
-> 그럼 토마시에게 하나야. 메모는 화요일에 도착했어, 우리 배포 바로 하루 뒤야.
+> 그럼 토마시 쪽으로 1점이야. 메모는 화요일에 도착했어, 우리 배포 바로 하루 뒤야.
 
 **YUSUF:** Und was macht dich nachdenklich?
 > 그래서 뭐가 마음에 걸려?
@@ -632,7 +632,7 @@
 **YUSUF:** Und drittens?
 > 셋째는?
 
-**HANNA:** Drittens: Er redet von Anfang an eben so ironisch, dass man seine Haltung nie fassen kann.
+**HANNA:** Drittens: Er redet von Anfang an so ironisch, dass man seine Haltung nie fassen kann.
 > 셋째, 처음부터 너무 아이러니하게 말해서 그의 태도를 도무지 잡을 수 없어.
 
 **YUSUF:** Das sind Gründe, ihn zu verdächtigen. Aber auch Gründe, nicht zu schnell zu urteilen.
@@ -685,20 +685,20 @@
 **HANNA:** Ja, Konrad. Fassung vier, die Tomáš erhalten hat, steht in einer Aktennotiz einer Wiener Kanzlei. Das ist ein Fakt, kein Urteil.
 > 네, 콘라트. 토마시가 받은 4번 버전이 빈 법률사무소 메모에 있어요. 판단이 아니라 사실입니다.
 
-**JUDITH:** Frau Becker, zwei Fragen vorab. Erstens: Gibt es eine zweite, unabhängige Möglichkeit, wie die Zahlen in die Notiz gelangt sind?
-> 베커 씨, 먼저 두 가지 질문입니다. 첫째, 이 숫자가 메모에 들어갈 수 있었던 두 번째 독립 경로가 있습니까?
+**JUDITH:** Hanna, zwei Fragen vorab. Erstens: Gibt es eine zweite, unabhängige Möglichkeit, wie die Zahlen in die Notiz gelangt sind?
+> 한나, 먼저 두 가지 질문이야. 첫째, 이 숫자가 메모에 들어갈 수 있었던 두 번째 독립 경로가 있어?
 
 **JUDITH:** Zweitens: Wie sicher ist die Zuordnung?
-> 둘째, 배정은 얼마나 확실합니까?
+> 둘째, 배정은 얼마나 확실해?
 
 **HANNA:** Zur zweiten Frage: sicher. Die Ziehung ist protokolliert, die Prüfsumme passt.
-> 두 번째는 확실합니다. 추첨은 기록되어 있고 체크섬도 맞아요.
+> 두 번째는 확실해. 추첨은 기록되어 있고 체크섬도 맞아.
 
 **HANNA:** Zur ersten: Ich sehe keine zweite Möglichkeit, schließe sie aber nicht aus. Die Fassung war nur über den Teammessenger unterwegs.
-> 첫 번째는 다른 경로가 보이지 않지만 배제하지는 않아요. 그 버전은 팀 메신저로만 이동했습니다.
+> 첫 번째는 다른 경로가 보이지 않지만 배제하지는 않아. 그 버전은 팀 메신저로만 이동했어.
 
 **JUDITH:** Gut, danke.
-> 좋습니다, 감사합니다.
+> 좋아, 고마워.
 
 **PAUL:** Ich sage es ehrlich: Dieses Ergebnis hätte ich gern anders gehabt.
 > 솔직히 말할게. 이 결과는 다른 쪽이었으면 했어.
@@ -718,8 +718,8 @@
 **HANNA:** Okay. Bitte prüf es genau.
 > 알았어. 꼼꼼히 확인해 줘.
 
-**KONRAD:** Hanna, nach unseren Regeln darf niemand konfrontiert werden, bevor Frau Maier geprüft hat.
-> 한나, 우리 규칙상 마이어 씨가 검토하기 전에는 아무도 대질받아선 안 돼.
+**KONRAD:** Hanna, nach unseren Regeln darf niemand konfrontiert werden, bevor Judith geprüft hat.
+> 한나, 우리 규칙상 유디트가 검토하기 전에는 아무도 대질받아선 안 돼.
 
 **KONRAD:** Aber warte nicht so lange, dass er es selbst merkt. Der Kanarienvogel singt nur einmal.
 > 하지만 그가 스스로 눈치챌 만큼 오래 기다리진 마. 카나리아는 한 번만 노래해.
@@ -728,16 +728,16 @@
 > 알겠습니다, 콘라트.
 
 **JUDITH:** Ich prüfe das Foto und die Zuordnung noch heute. Bis dahin gilt ja: Der Befund ist ein Indiz.
-> 사진과 배정은 오늘 안에 검토하겠습니다. 그때까지 결과는 정황입니다.
+> 사진과 배정은 오늘 안에 검토할게. 그때까지 결과는 정황이야.
 
-**JUDITH:** Beschuldigen Sie Herrn Vrba nicht, sondern geben Sie ihm Gelegenheit zur Stellungnahme.
-> 브르바 씨를 비난하지 말고 입장을 밝힐 기회를 주세요.
+**JUDITH:** Beschuldige Herrn Vrba nicht, sondern gib ihm Gelegenheit zur Stellungnahme.
+> 브르바 씨를 비난하지 말고 입장을 밝힐 기회를 줘.
 
-**HANNA:** Einverstanden. Ich spreche also heute Nachmittag mit ihm, unter vier Augen, und wenn er will, mit Zeugen.
-> 동의합니다. 오늘 오후에 그와 둘이서, 그가 원하면 증인을 두고 이야기하겠습니다.
+**HANNA:** Einverstanden. Ich spreche heute Nachmittag mit ihm, unter vier Augen, und wenn er will, mit Zeugen.
+> 동의해. 오늘 오후에 그와 둘이서, 그가 원하면 증인을 두고 이야기할게.
 
 **HANNA:** Ich will keine Szene, ich will eine Antwort.
-> 소란이 아니라 답을 원해요.
+> 소란이 아니라 답을 원해.
 
 ## Szene 10 — Hotelbar · 호텔 바, 오후
 
@@ -822,7 +822,7 @@
 **HANNA:** Wie meinst du das?
 > 무슨 뜻이야?
 
-**TOMAS:** Das kann also nur jemand, der wusste, wer welche Fassung bekam.
+**TOMAS:** So etwas kann nur jemand, der wusste, wer welche Fassung bekam.
 > 그건 누가 어느 버전을 받는지 아는 사람만 할 수 있어.
 
 **HANNA:** Und das sind sehr wenige Menschen. Ich weiß schon, was du sagen willst, und überhöre es nicht.
@@ -878,7 +878,7 @@
 7. Gib uns bitte mal zehn Minuten.
    > 10분만 줘.
 8. Ich will keine Szene, ich will eine Antwort.
-   > 소란이 아니라 답을 원해요.
+   > 소란이 아니라 답을 원해.
 9. Soll ich ihm die Karte direkt an den Tisch bringen?
    > 카드키를 테이블로 바로 가져다드릴까요?
 10. Wie sicher sind Sie, dass sie echt ist?

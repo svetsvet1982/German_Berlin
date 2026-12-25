@@ -53,7 +53,7 @@
 **KONRAD:** Drei Stufen? Erzähl mal.
 > 3단계? 말해 봐.
 
-**HANNA:** Erstens ein Sichtzeichen. Ich trage halt einen dunkelgrünen Schal.
+**HANNA:** Erstens ein Sichtzeichen. Ich trage einen dunkelgrünen Schal.
 > 첫째는 시각 신호예요. 저는 짙은 녹색 스카프를 해요.
 
 **KONRAD:** Und er?
@@ -87,7 +87,7 @@
 > 그러면 누가 그에게 말을 불러 주지 않았다는 걸 알 수 있잖아요.
 
 **KONRAD:** Na, elegant. Und wenn einer von euch einen Fehler macht?
-> 오, 우아하군. 둘 중 하나가 실수하면?
+> 오, 세련됐군. 둘 중 하나가 실수하면?
 
 **HANNA:** Dann brechen wir sofort ab, ohne Erklärung und ohne Blickkontakt.
 > 그럼 설명도 눈맞춤도 없이 바로 중단해요.
@@ -132,7 +132,7 @@
 > 그럼 내가 귀환 절차를 시작하지. 그런데 정말 위급할 때 입 밖에 낼 수 있겠어?
 
 **HANNA:** Doch, ich hab es mir fest vorgenommen: lieber einmal zu früh als einmal zu spät.
-> 그럼요, 굳게 마음먹었어요. 한 번 너무 일찍이 한 번 너무 늦는 것보다 나아요.
+> 그럼요, 굳게 마음먹었어요. 한 번 너무 일찍 하는 게 한 번 너무 늦는 것보다 나아요.
 
 **KONRAD:** Wie meinst du das?
 > 무슨 뜻이지?
@@ -313,7 +313,7 @@
 > 네가 뭘 보는지 차분히 듣고 싶어. 보고서보다 대화가 나아.
 
 **HANNA:** Dann machen wir es so: Nach meiner Rückkehr kommst du zum Tee, und ich erzähle dir alles ohne Aktenzeichen.
-> 그럼 이렇게 해요. 돌아오면 차 마시러 오세요, 파일 번호 없이 다 얘기해 드릴게요.
+> 그럼 이렇게 해요. 돌아오면 차 마시러 오세요, 사건 번호 없이 다 얘기해 드릴게요.
 
 **KONRAD:** Abgemacht. Du wirst ja gleich aufgerufen.
 > 약속했어. 곧 네 차례일 거야.
@@ -374,8 +374,8 @@
 **VERKÄUFER:** Genau. Reisen Sie noch weit?
 > 맞아요. 아직 멀리 가시나요?
 
-**HANNA:** Zum Glück nur noch einen Flug. Die Klimaanlage hat mir wohl den Husten gebracht.
-> 다행히 비행 하나만 남았어요. 에어컨 때문에 기침이 난 것 같아요.
+**HANNA:** Zum Glück nur noch einen Flug. Die Klimaanlage im Flieger macht den Husten auch nicht besser.
+> 다행히 비행 하나만 남았어요. 비행기 에어컨 때문에 기침이 더 심해지는 것 같아요.
 
 **VERKÄUFER:** Oh, dann trinken Sie den Tee heiß, mit zwei Stück Zucker.
 > 아, 그럼 차를 뜨겁게, 설탕 두 개 넣어 드세요.
@@ -393,7 +393,7 @@
 > 현명한 분이죠! 할머니 말씀을 들으세요.
 
 **HANNA:** Moment, ich schreibe kurz an Konrad: alles ruhig.
-> 잠깐만요, 콘라트에게 잠깐 쓸게요. 다 조용하다고요.
+> 잠깐만요, 콘라트에게 메시지 보낼게요. 다 조용하다고요.
 
 **VERKÄUFER:** Kein Problem. Nehmen Sie sich Zeit.
 > 괜찮아요. 천천히 하세요.
@@ -427,8 +427,8 @@
 **HANNA:** Vier Nächte, im Hotel an der Newa. Die Bestätigung liegt dabei.
 > 4박이고 네바 강변 호텔이에요. 확인서도 같이 있어요.
 
-**BEAMTER:** Ihr Visum gilt fünf Tage. Wann geht Ihr Rückflug?
-> 비자는 5일입니다. 귀국 비행은 언제죠?
+**BEAMTER:** Ihr Visum gilt sechs Tage. Wann geht Ihr Rückflug?
+> 비자는 6일입니다. 귀국 비행은 언제죠?
 
 **HANNA:** Am fünften Tag, also mit einem Tag Reserve.
 > 5일째예요, 그러니 하루 여유가 있어요.
@@ -542,10 +542,10 @@
 **HANNA:** Guten Abend. Ja, auf den Namen Weber, vier Nächte.
 > 안녕하세요. 네, 베버 이름으로 4박이에요.
 
-**EMPFANG:** Ja, gern. Und welches Zimmer hätten Sie gern?
+**EMPFANG:** Ja, gern. Welches Zimmer hätten Sie gern?
 > 네, 좋아요. 어떤 방을 원하세요?
 
-**HANNA:** Und ein Einzelzimmer mit Blick auf die Newa, wenn's geht.
+**HANNA:** Ein Einzelzimmer mit Blick auf die Newa, wenn's geht.
 > 그리고 가능하면 네바 강이 보이는 싱글룸이요.
 
 **EMPFANG:** Einen Moment, ich sehe nach. Ja, Frau Weber, Zimmer sechshundertzwölf.
@@ -652,8 +652,8 @@
 **AUMANN:** Oh. Und fehlt etwas?
 > 오. 없어진 건요?
 
-**HANNA:** Es fehlt nichts. Das Zimmer wurde durchsucht, während ich im Taxi saß.
-> 없어진 건 없어요. 제가 택시에 있는 동안 방이 수색됐어요.
+**HANNA:** Es fehlt nichts. Das Zimmer wurde durchsucht, während ich unten an der Rezeption stand.
+> 없어진 건 없어요. 제가 아래 접수대에 있는 동안 방이 수색됐어요.
 
 **AUMANN:** Das hab ich befürchtet. Bei Gästen eines bestimmten Veranstalters kommt das vor.
 > 걱정했던 일이에요. 특정 주최자의 손님에게는 있는 일이에요.
@@ -699,8 +699,8 @@
 **AUMANN:** Nein, aber zum besten Tee der Stadt. Wie spät ist es eigentlich?
 > 아니요, 하지만 도시 최고의 차 가게로 가는 길이죠. 그런데 지금 몇 시죠?
 
-**HANNA:** Es ist zehn vor acht. Dabei ist es eigentlich kurz nach acht, meine Hoteluhr geht angeblich vor.
-> 8시 10분 전이에요. 사실은 8시 조금 넘었는데, 제 호텔 시계가 앞서 간다고 하더군요.
+**HANNA:** Es ist zehn vor acht. Dabei ist es eigentlich kurz nach acht, meine Hoteluhr geht angeblich nach.
+> 8시 10분 전이에요. 사실은 8시 조금 넘었는데, 제 호텔 시계가 늦게 간다고 하더군요.
 
 **AUMANN:** Na, dann ist alles in Ordnung. Benedikt Aumann, angenehm.
 > 그럼 다 맞네요. 베네딕트 아우만입니다, 반갑습니다.
@@ -712,7 +712,7 @@
 > 와 주셔서 다행이에요. 저는 레몬 차와 사과 케이크 한 조각요.
 
 **HANNA:** Für mich auch Tee, bitte, und eine kleine Portion Blini mit Quark.
-> 저도 차 부탁해요, 그리고 작은 블리니와 퀴르크도요.
+> 저도 차 부탁해요, 그리고 작은 블리니와 크바르크도요.
 
 **AUMANN:** Sie sehen müde aus, Frau Weber. Das ist keine Kritik, nur eine diplomatische Beobachtung.
 > 피곤해 보이시네요, 베버 씨. 비난이 아니라 외교적 관찰일 뿐이에요.
@@ -739,7 +739,7 @@
 > 그럼 드미트리에 대해선 뭘 아세요?
 
 **AUMANN:** Ein Gastgeber mit großer Kunst. Aber er schützt jemanden hinter sich.
-> 기술이 뛰어난 주인이에요. 하지만 자기 뒤의 누군가를 보호해요.
+> 솜씨 좋은 주최자예요. 하지만 자기 뒤의 누군가를 보호해요.
 
 **HANNA:** Seidel. Ich weiß, der Name soll nicht fallen. Aber gibt es denn Hinweise, dass er das Forum finanziert?
 > 자이델. 이 이름이 나오면 안 된다는 건 알아요. 하지만 그가 포럼에 자금을 댄다는 단서가 정말 있나요?
@@ -763,7 +763,7 @@
 > 눈에 안 띄는 방법이면 좋아요. 제가 직접 창구에 서지만 않으면 돼요.
 
 **AUMANN:** Keine Sorge. Ihr Name taucht bei der Liste nirgends auf.
-> 걱정 마세요. 명단과 관련해서 당신 이름은 어디에도 안 나와요.
+> 걱정 마세요. 명단에 베버 씨 이름은 어디에도 안 나와요.
 
 **HANNA:** Gut. Und die Ersatztreffpunkte? Ich möchte sie morgen bei Tageslicht aufsuchen.
 > 좋아요. 그리고 예비 접선 장소는요? 내일 낮에 가 보고 싶어요.
@@ -781,7 +781,7 @@
 > 기억할게요. 시간대는 지키죠. 그럼 그동안 어떻게 연락해요?
 
 **AUMANN:** Mit sehr wenig Worten. Ich schreibe über das Wetter, Sie antworten über das Frühstück.
-> 아주 적은 말로요. 제가 날씨로 쓰면 당신은 아침 식사로 답하세요.
+> 아주 적은 말로요. 제가 날씨로 쓰면 베버 씨는 아침 식사로 답하세요.
 
 **HANNA:** Über das Wetter? Wie denn genau?
 > 날씨로요? 구체적으로 어떻게요?
@@ -807,7 +807,7 @@
 > 메시지요? 올 사람이 없는데요.
 
 **EMPFANG:** Ein Herr im dunklen Mantel hat sie hinterlegt. Er sagte, Sie würden ihn erwarten.
-> 어두운 코트의 신사가 맡겼어요. 당신이 그를 기다릴 거라고 했고요.
+> 어두운 코트의 신사가 맡겼어요. 손님이 그를 기다릴 거라고 했고요.
 
 **HANNA:** Moment, ich erwarte heute niemanden. Hat er gesagt, wer ihn schickt?
 > 잠깐만요, 오늘은 올 사람이 없는데요. 누가 보냈는지 말했나요?
@@ -819,7 +819,7 @@
 > 아, 그 밖에는 없나요?
 
 **EMPFANG:** Er sagte nur, er sei als Erster hier, damit Sie gut in den Tag starten.
-> 그저 당신이 하루를 잘 시작하도록 자기가 제일 먼저 와 있다고만 했어요.
+> 그저 손님이 하루를 잘 시작하도록 자기가 제일 먼저 와 있다고만 했어요.
 
 **HANNA:** Ach so. Wie lange bleibt er?
 > 아 그래요. 얼마나 있대요?
@@ -852,7 +852,7 @@
 > 원하시는 대로요. 곧 뵙겠습니다!
 
 **HANNA:** Dann sehen wir, wer da am Kamin so geduldig wartet.
-> 그다음 벽난로 옆에서 그렇게 참을성 있게 기다리는 사람이 누군지 보죠.
+> 그럼 벽난로 옆에서 그렇게 참을성 있게 기다리는 사람이 누군지 보죠.
 
 ## Schlüsselausdrücke (핵심 표현)
 
@@ -878,7 +878,7 @@
 ### Nachsprechen — 따라 말하기 (대체로 짧은 문장 → 긴 문장 순)
 
 1. Dann gilt Funkstille bis morgen.
-   > 그럼 다음 날까지 무연락이에요.
+   > 그럼 내일까지 무연락이에요.
 2. Ich möchte nach Sankt Petersburg einchecken.
    > 상트페테르부르크행 체크인을 하고 싶어요.
 3. Am Gang, bitte. Ich muss öfter aufstehen und telefonieren.
@@ -893,8 +893,8 @@
    > 6시 30분에 모닝콜을 부탁할 수 있을까요?
 8. Eine Bitte noch: Sagen Sie niemandem meine Zimmernummer.
    > 부탁이 하나 더 있어요. 아무에게도 방 번호를 말하지 마세요.
-9. Das Zimmer wurde durchsucht, während ich im Taxi saß.
-   > 제가 택시에 있는 동안 방이 수색됐어요.
+9. Das Zimmer wurde durchsucht, während ich unten an der Rezeption stand.
+   > 제가 아래 접수대에 있는 동안 방이 수색됐어요.
 10. Entschuldigung, ist das hier der Weg zur Eremitage?
     > 실례합니다, 에르미타주 가는 길이 이쪽인가요?
 11. Moment, ich erwarte heute niemanden. Hat er gesagt, wer ihn schickt?
@@ -911,7 +911,7 @@
 | Wie lange bleiben Sie? | Vier Nächte, im Hotel an der Newa. | Vier Nächte, die Bestätigung liegt dabei. | 얼마나 체류하세요? / 4박, 네바 강변 호텔이에요. · 4박이고 확인서도 있어요. |
 | Läuft ein Taxameter? | Nein, es ist leider kaputt. | Nein, aber ich mache Ihnen einen Festpreis. | 미터기가 켜지나요? / 아니요, 고장이에요. · 아니요, 대신 고정 요금으로 해 드릴게요. |
 | Wann gibt es Frühstück? | Von sieben bis zehn Uhr im Erdgeschoss. | Im Erdgeschoss, es ist im Preis enthalten. | 아침 식사는 언제예요? / 7시부터 10시까지 1층에서요. · 1층에서 하고 가격에 포함이에요. |
-| Hat er gesagt, wer ihn schickt? | Nein, er wartet im Foyer am Kamin. | Nein, er hat nur gesagt, Sie würden ihn erwarten. | 누가 보냈는지 말했나요? / 아니요, 로비 벽난로 옆에서 기다려요. · 아니요, 당신이 그를 기다릴 거라고만 했어요. |
+| Hat er gesagt, wer ihn schickt? | Nein, er wartet im Foyer am Kamin. | Nein, er hat nur gesagt, Sie würden ihn erwarten. | 누가 보냈는지 말했나요? / 아니요, 로비 벽난로 옆에서 기다려요. · 아니요, 손님이 그를 기다릴 거라고만 했어요. |
 
 ## 화 끝 한 줄 (Cliffhanger)
 «Der Besucher wartet schon im Foyer», sagt die Rezeption — und niemand außer Aumann weiß, in welchem Hotel Hanna Weber wohnt.

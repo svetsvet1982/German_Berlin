@@ -42,7 +42,7 @@
 > 그래도 계속 갈 거지?
 
 **HANNA:** Klar. Ich darf nicht so tun, als gäbe es diese Spur nicht. Judith hat die Befragung für heute Nachmittag angesetzt.
-> 당연하지. 이 단서가 없는 척할 수는 없어. 주디트가 오늘 오후로 조사를 잡았어.
+> 당연하지. 이 단서가 없는 척할 수는 없어. 유디트가 오늘 오후로 조사를 잡았어.
 
 **YUSUF:** Und du sitzt dabei? Ihr seid doch inzwischen per du.
 > 너도 배석해? 너희 이제 말 놓은 사이잖아.
@@ -54,12 +54,12 @@
 > 아, 그래. 왜 안 하는데?
 
 **HANNA:** Ich könnte halt befangen sein. Deshalb soll Judith einen Vermerk anfertigen.
-> 내가 편파 우려가 있을 수 있어서. 그래서 주디트가 기록을 작성하게 했어.
+> 내가 편파 우려가 있을 수 있어서. 그래서 유디트가 기록을 작성하게 했어.
 
 **YUSUF:** Und Judith hat das akzeptiert?
-> 그래서 주디트가 받아들였어?
+> 그래서 유디트가 받아들였어?
 
-**HANNA:** Doch, sofort. So sei es sauberer, falls später jemand die Befragung angreift.
+**HANNA:** Ja, sofort. So sei es sauberer, falls später jemand die Befragung angreift.
 > 응, 바로. 나중에 누가 조사를 문제 삼을 경우를 대비해 그게 깔끔하대.
 
 **YUSUF:** Vernünftig, aber ziemlich unbequem für dich. Heute gibt's Kartoffelsuppe mit Würstchen, ich habe schon zwei Portionen genommen.
@@ -132,8 +132,8 @@
 **KONRAD:** Hanna, du hast mir gestern am Telefon gesagt, du glaubst nicht, dass er es war. Sag mir doch bitte, warum.
 > 한나, 어제 전화로 그 사람이 한 짓이라고 믿지 않는다고 했지. 이유를 말해 줘.
 
-**HANNA:** Ein Gefühl ist kein Argument, ich weiß. Aber Tomáš ist ja geschickt: Er schreibt in Wien Memos für eine Kanzlei.
-> 감이 논거가 아니라는 건 알아요. 하지만 토마시는 영리해요. 빈에서 로펌 메모를 쓰는 사람이니까요.
+**HANNA:** Ein Gefühl ist kein Argument, ich weiß. Aber Tomáš ist ja viel zu geschickt.
+> 감이 논거가 아니라는 건 알아요. 하지만 토마시는 너무 영리해요.
 
 **KONRAD:** Wie meinst du das?
 > 무슨 뜻이지?
@@ -182,7 +182,7 @@
 **JUDITH:** Die bleibt unberührt.
 > 그대로 유지됩니다.
 
-**TOMAS:** Danke, Frau Maier, das ist eine der freundlichsten Belehrungen, die ich je gehört habe. In Prag klingt sie meistens eben wie eine Drohung mit Briefmarke.
+**TOMAS:** Danke, Frau Maier, das ist eine der freundlichsten Belehrungen, die ich je gehört habe. In Prag klingt sie meistens wie eine Drohung mit Briefmarke.
 > 고맙습니다, 마이어 검사님. 제가 들어 본 중 가장 상냥한 고지입니다. 프라하에서는 대개 우표 붙은 협박처럼 들리거든요.
 
 **PAUL:** Also, Herr Vrba, ich komme direkt zur Sache. In einem internen Memo einer Wiener Kanzlei stehen drei Zahlen.
@@ -194,7 +194,7 @@
 **PAUL:** Sie standen nur in der Fassung, die Ihnen am Montagabend zugestellt wurde. Wie erklären Sie sich das denn?
 > 그 숫자는 월요일 저녁 당신에게 전달된 판본에만 있었습니다. 이걸 어떻게 설명하시겠습니까?
 
-**TOMAS:** Ich erkläre es mir gar nicht, Herr Hartmann. Ich bewundere es halt.
+**TOMAS:** Ich erkläre es mir gar nicht, Herr Hartmann. Ich bewundere es einfach.
 > 저는 설명하지 않습니다, 하르트만 씨. 감탄할 뿐이죠.
 
 **PAUL:** Sie bewundern es?
@@ -231,7 +231,7 @@
 > 그건 당신 주장이죠. 말씀 외에 증거가 있습니까?
 
 **TOMAS:** Mehrere. Das Gericht führt ein Sitzungsprotokoll.
-> 여럿 있습니다. 법원은 변론조서를 둡니다.
+> 여럿 있습니다. 법원은 공판 조서를 작성합니다.
 
 **PAUL:** Und sonst?
 > 그 밖에는요?
@@ -239,8 +239,8 @@
 **TOMAS:** Am Eingang muss man sein Telefon gegen eine Garderobenmarke abgeben. Die Marke habe ich ja noch in meiner Jackentasche. Hier, bitte, mit Datum und Stempel.
 > 입구에서 휴대폰을 맡기고 보관표를 받아야 하는데, 그 표가 아직 제 재킷 주머니에 있습니다. 여기 날짜와 도장이 찍혀 있습니다.
 
-**JUDITH:** Danke. Frau Becker, Sie halten das bitte im Protokoll fest, ohne es zu bewerten.
-> 고맙습니다. 베커 씨, 평가 없이 그대로 조서에 적어 주세요.
+**JUDITH:** Danke. Frau Becker, Sie notieren sich bitte die Uhrzeiten, ohne sie zu bewerten.
+> 고맙습니다. 베커 씨, 평가 없이 시각만 받아 적어 주세요.
 
 **HANNA:** Natürlich, Frau Maier. Genau so.
 > 물론이죠, 마이어 검사님. 그대로요.
@@ -282,7 +282,7 @@
 > 증인 열두 명과 피곤한 판사 한 명이요.
 
 **JUDITH:** Wir fordern das Sitzungsprotokoll beim Gericht an und gleichen es mit der Garderobenmarke ab. Das ist ja reine Routine.
-> 법원에 공판 기록을 요청해서 보관표와 대조하겠습니다. 순전히 통상적인 절차입니다.
+> 법원에 공판 조서를 요청해서 보관표와 대조하겠습니다. 순전히 통상적인 절차입니다.
 
 **TOMAS:** Gern. Ich bitte nur darum, dass im Anschreiben «Routineanfrage» steht. Sonst redet man in Prag schneller über mich als über das Wetter.
 > 좋습니다. 다만 공문에 "통상적인 문의"라고 적어 주시길 부탁드립니다. 안 그러면 프라하에서는 날씨보다 제 얘기가 더 빨리 돌아요.
@@ -373,8 +373,8 @@
 **HANNA:** Das passt ja zur Garderobenmarke. Um zwölf Uhr zweiunddreißig hat er das Telefon abgeholt.
 > 보관표와 맞아떨어지네. 12시 32분에 휴대폰을 찾았으니까.
 
-**YUSUF:** Und dann hat er die Datei geöffnet?
-> 그러고 나서 파일을 열었다는 거지?
+**YUSUF:** Genau. Und dann hat er die Datei geöffnet.
+> 맞아. 그러고 나서 파일을 열었지.
 
 **HANNA:** Neunzehn Minuten später, ja. Das ist ein menschlicher Abstand, kein inszenierter.
 > 응, 십구 분 뒤에. 연출한 간격이 아니라 사람다운 간격이야.
@@ -406,7 +406,7 @@
 > 나는 마법이 아니라 타임스탬프를 믿어. 이걸로 그의 알리바이를 입증할 수 있어.
 
 **YUSUF:** Soll ich das an Judith schicken?
-> 이걸 주디트에게 보낼까?
+> 이걸 유디트에게 보낼까?
 
 **HANNA:** Ja, bitte als verschlüsselte Zusammenfassung, mit den Rohdaten im Anhang.
 > 응, 요약본으로 암호화해서 부탁해, 원본 데이터는 첨부하고.
@@ -420,8 +420,8 @@
 **YUSUF:** Keine Zugriffe zwischen Montag einundzwanzig Uhr siebenundvierzig und Mittwoch zwölf Uhr einundfünfzig. Nicht mal ein Bildschirmaufwecken.
 > 월요일 21시 47분부터 수요일 12시 51분까지 접속이 전혀 없어. 화면이 켜진 흔적조차 없고.
 
-**HANNA:** Dann ist es nicht nur ein Alibi, es ist ein Dauer-Alibi. Er hätte schon ein sehr ausgeruhter Geist sein müssen.
-> 그럼 단순한 알리바이가 아니라 상시 알리바이네. 아주 느긋한 유령이어야만 가능했겠어.
+**HANNA:** Dann ist es nicht nur ein Alibi, es ist ein Dauer-Alibi. Er hätte schon ein Geist sein müssen.
+> 그럼 단순한 알리바이가 아니라 상시 알리바이네. 유령이 아니고서야 불가능하지.
 
 **YUSUF:** Moment, da ist noch etwas. Ich habe die Reihenfolge der Zustellungen geprüft.
 > 잠깐, 하나 더 있어. 배포 순서도 확인했거든.
@@ -429,8 +429,8 @@
 **HANNA:** Und?
 > 그래서?
 
-**YUSUF:** Die sieben Fassungen wurden in einer Minute verschickt, aber nicht in alphabetischer Reihenfolge. Wer sie also kennen will, muss die Verteilerliste gesehen haben.
-> 일곱 판본은 일 분 안에 발송됐는데 알파벳 순서가 아니었어. 그걸 알려면 배포 목록을 본 사람이어야 해.
+**YUSUF:** Die sieben Fassungen wurden in einer Minute verschickt, aber nicht in alphabetischer Reihenfolge. Wer diese Reihenfolge kennt, muss die Verteilerliste gesehen haben.
+> 일곱 판본은 일 분 안에 발송됐는데 알파벳 순서가 아니었어. 그 순서를 아는 사람은 배포 목록을 본 사람이어야 해.
 
 **HANNA:** Dann halten wir fest: Der Täter kennt nicht nur die Zahlen, er kennt auch die Zuordnung.
 > 그럼 그렇게 적어 두자. 범인은 숫자만이 아니라 배정도 알고 있어.
@@ -551,16 +551,16 @@
 **RENATE:** Ich wusste, dass irgendwann jemand die Papiere findet. Ich habe gehofft, dass du es nicht bist.
 > 언젠가 누군가 그 서류를 찾아내리라는 건 알았어. 그게 너만은 아니길 바랐지.
 
-**HANNA:** Ich lese keine Akte, die dich betrifft, das ist ja die Bedingung.
-> 엄마와 관련된 서류는 읽지 않아요, 그게 조건이에요.
+**HANNA:** Ich habe die Akte nach dem Namen nicht weitergelesen, das ist ja die Bedingung.
+> 이름을 본 뒤로는 서류를 더 읽지 않았어요, 그게 조건이니까요.
 
 **RENATE:** Welche Bedingung?
 > 무슨 조건?
 
-**HANNA:** Ich will doch nur wissen, ob ich es von dir höre oder von einem Fremden.
-> 엄마한테 직접 듣는지 낯선 사람한테 듣는지만 알고 싶어요.
+**HANNA:** Dass ich die Akte über dich nicht anfasse. Ich will doch nur wissen, ob ich es von dir höre oder von einem Fremden.
+> 엄마에 관한 서류에는 손대지 않는다는 조건이요. 저는 그냥 엄마한테 직접 듣는지 낯선 사람한테 듣는지 알고 싶어요.
 
-**RENATE:** Ich habe es getan, um dich zu schützen. Mehr sage ich heute eben nicht, nicht in einem Wartezimmer zwischen einem Aquarium und einer Grippeimpfung.
+**RENATE:** Ich habe es getan, um dich zu schützen. Mehr sage ich heute nicht, nicht in einem Wartezimmer zwischen einem Aquarium und einer Grippeimpfung.
 > 너를 지키려고 한 일이었다. 오늘은 그 이상 말 안 하겠다, 수족관과 독감 예방접종 안내문 사이에 있는 대기실에서는 안 돼.
 
 **HANNA:** Mich schützen, wovor, Mama? Vor dem Staat, der damals existiert hat, oder vor etwas, das heute noch lebt?
@@ -573,7 +573,7 @@
 > 알겠어요, 엄마. 재촉하지 않을게요. 하지만 언젠가는 이야기해요, 그땐 수족관 없이요.
 
 **RENATE:** Versprochen. Und jetzt hol mir doch den Tee, bevor sie mich aufrufen.
-> 약속하마. 그럼 호명되기 전에 차를 가져다 주렴.
+> 약속하마. 그럼 호명되기 전에 차를 가져다주렴.
 
 **HANNA:** Klar. Du wolltest ihn doch nicht.
 > 그럼요. 아까는 필요 없다고 하셨잖아요.
@@ -583,11 +583,11 @@
 
 ## Szene 7 — Apotheke am Pankower Markt · 금요일 아침 늦게
 
-**HANNA:** Hier ist die Apotheke, Mama. Rezept bitte, und setz dich schon mal auf die Bank.
-> 엄마, 여기가 약국이에요. 처방전 주시고 벤치에 먼저 앉으세요.
+**HANNA:** Hier ist die Apotheke, Mama. Das Rezept ist elektronisch, du brauchst nur die Karte. Setz dich schon mal auf die Bank.
+> 엄마, 여기가 약국이에요. 처방전은 전자식이라 카드만 있으면 돼요. 벤치에 먼저 앉으세요.
 
-**RENATE:** Hier. Es ist für eine Salbe und Tabletten gegen die Entzündung.
-> 여기. 소염 연고와 알약 처방전이야.
+**RENATE:** Gut. Es ist für eine Salbe und Tabletten gegen die Entzündung.
+> 그래. 소염 연고와 알약이야.
 
 **HANNA:** Und der Folgetermin nächste Woche?
 > 그리고 다음 주 후속 예약은요?
@@ -613,7 +613,7 @@
 **RENATE:** Zehn Euro? Das geht ja.
 > 십 유로요? 그 정도면 괜찮네요.
 
-**APOTHEKERIN:** Und die Tabletten nehmen Sie also zweimal täglich zu den Mahlzeiten, und bitte nicht auf nüchternen Magen.
+**APOTHEKERIN:** Und die Tabletten nehmen Sie zweimal täglich zu den Mahlzeiten, und bitte nicht auf nüchternen Magen.
 > 알약은 하루 두 번 식사와 함께 드시고, 빈속에는 드시지 마세요.
 
 **RENATE:** Wie war das? Zweimal täglich, zu den Mahlzeiten. Hanna, schreib das mal bitte auf, mein Kopf ist heute nicht der beste.
@@ -631,7 +631,7 @@
 > 고맙습니다. 얘야, 오늘 아침엔 하려던 것보다 많이 말했구나.
 
 **HANNA:** Das war doch gut so, Mama.
-> 그래서 좋았어요, 엄마.
+> 그게 잘된 거예요, 엄마.
 
 **RENATE:** Aber ich bin froh, dass du es von mir gehört hast und nicht von einem Aktenordner.
 > 하지만 네가 서류철이 아니라 나한테서 들어서 다행이다.
@@ -654,7 +654,7 @@
 > 정확히 뭐라고 되어 있습니까?
 
 **JUDITH:** Das Memo wurde um 8.15 Uhr gespeichert, die Lesebestätigung kommt erst um 12.51 Uhr. Sein Alibi ist durch Sitzungsprotokoll und Garderobenmarke belegt.
-> 메모는 8시 15분에 저장됐고, 브르바 씨의 열람 확인은 12시 51분에야 뜹니다. 그의 알리바이는 변론조서와 보관표로 입증됩니다.
+> 메모는 8시 15분에 저장됐고, 브르바 씨의 열람 확인은 12시 51분에야 뜹니다. 그의 알리바이는 공판 조서와 보관표로 입증됩니다.
 
 
 **PAUL:** Ich habe heute früh beim Gericht angerufen. Die Geschäftsstelle bestätigt: Saal 214, Beginn sieben Uhr fünfzig. Der Verdacht fällt in sich zusammen.
@@ -676,8 +676,8 @@
 **JUDITH:** Das war nicht abgesprochen. Wir hatten doch vereinbart, dass Sie die Akte Ihrer Mutter nicht anfassen.
 > 합의된 일이 아니었습니다. 어머님 서류에는 손대지 않기로 했었죠.
 
-**HANNA:** Ich habe keine Akte angefasst und keine Information aus der Akte weitergegeben. Es war ein privates Gespräch zwischen Mutter und Tochter.
-> 서류에는 손대지 않았고 서류의 정보도 전달하지 않았습니다. 모녀 사이의 사적인 대화였어요.
+**HANNA:** Ich habe keine Akte angefasst, nur die Nummer und den Namen genannt, die ich schon kannte. Es war ein privates Gespräch zwischen Mutter und Tochter.
+> 서류에는 손대지 않았고, 이미 알고 있던 번호와 이름만 말했습니다. 모녀 사이의 사적인 대화였어요.
 
 **JUDITH:** Und warum wollen Sie es dann dokumentiert haben?
 > 그런데 왜 기록해 두고 싶으신 겁니까?
@@ -746,8 +746,8 @@
 > 그런데도 누군가 널 의심받는 기분이 들게 만들었어. 그게 누구든 배포 목록을 알고 있었던 거야.
 
 
-**TOMAS:** Genau das wollte ich dir sagen. Ich bin Anwalt, ich lese Verträge, und dieses war sehr sorgfältig geschrieben.
-> 내가 바로 그 말을 하려던 참이야. 나는 변호사라 계약서를 읽는데, 이건 아주 꼼꼼하게 쓰였더군.
+**TOMAS:** Genau das wollte ich dir sagen. Ich bin Anwalt, ich lese Verträge, und diese Geschichte war sehr sorgfältig geschrieben.
+> 내가 바로 그 말을 하려던 참이야. 나는 변호사라 계약서를 읽는데, 이 이야기는 아주 꼼꼼하게 쓰였더군.
 
 **HANNA:** Wie meinst du das?
 > 무슨 뜻이야?
@@ -803,7 +803,7 @@
 > 그렇지. 그래서, 어머님은?
 
 **HANNA:** Sie sagt, sie habe es getan, um mich zu schützen. Ich habe sie nicht bedrängt und es Judith gemeldet.
-> 저를 지키려고 한 일이라고만 했어요. 더는 몰아붙이지 않았고, 주디트에게 보고했어요.
+> 저를 지키려고 한 일이라고만 했어요. 더는 몰아붙이지 않았고, 유디트에게 보고했어요.
 
 
 **KONRAD:** Das war richtig, und es war auch mutig.
@@ -828,13 +828,13 @@
 > 그럼 그 종이가 드디어 소리를 얻은 거구나. 다시 조용히 만드는 첫걸음이지.
 
 **HANNA:** Judith will bis heute Abend eine Liste: Wer kannte die Zuordnung der Fassungen? Den Kreis der Mitwisser habe ich schon aus dem Kopf aufgestellt.
-> 주디트가 오늘 저녁까지 목록을 원해요. 판본 배정을 알던 사람이 누구인지요. 정보를 아는 사람들의 범위는 이미 머릿속으로 정리해 봤어요.
+> 유디트가 오늘 저녁까지 목록을 원해요. 판본 배정을 알던 사람이 누구인지요. 정보를 아는 사람들의 범위는 이미 머릿속으로 정리해 봤어요.
 
 **KONRAD:** Und?
 > 그래서?
 
 **HANNA:** Es sind Yusuf, Sven, ich, du, Judith und Paul. Alle, die die Verteilerliste kannten.
-> 유수프, 스벤, 저, 당신, 주디트, 파울이에요. 배포 목록을 알던 사람 전부요.
+> 유수프, 스벤, 저, 당신, 유디트, 파울이에요. 배포 목록을 알던 사람 전부요.
 
 **KONRAD:** Sechs Personen, und alle waren im Raum, als wir die Fassungen besprochen haben.
 > 여섯 명이고, 판본을 논의할 때 그 방에 있던 사람 전부로군.
@@ -860,7 +860,7 @@
 **HANNA:** Aber bevor ich gehe: Hast du eine Ahnung, wer von diesen sechs es sein könnte?
 > 그런데 가기 전에, 이 여섯 중 누구일지 짐작 가는 게 있으세요?
 
-**KONRAD:** Keine, und das beunruhigt mich eben mehr, als wenn ich eine hätte. Wer so sorgfältig arbeitet, kennt unsere Gewohnheiten besser als wir selbst.
+**KONRAD:** Keine, und das beunruhigt mich mehr, als wenn ich eine hätte. Wer so sorgfältig arbeitet, kennt unsere Gewohnheiten besser als wir selbst.
 > 없어, 그래서 오히려 더 불안해. 이렇게 꼼꼼하게 일하는 사람이라면 우리 습관을 우리보다 잘 알 거야.
 
 **HANNA:** Dann fange ich eben bei den Fakten an und nicht bei den Gesichtern.
@@ -881,8 +881,8 @@
 **KONRAD:** So fängt Mut oft an, im Haushalt. Und jetzt geh doch nach Hause.
 > 용기는 흔히 살림에서 시작하지. 이제 집에 가라.
 
-**HANNA:** Mache ich am Montag gleich früh. Gute Nacht, Konrad.
-> 월요일 아침에 바로 하겠어요. 안녕히 주무세요, 콘라트.
+**HANNA:** Mach ich. Und am Montag rufe ich gleich früh Bernd an. Gute Nacht, Konrad.
+> 그럴게요. 그리고 월요일 아침 일찍 베른트에게 연락할게요. 안녕히 주무세요, 콘라트.
 
 **KONRAD:** Gute Nacht, Hanna. Und iss bitte mal etwas Anständiges, bevor du schläfst.
 > 잘 자라, 한나. 자기 전에 제대로 된 걸 먹어.
@@ -923,12 +923,12 @@
    > 이 면담은 자발적으로 진행됩니다.
 6. Ich bitte nur darum, dass im Anschreiben «Routineanfrage» steht.
    > 공문에 "통상적인 문의"라고 적어 주시길 부탁드립니다.
-7. Wer sie also kennen will, muss die Verteilerliste gesehen haben.
-   > 그걸 알려면 배포 목록을 본 사람이어야 해.
+7. Wer diese Reihenfolge kennt, muss die Verteilerliste gesehen haben.
+   > 그 순서를 아는 사람은 배포 목록을 본 사람이어야 해.
 8. Nein, aber ich habe ihn mir verschrieben.
    > 아뇨, 하지만 제가 저한테 처방했어요.
 9. Deshalb soll Judith einen Vermerk anfertigen.
-   > 그래서 주디트가 기록을 작성하게 했어.
+   > 그래서 유디트가 기록을 작성하게 했어.
 10. Der Verdacht gegen Herrn Vrba ist ausgeräumt.
    > 브르바 씨에 대한 혐의는 해소되었습니다.
 11. Ich möchte den Kreis der Mitwisser bis heute Abend schriftlich haben.
@@ -942,7 +942,7 @@
 | Haben Sie Ihre Versichertenkarte dabei? | Natürlich, hier bitte. | Ja, einen Moment, sie liegt in meiner Tasche. | 건강보험 카드 가져오셨나요? / 물론이죠, 여기요. — 네, 잠시만요, 가방에 있어요. |
 | Herr Vrba, wann haben Sie Ihr Telefon am Mittwoch abgeholt? | Kurz nach halb eins. | Um zwölf Uhr zweiunddreißig. | 수요일에 휴대폰은 언제 찾았습니까? / 열두 시 반 조금 넘어서요. — 열두 시 삼십이 분에요. |
 | Dauert es lange? | Etwa vierzig Minuten Wartezeit. | Heute ist viel los, rechnen Sie mit vierzig Minuten. | 오래 걸리나요? / 대기는 사십 분쯤입니다. — 오늘 환자가 많아서 사십 분은 보셔야 해요. |
-| Gibt es dafür denn Belege außer Ihrem Wort? | Mehrere. Das Gericht führt ein Sitzungsprotokoll. | Ja, die Garderobenmarke habe ich noch in der Jackentasche. | 말씀 외에 증거가 있습니까? / 여럿 있습니다. 법원에 변론조서가 있어요. — 네, 보관표가 아직 재킷 주머니에 있습니다. |
+| Gibt es dafür denn Belege außer Ihrem Wort? | Mehrere. Das Gericht führt ein Sitzungsprotokoll. | Ja, die Garderobenmarke habe ich noch in der Jackentasche. | 말씀 외에 증거가 있습니까? / 여럿 있습니다. 법원에 공판 조서가 있어요. — 네, 보관표가 아직 재킷 주머니에 있습니다. |
 | Und wann haben Sie sie zum ersten Mal geöffnet? | Erst am Mittwoch, nach der Verhandlung. | Am Mittwoch um zwölf Uhr einundfünfzig. | 처음 연 건 언제입니까? / 수요일, 재판이 끝난 뒤였습니다. — 수요일 12시 51분에요. |
 | Und deine Mutter? | Sie hat gesagt, sie habe es getan, um mich zu schützen. | Mehr hat sie nicht gesagt. | 그래서, 어머님은? / 저를 지키려고 한 일이라고 했어요. — 그 이상은 말씀 안 하셨어요. |
 

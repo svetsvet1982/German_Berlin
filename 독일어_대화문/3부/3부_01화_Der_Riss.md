@@ -24,8 +24,8 @@
 **KONRAD:** Sven ist seit Mittwoch nicht mehr Teil dieser Gruppe. Wir müssen klären, was das für uns alle bedeutet.
 > 스벤은 수요일부터 이 그룹의 일원이 아닙니다. 그것이 우리 모두에게 무엇을 뜻하는지 분명히 해야 합니다.
 
-**HANNA:** Dann sagen Sie bitte auch gleich, wie viele wir noch sind. Auf dem Papier sehe ich sechs Namen. Wer hat diese Liste zusammengestellt?
-> 그렇다면 지금 우리가 몇 명인지도 바로 말씀해 주십시오. 서류상으로는 이름이 여섯 개 보입니다. 이 명단은 누가 작성했습니까?
+**HANNA:** Dann sag uns bitte auch gleich, wie viele wir noch sind. Auf dem Papier sehe ich sechs Namen. Wer hat diese Liste zusammengestellt?
+> 그렇다면 지금 우리가 몇 명인지도 바로 말해 주세요. 서류상으로는 이름이 여섯 개 보이는데요. 이 명단은 누가 작성했나요?
 
 **KONRAD:** Das war ich, mit dem Präsidialbüro.
 > 제가 했고, 청장실과 조율했습니다.
@@ -37,7 +37,7 @@
 > 오늘부터 우리는 여섯 명으로 이루어진 TF입니다. 모든 구성원이 개별적으로 다시 검증받고, 저도 포함됩니다.
 
 **YUSUF:** Du auch, Konrad? Dann fühle ich mich gleich besser. Wenn sogar der Chef zum Verhör muss, bin ich ja nicht so verdächtig.
-> 콘라트, 당신도요? 그럼 마음이 좀 놓이네요. 상관까지 심문받아야 한다면 제가 그렇게까지 수상한 건 아니겠죠.
+> 콘라트도요? 그럼 마음이 좀 놓이네요. 상관까지 심문받아야 한다면 제가 그렇게까지 수상한 건 아니겠죠.
 
 **KONRAD:** Es ist doch kein Verhör, Yusuf. Es ist eine Sicherheitsüberprüfung.
 > 심문이 아니야, 유수프. 보안 신원 검증이지.
@@ -57,8 +57,8 @@
 **KONRAD:** Dann nehmen wir das zu Protokoll und sprechen später darüber.
 > 그러면 조서에 기록하고 나중에 이야기합니다.
 
-**YUSUF:** Folgen? Na toll.
-> 결과요? 참 좋네요.
+**YUSUF:** Später? Na toll.
+> 나중에요? 참 좋네요.
 
 **KONRAD:** Niemand wird gezwungen. Aber eine verweigerte Auskunft hat natürlich Folgen für den Zugang zu Verschlusssachen.
 > 아무도 강요받지 않습니다. 다만 답변을 거부하면 비밀 문서 접근에는 당연히 영향이 있습니다.
@@ -81,14 +81,14 @@
 **KONRAD:** Es gilt das Vier-Augen-Prinzip. Und niemand befragt jemanden, mit dem er eng befreundet ist. Das schützt euch genauso wie das Verfahren.
 > 4인 원칙이 적용돼. 그리고 사적으로 가까운 사람을 면담하는 일은 없어. 그건 절차뿐 아니라 너희 자신도 보호해 줘.
 
-**YUSUF:** Schade, ich hätte doch Hanna genommen.
+**YUSUF:** Schade, ich hätte Hanna genommen.
 > 아쉽네, 한나가 딱이었는데.
 
 **HANNA:** Das heißt, Yusuf befragt mich nicht, und ich ihn auch nicht.
 > 그러니까 유수프는 저를 면담하지 않고, 저도 그를 면담하지 않는다는 거군요.
 
-**KONRAD:** Genau, so ist es.
-> 맞아, 그렇지.
+**KONRAD:** Genau, so ist es. Als zweite Person darf man höchstens fürs Protokoll nachfragen.
+> 맞아, 그렇지. 두 번째 인원은 기껏해야 조서 때문에 되묻는 정도만 할 수 있어.
 
 **HANNA:** Verstanden. Das ist eigentlich vernünftig, auch wenn es sich seltsam anfühlt.
 > 이해했습니다. 합리적이지만 어쩐지 이상하게 느껴지네요.
@@ -108,11 +108,11 @@
 **KONRAD:** Der Zeitplan hängt am Flipchart: Gespräche heute und morgen, Auswertung am Mittwoch.
 > 일정은 플립차트에 붙어 있어. 면담은 오늘과 내일, 평가는 수요일이야.
 
-**YUSUF:** Na endlich!
-> 드디어!
-
 **KONRAD:** Danach wollen wir endlich wieder arbeiten.
 > 그다음엔 드디어 다시 일을 하고 싶네.
+
+**YUSUF:** Na endlich!
+> 드디어!
 
 ## Szene 2 — Teeküche · 같은 층 복도의 작은 주방, 10분 뒤
 
@@ -134,11 +134,11 @@
 **HANNA:** Ich weiß, dass er teuer ist. Aber sonst kommt mir halt alles wieder zu nah.
 > 비싼 거 알아. 하지만 안 그러면 모든 게 다시 너무 가까이 와.
 
-**YUSUF:** Dann leih dir doch was von mir. Ich habe Nähe für uns beide.
-> 그럼 내 걸 좀 빌려 가. 나한테는 우리 둘이 쓸 만큼의 친밀감이 있으니까.
+**YUSUF:** Dann leih dir doch was von mir, auf Raten. Ich habe Nähe für uns beide.
+> 그럼 내 걸 좀 빌려 가, 할부로. 나한테는 우리 둘이 쓸 만큼의 친밀감이 있으니까.
 
-**HANNA:** Kleine Raten? Na gut.
-> 소액 분할이라? 좋아.
+**HANNA:** Auf Raten? Na gut.
+> 할부라고? 좋아.
 
 **YUSUF:** Ich gebe sie dir gern in kleinen Raten. Und wenn du über Sven reden willst, sag es einfach.
 > 작게 나눠서 기꺼이 줄게. 스벤 얘기를 하고 싶으면 그냥 말해.
@@ -165,7 +165,7 @@
 > 나머지 절반은 널 믿으면 안 된다고 해. 네가 그 사람이라면 똑같이 말했을 테니까.
 
 **YUSUF:** Wunderbar, das ist die richtige Einstellung! Ich habe übrigens heute früh meine Kaffeemaschine misstrauisch angeschaut.
-> 훌륭해, 딱 맞는 태도야! 참고로 나도 오늘 아침 집에서 커피머신을 의심스럽게 쳐다봤어.
+> 훌륭해, 딱 맞는 태도야! 참고로 오늘 아침에 내 커피머신을 의심스럽게 쳐다봤어.
 
 **HANNA:** Und? Hat sie etwas gestanden?
 > 그래서? 뭐 자백했어?
@@ -241,13 +241,13 @@
 **KONRAD:** Das ist eine ehrliche Antwort. Ich notiere sie so. Nächster Punkt: Ihre finanziellen Verhältnisse. Schulden, größere Zuwendungen, Auslandskonten?
 > 솔직한 답변이군요. 그대로 적겠습니다. 다음은 재정 상태입니다. 부채, 큰 금액의 증여, 해외 계좌가 있습니까?
 
-**HANNA:** Ich habe eben noch einen Kredit für die Küche. In anderthalb Jahren ist er abbezahlt.
+**HANNA:** Ich habe noch einen Kredit für die Küche. In anderthalb Jahren ist er abbezahlt.
 > 주방 때문에 받은 대출이 아직 있습니다. 1년 반 뒤에 다 갚습니다.
 
 **KONRAD:** Und Konten im Ausland?
 > 해외 계좌는요?
 
-**HANNA:** Konten im Ausland gibt es nicht. Zuwendungen bekomme ich höchstens Blumen zum Geburtstag.
+**HANNA:** Konten im Ausland gibt es nicht. Als Zuwendung bekomme ich höchstens Blumen zum Geburtstag.
 > 해외 계좌는 없습니다. 증여라고 해 봐야 생일에 받은 꽃 정도입니다.
 
 **KONRAD:** Dann zu den Dingen, die man gern überspringt.
@@ -274,7 +274,7 @@
 **HANNA:** Wenn das für die Überprüfung ein Problem ist, notieren Sie es eben.
 > 그게 검증에 문제가 된다면 기록해 주십시오.
 
-**KONRAD:** Na ja, ich notiere stattdessen ein gesundes Misstrauen. Das ist in unserem Beruf kein Mangel, solange es das Arbeiten nicht ersetzt.
+**KONRAD:** Dann notiere ich stattdessen ein gesundes Misstrauen. Das ist in unserem Beruf kein Mangel, solange es das Arbeiten nicht ersetzt.
 > 대신 건강한 불신이라고 적겠습니다. 일을 대신하지만 않는다면 우리 직업에서 결함이 아닙니다.
 
 **KONRAD:** Frau Dr. Voss, bitte schreiben Sie: Befragung abgeschlossen, keine Auffälligkeiten, Interessenkonflikt verneint.
@@ -309,7 +309,7 @@
 **YUSUF:** Ja, das stimmt.
 > 네, 맞습니다.
 
-**KONRAD:** Hat Sie in den letzten Wochen jemand gebeten, Zugriffsrechte zu erweitern oder Protokolle nicht aufzuheben?
+**KONRAD:** Hat Sie in den letzten Wochen jemand gebeten, Zugriffsrechte zu erweitern oder Protokolle nicht aufzubewahren?
 > 최근 몇 주 사이 누가 접근 권한을 넓혀 달라거나 로그를 보관하지 말아 달라고 요청한 적이 있습니까?
 
 **YUSUF:** Ja, einmal. Sven wollte Schreibrechte auf dem gemeinsamen Laufwerk.
@@ -378,7 +378,7 @@
 **YUSUF:** Danke, Herr Weiß.
 > 감사합니다, 바이스 부장님.
 
-**KONRAD:** Nur ein praktischer Punkt: Wir schränken Ihre Berechtigungen halt für zwei Wochen ein, rein vorsorglich.
+**KONRAD:** Nur ein praktischer Punkt: Wir schränken Ihre Berechtigungen für zwei Wochen ein, rein vorsorglich.
 > 실무적인 사항 하나만요. 2주 동안 당신의 권한을 제한합니다, 순전히 예방 차원입니다.
 
 **YUSUF:** Völlig in Ordnung, das finde ich sogar gut. Dann sagt hinterher niemand, man hätte mich bevorzugt.
@@ -428,8 +428,8 @@
 **RENATE:** Das wäre sehr nett. Hanna, du kommst doch am Sonntag zum Kaffee?
 > 그러면 정말 고맙겠어요. 한나, 너 일요일에 커피 마시러 오지?
 
-**HANNA:** Meine Arbeit, Mama?
-> 내 일 얘기를, 엄마?
+**HANNA:** Muss ich dann wieder von meiner Arbeit erzählen, Mama?
+> 그럼 또 내 일 얘기를 해야 해, 엄마?
 
 **RENATE:** Du könntest ihnen mal etwas von deiner Arbeit erzählen. Auch wenn du nichts erzählen darfst.
 > 네 일 얘기를 이모 부부에게 좀 해 줘도 좋겠어. 말하면 안 되는 거지만.
@@ -437,8 +437,8 @@
 **HANNA:** Ich komme gern, aber erst gegen vier. Vormittags muss ich noch arbeiten. Ich sage einfach, dass ich Akten sortiere. Das stimmt ja sogar.
 > 기꺼이 갈게, 하지만 네 시쯤이 될 것 같아. 오전엔 일이 남아서. 그냥 서류 정리한다고 말할게. 사실이기도 하니까.
 
-**RENATE:** Vier Uhr ist doch in Ordnung. Dann kann ich vorher noch zum Markt und den Käse holen.
-> 네 시면 좋아. 그럼 그전에 시장에서 치즈를 사 올 수 있겠네.
+**RENATE:** Vier Uhr ist doch in Ordnung. Heute gehe ich ohnehin noch zum Markt und hole den Käse.
+> 네 시면 좋아. 오늘 어차피 시장에서 치즈를 사 올 거야.
 
 **RENATE:** Übrigens hat mir der Gasversorger geschrieben. Der Abschlag steigt ab Januar.
 > 그런데 가스 공급사에서 편지가 왔더라. 1월부터 월 선납금이 오른대.
@@ -477,13 +477,13 @@
 > 그러자, 얘야.
 
 **HANNA:** Dann reden wir noch mal fünf Minuten, bevor du zum Markt gehst.
-> 네가 시장 가기 전에 5분만 더 얘기하자.
+> 엄마가 시장 가기 전에 5분만 더 얘기하자.
 
 **RENATE:** Na klar, das lässt sich einrichten. Du erzählst mir, was dich beschäftigt, auch ohne Einzelheiten. Und ich erzähle dir von den Nachbarn.
 > 그건 가능하지. 세세한 건 말 안 해도 네가 뭐에 신경 쓰는지는 말해 주렴. 나는 이웃들 이야기를 해 줄게.
 
-**HANNA:** Abgemacht, Mama. Dann bis Sonntag um vier. Ich bringe die Gasrechnung mit, falls du sie mir vorher einscannst.
-> 좋아, 엄마. 그럼 일요일 네 시에 봐. 가스 청구서는 미리 스캔해 주면 가져갈게.
+**HANNA:** Abgemacht, Mama. Dann bis Sonntag um vier. Leg die Gasrechnung schon mal bereit.
+> 좋아, 엄마. 그럼 일요일 네 시에 봐. 가스 청구서 미리 챙겨 놔 줘.
 
 ## Szene 6 — Büro in Berlin-Mitte · 월요일 아침, 파울과의 전화
 
@@ -496,7 +496,7 @@
 **HANNA:** Wie meinst du das?
 > 무슨 말이야?
 
-**PAUL:** Wir haben die Team-Notebooks aus dem Tresorraum geholt und die Zugriffsprotokolle ausgewertet. Dabei ist etwas aufgetaucht, das mir halt nicht gefällt.
+**PAUL:** Wir haben die Team-Notebooks aus dem Tresorraum geholt und die Zugriffsprotokolle ausgewertet. Dabei ist etwas aufgetaucht, das mir nicht gefällt.
 > 금고실에서 팀 노트북을 꺼내 접근 기록을 분석했어. 그런데 마음에 안 드는 게 나왔어.
 
 **HANNA:** Was genau? Ich will nicht raten. Ist das eine Frage der Technik oder der Menschen?
@@ -529,8 +529,8 @@
 **PAUL:** Genau diese zwei Möglichkeiten sehe ich auch.
 > 나도 정확히 그 두 가지를 봐.
 
-**HANNA:** Gut, schick sie mir.
-> 좋아, 보내 줘.
+**HANNA:** Gut, schick mir alles.
+> 좋아, 전부 보내 줘.
 
 **PAUL:** Ich schicke dir die Rohdaten per gesicherter Verbindung. Sortieren soll lieber Yusuf.
 > 원본 데이터는 보안 연결로 보낼게. 정리는 유수프가 하는 게 낫겠어.
@@ -541,7 +541,7 @@
 **PAUL:** Seht sie euch mal zusammen an, bevor irgendwer eine Theorie aufstellt.
 > 누가 이론을 세우기 전에 둘이 같이 봐 줘.
 
-**HANNA:** Einverstanden. Und wenn es sich bestätigt, wer soll es erfahren? Ich möchte eben nicht, dass das wieder in der falschen Runde besprochen wird.
+**HANNA:** Einverstanden. Und wenn es sich bestätigt, wer soll es erfahren? Ich möchte nicht, dass das wieder in der falschen Runde besprochen wird.
 > 동의해. 그리고 확인되면 누가 알아야 해? 또 엉뚱한 자리에서 논의되는 건 싫어.
 
 **PAUL:** Erst Konrad, dann ich, dann gemeinsam.
@@ -571,8 +571,8 @@
 **PAUL:** Na klar, gern geschehen.
 > 그럼, 천만에.
 
-**HANNA:** Du rufst an, statt eine Mail zu schicken. Nach der Sache mit Sven dachte ich, niemand redet mehr mit mir.
-> 메일 대신 전화해 줬잖아. 스벤 일 이후로 아무도 나와 말하지 않을 줄 알았어.
+**HANNA:** Danke, dass du dir Zeit für ein Gespräch nimmst, statt nur eine Mail zu schicken. Nach der Sache mit Sven dachte ich, niemand redet mehr mit mir.
+> 메일만 보내지 않고 이렇게 통화해 줘서 고마워. 스벤 일 이후로 아무도 나와 말하지 않을 줄 알았어.
 
 ## Szene 7 — Analyseraum · 분석실, 같은 날 오전
 
@@ -618,7 +618,7 @@
 **HANNA:** Ach, Yusuf.
 > 아, 유수프.
 
-**YUSUF:** Das ist peinlich. Ich sage es eben nur, damit du es nicht zuerst herausfindest.
+**YUSUF:** Das ist peinlich. Ich sage es nur, damit du es nicht zuerst herausfindest.
 > 창피하지. 네가 먼저 알아내기 전에 내가 말하는 거야.
 
 **HANNA:** Das war ein Versäumnis, aber kein Verbrechen. Wichtiger ist doch, was mit den Dateien passiert ist. Wurde etwas kopiert, gedruckt, versendet?
@@ -687,7 +687,7 @@
 > 아니면 우리가 이 일에 관심이 있는지 알고 싶었을 수도 있어요. 이게 우연인지 더 큰 이야기의 시작인지 모르겠어요.
 
 **KONRAD:** Das wird unser nächstes Ziel.
-> 이게 우리의 다음 목표다.
+> 이게 우리 다음 목표야.
 
 **HANNA:** Ein Ziel? Welches denn?
 > 목표요? 어떤 거요?
@@ -714,12 +714,12 @@
 > 바로 그게 옳은 태도야. 나는 파울에게 계속 알려 주고, 너는 나에게 알려 줘. 뭔가 수상하면 밤이라도 전화해.
 
 **HANNA:** Mache ich. Eine Frage noch: Müssen wir die Unterlagen offiziell als Verschlusssache einstufen? Sonst hat Judith später Probleme mit der Beweiskette.
-> 그럴게요. 질문 하나 더요. 문서를 공식적으로 비밀 문서로 분류해야 할까요? 안 그러면 주디트가 나중에 증거 연속성에 문제를 겪을 거예요.
+> 그럴게요. 질문 하나 더요. 문서를 공식적으로 비밀 문서로 분류해야 할까요? 안 그러면 유디트가 나중에 증거 연속성에 문제를 겪을 거예요.
 
 **KONRAD:** Gute Idee. Ich lasse sie als VS-Vertraulich einstufen und bitte Judith, den rechtlichen Rahmen zu prüfen.
-> 좋은 생각이야. 'VS-대외비'로 분류하게 하고 주디트에게 법적 틀을 검토해 달라고 하지.
+> 좋은 생각이야. 'VS-대외비'로 분류하게 하고 유디트에게 법적 틀을 검토해 달라고 하지.
 
-**HANNA:** Das ist mir wichtig, ja.
+**HANNA:** Das ist mir wichtig.
 > 그건 저에게 중요해요.
 
 **KONRAD:** Was wir heute entdecken, soll später vor jedem Gericht Bestand haben.
@@ -735,7 +735,7 @@
 > 알겠어요, 먹을게요.
 
 **KONRAD:** Nimm die Spur mit, aber bitte nicht allein, ja? Stimm dich mit Yusuf ab. Ich rufe Judith an, damit sie früh dabei ist.
-> 단서는 가져가되 혼자는 안 돼. 유수프와 조율해. 주디트도 일찍 합류하도록 내가 전화할게.
+> 단서는 가져가되 혼자는 안 돼. 유수프와 조율해. 유디트도 일찍 합류하도록 내가 전화할게.
 
 **HANNA:** In Ordnung, Konrad. Ich gebe Bescheid, sobald wir wissen, wem die Adresse gehört.
 > 알겠어요, 콘라트. 주소가 누구 것인지 알게 되는 대로 알릴게요.
@@ -769,11 +769,11 @@
 **YUSUF:** Wer will schon etwas gegen Klimaschutz sagen? Ich habe den Namen jedenfalls noch nie gehört.
 > 기후보호에 누가 반대하겠어? 어쨌든 난 이 이름을 들어 본 적 없어.
 
-**HANNA:** Ich auch nicht, na ja. Aber das ändern wir jetzt. Schick mir bitte alles zu Gründungsjahr, Satzung und Vorstand. Und gib Konrad eine kurze Meldung.
+**HANNA:** Ich auch nicht. Aber das ändern wir jetzt. Schick mir bitte alles zu Gründungsjahr, Satzung und Vorstand. Und gib Konrad eine kurze Meldung.
 > 나도 처음이야. 하지만 이제 바꿀 거야. 설립 연도, 정관, 이사진에 대해 찾은 건 다 보내 줘. 그리고 콘라트에게 짧게 보고해.
 
-**YUSUF:** Mache ich. Und Hanna? Ob ich bei Schwerin noch lachen kann? Bei dem Namen wohl nicht mehr.
-> 그렇게 할게. 그리고 한나? 슈베린 얘기에 내가 아직 웃을 수 있냐고? 이 이름 앞에선 이제 안 될 것 같아.
+**YUSUF:** Mache ich. Aber ehrlich, bei dem Namen Klimaschutz vergeht mir das Lachen.
+> 그렇게 할게. 그런데 솔직히 '기후보호'라는 이름 앞에선 웃음이 안 나와.
 
 **HANNA:** Dann lachen wir eben später. Zuerst fahren wir hin, wenn auch nicht gleich.
 > 그럼 웃는 건 나중에 하자. 먼저 거기 가야지, 지금 당장은 아니지만.
@@ -825,7 +825,7 @@
 ### Antworten — 대답 바꿔 말하기
 | Frage (질문) | Antwort A | Antwort B | 한국어 (질문 / 대답) |
 |---|---|---|---|
-| Wer hat diese Liste zusammengestellt? | Das war ich. | Ich habe sie zusammengestellt, abgestimmt mit dem Präsidialbüro. | 이 명단은 누가 작성했습니까? / 제가 했습니다. |
+| Wer hat diese Liste zusammengestellt? | Das war ich. | Ich habe sie zusammengestellt, abgestimmt mit dem Präsidialbüro. | 이 명단은 누가 작성했나요? / 제가 했습니다. |
 | Wann war das genau? | Am neunten. | Es war am neunten. | 그게 정확히 언제였습니까? / 9일이었어요. |
 | Wer liest das Protokoll später? | Nur die Personalabteilung und ich. | Die Personalabteilung und ich, sonst niemand. | 기록은 나중에 누가 읽나요? / 인사과와 저만 읽습니다. |
 | Um wie viel denn? | Fast zwanzig Euro im Monat. | Um knapp zwanzig Euro monatlich. | 얼마나? / 한 달에 거의 20유로야. |

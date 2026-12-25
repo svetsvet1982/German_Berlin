@@ -9,7 +9,7 @@
 - 다음 화 후크: 자문료 합계가 가스관 건설 계획의 «가격 완충금» 항목과 정확히 일치한다.
 
 ## 등장인물
-- **HANNA** — Hanna Becker, BND 요원. 이날은 «TF의 연구원»으로 소개된다.
+- **HANNA** — Hanna Becker, BND 요원. 이날은 «연방정부 에너지 안보 실무 그룹의 직원»으로 소개된다.
 - **YUSUF** — Yusuf Demir, BND 데이터·사이버 분석가. 밤에 전화로 한나의 계산을 함께 확인한다.
 - **JUDITH** — Judith Maier, 연방 법무부 소속 법률가. 절차와 증거능력을 책임진다.
 - **RAHN** — Dr. Ingeborg Rahn, Stiftung Klimaschutz Nord 이사장, 60대.
@@ -66,7 +66,7 @@
 > 한 명당 편도 33유로예요.
 
 **JUDITH:** Wir haben ja beide eine BahnCard.
-> 우리 둘 다 바안카드가 있잖아요.
+> 우리 둘 다 BahnCard가 있잖아요.
 
 **BAHNMITARBEITER:** Dann sind es fünfundzwanzig Prozent weniger.
 > 그럼 25퍼센트 할인이에요.
@@ -86,7 +86,7 @@
 **HANNA:** Ist das denn nötig?
 > 꼭 필요한가요?
 
-**BAHNMITARBEITER:** Nicht verpflichtend, aber vormittags ist der Zug halt oft voll.
+**BAHNMITARBEITER:** Nicht verpflichtend, aber vormittags ist der Zug oft voll.
 > 의무는 아니지만 오전엔 열차가 자주 만석이에요.
 
 **HANNA:** Dann bitte zwei Plätze am Tisch.
@@ -173,10 +173,10 @@
 > 그건 사실이기도 하네.
 
 **JUDITH:** Eben, nicht mehr als nötig.
-> 그래서야, 필요한 만큼만.
+> 그렇지, 필요한 만큼만.
 
 **JUDITH:** Ich bin Judith Maier vom Bundesjustizministerium und bitte um die Unterlagen.
-> 난 연방 법무부의 주디트 마이어고, 서류를 요청하는 사람이야.
+> 난 연방 법무부의 유디트 마이어고, 서류를 요청하는 사람이야.
 
 **HANNA:** Dann bin ich die Fachfrau, die fragt, und du die Juristin, die dokumentiert.
 > 그럼 난 질문하는 전문가고, 넌 기록하는 법률가네.
@@ -193,7 +193,7 @@
 **HANNA:** Und was heißt sauber?
 > 깔끔하다는 게 뭔데?
 
-**JUDITH:** Mit Datum, Uhrzeit, Umfang und Unterschrift. Heimliche Fotos könnten später halt angegriffen werden.
+**JUDITH:** Mit Datum, Uhrzeit, Umfang und Unterschrift. Heimliche Fotos könnten später angegriffen werden.
 > 날짜, 시각, 분량, 서명이 있어야 해. 몰래 찍은 사진은 나중에 공격받을 수 있거든.
 
 **HANNA:** Dann fotografiere ich nichts, ich mache nur Notizen. Ich frage jedes Mal nach einer Kopie, und du schreibst das Übergabeprotokoll.
@@ -339,7 +339,7 @@
 > 그럼 누가 결정하나요?
 
 **RAHN:** Der Vorstand gemeinsam mit dem Stiftungsrat. Ich bereite als Vorsitzende die Vorlagen vor.
-> 이사회가 재단 위원회와 함께 결정합니다. 저는 의장으로서 안건을 준비하고요.
+> 이사회가 재단 위원회와 함께 결정합니다. 저는 이사장으로서 안건을 준비하고요.
 
 **HANNA:** Wer sitzt denn im Stiftungsrat?
 > 재단 위원회에는 누가 있나요?
@@ -380,7 +380,7 @@
 **HANNA:** Können Sie mir sagen, welche Unternehmen im letzten Jahr gespendet haben? Und in welcher Größenordnung?
 > 작년에 어떤 기업들이 기부했는지 알려 주실 수 있나요? 규모는 어느 정도였나요?
 
-**RAHN:** Die größten Zuwendungen kamen von zwei Unternehmen, die Namen stehen im Jahresbericht. Aus dem Gedächtnis möchte ich da halt keine falschen Zahlen nennen.
+**RAHN:** Die größten Zuwendungen kamen von zwei Unternehmen, die Namen stehen im Jahresbericht. Aus dem Gedächtnis möchte ich da keine falschen Zahlen nennen.
 > 가장 큰 기부는 두 기업에서 왔고 이름은 연차 보고서에 있어요. 기억에 의존해 틀린 숫자를 말하고 싶지는 않거든요.
 
 **JUDITH:** Das ist vernünftig. Dann gehen wir die Unterlagen mal gemeinsam durch, und ich notiere, was Sie uns zur Verfügung stellen.
@@ -570,11 +570,11 @@
 **RAHN:** Wir sagen eigentlich nur »der Notar«.
 > 우린 사실 그냥 '그 공증인'이라고만 불러요.
 
-**HANNA:** Von dem Notar? Gibt es denn einen Namen, mit dem wir ihn ansprechen sollen?
+**HANNA:** Der Notar? Gibt es denn einen Namen, mit dem wir ihn ansprechen sollen?
 > 그 공증인이요? 우리가 부를 만한 이름이 있나요?
 
 **RAHN:** Das müssen Sie mit dem Büro klären. Ich bin hier nur die Vorsitzende, die ihre Hausaufgaben macht.
-> 그건 사무소와 직접 정하셔야 해요. 저는 숙제를 하는 의장일 뿐이에요.
+> 그건 사무소와 직접 정하셔야 해요. 저는 숙제를 하는 이사장일 뿐이에요.
 
 **JUDITH:** Danke, das reicht uns vorerst. Eine Kopie des Protokolls lassen wir Ihnen hier.
 > 감사합니다, 당분간은 충분해요. 인계 기록 사본은 여기 두고 갈게요.
@@ -778,7 +778,7 @@
 ## Szene 9 — Hanna im Hotelzimmer · 호텔 14호실, 밤
 
 **HANNA:** Judith ist im Zimmer nebenan und kopiert die Belege ein zweites Mal.
-> 주디트는 옆방에서 증빙을 한 번 더 복사하고 있어.
+> 유디트는 옆방에서 증빙을 한 번 더 복사하고 있어.
 
 **HANNA:** Ich sitze hier mit den Kontoauszügen und einem Taschenrechner, wie in der Schule.
 > 난 여기서 계좌 내역과 계산기를 앞에 두고 학교 다닐 때처럼 앉아 있어.
@@ -813,8 +813,8 @@
 **YUSUF:** Sammlung? Welche Sammlung? Eine Klimaschutzstiftung mit Kunstsammlung wäre schon überraschend.
 > 컬렉션? 무슨 컬렉션? 기후보호 재단이 미술 컬렉션을 갖고 있다면 놀라운데.
 
-**HANNA:** Ich weiß es auch nicht. Im Archiv fand ich kein Verzeichnis, also kommt es auf die Liste der offenen Fragen.
-> 나도 몰라. 문서고에서 목록은 못 찾았으니 미해결 질문 목록에 적어 둘게.
+**HANNA:** Ich weiß es auch nicht. Ich habe in den Ordnern kein Verzeichnis gefunden, also kommt es auf die Liste der offenen Fragen.
+> 나도 몰라. 폴더에서 목록은 못 찾았으니 미해결 질문 목록에 적어 둘게.
 
 **HANNA:** Zurück zu den Zahlen: Ich addiere die letzten vier Tranchen.
 > 다시 숫자로 돌아가서, 최근 네 회분을 더해 볼게.
@@ -823,7 +823,7 @@
 > 그럼 해 봐. 네가 잘못 누를 수도 있으니 나도 같이 계산할게.
 
 **HANNA:** Ich schreibe jede Summe mit Datum und Belegnummer auf. Dann kann Judith morgen alles nachprüfen.
-> 모든 금액을 날짜와 증빙 번호와 함께 적을게. 그래야 주디트가 내일 전부 검증할 수 있어.
+> 모든 금액을 날짜와 증빙 번호와 함께 적을게. 그래야 유디트가 내일 전부 검증할 수 있어.
 
 **YUSUF:** Sehr gut. So hält die Zahlungsflussanalyse auch stand, wenn jemand sie angreift.
 > 아주 좋아. 그러면 누가 공격해도 자금 흐름 분석이 버틸 거야.
@@ -841,7 +841,7 @@
 > 418만이라. 잠깐, OVL II 비용 계획을 열어 볼게.
 
 **YUSUF:** Die liegt öffentlich aus. Position sieben Punkt vier, Preisabsicherungspuffer.
-> 공개돼 있는 거야. 항목 7.4, 가격 보전 완충금.
+> 공개돼 있는 거야. 항목 7.4, 가격 완충금.
 
 **HANNA:** Und welche Zahl steht dort?
 > 거기 숫자는 얼마야?
@@ -912,7 +912,7 @@
 10. Bitte auf das Bundesjustizministerium, sonst gibt es bei der Abrechnung eben Ärger.
    > 연방 법무부 앞으로 부탁해요. 안 그러면 정산할 때 문제가 생기거든요.
 11. Ich schreibe jede Summe mit Datum und Belegnummer auf. Dann kann Judith morgen alles nachprüfen.
-   > 모든 금액을 날짜와 증빙 번호와 함께 적을게. 그래야 주디트가 내일 전부 검증할 수 있어.
+   > 모든 금액을 날짜와 증빙 번호와 함께 적을게. 그래야 유디트가 내일 전부 검증할 수 있어.
 
 ### Antworten — 대답 바꿔 말하기
 | Frage (질문) | Antwort A | Antwort B | 한국어 (질문 / 대답) |

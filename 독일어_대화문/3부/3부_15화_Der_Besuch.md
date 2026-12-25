@@ -26,7 +26,7 @@
 **HANNA:** Klar. Leg los.
 > 그래. 시작해.
 
-**JUDITH:** Also, Herr Seidel kommt nicht als Beschuldigter, sondern als Auskunftsperson.
+**JUDITH:** Herr Seidel kommt nicht als Beschuldigter, sondern als Auskunftsperson.
 > 자이델 씨는 피의자가 아니라 참고인으로 와.
 
 **HANNA:** Also ganz freiwillig?
@@ -45,7 +45,7 @@
 > 그럼 자이델 본인은? 녹음은?
 
 **JUDITH:** Der ist anders beraten, ja. Aber er hat schriftlich eingewilligt, das liegt im Aktenordner.
-> 그는 다른 변호인에게 조언받아, 맞아. 하지만 서면으로 동의했고 서류철에 있어.
+> 그는 노타르와는 다른 조언을 받고 있어, 맞아. 하지만 서면으로 동의했고 서류철에 있어.
 
 **HANNA:** Könnte man uns da mal angreifen?
 > 거기서 나중에 우리를 공격할 수 있을까?
@@ -92,7 +92,7 @@
 **HANNA:** Gut. Und meine Rolle?
 > 좋아. 그럼 내 역할은?
 
-**JUDITH:** Also, du stellst die abgesprochenen Fragen. Rechtliches überlässt du mir.
+**JUDITH:** Du stellst die abgesprochenen Fragen. Rechtliches überlässt du mir.
 > 합의한 질문을 해. 법적인 건 나한테 맡겨.
 
 **HANNA:** Und wenn es persönlich wird?
@@ -209,8 +209,8 @@
 **HANNA:** Eine Lehrerin! Meine Mutter hätte sie ja sofort zum Kaffee eingeladen.
 > 교사라니! 우리 어머니라면 곧바로 커피에 초대했을 거야.
 
-**JUDITH:** Heute halten wir uns halt an die Politik in meinen Akten. Komm, gleich zehn.
-> 오늘은 내 서류에 있는 정치만 하자. 가자, 곧 10시야.
+**JUDITH:** Heute halten wir uns an die Aktenlage, nicht an die Nachbarschaftspolitik. Komm, gleich zehn.
+> 오늘은 동네 정치 말고 서류에 있는 것만 보자. 가자, 곧 10시야.
 
 
 ## Szene 3 — Seidels Wohnzimmer · 자이델의 거실, 오전 10시
@@ -245,11 +245,11 @@
 **SEIDEL:** Sie haben eben die Augen Ihres Vaters. Und die Stirnfalte beim Zuhören.
 > 아버님의 눈을 가지셨습니다. 들을 때 생기는 이마 주름도요.
 
-**SEIDEL:** Vierhundert Stunden lang auf Band.
-> 400시간 동안 녹음으로요.
+**SEIDEL:** Vierhundert Seiten Mitschriften, dazu die Bänder.
+> 400쪽 분량의 기록, 거기에 녹음테이프까지요.
 
-**HANNA:** Vierhundert Stunden? Dann kannten Sie seine Stimme besser als ich.
-> 400시간이요? 그럼 아버지 목소리를 저보다 더 잘 아셨겠네요.
+**HANNA:** Und die Bänder? Dann kannten Sie seine Stimme besser als ich.
+> 테이프까지요? 그럼 아버지 목소리를 저보다 더 잘 아셨겠네요.
 
 **SEIDEL:** Das ist wohl möglich, und ich sage es ohne Stolz.
 > 그럴 수 있습니다, 자랑 없이 말씀드리지요.
@@ -381,7 +381,7 @@
 > 한 번도 바꾸지 않으셨고요?
 
 **SEIDEL:** Nein, es hat einmal funktioniert. Das ist übrigens der Fehler aller Gewohnheitstiere.
-> 예, 한 번 통했으니까요. 그건 그렇고 모든 습관의 동물의 약점입니다.
+> 예, 한 번 통했으니까요. 그건 그렇고, 습관에 매인 모든 존재의 약점이지요.
 
 **HANNA:** Sie geben also zu, als «Falke» Zahlungen freigegeben zu haben?
 > 그러니까 «팔케»로 지급을 승인했음을 인정하시는군요?
@@ -396,7 +396,7 @@
 > 자이델 씨, 이제 1984년 이야기입니다.
 
 **HANNA:** Haben Sie damals eigentlich den Vorgang «Bernstein» gegen Jürgen Becker eröffnet?
-> 그때 위르겐 베커를 겨냥한 «번스타인» 사건을 개시하셨습니까?
+> 그때 위르겐 베커를 겨냥한 «베른슈타인» 사건을 개시하셨습니까?
 
 **SEIDEL:** Ja, das habe ich. Drei Jahre war ich sein Führungsoffizier.
 > 예, 했습니다. 3년간 저는 그의 담당 장교였습니다.
@@ -404,11 +404,11 @@
 **SEIDEL:** Ich habe ihn nie verhört. Ich las Berichte, hörte Gespräche ab und fasste ruhig zusammen.
 > 직접 신문한 적은 없습니다. 보고서를 읽고 대화를 도청하고 차분히 요약했습니다.
 
-**HANNA:** Sie sagen «nur». Haben Sie je bedacht, was das für eine Familie heißt? Fremde hören jedes Telefonat mit.
-> «뿐»이라고 하시네요. 그게 가족에게 무슨 의미인지 생각해 보셨습니까? 낯선 사람들이 모든 통화를 엿듣습니다.
+**HANNA:** Sie sagen das so beiläufig. Haben Sie je bedacht, was das für eine Familie heißt? Fremde hören jedes Telefonat mit.
+> 참 가볍게 말씀하시네요. 그게 가족에게 무슨 의미인지 생각해 보셨습니까? 낯선 사람들이 모든 통화를 엿듣습니다.
 
 **SEIDEL:** Doch, Frau Becker. Und ich habe mich damals dagegen entschieden.
-> 생각했습니다, 베커 씨. 그리고 그때는 하지 않기로 했지요.
+> 생각했습니다, 베커 씨. 그리고 그때는 그 생각을 접기로 했지요.
 
 **SEIDEL:** Wer jedes Telefonat als Schicksal sieht, kann keinen Bericht schreiben.
 > 모든 통화를 운명처럼 보는 사람은 보고서를 쓸 수 없습니다.
@@ -482,11 +482,11 @@
 **JUDITH:** Also, wir machen zehn Minuten Pause. Es ist elf Uhr vierzig.
 > 10분간 휴식합니다. 11시 40분입니다.
 
-**JUDITH:** Behalten Sie Ihr Telefon, Herr Seidel?
-> 전화기는 지니시겠습니까, 자이델 씨?
+**JUDITH:** Brauchen Sie etwas in der Pause, Herr Seidel?
+> 쉬는 동안 필요한 게 있으십니까, 자이델 씨?
 
-**SEIDEL:** Ja, ich fülle ohnehin nur den Tee nach.
-> 예, 어차피 차만 채우러 갈 겁니다.
+**SEIDEL:** Nein, ich fülle ohnehin nur den Tee nach.
+> 아니요, 어차피 차만 채우러 갈 겁니다.
 
 **SEIDEL:** Noch eine Tasse, Frau Becker? Die Minze ist übrigens aus meinem Garten.
 > 한 잔 더 하시겠습니까, 베커 씨? 박하는 제 정원에서 딴 겁니다.
@@ -512,8 +512,8 @@
 **JUDITH:** Eben, das ist der Widerspruch in seinem Widerspruch. Den benenne ich in meiner Antwort.
 > 바로 그거야. 그의 이의 안의 모순이지. 내 답변에서 짚을 거야.
 
-**HANNA:** Dann wusste er es schon vorher. Wer hat es ihm gesagt?
-> 그럼 미리 알았다는 거네. 누가 말해 줬지?
+**HANNA:** Dann wusste er von dem Termin schon vorher. Wer hat es ihm gesagt?
+> 그럼 일정을 미리 알았다는 거네. 누가 말해 줬지?
 
 **JUDITH:** Die Einladung lief über Seidels Anwältin. Sie berät wohl auch den Notar.
 > 초청이 자이델의 변호인을 통해 갔어. 그녀는 아마 노타르에게도 조언할 거야.
@@ -600,7 +600,7 @@
 > 듣고 있습니다.
 
 **JUDITH:** Sie haben den Zusatzvertrag entworfen und Zahlungen über die Stiftung freigegeben. Und Sie waren Führungsoffizier im Vorgang «Bernstein».
-> 부속 계약을 초안하셨고 재단을 통한 지급을 승인하셨습니다. 그리고 «번스타인» 사건의 담당 장교였습니다.
+> 부속 계약을 초안하셨고 재단을 통한 지급을 승인하셨습니다. 그리고 «베른슈타인» 사건의 담당 장교였습니다.
 
 **SEIDEL:** Richtig. Sie haben es schöner geordnet als ich. Den Kugelschreiber, bitte.
 > 맞습니다. 저보다 더 보기 좋게 정리하셨네요. 볼펜을 주십시오.
@@ -621,7 +621,7 @@
 > 라이프치히 학교에서 그렇게 배웠습니다.
 
 **HANNA:** Danke. Handschrift, Aktenband und Aussage passen jetzt zusammen. Keine weiteren Fragen.
-> 감사합니다. 필적, 파일 철, 진술이 이제 맞아떨어집니다. 더 질문은 없습니다.
+> 감사합니다. 필적, 자료철, 진술이 이제 맞아떨어집니다. 더 질문은 없습니다.
 
 **JUDITH:** Ich beende die Befragung um zwölf Uhr fünfunddreißig. Sie können sich jederzeit an einen Rechtsanwalt wenden.
 > 12시 35분에 조사를 종료합니다. 언제든 변호사에게 문의하실 수 있습니다.
@@ -683,8 +683,8 @@
 **HANNA:** Er sagte noch: Der Kordon räumt zuerst die Kunst auf, dann die Papiere.
 > 하나 더 말했어요. 코르도네는 먼저 예술품, 그다음 서류를 정리한대요.
 
-**KONRAD:** Das klingt nach der Stiftung, die ja auch eine Sammlung verwaltet.
-> 컬렉션도 관리하는 재단에 대한 얘기처럼 들리네.
+**KONRAD:** Das klingt nach der Stiftung. Wir sollten wissen, was sie alles verwaltet.
+> 재단 얘기처럼 들리네. 재단이 뭘 다 관리하는지 알아봐야겠어.
 
 **KONRAD:** Ich lasse die Bücher prüfen. Heute Abend ruhst du dich eben aus, morgen machen wir weiter.
 > 장부를 확인시킬게. 오늘 저녁은 쉬고, 내일 이어서 하자.
@@ -803,7 +803,7 @@
 **HANNA:** Echt der beste Satz des Tages!
 > 정말 오늘 최고의 문장이야!
 
-**HANNA:** Danke, dass du doch neben mir gesessen hast, ohne etwas zu sagen.
+**HANNA:** Danke, dass du neben mir gesessen hast, ohne etwas zu sagen.
 > 말없이 내 옆에 있어 줘서 고마워.
 
 **JUDITH:** Das gehört halt zur Methode. Man unterbricht niemanden beim Nachdenken. Schlaf heute Nacht, morgen lesen wir die Abschrift in Ruhe.

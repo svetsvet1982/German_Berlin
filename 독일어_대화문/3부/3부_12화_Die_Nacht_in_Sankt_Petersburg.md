@@ -57,8 +57,8 @@
 **DMITRI:** Mein Wagen steht draußen, wir fahren zusammen zum Kongresszentrum.
 > 차가 밖에 있어요, 같이 컨벤션 센터로 가요.
 
-**HANNA:** Gern. Ich hole nur eben meine Unterlagen. In zehn Minuten bin ich zurück.
-> 좋아요. 자료만 얼른 가져올게요. 10분 뒤에 돌아와요.
+**HANNA:** Gern. Aber erst einen Kaffee, ich bin noch nicht ganz wach.
+> 좋아요. 하지만 먼저 커피부터요, 아직 잠이 덜 깼어요.
 
 **DMITRI:** Na, lassen Sie sich Zeit. Den Kaffee bestelle ich schon mal.
 > 자, 천천히 하세요. 커피는 제가 미리 시켜 둘게요.
@@ -73,7 +73,7 @@
 > 그럼 받을게요. 하지만 저녁 식사 때 보답하겠어요.
 
 **DMITRI:** Seidel sagt, Sie sind eine Frau, die Zahlen versteht.
-> 자이델은 당신이 숫자를 이해하는 분이라고 하더군요.
+> 자이델은 베버 씨가 숫자를 이해하는 분이라고 하더군요.
 
 **HANNA:** Dann bekomme ich also Zahlen?
 > 그럼 숫자를 받는 거네요?
@@ -105,8 +105,8 @@
 **DMITRI:** Warten Sie mal ab, bis sie die erste Frage stellt.
 > 그분이 첫 질문을 던질 때까지 기다려 보세요.
 
-**HANNA:** Dann bin ich gespannt. Bis gleich!
-> 그럼 기대되네요. 곧 봬요!
+**HANNA:** Dann bin ich gespannt. Ich hole nur meine Unterlagen, bis gleich!
+> 그럼 기대되네요. 자료만 가져올게요, 곧 봬요!
 
 **DMITRI:** Ich warte am Kamin. Und sorgen Sie sich ja nicht wegen Ihres Zimmers.
 > 벽난로 옆에서 기다릴게요. 그리고 방 걱정은 절대 하지 마세요.
@@ -334,7 +334,7 @@
 > 고마워요, 이리나. 건배, 숙녀분들, 결실 있는 협력을 위해!
 
 **HANNA:** In Berlin hieß es, Ihre Gesellschaft halte nur zehn Prozent der Anteile. Stimmt das?
-> 베를린에서는 당신 회사가 지분을 10퍼센트만 갖고 있다고 하던데요. 맞나요?
+> 베를린에서는 렌츠 씨 회사가 지분을 10퍼센트만 갖고 있다고 하던데요. 맞나요?
 
 **DMITRI:** Zehn? Das ist doch lächerlich!
 > 10이요? 우스워요!
@@ -415,7 +415,7 @@
 > 분기당 4천만이라니! 슈베린의 재단이 자문 계약을 그렇게 후하게 주는 이유가 설명되네요.
 
 **DMITRI:** Frau Weber, Sie verstehen Zahlen wirklich. Trinken wir darauf, dass Sie uns nicht gefährlich werden.
-> 베버 씨, 숫자를 정말 잘 이해하시네요. 우리에게 위험해지지 않기를 위해 건배하죠.
+> 베버 씨, 숫자를 정말 잘 이해하시네요. 베버 씨가 우리에게 위험해지지 않기를 바라며 건배하죠.
 
 ## Szene 5 — Terrasse · nach dem Hauptgang
 
@@ -432,7 +432,7 @@
 > 물론이죠, 편하게 물어보세요.
 
 **SOKOLOWA:** Sie sind doch keine gewöhnliche Beraterin, oder?
-> 당신은 평범한 컨설턴트가 아니죠, 맞죠?
+> 베버 씨는 평범한 컨설턴트가 아니죠, 맞죠?
 
 **HANNA:** Wie kommen Sie denn darauf? Ich will wissen, was ich falsch gemacht habe.
 > 어떻게 그런 생각을 하셨어요? 제가 뭘 잘못했는지 알고 싶어요.
@@ -447,7 +447,7 @@
 > 20년간 아는 걸 말하지 않는 사람들을 관찰했어요. 저도 그중 하나였어요.
 
 **HANNA:** Dann sind wir uns ja ähnlich. Gehören Sie zu denen, die mit den Entscheidungen nichts zu tun haben?
-> 그럼 우리는 닮았네요. 당신은 결정과 상관없는 사람들에 속하나요?
+> 그럼 우리는 닮았네요. 소콜로바 씨는 결정과 상관없는 사람들에 속하나요?
 
 **SOKOLOWA:** Lange, ja. Aber seit zwei Jahren führe ich zwei Bücher.
 > 오랫동안 그랬죠. 하지만 2년 전부터 장부를 두 개 써요.
@@ -483,7 +483,7 @@
 > 아, 그래요? 그게 뭐죠?
 
 **HANNA:** Ich tue nichts, was Sie gefährdet, ohne es vorher mit Ihnen abzusprechen.
-> 미리 상의하지 않고는 당신을 위험하게 할 일은 하지 않겠어요.
+> 미리 상의하지 않고는 소콜로바 씨를 위험하게 할 일은 하지 않겠어요.
 
 **SOKOLOWA:** Das genügt mir. Die Kameras am Eingang laufen ja, wir sollten nicht lange stehen.
 > 충분해요. 입구 카메라가 돌고 있잖아요, 오래 서 있으면 안 돼요.
@@ -494,11 +494,11 @@
 **SOKOLOWA:** Also: einzeln zurück, und morgen sprechen wir weiter, später am Fluss.
 > 그러니까 따로따로 돌아가고, 내일 나중에 강가에서 이어서 이야기해요.
 
-**HANNA:** Einverstanden. Ich gehe zuerst und komme in zehn Minuten wieder auf die Terrasse.
-> 동의해요. 제가 먼저 가고 10분 뒤에 다시 테라스로 올게요.
+**HANNA:** Einverstanden. Ich gehe zuerst, Sie kommen in zehn Minuten nach.
+> 동의해요. 제가 먼저 갈 테니 10분 뒤에 따라오세요.
 
-**SOKOLOWA:** Als wären Sie noch einmal Luft schnappen gewesen.
-> 한 번 더 바람 쐬러 나온 것처럼요.
+**SOKOLOWA:** Als wäre ich noch einmal Luft schnappen gewesen.
+> 한 번 더 바람 쐬러 나갔다 온 것처럼요.
 
 ## Szene 6 — Garderobe · kurz vor Mitternacht
 
@@ -601,7 +601,7 @@
 > 더 높은 심급이요? 아니길 바라요. 자이델의 상사는 하나뿐이고 그건 시간이에요.
 
 **HANNA:** Dann ist er also der Kapitän, und Sie sind der Lotse.
-> 그럼 그가 선장이고 당신은 도선사이군요.
+> 그럼 그가 선장이고 렌츠 씨는 도선사이군요.
 
 **DMITRI:** So kann man es sagen.
 > 그렇게 말할 수 있죠.
@@ -640,7 +640,7 @@
 > 고마워요, 노력 중이에요.
 
 **DMITRI:** Ich erzähle Ihnen halt mehr, als ich sollte, weil ich Ihr Vertrauen will.
-> 당신의 신뢰를 얻고 싶어서 해야 할 것보다 더 많이 이야기하네요.
+> 베버 씨의 신뢰를 얻고 싶어서 해야 할 것보다 더 많이 이야기하네요.
 
 **HANNA:** Sie erzählen es, weil Sie sich sicher fühlen.
 > 안전하다고 느끼시니까 이야기하시는 거죠.
@@ -702,7 +702,7 @@
 > 좋아요. 피로그 하나 드세요, 두 개 있어요.
 
 **SOKOLOWA:** Oh, sehr gern.
-> 오, 감사히요.
+> 오, 고마워요.
 
 **HANNA:** Die Kirsche ist wirklich erstaunlich gut.
 > 체리는 정말 놀랍게 맛있어요.
@@ -774,7 +774,7 @@
 > 오늘 저녁 약속된 신호로 연락할게요. 그때까지 눈에 띄는 일은 하지 마세요.
 
 **SOKOLOWA:** Ich verstehe. Ich gehe jetzt zurück, bevor man uns zu lange reden sieht. Seien Sie vorsichtig, Sie sind nicht so unbekannt, wie Sie glauben.
-> 알겠어요. 오래 이야기하는 걸 보이기 전에 돌아갈게요. 조심하세요, 당신은 생각만큼 낯선 사람이 아니에요.
+> 알겠어요. 오래 이야기하는 걸 보이기 전에 돌아갈게요. 조심하세요, 베버 씨는 생각만큼 무명이 아니에요.
 
 **HANNA:** Danke für die Warnung. Gehen Sie, und lächeln Sie, als hätten wir über Kuchen gesprochen. Es war ja nicht ganz gelogen.
 > 경고 고마워요. 가세요, 그리고 케이크 이야기를 한 것처럼 웃으세요. 완전히 거짓말은 아니었잖아요.
@@ -855,11 +855,8 @@
 **EMPFANG:** Selbstverständlich, halb vier. Gute Nacht, Frau Weber, und schlafen Sie gut.
 > 물론이죠, 3시 30분. 안녕히 주무세요, 베버 씨.
 
-**HANNA:** Seltsam, die Tür geht schwerer auf. Unten liegt ein Zettel, maschinengeschrieben: «Falke weiß, wer Sie sind.»
-> 이상하네요, 문이 무겁게 열려요. 아래 쪽지가 있어요, 타자로 쳤어요. 「팔케는 당신이 누군지 안다.」
-
-**HANNA:** Na, dann ist die Legende verbrannt, und Sokolowa muss heute Nacht raus. Ich schreibe Aumann nur ein Wort: «Regen».
-> 그럼 위장은 타 버렸고 소콜로바는 오늘 밤 나가야 해요. 아우만에게 단어 하나만 쓸게요. 「비」.
+**HANNA:** Seltsam, die Tür geht schwerer auf. Unten liegt ein Zettel, maschinengeschrieben: «Falke weiß, wer Sie sind.» Dann ist die Legende verbrannt. Ich schreibe Aumann: «Regen».
+> 이상하네요, 문이 무겁게 열려요. 아래 쪽지가 있어요, 타자로 쳤어요. 「팔케는 당신이 누군지 안다.」 그럼 위장은 타 버렸어요. 아우만에게 쓸게요. 「비」.
 
 **AUMANN:** Gut, Regen verstanden, Frau Weber. In zwanzig Minuten schicke ich den Wagen in Frau Sokolowas Straße.
 > 좋아요, 비 알겠어요, 베버 씨. 20분 뒤에 소콜로바 씨의 거리로 차를 보낼게요.

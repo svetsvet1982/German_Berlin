@@ -6,7 +6,7 @@
 - 첩보 기술: 신분 위장(레전드 구축과 점검)
 - 일상 대화 장면: Szene 1 (부동산 중개소에서 단기 임대 협상), Szene 4 (전화 예약), Szene 7 (주간 시장 장보기)
 - 이전 화 요약: 한나 일행은 Falk 회사 → 추크의 Delta Treuhand → 취리히 Eichenhain 재단으로 이어지는 송금 경로를 확인했고, 재단이 개인은행 Lindner und Cie에 금고 217을 임차 중임을 알았다. 금고를 열려면 열쇠와 코드와 위임장이 필요하다.
-- 다음 화 후크: «Der Notar»가 다음 목요일 오전에 금고를 찾는다.
+- 다음 화 후크: «Der Notar»가 목요일 오전 아홉 시에 금고를 찾는다.
 
 ## 등장인물
 - **HANNA** — BND 요원. «Frau Dr. Berger»라는 위장 신분으로 은행에 접근한다.
@@ -17,7 +17,7 @@
 
 ## Szene 1 — Immobilienbüro Seefeld · 화요일 오전, 중개소 상담 테이블
 
-**MAKLERIN:** Guten Morgen, Frau Berger. Schön, dass es ja so schnell geklappt hat.
+**MAKLERIN:** Guten Morgen, Frau Berger. Schön, dass es so schnell geklappt hat.
 > 안녕하세요, 베르거 씨. 이렇게 빨리 오실 수 있어서 정말 반갑습니다.
 
 **HANNA:** Guten Morgen. Ja, zum Glück!
@@ -104,8 +104,8 @@
 **MAKLERIN:** Haben Sie Ihren Pass dabei?
 > 여권 갖고 오셨어요?
 
-**HANNA:** Ja, bitte sehr. Er ist noch ein Jahr gültig. Meine Meldeadresse in München steht auf der Rückseite des Personalausweises.
-> 네, 여기요. 아직 일 년 더 유효해요. 제 뮌헨 거주지 주소는 주민등록증 뒷면에 있어요.
+**HANNA:** Ja, bitte sehr, Pass und Personalausweis. Meine Meldeadresse in München steht auf der Rückseite des Personalausweises.
+> 네, 여기요, 여권과 주민등록증이에요. 제 뮌헨 거주지 주소는 주민등록증 뒷면에 있어요.
 
 **MAKLERIN:** Perfekt, ich kopiere die Seiten. Den Vertrag unterschreiben Sie gleich hier.
 > 좋아요, 해당 면을 복사할게요. 계약서는 지금 여기서 서명하시면 됩니다.
@@ -127,7 +127,7 @@
 **KONRAD:** Und der Preis? Die Maklerin war doch bestimmt teuer.
 > 가격은? 중개인이 분명 비쌌을 텐데.
 
-**HANNA:** Am Anfang nicht, stimmt. Aber ich habe die Dreiwochenmiete auf 2.400 Franken heruntergehandelt.
+**HANNA:** Am Anfang schon, stimmt. Aber ich habe die Dreiwochenmiete auf 2.400 Franken heruntergehandelt.
 > 처음엔 그랬지. 하지만 삼 주치 월세를 이천사백 프랑으로 깎았어.
 
 **KONRAD:** Wirklich? Das freut meine Spesenabteilung.
@@ -149,7 +149,7 @@
 > 좋아. 그러니까 레전드를 처음 현장에서 써 봤다는 거지.
 
 **KONRAD:** Wie fühlt sich Frau Berger an?
-> 베르거 박사는 어떤 느낌이야?
+> 베르거 씨는 어떤 느낌이야?
 
 **HANNA:** Etwas steif, aber mit gutem Gedächtnis.
 > 좀 뻣뻣하지만 기억력은 좋아.
@@ -289,7 +289,7 @@
 > 하지만 증서를 위조하지 않고, 누구의 권리에 대해서도 속이지 않습니다. 당신의 레전드는 틀일 뿐, 증거물이 아닙니다.
 
 **HANNA:** Das sehe ich auch so. Ich vereinbare einen Beratungstermin und sage nur, was stimmt.
-> 저도 그렇게 봐요. 상담 일정을 잡고, 사실인 것만 말하거나 역할이라고 분명히 하겠습니다.
+> 저도 그렇게 봐요. 상담 일정을 잡고, 사실만 말하겠습니다.
 
 **ROTH:** Gut. Nächste Frage vom Berater: Welche Größe soll das Schließfach haben?
 > 좋습니다. 상담원의 다음 질문이에요. 금고는 어떤 크기가 필요하세요?
@@ -306,7 +306,7 @@
 **ROTH:** Bitte sagen Sie lieber «Fach» oder «Safe», nicht «Tresor». Ein Tresor ist ja ein ganzer Raum.
 > «Fach»나 «Safe»라고 하세요, «Tresor»는 안 됩니다. Tresor는 방 전체를 뜻하니까요.
 
-**ROTH:** Und beantworten Sie die Frage nach dem Inhalt kurz, ohne Aufzählung, sonst wirkt es halt einstudiert.
+**ROTH:** Und beantworten Sie die Frage nach dem Inhalt kurz, ohne Aufzählung, sonst wirkt es einstudiert.
 > 내용물을 묻는 질문에는 나열하지 말고 짧게 답하세요. 안 그러면 외운 것처럼 보입니다.
 
 **HANNA:** Verstanden. Noch eine Prüfung?
@@ -356,7 +356,7 @@
 **HEIDI:** Elf Uhr ist frei. Bitte bringen Sie einen gültigen Pass mit. Falls vorhanden, auch Unterlagen zur Herkunft der Wertsachen.
 > 열한 시는 비어 있어요. 유효한 여권을 가져와 주세요. 있으면 귀중품의 출처에 관한 서류도요.
 
-**HEIDI:** Das ist halt eine Standardfrage der Bank, bitte nehmen Sie es nicht persönlich.
+**HEIDI:** Das ist eine Standardfrage der Bank, bitte nehmen Sie es nicht persönlich.
 > 은행의 기본 질문일 뿐이니 개인적으로 받아들이지 마세요.
 
 **HANNA:** Ja, natürlich, das verstehe ich. Ich bringe den Pass und eine Kopie des Erbscheins mit.
@@ -606,7 +606,7 @@
 **HANNA:** Das ist die schönste Definition von Rechtsstaat, die ich heute gehört habe.
 > 오늘 들은 법치국가의 정의 중에 가장 멋지네요.
 
-## Szene 7 — Wochenmarkt am Seeufer · 목요일 전날 수요일 오후, 시장 가판대
+## Szene 7 — Wochenmarkt am Seeufer · 수요일 오후, 시장 가판대
 
 **HEIDI:** Frau Dr. Berger? Das ist ja ein Zufall! Ich kaufe hier jeden Mittwoch Gemüse, sonst gibt es abends nur Nudeln.
 > 베르거 박사님? 이런 우연이 다 있네요! 저는 매주 수요일 여기서 채소를 사요, 안 그러면 저녁은 국수뿐이거든요.
@@ -662,14 +662,14 @@
 **HEIDI:** Und manchmal weiß man vor lauter Besonderheiten nicht mehr, was Vorschrift ist und was Gewohnheit. Und es gibt Kunden, die sehr genau sind.
 > 그리고 가끔은 특별한 사례가 너무 많아서 뭐가 규정이고 뭐가 관행인지 모르게 돼요. 게다가 아주 꼼꼼한 고객들도 있고요.
 
-**HANNA:** Wie der Herr, der am Donnerstag kommt? Ich habe gehört, Ihre Chefin macht sich Sorgen.
-> 목요일에 오는 그분처럼요? 상사분이 걱정하신다고 들었어요.
+**HANNA:** Sehr genaue Kunden? Das kann ich mir vorstellen.
+> 아주 꼼꼼한 고객이라니, 그럴 것 같아요.
 
-**HEIDI:** Ach, das haben Sie gehört, peinlich!
-> 아, 들으셨군요, 창피해라!
+**HEIDI:** Ach, jetzt rede ich schon wieder zu viel, peinlich!
+> 아, 제가 또 말이 너무 많네요, 창피해라!
 
-**HEIDI:** Ja, einer unserer Schließfachkunden kommt immer zur festen Zeit, donnerstags gegen neun Uhr, genau auf die Minute.
-> 네, 저희 금고 고객 한 분이 늘 정해진 시각에, 목요일 아홉 시쯤 정확히 분 단위로 와요.
+**HEIDI:** Also, einer unserer Schließfachkunden kommt immer zur festen Zeit, donnerstags gegen neun Uhr, genau auf die Minute.
+> 그게, 저희 금고 고객 한 분이 늘 정해진 시각에, 목요일 아홉 시쯤 정확히 분 단위로 와요.
 
 **HEIDI:** Wir nennen ihn im Haus nur «den Notar», obwohl er Anwalt ist.
 > 변호사인데도 저희끼리는 그냥 «공증인»이라고 불러요.
@@ -749,7 +749,7 @@
 > 우리는 나중에 깨질 걸 원하지 않아.
 
 **HANNA:** Eben. Judith meint übrigens, wir brauchen bis Donnerstag die Verfügung der Staatsanwaltschaft.
-> 그러게. 그건 그렇고, 유디트 말로는 목요일까지 검찰의 처분서가 필요하대.
+> 그러게. 그건 그렇고, 주디트 말로는 목요일까지 검찰의 처분서가 필요하대.
 
 **HANNA:** Sonst ist der Weg in das Fach ja versperrt. Hast du etwas gehört?
 > 안 그러면 금고로 가는 길이 막혀. 뭐 들은 거 있어?
@@ -767,10 +767,10 @@
 > 그럼 나는 목요일 이른 아침에 은행 앞에서 지켜보는 수밖에 없네. 아무의 시간도 아닌 때에 갈 거야.
 
 **KONRAD:** Gut, aber sei bitte vorsichtig. Ich schicke dir Judith und eine Zürcher Kollegin zur Seite.
-> 좋아, 하지만 조심해. 유디트와 취리히 동료 한 명을 붙여 줄게.
+> 좋아, 하지만 조심해. 주디트와 취리히 동료 한 명을 붙여 줄게.
 
 **KONRAD:** Iss auch mal etwas Richtiges!
-> 치즈 말고 제대로 된 것도 좀 먹어!
+> 제대로 된 것도 좀 먹어!
 
 **HANNA:** Ich habe auch Tomaten, ein halbes Kilo, vom Markt. Sie schmecken nach Sommer, hat man mir gesagt.
 > 시장에서 산 토마토도 있어, 반 킬로. 여름 맛이 난다고 하더라.
@@ -831,8 +831,8 @@
 **ROTH:** Und nicht aus der Zeitung.
 > 신문으로 알고 싶지는 않습니다.
 
-**HANNA:** Versprochen, ja. Sie hören es von mir, noch bevor wir die Frühstückstische abgeräumt haben.
-> 약속드립니다. 아침 식탁을 치우기도 전에 저한테서 들으실 거예요.
+**HANNA:** Versprochen. Sie hören es von mir, bevor Sie es sonst irgendwo erfahren.
+> 약속드립니다. 다른 곳에서 알게 되시기 전에 저한테서 들으실 거예요.
 
 **ROTH:** Na, dann wünsche ich Ihnen eine ruhige Nacht und einen guten Donnerstag.
 > 그럼 편안한 밤 보내시고, 좋은 목요일 되세요.
@@ -901,4 +901,4 @@
 | Sie selbst, oder die Erbengemeinschaft? | Die Erbengemeinschaft. | Die Erbengemeinschaft, ich handle nur für sie. | 본인이세요, 상속인 공동체인가요? / 상속인 공동체예요. / 상속인 공동체예요, 저는 대리일 뿐이에요. |
 
 ## 화 끝 한 줄 (Cliffhanger)
-«Der Notar»는 다음 목요일 오전 아홉 시에 정확히 금고 217을 연다.
+«Der Notar»는 목요일 오전 아홉 시에 정확히 금고 217을 연다.

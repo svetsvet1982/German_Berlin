@@ -73,7 +73,7 @@
 **HANNA:** Warum denn ohne Adresse?
 > 왜 주소는 모르고?
 
-**WRONA:** Er soll eben nichts wissen.
+**WRONA:** Er soll nichts wissen.
 > 그냥 아무것도 몰라야 해서야.
 
 **HANNA:** Das nenne ich vernünftig. In Berlin gäbe es dafür ein Formular mit drei Durchschlägen.
@@ -91,7 +91,7 @@
 **HANNA:** Und dann?
 > 그다음엔?
 
-**WRONA:** Den Rest laufen wir eben.
+**WRONA:** Den Rest laufen wir.
 > 나머지는 그냥 걸어가.
 
 ## Szene 2 — Das sichere Haus, die Hausregeln · 안전가옥, 수칙 설명
@@ -145,7 +145,7 @@
 > 그러면?
 
 **WRONA:** Dann komme ich sofort, aber nie allein und nie mit dem Auto vor die Tür.
-> 그럼 내가 즉시 오지만 절대 혼자서나 차를 문 앞에 대고 오지는 않아.
+> 그럼 내가 즉시 오지만, 혼자 오지도 않고 차를 문 앞에 대지도 않아.
 
 **HANNA:** Klar. Gibt es noch mehr Regeln?
 > 알았어. 규칙이 더 있어?
@@ -202,7 +202,7 @@
 > 좋은 생각이야. 잘 자, 한나.
 
 **HANNA:** Danke. Ich stelle den Wecker auf sechs und sehe mir die Umgebung bei Tageslicht an.
-> 고마워. 알람을 6시에 맞춰 낮 빛에 주변을 볼게.
+> 고마워. 알람을 6시에 맞추고 날이 밝으면 주변을 볼게.
 
 ## Szene 3 — Garten, am nächsten Morgen · 정원, 다음 날 아침
 
@@ -263,7 +263,7 @@
 **NOWAK:** Das sind die Rosen meines Mannes, Gott hab ihn selig. Ich gieße sie nur.
 > 남편의 장미예요, 하느님이 그를 평안히 하시길. 저는 물만 줘요.
 
-**HANNA:** Und reden Sie mal mit ihnen?
+**HANNA:** Und reden Sie manchmal mit ihnen?
 > 장미한테 말도 걸어 보세요?
 
 **NOWAK:** Manchmal schon, wenn es zu still wird.
@@ -340,8 +340,8 @@
 **HANNA:** Also Kamille, die brauche ich eher.
 > 그럼 카모마일이요, 그게 더 필요해요.
 
-**VERKÄUFERIN:** Das macht zusammen vierundzwanzig Złoty dreißig.
-> 합쳐서 24즈워티 30그로시예요.
+**VERKÄUFERIN:** Das macht zusammen vierundzwanzig Złoty dreißig. Ist das alles?
+> 합쳐서 24즈워티 30그로시예요. 이게 전부인가요?
 
 **HANNA:** Ja, alles. Hier sind dreißig Złoty.
 > 네, 전부요. 여기 30즈워티요.
@@ -391,7 +391,7 @@
 > 바로 그게 궁금해요. 그리고 누가 그렇게 빨리 대응할까요?
 
 **KONRAD:** Dein Reiseplan lief durch die Reisestelle, und dort sitzen nur wenige Leute.
-> 네 출장 계획은 여행 담당부를 거쳤고 거기 사람은 몇 안 돼.
+> 네 출장 계획은 여행 담당 부서를 거쳤고 거기 사람은 몇 안 돼.
 
 **HANNA:** Und was machst du jetzt?
 > 그럼 이제 어떻게 하실 거예요?
@@ -439,7 +439,7 @@
 > 그럴게요, 빵이랑 소시지랑 오이를 샀어요. 별 다섯 개짜리 정찬이에요!
 
 **KONRAD:** Besser als alles, was ich diese Woche gegessen habe. Pass auf dich auf, mein Kind.
-> 이번 주 내가 먹은 어느 것보다 낫구나. 몸조심해라, 우리 딸.
+> 이번 주 내가 먹은 어느 것보다 낫구나. 몸조심해라, 얘야.
 
 ## Szene 6 — Am Küchentisch, der Abgleich · 부엌 식탁, 대조 작업
 
@@ -476,7 +476,7 @@
 **HANNA:** Das steht nicht da, nur das Wort «hinterlegt».
 > 그건 안 적혀 있어, «임치 중»이라는 말뿐이야.
 
-**WRONA:** Erwerb 1987 über Vermittlung A. In Zielinskis Liste steht für siebenundachtzig «T.», Tessmer.
+**WRONA:** Erwerb 1987 über Vermittlung A. In Zielinskis Liste steht für das Jahr siebenundachtzig «T.», Tessmer.
 > 1987년 A.의 중개로 취득. 지엘린스키 목록엔 87년에 «T.», 테스머야.
 
 **HANNA:** Das ist die Brücke! Das «A.» steht für «Alte Kameraden» oder ihr Vorgängernetz.
@@ -498,7 +498,7 @@
 > 하지만 가격이 없어. 알테 카메라덴이 그림을 팔았을까, 교환했을까?
 
 **HANNA:** In Zielinskis Heft steht daneben: «Gegenleistung: Schutz und Dokumente». Also kein Geld, sondern Zusagen.
-> 지엘린스키 공책에 옆에 «대가: 보호와 문서»라고 적혀 있어. 즉 돈이 아니라 약속이야.
+> 지엘린스키 공책에는 옆에 «대가: 보호와 문서»라고 적혀 있어. 즉 돈이 아니라 약속이야.
 
 **WRONA:** Für eine Anklage ist das schwierig, für eine Zivilklage aber aufschlussreich.
 > 기소로는 까다롭지만 민사 소송에는 시사점이 커.
@@ -550,7 +550,7 @@
 **HANNA:** Also wissen wir, wohin die Daten gingen?
 > 그럼 데이터가 어디로 갔는지 아는 거네?
 
-**YUSUF:** Ja, in eine Zelle in Berlin-Lichtenberg. Das ist die mittelgute Seite.
+**YUSUF:** Ja, in eine Funkzelle in Berlin-Lichtenberg. Das ist die mittelgute Seite.
 > 응, 베를린 리히텐베르크의 기지국이야. 그게 중간쯤인 쪽이야.
 
 **HANNA:** Lichtenberg ist ja groß. Wie genau?
@@ -562,8 +562,8 @@
 **HANNA:** Und weiter?
 > 그다음은?
 
-**YUSUF:** Ich habe die Mieterliste angefordert und gleiche sie mit unseren Datenbanken ab.
-> 입주자 명단을 요청했고 우리 데이터베이스와 대조 중이야.
+**YUSUF:** Ich habe die Mieterliste angefordert und mit unseren Datenbanken abgeglichen.
+> 입주자 명단을 요청해서 우리 데이터베이스와 대조했어.
 
 **HANNA:** Gut so. Und die gute Neuigkeit?
 > 좋아. 그럼 좋은 소식은?
@@ -672,8 +672,8 @@
 **RENATE:** Ich muss jetzt den Herd ausmachen, die Suppe kocht über.
 > 이제 가스레인지를 꺼야 해, 수프가 넘쳐.
 
-**HANNA:** Mama, du hast doch gesagt, dass du sie schon gegessen hast.
-> 엄마, 벌써 드셨다고 했잖아.
+**HANNA:** Mama, die Suppe hast du doch längst fertig gekocht.
+> 엄마, 수프는 벌써 다 끓였다고 했잖아.
 
 **RENATE:** Dann eben der Wasserkessel. Bitte, ich will am Telefon nicht über solche Dinge sprechen.
 > 그럼 주전자라고 해 두자. 부탁이야, 이런 얘기는 전화로 하고 싶지 않아.
@@ -722,8 +722,8 @@
 **HANNA:** Nein, ich habe niemandem die Tür geöffnet, und die Rollläden sind unten.
 > 아니, 아무에게도 문을 열어 주지 않았고 덧문도 내려 놨어.
 
-**WRONA:** Sehr gut. Das ist mehr, als ich diese Woche gekocht habe.
-> 아주 좋아. 이번 주에 내가 요리한 것보다 많네.
+**WRONA:** Sehr gut. Und dein Essen ist mehr, als ich diese Woche gekocht habe.
+> 아주 좋아. 그리고 네 요리는 이번 주에 내가 한 것보다 많네.
 
 **HANNA:** Das kenne ich zu gut. Bei mir gibt es oft nur Müsli und kalten Kaffee, bis Yusuf mich zum Mittagessen zwingt.
 > 너무 잘 알아. 나는 유수프가 점심을 강요하기 전까지 뮤즐리와 식은 커피뿐일 때가 많아.

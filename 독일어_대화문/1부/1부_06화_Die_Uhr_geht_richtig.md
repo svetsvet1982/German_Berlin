@@ -18,7 +18,7 @@
 - **SEKRETAERIN** — Falk의 비서.
 - **EMPFANG** — 호텔 프런트 직원.
 
-## Szene 1 — Bäckerei in der Neustadt · 노이슈타트의 빵집, 수요일 아침 7시 반
+## Szene 1 — Bäckerei in der Neustadt · 노이슈타트의 빵집, 일요일 아침 7시 반
 
 **BAECKERIN:** Guten Morgen! Was darf es sein?
 > 좋은 아침이에요! 뭘 드릴까요?
@@ -47,8 +47,8 @@
 **BAECKERIN:** Verstanden. Hier essen oder einpacken?
 > 알겠어요. 여기서 드실래요, 포장해 드릴까요?
 
-**HANNA:** Bitte einpacken, ich habe gleich einen Termin.
-> 포장해 주세요, 곧 약속이 있어요.
+**HANNA:** Bitte einpacken, ich habe heute noch einen Termin.
+> 포장해 주세요, 오늘 약속이 있어요.
 
 **BAECKERIN:** Klar. Sechs Euro zwanzig, bitte.
 > 알겠어요. 육 유로 이십 센트예요.
@@ -72,7 +72,7 @@
 > 네, 대합실 바로 옆에요.
 
 **HANNA:** Wunderbar. Wie oft fahren sie denn?
-> 아주 좋네요. 얼마나 자주 와요?
+> 아주 좋네요. 얼마나 자주 오나요?
 
 **BAECKERIN:** Alle fünf bis zehn Minuten. Ihr Kaffee, Vorsicht, heiß!
 > 오 분에서 십 분마다요. 커피 여기 있어요, 조심하세요, 뜨거워요!
@@ -87,7 +87,7 @@
 ## Szene 2 — Hotelzimmer, kurz vor acht · 호텔 방, 8시 직전 (전화)
 
 **YUSUF:** Guten Morgen, Frau Krämer. Die Visitenkarten liegen im Businesscenter.
-> 좋은 아침이에요, Krämer 씨. 명함은 비즈니스 센터에 있어요.
+> 좋은 아침, Krämer 씨. 명함은 비즈니스 센터에 있어.
 
 **YUSUF:** Das Hotel hat sie auf die Rechnung gesetzt.
 > 호텔에서 객실 요금에 올려 놨어.
@@ -135,7 +135,7 @@
 > 간단하게 들리네. 하지만 아니지?
 
 **HANNA:** Nein, man wird ja selbst nervös. Drittens: Ich fasse zusammen.
-> 응, 자기가 초조해지거든. 셋째, 내가 정리해서 말해.
+> 응, 나 자신도 초조해지거든. 셋째, 내가 정리해서 말해.
 
 **YUSUF:** Wie meinst du das?
 > 무슨 뜻이야?
@@ -200,7 +200,7 @@
 **FAHRGAST:** Gott sei Dank. Ich kenne die Linien noch nicht.
 > 다행이에요. 노선을 아직 잘 몰라요.
 
-**HANNA:** Kein Problem. Sie steigen also nach dem Platz aus.
+**HANNA:** Kein Problem. Sie steigen nach dem Platz aus.
 > 괜찮아요. 광장 다음에 내리시면 돼요.
 
 **FAHRGAST:** Wann ist das ungefähr?
@@ -227,7 +227,7 @@
 **HANNA:** Das tut mir leid. Hoffentlich kann er Ihnen helfen.
 > 안됐네요. 의사가 도움이 되길 바라요.
 
-**FAHRGAST:** Und wo ist die Praxis denn?
+**FAHRGAST:** Danke. Und wo ist die Praxis denn?
 > 고마워요. 병원은 어디예요?
 
 **HANNA:** Links über die Ampel, zweites Haus.
@@ -248,8 +248,8 @@
 **FAHRGAST:** Mein Schwager war beim Wachdienst. Er sagt, der Job ist anstrengend.
 > 제 매제가 경비 회사에 있었어요. 힘든 일이래요.
 
-**HANNA:** Das stimmt. Oh, die nächste Haltestelle gehört schon Ihnen.
-> 맞아요. 아, 다음 정류장이 바로 손님 곳이에요.
+**HANNA:** Das stimmt. Oh, die nächste Haltestelle ist schon Ihre.
+> 맞아요. 아, 다음 정류장이 바로 내리실 곳이에요.
 
 **FAHRGAST:** Viel Erfolg bei Ihrem Gespräch, und danke noch mal!
 > 대화 잘되길 바라요, 다시 한번 고마워요!
@@ -266,8 +266,8 @@
 **HANNA:** Guten Morgen. Sabine Krämer aus Hamburg, ich habe ja um zehn Uhr einen Termin.
 > 좋은 아침이에요. 함부르크의 Sabine Krämer예요, 열 시에 약속이 있어요.
 
-**SEKRETAERIN:** Ja, ich habe Sie im Kalender. Herr Falk ist noch in einer Besprechung.
-> 네, 일정표에 있어요. Falk 씨는 아직 회의 중이세요.
+**SEKRETAERIN:** Ja, ich habe Sie im Kalender, obwohl heute Sonntag ist. Herr Falk ist noch in einer Besprechung.
+> 네, 일요일인데도 일정표에 있어요. Falk 씨는 아직 회의 중이세요.
 
 **HANNA:** Ach so. Kein Problem.
 > 아 그렇군요. 괜찮아요.
@@ -338,8 +338,8 @@
 **HANNA:** Ich habe mir Ihre Broschüre mal angesehen. Beeindruckend!
 > 책자를 봤어요. 인상적이네요!
 
-**FALK:** Zu viel Lob. Wir haben vor dreißig Jahren mit sechs Mann angefangen.
-> 과찬이에요. 삼십 년 전에 여섯 명으로 시작했어요.
+**FALK:** Zu viel Lob. Wir haben vor über dreißig Jahren mit sechs Mann angefangen.
+> 과찬이에요. 삼십 년도 더 전에 여섯 명으로 시작했어요.
 
 **HANNA:** Sechs Mann? Das glaubt man kaum.
 > 여섯 명이요? 요즘은 믿기 어렵네요.
@@ -395,8 +395,8 @@
 **HANNA:** Wir betreuen Logistikfirmen im Norden, die auch mal nach Sachsen wollen.
 > 북쪽의 물류 회사들을 맡고 있는데 작센에도 진출하려 해요.
 
-**FALK:** Ach so? Was bedeutet das?
-> 아, 그래요? 그게 무슨 의미죠?
+**FALK:** Ach so? Und was haben wir damit zu tun?
+> 아, 그래요? 그런데 저희와는 무슨 관계죠?
 
 **HANNA:** Ich suche Mitarbeiter, die ich nicht erst überprüfen muss.
 > 제가 새로 검증할 필요가 없는 직원들을 찾고 있어요.
@@ -413,7 +413,7 @@
 **FALK:** Was hört man denn über uns?
 > 우리 평판은 어떻다던가요?
 
-**HANNA:** Dass er sehr solide ist.
+**HANNA:** Dass Ihr Haus sehr solide ist.
 > 아주 견실하다고요.
 
 **FALK:** Von wem haben Sie das denn gehört?
@@ -705,9 +705,9 @@
 > 맞아요. 그 이름을 어디서 아세요?
 
 **KONRAD:** Aus einem Vermerk vor Jahren, ohne Zusammenhang. Ich genehmige dir sofort eine Dienstreise nach Zürich.
-> 몇 년 전 메모에서, 맥락 없이. 즉시 취리히 출장을 승인하마.
+> 몇 년 전 메모에서, 맥락 없이. 즉시 취리히 출장을 승인할게.
 
-**HANNA:** Das ging schneller, als ich dachte. Ich erwartete erst eine Abstimmung mit der Rechtsabteilung.
+**HANNA:** Das ging schneller, als ich dachte. Ich hatte erst eine Abstimmung mit der Rechtsabteilung erwartet.
 > 예상보다 빠르네요. 법무부서와 협의가 먼저일 줄 알았어요.
 
 **KONRAD:** Die bekommt eine Kopie. Judith bereitet das Rechtshilfeersuchen vor.
@@ -738,7 +738,7 @@
 > 더 중요한 건 돈의 흐름이야. Paul에게는 정식 경로로 통보할 거야.
 
 **HANNA:** Ja, das ist auch klüger.
-> 고마워요, 저도 그게 더 현명하다고 생각해요.
+> 네, 그게 더 현명하죠.
 
 **KONRAD:** Und Hanna, das war ein sauberes Gespräch.
 > 그리고 Hanna, 깔끔한 면담이었어.
@@ -765,7 +765,7 @@
 > 프랑크푸르트에서 한 번 환승해서 여덟 시간에서 아홉 시간쯤이에요.
 
 **EMPFANG:** Ich empfehle den Zug um sechs Uhr zwanzig. Dann sind Sie gegen fünfzehn Uhr dort.
-> 여섯 시 이십 분 열차를 추천드려요. 그러면 열다섯 시쯤 도착해요.
+> 여섯 시 이십 분 열차를 추천드려요. 그러면 오후 세 시쯤 도착해요.
 
 **HANNA:** Das passt gut. Ich will spätestens am frühen Abend dort sein.
 > 좋아요. 늦어도 저녁 이른 시간에 도착하고 싶어요.
@@ -836,9 +836,9 @@
 4. Ja, ich komme später darauf zurück, aus anderer Richtung.
    > 응, 나중에 다른 각도로 그 얘기로 돌아가.
 5. Kein Problem. Danke, dass Sie sich Zeit nehmen.
-   > 아, 괜찮아요. 시간 내 주셔서 감사해요.
+   > 괜찮아요. 시간 내 주셔서 감사해요.
 6. Ich genehmige dir sofort eine Dienstreise nach Zürich.
-   > 즉시 취리히 출장을 승인하마.
+   > 즉시 취리히 출장을 승인할게.
 7. Darf ich Ihnen einen Kaffee oder ein Wasser anbieten?
    > 커피나 물을 드릴까요?
 8. Links über die Ampel, zweites Haus. Habe ich das richtig verstanden?
@@ -855,12 +855,12 @@
 ### Antworten — 대답 바꿔 말하기
 | Frage (질문) | Antwort A | Antwort B | 한국어 (질문 / 대답) |
 |---|---|---|---|
-| Möchten Sie früh oder am späten Vormittag fahren? | Lieber früh. | Ich fahre lieber früh. | 일찍 가시겠어요, 오전 늦게 가시겠어요? / 일찍이 좋아요. |
-| Wie lange dauert hier eine Genehmigung? | Mit gutem Antrag drei bis vier Monate. | Drei bis vier Monate, wenn der Antrag gut ist. | 여기서 허가는 얼마나 걸리나요? / 신청서가 좋으면 석 달에서 넉 달이에요. |
-| Und wo ist die Praxis denn? | Links über die Ampel, im zweiten Haus. | Gehen Sie links über die Ampel, dort im zweiten Haus. | 병원은 어디예요? / 왼쪽 신호등을 건너 두 번째 건물이에요. |
-| Wie oft fahren sie denn? | Alle fünf bis zehn Minuten. | Ungefähr alle fünf bis zehn Minuten. | 얼마나 자주 와요? / 오 분에서 십 분마다요. |
-| War es klug, die Einladung abzulehnen? | Ich denke schon. | Ja, ich denke schon, wer sofort zusagt, wirkt zu neugierig. | 초대를 거절한 건 현명했어? / 그렇게 생각해. |
-| Haben Sie denn hier einen Termin? | Ja, einen harmlosen Geschäftstermin. | Ja, ein Gespräch über Sicherheitsfragen. | 여기 약속이 있으세요? / 네, 무난한 업무 약속이에요. |
+| Möchten Sie früh oder am späten Vormittag fahren? | Lieber früh. | Ich fahre lieber früh. | 일찍 가시겠어요, 오전 늦게 가시겠어요? / 일찍이 좋아요. / 저는 일찍 가는 게 좋아요. |
+| Wie lange dauert hier eine Genehmigung? | Mit gutem Antrag drei bis vier Monate. | Drei bis vier Monate, wenn der Antrag gut ist. | 여기서 허가는 얼마나 걸리나요? / 신청서가 좋으면 석 달에서 넉 달이에요. / 신청서가 좋으면 석 달에서 넉 달 걸려요. |
+| Und wo ist die Praxis denn? | Links über die Ampel, im zweiten Haus. | Gehen Sie links über die Ampel, dort im zweiten Haus. | 병원은 어디예요? / 왼쪽 신호등을 건너 두 번째 건물이에요. / 왼쪽 신호등을 건너서 저기 두 번째 건물이에요. |
+| Wie oft fahren sie denn? | Alle fünf bis zehn Minuten. | Ungefähr alle fünf bis zehn Minuten. | 얼마나 자주 오나요? / 오 분에서 십 분마다요. / 대략 오 분에서 십 분마다요. |
+| War es klug, die Einladung abzulehnen? | Ich denke schon. | Ja, ich denke schon, wer sofort zusagt, wirkt zu neugierig. | 초대를 거절한 건 현명했어? / 그렇게 생각해. / 응, 그렇게 생각해, 바로 수락하면 너무 궁금해 보이거든. |
+| Haben Sie denn hier einen Termin? | Ja, einen harmlosen Geschäftstermin. | Ja, ein Gespräch über Sicherheitsfragen. | 이 근처에 약속이 있으세요? / 네, 무난한 업무 약속이에요. / 네, 보안 문제에 관한 면담이에요. |
 
 ## 화 끝 한 줄 (Cliffhanger)
 "Eichenhain. Das ist ein Name, der mir etwas sagt. Ich genehmige dir sofort eine Dienstreise nach Zürich." — Konrad schickt Hanna ohne Zögern in die Schweiz, dem Geld hinterher.

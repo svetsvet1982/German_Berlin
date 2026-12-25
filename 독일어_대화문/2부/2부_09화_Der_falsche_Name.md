@@ -4,7 +4,7 @@
 - 무대: 빈 안전 아파트와 단기 임대 아파트, 빈 중앙역, 프라하행 열차
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 위장 신분(Legende, Cover-Identität) 준비 — 이력의 일관성, 부분적 진실, 확인 가능한 흔적, 예상 질문 리허설, 접촉 암구호
-- 일상 대화 장면: Szene 1 (단기 임대 아파트 키 인계와 집 구하기 대화), Szene 8 (중앙역 매표소에서 열차표 구입)
+- 일상 대화 장면: Szene 1 (단기 임대 아파트 키 인계와 집 구하기 대화), Szene 9 (중앙역 매표소에서 열차표 구입), Szene 10 (역 빵집에서 음식 주문과 계산)
 - 이전 화 요약: 8화에서 Sven은 재단 네트워크를 지도화했고(린덴호프·알펜로제·아이히발트, 두 로펌, 한 연구소), «제3 노드»의 비중을 낮추자고 했다. 지도 끝에는 프라하의 «Kanzlei Weiß-Kral»이 표기되었고, 그곳에서 7년간 일했던 변호사 Tomáš Vrba가 팀에 필요한 전문가로 떠올랐다.
 - 다음 화 후크: 프라하에서 접촉할 Alena Svobodová의 암구호를 외운 채 열차가 출발한다.
 
@@ -70,11 +70,8 @@
 **YUSUF:** Die ist tadellos. Aber wir fotografieren trotzdem mal alles.
 > 주방은 깨끗해. 그래도 전부 사진으로 남기자.
 
-**VERMIETERIN:** Das trage ich ein, danke.
-> 적어 둘게요, 고맙습니다.
-
-**VERMIETERIN:** Der Fleck war schon beim letzten Mieter da. Den Wasserhahn lasse ich diese Woche richten.
-> 얼룩은 전 세입자 때부터 있었어요. 수도꼭지는 이번 주에 고쳐 놓을게요.
+**VERMIETERIN:** Das trage ich ein, danke. Der Fleck war schon beim letzten Mieter da. Den Wasserhahn lasse ich diese Woche richten.
+> 적어 둘게요, 고맙습니다. 얼룩은 전 세입자 때부터 있었어요. 수도꼭지는 이번 주에 고쳐 놓을게요.
 
 **HANNA:** Gut. Ich unterschreibe das Übergabeprotokoll, sobald beide Mängel mit Foto beigefügt sind.
 > 좋아요. 두 하자가 사진과 함께 첨부되면 인수 확인서에 서명하겠습니다.
@@ -94,11 +91,8 @@
 **VERMIETERIN:** Braun ist Bioabfall, schwarz der Rest.
 > 갈색은 음식물, 검은색은 나머지예요.
 
-**HANNA:** Also gelb, blau, braun und schwarz.
-> 그러니까 노랑, 파랑, 갈색, 검정이네요.
-
-**HANNA:** Und die Nachbarn? Wir telefonieren manchmal.
-> 이웃은요? 저희가 가끔 통화를 해서요.
+**HANNA:** Also gelb, blau, braun und schwarz. Und die Nachbarn? Wir telefonieren manchmal.
+> 그러니까 노랑, 파랑, 갈색, 검정이네요. 이웃은요? 저희가 가끔 통화를 해서요.
 
 **VERMIETERIN:** Unten wohnt ein schwerhöriger Herr, das geht schon. Gegenüber wohnt eine Studentin, nett, aber nie da.
 > 아래층은 귀가 어두운 노신사라 괜찮아요. 맞은편엔 여대생이 사는데, 친절하지만 거의 집에 없어요.
@@ -110,7 +104,7 @@
 > 공유기도 있나요?
 
 **VERMIETERIN:** Ja, der gehört zur Wohnung. Das Passwort steht unten drauf. Falls Sie länger bleiben: Bei meinem Bruder wird im Herbst eine Dreizimmerwohnung frei.
-> 네, 집에 딸려 있어요. 비밀번호는 아래쪽에 적혀 있고요. 더 오래 계실 거면, 제 오빠 집에서 가을에 방 세 개짜리가 비어요.
+> 네, 집에 딸려 있어요. 비밀번호는 아래쪽에 적혀 있고요. 더 오래 계실 거면, 제 형제가 맡은 집에서 가을에 방 세 개짜리가 비어요.
 
 **HANNA:** Ach, das merke ich mir. Danke!
 > 아, 기억해 둘게요. 고맙습니다!
@@ -161,11 +155,8 @@
 
 ## Szene 3 — Warum er ging · 왜 떠났는가, 이른 오후
 
-**EFRAIM:** Herr Magister, ich frage ohne Umschweife. Warum haben Sie die Kanzlei Weiß-Kral nach sieben Jahren verlassen?
-> 변호사님, 돌려 말하지 않고 묻겠습니다. 왜 칠 년 뒤에 바이스-크랄 사무소를 떠나셨습니까?
-
-**EFRAIM:** Und was haben Sie dort gesehen?
-> 그리고 거기서 무엇을 보셨습니까?
+**EFRAIM:** Herr Magister, ich frage ohne Umschweife. Warum haben Sie die Kanzlei Weiß-Kral nach sieben Jahren verlassen? Und was haben Sie dort gesehen?
+> 변호사님, 돌려 말하지 않고 묻겠습니다. 왜 칠 년 뒤에 바이스-크랄 사무소를 떠나셨습니까? 그리고 거기서 무엇을 보셨습니까?
 
 **TOMAS:** Das ist doch keine Frage, das ist ein Verhör mit gutem Benehmen.
 > 질문이 아니라 예의 바른 심문이군요.
@@ -197,7 +188,7 @@
 **SVEN:** Ein Lächeln statt einer Antwort. Die Antwort steht also auf einem anderen Konto. Aber warum haben Sie danach keine Anzeige erstattet?
 > 대답 대신 미소라. 그럼 대답은 다른 계좌에 있다는 뜻이네요. 그런데 왜 그 뒤에 고발하지 않으셨어요?
 
-**TOMAS:** Weil ich eben nichts in der Hand hatte. Nur ein ungutes Gefühl.
+**TOMAS:** Weil ich nichts in der Hand hatte. Nur ein ungutes Gefühl.
 > 손에 쥔 게 없었으니까요. 불쾌한 예감뿐이었죠.
 
 **TOMAS:** Wer ohne Beweise Anzeige erstattet, beendet seine Karriere. Ich bin Zyniker, aber kein Dummkopf.
@@ -209,11 +200,11 @@
 **TOMAS:** Zwei Dinge. Erstens hat mir Frau Becker über ihre Vorgesetzte einen Brief geschrieben.
 > 두 가지입니다. 첫째, 베커 씨가 상관을 통해 제게 편지를 보냈어요.
 
-**EFRAIM:** Na, das ist allerdings ungewöhnlich.
-> 그건 확실히 드문 일입니다.
+**EFRAIM:** Über ihre Vorgesetzte? Das ist allerdings ein ungewöhnlicher Weg.
+> 상관을 통해서요? 확실히 드문 경로군요.
 
-**TOMAS:** Der hat nicht gedroht, sondern gefragt. Das ist ungewöhnlich. Zweitens wurden vor zwei Monaten Einbruchsversuche in meiner Kanzlei gemeldet.
-> 협박하지 않고 물었죠. 드문 일입니다. 둘째, 두 달 전 제 사무소에 침입 시도가 신고되었습니다.
+**TOMAS:** Der Brief hat nicht gedroht, sondern gefragt. Das ist auch ungewöhnlich. Zweitens wurden vor zwei Monaten Einbruchsversuche in meiner Kanzlei gemeldet.
+> 그 편지는 협박하지 않고 물었죠. 그것도 드문 일입니다. 둘째, 두 달 전 제 사무소에 침입 시도가 신고되었습니다.
 
 **TOMAS:** Ich glaube nicht an Zufälle, die so höflich auftreten.
 > 저는 그렇게 예의 바르게 나타나는 우연은 믿지 않습니다.
@@ -239,8 +230,8 @@
 **YUSUF:** Ein Notariat im selben Haus, seit zweitausendachtzehn. Zufall?
 > 같은 건물의 공증 사무소고, 2018년부터요. 우연인가요?
 
-**TOMAS:** Nein, das Haus gehört einem Immobilienfonds. Der vermietet an jeden, der pünktlich zahlt.
-> 아니요, 그 건물은 부동산 펀드 소유예요. 제때 내는 사람이면 누구에게나 임대하죠.
+**TOMAS:** Zufall, ja. Das Haus gehört einem Immobilienfonds. Der vermietet an jeden, der pünktlich zahlt.
+> 우연이죠. 그 건물은 부동산 펀드 소유예요. 제때 내는 사람이면 누구에게나 임대하죠.
 
 **YUSUF:** Na ja, das kann sein.
 > 뭐, 그럴 수도 있겠네요.
@@ -323,7 +314,7 @@
 > 대화는 반드시 제3자가 입회한 상태에서 하고, 모든 대화는 메모로 남겨.
 
 **HANNA:** Verstanden. Herr Landau oder Herr Albrecht sind immer dabei. Die Vermerke schreibe ich am selben Abend.
-> 알겠어. 란다우 씨나 알브레히트 씨가 항상 동석할게. 메모는 그날 저녁에 쓸게.
+> 알겠어. 란다우 씨나 알브레히트 씨가 항상 동석할 거야. 메모는 그날 저녁에 쓸게.
 
 **JUDITH:** Und keine Zusagen, die du nicht erfüllen kannst. Weder Straffreiheit noch Immunität.
 > 그리고 지킬 수 없는 약속은 하지 마. 형사 면책도 불기소 보장도 안 돼.
@@ -334,14 +325,11 @@
 **JUDITH:** Das sage ich in aller Deutlichkeit, Herr Vrba. Niemand soll später behaupten, wir hätten Sie in die Irre geführt.
 > 아주 분명하게 말씀드립니다, 브르바 씨. 나중에 우리가 오도했다는 말이 나오면 안 되니까요.
 
-**TOMAS:** Ich schätze Ihre Offenheit. Ein Jurist ohne Versprechen ist ein Jurist, dem man glauben kann. Meine Bedingungen schicke ich Ihnen heute Abend schriftlich.
-> 솔직함에 감사합니다. 약속하지 않는 법률가는 믿을 수 있는 법률가죠. 제 조건은 오늘 저녁 서면으로 보내 드리겠습니다.
+**TOMAS:** Ich schätze Ihre Offenheit. Ein Jurist ohne Versprechen ist ein Jurist, dem man glauben kann. Meine Bedingungen nenne ich dem Team gleich mündlich und schicke sie Ihnen heute Abend schriftlich.
+> 솔직함에 감사합니다. 약속하지 않는 법률가는 믿을 수 있는 법률가죠. 제 조건은 팀에 곧 구두로 말하고, 오늘 저녁 서면으로 보내 드리겠습니다.
 
-**JUDITH:** Gut, bis später.
-> 좋아요, 그럼 나중에.
-
-**JUDITH:** Und denk daran: Dein Aufenthalt in Prag steht unter Vorbehalt, bis ich Konrads Gegenzeichnung habe.
-> 그리고 잊지 마. 콘라트의 부서가 올 때까지 네 프라하 체류는 유보 상태야.
+**JUDITH:** Gut, bis später. Und denk daran: Dein Aufenthalt in Prag steht unter Vorbehalt, bis ich Konrads Gegenzeichnung habe.
+> 좋아요, 그럼 나중에. 그리고 잊지 마. 콘라트의 부서(副署)를 받을 때까지 네 프라하 체류는 유보 상태야.
 
 ## Szene 5 — Bedingungen und ein Name · 조건, 그리고 하나의 이름, 늦은 오후
 
@@ -373,7 +361,7 @@
 > 접니다. 감독은 한나 씨와 변경 기록으로 이뤄져요.
 
 **SVEN:** Jede Ausgabe mit Beleg, jede Rückzahlung mit Gegenzeichnung. Zeigen Sie mir gern Lücken.
-> 모든 지출은 영수증과, 모든 환급은 부서와 함께예요. 빈틈이 있으면 알려 주세요.
+> 모든 지출은 영수증과, 모든 환급은 공동 서명과 함께예요. 빈틈이 있으면 알려 주세요.
 
 **TOMAS:** Gern. Aber sagen Sie, Frau Becker: Wer sind die wirtschaftlich Berechtigten hinter dem Eichwald-Fonds?
 > 그러죠. 그런데 베커 씨, 아이히발트 펀드 뒤의 실질 수익자는 누굽니까?
@@ -406,19 +394,19 @@
 > 어떻게 알아낸 거야?
 
 **SVEN:** Aus den Zahlen. Die Quartalsgebühren sind auf den Cent immer gleich.
-> 숫자로요. 분기 수수료는 1센트 단위까지 늘 같아요.
+> 숫자로. 분기 수수료는 1센트 단위까지 늘 같아.
 
 **SVEN:** Ich habe die Quersummen der Überweisungsreferenzen verglichen. Das ergab die Initialen W. A.
-> 송금 참조 번호의 합계를 비교했더니 이니셜 W. A.가 나왔어요.
+> 송금 참조 번호의 합계를 비교했더니 이니셜 W. A.가 나왔어.
 
 **EFRAIM:** Erstaunlich, Herr Albrecht. Sie sind Rechenkünstler oder ein sehr guter Ratespieler.
 > 놀랍습니다, 알브레히트 씨. 계산의 달인이거나 아주 뛰어난 어림짐작꾼이시군요.
 
-**SVEN:** Ein faires Versprechen. Zahlen sind geschwätzig, wenn man lange zuhört.
-> 공정한 약속이에요. 숫자는 오래 귀 기울이면 수다스러워지거든요.
+**SVEN:** Ein faires Urteil. Zahlen sind geschwätzig, wenn man lange zuhört.
+> 공정한 평가예요. 숫자는 오래 귀 기울이면 수다스러워지거든요.
 
-**SVEN:** Aber das sind keine Beweise, nur Hinweise. Bitte schreiben Sie das ins Protokoll.
-> 하지만 증거가 아니라 단서일 뿐이에요. 조서에 그렇게 적어 주세요.
+**SVEN:** Aber das sind keine Beweise, nur Hinweise. Bitte schreibt das ins Protokoll.
+> 하지만 증거가 아니라 단서일 뿐이에요. 조서에 그렇게 적어 줘.
 
 **HANNA:** Wir vermerken es als „Hinweis aus Berechnung, unbestätigt“. Da Yusuf sagt, der Name stimmt, lassen wir Judith die Freigabe nachträglich erteilen.
 > „계산에서 나온 미확인 단서“로 기록하죠. 유수프 말로는 이름이 맞으니, 유디트가 승인을 사후에 하게 하죠.
@@ -456,7 +444,7 @@
 > 반면에 정직한 사람치고는 상대편의 수법을 너무 잘 압니다.
 
 **SVEN:** Ich sehe es nüchtern. Wir brauchen jemanden, der die Konstruktionen lesen kann.
-> 저는 냉정하게 봐요. 구조를 읽을 수 있는 사람이 필요한데,
+> 저는 냉정하게 봐요. 구조를 읽을 수 있는 사람이 필요해요.
 
 **HANNA:** Gut, das ist ein Argument.
 > 좋아요, 그건 일리 있는 말이에요.
@@ -464,7 +452,7 @@
 **SVEN:** Das kann hier sonst niemand. Und Vrba hat die Verfahren selbst vorgeschlagen.
 > 여기선 아무도 못 해요. 게다가 그 절차를 브르바가 직접 제안했고요.
 
-**YUSUF:** Ich habe da halt ein ungutes Gefühl wegen des Einbruchsversuchs.
+**YUSUF:** Ich habe da ein ungutes Gefühl wegen des Einbruchsversuchs.
 > 그래도 난 침입 시도가 찜찜해.
 
 **YUSUF:** Wenn es stimmt, ist er im Visier. Dann ziehen wir ihn in unsere Spur, und die ist nicht sauber.
@@ -523,11 +511,8 @@
 **TOMAS:** Gut, und weiter?
 > 좋습니다, 그래서요?
 
-**TOMAS:** Sauber. Warum Prag, und warum jetzt?
-> 깔끔하군요. 왜 프라하이고, 왜 지금입니까?
-
-**TOMAS:** Prag hat genug deutschsprachige Übersetzer. Man reist nicht ohne Auftrag.
-> 프라하에는 독일어 번역가가 충분합니다. 의뢰 없이는 오지 않죠.
+**TOMAS:** Warum Prag, und warum jetzt? Prag hat genug deutschsprachige Übersetzer. Man reist nicht ohne Auftrag.
+> 왜 프라하이고, 왜 지금입니까? 프라하에는 독일어 번역가가 충분합니다. 의뢰 없이는 오지 않죠.
 
 **HANNA:** Ich habe einen Auftrag von einer Hamburger Kanzlei. Ihr Mandant lässt die Satzungen mehrerer mitteleuropäischer Stiftungen vergleichen.
 > 함부르크의 한 사무소에서 의뢰를 받았어요. 그 의뢰인이 중부 유럽 여러 재단의 정관을 비교하게 하거든요.
@@ -542,10 +527,10 @@
 > 그럼 제가 함부르크에 전화하면 뭘 알게 됩니까?
 
 **YUSUF:** Das ist mein Teil. Die Kanzlei heißt Lenhart und Partner, seit achtzehn Jahren. Website, Impressum, eine Rufnummer mit einer Dame im Sekretariat.
-> 그건 내 몫이야. 사무소 이름은 렌하르트 앤 파트너고, 18년 됐어. 웹사이트, 법적 고지, 비서실의 한 부인에게 연결되는 번호가 있어.
+> 그건 제 몫입니다. 사무소 이름은 렌하르트 앤 파트너이고, 18년 됐습니다. 웹사이트, 법적 고지, 비서실의 한 부인에게 연결되는 번호가 있습니다.
 
 **YUSUF:** Die bestätigt, dass Frau Berger für sie arbeitet, und kennt drei frühere Aufträge.
-> 그분이 베르거 씨가 일한다고 확인해 주고, 이전 의뢰 세 건도 알아.
+> 그분이 베르거 씨가 일한다고 확인해 주고, 이전 의뢰 세 건도 압니다.
 
 **TOMAS:** Solide. Aber eine Legende lebt von den Details, nicht vom Gerüst. Was kostet eine Normzeile, und wie viele Zeilen schaffen Sie am Tag?
 > 탄탄하군요. 하지만 위장 신분은 뼈대가 아니라 세부로 삽니다. 표준 행당 번역료는 얼마고, 하루에 몇 줄을 하십니까?
@@ -553,8 +538,8 @@
 **HANNA:** Bei Fachtexten einen Euro neunzig. An einem guten Tag schaffe ich dreihundert Zeilen.
 > 전문 텍스트는 1유로 90센트예요. 좋은 날엔 300줄쯤 하고요.
 
-**HANNA:** Das sind vier Normseiten. Bei Eilaufträgen nehme ich fünfzig Prozent Aufschlag.
-> 표준 쪽으로 네 쪽이죠. 급한 의뢰는 50퍼센트 할증을 받아요.
+**HANNA:** Das sind gut neun Normseiten. Bei Eilaufträgen nehme ich fünfzig Prozent Aufschlag.
+> 표준 쪽으로 아홉 쪽 남짓이죠. 급한 의뢰는 50퍼센트 할증을 받아요.
 
 **TOMAS:** Gut. Und wenn jemand Ihren Stempel sehen will? Gerichtlich ermächtigte Übersetzer haben einen, und in Prag fragt man danach.
 > 좋습니다. 그럼 누가 도장을 보자고 하면요? 법원이 인정한 번역가에게는 도장이 있고, 프라하에서는 그걸 묻습니다.
@@ -580,8 +565,8 @@
 **TOMAS:** Na, und die Straßenbahn?
 > 그래서 전차는요?
 
-**HANNA:** Und Straßenbahn gibt es in Hamburg seit den Siebzigern nicht mehr. Man nimmt U-Bahn oder Fähre.
-> 그리고 함부르크에는 70년대부터 전차가 없어요. 지하철이나 페리를 타요.
+**HANNA:** Straßenbahn gibt es in Hamburg seit den Siebzigern nicht mehr. Man nimmt U-Bahn oder Fähre.
+> 함부르크에는 70년대부터 전차가 없어요. 지하철이나 페리를 타요.
 
 **TOMAS:** Ausgezeichnet. Das war meine Falle. Jeder Hamburger hätte den Fehler bemerkt.
 > 훌륭합니다. 그게 제 함정이었어요. 함부르크 사람이면 누구나 그 실수를 알아챘을 겁니다.
@@ -655,7 +640,7 @@
 > 참, 프라하 경찰이 답을 줬어. 사건 번호는 진짜 있어.
 
 **YUSUF:** Und Judith schreibt, Konrad hat gegengezeichnet. Prag steht nicht mehr unter Vorbehalt.
-> 그리고 유디트 말로는 콘라트가 부서했대. 프라하행은 더 이상 유보 상태가 아니야.
+> 그리고 유디트 말로는 콘라트가 공동 서명했대. 프라하행은 더 이상 유보 상태가 아니야.
 
 **HANNA:** Gut. Dann reisen wir morgen früh.
 > 좋아. 그럼 내일 아침에 떠나자.
@@ -686,8 +671,8 @@
 
 ## Szene 9 — Am Fahrkartenschalter · 중앙역 매표소, 아침
 
-**SCHALTERBEAMTER:** Guten Morgen, was kann ich für Sie tun? Nach Prag? Ein anderer Zug hat heute Vormittag wegen einer Signalstörung Verspätung.
-> 안녕하세요, 무엇을 도와드릴까요? 프라하요? 오늘 오전에 다른 열차 한 대가 신호 장애로 지연돼요.
+**SCHALTERBEAMTER:** Guten Morgen, was kann ich für Sie tun? Übrigens hat ein anderer Zug heute Vormittag wegen einer Signalstörung Verspätung.
+> 안녕하세요, 무엇을 도와드릴까요? 참고로 오늘 오전에 다른 열차 한 대가 신호 장애로 지연돼요.
 
 **HANNA:** Guten Morgen. Ich brauche zwei Fahrkarten nach Prag, Railjet um zehn Uhr zweiundzwanzig.
 > 안녕하세요. 10시 22분 레일젯으로 프라하행 표 두 장 주세요.
@@ -748,7 +733,7 @@
 **HANNA:** Genau, zwei Kollegen. Wir bewegen uns unauffällig.
 > 맞아요, 동료 둘이에요. 눈에 띄지 않게 움직여요.
 
-**BÄCKERIN:** Also, zwei Kornspitz, ein Kaffee, ein Tee. Das macht neun Euro dreißig.
+**BÄCKERIN:** Zwei Kornspitz, ein Kaffee, ein Tee. Das macht neun Euro dreißig.
 > 콘슈피츠 두 개, 커피, 차예요. 합계 9유로 30센트입니다.
 
 **TOMAS:** Ich übernehme das. Hier sind zehn Euro, der Rest ist für Sie.
@@ -775,7 +760,7 @@
 > 베커 씨, 아니, 베르거 씨. 누가 듣고 있을 땐 제 직함으로 부르지 마세요.
 
 **HANNA:** Verstanden. Ab hier bin ich Johanna, und Sie sind ein Kollege aus Prag.
-> 알겠습니다. 여기서부터 저는 요하나고, 변호사님은 프라하의 동료예요.
+> 알겠습니다. 여기서부터 저는 요하나고, 브르바 씨는 프라하의 동료예요.
 
 **HANNA:** Sie helfen mir bei einer Übersetzungsfrage. Wie soll ich Sie nennen?
 > 번역 문제를 도와주시는 거고요. 어떻게 부르면 될까요?
@@ -792,7 +777,7 @@
 **TOMAS:** Ja. Sie fragen: „Entschuldigung, hat die Archivbibliothek heute noch geöffnet?“ Sie antwortet: „Nur bis vier, aber das Lesezimmer im Hof ist länger offen.“
 > 네. 이렇게 물으세요. „실례합니다, 기록 도서관이 오늘 아직 열려 있나요?“ 그녀는 „4시까지만이지만 마당의 열람실은 더 오래 열려 있어요“라고 답해요.
 
-**TOMAS:** Oder halt eine Variante, in der vier und Hof vorkommen.
+**TOMAS:** Oder eine Variante, in der vier und Hof vorkommen.
 > 아니면 4와 마당이 나오는 변형으로 답하죠.
 
 **HANNA:** Und meine Antwort? Eine Losung ohne Gegenlosung wäre ja nur eine Frage.
@@ -829,7 +814,7 @@
 > 게다가 그녀는 꼭 하지 않아도 되는 호의를 한 번 베풀었어요. 그건 잊지 않습니다.
 
 **HANNA:** Dann nehme ich Ihre Unsicherheit mit ins Gepäck. Noch etwas vor der Grenze: In meinem Notizbuch steht eine Nummer, die ich nicht ansehen darf.
-> 그럼 변호사님의 불확실함도 짐에 넣어 가겠습니다. 국경 전에 하나만 더요. 제 수첩에는 봐서는 안 되는 번호가 하나 있어요.
+> 그럼 브르바 씨의 불확실함도 짐에 넣어 가겠습니다. 국경 전에 하나만 더요. 제 수첩에는 봐서는 안 되는 번호가 하나 있어요.
 
 **HANNA:** Sie gehört nicht zu diesem Fall.
 > 이 사건과는 관계가 없는 번호예요.
@@ -878,7 +863,7 @@
 | 5 | von der Verschwiegenheitspflicht entbunden werden | 비밀유지 의무에서 해제되다 |
 | 6 | die wirtschaftlich Berechtigten | 실질 수익자 |
 | 7 | ein beratender Experte | 자문 전문가 |
-| 8 | als Zeuge vernommen werden | 증인으로 신문받다 |
+| 8 | jemanden als Zeugen vernehmen | 증인으로 신문하다 |
 | 9 | die Kaution zurückerstatten | 보증금을 반환하다 |
 | 10 | das Übergabeprotokoll unterschreiben | 인수 확인서에 서명하다 |
 | 11 | die Zählerstände festhalten | 계량기 수치를 기록하다 |

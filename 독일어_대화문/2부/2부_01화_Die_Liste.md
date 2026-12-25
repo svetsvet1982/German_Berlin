@@ -38,8 +38,8 @@
 **HANNA:** Also, die Nummer, die in der Findkartei des Archivs fehlt, lautet 4471/68.
 > 그러니까 보관소 색인 카드에서 빠져 있던 번호는 4471/68이에요.
 
-**KONRAD:** Ach so. Und woher weißt du das?
-> 아, 그래. 그건 어떻게 알았니?
+**KONRAD:** Verstehe. Und woher weißt du das?
+> 알겠다. 그건 어떻게 알았니?
 
 **HANNA:** Ines Lorenz hat sie am Freitag mit den Registerkarten abgeglichen und mich gestern Abend angerufen.
 > 이네스 로렌츠가 금요일에 등록부 카드와 대조했고, 어젯밤 제게 전화를 줬어요.
@@ -63,7 +63,7 @@
 > 제 어머니예요.
 
 **KONRAD:** Renate. Das wiegt schwer, Hanna.
-> 레나테라니. 무겁구나, 한나.
+> 레나테라니… 무거운 일이구나, 한나.
 
 **KONRAD:** Gibt es denn irgendeinen Zweifel an der Zuordnung?
 > 대응 관계에 조금이라도 의문이 있니?
@@ -89,8 +89,8 @@
 **KONRAD:** Warum denn?
 > 왜 그랬니?
 
-**HANNA:** Dann bin ich eben keine Ermittlerin mehr, sondern eine Tochter, die etwas wissen will.
-> 그러면 저는 말 그대로 수사관이 아니라 뭔가 알고 싶은 딸이 되니까요.
+**HANNA:** Dann bin ich keine Ermittlerin mehr, sondern eine Tochter, die etwas wissen will.
+> 그러면 저는 수사관이 아니라 뭔가 알고 싶은 딸이 되니까요.
 
 **KONRAD:** Das ist vernünftig. Ich habe Frau Maier schon für zehn Uhr in den Besprechungsraum gebeten.
 > 현명하구나. 마이어 검사를 이미 열 시에 회의실로 불러 놨다.
@@ -102,7 +102,7 @@
 > 사실 그랬지. 이 일은 오늘 안에 서면으로 남길 거다.
 
 **HANNA:** Gut. Ich bereite den Vermerk vor, damit Frau Maier um zehn etwas Schriftliches hat.
-> 좋아요. 열 시에 마이어 씨가 서면 자료를 받도록 메모를 미리 준비할게요.
+> 좋아요. 열 시에 마이어 검사님이 서면 자료를 받도록 메모를 미리 준비할게요.
 
 **KONRAD:** Schreib nur auf, was du sicher weißt, und keine Vermutungen über deine Mutter, ja?
 > 네가 확실히 아는 것만 적고, 어머니에 대한 추측은 쓰지 마라, 알겠지?
@@ -166,7 +166,7 @@
 **HANNA:** Und wie lange gilt das? Auch, wenn sich die Ermittlungen ausdehnen?
 > 그 조치는 언제까지입니까? 수사가 넓어져도 그런가요?
 
-**JUDITH:** Bis ich es ausdrücklich aufhebe. Ändert sich der Gegenstand, prüfen wir eben neu.
+**JUDITH:** Bis ich es ausdrücklich aufhebe. Ändert sich der Gegenstand, prüfen wir neu.
 > 제가 명시적으로 해제할 때까지입니다. 수사 대상이 바뀌면 다시 검토합니다.
 
 **HANNA:** Einverstanden. Ich unterschreibe noch heute.
@@ -208,8 +208,8 @@
 **HANNA:** Externe Fachleute, die niemandem im Haus verpflichtet sind: Dokumente, Finanzen, Recht, Geschichte und Ermittlung.
 > 조직 내 누구에게도 얽매이지 않는 외부 전문가입니다. 문서, 재정, 법, 역사, 수사 분야요.
 
-**KONRAD:** Ich genehmige das. Wir bilden also eine Arbeitsgruppe, intern «Arbeitsgruppe Septett».
-> 승인합니다. 그러니 작업반을 구성하고, 내부 명칭은 «Arbeitsgruppe Septett»입니다.
+**KONRAD:** Ich genehmige das. Wir bilden eine Arbeitsgruppe, intern «Arbeitsgruppe Septett».
+> 승인합니다. 작업반을 구성하되, 내부 명칭은 «Arbeitsgruppe Septett»로 합니다.
 
 **KONRAD:** Nach außen gibt es sie nicht. Jeder Kandidat muss vorher die Sicherheitsüberprüfung durchlaufen.
 > 대외적으로는 존재하지 않습니다. 모든 후보는 사전에 신원 검증을 거칩니다.
@@ -231,8 +231,8 @@
 **YUSUF:** Da bist du ja. Ich hab die Tafel schon vorbereitet.
 > 왔구나. 칠판 벌써 준비해 놨어.
 
-**YUSUF:** Sieben Kästchen, und in sechs steht erst mal nur ein Fragezeichen. Ich nenne sie die Septett-Tafel.
-> 상자 일곱 개인데 여섯 개엔 일단 물음표뿐이야. 이름하여 셉텟 칠판.
+**YUSUF:** Sieben Kästchen, und in fünf steht erst mal nur ein Fragezeichen. Ich nenne sie die Septett-Tafel.
+> 상자 일곱 개인데 다섯 개엔 일단 물음표뿐이야. 이름하여 셉텟 칠판.
 
 **HANNA:** Klingt, als hätten wir ein kleines Orchester.
 > 우리가 작은 오케스트라를 꾸린 것처럼 들리네.
@@ -259,7 +259,7 @@
 > 나중에 호감이 아니라 전문성으로 골랐다고 말할 수 있어야 하니까.
 
 **YUSUF:** Ich hab es wie ein Suchproblem behandelt. Wer hat denn mehr als zwei saubere Arbeiten zum Thema veröffentlicht?
-> 검색 문제처럼 다뤘어. 해당 주제로 깨끗한 논문을 둘 넘게 낸 사람이 누구냐 하는 식으로.
+> 검색 문제처럼 다뤘어. 해당 주제로 흠 없는 논문을 둘 넘게 낸 사람이 누구냐 하는 식으로.
 
 **YUSUF:** Einen hab ich übrigens ausgeschlossen.
 > 참, 한 명은 뺐어.
@@ -280,7 +280,7 @@
 > 제외한 사람은 전부 기록해 둘게.
 
 **HANNA:** Die Gründe dürfen aber niemanden bloßstellen. Es geht um Eignung, nicht um Urteile über Menschen.
-> 하지만 이유가 누구도 망신 주면 안 돼. 적합성이 문제지 사람에 대한 평가가 아니니까.
+> 하지만 이유가 누구에게도 망신이 되면 안 돼. 적합성이 문제지 사람에 대한 평가가 아니니까.
 
 **YUSUF:** Na klar. Jetzt kommt der unangenehme Teil.
 > 당연하지. 이제 불편한 부분이야.
@@ -292,7 +292,7 @@
 > 「딱 한 시간」이라는데, 파울에게 그건 두세 시간이잖아.
 
 **HANNA:** Wir haben Zeit. Wichtiger ist, dass die Prüfung vollständig ist.
-> 시간은 있잖아. 중요한 건 검증이 빠짐없이 이뤄지는 거야.
+> 시간은 있어. 중요한 건 검증이 빠짐없이 이뤄지는 거야.
 
 **YUSUF:** Die Anfragen sind schon vorbereitet. Aber sag mal ehrlich, Hanna: Wie geht es dir?
 > 질문들은 이미 써 뒀어. 그런데 한나, 솔직히 말해 봐. 넌 어때?
@@ -348,8 +348,8 @@
 **HANNA:** Ganz sicher.
 > 분명히.
 
-**YUSUF:** Dann schreib ich es dazu. Vier Kriterien, acht Kandidaten und eine Chefin, die nachts Tafeln diktiert.
-> 그럼 적어 놓을게. 기준 넷, 후보 여덟, 그리고 밤에 칠판을 불러 주는 팀장님.
+**YUSUF:** Dann schreib ich es dazu. Vier Kriterien, acht Kandidaten und eine Chefin, die Tafeln diktiert.
+> 그럼 적어 놓을게. 기준 넷, 후보 여덟, 그리고 칠판을 불러 주는 팀장님.
 
 ## Szene 4 — Besprechungsraum Z 14 · 같은 날 늦은 오후, 소규모 회의실
 
@@ -377,7 +377,7 @@
 **PAUL:** Na ja, so lustig ist es nicht. Der Lebenslauf muss für die letzten Jahre lückenlos sein.
 > 글쎄, 그렇게 웃기진 않아. 최근 몇 년 이력서는 공백이 없어야 해.
 
-**PAUL:** Das gleichen wir mit Registern und Referenzen ab. Man nennt das eben Vetting.
+**PAUL:** Das gleichen wir mit Registern und Referenzen ab. Man nennt das Vetting.
 > 그걸 등록부와 신원 보증인 정보와 대조해. 흔히 vetting이라고 해.
 
 **PAUL:** Die Erklärung allein beweist ja nichts. Es gibt auch ein Sicherheitsgespräch.
@@ -473,7 +473,7 @@
 > 잠깐 시간 있어? 업무 얘기는 아니야.
 
 **HANNA:** Gern, solange es nicht doch dienstlich wird.
-> 결국 업무 얘기만 아니라면 얼마든지.
+> 업무 얘기로 번지지만 않으면 얼마든지.
 
 **PAUL:** Konrad hat mich informiert. Ich gebe nichts weiter, was deine Mutter betrifft. Auch nicht an Judith.
 > 콘라트가 알려 줬어. 네 어머니와 관련된 건 전달하지 않을 거야. 유디트에게도.
@@ -493,22 +493,25 @@
 **PAUL:** Ruf an, wenn dir die Wände zu eng werden.
 > 벽이 너무 좁게 느껴지면 전화해.
 
-**HANNA:** Ich merke es mir. Und jetzt fährst du mit mir nach unten, sonst sagst du, ich hätte dir im Fahrstuhl das Du verweigert.
-> 기억해 둘게. 이제 같이 내려가자. 안 그러면 내가 엘리베이터에서 말을 안 텄다고 하겠지.
+**HANNA:** Ich merke es mir. Und jetzt fährst du mit mir nach unten, sonst sagst du noch, ich hätte dich im Fahrstuhl stehen lassen.
+> 기억해 둘게. 이제 같이 내려가자. 안 그러면 내가 엘리베이터에서 널 두고 갔다고 하겠지.
 
 ## Szene 6 — Kantine · 화요일 점심, BND 구내식당
 
-**YUSUF:** Ich nehme mal das Linsengericht mit Würstchen und einen Apfelschorle. Und du, Hanna?
+**YUSUF:** Ich nehme mal das Linsengericht mit Würstchen und eine Apfelschorle. Und du, Hanna?
 > 난 소시지 곁들인 렌틸콩 요리랑 사과 스프리처. 한나, 넌?
 
-**HANNA:** Klar, ich nehme den Gemüseeintopf. Guten Tag, ich hätte gern die kleine Portion und ein stilles Wasser.
-> 좋아, 난 채소 스튜. 안녕하세요, 작은 걸로 주시고 탄산 없는 물도 주세요.
+**HANNA:** Ich nehme den Gemüseeintopf. Guten Tag, ich hätte gern die kleine Portion und ein stilles Wasser.
+> 난 채소 스튜. 안녕하세요, 작은 걸로 주시고 탄산 없는 물도 주세요.
 
 **KANTINENFRAU:** Kommt sofort. Möchten Sie Brot dazu, Weißbrot oder Roggen?
 > 바로 드릴게요. 빵도 드릴까요, 흰빵이요 호밀빵이요?
 
 **HANNA:** Roggen, bitte.
 > 호밀빵으로 부탁드려요.
+
+**PAUL:** Für mich bitte dasselbe wie für Yusuf.
+> 저는 유수프랑 같은 걸로 부탁드려요.
 
 **KANTINENFRAU:** Und rechnen Sie getrennt ab, oder gehört alles zusammen?
 > 그리고 따로 계산하세요, 같이 하세요?
@@ -522,8 +525,8 @@
 **PAUL:** Genau das war die Wette: dass du dich nicht erinnerst.
 > 바로 그게 내기였어. 네가 기억 못 할 거라는 것.
 
-**HANNA:** Klar. Was gibt es Neues?
-> 좋아. 새로운 소식이 뭐야?
+**HANNA:** Na gut. Was gibt es Neues?
+> 알았어. 새로운 소식은?
 
 **PAUL:** Die Anfragen an die österreichischen und tschechischen Dienste sind schon raus, auf dem Dienstweg.
 > 오스트리아와 체코 기관에 문의가 이미 나갔어, 공식 경로로.
@@ -561,8 +564,8 @@
 **YUSUF:** Den Satz lass ich mir doch auf eine Tasse drucken.
 > 그 문장은 컵에 인쇄해 둬야겠네.
 
-**HANNA:** Iss lieber deinen Eintopf, bevor du Geschäftsideen entwickelst.
-> 사업 아이디어 떠올리기 전에 스튜나 먹어.
+**HANNA:** Iss lieber dein Linsengericht, bevor du Geschäftsideen entwickelst.
+> 사업 아이디어 떠올리기 전에 렌틸콩 요리나 먹어.
 
 ## Szene 7 — Bäckerei in Pankow · 토요일 아침, 어머니 집 근처 빵집 (일상 장면)
 
@@ -572,8 +575,8 @@
 **RENATE:** Guten Morgen. Ich hätte gern vier Brötchen, zwei helle und zwei Roggenbrötchen.
 > 안녕하세요. 롤빵 네 개 주세요, 흰 것 둘이랑 호밀 둘.
 
-**VERKÄUFERIN:** Gern. Soll es das Vollkornbrot von heute früh sein? Das von gestern ist ja günstiger.
-> 네. 통밀빵은 오늘 아침 것으로 드릴까요? 어제 것이 더 저렴하잖아요.
+**VERKÄUFERIN:** Gern. Möchten Sie auch ein Vollkornbrot, das von heute früh oder das von gestern? Das von gestern ist günstiger.
+> 네. 통밀빵도 드릴까요, 오늘 아침 것으로요 아니면 어제 것으로요? 어제 것이 더 저렴해요.
 
 **RENATE:** Das von heute, bitte. Ich habe Besuch.
 > 오늘 것으로 주세요. 손님이 와서요.
@@ -617,8 +620,8 @@
 **RENATE:** Nummern gab es damals eben viele, Hanna. Für den Wohnungsantrag, für das Telefon, für die Kinderkrippe.
 > 그때는 번호가 많았단다, 한나. 주택 신청, 전화, 어린이집까지.
 
-**RENATE:** Wer soll sich die alle merken? Magst du nicht mal ein Stück von meinem Streuselkuchen probieren?
-> 그걸 누가 다 기억하겠니? 내 슈트로이젤 케이크 한 조각 먹어 보지 않을래?
+**RENATE:** Wer soll sich die alle merken? Probier lieber mal den Streuselkuchen.
+> 그걸 누가 다 기억하겠니? 슈트로이젤 케이크나 먹어 보렴.
 
 **HANNA:** Ja, gern. Aber Mama, es war keine Wohnungsnummer.
 > 네, 좋아요. 하지만 엄마, 주택 번호가 아니었어요.
@@ -637,6 +640,9 @@
 
 **RENATE:** Ich wechsle gar nichts, ich erzähle dir etwas Schönes.
 > 난 아무것도 안 돌려, 좋은 얘기를 하는 거란다.
+
+**HANNA:** Na schön. Was denn?
+> 알겠어요. 뭔데요?
 
 **RENATE:** Bringst du mich nachher zum Markt? Ich brauche Kartoffeln.
 > 이따 시장에 데려다줄래? 감자가 필요해.
@@ -730,7 +736,7 @@
 **YUSUF:** Gute Nacht, Hanna. Und schlaf, bitte.
 > 잘 자, 한나. 그리고 제발 자.
 
-**YUSUF:** Nummern sind morgens genauso ärgerlich, aber man erträgt sie eben besser.
+**YUSUF:** Nummern sind morgens genauso ärgerlich, aber man erträgt sie besser.
 > 번호는 아침에도 똑같이 짜증스럽지만 훨씬 견딜 만해.
 
 ## Szene 9 — Konrads Büro · 월요일 아침, 분석부장실
@@ -771,8 +777,8 @@
 **KONRAD:** Wir lassen die Überprüfung über Wien laufen. Bis dahin arbeitet er nur mit nicht eingestuften Unterlagen. Einverstanden?
 > 빈을 통한 확인은 진행하자. 그때까지 그는 기밀이 아닌 자료만 다루게 하고. 괜찮겠니?
 
-**HANNA:** Einverstanden. Judith will alle Ergebnisse vor dem ersten Kontakt auf dem Tisch haben.
-> 동의해요. 유디트는 첫 접촉 전에 모든 결과를 책상에서 보고 싶어 하니까요.
+**HANNA:** Einverstanden. Judith will alle Ergebnisse auf dem Tisch haben, bevor jemand mit Verschlusssachen arbeitet.
+> 동의해요. 유디트는 누가 비밀 자료를 다루기 전에 모든 결과를 책상 위에서 보고 싶어 하니까요.
 
 **KONRAD:** Dann bleibt die Frage, mit wem wir beginnen.
 > 그럼 누구와 시작할지가 남는구나.
@@ -827,8 +833,8 @@
 **YUSUF:** Die Septett-Tafel hängt jetzt in Raum 3.17. Ich hab gerade die erste Spalte beschriftet.
 > 셉텟 칠판이 이제 3.17호실에 걸려 있어. 방금 첫 열에 이름을 적었어.
 
-**YUSUF:** Platz eins: der Name, den du mir gestern genannt hast. Lotte Brenner.
-> 맨 위는 어제 네가 말해 준 이름, 로테 브렌너야.
+**YUSUF:** Platz eins: der Name, auf den wir uns letzte Woche geeinigt haben. Lotte Brenner.
+> 맨 위는 지난주에 우리가 정한 이름, 로테 브렌너야.
 
 **HANNA:** Hast du ihre Nummer?
 > 그분 번호 있어?
@@ -919,4 +925,4 @@
 | Schläfst du zu wenig, oder ist es mal wieder die Arbeit? | Es ist die Arbeit, ja. | Ja, es ist die Arbeit. | 잠을 못 자니, 아니면 또 일 때문이니? / 일 때문이에요. — 네, 일 때문이에요. |
 
 ## 화 끝 한 줄 (Cliffhanger)
-명단 맨 위에 적힌 이름은 Lotte Brenner였고, 전화기 너머의 노인은 이렇게 말했다. «그 문서가 진짜라면요.»
+명단 맨 위에 적힌 이름은 Lotte Brenner였고, 전화기 너머의 목소리는 이렇게 말했다. «그 문서가 진짜라면요.»

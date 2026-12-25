@@ -14,13 +14,13 @@
 - **JUDITH** — 연방검찰/법무부 법률가. 사법공조(Rechtshilfe)와 증거 사용 가능성을 맡는다.
 - **ROTH** — 취리히 변호사(50대). 재단 등기 대리인. 사무적이고 말이 느리며 한나와 Sie.
 
-## Szene 1 — Zürich Hauptbahnhof · 월요일 오전, 도착 홀과 환전소 앞
+## Szene 1 — Zürich Hauptbahnhof · 월요일 오후 세 시경, 도착 홀과 환전소 앞
 
 **YUSUF:** Da bist du ja! Ich stehe schon seit zwanzig Minuten unter dieser riesigen Uhr.
 > 드디어 왔네! 이 커다란 시계 밑에 벌써 이십 분째 서 있었어.
 
-**HANNA:** In Basel bin ich nur umgestiegen. Der Zug hatte vierzig Minuten Verspätung.
-> 바젤에선 갈아타기만 했어. 기차가 사십 분 늦었거든.
+**HANNA:** In Frankfurt bin ich nur umgestiegen. Der Zug hatte vierzig Minuten Verspätung.
+> 프랑크푸르트에선 갈아타기만 했어. 기차가 사십 분 늦었거든.
 
 **YUSUF:** Vierzig? Und du bist so ruhig?
 > 사십 분? 그런데 그렇게 차분해?
@@ -31,8 +31,8 @@
 **YUSUF:** Genau, hier kommt man zu spät, aber mit Stil. Hast du schon Franken?
 > 맞아, 여기선 늦어도 품위 있게 늦지. 벌써 프랑은 있어?
 
-**HANNA:** Noch nicht. Ich brauche Bargeld für die Tram und fürs Frühstück.
-> 아직. 트램이랑 아침값으로 현금이 필요해.
+**HANNA:** Noch nicht. Ich brauche Bargeld für die Tram und fürs Abendessen.
+> 아직. 트램이랑 저녁값으로 현금이 필요해.
 
 **YUSUF:** Also ab zur Wechselstube dort drüben.
 > 그럼 저기 환전소로 가자.
@@ -55,13 +55,13 @@
 **HANNA:** Rappen? Was ist das genau?
 > 라펜? 그게 정확히 뭐야?
 
-**YUSUF:** Kleingeld, ja. Hundert Rappen: ein Franken.
+**YUSUF:** Kleingeld. Hundert Rappen sind ein Franken.
 > 잔돈이야. 백 라펜이 일 프랑이고.
 
 **HANNA:** Aha. Und woher weißt du das?
 > 아하. 그걸 어떻게 알아?
 
-**YUSUF:** Mein Kaffee kostete schon sechs fünfzig.
+**YUSUF:** Gestern kostete mein Kaffee schon sechs fünfzig.
 > 어제 커피가 벌써 육 프랑 오십이었어.
 
 **HANNA:** Ach, sechs fünfzig? Für einen Kaffee?
@@ -110,7 +110,7 @@
 > 응. 참, 주디트가 벌써 호텔에서 서류를 펼쳐 놓고 기다려.
 
 
-## Szene 2 — Tram Nr. 11 Richtung Hotel · 같은 날 오전, 붐비는 트램 안
+## Szene 2 — Tram Nr. 11 Richtung Hotel · 같은 날 오후, 붐비는 트램 안
 
 **HANNA:** Die Tram ist erstaunlich leise. In Berlin telefoniert jetzt schon jemand laut.
 > 트램이 놀랄 만큼 조용하네. 베를린이라면 벌써 누가 큰 소리로 통화할 텐데.
@@ -133,7 +133,7 @@
 **HANNA:** Wie weit ist es denn noch?
 > 얼마나 남았어?
 
-**YUSUF:** Vier Haltestellen. Direkt hinter dem Fluss, ja, nicht weit von der Altstadt.
+**YUSUF:** Vier Haltestellen. Direkt hinter dem Fluss, nicht weit von der Altstadt.
 > 네 정거장. 강 바로 뒤, 구시가에서 멀지 않아.
 
 **YUSUF:** Das Hotel ist nicht billig, aber das Zimmer geht auf einen ruhigen Innenhof.
@@ -142,8 +142,8 @@
 **HANNA:** Ein ruhiger Blick ist bei diesem Auftrag Gold wert.
 > 이번 임무에선 조용한 전망이 금값이지.
 
-**HANNA:** Hast du Judith gesagt, dass wir um elf Uhr kommen?
-> 주디트에게 열한 시에 간다고 말했어?
+**HANNA:** Hast du Judith gesagt, dass wir um vier Uhr kommen?
+> 주디트에게 네 시에 간다고 말했어?
 
 **YUSUF:** Ja, sie hat mit einem Daumen-hoch geantwortet. Bei ihr ist das fast eine Umarmung.
 > 응, 엄지 이모티콘으로 답했어. 걔한테는 그게 거의 포옹이야.
@@ -188,7 +188,7 @@
 > 그럼 의자 위에 올라가 볼게. 가자, 문이 곧 닫혀!
 
 
-## Szene 3 — Hotelzimmer, Judiths Zimmer · 같은 날 오전, 서류가 펼쳐진 책상
+## Szene 3 — Hotelzimmer, Judiths Zimmer · 같은 날 오후, 바닥에 서류가 펼쳐진 방
 
 **JUDITH:** Kommt rein, aber tretet bitte nicht auf die Blätter. Alles ist ja nach Datum auf dem Boden sortiert.
 > 들어와, 대신 종이는 밟지 마. 전부 날짜순으로 바닥에 늘어놨어.
@@ -254,7 +254,7 @@
 > 응, 직원 없는 전형적인 명목상 주소지야.
 
 **JUDITH:** Und die Eichenhain Stiftung ist ja ebenfalls im Handelsregister eingetragen, Sitz Zürich, c/o Roth und Partner.
-> 에이헨하인 재단도 상업 등기부에 올라 있어. 소재지는 취리히, '로트 앤 파트너 기탁'이야.
+> 에이헨하인 재단도 상업 등기부에 올라 있어. 소재지는 취리히, 로트 앤 파트너 사무소 주소(c/o)야.
 
 **HANNA:** Dann ist Dr. Roth der Zustellungsempfänger der Stiftung?
 > 그럼 로트 박사가 재단의 송달 수령인이야?
@@ -421,8 +421,8 @@
 **HANNA:** Ach so, das ist klar.
 > 아, 알겠습니다.
 
-**HANNA:** Ach, ähnlich wie bei uns. Verlangt das Gesetz eigentlich ein Mindestvermögen?
-> 아, 우리 쪽과 비슷하네요. 법이 최소 자산을 요구하기도 하나요?
+**HANNA:** Ähnlich wie bei uns. Verlangt das Gesetz eigentlich ein Mindestvermögen?
+> 우리 쪽과 비슷하네요. 법이 최소 자산을 요구하기도 하나요?
 
 **ROTH:** Ein gewidmetes Vermögen, aber keine feste Summe. Es muss dem Zweck ja dauerhaft dienen können.
 > 출연된 재산은 요구하지만 고정 금액은 없습니다. 목적에 지속적으로 쓰일 수 있어야 합니다.
@@ -517,11 +517,11 @@
 **HANNA:** Darf ich Sie mal bitten, uns eine beglaubigte Kopie der Stiftungsurkunde zu besorgen?
 > 재단 증서의 인증 사본을 구해 주실 수 있을까요?
 
-**ROTH:** Die bekommen Sie noch heute Nachmittag, den Handelsregisterauszug gleich dazu. Eine Gebühr fällt trotzdem an.
-> 오늘 오후에 받으실 겁니다. 등기 초본도 함께요. 그래도 수수료는 붙습니다.
+**ROTH:** Die bekommen Sie morgen früh, den Handelsregisterauszug gleich dazu. Eine Gebühr fällt trotzdem an.
+> 내일 아침에 받으실 겁니다. 등기 초본도 함께요. 그래도 수수료는 붙습니다.
 
 
-## Szene 6 — Vor der Privatbank · 오후 늦게, 은행 건물 맞은편 인도
+## Szene 6 — Vor der Privatbank · 저녁 무렵, 은행 건물 맞은편 인도
 
 **HANNA:** Das ist also die Privatbank Lindner und Cie. Ein dunkles Haus mit einer sehr diskreten Tür.
 > 여기가 린트너 앤 시에 개인은행이군. 아주 은밀한 문이 달린 어두운 건물이야.
@@ -592,11 +592,11 @@
 **HANNA:** Dann kaufen wir uns wenigstens ein Eis, Touristen haben immer eins.
 > 그럼 최소한 아이스크림은 사자, 관광객은 항상 들고 있잖아.
 
-**HANNA:** Aber erst gehen wir mal zum späten Mittagessen an den See.
-> 하지만 먼저 호수로 늦은 점심 먹으러 가자.
+**HANNA:** Aber erst gehen wir mal zum Abendessen an den See.
+> 하지만 먼저 호수로 저녁 먹으러 가자.
 
 
-## Szene 7 — Café am Zürichsee · 같은 날 오후, 호숫가 카페 테라스
+## Szene 7 — Café am Zürichsee · 같은 날 저녁, 호숫가 카페 테라스
 
 **YUSUF:** Ich hätte gern das Zürcher Geschnetzelte mit Rösti. Aber sagt bitte niemandem, wie schwer das ist!
 > 난 취리히식 슬라이스 고기 요리를 뢰스티랑 먹고 싶어. 근데 이게 얼마나 무거운지 아무한테도 말하지 마!
@@ -647,7 +647,7 @@
 > 그럼, 역에서 끊었잖아. 오늘은 몇 번이든 탈 수 있어.
 
 
-## Szene 8 — Hotellobby · 저녁, 호텔 로비의 작은 테이블
+## Szene 8 — Hotellobby · 저녁 늦게, 호텔 로비의 작은 테이블
 
 **JUDITH:** Das ging schneller, als ich dachte. Die Staatsanwaltschaft hat auf meine Bitte schon geantwortet.
 > 생각보다 빨랐어. 검찰청이 내 요청에 답했어.
@@ -715,11 +715,11 @@
 **YUSUF:** Was heißt das?
 > 그게 무슨 뜻이야?
 
-**HANNA:** Wer ich sein will, muss ich so gut sein, dass ich es selbst glaube.
-> 내가 되려는 사람이 되려면 스스로 믿을 만큼 잘해야 한다는 뜻이야.
+**HANNA:** Die Person, die ich sein will, muss ich so gut spielen, dass ich selbst daran glaube.
+> 내가 되려는 사람을 스스로 믿을 만큼 잘 연기해야 한다는 뜻이야.
 
-**JUDITH:** Dann sprechen wir morgen früh doch noch einmal mit Dr. Roth.
-> 그럼 내일 아침 로트 박사와 한 번 더 이야기하자.
+**JUDITH:** Dann sprechen wir übermorgen früh doch noch einmal mit Dr. Roth.
+> 그럼 모레 아침 로트 박사와 한 번 더 이야기하자.
 
 **JUDITH:** Er kann nicht lügen, aber er kann erklären, wie ein Bankgespräch nach Schweizer Recht abläuft.
 > 그는 거짓말은 못 해도 스위스법상 은행 상담이 어떻게 진행되는지는 설명해 줄 수 있어.

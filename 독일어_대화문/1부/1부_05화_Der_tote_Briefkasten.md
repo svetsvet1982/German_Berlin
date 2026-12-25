@@ -97,7 +97,7 @@
 > 맞아요, 목요일까지요.
 
 **KELLNERIN:** Und trinken Sie ja viel, sonst wird es schlimmer.
-> 그리고 물을 꼭 많이 드세요, 안 그러면 더 심해져요.
+> 그리고 꼭 많이 마시세요, 안 그러면 더 심해져요.
 
 **KELLNERIN:** Ich bringe Ihnen noch eine kleine Thermoskanne mit, ja?
 > 작은 보온병도 하나 가져다 드릴게요, 괜찮죠?
@@ -152,11 +152,11 @@
 **HANNA:** Ach, Frau Winkler. Das merke ich mir.
 > 아, Winkler 씨. 기억해 둘게요.
 
-**HANNA:** Soll ich den Zettel von gestern vernichten?
-> 어제 쪽지는 없애야 할까요?
+**HANNA:** Was soll ich mit dem Zettel von gestern machen?
+> 어제 쪽지는 어떻게 할까요?
 
-**FRIEDA:** Unbedingt! Reißen Sie ihn klein und werfen Sie die Stücke mal in zwei Mülleimer.
-> 반드시요! 작게 찢어서 조각들을 두 개의 쓰레기통에 나눠 버려 주세요.
+**FRIEDA:** Vernichten Sie ihn unbedingt! Reißen Sie ihn klein und werfen Sie die Stücke in zwei verschiedene Mülleimer.
+> 반드시 없애 주세요! 작게 찢어서 조각들을 서로 다른 쓰레기통 두 곳에 나눠 버려 주세요.
 
 **FRIEDA:** Nicht in den Hotelpapierkorb. Wer es richtig macht, hinterlässt gar keine Spur.
 > 호텔 쓰레기통은 안 돼요. 제대로 하려면 아무 흔적도 남기지 말아야 해요.
@@ -321,7 +321,7 @@
 **HANNA:** Achtzehn, mit der Postkarte als Zugabe. Abgemacht?
 > 십팔 유로에 엽서는 덤으로요. 어때요?
 
-**INHABER:** Sie sind hart im Nehmen. Na gut, achtzehn.
+**INHABER:** Sie verhandeln hart. Na gut, achtzehn.
 > 협상을 잘하시네요. 좋아요, 십팔 유로로 하죠.
 
 **INHABER:** Das macht sechsundsechzig Euro.
@@ -380,8 +380,8 @@
 **HANNA:** Danke, das wird schon wieder.
 > 고마워요, 곧 나을 거예요.
 
-**HANNA:** Ich gehe jetzt mal zur Apotheke.
-> 이제 약국에 가 볼게요.
+**HANNA:** Nach einer kurzen Pause gehe ich noch zur Apotheke.
+> 잠깐 쉬었다가 약국에도 들를게요.
 
 ## Szene 6 — Elbufer, Bank mit Blick auf die Brücke · 강변 벤치, 오전 11시 30분
 
@@ -413,7 +413,7 @@
 > 대형 Findbuch의 부록이에요. 정정, 청구기호 변경, 열람이 제한된 건 등이 기록돼 있었죠.
 
 **FRIEDA:** Ich habe sie damals aus Neugier kopiert.
-> 직업적 호기심에서 그때 복사해 뒀어요.
+> 그때 호기심에 복사해 뒀어요.
 
 **HANNA:** Auf Seite vierzehn steht ja der Eintrag 4471 Schrägstrich 68.
 > 십사 쪽에 4471/68 항목이 있어요.
@@ -434,7 +434,7 @@
 > 그건 세어 볼 수 있겠네요. 누구였는지 기억나세요?
 
 **FRIEDA:** Ich hatte einen, die Abteilungsleiterin hatte einen, und der Hausmeister, weil er nachts abschließen musste.
-> 저, 부서장, 그리고 밤에 문을 잠가야 했던 경비 한 분이 가지고 있었어요.
+> 저, 부서장, 그리고 밤에 문을 잠가야 했던 관리인 한 분이 가지고 있었어요.
 
 **FRIEDA:** Der Rest ist ein Nebel, tut mir leid. Ich schreibe es auf, sobald ich Ruhe habe.
 > 나머지는 안개 속이에요, 죄송해요. 차분해지면 적어 둘게요.
@@ -455,7 +455,7 @@
 > 뭐라고요? 다시 한번 말씀해 주세요.
 
 **HANNA:** "Kameradschaftsabend der Alten Kameraden." Darunter: Freitag, neunzehn Uhr.
-> "옛 동지들의 전우회 저녁 모임." 그 아래에는 금요일 열아홉 시요.
+> "옛 동지들의 전우회 저녁 모임." 그 아래에는 금요일 저녁 일곱 시요.
 
 **HANNA:** Falk Sicherheitsdienste GmbH, Großenhainer Straße.
 > Falk Sicherheitsdienste GmbH, 그로센하이너 거리요.
@@ -487,8 +487,8 @@
 **HANNA:** Dann sind wir beide im Visier. Bleiben Sie, wo Sie sind.
 > 그럼 우리 둘 다 표적이 된 거네요. 지금 계신 곳에 계세요.
 
-**HANNA:** Ich melde mich in zwei Stunden mit einem sicheren Treffpunkt.
-> 두 시간 뒤에 안전한 만남 장소를 가지고 연락드릴게요.
+**HANNA:** Schicken Sie mir am Nachmittag die Adresse, dann komme ich zu Ihnen.
+> 오후에 주소를 보내 주세요, 그럼 그리로 갈게요.
 
 ## Szene 7 — Apotheke in der Neustadt · 노이슈타트의 약국, 정오
 
@@ -517,7 +517,7 @@
 > 그럼 바닷소금이 든 코 스프레이를 추천해요.
 
 **APOTHEKERIN:** Gegen das Halsweh gibt es Lutschtabletten. Bei Kopfschmerzen können Sie Ibuprofen nehmen, aber nur mit einer Mahlzeit, ja?
-> 인후통에는 목캔디형 알약이 있고요. 두통에는 이부프로펜을 드셔도 되지만 식사와 함께 드세요.
+> 인후통에는 빨아 먹는 목 알약이 있고요. 두통에는 이부프로펜을 드셔도 되지만 식사와 함께 드세요.
 
 **HANNA:** Klingt gut. Wie oft darf ich es benutzen?
 > 좋네요. 얼마나 자주 써도 되나요?
@@ -585,7 +585,7 @@
 > 맞아요. 그사이 1990년에 옛 등록실 열쇠를 가졌던 사람들을 적어 뒀어요.
 
 **FRIEDA:** Die Liste ist kurz: ich, die Abteilungsleiterin Bergmann, der Hausmeister Pohlmann.
-> 목록은 짧아요. 저, 부서장 Bergmann 씨, 경비 Pohlmann 씨.
+> 목록은 짧아요. 저, 부서장 Bergmann 씨, 관리인 Pohlmann 씨.
 
 **FRIEDA:** Und ein junger Praktikant, soweit ich mich erinnere.
 > 그리고 제 기억이 맞다면 젊은 실습생 한 명이에요.
@@ -668,7 +668,7 @@
 > 그중 십사 쪽에 4471/68 항목과 연필 십자 표시가 있어요.
 
 **HANNA:** Zweitens: eine Einladung zum Kameradschaftsabend der Alten Kameraden, am Freitag um neunzehn Uhr in den Räumen der Falk GmbH.
-> 둘째, 금요일 열아홉 시 Falk 회사 건물에서 열리는 옛 동지들의 전우회 저녁 모임 초대장.
+> 둘째, 금요일 저녁 일곱 시 Falk 회사 건물에서 열리는 옛 동지들의 전우회 저녁 모임 초대장.
 
 **HANNA:** Drittens: eine Liste von vier Schlüsselinhabern, 1990.
 > 셋째, 1990년의 열쇠 소지자 네 명 목록이에요.
@@ -745,11 +745,11 @@
 **KONRAD:** Trink Tee, schlaf, und grüble nicht den ganzen Abend über Akten.
 > 차 마시고 자, 저녁 내내 기록 생각에 매달리지 마.
 
-**HANNA:** Mache ich. Gute Nacht, Konrad.
-> 그럴게요. 안녕히 주무세요, Konrad.
+**HANNA:** Mache ich. Bis morgen, Konrad.
+> 그럴게요. 내일 또 연락드릴게요, Konrad.
 
-**KONRAD:** Gute Nacht, Hanna. Du machst das gut.
-> 잘 자, Hanna. 넌 잘하고 있어.
+**KONRAD:** Bis morgen, Hanna. Du machst das gut.
+> 그래, 내일 보자, Hanna. 넌 잘하고 있어.
 
 ## Szene 10 — Hotelrestaurant · 호텔 레스토랑, 저녁 7시
 
@@ -824,8 +824,8 @@
 **HANNA:** Ich brauche Visitenkarten, eine Webseite mit Referenzen und eine Telefonnummer, die jemand abnimmt.
 > 명함, 레퍼런스가 있는 웹사이트, 그리고 누군가 받는 전화번호가 필요해.
 
-**YUSUF:** Die Karten drucke ich morgen früh im Hotel-Businesscenter, die Webseite steht bis Mittag.
-> 명함은 내일 아침 호텔 비즈니스 센터에서 인쇄하고, 웹사이트는 정오까지 올려 둘게.
+**YUSUF:** Die Karten lasse ich morgen früh drucken und aufs Hotel schicken, die Webseite steht bis Mittag.
+> 명함은 내일 아침 인쇄해서 호텔로 보내고, 웹사이트는 정오까지 올려 둘게.
 
 **YUSUF:** Die Nummer ist mein Zweithandy.
 > 번호는 내 두 번째 휴대폰이야.
@@ -833,11 +833,11 @@
 **YUSUF:** Ich melde mich mit "Krämer Risikoberatung, guten Tag".
 > "Krämer 위험 자문, 안녕하세요"라고 받을게.
 
-**HANNA:** Und wenn Falk fragt, warum dich keiner kennt?
-> 그리고 Falk가 왜 아무도 널 모르냐고 물으면?
+**HANNA:** Und wenn Falk fragt, warum uns keiner kennt?
+> 그리고 Falk가 왜 아무도 우리를 모르냐고 물으면?
 
-**YUSUF:** Dann sage ich: Wir arbeiten diskret, fast nur auf Empfehlung.
-> 그럼 이렇게 말할게. 우린 은밀하게, 거의 소개로만 일한다고.
+**YUSUF:** Dann sagst du: Wir arbeiten diskret, fast nur auf Empfehlung.
+> 그럼 이렇게 말해. 우린 은밀하게, 거의 소개로만 일한다고.
 
 **YUSUF:** Das sagen die schlechtesten und die besten Berater.
 > 최악의 컨설턴트와 최고의 컨설턴트가 똑같이 하는 말이지.
@@ -880,8 +880,8 @@
 ### Nachsprechen — 따라 말하기 (대체로 짧은 문장 → 긴 문장 순)
 1. Kaffee oder lieber Tee?
    > 커피로 드릴까요, 아니면 차로 드릴까요?
-2. Soll ich den Zettel von gestern vernichten?
-   > 어제 쪽지는 없애야 할까요?
+2. Was soll ich mit dem Zettel von gestern machen?
+   > 어제 쪽지는 어떻게 할까요?
 3. Haben Sie einen Band für Frau Winkler zurückgelegt?
    > Winkler 씨 앞으로 책 한 권을 따로 보관해 두셨나요?
 4. Hier, bitte, bar. Könnten Sie mir eine Quittung ausstellen?
@@ -907,7 +907,7 @@
 | Frage (질문) | Antwort A | Antwort B | 한국어 (질문 / 대답) |
 |---|---|---|---|
 | Kaffee oder lieber Tee? | Heute lieber Tee. | Tee, bitte, mit Honig. | 커피로 드릴까요, 차로 드릴까요? / 오늘은 차로 할게요. / 차로 주세요, 꿀 넣어서요. |
-| Soll ich den Zettel von gestern vernichten? | Unbedingt. | Ja, bitte, reißen Sie ihn klein. | 어제 쪽지는 없애야 할까요? / 반드시요. / 네, 작게 찢어 주세요. |
+| Was soll ich mit dem Zettel von gestern machen? | Vernichten Sie ihn unbedingt. | Reißen Sie ihn bitte klein. | 어제 쪽지는 어떻게 할까요? / 반드시 없애 주세요. / 작게 찢어 주세요. |
 | Was verlangen Sie dafür? | Achtundvierzig Euro. | Achtundvierzig, das ist ein fairer Preis. | 얼마를 받으시나요? / 사십팔 유로요. / 사십팔 유로, 공정한 가격이에요. |
 | Wie oft darf ich es benutzen? | Dreimal täglich. | Höchstens dreimal am Tag, einmal pro Nasenloch. | 얼마나 자주 써도 되나요? / 하루 세 번이에요. / 하루 최대 세 번, 콧구멍마다 한 번씩이에요. |
 | Wissen Sie, wie der Praktikant hieß? | Leider nicht mehr. | Nein, das weiß ich nicht mehr. | 그 실습생 이름을 아세요? / 안타깝게도 기억이 안 나요. / 아니요, 이제 기억이 안 나요. |

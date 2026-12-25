@@ -17,11 +17,8 @@
 
 ## Szene 1 — Im Zug nach Schwerin · 베를린–슈베린 열차 안, 수요일 오전
 
-**YUSUF:** Guten Morgen, Frau Weber. Hier spricht dein Büro in Hamburg.
-> 좋은 아침이에요, 베버 씨. 네 함부르크 사무실이야.
-
-**YUSUF:** Ich habe die ganze Nacht dein Zweithandy gehütet wie ein Kind, das nicht schlafen will.
-> 밤새 네 보조 휴대폰을 잠 못 드는 아이처럼 지켰어.
+**YUSUF:** Guten Morgen, Frau Weber. Hier spricht dein Büro in Hamburg. Ich habe die ganze Nacht dein Zweithandy gehütet wie ein Kind, das nicht schlafen will.
+> 좋은 아침이에요, 베버 씨. 네 함부르크 사무실이야. 밤새 네 보조 휴대폰을 잠 못 드는 아이처럼 지켰어.
 
 **HANNA:** Danke, Yusuf. Du klingst ja fröhlich für jemanden, der kaum geschlafen hat. Hat sich der Techniker gemeldet?
 > 고마워, 유수프. 거의 못 잔 사람치고 즐거워 보이네. 그 기술자가 연락했어?
@@ -44,7 +41,7 @@
 **HANNA:** Ach so. Wer hat ihn geschickt?
 > 아, 그래. 누가 보냈대?
 
-**YUSUF:** Er sagt halt, Herr Seidel habe ihn gebeten, dich zu empfangen.
+**YUSUF:** Er sagt, Herr Seidel habe ihn gebeten, dich zu empfangen.
 > 자이델 씨가 널 맞이해 달라고 부탁했다고 하더라.
 
 **HANNA:** Dann ist er offiziell Seidels Kontakt. Was wissen wir über ihn?
@@ -74,11 +71,8 @@
 **HANNA:** Ach, interessant. Jemand, der gehen will, bevor etwas passiert. Gut für einen Zeugen, schlecht für seine Nerven.
 > 아, 흥미롭네. 무슨 일이 터지기 전에 떠나고 싶은 사람이구나. 증인으로서는 좋고, 신경에는 나쁘지.
 
-**YUSUF:** Ja, genau das dachte ich auch.
-> 응, 나도 바로 그렇게 생각했어.
-
-**YUSUF:** Übrigens ist das Gebäude ein Glasklotz neben dem Bahnhof. Das Gespräch findet aber in Möllers Besprechungsraum statt.
-> 참, 사옥은 역 옆의 유리 덩어리 건물이야. 그래도 대화는 묄러의 회의실에서 해.
+**YUSUF:** Ja, genau das dachte ich auch. Übrigens ist das Gebäude ein Glasklotz neben dem Bahnhof. Das Gespräch findet aber in Möllers Besprechungsraum statt.
+> 응, 나도 바로 그렇게 생각했어. 참, 사옥은 역 옆의 유리 덩어리 건물이야. 그래도 대화는 묄러의 회의실에서 해.
 
 **HANNA:** Offiziell geht es um die Liefermengen, oder?
 > 공식적으로는 공급 물량 때문이지?
@@ -86,7 +80,7 @@
 **YUSUF:** Genau, deshalb bist du da.
 > 맞아, 그래서 네가 가는 거야.
 
-**HANNA:** Nach dem Gespräch gehe ich eben nicht direkt zum Bahnhof, sondern durch die Altstadt.
+**HANNA:** Nach dem Gespräch gehe ich nicht direkt zum Bahnhof, sondern durch die Altstadt.
 > 대화 후에는 곧장 역으로 안 가고 구시가지를 돌 거야.
 
 **YUSUF:** Warum das denn?
@@ -107,7 +101,7 @@
 **HANNA:** Gut, diese Engstellen nutze ich. Wer mir folgt, muss sich dort zeigen.
 > 좋아, 그 좁은 지점들을 활용할게. 따라오는 사람은 거기서 드러나야 하니까.
 
-**YUSUF:** Ich schicke dir doch gleich die Karte.
+**YUSUF:** Ich schicke dir gleich die Karte.
 > 지도는 바로 보내 줄게.
 
 **HANNA:** Nicht nötig, ich habe sie schon im Kopf. Es gilt die alte Regel: Einmal ist Zufall, zweimal ist Zufall, dreimal ist Absicht.
@@ -122,11 +116,8 @@
 **YUSUF:** Wir hatten schon schlimmere Codewörter.
 > 더 끔찍한 암호도 있었잖아.
 
-**HANNA:** Noch etwas zur Legende: Möller darf ja nicht wissen, wer wir sind.
-> 위장 신분에 대해 한 가지 더. 묄러는 우리가 누군지 알면 안 돼.
-
-**HANNA:** Solange ich nicht sicher bin, dass er nicht für Seidel arbeitet, bleibe ich bei Weber.
-> 그가 자이델 편이 아니라는 확신이 들 때까지 난 베버로 남을 거야.
+**HANNA:** Möller darf nicht wissen, wer wir sind. Solange ich nicht sicher bin, dass er nicht für Seidel arbeitet, bleibe ich bei Weber.
+> 묄러는 우리가 누군지 알면 안 돼. 그가 자이델 편이 아니라는 확신이 들 때까지 난 베버로 남을 거야.
 
 **YUSUF:** Vernünftig. Auch ein Informant kann ein Köder sein. Ich habe schon Köder gesehen, die besser lächelten als Models.
 > 합리적이야. 정보원도 미끼일 수 있거든. 모델보다 미소가 좋은 미끼도 본 적 있어.
@@ -137,8 +128,8 @@
 **YUSUF:** Klar. Wir halten Verbindung. Ich mache mir einen Kaffee und rufe um halb zwölf an. Gute Reise, Hanna.
 > 그렇지. 계속 연락하자. 커피 한 잔 내리고 11시 반에 전화할게. 잘 다녀와, 한나.
 
-**HANNA:** Klar, bis später.
-> 알았어, 이따 봐.
+**HANNA:** Danke, bis später.
+> 고마워, 이따 봐.
 
 ## Szene 2 — Schweriner Gasnetz GmbH · 슈베린 가스망 유한회사 사옥 회의실, 오전 11시
 
@@ -157,7 +148,7 @@
 **MÖLLER:** Ja, gern, das geht.
 > 네, 그럼요.
 
-**HANNA:** Ich bin Kauffrau, aber ich verstehe halt gern, wovon ich spreche.
+**HANNA:** Ich bin Kauffrau, aber ich verstehe gern, wovon ich spreche.
 > 저는 상인이지만 제가 무슨 얘기를 하는지는 알고 싶어요.
 
 **MÖLLER:** Dann fangen wir mit den Grundlagen an. Die Leitung hat zwei Stränge, jeder mit 1,2 Meter Durchmesser.
@@ -166,13 +157,13 @@
 **HANNA:** Und der Druck?
 > 압력은요?
 
-**MÖLLER:** Etwa 200 bar. Verdichterstationen halten das Gas eben in Bewegung.
+**MÖLLER:** Etwa 200 bar. Verdichterstationen halten das Gas in Bewegung.
 > 약 200바예요. 압축 시설들이 가스를 계속 흐르게 해요.
 
 **HANNA:** Zweihundert bar klingt gewaltig. Was passiert eigentlich, wenn der Druck plötzlich abfällt?
 > 200바라니 엄청나네요. 압력이 갑자기 떨어지면 실제로 어떻게 되나요?
 
-**MÖLLER:** Dann schlagen eben sofort die Sensoren an. Die Leitwarte sieht den Abfall innerhalb von Sekunden. Messwerte lügen nicht.
+**MÖLLER:** Dann schlagen sofort die Sensoren an. Die Leitwarte sieht den Abfall innerhalb von Sekunden. Messwerte lügen nicht.
 > 그러면 센서가 즉시 반응해요. 관제실은 몇 초 안에 압력 저하를 봐요. 측정값은 거짓말을 하지 않아요.
 
 **HANNA:** Und wo kommt Schwerin ins Spiel? Ich dachte, die Anlandung liegt weiter an der Küste.
@@ -196,8 +187,8 @@
 **HANNA:** Moment, was heißt häufiger?
 > 잠깐만요, 더 잦다는 게 무슨 뜻이죠?
 
-**MÖLLER:** Das möchte ich nicht am Telefon sagen. Und auch nicht hier. Darf ich Ihnen die Verdichterstation auf dem Plan zeigen?
-> 전화로는 말하고 싶지 않아요. 여기서도요. 도면에서 압축 시설을 보여 드려도 될까요?
+**MÖLLER:** Das möchte ich nicht laut sagen. Und auch nicht hier. Darf ich Ihnen die Verdichterstation auf dem Plan zeigen?
+> 소리 내어 말하고 싶지 않아요. 여기서도요. 도면에서 압축 시설을 보여 드려도 될까요?
 
 **HANNA:** Gern. Ich lege meinen Block daneben, damit ich Notizen machen kann.
 > 그럼요. 메모할 수 있게 노트를 옆에 둘게요.
@@ -208,7 +199,7 @@
 **HANNA:** Ach so, wie Sie möchten. Dann sprechen wir über Druck und Messtechnik, und Fragen stelle ich später.
 > 아, 그러세요. 그럼 압력과 계측 기술 얘기만 하고, 질문은 나중에 드릴게요.
 
-**MÖLLER:** Danke für Ihr Verständnis. Hier ist also die Tabelle der Lieferleistungen.
+**MÖLLER:** Danke für Ihr Verständnis. Hier ist die Tabelle der Lieferleistungen.
 > 이해해 주셔서 감사해요. 여기 공급 성능표예요.
 
 **HANNA:** Gut, ich schaue es mir an.
@@ -221,9 +212,9 @@
 > 알겠어요, 그렇게 할게요. 더 보여 주고 싶은 게 있으세요?
 
 **MÖLLER:** Nein, das genügt für heute. Sie sollten jetzt gehen. Mein Telefon klingelt neuerdings ja immer, wenn ich es nicht möchte.
-> 아니요, 오늘은 이걸로 충분해요. 이제 가시는 게 좋겠어요. 제 전화는 요즘 원하지 않을 때만 울려요.
+> 아니요, 오늘은 이걸로 충분해요. 이제 가시는 게 좋겠어요. 제 전화는 요즘 꼭 원하지 않을 때 울려요.
 
-**HANNA:** Dann wünsche ich Ihnen also einen ruhigen Tag, Herr Möller. Danke für Ihre Zeit.
+**HANNA:** Dann wünsche ich Ihnen einen ruhigen Tag, Herr Möller. Danke für Ihre Zeit.
 > 그럼 조용한 하루 보내세요, 묄러 씨. 시간 내 주셔서 감사해요.
 
 ## Szene 3 — Schweriner Altstadt · 슈베린 구시가지, 정오 무렵
@@ -264,7 +255,7 @@
 **YUSUF:** Was macht er?
 > 뭘 하고 있어?
 
-**HANNA:** Er hat eine Sporttasche und sieht auf sein Telefon. Aber er hebt eben den Kopf, wenn ich mich bewege.
+**HANNA:** Er hat eine Sporttasche und sieht auf sein Telefon. Aber er hebt den Kopf, wenn ich mich bewege.
 > 스포츠 가방을 들고 휴대폰을 보는데, 내가 움직이면 고개를 들어.
 
 **YUSUF:** Wartet er wirklich auf einen Bus? Achte darauf, ob er einsteigt.
@@ -273,11 +264,8 @@
 **HANNA:** Gerade ist ja einer abgefahren, und er ist stehen geblieben. Wer an einer Haltestelle steht und keinen Bus nimmt, wartet auf etwas anderes.
 > 방금 한 대가 떠났는데 그는 그대로 서 있었어. 정류장에 서서 버스를 안 타는 사람은 다른 걸 기다리는 거야.
 
-**YUSUF:** Das ist der erste Treffer. Ich nenne ihn Grau.
-> 첫 번째 후보네. 이름은 그레이로 하자.
-
-**YUSUF:** Gib ihm eine Chance, sich zu verraten: Geh langsam über die Straße und in die Passage.
-> 정체를 드러낼 기회를 줘. 천천히 길을 건너서 아케이드로 들어가.
+**YUSUF:** Das ist der erste Treffer. Ich nenne ihn Grau. Gib ihm eine Chance, sich zu verraten: Geh langsam über die Straße und in die Passage.
+> 첫 번째 후보네. 이름은 그레이로 하자. 정체를 드러낼 기회를 줘. 천천히 길을 건너서 아케이드로 들어가.
 
 **HANNA:** Ich gehe. In der Passage ist es ja eng, und es gibt keinen Seitenausgang. Wer mir folgt, muss sich entscheiden: hereinkommen oder warten.
 > 가는 중이야. 아케이드는 좁고 옆 출구가 없어. 따라오는 사람은 정해야 해. 들어올지, 기다릴지.
@@ -288,17 +276,14 @@
 **HANNA:** Er ist nicht reingekommen. Er sieht an der anderen Ecke wieder auf sein Telefon.
 > 안 들어왔어. 반대편 모퉁이에서 다시 휴대폰을 보고 있어.
 
-**YUSUF:** Hm, ein Zweiter also.
-> 음, 두 번째가 있네.
+**YUSUF:** Hm, er wartet also draußen.
+> 음, 밖에서 기다리는 거네.
 
 **HANNA:** Aber an der Ausgangsseite steht jetzt ein zweiter Mann, mit Sonnenbrille und Papiertüte.
 > 그런데 출구 쪽에 선글라스를 쓰고 종이봉투를 든 두 번째 남자가 서 있어.
 
-**YUSUF:** Zwei Menschen an zwei Orten. Das kann ein Team sein oder eben Zufall.
-> 두 장소에 두 사람이야. 팀일 수도, 우연일 수도 있어.
-
-**YUSUF:** Mach noch mal einen Test: Bleib an der Bäckerei stehen und kauf ein Brötchen.
-> 시험 하나 더 해 봐. 빵집에 서서 빵을 하나 사.
+**YUSUF:** Zwei Menschen an zwei Orten. Das kann ein Team sein oder Zufall. Noch ein Test: Bleib an der Bäckerei stehen und kauf ein Brötchen.
+> 두 장소에 두 사람이야. 팀일 수도, 우연일 수도 있어. 시험 하나 더 해 봐. 빵집에 서서 빵을 하나 사.
 
 **HANNA:** Ich kaufe ein Brötchen. Die Verkäuferin fragt, ob ich es warm haben möchte.
 > 빵 사는 중이야. 점원이 데워 드릴까요 하고 묻네.
@@ -309,11 +294,8 @@
 **HANNA:** Sonnenbrille steht vor der Drogerie. Er schaut an der Auslage vorbei, genau in meine Richtung.
 > 선글라스가 드럭스토어 앞에 있어. 진열품 너머로 정확히 내 쪽을 보고 있어.
 
-**YUSUF:** Zweimal also. Jetzt die Kehrtwende.
-> 이제 두 번째야. 방향 전환 차례야.
-
-**YUSUF:** Geh doch die Gasse zurück, als hättest du etwas vergessen. Schau nicht in sein Gesicht, sondern auf seine Schuhe.
-> 뭔가 두고 온 척하며 골목으로 되돌아가. 얼굴 말고 신발을 봐.
+**YUSUF:** Zweimal also. Jetzt die Kehrtwende. Geh doch die Gasse zurück, als hättest du etwas vergessen. Schau nicht in sein Gesicht, sondern auf seine Schuhe.
+> 이제 두 번째야. 방향 전환 차례야. 뭔가 두고 온 척하며 골목으로 되돌아가. 얼굴 말고 신발을 봐.
 
 **HANNA:** Ich mache eine Kehrtwende. Seine Schuhe sind neu, weiße Sohlen.
 > 방향을 틀었어. 신발은 새것이고 밑창이 하얘.
@@ -330,17 +312,11 @@
 **HANNA:** Er hat die Jacke ausgezogen und trägt jetzt ein blaues Hemd.
 > 재킷을 벗고 지금은 파란 셔츠를 입었어.
 
-**YUSUF:** Dann ist er also ein Profi. Das ist dreimal: Haltestelle, Passage, Brunnen.
-> 그럼 프로네. 정류장, 아케이드, 분수대, 이제 세 번이야.
+**YUSUF:** Dann ist er also ein Profi. Das ist dreimal: Haltestelle, Passage, Brunnen. Dreimal jemand aus demselben Team. Ich würde sagen, das Wetter ist schön.
+> 그럼 프로네. 정류장, 아케이드, 분수대, 이제 세 번이야. 같은 팀 사람이 세 번이야. 날씨가 좋다고 해야겠네.
 
-**YUSUF:** Dreimal jemand aus demselben Team. Ich würde sagen, das Wetter ist schön.
-> 같은 팀 사람이 세 번이야. 날씨가 좋다고 해야겠네.
-
-**HANNA:** Das Wetter ist schön, Yusuf. Ich gehe jetzt zum Schloss und nehme die kleine Brücke.
-> 날씨가 좋아, 유수프. 이제 성 쪽으로 가서 작은 다리를 건널게.
-
-**HANNA:** Dort muss jeder, der mir folgt, direkt hinter mir über das Wasser.
-> 거기선 따라오는 사람이 내 바로 뒤에서 물을 건너야 해.
+**HANNA:** Das Wetter ist schön, Yusuf. Ich gehe jetzt zum Schloss und nehme die kleine Brücke. Dort muss jeder Verfolger direkt hinter mir über das Wasser.
+> 날씨가 좋아, 유수프. 이제 성 쪽으로 가서 작은 다리를 건널게. 거기선 따라오는 사람이 내 바로 뒤에서 물을 건너야 해.
 
 **YUSUF:** Kurzer Hinweis: An der Brücke gibt es ja ein Café mit Terrasse. Setz dich nicht hinein, auch wenn die Kuchenvitrine dich anlacht.
 > 짧게 조언할게. 다리 옆에 테라스 있는 카페가 있어. 케이크 진열장이 유혹해도 안에 앉지 마.
@@ -357,11 +333,8 @@
 **YUSUF:** Er zählt Enten, du zählst Verfolger. Das nenne ich Chancengleichheit. Aber jetzt mal kein Spiel mehr: Geh ohne Eile zum Hafen.
 > 그는 오리를 세고 넌 추적자를 세네. 기회 균등이군. 하지만 이제 장난은 그만. 서두르지 말고 항구로 가.
 
-**HANNA:** Verstanden. Ich schalte das Telefon vor dem Hafen aus, wie auf dem Zettel.
-> 알았어. 쪽지에 적힌 대로 항구 앞에서 전화기를 끌게.
-
-**HANNA:** Dann bestelle ich etwas zu essen. Das gibt mir einen Grund, am Wasser zu stehen.
-> 그리고 뭘 주문해 먹을게. 물가에 서 있을 이유가 되니까.
+**HANNA:** Verstanden. Ich schalte das Telefon vor dem Hafen aus, wie auf dem Zettel. Dann bestelle ich etwas, so stehe ich nicht grundlos am Wasser.
+> 알았어. 쪽지에 적힌 대로 항구 앞에서 전화기를 끌게. 그리고 뭘 주문할게. 그러면 물가에 서 있을 이유가 되니까.
 
 **YUSUF:** Klar, mach das.
 > 그래, 그렇게 해.
@@ -380,7 +353,7 @@
 **VERKÄUFER:** Klar, heute ganz frisch. Matjes kostet 4,20 Euro, der Backfisch 4,80 Euro. Der Kaffee ist 2,10 Euro. Zum Mitnehmen oder vor Ort?
 > 물론이죠, 오늘 아주 신선해요. 청어는 4.20유로, 생선튀김은 4.80유로예요. 커피는 2.10유로예요. 포장이세요, 여기서 드세요?
 
-**HANNA:** Ich esse hier, am Tisch am Wasser. Dann nehme ich noch ein Matjesbrötchen, eben für einen Bekannten, der gleich kommt.
+**HANNA:** Ich esse hier, am Tisch am Wasser. Dann nehme ich noch ein Matjesbrötchen, und zwar für einen Bekannten, der gleich kommt.
 > 여기, 물가 테이블에서 먹을게요. 그럼 곧 오는 지인을 위해 청어 샌드위치도 하나 더 주세요.
 
 **VERKÄUFER:** Das macht zusammen 11,10 Euro. Zahlen Sie bar oder mit Karte?
@@ -410,8 +383,8 @@
 **VERKÄUFER:** Setzen Sie sich lieber unter den Schirm, da sind sie vorsichtiger.
 > 차라리 파라솔 아래 앉으세요, 거기선 덜 덤벼요.
 
-**HANNA:** Guter Tipp, danke. Dann nehme ich doch den Tisch ganz am Rand. Von dort sehe ich auch am besten aufs Wasser.
-> 좋은 조언이네요, 감사합니다. 그럼 맨 끝 테이블로 갈게요. 거기서 물이 제일 잘 보이니까요.
+**HANNA:** Guter Tipp, danke. Dann nehme ich den Tisch unter dem Schirm ganz am Rand. Von dort sehe ich auch am besten aufs Wasser.
+> 좋은 조언이네요, 감사합니다. 그럼 파라솔 아래 맨 끝 테이블로 갈게요. 거기서 물이 제일 잘 보이니까요.
 
 **VERKÄUFER:** Na, dann guten Appetit!
 > 그럼 맛있게 드세요!
@@ -419,7 +392,7 @@
 **HANNA:** Ach, danke, gleichfalls!
 > 아, 감사합니다, 마찬가지예요!
 
-## Szene 5 — Hafenpromenade · 항구 산책로, 오후 1시 40분
+## Szene 5 — Hafenpromenade · 항구 산책로, 오후 1시 35분
 
 **MÖLLER:** Frau Weber? Ich habe Sie fast nicht erkannt. Ihr Haar ist nach hinten gebunden.
 > 베버 씨? 못 알아볼 뻔했어요. 머리를 뒤로 묶으셨네요.
@@ -442,17 +415,11 @@
 **MÖLLER:** Aber ich glaube, jemand ist mir bis zum Anleger gefolgt. Ein junger Mann mit Rucksack.
 > 그런데 누가 부두까지 따라온 것 같아요. 배낭을 멘 젊은 남자요.
 
-**HANNA:** Dann bleiben wir also nicht lange sitzen. Auf der anderen Seite des Hafenbeckens stehen zwei Männer.
-> 그럼 오래 앉아 있지 말죠. 항구 반대편에 남자 둘이 서 있어요.
+**HANNA:** Dann bleiben wir nicht lange sitzen. Drüben am Hafenbecken stehen zwei Männer, einer im blauen Hemd, einer mit Sonnenbrille. Beide folgen mir seit der Altstadt.
+> 그럼 오래 앉아 있지 말죠. 항구 건너편에 남자 둘이 서 있는데, 하나는 파란 셔츠, 하나는 선글라스예요. 둘 다 구시가지부터 저를 따라왔어요.
 
-**HANNA:** Einer im blauen Hemd, einer mit Sonnenbrille. Die beiden begleiten mich seit der Altstadt.
-> 하나는 파란 셔츠, 하나는 선글라스예요. 둘 다 구시가지부터 저를 따라왔어요.
-
-**MÖLLER:** Dann haben sie uns ja beide im Blick. Seit drei Wochen habe ich das Gefühl, dass jemand meine Post liest.
-> 그럼 우리 둘 다 감시하고 있군요. 3주 전부터 누가 제 우편물을 읽는 느낌이었어요.
-
-**MÖLLER:** Letzte Woche lag ein kleiner Sender unter meinem Dienstwagen.
-> 지난주에는 제 업무용 차량 밑에 작은 발신기가 붙어 있었어요.
+**MÖLLER:** Dann haben sie uns beide im Blick. Seit drei Wochen liest jemand meine Post, und letzte Woche lag ein Sender unter meinem Dienstwagen.
+> 그럼 우리 둘 다 감시하고 있군요. 3주 전부터 누가 제 우편물을 읽고 있고, 지난주에는 업무용 차량 밑에 발신기가 붙어 있었어요.
 
 **HANNA:** Haben Sie ihn entfernt?
 > 떼어 내셨어요?
@@ -466,7 +433,7 @@
 **MÖLLER:** Am Unterboden, mit einem Magneten. Man sieht ihn nur, wenn man sich bückt und gezielt sucht. Ich habe ihn zufällig bemerkt.
 > 차 밑바닥에 자석으로 붙어 있어요. 몸을 굽혀 일부러 찾아야만 보여요. 저는 우연히 알아챘어요.
 
-**HANNA:** Das war klug. Aber heute hat der Sender Ihnen eben den Weg verraten.
+**HANNA:** Das war klug. Aber heute hat der Sender Ihren Weg verraten.
 > 현명했어요. 하지만 오늘은 그 발신기가 길을 알려 줬어요.
 
 **MÖLLER:** Ja, das stimmt wohl.
@@ -478,11 +445,8 @@
 **MÖLLER:** Eine SD-Karte. Aber die habe ich nicht bei mir. Sie liegt an einem sicheren Ort, und zwar nicht hier.
 > SD 카드가 있어요. 하지만 지금 갖고 있진 않아요. 안전한 곳에 있어요, 여기는 아니고요.
 
-**HANNA:** Dann gehen wir mal durch den Wartebereich der Fähre. Es gibt dort zwei Ausgänge.
-> 그럼 페리 대합실을 통과해요. 출구가 두 개 있어요.
-
-**HANNA:** Einer führt zu den Fahrradständern am See. Ich mache vorher eine Kehrtwende und gehe zuerst. Sie folgen mir in drei Minuten.
-> 하나는 호숫가 자전거 거치대로 이어져요. 제가 먼저 방향을 틀어 갈게요. 묄러 씨는 3분 뒤에 따라오세요.
+**HANNA:** Wir gehen durch den Wartebereich der Fähre. Ein Ausgang führt zu den Fahrradständern am See. Ich gehe zuerst, Sie folgen in drei Minuten.
+> 그럼 페리 대합실을 통과해요. 출구 하나는 호숫가 자전거 거치대로 이어져요. 제가 먼저 갈 테니 묄러 씨는 3분 뒤에 따라오세요.
 
 **MÖLLER:** Und wenn die beiden mir folgen?
 > 그 둘이 저를 따라오면요?
@@ -508,14 +472,11 @@
 **HANNA:** Ach, nur Ihre Assistentin?
 > 아, 비서분뿐이에요?
 
-**MÖLLER:** Aber sie ist eine freundliche Frau, die halt mit jedem spricht. Ich rechne damit, dass es längst weitererzählt ist.
+**MÖLLER:** Aber sie ist eine freundliche Frau, die mit jedem spricht. Ich rechne damit, dass es längst weitererzählt ist.
 > 하지만 누구와도 얘기하는 친절한 분이라서, 벌써 소문이 났을 거예요.
 
-**HANNA:** Dann sagen Sie ihr doch morgen, dass das Gespräch langweilig war und dass Sie mir die Preisliste per Post schicken.
-> 그럼 내일 비서에게 대화가 지루했고 가격표를 우편으로 보내 주기로 했다고 하세요.
-
-**HANNA:** Unspektakuläres wird selten weitererzählt.
-> 평범한 얘기는 거의 소문나지 않아요.
+**HANNA:** Dann sagen Sie ihr doch morgen, dass das Gespräch langweilig war und dass Sie mir die Preisliste per Post schicken. Unspektakuläres wird selten weitererzählt.
+> 그럼 내일 비서에게 대화가 지루했고 가격표를 우편으로 보내 주기로 했다고 하세요. 평범한 얘기는 거의 소문나지 않아요.
 
 **MÖLLER:** Gut, das mache ich so.
 > 좋아요, 그렇게 할게요.
@@ -540,11 +501,8 @@
 **HANNA:** Woher wissen Sie davon?
 > 어떻게 아세요?
 
-**MÖLLER:** Ich sollte vor einem Jahr die Messdaten prüfen, bevor sie in die Abrechnung gehen.
-> 1년 전에 계량 데이터를 정산에 넣기 전에 점검하라는 지시를 받았어요.
-
-**MÖLLER:** Da hing ja ein Anhang, der die Zahlen anders anpasst als im Vertrag.
-> 계약서와는 다르게 숫자를 조정하는 부속서가 붙어 있었어요.
+**MÖLLER:** Ich sollte vor einem Jahr die Messdaten prüfen, bevor sie in die Abrechnung gehen. Daran hing ein Anhang mit anderen Zahlen als im Vertrag.
+> 1년 전에 계량 데이터를 정산에 넣기 전에 점검하라는 지시를 받았어요. 계약서와는 다른 숫자가 담긴 부속서가 붙어 있었어요.
 
 **HANNA:** Ein nichtöffentlicher Anhang also.
 > 그러니까 비공개 부속서군요.
@@ -573,7 +531,7 @@
 **HANNA:** Aha, ein Mitarbeiter von Seidel.
 > 아하, 자이델 직원이요.
 
-**MÖLLER:** Seitdem habe ich halt das Gefühl, dass jeder Schritt von mir bekannt ist. Der Alte weiß immer, wer wen anruft.
+**MÖLLER:** Seitdem habe ich das Gefühl, dass jeder Schritt von mir bekannt ist. Der Alte weiß immer, wer wen anruft.
 > 그때부터 제 모든 행동이 알려져 있는 느낌이에요. 노인은 언제나 누가 누구에게 전화하는지 알아요.
 
 **HANNA:** Moment, der Alte ist Seidel?
@@ -629,20 +587,14 @@
 **HANNA:** Nehmen Sie mal ab, aber stellen Sie den Lautsprecher an. Sagen Sie nur wenig.
 > 받으세요, 대신 스피커폰으로요. 말은 적게 하시고요.
 
-**SEIDEL:** Herr Möller, guten Tag. Hier ist Seidel. Ich wollte nur mal hören, ob die Besprechung mit Frau Weber gut gelaufen ist.
+**SEIDEL:** Herr Möller, guten Tag. Hier ist Seidel. Ich wollte nur hören, ob die Besprechung mit Frau Weber gut gelaufen ist.
 > 묄러 씨, 안녕하세요. 자이델입니다. 베버 씨와의 면담이 잘 끝났는지 궁금했어요.
-
-**SEIDEL:** Ich hoffe, Sie konnten ihr alles erklären, was für eine solide Geschäftsbeziehung nötig ist.
-> 탄탄한 거래 관계에 필요한 걸 모두 설명해 드렸기를 바랍니다.
 
 **MÖLLER:** Ja, Herr Seidel. Es war ein sachliches Gespräch. Frau Weber hat gute Fragen gestellt.
 > 네, 자이델 씨. 사무적인 대화였어요. 베버 씨가 좋은 질문을 했어요.
 
-**SEIDEL:** Das freut mich ja. Ich hoffe, Sie genießen nach der Arbeit ein wenig die Sonne am Hafen.
-> 기쁘군요. 퇴근 후에 항구에서 햇볕도 좀 쬐시기를 바랍니다.
-
-**SEIDEL:** Es ist ein schöner Tag in Schwerin. Grüßen Sie Frau Weber bitte von mir, falls Sie sie noch einmal sehen.
-> 슈베린은 날씨가 참 좋네요. 베버 씨를 다시 보시면 안부 전해 주세요.
+**SEIDEL:** Ich hoffe, Sie genießen nach der Besprechung ein wenig die Sonne am Hafen. Grüßen Sie Frau Weber, falls Sie sie noch einmal sehen.
+> 면담 후에 항구에서 햇볕도 좀 쬐시기를 바랍니다. 베버 씨를 다시 보시면 안부 전해 주세요.
 
 **MÖLLER:** Das werde ich ausrichten. Einen schönen Tag, Herr Seidel.
 > 전하겠습니다. 좋은 하루 되세요, 자이델 씨.
@@ -659,20 +611,14 @@
 **MÖLLER:** Klar, mache ich sofort.
 > 네, 바로 할게요.
 
-**HANNA:** Vorhin kam der Anruf, genau als wir uns gesetzt haben. Entweder sieht uns jemand, oder jemand liest Ihre Verbindungsdaten mit.
-> 아까 우리가 앉자마자 전화가 왔어요. 누군가 우리를 보고 있거나 통화 기록을 엿보고 있는 거예요.
+**HANNA:** Der Anruf kam, kaum dass wir hier angekommen sind. Entweder sieht uns jemand, oder jemand liest Ihre Verbindungsdaten mit.
+> 우리가 여기 오자마자 전화가 왔어요. 누군가 우리를 보고 있거나 통화 기록을 엿보고 있는 거예요.
 
-**MÖLLER:** Ich tippe auf Letzteres.
-> 저는 후자라고 봐요.
+**MÖLLER:** Ich tippe auf Letzteres. Das Diensthandy läuft ja über einen Vertrag, den die Beratungsfirma vermittelt hat. Wer den Vertrag hat, bekommt auch die Einzelverbindungsnachweise.
+> 저는 후자라고 봐요. 업무용 휴대폰은 자문 회사가 연결해 준 계약으로 써요. 계약자는 통화 내역도 받을 수 있죠.
 
-**MÖLLER:** Das Diensthandy läuft ja über einen Vertrag, den die Beratungsfirma vermittelt hat. Wer den Vertrag hat, bekommt auch die Einzelverbindungsnachweise.
-> 업무용 휴대폰은 자문 회사가 연결해 준 계약으로 써요. 계약자는 통화 내역도 받을 수 있죠.
-
-**HANNA:** Dann kaufen Sie sich eben ein einfaches Prepaid-Gerät. Zahlen Sie bar, nicht mit Karte.
-> 그럼 단순한 선불 휴대폰을 사세요. 카드 말고 현금으로 내시고요.
-
-**HANNA:** Und nutzen Sie es doch nur für einen Zweck: einen Anruf an mich, wenn Sie in Gefahr sind.
-> 한 가지 용도로만 쓰세요. 위험할 때 저에게 거는 전화요.
+**HANNA:** Kaufen Sie ein Prepaid-Gerät, und zahlen Sie bar, nicht mit Karte. Nutzen Sie es nur für einen Anruf an mich, wenn Sie in Gefahr sind.
+> 그럼 단순한 선불 휴대폰을 사서 카드 말고 현금으로 내세요. 한 가지 용도로만 쓰세요. 위험할 때 저에게 거는 전화요.
 
 **MÖLLER:** Und welche Nummer rufe ich an?
 > 어느 번호로 걸죠?
@@ -694,7 +640,7 @@
 **HANNA:** Moment, wie soll das gehen?
 > 잠깐만요, 그게 어떻게 되죠?
 
-**MÖLLER:** Ich lege die Karte halt in einen Briefkasten, und Sie holen sie ab, wenn niemand hinschaut.
+**MÖLLER:** Ich lege die Karte in einen Briefkasten, und Sie holen sie ab, wenn niemand hinschaut.
 > 제가 카드를 우체통에 넣어 두면 아무도 안 볼 때 가져가세요.
 
 **HANNA:** Ein toter Briefkasten. Wo?
@@ -712,23 +658,17 @@
 **HANNA:** Dritte Latte von links, von der Wasserseite aus gesehen?
 > 물가 쪽에서 봤을 때 왼쪽에서 세 번째 널이죠?
 
-**MÖLLER:** Genau. Wenn die Karte drin ist, hänge ich blaues Klebeband an das Geländer der kleinen Fußgängerbrücke.
-> 맞아요. 카드를 넣어 두면 작은 보행교 난간에 파란 테이프를 붙일게요.
-
-**MÖLLER:** Sieht niemand etwas, fehlt das Band.
-> 아무것도 안 보이면 테이프는 없을 거예요.
+**MÖLLER:** Genau. Wenn die Karte drin ist, hänge ich blaues Klebeband an das Geländer der kleinen Fußgängerbrücke. Hängt kein Band dort, ist die Karte nicht da.
+> 맞아요. 카드를 넣어 두면 작은 보행교 난간에 파란 테이프를 붙일게요. 테이프가 없으면 카드도 없는 거예요.
 
 **HANNA:** Und woher weiß ich denn, dass nicht gleichzeitig jemand anders die Karte holt?
 > 다른 사람이 동시에 카드를 가져가지 않았다는 건 어떻게 알죠?
 
 **MÖLLER:** Gar nicht. Deshalb mache ich ja nur eine einzige Kopie. Wer das Kästchen findet, bekommt nur das, was auch Sie bekämen.
-> 알 수 없어요. 그래서 사본은 하나만 만들어요. 상자를 발견하는 사람도 당신이 받을 것과 같은 것만 얻게 돼요.
+> 알 수 없어요. 그래서 사본은 하나만 만들어요. 상자를 발견하는 사람도 베버 씨가 받을 것과 같은 것만 얻게 돼요.
 
-**HANNA:** Dann holen wir sie am Samstagvormittag, wenn der Park voller Spaziergänger ist.
-> 그럼 토요일 오전에 가져갈게요. 공원이 산책객으로 가득할 때요.
-
-**HANNA:** Wer auf einer Bank seine Schuhe bindet, fällt dann doch nicht auf.
-> 벤치에서 신발끈을 매는 사람은 그때는 눈에 띄지 않으니까요.
+**HANNA:** Dann hole ich sie am Samstagvormittag ab, wenn der Park voller Spaziergänger ist. Wer auf einer Bank seine Schuhe bindet, fällt dann nicht auf.
+> 그럼 토요일 오전에 제가 가져갈게요. 공원이 산책객으로 가득할 때요. 벤치에서 신발끈을 매는 사람은 그때는 눈에 띄지 않으니까요.
 
 **MÖLLER:** Gut. Und wenn etwas schiefgeht, sage ich nichts mehr. Dann haben Sie nur noch den Zettel von heute.
 > 좋아요. 그리고 뭔가 잘못되면 더는 아무 말도 안 해요. 그땐 오늘 드린 쪽지만 남아요.
@@ -754,35 +694,26 @@
 **HANNA:** Gut, dann fällt es nicht auf.
 > 좋아요, 그럼 눈에 띄지 않겠네요.
 
-**MÖLLER:** Frau Weber, einen Moment noch. Was passiert, wenn ich diese Kopie aus der Hand gebe?
-> 베버 씨, 잠깐만요. 이 사본을 넘기면 어떻게 되죠?
+**MÖLLER:** Frau Weber, einen Moment noch. Was passiert, wenn ich diese Kopie aus der Hand gebe? Verliere ich meinen Job, meine Rente, mein Ansehen?
+> 베버 씨, 잠깐만요. 이 사본을 넘기면 어떻게 되죠? 일자리, 연금, 평판을 잃게 되나요?
 
-**MÖLLER:** Verliere ich meinen Job, meine Rente, mein Ansehen?
-> 일자리, 연금, 평판을 잃게 되나요?
+**HANNA:** Garantieren kann ich nichts. Aber wer mit einer Behörde zusammenarbeitet und gutgläubig handelt, hat rechtlich bessere Karten. Wer schweigt und später auffliegt, hat es schwerer.
+> 보장은 못 해요. 하지만 기관에 협조하고 선의로 행동한 사람은 법적으로 훨씬 유리해요. 입을 닫고 있다가 나중에 들통나는 사람이 더 힘들어요.
 
-**HANNA:** Garantieren kann ich ja nichts. Aber wer mit einer Behörde zusammenarbeitet und gutgläubig handelt, hat rechtlich bessere Karten.
-> 보장은 못 해요. 하지만 기관에 협조하고 선의로 행동한 사람은 법적으로 훨씬 유리해요.
-
-**HANNA:** Wer schweigt und später auffliegt, hat es schwerer.
-> 입을 닫고 있다가 나중에 들통나는 사람이 더 힘들어요.
-
-**MÖLLER:** Das beruhigt mich doch ein wenig. Ich habe mir immer eingeredet, dass Wegsehen die ehrlichere Form der Vorsicht ist.
-> 조금 안심되네요. 외면하는 게 더 정직한 신중함이라고 늘 스스로 되뇌었어요.
-
-**MÖLLER:** Heute bin ich nicht mehr sicher.
-> 오늘은 확신이 없어요.
+**MÖLLER:** Das beruhigt mich doch ein wenig. Ich habe mir immer eingeredet, dass Wegsehen die ehrlichere Form der Vorsicht ist. Heute bin ich nicht mehr sicher.
+> 조금 안심되네요. 외면하는 게 더 정직한 신중함이라고 늘 스스로 되뇌었어요. 오늘은 확신이 없어요.
 
 **HANNA:** Vorsicht ist gut, aber keine Entschuldigung. Sie sind heute einen Schritt gegangen, den viele nicht gehen.
 > 신중함은 좋지만 변명거리는 아니에요. 오늘 많은 사람이 가지 않는 한 걸음을 내디뎠어요.
 
-**HANNA:** Und denken Sie daran: Lassen Sie den Sender eben unter dem Auto, und fahren Sie so, wie Sie jeden Tag fahren.
-> 그리고 기억하세요. 차 밑의 발신기는 그대로 두고 매일 하던 대로 운전하세요.
+**MÖLLER:** Das hört man nicht oft.
+> 그런 말은 잘 못 들어요.
 
-**HANNA:** Wenn jemand fragt, haben wir über Messtechnik gesprochen. Gehen Sie jetzt zu Fuß zu Ihrem Auto.
-> 누가 물으면 계측 기술 얘기를 했다고 하세요. 이제 걸어서 차로 가세요.
+**HANNA:** Lassen Sie den Sender dran, und fahren Sie wie jeden Tag. Wenn jemand fragt, haben wir über Messtechnik gesprochen. Gehen Sie jetzt zum Auto.
+> 차 밑의 발신기는 그대로 두고 매일 하던 대로 운전하세요. 누가 물으면 계측 기술 얘기를 했다고 하세요. 이제 걸어서 차로 가세요.
 
 **MÖLLER:** Danke, Frau Weber. Oder wie auch immer Sie heißen. Passen Sie auf sich auf.
-> 고마워요, 베버 씨. 아니면 뭐라고 부르든. 몸조심하세요.
+> 고마워요, 베버 씨. 아니, 본명이 뭐든요. 몸조심하세요.
 
 **HANNA:** Gut, bis bald, Herr Möller.
 > 네, 곧 봬요, 묄러 씨.
@@ -807,14 +738,14 @@
 **HANNA:** Und?
 > 그래서?
 
-**YUSUF:** Ein Mietwagen von derselben Firma in Cottbus. Der stand vor einer Woche vor Seidels Büro. Das ist also kein Zufall mehr.
-> 코트부스의 같은 렌터카 회사 차량이야. 일주일 전 자이델 사무실 앞에 서 있었어. 이제 우연이 아니야.
+**YUSUF:** Ein Mietwagen von derselben Firma in Cottbus. Der stand vor gut einer Woche vor Seidels Büro. Das ist also kein Zufall mehr.
+> 코트부스의 같은 렌터카 회사 차량이야. 일주일 남짓 전에 자이델 사무실 앞에 서 있었어. 이제 우연이 아니야.
 
 **HANNA:** Dann hat Seidel sein Ohr an Möller und seine Füße an uns. Möller sagt, der Alte weiß immer, wer wen anruft.
 > 그럼 자이델은 묄러에게는 귀를, 우리에게는 발을 대고 있는 거네. 묄러가 그러더라, 노인은 늘 누가 누구에게 전화하는지 안다고.
 
-**YUSUF:** Das klingt ja nach jemandem, der Gesprächsprotokolle liest. Ich prüfe, ob Möllers Verbindungsdaten irgendwo mitgelesen werden.
-> 통화 기록을 읽는 사람 같은 말이네. 묄러 회선의 통신 기록이 어딘가에서 읽히는지 확인해 볼게.
+**YUSUF:** Das klingt nach jemandem mit sehr guten Quellen. Ich prüfe, ob Möllers Verbindungsdaten irgendwo mitgelesen werden.
+> 정보원이 아주 좋은 사람 같은 말이네. 묄러 회선의 통신 기록이 어딘가에서 읽히는지 확인해 볼게.
 
 **HANNA:** Danke. Und der Puffer? Möller sagt, eine unbekannte Stelle verwaltet ihn.
 > 고마워. 그리고 완충금은? 묄러 말로는 모르는 곳이 관리한대.
@@ -831,17 +762,11 @@
 **HANNA:** Über den toten Briefkasten. Er legt die Karte am Freitag in den Treptower Park. Ich hole sie am Samstag.
 > 데드 드롭으로. 그가 금요일에 트렙토우 공원에 카드를 넣어 둬. 난 토요일에 가져올 거야.
 
-**YUSUF:** Dann bereite ich also alles für Samstag vor. Aber geh nicht ohne Sicherung allein auf diese Bank.
-> 그럼 토요일을 준비할게. 하지만 지원 없이 혼자 그 벤치에 가지는 마.
+**YUSUF:** Dann bereite ich alles für Samstag vor. Aber geh nicht ohne Sicherung allein auf diese Bank. Wenn Seidel in Schwerin jemanden hat, dann auch in Berlin.
+> 그럼 토요일을 준비할게. 하지만 지원 없이 혼자 그 벤치에 가지는 마. 자이델이 슈베린에 사람이 있다면 베를린에도 있을 거야.
 
-**YUSUF:** Wenn Seidel jemanden in Schwerin hat, hat er auch jemanden in Berlin.
-> 자이델이 슈베린에 사람이 있다면 베를린에도 있을 거야.
-
-**HANNA:** Stimmt, das sehe ich genauso.
-> 맞아, 나도 같은 생각이야.
-
-**HANNA:** Ich gehe zwei Stunden vorher hin und mache eine Schleife durch den Park.
-> 2시간 먼저 가서 공원을 한 바퀴 돌 거야.
+**HANNA:** Stimmt, das sehe ich genauso. Ich gehe zwei Stunden vorher hin und mache eine Schleife durch den Park.
+> 맞아, 나도 같은 생각이야. 2시간 먼저 가서 공원을 한 바퀴 돌 거야.
 
 **YUSUF:** Ich schicke dir bis morgen Abend ja eine Karte des Parks mit allen Zugängen.
 > 내일 저녁까지 모든 출입구가 표시된 공원 지도를 보내 줄게.
@@ -861,7 +786,7 @@
 **HANNA:** Der Zug kommt gleich. Wir sehen uns im Büro.
 > 기차가 곧 와. 사무실에서 보자.
 
-**YUSUF:** Gute Fahrt. Das Backfischbrötchen mit Remoulade habe ich dir übrigens geneidet. Bring mir nächstes Mal wenigstens eine Gräte mit.
+**YUSUF:** Gute Fahrt. Um das Backfischbrötchen mit Remoulade habe ich dich übrigens beneidet. Bring mir nächstes Mal wenigstens eine Gräte mit.
 > 잘 와. 참, 레물라드 곁들인 생선튀김 샌드위치가 은근히 부러웠어. 다음엔 하다못해 생선 가시라도 가져와.
 
 ## Schlüsselausdrücke (핵심 표현)

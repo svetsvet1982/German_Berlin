@@ -111,7 +111,7 @@
 > 가는 길에 법적 상황을 설명해 줄게, 부족한 게 있다면.
 
 **HANNA:** Mir fehlt eigentlich das Rückgaberecht.
-> 사실 반환에 관한 민법이 부족해.
+> 사실 반환법 쪽이 부족해.
 
 **HANNA:** Die Washingtoner Prinzipien kenne ich doch nur als Überschrift.
 > 워싱턴 원칙은 제목으로만 알아.
@@ -152,7 +152,7 @@
 **JUDITH:** Genau. Komm, der Wagen wartet.
 > 맞아. 가자, 차가 기다려.
 
-## Szene 2 — Kanzlei Lindner, Charlottenburg · 샤를로텐부르크 린트너 법률사무소, 정오
+## Szene 2 — Kanzlei Lindner, Charlottenburg · 샤를로텐부르크 린트너 법률사무소, 오전 열한 시 반
 
 **LINDNER:** Herzlich willkommen. Bitte nehmen Sie Platz.
 > 어서 오세요. 앉으시죠.
@@ -223,7 +223,7 @@
 **JUDITH:** Eine öffentliche Einrichtung kann doch Herkunftsnachweise nicht pauschal verweigern.
 > 공공기관이 출처 증명을 일괄적으로 거부할 수는 없습니다.
 
-**LINDNER:** Das sehe ich genauso, Frau Maier. Deshalb haben wir also einen Antrag auf Vorlage der Akten gestellt.
+**LINDNER:** Das sehe ich genauso, Frau Maier. Deshalb haben wir einen Antrag auf Vorlage der Akten gestellt.
 > 저도 같은 생각입니다, 마이어 씨. 그래서 서류 제출 신청을 했어요.
 
 **HANNA:** Was sagt die Direktorin denn?
@@ -235,8 +235,8 @@
 **HANNA:** Wie reagiert die Stadt eigentlich?
 > 시는 실제로 어떻게 대응합니까?
 
-**LINDNER:** Gegen den Herausgabeanspruch: Verjährung, Ersitzung und der Hinweis, die Washingtoner Erklärung sei nicht bindend.
-> 소유권에 기한 인도 청구에 맞서 소멸시효, 취득시효, 그리고 워싱턴 선언은 구속력이 없다는 지적을 내세웁니다.
+**LINDNER:** Gegen den Herausgabeanspruch: Verjährung, Ersitzung und der Hinweis, die Washingtoner Prinzipien seien nicht bindend.
+> 소유권에 기한 인도 청구에 맞서 소멸시효, 취득시효, 그리고 워싱턴 원칙은 구속력이 없다는 지적을 내세웁니다.
 
 **HANNA:** Stimmt das denn?
 > 그게 맞는 말인가요?
@@ -251,7 +251,7 @@
 > 맞습니다. 거기서 국가 소장 자료에 흔적이 있다면 당신의 시각에 기대를 겁니다.
 
 **LINDNER:** Aber erst mal zu meiner Mandantin. Sie wartet im Café um die Ecke.
-> 하지만 먼저 제 의뢰인께 가시죠. 모퉁이 카페에서 기다리세요.
+> 하지만 먼저 제 의뢰인께 가시죠. 모퉁이 카페에서 기다리고 계십니다.
 
 **JUDITH:** Gut, dann gehen wir direkt. Herr Dr. Lindner, bitte kommen Sie mit.
 > 좋아요, 그럼 바로 가죠. 린트너 박사님, 함께 가 주세요.
@@ -298,7 +298,7 @@
 > 누가 제 이야기를 맡아 준다면 그 정도는 해야죠.
 
 **HANNA:** Das ist sehr freundlich, danke. Frau Beermann, ich weiß, dass Sie die Geschichte schon oft erzählt haben.
-> 정말 친절하시네요, 감사합니다. 베어만 부인, 이 이야기를 이미 여러 번 하셨다는 걸 압니다.
+> 정말 친절하시네요, 감사합니다. 베어만 씨, 이 이야기를 이미 여러 번 하셨다는 걸 압니다.
 
 **HANNA:** Erzählen Sie sie doch einfach noch einmal, wie sie Ihnen einfällt.
 > 그냥 떠오르는 대로 한 번 더 들려주세요.
@@ -381,14 +381,14 @@
 **HANNA:** Die Rückseite verrät oft am meisten. Dürfte ich die Aufnahme mal sehen?
 > 뒷면이 종종 가장 많은 걸 알려 주죠. 그 사진을 볼 수 있을까요?
 
-**LINDNER:** Ich habe sie hier. Und wir sollten heute noch mit Frau Kowalski sprechen.
-> 여기 있습니다. 그리고 오늘 중에 코발스키 씨와 이야기해 보면 좋겠습니다.
+**LINDNER:** Ich habe sie hier. Und wir sollten morgen mit Frau Kowalski sprechen.
+> 여기 있습니다. 그리고 내일 코발스키 씨와 이야기해 보면 좋겠습니다.
 
 **LINDNER:** Sie ist unsere Provenienzforscherin. Sie hat eine Reproduktion der Rückseite aus dem Galeriearchiv.
 > 우리 출처 연구자입니다. 미술관 자료실에서 받은 뒷면 복제본이 있어요.
 
 **JUDITH:** Das ist ein guter Plan. Frau Beermann, danke für Ihr Vertrauen.
-> 좋은 계획이에요. 베어만 부인, 믿어 주셔서 감사합니다.
+> 좋은 계획이에요. 베어만 씨, 믿어 주셔서 감사합니다.
 
 **JUDITH:** Wir arbeiten sorgfältig, das verspreche ich.
 > 신중하게 일하겠다고 약속드립니다.
@@ -400,7 +400,7 @@
 > 뭔가 찾으시면 신문보다 먼저 제게 말씀해 주세요.
 
 **HANNA:** Versprochen. Sie bekommen mein Wort.
-> 약속드립니다. 제 말을 걸겠습니다.
+> 약속드립니다. 제 약속입니다.
 
 ## Szene 4 — Landgericht Berlin II, Geschäftsstelle · 베를린 지방법원 서기관실, 다음 날 오전
 
@@ -446,14 +446,14 @@
 **LINDNER:** Das reicht uns. Eine Frage noch: Hat die Beklagte schon auf unseren Vorlageantrag reagiert?
 > 충분합니다. 한 가지 더, 피고 측이 우리 제출 신청에 반응했나요?
 
-**GESCHÄFTSSTELLE:** Ja, gestern Abend kam einer.
-> 네, 어제 저녁에 하나 들어왔어요.
+**GESCHÄFTSSTELLE:** Ja, gestern Abend kam ein Schriftsatz.
+> 네, 어제 저녁에 서면이 하나 들어왔어요.
 
 **GESCHÄFTSSTELLE:** Die Stadt lehnt die Herausgabe der Schenkungsakte ab, wegen Persönlichkeitsrechten Dritter.
 > 시는 제3자의 인격권을 이유로 기증 서류 제출을 거부합니다.
 
 **LINDNER:** Das ist ja neu, dass sie sich auf Dritte beruft.
-> 정말요? 제3자를 내세우는 건 새로운 일입니다.
+> 시가 제3자를 내세우는 건 새로운 일입니다.
 
 **LINDNER:** Davon stand in der Klageerwiderung doch noch nichts.
 > 답변서에는 아직 그런 말이 없었어요.
@@ -476,7 +476,7 @@
 **LINDNER:** Danke, wir gehen hinüber.
 > 감사합니다, 건너가겠습니다.
 
-## Szene 5 — Lesesaal des Landgerichts · 지방법원 열람실, 같은 날 오후
+## Szene 5 — Lesesaal des Landgerichts · 지방법원 열람실, 같은 날 오전
 
 **LINDNER:** So, wir nehmen Akteneinsicht: Band zwei, ab Blatt fünfzig. Lesen Sie ruhig mit, Frau Becker.
 > 자, 기록을 열람합니다. 2권 50쪽부터예요. 편하게 같이 읽으세요, 베커 씨.
@@ -532,7 +532,7 @@
 **JUDITH:** Gern, Alexander. Aber ich zahle meinen Kaffee selbst. Das ist eine Frage der Unabhängigkeit.
 > 좋아, 알렉산더. 하지만 내 커피는 내가 낼게. 독립성의 문제니까.
 
-## Szene 6 — Institut für Provenienzforschung, Werkstatt · 출처 연구소 작업실, 오후
+## Szene 6 — Institut für Provenienzforschung, Werkstatt · 출처 연구소 작업실, 정오 무렵
 
 **LENA:** Hanna, da bist du ja! Entschuldige das Chaos, wir haben gerade eine Lieferung bekommen.
 > 한나, 왔구나! 어수선해서 미안, 막 물건이 들어왔어.
@@ -540,8 +540,8 @@
 **LENA:** Überall liegen Kartons. Komm rein, ich habe die Rückseite schon auf den Tisch gelegt.
 > 사방에 상자야. 들어와, 뒷면 자료는 이미 탁자에 올려놨어.
 
-**HANNA:** Hallo, Lena. Du siehst aus, als hättest du echt drei Tage nicht geschlafen, aber sehr zufrieden.
-> 안녕, 레나. 정말 사흘 동안 잠을 못 잔 얼굴인데, 아주 만족스러워 보여.
+**HANNA:** Hallo, Lena. Du siehst aus, als hättest du drei Tage nicht geschlafen, wirkst aber sehr zufrieden.
+> 안녕, 레나. 사흘 동안 잠을 못 잔 얼굴인데, 아주 만족스러워 보여.
 
 **LENA:** So fühle ich mich auch. Ich liebe es, wenn ein Bild schweigt.
 > 나도 그래. 그림이 입을 다물 때가 좋아.
@@ -567,8 +567,8 @@
 **HANNA:** Ja, ein Reichsadler. Ein staatlicher Stempel aus der Zeit?
 > 응, 제국 독수리네. 당시 국가 스탬프야?
 
-**LENA:** Vermutlich eine Ausfuhrkontrolle. Aber nur als historisches Dokument.
-> 아마 반출 검사일 거야. 그래도 역사적 문서로서만.
+**LENA:** Vermutlich eine Ausfuhrkontrolle. Ein historisches Dokument, mehr nicht.
+> 아마 반출 검사일 거야. 역사적 문서일 뿐, 그 이상은 아니야.
 
 **LENA:** Er zeigt, wann das Bild die Hände wechselte. Wichtiger sind eben die Stempel danach.
 > 그림이 언제 손을 바꿨는지 보여 줘. 더 중요한 건 그 뒤의 스탬프들이야.
@@ -657,7 +657,7 @@
 > 어이, 두 분, 뭘로 드릴까요?
 
 **LENA:** Eine Currywurst mit Pommes und Mayo, bitte. Und eine Apfelschorle.
-> 커리부어스트에 감자튀김과 마요네즈 주세요. 그리고 사과 스프리처요.
+> 커리부어스트에 감자튀김과 마요네즈 주세요. 그리고 사과 쇼를레요.
 
 **HANNA:** Ich nehme eine Bratwurst im Brötchen und ein stilles Wasser.
 > 저는 롤빵에 끼운 브라트부어스트와 탄산 없는 물 주세요.
@@ -711,7 +711,7 @@
 > 강력한 이유네. 포기하고 싶은 사건도 있어?
 
 **LENA:** Jeden Monat einen. Aber Frau Beermann wartet seit zwei Generationen, also mache ich weiter.
-> 매달 하나씩. 하지만 베어만 부인은 이삼 대를 기다려 왔으니까, 계속하게 돼.
+> 매달 하나씩. 하지만 베어만 씨는 두 세대째 기다려 왔으니까, 계속하게 돼.
 
 **LENA:** Außerdem habe ich hier einen Verdacht.
 > 게다가 여기엔 의심 가는 게 있어.
@@ -809,7 +809,7 @@
 > 사진은 린트너 박사와 유디트 마이어에게만 넘겨 줘, 언론은 안 돼, 알겠지?
 
 **LENA:** Klar, so ist es mit Frau Beermann abgesprochen.
-> 물론이지, 베어만 부인과 그렇게 합의했어.
+> 물론이지, 베어만 씨와 그렇게 합의했어.
 
 **LENA:** Aber sag mal, was hältst du von diesem Namen, Zwölf Linden?
 > 그런데 말해 줘, '열두 그루 보리수'라는 이름 어떻게 생각해?
@@ -880,7 +880,7 @@
 3. Sauber. Das schützt ja das Verfahren.
    > 깔끔하네. 소송도 보호하고.
 4. Das ist also ein offener Beweispunkt.
-   > 그러니까 그건 미해결 증명 사항이네요.
+   > 그러니까 미해결 증명 사항이야.
 5. Zusammen, bitte. Ich lade Sie ein.
    > 같이요. 제가 대접할게요.
 6. Wie lange darf die Einsicht dauern?

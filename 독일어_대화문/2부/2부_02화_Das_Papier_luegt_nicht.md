@@ -25,17 +25,17 @@
 **YUSUF:** Auf dem Schild steht nur: «Brenner. Papier und Schrift. Bitte klingeln, nicht klopfen.»
 > 간판엔 「브렌너. 종이와 필적. 노크 말고 벨을 눌러 주세요」라고만 쓰여 있어.
 
-**HANNA:** Genau. Deshalb steht sie auf eins.
-> 맞아. 그래서 1순위야.
+**HANNA:** Eben. Deshalb steht sie auf Platz eins.
+> 그래. 그래서 1순위야.
 
-**HANNA:** Wer so ein Schild hängt, schreibt eben auch ein Gutachten, das man nicht umdeuten kann.
-> 이런 간판을 거는 사람은 다시 달리 해석할 수 없는 감정서를 써.
+**HANNA:** Wer so ein Schild hängt, schreibt auch ein Gutachten, das man nicht umdeuten kann.
+> 이런 간판을 거는 사람은 다르게 해석할 수 없는 감정서를 써.
 
 **YUSUF:** Klingt nach jemandem mit eigenen Regeln.
 > 자기 규칙이 있는 사람 같네.
 
-**HANNA:** Genau. Und das ist gut so.
-> 맞아. 그리고 그게 좋아.
+**HANNA:** Ja. Und das ist gut so.
+> 그래. 그리고 그게 좋아.
 
 **HANNA:** Hast du den Koffer dabei?
 > 가방은 가져왔어?
@@ -43,7 +43,7 @@
 **YUSUF:** Klar. Das Blatt liegt in einer säurefreien Hülle, und die Hülle im Metallkoffer.
 > 물론이지. 종이는 무산성 보호 커버에, 그 커버는 금속 가방에 들어 있어.
 
-**HANNA:** Wie lange dürfen wir ihn behalten?
+**HANNA:** Wie lange dürfen wir es behalten?
 > 얼마나 갖고 있을 수 있지?
 
 **YUSUF:** Die Zürcher Staatsanwaltschaft hat es uns ja im Rahmen der Rechtshilfe befristet überlassen.
@@ -64,8 +64,8 @@
 **YUSUF:** Nur der Parkautomat war frech.
 > 주차 정산기만 건방졌어.
 
-**YUSUF:** Er will nur Münzen. Kann ich da nicht mit Karte zahlen?
-> 동전만 받더라. 카드로 계산할 수는 없나?
+**YUSUF:** Er will nur Münzen. Ich wollte mit Karte zahlen.
+> 동전만 받더라. 난 카드로 내려고 했는데.
 
 **HANNA:** Ich hab Kleingeld. Klingel endlich.
 > 내가 잔돈 있어. 이제 벨 눌러.
@@ -96,8 +96,8 @@
 **LOTTE:** «Echt» ist eine ungenaue Frage. Das sind eigentlich drei Fragen.
 > 「진짜」는 부정확한 질문이에요. 사실 질문이 세 가지예요.
 
-**LOTTE:** Entstand es zu der Zeit, die es vorgibt? Oder wurde es doch später hergestellt?
-> 그 시기에 만들어졌나요? 아니면 역시 나중에 만들어졌나요?
+**LOTTE:** Entstand es zu der Zeit, die es vorgibt? Oder wurde es später hergestellt?
+> 그 시기에 만들어졌나요? 아니면 나중에 만들어졌나요?
 
 **LOTTE:** Oder eine spätere Abschrift eines Originals?
 > 아니면 원본을 나중에 옮긴 사본인가요?
@@ -133,12 +133,12 @@
 > 그리고 하나 더. 「자세히 보세요.」 이게 제 유일한 원칙이에요.
 
 **HANNA:** Klar. Yusuf zieht Handschuhe an.
-> 알겠습니다. 유수프가 장갑을 낄게요.
+> 알겠습니다. 유수프가 장갑을 끼겠습니다.
 
 **LOTTE:** Das ist vernünftig. Viele wollen erst das Ergebnis.
 > 합리적이군요. 많은 사람이 결과부터 원해요.
 
-**LOTTE:** Bei mir ist die Reihenfolge eben umgekehrt.
+**LOTTE:** Bei mir ist die Reihenfolge umgekehrt.
 > 저는 순서가 원래 반대예요.
 
 **YUSUF:** Das gefällt mir, ehrlich gesagt.
@@ -149,7 +149,7 @@
 **LOTTE:** Zuerst Gewicht und Maße. Grammatur, Stärke.
 > 먼저 무게와 치수예요. 평량, 두께.
 
-**LOTTE:** Achtzig Gramm sind heute üblich. Damals nahm man eben schwereres Papier.
+**LOTTE:** Achtzig Gramm sind heute üblich. Damals nahm man schwereres Papier.
 > 80그램은 오늘날 흔해요. 그때는 더 무거운 종이를 썼어요.
 
 **LOTTE:** Dieses Blatt hat genau achtzig. Das ist schon auffällig.
@@ -188,7 +188,7 @@
 **LOTTE:** Das Papier, ja. Wann etwas daraufgeschrieben wurde, ist eine andere Frage.
 > 종이는 그렇죠. 글을 언제 썼는지는 또 다른 문제예요.
 
-**LOTTE:** Jetzt die UV-Lampe. Papier der Fünfziger hat eben keine optischen Aufheller.
+**LOTTE:** Jetzt die UV-Lampe. Papier der Fünfziger hat keine optischen Aufheller.
 > 이제 자외선 램프예요. 1950년대 종이엔 광학 증백제가 없어요.
 
 **LOTTE:** Dieses Blatt leuchtet blau.
@@ -200,14 +200,14 @@
 **YUSUF:** Eindeutig. Wie sicher sind Sie?
 > 명확하네요. 얼마나 확신하세요?
 
-**LOTTE:** Beim Papier bin ich sicher. Sicherheit ist eben eine Frage der Methode.
+**LOTTE:** Beim Papier bin ich sicher. Sicherheit ist eine Frage der Methode.
 > 종이에 대해선 확신해요. 확신은 방법의 문제예요.
 
 **HANNA:** Und die Schrift? Wann denn?
 > 그럼 글씨는요? 언제요?
 
-**LOTTE:** Die Tinte ist eine Pigmenttinte, wie sie in Faserschreibern der Neunziger üblich war.
-> 잉크는 1990년대 사인펜에 쓰던 안료 잉크예요.
+**LOTTE:** Die Tinte ist eine Pigmenttinte, wie sie in den Neunzigern üblich war.
+> 잉크는 1990년대에 흔하던 안료 잉크예요.
 
 **LOTTE:** Eisengallustinte hätte sich ins Papier gefressen. Diese Tinte liegt ja obenauf.
 > 철 담즙 잉크라면 종이에 스며들었을 거예요. 이 잉크는 위에 얹혀 있어요.
@@ -218,7 +218,7 @@
 **LOTTE:** Sehr gut gefragt. Das ist die künstliche Alterung.
 > 아주 좋은 질문이에요. 인공 노화예요.
 
-**LOTTE:** Man hat es mit Tee oder Kaffee gefärbt. Die Fasern sind eben unversehrt.
+**LOTTE:** Man hat es mit Tee oder Kaffee gefärbt. Die Fasern sind unversehrt.
 > 차나 커피로 염색한 거예요. 섬유는 멀쩡하죠.
 
 **LOTTE:** Echte Alterung wirkt doch von innen.
@@ -239,7 +239,7 @@
 **LOTTE:** Aufwendig und nachlässig zugleich.
 > 공이 들었으면서 허술해요.
 
-**LOTTE:** Ein guter Fälscher denkt an alles. Dieser eben nicht.
+**LOTTE:** Ein guter Fälscher denkt an alles. Dieser nicht.
 > 훌륭한 위조범은 모든 걸 생각해요. 이 사람은 아니었죠.
 
 **HANNA:** Und trotzdem hat es jahrzehntelang funktioniert.
@@ -286,8 +286,8 @@
 **INES:** Es taucht bei Büromaterial auf, das 1992 in Berliner Dienststellen benutzt wurde.
 > 1992년 베를린 관서에서 쓴 사무용품에서 나와.
 
-**HANNA:** Also weit verbreitet. Das grenzt den Hersteller nicht ein.
-> 그러니까 널리 퍼져 있었네. 만든 사람은 못 좁히겠다.
+**HANNA:** Also weit verbreitet. Das grenzt den Fälscher nicht ein.
+> 그러니까 널리 퍼져 있었네. 위조범은 못 좁히겠다.
 
 **INES:** Genau. Aber es hilft beim Zeitfenster: zwischen 1991 und 1994, wohl direkt nach der Wende.
 > 맞아. 하지만 시간 범위엔 도움이 돼. 1991~1994년, 아마 통일 직후야.
@@ -307,10 +307,10 @@
 **INES:** Gut, dass du es selbst ansprichst.
 > 네가 직접 말해 줘서 다행이야.
 
-**HANNA:** Danke. Schick mir bitte die Seitenzahlen, dann gebe ich sie an Frau Brenner weiter.
-> 고마워. 페이지 번호를 보내 줘, 브렌너 박사님께 전달할게.
+**HANNA:** Danke. Schick mir bitte die Fundstellen, dann gebe ich sie an Frau Brenner weiter.
+> 고마워. 출처 정보를 보내 줘, 브렌너 박사님께 전달할게.
 
-**INES:** Sobald dein Formular da ist. Vorher kopiere ich eben nichts.
+**INES:** Sobald dein Formular da ist. Vorher kopiere ich nichts.
 > 네 서식이 오는 대로. 그 전엔 아무것도 복사 안 해.
 
 **HANNA:** Danke fürs Nachsehen, Ines.
@@ -330,11 +330,8 @@
 **YUSUF:** Dann steht sie ja überall.
 > 그럼 어디에나 있다는 거네요.
 
-**LOTTE:** Ja, genau.
-> 네, 맞아요.
-
-**LOTTE:** Ja, aber mit anderer Funktion.
-> 네, 하지만 기능은 달라요.
+**LOTTE:** Ja, genau. Aber mit anderer Funktion.
+> 네, 맞아요. 하지만 기능은 달라요.
 
 **LOTTE:** Einmal Treuhänderin, zweimal Begünstigte, dreimal Einlegerin, einmal «Rechtsnachfolgerin».
 > 한 번 수탁자, 두 번 수혜자, 세 번 출연자, 한 번 「권리 승계자」예요.
@@ -348,7 +345,7 @@
 **LOTTE:** Teils altertümlich, teils modern, etwa «Treuhandverhältnis».
 > 부분적으로 고풍스럽고 부분적으로 현대적이에요. 「신탁 관계」 같은 말이요.
 
-**LOTTE:** Das Dokument vermischt zwei Zeiten. Das erwartet man eben bei einer späteren Reinschrift.
+**LOTTE:** Das Dokument vermischt zwei Zeiten. Das erwartet man bei einer späteren Reinschrift.
 > 문서가 두 시대를 섞었어요. 나중에 정서한 문서에선 그게 당연하죠.
 
 **YUSUF:** Also eine Abschrift aus den Neunzigern, nach einem Original aus den Fünfzigern?
@@ -419,7 +416,7 @@
 **LOTTE:** Erstens arbeite ich nur auf überprüfbare Weise. Jeder Dritte muss es wiederholen können.
 > 첫째, 검증 가능한 방식으로만 일해요. 제3자가 반복할 수 있어야 해요.
 
-**LOTTE:** Zweitens schulde ich nur dem Gericht und meinem Gewissen Rechenschaft. Auch Unbequemes schreibe ich eben auf.
+**LOTTE:** Zweitens schulde ich nur dem Gericht und meinem Gewissen Rechenschaft. Auch Unbequemes schreibe ich auf.
 > 둘째, 법원과 제 양심에게만 해명해요. 불편한 결과도 적어 둬요.
 
 **HANNA:** Das ist akzeptabel. Frau Maier verlangt ja dasselbe für das Verfahren.
@@ -478,7 +475,7 @@
 
 ## Szene 7 — Das gelöschte Detail · 같은 날 늦은 오후, 공방의 검사대
 
-**LOTTE:** Ich habe das Blatt noch mit der Infrarotkamera durchsucht, während wir Tee tranken.
+**LOTTE:** Ich habe das Blatt noch mit der Infrarotkamera untersucht, während wir Tee tranken.
 > 차를 마시는 동안 적외선 카메라로도 훑어봤어요.
 
 **LOTTE:** Am unteren Rand wurde etwas weggewischt. Mit bloßem Auge sieht man nur einen hellen Fleck.
@@ -517,7 +514,7 @@
 **YUSUF:** Verstanden. Ich arbeite auf einer Kopie. Und wenn die Zahlen nur Zufall sind?
 > 알겠습니다. 사본으로 작업할게요. 숫자가 그냥 우연이면요?
 
-**LOTTE:** Dann ist es Rauschen. Aber diese Reihe hat eben Struktur: Gruppen, Trennzeichen.
+**LOTTE:** Dann ist es Rauschen. Aber diese Reihe hat Struktur: Gruppen, Trennzeichen.
 > 그러면 노이즈죠. 하지만 이 열엔 구조가 있어요. 그룹과 구분 기호요.
 
 **LOTTE:** Das ist nicht mein Gebiet. Das muss ein Buchhalter lesen.
@@ -608,8 +605,11 @@
 **KONRAD:** Moment, eine Zahlenreihe?
 > 잠깐, 숫자 열이라고?
 
-**KONRAD:** Und sie arbeitet mit?
-> 그리고 함께 일하는 거니?
+**HANNA:** Ja, mit Infrarot sichtbar gemacht. Yusuf bereitet sie auf.
+> 네, 적외선으로 보이게 했어요. 유수프가 처리하고 있어요.
+
+**KONRAD:** Und Frau Brenner arbeitet mit?
+> 그리고 브렌너 박사는 함께 일하는 거니?
 
 **HANNA:** Ja, unter drei Bedingungen: überprüfbare Methoden, Unabhängigkeit, Kenntnis der übrigen Teammitglieder.
 > 네, 세 조건으로요. 검증 가능한 방법, 독립성, 다른 팀원에 대한 정보요.
@@ -655,8 +655,8 @@
 **GEMÜSEHÄNDLER:** Guten Morgen! Aus Brandenburg, ganz frisch. Die Gurken auch.
 > 안녕하세요! 브란덴부르크산이라 아주 신선해요. 오이도요.
 
-**HANNA:** Danke, die sind wirklich gut. Dann noch ein halbes Pfund. Was macht das zusammen?
-> 고맙습니다, 정말 맛있네요. 250그램 더 주세요. 전부 얼마예요?
+**HANNA:** Danke, die sehen wirklich gut aus. Dann noch ein halbes Pfund Tomaten. Was macht das zusammen?
+> 고맙습니다, 정말 맛있어 보이네요. 토마토 250그램 더 주세요. 전부 얼마예요?
 
 **GEMÜSEHÄNDLER:** Das macht dann sieben Euro neunzig. Brauchen Sie eine Tüte?
 > 합해서 7유로 90센트예요. 봉투 필요하세요?
@@ -664,11 +664,11 @@
 **HANNA:** Nein, ich habe einen Beutel. Kann ich mit Karte zahlen?
 > 아뇨, 장바구니 있어요. 카드로 계산할 수 있나요?
 
-**GEMÜSEHÄNDLER:** Ach, schade. Nur bar.
-> 아, 아쉽네요. 현금만 돼요.
+**GEMÜSEHÄNDLER:** Ach, das tut mir leid. Nur bar.
+> 아, 죄송해요. 현금만 돼요.
 
-**GEMÜSEHÄNDLER:** Leider nur bar. Der Automat ist heute kaputt, der Geldautomat ist hinter der Kirche.
-> 죄송하지만 현금만 돼요. 단말기가 고장이고 ATM은 교회 뒤에 있어요.
+**GEMÜSEHÄNDLER:** Der Kartenleser ist heute kaputt. Der Geldautomat ist hinter der Kirche.
+> 카드 단말기가 오늘 고장이에요. ATM은 교회 뒤에 있어요.
 
 **HANNA:** Zum Glück habe ich Bargeld. Hier, zehn Euro. Behalten Sie den Rest.
 > 다행히 현금 있어요. 여기 10유로요. 나머지는 가지세요.
@@ -682,11 +682,8 @@
 **HANNA:** Oh, danke. Haben Sie auch Zitronen?
 > 어머, 고마워요. 레몬도 있나요?
 
-**GEMÜSEHÄNDLER:** Gern geschehen.
-> 천만에요.
-
-**GEMÜSEHÄNDLER:** Ja, aus Sizilien. Zwei für einen Euro vierzig.
-> 네, 시칠리아산이에요. 두 개에 1유로 40센트요.
+**GEMÜSEHÄNDLER:** Gern geschehen. Ja, Zitronen haben wir, aus Sizilien. Zwei für einen Euro vierzig.
+> 천만에요. 네, 레몬 있어요, 시칠리아산이에요. 두 개에 1유로 40센트요.
 
 **HANNA:** Zwei Zitronen, bitte. Ach, Moment: Wo bekomme ich hier gutes Brot?
 > 레몬 두 개 주세요. 아, 잠깐만요, 여기서 좋은 빵은 어디서 사죠?
@@ -727,8 +724,8 @@
 **YUSUF:** Ich schwöre bei meinem Bergkäse. Übrigens: Ich habe die Zahlenreihe aufbereitet.
 > 내 산악 치즈를 걸고 맹세할게. 그건 그렇고, 숫자 열을 처리했어.
 
-**YUSUF:** Das Ergebnis ist ziemlich eindeutig. Heute Abend zeige ich es dir.
-> 결과가 꽤 명확해. 오늘 저녁에 보여 줄게.
+**YUSUF:** Das Ergebnis ist zum Teil lesbar. Heute Abend zeige ich es dir.
+> 결과가 일부는 읽혀. 오늘 저녁에 보여 줄게.
 
 **HANNA:** Nicht so laut. Das halbe Marktgelände muss ja nicht wissen, woran wir arbeiten.
 > 너무 크게 말하지 마. 시장 절반이 우리 일을 알 필요는 없잖아.
@@ -783,13 +780,13 @@
 **YUSUF:** Ein Auftrag ohne Pointe. Schwer!
 > 농담 없는 임무라니. 힘들겠다!
 
-**YUSUF:** Ich bestelle uns übrigens Pizza. Dem Boten sag ich: «Behalten Sie den Rest.»
-> 참, 피자 시킬게. 배달원에겐 「나머지는 가지세요」라고 할 거야.
+**YUSUF:** Ich bestelle mir übrigens eine Pizza. Dem Boten sag ich: «Behalten Sie den Rest.»
+> 참, 피자 하나 시킬게. 배달원에겐 「나머지는 가지세요」라고 할 거야.
 
 ## Szene 12 — Abends am Telefon · 토요일 저녁, 한나의 집
 
-**LOTTE:** Brenner. Ich schicke das Messprotokoll und möchte etwas nachtragen. Haben Sie einen Moment?
-> 브렌너입니다. 측정 기록을 보내며 덧붙일 게 있어요. 잠깐 괜찮으세요?
+**LOTTE:** Brenner. Ich schicke das ergänzte Messprotokoll und möchte etwas nachtragen. Haben Sie einen Moment?
+> 브렌너입니다. 보완한 측정 기록을 보내며 덧붙일 게 있어요. 잠깐 괜찮으세요?
 
 **HANNA:** Ja, natürlich, Frau Brenner. Ich bin zu Hause und habe Zeit.
 > 네, 물론입니다, 브렌너 박사님. 집에 있고 시간 있어요.
@@ -815,9 +812,6 @@
 **LOTTE:** Fragen Sie. Ob ich antworte, sehen wir.
 > 물어보세요. 답할지는 보죠.
 
-**HANNA:** Na gut. Dann frage ich.
-> 그럼 물어볼게요.
-
 **HANNA:** Wenn ein Papier nicht lügt, warum lügen dann eigentlich die Menschen, die es beschrieben haben?
 > 종이가 거짓말하지 않는다면, 그 위에 글을 쓴 사람들은 왜 거짓말할까요?
 
@@ -830,8 +824,8 @@
 **LOTTE:** Fragen Sie nicht nach der Lüge. Fragen Sie, was ohne sie passiert wäre.
 > 거짓말에 대해 묻지 마세요. 그게 없었다면 무슨 일이 일어났을지를 물으세요.
 
-**HANNA:** Was wäre ohne diese Liste passiert? Jemand hätte die Wahrheit ja einfach durch Lesen finden können.
-> 이 명단이 없었다면요? 누군가 그냥 읽어서 진실을 알아냈겠죠.
+**HANNA:** Was wäre ohne diese Fälschung passiert? Jemand hätte die Wahrheit ja einfach durch Lesen finden können.
+> 이 위조본이 없었다면요? 누군가 그냥 읽어서 진실을 알아냈겠죠.
 
 **LOTTE:** Genau das ist der Punkt. Papier hat keine Angst. Menschen schon.
 > 바로 그 점이에요. 종이는 두려움이 없어요. 사람은 있고요.
@@ -839,7 +833,7 @@
 **HANNA:** Das leuchtet mir ein.
 > 이해가 가요.
 
-**LOTTE:** Das Blatt hat nicht entschieden, falsch zu sein. Es wurde eben falsch gemacht.
+**LOTTE:** Das Blatt hat nicht entschieden, falsch zu sein. Es wurde falsch gemacht.
 > 이 종이가 스스로 거짓이기로 한 게 아니에요. 거짓으로 만들어졌죠.
 
 **LOTTE:** Wer es machte, hatte etwas zu verlieren. Dort hinterlässt man doch die meisten Spuren.

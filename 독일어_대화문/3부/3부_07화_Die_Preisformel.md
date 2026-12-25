@@ -173,7 +173,7 @@
 **HANNA:** Warum denn?
 > 왜?
 
-**INES:** Heutige Firmen benutzen eben fast nur Standardpapier. Das hier ist aus den Achtzigern.
+**INES:** Heutige Firmen benutzen fast nur Standardpapier. Das hier ist aus den Achtzigern.
 > 요즘 회사들은 그냥 표준 용지만 써. 이건 80년대 거야.
 
 **HANNA:** Echt, aus den Achtzigern? Wo wurde es denn hergestellt?
@@ -247,7 +247,7 @@
 **HANNA:** Woran erkennst du es denn?
 > 뭘 보고 알아?
 
-**INES:** An der Farbe. Die ist halt ein violettes Anilinprodukt, das man kaum noch bekommt.
+**INES:** An der Farbe. Die ist ein violettes Anilinprodukt, das man heute kaum noch bekommt.
 > 색이야. 그건 지금은 구하기 힘든 보라색 아닐린 제품이거든.
 
 **HANNA:** Wer so einen Aufwand betreibt, will, dass das Blatt später als altes Dokument durchgeht.
@@ -336,7 +336,7 @@
 **HANNA:** Ach so? Auch bei Verträgen?
 > 아, 그래? 계약서도?
 
-**JUDITH:** Wenn jemand nur das Datum täuscht, ohne den Rechtsverkehr zu beeinträchtigen, ist das noch keine Urkundenfälschung nach Paragraf 267.
+**JUDITH:** Wenn jemand nur das Datum falsch angibt, ohne den Rechtsverkehr zu beeinträchtigen, ist das noch keine Urkundenfälschung nach Paragraf 267.
 > 법적 거래를 해치지 않고 날짜만 속였다면 형법 제267조의 문서위조는 아직 아니야.
 
 **HANNA:** Aber der Vertrag wird später vielleicht Behörden oder Investoren vorgelegt.
@@ -354,10 +354,10 @@
 **HANNA:** Und was brauchst du dafür?
 > 그러려면 뭐가 필요해?
 
-**JUDITH:** Na, den Weg des Dokuments.
+**JUDITH:** Den Weg des Dokuments.
 > 문서의 경로지.
 
-**HANNA:** Den kenne ich halt nur teilweise. Möller hat das Blatt aus einem Aktenordner genommen. Ich habe es mit Handschuhen entgegengenommen, aber nicht gefilmt.
+**HANNA:** Den kenne ich nur teilweise. Möller hat das Blatt aus einem Aktenordner genommen. Ich habe es mit Handschuhen entgegengenommen, aber nicht gefilmt.
 > 그건 일부만 알아. 묄러가 서류철에서 그 종이를 꺼냈고, 나는 장갑을 끼고 받았지만 촬영은 못 했어.
 
 **JUDITH:** Das ist problematisch für die Beweiskette.
@@ -390,11 +390,8 @@
 **HANNA:** Möller hat sie freiwillig weitergegeben. Er hält den Vertrag für rechtswidrig.
 > 묄러는 자발적으로 넘겼어. 이 계약이 위법하다고 보거든.
 
-**JUDITH:** Als Hinweisgeber hat er einen gewissen Schutz. Ich prüfe das aber in Ruhe.
-> 내부 신고자로서 어느 정도 보호받아. 하지만 차분히 검토해 볼게.
-
-**JUDITH:** Jetzt muss ich los. Ich schreibe dir heute Abend eine Zusammenfassung.
-> 이제 가야 해. 오늘 저녁에 요약을 보내 줄게.
+**JUDITH:** Als Hinweisgeber hat er einen gewissen Schutz. Ich prüfe das aber in Ruhe. Jetzt muss ich los. Ich schreibe dir heute Abend eine Zusammenfassung.
+> 내부 신고자로서 어느 정도 보호받아. 하지만 차분히 검토해 볼게. 이제 가야 해. 오늘 저녁에 요약을 보내 줄게.
 
 **HANNA:** Danke dir, Judith. Bis später.
 > 고마워, 유디트. 이따 봐.
@@ -426,7 +423,7 @@
 > 뭘 드릴까요?
 
 **HANNA:** Ich nehme die Suppe mit einem Brötchen. Und eine Apfelschorle, wenn es die gibt.
-> 수프에 작은 빵 하나요. 그리고 있으면 사과 탄산 주스도요.
+> 수프에 작은 빵 하나요. 그리고 있으면 사과 스프리처도요.
 
 **INES:** Ich nehme auch die Suppe und ein Wasser, bitte.
 > 저도 수프하고 물 한 병 주세요.
@@ -437,11 +434,8 @@
 **HANNA:** Kann ich denn zusammen bezahlen?
 > 같이 계산해도 되나요?
 
-**KASSIERERIN:** Klar, ich buche beides zusammen.
-> 그럼요, 한꺼번에 처리할게요.
-
-**KASSIERERIN:** Das macht elf Euro dreißig. Zahlen Sie bar oder mit Karte?
-> 11유로 30센트예요. 현금이세요, 카드세요?
+**KASSIERERIN:** Klar, ich buche beides zusammen. Das macht elf Euro dreißig. Zahlen Sie bar oder mit Karte?
+> 그럼요, 한꺼번에 처리할게요. 11유로 30센트예요. 현금이세요, 카드세요?
 
 **HANNA:** Mit Karte, bitte.
 > 카드로 할게요.
@@ -458,28 +452,19 @@
 **INES:** Am Fenster ist doch noch frei.
 > 창가 쪽이 아직 비어 있잖아.
 
-**HANNA:** Perfekt, da sehe ich den Hof.
-> 좋네, 거기서 안뜰이 보이겠다.
+**HANNA:** Perfekt, da sehe ich den Hof. Ist der Apfelkuchen noch so gut wie damals?
+> 좋네, 거기서 안뜰이 보이겠다. 사과 케이크는 아직도 예전만큼 맛있어?
 
-**HANNA:** Ist der Apfelkuchen heute auch so gut wie damals?
-> 오늘 사과 케이크도 예전만큼 맛있어?
-
-**INES:** Er ist besser geworden, seit die Küche einen neuen Chef hat.
-> 주방에 새 주방장이 온 뒤로 더 맛있어졌어.
-
-**INES:** Aber bei dir weiß ich nie, ob du erst arbeiten oder erst essen willst.
-> 그런데 너는 일부터 할지 먹는 걸 먼저 할지 늘 모르겠어.
+**INES:** Er ist besser geworden, seit die Küche einen neuen Chef hat. Aber bei dir weiß ich nie, ob du erst arbeiten oder erst essen willst.
+> 주방에 새 주방장이 온 뒤로 더 맛있어졌어. 그런데 너는 일부터 할지 먹는 걸 먼저 할지 늘 모르겠어.
 
 **HANNA:** Ehrlich gesagt, beides.
 > 솔직히 말하면 둘 다.
 
 ## Szene 7 — Am Fenstertisch · 창가 자리, 점심
 
-**HANNA:** Sag mal, Ines, warum bist du in deinem Beruf immer so streng?
-> 있잖아, 이네스, 넌 왜 일에서 늘 그렇게 엄격해?
-
-**HANNA:** Manche Kollegen nennen dich die Regelwächterin.
-> 어떤 동료들은 널 규정 지킴이라고 불러.
+**HANNA:** Sag mal, Ines, warum bist du in deinem Beruf immer so streng? Manche Kollegen nennen dich die Regelwächterin.
+> 있잖아, 이네스, 넌 왜 일에서 늘 그렇게 엄격해? 어떤 동료들은 널 규정 지킴이라고 불러.
 
 **INES:** Das wundert mich nicht. Aber ich glaube, dass Regeln das Einzige sind, was Schwächere gegen Stärkere schützt.
 > 놀랍지 않아. 하지만 약한 사람을 강한 사람으로부터 지켜 주는 건 규칙뿐이라고 믿어.
@@ -493,11 +478,8 @@
 **HANNA:** Meinst du also die Überwachten?
 > 그러니까 감시당한 사람들 말이야?
 
-**INES:** Genau. Sie haben erst nach der Wende erfahren, wer sie überwacht hat.
-> 맞아. 통일 뒤에야 누가 자신을 감시했는지 알게 된 사람들이야.
-
-**INES:** Jede Woche sehe ich Leute im Lesesaal, die ihre Akte öffnen und zehn Minuten schweigen.
-> 매주 열람실에서 자기 문서를 열고 10분 동안 말없이 앉아 있는 사람들을 봐.
+**INES:** Genau, erst nach der Wende wussten sie, wer sie überwacht hat. Jede Woche sehe ich Leute im Lesesaal, die ihre Akte öffnen und zehn Minuten schweigen.
+> 맞아, 통일 뒤에야 누가 자신을 감시했는지 알았어. 매주 열람실에서 자기 문서를 열고 10분 동안 말없이 앉아 있는 사람들을 봐.
 
 **HANNA:** Warum schweigen sie?
 > 왜 말없이 앉아 있어?
@@ -520,23 +502,14 @@
 **HANNA:** Hilfst du mir mal dabei?
 > 이번 일 좀 도와줄래?
 
-**INES:** Klar, aber nur offiziell.
-> 그럼, 공식 절차로만.
+**INES:** Klar, aber nur offiziell. Ich bestehe darauf, dass du alles beantragst und nicht heimlich im Archiv suchst.
+> 그럼, 공식 절차로만. 몰래 서고를 뒤지지 말고 전부 신청해서 하라고 고집할 거야.
 
-**INES:** Ich bestehe darauf, dass du alles beantragst und nicht heimlich im Archiv suchst.
-> 몰래 서고를 뒤지지 말고 전부 신청해서 하라고 고집할 거야.
+**HANNA:** Das würde ich nie wagen. Du würdest es sofort merken. Außerdem will ich eigentlich nicht, dass ein Fund wegen eines Formfehlers nichts wert ist.
+> 감히 못 하지. 넌 곧바로 알아챌 테니까. 게다가 형식 오류 때문에 발견한 게 무가치해지는 건 싫어.
 
-**HANNA:** Das würde ich nie wagen. Du würdest es sofort merken.
-> 감히 못 하지. 넌 곧바로 알아챌 테니까.
-
-**HANNA:** Außerdem will ich eigentlich nicht, dass ein Fund wegen eines Formfehlers nichts wert ist.
-> 게다가 형식 오류 때문에 발견한 게 무가치해지는 건 싫어.
-
-**INES:** Siehst du, so klingt jemand, der verstanden hat, warum ich so bin.
-> 봐, 내가 왜 이런지 이해한 사람의 말투네.
-
-**INES:** Iss deine Suppe, bevor sie kalt wird. Danach schauen wir uns Seidels Akte an.
-> 수프 식기 전에 먹어. 그다음에 자이델의 파일을 보자.
+**INES:** Siehst du, so klingt jemand, der mich versteht. Iss deine Suppe, bevor sie kalt wird. Danach schauen wir uns Seidels Akte an.
+> 봐, 나를 이해하는 사람의 말투네. 수프 식기 전에 먹어. 그다음에 자이델의 파일을 보자.
 
 **HANNA:** Ja, Chefin. Und danke fürs Zuhören.
 > 네, 대장님. 그리고 들어 줘서 고마워.
@@ -570,23 +543,14 @@
 **INES:** Nur ein Vermerk: «ausgesondert». Ohne Datum und ohne Unterschrift.
 > «분리 폐기»라는 표시뿐이야. 날짜도 서명도 없이.
 
-**HANNA:** Moment mal, das kenne ich doch.
-> 잠깐만, 이거 본 적 있어.
+**HANNA:** Moment mal, das kenne ich doch. Im ersten Fall, mit der fehlenden Akte, stand auch ein Vermerk ohne Unterschrift.
+> 잠깐만, 이거 본 적 있어. 첫 사건, 사라진 파일 건에서도 서명 없는 표시가 있었어.
 
-**HANNA:** Im ersten Fall, mit der fehlenden Akte, stand auch ein Vermerk ohne Unterschrift.
-> 첫 사건, 사라진 파일 건에서도 서명 없는 표시가 있었어.
+**INES:** Genau, aber aus demselben Block. Das ist für mich kein Zufall. Aber ich habe keine Beweise, nur eine Auffälligkeit.
+> 맞아, 하지만 같은 묶음 안의 번호야. 내겐 우연이 아니야. 하지만 증거는 없고 이상한 점일 뿐이야.
 
-**INES:** Genau, aber aus demselben Block.
-> 맞아, 하지만 같은 묶음 안의 번호야.
-
-**INES:** Das ist für mich kein Zufall. Aber ich habe keine Beweise, nur eine Auffälligkeit.
-> 내겐 우연이 아니야. 하지만 증거는 없고 이상한 점일 뿐이야.
-
-**HANNA:** Wer durfte denn Akten aussondern?
-> 누가 파일을 분리 폐기할 수 있었어?
-
-**HANNA:** Und wer musste das genehmigen?
-> 그리고 누가 승인해야 했고?
+**HANNA:** Wer durfte denn Akten aussondern? Und wer musste das genehmigen?
+> 누가 파일을 분리 폐기할 수 있었어? 그리고 누가 승인해야 했고?
 
 **INES:** Das war damals ja ziemlich unklar.
 > 그땐 규정이 꽤 모호했어.
@@ -600,7 +564,7 @@
 **HANNA:** Wie lange braucht der Antrag? Kann ich ihn für den Dienst beschleunigen?
 > 신청은 얼마나 걸려? 업무상 서둘러 달라고 할 수 있어?
 
-**INES:** Ungefähr drei Wochen. Beschleunigen geht eben nur mit einer schriftlichen Begründung deiner Behörde.
+**INES:** Ungefähr drei Wochen. Beschleunigen geht nur mit einer schriftlichen Begründung deiner Behörde.
 > 대략 3주. 앞당기려면 네 기관의 서면 사유서가 있어야 해.
 
 **HANNA:** Und wer muss die unterschreiben?
@@ -612,28 +576,19 @@
 **HANNA:** Ich spreche heute noch mit ihm. Er genehmigt es schon, wenn ich ihm von Seidel erzähle.
 > 오늘 중에 이야기할게. 자이델 얘기를 하면 분명 승인할 거야.
 
-**INES:** Sag ihm aber auch, dass die Lücke allein nichts beweist.
-> 하지만 이 빈틈만으로는 아무것도 증명되지 않는다고도 말해 줘.
-
-**INES:** Ich will eben nicht, dass später jemand sagt, das Archiv habe eine Behauptung erfunden.
-> 나중에 보관소가 주장을 지어냈다는 말이 나오는 건 싫어.
+**INES:** Sag ihm aber auch, dass die Lücke allein nichts beweist. Ich will nicht, dass später jemand sagt, das Archiv habe eine Behauptung erfunden.
+> 하지만 이 빈틈만으로는 아무것도 증명되지 않는다고도 말해 줘. 나중에 보관소가 주장을 지어냈다는 말이 나오는 건 싫어.
 
 ## Szene 9 — Zurück im Lesesaal · 열람실로 돌아와, 늦은 오후
 
-**INES:** Bevor du gehst, möchte ich noch mal den unteren Rand des Blattes unter die Lupe legen.
-> 가기 전에 종이 아래쪽 가장자리를 한 번 더 확대경에 놓고 싶어.
+**INES:** Bevor du gehst, lege ich noch mal den unteren Rand unter die Lupe. Im Gegenlicht sehe ich da etwas.
+> 가기 전에 아래쪽 가장자리를 한 번 더 확대경으로 볼게. 투과광으로 보니 거기 뭔가 있어.
 
-**INES:** Ich prüfe ihn erst mal im Gegenlicht, und da sehe ich etwas.
-> 먼저 투과광으로 검사해 볼게, 거기서 뭔가 보여.
+**HANNA:** Was siehst du denn? Ich sehe nur den Rand und ein paar Fingerabdrücke.
+> 뭐가 보이는데? 나는 가장자리랑 지문 몇 개밖에 안 보여.
 
-**HANNA:** Was für eine Spur ist das? Ich sehe nur den Rand und ein paar Fingerabdrücke.
-> 어떤 흔적이야? 나는 가장자리랑 지문 몇 개밖에 안 보여.
-
-**INES:** Sieh mal genauer hin, ganz unten.
-> 잘 봐, 맨 아래쪽.
-
-**INES:** Da ist etwas mit weichem Bleistift geschrieben und teilweise wegradiert worden.
-> 부드러운 연필로 쓴 뭔가가 있고 일부는 지워졌어.
+**INES:** Sieh mal genauer hin, ganz unten. Da ist etwas mit weichem Bleistift geschrieben und teilweise wegradiert worden.
+> 잘 봐, 맨 아래쪽. 부드러운 연필로 쓴 뭔가가 있고 일부는 지워졌어.
 
 **HANNA:** Kannst du es denn sichtbar machen?
 > 보이게 할 수 있어?
@@ -653,23 +608,20 @@
 **INES:** Genau, so schreibt man sie in Kontinentaleuropa gern, besonders die ältere Generation.
 > 맞아, 유럽 대륙에서 즐겨 쓰는 방식이고 특히 나이 든 세대가 그래.
 
-**HANNA:** Also hat die Person die Zahl wahrscheinlich selbst geschrieben.
-> 그러니까 그 사람이 직접 숫자를 썼을 가능성이 크겠네.
+**HANNA:** Also hat wahrscheinlich eine ältere Person die Zahl geschrieben.
+> 그러니까 나이 든 사람이 쓴 숫자일 가능성이 크겠네.
 
-**INES:** Schreibweisen sind verräterisch, aber kein Beweis.
-> 쓰는 방식은 정체를 드러내지만 증거는 아니야.
+**INES:** Schreibweisen sind verräterisch, aber kein Beweis. Ich würde die Notiz nicht als Unterschrift werten, nur als Merkmal für spätere Handschriftenproben.
+> 쓰는 방식은 정체를 드러내지만 증거는 아니야. 이 메모를 서명으로 보진 않고, 나중 필적 견본과 비교할 특징으로만 볼게.
 
-**INES:** Ich würde die Notiz nicht als Unterschrift werten, nur als Merkmal für spätere Handschriftenproben.
-> 이 메모를 서명으로 보진 않고, 나중 필적 견본과 비교할 특징으로만 볼게.
-
-**HANNA:** Dann sichern wir das eben gut, wegen der Beweiskette.
-> 그럼 증거 보존 사슬을 위해서라도 잘 보존해 두자.
-
-**HANNA:** Versieh die Aufnahmen bitte mal mit Datum und Uhrzeit und schick mir eine verschlüsselte Kopie.
-> 촬영본에 날짜와 시각을 넣고 암호화된 사본을 보내 줘.
+**HANNA:** Dann sichern wir das gut, wegen der Beweiskette. Versieh die Aufnahmen bitte mal mit Datum und Uhrzeit und schick mir eine verschlüsselte Kopie.
+> 그럼 증거 보존 사슬을 위해서라도 잘 보존해 두자. 촬영본에 날짜와 시각을 넣고 암호화된 사본을 보내 줘.
 
 **INES:** Klar, das mache ich noch heute Abend. Das Gutachten erstelle ich auch gleich dazu.
 > 그래, 오늘 저녁에 할게. 감정서도 바로 같이 작성할게.
+
+**HANNA:** Perfekt, danke dir.
+> 완벽해, 고마워.
 
 **INES:** Aber überleg dir gut, wen du in dein Team mitnimmst. Seit dem Verrat in eurem Kreis bin ich vorsichtiger geworden.
 > 하지만 팀에 누구를 데려갈지 잘 생각해. 너희 모임에서 배신이 있었던 뒤로 나도 더 조심스러워졌어.
@@ -677,23 +629,14 @@
 **HANNA:** Ich auch, ehrlich gesagt. Ich sage vorerst nur Konrad und Judith Bescheid, und du bitte niemandem sonst.
 > 나도 솔직히 그래. 일단 콘라트와 유디트에게만 알리고, 너도 다른 누구에게도 말하지 말아 줘.
 
-**INES:** Selbstverständlich, die Auskunft geht ausschließlich an dich.
-> 당연하지, 정보는 오로지 네게만 가.
+**INES:** Selbstverständlich, die Auskunft geht ausschließlich an dich. Wenn du mir noch deine Unterschrift unter das Übergabeprotokoll gibst, bist du entlassen.
+> 당연하지, 정보는 오로지 네게만 가. 인계 기록에 서명만 해 주면 돌아가도 좋아.
 
-**INES:** Wenn du mir noch deine Unterschrift unter das Übergabeprotokoll gibst, bist du entlassen.
-> 인계 기록에 서명만 해 주면 돌아가도 좋아.
+**HANNA:** Klar, ich unterschreibe mit Bleistift, wie es sich hier gehört. Und danke, Ines. Du hast mir heute mehr geholfen, als in der Dienstanweisung steht.
+> 알겠어, 여기 관례대로 연필로 서명할게. 고마워, 이네스. 오늘 업무 지침에 쓰인 것 이상으로 도와줬어.
 
-**HANNA:** Klar, ich unterschreibe mit Bleistift, wie es sich in diesem Raum gehört.
-> 여기, 이 방의 관례대로 연필로 서명할게.
-
-**HANNA:** Und danke, Ines. Du hast mir heute mehr geholfen, als in der Dienstanweisung steht.
-> 고마워, 이네스. 오늘 업무 지침에 쓰인 것 이상으로 도와줬어.
-
-**INES:** Du schuldest mir ja nichts.
-> 빚진 건 없어.
-
-**INES:** Aber falls du beim Abendessen Zeit hast, erzähl mir, wer diese Siebzehn ist.
-> 하지만 저녁에 시간이 되면 이 17이 누구인지 말해 줘.
+**INES:** Dann sind wir quitt. Aber falls du beim Abendessen Zeit hast, erzähl mir, wer diese Siebzehn ist.
+> 그럼 이제 비긴 거야. 하지만 저녁에 시간이 되면 이 17이 누구인지 말해 줘.
 
 **HANNA:** Wenn ich es weiß, erfährst du es als Erste, also nach Konrad und Judith.
 > 알게 되면 네가 첫 번째로 들을 거야, 적어도 콘라트와 유디트 다음으로는.
@@ -703,11 +646,8 @@
 **KONRAD:** Hanna, ich sehe deine Nummer auf dem Display. Bist du noch im Archiv?
 > 한나, 화면에 네 번호가 뜨네. 아직 보관소야?
 
-**HANNA:** Nein, ich stehe an der U-Bahn. Der Zug hat zehn Minuten Verspätung.
-> 아니, 지하철역이야. 열차가 10분 지연돼.
-
-**HANNA:** Also kann ich in Ruhe berichten.
-> 그래서 차분히 보고할 수 있어.
+**HANNA:** Nein, ich stehe an der U-Bahn. Der Zug hat zehn Minuten Verspätung. Also kann ich in Ruhe berichten.
+> 아니, 지하철역이야. 열차가 10분 지연돼. 그래서 차분히 보고할 수 있어.
 
 **KONRAD:** Na, schieß los. Was hat Ines gesagt?
 > 말해 봐. 이네스가 뭐라고 했어?
@@ -715,53 +655,32 @@
 **HANNA:** Sie hat den Anhang untersucht. Es sieht ganz so aus, als hätte jemand das Dokument rückdatiert.
 > 부속서를 조사했어. 누군가 문서의 날짜를 소급해 적은 것처럼 보여.
 
-**KONRAD:** Wie sicher ist sie sich eigentlich?
-> 그녀는 얼마나 확신해?
+**KONRAD:** Wie sicher ist sie sich eigentlich? Du weißt ja, ich frage bei Gutachten lieber zweimal.
+> 이네스는 얼마나 확신하는 거야? 알잖아, 난 감정서는 두 번 묻는 편이야.
 
-**KONRAD:** Du weißt ja, ich frage bei Gutachten lieber zweimal.
-> 알잖아, 난 감정서는 두 번 묻는 편이야.
+**HANNA:** Sie sagt «mit hoher Wahrscheinlichkeit nachträglich», mehr nicht. Das Papier ist aus den Achtzigern, mit Wasserzeichen. Die Unterschrift kam nach dem Stempel.
+> «높은 개연성으로 사후 작성», 그 이상은 말하지 않았어. 종이는 80년대 거고 워터마크도 있어. 서명은 도장 뒤에 들어갔고.
 
-**HANNA:** Sie sagt «mit hoher Wahrscheinlichkeit nachträglich», mehr nicht.
-> «높은 개연성으로 사후 작성», 그 이상은 말하지 않았어.
+**KONRAD:** Dann hat jemand sehr altes Papier benutzt, damit das Dokument älter wirkt. Das sagt auch etwas über den Verfasser: Er kommt an altes Büromaterial.
+> 그러니까 누군가 문서를 더 오래돼 보이게 하려고 아주 오래된 종이를 쓴 거네. 작성자에 대해서도 말해 주는 게 있어. 오래된 사무용품을 구할 수 있다는 거지.
 
-**HANNA:** Das Papier ist aus den Achtzigern, es hat ja sogar ein Wasserzeichen. Die Unterschrift kam nach dem Stempel.
-> 종이는 80년대 거고 워터마크까지 있어. 서명은 도장 뒤에 들어갔고.
+**HANNA:** Genau das habe ich auch gedacht. Und Ines hat in Seidels Aktenreihe eine Lücke in der Signatur gefunden, wie im ersten Fall.
+> 나도 바로 그렇게 생각했어. 그리고 이네스가 자이델 파일 번호 계열에서 서명번호의 빈틈을 찾았어. 첫 사건 때처럼.
 
-**KONRAD:** Dann hat jemand sehr altes Papier benutzt, damit das Dokument älter wirkt.
-> 그러니까 누군가 문서를 더 오래돼 보이게 하려고 아주 오래된 종이를 쓴 거네.
-
-**KONRAD:** Das sagt auch etwas über den Verfasser: Er kommt eben an altes Büromaterial.
-> 작성자에 대해서도 말해 주는 게 있어. 오래된 사무용품을 구할 수 있다는 거지.
-
-**HANNA:** Genau das habe ich auch gedacht.
-> 나도 바로 그렇게 생각했어.
-
-**HANNA:** Und Ines hat in Seidels Aktenreihe eine Lücke in der Signatur gefunden, wie im ersten Fall.
-> 그리고 이네스가 자이델 파일 번호 계열에서 서명번호의 빈틈을 찾았어. 첫 사건 때처럼.
-
-**KONRAD:** Das ist noch keine Verbindung, Hanna. Ein Hinweis, kein Beweis. Ob es Urkundenfälschung ist, prüft Judith.
-> 아직 연결고리는 아니야, 한나. 단서일 뿐 증거는 아니야. 조심스럽게 다뤄.
-
-**KONRAD:** Aber ich unterschreibe die Begründung für die Beschleunigung, damit Ines ihre Recherche vorziehen kann.
-> 하지만 이네스가 조사를 앞당길 수 있게 가속 사유서에는 서명할게.
+**KONRAD:** Das ist noch keine Verbindung, Hanna. Ein Hinweis, kein Beweis. Aber ich unterschreibe die Begründung für die Beschleunigung, damit Ines ihre Recherche vorziehen kann.
+> 아직 연결고리는 아니야, 한나. 단서일 뿐 증거는 아니야. 하지만 이네스가 조사를 앞당길 수 있게 가속 사유서에는 서명할게.
 
 **HANNA:** Danke, das erleichtert mich. Ich schicke dir den Text noch heute Abend.
 > 고마워, 마음이 놓이네. 문안은 오늘 저녁 안에 보낼게.
 
-**KONRAD:** Schick ihn mir lieber morgen früh. Du klingst müde.
-> 오히려 내일 아침에 보내. 피곤한 목소리야.
-
-**KONRAD:** Ein müder Text hat meistens Fehler. Hast du denn etwas Richtiges gegessen?
-> 피곤할 때 쓴 글은 대개 오류가 있어. 제대로 된 식사는 했어?
+**KONRAD:** Schick ihn mir lieber morgen früh. Du klingst müde. Ein müder Text hat meistens Fehler. Hast du denn etwas Richtiges gegessen?
+> 오히려 내일 아침에 보내. 피곤한 목소리야. 피곤할 때 쓴 글은 대개 오류가 있어. 제대로 된 식사는 했어?
 
 **HANNA:** Ja, Linsensuppe in der Archivkantine, mit Karte bezahlt. Sie war besser, als ich dachte. Keine Sorge.
 > 응, 보관소 식당에서 렌틸콩 수프, 카드로 계산했어. 생각보다 맛있었어. 걱정 마.
 
-**KONRAD:** Ich mache mir eben immer Sorgen, das ist mein Beruf.
-> 걱정하는 게 내 일이야.
-
-**KONRAD:** Und noch etwas: Behandle Möller nicht wie einen Agenten.
-> 하나 더. 묄러를 요원처럼 대하지 마.
+**KONRAD:** Ich mache mir immer Sorgen, das ist mein Beruf. Und noch etwas: Behandle Möller nicht wie einen Agenten.
+> 걱정하는 게 내 일이야. 하나 더. 묄러를 요원처럼 대하지 마.
 
 **HANNA:** Wieso nicht?
 > 왜 안 돼?
@@ -769,58 +688,34 @@
 **KONRAD:** Er ist ein Hinweisgeber. Die beiden haben unterschiedliche Rechte und Pflichten.
 > 그는 내부 신고자야. 둘은 권리와 의무가 달라.
 
-**HANNA:** Judith hat mir das schon gesagt. Sie prüft gerade, ob er als Hinweisgeber geschützt ist.
-> 유디트도 똑같이 말했어. 그가 신고자로 보호되는지 지금 검토 중이야.
+**HANNA:** Judith hat mir das schon gesagt. Sie prüft gerade, ob er als Hinweisgeber geschützt ist. Ich bleibe ja bei den Regeln.
+> 유디트도 똑같이 말했어. 그가 신고자로 보호되는지 지금 검토 중이야. 난 규칙대로 할 거야.
 
-**HANNA:** Ich bleibe ja bei den Regeln.
-> 난 규칙대로 할 거야.
-
-**KONRAD:** Gut. Fahr nach Hause und schlaf.
-> 좋아. 집에 가서 자.
-
-**KONRAD:** Und Hanna, wir reden morgen früh, bevor irgendjemand im Haus davon Wind bekommt.
-> 그리고 한나, 사무실의 누가 눈치채기 전에 내일 아침에 이야기하자.
+**KONRAD:** Gut. Fahr nach Hause und schlaf. Und Hanna, wir reden morgen früh, bevor irgendjemand im Haus davon Wind bekommt.
+> 좋아. 집에 가서 자. 그리고 한나, 사무실의 누가 눈치채기 전에 내일 아침에 이야기하자.
 
 ## Szene 11 — In Hannas Wohnung · 한나의 집, 밤
 
-**YUSUF:** Hanna, ich habe gehört, du warst den ganzen Tag im Archiv.
-> 한나, 하루 종일 보관소에 있었다며.
+**YUSUF:** Hanna, ich habe gehört, du warst den ganzen Tag im Archiv. Bringst du mir wenigstens mal ein Souvenir mit? Ein altes Aktenzeichen vielleicht?
+> 한나, 하루 종일 보관소에 있었다며. 하다못해 기념품이라도 가져와. 옛 문서 번호 같은 거라도.
 
-**YUSUF:** Bringst du mir wenigstens mal ein Souvenir mit? Ein altes Aktenzeichen vielleicht?
-> 하다못해 기념품이라도 가져와. 옛 문서 번호 같은 거라도.
+**HANNA:** Ich bringe dir eine Erkenntnis mit, besser als jedes Souvenir. Der Anhang wurde nachträglich unterschrieben. Und unten am Rand steht eine Zahl mit Bleistift.
+> 기념품보다 나은 깨달음을 가져왔어. 부속서는 나중에 서명됐어. 그리고 아래쪽 가장자리에 연필로 쓴 숫자가 있어.
 
-**HANNA:** Ich bringe dir eine Erkenntnis mit, und die ist besser als jedes Souvenir.
-> 기념품보다 나은 깨달음을 가져왔어.
-
-**HANNA:** Der Anhang wurde nachträglich unterschrieben. Und unten am Rand steht eine Zahl mit Bleistift.
-> 부속서는 나중에 서명됐어. 그리고 아래쪽 가장자리에 연필로 쓴 숫자가 있어.
-
-**YUSUF:** Ach, eine Zahl klingt nach Daten, und Daten sind mein Revier. Welche Zahl?
+**YUSUF:** Eine Zahl, das klingt nach Daten, und Daten sind mein Revier. Welche Zahl?
 > 숫자라면 데이터고, 데이터는 내 영역이야. 무슨 숫자야?
 
-**HANNA:** Die Siebzehn. Aber die Sieben hat einen Querstrich.
-> 17이야. 그런데 7에 가로선이 있어.
+**HANNA:** Die Siebzehn. Aber die Sieben hat einen Querstrich. Das ist wohl die Handschrift eines älteren Menschen. Ines dokumentiert es.
+> 17이야. 그런데 7에 가로선이 있어. 아마 나이 든 사람의 필체야. 이네스가 기록하고 있어.
 
-**HANNA:** Das ist die Handschrift eines älteren Menschen. Ines dokumentiert es.
-> 나이 든 사람의 필체야. 이네스가 기록하고 있어.
+**YUSUF:** Na dann suche ich in unserem Bestand alle Dokumente, in denen eine Sieben mit Querstrich vorkommt. Viel Arbeit, aber ich habe ja Zeit und Kaffee.
+> 그럼 우리 자료에서 가로선 있는 7이 나오는 문서를 전부 찾아볼게. 일이 많겠지만 나는 시간도 커피도 있으니까.
 
-**YUSUF:** Na dann suche ich alle Dokumente in unserem Bestand, in denen eine Sieben mit Querstrich vorkommt.
-> 그럼 우리 자료에서 가로선 있는 7이 나오는 문서를 전부 찾아볼게.
+**HANNA:** Mach das bitte nicht nur mit Handschrifterkennung. Die liefert tausend Treffer, und die meisten sind falsch. Frag zuerst Ines, welche Merkmale man wirklich vergleichen kann.
+> 필적 인식만으로 하지는 마. 천 건쯤 나오고 대부분 틀려. 먼저 이네스에게 어떤 특징을 실제로 비교할 수 있는지 물어봐.
 
-**YUSUF:** Das ist zugegeben eine große Menge, aber ich habe ja Zeit und Kaffee.
-> 양이 엄청나겠지만 나는 시간도 커피도 있으니까.
-
-**HANNA:** Mach das bitte nicht nur mit Handschrifterkennung. Die liefert tausend Treffer, und die meisten sind falsch.
-> 필적 인식만으로 하지는 마. 수천 개가 나오고 대부분 틀려.
-
-**HANNA:** Frag zuerst Ines, welche Merkmale man wirklich vergleichen kann.
-> 먼저 이네스에게 어떤 특징을 실제로 비교할 수 있는지 물어봐.
-
-**YUSUF:** Alles klar, Frau Chefin. Ich spreche morgen mit ihr.
-> 알겠습니다, 팀장님. 내일 이네스와 이야기해 볼게.
-
-**YUSUF:** Weißt du, was mich am meisten beruhigt? Dass wir wieder zu zweit arbeiten, so wie früher.
-> 뭐가 가장 마음 놓이는지 알아? 예전처럼 우리가 둘이 일한다는 거야.
+**YUSUF:** Alles klar, Frau Chefin. Ich spreche morgen mit ihr. Weißt du, was mich am meisten beruhigt? Dass wir wieder zu zweit arbeiten, so wie früher.
+> 알겠습니다, 팀장님. 내일 이네스와 이야기해 볼게. 뭐가 가장 마음 놓이는지 알아? 예전처럼 우리가 둘이 일한다는 거야.
 
 **HANNA:** Mir geht es genauso. Aber sag das mal nicht zu laut, die Wände in unserem Haus haben Ohren.
 > 나도 그래. 하지만 너무 크게 말하진 마, 우리 건물 벽에는 귀가 있어.
@@ -828,53 +723,38 @@
 **YUSUF:** Ich flüstere ab jetzt, versprochen. Gute Nacht, Hanna.
 > 지금부터 속삭일게, 약속해. 잘 자, 한나.
 
-**YUSUF:** Aber warte, bevor du auflegst: Möller hat heute Nachmittag auf dem Diensttelefon angerufen.
-> 그런데 끊기 전에 잠깐. 묄러가 오늘 오후 업무 전화로 걸었어.
+**HANNA:** Gute Nacht, Yusuf.
+> 잘 자, 유수프.
 
-**YUSUF:** Es war aber niemand in deinem Büro. Soll ich ihn zurückrufen?
-> 네 사무실엔 아무도 없었고. 내가 다시 걸어 줄까?
+**YUSUF:** Ach, warte, bevor du auflegst: Möller hat heute Nachmittag auf dem Diensttelefon angerufen. Niemand war in deinem Büro. Soll ich zurückrufen?
+> 아 참, 끊기 전에. 묄러가 오늘 오후에 업무 전화로 걸었어. 사무실엔 아무도 없었고. 내가 다시 걸어 줄까?
 
-**HANNA:** Nein, ruf ihn bitte nicht an. Wir haben ja vereinbart, dass er sich nur über den vorgesehenen Weg meldet.
-> 아니, 전화하지 마. 그는 정해진 경로로만 연락하기로 했어.
+**HANNA:** Nein, ruf ihn bitte nicht an. Wir haben ja vereinbart, dass er sich nur über den vorgesehenen Weg meldet. Was hat er denn gesprochen?
+> 아니, 전화하지 마. 그는 정해진 경로로만 연락하기로 했어. 뭐라고 남겼어?
 
-**HANNA:** Was hat er denn gesprochen?
-> 뭐라고 남겼어?
-
-**YUSUF:** Nur, dass er morgen Vormittag einen Termin bei einem Anwalt hat und danach reden möchte.
-> 내일 오전에 변호사와 약속이 있고 그 뒤에 이야기하고 싶다고만 했어.
-
-**YUSUF:** Er klang gehetzt, aber nicht verängstigt.
-> 쫓기는 목소리였지만 겁먹은 건 아니었어.
+**YUSUF:** Nur, dass er morgen Vormittag einen Termin bei einem Anwalt hat und danach reden möchte. Er klang gehetzt, aber nicht verängstigt.
+> 내일 오전에 변호사와 약속이 있고 그 뒤에 이야기하고 싶다고만 했어. 쫓기는 목소리였지만 겁먹은 건 아니었어.
 
 **HANNA:** Dann warten wir ab. Ein Anwalt ist gut, dann kann Judith direkt mit der Kanzlei sprechen.
 > 그럼 기다리자. 변호사가 있는 건 좋아, 유디트가 사무소와 직접 이야기할 수 있으니까.
 
-**YUSUF:** Und wenn es doch derselbe Anwalt ist wie bei Seidel? Dann haben wir ein Problem.
-> 그리고 하필 자이델과 같은 변호사면? 그럼 문제야.
+**YUSUF:** Und wenn es doch derselbe Anwalt ist wie bei Seidel? Dann haben wir ein Problem. Ich prüfe vorsichtshalber, welche Kanzleien in Schwerin für Energieunternehmen arbeiten.
+> 그리고 하필 자이델과 같은 변호사면? 그럼 문제야. 만일을 위해 슈베린에서 에너지 기업 일을 하는 법률사무소를 확인해 볼게.
 
-**YUSUF:** Ich prüfe vorsichtshalber, welche Kanzleien in Schwerin für Energieunternehmen arbeiten.
-> 만일을 위해 슈베린에서 에너지 기업 일을 하는 법률사무소를 확인해 볼게.
-
-**HANNA:** Gut, aber nur öffentliche Quellen.
-> 좋아, 하지만 공개 출처로만.
-
-**HANNA:** Ich will nicht, dass unsere Anfragen irgendwo in einem Protokoll auftauchen.
-> 우리 조회가 어딘가 기록에 남는 건 싫어.
+**HANNA:** Gut, aber nur öffentliche Quellen. Ich will nicht, dass unsere Anfragen irgendwo in einem Protokoll auftauchen.
+> 좋아, 하지만 공개 출처로만. 우리 조회가 어딘가 기록에 남는 건 싫어.
 
 **YUSUF:** Ich nehme ja nur das Handelsregister und die Webseiten der Kanzleien, versprochen.
 > 상업등기부와 사무소 홈페이지만 쓸게, 약속해.
 
-**HANNA:** Danke dir. Und denk an das Übergabeprotokoll: Morgen früh um acht möchte ich es mit Möllers Unterschrift in der Akte haben.
-> 고마워. 그리고 인계 기록 잊지 마. 내일 아침 8시까지 묄러의 서명을 받아 서류철에 넣어 두고 싶어.
+**HANNA:** Danke dir. Und denk an das Übergabeprotokoll: Morgen möchte ich es mit Möllers Unterschrift in der Akte haben.
+> 고마워. 그리고 인계 기록 잊지 마. 내일 묄러의 서명을 받아 서류철에 넣어 두고 싶어.
 
 **YUSUF:** Alles klar. Ich lege dir einen Zettel mit der Siebzehn auf den Schreibtisch, damit du morgen früh daran denkst.
 > 알겠어. 내일 아침 떠올리게 책상에 17이라고 쓴 쪽지를 올려 둘게.
 
-**HANNA:** Lieber nicht. Sonst liest ihn jeder, der in mein Büro kommt.
-> 그러지 않는 게 낫겠어. 내 사무실에 오는 누구든 읽을 테니까.
-
-**HANNA:** Die Zahl vergesse ich schon nicht.
-> 그 숫자는 안 잊어.
+**HANNA:** Lieber nicht. Sonst liest ihn jeder, der in mein Büro kommt. Die Zahl vergesse ich schon nicht.
+> 그러지 않는 게 낫겠어. 내 사무실에 오는 누구든 읽을 테니까. 그 숫자는 안 잊어.
 
 ## Schlüsselausdrücke (핵심 표현)
 
@@ -927,7 +807,7 @@
 | Frage (질문) | Antwort A | Antwort B | 한국어 (질문 / 대답) |
 |---|---|---|---|
 | Haben Sie einen Termin? | Ja, um neun Uhr bei Frau Lorenz. | Ja, ich bin um neun Uhr mit Frau Lorenz verabredet. | 예약하셨나요? / 네, 9시에 로렌츠 씨와 약속이 있어요. |
-| Wo finde ich Frau Lorenz? | Im zweiten Stock, den Gang entlang. | Den Gang entlang bis zur Tür «Sonderlesesaal». | 로렌츠 씨는 어디서 뵐 수 있나요? / 2층 복도를 따라가세요. |
+| Wo finde ich Frau Lorenz? | Im zweiten Stock, den Gang entlang. | Den Gang entlang bis zur Tür «Sonderlesesaal». | 로렌츠 씨는 어디서 뵐 수 있나요? / 2층(우리 식으로는 3층) 복도를 따라가세요. |
 | Wie lange dauert das, und wie viel Material brauchst du? | Zwei bis drei Wochen, und ein paar Stanzproben. | Ein paar Stanzproben, und das Ergebnis kommt in zwei bis drei Wochen. | 얼마나 걸리고 재료는 얼마나 필요해? / 2~3주, 시료 몇 개야. |
 | Wonach suchst du genau, wenn du die Karten durchgehst? | Nach den Signaturen. | Ich suche nach der Nummer jeder Akte. | 카드를 넘길 때 정확히 뭘 찾는 거야? / 서명번호를 찾아. |
 | Zahlen Sie bar oder mit Karte? | Mit Karte, bitte. | Ich zahle lieber mit Karte. | 현금이세요, 카드세요? / 카드로 할게요. |

@@ -95,10 +95,10 @@
 **VERKÄUFER:** Genau. Mehr müssen Sie nicht tun.
 > 맞아요. 더 하실 건 없어요.
 
-**HANNA:** Und welcher Bus denn fährt zur Altstadt? Mein Hotel liegt in der Nähe des Königsschlosses.
+**HANNA:** Und welcher Bus fährt denn zur Altstadt? Mein Hotel liegt in der Nähe des Königsschlosses.
 > 구시가에는 어떤 버스가 가나요? 제 호텔이 왕궁 근처에 있어요.
 
-**VERKÄUFER:** Nehmen Sie also die Linie einhundertfünfundsiebzig bis zum Schlossplatz.
+**VERKÄUFER:** Nehmen Sie die Linie einhundertfünfundsiebzig bis zum Schlossplatz.
 > 175번을 타고 왕궁 광장까지 가세요.
 
 **VERKÄUFER:** Der Bus kommt eigentlich alle zehn bis fünfzehn Minuten und braucht etwa vierzig Minuten.
@@ -107,7 +107,7 @@
 **HANNA:** Gut, das schaffe ich. Vielen Dank!
 > 좋아요, 할 수 있겠어요. 정말 고마워요!
 
-## Szene 2 — Hotel am Schlossplatz, Rezeption · 구시가 호텔 접수대, 늦은 오후
+## Szene 2 — Hotel am Schlossplatz, Rezeption · 구시가 호텔 접수대, 이른 저녁
 
 **HANNA:** Guten Abend, mein Name ist Becker. Ich habe ja ein Zimmer für vier Nächte gebucht.
 > 안녕하세요, 베커입니다. 4박으로 방을 예약했어요.
@@ -183,7 +183,7 @@
 **HANNA:** Noch nicht. Das Zimmer wirkt seltsam.
 > 아직. 방이 이상해 보여.
 
-**HANNA:** In der Lobby ist mir ein Mann aufgefallen. Er war eben der Einzige, der mich nicht angesehen hat.
+**HANNA:** In der Lobby ist mir ein Mann aufgefallen. Er war der Einzige, der mich nicht angesehen hat.
 > 로비에서 한 남자가 눈에 띄었어. 나를 안 쳐다본 사람은 그 사람뿐이었어.
 
 **YUSUF:** Ach so? Das ist noch kein Beweis. Aber nach dem Szenario-Papier aus Brüssel bin ich lieber vorsichtig.
@@ -192,13 +192,13 @@
 **YUSUF:** Wer außer uns kannte eigentlich deine Reisedaten?
 > 우리 말고 네 일정을 아는 사람이 누구지?
 
-**HANNA:** Konrad, Judith und die Reisestelle. Und Wrona natürlich, klar.
+**HANNA:** Konrad, Judith und die Reisestelle. Und Wrona natürlich.
 > 콘라트, 유디트, 여행 담당 부서. 그리고 물론 브로나.
 
-**HANNA:** Doch sie weiß nur vom Flug.
-> 그래도 그녀는 항공편만 알아.
+**HANNA:** Aber sie kennt nur den Flug.
+> 하지만 브로나는 항공편만 알아.
 
-**YUSUF:** Dann prüfen wir es also nach Verfahren.
+**YUSUF:** Dann prüfen wir es nach Vorschrift.
 > 그럼 절차대로 점검하자.
 
 **YUSUF:** Hast du den Funkdetektor dabei?
@@ -219,7 +219,7 @@
 **HANNA:** Das ist ja sowieso die Wahrheit.
 > 어차피 사실이기도 하고.
 
-**YUSUF:** Zweitens: Such halt nicht planlos. Stell dich an die Tür und geh im Uhrzeigersinn vor.
+**YUSUF:** Zweitens: Such nicht planlos. Stell dich an die Tür und geh im Uhrzeigersinn vor.
 > 둘째, 무작정 찾지 마. 문에 서서 시계 방향으로 진행해.
 
 **YUSUF:** Also: erst Bodenhöhe, dann Hüfthöhe, dann Augenhöhe, zuletzt die Decke.
@@ -240,7 +240,7 @@
 **YUSUF:** Auf keinen Fall! Fotografieren, Position notieren, liegen lassen.
 > 절대 안 돼! 사진 찍고 위치 적고 그대로 둬.
 
-**YUSUF:** Sonst weiß die Gegenseite eben Bescheid.
+**YUSUF:** Sonst weiß die Gegenseite sofort Bescheid.
 > 안 그러면 상대가 바로 알게 돼.
 
 **HANNA:** Ach, das leuchtet mir ein. Ich stelle die Tasche ab und fange an der Tür an.
@@ -284,7 +284,7 @@
 **YUSUF:** Was steht eigentlich auf dem Nachttisch?
 > 그런데 협탁 위에 뭐가 있어?
 
-**HANNA:** Ein alter Radiowecker mit rotem Display, ja. Er ist eingesteckt, obwohl das Display aus ist.
+**HANNA:** Ein alter Radiowecker mit rotem Display. Er ist eingesteckt, obwohl das Display aus ist.
 > 빨간 표시창의 오래된 라디오 알람이야. 표시창은 꺼졌는데 플러그는 꽂혀 있어.
 
 **HANNA:** Moment! Der Detektor schlägt an. Die Anzeige springt in den gelben Bereich.
@@ -317,7 +317,7 @@
 **YUSUF:** Gut. Und vergiss die Rauchmelder nicht. Die hängen immer an der Decke, und niemand fasst sie an.
 > 좋아. 화재경보기도 잊지 마. 늘 천장에 달려 있고 아무도 안 만지잖아.
 
-**HANNA:** Na, ich steige auf den Stuhl. Der Melder über der Tür sieht normal aus.
+**HANNA:** Gut, ich steige auf den Stuhl. Der Melder über der Tür sieht normal aus.
 > 의자에 올라갈게. 문 위 경보기는 정상으로 보여.
 
 **HANNA:** Aber der im Bad hat eine kleine schwarze Öffnung. Die hat der andere nicht.
@@ -359,7 +359,7 @@
 > 아침으로 폴란드 건 뭐가 있나요?
 
 **KELLNERIN:** Probieren Sie die Quarkpfannkuchen mit Sauerrahm und Beeren.
-> 사워크림과 베리를 곁들인 퀴르크 팬케이크를 드셔 보세요.
+> 사워크림과 베리를 곁들인 쿼크 팬케이크를 드셔 보세요.
 
 **KELLNERIN:** Viele mögen auch die kalte Rote-Bete-Suppe, aber die ist eher etwas für den Sommer.
 > 차가운 비트 수프를 좋아하는 분도 많은데 그건 오히려 여름 음식이에요.
@@ -379,8 +379,8 @@
 **HANNA:** Noch eine Frage, bitte.
 > 하나만 더 여쭤볼게요.
 
-**HANNA:** Wurde mein Zimmer gestern Abend gereinigt oder kontrolliert, während ich unten war?
-> 어제 저녁 제가 아래에 있던 동안 제 방을 청소하거나 점검했나요?
+**HANNA:** Wurde mein Zimmer gestern vor meiner Ankunft noch gereinigt oder kontrolliert?
+> 어제 제가 도착하기 전에 제 방을 청소하거나 점검했나요?
 
 **KELLNERIN:** Das weiß ich nicht. Aber fragen Sie an der Rezeption.
 > 그건 모르겠어요. 접수대에 물어보세요.
@@ -423,8 +423,8 @@
 **WRONA:** Und ich sage gleich dazu: Ich helfe nicht aus Höflichkeit. Es betrifft mich selbst.
 > 바로 덧붙일게요. 예의 때문에 돕는 게 아니에요. 저 자신에게도 해당되는 일이에요.
 
-**HANNA:** Ach so? Das hilft mir. Darf ich kurz erklären, worum es geht?
-> 아, 그래요? 도움이 되네요. 무슨 사건인지 간단히 설명드려도 될까요?
+**HANNA:** Gut zu wissen. Darf ich kurz erklären, worum es geht?
+> 알아 두면 좋네요. 무슨 사건인지 간단히 설명드려도 될까요?
 
 **WRONA:** Bitte, aber ohne das Politische.
 > 그러세요, 정치적인 건 빼고요.
@@ -454,7 +454,7 @@
 > 문서에 따르면 1941년 베를린의 한 화랑이 바르샤바 집결소에 넘겼어요.
 
 **WRONA:** Dort sollten die Werke inventarisiert werden, für ein geplantes Museum im Osten.
-> 거기서 작품들을 목록화해서 동쪽에 계획된 박물관용으로 대기시키려 했죠.
+> 거기서 작품들은 동쪽에 계획된 박물관을 위해 목록화될 예정이었어요.
 
 **HANNA:** Das deckt sich mit dem, was die Provenienzforscherin Lena Kowalski in Berlin rekonstruiert hat.
 > 베를린에서 출처 연구자 레나 코발스키가 복원한 내용과 일치해요.
@@ -506,8 +506,8 @@
 **WRONA:** Natürlich, tragen Sie sie bitte in die Bücher ein.
 > 물론이죠, 대장에 기록해 주세요.
 
-**WRONA:** Frau Becker, hier unterschreiben Sie, mit Datum und Uhrzeit. Hier steht Ihr Zweck der Einsichtnahme.
-> 베커 씨, 여기에 날짜와 시각과 함께 서명해 주세요. 여기엔 열람 목적이 적혀요.
+**WRONA:** Frau Becker, hier unterschreiben Sie, mit Datum und Uhrzeit. Und hier tragen Sie Ihren Zweck der Einsichtnahme ein.
+> 베커 씨, 여기에 날짜와 시각과 함께 서명해 주세요. 그리고 여기엔 열람 목적을 적어 주세요.
 
 **HANNA:** Mein Zweck ist die Rechtshilfe im Verfahren zur Rückgabe von Kulturgut. So steht es auch im Antrag.
 > 제 목적은 문화재 반환 절차에 대한 사법공조예요. 요청서에도 그렇게 적혀 있고요.
@@ -551,14 +551,14 @@
 **HANNA:** Wann ist das passiert? Gibt es dazu Benutzerprotokolle?
 > 그게 언제 있었던 일인가요? 열람 기록이 있나요?
 
-**WRONA:** Genau, das Benutzerbuch zeigt es.
-> 맞아요, 열람 대장에 나와 있어요.
+**WRONA:** Ja, das Benutzerbuch zeigt es.
+> 네, 열람 대장에 나와 있어요.
 
 **WRONA:** Vor drei Wochen hat ein Büro namens «Historische Beratung Nordost» die Mappe eingesehen.
 > 3주 전에 «역사 자문 북동»이라는 사무소가 이 서류철을 열람했어요.
 
 **WRONA:** Dabei wurden zwei Seiten entfernt. Ich kenne sie jetzt nur noch von der Mikrofilmkopie.
-> 그때 두 쪽이 제거됐어요. 저는 그걸 지금 마이크로필름 사본으로만 알아요.
+> 그때 두 쪽이 제거됐어요. 그 쪽들은 이제 마이크로필름 사본으로만 볼 수 있어요.
 
 **HANNA:** Dieses Büro kenne ich nicht. Wer hat es beauftragt, und mit welcher Begründung?
 > 그 사무소는 처음 들어요. 누가 의뢰했고 어떤 명분이었나요?
@@ -631,11 +631,11 @@
 **HANNA:** Ich lade dich ein. Ich habe ja am Flughafen Geld gewechselt.
 > 내가 살게. 공항에서 환전했거든.
 
-**WRONA:** Dann das nächste Mal ich. Aber sag mal, wie stark ist der Druck auf dich?
-> 그럼 다음엔 내가 살게. 그런데 말해 봐, 너한테 압박이 얼마나 와?
+**WRONA:** Dann das nächste Mal ich.
+> 그럼 다음엔 내가 살게.
 
-**HANNA:** Du gehst ja so konsequent vor.
-> 넌 정말 단호하게 밀어붙이잖아.
+**HANNA:** Aber sag mal, wie stark ist der Druck auf dich? Du gehst ja so konsequent vor.
+> 그런데 말이야, 너한테 압박이 얼마나 와? 넌 정말 단호하게 밀어붙이잖아.
 
 **WRONA:** Offiziell keiner. Inoffiziell hat mich ein Kollege gefragt, ob das wirklich nötig ist.
 > 공식적으론 없어. 비공식적으론 동료가 정말 필요하냐고 묻더라.
@@ -643,7 +643,7 @@
 **WRONA:** Ein Verfahren wegen ein paar Seiten Papier. Ich habe ihm gesagt: Es geht um mehr.
 > 종이 몇 장 때문에 절차까지 하느냐고. 난 몇 장이 문제가 아니라고 했어.
 
-**WRONA:** Deshalb unterschrieb ich die Ermittlungsanordnung sofort.
+**WRONA:** Deshalb habe ich die Ermittlungsanordnung sofort unterschrieben.
 > 그래서 수사명령에 바로 서명했어.
 
 **HANNA:** Es freut mich, dass du so klar bist. In Deutschland sagen manche auch, man solle einen Schlussstrich ziehen.
@@ -670,7 +670,7 @@
 **WRONA:** Meine Großmutter hätte mich dafür gerügt.
 > 우리 할머니가 나를 혼내셨을 거야.
 
-## Szene 9 — Straße vor dem Hotel, danach Telefonat · 호텔 앞 거리, 이어서 통화
+## Szene 9 — Weichselufer, Telefonat · 비스와 강변, 통화
 
 **HANNA:** Yusuf, ich stehe am Weichselufer, weit weg vom Hotel. Hier hört niemand mit, außer den Möwen.
 > 유수프, 비스와 강변이야, 호텔에서 한참 떨어졌어. 갈매기 말고는 아무도 못 들어.
@@ -699,13 +699,13 @@
 **HANNA:** Taucht es im Handelsregister irgendwo auf?
 > 그게 상업등기부 어딘가에 나오나?
 
-**YUSUF:** Ich fange sofort an, klar.
-> 바로 시작할게, 알았어.
+**YUSUF:** Ich fange sofort an.
+> 바로 시작할게.
 
 **YUSUF:** In Polen wird es schwierig. Aber Büros für deutsche Vereine haben oft eine Zweigstelle in Deutschland.
 > 폴란드에선 어려워질 거야. 하지만 독일 협회를 위해 일하는 사무소는 독일에 지점이 있는 경우가 많아.
 
-**HANNA:** Manche hier wollen eben auch einen Schlussstrich ziehen. Wer Erinnerung auslöschen will, hat daran ein Interesse.
+**HANNA:** Manche hier wollen auch einen Schlussstrich ziehen. Wer Erinnerung auslöschen will, hat daran ein Interesse.
 > 여기도 매듭을 지으라는 사람들이 있어. 기억을 지우려는 쪽은 거기에 이해관계가 있지.
 
 **YUSUF:** Und das Hotel?
@@ -780,13 +780,13 @@
 > 흥미롭네요. 지배인께서 동의하시면 내일 아침 방문자 일지를 보여 주시겠어요?
 
 **REZEPTIONIST:** Das muss ich erst mit der Direktion klären, aber ich versuche es. Gute Nacht, Frau Becker.
-> 먼저 경영진과 협의해야 하지만 시도해 볼게요. 안녕히 주무세요, 베커 씨.
+> 먼저 지배인과 협의해야 하지만 시도해 볼게요. 안녕히 주무세요, 베커 씨.
 
 **HANNA:** Da bin ich wieder in meinem Zimmer. Die Sonne ist heute besonders schön untergegangen.
-> 방에 다시 왔네요. 오늘은 해가 유난히 예쁘게 졌어요.
+> 다시 방이네. 오늘은 해가 유난히 예쁘게 졌어.
 
 **HANNA:** Das Bett ist auch weniger hart.
-> 침대도 덜 딱딱하네요.
+> 침대도 덜 딱딱하네.
 
 **WRONA:** Hanna, hier ist Agnieszka. Ich rufe auf deinem Handy an, aber ich sage nur Unverfängliches.
 > 한나, 아그니에슈카야. 네 휴대폰으로 걸지만 무해한 얘기만 할게.
@@ -806,8 +806,8 @@
 **WRONA:** Ein ruhiger Mensch, der viel über alte Listen weiß.
 > 오래된 목록을 많이 아는 조용한 사람이야.
 
-**HANNA:** Zielinski, gern. Hat er einen Wunsch, wie er sich zeigen möchte? Oder soll ich einfach kommen und warten?
-> 지엘린스키 씨, 좋아. 어떤 식으로 모습을 드러내고 싶은지 바라는 게 있어? 아니면 그냥 가서 기다릴까?
+**HANNA:** Zielinski, gern. Hat er einen Wunsch, wie wir uns treffen sollen? Oder soll ich einfach kommen und warten?
+> 지엘린스키 씨, 좋아. 어떻게 만났으면 한다는 바람이 있어? 아니면 그냥 가서 기다릴까?
 
 **WRONA:** Er will dich noch nicht treffen.
 > 그는 아직 널 만나고 싶어 하지 않아.
@@ -874,7 +874,7 @@
 | Wer hat ihn abgegeben? | Ein älterer Herr in einem dunkelgrauen Mantel. | Ein älterer Herr, sehr höflich, mit gerader Haltung. | 누가 맡겼나요? / 짙은 회색 코트의 연세 지긋한 신사였어요. |
 | Wann ist das passiert? | Vor drei Wochen. | Das war vor drei Wochen. | 그게 언제였나요? / 3주 전이에요. |
 | Wer außer uns kannte eigentlich deine Reisedaten? | Konrad, Judith und die Reisestelle. | Nur Konrad, Judith und die Kollegen von der Reisestelle. | 우리 말고 네 일정을 아는 사람이 누구야? / 콘라트, 유디트, 여행 담당 부서. |
-| Was gibt's denn Polnisches zum Frühstück? | Probieren Sie die Quarkpfannkuchen mit Sauerrahm und Beeren. | Die Quarkpfannkuchen mit Sauerrahm und Beeren sind sehr beliebt. | 아침으로 먹는 폴란드 특선은 뭔가요? / 사워크림과 베리를 곁들인 퀴르크 팬케이크를 드셔 보세요. |
+| Was gibt's denn Polnisches zum Frühstück? | Probieren Sie die Quarkpfannkuchen mit Sauerrahm und Beeren. | Die Quarkpfannkuchen mit Sauerrahm und Beeren sind sehr beliebt. | 아침으로 먹는 폴란드 특선은 뭔가요? / 사워크림과 베리를 곁들인 쿼크 팬케이크를 드셔 보세요. |
 | Wie war dein Tag? | Anstrengend, aber die Liste gibt es wirklich. | Lang, aber wichtig: Die Sicherstellungsliste existiert. | 하루 어땠어? / 힘들었지만 목록은 정말 있어. |
 
 ## 화 끝 한 줄 (Cliffhanger)

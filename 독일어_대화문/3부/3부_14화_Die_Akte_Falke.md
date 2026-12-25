@@ -117,13 +117,13 @@
 > 우연일 리 없잖아, 그렇지?
 
 **INES:** Ich warne dich vor voreiligen Schlüssen.
-> 성급한 결론은 경고할게.
+> 성급한 결론은 조심해.
 
 **INES:** Aber für das Gutachten habe ich die Sieben schon fotografiert.
 > 그래도 감정서를 쓰려고 그 7은 이미 찍어 놨어.
 
-**INES:** Die Striche stammen wohl zu über neunzig Prozent von derselben Hand.
-> 획이 90퍼센트 넘게 같은 손에서 나왔어.
+**INES:** Die Striche stammen mit über neunzig Prozent Wahrscheinlichkeit von derselben Hand.
+> 획이 90퍼센트 넘는 확률로 같은 손에서 나왔어.
 
 **HANNA:** Wer hat den Eröffnungsbericht denn unterschrieben?
 > 개시 보고서에는 누가 서명했어?
@@ -268,7 +268,7 @@
 > 바로 그 차가움이 오늘은 나를 지켜 줘.
 
 **HANNA:** Wäre die Akte unvollständig, könnte ich doch nie sicher sein, dass ich die Wahrheit lese.
-> 파일이 불완전하면 내가 진실을 읽는다고 확신할 수 없었을 거야.
+> 파일이 불완전하면 내가 진실을 읽는다고 확신할 수 없을 거야.
 
 **INES:** Mein Großvater sagte mal: Man kann nur verzeihen, was man kennt.
 > 할아버지가 그러셨어. 아는 것만 용서할 수 있다고.
@@ -299,8 +299,8 @@
 
 ## Szene 5 — Büro der Bundesanwaltschaft · 연방검찰 사무실, 점심 직전
 
-**JUDITH:** Komm rein, Hanna. Ines hat mir die Kopien ja vorab per Boten geschickt.
-> 들어와, 한나. 이네스가 사본을 미리 인편으로 보냈어.
+**JUDITH:** Komm rein, Hanna. Ines hat mich ja schon vorab angerufen.
+> 들어와, 한나. 이네스가 미리 전화해 줬어.
 
 **JUDITH:** Setz dich. Zuerst der Beweiswert.
 > 앉아. 먼저 증거 가치부터.
@@ -314,8 +314,8 @@
 **JUDITH:** Sie zeigt, was ein Offizier damals schrieb, nicht unbedingt, was eigentlich geschah.
 > 당시 장교가 뭘 썼는지는 보여도 실제로 뭐가 일어났는지는 아니야.
 
-**JUDITH:** Als Beweismittel ist sie ein Indiz. Man muss es durch andere Beweise stützen.
-> 증거로서는 정황 증거야. 다른 증거로 뒷받침해야 해.
+**JUDITH:** Als Beweismittel ist sie ein Indiz, das man durch andere Beweise stützen muss.
+> 증거로서는 정황 증거라서 다른 증거로 뒷받침해야 해.
 
 **HANNA:** Aber hier geht es doch um die Identität des Schreibers, nicht um den Inhalt.
 > 하지만 여기선 내용이 아니라 작성자가 누구인지가 문제야.
@@ -326,7 +326,7 @@
 **JUDITH:** Dafür ist die Akte schon brauchbar, wenn die Echtheit gesichert ist.
 > 진본이 확인되면 그 용도엔 쓸 만해.
 
-**JUDITH:** Ines erstellt dazu also ein Gutachten und gleicht die Handschrift mit der Bleistiftnotiz ab.
+**JUDITH:** Ines erstellt dazu ein Gutachten und gleicht die Handschrift mit der Bleistiftnotiz ab.
 > 이네스가 감정서를 쓰고 필적을 연필 메모와 대조할 거야.
 
 **HANNA:** Noch eine ganz persönliche Frage.
@@ -371,8 +371,8 @@
 **JUDITH:** Klug. Ich komme um drei vorbei.
 > 현명해. 3시에 들를게.
 
-**JUDITH:** Mein Amtshilfeersuchen ist übrigens raus. Die Aktennummern bringe ich mit, dann verwechseln wir nichts.
-> 참, 내 직무공조 요청은 나갔어. 혼동 없게 사건 번호는 내가 가져갈게.
+**JUDITH:** Zu meinem Amtshilfeersuchen: Die Aktennummern bringe ich mit, dann verwechseln wir nichts.
+> 내 직무공조 요청 건은, 혼동 없게 사건 번호를 내가 가져갈게.
 
 ## Szene 6 — BND-Büro, Besprechungsraum · 사무실 화이트보드 앞, 오후 3시
 
@@ -533,14 +533,14 @@
 **HANNA:** Ich wollte dich überraschen, Mama.
 > 놀라게 해 주고 싶었어, 엄마.
 
-**HANNA:** Ich habe Kartoffeln, Speck und Majoran mitgebracht. Wenn du erlaubst, koche ich halt für uns beide.
+**HANNA:** Ich habe Kartoffeln, Speck und Majoran mitgebracht. Wenn du erlaubst, koche ich für uns beide.
 > 감자, 베이컨, 마저럼을 사 왔어. 괜찮으면 내가 우리 둘 요리할게.
 
 **RENATE:** Du kochst? Ein historisches Ereignis!
 > 네가 요리해? 역사적인 일이네!
 
 **RENATE:** Du schälst, ich schneide den Speck.
-> 넌 깎아, 난 베이컨을 썰게.
+> 넌 껍질을 벗겨, 난 베이컨을 썰게.
 
 **RENATE:** So haben wir es schon gemacht, als du klein warst.
 > 네가 어릴 때도 그렇게 했지.
@@ -549,10 +549,10 @@
 > 감자는 너무 두꺼우면 안 된다고 늘 그러셨지.
 
 **HANNA:** Also schneide ich Scheiben, keine Würfel.
-> 그래서 깍두기 말고 얇게 썰게.
+> 그래서 깍둑썰기 말고 얇게 썰게.
 
-**RENATE:** Gut gemacht. Übrigens, hast du von der neuen Gasrechnung gehört?
-> 잘했어. 참, 새 가스 요금 얘기 들었니?
+**RENATE:** Gut so. Übrigens, hast du von der neuen Gasrechnung gehört?
+> 그래. 참, 새 가스 요금 얘기 들었니?
 
 **RENATE:** Der Vermieter sagt, die Nebenkosten steigen im Winter wohl um dreißig Prozent.
 > 집주인이 겨울에 관리비가 30퍼센트 오른대.
@@ -804,7 +804,7 @@
 > 그럴 수 있지. 하지만 자발적 진술은 그의 결정이야.
 
 **HANNA:** Und meine Rolle? Ich bin ja befangen, das hast du gestern selbst gesagt.
-> 내 역할은? 나는 편향됐다고 어제 네가 말했잖아.
+> 내 역할은? 난 편향돼 있다고 어제 네가 직접 말했잖아.
 
 **JUDITH:** Ich führe die Befragung, du stellst dann die abgesprochenen Fragen.
 > 조사는 내가 진행하고 넌 미리 협의한 질문만 해.

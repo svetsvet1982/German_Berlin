@@ -39,7 +39,7 @@
 > 그럼요, 217번 금고의 사본이에요. 봉인돼 있고 인계 조서도 붙어 있어요.
 
 **KONRAD:** Gut, dass du an das Protokoll gedacht hast. Wer hat die Seiten zwischen dem Fach und diesem Tisch in der Hand gehabt?
-> 조서를 챙겨 줘서 다행이다. 금고에서 이 책상까지 오는 사이에 그 쪽지들을 만진 사람이 누구지?
+> 조서를 챙겨 줘서 다행이다. 금고에서 이 책상까지 오는 사이에 그 서류들을 만진 사람이 누구지?
 
 **HANNA:** Nur die Beamtin der Zürcher Staatsanwaltschaft, Judith und ich.
 > 취리히 검찰청 담당관, 유디트, 그리고 저뿐이에요.
@@ -142,7 +142,7 @@
 **APOTHEKERIN:** Sieben Euro fünfundneunzig, bitte.
 > 7유로 95센트입니다.
 
-**HANNA:** Kann ich mit Karte zahlen, wenn das geht?
+**HANNA:** Kann ich mit Karte zahlen?
 > 카드로 계산해도 될까요?
 
 **APOTHEKERIN:** Natürlich. Halten Sie die Karte einfach an das Gerät.
@@ -314,8 +314,8 @@
 **HANNA:** Und die Überschrift?
 > 제목은?
 
-**ALBERS:** Die hat er mit einem alten Stift dazugeschrieben. In beiden Fällen ist es keine Urschrift.
-> 오래된 펜으로 덧붙인 거지. 어느 쪽이든 원본은 아니야.
+**ALBERS:** Die hat jemand mit einem alten Stift dazugeschrieben. In beiden Fällen ist es keine Urschrift.
+> 누군가 오래된 펜으로 덧붙인 거지. 어느 쪽이든 원본은 아니야.
 
 **HANNA:** Woran erkennst du das denn?
 > 그건 뭘 보고 알아?
@@ -361,14 +361,14 @@
 **YUSUF:** Langsam ja. Und wie war es bei Albers?
 > 슬슬 그래. 그건 그렇고 알버스네는 어땠어?
 
-**HANNA:** Zuerst hat er mich ausgeschimpft, weil ich die Seiten fast ohne Folie angefasst hätte.
-> 처음엔 내가 종이를 거의 맨손으로 만질 뻔했다고 혼났어.
+**HANNA:** Zuerst hat er mir eingeschärft, die Seiten nur mit Handschuhen anzufassen.
+> 처음엔 종이는 꼭 장갑 끼고만 만지라고 잔소리를 들었어.
 
 **YUSUF:** Klingt hart. Und was hast du denn gelernt?
 > 심하네. 그래서 뭘 배웠어?
 
-**HANNA:** Im Durchlicht kein Wasserzeichen, keine optischen Aufheller, altes Papier. Aber der Druck ist neu und die Überschrift alt.
-> 투과광으로 봐도 워터마크는 없고, 광학 증백제도 없고, 종이는 오래됐어. 그런데 인쇄는 새것이고 제목은 오래됐어.
+**HANNA:** Im Durchlicht kein Wasserzeichen, keine optischen Aufheller, altes Papier. Aber der Druck ist neu und die Überschrift alt. Er hält die Liste für eine Abschrift.
+> 투과광으로 봐도 워터마크는 없고, 광학 증백제도 없고, 종이는 오래됐어. 그런데 인쇄는 새것이고 제목은 오래됐어. 그는 이 목록이 사본이라고 봐.
 
 **YUSUF:** Das klingt wie ein Möbelstück aus dem Antiquitätenhandel: Das Holz ist echt, die Beine sind aus dem Baumarkt.
 > 골동품 가게의 가구 같은 소리네. 목재는 진짜고, 다리는 철물점 거라는.
@@ -456,8 +456,8 @@
 **HANNA:** Eben deshalb muss die Beweiskette lückenlos sein. Jede Seite, die wir verlieren, ist vielleicht der letzte Beleg.
 > 그래서 증거 사슬이 빈틈없어야 해. 우리가 잃는 쪽마다 마지막 증거일 수도 있으니까.
 
-**YUSUF:** Hör auf, mir vergeht der Appetit.
-> 그만해, 입맛 떨어지겠다.
+**YUSUF:** Hanna, bitte, mir vergeht der Appetit.
+> 한나, 제발, 입맛 떨어지겠다.
 
 **HANNA:** Wirklich? Schmeckt die Suppe nicht?
 > 정말? 수프가 맛없어?
@@ -566,28 +566,28 @@
 ## Szene 8 — Besprechungsraum und Café · BND 회의실, 이어서 미테의 카페, 저녁
 
 **KONRAD:** Herr Hartmann, Frau Becker, wir haben beide kein Interesse an einem Zuständigkeitsstreit.
-> 하르트만 씨, 베커 씨, 우리는 관할 다툼에 관심이 없다고 봅니다.
+> 하르트만 씨, 베커 씨, 두 분도 저도 관할 다툼은 원치 않을 겁니다.
 
 **PAUL:** Das sehe ich auch so.
 > 저도 그렇게 봅니다.
 
-**KONRAD:** Dann legen wir die Zuständigkeit pragmatisch fest: Das Original der Kopien bleibt bei uns.
-> 그럼 관할을 실용적으로 정하죠. 사본 원본은 우리가 보관합니다.
+**KONRAD:** Dann legen wir die Zuständigkeit pragmatisch fest: Die Kopien bleiben bei uns.
+> 그럼 관할을 실용적으로 정하죠. 사본은 우리가 보관합니다.
 
 **PAUL:** Und was bekommen wir?
 > 그러면 저희는 뭘 받습니까?
 
 **KONRAD:** Das Bundesamt erhält Einsicht unter Aufsicht, aber keine Abschrift.
-> 헌법보호청은 입회 하에 열람은 하되 복사본은 받지 않는 걸로요.
+> 헌법보호청은 입회 열람은 하되 사본은 받지 않는 걸로요.
 
 **PAUL:** Einsicht unter Aufsicht, in Ihren Räumen? Das ist weniger, als ich verlangt habe, aber mehr als nichts. Ich muss das mit meinem Referatsleiter abstimmen.
-> 입회 하의 열람이고, 그쪽 공간에서요? 제가 요구한 것보다는 적지만 아예 없는 것보단 낫군요. 제 과장님과 조율해야 합니다.
+> 입회 열람이고, 그쪽 공간에서요? 제가 요구한 것보다는 적지만 아예 없는 것보단 낫군요. 제 과장님과 조율해야 합니다.
 
 **KONRAD:** Selbstverständlich. Frau Becker zeigt Ihnen morgen früh die Seiten im Leseraum. Danke Ihnen beiden, das war konstruktiv.
-> 물론이죠. 베커 씨가 내일 아침 열람실에서 그 쪽지들을 보여 드릴 겁니다. 두 분 모두 감사합니다, 건설적이었어요.
+> 물론이죠. 베커 씨가 내일 아침 열람실에서 그 서류들을 보여 드릴 겁니다. 두 분 모두 감사합니다, 건설적이었어요.
 
-**HANNA:** Paul, hast du noch zehn Minuten? Lass uns das ohne Sakko und Schreiben fortsetzen, in einem Café um die Ecke.
-> 파울, 십 분 더 있어? 이어서는 정장도 공문도 없이, 모퉁이 카페에서 얘기하자.
+**HANNA:** Paul, hast du noch zehn Minuten? Lass uns das ohne Sakko, Schreiben und Siezen fortsetzen, in einem Café um die Ecke.
+> 파울, 십 분 더 있어? 이어서는 정장도 공문도 존댓말도 없이, 모퉁이 카페에서 얘기하자.
 
 **PAUL:** Gern. Ich habe seit dem Frühstück nichts getrunken außer Leitungswasser.
 > 좋아. 아침 이후로 수돗물밖에 안 마셨어.
@@ -637,8 +637,8 @@
 **HANNA:** Dann passt unser Kompromiss genau. Das habe ich nicht vorhergesehen, aber ich nehme es gern.
 > 그럼 우리 타협안이 딱 맞네. 예상은 못 했지만 기꺼이 받아들일게.
 
-**PAUL:** Ich sage meinem Chef einfach, es sei sein Vorschlag gewesen. Und sag ihm bitte nicht, dass ich das mit dir besprochen habe.
-> 상관한테는 그게 상관의 제안이었다고 말할게. 그리고 내가 너한테 이 얘기를 했다는 건 말하지 말아 줘.
+**PAUL:** Ich sage meinem Referatsleiter einfach, es sei Konrads Vorschlag gewesen. Und sag ihm bitte nicht, dass ich das mit dir besprochen habe.
+> 과장님한테는 콘라트 부장님의 제안이었다고 말할게. 그리고 내가 너한테 이 얘기를 했다는 건 과장님께 말하지 말아 줘.
 
 **HANNA:** Mein Wort. Aber ich habe eine Gegenfrage: Wenn die Zahlen am Ende doch Namen bedeuten, wer im Bundesamt darf sie als Erster lesen?
 > 약속할게. 근데 되묻고 싶은 게 있어. 숫자가 결국 이름이라면, 헌법보호청에서는 누가 제일 먼저 읽게 되지?
@@ -670,7 +670,7 @@
 > 아, 정말이야?
 
 **HANNA:** Ja, deshalb ist er mit Einsicht unter Aufsicht sogar zufrieden.
-> 네, 그래서 입회 하의 열람에도 오히려 만족해요.
+> 네, 그래서 입회 열람에도 오히려 만족해요.
 
 **KONRAD:** Vertraust du ihm?
 > 그를 믿니?
@@ -679,7 +679,7 @@
 > 믿을 수 있는 만큼은요.
 
 **KONRAD:** Das ist ein ordentlicher Satz, und er bleibt zwischen uns. Die Seiten werden nur im Leseraum angesehen, mit Eintrag ins Besucherbuch.
-> 훌륭한 문장이다. 우리 둘 사이에서만 남겨 두자. 그 쪽지들은 열람실에서만, 방문자 대장에 기록을 남기고 보게 해.
+> 훌륭한 문장이다. 우리 둘 사이에서만 남겨 두자. 그 서류들은 열람실에서만, 방문자 대장에 기록을 남기고 보게 해.
 
 **HANNA:** Das habe ich schon vorgemerkt. Ich schreibe auch auf, wer wann welche Seite gesehen hat, dann muss Judith später nichts nachfragen.
 > 이미 적어 뒀어요. 누가 언제 어느 장을 봤는지도 적을게요. 그러면 유디트가 나중에 따로 묻지 않아도 돼요.
@@ -690,8 +690,8 @@
 **HANNA:** Gleich. Ich gehe noch kurz zu Albers hinunter, er zeigt mir heute Abend ein zweites Bild.
 > 곧 갈게요. 알버스한테 잠깐 내려가 볼게요. 오늘 저녁에 두 번째 사진을 보여 주겠다고 했거든요.
 
-**KONRAD:** Dann sag ihm einen Gruß von mir. Und trink bitte irgendwann etwas Anständiges, Leitungswasser zählt nicht.
-> 그럼 알버스에게 안부 전해라. 그리고 언제든 제대로 된 걸 좀 마셔라. 수돗물은 안 쳐 준다.
+**KONRAD:** Dann sag ihm einen Gruß von mir. Und iss bitte noch etwas Anständiges, ein Stück Kuchen ist kein Abendessen.
+> 그럼 알버스에게 안부 전해라. 그리고 뭐든 제대로 된 걸 좀 먹어라. 케이크 한 조각은 저녁이 아니야.
 
 **HANNA:** Ja, ja, mache ich.
 > 네, 네, 그럴게요.
@@ -744,7 +744,7 @@
 > 원자료는 이제부터 너희 부서 거야. 유수프가 대비를 높이고 레이어를 겹쳐 볼 수 있을 거야.
 
 **HANNA:** Gut, ich rufe ihn gleich an. Und wann bekomme ich das Gutachten schriftlich?
-> 좋아, 지금 바로 그에게 연락할게. 그리고 감정서는 언제 서면으로 받을 수 있어?
+> 좋아, 지금 바로 유수프에게 연락할게. 그리고 감정서는 언제 서면으로 받을 수 있어?
 
 **ALBERS:** Morgen Mittag, mit Anlagen, Lichtbildern und den Werten zur Flächenmasse.
 > 내일 정오에 첨부, 사진, 평량 수치까지 붙여서 줄게.
@@ -756,7 +756,7 @@
 > 사본이라는 것, 노화 시험 결과가 오래된 것과 새것이 섞여 있다는 것, 일부 행이 나중에 변경됐다는 것.
 
 **HANNA:** Sobald die Anlagen da sind, schicke ich sie an Konrad. Die Rechtsabteilung soll sie vor dem Gespräch mit dem Bundesamt lesen.
-> 첨부 자료가 오는 대로 콘라트에게 넘길게. 법무팀이 연방청과 이야기하기 전에 읽게.
+> 첨부 자료가 오는 대로 콘라트에게 넘길게. 법무팀이 헌법보호청과 이야기하기 전에 읽게.
 
 **ALBERS:** Mach das. Ich nummeriere die Lichtbilder durch, wie das Übergabeprotokoll es für die Seiten tut. Dann kann niemand behaupten, es fehle etwas.
 > 그렇게 해. 사진들에도 인계 조서가 쪽마다 하듯 번호를 매겨 둘게. 그러면 뭐가 빠졌다고 주장할 사람이 없을 거야.
@@ -771,7 +771,7 @@
 > 그럼 맞는 거 아니야?
 
 **ALBERS:** Nein, so weit gehe ich nicht. Für ein belastbares Schriftgutachten bräuchte ich mehr Vergleichsmaterial. Mit einem bloßen Verdacht gehe ich nicht in ein Gutachten.
-> 아니, 거기까진 안 가. 신뢰할 만한 필적 감정이 되려면 비교 자료가 더 필요해. 의심만으로는 감정서에 들어가지 않을 거야.
+> 아니, 거기까진 안 가. 신뢰할 만한 필적 감정이 되려면 비교 자료가 더 필요해. 의심만으로는 감정서에 쓰지 않을 거야.
 
 **HANNA:** Das respektiere ich. Wenn wir Vergleichsmaterial haben, melde ich mich, versprochen. Danke für deine Geduld, Jonas. Das war bestimmt ein langer Tag.
 > 존중할게. 비교 자료가 생기면 연락할게, 약속해. 참고 도와줘서 고마워, 요나스. 틀림없이 긴 하루였겠다.
@@ -797,7 +797,7 @@
 > 나도 그렇게 생각했어.
 
 **HANNA:** Wir haben das auf jeder Seite des Findbuchs gesehen.
-> 수색 목록 어느 쪽에서나 본 모양이야.
+> 수색 목록 어느 쪽에서나 봤잖아.
 
 **YUSUF:** Und jetzt sage ich dir, was ich in der Zeile zu sehen glaube. Du sagst mir dann, dass ich übermüdet bin.
 > 이제 내가 그 줄에서 보이는 걸 말할 테니까, 넌 내가 피곤해서 헛것을 본다고 말해 줘.
@@ -814,7 +814,7 @@
 **YUSUF:** Ein Schrägstrich, dann eine Sechs und eine Acht. Hanna, das sieht aus wie vierundvierzig einundsiebzig, Schrägstrich achtundsechzig.
 > 사선, 이어서 6과 8. 한나, 이거 4471/68처럼 보여.
 
-**HANNA:** Vier-vier-sieben-eins, Schrägstrich, acht-sechs... Das ist die Nummer, die in Ines' Findbuch gefehlt hat. Die ich seit unserem ersten Gespräch auf meinen gelben Zettel schreibe.
+**HANNA:** Vier-vier-sieben-eins, Schrägstrich, sechs-acht... Das ist die Nummer, die in Ines' Findbuch gefehlt hat. Die ich seit unserem ersten Gespräch auf meinen gelben Zettel schreibe.
 > 4-4-7-1, 사선, 6-8... 이네스의 수색 목록에서 없던 그 번호네. 첫 대화 이후로 내 노란 메모지에 계속 적고 있는 번호.
 
 **YUSUF:** Ich sage nicht, dass ich sicher bin. Es sind Schatten und Ränder, und mein Programm erfindet gern Linien.
@@ -823,7 +823,7 @@
 **HANNA:** Aber?
 > 하지만?
 
-**YUSUF:** Aber wenn ich schätzen soll: Wir sehen die gleiche Nummer an einer Stelle, wo sie nicht hingehört.
+**YUSUF:** Aber wenn ich schätzen soll: Wir sehen dieselbe Nummer an einer Stelle, wo sie nicht hingehört.
 > 하지만 확률을 말하라면, 있어서는 안 될 자리에서 같은 번호를 보고 있는 것 같아.
 
 **HANNA:** Dann ist es das erste Mal, dass die Akte nicht im Archiv fehlt, sondern in einer Liste auftaucht.
@@ -838,7 +838,7 @@
 **YUSUF:** Das ist, als würde man die Tür abschließen und danach noch das Schild abnehmen.
 > 문을 잠가 놓고서 문패까지 떼는 격이잖아.
 
-**HANNA:** Vielleicht war es nicht der gleiche Mensch. Einer hat die Akte entfernt, einer die Liste angefertigt.
+**HANNA:** Vielleicht war es nicht derselbe Mensch. Einer hat die Akte entfernt, einer die Liste angefertigt.
 > 같은 사람이 아니었을 수도 있어. 한 명은 파일을 치웠고, 다른 한 명은 목록을 만들었고.
 
 **YUSUF:** Und der Dritte?
@@ -880,12 +880,12 @@
 | 6 | die Urschrift | 원본, 원문 |
 | 7 | eine Abschrift anfertigen | 사본을 작성하다 |
 | 8 | Zuständigkeit festlegen | 관할을 정하다 |
-| 9 | Einsicht unter Aufsicht | 입회 하의 열람 |
+| 9 | Einsicht unter Aufsicht | 입회 열람 |
 | 10 | die Beweiskette | 증거 사슬 |
 | 11 | das Multispektralverfahren | 다중분광 기법 |
 | 12 | den Kontrast erhöhen | 대비를 높이다 |
 | 13 | nachträglich verändert | 사후에 변경된 |
-| 14 | Dinge sickern durch | 정보가 새다 |
+| 14 | bei uns sickert etwas durch | 우리 쪽에서 뭔가 샌다 |
 
 ## Sprechübung (말하기 연습)
 
@@ -900,7 +900,7 @@
    > 잠깐, 그걸 어떻게 알아?
 5. Bitte nicht auf nüchternen Magen.
    > 빈속에는 드시지 마세요.
-6. Kann ich mit Karte zahlen, wenn das geht?
+6. Kann ich mit Karte zahlen?
    > 카드로 계산해도 될까요?
 7. Mit Verlaub, die Liste lag in einem Schweizer Bankfach.
    > 외람되지만, 목록은 스위스 은행 금고에 있었어요.
@@ -918,7 +918,7 @@
 ### Antworten — 대답 바꿔 말하기
 | Frage (질문) | Antwort A | Antwort B | 한국어 (질문 / 대답) |
 |---|---|---|---|
-| Wer hat die Seiten zwischen dem Fach und diesem Tisch in der Hand gehabt? | Nur die Beamtin der Zürcher Staatsanwaltschaft, Judith und ich. | Außer mir nur die Beamtin aus Zürich und Judith. | 금고에서 이 책상까지 오는 사이에 그 쪽지들을 만진 사람이 누구지? / 취리히 검찰청 담당관, 유디트, 그리고 저뿐이에요. · 저 말고는 취리히 담당관과 유디트뿐이에요. |
+| Wer hat die Seiten zwischen dem Fach und diesem Tisch in der Hand gehabt? | Nur die Beamtin der Zürcher Staatsanwaltschaft, Judith und ich. | Außer mir nur die Beamtin aus Zürich und Judith. | 금고에서 이 책상까지 오는 사이에 그 서류들을 만진 사람이 누구지? / 취리히 검찰청 담당관, 유디트, 그리고 저뿐이에요. · 저 말고는 취리히 담당관과 유디트뿐이에요. |
 | Was macht das? | Sieben Euro fünfundneunzig, bitte. | Das macht sieben Euro fünfundneunzig. | 얼마예요? / 7유로 95센트입니다. · 합계 7유로 95센트예요. |
 | Woran erkennst du das denn? | Ein echtes Original aus einer Dienststelle hätte Registraturstempel, Eingangsvermerke und Paraphen. Das alles fehlt. | Es fehlen Stempel, Eingangsvermerke und Paraphen, die ein Original hätte. | 그건 뭘 보고 알아? / 관청 원본이라면 등록 도장, 접수 표시, 약식 서명이 있어야 해. 그게 전부 없어. · 원본에 있어야 할 도장, 접수 표시, 약식 서명이 없어. |
 | Wie meinst du das? | Dinge, die nur wenige wissen, tauchen plötzlich bei Leuten auf, die sie nicht wissen sollen. | Geheimes taucht plötzlich bei Leuten auf, die davon nichts wissen dürfen. | 그게 무슨 말이야? / 몇 명만 아는 것들이 알아선 안 될 사람들 쪽에서 갑자기 튀어나와. · 비밀이 몰라야 할 사람들 쪽에서 갑자기 나와. |

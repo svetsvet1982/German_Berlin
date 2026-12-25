@@ -37,7 +37,7 @@
 **HANNA:** Genau. Aber jetzt bin ich ja da.
 > 맞아. 그래도 이제 왔잖아.
 
-**JUDITH:** Also, gleich trinken wir einen Kaffee. Aber erst brauchen wir Fahrkarten.
+**JUDITH:** Gleich trinken wir einen Kaffee. Aber erst brauchen wir Fahrkarten.
 > 그럼 곧 커피 마시자. 그런데 먼저 승차권이 필요해.
 
 **HANNA:** Klar. Welcher Automat denn?
@@ -98,7 +98,7 @@
 > 별말씀을요, 약속 잘 되길 바랄게요. 여기는 대체로 조용한데, 은행들만 가끔 트램보다 느리죠.
 
 **HANNA:** Das richte ich Dr. Bachmann aus. Komm, Judith, unser Tram steht schon da.
-> 그건 Bachmann 박사에게 전해 줄게요. 가자, Judith, 우리 트램이 벌써 서 있어.
+> 그건 Bachmann 박사에게 전해 줄게요. 가자, 유디트, 우리 트램이 벌써 서 있어.
 
 **JUDITH:** Hast du im Flugzeug eigentlich noch die Akte aus Warschau gelesen?
 > 비행기에서 바르샤바 기록은 좀 읽었어?
@@ -278,7 +278,7 @@
 **HANNA:** Mache ich. Die Ergebnisse schicke ich dir über den gesicherten Kanal, nicht übers Hotel-WLAN.
 > 그럴게. 결과는 호텔 와이파이 말고 보안 채널로 보낼게.
 
-**YUSUF:** Sehr gut, du lernst schnell. Übrigens, wer zahlt heute die Kaffeekasse, wenn dein Fund stimmt?
+**YUSUF:** Sehr gut, du lernst schnell. Übrigens, wer zahlt heute den Kaffee, wenn dein Fund stimmt?
 > 아주 좋아, 빨리 배우네. 그런데 네 발견이 맞으면 오늘 커피값은 누가 내?
 
 **HANNA:** Ist die Datei nicht von 1987, zahlst du. Wenn doch, zahle ich. Abgemacht?
@@ -331,7 +331,7 @@
 **MITARBEITERIN:** Selbstverständlich. Was haben Sie dabei?
 > 물론이죠. 뭘 갖고 오셨어요?
 
-**HANNA:** Einen Laptop, einen Hardware-Schreibschutz und halt einen mobilen Scanner.
+**HANNA:** Einen Laptop, einen Hardware-Schreibschutz und einen mobilen Scanner.
 > 노트북 한 대, 하드웨어 쓰기 방지 장치, 휴대용 스캐너가 있어요.
 
 **BACHMANN:** Die Geräte werden einzeln im Protokoll aufgeführt, mit Seriennummern.
@@ -470,7 +470,7 @@
 **HANNA:** Klar. Das nehme ich ins Protokoll auf.
 > 그럼요. 조서에 넣어 둘게요.
 
-**JUDITH:** Als zweiten Beleg, eben.
+**JUDITH:** Als zweiten Beleg.
 > 두 번째 증빙으로요.
 
 **BACHMANN:** Wenn Sie so weit sind, beginnt das Doppelschlüsselverfahren: Wir drehen beide Schlüssel gleichzeitig. Auf drei, Herr Berger.
@@ -486,10 +486,10 @@
 > 봉인은 온전했어요. 그것도 같이 적어 주세요.
 
 **HANNA:** Da ist sie ja. Ein flaches Paket in graues Papier geschlagen, mit Schnur gebunden.
-> 있네요. 회색 종이로 싸서 끈으로 묶은 납작한 꾸러미예요.
+> 있네. 회색 종이로 싸서 끈으로 묶은 납작한 꾸러미야.
 
 **HANNA:** Und darunter ein Karton, fast so groß wie ein Schuhkarton.
-> 그 아래에는 신발 상자만 한 상자가 있어요.
+> 그 아래에는 신발 상자만 한 상자가 있어.
 
 **BACHMANN:** Bitte fassen Sie das Paket nur mit Handschuhen an. Es ist ein Ölgemälde.
 > 꾸러미는 장갑을 끼고만 만져 주세요. 유화입니다.
@@ -516,13 +516,13 @@
 > 캔버스 뒷면에 라벨이 없다는 게 눈에 띄네. 접착제 자국만 남았어.
 
 **HANNA:** Aber links unten ist ein runder Stempel. Judith, kannst du mit dem Seitenlicht leuchten?
-> 그런데 왼쪽 아래에 둥근 도장이 있어. Judith, 옆에서 빛을 비춰 줄래?
+> 그런데 왼쪽 아래에 둥근 도장이 있어. 유디트, 옆에서 빛을 비춰 줄래?
 
 **JUDITH:** Natürlich. Zwölf Lindenblätter in einem Kreis.
 > 물론이지. 보리수 잎 열두 장이 원을 이루고 있어.
 
 **JUDITH:** Das ist derselbe Stempel, den Frau Beermanns Anwalt auf dem Foto gefunden hat.
-> Beermann 부인의 변호사가 사진에서 찾은 것과 같은 도장이야.
+> 베어만 씨의 변호사가 사진에서 찾은 것과 같은 도장이야.
 
 **HANNA:** Dann ist die Kette also zwischen Foto, Stiftung und diesem Raum geschlossen.
 > 그러면 사진, 재단, 이 방 사이의 사슬이 이어지네.
@@ -556,11 +556,11 @@
 **BACHMANN:** Bitte vermerken Sie auch, dass wir die Gegenstände vor der Übergabe ja nicht geöffnet haben.
 > 인도 전에 저희가 물건을 열어 보지 않았다는 점도 기재해 주세요.
 
-**BACHMANN:** Das Haus kennt den Inhalt nie.
-> 저희는 내용물을 절대 모릅니다.
+**BACHMANN:** Das Haus kennt den Inhalt nicht.
+> 저희는 내용물을 모릅니다.
 
-**HANNA:** Okay, wird eingetragen. Jetzt schließe ich den Schreibschutz an, erst dann das Laufwerk.
-> 기재되고 있습니다. 이제 쓰기 방지 장치를 연결하고, 그다음에 드라이브를 연결해요.
+**HANNA:** Okay, das trage ich ein. Jetzt schließe ich den Schreibschutz an, erst dann das Laufwerk.
+> 알겠습니다, 기재할게요. 이제 쓰기 방지 장치를 연결하고, 그다음에 드라이브를 연결해요.
 
 **HANNA:** Dann bilde ich den Hashwert. Der erste Wert beginnt mit 7c41, und ich lese die ganze Zeichenfolge zweimal laut vor.
 > 그다음 해시값을 만들어요. 첫 값은 7c41로 시작하고, 전체 문자열을 두 번 소리 내어 읽겠습니다.
@@ -593,7 +593,7 @@
 > 생성일은 2011년 3월 14일이에요. 생성 프로그램은 2010년에야 출시된 PDF 소프트웨어고요.
 
 **JUDITH:** Moment, das heißt, die Liste kann unmöglich 1987 entstanden sein.
-> 잠깐만, 그러니까 이 목록은 1987년에 만들어졌을 수가 없다는 거네.
+> 잠깐만요, 그러니까 이 목록은 1987년에 만들어졌을 수가 없다는 거네요.
 
 **HANNA:** Dazu kommt ja ein Änderungsvermerk vom 9. Mai dieses Jahres, kurz nachdem die Klage eingereicht wurde.
 > 게다가 올해 5월 9일자 수정 기록이 있어요, 소송이 제기된 직후예요.
@@ -604,7 +604,7 @@
 **HANNA:** Genau so lese ich es. Ich schreibe vorsichtig: «Die Datei weist technische Merkmale auf, die mit einer Entstehung im Jahr 1987 nicht vereinbar sind.»
 > 저도 그렇게 읽어요. 조심스럽게 적을게요. «이 파일은 1987년 작성과 양립할 수 없는 기술적 특징을 보인다.»
 
-**HANNA:** Mehr darf ich halt nicht behaupten.
+**HANNA:** Mehr darf ich nicht behaupten.
 > 그 이상은 주장할 수 없어요.
 
 **HANNA:** Ich gehe kurz in den Vorraum, dort ist Telefonieren erlaubt. Yusuf, hörst du mich?
@@ -637,7 +637,7 @@
 > 1991년 이후 정확히 열아홉 번의 출입이고, 대부분 구십 년대네요.
 
 **HANNA:** Und der letzte? Der war doch am 6. Mai dieses Jahres, oder?
-> 마지막은? 올해 5월 6일이었죠?
+> 마지막은? 올해 5월 6일이었지?
 
 **JUDITH:** Stimmt, drei Tage vor dem Änderungsvermerk.
 > 맞아, 수정 기록보다 사흘 앞이야.
@@ -655,10 +655,10 @@
 > 네, 두 분 다요. 사본은 문서고에 있어요.
 
 **JUDITH:** Marquardt war also vor drei Monaten bei diesem Fach, nachdem die Klage eingereicht war.
-> 그러니까 Marquardt는 소송이 제기된 뒤 석 달 전에 이 금고에 왔던 거네요.
+> 그러니까 Marquardt는 석 달 전, 소송이 제기된 뒤에 이 금고에 왔던 거네.
 
 **JUDITH:** Für das Gericht ist das also ein Hinweis auf mögliche Beweisvereitelung.
-> 법원에는 증거 인멸 가능성의 단서가 되는 일이에요.
+> 법원에는 증거 인멸 가능성의 단서가 되는 일이야.
 
 **BACHMANN:** Ich muss darauf hinweisen, dass wir keinerlei Wertung vornehmen. Ein Rechtsanwalt darf das Fach seines Mandanten besuchen.
 > 저희는 어떤 평가도 하지 않는다는 점을 말씀드려야겠습니다. 변호사가 의뢰인의 금고를 찾는 건 권리예요.
@@ -669,7 +669,7 @@
 **HANNA:** Aber bitte sichern Sie die Videoaufnahmen dieses Tages. Sie dürfen nicht überschrieben werden.
 > 다만 그날의 영상은 보존해 주세요. 덮어쓰이면 안 됩니다.
 
-**BACHMANN:** Wir speichern die Aufnahmen neunzig Tage lang. Heute ist eben der vorletzte Tag.
+**BACHMANN:** Wir speichern die Aufnahmen neunzig Tage lang. Heute ist der vorletzte Tag.
 > 영상은 구십 일간 저장합니다. 오늘이 끝에서 두 번째 날이에요.
 
 **HANNA:** Ach, dann ist es wirklich knapp.
@@ -682,10 +682,10 @@
 > 아주 협조적이시네요. 한나, 상자 맨 아래에 뭔가 더 있어. 봐 봐.
 
 **HANNA:** Ein schmales Buch mit schwarzem Leinenrücken.
-> 검은 천 등이 달린 얇은 책이에요.
+> 검은 천 책등의 얇은 책이야.
 
 **HANNA:** Auf dem Vorsatzblatt steht nur eine Nummer: 12-L. Das sieht aus wie ein Hauptbuch.
-> 면지에 번호만 하나 있어요, 12-L. 원장 같아 보여요.
+> 면지에 번호만 하나 있어, 12-L. 원장 같아 보여.
 
 **BACHMANN:** Bevor Sie das Buch aufschlagen, möchte ich in Erinnerung rufen, dass wir keine Kenntnis vom Inhalt haben.
 > 책을 펼치시기 전에 다시 말씀드립니다. 저희는 내용을 모릅니다.
@@ -699,7 +699,7 @@
 **HANNA:** Hundertachtundzwanzig Seiten, davon sind vierundneunzig beschrieben.
 > 백이십팔 쪽이고, 그중 구십사 쪽에 글이 있어.
 
-**JUDITH:** Seitenweise Spalten, handschriftlich, aber nur Zahlengruppen. Das sieht also verschlüsselt aus.
+**JUDITH:** Seitenweise Spalten, handschriftlich, aber nur Zahlengruppen. Das sieht verschlüsselt aus.
 > 쪽마다 칸이 있고 손글씨인데 숫자 묶음뿐이야. 암호화된 것 같아 보여.
 
 **HANNA:** Und schau mal, am rechten Rand stehen zwei Unterschriften. Ein K und ein A, jeweils in einer anderen Tinte.
@@ -717,7 +717,7 @@
 > 기꺼이요. 인도 조서의 각 쪽 뒷면에 서명하겠습니다.
 
 **BACHMANN:** Das Bild wird übrigens in einem klimatisierten Spezialbehälter transportiert. Das hat die Staatsanwältin angeordnet.
-> 그림은 그런데 항온 특수 용기에 담아 운반됩니다. 검사님의 지시예요.
+> 그런데 그림은 항온 특수 용기에 담아 운반됩니다. 검사님의 지시예요.
 
 **HANNA:** Wohin geht es denn als Nächstes? Nach Bern, zur Bundesanwaltschaft?
 > 다음엔 어디로 가나요? 베른, 연방검찰인가요?
@@ -740,7 +740,7 @@
 **HANNA:** Gut. Und was ist meine Aufgabe?
 > 좋아. 그럼 내 역할은?
 
-**JUDITH:** Du begleitest den Transport bis zum Flughafen und zeichnest am Ende eben die Übergabe ab.
+**JUDITH:** Du begleitest den Transport bis zum Flughafen und zeichnest am Ende die Übergabe ab.
 > 너는 공항까지 운송을 동행하고 마지막에 인도를 서명으로 확인해.
 
 **HANNA:** Klar. Dann lasse ich mir die Plombennummer auf der Kiste quittieren.
@@ -777,7 +777,7 @@
 > 그럼 오늘 저녁에는 내가 보고서를 끝낼게, 넌 쉬어.
 
 **HANNA:** Nur noch eine Sache. Würdest du Frau Beermann morgen persönlich anrufen und ihr sagen, dass das Bild gefunden ist?
-> 한 가지만 더. 내일 Beermann 부인에게 직접 전화해서 그림을 찾았다고 말해 줄래?
+> 한 가지만 더. 내일 베어만 씨에게 직접 전화해서 그림을 찾았다고 말해 줄래?
 
 **HANNA:** Sie sollte es von dir hören.
 > 네 입으로 들으셔야 해.
@@ -793,14 +793,14 @@
 **HANNA:** Gern, ich muss ohnehin Yusuf anrufen.
 > 좋아, 어차피 Yusuf에게 전화해야 해.
 
-**JUDITH:** Sagst du ihm gleich, dass er die Kaffeekasse verloren hat?
-> 커피값 내기에서 졌다고 바로 말할 거야?
+**JUDITH:** Sagst du ihm gleich, dass er den Kaffee zahlen muss?
+> 커피를 사야 한다고 바로 말할 거야?
 
 **HANNA:** Lieber nicht. Ach, doch, natürlich sage ich es ihm als Erstes.
 > 안 하는 게 낫겠는데. 아, 아니다, 당연히 제일 먼저 말하지.
 
 **JUDITH:** Eben. Weißt du, ich habe heute zum ersten Mal verstanden, warum Frau Beermann die Sache so wichtig ist.
-> 그래야지. 있잖아, 나는 오늘 처음으로 Beermann 부인이 왜 이 일을 그렇게 중요하게 여기는지 이해했어.
+> 그래야지. 있잖아, 나는 오늘 처음으로 베어만 씨가 왜 이 일을 그렇게 중요하게 여기는지 이해했어.
 
 **HANNA:** Mir auch, beim Auspacken.
 > 나도 그랬어, 꺼낼 때.
@@ -814,7 +814,7 @@
 **HANNA:** Ich glaube, sie wird es als Erstes berühren wollen.
 > 그분은 제일 먼저 만져 보고 싶어 하실 거야.
 
-**HANNA:** Aber vorher muss es durch das ganze Verfahren, und das dauert halt.
+**HANNA:** Aber vorher muss es durch das ganze Verfahren, und das dauert.
 > 하지만 그 전에 절차 전체를 거쳐야 하고, 그건 시간이 걸려.
 
 **JUDITH:** Stimmt. Und jetzt haben wir ein Hauptbuch mit zwei Unterschriften und eine Datei, die lügt.
@@ -842,7 +842,7 @@
 > 드디어! 밖이야, 아니면 아직 건물 안이야?
 
 **HANNA:** Ich stehe am Fluss, Judith ist bei mir. Dein Hashwert hat übrigens gestimmt.
-> 강가에 서 있고 Judith가 옆에 있어. 그런데 네 해시값 대조가 맞았어.
+> 강가에 서 있고 유디트가 옆에 있어. 그런데 네 해시값 대조가 맞았어.
 
 **HANNA:** Die Datei stammt nicht von 1987, die Metadaten sind damit nicht vereinbar. Und das Fach wurde im Mai noch einmal geöffnet.
 > 그 파일은 1987년 게 아니야, 메타데이터와 양립할 수 없어. 그리고 금고는 5월에 한 번 더 열렸어.
@@ -865,7 +865,7 @@
 **YUSUF:** Dann bereite ich schon mal zwei Rechner und einen starken Kaffee vor.
 > 그럼 컴퓨터 두 대와 진한 커피를 미리 준비해 둘게.
 
-**YUSUF:** Und was ich heute Abend zahle, ist die Pizza, nicht die Kaffeekasse.
+**YUSUF:** Und was ich heute Abend zahle, ist die Pizza, nicht der Kaffee.
 > 그리고 오늘 저녁에 내가 내는 건 커피값이 아니라 피자야.
 
 **HANNA:** Das Angebot nehme ich an, Yusuf.
