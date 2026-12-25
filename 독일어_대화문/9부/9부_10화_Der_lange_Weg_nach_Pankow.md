@@ -1,7 +1,7 @@
 # 9부 10화 — Der lange Weg nach Pankow (판코프로 가는 먼 길)
 
 - 시즌: 9부 «Glashaus» · 10/15화
-- 무대: 베를린 (트렙토우 안전 회의실 · 리히텐베르크 기록물 보관소 · 리히텐베르크 게스트하우스 · S-Bahn/U-Bahn · 판코프 슈퍼마켓과 렌테의 아파트 현관)
+- 무대: 베를린 (트렙토우 안전 회의실 · 리히텐베르크 기록물 보관소 · 리히텐베르크 게스트하우스 · S-Bahn/U-Bahn · 판코프 슈퍼마켓과 레나테의 아파트 현관)
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 감시 탐지 루트(SDR, Surveillance Detection Route) — 경로 설계·교대 관찰·같은 얼굴의 반복 확인
 - 일상 대화 장면: Szene 6 (판코프 슈퍼마켓 계산대), Szene 7 (옆집 이웃과의 짧은 인사)
@@ -14,7 +14,7 @@
 - **INES** — Ines Lorenz, 슈타지 문서 보관소 아키비스트. 규정을 지키면서 원본 열람을 마련해 준다.
 - **RENATE** — Renate Becker, 한나의 어머니. 퇴직 교사, 판코프 거주. 불안해하지만 자존심이 세다.
 - **KASSIERERIN** — 판코프 슈퍼마켓의 계산원.
-- **HERR KRAUSE** — 렌테 옆집에 사는 오랜 이웃.
+- **HERR KRAUSE** — 레나테 옆집에 사는 오랜 이웃.
 
 ## Szene 1 — Sicherer Besprechungsraum in Treptow · 트렙토우의 안전 회의실, 이른 아침
 
@@ -51,8 +51,8 @@
 **PAUL:** Auch Konrad weiß nichts? Er hat dich gestern doch fast zwei Stunden lang nicht losgelassen.
 > 콘라트도 모른다고? 어제 두 시간 가까이 네 곁을 떠나지 않았잖아.
 
-**HANNA:** Er hat mich doch umarmt, Paul.
-> 그는 나를 안아 줬잖아, 파울.
+**HANNA:** Nein, er hat mich nur umarmt, Paul.
+> 아니, 안아 줬을 뿐이야, 폴.
 
 **HANNA:** Ich will nur den Kreis klein halten, bis ich weiß, wer in Wien unsere Adresse und die Registriernummer meiner Mutter kannte.
 > 빈에서 누가 우리 주소와 어머니의 등록번호를 알았는지 알 때까지 아는 사람을 줄여 두고 싶을 뿐이야.
@@ -158,8 +158,8 @@
 **HANNA:** Das muss ich erst mal verdauen.
 > 우선 소화할 시간이 필요해.
 
-**HANNA:** Meine Mutter hat nie ein Wort darüber verloren. Als Kind habe ich die beiden sogar auf Geburtstagsfeiern gesehen.
-> 어머니는 한마디도 한 적 없고, 나는 어릴 때 생일 파티에서 그 둘을 본 적도 있어.
+**HANNA:** Meine Mutter hat nie ein Wort darüber verloren, auch nicht über die beiden.
+> 어머니는 그 일에 대해, 그 둘에 대해서도 한마디도 한 적 없어.
 
 **INES:** Da ist noch was Komisches, ehrlich.
 > 이상한 게 하나 더 있어, 정말로.
@@ -215,8 +215,8 @@
 **INES:** Nicht aus dem Satz allein, okay?
 > 그 문장만으론 안 돼, 알겠지?
 
-**INES:** Aber ich kenne die Akte deines Vaters. Seine Ausreisegenehmigung stand damals in der Schwebe, und mehrere Vermerke beziehen sich genau darauf.
-> 하지만 네 아버지 문서를 알아. 당시 출국 허가가 보류 상태였고, 여러 기록이 바로 그걸 가리켜.
+**INES:** Aber ich kenne die Akte deines Vaters. Seine Versetzungsgenehmigung stand damals in der Schwebe, und mehrere Vermerke beziehen sich genau darauf.
+> 하지만 네 아버지 문서를 알아. 당시 전보 허가가 보류 상태였고, 여러 기록이 바로 그걸 가리켜.
 
 **HANNA:** Das reicht mir für heute, ehrlich.
 > 오늘은 이걸로 충분해, 정말로.
@@ -271,8 +271,8 @@
 **RENATE:** Aber sag mir wenigstens, wer der Mann an der Ecke ist, der seit einer halben Stunde so tut, als würde er telefonieren.
 > 그래도 모퉁이의 남자가 누군지 말해 주렴, 삼십 분째 전화하는 척하고 있어.
 
-**HANNA:** Das ist doch Paul, mein Kollege.
-> 파울이에요, 제 동료요.
+**HANNA:** Das ist ein Kollege von mir.
+> 제 동료예요.
 
 **HANNA:** Er geht heute vor uns und sagt Bescheid, falls etwas nicht stimmt.
 > 오늘 우리 앞에서 걸으면서 이상하면 알려 줄 거예요.
@@ -310,7 +310,7 @@
 > 아빠는 이런 이유로 뒤를 본 건 아니었잖아요.
 
 **HANNA:** Warte kurz, Nachricht von Paul: «Grün, alles sauber.» Bei ihm war niemand Auffälliges.
-> 잠깐만요, 파울의 메시지예요. «초록, 이상 없음.» 그쪽엔 수상한 사람이 없었대요.
+> 잠깐만요, 폴의 메시지예요. «초록, 이상 없음.» 그쪽엔 수상한 사람이 없었대요.
 
 **RENATE:** Dann können wir endlich sitzen. Hast du eigentlich gegessen?
 > 그럼 드디어 앉겠네. 너는 밥은 먹었니?
@@ -325,7 +325,7 @@
 > 한나, 짧은 메시지야. 쇤하우저 알레 역에 어두운 재킷의 남자가 있어. 이제 세 번째로 봤어.
 
 **HANNA:** Danke, Paul. Dann ändern wir den Plan: Straßenbahn statt Bahn, die letzten Meter zu Fuß über den Park.
-> 고마워, 파울. 그럼 계획 변경이야. 전철 대신 트램, 마지막은 공원을 걸어서.
+> 고마워, 폴. 그럼 계획 변경이야. 전철 대신 트램, 마지막은 공원을 걸어서.
 
 **PAUL:** Gut. Ich bleibe zehn Minuten hinter ihm und melde mich. Gebt mir kein Zeichen, wenn ihr ihn seht.
 > 좋아. 십 분쯤 뒤에서 따라가다 연락할게. 그를 봐도 신호는 주지 마.
@@ -402,7 +402,7 @@
 > 너무 진지해 보여서 차라도 대접하고 싶구나.
 
 **HANNA:** Ja, Mama, das ist Paul, und er trinkt gern Tee.
-> 네, 엄마, 파울이에요, 차를 좋아해요.
+> 네, 엄마, 폴이에요, 차를 좋아해요.
 
 **HANNA:** Heute muss er leider arbeiten, klar?
 > 오늘은 일해야 해서요, 아시죠?
@@ -420,7 +420,7 @@
 > 아, 그건 나중에 말해 줄게요.
 
 **HANNA:** Mama, bitte erzähl Paul nicht jetzt schon meine Kindheitsgeschichten.
-> 엄마, 지금부터 파울에게 제 어린 시절 이야기는 하지 마세요.
+> 엄마, 지금부터 폴에게 제 어린 시절 이야기는 하지 마세요.
 
 **HANNA:** Sonst nimmt er sie gegen mich mit zur Arbeit.
 > 안 그러면 그걸 들고 출근해서 저를 놀릴 거예요.
@@ -444,7 +444,7 @@
 > 고집 센 아이한테는 정원 울타리가 있거든요.
 
 **HANNA:** Genug jetzt, ihr zwei. Paul, wir sehen uns in zwanzig Minuten am Hinterhof.
-> 그만들 하세요, 두 분. 파울, 20분 뒤에 뒷마당에서 보자.
+> 그만들 하세요, 두 분. 폴, 20분 뒤에 뒷마당에서 보자.
 
 **HANNA:** Ich schicke dir «Grün», sobald wir an der Kreuzung vorbei sind.
 > 교차로를 지나면 «초록»을 보낼게.
@@ -466,7 +466,7 @@
 **KASSIERERIN:** Guten Tag. Haben Sie eine Kundenkarte?
 > 안녕하세요. 멤버십 카드 있으세요?
 
-**KASSIERERIN:** Dann gibt es Punkte, klar?
+**KASSIERERIN:** Dann gibt es Punkte.
 > 그러면 포인트가 쌓여요.
 
 **RENATE:** Ja, hier, schon seit Jahren.
@@ -531,14 +531,14 @@
 **HERR KRAUSE:** Frau Becker! Ich dachte schon, Sie sind verreist.
 > 베커 부인! 여행 가신 줄 알았어요.
 
-**HERR KRAUSE:** Ihre Zeitungen stapeln sich seit einer Woche im Flur. Ich habe sie vorsichtshalber hereingeholt.
-> 신문이 일주일째 복도에 쌓여서 혹시 몰라 제가 들여놓았습니다.
+**HERR KRAUSE:** Ihre Zeitungen stapeln sich seit drei Tagen im Flur. Ich habe sie vorsichtshalber hereingeholt.
+> 신문이 사흘째 복도에 쌓여서 혹시 몰라 제가 들여놓았습니다.
 
 **RENATE:** Herr Krause, wie nett von Ihnen. Ich war bei meiner Tochter, sozusagen ein paar Tage Urlaub.
 > 크라우제 씨, 친절하시네요. 딸네 집에서 며칠 쉬다 왔어요, 말하자면 휴가죠.
 
 **RENATE:** Hat jemand nach mir gefragt?
-> 누가 저를 찾은 사람 있었나요?
+> 저를 찾은 사람 있었나요?
 
 **HERR KRAUSE:** Letzte Woche kam ein Mann mit Aktentasche und fragte, ob Sie zu Hause seien.
 > 지난주에 서류가방 든 남자가 와서 댁에 계시냐고 물었어요.
@@ -555,7 +555,7 @@
 **HANNA:** Wie sah er denn aus?
 > 어떻게 생겼나요?
 
-**HERR KRAUSE:** Mittelgroß, grauer Mantel, halt kurz angebunden.
+**HERR KRAUSE:** Mittelgroß, grauer Mantel, ziemlich kurz angebunden.
 > 중간 키, 회색 코트, 좀 퉁명스러웠어요.
 
 **HERR KRAUSE:** Einen Namen nannte er nicht, nur dass er von einer Behörde komme. Ist etwas passiert?
@@ -575,8 +575,8 @@
 
 ## Szene 8 — Hinterhof und Flur · 건물 뒷마당과 복도, 저녁
 
-**PAUL:** Klar, der Hinterhof ist leer.
-> 물론, 뒷마당은 비어 있어.
+**PAUL:** Also, der Hinterhof ist leer.
+> 자, 뒷마당은 비어 있어.
 
 **PAUL:** Die Kellertür ist zu. Fensterbänke und Briefkasten habe ich kontrolliert, nichts sieht nach einem Eingriff aus.
 > 지하실 문은 잠겼어. 창턱과 우편함을 점검했는데 손댄 흔적은 없어.
@@ -587,8 +587,8 @@
 **HANNA:** Kennen wir den Mann denn?
 > 우리가 아는 사람이야?
 
-**PAUL:** Zu viele passen da, ehrlich gesagt.
-> 해당하는 사람이 너무 많아, 솔직히.
+**PAUL:** Auf die Beschreibung passen zu viele, ehrlich gesagt.
+> 그 인상착의에 맞는 사람이 너무 많아, 솔직히.
 
 **PAUL:** Ich lasse prüfen, ob die Hausverwaltung eine Anfrage einer Behörde bekommen hat.
 > 관리 사무소가 어떤 관청의 문의를 받았는지 확인하게 할게.
@@ -618,7 +618,7 @@
 > 어머니가 무슨 얘기를 하든 그걸 들을 힘이 필요할 거야.
 
 **HANNA:** Paul, danke für die Geduld, ehrlich.
-> 파울, 인내심 보여 줘서 고마워, 정말로.
+> 폴, 인내심 보여 줘서 고마워, 정말로.
 
 **HANNA:** Ich weiß, das gehört nicht zu deinen Aufgaben.
 > 네 업무가 아니라는 거 알아.
@@ -635,10 +635,10 @@
 **HANNA:** Und wenn dich jemand vom Dienst fragt, wo ich bin, weißt du von nichts.
 > 그리고 누가 내 소재를 물으면 모른다고 해.
 
-**PAUL:** Das ist gelogen, aber ich kann es gut. Gute Nacht, Hanna, und grüß deine Mutter.
-> 거짓말이지만 잘해. 잘 자, 한나, 어머니께 안부 전해 줘.
+**PAUL:** Dann lüge ich eben, das kann ich gut. Gute Nacht, Hanna, und grüß deine Mutter.
+> 그럼 거짓말해야지, 잘하니까. 잘 자, 한나, 어머니께 안부 전해 줘.
 
-## Szene 9 — Renates Wohnung in Pankow · 렌테의 아파트 현관과 부엌, 밤
+## Szene 9 — Renates Wohnung in Pankow · 레나테의 아파트 현관과 부엌, 밤
 
 **RENATE:** Siehst du, die Wohnung ist unverändert.
 > 보렴, 집은 그대로야.
@@ -692,7 +692,7 @@
 > 맨 위 왼쪽, 맞아, 체 뒤에.
 
 **RENATE:** Pass auf, dass du es nicht herunterwirfst. Der Lärm weckt die halbe Straße.
-> 떨어뜨리지 않게 조심해라. 반 거리는 깨울 소리가 나거든.
+> 떨어뜨리지 않게 조심해라. 동네 절반은 깰 만큼 시끄럽거든.
 
 **HANNA:** Geschafft, nichts ist heruntergefallen.
 > 해냈어요, 아무것도 안 떨어졌어요.
@@ -712,14 +712,14 @@
 **HANNA:** Ich höre nur zu, ja? Versprochen.
 > 듣기만 할게요, 알죠? 약속해요.
 
-**RENATE:** Hanna, du hast mir den ganzen Weg über nichts über die Akte gesagt.
-> 한나, 오는 내내 파일에 대해 한마디도 안 했지.
+**RENATE:** Hanna, du hast mir den ganzen Weg über nichts Genaues über die Akte gesagt.
+> 한나, 오는 내내 문서에 대해 자세한 건 한마디도 안 했지.
 
 **RENATE:** Aber ich habe gesehen, wie du auf meine Hände geschaut hast. Du warst im Archiv, nicht wahr?
 > 하지만 네가 내 손을 보던 걸 봤어. 보관소에 다녀왔지, 그렇지?
 
-**HANNA:** Ja, heute früh. Ich habe deinen Bericht gelesen und die Unterschrift von 1979.
-> 네, 오늘 아침에요. 엄마의 보고서와 1979년의 서명을 읽었어요.
+**HANNA:** Ja, heute früh. Ich habe deine Berichte gelesen und die Unterschrift von 1979.
+> 네, 오늘 아침에요. 엄마의 보고서들과 1979년의 서명을 읽었어요.
 
 **HANNA:** Ich habe kein Urteil und keine Frage mitgebracht, nur den Wunsch, dich zu verstehen.
 > 판결도 질문도 안 가져왔어요. 엄마를 이해하고 싶다는 마음뿐이에요.
@@ -730,8 +730,8 @@
 **RENATE:** Pohl und Bachmann waren bei uns zum Geburtstag zu Gast. Ich habe ihnen in die Augen gesehen, während ich über sie schrieb.
 > 폴과 바흐만은 우리 집 생일에 손님으로 왔지. 그들에 대해 쓰면서 그 눈을 똑바로 봤어.
 
-**HANNA:** Ich habe sie gesehen, ja. Mama, bitte schließ nicht die Augen.
-> 봤어요, 네. 엄마, 눈을 감지 마세요.
+**HANNA:** Ich habe sie in der Akte gelesen, ja. Mama, bitte schließ nicht die Augen.
+> 문서에서 읽었어요, 네. 엄마, 눈을 감지 마세요.
 
 **HANNA:** Ich klage dich doch nicht an.
 > 엄마를 탓하는 게 아니에요.
@@ -804,10 +804,10 @@
 | Frage (질문) | Antwort A | Antwort B | 한국어 (질문 / 대답) |
 |---|---|---|---|
 | Wer weiß von dem Umzug? | Du, Ines und ich. | Nur wir drei, sonst niemand. | 이사를 누가 알아? / 너, 이네스, 나야. · 우리 셋뿐이고 다른 사람은 없어. |
-| Wie sah der Mann aus? | Mittelgroß, grauer Mantel. | Grauer Mantel, höflich, aber kurz angebunden. | 그 남자는 어떻게 생겼어요? / 중간 키에 회색 코트였어요. · 회색 코트에 예의는 발랐지만 말이 짧았어요. |
+| Wie sah der Mann aus? | Mittelgroß, grauer Mantel. | Grauer Mantel, ziemlich kurz angebunden. | 그 남자는 어떻게 생겼어요? / 중간 키에 회색 코트였어요. · 회색 코트에 꽤 말이 짧았어요. |
 | Welche Wörter nehmen wir? | Ampelfarben, die klingen harmlos. | Grün, Gelb und Rot, einfach zu merken. | 어떤 단어를 쓸까? / 신호등 색깔, 평범해 보이니까. · 초록, 노랑, 빨강, 외우기 쉬워. |
 | Was steht auf der Rückseite der Karteikarte? | Ein Entnahmevermerk von 1991. | Ein Vermerk: Die Karte war kurz ausgeliehen. | 카드 뒷면에 뭐가 적혀 있어? / 1991년의 반출 기록이야. · 카드가 잠깐 대출됐다는 기록이야. |
 | Wann treffen wir uns am Hinterhof? | In zwanzig Minuten. | Nach der Kreuzung, in zwanzig Minuten. | 뒷마당에서 언제 만나? / 20분 뒤에. · 교차로를 지나서, 20분 뒤에. |
 
 ## 화 끝 한 줄 (Cliffhanger)
-렌테는 현관문을 두 번 잠그고 떨리는 손으로 주전자를 들며 말한다. "이제 말해야겠구나."
+레나테는 현관문을 두 번 잠그고 떨리는 손으로 주전자를 들며 말한다. "이제 말해야겠구나."

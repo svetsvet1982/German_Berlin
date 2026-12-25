@@ -426,7 +426,7 @@
 > 누구나 인터넷에서 찾을 수 있는 회사 기념 책자에도 적혀 있어.
 
 **HANNA:** Also eine Firma aus dem Umfeld der Alten Kameraden. Das erklärt die Zugänge. Wer ist dort Geschäftsführer?
-> 그러니까 옛 동지들 주변의 회사네. 그래서 접근권이 설명되네. 거기 대표가 누구야?
+> 그러니까 카메라덴 주변의 회사네. 그래서 접근권이 설명되네. 거기 대표가 누구야?
 
 **YUSUF:** Offiziell halt ein Lutz Brandl, Jahrgang neunzehnhundertsiebzig.
 > 공식적으로는 루츠 브란들이고 천구백칠십 년생이야.

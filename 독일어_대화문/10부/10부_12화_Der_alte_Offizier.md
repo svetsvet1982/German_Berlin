@@ -4,13 +4,13 @@
 - 무대: 바르네뮌데(로스토크)의 역·해변 카페·요양 주택 «Strandblick»·발트해 해변 · 시즌 카운트다운 D-4
 - 난이도: B1–C1 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 설득 접근(Ansprache)과 라포 형성
-- 일상 대화 장면: Szene 2 (해변 카페에서 케이크 주문과 날씨 이야기), Szene 3 (노인과 나누는 일상 대화)
+- 일상 대화 장면: Szene 2 (해변 카페에서 케이크 주문과 날씨 이야기), Szene 4 (요양 주택 접수대 방문 등록과 안부 문의), Szene 6 (벤치에서 노인과 나누는 일상 대화)
 - 이전 화 요약: 한나는 수바우키에서 «Grenzwacht Nord»–Brenner–Nordlicht–베를린 로펌으로 이어지는 자금 흐름을 확인했고, Falk의 귀국 명령을 받았다. 새벽 다섯 시 경보 시험은 폴란드 당직 장교의 점검으로 송출되지 못했다.
-- 다음 화 후크: Kessler가 "내일 리가에서 한 번만 이야기하겠다. 조건은 Seidel의 동행이다"라고 말한다.
+- 다음 화 후크: Kessler가 "훈련 전날 리가에서 한 번만 이야기하겠다. 조건은 Seidel의 동행이다"라고 말한다.
 
 ## 등장인물
 - **HANNA** — BND 요원. 협박이 아니라 설득으로 노 장교에게 접근한다.
-- **SEIDEL** — 알테 카메라덴의 원로, 전 슈타지 장교. 한나에게 Sie, Kessler에게 du를 쓴다.
+- **SEIDEL** — 카메라덴의 원로, 전 슈타지 장교. 한나에게 Sie, Kessler에게 du를 쓴다.
 - **KESSLER** — 전 슈타지 연락장교, 퇴역 대령(78세). 간결하고 냉소적이며 한나에게 Sie, Seidel에게 du를 쓴다.
 - **OSKAR** — 연방 의회 의원 비서(Oskar Brandt). 한나에게 Sie를 쓰고 부드럽게 압박한다.
 - **PFLEGERIN** — 요양 주택 접수대 간병인.
@@ -63,8 +63,8 @@
 **SEIDEL:** Also, zwanzig Minuten zur Residenz «Strandblick».
 > 그러니까 «Strandblick» 시설까지 이십 분입니다.
 
-**HANNA:** Und seit wann, eigentlich?
-> 언제부터요?
+**HANNA:** Und seit wann ist er dort?
+> 그분은 언제부터 거기 계십니까?
 
 **SEIDEL:** Ja, vier Jahre. Er spricht kaum.
 > 네, 사 년째입니다. 거의 말을 안 해요.
@@ -72,7 +72,7 @@
 **HANNA:** Vier Jahre ohne Gespräche. Besucht ihn denn jemand?
 > 사 년 동안 대화가 없다니요. 찾아오는 사람은 있습니까?
 
-**SEIDEL:** Ich, alle paar Wochen, und die Pflegerinnen. Sonst sieht er halt den Fähren nach.
+**SEIDEL:** Ich, alle paar Wochen, und die Pflegerinnen. Sonst sieht er den Fähren nach.
 > 몇 주에 한 번 제가, 그리고 간병인들요. 그 밖엔 페리만 바라봅니다.
 
 **HANNA:** Weiß er eigentlich, dass ich komme?
@@ -87,8 +87,8 @@
 **SEIDEL:** Na ja, zehn Minuten gar nichts.
 > 글쎄요, 십 분 동안 아무 말도 안 했습니다.
 
-**HANNA:** Na ja, auch das ist eine Reaktion. Was erwarten Sie von dem Gespräch?
-> 뭐, 그것도 반응이죠. 대화에서 무엇을 기대하십니까?
+**HANNA:** Auch das ist eine Reaktion. Was erwarten Sie von dem Gespräch?
+> 그것도 반응이죠. 대화에서 무엇을 기대하십니까?
 
 **SEIDEL:** Dass Sie ihn nicht verhören. Er ist alt, aber kein Schwächling.
 > 그를 심문하지 않는 겁니다. 늙었지만 약한 사람은 아니에요.
@@ -101,7 +101,7 @@
 
 ## Szene 2 — Café an der Promenade · D-4, 오전 해변 카페에서 케이크와 커피
 
-**KELLNERIN:** Moin! Setzen Sie sich halt.
+**KELLNERIN:** Moin! Setzen Sie sich.
 > 안녕하세요! 편하게 앉으세요.
 
 **HANNA:** Dann mal den Fenstertisch, bitte.
@@ -125,7 +125,7 @@
 **KELLNERIN:** Der Apfelkuchen ist milder, mit Zimt.
 > 사과 케이크가 더 순해요. 계피가 들어가요.
 
-**HANNA:** Dann nehme ich also den Apfelkuchen mit Sahne und ein Kännchen Tee, bitte.
+**HANNA:** Dann nehme ich den Apfelkuchen mit Sahne und ein Kännchen Tee, bitte.
 > 그럼 사과 케이크와 생크림, 포트 차 하나 주세요.
 
 **HANNA:** Herr Seidel, was darf's denn sein?
@@ -134,8 +134,8 @@
 **SEIDEL:** Kaffee und Rhabarbertorte, ohne Sahne, ja?
 > 커피와 루바브 타르트요, 생크림은 빼고요.
 
-**SEIDEL:** Mein Arzt sagt, ich soll aufs Gewicht achten. Beim Kuchenbacken sagt er das ja nicht.
-> 의사가 체중을 조심하라는데 케이크 구울 때는 말을 안 해 주네요.
+**SEIDEL:** Mein Arzt sagt, ich soll aufs Gewicht achten. Torte verbietet er mir aber nicht.
+> 의사가 체중을 조심하라는데 타르트를 금지하진 않았어요.
 
 **KELLNERIN:** Kommt sofort. Ach, und nehmen Sie Schirme mit, falls Sie spazieren gehen.
 > 곧 나와요. 아, 산책하실 거면 우산 챙기세요.
@@ -146,7 +146,7 @@
 **KELLNERIN:** Eben. Es gibt gleich Schauer, das geht hier ganz schnell.
 > 그러니까요. 곧 소나기가 와요, 여기선 금방이에요.
 
-**SEIDEL:** Danke. Das Wetter wechselt hier halt dreimal in zehn Minuten.
+**SEIDEL:** Danke. Das Wetter wechselt hier dreimal in zehn Minuten.
 > 감사합니다. 여기선 날씨가 십 분에 세 번 바뀌잖아요.
 
 **HANNA:** Sie kennen sich ja aus. Haben Sie früher hier gewohnt?
@@ -167,7 +167,7 @@
 **HANNA:** Damals wurde hier doch viel beobachtet. Nicht nur von Badegästen.
 > 그 시절 이 해변에선 관찰이 많았죠. 해수욕객만이 아니라요.
 
-**SEIDEL:** Ein unfreundlicher Satz, aber berechtigt, ja.
+**SEIDEL:** Ein unfreundlicher Satz, aber berechtigt.
 > 불친절한 말이지만 맞는 말입니다.
 
 **SEIDEL:** Man hat hier ja Menschen überwacht, die in den Westen wollten.
@@ -191,7 +191,7 @@
 **SEIDEL:** Das mache ich nachher, klar.
 > 나중에 하겠습니다.
 
-**SEIDEL:** Und sehen Sie in mir bitte keinen reuigen Sünder. Ich habe genug Papier unterschrieben, um zu wissen: Reue macht halt nichts rückgängig.
+**SEIDEL:** Und sehen Sie in mir bitte keinen reuigen Sünder. Ich habe genug Papier unterschrieben, um zu wissen: Reue macht nichts rückgängig.
 > 저를 뉘우치는 죄인으로 보지 마십시오. 서명한 서류가 많아서, 뉘우침이 아무것도 되돌리지 못한다는 걸 압니다.
 
 **HANNA:** Dann sehe ich jemanden, der jetzt etwas Nützliches tun will. Das ist mir mehr wert als ein Schuldeingeständnis.
@@ -208,7 +208,7 @@
 **HANNA:** Herr Brandt, wenn Sie so beginnen, ist der Moment immer ungünstig. Was möchten Sie?
 > 브란트 씨, 그렇게 시작하시면 늘 불편한 때입니다. 용건이 뭡니까?
 
-**OSKAR:** Ich wollte Sie halt vorwarnen.
+**OSKAR:** Ich wollte Sie nur vorwarnen.
 > 그냥 미리 알려 드리려고요.
 
 **OSKAR:** Heute Nachmittag stellt mein Abgeordneter in der Aktuellen Stunde eine Frage.
@@ -229,8 +229,8 @@
 **OSKAR:** Ein Schreiben mit Verbindungen zu Ihrer Behörde kursiert in der Presse. Das hat nichts mit Ihrer Person zu tun.
 > 귀 기관과 연결된 서한이 언론에 돌고 있습니다. 당신 개인과는 관계없습니다.
 
-**HANNA:** Doch, sehr wohl. Mein Name steht seit gestern in den Überschriften.
-> 아니요, 관계 있습니다. 어제부터 제 이름이 헤드라인에 올랐어요.
+**HANNA:** Doch, sehr wohl. Mein Name steht seit Tagen in den Überschriften.
+> 아니요, 관계 있습니다. 며칠째 제 이름이 헤드라인에 올라 있어요.
 
 **HANNA:** Und für Fragen an die Dienste gibt es das Parlamentarische Kontrollgremium. Das tagt vertraulich.
 > 그리고 정보기관에 대한 질문엔 의회 통제위원회가 있습니다. 비공개로 열리죠.
@@ -241,7 +241,7 @@
 **HANNA:** Eilige Antworten sind selten genaue. Wer sie belegen will, braucht Zeit.
 > 서두른 답은 정확한 경우가 드뭅니다. 근거를 대려면 시간이 필요해요.
 
-**HANNA:** Die Zeit verlange ich auch, klar.
+**HANNA:** Diese Zeit verlange ich auch für mich.
 > 저도 그 시간을 요구합니다.
 
 **OSKAR:** Das Kontrollgremium ist die eine Schiene, die Aktuelle Stunde die andere. Beides zu nutzen schafft Vertrauen.
@@ -253,7 +253,7 @@
 **OSKAR:** Man soll die Dinge in der richtigen Reihenfolge behandeln. Erst die parlamentarische Aufklärung, dann Einzelermittlungen.
 > 일은 올바른 순서로 다뤄야 합니다. 먼저 의회의 규명, 그다음 개별 수사요.
 
-**OSKAR:** Ich möchte eben keine Alleingänge.
+**OSKAR:** Ich möchte keine Alleingänge.
 > 독자적인 행동은 원치 않습니다.
 
 **HANNA:** Also soll ich stillhalten. Das ist eine höfliche Art, es zu sagen.
@@ -294,7 +294,7 @@
 **PFLEGERIN:** Bitte tragen Sie sich mal ein.
 > 우선 적어 주세요.
 
-**PFLEGERIN:** In die Besucherliste, mit Uhrzeit und Ausweisnummer. Das ist eben Vorschrift, seit es hier vor zwei Jahren einen Vorfall gab.
+**PFLEGERIN:** In die Besucherliste, mit Uhrzeit und Ausweisnummer. Das ist Vorschrift, seit es hier vor zwei Jahren einen Vorfall gab.
 > 방문자 명단에 시각과 신분증 번호를요. 이 년 전 여기서 일이 있은 뒤로 규정이에요.
 
 **HANNA:** Klar, hier ist mein Ausweis.
@@ -348,7 +348,7 @@
 > 볼프람, 데려온다고 말했잖아.
 
 **SEIDEL:** Das ist Frau Becker, Jürgen Beckers Tochter. Sie hat Fragen, die nur du beantworten kannst.
-> 이분이 위르겐 베커의 딸 베커 씨야. 너만 답할 수 있는 질문이 있어.
+> 이쪽은 위르겐 베커의 딸, 베커 씨야. 너만 답할 수 있는 질문이 있어.
 
 **KESSLER:** Beckers Tochter. Dann nehmen Sie bitte Platz, Frau Becker.
 > 베커의 딸이라. 앉으십시오, 베커 씨.
@@ -359,7 +359,7 @@
 **HANNA:** Guten Tag, Herr Kessler. Vielen Dank, dass Sie mich empfangen.
 > 안녕하십니까, 케슬러 씨. 맞아 주셔서 감사합니다.
 
-**HANNA:** Ja, das ist nicht selbstverständlich.
+**HANNA:** Das ist nicht selbstverständlich.
 > 네, 당연한 일이 아니지요.
 
 **KESSLER:** In meinem Alter gibt es keine Selbstverständlichkeiten mehr. Sagen Sie, was Sie wollen.
@@ -395,7 +395,7 @@
 **HANNA:** Sie folgt einer Dienstvorschrift von 1982, bis zum Beschlussfeld und zur Rotstift-Paraphe.
 > 1982년 근무 규정을 따랐습니다. 결재 칸과 붉은 연필 약식 서명까지요.
 
-**HANNA:** Die Uhrzeit ist eben Berliner Zeit.
+**HANNA:** Die Uhrzeit ist Berliner Zeit.
 > 시각은 베를린 시간입니다.
 
 **KESSLER:** Berliner Zeit. Das haben Sie also schon gesehen.
@@ -428,7 +428,7 @@
 **KESSLER:** Das beruhigt mich nicht. Ein Haftbefehl ist wenigstens ehrlich.
 > 안심이 안 돼. 체포영장은 적어도 정직하지.
 
-**KESSLER:** Freundliche Fragen sind eben gefährlich.
+**KESSLER:** Freundliche Fragen sind gefährlich.
 > 친절한 질문이 위험한 거야.
 
 **HANNA:** Dann stelle ich ehrliche. Haben Sie in der Nacht vom 12. auf den 13. November 1983 etwas mündlich bestätigt, das nirgends steht?
@@ -437,7 +437,7 @@
 **KESSLER:** Sie haben die Sachakte gelesen. Dann wissen Sie, dass ich „mündlich bestätigt“ habe.
 > 사안 파일을 읽으셨군요. 제가 "구두로 확인"했다는 건 아시겠지요.
 
-**KESSLER:** Mehr gibt es eben nicht.
+**KESSLER:** Mehr gibt es nicht.
 > 더는 없습니다.
 
 **HANNA:** Das glaube ich nicht. Sie haben es für sich behalten, weil Sie es nie aussprechen wollten.
@@ -458,7 +458,7 @@
 ## Szene 6 — Strand vor der Residenz · D-4, 오후 해변을 걷는 Kessler와의 대화
 
 **KESSLER:** Frau Becker, warten Sie! Ich habe Gerhard gesagt, er soll Sie nicht gehen lassen.
-> 베커 씨, 잠깐만요! 게르하르트에게 보내지 말라고 했습니다.
+> 베커 씨, 잠깐만요! 게르하르트에게 당신을 보내지 말라고 했습니다.
 
 **KESSLER:** Mein Rollator steht im Flur, aber meine Knie schaffen zwanzig Meter bis zur Düne.
 > 보행기는 복도에 있지만 무릎은 모래 언덕까지 이십 미터는 갑니다.
@@ -574,13 +574,13 @@
 **KESSLER:** Sie reden wie meine Tochter. Sie hat mir als Letzte ins Gewissen geredet.
 > 제 딸처럼 말씀하시는군요. 제 양심에 마지막으로 호소한 사람이었지요.
 
-**KESSLER:** Ja, danach schwiegen wir drei Jahre.
-> 네, 그 후 삼 년을 침묵했습니다.
+**KESSLER:** Danach schwiegen wir drei Jahre.
+> 그 후 삼 년을 침묵했습니다.
 
 **HANNA:** Das tut mir leid. Mein Vater ist gestorben, ohne dass ich ihn nach manchen Dingen fragen konnte.
 > 유감입니다. 제 아버지는 제가 몇 가지를 여쭤볼 새도 없이 돌아가셨어요.
 
-**HANNA:** Das wünsche ich eben niemandem.
+**HANNA:** Das wünsche ich niemandem.
 > 누구에게도 그런 일이 없길 바랍니다.
 
 **KESSLER:** Sie sprechen von Ihrem Vater, als hätten Sie ihn gekannt. Gerhard sagt, wir hätten ihn beobachtet.
@@ -649,7 +649,7 @@
 > 그럼 의견이 같군요.
 
 **SEIDEL:** Er braucht noch einen Abend. Seit vierzig Jahren trägt er etwas mit sich. Das lädt man nicht mal eben an einem Nachmittag ab.
-> 저녁 하루가 더 필요합니다. 사십 년을 지고 온 것을 한나절에 내려놓을 순 없어요.
+> 하룻저녁이 더 필요합니다. 사십 년을 지고 온 것을 한나절에 내려놓을 순 없어요.
 
 ## Szene 8 — Hanna am Strand, Telefonat · D-4, 저녁 해변에서 전화로 정치 상황을 듣는다
 
@@ -743,16 +743,16 @@
 > 녹음은 괜찮습니다. 하지만 두 번째 조건은 협상 불가입니다.
 
 **KESSLER:** Gerhard kommt mit. Er sitzt neben mir, ob als Zeuge, Begleiter oder alter Mann.
-> 게르하르트가 같이 갑니다. 증인이든 동행이든 노인이든 내 옆에 앉습니다.
+> 게르하르트가 같이 갑니다. 증인이든 동행이든 노인이든 제 옆에 앉습니다.
 
 **SEIDEL:** Wolfram, das muss nicht sein. Du brauchst mich nicht wie ein Kindermädchen.
-> 볼프람, 그럴 필요 없어. 보모처럼 날 데려갈 필요 없다고.
+> 볼프람, 그럴 필요 없어. 나를 보모처럼 챙길 필요 없다고.
 
 **KESSLER:** Doch, das muss sein. Wir haben vierzig Jahre nebeneinander geschwiegen.
 > 아니, 필요해. 우린 사십 년을 나란히 침묵했어.
 
 **KESSLER:** Wenn wir einmal reden, dann auch nebeneinander. Das ist meine Bedingung, Frau Becker.
-> 한 번 말한다면 이번에도 나란히야. 이게 제 조건입니다, 베커 씨.
+> 한 번 말한다면 나란히야. 이게 제 조건입니다, 베커 씨.
 
 **HANNA:** Dann nehme ich sie an. Ich organisiere die Reise für zwei Personen, mit ärztlicher Begleitung.
 > 그럼 받아들이겠습니다. 의사 동행으로 두 사람의 여행을 준비하겠습니다.
@@ -784,7 +784,7 @@
 **KESSLER:** Ein Bus mit Arzt. Das klingt nach dem Ausflug einer Rentnergruppe.
 > 의사가 탄 버스라. 연금 생활자 소풍 같군요.
 
-**KESSLER:** Gefällt mir. Fällt niemandem auf, eben.
+**KESSLER:** Gefällt mir. Fällt niemandem auf.
 > 마음에 듭니다. 아무도 눈치 못 채겠어요.
 
 **HANNA:** Genau das ist der Plan. Ich schreibe Ihnen die Abfahrtszeit auf und rufe morgen früh an.
@@ -806,8 +806,8 @@
 
 | # | Deutsch | 한국어 |
 |---|---|---|
-| 1 | jemanden ansprechen | (공작 목적으로) 접근하다, 말을 걸다 |
-| 2 | Vertrauen aufbauen | 신뢰를 쌓다 |
+| 1 | einen Zettel ohne Namen hinterlassen | 이름 없는 쪽지를 남기다 |
+| 2 | in der richtigen Reihenfolge behandeln | 올바른 순서로 다루다 |
 | 3 | jemandem Raum für eine Entscheidung lassen | 누군가에게 결정할 여지를 남기다 |
 | 4 | jemandem ins Gewissen reden | 양심에 호소하다 |
 | 5 | mündlich bestätigen | 구두로 확인하다 |

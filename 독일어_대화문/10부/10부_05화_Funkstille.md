@@ -105,8 +105,8 @@
 **HANNA:** Die Satellitennavigation ist ja im Grenzgebiet ausgefallen?
 > 접경 지역에서 위성항법이 끊겼다던데요?
 
-**ROTH:** Eigentlich eine Störung, etwa neunzig Minuten lang.
-> 정확히는 약 90분간의 교란이었어요.
+**ROTH:** Zunächst eine Störung, etwa neunzig Minuten lang.
+> 우선은 약 90분간의 교란이었어요.
 
 **ROTH:** Drei Linienflüge mussten halt neu anfliegen.
 > 정기 항공편 세 편이 다시 접근해야 했어요.
@@ -283,23 +283,23 @@
 **YUSUF:** Klar, die Prüfsumme stimmt, wir haben dieselbe Datei.
 > 당연하지, 체크섬이 맞아. 같은 파일이야.
 
-**YUSUF:** Jetzt der Teil, den ich nicht mag: Das Zeitfeld zeigt dieselbe Abweichung wie in Daugavpils.
-> 이제 마음에 안 드는 부분이야. 시간 필드가 다우가우필스와 똑같이 어긋나 있어.
+**YUSUF:** Jetzt der Teil, den ich nicht mag: Das Zeitfeld zeigt dieselbe Abweichung wie in Daugavpils und Tallinn.
+> 이제 마음에 안 드는 부분이야. 시간 필드가 다우가우필스, 탈린과 똑같이 어긋나 있어.
 
 **YUSUF:** Die Zeitverschiebung ist exakt eine Stunde, nicht 55 Minuten, nicht 62.
 > 시간 이동은 정확히 한 시간이야, 55분도 62분도 아니고.
 
-**HANNA:** Also zum zweiten Mal dieselbe Zeitverschiebung, in getrennten Fällen.
-> 그러니까 서로 다른 사건에서 같은 시간 이동이 두 번째네.
+**HANNA:** Also zum dritten Mal dieselbe Zeitverschiebung, in getrennten Fällen.
+> 그러니까 서로 다른 사건에서 같은 시간 이동이 세 번째네.
 
 **HANNA:** Ein Zufall wäre mir echt unangenehm.
 > 우연이라면 정말 곤란할 거야.
 
-**YUSUF:** Mir auch. Zwei Treffer sind eben noch keine Statistik.
-> 나도. 두 번으론 아직 통계가 안 되지.
+**YUSUF:** Mir auch. Drei Treffer sind eben noch keine Statistik.
+> 나도. 세 번으론 아직 통계가 안 되지.
 
-**YUSUF:** Und dafür gibt es einen Namen: Tamm prüfte die Server-Metadaten.
-> 그리고 이름이 있어. 탐이 서버 메타데이터를 점검했어.
+**YUSUF:** Und noch etwas: Tamm prüfte die Server-Metadaten.
+> 그리고 하나 더. 탐이 서버 메타데이터를 점검했어.
 
 **HANNA:** Und?
 > 그래서?
@@ -308,7 +308,7 @@
 > 서버는 「nl-ext-07」 계정과 같은 업체 소유야.
 
 **PETRAUSKAS:** Dann führt die Spur von Nordlicht auch zu einer falschen Meldung über eine Luftraumverletzung.
-> 그럼 노르들리히트의 흔적이 가짜 영공 침범 보도에까지 이어지네요.
+> 그럼 노르들리히트의 흔적이 가짜 영공 침범 보도에까지 이어지는 거네.
 
 **HANNA:** Vorsicht. Beide liefen nur über denselben Anbieter.
 > 조심해. 둘이 같은 업체를 거쳤다는 것뿐이야.
@@ -316,7 +316,7 @@
 **HANNA:** Das sagt eben nichts über den Auftraggeber, viele nutzen dasselbe Rechenzentrum.
 > 의뢰인에 대해선 아무것도 말해 주지 않아, 많은 고객이 같은 데이터센터를 쓰니까.
 
-## Szene 5 — Im Taxi nach Süden · 남쪽으로 가는 택시 안, 이른 오후 전 (Ostwind D-12)
+## Szene 5 — Im Taxi nach Süden · 남쪽으로 가는 택시 안, 오전 (Ostwind D-12)
 
 **TAXIFAHRER:** Guten Morgen, wohin darf es gehen? Die Dame sagte, an die Grenze.
 > 안녕하세요, 어디로 모실까요? 프런트에서 국경 쪽이라던데요.
@@ -496,8 +496,8 @@
 **HANNA:** Das ist mir echt lieber als Höflichkeit.
 > 그게 예의보다 훨씬 낫습니다.
 
-**HANNA:** Und ich verspreche dasselbe: Ihre Soldaten erfahren es zuerst von mir.
-> 저도 약속합니다. 부대원 관련이면 제일 먼저 저에게서 들으실 겁니다.
+**HANNA:** Und ich verspreche dasselbe: Sie erfahren es zuerst von mir.
+> 저도 약속합니다. 제일 먼저 저에게서 들으실 겁니다.
 
 **ROTH:** Ich nehme das ernst. Ein Verdacht hat schon ganze Teams isoliert.
 > 진지하게 받아들이겠습니다. 의심 하나가 팀을 통째로 고립시킨 적이 있어요.
@@ -508,8 +508,8 @@
 **ROTH:** Gut. Was wissen Sie über die Übung «Ostwind»?
 > 좋아요. 훈련 「오스트빈트」에 대해 뭘 아시나요?
 
-**HANNA:** Sie beginnt ja in gut einem Monat, mit mehreren Staaten.
-> 한 달 남짓 뒤 여러 나라와 함께 시작하죠.
+**HANNA:** Sie beginnt ja in knapp zwei Wochen, mit mehreren Staaten.
+> 2주도 안 남았죠, 여러 나라와 함께 시작해요.
 
 **HANNA:** Die Zwischenfälle nehmen ja zu, je näher der Termin rückt.
 > 날짜가 다가올수록 사건이 늘어요.
@@ -600,7 +600,7 @@
 **HANNA:** Ungewöhnlich schnell. Wer so rasch löscht, wollte wohl nicht erwischt werden.
 > 이례적으로 빠르네. 그렇게 빨리 지우면 들키기 싫었던 거겠지.
 
-**PETRAUSKAS:** Ich tippe auf Letzteres. Drittens: Über vierzig Kanäle teilten sie.
+**PETRAUSKAS:** Das sehe ich auch so. Drittens: Über vierzig Kanäle teilten sie.
 > 나도 그렇게 봐. 셋째, 마흔 개 넘는 채널이 공유했어.
 
 **PETRAUSKAS:** Viele sind gar keine Nachrichtenkanäle.
@@ -672,7 +672,7 @@
 > 그럴지도요. 하지만 아버지를 아는 사기꾼이에요.
 
 **HANNA:** Ich rufe morgen früh Paul an, damit jemand in der Nähe ist.
-> 내일 아침 파울에게 전화해서 가까이 누가 있게 할게요.
+> 내일 아침 폴에게 전화해서 가까이 누가 있게 할게요.
 
 **RENATE:** Das ist doch nicht nötig. Ich bin eine alte Frau in Pankow.
 > 그럴 필요까지야. 난 판코브의 늙은이일 뿐이야.
@@ -734,7 +734,7 @@
 > 그 가능성도 배제하진 않을래.
 
 **HANNA:** Ich bleibe, Yusuf. Paul soll auf meine Mutter achten.
-> 난 남을 거야, 유수프. 파울이 어머니를 지켜보게 할게.
+> 난 남을 거야, 유수프. 폴이 어머니를 지켜보게 할게.
 
 **HANNA:** Den Vorfall führe ich im Aktenvermerk. Nach Hause fahre ich nicht.
 > 사건은 사무 메모에 기록할 거야. 집엔 안 가.
@@ -752,10 +752,10 @@
 > 좋은 생각이야. 사본을 해시 값과 함께 보안 폴더에 둘게.
 
 **YUSUF:** Dann kann niemand sagen, wir hätten etwas geändert.
-> 그러면 우리가 뭘 바꿨다고 아무도 못 해.
+> 그러면 우리가 뭘 바꿨다고 아무도 말 못 해.
 
-**HANNA:** Danke. Und morgen früh gehen wir in den Wald, wenn die Polizei fertig ist.
-> 고마워. 그리고 내일 아침 경찰이 끝나면 숲에 가자.
+**HANNA:** Danke. Und morgen früh gehe ich in den Wald, wenn die Polizei fertig ist.
+> 고마워. 그리고 내일 아침 경찰이 끝나면 나는 숲에 갈 거야.
 
 **HANNA:** Ich will sehen, ob dort wirklich ein Gerät steht. Die Peilung allein reicht mir nicht.
 > 거기 정말 장치가 있는지 보고 싶어. 방위 측정만으론 부족해.

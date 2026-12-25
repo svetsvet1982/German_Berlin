@@ -51,7 +51,7 @@
 > 사건 파일이 아니에요, 콘라트.
 
 **HANNA:** 4471/68 ist die Registriernummer eines inoffiziellen Mitarbeiters der Staatssicherheit.
-> 4471/68은 국가보안부 비공식 협력자의 등록 번호예요.
+> 4471/68은 슈타지 비공식 협력자의 등록 번호예요.
 
 **KONRAD:** Ach, du meine Güte.
 > 이런, 세상에.
@@ -93,7 +93,7 @@
 > 그러면 저는 수사관이 아니라 뭔가 알고 싶은 딸이 되니까요.
 
 **KONRAD:** Das ist vernünftig. Ich habe Frau Maier schon für zehn Uhr in den Besprechungsraum gebeten.
-> 현명하구나. 마이어 검사를 이미 열 시에 회의실로 불러 놨다.
+> 현명하구나. 마이어 씨를 이미 열 시에 회의실로 불러 놨다.
 
 **HANNA:** Du hast es also geahnt?
 > 그럼 짐작하셨던 거예요?
@@ -102,7 +102,7 @@
 > 사실 그랬지. 이 일은 오늘 안에 서면으로 남길 거다.
 
 **HANNA:** Gut. Ich bereite den Vermerk vor, damit Frau Maier um zehn etwas Schriftliches hat.
-> 좋아요. 열 시에 마이어 검사님이 서면 자료를 받도록 메모를 미리 준비할게요.
+> 좋아요. 열 시에 마이어 씨이 서면 자료를 받도록 메모를 미리 준비할게요.
 
 **KONRAD:** Schreib nur auf, was du sicher weißt, und keine Vermutungen über deine Mutter, ja?
 > 네가 확실히 아는 것만 적고, 어머니에 대한 추측은 쓰지 마라, 알겠지?
@@ -116,10 +116,10 @@
 > 안녕하세요, 베커 씨, 바이스 씨. 그러니까 개인적 연관이 있는 사안이라고요?
 
 **KONRAD:** Ja, Frau Maier. Frau Becker legt Ihnen den Sachverhalt vor.
-> 네, 마이어 검사님. 베커 요원이 사실관계를 설명할 겁니다.
+> 네, 마이어 씨. 베커 요원이 사실관계를 설명할 겁니다.
 
 **HANNA:** Gern. Also: Die Aktennummer 4471/68, nach der wir seit Wochen suchen, ist eine Registriernummer der Staatssicherheit.
-> 네. 그러니까 몇 주째 찾던 문서 번호 4471/68은 국가보안부의 등록 번호입니다.
+> 네. 그러니까 몇 주째 찾던 문서 번호 4471/68은 슈타지의 등록 번호입니다.
 
 **JUDITH:** Verstehe.
 > 알겠습니다.
@@ -179,7 +179,7 @@
 > 그거면 충분합니다. 참고로 비난이 아닙니다.
 
 **KONRAD:** Frau Maier, für das Protokoll: Ich nehme Frau Becker nicht aus der Verantwortung.
-> 마이어 검사님, 기록을 위해 말씀드립니다. 저는 베커 요원을 책임에서 빼지 않겠습니다.
+> 마이어 씨, 기록을 위해 말씀드립니다. 저는 베커 요원을 책임에서 빼지 않겠습니다.
 
 **KONRAD:** Ich schütze sie, indem wir alles korrekt dokumentieren. Ich beantrage ein unabhängiges Team.
 > 모든 걸 정확히 문서화함으로써 보호하겠습니다. 독립 수사팀도 신청합니다.
@@ -286,10 +286,10 @@
 > 당연하지. 이제 불편한 부분이야.
 
 **YUSUF:** Die offizielle Überprüfung läuft über den Verfassungsschutz. Paul bringt heute noch die ersten Ergebnisse.
-> 공식 검증은 헌법보호청을 통해 진행되잖아. 파울이 오늘 안에 첫 결과를 가져와.
+> 공식 검증은 헌법보호청을 통해 진행되잖아. 폴이 오늘 안에 첫 결과를 가져와.
 
 **YUSUF:** Er sagt, er braucht «nur ein Stündchen». Bei Paul heißt das zwei bis drei.
-> 「딱 한 시간」이라는데, 파울에게 그건 두세 시간이잖아.
+> 「딱 한 시간」이라는데, 폴에게 그건 두세 시간이잖아.
 
 **HANNA:** Wir haben Zeit. Wichtiger ist, dass die Prüfung vollständig ist.
 > 시간은 있어. 중요한 건 검증이 빠짐없이 이뤄지는 거야.
@@ -360,7 +360,7 @@
 > 괜찮아. 어차피 시간 있잖아.
 
 **HANNA:** Danke, Paul. Wie läuft das eigentlich bei externen Beratern, die mit eingestuftem Material arbeiten sollen?
-> 고마워, 파울. 기밀 자료를 다룰 외부 자문가 검증은 사실 어떻게 진행돼?
+> 고마워, 폴. 기밀 자료를 다룰 외부 자문가 검증은 사실 어떻게 진행돼?
 
 **PAUL:** Nach dem Sicherheitsüberprüfungsgesetz. Für «Vertraulich» reicht ja die einfache Überprüfung, für «Geheim» die erweiterte.
 > 보안심사법에 따라서야. 「Vertraulich」에는 일반 심사로, 「Geheim」에는 확대 심사가 필요하고.
@@ -393,7 +393,7 @@
 > 글쎄, 이전 직장, 집주인, 이웃, 동료를 통해서.
 
 **YUSUF:** Klar. Höflich fragen kann Paul.
-> 그렇지. 정중하게 묻는 건 파울이 잘하지.
+> 그렇지. 정중하게 묻는 건 폴이 잘하지.
 
 **PAUL:** Und ohne Zustimmung machen wir doch gar nichts.
 > 그리고 동의 없이는 아무것도 안 해.
@@ -479,7 +479,7 @@
 > 콘라트가 알려 줬어. 네 어머니와 관련된 건 전달하지 않을 거야. 유디트에게도.
 
 **HANNA:** Danke, Paul. Ich sage dir dasselbe wie Yusuf: Ich will dazu nichts hören.
-> 고마워, 파울. 유수프에게 한 말을 네게도 할게. 이 일은 아무것도 듣고 싶지 않아.
+> 고마워, 폴. 유수프에게 한 말을 네게도 할게. 이 일은 아무것도 듣고 싶지 않아.
 
 **PAUL:** Klar. Verstehe ich.
 > 그래. 이해해.
@@ -742,7 +742,7 @@
 ## Szene 9 — Konrads Büro · 월요일 아침, 분석부장실
 
 **KONRAD:** Guten Morgen, Hanna. Setz dich. Frau Maiers schriftliche Bestätigung ist da.
-> 좋은 아침, 한나. 앉아라. 마이어 검사의 서면 확인서가 왔다.
+> 좋은 아침, 한나. 앉아라. 마이어 씨의 서면 확인서가 왔다.
 
 **HANNA:** Danke. Den Interessenkonflikt habe ich ja ordentlich angezeigt, den Entwurf zweimal umgeschrieben.
 > 고마워요. 이해충돌은 제대로 신고했고, 초안은 두 번 고쳐 썼어요.
@@ -751,7 +751,7 @@
 > 티가 나더구나.
 
 **HANNA:** Die Kandidatenliste mit Pauls Vermerken habe ich auch mitgebracht.
-> 파울의 메모가 붙은 후보 명단도 가져왔어요.
+> 폴의 메모가 붙은 후보 명단도 가져왔어요.
 
 **KONRAD:** Gib her. Ich lese die Namen gern selbst, bevor ich Kommentare höre.
 > 이리 줘 봐라. 논평을 듣기 전에 이름을 직접 읽고 싶구나.
@@ -769,7 +769,7 @@
 > 스벤 알브레히트의 1998~2001년 공백이요.
 
 **HANNA:** Paul sagt, es sei nur eine formale Lücke. Ich schreibe sie aber doch hinein.
-> 파울은 형식상의 공백일 뿐이라고 하지만, 그래도 적을 거예요.
+> 폴은 형식상의 공백일 뿐이라고 하지만, 그래도 적을 거예요.
 
 **KONRAD:** Das ist richtig so. Ein offen benanntes Risiko ist eben besser als ein verschwiegenes.
 > 맞다. 드러내서 말한 위험이 숨긴 위험보다 낫다.

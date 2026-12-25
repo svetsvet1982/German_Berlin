@@ -59,17 +59,14 @@
 **TAMM:** Genau. Etwas Interessantes ist mir aufgefallen.
 > 맞아요. 흥미로운 게 눈에 띄었어요.
 
-**TAMM:** Es zeigt doch noch die Systemzeit von letzter Woche. Der Kellner benutzt dasselbe Tablet wie gestern.
-> 어제와 같은 태블릿인데 아직 지난주 시스템 시각을 보여 줘요. 종업원이 그걸 쓰고 있어요.
+**TAMM:** Der Kellner benutzt dasselbe Tablet wie gestern. Es zeigt doch noch die Systemzeit von letzter Woche.
+> 종업원이 어제와 같은 태블릿을 쓰는데, 아직 지난주 시스템 시각을 보여 줘요.
 
 **YUSUF:** Mart, das ist doch kein Hobby mehr, das ist eine Krankheit!
 > 마르트, 그건 이제 취미가 아니라 병이에요!
 
-**TAMM:** Beides, wenn man es gut macht. Der Zeitstempel zeigt doch, wie sorgfältig ein System gepflegt wird.
-> 잘하면 둘 다예요. 시각 표기는 시스템을 얼마나 꼼꼼히 관리하는지 보여 주잖아요.
-
-**TAMM:** Eben. Wer die Uhr nicht stellt, stellt meistens auch den Rest nicht.
-> 그러니까요. 시계를 안 맞추는 사람은 대개 나머지도 안 맞추죠.
+**TAMM:** Beides, wenn man es gut macht. Der Zeitstempel zeigt doch, wie sorgfältig ein System gepflegt wird. Wer die Uhr nicht stellt, stellt meistens auch den Rest nicht.
+> 잘하면 둘 다예요. 시각 표기는 시스템을 얼마나 꼼꼼히 관리하는지 보여 주잖아요. 시계를 안 맞추는 사람은 대개 나머지도 안 맞추죠.
 
 **HANNA:** Eben darum gefällt mir das: Jemand stellt eine Stunde falsch ein und korrigiert sie nie.
 > 그래서 마음에 들어. 누가 한 시간을 틀리게 맞춰 놓고 한 번도 안 고치는 거잖아.
@@ -106,8 +103,8 @@
 **HANNA:** Ihr Deutsch ist ausgezeichnet, Herr Vaitkus. Danke, dass Sie sich so kurzfristig Zeit nehmen.
 > 독일어 훌륭하세요, 바이트쿠스 씨. 이렇게 갑자기 시간을 내 주셔서 감사합니다.
 
-**VAITKUS:** Doch, doch. Hochbetrieb ist untertrieben.
-> 아니에요. 한창 바쁘다는 말도 부족해요.
+**VAITKUS:** Keine Ursache. Hochbetrieb ist untertrieben.
+> 별말씀을요. 한창 바쁘다는 말도 부족해요.
 
 **HANNA:** Wie meinen Sie das?
 > 무슨 말씀이세요?
@@ -121,17 +118,14 @@
 **HANNA:** Haben Sie es getan?
 > 막으셨어요? 솔직히요?
 
-**VAITKUS:** Selbstverständlich nicht. Das Transitregime regelt ein Vertrag.
-> 당연히 아니죠. 통과 체제는 계약으로 정해져 있어요.
-
-**VAITKUS:** Das regelt doch ein Vertrag, den ich nicht mal mit meinem Amtseid ändern könnte.
-> 그건 계약으로 정해져 있어서 제 직무 서약으로도 바꿀 수 없어요.
+**VAITKUS:** Selbstverständlich nicht. Das Transitregime regelt ein Vertrag, den ich nicht mal mit meinem Amtseid ändern könnte.
+> 당연히 아니죠. 통과 체제는 계약으로 정해져 있어서 제 직무 서약으로도 바꿀 수 없어요.
 
 **HANNA:** Aber da war doch etwas im System?
 > 그런데 시스템에 뭔가 있었다는 거죠?
 
-**VAITKUS:** Ja. Seit vorgestern früh steht dort eine Sperrmeldung. Wer sie hineingeschrieben hat, weiß ich nicht.
-> 네. 그저께 이른 아침부터 운행 중단 공지가 들어 있어요. 누가 적었는지는 모릅니다.
+**VAITKUS:** Ja. Vorgestern früh stand dort eine Sperrmeldung. Wer sie hineingeschrieben hat, weiß ich nicht.
+> 네. 그저께 이른 아침에 운행 중단 공지가 올라 있었어요. 누가 적었는지는 모릅니다.
 
 **TAMM:** Dürfen wir uns das System und die Protokolle der letzten Woche ansehen?
 > 그럼 시스템과 지난주 기록을 봐도 될까요?
@@ -183,8 +177,8 @@
 **TAMM:** Klar, nur zivile Fracht.
 > 그렇군요, 민간 화물만이네요.
 
-**TAMM:** Und was steht seit vorgestern im System, das nicht hingehört?
-> 그런데 그저께부터 시스템에 있으면 안 되는 게 대체 뭔가요?
+**TAMM:** Und was stand vorgestern im System, das nicht hingehört?
+> 그런데 그저께 시스템에 있으면 안 되는 게 대체 뭐였나요?
 
 **VAITKUS:** Zwei Dinge. Erstens die Sperrmeldung: «Strecke Šeštokai–Kybartai für zivile Güter gesperrt wegen NATO-Militärtransport».
 > 두 가지예요. 첫째 운행 중단 공지, 「셰스토카이–키바르타이 구간은 NATO 군사 수송 때문에 민간 화물 폐쇄」.
@@ -210,11 +204,11 @@
 **HANNA:** Wie lange war die falsche Meldung aktiv, bevor jemand sie bemerkt hat?
 > 가짜 공지는 누가 알아채기 전까지 대체 얼마나 활성 상태였나요?
 
-**VAITKUS:** Etwa fünf Stunden. Dann hat ein Disponent bemerkt: Zug 114 fuhr ganz normal an Marijampolė vorbei.
+**VAITKUS:** Etwa fünf Stunden. Dann hat eine Disponentin bemerkt: Zug 114 fuhr ganz normal an Marijampolė vorbei.
 > 약 5시간이요. 그때 한 배차원이 알아챘어요. 114호는 마리암폴레를 정상적으로 지나갔다고요.
 
-**HANNA:** Fünf Stunden, na ja, ziemlich lang.
-> 5시간이라, 뭐, 꽤 길군요.
+**HANNA:** Fünf Stunden, das ist ziemlich lang.
+> 5시간이라, 꽤 길군요.
 
 **HANNA:** Und dann?
 > 그다음엔요?
@@ -246,7 +240,7 @@
 > 마툴라이테 씨, 시간 내 주셔서 감사합니다.
 
 **HANNA:** Vorab: Sie stehen hier nicht unter Verdacht. Sie haben den Fehler bemerkt.
-> 먼저 말씀드리면 당신은 용의자가 아니에요. 오류를 알아챈 분이니까요.
+> 먼저 말씀드리면 마툴라이테 씨는 용의자가 아니에요. 오류를 알아챈 분이니까요.
 
 **DISPONENTIN:** Gut. Ich war in der Frühschicht.
 > 알겠어요. 저는 아침 근무였어요.
@@ -318,10 +312,10 @@
 > 그리고 그가 다시 연락하면 시각을 적고 제게 전화해 주세요.
 
 **DISPONENTIN:** Mache ich. Ich hoffe nur, ich bin nicht schuld.
-> 그럴게요. 제 탓이 아니면 좋겠어요, 네?
+> 그럴게요. 제 탓이 아니면 좋겠어요.
 
 **HANNA:** Sie sind nicht schuld. Wer höflich anruft, wird meistens eingelassen. Das ist das Prinzip der Täuschung.
-> 당신 탓이 아닙니다. 정중하게 전화하는 사람은 대개 들여보내 주죠. 그게 기만의 원리예요.
+> 마툴라이테 씨 탓이 아닙니다. 정중하게 전화하는 사람은 대개 들여보내 주죠. 그게 기만의 원리예요.
 
 ## Szene 5 — Restaurant in der Altstadt, Kaunas · 카우나스 구시가 식당, 정오 (Ostwind D-11)
 
@@ -332,7 +326,7 @@
 > 좋아요, 안드리우스. 안쪽 테이블로요.
 
 **VAITKUS:** Frau Becker, Sie müssen unbedingt Zeppelinknödel probieren. Das ist unser Nationalgericht.
-> 베커 씨, 체펠리나이는 꼭 드셔 보세요. 우리 국민 요리예요.
+> 베커 씨, 체펠린 경단은 꼭 드셔 보세요. 우리 국민 요리예요.
 
 **HANNA:** Ach, Zeppelinknödel? Wörtlich gemeint?
 > 아, 체펠린 경단이요? 글자 그대로인가요?
@@ -352,7 +346,7 @@
 **YUSUF:** Wenn das Nationalgericht nach einem Luftschiff heißt, will ich daran ersticken.
 > 뭐, 국민 요리가 비행선 이름이라면 거기에 질식해 보고 싶네요.
 
-**HANNA:** Mir den Hechtbraten und Wasser, bitte.
+**HANNA:** Für mich den Hechtbraten und Wasser, bitte.
 > 저는 구운 강꼬치고기와 물 주세요.
 
 **TAMM:** Die Kaltschale für mich, und ein Mineralwasser. Bei den Temperaturen unvernünftig, aber ich liebe es.
@@ -370,8 +364,8 @@
 **VAITKUS:** Dann zahlen wir getrennt, kein Problem. Bei uns gibt es das auch.
 > 그럼 따로 내죠, 문제없어요. 우리도 그래요.
 
-**KELLNER:** So, einmal Hecht, zweimal Zeppelinknödel, die Kaltschale und Ihr Wasser. Guten Appetit!
-> 자, 강꼬치고기 하나, 체펠린 경단 둘, 냉수프, 그리고 물 나왔습니다. 맛있게 드세요!
+**KELLNER:** So, einmal Hecht, zweimal Zeppelinknödel, die Kaltschale und das Übliche für Herrn Vaitkus. Guten Appetit!
+> 자, 강꼬치고기 하나, 체펠린 경단 둘, 냉수프, 그리고 바이트쿠스 씨 늘 드시던 걸로요. 맛있게 드세요!
 
 **YUSUF:** Na, das sieht gut aus!
 > 오, 맛있어 보이는데요!
@@ -435,8 +429,8 @@
 **YUSUF:** Das ist erstaunlich simpel. Und danach hat vermutlich lange niemand etwas getan.
 > 놀랄 만큼 단순하네요. 그 뒤엔 아마 오랫동안 아무도 아무것도 안 했겠죠.
 
-**YUSUF:** Na ja, wer so eindringt, wartet.
-> 뭐, 이렇게 침입하는 사람은 기다리죠.
+**YUSUF:** Wer so eindringt, wartet erst mal.
+> 이렇게 침입하는 사람은 일단 기다리죠.
 
 **TAMM:** Stimmt. Zwischen erstem Einloggen und Sperrmeldung liegen siebzehn Tage. Da wurde nur gelesen.
 > 맞아요. 첫 로그인과 중단 공지 사이에 17일이 있어요. 그동안은 읽기만 했죠.
@@ -456,14 +450,14 @@
 **HANNA:** Moment, genau eine Stunde?
 > 잠깐, 정확히 한 시간이라고?
 
-**HANNA:** Zum dritten Mal. Daugavpils, der Flug, jetzt Zug 114. Das ist eine Methode.
-> 세 번째네요. 다우가우필스, 비행, 이제 114호 열차. 이건 방법이에요.
+**HANNA:** Zum vierten Mal. Daugavpils, Tallinn, der Flug, jetzt Zug 114. Das ist eine Methode.
+> 네 번째네요. 다우가우필스, 탈린, 비행, 이제 114호 열차. 이건 방법이에요.
 
 **YUSUF:** Dann steckt eine feste Zeitzone in seinem Werkzeug. Aus Faulheit oder Gewohnheit.
 > 그럼 도구에 고정된 시간대가 박혀 있는 거죠. 게으름이든 습관이든요.
 
-**HANNA:** Oder als Signatur. Wir bleiben bei den Tatsachen und notieren: dritter Fund, gleicher Versatz.
-> 아니면 서명일 수도 있죠. 우리는 사실에 머물러 「세 번째 발견, 같은 오프셋」이라고 적죠.
+**HANNA:** Oder als Signatur. Wir bleiben bei den Tatsachen und notieren: vierter Fund, gleicher Versatz.
+> 아니면 서명일 수도 있죠. 우리는 사실에 머물러 「네 번째 발견, 같은 오프셋」이라고 적죠.
 
 **TAMM:** Wie viele Wartungszugänge gibt es?
 > 정비 접속은 대체 몇 개나 있나요?
@@ -472,7 +466,7 @@
 > 접속이 하나 늘 때마다 공격 면이 커지거든요.
 
 **VAITKUS:** Fünf offizielle. Und zwei haben wir vergessen, die nur ein Dienstleister kennt.
-> 공식 접속은 다섯 개예요. 한 업체만 아는 두 개는 아마 잊고 있었어요.
+> 공식 접속은 다섯 개예요. 한 업체만 아는 두 개는 우리가 잊고 있었어요.
 
 **VAITKUS:** Wir lassen sie heute noch sperren und prüfen alle Konten auf Aktivität der letzten zwölf Monate.
 > 오늘 안에 막고 모든 계정의 최근 12개월 활동을 확인하겠습니다.
@@ -491,8 +485,8 @@
 **ZOLLBEAMTER:** Tomas Jankus, Zoll. Ich habe die Liste für Zug 114 hier, auf Papier ausgedruckt.
 > 세관의 토마스 얀쿠스입니다. 114호 열차 목록을 종이로 출력해 갖고 있어요.
 
-**HANNA:** Guten Tag, Herr Jankus. Hanna Becker. Darf ich die Liste mit dem Zug von gestern vergleichen?
-> 안녕하세요, 얀쿠스 씨. 한나 베커입니다. 목록을 어제 지나간 열차와 대조해 봐도 될까요?
+**HANNA:** Guten Tag, Herr Jankus. Hanna Becker. Darf ich die Liste mit dem Zug von vorgestern vergleichen?
+> 안녕하세요, 얀쿠스 씨. 한나 베커입니다. 목록을 그저께 지나간 열차와 대조해 봐도 될까요?
 
 **ZOLLBEAMTER:** Natürlich. Wir kontrollieren jeden Zug stichprobenartig und haben alle Wagennummern fotografiert.
 > 물론이죠. 모든 열차를 표본 점검하고 화차 번호도 전부 촬영했어요.
@@ -537,7 +531,7 @@
 > 한나, 이것 좀 봐. 지금 소셜 네트워크에 이 화차들 사진이 돌고 있어.
 
 **PETRAUSKAS:** Mit der Aufschrift «Munition für Kaliningrad».
-> 「칼리닌그라드행 탄약」이라는 문구가 붙어서, 진짜로.
+> 「칼리닌그라드행 탄약」이라는 문구가 붙어 있어.
 
 **HANNA:** Moment, dasselbe Foto wie vorhin?
 > 잠깐, 아까 그 사진이야?
@@ -615,8 +609,8 @@
 **HANNA:** Hat der Sprungrechner Spuren hinterlassen? Einen Namen, eine Konfiguration, einen Zeitstempel?
 > 점프 호스트에 흔적이 남았나요? 이름, 설정, 시각 표기 같은 게요.
 
-**YUSUF:** Alle drei, klar. Es war ein virtueller Server, vor sechs Wochen im Wartungsnetz angelegt.
-> 세 가지 다요. 6주 전 정비 네트워크에 만든 가상 서버였어요.
+**YUSUF:** Alle drei, klar. Es war ein virtueller Server, vor zwei Wochen im Wartungsnetz angelegt.
+> 세 가지 다요. 2주 전 정비 네트워크에 만든 가상 서버였어요.
 
 **YUSUF:** Als Beschreibung steht nur «Test». Der Ersteller ist ein generisches Servicekonto.
 > 설명란엔 「테스트」라고만 적혀 있고 만든 사람은 일반 서비스 계정이에요.
@@ -681,8 +675,8 @@
 **YUSUF:** Den Teil sehen wir halt nicht.
 > 그 부분은 안 보일 뿐이죠.
 
-**HANNA:** Gut, dann halten wir fest: drei Vorfälle, ein gemeinsamer Zeitversatz, zwei Auftragnehmernamen.
-> 좋아, 정리하자. 사건 셋, 공통된 시각 어긋남, 계약업체 이름 둘.
+**HANNA:** Gut, dann halten wir fest: vier Vorfälle, ein gemeinsamer Zeitversatz, zwei Auftragnehmernamen.
+> 좋아, 정리하자. 사건 넷, 공통된 시각 어긋남, 계약업체 이름 둘.
 
 **HANNA:** Dazu die Frage, wem diese Namen nützen. Das schreibe ich noch heute Nacht auf, okay?
 > 그리고 이 이름들이 누구에게 이익이냐는 질문. 오늘 밤 적어 둘게, 알겠지?
@@ -690,13 +684,13 @@
 ## Szene 10 — Vor dem Bahnhofsgebäude, Kaunas · 카우나스 역 건물 앞, 밤 (Ostwind D-10)
 
 **HANNA:** Paul hat geschrieben. Also: Zwei Kollegen vom Landeskriminalamt behalten die Straße meiner Mutter im Auge.
-> 파울이 연락했어. 주 형사청 동료 두 명이 엄마 집 거리를 지켜봐 주기로 했대.
+> 폴이 연락했어. 주 형사청 동료 두 명이 엄마 집 거리를 지켜봐 주기로 했대.
 
 **HANNA:** Sie hat gemeckert, aber zugestimmt.
 > 엄마는 투덜거리셨지만 동의하셨어.
 
 **YUSUF:** Gut, dass Paul einfach handelt.
-> 파울이 바로 움직여 줘서 다행이야.
+> 폴이 바로 움직여 줘서 다행이야.
 
 **YUSUF:** Er hielt Abstand zu dir und hat das trotzdem sofort gemacht. Das sagt doch viel über ihn.
 > 그는 너와 거리를 두면서도 이건 바로 해 줬어. 그 사람에 대해 많은 걸 말해 주잖아.
@@ -722,11 +716,11 @@
 **YUSUF:** Tja, sie sagt wieder: Vermutung.
 > 글쎄, 또 추측이라고 하실걸.
 
-**HANNA:** Diesmal lege ich ihr die drei Funde eben nebeneinander auf den Tisch: Daugavpils, Flug, Zug.
-> 이번엔 발견 세 개를 나란히 올려놓을게. 다우가우필스, 비행, 열차.
+**HANNA:** Diesmal lege ich ihr die vier Funde eben nebeneinander auf den Tisch: Daugavpils, Tallinn, Flug, Zug.
+> 이번엔 발견 네 개를 나란히 올려놓을게. 다우가우필스, 탈린, 비행, 열차.
 
-**HANNA:** Drei Fälle, ein Versatz, ein Name. Das ist keine Vermutung mehr, sondern eine Reihe.
-> 사건 셋, 오프셋 하나, 이름 하나. 더는 추측이 아니라 연쇄야.
+**HANNA:** Vier Fälle, ein Versatz, zwei Namen. Das ist keine Vermutung mehr, sondern eine Reihe.
+> 사건 넷, 오프셋 하나, 이름 둘. 더는 추측이 아니라 연쇄야.
 
 **YUSUF:** Und wenn sie wieder «unzureichend» sagt, schicke ich ihr halt eine Rechnung für meine Überstunden.
 > 그래도 또 「불충분」이라고 하면 초과 근무 청구서를 보낼 거야.
@@ -779,7 +773,7 @@
 |---|---|---|
 | 1 | die Sperrmeldung | 운행 중단 공지 |
 | 2 | die Wagenliste | 화차 목록 |
-| 3 | eine Zeitleiste erstellen | 타임라인을 작성하다 |
+| 3 | etwas in eine Zeitleiste bringen | 타임라인으로 합치다 |
 | 4 | Zeitstempel normalisieren | 시각 표기를 정규화하다 |
 | 5 | die Korrelation von Protokollen | 로그의 상관분석 |
 | 6 | der Fernzugang | 원격 접속 |
@@ -807,7 +801,7 @@
 5. Ich nehme die Zeppelinknödel.
    > 저는 체펠린 경단으로 할게요.
 6. Und, hast du die Zeitstempel schon normalisiert?
-   > 시각 표기는 정규화했어요?
+   > 그래서 시각 표기는 벌써 정규화했어요?
 7. Was für Fracht fährt dort normalerweise?
    > 보통 어떤 화물이 다니나요?
 8. Dann ist auch das Bild nur eine Montage.
@@ -817,7 +811,7 @@
 10. Wer so früh postet, wusste schon vorher, was passiert.
    > 이렇게 일찍 올린 사람은 일어날 일을 미리 알고 있었던 거야.
 11. Dürfen wir uns das System und die Protokolle der letzten Woche ansehen?
-   > 시스템과 지난주 기록을 봐도 될까요?
+   > 그럼 시스템과 지난주 기록을 봐도 될까요?
 
 ### Antworten — 대답 바꿔 말하기
 | Frage (질문) | Antwort A | Antwort B | 한국어 (질문 / 대답) |

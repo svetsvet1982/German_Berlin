@@ -16,12 +16,12 @@
 | der Änderungsverlauf | 변경 이력 | 8 |
 | der Anfangsverdacht | 초동 혐의 | 5 |
 | die Angebotsfrist | 입찰 마감 기한 | 7 |
-| die Anlage zum Vertrag | 계약 부속서 | 3 |
+| die Anlage | (계약) 부속서 | 3 |
 | die Arbeitshypothese | 작업 가설 | 3 |
 | auf Augenhöhe sprechen | 대등하게 이야기하다 | 2 |
 | auf der Hut sein | 경계하다 | 3 |
 | auf eigene Faust handeln | 자기 판단으로 단독 행동하다 | 9 |
-| auf eine Rechnung verzichten | 정산을 포기하다 | 1 |
+| auf eine Abrechnung verzichten | 정산을 포기하다 | 1 |
 | auf Nummer sicher gehen | 확실하게 하다 | 15 |
 | die Aufnahme sichern | 영상을 보존하다 | 15 |
 | aus einem Guss wirken | 한꺼번에 만든 것처럼 보이다 | 10 |
@@ -95,7 +95,7 @@
 | eine Erkennungsrunde drehen | 탐지 루트를 한 바퀴 돌다 | 1 |
 | das Erkennungszeichen | 식별 신호 | 10 |
 | erklärungsbedürftig sein | 설명이 필요하다 | 6 |
-| Es lässt mir keine Ruhe. | 마음이 놓이지 않는다. | 4 |
+| Es lässt mir keine Ruhe. | 계속 마음에 걸린다. | 4 |
 | etwas abstreiten | 무언가를 부인하다 | 14 |
 | etwas als Reserveoption notieren | ~를 예비 수단으로 적어 두다 | 5 |
 | etwas dokumentieren | 기록으로 남기다 | 13 |
@@ -120,12 +120,12 @@
 
 | Deutsch | 한국어 | 화 |
 |---|---|---|
-| die Gegenzeichnung | 부서(副署), 상급·동료의 연서 | 8 |
+| die Gegenzeichnung | 연서(副署), 동료·상급의 추가 서명 | 8 |
 | Geld, Ideologie, Zwang und Ego | 돈, 이념, 강압, 자존심(동기 분석 틀) | 13 |
 | genehmigungspflichtig sein | 허가 대상이다 | 2 |
 | die Gesellschafterliste | (유한회사) 사원 명부 | 3 |
-| getrennt bezahlen | 따로 계산하다 | 12 |
 | die Glaubwürdigkeit | 신빙성 | 13 |
+| die Grauzone | 회색지대 | 3 |
 
 ## H
 
@@ -144,7 +144,6 @@
 | im Rahmen des Erlaubten | 허용되는 범위 안에서 | 1 |
 | in dreifacher Ausfertigung | 3부로, 세 통으로 | 9 |
 | in eigenen Worten erzählen | 자기 말로 이야기하다 | 7 |
-| in einer Grauzone arbeiten | 회색지대에서 일하다 | 3 |
 | in Verwahrung nehmen | 보관 조치하다 | 15 |
 | ein Indiz, aber kein Beweis | 정황 증거이지 증명은 아니다 | 4 |
 | ein Indiz, kein Beweis | 정황 증거이지 증명은 아니다 | 5,9 |
@@ -285,7 +284,7 @@
 | der Vermerk | 메모, 기록 | 14 |
 | die Vermisstenmeldung | 실종 신고 | 15 |
 | die Vermittlungsprovision | 중개 수수료 | 6,7 |
-| der verschlüsselte Kanal | 암호화 채널 | 11 |
+| die verschlüsselte Messenger-App | 암호화 메신저 앱 | 11 |
 | Verstanden. | 알겠어요. | 11 |
 | der Verteiler | 배포처(문서 수신처 목록) | 4 |
 | Vertrauen aufbauen | 신뢰를 쌓다 | 7 |
@@ -313,12 +312,13 @@
 |---|---|---|
 | die Zahlungsanweisung | 지급 지시서 | 10,11 |
 | das Zeitfenster | 시간 창 | 6 |
-| die Zeitleiste rekonstruieren | 시간표를 재구성하다 | 15 |
+| eine Zeitleiste bauen | 시간표를 만들다 | 15 |
 | die Zentralstelle für Finanztransaktionsuntersuchungen | 금융정보분석원 | 5 |
 | die Zeugenbeeinflussung | 증인 영향력 행사 | 14 |
 | der Zeugenbeistand | 증인 조력 변호사 | 13 |
 | das Zugangsprotokoll | 출입 기록 | 15 |
 | zum Ausschluss vom Verfahren führen | 절차 배제로 이어지다 | 7 |
 | zur Kenntnis nehmen | 인지하다, 참고하다 | 14 |
+| zusammen bezahlen | 같이 계산하다 | 12 |
 | die Zuständigkeit | 관할, 담당 권한 | 6 |
 | ein zweites Hauptbuch führen | 두 번째 원장을 기록하다 | 12 |

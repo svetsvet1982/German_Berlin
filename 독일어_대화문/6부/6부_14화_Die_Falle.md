@@ -390,7 +390,7 @@
 > 전달했는지는 확인서에 없어요.
 
 **HANNA:** Also konzentrieren wir uns auf die Kanzlei. Paul, kannst du die Eingangshalle im Blick behalten?
-> 그럼 로펌에 집중하자. Paul, 로비를 지켜봐 줄 수 있어?
+> 그럼 로펌에 집중하자. 폴, 로비를 지켜봐 줄 수 있어?
 
 **HANNA:** Ich gehe rein, frage nach Hallmann.
 > 내가 들어가서 Hallmann을 찾을게.
@@ -647,7 +647,7 @@
 > Emil의 방에 둘 소소한 것들이 필요해, 미니바를 안 쓰게.
 
 **HANNA:** Wasser, Äpfel, Haferkekse und Tee. Paul, mag so ein Herr Kamillentee?
-> 물, 사과, 오트밀 쿠키, 차. Paul, 그런 어르신은 카모마일 차를 좋아할까?
+> 물, 사과, 오트밀 쿠키, 차. 폴, 그런 어르신은 카모마일 차를 좋아할까?
 
 **PAUL:** Ich tippe eher auf Schwarztee mit Zitrone. Aber frag doch lieber Yusuf.
 > 내 짐작엔 레몬 넣은 홍차야. 그래도 Yusuf에게 물어봐.

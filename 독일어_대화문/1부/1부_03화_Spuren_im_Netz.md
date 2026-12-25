@@ -580,13 +580,13 @@
 **JUDITH:** Aber es ist gut, dass ihr mit dem Öffentlichen anfangt. Das schreibe ich in meinen Vermerk.
 > 그래도 공개 자료로 시작한 건 좋아. 내 메모에 그렇게 적을게.
 
-## Szene 7 — Café, Paul stößt dazu · 카페, 파울이 합류한다, 같은 날 오후
+## Szene 7 — Café, Paul stößt dazu · 카페, 폴이 합류한다, 같은 날 오후
 
 **PAUL:** Hanna, Judith, störe ich? Ich war zufällig in der Nähe, na ja, nicht ganz zufällig. Judith hat mir gesagt, wo ihr sitzt.
 > 한나, 유디트, 방해돼? 마침 근처에 있었는데, 뭐, 완전한 우연은 아니고. 유디트가 어디 앉았는지 알려 줬어.
 
 **HANNA:** Hallo, Paul. Ich wusste nicht, dass du eingeladen bist, aber setz dich doch. Das ist mein Kollege Yusuf Demir, er macht die Quellenarbeit.
-> 안녕, 파울. 네가 초대된 줄 몰랐지만 앉아. 이쪽은 동료 유수프 데미르, 출처 조사를 맡고 있어.
+> 안녕, 폴. 네가 초대된 줄 몰랐지만 앉아. 이쪽은 동료 유수프 데미르, 출처 조사를 맡고 있어.
 
 **PAUL:** Freut mich, Herr Demir. Ich komme ohne Umschweife zur Sache, ich kann nicht lange bleiben.
 > 반갑습니다, 데미르 씨. 오래 못 있으니 돌려 말하지 않고 본론으로 가죠.
@@ -640,7 +640,7 @@
 > 좋아. 여기 내 휴대폰 번호야, 공식 경로 밖에서 연락하려면.
 
 **HANNA:** Ach, danke, Paul.
-> 고마워, 파울.
+> 고마워, 폴.
 
 **PAUL:** Und Hanna: Sei vorsichtig in Dresden. Die Leute dort lächeln gern, wenn sie lügen.
 > 그리고 한나, 드레스덴에서 조심해. 거기 사람들은 거짓말할 때 잘 웃거든.
@@ -660,7 +660,7 @@
 > 하지만 특정인에 대한 합리적 혐의는 아직 없어요.
 
 **KONRAD:** Eben. Und Paul bittet um Zurückhaltung. Ich verstehe das, aber mit Warten werden wir ohne gemeinsame Operation nicht klüger.
-> 그렇지. 그리고 파울은 자제를 요청해. 이해하지만 공동 작전이 없는 한 기다린다고 더 영리해지지 않아.
+> 그렇지. 그리고 폴은 자제를 요청해. 이해하지만 공동 작전이 없는 한 기다린다고 더 영리해지지 않아.
 
 **YUSUF:** Und wenn wir da etwas durchkreuzen, woran das BfV seit einem Jahr arbeitet?
 > 그런데 헌법보호청이 일 년째 하는 걸 우리가 가로막으면요?

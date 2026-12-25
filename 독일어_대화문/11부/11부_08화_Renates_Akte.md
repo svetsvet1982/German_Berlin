@@ -19,13 +19,13 @@
 > 앉아라, 차는 곧 다 돼. 거의 못 잤단다.
 
 **HANNA:** Ach, Mama. Woran denn?
-> 아, 엄마. 뭐가요?
+> 아, 엄마. 뭐 때문에요?
 
 **RENATE:** Was ich überhaupt mitnehmen soll.
 > 대체 뭘 가져가야 하나 하고.
 
-**HANNA:** Du musst doch gar nichts mitnehmen. Nur den Personalausweis für den Antrag. Frau Lorenz stellt alles Weitere bereit, und ich gehe als Vertrauensperson mit.
-> 아무것도 안 가져가셔도 돼요. 신청서용 신분증만요. 나머지는 로렌츠 씨가 준비하고, 저는 신뢰하는 동반인으로 같이 가요.
+**HANNA:** Du musst doch gar nichts mitnehmen. Nur den Personalausweis zur Identitätsprüfung. Frau Lorenz stellt alles Weitere bereit, und ich gehe als Vertrauensperson mit.
+> 아무것도 안 가져가셔도 돼요. 신분 확인용 신분증만요. 나머지는 로렌츠 씨가 준비하고, 저는 신뢰하는 동반인으로 같이 가요.
 
 **RENATE:** Na gut, wenn du meinst.
 > 그래, 네가 그렇다면.
@@ -42,17 +42,17 @@
 **HANNA:** Dann pack sie ein. Hast du schon was gegessen?
 > 그럼 넣어 가세요. 뭐 좀 드셨어요?
 
-**HANNA:** Ich mache dir auch mal schnell Rührei, die Eier habe ich dabei.
+**HANNA:** Ich mache dir schnell Rührei, die Eier habe ich dabei.
 > 계란 가져왔으니 얼른 스크램블 해 드릴게요.
 
 **RENATE:** Danke, heute bekomme ich nichts runter.
 > 고맙다, 오늘은 아무것도 못 넘기겠어.
 
-**RENATE:** Die Einkaufsliste schreibe ich aber noch schnell. Sonst haben wir nachher kein Brot und keine Milch.
-> 그래도 장보기 목록은 얼른 적을게. 안 그러면 돌아와서 빵이랑 우유가 없어.
+**RENATE:** Die Einkaufsliste muss ich aber noch schnell machen. Sonst haben wir nachher kein Brot und keine Milch.
+> 그래도 장보기 목록은 얼른 만들어야 해. 안 그러면 돌아와서 빵이랑 우유가 없어.
 
-**HANNA:** Soll ich diktieren? Kaffee ist ja alle.
-> 제가 불러 드릴까요? 커피가 떨어졌잖아요.
+**HANNA:** Soll ich schreiben? Kaffee ist ja alle.
+> 제가 적을까요? 커피가 떨어졌잖아요.
 
 **RENATE:** Ja, bitte, schreib mit.
 > 그래, 받아 적어 줘.
@@ -164,7 +164,7 @@
 **HANNA:** Dann setzen wir uns eben auf die nächste Bank.
 > 그럼 가까운 벤치에 앉아요.
 
-**RENATE:** Klar, versprochen. Ich will nur nicht, dass die anderen sehen, wie nervös ich bin.
+**RENATE:** Ja, versprochen. Ich will nur nicht, dass die anderen sehen, wie nervös ich bin.
 > 약속한다. 다만 다른 승객들이 내 긴장을 보는 건 싫구나.
 
 **HANNA:** Der Alexanderplatz, wir müssen raus. Treppe links, dann gegenüber.
@@ -208,11 +208,8 @@
 **HANNA:** Mama darf mich doch als Vertrauensperson mitnehmen, oder?
 > 엄마가 저를 신뢰하는 동반인으로 데려갈 수 있죠?
 
-**HANNA:** Den Antrag habe ich geschickt, ja.
-> 신청서는 보냈어요.
-
-**INES:** Er liegt vor. Eins noch vorab, Frau Becker: Sie lesen Akten, die andere über Sie angelegt haben.
-> 한 가지만 미리요, 베커 씨. 다른 사람들이 베커 씨에 대해 작성한 서류를 읽으시는 거예요.
+**INES:** Selbstverständlich, der Antrag liegt vor. Eins noch vorab, Frau Becker: Sie lesen Akten, die andere über Sie angelegt haben.
+> 물론이죠, 신청서는 접수돼 있어요. 한 가지만 미리요, 베커 씨. 다른 사람들이 베커 씨에 대해 작성한 서류를 읽으시는 거예요.
 
 **INES:** Und zwar zu fremden Zwecken, eben.
 > 게다가 남의 목적으로 만든 거예요.
@@ -229,7 +226,7 @@
 **HANNA:** Oder lesen wir sie im Klartext?
 > 아니면 실명 그대로 읽게 돼?
 
-**INES:** Hauptamtliche stehen schon im Klartext. Geschwärzt sind Betroffene und unbeteiligte Dritte.
+**INES:** Hauptamtliche stehen im Klartext. Geschwärzt sind Betroffene und unbeteiligte Dritte.
 > 전임 직원은 실명이야. 가려지는 건 피해자와 무관한 제3자야.
 
 **HANNA:** Ach so, gut.
@@ -347,9 +344,6 @@
 **INES:** Das war Paragraf 219 des DDR-Strafgesetzbuchs, ungesetzliche Verbindungsaufnahme. Er wurde oft als Drohkulisse benutzt, auch gegen Menschen, die nur Briefe in den Westen schickten.
 > 동독 형법 제219조, 불법 연락 혐의예요. 서독으로 편지만 보낸 사람들에게도 협박 수단으로 자주 쓰였죠.
 
-**INES:** Auch Blatt zwanzig erwähnt das.
-> 20쪽에도 그 언급이 있어요.
-
 **HANNA:** Blatt zwanzig ist ein Treffbericht, der erste. Handschriftlich und sehr kurz. Der Führungsoffizier schreibt: "Quelle zurückhaltend, gibt nur Allgemeines wieder."
 > 20쪽은 첫 접선 보고서예요. 손으로 썼고 아주 짧아요. 담당 장교가 적었어요. "정보원은 소극적이며 일반적인 것만 전한다."
 
@@ -445,8 +439,8 @@
 **HANNA:** Dann dreimal die Kartoffelsuppe, bitte, mit Brot. Dazu zwei Tee mit Zitrone und einen Filterkaffee.
 > 그럼 감자 수프 세 개, 빵과 함께 주세요. 그리고 레몬 차 두 잔과 필터 커피 한 잔이요.
 
-**RENATE:** Du kennst dich hier wirklich aus. Warst du schon oft in dieser Kantine?
-> 정말 이곳을 잘 아는구나. 이 구내식당에 자주 왔니?
+**RENATE:** Du kennst dich hier wirklich aus. Warst du schon oft in diesem Café?
+> 정말 이곳을 잘 아는구나. 이 카페에 자주 왔니?
 
 **HANNA:** Mehr als mir lieb ist. Als wir die fehlende Akte gesucht haben, habe ich hier Stunden verbracht.
 > 바라는 것보다 자주요. 사라진 서류를 찾을 때 여기서 몇 시간을 보냈어요.
@@ -454,7 +448,7 @@
 **RENATE:** Wirklich? Stundenlang?
 > 정말? 몇 시간씩이나?
 
-**HANNA:** Ines rettete mich ja mit Kaffee.
+**HANNA:** Ines hat mich ja mit Kaffee gerettet.
 > 이네스가 커피로 저를 살렸죠.
 
 **INES:** Und mit Vorträgen über Findbücher!
@@ -504,7 +498,7 @@
 **HANNA:** Seidel, natürlich. Er sagte mir in Lichtenberg, er sei der Zweite gewesen. Wer vor ihm kam, hat er nie gesagt.
 > 자이델, 당연하지. 리히텐베르크에서 자기가 두 번째였다고 했어. 자기 앞에 누가 있었는지는 한 번도 말하지 않았고.
 
-**RENATE:** Der Mann vor ihm war, glaube ich, eine Frau. Genau weiß ich es nicht mehr.
+**RENATE:** Die Person vor ihm war, glaube ich, eine Frau. Genau weiß ich es nicht mehr.
 > 그 앞사람은 여자였던 것 같아. 정확히는 기억이 안 나.
 
 **HANNA:** Eine Frau? Wirklich?
@@ -712,7 +706,7 @@
 **RENATE:** Gut gesagt. Aber gefährlich.
 > 좋은 말이야. 하지만 위험해.
 
-**RENATE:** Merk ihn dir, wenn du später gegen die Leute aussagst, die dir wehgetan haben.
+**RENATE:** Merk dir das, wenn du später gegen die Leute aussagst, die dir wehgetan haben.
 > 나중에 너를 아프게 한 사람들에 대해 증언할 때 기억해 두렴.
 
 **HANNA:** Mache ich. Im Zug habe ich übrigens versucht, mir vorzustellen, was du fühlst.
@@ -776,7 +770,7 @@
 6. Wie hieß er denn?
    > 이름이 뭐였나요?
 7. Dann steigen wir eben eine Station früher aus und trinken Kaffee.
-   > 마음이 바뀌면 한 정거장 일찍 내려서 커피나 마시면 돼요.
+   > 그럼 한 정거장 일찍 내려서 커피나 마셔요.
 8. Dann dreimal die Kartoffelsuppe, bitte, mit Brot.
    > 그럼 감자 수프 세 개, 빵과 함께 주세요.
 9. Darf ich die Strickjacke behalten, ja?
@@ -799,7 +793,7 @@
 
 | # | Deutsch | 한국어 |
 |---|---|---|
-| 1 | Einsicht in die eigenen Unterlagen nehmen | 자기 서류를 열람하다 |
+| 1 | Akten lesen, die andere über einen angelegt haben | 남이 자기에 대해 작성한 서류를 읽다 |
 | 2 | die Registriernummer abgleichen | 등록번호를 대조하다 |
 | 3 | eine Aktengenealogie führen | 서류 계보를 추적하다 |
 | 4 | durchlaufende Paginierung | 연속 쪽 번호 매기기 |

@@ -455,7 +455,7 @@
 > 네가 보낸 「자이델」을 보고 잠깐 자료실에 들어가 봤어.
 
 **YUSUF:** Der Name taucht in unseren Akten zu den Alten Kameraden auf, mit dem Zusatz «Energiehandel, Lichtenberg».
-> 이 이름은 알테 카메라덴 관련 우리 기록에 나와, 「에너지 거래, 리히텐베르크」라는 부기가 붙어서.
+> 이 이름은 카메라덴 관련 우리 기록에 나와, 「에너지 거래, 리히텐베르크」라는 부기가 붙어서.
 
 **HANNA:** Den kenne ich ja aus Berichten.
 > 이름은 보고서에서 알고 있지.

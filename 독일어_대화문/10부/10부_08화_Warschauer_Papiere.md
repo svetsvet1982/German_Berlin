@@ -33,14 +33,14 @@
 **FALK:** Er dauert doch doppelt so lange.
 > 두 배나 오래 걸리잖습니까.
 
-**HANNA:** Ach so. Ein Flug auf meinen Namen wäre sofort in den Buchungssystemen aufgetaucht.
-> 아, 그거요. 제 이름으로 비행기를 타면 곧바로 예약 시스템에 뜹니다.
+**HANNA:** Eben deshalb. Ein Flug auf meinen Namen wäre sofort in den Buchungssystemen aufgetaucht.
+> 그래서예요. 제 이름으로 비행기를 타면 곧바로 예약 시스템에 뜹니다.
 
 **FALK:** Und weiter?
 > 그래서요?
 
-**HANNA:** Ich habe letzte Woche bemerkt, dass mein Hotel und meine Wege weitergegeben werden.
-> 지난주에 제 호텔과 이동 경로가 새고 있다는 걸 알아챘어요.
+**HANNA:** Ich habe in Vilnius bemerkt, dass mein Hotel und meine Wege weitergegeben werden.
+> 빌뉴스에서 제 호텔과 이동 경로가 새고 있다는 걸 알아챘어요.
 
 **FALK:** Das nehme ich zur Kenntnis. Nach jemandem ohne Geheimnisse klingt es aber nicht.
 > 알겠습니다. 다만 숨길 게 없는 사람의 말로는 들리지 않는군요.
@@ -48,13 +48,13 @@
 **HANNA:** Eher nach jemandem mit Belegen. Aber heute überzeugt Sie das wohl nicht.
 > 오히려 근거가 있는 사람의 말이죠. 하지만 오늘은 설득되지 않으시는 것 같군요.
 
-**FALK:** Also, mir liegt keine Genehmigung vor.
-> 그런데 제게는 승인이 없습니다.
+**FALK:** Mir liegt keine Genehmigung vor.
+> 제게는 승인이 접수되어 있지 않습니다.
 
 **HANNA:** Mich hat das Warschauer Institut für Sicherheitsfragen doch eingeladen. Die Einladung schicke ich gleich.
 > 바르샤바 안보연구소에서 저를 초청했습니다. 초청장은 곧 보내 드리겠습니다.
 
-**FALK:** Eine Einladung ersetzt doch keine Reisegenehmigung. Ihr Auftrag ist Riga, nicht ermitteln im Baltikum.
+**FALK:** Eine Einladung ersetzt doch keine Reisegenehmigung. Ihr Auftrag ist Riga, nicht Ermittlungen im Baltikum.
 > 초청장은 출장 승인을 대체하지 못합니다. 당신의 임무는 리가이지 발트 지역 수사가 아닙니다.
 
 **HANNA:** Dann haben Sie meinen Vilnius-Bericht schon gelesen.
@@ -69,7 +69,7 @@
 **FALK:** Welches Dokument denn? Und von wem?
 > 어떤 문서입니까? 그리고 누구한테서요?
 
-**HANNA:** Ein Planungspapier, anonym eingegangen. Die Kollegin dort hat mich eben selbst um die Prüfung gebeten.
+**HANNA:** Ein Planungspapier, anonym eingegangen. Die Kollegin dort hat mich selbst um die Prüfung gebeten.
 > 익명으로 도착한 계획서입니다. 그곳 동료가 직접 검토를 부탁했습니다.
 
 **FALK:** Außerdem erinnere ich Sie an die letzte Aktennotiz von Herrn Weiß. Sie betrifft Sie persönlich.
@@ -78,8 +78,8 @@
 **HANNA:** Moment mal. Sie kennen den Inhalt, und ich als Betroffene nicht?
 > 잠깐만요. 박사님은 내용을 아시고 당사자인 저는 모른다고요?
 
-**FALK:** Sobald das Verfahren es erlaubt, ja.
-> 절차가 허용하면 드리죠, 물론.
+**FALK:** Sobald das Verfahren es erlaubt, erfahren Sie ihn.
+> 절차가 허용하면 알려 드리죠.
 
 **HANNA:** Also beantrage ich förmlich Akteneinsicht.
 > 그럼 정식으로 기록 열람을 신청합니다.
@@ -173,7 +173,7 @@
 **HANNA:** Und wo liegt die Originaldatei eigentlich?
 > 그런데 원본 파일은 어디 있죠?
 
-**ZIELINSKA:** Auf einem abgeschotteten Rechner im Keller. Nur der Institutsleiter und ich haben eben Zugang.
+**ZIELINSKA:** Auf einem abgeschotteten Rechner im Keller. Nur der Institutsleiter und ich haben Zugang.
 > 지하의 격리된 컴퓨터에요. 소장님과 저만 접근할 수 있어요.
 
 **HANNA:** Haben Sie vorher die Metadaten gesichert?
@@ -193,8 +193,8 @@
 **ZIELINSKA:** Also, hier, Seite vierzehn: «Die Feindgruppierung ist durch gleichzeitige Schläge der Truppenteile zu zerschlagen.»
 > 여기, 14쪽: «적 집단은 부대의 동시 타격으로 분쇄해야 한다.»
 
-**HANNA:** Klingt wie ein uraltes Lehrbuch, ehrlich.
-> 솔직히 아주 오래된 교과서 같네요.
+**HANNA:** Klingt wie ein uraltes Lehrbuch.
+> 아주 오래된 교과서 같네요.
 
 **ZIELINSKA:** Genau das ist meine Beobachtung. Das Vokabular passt nicht zur Zeit.
 > 바로 그게 제 관찰이에요. 어휘가 시대와 맞지 않습니다.
@@ -202,7 +202,7 @@
 **HANNA:** Wie meinen Sie das?
 > 무슨 뜻이죠?
 
-**ZIELINSKA:** Ein heutiger NATO-Planer schreibt eben «Kräfte» oder «Verbände». «Feindgruppierung» sagt seit vierzig Jahren niemand mehr.
+**ZIELINSKA:** Ein heutiger NATO-Planer schreibt «Kräfte» oder «Verbände». «Feindgruppierung» sagt seit vierzig Jahren niemand mehr.
 > 요즘 NATO 기획관은 «병력»이나 «부대»라고 써요. «Feindgruppierung»은 40년 동안 아무도 안 썼죠.
 
 **HANNA:** Welche Armee meinen Sie denn?
@@ -268,7 +268,7 @@
 **HANNA:** Bei der Bundeswehr heißt es «Verschlusssache». Der Verfasser kannte den Betrieb also selbst.
 > 연방군에서는 «Verschlusssache»라고 하죠. 작성자는 그 조직을 직접 알았다는 뜻이네요.
 
-**ZIELINSKA:** Oder jemand gab ihm halt Beispiele. In beiden Fällen hat jemand Zugang zu Archivmaterial.
+**ZIELINSKA:** Oder jemand gab ihm Beispiele. In beiden Fällen hat jemand Zugang zu Archivmaterial.
 > 아니면 누가 예시를 줬거나요. 어느 쪽이든 기록 자료에 접근 가능한 사람이에요.
 
 **HANNA:** Dann geben Sie diese Seiten bitte nicht herum. Ich lasse die Nummernkreise in Berlin vergleichen.
@@ -392,7 +392,7 @@
 **HANNA:** Alles klar. Muss ich auch einen Wert angeben?
 > 알겠어요. 가액도 적어야 하나요?
 
-**POSTBEAMTIN:** Bei Dingen ohne Handelswert genügt eben «ohne Handelswert». Kreuzen Sie das Kästchen unten links an.
+**POSTBEAMTIN:** Bei Dingen ohne Handelswert genügt «ohne Handelswert». Kreuzen Sie das Kästchen unten links an.
 > 상품이 아니면 «상업적 가치 없음»이면 돼요. 왼쪽 아래 칸에 표시하세요.
 
 **HANNA:** Gut, fertig. Was kostet das alles?
@@ -419,7 +419,7 @@
 **POSTBEAMTIN:** Bitte schön. Für Freunde, ja?
 > 여기요. 친구분들께, 맞죠?
 
-**HANNA:** Eine geht an meine Mutter. Sie sammelt echt Karten aus allen Städten, die ich besuche.
+**HANNA:** Eine geht an meine Mutter. Sie sammelt Karten aus allen Städten, die ich besuche.
 > 한 장은 어머니께요. 제가 간 도시의 엽서를 모으세요.
 
 **POSTBEAMTIN:** Was für eine schöne Tradition. Ihrer Mutter viel Freude und Ihnen eine gute Heimreise.
@@ -431,7 +431,7 @@
 > 한나, 나는 5분밖에 없어. 개인 회선으로 전화했네. 무슨 일이야?
 
 **HANNA:** Beides, Paul: etwas gefunden und etwas gebraucht. Ich schicke dir gleich Seiten eines Papiers namens «Weichsel».
-> 둘 다야, 파울. 찾은 것도 필요한 것도 있어. 곧 «Weichsel»이라는 문서의 쪽들을 보낼게.
+> 둘 다야, 폴. 찾은 것도 필요한 것도 있어. 곧 «Weichsel»이라는 문서의 쪽들을 보낼게.
 
 **PAUL:** Und?
 > 그래서?
@@ -464,7 +464,7 @@
 > 그럼 너한테 해 될 건 부탁 안 할게. 공식적으로 넘겨도 되는 것만 줘.
 
 **PAUL:** Danke. Und wenn du den Prüfbericht aus Berlin bekommst, schick ihn nicht an deine dienstliche Adresse.
-> 고마워. 그리고 베를린 검사 보고서는 업무용 주소로 받지 마.
+> 고마워. 그리고 베를린 검증 보고서는 업무용 주소로 받지 마.
 
 **HANNA:** Warum nicht?
 > 왜?
@@ -541,7 +541,7 @@
 > 그럼 같은 목표네요. 있잖아요, 말을 놓고 싶어요. 우린 같은 배를 탔으니까요.
 
 **ZIELINSKA:** Sehr gern. Ich bin Marta. Eigentlich müssten wir Brüderschaft trinken, aber das verschieben wir.
-> 좋아요. 나는 마르타야. 원래는 브뤼더샤프트를 마셔야 하지만 그건 미루자.
+> 좋아. 나는 마르타야. 원래는 브뤼더샤프트를 마셔야 하지만 그건 미루자.
 
 **HANNA:** Hanna. Und wenn wir das überstehen, trinken wir eins. Hast du das Papier schon mit Originalen aus dem Bundesarchiv verglichen?
 > 한나야. 이걸 무사히 넘기면 한잔 하자. 이 문서를 연방 기록물 보관소 원본과 비교해 봤어?
@@ -564,8 +564,8 @@
 **HANNA:** Und was hast du gesagt?
 > 넌 뭐라고 했어?
 
-**ZIELINSKA:** Wir geben eben keine Auskünfte.
-> 우린 원래 정보를 안 준다고 했지.
+**ZIELINSKA:** Wir geben keine Auskünfte.
+> 우린 정보를 안 준다고 했지.
 
 **HANNA:** Genau. Aber sie wissen es ohnehin und machen daraus ihre nächste Geschichte.
 > 잘했어. 하지만 어차피 알고 있고 그걸 다음 이야기에 쓸 거야.
@@ -580,7 +580,7 @@
 > 그럼 감시가 어떤 건지 알겠네. 그래서 이게 너한테 단순한 업무가 아닌 거지.
 
 **HANNA:** Vielleicht. Aber meine Geschichte soll die Arbeit nicht trüben. Wir bleiben sauber, wenn wir den Fälschern ihre Fehler nachweisen.
-> 아마도. 하지만 내 이야기가 일을 흐리면 안 돼. 위조범의 실수를 입증할 때 깨끗하게 하자.
+> 아마도. 하지만 내 이야기가 일을 흐리면 안 돼. 우린 위조범의 실수를 입증하는 한 깨끗해.
 
 **ZIELINSKA:** Das ist die richtige Haltung. Sauberkeit ist unsere einzige Waffe, wenn die andere Seite lügt.
 > 옳은 태도야. 상대편이 거짓말할 때 우리의 유일한 무기는 청결함이니까.
@@ -605,7 +605,7 @@
 **HANNA:** Danke. Bevor Sie gehen: Wie alt war der Mann eigentlich, und hatte er einen Akzent?
 > 고마워요. 가시기 전에, 그 남자 나이는요? 억양은 있었나요?
 
-**REZEPTIONIST:** Mitte sechzig, ein wenig gebeugt. Sein Deutsch war echt sauber, fast wie ein Nachrichtensprecher.
+**REZEPTIONIST:** Mitte sechzig, ein wenig gebeugt. Sein Deutsch war sehr sauber, fast wie ein Nachrichtensprecher.
 > 60대 중반에 약간 구부정했어요. 독일어가 아주 깔끔해서 뉴스 앵커 같았죠.
 
 **HANNA:** Könnten Sie sich das merken, falls die Polizei fragt?
@@ -626,7 +626,7 @@
 **ZIELINSKA:** Und?
 > 그리고?
 
-**HANNA:** Einige Buchstaben sind halt unterstrichen.
+**HANNA:** Einige Buchstaben sind unterstrichen.
 > 글자 몇 개에 밑줄이 그어져 있어.
 
 **ZIELINSKA:** Das klingt nach einem Buchcode. Brauchst du einen Schlüssel?
@@ -651,7 +651,7 @@
 > 아니면 누가 네가 그렇게 믿기를 바라는 거겠지. 미끼는 간절히 바라는 모습일 때 가장 잘 먹혀.
 
 **HANNA:** Das sehe ich genauso. Deshalb rufe ich Paul an und prüfe die Reihenfolge.
-> 나도 같은 생각이야. 그래서 파울에게 전화해서 순서를 확인할게.
+> 나도 같은 생각이야. 그래서 폴에게 전화해서 순서를 확인할게.
 
 **PAUL:** Ich sitze in der U-Bahn, Hanna. Sag mir, was du hast, ich bestätige nur mit ja oder nein.
 > 나 지하철 안이야, 한나. 가진 걸 말해, 맞는지 아닌지만 확인할게.
@@ -724,7 +724,7 @@
 **ZIELINSKA:** Was steht drauf? Du musst nichts sagen, aber ich muss wissen, ob wir schnell weg müssen.
 > 뭐라고 적혀 있어? 말 안 해도 되지만 빨리 떠나야 하는지는 알아야 해.
 
-**HANNA:** Na ja, nur «Gleis 3, 18 Uhr». Kein Datum, keine Unterschrift, keine Erklärung.
+**HANNA:** Nur «Gleis 3, 18 Uhr». Kein Datum, keine Unterschrift, keine Erklärung.
 > «3번 승강장, 18시»뿐이야. 날짜도 서명도 설명도 없어.
 
 **ZIELINSKA:** Das ist ja erstaunlich knapp.
@@ -743,7 +743,7 @@
 > 넌 어쩜 그렇게 침착해?
 
 **HANNA:** Ich bin nicht ruhig, ich klinge nur so. Das hat mir jemand beigebracht, den ich vermisse und dem ich nicht traue.
-> 침착한 게 아니라 그렇게 들리는 거야. 그리우면서도 믿지 못하는 사람에게 배웠어.
+> 침착한 게 아니라 그렇게 들리는 거야. 그리워하면서도 믿지 못하는 사람에게 배웠어.
 
 **ZIELINSKA:** Mehr will ich nicht fragen. Aber zeig den Zettel niemandem im Dienst, bevor du den Ort kennst.
 > 더 묻지 않을게. 하지만 장소를 알기 전엔 직장 사람 누구에게도 쪽지를 보이지 마.
@@ -767,7 +767,7 @@
 | 4 | zur Sache kommen | 본론으로 들어가다 |
 | 5 | als Beweis dienen | 증거로 쓰이다 |
 | 6 | das Vokabular passt nicht zur Zeit | 어휘가 시대와 맞지 않는다 |
-| 7 | eine Vorlage verwenden | 서식을 사용하다 |
+| 7 | eine alte Vorlage für Fälschungen | 위조용 옛 서식 |
 | 8 | ein Einschreiben mit Rückschein | 배달증명 등기 |
 | 9 | die Zollinhaltserklärung | 세관 내용물 신고서 |
 | 10 | die Sendungsverfolgung | 배송 추적 |

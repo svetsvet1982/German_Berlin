@@ -14,9 +14,10 @@
 - **OSKAR** — Oskar Brandt, 연방 의회 의원 비서. 한나와 Sie, 정중하고 압박적이다.
 - **WENDT** — Dr. Tobias Wendt, BND 법무·인사 책임자. 관료적 Sie.
 - **AYDIN** — Samira Aydın, 탐사 기자. 처음부터 du를 제안한다.
-- **THIEL** — 코르도네 위장 재단의 변호인, 가처분 신청 대리인.
+- **THIEL** — 코르돈 위장 재단의 변호인, 가처분 신청 대리인.
 - **VORSITZENDE** — 베를린 지방법원 민사부 재판장.
 - **POSTBOTE** — 우편 배달원.
+
 ## Szene 1 — Hannas Wohnung · 베를린, 아침 7시 20분
 
 **POSTBOTE:** Guten Morgen, Einschreiben für Frau Becker. Sind Sie das persönlich?
@@ -44,10 +45,10 @@
 > 알겠어요, 고마워요. 좋은 하루 보내세요!
 
 **HANNA:** Judith, ich bin's. Ich habe gerade eine Zustellung vom Landgericht bekommen.
-> 주디트, 나야. 방금 지방법원에서 송달을 받았어.
+> 유디트, 나야. 방금 지방법원에서 송달을 받았어.
 
-**JUDITH:** Doch, genau darüber wollte ich dich anrufen. Was steht drin?
-> 그래, 마침 그 얘기로 전화하려던 참이야. 뭐라고 적혀 있어?
+**JUDITH:** Genau darüber wollte ich dich anrufen. Was steht drin?
+> 마침 그 얘기로 전화하려던 참이야. 뭐라고 적혀 있어?
 
 **HANNA:** Mein voller Name steht auf dem Umschlag. Wie kann das sein?
 > 봉투에 내 풀네임이 적혀 있어. 어떻게 이럴 수 있어?
@@ -59,7 +60,7 @@
 > 잠깐만, 첫 줄들을 읽어 줄게.
 
 **JUDITH:** Ja, bitte, lies mal vor.
-> 응, 어서 읽어 줘 봐.
+> 응, 읽어 봐.
 
 **HANNA:** «Wir laden Sie als Beteiligte zur mündlichen Verhandlung am heutigen Tag, 10 Uhr.» Heute?
 > «귀하를 당사자로서 오늘 오전 10시 구두 변론에 소환합니다.» 오늘?
@@ -85,8 +86,8 @@
 **JUDITH:** Also gleichzeitig, gestern Abend.
 > 그러니까 동시에, 어제 저녁이야.
 
-**HANNA:** Dann erfährt der Dienst es bald, falls er es nicht längst weiß.
-> 그럼 정보국도 곧 알게 되겠네, 이미 아는 게 아니라면.
+**HANNA:** Dann erfährt der Dienst es bald. Ich brauche die Antragsschrift vor der Verhandlung.
+> 그럼 정보국도 곧 알게 되겠네. 변론 전에 신청서를 봐야 해.
 
 **JUDITH:** Klar, besorge ich dir vorher.
 > 그럼, 변론 전에 구해 줄게.
@@ -106,8 +107,8 @@
 **HANNA:** Gut. Wann treffen wir uns?
 > 좋아. 언제 만날까?
 
-**JUDITH:** In einer Stunde vor dem Haupteingang?
-> 한 시간 뒤에 정문 앞에서?
+**JUDITH:** Um halb zehn vor dem Haupteingang?
+> 9시 반에 정문 앞에서?
 
 **HANNA:** In Ordnung. Ich nehme ein Taxi und sehe unterwegs die Akte durch.
 > 알았어. 택시 타고 가면서 서류를 다시 볼게.
@@ -174,8 +175,8 @@
 **TAXIFAHRER:** Klar, kommt sofort.
 > 그럼요, 바로 드릴게요.
 
-**HANNA:** Stimmt so, behalten Sie den Rest.
-> 잔돈은 됐어요, 가지세요.
+**HANNA:** Machen Sie bitte dreißig draus, der Rest ist für Sie.
+> 30유로로 해 주세요, 나머지는 가지세요.
 
 ## Szene 3 — Landgericht Berlin II, Saal 143 · Charlottenburg, 10 Uhr
 
@@ -260,7 +261,7 @@
 > 글쎄, 걱정했던 것보다는 낫네.
 
 **HANNA:** Meinst du wegen der dritten Reihe?
-> 세 번째 줄 일 말하는 거야?
+> 세 번째 줄 얘기야?
 
 **JUDITH:** Genau. Die Vorsitzende hat Thiels Manöver sofort abgewürgt. Die Identität hat sie aber offen gelassen.
 > 맞아. 재판장이 티일의 수를 바로 막았어. 다만 신원 문제는 열어 뒀지.
@@ -271,7 +272,7 @@
 **JUDITH:** Also hat ihm jemand ein Foto gegeben.
 > 그러니까 누가 사진을 줬다는 거지.
 
-**HANNA:** Oder aus einem unbekannten Lager, halt.
+**HANNA:** Oder es kommt aus einem unbekannten Lager.
 > 아니면 모르는 쪽에서 나왔을 수도 있어.
 
 **JUDITH:** Ab heute ändere ich deine Sicherheitsvorkehrungen. Gespräche nur noch bei mir im Büro.
@@ -319,8 +320,8 @@
 **OSKAR:** Niemand will, dass Sie Ihre Pension riskieren. Nur wegen eines Kreuzzugs.
 > 아무도 연금을 걸길 원치 않아요. 십자군 운동 때문에 말입니다.
 
-**HANNA:** Na ja, Herr Thiel benutzt dasselbe Vokabular. «Kreuzzug», «Regeln dehnen», «Pensionsrisiko».
-> 글쎄요, 티일 변호사도 같은 어휘를 쓰더군요. «십자군», «규정 늘리기», «연금 위험».
+**HANNA:** Interessant, Herr Thiel benutzt in seinem Schriftsatz dasselbe Vokabular. «Kreuzzug», «Regeln dehnen», «Pensionsrisiko».
+> 흥미롭네요, 티일 변호사도 준비서면에서 같은 어휘를 쓰더군요. «십자군», «규정 늘리기», «연금 위험».
 
 **HANNA:** Zufall, oder ein gemeinsames Dokument?
 > 우연인가요, 아니면 공동 문서?
@@ -354,8 +355,8 @@
 **AYDIN:** Bleiben wir doch beim Du. Frau Aydın klingt wie meine Vermieterin.
 > 우리 그냥 말 놓자. 아이든 씨라니 꼭 우리 집주인 같잖아.
 
-**HANNA:** Gern. Dann sag eben Hanna.
-> 좋아요. 그럼 그냥 한나라고 불러.
+**HANNA:** Gern. Dann sag einfach Hanna.
+> 좋아. 그럼 그냥 한나라고 불러.
 
 **AYDIN:** Möchtest du einen Kaffee? Der aus dem Automaten schmeckt nach Tapetenkleister.
 > 커피 마실래? 자판기 건 벽지 풀 맛이 나거든.
@@ -408,7 +409,7 @@
 > «베를린 저녁»에 다시 오신 걸 환영합니다. 오늘은 법치국가에 얼마나 많은 비밀이 필요한지 묻습니다.
 
 **MODERATORIN:** Bei mir sind Oskar Brandt und die Juristin Dr. Judith Maier. Herr Brandt, Ihre erste Einschätzung?
-> 오스카 브란트 씨와 법률가 주디트 마이어 박사님이 나왔습니다. 브란트 씨, 첫 견해는요?
+> 오스카 브란트 씨와 법률가 유디트 마이어 박사님이 나왔습니다. 브란트 씨, 첫 견해는요?
 
 **OSKAR:** Staatliche Geheimnisse sind kein Selbstzweck, aber ein Schutzraum für Menschen, die ihr Leben riskieren.
 > 국가 기밀은 자기 목적이 아니라 목숨을 거는 사람들의 보호 공간입니다.
@@ -440,8 +441,8 @@
 **JUDITH:** Wer den vorgesehenen Weg geht, bricht keinen Eid, sondern erfüllt ihn.
 > 정해진 길을 가는 사람은 맹세를 깨는 게 아니라 지키는 겁니다.
 
-**OSKAR:** Der Weg ist aber lang, Frau Dr. Maier. Und manchmal hat ein langer Weg einen Zweck.
-> 하지만 길이 깁니다, 마이어 박사님. 그리고 때로는 긴 길에도 목적이 있죠.
+**OSKAR:** Der Weg ist aber lang, Frau Dr. Maier. Und manchmal ist ein langer Weg ein Signal.
+> 하지만 길이 깁니다, 마이어 박사님. 그리고 때로는 긴 길 자체가 신호죠.
 
 **JUDITH:** Ein Signal, ja, aber an wen? Wenn die Genehmigung politisch verzögert wird, wirkt es, als wolle jemand die Aussage verhindern.
 > 신호라, 맞아요, 하지만 누구에게요? 허가를 정치적으로 늦추면 누군가 증언을 막으려는 것처럼 보입니다.
@@ -464,11 +465,11 @@
 **AYDIN:** Na, gehört? Nur Einschätzungen, sagt er.
 > 들었어? 자기는 의견만 낸대.
 
-**AYDIN:** Na, das schreibe ich wortwörtlich auf.
+**AYDIN:** Das schreibe ich wortwörtlich auf.
 > 그거 토씨 하나 안 빼고 적어 둘 거야.
 
 **HANNA:** Er sagte «Mitarbeiterinnen», also weiblich.
-> 그는 «직원들»을 여성형으로 말했어, 그러니까.
+> 그는 «여성 직원들»이라고 했어, 여성형으로.
 
 **HANNA:** Das war doch kein Zufall.
 > 그건 분명 우연이 아니었어.
@@ -481,14 +482,14 @@
 
 ## Szene 7 — Büro der Bundesanwaltschaft, Besprechungsraum · Berlin, nächster Morgen, 9 Uhr
 
-**JUDITH:** Guten Morgen, setz dich. Ich habe die Sendung gestern bis zum Ende gesehen.
-> 좋은 아침, 앉아. 어제 방송 끝까지 봤어.
+**JUDITH:** Guten Morgen, setz dich. Ich habe mir die Sendung heute früh noch einmal angesehen.
+> 좋은 아침, 앉아. 오늘 아침 방송을 다시 봤어.
 
 **JUDITH:** Oskars Ton war glatter als erwartet. Aber sein letzter Satz war eine Gelegenheit, ihn festzunageln.
 > 오스카의 말투가 예상보다 매끄러웠어. 그래도 마지막 말은 그를 꼼짝 못 하게 할 기회였지.
 
-**HANNA:** Danke dafür. Also, zu meinem Problem.
-> 그건 고마워. 그럼 내 문제로 넘어가자.
+**HANNA:** Gut. Also, zu meinem Problem.
+> 좋아. 그럼 내 문제로 넘어가자.
 
 **HANNA:** Heute Nachmittag ist ja die Anhörung bei Dr. Wendt. Ich habe noch keine Aussagegenehmigung.
 > 오늘 오후에 벤트 박사 청문이 있잖아. 난 아직 증언 허가를 못 받았어.
@@ -526,8 +527,8 @@
 **HANNA:** Die Verhandlung ist öffentlich. Und die Aufzeichnung ist keine Verschlusssache, oder?
 > 변론은 공개야. 그리고 녹음은 기밀이 아니지, 맞지?
 
-**JUDITH:** Die Aufzeichnung hast du als Privatperson mit Einwilligung gemacht. Aber ich würde sicherheitshalber die Verschlusssachenstelle fragen.
-> 녹음은 네가 개인 자격으로 동의를 받고 한 거야. 하지만 안전하게 기밀 담당 부서에 물어보겠어.
+**JUDITH:** Die Aufzeichnung ist mit Einwilligung entstanden. Aber die Reise war dienstlich, deshalb würde ich sicherheitshalber die Verschlusssachenstelle fragen.
+> 녹음은 동의를 받고 한 거야. 하지만 출장은 업무였으니 안전하게 기밀 담당 부서에 물어보겠어.
 
 **HANNA:** Das kostet halt Zeit.
 > 시간이 걸리겠네.
@@ -588,7 +589,7 @@
 **WENDT:** Sie haben das Recht zu schweigen und dürfen einen Beistand hinzuziehen. Wünschen Sie das?
 > 진술하지 않을 권리와 조력자를 둘 권리가 있습니다. 원하십니까?
 
-**HANNA:** Danke, Herr Dr. Wendt. Ich äußere mich eben nur, soweit meine Verschwiegenheitspflicht es zulässt.
+**HANNA:** Danke, Herr Dr. Wendt. Ich äußere mich nur, soweit meine Verschwiegenheitspflicht es zulässt.
 > 감사합니다, 벤트 박사님. 비밀 유지 의무가 허락하는 범위에서만 진술하겠습니다.
 
 **HANNA:** Einen Beistand brauche ich nicht. Ich bringe ein Aussageprofil mit.
@@ -710,8 +711,8 @@
 **AYDIN:** Ich sage nicht, dass du leaken sollst. Es gibt Menschen, die es vielleicht tun, wenn sie sicher sind.
 > 네가 유출하라는 게 아니야. 안전하다면 그럴 사람들이 있다는 거지.
 
-**AYDIN:** Das gilt eben auch für die Unterlagen aus Wien, nach denen wir beide suchen.
-> 우리 둘 다 찾는 빈의 자료도 마찬가지야.
+**AYDIN:** Das gilt auch für den letzten Teil der Liste, der in Wien liegen soll. Den suchen wir beide.
+> 빈에 있다는 명부의 마지막 부분도 마찬가지야. 우리 둘 다 그걸 찾고 있어.
 
 **HANNA:** Wien? Woher weißt du, dass das Wort eine Rolle spielt?
 > 빈? 그 단어가 중요하다는 걸 어떻게 알아?
@@ -722,17 +723,11 @@
 **AYDIN:** Und jedes Mal hat er dieselbe Kanzlei besucht. Mehr sage ich nicht.
 > 그리고 매번 같은 법률사무소를 찾아갔고. 더는 말 안 할게.
 
-**HANNA:** Ach, deshalb hat Aurich in Bern gesagt, er sei nur der «Verwalter» gewesen.
-> 아, 그래서 아우리히가 베른에서 자기는 «관리인»일 뿐이라고 했구나.
+**HANNA:** Ach so. Dazu darf ich nichts sagen. Aber jetzt ergibt manches Sinn.
+> 아, 그렇구나. 그건 말할 수 없어. 하지만 이제 몇 가지가 맞아떨어져.
 
-**HANNA:** Und nie der Kopf. Jetzt ergibt das doch Sinn.
-> 우두머리는 아니었다고. 이제 말이 되네.
-
-**AYDIN:** Er hat sich dir gegenüber so bezeichnet? Dann ist die Aufzeichnung wichtiger, als ich dachte.
-> 너한테 그렇게 말했다고? 그럼 그 녹음이 생각보다 더 중요하네.
-
-**AYDIN:** Ich will sie nicht, nur: Wenn Ausschüsse und Genehmigungen zu lange dauern, gibt es einen zweiten Weg.
-> 달라는 건 아니야, 다만 위원회와 허가가 너무 오래 걸리면 두 번째 길이 있다는 거지.
+**AYDIN:** Ich will nichts von dir, nur: Wenn Ausschüsse und Genehmigungen zu lange dauern, gibt es einen zweiten Weg.
+> 네게 바라는 건 없어, 다만 위원회와 허가가 너무 오래 걸리면 두 번째 길이 있다는 거지.
 
 **HANNA:** Ich verstehe, was du anbietest. Aber zuerst will ich den Rechtsweg ausschöpfen.
 > 네 제안은 이해해. 하지만 우선 법적 구제 절차를 모두 거치고 싶어.
@@ -747,10 +742,10 @@
 > 네가 인도에 계속 서 있지 않도록 받아 둘게.
 
 **HANNA:** Benutzen werde ich sie erst, wenn ich mit Judith gesprochen habe.
-> 쓰는 건 주디트와 얘기한 뒤에나 할 거야.
+> 쓰는 건 유디트와 얘기한 뒤에나 할 거야.
 
-**AYDIN:** Fair genug. Und noch etwas: Gut, dass du heute Morgen im Saal nicht aufgestanden bist.
-> 그 정도면 공정해. 그리고 하나 더, 오늘 아침 법정에서 일어나지 않아서 다행이야.
+**AYDIN:** Fair genug. Und noch etwas: Gut, dass du gestern Morgen im Saal nicht aufgestanden bist.
+> 그 정도면 공정해. 그리고 하나 더, 어제 아침 법정에서 일어나지 않아서 다행이야.
 
 **AYDIN:** Thiel hat das provoziert. Die Kamera vor dem Haupteingang war nicht zufällig da.
 > 티일이 도발한 거야. 정문 앞 카메라도 우연히 있던 게 아니야.
@@ -767,7 +762,7 @@
 | 1 | eine einstweilige Verfügung beantragen | 가처분을 신청하다 |
 | 2 | die Aussagegenehmigung erteilen | 증언 허가를 내주다 |
 | 3 | eine Teilgenehmigung beantragen | 부분 허가를 신청하다 |
-| 4 | die Verschwiegenheitspflicht verletzen | 비밀 유지 의무를 위반하다 |
+| 4 | Überzeugungen über die Verschwiegenheitspflicht stellen | 신념을 비밀 유지 의무보다 앞세우다 |
 | 5 | dem Wohl des Bundes Nachteile bereiten | 연방의 이익에 불이익을 주다 |
 | 6 | eine Sperrerklärung abgeben | 제출 거부 선언을 하다 |
 | 7 | eine eidesstattliche Versicherung vorlegen | 선서에 갈음하는 진술서를 제출하다 |

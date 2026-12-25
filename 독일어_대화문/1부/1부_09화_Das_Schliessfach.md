@@ -97,7 +97,7 @@
 > 거스름돈은 됐어요, 올림해서 낼게요.
 
 **HANNA:** Noch etwas, Judith: Heidi hat gestern Abend angerufen, und zwar nicht dienstlich.
-> 주디트, 하나 더 있어. 하이디가 어젯밤에 전화했는데, 업무용이 아니었어.
+> 유디트, 하나 더 있어. 하이디가 어젯밤에 전화했는데, 업무용이 아니었어.
 
 **JUDITH:** Wie bitte? Was wollte sie?
 > 뭐라는데?
@@ -690,7 +690,7 @@
 > 무서웠지만 인용구처럼 다뤘어. 외우는 게 아니라 제대로 옮기는 거지.
 
 **HANNA:** Bis bald, Judith.
-> 곧 봐, 주디트.
+> 곧 봐, 유디트.
 
 ## Szene 9 — Flughafen Zürich, Wartebereich · 오후 네 시 반, 탑승 전 전화
 
@@ -757,7 +757,7 @@
 ## Szene 10 — Gate A22 · 오후 다섯 시, 탑승 대기 중 전화
 
 **KONRAD:** Hanna, ich habe schon auf deinen Anruf gewartet. Judith hat mir die Kurzfassung geschickt.
-> 한나, 네 전화를 기다리고 있었어. 주디트가 요약본을 보냈어.
+> 한나, 네 전화를 기다리고 있었어. 유디트가 요약본을 보냈어.
 
 **KONRAD:** Aber ich möchte es eben von dir hören. Wie geht es dir?
 > 그래도 네게서 직접 듣고 싶어. 어때?

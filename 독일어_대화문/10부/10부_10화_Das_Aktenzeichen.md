@@ -12,7 +12,7 @@
 - **HANNA** — BND 요원. 하루 일정으로 베를린에 돌아와 Kessler의 파일을 쫓는다.
 - **INES** — 슈타지 문서 보관소 아키비스트. 규정에 엄격하지만 정의감이 강한 한나의 조력자.
 - **PAUL** — 연방헌법보호청(BfV) 방첩 담당. 거리를 두면서도 한나를 돕는다.
-- **SEIDEL** — 알테 카메라덴의 원로, 전 슈타지 장교. 한나에게 Sie를 쓴다.
+- **SEIDEL** — 카메라덴의 원로, 전 슈타지 장교. 한나에게 Sie를 쓴다.
 - **KASSIERERIN** — 보관소 구내식당 계산대 직원.
 
 
@@ -36,8 +36,8 @@
 **INES:** Seit Tagen kein Lebenszeichen von dir.
 > 며칠째 네 소식이 없어.
 
-**HANNA:** Ach, wirklich?
-> 어, 정말?
+**HANNA:** Wirklich?
+> 정말?
 
 **INES:** Ja, in der Behörde wird getuschelt.
 > 응, 관청에서 수군거려.
@@ -48,11 +48,11 @@
 **INES:** Klar. Wie viel Zeit hast du?
 > 그럼. 시간은 얼마나 있어?
 
-**HANNA:** Heute Nachmittag habe ich doch einen Termin bei der Innenrevision. Bis dahin sind es ungefähr sechs Stunden.
-> 오늘 오후에 내부감사실 약속이 있어. 그때까지 여섯 시간쯤 남았어.
+**HANNA:** Heute Abend habe ich doch einen Termin bei der Innenrevision. Bis dahin sind es ungefähr zehn Stunden.
+> 오늘 저녁에 내부감사실 약속이 있어. 그때까지 열 시간쯤 남았어.
 
-**INES:** Sechs Stunden sind im Archiv eine Ewigkeit oder gar nichts. Worum geht es denn?
-> 보관소에서 여섯 시간은 영원이거나 아무것도 아니야. 대체 무슨 일이야?
+**INES:** Zehn Stunden sind im Archiv eine Ewigkeit oder gar nichts. Worum geht es denn?
+> 보관소에서 열 시간은 영원이거나 아무것도 아니야. 대체 무슨 일이야?
 
 **HANNA:** Um einen gewissen Wolfram Kessler.
 > 볼프람 케슬러라는 사람 얘기야.
@@ -96,14 +96,14 @@
 **INES:** Gut, damit kann ich leben. Übrigens ist gestern etwas Merkwürdiges passiert.
 > 좋아, 그 정도면 감수할게. 그런데 어제 이상한 일이 있었어.
 
-**HANNA:** Das klingt nicht gut. Sag schon mal ein Stück.
+**HANNA:** Das klingt nicht gut. Sag mir wenigstens ein Stück.
 > 좋은 소리 같지 않네. 조금만 먼저 말해 줘.
 
 **INES:** Nur so viel: Jemand hat nach dir gefragt, höflich und mit tadellosen Papieren.
 > 이것만 말할게. 누가 널 찾았어. 정중했고 서류도 흠잡을 데 없었어.
 
-**HANNA:** Dann steige ich am Ostkreuz um und nehme die Straßenbahn. In vierzig Minuten bin ich da.
-> 그럼 오스트크로이츠에서 갈아타고 트램을 탈게. 사십 분 뒤에 도착해.
+**HANNA:** Das erzählst du mir besser gleich persönlich. Ich steige am Ostkreuz um und nehme die Straßenbahn. In vierzig Minuten bin ich da.
+> 그건 곧바로 직접 말해 줘. 오스트크로이츠에서 갈아타고 트램을 탈게. 사십 분 뒤에 도착해.
 
 ## Szene 2 — Archiv Lichtenberg, Eingangsbereich · D-6, 오전 8시 반 보관소 접수대
 
@@ -119,7 +119,7 @@
 **INES:** Schon ausgefüllt? Das ging schnell.
 > 벌써 작성했어? 빠르네.
 
-**HANNA:** Ja, im Zug.
+**HANNA:** Ja, in der S-Bahn.
 > 응, 전철에서.
 
 **INES:** Moment, lass mich lesen. Du beantragst Einsicht in Unterlagen eines Funktionsträgers, mit dienstlichem Interesse.
@@ -149,7 +149,7 @@
 **HANNA:** Und die Originale?
 > 원본은?
 
-**INES:** Die gibt es eben nur mit eigenem Grund. Bei uns heißt der Grund Erhaltungszustand.
+**INES:** Die gibt es nur mit eigenem Grund. Bei uns heißt der Grund Erhaltungszustand.
 > 별도 사유가 있어야 나가. 우리 쪽에서 그 사유는 보존 상태야.
 
 **HANNA:** Ach so. Und was war gestern los?
@@ -161,8 +161,8 @@
 **HANNA:** Und was wollte er?
 > 뭘 원했는데?
 
-**INES:** Ein älterer Herr hat sich als Forscher ausgegeben. Er fragte also nach einer Kontaktperson vom BND, die in letzter Zeit häufiger hier war.
-> 나이 지긋한 신사가 연구자라며 요즘 자주 오는 BND 쪽 연락 상대를 물었어.
+**INES:** Er fragte nach einer Kontaktperson vom BND, die in letzter Zeit häufiger hier war.
+> 요즘 자주 오는 BND 쪽 연락 상대를 물었어.
 
 **HANNA:** Hat er meinen Namen genannt?
 > 내 이름을 댔어?
@@ -300,7 +300,7 @@
 **INES:** Echt gar nichts?
 > 정말 아무것도?
 
-**HANNA:** Nur Kaffee und halt ein trockenes Brötchen.
+**HANNA:** Nur Kaffee und ein trockenes Brötchen.
 > 커피랑 마른 빵 하나뿐이야.
 
 **KASSIERERIN:** Guten Tag, was darf es sein?
@@ -342,7 +342,7 @@
 **HANNA:** Hast du mir etwas verschwiegen?
 > 뭔가 내게 숨겼어?
 
-**INES:** Verschwiegen nicht. Ich überlege halt, ob ich es überhaupt sagen soll.
+**INES:** Verschwiegen nicht. Ich überlege, ob ich es überhaupt sagen soll.
 > 숨긴 건 아니야. 그냥 말해야 할지 고민 중이야.
 
 **HANNA:** Was denn?
@@ -354,8 +354,8 @@
 **HANNA:** Na dann erzähl, Ines. Ich bin es gewohnt, dass sich Leute Sorgen machen.
 > 그럼 말해 봐, 이네스. 사람들이 걱정하는 데는 익숙해.
 
-**INES:** Er sagte: „Richten Sie Frau Becker aus, dass jemand ihr Gespräch mit mir sucht.“
-> 그는 이렇게 말했어. "베커 씨에게 누군가 저와의 대화를 원한다고 전해 주십시오."
+**INES:** Er sagte: „Richten Sie Frau Becker aus, dass jemand das Gespräch mit ihr sucht.“
+> 그는 이렇게 말했어. "베커 씨에게 누군가 그분과의 대화를 원한다고 전해 주십시오."
 
 **HANNA:** Eine Drohung?
 > 위협이야?
@@ -407,8 +407,8 @@
 **HANNA:** In der Fälschung stehen alle Buchstaben exakt auf einer Linie.
 > 위조본에서는 모든 글자가 정확히 한 줄 위에 서 있어.
 
-**HANNA:** Beschädigte Typen wiederholen sich eben gleich.
-> 손상된 활자도 그냥 똑같이 반복돼.
+**HANNA:** Beschädigte Typen wiederholen sich gleich.
+> 손상된 활자도 똑같이 반복돼.
 
 **INES:** Genau. Das ist eine nachgebaute Schriftart. Jemand hat die Type digitalisiert, aber keine Zufallsabweichungen eingebaut.
 > 맞아, 재현한 서체야. 누군가 활자를 디지털화했는데 무작위 편차는 안 넣은 거지.
@@ -449,7 +449,7 @@
 **INES:** Noch auffälliger ist das Beschlussfeld: „Bestätigt“, „Verteiler“, „Ausfertigung 2 von 3“, dazu eine Paraphe mit Rotstift.
 > 더 눈에 띄는 건 결재 칸이야. "확인", "배포처", "3부 중 제2부", 그리고 붉은 연필 약식 서명.
 
-**INES:** So hat man das eben nur in einem bestimmten Kreis gehandhabt.
+**INES:** So hat man das nur in einem bestimmten Kreis gehandhabt.
 > 특정 범위 안에서만 이렇게 처리했어.
 
 **HANNA:** Ein reiner Kopierer hätte das weggelassen. Das war jemand, der die Dienstvorschrift kannte.
@@ -491,7 +491,7 @@
 > 여직원은 "지하에 있다"고만 했어.
 
 **HANNA:** Paul, was machst du hier? Wir wollten doch Abstand halten.
-> 파울, 여기서 뭐 해? 우린 거리를 두기로 했잖아.
+> 폴, 여기서 뭐 해? 우린 거리를 두기로 했잖아.
 
 **PAUL:** Hab ich auch vor. Aber ich bin nicht zum Spaß hier.
 > 그럴 생각이야. 하지만 재미로 온 건 아니야.
@@ -536,7 +536,7 @@
 > 서한은 옛 국가안전부 주변에만 있던 규정대로 만들어졌어.
 
 **PAUL:** Das passt zu den Alten Kameraden. Kommen die Fälschungen von dort, oder wird nur ihr Stil benutzt?
-> 알테 카메라덴에 대해 아는 것과 맞네. 위조가 거기서 나왔다는 거야, 아니면 문체만 빌린 거야?
+> 카메라덴에 대해 아는 것과 맞네. 위조가 거기서 나왔다는 거야, 아니면 문체만 빌린 거야?
 
 **HANNA:** Das ist die Frage. Ein Stil lässt sich lernen, ein Dienstgeheimnis nicht.
 > 그게 문제야. 문체는 배울 수 있어도 근무상 비밀은 못 배워.
@@ -550,7 +550,7 @@
 **HANNA:** Wolfram Kessler. Der Verbindungsoffizier.
 > 볼프람 케슬러. 그 연락장교야.
 
-**HANNA:** Ich will ihn halt finden, bevor es jemand anderes tut. Ich habe wenig Zeit.
+**HANNA:** Ich will ihn finden, bevor es jemand anderes tut. Ich habe wenig Zeit.
 > 다른 누군가보다 먼저 찾고 싶어. 시간이 거의 없어.
 
 **PAUL:** Ich schaue, was ich finde, ohne dass es in einem Eingangsbuch steht. Aber pass auf: Jemand scheint dich zu beobachten.
@@ -629,7 +629,7 @@
 **INES:** Deinen Familienbestand kenne ich doch, den hast du im Frühjahr selbst gesehen.
 > 네 가족 문서군은 알아, 봄에 네가 직접 봤잖아.
 
-**INES:** Aber es gibt halt einen Nachtrag. Den hat man vor drei Wochen aus einem anderen Magazin umgelagert.
+**INES:** Aber es gibt einen Nachtrag. Den hat man vor drei Wochen aus einem anderen Magazin umgelagert.
 > 근데 추가분이 있어. 삼 주 전에 다른 서고에서 옮겨 왔어.
 
 **HANNA:** Das sagst du mir erst jetzt?
@@ -680,7 +680,7 @@
 **HANNA:** Wenn ich zurückkomme, will ich genau diese Mappe wiederfinden.
 > 돌아왔을 때 정확히 이 폴더를 다시 보고 싶어.
 
-**INES:** Ich versiegele ihn mit einem Vermerk und trage es ins Protokoll ein. Jetzt darf ich ja.
+**INES:** Ich versiegele ihn mit einem Vermerk und trage das ins Protokoll ein. Jetzt darf ich ja.
 > 메모를 붙여 봉인하고 기록부에도 올릴게. 이제 해도 되니까.
 
 **INES:** Dann ändert hier niemand etwas daran.
@@ -689,7 +689,7 @@
 ## Szene 9 — Vor dem Archiv, Straße · D-6, 저녁 거리에서 언론 보도를 확인한다
 
 **HANNA:** Paul, ich sitze draußen im Café an der Ecke und trinke einen Tee. Ich wollte nur sagen, dass ich erreichbar bin.
-> 파울, 모퉁이 카페 밖에서 차 마시는 중이야. 연락 가능하다는 것만 말하고 싶었어.
+> 폴, 모퉁이 카페 밖에서 차 마시는 중이야. 연락 가능하다는 것만 말하고 싶었어.
 
 **PAUL:** Gut, dass du dich meldest. Hast du die Nachrichten gelesen?
 > 연락해 줘서 다행이야. 뉴스 읽었어?
@@ -753,8 +753,8 @@
 **INES:** Und hier ist das Gutachten, abgestempelt und unterschrieben, sechs Seiten mit Anlagen.
 > 그리고 이게 감정서야, 도장 찍고 서명했고 부록 포함 여섯 장이야.
 
-**HANNA:** Danke, Ines. Ohne dich hätte ich heute Nachmittag nur Vermutungen gehabt. Was kostet mich das beim Archiv?
-> 고마워, 이네스. 네가 없었다면 오늘 오후엔 추측뿐이었을 거야. 보관소엔 이게 어떤 부담이 돼?
+**HANNA:** Danke, Ines. Ohne dich hätte ich heute nur Vermutungen gehabt. Was kostet mich das beim Archiv?
+> 고마워, 이네스. 네가 없었다면 오늘은 추측뿐이었을 거야. 보관소엔 이게 어떤 부담이 돼?
 
 **INES:** Nichts, solange du auf den Dienstweg achtest.
 > 정식 경로만 지키면 아무것도 아니야.
@@ -777,10 +777,10 @@
 **INES:** Du tust es ja doch, denn du bist neugierig, und er weiß es.
 > 어차피 할 거잖아, 넌 호기심이 많고 그도 그걸 아니까.
 
-**INES:** Nimm halt einen Zeugen mit, wenn du dich mit ihm triffst.
+**INES:** Nimm aber einen Zeugen mit, wenn du dich mit ihm triffst.
 > 다만 그를 만날 땐 증인을 한 명 데려가.
 
-**HANNA:** Guter Rat, den befolge ich doch möglichst. Jetzt muss ich los. Mein Termin wartet, und mein Flug zurück geht heute Nacht.
+**HANNA:** Guter Rat. Den befolge ich möglichst. Jetzt muss ich los. Mein Termin wartet, und mein Flug zurück geht heute Nacht.
 > 좋은 조언이야, 가능하면 따를게. 이제 가야 해. 면담이 기다리고 있고 돌아가는 비행기는 오늘 밤이야.
 
 **INES:** Pass auf dich auf, Hanna. Und iss etwas Richtiges, bevor du in die Höhle der Löwin gehst.

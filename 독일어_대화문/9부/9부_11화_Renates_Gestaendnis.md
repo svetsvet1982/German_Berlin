@@ -1,7 +1,7 @@
 # 9부 11화 — Renates Geständnis (레나테의 고백)
 
 - 시즌: 9부 «Glashaus» · 11/15화
-- 무대: 베를린 판코프, 렌테의 아파트 (현관·부엌·거실)
+- 무대: 베를린 판코프, 레나테의 아파트 (현관·부엌·거실)
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 비강압 면담 기법(인지 면담, Cognitive Interview) — 자유 회상, 맥락 복원, 순서·관점 바꾸기, 끼어들지 않기
 - 일상 대화 장면: Szene 1 (부엌에서 차 끓이기), Szene 5 (장례식 사진 정리)
@@ -67,7 +67,7 @@
 > 그냥 들어 주렴, 내가 말하지 않았던 걸 곧바로 캐묻지 말고.
 
 **HANNA:** Versprochen. Ich unterbreche dich nicht.
-> 약속했잖아요. 말씀 안 끊을게요.
+> 약속할게요. 말씀 안 끊을게요.
 
 **HANNA:** Heute bin ich eben nicht beim Dienst, sondern bei dir zu Hause.
 > 오늘은 근무 중이 아니라 엄마 집에 있는 거예요.
@@ -283,8 +283,8 @@
 **HANNA:** Und dann?
 > 그다음엔요?
 
-**RENATE:** Tja, zwei Monate später verlor er seine Stelle am Gymnasium.
-> 글쎄, 두 달 뒤에 그는 김나지움 일자리를 잃었어.
+**RENATE:** Tja, zwei Monate später verlor er seine Stelle.
+> 글쎄, 두 달 뒤에 그는 일자리를 잃었어.
 
 **HANNA:** Hat er dich beschuldigt?
 > 그분이 엄마를 탓했어요?
@@ -325,7 +325,7 @@
 > 비겁하지, 알아. 하지만 확인하지 않는 동안은 그가 날 용서해 줄지도 모른다고 희망할 수 있거든.
 
 **HANNA:** Paul sucht die beiden gerade.
-> 파울이 지금 두 분을 찾고 있어요.
+> 폴이 지금 두 분을 찾고 있어요.
 
 **HANNA:** Wenn du willst, schreibst du später mal einen Brief. Ich sorge dafür, dass er ankommt.
 > 원하시면 나중에 편지를 한 번 쓰세요. 제가 전달되게 할게요.
@@ -636,8 +636,8 @@
 **HANNA:** Auch nicht, wenn jemand freundlich fragt.
 > 누가 친절하게 물어도요.
 
-**RENATE:** Das verspreche ich dir. Ich habe dreißig Jahre geschwiegen. Da schaffe ich noch ein paar Tage.
-> 약속하마. 30년을 침묵했는데 며칠 더 못 하겠니.
+**RENATE:** Das verspreche ich dir. Ich habe jahrzehntelang geschwiegen. Da schaffe ich noch ein paar Tage.
+> 약속하마. 수십 년을 침묵했는데 며칠 더 못 하겠니.
 
 ## Szene 8 — Küche und Wohnzimmer · Zum Schluss · 마무리, 동틀 무렵
 
@@ -651,7 +651,7 @@
 > 실제로 그랬어. 나는 위르겐을 택했고 죄 없는 두 사람을 희생시켰지.
 
 **HANNA:** Nein. Aber es war eigentlich nicht nur dein Entschluss.
-> 네, 아니에요. 그래도 사실 엄마의 결정만은 아니었어요.
+> 아니에요. 그래도 사실 엄마의 결정만은 아니었어요.
 
 **HANNA:** Ein System hat Menschen so unter Druck gesetzt, dass es nur noch schlechte Wege gab.
 > 체제가 사람들을 너무 압박해서 나쁜 길밖에 남지 않았어요.
@@ -747,7 +747,7 @@
 > 보렴, 벌써 이렇게 밝아. 잘 수 있는 시간이 몇 시간밖에 안 남았구나.
 
 **HANNA:** Ich schreibe Paul kurz, dass hier alles ruhig ist. Danach schlafen wir mal ein paar Stunden. Ist das okay?
-> 파울에게 여기가 조용하다고 잠깐 메시지 보낼게요. 그다음에 몇 시간 자요. 괜찮으세요?
+> 폴에게 여기가 조용하다고 잠깐 메시지 보낼게요. 그다음에 몇 시간 자요. 괜찮으세요?
 
 **RENATE:** Natürlich. Aber vorher musst du noch etwas sehen. Warte einen Moment.
 > 물론이지. 하지만 그 전에 봐야 할 게 있어. 잠깐만 기다려.
@@ -822,4 +822,4 @@
 | 16 | ein Gästebuch aufschlagen | 방명록을 펼치다 |
 
 ## 화 끝 한 줄 (Cliffhanger)
-렌테는 서랍장 맨 아래 칸에서 장례식 방명록을 꺼내 한나 앞에 조용히 내려놓는다.
+레나테는 서랍장 맨 아래 칸에서 장례식 방명록을 꺼내 한나 앞에 조용히 내려놓는다.

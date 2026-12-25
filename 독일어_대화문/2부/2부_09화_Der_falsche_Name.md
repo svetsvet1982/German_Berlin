@@ -370,7 +370,7 @@
 > 그 펀드에는 공개 석상에 절대 나서지 않는 수탁자가 있다고들 합니다.
 
 **HANNA:** Den Namen kennen bisher nur Judith, Yusuf und ich. Er liegt in einer gesperrten Akte. Wir nennen ihn erst, wenn Frau Maier ihn freigibt.
-> 그 이름은 지금까지 유디트, 유수프, 저만 알아요. 봉인된 기록에 있어요. 마이어 검사님이 공개를 승인하기 전에는 말하지 않을 겁니다.
+> 그 이름은 지금까지 유디트, 유수프, 저만 알아요. 봉인된 기록에 있어요. 마이어 씨이 공개를 승인하기 전에는 말하지 않을 겁니다.
 
 **SVEN:** Dann sage ich es nicht als Wissen, sondern als Rechnung. Der Fonds hat nur drei Zeichnungsberechtigte, und die Gebühren gehen immer an dieselbe Adresse.
 > 그럼 지식이 아니라 계산으로 말할게요. 펀드의 서명 권한자는 셋뿐이고, 수수료는 늘 같은 주소로 나가요.

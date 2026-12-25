@@ -449,13 +449,13 @@
 > 그런데 이 카드는 복사본이 아니에요.
 
 **HANNA:** Fest, vergilbt, in schöner Schrift: "Kameradschaftsabend der Alten Kameraden."
-> 단단하고 누렇게 바랜 종이에 아름다운 필체로 "옛 동지들의 전우회 저녁 모임"이라고 적혀 있어요.
+> 단단하고 누렇게 바랜 종이에 아름다운 필체로 "카메라덴의 전우회 저녁 모임"이라고 적혀 있어요.
 
 **FRIEDA:** Wie bitte? Sagen Sie das doch noch einmal.
 > 뭐라고요? 다시 한번 말씀해 주세요.
 
 **HANNA:** "Kameradschaftsabend der Alten Kameraden." Darunter: Freitag, neunzehn Uhr.
-> "옛 동지들의 전우회 저녁 모임." 그 아래에는 금요일 저녁 일곱 시요.
+> "카메라덴의 전우회 저녁 모임." 그 아래에는 금요일 저녁 일곱 시요.
 
 **HANNA:** Falk Sicherheitsdienste GmbH, Großenhainer Straße.
 > Falk Sicherheitsdienste GmbH, 그로센하이너 거리요.
@@ -668,7 +668,7 @@
 > 그중 십사 쪽에 4471/68 항목과 연필 십자 표시가 있어요.
 
 **HANNA:** Zweitens: eine Einladung zum Kameradschaftsabend der Alten Kameraden, am Freitag um neunzehn Uhr in den Räumen der Falk GmbH.
-> 둘째, 금요일 저녁 일곱 시 Falk 회사 건물에서 열리는 옛 동지들의 전우회 저녁 모임 초대장.
+> 둘째, 금요일 저녁 일곱 시 Falk 회사 건물에서 열리는 카메라덴의 전우회 저녁 모임 초대장.
 
 **HANNA:** Drittens: eine Liste von vier Schlüsselinhabern, 1990.
 > 셋째, 1990년의 열쇠 소지자 네 명 목록이에요.

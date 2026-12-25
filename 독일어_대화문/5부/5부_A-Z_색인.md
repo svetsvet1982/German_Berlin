@@ -73,7 +73,6 @@
 | einen Angriff eindämmen | 공격을 차단하다 | 13 |
 | einen Antrag an die Ausschüsse überweisen | 동의안을 위원회에 회부하다 | 9 |
 | einen Anwalt hinzuziehen | 변호사를 선임·동석시키다 | 15 |
-| einen Beleg im Original aufbewahren | 영수증을 원본으로 보관하다 | 9 |
 | einen Beschluss beantragen | 결정(영장)을 신청하다 | 5 |
 | einen Leseausweis beantragen | 도서관 이용증을 신청하다 | 9 |
 | einen neutralen Ort wählen | 중립 장소를 고르다 | 15 |
@@ -119,7 +118,7 @@
 | Deutsch | 한국어 | 화 |
 |---|---|---|
 | Gefahr im Verzug | 지체하면 위험한 긴급 상황 | 5,6 |
-| eine Gefährdungsbewertung vornehmen | 위험도 평가를 하다 | 8 |
+| eine Gefährdungsbewertung brauchen | 위험도 평가가 필요하다 | 8 |
 | Geht das? | 그게 되나요? | 7,8 |
 | gerichtsfest | 법정에서 쓸 수 있는 | 12 |
 | eine Gewohnheit haben | 습관이 있다 | 4 |
@@ -191,7 +190,7 @@
 | die Legende (Tarnidentität) | 위장 신분 설정 | 3 |
 | die Logdateien sichern | 로그 파일을 보전하다 | 13 |
 | eine Lücke im Lebenslauf | 이력서의 공백 | 3 |
-| die Lücke in der Beweiskette schließen | 증거 사슬의 공백을 메우다 | 9 |
+| die Lücke in der Kette schließen | 증거 사슬의 공백을 메우다 | 9 |
 
 ## M
 
@@ -204,7 +203,7 @@
 | die Mittelherkunft nachweisen | 자금 출처를 입증하다 | 1 |
 | Moment, wie funktioniert das genau? | 잠깐, 그게 정확히 어떻게 작동해? | 7 |
 | Moment, wie meinst du das? | 잠깐, 무슨 말이야? | 7 |
-| ein Muster erkennen | 패턴을 알아보다 | 11 |
+| ein Muster haben | 패턴을 갖고 있다 | 11 |
 
 ## O
 
@@ -214,6 +213,7 @@
 | offene Fragen stellen | 열린 질문을 하다 | 15 |
 | öffentlich zugängliche Daten | 공개적으로 접근 가능한 데이터 | 2 |
 | die optischen Aufheller | 광학 증백제 | 6 |
+| Originalunterlagen aufbewahren | 원본 서류를 보관하다 | 9 |
 
 ## P
 
@@ -279,7 +279,7 @@
 | Deutsch | 한국어 | 화 |
 |---|---|---|
 | die Übergabe der Unterlagen | 서류 인계 | 4 |
-| das Übergabeprotokoll gegenzeichnen | 인수 조서에 부서하다 | 6 |
+| das Übergabeprotokoll gegenzeichnen | 인수 조서에 맞서명하다 | 6 |
 | das Übergabeprotokoll unterschreiben | 인계 확인서에 서명하다 | 13 |
 | das Übergabeprotokoll unterzeichnen | 인계 확인서에 서명하다 | 14 |
 | das Übernahmeprotokoll | 인수 기록부 | 9 |
@@ -296,7 +296,7 @@
 | Deutsch | 한국어 | 화 |
 |---|---|---|
 | die Verbindungsdaten | 통신 연결 데이터 | 10 |
-| ein Verbotsverfahren einleiten | 금지 절차를 개시하다 | 9 |
+| das Verbotsverfahren | 금지 절차 | 9 |
 | die Verdachtsmeldung erstatten | 의심거래를 보고하다 | 1 |
 | sich verfahren | 길을 잘못 들다 | 4 |
 | die Verhältnismäßigkeit | 비례성(원칙) | 11 |

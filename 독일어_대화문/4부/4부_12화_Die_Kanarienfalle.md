@@ -128,7 +128,7 @@
 > 네. 그럼 이쪽 분은요?
 
 **HANNA:** Ich bin doch nicht nervös, Paul. Einen Espresso, bitte, und ein Glas Leitungswasser.
-> 나 신경 안 날카로워, Paul. 에스프레소 한 잔과 수돗물 한 잔 주세요.
+> 나 신경 안 날카로워, 폴. 에스프레소 한 잔과 수돗물 한 잔 주세요.
 
 **PAUL:** Du bestellst Espresso, wenn du schlecht geschlafen hast. Und Tee, wenn du mich anlügst.
 > 넌 잠을 못 잤을 때 에스프레소를 시키고, 나한테 거짓말할 땐 차를 시켜.
@@ -232,7 +232,7 @@
 > 좋아. 믿을 만하게 들려. 단체는 17번 상자지, 맞지?
 
 **YUSUF:** Genau. Und die Alten Kameraden bekommen Kiste 21.
-> 맞아. 그리고 옛 동지들은 21번 상자야.
+> 맞아. 그리고 카메라덴은 21번 상자야.
 
 **HANNA:** Und wie erreichen wir die denn?
 > 그럼 그쪽엔 어떻게 닿지?
@@ -413,7 +413,7 @@
 > 응, 경비 업체들은 이런 문의를 아직도 종이로 받는 걸 좋아해.
 
 **HANNA:** Gut. Und Paul, hast du deine Vertrauensperson erreicht?
-> 좋아. 그리고 Paul, 정보원에게는 닿았어?
+> 좋아. 그리고 폴, 정보원에게는 닿았어?
 
 **PAUL:** Eben telefoniert. Er fährt am Dienstag zu Kreller und erwähnt die Sache beiläufig.
 > 방금 통화했어. 화요일에 Kreller에게 가서 그 얘기를 꺼내겠대.
@@ -722,7 +722,7 @@
 > 나는 관찰자로 서명하고 우리 팀원들도 서명할게. 내 이름을 첫 자리에 써도 좋아, Hanna.
 
 **HANNA:** Alphabetisch steht Becker eben vor Hartmann, Paul.
-> 알파벳순으로는 Becker가 Hartmann보다 앞이야, Paul.
+> 알파벳순으로는 Becker가 Hartmann보다 앞이야, 폴.
 
 **HANNA:** Aber danke für das großzügige Angebot.
 > 그래도 후한 제안 고마워.

@@ -15,7 +15,7 @@
 - **YUSUF** — Yusuf Demir. BND 데이터 분석가. 한나의 친구. 음식 평점 농담.
 - **PETRAUSKAS** — Jonas Petrauskas. 리투아니아 팩트체커·기자. 전원 du, 구어체.
 - **KESSLER** — Oberst a.D. Wolfram Kessler. 78세, 전 슈타지 연락장교. 한나와 Sie, Seidel과 du. 간결하고 냉소적.
-- **SEIDEL** — Gerhard Seidel. 알테 카메라덴의 원로. 한나와 Sie, Kessler와 du.
+- **SEIDEL** — Gerhard Seidel. 카메라덴의 원로. 한나와 Sie, Kessler와 du.
 - **REZEPTION** — 호텔 접수 직원.
 - **AUFNAHME** — 병원 응급 접수 직원(독일어 가능).
 - **ARZT** — 병원 당직의.
@@ -50,7 +50,7 @@
 > 이메일 주소는요? 제 서류에 필요해서요.
 
 **REZEPTION:** Die gehört einer Agentur. Möchten Sie ein Zimmer zur Straße oder zum Innenhof?
-> 어느 에이전시 주소예요. 객실은 도로 쪽이 좋으세요, 안뜰 쪽이 좋으세요?
+> 에이전시 주소예요. 객실은 도로 쪽이 좋으세요, 안뜰 쪽이 좋으세요?
 
 **HANNA:** Zum Innenhof, bitte, wegen der Ruhe.
 > 안뜰 쪽으로 주세요, 조용하게요.
@@ -105,8 +105,8 @@
 **TAMM:** Deshalb habe ich es doch selbst gemacht.
 > 그래서 결국 내가 직접 했어.
 
-**YUSUF:** Aber im Ernst, Hanna. Seit gestern Abend haben wir etwas, das du sehen musst.
-> 그건 그렇고 진지하게, 한나. 어제 저녁부터 네가 꼭 봐야 할 게 있어.
+**YUSUF:** Aber im Ernst, Hanna. Seit heute Nachmittag haben wir etwas, das du sehen musst.
+> 그건 그렇고 진지하게, 한나. 오늘 오후부터 네가 꼭 봐야 할 게 있어.
 
 **HANNA:** Dann erzähl, bevor das Essen kommt.
 > 그럼 음식 오기 전에 말해 줘.
@@ -152,7 +152,7 @@
 **KALNINA:** Guten Morgen zusammen. Es gibt Kaffee, aber keine Illusionen. Herr Tamm, Herr Demir, bitte tragen Sie vor, was Sie gestern gefunden haben.
 > 모두 좋은 아침이에요. 커피는 있지만 환상은 없어요. 탐 씨, 데미르 씨, 어제 발견한 걸 보고해 주세요.
 
-**TAMM:** Auf einem Testserver lag also ein Paket aus drei Dateien. Ein Warntext in vier Sprachen und eine Zielliste mit Funkzellen im Grenzgebiet.
+**TAMM:** Auf einem Testserver lag ein Paket aus drei Dateien. Ein Warntext in vier Sprachen und eine Zielliste mit Funkzellen im Grenzgebiet.
 > 테스트 서버에 파일 세 개짜리 패키지가 있었습니다. 네 개 언어의 경보 문안, 그리고 국경 지역 기지국 대상 목록이요.
 
 **YUSUF:** Und ein Zeitplan für die Auslösung. Der Text imitiert die offizielle Zivilschutzwarnung.
@@ -161,7 +161,7 @@
 **HANNA:** Wie genau?
 > 얼마나 정확하게?
 
-**YUSUF:** Ja, Absenderkennung, Warnstufe, Signalton. Nur der Inhalt ist erfunden. Fremde Luftfahrzeuge verletzen die Grenze, die Leute sollen ihre Häuser verlassen.
+**YUSUF:** Absenderkennung, Warnstufe, Signalton. Nur der Inhalt ist erfunden. Fremde Luftfahrzeuge verletzen die Grenze, die Leute sollen ihre Häuser verlassen.
 > 발신 표시, 경보 등급, 신호음까지. 내용만 허구예요. 외국 항공기가 국경을 침범했으니 주민은 집을 떠나라는 내용이에요.
 
 **PETRAUSKAS:** Also Panik, selbst wenn niemand es glaubt. Überfüllte Straßen, überlastete Netze. Und morgen früh zeigen alle Zeitungen Menschen, die nachts fliehen.
@@ -188,10 +188,10 @@
 **YUSUF:** Stimmt, genau dieselbe.
 > 맞아, 정말 똑같아.
 
-**HANNA:** Dreimal in Dokumenten, einmal im Funk, einmal im Güterzug, und jetzt in der Warnung.
-> 문서에서 세 번, 무전에서 한 번, 화물열차에서 한 번, 이제 경보까지.
+**HANNA:** Erst in Daugavpils, dann in Tallinn, im Flugzeug, im Güterzug, und jetzt in der Warnung.
+> 처음 다우가우필스, 이어 탈린, 비행 중, 화물열차, 그리고 이제 경보까지.
 
-**KALNINA:** Stimmt, das fällt auf.
+**KALNINA:** Ja, das fällt auf.
 > 맞아요, 눈에 띄네요.
 
 **HANNA:** Wer denselben Fehler so konsequent macht, macht ihn nicht aus Versehen.
@@ -201,7 +201,7 @@
 > 안 좋은 게 하나 더 있어. 메타데이터에 수년째 유지보수 안 된 도구가 있어.
 
 **KALNINA:** Hanna, wie ordnest du das ein? Du warst da, als die erste Fälschung kam.
-> 한나, 어떻게 평가해요? 첫 위조가 나왔을 때 본부에 있었잖아요.
+> 한나, 어떻게 평가해요? 첫 위조가 나왔을 때 그 자리에 있었잖아요.
 
 **HANNA:** Vorweg: Ich bin ja derzeit keine Beamtin im Dienst.
 > 먼저 말씀드리면, 저는 지금 재직 중인 공무원이 아니에요.
@@ -221,8 +221,8 @@
 **KALNINA:** Gut, ich fasse zusammen: ein Szenario, ein Zeitpunkt, mehrere Hinweise auf dieselbe Urheberschaft.
 > 좋아요, 정리하죠. 시나리오 하나, 시점 하나, 같은 작성자를 가리키는 단서 여럿.
 
-**HANNA:** Stimmt, das ist die Lücke.
-> 맞아요, 그게 빈틈이에요.
+**HANNA:** Genau, und da liegt die Lücke.
+> 맞아요, 거기에 빈틈이 있어요.
 
 **KALNINA:** Es fehlt also die belastbare Zuordnung. Wie lange können wir die Warnung blockieren, ohne den Gegner zu alarmieren?
 > 근거가 되는 귀속이 없어요. 상대를 경계시키지 않고 경보를 얼마나 막을 수 있죠?
@@ -256,7 +256,7 @@
 **HANNA:** Moment, wie meinst du das?
 > 잠깐, 무슨 뜻이야?
 
-**PETRAUSKAS:** Also: erst die Tatsache, dann der Hinweis auf die Fälschung, dann wieder die Tatsache.
+**PETRAUSKAS:** Ganz einfach: erst die Tatsache, dann der Hinweis auf die Fälschung, dann wieder die Tatsache.
 > 먼저 사실, 그다음 위조라는 지적, 다시 사실.
 
 **HANNA:** Wir wiederholen die Lüge also nicht mehr als nötig?
@@ -441,10 +441,10 @@
 > 아, 릴레이란 거네.
 
 **PETRAUSKAS:** Ich habe das Impressum mal geprüft. Die Webseite ist elf Tage alt. Keine Mitarbeiterliste, keine Referenzen. So jung schreibt man nicht so routiniert.
-> 약관 표시를 확인했어. 웹사이트는 11일밖에 안 됐어. 직원 명단도 실적도 없어. 그렇게 신생이 이렇게 능숙하게 쓸 리 없지.
+> 사이트 운영자 표기를 확인했어. 웹사이트는 11일밖에 안 됐어. 직원 명단도 실적도 없어. 그렇게 신생이 이렇게 능숙하게 쓸 리 없지.
 
 **HANNA:** Dann ist es eine Hülle. Die Kordon-Strukturen hatten immer solche Kanzleien auf dem Papier.
-> 그럼 껍데기야. 코르도네 구조엔 늘 서류상 사무소가 있었어.
+> 그럼 껍데기야. 코르돈 구조엔 늘 서류상 사무소가 있었어.
 
 **KALNINA:** Juristisch ist das Schreiben nicht schwach. Es soll Herrn Petrauskas verunsichern. Wer belegte Tatsachen verbreitet, braucht aber keine Erklärung zu fürchten.
 > 법적으로 약한 서신은 아니에요. 페트라우스카스 씨를 위축시키려는 거죠. 하지만 입증된 사실을 보도하면 서약서를 두려워할 필요 없어요.
@@ -487,10 +487,10 @@
 
 ## Szene 7 — Café am Rathausplatz · D-2 · 리가, 오후 2시
 
-**PETRAUSKAS:** Komm, Hanna, ich lade dich zum Mittagessen ein, bevor mein Kopf platzt.
-> 한나, 머리가 터지기 전에 점심 살게.
+**PETRAUSKAS:** Komm, Hanna, lass uns zusammen Mittag essen, bevor mein Kopf platzt.
+> 한나, 머리가 터지기 전에 같이 점심 먹자.
 
-**HANNA:** Danke, Jonas. Ich nehme eben gern etwas Warmes. Was ist die Tagessuppe? Mein Lettisch reicht nur für «danke» und «bitte».
+**HANNA:** Danke, Jonas. Ich nehme am liebsten etwas Warmes. Was ist die Tagessuppe? Mein Lettisch reicht nur für «danke» und «bitte».
 > 고마워, 요나스. 따뜻한 게 좋겠어. 오늘의 수프가 뭐야? 내 라트비아어는 "감사합니다", "부탁합니다"까지야.
 
 **PETRAUSKAS:** Pilzsuppe mit Sauerrahm, dazu Roggenbrot. Ich nehme Lachs mit Kartoffeln. Teilen wir uns doch einen Salat? Die Portionen sind riesig.
@@ -523,8 +523,8 @@
 **HANNA:** Und die Rechnung gleich dazu. Getrennt, mit Beleg, bitte. Ich habe gelernt, jede Ausgabe zu dokumentieren.
 > 계산서도 같이요. 따로, 영수증과 함께 부탁해요. 모든 지출을 기록하는 법을 배웠거든요.
 
-**PETRAUSKAS:** Du kannst es nicht lassen, was? Aber ich bewundere dich, dass du trotzdem hier sitzt.
-> 못 말려, 그치? 그래도 이 와중에 여기 있는 네가 존경스러워.
+**PETRAUSKAS:** Du kannst es nicht lassen, was? Aber ich bewundere dich dafür, dass du trotzdem hier sitzt.
+> 못 말려, 그치? 그래도 이 와중에 여기 앉아 있는 네가 존경스러워.
 
 **HANNA:** Ich habe mich auch mal kurz versteckt. Aber der Zug nach Riga war schneller.
 > 나도 잠깐 숨었어. 근데 리가행 열차가 더 빨랐지.
@@ -532,8 +532,8 @@
 **PETRAUSKAS:** Du, bevor wir zahlen: Ich habe heute früh mit einem Kollegen in Vilnius gesprochen.
 > 계산하기 전에 하나, 오늘 아침 빌뉴스 동료와 얘기했어.
 
-**HANNA:** Moment, was für eine Anfrage?
-> 잠깐, 무슨 문의?
+**HANNA:** Moment, und was hat er gesagt?
+> 잠깐, 뭐라고 했는데?
 
 **PETRAUSKAS:** Zwei große Portale bekamen eine Anfrage von «Nordlicht»: «exklusive Informationen zur Lage».
 > 대형 포털 둘이 «Nordlicht»에게서 "정세 독점 정보" 문의를 받았대.
@@ -709,11 +709,11 @@
 **KESSLER:** Freiwillig, ein schönes Wort. Ich habe viele «Freiwillige» unter Druck gesehen. Diesmal soll es anders sein. Wann beginnt die Aufzeichnung?
 > 자발적이라, 듣기 좋은 말이군요. 압박받는 "자원자"를 많이 봤어요. 이번엔 달랐으면 합니다. 녹화는 언제 시작하죠?
 
-**HANNA:** Morgen um acht Uhr im Außenministerium. Mit Staatsanwältin und Konsularbeamtem. Ich bleibe also draußen, damit niemand sagt, ich hätte Sie beeinflusst.
+**HANNA:** Morgen um acht Uhr im Außenministerium. Mit Staatsanwältin und Konsularbeamtin. Ich bleibe also draußen, damit niemand sagt, ich hätte Sie beeinflusst.
 > 내일 8시 외무부에서요. 검사와 영사 담당관이 동석해요. 제가 영향을 줬다는 말이 안 나오게 저는 밖에 있을게요.
 
-**KESSLER:** Anständig, genau. Ich werde pünktlich sein. Noch etwas, Frau Becker. Gerhard soll nicht als Zeuge in den Berichten stehen. Er ist alt und krank.
-> 깔끔하군요. 정시에 가겠습니다. 그리고 하나 더, 베커 씨. 자이델이 보고서에 증인으로 나오는 건 원치 않아요. 늙고 아프니까요.
+**KESSLER:** Anständig von Ihnen. Ich werde pünktlich sein. Noch etwas, Frau Becker. Gerhard soll nicht als Zeuge in den Berichten stehen. Er ist alt und krank.
+> 예의 바르시군요. 정시에 가겠습니다. 그리고 하나 더, 베커 씨. 자이델이 보고서에 증인으로 나오는 건 원치 않아요. 늙고 아프니까요.
 
 **HANNA:** Das entscheide ich nicht allein. Aber ich sage es der Staatsanwältin. Er hat vermittelt, nicht ausgesagt. Das lässt sich im Protokoll so beschreiben.
 > 저 혼자 결정할 순 없지만 검사에게 전할게요. 그분은 진술이 아니라 중개를 했어요. 조서에 그렇게 쓸 수 있어요.
@@ -753,7 +753,7 @@
 **TAMM:** Die Staatsanwältin ist da und baut die Kamera auf.
 > 검사는 도착해서 카메라를 설치하는 중이야.
 
-**PETRAUSKAS:** Die Gegenmeldung liegt also in vier Sprachen fertig vor. Dreimal gegengelesen.
+**PETRAUSKAS:** Die Gegenmeldung liegt in vier Sprachen fertig vor. Dreimal gegengelesen.
 > 반박문은 네 개 언어로 완성됐어. 세 번 교차 검토했어.
 
 **KALNINA:** Ich habe sie freigegeben, vorbehaltlich der Zustimmung des Zivilschutzes am Abend. Hanna, Herr Kessler steht unten am Eingang. Allein.

@@ -29,7 +29,7 @@
 > 좋은 아침입니다, 팔크 박사님. 누가 바라는 만남처럼 들리진 않네요.
 
 **FALK:** Also, seit Samstag kursiert in mehreren Redaktionen ein Schreiben.
-> 아닙니다. 토요일부터 여러 편집국에서 서한 하나가 돌고 있습니다.
+> 그러니까 토요일부터 여러 편집국에서 서한 하나가 돌고 있습니다.
 
 **FALK:** Es nennt Sie Verbindungsperson von Herrn Weiß, mit Datum, Uhrzeit und einer angeblichen Weisung.
 > 거기엔 당신이 바이스 씨의 연락책으로, 날짜와 시각과 어떤 지시까지 적혀 있습니다.
@@ -86,7 +86,7 @@
 > 네, 증거 상황에 대해서지 당신에 대해서가 아닙니다.
 
 **FALK:** Eine letzte Frage, also: Gab es nach Weiß' Verschwinden Kontakt, direkt oder über Dritte?
-> 마지막 질문입니다. 생각하고 답하세요. 바이스가 사라진 뒤 직접이든 제3자를 통해서든 접촉이 있었습니까?
+> 마지막 질문입니다. 바이스가 사라진 뒤 직접이든 제3자를 통해서든 접촉이 있었습니까?
 
 **HANNA:** Einen Zettel in Warschau, ja.
 > 바르샤바에서 쪽지 하나요.
@@ -105,8 +105,8 @@
 **PAUL:** Hanna, hier drüben! Ich habe dir einen Platz am Fenster freigehalten.
 > 한나, 이쪽이야! 창가 자리 잡아 놨어.
 
-**HANNA:** Nicht nur das Büro, halt alles.
-> 사무실만이 아니야, 전부야.
+**HANNA:** Danke dir. Heute Morgen haben sie mir alles abgenommen: Ausweis, Handy, Token.
+> 고마워. 오늘 아침에 전부 가져갔어. 신분증, 휴대폰, 토큰.
 
 **HANNA:** Ich bin jetzt eine Privatperson mit zu vielen Informationen. Lass mich erst mal bestellen.
 > 나는 이제 정보가 너무 많은 민간인이야. 일단 주문부터 할게.
@@ -181,7 +181,7 @@
 > 그리고 그의 진술이 법정에서 버티지 못하면 전부 헛수고야.
 
 **HANNA:** Deshalb treffe ich gleich Judith. Sie weiß, wie man eine Aussage hieb- und stichfest macht.
-> 그래서 곧 Judith를 만나. 진술을 흠잡을 데 없게 만드는 법은 그녀가 알아.
+> 그래서 곧 유디트를 만나. 진술을 흠잡을 데 없게 만드는 법은 그녀가 알아.
 
 **HANNA:** Kommst du mit?
 > 같이 갈래?
@@ -284,15 +284,15 @@
 > 그런데 라트비아와의 사법공조를 거쳐서 몇 주 걸려. 우리에겐 몇 주가 없어.
 
 **PAUL:** Was bleibt denn übrig? Nur eine Erklärung, die ein Verteidiger zerreißt?
-> 그럼 뭐가 남아? 유능한 변호인이 찢어 놓을 단순한 진술서?
+> 그럼 뭐가 남아? 변호인이 찢어 놓을 진술서뿐이야?
 
 **JUDITH:** Na, wir bauen drei Schichten.
 > 그러니까 세 겹으로 쌓을 거야.
 
-**JUDITH:** Erstens vernehme ich ihn also als Zeugin, mit Belehrung und Bild- und Tonaufzeichnung nach Paragraf 58a.
-> 첫째, 내가 증인으로 신문해. 고지를 하고 제58a조에 따른 영상·음성 녹화를 하고.
+**JUDITH:** Erstens vernehme ich ihn als Zeugen, mit Belehrung und Bild- und Tonaufzeichnung nach Paragraf 58a.
+> 첫째, 내가 그를 증인으로 신문해. 고지를 하고 제58a조에 따른 영상·음성 녹화를 하고.
 
-**JUDITH:** Zweitens nimmt ein Konsularbeamter der Botschaft Riga zusätzlich seine eidesstattliche Versicherung auf.
+**JUDITH:** Zweitens nimmt eine Konsularbeamtin der Botschaft Riga zusätzlich seine eidesstattliche Versicherung auf.
 > 둘째, 리가 주재 대사관 영사 담당관이 추가로 그의 선서에 갈음하는 진술서를 받아.
 
 **JUDITH:** Drittens sitzt die lettische Staatsanwaltschaft als Beobachterin dabei und unterschreibt das Protokoll mit.
@@ -337,8 +337,8 @@
 **HANNA:** Ich darf ihn begleiten und den Raum erklären. Die Fragen stellt allein die Staatsanwältin.
 > 나는 그를 동행하고 방을 설명할 수 있어. 질문은 오직 검사가 해.
 
-**JUDITH:** Und gleich vorweg: Du bist beurlaubt, aber nicht von jeder Verantwortung entbunden.
-> 미리 말해 둘게. 너는 정직 중이지 모든 책임에서 풀려난 게 아냐.
+**JUDITH:** Und gleich vorweg: Du bist vom Dienst enthoben, aber nicht von jeder Verantwortung entbunden.
+> 미리 말해 둘게. 너는 직무정지 중이지 모든 책임에서 풀려난 게 아냐.
 
 **JUDITH:** Alles, was du in Riga tust, wird dokumentiert. Eine Handlung, die nach Dienstauftrag aussieht, bringt dich ins Disziplinarverfahren.
 > 리가에서 하는 일은 전부 기록돼. 직무 임무처럼 보이는 행위는 너를 징계 절차에 처하게 해.
@@ -360,7 +360,7 @@
 **HANNA:** Ich habe Ines' Scans von Kesslers Akte, die Fotos vom Samstag und meine Notizen aus Warnemünde.
 > 나는 Ines가 스캔한 Kessler 문서철, 토요일 서한 사진, 워너뮌데 메모가 있어.
 
-**HANNA:** Dazu eine Aufnahme, ja, nur mit seiner mündlichen Einwilligung.
+**HANNA:** Dazu eine Aufnahme, nur mit seiner mündlichen Einwilligung.
 > 그리고 녹음도 있어, 그의 구두 동의를 받아서만.
 
 **JUDITH:** Die Notizen sind unkritisch, wenn sie als Gedächtnisprotokoll mit Datum und Ort gekennzeichnet sind.
@@ -388,7 +388,7 @@
 > 우리 쪽은 쓰기 방지 장치로 해.
 
 **JUDITH:** Genau, und das gehört ins Protokoll. Jedes Siegel bekommt eine Nummer, jede Übergabe wird gegengezeichnet.
-> 맞아, 그건 조서에 들어가야 해. 봉인마다 번호가 있고 인계마다 맞서명이 들어가.
+> 맞아, 그건 조서에 들어가야 해. 봉인마다 번호가 있고 인계마다 연서가 들어가.
 
 **JUDITH:** Steht im Verzeichnis eine Lücke von drei Stunden, fragt ein Verteidiger genau danach.
 > 목록에 세 시간 공백이 있으면 변호인은 정확히 그걸 물어.
@@ -433,9 +433,9 @@
 > 기록하지 않은 건 입증 못 해. 입증 못 하는 건 법원에겐 존재하지 않아.
 
 **HANNA:** Dann schreibe ich meinen Vermerk über Warnemünde noch heute Nacht, mit Datum, Ort und Dauer.
-> 그럼 워너뮌데 기록을 오늘 밤 날짜, 장소, 시간과 함께 쓸게.
+> 그럼 워너뮌데 기록을 오늘 밤에 쓸게, 날짜, 장소, 시간과 함께.
 
-**HANNA:** Ich war gut zwei Stunden bei ihm, davon eine halbe auf dem Strand.
+**HANNA:** Ich war gut zwei Stunden bei ihm, davon eine halbe am Strand.
 > 그와 두 시간 남짓 있었고 그중 삼십 분은 해변에서였어.
 
 ## Szene 6 — Bundesanwaltschaft, Besucherraum · D-4 · 베를린, 오후 4시 30분
@@ -456,13 +456,13 @@
 > 고마워. 시각, 봉인번호, 봉인 상태, 인계자와 수령자 이름을 적을게.
 
 **JUDITH:** Unterschreib bitte hier, Paul. Und du hier, Hanna, als Zeugin der Übergabe.
-> 여기 서명해, 파울. 한나, 너는 인계 증인으로 여기에.
+> 여기 서명해, 폴. 한나, 너는 인계 증인으로 여기에.
 
 **HANNA:** Ich unterschreibe als anwesende Zeugin. Darf ich noch vermerken, dass das Siegel unbeschädigt war und außer der Nummer nichts auf dem Umschlag stand?
 > 입회 증인으로 서명할게. 봉인이 훼손되지 않았고 봉투에 번호 말고 표기가 없었다는 것도 적어도 될까?
 
 **JUDITH:** Klar. Was ist denn darin, Paul?
-> 물론이지. 그런데 안에 뭐가 들었어, 파울?
+> 물론이지. 그런데 안에 뭐가 들었어, 폴?
 
 **JUDITH:** Ich möchte wissen, was ihr für gesichert haltet und was nur Annahme ist.
 > 확정이라고 보는 것과 단순 가정을 구분하고 싶어.
@@ -495,7 +495,7 @@
 > 안 그러면 탈린에서 끊어져.
 
 **HANNA:** Ich schreibe es ihnen gleich als Anleitung auf. Hashwert, Uhrzeit in UTC, Name, Gegenzeichnung, keine Weitergabe per Messenger.
-> 곧바로 안내문으로 적을게. 해시값, UTC 시각, 이름, 맞서명, 메신저 전달 금지.
+> 곧바로 안내문으로 적을게. 해시값, UTC 시각, 이름, 연서, 메신저 전달 금지.
 
 **JUDITH:** So, die Übergabe ist beendet, es ist 16 Uhr 41. Ich verschließe den Umschlag erneut und lege ihn in den Tresor.
 > 자, 인계는 끝, 16시 41분이야. 봉투를 다시 봉해서 금고에 넣을게.
@@ -503,7 +503,7 @@
 ## Szene 7 — Bundesanwaltschaft, kleiner Konferenzraum · D-4 · 베를린, 오후 5시 30분
 
 **FALK:** Frau Maier, ich danke Ihnen für die Einladung. Ich komme als Vertreterin der Innenrevision, nicht weil ich Frau Beckers Ansicht teile.
-> 마이어 검사님, 초대 감사합니다. 저는 내부감사 대표로 왔을 뿐 베커 씨의 견해에 동의해서가 아닙니다.
+> 마이어 씨, 초대 감사합니다. 저는 내부감사 대표로 왔을 뿐 베커 씨의 견해에 동의해서가 아닙니다.
 
 **JUDITH:** Das ist angekommen, Frau Dr. Falk. Ich habe Sie gebeten, weil die Protokolle von Herrn Tamm und Herrn Demir Ihrer Behörde gehören.
 > 잘 알아들었습니다, 팔크 박사님. 오시라 한 건 탐 씨와 데미르 씨의 기록이 박사님 기관 소유라서입니다.
@@ -539,7 +539,7 @@
 > 바이스라면 훨씬 깔끔하게 위조했을 겁니다.
 
 **FALK:** Frau Maier, wie lange brauchen Sie, bis Sie sagen können, ob Kesslers Aussage belastbar ist?
-> 마이어 검사님, Kessler의 진술이 근거가 될지 말씀하시기까지 얼마나 걸립니까?
+> 마이어 씨, Kessler의 진술이 근거가 될지 말씀하시기까지 얼마나 걸립니까?
 
 **JUDITH:** Spätestens Freitag vor Mittag. Wenn die Aufzeichnung steht und die technischen Daten übereinstimmen, beantrage ich einen Beschluss.
 > 늦어도 금요일 정오 전입니다. 녹화가 끝나고 기술 자료가 일치하면 결정을 신청합니다.
@@ -551,7 +551,7 @@
 > 좋습니다, 이렇게 하겠습니다.
 
 **FALK:** Ich gebe die Tamm-Demir-Protokolle über die Amtshilfe frei. Ich verlängere die Dienstenthebung nicht von mir aus.
-> 탐-데미르 기록을 직무공조로 공개하겠습니다. 정직은 제 쪽에서 연장하지 않겠습니다.
+> 탐-데미르 기록을 직무공조로 공개하겠습니다. 직무정지는 제 쪽에서 연장하지 않겠습니다.
 
 **FALK:** Und ich hindere Frau Becker nicht daran, als Privatperson nach Riga zu fahren.
 > 그리고 베커 씨가 민간인으로 리가에 가는 것도 막지 않겠습니다.
@@ -560,7 +560,7 @@
 > 그럼 조서에 적죠. 내부감사실이 자료를 공개하고 연방검찰이 해시값과 함께 인수합니다.
 
 **JUDITH:** Niemand soll später sagen, im Hinterzimmer sei etwas geschehen. Möchten Sie das Protokoll gegenzeichnen?
-> 나중에 누구도 뒷방에서 뭔가 벌어졌다고 말하지 못하게요. 조서에 맞서명하시겠습니까?
+> 나중에 누구도 뒷방에서 뭔가 벌어졌다고 말하지 못하게요. 조서에 연서하시겠습니까?
 
 **FALK:** Selbstverständlich. Ein gelesenes Protokoll unterschreibe ich lieber als eine Beteuerung, die ich glauben soll.
 > 물론입니다. 믿어야 하는 맹세보다 제가 읽은 조서에 서명하는 편이 낫습니다.
@@ -574,14 +574,14 @@
 **HANNA:** Dann haben Sie nichts zu befürchten.
 > 그럼 걱정하실 게 없습니다.
 
-**HANNA:** Ich habe nichts verschwiegen. Ich habe Ihnen doch sogar gesagt, wo der Zettel in Warschau lag.
-> 저는 아무것도 숨기지 않았습니다. 바르샤바의 쪽지가 어디 있었는지까지 말씀드렸잖아요.
+**HANNA:** Ich habe nichts verschwiegen. Ich habe Ihnen doch sogar den Zettel in Warschau selbst genannt.
+> 저는 아무것도 숨기지 않았습니다. 바르샤바 쪽지도 제가 직접 말씀드렸잖아요.
 
 **FALK:** Vermerkt, ja. Noch etwas, nicht dienstlich.
 > 기록했습니다. 하나 더, 업무와는 별개로요.
 
-**FALK:** Wenn Sie den Zeugen finden, finden Sie bitte auch heraus, wer die Vorlage geliefert hat.
-> 증인을 찾으시면 누가 견본을 제공했는지도 알아봐 주세요.
+**FALK:** Wenn Kessler aussagt, finden Sie bitte auch heraus, wer die Vorlage geliefert hat.
+> Kessler가 진술하면 누가 견본을 제공했는지도 알아봐 주세요.
 
 **FALK:** Ich will wissen, wer in meinem Haus solche Details kennt.
 > 우리 기관에서 누가 그런 세부를 아는지 알고 싶습니다.
@@ -616,7 +616,7 @@
 > 셋째, 증인이 자발적으로 왔고 어떤 약속도 받지 않았다고 확인해.
 
 **JUDITH:** Viertens: Pausen nur mit Vermerk, klar?
-> 넷째, 휴식은 기록하고만, 알겠지?
+> 넷째, 휴식은 기록을 남길 때만 가능해, 알겠지?
 
 **HANNA:** Und wenn Kessler halt mittendrin geht?
 > 그리고 Kessler가 그냥 도중에 나가면?
@@ -719,7 +719,7 @@
 > 주무시려면 문에 표지를 걸어 두세요. 그럼 필요할 때만 깨웁니다.
 
 **HANNA:** Das mache ich. Eine Frage noch zur Rechnung: Kann ich getrennt bezahlen, Suppe und Tee?
-> 그렇게 할게요. 계산서 하나만요. 수프와 차를 따로 계산할 수 있나요?
+> 그렇게 할게요. 계산서 관련해서 하나만요. 수프와 차를 따로 계산할 수 있나요?
 
 **HANNA:** Und die Quittung mit Zugnummer, ja?
 > 열차 번호가 적힌 영수증도 되죠?
@@ -727,8 +727,8 @@
 **KELLNER:** Wenn Sie das wünschen, schreibe ich die Zugnummer dazu. Ich kenne das von Dienstreisenden.
 > 원하시면 열차 번호를 적어 드릴게요. 출장 승객들 덕에 익숙해요.
 
-**KELLNER:** Viel zu tun in Riga, eigentlich?
-> 리가에서 할 일이 많으세요?
+**KELLNER:** Viel zu tun gerade?
+> 요즘 할 일이 많으세요?
 
 **HANNA:** Mehr, als mir lieb ist. Aber ich habe wenigstens ein gutes Buch dabei.
 > 원하는 것보다 많아요. 그래도 좋은 책은 가져왔어요.
@@ -739,7 +739,7 @@
 ## Szene 11 — Nachtzug, Schlafwagenabteil · D-4 · 밤 11시 55분
 
 **JUDITH:** Hanna, hier ist noch einmal Judith. Du bist im Zug, oder? Ich höre Schienengeräusche.
-> 한나, 나 Judith야. 열차 안이지? 철로 소리가 들려.
+> 한나, 나 유디트야. 열차 안이지? 철로 소리가 들려.
 
 **JUDITH:** Die Siegelnummern in der Akte sind vollständig. Und morgen früh bekomme ich die Freigabe des BfV.
 > 서류의 봉인번호는 전부 기록됐어. 그리고 내일 아침 BfV 승인이 와.
@@ -787,10 +787,10 @@
 > 절차를 따르는 한 절차가 너를 지켜 줄 수 있어.
 
 **HANNA:** Gute Nacht, Judith. Ich hänge das Schild an die Tür.
-> 잘 자, Judith. 문에 표지를 걸어 둘게.
+> 잘 자, 유디트. 문에 표지를 걸어 둘게.
 
 **HANNA:** Wenn die Grenzbeamten kommen, sollen sie sehen, dass hier jemand schläft, der nichts zu verbergen hat.
-> 국경 경찰이 오면 여기서 숨길 것 없는 사람이 자고 있다는 걸 보도록.
+> 국경 경찰이 오면 여기서 숨길 것 없는 사람이 자고 있다는 걸 보게 해야지.
 
 ## Schlüsselausdrücke (핵심 표현)
 
@@ -832,7 +832,7 @@
 6. Wäre es möglich, an den Tisch dort hinten zu wechseln?
    > 저 뒤쪽 테이블로 옮길 수 있을까요?
 7. Jedes Siegel bekommt eine Nummer, jede Übergabe wird gegengezeichnet.
-   > 봉인마다 번호가 있고 인계마다 맞서명이 들어가.
+   > 봉인마다 번호가 있고 인계마다 연서가 들어가.
 8. Was nicht vermerkt ist, kann ich nicht beweisen.
    > 기록하지 않은 건 입증 못 해.
 9. Wenn Sie das wünschen, schreibe ich die Zugnummer dazu.
@@ -848,7 +848,7 @@
 | Wann kommen wir in Frankfurt an der Oder an? | Gegen halb eins. | Etwa um halb eins, danach kommt die Kontrolle. | 프랑크푸르트 안 데어 오더엔 언제 도착하나요? / 12시 반쯤이요. · 12시 반쯤이고 그다음에 검문이 있어요. |
 | Was kostet das Einzelabteil? | Zweihundertachtzig Euro, mit Frühstück. | Zweihundertachtzig für alle Strecken. | 1인실은 얼마인가요? / 아침 식사 포함 280유로예요. · 전 구간 280유로예요. |
 | Gab es nach dem Verschwinden einen Kontakt? | Nur einen Zettel in Warschau, den ich gemeldet habe. | Nur den Zettel, sonst keinen Anruf und keine Nachricht. | 사라진 뒤 접촉이 있었나요? / 바르샤바 쪽지 하나뿐이고 보고했어요. · 쪽지뿐이고 전화도 메시지도 없었어요. |
-| Wer stellt die Fragen in Riga? | Allein die Staatsanwältin. | Judith, ich begleite ihn nur. | 리가에선 누가 질문하나요? / 오직 검사예요. · Judith가 해요, 저는 동행만 해요. |
+| Wer stellt die Fragen in Riga? | Allein die Staatsanwältin. | Judith stellt sie, ich begleite ihn nur. | 리가에선 누가 질문하나요? / 오직 검사예요. · 유디트가 해요, 저는 동행만 해요. |
 
 ## 화 끝 한 줄 (Cliffhanger)
 직무정지된 한나는 봉인된 증거 봉투의 사본과 진술 절차 서류만 들고, 불 꺼진 심야 열차 안에서 국경 쪽으로 달린다.

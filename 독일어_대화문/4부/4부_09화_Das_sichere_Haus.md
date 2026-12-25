@@ -480,7 +480,7 @@
 > 1987년 A.의 중개로 취득. 지엘린스키 목록엔 87년에 «T.», 테스머야.
 
 **HANNA:** Das ist die Brücke! Das «A.» steht für «Alte Kameraden» oder ihr Vorgängernetz.
-> 이게 다리야! «A.»는 «알테 카메라덴» 또는 그 전신 조직이야.
+> 이게 다리야! «A.»는 «카메라덴» 또는 그 전신 조직이야.
 
 **WRONA:** Dann ist die Kette klar: Beermann, Zwangsverkauf 1938, Sammelstelle Warschau 1941, Übergabe 1944. Und 1987 der Verkauf an die Stiftung.
 > 그럼 사슬이 분명해. 베어만, 1938년 강제 매각, 1941년 바르샤바 집결소, 1944년 인계. 그리고 1987년 재단에 매각.
@@ -489,13 +489,13 @@
 > 바로 그게 특별한 점이야. 두 조직을 지금까지 따로 봤거든.
 
 **WRONA:** Kordon mit Geld und Recht, die Alten Kameraden mit Akten und Verbindungen?
-> 돈과 법의 코르도네, 문서와 인맥의 알테 카메라덴 말이지?
+> 돈과 법의 코르돈, 문서와 인맥의 카메라덴 말이지?
 
 **HANNA:** Ja, und hier treffen sie sich an einem Gegenstand.
 > 응, 그런데 여기서 둘이 한 물건에서 만나.
 
 **WRONA:** Aber der Preis fehlt. Haben die Alten Kameraden das Bild verkauft oder getauscht?
-> 하지만 가격이 없어. 알테 카메라덴이 그림을 팔았을까, 교환했을까?
+> 하지만 가격이 없어. 카메라덴이 그림을 팔았을까, 교환했을까?
 
 **HANNA:** In Zielinskis Heft steht daneben: «Gegenleistung: Schutz und Dokumente». Also kein Geld, sondern Zusagen.
 > 지엘린스키 공책에는 옆에 «대가: 보호와 문서»라고 적혀 있어. 즉 돈이 아니라 약속이야.
@@ -578,7 +578,7 @@
 > 직접이고 명의 대여자는 없어. 유디트에게 더 중요한 세부 사항이야.
 
 **HANNA:** Dann führt die Spur der Alten Kameraden bis in unser Hotelzimmer.
-> 그럼 알테 카메라덴의 흔적이 우리 호텔 방까지 이어지네.
+> 그럼 카메라덴의 흔적이 우리 호텔 방까지 이어지네.
 
 **YUSUF:** Genau, das passt zu allem, was du erzählst.
 > 맞아, 네가 말한 모든 것과 맞아.

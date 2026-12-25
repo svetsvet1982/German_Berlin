@@ -276,7 +276,7 @@
 ## Szene 4 — Flur vor Saal 3 · 3호 법정 앞 복도, 십여 분 뒤
 
 **HANNA:** Paul, ich habe Emils Mantel und Brille. Er ist seit zwölf Minuten weg.
-> Paul, Emil의 외투와 안경이 나한테 있어. 간 지 12분이야.
+> 폴, Emil의 외투와 안경이 나한테 있어. 간 지 12분이야.
 
 **PAUL:** Das ist doch ziemlich lang.
 > 꽤 길긴 하네.
@@ -599,7 +599,7 @@
 > 어디 보자. 74쪽, 80쪽, 102쪽.
 
 **INES:** Das Präfix der Hauptverwaltung Aufklärung. Eine ist die Lücke aus Berlin.
-> 정찰총국 접두어야. 하나는 베를린에서 말한 공백 번호야.
+> 대외정보총국 접두어야. 하나는 베를린에서 말한 공백 번호야.
 
 **HANNA:** Also die Lücke in unserem Katalog? Die Akte fehlt im Archiv?
 > 그러니까 우리 카탈로그의 공백? 그 문서가 보관소에 없다고?

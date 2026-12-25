@@ -5,12 +5,12 @@
 - 난이도: B2–C1 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 증거 단계 제시 면담(SUE, Strategic Use of Evidence) — 증거를 숨긴 채 열린 질문으로 진술을 고정한 뒤, 약한 증거부터 강한 증거 순으로 한 장씩 제시해 모순을 드러낸다
 - 일상 대화 장면: Szene 1 (사무실 복도에서 Yusuf가 커피를 건네는 대화)
-- 이전 화 요약: 13화 «Der Stammbaum» — 런던에서 한나는 Dr. Aldous와 함께 가계 기록을 대조해 Konrad Weiß가 코르도네 설립자 Ludwig Hollweg의 외손자(1968년 의붓아버지에게 입양되어 개명)임을 확인했고, 사진 속 찻잔을 알아봤다. 귀국 길에 Konrad가 "돌아와서 차 한잔 하자"고 전화했다.
+- 이전 화 요약: 13화 «Der Stammbaum» — 런던에서 한나는 Dr. Aldous와 함께 가계 기록을 대조해 Konrad Weiß가 코르돈 설립자 Ludwig Hollweg의 외손자(1968년 의붓아버지에게 입양되어 개명)임을 확인했고, 사진 속 찻잔을 알아봤다. 귀국 길에 Konrad가 "돌아와서 차 한잔 하자"고 전화했다.
 - 다음 화 후크: Konrad가 유리를 불투명하게 바꾸고 "내 이름이 아니라 내가 가진 명부가 열쇠다"라며 거래를 제안한다.
 
 ## 등장인물
 - **HANNA** — Hanna Becker, BND 요원. 이 화에서 증거를 한 장씩 내밀며 Konrad와 마주한다. 도중에 du에서 Sie로 전환한다.
-- **KONRAD** — Konrad Weiß, BND 분석부장. 유리벽 사무실의 주인, 한나의 멘토, 코르도네 설립자의 외손자.
+- **KONRAD** — Konrad Weiß, BND 분석부장. 유리벽 사무실의 주인, 한나의 멘토, 코르돈 설립자의 외손자.
 - **YUSUF** — Yusuf Demir, BND 분석가. 복도에서 한나에게 커피를 건네고 기술 지원을 맡는다.
 - **PAUL** — Paul Hartmann, 연방헌법보호청 방첩 담당. 현장 대기와 고지 절차에 참여한다.
 - **JUDITH** — Judith Maier, 연방검찰 법률가. 옆방 모니터에서 면담을 지켜보고 한나의 이어피스로 법적 지시를 준다.
@@ -18,16 +18,16 @@
 ## Szene 1 — Flur vor der Teeküche · 사무실 복도, 화요일 아침 8시 10분
 
 **YUSUF:** Hier, ein Flat White mit einem Schuss Hafermilch.
-> 자, 귀리 우유 한 스푼 넣은 플랫 화이트야.
+> 자, 귀리 우유를 조금 넣은 플랫 화이트예요.
 
 **HANNA:** Oh, danke! Woher hast du den?
 > 어, 고마워! 어디서 났어?
 
 **YUSUF:** Na, aus dem Café unten. Der Automat im dritten Stock hat heute früh drei Münzen gefressen.
-> 아래층 카페에서. 3층 자판기가 오늘 아침 동전을 세 개나 삼켰거든.
+> 아래층 카페에서요. 3층 자판기가 오늘 아침 동전을 세 개나 삼켰거든요.
 
-**YUSUF:** Na, kein Auge zugetan seit London?
-> 어때, 런던 이후로 한숨도 못 잤어?
+**YUSUF:** Und, kein Auge zugetan seit London?
+> 그래서, 런던 다녀온 뒤로 한숨도 못 잤어요?
 
 **HANNA:** Doch, zwei Stunden im Zug und eine halbe im Taxi.
 > 아니, 기차에서 두 시간이랑 택시에서 삼십 분은 잤어.
@@ -36,58 +36,58 @@
 > 신경만 곤두서고 식욕이 없어.
 
 **YUSUF:** Iss mal das Käsebrötchen. Noch warm.
-> 이 치즈 롤빵 좀 먹어. 아직 따뜻해.
+> 이 치즈 롤빵 좀 먹어요. 아직 따뜻해요.
 
 **YUSUF:** Mit leerem Magen lügt man schlecht und sagt noch schlechter die Wahrheit.
-> 빈속으로는 거짓말도 못 하고 진실은 더 못 말한대.
+> 빈속으로는 거짓말도 못 하고 진실은 더 못 말한대요.
 
 **HANNA:** Ach, von deiner Oma?
 > 아, 할머니한테?
 
 **YUSUF:** Von meiner Mutter. Sie sagt das immer, bevor sie meinem Onkel unangenehme Wahrheiten erzählt.
-> 어머니한테서. 삼촌에게 불편한 진실을 말하기 전에 늘 그렇게 말씀하셔.
+> 어머니한테서요. 삼촌한테 불편한 진실을 말하기 전에 늘 그렇게 말씀하세요.
 
 **HANNA:** Wo ist er eigentlich gerade?
 > 그런데 그는 지금 어디 있어?
 
-**YUSUF:** Klar, seit Viertel vor acht im Büro.
-> 물론, 7시 45분부터 사무실에 있어.
+**YUSUF:** Schon seit Viertel vor acht im Büro.
+> 벌써 7시 45분부터 사무실에 있어요.
 
 **YUSUF:** Im Aufzug hat er mich gegrüßt, als wäre nichts. Er hat sogar gefragt, ob ich meine Erkältung überstanden habe.
-> 엘리베이터에서 아무 일 없다는 듯 인사했어. 감기는 나았냐고까지 물었어.
+> 엘리베이터에서 아무 일 없다는 듯 인사했어요. 감기는 나았냐고까지 물었어요.
 
 **HANNA:** Und was hast du denn gesagt?
 > 그래서 뭐라고 했어?
 
 **YUSUF:** «Ja, danke.» Fast die Zunge abgebissen.
-> «네, 고마워요.» 혀를 거의 깨물 뻔했어.
+> «네, 고마워요.» 혀를 거의 깨물 뻔했어요.
 
 **HANNA:** Und die Datensicherung? Läuft die schon?
 > 그리고 데이터 보전은? 벌써 돌아가?
 
 **YUSUF:** Ja. Dr. Rauch hat die Anordnung der Bundesanwaltschaft heute früh um sieben bekommen.
-> 응. Rauch 박사가 오늘 아침 7시에 연방검찰의 명령을 받았어.
+> 네. Rauch 박사가 오늘 아침 7시에 연방검찰의 명령을 받았어요.
 
 **YUSUF:** Sie sichert die Zugriffsprotokolle des Archivs, die Schlüsselkartendaten und die Server der Abteilung. Zwei Zeugen sind dabei.
-> 서고 접근 로그, 열쇠 카드 데이터, 부서 서버를 보전하고 있어. 증인 두 명이 입회했고.
+> 서고 접근 로그, 열쇠 카드 데이터, 부서 서버를 보전하고 있어요. 증인 두 명이 입회했고요.
 
 **YUSUF:** Konrad merkt davon erst mal nichts.
-> Konrad는 일단 아무것도 눈치 못 채.
+> Konrad는 일단 아무것도 눈치 못 채요.
 
 **HANNA:** Gut. Mir ist wichtig, dass nichts verändert wird, auch nicht aus Versehen.
 > 좋아. 실수로라도 아무것도 변경되지 않는 게 중요해.
 
 **YUSUF:** Alles mit Hashwert, Prüfsummen schon notiert.
-> 전부 해시값으로, 체크섬은 적어 놨어.
+> 전부 해시값으로, 체크섬은 적어 놨어요.
 
 **HANNA:** Also, ich gehe jetzt zu Judith.
-> 그럼 이제 Judith에게 갈게.
+> 그럼 이제 유디트에게 갈게.
 
-**HANNA:** Um neun bin ich bei ihm. Das habe ich ihm gestern am Telefon versprochen.
-> 9시에는 그의 사무실에 갈 거야. 어제 전화로 약속했거든.
+**HANNA:** Um neun bin ich bei ihm. Das habe ich ihm vorgestern am Telefon versprochen.
+> 9시에는 그의 사무실에 갈 거야. 그저께 전화로 약속했거든.
 
 **YUSUF:** Sag mal, hast du Angst?
-> 있잖아, 무서워?
+> 있잖아요, 무서워요?
 
 **HANNA:** Weniger. Ich habe ja jetzt Papier.
 > 덜해. 이제 서류가 있으니까.
@@ -137,9 +137,9 @@
 > 허위 사실을 믿게 해서도, 위협이나 약속으로 압박해서도 안 돼요.
 
 **PAUL:** Ich habe das Gespräch ja im Nebenraum vorbereitet, mit Frau Maier im Ohr.
-> 옆방에 준비해 뒀어, Maier 씨가 귀에 연결된 채로.
+> 옆방에 준비해 뒀어, 마이어 씨가 귀에 연결된 채로.
 
-**PAUL:** Sie gibt Ihnen ein Signal, wenn die Belehrung ansteht.
+**PAUL:** Sie gibt dir ein Signal, wenn die Belehrung ansteht.
 > 고지할 때가 되면 신호를 줄 거야.
 
 **HANNA:** Und die Aufzeichnung? Heimlich doch nicht.
@@ -155,7 +155,7 @@
 > 그리고 언제든 변호인을 부를 수 있다고요.
 
 **JUDITH:** Dann ist die Einwilligung wirksam, und niemand kann uns Heimlichkeit vorwerfen.
-> 그러면 동의가 유효하고 아무도 우리에게 은밀함을 탓할 수 없어요.
+> 그러면 동의가 유효하고 아무도 우리에게 몰래 했다고 탓할 수 없어요.
 
 **HANNA:** Dann ist der Überraschungseffekt wohl weg.
 > 그럼 기습 효과는 아마 사라지겠네요.
@@ -184,7 +184,7 @@
 > 잠깐요, 그 전에 할 말이 있어요.
 
 **HANNA:** Also: Dieses Gespräch wird aufgezeichnet. Frau Maier von der Bundesanwaltschaft hört im Nebenraum mit.
-> 이 대화는 녹음돼요. 연방검찰의 Maier 씨가 옆방에서 같이 듣고 있어요.
+> 이 대화는 녹음돼요. 연방검찰의 마이어 씨가 옆방에서 같이 듣고 있어요.
 
 **HANNA:** Du darfst jederzeit eine Anwältin hinzuziehen.
 > 언제든 변호인을 부르셔도 돼요.
@@ -213,7 +213,7 @@
 **HANNA:** Klar, es schmerzt. Aber Fakten zählen.
 > 그렇죠, 아프겠죠. 그래도 사실이 중요해요.
 
-**HANNA:** Sie sind eben der einzige Boden.
+**HANNA:** Fakten sind eben der einzige Boden.
 > 사실이 지금 유일한 바닥이니까요.
 
 **KONRAD:** Dann fang an. Du siehst ja, ich sitze hier in meinem Glaskasten.
@@ -319,7 +319,7 @@
 
 ## Szene 5 — Das Glasbüro, erster Beleg · 첫 번째 증거: 카나리 변형본
 
-**HANNA:** Also, dieses Blatt zeigt die vier Fassungen des Berichts.
+**HANNA:** Dieses Blatt zeigt die vier Fassungen des Berichts.
 > 이 종이는 보고서의 네 가지 판본을 보여 줘요.
 
 **HANNA:** In der dritten ist Satz sieben abgeändert: Statt «kurzfristig» steht dort «binnen weniger Tage».
@@ -381,7 +381,7 @@
 
 ## Szene 6 — Das Glasbüro, zweiter Beleg · 두 번째 증거: 서고 접근 기록
 
-**HANNA:** Das hier ist mal ein Ausdruck des Zugriffsprotokolls vom Archiv im Keller.
+**HANNA:** Das hier ist ein Ausdruck des Zugriffsprotokolls vom Archiv im Keller.
 > 이건 지하 서고 접근 로그의 출력본이에요.
 
 **HANNA:** Er stammt aus den Daten, die Dr. Rauch heute früh gesichert hat. Zeile vierzehn ist leer.
@@ -530,13 +530,13 @@
 **KONRAD:** Du siezt mich. Nach allem, was wir erlebt haben, siezt du mich in meinem eigenen Büro.
 > 나한테 존댓말을 쓰는구나. 우리가 겪은 모든 일 뒤에, 내 사무실에서.
 
-**HANNA:** Ja, genau deshalb. Wenn ich du sage, höre ich immer noch Ihre Stimme im Kopf.
+**HANNA:** Ja, genau deshalb. Wenn ich du sage, höre ich immer noch deine Stimme im Kopf.
 > 네, 바로 그래서요. 반말을 하면 여전히 머릿속에서 당신 목소리가 들려요.
 
 ## Szene 8 — Das Glasbüro, vierter und fünfter Beleg · 네 번째·다섯 번째 증거: 런던 등기와 가계 기록
 
 **HANNA:** Das vierte Blatt ist ein Auszug aus dem Londoner Register der Treuhandgesellschaft, die die Stiftung des Kordon verwaltet.
-> 네 번째 종이는 코르도네 재단을 관리하는 신탁 회사의 런던 등기 발췌본이에요.
+> 네 번째 종이는 코르돈 재단을 관리하는 신탁 회사의 런던 등기 발췌본이에요.
 
 **HANNA:** In der Spalte der Begünstigten steht seit 1992 der Eintrag «K. W.».
 > 수익자 칸에는 1992년부터 «K. W.»가 기재되어 있어요.
@@ -605,7 +605,7 @@
 > 그건 제 실수였고 제가 떠안겠어요.
 
 **HANNA:** Ich frage jetzt: Sind Sie Konrad Ludwig Hollweg, geboren 1964, Enkel des Gründers des Kordon?
-> 지금 묻겠습니다. 당신은 1964년생 Konrad Ludwig Hollweg이고 코르도네 설립자의 외손자입니까?
+> 지금 묻겠습니다. 당신은 1964년생 Konrad Ludwig Hollweg이고 코르돈 설립자의 외손자입니까?
 
 **KONRAD:** Ich bin der Sohn einer Frau, die sich nicht aussuchen konnte, in welche Familie sie geboren wurde.
 > 나는 어떤 가문에 태어날지 선택할 수 없었던 한 여인의 아들이다.
@@ -631,7 +631,7 @@
 > Weiß 씨, 잠시 대화를 멈춰야 합니다. 곧 Hartmann 씨가 들어옵니다.
 
 **PAUL:** Herr Weiß, ich bin Paul Hartmann vom Bundesamt für Verfassungsschutz.
-> Weiß 씨, 연방헌법보호청의 Paul Hartmann입니다.
+> Weiß 씨, 연방헌법보호청의 폴 Hartmann입니다.
 
 **PAUL:** Gegen Sie ist heute ein Ermittlungsverfahren eingeleitet worden, wegen des Verdachts der geheimdienstlichen Agententätigkeit und der Verletzung von Dienstgeheimnissen.
 > 오늘 당신에 대해 정보기관 요원 활동 및 직무상 비밀 침해 혐의로 수사 절차가 개시되었습니다.
@@ -649,7 +649,7 @@
 > 심문 전에라도 언제든 직접 선임한 변호인과 상담할 수 있습니다.
 
 **PAUL:** Was Sie sagen, kann gegen Sie verwendet werden.
-> 하는 말은 불리하게 쓰일 수 있습니다.
+> 당신이 하는 말은 불리하게 쓰일 수 있습니다.
 
 **KONRAD:** Danke für die Belehrung, Herr Hartmann. Sie klingen, als hätten Sie den Text auswendig gelernt.
 > 고지에 감사하오, Hartmann 씨. 문구를 외운 사람처럼 말하는군요.
@@ -672,11 +672,11 @@
 **JUDITH:** Aber Sie stellen keine Fragen und machen keine Zusagen.
 > 하지만 질문하지 말고 약속도 하지 마세요.
 
-**PAUL:** Also, ich bleibe vor der Tür. Wenn es nötig wird, genügt ein Wort von Ihnen.
+**PAUL:** Also, ich bleibe vor der Tür. Wenn es nötig wird, genügt ein Wort von dir.
 > 나는 문 앞에 있을게. 필요해지면 한마디면 돼.
 
 **HANNA:** Danke, Paul. Ich schaffe das.
-> 고마워, Paul. 해낼 수 있어.
+> 고마워, 폴. 해낼 수 있어.
 
 **KONRAD:** Bemerkenswert, wie ruhig du bist.
 > 놀랍게도 침착하구나.
@@ -711,10 +711,10 @@
 > 듣고 있습니다, Weiß 씨. 어떤 약속도 하지 않고 아무것도 묻지 않겠습니다.
 
 **KONRAD:** Das sagst du, weil Frau Maier es dir ins Ohr flüstert. Gut, dann sage ich es auch für sie.
-> 네가 그렇게 말하는 건 Maier 씨가 귀에 속삭이기 때문이겠지. 좋아, 그녀를 위해서도 말하마.
+> 네가 그렇게 말하는 건 마이어 씨가 귀에 속삭이기 때문이겠지. 좋아, 그녀를 위해서도 말하마.
 
 **KONRAD:** Ich besitze einen Teil der Mitgliederliste des Kordon, die vollständigen Konten der Stiftung und die Verbindungsnamen von Personen, die ihr nie finden werdet.
-> 나는 코르도네 회원 명부의 일부와 재단의 전체 계좌, 너희가 결코 찾지 못할 사람들의 연락용 이름을 갖고 있다.
+> 나는 코르돈 회원 명부의 일부와 재단의 전체 계좌, 너희가 결코 찾지 못할 사람들의 연락용 이름을 갖고 있다.
 
 **HANNA:** Und wo befindet sich das alles?
 > 그리고 그 모든 게 어디에 있죠?
@@ -732,7 +732,7 @@
 > 우리 둘 사이에서는 안 돼요. 저는 아무것도 약속할 권한이 없어요.
 
 **KONRAD:** Ich weiß, was du darfst und was nicht. Aber du entscheidest, was du Frau Maier erzählst und wie.
-> 네가 뭘 해도 되고 안 되는지 안다. 하지만 Maier 씨에게 뭘 어떻게 전하는지는 네가 정한다.
+> 네가 뭘 해도 되고 안 되는지 안다. 하지만 마이어 씨에게 뭘 어떻게 전하는지는 네가 정한다.
 
 **KONRAD:** Du kennst mich doch, Hanna. Ich habe dir beigebracht, dass man den, der etwas anbietet, nicht vorschnell abweist.
 > 너는 나를 알잖니, 한나. 제안하는 사람을 성급히 내치지 말라고 가르친 게 나다.
@@ -744,7 +744,7 @@
 > 방금 그걸 직접 증명하셨네요.
 
 **KONRAD:** Gut gekontert. Aber überleg es dir. Der Kordon ist nicht tot, nur weil ein einzelner Mann fällt.
-> 잘 받아쳤구나. 하지만 생각해 보렴. 코르도네는 한 남자가 쓰러졌다고 죽지 않는다.
+> 잘 받아쳤구나. 하지만 생각해 보렴. 코르돈는 한 남자가 쓰러졌다고 죽지 않는다.
 
 **KONRAD:** Nehmt ihr mich fest, ohne meinen Teil des Registers, bleibt der Rest des Netzes im Dunkeln. Und es gibt Menschen, die sehr schnell handeln werden.
 > 내 몫의 명부 없이 나를 체포하면 나머지 연결망은 어둠 속에 남는다. 그리고 아주 빨리 움직일 사람들이 있다.
@@ -753,10 +753,10 @@
 > 위협으로 듣겠습니다.
 
 **HANNA:** Ich gebe sie weiter. Zugleich ist es ein Beleg, dass Sie den Kordon nicht nur kennen, sondern über ihn verfügen.
-> 그대로 전달하겠습니다. 동시에 당신이 코르도네를 알 뿐 아니라 좌지우지한다는 증거이기도 합니다.
+> 그대로 전달하겠습니다. 동시에 당신이 코르돈를 알 뿐 아니라 좌지우지한다는 증거이기도 합니다.
 
 **HANNA:** Ich gebe alles Wort für Wort weiter. Ich bitte Frau Maier, Ihrem Verteidiger das Gespräch zugänglich zu machen.
-> 전부 한 마디도 빼지 않고 전달하겠습니다. Maier 씨에게 변호인이 이 대화를 열람하게 해 달라고 부탁하고요.
+> 전부 한 마디도 빼지 않고 전달하겠습니다. 마이어 씨에게 변호인이 이 대화를 열람하게 해 달라고 부탁하고요.
 
 **KONRAD:** Du bist sogar jetzt noch gerecht zu mir. Es ist dieselbe Gründlichkeit, die ich an dir immer geschätzt habe.
 > 지금까지도 나에게 공정하구나. 내가 늘 높이 샀던 바로 그 철저함이다.
@@ -775,7 +775,7 @@
 2. Ein Foto?
    > 사진?
 3. Das stimmt, und es war richtig.
-   > 그렇게 말했고 맞는 말이었지.
+   > 그건 맞고, 옳은 말이었지.
 4. Ich schaffe das.
    > 해낼 수 있어.
 5. Nachfragen ist erlaubt, Täuschen nicht.
@@ -807,20 +807,20 @@
 
 | # | Deutsch | 한국어 |
 |---|---|---|
-| 1 | einen Beleg vorlegen | 증거를 제시하다 |
+| 1 | ein Blatt vorlegen | 서류(증거)를 제시하다 |
 | 2 | sich selbst belasten | 스스로 불리한 진술을 하다 |
 | 3 | die Belehrung nach Paragraf 136 | 형사소송법 제136조에 따른 고지 |
 | 4 | der Beschuldigte | 피의자 |
 | 5 | ein Ermittlungsverfahren einleiten | 수사 절차를 개시하다 |
 | 6 | nicht zur Sache aussagen | 사건에 대해 진술하지 않다 |
-| 7 | einen Verteidiger hinzuziehen | 변호인을 선임해 부르다 |
+| 7 | einen Anwalt hinzuziehen | 변호인을 부르다 |
 | 8 | die Einwilligung ist wirksam | 동의가 유효하다 |
 | 9 | etwas beschlagnahmen | 무언가를 압수하다 |
 | 10 | der Haftbefehl | 구속영장 |
 | 11 | das Zugriffsprotokoll | 접근 로그 |
 | 12 | einen Eintrag löschen | 기재를 삭제하다 |
 | 13 | der Begünstigte | 수익자 |
-| 14 | eine Verständigung treffen | 합의(양형 거래)를 맺다 |
+| 14 | eine Verständigung | 합의(양형 거래) |
 | 15 | etwas auf sich nehmen | 무언가를 떠안다 |
 | 16 | das Blatt wendet sich | 국면이 뒤바뀌다 |
 

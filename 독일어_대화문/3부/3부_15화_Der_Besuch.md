@@ -11,7 +11,7 @@
 ## 등장인물
 - **HANNA** — BND 요원. 위장 없이 자기 이름 «Becker»로 Seidel과 마주 앉는다.
 - **JUDITH** — 연방검찰 소속 법률가. 조사를 형식상 진행하고 고지·동의·조서를 맡는다. 한나와 du.
-- **SEIDEL** — 알테 카메라덴 원로, 전 슈타지 대위(암호명 «Falke»), 에너지 중개인. 정중하고 느린 말씨. 한나와 Sie.
+- **SEIDEL** — 카메라덴 원로, 전 슈타지 대위(암호명 «Falke»), 에너지 중개인. 정중하고 느린 말씨. 한나와 Sie.
 - **KONRAD** — BND 분석부장, 한나의 멘토. 한나와 du.
 - **NACHBARIN** — Seidel 이웃 주민(단역).
 - **BEDIENUNG** — 열차 식당칸 직원(단역).
@@ -555,10 +555,10 @@
 > 저와 점심을 같이 먹지 않는 사람들입니다. 그 이상은 얻지 못하십니다.
 
 **HANNA:** Dann frage ich offen: Gehören sie dem Kordon an?
-> 그럼 열린 질문으로 묻겠습니다. 그들은 코르도네 소속입니까?
+> 그럼 열린 질문으로 묻겠습니다. 그들은 코르돈 소속입니까?
 
 **SEIDEL:** Der Kordon hat keine Mitgliedsausweise.
-> 코르도네에는 회원증이 없습니다.
+> 코르돈에는 회원증이 없습니다.
 
 **HANNA:** Sondern was denn?
 > 그럼 뭡니까?
@@ -681,7 +681,7 @@
 > 고마워요, 제겐 큰 의미예요.
 
 **HANNA:** Er sagte noch: Der Kordon räumt zuerst die Kunst auf, dann die Papiere.
-> 하나 더 말했어요. 코르도네는 먼저 예술품, 그다음 서류를 정리한대요.
+> 하나 더 말했어요. 코르돈는 먼저 예술품, 그다음 서류를 정리한대요.
 
 **KONRAD:** Das klingt nach der Stiftung. Wir sollten wissen, was sie alles verwaltet.
 > 재단 얘기처럼 들리네. 재단이 뭘 다 관리하는지 알아봐야겠어.
@@ -825,7 +825,7 @@
 > «재단 미술 컬렉션, 보관: 취리히 창고.» 기후 보호 재단이 보통 갖는 건 아니지.
 
 **HANNA:** Genau das hat Seidel gemeint: Der Kordon räumt zuerst die Kunst auf.
-> 자이델이 말한 게 바로 이거야. 코르도네는 먼저 예술품을 정리한다고.
+> 자이델이 말한 게 바로 이거야. 코르돈는 먼저 예술품을 정리한다고.
 
 **JUDITH:** Echt mit Absicht?
 > 의도적이었다고 보는 거야?

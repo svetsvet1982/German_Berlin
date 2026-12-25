@@ -115,7 +115,7 @@
 > 보내는 사람은 누가 뭘 받는지 알게 돼.
 
 **HANNA:** Ich weiß. Das bespreche ich ja heute mit Konrad, Paul und Judith.
-> 알아. 오늘 콘라트, 파울, 유디트와 상의할게.
+> 알아. 오늘 콘라트, 폴, 유디트와 상의할게.
 
 **YUSUF:** Okay, einverstanden.
 > 좋아, 알겠어.
@@ -281,7 +281,7 @@
 > 자기 사람들 사이에 카나리아라니. 구식이지만 작동해. 다만 그걸로 신뢰가 닳아, 한나.
 
 **HANNA:** Das weiß ich, Paul. Am Ende erkläre ich es offen, als Standardverfahren, nicht als Verdacht.
-> 알아, 파울. 마지막에 의심이 아니라 표준 절차로서 공개적으로 설명할 거야.
+> 알아, 폴. 마지막에 의심이 아니라 표준 절차로서 공개적으로 설명할 거야.
 
 **JUDITH:** Dazu habe ich drei rechtliche Punkte. Erstens: Die Fassungen dürfen nur Informationen enthalten, die wir ohnehin offen ermitteln könnten.
 > 이에 대해 법적 사항이 세 가지 있어. 첫째, 버전에는 어차피 공개적으로 조사할 수 있는 정보만 담겨야 해.

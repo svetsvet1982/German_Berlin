@@ -28,11 +28,11 @@
 **HANNA:** Ja, ich lese. Was steht da?
 > 응, 읽는 중이야. 뭐라고 쓰여 있어?
 
-**JUDITH:** Die Verbotsverfügung steht seit sieben Uhr heute früh im Bundesanzeiger.
-> 금지 처분이 오늘 아침 7시부터 연방 관보에 올라 있어.
+**JUDITH:** Die Verbotsverfügung steht jetzt im Bundesanzeiger.
+> 금지 처분은 이제 연방 관보에 올라 있어.
 
 **HANNA:** Dann verbietet das Innenministerium die Gesellschaft, den Förderkreis, das Institut und die Alten Kameraden. Sind das alle Namen?
-> 그럼 내무부가 학회, 후원회, 연구소, 옛 동지들의 모임을 금지하는구나. 이름이 이게 전부야?
+> 그럼 내무부가 학회, 후원회, 연구소, 카메라덴의 모임을 금지하는구나. 이름이 이게 전부야?
 
 **JUDITH:** Nein, da sind noch elf Teilorganisationen und fünf Stiftungen.
 > 아니, 하부 조직 열한 곳과 재단 다섯 곳이 더 있어.
@@ -59,7 +59,7 @@
 > 아, 그렇구나. 그건 누가 원했어?
 
 **JUDITH:** Frau Pichler aus Wien wollte das.
-> 빈의 폴 변호사가 원했어.
+> 빈의 피히러 씨가 원했어.
 
 **HANNA:** Das ist gerecht, auch wenn es nichts heilt. Es ist halt ein Anfang.
 > 정당해, 아무것도 치유하진 못해도. 그래도 시작은 되니까.
@@ -101,7 +101,7 @@
 > 헌법보호청과 정보부가 감독과 제보자 보호를 위한 공동 위원회를 만들어야 해. 네가 함께해 주면 좋겠어.
 
 **HANNA:** Zwei Behörden, die sich misstrauen? Das ist mutig, Paul.
-> 서로 불신하는 두 기관이? 용감하네, 파울.
+> 서로 불신하는 두 기관이? 용감하네, 폴.
 
 **PAUL:** Es geht doch, wenn man die Eitelkeiten zu Hause lässt.
 > 허영을 집에 두고 오면 되잖아.
@@ -127,7 +127,7 @@
 > 당연하지. 목적도 적을까?
 
 **INES:** Ja, schreib: Einsichtnahme im Rahmen eines Ermittlungsverfahrens, im Beisein der Archivleitung.
-> 응, 이렇게 적어. 수사 절차의 일환으로서의 열람, 보관소장 입회 하에.
+> 응, 이렇게 적어. 수사 절차의 일환으로서의 열람, 보관소장 입회하에.
 
 **HANNA:** Verstanden. Und die Handschuhe?
 > 알겠어. 장갑은?
@@ -237,7 +237,7 @@
 > 첫 줄. 1991년 2월 12일, 라인마인 신탁, 12만 마르크, 바젤 경유.
 
 **INES:** Unterschrieben mit "Dr. K. Aurich".
-> 서명은 "아우리히 K. 박사".
+> 서명은 "Dr. K. Aurich".
 
 **HANNA:** Das ist Aurichs Vater. Die Oberlängen sind so steil wie im Vertrag aus Zug, nur der Strich ist fester.
 > 아우리히의 아버지네. 윗부분 획이 추크의 계약서만큼 가파른데, 선만 더 단단해.
@@ -245,11 +245,11 @@
 **INES:** Zeile acht: Gerhard Seidel, fünfzigtausend Mark, März zweiundneunzig.
 > 여덟째 줄. 게르하르트 자이델, 5만 마르크, 1992년 3월.
 
-**HANNA:** Also hat Seidel schon kurz nach der Wende Geld genommen. Im Gerichtsflur hat er das noch bestritten.
-> 자이델은 장벽 붕괴 직후 이미 돈을 받았구나. 법원 복도에서는 부인했는데.
+**HANNA:** Also hat Seidel schon kurz nach der Wende Geld genommen. Im Gerichtsflur hat er davon kein Wort gesagt.
+> 자이델은 장벽 붕괴 직후 이미 돈을 받았구나. 법원 복도에서는 그 얘기를 한마디도 안 했는데.
 
 **INES:** Zeile fünfzehn: Gerda Hollweg, Konrad Weiß' Großmutter, vierundneunzig als Treuhänderin eingetragen.
-> 열다섯째 줄. 콘라트 바이스의 외할머니 게르다 홀베크, 94년 수탁자로 등록.
+> 열다섯째 줄. 콘라트 바이스의 할머니 게르다 홀베크, 94년 수탁자로 등록.
 
 **HANNA:** Warte mal. Ich will die Handschriften nach einem festen Schema vergleichen.
 > 잠깐만. 필적을 정해진 틀로 비교하고 싶어.
@@ -355,7 +355,7 @@
 > 그건 실수였어, 솔직히. 그 말을 하고 싶었어.
 
 **HANNA:** Danke, Paul. Ich habe Informationen auch länger zurückgehalten, als nötig war.
-> 고마워, 파울. 나도 필요 이상으로 오래 정보를 쥐고 있었어.
+> 고마워, 폴. 나도 필요 이상으로 오래 정보를 쥐고 있었어.
 
 **HANNA:** Wir sind beide nicht unschuldig. Vielleicht ist das eine gute Grundlage.
 > 우리 둘 다 결백하진 않아. 그게 좋은 토대일지도 몰라.
@@ -449,16 +449,16 @@
 **HANNA:** Danke für die Beratung. Sie haben mir die Auswahl leicht gemacht.
 > 상담 감사해요. 고르기 쉽게 도와주셨어요.
 
-## Szene 7 — Spreeufer am Kiosk · früher Abend, Yusuf
+## Szene 7 — Spreeufer am Kiosk · Nachmittag, Yusuf
 
 **YUSUF:** Da bist du ja, die Pflichtbewusste. Ich habe schon bestellt.
-> 왔네, 책임감 투철한 분. 이미 주문해 놨어.
+> 왔네요, 책임감 투철한 분. 이미 주문해 놨어요.
 
 **HANNA:** Wirklich? Was denn?
 > 정말? 뭘?
 
 **YUSUF:** Currywurst. Ich hoffe, du magst sie, sonst bin ich heute Abend der Einzige, der glücklich wird.
-> 커리부어스트. 좋아하길 바라, 아니면 오늘 저녁 행복한 건 나 혼자야.
+> 커리부어스트요. 좋아하길 바라요, 아니면 오늘 저녁 행복한 건 저 혼자예요.
 
 **KIOSKBESITZER:** Zwei Currywürste, eine mit Pommes, eine ohne, und zwei Getränke. Das macht zwölf Euro dreißig.
 > 커리부어스트 둘, 하나는 감자튀김 포함, 하나는 없이, 음료 둘이에요. 12유로 30센트입니다.
@@ -473,10 +473,10 @@
 > 오늘 이미 비유적으로 무거운 걸 충분히 먹었거든요.
 
 **YUSUF:** Komm, wir setzen uns auf die Mauer. Da ist die Aussicht am besten.
-> 가자, 담벼락에 앉자. 전망이 제일 좋아.
+> 가요, 담벼락에 앉아요. 전망이 제일 좋아요.
 
 **YUSUF:** Und jetzt erzähl: Hast du unterschrieben?
-> 이제 말해 봐. 서명했어?
+> 이제 말해 봐요. 서명했어요?
 
 **HANNA:** Ja, doch. Ich bleibe im Dienst.
 > 응, 맞아. 조직에 남아.
@@ -488,39 +488,39 @@
 > 그건 문서로 분명히 받았어.
 
 **YUSUF:** Ich habe es geahnt. Du hältst es nicht aus, wenn jemand anderes die Aufsicht schlecht macht.
-> 그럴 줄 알았어. 누가 감독을 엉망으로 하는 걸 넌 못 견디잖아.
+> 그럴 줄 알았어요. 누가 감독을 엉망으로 하는 걸 한나는 못 견디잖아요.
 
 **HANNA:** Vielleicht. Und du? Was ist mit der Beratungsfirma, die dir das Doppelte geboten hat?
 > 어쩌면. 너는? 두 배를 제시한 컨설팅 회사는 어떻게 됐어?
 
 **YUSUF:** Na ja, abgesagt.
-> 그냥, 거절했어.
+> 그냥, 거절했어요.
 
 **HANNA:** Echt? Warum?
 > 진짜? 왜?
 
 **YUSUF:** Ich prüfe lieber für wenig Geld etwas Sinnvolles, als für viel Geld Dinge, die ich nicht mehr ansehen könnte.
-> 많은 돈으로 차마 못 볼 일을 하느니 적은 돈으로 의미 있는 걸 검증하는 게 나아.
+> 많은 돈으로 차마 못 볼 일을 하느니 적은 돈으로 의미 있는 걸 검증하는 게 나아요.
 
 **HANNA:** Das ist die vernünftigste Entscheidung seit Langem. Ich dachte, du endest als Millionär auf den Malediven.
 > 오랜만에 가장 현명한 결정이야. 난 네가 몰디브의 백만장자로 끝날 줄 알았어.
 
 **YUSUF:** Das hebe ich mir für die Rente auf. Außerdem muss ja jemand die Witze erzählen, während du dich mit Gremien herumschlägst.
-> 그건 연금 때를 위해 아껴 둘게. 게다가 네가 위원회와 씨름하는 동안 누군가는 농담을 해야지.
+> 그건 연금 때를 위해 아껴 둘게요. 게다가 한나가 위원회와 씨름하는 동안 누군가는 농담을 해야죠.
 
 **YUSUF:** Einen weniger pro Sitzung, versprochen.
-> 회의마다 하나씩 덜, 약속해.
+> 회의마다 하나씩 덜, 약속해요.
 
 **HANNA:** Ein Witz weniger ist ein guter Preis für ein paar Jahre Vernunft.
 > 농담 하나 덜 듣는 건 몇 년의 이성을 위해 괜찮은 값이야.
 
 **YUSUF:** Und wenn es zu ernst wird, melde dich. Mein Archiv an schlechten Witzen öffne ich nur im Notfall.
-> 너무 심각해지면 연락해. 썰렁한 농담 보관소는 비상시에만 열거든.
+> 너무 심각해지면 연락해요. 썰렁한 농담 보관소는 비상시에만 열거든요.
 
 **HANNA:** Danke, Yusuf. Ich muss aber los.
 > 고마워, 유수프. 이제 가야 해.
 
-## Szene 8 — Renates Küche in Pankow · Nachmittag, Vorbereitung
+## Szene 8 — Renates Küche in Pankow · später Nachmittag, Vorbereitung
 
 **RENATE:** Da bist du ja, Kind. Ich habe uns Tee gemacht, mit Pfefferminze.
 > 왔구나, 얘야. 박하차를 끓였어.
@@ -573,7 +573,7 @@
 **RENATE:** Der Stein hat bestimmt Moos angesetzt.
 > 비석에 분명 이끼가 꼈을 거야.
 
-## Szene 9 — Friedhof Pankow · später Nachmittag, am Grab
+## Szene 9 — Friedhof Pankow · früher Abend, am Grab
 
 **FRIEDHOFSWÄRTER:** Guten Tag, die Damen. Brauchen Sie denn Wasser für das Grab?
 > 안녕하세요, 부인들. 묘에 뿌릴 물이 필요하세요?
@@ -659,8 +659,8 @@
 **RENATE:** Das ist mehr, als ich zu hoffen gewagt habe. Komm, wir gießen die Pflanzen.
 > 감히 바란 것보다 큰 말이구나. 자, 식물에 물을 주자.
 
-**RENATE:** Hast du Seidel in der Haft gesprochen? Hat er etwas zu mir gesagt?
-> 감옥에서 자이델과 얘기했니? 나에 관해 뭐라고 하든?
+**RENATE:** Hast du Seidel im Gerichtsflur gesprochen? Hat er etwas zu mir gesagt?
+> 법원 복도에서 자이델과 얘기했니? 나에 관해 뭐라고 하든?
 
 **HANNA:** Er hat sich auf Befehle berufen, wie die meisten eben.
 > 대부분이 그렇듯 명령을 내세웠어요.
@@ -689,7 +689,7 @@
 ## Szene 10 — Magazin 7, Stasi-Unterlagen-Archiv · Abend, die letzte Seite
 
 **INES:** Du bist zurück, und es ist schon nach sieben. Ich habe das Magazin offen gehalten.
-> 돌아왔구나, 벌써 7시가 넘었어. 서고만 혼자 열어 뒀어.
+> 돌아왔구나, 벌써 7시가 넘었어. 서고를 열어 뒀어.
 
 **INES:** Lesen wir die letzte Seite jetzt?
 > 마지막 쪽, 지금 읽을까?
@@ -745,8 +745,8 @@
 **HANNA:** Lies den Vermerk bitte erst mal langsam vor, unter der Lampe.
 > 비고를 우선 램프 아래에서 천천히 읽어 줘.
 
-**INES:** Eine Beobachtung noch: Die Tinte ist ein blaues Eisengallus-Gemisch, vor den Siebzigern üblich.
-> 한 가지 더 관찰했어. 잉크는 푸른 철담즙 혼합물이고 70년대 이전에 흔했어.
+**INES:** Eine Beobachtung noch: Die Tinte ist eine blaue Eisengallustinte, vor den Siebzigern üblich.
+> 한 가지 더 관찰했어. 잉크는 푸른 철 몰식자 잉크이고 70년대 이전에 흔했어.
 
 **INES:** Das Papier ist aber jünger. Ich weiß nicht, ob das ein Widerspruch oder ein Nachtrag ist.
 > 그런데 종이는 더 최근 거야. 모순인지 나중에 덧붙인 건지 모르겠어.

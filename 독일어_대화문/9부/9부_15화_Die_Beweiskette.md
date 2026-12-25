@@ -5,13 +5,13 @@
 - 난이도: B1–C1 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 증거 보전 연쇄(chain of custody) — 압수 조서, 증거물 번호·봉인·해시값, 인수·인계 서명으로 증거의 동일성과 무결성을 입증
 - 일상 대화 장면: Szene 5 (모아비트 법원 구내 카페 주문)과 Szene 6 (한나가 어머니에게 거는 전화)
-- 이전 화 요약: 14화 «Das Glasbüro» — 한나는 카나리 변형 목록, 서고 접근 삭제 기록, 8부 기록 삭제 시각, 런던 등기, 가계 기록을 차례로 제시하며 Konrad와 마주했다. 형사소송법 제136조 고지가 이루어졌고, Konrad는 유리를 불투명하게 바꾼 뒤 "내 이름이 아니라 내 명부가 열쇠"라며 거래를 제안했다.
+- 이전 화 요약: 14화 «Das Glasbüro» — 한나는 카나리 변형 목록, 서고 접근 삭제 기록, 바르샤바·리가 피해자 기록 삭제 시각, 런던 등기, 가계 기록을 차례로 제시하며 Konrad와 마주했다. 형사소송법 제136조 고지가 이루어졌고, Konrad는 유리를 불투명하게 바꾼 뒤 "내 이름이 아니라 내 명부가 열쇠"라며 거래를 제안했다.
 - 다음 화 후크(10부로): 발트 국경에서 가짜 사건의 첫 신호가 오고, Konrad가 "그건 이미 시작됐어"라고 말한다.
 
 ## 등장인물
 - **HANNA** — Hanna Becker, BND 요원. 거래를 거부하고 절차를 택한다.
 - **JUDITH** — Judith Maier, 연방검찰 법률가. 증거 보전과 압수 절차를 지휘한다.
-- **KONRAD** — Konrad Weiß, 체포되는 BND 분석부장. 코르도네 설립자 Hollweg의 외손자.
+- **KONRAD** — Konrad Weiß, 체포되는 BND 분석부장. 코르돈 설립자 Hollweg의 외손자.
 - **PAUL** — Paul Hartmann, 연방헌법보호청 방첩 담당. 체포와 호송을 맡는다.
 - **YUSUF** — Yusuf Demir, BND 분석가. 디지털 증거 보전과 발트 신호 분석을 맡는다.
 - **RENATE** — Renate Becker, 한나의 어머니. 전화로 등장한다.
@@ -42,8 +42,8 @@
 **HANNA:** Wieso denn? Du hast doch nur vor der Tür gestanden.
 > 왜? 넌 문 앞에 서 있기만 했잖아.
 
-**PAUL:** Eben. Ich habe mir auf die Zunge gebissen.
-> 그러니까. 혀를 깨물었다니까.
+**PAUL:** Eben deshalb. Ich habe mir auf die Zunge gebissen.
+> 바로 그래서야. 혀를 깨물었다니까.
 
 **PAUL:** Gern hätte ich die Tasse geschnappt.
 > 찻잔을 확 낚아채고 싶었다니까.
@@ -108,7 +108,7 @@
 **HANNA:** Ich will doch dabei sein, wenn wir sein Büro durchsuchen.
 > 그의 사무실을 수색할 때 저도 있고 싶어요.
 
-**HANNA:** Nicht aus Rache, eben nur damit nichts versehentlich verändert wird.
+**HANNA:** Nicht aus Rache, nur damit nichts versehentlich verändert wird.
 > 복수가 아니라, 뭐 하나 우연히 바뀌지 않게 하려는 것뿐이에요.
 
 **JUDITH:** Das ist schon zulässig, solange Sie nichts anfassen und Ihre Anwesenheit im Protokoll steht.
@@ -117,16 +117,16 @@
 **PAUL:** Und was ist mit seinen Verstecken?
 > 그럼 그의 은신처는?
 
-**JUDITH:** Das lösen wir nur mit Beweisen und Geduld. Wir werten eben Konten, Telefone und Reisen aus.
+**JUDITH:** Das lösen wir nur mit Beweisen und Geduld. Wir werten Konten, Telefone und Reisen aus.
 > 증거와 인내로만 풀 수 있어요. 계좌, 전화, 여행 기록을 분석하죠.
 
 **JUDITH:** Das dauert halt länger als ein Geständnis, hält aber vor Gericht.
 > 자백보다 오래 걸리지만 법정에서 버텨요.
 
-## Szene 2 — Das Glasbüro, Durchsuchung · 유리 사무실 수색, 10시 30분
+## Szene 2 — Das Glasbüro, Durchsuchung · 유리 사무실 수색, 10시 40분
 
 **JUDITH:** Herr Weiß, ich bin Judith Maier von der Bundesanwaltschaft.
-> Weiß 씨, 연방검찰의 Judith Maier입니다.
+> Weiß 씨, 연방검찰의 유디트 마이어입니다.
 
 **JUDITH:** Ich übergebe Ihnen den Durchsuchungsbeschluss des Ermittlungsrichters beim Bundesgerichtshof. Bitte lesen Sie ihn.
 > 연방대법원 수사판사의 수색 영장을 전달합니다. 읽어 주세요.
@@ -141,7 +141,7 @@
 > 그럼 먼저 방을 확보하고, 수납장은 그가 오면 수색하겠어요.
 
 **YUSUF:** Frau Maier, ich melde den Computer an der Wand. Er ist an, und es läuft ja ein Programm.
-> Maier 씨, 벽 쪽 컴퓨터 보고드립니다. 켜져 있고 프로그램이 실행 중이에요.
+> 마이어 씨, 벽 쪽 컴퓨터 보고드립니다. 켜져 있고 프로그램이 실행 중이에요.
 
 **JUDITH:** Und was haben Sie vor?
 > 어떻게 할 생각이죠?
@@ -155,7 +155,7 @@
 **JUDITH:** Flüchtige Daten im Arbeitsspeicher verschwinden, wenn man den Strom abschaltet. Erst fotografieren, dann sichern.
 > 메모리의 휘발성 데이터는 전원을 끄면 사라져요. 먼저 촬영하고 그다음에 보전하세요.
 
-**YUSUF:** Eine Schreibsperre davor, eben damit beim Kopieren nichts verändert wird.
+**YUSUF:** Eine Schreibsperre davor, damit beim Kopieren nichts verändert wird.
 > 복사할 때 아무것도 바뀌지 않도록 쓰기 방지 장치를 먼저 연결해요.
 
 **YUSUF:** Danach rechne ich die Prüfsumme aus und schreibe sie aufs Formular. Wollen Sie mitlesen?
@@ -180,7 +180,7 @@
 > 증거의 가치가 떨어져요. 사슬의 오류는 유리의 금과 같아요.
 
 **KONRAD:** Eine hübsche Rede, Frau Maier.
-> 멋진 연설이었소, Maier 씨.
+> 멋진 연설이었소, 마이어 씨.
 
 **JUDITH:** Kein Kompliment, Herr Weiß.
 > 칭찬 아니에요, Weiß 씨.
@@ -250,7 +250,7 @@
 **EBERLE:** Es war kein Gerede. Ich hatte vor einem Jahr schon einen Verdacht, den ich nicht beweisen konnte.
 > 푸념이 아니었어요. 1년 전에 이미 증명할 수 없는 의심이 있었어요.
 
-**EBERLE:** Unterlagen verschwanden aus meinem Bereich, und immer lag eben Konrads Genehmigung dazwischen.
+**EBERLE:** Unterlagen verschwanden aus meinem Bereich, und immer lag Konrads Genehmigung dazwischen.
 > 제 영역에서 문서가 사라졌는데 늘 Konrad의 허가가 사이에 있었죠.
 
 **HANNA:** Ich hätte Ihnen mal zuhören sollen. Das tut mir aufrichtig leid.
@@ -272,19 +272,19 @@
 > 좋은 말이네요. 그럼 이제 «Sie»는 그만둘까요?
 
 **EBERLE:** Gern. Ich heiße Thomas. Aber nenn mich bitte nicht Tom, das durfte doch nur mein Bruder.
-> 좋아요. 나는 Thomas야. 하지만 Tom은 말아 줘, 그건 형만 불렀거든.
+> 좋아. 나는 Thomas야. 하지만 Tom은 말아 줘, 그건 형만 불렀거든.
 
 **HANNA:** Abgemacht, Thomas. Und danke dir.
-> 좋아, Thomas. 고마워.
+> 그래요, Thomas. 고마워요.
 
 **EBERLE:** Eine Frage noch, Hanna. Wer unterschreibt jetzt meine Reisen, wenn Konrad weg ist?
 > 하나만 더, 한나. Konrad가 사라졌으니 이제 누가 내 출장에 서명하지?
 
 **HANNA:** Vorläufig der Präsident selbst.
-> 당분간은 청장님이 직접 해.
+> 당분간은 청장님이 직접 해요.
 
 **HANNA:** Wichtig ist doch, dass jede Entscheidung der letzten Monate geprüft wird, auch die harmlosen.
-> 중요한 건 지난 몇 달의 모든 결정이 검토된다는 거야, 무해해 보이는 것도.
+> 중요한 건 지난 몇 달의 모든 결정이 검토된다는 거예요, 무해해 보이는 것도요.
 
 **EBERLE:** Dann habe ich viel zu lesen. Gut, dass es wenigstens meine eigenen Akten sind.
 > 그럼 읽을 게 많겠네. 적어도 내 서류라서 다행이야.
@@ -292,49 +292,49 @@
 ## Szene 4 — Hauptflur der Dienststelle · 본부 복도, 13시 20분
 
 **YUSUF:** Die letzte Festplatte ist versiegelt. Dr. Rauch hat jede Siegelnummer gegengezeichnet.
-> 마지막 하드 디스크도 봉인했어. Rauch 박사가 봉인 번호마다 부서했고.
+> 마지막 하드 디스크도 봉인했어요. Rauch 박사가 봉인 번호마다 연서했고요.
 
 **HANNA:** Wie viele Asservate sind das insgesamt?
 > 증거물이 전부 몇 개야?
 
 **YUSUF:** Vierundzwanzig, vom Safe bis zum Smartphone.
-> 스물네 개, 금고부터 스마트폰까지.
+> 스물네 개요, 금고부터 스마트폰까지.
 
 **HANNA:** Wer trägt die Kisten zum Wagen?
 > 상자는 누가 차까지 옮겨?
 
 **YUSUF:** Zwei Beamte des Bundeskriminalamts, in Anwesenheit von Frau Maier.
-> 연방범죄수사청 직원 둘이, Maier 씨 입회 하에.
+> 연방범죄수사청 직원 둘이 마이어 씨 입회하에 옮겨요.
 
-**YUSUF:** Jede Kiste hat ein Etikett mit Nummer, Fundort, Name und Uhrzeit. Die Übergabe unterschreibe ich halt selbst.
-> 상자마다 번호, 발견 장소, 이름, 시각이 적힌 라벨이 있어. 운전자 인수증은 내가 직접 서명해.
+**YUSUF:** Jede Kiste hat ein Etikett mit Nummer, Fundort, Name und Uhrzeit. Die Übergabe unterschreibe ich selbst.
+> 상자마다 번호, 발견 장소, 이름, 시각이 적힌 라벨이 있어요. 인계는 제가 직접 서명하고요.
 
 **HANNA:** Und wenn sie im Stau stehen? Kommt dann jemand an die Kisten?
 > 정체에 걸리면? 누가 상자에 접근할 수 있지 않을까?
 
 **YUSUF:** Nein, ein Begleitfahrzeug fährt mit, die Türen sind versiegelt, und es gibt ja ein Fahrtenprotokoll.
-> 아니, 호송 차량이 따라가고 문은 봉인돼 있고 운행 기록도 있잖아.
+> 아뇨, 호송 차량이 따라가고 문은 봉인돼 있고 운행 기록도 있잖아요.
 
 **YUSUF:** Ein Siegel reißt unwiderruflich. Das sieht man sofort.
-> 봉인은 한 번 뜯으면 되돌릴 수 없어. 바로 눈에 띄지.
+> 봉인은 한 번 뜯으면 되돌릴 수 없어요. 바로 눈에 띄죠.
 
 **HANNA:** Dann haben wir also alles getan. Mehr als Namen, Zeiten und Unterschriften kann man einem Beweis nicht geben.
-> 그럼 할 건 다 했네. 이름, 시각, 서명 말고 증거에 줄 수 있는 건 없으니까.
+> 그럼 할 건 다 했네. 이름, 시각, 서명보다 더 증거에 줄 수 있는 건 없으니까.
 
 **YUSUF:** Na, weißt du, was komisch ist? Gestern hätte ich das trockene Bürokratie genannt.
-> 이상한 거 알아? 어제만 해도 메마른 관료주의라고 했을 거야.
+> 이상한 거 알아요? 어제만 해도 메마른 관료주의라고 했을 거예요.
 
 **YUSUF:** Heute finde ich, es ist das Schönste, was man für die Wahrheit tun kann.
-> 오늘은 진실을 위해 할 수 있는 가장 아름다운 일 같아.
+> 오늘은 진실을 위해 할 수 있는 가장 아름다운 일 같아요.
 
-**HANNA:** Also sind wir jetzt verdorben. Gehen wir essen? Um halb vier muss ich im Kriminalgericht in Moabit sein.
-> 그럼 우리 둘 다 물들었네. 밥 먹으러 갈까? 3시 반에 모아비트 형사법원에 가 있어야 해.
+**HANNA:** Also sind wir jetzt verdorben. Aber jetzt los: Um halb vier muss ich im Kriminalgericht in Moabit sein.
+> 그럼 우리 둘 다 물들었네. 이제 가자, 3시 반에 모아비트 형사법원에 가 있어야 해.
 
-**YUSUF:** Klar, ich bringe dich zum Eingang.
-> 좋아, 입구까지 데려다줄게.
+**YUSUF:** Dann bringe ich dich zum Eingang.
+> 그럼 입구까지 데려다줄게요.
 
 **YUSUF:** Danach vergleiche ich die Prüfsummen der Kopien. Eine unlesbare Kopie ist so gut wie keine.
-> 그다음 사본의 체크섬을 대조해야 해. 못 읽는 사본은 없는 거나 마찬가지니까.
+> 그다음 사본의 체크섬을 대조해야 해요. 못 읽는 사본은 없는 거나 마찬가지니까요.
 
 ## Szene 5 — Kriminalgericht Moabit, Café · 모아비트 형사법원 구내 카페, 14시 50분
 
@@ -371,8 +371,8 @@
 **JUDITH:** Um sechzehn Uhr. Nach Paragraf 115a der Strafprozessordnung muss er spätestens am Tag nach der Festnahme vorgeführt werden.
 > 16시요. 형사소송법 제115a조에 따라 늦어도 체포 다음 날까지 인치되어야 해요.
 
-**JUDITH:** Wenn der Richter weiter entfernt ist.
-> 판사가 더 멀리 있으면요.
+**JUDITH:** Das ist nur die Höchstfrist.
+> 그건 최장 기한일 뿐이에요.
 
 **HANNA:** Und was passiert dann dort?
 > 그럼 거기서는 어떻게 되죠?
@@ -502,7 +502,7 @@
 > 조서를 위해 말씀드립니다. 피의자는 Konrad Ludwig Weiß, 1964년 11월 11일 함부르크에서 Konrad Ludwig Hollweg로 태어났습니다.
 
 **JUDITH:** Er ist Enkel von Ludwig Hollweg, dem Gründer des Kordon. Herr Weiß, stimmen die Personalien?
-> 코르도네 설립자 Ludwig Hollweg의 외손자입니다. Weiß 씨, 인적 사항이 맞습니까?
+> 코르돈 설립자 Ludwig Hollweg의 외손자입니다. Weiß 씨, 인적 사항이 맞습니까?
 
 **KONRAD:** Die Angaben zur Person sind richtig.
 > 인적 사항은 맞소.
@@ -591,25 +591,25 @@
 > 외무부와 군방첩청에 알렸고, 두 곳 모두 라트비아와 리투아니아 국경의 경계를 높이고 있어.
 
 **YUSUF:** Hanna, ich habe etwas auf dem Bildschirm, das ich nicht gern zeige.
-> 한나, 보여 주기 싫은 게 화면에 떴어.
+> 한나, 보여 주기 싫은 게 화면에 떴어요.
 
 **HANNA:** Was denn?
 > 뭔데?
 
 **YUSUF:** Bei der lettischen Grenzpolizei ist gerade ein Alarm eingegangen. Ein Zwischenfall an einem Übergang im Südosten.
-> 방금 라트비아 국경경찰에 경보가 들어왔어. 남동쪽 검문소에서 사고야.
+> 방금 라트비아 국경경찰에 경보가 들어왔어요. 남동쪽 검문소에서 사고가 났어요.
 
 **YUSUF:** Zwei Verletzte, Schüsse, Uniformen ohne Abzeichen.
-> 부상자 둘, 총성, 휘장 없는 군복.
+> 부상자 둘, 총성, 휘장 없는 군복이요.
 
 **HANNA:** Wie sicher ist die Meldung? Gibt es eine zweite Quelle?
 > 그 보고가 얼마나 확실해? 두 번째 출처가 있어?
 
 **YUSUF:** Bisher nicht. Der Kanal ist mir aus den normalen Behördenwegen unbekannt.
-> 아직은 없어. 정상적인 관청 경로에서는 처음 보는 채널이야.
+> 아직은 없어요. 정상적인 관청 경로에서는 처음 보는 채널이에요.
 
 **YUSUF:** Die Tatzeit passt auch nicht zum Zeitstempel. Es kann ein Fehler sein, aber er sieht sehr sorgfältig gemacht aus.
-> 사건 시각도 타임스탬프와 안 맞아. 오류일 수 있지만 오류치고는 아주 공들인 것 같아.
+> 사건 시각도 타임스탬프와 안 맞아요. 오류일 수 있지만 오류치고는 아주 공들인 것 같아요.
 
 **JUDITH:** Dann behandeln wir sie wie ein Beweismittel, nicht wie eine Tatsache.
 > 그럼 사실이 아니라 증거로 다루죠.
@@ -618,7 +618,7 @@
 > Demir 씨, 메타데이터와 타임스탬프와 함께 보전하고, 누구에게서 언제 받았는지 기록하세요.
 
 **HANNA:** Er hat es gewusst. In der Zelle schwieg er.
-> 그는 알고 있었어요. 방에서는 입을 닫았고요.
+> 그는 알고 있었어요. 유치장에서는 입을 닫았고요.
 
 **HANNA:** Und trotzdem kommt es genau nach der Festnahme.
 > 그런데도 체포 직후 정확히 맞춰 나타났어요.
@@ -639,13 +639,13 @@
 > 제가 압박했다고 그가 말하지 못하게 하려고요.
 
 **JUDITH:** Dafür sorge ich. Herr Lindner begleitet Sie, und er zeichnet die Frage vorher gegen.
-> 그건 제가 책임지죠. Lindner 씨가 동행하고 질문은 미리 그가 부서해요.
+> 그건 제가 책임지죠. Lindner 씨가 동행하고 질문은 미리 그가 연서해요.
 
-**PAUL:** Ich fliege mit nach Riga zum Präsidium der Grenzpolizei, sobald der Flug bestätigt ist.
-> 비행이 확정되면 나는 리가 국경경찰 본부로 함께 갈게.
+**PAUL:** Ich fliege nach Riga zum Präsidium der Grenzpolizei, sobald der Flug bestätigt ist.
+> 비행이 확정되면 나는 리가 국경경찰 본부로 갈게.
 
 **HANNA:** Dann komme ich nach, sobald die Frage an Weiß beantwortet ist. Yusuf, du bleibst hier und sicherst alles auf unseren Servern.
-> 그럼 Weiß의 답이 나오는 대로 뒤따를게요. Yusuf, 넌 여기서 우리 서버의 모든 걸 보전해 줘.
+> 그럼 Weiß의 답이 나오는 대로 뒤따를게. Yusuf, 넌 여기서 우리 서버의 모든 걸 보전해 줘.
 
 ## Szene 9 — Untersuchungshaftanstalt, Besucherraum · 미결 구금 시설 면회실, 20시
 
@@ -689,7 +689,7 @@
 > 그럼 우리 둘 다 옳고, 그게 바로 진짜 비극이에요.
 
 **HANNA:** Ich gebe Ihre Antwort vollständig an Frau Maier weiter. Ich verhandle mit niemandem, der mir einen Gefallen schuldet.
-> 당신의 대답은 Maier 씨에게 전부 전달하겠어요. 저는 제게 빚진 누구와도 협상하지 않아요.
+> 당신의 대답은 마이어 씨에게 전부 전달하겠어요. 저는 제게 빚진 누구와도 협상하지 않아요.
 
 **KONRAD:** Wenn morgen die Zeitung erscheint, wirst du bereuen, nicht zugehört zu haben. Ich wünsche dir, dass es dir erspart bleibt.
 > 내일 신문이 나오면 귀 기울이지 않은 걸 후회하게 될 거다. 네게 그 일이 면제되길 바란다.
@@ -698,7 +698,7 @@
 > 답변 감사합니다, Weiß 씨. Lindner 박사님, 저는 지금 20시 14분에 면담을 떠납니다.
 
 **LINDNER:** Ich zeichne gegen. Er sprach freiwillig.
-> 제가 부서합니다. 자발적으로 말했습니다.
+> 제가 연서합니다. 자발적으로 말했습니다.
 
 **KONRAD:** Gute Nacht, Hanna. Tee nicht vergessen.
 > 잘 가라, 한나. 차 잊지 마라.
@@ -706,52 +706,53 @@
 ## Szene 10 — Vor der Haftanstalt · 구금 시설 앞, 밤
 
 **YUSUF:** Da bist du. Ich habe dir einen Kaffee mitgebracht, mit Zucker, und kein einziges kluges Wort. Wie war es?
-> 왔구나. 설탕 넣은 커피를 가져왔어, 똑똑한 말은 한마디도 없이. 어땠어?
+> 왔네요. 설탕 넣은 커피 가져왔어요, 똑똑한 말은 한마디도 없이요. 어땠어요?
 
 **HANNA:** Er sagt, es habe längst begonnen. Ein Anlass, der nie stattgefunden hat und morgen in jeder Zeitung steht. Ich habe jedes Wort aufgeschrieben.
 > 이미 오래전에 시작됐대. 한 번도 일어난 적 없는 구실이 내일 모든 신문에 실릴 거라고. 한 마디도 빠짐없이 적었어.
 
 **YUSUF:** Dann machen wir daraus eine Beweiskette. Ich habe den Alarm aus Lettland ja schon gesichert.
-> 그럼 그걸 증거 사슬로 만들자. 라트비아 경보는 이미 보전해 뒀어.
+> 그럼 그걸 증거 사슬로 만들어요. 라트비아 경보는 이미 보전해 뒀어요.
 
 **YUSUF:** Die Spur führt zu einem Server in einem Rechenzentrum in Riga. Er gehört einer Firma, die zwei Wochen vor dem Vorfall gegründet wurde.
-> 흔적은 리가 데이터센터의 서버로 이어져. 사건 2주 전에 설립된 회사 소유야.
+> 흔적은 리가 데이터센터의 서버로 이어져요. 사건 2주 전에 설립된 회사 소유예요.
 
 **HANNA:** Zwei Wochen vorher? Dann ist es doch keine Panne, sondern eine sorgfältig vorbereitete Inszenierung.
 > 2주 전이라고? 그럼 사고가 아니라 공들여 준비한 연출이네.
 
 **YUSUF:** Und weißt du, wer die Firma gegründet hat? Ein Notar aus Wien.
-> 누가 회사를 세웠는지 알아? 빈의 공증인이야.
+> 누가 회사를 세웠는지 알아요? 빈의 공증인이에요.
 
 **YUSUF:** Wenn ich die Spur richtig lese, arbeitet er für dieselbe Kanzlei wie unser Freund Dr. Falk.
-> 내가 제대로 읽었다면 우리 친구 Falk 박사와 같은 사무소에서 일해.
+> 제가 제대로 읽었다면 우리 친구 Falk 박사와 같은 사무소에서 일해요.
 
 **HANNA:** Dann ist der Kordon schon wieder einen Schritt vor uns. Aber diesmal haben wir einen Vorteil.
-> 그럼 코르도네가 또 한 걸음 앞섰네. 하지만 이번엔 이점이 있어.
+> 그럼 코르돈가 또 한 걸음 앞섰네. 하지만 이번엔 이점이 있어.
 
 **HANNA:** Wir haben ja gelernt, wie es aussieht, wenn sie arbeiten.
 > 그들이 움직이면 어떻게 보이는지 우리가 배웠잖아.
 
 **YUSUF:** Nach Hause oder zu Judith?
-> 집에 갈래, Judith한테 갈래?
+> 집에 갈래요, 유디트한테 갈래요?
 
 **HANNA:** Zu Judith, die Antwort ins Protokoll.
-> Judith한테. 답변을 조서에 넣어야 해.
+> 유디트한테. 답변을 조서에 넣어야 해.
 
 **HANNA:** Danach rufe ich meine Mutter an und singe ihr den Reim vor, auch wenn ich schief singe.
 > 그다음엔 어머니께 전화해서 그 노래를 불러 드릴래, 내가 음이 틀려도.
 
 **YUSUF:** Dann gehe ich mit dir. Das Glashaus ist zerbrochen, Hanna. Aber wer weiß, wie viele noch stehen.
-> 그럼 같이 갈게. 유리 집은 깨졌어, 한나. 하지만 아직 몇 채나 서 있는지는 누가 알겠어.
+> 그럼 같이 가요. 유리 집은 깨졌어요, 한나. 하지만 아직 몇 채나 서 있는지는 누가 알겠어요.
 
 **HANNA:** Dann sehen wir sie uns eben nacheinander an, und jeder Stein, den man darin findet, bekommt eine Nummer und ein Siegel.
 > 그럼 하나씩 살펴보자, 그 안에서 발견되는 돌마다 번호와 봉인이 붙도록.
+
 ## Schlüsselausdrücke (핵심 표현)
 
 | # | Deutsch | 한국어 |
 |---|---|---|
 | 1 | die Beweiskette | 증거 사슬 |
-| 2 | ein Asservat sicherstellen | 증거물을 확보하다 |
+| 2 | das Asservat | 증거물(압수·보전된 물건) |
 | 3 | das Siegel | 봉인 |
 | 4 | die Prüfsumme | 체크섬 |
 | 5 | den Durchsuchungsbeschluss übergeben | 수색 영장을 전달하다 |
@@ -761,11 +762,11 @@
 | 9 | vorgeführt werden | 법원에 인치되다 |
 | 10 | von seinem Schweigerecht Gebrauch machen | 묵비권을 행사하다 |
 | 11 | die Akteneinsicht beantragen | 기록 열람을 신청하다 |
-| 12 | gegenzeichnen | 부서(副署)하다 |
-| 13 | den Dienstweg einhalten | 공식 경로를 지키다 |
-| 14 | von jedem Verdacht entlastet werden | 모든 혐의에서 벗어나다 |
+| 12 | gegenzeichnen | 연서하다 |
+| 13 | den Dienstweg gehen | 공식 경로로 가다 |
+| 14 | von jedem Verdacht entlastet sein | 모든 혐의에서 벗어나다 |
 | 15 | Wer im Glashaus sitzt, soll nicht mit Steinen werfen | 유리 집에 사는 사람은 돌을 던지지 말라 |
-| 16 | in Anwesenheit von Zeugen | 증인 입회 하에 |
+| 16 | in Anwesenheit von jemandem | ~의 입회하에 |
 
 ## Sprechübung (말하기 연습)
 
@@ -802,7 +803,7 @@
 | Kann man hier mit Karte zahlen? | Ja, Karte geht. | Natürlich, das macht zwölf Euro fünfzig. | 여기서 카드 되나요? / 네, 카드 돼요. · 물론이죠, 12유로 50센트예요. |
 | Wann wird er vorgeführt? | Um sechzehn Uhr. | Heute um vier, hier im Gericht. | 그는 언제 인치되나요? / 16시에요. · 오늘 4시에 여기 법원에서요. |
 | Was passiert, wenn in der Kette ein Glied fehlt? | Dann sinkt der Wert des Beweises. | Dann kann die Verteidigung eine Fälschung behaupten. | 사슬에서 고리 하나가 빠지면 어떻게 되죠? / 그러면 증거의 가치가 떨어져요. · 그러면 변호인 측이 변조를 주장할 수 있어요. |
-| Hat sich Konrad bei dir gemeldet? | Nein, bisher nicht. | Nein, und ich würde es sofort melden. | 콘라트가 연락했어? / 아니, 아직은. · 아니, 그리고 오면 바로 보고할 거야. |
+| Hat sich Konrad bei dir gemeldet? | Nein, bisher nicht. | Nein, und ich würde es sofort melden. | Konrad가 연락했어? / 아니, 아직은. · 아니, 그리고 오면 바로 보고할 거야. |
 | Wo steht der Server mit der Meldung? | In einem Rechenzentrum in Riga. | Irgendwo in Riga, bei einer neuen Firma. | 그 보고를 낸 서버는 어디 있어? / 리가의 데이터센터에. · 리가 어딘가, 새로 생긴 회사에. |
 
 ## 화 끝 한 줄 (Cliffhanger)

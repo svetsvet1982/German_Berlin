@@ -24,7 +24,7 @@
 **WIRTIN:** Heute habe ich frische Eier und selbstgebackenes Brot.
 > 오늘은 신선한 달걀과 직접 구운 빵이 있어요.
 
-**HANNA:** Guten Morgen. Für mich also bitte Rührei mit Brot und einen schwarzen Tee.
+**HANNA:** Guten Morgen. Für mich bitte Rührei mit Brot und einen schwarzen Tee.
 > 안녕하세요. 저는 스크램블에그와 빵, 홍차를 부탁드려요.
 
 **HANNA:** Haben Sie vielleicht Honig? Mein Hals kratzt seit gestern Abend.
@@ -88,13 +88,13 @@
 > 읽어 줘. 첫 커피 전에 즐거움이 필요해.
 
 **HANNA:** „Habe dein Foto vom Motelfrühstück gesehen. Rührei ohne Schnittlauch: vier von zehn Punkten.“
-> "모텔 조식 사진 봤어. 쪽파 없는 스크램블에그: 열 점 만점에 네 점."
+> "모텔 조식 사진 봤어요. 쪽파 없는 스크램블에그: 열 점 만점에 네 점."
 
 **HANNA:** „Ohne Schnittlauch ist es nur gelbes Schweigen.“
-> "쪽파가 없으면 그냥 노란 침묵이야."
+> "쪽파가 없으면 그냥 노란 침묵이에요."
 
-**MARTA:** Er bewertet echt dein Frühstück aus Tallinn?
-> 탈린에서 네 아침 식사를 평가한다고?
+**MARTA:** Er bewertet echt dein Frühstück aus Suwałki?
+> 수바우키에서 먹은 네 아침 식사를 평가한다고?
 
 **MARTA:** Dann bewerte ich seine Nachricht: sieben von zehn, weil sie mich zum Lachen gebracht hat.
 > 그럼 난 그의 문자를 평가할게. 웃게 만들었으니 열 점 중 일곱 점.
@@ -134,10 +134,10 @@
 **HANNA:** Dann fang doch bitte mit dem Auftraggeber an. Was weiß man über «Grenzwacht Nord»?
 > 그럼 발주자부터 시작해 줘. «Grenzwacht Nord»에 대해 뭘 알아?
 
-**MARTA:** Die Firma wurde also vor fünfzehn Monaten als GmbH in Suwałki eingetragen.
+**MARTA:** Die Firma wurde vor fünfzehn Monaten als GmbH in Suwałki eingetragen.
 > 열다섯 달 전에 수바우키에서 유한회사로 등기됐어.
 
-**MARTA:** Gegenstand ist halt die „Erprobung von Grenzsicherungssensorik“. Stammkapital: das gesetzliche Minimum.
+**MARTA:** Gegenstand ist die „Erprobung von Grenzsicherungssensorik“. Stammkapital: das gesetzliche Minimum.
 > 사업 목적은 "국경 보안 센서 시험"이고 자본금은 법정 최저액이야.
 
 **HANNA:** Und wer leitet sie denn?
@@ -167,7 +167,7 @@
 **MARTA:** Ich habe die Beträge sortiert. Zwölf Überweisungen, jeweils fast genau 48.000 Euro.
 > 금액을 정리해 봤어. 열두 번 이체, 한 건당 거의 정확히 4만 8천 유로.
 
-**MARTA:** Immer eben knapp unter der Grenze, ab der automatisch eine verstärkte Prüfung ausgelöst wird.
+**MARTA:** Immer knapp unter der Grenze, ab der automatisch eine verstärkte Prüfung ausgelöst wird.
 > 항상 자동으로 강화 심사가 걸리는 한도 바로 아래야.
 
 **HANNA:** Also bleibt man mit Absicht unter der Meldeschwelle.
@@ -194,10 +194,10 @@
 **HANNA:** Nordlicht stand doch schon im Sponsorenverzeichnis des Forums. Wie hoch ist die Summe?
 > 노르트리히트는 포럼 후원사 명단에 있던 회사잖아. 총액은 얼마야?
 
-**MARTA:** Knapp 1,4 Millionen in elf Monaten.
-> 열한 달 동안 140만 유로가 안 돼.
+**MARTA:** Knapp 580.000 Euro in elf Monaten.
+> 열한 달 동안 58만 유로가 안 돼.
 
-**MARTA:** Dann verschwinden die Spuren also in Berlin. Zwei Drittel gehen auf ein Anderkonto einer Kanzlei.
+**MARTA:** Dann verschwinden die Spuren in Berlin. Zwei Drittel gehen auf ein Anderkonto einer Kanzlei.
 > 그러고 나서 흔적은 베를린에서 사라져. 3분의 2가 어느 로펌의 에스크로 계좌로 가.
 
 **MARTA:** Dazu kenne ich nur das Aktenzeichen.
@@ -239,15 +239,15 @@
 **HANNA:** Ein Beweis ohne Herkunft ist nur eine Behauptung.
 > 출처 없는 증거는 주장일 뿐이야.
 
-**MARTA:** Du klingst echt wie Ines. Ich lege ein Übergabeprotokoll an, bevor ich dir eine Kopie gebe.
-> 이네스 같네. 사본 주기 전에 인도 기록부를 만들게.
+**MARTA:** Du klingst echt wie eine Archivarin. Ich lege ein Übergabeprotokoll an, bevor ich dir eine Kopie gebe.
+> 꼭 아키비스트 같네. 사본 주기 전에 인도 기록부를 만들게.
 
 ## Szene 3 — Apotheke in der Altstadt · D-5, 오전 수바우키 약국에서 감기약 구입
 
 **APOTHEKERIN:** Guten Tag, kann ich helfen? Sie sprechen ja Deutsch, das höre ich sofort.
 > 안녕하세요, 도와드릴까요? 독일어를 하시네요, 바로 알겠어요.
 
-**APOTHEKERIN:** Ich arbeitete vier Jahre in Görlitz.
+**APOTHEKERIN:** Ich war vier Jahre in Görlitz.
 > 저는 괴를리츠에서 사 년 일했어요.
 
 **HANNA:** Wie schön, dann wird es einfach.
@@ -271,7 +271,7 @@
 **APOTHEKERIN:** Ich empfehle Lutschtabletten, Nasenspray, Kräutertee.
 > 트로키, 코 스프레이, 허브차를 권해요.
 
-**APOTHEKERIN:** Das Nasenspray bitte höchstens fünf Tage, sonst gewöhnt sich die Nase eben daran.
+**APOTHEKERIN:** Das Nasenspray bitte höchstens fünf Tage, sonst gewöhnt sich die Nase daran.
 > 코 스프레이는 최대 닷새만요, 안 그러면 코가 익숙해져요.
 
 **HANNA:** Gut, das nehme ich alles. Muss ich die Tabletten vor oder nach dem Essen nehmen?
@@ -298,7 +298,7 @@
 **APOTHEKERIN:** Macht sechsundvierzig Złoty. Karte oder bar?
 > 46즈워티예요. 카드요, 현금이요?
 
-**APOTHEKERIN:** Mit Karte geht es bei uns halt erst ab zehn Złoty.
+**APOTHEKERIN:** Mit Karte geht es bei uns erst ab zehn Złoty.
 > 카드는 10즈워티 이상부터 돼요.
 
 **HANNA:** Gut, dann mit Karte, bitte. Gibt es eine Quittung? Ich brauche sie für die Reisekostenabrechnung.
@@ -354,7 +354,7 @@
 **ROTH:** Die Kästen senden ja über ein Funkmodul. Die Frequenz gehört zu einem Bereich, den die Bundeswehr hier für Kommunikation beansprucht.
 > 상자들은 무선 모듈로 송신하는데 그 주파수는 여기서 연방군이 통신용으로 쓰는 대역이야.
 
-**ROTH:** Aufgefallen ist es mir eben, weil es bei uns in der Leitung rauscht.
+**ROTH:** Aufgefallen ist es mir, weil es bei uns in der Leitung rauscht.
 > 우리 회선에 잡음이 생겨서 알아챘어.
 
 **HANNA:** Bei dir heißt Rauschen Störung, bei mir ist es ein Hinweis. Was für ein Modul ist das?
@@ -387,8 +387,8 @@
 **ROTH:** Und niemand will in der Nacht davor eine Fehlmeldung im Handynetz.
 > 그리고 그 전날 밤 휴대전화망에 오보가 뜨는 걸 아무도 원치 않아.
 
-**HANNA:** Und die Bundeswehr in Vilnius?
-> 빌뉴스의 연방군에는?
+**HANNA:** Hast du Vilnius informiert?
+> 빌뉴스에는 알렸어?
 
 **ROTH:** Ja, schriftlich und mit Anlage. Bisher heißt es nur: „Wir prüfen die Sachlage.“
 > 응, 서면으로 첨부 자료까지. 지금까지는 "상황을 검토 중"이라는 말뿐이야.
@@ -435,7 +435,7 @@
 > 어제부터의 보도와 기관의 위험 때문입니다.
 
 **FALK:** Ich muss prüfen, ob Ihr Verbleib im Ausland die Ermittlungen gegen Sie beeinträchtigt.
-> 귀하의 해외 체류가 귀하에 대한 조사에 지장을 주는지 확인해야 합니다.
+> 해외 체류가 귀하에 대한 조사에 지장을 주는지 확인해야 합니다.
 
 **HANNA:** Ermittlungen gegen mich, Frau Falk? Mir liegt doch keine Mitteilung vor, dass ein Verfahren eingeleitet wurde.
 > 저에 대한 조사라고요, 팔크 박사님? 절차 개시 통지를 받은 적이 없습니다.
@@ -443,7 +443,7 @@
 **HANNA:** Ich bitte um eine schriftliche Anordnung.
 > 서면 명령을 요청합니다.
 
-**FALK:** Sie erhalten sie also heute Abend per Kurier an die Botschaft und per gesicherter Verbindung.
+**FALK:** Sie erhalten sie heute Abend per Kurier an die Botschaft und per gesicherter Verbindung.
 > 오늘 저녁 대사관으로 급사를 통해, 그리고 보안 회선으로 받으실 겁니다.
 
 **FALK:** Die Frist läuft bis morgen, zwölf Uhr, Ankunft in Berlin.
@@ -455,7 +455,7 @@
 **FALK:** Sie nennt die Gründe, soweit ich sie nennen darf. Lesen Sie sie heute Abend sorgfältig.
 > 제가 밝힐 수 있는 범위에서 이유가 적혀 있습니다. 오늘 저녁 꼼꼼히 읽으십시오.
 
-**HANNA:** Dann teile ich also noch Folgendes mit, damit es aktenkundig ist.
+**HANNA:** Dann teile ich noch Folgendes mit, damit es aktenkundig ist.
 > 그렇다면 기록에 남도록 다음을 알려 드립니다.
 
 **HANNA:** Ich habe heute Hinweise auf einen geplanten Testlauf eines Warnsystems im Grenzbereich. Es besteht die Gefahr einer Fehlauslösung.
@@ -496,7 +496,7 @@
 **HANNA:** Tee bitte. Ich bin ja erkältet und habe morgen einen Flug.
 > 차로 부탁해. 감기 걸렸고 내일 비행기를 타야 해.
 
-**HANNA:** Falk hat mich halt zurückbeordert. Ich muss bis Mittag in Berlin sein.
+**HANNA:** Falk hat mich zurückbeordert. Ich muss bis Mittag in Berlin sein.
 > 팔크가 날 소환했어. 정오까지 베를린에 가야 해.
 
 **MARTA:** Dann bleiben uns also nur ein paar Stunden. Gehen wir die Spur bis zur Kanzlei durch.
@@ -597,7 +597,7 @@
 **HANNA:** Was hast du erreicht?
 > 뭐가 됐어?
 
-**ROTH:** Der polnische Kommandeur hat also befohlen, die Funkmodule der Firma morgen früh abzuschalten.
+**ROTH:** Der polnische Kommandeur hat befohlen, die Funkmodule der Firma morgen früh abzuschalten.
 > 폴란드 지휘관이 내일 아침 그 회사의 무선 모듈을 끄라고 명령했어.
 
 **ROTH:** Aber nur nach Beschluss der Woiwodschaftsverwaltung. Der Satz gefällt mir überhaupt nicht.
@@ -715,11 +715,11 @@
 **MARTA:** Die Anmeldung kam ja mit einem Schreiben, das aussah wie von der Woiwodschaft, mit Aktenzeichen und Stempel.
 > 신고에는 주 행정청에서 온 듯한 서한이 붙어 있었어. 문서 번호와 도장도 있고.
 
-**MARTA:** Mein Bekannter zweifelt inzwischen, ob es echt ist. Aber offiziell darf es niemand anzweifeln, bevor das Büro um acht Uhr öffnet.
-> 아는 사람은 이제 진짜인지 의심해. 하지만 사무실이 여덟 시에 열기 전엔 누구도 공식적으로 이의를 못 제기해.
+**MARTA:** Mein Bekannter zweifelt inzwischen, ob es echt ist. Aber offiziell darf es niemand anzweifeln, bevor das Büro um neun Uhr öffnet.
+> 아는 사람은 이제 진짜인지 의심해. 하지만 사무실이 아홉 시에 열기 전엔 누구도 공식적으로 이의를 못 제기해.
 
-**HANNA:** Also fünf Uhr morgens, fünf Tage vor «Ostwind». Das ist die Probe für den Ernstfall.
-> 새벽 다섯 시, «Ostwind» 닷새 전. 실전을 위한 리허설이야.
+**HANNA:** Also fünf Uhr morgens, vier Tage vor «Ostwind». Das ist die Probe für den Ernstfall.
+> 새벽 다섯 시, «Ostwind» 나흘 전. 실전을 위한 리허설이야.
 
 **HANNA:** Und der Ernstfall ist der Abend vor dem Beginn der Übung.
 > 그리고 실전은 훈련 시작 전날 밤이고.
@@ -730,8 +730,8 @@
 **HANNA:** Wir schreiben beide die Meldung an Roth. Dein Name als Informantin der Verwaltung, meiner als Zeugin der Anmeldung.
 > 우리 둘이 로트에게 보고서를 쓰자. 행정청 정보 제공자로 네 이름, 신고 증인으로 내 이름.
 
-**HANNA:** Notfalls verschiebe ich eben den Abflug.
-> 필요하면 그냥 출발을 미룰게.
+**HANNA:** Notfalls verschiebe ich den Abflug.
+> 필요하면 출발을 미룰게.
 
 **MARTA:** Aber du hast doch eine Anordnung von Falk. Ignorierst du sie, trägst du das Risiko allein.
 > 하지만 팔크의 명령이 있잖아. 무시하면 위험은 너 혼자 져.

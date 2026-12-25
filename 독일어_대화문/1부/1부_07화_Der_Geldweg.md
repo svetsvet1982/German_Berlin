@@ -107,7 +107,7 @@
 > 백 프랑? 꽤 비싸네.
 
 **YUSUF:** Ja. Übrigens wartet Judith schon im Hotel auf uns, mit ausgebreiteten Unterlagen.
-> 응. 참, 주디트가 벌써 호텔에서 서류를 펼쳐 놓고 기다려.
+> 응. 참, 유디트가 벌써 호텔에서 서류를 펼쳐 놓고 기다려.
 
 
 ## Szene 2 — Tram Nr. 11 Richtung Hotel · 같은 날 오후, 붐비는 트램 안
@@ -143,7 +143,7 @@
 > 이번 임무에선 조용한 전망이 금값이지.
 
 **HANNA:** Hast du Judith gesagt, dass wir um vier Uhr kommen?
-> 주디트에게 네 시에 간다고 말했어?
+> 유디트에게 네 시에 간다고 말했어?
 
 **YUSUF:** Ja, sie hat mit einem Daumen-hoch geantwortet. Bei ihr ist das fast eine Umarmung.
 > 응, 엄지 이모티콘으로 답했어. 걔한테는 그게 거의 포옹이야.
@@ -173,7 +173,7 @@
 > 삼분의 일이 자문료라고? 아주 비싼 컨설턴트거나 아주 비싼 양심이겠네.
 
 **YUSUF:** Oder jemand erpresst ihn sehr höflich. Reine Spekulation, wie Judith sagen würde.
-> 아니면 누가 아주 정중하게 협박하거나. 주디트 말대로 순전한 추측이지.
+> 아니면 누가 아주 정중하게 협박하거나. 유디트 말대로 순전한 추측이지.
 
 **HANNA:** Ich schreibe es trotzdem mal auf mein gelbes Zettelchen.
 > 그래도 노란 메모지에 적어 둘게.
@@ -755,7 +755,7 @@
 > 맞아. 금고에 뭐가 있든 그 돈이 보호 비용이야.
 
 **HANNA:** Schreib es in den Bericht, aber als Hypothese. Judith würde es mir nie verzeihen.
-> 보고서에 적되 가설로 적어. 주디트가 날 절대 용서 안 할 테니까.
+> 보고서에 적되 가설로 적어. 유디트가 날 절대 용서 안 할 테니까.
 
 **HANNA:** Wir haben das Geld nachverfolgt, aber nicht den Schlüssel. Die Vollmacht ist das Entscheidende.
 > 우린 돈은 추적했지만 열쇠는 못 찾았어. 결정적인 건 위임장이야.

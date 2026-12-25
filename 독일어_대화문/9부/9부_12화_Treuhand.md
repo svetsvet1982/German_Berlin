@@ -5,7 +5,7 @@
 - 난이도: B1–C1 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 실질 소유자 추적(Beneficial Ownership Tracing) — 신탁·법인 수탁자·기업 등기부·토지 등기부 대조
 - 일상 대화 장면: Szene 2 (런던 지하철 티켓 판매기), Szene 5 (펍에서 점심 주문)
-- 이전 화 요약: 렌테는 1979년 서명의 경위, Pohl·Bachmann 두 피해자, 1991년 «젊은 서독 공무원»의 방문과 레몬을 넣은 차를 한나에게 고백했다. 한나는 «레몬 차»에서 생각을 멈췄고, 렌테는 장례식 방명록을 꺼내 놓았다.
+- 이전 화 요약: 레나테는 1979년 서명의 경위, Pohl·Bachmann 두 피해자, 1991년 «젊은 서독 공무원»의 방문과 레몬을 넣은 차를 한나에게 고백했다. 한나는 «레몬 차»에서 생각을 멈췄고, 레나테는 장례식 방명록을 꺼내 놓았다.
 - 다음 화 후크: 수익자 칸의 마지막 문자 한 줄이 «K. W.»로 시작한다.
 
 ## 등장인물
@@ -20,7 +20,7 @@
 ## Szene 1 — Hannas Wohnung in Berlin · 베를린 한나의 집, 이른 아침(영상통화)
 
 **YUSUF:** Guten Morgen, Hanna. Du siehst ja aus, als hättest du die Nacht über einem Gästebuch gebrütet.
-> 좋은 아침, 한나. 밤새 방명록 위에서 끙끙댄 얼굴이네.
+> 좋은 아침이에요, 한나. 밤새 방명록 위에서 끙끙댄 얼굴이네요.
 
 **HANNA:** Stimmt, genau das habe ich getan.
 > 맞아, 정확히 그랬어.
@@ -32,7 +32,7 @@
 > 특히 «고요한 애도 속에»라고만 적고 읽을 수 없는 서명이 있는 쪽이야.
 
 **YUSUF:** Und hast du das mal mit den Randnotizen aus der Stiftungsliste verglichen?
-> 그걸 취리히에서 찾은 재단 명부의 여백 메모와 비교해 봤어?
+> 그걸 재단 명부의 여백 메모와 비교해 봤어요?
 
 **HANNA:** Ja. Die Sieben mit dem Querstrich, das «g» mit der offenen Schleife.
 > 응. 가로줄 그은 7, 열린 고리의 g.
@@ -44,7 +44,7 @@
 > 하지만 나는 필적 감정사가 아니야.
 
 **YUSUF:** Hast du deine Mutter eigentlich gefragt, ob sie den Schreiber kennt?
-> 어머니께 그 글 쓴 사람을 아시는지 여쭤봤어?
+> 어머니께 그 글 쓴 사람을 아시는지 여쭤봤어요?
 
 **HANNA:** Klar. Sie weiß nur, dass der Mann groß war und eine ruhige Stimme hatte.
 > 그럼. 그 남자가 키가 크고 목소리가 조용했다는 것만 아셔.
@@ -53,10 +53,10 @@
 > 그 이상은 없고, 더 몰아붙이고 싶지도 않아.
 
 **YUSUF:** Also nur ein Anhaltspunkt, kein Beweis.
-> 그럼 정황일 뿐 증거는 아니네.
+> 그럼 정황일 뿐 증거는 아니네요.
 
 **YUSUF:** Judith sagt dir doch: Vor Gericht zählt ein Gutachten und nicht dein gutes Auge.
-> 주디트는 법정에선 네 좋은 눈이 아니라 감정서가 중요하다고 할 거야.
+> 유디트는 법정에선 한나의 좋은 눈이 아니라 감정서가 중요하다고 할 거예요.
 
 **HANNA:** Sie hat recht, klar.
 > 맞는 말이야, 물론.
@@ -68,10 +68,10 @@
 > «Lindenhof Charitable Trust» 옆의 «c/o Falk & Partners, Lincoln's Inn Fields, 런던».
 
 **YUSUF:** Falk! Der Name geistert doch seit Wochen durch die Notar-Spur.
-> 팔크! 그 이름은 몇 주째 노타르 단서에서 맴돌았잖아.
+> 팔크! 그 이름은 몇 주째 노타르 단서에서 맴돌았잖아요.
 
 **YUSUF:** Willst du das wirklich auf eigene Faust verfolgen?
-> 정말 혼자 이걸 쫓을 거야?
+> 정말 혼자 이걸 쫓을 거예요?
 
 **HANNA:** Ja, heute Mittag, als Urlaub eingetragen.
 > 응, 오늘 낮에, 휴가로 신고하고.
@@ -80,19 +80,19 @@
 > 공식 경로를 타면 내일 부서 절반이 내 행선지를 알게 돼.
 
 **YUSUF:** Du meinst jemand ganz Bestimmten, richtig? Du musst den Namen nicht sagen.
-> 아주 특정한 사람을 말하는 거지, 맞지? 이름은 말 안 해도 돼.
+> 아주 특정한 사람을 말하는 거죠, 맞죠? 이름은 말 안 해도 돼요.
 
 **HANNA:** Ich sage nichts, bevor ich es belegen kann, Yusuf.
-> 증명할 수 있기 전엔 아무 말도 안 해, 유수프.
+> 증명하기 전엔 아무 말도 안 해, 유수프.
 
 **HANNA:** Du kennst ja meine Flugzeiten. Und falls Konrad anruft, sag, ich sei bei meiner Mutter.
 > 비행 시간은 알잖아. 그리고 콘라트가 전화하면 어머니 댁에 있다고 말해 줘.
 
-**YUSUF:** Ist ja nicht mal gelogen.
-> 거짓말도 아니네.
+**YUSUF:** Dann lüge ich eben für dich.
+> 그럼 제가 대신 거짓말할게요.
 
 **YUSUF:** Ich schicke dir übrigens alles zu Falk und dem Trust über das verschlüsselte Postfach, noch bevor du landest.
-> 팔크와 신탁에 대해 찾은 건 전부 암호화 사서함으로 네 착륙 전에 보낼게.
+> 팔크와 신탁에 대해 찾은 건 전부 암호화 사서함으로 착륙하기 전에 보낼게요.
 
 **HANNA:** Danke. Trotzdem fühlt es sich eigentlich nicht gut an, Konrad zu umgehen.
 > 고마워. 그래도 콘라트를 피해 가는 건 기분이 좋지 않아.
@@ -101,7 +101,7 @@
 > 병원에서 내 침대 곁에 앉아 있었어.
 
 **YUSUF:** Ich weiß. Aber du hast gesagt, nur bis du etwas belegen kannst. Dafür decke ich dich gern.
-> 알아. 하지만 뭔가 입증할 수 있을 때까지만이라고 했잖아. 그동안은 기꺼이 엄호할게.
+> 알아요. 하지만 뭔가 입증할 수 있을 때까지만이라고 했잖아요. 그동안은 기꺼이 엄호할게요.
 
 **HANNA:** Und denk mal dran, Aldous erfährt nur, was sie für die Recherche braucht.
 > 그리고 알더스는 조사에 필요한 것만 알게 해야 해.
@@ -110,10 +110,10 @@
 > 역사학자지 동료가 아니니까.
 
 **YUSUF:** Verstanden, also sage ich ihr nur, du arbeitest an einem Rechercheprojekt zu Nachkriegsstiftungen.
-> 알겠어. 전후 재단 연구 프로젝트를 한다고만 전할게.
+> 알겠어요. 전후 재단 연구 프로젝트를 한다고만 전할게요.
 
 **YUSUF:** Soll ich Judith vorwarnen, dass du Dokumente aus dem Ausland mitbringst?
-> 외국 문서를 가져올 거라고 주디트에게 미리 알려 둘까?
+> 외국 문서를 가져올 거라고 유디트에게 미리 알려 둘까요?
 
 **HANNA:** Ja, aber nur ihr, mündlich.
 > 응, 그분께만, 말로.
@@ -122,7 +122,7 @@
 > 문서는 나중에 법정에서 쓸 수 있어야 하니 출처 증명, 날짜, 열람 기록이 있어야 해.
 
 **YUSUF:** Alles klar. Gute Reise!
-> 알았어. 잘 다녀와!
+> 알겠어요. 잘 다녀와요!
 
 ## Szene 2 — U-Bahn-Station am Flughafen Heathrow · 히스로 공항 지하철역, 정오 무렵
 
@@ -132,7 +132,7 @@
 **HANNA:** Ich möchte nach King's Cross. Welche Karte brauche ich?
 > 킹스크로스로 가고 싶어요. 어떤 표가 필요하죠?
 
-**MITARBEITER:** Sie können halt einfach mit der kontaktlosen Bankkarte durch die Sperre gehen. Das ist am günstigsten.
+**MITARBEITER:** Sie können einfach mit der kontaktlosen Bankkarte durch die Sperre gehen. Das ist am günstigsten.
 > 비접촉 은행 카드로 개찰구를 그냥 통과하시면 돼요. 그게 가장 저렴해요.
 
 **MITARBEITER:** Oder am Automaten dort drüben.
@@ -268,7 +268,7 @@
 **ALDOUS:** Richtig, ein Trust ist keine juristische Person. Er ist ein Rechtsverhältnis.
 > 맞아요, 신탁은 법인이 아니에요. 법률관계죠.
 
-**ALDOUS:** Jemand, der Stifter, überträgt Vermögen auf einen Treuhänder. Der soll es halt für bestimmte Begünstigte verwalten.
+**ALDOUS:** Jemand, der Stifter, überträgt Vermögen auf einen Treuhänder. Der soll es für bestimmte Begünstigte verwalten.
 > 설정자라는 누군가가 수탁자에게 재산을 이전하고, 수탁자가 특정 수익자를 위해 관리하는 거예요.
 
 **HANNA:** Auf dem Papier gehört es dem Treuhänder?
@@ -351,7 +351,7 @@
 
 ## Szene 5 — Pub in Bloomsbury · 블룸즈버리의 펍, 점심
 
-**KELLNERIN:** Hallo, ihr zwei. Habt ihr schon gewählt, oder braucht ihr noch einen Moment?
+**KELLNERIN:** Hallo, die Damen. Haben Sie schon gewählt, oder brauchen Sie noch einen Moment?
 > 안녕하세요, 두 분. 고르셨어요, 아니면 시간이 조금 더 필요하세요?
 
 **ALDOUS:** Wir nehmen zweimal «Fish and Chips». Und für mich bitte ein kleines Bier, das dunkle vom Fass.
@@ -391,7 +391,7 @@
 > 좋아요. 저는 한나예요. 가족 이야기를 이렇게 해 주셨으니 그게 맞는 것 같아요.
 
 **ALDOUS:** Weißt du, am schwierigsten war immer der Unterschied zwischen Schuld und Verantwortung.
-> 있잖아, 가장 어려웠던 건 늘 죄와 책임의 차이를 설명하는 거였어.
+> 있잖아, 가장 어려웠던 건 늘 죄와 책임의 차이였어.
 
 **ALDOUS:** Die Täter von damals sind tot. Aber die Strukturen tragen ihre Namen manchmal bis heute.
 > 그때의 가해자들은 죽었지만, 그들이 만든 구조는 가끔 오늘날까지 그들의 이름을 지니고 있거든.
@@ -400,7 +400,7 @@
 > 이해해. 하지 않은 행위로 누군가를 단죄할 순 없지.
 
 **HANNA:** Aber man kann fragen, wovon man profitiert.
-> 하지만 누가 거기서 이득을 얻는지는 물을 수 있잖아.
+> 하지만 우리가 무엇에서 이득을 얻는지는 물을 수 있잖아.
 
 **ALDOUS:** Genau das ist der Punkt. Es geht nicht um Anklage, sondern darum, nicht wegzusehen.
 > 바로 그거야. 고발이 아니라 외면하지 않는 게 중요하니까.
@@ -420,19 +420,19 @@
 ## Szene 6 — Straße vor der Bibliothek · 길가, 오후(Yusuf per Telefon)
 
 **YUSUF:** Hanna, ich bin's. Ich habe mich durch die britischen Register gewühlt.
-> 한나, 나야. 영국 등기부를 뒤져 봤어.
+> 한나, 저예요. 영국 등기부를 뒤져 봤어요.
 
 **YUSUF:** Die Direktorenliste von «Marlowe Nominees» passt zu dem, was ich erwartet habe. Aber bei der Telefonnummer wird es echt interessant.
-> «말로 노미니스» 이사 명단은 예상대로야. 그런데 전화번호가 흥미로워.
+> «말로 노미니스» 이사 명단은 예상대로예요. 그런데 전화번호가 흥미로워요.
 
 **HANNA:** Welche Nummer? Die im Firmeneintrag?
 > 어떤 번호? 회사 등기에 있는 거?
 
 **YUSUF:** Genau. Die Kontaktnummer im Jahresbericht von 2019 ist dieselbe wie bei der Zürich-Geschichte.
-> 맞아. 2019년 연차 보고서의 연락처가 취리히 건의 번호와 같아.
+> 맞아요. 2019년 연차 보고서의 연락처가 취리히 건의 번호와 같아요.
 
 **YUSUF:** Die haben wir mit dem Notar verbunden. Falk und der Notar sind also mit hoher Wahrscheinlichkeit dieselbe Person.
-> 우리가 노타르와 연관 지은 번호야. 그러니 팔크와 노타르는 높은 확률로 같은 사람이야.
+> 우리가 노타르와 연관 지은 번호예요. 그러니 팔크와 노타르는 높은 확률로 같은 사람이에요.
 
 **HANNA:** Hoch ist nicht sicher, aber es reicht, um ihm persönlich gegenüberzutreten.
 > 높은 확률이지 확실하진 않지만, 그를 직접 만나 볼 만은 해.
@@ -441,19 +441,19 @@
 > 누가 이 신탁에 돈을 넣는지는 뭐 알아?
 
 **YUSUF:** Nur Fragmente. Es gibt jährliche Zahlungen von einem Treuhandkonto in Liechtenstein.
-> 단편적인 것뿐이야. 리히텐슈타인의 신탁 계좌에서 매년 들어오는 돈이 있어.
+> 단편적인 것뿐이에요. 리히텐슈타인의 신탁 계좌에서 매년 들어오는 돈이 있어요.
 
 **YUSUF:** Immer um denselben Tag im November, immer ungefähr dieselbe Summe. Wer dahintersteht, kann ich von hier nicht sagen.
-> 늘 11월 같은 날 즈음에 대체로 같은 금액이야. 그 뒤에 누가 있는지는 여기서는 말 못 해.
+> 늘 11월 같은 날 즈음에 대체로 같은 금액이에요. 그 뒤에 누가 있는지는 여기서는 말 못 해요.
 
-**HANNA:** Danke. Miriam bestellt gerade die Urkunden.
-> 고마워. 미리암이 지금 증서를 주문하고 있어.
+**HANNA:** Danke. Miriam hat die Urkunden bestellt.
+> 고마워. 미리암이 증서를 주문해 뒀어.
 
 **HANNA:** Und morgen früh habe ich einen Termin bei Falk. Aldous hat ihn als Historikerin wegen eines Nachlasses angefragt.
 > 그리고 내일 아침 팔크와 약속이 있어. 알더스가 역사가로서 상속 재산 건으로 요청했어.
 
 **YUSUF:** Pass auf, dass er dich nicht erkennt. Wenn er der Notar ist, hat er vielleicht ein Foto von dir.
-> 그가 널 알아보지 않게 조심해. 노타르가 맞다면 네 사진이 있을지도 몰라.
+> 그가 알아보지 않게 조심해요. 노타르가 맞다면 한나 사진이 있을지도 몰라요.
 
 **HANNA:** Deshalb steht die Einladung nur auf Aldous' Namen. Ich trete als ihre Doktorandin auf, «Frau Berger».
 > 그래서 초대장엔 알더스 이름만 있어. 나는 그분의 박사과정생 «베르거 씨»로 나가.
@@ -462,19 +462,19 @@
 > 나는 보고 듣기만 할 거야.
 
 **YUSUF:** Gut. Und noch etwas, das nichts mit Falk zu tun hat: Konrad hat angerufen.
-> 좋아. 그리고 팔크와 상관없는 얘기인데, 콘라트가 전화했어.
+> 좋아요. 그리고 팔크와 상관없는 얘기인데, 콘라트가 전화했어요.
 
 **YUSUF:** Er hat gefragt, ob du dich ausgeruht hast. Ich habe gesagt, du schläfst bei deiner Mutter.
-> 쉬고 있는지 물었어. 어머니 댁에서 자고 있다고 말했어.
+> 쉬고 있는지 물었어요. 어머니 댁에서 자고 있다고 말했어요.
 
 **HANNA:** Danke. Klang er besorgt?
 > 고마워. 걱정하는 목소리였어?
 
 **YUSUF:** Sehr. Er wollte sogar einen Fahrdienst für deine Mutter schicken.
-> 아주. 어머니께 차량까지 보내려 했어.
+> 아주요. 어머니께 차량까지 보내려 했어요.
 
 **YUSUF:** Ich habe abgelehnt, ich dachte, das willst du nicht.
-> 네가 원치 않을 것 같아서 거절했어.
+> 원치 않을 것 같아서 거절했어요.
 
 **HANNA:** Das war richtig. Ich rufe ihn später selbst an, aber ich muss erst überlegen, was ich sage.
 > 잘했어. 나중에 내가 직접 전화할게, 먼저 뭐라고 할지 생각해야 해.
@@ -560,7 +560,7 @@
 > 맞다고도 아니라고도 하지 않겠습니다, 베르거 씨.
 
 **FALK:** Aber mir scheint, Ihre Stimme schon einmal gehört zu haben. Sind wir uns begegnet?
-> 그런데 당신 목소리를 전에 들은 적이 있는 느낌입니다. 우리가 만난 적이 있나요?
+> 그런데 목소리를 전에 들은 적이 있는 것 같습니다. 우리가 만난 적이 있나요?
 
 **HANNA:** Das glaube ich nicht. Ich bin zum ersten Mal in London.
 > 아닌 것 같아요. 런던은 처음이에요.
@@ -572,7 +572,7 @@
 > 그럼 제가 착각했군요.
 
 **FALK:** Dr. Aldous, schicken Sie mir bitte einen Entwurf, bevor Sie veröffentlichen. Man hört ja gern, was über einen geschrieben wird.
-> 알더스 박사님, 출판 전에 초고를 보내 주세요. 자신에 대해 쓰이는 걸 듣는 건 누구에게나 반갑죠.
+> 알더스 박사님, 출판 전에 초고를 보내 주세요. 자신에 대해 쓰이는 글은 누구나 궁금하죠.
 
 ## Szene 8 — Auf dem Weg zur U-Bahn · 지하철역으로 가는 길, 오전 늦게
 
@@ -630,11 +630,11 @@
 **ALDOUS:** Mein Arbeitszimmer hat nur ein Fenster zum Garten, und die Nachbarn sind ja alte Professoren, die früh schlafen.
 > 서재엔 정원 쪽 창문 하나뿐이고 이웃들은 일찍 자는 늙은 교수들이야.
 
-**ALDOUS:** Heute Nachmittag, zwischen drei und vier.
-> 오늘 오후 3~4시 사이에.
+**ALDOUS:** Heute Abend, gegen sechs.
+> 오늘 저녁 6시쯤.
 
 **ALDOUS:** Die Übertragungsurkunde von 2004 ist am interessantesten. Da wird nach englischem Recht oft ein Anhang beigefügt, ein «Schedule».
-> 2004년 이전 증서가 가장 흥미로워. 영국법상 종종 «스케줄»이라는 부속서가 첨부되거든.
+> 2004년 증서가 가장 흥미로워. 영국법상 종종 «스케줄»이라는 부속서가 첨부되거든.
 
 **HANNA:** Und im «Schedule» stehen die Namen?
 > 그 «스케줄»에 이름이 있어?
@@ -750,10 +750,10 @@
 > 이게 마지막 줄이야.
 
 **YUSUF:** Hanna, ich sage jetzt nichts Voreiliges. Ich rufe auch nicht sofort das Personalsystem auf.
-> 한나, 성급한 말은 하지 않을게. 인사 시스템도 당장 열지 않을게.
+> 한나, 성급한 말은 하지 않을게요. 인사 시스템도 당장 열지 않을게요.
 
 **YUSUF:** Zwei Initialen, ein Geburtsjahr, mehr nicht.
-> 이니셜 두 개, 출생 연도 하나, 그게 다야.
+> 이니셜 두 개, 출생 연도 하나, 그게 다예요.
 
 **HANNA:** Danke, das ist die richtige Haltung.
 > 고마워, 올바른 태도야.
@@ -791,7 +791,7 @@
 4. Wann kommen die Dokumente vom Grundbuchamt?
    > 등기소 서류는 언제 와?
 5. Ich sage nichts, bevor ich es belegen kann, Yusuf.
-   > 증명할 수 있기 전엔 아무 말도 안 해, 유수프.
+   > 증명하기 전엔 아무 말도 안 해, 유수프.
 6. Ich möchte nicht, dass sie an der Sperre abgelehnt wird.
    > 개찰구에서 거부당하고 싶지 않아서요.
 7. Gilt die Tageskarte auch in Bussen, oder nur in der U-Bahn?

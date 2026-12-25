@@ -85,7 +85,7 @@
 > 하지만 이건 증거가 아니라 정황일 뿐이에요.
 
 **KONRAD:** Das sehe ich genauso, Frau Maier. Wir dichten damit nur unsere eigenen Wege ab, wir klagen niemanden an.
-> 저도 같은 생각입니다, 마이어 검사님. 우리 경로를 막을 뿐이지 누구도 고발하지 않아요.
+> 저도 같은 생각입니다, 마이어 씨. 우리 경로를 막을 뿐이지 누구도 고발하지 않아요.
 
 **HANNA:** Wie viele Fassungen? Wer bekommt welche?
 > 버전이 몇 개고 누가 뭘 받나요?
@@ -566,7 +566,7 @@
 > 불쾌한 일이지만 바로 이것을 위해 이 테스트를 만든 거야.
 
 **KONRAD:** Frau Maier, bitte protokollieren Sie das als Hinweis, nicht als Feststellung.
-> 마이어 검사님, 이것을 확인이 아니라 단서로 기록해 주세요.
+> 마이어 씨, 이것을 확인이 아니라 단서로 기록해 주세요.
 
 **JUDITH:** Natürlich, so habe ich es vorgesehen. Der Satz war in der Parlamentsfassung, mehr wissen wir nicht.
 > 물론이죠, 그렇게 하도록 돼 있어요. 그 문장은 의회 버전에 있었고, 아는 건 그뿐이에요.
@@ -590,7 +590,7 @@
 > 그럼 남는 질문은, 거기서 누가 접근 권한이 있었는지를 아무도 눈치채지 못하게 어떻게 알아내느냐죠.
 
 **KONRAD:** Dafür brauchen wir saubere, rechtlich gedeckte Daten. Frau Maier, was ist möglich?
-> 그러려면 깨끗하고 법적으로 뒷받침되는 데이터가 필요해. 마이어 검사님, 무엇이 가능합니까?
+> 그러려면 깨끗하고 법적으로 뒷받침되는 데이터가 필요해. 마이어 씨, 무엇이 가능합니까?
 
 **JUDITH:** Verbindungsdaten, mit richterlicher Anordnung und klarer Begrenzung auf das Nötige.
 > 연결 데이터요, 법관의 명령으로, 필요한 범위로 분명히 제한해서요.

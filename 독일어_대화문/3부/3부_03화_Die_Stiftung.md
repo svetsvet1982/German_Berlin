@@ -393,7 +393,7 @@
 > 감사합니다. 조직에 관해 하나 더요. 이체는 누가 승인할 수 있나요? 서명은 몇 개가 필요하죠?
 
 **RAHN:** Es gilt das Vier-Augen-Prinzip. Ich zeichne gemeinsam mit einem zweiten Vorstandsmitglied.
-> 4인 원칙이 적용됩니다. 저는 이사회의 다른 한 분과 함께 서명해요.
+> 이중 확인 원칙이 적용됩니다. 저는 이사회의 다른 한 분과 함께 서명해요.
 
 **HANNA:** Und bei größeren Beträgen?
 > 더 큰 금액일 때는요?

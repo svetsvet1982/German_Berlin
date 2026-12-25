@@ -707,7 +707,7 @@
 > 옆에 중개인으로 «T.», 연락 이름은 «테스머, W.»야.
 
 **WRONA:** Tessmer. Der Name steht auf der Liste der Alten Kameraden. Kennst du ihn eigentlich?
-> 테스머. 알테 카메라덴 명단에 있는 이름이야. 아는 사람이야?
+> 테스머. 카메라덴 명단에 있는 이름이야. 아는 사람이야?
 
 **HANNA:** Nur aus den Akten. Wolfgang Tessmer war Stasi-Offizier und hat eine Sicherheitsfirma gegründet.
 > 서류에서만. 볼프강 테스머는 슈타지 장교였고 보안 회사를 세웠어.

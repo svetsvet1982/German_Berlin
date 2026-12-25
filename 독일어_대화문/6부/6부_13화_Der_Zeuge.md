@@ -264,7 +264,7 @@
 ## Szene 4 — Außenstelle München, Besprechungsraum · 뮌헨 BND 지부 회의실, 저녁
 
 **HANNA:** Danke, dass ihr so kurzfristig Zeit habt. Konrad ist aus Berlin zugeschaltet, Paul sitzt neben mir.
-> 급하게 시간을 내 줘서 고마워. Konrad는 베를린에서 화상으로 연결돼 있고 Paul은 내 옆에 있어.
+> 급하게 시간을 내 줘서 고마워. Konrad는 베를린에서 화상으로 연결돼 있고 폴은 내 옆에 있어.
 
 **KONRAD:** Fang doch bitte mit deiner Methode an, nicht mit dem Ergebnis.
 > 결과 말고 방법부터 말해 줘.
@@ -279,7 +279,7 @@
 > 이념도 안 보이고 그의 동력은 수치심에 가까워요.
 
 **PAUL:** Genau da setze ich an. Emil war bei der Hauptverwaltung Aufklärung, die Leute sind geschult, überzeugend zu wirken.
-> 바로 거기서 시작해. Emil은 정찰총국 소속이었고 이런 사람들은 설득력 있게 보이도록 훈련받았어.
+> 바로 거기서 시작해. Emil은 대외정보총국 소속이었고 이런 사람들은 설득력 있게 보이도록 훈련받았어.
 
 **PAUL:** Was, wenn er doch gesteuert wird?
 > 그가 정말 조종당하는 거라면?
@@ -357,7 +357,7 @@
 > 좋아. 그럼 정리하자. Hanna는 Wolter를 숫자에 관해선 신빙성 있고 동기에 관해선 열려 있다고 평가한다.
 
 **KONRAD:** Paul prüft also sein Umfeld. Und Hanna, bleib vorsichtig, auch gegenüber der Rolle, die er dir zuschreibt.
-> 그럼 Paul은 주변을 조사한다. 그리고 Hanna, 그가 네게 부여한 역할에도 조심해.
+> 그럼 폴은 주변을 조사한다. 그리고 Hanna, 그가 네게 부여한 역할에도 조심해.
 
 **HANNA:** Verstanden. Ich schreibe die Bewertung heute Abend ins Reine und lege sie Judith morgen früh vor.
 > 알겠어요. 오늘 저녁에 평가서를 정리해서 내일 아침 Judith에게 제출할게요.
@@ -691,7 +691,7 @@
 > 근데 왜 하루 종일 관청에서 보낸 사람 같은 목소리예요?
 
 **HANNA:** Weil es stimmt. Seit Ankara: Konrad, Paul, Judith, Oskar. Einer nach dem anderen, und jeder wollte etwas anderes.
-> 맞으니까. 앙카라 이후로 Konrad, Paul, Judith, Oskar. 차례차례, 다들 원하는 게 달랐어.
+> 맞으니까. 앙카라 이후로 Konrad, 폴, Judith, Oskar. 차례차례, 다들 원하는 게 달랐어.
 
 **YUSUF:** Oskar?
 > Oskar요?

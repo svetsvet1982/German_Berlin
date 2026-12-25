@@ -15,6 +15,7 @@
 | am wenigsten widerlegt | 가장 덜 반박된 | 15 |
 | eine Anfrage stellen | 문의하다 | 12 |
 | Anhaltspunkt statt Beleg | 증거가 아닌 단서 | 9 |
+| der Anker | (검증 가능한) 닻, 확인 가능한 근거 | 6 |
 | Antrag auf Vorlage der Akten | 서류 제출 신청 | 2 |
 | die Arbeitskopie erstellen | 작업 사본을 만들다 | 10 |
 | auf Abruf bleiben | 대기 상태로 있다 | 14 |
@@ -34,7 +35,7 @@
 |---|---|---|
 | eine beglaubigte Kopie | 인증 사본 | 3 |
 | eine beglaubigte Kopie bekommen | 인증 사본을 받다 | 7 |
-| begleitet werden | 따라붙음을 당하다 | 5 |
+| begleitet werden | 미행당하다 (완곡하게) | 5 |
 | bei der Rolle bleiben | 역할을 유지하다 | 6 |
 | beiläufig erwähnen | 스치듯 언급하다 | 12 |
 | die Benutzungsordnung lesen | 이용 규정을 읽다 | 3 |
@@ -86,7 +87,6 @@
 | Deutsch | 한국어 | 화 |
 |---|---|---|
 | einem Antrag stattgeben | 신청을 받아들이다 | 13 |
-| einen Anker haben | (검증 가능한) 닻을 두다 | 6 |
 | einen Benutzerantrag einreichen | 이용 신청서를 제출하다 | 3 |
 | einen Haken einlegen | (미행 확인을 위해) 꺾어 돌다 | 5 |
 | einen Hashwert berechnen | 해시값을 계산하다 | 13 |
@@ -130,7 +130,7 @@
 | gegen den guten Glauben argumentieren | 선의 취득 주장에 반박하다 | 9 |
 | sich gegenseitig benutzen | 서로를 이용하다 | 15 |
 | gegenseitige Geiselhaft | 상호 인질 관계 | 14 |
-| die Gegenzeichnung | 부서(副署) | 11 |
+| die Gegenzeichnung | 연서(連署) | 11 |
 | Geld wechseln | 환전하다 | 7 |
 | ein Gerät liegen lassen und dokumentieren | 기기를 그대로 두고 기록하다 | 7 |
 | gerichtsfest dokumentieren | 법정에서 통하게 기록하다 | 12 |
@@ -295,7 +295,7 @@
 | Deutsch | 한국어 | 화 |
 |---|---|---|
 | über Umwege | 우회 경로로 | 4 |
-| ein Übergabeprotokoll gegenzeichnen | 인수 조서에 부서하다 | 13 |
+| ein Übergabeprotokoll gegenzeichnen | 인수 조서에 확인 서명하다 | 13 |
 | ein Übergabeprotokoll unterschreiben | 인계 조서에 서명하다 | 8 |
 | um die Rechnung bitten | 계산서를 요청하다 | 5 |
 | die undichte Stelle | 정보가 새는 곳 | 12 |

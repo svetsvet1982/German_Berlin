@@ -44,7 +44,7 @@
 > 31번째 줄. 이름만 있고, 주소는 없었어.
 
 **YUSUF:** Also steht die Stiftung, die der Stadt das Bild geschenkt hat, auch auf der Liste des Kordon-Umfelds?
-> 그러니까 시에 그림을 기증한 재단이 코르도네 주변 명단에도 있다는 거네?
+> 그러니까 시에 그림을 기증한 재단이 코르돈 주변 명단에도 있다는 거네?
 
 **YUSUF:** Das ist doch kein Zufall.
 > 우연이 아니잖아.

@@ -101,8 +101,8 @@
 **SIMKUS:** Der Riegel wurde protokollgemäß aufbewahrt. Er ist aber nicht mehr genießbar.
 > 초코바는 규정대로 보관됐습니다. 하지만 더는 먹을 수 없어요.
 
-**PETRAUSKAITE:** Mittags schicke ich Ihnen die Zusammenfassung. Zwei Wochen: kein Wort zur Akte.
-> 점심 무렵 요약을 보내 드리겠습니다. 2주 동안 기록에 관해 한마디도 하지 마세요.
+**PETRAUSKAITE:** Mittags schicke ich Ihnen die Zusammenfassung. Zwei Wochen: kein Wort zum Fall.
+> 점심 무렵 요약을 보내 드리겠습니다. 2주 동안 사건에 관해 한마디도 하지 마세요.
 
 **HANNA:** Klar. Wenn jemand fragt, verweise ich auf Sie.
 > 물론이죠. 누가 물으면 변호사님을 가리키겠습니다.
@@ -146,7 +146,7 @@
 > 곧바로 '자료 없음' 하지 않을 사람. 넌 귀 기울였고, 그건 지금까지 어느 때보다 큰 일이야.
 
 **HANNA:** Dann lass uns das nicht verspielen. Hast du die Unterlagen schon zusammengesucht?
-> 그럼 헛되이 만들지 말자. 자료는 벌써 다 모았어?
+> 그럼 그걸 헛되이 하지 말자. 자료는 벌써 다 모았어?
 
 **ANDRIUS:** Alles, was wir haben. Hier: beglaubigte Kopien von meiner Großmutter.
 > 우리가 가진 전부야. 이건 할머니의 인증 사본이야.
@@ -232,7 +232,7 @@
 > 실례지만 증명서가 오늘 날짜네요. 이 나라엔 오래 계시지 않았나 봐요?
 
 **HANNA:** Nein, eine Woche. Ich habe mehr Amtsstuben gesehen, als mir lieb war.
-> 네, 일주일이요. 바라던 것보다 관청 사무실을 많이 봤죠.
+> 네, 일주일이요. 달갑지 않을 만큼 관청 사무실을 많이 봤죠.
 
 **HANNA:** Könnten Sie mir bitte eine Quittung ausstellen? Das Konsulat will jeden Beleg.
 > 영수증을 발행해 주시겠어요? 영사관에서 모든 증빙을 원해서요.
@@ -299,11 +299,11 @@
 **ANDRIUS:** Mein Vater sagte immer: Man kann niemandem die Schuld seiner Vorfahren geben.
 > 아버지는 늘 조상의 죄를 후손에게 물을 수 없다고 하셨어.
 
-**HANNA:** Sondern?
-> 그럼 뭘 물을 수 있대?
+**HANNA:** Aber?
+> 하지만?
 
-**ANDRIUS:** Aber was er mit dem Wissen macht, schon.
-> 하지만 그 앎으로 뭘 하는지는 물을 수 있지.
+**ANDRIUS:** Was er mit dem Wissen macht, dafür schon.
+> 그 앎으로 뭘 하는지에는 책임이 있다고 하셨어.
 
 **HANNA:** Ein guter Satz. Merke ich mir.
 > 좋은 말이야. 기억해 둘게.
@@ -352,8 +352,8 @@
 **HANNA:** Guten Abend, Herr Ozols. Das ist Andrius Vaitkus. Seine Familie bittet seit Jahren um Einsicht.
 > 안녕하세요, 오졸스 씨. 이쪽은 안드리우스 바이트쿠스 씨예요. 이분 가족이 몇 년째 열람을 요청해 왔어요.
 
-**OZOLS:** Herr Vaitkus, ich habe Ihre Familie damals gesucht. Es tut mir leid, dass ich nicht helfen konnte.
-> 바이트쿠스 씨, 그때 댁의 가족을 찾아봤습니다. 도와 드리지 못해 죄송합니다.
+**OZOLS:** Herr Vaitkus, ich habe damals die Unterlagen Ihrer Familie gesucht. Es tut mir leid, dass ich nicht helfen konnte.
+> 바이트쿠스 씨, 그때 댁 가족의 자료를 찾아봤습니다. 도와 드리지 못해 죄송합니다.
 
 **ANDRIUS:** Und warum konnten Sie nicht?
 > 왜 못 하셨나요?
@@ -510,7 +510,7 @@
 > 밤 11시 반에 너무 사적인 질문이 아니면 좋겠네요.
 
 **HANNA:** Wir hatten Brot und Sprotten von Herrn Ozols. Erstaunlich gut übrigens.
-> 오졸스 씨가 주신 빵과 스프랫을 먹었어. 의외로 잘 어울려.
+> 오졸스 씨가 주신 빵과 스프랫을 먹었어. 의외로 맛있어.
 
 **HANNA:** Zeig uns mal, was du hast.
 > 뭘 찾았는지 보여 줘.
@@ -522,7 +522,7 @@
 > 중요한 항목은 셋이에요. 작성일, 마지막 저장자, 마지막 수정일.
 
 **WRONSKA:** Entschuldigung, ich bin keine Informatikerin.
-> 죄송하지만 저는 정보 전문가가 아닙니다.
+> 죄송하지만 저는 컴퓨터 쪽 전문가가 아닙니다.
 
 **WRONSKA:** Was sagt mir das denn, wenn die Datei nur ein Bild ist?
 > 파일이 이미지일 뿐인데 그게 뭘 알려 주나요?
@@ -599,7 +599,7 @@
 > 적어도 한 번은 소리 내어 읽어야 해요.
 
 **HANNA:** Das sehe ich genauso. Ich lese mal, und du korrigierst mich, Andrius.
-> 나도 같은 생각이에요. 내가 읽을 테니 안드리우스, 틀리면 고쳐 줘.
+> 저도 같은 생각이에요. 제가 읽을 테니 안드리우스, 틀리면 고쳐 줘.
 
 **ANDRIUS:** Klar, mach ich.
 > 그래, 그럴게.
@@ -743,8 +743,8 @@
 **YUSUF:** Ich habe es mit unseren Referatskennungen abgeglichen, nichts gefunden.
 > 우리 과 식별자와 대조했는데 못 찾았어요.
 
-**YUSUF:** Das Format erinnert mich eigentlich an die Dienstvorschrift, aber ich lege mich nicht fest.
-> 형식이 사실 근무 규정을 떠올리게 하는데, 단정하진 않을래요.
+**YUSUF:** Das Format erinnert mich ein wenig an die Dienstvorschrift, aber ich lege mich nicht fest.
+> 형식이 어딘가 근무 규정을 떠올리게 하는데, 단정하진 않을래요.
 
 **HANNA:** Das ist vernünftig. Alles in einen Vermerk mit Datum, nur an Judith und Paul, nicht an die Abteilung.
 > 합리적이야. 날짜 넣은 메모로 정리해서 유디트와 폴에게만 보내, 부서엔 말고.

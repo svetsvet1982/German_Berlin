@@ -23,7 +23,6 @@
 | als Rauschen abtun | 잡음으로 치부하다 | 8 |
 | als Sichtzeugin auftreten | 시각 증인으로 나서다 | 6 |
 | als Tarnung dienen | 위장 역할을 하다 | 5 |
-| als Zeuge vernommen werden | 증인으로 신문받다 | 9 |
 | das Änderungsprotokoll führen | 변경 기록을 남기다 | 8 |
 | das Anwerbungsgespräch | 접근·합류 설득 대화 | 3 |
 | eine Arbeitsgruppe bilden | 작업반을 구성하다 | 1 |
@@ -120,7 +119,6 @@
 
 | Deutsch | 한국어 | 화 |
 |---|---|---|
-| die Geldflüsse nachverfolgen | 자금 흐름을 추적하다 | 8 |
 | gemeinsam zahlen | 함께 계산하다 | 8 |
 | getrennt bezahlen | 따로 계산하다 | 3 |
 | ein Gutachten erstellen | 감정서를 작성하다 | 2 |
@@ -154,6 +152,7 @@
 | Deutsch | 한국어 | 화 |
 |---|---|---|
 | jemandem die Wahrheit sagen | 누군가에게 진실을 말하다 | 3 |
+| jemanden als Zeugen vernehmen | 증인으로 신문하다 | 9 |
 | jemanden aus der Verantwortung nehmen | 누군가를 책임에서 빼 주다 | 1 |
 | jemanden belehren | ~에게 (권리 등을) 고지하다 | 13 |
 | jemanden beschatten | ~를 미행하다 | 4 |
@@ -210,6 +209,7 @@
 | Natürlich, kein Problem. | 물론이죠, 문제없어요. | 7 |
 | die Nebenkostenabrechnung | 부대비용 정산서 | 3 |
 | das Need-to-know-Prinzip | 알 필요 원칙 | 4 |
+| das Netz aufzeichnen | 관계망을 그리다 | 8 |
 | nicht mit Grapefruitsaft einnehmen | 자몽 주스와 함께 복용하지 않다 | 7 |
 
 ## O

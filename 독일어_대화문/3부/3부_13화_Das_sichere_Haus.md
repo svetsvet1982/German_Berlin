@@ -92,7 +92,7 @@
 > 내일 아침에 내가 가져올게. 몸이 안 좋다는 핑계로.
 
 **HANNA:** Wartet Paul in Berlin auf uns?
-> 파울이 베를린에서 기다려?
+> 폴이 베를린에서 기다려?
 
 **AUMANN:** Klar, mit einem Fahrer am Terminal.
 > 그럼, 터미널에서 운전기사랑 같이.
@@ -136,10 +136,10 @@
 > 한나, 여기야! 너희 완전히 밤샌 얼굴이네.
 
 **HANNA:** Danke für das Kompliment, Paul.
-> 칭찬 고마워, 파울.
+> 칭찬 고마워, 폴.
 
 **PAUL:** Frau Sokolowa, ich bin Paul Hartmann vom Bundesamt für Verfassungsschutz.
-> 소콜로바 씨, 연방헌법보호청의 파울 하르트만입니다.
+> 소콜로바 씨, 연방헌법보호청의 폴 하르트만입니다.
 
 **PAUL:** Ab jetzt bin ich für Ihre Sicherheit mitverantwortlich.
 > 지금부터는 제가 당신의 안전을 함께 책임집니다.
@@ -402,7 +402,7 @@
 ## Szene 6 — Supermarkt in Brandenburg an der Havel · 장보기, 같은 날 오후
 
 **HANNA:** Paul, hast du den Einkaufszettel? Sie mag Buchweizen, Kefir und dunkles Brot.
-> 파울, 장보기 목록 있어? 그분은 메밀, 케피르, 흑빵을 좋아한대.
+> 폴, 장보기 목록 있어? 그분은 메밀, 케피르, 흑빵을 좋아한대.
 
 **PAUL:** Klar. Ist der Buchweizen links oder rechts bei den Nudeln?
 > 물론이지. 메밀은 국수 옆 왼쪽이야, 오른쪽이야?
@@ -710,7 +710,7 @@
 > 그 부처에서 일하던 80년대부터 썼어요.
 
 **HANNA:** Das Ministerium? Meinen Sie die Staatssicherheit?
-> 그 부처요? 국가보안부 말씀이세요?
+> 그 부처요? 슈타지 말씀이세요?
 
 **SOKOLOWA:** Genau. In seiner Mappe habe ich einmal einen alten Ausweis mit dem Dienstgrad gesehen.
 > 맞아요. 그의 서류철에서 계급이 적힌 낡은 신분증을 한 번 봤어요.
@@ -793,13 +793,13 @@
 > 그동안 있었던 일을 생각하면 저에겐 자존심의 문제예요.
 
 **KONRAD:** Gut, dann bleibst du dabei, aber nicht allein im Raum. Nimm Paul mit.
-> 좋아, 그럼 참석하되 방에 혼자 있진 마. 파울을 데려가.
+> 좋아, 그럼 참석하되 방에 혼자 있진 마. 폴을 데려가.
 
 **KONRAD:** Und versprich mir, dass du dich ja ablösen lässt, wenn du müde bist.
 > 그리고 피곤하면 꼭 교대하겠다고 약속해.
 
 **HANNA:** Versprochen. Heute Nacht habe ich die Wache übernommen, um zwei löst Paul mich ab.
-> 약속해요. 오늘 밤은 제가 경계를 맡았고 두 시에 파울이 교대해요.
+> 약속해요. 오늘 밤은 제가 경계를 맡았고 두 시에 폴이 교대해요.
 
 **KONRAD:** Und falls es Probleme gibt, bleibt Plan B. Sag einfach Bescheid.
 > 문제가 생기면 플랜 B가 있어. 그냥 알려 줘.

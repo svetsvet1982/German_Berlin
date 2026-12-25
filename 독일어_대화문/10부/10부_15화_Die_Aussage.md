@@ -28,7 +28,7 @@
 **HANNA:** Ach, schon alles aufgebaut?
 > 아, 벌써 다 설치했어?
 
-**JUDITH:** Also: die Konsularbeamtin der Botschaft. Und ein Kollege der lettischen Staatsanwaltschaft als Beobachter. Es fehlt also nur noch der Zeuge.
+**JUDITH:** Also: die Konsularbeamtin der Botschaft. Und ein Kollege der lettischen Staatsanwaltschaft als Beobachter. Es fehlt nur noch der Zeuge.
 > 대사관 영사 담당관. 그리고 참관인으로 라트비아 검찰 동료. 그러니 증인만 남았어.
 
 **HANNA:** Er ist seit zehn Minuten im Haus und trinkt unten Tee.
@@ -50,7 +50,7 @@
 > 한나, 전 같이 앉진 않아요. 옆방에서 녹화를 지켜봐요.
 
 **KALNINA:** Sagt Herr Kessler etwas, das die Sicherheit meines Landes berührt, will ich es sofort hören. Das habe ich mit Frau Maier abgesprochen.
-> 케슬러 씨가 우리나라 안보에 닿는 말을 하면 즉시 듣고 싶어요. 마이어 검사님과 합의했어요.
+> 케슬러 씨가 우리나라 안보에 닿는 말을 하면 즉시 듣고 싶어요. 마이어 씨와 합의했어요.
 
 **HANNA:** In Ordnung, solange du nicht eingreifst.
 > 개입하지 않는 한 괜찮아요.
@@ -59,13 +59,13 @@
 > 개입 안 해요.
 
 **JUDITH:** Gut. Dann baue ich vor der Kamera auf. In zehn Minuten bitte ich Herrn Kessler herein. Du siehst echt müde aus. Hast du wenigstens gefrühstückt?
-> 좋아. 그럼 카메라 앞을 준비할게. 십 분 뒤에 케슬러 씨를 불러 줘. 피곤해 보여. 아침은 먹었어?
+> 좋아. 그럼 카메라 앞을 준비할게. 십 분 뒤에 케슬러 씨를 모실게. 피곤해 보여. 아침은 먹었어?
 
 **HANNA:** Ein halbes Brötchen, das Yusuf mit sieben Punkten bewertet hat. Ich halte schon durch.
 > 유수프가 7점 준 빵 반 개. 걱정 마, 버틸 수 있어.
 
 **JUDITH:** Na, dann iss gleich noch was.
-> 그럼 이따 뭐라도 더 먹어.
+> 그럼 바로 뭐라도 더 먹어.
 
 **KESSLER:** Guten Morgen, Frau Becker. Ich habe übrigens um halb sieben im Krankenhaus angerufen.
 > 좋은 아침입니다, 베커 씨. 6시 반에 병원에 전화했어요.
@@ -81,7 +81,7 @@
 
 ## Szene 2 — Außenministerium Riga, Aussageraum · D-1 · 8시 20분
 
-**JUDITH:** Guten Morgen, Herr Kessler. Ich schalte also jetzt die Aufzeichnung ein.
+**JUDITH:** Guten Morgen, Herr Kessler. Ich schalte jetzt die Aufzeichnung ein.
 > 좋은 아침입니다, 케슬러 씨. 지금 녹화를 켜겠습니다.
 
 **JUDITH:** Heute ist Freitag, 8 Uhr 21, Ort ist das Außenministerium der Republik Lettland in Riga. Ich bin Judith Maier, Staatsanwältin bei der Bundesanwaltschaft.
@@ -105,10 +105,10 @@
 **KESSLER:** Verstanden. Ich werde das Recht wohl seltener brauchen, als Sie denken. Die meisten meiner Taten sind verjährt. Die anderen will ich nicht mehr verschweigen.
 > 이해했습니다. 그 권리는 생각보다 덜 쓰게 될 겁니다. 내 행위 대부분은 시효가 지났어요. 나머지는 더는 숨기고 싶지 않고요.
 
-**JUDITH:** Ich kann Ihnen halt keine Straffreiheit zusagen. Die Aussage kann später verwendet werden.
+**JUDITH:** Ich kann Ihnen keine Straffreiheit zusagen. Die Aussage kann später verwendet werden.
 > 처벌 면제를 약속할 수 없습니다. 진술은 나중에 사용될 수 있습니다.
 
-**KESSLER:** Das ist mir klar, ja.
+**KESSLER:** Das ist mir klar.
 > 그건 알고 있어요.
 
 **JUDITH:** Neben mir sitzen die Konsularbeamtin und ein Vertreter der lettischen Staatsanwaltschaft als Beobachter. Sind Sie einverstanden?
@@ -117,11 +117,11 @@
 **KESSLER:** Einverstanden. Nur bitte: nicht unterbrechen, wenn ich vom Datum abkomme. Wer vierzig Jahre schweigt, redet eben nicht chronologisch.
 > 동의합니다. 다만 날짜에서 벗어나도 끊지 말아 주세요. 40년간 침묵한 사람은 시간순으로 말하지 못하니까요.
 
-**JUDITH:** Ich unterbreche eben nur zum Nachfragen. Erzählen Sie bitte in eigenen Worten.
+**JUDITH:** Ich unterbreche nur zum Nachfragen. Erzählen Sie bitte in eigenen Worten.
 > 확인이 필요할 때만 끊겠습니다. 본인의 말로 이야기해 주세요.
 
 **JUDITH:** Was war Ihre Aufgabe damals? Und wie kamen Sie zu den Alten Kameraden?
-> 당시 임무는 무엇이었죠? 그리고 알테 카메라덴에는 어떻게 들어가셨죠?
+> 당시 임무는 무엇이었죠? 그리고 카메라덴에는 어떻게 들어가셨죠?
 
 **KESSLER:** Ich war ja Offizier der Hauptabteilung. Zuständig für die Verbindung zu sowjetischen Einheiten bei Königsberg.
 > 저는 주요부서 장교였습니다. 쾨니히스베르크 지역 소련 부대와의 연락 담당이었죠.
@@ -141,8 +141,8 @@
 **KESSLER:** Anfangs eben Kontaktpflege und Arbeitsvermittlung für Männer ohne Platz nach der Wende.
 > 처음엔 통일 후 자리를 잃은 남자들을 위한 친목과 일자리 알선이었어요.
 
-**JUDITH:** Moment, wer waren diese Auftraggeber?
-> 잠깐, 그 의뢰인들이 누구였죠?
+**JUDITH:** Moment, und später?
+> 잠깐, 나중에는요?
 
 **KESSLER:** Später kamen Auftraggeber, die nicht nach Lebensläufen fragten, sondern nach Wissen. Wir berieten plötzlich halt Dinge, die man besser nicht berät.
 > 나중엔 이력이 아니라 지식을 묻는 의뢰인들이 왔죠. 우리는 갑자기 자문해선 안 될 일의 자문역이 됐어요.
@@ -189,7 +189,7 @@
 > 핵심은 뭡니까?
 
 **KESSLER:** Die Sprache, ganz klar. Hier: «Die Maßnahmen sind umgehend zur Realisierung zu bringen.» So schreibt heute keiner.
-> 언어예요. 여기 "조치는 지체 없이 실현에 옮겨야 한다". 요즘은 아무도 이렇게 안 써요.
+> 언어예요. 여기 "조치는 지체 없이 실행에 옮겨야 한다". 요즘은 아무도 이렇게 안 써요.
 
 **JUDITH:** Ach, so unmodern?
 > 아, 그렇게 낡은 표현인가요?
@@ -242,7 +242,7 @@
 **JUDITH:** Wer hatte die Mappe später?
 > 그 서류철을 이후 누가 갖고 있었죠?
 
-**KESSLER:** Sie lag also im Safe eines Sicherheitsunternehmens, dessen Gesellschafter Kameraden waren.
+**KESSLER:** Sie lag im Safe eines Sicherheitsunternehmens, dessen Gesellschafter Kameraden waren.
 > 동지들이 지분을 가진 경비 회사 금고에 있었어요.
 
 **JUDITH:** Ach, und dann?
@@ -257,8 +257,8 @@
 **JUDITH:** Haben Sie vorher mit jemandem gesprochen?
 > 그 전에 누구와 이야기하셨나요?
 
-**KESSLER:** Nein. Frau Becker hat mir vor der Kamera ja nichts gezeigt. Das machte mich erst misstrauisch. Dann hat es mich überzeugt.
-> 아니요. 베커 씨는 카메라 앞에서 전엔 아무것도 안 보여 줬어요. 처음엔 불신하게 했고, 그다음엔 납득시켰죠.
+**KESSLER:** Nein. Frau Becker hat mir vor der Aufnahme ja nichts gezeigt. Das machte mich erst misstrauisch. Dann hat es mich überzeugt.
+> 아니요. 베커 씨는 녹화 전에 아무것도 안 보여 줬어요. 처음엔 불신하게 했고, 그다음엔 납득시켰죠.
 
 **JUDITH:** Würden Sie die Mappe wiedererkennen?
 > 그 서류철을 알아보시겠습니까?
@@ -283,8 +283,8 @@
 **HANNA:** Zeig mir stattdessen, was du technisch nachweisen kannst, ohne Absprache.
 > 대신 기술적으로 입증할 수 있는 걸 보여 줘, 협의 없이.
 
-**TAMM:** Also, drei Schritte. Erstens: In den Metadaten aller sechs Dokumente und der Warnung steht kein Hinweis auf die lettische Zeitzone.
-> 세 단계야. 첫째, 문서 여섯 건과 경보의 메타데이터에는 라트비아 시간대 단서가 없어.
+**TAMM:** Also, drei Schritte. Erstens: In den Metadaten aller vier Dokumente und der Warnung steht kein Hinweis auf die lettische Zeitzone.
+> 세 단계야. 첫째, 문서 네 건과 경보의 메타데이터에는 라트비아 시간대 단서가 없어.
 
 **TAMM:** Die Zeitzone ist hart auf Berlin gesetzt. Nicht vom Betriebssystem, sondern vom Dokumentwerkzeug.
 > 시간대는 베를린으로 고정돼 있어. 운영체제가 아니라 문서 도구가 설정한 거야.
@@ -308,7 +308,7 @@
 > 맞아, 대단한 확증이야.
 
 **HANNA:** Genau das hat Judith gemeint. Seine Aussage bestätigt nicht unsere Technik, und umgekehrt. Aber beide erzählen dieselbe Geschichte aus verschiedenen Richtungen.
-> 바로 Judith가 말한 거야. 그의 진술이 우리 기술을 확인하는 것도, 그 반대도 아니야. 하지만 둘 다 같은 이야기를 다른 방향에서 말해.
+> 바로 유디트가 말한 거야. 그의 진술이 우리 기술을 확인하는 것도, 그 반대도 아니야. 하지만 둘 다 같은 이야기를 다른 방향에서 말해.
 
 **YUSUF:** Und das alles mit einer Mappe, die «Der Notar» besitzt. Ehrlich, der kriegt von mir einen Preis für das schlechteste Fälschungshandwerk.
 > 그게 다 "공증인"이 가진 서류철에서 나왔어. 솔직히 그에게 최악의 위조 솜씨 상을 주고 싶어.
@@ -319,14 +319,14 @@
 **YUSUF:** Nicht mal die Zeitangabe geändert!
 > 시각 표기조차 안 바꿨어!
 
-**KALNINA:** Aber ich warne eben vor Überheblichkeit.
+**KALNINA:** Aber ich warne vor Überheblichkeit.
 > 하지만 자만은 경계해요.
 
 **KALNINA:** Das war ein Gewohnheitsfehler, kein Dilettantismus. Er hat nie erwartet, dass jemand die Mappe kennt. Hanna, wie lange dauert die Aussage noch?
 > 습관의 실수지 아마추어리즘이 아니에요. 그 서류철을 아는 사람이 나오리라곤 예상 못 했겠죠. 한나, 진술은 얼마나 더 걸릴까요?
 
 **HANNA:** Judith plant bis ein Uhr, mit zwei Pausen. Danach braucht Kessler eine Stunde Ruhe. Dann folgen die eidesstattliche Versicherung und der Schutz für ihn.
-> Judith는 1시까지, 휴식 두 번으로 계획해. 그 뒤 Kessler는 한 시간 쉬어야 해. 이어서 선서에 갈음하는 진술서와 그의 보호 문제가 남아.
+> 유디트는 1시까지, 휴식 두 번으로 계획해. 그 뒤 Kessler는 한 시간 쉬어야 해. 이어서 선서에 갈음하는 진술서와 그의 보호 문제가 남아.
 
 **KALNINA:** Dann schicke ich der Zivilschutzbehörde schon die Vorabinformation: Heute Abend gibt es einen Versuch, eine gefälschte Warnung zu senden.
 > 그럼 민방위 당국에 벌써 사전 통지를 보내겠어요. 오늘 저녁 위조 경보 발송 시도가 있을 거라고요.
@@ -338,10 +338,10 @@
 > 법률 문제가 아닌 질문 하나 해도 돼? 상대는 왜 그 서류철을 진작 없애지 않았을까?
 
 **HANNA:** Weil sie eben Macht bedeutet. Wer sie besitzt, kann fälschen und alte Kameraden erpressen. Solche Dinge vernichtet man nicht. Man versteckt sie.
-> 권력이니까. 가진 사람은 위조도 하고 옛 동지들을 협박도 할 수 있어. 이런 건 없애지 않아. 숨겨 두지.
+> 권력이니까. 가진 사람은 위조도 하고 카메라덴을 협박도 할 수 있어. 이런 건 없애지 않아. 숨겨 두지.
 
-**KALNINA:** Dann muss Frau Maier also dafür sorgen, dass sie nicht versteckt bleibt. Und wir sorgen dafür, dass dieser Abend ohne Panik endet.
-> 그럼 마이어 검사님이 더는 숨겨져 있지 않게 해야죠. 우리는 오늘 저녁이 공황 없이 끝나게 하고요.
+**KALNINA:** Dann muss Frau Maier dafür sorgen, dass sie nicht versteckt bleibt. Und wir sorgen dafür, dass dieser Abend ohne Panik endet.
+> 그럼 마이어 씨가 더는 숨겨져 있지 않게 해야죠. 우리는 오늘 저녁이 공황 없이 끝나게 하고요.
 
 ## Szene 5 — Außenministerium Riga, Besprechungszimmer · D-1 · 14 Uhr 30
 
@@ -352,7 +352,7 @@
 > 신변 안전에 대해 말하고 싶습니다. 한나, 앉아 줘. 케슬러 씨가 요청했어.
 
 **KESSLER:** Ich bin ja kein ängstlicher Mensch, Frau Maier. Aber auch kein naiver.
-> 저는 겁 많은 사람이 아니에요, 마이어 검사님. 하지만 순진하지도 않아요.
+> 저는 겁 많은 사람이 아니에요, 마이어 씨. 하지만 순진하지도 않아요.
 
 **JUDITH:** Gut, sprechen Sie weiter.
 > 좋아요, 계속하세요.
@@ -364,7 +364,7 @@
 > 현실적인 평가입니다. 연방범죄수사청 증인보호 부서에 위험도 분석을 신청하겠습니다. 선생님과 가족의 위험도와 적절한 조치를 검토하는 절차입니다.
 
 **HANNA:** Und bis das Ergebnis da ist? Das dauert Tage. So lange ist er schutzlos. Ich bitte dich, Judith: Wir brauchen eine vorläufige Lösung.
-> 결과가 나올 때까지는요? 며칠 걸려. 그동안 그는 무방비야. 부탁해, Judith. 임시 해결책이 필요해.
+> 결과가 나올 때까지는요? 며칠 걸려. 그동안 그는 무방비야. 부탁해, 유디트. 임시 해결책이 필요해.
 
 **JUDITH:** Dafür gibt es ja Eilmaßnahmen. Erstens eine Auskunftssperre im Melderegister.
 > 그래서 긴급 조치가 있어. 첫째, 주민등록부 열람 제한.
@@ -379,7 +379,7 @@
 > 그럼 뭘 원하시죠?
 
 **KESSLER:** Ich muss nicht versteckt werden, Frau Maier. Ich will nur nicht, dass meine Tochter in Rostock Briefe bekommt, die ich ihr nicht zumuten will.
-> 숨을 필요는 없어요, 마이어 검사님. 로스토크의 딸이 내가 겪게 하고 싶지 않은 편지를 받는 게 싫을 뿐이에요.
+> 숨을 필요는 없어요, 마이어 씨. 로스토크의 딸이 내가 겪게 하고 싶지 않은 편지를 받는 게 싫을 뿐이에요.
 
 **JUDITH:** Dann beziehen wir Ihre Tochter in die Gefährdungsanalyse ein, wenn Sie einverstanden sind.
 > 동의하시면 따님도 위험도 분석에 포함시킬게요.
@@ -396,8 +396,8 @@
 **JUDITH:** Herr Seidel hat vermittelt, nicht ausgesagt. Das steht so im Protokoll.
 > 자이델 씨는 중개했을 뿐 진술하지 않았어요. 조서에 그렇게 적었습니다.
 
-**JUDITH:** Trotzdem schließe ich ihn in die Gefährdungsbeurteilung ein. Im Krankenhaus wird er unter dem Namen einer Kontaktperson geführt.
-> 그래도 위험도 평가에 포함시킬게요. 병원에선 연락 담당자 이름으로 관리돼요.
+**JUDITH:** Trotzdem schließe ich ihn in die Gefährdungsanalyse ein. Im Krankenhaus wird er unter dem Namen einer Kontaktperson geführt.
+> 그래도 위험도 분석에 포함시킬게요. 병원에선 연락 담당자 이름으로 관리돼요.
 
 **HANNA:** Noch etwas, Herr Kessler. Nicht dienstlich.
 > 하나 더요, 케슬러 씨. 업무 얘기는 아니에요.
@@ -414,17 +414,17 @@
 **KESSLER:** Jetzt möchte ich einen Kaffee. Einen anständigen, falls es den hier gibt.
 > 이제 커피가 마시고 싶어요. 제대로 된 걸로, 여기 있다면요.
 
-**JUDITH:** Ich lasse doch frischen Kaffee aus dem Café gegenüber holen. Die Kantine kann ich selbst nur lauwarm empfehlen.
+**JUDITH:** Ich lasse frischen Kaffee aus dem Café gegenüber holen. Die Kantine kann ich selbst nur lauwarm empfehlen.
 > 맞은편 카페에서 갓 내린 커피를 가져오게 하죠. 구내식당은 저도 미지근하다고밖에 못 해요.
 
 **KESSLER:** Die erste Zeugenvergünstigung, die ich annehme. Gern mit Zucker. Und wenn möglich, ohne Protokoll.
 > 제가 받는 첫 증인 혜택이군요. 설탕 넣어서요. 가능하면 조서 없이요.
 
-**HANNA:** Ich bestelle halt gleich zwei. Und ich rufe die Klinik an, ob Herr Seidel Sie heute Abend besuchen lassen darf.
-> 바로 두 잔 주문할게요. 병원에 전화해서 저녁에 자이델 씨 면회가 되는지 물어볼게요.
+**HANNA:** Ich sage gleich Bescheid, zwei Kaffee. Und ich rufe die Klinik an, ob Sie Herrn Seidel heute Abend besuchen dürfen.
+> 바로 말해 둘게요, 커피 두 잔. 그리고 병원에 전화해서 저녁에 자이델 씨를 면회해도 되는지 물어볼게요.
 
 **KESSLER:** Tun Sie das. Sagen Sie ihm, ich habe nichts ausgelassen. Er wird es nicht glauben. Aber er wird lächeln.
-> 그렇게 해 주세요. 내가 아무것도 빼먹지 않았다고 전해 줘요. 믿지는 않겠지만 웃을 겁니다.
+> 그렇게 해 주세요. 내가 아무것도 빼먹지 않았다고 전해 주세요. 믿지는 않겠지만 웃을 겁니다.
 
 ## Szene 6 — Hubschrauberlandeplatz bei Riga, dann Dienstwagen · D-1 · 리가 외곽 헬기장에서 남쪽으로, 오후 3시 40분
 
@@ -438,7 +438,7 @@
 > 8시 15분에 배전함에 도착하고 싶어. 폴란드 국경경비대가 기다려.
 
 **HANNA:** Na, gleich, Sabine. Ich habe Judith ja nur noch das Original der Siegelnummern gegeben. Wie hast du den Schaltschrank überhaupt gefunden?
-> 곧 가, 자비네. Judith에게 봉인번호 원본만 건네고 왔어. 그런데 그 배전함은 어떻게 찾았어?
+> 곧 가, 자비네. 유디트에게 봉인번호 원본만 건네고 왔어. 그런데 그 배전함은 어떻게 찾았어?
 
 **ROTH:** Also, Marta aus Warschau hat mir die Zahlungsströme von «Grenzwacht Nord» geschickt. Darin stand «Funkmodul, Serie B» für einen Sensorschrank an einer Kreuzung im Alarmbezirk bei Sejny.
 > 바르샤바의 마르타가 «Grenzwacht Nord»의 지불 흐름을 보내 줬어. 세이니 근처 경보 지구 교차로 센서 함체용 "무선 모듈, B 시리즈"가 있었어.
@@ -474,7 +474,7 @@
 > 응, 응, 알고 있어.
 
 **HANNA:** Alles, was ich sehe, läuft über die polnischen Kollegen. Das habe ich Judith versprochen.
-> 내가 보는 건 다 폴란드 동료들을 통해 처리돼. Judith에게 약속했어.
+> 내가 보는 건 다 폴란드 동료들을 통해 처리돼. 유디트에게 약속했어.
 
 **ROTH:** Ich weiß, ich habe deinen Zettel gelesen. Du bist die pedantischste Zivilistin, die ich kenne.
 > 알아, 네 쪽지 읽었어. 내가 아는 가장 꼼꼼한 민간인이야.
@@ -514,7 +514,7 @@
 **ROTH:** Bitte nichts abziehen, bevor wir fotografiert haben. Hanna, ruf Tamm an. Er soll sagen, ob die Seriennummer des Moduls mit der Rechnung übereinstimmt.
 > 사진 찍기 전엔 아무것도 뽑지 마세요. 한나, 탐에게 전화해. 모듈 일련번호가 청구서와 일치하는지 말해 달라고.
 
-**GRENZER:** Verstanden. Ich fotografiere halt jede Seite, auch die Rückseite, mit Maßband daneben. Auf dem Etikett hat jemand die Herstellerangabe abgekratzt.
+**GRENZER:** Verstanden. Ich fotografiere jede Seite, auch die Rückseite, mit Maßband daneben. Auf dem Etikett hat jemand die Herstellerangabe abgekratzt.
 > 알겠습니다. 뒷면까지 모든 면을 줄자와 함께 촬영하겠습니다. 라벨에서 누군가 제조사 표기를 긁어냈습니다.
 
 **HANNA:** Dann vermerken Sie bitte die Kratzspuren, auch wenn sie unwichtig scheinen. Ein Verteidiger fragt später genau danach.
@@ -526,8 +526,8 @@
 **TAMM:** Schon wieder die Zahl. Okay, die Seriennummer stimmt mit der Rechnung.
 > 또 그 숫자네. 좋아, 일련번호가 청구서와 맞아.
 
-**TAMM:** Im Gateway sehe ich seit 20 Uhr 40 einen Verbindungsversuch dieser SIM.
-> 게이트웨이에서 20시 40분부터 그 SIM의 연결 시도가 보여.
+**TAMM:** Im Gateway sehe ich seit 20 Uhr 20 einen Verbindungsversuch dieser SIM.
+> 게이트웨이에서 20시 20분부터 그 SIM의 연결 시도가 보여.
 
 **HANNA:** Wie bitte? Was will sie da?
 > 뭐라고? 거기서 뭘 하려는 거야?
@@ -559,7 +559,7 @@
 **HANNA:** Unterschrieben. Es ist 20 Uhr 33. Tamm, wir haben das Modul getrennt. Siehst du den Verbindungsversuch noch?
 > 서명했어. 20시 33분. 탐, 모듈 분리했어. 연결 시도가 아직 보여?
 
-**TAMM:** Weg. Aber jetzt kommt eben der interessante Teil. Yusuf sagt, jemand hat eine Freigabe für 21 Uhr erteilt. Es fehlt nur die zweite.
+**TAMM:** Weg. Aber jetzt kommt der interessante Teil. Yusuf sagt, jemand hat eine Freigabe für 21 Uhr erteilt. Es fehlt nur die zweite.
 > 사라졌어. 하지만 이제 흥미로운 부분이야. 유수프 말로는 누가 21시용 승인을 내렸어. 두 번째만 없대.
 
 **TAMM:** Ich habe die zweite Freigabe gesperrt. Wer sie geben will, kommt nicht durch.
@@ -568,7 +568,7 @@
 **HANNA:** Und wenn sie die Sperre umgehen?
 > 잠금을 우회하면?
 
-**TAMM:** Dann alarmiert mich das System halt, und Frau Kalniņa gibt die Gegenmeldung frei. Beides ist bereit. Gleich 20 Uhr 55, Hanna. Bleib bitte dran.
+**TAMM:** Dann alarmiert mich das System, und Frau Kalniņa gibt die Gegenmeldung frei. Beides ist bereit. Gleich 20 Uhr 55, Hanna. Bleib bitte dran.
 > 시스템이 내게 경고하고 칼니냐 국장님이 반박 메시지를 승인할 거야. 둘 다 준비됐어. 곧 20시 55분이야, 한나. 끊지 마.
 
 **YUSUF:** Hier Yusuf. Also, es ist 20 Uhr 59 und 30 Sekunden. Das Gateway zeigt die erste Freigabe, die zweite fehlt.
@@ -577,8 +577,8 @@
 **YUSUF:** Die Auslösung wird verweigert. Ich wiederhole: Die Auslösung wird verweigert.
 > 발동이 거부됐어. 반복한다, 발동이 거부됐어.
 
-**KALNINA:** Hier Kalniņa aus dem Krisenraum, also: Um 21 Uhr null null haben wir bestätigt: Es wurde keine Warnung gesendet.
-> 크라이시스룸의 칼니냐입니다. 21시 정각에 경보가 발송되지 않았음을 확인했습니다.
+**KALNINA:** Hier Kalniņa aus dem Krisenraum. Um 21 Uhr null null haben wir bestätigt: Es wurde keine Warnung gesendet.
+> 위기실의 칼니냐입니다. 21시 정각에 경보가 발송되지 않았음을 확인했습니다.
 
 **KALNINA:** Herr Petrauskas hat die Gegenmeldung vorsorglich an die Radiosender gegeben. Kein Zwischenfall.
 > 페트라우스카스 씨가 반박 메시지를 예방 차원에서 라디오 방송사에 넘겼어요. 사고 없음.
@@ -600,7 +600,7 @@
 **TAMM:** Oh, sechzigtausend!
 > 오, 6만이라니!
 
-**KALNINA:** Ein gutes Ergebnis, aber ich lese es eben nüchtern. Wir haben einen Angriff verhindert, nicht den Gegner besiegt.
+**KALNINA:** Ein gutes Ergebnis, aber ich lese es nüchtern. Wir haben einen Angriff verhindert, nicht den Gegner besiegt.
 > 좋은 결과지만 냉정하게 읽겠어요. 공격을 막았을 뿐 상대를 이긴 건 아니에요.
 
 **KALNINA:** Herr Tamm, was meldet das Gateway zum Ausgangsmodul der Täter?
@@ -647,8 +647,8 @@
 **HANNA:** Guten Tag, Frau Dr. Falk. Setzen Sie sich bitte zu uns.
 > 안녕하세요, 팔크 박사님. 같이 앉으시죠.
 
-**HANNA:** Das ist Kessler, mit dem Sie heute Morgen telefoniert haben. Dazu Frau Kalniņa, Yusuf, Mart und Frau Maier.
-> 오늘 아침 통화하신 케슬러 씨예요. 그리고 칼니냐 국장님, 유수프, 마르트, 마이어 검사님.
+**HANNA:** Das ist Herr Kessler, mit dem Sie heute Morgen telefoniert haben. Dazu Frau Kalniņa, Yusuf, Mart und Frau Maier.
+> 오늘 아침 통화하신 케슬러 씨예요. 그리고 칼니냐 국장님, 유수프, 마르트, 마이어 씨.
 
 **KELLNER:** Guten Tag, willkommen. Haben Sie schon gewählt? Heute gibt es frische Ostseeflunder, Fischsuppe nach lettischer Art und Hering mit Pellkartoffeln.
 > 안녕하세요, 어서 오세요. 정하셨나요? 오늘은 신선한 발트해 가자미, 라트비아식 생선 수프, 삶은 감자 곁들인 청어가 있습니다.
@@ -683,7 +683,7 @@
 **HANNA:** Danke, Frau Dr. Falk. Heißt das, Sie trauen mir wieder?
 > 감사합니다, 팔크 박사님. 다시 저를 믿는다는 뜻인가요?
 
-**FALK:** Es heißt: Ich traue Ihnen eben so weit, wie die Dokumente es zulassen. Nicht viel, aber mehr als gestern.
+**FALK:** Es heißt: Ich traue Ihnen so weit, wie die Dokumente es zulassen. Nicht viel, aber mehr als gestern.
 > 문서가 허용하는 만큼 믿는다는 뜻이에요. 많진 않아도 어제보단 많아요.
 
 **FALK:** Ich schließe die Akte. Nur der Deckel bleibt offen, bis alles nachgeprüft ist.
@@ -692,7 +692,7 @@
 **HANNA:** Gut, danke.
 > 네, 감사합니다.
 
-**JUDITH:** Ich schließe mich also an: Kesslers Aussage ist ausreichend dokumentiert, die Siegelnummern sind lückenlos, die technischen Daten stimmen.
+**JUDITH:** Ich schließe mich an: Kesslers Aussage ist ausreichend dokumentiert, die Siegelnummern sind lückenlos, die technischen Daten stimmen.
 > 저도 덧붙이죠. 케슬러 씨 진술은 충분히 기록됐고 봉인번호는 빈틈없고 기술 자료도 일치해요.
 
 **JUDITH:** Am Montag beantrage ich beim Ermittlungsrichter eine Beweissicherung nach Paragraf 165.
@@ -714,7 +714,7 @@
 > 제가 풀어 드렸다고는 생각 안 해요. 스스로 풀려나신 거고, 전 그걸 기록할 방을 찾았을 뿐이에요.
 
 **FALK:** Na, bemerkenswerte Bescheidenheit. Trotzdem beschäftigt mich eine Frage, Herr Kessler. Wer in meinem Haus kannte das Muster dieser Dokumente?
-> 눈에 띄는 겸손이군요. 그래도 질문이 하나 마음에 걸려요, 케슬러 씨. 우리 기관 안에서 이런 문서의 양식을 안 사람이 누구죠?
+> 대단한 겸손이군요. 그래도 질문이 하나 마음에 걸려요, 케슬러 씨. 우리 기관 안에서 이런 문서의 양식을 안 사람이 누구죠?
 
 **KESSLER:** Ich weiß es nicht, Frau Doktor, und ich rate nicht.
 > 모릅니다, 박사님. 추측도 하지 않겠습니다.
@@ -740,7 +740,7 @@
 **YUSUF:** Acht von zehn! Ich dachte, du gibst nie eine Bewertung ab. Ich bin gerührt.
 > 8점이라니! 평점은 절대 안 줄 줄 알았는데. 감동이야.
 
-**KALNINA:** Darf ich anmerken: Acht von zehn für eine Fischsuppe in Lettland ist ein Ritterschlag. Meine Großmutter hätte Ihnen die Hand geküsst.
+**KALNINA:** Darf ich anmerken: Acht von zehn für eine Fischsuppe in Lettland ist ein Ritterschlag. Meine Großmutter hätte dir die Hand geküsst.
 > 라트비아에서 생선 수프 8점은 기사 서임이에요. 우리 할머니라면 손에 입을 맞췄을 거예요.
 
 **HANNA:** Na, danke euch.
@@ -752,7 +752,7 @@
 **HANNA:** Zeig sie mir.
 > 보여 줘.
 
-**TAMM:** Hier, also am Dateiende, nach dem Bearbeitervermerk: «Entwurf Zweite Fassung. Variante für Wien: Meridian-Linie nur auf Anweisung von M.»
+**TAMM:** Hier, am Dateiende, nach dem Bearbeitervermerk: «Entwurf Zweite Fassung. Variante für Wien: Meridian-Linie nur auf Anweisung von M.»
 > 여기 파일 끝, 작성자 표기 뒤. "제2판 초안. 빈용 변형: 메리디언 라인은 M의 지시가 있을 때만."
 
 **HANNA:** Echt, nur das?

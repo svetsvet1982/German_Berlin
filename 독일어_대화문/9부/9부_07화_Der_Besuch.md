@@ -60,7 +60,7 @@
 **HANNA:** Wann bekomme ich sie denn zurück?
 > 그럼 언제 돌려받나요?
 
-**VOGT:** Sobald wir gesprochen haben, ja.
+**VOGT:** Sobald wir gesprochen haben.
 > 대화가 끝나면요.
 
 **HANNA:** Eine Anweisung von wem, Herr Vogt? Ihr Name steht ja auf dem Schild an Ihrer Jacke.
@@ -114,7 +114,7 @@
 > 손님은 원하면 떠날 수 있죠. 저는 지금 가고 싶어요. 문을 열어 주세요.
 
 **SANDMANN:** Gleich. Erst einen Tee, ja?
-> 곧요. 먼저 차 한 잔 어때요?
+> 곧요. 먼저 차 한 잔 드시겠어요?
 
 **HANNA:** Nein, danke. Von Leuten, die mich betäubt haben, nehme ich keinen.
 > 아니요, 괜찮아요. 저를 마취시킨 사람에게서는 안 받아요.
@@ -160,7 +160,7 @@
 **HANNA:** Wirklich? Ich sehe weder einen Haftbefehl noch eine richterliche Anordnung.
 > 정말요? 체포영장도, 법관의 명령도 보이지 않는데요.
 
-**SANDMANN:** Ein feiner, aber wichtiger Unterschied, doch.
+**SANDMANN:** Ein feiner, aber wichtiger Unterschied.
 > 미묘하지만 중요한 차이죠.
 
 **HANNA:** Der an der Tür aufhört. Das ist Freiheitsberaubung, nach deutschem Recht.
@@ -179,7 +179,7 @@
 > 매일 계약서와 출장 신청서를 보면 법조문도 많이 읽게 돼요. 저희한텐 열정이 아니라 의무예요.
 
 **SANDMANN:** Verstehe. Wir sind eben keine Behörde. Wir brauchen keine Anordnung.
-> 알겠습니다. 저희는 관청이 아니라 명령이 필요 없어요.
+> 알겠습니다. 저희는 관청이 아니니까요. 명령이 필요 없어요.
 
 **HANNA:** Und was bin ich dann eigentlich?
 > 그럼 저는 도대체 뭐죠?
@@ -206,7 +206,7 @@
 > 고발이라. 누구에게요?
 
 **SANDMANN:** Niemand außer uns weiß, wo Sie sind. Und vermisst werden Sie wohl auch nicht.
-> 우리 말고는 아무도 당신이 어딨는지 모르고, 아무도 찾지 않는 것 같습니다.
+> 저희 말고는 아무도 어디 계신지 모르고, 찾는 사람도 없을 겁니다.
 
 **HANNA:** Mein Referat weiß, dass ich in Wien bin, und mein Hotel hat eine Buchung auf meinen Namen.
 > 제 부서는 제가 빈에 있다는 걸 알고, 호텔엔 제 이름으로 예약이 있어요.
@@ -256,7 +256,7 @@
 > 저는 협상할 때 서명 전에 객실을 보는 걸 좋아하거든요.
 
 **SANDMANN:** Sehr gewissenhaft. Dann erklären Sie mir bitte, warum Sie zu Herrn Sauer einen bestimmten Satz gesagt haben.
-> 아주 꼼꼼하시군요. 그럼 왜 Sauer 씨에게 어떤 문장을 하셨는지 설명해 주시죠.
+> 아주 꼼꼼하시군요. 그럼 왜 Sauer 씨에게 어떤 문장을 말씀하셨는지 설명해 주시죠.
 
 **SANDMANN:** Einen Satz, den man in Ihrem Haus sonst nur bei verdeckten Kontakten verwendet.
 > 당신 기관에서 비밀 접촉 때만 쓰는 문장입니다.
@@ -344,8 +344,8 @@
 **VOGT:** Fischen Sie sie heraus. Ein zweites Gericht gibt es nicht.
 > 건져 내세요. 두 번째 요리는 없습니다.
 
-**VOGT:** Ich habe ja bald Schichtwechsel.
-> 저도 곧 교대거든요.
+**VOGT:** Ich habe ja noch bis sechs Dienst.
+> 저는 여섯 시까지 근무라서요.
 
 **HANNA:** Verständlich. Also, wann gibt es die nächste Mahlzeit?
 > 이해합니다. 그럼 다음 식사는 언제죠?
@@ -398,7 +398,7 @@
 > 저는 경비업체 소속이고 지시를 수행합니다.
 
 **HANNA:** Objektschutz, in einem Raum mit einer Frau gegen ihren Willen?
-> 의사에 반해 한 여자가 있는 방의 시설 경비요?
+> 본인 뜻에 반해 한 여자가 갇혀 있는 방의 시설 경비요?
 
 **HANNA:** Haben Sie mal überlegt, was in Ihrem Arbeitsvertrag steht, wenn das juristisch aufgearbeitet wird?
 > 이 일이 법적으로 정리될 때 근로계약서에 뭐라고 적혀 있을지 생각해 보셨어요?
@@ -459,8 +459,8 @@
 **HANNA:** Da bin ich gespannt. Handschrift oder Abrechnungsmoral?
 > 궁금하네요. 필체인가요, 정산 윤리인가요?
 
-**SANDMANN:** Weder noch. Keinen einzigen Namen, doch.
-> 둘 다 아니에요. 이름을 하나도 안 대셨어요.
+**SANDMANN:** Weder noch. Keinen einzigen Namen haben Sie genannt.
+> 둘 다 아니에요. 이름을 하나도 대지 않으셨죠.
 
 **SANDMANN:** Nicht von Vorgesetzten, Kollegen oder Freunden.
 > 상관도, 동료도, 친구도요.
@@ -528,8 +528,8 @@
 **HANNA:** Ich beschütze niemanden. Aus alldem Schlüsse zu ziehen ist kühn.
 > 아무도 보호하지 않아요. 그런 걸로 결론을 끌어내는 건 대담해요.
 
-**HANNA:** Ich lege halt Wert auf meine Pflanzen. Ich will heim.
-> 저는 화분이 중요해요. 집에 가고 싶을 뿐이에요.
+**HANNA:** Ich lege Wert auf Fakten, nicht auf Vermutungen. Ich will heim.
+> 저는 추측이 아니라 사실을 중시해요. 집에 가고 싶을 뿐이에요.
 
 ## Szene 8 — Die Anzeige · 같은 방, 늦은 오후
 
@@ -596,14 +596,14 @@
 **HANNA:** Erste Spur für den Staatsanwalt. Eine rechtswidrige Anweisung bleibt strafbar.
 > 검사가 쫓을 첫 단서예요. 위법한 지시는 처벌받습니다.
 
-**SANDMANN:** Ein aufmerksames Ohr, Frau Becker, ja.
+**SANDMANN:** Ein aufmerksames Ohr, Frau Becker.
 > 귀가 예리하시군요, 베커 씨.
 
 **SANDMANN:** Ich habe es gesagt, weil Sie es nicht nutzen können.
 > 당신이 활용 못 할 테니 말한 겁니다.
 
-**HANNA:** Vertrauen ist ein großes Wort für einen, der mir das Telefon verweigert.
-> 전화를 막는 사람이 쓰기엔 큰 말이네요.
+**HANNA:** Offenheit ist ein großes Wort für einen, der mir das Telefon verweigert.
+> 솔직함이라니, 전화를 막는 사람이 쓰기엔 큰 말이네요.
 
 **HANNA:** Ich nehme es trotzdem zur Kenntnis.
 > 그래도 기억해 두겠습니다.
@@ -679,8 +679,8 @@
 **SANDMANN:** Mit reinem Gewissen muss man sich nicht fürchten.
 > 양심에 거리낌 없으면 두려울 게 없죠.
 
-**HANNA:** Trotzdem hört man nicht gern, dass Fremde die Mutter erwähnen.
-> 그래도 낯선 사람이 어머니를 들먹이는 건 달갑지 않아요.
+**HANNA:** Trotzdem hört man nicht gern, dass Fremde die Familie erwähnen.
+> 그래도 낯선 사람이 가족을 들먹이는 건 달갑지 않아요.
 
 **HANNA:** Ich bitte Sie, dieses Thema zu lassen.
 > 그 이야기는 거두어 주세요.
@@ -700,13 +700,13 @@
 > 무엇을 읽으셨는데요?
 
 **SANDMANN:** Eine Karteikarte aus dem früheren Ministerium für Staatssicherheit.
-> 옛 국가보안부의 카드입니다.
+> 옛 슈타지(슈타지)의 카드입니다.
 
-**SANDMANN:** Keine Original, aber eine sehr gute Abschrift. Es geht um eine Frau aus Pankow.
+**SANDMANN:** Kein Original, aber eine sehr gute Abschrift. Es geht um eine Frau aus Pankow.
 > 원본은 아니지만 훌륭한 사본입니다. 판코프의 한 여성에 관한 거예요.
 
 **HANNA:** Ich kenne viele Frauen in Berlin. In Pankow wohnen viele.
-> 베를린엔 아는 여자가 많고 판코프엔 많이 살아요.
+> 베를린에 아는 여자가 많아요. 판코프엔 사는 사람도 많고요.
 
 **HANNA:** Damit kann ich ja nichts anfangen.
 > 그걸로는 제가 할 게 없어요.

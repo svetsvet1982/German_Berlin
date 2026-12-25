@@ -25,7 +25,7 @@
 **HANNA:** Guten Morgen, Frau Oberstleutnant. Doch, ich habe geschlafen. Nur nicht lange.
 > 좋은 아침입니다, 중령님. 아뇨, 잤어요. 오래는 아니지만요.
 
-**HANNA:** Der Name «Pregel-Kontor» ließ mich eben nicht schlafen.
+**HANNA:** Der Name «Pregel-Kontor» ließ mich nicht schlafen.
 > «Pregel-Kontor»라는 이름 때문에 도무지 잘 수가 없었어요.
 
 **ROTH:** Mir auch. Darum habe ich die Firma über Nacht durch die Handelsregister laufen lassen.
@@ -49,11 +49,8 @@
 **ROTH:** Der Rezeptionist hat gesagt: Gestern Abend hat jemand nach Ihnen gefragt.
 > 그런데 접수 직원이 그러더군요. 어젯밤 누군가 당신에 대해 물었답니다.
 
-**HANNA:** Ach, wirklich? Wer denn?
-> 아, 정말요? 누가요?
-
-**HANNA:** Nach mir? Wie sah er aus?
-> 저에 대해서요? 어떻게 생겼대요?
+**HANNA:** Ach, wirklich? Nach mir? Wie sah er aus?
+> 아, 정말요? 저에 대해서요? 어떻게 생겼대요?
 
 **ROTH:** Gepflegt, freundlich, ein sehr guter Mantel.
 > 단정하고 친절하고, 아주 좋은 코트였대요.
@@ -71,7 +68,7 @@
 > 오히려 권해요. 빈속이면 아무래도 판단이 더 나빠지니까요.
 
 **HANNA:** Da steht nur ein Satz: «Ich würde mich freuen, mit Ihnen über Geschäfte zu sprechen.»
-> 좋아요, 문장 하나뿐이에요. «사업 이야기를 하고 싶습니다.»
+> 문장 하나뿐이에요. «당신과 사업 이야기를 나눌 수 있다면 기쁘겠습니다.»
 
 **HANNA:** «Heute, siebzehn Uhr, Hotelbar. D. Lenz.»
 > «오늘 17시, 호텔 바. D. 렌츠.»
@@ -79,8 +76,8 @@
 **ROTH:** Dmitri Lenz persönlich! Seit Monaten kennen wir ihn nur aus Akten.
 > 이런, 드미트리 렌츠 본인이라니! 몇 달 동안 서류로만 알던 사람이에요.
 
-**ROTH:** Und jetzt schreibt er Ihnen eine Einladung wie ein Immobilienmakler, tja.
-> 그런데 이제 부동산 중개인처럼 초대장을 쓰네요, 참.
+**ROTH:** Und jetzt schreibt er Ihnen eine Einladung wie ein Immobilienmakler.
+> 그런데 이제 부동산 중개인처럼 초대장을 쓰네요.
 
 **HANNA:** Genau das macht mich misstrauisch. Er weiß, in welchem Hotel ich wohne.
 > 바로 그래서 의심스러워요. 그는 제가 어느 호텔에 묵는지 알고 있어요.
@@ -91,11 +88,11 @@
 **ROTH:** Entweder hat er eine gute Quelle, oder man hat ihm die Information serviert.
 > 그러니까 좋은 정보원이 있거나 누가 그 정보를 차려 줬거나겠죠.
 
-**ROTH:** Beides sollten wir eben ernst nehmen.
+**ROTH:** Beides sollten wir ernst nehmen.
 > 어느 쪽이든 진지하게 받아들여야죠.
 
 **HANNA:** Ich gehe hin. Aber nicht so, wie er es erwartet.
-> 당연히 갑니다. 하지만 그가 기대하는 방식으로는 아니에요.
+> 갈 거예요. 하지만 그가 기대하는 방식으로는 아니에요.
 
 **HANNA:** Ich will wissen, wer mich begleitet.
 > 누가 따라오는지 알고 싶어요.
@@ -173,7 +170,7 @@
 **ROTH:** Ich habe uns die Altstadt als Raster aufgezeichnet. Schauen Sie mal.
 > 구시가를 격자로 그려 놨어요. 이걸 보세요.
 
-**ROTH:** Rot sind eben lange Strecken ohne Abzweigung, grün Gassen mit Seitenausgängen.
+**ROTH:** Rot sind lange Strecken ohne Abzweigung, grün Gassen mit Seitenausgängen.
 > 빨간 선은 갈림길 없이 길게 걷는 구간, 초록 선은 옆 출구가 있는 골목이에요.
 
 **HANNA:** Dann legen wir die roten Strecken so, dass jeder Verfolger zurückbleiben oder auffallen muss.
@@ -342,11 +339,11 @@
 **RUGE:** Kommunikation kennt eben keine Grenzen.
 > 커뮤니케이션에는 국경이 없으니까요.
 
-**RUGE:** Ich bin für ein Kundengespräch hier. Ein Energieunternehmen will eben sein Image in der Region verbessern.
+**RUGE:** Ich bin für ein Kundengespräch hier. Ein Energieunternehmen will sein Image in der Region verbessern.
 > 고객 상담차 왔어요. 에너지 회사가 이 지역에서 이미지를 개선하고 싶어 하거든요.
 
-**HANNA:** Ein Energieunternehmen in Vilnius? Interessant, echt.
-> 빌뉴스의 에너지 회사요? 정말 흥미롭네요.
+**HANNA:** Ein Energieunternehmen in Vilnius? Interessant.
+> 빌뉴스의 에너지 회사요? 흥미롭네요.
 
 **HANNA:** Und Sie gehen zufällig genau in der Gasse spazieren, in der ich vom Buchladen kommen wollte?
 > 그런데 하필 제가 서점에서 나오려던 바로 이 골목을 산책하시는 건가요?
@@ -372,8 +369,8 @@
 **HANNA:** Das klingt wie eine Drohung.
 > 위협처럼 들려요.
 
-**HANNA:** Aber so schön formuliert, dass ich es fast als Kompliment verbuche, ehrlich.
-> 하지만 너무 멋지게 말씀하셔서 솔직히 거의 칭찬으로 받아 적고 싶어요.
+**HANNA:** Aber so schön formuliert, dass ich es fast als Kompliment verbuche.
+> 하지만 너무 멋지게 말씀하셔서 거의 칭찬으로 치고 싶을 정도예요.
 
 **RUGE:** Ich drohe nie. Ich beschreibe Risiken.
 > 저는 위협하지 않아요. 위험을 설명할 뿐이죠.
@@ -394,10 +391,10 @@
 > 있어요. 빨간 스카프를 한 분께 안부 전해 주세요, 서점 앞에서 추우실 텐데요.
 
 **RUGE:** Wen Sie meinen, weiß ich nicht. Aber ich richte es aus.
-> 누구를 말씀하시는지는 모르지만, 물론 전하겠습니다.
+> 누구를 말씀하시는지는 모르지만, 전해 드리죠.
 
-**RUGE:** Einen schönen Abend, Frau Becker.
-> 좋은 저녁 보내세요, 베커 씨.
+**RUGE:** Einen schönen Nachmittag, Frau Becker.
+> 좋은 오후 보내세요, 베커 씨.
 
 **ROTH:** Ich habe ihn im Bild. Er ist in Richtung Platz gegangen.
 > 화면에 잡았습니다. 광장 쪽으로 갔어요.
@@ -426,7 +423,7 @@
 > 안녕하세요. 두 분께 무엇을 가져다 드릴까요?
 
 **DMITRI:** Für mich einen schwarzen Tee mit Zitrone. Und für die Dame?
-> 저는 레몬을 넣은 홍차로 주세요. 부인께는요?
+> 저는 레몬을 넣은 홍차로 주세요. 이쪽 분께는요?
 
 **HANNA:** Ein stilles Wasser, bitte. Ich will heute klar im Kopf bleiben.
 > 탄산 없는 물로 주세요. 오늘은 머리를 맑게 유지하고 싶어서요.
@@ -467,8 +464,8 @@
 **DMITRI:** Über einen Boten, ohne Namen. Aber der Absender ist ein Mann, den Sie seit Kaunas suchen.
 > 이름 없는 배달원을 통해서요. 하지만 보낸 사람은 카우나스 이후 당신이 찾는 남자입니다.
 
-**DMITRI:** Er heißt Anatol Brenner.
-> 아나톨 브렌너예요.
+**DMITRI:** Er heißt Anatol Brenner. Ihm gehört Pregel-Kontor.
+> 아나톨 브렌너예요. «Pregel-Kontor»는 그의 회사입니다.
 
 **HANNA:** Der Inhaber von Pregel-Kontor? Mit dem machen Sie selbst Geschäfte!
 > «Pregel-Kontor»의 소유주요? 당신도 그와 거래하잖아요!
@@ -536,16 +533,16 @@
 > 운전사 한 명요. 공항에서부터 저를 따라왔고 지금은 아마 문 앞에 있을 겁니다.
 
 **DMITRI:** Er ist wohl einer von Ruges Leuten. Seine Visitenkarten liegen im Handschuhfach.
-> 루게 씨 사람인 것 같아요. 장갑 칸에 그의 명함이 있더군요.
+> 루게 씨 사람인 것 같아요. 글러브 박스에 그의 명함이 있더군요.
 
 **HANNA:** Ins Handschuhfach geschaut? Echt?
-> 장갑 칸을 들여다봤다고요? 진짜로요?
+> 글러브 박스를 들여다봤다고요? 진짜로요?
 
 **HANNA:** Das ist eine bemerkenswert professionelle Gewohnheit für einen Makler.
 > 중개인치고는 놀랄 만큼 전문적인 습관이네요.
 
 **DMITRI:** Wer mit Gas und Rohstoffen handelt, lernt früh: Die Wahrheit liegt meistens im Handschuhfach.
-> 가스와 원자재를 거래하면 일찍 배웁니다. 진실은 대개 장갑 칸에 있다고요.
+> 가스와 원자재를 거래하면 일찍 배웁니다. 진실은 대개 글러브 박스에 있다고요.
 
 **DMITRI:** Verträge sind ja nur das Vorwort.
 > 계약서는 서문일 뿐이니까요.
@@ -574,7 +571,7 @@
 **DMITRI:** Deshalb bin ich ja hier. Ich werde ihn nicht begehen, das sollen Sie wissen.
 > 그래서 여기 온 겁니다. 저는 그 실수를 하지 않을 거고, 그걸 알려 드리고 싶어요.
 
-**HANNA:** Danke für die Offenheit. Aber ich bleibe eben vorsichtig, Herr Lenz.
+**HANNA:** Danke für die Offenheit. Aber ich bleibe vorsichtig, Herr Lenz.
 > 솔직하게 말해 줘서 고맙습니다. 하지만 계속 조심할게요, 렌츠 씨.
 
 **HANNA:** Ein Mann, der heute die Seiten wechselt, wechselt sie morgen vielleicht wieder.
@@ -619,10 +616,10 @@
 > 그런데 아직도 지휘권 인수식처럼 존댓말을 쓰고 있네요. 저는 자비네입니다.
 
 **HANNA:** Gern, ja. Ich bin Hanna.
-> 좋아요. 저는 한나예요.
+> 좋아. 나는 한나야.
 
-**HANNA:** Ehrlich gesagt habe ich mich schon bei der Übung gefragt, wann Sie das sagen.
-> 솔직히 아까 훈련 중에 언제쯤 그 말을 하실지 궁금했어요.
+**HANNA:** Ehrlich gesagt habe ich mich schon bei der Übung gefragt, wann du das sagst.
+> 솔직히 아까 훈련 중에 언제쯤 네가 그 말을 할지 궁금했어.
 
 **ROTH:** Ich wollte erst sehen, ob du bei Gegenwind einen kühlen Kopf behältst.
 > 역풍 속에서도 네가 침착한지 먼저 보고 싶었어.
@@ -646,7 +643,7 @@
 > 그러려면 훈련 일정이 필요해. 리가에서 «Ostwind»를 언급했지?
 
 **HANNA:** Wann beginnen die ersten Manöver eigentlich?
-> 첫 기동은 도대체 언제 시작해?
+> 그런데 첫 기동은 언제 시작해?
 
 **ROTH:** Die offizielle Planung nennt neun Tage ab heute.
 > 공식 계획으로는 오늘부터 9일 후야.
@@ -707,7 +704,7 @@
 **HANNA:** Erstaunlich, ehrlich, für jemanden, der sich vor einer Stunde noch um seine Sicherheit sorgte.
 > 솔직히 놀랍네요, 한 시간 전까지 자기 안전을 걱정하던 사람이요.
 
-**DMITRI:** Ich bin durch die Küche gegangen. Alte Gewohnheit aus dem Geschäft, eben.
+**DMITRI:** Ich bin durch die Küche gegangen. Alte Gewohnheit aus dem Geschäft.
 > 주방을 통해서 나왔어요. 일하며 생긴 오랜 습관이죠.
 
 **DMITRI:** Ich kenne zu viele Hotels, in denen die Küche für Fremde nur einen Ausgang hat.
@@ -725,11 +722,11 @@
 **HANNA:** Unsere Arbeitshypothese. Widerlegen Sie sie?
 > 저희 작업 가설인데요. 반박하시려는 건가요?
 
-**DMITRI:** Ich korrigiere sie nur. Die Rote Linie ist eben kein Dokument, Frau Becker.
+**DMITRI:** Ich korrigiere sie nur. Die Rote Linie ist kein Dokument, Frau Becker.
 > 바로잡을 뿐입니다. 붉은 선은 문서가 아니에요, 베커 씨.
 
-**HANNA:** Moment, ein Datum?
-> 잠깐, 날짜라고요?
+**HANNA:** Moment, sondern?
+> 잠깐, 그럼 뭐죠?
 
 **DMITRI:** Die Rote Linie ist ein Datum. Eines, das man nicht mehr verschieben kann.
 > 붉은 선은 날짜입니다. 더는 미룰 수 없는 날짜요.
@@ -780,9 +777,9 @@
 
 | # | Deutsch | 한국어 |
 |---|---|---|
-| 1 | jemanden beschatten | 누군가를 미행·감시하다 |
-| 2 | die Beschattung erkennen | 감시를 알아채다 |
-| 3 | sich in der Spiegelung vergewissern | 반사된 모습으로 확인하다 |
+| 1 | jemanden im Blick haben | 누군가를 시야에 두다 |
+| 2 | die Beobachtung koordinieren | 감시를 조율하다 |
+| 3 | in die Spiegelung blicken | 비친 모습을 보다 |
 | 4 | das Tempo ändern | 속도를 바꾸다 |
 | 5 | eine Anweisung haben | 지시를 받고 있다 |
 | 6 | zur Sache kommen | 본론으로 들어가다 |

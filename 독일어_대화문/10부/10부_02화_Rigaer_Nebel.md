@@ -6,7 +6,7 @@
 - 첩보 기술: OSINT 지오로케이션(사진 배경으로 장소 확정)
 - 일상 대화 장면: Szene 2 (중앙시장에서 호박빵·훈제 생선 구입), Szene 1 (호텔 프런트와의 대화)
 - 이전 화 요약: 콘라트 도주 3주 후 한나는 Innenrevision의 재심사를 받고 리가 안보 포럼의 연락장교로 좌천된다. 호텔 예약자가 이미 바뀌어 있었고, 후원사 명단에서 «Nordlicht Kommunikation»을 발견했다.
-- 다음 화 후크: 포럼 마지막 날, 외무부 앞에 «라트비아어 사용 소수 주민 이주 명령서»가 뿌려진다.
+- 다음 화 후크: 포럼 마지막 날, 외무부 앞에 «러시아어 사용 소수 주민 이주 명령서»가 뿌려진다.
 
 ## 등장인물
 - **HANNA** — Hanna Becker, BND 요원. 연락장교로 리가에 파견되어 고립된 상태에서 단서를 찾는다.
@@ -100,9 +100,6 @@
 **HANNA:** Mache ich, klar. Eine letzte Frage: Seit wann sind die Protokolle der Nacht gesichert?
 > 그렇게 할게요. 마지막 질문입니다. 지난밤 로그는 언제부터 보존됐나요?
 
-**DIREKTORIN:** Klar, fragen Sie ruhig.
-> 그럼요, 편하게 물으세요.
-
 **DIREKTORIN:** Na ja, erst seit heute früh, leider. Die Nachtschicht hat die Änderung beim Abgleich mit dem Ausdruck bemerkt.
 > 안타깝지만 오늘 아침부터예요. 야간 근무자가 출력물과 대조하다 변경을 알아챘어요.
 
@@ -136,7 +133,7 @@
 > 가족 중엔 우리 어머니뿐이에요.
 
 **HANNA:** Ach so, Familiensache. Das gefällt mir. Zu Hause kaufe ich mein Brot hastig am Bahnhof.
-> 아, 집안 대대로 하는 일이군요. 좋네요. 저는 집에서 빵을 서둘러 역에서 사거든요.
+> 아, 집안 대대로 하는 일이군요. 좋네요. 저는 집에선 빵을 허겁지겁 역에서 사거든요.
 
 **VERKÄUFERIN:** Das hier ist übrigens unser Kürbisbrot, mit gerösteten Kernen. Es passt gut zu Käse oder Fisch.
 > 참, 이건 호박빵이에요, 볶은 씨앗이 들어갔고요. 치즈나 생선이랑 잘 어울려요.
@@ -162,17 +159,8 @@
 **VERKÄUFERIN:** Drei Euro vierzig. Bar oder mit Karte, wie Sie möchten.
 > 3유로 40센트예요. 현금이든 카드든 편하신 대로요.
 
-**HANNA:** Mit Karte, bitte. Moment, dann hätte ich noch gern zweihundert Gramm Fisch, ohne Gräten, wenn möglich.
-> 카드로요. 잠깐만요, 그럼 생선도 200그램 주세요, 가능하면 가시 없이요.
-
-**HANNA:** Ist das da der Aal?
-> 저기 있는 게 장어인가요?
-
-**VERKÄUFERIN:** Nein, das ist Flunder. Sie ist milder und hat kaum Gräten.
-> 아니요, 가자미예요. 순하고 가시가 거의 없어요.
-
-**HANNA:** Dann nehme ich die Flunder, danke für den Tipp. Merkt man hier eigentlich das Sicherheitsforum? Überall hängen Plakate.
-> 그럼 가자미로 할게요, 팁 고마워요. 그런데 여기서도 안보 포럼이 느껴지나요? 곳곳에 포스터가 있던데요.
+**HANNA:** Mit Karte, bitte. Merkt man hier eigentlich das Sicherheitsforum? Überall hängen Plakate.
+> 카드로요. 그런데 여기서도 안보 포럼이 느껴지나요? 곳곳에 포스터가 있던데요.
 
 **VERKÄUFERIN:** Man merkt es halt an den Anzügen und an den Taxis. Aber viele sorgen sich eher wegen der Nachrichten.
 > 양복 입은 사람이랑 택시로 느껴요. 그런데 사람들은 오히려 뉴스를 걱정해요.
@@ -343,8 +331,8 @@
 **ROTH:** Ja, ich kenne die Übungsplanung. Die Gäste dürfen Fragen stellen.
 > 네, 훈련 계획을 아니까요. 청중도 질문할 수 있어요.
 
-**KALNIŅA:** Ich moderiere die zweite Hälfte. Frau Becker, setzen Sie sich bitte in die dritte Reihe.
-> 저는 후반부 사회를 봅니다. 베커 씨, 세 번째 줄에 앉으세요.
+**KALNIŅA:** Ich sitze in der zweiten Hälfte mit auf dem Podium. Frau Becker, setzen Sie sich bitte in die dritte Reihe.
+> 저는 후반부에 패널로 앉습니다. 베커 씨, 세 번째 줄에 앉으세요.
 
 **HANNA:** Danke für den Hinweis, das klingt nach praktischer Erfahrung.
 > 조언 고맙습니다, 실무 경험에서 나온 말씀 같네요.
@@ -446,8 +434,8 @@
 **HANNA:** Ach, danke. Meinen Sie?
 > 아, 고마워요. 그렇게 보세요?
 
-**ROTH:** Herr Ruge hat nichts gesagt, aber die Antwort sehr schnell gefunden. Das tut einer, der die Frage erwartet hat.
-> 루게 씨는 아무 말도 안 했지만 대답은 아주 빨리 찾았죠. 질문을 예상한 사람이 그렇게 합니다.
+**ROTH:** Herr Ruge hat nichts bestätigt, aber die Antwort sehr schnell gefunden. Das tut einer, der die Frage erwartet hat.
+> 루게 씨는 아무것도 확인해 주지 않았지만 대답은 아주 빨리 찾았죠. 질문을 예상한 사람이 그렇게 합니다.
 
 **HANNA:** Das ist mir auch aufgefallen. Aber aus einer einzelnen Beobachtung ziehe ich keine Schlüsse. Kennen Sie ihn?
 > 저도 눈에 띄었어요. 다만 하나의 관찰로 결론은 내리지 않아요. 그분을 아세요?
@@ -614,7 +602,7 @@
 > 나중에 위원회에서 어떻게 알아냈는지 설명해야 하면 추적 가능한 기록이 필요해요.
 
 **HANNA:** Einverstanden. Ich schreibe den Vermerk heute Abend, mit Uhrzeit, Bildausschnitt und allen Schritten.
-> 동의해요. 오늘 저녁 시각, 이미지 부분, 모든 단계를 담아 메모를 쓰겠습니다.
+> 동의해요. 오늘 저녁에 시각, 이미지 부분, 모든 단계를 담아 메모를 쓰겠습니다.
 
 **KALNIŅA:** Die Stadtreinigung hat zurückgerufen. Gegen sieben Uhr früh hat ein Mitarbeiter einen Zettel vom Mast entfernt.
 > 청소국에서 회신이 왔어요. 아침 7시경 직원이 기둥에서 쪽지를 떼어 냈대요.
@@ -676,7 +664,7 @@
 > 모든 복도에서 들리는걸요, 베커 씨. 그 단어가 다우가바 강 위의 안개처럼 떠 있어요.
 
 **RUGE:** Aber ich muss mich leider verabschieden. Ich habe noch ein Gespräch mit einem Journalisten.
-> 하지만 아쉽게도 인사드려야겠네요. 기자와 약속이 있어서요.
+> 하지만 죄송하게도 이만 실례해야겠네요. 기자와 약속이 있어서요.
 
 **HANNA:** Natürlich, genießen Sie den Abend. Ich schaue mir noch die Aussicht an.
 > 물론이죠, 즐거운 저녁 보내세요. 저는 경치를 좀 더 보겠습니다.
@@ -690,8 +678,8 @@
 **ROTH:** Er sah nicht auf Ihr Gesicht, sondern auf Ihre Hände. Ich habe ihn beobachtet.
 > 얼굴이 아니라 손을 보더군요. 제가 지켜봤어요.
 
-**ROTH:** Dann haben wir etwas gemeinsam: Wir wissen beide, dass Freundlichkeit manchmal eine Taktik ist.
-> 그럼 공통점이 있네요. 둘 다 친절이 때로는 전술이라는 걸 아니까요.
+**ROTH:** Wir haben etwas gemeinsam: Wir wissen beide, dass Freundlichkeit manchmal eine Taktik ist.
+> 우리한텐 공통점이 있네요. 둘 다 친절이 때로는 전술이라는 걸 아니까요.
 
 **ROTH:** Und ich sage Ihnen ehrlich: Ich bin froh, nicht allein hier zu stehen.
 > 솔직히 말하면, 저 혼자 여기 서 있지 않아서 다행이에요.
@@ -802,7 +790,7 @@
 **HANNA:** Ich nehme zwei Exemplare mit und prüfe Papier, Druck und Unterschrift.
 > 두 부를 가져가서 용지, 인쇄, 서명을 살펴볼게요.
 
-**KALNIŅA:** Klar, genau das brauchen wir.
+**KALNIŅA:** Ja, genau das brauchen wir.
 > 그래요, 바로 그게 필요해요.
 
 **HANNA:** Außerdem fotografiere ich die Fundstelle, damit wir später belegen können, wie die Blätter verteilt wurden.

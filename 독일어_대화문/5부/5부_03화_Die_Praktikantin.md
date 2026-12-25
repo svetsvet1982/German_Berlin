@@ -5,7 +5,7 @@
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 커버 스토리 — 위장 신분의 구성(핵심 진실 유지)과 유지, 이력서의 빈 구간 점검, 뒷받침 자료(Backstopping)
 - 일상 대화 장면: Szene 4 (중앙역 승차권 구입), Szene 5 (판코브 어머니 집의 저녁 식사), Szene 9 (드레스덴 펜션 체크인)
-- 이전 화 요약: 쪼개진 기부금과 가짜 계정 군집이 확인되었다. 가짜 계정 운영 인력 일부가 알테 카메라덴 출신 보안업체와 연결되고, 운영자 한 명이 드레스덴에서 접속하고 있다.
+- 이전 화 요약: 쪼개진 기부금과 가짜 계정 군집이 확인되었다. 가짜 계정 운영 인력 일부가 카메라덴 출신 보안업체와 연결되고, 운영자 한 명이 드레스덴에서 접속하고 있다.
 - 다음 화 후크: 드레스덴 사무소 면접관이 한나의 이력서를 보며 "당신, 어디서 본 적 있는데요"라고 말한다.
 
 ## 등장인물
@@ -38,7 +38,7 @@
 > 그럼 나한테는 어떤 의미야?
 
 **JUDITH:** Für die Dauer des Einsatzes bist du also formal Pauls Haus zugeordnet.
-> 작전 기간에는 형식상 네가 파울의 기관에 배속돼.
+> 작전 기간에는 형식상 네가 폴의 기관에 배속돼.
 
 **HANNA:** Gibt es dafür denn etwas Schriftliches?
 > 그에 대한 서류가 있어?
@@ -184,7 +184,7 @@
 > 그렇긴 한데 너무 쉽게 들려. 그리고 누가 카페나 친척에 대해 물으면, 생각하지 않고 말할 세부 사항이 있어야 해.
 
 **HANNA:** Paul übt das ja mit mir. Außerdem zeichne ich eine Skizze vom Café, damit ich die Einrichtung vor Augen habe.
-> 파울이 나랑 연습해 줄 거야. 게다가 가게 내부를 눈앞에 그릴 수 있게 카페 스케치를 그려 볼 거야.
+> 폴이 나랑 연습해 줄 거야. 게다가 가게 내부를 눈앞에 그릴 수 있게 카페 스케치를 그려 볼 거야.
 
 **JUDITH:** Gut. Zweites Problem: die Referenz.
 > 좋아. 두 번째 문제는 추천인이야.
@@ -566,7 +566,7 @@
 ## Szene 7 — Judiths Büro · früh am Morgen, letzte Absprache
 
 **JUDITH:** Guten Morgen. Wir gehen noch einmal die Grenzen durch, bevor du losfährst. Paul sitzt gleich neben dir. Wir sollen alle dieselbe Fassung haben.
-> 좋은 아침. 출발하기 전에 한계선을 한 번 더 짚어 보자. 파울이 바로 옆에 앉아 있어. 우리 모두 같은 내용을 알고 있어야 해.
+> 좋은 아침. 출발하기 전에 한계선을 한 번 더 짚어 보자. 폴이 바로 옆에 앉아 있어. 우리 모두 같은 내용을 알고 있어야 해.
 
 **PAUL:** Ich fasse mal zusammen: Du sammelst Beobachtungen, keine Dokumente aus fremden Schränken. Fotografiere nur, was offen daliegt.
 > 정리할게. 넌 관찰을 모으는 거지, 남의 서랍에서 서류를 꺼내는 게 아니야. 공개적으로 놓인 것만 찍어.

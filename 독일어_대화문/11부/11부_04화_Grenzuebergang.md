@@ -5,7 +5,7 @@
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 실질 소유자(UBO, wirtschaftlich Berechtigte) 추적 — 신탁회사·주소지·등기부를 겹쳐 보며 "진짜 주인"을 찾는 법
 - 일상 대화 장면: Szene 1 (역 매표소), Szene 2 (트램 티켓 자동판매기), Szene 3 (호텔 체크인)
-- 이전 화 요약: 3화에서 Seidel은 Jürgen 감시와 Renate 등록 경위를 인정하면서도 "상관의 명령"이라 변명했고, 알테 카메라덴 자금 일부가 "추크의 신탁"으로 갔다고 흘렸다. 한나와 Judith는 사법공조 요청서를 들고 스위스로 향한다.
+- 이전 화 요약: 3화에서 Seidel은 Jürgen 감시와 Renate 등록 경위를 인정하면서도 "상관의 명령"이라 변명했고, 카메라덴 자금 일부가 "추크의 신탁"으로 갔다고 흘렸다. 한나와 유디트는 사법공조 요청서를 들고 스위스로 향한다.
 - 다음 화 후크: 동결 신청 전날 밤, 문제의 신탁회사에서 서류가 폐기되고 있다는 제보가 들어온다.
 
 ## 등장인물
@@ -30,8 +30,8 @@
 **VERKÄUFERIN:** Alles inklusive, ja. Ab drei Fahrten lohnt es sich.
 > 전부 포함이에요. 세 번 이상 타면 이득이죠.
 
-**HANNA:** Wir sind nur zwei Tage hier, also zwei Karten.
-> 이틀만 있으니 두 장 주세요.
+**HANNA:** Wir sind zu zweit, also zwei Karten.
+> 둘이니까 두 장이면 돼요.
 
 **HANNA:** Kann ich mit Karte zahlen?
 > 카드로 계산할 수 있나요?
@@ -70,10 +70,10 @@
 > 짐이 있으니 트램이 낫겠어요.
 
 **VERKÄUFERIN:** Genau, bequemer so. Schönen Tag!
-> 맞아요, 그게 편해요. 좋은 하루요!
+> 맞아요, 그게 편해요. 좋은 하루 보내세요!
 
 **JUDITH:** Danke, Ihnen auch.
-> 감사합니다, 그쪽도요.
+> 감사합니다, 좋은 하루 보내세요.
 
 ## Szene 2 — Tramhaltestelle Bahnhofplatz · 역 광장 트램 정류장
 
@@ -108,10 +108,10 @@
 > 11번이 와요! 문은 내가 잡아 줄게요.
 
 **JUDITH:** Danke. Der Ordner bleibt ja im Handgepäck.
-> 고마워요. 서류철은 기내용에 있어요.
+> 고마워요. 서류철은 들고 다니는 가방에 있어요.
 
-**JUDITH:** Originale gebe ich ja nicht aus der Hand.
-> 원본은 손에서 놓지 않을 거예요.
+**JUDITH:** Die Originale gebe ich nur gegen Quittung aus der Hand.
+> 원본은 영수증 받고서만 넘길 거예요.
 
 **HANNA:** Schau mal, dort die Altstadt!
 > 봐요, 저기 구시가지예요!
@@ -175,7 +175,7 @@
 **JUDITH:** Haben Sie denn einen ruhigen Raum für heute Abend?
 > 오늘 저녁 쓸 조용한 공간이 있나요?
 
-**JUDITH:** Für Unterlagen, halt nicht in der Lobby.
+**JUDITH:** Für Unterlagen, nicht in der Lobby.
 > 서류 때문에요, 로비는 곤란해서요.
 
 **EMPFANG:** Die kleine Bibliothek neben dem Speisesaal ist ab achtzehn Uhr meist leer.
@@ -187,8 +187,8 @@
 **HANNA:** Oh, sehr freundlich. Und die Koffer?
 > 정말 친절하시네요. 그럼 짐은요?
 
-**EMPFANG:** Nicht nötig, die Zimmer sind schon fertig.
-> 그럴 필요 없어요, 방이 준비됐어요.
+**EMPFANG:** Die nehmen Sie gleich mit, die Zimmer sind schon fertig.
+> 바로 가져가세요, 방이 벌써 준비됐어요.
 
 **EMPFANG:** Der Aufzug ist dort hinten rechts. Angenehmen Aufenthalt in Zürich!
 > 엘리베이터는 저쪽 오른편이에요. 취리히에서 즐겁게 지내세요!
@@ -258,8 +258,8 @@
 **KELLER:** Das ist schon ein starker Eingriff ins Bankkundengeheimnis.
 > 은행 고객 비밀에 대한 큰 개입이에요.
 
-**JUDITH:** Wissen wir ja. Es tritt zurück.
-> 알고 있어요. 그건 후퇴합니다.
+**JUDITH:** Wissen wir ja. Aber hier tritt es zurück.
+> 알고 있어요. 하지만 이 사건에선 그 비밀 보호가 물러나죠.
 
 **KELLER:** Grundsätzlich richtig. Aber die Betroffenen können Beschwerde einlegen, bis zum Bundesstrafgericht.
 > 원칙적으로 맞아요. 하지만 당사자는 연방형사법원까지 이의를 제기할 수 있습니다.
@@ -323,7 +323,7 @@
 **HANNA:** Dann ist er nur ein Strohmann. Welches Formular gibt es?
 > 그럼 바지사장이네요. 어떤 서식이 있죠?
 
-**KELLER:** Ja, Formular A: Name, Geburtsdatum, Wohnsitz.
+**KELLER:** Formular A: Name, Geburtsdatum, Wohnsitz.
 > 서식 A예요. 이름, 생년월일, 거주지.
 
 **KELLER:** Falsche Angaben sind Urkundenfälschung. Der Unterzeichner haftet.
@@ -367,8 +367,8 @@
 **HANNA:** Gemüsesuppe und Brot, bitte. Der Magen ist noch unterwegs.
 > 채소 수프와 빵이요. 속이 아직 적응 중이에요.
 
-**HANNA:** Und wir duzen uns doch, Judith.
-> 그리고 우리 말 놓잖아요, 유디트.
+**HANNA:** Im Besprechungsraum klang alles so förmlich, Judith.
+> 회의실에선 다들 너무 격식을 차리던데요, 유디트.
 
 **JUDITH:** Stimmt, im Besprechungsraum habe ich nur die Form gewahrt.
 > 맞아요, 회의실에선 격식을 지켰을 뿐이에요.
@@ -394,8 +394,8 @@
 **JUDITH:** Gut. Wie geht's deiner Mutter?
 > 좋아요. 어머님은 어떠세요?
 
-**HANNA:** Sonntag, ja. Sie kocht, als wäre nichts.
-> 일요일에요. 아무 일 없다는 듯 요리하세요.
+**HANNA:** Gut, ich war am Sonntag da. Sie kocht, als wäre nichts.
+> 괜찮아요, 일요일에 갔었어요. 아무 일 없다는 듯 요리하세요.
 
 **HANNA:** Akten und Seidel? Na, noch nicht.
 > 서류와 자이델 얘기는 아직요.
@@ -435,7 +435,7 @@
 **JUDITH:** Selbstverständlich. Wir wollen Sie nicht überrumpeln.
 > 당연합니다. 몰아붙일 생각은 없어요.
 
-**JUDITH:** Nur ein Vorgespräch, ja. Herausgabe erst nach der Verfügung.
+**JUDITH:** Nur ein Vorgespräch. Herausgabe erst nach der Verfügung.
 > 사전 면담뿐이고 제출은 처분 이후예요.
 
 **ZUMSTEG:** Dafür bin ich dankbar. Wir haben Pflichten aus dem Geldwäschereigesetz.
@@ -489,8 +489,8 @@
 **JUDITH:** Weber? Ohne Vornamen und Geburtsdatum? Das hätte die Bank nicht akzeptieren dürfen.
 > 베버요? 이름도 생년월일도 없이요? 받으면 안 됐죠.
 
-**ZUMSTEG:** Siebzehn Jahre alt, damals milder.
-> 17년 전이라 당시엔 느슨했어요.
+**ZUMSTEG:** Das Formular ist siebzehn Jahre alt, damals war man milder.
+> 서식이 17년 전 거라 당시엔 느슨했어요.
 
 **ZUMSTEG:** Der Pass gilt uns als gefälscht.
 > 여권은 위조로 봅니다.
@@ -510,7 +510,7 @@
 **JUDITH:** Gibt es denn ein Dokument für alle Ebenen?
 > 모든 단계를 담은 문서가 있나요?
 
-**HANNA:** Ein Organigramm eben: Kästchen und Pfeile.
+**HANNA:** Ein Organigramm, oder? Kästchen und Pfeile.
 > 조직도요. 상자와 화살표.
 
 **ZUMSTEG:** Intern ja. Hier kehren die Pfeile zweimal zurück.
@@ -554,8 +554,8 @@
 **KELLER:** Gut, dann nehme ich das Video auf.
 > 그럼 영상을 넣겠습니다.
 
-**ZUMSTEG:** Eine unangenehme Bitte: Nach der Sperrung erfahren es die Treuhänder sofort.
-> 불편한 부탁이에요. 동결 후 신탁 관리인이 바로 알게 돼요.
+**ZUMSTEG:** Eine unangenehme Tatsache: Nach der Sperrung erfahren es die Treuhänder sofort.
+> 불편한 사실이 있어요. 동결 후 신탁 관리인이 바로 알게 돼요.
 
 **ZUMSTEG:** Vorab informieren wir niemanden, aber die Bank hat Meldepflichten.
 > 사전엔 알리지 않지만 은행엔 보고 의무가 있어요.
@@ -602,7 +602,7 @@
 > 사진도 찾았어요. 9년 전 국경 검문 때 거예요.
 
 **HANNA:** Ein früherer Sicherheitsmann der Alten Kameraden, später mit Firma in Zug.
-> 알테 카메라덴의 전 보안 담당, 나중에 추크에서 회사를 세웠어요.
+> 카메라덴의 전 보안 담당, 나중에 추크에서 회사를 세웠어요.
 
 **JUDITH:** Und die Quelle steht dabei? »Aus Erkenntnissen« reicht nicht.
 > 출처도 적었어요? '정보에 따르면'은 안 돼요.
@@ -676,7 +676,7 @@
 > 허용되는 한 비밀을 약속했어요.
 
 **HANNA:** Ich rufe sofort Frau Keller an. Sie braucht einen Anlass für eine Eilmaßnahme.
-> 바로 전화할게요. 긴급 조치 계기가 필요해요.
+> 켈러 검사님께 바로 전화할게요. 긴급 조치를 할 계기가 필요하거든요.
 
 **HANNA:** Die Adresse bitte nur mündlich, ja?
 > 주소는 구두로만 전하세요.
@@ -688,7 +688,7 @@
 > 다만 은행은 귀띔한 게 아니에요.
 
 **HANNA:** Das dokumentieren wir sauber: Anruf, Uhrzeit, Inhalt im Aktenvermerk.
-> 깨끗이 기록해요. 전화 시각과 내용을 사건 메모에요.
+> 깨끗이 기록해 둬요. 전화 온 시각과 내용을 사건 메모에 적어요.
 
 **HANNA:** Gute Nacht, und danke fürs Nichtwarten.
 > 안녕히 주무세요, 바로 알려 주셔서 감사해요.
@@ -720,8 +720,8 @@
 **HANNA:** Gut, verstanden, danke für die Eile.
 > 알겠습니다, 신속해서 감사해요.
 
-**JUDITH:** Keller rief zurück: Die Polizei fährt mit Beschluss hin. Gefahr im Verzug.
-> 켈러 검사가 다시 전화. 경찰이 결정문 들고 가요. 급박한 위험이래요.
+**JUDITH:** Keller hat mir eben geschrieben: Die Polizei fährt mit Beschluss hin. Gefahr im Verzug.
+> 켈러 검사가 방금 문자를 보냈어요. 경찰이 결정문 들고 간대요. 급박한 위험이라고요.
 
 **JUDITH:** Wir bleiben also im Hotel, morgen dürfen wir hin.
 > 우리는 호텔에 있고 내일 입회해요.
@@ -746,13 +746,13 @@
 | 2 | die beidseitige Strafbarkeit | 쌍방가벌성 |
 | 3 | das Bankkundengeheimnis | 은행 고객 비밀 |
 | 4 | der wirtschaftlich Berechtigte | 실질 소유자 |
-| 5 | die Domizilgesellschaft | 소재지 회사(명목상 주소만 둔 회사) |
+| 5 | der Strohmann | 바지사장(명의만 빌려주는 사람) |
 | 6 | der Berufsverwaltungsrat | 직업 이사(전문 명의 이사) |
 | 7 | die Beweisausforschung | 증거 탐색(근거 없는 막연한 조사) |
 | 8 | Beschwerde einlegen | 이의를 제기하다 |
 | 9 | die Verdachtsmeldung | 의심 거래 신고 |
 | 10 | das Transaktionsmonitoring | 거래 모니터링 |
-| 11 | einen Aktenvermerk anfertigen | 사건 메모를 작성하다 |
+| 11 | den Aktenvermerk schreiben | 사건 메모를 쓰다 |
 | 12 | zu Protokoll geben | 조서에 진술하다 |
 | 13 | eine Eilmaßnahme | 긴급 조치 |
 | 14 | die Spur im Rauschen verschwinden lassen | 흔적을 잡음 속으로 사라지게 하다 |
@@ -788,7 +788,7 @@
 |---|---|---|---|
 | Haben Sie reserviert? | Ja, auf den Namen Maier und Becker. | Ja, zwei Einzelzimmer für zwei Nächte. | 예약하셨나요? / 네, 마이어와 베커 이름으로요. · 네, 1인실 두 개 이틀 밤이에요. |
 | Wie möchten Sie zahlen? | Mit Karte, bitte. | Kontaktlos, wenn das geht. | 어떻게 계산하시겠어요? / 카드로 할게요. · 되면 비접촉으로요. |
-| Wo fährt die Tram zur Bahnhofstraße ab? | Durch die Halle und links zum Bahnhofplatz. | Am Bahnhofplatz, die Elf oder die Dreizehn. | 트램은 어디서 타나요? / 홀을 지나 왼쪽 역 광장이에요. · 역 광장에서 11번이나 13번이요. |
+| Wo fährt denn die Tram ab? | Durch die Halle und links zum Bahnhofplatz. | Am Bahnhofplatz, die Elf oder die Dreizehn. | 트램은 어디서 타나요? / 홀을 지나 왼쪽 역 광장이에요. · 역 광장에서 11번이나 13번이요. |
 | Was ist das Formular A? | Das Formular für den wirtschaftlich Berechtigten. | Dort steht Name, Geburtsdatum und Wohnsitz. | 서식 A가 뭐죠? / 실질 소유자 확인 서식이에요. · 이름, 생년월일, 거주지가 적혀요. |
 | Wer erfährt den Zeitpunkt der Vollstreckung? | Nur vier Personen. | Ich, der Richter, der Polizeichef und Herr Zumsteg. | 집행 시점은 누가 아나요? / 넷뿐이에요. · 저, 판사, 경찰 팀장, 춤슈테크 씨입니다. |
 

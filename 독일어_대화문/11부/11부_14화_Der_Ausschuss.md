@@ -54,8 +54,8 @@
 **RENATE:** Ich habe dreißig Jahre lang unterrichtet, das hilft eben immer.
 > 삼십 년 가르쳤는데, 그게 항상 도움이 되더라.
 
-**HANNA:** Gut, mache ich. Schaust du zu?
-> 좋아요, 해 볼게요. 볼 거예요?
+**HANNA:** Gut, mache ich. Hörst du zu?
+> 좋아요, 해 볼게요. 들을 거예요?
 
 **RENATE:** Klar, ich habe extra Kekse hingestellt. In der Küche höre ich jedes Wort, das du sagst.
 > 물론이지, 일부러 과자도 준비했다. 부엌에서 네가 하는 말을 한마디도 놓치지 않고 들을 거야.
@@ -83,7 +83,7 @@
 **HANNA:** Wenn Sie umsteigen müssen, achten Sie halt auf die Anzeige über der Tür.
 > 환승하셔야 하면 문 위의 안내판을 보세요.
 
-**HANNA:** Die zeigt halt die nächste an.
+**HANNA:** Die zeigt die nächste an.
 > 다음 역이 표시되니까요.
 
 **FAHRGAST:** Ach so. Dann halte ich Sie nicht lange auf. Eine Frage noch: Brauche ich für diese Fahrt ein Zusatzticket?
@@ -113,14 +113,14 @@
 **HANNA:** Dagegen hilft es, die ersten drei Sätze auswendig zu können. Danach läuft der Rest ja oft von allein.
 > 그럴 땐 처음 세 문장을 외워 두면 도움이 돼요. 그 뒤에는 나머지가 알아서 흘러가는 경우가 많거든요.
 
-**FAHRGAST:** Das probiere ich aus. Ach, jetzt sagt die Ansage Mohrenstraße. Da muss ich ja gleich raus, oder?
-> 해 볼게요. 아, 지금 안내 방송이 모렌슈트라세라고 하네요. 곧 내려야 하는 거죠?
+**FAHRGAST:** Das probiere ich aus. Ach, jetzt sagt die Ansage Hausvogteiplatz. Da muss ich ja gleich raus, oder?
+> 해 볼게요. 아, 지금 안내 방송이 하우스포크타이플라츠라고 하네요. 곧 내려야 하는 거죠?
 
 **HANNA:** Nein, die nächste ist doch Stadtmitte.
 > 아니요, 다음은 슈타트미테예요.
 
-**HANNA:** Von dort sind es noch drei Haltestellen bis zum Potsdamer Platz.
-> 거기서 포츠다머 플라츠까지는 세 정거장 더 가셔야 해요.
+**HANNA:** Von dort sind es noch zwei Haltestellen bis zum Potsdamer Platz.
+> 거기서 포츠다머 플라츠까지는 두 정거장 더 가셔야 해요.
 
 ## Szene 3 — Bäckerei am Reichstagufer · Morgen, Yusuf
 
@@ -146,7 +146,7 @@
 > 그럼 숟가락도 하나 더 드릴게요. 차가 아직 뜨거우니 뚜껑은 그대로 덮어 둘게요.
 
 **YUSUF:** Ich zahle, Hanna. Ich hatte dir doch ein Käsebrötchen versprochen. Und für mich einen Kaffee und ein Croissant, bitte.
-> 내가 낼게, 한나. 치즈 롤빵 약속했었잖아. 나는 커피 한 잔이랑 크루아상 하나 주세요.
+> 제가 낼게요, 한나. 치즈 롤빵 약속했었잖아요. 저는 커피 한 잔이랑 크루아상 하나 주세요.
 
 **VERKÄUFERIN:** Das macht zusammen elf Euro zwanzig.
 > 합쳐서 11유로 20센트예요.
@@ -155,37 +155,37 @@
 > 밖에서 기다리세요, 커피를 바로 가져다 드릴게요.
 
 **YUSUF:** Danke, das ist nett. Komm, Hanna, stellen wir uns mal an den Stehtisch. Ich muss dir was zeigen.
-> 고마워요, 친절하시네요. 가자, 한나, 입식 탁자 쪽에 서자. 보여 줄 게 있어.
+> 고맙습니다, 친절하시네요. 한나, 입식 탁자 쪽에 서요. 보여 줄 게 있어요.
 
 **HANNA:** Hast du die Zahlungen eigentlich gefunden, von denen du am Telefon gesprochen hast?
 > 전화로 말했던 그 송금 내역을 찾았어?
 
 **YUSUF:** Ja. Ich habe über das Lobbyregister, das Handelsregister und die Parteispendenanzeigen eine Kette gebaut.
-> 응. 로비 등록부, 상업 등기부, 정당 후원금 신고로 연결 고리를 만들었어.
+> 네. 로비 등록부, 상업 등기부, 정당 후원금 신고로 연결 고리를 만들었어요.
 
 **YUSUF:** Alles aus offenen Quellen, klar, nichts, was wir nicht auch einem Gericht zeigen dürften.
-> 전부 공개 자료야, 법정에 보여 줘도 문제없는 것들이지.
+> 전부 공개 자료예요, 법정에 보여 줘도 문제없는 것들이죠.
 
 **HANNA:** Und wie belegst du denn, woher jede Zahl stammt? Brandts Anwälte prüfen ja jede Kleinigkeit.
 > 그럼 숫자 하나하나의 출처는 어떻게 증명해? 브란트의 변호사들은 사소한 것까지 따질 테니까.
 
 **YUSUF:** Jede Zahl führt zur Originalseite zurück, mit Quellenangabe. Die Bildschirmfotos habe ich schon gesichert, ich kann sie sofort zeigen.
-> 모든 숫자는 출처 표시와 함께 원본 페이지로 연결돼. 페이지는 화면 캡처로 확보해 뒀어. 바로 보여 줄 수 있어.
+> 모든 숫자는 출처 표시와 함께 원본 페이지로 연결돼. 페이지는 화면 캡처로 확보해 뒀어요. 바로 보여 줄 수 있어요.
 
 **HANNA:** Also, was steht in der Kette? Fang mit dem Ergebnis an.
 > 그래서 그 고리에는 뭐가 있어? 결과부터 말해 줘.
 
 **YUSUF:** Eine Beratungsfirma in Hamburg hat in drei Jahren viermal einen sechsstelligen Betrag an eine Agentur überwiesen.
-> 함부르크의 컨설팅 회사가 삼 년 동안 네 번, 여섯 자리 금액을 에이전시에 송금했어.
+> 함부르크의 컨설팅 회사가 삼 년 동안 네 번, 여섯 자리 금액을 에이전시에 송금했어요.
 
 **YUSUF:** Die plant halt Brandts Veranstaltungen.
-> 그 에이전시가 브란트 행사를 맡아.
+> 그 에이전시가 브란트 행사를 맡아요.
 
 **HANNA:** Und die Beratungsfirma?
 > 그럼 컨설팅 회사는?
 
 **YUSUF:** Dahinter steht ein Gesellschafter, der Dmitri Lenz einen Vermittlungsvertrag ausgestellt hat.
-> 그 뒤의 사원 한 명이 드미트리 렌츠에게 중개 계약을 내줬어.
+> 그 뒤의 사원 한 명이 드미트리 렌츠에게 중개 계약을 내줬어요.
 
 **HANNA:** Also Gasgeld, das über zwei Umwege in eine Abgeordnetenkanzlei floss.
 > 그러니까 가스 자금이 두 군데를 돌아 의원 사무실로 흘러간 거네.
@@ -194,10 +194,10 @@
 > 그건 더는 후원금이 아니라 발신자와 목적이 있는 자금 흐름이야.
 
 **YUSUF:** Genau. Alles liegt in einem Ordner, mit Quellenangabe, Abrufdatum und Prüfsumme.
-> 맞아. 전부 출처 표시, 조회 날짜, 해시값과 함께 폴더에 있어.
+> 맞아요. 전부 출처 표시, 조회 날짜, 해시값과 함께 폴더에 있어요.
 
 **YUSUF:** Ich habe ihn übrigens über das Einreichungsportal ans Ausschusssekretariat geschickt, ohne meinen Namen.
-> 보안 제출 포털로 위원회 사무국에 내 이름 없이 보냈어.
+> 보안 제출 포털로 위원회 사무국에 제 이름 없이 보냈어요.
 
 **HANNA:** Moment, ist das Portal sicher?
 > 잠깐, 그 포털은 안전해?
@@ -206,10 +206,10 @@
 > 메타데이터에서 누가 보냈는지 읽어 내는 일은 없었으면 해.
 
 **YUSUF:** Die Datei geht verschlüsselt raus, die Metadaten sind schon entfernt. Quittiert wird nur mit einer Kennnummer.
-> 파일은 암호화되어 나가고 메타데이터는 제거돼. 접수는 식별 번호로만 확인되고.
+> 파일은 암호화되어 나가고 메타데이터는 제거돼요. 접수는 식별 번호로만 확인되고요.
 
 **YUSUF:** Das Hinweisgeberschutzgesetz verpflichtet die Stelle sogar, die Identität vertraulich zu behandeln.
-> 내부 고발자 보호법은 그 기관이 신원을 기밀로 다루도록 의무화하기까지 해.
+> 내부 고발자 보호법은 그 기관이 신원을 기밀로 다루도록 의무화하기까지 해요.
 
 **HANNA:** Gut. Dann bedrängen wir niemanden, sondern stellen Material zur Verfügung. Das ist ein feiner, aber wichtiger Unterschied.
 > 좋아. 그럼 우리는 누구를 궁지에 모는 게 아니라 자료를 제공하는 거네. 미묘하지만 중요한 차이야.
@@ -253,7 +253,7 @@
 > 젊으시고 앞으로 긴 경력이 남아 있잖아요.
 
 **OSKAR:** Ich kenne Leute im Kanzleramt, die dafür sorgen könnten, dass Ihre Karriere in einer ruhigen Abteilung weitergeht.
-> 총리실에 경력이 조용한 부서에서 이어지도록 해 줄 사람들을 압니다.
+> 총리실에 아는 사람들이 있습니다. 베커 씨의 경력이 조용한 부서에서 이어지게 해 줄 수 있는 사람들이죠.
 
 **OSKAR:** Vorausgesetzt, Sie formulieren vorsichtig.
 > 조심스럽게 발언하신다면 말이죠.
@@ -268,7 +268,7 @@
 > 너무 극적으로 받아들이지 마세요. 저는 모두에게 최선이 되는 것만 생각합니다.
 
 **OSKAR:** Auch für Ihr Amt und für unsere Wirtschaft.
-> 한나 씨 기관과 우리 경제를 위해서도요.
+> 베커 씨의 기관과 우리 경제를 위해서도요.
 
 **HANNA:** Für die Wirtschaft hat Ihr Büro jedenfalls viel getan.
 > 경제를 위해서라면 브란트 씨 사무실이 확실히 많은 일을 했죠.
@@ -276,8 +276,8 @@
 **HANNA:** Eine Agentur, die Ihre Veranstaltungen organisiert, wurde in drei Jahren viermal von einer Hamburger Beratungsfirma bezahlt.
 > 행사를 대행하는 에이전시가 삼 년 동안 함부르크 컨설팅 회사에서 네 번 돈을 받았어요.
 
-**HANNA:** Das steht längst in den Ausschussakten.
-> 그건 이미 위원회 자료에 있어요.
+**HANNA:** Das liegt dem Ausschuss inzwischen vor.
+> 그건 이제 위원회에 접수되어 있어요.
 
 **OSKAR:** Das ist eine Unterstellung. Welche Unterlagen meinen Sie denn?
 > 그건 사실무근의 의혹입니다. 어떤 자료를 말씀하시는 겁니까?
@@ -423,7 +423,7 @@
 > 책임을 지더라도 제 결정을 고수합니다.
 
 **KRÜGER:** Danke für die Offenheit.
-> 솔직하게 말해 줘서 감사합니다.
+> 솔직하게 말씀해 주셔서 감사합니다.
 
 **KRÜGER:** Das Protokoll hält fest, dass die Zeugin diesen Vorgang von sich aus angesprochen hat.
 > 조서에는 증인이 이 사안을 스스로 언급했다고 기록됩니다.
@@ -491,7 +491,7 @@
 > 그렇다면 컨설팅 회사가 같은 날 일을 넘긴 이유를 위원회에 설명해 주십시오.
 
 **KRÜGER:** An einen Vermittler, der in der Anklage gegen die Kordon-Strukturen als Geldgeber genannt wird.
-> 코르도네 조직 기소장에서 자금 제공자로 언급된 중개인에게 말입니다.
+> 코르돈 조직 기소장에서 자금 제공자로 언급된 중개인에게 말입니다.
 
 **OSKAR:** Frau Vorsitzende, ich möchte mich mit meinem Anwalt beraten.
 > 위원장님, 변호인과 상의하고 싶습니다.
@@ -507,8 +507,8 @@
 **OSKAR:** Frau Becker, auf ein Wort noch.
 > 베커 씨, 한마디만 더 하죠.
 
-**OSKAR:** Es ist besser, wenn Sie das von mir hören: Ich beantrage noch heute meine Entlassung als Büroleiter.
-> 제게서 직접 듣는 게 나을 겁니다. 오늘 안으로 사무국장직에서 사임을 신청합니다.
+**OSKAR:** Es ist besser, wenn Sie das von mir hören: Ich reiche noch heute meinen Rücktritt als Büroleiter ein.
+> 제게서 직접 듣는 게 나을 겁니다. 오늘 안으로 사무실장직 사임서를 내겠습니다.
 
 **HANNA:** Das ist Ihre Entscheidung, Herr Brandt.
 > 그건 브란트 씨 본인의 결정입니다.
@@ -517,7 +517,7 @@
 > 저는 아무에게도 요구하지 않았고, 진술 범위를 벗어난 일은 하지 않았습니다.
 
 **OSKAR:** Ich weiß. Ich hatte gehofft, Sie würden Fehler machen. Aber Sie haben ja nur wiederholt, was in den Akten steht.
-> 압니다. 한나 씨가 실수하길 바랐어요. 그런데 서류에 이미 있는 것만 반복하셨죠.
+> 압니다. 베커 씨가 실수하길 바랐어요. 그런데 서류에 이미 있는 것만 반복하셨죠.
 
 **OSKAR:** Das ist das Unangenehme an Ihnen.
 > 그게 당신의 불편한 점입니다.
@@ -532,10 +532,10 @@
 > 안녕히 가세요, 베커 씨.
 
 **YUSUF:** Das ging ja schneller als gedacht.
-> 생각보다 빨랐네.
+> 생각보다 빨랐네요.
 
 **YUSUF:** Ich hatte schon zwei Ordner bereit.
-> 난 폴더 두 개를 이미 준비해 놨는데.
+> 저는 폴더 두 개를 이미 준비해 놨는데요.
 
 **HANNA:** Behalt sie trotzdem, ein Rücktritt ist ja noch keine Aufklärung. Der Ausschuss soll die ganze Kette sehen.
 > 그래도 갖고 있어, 사임이 곧 규명은 아니니까. 위원회가 사슬 전체를 봐야 해.
@@ -543,7 +543,7 @@
 ## Szene 8 — Büro der Vorsitzenden · Mittag, Krüger
 
 **KRÜGER:** Frau Becker, danke für den Moment.
-> 베커 씨, 잠시 시간 내 줘서 고맙습니다.
+> 베커 씨, 잠시 시간 내 주셔서 감사합니다.
 
 **KRÜGER:** Das hier ist kein Teil der Beweisaufnahme, sondern ein Gespräch über Verfahren.
 > 이건 증거 조사의 일부가 아니라 절차에 관한 대화입니다.
@@ -597,7 +597,7 @@
 > 제가 생각하던 바로 그 항목들이네요.
 
 **KRÜGER:** Schicken Sie mir den Entwurf bis Ende der Woche. Denken Sie daran, dass auch Ihre eigene Lage davon berührt sein kann.
-> 주말까지 초안을 보내 주세요. 한나 씨 본인의 상황도 영향을 받을 수 있다는 점을 기억하세요.
+> 주말까지 초안을 보내 주세요. 베커 씨 본인의 상황도 영향을 받을 수 있다는 점을 기억하세요.
 
 **HANNA:** Das ist mir bewusst.
 > 알고 있습니다.
@@ -650,7 +650,7 @@
 > 포장만 다를 뿐이네요.
 
 **WENDT:** Das ist Ihre Interpretation, und ich teile sie nicht. Es sind nachvollziehbare Rahmenbedingungen, wie in jeder Behörde üblich.
-> 그건 한나 씨의 해석이고 저는 동의하지 않습니다. 어느 관청에서나 통용되는, 이해할 수 있는 조건입니다.
+> 그건 베커 씨의 해석이고 저는 동의하지 않습니다. 어느 관청에서나 통용되는, 이해할 수 있는 조건입니다.
 
 **HANNA:** Dann stelle ich mal eine Frage, die ich schriftlich beantwortet haben möchte.
 > 그럼 서면으로 답변받고 싶은 질문을 하겠습니다.
@@ -735,8 +735,8 @@
 **HANNA:** Ich sitze im Zuschauerraum, auch wenn ich nicht neben dir stehen darf.
 > 옆에 서 있을 수는 없어도 방청석에 앉아 있겠어요.
 
-**RENATE:** Das reicht mir, klar. Und was ist mit dem Angebot deines Dienstes?
-> 그거면 충분해. 그런데 네 조직의 제안은 어떻게 됐니?
+**RENATE:** Das reicht mir, klar. Und was sagt dein Dienst zu alledem?
+> 그거면 충분해. 그런데 네 조직은 뭐라고 하니?
 
 **RENATE:** Du hast heute so ein Gesicht gemacht, als hättest du eine Rechnung bekommen.
 > 오늘 네 얼굴이 청구서라도 받은 사람 같았단다.
@@ -823,7 +823,7 @@
 7. Dann lass dir Zeit.
    > 그럼 시간을 가지렴.
 8. Das Hinweisgeberschutzgesetz verpflichtet die Stelle sogar, die Identität vertraulich zu behandeln.
-   > 내부 고발자 보호법은 그 기관이 신원을 기밀로 다루도록 의무화하기까지 해.
+   > 내부 고발자 보호법은 그 기관이 신원을 기밀로 다루도록 의무화하기까지 해요.
 9. Rühr bitte nichts mehr an, bis ich da bin.
    > 내가 도착할 때까지 아무것도 만지지 말아 줘.
 10. Ich möchte beide Angebote schriftlich mit allen Bedingungen, bevor ich mich entscheide.

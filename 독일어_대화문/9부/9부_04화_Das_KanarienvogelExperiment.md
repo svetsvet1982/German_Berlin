@@ -32,14 +32,8 @@
 **KONRAD:** Das verstehe ich gut. Rauch ermittelt eben nur formal.
 > 이해해. Rauch는 그저 형식적으로 조사하니까.
 
-**HANNA:** Die Zugriffsprotokolle zeigen ja nur, wer hätte zugreifen können.
-> 접근 로그는 누가 접근할 수 있었는지만 보여 줘요.
-
-**HANNA:** Wer es war, steht da nicht.
-> 누가 했는지는 거기 없어요.
-
-**HANNA:** Ich brauche etwas, das ihn verrät.
-> 범인을 드러낼 무언가가 필요해요.
+**HANNA:** Die Zugriffsprotokolle zeigen ja nur, wer hätte zugreifen können. Wer es war, steht da nicht. Ich brauche etwas, das ihn verrät.
+> 접근 로그는 누가 접근할 수 있었는지만 보여 줘요. 누가 했는지는 거기 없어요. 범인을 드러낼 무언가가 필요해요.
 
 **KONRAD:** Dann denk doch mal an die Kanarienfalle. Du kennst sie aus der Ausbildung.
 > 그럼 카나리 트랩을 생각해 봐. 교육 때 배웠잖아.
@@ -71,7 +65,7 @@
 **KONRAD:** Nicht zu kurz, nicht zu lang. Eben wie ein gewöhnliches Lagebild.
 > 너무 짧지도 길지도 않게. 그냥 평범한 정세 보고서처럼.
 
-**HANNA:** Ein Lagebild zur Ostsee-Infrastruktur, brisant, aber harmlos. Für Wachturm eben hochinteressant.
+**HANNA:** Ein Lagebild zur Ostsee-Infrastruktur, brisant, aber harmlos. Für Wachturm hochinteressant.
 > 발트해 인프라 정세 보고요. 민감해 보이지만 해는 없고, Wachturm에는 아주 흥미로울 거예요.
 
 **KONRAD:** Gute Wahl. Eine Bedingung noch. Nur eine Person kennt die Zuordnung.
@@ -80,11 +74,8 @@
 **HANNA:** Und diese Person bist also du.
 > 그럼 그 사람이 바로 Konrad네요.
 
-**KONRAD:** Ja. Sonst verrätst du dich halt unbewusst, durch Blick oder Tonfall.
-> 그래. 안 그러면 눈빛이나 말투로 무의식중에 티 날 수 있어.
-
-**KONRAD:** Ich verwahre sie getrennt, im Tresor.
-> 대응표는 따로 금고에 보관할게.
+**KONRAD:** Ja. Sonst verrätst du dich unbewusst, durch Blick oder Tonfall. Ich verwahre sie getrennt, im Tresor.
+> 그래. 안 그러면 눈빛이나 말투로 무의식중에 티 날 수 있어. 대응표는 따로 금고에 보관할게.
 
 **HANNA:** Ein Tresor und ein Schlüsselträger, kürzer kann ein Dienstweg kaum sein.
 > 금고 하나에 열쇠 든 사람 하나라니, 공식 경로가 이보다 짧을 수는 없겠네요.
@@ -94,35 +85,29 @@
 
 ## Szene 2 — Analyseraum · 같은 날 오후, 한나와 Yusuf가 변형 보고서를 만드는 분석실
 
-**HANNA:** Yusuf, ich habe eine Aufgabe.
-> Yusuf, 부탁이 있어.
-
-**HANNA:** Sie ist so geheim, dass ich sie laut im Büro erzähle.
-> 너무 비밀이라서 사무실에서 큰 소리로 말하는 거야.
+**HANNA:** Yusuf, ich habe eine Aufgabe. Sie ist so geheim, dass ich sie laut im Büro erzähle.
+> Yusuf, 부탁이 있어. 너무 비밀이라서 사무실에서 큰 소리로 말하는 거야.
 
 **YUSUF:** Na, das nenne ich Diskretion.
-> 그게 바로 신중함이지.
+> 그게 바로 신중함이죠.
 
 **HANNA:** Wir bauen vier Versionen desselben Berichts.
 > 같은 보고서의 네 가지 버전을 만들 거야.
 
 **YUSUF:** Vier? Wollen wir die Firma verwirren?
-> 네 개? 회사를 헷갈리게 하려고?
+> 네 개요? 회사를 헷갈리게 하려고요?
 
-**HANNA:** Kanarienfalle. Vier Verdächtige, vier Fassungen.
-> 카나리 트랩. 용의자 넷, 판본 넷.
+**HANNA:** Kanarienfalle. Vier Verdächtige, vier Fassungen. Taucht eine bei Wachturm in Wien auf, wissen wir, wer sie weitergegeben hat. Die Unterschiede sind klein.
+> 카나리 트랩. 용의자 넷, 판본 넷. 그중 하나가 빈의 Wachturm에서 나타나면 누가 넘겼는지 알게 돼. 차이는 작아.
 
-**HANNA:** Taucht eine bei Wachturm in Wien auf, wissen wir, wer sie weitergegeben hat. Die Unterschiede sind klein.
-> 그중 하나가 빈의 Wachturm에서 나타나면 누가 넘겼는지 알게 돼. 차이는 작아.
+**YUSUF:** Nur ein anderes Komma? Das merkt doch jeder. Besser so wie bei zwei Übersetzern: Beide Fassungen sind richtig, aber man erkennt, von wem welche stammt.
+> 쉼표만 다르게요? 그건 누구나 알아채잖아요. 두 번역가처럼 하는 게 낫죠. 두 판본 다 옳지만 누구 것인지는 알아볼 수 있어요.
 
-**YUSUF:** Nur ein anderes Komma? Das merkt doch jeder. Besser wie bei zwei Übersetzern: Beide Fassungen sind richtig, aber man erkennt, von wem welche stammt.
-> 쉼표만 다르게? 그건 누구나 알아채잖아. 두 번역가처럼 하는 게 낫지. 두 판본 다 옳지만 누구 것인지는 알아볼 수 있어.
-
-**HANNA:** Genau so stelle ich es mir vor. Ich schlage drei Merkmale vor. Das Ereignis, die Zahl der Tankschiffe, den Namen des Terminals.
+**HANNA:** Genau so stelle ich es mir vor. Ich schlage drei Merkmale vor: die Bezeichnung des Ereignisses, die Zahl der Tankschiffe, den Namen des Terminals.
 > 딱 그렇게 생각했어. 세 가지를 제안해. 사건을 부르는 말, 유조선 수, 터미널 이름.
 
 **YUSUF:** Dann machen wir mal eine kleine Tabelle. Variante eins: Lieferunterbrechung, vierzehn Tanker, Verladeterminal Mukran.
-> 그럼 작은 표를 만들자. 1번은 공급 중단, 유조선 열네 척, 무크란 선적 터미널.
+> 그럼 작은 표를 만들죠. 1번은 공급 중단, 유조선 열네 척, 무크란 선적 터미널.
 
 **YUSUF:** Zwei: Lieferstopp, sechzehn Tanker, Umschlagterminal Mukran.
 > 2번은 공급 정지, 열여섯 척, 무크란 환적 터미널.
@@ -131,55 +116,49 @@
 > 3번은 공급 차질, 열일곱 척, 자스니츠 선적 터미널. 4번은 공급 병목, 열아홉 척, 자스니츠 환적 터미널. 어떤 조합도 딱 한 번만 나와.
 
 **YUSUF:** Alles klar, vier Fassungen.
-> 알겠어, 판본 네 개.
+> 알겠어요, 판본 네 개요.
 
 **YUSUF:** Das gefällt mir. Schon ein Merkmal verrät eine Teilkopie.
-> 마음에 들어. 특징 하나만으로도 부분 사본은 걸려.
+> 마음에 들어요. 특징 하나만으로도 부분 사본은 걸려요.
 
-**HANNA:** Und die Verteilung? Über das gesicherte System sähe Süß eben jeden Vorgang.
-> 배포는? 보안 시스템으로 보내면 Süß가 모든 전송을 볼 텐데.
-
-**HANNA:** Sie ist ja selbst eine der vier.
-> 그녀도 네 명 중 하나잖아.
+**HANNA:** Und die Verteilung? Über das gesicherte System sähe Süß jeden Vorgang. Sie ist ja selbst eine der vier.
+> 배포는? 보안 시스템으로 보내면 Süß가 모든 전송을 볼 텐데. 그녀도 네 명 중 하나잖아.
 
 **YUSUF:** Dann nehmen wir halt Papier. Vier nummerierte Mappen, die der Hauskurier persönlich übergibt.
-> 그럼 종이로 하자. 번호 매긴 서류철 네 개를 사내 배달원이 직접 건네.
+> 그럼 종이로 하죠. 번호 매긴 서류철 네 개를 사내 배달원이 직접 건네요.
 
 **HANNA:** Gute Idee, wirklich.
 > 좋은 생각이야, 정말.
 
 **YUSUF:** Jeder quittiert den Empfang, mit Uhrzeit.
-> 각자 시각을 적어 수령 서명을 해.
+> 각자 시각을 적어 수령 서명을 해요.
 
 **YUSUF:** Altmodisch, aber manipulationssicher.
-> 구식이지만 조작에는 안전해.
+> 구식이지만 조작에는 안전해요.
 
 **HANNA:** Und wer druckt die Fassungen? Vernetzte Drucker speichern ja die Aufträge.
 > 그럼 판본은 누가 인쇄해? 네트워크 프린터는 작업을 저장하잖아.
 
 **YUSUF:** Ich nehme meinen alten Einzelplatzdrucker.
-> 내 오래된 단독 프린터를 쓸게.
+> 제 오래된 단독 프린터를 쓸게요.
 
 **YUSUF:** Nicht vernetzt, Gedächtnis eines Goldfischs.
-> 네트워크에 안 물려 있고 기억력은 금붕어야.
+> 네트워크에 안 물려 있고 기억력은 금붕어예요.
 
 **YUSUF:** Zwei Stunden. Wie beschriften wir sie?
-> 두 시간이면 돼. 서류철은 어떻게 표시해?
+> 두 시간이면 돼요. 서류철은 어떻게 표시해요?
 
-**HANNA:** Nur Nummern und Aktenzeichen.
-> 번호와 문서번호만.
-
-**HANNA:** Keine Namen, keine Abteilung.
-> 이름도 부서도 없이.
+**HANNA:** Nur Nummern und Aktenzeichen. Keine Namen, keine Abteilung.
+> 번호와 문서번호만. 이름도 부서도 없이.
 
 **HANNA:** Die Zuordnung liegt bei Konrad.
 > 대응은 Konrad가 갖고 있어.
 
 **YUSUF:** Übrigens sage ich dir nie, welche Mappe in welche Hand ging.
-> 참고로 어느 서류철이 누구 손에 갔는지는 절대 안 알려 줄 거야.
+> 참고로 어느 서류철이 누구 손에 갔는지는 절대 안 알려 줄 거예요.
 
 **YUSUF:** Auch wenn du bettelst.
-> 네가 빌어도.
+> 빌어도요.
 
 ## Szene 3 — Konrads Glasbüro · 다음 날 오전, 서류철 인계와 금고
 
@@ -201,7 +180,7 @@
 **KONRAD:** Die Sorge ist berechtigt. Aber jede zweite Person ist eben ein zweites Risiko.
 > 걱정은 정당해. 하지만 사람이 하나 늘면 위험도 하나 늘어.
 
-**KONRAD:** Im Moment wissen wir nicht, wem wir trauen können. Ein Protokoll lege ich dir gern vor, wenn es soweit ist.
+**KONRAD:** Im Moment wissen wir nicht, wem wir trauen können. Ein Protokoll lege ich dir gern vor, wenn es so weit ist.
 > 지금은 누굴 믿을지 몰라. 때가 되면 기록을 기꺼이 보여 줄게.
 
 **HANNA:** Na ja, da hast du recht. Dann halten wir also fest: Du verwahrst die Liste, ich gebe die Mappen frei.
@@ -217,13 +196,13 @@
 > 그럼 순간을 만들어 줘야죠. 분기 말 전에 정세를 결정해야 한다는 메모를 달 거예요.
 
 **KONRAD:** Klug, und harmlos, denn Quartalsfristen machen überall Hektik. Danke, du bist gründlich.
-> 영리해, 그리고 해롭지 않아, 분기 마감은 어디서나 소동이니까. 고마워, 꼼꼼하구나.
+> 영리해. 해롭지도 않고, 분기 마감은 어디서나 소동이니까. 고마워, 꼼꼼하구나.
 
 **KONRAD:** Übrigens kommt gleich Paul vom Verfassungsschutz. Ich habe schon mit Dr. Rauch gesprochen. Paul soll die Außenkontakte der vier auswerten.
-> 그건 그렇고, 곧 헌법보호청의 Paul이 올 거야. Rauch와 얘기했어. Paul이 네 사람의 외부 접촉을 분석할 거야.
+> 그건 그렇고, 곧 헌법보호청의 폴이 올 거야. Rauch와 얘기했어. 폴이 네 사람의 외부 접촉을 분석할 거야.
 
 **HANNA:** Paul und ich hatten früher mal Differenzen. Aber er hält sich an Anordnungen.
-> Paul과는 예전에 의견 충돌이 있었어요. 하지만 지시는 지킬 거예요.
+> 폴과는 예전에 의견 충돌이 있었어요. 하지만 지시는 지켜요.
 
 **KONRAD:** Tut er. Freundlich nicht, aber verlässlich, und er hält den Dienstweg ein.
 > 그래. 다정하진 않지만 믿을 만하고, 공식 경로도 지켜.
@@ -347,10 +326,10 @@
 > 맞습니다. 몇 주 함께 일하고 위험을 나눈다면 말을 놓는 게 어울릴지도요.
 
 **PAUL:** Ich heiße Paul, und ich würde dir gern das Du anbieten.
-> 저는 Paul입니다, 말을 놓자고 제안하고 싶습니다.
+> 저는 폴입니다, 말을 놓자고 제안하고 싶습니다.
 
 **HANNA:** Hanna. Gern, Paul. Auf eine Zusammenarbeit, die nicht wieder vor einem Untersuchungsausschuss endet.
-> Hanna야. 좋아, Paul. 다시 조사위원회 앞에서 끝나지 않을 협력을 위해 건배.
+> 한나야. 좋아, 폴. 다시 조사위원회 앞에서 끝나지 않을 협력을 위해 건배.
 
 **PAUL:** Darauf trinke ich, wenn auch halbvoll.
 > 그 말에 건배, 반 컵이지만.
@@ -399,7 +378,7 @@
 **PAUL:** Beides kann ich messen.
 > 둘 다 내가 측정할 수 있어.
 
-**HANNA:** Das dritte: Nichts taucht auf. Dann haben wir ja vier Menschen vier Wochen verdächtigt und nur Misstrauen im Haus.
+**HANNA:** Drittes Szenario: Nichts taucht auf. Dann haben wir ja vier Menschen vier Wochen verdächtigt und nur Misstrauen im Haus.
 > 세 번째, 아무것도 안 나타나는 거. 그러면 네 사람을 네 주 동안 의심했는데 건물엔 불신만 남아.
 
 **PAUL:** Genau darauf müssen wir uns vorbereiten. Ich schreibe in meine Vermerke, dass es ein Hinweis ist, kein Beweis, eine Hypothese.
@@ -424,7 +403,7 @@
 > 업무 말투 없이 하나만 더, 몸조심해. 그렇게 오래 들키지 않은 사람은 누가 가까이 오면 쓸 대응책도 갖고 있어.
 
 **HANNA:** Danke, Paul. Ich nehme es ernst. Aber ich nehme auch ernst, dass es kalt ist.
-> 고마워, Paul. 진지하게 받아들일게. 날이 춥다는 것도 진지하게 받아들이고.
+> 고마워, 폴. 진지하게 받아들일게. 날이 춥다는 것도 진지하게 받아들이고.
 
 **HANNA:** Und morgen verteilen wir die Mappen.
 > 그리고 내일 서류철을 돌려야 하고.
@@ -432,64 +411,64 @@
 ## Szene 7 — Serverraum im Keller · 사흘 뒤, 기다림과 초조함
 
 **YUSUF:** Willkommen im Keller der Geduld. Die Mappen sind seit drei Tagen draußen, alle vier Quittungen liegen vor.
-> 인내의 지하실에 온 걸 환영해. 서류철이 나간 지 사흘, 네 장의 수령증 다 있어.
+> 인내의 지하실에 온 걸 환영해요. 서류철이 나간 지 사흘, 네 장의 수령증 다 있어요.
 
 **HANNA:** Schon drei Tage? Mir kommt es länger vor. Jeden Morgen schaue ich aufs Telefon und denke, jetzt meldet sich Paul.
-> 벌써 사흘이야? 더 길게 느껴져. 매일 아침 전화기를 보고 이제 Paul이 연락하겠지 해.
+> 벌써 사흘이야? 더 길게 느껴져. 매일 아침 전화기를 보고 이제 폴이 연락하겠지 해.
 
 **YUSUF:** Vielleicht ist das schon ein Ergebnis. Wer in drei Tagen nichts tut, ist diszipliniert oder hat den Köder nicht gefressen.
-> 어쩌면 그것도 결과일 수 있어. 사흘 동안 아무것도 안 하면 규율이 있거나 미끼를 안 문 거야.
+> 어쩌면 그것도 결과일 수 있어요. 사흘 동안 아무것도 안 하면 규율이 있거나 미끼를 안 문 거죠.
 
 **HANNA:** Möglich, ja. Wer weiß.
 > 그럴 수도 있지. 누가 알겠어.
 
 **YUSUF:** Oder es ist keiner von den vieren, und wir haben eine teure Mausefalle ohne Maus.
-> 아니면 넷 중 아무도 아니라서 쥐 없는 비싼 쥐덫만 있는 거고.
+> 아니면 넷 중 아무도 아니라서 쥐 없는 비싼 쥐덫만 있는 거고요.
 
 **HANNA:** Oder er hat den Köder erkannt und wartet halt, bis wir die Lust verlieren.
 > 아니면 미끼를 알아채고 우리가 지칠 때까지 기다리는 거지.
 
 **YUSUF:** Dann müssen wir länger durchhalten als er. Ich habe hier unten Vorräte: Kekse, Kaffee und eine Kiste Geduld.
-> 그럼 우리가 더 오래 버텨야지. 여기 아래 비축품이 있어. 과자, 커피, 그리고 인내 한 상자.
+> 그럼 우리가 더 오래 버텨야죠. 여기 아래 비축품이 있어요. 과자, 커피, 그리고 인내 한 상자.
 
 **HANNA:** Wie läuft es mit Süß? Sie fragt seit gestern, warum ihre Mappe eine Nummer hatte und keinen Namen.
 > Süß는 어때? 어제부터 자기 서류철에 이름 없이 번호만 있는 이유를 묻잖아.
 
 **YUSUF:** Ich sagte: neues Ordnungssystem für Verschlusssachen.
-> 기밀문서용 새 정리 체계라고 했어.
+> 기밀문서용 새 정리 체계라고 했어요.
 
 **HANNA:** Und was hat sie gesagt?
 > 그래서 뭐라고 했어?
 
 **YUSUF:** Sie hat die Augenbrauen hochgezogen. Für ein neues Ordnungssystem brauche man hier mehr Formulare als für eine Dienstreise nach Washington.
-> 눈썹을 치켜올리더니, 이 건물에선 새 정리 체계에 출장보다 양식이 더 필요하다더라.
+> 눈썹을 치켜올리더니, 이 건물에선 새 정리 체계에 출장보다 양식이 더 필요하다더라고요.
 
 **HANNA:** Das klingt nach Süß und nach einer unschuldigen Süß. Aber bewerten darf ich das nicht.
 > Süß다운 말이고 죄 없는 Süß 같네. 하지만 내가 판단하면 안 돼.
 
 **YUSUF:** Ganz im Ernst, Hanna: Du siehst müde aus. Du isst schlecht, du schläfst schlecht. Liegt es an Paul?
-> 진지하게 말하는데, 한나, 너 피곤해 보여. 잘 안 먹고 잘 못 자. 혹시 Paul 때문이야?
+> 진지하게 말하는데, 한나, 피곤해 보여요. 잘 안 먹고 잘 못 자고요. 혹시 폴 때문이에요?
 
 **HANNA:** Nein, er ist kein schlechter Kollege. Er hat mir sogar das Du angeboten, für ihn eine Staatsaktion.
 > 아니, 나쁜 동료는 아니야. 말을 놓자고까지 했는데, 그 사람한테는 국가 행사나 다름없어.
 
 **YUSUF:** Meine Güte, das muss ich dem Betriebsrat melden. Im Ernst, wenn irgendwo etwas knirscht, sag es mir.
-> 세상에, 노동조합에 알려야겠다. 진심으로, 어디 삐걱거리면 말해 줘.
+> 세상에, 노사협의회에 알려야겠네요. 진심으로, 어디 삐걱거리면 말해 줘요.
 
 **YUSUF:** Ich habe die Logs der letzten Tage durchsucht. Keine Zugriffe, keine Kopien, keine Ausdrucke auf unerlaubten Geräten.
-> 지난 며칠 로그를 뒤졌어. 접근도 복사도 허가 안 된 장치로의 출력도 없어.
+> 지난 며칠 로그를 뒤졌어요. 접근도 복사도 허가 안 된 장치로의 출력도 없어요.
 
 **HANNA:** Das war zu erwarten. Wer Papier weitergibt, hinterlässt eben keine Logs.
 > 예상했어. 종이를 넘기는 사람은 로그를 안 남겨.
 
 **YUSUF:** Genau, deshalb war die Papieridee so gut. Aber Papier lehrt auch niemanden Geduld. Ich hole einen Kaffee, willst du einen?
-> 맞아, 그래서 종이 아이디어가 좋았던 거야. 하지만 종이는 인내심은 안 가르쳐. 커피 가지러 가는데, 너도 마실래?
+> 맞아요, 그래서 종이 아이디어가 좋았던 거예요. 하지만 종이는 인내심은 안 가르쳐요. 커피 가지러 가는데, 마실래요?
 
 **HANNA:** Nein, danke, ich hatte heute schon drei Becher. Bring mir lieber ein Wasser und eine Brezel mit.
 > 아니, 고마워, 오늘 벌써 세 잔 마셨어. 물이랑 프레첼을 가져다줘.
 
 **YUSUF:** Wasser und Brezel, kommt sofort. Und wenn Paul anruft, behalte die Nachricht nicht für dich, ja?
-> 물이랑 프레첼, 바로 갖다줄게. 그리고 Paul이 전화하면 소식을 혼자만 갖고 있지 마, 알았지?
+> 물이랑 프레첼, 바로 갖다줄게요. 그리고 폴이 전화하면 소식을 혼자만 갖고 있지 마요, 알았죠?
 
 ## Szene 8 — Konrads Glasbüro · 닷새째 저녁, 위로와 인내의 조언
 
@@ -497,7 +476,7 @@
 > 벌써 어두운데 아직 여기 있구나. 네 허리에 좋지 않아, 한나.
 
 **HANNA:** Ich weiß, ich weiß. Ich wollte nur mal nachsehen, ob Paul sich gemeldet hat.
-> 알아요, 알아요. Paul이 연락했는지 보고 싶었어요.
+> 알아요, 알아요. 폴이 연락했는지 보고 싶었어요.
 
 **HANNA:** Bisher nichts, und mit jedem Tag zweifle ich mehr an meiner Idee.
 > 아직 아무것도 없고, 하루가 갈수록 제 아이디어를 더 의심하게 돼요.
@@ -529,8 +508,8 @@
 **KONRAD:** Ich habe dieses Büro ja bewusst gewählt, damit niemand denkt, hier werde etwas verborgen.
 > 여기서 뭔가 숨긴다고 아무도 생각하지 않게 일부러 이 사무실을 골랐어.
 
-**HANNA:** Und trotzdem verwahrt der Mann im Glasbüro die vierte Wahrheit in einem Tresor.
-> 그런데도 유리 사무실의 남자는 네 번째 진실을 금고에 보관하죠.
+**HANNA:** Und trotzdem verwahrt der Mann im Glasbüro die Wahrheit in einem Tresor.
+> 그런데도 유리 사무실의 남자는 진실을 금고에 보관하죠.
 
 **HANNA:** Entschuldige, das war ein Scherz.
 > 미안해요, 농담이었어요.
@@ -559,7 +538,7 @@
 **HANNA:** Ja, da ist was dran.
 > 네, 일리가 있어요.
 
-**HANNA:** Mache ich, ja, auf dem Heimweg. Danke für den Tee und die Geduld, Konrad.
+**HANNA:** Mache ich auf dem Heimweg. Danke für den Tee und die Geduld, Konrad.
 > 집에 가는 길에 할게요. 차랑 인내심 고마워요, Konrad.
 
 **KONRAD:** Geh nach Hause, Hanna. Und iss etwas Ordentliches.
@@ -600,10 +579,10 @@
 **HANNA:** Ich lese: «Ein Lieferausfall von siebzehn Tankern am Verladeterminal Sassnitz ist vor dem Quartalsende zu erwarten.»
 > 읽을게. "분기 말 전에 자스니츠 선적 터미널에서 유조선 열일곱 척의 공급 차질이 예상된다."
 
-**HANNA:** Das ist der Wortlaut aus Variante drei, Paul. Alle drei Merkmale auf einmal, echt.
-> 3번 판본의 문구야, Paul. 세 가지 특징이 한꺼번에야.
+**HANNA:** Das ist der Wortlaut aus Variante drei, Paul. Alle drei Merkmale auf einmal.
+> 3번 판본의 문구야, 폴. 세 가지 특징이 한꺼번에야.
 
-**PAUL:** Genau, das habe ich auch gesehen. Dann ist es keine Zufallsähnlichkeit. Diese Kombination gibt es bei uns eben nur einmal. Deine Kanarienfalle ist zugeschnappt.
+**PAUL:** Genau, das habe ich auch gesehen. Dann ist es keine Zufallsähnlichkeit. Diese Kombination gibt es bei uns nur einmal. Deine Kanarienfalle ist zugeschnappt.
 > 그래, 나도 그걸 봤어. 그럼 우연한 유사성이 아니야. 이 조합은 우리 쪽에 딱 하나뿐이야. 네 카나리 트랩이 닫혔어.
 
 **HANNA:** Ich bekomme eine Gänsehaut. Wir wussten ja, dass es einer von den vieren ist.
@@ -645,7 +624,7 @@
 > 미안하구나, 한나. 다른 사람이었길 바랐어.
 
 **HANNA:** Eberle. Ausgerechnet der Mann, der mich bei jeder Besprechung wie eine Praktikantin behandelt hat.
-> Eberle. 하필이면 회의 때마다 나를 실습생처럼 대하던 사람이네.
+> Eberle. 하필이면 회의 때마다 저를 실습생처럼 대하던 사람이네요.
 
 **HANNA:** Ein Dokument ist doch kein Urteil.
 > 문서가 판결은 아니잖아요.
@@ -653,8 +632,8 @@
 **KONRAD:** Richtig, und ich bin dankbar, dass du das sagst. Ein Treffer in der Falle ist ein Hinweis, kein Beweis.
 > 맞아, 그렇게 말해 줘서 고마워. 덫에 걸린 건 단서지 증거가 아니야.
 
-**HANNA:** Stimmt, danke dir.
-> 맞아요, 고마워요.
+**HANNA:** Das darf man nie vergessen.
+> 그걸 잊으면 안 되죠.
 
 **KONRAD:** Er könnte seine Mappe ja liegen gelassen haben, und jemand hat sie fotografiert.
 > 그가 서류철을 두고 갔고 누군가 사진을 찍었을 수도 있어.
@@ -662,17 +641,17 @@
 **HANNA:** Bist du denn sicher, dass die Liste seit dem Schreiben unverändert im Tresor lag?
 > 그 목록이 쓰인 뒤로 금고 안에 변함없이 있었다고 확신해요?
 
-**KONRAD:** Ja, das Siegel war unversehrt, als ich den Tresor vorhin geöffnet habe. Sieh es dir gern selbst an.
-> 응, 아까 금고를 열었을 때 봉인은 온전했어. 원하면 직접 확인해도 좋아.
+**KONRAD:** Ja, das Siegel war unversehrt, als ich den Tresor eben geöffnet habe. Sieh es dir gern selbst an.
+> 응, 방금 금고를 열었을 때 봉인은 온전했어. 원하면 직접 확인해도 좋아.
 
-**HANNA:** Dann brauchen wir mehr als ein Papier. Wir brauchen eben Verbindungen, Zeiten und Wege. Wir müssen zeigen, dass dieser Vermerk von seinem Schreibtisch nach Wien gelangt ist.
+**HANNA:** Dann brauchen wir mehr als ein Papier. Wir brauchen Verbindungen, Zeiten und Wege. Wir müssen zeigen, dass dieser Vermerk von seinem Schreibtisch nach Wien gelangt ist.
 > 그러면 종이 한 장보다 더 필요해요. 연결, 시간, 경로가 필요해요. 그 메모가 그의 책상에서 빈으로 갔다는 걸 보여 줘야 해요.
 
 **KONRAD:** Genau. Wir prüfen weiter auf Verdacht. Sprich vorerst mit niemandem außer Paul und Yusuf darüber. Merkt Eberle etwas, bevor wir sicher sind, hat er alle Zeit, Spuren zu verwischen.
-> 맞아. 우리는 계속 의심이 있어 검증하는 거야. 당분간 Paul과 Yusuf 외에는 아무에게도 말하지 마. 우리가 확신하기 전에 Eberle가 눈치채면 흔적을 지울 시간이 충분해져.
+> 맞아. 우리는 계속 의심이 있어 검증하는 거야. 당분간 폴과 Yusuf 외에는 아무에게도 말하지 마. 우리가 확신하기 전에 Eberle가 눈치채면 흔적을 지울 시간이 충분해져.
 
 **KONRAD:** Sag Paul, er soll seine Auswertung vor allem auf Eberles Telefon richten, und halt dabei den Dienstweg ein.
-> Paul에게 분석을 특히 Eberle의 전화에 집중하라고, 그리고 공식 경로는 지키라고 전해 줘.
+> 폴에게 분석을 특히 Eberle의 전화에 집중하라고, 그리고 공식 경로는 지키라고 전해 줘.
 
 **HANNA:** Das richte ich aus. Komisch, ich habe Genugtuung erwartet und fühle nur ein ungutes Gewicht auf den Schultern.
 > 전할게요. 이상해요, 흡족함을 기대했는데 어깨에 불편한 무게만 느껴져요.

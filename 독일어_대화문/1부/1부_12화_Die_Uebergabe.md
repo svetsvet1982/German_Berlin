@@ -690,7 +690,7 @@
 > 한나, 늦어서 미안.
 
 **OSKAR:** Auf dem Weg vom Paul-Löbe-Haus hat mich ein Journalist aufgehalten. Er wollte wissen, ob mein Chef zum Haushalt etwas sagt.
-> 파울뢰베 하우스에서 오는 길에 기자 하나가 붙잡았어. 우리 의원이 예산에 대해 입장이 있는지 알고 싶어 했어.
+> 폴뢰베 하우스에서 오는 길에 기자 하나가 붙잡았어. 우리 의원이 예산에 대해 입장이 있는지 알고 싶어 했어.
 
 **HANNA:** Kein Problem, ich habe mir schon einen Kaffee bestellt. Du siehst müde aus, Oskar. Ist bei euch wieder Haushaltswoche?
 > 괜찮아, 나는 벌써 커피를 시켰어. 피곤해 보인다, 오스카. 너희는 또 예산 주간이야?

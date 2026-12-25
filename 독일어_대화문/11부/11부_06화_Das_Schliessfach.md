@@ -11,7 +11,7 @@
 ## 등장인물
 - **HANNA** — BND 요원. 금고 개봉에 입회하되 분석에서는 제외된다.
 - **JUDITH** — 연방검찰 소속 법률가. 한나와 du.
-- **KELLER** — Marlies Keller, 취리히 연방 검사. 한나·Judith와 du.
+- **KELLER** — Marlies Keller, 취리히 연방 검사. 한나와 du, 유디트와는 Sie.
 - **ZUMSTEG** — Beat Zumsteg, 은행 컴플라이언스 책임자. 신중한 Sie.
 - **INES** — Ines Lorenz, 슈타지 문서 보관소 아키비스트. 화상으로 원격 감정 지원. 한나와 du.
 - **SCHLOSSER** — 금고를 안전하게 개방하는 열쇠 기술자.
@@ -25,7 +25,7 @@
 > 안녕하세요! 다 모였어요.
 
 **KELLER:** Frau Maier, ein Kollege von der Kriminaltechnik, die Polizistin an der Kamera und ich.
-> 마이어 검사님, 과학수사 동료, 카메라를 든 경찰관, 그리고 저예요.
+> 마이어 씨, 과학수사 동료, 카메라를 든 경찰관, 그리고 저예요.
 
 **ZUMSTEG:** Guten Morgen. Und Frau Becker?
 > 안녕하세요. 베커 씨는요?
@@ -45,7 +45,7 @@
 **KELLER:** Bitte nur die Unterschriftenkarte, sonst nichts.
 > 서명 카드만 꺼내 주세요, 다른 건 안 돼요.
 
-**ZUMSTEG:** Klar. Hier ist sie.
+**ZUMSTEG:** Ja, hier ist sie.
 > 알겠어요. 여기 있어요.
 
 **ZUMSTEG:** Handschriftlich, mit Passfoto und Unterschrift.
@@ -99,14 +99,14 @@
 **HANNA:** Der Name ist eben Absicht.
 > 이 이름은 일부러 쓴 거야.
 
-**HANNA:** Man soll eben an meine Familie denken.
+**HANNA:** Man soll ja an meine Familie denken.
 > 우리 가족을 떠올리게 하려는 거지.
 
 **JUDITH:** Das ist ein typischer Stasi-Deckname.
 > 전형적인 슈타지 가명이에요.
 
-**JUDITH:** Häufiger Nachname, unauffälliger Vorname, halt.
-> 흔한 성에 눈에 안 띄는 이름이죠.
+**JUDITH:** Häufiger Nachname, unauffälliger Vorname. So macht man das eben.
+> 흔한 성에 눈에 안 띄는 이름이죠. 늘 그런 식이에요.
 
 **ZUMSTEG:** Darf ich anmerken? Nie eine Verdachtsmeldung zu diesem Fach.
 > 덧붙여도 될까요? 이 금고는 의심 신고가 한 번도 없었어요.
@@ -138,7 +138,7 @@
 > 고객 열쇠는 없어요.
 
 **KELLER:** Also müssen Sie das Schloss aufbohren. Wie lange dauert das?
-> 그럼 자물쇠를 천공해야 하네요. 얼마나 걸리죠?
+> 그럼 자물쇠를 뚫어야 하네요. 얼마나 걸리죠?
 
 **SCHLOSSER:** Etwa zwanzig Minuten.
 > 20분쯤요.
@@ -164,14 +164,14 @@
 **KELLER:** Klar: Zeit, Ort, Anwesende, Türzustand, Schlossnummer.
 > 그럼요. 시각, 장소, 참석자, 문 상태, 자물쇠 번호요.
 
-**KELLER:** Klar, jeder Gegenstand wird nummeriert und fotografiert.
-> 물건마다 번호를 붙이고 사진을 찍어요.
+**KELLER:** Und jeder Gegenstand wird ja nummeriert und fotografiert.
+> 그리고 물건마다 번호를 붙이고 사진을 찍어요.
 
 **HANNA:** Man muss den Inhalt eben inventarisieren.
-> 내용물은 목록화해야 하죠.
+> 내용물은 목록화해야지.
 
 **HANNA:** Ordnung verrät halt viel über Menschen.
-> 순서가 사람에 대해 많은 걸 말해 줄 때가 있어요.
+> 순서가 사람에 대해 많은 걸 말해 줄 때가 있어.
 
 **SCHLOSSER:** So, das Schloss ist offen.
 > 자, 자물쇠가 열렸어요.
@@ -189,10 +189,10 @@
 > 첫 서류철, 장갑 끼고요. 복사된 장이 40쪽쯤이에요.
 
 **HANNA:** Darf ich mal die Köpfe ansehen?
-> 머리말을 한번 봐도 될까요?
+> 머리말을 한번 봐도 될까?
 
 **HANNA:** Ich will doch nur die Handschrift vergleichen.
-> 글씨만 비교하고 싶어요.
+> 글씨만 비교하고 싶어.
 
 **KELLER:** Schauen ja, anfassen nein. Und bitte keine Vorfestlegung.
 > 봐도 되지만 만지진 마. 선입견 될 말도 하지 말고.
@@ -219,10 +219,10 @@
 > "사진 인화본 여섯 장, 추정컨대 회원 명부 일부"로 기록하겠어요.
 
 **HANNA:** Und das Notizbuch? Kunstleder, wie in den Neunzigern.
-> 수첩은요? 90년대식 인조 가죽이에요.
+> 수첩은? 90년대식 인조 가죽이야.
 
 **HANNA:** Bitte erst versiegeln, dann öffnen.
-> 먼저 봉인하고 열어 주세요.
+> 먼저 봉인하고 열어 줘.
 
 **KELLER:** Mache ich. Alles geht dann eben ins Labor.
 > 그럴게. 전부 연구소로 가.
@@ -230,17 +230,17 @@
 **KELLER:** Du siehst die Auswertung erst, wenn es klar ist.
 > 분명해질 때까지 분석은 못 봐.
 
-**KELLER:** Frau Becker, bitte unterschreiben Sie als Zeugin, dass Sie nichts angefasst haben.
-> 베커 씨, 증인으로서 만지지 않았다는 데 서명해 주세요.
+**KELLER:** Hanna, bitte unterschreib als Zeugin, dass du nichts angefasst hast.
+> 한나, 증인으로서 만지지 않았다는 데 서명해 줘.
 
 **HANNA:** Gern. Aber ich lese vorher jede Zeile.
-> 기꺼이요. 하지만 먼저 한 줄씩 읽을게요.
+> 기꺼이. 하지만 먼저 한 줄씩 읽을게.
 
 **KELLER:** Genau diese Haltung schätze ich. Lies in Ruhe.
 > 그런 태도를 높이 사. 천천히 읽어.
 
-**JUDITH:** Gepanzerter Wagen für Papier? Na ja, Zürich eben.
-> 종이에 장갑차요? 뭐, 취리히니까요.
+**JUDITH:** Alles protokolliert und versiegelt? Na ja, so soll es sein.
+> 전부 기록하고 봉인하다니. 뭐, 그래야죠.
 
 ## Szene 3 — Kriminaltechnisches Labor Zürich · 취리히 과학수사 연구소, 오후
 
@@ -325,8 +325,8 @@
 **JUDITH:** Gut, dann stelle ich noch heute einen Zusatzantrag.
 > 그럼 오늘 중에 추가 신청을 할게요.
 
-**JUDITH:** Die Kopien bleiben hier, bis die Originale geprüft sind.
-> 원본이 검토될 때까지 사본은 여기 남아요.
+**JUDITH:** Eine beglaubigte Abschrift bleibt hier, bis die Originale geprüft sind.
+> 인증 사본 한 부는 원본 검토가 끝날 때까지 여기 남아요.
 
 ## Szene 4 — Hauptpost Zürich · 취리히 중앙 우체국
 
@@ -395,8 +395,8 @@
 
 ## Szene 5 — Videoschalte mit Berlin · 베를린과의 화상 연결
 
-**INES:** Guten Tag zusammen. Ich habe die Scans von gestern Abend gesehen.
-> 안녕하세요 여러분. 어젯밤 스캔을 봤어요.
+**INES:** Guten Tag zusammen. Ich habe die Scans von heute Vormittag gesehen.
+> 안녕하세요 여러분. 오늘 오전 스캔을 봤어요.
 
 **INES:** Ich spreche als Archivarin. Bitte führen Sie das als Fachauskunft.
 > 아키비스트로서 말해요. 전문가 소견으로 올려 주세요.
@@ -461,8 +461,8 @@
 **INES:** Noch was: A4 oder DDR-Format?
 > 하나 더요. A4인가요, 동독 규격인가요?
 
-**KELLER:** Zweihundertzehn mal dreihundert Millimeter, also A4.
-> 210 곱하기 300밀리미터, 그러니까 A4예요.
+**KELLER:** Zweihundertzehn mal zweihundertsiebenundneunzig Millimeter, also A4.
+> 210 곱하기 297밀리미터, 그러니까 A4예요.
 
 **KELLER:** Es ist modernes Papier, kein altes Behördenpapier.
 > 현대 용지예요, 옛 관청 용지가 아니에요.
@@ -480,15 +480,15 @@
 > 이런 은닉처를 만든 사람은 앞을 내다봐요.
 
 **KELLER:** Bleiben wir beim Wesentlichen. Bitte das Gutachten auch an Frau Maier.
-> 본질에 집중하죠. 감정서는 마이어 검사님께도 보내 주세요.
+> 본질에 집중하죠. 감정서는 마이어 씨에게도 보내 주세요.
 
 ## Szene 6 — Hauptbahnhof Zürich, Gepäckaufbewahrung · 취리히 중앙역 짐 보관소
 
 **HANNA:** Guten Tag. Ich möchte Koffer und Tasche bis heute Abend einstellen.
 > 안녕하세요. 가방 두 개를 오늘 저녁까지 맡기고 싶어요.
 
-**HANNA:** Mein Zug nach Bern geht erst um zwanzig Uhr.
-> 베른행 기차가 20시에야 출발해요.
+**HANNA:** Ich hole sie erst am Abend wieder ab.
+> 저녁에야 찾으러 와요.
 
 **GEPÄCK:** Gerne. Wir haben Schließfächer und eine Annahmestelle.
 > 그럼요. 보관함과 접수처가 있어요.
@@ -505,8 +505,8 @@
 **GEPÄCK:** Gepäck hinein, vierstellige Zahl wählen, bezahlen.
 > 짐을 넣고 네 자리 숫자를 고르고 결제하세요.
 
-**GEPÄCK:** Der Automat druckt einen Strichcode. Den scannen, fertig.
-> 기계가 바코드를 인쇄해요. 스캔하면 끝이에요.
+**GEPÄCK:** Dafür druckt der Automat einen Strichcode. Den scannen, fertig.
+> 그래서 기계가 바코드를 인쇄해요. 스캔하면 끝이에요.
 
 **HANNA:** Muss ich für den ganzen Tag im Voraus bezahlen, oder erst beim Abholen?
 > 하루치를 미리 내나요, 찾을 때 내나요?
@@ -514,8 +514,8 @@
 **GEPÄCK:** Der erste Tag jetzt, der Rest beim Öffnen.
 > 첫날은 지금, 나머지는 열 때요.
 
-**HANNA:** Und wie lange, falls mein Zug Verspätung hat?
-> 열차가 지연되면 얼마나 오래요?
+**HANNA:** Und wie lange, falls es bei mir später wird?
+> 제가 늦어지면 얼마나 오래요?
 
 **GEPÄCK:** Bis vierundzwanzig Uhr, dann gilt der nächste Tag.
 > 24시까지고 그 후엔 다음 날 요금이에요.
@@ -556,10 +556,10 @@
 > 베른 34번 칸이 2주 전에 비워졌어.
 
 **HANNA:** Vor zwei Wochen? Genau da begann unser Kontakt.
-> 2주 전이요? 바로 그때 우리 접촉이 시작됐어요.
+> 2주 전? 바로 그때 우리 접촉이 시작됐어.
 
 **HANNA:** Zufall? Ich glaube nicht daran.
-> 우연이요? 믿지 않아요.
+> 우연? 난 안 믿어.
 
 **KELLER:** Ich auch nicht. Jemand wusste es, oder räumte selbst auf.
 > 나도. 누가 알았거나 스스로 치운 거야.
@@ -635,8 +635,8 @@
 **JUDITH:** Ich nehme ja den Egli mit Salat.
 > 저는 민물농어와 샐러드요.
 
-**JUDITH:** Später noch einen Kaffee. Bis zehn Uhr, bitte.
-> 나중에 커피도요. 10시까지 부탁해요.
+**JUDITH:** Später noch einen Kaffee. Gegen zehn Uhr, bitte.
+> 나중에 커피도요. 10시쯤 부탁해요.
 
 **KELLNER:** Alles klar. Darf es bis dahin ein Brot sein?
 > 알겠습니다. 그 사이 빵 드릴까요?
@@ -662,7 +662,7 @@
 **HANNA:** Und dahinter sitzt eine Mutter, die ich nicht verstehe.
 > 그 뒤엔 제가 이해 못 하는 어머니가 있어요.
 
-**JUDITH:** Vielleicht: halt alles lesen, nicht alles verstehen.
+**JUDITH:** Vielleicht eben so: alles lesen, nicht alles verstehen.
 > 어쩌면 다 읽되 다 이해하진 않는 거죠.
 
 **JUDITH:** Entscheiden musst du ja nicht heute Abend.
@@ -725,13 +725,13 @@
 > 좋아요. 밀랍 봉인, 오래된 공증인 습관이죠.
 
 **JUDITH:** Ich öffne, du liest.
-> 제가 열고 당신이 읽어요.
+> 제가 열고 한나가 읽어요.
 
 **AURICH:** „Sehr geehrte Frau Becker, Sie werden sich fragen, wie ich Sie finde. Ich möchte Sie nicht beunruhigen."
 > "베커 씨께, 제가 어떻게 찾았는지 궁금하실 텐데, 불안하게 하고 싶지 않습니다."
 
 **AURICH:** „Ich verfolge Ihre Arbeit seit Langem mit Respekt, wenn auch aus entgegengesetzter Richtung."
-> "저는 당신의 일을 오래전부터 반대편에서이긴 하나 존중하며 지켜봤습니다."
+> "저는 오래전부터 반대편에서이긴 하나 존중하는 마음으로 당신의 일을 지켜봐 왔습니다."
 
 **AURICH:** „Ich wäre dankbar für ein Gespräch unter vier Augen. Ich habe Ihnen etwas anzubieten, und Sie haben etwas, was ich brauche."
 > "단둘이 이야기할 기회를 주시면 감사하겠습니다. 제가 드릴 제안이 있고, 당신에겐 제가 필요한 것이 있습니다."
@@ -749,7 +749,7 @@
 > 아우리히. 그게 진짜 이름이군요.
 
 **HANNA:** In Frankfurt war er Pohl, in Berlin Harmsen. Wir sagten nur „der Notar".
-> 프랑크푸르트에선 Pohl, 베를린에선 Harmsen이었고 우린 "공증인"이라고만 했죠.
+> 프랑크푸르트에선 포올, 베를린에선 하름젠이었고 우린 "공증인"이라고만 했죠.
 
 **HANNA:** Jetzt Wachssiegel und Titel, wie zum Tee.
 > 이제 밀랍 봉인과 직함, 차 초대처럼요.
@@ -782,7 +782,7 @@
 > 밀랍, 종이, 잉크, 지문 전부 조사해요.
 
 **HANNA:** Und Paul in Berlin sagen wir doch auch Bescheid.
-> 그리고 베를린의 파울에게도 알려요.
+> 그리고 베를린의 폴에게도 알려요.
 
 **HANNA:** Niemand soll später behaupten, wir hätten ihn heimlich getroffen.
 > 나중에 우리가 몰래 만났다고 주장하면 안 되니까요.
@@ -809,7 +809,7 @@
 | 1 | die Unterschriftenkarte | 서명 카드 |
 | 2 | das Vier-Augen-Prinzip | 이중 확인 원칙(두 사람 확인) |
 | 3 | den Inhalt inventarisieren | 내용물을 목록화하다 |
-| 4 | das Schloss aufbohren | 자물쇠를 천공해 열다 |
+| 4 | das Schloss aufbohren | 자물쇠를 드릴로 뚫다 |
 | 5 | der optische Aufheller | 광학 증백제 |
 | 6 | der Lasertoner | 레이저 토너 |
 | 7 | die Verdunstung des Lösungsmittels | 용매의 증발(잉크 연대 측정) |

@@ -89,7 +89,7 @@
 > 아, 한나, 왔구나!
 
 **ROSENTHAL:** Guten Morgen, Frau Becker. Lisl hat mir viel von Ihnen erzählt.
-> 안녕하세요, 베커 씨. 리슬이 당신 얘기를 많이 해 줬어요.
+> 안녕하세요, 베커 씨. 리슬이 베커 씨 얘기를 많이 해 줬어요.
 
 **HANNA:** Danke, dass Sie da sind, ehrlich.
 > 와 주셔서 정말 감사해요.
@@ -130,8 +130,8 @@
 **ROSENTHAL:** Dass sie nichts sagen darf.
 > 아무것도 말할 수 없다는 것요.
 
-**ROSENTHAL:** Ach, eine zugeschlagene Tür eben.
-> 아, 닫힌 문이었죠 뭐.
+**ROSENTHAL:** Ach, eine zugeschlagene Tür, mehr nicht.
+> 아, 닫힌 문이었죠, 그게 다예요.
 
 **HANNA:** Heute steht die Tür einen Spalt offen. Ich lasse sie nicht wieder zugehen.
 > 오늘은 그 문이 조금 열려 있어요. 다시 닫히게 두지 않을게요.
@@ -202,7 +202,7 @@
 > 자, 제 어머니는 동베를린 출신이에요.
 
 **HANNA:** Sie war Lehrerin und hat sich in den Achtzigern bei der Stasi als Informantin verpflichtet.
-> 교사였고 80년대에 국가보안부에 정보원으로 등록했어요.
+> 교사였고 80년대에 슈타지에 정보원으로 등록했어요.
 
 **ROSENTHAL:** Warum denn?
 > 왜요?
@@ -294,7 +294,7 @@
 > 우리에게 그게 있나요?
 
 **HANNA:** Sogar zwei. Lisl als frühere Treuhänderin, und Sie als Nachfahrin des früheren Eigentümers.
-> 두 개나요. 전직 수탁자 리슬, 그리고 이전 소유자의 후손인 당신이요.
+> 두 개나요. 전직 수탁자 리슬, 그리고 이전 소유자의 후손이신 로젠탈 씨요.
 
 **POHL:** Mein Schreiben mit dem Antrag auf Einsicht ist schon fertig. Mit Mirjams Begleitschreiben ist er kaum abzulehnen.
 > 열람 신청 서면은 이미 준비했어. 미리암의 보충 서면이 있으면 거절하기 어려울 거야.
@@ -356,7 +356,7 @@
 > 그럼 수프하고 이어서 뇨키 주세요. 탄산 없는 물도요.
 
 **ROSENTHAL:** Bei mir dasselbe, nur ohne Gnocchi. Und ein Glas Grünen Veltliner, trocken.
-> 저도 같은 걸로요, 뇨키는 빼고요. 그리고 건조한 그뤼너 펠트리너 한 잔요.
+> 저도 같은 걸로요, 뇨키는 빼고요. 그리고 드라이한 그뤼너 펠트리너 한 잔요.
 
 **KELLNER:** Sehr gern. Und zum Schluss Kaffee?
 > 알겠습니다. 마지막에 커피는요?
@@ -465,8 +465,8 @@
 **YUSUF:** Aber der Index führt eine Vorgängerin. Dort ist ein Direktor eingetragen, nur als Kopie.
 > 그런데 색인에 전신 회사가 있고 거기 이사가 한 명 등재돼 있어. 사본으로만.
 
-**HANNA:** Schick mir mal die Kopie. Ich vergleiche sie mit dem Foto von Lisls Unterschrift.
-> 그 사본 좀 보내 줘. 리슬이 아는 서명 사진과 비교할게.
+**HANNA:** Schick mir mal die Kopie. Ich vergleiche sie mit Lisls Briefen.
+> 그 사본 좀 보내 줘. 리슬의 편지들과 비교할게.
 
 **YUSUF:** Unterwegs. Ach, und noch etwas: historische Luftbilder von Wien.
 > 보내는 중이야. 아, 하나 더. 빈의 역사 항공사진이야.
@@ -510,7 +510,7 @@
 > 인증 사본이 완전한지 보자.
 
 **BEAMTIN:** Frau Doktor Pichler, die Abschriften sind fertig. Vier Seiten, jeweils mit Stempel und Unterschrift der Rechtspflegerin. Bitte prüfen und quittieren Sie.
-> 폴 박사님, 사본이 준비됐어요. 네 쪽이고 각 쪽에 사법보좌관의 도장과 서명이 있어요. 확인하고 수령증에 서명해 주세요.
+> 피히러 박사님, 사본이 준비됐어요. 네 쪽이고 각 쪽에 사법보좌관의 도장과 서명이 있어요. 확인하고 수령증에 서명해 주세요.
 
 **POHL:** Vier Seiten, sehr gut. Hanna, schau du zuerst, meine Augen gehorchen mir gerade nicht.
 > 네 쪽이라, 좋아. 한나, 네가 먼저 봐. 지금 눈이 말을 안 듣네.
@@ -630,11 +630,11 @@
 **HANNA:** Er sieht aufrecht aus, ein bisschen streng.
 > 꼿꼿하고 조금 엄해 보이시네.
 
-**HANNA:** Hast du ihn je gefragt, was er vor achtunddreißig von der Zukunft erwartet hat?
-> 1938년 이전에 앞날에 뭘 기대하셨는지 물어본 적 있어?
+**HANNA:** Weißt du, was er vor achtunddreißig von der Zukunft erwartet hat?
+> 할아버지가 1938년 이전에 앞날에 뭘 기대하셨는지 알아?
 
-**ROSENTHAL:** Wie denn? Ich wurde erst vierzig Jahre nach seinem Tod geboren.
-> 어떻게? 난 할아버지가 돌아가시고 40년 뒤에 태어났는걸.
+**ROSENTHAL:** Wie denn? Er starb vor meiner Geburt.
+> 어떻게? 내가 태어나기 전에 돌아가셨는걸.
 
 **ROSENTHAL:** Meine Mutter sagte, er habe jeden Freitag das Fabriktor selbst abgeschlossen, damit nichts verloren geht. Diese Ironie lässt mich nicht los.
 > 어머니 말로는 금요일마다 아무것도 잃지 않으려 공장 문을 손수 잠그셨대. 그 아이러니가 나를 놓지 않아.
@@ -657,8 +657,8 @@
 **POHL:** Wegen der Bauarbeiten fährt die Eins nur bis zum Schwedenplatz.
 > 공사 때문에 1번은 슈베덴플라츠까지만 가요.
 
-**POHL:** Dort nehmen Sie die U4, zwei Stationen bis zum Schottenring. Dann ein Stück zu Fuß.
-> 거기서 지하철 4호선으로 두 정거장 가서 쇼텐링에서 내리세요. 그다음 조금 걸으시고요.
+**POHL:** Dort nehmen Sie die U4, eine Station bis zum Schottenring. Dann ein Stück zu Fuß.
+> 거기서 지하철 4호선으로 한 정거장 가서 쇼텐링에서 내리세요. 그다음 조금 걸으시고요.
 
 **PASSANT:** Vielen Dank, das hilft mir. Ich warte schon eine halbe Stunde.
 > 정말 고맙습니다. 벌써 30분째 기다렸어요.
@@ -669,8 +669,8 @@
 **ROSENTHAL:** Also, wie geht's morgen weiter?
 > 그럼 내일은 어떻게 돼?
 
-**HANNA:** Morgen kommt meine Kollegin von der Staatsanwaltschaft Berlin. Wir sehen Aurich wegen des Übergabeverfahrens.
-> 내일 베를린 검찰 동료가 와. 인도 절차 때문에 아우리히를 만나.
+**HANNA:** Morgen kommt meine Kollegin von der Staatsanwaltschaft Berlin. Mit ihr stimmen wir die nächsten Schritte ab.
+> 내일 베를린 검찰 동료가 와. 그와 다음 단계를 조율할 거야.
 
 **POHL:** Dann hat dieser Tag mehr bewirkt, als ich zu hoffen wagte.
 > 그럼 오늘이 내가 바란 것보다 많은 일을 했네.
@@ -722,8 +722,8 @@
 **YUSUF:** Ich lasse eine Suche über unsere alten Berichte laufen. Wenn ich etwas finde, melde ich mich, auch nachts.
 > 옛 보고서 전체에서 검색을 돌릴게. 뭐든 찾으면 한밤중이라도 연락할게.
 
-**HANNA:** Dafür darf ich dich gern hassen, oder?
-> 그럼 날 미워해도 되는 거지?
+**HANNA:** Und wenn es nachts klingelt, darf ich dich dafür hassen, oder?
+> 한밤중에 전화 울리면 널 미워해도 되는 거지?
 
 **HANNA:** Nein, Scherz. Gibt es etwas Neues aus Berlin?
 > 아니, 농담이야. 베를린에서 새 소식 있어?
@@ -741,7 +741,7 @@
 > 그럼 우리보다 한 발 앞서고도 실수했네. 제때 도시를 못 떠났어.
 
 **YUSUF:** Oder er wollte erwischt werden. Judith sagt, Männer wie er reisen selten ohne Plan. Sie kommt morgen früh mit dem Zug nach Wien.
-> 아니면 잡히길 원했거나. 주디트 말로는 그런 남자는 계획 없이 안 다닌대. 내일 아침 기차로 빈에 와.
+> 아니면 잡히길 원했거나. 유디트 말로는 그런 남자는 계획 없이 안 다닌대. 내일 아침 기차로 빈에 와.
 
 **HANNA:** Dann haben wir morgen viel zu tun. Wenn Aurich spricht, muss er auch zu M. Hale etwas sagen. Gute Nacht, Yusuf.
 > 그럼 내일 할 일 많겠네. 아우리히가 말하면 M. 헤일에 대해서도 말해야 할 거야. 잘 자, 유수프.
@@ -802,7 +802,7 @@
 | Wie komme ich in den ersten Stock? | Mit dem Aufzug. | Mit dem Aufzug, gleich rechts. | 2층에는 어떻게 가나요? / 엘리베이터로요. · 바로 오른쪽 엘리베이터로요. |
 | Wie lange dauert die Abschrift? | Etwa eine Stunde. | Das dauert etwa eine Stunde. | 사본은 얼마나 걸려요? / 약 한 시간요. · 약 한 시간 걸려요. |
 | Wann wurde die Gesellschaft aufgelöst? | Im Jahr sechsundneunzig. | Sie wurde neunzehnhundertsechsundneunzig aufgelöst. | 회사는 언제 해산됐죠? / 96년에요. · 1996년에 해산됐어요. |
-| Was möchten Sie trinken? | Ein stilles Wasser. | Ein Glas Weißwein, bitte, trocken. | 뭐 드시겠어요? / 탄산 없는 물요. · 화이트 와인 한 잔, 건조한 걸로요. |
+| Was möchten Sie trinken? | Ein stilles Wasser. | Ein Glas Weißwein, bitte, trocken. | 뭐 드시겠어요? / 탄산 없는 물요. · 화이트 와인 한 잔, 드라이한 걸로요. |
 | Wo hat sie gearbeitet? | Hier im Archiv. | Ehrenamtlich, hier im Archiv. | 어디서 일했어요? / 여기 보관소에서요. · 자원봉사로 여기 보관소에서요. |
 
 ## 화 끝 한 줄 (Cliffhanger)

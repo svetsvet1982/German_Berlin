@@ -13,7 +13,7 @@
 - **KONRAD** — 콘라트 바이스. BND 분석부장. 증거 인계 절차를 챙기고 BfV와의 관할 다툼을 조율한다.
 - **YUSUF** — 유수프 데미르. BND 데이터·사이버 분석가. 농담이 많고 이미지 보정에 능하다.
 - **ALBERS** — Dr. 요나스 알버스. BND 감정 연구원. 정확하고 꼼꼼하며 한나·유수프와 du.
-- **PAUL** — 파울 하르트만. 연방헌법보호청(BfV) 방첩 담당. 명부 사본을 요구한다.
+- **PAUL** — 폴 하르트만. 연방헌법보호청(BfV) 방첩 담당. 명부 사본을 요구한다.
 - **APOTHEKERIN** — 약국의 약사.
 - **KELLNERIN** — 카페 종업원.
 - **KANTINENKRAFT** — 구내식당 직원.
@@ -587,7 +587,7 @@
 > 물론이죠. 베커 씨가 내일 아침 열람실에서 그 서류들을 보여 드릴 겁니다. 두 분 모두 감사합니다, 건설적이었어요.
 
 **HANNA:** Paul, hast du noch zehn Minuten? Lass uns das ohne Sakko, Schreiben und Siezen fortsetzen, in einem Café um die Ecke.
-> 파울, 십 분 더 있어? 이어서는 정장도 공문도 존댓말도 없이, 모퉁이 카페에서 얘기하자.
+> 폴, 십 분 더 있어? 이어서는 정장도 공문도 존댓말도 없이, 모퉁이 카페에서 얘기하자.
 
 **PAUL:** Gern. Ich habe seit dem Frühstück nichts getrunken außer Leitungswasser.
 > 좋아. 아침 이후로 수돗물밖에 안 마셨어.
@@ -605,7 +605,7 @@
 > 바로 가져다 드릴게요.
 
 **HANNA:** Also, Paul, nur wir zwei. Das Schreiben hast du doch nicht wegen der Zahlen mitgebracht. Warum bist du wirklich gekommen?
-> 자, 파울, 우리 둘뿐이야. 공문을 가져온 건 숫자 때문이 아니잖아. 오늘 진짜로 왜 온 거야?
+> 자, 폴, 우리 둘뿐이야. 공문을 가져온 건 숫자 때문이 아니잖아. 오늘 진짜로 왜 온 거야?
 
 **PAUL:** Du hast recht. Das Schreiben kam von oben, aber ich bin aus einem anderen Grund hier.
 > 맞아. 공문은 위에서 온 거지만, 내가 온 건 다른 이유야.
@@ -652,7 +652,7 @@
 ## Szene 9 — Hannas Büro · BND 한나의 사무실, 같은 저녁
 
 **HANNA:** Konrad, hast du eine Minute? Ich wollte dir kurz Bescheid sagen, wie es mit Paul gelaufen ist.
-> 콘라트, 잠깐 시간 돼요? 파울과 어떻게 됐는지 짧게 알려 드리고 싶어서요.
+> 콘라트, 잠깐 시간 돼요? 폴과 어떻게 됐는지 짧게 알려 드리고 싶어서요.
 
 **KONRAD:** Aber natürlich. Du hast mich vorhin sehr elegant aus der Sache heraus und gleichzeitig hineinmanövriert.
 > 물론이지. 아까 나를 아주 우아하게 이 일에서 빼냈다가 도로 끌어들였더구나.
@@ -664,7 +664,7 @@
 > 카페는 어땠니?
 
 **HANNA:** Aufschlussreich. Bei Paul im Haus sickern Informationen durch.
-> 알찼어요. 파울 기관에서는 정보가 새고 있대요.
+> 알찼어요. 폴 기관에서는 정보가 새고 있대요.
 
 **KONRAD:** Ach, tatsächlich?
 > 아, 정말이야?

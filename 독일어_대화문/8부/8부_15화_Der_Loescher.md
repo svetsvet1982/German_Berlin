@@ -20,16 +20,16 @@
 
 ## Szene 1 — Deutsches Konsulat Riga, Sicherheitsraum, früher Morgen · 리가 독일 영사관 보안실, 이른 아침
 
-**YUSUF:** Guten Morgen, ihr drei. Ich habe halt die Nacht durchgearbeitet.
+**YUSUF:** Guten Morgen, ihr drei. Ich habe die Nacht durchgearbeitet.
 > 좋은 아침, 세 분. 밤새 작업했어요.
 
-**YUSUF:** Ich habe die Freigabekette rekonstruiert, ja.
+**YUSUF:** Ich habe die Freigabekette rekonstruiert.
 > 승인 사슬을 복원했어요.
 
 **HANNA:** Dann erklär mal, Schritt für Schritt.
 > 그럼 단계별로 설명해 줘.
 
-**YUSUF:** Gern. Jeder Löschlauf hat vier Stufen.
+**YUSUF:** Gern. Jeder Löschlauf hat eigentlich vier Stufen.
 > 좋아요. 삭제 작업은 네 단계예요.
 
 **YUSUF:** Also: Erstens der Antrag, zweitens die Prüfung, drittens die Freigabe, viertens die Ausführung.
@@ -51,7 +51,7 @@
 > 실행은 밤에 원격 유지보수로 해요.
 
 **JUDITH:** Und Stufe drei? Was heißt bei dir „nicht lesbar“?
-> 그럼 3단계는요? 당신이 말하는 「읽을 수 없다」는 무슨 뜻이죠?
+> 그럼 3단계는요? 「읽을 수 없다」는 게 정확히 무슨 뜻이죠?
 
 **JUDITH:** Fehlt der Eintrag, oder wurde er unkenntlich gemacht? Das ist für die Beweislage ein großer Unterschied.
 > 기재가 없는 건가요, 알아볼 수 없게 만든 건가요? 증거 상황에는 큰 차이예요.
@@ -92,8 +92,8 @@
 **YUSUF:** Zufall eher nicht. Zeitlich liegen Jahre dazwischen, aber es ist dasselbe Netzsegment.
 > 우연일 가능성은 낮아요. 시간상 몇 년 차이지만 같은 네트워크 구간이에요.
 
-**PAUL:** Gut, wir bauen sie gemeinsam auf.
-> 좋아요, 함께 쌓아 갑니다.
+**PAUL:** Gut, dann bauen wir die Kette gemeinsam auf.
+> 좋아요, 그럼 사슬을 함께 쌓아 가죠.
 
 **HANNA:** Eine Frage noch, Yusuf. Kann es ein Hackerangriff gewesen sein?
 > 유수프, 하나만 더. 해킹 공격이었을 수도 있어?
@@ -125,9 +125,9 @@
 > 안녕하세요, 브론스카 박사님. 와 주셔서 기뻐요.
 
 **HANNA:** Darf ich vorstellen? Judith Maier vom Justizministerium und Paul Hartmann vom Verfassungsschutz.
-> 소개할게요. 법무부의 주디트 마이어와 헌법보호청의 파울 하르트만입니다.
+> 소개할게요. 법무부의 유디트 마이어와 헌법보호청의 폴 하르트만입니다.
 
-**WRONSKA:** Ich habe die Nacht überlegt, ehrlich.
+**WRONSKA:** Ich habe die ganze Nacht nachgedacht.
 > 밤새 정말 곰곰이 생각했어요.
 
 **WRONSKA:** Da ist mir ein Argument für das Gespräch mit Herrn Kellner eingefallen.
@@ -179,7 +179,7 @@
 > 절차 뒤에 숨는 건 자기가 직접 행동한 게 아니라는 느낌 때문이에요.
 
 **HANNA:** Das ist ein wichtiger Hinweis. Dann greifen wir ihn nicht an.
-> 중요한 지적이에요. 그럼 그를 공격하지 말아요.
+> 중요한 지적이에요. 그럼 그를 공격하지 않기로 해요.
 
 **HANNA:** Wir nehmen ihm die Verfahren weg, Schritt für Schritt.
 > 절차를 한 걸음씩 걷어 내는 거예요.
@@ -190,7 +190,7 @@
 ## Szene 3 — Gesicherte Videoverbindung, Beginn · 보안 화상 연결, 시작
 
 **PAUL:** Herr Kellner, guten Tag. Mein Name ist Paul Hartmann, Bundesamt für Verfassungsschutz.
-> 켈너 씨, 안녕하세요. 연방헌법보호청의 파울 하르트만입니다.
+> 켈너 씨, 안녕하세요. 연방헌법보호청의 폴 하르트만입니다.
 
 **PAUL:** Neben mir sitzen Frau Maier vom Justizministerium und Frau Becker, die Sie ja kennen.
 > 옆에는 법무부의 마이어 씨와 아시는 베커 씨가 있습니다.
@@ -272,7 +272,7 @@
 **KELLNER:** Keine Originale, also war es möglich.
 > 원본이 아니니 가능했습니다.
 
-**HANNA:** Möglich, aber war sie auch zulässig? Frau Wrońska ist heute bei uns.
+**HANNA:** Möglich, aber war es auch zulässig? Frau Wrońska ist heute bei uns.
 > 가능했지만 허용되었습니까? 브론스카 박사님이 오늘 함께 계십니다.
 
 **HANNA:** Sie sagt, auch Kopien können unter die Anbietungspflicht fallen.
@@ -317,11 +317,11 @@
 **YUSUF:** Dann belege ich etwas, das ich belegen kann.
 > 그럼 제가 입증할 수 있는 걸 말씀드리죠.
 
-**YUSUF:** Am zweiten Mai 2015 wurde ein Eintrag zur Familie Vaitkus gelöscht, knapp sieben Wochen nach dem Antrag der Familie.
-> 2015년 5월 2일 바이트쿠스 가족의 기재가 삭제됐습니다. 가족의 신청 7주가 채 안 된 때였어요.
+**YUSUF:** Am zweiten Mai 2015 wurde ein Eintrag zur Familie Vaitkus gelöscht, gut sieben Wochen nach dem Antrag der Familie.
+> 2015년 5월 2일 바이트쿠스 가족의 기재가 삭제됐습니다. 가족의 신청 후 7주가 조금 넘은 때였어요.
 
-**YUSUF:** Schon sieben Wochen nach dem Antrag, mit Ihrem Kürzel, um zwei Uhr vierzehn nachts.
-> 신청 7주 만에, 귀 부서 약어로, 새벽 2시 14분에요.
+**YUSUF:** Mit Ihrem Kürzel, um zwei Uhr vierzehn nachts.
+> 귀 부서 약어로, 새벽 2시 14분에요.
 
 **KELLNER:** Das kann ich ohne Unterlagen nicht bestätigen.
 > 서류 없이는 확인할 수 없습니다.
@@ -329,8 +329,8 @@
 **KELLNER:** Ein Kürzel heißt nicht, dass ich selbst um die Uhrzeit am Rechner saß.
 > 약어가 있다고 제가 그 시각에 직접 컴퓨터 앞에 앉았다는 뜻은 아닙니다.
 
-**HANNA:** Das unterstelle ich auch nicht, klar. Aber ein Kürzel, das einhundertneunzehnmal im selben Muster auftaucht, setzt jemand, der das Muster kennt.
-> 저도 단정하진 않아요. 하지만 같은 양상으로 119번 나오는 약어는 그 양상을 아는 사람이 붙입니다.
+**HANNA:** Das unterstelle ich auch nicht, klar. Aber ein Kürzel, das einhundertneunzehnmal im selben Muster auftaucht, wird von jemandem gesetzt, der das Muster kennt.
+> 저도 단정하지는 않습니다. 하지만 같은 양상으로 119번 나오는 약어는 그 양상을 아는 사람이 붙입니다.
 
 **HANNA:** Herr Kellner, ganz ruhig und ohne Vorwurf: Hatten Sie nie Zweifel?
 > 켈너 씨, 비난 없이 조용히 묻겠습니다. 의심이 든 적은 없습니까?
@@ -355,7 +355,7 @@
 **PAUL:** Wussten Sie eigentlich, dass die Familien jahrelang erfolglos Auskunft verlangt haben?
 > 가족들이 몇 년 동안 정보를 요구했지만 실패했다는 걸 아셨습니까?
 
-**KELLNER:** Davon habe ich später erfahren.
+**KELLNER:** Davon habe ich ja erst später erfahren.
 > 그 사실은 나중에 알았습니다.
 
 **HANNA:** Wann später? Nach der ersten Löschung oder nach der letzten?
@@ -367,7 +367,7 @@
 **JUDITH:** Herr Kellner, eine bewusste Unterlassung der Remonstration wiegt im Beamtenrecht schwer.
 > 켈너 씨, 공무원법에서 이의 제기를 의도적으로 하지 않은 것은 무겁게 평가됩니다.
 
-**JUDITH:** Wussten Sie, dass Ansprüche Dritter vereitelt wurden, und schwiegen, ist das doch keine Nebensache.
+**JUDITH:** Wenn Sie wussten, dass Ansprüche Dritter vereitelt wurden, und geschwiegen haben, ist das keine Nebensache.
 > 제3자의 청구가 좌절됨을 알고도 침묵했다면 사소한 문제가 아닙니다.
 
 **KELLNER:** Ich habe mich auf die Rechtmäßigkeit der Anweisung verlassen.
@@ -394,7 +394,7 @@
 **HANNA:** Die Zeile, die 2015 gelöscht wurde, hat ihrer Familie den Zugang zur Entschädigung versperrt.
 > 2015년에 지워진 그 줄이 가족의 보상 청구를 막았습니다.
 
-**KELLNER:** Das war nicht das Ziel.
+**KELLNER:** Das war doch nicht das Ziel.
 > 그것이 목표는 아니었습니다.
 
 **HANNA:** Was war denn dann das Ziel?
@@ -406,7 +406,7 @@
 **KELLNER:** Ich folgte nur einer Vorgabe.
 > 지침을 따랐을 뿐입니다.
 
-**PAUL:** Das ist Ihr gutes Recht, ja. Aber das Protokoll soll festhalten, dass die Frage unbeantwortet blieb.
+**PAUL:** Das ist Ihr gutes Recht. Aber das Protokoll soll festhalten, dass die Frage unbeantwortet blieb.
 > 정당한 권리입니다. 하지만 그 질문이 답변되지 않았음을 기록에 남겨야 합니다.
 
 **PAUL:** Frau Maier, bitte vermerken Sie das.
@@ -438,11 +438,11 @@
 **HANNA:** Simon Rubin, geboren 1929, ihr Sohn.
 > 시몬 루빈, 1929년생, 그들의 아들.
 
-**HANNA:** Also: Vilis Krastiņš, geboren 1908, Fuhrmann. Er lieh den Rubins im Herbst ein Fuhrwerk.
-> 빌리스 크라스티니시, 1908년생, 마부. 그해 가을 루빈 가족에게 마차를 빌려줬어요.
+**HANNA:** Dann Vilis Krastiņš, geboren 1908, Fuhrmann. Er lieh den Rubins im Herbst ein Fuhrwerk.
+> 빌리스 크라스티니시, 1908년생, 마부. 가을에 루빈 가족에게 마차를 빌려줬습니다.
 
 **HANNA:** Elza Lapiņa, die Hebamme, die Frau Wrońska eben genannt hat.
-> 방금 브론스카 박사님이 말한 산파 엘자 라피냐.
+> 방금 브론스카 박사님이 말씀하신 산파 엘자 라피냐.
 
 **HANNA:** Sie steht in der Zeile darunter, mit dem Vermerk: hat versucht zu helfen.
 > 바로 아래 줄에 도우려 했다는 비고와 함께 있습니다.
@@ -456,11 +456,11 @@
 **HANNA:** Ona Vaitkienė, geboren 1908. Jonas Vaitkus, geboren 1932.
 > 오나 바이트키에네, 1908년생. 요나스 바이트쿠스, 1932년생.
 
-**HANNA:** Ihr Urenkel Andrius kennt diese Namen ein Leben lang, aber nur vom Hörensagen.
-> 증손자 안드리우스는 평생 이 이름들을 들었지만 구전으로만 알았어요.
+**HANNA:** Deren Urenkel Andrius kennt diese Namen ein Leben lang, aber nur vom Hörensagen.
+> 증손자 안드리우스는 평생 이 이름들을 들었지만 구전으로만 알았습니다.
 
 **HANNA:** Das ist nur eine Seite.
-> 이건 한 쪽일 뿐이에요.
+> 이건 한 쪽일 뿐입니다.
 
 **HANNA:** Jede ging denselben Weg: Antrag, Prüfung, Freigabe, Ausführung.
 > 모두 같은 길을 갔습니다. 신청, 검토, 승인, 실행.
@@ -468,7 +468,7 @@
 **WRONSKA:** Darf ich mal kurz etwas sagen?
 > 제가 잠깐 말해도 될까요?
 
-**WRONSKA:** Wer Namen löscht, der tut, tut den Toten etwas an, aber vor allem den Lebenden.
+**WRONSKA:** Wer Namen löscht, tut den Toten etwas an, aber vor allem den Lebenden.
 > 이름을 지우는 사람은 죽은 이들에게, 무엇보다 산 사람들에게 해를 입힙니다.
 
 **WRONSKA:** Denn die erben die Lücke.
@@ -486,8 +486,8 @@
 **WRONSKA:** Ich verstehe Menschen, die unter Druck falsch entscheiden.
 > 압박 속에서 잘못 결정하는 사람들은 이해합니다.
 
-**WRONSKA:** Aber zehn Jahre lang sind halt ist keine Entscheidung im Affekt, sondern eine Haltung.
-> 하지만 10년은 충동적 결정이 아니라 하나의 태도입니다.
+**WRONSKA:** Aber zehn Jahre lang dasselbe zu tun, ist keine Entscheidung im Affekt, sondern eine Haltung.
+> 하지만 10년 동안 같은 일을 하는 건 충동적 결정이 아니라 하나의 태도입니다.
 
 **KELLNER:** Ich habe …
 > 저는…
@@ -510,7 +510,7 @@
 **HANNA:** Sie sprechen von einer höheren Stelle. Im Dienst, im Ministerium oder außerhalb?
 > 상급이라고 하셨죠. 기관 안입니까, 부처입니까, 바깥입니까?
 
-**KELLNER:** Es war keine Stelle, die ich hätte hinterfragen können.
+**KELLNER:** Es war ja keine Stelle, die ich hätte hinterfragen können.
 > 제가 의문을 제기할 수 있는 자리는 아니었습니다.
 
 **KELLNER:** Wer solche Freigaben erteilt, tut das nicht auf Nachfrage.
@@ -527,7 +527,7 @@
 **KELLNER:** Die Anweisung kam über einen geschützten Kanal.
 > 지시는 보호된 채널로 왔습니다.
 
-**KELLNER:** Sie trug eine Signatur, ja.
+**KELLNER:** Sie trug eine Signatur.
 > 서명이 있었습니다.
 
 **KELLNER:** Ich habe mich auf die Signatur verlassen, wie jeder in meiner Position.
@@ -548,14 +548,14 @@
 **PAUL:** Glauben Sie ernsthaft, dass ein Verfahren das als Entlastung versteht?
 > 정말로 절차에서 그게 면책으로 받아들여질 거라 믿으십니까?
 
-**KELLNER:** Ich war ein Rädchen, nichts weiter.
+**KELLNER:** Ich war eben nur ein Rädchen, nichts weiter.
 > 저는 톱니바퀴였을 뿐입니다.
 
 **KELLNER:** Wer das Getriebe gebaut hat, müssen Sie anderswo fragen.
-> 기어를 누가 만들었는지는 다른 곳에 물으셔야 합니다.
+> 그 기계를 누가 만들었는지는 다른 곳에 물으셔야 합니다.
 
-**HANNA:** Wo denn? Nur nach dem Ort.
-> 어디죠? 장소만 묻습니다.
+**HANNA:** Wo denn? Ich frage nur nach dem Ort.
+> 어디죠? 장소만 묻는 겁니다.
 
 **KELLNER:** Die Schlüssel zu den Freigaben liegen in Berlin.
 > 승인의 열쇠는 베를린에 있습니다.
@@ -572,7 +572,7 @@
 **KELLNER:** Das beantworte ich in diesem Rahmen nicht.
 > 이 자리에서는 답하지 않겠습니다.
 
-**KELLNER:** Also, ich äußere mich schriftlich, sobald ich anwaltlich beraten bin. Ich beende die Befragung hiermit.
+**KELLNER:** Ich äußere mich schriftlich, sobald ich anwaltlich beraten bin. Ich beende die Befragung hiermit.
 > 변호사 조언 후 서면으로 진술하겠습니다. 이로써 신문을 끝내고자 합니다.
 
 **PAUL:** Das ist Ihr Recht. Ich beantrage aber, Sie vorläufig von allen Aufgaben in Registratur und Geheimschutz zu entbinden.
@@ -597,7 +597,7 @@
 > 대화 종료, 14시 51분.
 
 **JUDITH:** Die Aufzeichnung wird gesichert. Alle Anwesenden zeichnen das Protokoll gegen.
-> 녹취는 보전되고 참석자 모두가 기록에 부서합니다.
+> 녹취는 보전되고 참석자 모두가 기록에 연서합니다.
 
 ## Szene 8 — Flughafen Riga, Check-in · 리가 공항 체크인 카운터, 저녁
 
@@ -607,8 +607,8 @@
 **WRONSKA:** Guten Abend, nach Warschau, bitte. Ich habe einen Koffer und einen schweren Karton.
 > 안녕하세요, 바르샤바행이에요. 가방 하나와 무거운 상자 하나요.
 
-**WRONSKA:** Ich habe wohl mehr Papier gesammelt.
-> 종이를 더 모았나 봐요.
+**WRONSKA:** Ich habe wohl mehr Papier gesammelt, als ich dachte.
+> 생각보다 종이를 더 모았나 봐요.
 
 **SCHALTER:** Der Koffer geht klar, einundzwanzig Kilo.
 > 가방은 21킬로로 문제없어요.
@@ -637,8 +637,8 @@
 **HANNA:** Der ist schwer und unwichtig, ehrlich.
 > 그건 무겁고 솔직히 안 중요해요.
 
-**WRONSKA:** Das ist freundlich, danke. Entschuldigung, für sieben Kilo Papier zahle ich nicht gern.
-> 친절하세요, 감사합니다. 저기, 종이 7킬로 값은 내고 싶지 않아서요.
+**WRONSKA:** Das ist freundlich, danke. Für sieben Kilo Papier zahle ich nämlich nicht gern.
+> 친절하세요, 감사합니다. 종이 7킬로 값은 정말 내고 싶지 않았거든요.
 
 **WRONSKA:** Dann stimmt es jetzt, oder?
 > 이제 맞는 거죠?
@@ -658,7 +658,7 @@
 **SCHALTER:** Hier ist Ihre Bordkarte, Gate vier. Boarding beginnt in fünfundvierzig Minuten.
 > 여기 탑승권이에요, 4번 게이트. 45분 후 탑승이 시작됩니다.
 
-**WRONSKA:** Danke sehr, ach. Hanna, Sie haben diese Woche mehr getragen, als in einen Koffer passt.
+**WRONSKA:** Danke sehr. Hanna, Sie haben diese Woche mehr getragen, als in einen Koffer passt.
 > 감사합니다. 한나 씨, 이번 주에 가방에 안 들어갈 만큼 많이 짊어졌어요.
 
 **WRONSKA:** Ich biete Ihnen das Du an.
@@ -673,11 +673,11 @@
 **WRONSKA:** Dann sind wir uns einig. Ich hinterlege die Kopien in unserem Institut und lasse sie bei einem Notar siegeln.
 > 그럼 합의됐네. 사본은 우리 연구소에 두고 공증인에게 봉인할게.
 
-**WRONSKA:** So gibt es mindestens drei Sätze: in Riga, in Vilnius und in Warschau.
-> 그러면 리가, 빌뉴스, 바르샤바에 적어도 세 벌이 남아.
+**WRONSKA:** So gibt es mindestens drei Kopiensätze: in Riga, in Vilnius und in Warschau.
+> 그러면 리가, 빌뉴스, 바르샤바에 적어도 사본 세 벌이 남아.
 
 **HANNA:** Ach, das beruhigt mich. Gute Reise!
-> 아, 안심이야. 좋은 여행!
+> 아, 안심이에요. 좋은 여행 되세요!
 
 ## Szene 9 — Abflughalle, Telefonat mit Konrad · 출발 홀, 콘라트와의 통화
 
@@ -688,7 +688,7 @@
 > 진전이 있다고 들었어. 안전하니?
 
 **HANNA:** Ja, ich bin am Flughafen, sicher.
-> 네, 공항에서 안전하게 있어요.
+> 네, 공항이고 안전해요.
 
 **HANNA:** Es war ein langer Tag, aber ein wichtiger.
 > 긴 하루였지만 중요한 날이었어요.
@@ -703,7 +703,7 @@
 > 고마워요. 언제 비행기를 탈 수 있을지는 몰라요. 조건이 계속 유효해요.
 
 **HANNA:** Judith kümmert sich um die Genehmigung. Sobald ich einen Termin habe, schreibe ich dir.
-> 주디트가 허가를 알아보고 있어요. 일정이 잡히면 연락할게요.
+> 유디트가 허가를 알아보고 있어요. 일정이 잡히면 연락할게요.
 
 **KONRAD:** Gut. Pass auf dich auf, du bist mir wichtiger als jede Akte.
 > 좋아. 몸조심해, 너는 내게 어떤 기록보다 중요해.
@@ -711,31 +711,31 @@
 **HANNA:** Ich weiß, Konrad. Danke, wir sprechen uns bald, versprochen.
 > 알아요, 콘라트. 고마워요, 곧 이야기해요, 약속해요.
 
-## Szene 10 — Abflughalle, später, mit Yusuf, Paul und Judith · 출발 홀, 이어서 유수프·파울·주디트와
+## Szene 10 — Abflughalle, später, mit Yusuf, Paul und Judith · 출발 홀, 이어서 유수프·폴·유디트와
 
-**YUSUF:** Paul und Judith holen noch Kaffee.
-> 파울과 주디트는 커피 사러 갔어.
+**YUSUF:** Paul und Judith kommen gerade mit dem Kaffee zurück, die beiden sollten das hören.
+> 폴과 유디트가 커피 들고 막 돌아오고 있어요. 두 분도 들어야 해요.
 
 **HANNA:** Was ist denn los, Yusuf?
 > 무슨 일이야, 유수프?
 
-**YUSUF:** Ich habe den Datenträger eingegrenzt, ja.
-> 저장 장치의 범위를 좁혔어.
+**YUSUF:** Ich habe den Datenträger eingegrenzt.
+> 저장 장치의 범위를 좁혔어요.
 
 **YUSUF:** Die Signatur gehört ja zu einer Schlüsselgruppe, die nur auf Hardware-Token liegt. Es gibt vier davon in Berlin.
-> 서명은 하드웨어 토큰으로만 발급되는 키 그룹 거야. 베를린에 네 개 있어.
+> 서명은 하드웨어 토큰으로만 발급되는 키 그룹 거예요. 베를린에 네 개 있어요.
 
 **PAUL:** Und wo liegen die Token denn?
 > 그럼 토큰은 어디에 있죠?
 
 **YUSUF:** Drei im Zentralen Tresor der Registratur.
-> 세 개는 등록실 중앙 금고에요.
+> 세 개는 등록실 중앙 금고에 있어요.
 
-**YUSUF:** Er ist halt ein persönlicher Funktionsschlüssel und liegt laut Verzeichnis am Arbeitsplatz, in einer Schreibtischschublade.
-> 개인 기능 키라서 목록상 근무 책상, 서랍에 있어요.
+**YUSUF:** Der vierte ist ein persönlicher Funktionsschlüssel und liegt laut Verzeichnis am Arbeitsplatz, in einer Schreibtischschublade.
+> 네 번째는 개인 기능 키라서 목록상 근무 책상, 서랍에 있어요.
 
 **HANNA:** Dann brauchen wir eine Anordnung zur Sicherstellung, bevor jemand merkt, dass wir es wissen. Judith, wie schnell geht das?
-> 그럼 누가 알아채기 전에 보전 명령이 필요해. 주디트, 얼마나 빨리 돼?
+> 그럼 누가 알아채기 전에 보전 명령이 필요해. 유디트, 얼마나 빨리 돼?
 
 **JUDITH:** Ich habe schon mit der Bundesanwaltschaft telefoniert. Sie erlässt eine Sicherstellungsanordnung für Kellners Arbeitsplatz und den Tresor.
 > 이미 연방검찰과 통화했어. 켈너의 근무 공간과 금고에 보전 명령이 나올 거야.
@@ -753,7 +753,7 @@
 > 그럼 난 베를린으로 갈게, 당연하지.
 
 **PAUL:** Mein Amt begleitet dich offiziell. Judith hat die Genehmigung heute Nachmittag beantragt.
-> 우리 기관이 공식 동행할게. 주디트가 오후에 허가를 신청했어.
+> 우리 기관이 공식 동행할게. 유디트가 오후에 허가를 신청했어.
 
 **JUDITH:** Gerade eben: Reise erlaubt, drei Tage.
 > 방금: 여행 허가, 3일이야.
@@ -766,8 +766,6 @@
 
 **HANNA:** Vielleicht an einem Schreibtisch, den ich schon gesehen habe. Ich hoffe doch, ich irre mich.
 > 어쩌면 내가 본 적 있는 책상이야. 내가 틀렸으면 좋겠어.
-
-
 
 ## Schlüsselausdrücke (핵심 표현)
 
@@ -784,7 +782,7 @@
 | 9 | jemanden von den Aufgaben entbinden | 누군가를 업무에서 배제하다 |
 | 10 | die Zugänge sperren | 접근 권한을 차단하다 |
 | 11 | eine Sicherstellungsanordnung erlassen | 보전 명령을 내리다 |
-| 12 | ein Protokoll gegenzeichnen | 기록에 부서(副署)하다 |
+| 12 | ein Protokoll gegenzeichnen | 기록에 연서하다 |
 | 13 | Übergepäck bezahlen | 초과 수하물 요금을 내다 |
 | 14 | das Du anbieten | 말을 놓자고 제안하다 |
 | 15 | in der Schublade liegen | 서랍 안에 있다 |

@@ -14,6 +14,7 @@
 - **POHL** — Lisl Pichler, 빈의 변호사(70대), 전후 도피 경로 자금의 마지막 수탁자. 느리고 품위 있는 Sie.
 - **KELLER** — Marlies Keller, 취리히 연방 검사. 화상 연결로 참여. 한나와 du.
 - **AUSKUNFT** — 중앙역 안내소 직원.
+- **PASSANTIN** — 링 정류장에서 길을 알려 주는 행인.
 - **KELLNER** — 묘지 근처 카페의 종업원.
 
 ## Szene 1 — Wien Hauptbahnhof, Auskunft · 빈 중앙역 안내소, 이른 오전
@@ -21,10 +22,10 @@
 **HANNA:** Wie komme ich denn zur Oper?
 > 오페라 극장은 어떻게 가죠?
 
-**AUSKUNFT:** Doch, nehmen Sie einfach die D.
-> 그럼요, 그냥 D선을 타세요.
+**AUSKUNFT:** Am besten nehmen Sie einfach die D.
+> 그냥 D선을 타시는 게 제일 좋아요.
 
-**AUSKUNFT:** Sie fährt am Ring entlang. An der Oper steigen Sie aus.
+**AUSKUNFT:** Sie fährt ja am Ring entlang. An der Oper steigen Sie aus.
 > 링을 따라 가요. 오페라에서 내리시면 돼요.
 
 **HANNA:** Dauert das lange?
@@ -39,17 +40,17 @@
 **AUSKUNFT:** Den Einzelfahrschein gibt's dort am Automaten.
 > 1회권은 저기 자판기에서 파세요.
 
-**AUSKUNFT:** Dann lohnt sich die 24-Stunden-Karte, ja.
-> 그럼 24시간권이 이득이죠, 네.
+**AUSKUNFT:** Bleiben Sie länger, lohnt sich die 24-Stunden-Karte.
+> 오래 계시면 24시간권이 이득이에요.
 
 **HANNA:** Zwei Tage, also zweimal die Karte.
 > 이틀이니까 표를 두 장 사야겠네요.
 
 **HANNA:** Muss ich sie irgendwo entwerten?
-> 어디서 개표해야 하나요?
+> 어디서 표를 찍어야 하나요?
 
 **AUSKUNFT:** Am Automaten gilt sie sofort. Sonst eben vorher entwerten.
-> 자판기 표는 바로 유효해요. 아니면 먼저 개표하세요.
+> 자판기 표는 바로 유효해요. 아니면 먼저 찍으세요.
 
 **HANNA:** Ach so, danke. Und wo finde ich einen Aufzug zur Haltestelle?
 > 아, 고마워요. 그리고 정류장으로 가는 엘리베이터는 어디 있죠?
@@ -93,10 +94,10 @@
 > 그럼 저한테는 무슨 뜻이죠?
 
 **GRUBER:** Sie sind als Begleitperson zugelassen.
-> 수사관 동행인으로 허용됩니다.
+> 동행인으로 허용됩니다.
 
-**HANNA:** Darf ich sie also selbst befragen?
-> 그럼 제가 직접 신문해도 되나요?
+**HANNA:** Darf ich die Zeugin also selbst befragen?
+> 그럼 제가 증인을 직접 신문해도 되나요?
 
 **GRUBER:** Nein. Die Vernehmung führt ein Staatsanwalt oder ein ermittelnder Beamter.
 > 아니요. 신문은 검사나 수사관이 합니다.
@@ -110,7 +111,7 @@
 **GRUBER:** Das ist der Preis: Nur so bleibt die Aussage vor Gericht verwertbar.
 > 그게 대가입니다. 그래야 진술이 법정에서 증거로 쓰여요.
 
-**HANNA:** Dann reiche ich sie schriftlich ein, damit nichts unterbrochen wird.
+**HANNA:** Dann reiche ich meine Fragen also schriftlich ein, damit nichts unterbrochen wird.
 > 그럼 질문을 서면으로 내서 끊김이 없게 할게요.
 
 **GRUBER:** Gut. Der Staatsanwalt entscheidet über Auswahl und Reihenfolge.
@@ -128,7 +129,7 @@
 **GRUBER:** Was Sie uns geben, geben wir nicht ohne Ihre Zustimmung weiter. Umgekehrt genauso.
 > 주신 정보는 동의 없이 제3자에게 넘기지 않아요. 반대로도 마찬가지고요.
 
-**HANNA:** Dann halten wir jede Weitergabe eben schriftlich fest.
+**HANNA:** Dann halten wir jede Weitergabe also schriftlich fest.
 > 그럼 넘길 때마다 서면으로 남기죠.
 
 **GRUBER:** Klar, ein Übergabeprotokoll ist Pflicht.
@@ -202,7 +203,7 @@
 **KELLER:** Die Gegenseite war in der Schweiz ja schneller, als uns lieb war.
 > 스위스에선 상대편이 우리가 바란 것보다 빨랐어요.
 
-**GRUBER:** Unsere Anfrage ist aktenkundig, und dort arbeiten viele.
+**GRUBER:** Unsere Anfrage bei der Kammer ist aktenkundig, und dort arbeiten viele.
 > 변호사회 문의는 기록에 있고, 거기엔 사람이 많아요.
 
 **GRUBER:** Ein Leck können wir nicht ausschließen, beobachtet haben wir keins.
@@ -294,8 +295,8 @@
 **GRUBER:** Etwa fünfundvierzig Minuten. Frau Pichler erwartet Sie um halb eins.
 > 45분쯤요. 피히러 씨가 열두 시 반에 기다립니다.
 
-**GRUBER:** Gut. Und keinen Umweg, keine Kaffeepause, die nicht zur Strecke gehört.
-> 좋아요. 경로에 없는 우회나 커피 휴식은 안 됩니다.
+**GRUBER:** Und keinen Umweg, keine Kaffeepause, die nicht zur Strecke gehört.
+> 그리고 경로에 없는 우회나 커피 휴식은 안 됩니다.
 
 **HANNA:** Dann gehe ich los. Handy bitte bereithalten, falls ich abbreche.
 > 출발할게요. 중단할 때를 대비해 휴대폰 준비해 두세요.
@@ -303,7 +304,7 @@
 ## Szene 5 — Ringstraße und Innenstadt · 링과 시내 골목, 한낮
 
 **HANNA:** Entschuldigung, fährt diese Bahn zur Oper?
-> 실례합니다, 이 전차가 오페라로 가나요?
+> 실례합니다, 이 트램이 오페라로 가나요?
 
 **HANNA:** Ich stehe wohl falsch, oder?
 > 제가 잘못 서 있는 것 같은데요?
@@ -333,7 +334,7 @@
 > 동행 둘이 보여요, 한 명은 매점, 한 명은 신호등에 있어요.
 
 **HANNA:** Ich schaue nicht hin. Die Bahn kommt schon.
-> 안 쳐다볼게요. 전차가 곧 와요.
+> 안 쳐다볼게요. 트램이 곧 와요.
 
 **HANNA:** Ich steige in den zweiten Wagen und setze mich nach hinten.
 > 두 번째 칸에 타서 뒤에 앉을게요.
@@ -378,10 +379,10 @@
 > 한 번은 우연, 두 번은 의심이죠.
 
 **GRUBER:** Dann Brille auf! Kollegin folgt ihm.
-> 그럼 안경 쓰세요! 동료가 쫓아요.
+> 그럼 선글라스 쓰세요! 동료가 쫓아요.
 
 **HANNA:** Brille ist auf. Ich gehe weiter, als wäre nichts.
-> 안경 썼어요. 아무 일 없는 듯 계속 갈게요.
+> 선글라스 썼어요. 아무 일 없는 듯 계속 갈게요.
 
 **GRUBER:** Er biegt Richtung Donaukanal ab. Meine Kollegin hat ihn noch.
 > 도나우 운하 쪽으로 꺾었어요. 동료가 아직 쫓고 있어요.
@@ -499,7 +500,7 @@
 > 처벌은 안 무서워요, 「왜 이렇게 늦었나」라는 질문이 무섭죠.
 
 **HANNA:** Man wird anders fragen: Was können Sie jetzt tun? Und das ist viel.
-> 질문은 다를 거예요. 지금 무엇을 할 수 있느냐고요. 그건 많아요.
+> 질문은 다를 거예요. 지금 무엇을 할 수 있느냐고요. 그리고 그건 꽤 많아요.
 
 **POHL:** Dann stelle ich klar: Das Geld soll nicht an die Kanzlei zurück, nicht in einen Staatshaushalt.
 > 그럼 분명히 할게요. 돈은 사무소로도 국가 예산으로도 가면 안 돼요.
@@ -510,8 +511,8 @@
 **HANNA:** Rechtlich geht das über einen Fonds, den ein Gericht verwaltet.
 > 법적으로는 법원이 관리하는 기금을 거쳐야 해요.
 
-**HANNA:** Die Staatsanwaltschaft kann beschlagnahmen. Aber dafür braucht es ein rechtskräftiges Urteil.
-> 검찰이 압수할 수 있어요. 하지만 확정 판결이 필요해요.
+**HANNA:** Die Staatsanwaltschaft kann sichern. Aber eingezogen wird erst mit einem rechtskräftigen Urteil.
+> 검찰이 동결할 수 있어요. 하지만 몰수는 확정 판결이 있어야 해요.
 
 **POHL:** Dann bitte ausdrücklich in meine Aussage. Ich beantrage, dass in den Akten steht:
 > 그럼 제 진술에 명시해 주세요. 기록에 이렇게 남기길 신청해요.
@@ -546,8 +547,8 @@
 **POHL:** Gern. Schön, dass jemand zuhört.
 > 좋아요. 들어 주는 사람이 있어 좋네요.
 
-**HANNA:** Meine Mutter sagt Ähnliches, hört aber trotzdem zu.
-> 우리 어머니도 비슷하게 말하지만 그래도 들어 주세요.
+**HANNA:** Zuhören ist ja mein Beruf, und ich mache es gern.
+> 듣는 게 제 직업이고, 기꺼이 해요.
 
 **POHL:** Ach, ich habe Hunger, nur Kaffee seit dem Frühstück.
 > 아, 배고파요, 아침 이후 커피뿐이에요.
@@ -590,7 +591,7 @@
 **KELLNER:** Ein großer ist doppelt. Die Melange ist Kaffee mit Milchschaum.
 > 큰 건 더블이에요. 멜랑주는 거품 우유를 넣은 커피고요.
 
-**KELLNER:** Ähnlich wie Milchkaffee bei Ihnen, eben.
+**KELLNER:** Ähnlich wie Milchkaffee bei Ihnen.
 > 그쪽의 밀크 커피와 비슷해요.
 
 **HANNA:** Klingt gut, dann also die Melange.
@@ -602,7 +603,7 @@
 **KELLNER:** Kommt sofort. Gleich oder am Ende?
 > 바로 드릴게요. 지금요, 나중에요?
 
-**POHL:** Klar, am Ende, ich lade ein.
+**POHL:** Am Ende, bitte, ich lade ja ein.
 > 나중에요, 제가 살게요.
 
 **HANNA:** Na dann, danke, gern angenommen.
@@ -644,13 +645,13 @@
 **KELLNER:** So, der kleine Braune, der Apfelstrudel, die Melange und das Schinkenbrot ohne Gurke. Guten Appetit!
 > 자, 작은 브라우너, 사과 슈트루델, 멜랑주, 그리고 오이 뺀 햄 빵입니다. 맛있게 드세요!
 
-**POHL:** Danke schön. Frau Becker, ich habe Sie lange gesiezt, aber ich bin alt.
-> 고마워요. 베커 씨, 오래 존댓말을 썼지만 나이가 들었네요.
+**POHL:** Danke schön. Frau Becker, ich habe Sie den ganzen Tag gesiezt, aber ich bin alt.
+> 고마워요. 베커 씨, 온종일 존댓말을 썼지만 전 나이가 많아요.
 
 **POHL:** Wenn Sie nichts dagegen haben: Hanna und du. Ich bin Lisl.
 > 괜찮다면 한나라고, 말도 놓을게요. 난 리슬이에요.
 
-**HANNA:** Sehr gern, Lisl. Dann bin ich eben Hanna.
+**HANNA:** Sehr gern, Lisl. Dann bin ich also Hanna.
 > 좋아요, 리슬. 그럼 전 그냥 한나예요.
 
 **HANNA:** Und ich lade dich zum Strudel ein, sobald das alles vorbei ist.
@@ -665,10 +666,10 @@
 > 직원이 모든 단계를 촬영하고, 그다음 재고 조사를 합니다.
 
 **POHL:** Gern. Zwölf Ordner, jeder mit Aktenzeichen auf dem Rücken.
-> 그러죠. 폴더 열두 개, 등마다 사건번호가 있어요.
+> 그러죠. 서류철 열두 개, 등마다 사건번호가 있어요.
 
 **POHL:** Der Vertrag liegt im grünen Ordner. Hole ich raus.
-> 계약서는 초록 폴더에 있어요. 꺼낼게요.
+> 계약서는 초록 서류철에 있어요. 꺼낼게요.
 
 **GRUBER:** Auf den Tisch, bitte. Meine Kollegin nummeriert die Seiten, Sie blättern nicht.
 > 탁자에 놓아 주세요. 동료가 쪽수를 매기니 직접 넘기지 마세요.
@@ -724,7 +725,7 @@
 **POHL:** Dazu der Stempel einer englischen Gesellschaft. Ich hielt ihn für Dekoration, aber nun weiß ich es besser.
 > 그리고 영국 회사 도장이요. 장식인 줄 알았는데 이제 알겠어요.
 
-**HANNA:** Dann wollte jemand eben diese Seite.
+**HANNA:** Dann wollte also jemand genau diese Seite.
 > 그럼 누군가 바로 그 쪽을 원한 거네요.
 
 ## Szene 10 — Videoschalte am Abend · 저녁 화상 통화
@@ -774,7 +775,7 @@
 **HANNA:** Heute Nacht sichern wir Zeugin und Unterlagen. Morgen rekonstruieren wir die Seite.
 > 오늘 밤 증인과 서류를 지키고, 내일 그 쪽을 복원하자.
 
-**HANNA:** Eine Seite verschwindet nicht spurlos, klar. Es gibt Kopien, Erinnerungen, Abdrücke.
+**HANNA:** Eine Seite verschwindet ja nicht spurlos. Es gibt Kopien, Erinnerungen, Abdrücke.
 > 한 쪽이 흔적 없이 사라지진 않아. 복사본, 기억, 자국이 남지.
 
 **GRUBER:** Ich organisiere einen Streifenwagen vor der Kanzlei und einen Beamten an ihrer Wohnung.
@@ -810,7 +811,7 @@
 1. Dauert das lange?
    > 오래 걸리나요?
 2. Muss ich sie irgendwo entwerten?
-   > 어디서 개표해야 하나요?
+   > 어디서 표를 찍어야 하나요?
 3. Haben Sie schon gewählt?
    > 고르셨나요?
 4. Und ich lade dich zum Strudel ein, sobald das alles vorbei ist.

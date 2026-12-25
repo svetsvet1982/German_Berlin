@@ -408,13 +408,13 @@
 > 바흐슈츠 엘베라. 그 뒤에 누가 있어?
 
 **YUSUF:** Geschäftsführer ist offiziell ein Frührentner. Aber zwei der Gesellschafter standen früher in den Listen der Alten Kameraden.
-> 대표는 공식적으로 조기 퇴직자야. 그런데 주주 중 둘은 예전에 «옛 동지들» 명단에 올라 있었어.
+> 대표는 공식적으로 조기 퇴직자야. 그런데 주주 중 둘은 예전에 «카메라덴» 명단에 올라 있었어.
 
 **HANNA:** Und?
 > 그리고?
 
 **YUSUF:** Einer davon war 1989 Offizier beim Ministerium für Staatssicherheit in Dresden.
-> 그중 한 명은 1989년에 드레스덴 국가보안부 장교였어.
+> 그중 한 명은 1989년에 드레스덴 슈타지 장교였어.
 
 **HANNA:** Ein Offizier von damals? Kein Zufall.
 > 그때 장교가? 우연일 리 없어.

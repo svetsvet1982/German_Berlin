@@ -735,7 +735,7 @@
 > 좋아, 네 역할에 어울려.
 
 **KONRAD:** Wichtiger ist der Geldweg. Paul bekommt die Mitteilung über den Dienstweg.
-> 더 중요한 건 돈의 흐름이야. Paul에게는 정식 경로로 통보할 거야.
+> 더 중요한 건 돈의 흐름이야. 폴에게는 정식 경로로 통보할 거야.
 
 **HANNA:** Ja, das ist auch klüger.
 > 네, 그게 더 현명하죠.

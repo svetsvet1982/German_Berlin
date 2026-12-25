@@ -5,7 +5,7 @@
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 경쟁 가설 분석(ACH) — 가설 여러 개를 증거 목록과 대조해, 가장 많은 가설을 반박하는 증거를 기준으로 가장 덜 모순되는 가설을 고른다
 - 일상 대화 장면: Szene 7 (판결 뒤 한나·유수프의 저녁 식당 주문·계산), Szene 8 (퇴근 U-Bahn 대화)
-- 이전 화 요약: 변론에서 증거 보관 사슬이 입증되어 장부의 증거능력이 인정되었다. Tessmer는 «코르도네는 우리 서류를 가져가고, 우리는 그들의 돈을 쓴다»고 털어놓고 보험의 존재를 암시한 뒤, 신호어를 뒤섞은 비상 연락을 남기고 사라졌다. 그의 안경만 식탁 위에 남아 있었다.
+- 이전 화 요약: 변론에서 증거 보관 사슬이 입증되어 장부의 증거능력이 인정되었다. Tessmer는 «코르돈는 우리 서류를 가져가고, 우리는 그들의 돈을 쓴다»고 털어놓고 보험의 존재를 암시한 뒤, 신호어를 뒤섞은 비상 연락을 남기고 사라졌다. 그의 안경만 식탁 위에 남아 있었다.
 - 다음 화 후크(5부로): 마지막 송금이 «선거운동 후원 협회»로 향한다.
 
 ## 등장인물
@@ -211,7 +211,7 @@
 > 좋아, 시작해. 대신 불편한 가설에서는 내가 악마의 변호인을 맡을게.
 
 **YUSUF:** Das ist Pauls Art, nett zu sein.
-> 그게 파울식 친절이지.
+> 그게 폴식 친절이지.
 
 **YUSUF:** Hanna, die Tafel ist schon fertig.
 > 한나, 칠판은 준비됐어.
@@ -223,10 +223,10 @@
 > 칸에는 플러스, 마이너스, 아니면 영을 적을 거야.
 
 **HANNA:** Danke. Hypothese eins: Die Kordon benutzt die Alten Kameraden als Werkzeug und steuert sie über Geld und Schutz.
-> 고마워. 가설 1: 코르도네가 알테 카메라덴을 도구로 쓰며 돈과 보호로 조종한다.
+> 고마워. 가설 1: 코르돈가 카메라덴을 도구로 쓰며 돈과 보호로 조종한다.
 
 **HANNA:** Hypothese zwei: Die Alten Kameraden benutzen die Kordon, um ihre Beziehungen und Altlasten zu schützen.
-> 가설 2: 알테 카메라덴이 인맥과 과거의 짐을 보호하려고 코르도네를 이용한다.
+> 가설 2: 카메라덴이 인맥과 과거의 짐을 보호하려고 코르돈를 이용한다.
 
 **HANNA:** Und Hypothese drei: Beide benutzen sich gegenseitig.
 > 그리고 가설 3: 둘이 서로를 이용한다.
@@ -247,7 +247,7 @@
 > A는 구 슈타지 계열 부서로 서류 입수를 확인해요.
 
 **PAUL:** Das spricht auf den ersten Blick für Hypothese eins: Die Kordon zahlt, die Kameraden liefern.
-> 얼핏 보면 가설 1에 유리하군. 코르도네가 지급하고 카메라덴이 납품하니까.
+> 얼핏 보면 가설 1에 유리하군. 코르돈가 지급하고 카메라덴이 납품하니까.
 
 **HANNA:** Nur dass die A-Unterschrift nicht bloß quittiert.
 > 다만 A 서명은 확인만 하는 게 아니에요.
@@ -277,7 +277,7 @@
 > 가능해요. 하지만 협회는 한 번도 반응하지 않았어요.
 
 **HANNA:** Hätte die Kordon alles gesteuert, hätte auch der Verein reagiert. Er gehört ja zum selben Netz.
-> 코르도네가 전부 조종했다면 협회도 반응했겠죠. 같은 망에 속하니까요.
+> 코르돈가 전부 조종했다면 협회도 반응했겠죠. 같은 망에 속하니까요.
 
 **YUSUF:** Dann schreibe ich also bei Hypothese eins ein Minus, bei drei ein Plus.
 > 그럼 가설 1에는 마이너스, 가설 3에는 플러스를 적을게.
@@ -286,7 +286,7 @@
 > 증거 4는 테스머 본인, 클럽하우스에서 한 진술이야.
 
 **HANNA:** Er sagte, die Kordon nehme die Papiere, und die Kameraden verbrauchten das Geld.
-> 코르도네는 서류를 가져가고 카메라덴은 돈을 쓴다고 했어요.
+> 코르돈는 서류를 가져가고 카메라덴은 돈을 쓴다고 했어요.
 
 **HANNA:** Beide haben ja eine Versicherung in der Schublade. Das passt zu keiner einseitigen Hypothese.
 > 서로 상대의 서랍에 보험을 쥐고 있고요. 일방적인 가설과는 맞지 않죠.
@@ -298,7 +298,7 @@
 > 악마의 변호인을 계속 할게. 우리가 카메라덴을 가해자로 보지 않게 일부러 가설 3으로 유도했을 수도 있어.
 
 **KONRAD:** Ein guter Einwand, Paul. Deshalb gewichten wir Beleg vier niedriger.
-> 좋은 반론이다, 파울. 그래서 증거 4는 비중을 낮게 둔다.
+> 좋은 반론이다, 폴. 그래서 증거 4는 비중을 낮게 둔다.
 
 **KONRAD:** Unterschriften lassen sich ja nicht ändern.
 > 서명은 나중에 고칠 수 없지.
@@ -316,7 +316,7 @@
 > 마르쿠아르트는 오늘 아침 이미 알고 있었죠.
 
 **PAUL:** Dann fließen Informationen beiderseits zur Kordon. Aber sie weiß auch Dinge über die Kameraden. Das spricht für gegenseitige Nutzung.
-> 그럼 정보가 양쪽에서 코르도네로 흐르는 거네. 하지만 코르도네도 카메라덴에 관해 아는 게 있어. 상호 이용을 가리키지.
+> 그럼 정보가 양쪽에서 코르돈로 흐르는 거네. 하지만 코르돈도 카메라덴에 관해 아는 게 있어. 상호 이용을 가리키지.
 
 **HANNA:** Sehen wir uns mal die Matrix an.
 > 매트릭스를 보죠.
@@ -352,7 +352,7 @@
 > 둘 다 가설 3으로 설명이 돼요.
 
 **HANNA:** Er arbeitet für die Kordon, hat aber Verbindungen zum Verein. Und der hat eigene Interessen an den Kameraden.
-> 그는 코르도네의 수주자지만 협회와도 연결돼 있고, 협회는 카메라덴에게 자체 이해관계가 있어요.
+> 그는 코르돈의 수주자지만 협회와도 연결돼 있고, 협회는 카메라덴에게 자체 이해관계가 있어요.
 
 **YUSUF:** Dann setze ich ihn mal auf die Liste der Beobachteten. Ich nenne sie die Wartebank.
 > 그럼 지켜보는 목록에 올릴게요. 저는 그걸 대기석이라고 불러요.
@@ -405,7 +405,7 @@
 > 분리된 절차의 대상이 바로 그거야.
 
 **HANNA:** Die Frage ist, wohin das Geld nach der Treuhand ging. Hat die Kordon es ausgegeben oder investiert?
-> 문제는 수탁 이후 그 돈이 어디로 갔느냐죠. 코르도네가 그냥 썼는지, 투자했는지요.
+> 문제는 수탁 이후 그 돈이 어디로 갔느냐죠. 코르돈가 그냥 썼는지, 투자했는지요.
 
 **YUSUF:** Da habe ich schon einen Anfang.
 > 그건 이미 단서를 잡았어요.
@@ -488,7 +488,7 @@
 > 그럼 테스머는요?
 
 **HANNA:** Wenn die Kordon ihn hat, hat sie auch seine Versicherung.
-> 코르도네가 그를 데려갔다면 그의 보험도 그들 손에 있겠죠.
+> 코르돈가 그를 데려갔다면 그의 보험도 그들 손에 있겠죠.
 
 **KONRAD:** Das glaube ich nicht.
 > 난 그렇게 생각하지 않는다.
@@ -841,7 +841,7 @@
 > 나는 유디트에게 보낼 메모를 미리 준비할게.
 
 **YUSUF:** Und Paul? Er sagt sicher, die Spur falle in sein Revier, und spielt wieder den Teufelsadvokaten.
-> 파울은? 헌법보호와 정당 자금 문제니 자기 영역이라고 하면서 또 악마의 변호인을 맡겠지.
+> 폴은? 헌법보호와 정당 자금 문제니 자기 영역이라고 하면서 또 악마의 변호인을 맡겠지.
 
 **HANNA:** Dann soll er mitarbeiten, aber eben nicht allein.
 > 그럼 같이 일하되 혼자서는 안 돼.

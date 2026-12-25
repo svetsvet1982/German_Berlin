@@ -75,8 +75,8 @@
 **KELLNERIN:** Gern, ich sage dem Empfang Bescheid.
 > 그럼요, 프런트에 말해 둘게요.
 
-**KELLNERIN:** Dann frühstücken Sie lieber ordentlich.
-> 그럼 든든히 드세요.
+**KELLNERIN:** Dann haben Sie ja einen vollen Tag.
+> 그럼 오늘 일정이 빡빡하시겠네요.
 
 **HANNA:** Leider ja. Danke für den Müesli-Tipp!
 > 안타깝게도요. 뮤즐리 추천 고마워요!
@@ -132,7 +132,7 @@
 > 맞아. 그 문장을 고수해.
 
 **HANNA:** Und wenn er von einer Kronzeugenregelung anfängt? Das ist doch vermutlich der Kern seines Angebots.
-> 그가 증인 감면 규정을 꺼내면? 아마 그게 그의 제안의 핵심일 텐데.
+> 그가 핵심 증인 제도를 꺼내면? 아마 그게 그의 제안의 핵심일 텐데.
 
 **JUDITH:** Dann sagst du ihm, ob er als Kronzeuge aussagen darf, entscheidet am Ende das Gericht.
 > 그럼 핵심 증인으로 진술할 수 있는지는 결국 법원이 결정한다고 말해.
@@ -152,8 +152,8 @@
 **JUDITH:** Er muss sein Angebot schriftlich über den Verteidiger einreichen. Und vor jeder Vernehmung wird er nach § 136 StPO belehrt.
 > 제안은 변호인을 통해 서면으로 제출해야 한다고 해. 그리고 모든 신문 전에 형사소송법 제136조에 따라 고지받는다고.
 
-**HANNA:** Verstanden. Der Brief war höflich, aber zwischen den Zeilen steht, dass er etwas über meine Mutter weiß.
-> 알겠어. 편지는 공손했지만 행간에는 그가 우리 엄마에 관해 뭔가 안다고 적혀 있었어.
+**HANNA:** Gut. Der Brief war höflich, aber zwischen den Zeilen steht, dass er etwas über meine Mutter weiß.
+> 그래. 편지는 공손했지만 행간에는 그가 우리 엄마에 관해 뭔가 안다고 적혀 있었어.
 
 **JUDITH:** Ärger ist okay. Aber bleib sachlich.
 > 화내는 건 괜찮아. 하지만 침착하게 굴어.
@@ -285,8 +285,8 @@
 **AURICH:** Ich meine die Unterlagen in den Händen Dritter. Die werden eben nicht veröffentlicht.
 > 제3자의 손에 있는 서류 말입니다. 그것은 공개되지 않는다는 거죠.
 
-**HANNA:** Moment, die Unterlagen meiner Mutter liegen doch meines Wissens im Archiv.
-> 잠시만요, 어머니 서류는 제가 알기로 문서 보관소에 있잖습니까.
+**HANNA:** Moment, wo sollen diese Unterlagen denn liegen?
+> 잠시만요, 그 서류가 대체 어디에 있다는 겁니까?
 
 **HANNA:** Von welchen Dritten sprechen Sie? Und in wessen Auftrag halten sie sie zurück?
 > 어떤 제3자를 말씀하시는 건가요? 그리고 누구의 의뢰로 쥐고 있습니까?
@@ -312,8 +312,8 @@
 **AURICH:** Ich schütze die Privatsphäre einer Frau, die in einer Diktatur unter Zwang gehandelt hat. Das sollte in Ihrem Interesse liegen.
 > 독재 체제에서 강압 아래 행동한 한 여성의 사생활을 보호하는 겁니다. 그건 베커 씨의 이익에도 부합해야 합니다.
 
-**HANNA:** Privatsphäre also. Das halte ich für das Protokoll fest. Was ist die zweite Bedingung?
-> 사생활이라, 기록에 남기겠습니다. 두 번째 조건은 무엇입니까?
+**HANNA:** Das halte ich für das Protokoll fest. Was ist die zweite Bedingung?
+> 기록에 남기겠습니다. 두 번째 조건은 무엇입니까?
 
 **AURICH:** Zweitens: Sie verlassen in den kommenden Wochen den Dienst, ruhig und aus persönlichen Gründen. Ihre Zeit im Bundesnachrichtendienst war ehrenvoll. Niemand würde Ihnen einen Vorwurf machen.
 > 둘째, 앞으로 몇 주 안에 조용히 개인적인 사유로 근무를 그만두시는 겁니다. 연방정보부에서의 근무는 명예로웠습니다. 아무도 비난하지 않을 겁니다.
@@ -325,7 +325,7 @@
 > 제 약속을 드리겠습니다. 30년 직업 생활 동안 어긴 적이 없습니다.
 
 **HANNA:** Ihr Wort? Also gut. Und schriftlich?
-> 박사님의 약속이요? 좋아요. 그럼 서면으로는요?
+> 박사님의 약속이요? 좋습니다. 그럼 서면으로는요?
 
 **HANNA:** Wo wird das denn festgehalten? Und wer prüft, ob Sie sich daran halten?
 > 그 약속은 어디에 기록됩니까? 그리고 지키시는지는 누가 확인합니까?
@@ -345,9 +345,6 @@
 **HANNA:** Ein Interessenausgleich also. Dann benennen Sie den Austausch bitte genau.
 > 이익 조정이라, 좋습니다. 그럼 교환 내용을 정확히 말씀해 주세요.
 
-**AURICH:** Genau, ein Ausgleich.
-> 그렇습니다, 조정입니다.
-
 **HANNA:** Wer verzichtet worauf? Und was geschieht, wenn ich im Dienst bleibe?
 > 누가 무엇을 포기합니까? 그리고 제가 근무를 계속하면 어떻게 됩니까?
 
@@ -365,7 +362,7 @@
 **HANNA:** Ich fasse zusammen: Sie bieten eine umfassende Aussage zu den Zuger Gesellschaften an.
 > 요약합니다. 박사님은 추크 회사들에 관한 포괄적 진술을 제안하십니다.
 
-**HANNA:** Dafür sollen die Unterlagen meiner Mutter unter Verschluss bleiben, und ich soll den Dienst verlassen. Ist das korrekt?
+**HANNA:** Dafür sollen die Unterlagen meiner Mutter unter Verschluss bleiben, und ich muss den Dienst verlassen. Ist das korrekt?
 > 대가로 제 어머니 서류는 비공개로 남고, 저는 근무를 그만두어야 한다. 맞습니까?
 
 **AURICH:** Im Kern ja. Aber ich bitte um eine mildere Wortwahl.
@@ -407,11 +404,8 @@
 **HANNA:** Womöglich sogar den der Erpressung. Möchten Sie Ihre Aussage ergänzen oder zurücknehmen?
 > 어쩌면 공갈죄의 구성요건까지도요. 진술을 보충하시겠습니까, 철회하시겠습니까?
 
-**AURICH:** Na ja. Streichen Sie das bitte.
-> 글쎄요. 그 부분은 삭제해 주십시오.
-
-**AURICH:** Streichen Sie bitte die zweite Bedingung.
-> 두 번째 조건은 삭제해 주십시오.
+**AURICH:** Na ja. Streichen Sie bitte die zweite Bedingung.
+> 글쎄요. 두 번째 조건은 삭제해 주십시오.
 
 **AURICH:** Das war nur ein Gedankenspiel.
 > 그저 하나의 구상이었습니다.
@@ -431,8 +425,8 @@
 **HANNA:** Also bleibt nur der ordentliche Weg.
 > 그러면 정식 경로만 남네요.
 
-**AURICH:** Die erste ist ohnehin erledigt.
-> 첫 번째는 어차피 끝난 일입니다.
+**AURICH:** Die zweite Bedingung ist damit ohnehin erledigt.
+> 그러면 두 번째 조건은 어차피 끝난 일입니다.
 
 **HANNA:** Dann gilt der ordentliche Weg: schriftlich, über Ihren Verteidiger, an die Bundesanwaltschaft. Vor jeder Vernehmung werden Sie nach § 136 der Strafprozessordnung belehrt, über Ihr Recht zu schweigen.
 > 그렇다면 정식 경로로 가야 합니다. 서면으로, 변호인을 통해, 연방검찰에. 모든 신문 전에 형사소송법 제136조에 따라 진술 거부권을 고지받으십니다.
@@ -507,8 +501,8 @@
 **SCHALTER:** Laut Anzeige fährt er zehn Minuten später ab. In Basel haben Sie aber genug Zeit zum Umsteigen.
 > 안내판에는 십 분 지연 출발이에요. 그래도 바젤에서 갈아탈 시간은 충분해요.
 
-**SCHALTER:** Vier Franken. Gleich verbuchen?
-> 4프랑이에요. 바로 처리할까요?
+**SCHALTER:** Die Reservierung kostet vier Franken. Gleich verbuchen?
+> 예약비는 4프랑이에요. 바로 처리할까요?
 
 **HANNA:** Ja, bitte. Wo fährt der Zug nach Basel ab?
 > 네, 부탁해요. 바젤행 열차는 어디서 출발하나요?
@@ -534,7 +528,7 @@
 > 난 바젤에서 탔어. 반쯤 식은 커피를 들고 식당칸에 삼십 분째 앉아 있어.
 
 **HANNA:** Paul, was machst du denn hier? Das war nicht abgesprochen.
-> 파울, 여기서 뭐 하는 거야? 이건 합의된 일이 아니었잖아.
+> 폴, 여기서 뭐 하는 거야? 이건 합의된 일이 아니었잖아.
 
 **HANNA:** Ich dachte, du wärst in Berlin.
 > 난 네가 베를린에 있는 줄 알았어.
@@ -563,8 +557,8 @@
 **PAUL:** Den alten kann ich nicht trinken.
 > 아까 건 못 마시겠어요.
 
-**ZUGKELLNER:** Kommt sofort, das dauert etwa zehn Minuten. Die Getränke bringe ich vorab.
-> 바로 드릴게요, 십 분쯤 걸립니다. 음료는 먼저 가져다 드릴게요.
+**ZUGKELLNER:** Gern, das dauert etwa zehn Minuten. Die Getränke bringe ich vorab.
+> 네, 십 분쯤 걸립니다. 음료는 먼저 가져다 드릴게요.
 
 **PAUL:** So, jetzt erzähl mal: Wie ist es gelaufen?
 > 자, 이제 말해 봐. 어떻게 됐어?
@@ -654,7 +648,7 @@
 > 고마워요, 다 있어요. 이네스는 뭐래?
 
 **HANNA:** Hat sie die Akte schon vorbereitet, oder liegt sie noch im Magazin?
-> 서류를 이미 준비해 뒀대, 아니면 아직 서고에 있대?
+> 서류는 이미 준비해 뒀대? 아니면 아직 서고에 있어?
 
 **PAUL:** Sie hat sie schon freigeben lassen, nach der Schwärzung der Daten Dritter.
 > 제3자 정보를 가린 뒤 이미 열람용으로 풀어 놨대.
@@ -692,8 +686,8 @@
 **HANNA:** Dann hat er vorsorglich Unterlagen verlagert, bevor Keller zugreifen konnte.
 > 그럼 켈러가 손쓰기 전에 대비해서 서류를 옮겨 놓았다는 거네.
 
-**HANNA:** Gut, das gebe ich heute Abend an Judith weiter, mit der Aufzeichnung als Beilage.
-> 오늘 저녁 유디트에게 녹음을 첨부해서 넘길게.
+**HANNA:** Gut, das kommt mit in die Übergabe an Judith.
+> 좋아, 그것도 유디트에게 넘길 때 같이 넣을게.
 
 **PAUL:** Gut. Und iss ruhig auf. Du siehst aus, als hättest du seit dem Frühstück nur Anspannung zu dir genommen.
 > 좋아. 그리고 천천히 먹어. 아침 이후로 긴장만 먹은 사람 같아 보여.
@@ -701,7 +695,7 @@
 **HANNA:** Das Frühstück war übrigens ausgezeichnet. Rührei ohne Speck und selbstgemachtes Müesli. Der einzige Teil des Tages, der nach Plan lief.
 > 참고로 아침은 훌륭했어. 베이컨 없는 스크램블 에그와 수제 뮤즐리. 오늘 하루 중 계획대로 된 유일한 부분이었지.
 
-## Szene 9 — Berlin Hauptbahnhof, Gleis 14 · Berlin, früher Abend
+## Szene 9 — Berlin Hauptbahnhof, Gleis 14 · Berlin, Abend
 
 **PAUL:** Ich nehme die S-Bahn zum Amt und lasse dich mit deinem Koffer ziehen. Soll ich dir ein Taxi besorgen?
 > 난 S-반을 타고 사무실로 갈 테니 짐 끌고 가는 너를 보낼게. 택시 잡아 줄까?
@@ -728,7 +722,7 @@
 > 동료가 있는 이유잖아. 그리고 어머니께 내 안부 전해 줘.
 
 **HANNA:** Mache ich. Bis morgen, Paul.
-> 그럴게. 내일 보자, 파울.
+> 그럴게. 내일 보자, 폴.
 
 **RENATE:** Hanna, hier ist Mama. Du hast eben schon zweimal versucht, mich zu erreichen.
 > 한나, 엄마야. 방금 두 번이나 전화하려고 했더구나.
@@ -761,7 +755,7 @@
 > 삼 주 전에 로렌츠 씨에게 열람 신청을 했단다.
 
 **HANNA:** Ich weiß, Paul hat es mir im Zug gesagt. Ich bin nicht böse, Mama, nur überrascht.
-> 알아요, 파울이 열차에서 말해 줬어요. 화나진 않았어요, 엄마, 그냥 놀랐어요.
+> 알아요, 폴이 열차에서 말해 줬어요. 화나진 않았어요, 엄마, 그냥 놀랐어요.
 
 **HANNA:** Du hättest mich ja fragen können, ob ich mitkomme.
 > 같이 가 달라고 부탁하셔도 됐는데요.

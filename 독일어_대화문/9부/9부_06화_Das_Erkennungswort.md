@@ -54,8 +54,8 @@
 **HANNA:** Keine Sorge, ich zahle mit Karte. Sind Sie schon lange Taxifahrer?
 > 걱정 마세요, 카드로 낼게요. 택시 기사 하신 지 오래되셨어요?
 
-**TAXIFAHRER:** Achtundzwanzig Jahre schon, ja.
-> 이십팔 년째예요.
+**TAXIFAHRER:** Achtundzwanzig Jahre schon, ja. Da erlebt man so einiges.
+> 이십팔 년째예요. 그동안 별일을 다 겪죠.
 
 **HANNA:** Zum Beispiel?
 > 예를 들면요?
@@ -96,7 +96,7 @@
 **HANNA:** Gut, das beruhigt mich.
 > 좋네요, 안심이에요.
 
-**TAXIFAHRER:** Nur wenn Sie vor dem Hotel einer auf ein Glas Wein einlädt, den Sie nicht kennen, sollten Sie nachdenken.
+**TAXIFAHRER:** Nur wenn Sie vor dem Hotel jemand, den Sie nicht kennen, auf ein Glas Wein einlädt, sollten Sie nachdenken.
 > 다만 호텔 앞에서 모르는 사람이 와인 한잔을 권하면 생각해 보셔야죠.
 
 **HANNA:** Klar, das gilt wohl in jeder Stadt. Danke für den Rat.
@@ -107,11 +107,8 @@
 **FRAU GRUBER:** Willkommen! Haben Sie denn reserviert?
 > 어서 오세요! 예약하셨나요?
 
-**HANNA:** Ja, auf den Namen Becker, eine Nacht.
-> 네, Becker라는 이름으로 하룻밤요.
-
-**HANNA:** Ich komme zur Tagung, eben Energiesicherheit.
-> 학회 때문에 왔어요, 에너지 안보요.
+**HANNA:** Ja, auf den Namen Becker, eine Nacht. Ich komme zur Tagung, Thema Energiesicherheit.
+> 네, Becker라는 이름으로 하룻밤요. 학회 때문에 왔어요, 에너지 안보요.
 
 **FRAU GRUBER:** Einen Moment, ich schaue nach. Ja, hier haben wir Sie: Zimmer vierhundertzwölf, vierter Stock, Blick auf den Innenhof.
 > 잠시만요, 확인할게요. 네, 계시네요. 412호, 사 층, 안뜰 쪽이에요.
@@ -122,11 +119,8 @@
 **FRAU GRUBER:** Leider ist das Zimmer erst ab vierzehn Uhr bezugsfertig. Aber ich kann Ihr Gepäck sofort einlagern.
 > 방은 유감스럽게도 열네 시부터 입실 가능해요. 하지만 짐은 지금 바로 맡아 드릴게요.
 
-**HANNA:** Ach so, kein Problem.
-> 아, 괜찮아요.
-
-**HANNA:** Das wäre nett. Ich bleibe sowieso eine Weile in der Lobby, ich treffe jemanden.
-> 그럼 좋겠어요. 어차피 누굴 만나느라 한동안 로비에 있을 거예요.
+**HANNA:** Ach so, kein Problem. Das wäre nett. Ich bleibe sowieso eine Weile in der Lobby, ich treffe jemanden.
+> 아, 괜찮아요. 그럼 좋겠어요. 어차피 누굴 만나느라 한동안 로비에 있을 거예요.
 
 **HANNA:** Wo gibt es denn einen Tee?
 > 차는 어디서 마실 수 있죠?
@@ -134,11 +128,8 @@
 **FRAU GRUBER:** Gleich links ist unsere Teebar, hinten stehen auch Sessel. Soll ich einen Tisch reservieren?
 > 바로 왼쪽에 티 바가 있고, 안쪽엔 안락의자도 있어요. 테이블을 예약해 드릴까요?
 
-**HANNA:** Ja, gern: zwei Personen, sechzehn Uhr.
-> 네, 부탁해요. 두 명, 열여섯 시요.
-
-**HANNA:** Und darf ich nach dem WLAN-Passwort fragen? Ich muss meinem Büro kurz schreiben.
-> 그리고 와이파이 비밀번호를 여쭤봐도 될까요? 사무실에 잠깐 연락해야 해서요.
+**HANNA:** Ja, gern: zwei Personen, sechzehn Uhr. Und darf ich nach dem WLAN-Passwort fragen? Ich muss meinem Büro kurz schreiben.
+> 네, 부탁해요. 두 명, 열여섯 시요. 그리고 와이파이 비밀번호를 여쭤봐도 될까요? 사무실에 잠깐 연락해야 해서요.
 
 **FRAU GRUBER:** Selbstverständlich. Das Netz heißt «Hotel Gäste», das Passwort steht auf dieser Karte.
 > 물론이죠. 네트워크는 "Hotel Gäste"이고 비밀번호는 이 카드에 있어요.
@@ -164,11 +155,8 @@
 **FRAU GRUBER:** So, erledigt. Ihre Zimmerkarte ist schon freigeschaltet.
 > 자, 끝났어요. 객실 카드는 이미 활성화돼 있어요.
 
-**HANNA:** Wunderbar. Noch eine Frage: Gibt es hier in der Nähe eine Apotheke?
-> 좋네요. 질문이 하나 더 있어요. 근처에 약국이 있나요?
-
-**HANNA:** Ich habe leichte Kopfschmerzen, wohl vom Flug.
-> 두통이 살짝 있어요, 비행 때문인 듯해요.
+**HANNA:** Wunderbar. Noch eine Frage: Gibt es hier in der Nähe eine Apotheke? Ich habe leichte Kopfschmerzen, wohl vom Flug.
+> 좋네요. 질문이 하나 더 있어요. 근처에 약국이 있나요? 두통이 살짝 있어요, 비행 때문인 듯해요.
 
 **FRAU GRUBER:** Gleich gegenüber, auf der anderen Seite der Ringstraße, mit grünem Kreuz. Bis neunzehn Uhr geöffnet.
 > 바로 맞은편 링슈트라세 건너에 녹색 십자가가 있어요. 열아홉 시까지 열어요.
@@ -176,14 +164,11 @@
 **HANNA:** Gut, das ist ja nah.
 > 좋네요, 가깝네요.
 
-**FRAU GRUBER:** Ein Glas Wasser vorerst, ja?
+**FRAU GRUBER:** Soll ich Ihnen vorerst ein Glas Wasser bringen?
 > 일단 물 한 잔 드릴까요?
 
-**HANNA:** Gern. Haben Sie auch einen Stadtplan?
-> 기꺼이요. 시내 지도도 있나요?
-
-**HANNA:** Ich möchte wenigstens den Weg zum Stephansdom wissen, bevor ich zurückfliege.
-> 돌아가기 전에 슈테판 대성당 가는 길은 알고 싶어요.
+**HANNA:** Gern. Haben Sie auch einen Stadtplan? Ich möchte wenigstens den Weg zum Stephansdom wissen, bevor ich zurückfliege.
+> 기꺼이요. 시내 지도도 있나요? 돌아가기 전에 슈테판 대성당 가는 길은 알고 싶어요.
 
 **FRAU GRUBER:** Natürlich, ich zeichne den Weg ein. Zwanzig Minuten zu Fuß, die Kärntner Straße entlang.
 > 물론이죠, 길을 그려 드릴게요. 걸어서 이십 분, 케른트너 거리를 따라가면 돼요.
@@ -194,8 +179,8 @@
 **FRAU GRUBER:** Mein Favorit: das Café mit rotem Vordach.
 > 제 단골은 붉은 차양 카페예요.
 
-**HANNA:** Ich schreibe mir den Namen auf. Danke, Frau Gruber, das war sehr hilfreich.
-> 이름 적어 둘게요. 고마워요, Gruber 씨, 정말 도움이 됐어요.
+**HANNA:** Ich schreibe mir das auf. Danke, Frau Gruber, das war sehr hilfreich.
+> 적어 둘게요. 고마워요, Gruber 씨, 정말 도움이 됐어요.
 
 **FRAU GRUBER:** Gern geschehen! Rufen Sie mich an, wenn Sie etwas brauchen, Durchwahl null.
 > 천만에요! 필요하면 내선 0번으로 전화 주세요.
@@ -217,11 +202,8 @@
 **KELLNER:** Heute: Frittatensuppe mit Schnittlauch, an der Tafel.
 > 오늘은 부추를 곁들인 달걀 띠 수프예요, 칠판에 있어요.
 
-**HANNA:** Dann die Suppe, danach Apfelstrudel.
-> 그럼 수프, 그다음 사과 슈트루델요.
-
-**HANNA:** Und eine Melange, nicht zu heiß.
-> 그리고 멜랑제, 너무 뜨겁지 않게요.
+**HANNA:** Dann die Suppe, danach Apfelstrudel. Und eine Melange, nicht zu heiß.
+> 그럼 수프, 그다음 사과 슈트루델요. 그리고 멜랑제, 너무 뜨겁지 않게요.
 
 **KELLNER:** Gern. Schlagobers oder Vanillesauce?
 > 알겠습니다. 휘핑크림, 바닐라 소스요?
@@ -235,11 +217,8 @@
 **HANNA:** Nein, danke, ich bin nur auf der Durchreise. Ist der Platz abends belebt?
 > 아니요, 고마워요, 잠깐 들른 거예요. 광장은 저녁에 붐비나요?
 
-**KELLNER:** Bis zehn Uhr, meist Studenten und Touristen.
-> 열 시까지요, 주로 학생과 관광객이에요.
-
-**KELLNER:** Ab elf wird es ruhig. Dann sind nur noch die Tauben da und der Nachtwächter vom Hotel.
-> 열한 시부터는 조용해져요. 비둘기와 호텔 야간 경비원뿐이에요.
+**KELLNER:** Bis zehn Uhr, meist Studenten und Touristen. Ab elf wird es ruhig. Dann sind nur noch die Tauben da und der Nachtwächter vom Hotel.
+> 열 시까지요, 주로 학생과 관광객이에요. 열한 시부터는 조용해져요. 비둘기와 호텔 야간 경비원뿐이에요.
 
 **HANNA:** Gut. Geht Karte bei Ihnen?
 > 좋아요. 카드도 되나요?
@@ -268,11 +247,8 @@
 **KELLNER:** Soll ich ihn auf etwas ansprechen?
 > 뭐라고 말을 걸어 볼까요?
 
-**HANNA:** Nein, bitte nicht. Er kam mir bekannt vor.
-> 아니요, 그러지 마세요. 낯이 익었어요.
-
-**HANNA:** Wahrscheinlich verwechsle ich ihn mit jemandem.
-> 아마 누군가와 헷갈린 거겠죠.
+**HANNA:** Nein, bitte nicht. Er kam mir bekannt vor. Wahrscheinlich verwechsle ich ihn mit jemandem.
+> 아니요, 그러지 마세요. 낯이 익었어요. 아마 누군가와 헷갈린 거겠죠.
 
 **KELLNER:** Wie Sie meinen. Gleich kommt die Suppe.
 > 편하실 대로요. 곧 수프 드릴게요.
@@ -294,26 +270,17 @@
 **FRAU GRUBER:** Und den Tisch in der Teebar habe ich für sechzehn Uhr eingetragen, wie gewünscht.
 > 그리고 요청하신 대로 티 바 열여섯 시 테이블을 적어 놓았어요.
 
-**HANNA:** Wunderbar. Endet die Tagung heute früher?
-> 좋아요. 학회가 오늘 일찍 끝나나요?
+**HANNA:** Wunderbar. Endet die Tagung heute früher? Ich möchte nicht in eine Menschenmenge geraten, wenn mein Gast mit mir sprechen will.
+> 좋아요. 학회가 오늘 일찍 끝나나요? 제 손님이 저와 얘기하려 할 때 인파에 휩쓸리고 싶지 않아서요.
 
-**HANNA:** Ich möchte nicht in eine Menschenmenge geraten, wenn mein Gast mit mir sprechen will.
-> 제 손님이 저와 얘기하려 할 때 인파에 휩쓸리고 싶지 않아서요.
-
-**FRAU GRUBER:** Die Hauptveranstaltung endet um halb fünf, danach strömen alle in die Lobby.
-> 메인 행사는 네 시 반에 끝나고, 그 후엔 다들 로비로 몰려와요.
-
-**FRAU GRUBER:** Hinten in der Teebar haben Sie Ruhe. Kennen Sie Ihren Gast schon?
-> 티 바 안쪽이 조용해요. 손님은 이미 아시는 분인가요?
+**FRAU GRUBER:** Die Hauptveranstaltung endet um halb sechs, danach strömen alle in die Lobby. Hinten in der Teebar haben Sie Ruhe. Kennen Sie Ihren Gast schon?
+> 메인 행사는 다섯 시 반에 끝나고, 그 후엔 다들 로비로 몰려와요. 티 바 안쪽이 조용해요. 손님은 이미 아시는 분인가요?
 
 **HANNA:** Nein, wir haben nur Nachrichten ausgetauscht. Er heißt Sauer, falls jemand nach mir fragt.
 > 아니요, 메시지만 주고받았어요. 이름은 Sauer예요, 누가 저를 찾으면요.
 
-**FRAU GRUBER:** Ach so, ein Unbekannter.
-> 아, 모르는 분이군요.
-
-**FRAU GRUBER:** Herr Sauer. Den Namen merke ich mir. Ich bin bis zweiundzwanzig Uhr da.
-> Sauer 씨요. 이름 기억해 둘게요. 저는 이십이 시까지 있어요.
+**FRAU GRUBER:** Ach so, ein Unbekannter. Herr Sauer. Den Namen merke ich mir. Ich bin bis zweiundzwanzig Uhr da.
+> 아, 모르는 분이군요. Sauer 씨요. 이름 기억해 둘게요. 저는 이십이 시까지 있어요.
 
 **FRAU GRUBER:** Wenn etwas ist, lasse ich Ihnen sofort ausrichten, dass jemand nach Ihnen gefragt hat.
 > 무슨 일이 있으면 누가 찾았다고 바로 전해 드릴게요.
@@ -353,17 +320,11 @@
 **SAUER:** Es freut mich, dass Sie gekommen sind. Ich hatte befürchtet, Sie überlegen es sich anders.
 > 와 주셔서 기쁩니다. 마음을 바꾸실까 걱정했어요.
 
-**HANNA:** Na ja, hier bin ich.
-> 뭐, 이렇게 왔죠.
+**HANNA:** Guten Tag, Herr Sauer, hier bin ich. Ich bin pünktlich. Setzen wir uns, ich habe den Tisch hinten in der Ecke reservieren lassen.
+> 안녕하세요, Sauer 씨, 이렇게 왔어요. 시간 지켰어요. 앉죠, 안쪽 구석 테이블을 예약해 뒀어요.
 
-**HANNA:** Guten Tag, Herr Sauer. Ich bin pünktlich. Setzen wir uns, ich habe den Tisch hinten in der Ecke reservieren lassen.
-> 안녕하세요, Sauer 씨. 시간 지켰어요. 앉죠, 안쪽 구석 테이블을 예약해 뒀어요.
-
-**SAUER:** Sehr aufmerksam. Ich hasse volle Lobbys.
-> 세심하시네요. 붐비는 로비는 질색이에요.
-
-**SAUER:** Darf ich Ihnen etwas bestellen? Ein Kännchen Tee mit Zitrone, oder lieber eine Melange?
-> 제가 주문해 드려도 될까요? 레몬 곁들인 차 한 주전자, 아니면 멜랑제요?
+**SAUER:** Sehr aufmerksam. Ich hasse volle Lobbys. Darf ich Ihnen etwas bestellen? Ein Kännchen Tee mit Zitrone, oder lieber eine Melange?
+> 세심하시네요. 붐비는 로비는 질색이에요. 제가 주문해 드려도 될까요? 레몬 곁들인 차 한 주전자, 아니면 멜랑제요?
 
 **HANNA:** Ein Kännchen Tee, bitte, ohne Zitrone. Ich vertrage nachmittags keine Säure.
 > 차 한 주전자 주세요, 레몬은 빼고요. 오후엔 신 걸 못 먹어요.
@@ -371,11 +332,8 @@
 **HANNA:** Und ich bin eigentlich ziemlich aufgeregt, auch wenn man es nicht sieht.
 > 그리고 사실 꽤 긴장했어요, 겉으로 안 보여도요.
 
-**SAUER:** Ach, gern, kein Problem.
-> 아, 그럼요, 문제없어요.
-
-**SAUER:** Das bleibt unter uns. Ich habe zwei Kännchen bestellt, und Wasser für den Tisch. Darf ich eingießen?
-> 우리끼리 얘기예요. 주전자 두 개와 물을 시켰어요. 제가 따라 드려도 될까요?
+**SAUER:** Ach, gern, kein Problem. Das bleibt unter uns. Ich habe zwei Kännchen bestellt, und Wasser für den Tisch. Darf ich eingießen?
+> 아, 그럼요, 문제없어요. 우리끼리 얘기예요. 주전자 두 개와 물을 시켰어요. 제가 따라 드려도 될까요?
 
 **HANNA:** Danke, ich schenke lieber selbst ein.
 > 고맙지만 제가 직접 따를게요.
@@ -436,17 +394,11 @@
 **HANNA:** Der Jaufenpass ist noch zu, aber das Timmelsjoch ist offen, und der Brenner liegt im Nebel.
 > 야우펜 고개는 아직 닫혔지만 티멜스 고개는 열려 있고, 브렌너는 안개 속이에요.
 
-**SAUER:** Richtig, Wort für Wort. Verzeihen Sie.
-> 맞아요, 한 마디 한 마디. 죄송합니다.
+**SAUER:** Richtig, Wort für Wort. Verzeihen Sie. In meinem Beruf lernt man: Wer den Treffpunkt kennt, ist noch kein Gesprächspartner.
+> 맞아요, 한 마디 한 마디. 죄송합니다. 제 직업에선 이렇게 배우거든요. 만남 장소를 아는 사람이 곧 대화 상대는 아니라고요.
 
-**SAUER:** In meinem Beruf lernt man: Wer den Treffpunkt kennt, ist noch kein Gesprächspartner.
-> 제 직업에선 이렇게 배우거든요. 만남 장소를 아는 사람이 곧 대화 상대는 아니라고요.
-
-**HANNA:** Ich verstehe das gut. Aber lassen Sie mich etwas fragen: Wer hat sich diese Formel ausgedacht?
-> 잘 이해해요. 하지만 하나 물을게요. 이 공식은 누가 생각해 냈죠?
-
-**HANNA:** Zwei Pässe: einer zu, einer offen.
-> 고개 둘, 하나는 닫히고 하나는 열렸죠.
+**HANNA:** Ich verstehe das gut. Aber lassen Sie mich etwas fragen: Zwei Pässe, einer zu, einer offen. Wer hat sich diese Formel ausgedacht?
+> 잘 이해해요. 하지만 하나 물을게요. 고개 둘, 하나는 닫히고 하나는 열렸죠. 이 공식은 누가 생각해 냈죠?
 
 **SAUER:** Die Formel stammt von Herrn Eberle. Beim zweiten Treffen hat er sie mir mitgegeben.
 > 이 공식은 Eberle 씨에게서 나왔어요. 두 번째 만남 때 그가 제게 줬어요.
@@ -457,11 +409,8 @@
 **SAUER:** Als Sicherheit, falls er ausfällt.
 > 본인이 못 올 때를 대비한 안전장치요.
 
-**HANNA:** Merkwürdig. Eberle ist ein Mann der Vorschrift.
-> 이상하네요. Eberle은 규정의 사람이에요.
-
-**HANNA:** Da gibt es doch keine Alpenpässe.
-> 규정에 알프스 고개는 없잖아요.
+**HANNA:** Merkwürdig. Eberle ist ein Mann der Vorschrift. Da gibt es doch keine Alpenpässe.
+> 이상하네요. Eberle은 규정의 사람이에요. 규정에 알프스 고개는 없잖아요.
 
 **SAUER:** Dann hat er sie wohl irgendwo gelesen und übernommen. Menschen kopieren, was ihnen gefällt.
 > 그럼 어딘가에서 읽고 가져왔겠죠. 사람들은 마음에 드는 걸 베끼니까요.
@@ -475,8 +424,8 @@
 **SAUER:** Und?
 > 그래서요?
 
-**HANNA:** Von einer einzigen Abteilung. Und ich kenne die Person, die es erfunden hat.
-> 한 부서에서만요. 그리고 저는 그걸 만든 사람을 알아요.
+**HANNA:** Es wird nur in einer einzigen Abteilung weitergegeben. Und ich kenne die Person, die es erfunden hat.
+> 한 부서에서만 전해져요. 그리고 저는 그걸 만든 사람을 알아요.
 
 **SAUER:** Tja, die Welt ist klein, und die Dienste sind noch kleiner.
 > 글쎄요, 세상은 좁고 정보기관은 더 좁죠.
@@ -487,11 +436,8 @@
 **SAUER:** Ich bin nur ein Mittelsmann. Herrn Eberle kenne ich als Geschäftspartner, nicht als Ihren Kollegen.
 > 저는 중개인일 뿐이에요. Eberle 씨는 사업 파트너로 알지, 당신 동료로는 몰라요.
 
-**HANNA:** Ich nehme das zur Kenntnis. Aber ich halte fest: Die Formel stammt angeblich von Eberle.
-> 알겠어요. 하지만 짚어 둘게요. 이 공식은 Eberle에게서 나왔다고 하죠.
-
-**HANNA:** Sie gehört aber einer Abteilung, mit der er nie gearbeitet hat.
-> 그런데 그는 한 번도 같이 일한 적 없는 부서의 공식이에요.
+**HANNA:** Ich nehme das zur Kenntnis. Aber ich halte fest: Die Formel stammt angeblich von Eberle. Sie gehört aber einer Abteilung, mit der er nie gearbeitet hat.
+> 알겠어요. 하지만 짚어 둘게요. 이 공식은 Eberle에게서 나왔다고 하죠. 그런데 그는 한 번도 같이 일한 적 없는 부서의 공식이에요.
 
 **SAUER:** Sie notieren wirklich alles, ja? Ausbildung?
 > 정말 다 적으시네요. 교육받으신 건가요?
@@ -516,7 +462,7 @@
 
 ## Szene 7 — Teebar des Hotels · 열여섯 시 사십 분, 시간 벌기
 
-**SAUER:** Klar, anders hätte mich enttäuscht.
+**SAUER:** Klar, alles andere hätte mich enttäuscht.
 > 물론이죠, 다르게 반응하셨다면 실망했을 거예요.
 
 **SAUER:** Die Unterlagen habe ich nicht dabei. Aber ich zeige sie Ihnen in einem sicheren Raum, den ich hier im Haus gemietet habe.
@@ -555,9 +501,6 @@
 **SAUER:** Ich mag den Nebel, er macht alles leiser. Haben Sie Familie in Berlin?
 > 저는 안개가 좋아요, 모든 걸 조용하게 하니까요. 베를린에 가족이 있으세요?
 
-**HANNA:** Ach, wirklich?
-> 아, 그래요?
-
 **HANNA:** Meine Mutter. Sie hat mir aufgetragen, eine Sachertorte mitzubringen, die sie seit fünfunddreißig Jahren nicht gegessen hat.
 > 어머니가요. 삼십오 년 동안 못 먹은 자허토르테를 사 오라고 하셨어요.
 
@@ -573,11 +516,8 @@
 **HANNA:** Gut, mache ich so. Und wo wohnen Sie eigentlich, wenn Sie nicht gerade Menschen in Hotels treffen?
 > 좋아요, 그렇게 할게요. 그런데 호텔에서 사람 안 만나실 땐 어디 사세요?
 
-**SAUER:** In einer kleinen Wohnung am Stadtrand, nahe der Donau. Dort lese ich vor allem.
-> 도시 가장자리 도나우강 근처의 작은 집이에요. 거기서 주로 책을 읽어요.
-
-**SAUER:** Ich glaube, Sie lenken ab.
-> 화제를 돌리시는 것 같아요.
+**SAUER:** In einer kleinen Wohnung am Stadtrand, nahe der Donau. Dort lese ich vor allem. Ich glaube, Sie lenken ab.
+> 도시 가장자리 도나우강 근처의 작은 집이에요. 거기서 주로 책을 읽어요. 화제를 돌리시는 것 같아요.
 
 **HANNA:** Ich lenke nicht ab, ich sammle Eindrücke. Das ist eine Gewohnheit.
 > 돌리는 게 아니라 인상을 모으는 거예요. 습관이에요.
@@ -597,8 +537,8 @@
 **SAUER:** Meinetwegen, aber lassen Sie mich nicht zu lange warten. Der Raum ist nur bis achtzehn Uhr reserviert.
 > 좋아요, 하지만 너무 오래 기다리게 하진 마세요. 방은 열여덟 시까지만 예약돼 있어요.
 
-**HANNA:** Dann haben wir ja Zeit. Ich bestelle noch ein Stück Apfelstrudel, ich habe seit dem Frühstück nichts gegessen.
-> 그럼 시간 있네요. 아침 이후 아무것도 못 먹어서 사과 슈트루델 한 조각 더 시킬게요.
+**HANNA:** Dann haben wir ja Zeit. Ich bestelle noch ein Stück Apfelstrudel, ich habe seit dem Mittagessen nichts mehr gegessen.
+> 그럼 시간 있네요. 점심 이후 아무것도 못 먹어서 사과 슈트루델 한 조각 더 시킬게요.
 
 **SAUER:** Gute Idee, ich esse ungern allein.
 > 좋은 생각이에요, 혼자 먹긴 싫거든요.
@@ -608,32 +548,20 @@
 
 ## Szene 8 — Rezeption · 열일곱 시, 프런트에서 쪽지를 맡기려는 한나
 
-**HANNA:** Frau Gruber, entschuldigen Sie die Störung. Ich möchte einen Umschlag für meinen Kollegen Yusuf Demir hinterlegen.
-> Gruber 씨, 방해해서 미안해요. 동료 Yusuf Demir 앞으로 봉투를 맡기고 싶어요.
-
-**HANNA:** Falls er anruft und ich nicht da bin.
-> 그가 전화했는데 제가 없을 때를 위해서요.
+**HANNA:** Frau Gruber, entschuldigen Sie die Störung. Ich möchte einen Umschlag für meinen Kollegen Yusuf Demir hinterlegen. Falls er anruft und ich nicht da bin.
+> Gruber 씨, 방해해서 미안해요. 동료 Yusuf Demir 앞으로 봉투를 맡기고 싶어요. 그가 전화했는데 제가 없을 때를 위해서요.
 
 **FRAU GRUBER:** Selbstverständlich. Soll ich ihn ihm aushändigen, oder nur Ihnen zurückgeben?
 > 물론이죠. 그에게 전달할까요, 아니면 당신께만 돌려드릴까요?
 
-**HANNA:** Nur mir zurück, bitte, außer er zeigt eine Visitenkarte mit einem Kennwort.
-> 저에게만 돌려주세요, 그가 암호가 적힌 명함을 보여 주지 않는 한요.
+**HANNA:** Nur mir zurück, bitte, außer er zeigt eine Visitenkarte mit einem Kennwort. Das Kennwort: «Nebel», nur für ihn.
+> 저에게만 돌려주세요, 그가 암호가 적힌 명함을 보여 주지 않는 한요. 암호는 "안개", 그에게만요.
 
-**HANNA:** Das Kennwort: «Nebel», nur für ihn.
-> 암호는 "안개", 그에게만요.
+**FRAU GRUBER:** Verstanden, «Nebel». Eigenartig, aber gut. Darf ich fragen, ob alles in Ordnung ist? Sie wirken ein wenig angespannt.
+> 알겠습니다, "안개". 독특하지만 좋아요. 괜찮으신지 여쭤봐도 될까요? 조금 긴장돼 보이세요.
 
-**FRAU GRUBER:** Verstanden, «Nebel». Eigenartig, aber gut.
-> 알겠습니다, "안개". 독특하지만 좋아요.
-
-**FRAU GRUBER:** Darf ich fragen, ob alles in Ordnung ist? Sie wirken ein wenig angespannt.
-> 괜찮으신지 여쭤봐도 될까요? 조금 긴장돼 보이세요.
-
-**HANNA:** Alles in Ordnung, danke. Das ist nur die Sorgfalt, die man bei Dienstreisen lernt.
-> 괜찮아요, 고마워요. 출장에서 배운 신중함일 뿐이에요.
-
-**HANNA:** Nur Notizen, nichts Wertvolles.
-> 메모뿐이에요, 귀중한 건 없어요.
+**HANNA:** Alles in Ordnung, danke. Das ist nur die Sorgfalt, die man bei Dienstreisen lernt. Nur Notizen, nichts Wertvolles.
+> 괜찮아요, 고마워요. 출장에서 배운 신중함일 뿐이에요. 메모뿐이에요, 귀중한 건 없어요.
 
 **FRAU GRUBER:** Dann lege ich ihn in unser Fach und trage Ihren Namen ein. Den Schlüssel habe ich selbst.
 > 그럼 보관함에 넣고 이름을 적을게요. 열쇠는 제가 갖고 있어요.
@@ -647,49 +575,34 @@
 **HANNA:** Der Akku ist fast leer, und ich muss meinem Büro schreiben.
 > 배터리가 거의 없고 사무실에 연락해야 해서요.
 
-**FRAU GRUBER:** Natürlich, hinter dem Tresen liegt ein Ladekabel.
-> 물론이죠, 카운터 뒤에 충전 케이블이 있어요.
+**FRAU GRUBER:** Natürlich, hinter dem Tresen liegt ein Ladekabel. Der Akku ist wirklich fast leer. Haben Sie vorhin so viel gesucht?
+> 물론이죠, 카운터 뒤에 충전 케이블이 있어요. 배터리가 정말 거의 없네요. 아까 그렇게 많이 찾아보셨어요?
 
-**FRAU GRUBER:** Der Akku ist wirklich fast leer. Haben Sie vorhin so viel gesucht?
-> 배터리가 정말 거의 없네요. 아까 그렇게 많이 찾아보셨어요?
-
-**HANNA:** Navigation, Wegbeschreibungen, ein paar Nachrichten. Es ist ja schon ein altes Gerät.
-> 내비게이션, 길 찾기, 메시지 몇 개요. 이미 오래된 기기예요.
-
-**HANNA:** Ich schicke nur eine kurze Nachricht an meinen Kollegen und hole es dann wieder ab.
-> 동료에게 짧게만 보내고 다시 가져갈게요.
+**HANNA:** Navigation, Wegbeschreibungen, ein paar Nachrichten. Es ist ja schon ein altes Gerät. Ich schicke nur eine kurze Nachricht an meinen Kollegen und hole es dann wieder ab.
+> 내비게이션, 길 찾기, 메시지 몇 개요. 이미 오래된 기기예요. 동료에게 짧게만 보내고 다시 가져갈게요.
 
 **FRAU GRUBER:** Alles klar. Rufen Sie mich, wenn Sie fertig sind. Ich passe auf, dass es niemand mitnimmt.
 > 알겠어요. 끝나면 불러 주세요. 아무도 가져가지 않게 지켜볼게요.
 
-**HANNA:** Das ist wirklich freundlich. Kann ich noch einen Tee bestellen, den ich in die Lobby mitnehme?
-> 정말 친절하시네요. 로비로 가져갈 차도 한 잔 주문할 수 있을까요?
+**HANNA:** Das ist wirklich freundlich. Kann ich noch einen Tee bestellen, den ich in die Lobby mitnehme? Mit Honig, bitte, nicht mit Zitrone.
+> 정말 친절하시네요. 로비로 가져갈 차도 한 잔 주문할 수 있을까요? 꿀을 넣어서요, 레몬은 말고요.
 
-**HANNA:** Mit Honig, bitte, nicht mit Zitrone.
-> 꿀을 넣어서요, 레몬은 말고요.
-
-**FRAU GRUBER:** Ein Tee mit Honig, kommt sofort an Ihren Tisch. Ich sage der Bar Bescheid.
-> 꿀 넣은 차는 바로 테이블로 갑니다. 바에 말해 둘게요.
+**FRAU GRUBER:** Ein Tee mit Honig, kommt sofort in die Lobby. Ich sage der Bar Bescheid.
+> 꿀 넣은 차는 바로 로비로 갑니다. 바에 말해 둘게요.
 
 ## Szene 9 — Hoteltreppenhaus · 열일곱 시 삼십 분, 계단참
 
 **SAUER:** So, Frau Becker, die Tagung ist vorbei, wir können gehen. Der Raum ist im zweiten Stock.
-> 자, Becker 씨, 학회가 끝났으니 가도 됩니다. 방은 이 층에 있어요.
+> 자, Becker 씨, 학회가 끝났으니 가도 됩니다. 방은 2층에 있어요.
 
 **SAUER:** Nehmen wir die Treppe, das geht schneller, und um diese Zeit ist es dort still.
 > 계단으로 가죠, 더 빠르고 이 시간엔 조용해요.
 
-**HANNA:** Gut, aber ich betone es noch einmal: Ich unterschreibe nichts und nehme nichts mit.
-> 좋아요, 하지만 다시 말하는데 아무것도 서명하지 않고 아무것도 가져가지 않아요.
+**HANNA:** Gut, aber ich betone es noch einmal: Ich unterschreibe nichts und nehme nichts mit. Ich will nur sehen, was Sie zeigen.
+> 좋아요, 하지만 다시 말하는데 아무것도 서명하지 않고 아무것도 가져가지 않아요. 보여 주실 것만 볼게요.
 
-**HANNA:** Ich will nur sehen, was Sie zeigen.
-> 보여 주실 것만 볼게요.
-
-**SAUER:** Selbstverständlich. Ich muss Sie aber kurz allein lassen, ein dringender Anruf.
-> 물론이죠. 하지만 급한 전화가 있어서 잠깐 자리를 비워야 해요.
-
-**SAUER:** Gehen Sie schon einmal bis zum Treppenabsatz, ich komme sofort nach.
-> 먼저 계단참까지 가 계세요, 곧 따라갈게요.
+**SAUER:** Selbstverständlich. Ich muss Sie aber kurz allein lassen, ein dringender Anruf. Gehen Sie schon einmal bis zum Treppenabsatz, ich komme sofort nach.
+> 물론이죠. 하지만 급한 전화가 있어서 잠깐 자리를 비워야 해요. 먼저 계단참까지 가 계세요, 곧 따라갈게요.
 
 **HANNA:** Herr Sauer, Moment. Ich dachte, wir gehen gemeinsam. Warum wird plötzlich alles dringend?
 > Sauer 씨, 잠깐요. 같이 가는 줄 알았는데요. 왜 갑자기 다 급해지죠?
@@ -701,7 +614,7 @@
 > Sauer 씨가 당신 얘기를 많이 했어요. 저는 이 대화를 기대했어요.
 
 **HANNA:** Ich kenne Sie nicht, Herr Sandmann, und einen Termin haben wir auch nicht.
-> 저는 당신을 모르고, Sandmann 씨와는 약속도 없어요.
+> Sandmann 씨, 저는 당신을 모르고 약속도 없어요.
 
 **SANDMANN:** Ach, das ändert sich gleich.
 > 아, 곧 달라질 겁니다.
@@ -715,11 +628,8 @@
 **SANDMANN:** Wir haben in der Nähe einen ruhigen Raum, in dem vernünftige Menschen über vernünftige Dinge sprechen können.
 > 근처에 조용한 방이 있어요. 거기서 합리적인 사람들이 합리적인 얘기를 할 수 있죠.
 
-**HANNA:** Danke, nein. Ich habe schon Tee getrunken. Herr Sauer, bleiben Sie bitte stehen!
-> 고맙지만 사양해요. 이미 차를 마셨어요. Sauer 씨, 멈춰 주세요!
-
-**HANNA:** Sie wollten mich doch hinaufbringen.
-> 저를 위로 데려가려 했잖아요.
+**HANNA:** Danke, nein. Ich habe schon Tee getrunken. Herr Sauer, bleiben Sie bitte stehen! Sie wollten mich doch hinaufbringen.
+> 고맙지만 사양해요. 이미 차를 마셨어요. Sauer 씨, 멈춰 주세요! 저를 위로 데려가려 했잖아요.
 
 **SAUER:** Es tut mir leid, Frau Becker. Ich habe getan, wozu ich verpflichtet war.
 > 죄송합니다, Becker 씨. 저는 해야 할 일을 했어요.
@@ -730,8 +640,8 @@
 **HANNA:** Was soll das? Ich rieche eine Falle.
 > 뭐 하는 거죠? 함정 냄새가 나요.
 
-**SANDMANN:** Sie sind aufmerksam, das habe ich erwartet. Aber heute geht es nicht um Wasser, sondern um Zeit.
-> 주의 깊으시군요, 예상했어요. 하지만 오늘은 물이 아니라 시간이 문제예요.
+**SANDMANN:** Sie sind aufmerksam, das habe ich erwartet. Aber heute geht es nicht um Fallen, sondern um Zeit.
+> 주의 깊으시군요, 예상했어요. 하지만 오늘은 함정이 아니라 시간이 문제예요.
 
 **SANDMANN:** Haben Sie einen Moment? Die Treppe ist schmal, und ich möchte nicht, dass uns jemand sieht.
 > 잠깐 시간 있으세요? 계단이 좁고, 누가 보는 건 원치 않아요.
@@ -761,19 +671,16 @@
 > 그럼 하세요, 하지만 먼저 앉으세요. 안색이 창백하세요.
 
 **SANDMANN:** Haben Sie heute genug getrunken?
-> 오늘 충분히 마셨습니까?
+> 오늘 충분히 마셨나요?
 
 **HANNA:** Was soll das heißen? Ich habe nur Tee getrunken, und den habe ich selbst eingeschenkt.
 > 그게 무슨 뜻이죠? 차만 마셨고, 제가 직접 따랐어요.
 
-**HANNA:** Mein Telefon ... es ist plötzlich aus, dabei war der Akku eben noch voll.
-> 제 전화가... 갑자기 꺼졌어요, 방금까지 배터리가 가득했는데.
+**HANNA:** Mein zweites Telefon ... es ist plötzlich aus, dabei war der Akku eben noch voll.
+> 제 두 번째 전화가... 갑자기 꺼졌어요, 방금까지 배터리가 가득했는데.
 
-**SANDMANN:** Funktechnik ist launisch, in alten Häusern halt.
-> 무선 기술이 변덕스러워요, 오래된 건물이라서요.
-
-**SANDMANN:** Keine Sorge, es dauert nur einen Augenblick.
-> 걱정 마세요, 잠깐이면 돼요.
+**SANDMANN:** Funktechnik ist launisch, in alten Häusern halt. Keine Sorge, es dauert nur einen Augenblick.
+> 무선 기술이 변덕스러워요, 오래된 건물이라서요. 걱정 마세요, 잠깐이면 돼요.
 
 **HANNA:** Warum wird es auf einmal so dunkel hier? Ich sehe Sie nicht mehr richtig.
 > 왜 갑자기 이렇게 어두워지죠? 당신이 잘 안 보여요.
@@ -794,7 +701,7 @@
 3. Und darf ich nach dem WLAN-Passwort fragen?
    > 와이파이 비밀번호를 여쭤봐도 될까요?
 4. Dann sage ich beim Zahlen «stimmt so»?
-   > 계산할 때 그냥 "잔돈은 괜찮아요" 하세요.
+   > 그럼 계산할 때 "잔돈은 괜찮아요"라고 하죠?
 5. Ist mein Zimmer bezugsfertig?
    > 제 방 입실 준비됐나요?
 6. Richtig, Wort für Wort.
@@ -817,7 +724,7 @@
 | Wann ist das Zimmer bezugsfertig? | Ab vierzehn Uhr. | Erst ab vierzehn Uhr. | 방은 언제 입실 가능해? / 열네 시부터. · 열네 시부터야. |
 | Wo findet das Treffen statt? | In der Teebar. | In der Teebar des Hotels, um sechzehn Uhr. | 만남은 어디서 해? / 티 바. · 호텔 티 바, 열여섯 시. |
 | Wer ist Emil Sauer? | Ein Mittelsmann. | Ein Mittelsmann, der Eberle angeblich kennt. | Emil Sauer는 누구야? / 중개인. · Eberle를 안다는 중개인. |
-| Was kostet Strudel mit Kaffee ungefähr? | Etwa acht Euro. | Ungefähr acht Euro, mit zehn Prozent Trinkgeld. | 슈트루델과 커피는 대략 얼마야? / 팔 유로쯤. · 팁 십 퍼센트 포함 팔 유로쯤. |
+| Was kostet Strudel mit Kaffee ungefähr? | Etwa acht Euro. | Ungefähr acht Euro, dazu zehn Prozent Trinkgeld. | 슈트루델과 커피는 대략 얼마야? / 팔 유로쯤. · 팔 유로쯤, 거기에 팁 십 퍼센트. |
 | Wie lautet das Kennwort für Yusuf? | Nebel. | «Nebel», nur für ihn. | Yusuf용 암호는 뭐야? / 안개. · "안개", 그에게만. |
 
 ## Schlüsselausdrücke (핵심 표현)
@@ -826,7 +733,7 @@
 |---|---|---|
 | 1 | das Erkennungswort | 인증 암호(서로를 알아보는 문구) |
 | 2 | die Antwort Wort für Wort wiederholen | 답을 한 마디 한 마디 반복하다 |
-| 3 | auf eine Formel stoßen | 어떤 공식(정형 문구)과 마주치다 |
+| 3 | sich eine Formel ausdenken | 공식(정형 문구)을 생각해 내다 |
 | 4 | das Kontaktprotokoll | 접촉 프로토콜 |
 | 5 | ein Mittelsmann sein | 중개인이다 |
 | 6 | sich ausweisen | 신분을 증명하다 |

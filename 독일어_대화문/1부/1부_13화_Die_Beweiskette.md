@@ -330,7 +330,7 @@
 > 그럼 오늘 이미 연방공화국의 전 스펙트럼을 본 셈이네.
 
 **HANNA:** Was willst du, Paul?
-> 원하는 게 뭐야, 파울?
+> 원하는 게 뭐야, 폴?
 
 **PAUL:** Ich habe gehört, ihr habt einen Termin bei Dr. Pohl. Das Bundesamt für Verfassungsschutz sollte dabei sein, es geht schließlich um Spionageabwehr.
 > 폴 박사와 약속이 있다고 들었어. 헌법보호청도 같이 있어야 해. 어쨌든 방첩 사안이니까.
@@ -717,7 +717,7 @@
 ## Szene 8 — Bundesanwaltschaft, Beweismittelraum · 연방검찰 증거물 보관실, 오후 5시
 
 **JUDITH:** So, Paul, du wolltest dabei sein, dann bist du jetzt dabei. Bitte setz dich.
-> 자, 파울, 같이 있고 싶다고 했지, 이제 함께야. 앉아.
+> 자, 폴, 같이 있고 싶다고 했지, 이제 함께야. 앉아.
 
 **JUDITH:** Ich schreibe das Protokoll, ihr beide seid die Zeugen. Pohl hat Akteneinsicht beantragt, da muss alles stimmen.
 > 조서는 내가 쓰고, 너희 둘이 증인이야. 폴이 기록 열람을 신청했으니 전부 맞아야 해.
@@ -780,7 +780,7 @@
 > 그리고 너 혼자 서 있지 않게 내 보고서에 네가 조치를 이끌었다고 적어 둘게.
 
 **JUDITH:** Danke, Paul. Also, das Siegel kommt jetzt auf die Verschlusskante.
-> 고마워, 파울. 이제 봉인을 봉투 접합부에 붙일게.
+> 고마워, 폴. 이제 봉인을 봉투 접합부에 붙일게.
 
 **JUDITH:** Ich bringe das Siegel an und fotografiere es mit Datum. Wenn irgendwer den Umschlag öffnet, sieht man es.
 > 봉인을 붙이고 날짜와 함께 사진을 찍을게. 누가 열면 눈에 보여.

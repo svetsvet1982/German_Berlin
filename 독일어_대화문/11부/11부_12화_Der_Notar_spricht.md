@@ -11,7 +11,7 @@
 ## 등장인물
 - **HANNA** — Hanna Becker, BND 요원. 면담에 동석해 질문을 제안한다.
 - **JUDITH** — Judith Maier, 연방검찰 법률가. 신문과 증인 관리의 법적 책임자. 한나와 du.
-- **GRUBER** — Dr. Florian Gruber, 오스트리아 국가보안 담당자. 한나와 du, 주디트와 Sie.
+- **GRUBER** — Dr. Florian Gruber, 오스트리아 국가보안 담당자. 한나와 du, 유디트와 Sie.
 - **AURICH** — Dr. Leopold Aurich, «Der Notar»의 본명, 50대 후반 변호사. 정중한 Sie, 한나에게는 끝까지 Sie.
 - **VERKÄUFERIN** — 중앙역 매점 점원.
 - **WACHBEAMTER** — 구금시설 출입 담당 경위.
@@ -21,8 +21,8 @@
 **JUDITH:** Na, da bist du ja, Hanna!
 > 아, 왔구나, 한나!
 
-**HANNA:** Ach, wirklich? Das tut mir leid.
-> 아, 정말? 안됐다.
+**HANNA:** Hallo, Judith! Wie war die Fahrt?
+> 안녕, 유디트! 여행은 어땠어?
 
 **JUDITH:** Der Zug war eine Dreiviertelstunde zu spät. Ich brauche etwas Richtiges zu essen.
 > 기차가 45분 늦었어. 제대로 된 걸 먹어야 하거든.
@@ -31,7 +31,7 @@
 > 그럼 매점에 가 보자.
 
 **HANNA:** Gruber wartet erst um neun.
-> 그루버는 9시에야 기다리니까.
+> 그루버는 9시에야 우릴 기다리니까.
 
 **VERKÄUFERIN:** Guten Morgen, was darf es sein?
 > 안녕하세요, 뭘 드릴까요?
@@ -75,11 +75,11 @@
 **JUDITH:** Könnten Sie mir noch sagen, wann der nächste Zug nach Berlin fährt?
 > 다음 베를린행 기차가 언제인지도 알려 주시겠어요?
 
-**JUDITH:** Heute Abend muss ich zurück, eigentlich.
-> 사실 오늘 저녁엔 돌아가야 해서요.
+**JUDITH:** Heute noch muss ich zurück, eigentlich.
+> 사실 오늘 중에 돌아가야 해서요.
 
-**VERKÄUFERIN:** Das steht auf der Tafel. Tagsüber alle zwei Stunden, nachts gegen zweiundzwanzig Uhr.
-> 전광판에 있어요. 낮엔 두 시간마다, 밤엔 22시경이에요.
+**VERKÄUFERIN:** Das steht auf der Tafel. Tagsüber alle zwei Stunden, abends gegen zweiundzwanzig Uhr.
+> 전광판에 있어요. 낮엔 두 시간마다, 저녁엔 22시경이에요.
 
 **JUDITH:** Okay. Und die Gleisnummer?
 > 알겠어요. 승강장 번호는요?
@@ -88,7 +88,7 @@
 > 대개 출발 20분 전에요. 맛있게 드세요!
 
 **HANNA:** Danke, Ihnen auch. Judith, ich habe die Gleise geprüft.
-> 고마워요, 좋은 하루요. 주디트, 승강장은 이미 확인했어.
+> 고맙습니다, 그쪽도요. 유디트, 승강장은 이미 확인했어.
 
 **HANNA:** Der Zug um elf Uhr vierzehn ginge noch. Aber wir nehmen ihn nicht.
 > 11시 14분 열차는 탈 수 있지만 안 탈 거야.
@@ -125,29 +125,29 @@
 **HANNA:** Er will wohl verhandeln. Wer verteidigt ihn?
 > 협상하려는 거네요. 변호는 누가 맡죠?
 
-**GRUBER:** Doktor Hofer. Ein erfahrener Strafverteidiger, ja.
+**GRUBER:** Doktor Hofer. Ein erfahrener Strafverteidiger.
 > 호퍼 박사요. 경험 많은 형사 변호사예요.
 
-**GRUBER:** Er sitzt bei jeder Frage dabei, klar. Die Staatsanwältin fragt aber nicht.
+**GRUBER:** Er sitzt bei jeder Frage dabei. Die Staatsanwältin fragt aber nicht.
 > 모든 질문에 함께 앉아요. 담당 검사는 질문하지 않고요.
 
 **JUDITH:** Gut. Ich führe, Hanna schlägt Fragen vor.
-> 좋아요. 제가 진행하고 한나가 질문을 제안해.
+> 좋아요. 제가 진행하고 한나가 질문을 제안할 거예요.
 
 **JUDITH:** Alles wird aufgezeichnet. Wichtig: gleich die Freiwilligkeit dokumentieren.
-> 어차피 전부 녹음돼. 중요한 건 바로 자발성을 기록하는 거야.
+> 어차피 전부 녹음됩니다. 중요한 건 바로 자발성을 기록하는 거예요.
 
 **GRUBER:** Klar, ist vorbereitet. Die Belehrung ist unterschrieben.
 > 물론 준비됐어요. 고지서는 서명됐습니다.
 
-**GRUBER:** Dazu eben ein Formular: Aussage auf eigenen Wunsch.
+**GRUBER:** Dazu ein Formular: Aussage auf eigenen Wunsch.
 > 그리고 본인 희망으로 진술한다는 서식도 있고요.
 
 **HANNA:** Und die Haftbedingungen? Kein Druck, ja?
 > 구금 조건은요? 압박은 없었죠?
 
-**GRUBER:** Ja: warme Mahlzeit, sieben Stunden Schlaf, Arzt. Das Protokoll bekommen Sie als Kopie.
-> 네. 따뜻한 식사, 일곱 시간 수면, 진찰. 기록은 사본으로 드릴게요.
+**GRUBER:** Ja: warme Mahlzeit, sieben Stunden Schlaf, Arzt. Das Protokoll bekommt Frau Maier als Kopie.
+> 네. 따뜻한 식사, 일곱 시간 수면, 진찰. 기록은 마이어 씨께 사본으로 드릴게요.
 
 **HANNA:** Gut. Kann er jederzeit eine Pause verlangen?
 > 좋아요. 언제든 휴식을 요구할 수 있나요?
@@ -164,8 +164,8 @@
 **GRUBER:** Die Handys sind bei der Kriminaltechnik. Der Schlüssel passt zu einem Zürcher Schließfach.
 > 휴대전화는 과학수사팀에 있고 열쇠는 취리히 사물함 거예요.
 
-**HANNA:** Dann sagen wir Marlies Keller doch Bescheid.
-> 그럼 마를리스 켈러에게 알려요.
+**HANNA:** Dann sagen wir Marlies doch Bescheid.
+> 그럼 마를리스에게 알리죠.
 
 **GRUBER:** Schon veranlasst: Bahnhof, Nummer, Mieter. Und noch etwas: Aurich will zuerst mit Hanna sprechen.
 > 이미 조치했어요. 역, 번호, 임차인까지요. 그리고 아우리히가 먼저 한나와 얘기하고 싶답니다.
@@ -205,8 +205,8 @@
 **HANNA:** Dann also Kontrollfragen: Erst, was wir belegen können, dann, was wir nicht kennen.
 > 그럼 통제 질문으로: 먼저 증명할 수 있는 것, 그다음 모르는 것.
 
-**HANNA:** Und dann vergleichen wir, klar.
-> 그리고 비교하는 거지, 물론.
+**HANNA:** Und dann vergleichen wir ja alles.
+> 그리고 전부 비교하는 거지.
 
 **JUDITH:** Jede Information bekommt eine Prüfliste: Wer bestätigt es, welches Dokument?
 > 정보마다 검증 목록이 붙어. 누가 확인하고 어떤 문서가 있는지.
@@ -273,7 +273,7 @@
 ## Szene 5 — Vernehmungsraum, Beginn · 면담실, 면담 시작
 
 **JUDITH:** Herr Doktor Aurich, ich bin Staatsanwältin Judith Maier von der Bundesanwaltschaft. Es geht um den Europäischen Haftbefehl und das Übergabeverfahren.
-> 아우리히 박사님, 연방검찰의 검사 주디트 마이어입니다. 유럽 체포영장과 인도 절차에 관한 건입니다.
+> 아우리히 박사님, 연방검찰의 검사 유디트 마이어입니다. 유럽 체포영장과 인도 절차에 관한 건입니다.
 
 **JUDITH:** Frau Becker nimmt als Beobachterin teil. Das Gespräch wird aufgezeichnet. Ist Ihnen das bekannt?
 > 베커 씨는 참관인으로 동석합니다. 대화는 녹음돼요. 알고 계시죠?
@@ -287,8 +287,8 @@
 **HANNA:** Guten Morgen. Ich bin nur Beobachterin, ehrlich.
 > 안녕하세요. 저는 정말 참관인일 뿐이에요.
 
-**HANNA:** Meine Fragen laufen halt über Maier.
-> 제 질문은 마이어 검사님을 통해 가요.
+**HANNA:** Meine Fragen laufen halt über Frau Maier.
+> 제 질문은 마이어 씨를 통해 가요.
 
 **JUDITH:** Ich belehre Sie jetzt ausdrücklich: Sie sind Beschuldigter wegen Bildung und Unterstützung einer kriminellen Vereinigung und wegen Geldwäsche.
 > 이제 명시적으로 고지합니다. 박사님은 범죄단체 결성·지원과 자금세탁 혐의 피의자입니다.
@@ -305,8 +305,8 @@
 **JUDITH:** Zusagen kann ich nichts. Wir halten nur fest, wie Sie zur Aufklärung beitragen.
 > 약속은 할 수 없어요. 박사님이 해명에 어떻게 기여하는지 기록할 뿐입니다.
 
-**AURICH:** Ist mir klar. Ich lese seit vierzig Jahren Verträge.
-> 알고 있습니다. 40년 동안 계약서를 읽어 왔어요.
+**AURICH:** Ist mir klar. Ich lese seit dreißig Jahren Verträge.
+> 알고 있습니다. 30년 동안 계약서를 읽어 왔어요.
 
 **AURICH:** Ich weiß genau, was in einem Vertrag steht.
 > 계약서에 뭐가 쓰여 있는지 정확히 압니다.
@@ -314,14 +314,14 @@
 **JUDITH:** Gut. Dann zu Ihrer Funktion. Wie beschreiben Sie Ihre Rolle?
 > 좋습니다. 그럼 박사님의 기능부터요. 역할을 어떻게 설명하시겠어요?
 
-**AURICH:** Als Bevollmächtigter, eben. Ich schloss Verträge ab, veranlasste Überweisungen, schrieb Berichte.
+**AURICH:** Als Bevollmächtigter. Ich schloss Verträge ab, veranlasste Überweisungen, schrieb Berichte.
 > 대리인으로서요. 계약을 체결하고 송금을 지시하고 보고서를 썼습니다.
 
 **AURICH:** Ich war halt Dienstleister, kein Gesinnungsgenosse.
 > 서비스 제공자였지 사상의 동조자는 아니었어요.
 
 **HANNA:** Frau Maier, darf ich eine Anschlussfrage vorschlagen?
-> 마이어 검사님, 후속 질문을 제안해도 될까요?
+> 마이어 씨, 후속 질문을 제안해도 될까요?
 
 **HANNA:** Für wen? Und wer hat ihn bezahlt?
 > 누구를 위해서요? 그리고 누가 보수를 냈죠?
@@ -342,7 +342,7 @@
 > 네, 2004년부터 연 18만 유로요.
 
 **AURICH:** Davor in Franken, anders hoch. Die Provision lag bei etwa einem Prozent.
-> 그 전엔 프랑으로 금액이 달랐고, 수수료는 약 1퍼센트였어요.
+> 그 전엔 스위스 프랑으로 금액이 달랐고, 수수료는 약 1퍼센트였어요.
 
 **JUDITH:** Gut, notiert. Haben Sie Belege?
 > 좋습니다. 증빙이 있나요?
@@ -360,10 +360,10 @@
 > 배제할 순 없지만 가능성은 낮습니다. 이해 못 하는 사람은 전할 것도 없으니까요.
 
 **HANNA:** Frau Maier, geben wir den Namen sofort an Keller weiter.
-> 마이어 검사님, 그 이름을 바로 켈러에게 넘기죠.
+> 마이어 씨, 그 이름을 바로 켈러에게 넘기죠.
 
 **HANNA:** Die Unterlagen sind dann gesichert.
-> 그럼 서류는 이미 확보되죠.
+> 그럼 서류는 확보되겠죠.
 
 **JUDITH:** Mache ich in der Pause. Also weiter: Wie funktionierten die Geldflüsse?
 > 휴식 시간에 하죠. 그럼 계속합니다. 자금 흐름은 어떻게 작동했나요?
@@ -376,7 +376,7 @@
 **AURICH:** Quellen, Sammelstellen, Verwendungszweck. Die Quellen waren alte Vermögen aus Südamerika, Immobilienerträge und seit den Neunzigern Zuwendungen von Unternehmern.
 > 출처, 집결지, 사용 목적이요. 출처는 남미의 옛 재산, 부동산 수익, 90년대부터는 기업인들의 기부였어요.
 
-**AURICH:** Die Unternehmer wollten anonym bleiben, klar.
+**AURICH:** Die Unternehmer wollten ja anonym bleiben.
 > 기업인들은 당연히 익명을 원했죠.
 
 **JUDITH:** Dürfen wir wissen, wer das war?
@@ -385,7 +385,7 @@
 **AURICH:** Sechs Namen habe ich im Kopf. Drei stehen in Ihren Akten.
 > 여섯 이름이 머릿속에 있습니다. 셋은 이미 귀측 기록에 있어요.
 
-**AURICH:** Schriftlich, nicht hier. Ich muss Namen mit Daten belegen können, eben.
+**AURICH:** Schriftlich, nicht hier. Ich muss Namen mit Daten belegen können.
 > 서면으로요, 여기서가 아니라. 이름은 날짜로 증명할 수 있어야 하니까요.
 
 **HANNA:** Das ist ein genauer Anspruch, ehrlich.
@@ -398,13 +398,13 @@
 > 뭐, 칭찬이라면 감사합니다.
 
 **AURICH:** Die Sammelstellen: die Zuger Stiftung, die Wiener Treuhand von Frau Pichler und ein historisches Forschungsinstitut in Berlin.
-> 집결지는 추크의 재단, 폴 변호사의 빈 수탁회사, 베를린의 역사 연구소였어요.
+> 집결지는 추크의 재단, 피히러 변호사의 빈 수탁회사, 베를린의 역사 연구소였어요.
 
 **JUDITH:** Das Institut brauchen wir für die Anklage. Welche Rolle spielte Professor Lauterbach?
 > 연구소가 공소에 필요합니다. 라우터바흐 교수의 역할은요?
 
-**AURICH:** Er schrieb eben Studien als Fachliteratur.
-> 그는 학술 문헌으로 연구서를 썼어요.
+**AURICH:** Er schrieb Studien, als Fachliteratur getarnt.
+> 그는 학술 문헌으로 위장한 연구서를 썼어요.
 
 **AURICH:** In Wahrheit waren es Gutachten für Gruppen. Geld fasste er nie an.
 > 실은 특정 집단을 위한 감정서였죠. 돈은 절대 안 만졌고요.
@@ -412,10 +412,10 @@
 **HANNA:** Und wohin ging das Geld?
 > 그럼 돈은 어디로 갔나요?
 
-**AURICH:** Als «Stipendien» halt, an Jugend- und Kulturvereine.
+**AURICH:** Als «Stipendien», an Jugend- und Kulturvereine.
 > «장학금» 명목으로 청소년·문화 단체에요.
 
-**AURICH:** Ein Ausschuss entschied, zweimal jährlich, ja.
+**AURICH:** Ein Ausschuss entschied, zweimal jährlich.
 > 위원회가 결정했어요, 해마다 두 번요.
 
 **JUDITH:** Auf dem Papier war also jede Zahlung unauffällig.
@@ -439,8 +439,8 @@
 **AURICH:** Das wäre Spekulation, und ich spekuliere nicht.
 > 그건 추측이고, 저는 추측하지 않습니다.
 
-**AURICH:** Er sprach englisch, wenn nicht deutsch. Man respektierte ihn eben.
-> 영어를 썼고 독일어는 가끔이었죠. 다들 그를 존중했어요.
+**AURICH:** Er sprach Englisch, nur selten Deutsch. Man respektierte ihn.
+> 영어를 썼고 독일어는 드물었죠. 다들 그를 존중했어요.
 
 **JUDITH:** Gut. Und Herr Dmitri Lenz? Wie kam er ins Spiel?
 > 좋습니다. 그럼 드미트리 렌츠 씨는요? 어떻게 들어왔죠?
@@ -452,7 +452,7 @@
 > 목적은 몰랐을 겁니다. 아니면 모르는 척했거나.
 
 **HANNA:** Das deckt sich mit der Buchhaltung. Frau Maier, ich schlage eine Pause vor, um Namen und Beträge abzugleichen.
-> 회계 장부와 일치하네요. 마이어 검사님, 이름과 금액을 대조하게 휴식을 제안합니다.
+> 회계 장부와 일치하네요. 마이어 씨, 이름과 금액을 대조하게 휴식을 제안합니다.
 
 **JUDITH:** Einverstanden. Wir unterbrechen um zehn Uhr fünfundvierzig. In einer halben Stunde sind wir zurück.
 > 동의합니다. 10시 45분에 중단하죠. 30분 뒤에 돌아옵니다.
@@ -474,16 +474,16 @@
 **JUDITH:** Die Frage ist doch: Sagt er etwas Neues?
 > 문제는 그가 새로운 걸 말하느냐지.
 
-**GRUBER:** Frau Doktor Maier, ich habe mit meiner Kollegin gesprochen. Der Schlüssel gehört zu einem Schließfach im Bahnhof Zürich.
-> 마이어 박사님, 동료와 얘기했어요. 열쇠는 취리히 역 사물함 거예요.
+**GRUBER:** Frau Maier, ich habe mit meiner Kollegin gesprochen. Der Schlüssel gehört zu einem Schließfach im Bahnhof Zürich.
+> 마이어 씨, 동료와 얘기했어요. 열쇠는 취리히 역 사물함 거예요.
 
 **GRUBER:** Und zwar auf eine Briefkastenfirma in London.
 > 그것도 런던의 우편함 회사 명의로요.
 
 **HANNA:** London wieder! Pichlers Vertrag trug einen englischen Stempel.
-> 또 런던이야! 폴의 계약서에 영국 도장이 있었잖아.
+> 또 런던이야! 피히러의 계약서에 영국 도장이 있었잖아.
 
-**HANNA:** Und die Briefe tragen M. H. Alles zeigt dorthin, ja.
+**HANNA:** Und die Briefe tragen M. H. Alles zeigt dorthin.
 > 편지엔 M. H.가 있어. 전부 거기를 가리켜.
 
 **JUDITH:** Das wird also unsere Kontrollfrage.
@@ -517,7 +517,7 @@
 > 딱 맞아. 조서에 들어갈 것만 말할게.
 
 **GRUBER:** Ein Hinweis aus Erfahrung: Aussagewillige wollen am Ende immer etwas hören.
-> 경험상 하나요. 진술 의사가 있는 사람은 결국 뭔가를 듣고 싶어 해요.
+> 경험에서 나온 조언 하나요. 진술 의사가 있는 사람은 결국 뭔가를 듣고 싶어 해요.
 
 **GRUBER:** Das ist Hebel und Risiko. Verständnis ja, Entlastung nein.
 > 그게 지렛대이자 위험이죠. 이해는 주되 면죄는 안 됩니다.
@@ -526,12 +526,12 @@
 > 좋네요, 적어 둘게요.
 
 **HANNA:** Verstanden werden ist nicht dasselbe wie freigesprochen werden.
-> 이해받는 것과 무죄 방면되는 건 다릅니다.
+> 이해받는 것과 무죄를 받는 건 다르죠.
 
 ## Szene 8 — Vernehmungsraum, Konrad Weiß · 면담실, 콘라트 바이스
 
 **JUDITH:** Also weiter. Herr Doktor Aurich, jetzt zu Konrad Weiß, Abteilungsleiter im Bundesnachrichtendienst.
-> 자, 계속합니다. 아우리히 박사님, 이제 연방정보국 분석부장 콘라트 바이스입니다.
+> 자, 계속합니다. 아우리히 박사님, 이제 연방정보국 부서장 콘라트 바이스입니다.
 
 **JUDITH:** Welche Rolle spielte er?
 > 그는 어떤 역할이었나요?
@@ -554,7 +554,7 @@
 **HANNA:** Wie kamen die Warnungen an?
 > 그 경고는 어떻게 왔나요?
 
-**AURICH:** Über eine Poststelle, die ich verwaltete, eben: Umschlag, kein Absender, ein Satz.
+**AURICH:** Über eine Poststelle, die ich verwaltete: Umschlag, kein Absender, ein Satz.
 > 제가 관리하던 사서함으로요. 발신인 없는 봉투에 한 문장이었어요.
 
 **AURICH:** Seine Handschrift war es nie. Ich wusste es aber.
@@ -566,8 +566,8 @@
 **AURICH:** Genau drei Tage nach Sitzungen, an denen er teilnahm.
 > 그가 참석한 회의 정확히 사흘 뒤였어요.
 
-**AURICH:** Datum und Uhrzeit habe ich notiert. Die Liste gebe ich gern.
-> 날짜와 시각을 적어 뒀어요. 목록은 기꺼이 드리죠.
+**AURICH:** Datum und Uhrzeit habe ich im Ordner notiert. Die Liste gebe ich gern.
+> 날짜와 시각을 서류철에 적어 뒀어요. 목록은 기꺼이 드리죠.
 
 **HANNA:** Welche Nummer hat der Ordner denn?
 > 그 서류철 번호는 뭐죠?
@@ -640,11 +640,11 @@
 **AURICH:** Also: blaue Tinte, eine Schleife am H, ein kräftiger Strich unter dem M.
 > 파란 잉크, H의 고리, M 아래의 굵은 선이에요.
 
-**AURICH:** Frau Pichler sagte Ihnen dasselbe. Mehr kann ich nicht sagen, ohne zu erfinden.
-> 폴 변호사도 아마 같은 말을 했을 겁니다. 지어내지 않고는 더 말 못 해요.
+**AURICH:** Frau Pichler wird Ihnen dasselbe gesagt haben. Mehr kann ich nicht sagen, ohne zu erfinden.
+> 피히러 변호사도 아마 같은 말을 했을 겁니다. 지어내지 않고는 더 말 못 해요.
 
 **HANNA:** Das deckt sich mit Frau Pichlers Beschreibung, und Sie kannten sie nicht.
-> 폴 변호사의 설명과 일치하는데, 박사님은 그걸 모르셨죠.
+> 피히러 변호사의 설명과 일치하는데, 박사님은 그걸 모르셨죠.
 
 **HANNA:** Das spricht für Ihre Verlässlichkeit.
 > 그건 박사님의 신뢰성을 뒷받침해요.
@@ -676,7 +676,7 @@
 **HANNA:** Ich werde da sein, ja. Als Zeugin, nicht als Beistand.
 > 거기 있겠습니다. 증인으로서이지 조력자가 아니라요.
 
-**HANNA:** Den Unterschied verwische ich nicht, klar.
+**HANNA:** Den Unterschied verwische ich nicht.
 > 그 차이는 흐리지 않을 겁니다.
 
 ## Szene 10 — Hauptbahnhof, Bahnsteig · 중앙역 승강장, 오후
@@ -690,14 +690,14 @@
 **HANNA:** Ja. Man hilft einem Zeugen am meisten, wenn man ihm nichts schuldet.
 > 응. 증인에게는 아무것도 빚지지 않을 때 가장 도움이 돼.
 
-**HANNA:** Nur Aufmerksamkeit, keine Nachsicht, eben.
+**HANNA:** Nur Aufmerksamkeit, keine Nachsicht.
 > 오직 주의력만, 관용은 없이.
 
-**JUDITH:** Ich fahre um sechzehn Uhr dreißig. Die Akten sollen morgen früh bei mir liegen. Und du?
-> 난 16시 30분 기차로 가. 서류가 내일 아침 내 곁에 있게. 너는?
+**JUDITH:** Ich fahre um siebzehn Uhr vierzehn. Die Akten sollen morgen früh bei mir liegen. Und du?
+> 난 17시 14분 기차로 가. 서류는 내일 아침 내 책상에 있어야 해. 너는?
 
 **HANNA:** Ich bleibe bis morgen, wegen der Schriftvergleichung mit Frau Pichler.
-> 난 폴 변호사와의 필적 비교 때문에 내일까지 남아.
+> 난 피히러 변호사와의 필적 비교 때문에 내일까지 남아.
 
 **HANNA:** Danach fliege ich zurück. Welches Gleis hat dein Zug eigentlich?
 > 그다음 비행기로 돌아가. 네 기차는 몇 번 승강장이야?
@@ -709,7 +709,7 @@
 > 그래, 호텔에서 먹을게.
 
 **HANNA:** Eine Sache noch, Judith: Aurich hat nicht gesagt, wer in England sitzt. Nur, dass einer sitzt.
-> 하나 더, 주디트. 아우리히는 영국에 누가 있는지는 말 안 했어. 누군가 있다고만.
+> 하나 더, 유디트. 아우리히는 영국에 누가 있는지는 말 안 했어. 누군가 있다고만.
 
 **JUDITH:** Genau, das führt uns nach London. Das Rechtshilfeersuchen dauert Monate.
 > 맞아, 그게 런던으로 이끌어. 사법공조 요청은 몇 달 걸려.
@@ -726,7 +726,7 @@
 **JUDITH:** Hast du übrigens schon mit Yusuf über das Zürcher Schließfach gesprochen?
 > 그나저나 취리히 사물함 건은 유수프와 얘기했어?
 
-**HANNA:** Noch nicht, aber heute Abend, klar.
+**HANNA:** Noch nicht, aber heute Abend.
 > 아직, 하지만 오늘 저녁에 할게.
 
 **HANNA:** Er soll prüfen, ob in der Liste die Spalten fehlen, die Aurich nannte.
@@ -738,8 +738,8 @@
 **JUDITH:** Sind sie da, wollte er uns in die Irre führen. Auch das ist belastbar, wenn wir sauber dokumentieren.
 > 열이 있다면 우릴 속이려 한 거고. 깨끗이 기록하면 그것도 증거로 버텨.
 
-**HANNA:** Dann schreibe ich es heute Abend ins Protokoll, mit Datum und Uhrzeit. Lieber früh als spät, eben.
-> 그럼 오늘 저녁 날짜와 시각을 적어 조서에 남길게. 늦느니 일찍이 낫지.
+**HANNA:** Dann schreibe ich es heute Abend ins Protokoll, mit Datum und Uhrzeit. Lieber früh als spät.
+> 그럼 오늘 저녁 날짜와 시각을 적어 조서에 남길게. 늦는 것보다 일찍이 낫지.
 
 **JUDITH:** Mein Zug fährt ein. Komm gut ins Hotel!
 > 내 기차가 들어온다. 호텔까지 잘 가!
@@ -760,7 +760,7 @@
 | 10 | eine Aussage zu den Akten nehmen | 진술을 기록에 첨부하다 |
 | 11 | die Beschuldigte oder der Beschuldigte | 피의자 |
 | 12 | sich mit Belegen decken | 증빙과 일치하다 |
-| 13 | die Glaubwürdigkeit beurteilen | 신빙성을 평가하다 |
+| 13 | für die Glaubwürdigkeit zählen | 신빙성에 중요하다 |
 | 14 | als Zeuge in der Hauptverhandlung auftreten | 본심 공판에서 증인으로 나서다 |
 
 ## Sprechübung (말하기 연습)
@@ -785,7 +785,7 @@
 9. Muss ich die denn abgeben?
    > 이건 맡겨야 하나요?
 10. Frau Maier, darf ich eine Anschlussfrage vorschlagen?
-    > 마이어 검사님, 후속 질문을 제안해도 될까요?
+    > 마이어 씨, 후속 질문을 제안해도 될까요?
 11. Gut, das nehmen wir zu den Akten. Freiwilligkeit ist dokumentiert.
     > 좋습니다, 기록에 첨부합니다. 자발성은 기록됐어요.
 12. Gut, ich nehme die Erklärung zu den Akten. Zusagen kann ich nicht machen.
@@ -796,8 +796,8 @@
 |---|---|---|---|
 | Wie viel macht das zusammen? | Vier Euro dreißig. | Zusammen vier Euro dreißig, bitte. | 합쳐서 얼마죠? / 4유로 30센트요. · 합쳐서 4유로 30센트입니다. |
 | Welches Gleis hat Ihr Zug? | Gleis acht. | Laut Tafel Gleis acht. | 기차는 몇 번 승강장이에요? / 8번요. · 전광판엔 8번이에요. |
-| Wann beginnt die Hauptverhandlung? | Am zehnten März. | Sie beginnt am zehnten März in Berlin. | 본심은 언제 시작하죠? / 3월 10일요. · 3월 10일 베를린에서 시작해요. |
-| Wer ist sein Verteidiger? | Doktor Hofer. | Doktor Hofer, ein Wiener Strafverteidiger. | 변호인은 누구예요? / 호퍼 박사요. · 빈의 형사 변호사 호퍼 박사요. |
+| Wann beginnt die Hauptverhandlung? | Am zehnten März. | Sie beginnt am zehnten März. | 본심은 언제 시작하죠? / 3월 10일요. · 3월 10일에 시작해요. |
+| Wer ist sein Verteidiger? | Doktor Hofer. | Doktor Hofer, ein erfahrener Strafverteidiger. | 변호인은 누구예요? / 호퍼 박사요. · 경험 많은 형사 변호사 호퍼 박사요. |
 | Wo liegt der Schlüssel her? | Zu einem Schließfach. | Zu einem Schließfach im Bahnhof Zürich. | 그 열쇠는 어디 거죠? / 사물함 거예요. · 취리히 역 사물함 거예요. |
 
 ## 화 끝 한 줄 (Cliffhanger)

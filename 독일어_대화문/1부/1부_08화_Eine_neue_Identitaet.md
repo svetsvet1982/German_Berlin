@@ -749,7 +749,7 @@
 > 우리는 나중에 깨질 걸 원하지 않아.
 
 **HANNA:** Eben. Judith meint übrigens, wir brauchen bis Donnerstag die Verfügung der Staatsanwaltschaft.
-> 그러게. 그건 그렇고, 주디트 말로는 목요일까지 검찰의 처분서가 필요하대.
+> 그러게. 그건 그렇고, 유디트 말로는 목요일까지 검찰의 처분서가 필요하대.
 
 **HANNA:** Sonst ist der Weg in das Fach ja versperrt. Hast du etwas gehört?
 > 안 그러면 금고로 가는 길이 막혀. 뭐 들은 거 있어?
@@ -767,7 +767,7 @@
 > 그럼 나는 목요일 이른 아침에 은행 앞에서 지켜보는 수밖에 없네. 아무의 시간도 아닌 때에 갈 거야.
 
 **KONRAD:** Gut, aber sei bitte vorsichtig. Ich schicke dir Judith und eine Zürcher Kollegin zur Seite.
-> 좋아, 하지만 조심해. 주디트와 취리히 동료 한 명을 붙여 줄게.
+> 좋아, 하지만 조심해. 유디트와 취리히 동료 한 명을 붙여 줄게.
 
 **KONRAD:** Iss auch mal etwas Richtiges!
 > 제대로 된 것도 좀 먹어!

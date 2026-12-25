@@ -5,7 +5,7 @@
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 공소 증거 번들링 — 증거 목록 작성, 증거 번호 부여, 증인 순서 설계
 - 일상 대화 장면: Szene 1 (법원 구내 카페 주문), Szene 2 (우편 접수 창구에서 등기 발송)
-- 이전 화 요약: 빈에서 Dr. Aurich가 증언을 수락하고 Konrad의 역할과 코르도네 자금의 마지막 흐름을 인정했다. 그는 "모든 명부를 가진 사람은 영국에 있다"고 말하며 증언 날짜를 알렸다. 한나는 아직 풀지 못한 단서를 안고 베를린으로 돌아왔다.
+- 이전 화 요약: 빈에서 Dr. Aurich가 증언을 수락하고 Konrad의 역할과 코르돈 자금의 마지막 흐름을 인정했다. 그는 "모든 명부를 가진 사람은 영국에 있다"고 말하며 증언 날짜를 알렸다. 한나는 아직 풀지 못한 단서를 안고 베를린으로 돌아왔다.
 - 다음 화 후크: 연방 의회 조사위원회가 한나를 증인으로 소환한다.
 
 ## 등장인물
@@ -13,8 +13,8 @@
 - **JUDITH** — Judith Maier, 연방검찰 소속 법률가. 공소 제기를 이끈다.
 - **PAUL** — Paul Hartmann, 연방헌법보호청 방첩 담당. 결사 금지 자료를 가져온다.
 - **KONRAD** — Konrad Weiß, 전 BND 분석부장. 구속 중이며 한나와 마지막으로 면담한다.
-- **SEIDEL** — Gerhard Seidel, 알테 카메라덴의 원로, 전 슈타지 장교.
-- **LAUTERBACH** — Prof. Dr. Henrik Lauterbach, 코르도네 위장 역사연구소 소장.
+- **SEIDEL** — Gerhard Seidel, 카메라덴의 원로, 전 슈타지 장교.
+- **LAUTERBACH** — Prof. Dr. Henrik Lauterbach, 코르돈 위장 역사연구소 소장.
 - **BARISTA** — 법원 구내 카페 직원.
 - **BEAMTIN** — 우편 접수 창구 직원.
 - **WACHTMEISTER** — 증거물 보관실·접견실 담당 직원.
@@ -62,7 +62,7 @@
 **HANNA:** Aber verstehen tut es kaum jemand. Wie ist denn der Stand bei der Anklageschrift?
 > 그래도 알아듣는 사람은 거의 없지. 그런데 공소장은 어디까지 됐어?
 
-**JUDITH:** Gestern Nacht habe ich ihn beendet.
+**JUDITH:** Gestern Nacht habe ich sie beendet.
 > 어젯밤에 끝냈어.
 
 **HANNA:** Wirklich? Wie viele Seiten denn?
@@ -184,7 +184,7 @@
 > 재판부가 아우리히를 먼저 들으면 나머지는 전부 그의 진술을 뒷받침하는 걸로만 보게 돼.
 
 **JUDITH:** Eben. Deshalb beginne ich mit Urkunden.
-> 그래서 말이야. 나는 서류부터 시작해.
+> 맞아. 그래서 나는 서류부터 시작해.
 
 **JUDITH:** Also erst die Überweisungen, dann die Verträge, dann die Zeugen.
 > 먼저 송금 내역, 그다음 계약서, 그다음 증인들.
@@ -222,7 +222,7 @@
 **JUDITH:** Abgemacht. Jede Seite bekommt ja einen Vermerk, wer sie wann bearbeitet hat. Die Verteidigung sucht jede Lücke.
 > 그러자. 쪽마다 누가 언제 다뤘는지 기록을 남겨야 해. 변호인단은 모든 빈틈을 찾을 테니까.
 
-## Szene 4 — Asservatenkammer der Bundesanwaltschaft · früher Nachmittag, Übergabeprotokoll
+## Szene 4 — Asservatenkammer der Bundesanwaltschaft · mittags, Übergabeprotokoll
 
 **HANNA:** Guten Tag, Herr Kollege. Ich soll die Originale aus dem Schweizer Schließfach freigeben lassen.
 > 안녕하세요. 스위스 금고에서 나온 원본을 출고하라는 지시를 받았어요.
@@ -287,15 +287,15 @@
 **WACHTMEISTER:** Bitte sehr. Die Versiegelung nach der Verhandlung machen wir eben genauso gründlich, dann ist die Kette von beiden Seiten geschlossen.
 > 천만에요. 재판 후 재봉인도 똑같이 철저히 할게요, 그러면 연쇄가 양쪽에서 닫힙니다.
 
-## Szene 5 — Besprechungsraum · mittags, Vereinsverbot
+## Szene 5 — Besprechungsraum · früher Nachmittag, Vereinsverbot
 
 **PAUL:** Entschuldigt die Verspätung, die Sicherheitskontrolle hat meinen Dienstausweis echt dreimal geprüft.
 > 늦어서 미안. 보안 검색에서 내 신분증을 세 번이나 확인했어.
 
 **JUDITH:** Gut, setz dich. Hanna, du kennst Paul ja.
-> 좋아, 앉아. 한나, 파울 알지?
+> 좋아, 앉아. 한나, 폴 알지?
 
-**PAUL:** Zuständig ist also das Bundesinnenministerium, weil die Strukturen in mehreren Ländern tätig sind.
+**PAUL:** Zuständig ist das Bundesinnenministerium, weil die Strukturen in mehreren Ländern tätig sind.
 > 여러 주에서 활동하는 구조라서 연방 내무부가 관할이야.
 
 **PAUL:** Die Verbotsverfügung stützt sich eben darauf, dass Zweck und Tätigkeit den Strafgesetzen zuwiderlaufen.
@@ -332,7 +332,7 @@
 > 맞아. 그리고 취소 소송은 연방행정법원에 바로 제기돼.
 
 **PAUL:** Als erste und einzige Instanz. Das geht schnell, aber Pannen dürfen wir uns echt nicht leisten.
-> 일심이자 단심이야. 빨라지지만 실수는 용납할 수 없어.
+> 일심이자 단심이야. 빠르지만 실수는 용납할 수 없어.
 
 **HANNA:** Und die Räume und Konten?
 > 사무실이랑 계좌는 어떻게 돼?
@@ -377,7 +377,7 @@
 > 접근이 제한된 첨부 자료를 참조하게 해. 공개 부분에는 그림이 없어.
 
 **JUDITH:** Danke, Paul. Noch etwas: Das Verbot ist ja keine Strafe.
-> 고마워, 파울. 하나 더: 금지는 형벌이 아니야.
+> 고마워, 폴. 하나 더: 금지는 형벌이 아니야.
 
 **JUDITH:** Es ersetzt auch kein Urteil. Es sagt nur, dass diese Strukturen in diesem Land nicht mehr existieren dürfen.
 > 판결의 대용품도 아니고. 이런 조직들이 이 나라에 더는 존재해선 안 된다는 선언일 뿐이야.
@@ -388,7 +388,7 @@
 > 라우터바흐 교수님, 변호인과 함께 와 주셔서 감사합니다.
 
 **LAUTERBACH:** Frau Maier, ich bin Historiker, kein Bankier. Ich pflege halt Archive und veranstalte Tagungen.
-> 마이어 검사님, 저는 역사학자지 은행가가 아닙니다. 그저 문서고를 관리하고 학술대회를 열 뿐이에요.
+> 마이어 씨, 저는 역사학자지 은행가가 아닙니다. 그저 문서고를 관리하고 학술대회를 열 뿐이에요.
 
 **HANNA:** Herr Professor, Hanna Becker. Ich lese Ihnen nur vor, was in den Akten steht.
 > 교수님, 한나 베커입니다. 서류에 있는 내용만 읽어 드립니다.
@@ -474,7 +474,7 @@
 > 자이델 씨, 듣기는 하겠지만 아무 약속도 하지 않겠습니다.
 
 **HANNA:** Was Sie jetzt sagen, kann Frau Maier später weitergeben, wenn es für das Verfahren erheblich ist.
-> 지금 하시는 말씀은 사건과 관련 있으면 마이어 검사가 나중에 전달할 수 있어요.
+> 지금 하시는 말씀은 사건과 관련 있으면 마이어 씨가 나중에 전달할 수 있어요.
 
 **SEIDEL:** Das ist mir recht. Ich habe ja nie selbst entschieden, jeder Befehl kam von oben.
 > 그래도 상관없습니다. 저는 한 번도 스스로 결정하지 않았어요, 모든 명령은 위에서 왔습니다.
@@ -524,7 +524,7 @@
 > 베커 씨, 삼십 분입니다. 저는 방 안에 있어야 합니다.
 
 **HANNA:** Danke, das ist schon in Ordnung. Guten Abend, Konrad.
-> 감사합니다, 괜찮습니다. 안녕하세요, 콘라트.
+> 감사합니다, 괜찮습니다. 안녕, 콘라트.
 
 **KONRAD:** Guten Abend, Hanna. Ich hätte nicht gedacht, dass du doch noch kommst.
 > 안녕, 한나. 네가 결국 올 줄은 몰랐어.
@@ -563,7 +563,7 @@
 > 우리 할아버지가 그렇게 정해 놓아서 거기 있었던 거야.
 
 **HANNA:** Stimmt, nichts wurde abgehoben.
-> 그건 맞아, 계좌 내역상 인출은 없었어.
+> 맞아, 인출된 건 없었어.
 
 **HANNA:** Aber im Treuhandvertrag, Beweismittel zweihundertfünfzig, bist du als wirtschaftlich Berechtigter geführt.
 > 하지만 신탁 계약서, 증거 250번에는 네가 실질 수익자로 올라 있어.
@@ -631,8 +631,8 @@
 **KONRAD:** Was wird denn jetzt aus dir, Hanna? Bleibst du im Dienst?
 > 이제 너는 어떻게 되는 거니, 한나? 조직에 남을 거야?
 
-**HANNA:** Das weiß ich noch nicht. Der Untersuchungsausschuss wird mich vorladen, und danach entscheide ich.
-> 아직 몰라. 조사위원회가 나를 소환할 거고, 그 뒤에 결정할 거야.
+**HANNA:** Das weiß ich noch nicht. Falls der Untersuchungsausschuss mich vorlädt, entscheide ich danach.
+> 아직 몰라. 조사위원회가 나를 소환하면 그 뒤에 결정할 거야.
 
 **HANNA:** Es ist die erste Entscheidung seit Jahren, die ich nicht von einem Vorgesetzten abnehmen lasse.
 > 몇 년 만에 처음으로 상관에게 맡기지 않고 내가 직접 하는 결정이야.
@@ -673,7 +673,7 @@
 > 그럼 일정에 맞아. 기소는 이루어졌어.
 
 **JUDITH:** Das Gericht prüft die Eröffnung des Hauptverfahrens. Die Verteidigung hat vier Wochen für ihre Stellungnahme.
-> 법원은 본 재판 개시를 심사하고, 변호인단은 의견 제출에 사 주가 있어.
+> 법원은 본 재판 개시를 심사하고, 변호인단은 의견 제출에 4주가 있어.
 
 **HANNA:** Ich bin müde, aber merkwürdig ruhig.
 > 피곤한데 이상하게 차분해.
@@ -711,7 +711,7 @@
 ## Szene 10 — Hannas Wohnung · später Abend, Yusuf am Telefon
 
 **YUSUF:** Hanna, ich wollte mal hören, ob du noch lebst. In der Kantine heißt es, du warst bei Konrad.
-> 한나, 아직 살아 있는지 궁금했어. 구내식당에서 네가 콘라트를 만났다고들 하더라.
+> 한나, 아직 살아 있는지 궁금했어요. 구내식당에서 콘라트를 만났다고들 하더라고요.
 
 **HANNA:** Ich lebe, ich habe Hunger.
 > 살아 있고, 배고파.
@@ -720,10 +720,10 @@
 > 방금 냉장고를 열었더니 공소장보다 오래된 요구르트가 나왔어.
 
 **YUSUF:** Dann wirf ihn weg, bevor er in die Beweisliste kommt.
-> 증거 목록에 오르기 전에 버려.
+> 증거 목록에 오르기 전에 버리세요.
 
 **YUSUF:** Wie hat Konrad denn reagiert, als du ihm die Nummern vorgelesen hast?
-> 번호를 읽어 줬을 때 콘라트는 어떻게 반응했어?
+> 번호를 읽어 줬을 때 콘라트는 어떻게 반응했어요?
 
 **HANNA:** Er hat nicht gestritten, nur erklärt.
 > 다투지 않고 설명만 했어.
@@ -732,10 +732,10 @@
 > 나라를 지키고 싶었다고 하더라. 나는 반박하지 않고 날짜만 덧붙여 읽었어.
 
 **YUSUF:** Ehrlich? Das ist ziemlich brutal, auf eine höfliche Art.
-> 진짜? 정중하지만 꽤 잔인한 방식이네.
+> 정말요? 정중하지만 꽤 잔인한 방식이네요.
 
 **YUSUF:** Und wie geht es dir damit?
-> 그래서 기분이 어때?
+> 그래서 기분이 어때요?
 
 **HANNA:** Das weiß ich noch nicht.
 > 아직 모르겠어.
@@ -744,7 +744,7 @@
 > 감정은 나중에, 바인더가 책장에 꽂히고 아무도 나한테 뭘 원하지 않을 때 올 것 같아.
 
 **YUSUF:** Dann sorge ich dafür, dass du wenigstens etwas isst. Morgen bringe ich dir ein Käsebrötchen und einen Tee ins Büro, klar?
-> 그럼 최소한 뭐라도 먹게 해 줄게. 내일 사무실로 치즈 롤빵이랑 차를 가져다줄게, 알았지?
+> 그럼 최소한 뭐라도 드시게 할게요. 내일 사무실로 치즈 롤빵이랑 차를 가져다줄게요, 알겠죠?
 
 **HANNA:** Das nehme ich an, danke.
 > 고맙게 받을게.
@@ -753,10 +753,10 @@
 > 참고로 위원회가 나를 소환했어, 아직 못 들었다면.
 
 **YUSUF:** Doch, das hat sich schon herumgesprochen.
-> 들었어, 벌써 소문이 났더라.
+> 들었어요, 벌써 소문이 났더라고요.
 
 **YUSUF:** Ich schaue mir an, wer im Ausschuss mit wem Mittag isst und wer wessen Wahlkampf bezahlt hat. Man weiß ja nie.
-> 위원회에서 누가 누구랑 점심 먹고 누가 누구 선거 운동 비용을 댔는지 볼게. 모르는 일이잖아.
+> 위원회에서 누가 누구랑 점심 먹고 누가 누구 선거 운동 비용을 댔는지 볼게요. 모르는 일이잖아요.
 
 **HANNA:** Okay, mach das, aber bitte nur mit offenen Quellen und mit Vermerk.
 > 그렇게 해, 하지만 공개 자료만 쓰고 기록도 남겨 줘.
@@ -765,7 +765,7 @@
 > 나중에 우리가 선을 넘었다고 누가 비난하지 않았으면 해.
 
 **YUSUF:** Schlaf gut, iss was Warmes.
-> 잘 자, 한나, 따뜻한 걸 좀 먹어.
+> 잘 자요, 한나, 따뜻한 걸 좀 먹어요.
 
 **HANNA:** Gute Nacht, Yusuf. Bis morgen, und danke für den Tee im Voraus.
 > 잘 자, 유수프. 내일 보자, 차는 미리 고마워.
@@ -798,7 +798,7 @@
 2. Moment, wieso? Wir haben doch die Rechtshilfe-Protokolle.
    > 잠깐, 왜? 사법공조 조서가 있잖아.
 3. Und wie geht es dir damit?
-   > 그래서 기분이 어때?
+   > 그래서 기분이 어때요?
 4. Bitte unterschreiben Sie hier, und hier bestätigen Sie die Vollständigkeit.
    > 여기에 서명하시고, 여기에는 내용물이 빠짐없다고 확인해 주세요.
 5. Kann ich eine Kopie des Einlieferungsbelegs bekommen?
@@ -812,7 +812,7 @@
 9. Genau, die Beweiskette muss lückenlos sein.
    > 그래서 증거 연쇄가 빈틈없어야 해.
 10. Die Verteidigung hat vier Wochen für ihre Stellungnahme.
-    > 변호인단은 의견 제출에 사 주가 있어.
+    > 변호인단은 의견 제출에 4주가 있어.
 11. Ich habe nur wenige Minuten, bevor man mich in die Zelle zurückbringt.
     > 감방으로 돌아가기 전까지 몇 분밖에 없어요.
 

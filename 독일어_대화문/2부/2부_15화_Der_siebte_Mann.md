@@ -14,7 +14,7 @@
 - **KONRAD** — Konrad Weiß, BND 분석부장. 체포 장면의 지휘자.
 - **PAUL** — Paul Hartmann, BfV 방첩 담당.
 - **JUDITH** — Judith Maier, 연방검찰 법률가. 영장과 권리 고지를 맡는다.
-- **SVEN** — Sven Albrecht, 포렌식 회계사이자 팀의 Kassenführer. 코르도네 연락책.
+- **SVEN** — Sven Albrecht, 포렌식 회계사이자 팀의 Kassenführer. 코르돈 연락책.
 - **RENATE** — Renate Becker, 한나의 어머니. 판코브 거주.
 - **FAHRGAST** — U-Bahn 승객.
 - **KASSIERERIN** — 슈퍼마켓 계산원.
@@ -154,7 +154,7 @@
 > 누가 네 계정을 썼을 가능성은 배제할 수 있어?
 
 **YUSUF:** Klar. Meine Protokolle liegen bei Paul, mit Hash-Werten, damit sie niemand ändern kann. Hier ist die Bestätigung.
-> 물론이지. 내 로그는 해시값을 붙여 파울에게 있어, 아무도 못 바꾸게. 여기 확인서야.
+> 물론이지. 내 로그는 해시값을 붙여 폴에게 있어, 아무도 못 바꾸게. 여기 확인서야.
 
 **HANNA:** Danke, das ist sauber gearbeitet. Also: Zeitstempel, Zugriffsprotokoll, Wachsspuren und eine Kennung. Das ist mehr als ein Verdacht.
 > 고마워, 깔끔하게 했네. 그러니까 타임스탬프, 접근 로그, 왁스 흔적, 식별 정보. 의심 이상이야.
@@ -186,7 +186,7 @@
 > 증빙은 침수로 사라졌어. 그걸 숨긴 건 아니잖아.
 
 **HANNA:** Niemand wirft dir etwas vor, Paul. Aber die Lücke ist halt da.
-> 아무도 널 탓하지 않아, 파울. 다만 공백은 있는 거지.
+> 아무도 널 탓하지 않아, 폴. 다만 공백은 있는 거지.
 
 **JUDITH:** Na ja, das ist nur ein Indiz. Fahren Sie bitte fort, Frau Becker. Nennen Sie mir doch bei jedem Punkt eine mögliche harmlose Erklärung.
 > 글쎄요, 그건 정황일 뿐이에요. 계속하세요, 베커 씨. 각 항목마다 가능한 무해한 설명도 말씀해 주세요.
@@ -312,7 +312,7 @@
 > 정산 담당이니까요. 아홉 시에 서류철을 들고 올 거예요.
 
 **KONRAD:** Dann machen wir es doch dort. Frau Maier, Sie kommen mit dem Haftbefehl.
-> 그럼 거기서 하자. 마이어 검사님은 영장을 들고 오세요.
+> 그럼 거기서 하자. 마이어 씨은 영장을 들고 오세요.
 
 **JUDITH:** Ich bin einverstanden.
 > 동의합니다.
@@ -473,7 +473,7 @@
 > 아, 이제 존댓말을 쓰네. 나쁜 신호야. 오랜 우정의 끝이나 독촉의 시작처럼 들리거든.
 
 **HANNA:** Es ist der Anfang eines Verfahrens. Frau Maier, bitte.
-> 절차의 시작입니다. 마이어 검사님, 부탁드립니다.
+> 절차의 시작입니다. 마이어 씨, 부탁드립니다.
 
 **JUDITH:** Herr Albrecht, mein Name ist Judith Maier. Ich bin Bundesanwältin. Der Ermittlungsrichter des Bundesgerichtshofs hat gegen Sie einen Haftbefehl erlassen.
 > 알브레히트 씨, 저는 연방검사 유디트 마이어입니다. 연방대법원 수사판사가 당신에 대한 구속영장을 발부했습니다.
@@ -551,7 +551,7 @@
 > 알브레히트 씨, 1998년부터 2001년까지 빈에서 사셨습니다. 그 기간의 증빙은 없어요. 설명하시겠습니까, 아니면 여기서도 진술거부권을 쓰시겠습니까?
 
 **SVEN:** Es gilt auch hier, Frau Maier. Aber eines sage ich doch, ohne Gewähr: In Wien habe ich gelernt, wie man Geld ohne Spuren wandern lässt.
-> 여기서도 유효하죠, 마이어 검사님. 하지만 하나는 보증 없이 말씀드리죠. 빈에서 저는 돈을 흔적 없이 이동시키는 법을 배웠습니다.
+> 여기서도 유효하죠, 마이어 씨. 하지만 하나는 보증 없이 말씀드리죠. 빈에서 저는 돈을 흔적 없이 이동시키는 법을 배웠습니다.
 
 **PAUL:** Moment, wie meinen Sie das?
 > 잠깐, 무슨 뜻입니까?

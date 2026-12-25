@@ -24,7 +24,7 @@
 **KONRAD:** Du bist ja ganz dünn geworden.
 > 너 살이 쏙 빠졌구나.
 
-**HANNA:** Guten Morgen! Das ist nur das Essen.
+**HANNA:** Guten Morgen! Das ist doch nur das Essen.
 > 안녕하세요! 그냥 음식 때문이에요.
 
 **HANNA:** Ein paar Tage Kantine, schon passt's.
@@ -63,8 +63,8 @@
 **KONRAD:** Aber jeden Abend dachte ich: Ich hatte versprochen, dich herauszuholen, und es war zu spät.
 > 하지만 매일 저녁 이렇게 생각했어. 널 빼내겠다고 약속했는데 너무 늦었다고.
 
-**HANNA:** Zu spät? Ich bin ja draußen.
-> 너무 늦었다고요? 저는 나왔잖아요.
+**HANNA:** Zu spät? Sie haben mich doch herausgeholt.
+> 너무 늦었다고요? 저를 빼내 주셨잖아요.
 
 **KONRAD:** Moment mal. Du siezt mich ja!
 > 잠깐. 나한테 Sie라고 하네!
@@ -118,7 +118,7 @@
 **KONRAD:** Ich habe den Vermerk ja selbst diktiert.
 > 그 기록은 내가 직접 받아 적게 했어.
 
-**KONRAD:** Und der polnische Haftbericht bestätigt es. Niemand im Haus zweifelt an dir.
+**KONRAD:** Und der polnische Haftbericht bestätigt es ja. Niemand im Haus zweifelt an dir.
 > 폴란드 측 구금 보고서도 그걸 확인해 준다. 이 건물에서 널 의심하는 사람은 없어.
 
 **HANNA:** Das beruhigt mich mehr, als ich zugeben möchte. Dann gehe ich jetzt zu Yusuf.
@@ -127,28 +127,28 @@
 ## Szene 2 — Großraumbüro, Yusufs Platz · 같은 날 오전
 
 **YUSUF:** Da ist sie ja! Die Frau, die in der Akte als »vorübergehend nicht erreichbar« lief.
-> 드디어 왔네! 서류에 "일시적으로 연락 불가"라고 적혀 있던 그 사람.
+> 드디어 왔네요! 서류에 "일시적으로 연락 불가"라고 적혀 있던 그 사람이요.
 
 **YUSUF:** Dein Stuhl blieb warm, ehrlich!
-> 네 의자는 따뜻했어, 진짜야!
+> 의자 계속 따뜻했어요, 진짜예요!
 
 **HANNA:** Die Rückenlehne hängt aber schief.
 > 등받이가 기울어져 있는데?
 
 **YUSUF:** Nicht ich, die Revision!
-> 나 아냐, 감사 부서야!
+> 저 아니에요, 감사 부서예요!
 
 **YUSUF:** Die hat deinen Schreibtisch inventarisiert, weil man dachte, du bleibst länger weg.
-> 네가 오래 못 돌아올 줄 알고 네 책상 물품을 조사했거든.
+> 오래 못 돌아올 줄 알고 책상 물품을 조사했거든요.
 
 **HANNA:** Ach so. Haben sie was mitgenommen?
 > 아, 그랬구나. 뭐 가져가기도 했어?
 
 **YUSUF:** Nur Listen. Die Kaffeemaschine ist gerettet.
-> 목록뿐이야. 커피머신은 무사해.
+> 목록뿐이에요. 커피머신은 무사해요.
 
 **YUSUF:** Und sie wollten wissen, wann du zuletzt hier warst. Ich habe gesagt, ich führe keine Dienstpläne.
-> 그리고 네가 마지막으로 여기 있었던 게 언제냐고 묻더라. 나는 근무표를 관리하지 않는다고 했어.
+> 그리고 마지막으로 여기 있었던 게 언제냐고 묻더라고요. 저는 근무표를 관리하지 않는다고 했어요.
 
 **HANNA:** Dafür bekommst du einen Orden. Sag mal, wie ist die Stimmung im Haus?
 > 그 일로 훈장을 받겠네. 그런데 건물 분위기는 어때?
@@ -157,25 +157,25 @@
 > Konrad가 나한테 상황 개요를 읽으라고 했어. 개요에 없는 얘기를 듣고 싶어.
 
 **YUSUF:** Ehrlich gesagt, komisch. Die Verwaltung fragt seit zwei Wochen auffällig oft nach Schließanlagen.
-> 솔직히 이상해. 행정부가 2주 전부터 출입 시스템에 대해 유난히 자주 물어.
+> 솔직히 이상해요. 행정부가 2주째 출입 시스템에 대해 유난히 자주 물어요.
 
 **HANNA:** Und warum?
 > 왜 그런데?
 
 **YUSUF:** Sagt keiner. Aber wenn die Verwaltung neugierig wird, wird es meistens unangenehm für irgendwen.
-> 말해 주는 사람이 없어. 근데 행정부가 호기심을 보이면 대개 누군가에게 불편해져.
+> 말해 주는 사람이 없어요. 근데 행정부가 호기심을 보이면 대개 누군가에게 불편해져요.
 
-**HANNA:** Klingt eben nach dem Glashaus, unserer Außenstelle.
+**HANNA:** Klingt nach dem Glashaus, unserer Außenstelle.
 > «Glashaus» 얘기 같은데, 우리 외부 거점 말이야.
 
 **HANNA:** Wer hat eigentlich außer mir Zugriff?
 > 나 말고 누가 권한이 있어?
 
 **YUSUF:** Soweit ich weiß, elf Personen mit Karte. Deine hat die Nummer G-17.
-> 내가 알기로 카드 가진 사람이 열한 명이야. 네 카드는 G-17이고.
+> 제가 알기로 카드 가진 사람이 열한 명이에요. 한나 카드는 G-17이고요.
 
 **YUSUF:** Ich selbst habe nur Lesezugriff auf die Netzwerkseite. Für mich ist es also ein Gerücht.
-> 나는 네트워크 쪽 읽기 권한만 있어. 그러니까 나한테는 소문일 뿐이지.
+> 저는 네트워크 쪽 읽기 권한만 있어요. 그러니까 저한텐 소문일 뿐이죠.
 
 **HANNA:** Gut, behalte es im Auge. Und wenn dir etwas auffällt, schreib mir auf dem privaten Gerät.
 > 좋아, 계속 지켜봐. 뭔가 눈에 띄면 내 개인 기기로 써 줘.
@@ -184,7 +184,7 @@
 > 알겠어요, 대기 발령 중인 상관님.
 
 **YUSUF:** Und iss mal was Ordentliches. Du siehst aus wie ein Aktenordner mit Augen.
-> 그리고 제대로 된 것 좀 먹어. 눈 달린 서류철 같아 보여.
+> 그리고 제대로 된 것 좀 먹어요. 눈 달린 서류철 같아 보여요.
 
 ## Szene 3 — Apotheke am Kollwitzplatz · 프렌츠라우어 베르크, 같은 날 저녁
 
@@ -394,20 +394,20 @@
 ## Szene 5 — Im Auto, Moabit · 밤 22시 30분 무렵
 
 **YUSUF:** Mein Abend war bis eben wunderbar.
-> 방금까지 내 저녁은 훌륭했어.
+> 방금까지 제 저녁은 훌륭했어요.
 
 **YUSUF:** Und jetzt sitze ich in einem dunklen Auto in Moabit und warte, dass du in ein Haus gehst.
-> 그런데 이제 모아비트의 어두운 차 안에서 네가 어떤 집에 들어가기를 기다리네.
+> 그런데 이제 모아비트의 어두운 차 안에서 한나가 어떤 집에 들어가기를 기다리네요.
 
 
 **HANNA:** Wir machen es nach Vorschrift: erst die Umgebung, dann das Haus von außen, am Ende die Wohnungstür.
 > 규정대로 하자. 먼저 주변, 그다음 집을 밖에서, 마지막에 현관문.
 
 **YUSUF:** Sag mir doch noch mal die Erkennungszeichen.
-> 식별 표식을 다시 한번 말해 줘.
+> 식별 표식을 다시 한번 말해 줘요.
 
 **YUSUF:** Und wie sieht eine saubere Wohnung eigentlich aus?
-> 그런데 안전한 집은 도대체 어떻게 보여?
+> 그런데 안전한 집은 도대체 어떻게 보여요?
 
 **HANNA:** Im dritten Stock steht ein Blumentopf links am Fenster, der Vorhang ist halb zugezogen.
 > 3층 창가에는 화분이 왼쪽에 있고 커튼이 반쯤 쳐져 있어.
@@ -419,7 +419,7 @@
 > 현관 앞 매트는 가장자리가 문턱에 딱 맞아 있어야 해.
 
 **YUSUF:** Und wenn etwas nicht stimmt?
-> 그리고 뭔가 맞지 않으면?
+> 그리고 뭔가 맞지 않으면요?
 
 **HANNA:** Dann gehe ich nicht hinein. Erste Regel: Ein falsches Zeichen bedeutet Abbruch.
 > 그럼 들어가지 않아. 첫 번째 규칙, 틀린 표식은 중단을 의미해.
@@ -431,10 +431,10 @@
 > 뒷마당은 알잖아.
 
 **YUSUF:** Klar, eine Durchfahrt zur Nachbarstraße.
-> 물론, 옆 도로로 나가는 통로가 있어.
+> 물론이죠, 옆 도로로 나가는 통로가 있어요.
 
 **YUSUF:** Im Notfall fahre ich dorthin und warte mit laufendem Motor. Siehst du schon etwas?
-> 비상시엔 거기로 가서 시동을 켠 채 기다릴게. 뭐 보이는 거 있어?
+> 비상시엔 거기로 가서 시동을 켠 채 기다릴게요. 뭐 보여요?
 
 **HANNA:** Im dritten Stock brennt Licht.
 > 3층에 불이 켜져 있어.
@@ -445,8 +445,8 @@
 **HANNA:** Laut Plan ist die Wohnung abends dunkel, wenn niemand Besuch hat. Aber der Blumentopf steht links.
 > 계획상 방문자가 없으면 저녁에 그 집은 어두워야 해. 그래도 화분은 왼쪽에 있어.
 
-**YUSUF:** Kiebitz hat's halt angelassen, vielleicht.
-> 어쩌면 Kiebitz가 그냥 켜 뒀을지도.
+**YUSUF:** Vielleicht hat Kiebitz es einfach angelassen.
+> 어쩌면 Kiebitz가 그냥 켜 뒀을지도요.
 
 **HANNA:** Kiebitz? Niemals. Der hat nie mehr als eine Schreibtischlampe an.
 > Kiebitz가? 절대 아냐. 그는 책상 스탠드 외에는 켠 적이 없어.
@@ -455,16 +455,16 @@
 > 그 불빛은 내가 답을 알고 싶은 질문이야.
 
 **YUSUF:** Dann sagen wir so: Licht steht nicht auf unserer Liste. Ich notiere es als Abweichung.
-> 그럼 이렇게 하자. 불빛은 우리 목록에 없어. 이상 징후로 적어 둘게.
+> 그럼 이렇게 하죠. 불빛은 우리 목록에 없어요. 이상 징후로 적어 둘게요.
 
-**HANNA:** Gute Idee. Schreib auch die Uhrzeit und die Zahl der erleuchteten Fenster auf.
+**HANNA:** Gute Idee. Schreib auch mal die Uhrzeit und die Zahl der erleuchteten Fenster auf.
 > 좋은 생각이야. 시각이랑 불 켜진 창문 수도 적어.
 
 **HANNA:** Nur eins, das mittlere zur Straße.
 > 하나뿐이야, 길 쪽 가운데 창.
 
 **YUSUF:** Notiert: 22 Uhr 41, ein Fenster, Mitte, Straßenseite. Soll ich die Kennzeichen der drei Autos vor dem Haus aufschreiben?
-> 적었어. 22시 41분, 창문 하나, 가운데, 길 쪽. 집 앞 차 세 대 번호판도 적을까?
+> 적었어요. 22시 41분, 창문 하나, 가운데, 길 쪽. 집 앞 차 세 대 번호판도 적을까요?
 
 **HANNA:** Ja, bitte. Und mach zwei Fotos von der Straße, einmal von links, einmal von rechts.
 > 응, 부탁해. 그리고 길 사진을 두 장 찍어, 왼쪽에서 한 번, 오른쪽에서 한 번.
@@ -488,13 +488,13 @@
 
 
 **YUSUF:** Das gefällt mir nicht. Sie zieht sich doch normalerweise von allein zu.
-> 마음에 안 들어. 원래는 저절로 닫히잖아.
+> 마음에 안 들어요. 원래는 저절로 닫히잖아요.
 
 **YUSUF:** Der Hausmeister hat extra einen Türschließer.
-> 관리인이 일부러 도어 클로저를 달아 놨고.
+> 관리인이 일부러 도어 클로저를 달아 놨고요.
 
-**HANNA:** Ich gehe trotzdem langsam hinein und höre auf Geräusche. Erster Stock: nichts.
-> 그래도 천천히 들어가서 소리를 들을게. 1층, 아무것도 없어.
+**HANNA:** Ich gehe trotzdem langsam hinein und höre auf Geräusche.
+> 그래도 천천히 들어가서 소리를 들을게.
 
 **HANNA:** Erster Stock nur ein Fernseher, zweiter nichts.
 > 1층은 TV 소리뿐이고 2층은 아무것도 없어.
@@ -508,7 +508,7 @@
 > 매트가 비뚤게 놓여 있고 문턱에서 5센티쯤 떨어져 있어. 틀린 표식이야, Yusuf.
 
 **YUSUF:** Dann ist es nach der Regel ein Abbruch. Komm zurück zum Wagen, wir rufen die Spurensicherung.
-> 그럼 규정상 중단이야. 차로 돌아와, 감식팀을 부르자.
+> 그럼 규정상 중단이에요. 차로 돌아와요, 감식팀을 부르죠.
 
 **HANNA:** Ich gehe nicht hinein, das habe ich versprochen. Aber die Tür prüfe ich von außen.
 > 안에는 안 들어가, 약속했으니까. 하지만 문은 밖에서 점검할게.
@@ -517,7 +517,7 @@
 > 문짝이 조금 열려 있어. 그리고 내가 문틀에 붙여 둔 머리카락이 없어졌어.
 
 **YUSUF:** Dann war jemand drin. Oder ist es noch. Hast du eine Taschenlampe?
-> 그럼 누가 들어갔다는 거네. 아니면 아직 안에 있거나. 손전등 있어?
+> 그럼 누가 들어갔다는 거네요. 아니면 아직 안에 있거나요. 손전등 있어요?
 
 **HANNA:** Ja, eine kleine. Das Schloss ist nicht aufgebrochen, die Tür wurde mit einem Schlüssel geöffnet.
 > 응, 작은 거. 자물쇠는 부서지지 않았어, 열쇠로 열었어.
@@ -525,11 +525,11 @@
 **HANNA:** Also Karte oder Schlüssel, Yusuf.
 > 그러니까 카드나 열쇠가 있었던 거야, Yusuf.
 
-**YUSUF:** Kein Einbrecher, halt ein Besucher mit Befugnis.
-> 강도가 아니라 그냥 권한 있는 방문자야.
+**YUSUF:** Kein Einbrecher, sondern ein Besucher mit Befugnis.
+> 강도가 아니라 권한 있는 방문자예요.
 
 **YUSUF:** Hanna, bitte, geh nicht hinein.
-> 한나, 제발 들어가지 마.
+> 한나, 제발 들어가지 마요.
 
 **HANNA:** Nur ein Blick durch den Spalt. Kalter Rauch.
 > 틈으로 보기만 할게. 차가운 연기 냄새가 나.
@@ -544,10 +544,10 @@
 ## Szene 7 — In der Wohnung · 밤 23시 05분
 
 **YUSUF:** Die Nachtschicht braucht noch vierzig Minuten.
-> 야간조가 40분은 더 걸린대.
+> 야간조가 40분은 더 걸린대요.
 
 **YUSUF:** In der Meldung steht: nichts anfassen. Ich weiß, du gehst trotzdem hinein.
-> 보고에는 아무것도 만지지 말라고 적혀 있어. 그래도 네가 들어갈 거란 거 알아.
+> 보고에는 아무것도 만지지 말라고 적혀 있어요. 그래도 들어갈 거란 거 알아요.
 
 **HANNA:** Ja, aber nur mit Handschuhen.
 > 맞아, 하지만 장갑 끼고만.
@@ -556,7 +556,7 @@
 > 손전등으로 비추고 꼭 필요한 것만 만질 거야. 수색이 아니라 현장 확인이야.
 
 **YUSUF:** Ich schreibe mit, damit das Protokoll später hält. Wie sieht das Wohnzimmer aus?
-> 나중에 조서가 성립하도록 받아 적을게. 거실은 어때?
+> 나중에 조서가 성립하도록 받아 적을게요. 거실은 어때요?
 
 **HANNA:** Also: Tisch abgeräumt, ein Stuhl liegt umgekippt.
 > 보자: 탁자는 치워졌고 의자 하나가 넘어져 있어.
@@ -568,7 +568,7 @@
 > 서류장은 열려 있고, 정보원 장부가 있던 칸이 비어 있어.
 
 **YUSUF:** Ach, das Quellenbuch mit den Decknamen?
-> 아, 가명이 적힌 정보원 장부?
+> 아, 가명이 적힌 정보원 장부요?
 
 **HANNA:** Genau das. Es gab nur dieses eine Exemplar, wir wollten es nicht digitalisieren.
 > 바로 그거야. 디지털로 만들고 싶지 않아서 유일본으로만 뒀어.
@@ -578,7 +578,7 @@
 
 
 **YUSUF:** Siehst du Blut oder Spuren von Gewalt? Irgendetwas zu Kiebitz oder Lotse?
-> 혈흔이나 폭력 흔적 보여? Kiebitz나 Lotse에 관한 뭔가는?
+> 혈흔이나 폭력 흔적 보여요? Kiebitz나 Lotse에 관한 뭔가는요?
 
 **HANNA:** Nein, nur Ordnung, die zu sauber ist. Das gefällt mir fast noch weniger.
 > 아니, 너무 깔끔한 정돈뿐이야. 오히려 그게 더 마음에 안 들어.
@@ -586,11 +586,11 @@
 **HANNA:** Warte mal, unter dem Heizkörper liegt ein loses Blatt, halb unter der Fußleiste.
 > 잠깐, 난방기 밑에 낱장이 한 장 있어, 걸레받이에 반쯤 가려져 있어.
 
-**HANNA:** Ich hebe es mit der Pinzette auf.
+**HANNA:** Ich hebe es mal mit der Pinzette auf.
 > 핀셋으로 집을게.
 
 **YUSUF:** Ein Blatt aus dem Buch? Wer ein ganzes Buch mitnimmt, verliert doch nicht die letzte Seite!
-> 장부에서 나온 쪽이야? 책을 통째로 가져가면서 마지막 장을 흘린다고?
+> 장부에서 나온 쪽이에요? 책을 통째로 가져가면서 마지막 장을 흘린다고요?
 
 **HANNA:** Es ist die letzte Seite. Der Rand ist ausgerissen, wohl von einem Ruck.
 > 마지막 쪽이야. 가장자리가 찢겨 있는데, 세게 잡아당긴 모양이야.
@@ -602,17 +602,17 @@
 > 임시 암호 줄이야.
 
 **YUSUF:** Den du mit Konrad vereinbart hast?
-> Konrad와 정한 그거?
+> Konrad와 정한 그거요?
 
 
 **HANNA:** Aufgeschrieben habe ich ihn nur hier, als Merkhilfe auf der letzten Seite. Das Buch lag immer in dieser Wohnung.
 > 적어 둔 건 여기 마지막 쪽에 메모한 것뿐이야. 장부는 항상 이 집에 있었고.
 
-**HANNA:** Na ja, nur Konrad und ich kannten sie.
-> 글쎄, Konrad와 나만 알았어.
+**HANNA:** Und nur Konrad und ich kannten ihn.
+> 그리고 Konrad와 나만 알았어.
 
 **YUSUF:** Also hat der Dieb eine Seite verloren, die er behalten wollte. Oder sie sollte hier gefunden werden.
-> 그러니까 도둑이 갖고 싶었을 쪽을 흘렸거나, 아니면 여기서 발견되라고 놔둔 거네.
+> 그러니까 도둑이 갖고 싶었을 쪽을 흘렸거나, 아니면 여기서 발견되라고 놔둔 거네요.
 
 **HANNA:** Beides ist möglich. Ich fotografiere das Blatt und lege es in eine Beweismitteltüte.
 > 둘 다 가능해. 쪽을 촬영하고 증거 봉투에 넣을게.
@@ -623,10 +623,10 @@
 ## Szene 8 — Auf der Straße vor dem Haus · 밤 23시 40분
 
 **YUSUF:** Da bist du. Du siehst blass aus. Setz dich kurz in den Wagen.
-> 왔네. 얼굴이 창백해. 잠깐 차에 앉아.
+> 왔네요. 얼굴이 창백해요. 잠깐 차에 앉아요.
 
 **YUSUF:** Tee ist da, leider ohne Zitrone.
-> 차가 있어, 레몬은 없지만.
+> 차가 있어요, 레몬은 없지만요.
 
 **HANNA:** Danke, einen Schluck. Aber erst rufe ich Konrad an.
 > 고마워, 한 모금만. 하지만 먼저 Konrad에게 전화할게.
@@ -673,7 +673,7 @@
 > 난 누구에게도 말한 적 없고 어디에도 적은 적이 없어. 내가 네게 적어 준 적이 있었니?
 
 **HANNA:** Nein, nur mündlich, in deinem Büro. Ich habe es später selbst ins Buch geschrieben.
-> 아뇨, 구두로만, 당신 사무실에서요. 나중에 제가 직접 장부에 적었어요.
+> 아뇨, 구두로만, Konrad 사무실에서요. 나중에 제가 직접 장부에 적었어요.
 
 **KONRAD:** Mir versagt die Stimme, Hanna. Hör zu: Fass nichts mehr an.
 > 목소리가 안 나오는구나, 한나. 잘 들어라. 더는 아무것도 건드리지 마.
@@ -685,19 +685,19 @@
 > 봉인하고 인수 조서와 함께 가져갈게요. 공식 경로로요, Konrad, 우리 둘 다에게 해당하는 일이라도요.
 
 **YUSUF:** Darf ich dir was sagen, das dir nicht gefallen wird?
-> 네 마음에 안 들 얘기를 해도 될까?
+> 마음에 안 들 얘기를 해도 될까요?
 
 **YUSUF:** Konrad wusste seit dem Nachmittag von der Schließung. Die Verfügung ist von 17 Uhr.
-> Konrad는 오후부터 폐쇄를 알고 있었다고 했어. 명령은 17시 자야.
+> Konrad는 오후부터 폐쇄를 알고 있었다고 했어요. 명령은 17시 자예요.
 
 **YUSUF:** Und heute Morgen hat er dir noch Urlaub und Nachsorge verordnet, als wäre alles normal.
-> 그런데 오늘 아침엔 네게 휴가와 사후 관리를 지시했지, 마치 모든 게 정상인 것처럼.
+> 그런데 오늘 아침엔 휴가와 사후 관리를 지시했죠, 마치 모든 게 정상인 것처럼요.
 
 **HANNA:** Weil er mich schützen wollte. Am ersten Tag nach der Haft hätte ich sonst sofort selbst nachgesehen.
 > 날 보호하려고 했으니까. 구금 후 첫날 그런 말을 들었다면 나는 곧장 직접 확인하러 갔을 거야.
 
 **YUSUF:** Ich auch. Ich will nur die Reihenfolge irgendwo festhalten. Gerade die, die wir verstehen.
-> 나도 이해해. 다만 순서를 어딘가에 기록해 두고 싶어. 이해하는 일일수록.
+> 나도 그랬을 거예요. 다만 순서를 어딘가에 기록해 두고 싶어요. 이해되는 일일수록요.
 
 **HANNA:** Ein gerechter Einwand. Schreib es ins Protokoll, ohne Wertung: Urlaub am Morgen, Verfügung 17 Uhr.
 > 정당한 지적이야. 평가 없이 조서에 써 줘. 아침에 휴가 지시, 명령 17시.
@@ -706,7 +706,7 @@
 > 그리고 21시 50분 통화에서 Weiß가 한 말도. 사실만, Yusuf, 사실만.
 
 **YUSUF:** Mache ich. Und falls es dich tröstet: Wer etwas verbergen will, fragt nicht von sich aus, ob er die Zeile aufgeschrieben hat.
-> 그렇게 할게. 그리고 위로가 된다면, 뭔가 숨기려는 사람은 그 줄을 적어 준 적 있느냐고 먼저 묻지 않아.
+> 그렇게 할게요. 그리고 위로가 된다면, 뭔가 숨기려는 사람은 그 줄을 적어 준 적 있느냐고 먼저 묻지 않아요.
 
 **HANNA:** Das habe ich auch gedacht. Genau das beunruhigt mich: Die Lücke liegt woanders.
 > 나도 그렇게 생각했어. 바로 그게 불안해, 틈은 다른 곳에 있다는 뜻이니까.
@@ -773,13 +773,13 @@
 > 아뇨. 저도 똑같이 물을게요, 저도 꼭 물어야 해서요.
 
 **HANNA:** Hast du sie irgendwo notiert? Notizbuch, Zettel, Telefon?
-> 당신은 어디에 적어 둔 적 있어요? 수첩, 쪽지, 휴대전화요?
+> 혹시 어디 적어 둔 적 있어요? 수첩, 쪽지, 휴대전화요?
 
 **KONRAD:** Nein, Hanna. Ich frage mich seit gestern Abend, wer sonst davon wissen kann.
 > 아니, 한나. 나도 어젯밤부터 그 외에 누가 알 수 있을지 자문하고 있다.
 
 **KONRAD:** Ich habe dein Vertrauen nie missbraucht. Das musst du mir glauben.
-> 난 네 신뢰를 한 번도 저버린 적 없어. 그걸 믿어 줘야 한다.
+> 난 네 신뢰를 한 번도 저버린 적 없어. 그건 믿어 줘야 해.
 
 **HANNA:** Ich glaube dir, Konrad. Aber ein Glashaus hat einen Nachteil.
 > 믿어요, Konrad. 하지만 유리 집에는 단점이 있어요.
@@ -825,7 +825,7 @@
 | Wie viel kostet es in der Apotheke? | Siebzehn Euro fünfzig. | Siebzehn fünfzig, mit Karte. | 약국에서 얼마야? / 17유로 50센트. · 17.50, 카드로. |
 | Wann wird die Außenstelle geschlossen? | Ab Mitternacht. | Die Karten sind ab Mitternacht gesperrt. | 거점은 언제 폐쇄돼? / 자정부터. · 카드는 자정부터 차단돼. |
 | Welche Nummer hat Hannas Karte? | G-17. | Die Nummer G-17. | 한나의 카드 번호는? / G-17. · G-17번. |
-| Was fehlt in der Wohnung? | Das Quellenbuch. | Das Buch mit den Treffen und Decknamen. | 집에서 뭐가 없어졌어? / 정보원 장부. · 접선과 가명이 적힌 장부. |
+| Was fehlt in der Wohnung? | Das Quellenbuch. | Das Buch mit den Decknamen. | 집에서 뭐가 없어졌어? / 정보원 장부. · 가명이 적힌 장부. |
 | Wo findet Hanna das lose Blatt? | Unter dem Heizkörper. | Halb unter der Fußleiste, beim Heizkörper. | 한나는 낱장을 어디서 찾아? / 난방기 밑. · 난방기 옆 걸레받이 밑에 반쯤. |
 | Wann bringt Hanna das Blatt zu Konrad? | Am nächsten Morgen. | Morgens um Viertel vor acht. | 한나는 쪽을 언제 Konrad에게 가져가? / 다음 날 아침. · 아침 7시 45분. |
 

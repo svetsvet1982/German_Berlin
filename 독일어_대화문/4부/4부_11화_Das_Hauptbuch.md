@@ -710,7 +710,7 @@
 > 그 회사는 Verein Wehrhafte Heimat 자료에도 나와. 도식을 다시 보여 줘.
 
 **YUSUF:** Hier. Die roten Linien sind Zahlungen aus dem Hauptbuch, die grauen kommen aus den Vereinskonten, die Paul uns gegeben hat.
-> 여기. 빨간 선은 원장의 지급이고, 회색은 Paul이 준 단체 계좌의 지급이야.
+> 여기. 빨간 선은 원장의 지급이고, 회색은 폴이 준 단체 계좌의 지급이야.
 
 **YUSUF:** Siehst du, wo sie sich treffen?
 > 어디서 만나는지 보여?
@@ -743,7 +743,7 @@
 > 범죄로 얻은 돈이 정치 조직으로 흘러가면 그건 다른 절차야.
 
 **YUSUF:** Ich schicke Paul heute noch das Schaubild, damit er den Verein auf seiner Seite mal prüft.
-> 오늘 Paul에게 도식을 보낼게, 자기 쪽에서 단체를 점검하도록.
+> 오늘 폴에게 도식을 보낼게, 자기 쪽에서 단체를 점검하도록.
 
 **YUSUF:** Er wird sich freuen, dass er mal wieder mitspielen darf.
 > 다시 판에 낄 수 있다고 기뻐할 거야.
@@ -802,7 +802,7 @@
 > 그리고 압수 신청은 그녀가 같이 할 거고.
 
 **YUSUF:** Und Paul, wegen des Vereins.
-> 그리고 단체 문제로 Paul도.
+> 그리고 단체 문제로 폴도.
 
 **HANNA:** Mach das. Ich schreibe heute Abend nur noch meiner Mutter, dass es mir gut geht.
 > 그렇게 해. 나는 오늘 저녁 어머니께 잘 지낸다고만 문자할게.

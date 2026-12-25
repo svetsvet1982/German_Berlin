@@ -20,31 +20,25 @@
 ## Szene 1 — Yusufs Büro · 아침, 분석실에서 자료 범위를 정하기
 
 **YUSUF:** Guten Morgen, Frau Kommissarin der Kanarienvögel. Ich habe die ganze Nacht von Tabellen geträumt.
-> 좋은 아침이야, 카나리아 수사관님. 밤새 표 꿈을 꿨어.
+> 좋은 아침이에요, 카나리아 수사관님. 밤새 표 꿈을 꿨어요.
 
 **HANNA:** Echt? Und, hatte jede Zelle einen Namen?
 > 정말? 그래서, 셀마다 이름이 있었어?
 
 **YUSUF:** Genau! Aber lass uns arbeiten. Wir wollen Eberles Verkehrsdaten auswerten.
-> 맞아! 그건 그렇고 일하자. Eberle의 통신 기록을 분석하려고 해.
+> 맞아요! 그건 그렇고 일하죠. Eberle의 통신 기록을 분석하려고요.
 
-**HANNA:** Ach so, dann los.
-> 그렇구나, 그럼 시작하자.
-
-**HANNA:** Moment, dürfen wir das überhaupt? Ich will nichts auswerten, was wir nicht auswerten dürfen.
-> 잠깐, 그래도 되는 거야? 분석하면 안 되는 건 분석하고 싶지 않아.
+**HANNA:** Okay, dann los. Moment, dürfen wir das überhaupt? Ich will nichts auswerten, was wir nicht auswerten dürfen.
+> 알았어, 그럼 시작하자. 잠깐, 그래도 되는 거야? 분석하면 안 되는 건 분석하고 싶지 않아.
 
 **YUSUF:** Klar dürfen wir, ich habe drei Quellen. Erstens sein Diensthandy.
-> 물론 돼, 출처가 세 가지야. 첫째, 그의 업무용 휴대전화.
-
-**HANNA:** Na dann, schieß los.
-> 그럼 말해 봐.
+> 물론 돼요, 출처가 세 가지예요. 첫째, 그의 업무용 휴대전화.
 
 **HANNA:** Und das ist erlaubt?
 > 그게 허용돼?
 
 **YUSUF:** Ja, bei konkretem Verdacht, mit schriftlicher Anordnung von Dr. Rauch. So steht es in der Dienstvereinbarung.
-> 응, 구체적 혐의가 있으면 Rauch 박사의 서면 지시로 가능해. 근무협약에 그렇게 있어.
+> 네, 구체적 혐의가 있으면 Rauch 박사의 서면 지시로 가능해요. 근무협약에 그렇게 있어요.
 
 **HANNA:** Ach so, schriftlich also.
 > 아, 서면이라는 거구나.
@@ -53,58 +47,55 @@
 > 좋아. 두 번째 출처는?
 
 **YUSUF:** Die Standortdaten seines privaten Telefons. Aber nur im Rahmen der G10-Anordnung, die Paul besorgt hat.
-> 개인 전화의 위치 정보. 하지만 Paul이 받아 온 G10 지시 범위 안에서만.
+> 개인 전화의 위치 정보요. 하지만 폴이 받아 온 G10 지시 범위 안에서만요.
 
 **HANNA:** Ach so. Paul legt also den Beschluss der G10-Kommission vor?
-> 아, 그렇구나. 그럼 Paul이 G10 위원회 결정문을 제시하는 거네?
+> 아, 그렇구나. 그럼 폴이 G10 위원회 결정문을 제시하는 거네?
 
-**YUSUF:** Genau, noch heute Nachmittag. Die dritte Quelle sind die Zugangsdaten seines Dienstausweises.
-> 맞아, 오늘 오후에. 세 번째 출처는 그의 출입증 기록이야.
+**YUSUF:** Genau, spätestens am Montag. Die dritte Quelle sind die Zugangsdaten seines Dienstausweises.
+> 맞아요, 월요일까지요. 세 번째 출처는 그의 출입증 기록이에요.
 
 **HANNA:** Also nur Metadaten, keine Inhalte?
 > 그러니까 메타데이터뿐이고 내용은 없는 거지?
 
 **YUSUF:** Richtig, keine Gespräche, keine Nachrichten. Für ein Muster reicht das eben.
-> 맞아, 통화도 메시지도 없어. 패턴에는 그거면 충분하거든.
+> 맞아요, 통화도 메시지도 없어요. 패턴에는 그거면 충분하거든요.
 
 **HANNA:** Und was fragst du genau?
 > 그럼 정확히 뭘 물어?
 
 **YUSUF:** Also drei Dinge: Wann hat er telefoniert, in welcher Funkzelle war er, und wer hat sich dort gleichzeitig eingebucht?
-> 세 가지야. 언제 통화했는지, 어느 기지국에 있었는지, 거기에 누가 동시에 접속했는지.
+> 세 가지예요. 언제 통화했는지, 어느 기지국에 있었는지, 거기에 누가 동시에 접속했는지요.
 
 **HANNA:** Das nennt man Co-Location, oder?
 > 그걸 공동 위치라고 하지?
 
 **YUSUF:** Genau. Aber sie ist kein Beweis, so eine Zelle ist mehrere hundert Meter groß.
-> 맞아. 하지만 증거는 아니야, 기지국 하나가 수백 미터나 되니까.
+> 맞아요. 하지만 증거는 아니에요, 기지국 하나가 수백 미터나 되니까요.
 
 **HANNA:** Dann halten wir fest: Treffer sind nur ein Indiz, bis andere Daten sie stützen.
 > 그럼 정리하자. 일치는 다른 데이터가 뒷받침하기 전까진 정황일 뿐이야.
 
-**YUSUF:** Genau so schreibe ich es ins Protokoll.
-> 딱 그렇게 기록에 쓸게.
-
-**YUSUF:** Außerdem suche ich eben alle Zeiten, in denen sein Handy im Flugmodus war.
-> 그리고 그의 전화가 비행기 모드였던 시간도 전부 찾을 거야.
+**YUSUF:** Genau so schreibe ich es ins Protokoll. Außerdem suche ich alle Zeiten, in denen sein Handy im Flugmodus war.
+> 딱 그렇게 기록에 쓸게요. 그리고 그의 전화가 비행기 모드였던 시간도 전부 찾을 거예요.
 
 **HANNA:** Wieso das?
 > 왜 그건?
 
 **YUSUF:** Wer das Handy ausschaltet, wenn er jemanden trifft, hinterlässt ein Loch. Und Löcher sind in meinem Beruf interessant.
-> 누굴 만날 때 전화를 끄는 사람은 구멍을 남기거든. 내 직업에선 구멍이 흥미로워.
+> 누굴 만날 때 전화를 끄는 사람은 구멍을 남기거든요. 제 직업에선 구멍이 흥미로워요.
 
 **HANNA:** Und welchen Zeitraum nimmst du?
 > 기간은 어떻게 잡아?
 
 **YUSUF:** Also die letzten vier Wochen. Der Montag der Verteilung ist der Nullpunkt.
-> 지난 네 주. 배포한 월요일이 기준점이야.
+> 지난 네 주요. 배포한 월요일이 기준점이에요.
 
 **HANNA:** Okay. Mach das bitte auch bei den anderen drei Verdächtigen, nur zum Vergleich.
 > 좋아. 나머지 세 용의자도 비교용으로 부탁해.
 
 **YUSUF:** Kann ich, aber dafür brauche ich Rauchs Unterschrift auf drei weiteren Blättern. Sie liebt Papier mehr als die meisten Menschen.
-> 할 수 있어, 하지만 Rauch의 서명이 세 장 더 필요해. 그분은 대부분의 사람보다 종이를 더 사랑하시거든.
+> 할 수 있어요, 하지만 Rauch의 서명이 세 장 더 필요해요. 그분은 대부분의 사람보다 종이를 더 사랑하시거든.
 
 ## Szene 2 — Markthalle · 토요일 오전, 어머니 Renate와 장보기
 
@@ -169,7 +160,7 @@
 > 저녁에 바로 끌 수 없는 일을 하고 있어요. 곧 지나가요.
 
 **RENATE:** «Das geht vorbei», das sagst du seit zwanzig Jahren. Dein Vater hat auch immer gesagt, es sei nur eine Phase.
-> "곧 지나가요", 스무 살 때부터 그 말이구나. 네 아빠도 항상 잠깐일 뿐이라고 했어.
+> "곧 지나가요", 이십 년째 그 말이구나. 네 아빠도 항상 잠깐일 뿐이라고 했어.
 
 **HANNA:** Und wie lange dauerte die Phase?
 > 그 잠깐이 얼마나 갔는데요?
@@ -201,7 +192,7 @@
 **HANNA:** Abgemacht, Sonntag um eins. Den Nachtisch bringe ich mit.
 > 좋아요, 일요일 한 시에요. 디저트는 제가 가져갈게요.
 
-**RENATE:** Schön, dann freue ich mich.
+**RENATE:** Schön, ich freue mich.
 > 좋다, 기대되는구나.
 
 **RENATE:** Dann bring den Mohnkuchen. Und zieh dir bitte etwas Wärmeres an, hier zieht es durch alle Türen.
@@ -227,8 +218,8 @@
 **HANNA:** Ja, das Gerücht kenne ich.
 > 네, 그 소문은 알아요.
 
-**HANNA:** Dann soll er den Dienstweg nehmen. Ich verweise Sie auf den Dienstweg: Anfrage ans Kanzleramt, dann ans Präsidium.
-> 그럼 공식 경로를 밟으세요. 공식 경로로 돌려보내겠어요. 총리실에 질의하고, 그다음 청장실이에요.
+**HANNA:** Dann soll er den Dienstweg nehmen. Ich verweise Sie darauf: Anfrage ans Kanzleramt, dann ans Präsidium.
+> 그럼 의원님은 공식 경로를 밟으셔야죠. 그쪽으로 안내해 드릴게요. 총리실에 질의하고, 그다음 청장실이에요.
 
 **OSKAR:** Der dauert vier Wochen. Mein Abgeordneter hat vier Tage.
 > 그건 사 주가 걸려요. 의원님께는 사 일뿐입니다.
@@ -260,8 +251,8 @@
 **HANNA:** Gut, ich glaube Ihnen.
 > 좋아요, 믿어요.
 
-**HANNA:** Okay, das genügt mir fürs Erste. Ich melde mich, sobald ich etwas sagen darf.
-> 좋아요, 일단은 충분해요. 말해도 되는 게 생기면 연락할게요.
+**HANNA:** Das genügt mir fürs Erste. Ich melde mich, sobald ich etwas sagen darf.
+> 일단은 충분해요. 말해도 되는 게 생기면 연락할게요.
 
 **OSKAR:** Danke. Ich frage nicht aus Neugier, die Presse sitzt mir im Nacken.
 > 고맙습니다. 호기심이 아니라 언론이 목덜미를 쥐고 있어서 묻는 거예요.
@@ -284,16 +275,13 @@
 ## Szene 4 — Yusufs Büro · 같은 날 오후, 메타데이터 결과
 
 **YUSUF:** Ich habe das Ergebnis, und es ist nicht einfach. Setz dich, Paul kommt gleich.
-> 결과가 나왔는데 간단하지 않아. 앉아, Paul도 곧 와.
+> 결과가 나왔는데 간단하지 않아요. 앉아요, 폴도 곧 와요.
 
 **PAUL:** Ich bin schon da, die Tür stand offen. Hier ist der Beschluss der G10-Kommission, damit jeder sieht, dass wir uns an den Rahmen halten.
 > 벌써 왔어, 문이 열려 있더라. 여기 G10 위원회 결정문이야, 우리가 틀을 지킨다는 걸 모두가 보게.
 
-**YUSUF:** Gut, dann fangen wir an.
-> 좋아, 그럼 시작하자.
-
-**YUSUF:** Danke. Erste Beobachtung: Eberles Diensthandy war an dem Dienstag nach der Verteilung vierzig Minuten im Flugmodus.
-> 고마워. 첫 관찰, Eberle의 업무용 전화는 배포 후 화요일에 사십 분간 비행기 모드였어.
+**YUSUF:** Danke, dann fangen wir an. Erste Beobachtung: Eberles Diensthandy war an dem Dienstag nach der Verteilung vierzig Minuten im Flugmodus.
+> 고마워요, 그럼 시작하죠. 첫 관찰, Eberle의 업무용 전화는 배포 후 화요일에 사십 분간 비행기 모드였어요.
 
 **HANNA:** Hm, wirklich vierzig Minuten?
 > 흠, 정말 사십 분이나?
@@ -302,19 +290,19 @@
 > 몇 시부터 몇 시까지?
 
 **YUSUF:** Von achtzehn Uhr zehn bis achtzehn Uhr fünfzig. Das ist ja ungewöhnlich, er schaltet es sonst nie aus.
-> 십팔 시 십 분부터 오십 분까지. 이례적이야, 평소엔 절대 안 끄거든.
+> 십팔 시 십 분부터 오십 분까지요. 이례적이에요, 평소엔 절대 안 끄거든요.
 
 **HANNA:** Und sein privates Telefon?
 > 개인 전화는?
 
 **YUSUF:** Das hat sich da in einer Funkzelle in Charlottenburg eingebucht, nahe einer Café-Straße.
-> 그건 그 시간에 샤를로텐부르크 카페 거리 근처 기지국에 접속했어.
+> 그건 그 시간에 샤를로텐부르크 카페 거리 근처 기지국에 접속했어요.
 
 **HANNA:** Und sonst? War da noch jemand?
 > 그 밖엔? 거기 다른 사람도 있었어?
 
 **YUSUF:** Ja, ein österreichisches Prepaid-Gerät im Roaming. In den vier Wochen davor war es nie in Deutschland.
-> 응, 로밍 중인 오스트리아 선불 단말기. 그 전 네 주 동안은 독일에 온 적이 없어.
+> 네, 로밍 중인 오스트리아 선불 단말기요. 그 전 네 주 동안은 독일에 온 적이 없어요.
 
 **HANNA:** Aha, ein Roaming-Gerät?
 > 아하, 로밍 단말기라고?
@@ -322,23 +310,20 @@
 **PAUL:** Das passt zu einem vorbereiteten Treffen. Ein Gerät, das nur dafür einreist, deutet auf eine Kontaktperson.
 > 준비된 만남에 들어맞네. 그것만을 위해 입국한 단말기는 접촉 인물을 시사해.
 
-**YUSUF:** Eben, das dachte ich auch.
-> 그러게, 나도 그렇게 생각했어.
-
-**YUSUF:** Zweite Beobachtung: Am Donnerstag darauf wiederholt sich das Muster eben.
-> 두 번째 관찰, 그 다음 목요일에 같은 패턴이 반복돼.
+**YUSUF:** Eben, das dachte ich auch. Zweite Beobachtung: Am Donnerstag darauf wiederholt sich das Muster.
+> 그러게요, 저도 그렇게 생각했어요. 두 번째 관찰, 그 다음 목요일에 같은 패턴이 반복돼요.
 
 **HANNA:** Wieder Charlottenburg?
 > 또 샤를로텐부르크야?
 
 **YUSUF:** Ja, wieder rund vierzig Minuten. Das Diensthandy ist aus, das private nur ein paar Straßen weiter.
-> 응, 또 사십 분쯤. 업무용은 꺼져 있고 개인 전화는 몇 블록 건너에 있어.
+> 네, 또 사십 분쯤요. 업무용은 꺼져 있고 개인 전화는 몇 블록 건너에 있어요.
 
 **HANNA:** Zwei Abende, dieselbe Gegend. Aber Co-Location bleibt Indiz. Gibt es direkte Anrufe zwischen den Geräten?
 > 저녁 두 번, 같은 지역. 하지만 공동 위치는 정황일 뿐이야. 두 단말 사이에 직접 통화는 있어?
 
 **YUSUF:** Nein. Kein Anruf, keine SMS, gar nichts.
-> 없어. 통화도 문자도 아무것도 없어.
+> 없어요. 통화도 문자도 아무것도 없어요.
 
 **HANNA:** Echt? Gar nichts?
 > 정말? 아무것도?
@@ -347,7 +332,7 @@
 > 바로 그게 눈에 띄어. 그렇게 깔끔한 사람이라면 한 번쯤 실수해야 하지 않겠어?
 
 **YUSUF:** Sehe ich ähnlich, aber ich schreibe es als Beobachtung ins Protokoll, nicht als Schlussfolgerung.
-> 나도 비슷하게 보지만, 결론이 아니라 관찰로 기록에 쓸게.
+> 저도 비슷하게 보지만, 결론이 아니라 관찰로 기록에 쓸게요.
 
 **PAUL:** Es gibt noch einen dritten Punkt. Die österreichischen Kollegen haben die Prepaid-Karte geprüft.
 > 세 번째 점이 있어. 오스트리아 동료들이 선불 유심을 확인했어.
@@ -362,13 +347,13 @@
 > Sauer. 모르는 이름이야. 하지만 우편함 주소는 찾아지고 싶지 않은 사람을 말해.
 
 **YUSUF:** Jetzt kommt der unangenehme Teil. Bei den anderen dreien habe ich nichts gefunden, nur bei Eberle.
-> 이제 불편한 부분이야. 나머지 셋은 아무것도 없고 Eberle만 나와.
+> 이제 불편한 부분이에요. 나머지 셋은 아무것도 없고 Eberle만 나와요.
 
 **PAUL:** Kein Beweis, aber ein belastbares Indiz. Ich schlage vor, wir befragen ihn, bevor er merkt, dass wir seine Wege kennen.
-> 증거는 아니지만 견딜 만한 정황이야. 그가 우리가 동선을 안다는 걸 알기 전에 면담하자.
+> 증거는 아니지만 신빙성 있는 정황이야. 그가 우리가 동선을 안다는 걸 알기 전에 면담하자.
 
 **YUSUF:** Genau, mehr nicht.
-> 맞아, 그 이상은 아니야.
+> 맞아요, 그 이상은 아니에요.
 
 **HANNA:** Einverstanden. Aber die Befragung führe ich, nicht du.
 > 동의해. 하지만 면담은 내가 할게, 네가 아니라.
@@ -379,17 +364,14 @@
 **HANNA:** Wenn einer vom Verfassungsschutz kommt, macht er sofort dicht.
 > 헌법보호청 사람이 오면 그는 바로 입을 닫을 거야.
 
-**PAUL:** Das sehe ich ein. Ich sitze im Nebenraum und höre mit.
-> 이해해. 나는 옆방에서 같이 들을게.
-
-**PAUL:** Eine Frage noch: Was macht Oskar Brandt in dieser Geschichte?
-> 하나만 더. 이 이야기에서 Oskar Brandt는 뭘 하는 거야?
+**PAUL:** Das sehe ich ein. Ich sitze im Nebenraum und höre mit. Eine Frage noch: Was macht Oskar Brandt in dieser Geschichte?
+> 이해해. 나는 옆방에서 같이 들을게. 하나만 더. 이 이야기에서 Oskar Brandt는 뭘 하는 거야?
 
 **HANNA:** Er wollte ein Lagebild. Ich habe ihn auf den Dienstweg verwiesen. Yusuf, gibt es eine Verbindung zu Eberle?
 > 정세 보고를 원했어. 공식 경로로 돌려보냈고. Yusuf, Eberle와 연결 있어?
 
 **YUSUF:** Nichts. Er hat von keinem der vier eine Mappe bekommen.
-> 없어. 네 사람 누구에게서도 서류철을 받지 않았어.
+> 없어요. 네 사람 누구에게서도 서류철을 받지 않았어요.
 
 **HANNA:** Dann ist Oskar diesmal sauber. Eine Sorge weniger.
 > 그럼 이번엔 Oskar는 깨끗하네. 걱정 하나 덜었어.
@@ -405,11 +387,11 @@
 **HANNA:** Danke, Herr Eberle. Ich möchte Ihnen einige Fragen stellen, im Rahmen der Untersuchung von Dr. Rauch.
 > 감사합니다, Eberle 씨. Rauch 박사의 조사 틀에서 몇 가지 질문을 드리고 싶어요.
 
-**EBERLE:** Sie sind seit Wochen hinter mir her und reden von Offenheit? Fragen Sie, ich bin müde.
-> 몇 주째 저를 쫓아다니며 솔직함을 말합니까? 물으세요, 저는 피곤합니다.
+**EBERLE:** Sie sind seit Wochen hinter mir her und kommen jetzt mit höflichen Fragen? Fragen Sie, ich bin müde.
+> 몇 주째 저를 쫓아다니더니 이제 정중한 질문입니까? 물으세요, 저는 피곤합니다.
 
 **HANNA:** Am Dienstag, den zehnten, waren Sie von achtzehn Uhr zehn bis achtzehn Uhr fünfzig nicht erreichbar. Wo waren Sie?
-> 십 일 화요일 십팔 시 십 분부터 오십 분까지 연락이 안 됐어요. 어디 계셨죠?
+> 10일 화요일 십팔 시 십 분부터 오십 분까지 연락이 안 됐어요. 어디 계셨죠?
 
 **EBERLE:** Das weiß ich nicht. Ich schalte mein Diensthandy nie aus. Wenn es im Flugmodus war, war es die Technik.
 > 모릅니다. 업무용 전화는 절대 안 끕니다. 비행기 모드였다면 기술 문제였지요.
@@ -429,11 +411,8 @@
 **EBERLE:** Ich gehe dienstagabends mit dem Hund dorthin, meine Schwester wohnt da. Das können Sie prüfen.
 > 화요일 저녁마다 개와 거기 갑니다, 누이가 사니까요. 확인해 보세요.
 
-**HANNA:** Moment, immer dienstags?
-> 잠깐, 늘 화요일마다요?
-
-**HANNA:** Das werden wir tun. Aber am Donnerstag waren Sie dort auch, und früher nie.
-> 그러겠습니다. 하지만 목요일에도 거기 계셨는데 전에는 한 번도 없었어요.
+**HANNA:** Moment, immer dienstags? Das werden wir prüfen. Aber am Donnerstag waren Sie dort auch, und früher nie.
+> 잠깐, 늘 화요일마다요? 확인하겠습니다. 하지만 목요일에도 거기 계셨는데 전에는 한 번도 없었어요.
 
 **EBERLE:** Dann hat meine Schwester eben neuerdings Besuch. Ich streite alles ab, was Sie mir unterstellen.
 > 그럼 누이한테 요즘 손님이 있는 거죠. 당신이 덮어씌우는 건 전부 부인합니다.
@@ -495,43 +474,43 @@
 > 커리부어스트 둘, 하나는 감자튀김 포함, 하나는 없이, 콜라 하나랑 물 하나 주세요.
 
 **YUSUF:** Ich zahle. Ich habe heute Mittag den Computer gerettet.
-> 내가 낼게. 오늘 점심에 컴퓨터를 구했으니까.
+> 제가 낼게요. 오늘 점심에 컴퓨터를 구했으니까요.
 
 **HANNA:** Du hast nur den Kaffee weggenommen. Aber danke, ich nehme die ohne Pommes.
 > 커피를 치웠을 뿐이잖아. 그래도 고마워, 난 감자튀김 없는 걸로.
 
 **YUSUF:** Und, wie war Eberle?
-> 그래서, Eberle는 어땠어?
+> 그래서요, Eberle는 어땠어요?
 
 **HANNA:** Er hat alles abgestritten, aber ruhig, nicht panisch.
 > 전부 부인했는데 침착했어, 당황하지 않고.
 
 **YUSUF:** Hm, und sonst?
-> 흠, 그리고 또?
+> 흠, 그리고 또요?
 
 **HANNA:** Er hat ein Argument gebracht, das mich beschäftigt: Wer verrät, trägt nicht sein Privathandy zum Treffpunkt.
 > 마음에 걸리는 논거를 댔어. 배신하는 사람은 접선 장소에 개인 전화를 들고 가지 않는다고.
 
 **YUSUF:** Das ist tatsächlich stark. Entweder ist er extrem dumm, oder jemand hat die Daten so gestaltet, dass sie auf ihn zeigen.
-> 정말 강한 논거야. 그가 극도로 어리석거나, 누군가 데이터가 그를 가리키게 꾸민 거지.
+> 정말 강한 논거예요. 그가 극도로 어리석거나, 누군가 데이터가 그를 가리키게 꾸민 거죠.
 
 **HANNA:** Du meinst, jemand wollte ihn belasten?
 > 누군가 그를 불리하게 만들려 했다는 거야?
 
 **YUSUF:** Ich meine nur: Das Muster ist zu sauber. Echte Treffen sind schlampiger.
-> 패턴이 너무 깔끔하다는 말이야. 진짜 만남은 더 허술해.
+> 패턴이 너무 깔끔하다는 말이에요. 진짜 만남은 더 허술해요.
 
 **HANNA:** Wie meinst du das, schlampiger?
 > 허술하다니 무슨 뜻이야?
 
 **YUSUF:** Menschen vergessen das Handy auszuschalten, kommen zu früh oder zu spät. Das hier ist ein Lehrbuchbeispiel.
-> 사람들은 전화 끄는 걸 잊고 일찍이나 늦게 와. 이건 교과서 예시야.
+> 사람들은 전화 끄는 걸 잊고 일찍이나 늦게 와요. 이건 교과서 예시예요.
 
 **HANNA:** Dann dürfen wir ihn nicht vorschnell abschreiben, aber auch nicht verurteilen.
 > 그럼 서둘러 제외해서도, 단죄해서도 안 되겠네.
 
 **YUSUF:** Genau. In den Zwischenbericht schreibe ich: belastbares Indiz, aber nicht abschließend.
-> 맞아. 중간 보고서에 근거는 탄탄하지만 결론은 아니라고 쓸게.
+> 맞아요. 중간 보고서에 근거는 탄탄하지만 결론은 아니라고 쓸게요.
 
 **HANNA:** Klar, das ist ehrlicher.
 > 그래, 그게 더 정직해.
@@ -540,42 +519,42 @@
 > 참, Eberle가 Konrad를 맹목적으로 믿지 말라고 조언했어.
 
 **YUSUF:** Wirklich? Und was hast du gedacht?
-> 정말? 그래서 넌 뭐라고 생각했어?
+> 정말요? 그래서 뭐라고 생각했어요?
 
 **HANNA:** Dass es die Bitterkeit eines Mannes ist, der zweimal übergangen wurde. Konrad hat mir nur Fürsorge gezeigt.
 > 두 번 밀린 사람의 씁쓸함이라고. Konrad는 나에게 배려만 보였어.
 
 **YUSUF:** Das glaube ich auch. Aber ich notiere es trotzdem, nicht als Verdacht, sondern als Aussage.
-> 나도 그렇게 믿어. 그래도 적어 둘게, 의심이 아니라 진술로.
+> 저도 그렇게 믿어요. 그래도 적어 둘게요, 의심이 아니라 진술로요.
 
 **HANNA:** Okay, das ist vernünftig. Schreib es bitte so, dass nur Paul und ich es lesen.
-> 좋아, 합리적이야. Paul과 나만 읽게 적어 줘.
+> 좋아, 합리적이야. 폴과 나만 읽게 적어 줘.
 
 **YUSUF:** Mache ich. Und iss, die Currywurst wird kalt.
-> 그럴게. 그리고 먹어, 커리부어스트 식어.
+> 그럴게요. 그리고 드세요, 커리부어스트 식어요.
 
 **HANNA:** Ich esse ja. Du tust, als lebte ich von Luft und Aktenzeichen.
 > 먹고 있잖아. 내가 공기랑 문서번호로 사는 것처럼 말하네.
 
 **YUSUF:** Tust du doch auch. Aber gestern hast du zwei Äpfel mitgebracht, das ist ein Fortschritt.
-> 그렇잖아. 그래도 어제 사과 두 개 가져왔더라, 진전이야.
+> 그렇잖아요. 그래도 어제 사과 두 개 가져왔더라고요, 진전이에요.
 
 ## Szene 7 — Yusufs Büro · 밤, 익명 제보 시스템에 도착한 메시지
 
 **YUSUF:** Hanna, es ist kurz vor Mitternacht, aber das musst du sehen.
-> 한나, 자정 직전이지만 이건 꼭 봐야 해.
+> 한나, 자정 직전이지만 이건 꼭 봐야 해요.
 
 **HANNA:** Was ist denn los?
 > 무슨 일인데?
 
 **YUSUF:** Im Hinweisgebersystem ist vor einer Stunde eine Nachricht angekommen, direkt an dich adressiert.
-> 제보 시스템에 한 시간 전 메시지가 왔는데, 네 앞으로 되어 있어.
+> 제보 시스템에 한 시간 전 메시지가 왔는데, 한나 앞으로 되어 있어요.
 
 **HANNA:** An mich persönlich? Das ist doch für allgemeine Meldungen gedacht. Lies mal vor.
 > 나 개인 앞으로? 일반 신고용인데. 읽어 줘.
 
 **YUSUF:** «Ich bin der Mann, den Thomas Eberle in Charlottenburg trifft. Ich spreche nur mit Frau Hanna Becker, allein und ohne Technik.»
-> "나는 Thomas Eberle이 샤를로텐부르크에서 만나는 사람입니다. 한나 Becker 씨하고만, 혼자서, 장비 없이 얘기하겠습니다."
+> "나는 Thomas Eberle이 샤를로텐부르크에서 만나는 사람입니다. Hanna Becker 씨하고만, 혼자서, 장비 없이 얘기하겠습니다."
 
 **YUSUF:** «Wien, Donnerstag um sechzehn Uhr, Hotel in der Innenstadt. Informieren Sie Herrn Eberle nicht. Das Gespräch kann ihn retten.»
 > "빈, 목요일 열여섯 시, 시내 호텔. Eberle 씨에게 알리지 마십시오. 이 대화가 그를 구할 수 있습니다."
@@ -583,8 +562,8 @@
 **HANNA:** Hm, merkwürdig. Der Absender weiß, dass wir das Treffen kennen. Wer weiß das alles?
 > 흠, 이상해. 발신자는 우리가 그 만남을 안다는 걸 알아. 누가 그걸 알지?
 
-**YUSUF:** Du, ich, Paul, Rauch und Konrad. Und vielleicht der, der Eberle gewarnt hat.
-> 너, 나, Paul, Rauch, Konrad. 그리고 어쩌면 Eberle에게 경고한 사람.
+**YUSUF:** Du, ich, Paul, Rauch und Konrad. Und seit heute Morgen Eberle selbst.
+> 한나, 저, 폴, Rauch, Konrad요. 그리고 오늘 아침부터 Eberle 본인도요.
 
 **HANNA:** Also ein kleiner Kreis.
 > 그러니까 좁은 범위네.
@@ -593,19 +572,19 @@
 > 그럼 메시지는 어디서 왔어?
 
 **YUSUF:** Über einen Proxy in Rumänien. Aber Zeitstempel und Sprache deuten auf Mitteleuropa.
-> 루마니아의 프록시를 거쳤어. 하지만 시간표시와 어투는 중부 유럽을 가리켜.
+> 루마니아의 프록시를 거쳤어요. 하지만 시간표시와 어투는 중부 유럽을 가리켜요.
 
 **HANNA:** «Ohne Technik»? Ehrlich gesagt ist das eine rote Fahne.
 > "장비 없이"라고? 솔직히 그건 위험 신호야.
 
 **YUSUF:** Oder ein verängstigter Hinweisgeber, der misstraut, dass wir ihn aufnehmen.
-> 아니면 우리가 녹음할까 봐 불신하는 겁먹은 제보자일 수도.
+> 아니면 우리가 녹음할까 봐 불신하는 겁먹은 제보자일 수도 있어요.
 
 **HANNA:** Also beides möglich.
 > 그러니까 둘 다 가능하다는 거네.
 
 **YUSUF:** Genau, und deshalb gehst du nicht allein. Zeig es erst Paul und Konrad.
-> 맞아, 그래서 혼자 가면 안 돼. 먼저 Paul과 Konrad에게 보여 줘.
+> 맞아요, 그래서 혼자 가면 안 돼요. 먼저 폴과 Konrad에게 보여 줘요.
 
 **HANNA:** Klar, mache ich.
 > 물론, 그럴게.
@@ -614,22 +593,19 @@
 > 얼마나 조심해야 할까? 겁주고 싶진 않지만 눈 감고 가고 싶지도 않아.
 
 **YUSUF:** Du gehst vorbereitet hin, mit gesicherter Umgebung und festen Meldezeiten. Wer reden will, erschreckt davon nicht.
-> 준비를 갖추고 가. 주변을 확보하고 보고 시간을 정해서. 말하고 싶은 사람은 그걸로 놀라지 않아.
+> 준비를 갖추고 가요. 주변을 확보하고 보고 시간을 정해서요. 말하고 싶은 사람은 그걸로 놀라지 않아요.
 
-**HANNA:** Paul rufe ich noch heute Nacht an. Konrad sage ich morgen früh Bescheid wegen der Dienstreise.
-> Paul에게는 오늘 밤 전화할게. Konrad에게는 내일 아침에 출장 건으로 알릴게.
-
-**HANNA:** Und die Kollegen in Wien sollen die Gegend sichern.
-> 그리고 빈 동료들이 주변을 확보하게 해야지.
+**HANNA:** Paul rufe ich noch heute Nacht an. Konrad sage ich morgen früh Bescheid wegen der Dienstreise. Und die Kollegen in Wien sollen die Gegend sichern.
+> 폴에게는 오늘 밤 전화할게. Konrad에게는 내일 아침에 출장 건으로 알릴게. 그리고 빈 동료들이 주변을 확보하게 해야지.
 
 **YUSUF:** Ich bereite dir noch etwas vor, einen Mini-Peilsender mit Notrufknopf.
-> 하나 더 준비해 줄게, 비상 버튼이 달린 초소형 위치 발신기.
+> 하나 더 준비해 줄게요, 비상 버튼이 달린 초소형 위치 발신기예요.
 
 **HANNA:** Wo trage ich den?
 > 그걸 어디에 지니고 가?
 
 **YUSUF:** In einer Schlüsselkarte. Sie sieht aus wie eine normale Zimmerkarte.
-> 열쇠 카드 안에. 평범한 객실 카드처럼 보여.
+> 열쇠 카드 안에요. 평범한 객실 카드처럼 보여요.
 
 **HANNA:** Danke, Yusuf. Aber ich benutze ihn erst, wenn ich weiß, mit wem ich es zu tun habe.
 > 고마워, Yusuf. 하지만 누구를 상대하는지 알기 전에는 쓰지 않을 거야.
@@ -706,12 +682,12 @@
 > 열여덟 시까지 연락이 없으면 빈의 제복 입은 사람을 다 불러 모을 거야.
 
 **HANNA:** Dann bin ich eben besonders pünktlich. Danke, Paul.
-> 그럼 특히 칼같이 지킬게. 고마워, Paul.
+> 그럼 특히 칼같이 지킬게. 고마워, 폴.
 
 ## Szene 9 — Hannas Wohnung · 그날 저녁, 출장 전 어머니와의 전화
 
-**RENATE:** Becker. Ach, du bist es, Hanna! Ich schäle gerade Kartoffeln für die Suppe.
-> Becker입니다. 아, 너구나, 한나! 지금 수프용 감자를 깎고 있었어.
+**RENATE:** Becker. Ach, du bist es, Hanna! Ich schäle gerade Kartoffeln fürs Abendessen.
+> Becker입니다. 아, 너구나, 한나! 지금 저녁에 먹을 감자를 깎고 있었어.
 
 **HANNA:** Entschuldige, Mama, ich wollte dich nicht erschrecken. Ich rufe an, weil ich diese Woche einen Tag verreise.
 > 미안해요, 엄마, 놀라게 하려던 건 아니에요. 이번 주에 하루 출장을 가서 전화드렸어요.
@@ -756,7 +732,7 @@
 > 아니에요, 전혀요. 엄마한테 부담이 안 되는지 확인하고 싶었어요.
 
 **RENATE:** Es wird mir nicht zu viel. Ein Mann, der an eine alte Frau denkt, ist selten geworden.
-> 부담 안 돼. 늙은 여자를 생각해 주는 남자는 드물어졌지.
+> 부담 안 돼. 나이 든 사람을 생각해 주는 남자는 드물어졌지.
 
 **RENATE:** Aber wenn dich etwas bedrückt, sag es mir, auch wenn du es nur halb erzählen kannst.
 > 하지만 마음에 걸리는 게 있으면 말해, 절반밖에 못 말하더라도.
@@ -785,7 +761,7 @@
 1. Ich höre.
    > 듣고 있어요.
 2. Genau so schreibe ich es ins Protokoll.
-   > 딱 그렇게 기록에 쓸게.
+   > 딱 그렇게 기록에 쓸게요.
 3. Wie meinst du das, schlampiger?
    > 무슨 뜻이야?
 4. Er hat alles abgestritten, aber ruhig, nicht panisch.
@@ -793,11 +769,11 @@
 5. Ich habe ihn auf den Dienstweg verwiesen.
    > 공식 경로로 돌려보냈어.
 6. Das Muster ist zu sauber. Echte Treffen sind schlampiger.
-   > 패턴이 너무 깔끔해. 진짜 만남은 더 허술해.
+   > 패턴이 너무 깔끔해요. 진짜 만남은 더 허술해요.
 7. Kein Beweis, aber ein belastbares Indiz.
-   > 증거는 아니지만 견딜 만한 정황이야.
+   > 증거는 아니지만 신빙성 있는 정황이야.
 8. Zeig es erst Paul und Konrad.
-   > 먼저 Paul과 Konrad에게 보여 줘.
+   > 먼저 Paul과 Konrad에게 보여 줘요.
 9. Das sind drei rote Fahnen.
    > 위험 신호가 세 개야.
 10. Vertrauen Sie nicht blind.
@@ -823,7 +799,7 @@
 | 2 | sich in einer Funkzelle einbuchen | 기지국에 접속하다 |
 | 3 | die Co-Location | 공동 위치(동시 같은 장소에 나타남) |
 | 4 | im Flugmodus sein | 비행기 모드 상태이다 |
-| 5 | ein belastbares Indiz | 견딜 만한(신빙성 있는) 정황 증거 |
+| 5 | ein belastbares Indiz | 신빙성 있는 정황 증거 |
 | 6 | das Muster ist zu sauber | 패턴이 너무 깔끔하다 |
 | 7 | einen Beschluss der G10-Kommission vorlegen | G10 위원회의 결정을 제시하다 |
 | 8 | auf den Dienstweg verweisen | 공식 경로로 돌려보내다 |
@@ -831,7 +807,7 @@
 | 10 | etwas abstreiten | 무언가를 부인하다 |
 | 11 | blind vertrauen | 맹목적으로 믿다 |
 | 12 | eine rote Fahne | 위험 신호 |
-| 13 | mit jemandem Kontakt aufnehmen | 누군가와 접촉하다 |
+| 13 | ein Loch hinterlassen | 구멍을 남기다(흔적을 남기다) |
 | 14 | der Hinweisgeber | 제보자 |
 
 ## 화 끝 한 줄 (Cliffhanger)

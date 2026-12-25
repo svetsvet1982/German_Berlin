@@ -5,7 +5,7 @@
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 자금 추적(Follow the money) — 스트로맨 기부와 분할 입금(Stückelung) 식별
 - 일상 대화 장면: Szene 3 (크로이츠베르크 은행 지점에서 계좌·이체 문의, Szene 9 파스타 식당 주문)
-- 이전 화 요약: — (5부 첫 화. 4부 끝에서 코르도네와 알테 카메라덴이 서로를 이용 중임이 확인되었다.)
+- 이전 화 요약: — (5부 첫 화. 4부 끝에서 코르돈와 카메라덴이 서로를 이용 중임이 확인되었다.)
 - 다음 화 후크: 기부금 수신 법인 뒤에 «Der Notar»의 로펌 이름이 나타난다.
 
 ## 등장인물
@@ -28,22 +28,22 @@
 > 그럼, 해 봐.
 
 **HANNA:** Wir wissen jetzt ja sicher, dass der Kordon und die Alten Kameraden einander benutzen.
-> 이제 코르도네와 옛 동지들이 서로를 이용한다는 건 확실해요.
+> 이제 코르돈와 카메라덴이 서로를 이용한다는 건 확실해요.
 
 **YUSUF:** Okay, und wer liefert was?
 > 아, 그럼 누가 뭘 대는데요?
 
 **HANNA:** Der Kordon: Geld und juristische Tarnung.
-> 코르도네는 자금과 법률적 위장.
+> 코르돈는 자금과 법률적 위장.
 
 **KONRAD:** Und die Alten Kameraden liefern Informationen und Zugang. Beide verfolgen eben ihr eigenes Interesse.
-> 그리고 옛 동지들은 정보와 접근권을 대지. 둘 다 각자의 이익을 좇을 뿐이야.
+> 그리고 카메라덴은 정보와 접근권을 대지. 둘 다 각자의 이익을 좇을 뿐이야.
 
 **HANNA:** Und das wäre?
 > 그 이익이 뭐죠?
 
 **KONRAD:** Der Kordon will eine neue politische Generation mit alten Netzwerken verbinden. Die anderen wollen die verschwundenen Stasi-Akten als Verhandlungsmasse behalten.
-> 코르도네는 새로운 정치 세대를 옛 인맥과 잇고 싶어 해. 다른 쪽은 사라진 슈타지 문서를 협상 카드로 쥐고 싶어 하고.
+> 코르돈는 새로운 정치 세대를 옛 인맥과 잇고 싶어 해. 다른 쪽은 사라진 슈타지 문서를 협상 카드로 쥐고 싶어 하고.
 
 **JUDITH:** Und warum fangen wir gerade jetzt an? Wegen eines ganz konkreten Termins.
 > 그리고 왜 하필 지금이냐면, 아주 구체적인 날짜 때문이야.
@@ -631,7 +631,7 @@
 > 물론이지. 둘째, 계좌. 한나, 넌 유디트와 함께 법관 결정을 받아 와.
 
 **HANNA:** Dann beantragen wir den richterlichen Beschluss für das Empfängerkonto. Und drittens die Menschen. Dafür brauche ich wahrscheinlich Paul vom Verfassungsschutz.
-> 그럼 수취 계좌에 대한 법관 결정을 신청하는 거네요. 그리고 셋째, 사람들. 그건 헌법보호청의 파울이 필요할 것 같아요.
+> 그럼 수취 계좌에 대한 법관 결정을 신청하는 거네요. 그리고 셋째, 사람들. 그건 헌법보호청의 폴이 필요할 것 같아요.
 
 **KONRAD:** Wieso den Verfassungsschutz?
 > 왜 헌법보호청이지?
@@ -714,7 +714,7 @@
 > 잠깐, 너무 빨리 나가네.
 
 **YUSUF:** Der Kordon bezahlt also nicht nur im Hintergrund, er organisiert die Spendenkette selbst.
-> 코르도네는 뒤에서 돈을 대는 데 그치지 않고 기부 사슬 자체를 조직하는 거야.
+> 코르돈는 뒤에서 돈을 대는 데 그치지 않고 기부 사슬 자체를 조직하는 거야.
 
 **HANNA:** Vorsicht, das ist noch eine Vermutung. Dass ein Name auf einer Vollmacht steht, beweist nicht, dass die Kanzlei das Geld verteilt hat.
 > 조심해, 아직 추측이야. 위임장에 이름이 있다는 게 사무소가 돈을 나눠 줬다는 증거는 아니니까.
@@ -829,7 +829,7 @@
 > 동의해요. 내일 아침 바로 수취 계좌 신청서 작업에 들어갈까요?
 
 **KONRAD:** Ja, und danach rufe ich Paul an. Du weißt, wie die Reihenfolge lautet: erst die Konten, dann die Menschen.
-> 그래, 그러고 나서 내가 파울에게 전화할게. 순서는 알지, 먼저 계좌, 그다음 사람들.
+> 그래, 그러고 나서 내가 폴에게 전화할게. 순서는 알지, 먼저 계좌, 그다음 사람들.
 
 **HANNA:** Weil sie sonst ja wissen, dass wir das Geld gefunden haben.
 > 안 그러면 우리가 돈을 찾았다는 걸 그들이 알게 되니까요.

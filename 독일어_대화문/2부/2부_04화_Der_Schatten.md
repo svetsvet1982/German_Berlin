@@ -616,7 +616,7 @@
 > 그러니까 회색 소형 화물차의 번호판을 조회했어. 어제 브렌너 박사님 작업실 앞에 서 있던 차야.
 
 **HANNA:** Paul, wir haben eine Regel: Handys in die Box.
-> 파울, 우리 규칙이 있어. 휴대폰은 상자에 넣어야 해.
+> 폴, 우리 규칙이 있어. 휴대폰은 상자에 넣어야 해.
 
 **PAUL:** Ich weiß, das Telefon ist aus, ich habe es unten im Wagen gelassen.
 > 알아, 전화기는 꺼서 아래 차에 두고 왔어.
@@ -737,7 +737,7 @@
 **SVEN:** In der Buchhaltung musste ich mein Vorgehen immer selbst erfinden.
 > 회계 일에서는 방법을 늘 내가 직접 만들어야 했거든.
 
-## Szene 9 — Parkplatz vor dem Haus · 집 앞 주차장, 파울과 한나의 대화
+## Szene 9 — Parkplatz vor dem Haus · 집 앞 주차장, 폴과 한나의 대화
 
 **PAUL:** Hast du eine Minute? Nicht oben, nicht vor den anderen.
 > 잠깐 시간 있어? 위층 말고, 다른 사람들 앞에서도 말고.
@@ -802,7 +802,7 @@
 ## Szene 10 — Hannas Wohnung, Berlin · 한나의 집, 밤
 
 **KONRAD:** Hanna, ich habe Pauls Bericht gelesen. Gut, dass ihr gestern nicht direkt nach Hause gefahren seid.
-> 한나, 파울의 보고서를 읽었어. 어제 곧장 집에 가지 않은 건 잘했다.
+> 한나, 폴의 보고서를 읽었어. 어제 곧장 집에 가지 않은 건 잘했다.
 
 **KONRAD:** Wie geht es Frau Brenner?
 > 브렌너 박사님은 어떠시니?
@@ -814,7 +814,7 @@
 > 그 회사는 빈에 지사가 있고 린덴호프 재단 부동산을 관리해요.
 
 **HANNA:** Ich will nach Wien. Die Zuständigkeit für Berlin haben wir mit Paul geregelt.
-> 빈에 가고 싶어요. 베를린 관할은 파울과 정리했고요.
+> 빈에 가고 싶어요. 베를린 관할은 폴과 정리했고요.
 
 **KONRAD:** Also, das habe ich mir gedacht. Fahr, aber nimm nur mit, was du brauchst.
 > 그럴 줄 알았다. 가거라, 다만 필요한 것만 가져가.

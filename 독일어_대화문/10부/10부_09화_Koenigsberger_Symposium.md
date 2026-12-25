@@ -1,7 +1,7 @@
 # 10부 9화 — Königsberger Symposium (쾨니히스베르크 심포지엄)
 
 - 시즌: 10부 «Rote Linie» · 9/15화
-- 무대: 바르샤바 중앙역→칼리닌그라드 국경 검문소·호텔·대학 회의장·Pregel-Kontor 사무실·강변 (D-7~D-6, «Ostwind»까지 7~6일)
+- 무대: 바르샤바 중앙역→칼리닌그라드 국경 검문소·호텔·대학 회의장·Pregel-Kontor 사무실·강변 (D-7~D-3, «Ostwind»까지 7~3일)
 - 난이도: B1–B2 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 커버 스토리(Legende) 운용과 입국 심문 대응 — 신분 설정, 세부 암기, 일관된 답변, 질문 유도 대응
 - 일상 대화 장면: Szene 4 (호텔 체크인), Szene 6 (강변 산책 중 현지인과 대화)
@@ -32,7 +32,7 @@
 **SCHAFFNERIN:** Warten Sie auf jemanden Bestimmten?
 > 특별히 기다리시는 분이 있나요?
 
-**HANNA:** Möglicherweise. Er hat mich ja nicht angekündigt. Wir haben nur eine ungefähre Uhrzeit vereinbart.
+**HANNA:** Möglicherweise. Ich habe mich ja nicht angekündigt. Wir haben nur eine ungefähre Uhrzeit vereinbart.
 > 그럴 수도 있어요. 미리 알리지 않았거든요. 대략적인 시간만 정해 뒀어요.
 
 **SCHAFFNERIN:** Dann sind Sie vielleicht doch die Frau mit dem grünen Schal.
@@ -65,7 +65,7 @@
 **HANNA:** Also eine Verabredung ohne Treffen. Ist ihm jemand gefolgt?
 > 결국 만나지 않는 약속이었군요. 누가 따라갔나요?
 
-**SCHAFFNERIN:** Ein junger Mann bis zur Rolltreppe. Dann hat er sich eben einen Kaffee gekauft und blieb stehen.
+**SCHAFFNERIN:** Ein junger Mann bis zur Rolltreppe. Dann hat er sich einen Kaffee gekauft und blieb stehen.
 > 젊은 남자가 에스컬레이터까지요. 그러다 커피를 사서 그냥 서 있었어요.
 
 **HANNA:** Gut zu wissen. Danke, das war sehr freundlich.
@@ -118,9 +118,6 @@
 **HANNA:** Siebzehnhundertvierundzwanzig, klar, in Königsberg. Die Schrift siebzehnhundertfünfundneunzig. Das habe ich im Zug nachgelesen.
 > 1724년 쾨니히스베르크, 그 글은 1795년. 기차에서 다시 읽었어.
 
-**ZIELINSKA:** Super, genau so.
-> 좋아, 딱 그거야.
-
 **ZIELINSKA:** Sehr gut. Und wenn dich jemand nach deinem Doktorvater fragt und dir fällt der Name nicht ein?
 > 아주 좋아. 그럼 누가 지도교수를 묻는데 이름이 안 떠오르면?
 
@@ -130,7 +127,7 @@
 **ZIELINSKA:** Und konkret?
 > 구체적으로는?
 
-**HANNA:** Er lehrt halt in Freiburg, und ich sehe ihn seit Jahren nur noch auf Konferenzen.
+**HANNA:** Er lehrt in Freiburg, und ich sehe ihn seit Jahren nur noch auf Konferenzen.
 > 그분은 프라이부르크에서 가르치고, 나는 몇 년째 학회에서만 봐.
 
 **ZIELINSKA:** Gut, das klingt echt.
@@ -148,7 +145,7 @@
 **ZIELINSKA:** Und wenn man nach Sponsoren fragt?
 > 후원자에 대해 물으면?
 
-**HANNA:** Dann sage ich eben, ich kenne nur die Namen im Programmheft. Wissenschaftler denken selten an Geld, bis es fehlt.
+**HANNA:** Dann sage ich, ich kenne nur die Namen im Programmheft. Wissenschaftler denken selten an Geld, bis es fehlt.
 > 프로그램 책자의 이름만 안다고 할 거야. 학자는 돈이 모자랄 때까지 재원은 잘 생각 안 해.
 
 **ZIELINSKA:** Dann noch das Wichtigste: Was tust du, wenn du an der Grenze nervös wirst?
@@ -160,14 +157,14 @@
 **ZIELINSKA:** Genau. Und ein bisschen Unsicherheit wirkt glaubwürdig. Echte Wissenschaftler wissen auch nicht immer eine Antwort.
 > 맞아. 약간의 불확실함이 믿음직해 보여. 진짜 학자도 늘 답을 아는 건 아니니까.
 
-**HANNA:** Klar. Danke, Marta. Wenn ich in drei Tagen nicht wieder auftauche, ...
-> 알겠어. 고마워, 마르타. 사흘 안에 내가 돌아오지 않으면...
+**HANNA:** Klar. Danke, Marta. Wenn ich mich in drei Tagen nicht melde, ...
+> 알겠어. 고마워, 마르타. 사흘 안에 내가 연락하지 않으면...
 
 **ZIELINSKA:** Ja?
 > 응?
 
 **HANNA:** ... schick bitte dem Justizministerium die Sendungsnummer von gestern.
-> ...어제 보낸 송장 번호를 법무부에 보내 줘.
+> ...어제 보낸 소포의 배송 번호를 법무부에 보내 줘.
 
 ## Szene 3 — Grenzübergang · 국경 검문소, 오후 (D-6)
 
@@ -192,13 +189,13 @@
 **GRENZBEAMTER:** Zum ersten Mal in der Oblast?
 > 이 주는 처음입니까?
 
-**HANNA:** Ja, zum ersten Mal. Ich kenne die Stadt nur aus Büchern und aus Kants Briefen.
+**HANNA:** Ja, zum ersten Mal. Ich kenne die Stadt ja nur aus Büchern und aus Kants Briefen.
 > 네, 처음입니다. 이 도시는 책과 칸트의 편지로만 알아요.
 
-**GRENZBEAMTER:** Wie lange bleiben Sie?
+**GRENZBEAMTER:** Wie lange bleiben Sie denn?
 > 얼마나 머무십니까?
 
-**HANNA:** Sechs Nächte, eben für das Symposium.
+**HANNA:** Sechs Nächte, für das Symposium.
 > 6박입니다, 심포지엄 때문에요.
 
 **GRENZBEAMTER:** Haben Sie Bekannte oder Verwandte hier?
@@ -210,8 +207,8 @@
 **GRENZBEAMTER:** Wie heißt die Dolmetscherin?
 > 통역사 이름은요?
 
-**HANNA:** Das weiß ich noch nicht, ehrlich.
-> 아직 모릅니다, 정말로요.
+**HANNA:** Das weiß ich noch nicht.
+> 아직 모릅니다.
 
 **GRENZBEAMTER:** Was haben Sie im Gepäck? Bargeld oder Geräte, die Sie anmelden müssen?
 > 짐에 뭐가 있습니까? 신고할 현금이나 기기가 있습니까?
@@ -221,9 +218,6 @@
 
 **GRENZBEAMTER:** Nicht nötig. Aber mein Kollege prüft das Telefon kurz. Bitte entsperren Sie es.
 > 필요 없습니다. 하지만 동료가 휴대폰을 잠시 점검합니다. 잠금을 풀어 주십시오.
-
-**HANNA:** Klar, einen Moment.
-> 네, 잠시만요.
 
 **HANNA:** Natürlich. Darf ich fragen, wonach Sie suchen? Wegen der privaten Fotos meiner Familie.
 > 물론입니다. 무엇을 찾으시는지 여쭤 봐도 될까요? 가족 사진 때문에요.
@@ -308,8 +302,8 @@
 **HANNA:** Und was wollte sie?
 > 뭐라고 하던가요?
 
-**REZEPTIONIST:** Sie erwartet Sie morgen früh um neun Uhr in der Lobby.
-> 내일 아침 9시에 로비에서 기다리겠다고 하셨어요.
+**REZEPTIONIST:** Sie erwartet Sie morgen früh um neun Uhr an der Universität, im Konferenzsaal.
+> 내일 아침 9시에 대학 회의장에서 기다리겠다고 하셨어요.
 
 **HANNA:** Gut, dann bin ich pünktlich. Wenn ich ein Taxi brauche, rufen Sie es dann bitte?
 > 좋아요, 제시간에 갈게요. 택시가 필요하면 불러 주시겠어요?
@@ -337,7 +331,7 @@
 **GALINA:** Na ja, die Familie reiste weit.
 > 그게, 가족이 먼 길을 갔죠.
 
-**HANNA:** Und wo sind Sie zur Schule gegangen?
+**HANNA:** Und wo gingen Sie zur Schule?
 > 학교는 어디서 다니셨어요?
 
 **GALINA:** In Königsberg, wie manche hier noch sagen. Man lernt, mehrere Heimaten zu haben.
@@ -352,7 +346,7 @@
 **HANNA:** Warum denn?
 > 왜요?
 
-**GALINA:** Die Stimmung ist in diesen Tagen empfindlich.
+**GALINA:** Die Stimmung ist derzeit schon empfindlich.
 > 요즘 분위기가 민감해서요.
 
 **HANNA:** Danke für den Hinweis. Wer sitzt eigentlich im Organisationskomitee?
@@ -373,7 +367,7 @@
 **HANNA:** Soll ich ihm etwas versprechen?
 > 그에게 무언가 약속해야 하나요?
 
-**GALINA:** Nein, ich würde ihm gegenüber nichts versprechen.
+**GALINA:** Nein, ich würde ihm nichts versprechen.
 > 아니요, 그 앞에서는 아무것도 약속하지 않는 게 좋아요.
 
 **HANNA:** Gibt es etwas, das ich bei der Diskussion vermeiden sollte?
@@ -417,7 +411,7 @@
 **HANNA:** Ja, sehr schön hier.
 > 네, 아주 예쁜 곳이에요.
 
-**SPAZIERGÄNGERIN:** Sie sprechen Deutsch. Sind Sie zu Besuch?
+**SPAZIERGÄNGERIN:** Sie sprechen Deutsch. Zu Besuch?
 > 독일어를 하시네요. 방문 중이세요?
 
 **HANNA:** Ja, für ein paar Tage, zu einem wissenschaftlichen Treffen. Und Sie? Leben Sie schon lange hier?
@@ -441,8 +435,8 @@
 **HANNA:** Das ist lieb, danke. Ich nehme ihn gern. Gibt es hier ein Café, wo man in Ruhe Tee trinken kann?
 > 친절하시네요, 고맙습니다. 잘 먹을게요. 여기 조용히 차 마실 카페가 있나요?
 
-**SPAZIERGÄNGERIN:** Gleich hinter der Brücke links, eben. Ein kleines Lokal mit Sanddornkuchen.
-> 다리 뒤에서 왼쪽이에요. 비타민 베리 케이크를 파는 작은 가게요.
+**SPAZIERGÄNGERIN:** Gleich hinter der Brücke links. Ein kleines Lokal mit Sanddornkuchen.
+> 다리 뒤에서 왼쪽이에요. 시벅턴 케이크를 파는 작은 가게요.
 
 **HANNA:** Kann man dort mit Karte zahlen?
 > 거기서 카드로 낼 수 있나요?
@@ -456,8 +450,8 @@
 **SPAZIERGÄNGERIN:** Na, dann viel Spaß mit dem Kuchen.
 > 그럼 케이크 맛있게 드세요.
 
-**HANNA:** Das hat man mir schon gesagt. Die Leute auf der Konferenz reden sehr vorsichtig. Ist das hier immer so?
-> 이미 들었어요. 학회 사람들은 아주 조심스럽게 말하더군요. 여기선 늘 그런가요?
+**HANNA:** Danke. Die Leute auf der Konferenz reden übrigens sehr vorsichtig. Ist das hier immer so?
+> 고마워요. 그런데 학회 사람들은 아주 조심스럽게 말하더군요. 여기선 늘 그런가요?
 
 **SPAZIERGÄNGERIN:** In diesen Wochen ja. Man sagt, bald passiere etwas, ein Manöver oder ein Missverständnis.
 > 요즘은 그래요. 곧 무슨 일이 생길 거래요, 훈련이든 오해든.
@@ -472,7 +466,7 @@
 > 이성이 그리 쉽게 제압되지 않기를 바라야죠.
 
 **SPAZIERGÄNGERIN:** Ach, das hoffe ich auch, mein Kind.
-> 아, 나도 그러길 바란다오, 아가.
+> 아, 나도 그러길 바란단다, 아가.
 
 **HANNA:** Ich wünsche Ihnen einen schönen Nachmittag. Und danke für den Apfel.
 > 좋은 오후 보내세요. 사과 고맙습니다.
@@ -488,13 +482,13 @@
 **BRENNER:** Ich fördere vor allem Verbindungen. Zwischen Menschen, Städten, Märkten. Ihr Vortrag war übrigens ein Gewinn für uns alle.
 > 저는 무엇보다 연결을 후원합니다. 사람, 도시, 시장 사이를요. 그리고 발표는 우리 모두에게 수확이었어요.
 
-**HANNA:** Klar, das klingt gut.
-> 그렇군요, 좋게 들려요.
+**HANNA:** Das klingt gut.
+> 좋게 들려요.
 
 **HANNA:** Vielen Dank. Ich freue mich, dass er Anklang gefunden hat.
 > 대단히 감사합니다. 반응이 좋았다니 기쁘네요.
 
-**BRENNER:** Kultur ist dafür die verlässlichste Brücke, finden Sie nicht?
+**BRENNER:** Kultur ist doch dafür die verlässlichste Brücke, finden Sie nicht?
 > 문화는 그걸 위한 가장 믿을 만한 다리라고 생각하지 않으세요?
 
 **HANNA:** Brücken haben zwei Seiten, und jemand muss sie bezahlen. Aber ich will nicht ungerecht sein. Womit handelt Ihre Firma eigentlich?
@@ -503,7 +497,7 @@
 **BRENNER:** Na ja, Fracht zwischen Westeuropa und der Oblast. Maschinenteile, Baustoffe, Nahrungsmittel.
 > 서유럽과 이 주 사이의 화물이에요. 기계 부품, 건축 자재, 식료품.
 
-**HANNA:** Und woran scheitert es oft?
+**HANNA:** Und woran scheitert es denn oft?
 > 그런데 보통 뭐에서 막히나요?
 
 **BRENNER:** Eben an Formularen. Alles, was Menschen im täglichen Leben brauchen.
@@ -618,7 +612,7 @@
 **HANNA:** Bitte, kommen Sie herein. Ich sitze noch an meinen Notizen. Was gibt es so spät?
 > 들어오세요. 아직 메모를 정리하고 있어요. 이 시간에 무슨 일이죠?
 
-**GALINA:** Zunächst nichts Dringendes, ja. Aber heute im Pregel-Kontor haben Sie das Haus mit sehr ernstem Gesicht verlassen.
+**GALINA:** Zunächst nichts Dringendes. Aber heute im Pregel-Kontor haben Sie das Haus mit sehr ernstem Gesicht verlassen.
 > 우선 급한 일은 아닙니다. 다만 오늘 «Pregel-Kontor»에서 아주 심각한 얼굴로 나오셨어요.
 
 **HANNA:** Ich bin Historikerin, Frau Hoffmann. Ernste Gesichter gehören zu meinem Beruf. Sprechen Sie ruhig weiter.
@@ -654,14 +648,14 @@
 **HANNA:** Moment, wessen Rechnungen?
 > 잠깐, 누구 송장이죠?
 
-**GALINA:** Brenners. Der Briefkopf ist derselbe wie auf den Papieren, die Sie heute fotografiert haben.
-> 머리말이 오늘 찍으신 서류와 같아요.
+**GALINA:** Brenners. Der Briefkopf ist derselbe wie auf den Rechnungen, die Sie heute bei Brenner gesehen haben.
+> 머리말이 오늘 브렌너 사무실에서 보신 송장과 같아요.
 
 **HANNA:** Zeigen Sie mal. Ich lese vor: «Lieferung Block sieben, Ostwind, Tag eins». Daneben steht eine Zahl, das Datum ist geschwärzt.
 > 어디 보여 주세요. 읽겠습니다. «7구역 납품, Ostwind, 1일차». 옆에 숫자가 있고 날짜는 지워져 있어요.
 
 **GALINA:** Nicht überall. Auf der vierten Seite ist ein Stempelrest erhalten. Halten Sie die Rechnung gegen das Licht.
-> 어디서나는 아니에요. 네 번째 쪽에 도장 흔적이 남아 있어요. 송장을 빛에 비춰 보세요.
+> 전부 지워진 건 아니에요. 네 번째 쪽에 도장 흔적이 남아 있어요. 송장을 빛에 비춰 보세요.
 
 **HANNA:** Ich halte sie gegen die Lampe. Ein Datum: vier Tage von heute. Daneben in Klammern: «Rote Linie».
 > 램프에 비춰 볼게요. 날짜가 보여요. 오늘부터 나흘 뒤. 옆에 괄호 속 «Rote Linie».
@@ -672,8 +666,8 @@
 **GALINA:** Genau, ein Termin.
 > 맞아요, 기한이에요.
 
-**GALINA:** Eben. Hinter den Nummern stehen Container, Kennzeichen und Fahrer. Damit kann man später beweisen, wer was wohin gefahren hat.
-> 맞아요. 번호 뒤에는 컨테이너, 번호판, 운전사가 있어요. 나중에 누가 무엇을 어디로 날랐는지 입증할 수 있죠.
+**GALINA:** Hinter den Nummern stehen Container, Kennzeichen und Fahrer. Damit kann man später beweisen, wer was wohin gefahren hat.
+> 번호 뒤에는 컨테이너, 번호판, 운전사가 있어요. 나중에 누가 무엇을 어디로 날랐는지 입증할 수 있죠.
 
 **HANNA:** Dann sind es nicht nur Hinweise, sondern Beweismittel. Das würde den Verdacht erhärten.
 > 그럼 단서가 아니라 증거물이네요. 의혹을 굳히겠어요.
@@ -696,7 +690,7 @@
 **HANNA:** Dann sichern wir die Fotos besser sofort, sodass sie vor Gericht Bestand haben.
 > 그럼 사진을 바로 보전하죠. 법정에서 인정받을 수 있게요.
 
-## Szene 10 — Uferweg am Pregel · 프레겔 강변길, 이른 아침 (D-4)
+## Szene 10 — Uferweg am Pregel · 프레겔 강변길, 이른 아침 (D-3)
 
 **GALINA:** Entschuldigen Sie, dass ich Sie so früh herbestellt habe. Auf dem Uferweg hört uns nur das Wasser.
 > 이렇게 일찍 불러서 죄송합니다. 강변길에서는 물소리만 우리 얘기를 들어요.
@@ -716,8 +710,8 @@
 **HANNA:** Danke. Darf ich es hier lesen?
 > 고맙습니다. 여기서 읽어도 될까요?
 
-**GALINA:** Ja, aber leise. Die Handschrift gehört einer alten Lehrerin, sie ist etwas ungleichmäßig.
-> 네, 하지만 조용히요. 늙은 선생님의 글씨라 조금 들쑥날쑥해요.
+**GALINA:** Ja, aber leise. Die Schrift ist etwas ungleichmäßig, ich habe im Stehen geschrieben.
+> 네, 하지만 조용히요. 서서 쓰느라 글씨가 조금 들쑥날쑥해요.
 
 **HANNA:** «Suchen Sie den Mann, der 1983 den Alarm beendet hat. Er heißt Kessler.» Wer ist das?
 > «1983년 경보를 끝낸 사람을 찾으세요. 이름은 Kessler입니다.» 이 사람은 누구죠?
@@ -759,7 +753,7 @@
 
 | # | Deutsch | 한국어 |
 |---|---|---|
-| 1 | eine Legende pflegen | 커버 스토리를 관리하다 |
+| 1 | eine Legende aus echten Elementen | 실제 요소로 이루어진 커버 스토리 |
 | 2 | nahe an der Wahrheit bleiben | 진실에 가깝게 유지하다 |
 | 3 | nur die gestellte Frage beantworten | 질문받은 것에만 답하다 |
 | 4 | den Zweck der Einreise angeben | 입국 목적을 밝히다 |
@@ -773,7 +767,7 @@
 | 12 | die Frist verlängern | 기한을 연장하다 |
 | 13 | von der Organisation bestimmt sein | 주최 측이 지정하다 |
 | 14 | den Verdacht erhärten | 의혹을 굳히다 |
-| 15 | der Stichtag steht fest | 기준일이 확정되어 있다 |
+| 15 | der Stichtag für die Lieferung | 납품 기준일 |
 
 ## Sprechübung (말하기 연습)
 

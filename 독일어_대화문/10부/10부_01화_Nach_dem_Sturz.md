@@ -5,7 +5,7 @@
 - 난이도: A2–C1 (일상 A2–B1 / 업무 B1–B2 / 전문 B2–C1)
 - 첩보 기술: 조사 면담 기법(Falk의 질문 유도와 한나의 대응)
 - 일상 대화 장면: Szene 5 (판코브, 어머니 Renate와 일요일 점심), Szene 7 (공항 체크인)
-- 이전 화 요약: 9부 — Konrad 체포 실패·도주. 코르도네의 내부 첩자가 한나의 멘토였음이 드러났고, 한나는 고문과 어머니의 고백을 겪은 뒤 복귀했다.
+- 이전 화 요약: 9부 — Konrad 체포 실패·도주. 코르돈의 내부 첩자가 한나의 멘토였음이 드러났고, 한나는 고문과 어머니의 고백을 겪은 뒤 복귀했다.
 - 다음 화 후크: 포럼 후원사 명단에 «Nordlicht Kommunikation»이 있고, 한나의 리가 숙소 예약자는 이미 바뀌어 있다.
 
 ## 등장인물
@@ -43,8 +43,8 @@
 **FALK:** Wie war Ihr Verhältnis zu ihm?
 > 그와의 관계는 어땠습니까?
 
-**HANNA:** Er war mein Vorgesetzter und mein Mentor. Ich habe ihm vertraut.
-> 제 상관이자 멘토였습니다. 저는 그를 믿었습니다.
+**HANNA:** Er war mein Vorgesetzter und mein Mentor.
+> 제 상관이자 멘토였습니다.
 
 **HANNA:** Ich habe ihm vertraut. Ich weiß schon, wie das klingt, aber ich schreibe es nicht um.
 > 저는 그를 믿었습니다. 어떻게 들리는지는 알지만 바꿔 말하지는 않겠습니다.
@@ -198,14 +198,14 @@
 **HANNA:** Dazu hast du doch keine Freigabe.
 > 넌 그럴 권한이 없잖아.
 
-**HANNA:** Ich will nicht, dass du eine Genehmigung umgehst. Du hast schon genug Risiko getragen.
-> 승인 절차를 우회하는 건 원치 않아. 이미 충분히 위험을 졌잖아.
+**HANNA:** Ich will nicht, dass du eine Genehmigung umgehst. Du hast schon genug riskiert.
+> 승인 절차를 우회하는 건 원치 않아. 이미 충분히 위험을 감수했잖아.
 
 **YUSUF:** Du bist erst Freundin, dann Kollegin.
 > 넌 동료이기 전에 친구야.
 
 **YUSUF:** Na ja, will Falk mich versetzen, soll sie es mir ins Gesicht sagen. Für besseren Kantinenkaffee nehme ich sogar eine Abmahnung.
-> 뭐, 팔크가 날 좌천시키겠다면 내 얼굴에 대고 말하라고 해. 구내식당이 더 좋은 커피를 사 준다면 경고장도 받을게.
+> 뭐, 팔크가 날 좌천시키겠다면 내 얼굴에 대고 말하라고 해. 구내식당 커피만 나아진다면 경고장도 받을게.
 
 **HANNA:** Du bist unmöglich. Aber danke, ich meine das ernst.
 > 너 정말 못 말려. 그래도 고마워, 진심이야.
@@ -273,7 +273,7 @@
 > 나도 그 생각을 했어. 이미 바꿔 놨어. 새 주소는 여기 말고 직접 줄게.
 
 **HANNA:** Danke, Paul. Dann halten wir eben Abstand, und ich tue so, als würde es mir nichts ausmachen.
-> 고마워, 파울. 그럼 거리를 두자. 아무렇지 않은 척할게.
+> 고마워, 폴. 그럼 거리를 두자. 아무렇지 않은 척할게.
 
 **PAUL:** Noch etwas, das ist eine Warnung, kein Rat: Falk sammelt Namen.
 > 하나 더, 조언이 아니라 경고야. 팔크는 이름을 모으고 있어.
@@ -313,8 +313,8 @@
 **FALK:** Also: Sie werden vorübergehend als Verbindungsoffizierin zum Sicherheitsforum nach Riga entsandt.
 > 그러니까 임시로 연락장교 자격으로 리가 안보 포럼에 파견됩니다.
 
-**FALK:** Das Forum beginnt in vier Tagen. Wir brauchen dort halt jemanden, der erfahren ist, aber keinen Zugriff auf laufende Operationen hat.
-> 포럼은 나흘 뒤 시작합니다. 경험은 있되 진행 중인 작전에는 접근 권한이 없는 사람이 필요합니다.
+**FALK:** Das Forum beginnt in neun Tagen. Wir brauchen dort halt jemanden, der erfahren ist, aber keinen Zugriff auf laufende Operationen hat.
+> 포럼은 아흐레 뒤 시작합니다. 경험은 있되 진행 중인 작전에는 접근 권한이 없는 사람이 필요합니다.
 
 **HANNA:** Also weit weg von Berlin, von Akten und von allem, was mit Konrad zu tun hat.
 > 그러니까 베를린에서, 서류에서, 콘라트와 관련된 모든 것에서 멀리 떨어뜨리는 거군요.
@@ -356,7 +356,7 @@
 > 문장 하나뿐이고 매우 모호합니다. 진위가 가려질 때까지 봉인된 상태로 둡니다.
 
 **HANNA:** Gut, ich nehme den Auftrag an. Aber ich empfinde ihn als Versetzung, nicht als Vertrauensbeweis.
-> 좋습니다, 임무를 받겠습니다. 다만 신뢰의 증거가 아니라 좌천으로 느낀다는 점을 기록해 두겠습니다.
+> 좋습니다, 임무를 받겠습니다. 다만 저는 이것을 신뢰의 증거가 아니라 좌천으로 느낍니다.
 
 **FALK:** Eine Bedingung noch: keine eigenen Gespräche mit ausländischen Diensten, ohne mich zu informieren. Auch nicht beim Abendessen.
 > 한 가지 조건이 더 있습니다. 저에게 알리지 않고 외국 기관과 개인적으로 대화하지 마세요. 저녁 식사 자리도 마찬가지입니다.
@@ -391,7 +391,7 @@
 > 창백하고 말랐어. 넉넉히 먹어, 많이 있으니까. 그리고 커피 또 그렇게 많이 마시지 마.
 
 **HANNA:** Ja, ja. Die Soße schmeckt übrigens wie früher, mit Zwiebeln und Majoran.
-> 알았어요. 그나저나 소스가 예전 그대로네, 양파랑 마조람 넣은.
+> 알았어, 알았어. 그나저나 소스가 예전 그대로네, 양파랑 마조람 넣은.
 
 **HANNA:** Die gab's immer an Papas Geburtstag.
 > 아빠 생일 때마다 했잖아.
@@ -448,7 +448,7 @@
 > 어떤 날은 낫고 어떤 날은 나빠. 가끔 새벽 세 시에 깨서 옛날 생각을 한단다.
 
 **RENATE:** Aber dienstags gehe ich zur Gesprächsgruppe im Gemeindehaus. Das tut mir gut.
-> 그래도 화요일마다 교회 모임방의 대화 모임에 가는데 도움이 돼.
+> 그래도 화요일마다 교회 모임방에서 하는 대화 모임에 가는데, 도움이 돼.
 
 **RENATE:** Na ja, es kam spät, aber vielleicht nicht zu spät. Versprich mir, auf dich aufzupassen.
 > 뭐, 늦었지만 너무 늦지는 않았을 거야. 몸조심하겠다고 약속해 줘.
@@ -459,7 +459,7 @@
 **RENATE:** Natürlich, zwei Stücke in Alufolie. Und nimm den Schal mit, in Riga ist es schon kühl.
 > 물론이지, 두 조각 호일에 싸 줄게. 목도리도 챙겨라, 리가는 이맘때 벌써 쌀쌀해.
 
-## Szene 6 — Hannas Wohnung, Prenzlauer Berg · 월요일 밤, 한나의 집
+## Szene 6 — Hannas Wohnung, Prenzlauer Berg · 화요일 밤, 한나의 집
 
 **YUSUF:** Ich habe dir das Netzteil für dein Tablet mitgebracht. Das alte hat einen Wackelkontakt, und in Riga willst du nicht ohne Strom dastehen.
 > 태블릿 충전기 가져왔어. 예전 건 접촉 불량이고, 리가에서 전원 없이 서 있고 싶진 않잖아.
@@ -636,7 +636,7 @@
 **EMPFANGSDAME:** Etwa fünfzehn Minuten durch die Altstadt, geradeaus und dann links am Freiheitsdenkmal vorbei.
 > 구시가를 지나 15분쯤이에요. 쭉 가다가 자유의 기념비를 지나 왼쪽입니다.
 
-**EMPFANGSDAME:** Hier ist die Karte, den Weg habe ich schon eingezeichnet.
+**EMPFANGSDAME:** Hier ist der Stadtplan, den Weg habe ich schon eingezeichnet.
 > 지도 여기 있고, 길은 이미 표시해 뒀어요.
 
 **HANNA:** Das ist sehr freundlich, vielen Dank. Einen ruhigen Abend noch.
@@ -714,9 +714,9 @@
 | 7 | Abstand halten | 거리를 두다 |
 | 8 | als Verbindungsoffizier entsenden | 연락장교로 파견하다 |
 | 9 | die Zugangsberechtigung einschränken | 출입 권한을 제한하다 |
-| 10 | auf Zugriffslogs achten | 접근 로그를 살피다 |
+| 10 | die Zugriffslogs sortieren | 접근 로그를 정리하다 |
 | 11 | ein Disziplinarverfahren | 징계 절차 |
-| 12 | auf einen anderen Namen umschreiben | 다른 이름으로 변경 등록하다 |
+| 12 | auf eine Firma umschreiben | 다른 명의로 변경 등록하다 |
 | 13 | die Buchungshistorie einsehen | 예약 이력을 열람하다 |
 | 14 | Schweigen ist die größere Last | 침묵이 더 큰 짐이다 |
 

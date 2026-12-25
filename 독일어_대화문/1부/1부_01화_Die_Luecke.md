@@ -780,7 +780,7 @@
 > 실례합니다, 달걀은 어디 있어요?
 
 **HANNA:** Ich suche schon eine Weile, aber hier ist nur Joghurt und Quark.
-> 한참 찾는데 여기는 요거트와 퀴르크밖에 없네요.
+> 한참 찾는데 여기는 요거트와 쿼크밖에 없네요.
 
 **KASSIERER:** Die finden Sie hinten neben dem Brot, links an der Wand.
 > 뒤쪽 빵 옆, 왼쪽 벽에 있어요.

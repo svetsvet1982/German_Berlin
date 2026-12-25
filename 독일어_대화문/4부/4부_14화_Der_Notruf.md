@@ -12,7 +12,7 @@
 - **HANNA** — Hanna Becker, BND 요원. 감정을 접고 면담을 설계한다.
 - **KONRAD** — Konrad Weiß, BND 분석부장. 따뜻한 멘토, 한나의 상관.
 - **YUSUF** — Yusuf Demir, 데이터·사이버 분석가. 농담이 많고 커피값 내기를 즐긴다.
-- **TESSMER** — Wolfgang Tessmer, 알테 카메라덴 간부, 전 슈타지 장교, 70대. 냉소적이고 거리를 둔다.
+- **TESSMER** — Wolfgang Tessmer, 카메라덴 간부, 전 슈타지 장교, 70대. 냉소적이고 거리를 둔다.
 - **RENATE** — Renate Becker, 한나의 어머니. 퇴직 교사, 판코브 거주.
 - **PIETSCH** — 정원 단지 클럽하우스 카페 운영자.
 
@@ -34,7 +34,7 @@
 > 볼프강 테스머요. 저하고만 이야기하겠대요.
 
 **KONRAD:** Tessmer? Doch nicht der Mann aus der Akte der Alten Kameraden?
-> 테스머? 설마 알테 카메라덴 기록에 나오는 그 사람?
+> 테스머? 설마 카메라덴 기록에 나오는 그 사람?
 
 **HANNA:** Genau. Er schwieg jahrzehntelang.
 > 맞아요. 수십 년을 침묵했죠.
@@ -384,7 +384,7 @@
 > 한 문장으로 시작하겠습니다. 기억해 두세요.
 
 **TESSMER:** Die Kordon nimmt unsere Papiere, und wir verbrauchen ihr Geld.
-> 코르도네는 우리 서류를 가져가고, 우리는 그들의 돈을 씁니다.
+> 코르돈는 우리 서류를 가져가고, 우리는 그들의 돈을 씁니다.
 
 **TESSMER:** So geht das schon seit dreißig Jahren. Niemand fragt, wer am Ende wen bezahlt.
 > 30년째 그렇습니다. 결국 누가 누구에게 지불하는지는 아무도 묻지 않죠.
@@ -432,7 +432,7 @@
 > 경비 회사를 세우려는 옛 슈타지 장교에게는 고객과 허가가 필요하니까요.
 
 **HANNA:** Das heißt, die Kordon kennt Ihre Vergangenheit, und Sie kennen ihre.
-> 그 말은 코르도네가 당신의 과거를 알고, 당신도 그들의 과거를 안다는 뜻이군요.
+> 그 말은 코르돈가 당신의 과거를 알고, 당신도 그들의 과거를 안다는 뜻이군요.
 
 **TESSMER:** So ist es eben. Jeder hat vom anderen etwas in der Schublade.
 > 그렇습니다. 서로 상대의 것을 서랍에 하나씩 갖고 있죠.
@@ -533,7 +533,7 @@
 > 알아 두겠습니다. 지금은 더 파고들고 싶지 않아요.
 
 **HANNA:** Was Sie über Kordon und Kameraden sagten, ist wichtiger als meine persönliche Frage.
-> 코르도네와 카메라덴에 관한 말씀이 제 개인적인 질문보다 더 중요하니까요.
+> 코르돈와 카메라덴에 관한 말씀이 제 개인적인 질문보다 더 중요하니까요.
 
 **TESSMER:** Eine kluge Entscheidung, auch wenn sie wehtut. Sie haben sich im Griff.
 > 현명한 결정입니다, 아프더라도요. 자제력이 있으시군요.
@@ -542,10 +542,10 @@
 > 그럼 간단히 정리해 보겠습니다.
 
 **HANNA:** Die Kordon kauft Ihre Akten und schützt Ihre Firma.
-> 코르도네는 당신들 기록을 사고 당신 회사를 보호합니다.
+> 코르돈는 당신들 기록을 사고 당신 회사를 보호합니다.
 
 **HANNA:** Die Kameraden kennen die Struktur der Kordon und besitzen eine Versicherung.
-> 카메라덴은 코르도네의 구조를 알고 보험을 갖고 있고요.
+> 카메라덴은 코르돈의 구조를 알고 보험을 갖고 있고요.
 
 **TESSMER:** Richtig. Die Versicherung wird nur gezogen, wenn man einen von uns zum Alleinschuldigen macht.
 > 맞습니다. 누군가 우리 중 하나를 유일한 책임자로 몰 때만 보험을 꺼냅니다.
@@ -598,7 +598,7 @@
 > 보험? 무슨 뜻이야?
 
 **HANNA:** Einen Ordner, der belegt, wer bei Kordon und AK was bestellt hat.
-> 코르도네와 AK에서 누가 뭘 주문했는지 증명하는 서류철이요.
+> 코르돈와 AK에서 누가 뭘 주문했는지 증명하는 서류철이요.
 
 **HANNA:** Jeder hat etwas in der Schublade: gegenseitige Geiselhaft.
 > 서로 서랍에 하나씩 쥐고 있대요, 상호 인질 관계라고요.

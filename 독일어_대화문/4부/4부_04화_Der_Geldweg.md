@@ -442,7 +442,7 @@
 > 그 계좌를 알려 준 출처는 철저히 보호하고 있어. 그 사람은 제보가 너한테 갈 줄 몰라.
 
 **HANNA:** Dann schreibe ich in meinen Vermerk nur, dass die Verknüpfung aus eurer Auswertung stammt. Du klingst, als wolltest du auf etwas hinaus. Raus damit, Paul.
-> 그럼 내 메모엔 연결 고리가 너희 분석에서 나왔다고만 적을게. 뭔가 말하려는 투인데. 말해 봐, 파울.
+> 그럼 내 메모엔 연결 고리가 너희 분석에서 나왔다고만 적을게. 뭔가 말하려는 투인데. 말해 봐, 폴.
 
 **PAUL:** Ich möchte eigentlich keinen Wettlauf. Bei Seidel haben wir gesehen, was passiert, wenn keiner mit dem anderen redet.
 > 경쟁은 원치 않아. 자이델 때 서로 말 안 하면 어떻게 되는지 우리 둘 다 봤잖아.
@@ -531,7 +531,7 @@
 > 거기 헌법 적대적 목표가 의심되니까.
 
 **HANNA:** Verstanden. Dann sollten Paul und ich sauber getrennt arbeiten: Er liefert für den Verein, wir fürs Ausland. Sonst greift ein Verteidiger die Verzahnung an.
-> 알겠어. 그럼 파울과 나는 증거 쪽을 깔끔하게 분리해서 일해야겠네. 파울은 협회, 우리는 해외. 안 그러면 변호인이 그 얽힘을 공격할 거야.
+> 알겠어. 그럼 폴과 나는 증거 쪽을 깔끔하게 분리해서 일해야겠네. 폴은 협회, 우리는 해외. 안 그러면 변호인이 그 얽힘을 공격할 거야.
 
 **JUDITH:** Ja, das ist die richtige Überlegung. Dokumentiere bitte, wer wann welche Information bekommen hat.
 > 맞는 생각이야. 누가 언제 어떤 정보를 받았는지 기록해 줘.
@@ -756,7 +756,7 @@
 > 진짜? 동전까지 챙겼네.
 
 **HANNA:** Klar. Und Paul steht jetzt auch auf deiner Liste.
-> 당연하지. 이제 파울도 네 명단에 올라가 있어.
+> 당연하지. 이제 폴도 네 명단에 올라가 있어.
 
 **YUSUF:** Das ist ja ein diplomatischer Durchbruch.
 > 그거 외교적 돌파구네.

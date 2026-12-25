@@ -133,7 +133,7 @@
 | im Protokoll festhalten | 조서에 기록하다 | 14 |
 | sich im Schaufenster spiegeln | 쇼윈도에 비치다 | 5 |
 | in die Aufzeichnung einwilligen | 녹음에 동의하다 | 15 |
-| in einer Gefahr schweben | 위험에 처하다 | 9 |
+| in Gefahr schweben | 위험에 처하다 | 9 |
 | in umgekehrter Reihenfolge erzählen | 거꾸로 순서로 이야기하다 | 8 |
 | ein Indiz stützen | 정황 증거를 뒷받침하다 | 14 |
 | eine Information belastbar machen | 정보를 입증 가능하게 하다 | 12 |
@@ -158,7 +158,7 @@
 | die Kaltmiete / die Nebenkosten | 기본 임대료 / 관리비 | 4 |
 | die Kaution hinterlegen | 보증금을 예치하다 | 4 |
 | eine Kehrtwende machen | 방향을 반대로 틀다 | 5 |
-| Kommen Sie gut nach Hause. | 집까지 잘 가세요. | 13 |
+| Kommen Sie gut nach Hause. | 집까지 조심히 가세요. | 13 |
 | ein Konfigurationsprofil | 구성 프로파일 | 10 |
 | konkurrierende Hypothesen prüfen | 경쟁 가설을 검증하다 | 14 |
 | kontrollierte Weitergabe | 통제된 정보 공개 | 9 |

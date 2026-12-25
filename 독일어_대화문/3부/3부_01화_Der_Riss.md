@@ -5,7 +5,7 @@
 - 난이도: B1–B2 (일상 A2–B1 30% / 업무 B1–B2 50% / 전문 B2–C1 20%)
 - 첩보 기술: 보안 신원 재검증 면담 (Sicherheitsüberprüfung)
 - 일상 대화 장면: Szene 5 (판코브 빵집에서 어머니 Renate와 아침 빵 주문, 주말 약속 잡기)
-- 이전 화 요약: — (3부 첫 화. 2부 끝에서 수사팀 7명 중 1명, 포렌식 회계사 Sven Albrecht가 코르도네 연락책으로 드러나 수요일에 체포되어 팀을 떠났고, 팀은 흔들리고 있다.)
+- 이전 화 요약: — (3부 첫 화. 2부 끝에서 수사팀 7명 중 1명, 포렌식 회계사 Sven Albrecht가 코르돈 연락책으로 드러나 수요일에 체포되어 팀을 떠났고, 팀은 흔들리고 있다.)
 - 다음 화 후크: 열람 기록의 수신 도메인이 슈베린의 «Stiftung Klimaschutz Nord» 소유로 밝혀진다.
 
 ## 등장인물
@@ -79,7 +79,7 @@
 > 공정하게 들리네요. 그리고 누가 누구에게 묻죠? 유머 있는 사람이 걸리면 좋겠는데요.
 
 **KONRAD:** Es gilt das Vier-Augen-Prinzip. Und niemand befragt jemanden, mit dem er eng befreundet ist. Das schützt euch genauso wie das Verfahren.
-> 4인 원칙이 적용돼. 그리고 사적으로 가까운 사람을 면담하는 일은 없어. 그건 절차뿐 아니라 너희 자신도 보호해 줘.
+> 이중 확인 원칙이 적용돼. 그리고 사적으로 가까운 사람을 면담하는 일은 없어. 그건 절차뿐 아니라 너희 자신도 보호해 줘.
 
 **YUSUF:** Schade, ich hätte Hanna genommen.
 > 아쉽네, 한나가 딱이었는데.
@@ -298,7 +298,7 @@
 > 데미르 씨, 오늘 지난번 신원 검증의 진술을 갱신합니다.
 
 **KONRAD:** Frau Becker ist als zweite Person dabei, so verlangt es das Vier-Augen-Prinzip. Sie führt das Protokoll.
-> 4인 원칙에 따라 베커 씨가 두 번째 인원으로 참석해 조서를 작성합니다.
+> 이중 확인 원칙에 따라 베커 씨가 두 번째 인원으로 참석해 조서를 작성합니다.
 
 **YUSUF:** Verstanden, Herr Weiß. Vorweg: Ich bin ein offenes Buch. Es hat sehr viele Seiten, aber alle sind lesbar.
 > 알겠습니다, 바이스 부장님. 먼저 말씀드리면 저는 펼쳐진 책입니다. 페이지가 아주 많지만 전부 읽을 수 있어요.
@@ -485,10 +485,10 @@
 **HANNA:** Abgemacht, Mama. Dann bis Sonntag um vier. Leg die Gasrechnung schon mal bereit.
 > 좋아, 엄마. 그럼 일요일 네 시에 봐. 가스 청구서 미리 챙겨 놔 줘.
 
-## Szene 6 — Büro in Berlin-Mitte · 월요일 아침, 파울과의 전화
+## Szene 6 — Büro in Berlin-Mitte · 월요일 아침, 폴과의 전화
 
 **HANNA:** Paul, guten Morgen. Konrad möchte, dass du die Ergebnisse gegenliest, aus Sicht des Verfassungsschutzes. Hast du schon Zeit gehabt?
-> 파울, 좋은 아침이야. 콘라트가 헌법보호청 관점에서 검증 결과를 교차 검토해 주기를 원해. 벌써 시간이 있었어?
+> 폴, 좋은 아침이야. 콘라트가 헌법보호청 관점에서 검증 결과를 교차 검토해 주기를 원해. 벌써 시간이 있었어?
 
 **PAUL:** Guten Morgen, Hanna. Ich habe die Protokolle gestern Abend durchgesehen. Bei den Personen hakt eigentlich nichts. Aber bei den Systemen.
 > 좋은 아침, 한나. 어제 저녁에 조서를 훑어봤어. 사람들 쪽엔 걸리는 게 없어. 하지만 시스템 쪽은 달라.
@@ -554,7 +554,7 @@
 > 그리고 한나, 로그를 직접 건드리지 말아 달라고 해도 개인적인 뜻은 아니야.
 
 **HANNA:** Das weiß ich doch, Paul.
-> 그건 나도 알아, 파울.
+> 그건 나도 알아, 폴.
 
 **PAUL:** Das Verfahren schreibt es vor. Es geht um die Beweiskette.
 > 절차가 그렇게 정하고 있어. 증거 연속성 때문이야.
@@ -566,7 +566,7 @@
 > 별일 없다면 늦어도 모레. 우리 기술자들이 외부 원격 접속 흔적을 찾으면 계속 알려 줄게.
 
 **HANNA:** Danke, Paul. Das hilft mir sehr.
-> 고마워, 파울. 큰 도움이 돼.
+> 고마워, 폴. 큰 도움이 돼.
 
 **PAUL:** Na klar, gern geschehen.
 > 그럼, 천만에.
@@ -577,7 +577,7 @@
 ## Szene 7 — Analyseraum · 분석실, 같은 날 오전
 
 **YUSUF:** So, ich habe Pauls Rohdaten bekommen. Dazu habe ich ein kleines Skript geschrieben, das die Zugriffe nach Zeit sortiert. Es heißt übrigens Sherlock.
-> 자, 파울한테 원본 데이터 받았어. 접근 기록을 시간순으로 정렬하는 작은 스크립트도 썼어. 이름은 셜록이야.
+> 자, 폴한테 원본 데이터 받았어. 접근 기록을 시간순으로 정렬하는 작은 스크립트도 썼어. 이름은 셜록이야.
 
 **HANNA:** Natürlich heißt es Sherlock. Zeig mir bitte erst mal die Übersicht.
 > 당연히 셜록이겠지. 먼저 개요부터 보여 줘.
@@ -711,7 +711,7 @@
 > 당신을 믿어요, 콘라트. 아니면 여기 앉아 있지 않겠죠. 그래도 모든 걸 두 번 확인할 거예요. 그걸 당신에 대한 불신으로 받아들이지 말아 주세요.
 
 **KONRAD:** Genau die richtige Haltung. Ich halte Paul auf dem Laufenden, und du hältst mich auf dem Laufenden. Wenn etwas auffällt, ruf mich an, auch nachts.
-> 바로 그게 옳은 태도야. 나는 파울에게 계속 알려 주고, 너는 나에게 알려 줘. 뭔가 수상하면 밤이라도 전화해.
+> 바로 그게 옳은 태도야. 나는 폴에게 계속 알려 주고, 너는 나에게 알려 줘. 뭔가 수상하면 밤이라도 전화해.
 
 **HANNA:** Mache ich. Eine Frage noch: Müssen wir die Unterlagen offiziell als Verschlusssache einstufen? Sonst hat Judith später Probleme mit der Beweiskette.
 > 그럴게요. 질문 하나 더요. 문서를 공식적으로 비밀 문서로 분류해야 할까요? 안 그러면 유디트가 나중에 증거 연속성에 문제를 겪을 거예요.
@@ -808,9 +808,9 @@
 4. Das sagst du doch leicht.
    > 말은 쉽죠.
 5. Es gilt das Vier-Augen-Prinzip.
-   > 4인 원칙이 적용돼.
+   > 이중 확인 원칙이 적용돼.
 6. Das weiß ich doch, Paul.
-   > 그건 나도 알아, 파울.
+   > 그건 나도 알아, 폴.
 7. Zahlen Sie bar oder mit Karte?
    > 현금이세요, 카드세요?
 8. Gibst du mir fünf Minuten?

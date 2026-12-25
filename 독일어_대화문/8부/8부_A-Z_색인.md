@@ -1,6 +1,6 @@
 # 8부 A–Z 색인 (Schlüsselausdrücke)
 
-총 213개 표현 · 알파벳순
+총 214개 표현 · 알파벳순
 
 
 ## A
@@ -10,7 +10,6 @@
 | Akteneinsicht beantragen | 기록 열람을 신청하다 | 10 |
 | als Privatperson kommen | 개인 자격으로 오다 | 1 |
 | als Verdächtige vorgeladen werden | 피의자로 소환되다 | 9 |
-| an einem Kontrollpunkt stehen bleiben | 확인 지점에서 멈춰 서다 | 3 |
 | die Anbietungspflicht | (기록보관소에의) 제출·제공 의무 | 15 |
 | die Anfrage abweisen | 문의를 거절하다 | 6 |
 | Angaben zur Person machen | 인적 사항을 진술하다 | 10 |
@@ -50,15 +49,15 @@
 |---|---|---|
 | dem Dienstgeheimnis unterliegen | 직무상 비밀에 해당하다 | 12 |
 | dem Haftrichter vorgeführt werden | 영장 판사 앞에 인치되다 | 10 |
+| den Auszug fotografieren | 등본을 사진으로 찍다 | 7 |
 | den Beweiswert mindern | 증명력을 떨어뜨리다 | 4 |
 | den Eintrag sichern | 게시물을 보존하다 | 7 |
-| den Fahrschein entwerten | 승차권을 개찰하다 | 3 |
 | den Haftbefehl aufheben | 구속영장을 취소하다 | 13 |
 | den Hashwert vergleichen | 해시 값을 비교하다 | 8 |
 | den Namen laut vorlesen | 이름을 소리 내어 읽다 | 7 |
 | den Platz tauschen | 자리를 바꾸다 | 4 |
 | den Raum reservieren | 방을 예약하다 | 14 |
-| den Schlüssel übergeben | 열쇠를 넘기다 | 7 |
+| den Schlüssel abholen | 열쇠를 받으러 가다 | 7 |
 | den Schreibblocker verwenden | 쓰기 방지 장치를 사용하다 | 8 |
 | den Termin annehmen | 약속을 받아들이다 | 2 |
 | den Termin verschieben | 예약을 미루다 | 6 |
@@ -67,16 +66,15 @@
 | ein Digitalisat ohne Herkunftsnachweis | 출처 증명이 없는 디지털 사본 | 4 |
 | ein Dossier veröffentlichen | 신상 서류를 공개하다 | 7 |
 | das Du anbieten | 말을 놓자고 제안하다 | 15 |
+| eine Durchsuchung erfolgt | 수색이 이루어지다 | 11 |
 
 ## E
 
 | Deutsch | 한국어 | 화 |
 |---|---|---|
 | einen Antrag stellen | 신청서를 내다 | 1,7 |
-| einen Auszug aus dem Grundbuch anfordern | 등기부 등본을 요청하다 | 7 |
 | einen Beschluss aushändigen | 결정문을 교부하다 | 11 |
 | einen besseren Preis machen | 더 좋은 가격을 제시하다 | 5 |
-| einen Haftbefehl erlassen | 체포영장을 발부하다 | 10 |
 | einen Herausgabeantrag stellen | 인도 신청을 하다 | 8 |
 | einen sauberen Bruch machen | 깔끔하게 따돌리다(경로를 끊다) | 3 |
 | einen Termin bei jemandem haben | ~와 약속이 있다 | 1 |
@@ -126,7 +124,9 @@
 
 | Deutsch | 한국어 | 화 |
 |---|---|---|
-| eine Hausdurchsuchung durchführen | 가택 수색을 실시하다 | 11 |
+| Ein Haftbefehl liegt vor | 체포영장이 나와 있다 | 10 |
+| das Handelsregister offen haben | 상업등기부를 열어 두다(조회하다) | 5 |
+| ein harmloser Grund zum Stehenbleiben | 멈춰 서도 이상하지 않을 이유 | 3 |
 | holzhaltiges Papier | 목재 성분이 든 종이 | 1 |
 
 ## I
@@ -135,7 +135,6 @@
 |---|---|---|
 | im Auftrag handeln | 위임을 받아 행동하다 | 11 |
 | im Benutzerbuch vermerkt werden | 이용자 장부에 기록되다 | 1 |
-| im Handelsregister eingetragen sein | 상업등기부에 등재되어 있다 | 5 |
 | im internen Format | 내부 형식으로 | 7 |
 | im Preis inbegriffen sein | 가격에 포함되어 있다 | 2 |
 | im Verzug sein | 지연되고 있다 | 6 |
@@ -180,6 +179,7 @@
 | die Leihfrist verlängern | 대출 기간을 연장하다 | 14 |
 | das Leihjournal | 대출 장부 | 2 |
 | das Leseregister einsehen | 열람 대장을 열람하다 | 5 |
+| eine Liste gegenzeichnen | 목록에 연서하다 | 10 |
 | der Löschlauf | 삭제 일괄 작업 | 13 |
 | eine Lücke eingrenzen | 공백의 범위를 좁히다 | 13 |
 | die Lücke im Bestand | 소장분의 공백 | 5 |
@@ -221,7 +221,7 @@
 | passend zahlen | 잔돈 없이 딱 맞게 내다 | 5 |
 | per Dauerauftrag überweisen | 정기이체로 송금하다 | 7 |
 | ein Prepaid-Gerät benutzen | 선불 기기를 사용하다 | 12 |
-| ein Protokoll gegenzeichnen | 조서에 서명하여 확인하다 | 10,14,15 |
+| ein Protokoll gegenzeichnen | 기록에 연서하다 | 14,15 |
 | die Provenienzkette | 출처 사슬(소장 이력의 연속성) | 4 |
 | das Prüfprotokoll auslesen | 감사 로그를 읽어 내다 | 8 |
 | die Prüfsumme berechnen | 체크섬을 계산하다 | 8 |
@@ -258,6 +258,7 @@
 | die Signatur nennen | 분류번호를 말하다 | 5 |
 | eine Signatur verschlüsseln | 서명을 암호화하다 | 15 |
 | so viel Wahrheit wie möglich | 가능한 한 많은 진실 | 2 |
+| sofort entwerten | 바로 개찰하다 | 3 |
 | eine Spur zurückverfolgen | 흔적을 거슬러 추적하다 | 13 |
 | ein Stichwort vereinbaren | 암호 단어를 정하다 | 12 |
 
@@ -309,7 +310,7 @@
 
 | Deutsch | 한국어 | 화 |
 |---|---|---|
-| wahrscheinlich statt belegt | 입증이 아닌 유력 | 5 |
+| wahrscheinlich, noch nicht belegt | 유력하지만 아직 입증되지 않음 | 5 |
 | das Wasserzeichen | 워터마크 | 1 |
 | Wenn ich Sie richtig verstehe | 제가 제대로 이해했다면 | 6 |
 | der wirtschaftlich Berechtigte | 실질 소유자 | 7 |

@@ -239,7 +239,7 @@
 > 열쇠는 금전함에 있잖아. 금전함은 누가 열 수 있지?
 
 **YUSUF:** Laut der Liste, die Paul mir geschickt hat, gibt es drei Schlüssel.
-> 파울이 보내 준 목록에 따르면 열쇠는 세 개야.
+> 폴이 보내 준 목록에 따르면 열쇠는 세 개야.
 
 **HANNA:** Und wer hat sie?
 > 누가 갖고 있어?
@@ -314,7 +314,7 @@
 > 금전함 열쇠는 누가 가지고 있지?
 
 **HANNA:** Sven als Kassenführer, Lotte als Vertretung, ich selbst im Safe. Ich habe Pauls Liste geprüft, sie ist vollständig.
-> 정산 담당 스벤, 대리로 로테, 저는 금고에 있어요. 파울의 목록을 확인했는데 빠짐없이 맞습니다.
+> 정산 담당 스벤, 대리로 로테, 저는 금고에 있어요. 폴의 목록을 확인했는데 빠짐없이 맞습니다.
 
 **KONRAD:** Zwei Namen also. Einer mit einem Titel, den man schlecht verdächtigt, einer mit einem Rechenschieber im Kopf.
 > 그럼 이름이 둘이로군. 하나는 의심하기 어려운 직함, 하나는 머릿속에 계산자를 가진 사람.
@@ -431,16 +431,16 @@
 > 알브레히트 씨, 오늘은 그만하면 됩니다. 서로 간에 진술하지 말아 주시길 부탁합니다.
 
 **HANNA:** Was brauchst du von uns, Paul?
-> 우리에게 뭐가 필요해, 파울?
+> 우리에게 뭐가 필요해, 폴?
 
 **PAUL:** Jeder gibt bis morgen eine schriftliche Erklärung zu seinen Schlüsseln ab. Frau Maier und ich nehmen sie entgegen.
-> 모두 내일까지 열쇠에 관한 서면 진술을 제출해 주세요. 마이어 검사님과 제가 받겠습니다.
+> 모두 내일까지 열쇠에 관한 서면 진술을 제출해 주세요. 마이어 씨과 제가 받겠습니다.
 
 **EFRAIM:** Eine schriftliche Erklärung ist ein würdiges Verfahren. In meiner Jugend hat man Menschen für weniger auf einen Hof gestellt.
 > 서면 진술은 품위 있는 절차입니다. 제 젊은 시절에는 그보다 못한 일로 사람들을 마당에 세웠죠.
 
 **HANNA:** Danke, Efraim. Die Erklärungen müssen bis morgen Mittag bei Paul und Judith liegen.
-> 고마워요, 에프라임. 진술서는 내일 정오까지 파울과 유디트에게 제출돼야 해요.
+> 고마워요, 에프라임. 진술서는 내일 정오까지 폴과 유디트에게 제출돼야 해요.
 
 **EFRAIM:** Darf ich fragen, was die Maschine eigentlich gehört hat? Ich spreche abends manchmal laut mit mir selbst.
 > 그 기계가 정확히 무엇을 들었는지 물어도 될까요? 저는 저녁에 혼잣말을 크게 하는 버릇이 있거든요.

@@ -719,7 +719,7 @@
 > 스파이 영화를 너무 많이 본 것 같지만 정당해.
 
 **HANNA:** Ich spreche morgen früh mit Konrad, Paul und Judith. Ohne ihre Zustimmung gibt es keine Maßnahme.
-> 내일 아침 콘라트, 파울, 유디트와 이야기할 거야. 그들의 동의 없이는 어떤 조치도 없어.
+> 내일 아침 콘라트, 폴, 유디트와 이야기할 거야. 그들의 동의 없이는 어떤 조치도 없어.
 
 **HANNA:** Bis dahin bleibt alles unter uns.
 > 그때까지는 우리끼리만 알아.

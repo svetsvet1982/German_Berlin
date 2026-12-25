@@ -62,7 +62,7 @@
 **HANNA:** Dabei entscheidet das jemand mit einem Zeitplan und einem Zweck.
 > 실은 시간표와 목적을 가진 누군가가 정하는 건데요.
 
-**VOGT:** Heute Frühschicht, morgen auch, also.
+**VOGT:** Heute Frühschicht, morgen auch.
 > 오늘도 내일도 이른 근무입니다.
 
 **HANNA:** Frühschicht heißt: Ihr Tag beginnt mit Tageslicht. Ist es draußen wenigstens hell?
@@ -94,7 +94,7 @@
 **HANNA:** Welcher Wochentag ist heute eigentlich? Ich verpasse bestimmt ein paar Termine.
 > 오늘이 무슨 요일이죠? 약속 몇 개를 놓치고 있을 것 같아서요.
 
-**SANDMANN:** Das tut mir leid, aber das sage ich nicht, ja.
+**SANDMANN:** Das tut mir leid, aber das sage ich nicht.
 > 유감이지만 말씀드리지 않습니다.
 
 **SANDMANN:** Wichtig ist, dass wir heute etwas weiterkommen. Wir haben schon viel Zeit miteinander verbracht.
@@ -154,10 +154,10 @@
 **SANDMANN:** Ich merke mir eben, was nützlich ist. Lassen wir das.
 > 쓸모 있는 건 기억하죠. 그만하죠.
 
-**HANNA:** Das haben Sie ja erreicht, wenn auch anders als geplant.
-> 그건 달성하셨네요, 계획과는 다르게요.
+**HANNA:** Gern. Mir reicht es schon.
+> 좋아요. 저는 이걸로 충분해요.
 
-**HANNA:** Ich habe eine Unstimmigkeit notiert, ja.
+**HANNA:** Ich habe eine Unstimmigkeit notiert.
 > 맞지 않는 점 하나를 기록해 뒀어요.
 
 **SANDMANN:** Notiert? Worauf denn? Kein Papier.
@@ -500,10 +500,10 @@
 **HANNA:** Man wird auch dort ausgebildet: in Geduld.
 > 거기서도 교육받아요. 인내심이요.
 
-**SANDMANN:** Geduld ist wirklich eine seltene Tugend, ja.
+**SANDMANN:** Geduld ist wirklich eine seltene Tugend.
 > 인내는 정말 드문 미덕이죠.
 
-**HANNA:** Dann gehöre ich eben zu den Ausnahmen, klar.
+**HANNA:** Dann gehöre ich eben zu den Ausnahmen.
 > 그럼 저는 예외인가 보죠.
 
 **SANDMANN:** Dann erprobe ich Ihre Geduld. Heute stelle ich keine einzige Frage mehr.
@@ -547,7 +547,7 @@
 **HANNA:** Streichen Sie es bitte, falls notiert.
 > 적으셨다면 지워 주세요.
 
-**SANDMANN:** Das werde ich ganz sicher nicht tun, nein.
+**SANDMANN:** Das werde ich ganz sicher nicht tun.
 > 절대 지우지 않겠습니다.
 
 **SANDMANN:** Ein Wort, das jemand im Halbschlaf sagt, ist oft das wahrste.
@@ -603,8 +603,8 @@
 **HANNA:** Heute Morgen sagten Sie, meine Mutter habe gestern mit Ihnen gesprochen.
 > 오늘 아침엔 어머니가 어제 당신과 이야기했다고 하셨죠.
 
-**SANDMANN:** Gestern, vorgestern, also, die Tage verschwimmen.
-> 어제, 그저께, 뭐, 날들이 뒤섞이죠.
+**SANDMANN:** Gestern, vorgestern, die Tage verschwimmen.
+> 어제, 그저께, 날들이 뒤섞이죠.
 
 **SANDMANN:** Entscheidend ist, dass sie gesprochen hat.
 > 중요한 건 말씀하셨다는 겁니다.
@@ -612,8 +612,8 @@
 **HANNA:** Bei Ihnen verschwimmen sie, nicht bei mir.
 > 뒤섞이는 건 당신이지 제가 아니에요.
 
-**HANNA:** Am ersten Tag war es Montag, später gestern. Beides passt nicht zu meinem Flug.
-> 첫날엔 월요일, 나중엔 어제라고 하셨죠. 둘 다 제 비행과 안 맞아요.
+**HANNA:** Erst war es Montag, dann gestern. Beides passt nicht zu meinem Flug.
+> 처음엔 월요일, 그다음엔 어제라고 하셨죠. 둘 다 제 비행과 안 맞아요.
 
 **SANDMANN:** Sie führen Buch über meine Äußerungen.
 > 제 발언을 장부처럼 기록하시는군요.
@@ -630,11 +630,11 @@
 **HANNA:** Kein Buch, ich erinnere mich eben.
 > 장부가 아니라 그냥 기억하는 거예요.
 
-**HANNA:** Hätte meine Mutter wirklich gesprochen, hätte sie ihr Geburtsdatum nicht genannt.
-> 어머니가 정말 말했다면 생년월일은 말하지 않았을 거예요.
+**HANNA:** Hätte meine Mutter wirklich gesprochen, hätten Sie mir mehr genannt als einen falschen Wochentag.
+> 어머니가 정말 말했다면 틀린 요일 말고 더 많이 대셨겠죠.
 
-**SANDMANN:** Das habe ich nicht behauptet.
-> 그렇게 주장한 적 없습니다.
+**SANDMANN:** Von «alles» war nie die Rede.
+> '전부'라고 한 적은 없습니다.
 
 **HANNA:** Dann hat auch das keinen Bestand. Belegen können Sie es nicht.
 > 그럼 그것도 효력이 없네요. 입증하실 수 없으니까요.
@@ -668,8 +668,8 @@
 **HANNA:** Na, das freut mich. Hat sich Ihr Auftraggeber bedankt?
 > 그거 기쁘네요. 의뢰인이 감사 인사는 했나요?
 
-**SANDMANN:** Keineswegs wertlos. Ich muss etwas sagen.
-> 전혀 아닙니다. 한 가지 말씀드리죠.
+**SANDMANN:** Das Wort war keineswegs wertlos.
+> 그 단어는 전혀 무가치하지 않았습니다.
 
 **SANDMANN:** Hören Sie bitte ganz in Ruhe zu. Es betrifft die Menschen, denen Sie am meisten vertrauen.
 > 아주 차분히 들어 주세요. 당신이 가장 신뢰하는 사람들에 관한 겁니다.
@@ -677,7 +677,7 @@
 **HANNA:** Ich vertraue Verfahren und Akten.
 > 저는 절차와 기록을 신뢰합니다.
 
-**SANDMANN:** Klug, aber sie nützt Ihnen nichts.
+**SANDMANN:** Klug, aber die nützen Ihnen nichts.
 > 현명하지만 도움은 안 됩니다.
 
 **SANDMANN:** Ihr Vorgesetzter hat uns längst mitgeteilt, dass Sie nach Wien kommen. Sehr gewissenhaft.

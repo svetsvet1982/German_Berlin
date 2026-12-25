@@ -17,7 +17,7 @@
 - **EMPFANG** — 병원 접수 직원.
 - **DR MAYR** — 병원 담당 의사.
 - **VERKÄUFER** — 병원 매점 직원.
-- **JUDITH** — 연방검찰/법무부 법률가 Judith Maier. 한나와 Sie.
+- **JUDITH** — 연방검찰/법무부 법률가 유디트 마이어(Judith Maier). 한나와 Sie.
 - **KONRAD** — BND 분석부장. 한나와 du.
 
 ## Szene 1 — BND, Büro von Yusuf · 베를린, 이른 저녁
@@ -55,8 +55,8 @@
 **YUSUF:** Nennt sie den Namen unseres geschlossenen Standorts im Präsens, heißt das: Ich bin in Gefahr und kann es nicht offen sagen.
 > 닫힌 거점의 이름을 현재형으로 쓰면 위험하다는 뜻이에요. 드러내 놓고 말할 수 없다는 뜻이기도 하고요.
 
-**PAUL:** Ach so. Und die Uhrzeit?
-> 아, 그렇군요. 시간은요?
+**PAUL:** Verstehe. Und die Uhrzeit?
+> 알겠어요. 시간은요?
 
 **YUSUF:** Die Zeitangabe ist die Frist: Bis zwanzig Uhr muss eine zweite Nachricht kommen, sonst schweigt sie nicht freiwillig.
 > 시간은 기한이에요. 여덟 시까지 두 번째 연락이 와야 하고, 아니면 자발적으로 침묵하는 게 아니에요.
@@ -64,8 +64,8 @@
 **PAUL:** Und wenn nicht?
 > 안 오면요?
 
-**YUSUF:** Genau. Das war vor drei Tagen.
-> 맞아요. 사흘 전 일이에요.
+**YUSUF:** Sie ist nie gekommen. Das war vor drei Tagen.
+> 오지 않았어요. 사흘 전 일이에요.
 
 **PAUL:** Drei Tage! Warum haben Sie nicht gleich Alarm geschlagen?
 > 사흘이라니! 왜 바로 경보를 올리지 않으셨습니까?
@@ -162,8 +162,8 @@
 **PAUL:** Nein, ich komme nur als Beobachter, ohne Waffe und ohne Befugnisse.
 > 아니요, 관찰자로만 가며 총기도 권한도 없습니다.
 
-**HOFER:** Gut. Und noch etwas: Sagen Sie Ihrem Kollegen in Berlin, sein Anruf hat sie gerettet.
-> 알겠습니다. 그리고 하나 더, 베를린 동료분께 그분의 전화가 그 여성을 구했다고 전해 주세요.
+**HOFER:** Gut. Und noch etwas: Sagen Sie Ihrem Kollegen in Berlin, sein gutes Gehör hat sie gerettet.
+> 알겠습니다. 그리고 하나 더, 베를린 동료분께 그분의 밝은 귀가 그 여성을 구했다고 전해 주세요.
 
 ## Szene 3 — Die Tür · Wien-Liesing, in der Nacht
 
@@ -185,11 +185,11 @@
 **VOGT:** Er, Herr Sandmann. Ich habe mir gleich gedacht, dass das schiefgehen könnte.
 > 그분, Sandmann 씨요. 잘못될 수 있다고 바로 생각했습니다.
 
-**HANNA:** Guten Abend, Herr Vogt. War das also Ihre Schichtpause von vorhin? Danke für die Tür.
-> 안녕하세요, Vogt 씨. 그럼 아까 말씀하신 교대 휴식이 바로 이때였나요? 문 열어 주셔서 고맙습니다.
+**HANNA:** Guten Abend, Herr Vogt. Danke für die Tür.
+> 안녕하세요, Vogt 씨. 문 열어 주셔서 고맙습니다.
 
-**VOGT:** Ich habe Sie gestern gefragt, ob Sie etwas brauchen. Sie wollten nur Zucker.
-> 어제 필요한 게 있냐고 물었더니 설탕만 달라고 하셨죠.
+**VOGT:** Sie haben gestern nur Zucker für den Tee verlangt.
+> 어제 달라고 하신 건 차에 넣을 설탕뿐이었죠.
 
 **VOGT:** Ich hatte halt Angst.
 > 겁이 났거든요.
@@ -296,7 +296,7 @@
 > 좋아요, 그래야 깨끗한 증거 사슬이 생기죠.
 
 **HANNA:** Beschriften Sie das Röhrchen bitte so, dass man weiß, wer es wann in der Hand hatte.
-> 누가 언제 시험관을 쥐었는지 알 수 있게 표시해 주세요.
+> 누가 언제 채혈관을 쥐었는지 알 수 있게 표시해 주세요.
 
 **DR MAYR:** Das machen wir ohnehin so. Arbeiten Sie zufällig im Gesundheitswesen?
 > 원래 그렇게 합니다. 혹시 의료 쪽에서 일하시나요?
@@ -345,8 +345,8 @@
 **YUSUF:** Das ist eins der wenigen Wörter, die ich in Wien gelernt habe, ohne dass jemand lacht.
 > 빈에서 아무도 웃지 않고 배운 몇 안 되는 단어 중 하나예요.
 
-**VERKÄUFER:** Das macht dann zehn Euro zehn insgesamt.
-> 합계 10.10유로입니다.
+**VERKÄUFER:** Das macht dann mit der Semmel zehn Euro zehn insgesamt.
+> 젬멜 포함 합계 10.10유로입니다.
 
 **VERKÄUFER:** Die Milch steht links neben der Kaffeemaschine. Bedienen Sie sich bitte selbst.
 > 우유는 커피 머신 왼쪽에 있어요. 직접 가져다 쓰세요.
@@ -405,7 +405,7 @@
 > 진술을 직접 조서에 기록하려고 베를린에서 일부러 왔어요.
 
 **HANNA:** Danke, Frau Maier. Ich habe versucht, alles in der richtigen Reihenfolge zu behalten.
-> 고맙습니다, Maier 씨. 모든 걸 올바른 순서로 기억하려 했어요.
+> 고맙습니다, 마이어 씨. 모든 걸 올바른 순서로 기억하려 했어요.
 
 **HANNA:** Ich fange also im Treppenhaus an.
 > 그럼 계단참에서 시작할게요.
@@ -509,7 +509,7 @@
 ## Szene 7 — Der Besuch am Krankenbett · Krankenzimmer, Abend
 
 **KONRAD:** Hanna, mein Mädchen, Gott sei Dank! Ich habe die erste Maschine genommen.
-> 한나, 우리 아가, 천만다행이다! 첫 비행기를 탔어.
+> 한나, 얘야, 천만다행이다! 첫 비행기를 탔어.
 
 **HANNA:** Du hättest nicht kommen müssen, Konrad. Ich bin ja nur zur Beobachtung hier. Aber ich bin froh, dass du da bist.
 > 오지 않아도 됐어요, Konrad. 관찰 때문에 있을 뿐이에요. 그래도 와 줘서 기뻐요.
@@ -524,13 +524,13 @@
 > 고마워요, 다정하네요. 며칠째 물과 홍차뿐이었는데 쇠 맛이 났어요.
 
 **KONRAD:** Ach, hätte ich nur früher gewusst, wo du bist! Die ganze Nacht habe ich mit Paul und Yusuf telefoniert.
-> 아, 네가 어디 있는지 더 일찍 알았더라면! 밤새 Paul, Yusuf와 통화했단다.
+> 아, 네가 어디 있는지 더 일찍 알았더라면! 밤새 폴, Yusuf와 통화했단다.
 
 **KONRAD:** Ich habe mir Vorwürfe gemacht, dass ich dich allein nach Wien habe fliegen lassen.
 > 너를 혼자 빈에 보낸 걸 자책했어.
 
 **HANNA:** Du hast mich doch nicht geschickt.
-> 당신이 보낸 게 아니잖아요.
+> Konrad가 보낸 게 아니잖아요.
 
 **HANNA:** Ich habe Sauer persönlich angeschrieben. Das war meine Entscheidung.
 > Sauer에게 직접 연락한 건 저였어요. 제 결정이었어요.
@@ -572,7 +572,7 @@
 > 네 안위가 내게 이렇게 중요하다는 걸 이제야 깨달았어.
 
 **HANNA:** Du warst ja immer da.
-> 당신은 늘 곁에 있었잖아요.
+> Konrad는 늘 곁에 있었잖아요.
 
 **HANNA:** Trotzdem frage ich mich, wer so viel über meinen Reiseplan wusste, dass er mich am Treppenabsatz abpassen konnte.
 > 그래도 누가 제 일정을 그렇게 잘 알아서 계단참에서 기다릴 수 있었는지 궁금해요.
@@ -584,7 +584,7 @@
 > 오늘은 차를 마시렴, 나는 간호사가 쫓아낼 때까지 있을게.
 
 **HANNA:** Dann bleib. Aber frag mich heute bitte nichts über die Aussage. Judith sagt, erst müssen die Protokolle gesichert sein.
-> 그럼 있어 주세요. 오늘은 진술에 대해 묻지 마세요. Judith가 먼저 조서를 확보해야 한다고 했어요.
+> 그럼 있어 주세요. 오늘은 진술에 대해 묻지 마세요. 유디트가 먼저 조서를 확보해야 한다고 했어요.
 
 **KONRAD:** Sie hat recht. Ich bin nur ein alter Mann, der sich Sorgen macht.
 > 그분이 옳다. 나는 걱정하는 늙은이일 뿐이야.
@@ -680,11 +680,11 @@
 **HANNA:** Na ja, das ist meine Art, ruhig zu bleiben.
 > 뭐, 그게 제가 평정을 지키는 방식이에요.
 
-**HANNA:** Die Wut kommt später, wahrscheinlich im Zug, wenn niemand zuhört.
-> 분노는 나중에, 아마 아무도 안 들을 때 기차 안에서 올 거예요.
+**HANNA:** Die Wut kommt später, wahrscheinlich im Flugzeug, wenn niemand zuhört.
+> 분노는 나중에, 아마 아무도 안 들을 때 비행기 안에서 올 거예요.
 
-**HOFER:** Na dann, ruhige Fahrt!
-> 그럼 편안한 여정 되세요!
+**HOFER:** Na dann, ruhigen Flug!
+> 그럼 편안한 비행 되세요!
 
 **HOFER:** Wir halten Sie auf dem Laufenden. Unter dieser Nummer erreichen Sie mich jederzeit.
 > 계속 알려 드리겠습니다. 이 번호로 언제든 연락하세요.
@@ -699,7 +699,7 @@
 > 사무실에 빈 메모장이 있었는데, 마지막 장의 눌린 자국이 아래 메모장에서 읽혀요.
 
 **HOFER:** Das Labor arbeitet noch daran.
-> 연구소에서 작업 중입니다.
+> 감식 연구소에서 작업 중입니다.
 
 **HANNA:** Das nenne ich Handwerk. Sagen Sie mir bitte Bescheid, sobald etwas Lesbares dabei ist.
 > 그게 바로 장인 솜씨네요. 읽을 수 있는 게 나오면 알려 주세요.
@@ -719,7 +719,7 @@
 > 좋은 소식이네요. 그가 많이 말하진 않겠지만요.
 
 **HANNA:** Paul, ich muss dir etwas gestehen. Judith habe ich es noch nicht erzählt.
-> Paul, 고백할 게 있어요. Judith에게도 아직 말 안 했어요.
+> 폴, 고백할 게 있어요. 유디트에게도 아직 말 안 했어요.
 
 **PAUL:** Ich höre zu und schreibe nichts auf. Setzen wir uns in die Ecke, wo kein Lautsprecher hängt.
 > 듣고 있고 아무것도 적지 않을게. 스피커 없는 저쪽 구석에 앉자.
@@ -751,8 +751,8 @@
 **PAUL:** Das engt den Kreis schon ein.
 > 범위가 꽤 좁혀져.
 
-**HANNA:** Genau. Ich möchte Ines bitten, den Originalbestand zu prüfen, aber nicht über den Dienstweg.
-> 맞아요. Ines에게 원본 소장 자료 확인을 부탁하고 싶어요, 공식 경로 말고요.
+**HANNA:** Deshalb möchte ich Ines bitten, den Originalbestand zu prüfen, aber nicht über den Dienstweg.
+> 그래서 Ines에게 원본 소장 자료 확인을 부탁하고 싶어요, 공식 경로 말고요.
 
 **HANNA:** Nur diesmal, ja? Bitte diskret.
 > 이번만요, 알겠죠? 비밀로요.
@@ -775,7 +775,7 @@
 **PAUL:** Das ist keine Bitte, sondern ein Vorschlag, bei dem ich nicht mit mir verhandle.
 > 부탁이 아니라 내 쪽에선 협상하지 않는 제안이야.
 
-**HANNA:** Dann akzeptiere ich ohne Widerspruch. In der Zelle habe ich drei Unstimmigkeiten notiert, die vierte ist dieses Datum.
+**HANNA:** Dann akzeptiere ich ohne Widerspruch. In der Gefangenschaft habe ich drei Unstimmigkeiten notiert, die vierte ist dieses Datum.
 > 그럼 반론 없이 받아들일게요. 억류 중 불일치 세 가지를 적었고, 네 번째가 이 날짜예요.
 
 **PAUL:** Dann fangen wir mit der vierten an, bevor die ersten drei uns müde machen.

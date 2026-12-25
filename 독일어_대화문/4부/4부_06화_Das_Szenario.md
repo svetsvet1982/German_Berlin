@@ -462,7 +462,7 @@
 > 바로 그거야. 더는 몰라.
 
 **YUSUF:** Das passt dazu, dass Kordon und Alte Kameraden auch Symbole recycelt haben. Ich schaue morgen nach, ob das blaue Dreieck in alten Vereinsregistern auftaucht.
-> 코르돈과 옛 동지들이 상징도 재활용했다는 거랑 맞아떨어지네. 내일 파란 삼각형이 옛 단체 등기부에 나오는지 살펴볼게.
+> 코르돈과 카메라덴이 상징도 재활용했다는 거랑 맞아떨어지네. 내일 파란 삼각형이 옛 단체 등기부에 나오는지 살펴볼게.
 
 **HANNA:** Mach das, aber vorsichtig. Beschreibe das Zeichen nur, rekonstruiere es nicht. In Deutschland ist das heikel.
 > 그렇게 해, 대신 조심해서. 표지는 묘사만 하고 복원하지는 마. 독일에서는 그게 민감해.
@@ -665,7 +665,7 @@
 > 당시 대표는 약자 W. T.였어. 등기부엔 그 이상 없어.
 
 **HANNA:** W. T.? Wolfgang Tessmer? Der Name steht in Ines' Liste der Alten Kameraden. Dann wäre das ein Außenposten, oder?
-> W. T.? 볼프강 테스머? 이네스의 옛 동지들 명단에 있는 이름이야. 그럼 그게 전초기지라는 거지?
+> W. T.? 볼프강 테스머? 이네스의 카메라덴 명단에 있는 이름이야. 그럼 그게 전초기지라는 거지?
 
 **YUSUF:** Oder das Gegenteil. Vielleicht sitzen beide Organisationen im selben Haus. Und keine von beiden weiß, wer wen beobachtet. Das wäre die interessanteste Variante.
 > 아니면 반대일 수도 있어. 두 조직이 같은 건물에 있을 수도 있고. 그리고 어느 쪽도 누가 누구를 관찰하는지 모르는 거지. 가장 흥미로운 경우야.

@@ -33,9 +33,6 @@
 **KALNIŅA:** Der Titel lautet «Räumungsbefehl».
 > 제목이 «퇴거 명령서»입니다.
 
-**HANNA:** Ach so, ein Befehl also.
-> 아, 그러니까 명령이군요.
-
 **HANNA:** Ach, ein Räumungsbefehl. Wie ist der Text aufgebaut? Gibt es Fristen, Aktenzeichen, Unterschriften?
 > 아, 퇴거 명령서요. 텍스트 구성은 어떤가요? 기한, 문서번호, 서명이 있나요?
 
@@ -81,7 +78,7 @@
 **HANNA:** Und eine Liste derer, die Zugang zu Unterschriftsvorlagen haben.
 > 서명 견본에 접근할 수 있는 사람들의 명단도요.
 
-**KALNIŅA:** Klar, kommt alles.
+**KALNIŅA:** Ja, natürlich, kommt alles.
 > 그럼요, 다 드릴게요.
 
 **KALNIŅA:** Sie bekommen alles im Wagen. Eines noch: Treten Sie im Dorf nicht als Nachrichtendienstlerin auf, sondern als Beobachterin des Forums.
@@ -273,8 +270,8 @@
 **HANNA:** Ach, und was hat er gesagt?
 > 아, 그래서 뭐라고 했나요?
 
-**SOKOLOVA:** Bis Freitag sollen wir gehen.
-> 금요일까지 떠나라고 했어요.
+**SOKOLOVA:** Bis Mittwoch sollen wir gehen.
+> 수요일까지 떠나라고 했어요.
 
 **HANNA:** Ich verstehe, dass das Angst macht. Aber eine Stimme kann man heute nachbauen, eine synthetische Stimme.
 > 무서울 수 있다는 걸 이해합니다. 하지만 요즘은 목소리를 만들어 낼 수 있어요, 합성 음성이요.
@@ -306,11 +303,11 @@
 **HANNA:** Ja, das verstehe ich gut.
 > 네, 충분히 이해해요.
 
-**SOKOLOVA:** Aber wenn Freitag etwas passiert, zeige ich mit dem Finger auf Sie alle.
-> 하지만 금요일에 무슨 일이 생기면 여러분 모두를 손가락질할 거예요.
+**SOKOLOVA:** Aber wenn Mittwoch etwas passiert, zeige ich mit dem Finger auf Sie alle.
+> 하지만 수요일에 무슨 일이 생기면 여러분 모두를 손가락질할 거예요.
 
-**HANNA:** Ich verstehe Ihre Wut. Wir melden uns, sobald wir Ergebnisse haben, nicht erst nach Freitag.
-> 화나신 거 이해해요. 결과가 나오는 대로, 금요일 이후가 아니라 바로 연락드릴게요.
+**HANNA:** Ich verstehe Ihre Wut. Wir melden uns, sobald wir Ergebnisse haben, nicht erst nach Mittwoch.
+> 화나신 거 이해해요. 결과가 나오는 대로, 수요일 이후가 아니라 바로 연락드릴게요.
 
 **SOKOLOVA:** Na gut. Danke, dass Sie mir dabei in die Augen schauen.
 > 그래요. 그 말을 하면서 눈을 똑바로 봐 주셔서 고마워요.
@@ -348,8 +345,8 @@
 **BÜRGERMEISTER:** Klar, machen wir.
 > 그럼요, 그렇게 하겠습니다.
 
-**BÜRGERMEISTER:** Das richte ich aus. Vorher koche ich Tee im Gemeindehaus, das ist das Mindeste.
-> 전하겠습니다. 그 전에 회관에서 차를 끓이겠습니다, 이 정도는 해야죠.
+**BÜRGERMEISTER:** Und ich koche jetzt Tee im Gemeindehaus, das ist das Mindeste.
+> 그리고 지금 회관에서 차를 끓이겠습니다, 이 정도는 해야죠.
 
 ## Szene 5 — Apotheke im Krankenhaus von Daugavpils · D-20, 다우가우필스 병원 약국
 
@@ -384,7 +381,7 @@
 > 아니요, 없어요. 얼마예요? 그리고 목캔디도 한 봉지 주세요, 어제부터 목이 칼칼해요.
 
 **APOTHEKER:** Vier Euro fünfzig und zwei Euro neunzig, macht sieben vierzig. Ein Rezept brauchen Sie nicht.
-> 4.50과 2.90, 합쳐서 7.40이에요. 처방전은 필요 없어요.
+> 4유로 50센트와 2유로 90센트, 합쳐서 7유로 40센트예요. 처방전은 필요 없어요.
 
 **HANNA:** Das ist günstiger, als ich dachte. Kann ich mit Karte zahlen?
 > 생각보다 싸네요. 카드로 계산할 수 있나요?
@@ -460,8 +457,8 @@
 **HANNA:** Ach, und?
 > 아, 그래서?
 
-**HANNA:** Hilfe nehme ich immer, aber nicht nur Bauchgefühl. Was hast du bisher?
-> 도움은 언제든 환영이지만 직감만으론 안 돼. 지금까지 뭘 찾았어?
+**HANNA:** Nur Bauchgefühl reicht mir nicht. Was hast du bisher?
+> 직감만으론 부족해. 지금까지 뭘 찾았어?
 
 **PETRAUSKAS:** Die Atemzüge klingen komisch. Der Minister atmet exakt alle sieben Sekunden, wie nach einem Metronom.
 > 숨소리가 이상해. 장관이 메트로놈처럼 정확히 7초마다 숨을 쉬어.
@@ -482,7 +479,7 @@
 > 그리고 잘린 잡음은 음성 조각을 이어 붙였다는 신호야.
 
 **PETRAUSKAS:** Das dachte ich auch. Aber vor Gericht kann ich es nicht beweisen, mir fehlt das Labor.
-> 나도 그렇게 생각했어. 하지만 법정에서 입증하려면 난 연구실이 없어.
+> 나도 그렇게 생각했어. 하지만 법정에서 입증하긴 어려워, 나한텐 연구실이 없거든.
 
 **HANNA:** Klar, ohne Labor geht's nicht.
 > 그렇지, 연구실 없이는 안 되지.
@@ -505,8 +502,8 @@
 **HANNA:** Danke, aber nur einen Kräutertee, dann gehe ich früh schlafen. Morgen wird ein langer Tag.
 > 고맙지만 허브차 한 잔만 하고 일찍 잘게. 내일은 긴 하루가 될 테니까.
 
-**PETRAUSKAS:** Dann trinke ich eben allein. Eine Sache wollte ich dir noch zeigen.
-> 그럼 나 혼자 마실게. 하나 더 보여 주고 싶은 게 있어.
+**PETRAUSKAS:** Gut, ein Kräutertee. Eine Sache wollte ich dir noch zeigen.
+> 좋아, 허브차 한 잔. 하나 더 보여 주고 싶은 게 있어.
 
 **HANNA:** Zeig mal. Aber bitte nur, was du sicher weißt.
 > 어디 보자. 하지만 확실한 것만 부탁해.
@@ -514,8 +511,8 @@
 **PETRAUSKAS:** Hier auf dem Tablet: der erste Beitrag, in dem das Dokument auftauchte, in einer offenen Gruppe.
 > 태블릿에 있어. 그 문서가 처음 올라온 게시물이야, 공개 그룹이었어.
 
-**HANNA:** Aha, sechs Tage erst.
-> 아하, 겨우 엿새구나.
+**HANNA:** Aha, und der Account?
+> 아하, 계정은?
 
 **PETRAUSKAS:** Der Account ist sechs Tage alt und hat nur dreizehn Beiträge, alle zu dem Brief.
 > 계정은 엿새 됐고 게시물은 열세 개뿐인데 전부 그 편지에 관한 거야.
@@ -613,7 +610,7 @@
 > 좋아요, 바로 그렇게 돼야죠.
 
 **TECHNIKERIN:** Ein Kollege zeichnet das zusätzlich gegen.
-> 동료가 추가로 서명하고요.
+> 동료가 추가로 연서합니다.
 
 **HANNA:** Dann vermerken Sie bitte auch, wer außer Ihnen Zugang zum Labor hatte.
 > 그럼 당신 외에 누가 실험실에 출입했는지도 기록해 주세요.
@@ -683,8 +680,8 @@
 **KALNIŅA:** Aha, und weiter?
 > 아하, 그리고요?
 
-**HANNA:** Erstellt wurde sie in der Nacht von vorgestern auf gestern. Interessant ist die Zeitzone.
-> 생성은 그저께 밤에서 어제로 넘어가는 시간대예요. 흥미로운 건 시간대입니다.
+**HANNA:** Erstellt wurde sie in der Nacht vor der ersten Verbreitung. Interessant ist die Zeitzone.
+> 생성은 첫 유포 전날 밤이에요. 흥미로운 건 시간대입니다.
 
 **KALNIŅA:** Was stimmt damit nicht?
 > 시간대에 무슨 문제가 있죠?
@@ -734,7 +731,7 @@
 **HANNA:** Danke. Bitte schreiben Sie dazu, wann und auf welchem Weg sie bei Ihnen eingingen.
 > 감사합니다. 언제 어떤 경로로 도착했는지도 적어 주세요.
 
-**KALNIŅA:** Klar, mache ich.
+**KALNIŅA:** Natürlich, mache ich.
 > 물론이죠, 그렇게 할게요.
 
 **HANNA:** Eingangsstempel, Mail-Header, alles mit Zeitpunkt.
@@ -855,8 +852,8 @@
 **PETRAUSKAS:** Das ist nicht organisch, jemand füttert sie.
 > 자연스럽지 않아, 누가 먹이를 주고 있어.
 
-**HANNA:** Hab ich gesehen. Seltsam finde ich auch, dass der erste Fragesteller die Details über Daugavpils kannte.
-> 나도 봤어. 첫 질문자가 다우가우필스 세부 사정을 알던 것도 이상해.
+**HANNA:** Hab ich gesehen. Seltsam finde ich auch, dass der Journalist, der nach Daugavpils fragte, die Details kannte.
+> 나도 봤어. 다우가우필스를 물은 기자가 세부 사정을 알던 것도 이상해.
 
 **PETRAUSKAS:** Echt? Was war da?
 > 진짜? 뭐가 있었는데?
@@ -873,11 +870,11 @@
 **HANNA:** Danke. Ich gehe noch mal die Metadaten durch. Diese eine Stunde geht mir nicht aus dem Kopf.
 > 고마워. 난 메타데이터를 다시 훑어볼게. 그 한 시간이 머리에서 안 떠나.
 
-**PETRAUSKAS:** Eine Stunde? Meinst du die Zeitzone von vorhin?
-> 한 시간? 아까 말한 시간대?
+**PETRAUSKAS:** Eine Stunde? Was für eine Stunde?
+> 한 시간? 무슨 한 시간?
 
-**HANNA:** Genau. Im Dokument steht 04:17, die Datei entstand aber um 05:17 Ortszeit.
-> 맞아. 문서에는 04:17인데 파일은 현지 05:17에 만들어졌어.
+**HANNA:** Im Dokument steht 04:17, die Datei entstand aber um 05:17 Ortszeit.
+> 문서에는 04:17인데 파일은 현지 05:17에 만들어졌어.
 
 **PETRAUSKAS:** Hm, exakt eine Stunde?
 > 음, 정확히 한 시간?
@@ -929,8 +926,8 @@
 **DIREKTORIN:** Zusammengefasst: Der Zugriff auf das Besucherprotokoll lief über einen Fernzugang, mit einem drei Monate alten Kennwort.
 > 요약하면 방문자 기록 접근은 원격으로, 석 달 된 비밀번호로 이뤄졌어요.
 
-**HANNA:** Oh, aus Warschau? Interessant.
-> 어, 바르샤바? 흥미롭네요.
+**HANNA:** Oh, ein drei Monate altes Kennwort? Interessant.
+> 어, 석 달 된 비밀번호요? 흥미롭네요.
 
 **DIREKTORIN:** Die IP-Adresse führte zu einem Anbieter in Warschau, der seine Kunden anonymisiert.
 > IP 주소는 고객을 익명 처리하는 바르샤바 업체로 이어졌어요.
@@ -963,13 +960,13 @@
 > 아니요, 모두 올바르게 하셨어요. 걱정은 이 시계를 맞춘 사람들이 해야죠.
 
 **DIREKTORIN:** Dann bin ich beruhigt. Noch etwas: Das Zimmer neben Ihrem war zwei Nächte lang belegt.
-> 그럼 안심이네요. 하나 더요. 손님 옆방이 이틀 밤 예약돼 있었어요.
+> 그럼 안심이네요. 하나 더요. 손님 방 옆방이 이틀 밤 예약돼 있었어요.
 
-**HANNA:** Oh? Was denn?
-> 어? 뭔데요?
+**HANNA:** Oh? Und wer hat dort geschlafen?
+> 어? 그럼 거기서 누가 잤어요?
 
-**DIREKTORIN:** Aber niemand hat es betreten. Die Reinigungskraft sagt, das Bett sei unberührt gewesen.
-> 그런데 아무도 들어가지 않았어요. 청소 담당자 말로는 침대가 그대로였대요.
+**DIREKTORIN:** Niemand. Niemand hat es betreten, die Reinigungskraft sagt, das Bett sei unberührt gewesen.
+> 아무도요. 아무도 들어가지 않았어요. 청소 담당자 말로는 침대가 그대로였대요.
 
 **HANNA:** Wer hat es gebucht? Wieder die Eventagentur aus Vilnius?
 > 누가 예약했나요? 또 빌뉴스의 이벤트 대행사인가요?
@@ -994,7 +991,7 @@
 | # | Deutsch | 한국어 |
 |---|---|---|
 | 1 | der Räumungsbefehl | 퇴거 명령서 |
-| 2 | eine Gegendarstellung veröffentlichen | 반박문을 공개하다 |
+| 2 | in die Gegendarstellung gehören | 반박문에 들어가야 하다 |
 | 3 | forensisch untersuchen | 포렌식으로 분석하다 |
 | 4 | die Kette der Aufbewahrung lückenlos halten | 보관 사슬을 끊김 없이 유지하다 |
 | 5 | ein Spektrogramm erstellen | 스펙트로그램을 만들다 |

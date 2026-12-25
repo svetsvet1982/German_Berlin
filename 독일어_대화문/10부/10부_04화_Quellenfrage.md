@@ -62,8 +62,8 @@
 **HANNA:** Von Frau Falk persönlich unterzeichnet, oder?
 > 팔크 씨가 직접 서명한 공문이지?
 
-**YUSUF:** Genau, persönlich unterschrieben.
-> 맞아, 직접 서명했어.
+**YUSUF:** Genau, schwarz auf weiß.
+> 맞아, 서류로 분명하게.
 
 **HANNA:** Falk hilft mir also ungewollt. Sie schickt mich weg und gibt mir dich.
 > 그럼 팔크가 본의 아니게 돕는 셈이네. 날 쫓아 보내면서 널 붙여 줬잖아.
@@ -78,7 +78,7 @@
 > 먼저 호텔, 그다음 CERT로.
 
 **HANNA:** Mart Tamm erwartet uns um neun. Pünktlich sein ist doch Pflicht.
-> 마르트 탐이 9시에 기다려. 첫날부터 지각은 안 되잖아.
+> 마르트 탐이 9시에 기다려. 시간 엄수는 기본이잖아.
 
 **YUSUF:** Klar. Ohne Kaffee gibt's Hungerstreik.
 > 알았어. 커피 없으면 단식 투쟁이야.
@@ -115,8 +115,8 @@
 **TAMM:** Sechs Hinweise, fünf davon später bestätigt.
 > 제보 여섯 건 중 다섯이 나중에 확인됐어요.
 
-**HANNA:** Fünf von sechs? Ach so, das ist stark.
-> 여섯 중 다섯이요? 아, 대단하네요.
+**HANNA:** Fünf von sechs? Oha, das ist stark.
+> 여섯 중 다섯이요? 오, 대단하네요.
 
 **TAMM:** Darunter ein Zollbetrug bei Narva.
 > 그중엔 나르바 관세 사기도 있고요.
@@ -284,14 +284,14 @@
 **YUSUF:** Vierzig Gigabyte? Das klingt doch gemütlich.
 > 40기가요? 아늑하겠네요.
 
-**YUSUF:** Gib mir die Daten, ich suche erst mal die Anmeldungen rund um die Veröffentlichungen.
+**YUSUF:** Geben Sie mir die Daten, ich suche erst mal die Anmeldungen rund um die Veröffentlichungen.
 > 데이터를 주세요. 먼저 게시 시점 전후의 로그인부터 찾을게요.
 
 **HANNA:** Achte auch mal auf Anmeldungen, die zu keinem früheren Hinweis passen.
 > 이전 제보 어디에도 안 맞는 로그인도 한번 봐.
 
-**HANNA:** Das dauert eben Monate, nicht Tage.
-> 그건 며칠이 아니라 몇 달 걸리니까.
+**HANNA:** Das dauert, aber es lohnt sich.
+> 시간은 걸려도 그럴 가치가 있어.
 
 **TAMM:** Interessant. Erst echte Hinweise liefern, dann im richtigen Moment eine Fälschung einschleusen.
 > 흥미롭네요. 먼저 진짜 제보를 주다가, 알맞은 순간에 위조를 끼워 넣는 거죠.
@@ -308,8 +308,8 @@
 **TAMM:** Deshalb bin ich vorsichtig. Zweimal war ein hübsches Muster nur Zufall.
 > 그래서 조심스러워요. 예쁜 패턴이 두 번이나 우연이었거든요.
 
-**YUSUF:** Klar, das verstehe ich, Mart.
-> 당연히 이해해요, 마르트.
+**YUSUF:** Klar, das verstehe ich, Herr Tamm.
+> 당연히 이해해요, 탐 씨.
 
 **TAMM:** Vorsichtig, und manchmal zu langsam. Damit lebe ich eben.
 > 신중하고, 가끔은 너무 느리죠. 그건 그냥 안고 삽니다.
@@ -454,7 +454,7 @@
 > 말씀하세요.
 
 **YUSUF:** Die Logdateien sind ja ganz frisch.
-> 로그 파일이 아직 막 도착했어요.
+> 로그 파일이 방금 막 도착했어요.
 
 **YUSUF:** Mit ein, zwei Tagen liefere ich etwas Belastbares.
 > 하루 이틀이면 확실한 걸 드릴 수 있어요.
@@ -586,8 +586,8 @@
 **TAMM:** Leider die Regel. Niemand prüft ein Konto, das nur zum Aufräumen gedacht war.
 > 안타깝지만 통상이죠. 원래 정리용인 계정은 아무도 점검하지 않으니까요.
 
-**TAMM:** Wie lautet denn nun die Bezeichnung, Herr Demir?
-> 그래서 이름이 뭡니까, 데미르 씨?
+**TAMM:** Wie lautet denn nun die Bezeichnung, Yusuf?
+> 그래서 이름이 뭐예요, 유수프?
 
 **YUSUF:** «nl-ext-07». Klingt nach Standard, hat aber eine feste Struktur.
 > 「nl-ext-07」이에요. 평범해 보이지만 구조가 일정해요.
@@ -688,10 +688,10 @@
 > 합리적이네요. 접속 기록 편람에만 적어 두겠습니다.
 
 **HANNA:** Danke. Ich notiere die Uhrzeit, damit niemand behaupten kann, wir hätten die Zeile nachträglich eingefügt.
-> 고마워요. 나중에 사후에 끼워 넣었다는 말이 안 나오게 시각을 적어 둘게요.
+> 고마워요. 나중에 그 줄을 끼워 넣었다는 말이 안 나오게 시각을 적어 둘게요.
 
 **TAMM:** Gut, ich zeichne gegen. Dann ist der Zeitpunkt doppelt belegt.
-> 좋아요, 제가 같이 서명할게요. 그러면 시점이 이중으로 입증되죠.
+> 좋아요, 제가 연서할게요. 그러면 시점이 이중으로 입증되죠.
 
 **YUSUF:** Hanna, Mart, kommt bitte schnell rein! Ich habe etwas gefunden.
 > 한나, 마르트, 빨리 들어와요! 찾은 게 있어요.

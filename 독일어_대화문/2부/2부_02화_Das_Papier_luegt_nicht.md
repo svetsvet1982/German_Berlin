@@ -420,7 +420,7 @@
 > 둘째, 법원과 제 양심에게만 해명해요. 불편한 결과도 적어 둬요.
 
 **HANNA:** Das ist akzeptabel. Frau Maier verlangt ja dasselbe für das Verfahren.
-> 받아들일 수 있습니다. 마이어 검사님도 절차에 같은 걸 요구하니까요.
+> 받아들일 수 있습니다. 마이어 씨도 절차에 같은 걸 요구하니까요.
 
 **HANNA:** Und die dritte Bedingung?
 > 세 번째 조건은요?
@@ -615,7 +615,7 @@
 > 네, 세 조건으로요. 검증 가능한 방법, 독립성, 다른 팀원에 대한 정보요.
 
 **KONRAD:** Ich lese den Vertrag heute noch und reiche ihn bei Frau Maier ein.
-> 계약서는 오늘 읽고 마이어 검사님께 제출하마.
+> 계약서는 오늘 읽고 마이어 씨께 제출하마.
 
 **HANNA:** Das Blatt haben wir ja nur im Rahmen der Rechtshilfe.
 > 종이는 사법공조 틀 안에서만 우리에게 있잖아요.
@@ -636,7 +636,7 @@
 > 숫자 열은 계좌 형식을 읽을 줄 아는 사람이 필요해요.
 
 **KONRAD:** Dann sprich ihn an. Verbindliches gibt es erst nach Pauls Wiener Auskunft.
-> 그럼 말을 걸어 봐라. 구속력 있는 건 파울의 빈 회신 뒤에.
+> 그럼 말을 걸어 봐라. 구속력 있는 건 폴의 빈 회신 뒤에.
 
 **KONRAD:** Ein erstes Gespräch ist aber unproblematisch. Gute Arbeit heute.
 > 하지만 첫 면담은 문제없다. 오늘 수고했다.

@@ -1,6 +1,6 @@
 # 9부 A–Z 색인 (Schlüsselausdrücke)
 
-총 215개 표현 · 알파벳순
+총 216개 표현 · 알파벳순
 
 
 ## A
@@ -14,17 +14,15 @@
 | Alles sauber. | 이상 없음. | 10 |
 | als Kind angenommen werden | 양자로 입양되다 | 13 |
 | als Systemfehler einordnen | 시스템 오류로 분류하다 | 3 |
-| als Zeuge befangen sein | 증인으로서 편향되다 | 3 |
 | der Anschlusszug | 환승(연결) 열차 | 13 |
 | die Antwort Wort für Wort wiederholen | 답을 한 마디 한 마디 반복하다 | 6 |
 | eine Anwerbung | 포섭 | 7 |
 | die Arbeitsunfähigkeitsbescheinigung | 병가(근로 불능) 증명서 | 9 |
 | der Arztbrief | 의사 소견서 | 9 |
-| ein Asservat sicherstellen | 증거물을 확보하다 | 15 |
+| das Asservat | 증거물(압수·보전된 물건) | 15 |
 | auf dem Dienstweg | 공식 경로로 | 1 |
 | auf den Dienstweg verweisen | 공식 경로로 돌려보내다 | 5 |
 | auf eigene Faust | 독자적으로, 혼자 힘으로 | 12 |
-| auf eine Formel stoßen | 어떤 공식(정형 문구)과 마주치다 | 6 |
 | sich auf etwas verlassen | ~를 믿고 의지하다 | 8 |
 | auf jemanden Druck ausüben | ~에게 압박을 가하다 | 8 |
 | auf Verdacht prüfen | 의심이 있어 검증하다 | 4 |
@@ -41,13 +39,14 @@
 
 | Deutsch | 한국어 | 화 |
 |---|---|---|
+| befangen sein | 편향되어 있다, 중립적이지 않다 | 3 |
 | eine beglaubigte Abschrift | 인증된 사본 | 13 |
 | eine beglaubigte Kopie anfertigen | 인증 사본을 만들다 | 10 |
 | ein Begleitschreiben festhalten | 부속 서한에 적어 두다 | 12 |
 | der Begünstigte | 수익자 | 13,14 |
 | die Begünstigten | 수익자들 | 12 |
 | bei seiner Geschichte bleiben | 자신의 이야기(커버 스토리)를 고수하다 | 7 |
-| ein belastbares Indiz | 견딜 만한(신빙성 있는) 정황 증거 | 5 |
+| ein belastbares Indiz | 신빙성 있는 정황 증거 | 5 |
 | die Belehrung nach Paragraf 136 | 형사소송법 제136조에 따른 고지 | 14 |
 | ein berechtigtes Interesse geltend machen | 정당한 이익을 주장하다 | 12 |
 | die Berechtigungsmatrix | 권한 매트릭스 | 3 |
@@ -56,6 +55,7 @@
 | die Beweiskette | 증거 사슬 | 15 |
 | ein Beweisverwertungsverbot | 증거 사용 금지 | 9 |
 | bezugsfertig sein | 입실(입주) 준비가 되어 있다 | 6 |
+| ein Blatt vorlegen | 서류(증거)를 제시하다 | 14 |
 | das Blatt wendet sich | 국면이 뒤바뀌다 | 14 |
 | blind vertrauen | 맹목적으로 믿다 | 5 |
 
@@ -71,7 +71,8 @@
 |---|---|---|
 | der Deckname | 위장 이름, 가명 | 10 |
 | den Bahnsteig wechseln | 승강장을 바꾸다 | 10 |
-| den Dienstweg einhalten | 공식 경로를 지키다 | 4,15 |
+| den Dienstweg einhalten | 공식 경로를 지키다 | 4 |
+| den Dienstweg gehen | 공식 경로로 가다 | 15 |
 | den Durchsuchungsbeschluss übergeben | 수색 영장을 전달하다 | 15 |
 | den Kreis klein halten | 아는 사람의 범위를 좁게 유지하다 | 10 |
 | den Überblick über die Zeit verlieren | 시간 감각을 잃다 | 8 |
@@ -85,14 +86,14 @@
 | Deutsch | 한국어 | 화 |
 |---|---|---|
 | die Eigentumsurkunde bestellen | 소유 증서를 주문하다 | 12 |
-| einen Beleg vorlegen | 증거를 제시하다 | 14 |
+| sich eine Formel ausdenken | 공식(정형 문구)을 생각해 내다 | 6 |
+| einen Anwalt hinzuziehen | 변호인을 부르다 | 14 |
 | einen Beschluss der G10-Kommission vorlegen | G10 위원회의 결정을 제시하다 | 5 |
 | einen Eintrag löschen | 기재를 삭제하다 | 14 |
 | einen Köder auslegen | 미끼를 놓다 | 4 |
 | einen Namen aufschreiben | 이름을 적어 올리다 | 11 |
 | einen Notruf vereinbaren | 비상 신호를 약속해 두다 | 9 |
 | einen Rahmenvertrag verhandeln | 기본 계약을 협상하다 | 7 |
-| einen Verteidiger hinzuziehen | 변호인을 선임해 부르다 | 14 |
 | Einmal ist Zufall, zweimal ist auffällig | 한 번은 우연이고 두 번은 수상하다 | 10 |
 | die Einwilligung ist wirksam | 동의가 유효하다 | 14 |
 | ein Empfehlungsschreiben | 추천서 | 11 |
@@ -136,7 +137,7 @@
 | das Gästeblatt ausfüllen | 투숙객 기록지를 작성하다 | 6 |
 | ein Gästebuch aufschlagen | 방명록을 펼치다 | 11 |
 | Gefahr im Verzug | 급박한 위험(지체의 위험) | 9 |
-| gegenzeichnen | 부서(副署)하다 | 15 |
+| gegenzeichnen | 연서하다 | 15 |
 | geschwärzt sein | (문서가) 검게 지워져 있다 | 9 |
 | der Grad der Offenlegung | 노출 정도 | 2 |
 
@@ -159,7 +160,7 @@
 | im Halbschlaf reden | 반쯤 잠든 채로 말하다 | 8 |
 | im Rahmen der Amtshilfe | 직무 공조 차원에서 | 2 |
 | im Stich lassen | 버리다, 저버리다 | 7 |
-| in Anwesenheit von Zeugen | 증인 입회 하에 | 15 |
+| in Anwesenheit von jemandem | ~의 입회하에 | 15 |
 | sich in einer Funkzelle einbuchen | 기지국에 접속하다 | 5 |
 | in stillem Gedenken | 고요한 추모 속에 | 11 |
 | ein Indiz, aber noch kein Beweis | 정황 증거일 뿐 아직 증명은 아니다 | 13 |
@@ -196,6 +197,7 @@
 |---|---|---|
 | die laufende Nummer | 일련번호 | 3 |
 | eine leicht abweichende Fassung | 조금 다른 판본 | 4 |
+| ein Loch hinterlassen | 구멍을 남기다(흔적을 남기다) | 5 |
 | ein loses Blatt | 낱장, 흩어진 종이 한 장 | 1 |
 
 ## M
@@ -203,7 +205,6 @@
 | Deutsch | 한국어 | 화 |
 |---|---|---|
 | mit der Karte durch die Sperre gehen | 카드로 개찰구를 통과하다 | 12 |
-| mit jemandem Kontakt aufnehmen | 누군가와 접촉하다 | 5 |
 | mit Zustimmung der Betroffenen | 당사자의 동의하에 | 10 |
 | ein Mittelsmann sein | 중개인이다 | 6 |
 | das Muster ist zu sauber | 패턴이 너무 깔끔하다 | 5 |
@@ -305,12 +306,12 @@
 | die Verschlusssache | 비밀 문서 | 2 |
 | die Verschwiegenheit gegenüber Mandanten | 의뢰인에 대한 비밀유지 | 12 |
 | Versetz dich noch einmal in dieses Zimmer. | 그 방으로 다시 돌아가 보세요. | 11 |
-| eine Verständigung treffen | 합의(양형 거래)를 맺다 | 14 |
+| eine Verständigung | 합의(양형 거래) | 14 |
 | verstehen heißt nicht entschuldigen | 이해한다는 것이 변명해 준다는 뜻은 아니다 | 11 |
 | das Vier-Augen-Protokoll | 4눈 원칙 기록 | 3 |
 | die Vollmacht vorlegen | 위임장을 제시하다 | 10 |
 | von außen prüfen | 밖에서 점검하다 | 1 |
-| von jedem Verdacht entlastet werden | 모든 혐의에서 벗어나다 | 15 |
+| von jedem Verdacht entlastet sein | 모든 혐의에서 벗어나다 | 15 |
 | von seinem Schweigerecht Gebrauch machen | 묵비권을 행사하다 | 15 |
 | vorgeführt werden | 법원에 인치되다 | 15 |
 | Vorwürfe machen | 책망하다, 자책하다 | 9 |

@@ -39,6 +39,7 @@
 | bar zahlen | 현금으로 지불하다 | 14 |
 | eine beglaubigte Kopie | 인증 사본 | 9 |
 | ein begründeter Verdacht | 합리적 혐의 | 3 |
+| bei uns sickert etwas durch | 우리 쪽에서 뭔가 샌다 | 10 |
 | belegt sein | 입증되어 있다 | 2 |
 | die Benutzerliste | 이용자 명단 | 1 |
 | berechtigtes Interesse nachweisen | 정당한 이해관계를 입증하다 | 2 |
@@ -64,7 +65,6 @@
 | den Kontrast erhöhen | 대비를 높이다 | 10 |
 | den Zugangscode wählen | 접속 코드를 정하다 | 8 |
 | eine Dienstreise genehmigen | 출장을 승인하다 | 6 |
-| Dinge sickern durch | 정보가 새다 | 10 |
 | direkt ins Büro kommen | 곧바로 사무실로 오다 | 9 |
 
 ## E
@@ -78,7 +78,7 @@
 | einen Prüfvorgang führen | 심사 단계의 사건을 다루다 | 13 |
 | einen Termin im Kalender haben | 일정표에 약속이 있다 | 6 |
 | einen Umschlag hinterlegen | 봉투를 맡겨 두다 | 4 |
-| Einsicht unter Aufsicht | 입회 하의 열람 | 10 |
+| Einsicht unter Aufsicht | 입회 열람 | 10 |
 | eine Einverständniserklärung unterschreiben | 동의서에 서명하다 | 14 |
 | der Einzelfahrschein | 일회권 | 12 |
 | das Empfehlungsschreiben | 추천서 | 2 |
@@ -250,7 +250,7 @@
 | ein Signalwort vereinbaren | 신호어를 정해 두다 | 14 |
 | eine Sitzplatzreservierung machen | 좌석을 예약하다 | 6 |
 | der Sondervermerk | 특별 기재 사항 | 12 |
-| Spalte für Spalte abgleichen | 열마다 대조하다 | 11 |
+| Spalte für Spalte vorgehen | 열마다 차례로 살펴보다 | 11 |
 | die Spenderliste | 기부자 명단 | 12 |
 | eine Spur | 하나의 흔적 | 15 |
 | eine Spur hinterlassen | 흔적을 남기다 | 2,5,14 |

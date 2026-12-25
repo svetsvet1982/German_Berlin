@@ -83,7 +83,7 @@
 ## Szene 2 — Büro des Analysechefs, BND-Zentrale · 목요일 이른 오후
 
 **KONRAD:** Setzen Sie sich bitte, Frau Maier, Herr Hartmann. Du natürlich auch, Hanna. Vor dem Gespräch mit Herrn Vrba brauchen wir Spielregeln.
-> 마이어 검사님, 하르트만 씨, 앉으세요. 물론 한나, 너도. 브르바 씨와 면담하기 전에 원칙이 필요합니다.
+> 마이어 씨, 하르트만 씨, 앉으세요. 물론 한나, 너도. 브르바 씨와 면담하기 전에 원칙이 필요합니다.
 
 
 **JUDITH:** Gern. Zuerst die rechtliche Lage.
@@ -183,7 +183,7 @@
 > 그대로 유지됩니다.
 
 **TOMAS:** Danke, Frau Maier, das ist eine der freundlichsten Belehrungen, die ich je gehört habe. In Prag klingt sie meistens wie eine Drohung mit Briefmarke.
-> 고맙습니다, 마이어 검사님. 제가 들어 본 중 가장 상냥한 고지입니다. 프라하에서는 대개 우표 붙은 협박처럼 들리거든요.
+> 고맙습니다, 마이어 씨. 제가 들어 본 중 가장 상냥한 고지입니다. 프라하에서는 대개 우표 붙은 협박처럼 들리거든요.
 
 **PAUL:** Also, Herr Vrba, ich komme direkt zur Sache. In einem internen Memo einer Wiener Kanzlei stehen drei Zahlen.
 > 브르바 씨, 곧바로 본론으로 들어가겠습니다. 빈 로펌의 내부 메모에 숫자 세 개가 들어 있습니다.
@@ -243,7 +243,7 @@
 > 고맙습니다. 베커 씨, 평가 없이 시각만 받아 적어 주세요.
 
 **HANNA:** Natürlich, Frau Maier. Genau so.
-> 물론이죠, 마이어 검사님. 그대로요.
+> 물론이죠, 마이어 씨. 그대로요.
 
 **JUDITH:** Herr Vrba, wann haben Sie Ihr Telefon am Mittwoch abgeholt?
 > 브르바 씨, 수요일에 휴대폰은 언제 찾았습니까?
@@ -665,7 +665,7 @@
 > 그럼 기록하겠습니다. 브르바 씨에 대한 혐의는 해소되었습니다. 십 년 뒤 판사가 읽어도 이해할 수 있게 메모에 적겠습니다.
 
 **HANNA:** Frau Maier, ich habe außerdem etwas zu melden. Ich möchte, dass es vor dem Protokoll steht.
-> 마이어 검사님, 보고드릴 게 하나 더 있습니다. 조서에 앞서 적혀 있었으면 합니다.
+> 마이어 씨, 보고드릴 게 하나 더 있습니다. 조서에 앞서 적혀 있었으면 합니다.
 
 **JUDITH:** Bitte, ich höre.
 > 말씀하세요, 듣겠습니다.
@@ -702,7 +702,7 @@
 > 우리 둘 다 사적인 것과 업무가 맞닿는 지점에 서 있어. 몸조심해.
 
 **HANNA:** Danke, Paul. Ich habe gelernt, dass man eine Grenze am besten schriftlich zieht. Sie ist dann eben leichter zu verteidigen.
-> 고마워, 파울. 경계는 서면으로 긋는 게 가장 좋다는 걸 배웠어. 그러면 지키기가 더 쉬우니까.
+> 고마워, 폴. 경계는 서면으로 긋는 게 가장 좋다는 걸 배웠어. 그러면 지키기가 더 쉬우니까.
 
 **JUDITH:** Also: Ich nehme Ihre Meldung in den Vermerk auf. Und ich bitte Herrn Demir um eine Liste: Wer kannte die Zuordnung der Fassungen?
 > 보고는 메모에 포함시키겠습니다. 그리고 데미르 씨에게 목록을 부탁합니다. 각 판본의 배정을 알던 사람이 누구인지요.
@@ -734,7 +734,7 @@
 > 우리는 널 조사하려고 불렀는데, 넌 보관표를 선물이라도 되는 듯이 내줬잖아.
 
 **TOMAS:** Ihr habt ja nur eure Arbeit gemacht, und Frau Maier hat sie sogar sehr gut gemacht.
-> 너희는 일을 했을 뿐이고, 마이어 검사님은 아주 훌륭히 해냈지.
+> 너희는 일을 했을 뿐이고, 마이어 씨은 아주 훌륭히 해냈지.
 
 **HANNA:** Du bist mir nicht böse?
 > 화난 거 아니야?
@@ -834,7 +834,7 @@
 > 그래서?
 
 **HANNA:** Es sind Yusuf, Sven, ich, du, Judith und Paul. Alle, die die Verteilerliste kannten.
-> 유수프, 스벤, 저, 당신, 유디트, 파울이에요. 배포 목록을 알던 사람 전부요.
+> 유수프, 스벤, 저, 당신, 유디트, 폴이에요. 배포 목록을 알던 사람 전부요.
 
 **KONRAD:** Sechs Personen, und alle waren im Raum, als wir die Fassungen besprochen haben.
 > 여섯 명이고, 판본을 논의할 때 그 방에 있던 사람 전부로군.

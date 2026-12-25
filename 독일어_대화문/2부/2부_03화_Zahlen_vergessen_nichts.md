@@ -28,7 +28,7 @@
 > 그래서요? 문제없나요?
 
 **KONRAD:** Er ist besser formuliert als manches, was wir selbst schreiben. Frau Maier hat ihn gestern Abend freigegeben.
-> 우리가 직접 쓰는 것보다 잘 쓰여 있더구나. 마이어 검사님이 어제 저녁에 승인했다.
+> 우리가 직접 쓰는 것보다 잘 쓰여 있더구나. 마이어 씨이 어제 저녁에 승인했다.
 
 **HANNA:** Dann habe ich schon eine Expertin.
 > 그럼 전문가는 벌써 한 명 확보했네요.
@@ -310,7 +310,7 @@
 > 책임 문제는요?
 
 **HANNA:** Rechtliche Schritte gegen Sie gingen an die Bundesanwaltschaft. Frau Maier hat zugesagt, die Mitglieder zu schützen.
-> 선생님께 향하는 법적 조치는 연방검찰로 갑니다. 마이어 검사님이 구성원을 보호하겠다고 약속했어요.
+> 선생님께 향하는 법적 조치는 연방검찰로 갑니다. 마이어 씨이 구성원을 보호하겠다고 약속했어요.
 
 **SVEN:** Und der dritte Punkt?
 > 세 번째 점은요?
@@ -636,7 +636,7 @@
 > 그게 맞아떨어지니?
 
 **HANNA:** Ja, zu dem, was Paul gesagt hat. Ich habe es ohne Wertung protokolliert.
-> 네, 파울이 말한 바와 맞아요. 평가 없이 기록했습니다.
+> 네, 폴이 말한 바와 맞아요. 평가 없이 기록했습니다.
 
 **KONRAD:** Richtig. Die Überprüfung über Wien läuft ja weiter, bis dahin arbeitet er mit offenen Unterlagen.
 > 맞아. 빈을 통한 검증은 계속되고, 그때까지 그는 공개 자료로만 일한다.
@@ -808,7 +808,7 @@
 > 직업적 자부심일 거야. 그래도 적어 둬, 그러라고 네가 팀장이니까. 어차피 영수증은 전부 제출해야 하잖아.
 
 **HANNA:** Ich bin müde, Yusuf. Morgen sprechen wir wegen Wien, in der richtigen Reihenfolge: erst Konrad, dann Paul, dann Judith.
-> 피곤해, 유수프. 내일 빈 건으로 얘기하자. 올바른 순서로, 먼저 콘라트, 다음 파울, 그다음 유디트.
+> 피곤해, 유수프. 내일 빈 건으로 얘기하자. 올바른 순서로, 먼저 콘라트, 다음 폴, 그다음 유디트.
 
 **YUSUF:** Klar. Gute Nacht, Chefin.
 > 그래. 잘 자, 팀장님.
