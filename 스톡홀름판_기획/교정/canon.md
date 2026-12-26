@@ -113,3 +113,4 @@ Kronofogden(한국어 대역도 로마자 그대로, 처음 나올 때 NOTE에 '
 - Oxenstierna 한국어 말투: 모든 상대에게 하오체(~하오, ~이오, ~하시오, ~구려, ~군). 하게체(~하네, ~하게, ~인가)는 쓰지 않는다. 다른 부활 인물(Wicksell, Chydenius, Strindberg 등)도 어른에게는 하오체, 아이(Mira, Noel)에게는 해라체/하게체 허용.
 - Elsa가 처음 만난 사람·연장자에게 쓰는 ni는 한국어에서 존댓말(요체)로 옮긴다.
 - (1부 교정 중 확정) Ulla-Britt 피해: 은행 사칭 전화 186,000 / 총 516,000. Ingrid는 쪽지를 건물 현관(porten)에서 봤음. Johan·Maja↔Ingrid는 1부 9화 «Ingrid räcker» 이후 du. Elsa→Johan du는 1부 12화 256행 «hur mår du?»가 처음. 2007년 회사 한국어 표기: 노르헴 보스타드(Norrhem Bostad AB). Rolf: 은퇴한 용접공, 31개 회사 이사로 이름만 올림. Vårberg = 600세대. Lundgrens Bygg & Städ AB 12월 급여는 23일 지급.
+- (2부 교정 중 확정) Anton은 쓰러진 뒤(2027-01-11) 2부 10–11화 동안 Biggan 집 위층 소파에서 회복(2부 11화의 «hemma»는 Biggan 집 기준으로 맞춤). 홈케어 12월 16명, Amir 17번째, 방문 7분. 크리스마스이브 카페는 정오에 닫음. Skånegatan 건물은 1989년부터 주택조합(엘리베이터=조합 책임). Leif 택시 2년. Oxenstierna가 Maja에게 쓰는 «fru revisor»는 한국어 '회계사 양반'.
