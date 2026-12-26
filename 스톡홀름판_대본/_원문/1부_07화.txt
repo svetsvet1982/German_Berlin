@@ -2,7 +2,7 @@ PART: 1
 EP: 7
 TITLE: Flickan med feber
 SUBTITLE: 열이 나는 아이 · 사건 4 도입, Södermalm의 작은 사무실
-META: 대사 120턴 · 난이도 B1 · 배경: 11월 마지막 주 어느 평일 오후부터 밤까지, Södermalm 사무실
+META: 대사 120턴 · 난이도 B1 · 배경: 11월 26일 목요일 오후부터 밤까지, Södermalm 사무실
 CAST: BIGGAN | 카페 사장 · Biggans (사무소 1층)
 CAST: JOHAN | 변호사 (M&A·규제 전문)
 CAST: DANIEL | 응급의학과 전문의
@@ -13,7 +13,7 @@ CAST: OXENSTIERNA | 부활한 스웨덴 제국 재상 (1583–1654)
 CAST: HAMMARSKJÖLD | 부활한 유엔 사무총장 (1905–1961)
 CAST: IOANA | 루마니아 출신 청소 노동자 · 미라의 엄마 (가상)
 CAST: MIRA | 다섯 살 아이 (가상)
-NOTE: ※ 스웨덴에서는 개인번호(personnummer)가 거의 모든 것의 열쇠입니다. 개인번호가 없으면 전자 신분증 BankID를 만들 수 없고, BankID가 없으면 의료 포털 1177에서 예약하기도, 동네 진료소(vårdcentral)에 등록하기도 어렵습니다. 루마니아에서 온 EU 시민 Ioana는 비공식 청소 일을 하고 있어 체류 요건을 증명하지 못해 아직 개인번호가 없습니다. 하지만 아이는 서류와 상관없이 진료를 받을 수 있어야 합니다. Hammarskjöld는 오늘 처음으로 되묻는 화법 «Och hur känns det för dig?»(그래서 당신은 어떻게 느끼나요?)를 선보입니다. 응급 상황에서는 서류보다 사람이 먼저입니다. 표현 초점: 증상·감정 표현 — feber, personnummer, vårdcentral, akut, känna sig.
+NOTE: ※ 스웨덴에서는 개인번호(personnummer)가 거의 모든 것의 열쇠입니다. 개인번호가 없으면 전자 신분증 BankID를 만들 수 없고, BankID가 없으면 의료 포털 1177에서 예약하기도, 동네 진료소(vårdcentral)에 등록하기도 어렵습니다. 루마니아에서 온 EU 시민 Ioana는 비공식으로 청소 일을 하고 있어 체류 요건을 증명할 수 없고, 그래서 아직 개인번호가 없습니다. 하지만 아이는 서류와 상관없이 진료를 받을 수 있어야 합니다. Hammarskjöld는 오늘 처음으로 되묻는 화법 «Och hur känns det för dig?»(그래서 당신은 어떻게 느끼나요?)를 선보입니다. 응급 상황에서는 서류보다 사람이 먼저입니다. 표현 초점: 증상·감정 표현 — feber, personnummer, vårdcentral, akut, känna sig.
 
 # 도입 — ETT FEBRIGT BARN
 BIGGAN: Daniel, kan du komma ner en stund? Det är en kvinna här i kaféet med ett litet barn, och hon ser helt desperat ut.
@@ -35,13 +35,13 @@ MIRA: Okej.
 DANIEL: Hon är varm, riktigt varm. Hur länge har hon haft feber?
 = 뜨겁네요, 꽤 뜨거워요. 열이 난 지 얼마나 됐어요?
 IOANA: Tre dagar nu. Först var det bara lite, men sedan blev det värre. Och hon har ont i örat, så hon gråter på natten och kan inte sova.
-= 이제 사흘이에요. 처음엔 조금이었는데, 그다음에 더 심해졌어요. 그리고 귀가 아프대서, 밤에 울고 잠을 못 자요.
+= 오늘로 사흘째예요. 처음엔 조금 나더니 점점 심해졌어요. 그리고 귀가 아프대서 밤에 울고 잠을 못 자요.
 ELSA: Ursäkta, har ni varit hos en läkare med henne?
 = 실례지만, 아이 데리고 의사한테 가 보셨어요?
 IOANA: Jag försökte. Jag gick till vårdcentralen, men kvinnan i luckan sa bara: inget personnummer, ingen tid. Hon tittade inte ens på Mira.
-= 해 봤어요. 진료소에 갔는데, 창구 여자분이 그냥 그랬어요: 개인번호 없으면, 예약 없다고. 미라를 쳐다보지도 않았어요.
+= 해 봤어요. 진료소에 갔는데, 창구 여자분은 그냥 개인번호 없으면 예약도 없다고만 했어요. 미라를 쳐다보지도 않았어요.
 JOHAN: Vad sa de exakt? Försök komma ihåg orden, om du kan.
-= 정확히 뭐라고 했어요? 할 수 있으면 그 말을 기억해 봐요.
+= 정확히 뭐라고 했어요? 가능하면 그 사람이 한 말 그대로 떠올려 봐요.
 IOANA: ”Ring 1177.” Så jag ringde, och jag väntade länge i telefonen. Men när någon svarade sa de att jag skulle logga in med BankID på nätet, och då kunde de hjälpa mig.
 = ‘1177에 전화하세요.’ 그래서 전화했고, 오래 기다렸어요. 근데 누가 받더니 인터넷에서 BankID로 로그인하라고, 그러면 도와줄 수 있다고 했어요.
 ELSA: Och utan personnummer får man inget BankID, eftersom banken måste veta vem man är.
@@ -69,10 +69,10 @@ DANIEL: Trettionio komma fyra.
 IOANA: Är det farligt?
 = 그거 위험해요?
 DANIEL: Det är högt, men siffran ensam skrämmer mig inte. Hon är vaken, hon pratar med oss och hon dricker. Det är bra tecken, allihop.
-= 높아요. 하지만 숫자만으론 겁나지 않아요. 깨어 있고, 우리랑 말하고, 마셔요. 다 좋은 신호예요.
+= 높아요. 하지만 숫자만으론 겁나지 않아요. 깨어 있고, 우리랑 말도 하고, 잘 마셔요. 다 좋은 신호예요.
 ELSA: Så det är inte så dåligt?
 = 그럼 그렇게 나쁘진 않은 거예요?
-DANIEL: Inte så dåligt just nu. Men hon behöver undersökas ordentligt, eftersom örat kan vara en inflammation som inte går över av sig själv.
+DANIEL: Inte så dåligt just nu. Men hon behöver undersökas ordentligt, eftersom det kan vara en inflammation i örat som inte går över av sig själv.
 = 지금은 그렇게 나쁘지 않아. 하지만 제대로 진찰은 받아야 해. 귀에 저절로 낫지 않는 염증이 있을 수 있거든.
 OXENSTIERNA: Ni säger ”inte så dåligt” som om det vore en diagnos, herr doktor. På min tid sade fältskären antingen att mannen skulle leva eller att han skulle dö.
 = ‘그렇게 나쁘지 않다’는 말을 진단처럼 하는군, 의사 양반. 내 시대엔 군의관이 그 사람이 살 거라든가 죽을 거라든가, 둘 중 하나만 말했네.
@@ -95,13 +95,13 @@ IOANA: Jag vet att det är fel. Men jag frågade överallt, och ingen ville ge m
 ELSA: Och utan jobb får man inget personnummer?
 = 그리고 일이 없으면 개인번호를 못 받고요?
 JOHAN: För en EU-medborgare är det ungefär så, ja. Om man ska stanna längre än tre månader måste man visa att man har rätt att bo här, till exempel genom ett jobb, studier eller tillräckligt med egna pengar. Och Skatteverket vill se papper på det.
-= EU 시민한테는 대략 그래. 석 달 넘게 머물려면 여기 살 권리가 있다는 걸 보여 줘야 해. 예를 들어 일자리, 학업, 아니면 충분한 자기 돈으로. 그리고 국세청은 그걸 서류로 보고 싶어 하지.
+= EU 시민한테는 대략 그래. 석 달 넘게 머물려면 여기 살 권리가 있다는 걸 보여 줘야 해. 예를 들면 일자리나 학업, 아니면 혼자 살 만큼 돈이 충분하다는 걸로. 그리고 국세청은 그걸 서류로 보고 싶어 하지.
 ELSA: Ännu en cirkel.
 = 또 동그라미네요.
 ANTON: Jag ritar den på whiteboarden. Inte som en matris. Som en cirkel.
 = 화이트보드에 그려 볼게. 매트릭스 말고. 동그라미로.
-MAJA: Det är faktiskt hjälpsamt, Anton. Jag skriver upp datumet.
-= 그건 사실 도움이 된다, 안톤. 날짜 적어 둘게.
+MAJA: Det där är faktiskt användbart, Anton. Jag skriver upp datumet.
+= 그건 진짜 쓸모 있네, 안톤. 날짜 적어 둘게.
 ANTON: Personnummer – BankID – vård – jobb – personnummer. Ser ni? Den slutar aldrig, man kommer alltid tillbaka till samma ruta.
 = 개인번호 – BankID – 진료 – 일자리 – 개인번호. 보여? 끝이 안 나. 늘 같은 칸으로 돌아와.
 MIRA: Mamma, vad ritar mannen?
@@ -119,21 +119,21 @@ BIGGAN: Nej, gumman. Det kittlas bara lite. Som en myra.
 DANIEL: Rött och svullet, och trumhinnan buktar ut. Det är nog öroninflammation, och med så hög feber i tre dagar behöver hon troligen antibiotika.
 = 빨갛고 부었고, 고막이 부풀어 있어요. 아마 중이염이에요. 사흘이나 열이 이렇게 높았으니 항생제가 필요할 것 같아요.
 IOANA: Kan du ge henne det? Nu?
-= 지금 줄 수 있어요?
-DANIEL: Inte här, tyvärr. Jag har inga läkemedel på ett kontor ovanför ett kafé, och jag kan inte skriva ut något utan journal. Hon behöver en riktig undersökning, där någon kan ta prover om det behövs.
-= 여기선 안 돼요, 미안해요. 카페 위층 사무실엔 약이 없고, 진료 기록 없이는 처방도 못 해요. 필요하면 검사도 할 수 있는 곳에서 제대로 진찰을 받아야 해요.
+= 그거 아이한테 줄 수 있어요? 지금요?
+DANIEL: Inte här, tyvärr. Här uppe på kontoret har jag inga läkemedel, och jag kan inte skriva ut något utan journal. Hon behöver en riktig undersökning, där någon kan ta prover om det behövs.
+= 여기선 안 돼요, 미안해요. 여기 위층 사무실엔 약이 없고, 진료 기록 없이는 처방도 못 해요. 필요하면 검사도 할 수 있는 곳에서 제대로 진찰을 받아야 해요.
 HAMMARSKJÖLD: God kväll. Biggan sa att jag skulle komma upp. Jag hoppas att jag inte stör, för jag förstår att det är mycket här i kväll.
 = 안녕하세요. 비간이 올라가 보라더군요. 오늘 밤 여기 일이 많은 것 같으니, 방해가 안 되면 좋겠습니다.
 ELSA: Herr Hammarskjöld! Välkommen. Vi har ett sjukt barn här, så ni får ursäkta röran.
 = 함마르셸드 님! 어서 오세요. 여기 아픈 아이가 있어서요, 어수선한 건 양해해 주세요.
 HAMMARSKJÖLD: Då ska jag vara tyst och lyssna. Det är det enda jag är bra på.
 = 그럼 조용히 듣겠습니다. 제가 잘하는 건 그것뿐이니.
-OXENSTIERNA: Dag. Fortfarande lika blygsam. Du ledde ju hela världen, och ändå talar du som en kyrkvaktmästare.
+OXENSTIERNA: Dag. Fortfarande lika blygsam. Ni ledde ju hela världen, och ändå talar ni som en kyrkvaktmästare.
 = 다그. 여전히 겸손하군. 자넨 온 세계를 이끌었는데도, 말하는 건 교회 관리인 같아.
 HAMMARSKJÖLD: Jag lyssnade på hela världen, Axel. Det är en skillnad.
 = 저는 온 세계의 이야기를 들었을 뿐이에요, 악셀. 그건 다르죠.
 JOHAN: Ioana, du kan gå till akuten. I Sverige ska barn få vård, med eller utan papper, och det gäller även barn som inte har något personnummer.
-= 요아나, 응급실에 갈 수 있어요. 스웨덴에선 아이들은 서류가 있든 없든 진료를 받아야 하고, 개인번호가 없는 아이도 마찬가지예요.
+= 요아나, 응급실에 갈 수 있어요. 스웨덴에서는 서류가 있든 없든 아이들은 진료를 받아야 하고, 개인번호가 없는 아이도 마찬가지예요.
 IOANA: Akuten? Nej. Där frågar de saker, och de skriver allt i datorn. Sen kommer någon och…
 = 응급실이요? 안 돼요. 거기선 이것저것 물어보고, 전부 컴퓨터에 적어요. 그다음엔 누가 와서…
 ELSA: Och vad?
@@ -153,7 +153,7 @@ HAMMARSKJÖLD: Och hur känns det för dig? Just nu?
 IOANA: För mig?
 = 저요?
 HAMMARSKJÖLD: Ja. Inte för Mira, och inte för vårdcentralen. För dig.
-= 네. 미라 말고, 진료소 말고. 당신.
+= 네. 미라 말고, 진료소 말고. 당신이요.
 IOANA: Jag är rädd. Jag har varit rädd i åtta månader, varje dag. Jag sover inte, för jag ligger och räknar pengar i huvudet. Jag städar andras fina hem, och mitt eget barn är sjukt, och jag kan inte ens ta henne till en läkare.
 = 무서워요. 8개월째 매일 무서워요. 잠을 못 자요, 누워서 머릿속으로 돈을 세니까요. 남의 좋은 집을 청소하는데, 제 아이는 아프고, 의사한테 데려가지도 못해요.
 BIGGAN: Gumman…
@@ -163,7 +163,7 @@ IOANA: Förlåt. Jag gråter aldrig. Inte framför Mira, för hon ska tro att ma
 MIRA: Mamma, du får gråta. Det sa fröken på förskolan, när en pojke grät för att han saknade sin pappa.
 = 엄마, 울어도 돼. 유치원 선생님이 그랬어. 어떤 남자애가 아빠가 보고 싶어서 울었을 때.
 HAMMARSKJÖLD: Hon har en klok fröken. Klokare än många diplomater jag har mött.
-= 현명한 선생님을 두었구나. 내가 만난 많은 외교관보다 현명하네.
+= 선생님이 현명하시네요. 제가 만나 본 많은 외교관보다 현명해요.
 ELSA: Ursäkta, herr Hammarskjöld, varför frågade ni så? Om hur det känns?
 = 실례지만, 함마르셸드 님, 왜 그렇게 물으셨어요? 어떻게 느끼냐고?
 HAMMARSKJÖLD: För att en rädd människa inte kan välja, hur många bra förslag man än ger henne. Rädslan tar all plats i huvudet. Därför först rädslan, och sedan besluten. Aldrig tvärtom.
@@ -175,8 +175,8 @@ HAMMARSKJÖLD: Inte i FN heller. Jag fick lära mig själv. Ofta för sent.
 
 # 절정 — FYRTIO GRADER
 MAJA: Daniel, hon skakar.
-= 다니엘, 애가 떨어.
-DANIEL: Jag mäter igen, en gång till. Fyrtio komma noll.
+= 다니엘, 애가 떨고 있어.
+DANIEL: Jag tar tempen en gång till. Fyrtio komma noll.
 = 다시 한 번 재 볼게. 40.0도.
 IOANA: Fyrtio! Gud.
 = 40도! 맙소사.
@@ -192,8 +192,8 @@ DANIEL: Till barnakuten på Sachsska, vid Södersjukhuset. Det är mitt sjukhus,
 = 쇠데르 병원에 있는 삭스카 소아 응급실로요. 제 병원이고, 거기 사람들을 알아요. 끝까지 같이 가고, 아이가 소아과 의사를 만날 때까지 안 떠날게요.
 IOANA: Och om de frågar efter personnummer?
 = 그리고 개인번호를 물어보면요?
-DANIEL: Då säger vi att hon inte har något. Och de ger henne ett reservnummer. Det gör de varje dag, flera gånger om dagen, för turister och för folk som just har flyttat hit.
-= 그럼 없다고 말하면 돼요. 그럼 임시 번호를 줘요. 매일, 하루에도 몇 번씩 하는 일이에요. 관광객이나 막 이사 온 사람들한테요.
+DANIEL: Då säger vi att hon inte har något. Då får hon ett reservnummer. Det gör de varje dag, flera gånger om dagen, för turister och för folk som just har flyttat hit.
+= 그럼 없다고 말하면 돼요. 그러면 임시 번호를 줘요. 매일, 하루에도 몇 번씩 하는 일이에요. 관광객이나 막 이사 온 사람들한테요.
 ELSA: Ursäkta, vad är ett reservnummer?
 = 실례지만, 임시 번호가 뭐예요?
 DANIEL: Ett nummer som sjukhuset gör själv, så att journalen fungerar och provsvaren hamnar på rätt person. Det är inget polisregister, bara ett sätt att hålla ordning.
@@ -216,14 +216,14 @@ BIGGAN: Ta filten med er, den får ni behålla. Och glöm inte Lupa.
 = 담요 가져가, 그냥 가져도 돼. 그리고 루파 잊지 마.
 MIRA: Följer vargen med?
 = 늑대도 같이 가?
-DANIEL: Vargen följer med. Vargar är bra på sjukhus, de är modiga.
-= 늑대도 같이 가. 늑대는 병원에서 잘 지내. 용감하거든.
-IOANA: Tack. Jag vet inte varför ni gör det här. Ni känner ju inte oss.
+DANIEL: Vargen följer med. Vargar är bra att ha på sjukhus, de är modiga.
+= 늑대도 같이 가. 늑대는 병원에 데려가기 딱 좋아. 용감하거든.
+IOANA: Tack. Jag vet inte varför ni gör det här. Ni känner oss ju inte.
 = 고마워요. 왜 이렇게까지 해 주시는지 모르겠어요. 저희를 알지도 못하시잖아요.
 HAMMARSKJÖLD: Ingen behöver veta varför. Det räcker att man gör det.
 = 아무도 이유를 알 필요는 없어요. 하는 걸로 충분하죠.
-OXENSTIERNA: Gå nu, herr doktor. Snabbt. Jag kan inte bära barn, men jag kan hålla dörren.
-= 이제 가게, 의사 양반. 빨리. 난 아이를 안지는 못해도, 문은 잡아 줄 수 있네.
+OXENSTIERNA: Gå nu, herr doktor. Snabbt. Jag förmår icke bära barnet, men jag kan hålla dörren.
+= 이제 가게, 의사 양반. 빨리. 난 아이를 안고 가지는 못해도, 문은 잡아 줄 수 있네.
 DANIEL: Tack, herr Oxenstierna.
 = 고마워요, 옥센셰르나 님.
 
@@ -232,7 +232,7 @@ ELSA: Klockan är tio. Har Daniel ringt? Jag har tittat på telefonen hela tiden
 = 열 시예요. 다니엘한테 전화 왔어요? 계속 휴대폰만 보고 있었어요.
 MAJA: Inte än. Tre timmar och tolv minuter sedan de åkte.
 = 아직. 떠난 지 3시간 12분.
-ANTON: Jag har gjort en ny cirkel medan vi väntade. Den här gången med en väg ut, en exit.
+ANTON: Jag har ritat en ny cirkel medan vi har väntat. Den här gången med en väg ut, en exit.
 = 기다리는 동안 새 동그라미를 그렸어. 이번엔 빠져나가는 길, 엑시트가 있는 걸로.
 ELSA: Var går vägen ut?
 = 빠져나가는 길은 어디예요?
@@ -240,7 +240,7 @@ ANTON: Jag vet inte än. Jag har bara ritat pilen.
 = 아직 몰라. 화살표만 그렸어.
 JOHAN: Det är ändå en början. Ett steg i taget.
 = 그래도 시작이야. 한 걸음씩.
-HAMMARSKJÖLD: Ni gjorde rätt i kväll, allihop. Ni lyssnade innan ni löste, och det är svårare än man tror, särskilt för kloka människor som redan har ett svar färdigt.
+HAMMARSKJÖLD: Ni gjorde rätt i kväll, allihop. Ni lyssnade innan ni försökte lösa något, och det är svårare än man tror, särskilt för kloka människor som redan har ett svar färdigt.
 = 오늘 밤 다들 잘하셨어요. 해결하기 전에 들었으니까요. 그건 생각보다 어려워요. 특히 이미 답을 준비해 둔 똑똑한 사람들한테는요.
 ELSA: Och hur känns det för er, herr Hammarskjöld?
 = 그럼 함마르셸드 님은 어떻게 느끼세요?
@@ -251,11 +251,11 @@ BIGGAN: Telefonen! Det är Daniel.
 MAJA: Sätt på högtalaren.
 = 스피커로 해.
 DANIEL: Öroninflammation, precis som vi trodde. Hon har fått antibiotika och sover nu med Lupa under armen. Febern går ner, och Ioana sitter bredvid henne och håller hennes hand.
-= 중이염이야, 우리가 생각한 대로. 항생제 맞고 지금 루파를 안고 자고 있어. 열은 내려가는 중이고, 요아나가 옆에 앉아서 손을 잡고 있어.
+= 중이염이야, 우리가 생각한 대로. 항생제를 받았고 지금 루파를 안고 자고 있어. 열은 내려가는 중이고, 요아나가 옆에 앉아서 손을 잡고 있어.
 ELSA: Åh, tack gode gud.
 = 아, 다행이다.
-DANIEL: Men hon behöver ett återbesök om några dagar. Och en vårdcentral som tar emot henne, och vaccinationerna hon har missat. Allt det där fungerar inte med ett reservnummer i längden, så de frågar efter ett riktigt nummer.
-= 근데 며칠 뒤에 재진이 필요해. 그리고 받아 줄 진료소랑, 놓친 예방접종도. 그런 건 임시 번호로는 오래 못 가니까, 진짜 번호를 물어봐.
+DANIEL: Men hon behöver ett återbesök om några dagar. Och en vårdcentral som tar emot henne, och vaccinationerna hon har missat. Inget av det där fungerar i längden med ett reservnummer, så de kommer att fråga efter ett riktigt nummer.
+= 근데 며칠 뒤에 재진이 필요해. 그리고 받아 줄 진료소랑, 놓친 예방접종도. 그런 건 임시 번호로는 오래 못 가니까, 진짜 번호를 물어볼 거야.
 JOHAN: Då är det mitt jobb i morgon. Jag ringer de första samtalen klockan åtta.
 = 그럼 그건 내일 내 일이야. 아침 8시에 첫 통화부터 할게.
 OXENSTIERNA: Ni sade ”i morgon” igen. Det ordet har jag hört ofta i det här huset, och sällan har det betytt att något faktiskt blev gjort.
