@@ -1,8 +1,8 @@
 PART: 1
 EP: 8
 TITLE: Ett nummer för Mira
-SUBTITLE: 미라를 위한 번호 · 사건 4 해결, Södermalm 사무실과 Järva
-META: 대사 120턴 · 난이도 B1 · 배경: 다음 날 아침, Södermalm 사무실과 Rinkeby의 지원 진료소
+SUBTITLE: 미라를 위한 번호 · 사건 4 해결, Södermalm 사무소와 Järva
+META: 대사 120턴 · 난이도 B1 · 배경: 다음 날 아침, Södermalm 사무소와 Rinkeby의 지원 진료소
 CAST: BIGGAN | 카페 사장 · Biggans (사무소 1층)
 CAST: JOHAN | 변호사 (M&A·규제 전문)
 CAST: DANIEL | 응급의학과 전문의
@@ -38,7 +38,7 @@ BIGGAN: Varsågod, Axel. Med en kanelbulle, den varmaste jag har.
 ELSA: Är ni sjuk, herr Oxenstierna? Ni har inte rört bullen.
 = 아프세요, 옥센셰르나 님? 번에 손도 안 대셨어요.
 OXENSTIERNA: Nej, mitt barn. Jag tänker.
-= 아니다, 얘야. 생각 중이네.
+= 아니네, 얘야. 생각 중이네.
 HAMMARSKJÖLD: Låt honom vara. Ibland behöver man en tyst morgon efter en lång natt, och i går var en mycket lång natt för oss alla.
 = 그냥 두세요. 긴 밤 뒤엔 가끔 조용한 아침이 필요하죠. 어젯밤은 우리 모두에게 아주 긴 밤이었으니까요.
 JOHAN: Okej. I dag har vi tre saker. Ett: Miras återbesök, så att vi vet att antibiotikan fungerar. Två: ett nummer, så att hon finns i systemet. Tre: Ioanas jobb, eftersom allt annat hänger på det.
@@ -79,7 +79,7 @@ ELSA: I Sverige vet skatten allt.
 = 스웨덴에선 세금이 모든 걸 아는군요.
 ANTON: Nästan. Skatten vet var du bor. Klarna vet vad du köper. Och Spotify vet vad du lyssnar på när du är ledsen.
 = 거의. 세금은 네가 어디 사는지 알고. 클라르나는 네가 뭘 사는지 알지. 그리고 스포티파이는 네가 슬플 때 뭘 듣는지 알고.
-MAJA: En krona? Nej. Klarna är svenska. Spotify också. Noll.
+MAJA: En krona? Nej. Klarna är svenskt. Spotify också. Noll.
 = 1크로나? 아니. 클라르나는 스웨덴 거야. 스포티파이도. 0.
 IOANA: Kan jag få ett samordningsnummer?
 = 저 조정번호 받을 수 있어요?
@@ -94,23 +94,23 @@ ELSA: Så cirkeln är kvar, även med ett nummer?
 JOHAN: Cirkeln är mindre. Det är skillnaden.
 = 동그라미가 작아진 거지. 그게 차이야.
 DANIEL: Och för Mira behöver vi inte vänta på något nummer alls. Hon kan få vård redan i dag, precis som alla andra barn i Stockholm.
-= 그리고 미라는 어떤 번호도 기다릴 필요 없어. 스톡홀름의 다른 모든 아이들처럼 오늘 바로 진료받을 수 있어.
+= 그리고 미라는 어떤 번호도 기다릴 필요가 없어요. 스톡홀름의 다른 모든 아이들처럼 오늘 바로 진료받을 수 있어요.
 IOANA: Var?
 = 어디서요?
 DANIEL: I Rinkeby. Det finns en mottagning där. Sjuksköterskor och läkare som jobbar med just det här, med människor som inte har papper eller som inte vet hur systemet fungerar.
 = 링케비에요. 거기 진료소가 하나 있어요. 바로 이런 일을 하는 간호사랑 의사들이요. 서류가 없거나 제도가 어떻게 돌아가는지 모르는 사람들을 돕는.
 ELSA: Rinkeby? Där du växte upp?
-= 링케비요? 당신이 자란 곳이요?
-DANIEL: Där jag växte upp. Jag gick förbi den varje dag till skolan, men jag visste aldrig vad de gjorde där inne.
+= 링케비요? 다니엘이 자란 곳이요?
+DANIEL: Där jag växte upp. Jag gick förbi den varje dag på väg till skolan, men jag visste aldrig vad de gjorde där inne.
 = 내가 자란 곳. 매일 학교 가는 길에 그 앞을 지나갔는데, 안에서 뭘 하는지는 전혀 몰랐어.
-HAMMARSKJÖLD: Det är märkligt hur vägar går i cirklar, inte sant? Man reser långt bort, och sedan finns det viktigaste runt hörnet hemma.
+HAMMARSKJÖLD: Det är märkligt hur vägar går i cirklar, inte sant? Man reser långt bort, och så fanns det viktigaste runt hörnet hemma.
 = 길이 동그라미를 그리며 돈다는 게 신기하지 않나요? 멀리 떠났는데, 가장 중요한 건 집 모퉁이에 있었던 거죠.
 ANTON: Inte bara Ioanas cirkel, alltså. Allas, på något sätt.
 = 그러니까 요아나의 동그라미만이 아니네요. 어떻게 보면 모두의 동그라미.
 MAJA: Och vad kostar det där? För henne, menar jag.
-= 그리고 거긴 얼마예요? 미라한테 말이야.
+= 그리고 거긴 얼마야? 미라한테는 말이야.
 DANIEL: För barn: ingenting. Det är regionens ansvar, och barn ska få samma vård oavsett papper.
-= 아이들은: 무료. 지역 당국의 책임이고, 아이들은 서류와 상관없이 똑같은 진료를 받아야 해.
+= 아이들은 무료야. 지역 당국의 책임이고, 아이들은 서류와 상관없이 똑같은 진료를 받아야 해.
 MAJA: Bra. Då behöver jag inte räkna.
 = 좋아. 그럼 계산 안 해도 되겠네.
 JOHAN: Det har du aldrig sagt förut.
@@ -123,20 +123,20 @@ NADIA: Daniel Haddad? Är det du? Lilla Daniel från Rinkebysvängen, som alltid
 = 다니엘 하다드? 너야? 계단에서 늘 너무 빨리 뛰던 링케비스벵엔의 꼬마 다니엘?
 DANIEL: Nadia! Du jobbar fortfarande här?
 = 나디아! 아직 여기서 일해요?
-NADIA: I tjugotvå år nu. Jag satte plåster på ditt knä när du var sju och hade cyklat rakt in i en lyktstolpe.
-= 이제 22년째야. 네가 일곱 살 때 자전거로 가로등에 들이받았을 때 무릎에 반창고 붙여 줬잖아.
+NADIA: I nästan trettio år nu. Jag satte plåster på ditt knä när du var sju och hade cyklat rakt in i en lyktstolpe.
+= 이제 거의 30년째야. 네가 일곱 살 때 자전거 타다 가로등을 들이받아서 내가 무릎에 반창고 붙여 줬잖아.
 ELSA: Han var sju en gång? Det är svårt att föreställa sig.
 = 이분도 일곱 살 때가 있었어요? 상상이 잘 안 되네요.
 NADIA: Han var den enda som aldrig grät. Han satt helt stilla och ville bara se hur plåstret fungerade, och sedan frågade han om han fick sätta ett på mig.
 = 유일하게 한 번도 안 운 애였어. 가만히 앉아서 반창고가 어떻게 붙는지만 보고 싶어 했지. 그러고는 나한테도 하나 붙여 봐도 되냐고 묻더라.
 DANIEL: Nadia, det här är Mira. Och hennes mamma Ioana.
 = 나디아, 이쪽은 미라예요. 그리고 엄마 요아나.
-NADIA: Hej Mira. Hej Ioana. Välkomna. Sätt er, ni har säkert väntat länge nog på saker. Här frågar vi inte om papper först.
+NADIA: Hej Mira. Hej Ioana. Välkomna. Sätt er, ni har säkert väntat nog på allt möjligt. Här frågar vi inte om papper först.
 = 안녕, 미라. 안녕하세요, 요아나. 어서 와요. 앉으세요, 이것저것 기다리는 건 이미 충분히 하셨을 테니까. 여기선 서류부터 묻지 않아요.
-IOANA: Om inte papper, vad frågar ni först då?
+IOANA: Om ni inte frågar om papper, vad frågar ni om först då?
 = 서류가 아니면, 그럼 뭘 먼저 물어요?
 NADIA: Hur mår ni? Och vad behöver ni? Resten löser vi efteråt.
-= 기분이 어떠세요? 그리고 뭐가 필요하세요? 나머지는 그다음에 해결해요.
+= 몸은 좀 어떠세요? 그리고 뭐가 필요하세요? 나머지는 그다음에 해결해요.
 HAMMARSKJÖLD: En klok ordning.
 = 현명한 순서군요.
 NADIA: Mira, får jag titta i örat? Med en liten lampa?
@@ -147,19 +147,19 @@ NADIA: Då vet du redan hur det känns.
 = 그럼 어떤 느낌인지 벌써 알겠네.
 MIRA: Okej. Men snabbt.
 = 알았어요. 근데 빨리요.
-NADIA: Det ser bättre ut. Trumhinnan är inte lika röd längre, så antibiotikan fungerar. Hon ska ta den alla dagarna, även om hon känner sig frisk. Återbesök om tio dagar.
-= 나아 보여요. 고막이 전만큼 빨갛지 않으니 항생제가 듣고 있어요. 다 나은 것 같아도 정해진 날까지 계속 먹여야 해요. 열흘 뒤에 재진해요.
+NADIA: Det ser bättre ut. Trumhinnan är inte lika röd längre, så antibiotikan fungerar. Hon ska ta hela kuren, även om hon känner sig frisk. Återbesök om tio dagar.
+= 나아 보여요. 고막이 전만큼 빨갛지 않으니 항생제가 듣고 있어요. 다 나은 것 같아도 끝까지 다 먹여야 해요. 열흘 뒤에 재진해요.
 IOANA: Och vaccinationerna? Hon fick dem i Rumänien när hon var liten. Men inte alla, för vi flyttade så mycket.
 = 그리고 예방접종은요? 어릴 때 루마니아에서 맞았어요. 근데 다는 아니에요. 이사를 너무 많이 다녀서요.
 NADIA: Har du hennes vaccinationskort med dig, eller något liknande papper?
 = 아이 예방접종 카드 가져오셨어요? 아니면 비슷한 서류라도요?
 IOANA: Här. På rumänska.
 = 여기요. 루마니아어로 돼 있어요.
-NADIA: Det går bra. Jag har en kollega som läser rumänska. Vi ser vad som saknas och jämför med det svenska programmet, och sedan får hon resten här.
+NADIA: Det går bra. Jag har en kollega som kan läsa rumänska. Vi ser vad som saknas och jämför med det svenska vaccinationsprogrammet, och sedan får hon resten här.
 = 괜찮아요. 루마니아어 읽는 동료가 있어요. 뭐가 빠졌는지 보고 스웨덴 접종 일정이랑 비교한 다음, 나머지는 여기서 맞으면 돼요.
 ELSA: Ursäkta, behöver hon ett nummer här?
 = 실례지만, 여기선 번호가 필요해요?
-NADIA: Hon får ett reservnummer. Det är bara för journalen, alltså för hennes egna anteckningar hos oss. Så att nästa läkare vet vad vi har gjort, vilka sprutor hon har fått och vilken medicin hon tar.
+NADIA: Hon får ett reservnummer. Det är bara för journalen, alltså för det vi skriver om henne hos oss. Så att nästa läkare vet vad vi har gjort, vilka sprutor hon har fått och vilken medicin hon tar.
 = 임시 번호를 받아요. 진료 기록용일 뿐이에요. 그러니까 우리가 아이에 대해 적어 두는 기록이요. 다음 의사가 우리가 뭘 했는지, 무슨 주사를 맞았는지, 무슨 약을 먹는지 알 수 있게요.
 IOANA: Och ingen ringer polisen? Ingen skickar våra namn vidare?
 = 그리고 아무도 경찰에 전화 안 해요? 우리 이름을 어디 넘기지도 않고요?
@@ -204,10 +204,10 @@ ANTON: Tove från Byggnads gav mig ett namn i går kväll. Ett städbolag i Kist
 IOANA: Med avtal? På riktigt?
 = 계약서랑요? 진짜로요?
 ANTON: Anställningsavtal, lön enligt avtal, semester och försäkring. Jag ringde i morse, innan någon av er var vaken. De vill träffa dig på torsdag.
-= 고용계약서, 협약에 따른 월급, 휴가, 보험까지. 오늘 아침에 너희 중 아무도 안 일어났을 때 전화했어. 목요일에 만나고 싶대.
+= 고용계약서, 협약에 따른 월급, 휴가, 보험까지요. 오늘 아침에 여기 아무도 일어나기 전에 전화했어요. 목요일에 만나고 싶대요.
 MAJA: Anton. Det var helt utan engelska. Jag räknade. Noll ord.
 = 안톤. 영어가 하나도 없었어. 내가 셌어. 0단어.
-ANTON: Jag har övat. Varje kväll. Med radio.
+ANTON: Jag har övat. Varje kväll. Med radion.
 = 연습했어. 매일 밤. 라디오 들으면서.
 DANIEL: Vilken kanal?
 = 무슨 채널?
@@ -216,13 +216,13 @@ ANTON: P1. Där pratar de långsamt och tydligt, och ingen avbryter någon.
 IOANA: Jag vet inte vad jag ska säga. I går hade jag ingenting, bara en sjuk dotter. I dag har Mira ett nummer och jag har en intervju.
 = 뭐라고 해야 할지 모르겠어요. 어제는 아픈 딸 말고는 아무것도 없었는데. 오늘은 미라한테 번호가 있고 저한텐 면접이 있어요.
 HAMMARSKJÖLD: Och hur känns det för dig nu, Ioana?
-= 그럼 지금은 어떻게 느끼나요, 요아나?
+= 그럼 지금은 어떤 기분인가요, 요아나?
 IOANA: Som om jag kan andas. För första gången på åtta månader.
 = 숨을 쉴 수 있을 것 같아요. 8개월 만에 처음으로.
 NADIA: Det är det bästa jag har hört på hela veckan, och det har varit en lång vecka här.
 = 이번 주에 들은 말 중에 제일 좋네요. 여기선 정말 긴 한 주였거든요.
-ELSA: Personnummer, BankID, vård, jobb. Förut gick pilarna runt, runt, eftersom man behövde det ena för att få det andra. Och nu går pilen ut ur cirkeln.
-= 개인번호, BankID, 진료, 일자리. 전에는 하나를 얻으려면 다른 하나가 필요해서 화살표가 빙글빙글 돌기만 했죠. 그리고 이제 화살표가 동그라미 밖으로 나가요.
+ELSA: Personnummer, BankID, vård, jobb. Förut gick pilarna runt, runt, eftersom man behövde det ena för att få det andra. Men nu går pilen ut ur cirkeln.
+= 개인번호, BankID, 진료, 일자리. 전에는 하나를 얻으려면 다른 하나가 필요해서 화살표가 빙글빙글 돌기만 했죠. 근데 이제 화살표가 동그라미 밖으로 나가요.
 ANTON: Jag ritar om den i kväll. Med nya pilar.
 = 오늘 밤에 다시 그릴게. 새 화살표로.
 JOHAN: Med en pil som pekar på torsdag.
@@ -233,8 +233,8 @@ BIGGAN: Välkomna tillbaka! Jag har julmust till alla, och pepparkakor till den 
 = 다들 어서 와! 율무스트 다 줄게. 원하는 사람은 생강 쿠키도.
 MIRA: Vad är julmust?
 = 율무스트가 뭐예요?
-ELSA: Det är en brun läsk som man bara dricker i december. Den smakar… jul.
-= 12월에만 마시는 갈색 탄산음료야. 맛이… 크리스마스 맛이야.
+ELSA: Det är en brun läsk som man mest dricker i december. Den smakar… jul.
+= 주로 12월에 마시는 갈색 탄산음료야. 맛이… 크리스마스 맛이야.
 MIRA: Jul smakar sött.
 = 크리스마스는 달아요.
 BIGGAN: Skål för Mira!
@@ -249,20 +249,20 @@ OXENSTIERNA: Jag hade elva barn, Elsa. Sex av dem dog innan de blev vuxna. Feber
 = 난 자식이 열하나였네, 엘사. 그중 여섯은 어른이 되기 전에 죽었지. 대개는 열병으로, 때로는 온 나라의 어떤 의사도 고치지 못한 기침으로. 우린 기도하고, 군의를 부르고, 기다렸지. 그러고 나서 땅을 팠네.
 ELSA: Åh. Det visste jag inte.
 = 아. 몰랐어요.
-OXENSTIERNA: I går när flickan skakade tänkte jag på dem. Hela natten. Jag satt vid fönstret och räknade deras namn, ett efter ett.
+OXENSTIERNA: I går, när flickan skakade, tänkte jag på dem. Hela natten. Jag satt vid fönstret och räknade deras namn, ett efter ett.
 = 어제 그 아이가 떨 때 그 애들 생각이 났네. 밤새도록. 창가에 앉아 그 애들 이름을 하나씩 세었지.
 HAMMARSKJÖLD: Därför var han tyst, Elsa.
 = 그래서 조용했던 거예요, 엘사.
-OXENSTIERNA: Ert land har gjort något jag aldrig kunde, fast jag styrde riket i mer än fyrtio år. Det låter barn med feber bli friska, även barn vars föräldrar inte har ett enda papper.
-= 당신들 나라는 내가 사십 년 넘게 나라를 다스리고도 끝내 못 한 일을 해냈네. 열이 나는 아이를 낫게 하지. 부모에게 서류 한 장 없는 아이까지도.
-DANIEL: Inte alltid, herr Oxenstierna. Men oftare och oftare.
+OXENSTIERNA: Ert land har gjort något jag aldrig kunde, fast jag styrde riket i mer än fyrtio år. Det ser till att barn med feber blir friska, även barn vars föräldrar icke har ett enda papper.
+= 그대들의 나라는 내가 사십 년 넘게 나라를 다스리고도 끝내 못 한 일을 해냈네. 열이 나는 아이를 낫게 하지. 부모에게 서류 한 장 없는 아이까지도.
+DANIEL: Inte alltid, herr Oxenstierna. Men allt oftare.
 = 늘 그런 건 아니에요, 옥센셰르나 님. 하지만 점점 더 자주요.
 OXENSTIERNA: Det räcker. Det är mer än en kansler kan begära.
-= 그거면 충분하네. 재상이 바랄 수 있는 것 이상이야.
+= 그거면 충분하네. 재상이 바랄 수 있는 것 이상일세.
 MIRA: Farbror, vill du ha min julmust? Du ser ledsen ut.
 = 할아버지, 제 율무스트 드실래요? 슬퍼 보여요.
 OXENSTIERNA: Tack, lilla vän. Jag tar en klunk. Bara en.
 = 고맙구나, 꼬마 친구. 한 모금만 마시마. 딱 한 모금.
 BIGGAN: Regel fyra då. Barn först. Papper sen.
 = 그럼 규칙 4번. 아이가 먼저. 서류는 나중.
-NEXT: 1부 9화 — «Änkan på femte våningen»(5층의 미망인) — ‘은행 보안팀’이라는 전화에 BankID로 인증해 평생 모은 돈을 잃은 81세 Ulla-Britt가 찾아온다. 양복 입은 낯선 여성 Ingrid Falk가 나타나 돈의 흐름을 봐 주겠다고 한다.
+NEXT: 1부 9화 — «Änkan på femte våningen»(6층의 미망인) — ‘은행 보안팀’이라는 전화에 BankID로 인증해 평생 모은 돈을 잃은 81세 Ulla-Britt가 찾아온다. 양복 입은 낯선 여성 Ingrid Falk가 나타나 돈의 흐름을 봐 주겠다고 한다.
