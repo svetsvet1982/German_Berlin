@@ -10,7 +10,7 @@
 @cast HELENE | 헬레네 브란트 (59) · 편집장
 @cast KATRIN | 카트린 볼니 박사 (52) · 변호사
 @cast TOBI | 토비 레베르크 (37) · 관리인으로 잠입 중 (전화)
-@cast LINDEMANN | 페트라 린데만 (57) · 구청 도시개발 담당 구청 의원(Bezirksstadträtin)
+@cast LINDEMANN | 페트라 린데만 (57) · 구청 도시개발 담당 국장(Bezirksstadträtin)
 @cast BRENNER | 홀거 브레너 (52) · 구청 주택과 팀장
 @note ※ 구청의 선매권(Vorkaufsrecht): 주거환경 보호구역에서 건물이 팔리면 구청이 일정 기간 안에 그 건물을 대신 사들일 수 있습니다. 매수인은 '회피 합의서(Abwendungsvereinbarung)'에 서명해 세입자 보호를 약속하고 선매를 피할 수 있습니다. 2021년 연방행정법원 판결 이후 선매권의 행사 범위는 크게 좁아졌습니다. 베딩은 행정구역상 미테 구(Bezirk Mitte)에 속합니다.
 @note ※ 표현 초점: Vorkaufsrecht · Abwendungsvereinbarung · Milieuschutz · Frist · geschwärzt · Metadaten · Bezirksstadträtin · Akteneinsicht
@@ -206,7 +206,7 @@ JAN: Ich weiß. Deshalb gehen wir morgen hin. Und fragen.
 HELENE: Wohin?
 > 어디로요?
 JAN: In die Bezirksverordnetenversammlung. Die Stadträtin für Stadtentwicklung ist dort. Öffentliche Sitzung.
-> 구 의회요. 도시개발 담당 구청 의원이 거기 나와요. 공개 회의예요.
+> 구 의회요. 도시개발 담당 국장이 거기 나와요. 공개 회의예요.
 HELENE: Gut. Aber du stellst Fragen, keine Anklagen.
 > 좋아요. 대신 질문만 해요, 고발하지 말고.
 
@@ -214,7 +214,7 @@ HELENE: Gut. Aber du stellst Fragen, keine Anklagen.
 LINDEMANN: Sie sind von Spreewerk? Die Sitzung ist gleich vorbei. Ich habe fünf Minuten.
 > 슈프레베르크에서 오셨다고요? 회의가 곧 끝나요. 5분 있어요.
 JAN: Danke, Frau Lindemann. Es geht um Gerichtstraße 61. Und um eine Abwendungsvereinbarung vom März 2025.
-> 고맙습니다, 린데만 의원님. 게리히트슈트라세 61번지 건이에요. 그리고 2025년 3월의 회피 합의서요.
+> 고맙습니다, 린데만 국장님. 게리히트슈트라세 61번지 건이에요. 그리고 2025년 3월의 회피 합의서요.
 LINDEMANN: Gerichtstraße 61. Ja, ich erinnere mich. Wir haben das Vorkaufsrecht geprüft. Der Käufer hat unterschrieben. Ein Erfolg für die Mieter.
 > 게리히트슈트라세 61번지. 네, 기억나요. 선매권을 검토했고, 매수인이 서명했죠. 세입자들한테는 성과였어요.
 JAN: In der Vereinbarung steht: zwanzig Jahre keine Umwandlung.
@@ -222,7 +222,7 @@ JAN: In der Vereinbarung steht: zwanzig Jahre keine Umwandlung.
 LINDEMANN: Richtig. Das ist Standard.
 > 맞아요. 그게 표준이에요.
 JAN: Im September 2025 hat Ihr Amt eine Umwandlung für dasselbe Haus genehmigt.
-> 2025년 9월에 의원님 부서가 같은 건물의 전환을 허가했어요.
+> 2025년 9월에 국장님 부서가 같은 건물의 전환을 허가했어요.
 LINDEMANN: Das… das kann nicht sein.
 > 그건… 그럴 리가 없어요.
 LEON: Hier ist das Dokument. Aus unserer IFG-Anfrage.
@@ -234,7 +234,7 @@ JAN: Wer unterschreibt solche Genehmigungen?
 LINDEMANN: Normalerweise der Fachbereich. Bei Konflikten gehen sie über meinen Tisch. Diese hier nicht.
 > 보통은 해당 부서가 해요. 문제가 있는 건 제 책상을 거치고요. 이건 안 거쳤어요.
 BRENNER: Frau Lindemann? Alles in Ordnung? Kann ich helfen?
-> 린데만 의원님? 괜찮으세요? 제가 도와드릴까요?
+> 린데만 국장님? 괜찮으세요? 제가 도와드릴까요?
 LINDEMANN: Herr Brenner. Gut, dass Sie da sind. Das ist Herr Brenner, Leiter unseres Fachbereichs Wohnen.
 > 브레너 씨. 마침 잘 왔네요. 이쪽은 브레너 씨, 우리 주택과 팀장이에요.
 BRENNER: Holger Brenner. Freut mich. Ich lese Spreewerk gern. Gute Arbeit, wirklich.
@@ -272,7 +272,7 @@ MIRA: Wer kannte die Termine der internen Besprechungen? Laut Organigramm drei P
 HELENE: Welche?
 > 누구요?
 MIRA: Frau Lindemann, die Stadträtin. Herr Brenner, der Fachbereichsleiter. Und Frau Sevgi Aktaş, die Sachbearbeiterin für Vorkaufsrechte.
-> 구청 의원 린데만 씨. 팀장 브레너 씨. 그리고 선매권 담당 실무자 세브기 악타쉬 씨.
+> 도시개발 국장 린데만 씨. 팀장 브레너 씨. 그리고 선매권 담당 실무자 세브기 악타쉬 씨.
 LEON: Und wer bekam die E-Mail von Herrn Demir über die Mieterversammlung?
 > 그럼 세입자 모임에 관한 데미르 씨 이메일은 누가 받았어요?
 MIRA: «An die zuständige Stelle weitergeleitet.» Zuständig für Mieterberatung im Milieuschutz ist… der Fachbereich Wohnen.
@@ -284,7 +284,7 @@ HELENE: Oder jemand, den wir nicht kennen. Eine Sekretärin. Ein Praktikant. Ein
 JAN: Richtig. Drei Namen sind keine Antwort. Sie sind nur eine Frage.
 > 맞아요. 이름 세 개는 답이 아니에요. 질문일 뿐이죠.
 LEON: Und Frau Lindemann? Können wir ihr vertrauen?
-> 그럼 린데만 의원님은요? 믿어도 될까요?
+> 그럼 린데만 국장님은요? 믿어도 될까요?
 HELENE: Sie war überrascht. Oder sie ist eine gute Schauspielerin.
 > 놀란 것 같았어요. 아니면 연기를 잘하는 거고요.
 JAN: Sie hat gesagt: «Ich will das selbst verstehen.» Das sagen Täter normalerweise nicht.

@@ -4,7 +4,7 @@
 @sub 끝까지 묻다 · 시리즈 최종화
 @info 대사 150턴 · 난이도 C1 · 배경: 2029년 6월, 슈체친의 묘지, 모아비트 형사 법원 앞, 엘케네 선술집(Spreewerk 재창립 파티), 엘케네 뒷방 편집국
 @cast JAN | 얀 코발치크 (46) · 기자
-@cast BEHRENS | 잉그리트 베렌스 (54) · 내무 행정청 국장, 공익 제보자
+@cast BEHRENS | 잉그리트 베렌스 (55) · 내무 행정청 국장, 공익 제보자
 @cast ZOFIA | 조피아 노비츠카 (19) · 마렉의 딸
 @cast DANA | 다나 슈스터 (49) · LKA 수사관
 @cast KATRIN | 카트린 볼니 박사 (53) · 변호사
@@ -19,7 +19,7 @@
 @cast KEVIN | 케빈 (20) · 정비 직업 훈련생 (베를린 사투리)
 @cast KEMAL | 케말 (61) · 슈페티 주인 (베를린 사투리)
 @cast KASPER | 루벤 카스퍼 (44) · 전 Thal & Partner 지배인
-@cast LOTTE | 로테 카스퍼 (9) · 카스퍼의 딸
+@cast LOTTE | 로테 카스퍼 (10) · 카스퍼의 딸
 @cast WEBER | 베버 박사 (64) · 재단 이사장
 @cast THAL | 막시밀리안 탈 박사 (66) · Thal & Partner 전 대표, 재판 중
 @note ※ 시리즈 최종화. 몇 달 뒤. 연방검찰과 검찰의 수사, 잔트만 기소, 서클 인사들의 사퇴와 수사가 이어지지만 탈은 아직 재판 중이고 결말은 열려 있다. 얀은 마렉의 딸과 함께 슈체친의 묘지를 찾는다. Spreewerk는 독자들이 소유하는 협동조합으로 다시 태어나고, 엘케네 선술집에서 재창립 파티가 열린다. 헬레네는 편집장 자리를 미라에게 넘긴다. 마지막 장면에서 새 제보 메일이 도착한다. 인물·사건 가상.
@@ -29,8 +29,8 @@
 # 콜드 오픈 — STETTIN, FRIEDHOF, VORMITTAG
 ZOFIA: Hier. Reihe vierzehn. Papa liegt neben meiner Großmutter. Sie hat ihn nie nach Berlin gehen lassen wollen.
 > 여기예요. 14열. 아빠는 할머니 옆에 누워 있어요. 할머니는 아빠가 베를린에 가는 걸 절대 원하지 않았어요.
-JAN: Ich habe zwölf Jahre gebraucht, um herzukommen. Es tut mir leid, Zofia.
-> 여기 오는 데 12년이 걸렸어요. 미안해요, 조피아.
+JAN: Ich habe dreizehn Jahre gebraucht, um herzukommen. Es tut mir leid, Zofia.
+> 여기 오는 데 13년이 걸렸어요. 미안해요, 조피아.
 ZOFIA: Sie haben mir jedes Jahr eine Karte geschrieben. Zum vierundzwanzigsten März. Ohne Absender. Mama hat sie alle aufgehoben. Wir wussten, dass sie von Ihnen sind. Wegen der Schrift. Wie ein Arzt.
 > 해마다 카드를 보내 주셨잖아요. 3월 24일에. 발신인 없이. 엄마가 전부 보관했어요. 당신 거라는 거 알았어요. 글씨 때문에. 의사 글씨 같아서.
 JAN: Ich wusste nicht, was ich sonst tun sollte.

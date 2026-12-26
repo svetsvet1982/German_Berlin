@@ -18,7 +18,7 @@
 @cast OLSZEWSKI | 타데우시 올셰프스키 (80) · 세입자
 @cast DEMIR | 외머 데미르 (55) · 키오스크 주인
 @cast BRÜCKNER | 하인츠 브뤼크너 (71) · 은퇴한 세무사
-@cast LINDEMANN | 페트라 린데만 (57) · 구청 도시개발 담당 의원
+@cast LINDEMANN | 페트라 린데만 (57) · 구청 도시개발 담당 국장(Bezirksstadträtin)
 @cast PAULA | 파울라 (23) · 4층 단기 세입자
 @cast ALLE | 모두
 @note ※ 1부 마지막 화입니다. 탐사보도는 모든 것을 해결하지 못합니다. 이 화는 '무엇을 바꿨고 무엇을 못 바꿨는지'를 솔직하게 정리하는 것으로 끝납니다. 베를린의 건배사 «Uff dit Haus!»는 엘케식 표현으로 '이 집을 위하여!'라는 뜻입니다.
@@ -159,7 +159,7 @@ JAN: Gute Politikerinnen kommen immer wieder. Wie gute Journalisten.
 LINDEMANN: Herr Kowalczyk. Herr Fischer. Ich wusste, dass Sie hier sind.
 > 코발치크 씨. 피셔 씨. 여기 계실 줄 알았어요.
 JAN: Frau Lindemann. Wie geht es Ihnen?
-> 린데만 의원님. 어떻게 지내세요?
+> 린데만 국장님. 어떻게 지내세요?
 LINDEMANN: Anstrengend. Ich habe ein neues Vier-Augen-Prinzip eingeführt. Keine Genehmigung mehr ohne zwei Unterschriften.
 > 고단해요. 새로운 '4개의 눈' 원칙을 도입했어요. 이제 서명 두 개 없이는 어떤 허가도 안 나가요.
 LEON: Vier Augen. Wie bei der Kanarienvogel-Falle. Nur ohne Vogel.

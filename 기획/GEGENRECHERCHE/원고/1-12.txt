@@ -4,7 +4,7 @@
 @sub 구청에서 누가 말하나 · 1월 마지막 주, 세 개의 날짜와 봉인된 봉투
 @info 대사 150턴 · 난이도 B1+ · 배경: 11화 다음 날부터 일주일, 선술집 «Zum letzten Groschen»(아침 7시), Spreewerk 편집국, Gerichtstraße 61
 @cast JAN | 얀 코발치크 (45) · 탐사팀장
-@cast LINDEMANN | 페트라 린데만 (57) · 구청 도시개발 담당 의원
+@cast LINDEMANN | 페트라 린데만 (57) · 구청 도시개발 담당 국장(Bezirksstadträtin)
 @cast ELKE | 엘케 푸쉬 (66) · 선술집 주인
 @cast HELENE | 헬레네 브란트 (59) · 편집장
 @cast KATRIN | 카트린 볼니 박사 (52) · 변호사
@@ -27,7 +27,7 @@ ELKE: Jan, da sitzt 'ne Dame im Mantel. Seit halb sieben. Die trinkt Tee. In mei
 = Jan, da sitzt eine Dame im Mantel. Seit halb sieben. Die trinkt Tee. In meiner Kneipe!
 > 얀, 저기 외투 입은 부인이 앉아 있어. 여섯 시 반부터. 차를 마셔. 우리 선술집에서!
 JAN: Frau Lindemann? Sie hier?
-> 린데만 의원님? 여기 웬일이세요?
+> 린데만 국장님? 여기 웬일이세요?
 LINDEMANN: Ich wollte Sie nicht im Rathaus treffen. Und nicht in Ihrer Redaktion. Ihre Wirtin hat mir gesagt, Sie kommen jeden Morgen.
 > 구청에서 만나고 싶지 않았어요. 편집국에서도요. 주인분이 매일 아침 오신다고 하더라고요.
 ELKE: Ick hab jar nischt jesagt! Die hat jefragt, und ick hab jenickt.
@@ -49,7 +49,7 @@ JAN: Und wer kennt die Termine der Besprechungen zum Vorkaufsrecht?
 LINDEMANN: Drei. Ich, Herr Brenner, Frau Aktaş. Ich weiß, was Sie denken. Ich denke es auch.
 > 세 명이요. 저, 브레너 씨, 악타쉬 씨. 무슨 생각하시는지 알아요. 저도 같은 생각이에요.
 JAN: Frau Lindemann, warum erzählen Sie das ausgerechnet einem Journalisten?
-> 린데만 의원님, 왜 하필 기자한테 이런 얘기를 하세요?
+> 린데만 국장님, 왜 하필 기자한테 이런 얘기를 하세요?
 LINDEMANN: Weil Sie es zuerst gesehen haben. Und weil ich nicht weiß, wem ich in meinem eigenen Haus noch trauen kann.
 > 당신이 먼저 봤으니까요. 그리고 우리 구청 안에서 누굴 더 믿어야 할지 모르겠으니까요.
 
@@ -79,7 +79,7 @@ JAN: Tobi hört, was Marco sagt. Wenn Marco von einem bestimmten Termin redet, w
 KATRIN: Moment. Wer stellt die Falle? Wer erfindet die falschen Termine?
 > 잠깐. 함정은 누가 놓는데? 가짜 날짜는 누가 지어내고?
 JAN: Frau Lindemann. Es ist ihre Behörde. Sie darf ihren Mitarbeitern Termine nennen. Auch falsche, für eine interne Prüfung.
-> 린데만 의원님이요. 그분 관청이잖아요. 자기 직원들한테 날짜를 알려 줄 수 있죠. 내부 조사를 위해서라면 가짜 날짜도요.
+> 린데만 국장님이요. 그분 관청이잖아요. 자기 직원들한테 날짜를 알려 줄 수 있죠. 내부 조사를 위해서라면 가짜 날짜도요.
 KATRIN: Und wir?
 > 그럼 우리는?
 JAN: Wir beobachten nur. Was Tobi bei der Arbeit sowieso hört.
@@ -89,7 +89,7 @@ KATRIN: Das ist eine dünne Linie, Jan. Wenn wir die Falle mitplanen, sind wir T
 HELENE: Und eine Redaktion, die für eine Behörde ermittelt, ist nicht mehr unabhängig.
 > 그리고 관청을 위해 조사하는 편집국은 더 이상 독립적이지 않아요.
 JAN: Dann planen wir nichts mit. Frau Lindemann macht ihre Falle allein. Wir sagen ihr nur, dass Tobi bei Spreeblick zuhört. Nein, nicht mal das.
-> 그럼 아무것도 같이 짜지 말죠. 린데만 의원님은 혼자 함정을 놓고. 우린 토비가 슈프레블릭에서 듣고 있다는 것만 말하고. 아니, 그것조차 말하지 말죠.
+> 그럼 아무것도 같이 짜지 말죠. 린데만 국장님은 혼자 함정을 놓고. 우린 토비가 슈프레블릭에서 듣고 있다는 것만 말하고. 아니, 그것조차 말하지 말죠.
 HELENE: Nicht mal das. Tobi bleibt geheim. Auch für sie.
 > 그것조차 안 돼요. 토비는 비밀로 남아요. 그분한테도.
 LEON: Aber wie wissen wir dann, welchen Termin sie wem gesagt hat?
@@ -131,7 +131,7 @@ JAN: Das darf ich Ihnen nicht sagen. Quellenschutz.
 LINDEMANN: Verstehe. Ich mache meine Arbeit, Sie machen Ihre.
 > 알겠어요. 저는 제 일을 하고, 당신은 당신 일을 하는 거죠.
 JAN: Genau so. Und, Frau Lindemann: Falls eine Begehung wirklich nötig ist, wegen der Heizung… dann wäre das kein Schaden.
-> 바로 그거예요. 그리고 의원님, 혹시 난방 때문에 정말로 점검이 필요하다면… 그것도 나쁘진 않겠죠.
+> 바로 그거예요. 그리고 국장님, 혹시 난방 때문에 정말로 점검이 필요하다면… 그것도 나쁘진 않겠죠.
 LINDEMANN: Glauben Sie mir, Herr Kowalczyk: Die Bauaufsicht kommt. Ganz echt. Am Freitag. Das ist mein vierter Termin. Den kennt niemand.
 > 제 말 믿으세요, 코발치크 씨. 건축 감독관은 와요. 진짜로요. 금요일에. 그게 제 네 번째 날짜예요. 아무도 몰라요.
 LEON: Sie hat einen echten Termin gemacht?
@@ -323,7 +323,7 @@ KATRIN: Eine Woche. Das ist fair.
 JAN: Und die Kanarienvogel-Falle? Schreiben wir darüber?
 > 그럼 카나리아 함정은요? 그것도 써요?
 HELENE: Darüber entscheidet Frau Lindemann. Es ist ihre Falle. Wir schreiben nur, was wir selbst beobachtet haben.
-> 그건 린데만 의원님이 정해요. 그분 함정이니까. 우린 우리가 직접 본 것만 써요.
+> 그건 린데만 국장님이 정해요. 그분 함정이니까. 우린 우리가 직접 본 것만 써요.
 TOBI: Und ick? Wann komm ick raus?
 = Und ich? Wann komme ich raus?
 > 그럼 난? 나는 언제 빠져?
@@ -345,7 +345,7 @@ BRENNER: Herr Kowalczyk. Hier ist Holger Brenner. Sie haben meine Karte, ich hab
 JAN: Herr Brenner. Woher haben Sie meine private Nummer?
 > 브레너 씨. 제 개인 번호는 어디서 아셨어요?
 BRENNER: Das ist nicht wichtig. Hören Sie mir zu. Ich weiß, dass Frau Lindemann mir einen falschen Termin genannt hat.
-> 그건 중요하지 않아요. 제 말 들어 보세요. 린데만 의원님이 저한테 가짜 날짜를 알려 줬다는 거 알아요.
+> 그건 중요하지 않아요. 제 말 들어 보세요. 린데만 국장님이 저한테 가짜 날짜를 알려 줬다는 거 알아요.
 JAN: Woher wissen Sie das?
 > 그걸 어떻게 아세요?
 BRENNER: Weil die Bauaufsicht am Freitag kam. Nicht am Dienstag. Ich bin nicht dumm.
