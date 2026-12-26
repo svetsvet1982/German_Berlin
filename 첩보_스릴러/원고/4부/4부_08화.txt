@@ -16,7 +16,7 @@ MIRA | 『Berliner Abendpost』 기자 · 37세 (전화)
 #INTRO
 ※ 카트린은 빈의 국경 다리에서 맞교환을 거부하고 독일에 남았습니다. 지금은 리히텐베르크 교도소에서 재판을 기다리고 있습니다. 그런데 갑자기 카를스루에로 이감하라는 지시가 나왔습니다. 호송은 경찰이 아니라 민간 경비업체가 맡고, 경로는 고속도로가 아닌 벨리츠 근처 국도입니다. 그 커브에는 운전자 없는 트럭이 시동을 건 채 서 있었습니다. BfV는 경찰이 아니라서 누구도 체포하거나 멈춰 세울 수 없습니다. 아일린이 쓸 수 있는 길은 단 하나, 보호를 요청한 사람을 보호하는 것입니다. 야콥과 카트린은 함부르크 이후 처음으로 단둘이 오래 이야기합니다. 처음에는 카트린이 Sie를 쓰지만, 둘은 결국 du로 돌아갑니다. 표현 초점: 화해와 증언 — verzeihen, Schuld, aussagen, Wort halten, sich stellen, Kronzeugin.
 #SECTION 도입 — SECHS UHR, ALFREDSTRASSE
-BENDER: Bender an Demir, der Transporter verlässt gerade das Tor, ein weißer Kastenwagen mit dem Aufdruck „Securo Logistik".
+BENDER: Bender an Demir, der Transporter verlässt gerade das Tor, ein weißer Kastenwagen mit dem Aufdruck „Securo Logistik“.
 = 벤더가 데미르에게. 호송차가 지금 정문을 나갑니다. '세쿠로 로지스틱'이라고 적힌 흰색 승합차입니다.
 AYLIN: Verstanden, Bender, und sag mir bitte sofort, wie viele Leute in dem Wagen sitzen.
 = 알았어, 벤더. 그 차에 몇 명이 타고 있는지 바로 말해 줘.
@@ -73,7 +73,7 @@ FAHRER: Die Landstraße ist gesperrt, und ich habe meine Zentrale angerufen, abe
 = 국도가 통제됐어요. 본부에 전화했는데 한 시간째 아무도 안 받아요.
 AYLIN: Wer hat Ihnen diesen Auftrag eigentlich gegeben, Ihre eigene Firma oder jemand anderes?
 = 이 일은 대체 누가 맡겼어요? 회사가요, 아니면 다른 누가요?
-FAHRER: Es war eine Behörde, die sich „Koordinierungsstelle" nennt, und mehr weiß ich nicht, außer dass die Bezahlung gut und der Vertrag kurz war.
+FAHRER: Es war eine Behörde, die sich „Koordinierungsstelle“ nennt, und mehr weiß ich nicht, außer dass die Bezahlung gut und der Vertrag kurz war.
 = '조정 담당 부서'라는 관청이었어요. 보수가 좋고 계약이 짧았다는 것 말고는 아무것도 몰라요.
 AYLIN: Darf ich Ihnen ein Foto zeigen, das gestern an der Kurve bei Beelitz aufgenommen wurde?
 = 어제 벨리츠 근처 커브에서 찍힌 사진 한 장 보여 드려도 될까요?
@@ -120,7 +120,7 @@ AYLIN: Niemand befreit hier irgendjemanden, Frau Lorenz, denn Sie müssen nur ei
 = 여기서 아무도 누굴 빼내지 않아요, 로렌츠 씨. 당신이 한 문장만 크고 분명하게 말하면 돼요.
 KATRIN: Und welcher Satz soll das sein, der plötzlich alles ändert?
 = 갑자기 모든 걸 바꿔 놓는다는 그 문장이 대체 뭔데요?
-AYLIN: Der Satz lautet „Ich bitte um Schutz", denn dann sind Sie eine gefährdete Zeugin, und ich bin für Sie zuständig.
+AYLIN: Der Satz lautet „Ich bitte um Schutz“, denn dann sind Sie eine gefährdete Zeugin, und ich bin für Sie zuständig.
 = "보호를 요청합니다." 그 문장이면 당신은 위험에 처한 증인이 되고, 내가 당신 담당이 돼요.
 KATRIN: Und dann sitze ich eben nicht in Karlsruhe, sondern bei Ihnen, also wo genau soll da der Unterschied sein?
 = 그럼 카를스루에 대신 당신 곁에 앉아 있겠죠. 그게 정확히 뭐가 다른데요?
@@ -197,7 +197,7 @@ JAKOB: Sie hat geschrieben, dass ihre Tochter elf Jahre lang für die Schuld ihr
 = 딸이 11년 동안 엄마의 죗값을 대신 치렀고, 이제 그걸로 충분하다고 쓰셨어.
 KATRIN: Das hat sie wirklich geschrieben? Sie hat doch nie über ihre Akte gesprochen, nicht ein einziges Mal in meinem Leben.
 = 정말 그렇게 쓰셨어? 엄마는 내 평생 자기 파일 얘기를 단 한 번도 한 적이 없는데.
-JAKOB: Und am Ende stand: „Sagen Sie ihr, dass sie nicht mehr schweigen soll, und schon gar nicht für mich."
+JAKOB: Und am Ende stand: „Sagen Sie ihr, dass sie nicht mehr schweigen soll, und schon gar nicht für mich.“
 = 그리고 마지막에 이렇게 쓰셨어. "그 애한테 더는 입 다물지 말라고 전해 주세요. 저 때문이라면 더더욱이요."
 KATRIN: Jakob, ich weiß ehrlich nicht, ob ich das kann, was alle jetzt von mir erwarten.
 = 야콥, 다들 지금 나한테 기대하는 걸 내가 할 수 있을지 솔직히 모르겠어.
@@ -215,11 +215,11 @@ KATRIN: Es war letzten Dezember, als sie im Fernsehen über die Reform gesproche
 = 작년 12월이었어. 그 여자가 TV에서 개혁안 얘기를 하는데, 난 부엌에서 소리만 듣다가 손에서 컵을 떨어뜨렸어.
 JAKOB: Lag das an der Stimme, obwohl sie am Telefon doch immer elektronisch verzerrt war?
 = 목소리 때문이었어? 전화로는 늘 전자적으로 변조돼 있었잖아.
-KATRIN: Es lag an den Worten, denn sie sagt am Ende jedes Satzes ganz leise „nicht wahr", elf Jahre lang durch das Gerät, zum Beispiel: „Sie fahren mit ihm nach Hamburg, nicht wahr?"
+KATRIN: Es lag an den Worten, denn sie sagt am Ende jedes Satzes ganz leise „nicht wahr“, elf Jahre lang durch das Gerät, zum Beispiel: „Sie fahren mit ihm nach Hamburg, nicht wahr?“
 = 말 때문이었어. 그 여자는 모든 문장 끝에 아주 작게 "그렇지요?"를 붙여. 11년 동안 변조기 너머로 들었어. 예를 들면 "그 사람이랑 함부르크로 가시는 거예요, 그렇지요?"
 JAKOB: Das war also ihr Befehl, dass du mit mir nach Hamburg kommen solltest?
 = 그러니까 나랑 함부르크로 따라가라는 게 그 여자 명령이었던 거야?
-KATRIN: Sie hat es mir am Abend gesagt, bevor ich zu dir „Ich lass dich nicht allein" gesagt habe, und das war der schlimmste Satz meines Lebens, weil er gleichzeitig wahr und gelogen war.
+KATRIN: Sie hat es mir am Abend gesagt, bevor ich zu dir „Ich lass dich nicht allein“ gesagt habe, und das war der schlimmste Satz meines Lebens, weil er gleichzeitig wahr und gelogen war.
 = 내가 너한테 "널 혼자 두지 않을게"라고 말하기 전날 밤에 그렇게 말했어. 그건 내 인생 최악의 문장이었어. 진심이면서 동시에 거짓말이었으니까.
 #SECTION 결말 — DER NAME
 JAKOB: Katrin, ich frage dich jetzt nicht als Kollege und nicht als Freund, sondern als jemand, der einen Zeugen braucht.
@@ -256,7 +256,7 @@ KATRIN: Dann sage ich aus und halte mein Wort, und diesmal meine ich es wirklich
 = 그럼 증언할게. 약속도 지키고. 이번엔 정말 진심이야.
 JAKOB: Dann brauchen wir noch etwas, das beweist, dass sie dich angerufen hat, und nicht nur deine Erinnerung daran.
 = 그럼 하나 더 필요해. 네 기억만이 아니라, 그 여자가 너한테 전화했다는 걸 증명할 무언가.
-KATRIN: Ich habe jede Nacht um Mitternacht „Blüte" an eine Nummer geschickt, die sich jeden Monat geändert hat, und die ganze Liste habe ich im Kopf.
+KATRIN: Ich habe jede Nacht um Mitternacht „Blüte“ an eine Nummer geschickt, die sich jeden Monat geändert hat, und die ganze Liste habe ich im Kopf.
 = 매일 밤 자정에 매달 바뀌는 번호로 "블뤼테"를 보냈어. 그 목록 전체가 내 머릿속에 있어.
 JAKOB: Du kennst wirklich alle Nummern auswendig, und zwar seit 2016?
 = 그 번호를 전부 외우고 있다고? 2016년부터?

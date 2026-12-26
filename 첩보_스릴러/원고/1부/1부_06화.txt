@@ -22,7 +22,7 @@ LEA: Hallo, Papa! Oma hat gerade gesagt, dass du sowieso nie pünktlich kommst.
 = 안녕, 아빠! 할머니가 방금 아빠는 어차피 절대 제시간에 안 온다고 했어.
 JAKOB: Oma übertreibt ein bisschen, denn ich komme eigentlich fast immer pünktlich.
 = 할머니가 좀 과장하시는 거야. 난 사실 거의 항상 제시간에 오거든.
-RENATE: Fast immer… Wat heißt denn „fast", wenn die Suppe schon zweimal kalt war? Setz dich endlich hin.
+RENATE: Fast immer… Wat heißt denn „fast“, wenn die Suppe schon zweimal kalt war? Setz dich endlich hin.
 = 거의 항상이라… 국이 벌써 두 번이나 식었는데 "거의"가 뭐니? 어서 앉기나 해.
 JAKOB: Hier riecht es genau wie früher, wie an jedem Sonntag in den Achtzigerjahren.
 = 여기 냄새가 옛날이랑 똑같아요. 80년대 일요일마다 나던 그 냄새.
@@ -75,7 +75,7 @@ LEA: Etwa in der Normannenstraße? Da waren wir mit der Klasse im Stasi-Museum.
 = 혹시 노르만넨 거리? 거기 반 친구들이랑 슈타지 박물관에 갔었는데.
 RENATE: In Lichtenberg gibt es sehr viele Straßen, Kind, und nicht jede hat mit der Stasi zu tun.
 = 리히텐베르크엔 거리가 아주 많단다, 얘야. 다 슈타지랑 관련 있는 건 아니고.
-JAKOB: Lea, schreib doch einfach „Verwaltung", denn für die Schule reicht das bestimmt.
+JAKOB: Lea, schreib doch einfach „Verwaltung“, denn für die Schule reicht das bestimmt.
 = 레아, 그냥 "행정"이라고 써. 학교 과제로는 그걸로 분명히 충분해.
 LEA: Ihr seid heute beide echt komisch, und ich verstehe nicht, warum.
 = 둘 다 오늘 진짜 이상해. 그리고 난 왜 그런지 모르겠어.
@@ -165,7 +165,7 @@ JAKOB: Es war eine Karteikarte aus dem Januar 1990, und darauf steht Papas Unter
 = 1990년 1월의 색인 카드였는데, 거기에 아빠 서명이 있어요.
 RENATE: Seine Unterschrift steht darauf? Bist du dir da wirklich ganz sicher?
 = 그 사람 서명이 있다고? 정말 확실하니?
-JAKOB: Da steht „G. Wendland", und ich kenne seine Schrift, vor allem das G mit der Schleife unten.
+JAKOB: Da steht „G. Wendland“, und ich kenne seine Schrift, vor allem das G mit der Schleife unten.
 = "G. 벤틀란트"라고 적혀 있어요. 아빠 글씨는 알아요. 특히 아래에 고리가 있는 G요.
 RENATE: Aber es gibt doch sehr viele Leute, die Wendland heißen, Jakob.
 = 그래도 벤틀란트라는 사람은 아주 많잖니, 야콥.
@@ -240,7 +240,7 @@ RENATE: Sie steht dort seit siebzehn Jahren, also seit der Beerdigung, und ich h
 = 17년째야. 그러니까 장례식 이후로. 그리고 한 번도 안 열어 봤어.
 JAKOB: Sie ist aber ziemlich schwer, also sind da bestimmt keine Kekse mehr drin.
 = 근데 꽤 무겁네요. 그럼 과자는 분명히 안 들었겠어요.
-RENATE: Nein, da ist sein Notizbuch drin, und er hat gesagt: „Wenn mir etwas passiert, gib es Jakob. Aber nur, wenn er fragt."
+RENATE: Nein, da ist sein Notizbuch drin, und er hat gesagt: „Wenn mir etwas passiert, gib es Jakob. Aber nur, wenn er fragt.“
 = 아니. 그 사람 수첩이 들어 있어. 그 사람이 말했지. "나한테 무슨 일이 생기면 야콥한테 줘. 하지만 그 애가 물어볼 때만."
 JAKOB: Und ich habe in all den Jahren kein einziges Mal danach gefragt.
 = 그리고 저는 그 오랜 세월 동안 단 한 번도 묻지 않았죠.
@@ -250,7 +250,7 @@ JAKOB: Es ist ein kleines schwarzes Heft mit seiner Schrift, und darin stehen la
 = 작은 검은 수첩이네요. 아빠 글씨로, 온통 숫자만 적혀 있어요.
 RENATE: Ich habe nie verstanden, was diese Nummern bedeuten, aber vielleicht verstehst du es ja.
 = 난 그 숫자들이 무슨 뜻인지 한 번도 이해 못 했다. 그래도 너는 이해할지 모르지.
-JAKOB: Das sind Signaturen, also Archivnummern, und hier steht sogar etwas über Säcke: „Sack 2214".
+JAKOB: Das sind Signaturen, also Archivnummern, und hier steht sogar etwas über Säcke: „Sack 2214“.
 = 이건 청구번호예요. 그러니까 문서 번호요. 그리고 여기엔 자루 얘기까지 있어요. "자루 2214".
 RENATE: Säcke? Was sollen das denn für Säcke sein, Jakob?
 = 자루? 그게 대체 무슨 자루라는 거니, 야콥?
@@ -266,7 +266,7 @@ JAKOB: Ich lese nur noch die letzte Seite, und danach gehe ich nach Hause.
 = 마지막 장만 읽을게요. 그러고 나서 집에 갈게요.
 RENATE: Und was steht auf der letzten Seite, wenn du es mir sagen kannst?
 = 말해 줄 수 있다면, 마지막 장엔 뭐라고 쓰여 있니?
-JAKOB: Ein einziger Satz mit Rotstift: „Wenn SPREE auftaucht, frag nach dem GÄRTNER."
+JAKOB: Ein einziger Satz mit Rotstift: „Wenn SPREE auftaucht, frag nach dem GÄRTNER.“
 = 빨간 펜으로 쓴 딱 한 문장이요. "SPREE가 나타나면 GÄRTNER를 물어라."
 #NEXT
 1부 7화 — «Normannenstraße»(노르만넨 거리) — 야콥은 옛 슈타지 본부의 문서고에서, 1990년 본부 점거에 참여했던 노학자 일제 크뤼거를 만난다. 두 사람은 색인 카드를 교차 확인해 크란츠의 담당관을 찾아내지만, "정원사"라는 말에 일제의 표정이 굳는다.

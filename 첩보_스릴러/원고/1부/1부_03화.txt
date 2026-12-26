@@ -18,7 +18,7 @@ RADIO | 뉴스 라디오 아나운서 (가상 방송)
 #SECTION 도입 — DIENSTAG, ACHT UHR
 RADIO: Guten Morgen, es ist acht Uhr. Bis zur Abstimmung über die Reform der Nachrichtendienste sind es noch genau drei Tage.
 = 좋은 아침입니다, 여덟 시입니다. 정보기관 개혁안 표결까지 정확히 사흘 남았습니다.
-RADIO: Verteidigungsminister Kranz sagte gestern Abend: „Deutschland muss sich endlich wehren können."
+RADIO: Verteidigungsminister Kranz sagte gestern Abend: „Deutschland muss sich endlich wehren können.“
 = 크란츠 국방장관은 어젯밤 "독일은 이제 스스로를 지킬 수 있어야 한다"고 말했습니다.
 MERTENS: Guten Morgen, Herr Wendland. Sie sehen aus, als hätten Sie die ganze Nacht im Magazin geschlafen.
 = 안녕하세요, 벤틀란트 씨. 밤새 창고에서 주무신 분 같네요.

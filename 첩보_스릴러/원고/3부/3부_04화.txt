@@ -29,9 +29,9 @@ JAKOB: Ich bin Archivar, Aylin, und ein Archivar hat seine Handschuhe immer in d
 = 난 기록관이야, 아일린. 기록관은 장갑을 늘 재킷 주머니에 넣고 다녀.
 AYLIN: Natürlich, wie konnte ich das vergessen. Und was steht in diesem geheimnisvollen Brief?
 = 그렇지, 내가 그걸 어떻게 잊었겠어. 그래서 그 수상한 편지엔 뭐라고 쓰여 있어?
-JAKOB: Es sind nur ein Wort und eine Uhrzeit: „Weiter. Zentralfriedhof, Tor zwei, elf Uhr. Allein."
+JAKOB: Es sind nur ein Wort und eine Uhrzeit: „Weiter. Zentralfriedhof, Tor zwei, elf Uhr. Allein.“
 = 단어 하나랑 시간뿐이야. "계속. 중앙묘지, 2번 문, 열한 시. 혼자."
-AYLIN: „Weiter", genau wie auf dem Fahrplan, den er dir im November in Berlin hinterlassen hat.
+AYLIN: „Weiter“, genau wie auf dem Fahrplan, den er dir im November in Berlin hinterlassen hat.
 = "계속." 11월에 베를린에서 그 사람이 너한테 남긴 출항표에 있던 거랑 똑같네.
 JAKOB: Es ist dieselbe Handschrift und dasselbe weiche Bleistiftgrau, deshalb bin ich mir sicher, dass es Brückner ist.
 = 같은 필체에 같은 무른 연필 회색이야. 그래서 브뤼크너라고 확신해.
@@ -45,9 +45,9 @@ JAKOB: Er hat mir in Berlin die Seite siebenundvierzig gegeben, obwohl er mich d
 = 그 사람은 베를린에서 나한테 47쪽을 줬어. 그때 그냥 날 다리 위에 버려두고 갈 수도 있었는데도.
 AYLIN: Dann gehst du aber nicht allein. Theresa stellt zwei Leute ans Tor, und ich bin die ganze Zeit in deinem Ohr.
 = 그럼 혼자는 안 돼. 테레자가 문에 두 사람 세우고, 나는 내내 네 귀에 있을 거야.
-JAKOB: Er hat ausdrücklich „allein" geschrieben, Aylin, und ich glaube, er meint das auch so.
+JAKOB: Er hat ausdrücklich „allein“ geschrieben, Aylin, und ich glaube, er meint das auch so.
 = 그 사람은 분명히 '혼자'라고 썼어, 아일린. 그리고 진짜 그런 뜻이라고 생각해.
-AYLIN: Er hat auch „1994 gestorben" auf seinen eigenen Grabstein schreiben lassen. Nicht alles, was dieser Mann schreibt, ist wahr.
+AYLIN: Er hat auch „1994 gestorben“ auf seinen eigenen Grabstein schreiben lassen. Nicht alles, was dieser Mann schreibt, ist wahr.
 = 자기 묘비에 '1994년 사망'이라고도 새기게 했지. 그 사람이 쓰는 게 전부 사실은 아니야.
 JAKOB: Gut, einverstanden, aber niemand kommt näher als hundert Meter an ihn heran, sonst ist er sofort wieder verschwunden.
 = 좋아, 알았어. 하지만 누구도 그 사람한테 100미터 안으로는 다가가지 마. 아니면 바로 다시 사라질 거야.
@@ -120,7 +120,7 @@ JAKOB: Hier steht ein schmaler Stein, der sehr gepflegt aussieht, und davor lieg
 = 여기 아주 잘 관리된 좁은 묘비가 있는데, 그 앞에 완전히 새 장미가 놓여 있어.
 THERESA: Und was steht auf diesem Stein? Lesen Sie es uns bitte genau vor.
 = 그 묘비엔 뭐라고 쓰여 있어요? 정확히 읽어 주세요.
-JAKOB: „Horst Brückner, 1945 bis 1994." Und darunter steht ein Satz: „Er hat seine Arbeit getan."
+JAKOB: „Horst Brückner, 1945 bis 1994.“ Und darunter steht ein Satz: „Er hat seine Arbeit getan.“
 = "호르스트 브뤼크너, 1945–1994." 그리고 그 아래 한 문장이 있어요. "그는 자기 일을 했다."
 AYLIN: Bleib genau dort stehen und dreh dich jetzt bitte nicht um, Jakob, denn hinter dir steht jemand.
 = 거기 그대로 서 있어. 그리고 지금은 돌아보지 마, 야콥. 네 뒤에 누가 서 있어.
@@ -151,7 +151,7 @@ JAKOB: Und unter welchem Namen leben Sie heute, wenn Horst Brückner offiziell h
 = 호르스트 브뤼크너가 공식적으로 여기 묻혀 있다면, 요즘은 무슨 이름으로 살고 계세요?
 BRÜCKNER: Ich heiße Hermann Brandt und bin ein pensionierter Ingenieur aus Döbling. Die Nachbarn halten mich für einen langweiligen alten Deutschen, und damit haben sie völlig recht.
 = 헤르만 브란트라고 해요, 되블링에 사는 은퇴한 엔지니어죠. 이웃들은 나를 지루한 늙은 독일인이라고 생각하는데, 완전히 맞는 말이에요.
-JAKOB: Im Dezember waren Sie jedenfalls nicht auf der „Ilmen", denn die Kollegen haben das ganze Schiff vom Bug bis zum Heck durchsucht.
+JAKOB: Im Dezember waren Sie jedenfalls nicht auf der „Ilmen“, denn die Kollegen haben das ganze Schiff vom Bug bis zum Heck durchsucht.
 = 어쨌든 12월에 '일멘'호에는 안 타셨더군요. 동료들이 배를 앞부터 끝까지 전부 수색했거든요.
 BRÜCKNER: Das weiß ich. Ich wollte sehen, wie schnell Ihre Leute reagieren und vor allem, wer alles davon erfährt.
 = 알아요. 당신네 사람들이 얼마나 빨리 움직이는지, 그리고 무엇보다 누가 그 사실을 알게 되는지 보고 싶었어요.
@@ -200,7 +200,7 @@ JAKOB: Und was passiert, wenn Berlin Ihr Angebot ablehnt? Damit müssen Sie rech
 = 그리고 베를린이 당신 제안을 거절하면 어떻게 되죠? 그것도 각오하셔야 해요.
 BRÜCKNER: Dann sagen Sie Berlin am besten gar nichts. Wenn die falsche Person in Berlin erfährt, dass ich noch lebe, bin ich tot, bevor ich auch nur ein Flugzeug sehe.
 = 그럼 베를린엔 아예 아무 말도 하지 않는 게 좋아요. 베를린의 엉뚱한 사람이 내가 아직 살아 있다는 걸 알면, 난 비행기 구경도 하기 전에 죽어요.
-AYLIN: „Die falsche Person", sagt er. Er weiß ganz genau, wen er damit meint, Jakob.
+AYLIN: „Die falsche Person“, sagt er. Er weiß ganz genau, wen er damit meint, Jakob.
 = '엉뚱한 사람'이라고 하네. 그걸로 누굴 말하는지 정확히 알고 있는 거야, 야콥.
 JAKOB: Und was wird aus meiner Kollegin Katrin Lorenz? Sie soll in neun Tagen über eine Brücke gehen.
 = 그럼 제 동료 카트린 로렌츠는 어떻게 되죠? 9일 뒤에 다리를 건너게 돼 있어요.
@@ -239,7 +239,7 @@ BRÜCKNER: Danke. Ihr Vater hat mir auch einmal geholfen, im Jänner 1990. Er ha
 = 고마워요. 아버님도 1990년 1월에 한 번 나를 도와준 적이 있어요. 내가 사실 지나가지 말았어야 할 문을 잡아 주셨죠.
 JAKOB: Was meinen Sie damit? Welche Tür hat mein Vater Ihnen damals aufgehalten?
 = 그게 무슨 뜻이에요? 그때 아버지가 어떤 문을 잡아 주셨다는 거죠?
-BRÜCKNER: Das erzähle ich Ihnen nicht zwischen Gräbern. Kommen Sie morgen Abend um sieben nach Grinzing, zum Heurigen „Zum alten Weinstock".
+BRÜCKNER: Das erzähle ich Ihnen nicht zwischen Gräbern. Kommen Sie morgen Abend um sieben nach Grinzing, zum Heurigen „Zum alten Weinstock“.
 = 그건 무덤들 사이에서 얘기하지 않겠어요. 내일 저녁 일곱 시에 그린칭으로 오세요. 호이리거 '춤 알텐 바인슈토크'로요.
 JAKOB: Soll ich wieder allein kommen, oder darf ich diesmal jemanden mitbringen?
 = 이번에도 혼자 와야 하나요, 아니면 이번엔 누구를 데려와도 되나요?

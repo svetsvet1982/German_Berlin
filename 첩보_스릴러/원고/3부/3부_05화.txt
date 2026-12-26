@@ -35,11 +35,11 @@ AYLIN: Jakob, hörst du mich? Ich sitze im Auto direkt vor dem Eingang, und bitt
 = 야콥, 내 말 들려? 나 입구 바로 앞 차 안에 있어. 그리고 오늘은 제발 술 마시지 마.
 JAKOB: Ich höre dich gut, Aylin, aber ein halber Gspritzter ist doch wirklich kaum Alkohol.
 = 잘 들려, 아일린. 근데 반잔짜리 게슈프리츠터는 정말 거의 술도 아니잖아.
-THERESA: Sprechen Sie etwa mit Ihrem Ohr, Herr Wendland? Bei uns sagt man dazu, das sei „a bisserl auffällig".
+THERESA: Sprechen Sie etwa mit Ihrem Ohr, Herr Wendland? Bei uns sagt man dazu, das sei „a bisserl auffällig“.
 = 혹시 귀랑 대화하세요, 벤틀란트 씨? 우리끼린 그런 걸 '좀 눈에 띈다'고 해요.
 JAKOB: Verzeihung, das kommt nicht wieder vor. Können Sie mir sagen, was der grüne Zweig über dem Tor bedeutet?
 = 죄송합니다, 다시는 안 그럴게요. 그런데 대문 위의 초록 나뭇가지가 무슨 뜻인지 알려 주실 수 있어요?
-THERESA: Er bedeutet, dass „ausg'steckt" ist, also dass der Heurige geöffnet hat und eigenen Wein ausschenkt. Das ist eine sehr alte Tradition.
+THERESA: Er bedeutet, dass „ausg'steckt“ ist, also dass der Heurige geöffnet hat und eigenen Wein ausschenkt. Das ist eine sehr alte Tradition.
 = '아우스게슈테크트', 그러니까 호이리거가 문을 열었고 직접 만든 와인을 판다는 뜻이에요. 아주 오래된 전통이죠.
 JAKOB: Bei uns in Berlin hängt man nichts über die Tür, sondern macht einfach auf und wartet, ob jemand kommt.
 = 우리 베를린에선 문 위에 아무것도 안 걸어요. 그냥 문을 열고 누가 오나 기다리죠.
@@ -265,7 +265,7 @@ WIRTIN: Gehen Sie schon, Herr Brandt? Sehen wir uns nächsten Freitag wieder, wi
 = 벌써 가세요, 브란트 씨? 다음 금요일에 늘 그렇듯 또 뵐 수 있죠?
 BRÜCKNER: Wenn der liebe Gott es will, Frau Hofer, dann ganz bestimmt. Baba.
 = 하느님이 허락하시면 꼭 오죠, 호퍼 부인. 잘 있어요.
-JAKOB: Herr Brückner, warten Sie bitte noch einen Moment. Vorhin haben Sie „sie" gesagt, nämlich: „Sie wollte Einfluss."
+JAKOB: Herr Brückner, warten Sie bitte noch einen Moment. Vorhin haben Sie „sie“ gesagt, nämlich: „Sie wollte Einfluss.“
 = 브뤼크너 씨, 잠깐만 기다려 주세요. 아까 '그녀'라고 하셨어요. "그녀는 영향력을 원했다."
 BRÜCKNER: Habe ich das wirklich gesagt? Dann bin ich offenbar tatsächlich alt geworden, und zwar schneller, als ich dachte.
 = 제가 정말 그렇게 말했나요? 그럼 보아하니 정말 늙었나 봅니다. 생각보다 빨리요.

@@ -1,7 +1,7 @@
 #META
 part: 1
 episode: 2
-title: Deckname „Spree"
+title: Deckname „Spree“
 subtitle_ko: 암호명 슈프레
 place_ko: 지하 창고에서 카트린의 차, 그리고 야콥의 부엌까지
 setting: 2026년 11월 9일(월) 밤 일곱 시 → 10일(화) 새벽 세 시, BND 지하 창고 · 카트린의 차 · 프리드리히스하인 야콥의 부엌
@@ -34,11 +34,11 @@ KATRIN: Natürlich, wie immer bei dir. Fangen wir also mit der ersten Seite an?
 = 당연하지, 너랑은 언제나 그렇잖아. 그럼 첫 장부터 시작할까?
 JAKOB: Ja, mit der ersten Seite. Lies sie mir bitte langsam und laut vor.
 = 응, 첫 장부터. 천천히 소리 내서 읽어 줘.
-KATRIN: „Verpflichtungserklärung. Ich, Joachim Kranz, verpflichte mich freiwillig, das Ministerium für Staatssicherheit zu unterstützen."
+KATRIN: „Verpflichtungserklärung. Ich, Joachim Kranz, verpflichte mich freiwillig, das Ministerium für Staatssicherheit zu unterstützen.“
 = "서약서. 나 요아힘 크란츠는 국가보안부를 돕기로 자발적으로 서약한다."
 JAKOB: Freiwillig… Das haben sie damals immer geschrieben, auch wenn es oft gar nicht freiwillig war.
 = 자발적으로… 그 시절엔 늘 그렇게 썼어. 사실은 자발적이지 않은 경우가 많았는데도.
-KATRIN: „Ich werde über diese Zusammenarbeit mit niemandem sprechen, auch nicht mit meiner Familie."
+KATRIN: „Ich werde über diese Zusammenarbeit mit niemandem sprechen, auch nicht mit meiner Familie.“
 = "나는 이 협력에 대해 누구에게도, 가족에게도 말하지 않겠다."
 JAKOB: Steht auch ein Datum darauf, damit wir wissen, wann er das unterschrieben hat?
 = 언제 서명했는지 알 수 있게 날짜도 적혀 있어?
@@ -61,7 +61,7 @@ KATRIN: Also, Herr Archivar, erklär mir bitte die Akte, denn ich kenne zwar die
 = 자, 기록관님, 파일 좀 설명해 줘. 단어는 아는데 구조는 모르거든.
 JAKOB: Eine IM-Akte besteht meistens aus zwei Teilen, und im ersten Teil geht es um die Person selbst.
 = IM 파일은 보통 두 부분으로 돼 있어. 첫 번째 부분은 그 사람 자체에 관한 거야.
-KATRIN: IM bedeutet doch „inoffizieller Mitarbeiter", wenn ich mich richtig erinnere, oder?
+KATRIN: IM bedeutet doch „inoffizieller Mitarbeiter“, wenn ich mich richtig erinnere, oder?
 = 내 기억이 맞다면 IM은 "비공식 협력자"라는 뜻이지?
 JAKOB: Genau, ein IM war weder Offizier noch Angestellter, sondern ein ganz normaler Mensch, der heimlich berichtet hat.
 = 맞아. IM은 장교도 직원도 아니고, 몰래 보고하던 아주 평범한 사람이었어.
@@ -69,7 +69,7 @@ KATRIN: Und was genau steht im ersten Teil über diesen normalen Menschen?
 = 그럼 첫 번째 부분엔 그 평범한 사람에 대해 정확히 뭐가 적혀 있어?
 JAKOB: Dort stehen sein Lebenslauf, seine Familie und seine Freunde, und außerdem, warum die Stasi gerade ihn ausgewählt hat.
 = 거기엔 이력이랑 가족, 친구들이 적혀 있어. 그리고 슈타지가 왜 하필 그를 골랐는지도.
-KATRIN: Hier steht es: „Kandidat ist intelligent, ehrgeizig und hat Kontakte zu Studenten aus dem Westen."
+KATRIN: Hier steht es: „Kandidat ist intelligent, ehrgeizig und hat Kontakte zu Studenten aus dem Westen.“
 = 여기 있다. "후보자는 지적이고 야심이 있으며 서방 출신 학생들과 접촉이 있음."
 JAKOB: Ehrgeizig… Das passt ziemlich gut zu einem Mann, der heute Minister ist.
 = 야심이 있다… 지금 장관인 사람한테 꽤 잘 맞는 말이네.
@@ -97,9 +97,9 @@ KATRIN: Dann wollten sie also nicht nur Studenten bespitzeln, sondern sie wollte
 = 그럼 학생들 감시만 하려던 게 아니라, 나중을 위해 그를 확보하려던 거네.
 JAKOB: Vielleicht, aber das steht noch nicht in der Akte. Lies mir bitte einen der Berichte vor.
 = 아마도. 하지만 그건 아직 파일에 없어. 보고서 하나만 읽어 줘.
-KATRIN: „Treffen am 2. Mai 1983 in der konspirativen Wohnung ‚Linde'. IM SPREE berichtet über die Stimmung in seinem Seminar."
+KATRIN: „Treffen am 2. Mai 1983 in der konspirativen Wohnung ‚Linde'. IM SPREE berichtet über die Stimmung in seinem Seminar.“
 = "1983년 5월 2일, 아지트 '린데'에서 접선. IM 슈프레, 세미나 분위기에 대해 보고함."
-JAKOB: „Linde" ist der Deckname für eine Wohnung, denn die Stasi hatte solche Wohnungen in jeder Stadt.
+JAKOB: „Linde“ ist der Deckname für eine Wohnung, denn die Stasi hatte solche Wohnungen in jeder Stadt.
 = '린데'는 아파트의 암호명이야. 슈타지는 그런 집을 도시마다 갖고 있었거든.
 KATRIN: Und SPREE ist sein Deckname, aber warum ausgerechnet Spree, wenn er doch aus Leipzig kommt?
 = 그리고 슈프레가 그의 암호명인데, 라이프치히 출신이면서 왜 하필 슈프레야?
@@ -109,7 +109,7 @@ KATRIN: Was hat er denn bei diesem Treffen berichtet, hat er Namen von anderen S
 = 그럼 그 접선에서 뭘 보고했어? 다른 학생들 이름을 댔어?
 JAKOB: Das weiß ich noch nicht, also lies bitte einfach weiter.
 = 그건 아직 몰라. 그러니까 그냥 계속 읽어 줘.
-KATRIN: „Der IM war nervös. Er sprach über das Essen in der Mensa und über das Wetter." Ist das wirklich schon alles?
+KATRIN: „Der IM war nervös. Er sprach über das Essen in der Mensa und über das Wetter.“ Ist das wirklich schon alles?
 = "IM은 긴장해 있었음. 학생식당 음식과 날씨에 대해 말함." 정말 이게 다야?
 JAKOB: Das ist interessant, weil ein Spitzel, der nur über das Wetter spricht, kein besonders guter Spitzel ist.
 = 그거 흥미롭네. 날씨 얘기만 하는 밀고자라면 별로 좋은 밀고자는 아니니까.

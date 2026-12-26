@@ -21,7 +21,7 @@ THERESA: Wie immer, Herr Franz, also eine Melange. Und für meine Gäste aus Deu
 = 늘 마시던 걸로요, 프란츠 씨, 그러니까 멜랑주요. 그리고 오늘 처음 오신 독일 손님들은…
 AYLIN: Ich hätte gern einfach einen Kaffee, bitte, und zwar schwarz und ohne Zucker.
 = 저는 그냥 커피 한 잔이면 돼요. 블랙으로, 설탕 없이요.
-OBER: „Einfach einen Kaffee", sagt die gnädige Frau. In diesem Haus gibt es allerdings dreiundzwanzig verschiedene Kaffees, und ich müsste schon wissen, welchen davon Sie meinen.
+OBER: „Einfach einen Kaffee“, sagt die gnädige Frau. In diesem Haus gibt es allerdings dreiundzwanzig verschiedene Kaffees, und ich müsste schon wissen, welchen davon Sie meinen.
 = "그냥 커피 한 잔"이라고 하시는군요, 부인. 그런데 이 집엔 커피가 스물세 가지나 있어서, 그중 어떤 걸 말씀하시는지는 알아야겠습니다.
 AYLIN: Dann bringen Sie mir bitte den schwärzesten und stärksten, den Sie auf der Karte haben.
 = 그럼 메뉴에 있는 것 중에 제일 진하고 제일 센 걸로 갖다 주세요.
@@ -63,7 +63,7 @@ THERESA: Der Gärtner? Wer soll das sein? Ist das ein Deckname, den ich kennen m
 = 정원사요? 그게 누군데요? 제가 알아야 하는 암호명인가요?
 JAKOB: Es ist ein Deckname aus den Achtzigerjahren, und zwar von jemandem, der Frau Lorenz seit vielen Jahren erpresst. Bis heute kennt niemand sein Gesicht.
 = 80년대 암호명이에요. 로렌츠 씨를 여러 해 동안 협박해 온 사람의 것이죠. 지금까지 아무도 그 얼굴을 몰라요.
-AYLIN: Oder ihr Gesicht, Jakob. In Hamburg hat Frau Lorenz nämlich ein einziges Mal „ihr" gesagt, als sie von dieser Person sprach.
+AYLIN: Oder ihr Gesicht, Jakob. In Hamburg hat Frau Lorenz nämlich ein einziges Mal „ihr“ gesagt, als sie von dieser Person sprach.
 = 아니면 그 여자 얼굴이거나, 야콥. 함부르크에서 로렌츠 씨가 그 인물 얘기를 하다가 딱 한 번 '그 여자'라고 했거든.
 THERESA: Aber warum sollte dieser Gärtner sie ausgerechnet über Moskau zurückholen wollen? Das wäre doch ein ziemlicher Umweg.
 = 그런데 그 정원사는 왜 하필 모스크바를 통해 그 여자를 데려가려 하죠? 꽤 돌아가는 길이잖아요.
@@ -88,7 +88,7 @@ NEMZOW: Dann bitte ich um Verzeihung. Ich habe in Leipzig studiert, und dort hat
 = 그럼 용서를 구하죠. 라이프치히에서 공부했는데, 거기서 시간 엄수를 어찌나 철저히 배웠는지 다시는 잊어버리지 못했습니다.
 JAKOB: Sie haben in Leipzig studiert? Das ist ein Zufall, über den ich gern mehr erfahren würde.
 = 라이프치히에서 공부하셨다고요? 좀 더 알고 싶은 우연이네요.
-NEMZOW: Ende der Achtzigerjahre war ich achtzehn Monate dort, um Germanistik zu studieren. Seitdem liebe ich Goethe, der ja geschrieben hat: „Ein jeder Austausch ist ein Spiegel."
+NEMZOW: Ende der Achtzigerjahre war ich achtzehn Monate dort, um Germanistik zu studieren. Seitdem liebe ich Goethe, der ja geschrieben hat: „Ein jeder Austausch ist ein Spiegel.“
 = 80년대 말에 독문학을 공부하러 18개월 동안 거기 있었죠. 그때부터 괴테를 사랑하게 됐어요. 괴테가 이렇게 썼잖아요. "모든 교환은 거울이다."
 AYLIN: Mit Verlaub, Herr Nemzow, diesen Satz hat Goethe meines Wissens nie geschrieben.
 = 외람되지만, 넴초프 씨, 제가 알기로 괴테는 그런 문장을 쓴 적이 없어요.
@@ -139,7 +139,7 @@ NEMZOW: Und am Ende haben trotzdem alle unterschrieben. Deshalb sage ich Ihnen g
 = 그리고 결국엔 그래도 모두 서명했죠. 그래서 아주 솔직하게 말씀드리는 겁니다. 이번에도 베를린은 서명할 거라고요.
 AYLIN: Ankara war eine Ausnahme. Unsere Regierung hat danach ausdrücklich erklärt, dass es so etwas in dieser Form nie wieder geben werde.
 = 앙카라는 예외였어요. 우리 정부는 그 뒤에 그런 방식의 일은 다시는 없을 거라고 분명히 밝혔고요.
-NEMZOW: „Nie wieder" ist ein wunderschöner deutscher Ausdruck, den man sehr oft hört. Gesehen habe ich ihn allerdings nur selten.
+NEMZOW: „Nie wieder“ ist ein wunderschöner deutscher Ausdruck, den man sehr oft hört. Gesehen habe ich ihn allerdings nur selten.
 = "다시는 없다"는 아주 아름다운 독일어 표현이죠. 정말 자주 듣는 말이지만, 실제로 본 건 드물었습니다.
 THERESA: Herr Nemzow, wir sind hier zusammengekommen, um einen Ablauf zu besprechen, und nicht, um die Geschichte zu bewerten.
 = 넴초프 씨, 우린 절차를 논의하려고 모인 거지 역사를 평가하려고 모인 게 아니에요.
@@ -243,7 +243,7 @@ AYLIN: Das ist sehr freundlich gemeint, aber wir zahlen unseren Kaffee selbst. D
 = 아주 친절한 뜻인 건 알지만, 우리 커피값은 우리가 낼게요. 유감스럽지만 그건 꼭 그래야 해요.
 NEMZOW: Bitte lassen Sie einem alten Germanisten doch diese kleine Freude. Es ist schließlich nur Kaffee.
 = 늙은 독문학도에게 이 작은 기쁨을 좀 허락해 주십시오. 어쨌든 그냥 커피일 뿐이잖아요.
-THERESA: In Wien ist nichts jemals „nur Kaffee", Herr Nemzow, und deshalb zahle ich für meine Gäste selbst.
+THERESA: In Wien ist nichts jemals „nur Kaffee“, Herr Nemzow, und deshalb zahle ich für meine Gäste selbst.
 = 빈에선 그 무엇도 '그냥 커피'인 적이 없어요, 넴초프 씨. 그래서 제 손님들 건 제가 낼게요.
 NEMZOW: Ganz wie Sie wünschen. Herr Wendland, darf ich Sie bitten, mich kurz zur Tür zu begleiten?
 = 원하시는 대로 하세요. 벤틀란트 씨, 잠깐 문까지 저와 같이 가 주시겠어요?

@@ -19,7 +19,7 @@ ANWALT | 자이들리츠의 변호인 · Dr. 팔크
 #INTRO
 ※ 내각이 자이들리츠를 국가안보회의 사무국장으로 확정하기 사흘 전입니다. 연방의회 정보기관 통제위원회가 이례적으로 공개 특별 청문을 엽니다. 증인은 국방장관 크란츠, 필적 감정사 잔트 박사, 슈타지 문서 복원팀의 일제 크뤼거, 구속 중인 카트린 로렌츠, 그리고 마지막으로 야콥입니다. 증거는 1부부터 모아 온 것들입니다. 아버지의 수첩에 적힌 '자루 2214'에서 나온 조각, 빈에서 건진 마이크로필름의 필체, '정원 예술 애호가 협회' 계좌의 이니셜 H. S., 사라진 로트가 미라에게 남긴 서면 진술이 그것입니다. 어젯밤에는 "슈타지의 아들이 장관을 쫓는다"는 헤드라인이 터졌습니다. 청문회에서는 모두 Sie를 씁니다. 다만 대기실의 야콥과 아일린, 그리고 야콥과 카트린은 du를 씁니다. 표현 초점: 의회·법률 어휘 — Anhörung, Zeuge, zur Sache, Einspruch, Beweislage, Widerspruch, Gutachten, protokollieren.
 #SECTION 도입 — VOR DEM SAAL
-AYLIN: Du hast die Zeitung heute Morgen gesehen, oder, mit dieser Überschrift „Stasi-Sohn jagt Minister"?
+AYLIN: Du hast die Zeitung heute Morgen gesehen, oder, mit dieser Überschrift „Stasi-Sohn jagt Minister“?
 = 오늘 아침 신문 봤지? "슈타지의 아들이 장관을 쫓는다"는 그 제목.
 JAKOB: Ich habe sie gesehen, und meine Mutter hat sie gleich danach demonstrativ in den Müll geworfen.
 = 봤어. 그리고 어머니가 보자마자 보란 듯이 쓰레기통에 버리셨어.
@@ -92,7 +92,7 @@ KRANZ: Es war eine Kommilitonin aus der Wirtschaftswissenschaft namens Helene Se
 = 경제학과 동기였던 헬레네 자이들리츠입니다. 오늘 저쪽에 앉아 있는 사람이죠.
 ANWALT: Dass eine Studentin einen Kommilitonen zu einem Gespräch begleitet, beweist rechtlich gesehen überhaupt nichts.
 = 여학생이 동기를 면담 자리에 데려다줬다는 건 법적으로 아무것도 증명하지 못합니다.
-KRANZ: Sie hat mich nicht nur begleitet, sondern an die Tür geklopft und gesagt: „Er ist da, Genosse Major."
+KRANZ: Sie hat mich nicht nur begleitet, sondern an die Tür geklopft und gesagt: „Er ist da, Genosse Major.“
 = 그녀는 저를 데려다주기만 한 게 아니라, 문을 두드리고 "왔습니다, 소령 동지"라고 말했습니다.
 BECK: Handelte es sich bei diesem Major um Horst Brückner von der Bezirksverwaltung Leipzig?
 = 그 소령이 라이프치히 관구의 호르스트 브뤼크너였습니까?
@@ -102,7 +102,7 @@ BECK: Sie haben erklärt, Sie hätten Ihre eigene Akte im letzten November zum e
 = 장관님은 작년 11월에 자신의 파일을 처음 봤다고 진술하셨습니다. 누가 보여 줬는지 말씀해 주십시오.
 KRANZ: Frau Seidlitz kam am Donnerstag, dem fünften November, abends mit einer Kopie der ersten Seite in mein Büro.
 = 자이들리츠 씨가 11월 5일 목요일 저녁에 첫 장 사본을 들고 제 사무실에 왔습니다.
-KRANZ: Sie sagte wörtlich: „Joachim, es gibt da eine alte Akte, aber keine Sorge, denn ich kann sie verschwinden lassen."
+KRANZ: Sie sagte wörtlich: „Joachim, es gibt da eine alte Akte, aber keine Sorge, denn ich kann sie verschwinden lassen.“
 = 그녀는 말 그대로 이렇게 말했습니다. "요아힘, 오래된 파일이 하나 있어. 그래도 걱정 마. 내가 없앨 수 있으니까."
 BECK: Und was haben Sie ihr an diesem Abend darauf geantwortet?
 = 그날 저녁 장관님은 그 말에 뭐라고 답하셨습니까?
@@ -131,8 +131,8 @@ BECK: Frau Dr. Sand, Sie haben zwei Schriftproben miteinander verglichen, also e
 = 잔트 박사님, 두 필적 표본을 비교하셨죠. 위원회에 그 과정을 설명해 주십시오.
 SAND: Bei Probe A handelt es sich um eine Verpflichtungserklärung von 1981, die auf einem Mikrofilm erhalten ist und deren Name geschwärzt wurde.
 = 표본 A는 마이크로필름에 남아 있던 1981년 서약서로, 이름이 검게 지워져 있습니다.
-SAND: Probe B ist die Unterschrift unter einer Diplomarbeit, die 1984 an der Karl-Marx-Universität Leipzig eingereicht wurde.
-= 표본 B는 1984년 라이프치히 카를 마르크스 대학에 제출된 졸업 논문의 서명입니다.
+SAND: Probe B ist die Unterschrift unter einer Diplomarbeit, die 1985 an der Karl-Marx-Universität Leipzig eingereicht wurde.
+= 표본 B는 1985년 라이프치히 카를 마르크스 대학에 제출된 졸업 논문의 서명입니다.
 BECK: Und zu welchem Ergebnis sind Sie nach Ihrer Untersuchung gekommen?
 = 그리고 조사 끝에 어떤 결론에 이르셨습니까?
 SAND: Die beiden Unterschriften stimmen mit sehr hoher Wahrscheinlichkeit überein, wobei besonders das große H und die Schleife im S charakteristisch sind.
@@ -161,7 +161,7 @@ ILSE: Die Maschinen haben irgendwann aufgegeben, wir aber nicht, und aus Sack zw
 = 기계들은 언젠가 포기했지만 우리는 아니었어요. 이 조각은 자루 2214번에서 나왔습니다.
 BECK: Bitte lesen Sie dem Gremium laut vor, was auf diesem Fragment geschrieben steht.
 = 이 조각에 적힌 내용을 위원회에 소리 내어 읽어 주십시오.
-ILSE: Dort steht: „Quelle GÄRTNER — Übersiedlung BRD 1988. Weiterführung durch HVA, Abteilung zwei."
+ILSE: Dort steht: „Quelle GÄRTNER — Übersiedlung BRD 1988. Weiterführung durch HVA, Abteilung zwei.“
 = 거기엔 이렇게 적혀 있습니다. "정보원 정원사 — 1988년 서독 이주. HVA 제2과에서 계속 관리."
 ANWALT: Das ist ein Deckname auf einem Papierschnipsel, aber wo genau steht darauf der Name meiner Mandantin?
 = 종잇조각에 적힌 암호명이군요. 그런데 제 의뢰인의 이름은 정확히 어디에 적혀 있습니까?
@@ -175,11 +175,11 @@ ILSE: Achttausend sind es vielleicht, aber nur eine davon hat 1988 die DDR verla
 = 8천 명일지도 모르죠. 하지만 그중 1988년에 동독을 떠났고 2019년에 베를린에서 기록 담당자들과 악수한 사람은 한 명뿐이에요.
 BECK: Ich verlese außerdem eine schriftliche Erklärung von Sebastian Roth, dem ehemaligen Büroleiter des Ministers.
 = 그리고 장관의 前 비서실장 제바스티안 로트의 서면 진술서를 낭독하겠습니다.
-BECK: Darin heißt es: „Ich habe nie für den Minister gearbeitet, denn meine Anweisungen kamen aus dem Kanzleramt, und zwar von Frau Seidlitz."
+BECK: Darin heißt es: „Ich habe nie für den Minister gearbeitet, denn meine Anweisungen kamen aus dem Kanzleramt, und zwar von Frau Seidlitz.“
 = 거기엔 이렇게 적혀 있습니다. "저는 장관을 위해 일한 적이 없습니다. 제 지시는 총리실에서, 그것도 자이들리츠 씨에게서 왔습니다."
 ANWALT: Ein Mann, der verschwunden ist, schreibt einer Journalistin einen Brief, und das ist keine Aussage, sondern Literatur.
 = 사라진 남자가 기자에게 편지를 썼다니, 그건 진술이 아니라 문학입니다.
-BECK: Die Echtheit dieser Erklärung wurde notariell bestätigt, Herr Dr. Falk, und das Konto der „Freunde der Gartenkunst" trägt die Initialen H. S.
+BECK: Die Echtheit dieser Erklärung wurde notariell bestätigt, Herr Dr. Falk, und das Konto der „Freunde der Gartenkunst“ trägt die Initialen H. S.
 = 이 진술서의 진본 여부는 공증으로 확인됐습니다, 팔크 박사님. 그리고 '정원 예술 애호가 협회' 계좌에는 H. S.라는 이니셜이 있습니다.
 #SECTION 위기 — DIE STIMME
 BECK: Als nächste Zeugin rufe ich Frau Katrin Lorenz auf, die sich in Untersuchungshaft befindet und, wie ich verstehe, freiwillig aussagt.
@@ -196,7 +196,7 @@ BECK: Welche Handlungen haben Sie im Auftrag dieser Stimme ausgeführt?
 = 그 목소리의 지시로 어떤 일들을 했습니까?
 KATRIN: Ich habe den Karton zwanzig Minuten nach dem Fund gemeldet, das Schließfach geleert, meinen Ausweis kopieren lassen und auf der Werft spioniert.
 = 상자를 발견하고 20분 뒤에 보고했고, 사물함을 비웠고, 제 출입증을 복제하게 했고, 조선소에서 첩보 활동을 했습니다.
-KATRIN: Und jeden Abend um Mitternacht habe ich ein einziges Wort an eine wechselnde Nummer geschickt, nämlich „Blüte".
+KATRIN: Und jeden Abend um Mitternacht habe ich ein einziges Wort an eine wechselnde Nummer geschickt, nämlich „Blüte“.
 = 그리고 매일 밤 자정에 바뀌는 번호로 단어 하나를 보냈어요. "블뤼테(꽃)."
 ANWALT: Frau Lorenz, Sie sind eine überführte Spionin, die ihren besten Freund jahrelang belogen hat.
 = 로렌츠 씨, 당신은 가장 친한 친구를 몇 년 동안 속인, 유죄가 입증된 스파이입니다.
@@ -204,9 +204,9 @@ KATRIN: Ja, das habe ich getan, und genau deshalb weiß ich besser als jeder and
 = 네, 그랬어요. 바로 그래서 저는 여기 누구보다도 거짓말이 어떻게 들리는지 잘 압니다.
 ANWALT: Haben Sie das Gesicht, das zu dieser Stimme gehört, jemals mit eigenen Augen gesehen?
 = 그 목소리의 주인 얼굴을 직접 본 적이 한 번이라도 있습니까?
-KATRIN: Nein, aber ich habe sie vorhin gehört, nicht die Stimme, die am Telefon immer verzerrt war, sondern die Worte „…, nicht wahr?".
+KATRIN: Nein, aber ich habe sie vorhin gehört, nicht die Stimme, die am Telefon immer verzerrt war, sondern die Worte „…, nicht wahr?“.
 = 아니요. 하지만 아까 들었습니다. 전화로는 늘 변조돼 있던 목소리가 아니라, "…, 그렇지요?"라는 말을요.
-KATRIN: Dieses „nicht wahr" am Ende des Satzes habe ich elf Jahre lang immer wieder gehört, und kein Gerät der Welt kann so etwas verstecken.
+KATRIN: Dieses „nicht wahr“ am Ende des Satzes habe ich elf Jahre lang immer wieder gehört, und kein Gerät der Welt kann so etwas verstecken.
 = 문장 끝의 그 "그렇지요?"를 11년 동안 수도 없이 들었어요. 세상 어떤 기계도 그런 건 숨기지 못해요.
 SEIDLITZ: Frau Vorsitzende, wenn Sie gestatten, möchte ich sagen, dass ich die Fantasie von Frau Lorenz aufrichtig bewundere.
 = 위원장님, 허락하신다면 로렌츠 씨의 상상력에 진심으로 감탄한다고 말씀드리고 싶네요.
@@ -222,7 +222,7 @@ KATRIN: Frau Vorsitzende, darf ich zu diesem Punkt noch einen einzigen Satz sage
 = 위원장님, 이 점에 대해 딱 한 문장만 더 말해도 될까요?
 BECK: Bitte fassen Sie sich kurz, Frau Lorenz, denn wir sind schon über der Zeit.
 = 짧게 해 주십시오, 로렌츠 씨. 이미 시간이 초과됐습니다.
-KATRIN: Diese Stimme hat mir einmal gesagt: „Der Archivar ist harmlos, denn er glaubt an Ordnung."
+KATRIN: Diese Stimme hat mir einmal gesagt: „Der Archivar ist harmlos, denn er glaubt an Ordnung.“
 = 그 목소리가 언젠가 저한테 이렇게 말했어요. "그 기록 담당자는 무해해. 질서를 믿는 사람이니까."
 KATRIN: Sie hat sich nur in diesem einen Punkt geirrt, denn wer an Ordnung glaubt, ist alles andere als harmlos.
 = 그 사람이 틀린 건 딱 그 한 가지였어요. 질서를 믿는 사람은 결코 무해하지 않거든요.
@@ -243,27 +243,27 @@ JAKOB: Das ist richtig, und deshalb lese ich Ihnen auch keine Erinnerungen vor, 
 #SECTION 결말 — DER LETZTE ZEUGE
 JAKOB: Das ist das Notizbuch meines Vaters, das mehr als dreißig Jahre lang in einer blauen Keksdose in Lichtenberg gelegen hat.
 = 이건 리히텐베르크의 파란 과자 깡통 안에 30년 넘게 있었던 제 아버지의 수첩입니다.
-JAKOB: Auf Seite eins steht: „Sack 2214. Nicht vernichtet. Nicht vergessen.", und genau aus diesem Sack stammt das Fragment von Frau Krüger.
+JAKOB: Auf Seite eins steht: „Sack 2214. Nicht vernichtet. Nicht vergessen.“, und genau aus diesem Sack stammt das Fragment von Frau Krüger.
 = 첫 장에는 "자루 2214. 파기되지 않음. 잊지 말 것."이라고 적혀 있고, 크뤼거 씨의 조각이 바로 이 자루에서 나왔습니다.
-JAKOB: Auf Seite zwei hat er mit roter Tinte geschrieben: „Wenn SPREE auftaucht, frag nach dem GÄRTNER."
+JAKOB: Auf Seite zwei hat er mit roter Tinte geschrieben: „Wenn SPREE auftaucht, frag nach dem GÄRTNER.“
 = 둘째 장에 아버지는 빨간 잉크로 이렇게 썼습니다. "SPREE가 나타나면, 정원사를 물어라."
 BECK: Können Sie dem Gremium sagen, wann genau diese Zeilen geschrieben wurden?
 = 이 글이 정확히 언제 쓰였는지 위원회에 말씀해 주실 수 있습니까?
 JAKOB: Sie stammen aus dem Januar 1990, und außerdem habe ich hier einen Brief, den mein Vater 2008 geschrieben hat, ein Jahr vor seinem Tod.
 = 1990년 1월에 쓴 겁니다. 그리고 여기 아버지가 돌아가시기 1년 전인 2008년에 쓴 편지도 있습니다.
-JAKOB: Darin heißt es: „Am neunten November 1989 sind alle zur Grenze gelaufen, aber ich bin in der Normannenstraße geblieben."
+JAKOB: Darin heißt es: „Am neunten November 1989 sind alle zur Grenze gelaufen, aber ich bin in der Normannenstraße geblieben.“
 = 거기엔 이렇게 적혀 있습니다. "1989년 11월 9일, 모두가 국경으로 달려갔지만 나는 노르만넨 거리에 남았다."
-JAKOB: „Einer musste bleiben und aufschreiben, was sie vernichten wollten", schreibt er weiter.
+JAKOB: „Einer musste bleiben und aufschreiben, was sie vernichten wollten“, schreibt er weiter.
 = 아버지는 이어서 이렇게 씁니다. "누군가는 남아서, 그들이 없애려던 것을 적어 둬야 했다."
-JAKOB: „Den Sack mit der Akte der Quelle GÄRTNER, einer Studentin aus Halle, habe ich mit einem roten W und einem roten Faden markiert."
+JAKOB: „Den Sack mit der Akte der Quelle GÄRTNER, einer Studentin aus Halle, habe ich mit einem roten W und einem roten Faden markiert.“
 = "할레 출신 여학생인 정보원 정원사의 파일이 든 자루에, 나는 빨간 W와 빨간 실로 표시를 해 두었다."
-JAKOB: „Sie war die Einzige, die nie Angst hatte, und genau davor hatte ich Angst."
+JAKOB: „Sie war die Einzige, die nie Angst hatte, und genau davor hatte ich Angst.“
 = "그녀는 한 번도 두려워하지 않던 유일한 사람이었고, 나는 바로 그게 두려웠다."
 BECK: Herr Wendland, warum hat Ihr Vater das nie gemeldet, obwohl es nach 1990 doch eigens Behörden dafür gab?
 = 벤틀란트 씨, 1990년 이후엔 그런 일을 맡는 기관이 따로 있었는데 아버님은 왜 한 번도 신고하지 않았습니까?
-JAKOB: Er hat es versucht, denn hier steht: „1991 angerufen, und am nächsten Tag stand ein Auto vor dem Haus."
+JAKOB: Er hat es versucht, denn hier steht: „1991 angerufen, und am nächsten Tag stand ein Auto vor dem Haus.“
 = 시도하셨습니다. 여기 이렇게 적혀 있죠. "1991년 전화함. 다음 날 집 앞에 차 한 대가 서 있었다."
-JAKOB: „Ich habe einen Sohn und eine Frau, also schreibe ich es auf, denn das Papier wird länger leben als ich."
+JAKOB: „Ich habe einen Sohn und eine Frau, also schreibe ich es auf, denn das Papier wird länger leben als ich.“
 = "내겐 아들과 아내가 있다. 그래서 적어 둔다. 종이는 나보다 오래 살 테니까."
 BECK: Und der Sohn, von dem in diesem Brief die Rede ist, sind Sie selbst.
 = 그리고 이 편지에 나오는 그 아들이 바로 당신이군요.

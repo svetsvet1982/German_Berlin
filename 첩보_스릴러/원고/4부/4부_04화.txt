@@ -27,11 +27,11 @@ MIRA: Seit gestern traue ich nicht einmal mehr meinem eigenen Kühlschrank, also
 = 나는 어제부터 우리 집 냉장고도 못 믿겠어. 그러니까 네 마음 잘 알아. 이따 봐!
 JAKOB: Warte noch kurz, Mira – hast du heute Morgen schon die Zeitungen gelesen?
 = 잠깐만, 미라. 오늘 아침 신문 벌써 봤어?
-MIRA: Natürlich, es gibt drei Kommentare über Seidlitz, die sie alle loben, und einer nennt sie sogar „die Frau, die Deutschland wieder wehrhaft macht".
+MIRA: Natürlich, es gibt drei Kommentare über Seidlitz, die sie alle loben, und einer nennt sie sogar „die Frau, die Deutschland wieder wehrhaft macht“.
 = 당연하지. 자이들리츠에 관한 칼럼이 세 개인데 전부 칭찬이야. 하나는 심지어 "독일을 다시 방어할 수 있는 나라로 만드는 여자"래.
 JAKOB: Ich frage mich nur, gegen wen genau Deutschland mit ihrer Hilfe wehrhaft werden soll.
 = 그 여자 덕분에 독일이 정확히 누구한테 맞서 방어할 수 있게 된다는 건지 궁금할 뿐이야.
-MIRA: Wenn man den Kommentar bis zum Ende liest, dann gegen Leute wie dich, nämlich „gegen Unruhestifter aus den eigenen Reihen".
+MIRA: Wenn man den Kommentar bis zum Ende liest, dann gegen Leute wie dich, nämlich „gegen Unruhestifter aus den eigenen Reihen“.
 = 칼럼을 끝까지 읽어 보면 너 같은 사람들한테 맞서서야. "내부의 소란꾼들에 맞서서"래.
 JAKOB: Dann bin ich jetzt also offiziell ein Unruhestifter, und Lea wird bestimmt sehr stolz auf mich sein.
 = 그럼 난 이제 공식적으로 소란꾼이네. 레아가 분명 아주 자랑스러워하겠다.
@@ -57,7 +57,7 @@ JAKOB: Woher wissen Sie überhaupt, was ich gestern in Lichtenberg gemacht habe?
 = 내가 어제 리히텐베르크에서 뭘 했는지 대체 어떻게 아는 거죠?
 ROTH: Weil ich bis vor drei Wochen genau derjenige war, der ihr solche Nachrichten jeden Morgen gebracht hat.
 = 3주 전까지 매일 아침 그녀에게 그런 소식을 가져다주던 사람이 바로 저였으니까요.
-JAKOB: „Ihr", sagen Sie – von wem genau sprechen Sie, Herr Roth?
+JAKOB: „Ihr“, sagen Sie – von wem genau sprechen Sie, Herr Roth?
 = "그녀"라고 하시는군요. 정확히 누구 얘기를 하는 거죠, 로트 씨?
 ROTH: Sie wissen genau, wen ich meine, denn sonst hätten Sie nicht nach dem Gärtner gesucht.
 = 누군지 정확히 아시잖아요. 그렇지 않았다면 정원사를 찾지 않으셨겠죠.
@@ -184,7 +184,7 @@ ROTH: Frau Hoffmann hat heute Morgen einen Umschlag ohne Absender bekommen, den 
 = 호프만 씨가 오늘 아침 발신인 없는 봉투를 하나 받았어요. 저한테 무슨 일이 생기면 그때만 열어야 하는 봉투죠.
 JAKOB: Davon hat Mira mir aber kein einziges Wort gesagt, obwohl wir heute schon telefoniert haben.
 = 그런데 미라는 오늘 벌써 통화했는데도 나한테 그 얘기를 한마디도 안 했어요.
-ROTH: Weil sie nicht weiß, von wem er ist, denn auf dem Umschlag steht nur: „Für die Akte."
+ROTH: Weil sie nicht weiß, von wem er ist, denn auf dem Umschlag steht nur: „Für die Akte.“
 = 누가 보낸 건지 모르니까요. 봉투엔 "파일을 위해"라고만 적혀 있거든요.
 ANSAGE: Rotes Rathaus, Ausstieg in Fahrtrichtung rechts, bitte achten Sie auf die Lücke zwischen Zug und Bahnsteig.
 = 붉은 시청역입니다. 내리실 문은 진행 방향 오른쪽입니다. 열차와 승강장 사이 틈에 주의해 주십시오.
@@ -212,7 +212,7 @@ MIRA: Jakob, hier drüben bin ich! Wer war eigentlich der Mann, der eben neben d
 = 야콥, 나 여기 있어! 방금 네 옆에 앉아 있던 남자는 누구야?
 JAKOB: Das war Roth, und er will aussagen. Mira, hast du heute Morgen zufällig einen Umschlag bekommen?
 = 로트였어. 증언하겠대. 미라, 너 혹시 오늘 아침에 봉투 받았어?
-MIRA: Woher weißt du das? Er lag vor meiner Wohnungstür, mit der Aufschrift „Für die Akte", und ich dachte, er sei von dir.
+MIRA: Woher weißt du das? Er lag vor meiner Wohnungstür, mit der Aufschrift „Für die Akte“, und ich dachte, er sei von dir.
 = 그걸 어떻게 알아? 우리 집 문 앞에 "파일을 위해"라고 적힌 채로 놓여 있었어. 너한테서 온 건 줄 알았어.
 JAKOB: Er ist von ihm, und bitte mach ihn auf keinen Fall auf, jedenfalls noch nicht.
 = 그 사람이 보낸 거야. 절대 열지 마. 적어도 아직은.

@@ -72,7 +72,7 @@ KATRIN: Übrigens meldet sie gerade wieder einen Fehler, und diesmal sieht er wi
 = 그런데 방금 또 오류를 띄웠어. 이번엔 정말 이상해 보여.
 JAKOB: Die KI meldet jeden Tag einen Fehler, und meistens ist der Fehler die KI selbst.
 = 그 AI는 매일 오류를 띄워. 그리고 대부분은 AI 자체가 오류지.
-KATRIN: Diesmal nicht, glaub mir. Lies mal, was hier steht: „Verweis auf unbekannte Signatur."
+KATRIN: Diesmal nicht, glaub mir. Lies mal, was hier steht: „Verweis auf unbekannte Signatur.“
 = 이번엔 아니야, 믿어 봐. 여기 뭐라고 적혀 있는지 읽어 봐. "알 수 없는 청구번호를 참조함."
 JAKOB: Zeig mal her. Von welcher Karte kommt denn diese Meldung?
 = 어디 보여 줘. 그 경고가 대체 어느 카드에서 나온 건데?
@@ -84,7 +84,7 @@ KATRIN: Ich habe mir die Karte schon selbst angesehen, und da steht überhaupt k
 = 내가 이미 카드를 직접 봤는데, 거기엔 숫자가 아예 없어.
 JAKOB: Keine Zahl? Jede Karte hat eine Signatur, denn das ist bei uns seit Jahrzehnten Vorschrift.
 = 숫자가 없다고? 모든 카드엔 청구번호가 있어. 우리한텐 수십 년째 그게 규정이야.
-KATRIN: Diese Karte hat nur ein einziges Wort und einen kleinen Hinweis: „Regal vierzehn, hinten."
+KATRIN: Diese Karte hat nur ein einziges Wort und einen kleinen Hinweis: „Regal vierzehn, hinten.“
 = 이 카드엔 단어 하나랑 짧은 메모 하나뿐이야. "14번 선반, 뒤쪽."
 JAKOB: Regal vierzehn? Dort steht doch nur Altbestand, den seit Jahren niemand mehr angefasst hat.
 = 14번 선반? 거긴 몇 년째 아무도 손 안 댄 옛날 문서밖에 없잖아.
@@ -96,7 +96,7 @@ KATRIN: Rate mal, du bist doch hier der Experte für alte Papiere.
 = 맞혀 봐. 여기서 오래된 서류 전문가는 너잖아.
 JAKOB: Katrin, es ist schon zehn nach fünf, und ich habe keine Lust auf Rätsel.
 = 카트린, 벌써 다섯 시 10분이야. 수수께끼 할 기분 아니야.
-KATRIN: Auf der Karte steht „Spree", und jemand hat das Wort mit Bleistift geschrieben.
+KATRIN: Auf der Karte steht „Spree“, und jemand hat das Wort mit Bleistift geschrieben.
 = 카드엔 "슈프레"라고 적혀 있어. 누군가 연필로 쓴 거야.
 JAKOB: Spree, wie der Fluss, der hier durch die Stadt fließt?
 = 슈프레? 이 도시를 흐르는 그 강처럼?
@@ -145,7 +145,7 @@ KATRIN: Ganz normal? Schau doch mal genau hin, Jakob, denn er hat keine Nummer.
 = 아주 평범하다고? 잘 좀 봐, 야콥. 번호가 없잖아.
 JAKOB: Das ist komisch, weil jeder Karton aus dem Bestand 1990 eine Signatur hat.
 = 그거 이상하네. 1990년 이관 문서 상자는 전부 청구번호가 있거든.
-KATRIN: Darauf steht nur ein Wort mit Bleistift, nämlich „Spree", genau wie auf der Karte.
+KATRIN: Darauf steht nur ein Wort mit Bleistift, nämlich „Spree“, genau wie auf der Karte.
 = 위에 연필로 단어 하나만 적혀 있어. "슈프레". 카드에 있던 거랑 똑같아.
 JAKOB: Ist das auch dieselbe Handschrift wie auf der Karteikarte?
 = 그것도 색인 카드랑 같은 필체야?
@@ -157,7 +157,7 @@ KATRIN: Jakob, das ist doch nur ein alter Karton und kein Tatort im Fernsehen.
 = 야콥, 이건 그냥 낡은 상자야. TV에 나오는 범죄 현장이 아니라고.
 JAKOB: Für einen Archivar ist jeder Karton ein Tatort. Ich schreibe also: siebzehn Uhr achtzehn, Regal vierzehn, hinten.
 = 기록 담당자한테는 모든 상자가 범죄 현장이야. 그러니까 이렇게 적을게. 17시 18분, 14번 선반, 뒤쪽.
-KATRIN: Und beim Zustand schreibst du am besten „sehr staubig". Ist der Herr Archivar jetzt zufrieden?
+KATRIN: Und beim Zustand schreibst du am besten „sehr staubig“. Ist der Herr Archivar jetzt zufrieden?
 = 상태에는 "아주 먼지투성이"라고 쓰면 되겠네. 기록관님, 이제 만족하세요?
 JAKOB: Der Herr Archivar ist zufrieden, und jetzt brauchen wir nur noch die Handschuhe.
 = 기록관님 만족하셨어. 이제 장갑만 있으면 돼.
@@ -194,7 +194,7 @@ KATRIN: Das ist kein Papier vom BND, das sehe ich sofort. Schau dir mal das Wapp
 = 이건 BND 서류가 아니야, 딱 보면 알겠어. 이 문장(紋章) 좀 봐.
 JAKOB: Das sind Hammer, Zirkel und Ährenkranz, also kommt das Papier aus der DDR.
 = 망치, 컴퍼스, 이삭 화환이네. 그러니까 이 서류는 동독 거야.
-KATRIN: Und hier oben steht „Ministerium für Staatssicherheit". Das ist die Stasi, Jakob.
+KATRIN: Und hier oben steht „Ministerium für Staatssicherheit“. Das ist die Stasi, Jakob.
 = 그리고 여기 위에 "국가보안부"라고 적혀 있어. 슈타지야, 야콥.
 JAKOB: Das ist eigentlich nicht ungewöhnlich, weil 1990 sehr viele Akten durcheinandergeraten sind.
 = 사실 그건 특이한 일이 아니야. 1990년에 문서가 아주 많이 뒤섞였거든.
@@ -204,13 +204,13 @@ JAKOB: Eigentlich hast du recht, und genau für solche Fälle gibt es ja Fehlerm
 = 원래는 네 말이 맞아. 바로 이런 경우를 위해 오류 보고서라는 게 있는 거고.
 KATRIN: Lies mir bitte die erste Seite vor, und ich halte dir solange die Lampe.
 = 첫 장 좀 읽어 줘. 그동안 내가 손전등 비춰 줄게.
-JAKOB: Hier steht, dass das Papier von der „Hauptverwaltung Aufklärung" kommt, und zwar aus der Abteilung fünfzehn in Leipzig.
+JAKOB: Hier steht, dass das Papier von der „Hauptverwaltung Aufklärung“ kommt, und zwar aus der Abteilung fünfzehn in Leipzig.
 = 여기 적힌 걸 보면 이 서류는 "해외정보총국"에서 나온 거야. 정확히는 라이프치히 관구 제15과.
 KATRIN: Hauptverwaltung Aufklärung… Das war doch der Auslandsgeheimdienst der Stasi, oder?
 = 해외정보총국이라… 그거 슈타지의 해외 정보기관이었잖아, 아니야?
 JAKOB: Genau, die HVA. Sie wollte vor allem Leute haben, die später im Westen Karriere machen würden.
 = 맞아, HVA야. 무엇보다 나중에 서독에서 출세할 사람들을 확보하고 싶어 했지.
-KATRIN: Und was ist das hier für ein Blatt? Da steht „Verpflichtungserklärung".
+KATRIN: Und was ist das hier für ein Blatt? Da steht „Verpflichtungserklärung“.
 = 그럼 여기 이 종이는 뭐야? "서약서"라고 적혀 있는데.
 JAKOB: Damit hat jemand freiwillig und geheim unterschrieben, dass er für die Stasi arbeitet.
 = 이걸로 누군가가 자발적으로, 그리고 비밀리에 슈타지를 위해 일하겠다고 서명한 거야.
@@ -224,7 +224,7 @@ JAKOB: Ja, ganz oben rechts steht: Leipzig, den zwölften März 1983.
 = 응, 오른쪽 맨 위에 적혀 있어. 라이프치히, 1983년 3월 12일.
 KATRIN: Und steht da auch, welchen Decknamen diese Person bekommen hat?
 = 그리고 이 사람이 어떤 암호명을 받았는지도 적혀 있어?
-JAKOB: Das steht hier unten in Großbuchstaben: „Deckname: SPREE."
+JAKOB: Das steht hier unten in Großbuchstaben: „Deckname: SPREE.“
 = 여기 아래 대문자로 적혀 있어. "암호명: SPREE."
 KATRIN: Siehst du, ich hatte recht, denn es ist ein Deckname und kein Fluss.
 = 거봐, 내 말이 맞았어. 강이 아니라 암호명이잖아.
@@ -234,7 +234,7 @@ KATRIN: Noch nicht ganz, denn ich will wissen, wer diese Erklärung unterschrieb
 = 아직은 아니야. 누가 이 서약서에 서명했는지 알고 싶거든.
 JAKOB: Die Unterschrift ist ganz unten. Halt die Lampe bitte etwas tiefer, weil das Papier so dunkel ist.
 = 서명은 맨 아래에 있어. 손전등 좀 더 아래로 비춰 줘, 종이가 너무 어두워.
-KATRIN: Warte, ich lese es dir vor. Der Vorname ist leicht zu lesen, er heißt „Joachim".
+KATRIN: Warte, ich lese es dir vor. Der Vorname ist leicht zu lesen, er heißt „Joachim“.
 = 잠깐, 내가 읽어 줄게. 이름은 쉽게 읽혀. "요아힘"이야.
 JAKOB: Joachim hilft uns nicht viel weiter, weil 1983 sehr viele Männer Joachim hießen.
 = 요아힘이라면 별 도움이 안 돼. 1983년엔 요아힘이라는 남자가 아주 많았거든.
@@ -257,9 +257,9 @@ JAKOB: Katrin? Warum sagst du auf einmal nichts mehr, was ist los mit dir?
 = 카트린? 왜 갑자기 아무 말도 안 해? 무슨 일이야?
 KATRIN: Hör einfach zu, Jakob, und sag bitte einen Moment lang gar nichts.
 = 그냥 들어 봐, 야콥. 잠깐만 아무 말도 하지 마.
-RADIO: Der Minister sagte wörtlich: „Wer unsere Demokratie schützen will, braucht starke Dienste."
+RADIO: Der Minister sagte wörtlich: „Wer unsere Demokratie schützen will, braucht starke Dienste.“
 = 장관은 이렇게 말했습니다. "우리 민주주의를 지키려는 사람에게는 강한 정보기관이 필요합니다."
-RADIO: „Gerade wir im Osten wissen, was ein Staat ohne Kontrolle bedeutet."
+RADIO: „Gerade wir im Osten wissen, was ein Staat ohne Kontrolle bedeutet.“
 = "특히 동독 출신인 우리는 통제받지 않는 국가가 무엇을 뜻하는지 압니다."
 JAKOB: Im Osten… Der Verteidigungsminister kommt doch selbst aus Leipzig, wenn ich mich richtig erinnere, oder?
 = 동독이라… 내 기억이 맞다면 국방장관 자신이 라이프치히 출신이지, 아마?
@@ -283,7 +283,7 @@ KATRIN: Dafür ist es zu spät, Jakob, denn du weißt ihn doch schon längst.
 = 그러기엔 너무 늦었어, 야콥. 너도 이미 알고 있잖아.
 RADIO: Das war die Stimme von Verteidigungsminister Joachim Kranz.
 = 지금까지 요아힘 크란츠 국방장관의 목소리였습니다.
-KATRIN: „Joachim Kranz." Genau so steht es hier. In seiner eigenen Handschrift.
+KATRIN: „Joachim Kranz.“ Genau so steht es hier. In seiner eigenen Handschrift.
 = "요아힘 크란츠." 여기에 정확히 그렇게 적혀 있어. 그 사람 자기 필체로.
 #NEXT
-1부 2화 — «Deckname „Spree"»(암호명 슈프레) — 야콥과 카트린은 밤을 새워 파일을 읽어 나간다. 접선 보고서와 담당관의 이름, 그리고 비어 있는 47쪽. "공개해야 한다"는 카트린과 "절차대로 보고해야 한다"는 야콥이 처음으로 부딪친다. 그리고 새벽, 색인 카드 구석에서 야콥은 낯익은 필체를 발견한다.
+1부 2화 — «Deckname „Spree“»(암호명 슈프레) — 야콥과 카트린은 밤을 새워 파일을 읽어 나간다. 접선 보고서와 담당관의 이름, 그리고 비어 있는 47쪽. "공개해야 한다"는 카트린과 "절차대로 보고해야 한다"는 야콥이 처음으로 부딪친다. 그리고 새벽, 색인 카드 구석에서 야콥은 낯익은 필체를 발견한다.

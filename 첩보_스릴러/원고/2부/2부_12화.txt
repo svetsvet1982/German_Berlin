@@ -29,7 +29,7 @@ AYLIN: Sie redet sehr viel, über Daten, Passwörter und die Wege, auf denen die
 = 아주 많이 말해. 데이터, 비밀번호, 설계도가 조선소 밖으로 빠져나간 경로까지. 아주 협조적이야.
 JAKOB: Aber einen Namen hat sie immer noch nicht genannt, oder?
 = 그래도 이름은 아직 말 안 했지?
-AYLIN: Nein, denn bei jeder Frage nach der Stimme sagt sie nur „Wien", wie eine kaputte Schallplatte.
+AYLIN: Nein, denn bei jeder Frage nach der Stimme sagt sie nur „Wien“, wie eine kaputte Schallplatte.
 = 안 했어. 그 목소리에 관해 물을 때마다 "빈"이라고만 해. 고장 난 레코드판처럼.
 JAKOB: Darf ich kurz mit ihr sprechen, auch wenn es vielleicht nichts bringt?
 = 아무 소용 없을지도 모르지만, 잠깐 얘기해 봐도 될까?
@@ -43,7 +43,7 @@ KATRIN: Besser als in den letzten zehn Jahren. Seltsam, oder? Im Gefängnis schl
 = 지난 10년보다 잘 자요. 이상하죠? 감옥에서 바깥보다 더 편히 자게 되네요.
 JAKOB: Hast du in der Nacht nach der Brücke das Wort gesendet, wie Frau Demir es wollte?
 = 다리 일 있던 그날 밤, 데미르 씨가 원한 대로 그 단어 보냈어?
-KATRIN: Frau Demir hat mich um Mitternacht „Blüte" schreiben lassen, aber ich glaube, die Stimme weiß es trotzdem.
+KATRIN: Frau Demir hat mich um Mitternacht „Blüte“ schreiben lassen, aber ich glaube, die Stimme weiß es trotzdem.
 = 데미르 씨가 자정에 "블뤼테"라고 쓰게 해 줬어요. 그래도 그 목소리는 결국 알 것 같아요.
 JAKOB: Warum glaubst du das, wenn alles wie immer ausgesehen hat?
 = 다 평소처럼 보였는데 왜 그렇게 생각해?
@@ -62,7 +62,7 @@ AYLIN: Mit Sorin hatte sie leider recht. Komm her und schau dir das auf dem Bild
 = 소린에 대해선 안타깝게도 그쪽 말이 맞았어. 이리 와서 화면 좀 봐.
 JAKOB: Was ist das auf dem Satellitenbild? Ist das etwa ein Schiff?
 = 위성 사진에 있는 게 뭐야? 혹시 배야?
-AYLIN: Ein Tanker, die „Marina K.", unter der Flagge eines kleinen Inselstaats, zwanzig Jahre alt, rostig und ohne gute Versicherung.
+AYLIN: Ein Tanker, die „Marina K.“, unter der Flagge eines kleinen Inselstaats, zwanzig Jahre alt, rostig und ohne gute Versicherung.
 = 유조선이야. "마리나 K."호. 작은 섬나라 국기를 달았고, 20년 된 녹슨 배에 제대로 된 보험도 없어.
 JAKOB: Das klingt genau nach einem Schiff aus der Schattenflotte, über die alle in den Nachrichten reden.
 = 딱 뉴스에서 다들 말하는 그 그림자 선단 배 같네.
@@ -198,7 +198,7 @@ AYLIN: Sie ist zu allen freundlich, und genau deshalb ist sie seit dreißig Jahr
 = 그분은 누구한테나 친절해. 바로 그래서 30년 동안 본과 베를린에서 버텼고, 이제는 맨 꼭대기에 있는 거고.
 JAKOB: Weiß sie schon von der Bedingung, die Katrin an der Brücke gestellt hat?
 = 카트린이 다리에서 내건 조건에 대해선 벌써 알아?
-AYLIN: Seit heute Morgen, und sie hat sofort gesagt: „Gut, Herr Wendland soll mitfahren, er kennt sie am besten."
+AYLIN: Seit heute Morgen, und sie hat sofort gesagt: „Gut, Herr Wendland soll mitfahren, er kennt sie am besten.“
 = 오늘 아침부터. 그리고 바로 이렇게 말했어. "좋아요, 벤틀란트 씨가 같이 가야죠. 그 사람이 그녀를 제일 잘 아니까요."
 JAKOB: Das ist eigentlich sehr nett von ihr, findest du nicht?
 = 사실 아주 친절한 거잖아, 안 그래?
@@ -232,7 +232,7 @@ JAKOB: Und was genau soll ich in Wien machen, wenn du die Verhandlungen leitest?
 = 네가 협상을 이끌면 난 빈에서 정확히 뭘 하는데?
 AYLIN: Du begleitest Katrin im Zug nach Wien und hörst ihr zu, aber mehr auch nicht.
 = 넌 빈행 기차에서 카트린을 호송하고 그녀 얘기를 들어. 그 이상은 아니고.
-JAKOB: „Mehr nicht." Genau das hat mir Feldmann im November auch gesagt, und du weißt, wie es ausgegangen ist.
+JAKOB: „Mehr nicht.“ Genau das hat mir Feldmann im November auch gesagt, und du weißt, wie es ausgegangen ist.
 = "그 이상은 아니고." 펠트만 과장님도 11월에 나한테 딱 그렇게 말했어. 그게 어떻게 끝났는지 알잖아.
 #SECTION 결말 — FÄHRE 62
 JAKOB: Lea? Kannst du mich hören? Hier auf dem Wasser ist es gerade sehr windig.
@@ -284,4 +284,4 @@ JAKOB: Bis Mai sind es noch zehn Wochen, das ist eigentlich eine lange Zeit.
 AYLIN: Zehn Wochen gehen schnell vorbei. Pack warm ein. In Wien ist es nur tagsüber Frühling.
 = 10주는 금방 가. 옷 따뜻하게 챙겨. 빈은 낮에만 봄이거든.
 #NEXT
-3부 1화 — «Servus, Herr Wendland»(세르부스, 벤틀란트 씨) — 2027년 5월, 빈으로 가는 기차. 야콥은 호송 중인 카트린과 같은 객실에 마주 앉는다. 빈 중앙역에서 기다리는 사람은 오스트리아 방첩기관 DSN의 수사관 테레자 그루버. 맞교환까지 남은 시간은 12일. 그리고 카트린이 속삭인다. "모스크바가 날 원하는 게 아니에요. 정원사가 날 원하는 거예요."
+3부 1화 — «Servus, Herr Wendland»(세르부스, 벤틀란트 씨) — 2027년 5월, 빈으로 가는 기차. 야콥은 호송 중인 카트린과 같은 침대칸 객차에서 밤을 보낸다. 빈 중앙역에서 기다리는 사람은 오스트리아 방첩기관 DSN의 수사관 테레자 그루버. 맞교환까지 남은 시간은 12일. 그리고 카트린이 속삭인다. "모스크바가 날 원하는 게 아니에요. 정원사가 날 원하는 거예요."

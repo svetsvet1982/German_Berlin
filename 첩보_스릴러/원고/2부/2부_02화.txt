@@ -186,7 +186,7 @@ JAKOB: Hallo, Katrin. Du siehst müde aus, schläfst du in diesem Hotel überhau
 KATRIN: Und du siehst mit deinem Helm aus wie ein echter Ingenieur, das ist fast ein bisschen lustig.
 = 그리고 넌 헬멧 쓰니까 진짜 엔지니어 같아. 좀 웃기기까지 하다.
 JAKOB: Dann lach bitte ganz leise laut, damit uns die Kamera hier oben nicht hört.
-= 그럼 아주 조용히 크게 웃어 줘. 여기 위 카메라가 못 듣게.
+= 그럼 아주 조용히 시끄럽게 웃어 줘. 여기 위 카메라가 못 듣게.
 KATRIN: Erdgeschoss. Auf Wiedersehen, Herr Wendt, und viel Erfolg im Dock.
 = 1층이네요. 안녕히 가세요, 벤트 씨. 도크에서 잘 되길 바라요.
 #SECTION 위기 — FREITAG, DREIUNDZWANZIG UHR

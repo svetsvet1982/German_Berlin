@@ -72,7 +72,7 @@ JAKOB: Ich sehe Zeichnungen, E-Mails und seinen Kalender, also alles ganz normal
 = 도면, 이메일, 일정표가 보여요. 전부 평범해요. 정리를 아주 잘하는 사람이네요.
 AYLIN: Suchen Sie nach Ordnern, die nicht zur Arbeit passen, zum Beispiel mit privaten oder seltsamen Namen.
 = 업무와 안 맞는 폴더를 찾아봐요. 예를 들면 개인적이거나 이상한 이름이 붙은 거요.
-JAKOB: Hier ist einer, der „Privat" heißt, und darin liegt noch ein Ordner mit dem Namen „Anke".
+JAKOB: Hier ist einer, der „Privat“ heißt, und darin liegt noch ein Ordner mit dem Namen „Anke“.
 = 여기 "개인"이라는 폴더가 하나 있고, 그 안에 "앙케"라는 폴더가 또 있어요.
 AYLIN: Wer ist Anke? Steht der Name irgendwo in unseren Unterlagen über Harmsen?
 = 앙케가 누구죠? 하름센에 관한 우리 자료 어딘가에 그 이름이 있나요?
@@ -96,7 +96,7 @@ JAKOB: Nein, so sehen Beweise aus, wenn jemand sie extra für uns hingelegt hat,
 = 아니요. 누가 우리가 찾으라고 일부러 갖다 놓으면 증거가 이렇게 생기죠.
 AYLIN: Das müssen Sie mir erklären, und zwar mit Fakten, nicht mit Sympathie.
 = 그건 설명해 줘야겠어요. 호감 말고 사실로요.
-JAKOB: Jens speichert nie etwas unter „Privat". Er druckt alles aus und legt es in Mappen, weil er Computer hasst.
+JAKOB: Jens speichert nie etwas unter „Privat“. Er druckt alles aus und legt es in Mappen, weil er Computer hasst.
 = 옌스는 뭘 "개인" 폴더에 저장하는 사람이 아니에요. 컴퓨터를 싫어해서 다 출력해 서류철에 넣거든요.
 AYLIN: Menschen ändern ihre Gewohnheiten, wenn sie etwas verstecken wollen, das wissen Sie genauso gut wie ich.
 = 뭔가 숨기고 싶을 때 사람은 습관을 바꿔요. 당신도 나만큼 잘 알잖아요.
@@ -182,7 +182,7 @@ SVETA: Du siehst wirklich schlecht aus. Was ist los mit dir, ist etwas passiert?
 = 너 정말 안색이 안 좋다. 무슨 일 있어? 뭐가 생겼어?
 JAKOB: Darf ich dich etwas über Jens fragen, auch wenn die Frage komisch klingt?
 = 이상하게 들려도 옌스에 대해 하나 물어봐도 될까?
-SVETA: Über Jens? Er ist der einzige Chef hier, der mich nicht „die Ukrainerin" nennt, sondern meinen Namen benutzt.
+SVETA: Über Jens? Er ist der einzige Chef hier, der mich nicht „die Ukrainerin“ nennt, sondern meinen Namen benutzt.
 = 옌스? 여기서 나를 "우크라이나 여자"라고 안 부르고 이름으로 불러 주는 유일한 상사야.
 JAKOB: Weißt du, wo er letzten Freitag gegen zehn Uhr abends war?
 = 지난 금요일 밤 열 시쯤 그 사람이 어디 있었는지 알아?
@@ -229,7 +229,7 @@ JAKOB: Das Schweißprotokoll beweist, dass Harmsen in Halle vier war, als sein K
 = 용접 기록이 증명해요. 그 사람 계정이 미끼 파일을 열었을 때 하름센은 4번 홀에 있었어요. 시각 기록과 서명 두 개까지 있어요.
 AYLIN: Und wer hat sich dann zu dieser Zeit an seinem Rechner angemeldet?
 = 그럼 그 시간에 그 사람 컴퓨터에 로그인한 건 누구예요?
-JAKOB: Jemand anders, mit seinem Passwort. Die Dateien im Ordner „Anke" hat jemand für uns hingelegt.
+JAKOB: Jemand anders, mit seinem Passwort. Die Dateien im Ordner „Anke“ hat jemand für uns hingelegt.
 = 다른 사람이에요. 그 사람 비밀번호로요. "앙케" 폴더의 파일들은 누가 우리 보라고 갖다 놓은 거예요.
 AYLIN: Dann hätten wir morgen den falschen Mann verhaftet, und das vor der ganzen Werft.
 = 그럼 내일 우리가 엉뚱한 사람을 체포할 뻔했네요. 그것도 조선소 사람들이 다 보는 앞에서.

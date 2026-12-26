@@ -42,7 +42,7 @@ JAKOB: Meine Mutter hat die Blumen sofort in eine Vase gestellt, aber ich habe s
 = 엄마는 그 꽃을 바로 꽃병에 꽂았는데, 난 오늘 아침에 쓰레기통에 버렸어.
 AYLIN: Und was hat deine Mutter dazu gesagt, als sie die Blumen im Müll gefunden hat?
 = 쓰레기통에서 그 꽃을 발견하셨을 때 어머니는 뭐라셨어?
-JAKOB: Sie hat gesagt: „Blumen können nüscht dafür", und dann hat sie sie wieder herausgeholt und in die Vase gestellt.
+JAKOB: Sie hat gesagt: „Blumen können nüscht dafür“, und dann hat sie sie wieder herausgeholt und in die Vase gestellt.
 = "꽃이 무슨 죄냐" 하시더니 다시 꺼내서 꽃병에 꽂으셨어.
 AYLIN: Eine kluge Frau. Wir sind übrigens da – dort hinten am Tower-Eingang. Siehst du jemanden, der auf dich wartet?
 = 현명하신 분이네. 그건 그렇고 다 왔어. 저기 뒤 관제탑 입구. 널 기다리는 사람 보여?
@@ -52,7 +52,7 @@ AYLIN: Ein Bundesminister, der um elf Uhr nachts joggt, ist entweder sehr klug o
 = 밤 열한 시에 조깅하는 연방 장관이라니, 아주 영리하거나 아주 절박하거나 둘 중 하나야.
 JAKOB: Wenn du mich fragst, dann ist er vermutlich beides zugleich, und das macht ihn gefährlich.
 = 내 생각엔 아마 둘 다일 거야. 그래서 더 위험한 거고.
-AYLIN: Steck dir den Knopf ins Ohr, damit ich alles mithören kann, und wenn ich „Regen" sage, gehst du sofort zurück zum Auto.
+AYLIN: Steck dir den Knopf ins Ohr, damit ich alles mithören kann, und wenn ich „Regen“ sage, gehst du sofort zurück zum Auto.
 = 이어폰 꽂아. 내가 다 들을 수 있게. 그리고 내가 "비"라고 하면 바로 차로 돌아와.
 JAKOB: Bei klarem und trockenem Wetter soll ich also auf Regen achten – verstanden, ich passe auf.
 = 맑고 건조한 날씨에 비를 조심하라는 거구나. 알았어, 조심할게.
@@ -126,7 +126,7 @@ KRANZ: In eine Wohnung in Gohlis, im Hinterhaus, vierter Stock, mit einer Birke 
 = 골리스의 한 아파트였어요. 뒷채 4층, 마당에 자작나무가 있었고, 마루 왁스랑 식은 담배 냄새가 났죠.
 JAKOB: Und dort saß Major Brückner und wartete bereits auf Sie, nehme ich an.
 = 그리고 거기에 브뤼크너 소령이 이미 앉아서 장관님을 기다리고 있었겠죠.
-KRANZ: Damals nannte er sich „Herr Bergmann"; er war sehr höflich, bot mir Tee an und sprach dann plötzlich über meinen Vater.
+KRANZ: Damals nannte er sich „Herr Bergmann“; er war sehr höflich, bot mir Tee an und sprach dann plötzlich über meinen Vater.
 = 그때는 자기를 "베르크만 씨"라고 했어요. 아주 정중했고, 차를 권하더니 갑자기 제 아버지 얘기를 꺼내더군요.
 JAKOB: Warum ausgerechnet über Ihren Vater, wenn es doch eigentlich um Sie gehen sollte?
 = 원래 장관님 얘기였을 텐데, 왜 하필 아버님 얘기를요?
@@ -203,7 +203,7 @@ KRANZ: Das habe ich später auch begriffen: Wer eine Kopie hat, bevor das Origin
 = 저도 나중에야 깨달았어요. 원본이 발견되기 전에 사본을 가진 사람은 원본이 어디 있는지 아는 사람이라는 걸요.
 JAKOB: Oder es ist jemand, der dafür gesorgt hat, dass das Original genau in diesem Moment gefunden wird.
 = 아니면 바로 그 순간에 원본이 발견되도록 손을 쓴 사람이거나요.
-KRANZ: Daran habe ich damals nicht gedacht, denn sie sagte nur: „Joachim, da kommt etwas auf dich zu. Ich kann sie verschwinden lassen. Vertrau mir."
+KRANZ: Daran habe ich damals nicht gedacht, denn sie sagte nur: „Joachim, da kommt etwas auf dich zu. Ich kann sie verschwinden lassen. Vertrau mir.“
 = 그때는 그 생각을 못 했어요. 그녀는 이렇게만 말했죠. "요아힘, 너한테 뭔가 닥칠 거야. 내가 그걸 없앨 수 있어. 날 믿어."
 JAKOB: Und Sie haben ihr vertraut, obwohl Sie wussten, wer sie damals in Leipzig gewesen war.
 = 그리고 라이프치히 시절 그녀가 어떤 사람이었는지 알면서도 믿으셨군요.

@@ -119,7 +119,7 @@ LEA: Ich bekomme ihn nächstes Jahr auch, aber für Mädchen ist er freiwillig, 
 = 나도 내년에 받아. 여자는 자율인데, 뭐에 체크해야 할지 모르겠어.
 JAKOB: Was genau meinst du damit, dass du nicht weißt, was du ankreuzen sollst?
 = 뭐에 체크해야 할지 모르겠다는 게 정확히 무슨 뜻이야?
-LEA: Da steht die Frage „Sind Sie bereit, Wehrdienst zu leisten?", und Emma will nein ankreuzen, während ihr Bruder ja angekreuzt hat.
+LEA: Da steht die Frage „Sind Sie bereit, Wehrdienst zu leisten?“, und Emma will nein ankreuzen, während ihr Bruder ja angekreuzt hat.
 = 거기 "병역을 수행할 의향이 있습니까?"라는 질문이 있어. 엠마는 아니오에 체크하겠다는데, 엠마 오빠는 예에 체크했어.
 JAKOB: Und wofür würdest du dich entscheiden, wenn du heute schon antworten müsstest?
 = 그럼 너는 오늘 당장 대답해야 한다면 어느 쪽을 고를 것 같아?
@@ -174,7 +174,7 @@ RENATE: Sie ist von meiner Mutter, und gelesen habe ich sie nie, aber versteckt 
 = 우리 엄마 거야. 읽은 적은 한 번도 없지만, 그 안에 숨긴 건 꽤 많지.
 LEA: Ist dieser Brief etwa von Opa, den ich nie kennengelernt habe?
 = 그 편지, 혹시 내가 한 번도 못 만난 할아버지 거야?
-RENATE: Er ist von Opa, der ihn 2008 geschrieben hat, als er schon krank war, und er hat gesagt: „Gib ihn dem Jungen erst, wenn er den Namen kennt."
+RENATE: Er ist von Opa, der ihn 2008 geschrieben hat, als er schon krank war, und er hat gesagt: „Gib ihn dem Jungen erst, wenn er den Namen kennt.“
 = 할아버지 거야. 2008년에 이미 아플 때 썼지. 그러면서 "그 애가 그 이름을 알게 되면 그때 줘"라고 했어.
 JAKOB: Den Namen, sagt er, also muss er ihn schon damals gekannt haben.
 = 그 이름이라니, 그럼 아버지는 그때 이미 알고 계셨던 게 틀림없네요.
@@ -184,41 +184,41 @@ JAKOB: Du hast diesen Brief in neunzehn Jahren wirklich kein einziges Mal geöff
 = 이 편지를 19년 동안 정말 한 번도 안 열어 보셨어요?
 RENATE: Er war an dich gerichtet, und auch eine alte Frau aus Lichtenberg hat ihre Prinzipien.
 = 너한테 쓴 거잖아. 리히텐베르크 할망구한테도 원칙이라는 게 있다.
-JAKOB: „Lieber Jakob, wenn du das liest, ist SPREE aufgetaucht, und du hast nicht aufgehört, was mich freut und mir zugleich Angst macht."
+JAKOB: „Lieber Jakob, wenn du das liest, ist SPREE aufgetaucht, und du hast nicht aufgehört, was mich freut und mir zugleich Angst macht.“
 = "사랑하는 야콥. 네가 이걸 읽는다면 SPREE가 나타났고 너는 멈추지 않았다는 뜻이겠지. 그게 기쁘기도 하고 동시에 두렵기도 하다."
 LEA: Er hat dich wirklich gut gekannt, Papa, und zwar viel besser, als du immer geglaubt hast.
 = 할아버지는 아빠를 정말 잘 알았네. 아빠가 늘 생각했던 것보다 훨씬 더.
-JAKOB: „Du warst sieben, als die Mauer fiel, und deine Mutter sagt, dass du mich an diesem Abend gesucht hast, aber ich war nicht da, und ich will dir sagen, warum."
+JAKOB: „Du warst sieben, als die Mauer fiel, und deine Mutter sagt, dass du mich an diesem Abend gesucht hast, aber ich war nicht da, und ich will dir sagen, warum.“
 = "장벽이 무너질 때 너는 일곱 살이었고, 엄마 말로는 그날 저녁 네가 나를 찾았다더구나. 하지만 나는 거기 없었고, 왜 그랬는지 말해 주고 싶다."
 RENATE: Lies weiter, Jakob, und hör jetzt bloß nicht auf.
 = 계속 읽어라, 야콥. 지금 멈추지 말고.
-JAKOB: „Um sieben Uhr hörten wir im Radio, dass die Grenze offen ist, und alle sind gelaufen, zur Bornholmer Straße, zu ihren Familien und in die Kneipen."
+JAKOB: „Um sieben Uhr hörten wir im Radio, dass die Grenze offen ist, und alle sind gelaufen, zur Bornholmer Straße, zu ihren Familien und in die Kneipen.“
 = "일곱 시에 라디오에서 국경이 열렸다는 소식을 들었고, 모두 뛰어나갔다. 보른홀머 거리로, 가족에게로, 술집으로."
-JAKOB: „Ich bin in der Normannenstraße geblieben, weil im Keller von Haus 7 schon die ersten Säcke standen und man angefangen hatte, Akten zu zerreißen."
+JAKOB: „Ich bin in der Normannenstraße geblieben, weil im Keller von Haus 7 schon die ersten Säcke standen und man angefangen hatte, Akten zu zerreißen.“
 = "나는 노르만넨 거리에 남았다. 7동 지하에는 벌써 첫 자루들이 서 있었고, 사람들이 문서를 찢기 시작했기 때문이다."
 LEA: Sie haben die Akten zerrissen, während draußen alle gefeiert haben?
 = 밖에서 다들 축하하는 동안 그 사람들은 파일을 찢고 있었다고?
-JAKOB: „In einem dieser Säcke lag die Akte GÄRTNER, und ich habe gesehen, wer sie hineingelegt hat und wie der Sack danach zugebunden wurde."
+JAKOB: „In einem dieser Säcke lag die Akte GÄRTNER, und ich habe gesehen, wer sie hineingelegt hat und wie der Sack danach zugebunden wurde.“
 = "그 자루들 중 하나에 GÄRTNER 파일이 들어 있었다. 나는 누가 그걸 넣는지, 그리고 그 뒤 자루가 어떻게 묶이는지 지켜봤다."
-JAKOB: „In dieser Nacht habe ich die Nummer auf dem Sack aufgeschrieben, nämlich 2214, und ich habe ein rotes W auf das Etikett gemalt und einen roten Faden an den Knoten gebunden, damit niemand ihn mit den anderen verbrennt."
+JAKOB: „In dieser Nacht habe ich die Nummer auf dem Sack aufgeschrieben, nämlich 2214, und ich habe ein rotes W auf das Etikett gemalt und einen roten Faden an den Knoten gebunden, damit niemand ihn mit den anderen verbrennt.“
 = "그날 밤 나는 자루의 번호를 적어 두었다. 2214. 그리고 아무도 다른 자루와 함께 태우지 못하게 꼬리표에 빨간 W를 쓰고 매듭에 빨간 실을 묶었다."
 RENATE: Ein roter Faden aus meinem Nähkasten, den ich danach nie wiedergefunden habe.
 = 내 바느질 상자에서 가져간 빨간 실이구나. 그 뒤로 다시는 못 찾았던.
-JAKOB: „Einer musste bleiben und aufschreiben, was sie vernichten wollten, und an diesem Abend war ich das, also verzeih mir, dass ich nicht bei euch war."
+JAKOB: „Einer musste bleiben und aufschreiben, was sie vernichten wollten, und an diesem Abend war ich das, also verzeih mir, dass ich nicht bei euch war.“
 = "누군가는 남아서 그들이 없애려던 것을 적어 둬야 했다. 그날 저녁엔 그게 나였다. 그러니 너희 곁에 없었던 걸 용서해 다오."
 LEA: Papa, du weinst ja, und das habe ich bei dir noch nie gesehen.
 = 아빠, 울고 있잖아. 아빠가 우는 거 처음 봐.
 JAKOB: Ich lese nur vor, Lea, also lass mich bitte zu Ende lesen, bevor ich aufhöre.
 = 그냥 읽는 거야, 레아. 멈추기 전에 끝까지 읽게 해 줘.
-JAKOB: „Im Januar habe ich den Karton SPREE herausgeholt, nicht weil Kranz wichtig war, sondern weil man mit ihm eines Tages den GÄRTNER finden kann."
+JAKOB: „Im Januar habe ich den Karton SPREE herausgeholt, nicht weil Kranz wichtig war, sondern weil man mit ihm eines Tages den GÄRTNER finden kann.“
 = "1월에 나는 SPREE 상자를 빼냈다. 크란츠가 중요해서가 아니라, 언젠가 그걸로 GÄRTNER를 찾을 수 있기 때문이었다."
-JAKOB: „Ich habe Angst vor dieser Frau gehabt, Jakob, denn sie war jung, freundlich und klüger als alle Offiziere, und sie brachte immer Blumen mit."
+JAKOB: „Ich habe Angst vor dieser Frau gehabt, Jakob, denn sie war jung, freundlich und klüger als alle Offiziere, und sie brachte immer Blumen mit.“
 = "나는 그 여자가 무서웠다, 야콥. 젊고, 친절하고, 어느 장교보다도 똑똑했지. 그리고 늘 꽃을 들고 왔다."
 RENATE: Blumen hat sie mir auch gebracht, vor gut zwei Wochen, und zwar mit genau diesem Lächeln.
 = 나한테도 꽃을 가져왔지. 2주쯤 전에, 바로 그 미소를 지으면서.
-JAKOB: „Ich war ein kleiner Mann in einem schlechten Staat und habe vieles falsch gemacht, aber ich habe das Papier nie belogen."
+JAKOB: „Ich war ein kleiner Mann in einem schlechten Staat und habe vieles falsch gemacht, aber ich habe das Papier nie belogen.“
 = "나는 나쁜 국가의 작은 사람이었고 잘못한 것도 많다. 하지만 종이에게 거짓말을 한 적은 없다."
-JAKOB: „Eine Akte ohne Nummer ist eine Akte, die jemand verstecken will. Gib ihr eine Nummer."
+JAKOB: „Eine Akte ohne Nummer ist eine Akte, die jemand verstecken will. Gib ihr eine Nummer.“
 = "번호 없는 파일은 누군가 숨기고 싶어 하는 파일이다. 그 파일에 번호를 붙여 다오."
 #SECTION 결말 — AN DER SPREE
 RENATE: Jetzt weißt du es, und jetzt weiß ich es auch, nachdem ich siebenunddreißig Jahre lang gedacht habe, dass er bei einer anderen Frau war.
@@ -273,7 +273,7 @@ MIRA: Das ist leider noch nicht alles, denn die Überschrift ist bei allen drei 
 = 안타깝지만 그게 다가 아니야. 신문 세 곳 제목이 한 글자도 안 다르게 똑같아.
 JAKOB: Dann lies sie mir bitte vor, ganz genau so, wie sie dort steht.
 = 그럼 거기 적힌 그대로 정확히 읽어 줘.
-MIRA: Die Überschrift lautet: „Stasi-Sohn jagt Minister."
+MIRA: Die Überschrift lautet: „Stasi-Sohn jagt Minister.“
 = 제목은 이거야. "슈타지의 아들이 장관을 쫓는다."
 #NEXT
 4부 11화 — «Reichstag»(의사당) — 금요일 아침, 모든 신문이 "슈타지의 아들"을 이야기한다. 통제위원회 공개 청문회에서 크란츠의 증언, 필적 감정, 찢긴 문서 조각, 카트린의 증언, 로트의 서면 진술이 차례로 이어지고, 자이들리츠는 끝까지 침착하게 반박한다. 마지막 증인으로 선 야콥은 아버지의 수첩과 편지를 읽는다.
