@@ -3,7 +3,7 @@ EP: 3
 TITLE: Luciakvällen
 SUBTITLE: 루시아의 밤 · 사건 7 도입, 카페 Biggans
 META: 대사 120턴 · 난이도 B1+ · 배경: 12월 13일 일요일 저녁, 루시아 행렬이 지나가는 카페 Biggans
-CAST: BIGGAN | 카페 사장 · Biggans (사무소 1층)
+CAST: BIGGAN | 카페 사장 · Biggans (건물 1층)
 CAST: JOHAN | 변호사 (M&A·규제 전문)
 CAST: DANIEL | 응급의학과 전문의
 CAST: MAJA | 공인회계사 (감사·세무)
@@ -13,22 +13,22 @@ CAST: OXENSTIERNA | 부활한 스웨덴 제국 재상 (1583–1654)
 CAST: HAMMARSKJÖLD | 부활한 유엔 사무총장 (1905–1961)
 CAST: WICKSELL | 부활한 경제학자 (1851–1926)
 CAST: NOEL | 16세 · 카페에서 주말에 설거지하는 아이 (가상)
-NOTE: ※ 12월 13일은 루시아의 날입니다. 흰 옷을 입고 머리에 촛불 관을 쓴 루시아와 행렬이 «Sankta Lucia»를 부르며 어둠 속을 걷고, 사람들은 사프란 번(lussekatt)과 따뜻한 향신료 와인(glögg)을 나눕니다. 그 밤, 1부 10화의 Noel이 겁에 질려 카페로 숨어듭니다. 동결된 계좌 때문에 그에게 계좌를 빌렸던 사람들이 ‘빚’을 갚으라며 협박하고 있습니다. 협박(olaga hot)은 범죄이고 경찰에 신고할 수 있지만, 아이들 사이에서는 신고하는 사람을 ‘golare(밀고자)’라고 부르며 두려워합니다. 이 극은 폭력을 보여 주지 않고, 두려움과 그 곁에 서는 어른들을 그립니다. 표현 초점: hota, skuld, rädd, gömma sig, ljus.
+NOTE: ※ 12월 13일은 루시아의 날입니다. 흰 옷을 입고 머리에 촛불 관을 쓴 루시아와 행렬이 «Sankta Lucia»를 부르며 어둠 속을 걷고, 사람들은 사프란 번(lussekatt)과 따뜻한 향신료 와인(glögg)을 나눕니다. 그 밤, 1부 10화의 Noel이 겁에 질려 카페로 숨어듭니다. 계좌가 동결되자, 그에게서 계좌를 빌렸던 사람들이 ‘빚’을 갚으라며 협박하고 있습니다. 협박(olaga hot)은 범죄이고 경찰에 신고할 수 있지만, 아이들 사이에서는 신고하는 사람을 ‘golare(밀고자)’라고 부르며 두려워합니다. 이 극은 폭력을 보여 주지 않고, 두려움과 그 곁에 서는 어른들을 그립니다. 표현 초점: hota, skuld, rädd, gömma sig, ljus.
 
 # 도입 — LUSSEKATTER OCH LJUS
 BIGGAN: Lussekatter, glögg och pepparkakor, och allt är nybakat i morse. Nu är det Lucia, mina vänner!
-= 사프란 번, 글뢰그, 생강 쿠키, 전부 오늘 아침에 새로 구운 거야. 이제 루시아야, 얘들아!
+= 사프란 번, 글뢰그, 생강 쿠키, 전부 오늘 아침에 새로 구운 거야. 드디어 루시아야, 여러분!
 ELSA: Jag var Lucia i skolan i Kiruna, tre år i rad, eftersom ingen annan ville stå längst fram och sjunga solo.
 = 저 키루나 학교에서 루시아였어요, 3년 연속이요. 아무도 맨 앞에 서서 혼자 노래하고 싶어 하지 않았거든요.
 ANTON: Med riktiga ljus i håret, som en levande ljusstake?
 = 머리에 진짜 촛불 꽂고, 살아 있는 촛대처럼?
 ELSA: Batteriljus. Riktiga ljus är förbjudna i skolan, så att ingen ska sätta eld på håret. Mormor tyckte att det var fusk och att en riktig Lucia ska känna värmen från lågorna.
 = 건전지 촛불이요. 진짜 촛불은 학교에서 금지예요, 아무도 머리에 불을 내지 않도록요. 할머니는 그게 반칙이고, 진짜 루시아라면 불꽃의 열기를 느껴야 한다고 하셨어요.
-OXENSTIERNA: På min tid fanns ingen Lucia i Stockholm. I december fanns bara mörker, kyla och pest, och ingen sjöng om ljus.
-= 내 시절엔 스톡홀름에 루시아가 없었네. 12월엔 어둠과 추위와 역병뿐이었고, 아무도 빛을 노래하지 않았지.
+OXENSTIERNA: På min tid fanns icke någon Lucia i Stockholm. I december fanns bara mörker, kyla och pest, och ingen sjöng om ljus.
+= 내 시절엔 스톡홀름에 루시아가 없었소. 12월엔 어둠과 추위와 역병뿐이었고, 아무도 빛을 노래하지 않았소.
 DANIEL: Tack för den stämningen, herr Oxenstierna. Precis vad vi behövde i kväll.
-= 분위기 고맙네요, 옥센셰르나 님. 오늘 밤 딱 필요했던 거예요.
-HAMMARSKJÖLD: Jag tyckte alltid om Lucia, även de år då jag var långt hemifrån och firade den på ett kontor i New York. Det är den enda högtid där ljuset går genom mörkret, inte bort från det.
+= 분위기 잘 잡아 주셔서 고맙네요, 옥센셰르나 님. 오늘 밤 딱 필요했던 얘기예요.
+HAMMARSKJÖLD: Jag tyckte alltid om Lucia, även de år då jag var långt hemifrån och firade den på ett kontor i New York. Det är den enda högtiden där ljuset går genom mörkret, inte bort från det.
 = 저는 늘 루시아가 좋았어요. 집에서 멀리 떨어져 뉴욕의 사무실에서 보내던 해에도요. 빛이 어둠을 피해 가는 게 아니라 어둠을 뚫고 지나가는 유일한 명절이니까요.
 JOHAN: Hör ni? Luciatåget från Sofia kyrka. De går förbi här klockan sju, precis som varje år.
 = 들려? 소피아 교회 루시아 행렬이야. 매년 그렇듯 일곱 시에 여기 앞을 지나가.
@@ -40,7 +40,7 @@ ELSA: ”…kring jord, som sol förlät, skuggorna ruva.”
 = ‘…해가 떠나 버린 땅 위에, 그림자들이 웅크리네.’
 ANTON: Jag har aldrig förstått texten, honestly. Vad är en ”stuva”, och varför ruvar skuggorna hela tiden?
 = 난 그 가사를 한 번도 이해 못 했어, 솔직히. ‘스투바’가 뭐고, 그림자는 왜 계속 웅크리는 건데?
-MAJA: Ingen förstår texten, Anton. Det är hela meningen med den.
+MAJA: Ingen förstår texten, Anton. Det är hela poängen.
 = 아무도 그 가사 이해 못 해, 안톤. 그게 원래 핵심이야.
 ELSA: Den betyder ungefär att det är mörkt och kallt nu, men att ljuset kommer tillbaka om vi bara väntar. Ungefär.
 = 대충 이런 뜻이에요: 지금은 어둡고 춥지만, 기다리기만 하면 빛이 돌아온다. 대충요.
@@ -49,7 +49,7 @@ WICKSELL: En god sammanfattning av hela den svenska ekonomin.
 JOHAN: Herr Wicksell. Även på Lucia måste ni prata om ekonomi?
 = 빅셀 님. 루시아에도 경제 얘기를 하셔야 해요?
 WICKSELL: Lussekatter är en vara som alla andra. Saffran är en av världens dyraste kryddor, och när efterfrågan stiger varje december stiger också priset. Någon måste räkna, även när det sjungs och alla andra bara äter.
-= 사프란 번도 다른 것과 마찬가지로 상품이네. 사프란은 세계에서 가장 비싼 향신료 중 하나고, 매년 12월에 수요가 오르면 가격도 오르지. 노래를 부르고 다른 사람들은 다 먹기만 할 때에도 누군가는 계산해야 하네.
+= 사프란 번도 다른 것과 마찬가지로 상품이오. 사프란은 세계에서 가장 비싼 향신료 중 하나이고, 매년 12월에 수요가 오르면 가격도 오르오. 노래가 울려 퍼지고 다른 사람들은 먹기만 할 때에도 누군가는 계산해야 하오.
 BIGGAN: Det gör jag redan, Knut, varje morgon när jag beställer. Ta en och sluta räkna.
 = 그건 내가 이미 하고 있어, 크누트, 매일 아침 주문할 때마다. 하나 먹고 계산은 그만해.
 DANIEL: Där kommer de. Titta, ljusen speglar sig i fönstret.
@@ -57,7 +57,7 @@ DANIEL: Där kommer de. Titta, ljusen speglar sig i fönstret.
 HAMMARSKJÖLD: Det är som att se staden andas.
 = 도시가 숨 쉬는 걸 보는 것 같군요.
 BIGGAN: Vem rycker i dörren så? Det är stängt för tåget, det står ju på skylten!
-= 누가 저렇게 문을 잡아당겨? 행렬 때문에 닫았는데, 팻말에 써 있잖아!
+= 누가 저렇게 문을 잡아당겨? 행렬 때문에 닫았는데, 팻말에 쓰여 있잖아!
 NOEL: Biggan! Släpp in mig! Snälla!
 = 비간! 들여보내 주세요! 제발요!
 BIGGAN: Noel? Kom in, kom in.
@@ -76,10 +76,10 @@ JOHAN: Vilka killar, Noel? Känner du igen dem?
 = 어떤 사람들, 노엘? 아는 사람들이야?
 NOEL: Från Snapchat. Han som jag lånade ut kontot till, ni vet. Han heter inte Kalle egentligen, men han kallar sig Kalle, och han har alltid någon med sig som aldrig säger något.
 = 스냅챗에서요. 제가 계좌 빌려준 그 사람이요, 아시잖아요. 진짜 이름은 칼레가 아닌데, 자기를 칼레라고 부르고, 항상 한마디도 안 하는 누군가를 데리고 다녀요.
-ELSA: Vad vill de dig? Varför följer de efter dig?
+ELSA: Vad vill de med dig? Varför följer de efter dig?
 = 그 사람들이 너한테 뭘 원해? 왜 널 따라와?
 NOEL: Pengarna. De sextiotusen på mitt konto. De säger att det är deras och att jag är skyldig dem varenda krona.
-= 돈이요. 제 계좌에 있던 6만. 자기들 거고, 제가 한 푼도 빠짐없이 빚졌대요.
+= 돈이요. 제 계좌에 있는 6만. 자기들 돈이고, 제가 한 푼도 빠짐없이 다 갚아야 한대요.
 MAJA: Men pengarna är frysta, Noel. Och de tillhör inte dem, de tillhör Ulla-Britt.
 = 근데 그 돈은 동결됐어, 노엘. 그리고 걔들 게 아니라 울라브리트 거야.
 NOEL: Det bryr de sig inte om. De säger att det är mitt fel att kontot frystes, att jag måste ha pratat med banken.
@@ -110,24 +110,24 @@ DANIEL: Någon som pratar med polisen, som ”skvallrar”. I vissa områden är
 = 경찰한테 말하는 사람, ‘고자질하는’ 사람. 어떤 동네에선 그게 될 수 있는 것 중에 제일 나쁜 거야, 협박하는 사람보다 더 나쁘지. 너무 깊이 박혀 있어서 어른들조차 그 단어를 무서워하고, 바로 그래서 협박하는 사람들한테 그렇게 잘 먹히는 거야.
 NOEL: Om jag blir golare kan jag aldrig gå till skolan igen. Alla kommer att veta det på en dag.
 = 밀고자가 되면 다시는 학교에 못 가요. 하루 만에 다들 알게 될 거예요.
-OXENSTIERNA: I mitt rike kallades sådana män vittnen, och de skyddades av kronan. Den som hotade ett vittne fick svara inför domstolen, och straffet var inte milt.
-= 내 왕국에선 그런 자들을 증인이라 불렀고, 왕실이 보호했네. 증인을 협박한 자는 법정에서 책임을 져야 했고, 형벌은 가볍지 않았지.
+OXENSTIERNA: I mitt rike kallades sådana män vittnen, och de skyddades av kronan. Den som hotade ett vittne fick svara inför domstolen, och straffet var icke milt.
+= 내 왕국에선 그런 자들을 증인이라 불렀고, 왕실이 보호했소. 증인을 협박한 자는 법정에서 책임을 져야 했고, 형벌은 가볍지 않았소.
 NOEL: Det här är inte ditt rike, gubbe.
 = 여긴 할아버지 왕국이 아니잖아요.
 OXENSTIERNA: Nej. Tyvärr. Och tydligen inte kronans heller.
-= 그래. 안타깝게도. 그리고 보아하니 왕실의 것도 아니군.
+= 그렇소. 안타깝게도. 그리고 보아하니 왕실의 것도 아닌 모양이구려.
 
 # 장면 2 — HUR KÄNNS DET?
 HAMMARSKJÖLD: Noel. Får jag sitta här bredvid dig en stund? Du behöver inte prata om du inte vill.
-= 노엘. 잠깐 옆에 앉아도 될까요? 말하고 싶지 않으면 안 해도 돼요.
+= 노엘. 잠깐 네 옆에 앉아도 될까? 말하고 싶지 않으면 안 해도 돼.
 NOEL: Vem är du?
 = 누구세요?
-HAMMARSKJÖLD: Dag. Jag brukade lyssna på folk för att leva, ofta på folk som var arga eller rädda och inte litade på någon.
-= 다그예요. 사람들 이야기를 듣는 게 직업이었죠, 대개 화가 났거나 겁에 질려서 아무도 믿지 않는 사람들이었어요.
+HAMMARSKJÖLD: Dag. Mitt jobb var att lyssna på folk, ofta på folk som var arga eller rädda och inte litade på någon.
+= 다그야. 사람들 이야기를 듣는 게 내 일이었어. 대개 화가 났거나 겁에 질려서 아무도 믿지 않는 사람들이었지.
 NOEL: Okej.
 = 네.
 HAMMARSKJÖLD: Och hur känns det för dig? Just nu?
-= 그래서 지금 기분이 어때요? 바로 지금?
+= 그래서 넌 기분이 어때? 바로 지금?
 NOEL: Jag vet inte. Som att jag inte kan andas, som att bröstet är för litet. Och som att alla tittar på mig, även när ingen gör det.
 = 모르겠어요. 숨을 못 쉬는 것 같아요, 가슴이 너무 작은 것처럼. 그리고 아무도 안 볼 때도 다들 절 보는 것 같아요.
 DANIEL: Det är rädsla, och den är helt normal. Kroppen tror att den måste springa eller slåss, så hjärtat slår snabbare och andningen blir kort. Men vi kan lura den lite. Andas med mig. In, fyra sekunder.
@@ -139,9 +139,9 @@ DANIEL: Håll. Och ut, sex sekunder.
 NOEL: Ut… Det hjälper lite.
 = 내쉬고… 조금 도움이 돼요.
 HAMMARSKJÖLD: Vad är du mest rädd för? Killarna, eller att bli kallad golare?
-= 뭐가 제일 무서워요? 그 남자들이요, 아니면 밀고자라고 불리는 거요?
-NOEL: Båda. Men… mest för mamma. De vet var vi bor, och hon jobbar natt, så hon går ensam till bussen när det är mörkt. Om de gör henne något är det mitt fel, och det skulle jag aldrig kunna leva med.
-= 둘 다요. 근데… 제일은 엄마요. 우리 집을 알고, 엄마는 밤에 일해서 어두울 때 혼자 버스 타러 가요. 엄마한테 무슨 일이 생기면 제 탓이고, 전 그걸 절대 견딜 수 없을 거예요.
+= 뭐가 제일 무서워? 그 남자들, 아니면 밀고자라고 불리는 거?
+NOEL: Båda. Men… mest är jag rädd om mamma. De vet var vi bor, och hon jobbar natt, så hon går ensam till bussen när det är mörkt. Om de gör något mot henne är det mitt fel, och det skulle jag aldrig kunna leva med.
+= 둘 다요. 근데… 제일 걱정되는 건 엄마예요. 걔들이 우리 집을 알고, 엄마는 밤에 일해서 어두울 때 혼자 버스 타러 가요. 걔들이 엄마한테 무슨 짓을 하면 제 탓이고, 전 그걸 절대 견딜 수 없을 거예요.
 BIGGAN: Var jobbar hon i natt, då? Kan vi nå henne?
 = 오늘 밤 엄마는 어디서 일하셔? 연락 닿을 수 있어?
 NOEL: Danderyds sjukhus. Undersköterska. Hon kommer hem klockan sju i morgon bitti, och då har hon inte sovit på hela natten.
@@ -151,8 +151,8 @@ BIGGAN: Då sover du här i natt, på soffan där uppe, under min gamla filt. Ja
 NOEL: Du har inte ens hennes nummer, Biggan.
 = 엄마 번호도 없잖아요, 비간.
 BIGGAN: Det har jag visst. Hon har betalat dina bullar sedan du var fyra.
-= 있고말고. 네가 네 살 때부터 엄마가 네 번값을 냈어.
-MAJA: Noel, de sextiotusen finns inte, varken för dig eller för dem. De är frysta tills polisen och banken är klara. Du kan inte betala ens om du ville.
+= 있고말고. 네가 네 살 때부터 엄마가 네 빵값을 내 왔어.
+MAJA: Noel, de sextiotusen finns inte, varken för dig eller för dem. De är frysta tills polisen och banken är klara. Du kan inte betala, inte ens om du ville.
 = 노엘, 그 6만은 없어, 너한테도 걔들한테도. 경찰과 은행 일이 끝날 때까지 동결돼 있어. 네가 내고 싶어도 못 내.
 NOEL: Då vill de att jag gör något annat. Det sa Kalle i telefon. ”Annars får du jobba av skulden.”
 = 그럼 저한테 다른 걸 시키려 할 거예요. 칼레가 전화로 그랬어요. ‘아니면 빚을 일로 갚아.’
@@ -168,10 +168,10 @@ DANIEL: Jag har sett det förut. Inte i dag, Elsa.
 = 전에 본 적이 있어. 오늘은 말고, 엘사.
 ANTON: Okej, vad gör vi, konkret? Utan matris, utan workshop, bara next steps.
 = 좋아, 구체적으로 뭘 하지? 매트릭스도 워크숍도 없이, 그냥 넥스트 스텝만.
-JOHAN: Tre saker. Polisen i kväll, för hotet, eftersom meddelandena är bevis och tiden är viktig. Socialtjänsten i morgon, för Noel, så att någon har ansvar för hans säkerhet. Och skolan, så att han inte står ensam där när ryktena börjar.
-= 세 가지. 오늘 밤 경찰, 협박 때문에. 메시지가 증거고 시간이 중요하니까. 내일 사회복지 당국, 노엘을 위해. 누군가 노엘의 안전을 책임지도록. 그리고 학교, 소문이 돌기 시작할 때 거기서 혼자 서 있지 않도록.
+JOHAN: Tre saker. Polisen i kväll, för hotet, eftersom meddelandena är bevis och det är bråttom. Socialtjänsten i morgon, för Noel, så att någon har ansvar för hans säkerhet. Och skolan, så att han inte står ensam där när ryktena börjar gå.
+= 세 가지. 오늘 밤 경찰, 협박 때문에. 메시지가 증거고 시간이 급하니까. 내일 사회복지 당국, 노엘을 위해. 누군가 노엘의 안전을 책임지도록. 그리고 학교, 소문이 돌기 시작할 때 거기서 혼자 서 있지 않도록.
 NOEL: Jag sa ju: ingen polis. Inte nu, inte någonsin.
-= 말했잖아요: 경찰은 안 돼요. 지금도, 앞으로도.
+= 말했잖아요, 경찰은 안 된다고요. 지금도, 앞으로도.
 
 # 절정 — VI SER DIG
 NOEL: Vänta. Telefonen. Ett nytt meddelande.
@@ -193,7 +193,7 @@ JOHAN: Jag ringer 112. Det här är inte längre en diskussion, Noel, och jag t�
 NOEL: Snälla…
 = 제발…
 HAMMARSKJÖLD: Noel. Du behöver inte välja. Johan väljer. Det är hans ansvar, inte ditt, för det är de vuxna som ska bära sådana beslut. Du är sexton, och i kväll kommer ingen här att kalla dig något annat än modig.
-= 노엘. 당신이 선택할 필요 없어요. 요한이 선택해요. 그건 요한의 책임이지 당신 책임이 아니에요, 그런 결정은 어른들이 짊어져야 하니까요. 당신은 열여섯이고, 오늘 밤 여기서 아무도 당신을 용감하다는 말 말고 다른 이름으로 부르지 않을 거예요.
+= 노엘. 네가 선택할 필요 없어. 요한이 선택해. 그건 요한의 책임이지 네 책임이 아니야. 그런 결정은 어른들이 짊어져야 하니까. 넌 열여섯 살이고, 오늘 밤 여기서 널 용감하다는 말 말고 다른 말로 부를 사람은 아무도 없어.
 NOEL: Så jag är inte golare om han ringer?
 = 그럼 저분이 전화하면 저는 밀고자가 아닌 거예요?
 DANIEL: Du är ett barn som blir hotat. Det är allt du är i kväll.
@@ -202,12 +202,12 @@ JOHAN: Hej, jag vill anmäla ett pågående hot mot en minderårig. Skånegatan,
 = 여보세요, 미성년자에 대한 진행 중인 협박을 신고하고 싶습니다. 스코네가탄, 카페 비간스요. 협박은 스냅챗 메시지로 오고 있고, 그 사람들은 아마 지금 밖에 서 있을 겁니다.
 ELSA: De kommer! Polisen säger att en patrull redan är i närheten på grund av tåget.
 = 온대요! 경찰이 행렬 때문에 순찰차가 벌써 근처에 있대요.
-OXENSTIERNA: Ett luciatåg som skyddar. Det hade jag inte trott.
-= 사람을 지켜 주는 루시아 행렬이라. 생각도 못 했군.
+OXENSTIERNA: Ett luciatåg som skyddar. Det hade jag icke trott.
+= 사람을 지켜 주는 루시아 행렬이라. 생각도 못 했구려.
 WICKSELL: Folkmassor är ofta säkrare än murar, eftersom tusen ögon alltid ser mer än två vakter vid en port.
-= 군중은 성벽보다 안전한 경우가 많지. 천 개의 눈은 언제나 성문의 보초 둘보다 더 많이 보니까.
+= 군중은 성벽보다 안전한 경우가 많소. 천 개의 눈은 언제나 성문의 보초 둘보다 더 많이 보기 때문이오.
 MAJA: Telefonen igen.
-= 또 전화 왔어.
+= 또 폰이야.
 NOEL: ”Du snackar med vuxna. Dåligt val.”
 = ‘너 어른들이랑 떠드네. 나쁜 선택이다.’
 DANIEL: Svara inte. Ta inte bort något, inte ens det som är pinsamt. Allt du har fått är bevis nu.
@@ -221,7 +221,7 @@ JOHAN: Polisen ser dem. De springer efter, två poliser, rakt genom tåget.
 ELSA: Och tåget fortsätter sjunga, som om ingenting hände. Lucia går inte ens snabbare, och ljusen fladdrar knappt.
 = 그리고 행렬은 계속 노래하네요, 아무 일 없다는 듯이. 루시아는 걸음을 서두르지도 않고, 촛불은 거의 흔들리지도 않아요.
 HAMMARSKJÖLD: Det är så ljuset gör. Det fortsätter.
-= 빛은 그렇게 해요. 계속 가죠.
+= 빛은 원래 그래요. 계속 나아가죠.
 NOEL: Jag skakar.
 = 저 떨려요.
 DANIEL: Det är okej att skaka. Det betyder att kroppen förstår att det är över för i kväll, och nu släpper den all spänning på en gång.
@@ -232,7 +232,7 @@ BIGGAN: Din mamma är på väg. Hon fick gå tidigare från jobbet när jag ber�
 = 엄마가 오고 계셔. 무슨 일이 있었는지 내가 말씀드렸더니 일찍 퇴근하셨대.
 NOEL: Är hon arg?
 = 화나셨어요?
-BIGGAN: Hon är rädd. Det ser ut som arg hos mammor, men inuti är det samma sak.
+BIGGAN: Hon är rädd. Hos mammor ser det ut som ilska, men inuti är det samma sak.
 = 무서우신 거야. 엄마들은 그게 화난 것처럼 보이지만, 속은 똑같아.
 JOHAN: Polisen vill prata med dig i morgon, tillsammans med din mamma och mig. Inte i kväll, du har gjort tillräckligt för en dag.
 = 경찰이 내일 너랑 얘기하고 싶대, 엄마랑 나랑 같이. 오늘 밤은 아니야, 하루치로는 충분히 했어.
@@ -241,7 +241,7 @@ NOEL: Och sen, då? När polisen släpper killarna igen?
 DANIEL: Sen har du oss. Och socialtjänsten. Och det finns folk som jobbar med just det här, med unga som vill ut, och de vet vad de gör. Du behöver inte vara modig varje dag, du behöver bara våga be om hjälp.
 = 그땐 우리가 있어. 사회복지 당국도. 그리고 바로 이런 일을 하는 사람들, 빠져나오고 싶은 아이들을 돕는 사람들이 있고, 그 사람들은 뭘 해야 하는지 알아. 매일 용감할 필요는 없어, 도와 달라고 말할 용기만 있으면 돼.
 NOEL: Jag har aldrig varit inne. Hur kan jag vilja ut?
-= 전 들어간 적도 없는데요. 어떻게 빠져나오고 싶어 해요?
+= 전 들어간 적도 없는데요. 어떻게 빠져나오고 싶을 수가 있어요?
 DANIEL: Det är därför det är så viktigt att det händer nu, innan du är inne och innan någon har något på dig.
 = 그래서 지금 하는 게 그렇게 중요한 거야. 들어가기 전에, 누군가 네 약점을 쥐기 전에.
 ELSA: Daniel… du säger det som om du vet hur det är att vara inne.
@@ -257,11 +257,11 @@ MAJA: Det är din tur ändå. Jag har räknat.
 ANTON: Ska vi stanna kvar i natt? Allihop? Jag kan sova på golvet, no problem.
 = 오늘 밤 여기 남을까? 다 같이? 난 바닥에서 자도 돼, 노 프라블럼.
 BIGGAN: Ni går hem och sover, allihop, för i morgon behöver Noel er utvilade. Jag och Noel och hans mamma klarar oss. Och Axel håller vakt.
-= 너희는 집에 가서 자, 다 같이. 내일 노엘한테는 푹 쉰 너희가 필요하니까. 나랑 노엘이랑 엄마는 괜찮아. 그리고 악셀이 보초 설 거야.
+= 너희는 다들 집에 가서 자. 내일 노엘한테는 푹 쉰 너희가 필요하니까. 나랑 노엘이랑 노엘 엄마는 괜찮아. 그리고 악셀이 보초 설 거야.
 OXENSTIERNA: Jag har hållit vakt över ett rike i krig och fred i mer än fyrtio år. Då kan jag väl hålla vakt över ett kafé en natt.
-= 난 전쟁과 평화 속에서 40년 넘게 왕국을 지켰네. 그렇다면 하룻밤 카페 하나쯤은 지킬 수 있겠지.
+= 나는 전쟁과 평화 속에서 40년 넘게 왕국을 지켰소. 그렇다면 하룻밤 카페 하나쯤은 지킬 수 있지 않겠소.
 ELSA: Ljuset kommer. Ungefär.
 = 빛은 온다. 대충.
 NOEL: Tack, Biggan. Får jag en lussekatt?
 = 고마워요, 비간. 사프란 번 하나 먹어도 돼요?
-NEXT: 2부 4화 — «Pojken från Rinkeby»(링케비의 소년) — 경찰, 사회복지 당국, 학교가 Noel 곁에 선다. 그리고 금요일, Daniel이 열여섯 살에 잃은 친구 Samir의 이야기를 한다.
+NEXT: 2부 4화 — «Pojken från Rinkeby»(링케비의 소년) — 경찰, 사회복지 당국, 학교가 Noel 곁에 선다. 그리고 금요일, Daniel이 열일곱 살에 잃은 친구 Samir의 이야기를 한다.
