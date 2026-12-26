@@ -11,54 +11,54 @@ CAST: ANTON | 전략 컨설턴트
 CAST: ELSA | 신입 인턴 (키루나 출신)
 CAST: OXENSTIERNA | 부활한 스웨덴 제국 재상 (1583–1654)
 CAST: LAGERLÖF | 부활한 작가 (1858–1940)
-CAST: ULLA-BRITT | 5층 이웃 주민 · 미망인 · 81세 (가상)
+CAST: ULLA-BRITT | 6층 이웃 주민 · 미망인 · 81세 (가상)
 CAST: IOANA | 루마니아 출신 청소 노동자 · 미라의 엄마 (가상)
 CAST: MIRA | 다섯 살 아이 (가상)
-CAST: FARID | 건설 노동자 · 22세 (가상)
+CAST: FARID | 건설 노동자 · 23세 (가상)
 CAST: AMIR | 홈케어(hemtjänst) 직원 (가상)
 NOTE: ※ 스웨덴의 크리스마스는 12월 24일 이브에 가족과 함께 보냅니다. 오후 세 시에는 1960년부터 이어진 TV 프로그램 «Kalle Anka och hans vänner önskar god jul»(도널드 덕과 친구들이 메리 크리스마스를 빕니다)을 온 나라가 함께 봅니다. 쌀죽(risgrynsgröt) 속 아몬드 한 알을 찾는 놀이도 있습니다. 하지만 혼자 사는 노인에게 이브는 가장 외로운 날이 되기도 합니다. 집에서 노인을 돌보는 홈케어(hemtjänst)는 방문 시간이 분 단위로 짜여 있고, 담당자가 자주 바뀌는 것이 문제로 지적됩니다. 문제는 직원이 아니라 구조입니다. 표현 초점: hemtjänst, kontinuitet, ensamhet, julbord, Kalle Anka.
 
 # 도입 — KLOCKAN TOLV PÅ JULAFTON
-BIGGAN: Klockan är tolv, och nu har jag äntligen hängt upp skylten ”Stängt” på dörren. Kaféet är stängt ända till den tjugosjunde, så nu börjar julafton på riktigt.
+BIGGAN: Klockan är tolv, och nu har jag äntligen hängt upp skylten ”Stängt” på dörren. Kaféet håller stängt ända till den tjugosjunde, så nu börjar julafton på riktigt.
 = 열두 시야. 이제야 문에 ‘영업 종료’ 팻말을 걸었어. 카페는 27일까지 닫으니까, 이제 진짜 크리스마스이브 시작이야.
 ELSA: Jag har aldrig någonsin firat jul utan mormor, inte en enda gång.
-= 할머니 없이 크리스마스를 보낸 건 정말 처음이에요, 단 한 번도 없었어요.
+= 할머니 없이 크리스마스를 보낸 적은 한 번도 없어요. 정말 단 한 번도요.
 MAJA: Varför åker du inte hem?
 = 왜 집에 안 가?
 ELSA: Flyget till Kiruna kostade fyratusen kronor, och det har jag inte råd med efter hyran i december. Nattåget går den tjugosjunde och kostar bara sexhundra, så jag tar det i stället och firar en extra jul med mormor när jag kommer fram.
-= 키루나행 비행기가 4,000크로나였는데, 12월 월세 내고 나니 그럴 여유가 없어요. 야간 열차는 27일에 있고 600밖에 안 해서, 그걸 타고 가서 도착하면 할머니랑 크리스마스를 한 번 더 보낼 거예요.
-ANTON: Jag kunde ha lånat dig pengarna, you know. Det hade inte varit något problem.
+= 키루나행 비행기가 4,000크로나였는데, 12월 월세 내고 나니 그럴 여유가 없어요. 야간열차는 27일에 있고 600밖에 안 해서, 그걸 타고 가서 도착하면 할머니랑 크리스마스를 한 번 더 보낼 거예요.
+ANTON: Jag kunde ha lånat ut pengarna till dig, you know. Det hade inte varit något problem.
 = 내가 돈 빌려줄 수 있었는데, you know. 아무 문제 없었을 거야.
 ELSA: Nej, tack. Nattåget är faktiskt bättre. Man somnar i Stockholm och vaknar i snön, och genom fönstret ser man fjällen komma fram i mörkret.
-= 아뇨, 괜찮아요. 야간 열차가 오히려 나아요. 스톡홀름에서 잠들었다가 눈 속에서 깨어나는데, 창밖으로 어둠 속에서 산들이 나타나는 게 보이거든요.
+= 아뇨, 괜찮아요. 야간열차가 오히려 나아요. 스톡홀름에서 잠들었다가 눈 속에서 깨어나는데, 창밖으로 어둠 속에서 산들이 나타나는 게 보이거든요.
 JOHAN: Och du, Anton? Din familj på Östermalm?
 = 그럼 너는, 안톤? 외스테르말름 가족은?
-ANTON: Middag klockan sju. Pappa har bokat ett bord på en fin restaurang, och han har redan mejlat att han vill prata om ”min karriär”. Som ett styrelsemöte, basically.
+ANTON: Middag klockan sju. Pappa har bokat bord på en fin restaurang, och han har redan mejlat att han vill prata om ”min karriär”. Som ett styrelsemöte, basically.
 = 일곱 시에 저녁. 아버지가 고급 식당에 자리를 예약했는데, ‘내 경력’에 대해 얘기하고 싶다고 벌써 메일까지 보내셨어. 거의 이사회 회의야, basically.
 DANIEL: På julafton?
 = 크리스마스이브에?
 ANTON: Pappa pratar om karriären på alla högtider. På midsommar också, mellan sillen och jordgubbarna. Han kallar det ”att hålla ett öga på investeringen”.
 = 아버지는 명절마다 경력 얘기를 하셔. 하지 때도, 청어랑 딸기 사이에. 그걸 ‘투자 상황을 지켜보는 것’이라고 부르셔.
-MAJA: Och du, Johan? Din pappa sa ”kom på julafton”.
+MAJA: Och du, Johan? Din pappa sa: ”Kom på julafton.”
 = 그럼 너는, 요한? 아버지가 ‘크리스마스이브에 와라’라고 하셨잖아.
 JOHAN: Jag har ringt mamma och förklarat att jag kommer på juldagen i stället. I dag vill jag vara här, med er.
 = 엄마한테 전화해서 대신 크리스마스 당일에 간다고 설명했어. 오늘은 여기, 너희랑 있고 싶어.
-BIGGAN: Och jag har risgrynsgröt, skinka, köttbullar och sju sorters sill igen. Jag lagar alltid för mycket, eftersom jag aldrig vet vem som knackar på.
-= 그리고 나한텐 쌀죽, 햄, 미트볼, 그리고 또 일곱 종류 청어가 있어. 누가 문을 두드릴지 모르니까 난 늘 너무 많이 만들어.
-DANIEL: Jag har två timmar innan nattpasset. Var är Ulla-Britt?
-= 야간 근무 전까지 두 시간 있어. 울라브리트는 어디 있어?
-BIGGAN: Hon skulle komma klockan tolv, det lovade hon i går. Hemtjänsten skulle hjälpa henne med strumporna och tabletterna först, och sedan skulle hon gå ner i lugn och ro.
+BIGGAN: Och jag har risgrynsgröt, skinka, köttbullar och sju sorters sill, som vanligt. Jag lagar alltid för mycket, eftersom jag aldrig vet vem som knackar på.
+= 그리고 쌀죽, 햄, 미트볼, 늘 그렇듯 일곱 가지 청어까지 있어. 누가 문을 두드릴지 모르니까 난 늘 너무 많이 만들어.
+DANIEL: Jag har fyra timmar innan nattpasset. Var är Ulla-Britt?
+= 야간 근무 전까지 네 시간 있어. 울라브리트는 어디 있어?
+BIGGAN: Hon skulle komma klockan tolv, det lovade hon i går. Hemtjänsten skulle hjälpa henne med strumporna och tabletterna först, och sedan skulle hon komma ner i lugn och ro.
 = 열두 시에 오기로 했어, 어제 약속했거든. 홈케어가 먼저 양말이랑 약을 도와주고, 그다음에 천천히 내려오기로 했어.
 ELSA: Klockan är tio över tolv.
 = 열두 시 십 분이에요.
-BIGGAN: Hon är aldrig sen. Aldrig. Inte en enda gång på fyrtio år.
-= 그 사람은 절대 늦지 않아. 절대로. 40년 동안 단 한 번도.
+BIGGAN: Hon är aldrig sen. Aldrig. Inte en enda gång på trettio år.
+= 그 사람은 절대 늦지 않아. 절대로. 30년 동안 단 한 번도.
 DANIEL: Jag går upp och knackar.
 = 올라가서 문 두드려 볼게.
 ELSA: Jag följer med.
 = 저도 같이 갈게요.
-OXENSTIERNA: Och jag stannar och vaktar sillen mot alla fiender.
-= 그리고 난 남아서 모든 적으로부터 청어를 지키겠네.
+OXENSTIERNA: Och jag stannar kvar och vaktar sillen mot alla fiender.
+= 그리고 난 남아서 모든 적으로부터 청어를 지키겠소.
 
 # 장면 1 — SEXTON ANSIKTEN
 ULLA-BRITT: Kom in! Dörren är öppen. Jag kan inte resa mig ur stolen.
@@ -72,14 +72,14 @@ ELSA: Kom inte hemtjänsten?
 ULLA-BRITT: Någon skulle komma klockan tio, som vanligt. Ingen kom. Jag satt här och tittade på klockan i en timme, och sedan ringde jag. De sa att schemat hade ändrats och att någon skulle komma senare. Senare! Det är julafton.
 = 평소처럼 열 시에 누가 오기로 했어. 아무도 안 왔어. 한 시간 동안 여기 앉아서 시계만 보다가 전화했지. 일정이 바뀌었고 누가 나중에 올 거래. 나중에! 크리스마스이브인데.
 DANIEL: Låt mig titta på dina fötter. De är iskalla. Här är strumporna.
-= 발 좀 볼게요. 얼음장 같네요. 여기 양말이요.
+= 발 좀 볼게요. 얼음장 같네요. 양말 여기 있어요.
 ULLA-BRITT: Tack, Daniel. Göte brukade hjälpa mig med strumporna, varje morgon i femtio år. Han värmde dem på elementet först, så att de inte skulle vara kalla.
 = 고마워, 다니엘. 예테가 50년 동안 매일 아침 양말 신는 걸 도와줬었지. 차갑지 않게 먼저 라디에이터에 데워 줬어.
 ELSA: Tabletterna… här i köket? Det står ”morgon” och ”kväll” på dosetten.
 = 약은… 여기 부엌에요? 약통에 ‘아침’이랑 ‘저녁’이라고 적혀 있어요.
-DANIEL: Morgondosen är kvar, alltså har hon inte tagit dem. Det är inte farligt den här gången, men ta dem nu, med ett helt glas vatten.
-= 아침 약이 그대로 있네, 그러니까 안 드신 거야. 이번엔 위험하진 않지만, 지금 드세요, 물 한 컵 가득이랑.
-ULLA-BRITT: Varje dag en ny människa i min dörr. Sexton olika nu. Jag har skrivit upp alla namn i ett häfte, så att jag minns vem som har varit här.
+DANIEL: Morgonfacket är fullt, så hon har inte tagit dem. Det är inte farligt den här gången, men ta dem nu, med ett helt glas vatten.
+= 아침 칸이 그대로 차 있네. 안 드신 거야. 이번엔 위험하진 않지만, 지금 드세요. 물 한 컵 가득 해서요.
+ULLA-BRITT: Varje dag en ny människa i dörren. Sexton olika hittills. Jag har skrivit upp alla namn i ett häfte, så att jag minns vem som har varit här.
 = 매일 내 문 앞에 새 사람이야. 지금까지 열여섯 명. 누가 다녀갔는지 기억하려고 이름을 다 공책에 적어 놨어.
 ELSA: Sexton? På bara några veckor?
 = 열여섯 명이요? 겨우 몇 주 만에?
@@ -97,7 +97,7 @@ ULLA-BRITT: Och ibland att prata lite, om vädret eller om Göte. Men det hinner
 = 그리고 가끔 날씨나 예테 얘기를 좀 나누는 것도. 근데 그럴 시간은 절대 없고, 나도 폐 끼치고 싶지 않아.
 ELSA: Kom nu, Ulla-Britt. Biggan väntar med gröt.
 = 이제 가요, 울라브리트. 비간이 죽 만들어 놓고 기다려요.
-ULLA-BRITT: Jag har inte klätt mig fint. Och det är julafton.
+ULLA-BRITT: Jag har inte klätt upp mig. Och det är julafton.
 = 예쁘게 차려입지도 못했어. 크리스마스이브인데.
 ELSA: Vilken klänning vill ni ha?
 = 어떤 원피스 입고 싶으세요?
@@ -105,8 +105,8 @@ ULLA-BRITT: Den röda. Göte tyckte om den.
 = 빨간 거. 예테가 좋아했어.
 DANIEL: Den röda. Och sen ner. Långsamt i trappan.
 = 빨간 거. 그리고 내려가요. 계단은 천천히.
-ULLA-BRITT: Fem trappor. Hissen är trasig sedan i torsdags, och ingen har lagat den.
-= 다섯 층이야. 엘리베이터가 지난 목요일부터 고장 났는데, 아무도 안 고쳤어.
+ULLA-BRITT: Fem trappor. Hissen har varit trasig sedan i torsdags, och ingen har lagat den.
+= 계단으로 다섯 층이야. 엘리베이터가 지난 목요일부터 고장 났는데, 아무도 안 고쳤어.
 ELSA: Då bär vi er. Jag har burit min mormor i Kiruna, i snö och mörker, så fem trappor klarar jag.
 = 그럼 저희가 업어 드릴게요. 키루나에서 눈 오고 깜깜할 때 할머니를 업어 봤으니까, 다섯 층쯤은 문제없어요.
 ULLA-BRITT: Ni är galna. Allihop.
@@ -117,8 +117,8 @@ BIGGAN: Där är hon! I röd klänning!
 = 저기 왔다! 빨간 원피스 입고!
 OXENSTIERNA: Fru Karlsson. Ni är vackrare än drottning Kristina, och det säger jag som har sett henne i hennes finaste kröningsdräkt.
 = 칼손 부인. 크리스티나 여왕보다 아름다우시오. 여왕의 가장 화려한 대관식 예복을 직접 본 내가 하는 말이오.
-ULLA-BRITT: Vem är det, Birgitta? Han från förra veckan?
-= 저 사람 누구야, 비르기타? 지난주 그 사람?
+ULLA-BRITT: Vem är det, Birgitta? Han från i tisdags?
+= 저 사람 누구야, 비르기타? 화요일에 왔던 그 사람?
 BIGGAN: Han från sextonhundratalet. Lyssna inte på honom, han smickrar alla.
 = 1600년대에서 온 사람. 저 사람 말은 듣지 마, 누구한테나 아첨하니까.
 IOANA: God jul! Får vi komma in? Mira har gjort en present till Biggan, och hon har inte pratat om något annat sedan i går kväll.
@@ -127,13 +127,13 @@ MIRA: Det är en varg. Av papper. Som Lupa.
 = 늑대예요. 종이로 만든. 루파처럼.
 BIGGAN: Den ska få sitta på kassan, hela året, så att alla kunder ser den. Och om någon frågar säger jag att en konstnär har gjort den.
 = 이건 계산대 위에 앉혀 둘게, 1년 내내, 손님들이 다 볼 수 있게. 누가 물어보면 예술가가 만들었다고 할 거야.
-FARID: Hej. Förlåt att jag kommer sent. Jag jobbade i morse på bygget. Lundgren betalar dubbelt på julafton nu, med kollektivavtal, och det står svart på vitt i avtalet.
+FARID: Hej. Förlåt att jag kommer sent. Jag jobbade på bygget i morse. Lundgren betalar dubbelt på julafton nu, med kollektivavtal, och det står svart på vitt i avtalet.
 = 안녕하세요. 늦어서 죄송해요. 오늘 아침에 현장에서 일했어요. 룬드그렌이 이제 크리스마스이브엔 두 배를 줘요. 단체협약 덕분에요. 협약서에 분명히 적혀 있어요.
 JOHAN: Dubbelt! Tove blir glad.
 = 두 배! 토베가 좋아하겠네.
 FARID: Jag firar inte jul egentligen, hemma hos oss firar vi andra högtider. Men jag tycker om julmust. Jag dricker en liter om dagen i december.
 = 사실 전 크리스마스를 안 지내요, 저희 집은 다른 명절을 지내거든요. 근데 율무스트는 좋아해요. 12월엔 하루에 1리터씩 마셔요.
-ELSA: Julmust är inte religion. Det är Sverige. Den säljer mer än Coca-Cola i december.
+ELSA: Julmust är inte religion. Det är Sverige. I december säljs det mer julmust än Coca-Cola.
 = 율무스트는 종교가 아니에요. 스웨덴이에요. 12월엔 코카콜라보다 더 많이 팔려요.
 LAGERLÖF: Klockan är tre. Det är dags.
 = 세 시예요. 시간 됐어요.
@@ -145,41 +145,41 @@ IOANA: Samma filmer? Varje år? Varför? Blir ni inte trötta på dem?
 = 같은 만화요? 매년요? 왜요? 질리지 않아요?
 MAJA: Ingen vet. Det är som Janssons frestelse. Man frågar inte.
 = 아무도 몰라요. 얀손의 유혹 같은 거죠. 묻지 않는 거예요.
-DANIEL: Jag måste gå till akuten om en timme. Men jag ser Ferdinand först. Det har jag gjort sedan jag var sju, även de år jag har haft jour.
+DANIEL: Jag måste gå till akuten om en timme. Men Ferdinand ska jag se först. Det har jag gjort sedan jag var sju, även de år jag har haft jour.
 = 한 시간 뒤엔 응급실 가야 해. 근데 페르디난드는 보고 갈래. 일곱 살 때부터 봤거든, 당직이 있던 해에도.
 MIRA: Vem är Ferdinand?
 = 페르디난드가 누구예요?
 DANIEL: En tjur som inte vill slåss. Alla andra tjurar vill slåss i Madrid, men han vill bara sitta under sin korkek och lukta på blommor.
-= 싸우기 싫어하는 황소야. 다른 황소들은 다 마드리드에서 싸우고 싶어 하는데, 걔는 그냥 코르크나무 아래 앉아서 꽃향기만 맡고 싶어 해.
+= 싸우기 싫어하는 황소야. 다른 황소들은 다 마드리드에서 싸우고 싶어 하는데, 걔는 그냥 코르크참나무 아래 앉아서 꽃향기만 맡고 싶어 해.
 MIRA: Jag tycker om honom redan.
 = 벌써 좋아요.
-ULLA-BRITT: Göte och jag såg Kalle Anka i femtio år, i samma soffa, med kaffe och pepparkakor. I fjol såg jag den ensam, med en macka på en tallrik, och när Ferdinand kom vände jag mig om för att säga något till honom.
-= 예테랑 나는 50년 동안 같은 소파에서 커피랑 생강 쿠키를 놓고 칼레 앙카를 봤어. 작년엔 혼자 봤지, 접시에 샌드위치 하나 놓고. 그런데 페르디난드가 나오니까 그 사람한테 뭐라고 말하려고 고개를 돌렸어.
-BIGGAN: I år ser du den med tretton personer. Och en tjur.
-= 올해는 열세 명이랑 보는 거야. 그리고 황소 하나랑.
+ULLA-BRITT: Göte och jag såg Kalle Anka i femtio år, i samma soffa, med kaffe och pepparkakor. I fjol såg jag den ensam, med en macka på en tallrik, och när Ferdinand kom vände jag mig åt sidan för att säga något till Göte.
+= 예테랑 나는 50년 동안 같은 소파에서 커피랑 생강 쿠키를 놓고 칼레 앙카를 봤어. 작년엔 혼자 봤지, 접시에 샌드위치 하나 놓고. 그런데 페르디난드가 나오니까 예테한테 뭐라고 말하려고 옆으로 고개를 돌렸어.
+BIGGAN: I år ser du den med tio personer. Och en tjur.
+= 올해는 열 명이랑 보는 거야. 그리고 황소 하나랑.
 FARID: Och en kansler.
 = 그리고 재상 한 명이랑.
 OXENSTIERNA: Jag förstår icke varför ankan är så vred hela tiden. Han har ju allt en man kan begära: ett hus, en bil och tre brorsöner.
-= 저 오리가 왜 내내 노해 있는지 모르겠군. 사내가 바랄 만한 건 다 가졌지 않소. 집 한 채, 차 한 대, 그리고 조카 셋.
+= 저 오리가 어째서 내내 노해 있는지 모르겠구려. 사내가 바랄 만한 건 다 가지지 않았소. 집 한 채, 차 한 대, 그리고 조카 셋.
 JOHAN: Han är som ni, herr Oxenstierna. Han vill att allt ska gå som han bestämmer, och när det inte gör det blir han arg på hela världen.
-= 옥센셰르나 님 같은 거예요. 모든 게 자기가 정한 대로 돼야 하고, 그렇게 안 되면 온 세상한테 화를 내거든요.
+= 옥센셰르나 님하고 똑같아요. 모든 게 자기가 정한 대로 돼야 하고, 그렇게 안 되면 온 세상한테 화를 내거든요.
 OXENSTIERNA: Då förstår jag honom fullkomligt. Han är en klok anka.
-= 그럼 완벽히 이해하네. 현명한 오리로군.
-LAGERLÖF: Sextiosex år av samma tecknade filmer. Det är den mest svenska berättelsen av alla. Ingen ändrar den, för att ingen vill vara den som ändrar den. Och så sitter vi där, varje år, och känner oss hemma.
-= 66년 동안 같은 만화. 모든 이야기 중 가장 스웨덴다운 이야기예요. 아무도 바꾸지 않죠, 아무도 바꾸는 사람이 되고 싶지 않으니까. 그래서 우리는 매년 거기 앉아서 집에 온 기분을 느끼는 거예요.
+= 그렇다면 완벽히 이해하오. 현명한 오리로군.
+LAGERLÖF: Sextiosex år av samma tecknade filmer. Det är den svenskaste berättelsen av alla. Ingen ändrar den, eftersom ingen vill vara den som gör det. Och så sitter vi där, varje år, och känner oss hemma.
+= 66년 동안 같은 만화. 모든 이야기 중 가장 스웨덴다운 이야기예요. 아무도 바꾸지 않죠, 바꾸는 사람이 되고 싶은 사람이 없으니까. 그래서 우리는 매년 거기 앉아서 집에 온 기분을 느끼는 거예요.
 
 # 절정 — TOMTEN
 BIGGAN: Det knackar. Vem kan det vara på julafton?
 = 누가 문 두드린다. 크리스마스이브에 누구지?
 AMIR: Hej. Förlåt att jag stör. Jag söker Ulla-Britt Karlsson, jag är från hemtjänsten. Hon var inte hemma, och grannen sa att hon kanske var här.
-= 안녕하세요. 방해해서 죄송해요. 울라브리트 칼손 씨를 찾고 있어요, 홈케어에서 왔어요. 집에 안 계셔서요, 이웃분이 여기 계실지도 모른다고 하셨어요.
+= 안녕하세요. 방해해서 죄송해요. 울라브리트 칼손 씨를 찾고 있어요, 홈케어에서 왔어요. 집에 안 계셨는데, 이웃분이 여기 계실지도 모른다고 해서요.
 ULLA-BRITT: Nummer sjutton.
 = 열일곱 번째.
-AMIR: Förlåt? Jag skulle ha kommit klockan tio, jag vet. Men jag fick tolv besök på morgonen, eftersom två kollegor är sjuka och ingen vikarie kunde komma. Schemat gick sönder redan klockan sju, och sedan har jag bara försökt hinna ikapp.
+AMIR: Förlåt? Jag skulle ha kommit klockan tio, jag vet. Men jag fick tolv besök på morgonen, eftersom två kollegor är sjuka och ingen vikarie kunde komma. Schemat sprack redan klockan sju, och sedan har jag bara försökt hinna ikapp.
 = 네? 열 시에 왔어야 했다는 거 알아요. 근데 동료 둘이 아프고 대체 인력도 못 와서 오전에 방문이 열두 건이었어요. 일곱 시부터 일정이 다 꼬였고, 그 뒤로는 그냥 따라잡으려고만 했어요.
 DANIEL: Tolv besök på en morgon?
 = 오전에 방문 열두 건이요?
-AMIR: Sju minuter var. Plus resan. Jag springer mellan husen, i halkan, med telefonen i handen. Jag har inte ätit sedan sex.
+AMIR: Sju minuter var. Plus restiden. Jag springer mellan husen, i halkan, med telefonen i handen. Jag har inte ätit sedan sex.
 = 각 7분. 거기에 이동 시간까지. 미끄러운 길에서 휴대폰을 손에 들고 집과 집 사이를 뛰어다녀요. 여섯 시부터 아무것도 못 먹었어요.
 BIGGAN: Sätt dig, Amir. Ta en köttbulle. Ta tio.
 = 앉아, 아미르. 미트볼 하나 먹어. 열 개 먹어.
@@ -188,7 +188,7 @@ AMIR: Jag får inte. Jag har tre besök till, och de väntar också.
 DANIEL: Fem minuter. Läkarordination.
 = 5분. 의사 처방이에요.
 AMIR: Okej. Fem minuter. Det är faktiskt mer än jag har gett någon i dag, och det känns konstigt att säga det högt.
-= 알겠어요. 5분. 사실 오늘 누구한테 준 시간보다 길어요. 그걸 소리 내서 말하니까 기분이 이상하네요.
+= 알겠어요. 5분. 사실 오늘 제가 누구한테 드린 시간보다도 길어요. 그걸 소리 내서 말하니까 기분이 이상하네요.
 ULLA-BRITT: Amir. Du är den första som har kommit två gånger. Du var här i november också, en tisdag när det regnade. Du visste var strumporna låg, och du frågade om fotot på Göte. Ingen annan har frågat om honom.
 = 아미르. 두 번 온 사람은 네가 처음이야. 11월에도 왔었지, 비 오던 화요일에. 양말이 어디 있는지 알았고, 예테 사진에 대해 물어봤어. 그 사람에 대해 물어본 건 너밖에 없어.
 AMIR: Översta lådan. Till vänster.
@@ -196,25 +196,25 @@ AMIR: Översta lådan. Till vänster.
 ULLA-BRITT: Översta lådan till vänster! Han minns!
 = 맨 위 서랍 왼쪽! 기억하네!
 JOHAN: Amir, kan Ulla-Britt få samma personal varje gång? Dig, till exempel?
-= 아미르, 울라브리트한테 매번 같은 직원이 올 수 있어요? 예를 들어 당신이?
+= 아미르, 울라브리트한테 매번 같은 직원이 올 수 있어요? 예를 들면 아미르 씨가요?
 AMIR: Det bestämmer inte jag, tyvärr. Det bestämmer biståndshandläggaren och schemat, och schemat görs av ett datorprogram som bara räknar minuter och kilometer. Jag har bett om det i två år, för alla mina äldre, men svaret är alltid att det inte går.
-= 아쉽지만 그건 제가 정하는 게 아니에요. 지원 담당자랑 일정이 정하는데, 일정은 분이랑 킬로미터만 계산하는 컴퓨터 프로그램이 짜요. 제가 맡은 어르신들 모두를 위해 2년째 요청하고 있는데, 대답은 늘 안 된다는 거예요.
+= 아쉽지만 그건 제가 정하는 게 아니에요. 돌봄 지원 담당자랑 일정이 정하는데, 일정은 분이랑 킬로미터만 계산하는 컴퓨터 프로그램이 짜요. 제가 맡은 어르신들 모두를 위해 2년째 요청하고 있는데, 대답은 늘 안 된다는 거예요.
 ELSA: Ursäkta, vad är en biståndshandläggare?
-= 실례지만, 지원 담당자가 뭐예요?
+= 실례지만, 돌봄 지원 담당자가 뭐예요?
 AMIR: Den på kommunen som bestämmer hur mycket hjälp man får. Och hur många minuter. Man ansöker, och efter ett hembesök fattas ett beslut.
 = 구청에서 얼마나 도움을 받을지 정하는 사람이요. 그리고 몇 분을 받을지도. 신청하면 가정 방문을 한 뒤에 결정이 내려져요.
-MAJA: Minuter. Allt räknas i minuter. Jag räknar ihop: tolv besök gånger sju är åttiofyra.
-= 분. 모든 게 분으로 계산되는구나. 계산해 볼게. 방문 열두 건 곱하기 7은 84.
+MAJA: Minuter. Allt räknas i minuter. Jag räknar ihop: tolv besök gånger sju minuter är åttiofyra.
+= 분. 모든 게 분으로 계산되는구나. 계산해 볼게. 방문 열두 건 곱하기 7분은 84분.
 LAGERLÖF: En gammal kvinna kan inte berätta sitt liv på sju minuter. Det kan inte ens jag, och jag har skrivit tusentals sidor.
-= 노부인은 7분 만에 자기 인생을 이야기할 수 없어요. 저도 못 해요, 수천 쪽을 쓴 저조차도요.
+= 노부인은 7분 만에 자기 인생을 이야기할 수 없어요. 저조차 못 해요. 수천 쪽을 쓴 사람인데도요.
 ANTON: Jag har en idé. Inte en matris. En riktig idé.
 = 생각이 있어. 매트릭스 말고. 진짜 생각.
 MAJA: Säg den på svenska.
 = 스웨덴어로 말해.
 ANTON: Okej, på svenska. Vi skriver ett brev till biståndshandläggaren, där vi förklarar vad som hände i dag. Och vi ber om ett möte efter nyår: Ulla-Britt, Amir och vi. Inga slides, inga buzzwords. Bara sexton namn i ett häfte.
-= 좋아, 스웨덴어로. 지원 담당자한테 오늘 무슨 일이 있었는지 설명하는 편지를 쓰자. 그리고 새해 지나고 만나자고 요청하는 거야. 울라브리트, 아미르, 그리고 우리. 슬라이드도, 유행어도 없이. 공책에 적힌 열여섯 개의 이름만 들고.
+= 좋아, 스웨덴어로. 돌봄 지원 담당자한테 오늘 무슨 일이 있었는지 설명하는 편지를 쓰자. 그리고 새해 지나고 만나자고 요청하는 거야. 울라브리트, 아미르, 그리고 우리. 슬라이드도, 유행어도 없이. 공책에 적힌 열여섯 개의 이름만 들고.
 AMIR: Kan jag vara med? Jag är bara undersköterska.
-= 저도 끼어도 돼요? 전 그냥 요양보호사인데요.
+= 저도 끼어도 돼요? 전 그냥 간호조무사인데요.
 BIGGAN: Bara? Du är den enda som vet var strumporna ligger. Du är viktigast av alla, Amir, viktigare än vilken handläggare som helst.
 = 그냥이라니? 넌 양말이 어디 있는지 아는 유일한 사람이야. 누구보다 중요해, 아미르, 어떤 담당자보다도.
 MIRA: Mamma, titta! Det kommer en tomte!
@@ -225,8 +225,8 @@ MIRA: Ja! Jag! Och Lupa!
 = 네! 저요! 그리고 루파도!
 MAJA: Anton. Är det… du? I Biggans röda morgonrock?
 = 안톤. 그거… 너야? 비간의 빨간 실내 가운 입고?
-ANTON: Tomten vet inte vad Anton är. Tomten har bara julklappar, och han har inga meetings i dag.
-= 산타는 안톤이 뭔지 몰라. 산타한텐 선물밖에 없고, 오늘은 미팅도 없어.
+ANTON: Tomten vet inte vem Anton är. Tomten har bara julklappar, och han har inga meetings i dag.
+= 산타는 안톤이 누군지 몰라. 산타한텐 선물밖에 없고, 오늘은 미팅도 없어.
 
 # 마무리 — GOD JUL, PÅ RIKTIGT
 BIGGAN: Och nu gröten. Den som hittar mandeln får en önskan.
@@ -251,11 +251,11 @@ BIGGAN: Ta en låda med dig. Till dina tre. Det finns skinka, sill och pepparkak
 = 상자 하나 가져가. 남은 세 분 드려. 햄이랑 청어랑 생강 쿠키, 그리고 통에 죽도 좀 담았어.
 FARID: Jag går med dig, Amir. Jag kan bära lådan. Jag är snickare.
 = 같이 가요, 아미르. 상자는 제가 들게요. 전 목수예요.
-ANTON: Jag måste också gå. Till pappas middag. Klockan är halv sju.
+ANTON: Jag måste dra, jag också. Till pappas middag. Klockan är halv sju.
 = 나도 가 봐야 해. 아버지 저녁. 여섯 시 반이야.
 MAJA: Du har fortfarande morgonrocken på dig.
 = 너 아직 실내 가운 입고 있어.
-ANTON: Kanske ska jag ha den på mig. Då pratar pappa kanske om något annat än karriären, for once. Det vore en julklapp.
+ANTON: Jag kanske ska ha den på mig. Då pratar pappa kanske om något annat än karriären, for once. Det vore en julklapp.
 = 그냥 입고 갈까 봐. 그럼 아버지가 for once 경력 말고 다른 얘기를 하실지도 몰라. 그게 선물이겠지.
 ULLA-BRITT: Birgitta. Det här är den bästa julafton jag har haft sedan Göte dog. Jag trodde inte att jag skulle skratta i dag.
 = 비르기타. 예테가 죽은 뒤로 이번이 최고의 크리스마스이브야. 오늘 내가 웃게 될 줄은 몰랐어.
@@ -263,8 +263,8 @@ BIGGAN: Den bästa sedan Leif dog. För mig också.
 = 레이프가 죽은 뒤로 최고야. 나한테도.
 ELSA: Leif? Vem var Leif?
 = 레이프요? 레이프가 누구였어요?
-BIGGAN: Det är en berättelse för fredag, gumman. För nyårsdagen.
-= 그건 금요일 이야기야, 얘야. 새해 첫날을 위한.
+BIGGAN: Det är en berättelse för en fredag, gumman.
+= 그건 언젠가 금요일에 할 이야기야, 얘야.
 LAGERLÖF: God jul, alla. På riktigt den här gången. Inte nästan.
 = 메리 크리스마스, 다들. 이번엔 진짜로. ‘거의’ 말고.
-NEXT: 2부 8화 — «Kaféet från nittiotalet»(90년대의 카페) — 새해 첫날 금요일, Biggan의 이야기: 1992년 금리가 500%까지 치솟던 금융위기 속에 남편 Leif와 카페를 연 이야기. 그리고 구청 지원 담당자와의 만남에서 Ulla-Britt의 홈케어 담당자를 고정하는 데 합의한다.
+NEXT: 2부 8화 — «Kaféet från nittiotalet»(90년대의 카페) — 새해 첫 주 금요일, Biggan의 이야기: 1992년 금리가 500%까지 치솟던 금융위기 속에 남편 Leif와 카페를 연 이야기. 그리고 구청 돌봄 지원 담당자와의 만남에서 Ulla-Britt의 홈케어 담당자를 고정하는 데 합의한다.
