@@ -36,7 +36,7 @@
 - **PER Jansson**: Vårberg, 월세 9,800, 아이 둘(작은 애 Linnea, 천식). 2026-11-23 퇴거 직전 철회. 세입자 모임 총무. 2027년 버스기사 교육.
 - **GUNNEL**: Vårberg, 전 SL 버스기사 30년·노조 위원장 12년. 2027-02-14 Vårberg 세입자 모임 위원장.
 - **FARID Ahmadi**: **2003년 12월 초 출생**, 2015년 12월 12세에 아프가니스탄에서 혼자 옴(Sollefteå 보호시설, 버스로 아이 40명과 함께). 2026년 11월 22세 → 12월부터 23세(2027년 11월까지 23세). 목수(snickare), 2025년 1월 이전부터 Lundgrens에서 일함. 노동허가는 미성년 입국자 경로(gymnasielagen 계열)라 1부의 월 28,000 계약 급여는 문제 삼지 않음. 2027년 11월 permanent uppehållstillstånd 취득 → 그때부터 시민권 신청 가능(PUT 없이는 신청 불가). 어머니는 이란에 있음(스웨덴엔 가족 없음).
-- **ULLA-BRITT Karlsson**: 1945년 상반기 출생(2026년 81세, 2027년 82세). femte våningen(한국어 6층), 1987년부터 거주. 남편 Göte(50년 결혼, 2023년 사망). 사기 피해: 50,000 + 250,000 + 30,000 + 180,000 = **510,000**, 회수 **186,000**(법인 81,000 + Noel 60,000 + 세 번째 십대 45,000). 홈케어 고정 담당 **Amir**(간호조무사).
+- **ULLA-BRITT Karlsson**: 1945년 상반기 출생(2026년 81세, 2027년 82세). femte våningen(한국어 6층), 1987년부터 거주. 남편 Göte(50년 결혼, 2023년 사망). 사기 피해: 50,000 + 250,000 + 30,000 + 186,000 = **516,000**, 회수 **186,000**(법인 81,000 + Noel 60,000 + 세 번째 십대 45,000). 홈케어 고정 담당 **Amir**(간호조무사).
 - **NOEL**: **2010년 5월생**(2026년 16세, 2027년 6월부터 17세, 2028년 5월 18세). 같은 건물 tredje våningen(한국어 4층). 엄마 **Jessica**(간호조무사, Danderyds sjukhus 야간). 2026년 명의 대여 → 6만 크로나 동결. Hammarby. 2028년 제빵 견습.
 - **IOANA Ionescu / MIRA**: Mira는 **2021년 3월생**(2026년 11월 5세, 2027년 가을 6세, 2028년 3월 7세). 늑대 Lupa. Ioana는 2027년 1월부터 Kista 청소 회사 정규직.
 - **HANNA Berg**(Kronofogden 집행관, 12년, 주 3건). **TOVE**(Byggnads). **Peter LUNDGREN**(Lundgrens Bygg & Städ AB, 반장 Mats, 직원 12명). **ROLF Ahlström**(Eskilstuna, 1954년 10–11월생, 2026–27년 72세, 이사로 이름 올린 회사 31개). **FADUMO Ali Hassan**(2011년 입국, 2027-06-06 시민권). **KALEVI**. **LINDA**. **GUSTAF Ek**(1954/55년생, 2027년 3월 72세 → 11월 73세. 변호사 45년, 2006년부터 Norrhem Bostad 일, 2027-09-03 1심 징역 1년(항소 안 함), 2027-11-26(금) 개방 교도소 입소. 가석방(2/3)은 2028년 7월 말이므로 2028년 하지에는 휴가(permission)로 나옴). **Carl-Adam REHNBERG**(Nordhem vd, 징역 5년, 고등법원 유지). **HENRIK Wahlgren**. **SANNA Öberg**(«Stockholms Kuriren»). **KARIN Lööf**. **LOVISA Ström**(경제범죄청 검사, Johan·Ingrid에게 du). **ANNIKA Sjöberg**(재판장). **CLAES Brandt**. **GÖRAN Lindqvist**(nämndeman, Farsta 교사 38년). **BRITT**. **STAFFAN Berglund**(조합 이사장, femte → 6층). **BERTIL**(78세). **MALIN Ståhl**(Söderbo Utveckling AB). **SVEN Ottosson**(Gemensam Bank, Skövde). **SOFIA Lindgren**(구청 노인돌봄 담당). **AMIR**. **NADIA**. **YOUSSEF**. **HODA**.
@@ -63,7 +63,7 @@
 - **Leyla**: 인상 2,400/월(연 28,800). 비교 대상 12세대.
 - **Per**: 9,800 × 4 = 39,200 → 이자 포함 **42,150**(목표). Per 본인의 3,000은 모금에 넣지 않음(생활비). 모금 08:00 36,000 → 6,150 부족 … 42,400(250 남음).
 - **Farid**: 월 28,000, 6주 동안 현금 15,000, 미지급 41,000(금요일 지급), 스크린숏 62장.
-- **Ulla-Britt**: 손실 510,000, 국내 계좌 3개로 간 돈 186,000 = 회수 186,000. 월 12% 약속.
+- **Ulla-Britt**: 손실 516,000, 국내 계좌 3개로 간 돈 186,000 = 회수 186,000. 월 12% 약속.
 - **Katarina 4:12**: 36세대, 2007년에 12세대 이주(각 2만, 당시 시세 약 200만). Stadsarkivet 27번 상자, 서류 12쪽. 건물은 시영 주택회사 소유였다가 2007년 초 Norrhem Bostad AB에 팔렸고(합의서 당사자), 이후 조합으로 전환. 2026년 사과 편지는 시영 회사(bostadsbolaget, 기록 보관자)가 보냄. 법리: 임대차가 계속되는 중에 맺은 거주권 포기 합의(avstående)는 hyresnämnden 승인이 없으면 무효(JB 12:45, 2007년에도 존재).
 - **2015**: Järva 약 3,000세대, 대출 20억, Omsättningsplan 30%/5년(약 900가구). Norrhem Holding 소유주: 키프로스·에스토니아·BVI 회사 3곳.
 - **Vårberg**: Nordhem 소유 30개 동 = 600세대(Vårberg Fastighet 1–30 AB, 모회사 Nordhem Holding AB, 이사는 전부 Rolf). 월세 인상안 40~60%, 1만 5천 크로나 제안(03-01 자정 만료), 41세대 서명 / 559세대 비서명. 7동 세탁실 공사 14일(2025년 3월), 청구 40만, Lundgren 3년 1,200만, 리투아니아 하청 1,080만. 2027년 11월 파산관재인이 30개 동을 시영 주택회사에 매각.
