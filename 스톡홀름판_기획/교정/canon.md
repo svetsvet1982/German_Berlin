@@ -108,3 +108,7 @@ Kronofogden(한국어 대역도 로마자 그대로, 처음 나올 때 NOTE에 '
 - «Inte än.» / «I mitt hus …» / «Föreningen hjälper, nämnden bestämmer.» / «Alla gör det.» / «Det var lagligt då.» / «Juridik är inte moral» – «Revision är inte moral» / «Ingen läser det finstilta.» / «Och vad betydde det?» (Lagerlöf의 세 부분: hur det var / vad som hände / vad det betydde) / «Hur känns det för dig?» / «Följ pengarna.» / «Skyndsamt.» / «bredvid något sant» / «Den som talar först förlorar.» / «Ingen tittar uppåt.» / «Jäv!» / «Det är en regel.» / «Det har vi haft förut.» / «Fyra metoder, ett kontor.» / 간판 «Här tar vi kontanter»(딥페이크 «kontanetr») / «Det är synd om människorna» / «Inget nytt.» / «Klockan fyra.»
 - **Biggan의 규칙**: 1 모두 du(1부 1) · 2 돈 없는 사람은 안 낸다(1부 2) · 3 모르면 묻고 쉽게 답한다(1부 6) · 4 Barn först, papper sen(1부 8) · 5 돈을 따라가되 사람을 잊지 말 것(1부 10) · 6 금요일마다 한 명씩 이야기(1부 12) · 7 이 식탁에서는 한 번도 하지 않은 말을 한다(2부 4) · 8 «Den som inte har tid äter ändå»(3부 7) · 9 우리가 Biggan을 챙긴다(3부 8) · 10 «I juli knackar man på»(4부 9) · 11 (5부 9 Elsa 제안 «Det finns alltid någon tredje»).
 - 반복 모티프: 계단에서 엿듣는 부활 인물들, 서류철(pärm), 상자(27번 상자 → Ingrid의 상자 → Gustaf의 상자 40개), 겨울 신발, 율무스트 약속(2부 7 → 3부 10 → 3부 12에 마심), 개구리 춤 «Små grodorna», 하지 Skansen 약속, "세 번째 줄", 손가락 세기("다섯 개면 진짜"), 영어 1크로나 기금(최종 6,512개), 컵 여덟 개.
+
+## 추가 규칙 (교정 중 확정)
+- Oxenstierna 한국어 말투: 모든 상대에게 하오체(~하오, ~이오, ~하시오, ~구려, ~군). 하게체(~하네, ~하게, ~인가)는 쓰지 않는다. 다른 부활 인물(Wicksell, Chydenius, Strindberg 등)도 어른에게는 하오체, 아이(Mira, Noel)에게는 해라체/하게체 허용.
+- Elsa가 처음 만난 사람·연장자에게 쓰는 ni는 한국어에서 존댓말(요체)로 옮긴다.
