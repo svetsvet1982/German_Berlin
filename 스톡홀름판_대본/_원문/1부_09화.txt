@@ -149,8 +149,8 @@ JOHAN: Man kan ringa 114 14, det är polisens nummer för allt som inte är akut
 = 114 14로 전화하면 돼요, 급하지 않은 일에 쓰는 경찰 번호예요. 아니면 경찰서에 직접 가서 신고하거나. 내일 같이 해요, 혼자 거기 앉아 계시지 않도록.
 BIGGAN: Det står en kvinna i dörren. I kostym. Hon har stått där en stund.
 = 문 앞에 웬 여자가 서 있어. 양복 입고. 한참 서 있었어.
-INGRID: Förlåt. Jag heter Ingrid Falk. Jag såg lappen i tvättstugan.
-= 실례합니다. 잉리드 팔크라고 합니다. 세탁실에서 쪽지를 봤어요.
+INGRID: Förlåt. Jag heter Ingrid Falk. Jag såg lappen i porten.
+= 실례합니다. 잉리드 팔크라고 합니다. 건물 현관문에 붙은 쪽지를 봤어요.
 ELSA: Vilken lapp?
 = 어떤 쪽지요?
 BIGGAN: Den jag satte upp i går. ”Har du blivit lurad av banken eller av någon som påstår sig vara banken? Kom till kaféet.”
@@ -255,8 +255,8 @@ DANIEL: Göte var en klok man.
 = 예테는 현명한 분이었네요.
 ULLA-BRITT: Han var en tråkig man. Men klok.
 = 지루한 사람이었어요. 그래도 현명했죠.
-INGRID: Jag kommer tillbaka i morgon klockan nio, innan ni går till polisen. Med fler siffror.
-= 내일 아홉 시에 다시 올게요, 경찰서에 가시기 전에. 숫자를 더 갖고.
+INGRID: Jag kommer tillbaka i morgon klockan nio. Med fler siffror.
+= 내일 아홉 시에 다시 올게요. 숫자를 더 갖고.
 MAJA: Vi väntar. Fru Falk.
 = 기다릴게요. 팔크 부인.
 INGRID: Ingrid räcker.
