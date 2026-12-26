@@ -1,22 +1,22 @@
 PART: 4
 EP: 9
 TITLE: Värmebölja
-SUBTITLE: 폭염 · 재판 9(휴정), 카페 Biggans와 5층
-META: 대사 120턴 · 난이도 B2 · 배경: 7월 둘째 주 수요일, 기온 32도의 Södermalm, 카페 Biggans와 Ulla-Britt의 집
+SUBTITLE: 폭염 · 재판 9(휴정), 카페 Biggans와 6층
+META: 대사 120턴 · 난이도 B2 · 배경: 7월 둘째 수요일, 기온 32도의 Södermalm, 카페 Biggans와 Ulla-Britt의 집
 CAST: BIGGAN | 카페 사장 · Biggans (건물 1층)
 CAST: ELSA | 신입 인턴 · 카페 위층 거주 (키루나 출신)
 CAST: NOEL | 17세 · 카페 여름 아르바이트 (가상)
 CAST: OXENSTIERNA | 부활한 스웨덴 제국 재상 (1583–1654)
-CAST: ULLA-BRITT | 5층 이웃 주민 · 미망인 · 82세 (가상)
+CAST: ULLA-BRITT | 6층 이웃 주민 · 미망인 · 82세 (가상)
 CAST: DANIEL | 응급의학과 전문의 (휴가 중, 전화)
 CAST: AMIR | 홈케어 고정 돌봄 담당자 (휴가 중, 전화)
 CAST: PATRIK | 구급차 간호사 (가상)
 CAST: SOFIA | 구청 노인돌봄 지원 담당자 (가상)
-NOTE: ※ 스웨덴의 7월은 ‘휴가의 달’입니다. 많은 직장이 4주 가까이 쉬고, 도시는 텅 빕니다. 홈케어 같은 돌봄 현장에서는 정규 직원이 휴가를 가고 여름 대체 인력(sommarvikarier)이 투입되면서 일손이 부족해지기도 합니다. 최근 몇 년 스톡홀름에도 30도를 넘는 폭염(värmebölja)이 잦아졌고, 노인에게는 탈수(uttorkning)가 위험합니다. 응급 상황에서는 112, 의료 상담은 1177로 전화합니다. 많은 지자체가 폭염 대응 계획을 두고 있지만, 실제로 노인 곁에 가장 먼저 닿는 건 이웃인 경우가 많습니다. 문법 초점: 지시와 명령(lägg henne ner, ge henne vatten), 증상 묘사. 표현 초점: semester, värme, uttorkning, ringa 112, ensam.
+NOTE: ※ 스웨덴의 7월은 ‘휴가의 달’입니다. 많은 직장이 4주 가까이 쉬고, 도시는 텅 빕니다. 홈케어 같은 돌봄 현장에서는 정규 직원이 휴가를 가고 여름 대체 인력(sommarvikarier)이 투입되면서 일손이 부족해지기도 합니다. 최근 몇 년 스톡홀름에도 30도를 넘는 폭염(värmebölja)이 잦아졌고, 노인에게는 탈수(uttorkning)가 위험합니다. 응급 상황에서는 112, 의료 상담은 1177로 전화합니다. 많은 지자체가 폭염 대응 계획을 두고 있지만, 실제로 노인 곁에 가장 먼저 닿는 건 이웃인 경우가 많습니다. 문법 초점: 지시와 명령(lägg en blöt handduk i nacken på henne, ge henne vatten), 증상 묘사. 표현 초점: semester, värme, uttorkning, ringa 112, ensam.
 
 # 도입 — TRETTIOTVÅ GRADER
-BIGGAN: Trettiotvå grader. I Stockholm. När jag var ung hade vi kanske en eller två riktigt varma dagar varje sommar, och då åkte halva stan ut och badade, men så här varmt i juli har det aldrig varit, inte en enda gång.
-= 32도. 스톡홀름에서. 내가 젊었을 땐 여름마다 정말 더운 날이 하루이틀쯤 있었고, 그럼 시내 사람 절반이 수영하러 나갔지. 그래도 7월에 이렇게 더운 적은 없었어, 단 한 번도.
+BIGGAN: Trettiotvå grader. I Stockholm. När jag var ung hade vi kanske en eller två riktigt varma dagar varje sommar, och då åkte halva stan ut och badade, men så här varmt i juli har det inte varit på många år.
+= 32도. 스톡홀름에서. 내가 젊었을 땐 여름마다 정말 더운 날이 하루이틀쯤 있었고, 그럼 시내 사람 절반이 수영하러 나갔지. 그래도 7월에 이렇게 더운 건 정말 몇 년 만이야.
 ELSA: I Kiruna är det sjutton grader. Mummu skickade ett sms i morse: ”Kom hem, här finns luft.”
 = 키루나는 17도래요. 무무가 오늘 아침에 문자 보냈어요: ‘집에 와라, 여긴 공기가 있다.’
 NOEL: Jag har sålt fyrtio glassar sedan klockan tio, och folk står i kö ända ut på trottoaren. Men inte en enda kanelbulle.
@@ -24,159 +24,159 @@ NOEL: Jag har sålt fyrtio glassar sedan klockan tio, och folk står i kö ända
 BIGGAN: Ingen äter bullar i trettiotvå grader. Det är första gången på trettiofem år som bullarna blir kvar, och jag vet inte om jag ska vara förolämpad.
 = 32도엔 아무도 번을 안 먹어. 35년 만에 처음으로 번이 남네. 이걸 기분 나빠해야 할지 모르겠다.
 OXENSTIERNA: På min tid fanns det ingen sommar att tala om. Blott en kortare vinter, då snön drog sig undan för några veckor.
-= 내 시절엔 여름이라 할 만한 게 없었네. 그저 눈이 몇 주 물러가는 짧은 겨울이 있었을 뿐.
+= 내 시절엔 여름이라 할 만한 게 없었소. 그저 눈이 몇 주 물러가는 짧은 겨울이 있었을 뿐이오.
 ELSA: Herr Oxenstierna, ni har fortfarande en ylleväst på er. Vill ni inte åtminstone ta av er den medan ni sitter här inne?
 = 옥센셰르나 님, 아직도 양모 조끼를 입고 계시네요. 안에 앉아 계시는 동안만이라도 벗으시면 안 될까요?
-OXENSTIERNA: En kansler tar inte av sig västen. Oavsett väder.
-= 재상은 조끼를 벗지 않네. 날씨와 상관없이.
+OXENSTIERNA: En kansler tar icke av sig västen. Oavsett väder.
+= 재상은 조끼를 벗지 않소. 날씨와 상관없이.
 NOEL: Han svettas.
-= 땀 흘리세요.
-OXENSTIERNA: Kanslers svettas inte. De utstrålar värdighet.
-= 재상은 땀을 흘리지 않네. 위엄을 발산하지.
+= 땀 흘리시는데요.
+OXENSTIERNA: En kansler svettas icke. Han utstrålar värdighet.
+= 재상은 땀을 흘리지 않소. 위엄을 내뿜을 뿐이오.
 BIGGAN: Var är alla? Kaféet har aldrig varit så tomt en vanlig vardag, inte ens under pandemin.
-= 다들 어디 갔어? 평일에 카페가 이렇게 빈 적이 없었는데. 팬데믹 때도 이러진 않았어.
-ELSA: Johan är i Båstad med sin mamma och skickar bilder på tennisbanor. Maja är i Västerås hos sina föräldrar, och hon har redan räknat ut exakt hur många dagar det är kvar av hennes semester. Anton är på Gotland igen. Han säger att han inte kan sluta äta saffranspannkaka, att det är ”a lifestyle choice”.
-= 요한은 어머니랑 보스타드에 있는데 테니스 코트 사진을 보내요. 마야는 베스테로스 부모님 댁에 있는데, 휴가가 정확히 며칠 남았는지 벌써 계산해 놨대요. 안톤은 또 고틀란드에 있어요. 사프란 팬케이크를 끊을 수가 없대요, ‘라이프스타일 초이스’라나요.
+= 다들 어디 갔어? 평일에 카페가 이렇게 텅 빈 적은 없었어. 팬데믹 때도.
+ELSA: Johan är i Båstad med sin mamma och skickar bilder på tennisbanor. Maja är i Västerås hos sina föräldrar, och hon har redan räknat ut exakt hur många semesterdagar hon har kvar. Anton är på Gotland igen. Han säger att han inte kan sluta äta saffranspannkaka och att det är ”a lifestyle choice”.
+= 요한은 어머니랑 보스타드에 있는데 테니스 코트 사진을 보내요. 마야는 베스테로스 부모님 댁에 있는데, 휴가가 정확히 며칠 남았는지 벌써 계산해 놨대요. 안톤은 또 고틀란드에 있어요. 사프란 팬케이크를 끊을 수가 없대요. ‘라이프스타일 초이스’라나요.
 BIGGAN: Och Daniel?
 = 그럼 다니엘은?
 ELSA: I Libanon, hos sin farmor. För första gången på sju år. Han sa att han skulle stänga av telefonen, men det tror jag inte på.
-= 레바논에요, 할머니 댁에. 7년 만에 처음으로. 휴대폰을 꺼 놓겠다고 했는데, 전 안 믿어요.
+= 레바논이요, 할머니 댁에. 7년 만에 처음 가는 거래요. 휴대폰을 꺼 놓겠다고 했는데, 전 안 믿어요.
 NOEL: Och Amir? Ulla-Britts Amir?
 = 그럼 아미르는요? 울라브리트 할머니의 아미르?
 BIGGAN: Semester. Tre veckor. Han åkte i måndags till Göteborg, till sin syster, och han lovade mig att vikarien hade fått alla papper om Ulla-Britt.
-= 휴가. 3주. 월요일에 예테보리로 갔어, 누나한테. 대체 인력한테 울라브리트 서류는 다 넘겼다고 나한테 약속했고.
+= 휴가야. 3주. 월요일에 예테보리로 갔어, 누나네로. 대체 인력한테 울라브리트 서류는 다 넘겼다고 나한테 약속했고.
 ELSA: Hela Sverige har semester i juli. Även brottslingar, sa Lovisa.
-= 7월엔 스웨덴 전체가 휴가예요. 범죄자들도 그렇대요, 로비사가 그랬어요.
-BIGGAN: Och även hemtjänsten, åtminstone de som har jobbat länge. Fast de gamla får inte semester från att vara gamla, och det är det som ingen tänker på.
-= 그리고 홈케어도, 적어도 오래 일한 사람들은. 근데 노인들은 늙는 것에서 휴가를 받지 못하지. 그걸 아무도 생각 안 해.
-NOEL: Var är Ulla-Britt förresten? Hon brukar komma klockan elva för kaffe och sätta sig vid fönsterbordet, varje dag.
-= 근데 울라브리트 할머니는 어디 계세요? 보통 매일 열한 시에 커피 드시러 오셔서 창가 자리에 앉으시잖아요.
+= 7월엔 스웨덴 전체가 휴가예요. 범죄자들까지도요. 로비사가 그랬어요.
+BIGGAN: Och hemtjänsten också, i alla fall de som har jobbat länge. Men de gamla får ingen semester från att vara gamla, och det är det ingen tänker på.
+= 홈케어도 그렇지, 적어도 오래 일한 사람들은. 근데 노인들은 늙은 몸에서 휴가를 받을 수가 없잖아. 그걸 아무도 생각 안 해.
+NOEL: Var är Ulla-Britt förresten? Hon brukar komma ner klockan elva varje dag och dricka kaffe vid fönsterbordet.
+= 근데 울라브리트 할머니는 어디 계세요? 매일 열한 시에 내려오셔서 창가 자리에서 커피 드시잖아요.
 BIGGAN: Klockan är tolv och tjugo. Hon är en timme och tjugo minuter sen.
 = 열두 시 이십 분이야. 한 시간 이십 분 늦은 거지.
 ELSA: Hon har aldrig varit sen. Aldrig. På fyrtio år.
-= 할머니는 늦은 적이 없어요. 한 번도. 40년 동안.
+= 할머니는 늦으신 적이 없어요. 한 번도요. 40년 동안.
 BIGGAN: Det sa jag på julafton också. Och du vet hur det slutade.
-= 그거 크리스마스이브에도 내가 한 말이야. 그게 어떻게 끝났는지 너도 알지.
+= 크리스마스이브에도 내가 그 말 했지. 그게 어떻게 됐는지 너도 알잖아.
 ELSA: Jag går upp. Nu.
 = 올라가 볼게요. 지금.
 NOEL: Jag följer med.
 = 저도 같이 가요.
 
 # 장면 1 — FEMTE VÅNINGEN
-NOEL: Hissen fungerar i alla fall, det är något.
-= 엘리베이터는 그래도 되네요, 그게 어디예요.
+NOEL: Hissen funkar i alla fall. Det är alltid något.
+= 엘리베이터는 그래도 되네요. 그게 어디예요.
 ELSA: Ulla-Britt? Det är Elsa! Och Noel! Öppna!
-= 울라브리트 할머니? 엘사예요! 그리고 노엘! 열어 주세요!
+= 울라브리트 할머니? 엘사예요! 노엘도 있어요! 열어 주세요!
 ULLA-BRITT: Elsa…? Kom in. Dörren… jag vet inte om den är låst.
 = 엘사…? 들어와. 문이… 잠겼는지 모르겠어.
 NOEL: Den är öppen. Herregud, det är varmt här inne, det känns som att gå rakt in i en ugn.
-= 열려 있어요. 세상에, 안이 엄청 더워요. 오븐 속으로 바로 들어가는 것 같아요.
-ELSA: Alla fönster är stängda, och persiennerna är uppe, så solen ligger rakt på hela förmiddagen. Det kommer ingen luft alls.
-= 창문이 다 닫혀 있고 블라인드는 올라가 있어. 그래서 오전 내내 햇빛이 그대로 들어와. 바람이 하나도 안 통해.
-NOEL: Termometern i köket säger trettioett. Är det ens möjligt?
+= 열려 있어요. 세상에, 안이 엄청 더워요. 오븐 속에 들어온 것 같아요.
+ELSA: Alla fönster är stängda, och persiennerna är uppe, så solen har gassat rakt in hela förmiddagen. Det kommer inte in någon luft alls.
+= 창문이 다 닫혀 있고 블라인드는 올라가 있어. 그래서 오전 내내 햇볕이 그대로 내리쬐었어. 바람이 하나도 안 들어와.
+NOEL: Termometern i köket visar trettioett. Är det ens möjligt?
 = 부엌 온도계가 31도래요. 이게 말이 돼요?
 ULLA-BRITT: Jag stängde fönstren. Det stod i tidningen att det blir fler inbrott på sommaren, när alla har semester och lägenheterna står tomma, och jag vill inte att någon klättrar in medan jag sover.
-= 내가 창문을 닫았어. 신문에 여름엔 도둑이 더 많다고 나왔거든. 다들 휴가 가서 집이 비어 있을 때. 내가 자는 동안 누가 기어 들어오는 건 싫어.
-ELSA: Ulla-Britt, hur mår du? Du ser blek ut.
-= 울라브리트 할머니, 괜찮으세요? 창백해 보여요.
+= 내가 창문을 닫았어. 신문에 여름엔 빈집털이가 더 많다고 나왔거든. 다들 휴가 가서 집이 비니까. 내가 자는 동안 누가 기어 들어오는 건 싫어.
+ELSA: Ulla-Britt, hur mår ni? Ni ser blek ut.
+= 울라브리트 할머니, 괜찮으세요? 얼굴이 창백해요.
 ULLA-BRITT: Jag är lite yr, och jag har så ont i huvudet att jag inte ens orkar läsa tidningen. Vilken dag är det?
 = 좀 어지러워. 머리가 너무 아파서 신문 읽을 기운도 없어. 오늘 무슨 요일이지?
 NOEL: Onsdag.
 = 수요일이요.
-ULLA-BRITT: Onsdag? Jag trodde att det var måndag. Då kom en ny flicka från hemtjänsten, som pratade väldigt fort och hade bråttom. Eller var det i går?
-= 수요일? 월요일인 줄 알았어. 그때 홈케어에서 새 아가씨가 왔었는데, 말을 엄청 빨리 하고 바빠 보였어. 아니면 어제였나?
-ELSA: Har du druckit något i dag?
-= 오늘 뭐 좀 마셨어요?
+ULLA-BRITT: Onsdag? Jag trodde att det var måndag. Då kom en ny flicka från hemtjänsten som pratade väldigt fort och hade så bråttom. Eller var det i går?
+= 수요일? 월요일인 줄 알았어. 그날 홈케어에서 새 아가씨가 왔었는데, 말을 엄청 빨리 하고 아주 바빴어. 아니면 어제였나?
+ELSA: Har ni druckit något i dag?
+= 오늘 뭐 좀 드셨어요? 마실 거요.
 ULLA-BRITT: Kaffe. I morse. Tror jag. En kopp, kanske två.
-= 커피. 아침에. 그런 것 같아. 한 잔, 아니 두 잔쯤.
+= 커피. 아침에. 그랬던 것 같아. 한 잔, 아니 두 잔쯤.
 ELSA: Vatten?
 = 물은요?
-ULLA-BRITT: Jag dricker inte så mycket vatten. Då måste jag gå på toaletten hela tiden, och det är så långt.
-= 난 물을 많이 안 마셔. 그럼 계속 화장실에 가야 하잖아. 그리고 너무 멀어.
-NOEL: Toaletten är fyra meter bort.
+ULLA-BRITT: Jag dricker inte så mycket vatten. Då måste jag gå på toaletten hela tiden, och dit är det så långt.
+= 난 물을 많이 안 마셔. 그럼 계속 화장실에 가야 하잖아. 거기까지 너무 멀어.
+NOEL: Toaletten ligger fyra meter bort.
 = 화장실은 4미터 떨어져 있는데요.
 ULLA-BRITT: Med rollator är det långt, min vän.
 = 보행기로는 멀단다, 얘야.
 ELSA: Noel, ring Daniel. Nu. På video, så att han kan se henne.
-= 노엘, 다니엘한테 전화해. 지금. 영상 통화로, 할머니를 보실 수 있게.
+= 노엘, 다니엘한테 전화해. 지금. 영상 통화로, 다니엘이 할머니를 볼 수 있게.
 NOEL: Han är i Libanon!
 = 레바논에 계시잖아요!
 ELSA: Libanon har telefoner.
 = 레바논에도 전화는 있어.
-ULLA-BRITT: Ni behöver inte göra något väsen för min skull. Jag är bara trött, det är värmen, och det går över när det blir kväll.
-= 나 때문에 소란 피울 필요 없어. 그냥 피곤한 거야. 더워서 그래. 저녁 되면 괜찮아져.
+ULLA-BRITT: Ni behöver inte ställa till med något väsen för min skull. Jag är bara trött, det är värmen, och det går över när det blir kväll.
+= 나 때문에 소란 피울 것 없어. 그냥 피곤한 거야. 더워서 그래. 저녁 되면 괜찮아져.
 ELSA: Det är just därför.
-= 바로 그래서예요.
+= 그러니까 더 그래요.
 NOEL: Han svarar!
 = 받으셨어요!
-ULLA-BRITT: Hälsa honom från mig.
+ULLA-BRITT: Hälsa till honom från mig.
 = 내 안부도 전해 줘.
 
 # 장면 2 — DANIEL I TELEFONEN
-DANIEL: Noel? Vad har hänt? Det är fyra på eftermiddagen här och fyrtio grader, så jag ligger i skuggan under farmors citronträd.
-= 노엘? 무슨 일이야? 여긴 오후 네 시고 40도라서 할머니 레몬나무 그늘에 누워 있어.
+DANIEL: Noel? Vad har hänt? Klockan är tjugo över ett här, och det är fyrtio grader, så jag ligger i skuggan under farmors citronträd.
+= 노엘? 무슨 일이야? 여긴 한 시 이십 분이고 40도라서 할머니 레몬나무 그늘에 누워 있어.
 NOEL: Det är Ulla-Britt. Hon är förvirrad och vet inte vilken dag det är. Och det är trettioett grader i lägenheten, för alla fönster var stängda.
-= 울라브리트 할머니요. 정신이 혼란스러우시고 무슨 요일인지 모르세요. 그리고 창문이 다 닫혀 있어서 집 안이 31도예요.
+= 울라브리트 할머니요. 정신이 오락가락하시고 무슨 요일인지 모르세요. 그리고 창문이 다 닫혀 있어서 집 안이 31도예요.
 DANIEL: Okej. Vänd kameran mot henne, jag behöver se hennes ansikte. Hej Ulla-Britt. Det är Daniel.
 = 알았어. 카메라를 할머니한테 돌려, 얼굴을 봐야 해. 안녕하세요, 울라브리트. 다니엘이에요.
 ULLA-BRITT: Daniel… Du är så brun. Var är du någonstans?
 = 다니엘… 얼굴이 많이 탔네. 어디 있는 거야?
 DANIEL: Hos min farmor. Hur mår du? Har du ont någonstans, i bröstet eller i magen?
-= 할머니 댁이요. 괜찮으세요? 어디 아프신 데 있어요, 가슴이나 배라든지?
+= 할머니 댁이요. 좀 어떠세요? 어디 아프신 데 있어요? 가슴이나 배라든지?
 ULLA-BRITT: Huvudet. Och benen känns som… bomull. Som om de inte var mina.
-= 머리. 그리고 다리가… 솜 같아. 내 다리가 아닌 것처럼.
+= 머리. 그리고 다리가… 솜 같아. 내 다리가 아닌 것 같아.
 DANIEL: Elsa. Titta på hennes läppar och tunga. Är de torra?
 = 엘사. 입술이랑 혀 좀 봐. 말랐어?
 ELSA: Mycket torra. Och huden… den känns varm och torr, trots att det är över trettio grader här inne. Hon svettas inte alls.
-= 아주 말랐어요. 그리고 피부가… 안이 30도가 넘는데도 뜨겁고 건조해요. 땀을 전혀 안 흘리세요.
+= 바싹 말랐어요. 그리고 피부가… 안이 30도가 넘는데도 뜨겁고 건조해요. 땀을 전혀 안 흘리세요.
 DANIEL: Hon är uttorkad, och det är farligt för äldre, eftersom kroppen inte känner törst på samma sätt längre. Gör så här, steg för steg. Ett: öppna fönstren på skuggsidan, så att det blir korsdrag. Dra ner persiennerna på solsidan.
-= 탈수야. 노인들한텐 위험해. 몸이 더 이상 갈증을 예전처럼 못 느끼거든. 이렇게 해, 하나씩. 하나: 그늘 쪽 창문을 열어서 맞바람이 통하게 해. 해 드는 쪽 블라인드는 내려.
+= 탈수야. 노인들한텐 위험해. 몸이 예전처럼 갈증을 못 느끼거든. 이렇게 해, 하나씩. 하나: 그늘 쪽 창문을 열어서 맞바람이 통하게 해. 해 드는 쪽 블라인드는 내려.
 NOEL: Fixat.
 = 했어요.
 ELSA: Det blåser redan lite, från gården. Det märks direkt.
 = 벌써 바람이 조금 들어와요, 마당 쪽에서. 바로 느껴져요.
 DANIEL: Två: lägg en blöt handduk i nacken på henne. Kall, inte iskall, för om det blir för kallt kan hon börja frysa och skaka.
-= 둘: 할머니 목덜미에 젖은 수건을 올려. 차갑게, 얼음처럼 차갑게는 말고. 너무 차가우면 오한이 나서 떨기 시작할 수 있어.
+= 둘: 할머니 목덜미에 젖은 수건을 올려. 차가운 걸로, 얼음처럼 차갑게는 말고. 너무 차가우면 오한이 나서 떨기 시작할 수 있어.
 ELSA: Okej. Handduk.
 = 알았어요. 수건.
-ULLA-BRITT: Åh. Det är skönt. Som när Göte badade mig i havet i Nynäshamn, den sommaren då vi hade förlovat oss och vattnet var så kallt att jag skrek.
-= 아. 시원하다. 예테가 뉘네스함 바다에서 날 씻겨 줄 때 같아. 우리가 약혼한 그 여름에, 물이 너무 차가워서 내가 소리를 질렀지.
+ULLA-BRITT: Åh. Det är skönt. Som när Göte och jag badade i havet vid Nynäshamn, den sommaren vi förlovade oss, och vattnet var så kallt att jag skrek.
+= 아. 시원하다. 예테랑 뉘네스함 바다에서 해수욕하던 때 같아. 우리가 약혼한 그 여름에. 물이 너무 차가워서 내가 소리를 질렀지.
 DANIEL: Tre: ge henne vatten. Små klunkar, inte ett helt glas på en gång, annars kan hon må illa. En klunk i minuten.
-= 셋: 물을 드려. 조금씩. 한 번에 한 컵 다 말고, 안 그러면 속이 안 좋아지실 수 있어. 1분에 한 모금.
+= 셋: 물을 드려. 조금씩. 한 번에 한 컵을 다 드리면 속이 안 좋아지실 수 있어. 1분에 한 모금.
 ULLA-BRITT: Jag vill inte gå på toaletten hela tiden…
 = 계속 화장실 가기 싫은데…
 DANIEL: Ulla-Britt. Hellre toaletten än sjukhuset. Läkarordination.
 = 울라브리트. 병원보다는 화장실이 나아요. 의사 처방이에요.
 ULLA-BRITT: Läkarordination. Från Libanon.
 = 의사 처방. 레바논에서.
-DANIEL: Och Noel. Fyra: ring 1177. Eller nej, vänta. Hon är förvirrad, och det räcker för mig. Ring 112. Hon ska till sjukhus och få dropp, för hon har förlorat för mycket vätska för att vi ska kunna fixa det med ett glas vatten i köket.
-= 그리고 노엘. 넷: 1177에 전화해. 아니, 잠깐. 정신이 혼란스러우시잖아. 나한텐 그거면 충분해. 112에 전화해. 병원에 가서 수액을 맞으셔야 해. 부엌에서 물 한 컵으로 해결하기엔 수분을 너무 많이 잃으셨어.
+DANIEL: Och Noel. Fyra: ring 1177. Eller nej, vänta. Hon är förvirrad, och det räcker för mig. Ring 112. Hon måste till sjukhus och få dropp. Hon har förlorat alldeles för mycket vätska för att vi ska kunna fixa det med ett glas vatten i köket.
+= 그리고 노엘. 넷: 1177에 전화해. 아니, 잠깐. 정신이 오락가락하시잖아. 나한텐 그거면 충분해. 112에 전화해. 병원에 가서 수액을 맞으셔야 해. 부엌에서 물 한 컵으로 해결하기엔 수분을 너무 많이 잃으셨어.
 NOEL: 112? Är det så illa?
 = 112요? 그렇게 심각해요?
 DANIEL: Förvirring hos en äldre som inte har druckit är ett varningstecken, och då ska man aldrig vänta och se. Jag vill hellre att hon åker i onödan än att hon inte åker alls.
-= 물을 안 마신 노인이 혼란스러워하는 건 경고 신호야. 그럴 땐 절대 두고 보면 안 돼. 괜히 가는 게 아예 안 가는 것보다 나아.
+= 물을 안 마신 노인이 정신이 오락가락하는 건 경고 신호야. 그럴 땐 절대 두고 보면 안 돼. 아예 안 가시는 것보다는 괜히 가시는 게 나아.
 ELSA: Jag ringer. Noel, håll telefonen så att Daniel ser allt som händer och kan prata med dem.
 = 제가 전화할게요. 노엘, 다니엘이 상황을 다 보고 그 사람들이랑 얘기할 수 있게 전화기 들고 있어.
-ELSA: Hej. Jag ringer för en kvinna, åttiotvå år, som är förvirrad och uttorkad. Hon har suttit i en lägenhet med stängda fönster i den här värmen. Adressen är…
-= 여보세요. 여든두 살 여성분 때문에 전화했어요. 정신이 혼란스럽고 탈수 상태예요. 이 더위에 창문이 닫힌 집에 계속 계셨어요. 주소는…
+ELSA: Hej. Jag ringer om en kvinna, åttiotvå år, som är förvirrad och uttorkad. Hon har suttit i en lägenhet med stängda fönster i den här värmen. Adressen är…
+= 여보세요. 여든두 살 여성분 일로 전화했어요. 정신이 혼란스럽고 탈수 상태예요. 이 더위에 창문을 닫은 집에 계속 계셨어요. 주소는…
 DANIEL: Bra, Elsa. Lugnt och tydligt, en sak i taget. Som en klarspråkstext.
-= 잘한다, 엘사. 차분하고 분명하게, 한 번에 하나씩. 쉬운 말 글처럼.
+= 잘하고 있어, 엘사. 차분하고 분명하게, 한 번에 하나씩. 쉬운 말로 쓴 글처럼.
 NOEL: Hon har övat på det i ett halvår.
-= 반년 동안 그거 연습했잖아요.
+= 반년 동안 그것만 연습했잖아요.
 ELSA: De kommer om tio minuter. Vi ska låta dörren stå öppen och se till att hon inte reser sig.
 = 10분 뒤에 온대요. 문은 열어 두고, 할머니가 일어나시지 않게 하래요.
 
 # 절정 — AMBULANSEN
-OXENSTIERNA: Fru Lund sa att ni behövde någon som håller porten och visar vägen. Här är jag, till er tjänst.
-= 룬드 부인이 현관문을 잡고 길을 안내할 사람이 필요하다더군. 여기 있네, 분부만 내리게.
+OXENSTIERNA: Fru Lund sade att ni behövde någon som håller porten och visar vägen. Här står jag, till eder tjänst.
+= 룬드 부인이 현관문을 잡고 길을 안내할 사람이 필요하다 하더이다. 내가 왔소, 분부만 내리시오.
 NOEL: Herr Oxenstierna! Ni har tagit av er västen!
 = 옥센셰르나 님! 조끼 벗으셨네요!
-OXENSTIERNA: Det är en nödsituation. Kanslers får göra undantag, när en undersåte är i fara.
-= 비상 상황이네. 백성이 위험에 처했을 땐 재상도 예외를 둘 수 있지.
+OXENSTIERNA: Det är en nödsituation. En kansler får göra undantag när en undersåte är i fara.
+= 비상 상황이오. 백성이 위험에 처했을 땐 재상도 예외를 둘 수 있소.
 PATRIK: Hej! Ambulansen. Patrik heter jag. Var är patienten?
 = 안녕하세요! 구급차예요. 저는 파트리크라고 해요. 환자분 어디 계세요?
-ELSA: Här. Ulla-Britt Karlsson, åttiotvå år. Hon har nästan inte druckit på två dagar, hon har ont i huvudet och var förvirrad när vi kom.
-= 여기요. 울라브리트 칼손, 여든두 살. 이틀 동안 거의 아무것도 안 드셨고, 머리가 아프시고, 저희가 왔을 때 정신이 혼란스러우셨어요.
+ELSA: Här. Ulla-Britt Karlsson, åttiotvå år. Hon har knappt druckit något på två dagar, hon har ont i huvudet och var förvirrad när vi kom.
+= 여기요. 울라브리트 칼손, 여든두 살이에요. 이틀 동안 거의 아무것도 안 마셨고, 머리가 아프시고, 저희가 왔을 때 정신이 혼란스러우셨어요.
 PATRIK: Hej Ulla-Britt. Vet du var du är?
 = 안녕하세요, 울라브리트. 여기가 어딘지 아세요?
 ULLA-BRITT: Hemma. Ovanför Birgittas kafé, förstås.
@@ -185,16 +185,16 @@ PATRIK: Bra. Och vilken månad är det, tror du?
 = 좋아요. 그리고 몇 월인 것 같으세요?
 ULLA-BRITT: Juli. Det är för varmt för att vara något annat.
 = 7월. 너무 더워서 다른 달일 리가 없어.
-PATRIK: Det är också rätt. Vi tar med dig till Södersjukhuset, där du får dropp, alltså vätska direkt i blodet. Sen blir det bättre, ofta redan efter några timmar.
-= 그것도 맞아요. 쇠데르 병원으로 모실게요. 거기서 수액을 맞으실 거예요, 그러니까 핏속으로 바로 들어가는 수분이요. 그럼 나아질 거예요. 몇 시간 만에 좋아지는 경우도 많아요.
+PATRIK: Det stämmer också. Vi tar dig till Södersjukhuset, där du får dropp, alltså vätska direkt i blodet. Sen brukar det bli bättre, ofta redan efter några timmar.
+= 그것도 맞아요. 쇠데르 병원으로 모실게요. 거기서 수액을 맞으실 거예요. 그러니까 수분을 혈관에 바로 넣는 거예요. 그러면 대개 나아지고, 몇 시간 만에 좋아지는 경우도 많아요.
 ULLA-BRITT: Får Elsa följa med?
 = 엘사도 같이 가도 돼?
 PATRIK: Självklart.
 = 물론이죠.
-DANIEL: Patrik? Det är doktor Haddad, från Södersjukhusets akut. Jag är på semester, men jag har sett henne på video den senaste halvtimmen. Hon har haft symtomen i minst ett dygn, men hon svarar redigt nu.
-= 파트리크? 하다드 의사예요, 쇠데르 병원 응급실. 휴가 중인데, 지난 30분 동안 영상으로 봤어요. 증상이 최소 하루는 됐는데, 지금은 대답을 또렷하게 하세요.
+DANIEL: Patrik? Det här är Daniel Haddad, läkare på akuten på Södersjukhuset. Jag är på semester, men jag har följt henne på video den senaste halvtimmen. Hon har haft symtomen i minst ett dygn, men hon svarar redigt nu.
+= 파트리크? 쇠데르 병원 응급실 의사 다니엘 하다드예요. 휴가 중인데, 지난 30분 동안 영상으로 상태를 지켜봤어요. 증상이 최소 하루는 됐는데, 지금은 대답을 또렷하게 하세요.
 PATRIK: Haddad? Från natten? Du var min handledare när jag började, det allra första året!
-= 하다드? 야간 근무의? 제가 처음 시작했을 때, 맨 첫해에 지도 선생님이셨잖아요!
+= 하다드? 야간 근무 때 그 하다드 선생님? 제가 처음 일 시작한 맨 첫해에 지도 선생님이셨잖아요!
 DANIEL: Patrik Nyström! Du som alltid tappade nycklarna till bilen.
 = 파트리크 뉘스트룀! 늘 차 열쇠 잃어버리던 그 친구.
 PATRIK: Jag har dem i en kedja nu.
@@ -202,65 +202,65 @@ PATRIK: Jag har dem i en kedja nu.
 ELSA: Alla känner alla i det här landet.
 = 이 나라에선 다들 서로 알아요.
 BIGGAN: Det är inte landet. Det är Södermalm.
-= 나라가 아니라. 쇠데르말름이 그런 거야.
+= 나라가 그런 게 아니야. 쇠데르말름이 그런 거지.
 ULLA-BRITT: Birgitta. Du har inte stängt kaféet för min skull, hoppas jag?
 = 비르기타. 나 때문에 카페 닫은 건 아니겠지?
-BIGGAN: Noel har kaféet. Han har sålt fyrtio glassar i dag, och han räknar växel snabbare än jag. Han klarar sig.
-= 카페는 노엘이 봐. 오늘 아이스크림을 마흔 개나 팔았고, 거스름돈도 나보다 빨리 세. 잘할 거야.
+BIGGAN: Noel sköter kaféet. Han har sålt fyrtio glassar i dag, och han räknar växel snabbare än jag. Han klarar det.
+= 카페는 노엘이 봐. 오늘 아이스크림을 마흔 개나 팔았고, 거스름돈도 나보다 빨리 세. 잘해 낼 거야.
 NOEL: Fyrtiotre nu.
 = 이제 마흔세 개요.
 DANIEL: Ulla-Britt. Drick det de ger dig, även om det smakar sjukhus. Och ring mig i morgon, jag vill höra din röst och inte bara Noels.
-= 울라브리트. 병원 맛이 나더라도 주는 대로 다 마셔요. 그리고 내일 전화해요, 노엘 목소리 말고 할머니 목소리를 듣고 싶어요.
+= 울라브리트. 병원 맛이 나도 주는 건 다 마셔요. 그리고 내일 전화 주세요. 노엘 목소리 말고 울라브리트 목소리를 듣고 싶어요.
 PATRIK: Okej. Vi bär ner dig i en bärstol, eftersom hissen är för liten för båren. Trapporna är smala, men vi har gjort det förr.
-= 좋아요. 의자형 들것으로 모시고 내려갈게요. 엘리베이터가 들것 싣기엔 작아서요. 계단이 좁긴 해도 전에도 해 봤어요.
+= 좋아요. 의자형 들것으로 모시고 내려갈게요. 엘리베이터가 누운 들것을 싣기엔 작아서요. 계단이 좁긴 해도 전에도 해 봤어요.
 ULLA-BRITT: Fem trappor. Igen. Precis som på julafton.
-= 다섯 층. 또. 크리스마스이브랑 똑같네.
+= 계단으로 다섯 층. 또. 크리스마스이브랑 똑같네.
 ELSA: Den här gången bär vi inte. Patrik bär.
-= 이번엔 우리가 안 업어요. 파트리크가 업어요.
+= 이번엔 저희가 안 업어요. 파트리크가 날라요.
 PATRIK: Det är mitt jobb. Ni har gjort ert, och ni gjorde det bra.
 = 그게 제 일이에요. 여러분은 여러분 일을 하셨고, 아주 잘하셨어요.
 
 # 마무리 — VÄRMEVAKTEN
 BIGGAN: Klockan sju. Elsa ringde från sjukhuset. Ulla-Britt har fått två påsar dropp, och hon vet vilken dag det är igen. Hon har klagat på maten, på kudden och på att ingen har kammat henne. Och hon har frågat efter sin röda klänning.
-= 일곱 시. 엘사가 병원에서 전화했어. 울라브리트가 수액 두 봉지를 맞았고, 이제 다시 무슨 요일인지 안대. 밥이 어떻다, 베개가 어떻다, 아무도 머리를 안 빗겨 준다고 불평했대. 그리고 빨간 원피스를 찾았대.
+= 일곱 시야. 엘사가 병원에서 전화했어. 울라브리트가 수액을 두 봉지 맞았고, 이제 다시 무슨 요일인지 안대. 밥이 어떻다, 베개가 어떻다, 아무도 머리를 안 빗겨 준다고 불평했대. 그리고 빨간 원피스를 찾았대.
 NOEL: Då mår hon bättre.
 = 그럼 나아지신 거네요.
-BIGGAN: När Ulla-Britt frågar efter klänningen, mår hon bättre. Det är en medicinsk regel.
-= 울라브리트가 원피스를 찾으면 나아진 거야. 그건 의학 규칙이지.
-AMIR: Birgitta? Det är Amir. Jag hörde det från kollegorna, och jag har inte kunnat tänka på något annat sedan dess. Förlåt. Förlåt. Jag skulle aldrig ha åkt, inte mitt i en värmebölja.
-= 비르기타? 아미르예요. 동료들한테 들었는데, 그 뒤로 다른 생각을 할 수가 없어요. 죄송해요. 죄송해요. 가지 말았어야 했어요, 폭염 한가운데에.
+BIGGAN: När Ulla-Britt frågar efter klänningen mår hon bättre. Det är en medicinsk regel.
+= 울라브리트가 원피스를 찾으면 나아진 거야. 그게 의학 법칙이지.
+AMIR: Birgitta? Det är Amir. Jag hörde det av kollegorna, och jag har inte kunnat tänka på något annat sedan dess. Förlåt. Förlåt. Jag skulle aldrig ha åkt, inte mitt i en värmebölja.
+= 비르기타? 아미르예요. 동료들한테 들었는데, 그 뒤로 다른 생각을 할 수가 없어요. 죄송해요. 정말 죄송해요. 가지 말았어야 했어요. 그것도 폭염 한가운데에.
 BIGGAN: Amir. Du har rätt till semester, det står i lagen och det står i mitt hjärta. Det är inte ditt fel.
 = 아미르. 넌 휴가 갈 권리가 있어. 법에도 쓰여 있고 내 마음에도 쓰여 있어. 네 잘못이 아니야.
-AMIR: Vikarien hade femton besök på morgonen och nästan ingen tid hos var och en. Ingen hade sagt till henne att Ulla-Britt måste dricka, och det stod inte i genomförandeplanen, så hur skulle hon kunna veta det?
-= 대체 인력은 오전에 방문이 열다섯 건이라 한 집에 있을 시간이 거의 없었어요. 아무도 그분한테 울라브리트가 물을 마셔야 한다고 말 안 했고, 실행 계획서에도 안 적혀 있었어요. 그러니 그분이 어떻게 알았겠어요?
+AMIR: Vikarien hade femton besök på förmiddagen och nästan ingen tid hos var och en. Ingen hade sagt till henne att Ulla-Britt måste dricka, och det stod inte i genomförandeplanen, så hur skulle hon kunna veta det?
+= 대체 인력은 오전에 방문이 열다섯 건이라 한 집에 머물 시간이 거의 없었어요. 울라브리트가 물을 마셔야 한다고 그분한테 말해 준 사람이 없었고, 실행 계획서에도 안 적혀 있었어요. 그러니 그분이 어떻게 알았겠어요?
 NOEL: Genomförandeplanen?
 = 실행 계획서요?
-AMIR: Ett papper som säger vad varje besök ska innehålla. Jag skrev ”kaffe och prat”. Jag skrev inte ”vatten”, för jag gav henne alltid vatten, utan att tänka, varje gång jag satte mig vid hennes köksbord.
+AMIR: Ett papper som säger vad varje besök ska innehålla. Jag skrev ”kaffe och prat”. Jag skrev inte ”vatten”, för jag gav henne alltid vatten, utan att tänka på det, varje gång jag satte mig vid hennes köksbord.
 = 방문마다 뭘 해야 하는지 적은 서류야. 난 ‘커피와 대화’라고 썼어. ‘물’은 안 썼어. 할머니 부엌 식탁에 앉을 때마다 늘 생각 없이 물을 드렸으니까.
 OXENSTIERNA: Det som en person gör utan att tänka står aldrig i någon plan. Därför är personen viktigare än planen, och därför bör planen skrivas av någon som har sett personen arbeta.
-= 한 사람이 생각 없이 하는 일은 어떤 계획에도 적히지 않지. 그래서 계획보다 사람이 중요한 거네. 그리고 그래서 계획은 그 사람이 일하는 모습을 본 자가 써야 하는 것이고.
+= 사람이 생각 없이 하는 일은 어떤 계획에도 적히지 않소. 그러니 계획보다 사람이 중요하고, 또 그러니 계획은 그 사람이 일하는 모습을 본 자가 써야 하오.
 SOFIA: Birgitta? Sofia Lindgren här, från äldreomsorgen. Jag har jour i sommar, och jag har hört vad som hänt.
-= 비르기타? 소피아 린드그렌이에요, 노인돌봄 부서. 이번 여름 당직인데, 무슨 일이 있었는지 들었어요.
+= 비르기타? 구청 노인돌봄 담당 소피아 린드그렌이에요. 이번 여름 당직인데, 무슨 일이 있었는지 들었어요.
 BIGGAN: Då vet du att det inte får hända igen.
 = 그럼 다시는 이런 일이 있으면 안 된다는 것도 알겠네.
-SOFIA: Jag har redan skrivit in ”vatten vid varje besök” i planen, och vikarierna ska få veta vilka som behöver extra tillsyn. Vid värmebölja ska hon dessutom få ett extra telefonsamtal varje eftermiddag, från och med i morgon.
-= 계획서에 ‘방문마다 물’을 벌써 써 넣었어요. 대체 인력들도 누가 특별히 더 살펴야 하는지 알게 될 거예요. 그리고 폭염 땐 매일 오후 추가 전화를 받으시게 할게요, 내일부터.
+SOFIA: Jag har redan skrivit in ”vatten vid varje besök” i planen, och vikarierna ska få veta vilka som behöver extra tillsyn. Så länge värmeböljan varar ska hon dessutom få ett extra telefonsamtal varje eftermiddag, från och med i morgon.
+= 계획서에 ‘방문마다 물’을 벌써 써 넣었어요. 대체 인력들도 누구를 특별히 더 살펴야 하는지 알게 될 거예요. 그리고 폭염이 이어지는 동안은 매일 오후에 안부 전화를 한 번 더 드릴 거예요, 내일부터.
 NOEL: Och om ingen svarar i telefonen?
-= 그리고 전화를 아무도 안 받으면요?
+= 그런데 아무도 전화를 안 받으면요?
 SOFIA: Då åker någon dit. Inom en timme.
-= 그럼 누가 가요. 한 시간 안에.
+= 그럼 누군가 직접 가요. 한 시간 안에.
 AMIR: Och när jag kommer tillbaka skriver jag ”vatten” med stora bokstäver, överst, så att ingen kan missa det.
-= 그리고 제가 돌아가면 ‘물’을 큰 글씨로 맨 위에 쓸게요. 아무도 놓치지 않게.
+= 그리고 제가 복귀하면 ‘물’을 맨 위에 큰 글씨로 쓸게요. 아무도 놓치지 않게.
 BIGGAN: Och jag har en idé till. Elsa skriver en lapp, på klarspråk förstås, till alla tvättstugor på Söder.
-= 그리고 나한테 생각이 하나 더 있어. 엘사가 쪽지를 쓰는 거야, 물론 쉬운 말로. 쇠데르의 모든 세탁실에.
+= 그리고 나한테 생각이 하나 더 있어. 엘사가 쪽지를 쓰는 거야, 물론 쉬운 말로. 쇠데르의 세탁실마다 붙일 쪽지를.
 NOEL: Vad ska det stå?
 = 뭐라고 쓸 건데요?
 BIGGAN: ”Värmebölja. Knacka på hos din äldre granne. En gång om dagen. Fråga: har du druckit vatten i dag?”
 = ‘폭염. 나이 든 이웃의 문을 두드리세요. 하루에 한 번. 물어보세요: 오늘 물 드셨어요?’
 OXENSTIERNA: En värmevakt, byggd av grannar. Det är bättre än en armé, ty en armé kommer alltid för sent.
-= 폭염 파수꾼이라, 이웃들로 이루어진. 군대보다 낫군. 군대는 늘 늦게 도착하니.
-NOEL: Och jag kan knacka på tredje våningen. Där bor jag ju.
-= 그리고 전 3층 문을 두드릴 수 있어요. 제가 거기 살잖아요.
+= 이웃들로 이루어진 폭염 파수꾼이라. 군대보다 낫소. 군대는 언제나 늦게 오니 말이오.
+NOEL: Och jag kan knacka på dörrarna på tredje våningen. Där bor jag ju.
+= 그리고 전 4층 문들을 두드릴게요. 제가 거기 살잖아요.
 BIGGAN: Då är det regel tio. I juli knackar man på.
 = 그럼 그게 규칙 10번이야. 7월엔 문을 두드린다.
 NEXT: 4부 10화 — «Faderns vittnesmål»(아버지의 증언) — 8월, 재판이 재개되고 Gustaf Ek가 진술대에 선다. 2007년 서류의 진실, Saltsjöbanken과의 관계, 그리고 키프로스 회사들 뒤의 이름. Johan은 방청석에 앉아 있다.
