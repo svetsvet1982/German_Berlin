@@ -58,12 +58,12 @@ AHLERS: Noch etwas Wichtiges: Private Handys sind im Konstruktionsbüro verboten
 JAKOB: Kein Problem, ich habe sowieso zwei Handys, eins für die Arbeit und eins für meine Tochter in Berlin.
 = 문제없어요. 어차피 휴대폰이 두 대거든요. 하나는 일용, 하나는 베를린에 있는 딸용이에요.
 AHLERS: Dann kommen eben beide ins Schließfach. Herr Harmsen wartet schon oben im dritten Stock auf Sie.
-= 그럼 둘 다 사물함에 넣으세요. 하름센 씨가 벌써 3층 위에서 기다리고 있어요.
+= 그럼 둘 다 사물함에 넣으세요. 하름센 씨가 벌써 위층, 3층에서 기다리고 있어요.
 JAKOB: Darf ich vorher fragen, ob Herr Harmsen ein strenger Chef ist?
 = 그 전에 하나만 여쭤봐도 될까요? 하름센 씨는 엄격한 상사예요?
 AHLERS: Streng ist er nicht, aber er ist sehr ehrlich, und das ist manchmal viel schlimmer.
 = 엄격하진 않아요. 그런데 아주 솔직한 분이라, 그게 가끔 훨씬 더 무섭죠.
-JAKOB: Das klingt für mich eigentlich nach einem guten Chef, mit dem man gut arbeiten kann.
+JAKOB: Das klingt für mich eigentlich nach einem Chef, mit dem man gut arbeiten kann.
 = 제 생각엔 같이 일하기 좋은, 괜찮은 상사 같은데요.
 AHLERS: Er arbeitet seit fünfunddreißig Jahren hier und kennt wirklich jede Schraube auf dieser Werft.
 = 35년째 여기서 일하시고, 이 조선소의 나사 하나하나까지 정말 다 아세요.
@@ -91,7 +91,7 @@ JAKOB: Auf einer Werft in Warnemünde, vier Jahre lang, vor allem an Containersc
 HARMSEN: Erst Containerschiffe und jetzt U-Boote, das ist ein großer Schritt, min Jung.
 = 처음엔 컨테이너선, 이제는 잠수함이라. 큰 발걸음이야, 젊은 친구.
 JAKOB: Das weiß ich, und genau deshalb freue ich mich auf die Einarbeitung bei euch.
-= 알아요. 그래서 여기서 받을 교육이 오히려 기대돼요.
+= 알아요. 그래서 여기서 받을 교육이 더 기대돼요.
 HARMSEN: Bei uns beginnt die Einarbeitung immer mit einer einzigen Frage. Bist du bereit dafür?
 = 우리 쪽 교육은 늘 질문 하나로 시작해. 준비됐어?
 JAKOB: Muss ich wirklich schon am ersten Morgen eine Prüfung machen, bevor ich meinen Kaffee getrunken habe?
@@ -147,7 +147,7 @@ OLBRICH: Dafür haben wir zwei Geheimnisse: neue Dämmkacheln für die Außenhau
 = 그걸 위해 우리한텐 비밀이 두 개 있어요. 외피에 붙이는 새 흡음 타일, 그리고 새 연료전지 추진 장치요.
 JAKOB: Und dazu kommen sicher auch die Schweißnähte am Druckkörper, über die Jens eben gesprochen hat.
 = 그리고 방금 옌스가 말한 압력 선체 용접 이음도 당연히 들어가겠죠.
-OLBRICH: Die natürlich auch. Sie arbeiten zuerst bei den Nähten, zusammen mit Jens und mit Frau Koval unten im Dock.
+OLBRICH: Die natürlich auch. Sie arbeiten zuerst an den Nähten, zusammen mit Jens und mit Frau Koval unten im Dock.
 = 그것도 물론이죠. 처음엔 용접 이음 쪽에서 일하게 될 거예요. 옌스, 그리고 아래 도크의 코발 씨랑 같이요.
 JAKOB: Wer ist Frau Koval? Ich habe den Namen heute zum ersten Mal gehört.
 = 코발 씨는 누구예요? 그 이름은 오늘 처음 들어요.
@@ -216,8 +216,8 @@ AYLIN: Um den Chefkonstrukteur Harmsen. Seien Sie freundlich zu ihm, aber werden
 = 수석설계자 하름센 얘기예요. 친절하게 대하세요, 하지만 친구는 되지 마세요.
 JAKOB: Warum denn nicht? Er war heute der Einzige, der mir wirklich geholfen hat.
 = 왜요? 오늘 정말로 저를 도와준 사람은 그 사람뿐이었는데요.
-AYLIN: Weil er Zugriff auf alles hat, und weil man als Freund oft schlechter sieht als als Fremder.
-= 그 사람은 모든 걸 볼 수 있는 권한이 있으니까요. 그리고 친구가 되면 모르는 사람일 때보다 눈이 흐려지는 경우가 많거든요.
+AYLIN: Weil er Zugriff auf alles hat, und weil Freunde oft weniger sehen als Fremde.
+= 그 사람은 모든 걸 볼 수 있는 권한이 있으니까요. 그리고 친구는 남보다 덜 보는 경우가 많거든요.
 #SECTION 결말 — EIN LOGIN IN DER NACHT
 HARMSEN: Na, Berliner, wie war die Elbe in deiner ersten Mittagspause?
 = 어때, 베를린 친구, 첫 점심시간에 본 엘베 강은 어땠어?

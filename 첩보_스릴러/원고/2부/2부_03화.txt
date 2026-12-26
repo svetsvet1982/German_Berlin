@@ -44,14 +44,14 @@ JAKOB: Und in Ihrem Büro? Wollen Sie damit sagen, dass dort jemand zuhört?
 = 그럼 사무실에선요? 거기선 누가 엿듣는다는 말이에요?
 AYLIN: Dazu kommen wir später noch. Erzählen Sie mir zuerst, wie Ihre erste Woche als Jan Wendt war.
 = 그 얘긴 나중에 해요. 먼저 얀 벤트로서 첫 주가 어땠는지 말해 줘요.
-JAKOB: Sie war anstrengend, weil ich jeden Abend Fachbücher lesen muss, damit ich am nächsten Tag nichts Falsches sage.
+JAKOB: Sie war anstrengend, weil ich jeden Abend Fachbücher lesen musste, damit ich am nächsten Tag nichts Falsches sage.
 = 힘들었어요. 다음 날 틀린 말을 안 하려고 매일 저녁 전공 서적을 읽어야 하거든요.
 AYLIN: Und was ist mit Harmsen? Glaubt er Ihnen die Geschichte mit Rostock und Berlin?
 = 하름센은요? 로스토크와 베를린 이야기를 믿어요?
 JAKOB: Er hat mich gestern zu einem Bier eingeladen, und ich glaube, das bedeutet in Hamburg ja.
 = 어제 저한테 맥주를 사겠다고 했어요. 함부르크에선 그게 믿는다는 뜻인 것 같아요.
-AYLIN: Gut, dann reden wir jetzt über das, was am Freitagnacht passiert ist.
-= 좋아요, 그럼 이제 금요일 밤에 있었던 일을 얘기해요.
+AYLIN: Gut, dann reden wir jetzt über das, was am Freitagabend passiert ist.
+= 좋아요, 그럼 이제 금요일 저녁에 있었던 일을 얘기해요.
 #SECTION 전개 1 — DIE DROHNEN
 AYLIN: Am Freitag um dreiundzwanzig Uhr vier ist im Forum „Tiefsee“ wieder ein Stück von Kormoran aufgetaucht.
 = 금요일 23시 4분에 '티프제' 포럼에 또 코르모란 한 조각이 올라왔어요.
@@ -99,7 +99,7 @@ AYLIN: Und dann gibt es auch keine schlechten Schlagzeilen, bevor der große Ver
 = 그리고 큰 계약에 서명하기 전에 나쁜 기사도 안 나오고요.
 JAKOB: Und was glauben Sie persönlich, wenn Sie ehrlich sind?
 = 그럼 솔직히 당신 개인적으로는 어떻게 생각해요?
-AYLIN: Ich glaube an Zahlen: jeder Freitag, immer kurz nach elf. Eine Drohne hat keinen Wochenplan.
+AYLIN: Ich glaube an Zahlen: jeden Freitag, immer kurz nach elf. Eine Drohne hat keinen Wochenplan.
 = 저는 숫자를 믿어요. 매주 금요일, 항상 열한 시 조금 넘어서. 드론한텐 주간 계획표가 없어요.
 JAKOB: Ein Mensch dagegen hat einen Wochenplan, und er hält sich offenbar sehr genau daran.
 = 반면 사람은 주간 계획표가 있고, 그걸 아주 정확히 지키는 것 같네요.
@@ -112,16 +112,16 @@ AYLIN: Dort drüben an der Mauer, mit Blick auf die Elbe, denn dort hört uns wi
 = 저쪽 엘베 강이 보이는 담장 옆으로 가요. 거기선 정말 아무도 못 들어요.
 JAKOB: Also, wer genau hat die Zeichnung vom Dienstag gesehen, bevor sie im Forum war?
 = 그래서, 포럼에 올라오기 전에 화요일 도면을 정확히 누가 봤죠?
-AYLIN: Laut Harmsen nur er selbst, Olbrich, Frau Koval und Sie, und von den dreien hatte jeder Zugriff auf alle früheren Teile.
-= 하름센 말로는 그 사람 자신, 올브리히, 코발 씨, 그리고 당신뿐이에요. 그리고 그 셋은 모두 이전 조각들에도 접근할 수 있었어요.
+AYLIN: Laut Harmsen nur er selbst, Olbrich, Frau Koval und Sie, und außer Ihnen hatte jeder von ihnen Zugriff auf alle früheren Teile.
+= 하름센 말로는 그 사람 자신, 올브리히, 코발 씨, 그리고 당신뿐이에요. 그리고 당신 말고는 다들 이전 조각들에도 접근할 수 있었어요.
 JAKOB: Dann haben wir also drei Verdächtige: Harmsen, Olbrich und Frau Koval.
 = 그럼 용의자는 셋이네요. 하름센, 올브리히, 그리고 코발 씨.
 AYLIN: Sie lernen wirklich schnell. Fangen wir am besten mit Dr. Olbrich an.
 = 정말 빨리 배우시네요. 올브리히 박사부터 시작하는 게 좋겠어요.
 JAKOB: Er ist Projektleiter und sehr ehrgeizig, und er redet viel über seine Karriere, aber wenig über Schiffe.
 = 프로젝트 매니저고 야심이 아주 커요. 자기 경력 얘기는 많이 하는데 배 얘기는 별로 안 해요.
-AYLIN: Und er verlässt das Büro seit Wochen immer zur gleichen Zeit, nämlich dienstags und freitags.
-= 그리고 몇 주째 늘 같은 시간에 사무실을 나가요. 화요일과 금요일에요.
+AYLIN: Und er verlässt das Büro seit Wochen dienstags und freitags immer zur gleichen Uhrzeit.
+= 그리고 몇 주째 화요일과 금요일마다 늘 같은 시각에 사무실을 나가요.
 JAKOB: Das ist allerdings auffällig, vor allem wegen des Freitags.
 = 그건 확실히 눈에 띄네요. 특히 금요일이라는 점이요.
 AYLIN: Sehr auffällig sogar. Und was können Sie mir über Frau Koval sagen?
@@ -165,8 +165,8 @@ AYLIN: Fast richtig: Wir geben jedem Verdächtigen dasselbe Dokument, aber jede 
 = 거의 맞아요. 용의자마다 같은 문서를 주는데, 판본마다 아주 조금씩 달라요.
 JAKOB: Und wenn dann eine Version im Forum auftaucht, wissen wir sofort, von wem sie kommt.
 = 그리고 그중 한 판본이 포럼에 올라오면, 누구한테서 나왔는지 바로 아는 거죠.
-AYLIN: Genau, man nennt das auch eine Kanarienfalle, wie der Vogel, den die Bergleute früher mitgenommen haben.
-= 바로 그거예요. 카나리아 함정이라고도 해요. 옛날 광부들이 데리고 다니던 그 새처럼요.
+AYLIN: Genau, man nennt das auch eine Kanarienfalle, nach dem Vogel, den die Bergleute früher mitgenommen haben.
+= 바로 그거예요. 카나리아 함정이라고도 해요. 옛날 광부들이 데리고 다니던 그 새에서 따온 이름이죠.
 JAKOB: Welches Dokument nehmen wir dafür? Es muss etwas sein, das wirklich wichtig aussieht.
 = 거기엔 어떤 문서를 쓰죠? 정말 중요해 보이는 거여야 하잖아요.
 AYLIN: Etwas, das der Täter unbedingt haben will. Sie sind der Ingenieur, also sagen Sie es mir.
@@ -177,7 +177,7 @@ AYLIN: Warum gerade dieses Dokument und nicht die Kacheln oder der Antrieb?
 = 왜 타일이나 추진 장치가 아니라 하필 그 문서예요?
 JAKOB: Weil der Druckkörper bestimmt, wie tief das Boot tauchen kann, und jeder Geheimdienst der Welt will diese Zahlen haben.
 = 압력 선체가 잠수함이 얼마나 깊이 잠수할 수 있는지 결정하니까요. 세상 모든 정보기관이 그 숫자를 원해요.
-AYLIN: Gut, dann machen wir vier Versionen, und in jeder ist eine Zahl so wenig anders, dass es niemand merkt.
+AYLIN: Gut, dann machen wir vier Versionen, und in jeder ist eine Zahl so geringfügig anders, dass es niemand merkt.
 = 좋아요, 그럼 판본을 네 개 만들어요. 판본마다 숫자 하나를 아무도 눈치 못 챌 만큼만 다르게 해요.
 JAKOB: Vier Versionen? Wir haben doch nur drei Verdächtige, also wofür brauchen wir die vierte?
 = 네 개요? 용의자는 셋뿐인데, 네 번째는 뭐에 쓰죠?
@@ -244,8 +244,8 @@ AYLIN: Das klingt nach meinem Beruf. Aber Ihnen ist klar, dass Frau Lorenz dann 
 = 제 직업 얘기 같네요. 그런데 그럼 로렌츠 씨도 네 파일을 다 손에 쥐게 된다는 거, 알고 있죠? 우리 둘만이 아니라요.
 JAKOB: Die Dateien sind verschlüsselt, sie verteilt sie nur und weiß nicht, welche Zahl in welcher Datei steht. Warum fragen Sie?
 = 파일은 암호화돼 있어요. 나눠 주기만 하고 어느 파일에 무슨 숫자가 있는지는 몰라요. 왜 물어요?
-AYLIN: Ich frage nur, weil ich alles immer zweimal sage, auch wenn es niemand hören will.
-= 그냥 묻는 거예요. 아무도 듣고 싶어 하지 않아도 전 뭐든 늘 두 번 말하거든요.
+AYLIN: Ich frage nur, weil ich alles immer zweimal prüfe, auch wenn das niemand hören will.
+= 그냥 묻는 거예요. 아무도 듣고 싶어 하지 않아도 전 뭐든 늘 두 번 확인하거든요.
 JAKOB: Katrin hat für mich ihren Job riskiert, und mehr muss ich über sie nicht wissen.
 = 카트린은 저 때문에 자기 일자리를 걸었어요. 그 이상은 알 필요 없어요.
 HÄNDLER: Na, ihr zwei, seid ihr immer noch hier? Wollt ihr jetzt vielleicht doch einen Aal mitnehmen?

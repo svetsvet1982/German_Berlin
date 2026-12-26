@@ -12,12 +12,12 @@ RENATE | 야콥의 어머니 · 76세 · 리히텐베르크 토박이
 LEA | 야콥의 딸 · 16세 · 판코의 김나지움 11학년
 KATRIN | 야콥의 10년 동료 기록 담당자 · 39세
 #INTRO
-※ 마우어파크에서 기자 미라 호프만은 이미 암호명 "SPREE"를 알고 있었습니다. 누군가 야콥보다 먼저 이 파일을 흘린 것입니다. 정보기관법 개혁안은 금요일에 연방의회를 통과했고, 상자는 여전히 행방이 묘연합니다. 사흘 뒤 월요일 저녁, 야콥은 리히텐베르크에 사는 어머니 레나테를 찾아갑니다. 마침 딸 레아도 할머니 집에서 저녁을 먹는 날입니다. 색인 카드에 남은 "G. Wendland"라는 서명, 아버지 귄터의 이름이 계속 마음에 걸립니다. 레나테는 베를린 사투리(icke, wat, nüscht)를 가끔 섞어 씁니다. 가족끼리는 모두 du를 씁니다. 표현 초점: 과거를 묻고 답하는 말 — die Wende, damals, verschweigen, sich erinnern, der Plattenbau.
+※ 마우어파크에서 기자 미라 호프만은 이미 암호명 "SPREE"를 알고 있었습니다. 누군가 야콥보다 먼저 이 파일을 흘린 것입니다. 정보기관법 개혁안은 금요일에 연방의회를 통과했고, 상자는 여전히 행방이 묘연합니다. 마우어파크에 다녀온 다음 날인 월요일 저녁, 야콥은 리히텐베르크에 사는 어머니 레나테를 찾아갑니다. 마침 딸 레아도 할머니 집에서 저녁을 먹는 날입니다. 색인 카드에 남은 "G. Wendland"라는 서명, 아버지 귄터의 이름이 계속 마음에 걸립니다. 레나테는 베를린 사투리(icke, wat, nüscht)를 가끔 섞어 씁니다. 가족끼리는 모두 du를 씁니다. 표현 초점: 과거를 묻고 답하는 말 — die Wende, damals, verschweigen, sich erinnern, der Plattenbau.
 #SECTION 도입 — SOLJANKA BEI OMA
 RENATE: Da bist du ja endlich, Junge! Die Soljanka habe ich schon zweimal warm gemacht, weil du wieder zu spät bist.
 = 이제야 왔구나, 얘야! 너 또 늦어서 솔랸카를 벌써 두 번이나 데웠다.
-JAKOB: Entschuldige, Mama, aber die U5 ist zehn Minuten in der Station Magdalenenstraße stehen geblieben.
-= 미안해요, 엄마. U5가 막달레넨 거리 역에서 10분이나 서 있었어요.
+JAKOB: Entschuldige, Mama, aber die U5 ist kurz vor dem Bahnhof Magdalenenstraße zehn Minuten im Tunnel stehen geblieben.
+= 미안해요, 엄마. U5가 막달레넨 거리 역 바로 앞 터널에서 10분이나 서 있었어요.
 LEA: Hallo, Papa! Oma hat gerade gesagt, dass du sowieso nie pünktlich kommst.
 = 안녕, 아빠! 할머니가 방금 아빠는 어차피 절대 제시간에 안 온다고 했어.
 JAKOB: Oma übertreibt ein bisschen, denn ich komme eigentlich fast immer pünktlich.
@@ -90,7 +90,7 @@ LEA: Und wo war Opa in dieser Nacht, als die Mauer aufging?
 RENATE: Opa musste in dieser Nacht arbeiten, wie so oft in diesen Wochen.
 = 할아버지는 그날 밤 일하러 가야 했어. 그 무렵엔 자주 그랬듯이.
 JAKOB: Er war die ganze Nacht weg, und ich habe am Fenster gewartet, aber er ist nicht gekommen.
-= 아빠는 밤새 없었어. 나는 창가에서 기다렸는데, 아빠는 오지 않았어.
+= 할아버지는 밤새 안 계셨어. 아빠는 창가에서 기다렸는데, 끝내 안 오셨어.
 LEA: In der Nacht vom Mauerfall ist er nicht nach Hause gekommen? Aber warum denn nicht?
 = 장벽 무너진 밤에 집에 안 왔다고? 근데 대체 왜?
 RENATE: Über diese Nacht rede ich nicht, Lea, und heute ganz bestimmt nicht.
@@ -110,7 +110,7 @@ JAKOB: Dann schreib mir bitte eine Nachricht, sobald du zu Hause angekommen bist
 = 그럼 집에 도착하자마자 메시지 하나만 보내 줘.
 LEA: Ja, ja, mache ich. Tschüss, Oma, und vielen Dank für das leckere Essen!
 = 응, 응, 그럴게. 안녕, 할머니. 맛있는 밥 정말 고마워!
-RENATE: Tschüss, mein Schatz, und zieh draußen unbedingt deine Mütze an!
+RENATE: Tschüss, mein Schatz, und setz draußen unbedingt deine Mütze auf!
 = 잘 가라, 우리 강아지. 밖에선 꼭 모자 써!
 KATRIN: Jakob? Hast du gerade kurz Zeit für mich, oder störe ich?
 = 야콥? 지금 잠깐 시간 있어, 아니면 방해되는 거야?
@@ -121,19 +121,19 @@ KATRIN: Ich habe die ganze Zeit über diese Journalistin nachgedacht, über Mira
 JAKOB: Und zu welchem Ergebnis bist du gekommen, nachdem du nachgedacht hast?
 = 그래서 생각해 보니까 어떤 결론이 나왔어?
 KATRIN: Sie hatte den Decknamen vor uns, und das heißt, dass jemand bei uns im Haus redet.
-= 그 여자가 우리보다 먼저 암호명을 알고 있었어. 그건 우리 회사 안에서 누가 말하고 다닌다는 뜻이야.
+= 그 여자가 우리보다 먼저 암호명을 알고 있었어. 그건 우리 기관 안에서 누가 말하고 다닌다는 뜻이야.
 JAKOB: Oder es redet jemand außerhalb, denn wir wissen nicht, wer den Karton sonst noch kennt.
 = 아니면 외부에서 누가 말하는 거지. 상자를 또 누가 아는지 우린 모르잖아.
 KATRIN: Du bist bei deiner Mutter, hast du gesagt? Also in Lichtenberg?
 = 엄마 집에 있다고 했지? 그럼 리히텐베르크야?
 JAKOB: Ja, ich bin in Lichtenberg. Aber warum fragst du das so genau?
 = 응, 리히텐베르크야. 근데 왜 그렇게 꼬치꼬치 물어?
-KATRIN: Nur so, denn ich dachte, du bist zu Hause, und wollte kurz bei dir vorbeikommen.
+KATRIN: Nur so, denn ich dachte, du wärst zu Hause, und wollte kurz bei dir vorbeikommen.
 = 그냥. 집에 있는 줄 알고 잠깐 들르려고 했거든.
 JAKOB: Lass uns morgen im Büro reden, weil ich hier noch etwas Wichtiges klären muss.
 = 내일 사무실에서 얘기하자. 여기서 중요한 걸 좀 정리해야 해서.
 KATRIN: Okay, dann bis morgen, und pass gut auf dich auf, Herr Archivar.
-= 알았어, 그럼 내일 봐. 몸조심해, 기록관 나리.
+= 알았어, 그럼 내일 봐. 몸조심해, 기록관님.
 RENATE: Wer war denn das am Telefon? Etwa deine Kollegin aus dem Büro?
 = 전화한 게 누구니? 혹시 사무실 동료?
 JAKOB: Das war Katrin, mit der ich seit zehn Jahren im Archiv zusammenarbeite.
@@ -190,7 +190,7 @@ JAKOB: Papa war also bei der Stasi, und ihr habt es mir all die Jahre nicht gesa
 RENATE: Er war Archivar im Ministerium und hat dort Akten sortiert, genau wie du heute.
 = 그 부처에서 기록 담당자로 일하며 파일을 정리했어. 지금 너처럼.
 JAKOB: Genau wie ich… Das ist ehrlich gesagt kein besonders schöner Gedanke.
-= 저처럼이라… 솔직히 그건 별로 좋은 생각이 아니네요.
+= 저처럼이라… 솔직히 별로 기분 좋은 생각은 아니네요.
 RENATE: Er hat nie Menschen verhaftet, und er hat auch nie jemanden verhört.
 = 그 사람은 한 번도 사람을 체포한 적이 없고, 누굴 심문한 적도 없어.
 JAKOB: Aber er wusste ganz genau, was in all diesen Akten über die Menschen stand.
@@ -203,8 +203,8 @@ RENATE: Nach der Wende wollte er nur noch vergessen, und ich wollte, dass du gan
 = 통일 후에 그 사람은 그냥 잊고만 싶어 했어. 그리고 나는 네가 아주 평범하게 자라길 바랐고.
 JAKOB: Ganz normal, sagst du? Ich arbeite heute ausgerechnet beim BND, Mama.
 = 아주 평범하게라고요? 저 지금 하필 BND에서 일해요, 엄마.
-RENATE: Ich weiß, und darüber hätte er sich nie gefreut, auch wenn er es nicht mehr erlebt hat.
-= 알아. 그 사람은 그걸 보지 못하고 갔지만, 절대 기뻐하지 않았을 거야.
+RENATE: Ich weiß, und er hätte sich darüber bestimmt nicht gefreut, wenn er es noch erlebt hätte.
+= 알아. 그 사람이 살아서 그걸 봤다면 분명히 좋아하지 않았을 거야.
 JAKOB: Was ist im Januar 1990 passiert, denn auf der Karte steht ein Datum, nämlich der vierzehnte Januar?
 = 1990년 1월에 무슨 일이 있었어요? 카드에 날짜가 있거든요. 1월 14일이요.
 RENATE: Der vierzehnte Januar… Das war genau einen Tag vor der Besetzung.
@@ -228,12 +228,12 @@ RENATE: Nie hat er es erklärt, aber er hat etwas für dich aufgeschrieben.
 = 한 번도 설명한 적 없어. 하지만 너를 위해 뭘 적어 두긴 했어.
 JAKOB: Was meinst du damit, Mama? Was hat er aufgeschrieben?
 = 그게 무슨 말이에요, 엄마? 뭘 적어 뒀는데요?
-RENATE: Warte, und hol mir bitte mal die kleine Leiter aus dem Flur.
+RENATE: Warte mal, und hol mir bitte die kleine Leiter aus dem Flur.
 = 기다려 봐. 복도에서 작은 사다리 좀 가져와라.
 JAKOB: Die Leiter? Was willst du denn da oben auf dem Schrank suchen?
 = 사다리요? 찬장 위에서 대체 뭘 찾으시게요?
 RENATE: Oben auf dem Küchenschrank steht eine alte blaue Keksdose, und die holst du jetzt herunter.
-= 부엌 찬장 위에 오래된 파란 과자 깡통이 있어. 지금 그걸 내려와 봐.
+= 부엌 찬장 위에 오래된 파란 과자 깡통이 있어. 지금 그걸 내려 와라.
 JAKOB: Die Dose von Weihnachten? Die steht doch schon seit dreißig Jahren da oben.
 = 크리스마스 깡통이요? 그거 벌써 30년째 저 위에 있잖아요.
 RENATE: Sie steht dort seit siebzehn Jahren, also seit der Beerdigung, und ich habe sie nie aufgemacht.

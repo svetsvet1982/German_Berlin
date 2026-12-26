@@ -53,8 +53,8 @@ JAKOB: Eine einzige Frage soll reichen, um eine Gefangene aus einem Transport zu
 AYLIN: Ich frage, ob Katrin Lorenz um Schutz bittet, denn wenn sie Ja sagt, ist sie meine Zeugin, und das darf ich ganz legal.
 = 카트린 로렌츠가 보호를 요청하는지 물어볼 거야. 그렇다고 하면 그녀는 내 증인이 되고, 그건 완전히 합법이야.
 #SECTION 전개 1 — RASTSTÄTTE MICHENDORF
-BENDER: Er fährt gerade an der Ausfahrt Michendorf Süd raus und parkt direkt neben der Tankstelle.
-= 지금 미헨도르프 남쪽 출구로 나갑니다. 주유소 바로 옆에 주차하네요.
+BENDER: Er fährt gerade auf die Raststätte Michendorf Süd und parkt direkt neben der Tankstelle.
+= 지금 미헨도르프 남쪽 휴게소로 들어갑니다. 주유소 바로 옆에 주차하네요.
 AYLIN: Du bleibst im Auto, Jakob, und zwar so lange, bis ich dich ausdrücklich rufe.
 = 넌 차에 있어, 야콥. 내가 분명히 부를 때까지.
 FAHRER: Ja bitte, was wollen Sie von mir? Ich habe keine Zeit, weil ich eine Gefangene im Wagen habe.
@@ -102,7 +102,7 @@ AYLIN: Jakob, jetzt bist du dran, komm bitte sofort her.
 #SECTION 전개 2 — ICH BITTE UM SCHUTZ
 JAKOB: Katrin, ich bin es, und ich bitte dich, mir jetzt nur eine Minute zuzuhören.
 = 카트린, 나야. 지금 딱 1분만 내 말 들어 줘.
-KATRIN: Jakob, was machst du hier, obwohl du gesucht wirst? Ich habe es doch im Radio gehört.
+KATRIN: Jakob, was machst du denn hier, wo du doch gesucht wirst? Ich habe es doch im Radio gehört.
 = 야콥, 수배 중인데 여기서 뭐 하는 거야? 라디오에서 들었어.
 JAKOB: Ich weiß, dass ich gesucht werde, aber hör mir zu, denn dieser Wagen kommt niemals in Karlsruhe an.
 = 수배 중인 거 알아. 하지만 들어 봐. 이 차는 절대 카를스루에에 도착하지 못해.
@@ -110,7 +110,7 @@ KATRIN: Was redest du da, und woher willst du so etwas überhaupt wissen?
 = 무슨 소리야? 그런 걸 대체 어떻게 안다는 거야?
 JAKOB: Bei Beelitz wartet ein Lkw, und niemand hat dich nach Karlsruhe bestellt, sondern jemand hat dich auf eine einsame Landstraße bestellt.
 = 벨리츠에 트럭이 기다리고 있어. 아무도 널 카를스루에로 부르지 않았어. 누군가 널 한적한 국도로 부른 거야.
-KATRIN: Dann steckt sie dahinter, nicht wahr, genau wie hinter allem anderen?
+KATRIN: Dann steckt also sie dahinter, oder, genau wie hinter allem anderen?
 = 그럼 그 여자가 뒤에 있는 거구나. 다른 모든 일처럼?
 JAKOB: Ja, sie steckt dahinter, und diesmal hat sie sich nicht einmal große Mühe gegeben, es zu verstecken.
 = 응, 그 여자가 뒤에 있어. 이번엔 숨기려고 별로 애쓰지도 않았더라.
@@ -138,12 +138,12 @@ FAHRER: Leute, ich muss mich jetzt entscheiden, weil meine Zentrale immer noch n
 = 여러분, 이제 결정해야 해요. 본부에서 아직도 연락이 없거든요.
 KATRIN: Ich bitte um Schutz.
 = 보호를 요청합니다.
-AYLIN: Danke, Frau Lorenz, und Sie, Herr Fahrer, unterschreiben mir bitte die Übergabe einer Zeugin an das Bundesamt.
+AYLIN: Danke, Frau Lorenz, und Sie unterschreiben mir jetzt bitte die Übergabe einer Zeugin an das Bundesamt.
 = 고마워요, 로렌츠 씨. 그리고 기사님은 증인을 연방헌법수호청에 인계한다는 서명을 해 주세요.
 FAHRER: Eine Übergabe soll ich unterschreiben, obwohl ich dafür überhaupt kein Formular dabeihabe?
 = 그런 양식도 하나 없는데 인계 서명을 하라고요?
-JAKOB: Ich schreibe Ihnen schnell eins, auf dem Ort, Datum und Uhrzeit stehen und in welchem Zustand die Person übergeben wurde, nämlich um sieben Uhr zwölf.
-= 제가 금방 써 드릴게요. 장소와 날짜와 시각, 그리고 인계 당시 상태를 적을게요. 7시 12분이요.
+JAKOB: Ich schreibe Ihnen schnell eins, auf dem Ort, Datum und Uhrzeit, also sieben Uhr zwölf, stehen und außerdem, in welchem Zustand die Person übergeben wurde.
+= 제가 금방 써 드릴게요. 장소, 날짜, 시각, 그러니까 7시 12분이요, 그리고 인계 당시 상태까지 적어서요.
 KATRIN: Natürlich schreibst du ausgerechnet jetzt ein Protokoll, mitten auf einer Raststätte an der Autobahn.
 = 하필 지금, 고속도로 휴게소 한복판에서 당연히 기록을 쓰시겠지.
 JAKOB: Für einen Archivar ist eben jede Raststätte ein Tatort, das weißt du doch am besten.
@@ -165,7 +165,7 @@ KATRIN: Nur eine Stunde, nach allem, was in diesem Jahr zwischen uns passiert is
 = 올해 우리 사이에 그 모든 일이 있었는데, 겨우 한 시간이라니.
 JAKOB: Möchtest du einen Tee, auch wenn es in diesem Haus leider nur Pfefferminze gibt?
 = 차 마실래? 이 집엔 안타깝게도 페퍼민트밖에 없지만.
-KATRIN: Seit wann trinkst du denn Tee, obwohl du doch dein ganzes Leben lang nur schwarzen Kaffee getrunken hast?
+KATRIN: Seit wann trinkst du denn Tee, wo du doch dein ganzes Leben lang nur schwarzen Kaffee getrunken hast?
 = 평생 블랙커피만 마시던 네가 언제부터 차를 마셨어?
 JAKOB: Seit ich nachts in einem Schrank in Marzahn schlafe, denn dort macht Kaffee einfach zu viel Lärm.
 = 마르찬에서 밤마다 벽장 속에서 자면서부터. 거기선 커피가 너무 시끄럽거든.
@@ -191,10 +191,10 @@ JAKOB: Genau das sagst du vor dem Gremium auch, und zwar mit genau diesen Worten
 = 위원회 앞에서도 바로 그렇게 말해. 아무것도 꾸미지 말고, 딱 그 말 그대로.
 JAKOB: Deine Mutter hat mir übrigens im Juli einen Brief geschrieben, Katrin, und zwar mit der Hand.
 = 그리고 카트린, 너희 어머니가 7월에 나한테 편지를 보내셨어. 손으로 쓴 편지로.
-KATRIN: Meine Mutter hat dir geschrieben? Was wollte sie denn von dir, obwohl sie dich gar nicht kennt?
+KATRIN: Meine Mutter hat dir geschrieben? Was wollte sie denn von dir, wo sie dich doch gar nicht kennt?
 = 우리 엄마가 너한테 편지를 썼다고? 널 알지도 못하는데 뭘 원하셨어?
-JAKOB: Sie hat geschrieben, dass ihre Tochter elf Jahre lang für ihre Schuld bezahlt hat und dass das jetzt genug ist.
-= 딸이 11년 동안 자기 죄값을 치렀고, 이제 그걸로 충분하다고 쓰셨어.
+JAKOB: Sie hat geschrieben, dass ihre Tochter elf Jahre lang für die Schuld ihrer Mutter bezahlt habe und dass das jetzt genug sei.
+= 딸이 11년 동안 엄마의 죗값을 대신 치렀고, 이제 그걸로 충분하다고 쓰셨어.
 KATRIN: Das hat sie wirklich geschrieben? Sie hat doch nie über ihre Akte gesprochen, nicht ein einziges Mal in meinem Leben.
 = 정말 그렇게 쓰셨어? 엄마는 내 평생 자기 파일 얘기를 단 한 번도 한 적이 없는데.
 JAKOB: Und am Ende stand: „Sagen Sie ihr, dass sie nicht mehr schweigen soll, und schon gar nicht für mich."
@@ -215,8 +215,8 @@ KATRIN: Es war letzten Dezember, als sie im Fernsehen über die Reform gesproche
 = 작년 12월이었어. 그 여자가 TV에서 개혁안 얘기를 하는데, 난 부엌에서 소리만 듣다가 손에서 컵을 떨어뜨렸어.
 JAKOB: Lag das an der Stimme, obwohl sie am Telefon doch immer elektronisch verzerrt war?
 = 목소리 때문이었어? 전화로는 늘 전자적으로 변조돼 있었잖아.
-KATRIN: Es lag an den Worten, denn sie sagt am Ende jedes Satzes ganz leise „nicht wahr", elf Jahre lang durch das Gerät, zum Beispiel: „Du fährst mit ihm nach Hamburg, nicht wahr."
-= 말 때문이었어. 그 여자는 모든 문장 끝에 아주 작게 "그렇지요?"를 붙여. 11년 동안 변조기 너머로. 예를 들면 "그 사람이랑 함부르크로 가는 거예요, 그렇지요?"
+KATRIN: Es lag an den Worten, denn sie sagt am Ende jedes Satzes ganz leise „nicht wahr", elf Jahre lang durch das Gerät, zum Beispiel: „Sie fahren mit ihm nach Hamburg, nicht wahr?"
+= 말 때문이었어. 그 여자는 모든 문장 끝에 아주 작게 "그렇지요?"를 붙여. 11년 동안 변조기 너머로 들었어. 예를 들면 "그 사람이랑 함부르크로 가시는 거예요, 그렇지요?"
 JAKOB: Das war also ihr Befehl, dass du mit mir nach Hamburg kommen solltest?
 = 그러니까 나랑 함부르크로 따라가라는 게 그 여자 명령이었던 거야?
 KATRIN: Sie hat es mir am Abend gesagt, bevor ich zu dir „Ich lass dich nicht allein" gesagt habe, und das war der schlimmste Satz meines Lebens, weil er gleichzeitig wahr und gelogen war.
@@ -242,12 +242,12 @@ JAKOB: Wirst du diesen Satz auch öffentlich sagen, vor dem Parlamentarischen Ko
 = 그 문장을 공개적으로도 말할 거야? 의회 통제위원회 앞에서, 카메라 앞에서?
 KATRIN: Wenn ich das sage, bekomme ich wahrscheinlich mehr Jahre und nicht weniger, das ist dir hoffentlich klar.
 = 그걸 말하면 형량이 줄기는커녕 아마 늘어날 거야. 그건 알고 있지?
-JAKOB: Vielleicht, vielleicht aber auch nicht, denn wer gegen sie aussagt, gilt als Kronzeugin, und das berücksichtigt jedes Gericht.
-= 그럴지도. 하지만 아닐 수도 있어. 그 여자에게 불리한 증언을 하면 핵심 증인이 되고, 법원은 다 그걸 고려하거든.
+JAKOB: Vielleicht, vielleicht aber auch nicht, denn wer gegen sie aussagt, kann als Kronzeugin gelten, und das berücksichtigt jedes Gericht.
+= 그럴지도. 하지만 아닐 수도 있어. 그 여자에게 불리한 증언을 하면 핵심 증인으로 인정받을 수 있고, 어느 법원이든 그걸 고려하거든.
 KATRIN: Und was passiert, wenn die Kronzeugin einen Unfall hat, so wie es mir heute beinahe passiert wäre?
 = 그 핵심 증인한테 사고가 나면? 오늘 나한테 거의 일어날 뻔했던 것처럼?
 JAKOB: Dann sitze ich direkt daneben, denn ich lasse dich nicht allein, Katrin, und diesmal ist dieser Satz nur wahr.
-= 그럼 내가 바로 옆에 앉아 있을 거야. 널 혼자 두지 않을게, 카트린. 이번엔 이 문장이 진심일 뿐이야.
+= 그럼 내가 바로 옆에 앉아 있을 거야. 널 혼자 두지 않을게, 카트린. 이번엔 이 말에 거짓이 하나도 없어.
 KATRIN: Jetzt klaust du mir auch noch meinen eigenen Satz, du unverschämter Archivar.
 = 이제 내 문장까지 훔치는구나, 이 뻔뻔한 기록관아.
 JAKOB: Ich klaue ihn nicht, sondern ich archiviere ihn, nur eben mit einer neuen Bedeutung.
@@ -281,6 +281,6 @@ MIRA: Jede Anhörung muss von Seiten der Bundesregierung vorbereitet werden, als
 JAKOB: Und wer genau ist auf Seiten der Regierung für diese Vorbereitung zuständig?
 = 그럼 정부 쪽에서 그 준비는 정확히 누가 맡는데?
 MIRA: Das Kanzleramt, und dort hat eine einzige Person die Leitung übernommen, nämlich Staatssekretärin Dr. Helene Seidlitz.
-= 총리실이야. 그리고 거기서 단 한 사람이 책임을 맡았어. 헬레네 자이들리츠 국무차관 박사.
+= 총리실이야. 그리고 거기서 단 한 사람이 책임을 맡았어. 헬레네 자이들리츠 박사, 국무차관이야.
 #NEXT
 4부 9화 — «Das Kontrollgremium»(통제위원회) — 위원장 우르줄라 벡의 사무실에서 비공개 면담이 열린다. 증언 허가, 면책, 절차의 미로 속에서, 자이들리츠는 증인 명단부터 손대기 시작한다. 그리고 크란츠가 증언하려면 장관직을 걸어야 한다는 사실이 분명해진다.

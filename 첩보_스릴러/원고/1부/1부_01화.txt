@@ -39,8 +39,8 @@ FELDMANN: Frau Lorenz, Herr Wendland, gut, dass ich Sie noch sehe, bevor ich geh
 = 로렌츠 씨, 벤틀란트 씨, 가기 전에 두 분을 봐서 다행이네요.
 JAKOB: Guten Abend, Herr Dr. Feldmann. Sie sind heute ja sehr elegant, haben Sie noch einen Termin?
 = 안녕하세요, 펠트만 과장님. 오늘 아주 멋지게 차려입으셨네요. 아직 일정이 있으세요?
-FELDMANN: Ich muss leider zu einem Empfang im Kanzleramt, weil heute Jahrestag ist und alle Abteilungsleiter eingeladen sind.
-= 아쉽게도 총리실 리셉션에 가야 해요. 오늘이 기념일이라 과장들이 모두 초대받았거든요.
+FELDMANN: Ich muss leider zu einem Empfang im Kanzleramt, weil heute der Jahrestag ist und auch alle Referatsleiter eingeladen sind.
+= 아쉽게도 총리실 리셉션에 가야 해요. 오늘이 기념일이라 과장들도 모두 초대받았거든요.
 KATRIN: Leider? Im Kanzleramt gibt es bestimmt besseren Kaffee als hier unten bei uns.
 = 아쉽게도요? 총리실엔 분명 여기 지하보다 맛있는 커피가 있을 텐데요.
 FELDMANN: Dort gibt es vor allem Fragen, denn alle wollen wissen, was die Reform für uns bedeutet.
@@ -109,7 +109,7 @@ KATRIN: Ein Ordnungsfehler, der seit sechsunddreißig Jahren hier unten liegt un
 JAKOB: Bei uns liegt vieles seit sechsunddreißig Jahren herum, ohne dass es jemand bemerkt.
 = 우리 창고엔 36년 동안 아무도 모르게 놓여 있는 게 한둘이 아니야.
 KATRIN: Komm schon, gib mir fünf Minuten, dann schauen wir nur kurz hinter Regal vierzehn.
-= 왜 이래, 5분만 줘. 그러면 14번 선반 뒤만 잠깐 보고 올게.
+= 왜 이래, 5분만 줘. 그럼 같이 14번 선반 뒤만 잠깐 보자.
 JAKOB: Also gut, fünf Minuten, aber danach schreiben wir zusammen eine ordentliche Fehlermeldung.
 = 좋아, 5분이야. 대신 그다음엔 같이 제대로 된 오류 보고서를 쓰는 거야.
 KATRIN: Du und deine Fehlermeldungen! Du bist der einzige Mensch, den ich kenne, der sie gern schreibt.
@@ -139,14 +139,14 @@ JAKOB: Karta hatte einfach Glück. Hilf mir bitte, denn der Karton klemmt zwisch
 = 카르타는 그냥 운이 좋았던 거야. 좀 도와줘. 상자가 선반이랑 벽 사이에 끼어 있어.
 KATRIN: Aber vorsichtig! Wenn der Boden reißt, liegt hier gleich überall Papier herum.
 = 근데 조심해! 바닥이 찢어지면 금방 여기 사방에 종이가 쏟아져.
-JAKOB: So, da ist er endlich. Es ist ein ganz normaler grauer Karton, wie wir hier tausend haben.
+JAKOB: So, da ist er endlich. Es ist ein ganz normaler grauer Karton, von denen wir hier Tausende haben.
 = 됐다, 드디어 나왔어. 여기 천 개는 있는 아주 평범한 회색 상자야.
 KATRIN: Ganz normal? Schau doch mal genau hin, Jakob, denn er hat keine Nummer.
 = 아주 평범하다고? 잘 좀 봐, 야콥. 번호가 없잖아.
 JAKOB: Das ist komisch, weil jeder Karton aus dem Bestand 1990 eine Signatur hat.
 = 그거 이상하네. 1990년 이관 문서 상자는 전부 청구번호가 있거든.
 KATRIN: Darauf steht nur ein Wort mit Bleistift, nämlich „Spree", genau wie auf der Karte.
-= 위에 연필로 단어 하나만 적혀 있어. "슈프레". 카드에 있던 것이랑 똑같아.
+= 위에 연필로 단어 하나만 적혀 있어. "슈프레". 카드에 있던 거랑 똑같아.
 JAKOB: Ist das auch dieselbe Handschrift wie auf der Karteikarte?
 = 그것도 색인 카드랑 같은 필체야?
 KATRIN: Es sieht ganz so aus. Machen wir ihn jetzt endlich auf?
@@ -179,8 +179,8 @@ JAKOB: Ich bin bei sehr alten Papieren, aber ich rufe dich morgen in Ruhe an, ok
 = 아주 오래된 서류들이랑 있어. 그래도 내일 차분하게 전화할게, 알았지?
 LEA: Okay. Aber versprich mir, dass du nicht wieder bis Mitternacht arbeitest, Papa.
 = 알았어. 근데 아빠, 또 자정까지 일하지 않겠다고 약속해.
-JAKOB: Das verspreche ich dir, mein Schatz. Tschüss, Lea, und schlaf gut.
-= 약속할게, 우리 딸. 안녕, 레아. 잘 자.
+JAKOB: Das verspreche ich dir, mein Schatz. Tschüss, Lea, wir hören uns morgen.
+= 약속할게, 우리 딸. 안녕, 레아. 내일 통화하자.
 KATRIN: Du versprichst ihr das? Du weißt genau, dass du gerade deine Tochter anlügst.
 = 그걸 약속한다고? 너 지금 딸한테 거짓말하는 거 잘 알잖아.
 JAKOB: Ich lüge nicht, Katrin, ich bin nur ein sehr optimistischer Mensch.
@@ -196,19 +196,19 @@ JAKOB: Das sind Hammer, Zirkel und Ährenkranz, also kommt das Papier aus der DD
 = 망치, 컴퍼스, 이삭 화환이네. 그러니까 이 서류는 동독 거야.
 KATRIN: Und hier oben steht „Ministerium für Staatssicherheit". Das ist die Stasi, Jakob.
 = 그리고 여기 위에 "국가보안부"라고 적혀 있어. 슈타지야, 야콥.
-JAKOB: Das ist eigentlich nicht ungewöhnlich, weil 1990 sehr viele Akten durcheinandergekommen sind.
+JAKOB: Das ist eigentlich nicht ungewöhnlich, weil 1990 sehr viele Akten durcheinandergeraten sind.
 = 사실 그건 특이한 일이 아니야. 1990년에 문서가 아주 많이 뒤섞였거든.
 KATRIN: Aber Stasi-Akten gehören ins Bundesarchiv und nicht zu uns in den Keller des BND.
 = 그래도 슈타지 문서는 연방기록원에 있어야지, BND 지하실에 있으면 안 되잖아.
 JAKOB: Eigentlich hast du recht, und genau für solche Fälle gibt es ja Fehlermeldungen.
 = 원래는 네 말이 맞아. 바로 이런 경우를 위해 오류 보고서라는 게 있는 거고.
-KATRIN: Lies mir bitte die erste Seite vor, denn meine Brille liegt oben im Büro.
-= 첫 장 좀 읽어 줘. 내 안경이 위층 사무실에 있거든.
+KATRIN: Lies mir bitte die erste Seite vor, und ich halte dir solange die Lampe.
+= 첫 장 좀 읽어 줘. 그동안 내가 손전등 비춰 줄게.
 JAKOB: Hier steht, dass das Papier von der „Hauptverwaltung Aufklärung" kommt, und zwar aus der Abteilung fünfzehn in Leipzig.
 = 여기 적힌 걸 보면 이 서류는 "해외정보총국"에서 나온 거야. 정확히는 라이프치히 관구 제15과.
 KATRIN: Hauptverwaltung Aufklärung… Das war doch der Auslandsgeheimdienst der Stasi, oder?
 = 해외정보총국이라… 그거 슈타지의 해외 정보기관이었잖아, 아니야?
-JAKOB: Genau, die HVA. Sie wollte vor allem Leute haben, die später im Westen Karriere machen.
+JAKOB: Genau, die HVA. Sie wollte vor allem Leute haben, die später im Westen Karriere machen würden.
 = 맞아, HVA야. 무엇보다 나중에 서독에서 출세할 사람들을 확보하고 싶어 했지.
 KATRIN: Und was ist das hier für ein Blatt? Da steht „Verpflichtungserklärung".
 = 그럼 여기 이 종이는 뭐야? "서약서"라고 적혀 있는데.
@@ -217,10 +217,10 @@ JAKOB: Damit hat jemand freiwillig und geheim unterschrieben, dass er für die S
 KATRIN: Dann ist das also ein IM, ein sogenannter inoffizieller Mitarbeiter.
 = 그럼 이건 IM이네. 이른바 비공식 협력자.
 JAKOB: Ja, oder ein Spitzel, wie meine Mutter es nennen würde, wenn sie das hier sehen könnte.
-= 그래. 아니면 우리 엄마가 이걸 본다면 부를 말로는 밀고자지.
+= 그래. 아니면 우리 엄마가 이걸 봤다면 '밀고자'라고 불렀겠지.
 KATRIN: Und von wann ist diese Erklärung? Steht da irgendwo ein Datum?
 = 그럼 이 서약서는 언제 거야? 어디 날짜가 적혀 있어?
-JAKOB: Ja, ganz oben rechts steht: Leipzig, zwölfter März 1983.
+JAKOB: Ja, ganz oben rechts steht: Leipzig, den zwölften März 1983.
 = 응, 오른쪽 맨 위에 적혀 있어. 라이프치히, 1983년 3월 12일.
 KATRIN: Und steht da auch, welchen Decknamen diese Person bekommen hat?
 = 그리고 이 사람이 어떤 암호명을 받았는지도 적혀 있어?
@@ -232,16 +232,16 @@ JAKOB: Gut, du hattest recht, das gebe ich zu. Bist du jetzt zufrieden?
 = 그래, 네 말이 맞았어, 인정할게. 이제 만족해?
 KATRIN: Noch nicht ganz, denn ich will wissen, wer diese Erklärung unterschrieben hat.
 = 아직은 아니야. 누가 이 서약서에 서명했는지 알고 싶거든.
-JAKOB: Die Unterschrift ist ganz unten. Gib mir bitte die Lampe, weil das Papier so dunkel ist.
-= 서명은 맨 아래에 있어. 손전등 좀 줘, 종이가 너무 어두워.
+JAKOB: Die Unterschrift ist ganz unten. Halt die Lampe bitte etwas tiefer, weil das Papier so dunkel ist.
+= 서명은 맨 아래에 있어. 손전등 좀 더 아래로 비춰 줘, 종이가 너무 어두워.
 KATRIN: Warte, ich lese es dir vor. Der Vorname ist leicht zu lesen, er heißt „Joachim".
 = 잠깐, 내가 읽어 줄게. 이름은 쉽게 읽혀. "요아힘"이야.
 JAKOB: Joachim hilft uns nicht viel weiter, weil 1983 sehr viele Männer Joachim hießen.
 = 요아힘이라면 별 도움이 안 돼. 1983년엔 요아힘이라는 남자가 아주 많았거든.
 KATRIN: Hier stehen noch mehr Daten: geboren am vierten Februar 1961 in Leipzig, Student der Wirtschaftswissenschaften.
 = 여기 정보가 더 있어. 1961년 2월 4일 라이프치히 출생, 경제학과 학생.
-JAKOB: Er war also ein Student mit zweiundzwanzig Jahren und damit fast noch ein Kind.
-= 그러니까 스물두 살 대학생이었네. 거의 애였지.
+JAKOB: Er war damals also ein Student von zweiundzwanzig Jahren und damit fast noch ein Kind.
+= 그러니까 그때 스물두 살 대학생이었네. 거의 애였지.
 KATRIN: Jakob… Ich glaube, du solltest dir den Nachnamen ansehen.
 = 야콥… 성을 한번 봐야 할 것 같아.
 JAKOB: Was ist denn mit dem Nachnamen? Kannst du ihn etwa nicht lesen?
@@ -252,7 +252,7 @@ KATRIN: Doch, ich kann ihn leider sehr gut lesen, und genau das ist das Problem.
 RADIO: Zum Schluss kommen wir noch einmal zur geplanten Reform der Nachrichtendienste.
 = 끝으로 다시 한번 정보기관 개혁안 소식입니다.
 RADIO: Der Bundesverteidigungsminister hat die Pläne heute am Rand der Gedenkfeier ausdrücklich verteidigt.
-= 연방 국방장관은 오늘 기념식장에서 개혁안을 분명하게 옹호했습니다.
+= 연방 국방장관은 오늘 기념식에 참석한 자리에서 개혁안을 분명하게 옹호했습니다.
 JAKOB: Katrin? Warum sagst du auf einmal nichts mehr, was ist los mit dir?
 = 카트린? 왜 갑자기 아무 말도 안 해? 무슨 일이야?
 KATRIN: Hör einfach zu, Jakob, und sag bitte einen Moment lang gar nichts.
@@ -280,7 +280,7 @@ KATRIN: Willst du den Namen nicht wenigstens einmal mit deinen eigenen Augen les
 JAKOB: Ich will ihn nicht lesen, weil ich ihn eigentlich gar nicht wissen will.
 = 읽고 싶지 않아. 사실 그 이름을 알고 싶지 않거든.
 KATRIN: Dafür ist es zu spät, Jakob, denn du weißt ihn doch schon längst.
-= 그러기엔 너무 늦었어, 야콥. 너 이미 오래전에 알아챘잖아.
+= 그러기엔 너무 늦었어, 야콥. 너도 이미 알고 있잖아.
 RADIO: Das war die Stimme von Verteidigungsminister Joachim Kranz.
 = 지금까지 요아힘 크란츠 국방장관의 목소리였습니다.
 KATRIN: „Joachim Kranz." Genau so steht es hier. In seiner eigenen Handschrift.

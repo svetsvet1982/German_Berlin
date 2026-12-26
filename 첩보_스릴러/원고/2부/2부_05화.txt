@@ -87,8 +87,8 @@ JAKOB: Vielen Dank, Frau Lorenz, das ist sehr freundlich, dass Sie sich so schne
 = 정말 고마워요, 로렌츠 씨. 이렇게 빨리 처리해 주시다니 친절하시네요.
 OLBRICH: Alle mal herhören, bitte! Ich habe leider nur fünf Minuten, bevor die nächste Besprechung anfängt.
 = 다들 잠깐 주목해 주세요! 다음 회의 전까지 유감스럽게도 5분밖에 없어요.
-HARMSEN: Der Herr Projektleiter hat immer nur fünf Minuten, das ist bei ihm schon immer so. Dat is so.
-= 프로젝트 매니저님은 항상 5분밖에 없지. 이 사람은 원래 늘 그래.
+HARMSEN: Der Herr Projektleiter hat immer nur fünf Minuten, das war bei ihm schon immer so. Dat is so.
+= 프로젝트 매니저님은 항상 5분밖에 없지. 이 사람은 원래 늘 그랬어. 그렇다니까.
 OLBRICH: Jens, bitte. Die neue Spezifikation für die Ringnähte ist heute Morgen fertig geworden.
 = 옌스, 좀. 원주 이음부 새 사양서가 오늘 아침에 나왔어.
 SVETA: Schon wieder eine neue Version? Wir haben doch erst letzte Woche nach der alten geschweißt.
@@ -138,8 +138,8 @@ AYLIN: Oder er braucht länger, weil die Datei neu ist. Haben Sie schon die Prot
 = 아니면 파일이 새 거라서 시간이 더 걸리거나요. 로렌츠 씨한테서 기록은 벌써 받았어요?
 JAKOB: Frau Lorenz schickt sie mir morgen früh, weil heute in der IT besonders viel los war.
 = 로렌츠 씨가 내일 아침에 보내 준대요. 오늘 IT 쪽에 일이 특히 많았대요.
-AYLIN: Morgen früh ist zu spät, denn ich will die Protokolle um sieben Uhr auf meinem Tisch haben.
-= 내일 아침은 너무 늦어요. 일곱 시엔 기록이 제 책상 위에 있었으면 해요.
+AYLIN: „Morgen früh“ ist mir zu ungenau, denn ich will die Protokolle spätestens um sieben Uhr auf meinem Tisch haben.
+= '내일 아침'은 너무 막연해요. 늦어도 일곱 시엔 기록이 제 책상 위에 있어야 해요.
 JAKOB: Ich sage es ihr gleich. Darf ich Sie noch etwas Persönliches fragen, Frau Demir?
 = 바로 전할게요. 개인적인 거 하나 더 여쭤봐도 될까요, 데미르 팀장님?
 AYLIN: Fragen dürfen Sie immer, aber ob ich antworte, ist natürlich eine andere Sache.

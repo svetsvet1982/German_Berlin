@@ -3,7 +3,7 @@ part: 4
 episode: 12
 title: Die letzte Akte
 subtitle_ko: 마지막 파일
-place_ko: 의사당 작은 회의실, 그리고 1년 뒤 지하 창고
+place_ko: 의사당 작은 회의실, 그리고 11월 9일 지하 창고
 setting: 2027년 9월 24일(금) 오후, 의사당 작은 회의실 → 에필로그 2027년 11월 9일(화) 오후 다섯 시, BND 본부 지하 창고(Magazin U2)
 level: B2
 #CAST
@@ -34,7 +34,7 @@ JAKOB: Sie wollten mit mir sprechen, und ich bin bereit, Ihnen zuzuhören, solan
 SEIDLITZ: Erinnern Sie sich an den Februar 2019, als die neue Zentrale in der Chausseestraße feierlich eröffnet wurde?
 = 쇼세 거리 새 본부가 성대하게 문을 연 2019년 2월 기억하세요?
 JAKOB: Das war mein erster Tag im neuen Gebäude, und es gab Sekt in Plastikbechern, der schon warm war.
-= 새 건물에서의 제 첫날이었죠. 벌써 미지근해진 샴페인이 플라스틱 컵에 담겨 있었어요.
+= 새 건물에서의 제 첫날이었죠. 벌써 미지근해진 스파클링 와인이 플라스틱 컵에 담겨 있었어요.
 SEIDLITZ: Und es gab eine Frau aus dem Kanzleramt, die jedem einzelnen Mitarbeiter im Archiv die Hand gegeben hat.
 = 그리고 기록부 직원 한 명 한 명과 악수한 총리실 여자도 있었죠.
 JAKOB: Daran habe ich mich erst im Mai in Wien wieder erinnert, als Katrin es mir gesagt hat.
@@ -76,16 +76,16 @@ JAKOB: Und Katrin, war sie in Ihren Augen auch ängstlich genug, um für Sie zu 
 = 그럼 카트린은요? 당신 눈엔 그녀도 당신을 위해 일할 만큼 충분히 겁이 많았나요?
 SEIDLITZ: Frau Lorenz war vor allem loyal, was noch besser ist als Angst, denn Loyalität kann man umlenken.
 = 로렌츠 씨는 무엇보다 충성스러웠어요. 그건 두려움보다 더 좋죠. 충성은 방향을 돌릴 수 있거든요.
-JAKOB: Sie haben ihre Mutter mit einer alten Akte erpresst, nur um Katrin für sich zu gewinnen.
-= 카트린을 얻으려고 오래된 파일로 그녀의 어머니를 협박했잖아요.
+JAKOB: Sie haben Katrin mit der alten Akte ihrer Mutter erpresst, nur um sie für sich zu gewinnen.
+= 카트린을 끌어들이려고 그녀 어머니의 오래된 파일로 카트린을 협박했잖아요.
 SEIDLITZ: Ich habe ihr lediglich eine Akte gezeigt, und den Rest hat sie ganz allein entschieden.
 = 저는 파일 하나를 보여 줬을 뿐이에요. 나머지는 그녀가 혼자 결정했고요.
 JAKOB: Das sagen alle, die anderen Menschen Akten zeigen, und genau das hat auch Brückner zu mir gesagt.
 = 남에게 파일을 보여 주는 사람들은 다 그렇게 말해요. 브뤼크너도 저한테 바로 그렇게 말했죠.
 SEIDLITZ: Horst war sentimental und wollte am Ende nach Hause, und das ist in unserem Beruf das Gefährlichste überhaupt.
 = 호르스트는 감상적이었고 마지막엔 집에 가고 싶어 했어요. 우리 직업에서 그것보다 위험한 건 없죠.
-JAKOB: Er ist auf einer Brücke an der March gestorben, und Ihr Name war das letzte Wort, das er gesagt hat.
-= 그는 마르히 강의 다리 위에서 죽었어요. 그리고 당신 이름이 그가 남긴 마지막 말이었죠.
+JAKOB: Er wurde auf einer Brücke an der March angeschossen und ist kurz darauf gestorben, und Ihr Name war das letzte Wort, das er gesagt hat.
+= 그는 마르히 강의 다리 위에서 총에 맞고 얼마 뒤 숨졌어요. 그리고 당신 이름이 그가 남긴 마지막 말이었죠.
 SEIDLITZ: Das weiß ich, denn ich habe den Bericht darüber gelesen, so wie ich grundsätzlich alle Berichte lese.
 = 알아요. 그 보고서를 읽었거든요. 저는 원칙적으로 모든 보고서를 읽어요.
 JAKOB: Haben Sie auch die Berichte über das Feuer im Magazin, über das Schließfach und über die Werft gelesen?
@@ -133,8 +133,8 @@ JAKOB: Mein Vater ist seit achtzehn Jahren tot, und er kann Ihnen heute nichts m
 = 아버지는 돌아가신 지 18년 됐어요. 오늘은 당신에게 아무것도 할 수 없죠.
 SEIDLITZ: Doch, denn er hat einen Sohn, der Akten liest, und das ist für jemanden wie mich viel schlimmer.
 = 할 수 있어요. 파일을 읽는 아들이 있잖아요. 저 같은 사람한텐 그게 훨씬 더 나빠요.
-JAKOB: Warum haben Sie mich in der ersten Woche nicht einfach nach Brüssel versetzt, so wie Roth es wollte?
-= 왜 첫 주에 로트가 원했던 대로 저를 그냥 브뤼셀로 전출시키지 않았어요?
+JAKOB: Warum haben Sie mich im letzten November nicht einfach nach Brüssel versetzt, so wie Roth es wollte?
+= 왜 작년 11월에 로트가 원했던 대로 저를 그냥 브뤼셀로 전출시키지 않았어요?
 SEIDLITZ: Weil Sie ohnehin nein gesagt hätten und weil ich unbedingt wissen wollte, wohin Sie als Nächstes gehen.
 = 당신은 어차피 거절했을 테니까요. 그리고 다음에 당신이 어디로 가는지 꼭 알고 싶었어요.
 SEIDLITZ: Sie waren mein bestes Werkzeug, Herr Wendland, denn Sie haben Brückner gefunden, den ich ohne Sie nie erreicht hätte.
@@ -160,14 +160,14 @@ AYLIN: Frau Dr. Seidlitz, auf Antrag der Bundesanwaltschaft hat der Ermittlungsr
 = 자이들리츠 박사님, 연방검찰의 청구로 연방대법원 수사판사가 첩보 활동 혐의로 박사님에 대한 체포영장을 발부했습니다.
 SEIDLITZ: Frau Demir, Sie sind wirklich schneller, als ich es Ihnen zugetraut hätte.
 = 데미르 씨, 정말 제가 생각했던 것보다 빠르네요.
-AYLIN: Ich hatte gute Lehrer, und einer von ihnen sitzt gerade direkt neben Ihnen.
-= 좋은 선생님들이 있었거든요. 그중 한 명이 지금 바로 당신 옆에 앉아 있고요.
+AYLIN: Ich hatte gute Lehrer, und einer von ihnen sitzt Ihnen gerade gegenüber.
+= 좋은 선생님들이 있었거든요. 그중 한 명이 지금 바로 당신 맞은편에 앉아 있고요.
 SEIDLITZ: Herr Wendland, erlauben Sie mir eine letzte Frage, nämlich welche Nummer meine Akte bekommen wird.
 = 벤틀란트 씨, 마지막 질문 하나만 허락해 주세요. 제 파일은 몇 번을 받게 되나요?
 JAKOB: Das entscheide nicht ich, sondern das entscheiden die Gerichte, aber eine Nummer wird sie ganz bestimmt bekommen.
 = 그건 제가 아니라 법원이 정해요. 하지만 번호는 분명히 받게 될 거예요.
-SEIDLITZ: Ihr Vater wäre stolz auf Sie, und ich sage das wirklich nicht gern, weil es das Einzige ist, was ich ihm heute noch schulde.
-= 당신 아버지는 당신을 자랑스러워할 거예요. 정말 하기 싫은 말이지만, 오늘 제가 그에게 아직 빚진 건 그것뿐이니까요.
+SEIDLITZ: Ihr Vater wäre stolz auf Sie, und ich sage das wirklich nicht gern, aber es ist das Einzige, was ich ihm heute noch schulde.
+= 당신 아버지는 당신을 자랑스러워할 거예요. 정말 하기 싫은 말이지만, 오늘 제가 그에게 아직 빚진 건 그 말 하나뿐이에요.
 JAKOB: Dann sagen Sie es lieber nicht, denn ich habe es mir schon längst selbst aufgeschrieben.
 = 그럼 차라리 하지 마세요. 저는 이미 오래전에 스스로 적어 뒀거든요.
 AYLIN: Bitte kommen Sie jetzt mit, Frau Dr. Seidlitz, denn die Kollegen warten draußen auf dem Flur.
@@ -180,8 +180,8 @@ AYLIN: Sie hat es gesagt, denn Katrin hat in Wien erzählt, dass die Stimme nach
 = 그 여자가 했지. 카트린이 빈에서 얘기했잖아. 2019년 악수 뒤에 그 목소리가 "당신네 기록 담당자는 손이 아주 차갑더군요"라고 했다고.
 JAKOB: Aylin, wie geht es jetzt eigentlich mit mir weiter, wenn das alles vorbei ist?
 = 아일린, 이 모든 게 끝나면 이제 나는 어떻게 되는 거야?
-AYLIN: Dein Haftbefehl wurde vor einer Stunde aufgehoben, und auch die Suspendierung wird bald enden, weil Frau Beck es vorhin selbst beantragt hat.
-= 네 체포영장은 한 시간 전에 취소됐어. 직무 정지도 곧 풀릴 거야. 벡 위원장이 아까 직접 신청했거든.
+AYLIN: Dein Haftbefehl wurde vor einer Stunde aufgehoben, und auch die Suspendierung wird bald enden, weil Frau Beck es vorhin selbst gefordert hat.
+= 네 체포영장은 한 시간 전에 취소됐어. 직무 정지도 곧 풀릴 거야. 벡 위원장이 아까 직접 요구했거든.
 JAKOB: Und was mache ich danach, gehe ich einfach wieder zurück in den Keller?
 = 그다음엔 뭘 하지? 그냥 다시 지하실로 돌아가는 거야?
 AYLIN: Du könntest auch zu uns nach Köln kommen, denn dort brauchen wir Leute, die Akten lesen, bevor sie verschwinden.
@@ -190,7 +190,7 @@ JAKOB: Danke, aber jemand muss im Keller bleiben und aufschreiben, und das ist i
 = 고마워. 하지만 누군가는 지하에 남아서 적어 둬야 해. 그건 이제 우리 집안 직업이야.
 AYLIN: Das habe ich mir schon gedacht, also bring mir wenigstens ab und zu einen Kaffee nach oben.
 = 그럴 줄 알았어. 그럼 적어도 가끔 위층에 커피는 가져다줘.
-RADIO: Eilmeldung aus Berlin: Die designierte Leiterin des Sicherheitsrats, Helene Seidlitz, ist heute Nachmittag im Reichstag festgenommen worden.
+RADIO: Eilmeldung aus Berlin: Die designierte Leiterin der Geschäftsstelle des Nationalen Sicherheitsrats, Helene Seidlitz, ist heute Nachmittag im Reichstag festgenommen worden.
 = 베를린에서 속보입니다. 국가안보회의 사무국장 내정자 헬레네 자이들리츠가 오늘 오후 의사당에서 체포되었습니다.
 RADIO: Verteidigungsminister Joachim Kranz hat am Abend seinen Rücktritt erklärt, den die Kanzlerin angenommen hat.
 = 요아힘 크란츠 국방장관은 저녁에 사임을 발표했고, 총리는 이를 수용했습니다.
@@ -198,8 +198,8 @@ RADIO: Kranz sagte wörtlich: „Ich habe zu lange geschwiegen, und ein Minister
 = 크란츠는 이렇게 말했습니다. "저는 너무 오래 침묵했습니다. 장관은 결코 협박당할 수 있는 사람이어선 안 됩니다."
 RADIO: Das Parlamentarische Kontrollgremium fordert nun eine unabhängige Aufsicht über sämtliche aktiven Maßnahmen der Dienste.
 = 정보기관 통제위원회는 이제 정보기관의 모든 능동적 조치에 대한 독립적인 감독을 요구하고 있습니다.
-RADIO: Die Bundesregierung hat die Besetzung der Leitung des Sicherheitsrats daraufhin vorerst verschoben.
-= 이에 따라 연방정부는 국가안보회의 수장 인사를 당분간 연기했습니다.
+RADIO: Die Bundesregierung hat die Besetzung dieser Stelle daraufhin vorerst verschoben.
+= 이에 따라 연방정부는 이 자리의 인사를 당분간 연기했습니다.
 #SECTION 결말 — DER NEUNTE NOVEMBER
 RADIO: Es ist siebzehn Uhr, und hier sind die Nachrichten: Berlin erinnert heute an den Fall der Mauer vor achtunddreißig Jahren.
 = 오후 다섯 시, 뉴스입니다. 베를린은 오늘 38년 전 장벽 붕괴를 기억하고 있습니다.
@@ -255,8 +255,8 @@ JAKOB: Entschuldige, aber warte kurz, denn mein Telefon klingelt gerade: Wendlan
 = 미안, 잠깐만. 지금 전화가 와서. 벤틀란트입니다, 안녕하세요?
 KRANZ: Herr Wendland, hier spricht Kranz, inzwischen nur noch Kranz und kein Minister mehr, und ich wollte Ihnen etwas sagen.
 = 벤틀란트 씨, 크란츠입니다. 이제는 장관이 아니라 그냥 크란츠죠. 드릴 말씀이 있어서요.
-KRANZ: Ich habe heute zum ersten Mal seit vierundvierzig Jahren am neunten November keine Angst gehabt.
-= 오늘 44년 만에 처음으로 11월 9일에 두렵지 않았습니다.
+KRANZ: Ich habe heute zum ersten Mal seit achtunddreißig Jahren am neunten November keine Angst gehabt.
+= 오늘 38년 만에 처음으로 11월 9일에 두렵지 않았습니다.
 JAKOB: Das freut mich wirklich sehr, Herr Kranz, und ich glaube, Sie haben sich das verdient.
 = 정말 다행입니다, 크란츠 씨. 그럴 자격이 있으시다고 생각해요.
 KRANZ: Danke, Jakob, für alles, und auch für das, was in diesem Jahr wehgetan hat.

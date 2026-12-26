@@ -57,8 +57,8 @@ KATRIN: Natürlich lächelt sie, denn sie hat immer gelächelt, und das konnte m
 = 당연히 웃지. 그 사람은 늘 웃었어. 전화로도 그게 들렸을 정도야.
 JAKOB: Dann sorgen wir heute dafür, dass man dieses Lächeln am Ende nicht mehr hört.
 = 그럼 오늘은 끝에 가서 그 웃음이 더는 안 들리게 해 주자.
-AYLIN: Die Sitzung wird übrigens live übertragen, und deine Mutter und Lea schauen zu Hause zu.
-= 그리고 회의는 생중계돼. 너희 어머니랑 레아는 집에서 보고 있어.
+AYLIN: Die Sitzung wird übrigens live übertragen, deine Mutter schaut zu Hause zu, und Lea sitzt mit Sandra ganz hinten auf der Tribüne.
+= 그리고 회의는 생중계돼. 너희 어머니는 집에서 보고 계시고, 레아는 산드라랑 방청석 맨 뒤에 앉아 있어.
 JAKOB: Meine Mutter schaut sich normalerweise nur Quizsendungen an, und das seit dreißig Jahren.
 = 우리 어머니는 30년째 보통 퀴즈 프로그램만 보시는데.
 AYLIN: Heute ist es auch eine Quizsendung, nur dass es diesmal eine einzige Frage gibt.
@@ -76,7 +76,7 @@ AYLIN: Es geht los, denn Frau Beck eröffnet gerade die Sitzung.
 #SECTION 전개 1 — DER MINISTER
 BECK: Hiermit eröffne ich die öffentliche Sondersitzung des Parlamentarischen Kontrollgremiums des Deutschen Bundestages.
 = 이로써 독일 연방의회 정보기관 통제위원회 공개 특별 회의를 개회합니다.
-BECK: Gegenstand der Sitzung ist die Frage, ob eine designierte Leiterin des Sicherheitsrats für einen fremden Nachrichtendienst tätig gewesen ist.
+BECK: Gegenstand der Sitzung ist die Frage, ob die designierte Leiterin der Geschäftsstelle des Nationalen Sicherheitsrats für einen fremden Nachrichtendienst tätig gewesen ist.
 = 이번 회의의 안건은 국가안보회의 사무국장 내정자가 외국 정보기관을 위해 활동했는지의 문제입니다.
 ANWALT: Frau Vorsitzende, ich erhebe bereits gegen diese Formulierung Einspruch, weil sie eine unzulässige Vorverurteilung darstellt.
 = 위원장님, 저는 이 문구부터 이의를 제기합니다. 허용될 수 없는 예단이기 때문입니다.
@@ -139,12 +139,12 @@ SAND: Die beiden Unterschriften stimmen mit sehr hoher Wahrscheinlichkeit übere
 = 두 서명은 매우 높은 확률로 일치합니다. 특히 대문자 H와 S의 고리 모양이 특징적입니다.
 ANWALT: Dieser Mikrofilm hat in einem österreichischen Fluss gelegen, also wie viel davon ist überhaupt noch lesbar?
 = 그 마이크로필름은 오스트리아 강물에 빠져 있었습니다. 대체 얼마나 읽을 수 있습니까?
-SAND: Es ist genug für die Unterschrift erhalten, denn ich habe Bild für Bild mit den Abzügen gearbeitet und zusätzlich eine Sicherungskopie auf Papier angelegt.
-= 서명을 보기엔 충분히 남아 있습니다. 인화본으로 한 프레임씩 작업했고, 따로 종이 백업도 만들어 뒀습니다.
-BECK: Warum haben Sie ausgerechnet eine Sicherungskopie auf Papier angelegt, was heute eher unüblich ist?
-= 요즘엔 드문 일인데, 왜 하필 종이 백업을 만드셨습니까?
-SAND: Weil am fünfzehnten September mein Laptop aus der Ferne komplett gelöscht wurde, und zwar während ich daran gearbeitet habe.
-= 9월 15일에 제 노트북이 원격으로 완전히 지워졌기 때문입니다. 그것도 제가 작업하는 도중에요.
+SAND: Es ist genug für die Unterschrift erhalten, denn ich habe Bild für Bild mit den Abzügen gearbeitet, und von meinem Gutachten existiert außerdem ein unterschriebener Ausdruck auf Papier.
+= 서명을 보기엔 충분히 남아 있습니다. 인화본으로 한 프레임씩 작업했고, 제 감정서는 서명된 종이 출력본으로도 남아 있습니다.
+BECK: Warum gibt es ausgerechnet einen Ausdruck auf Papier, was heute doch eher unüblich ist?
+= 요즘엔 드문 일인데, 왜 하필 종이 출력본이 있는 겁니까?
+SAND: Weil Frau Hoffmann darauf bestanden hat, und das war ein Glück, denn am fünfzehnten September wurde mein Laptop aus der Ferne komplett gelöscht, während ich daran gearbeitet habe.
+= 호프만 기자가 고집했기 때문입니다. 천만다행이었죠. 9월 15일에 제 노트북이 원격으로 완전히 지워졌거든요. 제가 작업하는 도중에요.
 BECK: Frau Seidlitz, das neue Gesetz erlaubt sogenannte aktive Maßnahmen, also sagen Sie uns, wer diese Maßnahme angeordnet hat.
 = 자이들리츠 씨, 새 법은 이른바 능동적 조치를 허용합니다. 이 조치는 누가 지시했는지 말씀해 주십시오.
 SEIDLITZ: Es bestand der Verdacht, dass sich geheime Unterlagen auf diesem Gerät befanden, und daher handelte es sich um reine Gefahrenabwehr.
@@ -206,8 +206,8 @@ ANWALT: Haben Sie das Gesicht, das zu dieser Stimme gehört, jemals mit eigenen 
 = 그 목소리의 주인 얼굴을 직접 본 적이 한 번이라도 있습니까?
 KATRIN: Nein, aber ich habe sie vorhin gehört, nicht die Stimme, die am Telefon immer verzerrt war, sondern die Worte „…, nicht wahr?".
 = 아니요. 하지만 아까 들었습니다. 전화로는 늘 변조돼 있던 목소리가 아니라, "…, 그렇지요?"라는 말을요.
-KATRIN: Dieses „nicht wahr" am Ende des Satzes habe ich elf Jahre lang jede Nacht gehört, und kein Gerät der Welt kann so etwas verstecken.
-= 문장 끝의 그 "그렇지요?"를 11년 동안 매일 밤 들었어요. 세상 어떤 기계도 그런 건 숨기지 못해요.
+KATRIN: Dieses „nicht wahr" am Ende des Satzes habe ich elf Jahre lang immer wieder gehört, und kein Gerät der Welt kann so etwas verstecken.
+= 문장 끝의 그 "그렇지요?"를 11년 동안 수도 없이 들었어요. 세상 어떤 기계도 그런 건 숨기지 못해요.
 SEIDLITZ: Frau Vorsitzende, wenn Sie gestatten, möchte ich sagen, dass ich die Fantasie von Frau Lorenz aufrichtig bewundere.
 = 위원장님, 허락하신다면 로렌츠 씨의 상상력에 진심으로 감탄한다고 말씀드리고 싶네요.
 SEIDLITZ: Betrachten wir die Beweislage jedoch nüchtern, so sehen wir zunächst einen Minister, der verzweifelt sein Amt retten will.
@@ -241,22 +241,22 @@ ANWALT: Frau Vorsitzende, persönliche Erinnerungen eines Sohnes an seinen Vater
 JAKOB: Das ist richtig, und deshalb lese ich Ihnen auch keine Erinnerungen vor, sondern eine Akte.
 = 맞습니다. 그래서 저는 추억이 아니라 파일 하나를 읽어 드리겠습니다.
 #SECTION 결말 — DER LETZTE ZEUGE
-JAKOB: Das ist das Notizbuch meines Vaters, das dreißig Jahre lang in einer blauen Keksdose in Lichtenberg gelegen hat.
-= 이건 리히텐베르크의 파란 과자 깡통 안에 30년 동안 있었던 제 아버지의 수첩입니다.
+JAKOB: Das ist das Notizbuch meines Vaters, das mehr als dreißig Jahre lang in einer blauen Keksdose in Lichtenberg gelegen hat.
+= 이건 리히텐베르크의 파란 과자 깡통 안에 30년 넘게 있었던 제 아버지의 수첩입니다.
 JAKOB: Auf Seite eins steht: „Sack 2214. Nicht vernichtet. Nicht vergessen.", und genau aus diesem Sack stammt das Fragment von Frau Krüger.
 = 첫 장에는 "자루 2214. 파기되지 않음. 잊지 말 것."이라고 적혀 있고, 크뤼거 씨의 조각이 바로 이 자루에서 나왔습니다.
 JAKOB: Auf Seite zwei hat er mit roter Tinte geschrieben: „Wenn SPREE auftaucht, frag nach dem GÄRTNER."
 = 둘째 장에 아버지는 빨간 잉크로 이렇게 썼습니다. "SPREE가 나타나면, 정원사를 물어라."
 BECK: Können Sie dem Gremium sagen, wann genau diese Zeilen geschrieben wurden?
 = 이 글이 정확히 언제 쓰였는지 위원회에 말씀해 주실 수 있습니까?
-JAKOB: Sie stammen vom Januar 1990, und außerdem habe ich hier einen Brief, den mein Vater 2008 geschrieben hat, ein Jahr vor seinem Tod.
+JAKOB: Sie stammen aus dem Januar 1990, und außerdem habe ich hier einen Brief, den mein Vater 2008 geschrieben hat, ein Jahr vor seinem Tod.
 = 1990년 1월에 쓴 겁니다. 그리고 여기 아버지가 돌아가시기 1년 전인 2008년에 쓴 편지도 있습니다.
 JAKOB: Darin heißt es: „Am neunten November 1989 sind alle zur Grenze gelaufen, aber ich bin in der Normannenstraße geblieben."
 = 거기엔 이렇게 적혀 있습니다. "1989년 11월 9일, 모두가 국경으로 달려갔지만 나는 노르만넨 거리에 남았다."
 JAKOB: „Einer musste bleiben und aufschreiben, was sie vernichten wollten", schreibt er weiter.
 = 아버지는 이어서 이렇게 씁니다. "누군가는 남아서, 그들이 없애려던 것을 적어 둬야 했다."
-JAKOB: „Den Sack mit der Quelle GÄRTNER, einer Studentin aus Halle, habe ich mit einem roten W und einem roten Faden markiert."
-= "할레 출신의 여학생인 정원사 정보원이 든 자루에, 나는 빨간 W와 빨간 실로 표시를 해 두었다."
+JAKOB: „Den Sack mit der Akte der Quelle GÄRTNER, einer Studentin aus Halle, habe ich mit einem roten W und einem roten Faden markiert."
+= "할레 출신 여학생인 정보원 정원사의 파일이 든 자루에, 나는 빨간 W와 빨간 실로 표시를 해 두었다."
 JAKOB: „Sie war die Einzige, die nie Angst hatte, und genau davor hatte ich Angst."
 = "그녀는 한 번도 두려워하지 않던 유일한 사람이었고, 나는 바로 그게 두려웠다."
 BECK: Herr Wendland, warum hat Ihr Vater das nie gemeldet, obwohl es nach 1990 doch eigens Behörden dafür gab?
@@ -288,4 +288,4 @@ BECK: Wie bitte, wo möchten Sie sich denn sonst äußern, wenn nicht vor diesem
 SEIDLITZ: Ich möchte mit Herrn Wendland sprechen. Allein.
 = 벤틀란트 씨와 이야기하고 싶습니다. 단둘이.
 #NEXT
-4부 12화 — «Die letzte Akte»(마지막 파일) — 의사당의 작은 회의실, 문은 열려 있고 의자는 두 개다. 정원사는 마지막으로 자신이 믿어 온 것을 이야기하고, 야콥은 아버지가 두려워했던 사람과 마주 앉는다. 그리고 1년 뒤 11월 9일, 지하 창고에서 번호 없는 파일 하나가 마침내 번호를 얻는다.
+4부 12화 — «Die letzte Akte»(마지막 파일) — 의사당의 작은 회의실, 문은 열려 있고 의자는 두 개다. 정원사는 마지막으로 자신이 믿어 온 것을 이야기하고, 야콥은 아버지가 두려워했던 사람과 마주 앉는다. 그리고 상자가 발견된 지 꼭 1년 되는 11월 9일, 지하 창고에서 번호 없는 파일 하나가 마침내 번호를 얻는다.

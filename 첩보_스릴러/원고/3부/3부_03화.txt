@@ -17,8 +17,8 @@ REISCHL | 前 BVT 수사관 · 66세 · 지금은 '컨설턴트'
 #SECTION 도입 — FRÜHSTÜCK IN DER DIREKTION
 THERESA: Grüß Gott, die Herrschaften. Kaffee steht dort drüben auf dem Tisch, aber für den Geschmack übernehme ich ausdrücklich keine Verantwortung.
 = 안녕하세요, 두 분. 커피는 저쪽 테이블에 있는데, 맛에 대해서는 분명히 말해 두지만 책임 못 져요.
-AYLIN: Nach drei Nächten in diesem Hotel trinke ich ehrlich gesagt alles, was warm ist und irgendwie nach Koffein riecht.
-= 이 호텔에서 사흘 밤을 보냈더니 솔직히 따뜻하고 카페인 냄새만 좀 나면 뭐든 마셔요.
+AYLIN: Nach zwei Nächten in diesem Hotel trinke ich ehrlich gesagt alles, was warm ist und irgendwie nach Koffein riecht.
+= 이 호텔에서 이틀 밤을 보냈더니 솔직히 따뜻하고 카페인 냄새만 좀 나면 뭐든 마셔요.
 JAKOB: Ich habe heute Nacht kaum geschlafen, weil ich immer noch höre, wie Nemzow ganz ruhig den Namen meines Vaters ausspricht.
 = 저는 어젯밤 거의 못 잤어요. 넴초프가 아주 태연하게 우리 아버지 이름을 말하던 게 아직도 귀에 들려서요.
 THERESA: Das war volle Absicht, Herr Wendland. Er wollte Ihnen zeigen, dass er über Ihr Leben mehr weiß als Sie selbst.
@@ -52,7 +52,7 @@ THERESA: Wir kritisieren es hier auch seit Jahren. Übrigens ist morgen ein Jahr
 JAKOB: Sie meinen den Ott-Prozess, nehme ich an, also das Urteil vom zwanzigsten Mai letzten Jahres.
 = 오트 재판 말씀이시겠죠. 그러니까 작년 5월 20일의 판결이요.
 THERESA: Ein ehemaliger Kollege wurde wegen Spionage für Russland verurteilt, und seitdem schaut uns die ganze Welt bei jeder Bewegung auf die Finger.
-= 옛 동료 한 명이 러시아를 위한 스파이 행위로 유죄를 받았죠. 그 뒤로 온 세상이 우리가 움직일 때마다 손가락만 쳐다봐요.
+= 옛 동료 한 명이 러시아를 위한 스파이 행위로 유죄를 받았죠. 그 뒤로 우리가 움직일 때마다 온 세상이 눈을 부릅뜨고 지켜봐요.
 AYLIN: Dann sind wir uns ähnlicher, als Sie denken, denn auch uns schaut gerade jemand sehr genau auf die Finger.
 = 그럼 생각보다 우리 처지가 비슷하네요. 우리도 지금 누군가가 아주 꼼꼼히 지켜보고 있거든요.
 JAKOB: Darf ich fragen, wie es Frau Lorenz heute Morgen geht? Seit gestern habe ich nichts mehr von ihr gehört.
@@ -120,7 +120,7 @@ LECHNER: Ach, nur so. Er steht nämlich schon seit zehn Minuten vor meiner Tür 
 = 아, 그냥요. 벌써 10분째 제 은행 문 앞에 서서 느긋하게 부렌부어스트를 먹고 있거든요.
 #SECTION 전개 2 — DER MANN AM WÜRSTELSTAND
 THERESA: Hofrat Reischl, was für ein unglaublicher Zufall, dich ausgerechnet hier und heute zu treffen.
-= 라이슐 호프라트님, 하필 오늘 여기서 만나다니 이런 놀라운 우연이 다 있네요.
+= 라이슐 호프라트님, 하필 오늘 여기서 널 만나다니, 이런 놀라운 우연이 다 있네.
 REISCHL: Servus, Theresa. In Wien gibt es keine Zufälle, das weißt du doch am besten, nur schlechte Würstel und gute Verbindungen.
 = 안녕, 테레자. 빈에 우연은 없어, 그건 네가 제일 잘 알잖아. 맛없는 소시지랑 좋은 인맥만 있지.
 AYLIN: Entschuldigung, aber kennen Sie beide sich etwa persönlich? Das wirkt nicht wie eine erste Begegnung.

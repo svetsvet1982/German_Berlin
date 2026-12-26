@@ -20,7 +20,7 @@ THERESA: Guten Morgen, die Herrschaften. Darf ich Ihnen ein Haferl Kaffee anbiet
 AYLIN: Sehr gern, und zwar schwarz und so groß wie möglich, denn nach dem Heurigen habe ich keine einzige Minute geschlafen.
 = 아주 좋아요. 블랙으로, 최대한 큰 걸로요. 호이리거 다녀와서 단 1분도 못 잤거든요.
 JAKOB: Ich habe auch nicht geschlafen, weil ich mir die Aufnahme von gestern Abend dreimal hintereinander angehört habe.
-= 나도 못 잤어. 어젯밤 녹음을 세 번 연달아 들었거든.
+= 저도 못 잤어요. 어젯밤 녹음을 세 번 연달아 들었거든요.
 THERESA: Und was hören Sie beim dritten Mal, was Sie beim ersten Mal noch nicht gehört haben?
 = 그래서 처음엔 못 듣고 세 번째에야 들린 게 뭐예요?
 JAKOB: Ich höre eine Pause. Bevor er „sie" sagt, wartet er genau eine Sekunde, und deshalb glaube ich nicht, dass es ihm aus Versehen herausgerutscht ist.
@@ -30,9 +30,9 @@ AYLIN: Natürlich nicht, denn ein alter Fuchs verliert nichts aus Versehen. Er v
 THERESA: Wie eine Salami, meinen Sie. Das ist eine sehr österreichische Methode, und das muss man ihm wirklich lassen.
 = 살라미처럼 말이죠. 그건 아주 오스트리아식 방법이에요. 그건 정말 인정해 줘야겠네요.
 AYLIN: Frau Magister, ich möchte heute eine klare Entscheidung, denn Brückner muss so schnell wie möglich nach Deutschland gebracht werden.
-= 그루버 씨, 오늘 분명한 결정을 받고 싶어요. 브뤼크너는 최대한 빨리 독일로 옮겨져야 해요.
-THERESA: Brückner ist unter dem Namen Brandt ein österreichischer Wohnbürger, der hier keine Straftat begangen hat. Wir können ihn nicht einfach in ein Auto setzen und über die Grenze fahren.
-= 브뤼크너는 브란트라는 이름으로 사는 오스트리아 거주민이고, 여기서 범죄를 저지르지 않았어요. 그냥 차에 태워서 국경 너머로 보낼 수는 없어요.
+= 마기스터 님, 오늘 분명한 결정을 받고 싶어요. 브뤼크너는 최대한 빨리 독일로 옮겨져야 해요.
+THERESA: Brückner ist unter dem Namen Brandt ganz offiziell in Österreich gemeldet und hat hier keine Straftat begangen. Wir können ihn nicht einfach in ein Auto setzen und über die Grenze fahren.
+= 브뤼크너는 브란트라는 이름으로 오스트리아에 정식으로 주민 등록이 돼 있고, 여기서 범죄를 저지르지 않았어요. 그냥 차에 태워서 국경 너머로 보낼 수는 없어요.
 AYLIN: Aber er will doch selbst nach Deutschland, das hat er gestern Abend mehrmals ganz deutlich gesagt!
 = 하지만 본인이 독일에 가고 싶어 하잖아요. 어젯밤에 여러 번 아주 분명하게 말했어요!
 THERESA: Dann soll er einen Antrag stellen, mit Unterschrift und Datum, denn bei uns geht nun einmal nichts ohne Antrag.
@@ -53,7 +53,7 @@ THERESA: Es ist ein halber Witz, Herr Wendland, denn die andere Hälfte ist leid
 = 반쯤만 농담이에요, 벤틀란트 씨. 나머지 반은 유감스럽게도 아주 평범한 오스트리아의 현실이거든요.
 #SECTION 전개 1 — DER FALL OTT
 AYLIN: Ich sage es Ihnen ganz offen, Frau Magister: Ich habe ein Problem damit, Brückner in Ihren Händen zu lassen.
-= 아주 솔직히 말할게요, 그루버 씨. 브뤼크너를 당신들 손에 두는 게 저는 문제라고 봐요.
+= 아주 솔직히 말할게요, 마기스터 님. 브뤼크너를 당신들 손에 두는 게 저는 문제라고 봐요.
 THERESA: Das habe ich schon bemerkt, und zwar seit Montag. Bitte sagen Sie es ruhig ganz, damit wir nicht mehr darum herumreden müssen.
 = 그건 이미 눈치챘어요, 월요일부터요. 더는 빙빙 돌려 말하지 않도록 편하게 끝까지 말씀하세요.
 AYLIN: Vor genau einem Jahr wurde in Wien ein ehemaliger Beamter Ihres alten Verfassungsschutzes wegen Spionage für Russland verurteilt.
@@ -105,12 +105,12 @@ AYLIN: Ein ehemaliger Verfassungsschützer als Vermittler für ein solches Konto
 = 前 헌법수호청 직원이 그런 계좌의 중개인이라니, 그림에 아주 기가 막히게 들어맞네요.
 THERESA: Bitte keine Kommentare, wenn wir drinnen sind, denn er freut sich über jeden einzelnen Kommentar.
 = 안에 들어가면 아무 말도 하지 마세요. 저 사람은 말 한마디 한마디를 다 즐기거든요.
-REISCHL: Ah, die Frau Magister Gruber, und dazu noch Besuch aus Deutschland! Ich fühle mich geehrt, und das sogar an einem Samstag.
-= 아, 그루버 씨, 게다가 독일에서 손님까지! 영광이네요, 그것도 토요일에.
+REISCHL: Ah, die Frau Magister Gruber, heute also ganz offiziell per Sie, und dazu noch Besuch aus Deutschland! Ich fühle mich geehrt, und das sogar an einem Samstag.
+= 아, 마기스터 그루버 님, 오늘은 아주 공식적으로 존댓말이시네. 게다가 독일에서 손님까지! 영광이네요, 그것도 토요일에.
 THERESA: Herr Reischl, ich erinnere Sie daran, dass Sie freiwillig hier sind und jederzeit gehen können.
 = 라이슐 씨, 자발적으로 여기 오신 거고 언제든 가셔도 된다는 걸 상기시켜 드릴게요.
 REISCHL: Ich weiß, ich weiß, Frau Magister, denn diese Regeln habe ich früher ja selbst mitgeschrieben.
-= 알아요, 알아요, 그루버 씨. 그 규칙은 예전에 제가 직접 같이 썼으니까요.
+= 알아요, 알아요, 마기스터 님. 그 규칙은 예전에 제가 직접 같이 썼으니까요.
 JAKOB: Sie haben dem Verein der Freunde der Gartenkunst ein Konto bei Lechner vermittelt. Können Sie uns sagen, wann das genau war?
 = 정원 예술 애호가 협회에 레히너 은행 계좌를 중개해 주셨죠. 그게 정확히 언제였는지 말씀해 주시겠어요?
 REISCHL: Das war im Jahr 2016, es handelte sich um einen harmlosen Kulturverein, Herr…? Wie war doch gleich Ihr Name?
@@ -138,7 +138,7 @@ REISCHL: Davon weiß ich nichts, denn ich vermittle Konten und keine Überweisun
 THERESA: Noch ist es kein Verbrechen, Herr Reischl, und ich betone das Wort „noch".
 = 아직은 범죄가 아니죠, 라이슐 씨. 그리고 저는 '아직'이라는 단어를 강조하는 거예요.
 REISCHL: Noch nicht, sehr schön gesagt, Frau Magister. Sie waren schon immer die Klügste in Ihrem Jahrgang.
-= 아직은, 아주 멋진 말이네요, 그루버 씨. 당신은 예전부터 늘 동기 중에 제일 똑똑했죠.
+= 아직은, 아주 멋진 말이네요, 마기스터 님. 당신은 예전부터 늘 동기 중에 제일 똑똑했죠.
 JAKOB: Herr Reischl, wer hat damals die Gründungsurkunde dieses Vereins unterschrieben?
 = 라이슐 씨, 그때 이 협회 설립 서류엔 누가 서명했습니까?
 REISCHL: Dort standen nur Initialen, nämlich „H. S.", und damals dachte ich, es handle sich um eine alte Dame mit einem großen Garten.
@@ -150,11 +150,11 @@ REISCHL: Nie. Aber weil Sie alle so nett zu mir sind, sage ich Ihnen noch etwas 
 THERESA: Soll das etwa eine Drohung sein, Herr Reischl? Dann sagen Sie es bitte deutlich.
 = 그거 혹시 협박인가요, 라이슐 씨? 그렇다면 분명하게 말해 주세요.
 REISCHL: Es ist nur eine Wettervorhersage, Frau Magister, nichts weiter. Darf ich jetzt bitte gehen?
-= 그냥 일기예보예요, 그루버 씨, 그 이상은 아니에요. 이제 가도 될까요?
+= 그냥 일기예보예요, 마기스터 님, 그 이상은 아니에요. 이제 가도 될까요?
 THERESA: Sie dürfen gehen, aber verlassen Sie bitte Wien nicht, bis wir uns wieder bei Ihnen melden.
 = 가셔도 돼요. 하지만 우리가 다시 연락할 때까지 빈을 떠나지는 마세요.
 REISCHL: Wohin sollte ich denn gehen? Ich bin Wiener, Frau Magister, und wir Wiener sterben nicht woanders. Habe die Ehre.
-= 제가 어딜 가겠어요? 저는 빈 사람이에요, 그루버 씨. 우리 빈 사람들은 다른 데서 죽지 않아요. 안녕히 계세요.
+= 제가 어딜 가겠어요? 저는 빈 사람이에요, 마기스터 님. 우리 빈 사람들은 다른 데서 죽지 않아요. 안녕히 계세요.
 AYLIN: „Habe die Ehre"? Dieser Mann verabschiedet sich wie ein Kellner in einem alten Kaffeehaus.
 = '하베 디 에레'? 저 남자 오래된 카페 웨이터처럼 인사하네요.
 THERESA: So verabschieden sich bei uns die alten Herren, und er hat dreißig Jahre lang Menschen höflich belogen. So etwas sitzt tief.
@@ -171,7 +171,7 @@ JAKOB: Oder genau wie die Studentin aus Leipzig, die neben Kranz im Hörsaal ges
 = 아니면 강의실에서 크란츠 옆에 앉았던 그 라이프치히 여학생처럼요.
 #SECTION 위기 — WER HAT GEREDET?
 AYLIN: Er wusste vom Heurigen, und er wusste, wer Jakob ist. Das kann er eigentlich nur von Ihren Leuten haben, Frau Magister.
-= 저 사람은 호이리거 일을 알았고 야콥이 누군지도 알았어요. 그건 사실상 당신 사람들한테서밖에 나올 수 없어요, 그루버 씨.
+= 저 사람은 호이리거 일을 알았고 야콥이 누군지도 알았어요. 그건 사실상 당신 사람들한테서밖에 나올 수 없어요, 마기스터 님.
 THERESA: Oder er hat es von Ihnen. Wer hat denn gestern Abend um dreiundzwanzig Uhr einen Bericht nach Köln geschickt?
 = 아니면 당신들한테서 나왔겠죠. 어젯밤 23시에 쾰른으로 보고서를 보낸 게 누구였죠?
 AYLIN: Das war ich, aber ich habe ihn nur an eine einzige Person geschickt, nämlich an meinen Abteilungsleiter.
@@ -213,13 +213,13 @@ THERESA: Genau deshalb schlage ich es vor. Wer immer heimlich mitliest, hat dann
 JAKOB: Das klingt wie mein Vater, der auch nie etwas aufgeschrieben hat, was nicht absolut sicher war.
 = 우리 아버지 같네요. 아버지도 완전히 안전하지 않은 건 절대 적지 않았거든요.
 AYLIN: Gut, dann arbeiten wir mündlich. Aber wenn das schiefgeht, Frau Magister, gehe ich gemeinsam mit Ihnen unter.
-= 좋아요, 그럼 말로만 일하죠. 하지만 이게 잘못되면, 그루버 씨, 저는 당신이랑 같이 가라앉는 거예요.
+= 좋아요, 그럼 말로만 일하죠. 하지만 이게 잘못되면, 마기스터 님, 저는 당신이랑 같이 가라앉는 거예요.
 THERESA: Das ist das Netteste, was eine Deutsche heuer zu mir gesagt hat, und damit sind wir uns ja endlich einig.
 = 올해 독일 사람한테 들은 말 중에 제일 다정한 말이네요. 그럼 마침내 합의된 거죠.
 #SECTION 결말 — DER HOTELKORRIDOR
 LEA: Papa, ist es bei dir auch schon so spät? Hier in Berlin ist es nämlich schon zehn Uhr.
 = 아빠, 거기도 벌써 이렇게 늦었어? 여기 베를린은 벌써 열 시야.
-JAKOB: Lea, wir haben doch dieselbe Zeitzone, denn Wien liegt nicht in New York, sondern nur ein paar Stunden mit dem Zug entfernt.
+JAKOB: Lea, wir haben doch dieselbe Zeitzone, denn Wien ist nicht New York, sondern nur ein paar Stunden mit dem Zug entfernt.
 = 레아, 우리 같은 시간대잖아. 빈은 뉴욕이 아니라 기차로 몇 시간 거리일 뿐이야.
 LEA: Ich weiß, es fühlt sich nur so unglaublich weit weg an. Wie ist Wien denn so?
 = 알아, 그냥 엄청 멀게 느껴져서. 빈은 어때?
@@ -229,7 +229,7 @@ LEA: Also ist es ungefähr so wie bei dir im Büro, nur mit besserem Kuchen?
 = 그러니까 대충 아빠 사무실 같은데, 케이크만 더 맛있는 거네?
 JAKOB: Genau so ist es. Sag mal, wie hat Oma eigentlich auf deinen Brief für das Schulprojekt reagiert?
 = 바로 그거야. 그런데 할머니는 학교 과제로 쓴 네 편지 보고 어떻게 반응하셨어?
-LEA: Sie hat geweint, und dann hat sie gesagt, Opa hätte am Ende immer das Richtige getan, nur eben nie laut.
+LEA: Sie hat geweint, und dann hat sie gesagt, Opa habe am Ende immer das Richtige getan, nur eben nie laut.
 = 우셨어. 그러고는 할아버지가 결국엔 언제나 옳은 일을 하셨대. 다만 한 번도 큰소리로 하진 않았대.
 JAKOB: Das hat gestern Abend noch jemand anderes über ihn gesagt, und zwar fast mit genau denselben Worten.
 = 어제 저녁에 다른 누군가도 할아버지에 대해 그 말을 했어. 거의 똑같은 말로.

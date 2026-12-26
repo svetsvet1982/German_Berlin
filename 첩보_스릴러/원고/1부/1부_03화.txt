@@ -34,8 +34,8 @@ JAKOB: Danke. Wer hat eigentlich außer uns beiden noch einen Schlüssel für di
 = 고마워요. 그런데 우리 둘 말고 이 캐비닛 열쇠를 가진 사람이 또 누구죠?
 MERTENS: Sie, ich und der Referatsleiter haben einen, und so sind es seit zwanzig Jahren genau drei Schlüssel.
 = 당신, 나, 그리고 과장님이 하나씩 갖고 있어요. 20년째 딱 세 개예요.
-KATRIN: Guten Morgen, ihr beiden! Jakob, ehrlich gesagt siehst du furchtbar aus.
-= 좋은 아침, 두 분! 야콥, 솔직히 말해서 너 몰골이 끔찍해.
+KATRIN: Guten Morgen, Herr Mertens! Und Jakob, ehrlich gesagt siehst du furchtbar aus.
+= 안녕하세요, 메르텐스 씨! 그리고 야콥, 솔직히 말해서 너 몰골이 끔찍해.
 JAKOB: Danke für das Kompliment, aber Herr Mertens hat mir das auch schon gesagt.
 = 칭찬 고마워. 근데 메르텐스 씨도 벌써 그 말 했어.
 MERTENS: Ich habe es allerdings ein bisschen höflicher gesagt als Sie, Frau Lorenz.
@@ -102,7 +102,7 @@ JAKOB: Bis jetzt habe ich nichts Wichtiges gefunden, aber eine Seite fehlt, näm
 FELDMANN: Eine fehlende Seite, natürlich… Bei solchen Akten fehlt immer genau die eine Seite, die man braucht.
 = 빠진 한 장이라, 그렇겠죠… 이런 파일엔 늘 꼭 필요한 바로 그 한 장이 빠져 있어요.
 JAKOB: Herr Dr. Feldmann, was sollen wir jetzt Ihrer Meinung nach machen?
-= 펠트만 박사님, 이제 저희가 어떻게 해야 한다고 보십니까?
+= 과장님, 이제 저희가 어떻게 해야 한다고 보십니까?
 FELDMANN: Wissen Sie eigentlich, was am kommenden Freitag im Bundestag passiert?
 = 이번 금요일에 연방의회에서 무슨 일이 있는지 알고는 있죠?
 JAKOB: Ja, am Freitag stimmt der Bundestag über die Reform der Dienste ab.
@@ -122,7 +122,7 @@ JAKOB: Sie informieren sofort das Kanzleramt? Geht das nicht ein bisschen schnel
 FELDMANN: Es geht um einen Minister, und so etwas entscheiden nicht wir hier unten im Keller.
 = 장관 일이에요. 그런 건 여기 지하실에 있는 우리가 정하는 게 아닙니다.
 JAKOB: Verstanden, Herr Dr. Feldmann, dann warte ich auf Ihre Anweisungen.
-= 알겠습니다, 펠트만 박사님. 그럼 지시를 기다리겠습니다.
+= 알겠습니다, 과장님. 그럼 지시를 기다리겠습니다.
 FELDMANN: Und noch etwas, Herr Wendland: kein Wort, weder in der Kantine noch zu Hause, denn wir sind nicht die Presse.
 = 그리고 하나 더, 벤틀란트 씨. 구내식당에서도 집에서도 한 마디도 하지 마세요. 우린 언론이 아닙니다.
 #SECTION 전개 2 — EIN ANRUF AUS DEM KANZLERAMT
@@ -235,8 +235,8 @@ JAKOB: Dann haben wir ja beides, und deshalb machen wir für heute Feierabend.
 = 그럼 우린 둘 다 있는 셈이네요. 그러니까 오늘은 이만 퇴근합시다.
 KATRIN: Ich bleibe noch einen Moment hier, weil ich noch telefonieren muss.
 = 난 잠깐 더 있을게. 전화할 데가 있어서.
-JAKOB: Um diese Zeit willst du noch telefonieren? Mit wem denn?
-= 이 시간에 전화를 한다고? 누구랑?
+JAKOB: Du willst jetzt noch telefonieren, statt endlich nach Hause zu gehen? Mit wem denn?
+= 집에 안 가고 지금 전화를 한다고? 누구랑?
 KATRIN: Mit meiner Mutter, denn sie ruft immer an, wenn im Fernsehen etwas über die DDR kommt.
 = 엄마랑. TV에 동독 얘기만 나오면 꼭 전화하시거든.
 #SECTION 결말 — MITTWOCH, SIEBEN UHR
@@ -246,7 +246,7 @@ MERTENS: Ich bin immer um sieben Uhr da, aber Sie normalerweise nicht. Was ist d
 = 전 늘 일곱 시에 와요. 그런데 당신은 보통 안 그러잖아요. 무슨 일이에요?
 JAKOB: Ich konnte nicht schlafen, und deshalb will ich nur kurz nach dem Schrank sehen.
 = 잠이 안 와서요. 그래서 캐비닛만 잠깐 보려고요.
-MERTENS: Das Siegel ist ganz, sehen Sie? Es hat keinen einzigen Kratzer.
+MERTENS: Das Siegel ist unversehrt, sehen Sie? Es hat keinen einzigen Kratzer.
 = 봉인은 멀쩡해요, 보이죠? 흠집 하나 없어요.
 JAKOB: Ja, das sehe ich, aber machen Sie den Schrank trotzdem bitte auf.
 = 네, 보여요. 그래도 캐비닛 좀 열어 주세요.
@@ -280,7 +280,7 @@ MERTENS: So, jetzt ist der Schrank offen, und Sie können hineinschauen.
 = 자, 이제 캐비닛 열렸어요. 들여다보셔도 돼요.
 KATRIN: Er ist leer, Jakob. Der Schrank ist vollkommen leer.
 = 비어 있어, 야콥. 캐비닛이 완전히 비어 있어.
-JAKOB: Das Siegel war ganz, und das Schloss war zu, und trotzdem ist der Karton weg.
+JAKOB: Das Siegel war unversehrt, und das Schloss war zu, und trotzdem ist der Karton weg.
 = 봉인도 멀쩡했고 자물쇠도 잠겨 있었어. 그런데도 상자가 없어.
 KATRIN: Vielleicht hat Feldmann ihn geholt, denn er hat doch auch einen Schlüssel.
 = 혹시 펠트만이 가져간 거 아닐까? 그 사람도 열쇠가 있잖아.

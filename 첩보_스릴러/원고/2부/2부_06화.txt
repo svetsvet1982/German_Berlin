@@ -58,8 +58,8 @@ JAKOB: Ihr schreit euch an? Das hätte ich bei dir gar nicht gedacht.
 HARMSEN: Seit Januar, seit dem Brief von der Bundeswehr, ist zwischen uns alles anders.
 = 1월부터, 연방군에서 편지 온 다음부터 우리 사이가 완전히 달라졌어.
 #SECTION 전개 1 — DER FRAGEBOGEN
-MATS: Moin, Opa. Der Zug war pünktlich, aber in Harburg stand er zehn Minuten im Regen.
-= 모인, 할아버지. 기차는 제시간에 왔는데, 하르부르크에서 비 맞으며 10분 서 있었어요.
+MATS: Moin, Opa. Der Zug war pünktlich, aber in Neumünster stand er zehn Minuten im Regen.
+= 모인, 할아버지. 기차는 제시간에 왔는데, 노이뮌스터에서 비 맞으며 10분 서 있었어요.
 HARMSEN: Moin, Mats. Das ist Jan, ein Kollege von der Werft, und Jan, das ist mein Enkel Mats.
 = 모인, 마츠. 이쪽은 조선소 동료 얀이고, 얀, 이쪽이 내 손자 마츠야.
 JAKOB: Hallo, Mats. Ich freue mich, dich kennenzulernen, denn dein Opa erzählt viel von dir.
@@ -167,8 +167,8 @@ HARMSEN: Ich meine die Ingenieure, also mich, dich und Sveta, und nicht die Akti
 = 엔지니어들 말이야. 나, 너, 스베타. 주주들이 아니라. 그 이상의 뜻은 없어.
 JAKOB: Hast du schon einmal ernsthaft daran gedacht, einfach zu kündigen?
 = 그냥 그만둘 생각을 진지하게 해 본 적 있어?
-HARMSEN: Jeden Montag denke ich daran, und jeden Dienstag gehe ich trotzdem wieder hin. Wat mutt, dat mutt.
-= 매주 월요일마다 생각해. 그리고 매주 화요일엔 그래도 다시 출근하지. 해야 할 건 해야 하니까.
+HARMSEN: Jeden Sonntagabend denke ich daran, und jeden Montag gehe ich trotzdem wieder hin. Wat mutt, dat mutt.
+= 일요일 저녁마다 생각해. 그리고 월요일이면 그래도 다시 출근하지. 해야 할 건 해야 하니까.
 JAKOB: Ich gehe kurz nach draußen, weil mein Handy schon die ganze Zeit in der Tasche klingelt.
 = 잠깐 밖에 나갔다 올게. 주머니에서 휴대폰이 아까부터 계속 울려.
 HARMSEN: Geh nur, und ich mache uns inzwischen Bratkartoffeln mit Speck, denn gegen Kummer hilft nur Speck.
@@ -218,10 +218,10 @@ JAKOB: Und was hast du gefunden, das du mir nicht schon gestern gesagt hast?
 = 그래서 어제 말해 주지 않은 걸 뭘 찾았는데?
 KATRIN: Harmsens Konto hat die Datei am Freitag um zweiundzwanzig Uhr von zu Hause über den Fernzugang geöffnet.
 = 하름센 계정이 금요일 22시에 집에서 원격 접속으로 그 파일을 열었어.
-JAKOB: Am Freitagabend war er aber bis neun mit mir im Büro, und erst danach ist er nach Hause gefahren.
-= 그런데 금요일 저녁엔 아홉 시까지 나랑 사무실에 있었어. 그다음에야 집에 갔고.
-KATRIN: Eben, um zehn war er zu Hause, und deshalb passt alles perfekt zusammen.
-= 그러니까. 열 시엔 집에 있었잖아. 그래서 다 딱 맞아떨어져.
+JAKOB: Am Freitagabend war er aber bis neun mit mir im Büro, und wohin er danach gegangen ist, weiß ich nicht.
+= 그런데 금요일 저녁엔 아홉 시까지 나랑 사무실에 있었어. 그다음에 어디 갔는지는 몰라.
+KATRIN: Eben, um zehn kann er längst zu Hause gewesen sein, und deshalb passt alles perfekt zusammen.
+= 그러니까. 열 시면 진작 집에 가 있었을 수도 있잖아. 그래서 다 딱 맞아떨어져.
 JAKOB: Es passt zu perfekt, Katrin, denn die Logs sagen nur, was ein Konto macht, und nicht, wer davor sitzt.
 = 너무 딱 맞아, 카트린. 로그는 계정이 뭘 했는지만 말해 주지, 누가 그 앞에 앉아 있었는지는 말 안 해.
 KATRIN: Das sagt ausgerechnet der Mann, der Maschinen nicht traut, aber diesmal ist die Maschine eindeutig.
@@ -230,8 +230,8 @@ JAKOB: Du klingst fast so, als wärst du froh darüber, dass es Harmsen ist.
 = 너 꼭 그게 하름센이라서 기쁜 것처럼 들린다.
 KATRIN: Ich bin froh, wenn es endlich vorbei ist, denn ich will nach Hause nach Berlin, Jakob. Du etwa nicht?
 = 드디어 끝나면 기쁘겠지. 난 베를린 집에 가고 싶어, 야콥. 넌 안 그래?
-JAKOB: Doch, ich will auch nach Hause, aber nicht so und nicht auf diese Weise.
-= 그렇지, 나도 집에 가고 싶어. 하지만 이런 식으론, 이런 방법으론 아니야.
+JAKOB: Doch, ich will auch nach Hause, aber nicht so und nicht auf Kosten eines Freundes.
+= 그렇지, 나도 집에 가고 싶어. 하지만 이런 식으론 아니야, 친구를 희생시켜서는.
 #SECTION 결말 — BRATKARTOFFELN
 HARMSEN: Jan! Das Essen ist fertig, und Bratkartoffeln warten bekanntlich auf niemanden.
 = 얀! 밥 다 됐어. 볶은 감자는 알다시피 아무도 기다려 주지 않아.
@@ -259,10 +259,10 @@ JAKOB: Ich bin aber Berliner, und das bleibe ich auch, egal wie viele Bratkartof
 = 그래도 난 베를린 사람이야. 볶은 감자를 아무리 많이 먹어도 그건 안 바뀌어.
 HARMSEN: Noch, aber gib uns ein Jahr. Und morgen Abend kommst du zu mir, denn ich will dir Ankes Fotos vom Boot zeigen.
 = 아직은 그렇지. 1년만 줘 봐. 그리고 내일 저녁에 우리 집에 와. 앙케가 찍은 보트 사진들 보여 주고 싶어.
-JAKOB: Morgen Abend soll ein Sturm kommen, denn im Radio haben sie eine Sturmflutwarnung gemeldet.
-= 내일 저녁엔 폭풍이 온대. 라디오에서 폭풍 해일 경보를 냈거든.
+JAKOB: Morgen Abend soll aber ein Sturm kommen, und im Radio haben sie schon eine Sturmflutwarnung gemeldet.
+= 그런데 내일 저녁엔 폭풍이 온대. 라디오에서 벌써 폭풍 해일 경보를 냈어.
 HARMSEN: Dann bleiben wir eben in der Werft und trinken dort Tee, denn Hamburg kennt Stürme seit Jahrhunderten.
-= 그럼 조선소에 남아서 거기서 차나 마시지 뭐. 함부르크는 몇 백 년째 폭풍에 익숙하니까.
+= 그럼 조선소에 남아서 거기서 차나 마시지 뭐. 함부르크는 수백 년째 폭풍에 익숙하니까.
 JAKOB: Jens, pass bitte gut auf dich auf, ja? Versprich mir das einfach.
 = 옌스, 제발 몸조심해, 알았지? 그냥 약속해 줘.
 HARMSEN: Was ist denn heute mit dir los? Du klingst ja schon genau wie Anke.

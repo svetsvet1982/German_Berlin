@@ -33,7 +33,7 @@ RENATE: Wat ich nicht hören will, höre ich einfach nicht, also iss jetzt, sola
 = 듣기 싫은 말은 그냥 안 들린다. 그러니 뜨거울 때 먹어.
 LEA: Gib lieber auf, Papa, denn gegen Oma hast du keine Chance, und ich habe es heute schon dreimal versucht.
 = 그냥 포기해, 아빠. 할머니한텐 못 이겨. 나 오늘 벌써 세 번이나 해 봤어.
-JAKOB: Und was machst du eigentlich hier, Lea, obwohl du morgen früh Schule hast?
+JAKOB: Und was machst du eigentlich hier, Lea, wo du doch morgen früh Schule hast?
 = 그런데 레아, 너는 내일 아침 학교 가야 하는데 여기서 뭐 하는 거야?
 LEA: Morgen ist Freitag, und mein Vater sitzt morgen im Bundestag, also glaubst du wirklich, dass ich da in den Matheunterricht gehe?
 = 내일은 금요일이고, 우리 아빠가 내일 연방의회에 앉아 있을 거잖아. 내가 그날 수학 수업 들으러 갈 것 같아?
@@ -70,7 +70,7 @@ JAKOB: Und was ist bei diesem Gespräch herausgekommen, wenn ich fragen darf?
 = 실례지만 그 대화에서 어떤 결론이 났는지 여쭤봐도 될까요?
 KRANZ: Ich habe ihr gesagt, dass ich morgen aussagen werde und dass ich danach meinen Rücktritt einreiche.
 = 내일 증언하겠다고, 그리고 그 뒤에 사표를 내겠다고 말했어요.
-JAKOB: Sie treten wirklich zurück, obwohl Sie das niemand ausdrücklich verlangt hat?
+JAKOB: Sie treten wirklich zurück, obwohl das niemand ausdrücklich von Ihnen verlangt hat?
 = 아무도 명시적으로 요구하지 않았는데 정말 사퇴하신다고요?
 KRANZ: Ein Verteidigungsminister, der zehn Monate lang geschwiegen hat, kann nicht im Amt bleiben, und Frau Beck hatte damit völlig recht.
 = 열 달 동안 침묵한 국방장관은 자리에 남을 수 없어요. 그 점에서 벡 위원장 말이 전적으로 옳았어요.
@@ -119,8 +119,8 @@ LEA: Ich bekomme ihn nächstes Jahr auch, aber für Mädchen ist er freiwillig, 
 = 나도 내년에 받아. 여자는 자율인데, 뭐에 체크해야 할지 모르겠어.
 JAKOB: Was genau meinst du damit, dass du nicht weißt, was du ankreuzen sollst?
 = 뭐에 체크해야 할지 모르겠다는 게 정확히 무슨 뜻이야?
-LEA: Da steht die Frage „Sind Sie bereit, Wehrdienst zu leisten?", und Emma kreuzt nein an, während ihr Bruder ja angekreuzt hat.
-= 거기 "병역을 수행할 의향이 있습니까?"라는 질문이 있어. 엠마는 아니오에 체크하는데, 엠마 오빠는 예에 체크했어.
+LEA: Da steht die Frage „Sind Sie bereit, Wehrdienst zu leisten?", und Emma will nein ankreuzen, während ihr Bruder ja angekreuzt hat.
+= 거기 "병역을 수행할 의향이 있습니까?"라는 질문이 있어. 엠마는 아니오에 체크하겠다는데, 엠마 오빠는 예에 체크했어.
 JAKOB: Und wofür würdest du dich entscheiden, wenn du heute schon antworten müsstest?
 = 그럼 너는 오늘 당장 대답해야 한다면 어느 쪽을 고를 것 같아?
 LEA: Ich weiß es nicht, und deshalb frage ich dich, weil du doch auch für die Sicherheit dieses Landes arbeitest.
@@ -164,7 +164,7 @@ RENATE: Siehste, und jetzt esst ihr beide endlich, denn die Soljanka wartet nich
 #SECTION 위기 — DER BRIEF
 RENATE: Jakob, ich muss dir noch etwas geben, das ich viel zu lange für mich behalten habe.
 = 야콥, 너한테 줄 게 하나 더 있다. 너무 오래 나 혼자 갖고 있었어.
-JAKOB: Ist es noch ein Notizbuch, obwohl die blaue Keksdose doch längst leer ist?
+JAKOB: Ist es etwa noch ein Notizbuch, wo die blaue Keksdose doch längst leer ist?
 = 파란 과자 깡통은 진작 비었는데, 수첩이 또 있어요?
 RENATE: Es ist kein Notizbuch, sondern ein Brief, und er lag nicht in der Dose, sondern in meiner Bibel, weil da nie jemand sucht.
 = 수첩이 아니라 편지야. 깡통이 아니라 내 성경책 속에 있었어. 거긴 아무도 안 찾거든.
@@ -180,14 +180,14 @@ JAKOB: Den Namen, sagt er, also muss er ihn schon damals gekannt haben.
 = 그 이름이라니, 그럼 아버지는 그때 이미 알고 계셨던 게 틀림없네요.
 RENATE: Er wusste viel und hat nur nie etwas gesagt, also lies ihn bitte laut vor, denn ich habe ihn nie aufgemacht und will ihn auch hören.
 = 많은 걸 알았는데 아무 말도 안 했을 뿐이야. 그러니 소리 내서 읽어 다오. 난 한 번도 안 열어 봤고, 나도 듣고 싶구나.
-JAKOB: Du hast diesen Brief in achtzehn Jahren wirklich kein einziges Mal geöffnet?
-= 이 편지를 18년 동안 정말 한 번도 안 열어 보셨어요?
+JAKOB: Du hast diesen Brief in neunzehn Jahren wirklich kein einziges Mal geöffnet?
+= 이 편지를 19년 동안 정말 한 번도 안 열어 보셨어요?
 RENATE: Er war an dich gerichtet, und auch eine alte Frau aus Lichtenberg hat ihre Prinzipien.
 = 너한테 쓴 거잖아. 리히텐베르크 할망구한테도 원칙이라는 게 있다.
 JAKOB: „Lieber Jakob, wenn du das liest, ist SPREE aufgetaucht, und du hast nicht aufgehört, was mich freut und mir zugleich Angst macht."
 = "사랑하는 야콥. 네가 이걸 읽는다면 SPREE가 나타났고 너는 멈추지 않았다는 뜻이겠지. 그게 기쁘기도 하고 동시에 두렵기도 하다."
-LEA: Er hat dich wirklich gut gekannt, obwohl du damals noch ein Kind warst.
-= 그때 아빠는 아직 어렸는데도, 할아버지는 아빠를 정말 잘 알았네.
+LEA: Er hat dich wirklich gut gekannt, Papa, und zwar viel besser, als du immer geglaubt hast.
+= 할아버지는 아빠를 정말 잘 알았네. 아빠가 늘 생각했던 것보다 훨씬 더.
 JAKOB: „Du warst sieben, als die Mauer fiel, und deine Mutter sagt, dass du mich an diesem Abend gesucht hast, aber ich war nicht da, und ich will dir sagen, warum."
 = "장벽이 무너질 때 너는 일곱 살이었고, 엄마 말로는 그날 저녁 네가 나를 찾았다더구나. 하지만 나는 거기 없었고, 왜 그랬는지 말해 주고 싶다."
 RENATE: Lies weiter, Jakob, und hör jetzt bloß nicht auf.
@@ -214,8 +214,8 @@ JAKOB: „Im Januar habe ich den Karton SPREE herausgeholt, nicht weil Kranz wic
 = "1월에 나는 SPREE 상자를 빼냈다. 크란츠가 중요해서가 아니라, 언젠가 그걸로 GÄRTNER를 찾을 수 있기 때문이었다."
 JAKOB: „Ich habe Angst vor dieser Frau gehabt, Jakob, denn sie war jung, freundlich und klüger als alle Offiziere, und sie brachte immer Blumen mit."
 = "나는 그 여자가 무서웠다, 야콥. 젊고, 친절하고, 어느 장교보다도 똑똑했지. 그리고 늘 꽃을 들고 왔다."
-RENATE: Blumen hat sie mir auch gebracht, vor drei Wochen, und zwar mit genau diesem Lächeln.
-= 나한테도 꽃을 가져왔지. 3주 전에, 바로 그 미소를 지으면서.
+RENATE: Blumen hat sie mir auch gebracht, vor gut zwei Wochen, und zwar mit genau diesem Lächeln.
+= 나한테도 꽃을 가져왔지. 2주쯤 전에, 바로 그 미소를 지으면서.
 JAKOB: „Ich war ein kleiner Mann in einem schlechten Staat und habe vieles falsch gemacht, aber ich habe das Papier nie belogen."
 = "나는 나쁜 국가의 작은 사람이었고 잘못한 것도 많다. 하지만 종이에게 거짓말을 한 적은 없다."
 JAKOB: „Eine Akte ohne Nummer ist eine Akte, die jemand verstecken will. Gib ihr eine Nummer."
@@ -274,6 +274,6 @@ MIRA: Das ist leider noch nicht alles, denn die Überschrift ist bei allen drei 
 JAKOB: Dann lies sie mir bitte vor, ganz genau so, wie sie dort steht.
 = 그럼 거기 적힌 그대로 정확히 읽어 줘.
 MIRA: Die Überschrift lautet: „Stasi-Sohn jagt Minister."
-= 제목은 이거야. "슈타지의 아들이 장관을 사냥하다."
+= 제목은 이거야. "슈타지의 아들이 장관을 쫓는다."
 #NEXT
 4부 11화 — «Reichstag»(의사당) — 금요일 아침, 모든 신문이 "슈타지의 아들"을 이야기한다. 통제위원회 공개 청문회에서 크란츠의 증언, 필적 감정, 찢긴 문서 조각, 카트린의 증언, 로트의 서면 진술이 차례로 이어지고, 자이들리츠는 끝까지 침착하게 반박한다. 마지막 증인으로 선 야콥은 아버지의 수첩과 편지를 읽는다.

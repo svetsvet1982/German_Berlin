@@ -37,8 +37,8 @@ KATRIN: Und wie geht es seiner Tochter? Sie muss doch vollkommen fertig sein.
 = 딸은 어때? 완전히 지쳐 있겠다.
 JAKOB: Wiebke hat mich im Flur angeschrien und gesagt, dass wir ihren Vater kaputtgemacht haben.
 = 비프케가 복도에서 나한테 소리를 지르면서, 우리가 자기 아빠를 망가뜨렸대.
-KATRIN: Wir? Sie weiß doch gar nicht, wer du in Wirklichkeit bist und für wen du arbeitest.
-= 우리가? 그 사람은 네가 진짜로 누군지, 누구를 위해 일하는지도 모르잖아.
+KATRIN: Wir? Sie ahnt doch höchstens, wer du in Wirklichkeit bist, aber sie weiß nicht, für wen du arbeitest.
+= 우리가? 그 사람은 네가 진짜로 누군지 기껏해야 짐작만 하지, 누구를 위해 일하는지는 모르잖아.
 JAKOB: Für sie bin ich der Neue, der ihrem Vater zu viele Fragen gestellt hat, und das reicht völlig.
 = 그 사람한테 난 자기 아빠한테 질문을 너무 많이 한 신입이야. 그거면 충분하지.
 BARKEEPER: Hier sind Ihre zwei Kaffee, schwarz. Wenn Sie doch Zucker wollen, der steht dort drüben.
@@ -82,7 +82,7 @@ KATRIN: Und der ganze Saal hat gehört, dass du Feldmanns Krawatte hässlich fin
 = 그래서 강당 전체가 네가 펠트만 넥타이를 못생겼다고 생각한다는 걸 들었지.
 JAKOB: Und du hast danach zu mir gesagt: „Jakob, das war ganz leise laut."
 = 그리고 넌 그다음에 나한테 그랬어. "야콥, 그거 아주 조용히 시끄러웠어."
-KATRIN: Ganz leise laut. Inzwischen sagt sogar Lea das, wenn jemand sich blamiert.
+KATRIN: Ganz leise laut. Inzwischen sagt sogar Lea das, wenn sich jemand blamiert.
 = 아주 조용히 시끄럽게. 이제는 레아도 누가 망신당하면 그 말을 써.
 JAKOB: Sie hat es gestern am Telefon gesagt, als sie mir von ihrem Mathelehrer erzählt hat.
 = 어제 전화로 수학 선생님 얘기를 하면서 그 말을 하더라.
@@ -115,7 +115,7 @@ KATRIN: Du fragst schon wieder um Erlaubnis, und das macht mich ehrlich gesagt n
 = 너 또 허락을 구하네. 솔직히 그러니까 긴장돼.
 JAKOB: Glaubst du wirklich, dass Harmsen der Täter ist und die Pläne verkauft hat?
 = 너 정말 하름센이 범인이고 설계도를 팔았다고 생각해?
-KATRIN: Die Daten sprechen dafür: sein Login, seine Version vom Köder und auch sein Motiv.
+KATRIN: Die Daten sprechen dafür: sein Login, seine Köderversion und auch sein Motiv.
 = 데이터가 그렇게 말해. 그 사람 로그인, 그 사람 미끼 판본, 그리고 동기까지.
 JAKOB: Ich habe dich nicht nach den Daten gefragt, sondern danach, was du persönlich glaubst.
 = 데이터를 물은 게 아니야. 네가 개인적으로 뭘 믿는지 물은 거야.
@@ -126,7 +126,7 @@ JAKOB: Seit ich mit einem Mann auf seinem alten Boot gesessen und Grog getrunken
 KATRIN: Du magst ihn wirklich, das merkt man an jedem Wort, das du über ihn sagst.
 = 너 그 사람 정말 좋아하는구나. 그 사람 얘기할 때 한 마디 한 마디에서 티가 나.
 JAKOB: Ja, denn er hat mir in zwei Wochen mehr über Schiffe erklärt als die TU in fünf Jahren.
-= 응. 2주 동안 공대가 5년 동안 가르쳐 준 것보다 배에 대해 더 많이 알려 줬거든.
+= 응. 공대가 5년 동안 가르쳐 준 것보다 배에 대해 더 많은 걸 2주 만에 알려 줬거든.
 KATRIN: Aber auch Menschen, die man mag, können schwere Fehler machen, das weißt du doch.
 = 그래도 좋아하는 사람도 큰 실수를 할 수 있어. 너도 알잖아.
 JAKOB: Das weiß ich besser als jeder andere, denn im Archiv liegen nur Fehler von Menschen, die irgendjemand mochte.
@@ -134,7 +134,7 @@ JAKOB: Das weiß ich besser als jeder andere, denn im Archiv liegen nur Fehler v
 KATRIN: Und was glaubst du selbst, wenn du ganz ehrlich zu dir bist?
 = 그럼 네 자신한테 아주 솔직해지면, 넌 뭘 믿는데?
 JAKOB: Ich glaube, dass die Beweise viel zu sauber sind, fast wie in einem schlechten Film.
-= 증거가 너무 깔끔하다고 생각해. 거의 형편없는 영화에서처럼.
+= 증거가 너무 깔끔하다고 생각해. 꼭 형편없는 영화처럼.
 KATRIN: Manchmal ist die Wahrheit eben einfach, auch wenn uns das nicht gefällt.
 = 가끔은 진실이 그냥 단순한 거야. 우리 마음에 안 들더라도.
 JAKOB: Genau das hat Feldmann auch gesagt, an dem Tag, als der Karton verschwunden ist.
@@ -150,13 +150,13 @@ JAKOB: Der Gärtner ist auch in Hamburg, denn die Blume im Forum ist genau diese
 KATRIN: Eine Blume ist doch nur ein Symbol, und jeder kann so ein Symbol benutzen.
 = 꽃은 그냥 기호일 뿐이야. 누구나 그런 기호를 쓸 수 있어.
 JAKOB: Jeder kann sie benutzen, ja, aber nicht jeder weiß, wofür sie eigentlich steht.
-= 그래, 누구나 쓸 수 있지. 하지만 그게 원래 뭘 뜻하는지는 아무나 모르지.
+= 그래, 누구나 쓸 수 있지. 하지만 그게 원래 뭘 뜻하는지 아무나 아는 건 아니야.
 BARKEEPER: Darf ich Ihnen noch zwei Kaffee bringen, oder darf es jetzt etwas Stärkeres sein?
 = 커피 두 잔 더 갖다 드릴까요, 아니면 이제 좀 센 걸로 드릴까요?
 KATRIN: Für mich bitte nur ein Glas Wasser, sonst kann ich gar nicht mehr schlafen.
 = 저는 물 한 잔만 주세요. 안 그러면 아예 못 잘 것 같아요.
-JAKOB: Und für mich bitte noch einen Kaffee, auch wenn das vernünftig klingt.
-= 저는 커피 한 잔 더 주세요. 그게 현명하게 들리진 않겠지만요.
+JAKOB: Und für mich bitte noch einen Kaffee, auch wenn das nicht besonders vernünftig klingt.
+= 저는 커피 한 잔 더 주세요. 별로 현명하게 들리진 않겠지만요.
 BARKEEPER: Kaffee um Mitternacht? Sie haben wohl ein schweres Gewissen, junger Mann.
 = 자정에 커피라니요? 양심에 뭐가 걸리시나 봐요, 젊은 양반.
 JAKOB: Kein schweres Gewissen, sondern nur eine sehr schwere Woche.
@@ -181,7 +181,7 @@ JAKOB: Er hätte sofort gemerkt, dass in seiner Version ein einziger Wert falsch
 KATRIN: Natürlich hätte er das gemerkt. Achtunddreißig Komma sieben an der Ringnaht sieben? Die Naht hat er doch selbst berechnet.
 = 당연히 알아챘겠지. 7번 원주 이음부에 38.7? 그 이음부는 그 사람이 직접 계산한 거잖아.
 JAKOB: Achtunddreißig Komma sieben… ja, genau das wäre ihm sofort aufgefallen.
-= 38.7… 그래, 바로 그게 그 사람 눈에 바로 띄었겠지.
+= 38.7… 그래, 바로 그게 그 사람 눈에 금방 띄었겠지.
 KATRIN: Wenn ein Wert nur ein Zehntel daneben ist, schaut er zweimal hin, und Sveta hätte es auch sofort gesehen.
 = 수치가 0.1만 틀려도 그 사람은 두 번 들여다봐. 스베타도 바로 봤을 거고.
 JAKOB: Wahrscheinlich hast du recht, denn die beiden sehen solche Fehler schneller als jeder Computer auf der ganzen Werft.
@@ -243,8 +243,8 @@ JAKOB: Weißt du eigentlich, was nach all den Jahren für mich das Schlimmste an
 = 그 많은 세월이 지나고 보니 기록보관소 일에서 나한테 제일 끔찍한 게 뭔지 알아?
 KATRIN: Der Staub, oder vielleicht die Kälte im Keller im Winter, wenn die Heizung wieder einmal kaputt ist?
 = 먼지? 아니면 난방이 또 고장 났을 때 겨울 지하실의 추위?
-JAKOB: Nein, sondern wenn man eine Akte aufmacht, schon weiß, was drinsteht, und trotzdem weiterlesen muss.
-= 아니. 파일을 열었는데 뭐가 적혀 있는지 이미 알면서도 계속 읽어야 할 때야.
+JAKOB: Nein. Das Schlimmste ist, wenn man eine Akte aufmacht, schon weiß, was drinsteht, und trotzdem weiterlesen muss.
+= 아니. 제일 끔찍한 건 파일을 열었는데 뭐가 적혀 있는지 이미 알면서도 계속 읽어야 할 때야.
 KATRIN: Und was machst du jetzt mit dieser Akte? Liest du weiter, obwohl du schon ahnst, was am Ende steht?
 = 그래서 이제 그 파일을 어떻게 할 건데? 끝에 뭐가 적혀 있을지 이미 짐작하면서도 계속 읽을 거야?
 JAKOB: Ich bin Archivar, Katrin, und ich lese immer bis zur letzten Seite, das weißt du besser als jeder andere.
@@ -257,8 +257,8 @@ KATRIN: Du warst immer der Ehrlichere von uns beiden, das wusste ich schon im er
 = 우리 둘 중엔 늘 네가 더 정직했어. 첫 달에 이미 알았어.
 JAKOB: Nein, ich war nicht ehrlicher, sondern nur der Langsamere von uns beiden.
 = 아니, 더 정직했던 게 아니라 우리 중에 더 느렸을 뿐이야.
-KATRIN: Morgen um acht Uhr ist auf der Werft die Teambesprechung, das weißt du hoffentlich.
-= 내일 여덟 시에 조선소에서 팀 회의 있어. 알고 있길 바라.
+KATRIN: Morgen um zehn Uhr ist auf der Werft die Teambesprechung, das weißt du hoffentlich.
+= 내일 열 시에 조선소에서 팀 회의 있어. 알고 있길 바라.
 JAKOB: Ich weiß. Dann sitzen dort Frau Lorenz und Herr Wendt, zwei Fremde an einem Tisch.
 = 알아. 그럼 거기 로렌츠 씨와 벤트 씨가 앉아 있겠지. 한 테이블의 낯선 사람 둘.
 KATRIN: Zwei Fremde an einem Tisch… das können wir inzwischen erschreckend gut.

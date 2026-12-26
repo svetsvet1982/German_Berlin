@@ -75,8 +75,8 @@ JAKOB: Und vielleicht auch ein paar Drohnen, die über uns kreisen, ohne dass wi
 = 그리고 우리가 눈치 못 채게 머리 위를 맴도는 드론도 몇 대 있겠죠.
 KRANZ: Auch Drohnen, ja. Lassen Sie uns ein Stück gehen, denn auf der alten Landebahn redet es sich leichter.
 = 드론도 있겠죠. 좀 걸읍시다. 옛 활주로 위에선 말이 더 잘 나오거든요.
-JAKOB: Sie haben im Mai angerufen, als ich in Wien war, und danach kam vier Monate lang nichts mehr – warum ausgerechnet jetzt?
-= 5월에 제가 빈에 있을 때 전화하시고는 넉 달 동안 아무 연락이 없었어요. 왜 하필 지금이죠?
+JAKOB: Sie haben im Mai angerufen, als ich in Wien war, und danach kam mehr als drei Monate lang nichts mehr – warum ausgerechnet jetzt?
+= 5월에 제가 빈에 있을 때 전화하시고는 석 달 넘게 아무 연락이 없었어요. 왜 하필 지금이죠?
 KRANZ: Weil ich im Mai noch geglaubt habe, ich könnte das allein regeln, und inzwischen weiß ich, dass ich mich geirrt habe.
 = 5월만 해도 혼자 처리할 수 있다고 믿었거든요. 이제는 제가 틀렸다는 걸 알아요.
 JAKOB: Was genau wollten Sie denn allein regeln, ohne jemanden einzuweihen?
@@ -110,7 +110,7 @@ AYLIN: Er spielt mit dir, Jakob; lass ihn reden, aber glaub ihm nichts, was du s
 JAKOB: Dann fangen Sie bitte ganz am Anfang an, Herr Minister, in Leipzig im Jahr 1983.
 = 그럼 맨 처음부터 시작하시죠, 장관님. 1983년 라이프치히에서요.
 #SECTION 전개 2 — LEIPZIG 1983
-KRANZ: Ich war damals zweiundzwanzig und studierte im dritten Jahr Wirtschaftswissenschaften an der Karl-Marx-Universität.
+KRANZ: Ich war damals zweiundzwanzig und studierte im dritten Studienjahr Wirtschaftswissenschaften an der Karl-Marx-Universität.
 = 저는 그때 스물두 살이었고, 카를 마르크스 대학에서 경제학을 공부하는 3학년이었어요.
 JAKOB: Waren Sie ein guter Student, oder gehörten Sie eher zu denen, die nur das Nötigste getan haben?
 = 좋은 학생이셨나요, 아니면 꼭 필요한 것만 하는 쪽이셨나요?
@@ -158,7 +158,7 @@ KRANZ: Sie kennen meine Akte besser als ich; zwei Jahre lang habe ich ihnen nur 
 = 제 파일을 저보다 더 잘 아시는군요. 2년 동안 세미나 뒷얘기만 넘기다가, 더는 안 하겠다고 말했어요.
 JAKOB: Und das ging einfach so, ohne dass man Sie dafür bestraft hat?
 = 그게 아무 처벌 없이 그냥 됐어요?
-KRANZ: Nichts ging einfach so: Ich habe die Stelle im Außenhandel nicht bekommen und bin bis zur Wende Lehrer an einer Berufsschule geworden.
+KRANZ: Nichts ging einfach so: Ich habe die Stelle im Außenhandel nicht bekommen und war bis zur Wende Lehrer an einer Berufsschule.
 = 그냥 된 건 하나도 없었어요. 대외무역 자리는 못 받았고, 장벽이 무너질 때까지 직업학교 교사로 지냈죠.
 JAKOB: Das war also die Strafe dafür, dass Sie sich verweigert hatten.
 = 그러니까 그게 거부한 대가로 받은 처벌이었군요.
@@ -239,8 +239,8 @@ JAKOB: Das ist wieder keine Antwort, Herr Minister, sondern nur eine Feststellun
 = 그것도 대답이 아니에요, 장관님. 그냥 사실 확인일 뿐이죠.
 KRANZ: Sie sagen das heute schon zum zweiten Mal; ich bin noch nicht so weit, also geben Sie mir bitte etwas Zeit.
 = 오늘만 벌써 두 번째 그 말씀을 하시네요. 아직 마음의 준비가 안 됐어요. 그러니 시간을 좀 주세요.
-JAKOB: Zeit ist leider das Einzige, was wir nicht haben, denn bis zur Kabinettssitzung bleiben nur noch neunzehn Tage.
-= 아쉽게도 시간은 우리한테 없는 유일한 거예요. 내각 회의까지 19일밖에 안 남았거든요.
+JAKOB: Zeit ist leider das Einzige, was wir nicht haben, denn bis zur Kabinettssitzung bleiben nur noch zwanzig Tage.
+= 아쉽게도 시간은 우리한테 없는 유일한 거예요. 내각 회의까지 20일밖에 안 남았거든요.
 #SECTION 결말 — DER NAME
 AYLIN: Jakob, auf dem Columbiadamm fährt ein Auto sehr langsam vorbei; es ist noch kein Regen, aber du solltest dich beeilen.
 = 야콥, 콜룸비아담에 차 한 대가 아주 천천히 지나가고 있어. 아직 "비"는 아닌데 서두르는 게 좋겠어.

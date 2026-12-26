@@ -7,7 +7,7 @@ place_ko: 보호 시설 면회실의 마흔다섯 분
 setting: 2027년 5월 24일(월) 오전, 빈 교외 DSN 보호 시설의 면회실
 level: B2
 #CAST
-JAKOB | BfV 파견 요원 · 맞교환 협상 동행자 · 44세
+JAKOB | BND 기록 담당자 · BfV 파견 · 맞교환 협상 동행자 · 44세
 KATRIN | 맞교환 대상 · 前 BND 기록 담당자 · 39세
 THERESA | 오스트리아 DSN 수사관 · Mag. · 44세
 AYLIN | BfV 방첩부 팀장 (전화)
@@ -52,40 +52,40 @@ KATRIN: Sie sehen auch nicht besser aus, aber bitte setzen Sie sich, denn ich ha
 = 당신도 나아 보이진 않네요. 앉으세요. 드리려고 준비한 게 있어요.
 JAKOB: Frau Gruber hat mir schon erzählt, dass du die ganze Nacht an einem Brief geschrieben hast.
 = 네가 밤새 편지를 썼다고 그루버 씨가 벌써 얘기해 줬어.
-KATRIN: Es sind elf Seiten, alle mit der Hand geschrieben, und so viel habe ich seit der Schule nicht mehr mit der Hand geschrieben.
-= 열한 장이에요. 전부 손으로 썼어요. 학교 다닌 이후로 이렇게 많이 손으로 써 본 적이 없어요.
+KATRIN: Es sind elf Seiten, alle mit der Hand geschrieben, und so viel habe ich seit meiner Schulzeit nicht mehr auf einmal zu Papier gebracht.
+= 열한 장이에요. 전부 손으로 썼어요. 학교 다닐 때 이후로 한 번에 이렇게 많이 써 본 적이 없어요.
 JAKOB: Soll ich den Brief lieber später lesen, wenn ich allein bin und mir Zeit lassen kann?
 = 나중에 혼자 있을 때 천천히 읽는 게 나을까?
 KATRIN: Nein, lesen Sie ihn bitte jetzt und laut, denn ich möchte hören, wie es klingt, wenn jemand anders meine Wahrheit vorliest.
 = 아니요, 지금 소리 내서 읽어 주세요. 다른 사람이 내 진실을 읽으면 어떻게 들리는지 듣고 싶어요.
 #SECTION 전개 1 — DER BRIEF
-JAKOB: „Lieber Jakob, ich schreibe dir mit du, weil man auf Papier nicht lügen kann, zumindest ich kann es nicht."
+JAKOB: „Lieber Jakob, ich schreibe dir mit du, weil man auf Papier nicht lügen kann, zumindest ich kann es nicht.“
 = "야콥에게. du로 쓸게. 종이 위에서는 거짓말을 못 하니까. 적어도 나는 못 해."
 KATRIN: Lesen Sie bitte einfach weiter, ohne bei jedem Satz aufzuschauen.
 = 문장마다 고개 들지 말고 그냥 계속 읽어 주세요.
-JAKOB: „Im März 2016 habe ich im Keller angefangen, und drei Wochen später hat mich zum ersten Mal eine Stimme angerufen."
+JAKOB: „Im März 2016 habe ich im Keller angefangen, und drei Wochen später hat mich zum ersten Mal eine Stimme angerufen.“
 = "2016년 3월에 나는 지하 창고에서 일을 시작했어. 그리고 3주 뒤에 처음으로 어떤 목소리가 나한테 전화를 걸어 왔어."
-JAKOB: „Die Stimme kannte meinen Namen, meine private Telefonnummer und, was am schlimmsten war, die Akte meiner Mutter."
+JAKOB: „Die Stimme kannte meinen Namen, meine private Telefonnummer und, was am schlimmsten war, die Akte meiner Mutter.“
 = "그 목소리는 내 이름도, 개인 전화번호도, 그리고 가장 끔찍하게도 우리 엄마의 파일도 알고 있었어."
 KATRIN: Meine Mutter war zehn Jahre lang IM in Cottbus und hat in dieser Zeit über ihre eigenen Kollegen berichtet.
 = 우리 엄마는 코트부스에서 10년 동안 IM이었어요. 그동안 자기 동료들에 대해 보고했죠.
 JAKOB: Das weiß ich seit Hamburg, aber das ist doch kein Verbrechen, für das ausgerechnet du bezahlen musst.
 = 그건 함부르크 이후로 알고 있어. 하지만 그건 하필 네가 대가를 치러야 할 죄가 아니잖아.
 KATRIN: Für meine Mutter wäre es das Ende, denn sie ist dreiundsiebzig, singt im Kirchenchor, und dort weiß niemand etwas davon.
-= 엄마한테는 끝이에요. 일흔셋이고 교회 성가대에서 노래하는데, 거기선 아무도 그 일을 모르거든요.
-JAKOB: „Die Stimme sagte, die Akte meiner Mutter liege nicht im Archiv, sondern bei ihr, und zwar nur bei ihr."
+= 엄마한테는 끝장일 거예요. 일흔셋이고 교회 성가대에서 노래하는데, 거기선 아무도 그 일을 모르거든요.
+JAKOB: „Die Stimme sagte, die Akte meiner Mutter liege nicht im Archiv, sondern bei ihr, und zwar nur bei ihr.“
 = "그 목소리는 엄마 파일이 문서고가 아니라 자기한테 있다고 했어. 오직 자기한테만."
-JAKOB: Moment, schreibst du an dieser Stelle tatsächlich „bei ihr", also von einer Frau?
+JAKOB: Moment, schreibst du an dieser Stelle tatsächlich „bei ihr“, also von einer Frau?
 = 잠깐, 여기 정말 '그녀한테'라고 쓴 거야? 그러니까 여자라고?
 KATRIN: Lesen Sie bitte genau das, was da steht, und zwar nicht mehr und nicht weniger.
 = 거기 적힌 그대로 읽어 주세요. 더도 덜도 말고요.
-JAKOB: „Bei ihr" ist durchgestrichen worden, und darüber hast du mit kleinerer Schrift „bei der Stimme" geschrieben.
+JAKOB: „Bei ihr“ ist durchgestrichen worden, und darüber hast du mit kleinerer Schrift „bei der Stimme“ geschrieben.
 = '그녀한테'에 줄이 그어져 있고, 그 위에 더 작은 글씨로 '그 목소리한테'라고 써 놨네.
 KATRIN: Es war schon sehr spät in der Nacht, und ich war so müde, dass mir die Hand nicht mehr gehorcht hat.
 = 밤이 아주 늦었고, 손이 말을 안 들을 만큼 피곤했어요.
-JAKOB: „Am Anfang wollte die Stimme nur Kleinigkeiten wissen, zum Beispiel welche Bestände wir digitalisieren und wer im Keller arbeitet."
+JAKOB: „Am Anfang wollte die Stimme nur Kleinigkeiten wissen, zum Beispiel welche Bestände wir digitalisieren und wer im Keller arbeitet.“
 = "처음에 그 목소리는 사소한 것만 알고 싶어 했어. 예를 들면 우리가 어떤 문서를 디지털로 옮기는지, 지하 창고에서 누가 일하는지."
-JAKOB: „Dann kam die Sache mit Tim, der achtzigtausend Euro Schulden hatte, die plötzlich und ohne Erklärung verschwunden waren."
+JAKOB: „Dann kam die Sache mit Tim, der achtzigtausend Euro Schulden hatte, die plötzlich und ohne Erklärung verschwunden waren.“
 = "그다음엔 팀 일이 있었어. 팀은 8만 유로 빚이 있었는데, 그게 갑자기 아무 설명 없이 사라졌어."
 KATRIN: Ich habe nie um dieses Geld gebeten, die Stimme hat es einfach bezahlt, und von diesem Tag an gehörte ich ihr.
 = 저는 그 돈을 부탁한 적이 없어요. 그 목소리가 그냥 갚아 버렸고, 그날부터 저는 그 목소리의 것이 됐어요.
@@ -93,11 +93,11 @@ JAKOB: Weiß Tim eigentlich bis heute, wer damals seine Schulden bezahlt hat?
 = 팀은 그때 누가 자기 빚을 갚았는지 지금까지 알아?
 KATRIN: Er glaubt, dass es ein reicher Freund von mir aus Berlin gewesen sei, und er hat sich bei mir sogar dafür bedankt.
 = 베를린에 사는 제 돈 많은 친구가 갚아 준 줄 알아요. 저한테 고맙다고까지 했어요.
-JAKOB: „Danach wollte die Stimme Kopien, später Termine und am Ende sogar Zugangscodes." Ab hier wird deine Schrift auf einmal viel kleiner.
+JAKOB: „Danach wollte die Stimme Kopien, später Termine und am Ende sogar Zugangscodes.“ Ab hier wird deine Schrift auf einmal viel kleiner.
 = "그 뒤로 그 목소리는 사본을 원했고, 나중엔 일정을, 결국엔 출입 코드까지 원했어." 여기서부터 네 글씨가 갑자기 훨씬 작아지네.
 KATRIN: Das liegt daran, dass ich mich geschämt habe, und zwar sogar vor dem leeren Papier.
 = 부끄러웠으니까요. 빈 종이 앞에서조차요.
-JAKOB: „Zehn Jahre lang habe ich dir Kaffee gebracht, Jakob, und an manchen Tagen habe ich gleich danach mit der Stimme telefoniert."
+JAKOB: „Zehn Jahre lang habe ich dir Kaffee gebracht, Jakob, und an manchen Tagen habe ich gleich danach mit der Stimme telefoniert.“
 = "10년 동안 너한테 커피를 갖다줬어, 야콥. 그리고 어떤 날은 그 직후에 그 목소리와 통화했어."
 KATRIN: Regel zwanzig, nach der auch Archivare Kaffee brauchen, habe ich nur erfunden, um mich selbst zu belügen.
 = 기록관도 커피가 필요하다는 규칙 20은 저 자신을 속이려고 지어낸 거예요.
@@ -105,11 +105,11 @@ JAKOB: Das glaube ich nicht, denn ich bin sicher, dass du sie geschrieben hast, 
 = 난 그렇게 생각 안 해. 그건 그냥 사실이라서 네가 쓴 거라고 확신해.
 KATRIN: Lesen Sie jetzt bitte Seite sieben, denn ab dort wird es wirklich schwierig für mich.
 = 이제 7쪽을 읽어 주세요. 거기서부터 저한테 정말 힘들어져요.
-JAKOB: „Am neunten November habe ich zwanzig Minuten nach dem Fund die Stimme angerufen, und zwar von der Toilette im zweiten Stock aus."
+JAKOB: „Am neunten November habe ich zwanzig Minuten nach dem Fund die Stimme angerufen, und zwar von der Toilette im zweiten Stock aus.“
 = "11월 9일, 상자를 찾고 20분 뒤에 나는 그 목소리에 전화했어. 2층 화장실에서."
 JAKOB: Zwanzig Minuten also, während ich noch dabei war, sorgfältig unser Protokoll mit Fundort, Uhrzeit und Zustand zu schreiben.
 = 20분이라. 그때 난 아직 발견 장소, 시간, 상태를 적어 가며 꼼꼼하게 기록을 쓰고 있었는데.
-KATRIN: Und ich habe Sie dafür auch noch ausgelacht und „Herr Archivar" genannt, als wäre alles ganz harmlos.
+KATRIN: Und ich habe Sie dafür auch noch ausgelacht und „Herr Archivar“ genannt, als wäre alles ganz harmlos.
 = 그리고 저는 그걸로 당신을 놀리기까지 했죠. 아무 일도 아닌 것처럼 "기록관님"이라고 부르면서요.
 #SECTION 전개 2 — WAS SIE NICHT SCHREIBT
 JAKOB: Du hast elf Seiten geschrieben, Katrin, aber darin steht kein einziger Name, der uns wirklich weiterhilft.
@@ -146,21 +146,21 @@ KATRIN: Sie übertreiben wieder, so wie immer, wenn Sie eigentlich Angst haben u
 = 또 과장하시네요. 사실은 겁나면서 인정하기 싫을 때면 늘 그렇듯이요.
 JAKOB: Hast du letzte Nacht überhaupt ein bisschen geschlafen, oder hast du nur geschrieben?
 = 어젯밤에 잠은 좀 잤어? 아니면 쓰기만 했어?
-KATRIN: Ich habe zwei Stunden geschlafen, und die Wärterin hat mir Tee gebracht und auf sehr wienerische Art gesagt: „Schreiben hilft, Frau Lorenz."
+KATRIN: Ich habe zwei Stunden geschlafen, und die Wärterin hat mir Tee gebracht und auf sehr wienerische Art gesagt: „Schreiben hilft, Frau Lorenz.“
 = 두 시간 잤어요. 담당 직원이 차를 갖다주면서 아주 빈 사람답게 "쓰는 게 도움이 돼요, 로렌츠 씨"라고 했어요.
 JAKOB: Und hat das Schreiben dir tatsächlich ein bisschen geholfen?
 = 그래서 쓰는 게 정말 조금 도움이 됐어?
 KATRIN: Bis Seite zehn hat es geholfen, aber die elfte Seite habe ich viermal neu schreiben müssen.
 = 10쪽까지는 도움이 됐어요. 하지만 11쪽은 네 번이나 다시 써야 했어요.
-JAKOB: Ich habe keine Angst um mich, aber ich habe Reiters Video gesehen, sein graues Gesicht und das Fieber, das er seit Wochen hat.
-= 내가 겁나는 건 나 때문이 아니야. 라이터 영상을 봤어. 잿빛 얼굴이랑 몇 주째 계속된다는 열까지.
+JAKOB: Was du vorhin über meine Angst gesagt hast, stimmt nur halb: Um mich habe ich keine Angst, aber ich habe Reiters Video gesehen, sein graues Gesicht und das Fieber, das er seit Wochen hat.
+= 아까 내가 겁낸다고 했지. 반만 맞아. 내 걱정은 안 해. 하지만 라이터 영상을 봤어. 잿빛 얼굴이랑 몇 주째 계속된다는 열까지.
 KATRIN: Dann wissen Sie jetzt ja ziemlich genau, wie man dort lebt, wohin man mich bringen will.
 = 그럼 이제 저를 데려가려는 그곳에서 어떻게 사는지 꽤 정확히 아시겠네요.
 JAKOB: Genau deshalb will ich nicht, dass du dorthin gehst, egal was irgendjemand in Berlin unterschreibt.
 = 바로 그래서 네가 거기 가는 걸 원하지 않는 거야. 베를린에서 누가 무슨 서명을 하든.
 KATRIN: Und was ist mit Reiter? Wenn ich nicht gehe, bleibt er dort, also wollen Sie wirklich sein Leben gegen meins tauschen, Herr Wendland?
 = 그럼 라이터는요? 제가 안 가면 그 사람은 거기 남아요. 정말 그 사람 목숨이랑 제 목숨을 바꾸실 건가요, 벤틀란트 씨?
-JAKOB: Ich will überhaupt nichts tauschen, sondern ich will, dass am Ende ihr beide lebt.
+JAKOB: Ich will überhaupt nichts tauschen, sondern ich will, dass ihr beide am Ende lebt.
 = 난 아무것도 바꾸고 싶지 않아. 결국 너희 둘 다 살았으면 좋겠어.
 KATRIN: Das ist das Schöne an Ihnen, dass Sie immer noch glauben, eine ordentliche Akte könne die ganze Welt in Ordnung bringen.
 = 그게 당신의 좋은 점이에요. 아직도 서류만 제대로 정리하면 온 세상이 정리될 수 있다고 믿잖아요.
@@ -183,8 +183,8 @@ JAKOB: Und trotzdem hat irgendjemand am nächsten Morgen dieses Foto von ihr gem
 = 그런데도 다음 날 아침 누군가 레아 사진을 찍었지.
 KATRIN: Das lag daran, dass Dennis sie zwei Tage lang verfolgt hat, und nicht an mir, das schwöre ich dir, Jakob.
 = 그건 데니스가 이틀 동안 레아를 따라다녔기 때문이지, 나 때문이 아니야. 맹세해, 야콥.
-JAKOB: Hast du gemerkt, dass du gerade zum ersten Mal „dir" zu mir gesagt hast?
-= 방금 처음으로 나한테 '너'라고 한 거 알아?
+JAKOB: Hast du gemerkt, dass du gerade zum ersten Mal seit Hamburg „dir“ zu mir gesagt hast?
+= 방금 함부르크 이후 처음으로 나한테 반말한 거 알아?
 KATRIN: Das war nur ein Versehen, weil ich müde bin und nicht aufgepasst habe.
 = 그건 그냥 실수예요. 피곤해서 신경을 못 썼어요.
 JAKOB: Nein, das war das Erste, was du heute gesagt hast, ohne vorher darüber nachzudenken.
@@ -203,9 +203,9 @@ KATRIN: Weil du der einzige Mensch warst, der mir wirklich geglaubt hat, und die
 = 네가 나를 진짜로 믿어 준 유일한 사람이었으니까. 그 사람만은 절대 잃고 싶지 않았어.
 JAKOB: Du hast ihn aber trotzdem verloren, und zwar in Hamburg, mitten im Nebel an den Landungsbrücken.
 = 그래도 잃었잖아. 함부르크에서, 란둥스브뤼켄의 안개 한가운데서.
-KATRIN: Ich weiß, und deshalb habe ich damals Sie zu dir gesagt, damit es wenigstens schneller weh tut.
+KATRIN: Ich weiß, und deshalb habe ich damals Sie zu dir gesagt, damit es wenigstens schneller wehtut.
 = 알아. 그래서 그때 너한테 Sie라고 한 거야. 적어도 더 빨리 아프라고.
-JAKOB: Es hat aber nicht schneller weh getan, sondern nur viel länger, als du dir vorstellen kannst.
+JAKOB: Es hat aber nicht schneller wehgetan, sondern nur viel länger, als du dir vorstellen kannst.
 = 하지만 더 빨리 아프진 않았어. 네가 상상하는 것보다 훨씬 오래 아팠을 뿐이지.
 KATRIN: Ganz leise laut, Herr Archivar.
 = 아주 조용히 시끄럽게, 기록관님.
@@ -213,7 +213,7 @@ JAKOB: Ganz leise laut, Katrin.
 = 아주 조용히 시끄럽게, 카트린.
 KATRIN: Lea benutzt diesen Spruch inzwischen auch, oder? Du hast mir das einmal im Keller erzählt.
 = 레아도 이제 그 말 쓰지? 언젠가 지하 창고에서 네가 얘기해 줬잖아.
-JAKOB: Sie hat ihn mir letzte Woche geschrieben: „Ganz leise laut, Papa, und komm bitte heil zurück."
+JAKOB: Sie hat ihn mir letzte Woche geschrieben: „Ganz leise laut, Papa, und komm bitte heil zurück.“
 = 지난주에 나한테 이렇게 보냈어. "아주 조용히 시끄럽게, 아빠. 그리고 꼭 무사히 돌아와."
 KATRIN: Dann musst du auch heil zurückkommen, und das ist keine Bitte, sondern eine dienstliche Anweisung.
 = 그럼 무사히 돌아가야지. 이건 부탁이 아니라 업무 지시야.
@@ -225,7 +225,7 @@ JAKOB: Ich habe dir übrigens etwas mitgebracht, und Frau Gruber hat ausnahmswei
 = 그런데 너 주려고 가져온 게 있어. 그루버 씨가 예외적으로 줘도 된다고 허락했어.
 KATRIN: Was ist das denn, ist das etwa ein Becher aus Berlin?
 = 그게 뭐야? 설마 베를린에서 가져온 머그잔이야?
-JAKOB: Das ist dein Becher aus dem Keller, den Mertens die ganze Zeit aufbewahrt hat, und „Regel zwanzig" steht immer noch drauf.
+JAKOB: Das ist dein Becher aus dem Keller, den Mertens die ganze Zeit aufbewahrt hat, und „Regel zwanzig“ steht immer noch drauf.
 = 지하 창고에 있던 네 머그잔이야. 메르텐스가 그동안 내내 보관해 뒀어. '규칙 20'이 아직도 적혀 있어.
 KATRIN: Mertens, der Mann, der seit vierzig Jahren jeden Morgen pünktlich um sieben im Keller steht.
 = 메르텐스. 40년 동안 매일 아침 일곱 시 정각에 지하 창고에 서 있는 사람.
@@ -242,9 +242,9 @@ THERESA: Also gut, zwei Minuten, aber ich habe nichts gehört, und meine Uhr geh
 = 좋아요, 2분이에요. 하지만 저는 아무것도 못 들었고, 오늘따라 제 시계가 좀 느리네요.
 JAKOB: Katrin, ich verstehe, warum du den Namen nicht aufschreibst, aber ich kann sie nicht finden, wenn du mir überhaupt nichts gibst.
 = 카트린, 네가 왜 이름을 안 쓰는지 이해해. 하지만 네가 아무것도 안 주면 난 그 사람을 못 찾아.
-KATRIN: Hast du gerade „sie" gesagt, also eine Frau, und nicht mehr „die Stimme"?
+KATRIN: Hast du gerade „sie“ gesagt, also eine Frau, und nicht mehr „die Stimme“?
 = 너 방금 '그녀'라고 했지? '그 목소리'가 아니라 여자라고?
-JAKOB: Du hast „bei ihr" durchgestrichen, und in Hamburg hast du zu Sorin „Sagen Sie ihr…" gesagt, und als Archivar lese ich eben auch das, was durchgestrichen ist.
+JAKOB: Du hast „bei ihr“ durchgestrichen, und in Hamburg hast du zu Sorin „Sagen Sie ihr…“ gesagt, und als Archivar lese ich eben auch das, was durchgestrichen ist.
 = 넌 '그녀한테'를 지웠고, 함부르크에선 소린한테 "그녀에게 전하세요…"라고 했어. 기록관이니까 난 지워진 것도 읽어.
 KATRIN: Natürlich tust du das, denn du hast ja schon immer alles gelesen, sogar die Rückseiten.
 = 당연히 그렇겠지. 넌 늘 전부 읽었으니까. 뒷면까지.
@@ -259,13 +259,13 @@ KATRIN: Mit Datum und Uhrzeit, so wie du es immer machst?
 JAKOB: Mit Fundort, Uhrzeit und Zustand, so wie es sich für ein ordentliches Protokoll gehört.
 = 발견 장소, 시간, 상태까지. 제대로 된 기록이라면 그래야 하니까.
 KATRIN: Du bist wirklich unmöglich, weißt du das eigentlich?
-= 넌 정말 어쩔 수 없다. 그거 알기는 해?
+= 넌 정말 못 말려. 그거 알기는 해?
 THERESA: Es bleibt Ihnen nur noch eine Minute, dann muss ich die Tür wirklich schließen.
 = 이제 1분 남았어요. 그다음엔 정말 문을 닫아야 해요.
 KATRIN: Erinnerst du dich an den Februar 2019, als wir in das neue Haus an der Chausseestraße umgezogen sind?
 = 2019년 2월 기억나? 우리가 쇼세 거리 새 건물로 이사하던 때?
 JAKOB: Natürlich erinnere ich mich an den ersten Tag im neuen Gebäude mit den Reden, dem Sekt und dem Band, das man durchschneiden musste, aber was hat das damit zu tun?
-= 당연히 기억하지. 새 건물 첫날, 연설이랑 샴페인이랑 자르던 테이프까지. 그런데 그게 이거랑 무슨 상관이야?
+= 당연히 기억하지. 새 건물 첫날, 연설이랑 스파클링 와인이랑 자르던 테이프까지. 그런데 그게 이거랑 무슨 상관이야?
 KATRIN: Damals hast du in der Reihe gestanden, ganz hinten, weil du eigentlich gar nicht dabei sein wolltest.
 = 그때 너 줄에 서 있었잖아. 맨 뒤에. 사실 거기 있고 싶지도 않았으니까.
 JAKOB: Du weißt doch, dass ich solche Empfänge hasse und mich immer so weit hinten wie möglich verstecke.
@@ -277,6 +277,6 @@ THERESA: Die Zeit ist jetzt endgültig um, Herr Wendland, und es tut mir wirklic
 JAKOB: Katrin, sag mir nur noch, wer das gewesen ist.
 = 카트린, 그게 누구였는지만 말해 줘.
 KATRIN: Sie hat dir an deinem ersten Tag die Hand geschüttelt.
-= 그 사람은 네 첫날에 너랑 악수했어.
+= 그 여자는 네 첫날에 너랑 악수했어.
 #NEXT
 3부 9화 — «Die Donau bei Nacht»(밤의 도나우) — 사라졌던 브뤼크너의 흔적이 도나우 강의 화물선에서 잡힌다. 테레자와 아일린, 야콥은 한밤중 구출 작전에 나서고, 무전과 짧은 외침 속에서 늙은 소령을 빼낸다. 부상당한 브뤼크너가 야콥의 손에 쥐여 준 것은 1981년의 마이크로필름 한 통이다.

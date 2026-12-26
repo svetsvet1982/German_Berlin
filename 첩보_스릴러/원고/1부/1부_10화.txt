@@ -64,7 +64,7 @@ JAKOB: Wenn die Eigensicherung selbst kommt, dann ist die Lage wohl sehr ernst.
 HAAS: Ein Brand im Archiv eines Nachrichtendienstes ist immer ernst, und deshalb möchte ich Ihnen zuerst etwas zeigen.
 = 정보기관 기록고에 난 불은 언제나 심각하죠. 그래서 우선 뭘 좀 보여 드리고 싶어요.
 HAAS: Das ist die Überwachungskamera am Lieferanteneingang, und die Aufnahme ist von heute Nacht, zwei Uhr fünfzig.
-= 이건 납품 출입구 감시 카메라예요. 오늘 밤 두 시 오십 분에 찍힌 영상이고요.
+= 이건 납품 출입구 감시 카메라예요. 오늘 새벽 두 시 오십 분에 찍힌 영상이고요.
 KATRIN: Aber das ist ja fast noch ein Kind, mit einer Kapuze und einem großen Rucksack.
 = 하지만 거의 애잖아요. 후드를 쓰고 큰 배낭을 멘.
 HAAS: Er ist kein Kind, sondern heißt Dennis, ist neunzehn Jahre alt und kommt aus Marzahn, und die Polizei hat ihn um sechs festgenommen.
@@ -76,12 +76,12 @@ HAAS: Das steht in Ihrem Bericht, ja, und damals hat er behauptet, dass er nur F
 JAKOB: Er hat damals zweihundert Euro über Telegram bekommen und wusste nicht einmal, für wen er arbeitet.
 = 그때 텔레그램으로 200유로를 받았는데, 자기가 누굴 위해 일하는지도 몰랐어요.
 HAAS: Heute Nacht hat er mehr bekommen, nämlich zweitausend Euro in Kryptowährung für ein einziges Feuer.
-= 오늘 밤엔 더 받았어요. 불 한 번에 암호화폐로 2천 유로를요.
+= 간밤엔 더 받았어요. 불 한 번에 암호화폐로 2천 유로를요.
 KATRIN: Er ist also ein Wegwerf-Agent, so wie in den Artikeln, die diese Journalistin gerade schreibt.
 = 그러니까 일회용 요원이네요. 그 기자가 요즘 쓰는 기사에 나오는 것처럼요.
 HAAS: Welche Journalistin meinen Sie, Frau Lorenz? Kennen Sie diese Frau persönlich?
 = 어느 기자를 말하는 거죠, 로렌츠 씨? 그 여자를 개인적으로 알아요?
-KATRIN: Nein, aber darüber steht doch in jeder Zeitung, dass russische Dienste junge Leute für kleine Jobs kaufen.
+KATRIN: Nein, aber es steht doch in jeder Zeitung, dass russische Dienste junge Leute für kleine Jobs kaufen.
 = 아니요. 하지만 러시아 정보기관이 젊은 애들을 사서 잡일을 시킨다는 얘긴 신문마다 나와요.
 HAAS: Vielleicht waren es Russen, vielleicht auch nicht, aber interessanter ist die Frage, wie er überhaupt ins Haus kam.
 = 러시아일 수도, 아닐 수도 있죠. 하지만 더 흥미로운 건 그가 애초에 어떻게 건물에 들어왔느냐예요.
@@ -92,7 +92,7 @@ HAAS: Richtig, und das System sagt uns, dass um zwei Uhr einundfünfzig dieser A
 KATRIN: Aber das ist ja meine Nummer, das ist mein eigener Ausweis!
 = 하지만 그건 제 번호잖아요. 제 출입증이에요!
 HAAS: Genau, und deshalb frage ich Sie: Wo war Ihr Ausweis heute Nacht, Frau Lorenz?
-= 바로 그거예요. 그래서 묻는 겁니다. 오늘 밤 당신 출입증은 어디 있었죠, 로렌츠 씨?
+= 바로 그거예요. 그래서 묻는 겁니다. 간밤에 당신 출입증은 어디 있었죠, 로렌츠 씨?
 KATRIN: Er war die ganze Nacht in meiner Tasche zu Hause in Moabit, und hier ist er, ich habe ihn dabei.
 = 밤새 모아비트 집 가방 안에 있었어요. 여기요, 지금 갖고 있어요.
 HAAS: Dann gibt es zwei Möglichkeiten: Entweder hat jemand den Ausweis kopiert, oder jemand hat ihn ausgeliehen.
@@ -158,7 +158,7 @@ HAAS: Ich denke im Moment noch gar nichts, Herr Wendland, sondern ich sammle nur
 = 저는 지금 아무것도 생각하지 않아요, 벤틀란트 씨. 정보를 모으고 있을 뿐이죠.
 HAAS: Dr. Feldmann, ich muss Ihnen leider mitteilen, dass der Präsident heute Morgen eine Entscheidung getroffen hat.
 = 펠트만 박사님, 유감스럽지만 원장님이 오늘 아침 결정을 내리셨다는 걸 전해 드려야겠습니다.
-FELDMANN: Ich ahne schon, was jetzt kommt, und ich kann es ihm nicht einmal übel nehmen.
+FELDMANN: Ich ahne schon, was jetzt kommt, und ich kann es ihm nicht einmal übelnehmen.
 = 무슨 말이 나올지 짐작이 가요. 원장님을 탓할 수도 없고요.
 HAAS: Sie sind ab sofort suspendiert, bis die Ermittlung vollständig abgeschlossen ist.
 = 조사가 완전히 끝날 때까지 지금부터 직무 정지입니다.
@@ -172,8 +172,8 @@ FELDMANN: Ich hätte Ihnen aber auch sagen sollen, dass wir nicht sicher sind, n
 = 하지만 이 말도 했어야 했어요. 우리도 안전하지 않다고, 여기 이 건물 안에서조차요.
 JAKOB: Was genau meinen Sie damit, Herr Dr. Feldmann? Bitte erklären Sie es mir.
 = 그게 정확히 무슨 뜻이죠, 펠트만 박사님? 설명해 주세요.
-FELDMANN: Fragen Sie sich einfach, wen ich am Dienstag als Ersten angerufen habe. Auf Wiedersehen.
-= 화요일에 내가 제일 먼저 누구한테 전화했는지 생각해 보세요. 안녕히 계세요.
+FELDMANN: Fragen Sie sich einfach, wen ich letzte Woche am Dienstag als Ersten angerufen habe. Auf Wiedersehen.
+= 지난주 화요일에 내가 제일 먼저 누구한테 전화했는지 생각해 보세요. 안녕히 계세요.
 #SECTION 위기 — VERDACHT
 HAAS: Frau Lorenz, ich muss Sie noch einige Minuten allein sprechen, deshalb warten Sie bitte draußen, Herr Wendland.
 = 로렌츠 씨, 몇 분만 따로 얘기해야겠어요. 그러니 벤틀란트 씨는 밖에서 기다려 주세요.
@@ -184,7 +184,7 @@ HAAS: Das ist keine Diskussion, Herr Wendland, sondern eine dienstliche Anweisun
 JAKOB: Dann sage ich jetzt etwas, bevor ich gehe: Katrin hat dieses Feuer ganz sicher nicht gelegt.
 = 그럼 나가기 전에 지금 말하겠습니다. 카트린은 절대로 이 불을 지르지 않았어요.
 HAAS: Woher wollen Sie das so genau wissen, wenn Sie heute Nacht selbst zu Hause waren?
-= 오늘 밤 당신도 집에 있었으면서, 그걸 어떻게 그렇게 정확히 압니까?
+= 간밤에 당신도 집에 있었으면서, 그걸 어떻게 그렇게 정확히 압니까?
 JAKOB: Ich kenne sie seit zehn Jahren, und sie ist jemand, der Akten rettet und nicht verbrennt.
 = 10년 동안 그녀를 알아 왔어요. 그녀는 파일을 살리는 사람이지, 태우는 사람이 아니에요.
 HAAS: Freundschaft ist leider kein Beweis, auch wenn sie schon zehn Jahre dauert.
@@ -211,12 +211,12 @@ HAAS: Vielleicht mache ich das, aber haben Sie die Kopie aus dem Schließfach ge
 = 어쩌면 그럴지도요. 그런데 사물함에서 사본을 꺼낸 게 당신인가요, 로렌츠 씨?
 JAKOB: Woher wissen Sie überhaupt von dem Schließfach? Davon habe ich Ihnen nichts erzählt.
 = 사물함 얘기는 대체 어떻게 아세요? 그건 말씀드린 적이 없는데요.
-HAAS: Sie haben gestern selbst eine Anzeige bei der Bahnpolizei gemacht, Herr Wendland, für Fach zweihundertsiebzehn.
+HAAS: Sie haben gestern selbst eine Anzeige bei der Bahnpolizei erstattet, Herr Wendland, für Fach zweihundertsiebzehn.
 = 어제 당신이 직접 철도 경찰에 신고하셨잖아요, 벤틀란트 씨. 217번 칸에 대해서요.
-JAKOB: Das Fach war leer, als Katrin es geöffnet hat, und sie hat es mir sofort geschrieben.
-= 카트린이 열었을 땐 칸이 비어 있었어요. 그리고 바로 저한테 문자를 보냈고요.
-HAAS: Ja, sie hat es Ihnen geschrieben, und das ist leider das Einzige, was wir sicher wissen.
-= 네, 그녀가 당신한테 문자를 보냈죠. 그리고 안타깝게도 그게 우리가 확실히 아는 유일한 사실이에요.
+JAKOB: Das Fach war leer, als Katrin es geöffnet hat, und sie hat mich sofort angerufen.
+= 카트린이 열었을 땐 칸이 비어 있었어요. 그리고 바로 저한테 전화했고요.
+HAAS: Ja, sie hat Sie angerufen, und das ist leider das Einzige, was wir sicher wissen.
+= 네, 그녀가 당신한테 전화했죠. 그리고 안타깝게도 그게 우리가 확실히 아는 유일한 사실이에요.
 KATRIN: Sie glauben also, dass ich lüge, obwohl Sie mich heute zum ersten Mal sehen.
 = 그러니까 오늘 저를 처음 보시면서도 제가 거짓말한다고 생각하시는군요.
 HAAS: Ich glaube gar nichts, aber sagen Sie mir bitte: Wer kannte die Kombination für das Schließfach?
@@ -256,12 +256,12 @@ JAKOB: Du hast die Kopie gemacht, und ohne dich hätten wir von Anfang an gar ni
 = 네가 사본을 만들었잖아. 너 없었으면 우린 처음부터 아무것도 없었을 거야.
 KATRIN: Und jetzt haben wir trotzdem nichts mehr, denn Karta ist verbrannt, und die Kopie ist verschwunden.
 = 그런데 지금도 결국 아무것도 없어. 카르타는 타 버렸고 사본도 사라졌잖아.
-JAKOB: Wir haben nicht nichts, sondern eine Frage: Wen hat Feldmann am Dienstag als Ersten angerufen?
-= 아무것도 없는 게 아니야. 질문이 하나 있잖아. 화요일에 펠트만이 제일 먼저 전화한 사람이 누구지?
+JAKOB: Wir haben nicht nichts, sondern eine Frage: Wen hat Feldmann letzte Woche am Dienstag als Ersten angerufen?
+= 아무것도 없는 게 아니야. 질문이 하나 있잖아. 지난주 화요일에 펠트만이 제일 먼저 전화한 사람이 누구지?
 KATRIN: Das Kanzleramt, und eine Stunde später hat Seidlitz dich angerufen, wenn ich mich richtig erinnere.
 = 총리실이지. 그리고 내 기억이 맞다면 한 시간 뒤에 자이들리츠가 너한테 전화했잖아.
-JAKOB: Ja, am Dienstag war sie sehr freundlich und hat gesagt, dass die neue Reform Leute wie mich schützen soll.
-= 응, 화요일에 아주 친절했어. 새 개혁안이 나 같은 사람을 지키려는 거라고 했지.
+JAKOB: Ja, an dem Tag war sie sehr freundlich und hat gesagt, dass die neue Reform Leute wie mich schützen soll.
+= 응, 그날 아주 친절했어. 새 개혁안이 나 같은 사람을 지키려는 거라고 했지.
 KATRIN: Na dann, vielleicht schützt sie dich ja wirklich, wenn es darauf ankommt.
 = 그래, 그럼. 정말 중요한 순간이 오면 지켜 줄지도 모르지.
 JAKOB: Mein Telefon klingelt schon wieder, und es ist wieder eine unbekannte Nummer.
@@ -278,7 +278,7 @@ BRÜCKNER: Ich bin einundachtzig und lege keine Feuer mehr, aber ich sehe noch s
 = 난 여든하나라 이제 불은 안 질러요. 하지만 누가 지르는지는 아직 아주 잘 보이지.
 JAKOB: Dann sagen Sie es mir doch einfach: Wer war es, wenn Sie es so genau wissen?
 = 그럼 그냥 말해 보세요. 그렇게 잘 아신다면 누구였어요?
-BRÜCKNER: Nicht am Telefon, aber ich habe etwas, das Sie suchen, denn Ihre Akte hat eine Lücke, nicht wahr?
+BRÜCKNER: Nicht am Telefon, aber ich habe etwas, das Sie suchen, denn Ihre Akte hat eine Lücke, habe ich recht?
 = 전화로는 안 돼요. 하지만 당신이 찾는 게 내게 있어요. 당신 파일에 빈 곳이 있죠, 그렇죠?
 JAKOB: Nach Seite sechsundvierzig kommt sofort Seite achtundvierzig, und Katrin hat das schon in der ersten Nacht bemerkt.
 = 46쪽 다음에 바로 48쪽이 나와요. 카트린이 첫날 밤에 이미 알아챘죠.

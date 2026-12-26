@@ -48,7 +48,7 @@ KATRIN: Und du klingst wie ein Mann, der große Angst hat und es nicht zugeben w
 = 그리고 넌 엄청 겁나면서도 그걸 인정하기 싫은 사람처럼 말하고.
 JAKOB: Ich habe keine Angst, ich bin nur vorsichtig, und das ist ein großer Unterschied.
 = 안 무서워. 그냥 조심하는 거야. 그건 큰 차이라고.
-KATRIN: Soll ich nicht lieber mitkommen? Ich könnte am Nebentisch sitzen und so tun, als ob ich lese.
+KATRIN: Soll ich nicht lieber mitkommen? Ich könnte am Nebentisch sitzen und so tun, als würde ich lesen.
 = 차라리 같이 갈까? 옆 테이블에 앉아서 책 읽는 척할 수 있어.
 JAKOB: Nein, denn wenn er dich dort sieht, bist du am Ende auch noch in Gefahr.
 = 아니. 그 사람이 거기서 널 보면 결국 너까지 위험해져.
@@ -83,12 +83,12 @@ ROTH: Ich lese sehr gern, zum Beispiel Personalakten, und Ihre Personalakte ist 
 = 저는 읽는 걸 아주 좋아해요. 예를 들면 인사 파일 같은 거요. 당신 파일은 정말 훌륭하더군요.
 JAKOB: Meine Personalakte liegt aber beim BND und nicht bei Ihnen im Ministerium.
 = 하지만 제 인사 파일은 BND에 있지, 당신네 국방부에 있지 않아요.
-ROTH: Berlin ist ein Dorf, Herr Wendland, und in einem Dorf reisen Papiere sehr schnell.
+ROTH: Berlin ist ein Dorf, Herr Wendland, und in einem Dorf machen Papiere sehr schnell die Runde.
 = 베를린은 작은 마을이에요, 벤틀란트 씨. 마을에선 서류가 아주 빨리 돌아다니죠.
 JAKOB: Dann sagen Sie mir bitte direkt, was Sie eigentlich von mir möchten.
 = 그럼 저한테 원하시는 게 뭔지 바로 말씀해 주세요.
 ROTH: Zuerst möchte ich Ihnen danken, weil Sie seit vierzehn Jahren sehr korrekt für unser Land arbeiten.
-= 우선 감사드리고 싶어요. 14년 동안 우리나라를 위해 아주 성실하게 일하셨으니까요.
+= 우선 감사드리고 싶어요. 14년째 우리나라를 위해 아주 성실하게 일하고 계시니까요.
 JAKOB: Vielen Dank, aber dafür hätten Sie mich nicht extra zu einem Kaffee einladen müssen.
 = 감사합니다. 하지만 그 말을 하려고 일부러 커피까지 사 주실 필요는 없었잖아요.
 ROTH: Da haben Sie recht, und deshalb möchte ich Ihnen heute etwas Konkretes vorschlagen.
@@ -126,8 +126,8 @@ JAKOB: Herr Roth, lassen Sie uns offen sprechen, denn es geht doch um den Karton
 = 로트 씨, 솔직하게 말하죠. "슈프레"라고 적힌 상자 때문이잖아요.
 ROTH: Ich weiß wirklich nicht, wovon Sie sprechen, denn ich spreche die ganze Zeit von Brüssel.
 = 정말 무슨 말씀인지 모르겠네요. 저는 계속 브뤼셀 얘기를 하고 있으니까요.
-JAKOB: Der Karton ist seit Mittwoch verschwunden, weil jemand ihn heimlich aus dem Magazin geholt hat.
-= 그 상자는 수요일부터 사라졌어요. 누군가 몰래 창고에서 가져갔으니까요.
+JAKOB: Der Karton ist seit letztem Mittwoch verschwunden, weil jemand ihn heimlich aus dem Magazin geholt hat.
+= 그 상자는 지난 수요일부터 사라졌어요. 누군가 몰래 창고에서 가져갔으니까요.
 ROTH: Wenn in Ihrem Archiv etwas fehlt, dann ist das ein Problem für Ihren Dienst und nicht für das Ministerium.
 = 당신네 기록보관소에서 뭔가 없어졌다면, 그건 당신네 기관 문제지 국방부 문제가 아니에요.
 JAKOB: Und trotzdem sitzen Sie hier vor mir und bieten mir eine Stelle in Brüssel an.
@@ -162,7 +162,7 @@ JAKOB: Ich habe weder Russland noch sonst irgendjemandem auch nur ein einziges B
 = 저는 러시아에도, 다른 누구에게도 종이 한 장 넘긴 적이 없어요.
 ROTH: Das glaube ich Ihnen wirklich, aber ein Staatsanwalt glaubt vielleicht etwas ganz anderes.
 = 그 말은 정말 믿어요. 하지만 검사는 전혀 다르게 생각할지도 모르죠.
-JAKOB: Wenn ein Staatsanwalt so etwas behauptet, dann wäre das eine glatte Lüge.
+JAKOB: Wenn ein Staatsanwalt so etwas behaupten würde, dann wäre das eine glatte Lüge.
 = 검사가 그런 주장을 한다면 그건 새빨간 거짓말일 거예요.
 ROTH: Landesverrat ist ein hässliches Wort, und ich würde es nur ungern in der Zeitung über Sie lesen.
 = 국가반역죄는 흉한 단어예요. 신문에서 당신에 대해 그 단어를 읽고 싶진 않네요.
@@ -189,13 +189,13 @@ ROTH: Sagen Sie das nicht so schnell, denn Sie haben schließlich auch eine Fami
 = 그렇게 빨리 말하지 마세요. 당신한테도 결국 가족이 있잖아요.
 JAKOB: Meine Familie hat mit dieser ganzen Sache überhaupt nichts zu tun.
 = 제 가족은 이 일 전체와 아무 상관 없어요.
-ROTH: Ihre Tochter heißt Lea, nicht wahr, und sie ist sechzehn Jahre alt?
-= 따님 이름이 레아죠? 그리고 열여섯 살이고요.
+ROTH: Ihre Tochter heißt Lea, wenn ich mich nicht irre, und sie ist sechzehn Jahre alt?
+= 제가 틀리지 않았다면 따님 이름이 레아죠? 그리고 열여섯 살이고요.
 JAKOB: Woher kennen Sie den Namen meiner Tochter, und warum sprechen Sie über sie?
 = 제 딸 이름을 어떻게 아세요? 그리고 왜 제 딸 얘기를 하시는 거죠?
 ROTH: Ihre Tochter steht in Ihrer Personalakte, und das ist doch ganz normal.
 = 따님은 인사 파일에 적혀 있으니까요. 아주 평범한 일이잖아요.
-ROTH: Die Wilhelmine-Schule in Pankow ist übrigens sehr gut, und Lea spielt dort Basketball, oder?
+ROTH: Das Wilhelmine-Gymnasium in Pankow ist übrigens sehr gut, und Lea spielt dort Basketball, oder?
 = 그런데 판코의 빌헬미네 김나지움은 아주 좋은 학교죠. 레아가 거기서 농구 한다죠?
 JAKOB: Dass meine Tochter Basketball spielt, steht ganz sicher nicht in meiner Personalakte.
 = 제 딸이 농구를 한다는 건 분명히 제 인사 파일에 없는 내용이에요.

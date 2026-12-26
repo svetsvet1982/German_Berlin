@@ -27,8 +27,8 @@ GERDA: Ick mach gar nischt aus, weil ick genau wissen will, was die über meinen
 = 안 끌 거야. 저 사람들이 내 손님에 대해 뭐라고 떠드는지 똑똑히 알고 싶거든.
 JAKOB: Frau Pohl, es tut mir wirklich leid, dass ich Sie in diese Geschichte hineinziehe, obwohl Sie mich kaum kennen.
 = 폴 부인, 저를 잘 알지도 못하시는데 이런 일에 끌어들여서 정말 죄송합니다.
-GERDA: Frau Pohl? Junge, ich habe dir früher im Treppenhaus die Nase geputzt, also sag gefälligst Gerda zu mir.
-= 폴 부인? 얘야, 내가 옛날에 계단에서 네 코도 닦아 줬어. 그러니 그냥 게르다라고 불러.
+GERDA: Frau Pohl? Junge, ich habe dir früher, wenn deine Mutter dich sonntags zu mir mitgebracht hat, die Nase geputzt, also sag gefälligst Gerda zu mir.
+= 폴 부인? 얘야, 옛날에 네 엄마가 일요일마다 너를 데리고 오면 내가 네 코도 닦아 줬어. 그러니 그냥 게르다라고 불러.
 JAKOB: Trotzdem müssen Sie wissen, dass Sie großen Ärger bekommen, wenn man mich hier in Ihrer Wohnung findet.
 = 그래도 알고 계셔야 해요. 제가 이 집에서 발견되면 크게 곤란해지신다는 걸요.
 GERDA: Ärger hatte ich schon mit ganz anderen Leuten, und die hatten damals deutlich bessere Uniformen als die heutigen.
@@ -43,8 +43,8 @@ RENATE: Hast du dein Telefon wirklich ausgeschaltet, Jakob, und zwar so, dass es
 = 휴대폰 정말 껐니, 야콥? 아무도 위치를 못 찾게 완전히?
 JAKOB: Ich habe es ausgeschaltet, den Akku herausgenommen und die SIM-Karte in die Spree geworfen, genau so, wie Aylin es mir gesagt hat.
 = 껐고, 배터리도 뺐고, 유심은 슈프레 강에 던졌어요. 아일린이 말한 그대로요.
-RENATE: In die Spree, natürlich, denn bei dir endet am Ende ja doch jede Geschichte in der Spree.
-= 슈프레 강에, 당연하지. 너는 결국 모든 이야기가 슈프레 강에서 끝나는구나.
+RENATE: In die Spree, natürlich, denn bei dir landet früher oder später ja doch jede Geschichte in der Spree.
+= 슈프레 강에, 당연하지. 너는 어떤 이야기든 언젠가는 슈프레 강으로 흘러가는구나.
 RADIO: Kritiker sprechen vom ersten Einsatz der neuen aktiven Maßnahmen gegen einen deutschen Staatsbürger, was die Opposition scharf verurteilt.
 = 비판자들은 이번 일이 새 '능동적 조치'가 독일 시민을 상대로 처음 쓰인 사례라고 지적하고, 야당은 이를 강하게 규탄하고 있습니다.
 RADIO: Das Kanzleramt erklärte lediglich, man äußere sich grundsätzlich nicht zu laufenden Verfahren.
@@ -88,8 +88,8 @@ GERDA: Ich hatte jeden Tag Angst, aber Angst ist kein Grund, die Tür zuzumachen
 = 매일 무서웠어. 하지만 무섭다고 문을 닫을 이유는 안 되지. 네 아버지도 늘 바로 그렇게 말했어.
 JAKOB: Mein Vater hat das gesagt? Haben Sie ihn denn wirklich gut gekannt?
 = 제 아버지가 그런 말을 했어요? 아버지를 정말 잘 아셨어요?
-GERDA: Wir haben zwanzig Jahre im selben Haus in Lichtenberg gewohnt, und dass Günter nachts Kisten getragen hat, wussten dort eigentlich alle.
-= 리히텐베르크에서 20년을 같은 건물에 살았어. 귄터가 밤마다 상자를 나른 건 거기 사람들은 사실 다 알았지.
+GERDA: Bis 1979 haben wir in Lichtenberg Tür an Tür gewohnt, ich war auch danach jede Woche bei euch, und dass Günter nachts Kisten getragen hat, wussten im Haus eigentlich alle.
+= 1979년까지 리히텐베르크에서 바로 옆집에 살았고, 그 뒤에도 매주 너희 집에 갔어. 귄터가 밤마다 상자를 나른 건 그 건물 사람들은 사실 다 알았지.
 JAKOB: Alle wussten davon, und trotzdem hat niemand jemals etwas dazu gesagt?
 = 다들 알았는데도 아무도 그 얘기를 한 번도 안 했다고요?
 GERDA: Niemand, weil wir nicht wussten, ob er die Kisten für die Firma trägt oder gegen die Firma.
@@ -108,21 +108,21 @@ GERDA: Eine einzige Frage, meinetwegen, aber danach legst du dich hin und schlä
 = 하나만, 그래 좋아. 대신 그다음엔 누워서 몇 시간이라도 자는 거야.
 JAKOB: Wissen Sie, wo mein Vater in der Nacht vom neunten auf den zehnten November 1989 gewesen ist?
 = 1989년 11월 9일에서 10일로 넘어가는 밤에 아버지가 어디 계셨는지 아세요?
-GERDA: Das weiß ich nicht, aber ich weiß, dass deine Mutter bis zum Morgen am Fenster stand, also frag sie und nicht mich.
-= 그건 몰라. 하지만 네 엄마가 아침까지 창가에 서 있었다는 건 알아. 그러니 나 말고 엄마한테 물어봐.
+GERDA: Das weiß ich nicht, aber deine Mutter hat mir erzählt, dass sie bis zum Morgen am Fenster stand, also frag sie und nicht mich.
+= 그건 몰라. 하지만 네 엄마가 아침까지 창가에 서 있었다고 나한테 얘기한 적은 있어. 그러니 나 말고 엄마한테 물어봐.
 #SECTION 전개 2 — DER KANAL ÜBER DEN SCHULHOF
 LEA: Papa, bist du da drin? Gerda hat gesagt, dass ich dreimal kurz klopfen soll, damit du weißt, dass ich es bin.
 = 아빠, 안에 있어? 게르다 할머니가 나인 줄 알게 세 번 짧게 두드리라고 했어.
 JAKOB: Lea, was machst du denn hier, und vor allem, wer weiß alles, dass du gerade in Marzahn bist?
 = 레아, 여기서 뭐 하는 거야? 그리고 무엇보다, 너 지금 마르찬에 있는 거 누가 알아?
-LEA: Niemand weiß es, weil ich mit der S-Bahn bis Springpfuhl gefahren und dann zu Fuß gegangen bin, und mein Handy liegt bei Emma.
+LEA: Niemand weiß es, weil ich mit der S-Bahn bis Springpfuhl gefahren und dann zu Fuß gegangen bin, und mein Handy liegt bei Emma zu Hause.
 = 아무도 몰라. 슈프링프풀까지 에스반 타고 와서 걸어왔고, 내 휴대폰은 엠마네 두고 왔거든.
 EMMA: Guten Abend, Herr Wendland, ich bin Emma, und ich bin sozusagen… die Komplizin in diesem Plan.
 = 안녕하세요, 벤틀란트 아저씨. 저 엠마예요. 이 계획에서 말하자면… 공범이에요.
 JAKOB: Eine Komplizin, großartig, Sandra wird mich umbringen, sobald sie davon erfährt.
 = 공범이라, 훌륭하네. 산드라가 알게 되는 순간 날 죽이겠다.
-LEA: Mama weiß von nichts, weil sie glaubt, dass ich beim Training bin, also hör uns einfach zu, denn wir haben einen Plan.
-= 엄마는 아무것도 몰라. 내가 훈련 간 줄 알거든. 그러니까 그냥 들어 봐, 우리한테 계획이 있어.
+LEA: Mama weiß von nichts, weil sie glaubt, dass ich bei Emma für die Matheklausur lerne, also hör uns einfach zu, denn wir haben einen Plan.
+= 엄마는 아무것도 몰라. 내가 엠마네서 수학 시험공부 하는 줄 알거든. 그러니까 그냥 들어 봐, 우리한테 계획이 있어.
 JAKOB: Lea, das hier ist kein Schulprojekt, denn diese Leute löschen Computer aus der Ferne und schreiben Haftbefehle.
 = 레아, 이건 학교 과제가 아니야. 이 사람들은 멀리서 컴퓨터를 지우고 체포영장을 쓰는 사람들이라고.
 LEA: Genau deshalb benutzen wir weder Computer noch Handys, sondern nur Papier, so wie die Leute früher.
@@ -167,8 +167,8 @@ JAKOB: Das habe ich doch nur gemacht, weil ich damals furchtbare Angst um dich h
 = 그건 그때 아빠가 너 때문에 너무 무서워서 그런 것뿐이야.
 LEA: Ich weiß, und trotzdem hast du jeden Tag weitergemacht, und deshalb bin ich jetzt einmal dran.
 = 알아. 그래도 아빠는 매일 계속했잖아. 그러니까 이번엔 내 차례야.
-EMMA: Entschuldigung, aber wir müssen jetzt los, weil das Training um sechs zu Ende ist und meine Oma mit dem Abendbrot wartet.
-= 죄송한데 저희 이제 가야 해요. 훈련이 여섯 시에 끝나고, 할머니가 저녁 차려 놓고 기다리시거든요.
+EMMA: Entschuldigung, aber wir müssen jetzt los, weil meine Oma pünktlich um sechs das Abendbrot auf den Tisch stellt und sonst misstrauisch wird.
+= 죄송한데 저희 이제 가야 해요. 할머니가 여섯 시 정각에 저녁을 차리시는데, 늦으면 이상하게 생각하시거든요.
 JAKOB: Versprecht mir bitte nur eine Sache: Wenn euch jemand fragt, dann wisst ihr beide von nichts.
 = 딱 하나만 약속해 줘. 누가 물어보면 너희 둘 다 아무것도 모르는 거야.
 LEA: Was ich nicht weiß, kann ich auch nicht verraten, das hat Gerda mir vorhin schon ausführlich erklärt.
@@ -204,7 +204,7 @@ JAKOB: Ist er wirklich weg, oder wartet er noch unten im Treppenhaus?
 = 정말 갔어요? 아니면 아직 아래 계단에서 기다리고 있어요?
 GERDA: Er ist weg, aber er wird wiederkommen, denn diese Leute kommen erfahrungsgemäß immer wieder.
 = 갔어. 그래도 다시 올 거야. 내 경험으로는 그런 사람들은 늘 다시 오거든.
-JAKOB: Gerda, Ihnen ist schon klar, dass Sie gerade einen Polizisten ins Gesicht angelogen haben?
+JAKOB: Gerda, Ihnen ist schon klar, dass Sie gerade einem Polizisten mitten ins Gesicht gelogen haben?
 = 게르다, 방금 경찰 얼굴 보고 거짓말하신 거 알고 계시죠?
 GERDA: Ich habe einem Mann ohne Beschluss die Tür nicht aufgemacht, und das ist rechtlich gesehen ein großer Unterschied.
 = 난 영장 없는 남자한테 문을 안 열어 줬을 뿐이야. 법적으로 보면 그건 아주 큰 차이지.
@@ -239,13 +239,13 @@ JAKOB: Was ist passiert, Aylin? Du rufst doch nicht an, nur um meine Familie zu 
 = 무슨 일이야, 아일린? 우리 가족 칭찬하려고 전화한 건 아닐 거잖아.
 AYLIN: Es geht um Katrin, denn sie soll am Montag früh aus der Justizvollzugsanstalt in Lichtenberg verlegt werden.
 = 카트린 일이야. 월요일 아침에 리히텐베르크 교도소에서 이감될 예정이래.
-JAKOB: Verlegt? Wohin soll sie gebracht werden, und warum ausgerechnet jetzt, kurz vor der Anhörung?
-= 이감? 어디로 데려간다는 거야? 그리고 왜 하필 청문회 직전인 지금이야?
+JAKOB: Verlegt? Wohin soll sie gebracht werden, und warum ausgerechnet jetzt, wo sie vielleicht bald aussagen könnte?
+= 이감? 어디로 데려간다는 거야? 그리고 왜 하필 그녀가 곧 증언할 수도 있는 지금이야?
 AYLIN: Offiziell geht es nach Karlsruhe zu einer Anhörung beim Bundesgerichtshof, und die Anordnung wurde am Mittwoch unterschrieben.
 = 공식적으로는 연방대법원 심리 때문에 카를스루에로 간대. 그리고 지시서는 수요일에 서명됐어.
 JAKOB: Am Mittwoch, also genau an dem Tag, an dem auch mein Haftbefehl ausgestellt worden ist.
 = 수요일이라. 그러니까 내 체포영장이 발부된 바로 그날이네.
-AYLIN: Genau, und es ist kein Transport der Polizei, sondern eine private Sicherheitsfirma, die auf Anweisung einer „Koordinierungsstelle" fährt.
+AYLIN: Genau, und den Transport übernimmt nicht die Polizei, sondern eine private Sicherheitsfirma, die auf Anweisung einer „Koordinierungsstelle" fährt.
 = 맞아. 그리고 경찰 호송이 아니라, '조정 담당 부서'의 지시로 움직이는 민간 경비업체야.
 JAKOB: Und welche Koordinierungsstelle soll das sein, die einer Privatfirma Gefangene anvertraut?
 = 민간 업체에 수감자를 맡기는 그 조정 담당 부서라는 건 대체 어디야?
@@ -278,6 +278,6 @@ AYLIN: Ich brauche dich selbst, am Montag um sechs Uhr, weil Katrin nur aussteig
 JAKOB: Ich werde gesucht, Aylin, und mein Gesicht ist im Moment das Gefährlichste, was man in ganz Berlin zeigen kann.
 = 난 수배 중이야, 아일린. 지금 베를린 전체에서 내 얼굴만큼 위험한 건 없다고.
 AYLIN: Dann setz eben eine Mütze auf, denn am Montag wird Katrin verlegt, Jakob, und jemand hat für sie einen Unfall geplant.
-= 그럼 모자라도 써. 월요일에 카트린이 이감돼, 야콥. 그리고 누군가 그녀를 위해 사고를 계획해 놨어.
+= 그럼 모자라도 써. 월요일에 카트린이 이감돼, 야콥. 그리고 누군가 그녀가 사고를 당하도록 꾸며 놨어.
 #NEXT
 4부 8화 — «Katrin»(카트린) — 월요일 새벽, 벨리츠로 향하는 호송차. 야콥과 아일린은 경로를 바꿔 카트린을 빼낸다. 안전가옥의 부엌에서 오래 미뤄 온 대화가 시작되고, 카트린은 마침내 그 이름을 직접 입에 올린다. 그러나 청문회 날짜가 잡히자마자 들려온 소식은, 준비를 맡은 사람이 바로 자이들리츠라는 것이다.

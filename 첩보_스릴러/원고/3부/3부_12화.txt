@@ -7,7 +7,7 @@ place_ko: 교환의 다음 날, 병원과 슈테판 광장
 setting: 2027년 5월 30일(일) 새벽 병원 복도 → DSN 감식실 → 5월 31일(월) 오후 슈테판 대성당 앞 광장 → 밤 호텔 방
 level: B2
 #CAST
-JAKOB | 야콥 벤틀란트 · 44세 · BND 기록 담당자
+JAKOB | BND 기록 담당자 · BfV 파견 · 44세
 AYLIN | 아일린 데미르 · 41세 · BfV 방첩부 팀장
 THERESA | 테레자 그루버 · 44세 · 오스트리아 DSN 수사관
 KATRIN | 카트린 로렌츠 · 39세 · 다리를 건너지 않은 사람
@@ -52,19 +52,19 @@ JAKOB: Oder es ist sehr gewöhnlich, je nachdem, wer in Berlin gerade am Telefon
 AYLIN: Sag so etwas bitte nicht laut, jedenfalls nicht hier und nicht, solange wir keine Beweise haben.
 = 그런 말 제발 크게 하지 마. 적어도 여기서는, 그리고 증거가 없는 동안은.
 JAKOB: Ich habe es auch nicht laut gesagt, sondern nur gedacht, sozusagen ganz leise laut.
-= 크게 말 안 했어. 그냥 생각만 했지. 말하자면 아주 조용히 크게.
-AYLIN: Was soll das denn heißen, „ganz leise laut", das habe ich noch nie gehört?
-= '아주 조용히 크게'라니, 그게 무슨 뜻이야? 처음 들어 봐.
+= 크게 말 안 했어. 그냥 생각만 했지. 말하자면 아주 조용히 시끄럽게.
+AYLIN: „Ganz leise laut“ hast du schon in Hamburg einmal gesagt, aber was soll das eigentlich heißen?
+= '아주 조용히 시끄럽게'라니, 함부르크에서도 한 번 그랬지. 근데 그게 대체 무슨 뜻이야?
 JAKOB: Das ist ein alter Witz aus dem Keller in Berlin, den Katrin vor vielen Jahren erfunden hat.
 = 베를린 지하실의 오래된 농담이야. 카트린이 오래전에 만들었어.
-THERESA: „Guten Morgen" wäre übertrieben, also sage ich nur, dass ich euch beiden einen schwarzen Kaffee mitgebracht habe.
+THERESA: „Guten Morgen“ wäre übertrieben, also sage ich nur, dass ich euch beiden einen schwarzen Kaffee mitgebracht habe.
 = '좋은 아침'이라고 하긴 과하니까, 두 사람한테 블랙커피 가져왔다는 말만 할게.
 JAKOB: Danke, Theresa, aber gibt es inzwischen schon etwas Neues von der Filmdose?
 = 고마워, 테레자. 그런데 그사이 필름 통 소식 있어?
 THERESA: Genau deshalb bin ich hier, also kommt mit, denn unser Labor öffnet eigentlich um sechs, aber für euch heute schon um fünf.
 = 바로 그래서 온 거야. 따라와. 우리 감식실은 원래 여섯 시에 여는데, 오늘은 너희 때문에 다섯 시에 열었어.
 #SECTION 전개 1 — EIN NASSER FILM
-THERESA: Das ist sie, denn unser Taucher hat sie um ein Uhr zwanzig aus drei Metern Tiefe aus dem Schlamm der March geholt.
+THERESA: Das ist sie. Unser Taucher hat sie um ein Uhr zwanzig aus drei Metern Tiefe aus dem Schlamm der March geholt.
 = 이거야. 우리 잠수부가 1시 20분에 마르히 강 3미터 깊이 진흙 속에서 건져 왔어.
 JAKOB: Der Deckel ist ziemlich verbogen, als hätte jemand mit einem schweren Hammer mehrmals daraufgeschlagen.
 = 뚜껑이 꽤 휘었네. 누가 무거운 망치로 여러 번 두들긴 것처럼.
@@ -78,7 +78,7 @@ JAKOB: Und was ist mit dem Rest, kann man darauf wenigstens noch etwas erkennen?
 = 그럼 나머지는? 거기선 적어도 뭔가 알아볼 수 있어?
 THERESA: Der Rest ist verschwommen, aber man sieht ein Formular mit Linien, ein Datum und vielleicht auch eine Unterschrift.
 = 나머지는 흐릿해. 그래도 선이 그어진 서식, 날짜 하나, 그리고 어쩌면 서명 하나가 보여.
-AYLIN: „Vielleicht" ist leider ein Wort, mit dem man vor keinem Gericht der Welt etwas gewinnt.
+AYLIN: „Vielleicht“ ist leider ein Wort, mit dem man vor keinem Gericht der Welt etwas gewinnt.
 = '어쩌면'은 안타깝게도 세상 어느 법정에서도 이길 수 없는 말이죠.
 THERESA: Und genau dort, wo der Name stehen müsste, ist ein schwarzer Balken, der nicht vom Wasser stammt, sondern absichtlich gemacht wurde.
 = 그리고 바로 이름이 있어야 할 자리에 검은 줄이 있어. 물 때문이 아니라 일부러 그은 거야.
@@ -86,7 +86,7 @@ JAKOB: Das war Brückner selbst, denn er hat es mir am Dienstag erklärt und es 
 = 그건 브뤼크너 본인이야. 화요일에 나한테 설명하면서 자기 생명 보험이라고 불렀어.
 AYLIN: Eine Lebensversicherung, die man nicht lesen kann, ist ja wirklich großartig.
 = 읽을 수도 없는 생명 보험이라니, 정말 훌륭하네.
-JAKOB: Er wollte den Namen nur aussprechen und nicht zeigen, damit niemand ihn ohne ihn benutzen kann.
+JAKOB: Er wollte den Namen nur aussprechen und nicht zeigen, damit niemand den Namen ohne ihn benutzen kann.
 = 그 사람은 이름을 보여 주지 않고 말로만 하려고 했어. 자기 없이는 아무도 그걸 쓰지 못하게.
 THERESA: Könnte man in Berlin vielleicht mehr retten, denn in Deutschland gibt es doch Spezialisten für alte Filme?
 = 베를린에서 더 살릴 수 있지 않을까? 독일엔 오래된 필름 전문가들이 있잖아.
@@ -103,7 +103,7 @@ JAKOB: Ich weiß, Aylin, und genau dieser Gedanke ist es, der mich die ganze Nac
 AYLIN: Seidlitz ist Staatssekretärin im Kanzleramt, sie hat die Reform geschrieben, und sie hat sogar diese Reise genehmigt.
 = 자이들리츠는 총리실 국무차관이야. 개혁안을 썼고, 심지어 이번 출장까지 승인했어.
 THERESA: Moment, sie hat die Reise genehmigt, und das bedeutet doch, dass sie genau wusste, wer heute Nacht auf der Brücke stehen würde?
-= 잠깐, 그 사람이 출장을 승인했다고? 그럼 오늘 밤 누가 다리 위에 설지 정확히 알고 있었다는 거잖아?
+= 잠깐, 그 사람이 출장을 승인했다고? 그럼 간밤에 누가 다리 위에 설지 정확히 알고 있었다는 거잖아?
 AYLIN: Die Teilnehmerliste ging am Donnerstag mit allen Namen nach Berlin, und auch Brückners Name stand darauf.
 = 참석자 명단이 목요일에 이름 전부 적힌 채로 베를린으로 갔어요. 브뤼크너 이름도 거기 있었고요.
 #SECTION 전개 2 — WAS KATRIN WEISS
@@ -115,7 +115,7 @@ KATRIN: Ich habe elf Jahre lang nicht richtig geschlafen, also kommt es auf eine
 = 나 11년 동안 제대로 못 잤어. 그러니 하룻밤 더 못 자도 상관없어.
 AYLIN: Sie haben sicher gehört, was er auf der Brücke als Letztes gesagt hat.
 = 그분이 다리 위에서 마지막으로 한 말, 분명 들었죠.
-KATRIN: Ja, ich habe gehört, dass er „Seidlitz" gesagt hat, und ich werde dieses Wort nie wieder vergessen.
+KATRIN: Ja, ich habe gehört, dass er „Seidlitz“ gesagt hat, und ich werde dieses Wort nie wieder vergessen.
 = 네, '자이들리츠'라고 하는 거 들었어요. 그 말은 절대 다시 못 잊을 거예요.
 JAKOB: Und, war sie es wirklich, also die Stimme, die dich all die Jahre angerufen hat?
 = 그래서, 정말 그 사람이야? 그 오랜 세월 너한테 전화했던 그 목소리?
@@ -123,7 +123,7 @@ KATRIN: Ich habe diese Stimme nie mit einem Gesicht verbunden, weil sie immer du
 = 난 그 목소리를 얼굴이랑 연결해 본 적이 없어. 늘 목소리를 변조하는 기계를 통해 말했거든.
 JAKOB: Aber am Montag hast du etwas anderes gesagt, nämlich dass sie mir an meinem ersten Tag die Hand geschüttelt habe.
 = 그런데 월요일엔 다른 말을 했잖아. 그 사람이 내 첫날에 나랑 악수했다고.
-KATRIN: Das weiß ich, weil sie es mir vor zwei Jahren selbst erzählt und dabei gelacht hat: „Ihr Archivar hat sehr kalte Hände."
+KATRIN: Das weiß ich, weil sie es mir vor zwei Jahren selbst erzählt und dabei gelacht hat: „Ihr Archivar hat sehr kalte Hände.“
 = 그건 그 사람이 2년 전에 직접 말해 줘서 알아. 웃으면서 이랬어. "당신네 기록관은 손이 아주 차갑더군요."
 JAKOB: Mein erster Tag im neuen Gebäude, das war im Februar neunzehn bei der Eröffnung an der Chausseestraße.
 = 새 건물에서의 내 첫날이라면 2019년 2월, 쇼세 거리 개청식이야.
@@ -133,7 +133,7 @@ JAKOB: Und eine Frau, die in der Eingangshalle jedem einzelnen Mitarbeiter pers�
 = 그리고 입구 홀에서 직원 한 사람 한 사람과 직접 악수하던 여자가 있었어.
 KATRIN: Weißt du eigentlich noch, was sie damals zu dir gesagt hat, als sie bei dir angekommen war?
 = 그 사람이 네 앞에 왔을 때 너한테 뭐라고 했는지 혹시 기억나?
-JAKOB: Sie hat gesagt: „Ohne Archive gibt es keine Wahrheit", und ich fand diesen Satz damals wirklich schön.
+JAKOB: Sie hat gesagt: „Ohne Archive gibt es keine Wahrheit“, und ich fand diesen Satz damals wirklich schön.
 = "기록이 없으면 진실도 없습니다"라고 했어. 그땐 그 말이 정말 멋지다고 생각했지.
 AYLIN: Das ist aber kein Beweis, sondern nur die Erinnerung an einen Händedruck vor acht Jahren.
 = 하지만 그건 증거가 아니야. 8년 전 악수에 대한 기억일 뿐이지.
@@ -153,12 +153,12 @@ THERESA: Der Schuss kam aus dreihundert Metern vom slowakischen Ufer, also von e
 = 총알은 300미터 떨어진 슬로바키아 강변에서 날아왔어. 전문가 솜씨지. 그리고 넴초프가 오늘 아침 나한테 전화했어.
 AYLIN: Nemzow ruft freiwillig eine österreichische Ermittlerin an, und das noch am frühen Morgen?
 = 넴초프가 자발적으로 오스트리아 수사관한테, 그것도 이른 아침에 전화를 해요?
-THERESA: Er hat nur einen einzigen Satz gesagt und dann aufgelegt: „Wir räumen nicht für andere auf."
+THERESA: Er hat nur einen einzigen Satz gesagt und dann aufgelegt: „Wir räumen nicht für andere auf.“
 = 딱 한 문장만 말하고 끊었어요. "우린 남의 뒤치다꺼리는 안 합니다."
 #SECTION 위기 — STEPHANSPLATZ
 THERESA: So, das ist der Steffl, und wer Wien verlässt, ohne ihn anzuschauen, hat angeblich Unglück.
 = 자, 이게 슈테플이야. 빈을 떠나면서 이걸 안 보면 재수가 없대.
-JAKOB: Entschuldige, aber was genau meinst du mit „Steffl", denn das klingt eher wie der Name eines Hundes?
+JAKOB: Entschuldige, aber was genau meinst du mit „Steffl“, denn das klingt eher wie der Name eines Hundes?
 = 미안한데, '슈테플'이 정확히 뭐야? 무슨 개 이름처럼 들리는데.
 THERESA: So nennen wir hier den Stephansdom, denn ihr Deutschen gebt allem lange Namen, während wir allem kurze geben.
 = 여기선 슈테판 대성당을 그렇게 불러. 너희 독일 사람들은 뭐든 긴 이름을 붙이고, 우린 뭐든 짧게 부르지.
@@ -208,7 +208,7 @@ JAKOB: Das verspreche ich dir, und bis dahin lerne ich, wie man eine richtige Me
 = 약속할게. 그때까지 제대로 된 멜랑주 만드는 법을 배워 둘게.
 THERESA: Pass gut auf dich auf, Jakob, und vergiss nicht, was du hier gelernt hast. Baba.
 = 몸조심해, 야콥. 그리고 여기서 배운 거 잊지 마. 바바.
-JAKOB: „Baba"? Das ist das einzige Wort, das du mir in zwei Wochen noch nicht erklärt hast.
+JAKOB: „Baba“? Das ist das einzige Wort, das du mir in zwei Wochen noch nicht erklärt hast.
 = '바바'? 2주 동안 네가 아직 설명 안 해 준 유일한 단어네.
 THERESA: Es heißt Tschüss, nur freundlicher, und mit dem Versprechen, dass man sich wiedersieht.
 = 안녕이라는 뜻이야. 다만 더 다정하고, 다시 만나자는 약속까지 담긴.
@@ -221,7 +221,7 @@ MIRA: Beim Start hat er geweint, und danach hat er dreimal hintereinander nach s
 = 이륙할 때 울었어. 그러고는 딸 얘기를 연달아 세 번이나 물었어.
 JAKOB: Grüß ihn bitte ganz herzlich von mir, wenn er wieder aufwacht, und sag ihm, dass seine Tochter auf ihn wartet.
 = 깨어나면 내 안부 진심으로 전해 줘. 그리고 딸이 기다리고 있다고 말해 줘.
-MIRA: Er hat übrigens auch nach dir gefragt und dich dabei „den Mann mit dem Film" genannt.
+MIRA: Er hat übrigens auch nach dir gefragt und dich dabei „den Mann mit dem Film“ genannt.
 = 그런데 그 사람이 너에 대해서도 물었어. 너를 '필름 든 남자'라고 부르더라.
 JAKOB: Dieser Film liegt jetzt nass und schwarz in einem Plastikbeutel auf meinem Hotelbett.
 = 그 필름은 지금 젖고 시커먼 채로 내 호텔 침대 위 비닐봉지에 들어 있어.
@@ -253,10 +253,10 @@ AYLIN: Ich bekomme sowieso immer Ärger und bin daran gewöhnt, also fahr nach H
 = 난 어차피 늘 곤란하고 익숙해. 그러니 집에 가, 야콥. 어머니 찾아뵙고 이제 좀 자.
 JAKOB: Meine Mutter wird mich als Erstes fragen, warum ich so blass bin.
 = 어머니는 제일 먼저 왜 그렇게 창백하냐고 물으실 거야.
-AYLIN: Dann sag ihr, Wien sei zu warm gewesen, denn in Wien ist es nur tagsüber Frühling, weißt du noch?
-= 그럼 빈이 너무 더웠다고 해. 빈은 낮에만 봄이라고 했잖아, 기억나?
-JAKOB: Du hattest recht, denn nachts war es in Wien die ganze Zeit Winter, besonders auf dieser Brücke über der March.
-= 네 말이 맞았어. 빈은 밤이면 내내 겨울이었어. 특히 마르히 강 위 그 다리에서는.
+AYLIN: Dann sag ihr, Wien sei kälter gewesen als gedacht, denn in Wien ist es nur tagsüber Frühling, und nachts merkt man davon nichts.
+= 그럼 빈이 생각보다 추웠다고 해. 빈은 낮에만 봄이고, 밤엔 그런 티가 하나도 안 나거든.
+JAKOB: Da hast du recht, denn nachts war es in Wien die ganze Zeit Winter, besonders auf dieser Brücke über der March.
+= 네 말이 맞아. 빈은 밤이면 내내 겨울이었어. 특히 마르히 강 위 그 다리에서는.
 AYLIN: Ich habe fast immer recht, und genau das ist leider mein größtes Problem.
 = 난 거의 늘 맞아. 그리고 안타깝게도 바로 그게 내 제일 큰 문제야.
 KATRIN: Jakob, die Beamten bringen mich morgen früh zurück nach Deutschland, und zwar in Untersuchungshaft.

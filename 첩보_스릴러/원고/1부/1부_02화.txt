@@ -35,7 +35,7 @@ KATRIN: Natürlich, wie immer bei dir. Fangen wir also mit der ersten Seite an?
 JAKOB: Ja, mit der ersten Seite. Lies sie mir bitte langsam und laut vor.
 = 응, 첫 장부터. 천천히 소리 내서 읽어 줘.
 KATRIN: „Verpflichtungserklärung. Ich, Joachim Kranz, verpflichte mich freiwillig, das Ministerium für Staatssicherheit zu unterstützen."
-= "서약서. 나 요아힘 크란츠는 국가보위부를 돕기로 자발적으로 서약한다."
+= "서약서. 나 요아힘 크란츠는 국가보안부를 돕기로 자발적으로 서약한다."
 JAKOB: Freiwillig… Das haben sie damals immer geschrieben, auch wenn es oft gar nicht freiwillig war.
 = 자발적으로… 그 시절엔 늘 그렇게 썼어. 사실은 자발적이지 않은 경우가 많았는데도.
 KATRIN: „Ich werde über diese Zusammenarbeit mit niemandem sprechen, auch nicht mit meiner Familie."
@@ -63,8 +63,8 @@ JAKOB: Eine IM-Akte besteht meistens aus zwei Teilen, und im ersten Teil geht es
 = IM 파일은 보통 두 부분으로 돼 있어. 첫 번째 부분은 그 사람 자체에 관한 거야.
 KATRIN: IM bedeutet doch „inoffizieller Mitarbeiter", wenn ich mich richtig erinnere, oder?
 = 내 기억이 맞다면 IM은 "비공식 협력자"라는 뜻이지?
-JAKOB: Genau, er war weder Offizier noch Angestellter, sondern ein ganz normaler Mensch, der heimlich berichtet hat.
-= 맞아. 장교도 직원도 아니고, 몰래 보고하던 아주 평범한 사람이야.
+JAKOB: Genau, ein IM war weder Offizier noch Angestellter, sondern ein ganz normaler Mensch, der heimlich berichtet hat.
+= 맞아. IM은 장교도 직원도 아니고, 몰래 보고하던 아주 평범한 사람이었어.
 KATRIN: Und was genau steht im ersten Teil über diesen normalen Menschen?
 = 그럼 첫 번째 부분엔 그 평범한 사람에 대해 정확히 뭐가 적혀 있어?
 JAKOB: Dort stehen sein Lebenslauf, seine Familie und seine Freunde, und außerdem, warum die Stasi gerade ihn ausgewählt hat.
@@ -97,7 +97,7 @@ KATRIN: Dann wollten sie also nicht nur Studenten bespitzeln, sondern sie wollte
 = 그럼 학생들 감시만 하려던 게 아니라, 나중을 위해 그를 확보하려던 거네.
 JAKOB: Vielleicht, aber das steht noch nicht in der Akte. Lies mir bitte einen der Berichte vor.
 = 아마도. 하지만 그건 아직 파일에 없어. 보고서 하나만 읽어 줘.
-KATRIN: „Treffen am 2. Mai 1983 in der Wohnung ‚Linde'. IM SPREE berichtet über die Stimmung in seinem Seminar."
+KATRIN: „Treffen am 2. Mai 1983 in der konspirativen Wohnung ‚Linde'. IM SPREE berichtet über die Stimmung in seinem Seminar."
 = "1983년 5월 2일, 아지트 '린데'에서 접선. IM 슈프레, 세미나 분위기에 대해 보고함."
 JAKOB: „Linde" ist der Deckname für eine Wohnung, denn die Stasi hatte solche Wohnungen in jeder Stadt.
 = '린데'는 아파트의 암호명이야. 슈타지는 그런 집을 도시마다 갖고 있었거든.
@@ -134,7 +134,7 @@ KATRIN: Es ist elf Uhr nachts, und es regnet in Strömen, also steig jetzt bitte
 = 밤 열한 시에 비가 억수같이 와. 그러니까 제발 그냥 타.
 RADIO: Es ist dreiundzwanzig Uhr, hier sind die Nachrichten. In Berlin haben heute Tausende Menschen an den Mauerfall vor siebenunddreißig Jahren erinnert.
 = 밤 열한 시, 뉴스입니다. 오늘 베를린에서는 수천 명이 37년 전 장벽 붕괴를 기념했습니다.
-RADIO: Am Freitag stimmt der Bundestag über die Reform der Nachrichtendienste ab, und Kritiker sprechen von einem Gesetz gegen die Verfassung.
+RADIO: Am Freitag stimmt der Bundestag über die Reform der Nachrichtendienste ab, und Kritiker sprechen von einem verfassungswidrigen Gesetz.
 = 금요일 연방의회는 정보기관 개혁안을 표결하며, 비판자들은 위헌적인 법이라고 말합니다.
 KATRIN: Hörst du das? Schon am Freitag, und Kranz ist einer der lautesten Befürworter der Reform.
 = 들었어? 벌써 금요일이래. 그리고 크란츠는 개혁안의 제일 목소리 큰 찬성자 중 하나야.
@@ -213,7 +213,7 @@ JAKOB: Ja, das weiß ich, denn ich bin in Lichtenberg aufgewachsen, und ich wei�
 = 응, 알아. 난 리히텐베르크에서 자랐으니까 너보다 더 잘 알아.
 KATRIN: Dann denk doch an die Leute, die 1990 die Akten gerettet haben, weil sie nicht auf den Dienstweg gewartet haben.
 = 그럼 1990년에 파일을 구해 낸 사람들을 생각해 봐. 그 사람들은 공식 경로를 기다리지 않았기 때문에 구할 수 있었어.
-JAKOB: Damals war eine Revolution, aber das hier ist nur ein ganz normaler Dienstag.
+JAKOB: Damals war Revolution, aber das hier ist nur ein ganz normaler Dienstag.
 = 그땐 혁명이었어. 하지만 지금은 그냥 평범한 화요일이야.
 KATRIN: Es ist Montag, Jakob, falls du das in deiner Müdigkeit vergessen hast.
 = 월요일이야, 야콥. 피곤해서 잊어버렸나 본데.
@@ -225,8 +225,8 @@ JAKOB: Moment, mein Handy klingelt… Lea? Warum bist du denn mitten in der Nach
 = 잠깐, 휴대폰이 울려… 레아? 한밤중에 왜 아직 안 자고 있어?
 LEA: Papa, ich kann einfach nicht schlafen, weil wir morgen die Mathearbeit schreiben.
 = 아빠, 내일 수학 시험이라서 도저히 잠이 안 와.
-JAKOB: Du schaffst das bestimmt, denn du hast doch die ganze Woche jeden Abend geübt.
-= 넌 분명히 잘할 거야. 일주일 내내 매일 저녁 연습했잖아.
+JAKOB: Du schaffst das bestimmt, denn du hast doch die ganze letzte Woche jeden Abend geübt.
+= 넌 분명히 잘할 거야. 지난주 내내 매일 저녁 연습했잖아.
 LEA: Du denkst aber an Samstag, oder? Das Halbfinale gegen Spandau ist um zwei.
 = 그래도 토요일 잊지 않았지? 슈판다우랑 준결승이 두 시야.
 JAKOB: Natürlich denke ich daran, und ich sitze ganz bestimmt in der ersten Reihe.
@@ -260,7 +260,7 @@ JAKOB: Katrin… du weißt, dass wir darüber noch reden müssen.
 = 카트린… 이 얘기는 나중에 꼭 해야 하는 거 알지.
 KATRIN: Es ist nur ein Foto und keine Akte. Schau mal, unten rechts steht noch eine zweite Unterschrift.
 = 사진 한 장일 뿐이지 파일이 아니야. 봐 봐, 오른쪽 아래에 서명이 하나 더 있어.
-JAKOB: Zeig mal her… Das Datum neben der Unterschrift ist vom Januar 1990.
+JAKOB: Zeig mal her… Das Datum neben der Unterschrift stammt aus dem Januar 1990.
 = 어디 보여 줘… 서명 옆 날짜가 1990년 1월이네.
 KATRIN: Genau, also nach dem Mauerfall, aber noch vor der Besetzung der Zentrale, und jemand hat die Karte damals noch einmal bearbeitet.
 = 맞아. 그러니까 장벽 붕괴 후, 하지만 본부 점거 전이야. 그때 누가 이 카드를 한 번 더 처리한 거지.

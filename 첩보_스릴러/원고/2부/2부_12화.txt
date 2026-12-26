@@ -21,8 +21,8 @@ AYLIN: Willst du einen Kaffee? Du siehst aus, als hättest du seit Freitag keine
 = 커피 마실래? 금요일부터 한 시간도 못 잔 얼굴이야.
 JAKOB: Das habe ich auch nicht. Sag mir lieber, was der Ermittlungsrichter heute Morgen entschieden hat.
 = 실제로 못 잤어. 그보다 수사판사가 오늘 아침에 뭐라고 결정했는지 말해 줘.
-AYLIN: Er hat Haftbefehl erlassen, wegen des Verdachts auf geheimdienstliche Agententätigkeit, und sie bleibt in Untersuchungshaft.
-= 첩보원 활동 혐의로 체포영장을 발부했어. 그녀는 구속 상태로 있을 거야.
+AYLIN: Er hat Haftbefehl erlassen, wegen des Verdachts der geheimdienstlichen Agententätigkeit, und sie bleibt in Untersuchungshaft.
+= 첩보원 활동 혐의로 체포영장을 발부했어. 카트린은 계속 구속 상태로 있을 거야.
 JAKOB: Hat sie seit Samstag noch etwas gesagt, was wir nicht schon wussten?
 = 토요일 이후로 우리가 몰랐던 얘기를 더 했어?
 AYLIN: Sie redet sehr viel, über Daten, Passwörter und die Wege, auf denen die Pläne aus der Werft kamen. Sie ist sehr kooperativ.
@@ -80,11 +80,11 @@ RADIO: Und nun zu einer Meldung aus der Ostsee: In der Nacht zu Montag ist ein D
 = 다음은 발트해 소식입니다. 월요일 새벽, 독일과 핀란드를 잇는 데이터 케이블에 장애가 발생했습니다.
 RADIO: Die Marine prüft, ob ein Schiff das Kabel mit seinem Anker beschädigt hat, denn ein Tanker war zu dieser Zeit in der Nähe.
 = 해군은 선박이 닻으로 케이블을 손상시켰는지 조사하고 있습니다. 당시 근처에 유조선 한 척이 있었기 때문입니다.
-JAKOB: Lass mich raten, welcher Tanker das war: die Marina K., nicht wahr?
+JAKOB: Lass mich raten, welcher Tanker das war: die Marina K., oder?
 = 어떤 유조선이었는지 맞혀 볼게. 마리나 K.호지?
 AYLIN: Offiziell wissen wir das noch nicht, aber inoffiziell kann ich dir sagen: ja.
 = 공식적으로는 아직 몰라. 그런데 비공식적으로는 말해 줄 수 있어. 맞아.
-JAKOB: Er flieht, und auf dem Weg schneidet er noch ein Kabel durch, fast wie einen Abschiedsgruß.
+JAKOB: Er flieht, und auf dem Weg schneidet er noch ein Kabel durch, fast als Abschiedsgruß.
 = 도망치면서 가는 길에 케이블까지 끊는구나. 거의 작별 인사처럼.
 AYLIN: Vielleicht ist es Zufall, vielleicht eine Botschaft, aber bei diesen Leuten weiß man das nie genau.
 = 우연일 수도 있고 메시지일 수도 있어. 그런 사람들은 절대 정확히 알 수가 없어.
@@ -105,7 +105,7 @@ WIEBKE: Sie schon wieder? Was wollen Sie denn noch hier, Herr Wendt?
 = 또 당신이에요? 여기서 또 뭘 원하는데요, 벤트 씨?
 JAKOB: Ich möchte gern mit Ihrem Vater sprechen, und zwar nur fünf Minuten, das verspreche ich.
 = 아버님과 얘기하고 싶어요. 5분만요, 약속해요.
-WIEBKE: Letzte Woche wollten Sie ihn noch verhaften lassen, und heute bringen Sie ihm Besuch?
+WIEBKE: Letzte Woche wollten Sie ihn noch verhaften lassen, und heute wollen Sie ihn besuchen?
 = 지난주엔 아빠를 체포하게 하려고 했으면서, 오늘은 병문안을 와요?
 JAKOB: Letzte Woche haben wir einen schweren Fehler gemacht, und genau deshalb bin ich heute hier.
 = 지난주엔 저희가 큰 실수를 했어요. 바로 그래서 오늘 온 거예요.
@@ -139,8 +139,8 @@ JAKOB: Das war nicht Katrin, denn sie war die ganze Zeit im Serverraum. Wir habe
 = 그건 카트린이 아니었어요. 내내 서버실에 있었거든요. 저희가 정확히 확인했어요.
 HARMSEN: Gut, denn von einer Frau mit Kaugummi niedergeschlagen zu werden, wäre mir wirklich peinlich gewesen.
 = 다행이네. 껌 씹는 여자한테 맞아 쓰러졌다면 정말 창피했을 거야.
-WIEBKE: Papa! Das ist überhaupt nicht lustig, du lagst drei Tage im Koma!
-= 아빠! 하나도 안 웃겨요. 사흘이나 혼수상태였다고요!
+WIEBKE: Papa! Das ist überhaupt nicht lustig, du lagst fast eine Woche im Koma!
+= 아빠! 하나도 안 웃겨요. 거의 일주일이나 혼수상태였다고요!
 HARMSEN: Doch, ein bisschen schon. Jakob, du hast mich jeden Tag angelogen, sogar auf der Anke.
 = 아니, 조금은 웃기지. 야콥, 넌 매일 나한테 거짓말을 했어. 앙케호 위에서까지.
 JAKOB: Ja, und das tut mir leid. Aber das meiste, was ich Ihnen über meine Tochter erzählt habe, war wahr.
@@ -194,8 +194,8 @@ AYLIN: Am Ende das Kanzleramt, wo alle Fäden zusammenlaufen. Die Beauftragte f�
 = 결국 모든 실이 모이는 총리실이야. 정보기관 조정관이 전체를 조율해.
 JAKOB: Frau Dr. Seidlitz. Sie hat mich im November angerufen und war damals sehr freundlich zu mir.
 = 자이들리츠 박사님. 11월에 나한테 전화했었는데, 그때 아주 친절했어.
-AYLIN: Sie ist zu allen freundlich, und genau deshalb ist sie seit dreißig Jahren in Bonn und Berlin ganz oben.
-= 그분은 누구한테나 친절해. 바로 그래서 30년째 본과 베를린에서 맨 꼭대기에 있는 거고.
+AYLIN: Sie ist zu allen freundlich, und genau deshalb ist sie seit dreißig Jahren in Bonn und Berlin dabei und inzwischen ganz oben.
+= 그분은 누구한테나 친절해. 바로 그래서 30년 동안 본과 베를린에서 버텼고, 이제는 맨 꼭대기에 있는 거고.
 JAKOB: Weiß sie schon von der Bedingung, die Katrin an der Brücke gestellt hat?
 = 카트린이 다리에서 내건 조건에 대해선 벌써 알아?
 AYLIN: Seit heute Morgen, und sie hat sofort gesagt: „Gut, Herr Wendland soll mitfahren, er kennt sie am besten."
@@ -208,7 +208,7 @@ JAKOB: Du klingst nicht gerade begeistert von ihrer schnellen Zustimmung.
 = 그분이 빨리 승낙한 게 별로 반갑지 않은 목소리네.
 AYLIN: Ich arbeite in der Spionageabwehr, Jakob, und ich bin nie begeistert, wenn jemand zu schnell Ja sagt.
 = 난 방첩 일을 해, 야콥. 누가 너무 빨리 "예"라고 하면 절대 반갑지 않아.
-JAKOB: Und was ist mit meiner Akte in Köln? Hast du herausgefunden, wer meine Legende geöffnet hat?
+JAKOB: Und was ist mit meiner Akte in Köln? Hast du herausgefunden, wer die Akte zu meiner Legende geöffnet hat?
 = 그리고 쾰른의 내 인사 파일은? 누가 내 위장 신분 파일을 열었는지 알아냈어?
 AYLIN: Wir haben die Spur gefunden: eine Anfrage über die Verbindungsstelle zum Kanzleramt, angeblich reine Routine.
 = 흔적은 찾았어. 총리실 연락 창구를 거쳐 들어온 조회 요청이야. 명목상으로는 그냥 일상 업무래.
@@ -254,9 +254,9 @@ LEA: Ist sie etwa krank? Du klingst gerade ziemlich komisch, Papa.
 JAKOB: Nein, sie ist nicht krank. Ich erkläre es dir später, wenn ich es selbst verstanden habe.
 = 아니, 아픈 건 아니야. 나중에 설명해 줄게. 아빠가 이해하게 되면.
 LEA: Okay. Papa? Ganz leise laut: Ich bin stolz auf dich, auch wenn ich nicht weiß, was du machst.
-= 알았어. 아빠? 아주 조용히 크게: 아빠가 뭘 하는지 몰라도 난 아빠가 자랑스러워.
+= 알았어. 아빠? 아주 조용히 시끄럽게: 아빠가 뭘 하는지 몰라도 난 아빠가 자랑스러워.
 JAKOB: Ganz leise laut. Danke, Lea, das tut mir heute sehr gut. Bis Samstag!
-= 아주 조용히 크게. 고마워, 레아. 오늘 그 말이 정말 힘이 된다. 토요일에 보자!
+= 아주 조용히 시끄럽게. 고마워, 레아. 오늘 그 말이 정말 힘이 된다. 토요일에 보자!
 AYLIN: War das gerade deine Tochter am Telefon?
 = 방금 전화한 게 딸이야?
 JAKOB: Ja, und sie hat gerade einen Satz von Katrin benutzt, ohne es zu wissen.

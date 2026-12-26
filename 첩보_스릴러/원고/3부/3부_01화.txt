@@ -18,8 +18,8 @@ THERESA | 오스트리아 DSN 수사관 · Mag. · 44세 · 빈 토박이
 #SECTION 도입 — NIGHTJET NACH WIEN
 SCHAFFNERIN: Grüß Gott, die Herrschaften, und willkommen im Nightjet nach Wien. Sie haben den Schlafwagen sechsundzwanzig, Abteil drei bis fünf, und ich bräuchte bitte noch kurz die Fahrkarten.
 = 안녕하세요, 여러분, 빈행 나이트젯에 오신 걸 환영해요. 침대칸 26호, 3번부터 5번 칸이시고요, 승차권만 잠깐 보여 주시겠어요?
-AYLIN: Bitte schön, hier sind alle Karten. Wie Sie sicher wissen, haben wir das ganze Ende des Wagens für uns reserviert.
-= 여기요, 표 전부 있어요. 아시겠지만 이 객차 끝 칸들은 전부 저희가 예약했어요.
+AYLIN: Bitte schön, hier sind alle Karten. Wie Sie sicher wissen, haben wir die hinteren Abteile dieses Wagens komplett für uns reserviert.
+= 여기요, 표 전부 있어요. 아시겠지만 이 객차 뒤쪽 칸들은 전부 저희가 예약했어요.
 SCHAFFNERIN: Ich weiß, ich weiß, man hat mir am Telefon gesagt, dass ich keine Fragen stellen soll. Keine Sorge, das mach ich eh nie, sonst wär ich nach dreißig Jahren im Zug längst verrückt.
 = 알아요, 알아요, 전화로 질문하지 말라고 들었어요. 걱정 마세요, 원래 안 해요. 안 그랬으면 기차에서 30년 일하다 벌써 미쳐 버렸을 거예요.
 KOSLOWSKI: Das ist sehr vernünftig von Ihnen. Frau Lorenz schläft im mittleren Abteil, und ich bleibe die ganze Nacht vor ihrer Tür sitzen.
@@ -127,8 +127,8 @@ AYLIN: Genau das meine ich, Jakob. In meinem Beruf macht mich zu viel Freundlich
 = 바로 그 말이야, 야콥. 내 일에선 위에서 오는 지나친 친절이 고맙기보다 오히려 불안해.
 JAKOB: Du bist einfach misstrauisch, Aylin, aber das gehört wohl zu deinem Beruf dazu.
 = 넌 그냥 의심이 많은 거야, 아일린. 근데 그게 네 직업의 일부겠지.
-AYLIN: Mag sein, aber ich schreibe mir solche Dinge trotzdem auf, mit Datum und Uhrzeit, genau wie du es tun würdest.
-= 그럴지도. 그래도 난 이런 건 날짜랑 시간까지 적어 둬. 너라도 그렇게 했을 것처럼.
+AYLIN: Mag sein, aber ich schreibe mir solche Dinge trotzdem auf, mit Datum und Uhrzeit, genau wie du es auch tun würdest.
+= 그럴지도. 그래도 난 이런 건 날짜랑 시간까지 적어 둬. 너도 그렇게 할 거잖아.
 JAKOB: Dann haben wir ja beide eine Akte, die niemand lesen will, und ich fürchte, sie wird von Woche zu Woche dicker.
 = 그럼 우리 둘 다 아무도 읽고 싶어 하지 않는 파일이 하나씩 있는 셈이네. 그리고 그게 주마다 두꺼워질 것 같아.
 #SECTION 전개 2 — ANKUNFT AM HAUPTBAHNHOF
@@ -138,7 +138,7 @@ AYLIN: Ja, sehr gern, und bitte schwarz. Nach dieser Nacht brauche ich ihn so sc
 = 네, 아주 좋죠, 블랙으로요. 이런 밤을 보내고 나니 최대한 진하고 강한 게 필요해요.
 SCHAFFNERIN: Dann bekommen Sie einen großen Schwarzen, so heißt das bei uns. Und was darf ich dem Herrn mit dem Obers bringen?
 = 그럼 그로서 슈바르처 드릴게요, 우리는 그렇게 불러요. 오버스 아시는 손님께는 뭘 갖다 드릴까요?
-JAKOB: Ich nehme auch einen schwarzen, danke. Könnten Sie mir außerdem eine kleine Tüte geben, damit ich den Müll aus dem Abteil mitnehmen kann?
+JAKOB: Ich nehme auch einen Schwarzen, danke. Könnten Sie mir außerdem eine kleine Tüte geben, damit ich den Müll aus dem Abteil mitnehmen kann?
 = 저도 블랙으로 할게요, 고마워요. 그리고 칸에 있는 쓰레기를 가져가게 작은 봉투 하나 주실 수 있어요?
 SCHAFFNERIN: Sie meinen ein Sackerl, bitte sehr. Sie lernen wirklich schnell, Herr Piefke, bald merkt man gar nicht mehr, woher Sie kommen.
 = 자커를 말씀하시는 거죠, 여기요. 정말 빨리 배우시네요, 독일 손님. 머지않아 어디서 오셨는지 아무도 모르겠어요.
@@ -191,14 +191,14 @@ KATRIN: Und wer garantiert mir, dass keiner von diesen fünf Menschen irgendwann
 = 그 다섯 명 중 누구도 언젠가 전화기를 들고 누군가에게 내 주소를 알려 주지 않으리라고 누가 보장해 주죠?
 THERESA: Garantieren kann das niemand, Frau Lorenz. Aber ich verspreche Ihnen, dass ich es nicht sein werde, denn ich habe gesehen, was passiert, wenn einer telefoniert.
 = 보장은 아무도 못 해요, 로렌츠 씨. 하지만 그게 제가 아닐 거라는 건 약속할게요. 누가 전화하면 무슨 일이 생기는지 직접 봤거든요.
-JAKOB: Sie sprechen von dem Fall Ott, nehme ich an, über den bei uns im Frühjahr viel berichtet wurde.
-= 오트 사건 말씀이시겠죠. 봄에 우리 쪽에서도 보도가 많이 됐던.
+JAKOB: Sie sprechen von dem Fall Ott, nehme ich an, über den bei uns im vergangenen Jahr viel berichtet wurde.
+= 오트 사건 말씀이시겠죠. 작년에 우리 쪽에서도 보도가 많이 됐던.
 THERESA: Ich spreche von den Jahren davor, als wir Kollegen hatten, denen wir alles erzählt haben. Und die haben dann leider alles weitererzählt, an Leute, die uns nichts Gutes wollten.
 = 그 전의 몇 년을 말하는 거예요. 우리가 뭐든 털어놓던 동료들이 있던 시절이요. 그 사람들은 유감스럽게도 그걸 다 다른 데 털어놨어요, 우리를 좋게 생각하지 않는 사람들한테요.
 AYLIN: Wenn ich mich richtig erinnere, gibt es Ihre neue Behörde seit 2021, oder irre ich mich?
 = 제 기억이 맞다면 지금 기관은 2021년부터 있었죠, 그렇죠?
-THERESA: Seit Dezember 2021, um genau zu sein. Das alte BVT wurde aufgelöst, und wir haben neu angefangen, allerdings mit neuen Leuten und mit ziemlich alten Problemen.
-= 정확히는 2021년 12월부터요. 옛 BVT는 해체됐고 우리는 새로 시작했어요. 다만 새 사람들이랑 꽤 오래된 문제들을 안고서요.
+THERESA: Seit Dezember 2021, um genau zu sein. Das alte BVT wurde aufgelöst, und wir haben neu angefangen, zwar mit neuen Leuten, aber mit ziemlich alten Problemen.
+= 정확히는 2021년 12월부터요. 옛 BVT는 해체됐고 우리는 새로 시작했어요. 사람은 새로 왔지만 문제는 꽤 오래된 그대로였죠.
 JAKOB: Was meinen Sie mit alten Problemen? Liegt das an den Menschen oder an den Gesetzen?
 = 오래된 문제라는 게 무슨 뜻이에요? 사람 때문이에요, 아니면 법 때문이에요?
 THERESA: Zum Beispiel an unserem Strafrecht. Wer in Österreich spioniert, aber nicht gegen Österreich, dem passiert so gut wie nichts, und das wissen alle Dienste der Welt.
@@ -221,7 +221,7 @@ THERESA: Genau diese Frage stelle ich mir seit drei Wochen, Herr Wendland, und b
 = 바로 그 질문을 저도 3주째 하고 있어요, 벤틀란트 씨. 그리고 지금까지 아무도 저를 납득시킬 만한 답을 주지 않았어요.
 AYLIN: Offiziell heißt es, sie habe Informationen geliefert, die am Ende in Russland gelandet seien, und Moskau hole eben seine Leute heim.
 = 공식적으로는 이래요. 그녀가 넘긴 정보가 결국 러시아로 들어갔고, 모스크바는 자기 사람을 데려가는 것뿐이라고요.
-KATRIN: Aber ich bin nicht ihre Leute und war es auch nie, egal, was in irgendeinem Bericht steht.
+KATRIN: Aber ich gehöre nicht zu ihren Leuten und habe nie dazugehört, egal, was in irgendeinem Bericht steht.
 = 하지만 난 그쪽 사람이 아니고, 한 번도 그런 적 없어요. 어느 보고서에 뭐라고 쓰여 있든 상관없이요.
 THERESA: Das werden wir ganz sicher nicht hier im Auto klären. Herr Wendland, sagen Sie, waren Sie schon einmal in Wien?
 = 그건 분명 여기 차 안에서 정리할 일이 아니에요. 벤틀란트 씨, 그런데 빈에 와 보신 적 있어요?
@@ -270,8 +270,8 @@ KATRIN: In Moskau kennt mich niemand. Für die Leute dort bin ich nur eine Akte 
 = 모스크바에선 아무도 날 몰라요. 거기 사람들한테 난 장에 꽂아 두고 잊어버리는, 아무 의미 없는 파일 하나일 뿐이에요.
 JAKOB: Und trotzdem verlangen sie ausgerechnet Sie als Gegenleistung für Reiter. Warum, wenn Sie ihnen nichts bedeuten?
 = 그런데도 하필 라이터의 대가로 당신을 요구하잖아요. 당신이 그들에게 아무 의미가 없다면 왜죠?
-KATRIN: Weil jemand ihnen gesagt hat, dass sie mich unbedingt haben wollen sollen. Jemand, dem sie einen Gefallen schulden.
-= 누군가가 그쪽한테 반드시 날 원해야 한다고 말했으니까요. 그쪽이 빚을 진 누군가가요.
+KATRIN: Weil jemand ihnen gesagt hat, dass sie unbedingt mich verlangen sollen. Jemand, dem sie einen Gefallen schulden.
+= 누군가가 그쪽한테 반드시 나를 요구하라고 말했으니까요. 그쪽이 빚을 진 누군가가요.
 JAKOB: Und wer soll dieser Jemand sein? Sagen Sie mir einen Namen.
 = 그 누군가가 누구라는 거죠? 이름을 말해 봐요.
 KATRIN: Hören Sie mir jetzt ganz genau zu, denn ich sage es nur ein einziges Mal und dann nie wieder.

@@ -113,7 +113,7 @@ JAKOB: Moin, ich hätte gern ein Pils, und zwar am liebsten ein großes nach die
 = 모인, 필스 한 잔 주세요. 긴 하루였으니 가급적 큰 걸로요.
 HEIN: Ein großes Pils kommt sofort. Dich habe ich hier aber noch nie gesehen. Bist du ein Tourist?
 = 큰 필스 바로 나가. 그런데 여기서 처음 보는 얼굴인데. 관광객이야?
-JAKOB: Nein, ich arbeite seit einer Woche drüben auf der Werft, auf der anderen Seite der Elbe.
+JAKOB: Nein, ich arbeite seit gut einer Woche drüben auf der Werft, auf der anderen Seite der Elbe.
 = 아뇨, 일주일 전부터 엘베 강 건너편 조선소에서 일해요.
 HEIN: Auf der Werft! Dann bist du hier genau richtig, denn die Hälfte meiner Gäste baut Schiffe, und die andere Hälfte versenkt sie mit Schnaps.
 = 조선소라고! 그럼 제대로 왔네. 우리 손님 절반은 배를 만들고, 나머지 절반은 독한 술로 배를 가라앉히거든.
@@ -200,7 +200,7 @@ OLBRICH: Annika, das ist der Neue aus der Konstruktion, er ist seit einer Woche 
 = 아니카, 이 사람 설계실 신입이야. 온 지 일주일 됐는데 벌써 우리 술집에 앉아 있어.
 ANNIKA: Hallo, ich bin Annika aus dem Vertrieb. Wir haben uns doch schon in der Kantine gesehen, oder?
 = 안녕하세요, 영업부 아니카예요. 우리 구내식당에서 본 적 있죠?
-JAKOB: Ja, ich glaube schon, dass wir uns beim Mittagessen schon einmal gesehen haben. Hallo.
+JAKOB: Ja, ich glaube, dass wir uns beim Mittagessen schon einmal gesehen haben. Hallo.
 = 네, 점심때 한 번 본 것 같아요. 안녕하세요.
 OLBRICH: Herr Wendt, ich frage Sie jetzt ganz direkt: Was genau haben Sie von unserem Gespräch gehört?
 = 벤트 씨, 이제 아주 직접적으로 물을게요. 우리 대화에서 정확히 뭘 들었어요?

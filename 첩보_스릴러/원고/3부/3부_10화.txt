@@ -7,7 +7,7 @@ place_ko: 국경 마을의 여관
 setting: 2027년 5월 27일(목) 아침~밤, 오스트리아 동쪽 끝 하인부르크 안 데어 도나우의 작은 여관 '추어 골데넨 간스(Zur Goldenen Gans)'
 level: B2
 #CAST
-JAKOB | 前 BND 기록 담당자 · 44세 · 맞교환 협상 동행자
+JAKOB | BND 기록 담당자 · BfV 파견 · 맞교환 협상 동행자 · 44세
 THERESA | 오스트리아 DSN 수사관 · 44세 · 9화부터 야콥과 du
 AYLIN | BfV 방첩부 팀장 · 41세
 MIRA | 『Berliner Abendpost』 기자 · 36세 · 억류 기자 라이터의 옛 동료
@@ -15,18 +15,18 @@ WIRTIN | 여관 주인 · 60대 · 하인부르크 토박이
 BRÜCKNER | 前 HVA 소령 · 81세 · 빈의 병원에 입원 중 (전화)
 #INTRO
 ※ 이틀 전 밤, 야콥은 도나우 강의 화물선에서 브뤼크너를 구해 냈고, 그에게서 1981년 '정원사'의 서약서가 담긴 마이크로필름을 받았습니다. 이름은 브뤼크너가 직접 검게 칠해 두었습니다. 그날 밤 이후 테레자와 야콥은 서로 du를 씁니다. 러시아 측은 맞교환 장소를 빈에서 국경으로 옮기자고 했습니다. 오스트리아의 슐로스 호프와 슬로바키아의 데빈스카 노바 베스를 잇는 마르히 강의 자전거·보행자 다리 '자유의 다리'입니다. 옛 철의 장막이 지나던 자리에 2012년 세워진 다리입니다. 교환은 이틀 뒤 토요일 밤입니다. 표현 초점: 협상·조건 어휘 — Bedingung, Gegenleistung, Alternative, Anweisung, ohne Bedingungen, Risiko, Garantie / 오스트리아 독일어 Semmel, Marillen, Haferl, Grüß Gott, heuer.
-#SECTION 도입 — FRÜHSTÜCK IN DER „GOLDENEN GANS"
+#SECTION 도입 — FRÜHSTÜCK IN DER „GOLDENEN GANS“
 WIRTIN: Grüß Gott, die Herrschaften, ich bringe Ihnen zwei Semmeln, Butter, Marillenmarmelade und ein großes Haferl Kaffee, passt das so?
 = 안녕하세요, 손님들. 젬멜 두 개, 버터, 마릴렌잼, 그리고 커피 큰 하퍼를로 한 잔 가져왔어요. 이렇게 괜찮죠?
 JAKOB: Vielen Dank, aber darf ich fragen, ob ein Haferl einfach nur eine Tasse ist?
 = 고맙습니다. 그런데 하퍼를이 그냥 컵을 말하는 건지 여쭤봐도 될까요?
-WIRTIN: Es ist eine große Tasse, junger Mann, denn die Deutschen sagen „Becher", aber bei uns ist ein Becher etwas für Joghurt.
+WIRTIN: Es ist eine große Tasse, junger Mann. Die Deutschen sagen „Becher“ dazu, aber bei uns ist ein Becher etwas für Joghurt.
 = 큰 컵이에요, 젊은 양반. 독일 사람들은 '베허'라고 하는데, 우리한테 베허는 요구르트 담는 거예요.
 THERESA: Und Marillen sind übrigens Aprikosen, Jakob, das sage ich dir lieber gleich, bevor du wieder fragst.
 = 그리고 마릴렌은 살구야, 야콥. 네가 또 묻기 전에 미리 말해 두는 게 낫겠다.
 JAKOB: Genau das wollte ich gerade fragen, also danke, dass du meine Gedanken schon lesen kannst, Theresa.
 = 막 그걸 물어보려던 참이었어. 내 생각까지 읽어 줘서 고마워, 테레자.
-WIRTIN: Sie sind doch wegen der Brücke da, gell, denn seit gestern stehen am Schloss Hof lauter Polizeiautos herum.
+WIRTIN: Sie sind doch wegen der Brücke da, gell, denn seit gestern stehen bei Schloss Hof lauter Polizeiautos herum.
 = 다리 때문에 오신 거죠, 그렇죠? 어제부터 슐로스 호프에 경찰차가 잔뜩 서 있거든요.
 THERESA: Nein, wir sind ganz normale Touristen und möchten uns heute nur die alte Burgruine ansehen.
 = 아니요, 저희는 그냥 평범한 관광객이에요. 오늘은 옛 성터만 구경하려고요.
@@ -63,8 +63,8 @@ MIRA: Servus! Sagt man das hier wirklich so? Ich habe es nämlich die ganze Zugf
 = 세르부스! 여기선 정말 이렇게 말해요? 기차 타고 오는 내내 연습했거든요.
 JAKOB: Mira, du bist ja schon da, obwohl ich dachte, dass du erst heute Abend ankommst!
 = 미라, 벌써 왔네! 오늘 저녁에나 도착할 줄 알았는데.
-MIRA: Ich konnte die ganze Nacht nicht schlafen, also habe ich einfach den ersten Railjet nach Wien genommen.
-= 밤새 잠이 안 와서요. 그래서 그냥 빈으로 가는 첫 레일젯을 탔어요.
+MIRA: Ich habe gestern Abend einfach den Nachtzug nach Wien genommen, auch wenn ich darin die ganze Nacht kein Auge zugemacht habe.
+= 어젯밤에 그냥 빈으로 가는 야간열차를 탔어. 밤새 한숨도 못 잤지만.
 THERESA: Sie sind sicher Frau Hoffmann. Ich bin Theresa Gruber, und ich muss Sie gleich warnen, dass hier nichts veröffentlicht wird.
 = 호프만 씨 맞죠? 테레자 그루버예요. 바로 경고해 둘게요. 여기서 있었던 일은 아무것도 보도되지 않아요.
 MIRA: Keine Sorge, denn ich bin nicht als Journalistin hier, sondern als Freundin von Daniel.
@@ -76,7 +76,7 @@ MIRA: Wir haben fünf Jahre lang im selben Büro gesessen, und er hat mir beigeb
 JAKOB: Hast du das neue Video gesehen, das am Sonntag aus Moskau veröffentlicht worden ist?
 = 일요일에 모스크바에서 공개된 새 영상 봤어?
 MIRA: Ich habe es bestimmt hundertmal gesehen, und er hat mindestens zwölf Kilo abgenommen und hustet die ganze Zeit.
-= 백 번은 봤을 거예요. 적어도 12킬로는 빠졌고, 계속 기침을 해요.
+= 백 번은 봤을 거야. 적어도 12킬로는 빠졌고, 계속 기침을 해.
 THERESA: Die Russen wissen genau, wie man Druck macht, denn ein kranker Gefangener ist ein sehr starkes Argument.
 = 러시아 쪽은 압박하는 법을 정확히 알아요. 아픈 수감자는 아주 강력한 논거거든요.
 MIRA: Daniel hat über eine Fabrik im Ural geschrieben, in der Drohnen gebaut werden, und das war Journalismus und keine Spionage.
@@ -84,15 +84,15 @@ MIRA: Daniel hat über eine Fabrik im Ural geschrieben, in der Drohnen gebaut we
 AYLIN: Das wissen wir alle, aber in Moskau ist das leider ein und dasselbe.
 = 우리 모두 알아요. 하지만 모스크바에선 안타깝게도 그게 똑같은 거예요.
 MIRA: Und jetzt soll er ausgerechnet gegen Katrin getauscht werden, also gegen die Frau, die dich verraten hat, Jakob.
-= 그런데 이제 하필 카트린이랑 바꾼다고요. 야콥, 당신을 배신한 바로 그 여자랑요.
+= 그런데 이제 하필 카트린이랑 바꾼다니. 야콥, 너를 배신한 바로 그 여자랑.
 JAKOB: Katrin hat mich verraten, das stimmt, aber sie ist auch die Einzige, die die Stimme am Telefon wirklich kennt.
 = 카트린이 날 배신한 건 맞아. 하지만 전화 속 그 목소리를 진짜로 아는 사람도 카트린뿐이야.
 MIRA: Was genau meinst du damit, und warum spielt das jetzt eine Rolle?
-= 그게 정확히 무슨 뜻이에요? 그리고 그게 지금 왜 중요해요?
+= 그게 정확히 무슨 뜻이야? 그리고 그게 지금 왜 중요해?
 JAKOB: Wenn Katrin über die Brücke geht, kommt sie nie wieder zurück, und mit ihr verschwindet alles, was sie über den Gärtner weiß.
 = 카트린이 다리를 건너면 다시는 못 돌아와. 그리고 정원사에 대해 그녀가 아는 모든 게 같이 사라지는 거야.
 MIRA: Und wenn sie nicht geht, bleibt Daniel in Russland, wo er vielleicht sogar stirbt.
-= 그리고 안 건너면 다니엘은 러시아에 남아요. 어쩌면 거기서 죽을지도 몰라요.
+= 그리고 안 건너면 다니엘은 러시아에 남아. 어쩌면 거기서 죽을지도 몰라.
 JAKOB: Das weiß ich, Mira, und glaub mir, ich denke seit Tagen an nichts anderes.
 = 알아, 미라. 믿어 줘. 며칠째 다른 생각은 하나도 못 하고 있어.
 WIRTIN: Darf ich der Dame aus Berlin noch ein Haferl bringen, denn sie schaut aus, als bräuchte sie dringend eins?
@@ -118,7 +118,7 @@ THERESA: Genau, denn dann bekommen die Russen einen echten Agenten zurück, eine
 = 맞아요. 그럼 러시아는 진짜 요원을, 자기네 사람을 돌려받는 거예요. 독일 기록 담당자 한 명보다 그게 더 값어치가 있죠.
 MIRA: Glauben Sie wirklich, dass Moskau so einen Tausch akzeptieren würde?
 = 모스크바가 그런 맞교환을 정말 받아들일 거라고 생각하세요?
-THERESA: Nemzow hat Saizew bei unserem ersten Gespräch zweimal ganz nebenbei erwähnt, und bei Russen ist „ganz nebenbei" nie ein Zufall.
+THERESA: Nemzow hat Saizew bei unserem ersten Gespräch zweimal ganz nebenbei erwähnt, und bei Russen ist „ganz nebenbei“ nie ein Zufall.
 = 넴초프가 첫 만남 때 자이체프를 지나가는 말처럼 두 번이나 꺼냈어요. 러시아 사람들한테 '지나가는 말'은 절대 우연이 아니에요.
 AYLIN: Und Wien wäre tatsächlich bereit, einen verurteilten Spion einfach so freizulassen?
 = 그리고 빈은 유죄 판결 받은 스파이를 정말 그렇게 쉽게 풀어 줄 의향이 있다고요?
@@ -128,9 +128,9 @@ JAKOB: Warum macht Österreich das überhaupt, wenn ihr mit unserem Problem doch
 = 너희는 우리 문제랑 사실 아무 상관도 없는데 오스트리아가 왜 그렇게까지 해?
 THERESA: Seit dem Fall Ott schaut ganz Europa auf uns und sagt, Wien sei ein Paradies für Spione, und ich möchte heuer einmal zeigen, dass wir auch anders können.
 = 오트 사건 이후로 유럽 전체가 우리를 보면서 빈은 스파이 천국이라고 하잖아. 올해는 한 번쯤 우리도 다르게 할 수 있다는 걸 보여 주고 싶어.
-AYLIN: Entschuldigung, aber was bedeutet eigentlich dieses Wort „heuer", das Sie gerade benutzt haben?
+AYLIN: Entschuldigung, aber was bedeutet eigentlich dieses Wort „heuer“, das Sie gerade benutzt haben?
 = 실례지만 방금 쓰신 '호이어'라는 말은 무슨 뜻이에요?
-THERESA: Es bedeutet „dieses Jahr", und verzeihen Sie, aber wenn ich müde bin, werde ich automatisch noch österreichischer.
+THERESA: Es bedeutet „dieses Jahr“, und verzeihen Sie, aber wenn ich müde bin, werde ich automatisch noch österreichischer.
 = '올해'라는 뜻이에요. 미안해요, 피곤하면 저절로 더 오스트리아식이 돼서요.
 MIRA: Und was würde in diesem Fall mit Katrin passieren, wenn sie nicht über die Brücke geht?
 = 그 경우에 카트린이 다리를 안 건너면 그녀는 어떻게 되는데요?
@@ -169,16 +169,16 @@ THERESA: Das macht Nemzow selbst, weil er darauf bestanden hat, und er behauptet
 AYLIN: Ein nächtlicher Spaziergang auf einer Grenzbrücke ist natürlich ausgesprochen romantisch.
 = 국경 다리 위의 밤 산책이라니, 물론 아주 낭만적이네요.
 #SECTION 위기 — WOVOR WIR ANGST HABEN
-JAKOB: Darf ich euch etwas Persönliches fragen, nämlich wovor ihr für Samstag am meisten Angst habt?
+JAKOB: Darf ich euch etwas Persönliches fragen, nämlich wovor ihr mit Blick auf Samstag am meisten Angst habt?
 = 개인적인 거 하나 물어봐도 돼? 토요일에 다들 뭐가 제일 무서운지.
 MIRA: Ich habe Angst davor, dass Daniel auf der Brücke steht und ich ihn nicht wiedererkenne, weil sie ihn kaputt gemacht haben.
-= 다니엘이 다리 위에 서 있는데 그들이 망가뜨려 놔서 제가 못 알아보는 게 무서워요.
+= 다니엘이 다리 위에 서 있는데 그들이 망가뜨려 놔서 내가 못 알아볼까 봐 무서워.
 THERESA: Ich habe Angst davor, dass ein einziger nervöser Polizist schießt, denn ein Schuss reicht, und alles ist vorbei.
 = 난 긴장한 경찰 한 명이 총을 쏘는 게 무서워. 한 발이면 다 끝이니까.
 AYLIN: Ich habe Angst vor dem Telefon, also davor, dass in letzter Minute jemand anruft und alles wieder ändert.
 = 난 전화가 무서워. 마지막 순간에 누가 전화해서 다 바꿔 버리는 거.
 MIRA: Und wovor hast du am meisten Angst, Jakob, wenn du schon so fragst?
-= 그렇게 물어보니까 묻는 건데, 야콥, 당신은 뭐가 제일 무서워요?
+= 그렇게 물어보니까 묻는 건데, 야콥, 너는 뭐가 제일 무서워?
 JAKOB: Ich habe Angst, dass Katrin über die Brücke geht und dass ich in diesem Moment erleichtert bin.
 = 카트린이 다리를 건너는 것, 그리고 그 순간 내가 안도하게 될까 봐 무서워.
 THERESA: Warum um Himmels willen solltest du dabei erleichtert sein?
@@ -186,7 +186,7 @@ THERESA: Warum um Himmels willen solltest du dabei erleichtert sein?
 JAKOB: Weil ich sie dann nie wieder sehen und nie entscheiden muss, ob ich ihr verzeihe oder nicht.
 = 그러면 다시는 그녀를 안 봐도 되고, 용서할지 말지 정하지 않아도 되니까.
 MIRA: Das ist ziemlich ehrlich, und ich glaube, das hätte nicht jeder so zugegeben.
-= 꽤 솔직하네요. 다들 그렇게 인정하진 못했을 거예요.
+= 꽤 솔직하네. 다들 그렇게 인정하진 못했을 거야.
 JAKOB: Mein Vater hat einmal gesagt, die Wahrheit sei wie kaltes Wasser, in das man besser auf einmal hineinspringt.
 = 우리 아버지가 그런 말을 한 적이 있어. 진실은 찬물 같아서 한 번에 뛰어드는 게 낫다고.
 AYLIN: Und wo ist eigentlich der Mikrofilm jetzt, den Brückner dir auf dem Schiff gegeben hat?
@@ -202,7 +202,7 @@ AYLIN: Jakob, ein Mikrofilm in einer Jackentasche auf einer Grenzbrücke, ist di
 JAKOB: Das ist mir klar, aber ich habe schon einmal einen Karton in einen Schrank gelegt und dem Dienstweg vertraut, und am nächsten Morgen war er weg.
 = 알아. 하지만 난 한 번 상자를 캐비닛에 넣고 공식 절차를 믿었어. 그리고 다음 날 아침 그게 사라졌지.
 MIRA: Hast du dir den Film eigentlich schon einmal genauer angesehen, seit Brückner ihn dir gegeben hat?
-= 브뤼크너가 그 필름을 준 뒤로 혹시 한 번이라도 자세히 봤어요?
+= 브뤼크너가 그 필름을 준 뒤로 혹시 한 번이라도 자세히 봤어?
 JAKOB: Gestern Nacht habe ich ihn mit einer Lupe angesehen, und man erkennt ein Formular mit Ort und Datum, Halle, dritter September 1981, und einen schwarzen Balken, wo der Name war.
 = 어젯밤에 돋보기로 봤어. 장소랑 날짜가 적힌 양식이 보여. 할레, 1981년 9월 3일. 그리고 이름이 있던 자리에 검은 줄이 있어.
 THERESA: Und was ist mit der Unterschrift, kann man die noch erkennen?
@@ -210,18 +210,18 @@ THERESA: Und was ist mit der Unterschrift, kann man die noch erkennen?
 JAKOB: Die Unterschrift ist noch da, klein und sehr ordentlich, wie die Handschrift von jemandem, der gern Formulare ausfüllt.
 = 서명은 아직 있어. 작고 아주 단정해. 양식 채우는 걸 좋아하는 사람의 필체처럼.
 MIRA: Das klingt eigentlich genau so wie bei dir, wenn ich ehrlich bin.
-= 솔직히 말하면 딱 당신 같네요.
+= 솔직히 말하면 딱 너 같네.
 JAKOB: Ja, genau wie bei mir, und ehrlich gesagt macht mir das fast am meisten Angst.
 = 그래, 딱 나 같아. 솔직히 그게 거의 제일 무서워.
-BRÜCKNER: Herr Wendland, hier spricht Brückner, denn die Schwester hat mir das Telefon für genau zwei Minuten gegeben.
+BRÜCKNER: Herr Wendland, hier spricht Brückner. Die Schwester hat mir das Telefon für genau zwei Minuten gegeben.
 = 벤틀란트 씨, 브뤼크너요. 간호사가 딱 2분만 전화기를 줬소.
-JAKOB: Herr Brückner, Sie sollten sich doch eigentlich ausruhen, statt mitten in der Nacht zu telefonieren!
-= 브뤼크너 씨, 한밤중에 전화하실 게 아니라 쉬셔야죠!
+JAKOB: Herr Brückner, Sie sollten sich doch eigentlich ausruhen, statt so spät am Abend noch zu telefonieren!
+= 브뤼크너 씨, 이렇게 늦은 시간에 전화하실 게 아니라 쉬셔야죠!
 BRÜCKNER: Ausruhen kann ich mich bald lange genug, aber hören Sie: Wenn Berlin sich meldet, glauben Sie nicht dem ersten Wort, sondern der Unterschrift.
 = 쉬는 건 곧 실컷 하게 될 거요. 하지만 들어요. 베를린에서 연락이 오면 첫마디를 믿지 말고 서명을 믿으시오.
 JAKOB: Was meinen Sie damit, dass ich der Unterschrift glauben soll?
 = 서명을 믿으라니, 그게 무슨 뜻이에요?
-BRÜCKNER: Wer unterschreibt, übernimmt Verantwortung, und wer Verantwortung übernimmt, verrät sich irgendwann selbst, denn das habe ich vierzig Jahre lang gelernt.
+BRÜCKNER: Wer unterschreibt, übernimmt Verantwortung, und wer Verantwortung übernimmt, verrät sich irgendwann selbst, und das habe ich in vierzig Jahren gelernt.
 = 서명하는 사람은 책임을 지는 거요. 그리고 책임을 지는 사람은 언젠가 스스로를 드러내게 되지. 그걸 40년 동안 배웠소.
 #SECTION 결말 — EINE ANWEISUNG AUS BERLIN
 WIRTIN: Die Herrschaften, es ist elf Uhr, und ich sperr jetzt zu, also wer noch etwas will, muss es jetzt sagen.
@@ -232,8 +232,8 @@ WIRTIN: Gute Nacht, und passt's am Samstag gut auf, denn die March ist viel tief
 = 안녕히 주무세요. 그리고 토요일에 조심들 해요. 마르히 강은 보기보다 훨씬 깊으니까.
 MIRA: Woher weiß diese Frau eigentlich, dass am Samstag etwas passieren wird?
 = 저분은 토요일에 무슨 일이 있다는 걸 대체 어떻게 아는 거예요?
-THERESA: Ich habe es Ihnen doch heute Morgen schon gesagt, dass in Hainburg jeder jeden kennt.
-= 오늘 아침에 말했잖아요. 하인부르크에선 다들 서로 안다고.
+THERESA: Das habe ich heute Morgen schon Frau Demir erklärt, denn in Hainburg kennt nun einmal jeder jeden.
+= 오늘 아침에 데미르 씨한테도 설명했어요. 하인부르크에선 원래 다들 서로 알거든요.
 AYLIN: Seid bitte einen Moment ruhig, denn ich habe gerade eine verschlüsselte Nachricht über den sicheren Kanal aus Berlin bekommen.
 = 잠깐 조용히 해 줘. 방금 베를린에서 보안 채널로 암호화된 메시지가 왔어.
 JAKOB: Ist das die Antwort auf deinen Bericht, also auf Plan B mit Saizew?
@@ -248,11 +248,11 @@ AYLIN: Sie ist jetzt offen, aber es ist kein Brief, sondern eine offizielle Anwe
 = 이제 열렸어. 그런데 이건 편지가 아니라 공식 지시야.
 JAKOB: Dann lies sie uns bitte Wort für Wort vor, Aylin.
 = 그럼 한 글자도 빼지 말고 읽어 줘, 아일린.
-AYLIN: „Betreff: Austausch Lorenz gegen Reiter. Der Austausch findet wie vereinbart am Samstag statt."
+AYLIN: „Betreff: Austausch Lorenz gegen Reiter. Der Austausch findet wie vereinbart am Samstag statt.“
 = "제목: 로렌츠와 라이터의 맞교환. 맞교환은 합의한 대로 토요일에 진행한다."
 THERESA: Und was steht da über Plan B, also über Saizew?
 = 그럼 플랜 B, 그러니까 자이체프에 대해선 뭐라고 쓰여 있어?
-AYLIN: „Alternative Vorschläge werden nicht weiterverfolgt. Kontakte mit österreichischen Stellen sind auf das Nötigste zu beschränken."
+AYLIN: „Alternative Vorschläge werden nicht weiterverfolgt. Kontakte mit österreichischen Stellen sind auf das Nötigste zu beschränken.“
 = "대안 제시는 더 이상 검토하지 않는다. 오스트리아 기관과의 접촉은 최소한으로 제한한다."
 THERESA: Auf das Nötigste beschränken, wie ausgesprochen freundlich von euren Leuten in Berlin.
 = 최소한으로 제한하라니, 베를린 사람들 참 유난히 친절하기도 하지.
@@ -264,13 +264,13 @@ AYLIN: Da steht noch ein letzter Satz, und ich fürchte, es ist der wichtigste v
 = 마지막 문장이 하나 더 있어. 아마 그게 제일 중요한 것 같아.
 JAKOB: Welcher Satz ist das, und warum klingst du plötzlich so leise?
 = 무슨 문장인데? 그리고 너 왜 갑자기 목소리가 그렇게 작아?
-AYLIN: „Der Austausch erfolgt ohne Bedingungen. Die Begleitung durch Herrn Wendland endet mit der Übergabe."
+AYLIN: „Der Austausch erfolgt ohne Bedingungen. Die Begleitung durch Herrn Wendland endet mit der Übergabe.“
 = "맞교환은 조건 없이 진행한다. 벤틀란트 씨의 동행은 인도와 함께 종료한다."
 THERESA: Ohne Bedingungen bedeutet also auch ohne Aussage, sodass wir von Katrin kein einziges Wort mehr hören, bevor sie geht.
 = 조건 없이라는 건 증언도 없이라는 거네. 떠나기 전까지 카트린에게서 단 한 마디도 더 못 듣는 거지.
 JAKOB: Und wer hat diese Anweisung am Ende unterschrieben, Aylin, wessen Name steht ganz unten auf dem Papier?
 = 그 지시에 결국 누가 서명했어, 아일린? 맨 아래에 누구 이름이 있어?
-AYLIN: „Im Auftrag: Dr. Helene Seidlitz, Bundeskanzleramt."
+AYLIN: „Im Auftrag: Dr. Helene Seidlitz, Bundeskanzleramt.“
 = "위임에 따라: 헬레네 자이들리츠 박사, 연방총리실."
 #NEXT
 3부 11화 — «Die Brücke an der Grenze»(국경의 다리) — 토요일 밤, 마르히 강 위 '자유의 다리'. 넴초프와 라이터가 슬로바키아 쪽에서, 카트린과 야콥이 오스트리아 쪽에서 걸어 나온다. 다리 한가운데서 카트린은 건너지 않겠다고 말하고, 야콥은 주머니 속 마이크로필름을 꺼내 든다. 그리고 어둠 속에서 총성이 울린다.

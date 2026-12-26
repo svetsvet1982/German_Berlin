@@ -24,7 +24,7 @@ WIEBKE: Papa hat von Ihnen erzählt: der neue Ingenieur aus Berlin, der so gut z
 = 아빠가 얘기했어요. 베를린에서 온 새 엔지니어인데, 다른 누구보다 말을 잘 들어 주는 사람이라고.
 JAKOB: Können Sie mir sagen, wie es ihm geht? Ich habe die ganze Nacht keine Nachricht bekommen.
 = 아버님 상태가 어떤지 알려 주실 수 있어요? 밤새 아무 소식도 못 들었어요.
-WIEBKE: Er hat ein Schädel-Hirn-Trauma, und die Ärzte haben ihn in ein künstliches Koma gelegt, damit das Gehirn Ruhe hat.
+WIEBKE: Er hat ein Schädel-Hirn-Trauma, und die Ärzte haben ihn ins künstliche Koma versetzt, damit das Gehirn Ruhe hat.
 = 뇌 외상이에요. 뇌가 쉴 수 있게 의사들이 인공 혼수 상태로 재웠어요.
 JAKOB: Wissen die Ärzte schon, wie lange er so schlafen muss?
 = 얼마나 그렇게 주무셔야 하는지 의사들이 벌써 알아요?
@@ -40,12 +40,12 @@ WIEBKE: Die Polizei sagt, er ist bei der Sturmflut auf dem nassen Steg ausgeruts
 = 경찰은 폭풍 해일 때 젖은 잔교에서 미끄러져 크게 넘어졌대요.
 JAKOB: Glauben Sie das, oder haben Sie Zweifel an dieser Erklärung?
 = 그 말을 믿으세요, 아니면 그 설명이 의심스러우세요?
-WIEBKE: Mein Vater ist vierzig Jahre lang über nasse Stege gelaufen, deshalb glaube ich nicht, dass er einfach ausrutscht.
-= 우리 아빠는 40년 동안 젖은 잔교 위를 걸었어요. 그래서 그냥 미끄러졌다는 건 안 믿어요.
+WIEBKE: Mein Vater ist fünfunddreißig Jahre lang über nasse Stege gelaufen, deshalb glaube ich nicht, dass er einfach ausrutscht.
+= 우리 아빠는 35년 동안 젖은 잔교 위를 걸었어요. 그래서 그냥 미끄러졌다는 건 안 믿어요.
 JAKOB: Mich wundert auch, warum er überhaupt im Dock war, denn er wollte eigentlich nach Hause, wegen der Sandsäcke.
 = 저도 애초에 왜 도크에 계셨는지 이상해요. 원래 모래주머니 때문에 집에 가신다고 했거든요.
-WIEBKE: Das weiß ich auch nicht. Als ich ihn um sechs angerufen habe, war er noch im Schrebergarten.
-= 저도 몰라요. 여섯 시에 전화했을 땐 아직 정원 오두막에 있었어요.
+WIEBKE: Das weiß ich auch nicht. Als ich ihn um halb acht angerufen habe, war er noch im Schrebergarten.
+= 저도 몰라요. 일곱 시 반에 전화했을 땐 아직 정원 오두막에 있었어요.
 JAKOB: Hat er dabei irgendetwas Besonderes gesagt, vielleicht etwas, das Ihnen erst jetzt komisch vorkommt?
 = 그때 뭔가 특별한 말씀을 하셨어요? 지금 와서야 이상하게 느껴지는 거라도?
 WIEBKE: Er hat nur gesagt: „Mach dir keine Sorgen, Deern, die Deiche halten." Das sagt er bei jedem Sturm.
@@ -111,11 +111,11 @@ JAKOB: Ich verstehe Ihre Wut sehr gut, weil ich selbst auch wütend bin.
 = 화나시는 거 정말 이해해요. 저도 화가 나거든요.
 WIEBKE: Auf wen sind Sie denn wütend, wenn nicht auf sich selbst?
 = 자기 자신이 아니면 대체 누구한테 화가 나는데요?
-JAKOB: Auf die Person, die ihn heute Nacht ins Dock gelockt hat, und ich verspreche Ihnen, dass ich sie finde.
+JAKOB: Auf die Person, die ihn letzte Nacht ins Dock gelockt hat, und ich verspreche Ihnen, dass ich sie finde.
 = 어젯밤 아버님을 도크로 불러낸 사람한테요. 그 사람을 꼭 찾겠다고 약속드릴게요.
 MATS: Opa hat am Sonntag gesagt, wer Waffen baut, muss genau wissen, wofür sie gebraucht werden.
 = 할아버지가 일요일에 그러셨어요. 무기를 만드는 사람은 그게 뭘 위해 쓰이는지 정확히 알아야 한다고.
-MATS: Ich habe den Fragebogen von der Bundeswehr immer noch nicht ausgefüllt, weil ich zuerst mit ihm reden wollte.
+MATS: Ich habe den Fragebogen von der Bundeswehr immer noch nicht abgeschickt, weil ich zuerst mit ihm reden wollte.
 = 저 아직 연방군 설문지를 안 냈어요. 할아버지랑 먼저 얘기하고 싶었거든요.
 JAKOB: Dann redest du mit ihm, wenn er aufwacht. Und er wacht auf, Mats, da bin ich mir sicher.
 = 그럼 할아버지 깨어나시면 얘기해. 깨어나실 거야, 마츠. 난 확신해.
@@ -125,7 +125,7 @@ AYLIN: Der Kaffee aus diesem Automaten ist noch schlimmer als bei uns im Büro, 
 JAKOB: Du hättest heute Morgen nicht auch noch sein Haus durchsuchen lassen müssen, Aylin.
 = 오늘 아침에 그 사람 집까지 뒤지게 할 필요는 없었잖아, 아일린.
 AYLIN: Doch, denn wer ihn angegriffen hat, wollte vielleicht etwas aus diesem Haus holen. Wir waren nur schneller.
-= 있었어. 그 사람을 공격한 사람이 그 집에서 뭔가 가져가려 했을 수도 있거든. 우리가 더 빨랐던 것뿐이야.
+= 아니, 필요했어. 그 사람을 공격한 사람이 그 집에서 뭔가 가져가려 했을 수도 있거든. 우리가 더 빨랐던 것뿐이야.
 JAKOB: Jetzt hasst mich seine Tochter, und ich kann es ihr nicht einmal übel nehmen.
 = 이제 그 사람 딸이 날 미워해. 그런데 탓할 수도 없어.
 AYLIN: Das gehört zu unserem Beruf: Man wird oft von genau den Leuten gehasst, die man eigentlich mag.
@@ -154,7 +154,7 @@ JAKOB: Er war wieder bei Annika, das wissen wir doch schon seit dem Abend im Elb
 = 또 아니카 집에 있었겠지. 엘베 터널에서의 그날 저녁부터 알고 있잖아.
 AYLIN: Also war es nicht Olbrich und auch nicht Harmsen. Jetzt denk ganz nüchtern mit mir nach, Jan.
 = 그럼 올브리히도 아니고 하름센도 아니야. 이제 아주 냉정하게 나랑 같이 생각해 봐, 얀.
-JAKOB: Wir hatten vier Versionen vom Köder: für Harmsen, für Olbrich, für Sveta und für den Testserver.
+JAKOB: Wir hatten vier Versionen des Köders: für Harmsen, für Olbrich, für Sveta und für den Testserver.
 = 미끼 판본이 네 개였어. 하름센 것, 올브리히 것, 스베타 것, 그리고 시험 서버 것.
 AYLIN: Geleakt wurde die Version von Harmsen. Wer konnte genau diese Version auswählen?
 = 유출된 건 하름센 판본이야. 바로 그 판본을 고를 수 있었던 사람은 누구지?
@@ -191,9 +191,9 @@ KATRIN: Gut, danke. Jakob, sag mir zuerst, wie es Harmsen geht. Ich habe die gan
 = 좋아요, 고마워요. 야콥, 하름센 씨가 어떤지 먼저 말해 줘. 밤새 그 생각만 했어.
 JAKOB: Er liegt im Koma, vielleicht zwei oder drei Tage. Was steht in den Logs, die du mitgebracht hast?
 = 혼수상태야. 이틀이나 사흘쯤. 가져온 기록엔 뭐가 있어?
-KATRIN: Erstens kam der Zugriff am Freitag um zweiundzwanzig Uhr nicht aus Harmsens Wohnung, wie es zuerst aussah.
+KATRIN: Erstens kam der Zugriff am Freitag um zweiundzwanzig Uhr nicht aus Harmsens Haus, wie es zuerst aussah.
 = 첫째, 금요일 22시 접속은 처음 보였던 것과 달리 하름센 집에서 온 게 아니야.
-AYLIN: Woher kam er dann, wenn nicht aus seiner Wohnung?
+AYLIN: Woher kam er dann, wenn nicht aus seinem Haus?
 = 그 사람 집이 아니면 그럼 어디서 왔어요?
 KATRIN: Von außen, über ein VPN. Jemand hat sich mit Harmsens Passwort von außerhalb der Werft angemeldet.
 = 바깥에서요, VPN을 통해서요. 누가 하름센 비밀번호로 조선소 밖에서 접속했어요.
@@ -248,8 +248,8 @@ KATRIN: Moment bitte, dieses Tastenfeld reagiert immer so langsam, wenn es kalt 
 = 잠깐만요, 이 키패드는 추우면 늘 반응이 느려요.
 JAKOB: Soll ich mich lieber umdrehen, während Sie den Code eingeben?
 = 코드 누르시는 동안 뒤돌아 있을까요?
-KATRIN: Das ist nicht nötig, denn ich wechsle den Code sowieso jede Woche. So, jetzt ist offen. Ich hole die Liste.
-= 그럴 필요 없어요. 어차피 매주 코드를 바꾸거든요. 됐다, 열렸어요. 명단 가져올게요.
+KATRIN: Das ist nicht nötig, Sie sind ja kein Spion, Herr Wendt. So, jetzt ist offen. Ich hole die Liste.
+= 그럴 필요 없어요. 벤트 씨가 스파이도 아니잖아요. 됐다, 열렸어요. 명단 가져올게요.
 AYLIN: Jan? Hier ist Aylin. Bist du gerade bei ihr am Sicherheitsraum?
 = 얀? 아일린이야. 지금 보안실에서 그 사람이랑 같이 있어?
 JAKOB: Ich stehe vor der Tür. Sie ist hineingegangen, um die Liste aus Bremen zu holen.

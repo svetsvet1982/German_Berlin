@@ -20,7 +20,7 @@ JAKOB: Guten Morgen, Frau Dr. Krüger. Vielen Dank, dass Sie sich so schnell Zei
 = 안녕하세요, 크뤼거 박사님. 이렇게 빨리 시간을 내 주셔서 정말 감사합니다.
 ILSE: Ich bin achtundsiebzig, also habe ich viel Zeit, aber leider nicht mehr so viel wie früher.
 = 난 일흔여덟이라 시간은 많아요. 다만 아쉽게도 예전만큼 많지는 않죠.
-JAKOB: Sind Sie nach 1990 oft hierher gekommen, oder ist das für Sie heute etwas Besonderes?
+JAKOB: Sind Sie nach 1990 oft hierhergekommen, oder ist das für Sie heute etwas Besonderes?
 = 1990년 이후로 여기 자주 오셨어요, 아니면 오늘이 특별한 날인가요?
 ILSE: Ich komme seit sechsunddreißig Jahren fast jede Woche, denn dieses Haus lässt mich einfach nicht los.
 = 36년째 거의 매주 와요. 이 건물이 날 도무지 놓아주질 않거든요.
@@ -28,7 +28,7 @@ JAKOB: Sie waren bei der Besetzung am fünfzehnten Januar 1990 dabei, wenn ich r
 = 제가 제대로 알고 있다면, 1990년 1월 15일 점거 때 그 자리에 계셨죠.
 ILSE: Ja, wir standen draußen am Tor, Tausende Menschen, und es war so kalt, dass man die Füße nicht mehr gespürt hat.
 = 네, 우린 밖에 정문 앞에 서 있었어요. 수천 명이요. 발에 감각이 없을 만큼 추웠죠.
-JAKOB: Hatten Sie damals keine Angst, dass die Soldaten auf die Menschen schießen?
+JAKOB: Hatten Sie damals keine Angst, dass die Soldaten auf die Menschen schießen würden?
 = 그때 군인들이 사람들한테 총을 쏠까 봐 무섭지 않으셨어요?
 ILSE: Natürlich hatte ich Angst, aber meine Wut war an diesem Abend größer als meine Angst.
 = 당연히 무서웠죠. 하지만 그날 저녁엔 분노가 두려움보다 더 컸어요.
@@ -98,7 +98,7 @@ JAKOB: Sie sagen „eigentlich", und ich habe das Gefühl, dass Sie trotzdem nac
 ILSE: Im Januar 1990 habe ich schon einmal die Regeln gebrochen, und ich bin alt genug, um es noch einmal zu tun.
 = 1990년 1월에 난 이미 한 번 규칙을 어겼어요. 그리고 한 번 더 그럴 만큼은 나이를 먹었죠.
 #SECTION 전개 2 — KARTA UND DIE SCHNIPSEL
-KATRIN: Entschuldigung, dass ich zu spät komme, aber meine Mittagspause ist leider sehr kurz.
+KATRIN: Entschuldigen Sie, dass ich zu spät komme, aber meine Mittagspause ist leider sehr kurz.
 = 늦어서 죄송해요. 점심시간이 아쉽게도 아주 짧아서요.
 JAKOB: Frau Dr. Krüger, das ist Katrin Lorenz, meine Kollegin aus dem Archiv, von der ich Ihnen erzählt habe.
 = 크뤼거 박사님, 이쪽은 제가 말씀드렸던 기록보관소 동료 카트린 로렌츠예요.
@@ -112,8 +112,8 @@ KATRIN: Karta ist ein Programm, das alte Karteikarten lesen kann, sogar wenn sie
 = 카르타는 옛날 색인 카드를 읽을 수 있는 프로그램이에요. 손으로 쓴 카드도요.
 ILSE: Ach, die künstliche Intelligenz, von der man jetzt überall hört, auch hier bei uns im Archiv.
 = 아, 요즘 어디서나 얘기하는 인공지능이군요. 여기 우리 문서고에서도 그렇고요.
-KATRIN: Das Bundesarchiv will damit Millionen Karten erkennen lassen, und das spart wahrscheinlich viele Jahre Arbeit.
-= 연방기록원이 그걸로 수백만 장의 카드를 인식시키려고 해요. 아마 몇 년 치 일을 아낄 수 있을 거예요.
+KATRIN: Das Bundesarchiv will mit so einer Software Millionen Karten erkennen lassen, und das spart wahrscheinlich viele Jahre Arbeit.
+= 연방기록원도 그런 프로그램으로 수백만 장의 카드를 인식시키려고 해요. 아마 몇 년 치 일을 아낄 수 있을 거예요.
 ILSE: Vielleicht, aber man hat uns auch versprochen, dass die Maschine für die Schnipsel Jahre spart.
 = 그럴지도요. 하지만 종잇조각 맞추는 기계도 몇 년을 아껴 줄 거라고 약속했었죠.
 JAKOB: Sie meinen die virtuelle Rekonstruktion, aber dieses Projekt ist doch inzwischen eingestellt worden, oder?
@@ -124,7 +124,7 @@ KATRIN: Karta ist anders, weil sie nichts zusammenklebt, sondern nur liest, was 
 = 카르타는 달라요. 뭘 붙이는 게 아니라 이미 있는 걸 읽기만 하거든요.
 ILSE: Sie sagen „sie" zu einem Programm, so als ob Sie von einer Person sprechen würden.
 = 프로그램한테 "그녀"라고 하네요. 마치 사람 얘기를 하는 것처럼요.
-KATRIN: Ich arbeite jeden Tag mit ihr zusammen, und da wird man mit der Zeit einfach vertraut.
+KATRIN: Ich arbeite jeden Tag mit ihr zusammen, und da wird sie einem mit der Zeit einfach vertraut.
 = 매일 같이 일하다 보면 시간이 지나면서 자연스럽게 친해지거든요.
 JAKOB: Katrin, kann Karta die Handschrift auf der Karte meines Vaters mit den Karten hier vergleichen?
 = 카트린, 카르타가 우리 아버지 카드 글씨를 여기 카드들이랑 비교할 수 있어?
@@ -244,7 +244,7 @@ KATRIN: Sie ist achtundsiebzig und hat fast ihr ganzes Leben mit diesem Haus ver
 = 일흔여덟이시고 거의 평생을 그 건물과 함께 보내셨잖아. 그걸 잊으면 안 돼.
 JAKOB: Als du draußen warst, hat sie übrigens nach dir gefragt.
 = 그런데 네가 밖에 나갔을 때 박사님이 너에 대해 물어보셨어.
-KATRIN: Nach mir? Was wollte sie denn über mich wissen, wenn sie mich gar nicht kennt?
+KATRIN: Nach mir? Was wollte sie denn über mich wissen, obwohl sie mich gar nicht kennt?
 = 나에 대해? 나를 알지도 못하면서 뭘 알고 싶으셨대?
 JAKOB: Nichts Besonderes, sie hat nur gefragt, warum du zum Telefonieren immer nach draußen gehst.
 = 별건 아니야. 넌 왜 통화할 때마다 밖으로 나가냐고 물어보셨어.
@@ -254,7 +254,7 @@ JAKOB: Genau das habe ich ihr auch gesagt, und dann hat sie nicht mehr weitergef
 = 나도 바로 그렇게 말했어. 그랬더니 더 이상 묻지 않으셨어.
 KATRIN: Siehst du. Geh jetzt schlafen, Herr Archivar, denn Brückner ist tot, und der Karton bleibt verschwunden.
 = 거봐. 이제 가서 자, 기록관 나리. 브뤼크너는 죽었고 상자는 계속 사라진 채니까.
-JAKOB: Warte mal, auf der anderen Leitung kommt gerade ein Anruf von einer unbekannten Nummer.
+JAKOB: Warte mal, auf der anderen Leitung kommt gerade ein Anruf von einer unbekannten Nummer rein.
 = 잠깐, 다른 회선으로 모르는 번호에서 전화가 와.
 KATRIN: Um diese Zeit? Geh bitte nicht ran, Jakob, das ist bestimmt nichts Gutes.
 = 이 시간에? 받지 마, 야콥. 분명 좋은 일은 아닐 거야.

@@ -32,15 +32,15 @@ MIRA: Ich höre alles, aber ich schreibe noch nichts, solange du mir kein Zeiche
 = 다 듣지만, 네가 신호를 주기 전까지는 아직 아무것도 안 쓸게.
 JAKOB: Er hat aber gesagt, dass ich allein kommen soll, und wenn er Sie sieht, geht er sofort wieder.
 = 하지만 그는 혼자 오라고 했어요. 당신을 보면 바로 가 버릴 거예요.
-MIRA: Er wird mich nicht sehen, denn hier stehen jede Nacht zweihundert Frauen mit einem Bier am Kiosk.
-= 날 못 볼 거야. 여긴 매일 밤 매점 앞에 맥주 든 여자가 이백 명은 서 있으니까.
+MIRA: Er wird mich nicht sehen, denn hier stehen jede Nacht zweihundert Leute mit einem Bier am Kiosk.
+= 날 못 볼 거야. 여긴 매일 밤 매점 앞에 맥주 든 사람이 이백 명은 서 있으니까.
 JAKOB: Aber Sie trinken doch gar kein Bier, das haben Sie mir selbst erzählt.
 = 하지만 당신은 맥주 안 마시잖아요. 직접 그렇게 말했잖아요.
 MIRA: Heute trinke ich ausnahmsweise eins, denn das ist meine Tarnung.
 = 오늘은 예외로 한 병 마실 거야. 그게 내 위장이니까.
 JAKOB: Moment bitte, gerade ruft Katrin an, und ich will kurz mit ihr sprechen.
 = 잠깐만요, 지금 카트린한테서 전화가 와서 잠깐 통화할게요.
-KATRIN: Jakob? Wo bist du denn gerade? Es klingt so, als ob du draußen auf der Straße bist.
+KATRIN: Jakob? Wo bist du denn gerade? Es klingt so, als wärst du draußen auf der Straße.
 = 야콥? 지금 어디야? 밖에 길거리에 있는 것 같은데.
 JAKOB: Ich bin an der Warschauer Straße, weil ich gleich Brückner treffe.
 = 바르샤우어 거리야. 곧 브뤼크너를 만나거든.
@@ -53,7 +53,7 @@ KATRIN: Oberbaumbrücke, halb zwölf, okay, aber pass bitte gut auf dich auf, ja
 JAKOB: Das mache ich, und sobald alles vorbei ist, rufe ich dich wieder an.
 = 그럴게. 다 끝나면 바로 다시 전화할게.
 MIRA: Du hast ihr gerade gesagt, wo du bist und wann genau du dort sein wirst.
-= 방금 그 사람한테 네가 어디 있는지, 그리고 정확히 언제 거기 갈지 말했네.
+= 방금 카트린한테 네가 어디 있는지, 그리고 정확히 언제 거기 갈지 말했네.
 JAKOB: Katrin ist meine Kollegin, und ich arbeite seit zehn Jahren jeden Tag mit ihr zusammen.
 = 카트린은 제 동료예요. 10년 동안 매일 같이 일했어요.
 MIRA: Ich weiß, und ich sage ja auch nichts, denn als Journalistin höre ich nur gern sehr genau zu.
@@ -85,7 +85,7 @@ BRÜCKNER: Ich stehe genau in der Mitte, denn ein alter Mann sucht sich nicht me
 = 딱 가운데 서 있지요. 늙은이는 더 이상 설 자리를 고르지 않으니까.
 JAKOB: Sie haben meinen Vater gekannt, das haben Sie am Telefon schon angedeutet.
 = 제 아버지를 아셨죠. 전화로도 이미 그렇게 암시하셨잖아요.
-BRÜCKNER: Ja, ich kannte Günter, der in der Normannenstraße die Akten sortiert hat, sehr genau und sehr still.
+BRÜCKNER: Ja, ich kannte Günter, der in der Normannenstraße sehr genau und sehr still die Akten sortiert hat.
 = 그래요, 귄터를 알았지요. 노르만넨 거리에서 아주 꼼꼼하고 아주 조용하게 서류를 정리하던 사람.
 JAKOB: War er so wie Sie, oder war er ein ganz anderer Mensch?
 = 아버지도 당신 같은 사람이었나요, 아니면 완전히 다른 사람이었나요?
@@ -151,7 +151,7 @@ JAKOB: Der Echte? Meinen Sie damit etwa den Gärtner, von dem mein Vater geschri
 BRÜCKNER: Woher kennen Sie dieses Wort, das seit Jahrzehnten niemand mehr laut gesagt hat?
 = 수십 년 동안 아무도 소리 내 말하지 않은 그 단어를 어디서 들었소?
 JAKOB: Es steht im Notizbuch meines Vaters: „Wenn Spree auftaucht, frag nach dem Gärtner.“
-= 아버지 수첩에 적혀 있어요. "슈프레가 나타나면 정원사에게 물어라."
+= 아버지 수첩에 적혀 있어요. "슈프레가 나타나면 정원사를 물어라."
 BRÜCKNER: Günter, du alter Fuchs, du hast also doch alles aufgeschrieben, obwohl wir es verboten hatten.
 = 귄터, 이 늙은 여우 같으니. 우리가 금지했는데도 결국 다 적어 뒀군.
 JAKOB: Bitte sagen Sie es mir endlich: Wer ist der Gärtner, Herr Brückner?
@@ -167,24 +167,24 @@ JAKOB: Sie haben Angst, Herr Brückner, das höre ich an Ihrer Stimme.
 BRÜCKNER: Angst ist ein Luxus für junge Leute, aber ich möchte trotzdem nicht in einem Kanal enden.
 = 두려움은 젊은 사람들의 사치지요. 그래도 운하에서 생을 마치고 싶진 않소.
 #SECTION 위기 — FLUCHT DURCH KREUZBERG
-MIRA: Jakob, hörst du mich? Da sind zwei Männer, und einer kommt gerade von meiner Seite mit einer dunklen Jacke auf die Brücke.
+MIRA: Jakob, hörst du mich? Da sind zwei Männer, und einer mit einer dunklen Jacke kommt gerade von meiner Seite auf die Brücke.
 = 야콥, 들려? 남자가 둘이야. 하나가 짙은 색 재킷을 입고 지금 내 쪽에서 다리로 올라가.
 JAKOB: Herr Brückner, da kommt jemand, und zwar von beiden Seiten der Brücke.
 = 브뤼크너 씨, 누가 와요. 다리 양쪽에서요.
 BRÜCKNER: Natürlich kommen sie, denn Sie haben es jemandem gesagt, und man sagt es immer jemandem.
 = 당연히 오지요. 당신이 누군가에게 말했으니까. 사람은 늘 누군가에게 말하지요.
 JAKOB: Ich habe nur meiner Kollegin gesagt, wo ich bin, und sonst niemandem…
-= 저는 동료한테만 제가 어디 있는지 말했어요. 다른 사람한테는 아무도…
+= 저는 동료한테만 제가 어디 있는지 말했어요. 다른 사람한테는 아무한테도…
 MANN: Guten Abend, Herr Wendland. Bleiben Sie bitte ganz ruhig, dann passiert hier niemandem etwas.
 = 안녕하세요, 벤틀란트 씨. 침착하게 계시면 여기선 아무한테도 아무 일 없을 겁니다.
 JAKOB: Wer sind Sie, und was wollen Sie mitten in der Nacht von mir?
 = 누구세요? 그리고 이 한밤중에 저한테 뭘 원하시는 거죠?
 MANN: Ich bin jemand, der Ihnen einen Gefallen tut: Geben Sie mir den Umschlag, und dann gehen Sie einfach nach Hause.
-= 당신 부탁을 들어주는 사람이요. 그 봉투를 주시면 그냥 집에 가시면 됩니다.
+= 당신한테 호의를 베푸는 사람이요. 그 봉투를 주시면 그냥 집에 가시면 됩니다.
 JAKOB: Von welchem Umschlag sprechen Sie? Ich habe keine Ahnung, was Sie meinen.
 = 무슨 봉투 말씀이세요? 무슨 말인지 전혀 모르겠는데요.
-MANN: Herr Sebastian Roth lässt Sie grüßen, und er sagt, dass er Ihnen schon ein faires Angebot gemacht hat.
-= 제바스티안 로트 씨가 안부 전하랍니다. 이미 공정한 제안을 했다고 하시던데요.
+MANN: Herr Roth lässt Sie grüßen, und er sagt, dass er Ihnen schon ein faires Angebot gemacht hat.
+= 로트 씨가 안부 전하랍니다. 이미 공정한 제안을 했다고 하시던데요.
 BRÜCKNER: Laufen Sie, Wendland, Richtung Kreuzberg, denn ich bin zu alt, und mich will hier niemand.
 = 뛰어요, 벤틀란트. 크로이츠베르크 쪽으로. 나는 너무 늙어서 여기선 아무도 원하지 않아요.
 JAKOB: Ich lasse Sie hier nicht allein mit diesen Männern zurück!
@@ -256,8 +256,8 @@ MIRA: Er ist seit zwölf Minuten online, „Verschwundene Stasi-Akte: Wer jagt d
 = 12분 전에 올라갔어. "사라진 슈타지 파일: 누가 기록 담당자를 쫓는가?" 벌써 독자 3천 명이야.
 JAKOB: Steht mein Name irgendwo in diesem Artikel, auch nur ein einziges Mal?
 = 그 기사 어딘가에 제 이름이 한 번이라도 나와요?
-MIRA: Nein, dort steht nur „ein Mitarbeiter des Bundesnachrichtendienstes“, aber in deinem Haus können sie natürlich zählen.
-= 아니. "연방정보부 직원 한 명"이라고만 썼어. 하지만 너희 기관 사람들은 당연히 셀 줄 알지.
+MIRA: Nein, dort steht nur „ein Mitarbeiter des Bundesnachrichtendienstes“, aber in deinem Haus können sie natürlich eins und eins zusammenzählen.
+= 아니. "연방정보부 직원 한 명"이라고만 썼어. 하지만 너희 기관 사람들은 당연히 금방 짐작하겠지.
 JAKOB: Wir müssen sofort zurück zur Brücke, weil Brückner dort vielleicht noch Hilfe braucht.
 = 당장 다리로 돌아가야 해요. 브뤼크너가 거기서 도움이 필요할지도 몰라요.
 MIRA: Ich war schon dort, aber er ist weg, ohne Polizei und ohne Krankenwagen, einfach verschwunden.
@@ -270,8 +270,8 @@ JAKOB: Das ist noch ein Umschlag, und er hat ihn ganz offensichtlich für mich l
 = 봉투가 또 있네요. 분명히 저를 위해 두고 간 거예요.
 MIRA: Mach ihn auf, und ich halte dir dabei die Taschenlampe.
 = 열어 봐. 내가 손전등 비춰 줄게.
-JAKOB: Es ist eine gedruckte Liste mit dem Titel „Hafen Hamburg, Containerterminal, Schiffsabfahrten Dezember“.
-= 인쇄된 목록이에요. 제목은 "함부르크 항, 컨테이너 터미널, 12월 선박 출항표"고요.
+JAKOB: Es ist eine gedruckte Liste mit dem Titel „Hafen Hamburg, Containerterminal Burchardkai, Schiffsabfahrten Dezember“.
+= 인쇄된 목록이에요. 제목은 "함부르크 항, 부르하르트 부두 컨테이너 터미널, 12월 선박 출항표"고요.
 MIRA: Ein Fahrplan für Schiffe? Was will ein alter Stasi-Mann denn mit Schiffen in Hamburg?
 = 배 시간표? 늙은 슈타지 사람이 함부르크 배랑 대체 무슨 상관이야?
 JAKOB: Hier ist eine Zeile mit Bleistift markiert, genauso wie das Wort auf dem Karton.
@@ -284,8 +284,8 @@ MIRA: Weiter? Das bedeutet also, dass die Geschichte weitergeht, und zwar in Ham
 = 계속? 그러니까 이야기가 계속된다는 거네. 그것도 함부르크에서.
 JAKOB: Aber ich kenne in Hamburg niemanden, nicht einmal einen alten Schulfreund.
 = 하지만 저는 함부르크에 아는 사람이 아무도 없어요. 옛 학교 친구 하나도요.
-MIRA: Dann wird es langsam Zeit, und jetzt ruf Katrin an, weil du es ihr versprochen hast.
-= 그럼 이제 알 때가 됐네. 그리고 카트린한테 전화해. 약속했잖아.
+MIRA: Dann wird es langsam Zeit, dass du dort jemanden kennenlernst, und jetzt ruf Katrin an, weil du es ihr versprochen hast.
+= 그럼 이제 거기서 누굴 좀 알아 둘 때가 됐네. 그리고 카트린한테 전화해. 약속했잖아.
 JAKOB: Nein, heute Nacht rufe ich niemanden mehr an, auch Katrin nicht.
 = 아니요, 오늘 밤엔 더 이상 아무한테도 전화 안 할래요. 카트린한테도요.
 MIRA: Gut, du lernst wirklich schnell, Archivar, schneller, als ich gedacht habe.

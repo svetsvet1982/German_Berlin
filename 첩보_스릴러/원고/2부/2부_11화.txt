@@ -43,7 +43,7 @@ AYLIN: Das gefällt mir gar nicht, denn bei diesem Nebel sehen wir höchstens ze
 JAKOB: Sie hat keine Tasche und keine Waffe dabei, also gehe ich mit ihr.
 = 가방도 없고 무기도 없어. 그러니까 같이 걸을게.
 AYLIN: Gut, aber das Mikro bleibt an, und du bleibst immer zwischen ihr und dem Wasser.
-= 좋아. 하지만 마이크는 켜 두고, 넌 항상 그녀와 물 사이에 서 있어.
+= 좋아. 하지만 마이크는 켜 두고, 넌 항상 카트린과 물 사이에 서 있어.
 KATRIN: Sagen Sie Frau Demir einen schönen Gruß von mir, denn ich weiß, dass sie zuhört.
 = 데미르 씨한테 제 안부 전해 주세요. 듣고 있는 거 아니까요.
 JAKOB: Ja, sie hört jedes Wort. Also, Katrin, fang bitte an zu erzählen.
@@ -73,7 +73,7 @@ AYLIN: Frag sie, ob diese Akte offiziell im Archiv liegt oder nicht.
 = 그 파일이 공식적으로 문서고에 있는지 없는지 물어봐.
 JAKOB: Liegt die Akte deiner Mutter offiziell im Stasi-Unterlagen-Archiv?
 = 너희 어머니 파일이 공식적으로 슈타지 문서고에 있어?
-KATRIN: Nein, genau wie Ihr Karton gibt es diese Akte offiziell nicht, und nur die Stimme hat sie.
+KATRIN: Nein, genau wie Ihr Karton existiert diese Akte offiziell nicht, und nur die Stimme hat sie.
 = 아니요. 당신 상자처럼 그 파일은 공식적으로 존재하지 않아요. 그 목소리만 갖고 있어요.
 JAKOB: Und was wollte die Stimme dafür von dir haben?
 = 그래서 그 대가로 그 목소리가 너한테 뭘 원했는데?
@@ -83,7 +83,7 @@ JAKOB: Kleine Dinge… Du hast also zehn Jahre lang Kleinigkeiten aus unserem Ha
 = 사소한 것들… 그러니까 넌 10년 동안 우리 기관의 사소한 것들을 팔았구나.
 KATRIN: Ich habe nichts verkauft, Herr Wendland, denn ich habe nie einen einzigen Cent bekommen.
 = 전 아무것도 안 팔았어요, 벤틀란트 씨. 한 푼도 받은 적 없거든요.
-JAKOB: Aber warum hast du damals nicht einfach Nein gesagt und zu uns gekommen?
+JAKOB: Aber warum hast du damals nicht einfach Nein gesagt und bist zu uns gekommen?
 = 그런데 그때 왜 그냥 싫다고 하고 우리한테 오지 않았어?
 KATRIN: Meine Mutter hatte damals schon Herzprobleme, und ein einziger Zeitungsartikel hätte sie umgebracht.
 = 엄마는 그때 이미 심장이 안 좋았어요. 신문 기사 하나면 돌아가셨을 거예요.
@@ -102,7 +102,7 @@ AYLIN: Frag nach dem Namen. Hat die Stimme je einen Namen benutzt? Ist es ein Ma
 JAKOB: Frau Demir will wissen, wer die Stimme ist, und ob es ein Mann oder eine Frau war.
 = 데미르 씨가 그 목소리가 누군지, 남자였는지 여자였는지 알고 싶어 해.
 KATRIN: Die Stimme ist die Stimme am Telefon, und mehr sage ich hier an diesem Kanal nicht.
-= 그 목소리는 전화 속 목소리예요. 여기 이 운하에서는 더 말 안 해요.
+= 그 목소리는 전화 속 목소리예요. 이 무전 채널로는 더 말 안 해요.
 JAKOB: Katrin, bitte, das ist wirklich nicht der richtige Moment für Spiele.
 = 카트린, 제발. 지금은 정말 장난칠 때가 아니야.
 KATRIN: Das ist kein Spiel, sondern das Einzige, was ich in meinem Leben noch habe.
@@ -152,10 +152,10 @@ KATRIN: Der Satz war wirklich von mir, aber die Idee dahinter war nicht von mir.
 = 그 말은 정말 제 거였어요. 그런데 그 뒤에 있던 생각은 제 게 아니었어요.
 JAKOB: Was soll das heißen? Erklär mir das bitte genauer, denn ich verstehe es nicht.
 = 그게 무슨 뜻이야? 좀 더 자세히 설명해 줘. 이해가 안 돼.
-KATRIN: Die Werft hatte im Dezember ihren Mann verloren, den Ingenieur mit dem angeblichen Autounfall.
-= 조선소 쪽은 12월에 자기들 사람을 잃었어요. 교통사고가 났다는 그 엔지니어요.
-AYLIN: Das war der Subunternehmer, und wir haben an diesen Unfall nie wirklich geglaubt.
-= 그 하청업체 사람이야. 우린 그 사고를 한 번도 제대로 믿은 적 없어.
+KATRIN: Die Stimme hatte im Dezember ihren Mann in der Werft verloren, den Ingenieur mit dem angeblichen Autounfall.
+= 그 목소리는 12월에 조선소 안의 자기 사람을 잃었어요. 교통사고가 났다는 그 엔지니어요.
+AYLIN: Das war der Ingenieur vom Subunternehmer, und wir haben an diesen Unfall nie wirklich geglaubt.
+= 하청업체 엔지니어 말이야. 우린 그 사고를 한 번도 제대로 믿은 적 없어.
 KATRIN: Die Stimme brauchte einen neuen Weg in die Werft, und Sie, Herr Wendland, waren mein Ticket.
 = 그 목소리는 조선소로 들어갈 새 길이 필요했어요. 그리고 당신이, 벤틀란트 씨, 제 입장권이었어요.
 JAKOB: Ich habe Frau Demir gesagt, dass ich nur mit dir komme, also habe ich dich selbst hereingebracht.
@@ -222,8 +222,8 @@ JAKOB: Ich möchte, dass du wieder du zu mir sagst, wie früher im Keller.
 KATRIN: Das geht nicht mehr, Herr Wendland, und das wissen Sie genauso gut wie ich.
 = 그건 이제 안 돼요, 벤틀란트 씨. 당신도 저만큼 잘 알잖아요.
 #SECTION 결말 — EIN ANGEBOT IM NEBEL
-LAUTSPRECHER: Landungsbrücken, Brücke drei: Der letzte Fähranleger bleibt bis morgen früh geschlossen.
-= 란둥스브뤼켄 3번 다리입니다. 마지막 페리 승강장은 내일 아침까지 폐쇄됩니다.
+LAUTSPRECHER: Landungsbrücken, Brücke drei: Dieser Fähranleger bleibt wegen Nebels bis morgen früh geschlossen.
+= 란둥스브뤼켄 3번 다리입니다. 이 페리 승강장은 안개로 인해 내일 아침까지 폐쇄됩니다.
 KATRIN: Wir sind da, Brücke drei. Hier habe ich als Kind mit meinem Vater Fischbrötchen gegessen.
 = 다 왔어요, 3번 다리. 어릴 때 여기서 아빠랑 생선 빵을 먹었어요.
 JAKOB: Katrin, du kommst jetzt mit uns, denn es ist vorbei, und du weißt das besser als ich.

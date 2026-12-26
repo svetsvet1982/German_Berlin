@@ -13,12 +13,12 @@ THERESA | 오스트리아 DSN 수사관 · Mag. · 44세
 NEMZOW | 러시아 측 협상 대표 · 55세
 OBER | 카페 프라이나의 수석 웨이터 · 60대 · 빈 토박이
 #INTRO
-※ 빈에 도착한 다음 날 아침입니다. 카트린은 보호 시설로 옮겨졌고, 기차에서 그녀가 속삭인 말은 아직 야콥 혼자만 알고 있습니다. "모스크바가 아니라 정원사가 날 원한다." 오늘은 러시아 측 협상 대표와의 첫 예비 협상이 열립니다. 장소는 빈 사람들이 '중립 지대'라고 부르는 오래된 카페하우스입니다. 협상 대표 빅토르 넴초프는 완벽한 독일어를 쓰고, 2024년 8월 앙카라에서 있었던 대규모 수감자 맞교환을 선례로 꺼냅니다. 당시 독일은 베를린 티어가르텐 살인범을 석방했고, 그 결정은 지금도 정치적 부담으로 남아 있습니다. 표현 초점: 외교·협상 어휘 — verhandeln, Bedingung, Gegenleistung, Präzedenzfall, Zugeständnis, diplomatisch / 빈 카페 문화(Melange, Einspänner, Verlängerter, Herr Ober).
+※ 빈에 도착한 다음 날 아침입니다. 카트린은 보호 시설로 옮겨졌고, 어제 시설 앞에서 그녀가 속삭인 말은 아직 야콥 혼자만 알고 있습니다. "모스크바가 아니라 정원사가 날 원한다." 오늘은 러시아 측 협상 대표와의 첫 예비 협상이 열립니다. 장소는 빈 사람들이 '중립 지대'라고 부르는 오래된 카페하우스입니다. 협상 대표 빅토르 넴초프는 완벽한 독일어를 쓰고, 2024년 8월 앙카라에서 있었던 대규모 수감자 맞교환을 선례로 꺼냅니다. 당시 독일은 베를린 티어가르텐 살인범을 석방했고, 그 결정은 지금도 정치적 부담으로 남아 있습니다. 표현 초점: 외교·협상 어휘 — verhandeln, Bedingung, Gegenleistung, Präzedenzfall, Zugeständnis, diplomatisch / 빈 카페 문화(Melange, Einspänner, Verlängerter, Herr Ober).
 #SECTION 도입 — HERR OBER
-OBER: Grüß Gott, die Herrschaften, schön, dass Sie den Weg zu uns gefunden haben. Frau Magister, darf ich Ihnen wie immer bringen?
+OBER: Grüß Gott, die Herrschaften, schön, dass Sie den Weg zu uns gefunden haben. Frau Magister, darf ich Ihnen dasselbe bringen wie immer?
 = 안녕하세요, 여러분, 저희 집을 찾아 주셔서 반갑습니다. 마기스터 님, 늘 드시던 걸로 갖다 드릴까요?
 THERESA: Wie immer, Herr Franz, also eine Melange. Und für meine Gäste aus Deutschland, die heute zum ersten Mal hier sind …
-= 늘 먹던 걸로요, 프란츠 씨, 그러니까 멜랑주요. 그리고 오늘 처음 오신 독일 손님들은…
+= 늘 마시던 걸로요, 프란츠 씨, 그러니까 멜랑주요. 그리고 오늘 처음 오신 독일 손님들은…
 AYLIN: Ich hätte gern einfach einen Kaffee, bitte, und zwar schwarz und ohne Zucker.
 = 저는 그냥 커피 한 잔이면 돼요. 블랙으로, 설탕 없이요.
 OBER: „Einfach einen Kaffee", sagt die gnädige Frau. In diesem Haus gibt es allerdings dreiundzwanzig verschiedene Kaffees, und ich müsste schon wissen, welchen davon Sie meinen.
@@ -97,7 +97,7 @@ NEMZOW: Nein? Dann hätte er ihn schreiben sollen, denn er ist wahr. Sie müssen
 JAKOB: Sie kennen meinen Namen, obwohl wir uns noch nie begegnet sind. Das überrascht mich ein wenig.
 = 우리가 만난 적도 없는데 제 이름을 아시네요. 좀 놀랍군요.
 NEMZOW: Es ist nun einmal mein Beruf, Namen zu kennen, Herr Wendland. Herr Franz, wären Sie so freundlich, mir einen Verlängerten zu bringen?
-= 이름을 아는 게 원래 제 일이니까요, 벤틀란트 씨. 프란츠 씨, 페어랭에르터 한 잔 갖다 주시겠어요?
+= 이름을 아는 게 원래 제 일이니까요, 벤틀란트 씨. 프란츠 씨, 페어랭거터 한 잔 갖다 주시겠어요?
 OBER: Sehr wohl, Herr Nemzow, genau wie letzten Dienstag und wie alle Dienstage davor.
 = 알겠습니다, 넴초프 씨. 지난 화요일처럼, 그리고 그 전의 모든 화요일처럼요.
 AYLIN: Moment mal, Sie waren also letzte Woche schon in diesem Café? Das hat uns niemand gesagt.
@@ -160,7 +160,7 @@ NEMZOW: Frau Demir, Sie haben Humor, und das ist bei deutschen Beamten, mit dene
 AYLIN: Ich bin keine Beamtin, Herr Nemzow, sondern eine Angestellte, die seit Monaten zu wenig schläft.
 = 저는 공무원이 아니에요, 넴초프 씨. 몇 달째 잠이 모자란 직원일 뿐이죠.
 OBER: Hier ist Ihr Verlängerter, Herr Nemzow. Und für die gnädige Frau bringe ich noch ein Glas Wasser, weil sie ihres bereits ausgetrunken hat.
-= 페어랭에르터 나왔습니다, 넴초프 씨. 그리고 부인께는 이미 다 드셨으니 물 한 잔 더 갖다 드릴게요.
+= 페어랭거터 나왔습니다, 넴초프 씨. 그리고 부인께는 이미 다 드셨으니 물 한 잔 더 갖다 드릴게요.
 AYLIN: Vielen Dank, Herr Franz. Heißt das etwa, dass ich Ihren berühmten Test bestanden habe?
 = 고마워요, 프란츠 씨. 그럼 제가 그 유명한 시험을 통과했다는 뜻인가요?
 OBER: Gnädige Frau, in diesem Haus besteht man keine Tests. Man wird entweder bemerkt, oder man wird es eben nicht.
@@ -183,8 +183,8 @@ NEMZOW: Sie sprechen tatsächlich wie ein echter Archivar, Herr Wendland, und da
 = 정말 진짜 기록 담당자처럼 말씀하시네요, 벤틀란트 씨. 칭찬으로 하는 말이에요.
 JAKOB: Ich bin auch einer, selbst wenn man mir im Moment keine einzige Akte mehr anvertraut.
 = 저는 기록 담당자니까요. 지금은 파일 한 장도 맡겨 주지 않지만요.
-THERESA: Meine Herren und meine Dame, wir sind schon wieder bei der Philosophie gelandet. Ich bitte Sie, dass wir zum Ablauf zurückkehren.
-= 신사분들, 그리고 숙녀분, 또 철학으로 빠졌네요. 절차로 돌아가 주시기를 부탁드려요.
+THERESA: Meine Herren und meine Dame, wir sind schon wieder bei der Philosophie gelandet. Ich schlage vor, dass wir jetzt zum Ablauf zurückkehren.
+= 신사분들, 그리고 숙녀분, 또 철학으로 빠졌네요. 이제 절차로 돌아가자고 제안할게요.
 NEMZOW: Verzeihen Sie mir, Frau Magister. Wien macht mich jedes Mal ein wenig nachdenklicher, als es für einen Diplomaten gut ist.
 = 용서하세요, 마기스터 님. 빈에 오면 매번 외교관에게 좋은 것보다 조금 더 생각이 많아지네요.
 THERESA: Wien macht einen vor allem langsam, Herr Nemzow, und wir haben leider nur noch elf Tage Zeit.
@@ -222,8 +222,8 @@ NEMZOW: Dann klären Sie es am besten mit Frau Dr. Seidlitz, denn sie entscheide
 = 그럼 자이들리츠 박사와 정리하시는 게 좋겠네요. 듣자 하니 어차피 그분은 결정이 아주 빠르시다면서요.
 AYLIN: Woher wissen Sie eigentlich, wer bei uns in solchen Fragen entscheidet? Das ist keine öffentliche Information.
 = 이런 문제에서 우리 쪽에서 누가 결정하는지 도대체 어떻게 아세요? 그건 공개된 정보가 아닌데요.
-NEMZOW: Es steht doch in Ihren Zeitungen, Frau Demir, dass sie die neue Chefin im Sicherheitsrat werden soll. Auch wir lesen gelegentlich Zeitung.
-= 당신네 신문에 나와 있잖아요, 데미르 씨. 그분이 안보회의의 새 수장이 될 거라고요. 우리도 가끔은 신문을 읽습니다.
+NEMZOW: Es steht doch in Ihren Zeitungen, Frau Demir, dass sie das neue Sekretariat des Nationalen Sicherheitsrats leiten soll. Auch wir lesen gelegentlich Zeitung.
+= 당신네 신문에 나와 있잖아요, 데미르 씨. 그분이 국가안보회의의 새 사무국을 맡게 될 거라고요. 우리도 가끔은 신문을 읽습니다.
 JAKOB: Das ist aber noch längst nicht entschieden, auch wenn die Zeitungen gern so tun, als wäre es das.
 = 그건 아직 결정된 게 전혀 아니에요. 신문들이 마치 결정된 것처럼 굴고 싶어 하지만요.
 NEMZOW: In Berlin ist es vielleicht noch nicht entschieden. In Wien dagegen ist alles nur eine Frage der Zeit, und das gilt für fast jede Entscheidung.

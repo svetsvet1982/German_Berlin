@@ -28,8 +28,8 @@ JAKOB: Gut, Sveta. Was ist das für ein riesiger Ring, der da vorne auf den Stü
 SVETA: Das ist eine Sektion vom Druckkörper, Sektion drei, und sie hat einen Durchmesser von acht Metern.
 = 압력 선체의 한 구획이야. 3번 구획이고, 지름이 8미터야.
 JAKOB: Und die Naht da oben sieht ganz frisch aus. Wann habt ihr die geschweißt?
-= 그리고 저 위의 이음은 완전히 새 것 같아. 언제 용접했어?
-SVETA: Heute Morgen. Morgen machen wir die Ultraschallprüfung, und wenn sie gut ist, beginnen wir mit Sektion vier.
+= 그리고 저 위의 이음은 완전히 새것 같아. 언제 용접했어?
+SVETA: Heute Morgen. Morgen machen wir die Ultraschallprüfung, und wenn das Ergebnis gut ist, beginnen wir mit Sektion vier.
 = 오늘 아침에. 내일 초음파 검사를 하고, 결과가 좋으면 4번 구획을 시작해.
 JAKOB: Wie lange braucht ihr eigentlich für eine einzige Naht in dieser Größe?
 = 이만한 크기의 이음 하나에 원래 얼마나 걸려?
@@ -70,15 +70,15 @@ JAKOB: Nur ein bisschen. Ich habe jetzt einen Helm und großen Respekt vor Sekti
 = 조금만요. 이제 헬멧도 생겼고 3번 구획에 대한 존경심도 커졌어요.
 SVETA: Er lernt wirklich schnell, jedenfalls für einen Berliner, der bisher nur Containerschiffe kannte.
 = 진짜 빨리 배워. 적어도 지금까지 컨테이너선밖에 몰랐던 베를린 사람치곤.
-OLBRICH: Darf ich mich zu euch setzen? Heute gibt es Labskaus, aber ich nehme trotzdem lieber nur einen Salat.
-= 같이 앉아도 될까? 오늘 라프스카우스가 나오는데, 그래도 난 샐러드만 먹을래.
+OLBRICH: Ist hier noch ein Platz frei? Heute gibt es Labskaus, aber ich nehme trotzdem lieber nur einen Salat.
+= 여기 자리 있어요? 오늘 라프스카우스가 나오는데, 그래도 난 샐러드만 먹을래요.
 HARMSEN: Wer in Hamburg kein Labskaus isst, ist kein richtiger Hamburger, Marc, das sage ich dir schon seit Jahren.
 = 함부르크에서 라프스카우스 안 먹는 사람은 진짜 함부르크 사람이 아니야, 마르크. 몇 년째 말하잖아.
 OLBRICH: Ich komme aus Stuttgart, Jens, und das weißt du seit sechs Jahren ganz genau.
 = 난 슈투트가르트 출신이야, 옌스. 6년째 아주 잘 알잖아.
 JAKOB: Entschuldigung, aber was ist Labskaus eigentlich? In Berlin habe ich das noch nie gegessen.
 = 죄송한데, 라프스카우스가 대체 뭐예요? 베를린에선 한 번도 못 먹어 봤어요.
-SVETA: Kartoffeln, Fleisch und rote Bete mit einem Ei oben drauf. Es sieht schlimm aus, aber es schmeckt sehr gut.
+SVETA: Kartoffeln, Fleisch und rote Bete mit einem Ei obendrauf. Es sieht schlimm aus, aber es schmeckt sehr gut.
 = 감자, 고기, 비트에 위에 달걀 하나. 보기엔 끔찍한데 맛은 아주 좋아.
 HARMSEN: Früher haben das die Seeleute wochenlang gegessen, weil auf dem Schiff nichts anderes mehr da war.
 = 옛날엔 선원들이 그걸 몇 주씩 먹었어. 배에 다른 게 하나도 안 남았으니까.
@@ -86,9 +86,9 @@ OLBRICH: Apropos wochenlang: Jens, hast du Frau Ahlers inzwischen wegen deines L
 = 몇 주 얘기가 나와서 말인데, 옌스, 로그인 건은 이제 알러스 씨한테 알렸어?
 HARMSEN: Gleich am Montag habe ich es ihr gesagt, und sie war darüber natürlich nicht begeistert.
 = 월요일에 바로 말했지. 당연히 좋아하진 않더라.
-SVETA: Von welchem Login sprecht ihr? Ich habe davon noch gar nichts gehört.
+SVETA: Von welchem Login ist hier die Rede? Ich habe davon noch gar nichts gehört.
 = 무슨 로그인 얘기야? 난 아직 아무것도 못 들었어.
-HARMSEN: Jemand war am Sonntagabend mit meinem Namen im System, während ich bei Wiebke auf ihrem Geburtstag war.
+HARMSEN: Jemand war am Sonntagabend mit meinem Namen im System, während ich bei Wiebke auf ihrer Geburtstagsfeier war.
 = 내가 비프케 생일이라 걔네 집에 있던 일요일 밤에, 누가 내 이름으로 시스템에 들어왔어.
 SVETA: Das ist nicht lustig, Jens, besonders nicht nach allem, was im Herbst passiert ist.
 = 그거 웃을 일 아니야, 옌스. 가을에 그 일까지 있었는데 특히 더.
@@ -104,10 +104,10 @@ HARMSEN: Zehn Freitage hintereinander, und dann kam im Dezember plötzlich über
 = 열 번의 금요일 연속이었어. 그러다 12월에 갑자기 아무것도 안 올라왔지.
 OLBRICH: Ich glaube, dass es von außen kam, weil es im Dezember Drohnen über dem Gelände gab. Das stand sogar in der Zeitung.
 = 난 외부에서 온 거라고 생각해. 12월에 부지 상공에 드론이 떴거든. 신문에도 났었어.
-SVETA: Aber eine Drohne kann doch keine Fotos von Zeichnungen machen, die in einem geschlossenen Büro liegen, Marc.
-= 그래도 드론이 닫힌 사무실 안에 있는 도면을 찍을 순 없잖아, 마르크.
-OLBRICH: Moderne Drohnen können viel mehr, als du denkst, zum Beispiel Handydaten abgreifen.
-= 요즘 드론은 네 생각보다 훨씬 많은 걸 해. 예를 들면 휴대폰 데이터를 빼 가는 거.
+SVETA: Aber eine Drohne kann doch keine Fotos von Zeichnungen machen, die in einem geschlossenen Büro liegen, Dr. Olbrich.
+= 그래도 드론이 닫힌 사무실 안에 있는 도면을 찍을 순 없잖아요, 올브리히 박사님.
+OLBRICH: Moderne Drohnen können viel mehr, als Sie denken, Frau Koval, zum Beispiel Handydaten abgreifen.
+= 요즘 드론은 생각하시는 것보다 훨씬 많은 걸 해요, 코발 씨. 예를 들면 휴대폰 데이터를 빼 가는 거요.
 HARMSEN: Und moderne Menschen können noch viel mehr als Drohnen, und genau das ist mein Problem.
 = 그리고 요즘 사람들은 드론보다 훨씬 더 많은 걸 하지. 바로 그게 내 문제야.
 JAKOB: Aber warum war es dann im Dezember plötzlich still, wenn alles so gut funktioniert hat?
@@ -155,8 +155,8 @@ JAKOB: Vom Dienstag? Dann ist die Zeichnung ja noch ganz neu.
 = 화요일 거요? 그럼 도면이 아직 완전 새 거네요.
 HARMSEN: Sie ist zwei Tage alt, und außer mir haben sie bisher nur Marc und Sveta gesehen, und jetzt eben du.
 = 이틀 됐어. 나 말고는 지금까지 마르크랑 스베타만 봤어. 그리고 이제 너.
-JAKOB: Warum zeigst du sie ausgerechnet mir, obwohl ich erst seit drei Tagen hier bin?
-= 여기 온 지 사흘밖에 안 됐는데, 왜 하필 저한테 보여 줘요?
+JAKOB: Warum zeigst du sie ausgerechnet mir, obwohl ich erst seit Montag hier bin?
+= 월요일에 막 왔는데, 왜 하필 저한테 보여 줘요?
 HARMSEN: Weil du ab Montag an Sektion vier arbeitest und weil ich gute Leute nicht vier Wochen warten lasse.
 = 월요일부터 네가 4번 구획 일을 하니까. 그리고 좋은 사람을 4주나 기다리게 하진 않거든.
 JAKOB: Danke, Jens, das bedeutet mir wirklich viel, vor allem in den ersten Tagen.
@@ -259,8 +259,8 @@ JAKOB: Unten rechts steht „Sektion 4“, und daneben steht ein Datum in kleine
 = 오른쪽 아래에 "4번 구획"이라고 적혀 있고, 그 옆에 작은 글씨로 날짜가 있어요.
 AYLIN: Welches Datum steht da? Lesen Sie es mir bitte genau vor.
 = 무슨 날짜예요? 정확히 읽어 줘요.
-JAKOB: Da steht der zweite Februar, also letzter Dienstag, vor genau drei Tagen.
-= 2월 2일이라고 적혀 있어요. 지난 화요일, 딱 사흘 전이요.
+JAKOB: Da steht der zweite Februar, also der Dienstag dieser Woche, vor genau drei Tagen.
+= 2월 2일이라고 적혀 있어요. 이번 주 화요일, 딱 사흘 전이요.
 AYLIN: Das ist diese Woche, und das bedeutet, dass es keine alte Konzeptzeichnung mehr ist.
 = 이번 주네요. 이젠 옛날 개념도가 아니라는 뜻이에요.
 JAKOB: Nein, das ist ganz neu, und so etwas ist im Herbst noch nie im Forum aufgetaucht.

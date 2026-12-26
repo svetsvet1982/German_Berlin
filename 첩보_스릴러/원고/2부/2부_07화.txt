@@ -17,20 +17,20 @@ RADIO | 뉴스 라디오 아나운서 (가상 방송)
 #INTRO
 ※ 아일린이 준 시간은 48시간입니다. 화요일 저녁이면 BfV는 수석설계자 하름센을 체포합니다. 미끼 문서 네 판본 가운데 다크웹에 올라온 것은 하름센의 판본이었고, 어제 정원 오두막에서 하름센은 무기 수출에 대한 회의와 회사에 대한 분노를 털어놓았습니다. 월요일 저녁, 함부르크에 폭풍 해일 경보가 내립니다. 야콥은 아일린의 허락을 받고 밤에 하름센의 컴퓨터를 조사하기로 합니다. 조선소에서 야콥과 카트린은 서로 처음 보는 사이인 척 Sie를 씁니다. 야콥과 아일린도 아직 Sie를 씁니다. 표현 초점: 재난·기술 어휘 — Sturmflutwarnung, Stromausfall, Notstrom, Zeitstempel, Protokoll, zu perfekt, Funk.
 #SECTION 도입 — WARNUNG FÜR DIE ELBE
-RADIO: Achtung, eine Warnung für Hamburg: Für die kommende Nacht erwartet das Bundesamt eine schwere Sturmflut an der Elbe.
-= 함부르크에 경보입니다. 연방 해양청은 오늘 밤 엘베 강에 강한 폭풍 해일이 올 것으로 예상하고 있습니다.
+RADIO: Achtung, eine Warnung für Hamburg: Für die kommende Nacht erwartet das Bundesamt für Seeschifffahrt und Hydrographie eine schwere Sturmflut an der Elbe.
+= 함부르크에 경보입니다. 연방 해운수로청은 오늘 밤 엘베 강에 강한 폭풍 해일이 올 것으로 예상하고 있습니다.
 RADIO: Das Hochwasser soll gegen dreiundzwanzig Uhr etwa drei Meter über dem normalen Stand liegen, an manchen Stellen sogar mehr.
 = 수위는 밤 열한 시쯤 평소보다 약 3미터 높아지고, 곳에 따라서는 그보다 더 오를 것으로 보입니다.
 RADIO: Der Fischmarkt und Teile der Hafencity werden ab zwanzig Uhr gesperrt, deshalb parken Sie dort bitte nicht.
 = 피시마르크트와 하펜시티 일부는 저녁 여덟 시부터 통제되니, 그곳에는 주차하지 마십시오.
 HARMSEN: Hörst du das, Jan? Wenn der Wind so aus Nordwest drückt, wird die Elbe heute Nacht richtig wütend.
 = 들었어, 얀? 바람이 저렇게 북서쪽에서 밀어붙이면 오늘 밤 엘베 강이 제대로 화를 낼 거야.
-JAKOB: Drei Meter klingen für mich sehr viel, aber ich komme aus Berlin. Ist das für Hamburg auch viel?
+JAKOB: Drei Meter klingen für mich nach sehr viel, aber ich komme aus Berlin. Ist das für Hamburg auch viel?
 = 3미터면 나한텐 엄청나게 들리는데, 난 베를린 사람이라서. 함부르크에서도 많은 거야?
 HARMSEN: Viel genug, aber nicht so schlimm wie 1962. Damals hat meine Mutter in Wilhelmsburg gewohnt, direkt hinter dem Deich.
 = 충분히 많지. 그래도 1962년만큼 나쁘진 않아. 그때 우리 어머니가 빌헬름스부르크에, 제방 바로 뒤에 사셨거든.
-JAKOB: Meinst du die große Flut von 1962, von der man in der Schule gelernt hat?
-= 학교에서 배웠던 그 1962년 대홍수 말하는 거야?
+JAKOB: Meinst du die große Flut von 1962, von der wir alle in der Schule gehört haben?
+= 우리 다 학교에서 배웠던 그 1962년 대홍수 말하는 거야?
 HARMSEN: Genau die. Über dreihundert Menschen sind gestorben, und seitdem haben wir hohe Deiche und sehr viel Respekt vor dem Wasser.
 = 바로 그거. 삼백 명 넘게 죽었고, 그 뒤로 우린 제방을 높이 쌓고 물을 아주 무서워하게 됐지.
 JAKOB: Fahren Sie jetzt nach Hause, bevor die Straßen gesperrt werden?
@@ -42,9 +42,9 @@ JAKOB: Entschuldige, das ist noch ungewohnt für mich. Fährst du jetzt nach Hau
 HARMSEN: Ja, ich will noch Sandsäcke vor meinen Schuppen legen, sonst schwimmt mein Werkzeug weg. Wat mutt, dat mutt.
 = 응, 오두막 앞에 모래주머니를 쌓아야 해. 안 그러면 공구가 떠내려가거든. 해야 할 건 해야지.
 JAKOB: Bist du nicht müde? Gestern war ein langer Tag für dich, und heute warst du schon um sieben in der Halle.
-= 안 피곤해? 어제 너한테 긴 하루였는데, 오늘도 아침 일곱 시부터 작업장에 있었잖아.
+= 안 피곤해? 어제 하루가 길었잖아. 오늘도 아침 일곱 시부터 작업장에 있었고.
 HARMSEN: Gestern war ein guter Tag, weil ich lange nicht mehr so viel geredet habe. Das tut manchmal gut.
-= 어제는 좋은 날이었어. 그렇게 말을 많이 한 게 오랜만이었거든. 가끔은 그게 도움이 돼.
+= 어제는 좋은 날이었어. 그렇게 말을 많이 한 게 오랜만이었거든. 가끔은 그게 좋더라.
 JAKOB: Ich habe dir gern zugehört, auch wenn manche Dinge nicht leicht zu hören waren.
 = 듣기 쉽지 않은 얘기도 있었지만, 네 얘기를 듣는 건 좋았어.
 HARMSEN: Das merkt man. Du hörst zu wie ein Pastor, oder vielleicht wie ein Polizist, das weiß ich noch nicht genau.
@@ -54,9 +54,9 @@ JAKOB: Eher wie ein Ingenieur, glaube ich. Wir hören genau hin, bis wir merken,
 HARMSEN: Nu man to. Aber bleib nicht zu lange, denn bei Sturm ist die Werft kein guter Ort für einen Berliner.
 = 그럼 수고해. 그래도 너무 오래 있지 마. 폭풍 칠 땐 조선소가 베를린 사람한테 좋은 곳이 아니야.
 JAKOB: Versprochen, ich mache nur noch die Unterlagen fertig und gehe dann auch. Moin, Jens.
-= 약속할게. 서류만 마무리하고 나도 갈 거야. 잘 가, 옌스.
-HARMSEN: Moin? Ja, das sagt man hier auch abends. Du lernst schnell, Berliner, das gefällt mir.
-= 모인? 그래, 여기선 저녁에도 그렇게 말하지. 빨리 배우네, 베를린 사람. 마음에 들어.
+= 약속할게. 서류만 마무리하고 나도 갈 거야. 모인, 옌스.
+HARMSEN: Moin sagt man hier auch abends, aber eigentlich zur Begrüßung und nicht zum Abschied. Trotzdem lernst du schnell, Berliner, das gefällt mir.
+= 모인은 여기서 저녁에도 하는 말이긴 한데, 원래 헤어질 때가 아니라 만날 때 하는 인사야. 그래도 빨리 배우네, 베를린 사람. 마음에 들어.
 #SECTION 전개 1 — ZU PERFEKT
 AYLIN: Wendt, hören Sie mich auf Kanal drei? Ich will wissen, ob Sie jetzt allein sind.
 = 벤트, 3번 채널로 들려요? 지금 혼자인지 알고 싶어요.
@@ -84,7 +84,7 @@ JAKOB: Es sind keine Fotos darin, sondern nur Dateien: Kormoran, Druckkörper, S
 = 사진은 없고 파일뿐이에요. 코르모란, 압력 선체, 용접 이음… 포럼에 올라온 조각들이에요.
 AYLIN: Sind es wirklich alle Fragmente, oder nur ein Teil von dem, was im Netz gelandet ist?
 = 정말 전부예요, 아니면 인터넷에 올라온 것 중 일부만이에요?
-JAKOB: Es sind alle aus diesem Monat und drei alte aus dem Herbst, jeweils mit Datum. Die letzte Datei ist seine Version vom Köder.
+JAKOB: Es sind alle aus diesem Monat und drei alte aus dem Herbst, jeweils mit Datum. Die letzte Datei ist seine Version des Köderdokuments.
 = 이번 달 것 전부랑 가을의 옛날 것 세 개예요. 각각 날짜까지 있어요. 마지막 파일은 그 사람이 받은 미끼 판본이고요.
 AYLIN: Dann haben wir ihn endlich, und ich rufe sofort das Team an, damit es morgen früh bereitsteht.
 = 그럼 드디어 잡았네요. 내일 아침에 대기하도록 지금 바로 팀에 전화할게요.
@@ -206,8 +206,8 @@ SVETA: Bei einem Druckkörpertest geht niemand weg, Jan. Er stand neben mir und 
 = 압력 선체 시험 중엔 아무도 자리를 안 떠, 얀. 내 옆에 서서 커피를 너무 많이 마셨어.
 JAKOB: Um zweiundzwanzig Uhr hat jemand mit seinem Konto eine geheime Datei geöffnet, angeblich von zu Hause aus.
 = 22시에 누가 그 사람 계정으로 기밀 파일을 열었어. 집에서 접속한 걸로 되어 있고.
-SVETA: Das ist unmöglich, weil er nicht einmal sein Handy dabeihatte. Er war hier, das schwöre ich dir.
-= 그건 불가능해. 휴대폰도 안 갖고 있었거든. 그 사람은 여기 있었어. 맹세해.
+SVETA: Das ist unmöglich, denn er war hier und hatte nicht einmal sein Handy dabei. Außerdem hat er zu Hause gar keinen Computer, das weiß jeder.
+= 그건 불가능해. 그 사람은 여기 있었고 휴대폰도 안 갖고 있었어. 게다가 집에는 컴퓨터도 없어. 다들 아는 얘기야.
 JAKOB: Dann saß nicht Jens am Rechner, sondern jemand, der sein Passwort kennt.
 = 그럼 컴퓨터 앞에 있던 건 옌스가 아니라 그 사람 비밀번호를 아는 누군가야.
 SVETA: Jan, jetzt sag mir ehrlich: Wer bist du eigentlich, und warum fragst du so etwas?
@@ -243,7 +243,7 @@ AYLIN: Wann sonst? Du hast mir gerade einen großen Fehler erspart, und das verg
 = 그럼 언제 해? 네가 방금 내 큰 실수를 막아 줬어. 그건 안 잊을 거야.
 JAKOB: Ich heiße Jakob, aber hier auf der Werft bin ich natürlich weiter Jan.
 = 내 이름은 야콥이야. 그래도 여기 조선소에선 물론 계속 얀이고.
-AYLIN: Dann eben Jan. Ich sage das Team für morgen ab und erkläre das in Köln selbst.
+AYLIN: Dann eben Jan. Ich sage den Einsatz für morgen ab und erkläre das in Köln selbst.
 = 그럼 얀이라고 하지. 내일 팀 출동은 취소하고, 쾰른에는 내가 직접 설명할게.
 JAKOB: Noch etwas: Sein Passwort liegt auf einem Zettel unter der Tastatur, das hat mir jemand erzählt.
 = 하나 더. 그 사람 비밀번호가 키보드 밑 메모지에 있대. 누가 그렇게 말해 줬어.

@@ -73,10 +73,10 @@ RADIO: Gleichzeitig wächst die Kritik an der Geheimdienstreform. Ein Abgeordnet
 = 동시에 정보기관 개혁안에 대한 비판도 커지고 있습니다. 한 의원은 이렇게 말했습니다. 장관 파일 하나도 잃어버린 기관이 이제 해킹까지 하게 해 달라는 거냐고요.
 KATRIN: Autsch, das trifft uns direkt, weil es ja um unser Archiv geht.
 = 아야, 우리한테 바로 꽂히네. 우리 기록보관소 얘기잖아.
-JAKOB: Es trifft vor allem die Wahrheit, denn wir haben die Akte wirklich verloren.
-= 무엇보다 사실에 꽂히는 말이지. 우리가 정말 파일을 잃어버렸으니까.
-RADIO: Der Bundestag hat das Gesetz am Freitag vor einer Woche beschlossen. Im Bundesrat ist es noch nicht durch. Einige Länder wollen jetzt neu prüfen.
-= 연방의회는 지지난주 금요일 이 법안을 의결했습니다. 연방참사원 절차는 아직 끝나지 않았습니다. 일부 주는 이제 다시 검토하겠다는 입장입니다.
+JAKOB: Es trifft vor allem ins Schwarze, denn wir haben die Akte wirklich verloren.
+= 무엇보다 정곡을 찔렀지. 우리가 정말 파일을 잃어버렸으니까.
+RADIO: Der Bundestag hat das Gesetz am dreizehnten November beschlossen. Im Bundesrat ist es noch nicht durch. Einige Länder wollen jetzt neu prüfen.
+= 연방의회는 11월 13일 이 법안을 의결했습니다. 연방참사원 절차는 아직 끝나지 않았습니다. 일부 주는 이제 다시 검토하겠다는 입장입니다.
 KATRIN: Mach bitte aus, denn ich kann diese Nachrichten heute einfach nicht mehr hören.
 = 제발 꺼 줘. 오늘은 이런 뉴스 더는 못 듣겠어.
 JAKOB: Gut, dann fragen wir uns der Reihe nach, was wir eigentlich wirklich wissen.
@@ -154,8 +154,8 @@ JAKOB: Das war Horst Brückner, ein Major der Staatssicherheit, der laut Ihrer A
 = 호르스트 브뤼크너였습니다. 슈타지 소령이고, 당신네 기록에 따르면 1994년부터 죽은 사람이죠.
 SCHULTE: Laut unserer Akte, das ist interessant. Und dieser Mann hat Ihnen ein Dokument gegeben?
 = 우리 기록에 따르면이라, 흥미롭네요. 그리고 그 남자가 당신에게 문서를 건넸습니까?
-JAKOB: Er hat mir Seite siebenundvierzig gegeben, und das Original liegt seit gestern mit Quittung bei Ihnen im Tresor.
-= 47쪽을 줬습니다. 원본은 어제부터 영수증과 함께 이곳 금고에 있어요.
+JAKOB: Er hat mir Seite siebenundvierzig gegeben, und das Original liegt seit Sonntag mit Quittung bei Ihnen im Tresor.
+= 47쪽을 줬습니다. 원본은 일요일부터 영수증과 함께 이곳 금고에 있어요.
 SCHULTE: Sie haben das Original also freiwillig abgegeben, ohne dass jemand Sie darum gebeten hat?
 = 그러니까 아무도 요청하지 않았는데 원본을 자발적으로 제출하셨다는 거군요?
 JAKOB: Ich bin Archivar, und ein Original gehört ins Archiv und nicht in meine Küche.
@@ -171,7 +171,7 @@ JAKOB: Nicht von mir und auch nicht von Katrin, und das habe ich schon letzte Wo
 SCHULTE: Bei Frau Lorenz sind Sie sich offenbar sehr sicher, Herr Wendland.
 = 로렌츠 씨에 대해서는 아주 확신하시는 모양이군요, 벤틀란트 씨.
 JAKOB: Wir arbeiten seit zehn Jahren im selben Keller, und da lernt man einen Menschen gut kennen.
-= 우린 10년 동안 같은 지하실에서 일했어요. 그러면 사람을 잘 알게 되죠.
+= 우린 10년째 같은 지하실에서 일하고 있어요. 그러면 사람을 잘 알게 되죠.
 SCHULTE: Das hoffe ich für Sie, und hier ist meine Entscheidung: Sie werden nicht entlassen.
 = 그러길 바랍니다. 제 결정은 이렇습니다. 해고되지는 않습니다.
 JAKOB: Ich höre an Ihrer Stimme, dass jetzt noch ein „Aber" kommt.
@@ -195,8 +195,8 @@ JAKOB: Ich habe nur meine Arbeit gemacht, und mehr wollte ich eigentlich nie.
 = 저는 제 일을 했을 뿐이에요. 원래 그 이상을 바란 적도 없고요.
 SEIDLITZ: Genau das meine ich, denn Menschen wie Sie braucht dieses Land, gerade jetzt mit dem neuen Gesetz.
 = 바로 그 말이에요. 이 나라엔 당신 같은 사람이 필요해요. 새 법이 생기는 지금 같은 때엔 더더욱.
-JAKOB: Dieses Gesetz hat in dieser Woche aber nicht besonders viele Freunde, wenn ich das Radio richtig verstehe.
-= 제가 라디오를 제대로 들었다면, 이번 주엔 그 법에 친구가 그다지 많지 않던데요.
+JAKOB: Dieses Gesetz hat in diesen Tagen aber nicht besonders viele Freunde, wenn ich das Radio richtig verstehe.
+= 제가 라디오를 제대로 들었다면, 요즘 그 법에 친구가 그다지 많지 않던데요.
 SEIDLITZ: Gesetze brauchen keine Freunde, sondern Zeit. Sagen Sie, hat Herr Brückner Ihnen außer der Seite noch etwas gegeben?
 = 법은 친구가 아니라 시간이 필요해요. 그런데, 브뤼크너 씨가 그 한 장 말고 다른 것도 줬나요?
 JAKOB: Woher wissen Sie eigentlich, dass er mir überhaupt eine Seite gegeben hat?
@@ -245,7 +245,7 @@ JAKOB: Ich habe eine Bedingung, denn ich komme nur, wenn Katrin Lorenz mitkommt.
 = 조건이 하나 있어요. 카트린 로렌츠가 같이 가야만 가겠습니다.
 AYLIN: Sie meinen die Frau, die im Zusammenhang mit dem Feuer verdächtigt wurde?
 = 화재 사건과 관련해 의심받았던 그 사람 말씀이세요?
-JAKOB: Ich meine die Frau, die vierzig Seiten gerettet hat, Computer besser kennt als ich und mich sehr gut kennt.
+JAKOB: Ich meine die Frau, die vierzig Seiten gerettet hat, sich mit Computern besser auskennt als ich und mich sehr gut kennt.
 = 40쪽을 지켜 냈고, 컴퓨터를 저보다 훨씬 잘 알고, 저를 아주 잘 아는 사람을 말하는 거예요.
 AYLIN: Wir brauchen tatsächlich jemanden für die IT-Sicherheit auf der Werft, also gut, ich spreche mit ihr.
 = 실은 조선소에 IT 보안 담당자가 정말 필요해요. 좋아요, 그분과 얘기해 볼게요.
@@ -270,8 +270,8 @@ KATRIN: Du hast ihr gesagt, dass du nur mit mir kommst, das hat sie mir erzählt
 = 그 사람한테 나랑 같이가 아니면 안 간다고 했다며. 그 사람이 얘기해 줬어.
 JAKOB: Ja, das habe ich gesagt. War das vielleicht falsch von mir?
 = 응, 그렇게 말했어. 혹시 내가 잘못한 거야?
-KATRIN: Nein. Das war … Das hat noch nie jemand für mich gesagt.
-= 아니. 그건… 그런 말을 해 준 사람은 지금까지 아무도 없었어.
+KATRIN: Nein. Das war … So etwas hat noch nie jemand für mich getan.
+= 아니. 그건… 나를 위해 그렇게 해 준 사람은 지금까지 아무도 없었어.
 JAKOB: Du hast mir geglaubt, als der Karton weg war, und jetzt glaube ich dir, so einfach ist das.
 = 상자가 사라졌을 때 넌 내 말을 믿어 줬어. 이제 내가 널 믿는 거야. 그렇게 간단한 거야.
 KATRIN: Nichts ist einfach, Jakob, und schon gar nicht in diesem Monat, in dem alles passiert ist.

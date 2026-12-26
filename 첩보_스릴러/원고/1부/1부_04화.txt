@@ -20,7 +20,7 @@ JAKOB: Katrin, warum treffen wir uns ausgerechnet am Hauptbahnhof, wo es so laut
 = 카트린, 왜 하필 말소리도 잘 안 들릴 만큼 시끄러운 중앙역에서 만나는 거야?
 KATRIN: Genau deshalb, denn hier hört uns niemand zu, weil alle es eilig haben.
 = 바로 그래서야. 다들 바빠서 여기선 아무도 우리 얘기를 안 들어.
-JAKOB: Du klingst, als ob du gerade aus einem schlechten Krimi kommst.
+JAKOB: Du klingst, als ob du gerade aus einem schlechten Krimi kommen würdest.
 = 너 꼭 형편없는 추리소설에서 막 나온 사람처럼 말한다.
 KATRIN: Und du siehst aus wie jemand, der seit heute Morgen keinen Bissen gegessen hat.
 = 그리고 넌 아침부터 한 입도 못 먹은 사람 같아 보여.
@@ -40,8 +40,8 @@ JAKOB: Ich glaube, dass er Angst hat, weil er mir kein einziges Mal in die Augen
 = 겁먹었다고 생각해. 단 한 번도 내 눈을 안 쳐다보더라.
 KATRIN: Im System steht wirklich nichts mehr, denn ich habe heute Mittag selbst nachgesehen.
 = 시스템에도 정말 아무것도 없어. 오늘 점심에 내가 직접 확인해 봤거든.
-JAKOB: Und was ist mit KARTA, steht dort wenigstens noch die Meldung von Montag?
-= 그럼 KARTA는? 거기엔 월요일 경고가 아직 남아 있어?
+JAKOB: Und was ist mit Karta, steht dort wenigstens noch die Meldung von Montag?
+= 그럼 카르타는? 거기엔 월요일 경고가 아직 남아 있어?
 KATRIN: Bei Karta ist auch nichts mehr, denn die Fehlermeldung von Montag wurde gelöscht.
 = 카르타에도 이제 없어. 월요일에 떴던 오류 메시지가 지워졌어.
 JAKOB: Eine Maschine vergisst also auch, wenn man es ihr nur deutlich genug befiehlt.
@@ -61,14 +61,14 @@ KATRIN: Doch, du wirst laut, nur eben ganz leise laut, und das ist noch viel sch
 = 아니, 내. 아주 조용하게 큰 소리를 낼 뿐이지. 그게 훨씬 더 무서워.
 JAKOB: Katrin, jetzt sag mir bitte endlich, was eigentlich los ist.
 = 카트린, 이제 제발 무슨 일인지 말해 줘.
-KATRIN: Es war am Montagabend im Magazin, als du am Computer das Protokoll geschrieben hast …
+KATRIN: Es war am Montagabend im Magazin, als du am Computer das Protokoll geschrieben hast…
 = 월요일 저녁 창고에서였어. 네가 컴퓨터로 기록을 쓰고 있을 때…
 JAKOB: Ja, und was ist passiert, während ich das Protokoll geschrieben habe?
 = 응, 내가 기록 쓰는 동안 무슨 일이 있었는데?
 KATRIN: In dieser Zeit habe ich mit meinem Handy heimlich Fotos gemacht.
 = 그 사이에 내가 휴대폰으로 몰래 사진을 찍었어.
-JAKOB: Fotos? Was genau hast du fotografiert, während ich daneben saß?
-= 사진? 내가 옆에 앉아 있는 동안 정확히 뭘 찍었는데?
+JAKOB: Fotos? Was genau hast du fotografiert, während ich nur ein paar Meter weiter saß?
+= 사진? 내가 몇 미터 떨어진 데 앉아 있는 동안 정확히 뭘 찍었는데?
 KATRIN: Ich habe die Seiten fotografiert, also die Verpflichtungserklärung, die Berichte und die Karteikarte.
 = 문서들을 찍었어. 서약서, 보고서들, 그리고 색인 카드.
 JAKOB: Und wie viele Seiten hast du in dieser kurzen Zeit fotografiert?
@@ -101,8 +101,8 @@ KATRIN: Hier sind sie, aber nur kurz, und bitte geh nicht so nah an die Kamera d
 = 여기 있어. 근데 잠깐만이야. 그리고 저 위 카메라 가까이 가지 마.
 JAKOB: Die Schrift ist wirklich scharf, und man kann die Unterschrift gut lesen.
 = 글씨가 정말 선명하네. 서명도 잘 읽혀.
-KATRIN: „Joachim Kranz" – das ist die gleiche Schrift wie auf seinen Briefen heute, denn ich habe sie verglichen.
-= "요아힘 크란츠". 요즘 그 사람 편지 서명이랑 필체가 같아. 내가 비교해 봤거든.
+KATRIN: „Joachim Kranz" – das ist dieselbe Handschrift wie heute auf seinen offiziellen Briefen, denn ich habe sie verglichen.
+= "요아힘 크란츠". 요즘 그 사람 공식 서한에 있는 필체랑 같아. 내가 비교해 봤거든.
 JAKOB: Das ist noch kein Beweis, sondern nur ein Eindruck, den du hast.
 = 그건 아직 증거가 아니야. 네가 받은 인상일 뿐이지.
 KATRIN: Für einen bloßen Eindruck habe ich aber ziemlich schlecht geschlafen.
@@ -120,8 +120,8 @@ JAKOB: Lass bitte meinen Vater aus dem Spiel, solange wir nichts über ihn wisse
 = 우리 아버지에 대해 아무것도 모르는 동안은 제발 끌어들이지 마.
 KATRIN: Ich meine das nicht böse, aber sein Name steht nun einmal auf der Karte.
 = 나쁜 뜻으로 한 말 아니야. 근데 카드에 그분 이름이 있는 건 사실이잖아.
-JAKOB: Dort steht nur sein Kürzel „G. Wendland", und dafür kann es viele Gründe geben.
-= 거기엔 "G. 벤틀란트"라는 약자만 있어. 그럴 만한 이유는 여러 가지일 수 있어.
+JAKOB: Dort steht nur „G. Wendland", und dafür kann es viele Gründe geben.
+= 거기엔 "G. 벤틀란트"라고만 적혀 있어. 그럴 만한 이유는 여러 가지일 수 있어.
 KATRIN: Natürlich, du hast recht, und es tut mir leid, dass ich das gesagt habe.
 = 물론이지, 네 말이 맞아. 그런 말 해서 미안해.
 JAKOB: Was willst du jetzt eigentlich mit den Fotos machen, wenn du sie schon hast?
@@ -266,8 +266,8 @@ JAKOB: Das hast du bestimmt von Katrin gelernt. Gute Nacht, Lea, schlaf gut.
 = 그거 분명히 카트린한테 배웠지. 잘 자, 레아. 푹 자.
 KATRIN: So, jetzt bin ich fertig, und entschuldige bitte, dass es so lange gedauert hat.
 = 됐어, 이제 끝났어. 오래 걸려서 미안해.
-JAKOB: Wer hat dich denn so spät am Abend noch angerufen, dass du so schnell weggegangen bist?
-= 이렇게 늦은 저녁에 누가 전화했길래 그렇게 급히 자리를 피했어?
+JAKOB: Wer hat dich denn angerufen, dass du so schnell ein paar Meter weggegangen bist?
+= 누가 전화했길래 그렇게 급히 자리를 피했어?
 KATRIN: Mein Bruder Tim, denn er braucht mal wieder Geld, wie eigentlich immer.
 = 남동생 팀. 또 돈이 필요하대. 사실 늘 그렇지만.
 JAKOB: Du hast beim Telefonieren aber ganz blass ausgesehen, Katrin.

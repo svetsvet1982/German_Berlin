@@ -26,7 +26,7 @@ JAKOB: Was würden Sie mir empfehlen? Ich muss gestehen, dass ich mich mit Wein 
 WIRTIN: An einem so warmen Abend empfehle ich Ihnen einen Gspritzten, also Weißwein mit Soda, halb und halb.
 = 이렇게 따뜻한 저녁엔 게슈프리츠터를 추천해요. 화이트와인에 탄산수를 반반 섞은 거죠.
 JAKOB: Dann nehme ich gern einen Gspritzten. Und was darf es für Sie sein, Frau Magister?
-= 그럼 게슈프리츠터로 할게요. 그루버 씨는 뭘로 하시겠어요?
+= 그럼 게슈프리츠터로 할게요. 마기스터 님은 뭘로 하시겠어요?
 THERESA: Für mich bitte nur ein Mineralwasser, weil ich heute im Dienst bin. Der Herr aus Deutschland ist es übrigens auch, auch wenn er gern so tut, als wäre er es nicht.
 = 저는 탄산수만 주세요, 오늘 근무 중이라서요. 그런데 독일에서 오신 이분도 근무 중이에요, 안 그런 척하고 싶어 하지만요.
 WIRTIN: Im Dienst, und das ausgerechnet beim Heurigen? Na, das finde ich jetzt aber wirklich traurig.
@@ -60,8 +60,8 @@ BRÜCKNER: Es ist die falsche Frage. Die richtige lautet, wer ihn zu mir gebrach
 = 그건 잘못된 질문입니다. 맞는 질문은 누가 그를 저한테 데려왔느냐죠. 하지만 당신이 즐겨 말하듯이 차례대로 갑시다.
 JAKOB: Woher wissen Sie eigentlich, was ich gern sage? Wir haben bisher kaum eine Stunde miteinander gesprochen.
 = 제가 뭘 즐겨 말하는지 대체 어떻게 아세요? 우린 지금까지 한 시간도 채 이야기하지 않았는데요.
-BRÜCKNER: Ich habe dreißig Jahre lang beruflich Menschen zugehört, Herr Wendland, und so etwas verlernt man nicht, auch nicht mit einundachtzig.
-= 저는 30년 동안 직업적으로 사람들 말을 들으며 살았습니다, 벤틀란트 씨. 그런 건 여든한 살이 돼도 잊히지 않아요.
+BRÜCKNER: Ich habe vierzig Jahre lang beruflich Menschen zugehört, Herr Wendland, und so etwas verlernt man nicht, auch nicht mit einundachtzig.
+= 저는 40년 동안 직업적으로 사람들 말을 들으며 살았습니다, 벤틀란트 씨. 그런 건 여든한 살이 돼도 잊히지 않아요.
 THERESA: Dann erzählen Sie uns bitte, was damals geschehen ist. Wir haben Zeit, allerdings nicht unendlich viel.
 = 그럼 그때 무슨 일이 있었는지 말씀해 주세요. 시간은 있지만, 무한하진 않아요.
 BRÜCKNER: Es war im März 1983 in Leipzig, es war kalt, und die Luft roch nach Braunkohle, weil die ganze Stadt damit geheizt wurde.
@@ -91,7 +91,7 @@ BRÜCKNER: Es war eine konspirative Wohnung in Gohlis, im Hinterhaus, im vierten
 THERESA: Sie erinnern sich nach vierundvierzig Jahren noch an eine Birke im Hinterhof?
 = 44년이 지났는데 뒷마당의 자작나무를 아직 기억하세요?
 BRÜCKNER: An Bäume erinnere ich mich immer, Frau Magister, denn Bäume lügen nicht, ganz im Gegensatz zu Menschen.
-= 나무는 늘 기억합니다, 그루버 씨. 사람과는 정반대로 나무는 거짓말을 안 하거든요.
+= 나무는 늘 기억합니다, 마기스터 님. 사람과는 정반대로 나무는 거짓말을 안 하거든요.
 JAKOB: Ist Kranz damals allein in diese Wohnung gekommen, oder hat ihn jemand begleitet?
 = 크란츠는 그때 그 아파트에 혼자 왔습니까, 아니면 누가 동행했습니까?
 BRÜCKNER: Nein, er kam nicht allein, Herr Wendland, und genau das ist der entscheidende Punkt dieser ganzen Geschichte.
@@ -156,7 +156,7 @@ BRÜCKNER: Den Namen bekommen Sie in Deutschland, zusammen mit einem Pass, einer
 THERESA: Sie verhandeln mit einem Sterbenden, Herr Wendland, und so jemand hat nichts mehr zu verlieren.
 = 죽어 가는 사람과 협상하고 계신 거예요, 벤틀란트 씨. 그런 사람은 더 잃을 게 없어요.
 BRÜCKNER: Doch, Frau Magister, ich habe die Zeit zu verlieren. Ich habe vielleicht noch ein halbes Jahr, und das ist mehr, als die meisten glauben.
-= 있습니다, 그루버 씨. 시간을 잃을 수 있죠. 저는 아마 반년쯤 남았을 겁니다. 대부분이 생각하는 것보단 길죠.
+= 있습니다, 마기스터 님. 시간을 잃을 수 있죠. 저는 아마 반년쯤 남았을 겁니다. 대부분이 생각하는 것보단 길죠.
 #SECTION 위기 — GÜNTER
 BRÜCKNER: Und jetzt, Herr Wendland, würde ich gern über Ihren Vater sprechen, wenn Sie es erlauben.
 = 그럼 이제, 벤틀란트 씨, 허락하신다면 당신 아버지 얘기를 하고 싶습니다.
@@ -183,7 +183,7 @@ BRÜCKNER: Nein, er hat ihn gerettet, und das ist ein großer Unterschied, denn 
 THERESA: Und Sie waren dabei, als er diesen Karton aus dem Gebäude gebracht hat?
 = 그리고 그분이 그 상자를 건물에서 빼낼 때 당신도 거기 있었나요?
 BRÜCKNER: Im Jänner 1990, wie man bei Ihnen sagt, Frau Magister, und zwar am vierzehnten. Ich habe ihm geholfen, den Karton in seinen Trabi zu tragen.
-= 1990년 1월, 여기 식으로 하면 '예너'죠, 그루버 씨. 14일이었습니다. 상자를 그의 트라비에 싣는 걸 제가 도왔어요.
+= 1990년 1월, 여기 식으로 하면 '예너'죠, 마기스터 님. 14일이었습니다. 상자를 그의 트라비에 싣는 걸 제가 도왔어요.
 JAKOB: Sie? Warum um alles in der Welt hätten ausgerechnet Sie meinem Vater helfen sollen?
 = 당신이요? 대체 왜 하필 당신이 제 아버지를 도왔다는 겁니까?
 BRÜCKNER: Weil wir beide wussten, wer Kranz in die Wohnung gebracht hatte, und weil wir wussten, dass sie diese Akte vernichten wollte.
@@ -246,7 +246,7 @@ AYLIN: Jakob, das ist sein eigentlicher Preis, also merk dir diesen Satz ganz ge
 THERESA: Dresden, das würde bedeuten, dass deutsches Recht gilt und nicht mehr österreichisches. Das muss ich zuerst mit meinen Vorgesetzten klären.
 = 드레스덴이라면 오스트리아 법이 아니라 독일 법이 적용된다는 뜻이겠네요. 그건 먼저 제 상관들과 정리해야 해요.
 BRÜCKNER: Klären Sie es, Frau Magister, aber klären Sie es schnell, und vor allem klären Sie es leise.
-= 정리하세요, 그루버 씨. 다만 빨리 하시고, 무엇보다 조용히 하세요.
+= 정리하세요, 마기스터 님. 다만 빨리 하시고, 무엇보다 조용히 하세요.
 JAKOB: Warum soll es unbedingt leise geschehen? Vor wem genau haben Sie eigentlich Angst?
 = 왜 꼭 조용히 해야 하죠? 정확히 누가 두려우신 겁니까?
 BRÜCKNER: Ich habe Angst vor jedem, der Berichte liest, ob in Wien, in Köln oder in Berlin, denn jeder Bericht hat mindestens einen Leser zu viel.
