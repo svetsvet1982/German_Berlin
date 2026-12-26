@@ -55,7 +55,7 @@ ULLA-BRITT: Men du stänger ju klockan tolv på julafton.
 BIGGAN: Klockan tolv stänger kaféet. Inte mitt kök.
 = 정오엔 카페가 닫는 거지. 내 부엌이 아니라.
 WICKSELL: Snaps till sillen? Det är traditionen, och den är äldre än jag.
-= 청어엔 스납스 어떻소? 그게 전통이오. 나보다도 오래된 전통이지요.
+= 청어엔 스납스 어떻소? 그게 전통이오. 나보다도 오래된 전통이라오.
 DANIEL: Inte för mig, tack. Jag har nattpass på julafton.
 = 난 됐어. 크리스마스이브에 야간 근무야.
 MAJA: En liten. För modet.
@@ -89,7 +89,7 @@ ANTON: Och Konsumentverket? Har de svarat, eller är det fortfarande pending?
 JOHAN: De har öppnat ett ärende. Det visade sig att det finns över trehundra anmälningar mot Nordel i hela landet, från Ystad till Haparanda.
 = 사건으로 접수했대. 알고 보니 노르델을 상대로 한 신고가 이스타드에서 하파란다까지 전국에 300건이 넘는대.
 WICKSELL: Trehundra. Och alla trodde att de var ensamma, att det var deras eget fel att de inte läste det finstilta.
-= 300건이라. 그런데 다들 자기만 그런 줄 알았구려. 깨알 같은 글씨를 안 읽은 자기 잘못이라고.
+= 300건이라. 그런데 다들 자기만 그런 줄 알았군. 깨알 같은 글씨를 안 읽은 자기 잘못이라고.
 ELSA: Som Shirin. Som de tolv familjerna.
 = 쉬린 씨처럼요. 열두 가족처럼요.
 LAGERLÖF: Det är det vanligaste missförståndet i världen: att man är ensam. Jag har skrivit om det hela mitt liv, från Gösta Berling till Nils Holgersson.
@@ -155,13 +155,13 @@ MAJA: Jag skrev en promemoria. Elva sidor, med tabeller och kontonummer. Jag var
 ANTON: Det tror jag gärna. Du är the most noggrann person I know.
 = 그건 믿어 의심치 않아. 넌 내가 아는 가장 꼼꼼한 사람이야.
 MAJA: Och sen fick jag ett samtal en kväll, från någon på bankens compliance-avdelning. En kvinna. Hon lät trött, som någon som inte hade sovit på länge. Hon sa: ”Du har sett samma sak som jag. Skriv det.”
-= 그러고 나서 어느 저녁에 전화를 받았어. 은행 컴플라이언스 부서의 누군가였어. 여자였어. 오랫동안 잠을 못 잔 사람처럼 지친 목소리였지. 그 사람이 그랬어: ‘당신도 나랑 같은 걸 봤죠. 그걸 쓰세요.’
+= 그러고 나서 어느 저녁에 전화를 받았어. 은행 컴플라이언스 부서의 누군가였어. 여자였어. 오랫동안 잠을 못 잔 사람처럼 지친 목소리였지. 그 사람이 그랬어: ‘그쪽도 나랑 같은 걸 봤죠. 그걸 쓰세요.’
 JOHAN: Vem var det?
 = 누구였어?
 MAJA: Det säger jag inte. Inte i kväll.
 = 그건 말 안 할래. 오늘 밤엔.
 LAGERLÖF: Det är din berättelse, Maja. Du väljer själv vad som ska vara med och vad som får vänta.
-= 당신 이야기예요, 마야. 무엇을 넣고 무엇을 미룰지는 당신이 정해요.
+= 마야의 이야기예요. 무엇을 넣고 무엇을 미룰지는 마야가 정해요.
 MAJA: Jag gick till min chef med promemorian dagen efter. Han läste den i fem minuter, utan att sätta sig ner.
 = 다음 날 메모를 들고 상사한테 갔어. 그 사람은 앉지도 않고 5분 동안 읽었어.
 ELSA: Vad sa han?
@@ -199,7 +199,7 @@ ELSA: ”Alla gör det.”
 MAJA: Ja. Samma mening. Jag hör den överallt nu: hos Shirin, hos Noel, hos Nordel. Och värst av allt hos mig själv, när jag ligger vaken klockan tre på natten.
 = 응. 같은 문장. 이제 어디서나 들려: 쉬린한테서, 노엘한테서, 노르델한테서. 그리고 제일 끔찍하게는, 새벽 세 시에 잠 못 들고 누워 있을 때 나 자신한테서.
 WICKSELL: Jag skulle ha skrivit anmärkningen. Men det är lätt för en död man att säga, en som aldrig har haft ett bostadslån.
-= 나라면 지적을 썼을 거요. 하지만 주택 대출 한 번 없어 본 죽은 사람이니 하기 쉬운 말이오.
+= 나라면 지적을 썼을 걸세. 하지만 주택 대출 한 번 없어 본 죽은 사람이니 하기 쉬운 말이지.
 MAJA: Jag borde ha skrivit den. Det är det värsta. Jag vet exakt vad jag skulle ha skrivit, ord för ord, vilka konton jag skulle ha nämnt och vilka frågor jag skulle ha ställt. Jag har skrivit det i huvudet tusen gånger.
 = 저는 그걸 썼어야 했어요. 그게 제일 괴로워요. 뭘 썼을지 정확히 알아요. 한 글자 한 글자, 어떤 계좌를 언급하고 어떤 질문을 던졌을지. 머릿속으로 천 번은 썼어요.
 DANIEL: Vad hände med banken sen, efter din underskrift?
@@ -207,7 +207,7 @@ DANIEL: Vad hände med banken sen, efter din underskrift?
 MAJA: Ingenting. Ingen skandal, ingen artikel, ingen utredning. Det var som om det aldrig hade hänt. Jag slutade på byrån 2020.
 = 아무 일도. 스캔들도, 기사도, 조사도 없었어. 아무 일도 없었던 것처럼. 2020년에 그 법인을 그만뒀어.
 LAGERLÖF: Och vad betydde det? För dig?
-= 그리고 그게 무엇을 의미했나요? 당신에게?
+= 그리고 그게 무엇을 의미했나요? 마야에게?
 MAJA: Att jag räknar allt nu. Varje krona, varje kvitto, varje engelskt ord i Antons mun. Som om jag kunde räkna bort den där underskriften, om jag bara räknade tillräckligt noga och tillräckligt länge.
 = 이제 내가 모든 걸 센다는 것. 1크로나 하나하나, 영수증 하나하나, 안톤 입에서 나오는 영어 단어 하나하나. 충분히 꼼꼼하게, 충분히 오래 세기만 하면 그 서명을 지울 수 있기라도 한 것처럼.
 ANTON: Så det är därför du räknar mina ord? Jag trodde att det bara var för att irritera mig.
@@ -251,7 +251,7 @@ MAJA: Göte var klok.
 ULLA-BRITT: Göte var tråkig. Men han hade rätt ibland, och det irriterade mig hela vårt äktenskap.
 = 예테는 지루했어. 근데 가끔은 옳았지. 그게 결혼 생활 내내 얄미웠어.
 WICKSELL: De tråkiga har ofta rätt, det vet varje nationalekonom. Det är därför ingen lyssnar på dem.
-= 지루한 사람들이 옳은 경우가 많지. 경제학자라면 다 아는 사실이오. 그래서 아무도 그들 말을 안 듣는 거요.
+= 지루한 사람들이 옳은 경우가 많소. 경제학자라면 다 아는 사실이오. 그래서 아무도 그들 말을 안 듣는 거요.
 ELSA: Maja, får jag krama dig? Som Daniel?
 = 마야, 안아도 돼요? 다니엘처럼요?
 MAJA: En kort. Revisorer kramas inte länge.

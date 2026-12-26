@@ -80,7 +80,7 @@ SANNA: Bolagsverket är öppet för alla, och det kostar nästan ingenting att b
 CHYDENIUS: En journalist som läser allmänna handlingar. Jag kan dö lycklig igen.
 = 공문서를 읽는 기자라. 다시 행복하게 죽을 수 있겠군.
 JOHAN: Sanna, innan vi pratar mer vill jag vara tydlig. Det finns personer här som har information som du skulle vilja ha, men de kan inte stå med namn. Inte för att de har gjort något fel, utan för att de har mycket att förlora.
-= 산나, 더 얘기하기 전에 분명히 해 두고 싶어요. 여기엔 당신이 원할 만한 정보를 가진 사람들이 있어요. 하지만 이름을 밝힐 순 없어요. 뭘 잘못해서가 아니라, 잃을 게 많아서요.
+= 산나, 더 얘기하기 전에 분명히 해 두고 싶어요. 여기엔 원할 만한 정보를 가진 사람들이 있어요. 하지만 이름을 밝힐 순 없어요. 뭘 잘못해서가 아니라, 잃을 게 많아서요.
 SANNA: Då är de anonyma källor. Och då har jag källskydd.
 = 그럼 익명 취재원이죠. 그러면 저한텐 취재원 보호 의무가 생기고요.
 ELSA: Ursäkta, vad betyder källskydd? Exakt?
@@ -92,7 +92,7 @@ ELSA: Så det är journalisten som skyddar källan, inte tvärtom.
 WÄGNER: Det är det vackraste i svensk press. Hundrafemtio år gammalt, ungefär. Nästan lika gammalt som jag, om man räknar generöst.
 = 그게 스웨덴 언론에서 가장 아름다운 부분이에요. 대략 150년 됐죠. 너그럽게 세면 거의 나만큼 오래됐네요.
 CHYDENIUS: Äldre. Det började med min lag. 1766.
-= 더 오래됐소. 내 법에서 시작됐지. 1766년.
+= 더 오래됐소. 내 법에서 시작됐소. 1766년.
 WÄGNER: Anders. Du behöver inte vinna varje gång.
 = 안데르스. 매번 이길 필요는 없잖아요.
 SANNA: Och myndigheter får inte ens försöka ta reda på vem som har pratat med mig. Det heter efterforskningsförbud, och det är nästan ännu viktigare.
@@ -124,7 +124,7 @@ SANNA: Och de visar en struktur, det håller jag med om. Men de visar inte varf�
 INGRID: Det gör mina papper.
 = 그건 내 서류가 보여 주죠.
 SANNA: Som jag inte kan publicera utan att riskera dig.
-= 당신을 위험하게 하지 않고는 공개할 수 없는 서류요.
+= 잉리드를 위험하게 하지 않고는 공개할 수 없는 서류요.
 ANTON: Så vi behöver en andra källa, basically. En som kan stå med namn och som inte har något att förlora på det.
 = 그럼 기본적으로 두 번째 취재원이 필요하네요. 이름을 밝힐 수 있고, 그래도 잃을 게 없는 사람.
 ELSA: Maja?
@@ -138,7 +138,7 @@ SANNA: Vem är Maja?
 MAJA: Jag är revisor. Och jag har en historia som jag inte är redo att berätta för en tidning, inte förrän jag har räknat klart.
 = 전 회계사예요. 그리고 신문에 이야기할 준비가 안 된 사연이 있어요. 계산을 다 끝내기 전까지는요.
 SANNA: Okej. Jag respekterar det, och jag frågar inte igen förrän du själv säger till. Det är ett löfte också.
-= 알겠어요. 존중할게요. 당신이 먼저 말할 때까지 다시 묻지 않을게요. 그것도 약속이에요.
+= 알겠어요. 존중할게요. 마야가 먼저 말할 때까지 다시 묻지 않을게요. 그것도 약속이에요.
 WÄGNER: Bra. En journalist som vet när hon ska vara tyst är mer värd än tio som vet när de ska skriva.
 = 좋아요. 언제 입 다물어야 할지 아는 기자 한 명이 언제 써야 할지 아는 기자 열 명보다 가치 있어요.
 DANIEL: Det finns en annan. Någon som har suttit i trettioen styrelser utan att veta om det, och som fortfarande skäms över det varje dag.
@@ -180,7 +180,7 @@ DANIEL: Två gånger i rad? Det är allvarligt, Rolf.
 ROLF: Jag vet. Jag är rädd.
 = 알고 있소. 무섭소.
 DANIEL: Rolf, det sitter en journalist här bredvid mig. Hon vill skriva om bolagen, och om hur de använde ditt namn.
-= 롤프, 지금 제 옆에 기자가 앉아 있어요. 그 회사들에 대해, 그리고 그들이 어떻게 당신 이름을 썼는지 쓰고 싶대요.
+= 롤프, 지금 제 옆에 기자가 앉아 있어요. 그 회사들에 대해, 그리고 그들이 어떻게 롤프 씨 이름을 썼는지 쓰고 싶대요.
 ROLF: En journalist? I tidningen?
 = 기자? 신문에 나는 거요?
 SANNA: Hej Rolf, Sanna Öberg heter jag. Du bestämmer själv vad du vill säga och vad du inte vill säga, och du får läsa dina citat innan något publiceras. Om något blir fel ändrar vi det, så att det låter som du.
@@ -232,7 +232,7 @@ SANNA: Ja, hej. Jag har några frågor om Vårberg Fastighet 1 till 30 AB, om de
 ELSA: Vad sa de?
 = 뭐래요?
 SANNA: ”Nordhem har inga kommentarer i nuläget.” Och sen lade hon på, innan jag ens hann fråga vad hon hette.
-= ‘노르드헴은 현재로서는 논평하지 않습니다.’ 그러고는 끊어 버렸어요. 그 사람 이름을 물어볼 틈도 없이요.
+= ‘노르드헴은 현재로서는 노코멘트입니다.’ 그러고는 끊어 버렸어요. 그 사람 이름을 물어볼 틈도 없이요.
 CHYDENIUS: ”I nuläget.” Det betyder att de ringer någon annan nu, någon som de är mer rädda för än för er.
 = ‘현재로서는.’ 지금 다른 누군가에게 전화하고 있다는 뜻일세. 자네들보다 더 무서워하는 누군가에게.
 JOHAN: De ringer pappa.
@@ -240,7 +240,7 @@ JOHAN: De ringer pappa.
 MAJA: Eller Henrik.
 = 아니면 헨리크한테.
 WÄGNER: ”Inga kommentarer” är också en kommentar, mitt barn. Ibland är det den bästa man kan få, för då vet man att man har träffat rätt.
-= ‘논평 없음’도 논평이에요, 얘야. 때론 그게 받을 수 있는 최고의 논평이죠. 제대로 짚었다는 뜻이니까.
+= ‘노코멘트’도 코멘트예요, 얘야. 때론 그게 받을 수 있는 최고의 코멘트죠. 제대로 짚었다는 뜻이니까.
 SANNA: Rubriken har jag redan: ”Pensionären som var trettioen bolag.”
 = 제목은 이미 있어요. ‘서른한 개 회사였던 연금 생활자.’
 ELSA: Ursäkta, är det inte för långt för en rubrik?
@@ -262,7 +262,7 @@ INGRID: Sanna, lyssna. Om de börjar skicka brev till dig från advokater, så s
 SANNA: Brev från advokater? Redan nu, innan artikeln ens finns?
 = 변호사 편지요? 벌써요? 기사가 나오지도 않았는데?
 INGRID: Jag fick mitt samma eftermiddag. De är snabba, så du får nog ditt redan i morgon.
-= 난 같은 날 오후에 받았어요. 그 사람들 빨라요. 당신은 아마 내일 바로 받을 거예요.
+= 난 같은 날 오후에 받았어요. 그 사람들 빨라요. 산나도 아마 내일 바로 받을 거예요.
 SANNA: Då äter jag nu. Medan jag fortfarande kan.
 = 그럼 지금 먹을게요. 아직 먹을 수 있을 때.
 NEXT: 3부 8화 — «Pressad»(압박) — 다음 날 아침, Ek & Wahlgren에서 Sanna와 사무소 앞으로 명예훼손 소송을 예고하는 편지가 온다. Johan이 아버지 쪽 변호사들과 처음으로 정면에서 맞선다.

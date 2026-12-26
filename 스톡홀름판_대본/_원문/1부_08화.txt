@@ -38,7 +38,7 @@ BIGGAN: Varsågod, Axel. Med en kanelbulle, den varmaste jag har.
 ELSA: Är ni sjuk, herr Oxenstierna? Ni har inte rört bullen.
 = 아프세요, 옥센셰르나 님? 번에 손도 안 대셨어요.
 OXENSTIERNA: Nej, mitt barn. Jag tänker.
-= 아니네, 얘야. 생각 중이네.
+= 아니오, 얘야. 생각 중이오.
 HAMMARSKJÖLD: Låt honom vara. Ibland behöver man en tyst morgon efter en lång natt, och i går var en mycket lång natt för oss alla.
 = 그냥 두세요. 긴 밤 뒤엔 가끔 조용한 아침이 필요하죠. 어젯밤은 우리 모두에게 아주 긴 밤이었으니까요.
 JOHAN: Okej. I dag har vi tre saker. Ett: Miras återbesök, så att vi vet att antibiotikan fungerar. Två: ett nummer, så att hon finns i systemet. Tre: Ioanas jobb, eftersom allt annat hänger på det.
@@ -84,7 +84,7 @@ MAJA: En krona? Nej. Klarna är svenskt. Spotify också. Noll.
 IOANA: Kan jag få ett samordningsnummer?
 = 저 조정번호 받을 수 있어요?
 JOHAN: Ja. Du kan ansöka själv på ett av Skatteverkets servicekontor. Du behöver ditt pass eller ett nationellt id-kort, och du måste komma dit personligen, så att de kan se att du är du.
-= 네. 국세청 서비스 사무소에서 직접 신청할 수 있어요. 여권이나 국가 신분증이 필요하고, 본인이 직접 가야 해요. 당신이 당신이라는 걸 확인해야 하니까요.
+= 네. 국세청 서비스 사무소에서 직접 신청할 수 있어요. 여권이나 국가 신분증이 필요하고, 본인이 직접 가야 해요. 본인이 맞는지 확인해야 하니까요.
 IOANA: Jag har ett pass. Rumänskt.
 = 여권 있어요. 루마니아 여권.
 JOHAN: Det räcker för att börja. Men samordningsnumret ger dig oftast inget BankID, och utan BankID är det fortfarande svårt med bank, hyra och många appar.
@@ -190,7 +190,7 @@ NADIA: Lupa får ett hjärta i stället. Här.
 IOANA: Hon har aldrig haft något eget papper i Sverige. Inget. Inte ett kort, inte ett brev, inte ens ett namn på en lista.
 = 이 애는 스웨덴에서 자기 서류를 가져 본 적이 없어요. 하나도. 카드도, 편지도, 어느 명단에 이름 한 줄조차도요.
 JOHAN: Nu har hon det. Och nu är det din tur.
-= 이제 생겼네요. 그리고 이제 당신 차례예요.
+= 이제 생겼네요. 그리고 이제 요아나 씨 차례예요.
 IOANA: Min tur?
 = 제 차례요?
 JOHAN: Ett jobb med ett riktigt avtal. Om du har en anställning kan du visa att du har rätt att bo här som EU-medborgare, eftersom du då försörjer dig själv. Då kan du bli folkbokförd, och då kommer personnumret.
@@ -246,23 +246,23 @@ OXENSTIERNA: Skål, mitt barn.
 ELSA: Ni pratar igen, herr Oxenstierna. Det har jag saknat.
 = 다시 말씀하시네요, 옥센셰르나 님. 그리웠어요.
 OXENSTIERNA: Jag hade elva barn, Elsa. Sex av dem dog innan de blev vuxna. Feber, för det mesta, och ibland hosta som ingen läkare i hela riket förmådde bota. Vi bad, vi kallade på fältskärer och vi väntade, och sedan grävde vi.
-= 난 자식이 열하나였네, 엘사. 그중 여섯은 어른이 되기 전에 죽었지. 대개는 열병으로, 때로는 온 나라의 어떤 의사도 고치지 못한 기침으로. 우린 기도하고, 군의를 부르고, 기다렸지. 그러고 나서 땅을 팠네.
+= 난 자식이 열하나였소, 엘사. 그중 여섯은 어른이 되기 전에 죽었소. 대개는 열병으로, 때로는 온 나라의 어떤 의사도 고치지 못한 기침으로. 우린 기도하고, 군의를 부르고, 기다렸소. 그러고 나서 땅을 팠소.
 ELSA: Åh. Det visste jag inte.
 = 아. 몰랐어요.
 OXENSTIERNA: I går, när flickan skakade, tänkte jag på dem. Hela natten. Jag satt vid fönstret och räknade deras namn, ett efter ett.
-= 어제 그 아이가 떨 때 그 애들 생각이 났네. 밤새도록. 창가에 앉아 그 애들 이름을 하나씩 세었지.
+= 어제 그 아이가 떨 때 그 애들 생각이 났소. 밤새도록. 창가에 앉아 그 애들 이름을 하나씩 세었소.
 HAMMARSKJÖLD: Därför var han tyst, Elsa.
 = 그래서 조용했던 거예요, 엘사.
 OXENSTIERNA: Ert land har gjort något jag aldrig kunde, fast jag styrde riket i mer än fyrtio år. Det ser till att barn med feber blir friska, även barn vars föräldrar icke har ett enda papper.
-= 그대들의 나라는 내가 사십 년 넘게 나라를 다스리고도 끝내 못 한 일을 해냈네. 열이 나는 아이를 낫게 하지. 부모에게 서류 한 장 없는 아이까지도.
+= 그대들의 나라는 내가 사십 년 넘게 나라를 다스리고도 끝내 못 한 일을 해냈소. 열이 나는 아이를 낫게 하오. 부모에게 서류 한 장 없는 아이까지도.
 DANIEL: Inte alltid, herr Oxenstierna. Men allt oftare.
 = 늘 그런 건 아니에요, 옥센셰르나 님. 하지만 점점 더 자주요.
 OXENSTIERNA: Det räcker. Det är mer än en kansler kan begära.
-= 그거면 충분하네. 재상이 바랄 수 있는 것 이상일세.
+= 그거면 충분하오. 재상이 바랄 수 있는 것 이상이오.
 MIRA: Farbror, vill du ha min julmust? Du ser ledsen ut.
 = 할아버지, 제 율무스트 드실래요? 슬퍼 보여요.
 OXENSTIERNA: Tack, lilla vän. Jag tar en klunk. Bara en.
-= 고맙구나, 꼬마 친구. 한 모금만 마시마. 딱 한 모금.
+= 고맙소, 꼬마 친구. 한 모금만 마시리다. 딱 한 모금.
 BIGGAN: Regel fyra då. Barn först. Papper sen.
 = 그럼 규칙 4번. 아이가 먼저. 서류는 나중.
 NEXT: 1부 9화 — «Änkan på femte våningen»(6층의 미망인) — ‘은행 보안팀’이라는 전화에 BankID로 인증해 평생 모은 돈을 잃은 81세 Ulla-Britt가 찾아온다. 양복 입은 낯선 여성 Ingrid Falk가 나타나 돈의 흐름을 봐 주겠다고 한다.

@@ -41,7 +41,7 @@ INGRID: Tio dagar. Jag har haft papperen i sju år, i en kartong längst in i k�
 WICKSELL: De har bråttom för att någon räknar. Räkna dagarna, Ingrid. Men räkna också deras.
 = 누군가 계산하고 있으니 급한 걸세. 날짜를 세게, 잉리드. 하지만 그쪽 날짜도 세게.
 MAJA: Hur vet de att du har papperen?
-= 당신이 서류를 갖고 있다는 걸 그쪽이 어떻게 알아요?
+= 잉리드가 서류를 갖고 있다는 걸 그쪽이 어떻게 알아요?
 INGRID: Det är frågan. Ingen visste. Bara ni.
 = 그게 문제예요. 아무도 몰랐어요. 여러분만.
 ANTON: Henrik. Förhandlingen. Maja sa ”vi har läst årsredovisningarna”, och jag såg hur han stelnade till. De förstod direkt att vi har mer än årsredovisningar.
@@ -65,7 +65,7 @@ INGRID: Okej. Gröt. Med lingon.
 
 # 장면 1 — VISSELBLÅSARLAGEN
 JOHAN: Okej. Ett steg i taget. Det finns en lag sedan 2021, som bygger på ett EU-direktiv och som skyddar just människor i din situation. Visselblåsarlagen.
-= 좋아요. 한 걸음씩. 2021년부터 법이 하나 있어요. EU 지침에 기반해서, 바로 당신 같은 처지의 사람들을 보호하는 법. 내부고발자 보호법이에요.
+= 좋아요. 한 걸음씩. 2021년부터 법이 하나 있어요. EU 지침에 기반해서, 바로 잉리드 같은 처지의 사람들을 보호하는 법. 내부고발자 보호법이에요.
 ELSA: Visselblåsare. Någon som blåser i en visselpipa?
 = 내부고발자. 호루라기를 부는 사람이요?
 JOHAN: Som en domare på en fotbollsplan. Någon som säger: stopp, det här är fel.
@@ -103,7 +103,7 @@ JOHAN: Det var innan den nuvarande lagen kom, och den gamla skyddade mycket mind
 INGRID: Och papperen? Mina kopior? Dem tog jag ju utan att fråga.
 = 그리고 서류는요? 내 사본들은? 그건 허락 없이 가져온 거잖아요.
 JOHAN: Lagen skyddar också den som har skaffat informationen, så länge själva anskaffandet inte var ett brott. Du kopierade dina egna rapporter. Det tror jag håller.
-= 법은 정보를 손에 넣은 사람도 보호해요. 손에 넣는 행위 자체가 범죄가 아니었다면요. 당신은 자기 보고서를 복사했어요. 그건 괜찮을 거라고 생각해요.
+= 법은 정보를 손에 넣은 사람도 보호해요. 손에 넣는 행위 자체가 범죄가 아니었다면요. 잉리드는 자기 보고서를 복사했어요. 그건 괜찮을 거라고 생각해요.
 INGRID: ”Tror”.
 = ‘생각한다’고요.
 JOHAN: Jag är advokat. Vi säger aldrig ”vet”. Men jag tror det starkt.
@@ -163,7 +163,7 @@ ELSA: Och nu har någon frågat.
 INGRID: Nu har någon frågat. Ni. En praktikant från Kiruna. Och en revisor som jag ringde för åtta år sedan.
 = 이제 누군가 물었죠. 여러분이요. 키루나에서 온 인턴. 그리고 8년 전에 내가 전화했던 회계사.
 MAJA: Jag borde ha frågat då. Om jag hade lyssnat ordentligt när du ringde, hade du kanske sluppit en del av de här åren.
-= 그때 내가 물었어야 했어요. 당신이 전화했을 때 제대로 들었더라면, 그 세월의 일부는 겪지 않았을지도 몰라요.
+= 그때 내가 물었어야 했어요. 잉리드가 전화했을 때 제대로 들었더라면, 그 세월의 일부는 겪지 않았을지도 몰라요.
 INGRID: Du frågar nu. Det räcker.
 = 지금 묻잖아요. 그걸로 충분해요.
 ANTON: Det är en bra mening. Får jag låna den?
@@ -171,7 +171,7 @@ ANTON: Det är en bra mening. Får jag låna den?
 INGRID: Gratis. Utan slides.
 = 공짜예요. 슬라이드 없이.
 HAMMARSKJÖLD: Och hur känns det för dig, Ingrid? Att få det brevet efter sju år av tystnad, när du kanske hade börjat tro att ingen längre brydde sig?
-= 그래서 당신은 어떤 기분인가요, 잉리드? 7년의 침묵 끝에, 이제 아무도 신경 쓰지 않는다고 믿기 시작했을지도 모를 때 그 편지를 받은 게?
+= 그래서 어떤 기분인가요, 잉리드? 7년의 침묵 끝에, 이제 아무도 신경 쓰지 않는다고 믿기 시작했을지도 모를 때 그 편지를 받은 게?
 INGRID: Som en bekräftelse. Om de inte hade varit rädda, hade de inte skrivit. Ingen anlitar en dyr advokatbyrå för att skrämma en kassörska, om det inte finns något i kartongen som de inte vill att någon ska se.
 = 확인받은 것 같아요. 겁나지 않았다면 편지를 쓰지 않았을 테니까요. 상자 안에 아무도 보지 않았으면 하는 게 없다면, 계산원 하나 겁주자고 비싼 법률사무소를 쓰진 않죠.
 
@@ -241,13 +241,13 @@ MAJA: Får jag se rapporten innan du skickar?
 INGRID: Du får se den. Och det finns en tom rad längst ner. För en andra underskrift. Om du vill. Ingen tvingar dig.
 = 봐도 돼요. 그리고 맨 아래에 빈 줄이 하나 있어요. 두 번째 서명을 위한. 원한다면. 아무도 강요하지 않아요.
 MAJA: …Inte än. Jag behöver… jag måste göra det på mitt sätt. Med min egen rapport. Till min egen myndighet. Om mitt namn står under ditt, kommer de att säga att vi har samordnat oss, och då blir båda rapporterna svagare.
-= …아직은요. 난… 내 방식으로 해야 해요. 내 신고서로. 내 담당 관청에. 내 이름이 당신 이름 밑에 있으면, 우리가 짜고 했다고 할 거고, 그러면 두 신고 모두 약해져요.
+= …아직은요. 난… 내 방식으로 해야 해요. 내 신고서로. 내 담당 관청에. 내 이름이 잉리드 이름 밑에 있으면, 우리가 짜고 했다고 할 거고, 그러면 두 신고 모두 약해져요.
 INGRID: Revisorsinspektionen.
 = 회계사 감독청.
 MAJA: Ja. Jag har skrivit utkastet fyrtio gånger. Jag behöver skriva det en gång till. På riktigt.
 = 네. 초안을 마흔 번 썼어요. 한 번만 더 써야 해요. 진짜로.
 INGRID: Då väntar raden på dig.
-= 그럼 그 줄은 당신을 기다리고 있을 거예요.
+= 그럼 그 줄은 마야를 기다리고 있을 거예요.
 MAJA: Tack.
 = 고마워요.
 CHYDENIUS: En rapport till en myndighet. Med ett kvitto. Det är så friheten ser ut i ett ordnat land. Mindre romantiskt än en tidning. Men säkrare. Och skulle myndigheten svika, finns tidningen kvar, precis som den har funnits sedan min tid.

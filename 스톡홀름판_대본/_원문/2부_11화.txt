@@ -192,7 +192,7 @@ BIGGAN: Fredag! Klockan sju! Tacos här, renskav där! Elsa, vi ser dig, och vi 
 ELSA: Hej allihop! Mummu har lagat renskav. Och Dag har ätit tre portioner.
 = 다들 안녕! 무무가 순록 고기를 만들었어요. 그리고 다그 님이 세 접시 드셨어요.
 LAGERLÖF: Elsa. Det är din tur nu. Berätta hur det var, inte hur det borde ha varit. Börja med en plats.
-= 엘사. 이제 당신 차례예요. 어땠어야 했는지 말고, 어땠는지를 이야기해요. 장소부터 시작해요.
+= 엘사. 이제 엘사 차례예요. 어땠어야 했는지 말고, 어땠는지를 이야기해요. 장소부터 시작해요.
 ELSA: Det här köket. Mummus kök, med vedspisen och den blå vaxduken. Jag bodde här från jag var sex tills jag var nitton.
 = 이 부엌이요. 장작 화덕이랑 파란 비닐 식탁보가 있는 무무의 부엌요. 여섯 살부터 열아홉 살까지 여기 살았어요.
 DANIEL: Varför hos mormor?
@@ -258,7 +258,7 @@ JOHAN: Jag har aldrig flyttat en bastu. Men det finns en första gång för allt
 HAMMARSKJÖLD: Jag har lärt mig något i Kiruna den här veckan. En stad kan flytta, med kyrkor och gator. Men ett kök flyttar med människorna, vart de än går.
 = 이번 주에 키루나에서 하나 배웠어요. 도시는 교회와 거리째 이사할 수 있어요. 하지만 부엌은 사람들이 어디로 가든 그들과 함께 이사하죠.
 LAGERLÖF: Det där får du gärna skriva ner, Dag. Det har du faktiskt sagt.
-= 그건 적어 둬도 돼요, 다그. 그건 정말로 당신이 한 말이니까요.
+= 그건 적어 둬도 돼요, 다그. 그건 정말로 다그가 한 말이니까요.
 MAJA: Elsa… när du kommer tillbaka på måndag. Jag måste berätta resten. Den andra halvan. Jag har redan väntat för länge.
 = 엘사… 월요일에 돌아오면. 나머지를 말해야 해. 나머지 절반. 이미 너무 오래 미뤘어.
 ELSA: Om Ingrid?

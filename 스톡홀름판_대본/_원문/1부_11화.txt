@@ -19,7 +19,7 @@ NOTE: ※ Leyla의 남편 Reza가 돌아가신 어머니 Shirin의 유품에서 
 REZA: Hej. Jag heter Reza, Leylas man. Vi har inte träffats förut, men Leyla pratar om er hela tiden.
 = 안녕하세요. 레자라고 합니다, 레일라 남편이에요. 전에 뵌 적은 없지만, 레일라가 늘 여러분 얘기를 해요.
 JOHAN: Reza! Pärmmannen. Din pärm räddade Leyla i november, med färgade lappar och datum på varje sida. Jag har aldrig sett något liknande.
-= 레자! 서류철의 남자. 색깔 메모지에 장마다 날짜까지 붙은 당신 서류철이 11월에 레일라를 구했어요. 그런 건 처음 봤어요.
+= 레자! 서류철의 남자. 색깔 메모지에 장마다 날짜까지 붙은 레자 씨 서류철이 11월에 레일라를 구했어요. 그런 건 처음 봤어요.
 REZA: Jag har en till. Den är äldre, och den är mycket värre.
 = 하나 더 있어요. 더 오래된 거고, 훨씬 더 심각해요.
 LEYLA: Den var hans mammas, Shirin. Hon dog i oktober, och vi har knappt hunnit förstå att hon är borta.
@@ -131,7 +131,7 @@ OXENSTIERNA: Ännu en av oss. Det blir trångt i det här kaféet.
 WÄGNER: Herr rikskansler. Jag har läst om er i skolan. Ni var tråkigare i boken.
 = 재상 각하. 학교에서 각하에 대해 읽었어요. 책 속에선 더 지루하셨는데요.
 OXENSTIERNA: Och ni var tystare i era egna böcker.
-= 그리고 당신은 당신 책 속에서 더 조용했소.
+= 그리고 그대는 그대 책 속에서 더 조용했소.
 ANTON: Ni känner varandra?
 = 서로 아세요?
 WÄGNER: Alla döda känner varandra lite. Det är som en förening, fast utan årsmöte.
@@ -143,7 +143,7 @@ WÄGNER: Om flickor som jobbade på kontor vid Norrtull och fick mycket mindre b
 REZA: Som min mamma.
 = 우리 어머니처럼요.
 WÄGNER: Som din mamma. Får jag fråga en sak, Reza: var hon den enda i huset som skrev under, eller fanns det andra?
-= 당신 어머니처럼요. 하나 물어봐도 될까요, 레자: 그 건물에서 서명한 사람이 어머니 혼자였나요, 아니면 다른 사람들도 있었나요?
+= 레자 씨 어머니처럼요. 하나 물어봐도 될까요, 레자: 그 건물에서 서명한 사람이 어머니 혼자였나요, 아니면 다른 사람들도 있었나요?
 REZA: Jag vet inte.
 = 몰라요.
 WÄGNER: Det är alltid min första fråga, i varje historia jag har skrivit. Är det en människa eller ett mönster? En människa kan ha otur. Ett mönster har någon som tjänar på det.

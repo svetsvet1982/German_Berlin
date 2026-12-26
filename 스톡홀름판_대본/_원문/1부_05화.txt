@@ -54,7 +54,7 @@ JOHAN: Berätta. Ett steg i taget.
 FARID: Jag har inte fått min lön. Inte hela, alltså. På sex veckor har jag fått lite pengar då och då, men aldrig det som står i avtalet. Varje gång jag frågar säger de att det kommer nästa vecka, och nästa vecka kommer aldrig.
 = 월급을 못 받았어요. 전부는요. 6주 동안 가끔 돈을 조금씩 받긴 했는데, 계약서에 적힌 만큼은 한 번도 못 받았어요. 물어볼 때마다 다음 주에 준다고 하는데, 그다음 주는 절대 안 와요.
 OXENSTIERNA: Sex veckor utan sold? På min tid gjorde soldaterna myteri för mindre, och jag kan inte säga att jag klandrade dem.
-= 6주 동안 급료 없이? 내 시절엔 병사들이 그보다 적은 일로도 반란을 일으켰네. 그리고 솔직히 나는 그들을 탓할 수 없었지.
+= 6주 동안 급료 없이? 내 시절엔 병사들이 그보다 적은 일로도 반란을 일으켰소. 그리고 솔직히 나는 그들을 탓할 수 없었소.
 
 # 장면 1 — STAKEHOLDERS OCH PAIN POINTS
 FARID: Jag jobbar för Lundgrens Bygg & Städ AB. Vi renoverar lägenheter, mest badrum och kök i gamla hus. Ibland städar vi kontor på natten, när de andra jobben är klara.
@@ -90,7 +90,7 @@ BIGGAN: Ensam? Vid tolv?
 FARID: Många kom ensamma det året. Jag bodde på ett boende och gick i skolan i Sollefteå, där det var mörkt och kallt men folk var snälla. Sen gymnasiet i Stockholm.
 = 그해엔 혼자 온 애들이 많았어요. 저는 보호 시설에 살면서 솔레프테오에서 학교를 다녔어요. 어둡고 추웠지만 사람들은 친절했어요. 그다음 스톡홀름에서 고등학교.
 OXENSTIERNA: Och ni talar bättre svenska än hälften av mina rådsherrar, som ändå var födda här och hade de bästa lärarna i riket.
-= 그리고 자넨 내 대신들 절반보다 스웨덴어를 잘하는군. 그자들은 이 땅에서 태어나 왕국 최고의 스승들한테 배웠는데도 말이야.
+= 그리고 그대는 내 대신들 절반보다 스웨덴어를 잘하는구려. 그자들은 이 땅에서 태어나 왕국 최고의 스승들한테 배웠는데도 말이오.
 FARID: Tack. Jag tror det.
 = 고마워요. 그런 것 같아요.
 ANTON: Okej, så vi behöver alignment mellan Lundgren, Migrationsverket och dig. Alla får ut något av det. Win-win.
@@ -108,7 +108,7 @@ FARID: Överens. Det förstår jag.
 ELSA: Ser du, Anton? Ett ord. Inte tre.
 = 보셨죠, 안톤? 한 단어예요. 세 단어 말고.
 OXENSTIERNA: Varför talar unga män i denna tid engelska när de vill låta viktiga? På min tid var det latin, och det var lika löjligt då. Den som verkligen har något att säga behöver inga främmande ord.
-= 이 시대 젊은이들은 왜 중요해 보이고 싶을 때 영어를 쓰는 건가? 내 시절엔 라틴어였는데, 그때도 똑같이 우스꽝스러웠지. 정말 할 말이 있는 자는 외국 말이 필요 없네.
+= 이 시대 젊은이들은 왜 중요해 보이고 싶을 때 영어를 쓰는 것이오? 내 시절엔 라틴어였는데, 그때도 똑같이 우스꽝스러웠소. 정말 할 말이 있는 자는 외국 말이 필요 없소.
 JOHAN: Farid, vad står det i ditt anställningsavtal om lön och arbetstid?
 = 파리드, 고용계약서에 월급이랑 근무 시간에 대해 뭐라고 적혀 있어요?
 FARID: Tjugoåttatusen i månaden, före skatt. Fyrtio timmar i veckan. Jag har avtalet hemma i en pärm, så jag kan ta en bild.
@@ -132,9 +132,9 @@ MAJA: Minst. Med övertid blir det mycket mer.
 FARID: Lundgren säger att kunden inte har betalat. Att alla måste vänta, och att vi ska vara tacksamma att vi har jobb över huvud taget.
 = 룬드그렌은 고객이 돈을 안 줬대요. 다들 기다려야 하고, 일자리가 있는 것만으로도 고마워해야 한대요.
 JOHAN: Det är inte ditt problem, Farid. Lönen ska betalas oavsett, och det är arbetsgivarens ansvar att ha pengar till den.
-= 그건 당신 문제가 아니에요, 파리드. 월급은 무슨 일이 있어도 줘야 하고, 그 돈을 마련하는 건 고용주의 책임이에요.
+= 그건 걱정할 문제가 아니에요, 파리드. 월급은 무슨 일이 있어도 줘야 하고, 그 돈을 마련하는 건 고용주의 책임이에요.
 WICKSELL: Om kunden inte betalar, bär företagaren risken. Inte arbetaren. Det är själva poängen med att vara företagare: man tar risken, och därför får man också vinsten när det går bra. Den som vill ha vinsten men skicka risken vidare till sina arbetare är ingen företagare.
-= 고객이 돈을 안 내면 위험은 사업주가 지는 거네. 노동자가 아니라. 그게 사업주가 된다는 것의 요점이지. 위험을 지니까 잘될 때 이익도 가져가는 거야. 이익은 갖고 위험은 노동자한테 떠넘기려는 자는 사업주가 아니네.
+= 고객이 돈을 안 내면 위험은 사업주가 지는 거네. 노동자가 아니라. 그게 사업주가 된다는 것의 요점이지. 위험을 지니까 잘될 때 이익도 가져가는 걸세. 이익은 갖고 위험은 노동자한테 떠넘기려는 자는 사업주가 아니네.
 ANTON: Herr Wicksell! Jag hörde inte att ni kom.
 = 빅셀 님! 오시는 소리 못 들었어요.
 WICKSELL: Jag kommer alltid när någon säger ”alla måste vänta”.
@@ -148,7 +148,7 @@ MAJA: Vänta. På byggen finns en personalliggare, en elektronisk lista över al
 FARID: Ja! Vi blippar med en app varje morgon. Och varje kväll.
 = 네! 매일 아침 앱으로 찍어요. 그리고 매일 저녁에도.
 MAJA: Då finns dina timmar sparade, varenda en, med datum och klockslag. Det är svårt för Lundgren att säga emot sin egen personalliggare.
-= 그럼 당신 근무 시간이 하나도 빠짐없이 날짜랑 시각까지 저장돼 있어요. 룬드그렌이 자기 회사 출입 기록부에 반박하긴 어렵죠.
+= 그럼 근무 시간이 하나도 빠짐없이 날짜랑 시각까지 저장돼 있어요. 룬드그렌이 자기 회사 출입 기록부에 반박하긴 어렵죠.
 JOHAN: Har du sms från Mats? Om arbetstider, eller om vilka dagar du ska jobba?
 = 마츠한테 받은 문자 있어요? 근무 시간이나 무슨 요일에 일하라는 거요?
 FARID: Massor. ”Kom kl 6.” ”Stanna till 21.” ”Lördag också.”
@@ -168,13 +168,13 @@ JOHAN: Det är komplicerat. Men det är chefen som bryter mot reglerna, inte Far
 FARID: Tre månader. Det är kort.
 = 석 달. 짧네요.
 OXENSTIERNA: På tre månader hann jag förlora en armé och skaffa en ny. Men jag hade en hel stat bakom mig, och det har icke ni.
-= 석 달 사이에 난 군대 하나를 잃고 새 군대를 꾸렸네. 하지만 내 뒤엔 나라 전체가 있었고, 자네에겐 그게 없지.
+= 석 달 사이에 난 군대 하나를 잃고 새 군대를 꾸렸소. 하지만 내 뒤엔 나라 전체가 있었고, 그대에겐 그게 없소.
 DANIEL: Farid, får jag fråga om ryggen nu?
 = 파리드, 이제 허리에 대해 물어봐도 될까요?
 FARID: Den gör ont när jag bär gips. Varje dag. Skivorna är tunga, och vi får ingen hjälp att bära när det är bråttom.
 = 석고보드 나를 때 아파요. 매일요. 판이 무거운데, 급할 때는 같이 들어 줄 사람도 없어요.
 DANIEL: Då skriver jag ner det också. Arbetsmiljön är en del av ärendet, och tunga lyft utan hjälp är inget du ska behöva tåla.
-= 그럼 그것도 적어 둘게요. 작업 환경도 이 사건의 일부예요. 도움 없이 무거운 걸 드는 건 당신이 참아야 할 일이 아니에요.
+= 그럼 그것도 적어 둘게요. 작업 환경도 이 사건의 일부예요. 도움 없이 무거운 걸 드는 건 참아야 할 일이 아니에요.
 
 # 절정 — ARBETSTILLSTÅNDET
 ANTON: Okej. Vi behöver en roadmap. Kortsiktigt, medellångt, långsiktigt.
@@ -200,7 +200,7 @@ DANIEL: Exakt som Gunnel. Hon har kämpat för folk som Farid hela sitt liv, och
 MAJA: Sen: vi räknar exakt vad som saknas. Lön, övertid, semesterersättning. Varje timme och varje krona, svart på vitt.
 = 그다음엔, 모자란 걸 정확히 계산하자. 월급, 초과근무, 휴가 수당. 한 시간, 1크로나까지 전부 문서로.
 JOHAN: Och sen ett möte med Lundgren. Här, där du känner dig trygg. Inte på bygget.
-= 그리고 그다음엔 룬드그렌과 만나요. 여기서, 당신이 마음 편한 곳에서요. 공사장 말고.
+= 그리고 그다음엔 룬드그렌과 만나요. 여기서, 파리드 씨가 마음 편한 곳에서요. 공사장 말고.
 FARID: Han kommer aldrig hit.
 = 그 사람은 절대 여기 안 와요.
 JOHAN: Han kommer om facket och en advokat ber honom. Det är mycket billigare än en rättegång, och det vet han.
@@ -224,7 +224,7 @@ ANTON: Fem slides?
 DANIEL: Noll slides. Ett papper med siffror. Majas papper.
 = 0장. 숫자 적힌 종이 한 장. 마야의 종이.
 OXENSTIERNA: Min son förhandlade freden i Westfalen, och jag styrde honom med brev. Det tog flera år att skriva och ingen skrev under med glädje, men det höll länge. Ingen av oss behövde bilder.
-= 내 아들이 베스트팔렌에서 평화 협상을 했고, 나는 편지로 그 애를 지휘했네. 쓰는 데 몇 년이 걸렸고 아무도 기쁘게 서명하지 않았지만, 오래갔지. 우리 중 누구도 그림 따위는 필요 없었네.
+= 내 아들이 베스트팔렌에서 평화 협상을 했고, 나는 편지로 그 애를 지휘했소. 쓰는 데 몇 년이 걸렸고 아무도 기쁘게 서명하지 않았지만, 오래갔소. 우리 중 누구도 그림 따위는 필요 없었소.
 ELSA: Flera år. Med bara brev och papper.
 = 몇 년이나요. 편지랑 종이만으로.
 FARID: Jag behöver bara att det håller tills jag får min lön. Sen får det gärna hålla hur länge som helst.

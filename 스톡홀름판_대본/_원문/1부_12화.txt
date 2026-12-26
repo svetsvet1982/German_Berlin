@@ -30,7 +30,7 @@ ELSA: Hon sa: ”Det är era papper. De tillhör alla.” Jag fick gåshud.
 OXENSTIERNA: Rikets papper tillhör alla. Det var icke min idé.
 = 나라의 서류는 모두의 것이라. 그건 내 생각이 아니었소.
 WÄGNER: Nej. Det var en präst från Österbotten, Anders Chydenius, ungefär hundra år efter er. Tack vare honom fick Sverige 1766 en lag om att myndigheternas handlingar ska vara offentliga, så att vanliga människor kan granska makten.
-= 아니죠. 오스트로보트니아의 한 목사, 안데르스 퀴데니우스였어요. 당신보다 백 년쯤 뒤에요. 그 사람 덕분에 스웨덴은 1766년에 관청 문서를 공개해야 한다는 법을 갖게 됐어요. 평범한 사람들도 권력을 감시할 수 있도록요.
+= 아니죠. 오스트로보트니아의 한 목사, 안데르스 퀴데니우스였어요. 각하보다 백 년쯤 뒤에요. 그 사람 덕분에 스웨덴은 1766년에 관청 문서를 공개해야 한다는 법을 갖게 됐어요. 평범한 사람들도 권력을 감시할 수 있도록요.
 ANTON: Johan. Vill du läsa först? Det är okej om du inte vill, honestly.
 = 요한. 네가 먼저 읽을래? 솔직히 싫으면 안 해도 괜찮아.
 JOHAN: Maja läser. Jag lyssnar hellre den här gången.
@@ -46,7 +46,7 @@ JOHAN: En bulle. Kanske två.
 BIGGAN: Tre. Jag räknade.
 = 세 개. 내가 셌어.
 LEYLA: Reza, du skakar ju. Vill du ha min halsduk?
-= 레자, 당신 떨고 있잖아. 내 목도리 줄까?
+= 레자, 떨고 있잖아. 내 목도리 줄까?
 REZA: Det är bara kylan. Det går snart över.
 = 그냥 추워서 그래. 곧 괜찮아질 거야.
 LEYLA: Det är inte kylan, älskling. Jag känner dig.
@@ -54,11 +54,11 @@ LEYLA: Det är inte kylan, älskling. Jag känner dig.
 REZA: Nej. Det är mamma. Hennes namn står här. Hennes handstil, de där runda bokstäverna som hon skrev på våra födelsedagskort.
 = 응. 어머니 때문이야. 어머니 이름이 여기 있어. 어머니 글씨. 우리 생일 카드에 쓰시던 그 동글동글한 글자.
 WICKSELL: Räkna åren. Från 2007 till i dag. Nitton år.
-= 햇수를 세어 보시오. 2007년부터 오늘까지. 19년.
+= 햇수를 세어 보게. 2007년부터 오늘까지. 19년.
 ELSA: Ursäkta, herr Wicksell, varför räknar ni alltid?
 = 실례지만, 빅셀 님, 왜 항상 세세요?
 WICKSELL: För att tiden är det enda som alla har lika mycket av. Utom de som tar andras. Nitton år i fel lägenhet är en kostnad som ingen bokför.
-= 시간은 모두가 똑같이 가진 유일한 것이기 때문이오. 남의 시간을 빼앗는 자들만 빼고. 엉뚱한 집에서 보낸 19년은 아무도 장부에 적지 않는 비용이오.
+= 시간은 모두가 똑같이 가진 유일한 것이기 때문일세. 남의 시간을 빼앗는 자들만 빼고. 엉뚱한 집에서 보낸 19년은 아무도 장부에 적지 않는 비용이네.
 MAJA: Sida ett.
 = 첫 번째 장.
 
@@ -118,7 +118,7 @@ WÄGNER: Det där är inget misstag. Det är en metod.
 ELSA: Fyra metoder, ett kontor. Men de hade bara en metod.
 = 방법 넷, 사무소 하나. 근데 저 사람들은 방법이 하나뿐이었네요.
 WICKSELL: En metod räcker, om ingen läser det finstilta.
-= 아무도 작은 글씨를 읽지 않는다면, 방법은 하나로 충분하오.
+= 아무도 작은 글씨를 읽지 않는다면, 방법은 하나로 충분하네.
 
 # 장면 2 — SISTA SIDAN
 MAJA: Sida tolv. Den sista.
@@ -216,7 +216,7 @@ ELSA: Ska ni ringa i kväll?
 JOHAN: Nej. Inte i kväll. Först vill jag veta exakt vad jag ska säga, och vad jag vill att han ska svara. Ett steg i taget.
 = 아니. 오늘 밤엔 아니야. 먼저 내가 뭘 말할지, 그리고 아버지가 뭐라고 대답하길 바라는지 정확히 알고 싶어. 한 걸음씩.
 OXENSTIERNA: Det är det klokaste ni har sagt, herr advokat.
-= 그건 당신이 한 말 중에 가장 현명한 말이오, 변호사 양반.
+= 그건 그대가 한 말 중에 가장 현명한 말이오, 변호사 양반.
 WICKSELL: Nitton år. Och nu börjar en ny räkning.
 = 19년. 그리고 이제 새로운 셈이 시작되는군.
 ELSA: Vilken räkning?

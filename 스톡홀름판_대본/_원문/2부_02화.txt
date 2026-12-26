@@ -65,9 +65,9 @@ JOHAN: Hej pappa.
 GUSTAF: Och du har tagit med en… kollega? Eller en klient?
 = 그리고… 동료를 데려왔구나? 아니면 고객인가?
 ELSA: Elsa Niemi. Praktikant. Trevligt att träffas, herr Ek.
-= 엘사 니에미예요. 인턴이에요. 만나서 반갑습니다, 엑 씨.
+= 엘사 니에미예요. 인턴이에요. 만나서 반갑습니다, 엑 선생님.
 GUSTAF: ”Herr Ek”! Äntligen någon som är väluppfostrad. De unga juristerna här säger ”Gustaf” redan första dagen. Var kommer du ifrån, Elsa?
-= ‘엑 씨’라니! 드디어 예의 바른 사람이 왔군. 여기 젊은 법률가들은 첫날부터 ‘구스타프’라고 부르거든. 어디서 왔니, 엘사?
+= ‘엑 선생님’이라니! 드디어 예의 바른 사람이 왔군. 여기 젊은 법률가들은 첫날부터 ‘구스타프’라고 부르거든. 어디서 왔니, 엘사?
 ELSA: Kiruna.
 = 키루나요.
 GUSTAF: Ah. Gruvan. Vi hade LKAB som klient en gång, i början av tvåtusentalet. Tjocka avtal, många pärmar och ännu fler möten.
@@ -125,11 +125,11 @@ JOHAN: Nej, pappa. Kravet fanns redan då. Jag har kollat i de gamla lagtexterna
 GUSTAF: Det var praxis. Alla gjorde så. Hyresgästerna var nöjda, de tog pengarna och tackade. Ingen klagade, inte en enda gång.
 = 그게 관행이었다. 다들 그렇게 했어. 세입자들도 만족했고, 돈을 받고 고맙다고 했지. 아무도 항의하지 않았어, 단 한 번도.
 ELSA: Ursäkta, herr Ek. Minns ni Shirin Karimi?
-= 실례지만, 엑 씨. 쉬린 카리미를 기억하세요?
+= 실례지만, 엑 선생님. 쉬린 카리미를 기억하세요?
 GUSTAF: Nej. Ska jag det?
 = 아니. 기억해야 하나?
 ELSA: Hon mindes er. Hon kom ihåg ert namn i nästan tjugo år. Hon grät varje gång någon frågade om Söder, även när det hade gått många år.
-= 그분은 엑 씨를 기억하셨어요. 20년 가까이 엑 씨 이름을 잊지 않으셨어요. 누가 쇠데르에 대해 물을 때마다 우셨어요. 아주 오랜 세월이 지난 뒤에도요.
+= 그분은 엑 선생님을 기억하셨어요. 20년 가까이 엑 선생님 이름을 잊지 않으셨어요. 누가 쇠데르에 대해 물을 때마다 우셨어요. 아주 오랜 세월이 지난 뒤에도요.
 GUSTAF: …
 = ……
 ELSA: Och Margit Holmberg skrev: ”Herr Ek sa att alla i huset gör det.”

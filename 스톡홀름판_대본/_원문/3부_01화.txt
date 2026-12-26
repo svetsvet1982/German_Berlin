@@ -55,11 +55,11 @@ JOHAN: Staten. Myndigheterna. Allt som någon gång har registrerats hos dem fin
 ELSA: Men får man bara gå till en myndighet och be om papper? Utan vidare?
 = 근데 그냥 관청에 가서 서류를 달라고 하면 돼요? 그렇게 간단히요?
 CHYDENIUS: Ja, mitt barn. Det får man. Det har man fått sedan 1766, och den rätten kom inte gratis, ska du veta.
-= 그렇단다, 얘야. 그래도 된다. 1766년부터 그래도 됐지. 그리고 그 권리는 공짜로 얻은 게 아니었다는 걸 알아 두렴.
+= 그렇다네, 얘야. 그래도 되네. 1766년부터 그래도 됐지. 그리고 그 권리는 공짜로 얻은 게 아니었다는 걸 알아 두게.
 ELSA: Ursäkta… vem är ni?
 = 실례지만… 누구세요?
 CHYDENIUS: Anders Chydenius. Kyrkoherde i Gamlakarleby, långt uppe vid Bottenviken. Och, en gång i tiden, riksdagsman för prästeståndet.
-= 안데르스 퀴데니우스. 저 북쪽 보트니아만 가에 있는 감라카를레뷔의 교구 목사요. 그리고 한때는 성직자 신분 대표로 의회 의원이었소.
+= 안데르스 퀴데니우스. 저 북쪽 보트니아만 가에 있는 감라카를레뷔의 교구 목사일세. 그리고 한때는 성직자 신분 대표로 의회 의원이었지.
 OXENSTIERNA: Ah. Prästen som öppnade mina arkiv för vem som helst.
 = 아. 내 기록보관소를 아무에게나 열어 준 그 목사로구려.
 CHYDENIUS: Era arkiv var rikets arkiv, herr rikskansler. De tillhörde aldrig er, ni förvaltade dem bara för en tid.
@@ -67,9 +67,9 @@ CHYDENIUS: Era arkiv var rikets arkiv, herr rikskansler. De tillhörde aldrig er
 
 # 장면 1 — EN PRÄST FRÅN ÖSTERBOTTEN
 WICKSELL: Anders! Jag har läst dina skrifter om frihandel, och jag måste säga att du var en ekonom före ekonomerna. Adam Smith kom elva år efter dig.
-= 안데르스! 자유무역에 관한 자네 글을 읽었네. 정말이지 자넨 경제학자들 이전의 경제학자였어. 애덤 스미스는 자네보다 11년 늦게 나왔지.
+= 안데르스! 자유무역에 관한 그대 글을 읽었소. 정말이지 그대는 경제학자들 이전의 경제학자였소. 애덤 스미스는 그대보다 11년 늦게 나왔소.
 CHYDENIUS: Och du var en präst för ekonomerna, Knut. Du predikade om räntor.
-= 그리고 자넨 경제학자들을 위한 목사였지, 크누트. 금리에 대해 설교했으니.
+= 그리고 그대는 경제학자들을 위한 목사였소, 크누트. 금리에 대해 설교했으니.
 BIGGAN: Kaffe, herr Chydenius? Och en bulle?
 = 커피 드릴까요, 퀴데니우스 님? 그리고 번?
 CHYDENIUS: Gärna. Kaffe var förbjudet en gång i Sverige. Visste ni det?
@@ -85,11 +85,11 @@ CHYDENIUS: Och det var värre.
 ELSA: Herr Chydenius, vad gjorde ni 1766? Exakt?
 = 퀴데니우스 님, 1766년에 정확히 뭘 하셨어요?
 CHYDENIUS: Jag skrev en lag, tillsammans med andra som var lika envisa som jag. Den sa två saker. Att man får trycka vad man vill utan att kungens censor läser det först. Och att myndigheternas papper inte tillhör myndigheterna, utan folket.
-= 법을 썼다. 나만큼 고집 센 다른 이들과 함께. 그 법은 두 가지를 말했지. 왕의 검열관이 먼저 읽지 않아도 원하는 걸 인쇄할 수 있다는 것. 그리고 관청의 서류는 관청의 것이 아니라 백성의 것이라는 것.
+= 법을 썼네. 나만큼 고집 센 다른 이들과 함께. 그 법은 두 가지를 말했지. 왕의 검열관이 먼저 읽지 않아도 원하는 걸 인쇄할 수 있다는 것. 그리고 관청의 서류는 관청의 것이 아니라 백성의 것이라는 것.
 ELSA: Tillhör folket. Så jag kan läsa dem? Jag också?
 = 백성의 것. 그럼 저도 읽을 수 있어요? 저도요?
 CHYDENIUS: Du kan begära ut dem, ja. Och myndigheten måste lämna ut dem, inte när det passar, utan skyndsamt.
-= 그래, 열람을 청구할 수 있지. 그리고 관청은 그걸 내줘야 해. 편할 때가 아니라, 지체 없이.
+= 그렇네, 열람을 청구할 수 있지. 그리고 관청은 그걸 내줘야 하네. 편할 때가 아니라, 지체 없이.
 ELSA: Skyndsamt. Betyder det snabbt?
 = 지체 없이. 그건 빨리라는 뜻이에요?
 JOHAN: Det betyder snabbt. Oftast inom några dagar, ibland samma dag. Om det dröjer i veckor utan förklaring, har myndigheten gjort fel.
@@ -97,13 +97,13 @@ JOHAN: Det betyder snabbt. Oftast inom några dagar, ibland samma dag. Om det dr
 ELSA: Och om de säger nej?
 = 그리고 안 된다고 하면요?
 CHYDENIUS: Då måste de säga varför, och du kan överklaga beslutet. En del handlingar är hemliga, det är sant – om rikets säkerhet, om sjuka människor, om barn. Men hemligheten måste stå i en lag som riksdagen har stiftat. Inte i någons humör en tisdagseftermiddag.
-= 그럼 이유를 말해야 하고, 넌 그 결정에 불복할 수 있지. 어떤 서류들은 비밀인 게 맞아. 나라의 안보, 아픈 사람들, 아이들에 관한 것들. 하지만 그 비밀은 의회가 만든 법에 적혀 있어야 해. 어느 화요일 오후 누군가의 기분에 적혀 있는 게 아니라.
+= 그럼 이유를 말해야 하고, 자네는 그 결정에 불복할 수 있지. 어떤 서류들은 비밀인 게 맞네. 나라의 안보, 아픈 사람들, 아이들에 관한 것들. 하지만 그 비밀은 의회가 만든 법에 적혀 있어야 하네. 어느 화요일 오후 누군가의 기분에 적혀 있는 게 아니라.
 MAJA: Sekretess. Det är ordet. Och den måste alltid ha stöd i lag.
 = 비밀 유지. 그게 그 단어야. 그리고 그건 언제나 법적 근거가 있어야 해.
 ELSA: Och måste jag säga vem jag är?
 = 그리고 제가 누군지 말해야 해요?
 CHYDENIUS: Nej. Du behöver inte säga ditt namn. Och inte heller varför du vill läsa dem. Det är det vackraste i hela lagen.
-= 아니. 이름을 말할 필요가 없다. 왜 읽고 싶은지도 말할 필요가 없지. 그게 그 법 전체에서 가장 아름다운 부분이란다.
+= 아니네. 이름을 말할 필요가 없네. 왜 읽고 싶은지도 말할 필요가 없지. 그게 그 법 전체에서 가장 아름다운 부분일세.
 ANTON: Varför är det så viktigt? Att man inte behöver säga varför?
 = 그게 왜 그렇게 중요해요? 이유를 말할 필요가 없다는 게?
 CHYDENIUS: För att makten annars frågar: ”Varför vill du veta?” Och sedan bestämmer makten själv vem som får veta och vem som inte får det.
@@ -113,7 +113,7 @@ WICKSELL: Information är som pengar, kära vänner. Den som kontrollerar flöde
 INGRID: Det var precis vad min bank gjorde. Interna rapporter, som ingen utanför ledningen fick läsa, och när jag skrev att något var fel, blev rapporten bara arkiverad. Den blev inte besvarad, den blev inte diskuterad – den blev arkiverad.
 = 그게 바로 우리 은행이 한 짓이에요. 경영진 말고는 아무도 읽을 수 없는 내부 보고서. 내가 뭔가 잘못됐다고 쓰면, 그 보고서는 그냥 보관 처리됐어요. 답변되지도 않고, 논의되지도 않고, 그냥 보관됐죠.
 CHYDENIUS: En bank är inte en myndighet. Bankens papper är inte folkets. Men de spår banken lämnar hos myndigheterna, de är era.
-= 은행은 관청이 아니오. 은행 서류는 백성의 것이 아니지. 하지만 은행이 관청에 남긴 흔적은 당신들 것이오.
+= 은행은 관청이 아닐세. 은행 서류는 백성의 것이 아니지. 하지만 은행이 관청에 남긴 흔적은 자네들 것일세.
 JOHAN: Exakt. Fastigheter, bolag, ägare, styrelser, årsredovisningar. Allt registreras hos staten, och nästan allt kan begäras ut av vem som helst.
 = 정확해요. 부동산, 회사, 소유주, 이사회, 연간 보고서. 전부 국가에 등록되고, 거의 전부 누구나 열람 청구할 수 있어요.
 ELSA: Så vi behöver inte Ingrids kopior. Vi kan hitta samma spår själva.
@@ -121,7 +121,7 @@ ELSA: Så vi behöver inte Ingrids kopior. Vi kan hitta samma spår själva.
 INGRID: Ni behöver mina kopior för att veta var ni ska leta. Men ni behöver dem inte som bevis. Det är en stor skillnad.
 = 어디를 찾아야 할지 알려면 내 사본이 필요해요. 하지만 증거로는 필요 없죠. 그건 큰 차이예요.
 CHYDENIUS: En karta och en väg. Det är en god kombination.
-= 지도와 길. 좋은 조합이오.
+= 지도와 길. 좋은 조합일세.
 
 # 장면 2 — BEGÄRA UT
 JOHAN: Elsa. Du börjar. Lantmäteriet. Vem äger egentligen husen i Vårberg?
@@ -153,7 +153,7 @@ ANTON: Det är passiv form. ”Uppgifterna översänds.” Ingen skickar. De bar
 ELSA: Varför skriver myndigheter så?
 = 관청은 왜 그렇게 써요?
 CHYDENIUS: För att ingen ska behöva ta ansvar. I passiv form är det aldrig någons fel, och det har ämbetsmän vetat i alla tider.
-= 아무도 책임을 지지 않아도 되도록. 수동형에선 절대 누구의 잘못도 아니지. 관리들은 그걸 예로부터 알고 있었다.
+= 아무도 책임을 지지 않아도 되도록. 수동형에선 절대 누구의 잘못도 아니지. 관리들은 그걸 예로부터 알고 있었네.
 WICKSELL: ”Hyran höjdes.” Av vem? ”Avtalet undertecknades.” Av vem?
 = ‘월세가 인상되었다.’ 누가? ‘계약이 서명되었다.’ 누가?
 MAJA: ”Revisionsberättelsen avgavs utan anmärkning.” Av mig.
@@ -219,11 +219,11 @@ ELSA: ”Ägs av Norrhem Holding Ltd, Cypern.”
 INGRID: Där. Samma namn som i kreditbeslutet från 2015. Nu har ni det från årsredovisningen. Inte från min källare.
 = 저기요. 2015년 대출 결정서랑 같은 이름이에요. 이제 그걸 연간 보고서에서 얻었네요. 우리 집 지하실이 아니라.
 CHYDENIUS: Ser ni? Folkets papper bekräftar bankens hemligheter. Det är därför lagen skrevs.
-= 보셨소? 백성의 서류가 은행의 비밀을 확인해 주지. 그래서 그 법을 쓴 거요.
+= 보았나? 백성의 서류가 은행의 비밀을 확인해 주지. 그래서 그 법을 쓴 걸세.
 OXENSTIERNA: Jag hade aldrig skrivit en sådan lag. Den hade gjort mitt arbete omöjligt.
 = 나라면 절대 그런 법을 쓰지 않았을 것이오. 내 일을 불가능하게 만들었을 테니.
 CHYDENIUS: Den hade gjort ert arbete ärligt, herr rikskansler.
-= 각하의 일을 정직하게 만들었겠지요, 재상 각하.
+= 각하의 일을 정직하게 만들었을 것이오, 재상 각하.
 OXENSTIERNA: Det är samma sak för en kansler.
 = 재상에겐 그게 같은 거요.
 JOHAN: Men vid Cypern stannar vi. Där gäller inte den svenska offentlighetsprincipen, och ingen myndighet på Cypern svarar på våra mejl inom sju minuter.
@@ -243,7 +243,7 @@ ELSA: Det är det finaste någon har sagt till mig.
 ANTON: Och vi har gjort det på en förmiddag. Med en dator, en kanna kaffe och en präst från sjuttonhundratalet. Det är bättre ROI än något projekt jag har gjort.
 = 그리고 그걸 오전 한나절 만에 했어. 컴퓨터 한 대, 커피 한 주전자, 1700년대 목사 한 분으로. 내가 해 본 어떤 프로젝트보다 ROI가 좋아.
 CHYDENIUS: Drygt tvåhundrasextio år, och lagen fungerar fortfarande. Det är mer än man kan säga om de flesta lagar.
-= 260년 남짓 지났는데 그 법이 아직도 제대로 돌아가는구려. 대부분의 법은 그렇다고 말할 수 없소.
+= 260년 남짓 지났는데 그 법이 아직도 제대로 돌아가는군. 대부분의 법은 그렇다고 말할 수 없네.
 JOHAN: Nästa steg: årsredovisningarna. Alla trettio. Vi vill se vart hyrorna går.
 = 다음 단계: 연간 보고서. 서른 개 전부. 월세가 어디로 가는지 보고 싶어.
 MAJA: Det är mitt område. Ge mig två dagar.
@@ -257,11 +257,11 @@ INGRID: Den här gången skriver vi båda.
 ELSA: Herr Chydenius, kommer ni tillbaka?
 = 퀴데니우스 님, 다시 오실 거예요?
 CHYDENIUS: Varje gång någon begär ut en handling. Och det är ganska ofta i den här staden.
-= 누군가 서류를 청구할 때마다. 이 도시에선 꽤 자주란다.
+= 누군가 서류를 청구할 때마다. 이 도시에선 꽤 자주일세.
 WICKSELL: Och han tar kaffe. Som om det aldrig hade varit förbjudet.
 = 그리고 커피도 마시지. 금지된 적이 없었던 것처럼.
 BIGGAN: I mitt kafé har kaffe aldrig varit förbjudet. Och det kommer aldrig att bli det heller, inte så länge jag står bakom disken.
 = 내 카페에선 커피가 금지된 적이 없어. 앞으로도 절대 없을 거고. 내가 카운터 뒤에 서 있는 한은.
 CHYDENIUS: Förbudet är upphävt, Knut. Jag har kontrollerat det. I en allmän handling.
-= 금지는 폐지됐네, 크누트. 내가 확인했지. 공문서로.
+= 금지는 폐지됐소, 크누트. 내가 확인했소. 공문서로.
 NEXT: 3부 2화 — «Bolag i bolag»(회사 속 회사) — Maja와 Ingrid가 서른 개 회사의 연간 보고서를 함께 읽는다. 월세는 이자로, 이자는 키프로스로, 공사비는 하청으로 흘러간다. 명의 대표 Rolf Ahlström을 만나러 에스킬스투나로.

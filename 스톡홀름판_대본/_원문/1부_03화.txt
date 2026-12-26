@@ -42,7 +42,7 @@ STRINDBERG: Grannar! Vakna! Det är ingen tid för bullar!
 ANTON: Herr Strindberg? Det är halv nio på kvällen.
 = 스트린드베리 님? 저녁 여덟 시 반이에요.
 STRINDBERG: Tiden är just problemet, min unge vän. I morgon klockan nio kommer Kronofogden, och när de väl har kommit hjälper inga ord i världen, inte ens mina.
-= 시간이 바로 문제요, 젊은 친구. 내일 아침 아홉 시에 Kronofogden이 오는데, 일단 오고 나면 세상 어떤 말도 소용없소, 내 말조차도.
+= 시간이 바로 문제일세, 젊은 친구. 내일 아침 아홉 시에 Kronofogden이 오는데, 일단 오고 나면 세상 어떤 말도 소용없네, 내 말조차도.
 ELSA: Ursäkta, vem är Kronofogden?
 = 실례지만, Kronofogden이 누구예요?
 JOHAN: Det är ingen person, utan en myndighet. Kronofogden hjälper till att driva in skulder som folk inte har betalat, och de verkställer också avhysningar när det finns ett beslut om att någon måste lämna sin bostad.
@@ -50,7 +50,7 @@ JOHAN: Det är ingen person, utan en myndighet. Kronofogden hjälper till att dr
 ELSA: Avhysning… som att någon måste flytta ut?
 = 퇴거… 누가 집에서 나가야 한다는 거요?
 STRINDBERG: Som att en familj står på gatan i november. Med två barn.
-= 한 가족이 11월에 길바닥에 선다는 거요. 아이 둘과 함께.
+= 한 가족이 11월에 길바닥에 선다는 걸세. 아이 둘과 함께.
 BIGGAN: Vem då, August?
 = 누군데, 아우구스트?
 STRINDBERG: Familjen Jansson i Vårberg. Gunnel ringde mig för en kvart sedan, och hon lät mer orolig än jag någonsin har hört henne. Hon är på väg hit med pappan.
@@ -58,7 +58,7 @@ STRINDBERG: Familjen Jansson i Vårberg. Gunnel ringde mig för en kvart sedan, 
 DANIEL: Hur gamla är barnen?
 = 아이들은 몇 살이에요?
 STRINDBERG: Sju och elva. Den lilla har astma.
-= 일곱 살과 열한 살. 작은 애는 천식이 있소.
+= 일곱 살과 열한 살. 작은 애는 천식이 있네.
 
 # 장면 1 — FAMILJEN JANSSON
 GUNNEL: Hej. Förlåt att vi kommer så sent, vi tog tunnelbanan direkt efter att jag hade pratat med August. Det här är Per. Han bor i samma trappuppgång som jag.
@@ -110,9 +110,9 @@ ELSA: Ursäkta, vem är hyresvärden?
 PER: Vårbergshem. Förvaltaren, ett litet bolag som sköter husen här. De är inte elaka, de är bara… trötta på mig.
 = 바르베리헴이요. 여기 건물들을 관리하는 작은 회사예요. 나쁜 사람들은 아니에요, 그냥… 저한테 지친 거죠.
 STRINDBERG: Ingen är elak. Alla är bara trötta. Så börjar varje tragedi.
-= 아무도 악하지 않소. 다들 그저 지쳤을 뿐. 모든 비극은 그렇게 시작하지.
+= 아무도 악하지 않네. 다들 그저 지쳤을 뿐. 모든 비극은 그렇게 시작하지.
 BIGGAN: ”Det är synd om människorna”, sa du en gång, August.
-= ‘인간이란 가엾은 존재다’, 당신이 언젠가 그렇게 말했지, 아우구스트.
+= ‘인간이란 가엾은 존재다’, 언젠가 그렇게 말했지, 아우구스트.
 STRINDBERG: Jag sa det, och jag menar det fortfarande. Men medlidande utan handling är bara litteratur, och i kväll gör vi något åt det.
 = 내가 말했지, 지금도 그렇게 생각하오. 하지만 행동 없는 연민은 그저 문학일 뿐이니, 오늘 밤 우리는 그걸 위해 뭔가 할 거요.
 JOHAN: Barnen, Per. Var är de nu?
@@ -198,7 +198,7 @@ MAJA: Swish-insamlingen. Elvatusen fyrahundra kronor. Från sextiotre personer. 
 PER: Sextiotre? Jag känner kanske tio av dem.
 = 63명이요? 제가 아는 사람은 열 명쯤일 텐데요.
 STRINDBERG: Du känner dem nu. Jag satte lappar i alla tvättstugor och i hissarna, och en gammal dam i port fyra lovade att väcka hela sin trappa.
-= 이제 아는 사람들이오. 모든 세탁실과 엘리베이터에 쪽지를 붙였소. 그리고 4번 입구의 한 노부인은 자기 계단동 사람들을 다 깨우겠다고 약속했소.
+= 이제 아는 사람들일세. 모든 세탁실과 엘리베이터에 쪽지를 붙였네. 그리고 4번 입구의 한 노부인은 자기 계단동 사람들을 다 깨우겠다고 약속했네.
 ELSA: Vad stod det på lapparna, herr Strindberg?
 = 쪽지에 뭐라고 쓰셨어요, 스트린드베리 님?
 STRINDBERG: ”En granne ska ut i morgon. Två barn. Ge vad du kan. Inte i morgon – i natt.”
@@ -248,7 +248,7 @@ PER: Får jag fråga en sak? Varför heter det Kronofogden? Det låter som en sa
 JOHAN: Det är ett gammalt ord. En fogde var kronans man, alltså kungens tjänsteman, som tog in skatter och såg till att lagen följdes ute i landet. Namnet har bara levt kvar.
 = 옛날 말이에요. 포그데는 크로나, 곧 왕관을 섬기는 사람, 그러니까 왕의 관리였는데, 지방에서 세금을 걷고 법이 지켜지는지 살폈어요. 이름만 남은 거예요.
 STRINDBERG: Kungens makt är borta. Fogden är kvar. Det är Sverige.
-= 왕의 권력은 사라졌는데 포그데는 남았지. 그게 스웨덴이오.
+= 왕의 권력은 사라졌는데 포그데는 남았지. 그게 스웨덴일세.
 BIGGAN: Kaffe, alla. Det blir en lång morgon.
 = 다들 커피. 긴 아침이 될 거야.
 ELSA: Om sex timmar…
@@ -262,5 +262,5 @@ MAJA: Tjugoentusen femhundra.
 PER: Tack. Allihop.
 = 고맙습니다. 모두.
 STRINDBERG: Tacka inte än. Tacka klockan nio.
-= 아직 고마워하지 마시오. 아홉 시에 고마워하시오.
+= 아직 고마워하지 말게. 아홉 시에 고마워하게.
 NEXT: 1부 4화 — «Bilen som inte kom»(오지 않은 차) — 집행 당일 아침 일곱 시, Vårberg 단지 앞. 모자란 돈, 법원의 답, 집주인의 결정이 한 시간 안에 맞물려야 한다. Strindberg의 «Inget nytt.» 보고로 마무리된다.

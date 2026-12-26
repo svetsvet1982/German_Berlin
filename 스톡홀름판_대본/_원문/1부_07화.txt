@@ -75,7 +75,7 @@ ELSA: Så det är inte så dåligt?
 DANIEL: Inte så dåligt just nu. Men hon behöver undersökas ordentligt, eftersom det kan vara en inflammation i örat som inte går över av sig själv.
 = 지금은 그렇게 나쁘지 않아. 하지만 제대로 진찰은 받아야 해. 귀에 저절로 낫지 않는 염증이 있을 수 있거든.
 OXENSTIERNA: Ni säger ”inte så dåligt” som om det vore en diagnos, herr doktor. På min tid sade fältskären antingen att mannen skulle leva eller att han skulle dö.
-= ‘그렇게 나쁘지 않다’는 말을 진단처럼 하는군, 의사 양반. 내 시대엔 군의관이 그 사람이 살 거라든가 죽을 거라든가, 둘 중 하나만 말했네.
+= ‘그렇게 나쁘지 않다’는 말을 진단처럼 하는군, 의사 양반. 내 시대엔 군의관이 그 사람이 살 거라든가 죽을 거라든가, 둘 중 하나만 말했소.
 DANIEL: I Sverige är det nästan en diagnos, herr Oxenstierna. Det betyder ungefär: lugnt, ingen panik, men inte heller bra.
 = 스웨덴에선 거의 진단이에요, 옥센셰르나 님. 대략 이런 뜻이죠: 괜찮다, 당황할 필요 없다, 그렇다고 좋지도 않다.
 OXENSTIERNA: Ett lagom land med lagom diagnoser.
@@ -129,7 +129,7 @@ ELSA: Herr Hammarskjöld! Välkommen. Vi har ett sjukt barn här, så ni får ur
 HAMMARSKJÖLD: Då ska jag vara tyst och lyssna. Det är det enda jag är bra på.
 = 그럼 조용히 듣겠습니다. 제가 잘하는 건 그것뿐이니.
 OXENSTIERNA: Dag. Fortfarande lika blygsam. Ni ledde ju hela världen, och ändå talar ni som en kyrkvaktmästare.
-= 다그. 여전히 겸손하군. 자넨 온 세계를 이끌었는데도, 말하는 건 교회 관리인 같아.
+= 다그. 여전히 겸손하구려. 그대는 온 세계를 이끌었는데도, 말하는 건 교회 관리인 같소.
 HAMMARSKJÖLD: Jag lyssnade på hela världen, Axel. Det är en skillnad.
 = 저는 온 세계의 이야기를 들었을 뿐이에요, 악셀. 그건 다르죠.
 JOHAN: Ioana, du kan gå till akuten. I Sverige ska barn få vård, med eller utan papper, och det gäller även barn som inte har något personnummer.
@@ -143,17 +143,17 @@ IOANA: Jag vet inte. Jag har hört saker från andra kvinnor som städar. Att l�
 DANIEL: Det gör jag inte. Jag är läkare, och jag har tystnadsplikt. Jag ringer inte polisen för att ett barn har feber, varken i dag eller någon annan dag.
 = 전 안 그래요. 전 의사고, 비밀 유지 의무가 있어요. 아이가 열 난다고 경찰에 전화하지 않아요. 오늘도, 다른 어느 날도요.
 IOANA: Du säger det, och jag tror att du menar det. Men du är inte den som sitter i luckan.
-= 당신은 그렇게 말하고, 진심이라는 것도 믿어요. 근데 창구에 앉아 있는 사람은 당신이 아니잖아요.
+= 선생님은 그렇게 말하고, 진심이라는 것도 믿어요. 근데 창구에 앉아 있는 사람은 선생님이 아니잖아요.
 HAMMARSKJÖLD: Ioana, får jag fråga en sak?
 = 요아나, 하나 물어봐도 될까요?
 IOANA: Ja.
 = 네.
 HAMMARSKJÖLD: Och hur känns det för dig? Just nu?
-= 그래서 당신은 어떻게 느끼나요? 지금 이 순간?
+= 그래서 요아나 씨는 어떻게 느끼나요? 지금 이 순간?
 IOANA: För mig?
 = 저요?
 HAMMARSKJÖLD: Ja. Inte för Mira, och inte för vårdcentralen. För dig.
-= 네. 미라 말고, 진료소 말고. 당신이요.
+= 네. 미라 말고, 진료소 말고. 요아나 씨요.
 IOANA: Jag är rädd. Jag har varit rädd i åtta månader, varje dag. Jag sover inte, för jag ligger och räknar pengar i huvudet. Jag städar andras fina hem, och mitt eget barn är sjukt, och jag kan inte ens ta henne till en läkare.
 = 무서워요. 8개월째 매일 무서워요. 잠을 못 자요, 누워서 머릿속으로 돈을 세니까요. 남의 좋은 집을 청소하는데, 제 아이는 아프고, 의사한테 데려가지도 못해요.
 BIGGAN: Gumman…
@@ -223,7 +223,7 @@ IOANA: Tack. Jag vet inte varför ni gör det här. Ni känner oss ju inte.
 HAMMARSKJÖLD: Ingen behöver veta varför. Det räcker att man gör det.
 = 아무도 이유를 알 필요는 없어요. 하는 걸로 충분하죠.
 OXENSTIERNA: Gå nu, herr doktor. Snabbt. Jag förmår icke bära barnet, men jag kan hålla dörren.
-= 이제 가게, 의사 양반. 빨리. 난 아이를 안고 가지는 못해도, 문은 잡아 줄 수 있네.
+= 이제 가시오, 의사 양반. 빨리. 난 아이를 안고 가지는 못해도, 문은 잡아 줄 수 있소.
 DANIEL: Tack, herr Oxenstierna.
 = 고마워요, 옥센셰르나 님.
 
@@ -259,7 +259,7 @@ DANIEL: Men hon behöver ett återbesök om några dagar. Och en vårdcentral so
 JOHAN: Då är det mitt jobb i morgon. Jag ringer de första samtalen klockan åtta.
 = 그럼 그건 내일 내 일이야. 아침 8시에 첫 통화부터 할게.
 OXENSTIERNA: Ni sade ”i morgon” igen. Det ordet har jag hört ofta i det här huset, och sällan har det betytt att något faktiskt blev gjort.
-= 또 ‘내일’이라고 했군. 이 집에서 그 말을 자주 들었는데, 정말로 뭔가 해냈다는 뜻인 적은 드물었지.
+= 또 ‘내일’이라고 했군. 이 집에서 그 말을 자주 들었는데, 정말로 뭔가 해냈다는 뜻인 적은 드물었소.
 ELSA: Här betyder det något, herr Oxenstierna. Det har ni sett själv.
 = 여기선 그 말이 뭔가를 뜻해요, 옥센셰르나 님. 직접 보셨잖아요.
 JOHAN: I morgon hittar vi en väg.

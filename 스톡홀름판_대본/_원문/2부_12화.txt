@@ -44,7 +44,7 @@ JOHAN: Man kan flytta en bastu, om den står på en egen grund och inte sitter i
 ELSA: Mummu kommer att gråta. Av glädje. Det gör hon aldrig.
 = 무무가 우실 거예요. 기뻐서. 그런 적 한 번도 없는데.
 WICKSELL: En bastu som flyttar med en stad. Det är den första goda nyheten om gruvan på hundra år, och jag har följt den gruvan sedan den var ung.
-= 도시와 함께 이사하는 사우나라. 백 년 만에 처음 듣는, 광산에 관한 좋은 소식이오. 나는 그 광산이 젊었을 때부터 지켜봐 왔소.
+= 도시와 함께 이사하는 사우나라. 백 년 만에 처음 듣는, 광산에 관한 좋은 소식일세. 나는 그 광산이 젊었을 때부터 지켜봐 왔네.
 MAJA: Elsa. Sätt dig. Alla, sätt er.
 = 엘사. 앉아. 다들 앉아.
 BIGGAN: Det är måndag, Maja. Inte fredag. Du vet att det är på fredagarna vi tar de stora sakerna, med tacos på bordet.
@@ -62,7 +62,7 @@ BIGGAN: I mitt hus bestämmer jag vilken dag det är.
 WÄGNER: Får jag sitta här? Jag har en känsla av att det här är en kväll jag inte vill missa.
 = 여기 앉아도 될까요? 놓치고 싶지 않은 저녁이 될 것 같은 느낌이 들어서요.
 MAJA: Du får sitta. Du kommer att behövas i kväll.
-= 앉아요. 오늘 밤 당신이 필요할 거예요.
+= 앉아요. 오늘 밤 꼭 필요할 거예요.
 
 # 장면 1 — DEN ANDRA HALVAN
 MAJA: Kvinnan som ringde mig 2018, från bankens compliance-avdelning. Hennes namn har jag aldrig sagt till någon av er. Det var Ingrid Falk.
@@ -84,7 +84,7 @@ ANTON: Så hon såg samma sak som du.
 MAJA: Hon såg mer. Hon hade sett det i två år och skrivit två interna rapporter till ledningen, med siffror och kontonummer. Ingen läste dem.
 = 더 많이 봤어. 2년 동안 지켜봤고, 숫자랑 계좌번호까지 넣어서 경영진한테 내부 보고서를 두 건 썼어. 아무도 안 읽었어.
 WICKSELL: Ingen läser det finstilta. Igen.
-= 아무도 작은 글씨는 읽지 않소. 또다시.
+= 아무도 작은 글씨는 읽지 않는군. 또다시.
 MAJA: Hon ringde mig för att jag var revisorn. En revisor kan skriva en anmärkning i revisionsberättelsen, och då måste styrelsen läsa den, och aktieägarna också. Då kan ingen låtsas att de inte vet, eftersom det står svart på vitt.
 = 내가 회계사라서 전화한 거야. 회계사는 감사보고서에 지적을 쓸 수 있으니까. 그럼 이사회가 읽어야 하고, 주주들도 읽어야 해. 그럼 아무도 모르는 척할 수 없지. 글로 분명히 적혀 있으니까.
 DANIEL: Och du skrev ingen.
@@ -96,7 +96,7 @@ ELSA: Sparken? För att hon gjorde sitt jobb?
 MAJA: Officiellt för ”illojalitet”. Hon hade visat en intern rapport för revisorn, alltså för mig, utan att först fråga sin chef. Det räckte för dem.
 = 공식적으로는 ‘불충’ 때문에. 상사한테 먼저 묻지 않고 내부 보고서를 회계사한테, 그러니까 나한테 보여 줬다고. 그걸로 그 사람들한텐 충분했어.
 HAMMARSKJÖLD: Så hon förlorade jobbet för att hon litade på dig.
-= 그럼 당신을 믿었다는 이유로 일자리를 잃은 거군요.
+= 그럼 마야를 믿었다는 이유로 일자리를 잃은 거군요.
 MAJA: Ja. Och jag skrev under som om ingenting hade hänt, och sedan åkte jag hem och lagade middag som vilken kväll som helst.
 = 네. 그리고 난 아무 일도 없었던 것처럼 서명했어요. 그러고는 집에 가서 여느 저녁처럼 밥을 했죠.
 ANTON: Har du pratat med henne sedan dess?
@@ -138,7 +138,7 @@ ELSA: Ni känner varandra… på riktigt.
 INGRID: Vi har pratat i telefon en gång, för åtta år sedan, i nästan en timme. Ibland räcker det för att känna någon, om det är rätt samtal.
 = 전화로 한 번 얘기했어요. 8년 전에, 거의 한 시간 동안. 제대로 된 대화라면, 가끔은 그걸로 누군가를 알기에 충분해요.
 MAJA: Jag har just berättat för dem om 2018. Om att du ringde, om vad du bad mig om och om att jag skrev under ändå.
-= 방금 모두한테 2018년 얘기를 했어요. 당신이 전화한 것, 나한테 뭘 부탁했는지, 그리고 내가 그래도 서명한 것.
+= 방금 모두한테 2018년 얘기를 했어요. 잉리드가 전화한 것, 나한테 뭘 부탁했는지, 그리고 내가 그래도 서명한 것.
 INGRID: Jag vet. Jag stod i trappan.
 = 알아요. 계단에 서 있었어요.
 DANIEL: Alla står i trappan i det här huset.
@@ -146,13 +146,13 @@ DANIEL: Alla står i trappan i det här huset.
 BIGGAN: Jag borde sätta en stol där. Eller två.
 = 거기 의자를 하나 놔야겠네. 아니, 두 개.
 MAJA: Förlåt, Ingrid. Du förlorade ditt jobb på grund av mig.
-= 미안해요, 잉리드. 당신은 나 때문에 일자리를 잃었어요.
+= 미안해요, 잉리드. 나 때문에 일자리를 잃었잖아요.
 INGRID: Jag förlorade mitt jobb på grund av banken, inte på grund av dig. Du var trettiotvå, jag var femtio och hade sett hur det brukar gå för dem som säger emot. Jag visste vad jag riskerade. Det gjorde inte du.
-= 난 은행 때문에 일자리를 잃었어요, 당신 때문이 아니라. 당신은 서른둘이었고, 난 쉰이었어요. 반대하는 사람들이 보통 어떻게 되는지도 봐 왔고요. 난 내가 뭘 걸고 있는지 알았어요. 당신은 몰랐고요.
+= 난 은행 때문에 일자리를 잃었어요, 마야 때문이 아니라. 마야는 서른둘이었고, 난 쉰이었어요. 반대하는 사람들이 보통 어떻게 되는지도 봐 왔고요. 난 내가 뭘 걸고 있는지 알았어요. 마야는 몰랐고요.
 MAJA: Jag visste.
 = 알았어요.
 INGRID: Kanske. Men jag har inte kommit hit för att du ska be om förlåtelse. Jag har kommit för att jag behöver dig.
-= 그럴지도요. 근데 사과를 받으러 여기 온 게 아니에요. 당신이 필요해서 왔어요.
+= 그럴지도요. 근데 사과를 받으러 여기 온 게 아니에요. 마야가 필요해서 왔어요.
 JOHAN: Vad finns i kartongen?
 = 상자 안에 뭐가 있어요?
 INGRID: Kopior av allt jag såg mellan 2016 och 2019. Mina egna rapporter, kontoutdrag, kreditbeslut och mejl som ingen trodde att någon skulle spara.
@@ -162,7 +162,7 @@ JOHAN: Hur fick du ut dem från banken?
 INGRID: Det är en bra fråga, advokaten. Den kommer vi till.
 = 좋은 질문이에요, 변호사님. 그건 곧 얘기할게요.
 JOHAN: Den är viktig, Ingrid. Det finns en lag som skyddar visselblåsare, men skyddet har villkor. Om du tog dem på fel sätt kan de bli ett problem för dig, inte för banken.
-= 그거 중요해요, 잉리드. 내부고발자를 보호하는 법이 있긴 하지만, 그 보호에는 조건이 있어요. 잘못된 방법으로 가져왔다면 은행이 아니라 당신한테 문제가 될 수 있어요.
+= 그거 중요해요, 잉리드. 내부고발자를 보호하는 법이 있긴 하지만, 그 보호에는 조건이 있어요. 잘못된 방법으로 가져왔다면 은행이 아니라 잉리드한테 문제가 될 수 있어요.
 INGRID: Jag vet. Jag har levt med den frågan i sju år.
 = 알아요. 7년 동안 그 질문을 안고 살았어요.
 
@@ -178,7 +178,7 @@ MAJA: Samma bolag som jag såg i Tallinn. Två av dem. Jag känner igen namnen.
 ANTON: Två miljarder. Det är mer än hela Vårberg är värt. Det är, like, en hel förort i ett enda beslut.
 = 20억. 바르베리 전체 가치보다 많아. 그러니까, like, 결정 하나로 교외 동네 하나를 통째로.
 WICKSELL: Pengar som bara reser, från ett land till ett annat, utan att någonsin göra något nyttigt. Och nu har de stannat, i hyreshus i Stockholm, där människor bor och betalar hyra varje månad.
-= 그저 여행만 하는 돈이오. 이 나라에서 저 나라로, 한 번도 쓸모 있는 일은 하지 않고. 그런데 이제 그 돈이 머물렀소. 스톡홀름의 임대 건물에, 사람들이 살며 다달이 월세를 내는 곳에.
+= 그저 여행만 하는 돈일세. 이 나라에서 저 나라로, 한 번도 쓸모 있는 일은 하지 않고. 그런데 이제 그 돈이 머물렀네. 스톡홀름의 임대 건물에, 사람들이 살며 다달이 월세를 내는 곳에.
 ELSA: Ursäkta, jag förstår inte. Vad betyder det?
 = 실례지만, 이해가 안 돼요. 그게 무슨 뜻이에요?
 INGRID: Smutsiga pengar från utlandet går in i Saltsjöbanken, och banken frågar inte varifrån de kommer. Pengarna blir lån till svenska fastighetsbolag och ägarandelar i dem. När de sedan kommer tillbaka som hyror och vinster ser de rena ut, och ingen ställer några frågor längre.
@@ -192,7 +192,7 @@ BIGGAN: Nordhem. Leylas kök.
 JOHAN: Och Vårberg. Och 2007, Shirin. Norrhem Bostad var föregångaren.
 = 그리고 바르베리. 그리고 2007년, 쉬린. 노르헴 보스타드가 그 전신이었고.
 WICKSELL: Följ pengarna åt andra hållet, så ser ni mönstret. Hyresgästerna betalar höjd hyra. Hyran betalar lånen. Och lånen tvättar pengarna, så att cirkeln sluts.
-= 돈을 반대 방향으로 따라가 보시오. 그럼 패턴이 보일 것이오. 세입자들은 오른 월세를 내고, 월세는 대출을 갚소. 그리고 대출이 돈을 세탁하오. 그렇게 원이 닫히는 것이오.
+= 돈을 반대 방향으로 따라가 보게. 그럼 패턴이 보일 걸세. 세입자들은 오른 월세를 내고, 월세는 대출을 갚네. 그리고 대출이 돈을 세탁하지. 그렇게 원이 닫히는 걸세.
 ELSA: Så Leyla betalar för att tvätta någon annans pengar? Med sitt kök?
 = 그럼 레일라가 남의 돈을 세탁하는 값을 내는 거예요? 자기 부엌으로?
 INGRID: Ja. Leyla och tusentals andra, som inte har en aning om vart deras hyra tar vägen.
@@ -208,11 +208,11 @@ INGRID: Och här, längst ner i kartongen. Revisionsberättelsen för 2018. Utan
 MAJA: Med min underskrift.
 = 내 서명이 있는.
 INGRID: Med din underskrift. Den gjorde banken ren på papperet i åtta år, och varje gång någon frågade kunde de peka på den.
-= 당신 서명이 있는. 그게 8년 동안 서류상으로 은행을 깨끗하게 만들었어요. 누가 물을 때마다 그걸 가리키면 됐으니까요.
+= 마야 서명이 있는. 그게 8년 동안 서류상으로 은행을 깨끗하게 만들었어요. 누가 물을 때마다 그걸 가리키면 됐으니까요.
 MAJA: Och vad vill du att jag gör?
 = 그래서 내가 뭘 했으면 좋겠어요?
 INGRID: Din promemoria. De elva sidorna som du skrev men aldrig skickade. Under dina vinterskor.
-= 당신 메모. 써 놓고 한 번도 보내지 않은 그 열한 장. 당신 겨울 신발 밑에 있는 거.
+= 마야 메모. 써 놓고 한 번도 보내지 않은 그 열한 장. 겨울 신발 밑에 있는 거.
 MAJA: Hur i all världen vet du var den ligger?
 = 대체 그게 어디 있는지 어떻게 알아요?
 INGRID: Du sa det här vid bordet, före jul. Jag stod i trappan.
@@ -222,7 +222,7 @@ OXENSTIERNA: Trappan. Det är rikets egentliga råd, där allt viktigt avgörs.
 
 # 마무리 — MAJAS VAL
 INGRID: Med din promemoria och mina rapporter har vi två oberoende källor, en från banken och en från revisorn, som säger samma sak. Då kan ingen säga att det bara är en arg avskedad kvinnas fantasier.
-= 당신 메모랑 내 보고서가 있으면 같은 말을 하는 독립된 출처가 둘이에요. 하나는 은행, 하나는 회계사. 그럼 아무도 이게 해고당해 화난 여자의 상상일 뿐이라고 할 수 없어요.
+= 마야 메모랑 내 보고서가 있으면 같은 말을 하는 독립된 출처가 둘이에요. 하나는 은행, 하나는 회계사. 그럼 아무도 이게 해고당해 화난 여자의 상상일 뿐이라고 할 수 없어요.
 JOHAN: Och om du lämnar in promemorian, Maja, kan du förlora din auktorisation. Du skrev under trots att du visste, och det kommer Revisorsinspektionen att fråga om.
 = 그리고 그 메모를 내면, 마야, 넌 자격을 잃을 수 있어. 알면서도 서명했으니까. 회계사 감독청이 그걸 물어볼 거야.
 MAJA: Jag vet.
@@ -244,7 +244,7 @@ JOHAN: Inte än, fru Wägner.
 WÄGNER: ”Än.” Mitt favoritord.
 = ‘아직.’ 내가 제일 좋아하는 단어죠.
 HAMMARSKJÖLD: Och hur känns det för dig, Ingrid? Efter sju år?
-= 그럼 당신은 어떻게 느껴져요, 잉리드? 7년이 지난 지금?
+= 그럼 어떻게 느껴져요, 잉리드? 7년이 지난 지금?
 INGRID: Som när man äntligen ställer ner en tung kartong.
 = 무거운 상자를 마침내 내려놓을 때 같아요.
 BIGGAN: Den kan stå här. I mitt kök. Bredvid Leifs bakbord.
@@ -264,5 +264,5 @@ MAJA: Det där var ärligt sagt. Ingen krona i kväll.
 ELSA: Kartong tjugosju. Och nu Ingrids kartong. Alla papper i Sverige verkar ligga i kartonger, i källare och på vindar, och vänta på att någon ska öppna dem.
 = 27번 상자. 그리고 이제 잉리드의 상자. 스웨덴의 서류는 다 지하실이나 다락방의 상자 속에서 누가 열어 주길 기다리고 있는 것 같아요.
 WICKSELL: Och alla kartonger går att öppna. Om man vet vem man ska fråga.
-= 그리고 모든 상자는 열 수 있소. 누구에게 물어야 하는지 안다면.
+= 그리고 모든 상자는 열 수 있네. 누구에게 물어야 하는지 안다면.
 NEXT: 3부 1화 — «Allmänna handlingar»(공문서) — 1766년 세계 최초의 출판자유법을 만든 사나이 Chydenius가 카페 문을 연다. «Om ni behöver papper, be om dem.» 사무소는 처음으로 한 사람이 아니라 회사 구조 전체를 상대하기 시작한다.

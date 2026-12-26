@@ -34,11 +34,11 @@ MAJA: Han menar en ordning, så att inte alla pratar samtidigt och ingen lyssnar
 ELSA: Tack. Förlåt, det är en vana. Mormor säger alltid ni till folk som hon inte känner så väl, och hon lärde mig att det är det artiga sättet.
 = 고마워요. 죄송해요, 습관이에요. 할머니는 잘 모르는 사람한테 늘 ‘니’라고 하시는데, 그게 예의 바른 방식이라고 가르쳐 주셨거든요.
 OXENSTIERNA: Låt flickan vara. Äntligen någon i det här huset som har vett.
-= 그 아이를 내버려 두게. 이 집에서 드디어 예의를 아는 사람이 나왔군.
+= 그 아이를 내버려 두시오. 이 집에서 드디어 예의를 아는 사람이 나왔군.
 DANIEL: Herr Oxenstierna, ingen säger ni längre. Det slutade på sextiotalet, när nästan hela landet bestämde sig för att alla skulle säga du till alla.
 = 옥센셰르나 님, 요즘 아무도 ‘니’ 안 써요. 60년대에 끝났어요. 거의 온 나라가 누구나 누구에게든 ‘두’라고 하기로 정했을 때요.
 OXENSTIERNA: Då slutade också respekten, herr doktor.
-= 그때 존경심도 끝났지, 의사 양반.
+= 그때 존경심도 끝났소, 의사 양반.
 BIGGAN: Lägg av nu och drick ert kaffe. Bullarna är varma.
 = 이제 그만하고 커피나 마셔. 번 따뜻할 때.
 JOHAN: Var är vårt nästa fall, förresten? Det är tyst i dag.
@@ -64,7 +64,7 @@ ELSA: Så alla har en egen metod?
 JOHAN: Fyra metoder, ett kontor. Det är precis problemet.
 = 방법 넷, 사무소 하나. 그게 바로 문제야.
 OXENSTIERNA: På min tid hade riket en kansler. En. När kungen var ute i krig skrev jag brev dag och natt, och ingen behövde fråga vem som förde pennan. Därför höll riket ihop.
-= 내 시절엔 나라에 재상이 하나였네. 딱 하나. 왕께서 전쟁에 나가 계실 때 나는 밤낮으로 편지를 썼고, 누가 펜을 쥐고 있는지 아무도 물을 필요가 없었지. 그래서 나라가 버텼던 걸세.
+= 내 시절엔 나라에 재상이 하나였소. 딱 하나. 왕께서 전쟁에 나가 계실 때 나는 밤낮으로 편지를 썼고, 누가 펜을 쥐고 있는지 아무도 물을 필요가 없었소. 그래서 나라가 버텼던 것이오.
 ANTON: Vi är inget rike, herr Oxenstierna.
 = 우린 왕국이 아니에요, 옥센셰르나 님.
 OXENSTIERNA: Ibland känns det så. Med lika mycket gräl.
@@ -108,7 +108,7 @@ WICKSELL: Jag talar mycket klart. Ni lyssnar bara sällan.
 MAJA: Vilka dagar, konkret?
 = 구체적으로 어떤 날짜요?
 WICKSELL: Det får ni veta i kväll, när den som behöver er knackar på dörren. Jag går nu. Tack för kaffet, Biggan.
-= 오늘 저녁에 알게 될 걸세. 자네들이 필요한 사람이 문을 두드릴 때. 난 이만 가네. 커피 고맙네, 비간.
+= 오늘 저녁에 알게 될 걸세. 자네들이 필요한 사람이 문을 두드릴 때. 난 이만 가네. 커피 고맙소, 비간.
 
 # 장면 2 — LEYLA KOMMER IGEN
 BIGGAN: Där är hon ju. Leyla, kom in och sätt dig, du ser alldeles frusen ut.
@@ -204,7 +204,7 @@ ELSA: Bruksvärde. Tack, det kan jag komma ihåg.
 DANIEL: Och jag? Vad gör jag i morgon?
 = 그럼 나는? 내일 뭐 해?
 OXENSTIERNA: Ni är läkare, inte jurist. Håll er till ert fack, herr doktor.
-= 당신은 의사지, 법률가가 아니오. 자기 분야나 지키시오, 의사 양반.
+= 그대는 의사지, 법률가가 아니오. 자기 분야나 지키시오, 의사 양반.
 DANIEL: Ibland handlar det om mer än juridik, herr Oxenstierna. I natt på akuten kom en kvinna in med bröstsmärtor, och det var inte hjärtat. Det var stress, för att hon inte visste hur hon skulle betala hyran. Sånt står inte i något avtal.
 = 가끔은 법 이상의 문제예요, 옥센셰르나 님. 어젯밤 응급실에 한 여성이 가슴 통증으로 왔는데, 심장 문제가 아니었어요. 스트레스였어요. 월세를 어떻게 낼지 몰라서요. 그런 건 어떤 계약서에도 안 적혀 있죠.
 OXENSTIERNA: Inte illa.
@@ -258,7 +258,7 @@ OXENSTIERNA: Vet du inte, min son, med hur lite förstånd världen styrs?
 ELSA: Ursäkta, vem var det som sa så?
 = 실례지만, 그건 누가 한 말이에요?
 OXENSTIERNA: Jag. Till min son Johan, när han skulle resa till fredsförhandlingarna i Westfalen och var rädd att han inte var klok nog. Det var för snart fyrahundra år sedan. Det stämmer fortfarande.
-= 나지. 내 아들 요한에게. 그 애가 베스트팔렌 평화 협상에 가야 했는데, 자기가 충분히 현명하지 못할까 봐 두려워했을 때였지. 400년 가까이 전 일이네. 지금도 여전히 맞는 말이지.
+= 내가 썼소. 내 아들 요한에게. 그 애가 베스트팔렌 평화 협상에 가야 했는데, 자기가 충분히 현명하지 못할까 봐 두려워했을 때였소. 400년 가까이 전 일이오. 지금도 여전히 맞는 말이오.
 ELSA: I morgon klockan åtta. Avtal, frukost, plan.
 = 내일 여덟 시. 계약서, 아침, 계획.
 JOHAN: I morgon klockan åtta.
