@@ -15,25 +15,25 @@ CAST: OXENSTIERNA | 부활한 스웨덴 제국 재상 (1583–1654)
 CAST: WÄGNER | 부활한 기자·작가 (1882–1949)
 CAST: CHYDENIUS | 부활한 목사·정치가 (1729–1803)
 CAST: STRINDBERG | 부활한 작가 (1849–1912)
-NOTE: ※ 스톡홀름의 첫눈은 보통 11월에서 12월 사이에 옵니다. 스웨덴어에는 눈을 가리키는 말이 많습니다. 처음 내리는 눈은 ‘첫눈(första snön)’, 젖은 눈은 ‘진눈깨비(blötsnö)’, 바람에 날리는 가루눈은 ‘yrsnö’라고 하지요. 작별 인사도 여러 겹입니다. ‘Hej då’는 가벼운 인사, ‘Vi ses’는 다시 만나자는 약속, ‘Farväl’은 오래, 어쩌면 영원히 헤어질 때 쓰는 무거운 말입니다. 이번 화에서 되살아난 인물들은 아무도 ‘farväl’이라고 말하지 않습니다. 문법 초점: 가능성과 추측의 부사(kanske, nog, väl, troligen)와 접속법 대신 쓰는 skulle. 표현 초점: hej då, vi ses, tack för allt, minnas, snö.
+NOTE: ※ 스톡홀름의 첫눈은 보통 11월에서 12월 사이에 옵니다. 스웨덴어에는 눈을 가리키는 말이 많습니다. 처음 내리는 눈은 ‘첫눈(första snön)’, 물기 많은 눈은 ‘습설, 곧 젖은 눈(blötsnö)’, 바람에 날리는 가루눈은 ‘yrsnö’라고 하지요. 작별 인사도 여러 겹입니다. ‘Hej då’는 가벼운 인사, ‘Vi ses’는 다시 만나자는 약속, ‘Farväl’은 오래, 어쩌면 영원히 헤어질 때 쓰는 무거운 말입니다. 이번 화에서 되살아난 인물들은 아무도 ‘farväl’이라고 말하지 않습니다. 문법 초점: 가능성과 추측의 부사(kanske, nog, väl, troligen)와 접속법 대신 쓰는 skulle. 표현 초점: hej då, vi ses, tack för allt, minnas, snö.
 
 # 도입 — DEN FÖRSTA SNÖN
 ELSA: Biggan! Det snöar! Det är den första snön!
 = 비간! 눈 와요! 첫눈이에요!
 BIGGAN: Du är från Kiruna, gumman. Du har sett mer snö än hela Söder tillsammans, så varför står du och hoppar i dörren som en sexåring?
 = 넌 키루나 출신이잖아, 얘. 쇠데르 사람 전부 합친 것보다 눈을 더 많이 봤을 텐데, 왜 문간에서 여섯 살짜리처럼 깡충거리고 있어?
-ELSA: I Kiruna kommer den redan i september, och sedan ligger den kvar till maj, så ingen tittar ens upp när den faller. Där är den inte en händelse, den är bara väder. Men här väntar hela staden på den i veckor, och när den äntligen kommer stannar folk mitt på gatan. Här är den en händelse.
-= 키루나에선 벌써 9월에 와서 5월까지 그대로 쌓여 있으니까, 내려도 아무도 고개조차 안 들어요. 거기선 사건이 아니라 그냥 날씨예요. 그런데 여기선 도시 전체가 몇 주씩 기다리고, 마침내 오면 사람들이 길 한가운데서 멈춰 서요. 여기선 사건이죠.
+ELSA: I Kiruna kan den komma redan i september, och från oktober ligger den kvar till maj, så ingen tittar ens upp när den faller. Där är den ingen händelse, den är bara väder. Men här väntar hela staden på den i veckor, och när den äntligen kommer stannar folk mitt på gatan. Här är den en händelse.
+= 키루나에선 벌써 9월에 올 때도 있고, 10월부터 5월까지 그대로 쌓여 있으니까, 내려도 아무도 고개조차 안 들어요. 거기선 사건이 아니라 그냥 날씨예요. 그런데 여기선 도시 전체가 몇 주씩 기다리고, 마침내 오면 사람들이 길 한가운데서 멈춰 서요. 여기선 사건이죠.
 NOEL: Jag har redan skottat trottoaren. Klockan fem, före bullarna, eftersom ingen annan var vaken.
 = 제가 벌써 인도 눈 치웠어요. 다섯 시에, 번 굽기 전에요. 아무도 안 일어나 있어서요.
-BIGGAN: Snällt av dig. Det är föreningens trottoar nu, förresten. Om två dagar i alla fall, när alla papper är underskrivna.
-= 기특하네. 그나저나 이제 협동조합 인도야. 어쨌든 이틀 뒤, 서류에 전부 서명하고 나면.
+BIGGAN: Snällt av dig. Det är föreningens trottoar nu, förresten. Om två dagar i alla fall, när tillträdet är klart.
+= 기특하네. 그나저나 이제 협동조합 인도야. 어쨌든 이틀 뒤, 인수가 끝나면.
 NOEL: Trottoaren hör inte till fastigheten. Det sa Johan, och han förklarade varför i tjugo minuter.
 = 인도는 부동산에 안 들어가요. 요한이 그랬어요. 왜 그런지 이십 분 동안 설명했어요.
 BIGGAN: Johan säger mycket.
 = 요한은 말이 많아.
 ELSA: Var är alla? Det är lördag. Wicksell sitter alltid vid fönstret på lördagar, med sin tidning och sin kanelbulle.
-= 다들 어디 있어요? 토요일이잖아요. 빅셀 씨는 토요일마다 신문이랑 시나몬 번 들고 창가에 앉잖아요.
+= 다들 어디 있어요? 토요일이잖아요. 빅셀 씨는 토요일마다 신문이랑 시나몬번 들고 창가에 앉잖아요.
 BIGGAN: Han satt där i morse. Klockan sju. Han betalade.
 = 오늘 아침에 거기 앉아 있었어. 일곱 시에. 돈을 냈어.
 ELSA: Han betalade? Wicksell har aldrig betalat. Inte en enda gång på ett helt år.
@@ -56,76 +56,76 @@ ELSA: Utan rock?
 = 외투도 없이요?
 BIGGAN: Han har aldrig haft en rock. Han har gått omkring i en kappa från 1600-talet i ett helt år, och vi har slutat fråga. Vi har vant oss.
 = 외투 같은 거 가진 적 없어. 일 년 내내 1600년대 망토만 걸치고 다녔잖아. 우린 묻는 것도 그만뒀어. 다 익숙해졌지.
-ELSA: Jag går och letar. Alla. En i taget.
-= 찾으러 갈게요. 모두. 한 명씩.
+ELSA: Jag går och letar efter dem. Alla, en i taget.
+= 찾으러 갈게요. 다들, 한 명씩.
 BIGGAN: Ta en bulle med dig. Det är kallt.
 = 번 하나 가져가. 추워.
 
 # 장면 1 — TVÄTTSTUGAN OCH TRAPPAN
 ELSA: Strindberg. I tvättstugan. Som vanligt, mitt bland lakanen.
-= 스트린드베리 씨. 세탁실에. 평소처럼, 침대 시트들 한가운데.
+= 스트린드베리 씨. 세탁실에 계셨네요. 평소처럼, 침대 시트들 한가운데에.
 STRINDBERG: Jag har tvättat min sista skjorta, och jag har skrivit min sista scen. Båda är vita, båda luktar lite tvättmedel, och ingen av dem blev riktigt som jag hade tänkt mig. Men så är det med skjortor och scener: man hänger upp dem och hoppas att de torkar.
-= 마지막 셔츠를 빨았고, 마지막 장면을 썼소. 둘 다 하얗고, 둘 다 세제 냄새가 조금 나고, 어느 쪽도 내가 생각한 대로 되진 않았지. 하지만 셔츠와 장면은 원래 그렇소. 널어 놓고 마르기를 바랄 뿐이지.
+= 마지막 셔츠를 빨았고, 마지막 장면을 썼네. 둘 다 하얗고, 둘 다 세제 냄새가 조금 나고, 어느 쪽도 내가 생각한 대로 되진 않았지. 하지만 셔츠와 장면은 원래 그렇다네. 널어 놓고 마르기를 바랄 뿐이지.
 ELSA: Sista? Varför sista?
 = 마지막이요? 왜 마지막이에요?
 STRINDBERG: Alla scener är sista scener tills man skriver nästa. Det är teaterns regel, och den enda jag aldrig har brutit.
-= 다음 걸 쓰기 전까진 모든 장면이 마지막 장면이오. 연극의 규칙이지. 내가 한 번도 어기지 않은 유일한 규칙이기도 하고.
+= 다음 걸 쓰기 전까진 모든 장면이 마지막 장면이라네. 연극의 규칙이지. 내가 한 번도 어기지 않은 유일한 규칙이기도 하고.
 ELSA: Vad handlar den om? Den sista scenen?
 = 무슨 내용이에요? 그 마지막 장면?
 STRINDBERG: Ett hus på Söder, sex våningar, med en tvättstuga i källaren där alla grälar om tider, om luddfilter och om vem som har glömt sina strumpor i maskinen. Akt efter akt grälar de. Och en dag, utan att någon riktigt märker när, slutar de gräla.
-= 쇠데르의 육 층짜리 건물 하나. 지하에 세탁실이 있는데, 다들 시간 때문에, 보풀 필터 때문에, 누가 세탁기에 양말을 두고 갔는지 때문에 싸우지. 막이 바뀔 때마다 싸우오. 그러다 어느 날, 언제인지 아무도 제대로 눈치채지 못한 채 싸움을 멈추는 거요.
+= 쇠데르의 6층짜리 건물 하나. 지하에 세탁실이 있는데, 다들 시간 때문에, 보풀 필터 때문에, 누가 세탁기에 양말을 두고 갔는지 때문에 싸우지. 막이 바뀔 때마다 싸우지. 그러다 어느 날, 언제인지 아무도 제대로 눈치채지 못한 채 싸움을 멈추는 걸세.
 ELSA: Varför slutar de?
 = 왜 멈춰요?
 STRINDBERG: För att de äger huset tillsammans. Det är en tråkig slutscen, ingen dör och ingen blir galen. Publiken kommer att hata den.
-= 건물을 함께 소유하니까. 지루한 마지막 장면이지. 아무도 안 죽고 아무도 미치지 않거든. 관객들이 싫어할 거요.
+= 건물을 함께 소유하니까. 지루한 마지막 장면이지. 아무도 안 죽고 아무도 미치지 않거든. 관객들이 싫어할 걸세.
 ELSA: Jag skulle älska den.
 = 저라면 좋아할 거예요.
-STRINDBERG: Därför har jag skrivit den till dig. Här, den ligger på torktumlaren, och den är fortfarande varm.
-= 그래서 당신한테 주려고 썼소. 여기, 건조기 위에 있소. 아직 따뜻하지.
-ELSA: Och du? Vart går du nu, när pjäsen är klar?
+STRINDBERG: Därför har jag skrivit den för dig. Här, den ligger på torktumlaren, och den är fortfarande varm.
+= 그래서 자네를 위해 썼네. 여기, 건조기 위에 있네. 아직 따뜻하지.
+ELSA: Och ni? Vart går ni nu, när pjäsen är klar?
 = 그럼 선생님은요? 희곡도 다 끝났는데, 이제 어디 가세요?
 STRINDBERG: Upp till Blå tornet på Drottninggatan. Jag bodde där en gång, mina sista år. Kanske bor jag där igen. Kanske inte.
-= 드로트닝가탄의 블로 토르네트에. 한때 거기 살았지, 내 마지막 몇 해를. 어쩌면 다시 거기 살지도. 어쩌면 아니고.
+= 드로트닝가탄의 푸른 탑에. 한때 거기 살았지, 내 마지막 몇 해를. 어쩌면 다시 거기 살지도. 어쩌면 아니고.
 ELSA: Vi ses?
 = 또 봐요?
 STRINDBERG: Boka en tid i tvättstugan. Så får vi se.
-= 세탁실 시간을 예약하시오. 그럼 알게 되겠지.
-ELSA: Tvättstugan är fullbokad till februari. Det vet du ju.
+= 세탁실 시간을 예약하게. 그럼 알게 되겠지.
+ELSA: Tvättstugan är fullbokad till februari. Det vet ni ju.
 = 세탁실은 2월까지 예약이 꽉 찼어요. 알잖아요.
 STRINDBERG: Då väntar jag till februari. Jag har väntat längre än så, och på sämre saker.
-= 그럼 2월까지 기다리지. 그보다 더 오래도 기다려 봤소. 더 시시한 것들을.
-ELSA: Wägner! Där sitter du, i trappan, med en anteckningsbok.
+= 그럼 2월까지 기다리지. 그보다 더 오래도 기다려 봤네. 더 시시한 것들을.
+ELSA: Wägner! Där sitter ni, i trappan, med en anteckningsbok.
 = 베그네르 씨! 거기 계셨네요. 계단에서, 수첩 들고.
-WÄGNER: Jag har skrivit min sista artikel. Den handlar om ett kafé som köptes av två tusen människor, om en bagarlärling som skottar trottoaren klockan fem och om en stämma där alla fick säga sitt. Sanna får publicera den.
-= 마지막 기사를 썼어요. 2,000명이 산 카페에 관해, 새벽 다섯 시에 인도 눈을 치우는 제빵 견습생에 관해, 그리고 모두가 할 말을 할 수 있었던 총회에 관해서요. 산나가 실어도 돼요.
-ELSA: Under ditt namn?
+WÄGNER: Jag har skrivit min sista artikel. Den handlar om ett kafé som köptes med över två tusen andelar, om en bagarlärling som skottar trottoaren klockan fem och om en stämma där alla fick säga sitt. Sanna får publicera den.
+= 마지막 기사를 썼어요. 2,000개가 넘는 지분으로 산 카페에 관해, 새벽 다섯 시에 인도 눈을 치우는 제빵 견습생에 관해, 그리고 모두가 할 말을 할 수 있었던 총회에 관해서요. 산나가 실어도 돼요.
+ELSA: Under ert namn?
 = 선생님 이름으로요?
 WÄGNER: Under hennes. Mitt namn har stått i tidningarna tillräckligt länge. Nu är det hennes tur.
-= 그녀 이름으로. 내 이름은 신문에 실릴 만큼 오래 실렸어요. 이제 그녀 차례예요.
+= 산나 이름으로요. 내 이름은 신문에 실릴 만큼 오래 실렸어요. 이제 산나 차례예요.
 ELSA: Sanna kommer att gråta.
 = 산나 씨 울 거예요.
 WÄGNER: Journalister gråter inte. De skriver om det efteråt, och då gråter läsarna i stället.
 = 기자는 울지 않아요. 나중에 그걸 글로 쓰죠. 그러면 대신 독자들이 울어요.
-ELSA: Du kämpade för rösträtten. För kvinnor. Och 1921 fick de äntligen rösta i ett riksdagsval.
+ELSA: Ni kämpade för rösträtten. För kvinnor. Och 1921 fick de äntligen rösta i ett riksdagsval.
 = 선생님은 참정권을 위해 싸우셨잖아요. 여성을 위해. 그리고 1921년에 마침내 여성들이 총선에서 투표했고요.
-WÄGNER: Ja, och i november röstade fyrahundra kvinnor i en förening på Söder utan att be någon om lov. En person, en röst. Jag var där. Jag räknade.
-= 그래요. 그리고 11월에는 쇠데르의 한 협동조합에서 여자 사백 명이 누구한테 허락도 구하지 않고 투표했죠. 한 사람, 한 표. 내가 거기 있었어요. 세어 봤어요.
-ELSA: Och nu då? Ska du gå härifrån?
+WÄGNER: Ja, och i november röstade fyrahundra människor, de flesta kvinnor, i en förening på Söder utan att be någon om lov. En person, en röst. Jag var där. Jag räknade.
+= 그래요. 그리고 11월에는 쇠데르의 한 협동조합에서 사백 명이, 대부분 여자였는데, 누구한테 허락도 구하지 않고 투표했죠. 한 사람, 한 표. 내가 거기 있었어요. 세어 봤어요.
+ELSA: Och nu då? Ska ni gå härifrån?
 = 그럼 이제는요? 여기서 떠나실 거예요?
 WÄGNER: Jag ska gå ut och se på snön. Det har jag inte gjort på länge, inte ordentligt, utan att samtidigt skriva om den. Sedan vet jag inte.
 = 나가서 눈을 볼 거예요. 오랫동안 그러지 못했거든요. 동시에 눈에 대해 쓰지 않고, 제대로 보는 걸요. 그다음은 모르겠어요.
 ELSA: Ta pennan med dig.
 = 펜 가져가세요.
 WÄGNER: Nej. Den behåller du. Du skriver bättre lappar än jag, och lappar har förändrat det här huset mer än mina artiklar.
-= 아니요. 그건 당신이 가져요. 당신이 나보다 쪽지를 잘 쓰잖아요. 그리고 이 건물을 바꾼 건 내 기사보다 쪽지들이었어요.
+= 아니요. 그건 가지고 있어요. 쪽지는 엘사가 나보다 잘 쓰잖아요. 그리고 이 건물을 바꾼 건 내 기사보다 쪽지들이었어요.
 
 # 장면 2 — PÅ KONTORET
 MAJA: Elsa. Wicksell har lämnat ett kuvert på mitt skrivbord. Det är adresserat till ”kassören”, vilket han vet att jag hatar.
 = 엘사. 빅셀 씨가 내 책상에 봉투를 두고 갔어. ‘회계 담당에게’라고 적혀 있어. 내가 그 말 싫어하는 거 알면서.
 ELSA: Öppna det!
 = 열어 봐요!
-MAJA: Det är en tabell, handskriven och dragen med linjal. Föreningens ränta i trettio år, år för år, med tre olika scenarier beroende på hur Riksbanken beter sig. Han har räknat ut hur länge lånet tar att betala, och han har inte gjort ett enda fel. Jag har kontrollerat två gånger.
-= 표야. 손으로 쓰고 자로 줄을 그었어. 협동조합 이자 30년 치를 해마다, 중앙은행이 어떻게 나오느냐에 따라 세 가지 시나리오로. 대출 갚는 데 얼마나 걸리는지 계산해 놨는데, 틀린 데가 하나도 없어. 내가 두 번 확인했어.
+MAJA: Det är en tabell, handskriven och dragen med linjal. Föreningens ränta i trettio år, år för år, med tre olika scenarier beroende på hur Riksbanken beter sig. Han har räknat ut hur lång tid det tar att betala lånet, och han har inte gjort ett enda fel. Jag har kontrollerat två gånger.
+= 표야. 손으로 쓰고 자로 줄을 그었어. 협동조합 이자를 30년 치, 한 해씩, 중앙은행이 어떻게 나오느냐에 따라 세 가지 시나리오로. 대출 갚는 데 얼마나 걸리는지 계산해 놨는데, 틀린 데가 하나도 없어. 내가 두 번 확인했어.
 ELSA: Hur länge?
 = 얼마나요?
 MAJA: Arton år. Om Noel säljer fyrahundra bullar om dagen.
@@ -143,13 +143,13 @@ ANTON: Och Hammarskjöld? Han har lämnat något till mig också, vilket honestl
 ELSA: Vad?
 = 뭐요?
 ANTON: En liten bok med svart pärm. Tom, helt tom, förutom en enda mening på första sidan.
-= 검은 표지의 작은 책 한 권. 비어 있어. 첫 장에 문장 하나 말고는 완전히.
+= 검은 표지의 작은 책 한 권. 비어 있어, 완전히. 첫 장에 있는 문장 하나 빼고는.
 ELSA: Läs den.
 = 읽어 봐요.
 ANTON: ”Skriv här det du inte vågar säga på mötena. Det har jag gjort i hela mitt liv.”
-= ‘회의에서 감히 말하지 못하는 걸 여기 적게. 나는 평생 그렇게 했네.’
+= ‘회의에서 감히 말하지 못하는 걸 여기 적으세요. 나는 평생 그렇게 했어요.’
 JOHAN: Han skrev en sådan bok själv, anteckningar och dikter som han inte visade för någon. Den hittades i hans lägenhet i New York efter hans död och publicerades två år senare. Vägmärken. Många som hade arbetat med honom i åratal blev förvånade, eftersom de aldrig hade anat vad han bar på.
-= 그분 스스로 그런 책을 썼지. 아무한테도 보여 주지 않은 메모와 시들. 돌아가신 뒤에 뉴욕 아파트에서 발견돼서 2년 뒤에 출간됐어. «길잡이 표지». 그분이랑 몇 년씩 일한 사람들도 많이 놀랐대. 그분이 속에 뭘 품고 있었는지 짐작도 못 했으니까.
+= 그분 스스로 그런 책을 썼지. 아무한테도 보여 주지 않은 메모와 시들. 돌아가신 뒤에 뉴욕 아파트에서 발견돼서 2년 뒤에 출간됐어. 『이정표』. 그분이랑 몇 년씩 일한 사람들도 많이 놀랐대. 그분이 속에 뭘 품고 있었는지 짐작도 못 했으니까.
 ANTON: Han sa att han skulle gå upp till Mosebacke och titta ut över staden. Som från ett plan.
 = 모세바케에 올라가서 도시를 내려다보겠다고 하셨어. 비행기에서처럼.
 DANIEL: Som från ett plan? Han dog i en flygolycka. 1961.
@@ -163,21 +163,21 @@ ELSA: Jag ställer alla frågor.
 MAJA: Vi vet.
 = 알아.
 ELSA: Och Lagerlöf? Och Key? Och Chydenius? Var är de?
-= 그럼 라게를뢰프 씨는요? 케이 씨는요? 쉬데니우스 씨는요? 다들 어디 계세요?
+= 그럼 라겔뢰프 씨는요? 케이 씨는요? 퀴데니우스 씨는요? 다들 어디 계세요?
 DANIEL: Lagerlöf satt hos Ulla-Britt i morse när jag kom förbi för att mäta hennes blodtryck. Hon läste högt för henne, Nils Holgersson, sista kapitlet, och Ulla-Britt blundade hela tiden. Blodtrycket var för övrigt det bästa hon har haft på ett år.
-= 오늘 아침에 울라브리트 씨 혈압 재러 들렀더니 라게를뢰프 씨가 거기 와 계셨어. 소리 내서 읽어 주고 계셨지. «닐스 홀게르손», 마지막 장. 울라브리트 씨는 내내 눈을 감고 있었고. 그런데 혈압이 일 년 중에 제일 좋더라.
-ELSA: Det där när Nils blir människa igen?
-= 닐스가 다시 사람이 되는 거요?
+= 오늘 아침에 울라브리트 씨 혈압 재러 들렀더니 라겔뢰프 씨가 거기 와 계셨어. 소리 내서 읽어 주고 계셨지. 『닐스 홀게르손』, 마지막 장. 울라브리트 씨는 내내 눈을 감고 있었고. 그런데 혈압이 일 년 사이에 제일 좋더라.
+ELSA: Det där kapitlet där Nils blir människa igen?
+= 닐스가 다시 사람이 되는 장이요?
 DANIEL: Och gässen flyger vidare utan honom. Söderut, över havet.
 = 그리고 거위들은 닐스 없이 계속 날아가지. 남쪽으로, 바다 건너.
 MIRA: Ellen Key gav mig en bok också. Med bilder. Hon sa att jag skulle läsa den när jag är sju.
 = 엘렌 케이 할머니도 나한테 책 줬어. 그림 있는 거. 일곱 살 되면 읽으래.
 ELSA: Vad heter den?
 = 제목이 뭐야?
-MIRA: Jag kan inte läsa än. Det står ett långt ord.
-= 아직 못 읽어. 긴 단어가 적혀 있어.
-JOHAN: Barnets århundrade. Hon skrev den 1900. Hon trodde att det tjugonde århundradet skulle bli barnens, att barn skulle få leka, gå i skolan och slippa slag.
-= «아동의 세기». 1900년에 쓰셨지. 20세기가 아이들의 세기가 될 거라고 믿으셨어. 아이들이 놀고, 학교에 다니고, 매를 맞지 않게 될 거라고.
+MIRA: Jag kan inte läsa så långa ord än. Det står ett jättelångt ord.
+= 그렇게 긴 단어는 아직 못 읽어. 엄청 긴 단어가 적혀 있어.
+JOHAN: Barnets århundrade. Hon skrev den 1900. Hon trodde att det tjugonde århundradet skulle bli barnens, att barn skulle få leka, gå i skolan och slippa stryk.
+= 『아동의 세기』. 1900년에 쓰셨지. 20세기가 아이들의 세기가 될 거라고 믿으셨어. 아이들이 놀고, 학교에 다니고, 매를 맞지 않게 될 거라고.
 MIRA: Blev det det?
 = 그렇게 됐어?
 JOHAN: Delvis. Sverige blev först i världen med att förbjuda aga, men vi har ett århundrade till på oss.
@@ -186,22 +186,22 @@ JOHAN: Delvis. Sverige blev först i världen med att förbjuda aga, men vi har 
 # 절정 — PÅ BACKEN
 ELSA: Fjällgatan. Utsikten. Det snöar över hela staden, över Gamla stan, över vattnet, över alltihop.
 = 피엘가탄. 전망대. 도시 전체에 눈이 와. 감라스탄에도, 물 위에도, 모든 것 위에.
-CHYDENIUS: Där är ni. Jag väntade. Tryckfriheten väntar alltid på en läsare.
-= 거기 있군. 기다렸소. 출판의 자유는 늘 독자를 기다리지.
+CHYDENIUS: Där är du. Jag har väntat. Tryckfriheten väntar alltid på en läsare.
+= 거기 있었군. 기다리고 있었네. 출판의 자유는 늘 독자를 기다리는 법이지.
 ELSA: Chydenius. Och… Oxenstierna.
-= 쉬데니우스 씨. 그리고… 옥센셰르나 씨.
-OXENSTIERNA: God morgon, praktikanten. Ni har snö i håret.
-= 좋은 아침이오, 인턴. 머리에 눈이 묻었소.
+= 퀴데니우스 씨. 그리고… 옥센셰르나 씨.
+OXENSTIERNA: God morgon, fröken praktikant. Ni har snö i håret.
+= 좋은 아침이오, 인턴 아가씨. 머리에 눈이 묻었소.
 ELSA: Ni också, herr rikskansler. Och ni har ingen rock, fast det är minusgrader.
 = 재상님도요. 그리고 영하인데 외투도 없으시잖아요.
-OXENSTIERNA: En kansler fryser inte. Han tål. Det är skillnad, och den skillnaden har vunnit fler krig än kanonerna.
+OXENSTIERNA: En kansler fryser inte. Han uthärdar. Det är skillnad, och den skillnaden har vunnit fler krig än kanonerna.
 = 재상은 추위를 타지 않소. 견디지. 그건 다른 거요. 그리고 그 차이가 대포보다 더 많은 전쟁을 이겼소.
-CHYDENIUS: Elsa. Jag skrev en lag 1766, som en ung präst från Österbotten med alldeles för många åsikter. Att varje medborgare har rätt att läsa statens papper, att makten inte får gömma sig bakom stängda dörrar. Det var den första i världen, även om den inte fick leva länge i sin första form.
-= 엘사. 나는 1766년에 법을 썼소. 생각이 지나치게 많은, 오스트로보트니아 출신의 젊은 목사였을 때. 모든 시민은 국가 문서를 읽을 권리가 있고, 권력은 닫힌 문 뒤에 숨어선 안 된다고. 세계 최초였지. 처음 모습 그대로 오래 살아남진 못했지만.
+CHYDENIUS: Elsa. Jag skrev en lag 1766, som en präst på trettiosju år från Österbotten med alldeles för många åsikter. Att varje medborgare har rätt att läsa statens papper, att makten inte får gömma sig bakom stängda dörrar. Det var den första i världen, även om den inte fick leva länge i sin första form.
+= 엘사. 나는 1766년에 법을 하나 썼네. 생각이 지나치게 많은, 오스트로보트니아 출신의 서른일곱 살 목사였을 때. 모든 시민은 국가 문서를 읽을 권리가 있고, 권력은 닫힌 문 뒤에 숨어선 안 된다고. 세계 최초였지. 처음 모습 그대로 오래 살아남진 못했지만.
 ELSA: Jag vet. Jag har använt den. I våras, i arkiven, när ingen ville svara på våra mejl. Det var så vi hittade spåret.
 = 알아요. 써 봤어요. 지난봄에, 기록 보관소에서요. 아무도 우리 메일에 답을 안 해 줄 때. 그렇게 흔적을 찾았잖아요.
 CHYDENIUS: Då har lagen fått en läsare till. Mer än så kan en lagstiftare inte begära, varken på 1700-talet eller nu.
-= 그럼 그 법은 독자를 하나 더 얻은 거요. 입법자가 그 이상을 바랄 수는 없지. 1700년대에도, 지금도.
+= 그럼 그 법은 독자를 하나 더 얻은 셈이네. 입법자가 그 이상을 바랄 수는 없지. 1700년대에도, 지금도.
 ELSA: Ska ni gå? Båda två? Nu, mitt i snöfallet?
 = 가세요? 두 분 다? 지금, 눈 오는 한가운데?
 OXENSTIERNA: Gå? Vart skulle en rikskansler gå? Riket är här.
@@ -220,8 +220,8 @@ OXENSTIERNA: Jag lånar den. Med ränta. Wicksell har räknat ut den.
 = 빌리는 거요. 이자 붙여서. 빅셀이 계산해 놨소.
 ELSA: Då vill jag ha den tillbaka. Med svar.
 = 그럼 돌려받을래요. 대답이랑 같이.
-OXENSTIERNA: Min son skrev en gång till mig från fredsförhandlingarna i Osnabrück. Han var ung och rädd, rädd att han inte var klok nog att sitta vid samma bord som Europas stora diplomater, och att han skulle dra skam över riket med ett enda felaktigt ord.
-= 내 아들이 언젠가 오스나브뤼크의 평화 협상장에서 편지를 보냈소. 젊고 겁이 났던 게지. 유럽의 대외교관들과 한 탁자에 앉을 만큼 자기가 현명하지 않을까 봐, 말 한마디 잘못해서 왕국에 수치를 안길까 봐 두려워했소.
+OXENSTIERNA: Min son skrev en gång till mig från fredsförhandlingarna i Osnabrück. Han var orolig och rädd, rädd att han inte var klok nog att sitta vid samma bord som Europas stora diplomater, och att han skulle dra skam över riket med ett enda felaktigt ord.
+= 내 아들이 언젠가 오스나브뤼크의 평화 협상장에서 편지를 보냈소. 불안하고 겁이 났던 게요. 유럽의 내로라하는 외교관들과 한 탁자에 앉을 만큼 자기가 현명하지 않을까 봐, 말 한마디 잘못해서 왕국에 수치를 안길까 봐 두려워했소.
 ELSA: Vad svarade ni?
 = 뭐라고 답하셨어요?
 OXENSTIERNA: Att han inte visste med hur lite klokskap världen styrs. Det var sant 1648. Det var sant i år, i varje styrelserum jag har besökt.
@@ -238,7 +238,7 @@ OXENSTIERNA: Nej. Det är det enda jag har lärt mig av advokaterna.
 # 마무리 — ÅTTA KOPPAR
 BIGGAN: Du kom tillbaka ensam.
 = 혼자 돌아왔네.
-ELSA: Jag vände mig om en gång, bara för att titta på staden, på alla tak som blev vita. Det kan inte ha tagit mer än några sekunder. Men när jag vände mig tillbaka var bänken tom, och det låg snö på den, som om ingen hade suttit där alls.
+ELSA: Jag vände mig om en gång, bara för att titta på staden, på alla tak som höll på att bli vita. Det kan inte ha tagit mer än några sekunder. Men när jag vände mig om igen var bänken tom, och det låg snö på den, som om ingen hade suttit där alls.
 = 한 번 돌아섰어요. 그냥 도시를, 하얗게 변해 가는 지붕들을 보려고요. 몇 초도 안 걸렸을 거예요. 그런데 다시 돌아보니까 벤치가 비어 있었어요. 거기 눈이 쌓여 있었어요. 마치 아무도 앉아 있지 않았던 것처럼.
 NOEL: Fotspår?
 = 발자국은요?
@@ -263,7 +263,7 @@ NOEL: Och om alla kommer?
 BIGGAN: Då bakar du fyrahundra bullar. Wicksell har redan räknat ut det.
 = 그럼 네가 번 사백 개 굽는 거야. 빅셀이 이미 계산해 놨잖아.
 ELSA: Hej då, då. Till alla. Vi ses kanske.
-= 그럼 안녕. 모두에게. 어쩌면 또 봐요.
+= 그럼 안녕히. 모두요. 어쩌면 또 봐요.
 MIRA: Ellen Key sa ”vi ses när du är sju”.
 = 엘렌 케이 할머니가 ‘일곱 살 되면 보자’ 그랬어.
 NEXT: 5부 12화 — «Ännu ett brev»(또 다른 편지) — 마지막 화. 2027년 루시아 아침. 카페가 협동조합 소유로 다시 문을 연다. Biggan은 1월부터 식품 부가세가 다시 오른다고 투덜댄다. 그때 낯선 사람이 편지 한 통을 들고 들어온다.
