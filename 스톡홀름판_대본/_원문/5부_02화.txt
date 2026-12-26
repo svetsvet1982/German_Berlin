@@ -2,7 +2,7 @@ PART: 5
 EP: 2
 TITLE: Vem äger huset?
 SUBTITLE: 집은 누구의 것인가 · 집 2, 카페 Biggans
-META: 대사 120턴 · 난이도 B2 · 배경: 9월 넷째 주 월요일, 카페 Biggans
+META: 대사 120턴 · 난이도 B2 · 배경: 9월 셋째 주 월요일, 카페 Biggans
 CAST: BIGGAN | 카페 사장 · Biggans (건물 1층)
 CAST: JOHAN | 변호사 (M&A·규제 전문)
 CAST: MAJA | 공인회계사 (감사·세무)
@@ -11,7 +11,7 @@ CAST: ELSA | 신입 인턴 (키루나 출신)
 CAST: OXENSTIERNA | 부활한 스웨덴 제국 재상 (1583–1654)
 CAST: WICKSELL | 부활한 경제학자 (1851–1926)
 CAST: INGRID | 전 Saltsjöbanken 컴플라이언스 책임자
-CAST: ULLA-BRITT | 5층 조합원 · 미망인 · 82세 (가상)
+CAST: ULLA-BRITT | 6층 조합원 · 미망인 · 82세 (가상)
 CAST: STAFFAN | 주택조합 Skånegatan 이사장 (가상)
 CAST: MALIN | Söderbo Utveckling AB 사장 (가상)
 NOTE: ※ 주택조합도 매년 연간 보고서를 내야 하고, 조합원은 그것을 볼 권리가 있습니다. 큰 공사를 할 때 조합은 여러 업체의 견적을 비교하는 ‘입찰(upphandling)’을 하는 것이 일반적입니다. 견적이 하나뿐이라면 가격이 높을 수 있습니다. 스웨덴에는 오래전부터 협동조합(kooperation)의 전통이 있습니다. 소비자 협동조합, 주택 협동조합, 협동조합 은행까지. 여러 사람이 지분(andel, insats)을 내서 함께 무언가를 소유하는 ‘경제 협동조합(ekonomisk förening)’은 오늘날에도 마을 상점, 극장, 카페를 지키는 방법으로 쓰입니다. 문법 초점: 계산과 계획을 말하는 미래 표현(det kommer att kosta, vi ska ansöka, om vi får…så kan vi…). 표현 초점: köpa, förening, insats, lån, kalkyl.
@@ -22,15 +22,15 @@ MAJA: Två kalkyler, båda klara. Jag har räknat i tio dagar, på kvällarna oc
 ANTON: Och du har sovit?
 = 그리고 잠은 잤어?
 MAJA: Sju timmar per natt. Jag har räknat det också, självklart.
-= 하루 일곱 시간. 그것도 세었어, 당연히.
+= 하룻밤에 일곱 시간. 그것도 계산했어, 당연히.
 ANTON: Det stämmer faktiskt. Det kommer inga sms klockan tre på natten längre, och jag har slutat vakna av att telefonen surrar på nattduksbordet.
 = 진짜 맞아. 이제 새벽 세 시에 문자가 안 와. 그리고 협탁 위에서 휴대폰이 진동하는 소리에 깨는 일도 없어졌어.
 ELSA: Kalkyl ett?
 = 계산서 1은요?
 MAJA: Föreningens kalkyl, alltså styrelsens plan. Stambytet kommer att kosta fjorton miljoner kronor, och föreningen har tre miljoner på kontot. Om lokalerna säljs för nio miljoner, fattas det fortfarande två. De två miljonerna ska tas från medlemmarna, vilket betyder att avgiften höjs med tolv procent.
-= 조합의 계산, 그러니까 이사회의 계획. 배관 교체는 1,400만 크로나가 들 거고, 조합 계좌엔 300만이 있어. 상가를 900만에 팔아도 여전히 200만이 모자라. 그 200만은 조합원들한테서 걷을 거고, 그러니까 관리비가 12퍼센트 오른다는 뜻이야.
-ULLA-BRITT: Tolv procent kan jag klara, om jag är försiktig. Fyrtio kan jag inte.
-= 12퍼센트는 감당할 수 있어, 아껴 쓰면. 40은 못 하고.
+= 조합의 계산, 그러니까 이사회의 계획. 배관 교체는 1,400만 크로나가 들 거고, 조합 계좌엔 300만이 있어. 상가를 900만에 팔아도 여전히 200만이 모자라. 그 200만은 조합원들한테서 걷어야 하고, 그 말은 관리비가 12퍼센트 오른다는 거야.
+ULLA-BRITT: Tolv procent kan jag klara, om jag är försiktig. Sextiofem kan jag inte.
+= 12퍼센트는 감당할 수 있어, 아껴 쓰면. 65는 못 해.
 MAJA: Och kalkyl två. Vår kalkyl.
 = 그리고 계산서 2. 우리 계산.
 WICKSELL: Den intressanta.
@@ -44,37 +44,37 @@ MAJA: Samma, tolv procent. Föreningen får nio miljoner i båda fallen, så fö
 ULLA-BRITT: Så jag behöver inte välja mellan mitt eget hem och Birgittas kafé? Det är det jag har legat vaken och tänkt på varje natt.
 = 그럼 내 집이랑 비르기타 카페 중에 고르지 않아도 되는 거야? 그게 매일 밤 잠 못 들고 생각하던 거였는데.
 MAJA: Nej, det behöver du inte. Om vi hittar nio miljoner.
-= 네, 안 그러셔도 돼요. 우리가 900만을 찾으면요.
+= 네, 안 그러셔도 돼요. 우리가 900만을 구하면요.
 ULLA-BRITT: Det är ett stort ”om”.
 = 그건 큰 ‘만약’이네.
 OXENSTIERNA: ”Om.” Det minsta ordet i språket, och det tyngsta. Strindberg sa det i Vårberg, och för en gångs skull hade han rätt.
-= ‘만약.’ 언어에서 가장 작은 말이자, 가장 무거운 말. 스트린드베리가 바르베리에서 그렇게 말했지. 그리고 모처럼 그자 말이 옳았네.
-BIGGAN: Och Strindberg har inte betalat för sina kaffe sedan november.
+= ‘만약.’ 언어에서 가장 작은 말이자, 가장 무거운 말. 스트린드베리가 바르베리에서 그렇게 말했소. 모처럼 그자 말이 옳았소.
+BIGGAN: Och Strindberg har inte betalat för sitt kaffe sedan november.
 = 그리고 스트린드베리는 11월부터 커피값을 안 냈어.
 JOHAN: Innan vi börjar samla in pengar vill jag veta två saker. För det första: vem är köparen? För det andra: varför kostar stambytet fjorton miljoner?
 = 돈 모으기 전에 두 가지를 알고 싶어. 첫째, 매수자가 누구인지. 둘째, 배관 교체가 왜 1,400만이나 하는지.
 INGRID: Jag tar köparen. Det är min natur att gräva.
 = 매수자는 내가 할게요. 파고드는 게 내 천성이라.
-MAJA: Och jag tar stambytet. Det är min.
-= 그리고 배관 교체는 내가 할게. 그게 내 천성이야.
+MAJA: Och jag tar stambytet. Siffror är min natur.
+= 그리고 배관 교체는 내가 할게. 숫자가 내 천성이야.
 ELSA: Och jag?
 = 그럼 저는요?
 JOHAN: Du läser stadgarna igen, hela dokumentet, inte bara de paragrafer vi redan känner till. Vi behöver veta exakt vad stämman får bestämma och vad den inte får.
 = 정관을 다시 읽어. 우리가 이미 아는 조항만 말고 문서 전체를. 총회가 정확히 뭘 정할 수 있고 뭘 못 하는지 알아야 해.
 ELSA: Fyrtiotvå sidor. På myndighetssvenska. Det kommer att ta hela kvällen.
 = 마흔두 쪽. 관청 스웨덴어로. 저녁 내내 걸리겠네요.
-OXENSTIERNA: Jag hjälper dig. Jag har skrivit betydligt värre texter själv.
-= 내가 도와주지. 난 그보다 훨씬 나쁜 글도 직접 써 봤으니.
+OXENSTIERNA: Jag hjälper er. Jag har skrivit betydligt värre texter själv.
+= 내가 돕겠소. 나는 그보다 훨씬 고약한 글도 직접 써 보았으니.
 ELSA: Ni skrev en regeringsform för ett helt rike. Det här är bara stadgar.
 = 한 나라 전체의 정부조직법을 쓰셨잖아요. 이건 그냥 정관이에요.
 
 # 장면 1 — SÖDERBO
-INGRID: Söderbo Utveckling AB. Jag har gått igenom allt hos Bolagsverket i natt. Bolaget bildades 2009 och har en styrelse på fem personer, alla med namn och adresser i Sverige, och inga konstiga kopplingar som jag har kunnat hitta.
-= 쇠데르보 개발 AB. 어젯밤에 회사등기소 자료를 전부 훑어봤어요. 회사는 2009년에 설립됐고 이사회는 다섯 명, 전원 스웨덴 이름과 주소예요. 그리고 내가 찾을 수 있는 한 이상한 연결고리는 없어요.
+INGRID: Söderbo Utveckling AB. Jag har gått igenom allt hos Bolagsverket i natt. Bolaget bildades 2009 och har en styrelse på fem personer, alla med namn och adress i Sverige, och inga konstiga kopplingar som jag har kunnat hitta.
+= 쇠데르보 개발 AB. 어젯밤에 회사등기소 자료를 전부 훑어봤어요. 회사는 2009년에 설립됐고 이사회는 다섯 명, 전원 스웨덴에 이름과 주소가 있는 사람들이에요. 그리고 내가 찾을 수 있는 한 이상한 연결고리는 없어요.
 ANTON: Inga sjuttiotvååringar från Eskilstuna den här gången?
-= 이번엔 에스킬스투나의 일흔두 살은 없어?
+= 이번엔 에스킬스투나의 일흔두 살 할아버지는 없어?
 INGRID: Ingen Rolf. Ägarna: en familj från Danderyd, sextio procent, och en svensk pensionsfond, fyrtio.
-= 롤프 씨 없어요. 소유주: 단데뤼드의 한 가족, 60퍼센트. 그리고 스웨덴 연기금, 40.
+= 롤프는 없어요. 소유주: 단데뤼드의 한 가족, 60퍼센트. 그리고 스웨덴 연기금, 40.
 MAJA: En pensionsfond. Så våra pensioner äger en bit av bolaget som vill ta kaféet.
 = 연기금. 그럼 우리 연금이 카페를 가져가려는 회사의 일부를 소유하는 거네.
 WICKSELL: Det är det moderna kapitalet, mina vänner. Ingen äger något helt och hållet, men alla äger lite av allt, och därför känner sig ingen riktigt ansvarig.
@@ -87,26 +87,26 @@ INGRID: De är vanliga. De köper lokaler, bygger om dem till lägenheter och s�
 = 평범해요. 상가를 사서 아파트로 개조하고 그 아파트를 팔아요. 합법이고, 수익성 있고, 그리고 끔찍하게 지루하죠.
 JOHAN: Det är det svåraste av allt. Om de hade varit skurkar, hade vi kunnat bekämpa dem med lagen. Men mot ett hederligt bolag har lagen inte mycket att säga.
 = 그게 제일 어려워. 악당이었다면 법으로 맞서 싸울 수 있었을 텐데. 정직한 회사를 상대로는 법이 할 말이 별로 없어.
-OXENSTIERNA: Mot en ärlig fiende kan man bara konkurrera. Det är mycket svårare än att kriga, det har jag lärt mig av alla fredsavtal jag har förhandlat fram.
-= 정직한 적과는 경쟁만 할 수 있지. 그건 전쟁보다 훨씬 어렵네. 내가 협상해 낸 모든 평화 조약에서 배운 거지.
+OXENSTIERNA: Mot en ärlig fiende kan man bara konkurrera. Det är mycket svårare än att kriga. Det har jag lärt mig av alla fredsavtal jag har förhandlat fram.
+= 정직한 적과는 경쟁할 수밖에 없소. 그건 전쟁보다 훨씬 어렵소. 내가 협상해 낸 모든 평화 조약에서 배운 것이오.
 STAFFAN: Jag sa ju att jag hade kollat dem innan styrelsen bestämde sig.
 = 이사회가 결정하기 전에 확인했다고 했잖아요.
-INGRID: Du hade kollat, Staffan, och det var bra gjort. Men jag kollar alltid en gång till. Det är därför jag fick sparken en gång.
-= 확인했죠, 스타판. 잘하신 거예요. 하지만 난 늘 한 번 더 확인해요. 그래서 한 번 해고됐던 거고요.
+INGRID: Det hade du, Staffan, och det var bra gjort. Men jag kollar alltid en gång till. Det är därför jag fick sparken en gång.
+= 확인하셨죠, 스타판. 잘하셨어요. 하지만 난 늘 한 번 더 확인해요. 그래서 한 번 해고됐던 거고요.
 STAFFAN: Och därför litar alla på dig.
-= 그리고 그래서 다들 당신을 믿죠.
+= 그래서 다들 잉리드 씨를 믿는 거고요.
 INGRID: Det tog sju år.
 = 7년 걸렸어요.
 BIGGAN: Och nu dricker hon gratis kaffe här varje dag. Det är också en lön.
 = 그리고 이제 여기서 매일 공짜 커피를 마시지. 그것도 급여야.
 ELSA: Hur många lägenheter vill de bygga i huset?
 = 그 건물에 아파트를 몇 채 지으려는 거예요?
-STAFFAN: Två stycken. En där kaféet ligger och en där ert kontor är i dag. De har sagt att de ska sälja dem för sju miljoner styck.
+STAFFAN: Två stycken. En där kaféet ligger och en där ert kontor ligger i dag. De har sagt att de ska sälja dem för sju miljoner styck.
 = 두 채요. 카페 자리에 하나, 지금 여러분 사무소 자리에 하나. 한 채에 700만씩 팔 거라고 했어요.
-MAJA: Fjorton miljoner för något de köper för nio. Det blir fem miljoner i vinst, minus ombyggnaden. Men även försiktigt räknat är det en bra affär för dem.
-= 900에 산 걸로 1,400. 이익이 500만, 개조 비용은 빼고. 하지만 보수적으로 계산해도 그쪽엔 좋은 거래야.
-WICKSELL: En rimlig affär. Det gör mig ledsen att säga det, men den är rimlig.
-= 합리적인 거래로군. 그렇게 말하려니 슬프지만, 합리적이야.
+MAJA: Fjorton miljoner för något de köper för nio. Det blir fem miljoner i vinst, minus ombyggnaden. Även försiktigt räknat är det en bra affär för dem.
+= 900만에 사서 1,400만. 이익이 500만, 개조 비용은 빼고. 보수적으로 계산해도 그쪽엔 좋은 거래야.
+WICKSELL: En rimlig affär. Det tar emot att säga det, men den är rimlig.
+= 합리적인 거래로군. 이런 말 하기는 내키지 않네만, 합리적이야.
 BIGGAN: Två lägenheter. Där Leif stod och bakade varje morgon innan solen gick upp. Där Mira satt och ritade sin varg. Där Ingrid ställde ner sin kartong den dagen hon inte hade någon annanstans att ta vägen.
 = 아파트 두 채. 레이프가 매일 아침 해 뜨기 전에 서서 빵을 굽던 데. 미라가 앉아서 늑대를 그린 데. 잉리드가 달리 갈 데가 없던 날 상자를 내려놓은 데.
 ULLA-BRITT: Där jag har druckit kaffe i trettiofem år, först med Göte.
@@ -114,7 +114,7 @@ ULLA-BRITT: Där jag har druckit kaffe i trettiofem år, först med Göte.
 ELSA: Där jag skrev min allra första klarspråkstext.
 = 제가 맨 처음 쉬운 말 글을 쓴 데.
 OXENSTIERNA: Där jag fick mitt första ”ni” på fyrahundra år. Ett litet ord, men jag minns det bättre än många kröningar.
-= 내가 400년 만에 처음으로 ‘니’ 소리를 들은 데. 작은 말이지만, 숱한 대관식보다 더 잘 기억하네.
+= 내가 400년 만에 처음으로 ‘ni’ 소리를 들은 곳이오. 작은 말이지만, 숱한 대관식보다 더 잘 기억하오.
 
 # 장면 2 — STAMBYTET
 MAJA: Och nu stambytet. Fjorton miljoner kronor. Staffan, hur många offerter tog ni in innan styrelsen bestämde sig?
@@ -143,7 +143,7 @@ ELSA: Och Lundgren? Han är… nej. Han sitter ju i fängelse.
 = 그리고 룬드그렌은요? 그분은… 아니다. 감옥에 계시죠.
 BIGGAN: Åtta månader. Han kommer ut i maj. Fram till dess ska jag skicka bullar till honom, varje månad, om fängelset tillåter det.
 = 8개월. 5월에 나와. 그때까지 매달 번을 보낼 거야, 교도소에서 허락한다면.
-MAJA: Om vi får in tre offerter till, gissar jag att priset kommer att landa runt elva miljoner. Kanske till och med tio och en halv, om konkurrensen blir hård.
+MAJA: Om vi får in tre offerter till, gissar jag att priset kommer att landa på runt elva miljoner. Kanske till och med tio och en halv, om konkurrensen blir hård.
 = 견적을 세 개 더 받으면, 가격이 1,100만 정도로 떨어질 거라고 봐. 경쟁이 치열해지면 어쩌면 1,050만까지도.
 STAFFAN: Elva? Då fattas det bara… ingenting. Om vi säljer lokalerna, alltså. Det har jag inte tänkt på en enda gång.
 = 1,100? 그럼 모자라는 게… 없네요. 상가를 팔면 말이에요. 그 생각은 한 번도 못 했어요.
@@ -151,24 +151,24 @@ MAJA: Och avgiften behöver kanske inte höjas alls, eftersom de två miljonerna
 = 그리고 관리비를 아예 안 올려도 될지 몰라요. 그 200만이 없어지니까요.
 ULLA-BRITT: Inte alls? Det har aldrig hänt i det här huset, aldrig.
 = 아예? 이 건물에선 그런 적이 한 번도 없었는데, 한 번도.
-OXENSTIERNA: Ett kafé som räddar sig självt genom att räkna på en helt annan sak. Det är diplomati, när den är som bäst.
-= 전혀 다른 걸 계산해서 스스로를 구하는 카페라. 그게 외교지, 가장 훌륭한 외교.
+OXENSTIERNA: Ett kafé som räddar sig självt genom att räkna på en helt annan sak. Det är diplomati när den är som bäst.
+= 전혀 다른 걸 계산해서 스스로를 구하는 카페라. 그것이 외교요, 가장 훌륭한 외교.
 ELSA: Jag har läst stadgarna, hela. Paragraf trettiofyra igen, och paragraf tjugoåtta, som ingen av oss hade tittat på. Där står det att stämman också kan besluta att ge medlemmarna förköpsrätt, alltså rätt att få köpa först.
 = 정관 읽었어요, 전부. 34조 다시, 그리고 우리 중 아무도 안 봤던 28조. 거기에 총회는 조합원들에게 우선 매수권, 그러니까 먼저 살 수 있는 권리를 주기로 결정할 수도 있다고 적혀 있어요.
 JOHAN: Förköpsrätt? Står det så?
 = 우선 매수권? 그렇게 적혀 있어?
-ELSA: Med myndighetssvenska, förstås. Men ja. Jag läser ordagrant, så att ingen kan säga att jag har hittat på något: ”Vid avyttring av lokal kan stämman besluta att medlem eller sammanslutning av medlemmar ska erbjudas att förvärva lokalen på samma villkor.”
+ELSA: På myndighetssvenska, förstås. Men ja. Jag läser ordagrant, så att ingen kan säga att jag har hittat på något: ”Vid avyttring av lokal kan stämman besluta att medlem eller sammanslutning av medlemmar ska erbjudas att förvärva lokalen på samma villkor.”
 = 물론 관청 스웨덴어로요. 근데 네. 제가 지어냈다는 말 안 나오게 글자 그대로 읽을게요. ‘상가 처분 시 총회는 조합원 또는 조합원 단체에게 같은 조건으로 상가를 취득할 기회를 제공하도록 결정할 수 있다.’
 JOHAN: ”På samma villkor.” Elsa. Det är det vi har letat efter.
 = ‘같은 조건으로.’ 엘사. 그게 우리가 찾던 거야.
 ELSA: Sammanslutning av medlemmar. Det betyder… en grupp. En förening. Som vår.
 = 조합원 단체. 그건… 그룹이라는 거죠. 협동조합. 우리 같은.
-OXENSTIERNA: Hon hittade det, på sida trettioåtta. Jag läste bara till sida tolv.
-= 저 아이가 찾았네, 38쪽에서. 난 12쪽까지만 읽었는데.
+OXENSTIERNA: Hon hittade det, på sidan trettioåtta. Jag läste bara till sidan tolv.
+= 엘사 양이 찾았구려, 38쪽에서. 나는 12쪽까지밖에 못 읽었소.
 BIGGAN: Kanslern somnade, gumman. Jag såg det med egna ögon.
-= 재상은 잠들었어, 얘야. 내 눈으로 똑똑히 봤어.
+= 재상은 잠들어 버렸어, 얘야. 내 눈으로 똑똑히 봤어.
 OXENSTIERNA: Jag mediterade.
-= 명상했소.
+= 명상을 한 것이오.
 
 # 절정 — MALIN
 BIGGAN: Det står en kvinna i dörren. Elegant, med kappa och portfölj. Hon ser ut som om hon äger något, kanske hela kvarteret.
@@ -199,20 +199,20 @@ MALIN: Det har Staffan berättat. Har ni nio miljoner?
 = 스타판이 말해 줬어요. 900만 있어요?
 MAJA: Inte än.
 = 아직은요.
-MALIN: Då har ni ett problem, och jag säger det inte för att vara elak. För om stämman beslutar att ni får köpa på samma villkor, och vi sedan höjer vårt bud till tio miljoner… då är villkoren tio. Och då behöver ni ännu mer pengar än ni redan saknar.
-= 그럼 문제가 있네요. 못되게 굴려고 하는 말은 아니에요. 총회가 같은 조건으로 살 수 있다고 결정해도, 우리가 가격을 1,000만으로 올리면… 그럼 조건은 1,000이 되니까요. 그러면 지금 모자란 것보다 더 많은 돈이 필요해지죠.
+MALIN: Då har ni ett problem, och jag säger det inte för att vara elak. För om stämman beslutar att ni får köpa på samma villkor, och vi sedan höjer vårt bud till tio miljoner… då är villkoren tio. Och då fattas det ännu mer pengar än i dag.
+= 그럼 문제가 있네요. 못되게 굴려고 하는 말은 아니에요. 총회가 같은 조건으로 살 수 있다고 결정한 다음에 우리가 가격을 1,000만으로 올리면… 그때는 조건이 1,000이 되니까요. 그러면 지금보다 돈이 더 모자라게 되죠.
 WICKSELL: Hon kan sin marknad.
 = 시장을 아는 사람이군.
 ELSA: Tänker ni höja?
 = 올리실 거예요?
-MALIN: Jag tänker inte göra något fult, det lovar jag. Men jag har en styrelse och ägare. En av dem är en pensionsfond som vill ha avkastning. För era pensioner.
-= 추한 짓은 안 할 거예요, 약속해요. 하지만 저한텐 이사회와 소유주가 있어요. 그중 하나는 수익을 원하는 연기금이고요. 여러분 연금을 위해서.
+MALIN: Jag tänker inte göra något fult, det lovar jag. Men jag har en styrelse och ägare att svara inför. En av dem är en pensionsfond som vill ha avkastning. För era pensioner.
+= 추한 짓은 안 할 거예요, 약속해요. 하지만 저도 책임져야 할 이사회와 소유주가 있어요. 그중 하나는 수익을 원하는 연기금이고요. 여러분 연금을 위해서.
 ANTON: Så om vi kämpar för kaféet, kämpar vi i praktiken mot våra egna pensioner. That's… actually pretty brutal.
 = 그럼 우리가 카페를 위해 싸우면, 사실상 우리 자신의 연금과 싸우는 거네. 댓츠… 액추얼리 꽤 잔인한데.
 MALIN: Välkommen till det moderna Sverige. Det är sällan någon är skurk på riktigt. Det är bara system, och alla gör sitt jobb.
 = 현대 스웨덴에 오신 걸 환영해요. 진짜 악당은 거의 없어요. 그냥 시스템이 있고, 다들 자기 일을 할 뿐이죠.
-OXENSTIERNA: Det sa en gammal kardinal i Paris också. Han var skurk.
-= 파리의 늙은 추기경 하나도 그렇게 말했지. 그자는 악당이었네.
+OXENSTIERNA: Det sa en gammal kardinal i Paris också. Han var en skurk.
+= 파리의 늙은 추기경 하나도 그렇게 말했소. 그자는 악당이었소.
 MALIN: Jag lovar att vi inte höjer budet före stämman. Det är det jag kan lova. Efter stämman är det marknaden som bestämmer, inte jag.
 = 총회 전엔 가격을 안 올리겠다고 약속할게요. 그게 제가 약속할 수 있는 거예요. 총회 이후엔 제가 아니라 시장이 정하죠.
 JOHAN: Kan vi få det skriftligt, med din underskrift?
@@ -232,7 +232,7 @@ WICKSELL: Räkna dagarna. Sexton.
 ELSA: Sexton. Igen.
 = 16. 또.
 MAJA: Okej. Plan. Vi bildar Ekonomiska föreningen Biggans, i dag, med stadgar och styrelse. Johan skriver stadgarna, jag gör budgeten, och sedan registrerar vi föreningen så fort som möjligt, så att den finns på riktigt innan stämman.
-= 좋아. 계획. 오늘 정관과 이사회를 갖춘 경제 협동조합 비간스를 만든다. 요한이 정관을 쓰고, 내가 예산을 짜고, 그다음에 최대한 빨리 조합을 등록해. 총회 전에 진짜로 존재하도록.
+= 좋아. 계획. 오늘 정관과 이사회를 갖춘 경제 협동조합 비간스를 만들 거야. 요한이 정관을 쓰고, 내가 예산을 짜고, 그다음에 최대한 빨리 조합을 등록해. 총회 전에 진짜로 존재하도록.
 ANTON: Hur mycket kostar en andel?
 = 지분 하나에 얼마야?
 MAJA: Femtusen kronor. Den som vill får köpa flera. Men varje medlem har bara en röst, oavsett hur många andelar man äger.
@@ -247,20 +247,20 @@ ULLA-BRITT: Jag köper tre. För Göte. För mig. Och för Birgitta.
 = 난 세 개 살게. 예테를 위해. 나를 위해. 그리고 비르기타를 위해.
 BIGGAN: Ulla-Britt, du behöver inte.
 = 울라브리트, 안 그래도 돼.
-ULLA-BRITT: Jag har fått tillbaka hundraåttiosextusen från banken, och det var Ingrids förtjänst. Femton tusen kan jag gott ge till kaféet där jag fick dem tillbaka. Göte hade gjort samma sak, och han hade inte frågat någon först.
-= 은행에서 18만 6천을 돌려받았잖아. 잉리드 덕분이지. 그걸 돌려받은 카페에 1만 5천쯤은 얼마든지 줄 수 있어. 예테도 똑같이 했을 거야. 그것도 누구한테 먼저 묻지도 않고.
+ULLA-BRITT: Jag har fått tillbaka hundraåttiosextusen från banken, och det var Ingrids förtjänst. Femton tusen kan jag gott ge till kaféet som hjälpte mig att få dem tillbaka. Göte hade gjort samma sak, och han hade inte frågat någon först.
+= 은행에서 18만 6천을 돌려받았잖아. 잉리드 덕분이지. 돈을 되찾게 도와준 이 카페에 1만 5천쯤은 얼마든지 내놓을 수 있어. 예테도 똑같이 했을 거야. 그것도 누구한테 먼저 묻지도 않고.
 STAFFAN: Och jag köper två. Som jag sa.
 = 그리고 전 두 개 살게요. 말씀드린 대로.
 INGRID: Och jag köper en. Med min lön från Systembolaget. Det är de ärligaste pengarna jag har tjänat i hela mitt liv.
 = 그리고 난 하나 살게요. 시스템볼라겟 월급으로. 내 평생 번 돈 중에 가장 정직한 돈이에요.
 OXENSTIERNA: Och kanslern? Får en död man köpa en andel?
-= 그럼 재상은? 죽은 사람도 지분을 살 수 있나?
+= 그럼 재상은? 죽은 사람도 지분을 살 수 있소?
 MAJA: Med vad? Silvermyntet från 1632?
 = 뭘로요? 1632년 은화로요?
-OXENSTIERNA: Det är värt mer än hela skulden. Det sa du själv i Vårberg.
-= 그게 빚 전체보다 가치 있다고 바르베리에서 당신이 직접 말했잖소.
-ELSA: Ett silvermynt, tre andelar från Ulla-Britt och två från Staffan. Och tolvhundra från mig, vilket är mer än det låter som för en praktikant.
-= 은화 하나, 울라브리트 할머니 지분 셋, 스타판 씨 둘. 그리고 제 1,200. 인턴한테는 들리는 것보다 큰돈이에요.
+OXENSTIERNA: Det är värt mer än hela skulden. Det sa ni själv i Vårberg.
+= 그게 빚 전체보다 값지다고 바르베리에서 회계사 양반이 직접 말하지 않았소.
+ELSA: Ett silvermynt, tre andelar från Ulla-Britt och två från Staffan. Och tolvhundra från mig, vilket är mer än det låter för en praktikant.
+= 은화 하나, 울라브리트 할머니 지분 셋, 스타판 씨 둘. 그리고 제 1,200크로나. 인턴한테는 들리는 것보다 큰돈이에요.
 MAJA: Det är början. Nu behöver vi tusen till.
 = 시작이야. 이제 천 명이 더 필요해.
 BIGGAN: Tusen personer. Jag har sålt bullar till fler än så, och de flesta av dem har kommit tillbaka.
