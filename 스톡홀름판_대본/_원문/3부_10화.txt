@@ -2,7 +2,7 @@ PART: 3
 EP: 10
 TITLE: Pengarna i väggarna
 SUBTITLE: 벽 속의 돈 · 추적 10, 카페 Biggans
-META: 대사 120턴 · 난이도 B2 · 배경: 4월 첫째 주 목요일 저녁, 카페 Biggans
+META: 대사 120턴 · 난이도 B2 · 배경: 4월 셋째 주 목요일 저녁, 카페 Biggans
 CAST: BIGGAN | 카페 사장 · Biggans (건물 1층)
 CAST: JOHAN | 변호사 (M&A·규제 전문)
 CAST: DANIEL | 응급의학과 전문의
@@ -48,11 +48,11 @@ FARID: Vårberg? Ja, en gång. I hus sju, där vi gjorde om tvättstugan. Det to
 ANTON: Bara tvättstugan?
 = 세탁실만?
 FARID: Bara tvättstugan. Och så målade vi en trappuppgång, fast bara till tredje våningen, för sen tog färgen slut och ingen beställde mer.
-= 세탁실만요. 그리고 계단통 하나를 칠했는데, 3층까지만 했어요. 그다음엔 페인트가 떨어졌는데 아무도 더 주문하지 않았거든요.
+= 세탁실만요. 그리고 계단통 하나를 칠했는데, 4층까지만 했어요. 그다음엔 페인트가 떨어졌는데 아무도 더 주문하지 않았거든요.
 ELSA: Vad sa Lundgren när färgen tog slut?
 = 페인트가 떨어졌을 때 룬드그렌이 뭐랬어요?
 FARID: Han sa: ”Det räcker. Ingen tittar uppåt.”
-= 이렇게 말했어요: ‘됐어. 아무도 위를 안 봐.’
+= 이렇게 말했어요. ‘됐어. 아무도 위를 안 봐.’
 WICKSELL: ”Ingen tittar uppåt.” Det borde vara mottot för hela finanssektorn. Man putsar fasaden i gatuhöjd och hoppas att ingen lyfter blicken mot balansräkningen.
 = ‘아무도 위를 안 본다.’ 금융 부문 전체의 표어가 돼야겠군. 길에서 보이는 높이까지만 외벽을 닦아 놓고, 아무도 대차대조표 쪽으로 눈을 들지 않기를 바라는 거지.
 MAJA: Enligt årsredovisningarna har Lundgren fakturerat tolv miljoner för renoveringar i Vårberg, i alla trettio hus. Kök, badrum och stambyten, allt sammanlagt. Om det stämde skulle Vårberg vara ett av de mest nyrenoverade områdena i hela Stockholm.
@@ -67,8 +67,8 @@ JOHAN: Farid. Kommer du ihåg personalliggaren? Appen som du blippade med varje 
 = 파리드. 출입 기록부 기억해? 매일 아침 현장에 도착하면 찍던 앱?
 FARID: Klart. Den räddade min lön i november.
 = 당연하죠. 11월에 제 월급을 구해 줬잖아요.
-JOHAN: Den kan rädda mer än så nu. Varje bygge måste ha en elektronisk personalliggare, och varje person som jobbar där måste checka in och ut. Saknas det uppgifter kan byggherren få en kontrollavgift, och den är inte liten.
-= 이제 그보다 더 많은 걸 구할 수 있어. 모든 공사장엔 전자 출입 기록부가 있어야 하고, 거기서 일하는 모든 사람이 출근과 퇴근을 기록해야 해. 기록이 빠져 있으면 발주자가 과태료를 물게 되는데, 그 금액이 적지 않아.
+JOHAN: Den kan rädda mer än så nu. Varje bygge måste ha en elektronisk personalliggare, och varje person som jobbar där måste checka in och ut. Saknas det uppgifter kan byggherren eller entreprenören få en kontrollavgift, och den är inte liten.
+= 이제 그보다 더 많은 걸 구할 수 있어. 모든 공사장엔 전자 출입 기록부가 있어야 하고, 거기서 일하는 모든 사람이 출근과 퇴근을 기록해야 해. 기록이 빠져 있으면 발주자나 시공사가 과태료를 물 수 있는데, 그 금액이 적지 않아.
 TOVE: Och Skatteverket kan begära ut den när som helst, utan förvarning.
 = 그리고 국세청은 예고 없이 언제든지 그걸 요청할 수 있어요.
 ELSA: Så om det inte finns några incheckningar i Vårberg…
@@ -98,7 +98,7 @@ DANIEL: Linda har fortfarande sitt kök från 1971.
 ELSA: Med en droppande kran.
 = 새는 수도꼭지랑.
 JOHAN: Men vi kan inte bara använda Farids app, för en försvarsadvokat skulle genast säga att den kan ha manipulerats. Vi behöver den officiella personalliggaren, den som Skatteverket kan begära ut. Den får ingen ändra i efterhand.
-= 근데 파리드 앱만 쓸 순 없어. 변호인이 당장 조작됐을 수 있다고 할 테니까. 국세청이 요청할 수 있는 공식 출입 기록부가 필요해. 그건 나중에 아무도 고칠 수 없거든.
+= 근데 파리드 앱만 쓸 순 없어. 피고인 측 변호인이 당장 조작됐을 수 있다고 할 테니까. 국세청이 요청할 수 있는 공식 출입 기록부가 필요해. 그건 나중에 아무도 고칠 수 없거든.
 TOVE: Skatteverket gör oanmälda kontrollbesök på byggen. Och Byggnads kan tipsa dem om ett bygge där något verkar fel, vilket vi gör hela tiden.
 = 국세청은 공사장에 불시 점검을 나가요. 그리고 건설노조는 뭔가 이상해 보이는 현장을 제보할 수 있는데, 우린 그걸 늘 해요.
 ELSA: Och om de tittar bakåt? På 2025?
@@ -107,10 +107,10 @@ JOHAN: Om Ekobrottsmyndigheten begär det, ja. Det är därför vi behöver få 
 = 경제범죄청이 요청하면, 응. 그래서 지금 그쪽을 끌어들여야 해. 누가 뭘 지우거나 핑계를 지어내기 전에.
 ELSA: Ekobrottsmyndigheten. Det låter som ett djur.
 = 경제범죄청. 동물 이름 같아요.
-ANTON: Den är det. Den äter bolag.
+ANTON: Det är den. Den äter bolag.
 = 맞아. 회사를 먹지.
 WICKSELL: Pengar som försvinner i väggar som aldrig byggdes. Det är den äldsta formen av tvätt, äldre än både bankerna och jag. Man bygger ingenting och fakturerar allt, och papperet tål vad som helst så länge ingen går dit och knackar på väggen.
-= 지어지지도 않은 벽 속으로 사라지는 돈. 가장 오래된 형태의 세탁이지, 은행보다도 나보다도 오래됐어. 아무것도 안 짓고 모든 걸 청구하는 거야. 누가 직접 가서 벽을 두드려 보지 않는 한, 종이는 무엇이든 견디지.
+= 지어지지도 않은 벽 속으로 사라지는 돈. 가장 오래된 형태의 세탁이지, 은행보다도 나보다도 오래됐네. 아무것도 안 짓고 모든 걸 청구하는 걸세. 누가 직접 가서 벽을 두드려 보지 않는 한, 종이는 무엇이든 견디지.
 
 # 장면 2 — FAKTUROR FÖR VÄGGAR SOM INTE FINNS
 MAJA: Och var tar pengarna vägen efter Lundgren? Han kan inte ha behållit tolv miljoner, för hans bolag är alldeles för litet för att gömma sådana summor.
@@ -136,11 +136,11 @@ FARID: Vi köpte all färg på Bauhaus i Kungens kurva, med Lundgrens kort. Inge
 WICKSELL: Från Vårberg till Nordhem. Från Nordhem till Lundgren. Från Lundgren till Litauen. Från Litauen till… vart?
 = 바르베리에서 노르드헴으로. 노르드헴에서 룬드그렌으로. 룬드그렌에서 리투아니아로. 리투아니아에서… 어디로?
 INGRID: Jag gissar, men jag har sett mönstret förut, när jag satt på banken. Pengarna går tillbaka till samma bolag som lånade ut pengarna till Norrhem 2015. Om jag har rätt sluts cirkeln där.
-= 추측이지만, 은행에 있을 때 이런 패턴을 본 적이 있어요. 돈은 2015년에 노르헴에 돈을 빌려준 그 회사들로 다시 돌아가요. 제 말이 맞다면 거기서 동그라미가 닫히는 거죠.
+= 추측이지만, 은행에 있을 때 이런 패턴을 본 적이 있어요. 돈은 2015년에 노르헴에 돈을 빌려준 바로 그쪽으로 다시 돌아가요. 제 말이 맞다면 거기서 동그라미가 닫히는 거죠.
 ANTON: En cirkel. Som Ioanas cirkel. Fast åt andra hållet.
 = 동그라미. 요아나의 동그라미처럼. 다만 반대 방향으로.
 ELSA: Ioanas cirkel höll henne fast. Den här cirkeln gör någon rik, och någon annan får betala.
-= 요아나 씨 동그라미는 그녀를 가뒀죠. 이 동그라미는 누군가를 부자로 만들고, 그 값은 다른 누군가가 치르고요.
+= 요아나 씨 동그라미는 요아나 씨를 가뒀죠. 이 동그라미는 누군가를 부자로 만들고, 그 값은 다른 누군가가 치르고요.
 JOHAN: Pengarna kommer in som lån. De går ut som räntor och falska fakturor, och när de har passerat tillräckligt många bolag kommer de tillbaka rena, som om de hade tjänats in på riktigt. Det är penningtvätt genom en hel stadsdel.
 = 돈이 대출로 들어와. 이자와 가짜 청구서로 나가고, 충분히 많은 회사를 거치고 나면 진짜로 번 돈인 것처럼 깨끗해져서 돌아오지. 동네 하나를 통째로 이용한 돈세탁이야.
 DANIEL: Och den som betalar för cirkeln är Per och Linda och Kalevi. Med hyran, varje månad, medan köket står kvar precis som det var.
@@ -171,22 +171,22 @@ FARID: Jag sa det till honom på bygget. Jag sa: ”Jag ska till Biggans i kväl
 = 제가 현장에서 말했어요. ‘오늘 밤 비간스에 갈 거예요. 바르베리 얘기 하러.’ 대답은 안 하고 그냥 고개만 끄덕였어요.
 ELSA: Varför?
 = 왜요?
-FARID: För att han ska ha en chans att komma. Som Sanna sa, man måste ge den andra sidan en chans att svara innan man går vidare. Annars är det inte rättvist, hur mycket fel han än har gjort.
-= 올 기회가 있도록요. 산나가 그랬잖아요, 다음으로 넘어가기 전에 상대편에게 답할 기회를 줘야 한다고. 안 그러면 공정하지 않아요, 그 사람이 아무리 잘못을 많이 했어도.
+FARID: För att han skulle få en chans att komma. Som Sanna sa, man måste ge den andra sidan en chans att svara innan man går vidare. Annars är det inte rättvist, hur mycket fel han än har gjort.
+= 올 기회를 주려고요. 산나 씨가 그랬잖아요, 다음으로 넘어가기 전에 상대편에게 답할 기회를 줘야 한다고. 안 그러면 공정하지 않아요, 그 사람이 아무리 잘못을 많이 했어도.
 LUNDGREN: Hej. Får jag komma in? Jag kommer inte för att bråka.
 = 안녕하세요. 들어가도 될까요? 싸우러 온 거 아니에요.
 BIGGAN: Kom in, Peter. Kaffe med mjölk från en ko?
 = 들어와, 페테르. 소에서 나온 우유 넣은 커피?
 LUNDGREN: Ja. Tack. Jag kommer ihåg det.
 = 네. 고마워요. 기억나요.
-TOVE: Peter. Om du har kommit för att skrämma Farid, så går du nu, och då ringer jag polisen innan du har hunnit till bilen.
-= 페테르. 파리드 겁주러 온 거면 지금 나가요. 그럼 당신이 차에 닿기도 전에 경찰에 전화할 거예요.
+TOVE: Peter. Om du har kommit för att skrämma Farid, så kan du gå direkt. Och då ringer jag polisen innan du ens har hunnit ut till bilen.
+= 페테르. 파리드 겁주러 온 거면 당장 나가요. 그리고 차에 타기도 전에 경찰에 신고할 거예요.
 LUNDGREN: Nej, jag lovar. Jag har kommit för att jag är rädd själv.
-= 아니에요, 약속해요. 내가 무서워서 온 거예요.
+= 아니에요, 약속해요. 저도 무서워서 온 거예요.
 JOHAN: Varför är du här, Peter?
 = 여기 왜 왔어요, 페테르?
 LUNDGREN: För att Farid sa att ni vet. Och för att jag är trött. Jag har inte sovit en hel natt på ett år, och jag orkar inte längre låtsas att det går över av sig självt.
-= 파리드가 여러분이 안다고 해서요. 그리고 지쳤으니까요. 1년 동안 밤새 제대로 자 본 적이 없어요. 저절로 지나갈 거라고 더는 스스로를 속일 힘이 없어요.
+= 파리드가 여러분이 안다고 해서요. 그리고 지쳤으니까요. 1년 동안 하룻밤도 푹 자 본 적이 없어요. 저절로 지나갈 거라고 더는 스스로를 속일 힘이 없어요.
 DANIEL: Ett år? Varför?
 = 1년요? 왜요?
 LUNDGREN: 2024 gick mitt bolag nästan i konkurs. Jag var skyldig sex miljoner, och banken sa nej när jag bad om mer kredit. Saltsjöbanken.
@@ -208,11 +208,11 @@ FARID: Så det var därför. Inte kunden.
 LUNDGREN: Förlåt, Farid. Det var aldrig kunden.
 = 미안하다, 파리드. 고객 때문이었던 적은 없어.
 WICKSELL: Som jag sa i november: om kunden inte betalar, är det företagaren som ska bära risken. Men här var företagaren själv kunden, eller åtminstone hans medbrottsling, och risken lades på arbetaren, som så ofta förr.
-= 11월에 내가 말했지. 고객이 돈을 안 내면 위험은 사업주가 져야 한다고. 그런데 여기선 사업주 자신이 고객이었고, 적어도 공범이었지. 그리고 위험은 예전에 자주 그랬듯 노동자한테 떠넘겨졌군.
+= 11월에 내가 말했지. 고객이 돈을 안 내면 위험은 사업주가 져야 한다고. 그런데 여기선 사업주 자신이 곧 고객이었거나, 적어도 고객의 공범이었네. 그리고 위험은 예전에 자주 그랬듯 노동자한테 떠넘겨졌군.
 JOHAN: Peter. Varför berättar du det här nu, och inte för ett halvår sedan?
 = 페테르. 왜 반년 전이 아니라 지금 이걸 말하는 거예요?
-LUNDGREN: För att Rehnbergs folk ringde i går. De sa att om jag pratar med någon, ”vet de var mina barn går i skolan”.
-= 렌베리 쪽 사람들이 어제 전화했어요. 누구한테든 말하면 ‘내 애들이 어느 학교 다니는지 안다’고.
+LUNDGREN: För att Rehnbergs folk ringde i går. De sa: ”Om du pratar med någon, så vet vi var dina barn går i skolan.”
+= 렌베리 쪽 사람들이 어제 전화했어요. 이러더군요. ‘누구한테든 말하면, 네 애들이 어느 학교 다니는지 우리가 안다.’
 BIGGAN: Herregud.
 = 세상에.
 DANIEL: Samma mening som Kalle fick höra. ”Vi vet var du bor.” De byter inte ens repliker.
@@ -222,13 +222,13 @@ JOHAN: Då måste du gå till polisen i kväll. Inte i morgon. I kväll.
 
 # 마무리 — FARID VITTNAR
 LUNDGREN: Om jag berättar allt… vad händer med mig?
-= 내가 다 말하면… 난 어떻게 돼요?
-JOHAN: Du har begått brott, Peter, och det går inte att ta bort. Men i Sverige kan det räknas till din fördel om du självmant berättar och hjälper till att utreda. Domstolen kan ta hänsyn till det när straffet bestäms, och då kan det bli lägre än det annars skulle ha blivit.
+= 제가 다 말하면… 전 어떻게 돼요?
+JOHAN: Du har begått brott, Peter, och det går inte att ta bort. Men i Sverige kan det räknas till din fördel om du självmant berättar och hjälper till med utredningen. Domstolen kan ta hänsyn till det när straffet bestäms, och då kan det bli lägre än det annars skulle ha blivit.
 = 범죄를 저질렀어요, 페테르. 그건 지울 수 없어요. 하지만 스웨덴에선 스스로 털어놓고 수사에 협조하면 유리하게 고려될 수 있어요. 법원이 형을 정할 때 그걸 참작할 수 있고, 그러면 원래 받았을 형보다 낮아질 수 있어요.
 LUNDGREN: Och mitt bolag? Mina anställda?
-= 그리고 내 회사는요? 내 직원들은?
-TOVE: Dina anställda har kollektivavtal nu. De har lönegaranti om bolaget går i konkurs. Det fixade vi i december, så de står inte tomhänta.
-= 당신 직원들은 이제 단체협약이 있어요. 회사가 파산하면 임금 보장이 있어요. 12월에 우리가 해결해 놨으니까, 빈손이 되진 않아요.
+= 그럼 제 회사는요? 제 직원들은요?
+TOVE: Dina anställda har kollektivavtal nu. De har försäkringar och avtalslön genom kollektivavtalet. Det fixade vi i december, så de står inte tomhänta.
+= 직원들은 이제 단체협약이 있어요. 협약을 통해 보험도 들어 있고 협약 임금도 받아요. 12월에 우리가 해결해 놨으니까, 빈손이 되진 않아요.
 FARID: Och jag? Mitt arbetstillstånd?
 = 그럼 저는요? 제 노동허가는요?
 JOHAN: Om bolaget går i konkurs har du tre månader på dig att hitta en ny arbetsgivare, annars kan tillståndet återkallas. Och du har ett bra rykte nu. Tove?
@@ -244,21 +244,21 @@ FARID: Nej. Jag har bara mindre att förlora. Jag har aldrig haft en vit Audi.
 ELSA: Ursäkta… får jag säga en sak? Till er båda?
 = 실례지만… 한마디 해도 돼요? 두 분 모두에게?
 LUNDGREN: Säg.
-= 해요.
+= 말해 봐요.
 ELSA: I november skrek jag ”NU RÄCKER DET” åt er, herr Lundgren. Jag skäms inte för det, för det var sant då, och det är fortfarande sant. Men i dag vill jag säga något annat: tack för att ni kom hit, trots att ni var rädd.
 = 11월에 제가 룬드그렌 씨한테 ‘이제 그만’이라고 소리쳤죠. 부끄럽진 않아요, 그때도 맞는 말이었고 지금도 맞는 말이니까요. 하지만 오늘은 다른 말을 하고 싶어요: 무서우셨을 텐데도 여기 와 주셔서 고마워요.
 LUNDGREN: Du skrek bra. Jag har tänkt på det varje dag sedan dess.
 = 소리 잘 질렀어요. 그 뒤로 매일 그 생각을 했어요.
-ANTON: Det har jag också. Honestly, mina öron ringer fortfarande.
+ANTON: Det har jag också. Honestly, det ringer fortfarande i mina öron.
 = 나도 그랬어. 솔직히, 아직도 귀가 울려.
 JOHAN: Kom. Vi går till Södermalms polisstation. Jag följer med. Och Daniel.
-= 갑시다. 쇠데르말름 경찰서로. 내가 같이 갈게요. 그리고 다니엘도.
-DANIEL: Och innan vi går ringer jag en kollega på polisen om skydd för barnen, så att någon kan hålla ett öga på skolan i morgon bitti.
-= 그리고 가기 전에 경찰에 있는 지인한테 아이들 보호 문제로 전화할게. 내일 아침 일찍 누가 학교를 지켜볼 수 있게.
+= 갑시다. 쇠데르말름 경찰서로. 제가 같이 갈게요. 다니엘도요.
+DANIEL: Och innan vi går ringer jag en bekant på polisen om skydd för barnen, så att någon kan hålla ett öga på skolan i morgon bitti.
+= 그리고 가기 전에 경찰에 있는 지인한테 아이들 보호 문제로 전화할게요. 내일 아침 일찍 누가 학교를 지켜볼 수 있게요.
 LUNDGREN: Tack. Jag vet inte varför ni hjälper mig, efter allt jag har gjort mot Farid.
-= 고마워요. 내가 파리드한테 그런 짓을 했는데, 왜 나를 도와주는지 모르겠어요.
+= 고마워요. 제가 파리드한테 그런 짓을 했는데, 왜 저를 도와주시는지 모르겠어요.
 MAJA: Och jag skriver en sammanställning till Ekobrottsmyndigheten, med varje faktura och varje siffra, så att ingen kan påstå att vi har gissat. Och överst lägger jag Farids fjorton dagar i hus sju.
-= 그리고 난 경제범죄청에 보낼 정리 자료를 쓸게. 청구서 하나하나, 숫자 하나하나 다 넣어서, 아무도 우리가 추측했다고 말 못 하게. 그리고 맨 위에는 7동에서의 파리드의 14일을 올려놓을 거야.
+= 그리고 난 경제범죄청에 보낼 정리 자료를 쓸게. 청구서 하나하나, 숫자 하나하나 다 넣어서, 아무도 우리가 추측했다고 말 못 하게. 그리고 맨 위에는 파리드가 7동에서 보낸 14일을 올려놓을 거야.
 WICKSELL: Följ pengarna. In i väggarna, och ut igen.
 = 돈을 따라가게. 벽 속으로, 그리고 다시 밖으로.
 BIGGAN: Och julmusten, Farid. Du har en flaska kvar.
