@@ -3,7 +3,7 @@ EP: 2
 TITLE: Pappas byrå
 SUBTITLE: 아빠의 로펌 · 요한의 이야기 2, Strandvägen과 Södermalm
 META: 대사 120턴 · 난이도 B1+ · 배경: 월요일 아침 Östermalm의 로펌에서 금요일 저녁 Biggan의 식탁까지
-CAST: BIGGAN | 카페 사장 · Biggans (사무소 1층)
+CAST: BIGGAN | 카페 사장 · Biggans (건물 1층)
 CAST: JOHAN | 변호사 (M&A·규제 전문)
 CAST: DANIEL | 응급의학과 전문의
 CAST: MAJA | 공인회계사 (감사·세무)

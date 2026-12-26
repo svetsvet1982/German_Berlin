@@ -3,7 +3,7 @@ EP: 2
 TITLE: Köket som ingen bad om
 SUBTITLE: 아무도 원하지 않은 부엌 · 사건 1 해결, Södermalm의 작은 사무실
 META: 대사 120턴 · 난이도 B1 · 배경: 다음 날 아침 여덟 시, Södermalm 사무실 겸 카페 Biggans
-CAST: BIGGAN | 카페 사장 · Biggans (사무소 1층)
+CAST: BIGGAN | 카페 사장 · Biggans (건물 1층)
 CAST: JOHAN | 변호사 (M&A·규제 전문)
 CAST: DANIEL | 응급의학과 전문의
 CAST: MAJA | 공인회계사 (감사·세무)

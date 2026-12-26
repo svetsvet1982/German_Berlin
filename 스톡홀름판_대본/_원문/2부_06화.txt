@@ -3,7 +3,7 @@ EP: 6
 TITLE: Revisorns tystnad
 SUBTITLE: 회계사의 침묵 · 사건 8 해결 + 마야의 이야기, 카페 Biggans
 META: 대사 120턴 · 난이도 B1+ · 배경: 12월 22일 화요일 저녁, 카페 Biggans의 사무소 크리스마스 뷔페
-CAST: BIGGAN | 카페 사장 · Biggans (사무소 1층)
+CAST: BIGGAN | 카페 사장 · Biggans (건물 1층)
 CAST: JOHAN | 변호사 (M&A·규제 전문)
 CAST: DANIEL | 응급의학과 전문의
 CAST: MAJA | 공인회계사 (감사·세무)

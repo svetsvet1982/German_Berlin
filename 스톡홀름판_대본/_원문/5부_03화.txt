@@ -3,7 +3,7 @@ EP: 3
 TITLE: Föreningen
 SUBTITLE: 조합 · 집 3, 임시 조합원 총회가 열린 카페 Biggans
 META: 대사 120턴 · 난이도 B2 · 배경: 10월 6일 수요일 저녁 일곱 시, 총회장으로 바뀐 카페 Biggans
-CAST: BIGGAN | 카페 사장 · 조합원 (사무소 1층)
+CAST: BIGGAN | 카페 사장 · 조합원 (건물 1층)
 CAST: JOHAN | 변호사 (조합원 아님 · 방청)
 CAST: MAJA | 공인회계사 (협동조합 재무 담당)
 CAST: ANTON | 전략 컨설턴트

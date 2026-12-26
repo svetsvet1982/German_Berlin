@@ -3,7 +3,7 @@ EP: 12
 TITLE: Gryningen
 SUBTITLE: 새벽 · 3부 훅, 편집국에서 Vårberg까지
 META: 대사 120턴 · 난이도 B2 · 배경: 4월 셋째 주 월요일 새벽 다섯 시부터 밤까지, 편집국·카페 Biggans·Vårberg 주민 회관
-CAST: BIGGAN | 카페 사장 · Biggans (사무소 1층)
+CAST: BIGGAN | 카페 사장 · Biggans (건물 1층)
 CAST: JOHAN | 변호사 (M&A·규제 전문)
 CAST: DANIEL | 응급의학과 전문의
 CAST: MAJA | 공인회계사 (감사·세무)

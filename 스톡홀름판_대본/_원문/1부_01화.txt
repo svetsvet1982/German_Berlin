@@ -3,7 +3,7 @@ EP: 1
 TITLE: Ännu ett brev
 SUBTITLE: 또 다른 편지 · 개소 한 달 뒤, Södermalm의 작은 사무실
 META: 대사 120턴 · 난이도 B1 · 배경: 개소 한 달 뒤 2026년 11월 17일 화요일 오후 다섯 시, Södermalm 사무실(1층은 카페 Biggans)
-CAST: BIGGAN | 카페 사장 · Biggans (사무소 1층)
+CAST: BIGGAN | 카페 사장 · Biggans (건물 1층)
 CAST: JOHAN | 변호사 (M&A·규제 전문)
 CAST: DANIEL | 응급의학과 전문의
 CAST: MAJA | 공인회계사 (감사·세무)

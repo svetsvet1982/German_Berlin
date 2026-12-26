@@ -3,7 +3,7 @@ EP: 7
 TITLE: Midsommar
 SUBTITLE: 하지 · 재판 7(휴정), 로슬라겐의 여름 별장
 META: 대사 120턴 · 난이도 B2 · 배경: 6월 25일 하지 전야(midsommarafton) 낮부터 백야의 밤까지, Roslagen의 Biggan 사촌 별장
-CAST: BIGGAN | 카페 사장 · Biggans (사무소 1층)
+CAST: BIGGAN | 카페 사장 · Biggans (건물 1층)
 CAST: JOHAN | 변호사 (M&A·규제 전문)
 CAST: DANIEL | 응급의학과 전문의
 CAST: MAJA | 공인회계사 (감사·세무)
