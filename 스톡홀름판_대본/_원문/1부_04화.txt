@@ -14,13 +14,13 @@ CAST: STRINDBERG | 부활한 작가 (1849–1912)
 CAST: GUNNEL | 전 SL 버스기사 노조 대표 · Vårberg 주민 (가상)
 CAST: PER | Vårberg 세입자 · 두 아이의 아버지 (가상)
 CAST: HANNA | Kronofogden 집행 담당관 (가상)
-NOTE: ※ 집행 당일 아침입니다. Kronofogden의 담당관(förrättningsman)은 법원의 결정이나 신청인의 철회처럼 서류로 확인된 것이 없으면 마음대로 기다려 줄 수 없습니다. 체납액이 모두 갚아지고 집주인이 집행 신청을 거두면(återkalla) 퇴거는 멈춥니다. 이웃들이 밤새 Swish로 모은 돈과 네 사람의 서류가 한 시간 안에 맞물려야 합니다. 표현 초점: 집행 현장 어휘 — förrättning, återkalla, bekräftelse, målnummer, betalning.
+NOTE: ※ 집행 당일 아침입니다. Kronofogden의 담당관(förrättningsman)은 법원의 결정이나 신청인의 철회처럼 서류로 확인된 것이 없으면 마음대로 기다려 줄 수 없습니다. 체납액을 모두 갚고 집주인이 집행 신청을 거두면(återkalla) 퇴거는 멈춥니다. 이웃들이 밤새 Swish로 모은 돈과 네 사람의 서류가 한 시간 안에 맞물려야 합니다. 표현 초점: 집행 현장 어휘 — förrättning, återkalla, bekräftelse, målnummer, betalning.
 
 # 도입 — KLOCKAN SJU I VÅRBERG
 STRINDBERG: Klockan sju, och gården fylls redan av folk som egentligen borde ligga kvar i sina varma sängar.
 = 일곱 시인데, 원래라면 따뜻한 침대에 누워 있어야 할 사람들로 마당이 벌써 차오르는군.
 GUNNEL: Titta där borta. Fru Ahmadi från nummer trettionio har också kommit, och pensionärerna från huset bredvid står redan vid sandlådan med sina rollatorer.
-= 저기 봐요. 39번지 아마디 부인이 왔고, 옆 동 어르신들은 벌써 보행기를 끌고 모래놀이터 옆에 서 있어요.
+= 저기 봐요. 39번지 아흐마디 부인도 왔고, 옆 동 어르신들은 벌써 보행기를 끌고 모래놀이터 옆에 서 있어요.
 ELSA: Varför kommer så många? Det är ju mörkt och kallt.
 = 왜 이렇게 많이 와요? 어둡고 춥잖아요.
 GUNNEL: För att de har läst lappen som vi satte upp i trapphusen i går kväll. Och för att alla här vet att det kunde ha varit de. En sjukskrivning, ett förlorat jobb, ett brev som man inte orkar öppna. Mer behövs inte.
@@ -36,7 +36,7 @@ DANIEL: Jag kommer direkt från nattpasset på akuten. Var är Per?
 PER: Här. Jag har inte sovit en enda minut i natt. Men jag har legat och blundat, och det räknas, sa Biggan.
 = 여기요. 어젯밤에 일 분도 못 잤어요. 근데 누워서 눈은 감고 있었어요. 그것도 쳐준다고 비간이 그랬어요.
 DANIEL: Det räknas. Har du ätit?
-= 쳐주지. 먹었어요?
+= 쳐주죠. 먹었어요?
 PER: En bulle.
 = 번 하나요.
 BIGGAN: Två. Jag har en termos och en påse till, så ingen går hungrig härifrån i dag.
@@ -45,8 +45,8 @@ OXENSTIERNA: God morgon. Fru Lund bad mig bära kaffet, och jag lydde utan att p
 = 좋은 아침이오. 룬드 부인이 커피를 들어 달라기에, 군말 없이 따랐소. 400년 동안 없던 일이오.
 ELSA: Herr Oxenstierna! Ni kom ända hit till Vårberg?
 = 옥센셰르나 님! 바르베리까지 오셨어요?
-OXENSTIERNA: Jag ville se en foge i arbete med egna ögon. På min tid var de inte särskilt populära heller, det kan jag försäkra er.
-= 일하는 집행관을 내 눈으로 보고 싶었네. 내 시절에도 그들은 그다지 인기가 없었지, 그건 장담하오.
+OXENSTIERNA: Jag ville se en fogde i arbete med egna ögon. På min tid var de inte särskilt populära heller, det kan jag försäkra er.
+= 일하는 집행관을 내 눈으로 보고 싶었소. 내 시절에도 그들은 그다지 인기가 없었지, 그건 장담하오.
 ANTON: Kronofogden kommer klockan nio. Flyttbilen och en låssmed också. Full package.
 = Kronofogden은 아홉 시에 와. 이삿짐 차랑 열쇠공도. 풀 패키지야.
 ELSA: Ursäkta, varför en låssmed?
@@ -56,7 +56,7 @@ JOHAN: För att byta låset. Efter avhysningen kommer man inte in i lägenheten 
 PER: Barnens leksaker är där inne. Och Linneas inhalator.
 = 애들 장난감이 안에 있어요. 그리고 리네아 흡입기도요.
 DANIEL: Den hämtar vi nu. Innan något annat.
-= 그건 지금 가져오자. 다른 무엇보다 먼저.
+= 그건 지금 가져와요. 다른 무엇보다 먼저.
 GUNNEL: Socialtjänsten ringde halv sju. De har ett rum till barnen om det behövs. Men bara om, sa de, och handläggaren lät nästan lika trött som vi.
 = 사회복지 당국이 여섯 시 반에 전화했어. 필요하면 아이들 방이 있대. 하지만 필요할 때만이래. 담당자 목소리도 우리만큼 지쳐 있더라.
 STRINDBERG: ”Om.” Det minsta ordet i hela språket, och ändå det tyngsta att bära en kall morgon som den här.
@@ -65,7 +65,7 @@ STRINDBERG: ”Om.” Det minsta ordet i hela språket, och ändå det tyngsta a
 # 장면 1 — KRONOFOGDEN
 JOHAN: Klockan är åtta. Jag ringer tingsrätten nu.
 = 여덟 시야. 지금 법원에 전화할게.
-MAJA: Trettiosextusen. Det kommer in fortfarande, ungefär hundra kronor i minuten.
+MAJA: Trettiosextusen. Det kommer fortfarande in, ungefär hundra kronor i minuten.
 = 36,000. 아직 들어오고 있어, 대략 1분에 100크로나씩.
 ANTON: Sextusen kvar.
 = 6,000 남았어.
@@ -87,8 +87,8 @@ ELSA: Hela. Inte nästan hela.
 = 전부. 거의 전부가 아니라.
 GUNNEL: Hela. Fyrtiotvåtusen etthundrafemtio, med ränta och avgifter. Han skickar den exakta siffran i ett sms.
 = 전부. 이자랑 수수료 포함해서 42,150. 정확한 금액은 문자로 보내 준대.
-MAJA: Då fattas sextusen trehundrafemtio. Jag uppdaterar kalkylbladet.
-= 그럼 6,350이 모자라. 스프레드시트 업데이트할게.
+MAJA: Då fattas sextusen etthundrafemtio. Jag uppdaterar kalkylbladet.
+= 그럼 6,150이 모자라. 스프레드시트 업데이트할게.
 HANNA: God morgon. Jag heter Hanna Berg och kommer från Kronofogden.
 = 좋은 아침입니다. 저는 한나 베리이고, Kronofogden에서 왔습니다.
 ANTON: Redan? Klockan är bara tjugo över åtta.
@@ -108,7 +108,7 @@ ELSA: Ursäkta… är ni här för att kasta ut honom?
 HANNA: Jag är här för att göra mitt jobb, och ibland är det ett tungt jobb. Men det är också mitt jobb att lyssna, att kontrollera att allt har gått rätt till och att se till att ingen blir illa behandlad när det händer.
 = 제 일을 하러 왔어요. 가끔은 무거운 일이죠. 하지만 듣는 것도 제 일이에요. 모든 게 제대로 진행됐는지 확인하고, 그 순간에 누구도 함부로 대우받지 않게 하는 것까지요.
 JOHAN: Johan Ek, advokat. Vi har lämnat in en ansökan om inhibition hos tingsrätten, och en betalning till hyresvärden är på väg.
-= 요한 엑, 변호사입니다. 법원에 집행정지 신청을 내 두었고, 집주인에게 보낼 지급도 진행 중입니다.
+= 요한 엑, 변호사입니다. 법원에 집행정지 신청을 내 두었고, 집주인에게 보내는 송금도 진행 중입니다.
 HANNA: Då behöver jag antingen ett beslut från domstolen eller en återkallelse från Vårbergshem. Annars måste jag börja klockan nio.
 = 그럼 법원 결정이든 바르베리헴의 신청 철회든 둘 중 하나가 필요해요. 안 그러면 아홉 시에 시작해야 해요.
 STRINDBERG: Och om papperet kommer klockan nio och en minut?
@@ -147,14 +147,14 @@ ANTON: Åtta och fyrtio. Tjugo minuter.
 = 여덟 시 사십 분. 20분.
 HANNA: Flyttbilen har ringt. De är redan vid Vårbergs centrum.
 = 이삿짐 차한테서 전화 왔어요. 벌써 바르베리 센터에 와 있대요.
-ELSA: Hur nära är det?
-= 그게 얼마나 가까워요?
+ELSA: Hur långt bort är det?
+= 거기서 얼마나 걸려요?
 GUNNEL: Fem minuter. Om de kör lugnt.
 = 5분. 천천히 오면.
 MAJA: Trettioninetusen tvåhundra. Någon i nummer fyrtioett skickade sexhundra, utan meddelande, bara ett hjärta.
 = 39,200. 41번지 누군가가 600 보냈어. 메시지는 없고, 하트 하나만.
 STRINDBERG: Fru Nilsson på femte våningen! Hon trodde att lappen var reklam för en pizzeria och hade slängt den i soporna.
-= 5층 닐손 부인이오! 쪽지가 피자 가게 광고인 줄 알고 쓰레기통에 버렸다더군.
+= 6층 닐손 부인이오! 쪽지가 피자 가게 광고인 줄 알고 쓰레기통에 버렸다더군.
 ANTON: Två tusen niohundrafemtio kvar.
 = 2,950 남았어.
 GUNNEL: Kom igen, Vårberg. Kom igen.
@@ -172,7 +172,7 @@ HANNA: Hon har ritat grannarna. Alla står på gården, tätt intill varandra, o
 ELSA: Som nu.
 = 지금처럼요.
 BIGGAN: Elsa, ge mig dina tolvhundra ändå. Jag betalar din hyra i december, så att du inte behöver äta nudlar. Men det är ett lån, inte en gåva, och du betalar tillbaka när du har fått din första riktiga lön.
-= 엘사, 그 1,200 그래도 나 줘. 12월 네 방 월세는 내가 낼게, 라면 안 먹어도 되게. 근데 선물이 아니라 빌려주는 거야. 첫 제대로 된 월급 받으면 갚아.
+= 엘사, 그 1,200 그래도 나 줘. 12월 네 방 월세는 내가 낼게, 라면 안 먹어도 되게. 근데 선물이 아니라 빌려주는 거야. 첫 정식 월급 받으면 갚아.
 
 # 절정 — BETALT I TID
 ELSA: Okej. Jag swishar till Gunnel nu, innan jag ångrar mig.
@@ -186,11 +186,11 @@ GUNNEL: Bilen står vid grinden. Jag ser den härifrån.
 HANNA: Jag måste be dem vänta vid bilen tills jag säger till. Mer än så kan jag inte göra, tyvärr.
 = 제가 말할 때까지 차에서 기다리라고 해야겠어요. 아쉽지만 그 이상은 못 해요.
 STRINDBERG: Fröken Berg. Ni har ett hjärta under uniformen.
-= 베리 양. 제복 아래 심장이 있군요.
+= 베리 양. 제복 속에 심장이 있구려.
 HANNA: Jag har ingen uniform, bara en vanlig jacka. Och ett jobb som jag måste göra ordentligt.
 = 전 제복 없어요. 그냥 평범한 재킷이에요. 그리고 제대로 해내야 하는 일이 있고요.
 OXENSTIERNA: Det är precis vad en uniform är, mitt barn.
-= 그게 바로 제복이란 거네, 얘야.
+= 그게 바로 제복이라는 것이오, 얘야.
 MAJA: Vänta. Någon har swishat tvåtusen. Meddelandet lyder: ”Från linje 4. Förlåt, vi glömde bort det i natt.”
 = 잠깐. 누가 2,000을 보냈어. 메시지는 이래: ‘4번 노선에서. 미안, 어젯밤에 깜빡했어요.’
 GUNNEL: Kjell! Han körde nattlinjen till Hornstull, och han har aldrig någonsin kommit i tid till något annat än sina egna turer.
@@ -199,9 +199,9 @@ MAJA: Fyrtiotvåtusen fyrahundra. Det räcker. Med tvåhundrafemtio över.
 = 42,400. 충분해. 250 남아.
 ANTON: Åtta och femtiotvå. Betala nu, Maja!
 = 여덟 시 오십이 분. 지금 보내, 마야!
-MAJA: Jag betalar från Gunnels konto, eftersom insamlingen ligger där. Hon har bank-id uppe på telefonen. Klart.
+MAJA: Jag betalar från Gunnels konto, eftersom insamlingen ligger där. Hon har BankID öppet i telefonen. Klart.
 = 모금액이 거기 있으니까 군넬 계좌에서 보낼게. 휴대폰에 BankID 열려 있어. 완료.
-JOHAN: Jag ringer Lindqvist. Han ser betalningen på kontot, alla fyrtiotvåtusen etthundrafemtio, och han skickar återkallelsen till Kronofogden digitalt just nu. Han lovade att stanna kvar i telefon tills den har gått iväg.
+JOHAN: Jag ringer Lindqvist. Han ser betalningen på kontot, alla fyrtiotvåtusen etthundrafemtio, och han skickar återkallelsen till Kronofogden digitalt just nu. Han lovade att inte lägga på förrän den har gått iväg.
 = 린드크비스트한테 전화할게. 계좌에 돈 들어온 거 확인했대, 42,150 전부. 지금 바로 Kronofogden에 철회서를 전자로 보낸대. 그게 넘어갈 때까지 전화 안 끊고 있겠다고 약속했어.
 HANNA: Jag uppdaterar ärendet i systemet. Det kan ta några minuter.
 = 시스템에서 사건 기록을 새로고침할게요. 몇 분 걸릴 수 있어요.
@@ -255,7 +255,7 @@ DANIEL: Per, nu sover du. På riktigt, minst sex timmar. Sen ringer vi vårdcent
 = 페르, 이제 자요. 진짜로, 최소 여섯 시간. 그다음에 같이 진료소에 전화해서 진료 예약해요.
 PER: Ja. Men först ska jag hämta barnen.
 = 네. 근데 먼저 애들 데리러 갈게요.
-OXENSTIERNA: En god morgon. Även för en foge, tycks det.
+OXENSTIERNA: En god morgon. Även för en fogde, tycks det.
 = 좋은 아침이군. 집행관에게도 그런 듯하오.
 GUNNEL: August, skriv något i Facebookgruppen. Folk väntar, och hälften av dem har inte vågat titta på telefonen sedan halv nio.
 = 아우구스트, 페이스북 그룹에 뭐 좀 써 줘요. 다들 기다려요. 절반은 여덟 시 반부터 무서워서 휴대폰도 못 보고 있다고요.
@@ -264,5 +264,5 @@ STRINDBERG: Två ord räcker.
 ELSA: Vilka då?
 = 어떤 두 단어요?
 STRINDBERG: ”Inget nytt.” Det är den bästa nyheten som har kommit från Vårberg på mycket länge.
-= ‘새로운 일 없음.’ 바르베리에서 아주 오랜만에 나온 최고의 소식이지.
+= ‘새로운 일 없음.’ 바르베리에서 아주 오랜만에 나온 최고의 소식이오.
 NEXT: 1부 5화 — «Killen från bygget»(공사장의 청년) — 6주째 임금을 받지 못한 22세 Farid가 찾아온다. 신고하면 노동허가를 잃을까 두렵다. Anton이 컨설팅 용어로 상황을 정리하려 하고, Elsa가 통역하듯 애쓴다.
