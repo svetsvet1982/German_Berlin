@@ -3,7 +3,7 @@ EP: 1
 TITLE: Fredag med berättelser
 SUBTITLE: 금요일의 이야기 · 요한의 이야기 1, Biggan의 식탁
 META: 대사 120턴 · 난이도 B1+ · 배경: 12월 첫째 주 금요일 저녁 일곱 시, 카페 Biggans
-CAST: BIGGAN | 카페 사장 · Biggans (사무소 1층)
+CAST: BIGGAN | 카페 사장 · Biggans (건물 1층)
 CAST: JOHAN | 변호사 (M&A·규제 전문)
 CAST: DANIEL | 응급의학과 전문의
 CAST: MAJA | 공인회계사 (감사·세무)
@@ -22,9 +22,9 @@ BIGGAN: Klockan är sju och det är fredag. Tacos på bordet, datorerna avstäng
 ANTON: Tacos? Jag trodde att du lagade riktig mat på fredagar.
 = 타코? 금요일엔 제대로 된 요리를 하는 줄 알았는데.
 BIGGAN: Tacos är riktig mat, Anton. Det är svensk fredagsmat, och just nu sitter halva landet i soffan med chips och salsa. Fråga vem som helst.
-= 타코도 제대로 된 요리야, 안톤. 스웨덴식 금요일 음식이라고. 지금 이 순간에도 온 나라 절반이 칩스랑 살사 들고 소파에 앉아 있어. 아무한테나 물어봐.
-ELSA: Hemma i Kiruna åt vi renskav på fredagar, eftersom pappa tyckte att tacos var stadsmat. Men på lördagar fick vi tacos ändå.
-= 키루나 집에선 금요일에 순록 고기를 먹었어요. 아빠가 타코는 도시 음식이라고 생각하셨거든요. 그래도 토요일엔 타코를 먹었어요.
+= 타코도 제대로 된 요리야, 안톤. 스웨덴식 금요일 음식이라고. 지금 이 순간에도 온 국민 절반이 칩스랑 살사를 끼고 소파에 앉아 있어. 아무한테나 물어봐.
+ELSA: Hemma i Kiruna åt vi renskav på fredagar, eftersom mummu tyckte att tacos var stadsmat. Men på lördagar fick vi tacos ändå.
+= 키루나 집에선 금요일에 순록 고기를 먹었어요. 무무가 타코는 도시 음식이라고 생각하셨거든요. 그래도 토요일엔 타코를 먹었어요.
 DANIEL: Och kardemummabullar, som Biggan har bakat för Shirin.
 = 그리고 카다몸 번. Biggan이 쉬린을 위해 구웠어.
 REZA: Det luktar som när jag var liten. Mamma bakade samma sort varje söndag.
@@ -32,17 +32,17 @@ REZA: Det luktar som när jag var liten. Mamma bakade samma sort varje söndag.
 BIGGAN: Hon gav mig receptet en gång, på en lapp som hon hade skrivit för hand. Jag har aldrig använt det förrän i dag.
 = 언젠가 손으로 쓴 쪽지에 레시피를 적어서 나한테 줬어. 오늘 처음 써 봤어.
 MAJA: Reza, har brevet till bostadsbolaget gått iväg?
-= 레자, 주택회사에 보낼 편지 갔어요?
+= 레자, 주택회사에 보내는 편지는 나갔어요?
 REZA: I går. Johan skickade det rekommenderat, med kopia till hyresnämnden, så att ingen kan säga att de aldrig fick det.
 = 어제요. 요한이 등기로 보냈어요. 임대심판위원회에도 사본을 보내서, 아무도 못 받았다고 말할 수 없게요.
 JOHAN: Nu väntar vi. Det kan ta veckor.
 = 이제 기다리는 거야. 몇 주 걸릴 수도 있어.
 OXENSTIERNA: Myndigheter har alltid haft gott om tid. Särskilt när de har fel.
-= 관청은 늘 시간이 넉넉했지. 특히 자기들이 틀렸을 때는.
+= 관청은 늘 시간이 넉넉했소. 자기들이 틀렸을 때는 더더욱.
 LAGERLÖF: God kväll. Jag hörde att det skulle berättas historier här i kväll, och då kunde jag inte låta bli att komma.
 = 안녕하세요. 오늘 밤 여기서 이야기를 한다고 들었어요. 그러니 안 올 수가 없었죠.
 ELSA: Ursäkta… är ni Selma Lagerlöf? Från tjugokronorssedeln?
-= 실례지만… 셀마 라겔뢰프세요? 20크로나 지폐에 있던?
+= 실례지만… 셀마 라겔뢰프세요? 20크로나 지폐에 나오던?
 LAGERLÖF: Jag var på sedeln en gång, ja, med Nils Holgersson och gässen på baksidan. Nu är det Astrid Lindgren, och det tycker jag är helt rätt. Hon förtjänar det.
 = 한때 지폐에 있었죠. 네, 뒷면엔 닐스 홀게르손과 기러기들이 있었고요. 지금은 아스트리드 린드그렌이에요. 저는 그게 아주 옳다고 생각해요. 그럴 자격이 있죠.
 WÄGNER: Selma! Du kom. Jag sa ju att det fanns ett bord för oss.
@@ -55,18 +55,18 @@ DANIEL: Klokt, Anton.
 = 현명하네, 안톤.
 LAGERLÖF: Får jag sitta här, nära elementet? Värmland var aldrig så här mörkt i december, eller så har jag bara glömt hur det var.
 = 여기, 라디에이터 가까이 앉아도 될까요? 베름란드는 12월에 이렇게 어둡지 않았는데. 아니면 제가 어땠는지 잊어버린 거겠죠.
-BIGGAN: Sitt, fru Lagerlöf. Ta en taco medan de är varma.
-= 앉으세요, 라겔뢰프 부인. 따뜻할 때 타코 하나 드세요.
+BIGGAN: Sitt, fröken Lagerlöf. Ta en taco medan de är varma.
+= 앉으세요, 라겔뢰프 선생님. 따뜻할 때 타코 하나 드세요.
 LAGERLÖF: Jag har aldrig ätit en taco. Det blir en berättelse i sig.
 = 타코는 먹어 본 적이 없어요. 그것만으로도 이야깃거리가 되겠네요.
 ELSA: Man håller den med båda händerna och lutar sig fram över tallriken. Och allt ramlar ut ändå. Det är meningen.
-= 두 손으로 들고 접시 위로 몸을 숙여요. 그래도 다 쏟아져요. 그게 원래 그런 거예요.
+= 두 손으로 들고 접시 위로 몸을 숙여요. 그래도 다 쏟아져요. 원래 그런 거예요.
 LAGERLÖF: Som med de flesta berättelser.
 = 대부분의 이야기가 그렇듯이요.
 
 # 장면 1 — TACOS OCH REGLER
 BIGGAN: Okej, då tar vi reglerna för fredag, så att ingen kan säga att de inte visste. En berättar och alla andra lyssnar. Ingen tittar i telefonen, ingen går ut för att svara på mejl, och ingen avbryter för att säga att de har en bättre historia.
-= 좋아, 그럼 금요일 규칙부터 정하자. 아무도 몰랐다고 못 하게. 한 사람이 이야기하고 나머진 다 듣는다. 아무도 휴대폰 안 보고, 메일 답하러 나가지 않고, 자기가 더 좋은 이야기가 있다면서 끼어들지도 않는다.
+= 좋아, 그럼 금요일 규칙부터 짚고 가자. 아무도 몰랐다고 못 하게. 한 사람이 이야기하고 나머진 다 듣는다. 아무도 휴대폰 안 보고, 메일 답하러 나가지 않고, 자기가 더 좋은 이야기가 있다면서 끼어들지도 않는다.
 MAJA: Får man ställa frågor?
 = 질문해도 돼요?
 BIGGAN: Efteråt. Inte mitt i.
@@ -86,23 +86,23 @@ WÄGNER: Och en fjärde: att man inte ljuger.
 LAGERLÖF: Det är inte en del, Elin. Det är grunden.
 = 그건 부분이 아니야, 엘린. 그건 바탕이지.
 OXENSTIERNA: Jag ljög ofta i berättelser, det medger jag gärna. Det var för rikets bästa, och riket mådde ofta bättre av en god lögn än av en dålig sanning.
-= 난 이야기할 때 자주 거짓말을 했네. 기꺼이 인정하지. 나라를 위해서였고, 나라는 서툰 진실보다 훌륭한 거짓말 덕을 더 많이 보았네.
+= 나는 이야기할 때 자주 거짓말을 했소. 기꺼이 인정하오. 나라를 위해서였고, 나라는 서툰 진실보다 훌륭한 거짓말 덕을 더 자주 보았소.
 BIGGAN: Inte vid mitt bord, Axel.
 = 내 식탁에선 안 돼, 악셀.
 JOHAN: Okej. Jag sa att jag skulle börja.
 = 좋아. 내가 먼저 한다고 했지.
-DANIEL: Du behöver inte i kväll. Efter allt i går kan det vänta.
+DANIEL: Du behöver inte i kväll. Efter allt som hände i går kan det vänta.
 = 오늘 밤 안 해도 돼. 어제 그 일들이 있었는데, 미뤄도 괜찮아.
-JOHAN: Jo. Just därför. Om jag väntar en vecka hittar jag en ny ursäkt, och sedan en till. Annars gör jag det aldrig.
+JOHAN: Jo. Just därför. Om jag väntar en vecka hittar jag en ny ursäkt, och sedan en till. Gör jag det inte nu, gör jag det aldrig.
 = 아니. 바로 그래서 해야 해. 일주일 미루면 새 핑계를 찾을 거고, 그다음엔 또 하나 찾겠지. 지금 안 하면 절대 못 할 거야.
 ELSA: Johan… varför slutade du på din pappas byrå?
 = 요한… 왜 아버지 로펌을 그만뒀어요?
 JOHAN: Du frågade det på intervjun också, redan första dagen.
 = 면접 때도 물어봤지. 첫날부터.
 ELSA: Och du svarade: ”Det är en lång historia.” Sedan bytte du ämne och frågade om jag kunde Excel.
-= 그리고 당신은 대답했죠: ‘긴 이야기야.’ 그러고는 화제를 바꿔서 엑셀 할 줄 아냐고 물었어요.
+= 그리고 요한은 ‘긴 이야기야’라고 대답했죠. 그러고는 화제를 바꿔서 엑셀 할 줄 아냐고 물었어요.
 JOHAN: Nu har vi en hel kväll, och ingen har bråttom.
-= 이제 저녁 시간이 통째로 있고, 아무도 급하지 않네.
+= 이제 저녁 내내 시간이 있고, 급한 사람도 없어.
 MAJA: Och tacos.
 = 그리고 타코도.
 JOHAN: Ett steg i taget. Jag börjar 2015.
@@ -120,7 +120,7 @@ REZA: Det förstår jag. Man vill vara sin fars son, kosta vad det kosta vill.
 JOHAN: Precis. Och pappa var bäst i Stockholm på fastigheter. Det sa alla, från domare till mäklare.
 = 맞아요. 그리고 아버지는 스톡홀름에서 부동산 분야 최고였어요. 판사부터 중개인까지 다들 그렇게 말했죠.
 OXENSTIERNA: Och nu? Vad säger de om honom nu?
-= 그럼 지금은? 지금은 그 사람을 뭐라고 하나?
+= 그럼 지금은? 지금은 그를 두고 뭐라 하오?
 JOHAN: Samma sak. Det är det som är problemet.
 = 똑같이요. 그게 문제예요.
 
@@ -142,7 +142,7 @@ JOHAN: Ett bolag som hette Norrhem. Senare bytte det namn, och då blev det myck
 ANTON: Till Nordhem?
 = 노르드헴으로?
 JOHAN: Det vet jag inte säkert. Jag misstänker det, men en misstanke är inget bevis.
-= 확실히는 몰라. 그렇다고 의심하지만, 의심은 증거가 아니야.
+= 확실히는 몰라. 그렇게 의심은 하지만, 의심은 증거가 아니야.
 WÄGNER: Misstankar är början på varje artikel. Bevisen kommer sedan.
 = 의심은 모든 기사의 시작이죠. 증거는 나중에 와요.
 LAGERLÖF: Fortsätt. Vad hände?
@@ -163,20 +163,20 @@ DANIEL: Trettio procent av tretusen. Det är niohundra familjer.
 = 3,000세대의 30퍼센트. 900가구야.
 ELSA: Niohundra. Det är fler än alla som bor i mormors by, och då räknar jag med hundarna.
 = 900. 할머니 마을에 사는 사람 전부보다 많아요. 개까지 다 쳐도요.
-JOHAN: Genom renoveringar som höjde hyran. Det stod rakt ut: ”Höjd hyra leder till naturlig omsättning.” Ingen hade ens försökt dölja det.
-= 월세를 올리는 리노베이션으로. 노골적으로 적혀 있었어: ‘월세 인상은 자연스러운 회전으로 이어진다.’ 아무도 숨기려고조차 하지 않았어.
+JOHAN: Genom renoveringar som höjde hyran. Det stod svart på vitt: ”Höjd hyra leder till naturlig omsättning.” Ingen hade ens försökt dölja det.
+= 월세를 올리는 리노베이션으로. 버젓이 적혀 있었어: ‘월세 인상은 자연스러운 회전으로 이어진다.’ 아무도 숨기려고조차 하지 않았어.
 OXENSTIERNA: ”Naturlig.” Så kallade man också pesten på min tid.
-= ‘자연스러운.’ 내 시대엔 흑사병도 그렇게 불렀지.
+= ‘자연스러운.’ 내 시대엔 흑사병도 그렇게 불렀소.
 REZA: Som med mamma. Fast med pengar i stället för hot.
 = 어머니 때랑 같네요. 협박 대신 돈일 뿐.
 JOHAN: Ja. Det tänkte jag på hela natten i går. Det är samma metod, bara större och med bättre jurister.
-= 응. 어젯밤 내내 그 생각을 했어. 같은 방법이야. 더 크고, 변호사가 더 유능할 뿐이지.
+= 네. 어젯밤 내내 그 생각을 했어요. 같은 방법이에요. 규모가 더 크고, 변호사가 더 유능할 뿐이죠.
 
 # 절정 — DET JAG INTE SA
 LAGERLÖF: Och vad gjorde du, Johan? När du hade läst det?
 = 그래서 요한은 어떻게 했어요? 그걸 읽고 나서?
 JOHAN: Jag gick till pappa samma eftermiddag, utan att ringa först. Jag lade dokumentet på hans skrivbord och väntade på att han skulle bli lika upprörd som jag.
-= 그날 오후에 전화도 안 하고 아버지한테 갔어요. 그 문서를 책상 위에 올려놓고, 아버지도 나만큼 화를 내실 거라고 기다렸어요.
+= 그날 오후에 전화도 안 하고 아버지한테 갔어요. 그 문서를 책상 위에 올려놓고, 아버지도 저만큼 화를 내시길 기다렸어요.
 ELSA: Vad sa han?
 = 뭐라고 하셨어요?
 JOHAN: Han läste det i lugn och ro. Sedan sa han att det var lagligt. Att alla bolag har sådana planer, även om de flesta är för smarta för att skriva ner dem. Och att det inte var vårt ansvar vad klienten gjorde efteråt.
@@ -185,12 +185,12 @@ MAJA: Och var det lagligt?
 = 그리고 합법이었어?
 JOHAN: Ja. Tyvärr. Att renovera och höja hyran enligt reglerna är lagligt, även om hyresgästerna sedan inte har råd att bo kvar.
 = 응. 안타깝게도. 규칙대로 리노베이션하고 월세 올리는 건 합법이야. 세입자들이 그 뒤에 계속 살 형편이 안 되더라도.
-WICKSELL: Lagligt och rätt är två olika ord, unge man. Annars skulle språket bara behöva ett. Jag satt själv i fängelse för något som jag ansåg var rätt, så jag vet att skillnaden fungerar åt båda hållen.
-= 합법과 옳음은 서로 다른 말이네, 젊은이. 안 그러면 언어에 하나만 있으면 됐겠지. 나 자신도 옳다고 여긴 일 때문에 감옥에 갔었으니, 그 차이가 양쪽으로 작동한다는 걸 알지.
+WICKSELL: Lagligt och rätt är två olika ord, unge man. Annars skulle språket bara behöva ett. Jag satt själv i fängelse för något som jag ansåg var rätt, så jag vet att skillnaden gäller åt båda hållen.
+= 합법과 옳음은 서로 다른 말이오, 젊은이. 그렇지 않다면 언어엔 낱말 하나면 충분했을 것이오. 나 자신도 옳다고 여긴 일 때문에 감옥에 갔었으니, 그 차이가 양쪽으로 다 통한다는 걸 아오.
 ANTON: Herr Wicksell! Ni kom i alla fall.
 = 빅셀 님! 결국 오셨네요.
 WICKSELL: Jag kommer alltid när någon säger ”lagligt” i den tonen.
-= 누가 그런 말투로 ‘합법’이라고 할 때면 난 언제나 오지.
+= 누가 그런 말투로 ‘합법’이라고 하면 나는 언제나 나타나오.
 MAJA: Han kommer alltid. Det är hans enda regel.
 = 저분은 늘 와. 그게 저분의 유일한 규칙이야.
 LAGERLÖF: Och sen, Johan? Vad gjorde du?
@@ -200,7 +200,7 @@ JOHAN: Ingenting.
 ELSA: Ingenting?
 = 아무것도요?
 JOHAN: Jag gjorde klart avtalen, och jag gjorde det bra. Jag fick beröm på partnermötet och en bonus i december. För pengarna köpte jag en bostadsrätt på Kungsholmen.
-= 계약서를 마무리했어. 그것도 잘. 파트너 회의에서 칭찬을 받았고, 12월엔 보너스를 받았어. 그 돈으로 쿵스홀멘에 아파트를 샀지.
+= 계약서를 마무리했어. 그것도 잘. 파트너 회의에서 칭찬을 받았고, 12월엔 보너스를 받았어. 그 돈으로 쿵스홀멘에 조합 아파트를 샀지.
 DANIEL: Johan…
 = 요한…
 JOHAN: Det är det jag aldrig har sagt till någon. Inte till er. Inte ens till mig själv, egentligen.
@@ -230,12 +230,12 @@ JOHAN: Det är nästa fredag, Elsa.
 ELSA: Nej! Du kan inte sluta där!
 = 안 돼요! 거기서 끊으면 안 돼요!
 LAGERLÖF: Jo, det kan han. Det är så man skriver en följetong. Läsarna får vänta en hel vecka och längtar hela tiden. Det är hela poängen.
-= 아뇨, 그럴 수 있어요. 연재소설은 그렇게 쓰는 거예요. 독자들은 일주일을 꼬박 기다리면서 내내 애타 하죠. 그게 핵심이에요.
+= 아뇨, 그럴 수 있어요. 연재소설은 그렇게 쓰는 거예요. 독자들은 일주일을 꼬박 기다리면서 내내 애를 태우죠. 그게 핵심이에요.
 ANTON: En cliffhanger.
 = 클리프행어.
 MAJA: En krona.
 = 1크로나.
-ANTON: Det är en fredag! Gäller reglerna ens på fredagar?
+ANTON: Det är fredag! Gäller reglerna ens på fredagar?
 = 금요일이잖아! 금요일에도 규칙이 적용돼?
 BIGGAN: Alla regler gäller i mitt hus. Alla dagar, även på julafton.
 = 내 집에선 모든 규칙이 적용돼. 매일. 크리스마스이브에도.
@@ -244,8 +244,8 @@ DANIEL: Johan. Tack för att du berättade, på riktigt.
 JOHAN: Det känns konstigt. Som att ha lagt ner något tungt som man har burit i flera år utan att märka det. Men det ligger fortfarande på bordet, mitt bland tacosen, och alla kan se det.
 = 이상한 느낌이야. 몇 년 동안 지고 다니면서도 몰랐던 무거운 걸 내려놓은 것 같아. 근데 그게 아직 식탁 위에, 타코들 한가운데 놓여 있고, 다들 그걸 볼 수 있어.
 OXENSTIERNA: Bättre på bordet än i bröstet, herr advokat.
-= 가슴속보다는 식탁 위가 낫지, 변호사 양반.
-REZA: Johan, du ska träffa din pappa?
+= 가슴속보다는 식탁 위가 낫소, 변호사 양반.
+REZA: Johan, ska du träffa din pappa?
 = 요한, 아버지 만날 거예요?
 JOHAN: På måndag, på hans byrå. Jag har frågor om 2007 och om 2015, och den här gången tänker jag inte gå därifrån förrän jag har ställt dem alla.
 = 월요일에, 아버지 사무소에서요. 2007년과 2015년에 대해 물어볼 게 있어요. 이번엔 전부 다 물어보기 전엔 거기서 나오지 않을 거예요.
@@ -264,5 +264,5 @@ BIGGAN: Dina skor är bra nog för vem som helst, gumman. De har gått hela väg
 LAGERLÖF: Det här var en god början. Hur det var och vad som hände har vi hört i kväll, och det var inte lätt att berätta. Betydelsen kommer sen, ofta när man minst väntar sig den. Det gör den alltid.
 = 좋은 시작이었어요. 어땠는지, 무슨 일이 있었는지는 오늘 밤 들었고, 그걸 이야기하기는 쉽지 않았죠. 의미는 나중에 와요. 대개 가장 기대하지 않을 때요. 언제나 그렇죠.
 ELSA: Nästa fredag. Varför han gick.
-= 다음 금요일. 그가 떠난 이유.
+= 다음 금요일. 요한이 떠난 이유.
 NEXT: 2부 2화 — «Pappas byrå»(아빠의 로펌) — Johan이 Elsa와 함께 아버지 Gustaf를 찾아가 2007년 서류를 묻는다. «Det var lagligt då.» 주택회사가 정정 요청을 받아들이지만, 아버지 쪽은 일부 문서를 내주지 않는다. 금요일, Johan이 로펌을 떠난 진짜 이유를 이야기한다.
