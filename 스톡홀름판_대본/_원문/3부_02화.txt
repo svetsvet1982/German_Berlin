@@ -11,9 +11,9 @@ CAST: ANTON | 전략 컨설턴트 (반일 복귀)
 CAST: ELSA | 신입 인턴 (키루나 출신)
 CAST: WICKSELL | 부활한 경제학자 (1851–1926)
 CAST: INGRID | 전 Saltsjöbanken 컴플라이언스 책임자
-CAST: ROLF | 에스킬스투나의 연금 생활자 · 30개 회사의 명의 이사 · 72세 (가상)
+CAST: ROLF | 에스킬스투나의 연금 생활자 · 31개 회사의 명의 이사 · 72세 (가상)
 CAST: GUNNEL | 전 SL 버스기사 노조 대표 · Vårberg 주민 (가상)
-NOTE: ※ 스웨덴의 주식회사는 매년 연간 보고서(årsredovisning)를 회사등기소에 내야 하고, 누구나 그것을 볼 수 있습니다. Maja와 Ingrid가 바르베리의 서른 개 회사 보고서를 읽자 패턴이 보입니다: 월세 수입은 많은데 이익은 거의 없습니다. 같은 그룹의 모회사에서 높은 이자로 돈을 빌린 것처럼 만들어(koncerninterna lån), 이익을 이자로 해외에 보내는 방식입니다. 이런 이자 공제를 막는 규정이 있지만 빈틈도 있습니다. 서른 개 회사의 이사로 이름이 올라 있는 사람은 에스킬스투나의 72세 연금 생활자 Rolf. 그는 자기가 무엇에 서명했는지 모릅니다. 문법 초점: 관계절(som, där, vars)과 수동태. 표현 초점: årsredovisning, ränta, koncern, styrelseledamot, målvakt.
+NOTE: ※ 스웨덴의 주식회사는 매년 연간 보고서(årsredovisning)를 회사등기소에 내야 하고, 누구나 그것을 볼 수 있습니다. Maja와 Ingrid가 바르베리의 서른 개 회사 보고서를 읽자 패턴이 보입니다: 월세 수입은 많은데 이익은 거의 없습니다. 같은 그룹의 모회사에서 높은 이자로 돈을 빌린 것처럼 만들어(koncerninterna lån), 이익을 이자로 해외에 보내는 방식입니다. 이런 이자 공제를 막는 규정이 있지만 빈틈도 있습니다. 서른 개 회사 모두의 이사로 이름이 올라 있는 사람은 에스킬스투나의 72세 연금 생활자 Rolf. 그는 자기가 무엇에 서명했는지 모릅니다. 문법 초점: 관계절(som, där, vars)과 수동태. 표현 초점: årsredovisning, ränta, koncern, styrelseledamot, målvakt.
 
 # 도입 — TRETTIO ÅRSREDOVISNINGAR
 BIGGAN: Ni har suttit här sedan sex i morse, Maja och Ingrid, och ni har druckit nio koppar var. Jag borde ta betalt per timme i stället för per kopp.
@@ -42,13 +42,13 @@ ANTON: En mall. Jag har gjort sådana åt kunder, to be honest. Jag skäms lite.
 = 양식. 솔직히 말하면, 나 고객들한테 그런 거 만들어 줬어. 좀 부끄럽네.
 ELSA: Vad står det i dem, då?
 = 그럼 거기 뭐라고 적혀 있어요?
-MAJA: Ta Vårberg Fastighet 7 AB. Ett hus med tjugo lägenheter. Hyresintäkter förra året: två komma fyra miljoner kronor.
-= 바르베리 부동산 7 AB를 봐. 스무 세대짜리 건물 하나. 작년 임대 수입: 240만 크로나.
+MAJA: Ta Vårberg Fastighet 7 AB. Ett hus med tjugo lägenheter. Hyresintäkter 2025: två komma fyra miljoner kronor.
+= 바르베리 부동산 7 AB를 봐. 스무 세대짜리 건물 하나. 2025년 임대 수입: 240만 크로나.
 ELSA: Det är mycket pengar för ett hus.
 = 건물 하나치고 큰돈이네요.
-MAJA: Och vinst efter skatt: noll. Exakt noll, nästan på kronan, år efter år. Det klarar inget normalt bolag ens om det försöker.
-= 그리고 세후 이익: 0. 정확히 0, 거의 1크로나 단위까지, 해마다. 정상적인 회사라면 일부러 하려 해도 못 해.
-WICKSELL: Ett bolag som tjänar två miljoner och ändå inte tjänar någonting. Det är inte ekonomi, mina vänner. Det är konst, och av det slag som borde hänga på Nationalmuseum.
+MAJA: Och vinst efter skatt: noll. I stort sett på kronan när, år efter år. Det klarar inget normalt bolag ens om det försöker.
+= 그리고 세후 이익: 0. 거의 1크로나도 안 틀리고, 해마다. 정상적인 회사라면 일부러 하려 해도 못 해.
+WICKSELL: Ett bolag som tjänar två miljoner och ändå inte tjänar någonting. Det är inte ekonomi, mina vänner. Det är konst – och av det slaget som borde hänga på Nationalmuseum.
 = 200만을 벌면서도 아무것도 안 버는 회사라. 이보게들, 그건 경제가 아니라 예술이네. 국립미술관에 걸려야 할 그런 종류의 예술.
 JOHAN: Var tar pengarna vägen, om de inte blir vinst?
 = 이익이 안 된다면 돈은 어디로 가?
@@ -74,18 +74,18 @@ INGRID: Och tar ränta. Nio procent.
 = 그리고 이자를 받죠. 9퍼센트.
 ANTON: Nio procent? Bankerna tar fyra, och då har de ändå huset som säkerhet.
 = 9퍼센트? 은행은 4퍼센트 받는데. 그것도 건물을 담보로 잡고서.
-MAJA: Exakt. Nio procent på femton miljoner blir en komma tre fem miljoner om året i ränta, och varje krona går till mamman. Hyresgästerna i Vårberg betalar alltså mammans ränta varje gång de betalar hyran.
+MAJA: Exakt. Nio procent på femton miljoner blir en miljon trehundrafemtiotusen om året i ränta, och varje krona går till mamman. Hyresgästerna i Vårberg betalar alltså mammans ränta varje gång de betalar hyran.
 = 정확해. 1,500만에 9퍼센트면 1년에 이자로 135만이야. 그리고 한 푼도 빠짐없이 엄마한테 가. 그러니까 바르베리 세입자들은 월세를 낼 때마다 엄마의 이자를 내고 있는 거야.
 JOHAN: Och räntan är en kostnad för bolaget i Vårberg, vilket innebär att vinsten blir mindre. Och när vinsten blir mindre, blir skatten också mindre.
 = 그리고 그 이자는 바르베리 회사엔 비용이지. 그 말은 이익이 줄어든다는 거야. 그리고 이익이 줄면 세금도 줄어.
 WICKSELL: Och mamman? Betalar hon skatt på räntan hon får?
-= 그럼 엄마는? 받은 이자에 세금을 내나?
+= 그럼 엄마는? 받은 이자에 세금을 내는가?
 INGRID: Mamman skickar den vidare till Norrhem Holding på Cypern, som i sin tur har lånat ut pengar till mamman, med ännu högre ränta. Det som ser ut som en intäkt i Stockholm blir alltså en kostnad igen, och vinsten hamnar till slut där skatten är lägst.
 = 엄마는 그걸 키프로스의 노르헴 홀딩으로 또 보내요. 거기서도 엄마한테 돈을 빌려줬거든요, 이자를 더 높게 해서. 그러니까 스톡홀름에서 수입처럼 보이는 게 다시 비용이 되고, 이익은 결국 세금이 제일 낮은 곳에 떨어지는 거죠.
-ELSA: Så pengarna reser från Vårberg till Södermalm och vidare till Cypern. Som ränta.
-= 그럼 돈이 바르베리에서 쇠데르말름으로, 또 키프로스로 여행하는 거네요. 이자로.
-WICKSELL: Räntan som reser! Det är min gamla specialitet. Jag skrev om räntan i hela mitt liv, om den naturliga räntan och om vad som händer när bankernas ränta avviker från den. Men aldrig, inte en enda gång, om räntor som reser till öar i Medelhavet.
-= 여행하는 이자라! 내 오랜 전문 분야네. 평생 이자에 대해 썼지. 자연 이자율에 대해, 그리고 은행 이자가 거기서 벗어나면 무슨 일이 생기는지에 대해. 근데 지중해 섬으로 여행하는 이자에 대해선 단 한 번도 안 썼어.
+ELSA: Så pengarna reser från Vårberg till moderbolaget och vidare till Cypern. Som ränta.
+= 그럼 돈이 바르베리에서 모회사로, 또 키프로스로 여행하는 거네요. 이자로.
+WICKSELL: Räntan som reser! Det är min gamla specialitet. Jag skrev om räntan hela livet, om den naturliga räntan och om vad som händer när bankernas ränta avviker från den. Men aldrig, inte en enda gång, om räntor som reser till en ö i Medelhavet.
+= 여행하는 이자라! 내 오랜 전문 분야네. 평생 이자에 대해 썼지. 자연 이자율에 대해, 그리고 은행 이자가 거기서 벗어나면 무슨 일이 생기는지에 대해. 하지만 지중해 섬으로 여행하는 이자에 대해선 단 한 번도 써 본 적이 없네.
 BIGGAN: Mina räntor reser bara till Handelsbanken på Götgatan.
 = 내 이자는 예트가탄의 한델스방켄까지만 여행해.
 DANIEL: Men är det olagligt, eller bara omoraliskt?
@@ -93,21 +93,21 @@ DANIEL: Men är det olagligt, eller bara omoraliskt?
 JOHAN: Det finns regler mot det. Sedan 2019 får man inte dra av hur mycket ränta som helst, utan avdraget begränsas till en viss andel av resultatet. Men det finns undantag, och skickliga jurister hittar dem. Det är vad de får betalt för.
 = 그걸 막는 규정이 있어. 2019년부터는 이자를 무한정 공제할 수 없고, 공제가 이익의 일정 비율로 제한돼. 근데 예외가 있지. 그리고 능숙한 법률가들은 그걸 찾아내. 그게 그 사람들이 돈 받는 이유야.
 ELSA: Skickliga jurister. Som din pappa?
-= 능숙한 법률가들. 아버지 같은?
+= 능숙한 법률가들. 아버지 같은 분이요?
 JOHAN: Som min pappa. Och som jag, en gång. Jag ritade själv sådana strukturer när jag var ny på byrån, och jag tyckte att de var eleganta.
 = 우리 아버지 같은. 그리고 나 같은, 한때는. 사무소 신입 때 나도 그런 구조를 직접 짰어. 그리고 그게 우아하다고 생각했지.
-MAJA: Och sen renoveringarna. Fyrahundratusen förra året. Bara för det här huset.
-= 그리고 리노베이션. 작년에 40만. 이 건물 하나만.
+MAJA: Och sen renoveringarna. Fyrahundratusen år 2025. Bara för det här huset.
+= 그리고 리노베이션. 2025년에 40만. 이 건물 하나만.
 ANTON: Vilka renoveringar, exakt?
 = 정확히 무슨 리노베이션?
-MAJA: ”Underhåll och standardhöjande åtgärder.” Utförda av… Lundgrens Bygg och Städ AB.
-= ‘유지보수 및 표준 상향 조치.’ 시공: … 룬드그렌 건설·청소 AB.
+MAJA: ”Underhåll och standardhöjande åtgärder.” Utförda av… Lundgrens Bygg & Städ AB.
+= ‘유지보수 및 표준 상향 공사.’ 시공: … 룬드그렌 건설·청소 AB.
 ELSA: Lundgren! Farids Lundgren!
 = 룬드그렌! 파리드의 룬드그렌!
 JOHAN: Det är samma bolag i alla trettio årsredovisningar?
 = 서른 개 보고서 전부에 같은 회사야?
-MAJA: Alla trettio. Lundgren har renoverat Vårberg för tolv miljoner på tre år. Det skulle räcka till nya kök i vartenda hus, om pengarna verkligen hade gått dit.
-= 서른 개 전부. 룬드그렌이 3년 동안 바르베리를 1,200만어치 리노베이션했어. 돈이 정말 거기 쓰였다면 건물마다 부엌을 새로 다 들일 수 있는 금액이야.
+MAJA: Alla trettio. Lundgren har renoverat Vårberg för tolv miljoner på tre år. Det skulle räcka till nya tvättstugor i vartenda hus, om pengarna verkligen hade gått dit.
+= 서른 개 전부. 룬드그렌이 3년 동안 바르베리를 1,200만어치 리노베이션했어. 돈이 정말 거기 쓰였다면 건물마다 세탁실을 새로 들일 수 있는 금액이야.
 GUNNEL: Tolv miljoner? Jag bor i Vårberg. Det enda som har renoverats är tvättstugan, och den är fortfarande trasig. Maskin nummer två har haft en lapp på sig sedan i höstas.
 = 1,200만? 나 바르베리에 살아. 리노베이션된 건 세탁실뿐이야. 그리고 그것도 아직 고장 나 있어. 2번 세탁기엔 지난가을부터 쪽지가 붙어 있다고.
 ELSA: Gunnel! När kom du hit?
@@ -134,24 +134,24 @@ ELSA: Och jag. Jag har adressen, från Skatteverkets folkbokföring. Det tog fem
 = 그리고 저도요. 주소 있어요, 국세청 주민등록에서요. 알아내는 데 5분 걸렸어요.
 INGRID: Jag stannar här. Om han känner igen mitt namn från banken blir han rädd, och en rädd människa berättar ingenting.
 = 난 여기 남을게요. 은행에서 내 이름을 들어 봤다면 겁을 먹을 거고, 겁먹은 사람은 아무 얘기도 안 하거든요.
-MAJA: Och jag. Vi har tjugotre årsredovisningar kvar.
-= 그리고 나도. 연간 보고서가 스물세 개 남았어.
+MAJA: Och jag. Vi har tjugotre äldre årsredovisningar kvar.
+= 그리고 나도. 예전 연도 연간 보고서가 스물세 개 남았어.
 ELSA: Vad vackert det är. Snö på åkrarna så långt man kan se, och Mälaren är frusen ända ut till öarna.
 = 정말 예뻐요. 눈 닿는 데까지 들판에 눈이 덮였고, 멜라렌 호수가 섬들까지 꽁꽁 얼었어요.
 ANTON: Jag har inte tittat ut genom ett tågfönster på sju år. Jag har alltid haft datorn uppe och en presentation som skulle vara klar innan vi kom fram.
 = 7년 동안 기차 창밖을 본 적이 없어. 늘 노트북을 열어 놓고, 도착하기 전에 끝내야 할 프레젠테이션을 붙들고 있었거든.
 DANIEL: Och nu?
 = 그럼 지금은?
-ANTON: Nu räknar jag kor. Fyrtio hittills.
-= 지금은 소를 세. 지금까지 마흔 마리.
+ANTON: Nu räknar jag kråkor. Fyrtio hittills.
+= 지금은 까마귀를 세. 지금까지 마흔 마리.
 ELSA: Det är ju Majas jobb att räkna.
 = 세는 건 마야 일이잖아요.
-ANTON: Maja räknar pengar. Jag räknar kor. Det är en arbetsfördelning. Very efficient.
-= 마야는 돈을 세고. 나는 소를 세. 분업이지. 아주 효율적이야.
+ANTON: Maja räknar pengar. Jag räknar kråkor. Det kallas arbetsfördelning. Very efficient.
+= 마야는 돈을 세고. 나는 까마귀를 세. 분업이지. 아주 효율적이야.
 JOHAN: Här är det. Ett hyreshus från sjuttiotalet, som alla andra på gatan. Tredje våningen.
-= 여기야. 이 거리의 다른 집들처럼 70년대 임대 아파트. 3층.
+= 여기야. 이 거리의 다른 건물들처럼 70년대 임대 아파트야. 4층.
 ROLF: Ja? Vem är det?
-= 네? 누구세요?
+= 예? 누구시오?
 JOHAN: Hej. Johan Ek, advokat från Stockholm. Vi vill bara prata en stund om några bolag, ingenting annat. Ni behöver inte vara orolig.
 = 안녕하세요. 요한 엑, 스톡홀름에서 온 변호사입니다. 회사 몇 개에 대해 잠깐 얘기만 하고 싶어요, 다른 건 없어요. 걱정하지 않으셔도 됩니다.
 ROLF: Bolag? Jag har inga bolag. Jag är pensionär. Jag var svetsare på Volvo i fyrtio år, och det enda jag någonsin har ägt är en gammal Volvo Amazon.
@@ -159,51 +159,51 @@ ROLF: Bolag? Jag har inga bolag. Jag är pensionär. Jag var svetsare på Volvo 
 ELSA: Ni sitter i styrelsen för trettioen bolag, herr Ahlström.
 = 회사 서른한 개의 이사로 계세요, 알스트룀 씨.
 ROLF: Trettioen? Nej. Det… Kom in. Det är kallt i trappan.
-= 서른하나? 아니오. 그건… 들어오시오. 계단은 추우니.
+= 서른하나? 아니, 그건… 들어오시오. 계단은 추우니.
 
 # 절정 — ROLF
 ROLF: Kaffe? Jag har bara pulverkaffe, tyvärr. Min fru köpte alltid riktigt kaffe, och hon skulle ha skämts om hon hade sett mig bjuda gäster på det här. Hon dog för fyra år sedan.
-= 커피? 미안하지만 인스턴트밖에 없소. 집사람은 늘 진짜 커피를 샀지. 내가 손님한테 이걸 내놓는 걸 봤다면 창피해했을 거요. 4년 전에 죽었소.
+= 커피? 미안하지만 인스턴트밖에 없소. 집사람은 늘 진짜 커피를 샀지. 내가 손님한테 이걸 내놓는 걸 봤다면 창피해했을 거요. 4년 전에 세상을 떴소.
 DANIEL: Pulverkaffe är bra. Jag dricker det på nattpassen, klockan tre, när automaten på akuten har gått sönder igen.
-= 인스턴트 커피 좋아요. 야간 근무 때, 새벽 세 시에 응급실 자판기가 또 고장 나면 마셔요.
+= 인스턴트커피도 좋아요. 야간 근무 때, 새벽 세 시에 응급실 자판기가 또 고장 나면 마셔요.
 ELSA: Herr Ahlström, hur blev ni styrelseledamot?
 = 알스트룀 씨, 어떻게 이사가 되셨어요?
 ROLF: En annons. På nätet. ”Extrainkomst för seniorer. Fem tusen kronor i månaden. Enkla administrativa uppdrag. Inga förkunskaper krävs.” Det lät som något för mig.
 = 광고요. 인터넷에. ‘시니어 부수입. 월 5,000크로나. 간단한 행정 업무. 사전 지식 불필요.’ 나한테 딱 맞는 일 같았소.
 JOHAN: Och vad bestod uppdragen av, mer exakt?
 = 그래서 그 업무는 정확히 뭐였어요?
-ROLF: Att skriva under. Papper kom med posten varje månad, med ett svarskuvert som redan hade frimärke. Jag skrev under där det fanns ett kryss och skickade tillbaka samma dag. Några dagar senare kom fem tusen på kontot, varje gång.
+ROLF: Att skriva under. Papper kom med posten varje månad, med ett svarskuvert som redan hade frimärke på. Jag skrev under där det fanns ett kryss och skickade tillbaka dem samma dag. Några dagar senare kom fem tusen på kontot, varje gång.
 = 서명하는 거요. 매달 서류가 우편으로 왔소, 우표가 이미 붙은 회신 봉투랑 같이. 가위표가 있는 데 서명해서 그날로 돌려보냈지. 며칠 뒤엔 5,000이 계좌로 들어왔소, 매번.
 ANTON: Läste ni papperen?
 = 서류는 읽으셨어요?
 ROLF: Jag läste det första. Det var på trettio sidor, fullt av ord som jag inte förstod: ”firmateckning”, ”ansvarsfrihet”, ”koncernbidrag”. Sen slutade jag läsa.
 = 첫 번째는 읽었소. 서른 장이었는데, 모르는 말로 가득했지. ‘회사 대표 서명권’, ‘책임 면제’, ‘그룹 내 기여금’. 그 뒤로는 읽기를 그만뒀소.
 ELSA: Som Leyla. Små bokstäver. Mycket text.
-= 레일라처럼요. 작은 글씨. 많은 글.
-ROLF: Jag trodde att det var… jag vet inte. Ett vanligt jobb, som att sitta i en förening. Pensionen är elva tusen i månaden. Med fem tusen till kunde jag betala hyran utan att ligga vaken om nätterna, och köpa riktigt kaffe ibland.
+= 레일라처럼요. 글자는 작고, 글은 많고.
+ROLF: Jag trodde att det var… jag vet inte. Ett vanligt jobb, som att sitta i styrelsen för en förening. Pensionen är elva tusen i månaden. Med fem tusen till kunde jag betala hyran utan att ligga vaken om nätterna, och köpa riktigt kaffe ibland.
 = 난 그게… 모르겠소. 평범한 일인 줄 알았지, 무슨 협회 임원 하는 것처럼. 연금이 한 달에 1만 1천이오. 5천이 더 있으면 밤잠 설치지 않고 월세를 내고, 가끔 진짜 커피도 살 수 있었소.
 DANIEL: Har ni barn, herr Ahlström? Någon som bor i närheten?
 = 자녀분은 있으세요, 알스트룀 씨? 근처에 사는 분이라도?
-ROLF: En son. I Australien, på andra sidan jorden. Han ringer på julen, och ibland på min födelsedag, om han kommer ihåg den.
+ROLF: En son. I Australien, på andra sidan jorden. Han ringer till jul, och ibland på min födelsedag, om han kommer ihåg den.
 = 아들 하나. 호주에, 지구 반대편에. 크리스마스에 전화하고, 가끔 내 생일에도 하지, 기억하면.
 ELSA: Vet han om bolagen?
 = 아드님은 그 회사들 알아요?
 ROLF: Han vet inte ens att jag har en dator.
 = 내가 컴퓨터 있는 것도 모르오.
 JOHAN: Herr Ahlström, jag måste säga det rakt ut. Ett av bolagen där ni sitter i styrelsen har tagit emot pengar från ett bedrägeri, pengar som har tagits från en åttioettårig änka.
-= 알스트룀 씨, 솔직하게 말씀드려야겠어요. 당신이 이사로 있는 회사 하나가 사기로 생긴 돈을 받았어요. 여든한 살 미망인한테서 빼앗은 돈이요.
+= 알스트룀 씨, 솔직하게 말씀드려야겠어요. 알스트룀 씨가 이사로 계신 회사 하나가 사기로 생긴 돈을 받았어요. 여든한 살 미망인한테서 빼앗은 돈이요.
 ROLF: Nej… Nej. Det kan inte… Jag har aldrig lurat någon. Aldrig.
 = 아니… 아니오. 그럴 리가… 난 누굴 속인 적이 없소. 절대로.
-ELSA: Vi vet det. Det är ni som har blivit lurad, precis som Noel och Ulla-Britt. Någon har använt ert namn just för att det är ett ärligt namn.
-= 알아요. 속은 건 당신이에요, 노엘이랑 울라브리트 할머니처럼요. 누군가 당신 이름을 쓴 건, 그게 정직한 이름이기 때문이에요.
-ROLF: Vem är de?
-= 그게 누구요?
+ELSA: Det vet vi. Det är ni som har blivit lurad, precis som Noel och Ulla-Britt. Någon har använt ert namn just för att det är ett ärligt namn.
+= 알아요. 속은 건 알스트룀 씨예요, 노엘이랑 울라브리트 할머니처럼요. 누군가 당신 이름을 쓴 건, 그게 정직한 이름이기 때문이에요.
+ROLF: Vilka är det?
+= 그 사람들은 누구요?
 ELSA: Människor som också fick höra att det var enkelt, och att de inte behövde förstå allt.
 = ‘간단하다’, ‘다 이해할 필요는 없다’는 말을 똑같이 들었던 사람들이요.
 ROLF: Kommer jag att få problem? Med polisen?
-= 내가 문제가 생기겠소? 경찰이랑?
+= 내가 곤란해지겠소? 경찰 일로?
 JOHAN: Som styrelseledamot har man ett ansvar, även om man aldrig har läst ett enda papper. Det kan bli problem, det tänker jag inte sticka under stol med. Men om ni avgår nu och berättar för polisen vad ni vet, blir det mycket lättare, både för er och för utredningen.
-= 이사는 책임이 있어요, 서류를 한 장도 안 읽었더라도요. 문제가 될 수 있어요, 그걸 숨기진 않겠습니다. 하지만 지금 사임하고 아는 걸 경찰에 말하면, 훨씬 수월해질 거예요. 당신한테도, 수사에도요.
+= 이사는 책임이 있어요, 서류를 한 장도 안 읽었더라도요. 문제가 될 수 있어요, 그걸 숨기진 않겠습니다. 하지만 지금 사임하고 아는 걸 경찰에 말하면, 훨씬 수월해질 거예요. 알스트룀 씨한테도, 수사에도요.
 ROLF: Avgå? Hur gör man det?
 = 사임? 그건 어떻게 하는 거요?
 JOHAN: Man skickar en anmälan till Bolagsverket. Det är en sida, och den fylls i på några minuter. Jag kan hjälpa er med det.
@@ -216,7 +216,7 @@ ROLF: Jag mår som en man som just har fått veta att han är trettioen bolag.
 = 자기가 회사 서른한 개라는 걸 방금 안 남자의 기분이오.
 ELSA: Vem skickade papperen? Och vart skickade ni tillbaka dem?
 = 서류는 누가 보냈어요? 그리고 어디로 돌려보내셨어요?
-ROLF: Alltid samma adress, och samma namn längst ner i brevet. Vänta lite. Jag har kuverten kvar i en låda i sovrummet. Min fru lärde mig att spara allt som kommer med posten, för man vet aldrig när man behöver det.
+ROLF: Alltid samma adress, och samma namn längst ner i brevet. Vänta lite. Jag har kuverten kvar i en låda i sovrummet. Min fru lärde mig att spara allt som kommer med posten, för man vet aldrig när man kan behöva det.
 = 늘 같은 주소, 그리고 편지 맨 아래엔 같은 이름. 잠깐만. 침실 서랍에 봉투들이 남아 있소. 집사람이 우편으로 오는 건 다 모아 두라고 가르쳤지. 언제 필요할지 모르니까.
 ANTON: De klokaste människorna sparar allt. Always.
 = 제일 현명한 사람들은 다 모아 둬요. 언제나.
@@ -226,7 +226,7 @@ ELSA: Det har jag sagt hela veckan, men ingen lyssnar på praktikanten.
 # 마무리 — ETT NAMN TILL
 ROLF: Här. ”Nordhem Holding AB. Att: C-A Rehnberg. Strandvägen.”
 = 여기. ‘노르드헴 홀딩 AB. 수신: C-A 렌베리. 스트란드베겐.’
-JOHAN: Strandvägen. Samma gata som pappas byrå. Några hundra meter mellan dem, högst.
+JOHAN: Strandvägen. Samma gata som pappas byrå. Högst några hundra meter emellan.
 = 스트란드베겐. 아버지 사무소랑 같은 거리야. 기껏해야 몇백 미터 떨어져 있어.
 ELSA: Vem är C-A Rehnberg?
 = C-A 렌베리가 누구예요?
@@ -243,7 +243,7 @@ JOHAN: Ja, tack. Vi tar väl hand om dem. Och vi skriver avgångsanmälan i dag,
 ROLF: Min fru hade blivit arg. Hon sa alltid: ”Rolf, läs innan du skriver.” Det sa hon redan när jag köpte bilen.
 = 집사람이 화냈을 거요. 늘 그랬지: ‘롤프, 쓰기 전에 읽어.’ 차 살 때부터 그 말을 했소.
 ELSA: Det är en regel hos oss också.
-= 우리 쪽에도 그런 규칙이 있어요.
+= 저희한테도 그런 규칙이 있어요.
 DANIEL: Herr Ahlström, har ni någon som kommer och hälsar på? Här i Eskilstuna?
 = 알스트룀 씨, 여기 에스킬스투나에 찾아오는 사람이 있어요?
 ROLF: Nej. Inte sedan Margareta dog. Då slutade telefonen ringa.
@@ -254,7 +254,7 @@ ROLF: Riktigt kaffe?
 = 진짜 커피요?
 DANIEL: Det får ni ta reda på.
 = 그건 직접 알아보세요.
-ROLF: Då går jag på tisdag. Och jag tar med en egen burk, för säkerhets skull.
+ROLF: Då går jag på tisdag. Och jag tar med min egen burk, för säkerhets skull.
 = 그럼 화요일에 가 보겠소. 그리고 만일을 위해 내 커피 통을 들고 가지.
 GUNNEL: Johan! Är ni kvar i Eskilstuna? Ring mig när ni kan. Det är bråttom.
 = 요한! 아직 에스킬스투나야? 되는 대로 전화 줘. 급해.
@@ -262,6 +262,6 @@ JOHAN: Gunnel, vi är på tåget hem. Vad har hänt?
 = 군넬, 집에 가는 기차 안이에요. 무슨 일이에요?
 GUNNEL: Brev. I alla brevlådor i Vårberg, sexhundra lägenheter, samma kväll. Från Nordhem. ”Information om kommande renovering.” Grannarna ringer mig en efter en, och ingen förstår vad det betyder för hyran.
 = 편지. 바르베리 모든 우편함에, 600세대에, 같은 날 저녁에. 노르드헴에서. ‘향후 리노베이션 안내.’ 이웃들이 하나둘 나한테 전화하는데, 그게 월세에 무슨 뜻인지 아무도 몰라.
-ANTON: De har hört att någon följer pengarna. Så de flyttar sig snabbare, innan vi hinner ikapp.
-= 누가 돈을 따라가고 있다는 걸 들었나 봐. 그래서 우리가 따라잡기 전에 더 빨리 움직이는 거야.
+ANTON: De har hört att någon följer pengarna. Så nu skyndar de sig, innan vi hinner ikapp.
+= 누가 돈을 따라가고 있다는 걸 들었나 봐. 그래서 우리가 따라잡기 전에 서두르는 거야.
 NEXT: 3부 3화 — «Hela Vårberg»(바르베리 전체) — Nordhem이 Vårberg 600세대에 일괄 리노베이션을 통지한다. 예정된 월세 인상은 최대 60퍼센트. Gunnel과 1부의 Per Jansson이 세입자 모임을 만든다.
