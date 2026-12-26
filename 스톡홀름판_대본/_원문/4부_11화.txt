@@ -2,7 +2,7 @@ PART: 4
 EP: 11
 TITLE: Slutpläderingen
 SUBTITLE: 최후 변론 · 재판 11, 지방법원과 카페 Biggans
-META: 대사 120턴 · 난이도 B2 · 배경: 8월 넷째 주 목요일, 공판 마지막 날의 지방법원과 그날 밤의 카페 Biggans
+META: 대사 120턴 · 난이도 B2 · 배경: 8월 셋째 주 목요일, 공판 마지막 날의 지방법원과 그날 밤의 카페 Biggans
 CAST: BIGGAN | 카페 사장 · Biggans (건물 1층)
 CAST: JOHAN | 변호사 (방청)
 CAST: DANIEL | 응급의학과 전문의
@@ -22,7 +22,7 @@ NOTE: ※ 공판의 마지막에는 검사와 변호인이 각자 사건 전체�
 ELSA: Sista dagen. Efter tolv veckor i rättssalen har jag fyllt sju anteckningsblock, och jag har fortfarande inte förstått varför alla säger ”rätten” i stället för ”domaren”.
 = 마지막 날. 법정에서 12주를 보내면서 수첩을 일곱 권 채웠는데, 왜 다들 ‘판사님’ 대신 ‘재판부’라고 하는지 아직도 모르겠어요.
 ANTON: Sju. Som Majas tallrikar.
-= 일곱. 마야 접시처럼.
+= 일곱. 마야네 접시처럼.
 MAJA: Jag har köpt en åttonde tallrik. I juli. För gäster. Den är inte likadan som de andra, men det gör ingenting.
 = 나 여덟 번째 접시 샀어. 7월에. 손님용으로. 다른 것들이랑 똑같진 않지만, 상관없어.
 DANIEL: Maja har gäster nu?
@@ -41,16 +41,16 @@ MAJA: Kan vi prata om pläderingar i stället? Det är ju därför vi är här.
 = 대신 최후 변론 얘기하면 안 될까? 그것 때문에 여기 온 거잖아.
 INGRID: Lovisa börjar klockan nio. Sedan kommer försvararna, fem stycken, och alla vill säga allt en gång till. Det kommer att ta hela dagen.
 = 로비사가 아홉 시에 시작해요. 그다음엔 변호인들인데, 다섯 명이고, 다들 모든 걸 한 번 더 말하고 싶어 할 거예요. 하루 종일 걸릴 거예요.
-BIGGAN: Då har jag tagit med lunch. För tio. Köttbullar, potatissallad och kanelbullar till eftermiddagen, eftersom ingen kan tänka klart på tom mage.
-= 그럼 점심 싸 왔어. 열 명분. 미트볼, 감자 샐러드, 그리고 오후엔 시나몬번. 빈속으론 아무도 제대로 생각 못 하니까.
-JOHAN: Och domen meddelas om två veckor, den tredje september. Skriftligt. Ingen kommer att få veta något i dag, hur bra pläderingarna än är.
-= 그리고 판결은 2주 뒤, 9월 3일에 선고돼. 서면으로. 변론이 아무리 훌륭해도 오늘은 아무도 아무것도 알 수 없어.
+BIGGAN: Då är det tur att jag har tagit med lunch. För tio. Köttbullar, potatissallad och kanelbullar till eftermiddagen, eftersom ingen kan tänka klart på tom mage.
+= 그럼 점심 싸 오길 잘했네. 열 명분. 미트볼, 감자 샐러드, 그리고 오후엔 시나몬번. 빈속으론 아무도 제대로 생각 못 하니까.
+JOHAN: Och domen meddelas den tredje september klockan elva, i sal ett. Skriftligt. I dag får ingen veta något, hur bra pläderingarna än är.
+= 그리고 판결은 9월 3일 열한 시에 1호 법정에서 선고돼. 서면으로. 변론이 아무리 훌륭해도 오늘은 아무도 아무것도 알 수 없어.
 ELSA: Skriftligt. Allt viktigt i Sverige är skriftligt.
 = 서면으로. 스웨덴에서 중요한 건 다 서면이네요.
 FARID: Utom kärlek. Det säger i alla fall min arbetsledare.
 = 사랑만 빼고요. 적어도 우리 현장 반장은 그렇게 말해요.
 WICKSELL: Även kärlek, ibland. Jag gifte mig skriftligt, utan präst, och det var en skandal 1889. Halva Stockholm låtsades inte känna oss.
-= 사랑도 가끔은. 난 서면으로 결혼했네, 목사 없이. 1889년엔 스캔들이었지. 스톡홀름 사람 절반은 우릴 모르는 척했다네.
+= 사랑도 가끔은 서면이네. 난 목사 없이 서면으로 결혼했다네. 1889년엔 스캔들이었지. 스톡홀름 사람 절반은 우릴 모르는 척했다네.
 ELSA: Utan präst? Var det ens tillåtet på den tiden?
 = 목사 없이요? 그때 그게 허용되기나 했어요?
 WICKSELL: Nej, inte riktigt. Vi skrev ett kontrakt, Anna och jag, och det var vårt sätt att säga att vi var jämlikar.
@@ -77,58 +77,58 @@ LOVISA: Det här målet handlar om pengar, om mycket stora summor. Men det börj
 = 이 사건은 돈, 그것도 아주 큰 액수에 관한 것입니다. 하지만 시작은 부엌이었습니다. 쇠데르의 한 여성이 한 번도 원한 적 없는 새 부엌에 관한 편지를 받았고, 이유를 물었을 때 아무 대답도 듣지 못했습니다.
 ELSA: Leyla! Hon pratar om Leyla!
 = 레일라! 레일라 얘기를 해요!
-LOVISA: Det köket ledde till en tvättstuga i Vårberg som kostade tolv miljoner. Tvättstugan ledde till trettio bolag med samma styrelseledamot. Och de bolagen ledde till ett lån från Saltsjöbanken som aldrig borde ha beviljats.
-= 그 부엌은 1,200만이 든 바르베리의 세탁실로 이어졌습니다. 세탁실은 같은 이사를 둔 회사 서른 개로 이어졌고. 그리고 그 회사들은 승인되지 말았어야 할 살트셰은행의 대출로 이어졌습니다.
+LOVISA: Det köket ledde till en tvättstuga i Vårberg och tolv miljoner i fakturor. Tvättstugan ledde till trettio bolag med samma styrelseledamot. Och de bolagen ledde till ett lån från Saltsjöbanken som aldrig borde ha beviljats.
+= 그 부엌은 바르베리의 세탁실 하나와 1,200만 크로나의 청구서로 이어졌습니다. 세탁실은 이사가 같은 회사 서른 개로 이어졌습니다. 그리고 그 회사들은 승인되지 말았어야 할 살트셰은행의 대출로 이어졌습니다.
 ANTON: Hon berättar det som en historia, med en början och en röd tråd. Det är basically en pitch.
 = 이야기처럼 말하네, 시작도 있고 흐름도 있고. 기본적으로 피치야.
 HAMMARSKJÖLD: Lagerlöf hade varit stolt. Hur det var, vad som hände.
 = 라겔뢰프가 자랑스러워했겠네요. 어땠는지, 무슨 일이 있었는지.
 LOVISA: Bevisningen är tydlig. Ingrid Falks rapporter från 2017 visar att banken visste. Årsredovisningarna visar att pengarna fördes ut ur bolagen. Farid Ahmadis personalliggare visar att arbetena aldrig utfördes. Med andra ord: det som fakturerades byggdes aldrig.
-= 증거는 분명합니다. 잉리드 팔크의 2017년 보고서는 은행이 알고 있었음을 보여 줍니다. 연간 보고서는 돈이 회사들 밖으로 빠져나갔음을 보여 줍니다. 파리드 아흐마디의 출입 기록은 공사가 실행되지 않았음을 보여 줍니다. 다시 말해, 청구된 것은 지어진 적이 없습니다.
+= 증거는 분명합니다. 잉리드 팔크의 2017년 보고서는 은행이 알고 있었음을 보여 줍니다. 연차 보고서는 돈이 회사들 밖으로 빠져나갔음을 보여 줍니다. 파리드 아흐마디의 출입 기록부는 공사가 실제로 이루어지지 않았음을 보여 줍니다. 다시 말해, 청구된 것은 지어진 적이 없습니다.
 FARID: Min app. I en plädering. Ingen på bygget kommer att tro mig.
-= 내 앱이. 최후 변론에. 현장 사람들은 아무도 안 믿을 거예요.
+= 제 앱이요. 최후 변론에. 현장 사람들은 아무도 안 믿을 거예요.
 LOVISA: Och Gustaf Eks uppgifter, som stämmer med varje dokument vi har kunnat kontrollera, visar vem som styrde. Det var inte rådgivarna. Det var Carl-Adam Rehnberg.
 = 그리고 우리가 확인할 수 있었던 모든 문서와 일치하는 구스타프 엑의 진술은 누가 지휘했는지 보여 줍니다. 고문들이 아니었습니다. 칼아담 렌베리였습니다.
 ANTON: Hon säger hans namn utan att titta på Johan. Inte en enda gång.
 = 요한 쪽은 보지도 않고 그분 이름을 말하네. 단 한 번도.
 JOHAN: Det är professionellt, och det är bra.
 = 그게 프로고, 좋은 거야.
-LOVISA: Sammanfattningsvis: det är ställt utom rimligt tvivel att Carl-Adam Rehnberg har gjort sig skyldig till grovt penningtvättsbrott. Brottet har pågått i flera år, det har utförts systematiskt, och det har skadat både hyresgästerna och förtroendet för banksystemet. Jag yrkar på fängelse i sex år.
-= 요약하자면: 칼아담 렌베리가 중대 돈세탁 범죄를 저질렀다는 것은 합리적 의심의 여지 없이 증명되었습니다. 범행은 여러 해 동안 이어졌고, 조직적으로 저질러졌으며, 세입자들과 금융 시스템에 대한 신뢰를 모두 해쳤습니다. 징역 6년을 구형합니다.
+LOVISA: Sammanfattningsvis: det är ställt utom rimligt tvivel att Carl-Adam Rehnberg har gjort sig skyldig till grovt penningtvättsbrott. Brottet har pågått i flera år, det har begåtts systematiskt, och det har skadat både hyresgästerna och förtroendet för banksystemet. Jag yrkar på fängelse i sex år.
+= 요약하자면, 칼아담 렌베리가 중대 돈세탁 범죄를 저질렀다는 것은 합리적 의심의 여지 없이 증명되었습니다. 범행은 여러 해 동안 이어졌고, 조직적으로 저질러졌으며, 세입자들에게도, 은행 시스템에 대한 신뢰에도 해를 끼쳤습니다. 징역 6년을 구형합니다.
 ELSA: Sex år.
 = 6년.
 LOVISA: För de två tidigare cheferna på Saltsjöbanken yrkar jag fängelse i tre respektive två år. För Peter Lundgren: ett år, med hänsyn till hans medverkan i utredningen.
-= 살트셰은행 전 간부 두 명에 대해선 각각 징역 3년과 2년을 구형합니다. 페테르 룬드그렌에겐: 수사 협조를 고려해 1년.
+= 살트셰은행 전 간부 두 명에게는 각각 징역 3년과 2년을 구형합니다. 페테르 룬드그렌에게는 수사 협조를 고려해 1년을 구형합니다.
 JOHAN: Och pappa?
 = 그리고 아버지는?
 LOVISA: För Gustaf Ek yrkar jag fängelse i två år för medhjälp. Rätten bör ta hänsyn till att hans uppgifter har haft avgörande betydelse för utredningen, och till att han har lämnat dem trots att de också belastar honom själv.
 = 구스타프 엑에게는 방조로 징역 2년을 구형합니다. 재판부는 그의 진술이 수사에 결정적 의미가 있었다는 점, 그리고 그 진술이 자신에게도 불리한데도 그가 진술했다는 점을 고려해야 합니다.
 JOHAN: Två år.
 = 2년.
-INGRID: Det är mindre än Rehnberg. Det betyder att hon har trott på honom.
-= 렌베리보다 훨씬 적어요. 검사가 그분을 믿었다는 뜻이에요.
+INGRID: Det är mindre än Rehnberg. Det betyder att hon tror på honom.
+= 렌베리보다 적어요. 검사가 그분을 믿었다는 뜻이에요.
 DANIEL: Johan…
 = 요한…
 JOHAN: Det är rimligt. Det är… rimligt. Om jag hade varit hans försvarare, hade jag inte kunnat begära mycket mindre.
 = 합당해. 그건… 합당해. 내가 아버지 변호인이었다 해도, 그보다 훨씬 적게 요구하진 못했을 거야.
-ELSA: ”Rimligt.” Det är ditt ord för när något gör ont.
+ELSA: ”Rimligt.” Det är det ordet du använder när något gör ont.
 = ‘합당하다.’ 그게 뭔가 아플 때 요한이 쓰는 말이네요.
 
 # 장면 2 — FÖRSVARETS PLÄDERING
 CLAES: Rätten. Åklagaren har berättat en historia. En vacker historia, med ett kök i början och en skurk i slutet. Men en historia är inte bevis, och det är bevisningen, inte berättelsen, som rätten ska pröva.
-= 재판장님. 검사는 이야기를 했습니다. 시작에는 부엌이, 끝에는 악당이 있는 아름다운 이야기를. 하지만 이야기는 증거가 아니며, 재판부가 판단해야 할 것은 이야기가 아니라 증거입니다.
-WICKSELL: Han har rätt. Det är tråkigt att erkänna, men det är en god poäng.
-= 저 사람 말이 맞지. 인정하기 싫지만, 좋은 지적이야.
+= 재판장님. 검사는 이야기 하나를 들려주었습니다. 처음에는 부엌이, 끝에는 악당이 나오는 아름다운 이야기를요. 하지만 이야기는 증거가 아니며, 재판부가 판단해야 할 것은 이야기가 아니라 증거입니다.
+WICKSELL: Han har rätt. Det är tråkigt att erkänna, men det är en bra poäng.
+= 저 사람 말이 맞네. 인정하기 싫지만, 좋은 지적일세.
 BIGGAN: Säg inte det så högt, Knut. Hälften av försvararna sitter ju och lyssnar.
 = 그렇게 크게 말하지 마, 크누트. 변호인 절반이 앉아서 듣고 있잖아.
 CLAES: Åklagarens viktigaste vittne är en avskedad bankanställd som har haft sju år på sig att bli bitter. Hennes minne kan ha färgats av det som hände henne.
-= 검사의 가장 중요한 증인은 원한을 품기까지 7년이 있었던 해고된 은행원입니다. 그녀의 기억은 자신에게 일어난 일로 물들었을 수 있습니다.
+= 검사 측의 가장 중요한 증인은 원한을 품을 시간이 7년이나 있었던 해고된 은행원입니다. 증인의 기억은 자신에게 일어난 일로 물들었을 수 있습니다.
 INGRID: …
 = ……
 MAJA: Titta inte ner, Ingrid. Titta på Göran. Han tittar på dig.
-= 고개 숙이지 마요, 잉리드. 예란 씨를 봐요. 예란 씨가 당신을 보고 있어요.
+= 고개 숙이지 말아요, 잉리드. 예란 씨를 봐요. 예란 씨가 잉리드 씨를 보고 있어요.
 CLAES: Och en tilltalad som har allt att vinna på att peka på min klient. Gustaf Ek vill ha ett lägre straff. Det sa han själv i förhöret: ”Delvis.”
-= 그리고 제 의뢰인을 지목해서 얻을 게 모든 것인 피고인. 구스타프 엑은 더 낮은 형을 원합니다. 신문에서 본인이 그렇게 말했죠. ‘부분적으로.’
+= 그리고 제 의뢰인을 지목하면 모든 것을 얻을 수 있는 피고인입니다. 구스타프 엑은 더 낮은 형을 원합니다. 신문에서 본인이 그렇게 말했죠. ‘부분적으로.’
 FARID: Han sa ”delvis”. Men han sa också resten.
 = ‘부분적으로’라고 하셨죠. 근데 나머지도 말씀하셨잖아요.
 CLAES: Min klient litade på sina rådgivare. Han litade på advokater som sa att allt var lagligt. Om något var fel, var det rådgivarnas fel och inte hans.
@@ -141,18 +141,18 @@ CLAES: Mot denna bakgrund finns det ett rimligt tvivel. Och i Sverige ska rimlig
 = 이러한 배경에 비추어 합리적 의심이 있습니다. 그리고 스웨덴에서 합리적 의심은 피고인의 무죄로 이어져야 합니다.
 ELSA: Rimligt tvivel. Vad betyder det exakt? Att man inte är helt säker?
 = 합리적 의심. 정확히 무슨 뜻이에요? 완전히 확신하지 못한다는 거예요?
-JOHAN: Att om det finns en förnuftig möjlighet att den tilltalade är oskyldig, ska han frikännas. Det räcker inte att han förmodligen är skyldig. Det är bättre att en skyldig går fri än att en oskyldig döms, och det är åklagaren som ska bevisa, inte den tilltalade.
-= 피고인이 무죄일 합리적 가능성이 있다면, 무죄가 돼야 한다는 거야. 아마 유죄일 거라는 정도로는 부족해. 죄 없는 사람 하나가 유죄가 되는 것보다 죄 있는 사람 하나가 풀려나는 게 낫고, 증명해야 하는 건 피고인이 아니라 검사야.
+JOHAN: Att den tilltalade ska frikännas om det finns en verklig möjlighet att han är oskyldig. Det räcker inte att han förmodligen är skyldig. Det är bättre att en skyldig går fri än att en oskyldig döms, och det är åklagaren som ska bevisa, inte den tilltalade.
+= 피고인이 무죄일 실제 가능성이 있다면, 무죄가 돼야 한다는 거야. 아마 유죄일 거라는 정도로는 부족해. 죄 없는 사람 하나가 유죄가 되는 것보다 죄 있는 사람 하나가 풀려나는 게 낫고, 증명해야 하는 건 피고인이 아니라 검사야.
 FARID: Även Rehnberg?
 = 렌베리도요?
 JOHAN: Särskilt Rehnberg. Om principen inte gäller för honom, gäller den inte för någon.
-= 특히 렌베리도. 그 원칙이 그 사람한테 적용되지 않으면, 아무한테도 적용되지 않는 거야.
+= 렌베리라면 더더욱. 그 원칙이 그 사람한테 적용되지 않으면, 아무한테도 적용되지 않는 거야.
 HAMMARSKJÖLD: Det är den svåraste principen i en rättsstat: att skydda även den man inte tycker om. Att vara rättvis mot sina vänner är lätt.
 = 법치 국가에서 가장 어려운 원칙이죠. 좋아하지 않는 사람까지 보호하는 것. 친구들에게 공정한 건 쉬우니까요.
 DANIEL: På akuten behandlar vi alla, även den som har skjutit någon, och vi frågar inte först vem som förtjänar det. Det är samma princip.
 = 응급실에선 모두를 치료해. 누굴 쏜 사람도. 누가 치료받을 자격이 있는지 먼저 묻지 않아. 같은 원칙이지.
-CLAES: Jag yrkar att min klient frikänns i sin helhet. Tack.
-= 제 의뢰인의 전부 무죄를 청구합니다. 감사합니다.
+CLAES: Jag yrkar att åtalet mot min klient ogillas i sin helhet. Tack.
+= 제 의뢰인에 대한 공소 사실 전부에 대해 무죄를 구합니다. 감사합니다.
 ANNIKA: Därmed är huvudförhandlingen avslutad. Domen meddelas fredagen den tredje september klockan elva. Rätten tackar parterna och vittnena för deras medverkan.
 = 이로써 공판을 마칩니다. 판결은 9월 3일 금요일 열한 시에 선고합니다. 재판부는 당사자들과 증인들의 협조에 감사드립니다.
 ELSA: Klockan elva. Den tredje september.
@@ -161,8 +161,8 @@ WICKSELL: Räkna dagarna. Femton.
 = 날짜를 세게. 15일.
 INGRID: Han kallade mig bitter. I en plädering, inför alla. Och det kommer att stå i domen, för alltid.
 = 날 원한 품은 사람이라고 했어요. 최후 변론에서, 모두 앞에서. 그리고 그게 판결문에 영원히 남을 거예요.
-DANIEL: Det kommer också att stå att dina rapporter skrevs 2017, innan du hade något att vara bitter över. Rätten hörde det. Ett datum kan ingen färga.
-= 당신 보고서가 2017년에 쓰였다는 것도 남을 거예요. 원한을 품을 일이 생기기 전에. 재판부가 들었어요. 날짜는 아무도 물들일 수 없어요.
+DANIEL: Det kommer också att stå att du skrev din första rapport 2017, två år innan du hade något att vara bitter över. Rätten hörde det. Ett datum kan ingen färga.
+= 잉리드 씨가 첫 보고서를 2017년에 썼다는 것도 남을 거예요. 원한을 품을 일이 생기기 2년 전에요. 재판부가 들었어요. 날짜는 아무도 물들일 수 없어요.
 INGRID: Jag hoppas att Göran kom ihåg det, när han satt där och antecknade.
 = 예란 씨가 거기 앉아서 메모하면서 그걸 기억했으면 좋겠네요.
 ELSA: Göran kommer ihåg allt. Han var lärare.
@@ -187,12 +187,12 @@ MAJA: Som promemorian. Elsa, håll min hand. Igen.
 = 메모 때처럼. 엘사, 손 잡아 줘. 또.
 ELSA: Här.
 = 여기요.
-MAJA: ”Beslut. Revisorsinspektionen meddelar auktoriserade revisorn Maja Holm en varning.”
+MAJA: ”Beslut. Revisorsinspektionen meddelar auktoriserade revisorn Maja Holm varning.”
 = ‘결정. 회계사 감독청은 공인회계사 마야 홀름에게 경고를 내린다.’
 DANIEL: En varning. Inte upphävande? Är du säker på att det står så?
 = 경고. 취소가 아니고? 정말 그렇게 적혀 있어?
 MAJA: ”Vid bedömningen har inspektionen tagit hänsyn till att revisorn självmant har anmält förhållandet och att hennes iakttagelser har haft betydelse för en pågående brottsutredning. Mot denna bakgrund bedöms en varning vara en tillräcklig åtgärd.”
-= ‘감독청은 판단에 있어 회계사가 자발적으로 사안을 신고했다는 점과 그의 관찰이 진행 중인 범죄 수사에 의미가 있었다는 점을 고려했다. 이러한 배경에 비추어 경고가 충분한 조치라고 판단한다.’
+= ‘감독청은 판단에 있어 해당 회계사가 자발적으로 사안을 신고했다는 점과 그 관찰 내용이 진행 중인 범죄 수사에 의미가 있었다는 점을 고려했다. 이러한 배경에 비추어 경고가 충분한 조치라고 판단한다.’
 ANTON: Du får behålla den. Auktorisationen. Maja, that's huge.
 = 지킬 수 있네. 자격. 마야, that's huge.
 MAJA: Jag får behålla den. Med en varning, men jag får behålla den.
@@ -200,9 +200,9 @@ MAJA: Jag får behålla den. Med en varning, men jag får behålla den.
 ELSA: En varning. Som ett gult kort i fotboll.
 = 경고. 축구 옐로카드처럼.
 FARID: Inte rött. Bara gult. Man får spela vidare.
-= 레드 아니고. 옐로만. 계속 뛸 수 있어요.
+= 레드가 아니라. 옐로일 뿐이에요. 계속 뛸 수 있어요.
 JOHAN: En varning är det näst lindrigaste. Det betyder: du gjorde fel, men du gjorde rätt efteråt. Det lindrigaste hade varit en erinran, och det värsta ett upphävande.
-= 경고는 두 번째로 가벼운 거야. 그 뜻은: 넌 잘못했다, 하지만 그 뒤에 옳게 했다. 가장 가벼운 건 주의였을 거고, 최악은 자격 취소였겠지.
+= 경고는 두 번째로 가벼운 처분이야. 뜻은 이거야. ‘넌 잘못했다, 하지만 그 뒤에 옳게 했다.’ 가장 가벼운 건 주의였을 거고, 최악은 자격 취소였겠지.
 MAJA: ”Du gjorde fel, men du gjorde rätt efteråt.” Kan man skriva det på en gravsten?
 = ‘넌 잘못했다, 하지만 그 뒤에 옳게 했다.’ 그거 묘비에 써도 되나?
 BIGGAN: Det kan man skriva på en tårta. I morgon. Jag bakar den i kväll, om ingen stör mig.
@@ -212,7 +212,7 @@ ANTON: Prinsesstårta. Med grön marsipan.
 MAJA: Och texten i aktiv form.
 = 그리고 글씨는 능동형으로.
 INGRID: Maja. Det var din promemoria som räknades. Och min rapport. Båda. Det står i beslutet, svart på vitt, och det kan ingen försvarare ta ifrån oss.
-= 마야. 당신 메모가 고려된 거예요. 그리고 내 보고서도. 둘 다. 결정문에 분명히 적혀 있고, 그건 어떤 변호인도 우리한테서 빼앗을 수 없어요.
+= 마야. 인정받은 건 마야 메모예요. 그리고 내 보고서도. 둘 다. 결정문에 분명히 적혀 있고, 그건 어떤 변호인도 우리한테서 빼앗을 수 없어요.
 MAJA: Två oberoende källor.
 = 독립된 출처 둘.
 INGRID: Och två kvinnor som till slut skrev under på rätt papper, även om det tog oss alldeles för lång tid.
@@ -223,8 +223,8 @@ INGRID: Det stämmer inte. Jag jobbar där, så jag borde veta.
 = 그거 사실 아니에요. 제가 거기서 일하니까 알죠.
 MAJA: Jag har inte gråtit sedan midsommar. Men nu…
 = 하지 이후로 안 울었는데. 근데 지금은…
-DANIEL: Golvet är inte dammigt, Maja. Det är okej. Gråt du.
-= 바닥에 먼지 없어, 마야. 괜찮아. 울어.
+DANIEL: Golvet är inte dammigt, Maja. Det är okej. Gråt du bara.
+= 바닥에 먼지 없어, 마야. 괜찮아. 마음껏 울어.
 
 # 마무리 — VAD DET BETYDDE
 HAMMARSKJÖLD: Femton dagar till domen. Får jag föreslå något? En fråga, till var och en av oss, och ingen behöver svara länge. Vad har det här betytt för er? Inte vad som hände, det vet vi redan, utan vad det betydde.
@@ -251,7 +251,7 @@ JOHAN: Det betydde att jag kunde säga nej till pappa. Och ändå vilja hoppa so
 = 아버지께 ‘아니요’라고 말할 수 있었다는 뜻이야. 그래도 아버지랑 하지 기둥 주위를 개구리처럼 뛰고 싶어 할 수 있었다는 것.
 ELSA: Och jag…
 = 그리고 저는…
-HAMMARSKJÖLD: Ta din tid.
+HAMMARSKJÖLD: Ta den tid du behöver.
 = 천천히 해요.
 ELSA: Det betydde att ”Ursäkta, vad betyder det?” är den viktigaste meningen i svenska språket. Den har öppnat fler dörrar för mig än alla mina anteckningsblock tillsammans. Och jag skäms inte längre för att säga den.
 = ‘실례지만, 그게 무슨 뜻이에요?’가 스웨덴어에서 가장 중요한 문장이라는 뜻이었어요. 그 말이 제 수첩을 다 합친 것보다 더 많은 문을 열어 줬어요. 그리고 이제 그 말을 하는 게 부끄럽지 않아요.
