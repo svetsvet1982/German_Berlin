@@ -13,7 +13,7 @@
 @cast LEON | 레온 피셔 (24) · 기자
 @cast DANA | 다나 슈스터 (48) · LKA 수사관
 @cast ELKE | 엘케 푸쉬 (66) · 선술집 주인 (베를린 사투리)
-@note ※ 얀은 과제를 '연출'한다. 새 사진은 찍지 않고, 연방군 홍보실이 예전에 공개한 군 수송 열차 사진을 카트린의 검토를 거쳐 보낸다. 큐레이터는 "사진이 너무 깨끗하다"고 의심한다. 얀은 확인 가능한 사실에 대해서는 거짓말하지 않는다는 원칙을 지킨다. 첫 '보수'가 들어오고, 미라는 공개 블록체인에서 그 돈의 흐름을 거슬러 올라간다. 등장 인물·회사 가상.
+@note ※ 얀은 과제를 '연출'한다. 새 사진은 찍지 않고 연방군 홍보실이 예전에 공개한 군 수송 열차 사진을 카트린의 검토를 거쳐 보내려 하지만, 다나의 경고로 그 과제가 시험(열차는 오지 않는다)임을 알고 사진 대신 '열차는 없었다'는 야넥의 진실을 보낸다. 큐레이터는 "사진이 너무 깨끗하다"고 의심한다. 얀은 확인 가능한 사실에 대해서는 거짓말하지 않는다는 원칙을 지킨다. 첫 '보수'가 들어오고, 미라는 공개 블록체인에서 그 돈의 흐름을 거슬러 올라간다. 등장 인물·회사 가상.
 @note ※ 표현 초점: der Militärtransport · die Schiene · die Observation · die kontrollierte Lieferung · das Misstrauen · die Rückwärtssuche
 @next 6부 7화 — «Die Adresse»(그 주소) — 두 번째 과제. 우크라이나에 드론 부품을 보내는 베를린 기업가의 집 주소와 일과를 알아내라. 레드라인에 걸리는 과제다.
 
@@ -24,7 +24,7 @@ KATRIN: Zeig. … Nummer eins: zu nah, man sieht Kennzeichen. Raus. Nummer zwei:
 > 보여 줘. … 1번: 너무 가까워, 번호판이 보여. 탈락. 2번: 역은 알아보지만 그루네발트가 아니야. 3번…
 JAN: Wir brauchen eins, das nach Grunewald aussehen könnte. Nacht. Bäume. Ein Zug mit Planen.
 > 그루네발트처럼 보일 수 있는 게 필요해. 밤. 나무. 덮개 씌운 열차.
-MIRA: Nummer sieben. Nacht, Bäume, Planen. Kein Kennzeichen, keine Waffen sichtbar, kein Bahnhofsschild. Veröffentlicht im März zwanzigsechsundzwanzig. Zu einem Manöver in Norddeutschland.
+MIRA: Nummer sieben. Nacht, Bäume, Planen. Kein Kennzeichen, keine Waffen sichtbar, kein Bahnhofsschild. Veröffentlicht im März zweitausendsechsundzwanzig. Zu einem Manöver in Norddeutschland.
 > 7번. 밤, 나무, 덮개. 번호판 없음, 무기 안 보임, 역 표지판 없음. 2026년 3월 공개. 북독일 기동 훈련 관련.
 KATRIN: Nummer sieben verrät nichts, was nicht seit zwei Jahren jeder weiß. Freigegeben.
 > 7번은 2년 동안 모두가 아는 것 이상을 누설하지 않아. 승인.
@@ -52,7 +52,7 @@ SWETA: Eine Aufgabe, deren Antwort er schon kennt. Die zweite Leine.
 JAN: Und wenn ich jetzt ein Foto von einem Zug schicke, der nie da war…
 > 그럼 지금 오지도 않은 열차 사진을 보내면…
 MIRA: … dann weiß er sofort, dass du nicht da warst.
-> … 당신이 거기 없었다는 걸 바로 알겠죠.
+> … 얀이 거기 없었다는 걸 바로 알겠죠.
 KATRIN: Und dann weiß er, dass du lügst. Und dann fragt er sich, warum.
 > 그럼 네가 거짓말한다는 걸 알고. 그다음 왜인지 궁금해하겠지.
 JAN: Dann schicke ich kein Foto. Ich schicke die Wahrheit. Janeks Wahrheit.
@@ -64,7 +64,7 @@ JAN: «Meester. War da. Zwee bis vier. Keen Zug. Nur Füchse und 'n Penner mit H
 > «마이스터. 갔었음. 2시부터 4시. 열차 없음. 여우랑 개 데린 노숙자뿐. 아무것도 없음. 미안.»
 HELENE: Und wenn er fragt, wo genau du warst?
 > 정확히 어디 있었냐고 물으면?
-JAN: Dann sage ich: am Parkplatz an der Kronprinzessinnenweg. Und das stimmt, wenn Tobi und ich jetzt hinfahren und dort zwei Stunden im Auto sitzen.
+JAN: Dann sage ich: am Parkplatz am Kronprinzessinnenweg. Und das stimmt, wenn Tobi und ich jetzt hinfahren und dort zwei Stunden im Auto sitzen.
 > 그럼: 크론프린체신넨베크 주차장. 그리고 토비랑 내가 지금 가서 차 안에 두 시간 앉아 있으면 그건 사실이 돼.
 KATRIN: Auf einem öffentlichen Parkplatz im Auto sitzen ist nicht strafbar. Keine Fotos. Keine Kamera auf den Bahnhof.
 > 공영 주차장 차 안에 앉아 있는 건 처벌 대상이 아니야. 사진 금지. 역 쪽으로 카메라 금지.
@@ -145,7 +145,7 @@ MIRA: Gelesen. Vier Uhr elf. Er ist wach. Um vier Uhr morgens. Außerhalb seiner
 > 읽음. 4시 11분. 깨어 있어요. 새벽 4시에. 근무 시간 밖에.
 SWETA: Weil das ein Test ist. Bei Tests ist jemand wach. Immer.
 > 시험이니까요. 시험 땐 누군가 깨어 있어요. 늘.
-KURATOR: Danke für Ihre Ehrlichkeit, Janek. Andere hätten ein Foto aus dem Internet geschickt. Das hat uns schon oft passiert.
+KURATOR: Danke für Ihre Ehrlichkeit, Janek. Andere hätten ein Foto aus dem Internet geschickt. Das ist uns schon oft passiert.
 > 정직에 감사합니다, 야넥. 다른 사람들이었다면 인터넷에서 사진을 보냈겠죠. 그런 일이 이미 여러 번 있었습니다.
 TOBI: Wat? Der hat jewusst, dass keen Zug kommt?
 = Was? Der hat gewusst, dass kein Zug kommt?
@@ -162,8 +162,8 @@ KATRIN: Und das schreiben wir genau so ins Protokoll. «Polizei warnte vor Gefah
 > 그리고 그걸 정확히 그렇게 기록에 써. «경찰이 위험을 경고함. 행동 지시는 없음.»
 
 # 장면 4 — «ZU SAUBER»
-KURATOR: Eine Frage noch, Janek. Gestern haben Sie mir ein Foto von der Uhr Ihres Vaters geschickt. Es ist sehr sauber. Kein Staub, gutes Licht, scharf. Für einen Mann, der in einem Auto lebt, sehr sauber.
-> 질문 하나 더, 야넥. 어제 아버님 미터기 사진을 보내셨죠. 아주 깨끗하더군요. 먼지 없고, 조명 좋고, 선명하고. 차에서 사는 남자치곤 아주 깨끗합니다.
+KURATOR: Eine Frage noch, Janek. Neulich haben Sie mir ein Foto von der Uhr Ihres Vaters geschickt. Es ist sehr sauber. Kein Staub, gutes Licht, scharf. Für einen Mann, der in einem Auto lebt, sehr sauber.
+> 질문 하나 더, 야넥. 지난번에 아버님 미터기 사진을 보내셨죠. 아주 깨끗하더군요. 먼지 없고, 조명 좋고, 선명하고. 차에서 사는 남자치곤 아주 깨끗합니다.
 SWETA: Er prüft rückwärts. Er geht jedes Bild noch einmal durch.
 > 거꾸로 확인하네요. 사진을 하나하나 다시 훑어요.
 TOBI: Mein Fehler. Ick hab dit Ding jeputzt. Aus Jewohnheit. Ick kann keene dreckigen Sachen fotografieren.
@@ -183,8 +183,8 @@ JAN: «In meinem ooch. Fahrgäste, die nachts in Wedding einsteigen und nach Zeh
 > «내 일에서도 그럼. 밤에 베딩에서 타서 첼렌도르프 가자는 손님은 선불임.»
 KURATOR: Ha. Sehr gut.
 > 하. 아주 좋습니다.
-SWETA: Er hat «ha» geschrieben. Zum zweiten Mal. Das «ha» ist echt. Es kommt nicht aus der Vorlage.
-> «하»라고 썼어요. 두 번째로. 그 «하»는 진짜예요. 템플릿에서 안 나와요.
+SWETA: Er hat «ha» geschrieben. Zum dritten Mal. Das «ha» ist echt. Es kommt nicht aus der Vorlage.
+> «하»라고 썼어요. 세 번째로. 그 «하»는 진짜예요. 템플릿에서 안 나와요.
 MIRA: Woher weißt du das?
 > 그걸 어떻게 알아요?
 SWETA: Weil kein Handbuch der Welt «ha» empfiehlt. «Ha» ist ein Mensch, der lacht. Kurz. Gegen seinen Willen.
@@ -316,8 +316,9 @@ KATRIN: Langsam. Was wir wissen: Von einer öffentlich genannten Adresse von Zei
 > 천천히. 우리가 아는 것: 차이텐벤데 벤처스의 공개 주소에서 한 번 2만이, 나중에 야넥이라는 남자에게 50유로를 보낸 주소로 갔다. 우리가 모르는 것: 차이텐벤데가 그 돈이 어디로 가는지 알았는지. 지갑이 해킹됐는지. 누가 그 주소를 이용만 했는지.
 HELENE: Das gehört in den Ordner. «Was gegen uns spricht.» Und «Was wir nicht wissen». Beides.
 > 그건 자료철에 들어가. «우리에게 불리한 것.» 그리고 «우리가 모르는 것». 둘 다.
+
 # 장면 7-2 — WAS WIR ÜBER ZEITENWENDE WISSEN
-LEON: Ich habe alles Öffentliche über Zeitenwende Ventures gesammelt. Sitz in Luxemburg. Gegründet zwanzigsechsundzwanzig. Investiert in Drohnenabwehr, Satellitentechnik, Skyward.
+LEON: Ich habe alles Öffentliche über Zeitenwende Ventures gesammelt. Sitz in Luxemburg. Gegründet zweitausendsechsundzwanzig. Investiert in Drohnenabwehr, Satellitentechnik, Skyward.
 > 차이텐벤데 벤처스에 대한 공개 정보 다 모았어요. 본사 룩셈부르크. 2026년 설립. 드론 방어, 위성 기술, 스카이워드에 투자.
 JAN: Und die Krypto-Pressemitteilung?
 > 그리고 암호화폐 보도 자료는?

@@ -79,12 +79,12 @@ TOBI: Ick schrei, weil ick schreien will! Der hat uns verkooft! Für 'nen Job in
 = Ich schreie, weil ich schreien will! Der hat uns verkauft! Für einen Job in Grunewald! Bei dem Mann, der Gisela aus der Wohnung haben wollte! Der Kevin für fünfzehnhundert Euro einen Kanister geben wollte!
 > 소리 지르고 싶어서 지르는 거야! 우릴 팔았어! 그루네발트 일자리에! 기젤라를 집에서 내쫓으려던 남자한테! 케빈한테 1,500유로에 휘발유 통을 주려던!
 ELKE: Dit wissen wa nich, ob Thal dit war.
-= Das wissen wir nicht, ob Thal das war.
+= Wir wissen nicht, ob Thal das war.
 > 그게 탈이었는지는 몰라.
 TOBI: Elke! Du verteidigst ihn?
-> 엘케! 쟤를 감싸?
-ELKE: Ick verteidige keenen. Ick sach nur, wat Jan selber immer jesacht hat: Man weeß, wat man belegen kann. Und belegen kann ick nur eens. Der Junge hat mir am Freitag 'ne komische Bitte jeschrieben.
-= Ich verteidige keinen. Ich sage nur, was Jan selber immer gesagt hat: Man weiß, was man belegen kann. Und belegen kann ich nur eins. Der Junge hat mir am Freitag eine komische Bitte geschrieben.
+> 엘케! 걔를 감싸?
+ELKE: Ick verteidige keenen. Ick sach nur, wat Jan selber immer jesacht hat: Man weeß, wat man belegen kann. Und belegen kann ick nur eens. Der Junge hatte am Freitag 'ne komische Bitte an mich.
+= Ich verteidige keinen. Ich sage nur, was Jan selber immer gesagt hat: Man weiß, was man belegen kann. Und belegen kann ich nur eins. Der Junge hatte am Freitag eine komische Bitte an mich.
 > 아무도 안 감싸. 얀이 늘 하던 말을 할 뿐이야. 입증할 수 있는 것만 아는 거라고. 그리고 내가 입증할 수 있는 건 하나뿐이야. 그 애가 금요일에 나한테 이상한 부탁을 했어.
 TOBI: Wat für 'ne Bitte?
 = Was für eine Bitte?
@@ -122,8 +122,8 @@ SWETA: Genau deshalb wird er fragen. Und wenn er fragt, sagst du die Wahrheit ü
 > 바로 그래서 물을 거예요. 그리고 물으면 당신에 대한 진실을 말해요. «나도 그가 그리워요.» 그건 사실이죠. 그리고 아무것도 드러내지 않아요.
 MIRA: Ich vermisse ihn wirklich.
 > 정말 그리워요.
-SWETA: Ich weiß. Ich auch. Er ist seit drei Tagen in einem Büro in Mitte und tut so, als wäre er jemand anderes. Wie ich zwanzig Jahre lang. Ich weiß, wie es sich anfühlt. Und ich hoffe, er weiß, dass wir hier sind.
-> 알아요. 저도요. 3일째 미테의 사무실에서 다른 사람인 척하고 있어요. 제가 20년 동안 그랬듯이. 그게 어떤 느낌인지 알아요. 그리고 우리가 여기 있다는 걸 그가 알길 바라요.
+SWETA: Ich weiß. Ich auch. Er tut seit drei Tagen so, als wäre er jemand anderes. Ab Montag in einem Büro in Mitte. Wie ich zwanzig Jahre lang. Ich weiß, wie es sich anfühlt. Und ich hoffe, er weiß, dass wir hier sind.
+> 알아요. 저도요. 사흘째 다른 사람인 척하고 있어요. 월요일부턴 미테의 사무실에서. 제가 20년 동안 그랬듯이. 그게 어떤 느낌인지 알아요. 그리고 우리가 여기 있다는 걸 그가 알길 바라요.
 
 # 장면 2-2 — KATRIN UND HELENE
 KATRIN: Helene. Leon hat mich heute Mittag angerufen. Er hat gefragt, ob ein Arbeitsvertrag bei Thal und Partner rechtlich bedeutet, dass Jan alles erzählen muss, was er bei Spreewerk erfahren hat.
@@ -261,7 +261,7 @@ TOBI: … Elke. Weeßte wat?
 > … 엘케. 뭐 알아?
 ELKE: Ick weeß jar nüscht. Ick hab nur zwölf Jahre lang Leute am Tresen jesehen. Und jeder, der jeht, kiekt anders als eener, der so tut.
 = Ich weiß gar nichts. Ich habe nur zwölf Jahre lang Leute am Tresen gesehen. Und jeder, der geht, guckt anders als einer, der so tut.
-> 난 아무것도 몰라. 그냥 12년 동안 카운터에서 사람들을 봤을 뿐이야. 그리고 떠나는 사람은 떠나는 척하는 사람이랑 다르게 봐.
+> 난 아무것도 몰라. 그냥 12년 동안 카운터에서 사람들을 봤을 뿐이야. 그리고 떠나는 사람은 떠나는 척하는 사람이랑 눈빛이 달라.
 TOBI: Denn hass ick ihn trotzdem. Bis er mir dit selber sacht.
 = Dann hasse ich ihn trotzdem. Bis er mir das selber sagt.
 > 그럼 그래도 미워할래. 그 애가 직접 말해 줄 때까지.
@@ -354,8 +354,8 @@ HELENE: Jan hat mir aus dem Taxi geschrieben. Freitagnacht. Thal wusste von der 
 > 얀이 택시에서 문자했어. 금요일 밤. 탈이 솔랸카를 알았대. 내가 브란덴부르크에 가져간 보온병을.
 MIRA: Das wussten nur wir. Und Okafor.
 > 그건 우리만 알았잖아요. 그리고 오카포르.
-HELENE: Und einer mehr. Ich habe es erzählt. Am Samstag vor zwei Wochen. Beim Frühstück. Einem Menschen, dem ich seit zwanzig Jahren alles erzähle.
-> 그리고 한 사람 더. 내가 얘기했어. 2주 전 토요일. 아침 먹으면서. 20년째 모든 걸 얘기하는 사람한테.
+HELENE: Und einer mehr. Ich habe es erzählt. Vorletzten Samstag. Beim Frühstück. Einem Menschen, dem ich seit dreißig Jahren alles erzähle.
+> 그리고 한 사람 더. 내가 얘기했어. 지지난 토요일. 아침 먹으면서. 30년째 모든 걸 얘기하는 사람한테.
 SWETA: Ulrich Seidel.
 > 울리히 자이델.
 HELENE: Ich sage nicht, dass er es weitergegeben hat. Ich sage nur: Im Stiftungsrat sitzt ein Ohr des Kreises. Weber hat es gespürt. Lenz hat es angedeutet. Und jetzt kennt Thal eine Thermoskanne.
@@ -367,7 +367,7 @@ HELENE: Deshalb habe ich niemandem etwas gesagt, der mit dem Rat spricht. Leon t
 SEIDEL: Helene? Ich bin's. Ulrich. Ich habe von Jan gelesen. Wie furchtbar. Frühstücken wir am Samstag? Du musst mir alles erzählen.
 > 헬레네? 나야. 울리히. 얀 소식 읽었어. 끔찍하네. 토요일에 아침 먹을까? 다 얘기해 줘야 해.
 HELENE: … Natürlich, Ulrich. Samstag. Wie immer.
-> … 물론이죠, 울리히. 토요일. 늘 그렇듯.
+> … 물론이지, 울리히. 토요일. 늘 그렇듯.
 SWETA: Und was erzählst du ihm?
 > 그럼 그분한테 뭘 얘기할 거예요?
 HELENE: Alles. Alles, was nicht wahr ist.

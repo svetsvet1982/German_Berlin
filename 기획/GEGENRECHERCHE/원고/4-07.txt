@@ -8,8 +8,8 @@
 @cast HELENE | 헬레네 브란트 (59) · 편집장
 @cast KATRIN | 카트린 볼니 박사 (52) · 변호사
 @cast MIRA | 미라 아이든 (31) · 데이터 기자
-@cast NADJA | 나자 (36) · HH 인사·팀장 (면접관)
-@cast TOBI | 토비 레베르크 (37) · 사진·위장 담당
+@cast NADJA | 나자 (36) · HH 콘텐츠 부문장 (면접관)
+@cast TOBI | 토비 레베르크 (37) · 사진·위장 담당 (베를린 사투리)
 @note ※ 잠입(verdeckte Recherche) 준비와 시작. 스베타의 위장 신분, 면접, 첫 업무 지시까지. 가짜 신분의 윤리적 선(진짜 이름 일부·구체적 위조 서류 금지)을 토비·얀의 조언으로 다룹니다. 스베타의 트라우마(모스크바)가 전면에. 등장 인물·회사는 가상.
 @note ※ 표현 초점: die Bewerbung · die Probezeit · die Zielgruppe · das Narrativ · der Content-Plan · verdeckt ermitteln
 @next 4부 8화 «Beide Seiten»(양쪽 모두) — 중간 반전. HH의 목적은 특정 정당의 승리가 아니라 '혼란' 그 자체이며, 돈줄이 둘이다.
@@ -17,8 +17,8 @@
 # 콜드 오픈 — DIE ROLLE
 SWETA: Mein Name in der Rolle ist Swetlana Below. Nicht Morosowa. Below ist der Mädchenname meiner Mutter. Echt genug, dass ich darauf reagiere. Fremd genug, dass niemand mich findet.
 > 역할 속 제 이름은 스베틀라나 벨로예요. 모로소바가 아니라. 벨로는 제 어머니의 결혼 전 성이에요. 제가 반응할 만큼 진짜고. 아무도 절 못 찾을 만큼 낯설고요.
-JAN: Das ist die Regel, die wir bei mir im Rüstungsfall gelernt haben. Echter Vorname, halber echter Nachname. Keine erfundene Firma, keine gefälschten Papiere. Du bleibst so nah an dir wie möglich.
-> 그게 내 방산 건 때 배운 규칙이야. 진짜 이름, 반쪽 진짜 성. 지어낸 회사도, 위조 서류도 없이. 가능한 한 너 자신에 가까이 머물러.
+JAN: Das ist die Regel, die wir im Rüstungsfall bei meiner Tarnung gelernt haben. Echter Vorname, halber echter Nachname. Keine erfundene Firma, keine gefälschten Papiere. Du bleibst so nah an dir wie möglich.
+> 그게 방산 건 때 내 위장으로 배운 규칙이야. 진짜 이름, 반쪽 진짜 성. 지어낸 회사도, 위조 서류도 없이. 가능한 한 너 자신에 가까이 머물러.
 SWETA: Warum so nah an mir? Ich hätte gedacht, je weiter weg von der echten Sweta, desto sicherer.
 > 왜 저한테 그렇게 가까이요? 전 진짜 스베타한테서 멀수록 안전할 거라 생각했는데요.
 JAN: Umgekehrt. Je mehr du erfindest, desto mehr musst du dir merken. Und unter Druck vergisst man Erfundenes zuerst. Was wahr ist, musst du nie erinnern. Es ist einfach da.
@@ -75,7 +75,7 @@ SWETA: Ich verspreche es. Und ich habe mir selbst eine Regel gegeben. Ich bin ni
 > 약속해요. 그리고 제 자신한테 규칙을 줬어요. 전 싸우러 거기 가는 게 아니에요. 보러 가요. 카메라는 안 싸워요. 기록하죠. 그렇게 전 살아남아요.
 TOBI: Dit is der richtije Satz, Sweta. Ick hab denselben jehabt bei die Drohnenfabrik. Du bist 'n Oog, keene Faust. 'n Oog überlebt, 'ne Faust nich.
 = Das ist der richtige Satz, Sweta. Ich habe denselben gehabt bei der Drohnenfabrik. Du bist ein Auge, keine Faust. Ein Auge überlebt, eine Faust nicht.
-> 그게 맞는 말이야, 스베타. 나도 드론 공장에서 같은 걸 가졌어. 넌 눈이지 주먹이 아니야. 눈은 살아남고, 주먹은 못 살아남아.
+> 그게 맞는 말이야, 스베타. 나도 드론 공장 때 같은 말을 품고 갔어. 넌 눈이지 주먹이 아니야. 눈은 살아남고, 주먹은 못 살아남아.
 HELENE: Sweta, ich frage dich noch ein letztes Mal, und dann nie wieder. Nicht als Chefin. Als Mensch, der dich mag. Musst du das wirklich selbst tun? Oder tust du es, um dir etwas zu beweisen?
 > 스베타, 마지막으로 한 번 더 묻고, 그다음엔 두 번 다시 안 물어요. 상사로서가 아니라. 당신을 아끼는 사람으로서. 정말 직접 해야 해요? 아니면 자신한테 뭔가 증명하려고 하는 거예요?
 SWETA: Beides, Helene. Ehrlich. Ein Teil will die Fabrik stoppen. Ein Teil will beweisen, dass ich nicht mehr das Mädchen bin, das damals weggelaufen ist. Dass ich zurückgehen und diesmal gewinnen kann.
@@ -84,8 +84,8 @@ HELENE: Und genau der zweite Teil macht mir Angst. Ein Teil, der sich etwas bewe
 > 그리고 바로 그 두 번째가 걱정돼요. 뭔가 증명하려는 쪽은 위험을 하나 더 감수해요. 약속해요. 증명과 안전 사이면 안전을 택하겠다고.
 SWETA: Ich verspreche es. Und weißt du was — dass du das fragst, hilft mir schon. In Moskau hat nie jemand gefragt, ob ich zurückgehen muss. Da war es ein Befehl. Hier ist es meine Wahl. Das ist der ganze Unterschied.
 > 약속해요. 그리고 있잖아요 — 당신이 그걸 물어 주는 것만으로 벌써 도움돼요. 모스크바에선 아무도 제가 돌아가야 하는지 안 물었어요. 거긴 명령이었죠. 여긴 제 선택이에요. 그게 전부의 차이예요.
-JAN: Deine Wahl, Sweta. Und wir stehen dahinter. Alle vier. Du bist nie allein da drin, auch wenn es sich so anfühlt. Dein Codewort, das Gerät, das Enddatum — das sind unsere Hände, die dich halten.
-> 네 선택이야, 스베타. 그리고 우린 뒤에 있어. 넷 다. 넌 거기서 결코 혼자가 아니야, 그렇게 느껴져도. 암호, 기기, 종료일 — 그게 널 붙드는 우리 손이야.
+JAN: Deine Wahl, Sweta. Und wir stehen dahinter. Alle. Du bist nie allein da drin, auch wenn es sich so anfühlt. Dein Codewort, das Gerät, das Enddatum — das sind unsere Hände, die dich halten.
+> 네 선택이야, 스베타. 그리고 우린 뒤에 있어. 다 같이. 넌 거기서 결코 혼자가 아니야, 그렇게 느껴져도. 암호, 기기, 종료일 — 그게 널 붙드는 우리 손이야.
 TOBI: Und wenn de rauskommst, Sweta, dann koof ick dir det jrößte Bier bei Elke. Egal wat de mitbringst. Hauptsache, de kommst raus. Dit is die Abmachung.
 = Und wenn du rauskommst, Sweta, dann kaufe ich dir das größte Bier bei Elke. Egal was du mitbringst. Hauptsache, du kommst raus. Das ist die Abmachung.
 > 그리고 네가 나오면, 스베타, 엘케네서 제일 큰 맥주를 사 줄게. 네가 뭘 가져오든. 중요한 건 네가 나오는 거야. 그게 약속이야.
@@ -127,13 +127,13 @@ TOBI: Jenau da wirste jetestet, Sweta. Nich mit Fragen. Mit Provokation. Sie zei
 SWETA: Ich gucke kurz drauf, zucke mit den Schultern und sage: «Künstliche Intelligenz ist schon krass heute. Man weiß gar nicht mehr, was echt ist.» Und dann rede ich über etwas anderes.
 > 전 잠깐 보고, 어깨를 으쓱하고 말해요. «요즘 인공지능 진짜 대단하네. 뭐가 진짜인지 더는 모르겠어.» 그다음 다른 얘기로 넘어가요.
 TOBI: Perfekt! Ganz perfekt! Du sachst nich «echt» und nich «fake». Du sachst «man weeß et nich». Det is neutral, det is harmlos, und det verrät dir jar nüscht. Du bist 'ne Naturbegabung, Sweta.
-= Perfekt! Ganz perfekt! Du sagst nicht «echt» und nicht «fake». Du sagst «man weiß es nicht». Das ist neutral, das ist harmlos, und das verrät dir gar nichts. Du bist eine Naturbegabung, Sweta.
+= Perfekt! Ganz perfekt! Du sagst nicht «echt» und nicht «fake». Du sagst «man weiß es nicht». Das ist neutral, das ist harmlos, und das verrät dich überhaupt nicht. Du bist eine Naturbegabung, Sweta.
 > 완벽해! 아주 완벽해! 넌 «진짜»도 «가짜»도 안 말해. «모른다»고 말해. 중립적이고, 무해하고, 널 전혀 안 드러내. 넌 타고났어, 스베타.
 SWETA: Es ist keine Begabung, Tobi. Es ist Narbe. Ich habe das in Moskau gelernt, um zu überleben. Jetzt benutze ich es, um die zu jagen, die so sind, wie ich sein musste. Das ist fast eine Art Heilung.
 > 타고난 게 아니에요, 토비. 흉터예요. 모스크바에서 살아남으려고 배웠어요. 이제 제가 그래야만 했던 그런 자들을 사냥하는 데 써요. 거의 일종의 치유예요.
-TOBI: Sehr jut. Perfekt. «Interessiert mich nicht, zu anstrengend.» Genau so. Langweilich, desinteressiert, harmlos. Dit is deine Rüstung.
-= Sehr gut. Perfekt. «Interessiert mich nicht, zu anstrengend.» Genau so. Langweilig, desinteressiert, harmlos. Das ist deine Rüstung.
-> 아주 좋아. 완벽해. «관심 없어, 너무 피곤해.» 바로 그렇게. 지루하고, 무관심하고, 무해하게. 그게 네 갑옷이야.
+TOBI: Denn is et 'ne Narbe, die dich schützt. Wie bei der ersten Übung: «Interessiert mich nicht, zu anstrengend.» Langweilich, desinteressiert, harmlos. Dit is deine Rüstung.
+= Dann ist es eine Narbe, die dich schützt. Wie bei der ersten Übung: «Interessiert mich nicht, zu anstrengend.» Langweilig, desinteressiert, harmlos. Das ist deine Rüstung.
+> 그럼 그건 널 지켜 주는 흉터야. 첫 번째 연습 때처럼. «관심 없어, 너무 피곤해.» 지루하고, 무관심하고, 무해하게. 그게 네 갑옷이야.
 TOBI: Noch 'n Trick, der mir det Leben jerettet hat: Wenn de wat nich weeßt, frach nich nach. Nick bloß. Een Spion, der zu viel fracht, fällt uff. Een Kollege, der nickt, is unsichtbar.
 = Noch ein Trick, der mir das Leben gerettet hat: Wenn du etwas nicht weißt, frag nicht nach. Nick bloß. Ein Spion, der zu viel fragt, fällt auf. Ein Kollege, der nickt, ist unsichtbar.
 > 내 목숨 구한 요령 하나 더. 뭘 모르면 되묻지 마. 그냥 끄덕여. 너무 많이 묻는 스파이는 눈에 띄어. 끄덕이는 동료는 안 보여.
@@ -159,7 +159,7 @@ NADJA: Genau. Die meisten Agenturen ignorieren diese Zielgruppe. Dabei ist sie g
 > 바로요. 대부분 에이전시가 이 타깃을 무시해요. 근데 크고 아주… 빚어내기 좋죠. 말해 봐요, 전엔 뭐로 일했어요?
 SWETA: Narrative Strategien. Wie sich eine Botschaft durch eine Zielgruppe bewegt. Welche Worte Türen öffnen und welche sie schließen. In meiner früheren Heimat war das ein großes Geschäft.
 > 서사 전략. 메시지가 타깃을 어떻게 통과하는지. 어떤 말이 문을 열고 어떤 말이 닫는지. 제 옛 고향에선 큰 사업이었어요.
-NADJA: «Früher Heimat.» Darf ich fragen, woher?
+NADJA: «Frühere Heimat.» Darf ich fragen, woher?
 > «옛 고향.» 어디인지 물어도 돼요?
 SWETA: Geboren in Nowosibirsk, gearbeitet in Moskau. Ich bin vor einigen Jahren nach Berlin gekommen. Aus persönlichen Gründen. Darüber rede ich nicht gern, wenn Sie erlauben.
 > 노보시비르스크에서 태어나 모스크바에서 일했어요. 몇 년 전 베를린에 왔어요. 개인적인 이유로. 괜찮으시면 그에 대해선 얘기 안 하고 싶어요.
@@ -187,8 +187,8 @@ SWETA: Dann gebe ich ihnen einen Gegner. Nichts verbindet eine Gruppe so schnell
 > 그럼 적을 줘요. 공동의 적만큼 집단을 빨리 묶는 건 없어요. «다른 애들은 지루한 걸 마셔. 우린 아니야.» 구별 짓기가 광고보다 강해요.
 NADJA: Frau Below, das ist genau unsere Philosophie. Die meisten Bewerber reden von «positiven Botschaften». Sie reden von Abgrenzung, von Gegnern. Sie verstehen, wie Aufmerksamkeit wirklich funktioniert.
 > 벨로 씨, 그게 바로 우리 철학이에요. 대부분 지원자는 «긍정적 메시지»를 말해요. 당신은 구별 짓기, 적을 말하죠. 주목이 진짜 어떻게 작동하는지 이해하네요.
-SWETA: Ich habe es in einer harten Schule gelernt. Dort war Aufmerksamkeit keine Kunst, sondern eine Waffe. Ich habe nur gelernt, sie sauber zu halten. Hier wäre es ja nur für Limonade.
-> 혹독한 학교에서 배웠어요. 거기선 주목이 예술이 아니라 무기였죠. 전 그걸 깨끗하게 유지하는 법만 배웠어요. 여긴 레모네이드용이잖아요.
+SWETA: Ich habe es in einer harten Schule gelernt. Dort war Aufmerksamkeit keine Kunst, sondern eine Waffe. Ich habe nur gelernt, sie präzise einzusetzen. Hier wäre es ja nur für Limonade.
+> 혹독한 학교에서 배웠어요. 거기선 주목이 예술이 아니라 무기였죠. 전 그걸 정확하게 쓰는 법만 배웠어요. 여긴 레모네이드용이잖아요.
 NADJA: Vorerst für Limonade. Später vielleicht für Wichtigeres. Für Dinge, bei denen Ihre… harte Schule noch nützlicher ist. Aber eins nach dem anderen. Erst müssen wir uns kennenlernen.
 > 당분간 레모네이드용. 나중엔 어쩌면 더 중요한 것용. 당신의… 혹독한 학교가 더 유용한 것들용. 근데 하나씩. 먼저 서로 알아 가야죠.
 
@@ -257,12 +257,12 @@ SWETA: Ich weiß. Aber es gibt ein Problem mit der Zeit. Patrick ist gewarnt. We
 > 알아요. 근데 시간 문제가 있어요. 파트리크가 경고받았어요. 그가 Spreewerk가 파고 있다고 HH에 알리면, 그들이 조심해져요. 3개월이 너무 길 수 있어요.
 JAN: Das ist das Risiko. Aber die Alternative — zu drängen und aufzufliegen — ist schlimmer. Lieber kommst du mit weniger zurück, aber du kommst zurück. Das ist die Regel über allen Regeln.
 > 그게 위험이야. 근데 대안 — 밀어붙이다 들통나는 것 — 이 더 나빠. 덜 가져와도 돌아오는 게 나아. 그게 모든 규칙 위의 규칙이야.
-SWETA: Und schon am ersten Gespräch hat Nadja mir etwas gegeben. Sie sagte: «Oben Limonade, unten das Echte.» Und sie sagte, «der Chip für unten muss verdient werden.» Das ist eine Landkarte.
-> 그리고 첫 대화에서 벌써 나자가 뭔가 줬어요. «위는 레모네이드, 아래는 진짜»라고 했어요. 그리고 «아래층 칩은 벌어야 한다»고요. 그게 지도예요.
+SWETA: Und schon im ersten Gespräch hat Nadja mir etwas gegeben. Sie sagte: «Oben Limonade, Mode, harmlose Dinge.» Und: «Der Chip für unten, der muss erst verdient werden.» Das ist eine Landkarte.
+> 그리고 첫 대화에서 벌써 나자가 뭔가 줬어요. «위층에선 레모네이드, 패션, 무해한 것들»이라고 했어요. 그리고 «아래층 칩은 먼저 벌어야 한다»고요. 그게 지도예요.
 JAN: Eine Landkarte, ja. Aber nur gezeichnet, noch nicht begangen. Zeichne weiter mit, Sweta, jeden Abend. Bei Elke, nie zuhause, nie am Telefon. Mira richtet dir das sichere Gerät ein.
 > 지도지, 맞아. 근데 그려졌을 뿐 아직 밟지 않았어. 계속 그려, 스베타, 매일 저녁. 엘케네서, 집에서도 전화로도 말고. 미라가 안전한 기기를 설치해 줘.
-MIRA: Schon fertig. Das Gerät sieht aus wie ein normales Zweithandy. Es verschlüsselt alles und löscht sich, wenn jemand dreimal den falschen Code eingibt. Niemand außer uns vier liest mit.
-> 벌써 됐어요. 기기는 평범한 보조 폰처럼 보여요. 전부 암호화하고, 누가 틀린 코드를 세 번 넣으면 스스로 지워져요. 우리 넷 말곤 아무도 못 읽어요.
+MIRA: Schon fertig. Das Gerät sieht aus wie ein normales Zweithandy. Es verschlüsselt alles und löscht sich, wenn jemand dreimal den falschen Code eingibt. Niemand außer uns liest mit.
+> 벌써 됐어요. 기기는 평범한 보조 폰처럼 보여요. 전부 암호화하고, 누가 틀린 코드를 세 번 넣으면 스스로 지워져요. 우리 말곤 아무도 못 읽어요.
 KATRIN: Und noch eine Regel, die ich nicht genug betonen kann: Du sammelst keine Dokumente ein, Sweta. Du fotografierst nichts, du kopierst nichts, du nimmst nichts mit. Das wäre Diebstahl und würde alles vor Gericht wertlos machen.
 > 그리고 아무리 강조해도 지나치지 않은 규칙 하나. 넌 문서를 수집하지 않아, 스베타. 아무것도 찍지 않고, 복사하지 않고, 가져오지 않아. 그건 절도고 법정에서 전부를 무가치하게 만들어.
 SWETA: Nur sehen und erinnern. Ich weiß. Das ist sogar ein Vorteil. Was im Kopf ist, kann keine Durchsuchung finden. Mein Gedächtnis ist das einzige Gerät, das sie mir nicht wegnehmen können.
@@ -301,10 +301,10 @@ SWETA: Ich weiß. Deshalb baue ich Kampagnen, die aussehen wie Treffer, aber ins
 > 알아요. 그래서 명중처럼 보이는데 허공으로 가는 캠페인을 만들어요. 큰 숫자, 효과 없음. 그들은 도달률을 보는데 실제론 아무도 안 닿아요. 할 수 있어요. 그 자체로 하나의 기술이죠.
 JAN: Gut. Zählen, nicht schauen. Wer geht hinein?
 > 좋아. 세기, 쳐다보지 말고. 누가 들어가?
-SWETA: Immer dieselben sechs. Und ehe ich das vergesse: Mein allererster Auftrag war schon seltsam. Eine Meme-Serie. Thema: «Deutsche Enthüllungsmedien bekommen ausländisches Geld.»
-> 늘 같은 여섯. 그리고 잊기 전에. 제 맨 첫 업무부터 이상했어요. 밈 시리즈. 주제: «독일 폭로 매체들은 외국 돈을 받는다.»
-JAN: Deine erste Aufgabe oben, offiziell «Mode», war in Wahrheit eine Kampagne gegen Enthüllungsmedien. Gegen uns.
-> 위층에서 네 첫 업무가, 공식적으론 «패션»인데, 사실은 폭로 매체 겨냥 캠페인이었다고. 우릴 겨냥한.
+SWETA: Heute sechs. Immer dieselben, hin und her. Und ehe ich das vergesse: Mein zweiter Auftrag war noch seltsamer. Eine Meme-Serie. Thema: «Deutsche Enthüllungsmedien bekommen ausländisches Geld.»
+> 오늘은 여섯. 늘 같은 사람들이 들락날락. 그리고 잊기 전에. 두 번째 업무는 더 이상했어요. 밈 시리즈. 주제: «독일 폭로 매체들은 외국 돈을 받는다.»
+JAN: Also neben der «Mode» gleich eine Kampagne gegen Enthüllungsmedien. Gegen uns.
+> 그럼 «패션» 옆에 곧바로 폭로 매체 겨냥 캠페인이라. 우릴 겨냥한.
 SWETA: Nicht namentlich gegen Spreewerk. Allgemein. «Journalisten nehmen fremdes Geld.» Dasselbe Narrativ wie im Deepfake, nur ohne Gesicht. Dieselbe Hand, dasselbe Lied. Nur subtiler.
 > 명시적으로 Spreewerk는 아니에요. 일반적으로. «기자들은 외국 돈을 받는다.» 딥페이크랑 같은 서사, 얼굴만 없이. 같은 손, 같은 노래. 더 미묘할 뿐.
 JAN: Also sollst du, ausgerechnet du, Memes gegen deinen eigenen Berufsstand bauen. Das ist pervers. Wie gehst du damit um?

@@ -46,7 +46,7 @@ JAN: Sie haben meine Sitzhaltung zum Gesprächsthema gemacht, Herr Dr. Thal. Auf
 > 제 앉는 자세를 대화 주제로 삼으셨더군요, 탈 박사님. 초대장에.
 THAL: Weil man über Menschen mehr erfährt, wenn man weiß, wie sie sitzen. Wer gerade sitzt, will gefallen. Wer schief sitzt, will bleiben. Sie, Herr Kowalczyk, wollen bleiben. Das gefällt mir.
 > 사람이 어떻게 앉는지 알면 그 사람에 대해 더 많이 알게 되니까요. 똑바로 앉는 사람은 잘 보이고 싶어 하고. 비스듬히 앉는 사람은 머물고 싶어 하죠. 당신은, 코발치크 씨, 머물고 싶어 하는 사람이에요. 그게 마음에 듭니다.
-JAN: Sie haben sechs Mal nicht geantwortet. Warum jetzt?
+JAN: Sie haben sechsmal nicht geantwortet. Warum jetzt?
 > 여섯 번 답하지 않으셨죠. 왜 지금이에요?
 THAL: Weil ich Fragen nie schriftlich beantworte. Ich bin zu alt für Schriftlichkeit. Ein Brief ist ein Beweis. Ein Gespräch ist ein Gespräch.
 > 질문엔 절대 서면으로 답하지 않으니까요. 서면으로 하기엔 너무 늙었어요. 편지는 증거죠. 대화는 대화고.
@@ -165,7 +165,7 @@ JAN: Nein.
 VOLLMER: Auch nicht hypothetisch?
 > 가정으로도요?
 JAN: Auch nicht hypothetisch. Auch nicht im Konjunktiv. Auch nicht nach dem Dessert.
-> 가정으로도요. 접속법으로도요. 디저트 뒤에도요.
+> 가정으로도 아니요. 접속법으로도 아니요. 디저트 뒤에도 아니요.
 THAL: … Sehen Sie, Hendrik? Das meinte ich.
 > … 봤지, 헨드릭? 내가 말한 게 그거야.
 VOLLMER: Was?
@@ -178,7 +178,7 @@ HAASE: Herr Kowalczyk. Darf ich etwas sagen, das nicht im Konjunktiv ist?
 > 코발치크 씨. 접속법 아닌 말 하나 해도 될까요?
 JAN: Bitte.
 > 하세요.
-HAASE: Meine Mutter hatte Demenz. Das war keine Werbegeschichte. Das war wahr. Und ich habe Pflege Plus gegründet, weil ich glaubte, es besser zu machen.
+HAASE: Meine Mutter hatte Demenz. Das war keine Werbegeschichte. Das war wahr. Und ich habe Pflege Plus gegründet, weil ich glaubte, es besser machen zu können.
 > 어머니가 치매셨어요. 그건 광고 얘기가 아니었어요. 사실이었죠. 그리고 더 잘할 수 있다고 믿어서 Pflege Plus를 세웠어요.
 JAN: Und dann?
 > 그다음엔요?
@@ -302,7 +302,7 @@ THAL: Herr Kowalczyk. Noch eines. Am Tor.
 > 코발치크 씨. 하나 더. 대문에서.
 JAN: Ja?
 > 네?
-THAL: Sie waren an jedem Tisch, an dem wir verloren haben. In Wedding, in Adlershof, in Friedrichshain, in Spandau, im Bundestag. Sechs Mal. Jedes Mal ein kleiner Verlust für uns. Und jedes Mal ein großer Sieg für Sie, der Sie nichts gekostet hat außer Ihrer Ruhe.
+THAL: Sie waren an jedem Tisch, an dem wir verloren haben. In Wedding, in Adlershof, in Friedrichshain, in Spandau, im Bundestag. Sechsmal. Jedes Mal ein kleiner Verlust für uns. Und jedes Mal ein großer Sieg für Sie, der Sie nichts gekostet hat außer Ihrer Ruhe.
 > 당신은 우리가 졌던 모든 식탁에 있었어요. 베딩에서, 아들러스호프에서, 프리드리히스하인에서, 슈판다우에서, 연방의회에서. 여섯 번. 매번 우리에겐 작은 손실. 그리고 매번 당신에겐 평온 말고는 아무 비용도 안 든 큰 승리.
 JAN: Ruhe ist nicht nichts.
 > 평온은 아무것도 아닌 게 아니에요.
@@ -338,7 +338,7 @@ HELENE: … Schreib sie. Ich lese sie. Und ich werde so tun, als würde ich wein
 > … 써. 읽을게. 그리고 우는 척할게. 어렵지 않을 거야.
 JAN: Helene. Erzähl niemandem von der Soljanka. Nie wieder. Niemandem.
 > 헬레네. 솔랸카 얘긴 아무한테도 하지 마. 다시는. 아무한테도.
-HELENE: … Ich habe es nur einem Menschen erzählt. Am Samstag. Beim Frühstück.
-> … 딱 한 사람한테만 얘기했어. 토요일에. 아침 먹으면서.
+HELENE: … Ich habe es nur einem Menschen erzählt. Letzten Samstag. Beim Frühstück.
+> … 딱 한 사람한테만 얘기했어. 지난 토요일에. 아침 먹으면서.
 JAN: … Dann ist das die erste Seite in meinem neuen Notizbuch. Ohne Namen. Nur ein Datum. Samstag. Frühstück.
 > … 그럼 그게 내 새 수첩의 첫 쪽이야. 이름 없이. 날짜만. 토요일. 아침 식사.

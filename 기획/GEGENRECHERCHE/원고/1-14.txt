@@ -37,11 +37,11 @@ HELENE: Und Bezirksamt und Herr Brenner?
 > 그럼 구청이랑 브레너 씨는요?
 MIRA: Die haben ihre Fragen schon. Brenners Frist läuft am Montag ab. Frau Lindemann hat versprochen, bis Mittwoch zu antworten.
 > 거긴 이미 질문을 받았어요. 브레너 씨 기한은 월요일에 끝나요. 린데만 의원님은 수요일까지 답하겠다고 약속했어요.
-HELENE: Gut. Es ist zehn Uhr. Leon, du schickst.
-> 좋아요. 열 시예요. 레온, 당신이 보내요.
+HELENE: Gut. Es ist zehn Uhr. Herr Fischer, Sie schicken.
+> 좋아요. 열 시예요. 피셔 씨가 보내요.
 LEON: Ich? Warum ich?
 > 저요? 왜 저예요?
-HELENE: Weil du diese Recherche seit dem ersten Tag begleitest. Und weil man das einmal im Leben gemacht haben muss.
+HELENE: Weil Sie diese Recherche seit dem ersten Tag begleiten. Und weil man das einmal im Leben gemacht haben muss.
 > 첫날부터 이 취재를 함께했으니까요. 그리고 이건 평생 한 번은 해 봐야 하는 일이니까요.
 LEON: Okay. Fünf Mails. Gesendet.
 > 알겠어요. 메일 다섯 통. 보냈습니다.
@@ -65,8 +65,8 @@ LEON: «Mein Neffe Lukas wird ab dem Wintersemester 2027 in Berlin studieren. Di
 > «제 조카 루카스는 2027년 겨울 학기부터 베를린에서 공부할 예정입니다. 프리드리히슈트라세 주소는 제 자문인의 실수였습니다. 그 밖의 질문에는 답하지 않겠습니다.»
 KATRIN: «Ein Fehler meines Beraters.» Wer ist sein Berater?
 > «자문인의 실수»라. 그 사람 자문인이 누군데?
-MIRA: Das schreibt er nicht. Aber ich wette, er heißt nicht zufällig Kasper.
-> 그건 안 썼어요. 그래도 장담하는데, 공교롭게도 그 이름이 카스퍼는 아닐 거예요.
+MIRA: Das schreibt er nicht. Aber ich wette, er heißt Kasper. Rein zufällig natürlich.
+> 그건 안 썼어요. 그래도 장담하는데, 이름이 카스퍼일걸요. 물론 순전히 우연이겠지만요.
 HELENE: Keine Wetten im Text, Mira.
 > 기사엔 내기 같은 거 쓰지 마요, 미라.
 MIRA: Natürlich nicht. Nur hier.
@@ -90,7 +90,7 @@ HELENE: Lies sie ganz vor. Das ist wichtig.
 MIRA: «Das Bezirksamt hat Unregelmäßigkeiten bei der Genehmigung von sechs Umwandlungen festgestellt. Gegen einen Mitarbeiter wurde ein Disziplinarverfahren eingeleitet. Der Vorgang wurde der Staatsanwaltschaft übergeben.»
 > «구청은 전환 허가 여섯 건에서 비정상적인 점을 확인했습니다. 직원 한 명에 대해 징계 절차를 개시했습니다. 이 사안은 검찰에 넘겼습니다.»
 JAN: Staatsanwaltschaft. Das ist groß.
-> 검찰. 이건 크다.
+> 검찰. 이건 큰 건이야.
 MIRA: Und weiter: «Das Bezirksamt prüft, ob die Umwandlungen rückgängig gemacht werden können. Den Hinweisen der Presse sind wir dankbar.»
 > 그리고 이어서. «구청은 전환을 되돌릴 수 있는지 검토하고 있습니다. 언론의 제보에 감사드립니다.»
 LEON: Sie bedankt sich bei uns. Offiziell.
@@ -100,7 +100,7 @@ HELENE: Das passiert selten. Druckt es aus und hängt es an die Wand. Neben die 
 JAN: Und Thal & Partner? Der Fonds? Spreeblick?
 > 그럼 탈 & 파트너는요? 펀드는? 슈프레블릭은?
 KATRIN: Spreeblick und der Fonds antworten über Hardenberg & Voss. Sie verweisen auf das Gerichtsverfahren. Kein Kommentar.
-> 슈프레블릭이랑 펀드는 하르덴베르크 & 포스를 통해 답했어요. 소송 중이라며 노코멘트.
+> 슈프레블릭이랑 펀드는 하르덴베르크 & 포스를 통해 답했어. 소송 중이라며 노코멘트.
 JAN: Und Thal?
 > 그럼 탈은?
 LEON: Thal hat nicht geschrieben. Thal hat angerufen. Er will dich treffen, Jan. Persönlich. Morgen um elf. In seinem Büro.
@@ -193,8 +193,8 @@ VOSS: Das hat mit meiner Mandantin nichts zu tun.
 > 그건 제 의뢰인과 아무 관련이 없습니다.
 RICHTERIN: Das werden wir sehen. Bitte weiter.
 > 그건 두고 보죠. 계속하세요.
-RICHTERIN: Herr Dr. Voss?
-> 포스 박사님?
+RICHTERIN: Herr Dr. Voss, was bedeutet «natürliche Fluktuation abwarten» bei einem Achtzigjährigen?
+> 포스 박사님, 여든 살 세입자에게 «자연 감소 기다릴 것»은 무슨 뜻입니까?
 VOSS: Das ist… eine unglückliche Formulierung eines Mitarbeiters.
 > 그건… 한 직원의 부적절한 표현입니다.
 RICHTERIN: Eine unglückliche Formulierung. Ich notiere das.
@@ -212,7 +212,7 @@ RICHTERIN: Danke, Frau Hoffmann. Die Kammer zieht sich zur Beratung zurück.
 LEON: Wie lange dauert das?
 > 얼마나 걸려요?
 KATRIN: Eine Stunde. Oder einen Tag. Man weiß es nie.
-> 한 시간. 아니면 하루. 그건 아무도 몰라.
+> 한 시간. 아니면 하루. 그건 아무도 몰라요.
 RICHTERIN: Die Kammer verkündet folgenden Beschluss: Der Antrag wird im Wesentlichen zurückgewiesen.
 > 재판부는 다음과 같이 결정합니다. 신청은 대부분 기각합니다.
 RICHTERIN: Die Antragsgegnerin darf über Inhalt und Existenz der Freizugsplanung und der internen Mails berichten. Es besteht ein überragendes öffentliches Interesse.

@@ -9,7 +9,7 @@
 @cast HELENE | 헬레네 브란트 (59) · 편집장
 @cast MIRA | 미라 아이든 (31) · 데이터 기자
 @cast KATRIN | 카트린 볼니 박사 (52) · 변호사
-@cast BEAMTIN | 크나우어 검사보 (44) · 수사 지휘 검사
+@cast BEAMTIN | 크나우어 검사 (44) · 베를린 검찰, 수사 지휘
 @note ※ 색출 편. 수색과 대면. 파트리크는 돈과 '구원자 환상'으로 움직인 도구였고, 색출되자 '난 작은 고기, 당신들 재단에도 친구가 있다'며 7부(그루네발트)를 복선으로 연다. 기자는 그를 괴물로도 면죄도 하지 않고 있는 그대로 그린다. 등장 인물 가상.
 @note ※ 표현 초점: die Einschleusung · der Datendiebstahl · das Geständnis · die Strafanzeige · der Auftraggeber · ich bin nur ein kleiner Fisch
 @next 4부 13화 «Sweta ist aufgeflogen» — 파트리크 체포 소식에 HH가 내부 조사를 시작하고, 스베타가 노출되어 러시아어권 계정들이 그녀와 가족을 협박한다.
@@ -60,7 +60,7 @@ JAN: Du weißt genau, was du getan hast, Patrick. Und das Einzige, was ich jetzt
 DANA: Herr Patrick Wendt? Staatsanwaltschaft Berlin, Kriminalpolizei. Mein Name ist Schuster. Ich habe einen Durchsuchungsbeschluss gegen Sie. Wegen Ausspähens von Daten, Datenveränderung und Verdachts der geheimdienstlichen Agententätigkeit. Hier ist der Beschluss.
 > 파트리크 벤트 씨? 베를린 검찰, 수사경찰입니다. 제 이름은 슈스터예요. 당신에 대한 수색영장이 있어요. 데이터 염탐, 데이터 변경, 그리고 정보기관 첩보 활동 혐의로요. 여기 영장이에요.
 PATRICK: Gegen mich? Das muss ein Irrtum sein. Ich bin der IT-Verantwortliche hier. Ich schütze diese Redaktion vor genau solchen Dingen. Jan, sag ihr das. Sag ihr, dass ich auf eurer Seite bin.
-> 저한테요? 착오일 거예요. 전 여기 IT 책임자예요. 바로 그런 것들로부터 이 편집국을 지켜요. 얀, 그렇게 말해 줘요. 제가 당신들 편이라고 말해 줘요.
+> 저한테요? 착오일 거예요. 전 여기 IT 책임자예요. 바로 그런 것들로부터 이 편집국을 지켜요. 얀, 이분한테 말해 줘. 내가 너희 편이라고 말해 줘.
 JAN: …
 > …
 DANA: Herr Kowalczyk sagt gar nichts, Herr Wendt. Er muss nicht. Die Beweise sprechen. Sie haben das Recht zu schweigen und das Recht auf einen Anwalt. Ich rate Ihnen, beides zu nutzen. Bitte treten Sie von den Rechnern weg. Fassen Sie nichts an.
@@ -77,8 +77,8 @@ PATRICK: Du verdrehst wieder jedes Wort, Mira. Das ist genau die Art, wie ihr ar
 > 넌 또 모든 말을 비틀어, 미라. 그게 바로 너희가 일하는 방식이야. 무해한 문장을 가져다 자백으로 만들어.
 JAN: Niemand verdreht etwas, Patrick. Wir hören nur genau zu. Das ist unser Beruf. Und das Problem ist nicht, dass wir deine Worte verdrehen. Das Problem ist, dass deine Worte, gerade gesprochen, in eine einzige Richtung zeigen. Du hörst es selbst, deshalb wirst du so laut.
 > 아무도 뭘 안 비틀어, 파트리크. 우린 그저 자세히 들어. 그게 우리 직업이야. 그리고 문제는 우리가 네 말을 비트는 게 아니야. 문제는 네 말이, 방금 한 말이, 한 방향만 가리킨다는 거야. 넌 스스로 들어, 그래서 그렇게 커지는 거고.
-MIRA: Jemand will dir etwas anhängen. Dieselben Worte, die du vor Wochen über Leon gesagt hast, Patrick. «Vielleicht hat jemand Beweise auf meinen Rechner gelegt.» Erinnerst du dich? Damals war es gelogen. Und jetzt auch.
-> 누가 너한테 뒤집어씌우려 한다. 몇 주 전 레온에 대해 네가 한 바로 그 말이야, 파트리크. «누가 제 컴퓨터에 증거를 심었을지도.» 기억나? 그땐 거짓말이었어. 그리고 지금도.
+MIRA: «Jemand will mir etwas anhängen.» Weißt du, wer das vor Wochen gesagt hat, Patrick? Leon. Und bei ihm war es die Wahrheit, weil du es warst, der ihm etwas angehängt hat. Bei dir ist es nur eine Ausrede.
+> «누가 나한테 뒤집어씌우려 한다.» 몇 주 전에 누가 그 말을 했는지 알아, 파트리크? 레온이야. 그리고 그한텐 그게 진실이었어, 그한테 뒤집어씌운 게 너였으니까. 너한텐 핑계일 뿐이고.
 PATRICK: Wo ist Leon überhaupt? Wenn ihr so sicher seid, dass ich es war, warum ist der Junge nicht hier, um es zu genießen?
 > 레온은 대체 어디 있어? 내가 범인이라고 그렇게 확신하면 왜 그 애가 즐기러 여기 안 와 있어?
 JAN: Leon ist nicht hier, weil er kein Mensch ist, der Rache genießt. Er hat wochenlang gelitten, weil du ihn als Blitzableiter benutzt hast. Das steht in euren eigenen Unterlagen. «Leon als Blitzableiter nutzen.» Deine Handschrift, Patrick, oder die deiner Auftraggeber.
@@ -93,8 +93,8 @@ HELENE: Ein junger Mensch, der an sich selbst zu zweifeln begann, weil du einen 
 # 장면 2 — DER ERSTE RISS
 PATRICK: Mira. Du. Natürlich. Du hast schon immer zu viel in allem gesehen. Das ist deine Rache, weil ich besser war als du in deinem eigenen Fach. Du hast mir nie verziehen, dass die Redaktion mich für die Sicherheit geholt hat und nicht dich.
 > 미라. 너구나. 당연하지. 넌 늘 모든 걸 너무 많이 봤어. 이게 네 복수야, 네 분야에서 내가 너보다 나아서. 편집국이 보안에 널 아니라 날 데려온 걸 넌 결코 용서 못 했지.
-MIRA: Das ist eine interessante Geschichte, Patrick. Aber sie hilft dir nicht. Denn meine angebliche Eifersucht hat weder dein Admin-Konto bei HH angelegt noch das Deepfake von Jan verbreitet noch gestern Nacht unsere Köder-Datei geöffnet. Das warst du. Und ich kann jeden einzelnen Schritt beweisen.
-> 흥미로운 이야기야, 파트리크. 근데 너한테 도움 안 돼. 내 소위 질투가 HH에 네 관리자 계정을 만든 것도, 얀 딥페이크를 퍼뜨린 것도, 어젯밤 우리 미끼 파일을 연 것도 아니니까. 그건 너였어. 그리고 난 모든 걸음을 하나하나 증명할 수 있어.
+MIRA: Das ist eine interessante Geschichte, Patrick. Aber sie hilft dir nicht. Denn meine angebliche Eifersucht hat weder dein Admin-Konto bei HH angelegt noch das Deepfake von Jan verbreitet noch vor ein paar Tagen unsere Köder-Datei geöffnet. Das warst du. Und ich kann jeden einzelnen Schritt beweisen.
+> 흥미로운 이야기야, 파트리크. 근데 너한테 도움 안 돼. 내 소위 질투가 HH에 네 관리자 계정을 만든 것도, 얀 딥페이크를 퍼뜨린 것도, 며칠 전 우리 미끼 파일을 연 것도 아니니까. 그건 너였어. 그리고 난 모든 걸음을 하나하나 증명할 수 있어.
 PATRICK: Köder-Datei? Was für eine Köder-Datei? Ich weiß nicht, wovon du redest.
 > 미끼 파일? 무슨 미끼 파일? 네가 무슨 말 하는지 모르겠어.
 DANA: Herr Wendt, ich rate Ihnen dringend, jetzt nichts mehr zu sagen. Jeder Satz, mit dem Sie sich zu verteidigen versuchen, kann gegen Sie verwendet werden. Warten Sie auf Ihren Anwalt.
@@ -105,24 +105,24 @@ HELENE: Patrick, ich habe dich über ein Jahr lang wie einen Kollegen behandelt.
 > 파트리크, 난 1년 넘게 널 동료처럼 대했어. 널 믿었고, 커피를 끓여 줬고, 네 어머니가 아플 때 안부를 물었어. 그리고 내내 넌 우리 대화를 우릴 파괴하려는 에이전시에 팔았지. 그게 내가 제일 이해 못 하는 거야. 행위가 아니라. 그 와중의 차가움.
 PATRICK: Kälte. Sie nennen es Kälte. Ich nenne es Überleben. Sie haben leicht reden, Frau Brandt, mit Ihrer Stiftung und Ihrem guten Gewissen. Ich hatte nichts von alledem. Ich hatte nur Rechnungen und Leute, die mir drohten.
 > 차가움. 그걸 차가움이라 하네요. 전 생존이라 해요. 말이야 쉽죠, 브란트 씨, 재단이랑 좋은 양심을 가진 당신은. 전 그런 게 하나도 없었어요. 청구서랑 절 협박하는 사람들만 있었죠.
-HELENE: Ich habe nicht leicht reden, Patrick. Ich habe diese Stiftung aus dem Nichts aufgebaut, in dreißig Jahren, gegen hundert Widerstände. Und ich hatte auch Momente, in denen mir jemand Geld anbot, um eine Geschichte sterben zu lassen. Ich habe immer Nein gesagt. Nicht, weil es leicht war. Weil es richtig war.
-> 말이야 쉬운 게 아니야, 파트리크. 난 이 재단을 무에서 지었어, 30년에 걸쳐, 백 가지 저항에 맞서. 그리고 나도 누가 기사를 죽이라고 돈을 내민 순간들이 있었어. 난 늘 아니라고 했어. 쉬워서가 아니라. 옳아서.
+HELENE: Ich habe nicht leicht reden, Patrick. Ich habe diese Stiftung aus dem Nichts aufgebaut, gegen hundert Widerstände. Und in dreißig Jahren Journalismus hatte ich auch Momente, in denen mir jemand Geld anbot, um eine Geschichte sterben zu lassen. Ich habe immer Nein gesagt. Nicht, weil es leicht war. Weil es richtig war.
+> 말이야 쉬운 게 아니야, 파트리크. 난 이 재단을 무에서 지었어, 백 가지 저항에 맞서. 그리고 30년 기자 생활 동안 나도 누가 기사를 죽이라고 돈을 내민 순간들이 있었어. 난 늘 아니라고 했어. 쉬워서가 아니라. 옳아서.
 PATRICK: Dann sind Sie eine bessere Person als ich. Glückwunsch. Aber nicht jeder hat die Kraft, immer Nein zu sagen. Manche von uns zerbrechen. Und dann nehmen sie das Geld.
 > 그럼 당신은 저보다 나은 사람이에요. 축하해요. 근데 누구나 늘 아니라고 할 힘이 있는 건 아니에요. 우리 중 일부는 부서져요. 그리고 돈을 받죠.
 JAN: Das stimmt, Patrick. Nicht jeder hat die Kraft. Und wer zerbricht, verdient Mitgefühl. Aber du bist nicht einfach zerbrochen und hast Geld genommen. Du hast aktiv geholfen, andere zu zerstören. Du hast ein Deepfake gefüttert, das mich fast ruiniert hätte. Du hast einen Jungen zum Sündenbock gemacht. Das ist nicht Zerbrechen. Das ist Mittäterschaft.
 > 맞아, 파트리크. 누구나 힘이 있는 건 아니야. 그리고 부서지는 사람은 연민받을 자격이 있어. 근데 넌 그냥 부서져서 돈을 받은 게 아니야. 다른 사람을 파괴하는 걸 능동적으로 도왔어. 날 거의 파멸시킬 뻔한 딥페이크를 먹였어. 애를 희생양으로 만들었어. 그건 부서짐이 아니야. 공범이야.
 PATRICK: Mittäterschaft. Ja. Vielleicht. Aber wisst ihr was? Ich habe nie den Abzug gedrückt. Ich habe nur die Munition geliefert. Die, die wirklich zielen, sitzen woanders. Und die werdet ihr nie kriegen. Nie.
-> 공범. 네. 어쩌면. 근데 있잖아요? 전 방아쇠를 당긴 적 없어요. 탄약만 댔죠. 진짜 조준하는 자들은 다른 데 앉아 있어요. 그리고 그들을 당신들은 결코 못 잡아요. 결코.
+> 공범. 그래. 어쩌면. 근데 그거 알아? 난 방아쇠를 당긴 적 없어. 탄약만 댔지. 진짜 조준하는 자들은 다른 데 앉아 있어. 그리고 그들을 너흰 결코 못 잡아. 결코.
 
 # 장면 3 — DIE BEWEISE
 DANA: Herr Wendt, ich lege Ihnen jetzt dar, was wir haben. Nicht, um mit Ihnen zu diskutieren, sondern damit Sie Ihre Lage verstehen. Erstens: ein Fernzugriffsprogramm, von Ihrem Admin-Konto installiert, auf drei Redaktionsrechnern. Dokumentiert.
 > 벤트 씨, 이제 우리가 가진 걸 제시할게요. 당신과 토론하려는 게 아니라, 당신 처지를 이해하도록. 첫째, 당신 관리자 계정으로 설치된 원격 접속 프로그램, 편집국 컴퓨터 세 대에. 기록됨.
-DANA: Zweitens: Dieses Programm sendete Audio in einem Format, das für KI-Stimmtraining geeignet ist. Kurz bevor ein Deepfake von Herrn Kowalczyk mit genau seiner internen Sprechweise auftauchte. Drittens: Das Gerät, das das Deepfake verbreitete, hat denselben Hardware-Fingerabdruck wie das, mit dem gestern Nacht eine bestimmte Datei geöffnet wurde.
-> 둘째, 이 프로그램은 AI 음성 학습에 적합한 형식으로 음성을 보냈어요. 코발치크 씨의 바로 그 내부 말투를 담은 딥페이크가 나타나기 직전에. 셋째, 딥페이크를 퍼뜨린 기기는 어젯밤 특정 파일을 연 것과 같은 하드웨어 지문을 가졌어요.
+DANA: Zweitens: Dieses Programm sendete Audio in einem Format, das für KI-Stimmtraining geeignet ist. Kurz bevor ein Deepfake von Herrn Kowalczyk mit genau seiner internen Sprechweise auftauchte. Drittens: Das Gerät, das das Deepfake verbreitete, hat denselben Hardware-Fingerabdruck wie das, mit dem vor drei Tagen eine bestimmte Datei geöffnet wurde.
+> 둘째, 이 프로그램은 AI 음성 학습에 적합한 형식으로 음성을 보냈어요. 코발치크 씨의 바로 그 내부 말투를 담은 딥페이크가 나타나기 직전에. 셋째, 딥페이크를 퍼뜨린 기기는 사흘 전 특정 파일을 연 것과 같은 하드웨어 지문을 가졌어요.
 PATRICK: Das beweist gar nichts. Formate, Fingerabdrücke — das kann man alles manipulieren. Ich bin Fachmann, ich weiß, wie leicht man so etwas fälscht. Sie haben nichts Konkretes. Nur Technik, die man drehen kann, wie man will.
 > 그건 아무것도 증명 안 해요. 형식, 지문 — 다 조작할 수 있어요. 전 전문가예요, 그런 걸 얼마나 쉽게 위조하는지 알아요. 당신들은 구체적인 게 없어요. 마음대로 돌릴 수 있는 기술뿐이죠.
-DANA: Dann kommt das Konkrete. Viertens, und das ist entscheidend: Die gestern geöffnete Datei enthielt den erfundenen Namen eines nicht existierenden Staatssekretärs. Dieser Name, den es auf der ganzen Welt nur in dieser einen Datei gab, steht seit heute früh auf einer Themenliste der Agentur Hype und Hafen. Mit Ihren Initialen daneben.
-> 그럼 구체적인 게 와요. 넷째, 그리고 이게 결정적이에요. 어제 열린 파일엔 존재하지 않는 차관의 지어낸 이름이 들어 있었어요. 온 세상에 이 한 파일에만 있던 이 이름이, 오늘 아침부터 하이프 운트 하펜 에이전시의 주제 목록에 있어요. 당신 이니셜과 함께요.
+DANA: Dann kommt das Konkrete. Viertens, und das ist entscheidend: Die vor drei Tagen geöffnete Datei enthielt den erfundenen Namen eines nicht existierenden Staatssekretärs. Dieser Name, den es auf der ganzen Welt nur in dieser einen Datei gab, steht seit vorgestern auf einer Themenliste der Agentur Hype und Hafen. Mit Ihren Initialen daneben.
+> 그럼 구체적인 게 와요. 넷째, 그리고 이게 결정적이에요. 사흘 전 열린 파일엔 존재하지 않는 차관의 지어낸 이름이 들어 있었어요. 온 세상에 이 한 파일에만 있던 이 이름이, 그저께부터 하이프 운트 하펜 에이전시의 주제 목록에 있어요. 당신 이니셜과 함께요.
 PATRICK: Das… das ist unmöglich. Niemand konnte wissen, dass… Ich meine, ich weiß nichts von einer solchen Liste.
 > 그건… 그건 불가능해요. 아무도 알 수 없었는데… 그러니까, 전 그런 목록 몰라요.
 JAN: «Niemand konnte wissen, dass.» Das war fast ein Geständnis, Patrick. Du wolltest sagen: Niemand konnte wissen, dass du die Datei zu HH getragen hast. Weil du dachtest, es sei geheim. Aber es war kein Geheimnis. Es war eine Falle. Und du bist hineingegangen.
@@ -145,22 +145,22 @@ PATRICK: Mein Gerät kann gestohlen worden sein. Jemand kann sich als ich ausgeg
 > 내 기기가 도난당했을 수도. 누가 나인 척했을 수도.
 MIRA: Dein Gerät hat in derselben Nacht, in der es angeblich gestohlen war, dreimal auf deinen privaten E-Mail-Account zugegriffen. Ein Dieb liest keine Privatmails. Ein Dieb löscht Spuren und verschwindet. Das Gerät war die ganze Nacht bei dir, Patrick. In deiner Hand.
 > 네 기기는 소위 도난당한 그날 밤에 네 개인 이메일 계정에 세 번 접속했어. 도둑은 개인 메일을 안 읽어. 도둑은 흔적을 지우고 사라져. 기기는 밤새 네 곁에 있었어, 파트리크. 네 손에.
+DANA: Dann hätten Sie den Diebstahl gemeldet, Herr Wendt. Haben Sie aber nicht. Ein Mann, dessen Gerät gestohlen wird und der damit Straftaten begangen sieht, geht zur Polizei. Sie sind nicht zur Polizei gegangen. Weil nichts gestohlen wurde. Weil Sie es selbst waren. Jede Ihrer Ausreden erzeugt eine neue Lücke, die gegen Sie spricht.
+> 그럼 도난 신고를 하셨겠죠, 벤트 씨. 안 하셨어요. 기기를 도난당하고 그걸로 범죄가 저질러지는 걸 보는 사람은 경찰에 가요. 당신은 경찰에 안 갔어요. 아무것도 안 도둑맞았으니까. 당신 자신이었으니까. 당신의 변명 하나하나가 당신한테 불리한 새 틈을 만들어요.
 PATRICK: Das… das kann Zufall sein. Eine automatische Synchronisation.
 > 그건… 우연일 수도. 자동 동기화거나.
 MIRA: Eine automatische Synchronisation tippt nicht um drei Uhr nachts ein Passwort falsch ein und beim zweiten Versuch richtig. Das tut nur ein müder Mensch. Du warst es, nachts um drei, müde, und hast dich bei deinem eigenen Konto vertippt. Maschinen vertippen sich nicht. Menschen schon.
 > 자동 동기화는 새벽 3시에 비밀번호를 틀리게 치고 두 번째에 맞게 안 쳐. 그건 피곤한 사람만 해. 너였어, 새벽 3시에, 피곤하게, 네 계정에 오타를 냈지. 기계는 오타를 안 내. 사람은 내고.
 PATRICK: … Ihr habt wirklich an alles gedacht.
 > … 너희 정말 전부를 생각했구나.
+JAN: Nein, Patrick. Wir haben nicht an alles gedacht. Wir haben nur genau hingeschaut. Das ist der Unterschied zwischen uns und der Fabrik, für die du gearbeitet hast. Sie erfinden. Wir schauen hin. Und am Ende gewinnt fast immer der, der genauer hinschaut. Nicht der, der besser erfindet.
+> 아니야, 파트리크. 우린 전부를 생각한 게 아니야. 그저 자세히 봤을 뿐이야. 그게 우리랑 네가 일한 공장의 차이야. 그들은 지어내. 우린 들여다봐. 그리고 끝엔 거의 늘 더 자세히 보는 자가 이겨. 더 잘 지어내는 자가 아니라.
 PATRICK: Ein getippter Fehler um drei Uhr nachts. Ausgerechnet das bringt mich zu Fall. Nicht die großen Dinge, die ich so sorgfältig verborgen habe. Ein müder Fingerdruck.
 > 새벽 3시의 오타 하나. 하필 그게 날 무너뜨리네. 내가 그렇게 조심히 숨긴 큰 것들이 아니라. 피곤한 손가락 하나.
 MIRA: So ist es fast immer, Patrick. Die großen Dinge verbirgt jeder sorgfältig. Es sind die kleinen, menschlichen Momente, die einen verraten. Ein Tippfehler, ein «äh», ein Blick zu lang. Deine Fabrik baut perfekte Lügen. Aber ihr seid alle Menschen, und Menschen machen menschliche Fehler. Daran erkennt man euch.
 > 거의 늘 그래, 파트리크. 큰 것들은 다들 조심히 숨겨. 사람을 드러내는 건 작고 인간적인 순간이야. 오타 하나, «어» 하나, 1초 긴 눈길. 네 공장은 완벽한 거짓을 지어. 근데 너흰 다 사람이고, 사람은 인간적인 실수를 해. 그걸로 너흴 알아봐.
 JAN: Und das ist am Ende unsere größte Hoffnung, Patrick. Solange die, die Lügen bauen, Menschen bleiben, machen sie menschliche Fehler. Und solange es Menschen gibt, die genau hinschauen, werden diese Fehler gefunden. Das ist kein Triumph der Technik. Es ist ein Triumph der Aufmerksamkeit.
 > 그리고 그게 결국 우리 가장 큰 희망이야, 파트리크. 거짓을 짓는 자들이 사람으로 남는 한, 인간적인 실수를 해. 그리고 자세히 보는 사람이 있는 한, 그 실수는 발견돼. 기술의 승리가 아니야. 주의 깊음의 승리지.
-JAN: Nein, Patrick. Wir haben nicht an alles gedacht. Wir haben nur genau hingeschaut. Das ist der Unterschied zwischen uns und der Fabrik, für die du gearbeitet hast. Sie erfinden. Wir schauen hin. Und am Ende gewinnt fast immer der, der genauer hinschaut. Nicht der, der besser erfindet.
-> 아니야, 파트리크. 우린 전부를 생각한 게 아니야. 그저 자세히 봤을 뿐이야. 그게 우리랑 네가 일한 공장의 차이야. 그들은 지어내. 우린 들여다봐. 그리고 끝엔 거의 늘 더 자세히 보는 자가 이겨. 더 잘 지어내는 자가 아니라.
-DANA: Dann hätten Sie den Diebstahl gemeldet, Herr Wendt. Haben Sie aber nicht. Ein Mann, dessen Gerät gestohlen wird und der damit Straftaten begangen sieht, geht zur Polizei. Sie sind nicht zur Polizei gegangen. Weil nichts gestohlen wurde. Weil Sie es selbst waren. Jede Ihrer Ausreden erzeugt eine neue Lücke, die gegen Sie spricht.
-> 그럼 도난 신고를 하셨겠죠, 벤트 씨. 안 하셨어요. 기기를 도난당하고 그걸로 범죄가 저질러지는 걸 보는 사람은 경찰에 가요. 당신은 경찰에 안 갔어요. 아무것도 안 도둑맞았으니까. 당신 자신이었으니까. 당신의 변명 하나하나가 당신한테 불리한 새 틈을 만들어요.
 
 # 장면 4 — DER ZUSAMMENBRUCH
 PATRICK: Eine Falle. Ihr habt mir eine Falle gestellt. Das ist illegal. Das ist Anstiftung. Jeder Anwalt kippt das.
@@ -177,8 +177,8 @@ HELENE: Du hattest Schulden. Das ist ein Grund, es zu verstehen. Es ist kein Gru
 > 넌 빚이 있었어. 그건 이해할 이유야. 면죄할 이유가 아니라. 많은 사람이 빚이 있어, 파트리크, 그래도 동료를 외세에 안 팔아. 빚은 '왜'를 설명해. '무엇을'은 안 지워.
 PATRICK: Und was hätten Sie an meiner Stelle getan, Frau Brandt? Wenn vor Ihrer Wohnungstür zwei Männer stehen und sagen, das wäre schade um Ihre Mutter in ihrem Pflegeheim?
 > 그럼 제 입장이면 뭘 하셨겠어요, 브란트 씨? 집 문 앞에 두 남자가 서서 요양원의 당신 어머니가 안됐겠다고 하면?
-HELENE: Dann wäre ich zur Polizei gegangen, Patrick. Genau wie du es gestern hättest tun können, als du Angst bekamst. Du hattest in jedem Moment die Wahl, die Seite zu wechseln. Du hast sie nie genutzt. Nicht nach einem Monat, nicht nach einem Jahr. Das ist der Punkt.
-> 그럼 난 경찰에 갔을 거야, 파트리크. 네가 무서워졌을 때 어제 그럴 수 있었던 것처럼. 넌 매 순간 편을 바꿀 선택이 있었어. 결코 안 썼지. 한 달 뒤에도, 1년 뒤에도. 그게 핵심이야.
+HELENE: Dann wäre ich zur Polizei gegangen, Patrick. Genau wie du es neulich hättest tun können, als du Angst bekamst. Du hattest in jedem Moment die Wahl, die Seite zu wechseln. Du hast sie nie genutzt. Nicht nach einem Monat, nicht nach einem Jahr. Das ist der Punkt.
+> 그럼 난 경찰에 갔을 거야, 파트리크. 네가 무서워졌을 때 얼마 전에도 그럴 수 있었던 것처럼. 넌 매 순간 편을 바꿀 선택이 있었어. 결코 안 썼지. 한 달 뒤에도, 1년 뒤에도. 그게 핵심이야.
 PATRICK: Zur Polizei. Als ob die mich beschützt hätten vor Leuten, die überall Freunde haben. Sie sind naiv, Frau Brandt. Rührend naiv.
 > 경찰에. 어디에나 친구가 있는 자들로부터 그들이 절 지켜 준 것처럼. 순진하세요, 브란트 씨. 가슴 아플 만큼 순진해요.
 DANA: Da muss ich einhaken, Herr Wendt. Es gibt Zeugenschutz. Es gibt Kronzeugenregelungen. Hätten Sie sich vor einem Jahr bei uns gemeldet und ausgesagt, säßen Sie heute vielleicht geschützt da statt als Beschuldigter. Die Tür stand die ganze Zeit offen. Sie sind nicht hindurchgegangen. Auch das war Ihre Entscheidung.
@@ -203,12 +203,12 @@ PATRICK: … Vom ersten Tag an. Der Hackerangriff, nach dem ihr mich eingestellt
 > … 첫날부터. 너희가 날 고용한 그 해커 공격 — 내가 직접 같이 조직했어. 난 보내졌어. 난 옆다리로 배신한 너희 IT 담당이 결코 아니었어. 난 처음부터 너희한테 IT를 연기한 그들 사람이었어. 내가 정직했던 날은 없었어. 단 하루도.
 JAN: Kein einziger Tag. Ein Jahr lang, kein einziger ehrlicher Tag. Danke, Patrick. Das ist die Antwort, die ich gebraucht habe. Nicht, um dich zu hassen. Um aufzuhören, mich zu fragen, ob ich etwas übersehen habe. Ich habe nichts übersehen. Es war von Anfang an eine Lüge. Da kann man nichts übersehen.
 > 단 하루도. 1년 내내, 정직한 날 단 하루도. 고마워, 파트리크. 그게 내가 필요했던 답이야. 널 증오하려고가 아니라. 내가 뭘 놓쳤나 자문하길 멈추려고. 난 아무것도 안 놓쳤어. 처음부터 거짓말이었어. 거기선 놓칠 게 없어.
-PATRICK: Der Hackerangriff — ich habe ihn mit organisiert. Wir haben eure alten Systeme lahmgelegt, gerade genug, dass ihr Panik bekamt und schnell jemanden brauchtet. Und dann stand ich da. Mit perfekten Referenzen. Alle gefälscht, alle von meinen Auftraggebern besorgt. Ihr habt mich mit offenen Armen empfangen.
-> 해커 공격 — 제가 같이 조직했어요. 당신들 옛 시스템을 마비시켰죠, 딱 당신들이 공황에 빠져 급히 누가 필요할 만큼. 그러고 제가 거기 있었어요. 완벽한 추천서와 함께. 다 위조, 다 제 발주자들이 마련한. 당신들은 두 팔 벌려 절 맞았죠.
+PATRICK: Und es war einfach. Wir haben eure alten Systeme lahmgelegt, gerade genug, dass ihr Panik bekamt und schnell jemanden brauchtet. Und dann stand ich da. Mit perfekten Referenzen. Alle gefälscht, alle von meinen Auftraggebern besorgt. Ihr habt mich mit offenen Armen empfangen.
+> 그리고 쉬웠어. 너희 옛 시스템을 마비시켰지, 딱 너희가 공황에 빠져 급히 누가 필요할 만큼. 그러고 내가 거기 있었어. 완벽한 추천서와 함께. 다 위조, 다 내 발주자들이 마련한. 너흰 두 팔 벌려 날 맞았지.
 JAN: Wir haben dich eingestellt, weil wir in Panik waren und dankbar für jede Hilfe. Deine Auftraggeber haben genau diese Panik erst erzeugt. Sie haben die Krankheit geschickt und gleich den Arzt dazu. Und wir haben dem Arzt vertraut, weil wir die Krankheit so fürchteten.
 > 우린 공황에 빠져 어떤 도움에도 고마워서 널 고용했어. 네 발주자들이 바로 그 공황을 먼저 만들었고. 병을 보내고 거기에 의사까지 바로 붙였어. 그리고 우린 병이 너무 무서워서 의사를 믿었지.
 PATRICK: Genau. Das ist das Schöne an der Methode. Man schafft das Problem, für das man die Lösung schon in der Tasche hat. Niemand misstraut dem Retter in der Not. Ich war euer Retter. Deshalb habt ihr ein Jahr lang nichts gemerkt.
-> 바로요. 그게 그 방법의 아름다운 점이에요. 해법을 이미 주머니에 가진 문제를 만들어요. 아무도 위기의 구원자를 안 의심해요. 전 당신들 구원자였죠. 그래서 1년 동안 아무것도 못 알아챈 거예요.
+> 바로 그거야. 그게 그 방법의 아름다운 점이지. 해법을 이미 주머니에 가진 문제를 만드는 거. 아무도 위기의 구원자를 안 의심해. 난 너희 구원자였지. 그래서 1년 동안 아무것도 못 알아챈 거야.
 HELENE: Du sagst «das Schöne an der Methode», Patrick. Über etwas, das Menschen zerstört. Das ist genau der Punkt, der mich kalt macht. Du bewunderst die Eleganz des Betrugs mehr, als dich sein Schaden kümmert. Das haben dir deine Auftraggeber beigebracht. Und du hast es gut gelernt.
 > 넌 «그 방법의 아름다운 점»이라고 해, 파트리크. 사람을 파괴하는 것에 대해. 그게 바로 날 오싹하게 하는 점이야. 넌 그 피해를 신경 쓰는 것보다 사기의 우아함을 더 감탄해. 네 발주자들이 가르쳤지. 그리고 넌 잘 배웠고.
 PATRICK: Vielleicht. Vielleicht habe ich zu gut gelernt. Es gibt einen Moment, in dem man aufhört, die Opfer zu sehen, und nur noch die Technik bewundert. Da war ich. Und ehrlich — ich weiß nicht, ob ich je wieder zurückfinde. Vielleicht ist das meine eigentliche Strafe. Nicht das Gefängnis. Dass ich so geworden bin.
@@ -247,8 +247,8 @@ PATRICK: Dann habe ich alles für nichts verkauft. Meine Ehre, meinen Beruf, eue
 > 그럼 전 모든 걸 헛되이 팔았네요. 제 명예, 제 직업, 당신들 신뢰 — 절 고장 난 물건처럼 버리는 자들한테. 그건… 그게 후회인지 자기연민인지 모르겠어요. 근데 아파요. 1년 만에 처음으로 뭔가 아파요.
 JAN: Ob Reue oder Selbstmitleid — der Schmerz ist echt, und ein Schmerz ist ein Anfang. Mehr kann ich dir heute nicht wünschen, Patrick. Nicht Vergebung, das steht mir nicht zu. Aber dass dieser Schmerz dich eines Tages zu einem Menschen zurückführt, der wieder Menschen sieht. Das wünsche ich dir. Ehrlich.
 > 후회든 자기연민이든 — 아픔은 진짜고, 아픔은 시작이야. 오늘 너한테 그 이상 못 바라, 파트리크. 용서는 아니야, 그건 내 몫이 아니거든. 근데 이 아픔이 언젠가 다시 사람을 보는 사람으로 널 되돌려 주길. 그걸 바라. 진심으로.
-PATRICK: Ich weiß, dass es protokolliert wird. Vielleicht will ich das sogar. Hören Sie: Ich habe Daten gestohlen und ein Video gefüttert. Dafür gehe ich ins Gefängnis. Gut. Aber die, die mich geschickt haben, sitzen in warmen Büros und werden nie angefasst. Und wisst ihr, warum? Weil sie überall Freunde haben.
-> 기록되는 거 알아요. 어쩌면 그걸 원하기까지 해요. 들어요. 전 데이터를 훔치고 영상에 먹였어요. 그걸로 감옥 가요. 좋아요. 근데 절 보낸 자들은 따뜻한 사무실에 앉아 결코 안 건드려져요. 그리고 왜인지 알아요? 어디에나 친구가 있으니까요.
+PATRICK: Also, fürs Protokoll, Frau Schuster: Ich habe Daten gestohlen und ein Video gefüttert. Dafür gehe ich ins Gefängnis. Gut. Aber die, die mich geschickt haben, sitzen in warmen Büros und werden nie angefasst. Und wisst ihr, warum? Weil sie überall Freunde haben.
+> 그러니까, 기록을 위해서요, 슈스터 씨. 전 데이터를 훔치고 영상에 먹였어요. 그걸로 감옥 가요. 좋아요. 근데 절 보낸 자들은 따뜻한 사무실에 앉아 결코 안 건드려져요. 그리고 왜인지 알아요? 어디에나 친구가 있으니까요.
 JAN: Überall Freunde. Was meinst du damit, Patrick? Sag es genau.
 > 어디에나 친구. 그게 무슨 뜻이야, 파트리크? 정확히 말해.
 PATRICK: Ich meine, dass ihr nur die unterste Ebene seht. Mich. Die HH-Agentur. Vielleicht noch eine Beratungsfirma dahinter. Aber das ist alles nur die Hand. Der Kopf ist weiter oben, viel weiter. Und der Kopf hat gelernt, nie selbst anzufassen.
@@ -263,14 +263,14 @@ PATRICK: Du redest, als hättest du Zeit. Aber der Kopf hat auch Zeit, Jan. Mehr
 > 넌 시간이 있는 것처럼 말하네. 근데 머리도 시간이 있어, 얀. 너보다 많이. 머리는 일에 풀이 자랄 때까지 기다렸다 계속해. 너흰 전투 하나를 이겼어. 전쟁은 수십 년째고 계속돼.
 JAN: Dann führen wir ihn eben weiter, den Krieg. Schlacht für Schlacht. Du hast etwas Wichtiges gesagt, Patrick, ohne es zu merken: dass der Kopf geduldig ist. Weißt du, was unsere Antwort darauf ist? Wir sind auch geduldig. Wir haben beim Wohnungsfonds angefangen und sind über drei Jahre nicht müde geworden. Geduld gegen Geduld.
 > 그럼 우린 그 전쟁을 계속해. 전투마다. 넌 모른 채 중요한 걸 말했어, 파트리크. 머리가 참을성 있다는 거. 거기에 대한 우리 답이 뭔지 알아? 우리도 참을성 있어. 주택 펀드에서 시작해 3년 넘게 안 지쳤어. 인내 대 인내야.
-PATRICK: Geduld gegen Geduld. Vielleicht habt ihr da eine Chance. Vielleicht. Aber unterschätzt nicht, wie weit der Kopf reicht. Ich sagte es schon: auch in eure Stiftung. Glaubt mir nicht, prüft es. Aber prüft es. Sonst wacht ihr eines Tages auf und merkt, dass der nächste Patrick längst bei euch sitzt.
-> 인내 대 인내. 거기서 어쩌면 너희한테 기회가 있어. 어쩌면. 근데 머리가 얼마나 멀리 닿는지 얕보지 마. 이미 말했지. 너희 재단에도. 날 믿지 말고, 확인해. 근데 확인은 해. 안 그럼 언젠가 깨어나 다음 파트리크가 진작 너희한테 앉아 있는 걸 알게 돼.
+PATRICK: Geduld gegen Geduld. Vielleicht habt ihr da eine Chance. Vielleicht. Aber unterschätzt nicht, wie weit der Kopf reicht. Bis in eure eigenen Reihen. Glaubt mir nicht, prüft es. Aber prüft es. Sonst wacht ihr eines Tages auf und merkt, dass der nächste Patrick längst bei euch sitzt.
+> 인내 대 인내. 거기서 어쩌면 너희한테 기회가 있어. 어쩌면. 근데 머리가 얼마나 멀리 닿는지 얕보지 마. 너희 내부까지 닿아. 날 믿지 말고, 확인해. 근데 확인은 해. 안 그럼 언젠가 깨어나 다음 파트리크가 진작 너희한테 앉아 있는 걸 알게 돼.
 JAN: Das werden wir prüfen, Patrick. Mit Beweisen, nicht mit Verdacht. Und falls bei uns wirklich jemand sitzt, werden wir ihn genauso finden, wie wir dich gefunden haben. Geduldig, gründlich, ohne Panik. Danke für die Warnung. Auch wenn du sie nicht aus Freundlichkeit gibst, sondern um uns zu quälen — wir nehmen sie ernst.
 > 확인할 거야, 파트리크. 의심이 아니라 증거로. 그리고 우리한테 정말 누가 앉아 있으면, 널 찾은 것처럼 그를 찾아. 참을성 있게, 철저히, 공황 없이. 경고 고마워. 친절이 아니라 우릴 괴롭히려고 주는 거라도 — 우린 진지하게 받아.
 PATRICK: Dann viel Glück beim Suchen des Kopfes. Ihr werdet ihn nie finden. Er ist zu gut versteckt, zu gut vernetzt. Aber ich gebe euch einen Anfang. Weil Jan höflich war. Und weil ich, ehrlich gesagt, gern sehen würde, wie der Kopf einmal selbst fällt, nachdem er mich hat fallen lassen.
 > 그럼 머리 찾는 데 행운을 빌어. 결코 못 찾아. 너무 잘 숨었고, 너무 잘 엮였어. 근데 시작을 하나 줄게. 얀이 정중했으니까. 그리고 솔직히, 머리가 날 떨어뜨린 뒤에 한 번 제 발로 떨어지는 걸 보고 싶어서.
-PATRICK: Ich meine: Glaubt nicht, dass eure kleine saubere Redaktion sauber ist, nur weil ihr mich erwischt habt. Die Leute, für die ich gearbeitet habe, haben auch bei euch jemanden. Nicht bei den Journalisten. Höher. In eurer Stiftung. Einer, der mitentscheidet, wohin euer Geld fließt und welche Geschichten nicht zu groß werden dürfen.
-> 제 말은, 너희가 날 잡았다고 너희 작고 깨끗한 편집국이 깨끗하다고 믿지 마. 내가 일한 자들은 너희한테도 사람이 있어. 기자들 사이가 아니라. 더 위. 너희 재단에. 너희 돈이 어디로 흐르고 어떤 기사가 너무 커지면 안 되는지 함께 결정하는 자.
+PATRICK: Hier ist er: Glaubt nicht, dass eure kleine saubere Redaktion sauber ist, nur weil ihr mich erwischt habt. Die Leute, für die ich gearbeitet habe, haben auch bei euch jemanden. Nicht bei den Journalisten. Höher. In eurer Stiftung. Einer, der mitentscheidet, wohin euer Geld fließt und welche Geschichten nicht zu groß werden dürfen.
+> 이거야. 너희가 날 잡았다고 너희 작고 깨끗한 편집국이 깨끗하다고 믿지 마. 내가 일한 자들은 너희한테도 사람이 있어. 기자들 사이가 아니라. 더 위. 너희 재단에. 너희 돈이 어디로 흐르고 어떤 기사가 너무 커지면 안 되는지 함께 결정하는 자.
 HELENE: In unserer Stiftung. Patrick, das ist eine schwere Behauptung. Hast du einen Namen? Oder ist das nur ein letzter Versuch, uns zu spalten, bevor du abgeführt wirst?
 > 우리 재단에. 파트리크, 그건 무거운 주장이야. 이름이 있어? 아니면 끌려가기 전에 우릴 쪼개려는 마지막 시도야?
 PATRICK: Vielleicht beides. Einen Namen gebe ich euch nicht umsonst. Aber ich gebe euch ein Wort, als Zugabe, weil Jan höflich war. Das Wort heißt Grunewald. Und jetzt rufe ich meinen Anwalt. Mehr sage ich nicht. Nie mehr, ohne dass es für mich etwas bringt.
@@ -284,7 +284,7 @@ JAN: Nein, Patrick. Da irrst du dich. Du hast mir gerade genau gezeigt, wie dein
 PATRICK: Du bist klüger, als ich dachte, Kowalczyk. Vielleicht findet ihr den Kopf doch. Vielleicht nicht. Aber eines ist sicher: Ich war nur der Anfang. Hinter mir kommt mehr. Viel mehr. Und jetzt: mein Anwalt. Dieses Mal wirklich.
 > 넌 내 생각보다 똑똑해, 코발치크. 어쩌면 머리를 찾을지도. 어쩌면 아니고. 근데 하나는 확실해. 난 시작일 뿐이었어. 내 뒤엔 더 와. 훨씬 더. 그리고 이제, 변호사. 이번엔 진짜.
 DANA: Das Recht auf einen Anwalt wird selbstverständlich gewährt. Herr Wendt, Sie werden jetzt zur Dienststelle gebracht. Alles Weitere besprechen Sie mit Ihrer Verteidigung. Meine Kollegen, bitte.
-> 변호인 선임권은 당연히 보장돼요. 벤트 씨, 이제 서로 이송돼요. 나머지는 변호인과 상의하세요. 동료들, 부탁해요.
+> 변호인 선임권은 당연히 보장돼요. 벤트 씨, 이제 경찰서로 이송돼요. 나머지는 변호인과 상의하세요. 동료들, 부탁해요.
 
 # 엔딩 — NACH DER FESTNAHME
 BEAMTIN: Herr Kowalczyk, ich bin Knauer, die zuständige Staatsanwältin. Wir kennen uns, von der Durchsuchung bei Ihnen damals. Diesmal stehe ich auf einer anderen Seite Ihres Falls. Angenehmer, nicht wahr?
@@ -305,8 +305,8 @@ BEAMTIN: Dieselbe Kunst, verschiedene Werkzeuge. Das gefällt mir. Und wissen Si
 > 같은 기술, 다른 도구. 마음에 들어요. 그리고 둘의 가장 중요한 규칙이 뭔지 아세요? 증명할 수 있는 것보다 결코 더 주장하지 않기. 당신은 오늘 한 문장도 더 안 했어요. 벤트 씨 앞에서 당신의 침묵은 금이었어요. 한 문장만 더 했어도 그의 변호사가 빌미를 잡았을 거예요.
 JAN: Das Schweigen fiel mir schwer, Frau Knauer. Ein Jahr lang hat mich dieser Mann belogen, und ich durfte ihm nur eine einzige Frage stellen. Aber ich habe gelernt: Manchmal ist Schweigen die stärkere Waffe. Nicht nur gegen Lügenfabriken. Auch im eigenen Zorn.
 > 침묵은 힘들었어요, 크나우어 씨. 1년 동안 이 남자가 절 속였고, 전 질문 하나만 할 수 있었죠. 근데 배웠어요. 가끔 침묵이 더 강한 무기예요. 거짓말 공장에 맞서서만이 아니라. 자기 분노 속에서도.
-JAN: Mein Job ist genau das. Und ich habe das Gefühl, Teil vier endet heute, aber eine viel größere Geschichte fängt gerade erst an. «Grunewald.» Ein Wort, das immer wiederkommt. Beim Wohnungsfonds, beim Rüstungsdeal, bei der Desinformationsfabrik. Und jetzt aus dem Mund eines Verräters. Irgendwann werde ich wissen, was es bedeutet.
-> 제 일이 바로 그거예요. 그리고 4부가 오늘 끝나지만 훨씬 큰 이야기가 이제 막 시작되는 느낌이에요. «그루네발트.» 거듭 돌아오는 단어. 주택 펀드에서, 방산 거래에서, 허위정보 공장에서. 그리고 이제 배신자의 입에서. 언젠가 전 그게 무슨 뜻인지 알게 될 거예요.
+JAN: Und ich habe das Gefühl, Teil vier endet heute, aber eine viel größere Geschichte fängt gerade erst an. «Grunewald.» Ein Wort, das immer wiederkommt. Beim Wohnungsfonds, beim Rüstungsdeal, bei der Desinformationsfabrik. Und jetzt aus dem Mund eines Verräters. Irgendwann werde ich wissen, was es bedeutet.
+> 그리고 4부가 오늘 끝나지만 훨씬 큰 이야기가 이제 막 시작되는 느낌이에요. «그루네발트.» 거듭 돌아오는 단어. 주택 펀드에서, 방산 거래에서, 허위정보 공장에서. 그리고 이제 배신자의 입에서. 언젠가 전 그게 무슨 뜻인지 알게 될 거예요.
 HELENE: Irgendwann, Jan. Aber nicht heute. Heute haben wir einen Verräter überführt, eine Fabrik ausgehoben und einen unschuldigen jungen Kollegen rehabilitiert. Das ist genug für einen Tag. Das Wort Grunewald legen wir in den Ordner zu den anderen. Und wenn seine Zeit kommt, holen wir es wieder heraus.
 > 언젠가요, 얀. 근데 오늘은 아니에요. 오늘 우린 배신자를 밝혔고, 공장을 적발했고, 결백한 젊은 동료를 복권시켰어요. 하루치곤 충분해요. 그루네발트란 말은 나머지와 함께 자료철에 넣어요. 그리고 때가 오면 다시 꺼내요.
 MIRA: Jan, eine Nachricht von den Kollegen in Friedrichshain. Die Durchsuchung bei HH läuft. Sie haben die untere Etage versiegelt, bevor jemand etwas löschen konnte. Server, Festplatten, die Whiteboards — alles gesichert. Es hat funktioniert. Beide zur selben Minute. Niemand konnte den anderen warnen.

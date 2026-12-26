@@ -19,7 +19,7 @@
 @cast DEMIR | 외머 데미르 (55) · 키오스크 주인
 @cast BRENNER | 홀거 브레너 (52) · 구청 주택과 팀장
 @note ※ '카나리아 함정(Kanarienvogel-Falle)': 의심 가는 사람마다 조금씩 다른 정보를 주고, 그중 어떤 정보가 밖으로 새는지 보고 누설자를 찾는 방법입니다. 이 화에서 함정을 놓는 사람은 구청 의원 자신이고, 기자들은 결과를 관찰만 합니다. 언론이 수사기관이 되어서는 안 된다는 경계가 이 화의 쟁점입니다.
-@note ※ 표현 초점: Maulwurf · Falle · Dienstgeheimnis · Vorteilsannahme · Interessenkonflikt · versiegelt · Beisitzer · Vereinsregister — 베를린 말: Jetz ham wa ihn.
+@note ※ 표현 초점: Maulwurf · Falle · Dienstgeheimnis · Vorteilsannahme · Interessenkonflikt · versiegelt · Beirat · Vereinsregister — 베를린 말: Jetz ham wa ihn.
 @next 1부 13화 — «Einstweilige Verfügung»(가처분) — 보도 직전, 펀드 측 대형 로펌이 보도 금지 가처분을 신청한다. 토비의 위장이 새어 나가 관리회사가 그를 고소한다. 팀이 흔들린다.
 
 # 콜드 오픈 — SIEBEN UHR IM GROSCHEN
@@ -51,7 +51,7 @@ LINDEMANN: Drei. Ich, Herr Brenner, Frau Aktaş. Ich weiß, was Sie denken. Ich 
 JAN: Frau Lindemann, warum erzählen Sie das ausgerechnet einem Journalisten?
 > 린데만 의원님, 왜 하필 기자한테 이런 얘기를 하세요?
 LINDEMANN: Weil Sie es zuerst gesehen haben. Und weil ich nicht weiß, wem ich in meinem eigenen Haus noch trauen kann.
-> 당신이 먼저 봤으니까요. 그리고 제 집안에서 누굴 더 믿어야 할지 모르겠으니까요.
+> 당신이 먼저 봤으니까요. 그리고 우리 구청 안에서 누굴 더 믿어야 할지 모르겠으니까요.
 
 # 장면 1 — DIE KANARIENVOGEL-FALLE
 JAN: Sie will etwas tun. Sie fragt, ob wir helfen.
@@ -278,7 +278,7 @@ JAN: Und der Lobbyverein ist Kunde von Thal & Partner. Und spendet an die Kampag
 HELENE: Ist das legal? Ein Beamter in einem Beirat?
 > 그게 합법이에요? 공무원이 자문위원회에 있는 게?
 KATRIN: Er hätte es als Nebentätigkeit anzeigen müssen. Und bei einem so klaren Interessenkonflikt hätte er sich bei den Akten für befangen erklären müssen.
-> 겸직으로 신고했어야 해요. 그리고 이렇게 명백한 이해충돌이면 해당 서류에서 스스로 빠졌어야 하고요.
+> 겸직으로 신고했어야 해. 그리고 이렇게 명백한 이해충돌이면 해당 서류에서 스스로 빠졌어야 하고.
 MIRA: Hat er nicht. Er hat die Genehmigungen «im Auftrag» unterschrieben. Ich wette, unter dem schwarzen Balken steht sein Name.
 > 안 그랬죠. «위임에 따라» 허가서에 서명했어요. 장담하는데, 그 검은 줄 밑엔 그 사람 이름이 있을 거예요.
 TOBI: Jetz ham wa ihn.
@@ -305,7 +305,7 @@ JAN: Okay. Und Frage fünf: Wissen Sie, wo sich die Akten zu den Umwandlungen be
 LEON: Darf ich etwas fragen? Herr Brenner hat Familie. Kinder vielleicht. Schreiben wir seinen Namen?
 > 하나 여쭤봐도 될까요? 브레너 씨도 가족이 있잖아요. 아이들도 있을지 모르고요. 그 사람 이름을 쓰나요?
 HELENE: Gute Frage. Was meinst du, Katrin?
-> 좋은 질문이에요. 카트린, 어떻게 생각해?
+> 좋은 질문이에요. 카트린, 어떻게 생각해요?
 KATRIN: Er ist ein Amtsträger in einer leitenden Funktion. Es geht um seine Amtsführung. Da ist eine identifizierende Berichterstattung eher zulässig.
 > 그 사람은 관리직에 있는 공직자야. 그리고 문제는 그의 직무 수행이지. 그런 경우엔 신원을 밝히는 보도가 비교적 허용돼.
 LEON: Eher? Nicht sicher?

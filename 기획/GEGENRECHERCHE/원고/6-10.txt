@@ -174,7 +174,7 @@ SWETA: Ich habe ihr gesagt: «Ich weiß. Ich kenne einen Jungen in Berlin, der d
 > 제가 그랬어요. «알아요. 베를린에도 똑같이 생각한 아이를 알아요.»
 SWETA: Sie fragt, ob der Junge in Berlin auch ins Gefängnis kommt.
 > 베를린 그 아이도 감옥에 가냐고 물으세요.
-SWETA: Ich habe gesagt: «Er hat rechtzeitig nein gesagt. Weil sein Onkel um vier Uhr morgens mit kaltem Kaffee auf ihn gewartet hat.»
+SWETA: Ich habe gesagt: «Er hat rechtzeitig Nein gesagt. Weil sein Onkel um vier Uhr morgens mit kaltem Kaffee auf ihn gewartet hat.»
 > 제가 그랬어요. «그 애는 제때 거절했어요. 삼촌이 새벽 네 시에 식은 커피 들고 기다려 줬거든요.»
 SWETA: Sie weint. Sie sagt: «Maxim hatte keinen Onkel. Er hatte nur eine Gruppe im Internet, die ihn ‹Bruder› genannt hat.»
 > 우세요. 이러세요. «막심한텐 삼촌이 없었어요. 그 애를 ‹형제›라고 부르는 인터넷 모임만 있었죠.»
@@ -184,7 +184,7 @@ SWETA: Nein. Aber ich bin hier. Und sie redet. Das ist mehr, als ich vor zwanzig
 > 아니요. 근데 여기 있어요. 그리고 그분이 말하고 있어요. 그건 20년 전 제 광고를 읽은 아들들의 어머니들한테 제가 한 것보다 많아요.
 HELENE: Darf sie zitiert werden?
 > 인용해도 되는 분이야?
-SWETA: Sie sagt ja. Ohne Namen. «Die Mutter eines Angeklagten.» Und sie will, dass ein Satz drinsteht: «Sie haben ihn ‹Bruder› genannt. Und dann haben sie ihn weggeworfen.»
+SWETA: Sie sagt Ja. Ohne Namen. «Die Mutter eines Angeklagten.» Und sie will, dass ein Satz drinsteht: «Sie haben ihn ‹Bruder› genannt. Und dann haben sie ihn weggeworfen.»
 > 좋대요. 이름 없이. «한 피고인의 어머니.» 그리고 한 문장이 들어가길 원하세요. «그들은 그 애를 ‹형제›라고 불렀어요. 그리고 버렸어요.»
 
 # 장면 4-2 — KRANICH AM AUSGANG
@@ -203,7 +203,7 @@ SWETA: Es ist kein Mitleid. Es ist eine Erklärung.
 KRANICH: Ich weiß. Und vielleicht kann eine Berliner Zeitung drucken, was eine Leipziger nicht kann. Nehmen Sie den Satz. Er gehört Ihnen jetzt auch.
 > 알아요. 그리고 어쩌면 베를린 신문은 라이프치히 신문이 못 하는 걸 인쇄할 수 있겠죠. 그 문장 가져가세요. 이제 당신 것이기도 해요.
 SWETA: Und Sie? Was schreiben Sie morgen?
-> 그럼 당신은요? 내일 뭘 써요?
+> 그럼 크라니히 씨는요? 내일 뭘 쓰세요?
 KRANICH: «Angeklagter: ‹Der Kurator nannte mich werter Freund.›» Seite drei. Mehr traut sich mein Chef nicht. Aber es ist ein Anfang.
 > «피고인: ‹큐레이터는 날 친애하는 벗이라고 불렀다.›» 3면. 우리 편집장이 감당할 수 있는 건 거기까지예요. 근데 시작이죠.
 SWETA: Danke, Frau Kranich. Für dreißig Jahre Zuhören.
@@ -237,7 +237,7 @@ HELENE: Dann gilt: Janek antwortet nur, wenn wir es für die Geschichte wollen. 
 DANA: Mit Vergnügen. Und ich sage dazu: Ich habe nichts hinzugefügt.
 > 기꺼이. 그리고 덧붙여 말할게. 난 아무것도 덧붙이지 않았다고.
 
-# 장면 6-2 — BEI ELKE, ABENDS
+# 장면 6 — BEI ELKE, ABENDS
 ELKE: Jan. Du sitzt wieder an Mareks Tisch.
 = Jan. Du sitzt wieder an Mareks Tisch.
 > 얀. 또 마렉 자리에 앉았네.
@@ -273,13 +273,13 @@ KEVIN: Der wat?
 JAN: Der, der den Jungen sagt: «Keine Fragen» heißt: Stell eine.
 > 애들한테 «질문 없음»은 «하나 물어봐라»라는 뜻이라고 말해 주는 사람.
 
-# 장면 6 — IM ZUG ZURÜCK
-MIRA: Sweta. Du hast seit Halle kein Wort gesagt.
-> 스베타. 할레 이후로 한 마디도 안 했어요.
+# 장면 6-2 — IM ZUG ZURÜCK
+MIRA: Sweta. Du hast seit Leipzig kein Wort gesagt.
+> 스베타. 라이프치히에서부터 한 마디도 안 했어요.
 SWETA: Ich denke an den Großvater. Den Satz, den ich damals geschrieben habe. Er hat Kinder bekommen. Und Enkel. Und einer davon hat einen Dreiundzwanzigjährigen aus Halle dazu gebracht, eine Drohne über einen Flughafen zu fliegen.
 > 할아버지 문장을 생각해요. 그때 제가 쓴 문장. 그게 자식을 낳았어요. 그리고 손주를. 그리고 그중 하나가 할레의 스물세 살을 공항 위로 드론을 날리게 했어요.
 MIRA: Du hast ihn nicht dazu gebracht.
-> 당신이 그렇게 만든 게 아니에요.
+> 스베타가 그렇게 만든 게 아니에요.
 SWETA: Ich habe die Sprache mitgebaut, die ihn dazu gebracht hat. Das ist nicht dasselbe. Aber es ist auch nicht nichts.
 > 그를 그렇게 만든 언어를 같이 만들었어요. 그건 같은 게 아니에요. 근데 아무것도 아닌 것도 아니죠.
 MIRA: Und was machst du damit?
@@ -291,10 +291,10 @@ MIRA: Das ist gut.
 SWETA: Es ist ein Anfang. Die Sprache des Kurators hat zwanzig Jahre Vorsprung. Meine Gegensprache hat drei Stunden.
 > 시작이에요. 큐레이터의 언어는 20년 앞서 있어요. 제 대항 언어는 세 시간.
 MIRA: Darf ich etwas hinzufügen? Zu deiner Gegensprache?
-> 하나 덧붙여도 돼요? 당신 대항 언어에?
+> 하나 덧붙여도 돼요? 스베타의 대항 언어에?
 SWETA: Bitte.
 > 해요.
-MIRA: «Und wenn du schon geantwortet hast — es ist nicht zu spät. Ein Junge in Berlin hat um vier Uhr morgens nein gesagt. Heute macht er eine Ausbildung.»
+MIRA: «Und wenn du schon geantwortet hast — es ist nicht zu spät. Ein Junge in Berlin hat um vier Uhr morgens Nein gesagt. Heute macht er eine Ausbildung.»
 > «그리고 이미 답했더라도 — 늦지 않았어. 베를린의 한 아이는 새벽 네 시에 거절했어. 지금은 직업 교육을 받고 있어.»
 SWETA: Das ist besser als mein Satz. Weil es eine Tür offen lässt.
 > 그게 제 문장보다 나아요. 문을 하나 열어 두니까.

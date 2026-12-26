@@ -22,7 +22,7 @@
 # 콜드 오픈 — MARCOS LISTE
 ELKE: Jan, du liest seit 'ner Stunde dieselbe Seite. Is det 'n Liebesbrief?
 = Jan, du liest seit einer Stunde dieselbe Seite. Ist das ein Liebesbrief?
-> 얀, 한 시간째 같은 쪽만 읽고 있네. 연애편지라도 돼?
+> 얀, 한 시간째 같은 쪽만 읽고 있네. 연애편지야?
 JAN: Fast. Das ist Marcos Liste. Die Termine von Ruben Kasper aus dem letzten Jahr.
 > 거의. 마르코 명단이야. 작년 루벤 카스퍼 일정.
 KATRIN: Und ich habe sie geprüft. Marco ist geschützt. Er hat nur seinen eigenen Kalender weitergegeben. Keine Geschäftsgeheimnisse von Spreeblick.
@@ -191,12 +191,12 @@ JAN: Vor Marzahn gab es in sechs Monaten genau eine regionale Kampagne. Zum Jahr
 > 마르찬 전엔 여섯 달 동안 지역 캠페인이 딱 한 번 있었어요. 첼렌도르프 1주년 때요.
 WALLNER: Dann war es eben Zufall. Herr Kowalczyk, Sie suchen eine Verschwörung. Ich biete Generatoren an.
 > 그럼 우연이었겠죠. 코발치크 씨, 당신은 음모를 찾고 있어요. 저는 발전기를 팔고요.
-JAN: Letzte Frage. Sie haben im Juli 2026 achtundvierzig Kameras für Kabelbrücken beauftragt bekommen. Zwölf hängen. Warum?
+JAN: Letzte Frage. Sie haben im Juli 2026 den Auftrag für achtundvierzig Kameras an Kabelbrücken bekommen. Zwölf hängen. Warum?
 > 마지막 질문이요. 2026년 7월에 케이블 다리 카메라 마흔여덟 대 계약을 따내셨죠. 달린 건 열두 대예요. 왜죠?
 WALLNER: Lieferketten. Die Kameras kommen aus Asien. Und für jede Brücke brauchen wir eine Genehmigung von der Bahn und von der Netzgesellschaft. Das dauert in Deutschland.
 > 공급망 때문이에요. 카메라가 아시아에서 와요. 그리고 다리마다 철도청과 전력망 회사 허가가 필요하죠. 독일에선 그게 오래 걸려요.
-JAN: An drei Brücken gab es Kameras. Jetzt sind sie weg. Wer hat sie abgebaut?
-> 다리 세 곳에는 카메라가 있었어요. 지금은 없어졌고요. 누가 뗐죠?
+JAN: Man hört, dass an manchen Brücken Kameras wieder abgebaut wurden. Wer hat sie abgebaut?
+> 일부 다리에선 카메라가 다시 철거됐다는 얘기가 있어요. 누가 뗐죠?
 WALLNER: Davon weiß ich nichts. Frau Holt?
 > 그건 모르는 일이에요. 홀트 씨?
 HOLT: Wir prüfen das und melden uns schriftlich.
@@ -212,7 +212,7 @@ TOBI: Sechsunddreißig Brücken. Vier Tage. Zweihundertzehn Kilometer uff'm Fahr
 > 다리 서른여섯 곳. 나흘. 자전거로 210킬로미터. 내 다리 죽었어.
 MIRA: Und?
 > 그래서?
-TOBI: Dreiundzwanzig Brücken: jar nischt. Keen Mast, keene Kamera. Neun Brücken: 'n Mast mit 'nem Kabel, det ins Nischts führt. Wie in Marzahn.
+TOBI: Dreiundzwanzig Brücken: jar nischt. Keen Mast, keene Kamera. Neun Brücken: 'n Mast mit 'nem Kabel, det ins Nischt führt. Wie in Marzahn.
 = Dreiundzwanzig Brücken: gar nichts. Kein Mast, keine Kamera. Neun Brücken: ein Mast mit einem Kabel, das ins Nichts führt. Wie in Marzahn.
 > 스물세 곳: 아무것도 없어. 기둥도 카메라도. 아홉 곳: 아무 데로도 안 이어지는 케이블 달린 기둥. 마르찬처럼.
 JAN: Und die letzten vier?
@@ -297,8 +297,8 @@ DANA: Ein Mann mit Kamera an sechsunddreißig Kabelbrücken in vier Tagen fällt
 # 장면 6 — WAS WIR HABEN
 HELENE: Fassen wir zusammen. Sentinel hat seit dem Januar 2026 dreiundzwanzig Millionen Euro an öffentlichen Aufträgen bekommen.
 > 정리해 봐요. 센티넬은 2026년 1월 이후 공공 계약으로 2,300만 유로를 받았어요.
-MIRA: Elf davon ohne normale Ausschreibung. Bei Pflegeheimen zum doppelten Marktpreis.
-> 그중 열한 건은 정상 입찰 없이. 요양원 건은 시장 가격의 두 배로.
+MIRA: Elf der vierzehn Aufträge ohne normale Ausschreibung. Bei Pflegeheimen zum doppelten Marktpreis.
+> 열네 건 중 열한 건은 정상 입찰 없이. 요양원 건은 시장 가격의 두 배로.
 JAN: Ein Schreiben aus der Senatsverwaltung empfiehlt «bewährte Partner». Ich habe heute den IFG-Antrag gestellt.
 > 주 정부 부처의 공문이 «검증된 파트너»를 추천했어요. 오늘 정보공개 청구를 냈어요.
 LEON: Eine Tochterfirma hat im Januar 2026 Generatoren auf der Straße verkauft. Bar, ohne Steuernummer.
@@ -323,7 +323,7 @@ HELENE: Deine Geschichte erscheint am Freitag. Mit Rita, Uwe, Herrn Peters und H
 LEON: Das ist ja der Titel der ganzen Recherche.
 > 그건 이 취재 전체의 제목이잖아요.
 HELENE: Dann leihst du ihn dir. Für den ersten Teil.
-> 그럼 빌려 써요. 1부용으로.
+> 그럼 빌려 써요. 1편용으로.
 
 # 엔딩 — DER BEIRAT
 MIRA: Jan. Komm mal. Die Website von Sentinel. Ganz unten. «Über uns».

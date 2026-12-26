@@ -42,9 +42,9 @@ TOBI: Nur 'ne Adresse? Ohne Schreibtisch?
 > 주소만? 책상도 없이?
 MIRA: Neunundzwanzig Euro im Monat. Dann bekommst du einen Briefkasten und ein Schild.
 > 한 달에 29유로. 그럼 우편함 하나랑 간판 하나가 생겨.
-TOBI: Für neunundzwanzig Euro 'ne Firma. Und für vierhundert Euro mehr Miete 'ne Oma uff de Straße.
-= Für neunundzwanzig Euro eine Firma. Und für vierhundert Euro mehr Miete eine Oma auf der Straße.
-> 29유로면 회사 하나. 그리고 월세 몇백 유로 더 받으려고 할머니 한 명은 길바닥으로.
+TOBI: Für neunundzwanzig Euro 'ne Firma. Und für dreihundert Euro mehr Miete 'ne Oma uff de Straße.
+= Für neunundzwanzig Euro eine Firma. Und für dreihundert Euro mehr Miete eine Oma auf die Straße.
+> 29유로면 회사 하나. 그리고 월세 300유로 더 받으려고 할머니 한 명은 길바닥으로.
 MIRA: Genau deshalb brauche ich das Grundbuch. Die Adresse ist nur die Fassade.
 > 바로 그래서 등기부가 필요해. 주소는 겉모습일 뿐이야.
 
@@ -62,7 +62,7 @@ GISELA: Welche Frist? Alle reden von Fristen.
 BERATERIN: Sie können einen Härteeinwand schreiben. Bis Ende des Monats, der auf den Zugang folgt. Also bis Ende Dezember.
 > 사정이 어렵다는 이의를 쓰실 수 있어요. 안내문을 받은 다음 달 말까지요. 그러니까 12월 말까지.
 LEON: Härteeinwand. Was muss da drinstehen?
-> 하드니스 이의. 거기에 뭘 써야 해요?
+> 가혹 사유 이의요. 거기에 뭘 써야 해요?
 BERATERIN: Warum die Mieterhöhung für Frau Hoffmann eine besondere Härte ist. Einkommen, Alter, Gesundheit, wie lange sie dort wohnt.
 > 왜 그 인상이 호프만 씨에게 특별히 가혹한지요. 소득, 나이, 건강, 거기서 얼마나 오래 살았는지.
 GISELA: Zweiundfünfzig Jahre. Und meine Knie sind kaputt. Reicht das?
@@ -114,7 +114,7 @@ GISELA: Er ist aus Stuttgart. Aber er lernt schnell.
 LEON: Danke. Glaube ich.
 > 감사합니다. 칭찬…이겠죠.
 BERATERIN: Wir schreiben den Härteeinwand zusammen. Nächste Woche, Donnerstag, zehn Uhr.
-> 하드니스 이의는 같이 써요. 다음 주 목요일 열 시에요.
+> 가혹 사유 이의는 같이 써요. 다음 주 목요일 열 시에요.
 GISELA: Donnerstag, zehn Uhr. Leon, kommst du mit?
 > 목요일 열 시. 레온, 같이 갈래?
 LEON: Wenn Jan es erlaubt. Ja.
@@ -295,7 +295,7 @@ MIRA: Wegen des Urteils vom Europäischen Gerichtshof. Datenschutz.
 JAN: Datenschutz für Millionäre. Und Frau Hoffmann muss ihren Rentenbescheid zeigen.
 > 백만장자를 위한 개인정보 보호라. 그런데 호프만 아주머니는 연금 통지서를 보여 줘야 하고.
 SWETA: Journalisten können einen Antrag stellen. Aber das dauert.
-> 기자는 신청할 수 있어요. 근데 오래 걸려요.
+> 기자는 신청할 수 있어. 근데 오래 걸려.
 MIRA: Dann stellen wir den Antrag heute. Und suchen parallel weiter.
 > 그럼 오늘 신청하자. 그리고 동시에 계속 찾고.
 JAN: Wo ist die Adresse der Firma?
@@ -311,7 +311,7 @@ LEON: Ein normales Bürohaus. Und am Eingang… eine ganze Wand mit Briefkästen
 TOBI: Na also. Da wohnt der Vermieter von Gisela. In 'nem Briefkasten.
 = Na also. Da wohnt der Vermieter von Gisela. In einem Briefkasten.
 > 그럼 그렇지. 기젤라 집주인이 거기 사는 거야. 우편함 속에.
-JAN: Mira, kannst du suchen, wie viele Firmen an dieser Adresse registriert sind?
+JAN: Mira, kannst du suchen, wie viele Firmen unter dieser Adresse registriert sind?
 > 미라, 그 주소에 회사가 몇 개 등록돼 있는지 찾아볼 수 있어?
 MIRA: Gib mir zehn Minuten.
 > 10분만 줘.
@@ -321,7 +321,7 @@ MIRA: Jan. Komm mal her.
 > 얀. 이리 와 봐.
 JAN: Und?
 > 그래서?
-MIRA: An der Adresse «12, rue des Glacis» sind hunderte Firmen. Das ist normal für eine Treuhand.
+MIRA: Unter der Adresse «12, rue des Glacis» sind Hunderte Firmen registriert. Das ist normal für eine Treuhand.
 > «글라시 거리 12번지»에 회사가 수백 개 있어. 신탁회사에선 흔한 일이야.
 JAN: Hunderte. Dann hilft uns das nicht.
 > 수백 개. 그럼 도움이 안 되네.

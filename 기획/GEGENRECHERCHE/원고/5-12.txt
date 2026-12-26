@@ -21,8 +21,8 @@
 @next 5부 13화 — «Mira ist erschöpft»(미라, 지치다) — 잠입 중 돌보던 환자가 세상을 떠나고, 업체는 미라를 '환자 방치'로 고발한다.
 
 # 콜드 오픈 — ZWEI FRAUEN AM TISCH
-DANA: Kowalczyk, das ist Dr. Ulrike Henning. Innenrevision der Bundesagentur für Arbeit. Sie ist seit sechs Uhr früh in Berlin. Mit dem ersten Zug aus Nürnberg.
-> 코발치크, 이쪽은 울리케 헤닝 박사. 연방고용청 내부 감사. 새벽 6시부터 베를린에 계셨어. 뉘른베르크발 첫 기차로.
+DANA: Kowalczyk, das ist Dr. Ulrike Henning. Innenrevision der Bundesagentur für Arbeit. Sie ist seit acht Uhr früh in Berlin. Mit dem ersten Zug aus Nürnberg.
+> 코발치크, 이쪽은 울리케 헤닝 박사. 연방고용청 내부 감사. 아침 8시부터 베를린에 계셨어. 뉘른베르크발 첫 기차로.
 HENNING: Herr Kowalczyk. Ich sage Ihnen gleich, was ich Ihnen nicht sagen werde: Namen von Beschäftigten, Personalakten, laufende Disziplinarverfahren. Was ich Ihnen sagen werde: ob Ihre Hinweise in unseren Systemen eine Entsprechung haben.
 > 코발치크 씨. 말씀드리지 않을 것부터 바로 말씀드리죠. 직원 이름, 인사 기록, 진행 중인 징계 절차. 말씀드릴 것: 당신 단서가 우리 시스템에 대응하는 게 있는지.
 JAN: Das ist mehr, als ich erwartet habe.
@@ -129,7 +129,7 @@ DANA: Dann sind sie vorsichtig. Aber Gier ist stärker als Vorsicht. Das sehe ic
 > 그럼 조심하겠지. 근데 탐욕이 조심보다 세. 20년째 보고 있어.
 KATRIN: Und die Rolle der Presse?
 > 그리고 언론의 역할은?
-DANA: Keine. Tobi darf von der anderen Straßenseite fotografieren. Öffentlicher Raum. Wie immer. Aber niemand von euch spricht irgendwen an. Niemand ruft etwas. Wenn ihr in meinem Einsatz steht, nehme ich euch mit.
+DANA: Keine. Tobi darf von der anderen Straßenseite fotografieren. Öffentlicher Raum. Wie immer. Aber niemand von euch spricht irgendwen an. Niemand ruft etwas. Wenn ihr mir in den Einsatz lauft, nehme ich euch mit.
 > 없어. 토비는 길 건너편에서 찍어도 돼. 공공장소. 늘 그렇듯. 근데 너희 중 누구도 누구한테 말 걸지 마. 소리치지도 마. 내 작전에 끼어들면 너희도 데려갈 거야.
 TOBI: Ick bin 'n Fotograf uff'm Bürgersteig. Ick bin Teil der Stadtlandschaft.
 = Ich bin ein Fotograf auf dem Bürgersteig. Ich bin Teil der Stadtlandschaft.
@@ -207,12 +207,12 @@ DETLEF: Der janze Saal is uffjestanden. Und weeßte, wat passiert is? Keener hat
 > 대기실 전체가 일어섰어. 그리고 무슨 일이 있었는지 알아? 아무도 박수 안 쳤어. 아무도. 다들 그냥 쳐다봤어. 영화관에서 영화가 갑자기 끊겼을 때처럼.
 LEON: Warum hat keiner geklatscht?
 > 왜 아무도 박수를 안 쳤어요?
-DETLEF: Weil wir alle jedacht ham: Und jetzt? Jetzt wartense noch länger. Weil der Teamleiter fehlt.
+DETLEF: Weil wir alle jedacht ham: Und jetzt? Jetzt warten wa noch länger. Weil der Teamleiter fehlt.
 = Weil wir alle gedacht haben: Und jetzt? Jetzt warten wir noch länger. Weil der Teamleiter fehlt.
 > 다들 생각했거든. 그래서 이제 어쩌라고? 이제 우린 더 오래 기다리겠지. 팀장이 없으니까.
-LEON: Das stimmt nicht. Die Innenrevision hat eine Sondergruppe eingerichtet. Für die ehrlichen Anträge. Ab heute.
-> 그렇지 않아요. 내부 감사가 특별반을 만들었어요. 정직한 신청들을 위해. 오늘부터.
-DETLEF: Een Sonderjruppe? Für uns? Dit hab ick in zwee Jahren nich erlebt.
+LEON: Das stimmt nicht. Ich habe gehört, die Innenrevision richtet eine Sondergruppe ein. Für die ehrlichen Anträge. Ab heute.
+> 그렇지 않아요. 내부 감사가 특별반을 만든다고 들었어요. 정직한 신청들을 위해. 오늘부터.
+DETLEF: Eene Sonderjruppe? Für uns? Dit hab ick in zwee Jahren nich erlebt.
 = Eine Sondergruppe? Für uns? Das habe ich in zwei Jahren nicht erlebt.
 > 특별반? 우리를 위해? 2년 동안 그런 거 처음 봐.
 LEON: Darf ich Sie morgen zitieren? Mit dem Satz über das Kino?
@@ -237,8 +237,8 @@ SWETA: Zwei Wege, die sich nicht kannten. Und am Ende stehen beide an derselben 
 LEON: Wie Detlef. Er hat gesagt: «Der hat 'ne Tür.» Jetzt hat er keine mehr.
 = Wie Detlef. Er hat gesagt: «Der hat eine Tür.» Jetzt hat er keine mehr.
 > 데틀레프 씨처럼. «저 사람은 문이 있다»고 했죠. 이제 그 사람한텐 문이 없어요.
-HENNING: Und eines noch, Herr Fischer. Die Anträge der ehrlichen Antragsteller in Team 524 werden ab heute von einer Sondergruppe bearbeitet. Damit sie nicht wegen dieser Sache noch länger warten.
-> 그리고 하나 더, 피셔 씨. 팀 524의 정직한 신청인들 신청은 오늘부터 특별반이 처리해요. 이 일 때문에 더 오래 기다리지 않도록.
+HENNING: Und eines noch, Herr Fischer. Es ist jetzt offiziell: Die Anträge der ehrlichen Antragsteller in Team 524 werden ab heute von einer Sondergruppe bearbeitet. Damit sie nicht wegen dieser Sache noch länger warten.
+> 그리고 하나 더, 피셔 씨. 이제 공식이에요. 팀 524의 정직한 신청인들 신청은 오늘부터 특별반이 처리해요. 이 일 때문에 더 오래 기다리지 않도록.
 LEON: Darf ich das schreiben?
 > 그거 써도 돼요?
 HENNING: Das dürfen Sie. Das ist das Einzige, was ich heute gern lese.
@@ -297,8 +297,8 @@ DANA: Die Staatsanwaltschaft hat heute Mittag das Konto der MK Personalberatung 
 > 검찰이 오늘 정오에 MK 인사컨설팅 계좌를 동결시켰어. 입금: 조넨호프, 헤르프스트차이트, 레벤스아벤트 미테, 에이전시 둘. 매달.
 JAN: Und Ausgänge?
 > 출금은?
-DANA: Das ist das Interessante. Jeden Monat geht ein fester Betrag raus. Zwanzig Prozent. Verwendungszweck: «Lizenzgebühr Compliance-Software».
-> 그게 흥미로운 부분이야. 매달 정액이 나가. 20퍼센트. 송금 목적: «컴플라이언스 소프트웨어 라이선스료».
+DANA: Das ist das Interessante. Jeden Monat geht ein fester Anteil raus. Zwanzig Prozent. Verwendungszweck: «Lizenzgebühr Compliance-Software».
+> 그게 흥미로운 부분이야. 매달 일정 비율이 나가. 20퍼센트. 송금 목적: «컴플라이언스 소프트웨어 라이선스료».
 SWETA: Ein Jobcenter-Teamleiter bezahlt Lizenzgebühren für Compliance-Software. Aus Bestechungsgeld.
 > 잡센터 팀장이 컴플라이언스 소프트웨어 라이선스료를 낸다. 뇌물로.
 JAN: An wen?
@@ -328,8 +328,8 @@ KATRIN: Und jede einzelne prüfe ich. Keine Frage, die eine Behauptung ist, die 
 > 그리고 하나하나 내가 검토할 거야. 우리가 입증 못 하는 주장이 담긴 질문은 하나도 안 돼.
 JAN: Und Mira? Wie lange noch bei Sonnenhof?
 > 그리고 미라? 조넨호프엔 얼마나 더?
-MIRA: Neun Tage. Dann ist mein letzter Tag.
-> 9일. 그다음이 마지막 날이에요.
+MIRA: Neun Tage. Dann ist mein letzter Tag vorbei.
+> 9일. 그러면 마지막 날도 끝나요.
 HELENE: Dann gehen die Fragen am Tag nach deinem letzten Tag raus. Nicht vorher. Du sollst nicht mehr dort sein, wenn sie sie lesen.
 > 그럼 질문은 네 마지막 날 다음 날 나가. 그 전엔 안 돼. 그들이 그걸 읽을 때 넌 더는 거기 있으면 안 돼.
 MIRA: Neun Tage. Erna. Herr Gerlach. Und die grauen Namen.

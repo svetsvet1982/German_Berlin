@@ -97,8 +97,8 @@ HELENE: Fassen wir die Antworten zusammen. Was gibt uns jede Antwort?
 > 답변들을 정리해요. 각 답변이 우리한테 뭘 주죠?
 MIRA: Sentinel gibt zu: «Marty» existiert. Das ist ihr größter Fehler. Sie bestätigen unsere wichtigste Behauptung.
 > 센티넬은 «마티»가 존재한다고 인정해요. 그게 그들의 가장 큰 실수죠. 우리의 가장 중요한 주장을 확인해 주는 거예요.
-SWETA: Thal gibt nichts zu. Aber der Standardsatz zeigt: Thal und Sentinel teilen dieselben Anwälte. Dieselbe Sprache.
-> 탈은 아무것도 인정 안 해요. 근데 그 상투적인 문장이 보여 주죠. 탈과 센티넬이 같은 변호사를 쓴다는 걸. 같은 언어를요.
+SWETA: Thal gibt nichts zu. Aber der Standardsatz zeigt: Thal antwortet immer gleich. Dieselben Anwälte, dieselbe Sprache. Wie in der Gerichtstraße.
+> 탈은 아무것도 인정 안 해요. 근데 그 상투적인 문장이 보여 주죠. 탈은 늘 똑같이 답한다는 걸. 같은 변호사, 같은 언어. 게리히트슈트라세 때처럼요.
 LEON: Und Sandmann droht mit einer Klage. Das ist die Reaktion von jemandem, der etwas zu verlieren hat.
 > 그리고 잔트만은 소송으로 협박해요. 그건 잃을 게 있는 사람의 반응이죠.
 JAN: Und die Polizei sagt, die Prüfung läuft. Das ist fast ein Geständnis. Sie wissen von Sandmanns Doppelrolle.
@@ -106,7 +106,7 @@ JAN: Und die Polizei sagt, die Prüfung läuft. Das ist fast ein Geständnis. Si
 HELENE: Vier Antworten, vier Bestätigungen. Keine davon sagt Ja. Aber alle zusammen sagen alles.
 > 답변 넷, 확인 넷. 어느 것도 예스라고 안 하죠. 근데 다 합치면 전부를 말해요.
 
-# 장면 2 — THAL RUFT AN
+# 장면 2 — WALLNER RUFT AN
 JAN: Mein Handy. Unbekannt. Kowalczyk.
 > 휴대폰. 모르는 번호. 코발치크입니다.
 WALLNER: Herr Kowalczyk. Dirk Wallner, Sentinel. Ich wollte persönlich mit Ihnen sprechen. Nicht über Anwälte.
@@ -115,7 +115,7 @@ JAN: Herr Wallner. Ich höre.
 > 발너 씨. 듣고 있어요.
 WALLNER: Dieser «Marty». Ein ehemaliger Mitarbeiter. Ein Einzelgänger. Er hat auf eigene Faust Unsinn gemacht. Wir haben ihn entlassen.
 > 그 «마티». 전직 직원이에요. 외톨이죠. 혼자서 멋대로 헛짓을 했어요. 우리가 해고했고요.
-JAN: Herr Wallner, dieser «Einzelgänger» ist mit einem Sentinel-Pulli Kameras auf- und abgehängt. Im Auftrag.
+JAN: Herr Wallner, dieser «Einzelgänger» hat in einer Sentinel-Weste Kameras auf- und abgehängt. Im Auftrag.
 > 발너 씨, 그 «외톨이»는 센티넬 조끼를 입고 카메라를 달고 뗐어요. 지시를 받고요.
 WALLNER: Monteure tragen unsere Kleidung. Das beweist keinen Auftrag.
 > 설치 기사들은 우리 옷을 입어요. 그게 지시를 증명하진 않아요.
@@ -145,13 +145,13 @@ JAN: Weil sie unter Druck sind. Und weil sie glauben, ein kleines Opfer rettet d
 > 압박을 받으니까. 그리고 작은 희생이 큰 전체를 구한다고 믿으니까. 마티가 그들의 작은 희생양이야.
 SWETA: Und das kleine Opfer wird irgendwann wütend. Wer geopfert wird, redet.
 > 그리고 그 작은 희생양은 언젠가 화가 나요. 버려진 자는 입을 열죠.
-JAN: Deshalb sucht der Spatz Sandmann. Sandmann ist das nächste Opfer. Und das nächste, das reden könnte.
-> 그래서 참새가 잔트만을 찾는 거야. 잔트만이 다음 희생양이야. 그리고 입을 열 수 있는 다음 사람이고.
+JAN: Deshalb müssen wir Sandmann im Blick behalten. Sandmann ist das nächste Opfer. Und das nächste, das reden könnte.
+> 그래서 잔트만을 계속 지켜봐야 해. 잔트만이 다음 희생양이야. 그리고 입을 열 수 있는 다음 사람이고.
 
 # 장면 3 — DIE LETZTE PRÜFUNG
 HELENE: Bevor wir veröffentlichen. Katrin, der juristische Check. Satz für Satz.
 > 공개하기 전에. 카트린, 법률 검토. 문장마다.
-KATRIN: Absatz eins: «Marty» ist belegt durch zwei Fotos. Grube und Spandau. Gleicher Mann, gleiche Uhr, einmal Aktivist, einmal Sentinel-Pulli. Das ist wasserdicht.
+KATRIN: Absatz eins: «Marty» ist belegt durch zwei Fotos. Grube und Spandau. Gleicher Mann, gleiche Uhr, einmal Aktivist, einmal Sentinel-Weste. Das ist wasserdicht.
 > 첫 문단. «마티»는 사진 두 장으로 증명됨. 그루베랑 슈판다우. 같은 남자, 같은 시계, 한 번은 활동가, 한 번은 센티넬 조끼. 빈틈없어.
 JAN: Und der Dienstwagen?
 > 그럼 회사 차는?
@@ -238,7 +238,7 @@ JAN: Der Techniker. Mira, kannst du ihn kontaktieren? Vorsichtig. Er könnte ein
 MIRA: Ich schreibe ihm. Über einen sicheren Kanal. Wenn er echt ist, haben wir einen Monteur, der das Abbauen bestätigt.
 > 메시지 보낼게요. 안전한 경로로. 진짜면 철거를 증언해 줄 설치 기사가 생기는 거죠.
 SWETA: Ein Kommentar kann ein Köder sein. Auch von der Gegenseite. Prüf ihn gut.
-> 댓글은 미끼일 수 있어요. 상대편이 쓴 것도요. 잘 확인해요.
+> 댓글은 미끼일 수 있어. 상대편이 쓴 것도. 잘 확인해.
 MIRA: Immer. Ich glaube keinem Kommentar. Ich prüfe jeden.
 > 늘요. 전 어떤 댓글도 안 믿어요. 전부 확인하죠.
 

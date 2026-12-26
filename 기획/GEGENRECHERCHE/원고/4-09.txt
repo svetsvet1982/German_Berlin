@@ -32,8 +32,8 @@ SWETA: Die echte Antwort? Ich habe nachts geträumt, ich wäre nie weggegangen. 
 > 진짜 대답? 밤에 꿈을 꿨어요, 제가 한 번도 안 떠났다고. 베를린에서의 지난 몇 년이 그저 꿈이고 사실 전 여전히 거기, 같은 회색 책상에 앉아 있다고. 깨어나서 1초간 제가 어디 있는지 몰랐어요.
 HELENE: Das klingt beängstigend. Und es zeigt, wie viel es dich gekostet hat. Sweta, eines musst du wissen: Egal, was aus dem Fall wird — du musst nie wieder dort hinein. Das war das letzte Mal. Das verspreche ich dir, als deine Chefin und als deine Freundin.
 > 무섭게 들려요. 그리고 그게 당신한테 얼마나 큰 대가였는지 보여 줘요. 스베타, 하나는 알아야 해요. 사건이 어떻게 되든 — 당신은 다시 거기 들어갈 필요 없어요. 그게 마지막이었어요. 약속해요, 상사로서 그리고 친구로서.
-SWETA: Danke, Helene. Das brauche ich zu hören. Auch wenn — und das muss ich ehrlich sagen — ich morgen noch ein allerletztes Mal hinein muss. Für den frischen Zugriff. Aber danach nie wieder. Das ist der Unterschied: Dieses letzte Mal ist meine Wahl, nicht mein Gefängnis.
-> 고마워요, 헬레네. 그 말이 필요해요. 비록 — 그리고 솔직해야겠는데 — 내일 정말 마지막으로 한 번 더 들어가야 해요. 새 접속을 위해. 근데 그다음엔 영영 안 해요. 그게 차이예요. 이 마지막은 제 선택이지 제 감옥이 아니에요.
+JAN: Das unterschreibe ich, Sweta. Und Helene hat recht: Heute musst du gar nichts mehr.
+> 나도 거기 서명할게, 스베타. 그리고 헬레네 말이 맞아. 오늘은 넌 아무것도 안 해도 돼.
 SWETA: Nein, ich will reden. Solange es frisch ist. Das Gedächtnis verblasst, und was ich gesehen habe, ist zu wichtig zum Verblassen. Lasst uns ins Büro gehen. In den sicheren Raum. Ohne Geräte.
 > 아니요, 얘기하고 싶어요. 생생할 때. 기억은 바래요, 그리고 제가 본 건 바래기엔 너무 중요해요. 사무실로 가요. 안전한 방으로. 기기 없이.
 TOBI: Dit Bier nehm ick mit. Du hast et dir verdient, und trinken kannste ooch beim Reden. Komm, ick trag et dir hinterher wie 'n Kellner.
@@ -74,12 +74,12 @@ SWETA: Doch. Mein alter Beruf. Man durfte nichts aufschreiben, also lernte man, 
 > 네. 제 옛 직업이요. 아무것도 못 적어서 머리를 문서고처럼 쓰는 법을 배웠죠. 그땐 틀린 편을 위해. 오늘은 옳은 편을 위해. 같은 기술, 뒤집힌 목적. 그리고 이제 진주 하나 잃기 전에 얘기하게 해 줘요.
 SWETA: Ich habe den Projektordner «Gegenfeuer» geöffnet, an meinem eigenen Arbeitsplatz, mit meinem eigenen Zugang. Im Ordner «Uploads» stand bei jeder Datei, wer sie hochgeladen hat. Bei allen stand dasselbe: «pw_admin».
 > 프로젝트 폴더 «맞불»을 열었어요, 제 작업 자리에서, 제 접근 권한으로. «업로드» 폴더엔 파일마다 누가 올렸는지 적혀 있었어요. 전부 같았어요. «pw_admin».
-MIRA: Und das ist technisch sehr aussagekräftig. «pw_admin» ist ein Kontoname. Er sagt nicht automatisch «Patrick Wendt». Aber: Ich habe parallel etwas gefunden. Unser alter Server, aus der Zeit vor dem Hack. Patricks Administratorkonto hieß exakt so. «pw_admin».
-> 그리고 그건 기술적으로 아주 의미 있어요. «pw_admin»은 계정 이름이에요. 자동으로 «파트리크 벤트»를 뜻하진 않아요. 근데, 제가 병행해서 뭘 찾았어요. 해킹 전 우리 옛 서버. 파트리크의 관리자 계정이 정확히 그렇게였어요. «pw_admin».
+MIRA: Und das ist technisch sehr aussagekräftig. «pw_admin» ist ein Kontoname. Er sagt nicht automatisch «Patrick Wendt». Aber: Ich habe parallel etwas gefunden. Unser alter Server, den Patrick nach dem Hack eingerichtet und später ersetzt hat. Sein Administratorkonto dort hieß exakt so. «pw_admin».
+> 그리고 그건 기술적으로 아주 의미 있어요. «pw_admin»은 계정 이름이에요. 자동으로 «파트리크 벤트»를 뜻하진 않아요. 근데, 제가 병행해서 뭘 찾았어요. 해킹 뒤에 파트리크가 세팅했다가 나중에 교체한 우리 옛 서버. 거기서 그의 관리자 계정 이름이 정확히 그거였어요. «pw_admin».
 SWETA: Warte, Mira. Könnte das nicht Absicht sein? Vielleicht hat jemand den Namen bewusst so gewählt, damit er auf Patrick zeigt. Um ihn zu belasten, obwohl ein anderer dahintersteckt.
 > 잠깐요, 미라. 그게 의도일 순 없어요? 어쩌면 누가 파트리크를 가리키도록 일부러 그 이름을 골랐을 수도요. 다른 사람이 배후인데 그를 몰려고.
-MIRA: Genau die Frage habe ich mir gestellt. Deshalb habe ich nicht nur den Namen geprüft, sondern das Erstellungsdatum des Kontos. Es wurde angelegt, lange bevor jemand einen Grund hätte, Patrick zu belasten. Niemand plant eine Falle drei Jahre im Voraus.
-> 바로 그 질문을 스스로 했어요. 그래서 이름만이 아니라 계정 생성일을 확인했어요. 누가 파트리크를 몰 이유가 생기기 한참 전에 만들어졌어요. 아무도 함정을 3년 전에 미리 안 놔요.
+MIRA: Genau die Frage habe ich mir gestellt. Deshalb habe ich nicht nur den Namen geprüft, sondern das Erstellungsdatum des Kontos. Es wurde in Patricks erster Woche bei uns angelegt, lange bevor jemand einen Grund hatte, ihn zu belasten. Niemand plant eine Falle ein Jahr im Voraus.
+> 바로 그 질문을 스스로 했어요. 그래서 이름만이 아니라 계정 생성일을 확인했어요. 파트리크가 우리한테 온 첫 주에, 누가 그를 몰 이유가 생기기 한참 전에 만들어졌어요. 아무도 함정을 1년 전에 미리 안 놔요.
 JAN: Also ist der Name echt und alt, kein nachträglich gelegter Köder. Das ist wichtig. Wir müssen immer auch die Gegenthese prüfen: Wird hier jemand hereingelegt? Erst wenn die Gegenthese scheitert, glauben wir unserer eigenen.
 > 그럼 이름이 진짜고 오래됐어, 나중에 놓인 미끼가 아니라. 중요해. 우린 늘 반대 가설도 확인해야 해. 여기서 누가 누명을 쓰나? 반대 가설이 실패해야만 우리 가설을 믿어.
 KATRIN: Das ist der Unterschied zwischen uns und HH, in einem Satz. HH baut Verdacht gegen Unschuldige. Wir prüfen sogar den Verdacht gegen den Schuldigen auf seine Echtheit. Dieselbe Sorgfalt für alle. Das ist Gerechtigkeit.
@@ -110,7 +110,7 @@ JAN: Also ist Swetas Zeugnis der Kompass, der der Polizei sagt, wo das Dokument 
 > 그럼 스베타 증언은 경찰한테 문서가 어디 있는지 알려 주는 나침반이야. 그리고 경찰이 보전한 문서라야 증거야. 늘 같은 분리. 취재원이 이끌고, 증거는 스스로 서고.
 MIRA: Und das ist auch für unseren Artikel wichtig. Wir schreiben nicht «eine Quelle sah den Vermerk». Wir warten, bis die Polizei ihn hat, und schreiben dann «der Vermerk, der bei der Durchsuchung sichergestellt wurde». Das ist unangreifbar.
 > 그리고 그게 우리 기사에도 중요해요. «한 취재원이 메모를 봤다»고 안 써요. 경찰이 그걸 가질 때까지 기다렸다가 «수색에서 압수된 메모»라고 써요. 그건 반박 불가예요.
-KATRIN: Perfekt zusammengefasst. Sweta sieht, die Polizei sichert, wir berichten. Drei Schritte, sauber getrennt, jeder stärkt den nächsten. So baut man einen Fall, der hält. Nicht schnell, aber unzerstörbar.
+HELENE: Perfekt zusammengefasst. Sweta sieht, die Polizei sichert, wir berichten. Drei Schritte, sauber getrennt, jeder stärkt den nächsten. So baut man einen Fall, der hält. Nicht schnell, aber unzerstörbar.
 > 완벽하게 요약했어요. 스베타가 보고, 경찰이 보전하고, 우리가 보도해요. 세 걸음, 깨끗하게 나뉘고, 각각이 다음을 강하게 해요. 그렇게 버티는 사건을 지어요. 빠르진 않지만 파괴 불가능하게.
 KATRIN: Fünf Steine. Jeder einzeln wäre anfechtbar. Zusammen ergeben sie ein Bild, das sehr schwer zu erklären ist, außer durch die eine Wahrheit: Patrick Wendt ist der Mann von HH in unserer Redaktion.
 > 조각 다섯. 하나하나는 반박 가능해요. 합치면 설명하기 아주 어려운 그림이 돼요, 단 하나의 진실 말곤. 파트리크 벤트가 우리 편집국 안의 HH 사람이다.
@@ -158,13 +158,13 @@ MIRA: Gute Frage. Beim Gespräch neulich hat er gedroht, ja. Aber gedroht hat er
 > 좋은 질문이에요. 지난번 대화에서 그가 협박했죠, 네. 근데 일반적으로였지 구체적으로가 아니었어요. 어쩌면 허풍이었고요. 어쩌면 우리가 막연한 의심만 있고 증거는 없다고 믿을 수도. 그렇게 믿는 한 그는 머물러요.
 JAN: Dann ist es umso wichtiger, dass wir normal bleiben. Jedes Zeichen von Panik bestätigt ihm, dass wir etwas haben. Unsere Ruhe ist seine Falle. Je ruhiger wir sind, desto sicherer fühlt er sich, desto länger bleibt er in Reichweite.
 > 그럼 우리가 평소대로 있는 게 더더욱 중요해. 공황의 신호 하나하나가 우리가 뭔가 가졌다고 그에게 확인시켜. 우리 침착함이 그의 함정이야. 우리가 차분할수록 그가 안심하고, 더 오래 사정권에 머물러.
-KATRIN: Indem wir die Polizei einbeziehen. Nicht für die Geschichte, sondern für die Beweissicherung. Was Sweta gesehen hat, reicht für eine Anzeige wegen Ausspähens von Daten. Und dann sichert die Polizei, was wir nicht dürfen.
-> 경찰을 끌어들여서요. 기사를 위해서가 아니라 증거 보전을 위해. 스베타가 본 건 데이터 염탐 혐의 고발에 충분해요. 그럼 경찰이 우리가 못 하는 걸 보전하죠.
+KATRIN: Und gegen die Zeit sichern wir uns, indem wir die Polizei einbeziehen. Nicht für die Geschichte, sondern für die Beweissicherung. Was Sweta gesehen hat, reicht für eine Anzeige wegen Ausspähens von Daten. Und dann sichert die Polizei, was wir nicht dürfen.
+> 그리고 시간에 대비하려면 경찰을 끌어들여야 해요. 기사를 위해서가 아니라 증거 보전을 위해. 스베타가 본 건 데이터 염탐 혐의 고발에 충분해요. 그럼 경찰이 우리가 못 하는 걸 보전하죠.
 HELENE: Die Polizei. Das heißt Dana. Wenn jemand das sauber und diskret macht, dann sie. Jan, ruf sie an. Aber nicht von hier. Du weißt, warum.
 > 경찰. 그럼 다나예요. 누가 이걸 깨끗하고 신중하게 하면 그 사람이죠. 얀, 전화해요. 근데 여기서 말고. 왜인지 알죠.
 JAN: Weil das Mikrofon vielleicht noch läuft. Patrick hört vielleicht in diesem Moment mit. Deshalb reden wir über ihn nur hier, im sicheren Raum, oder bei Elke. Nie an einem Schreibtisch.
 > 마이크가 아직 돌아갈 수도 있으니까. 파트리크가 지금 이 순간 엿들을 수도. 그래서 우린 그에 대해 여기, 안전한 방에서만, 아니면 엘케네서만 얘기해. 책상에선 결코.
-MIRA: Eigentlich sollte ich das Mikrofonprogramm längst abschalten können. Aber ich lasse es bewusst laufen. Solange Patrick glaubt, er hört uns ab, fühlt er sich sicher. Ein sicherer Gegner macht mehr Fehler als ein gewarnter.
+MIRA: Eigentlich könnte ich das Mikrofonprogramm längst abschalten. Aber ich lasse es bewusst laufen. Solange Patrick glaubt, er hört uns ab, fühlt er sich sicher. Ein sicherer Gegner macht mehr Fehler als ein gewarnter.
 > 사실 전 마이크 프로그램을 진작 끌 수 있어요. 근데 일부러 돌아가게 둬요. 파트리크가 우릴 도청한다고 믿는 한 안심해요. 안심하는 상대가 경고받은 상대보다 실수를 더 해요.
 JAN: Das ist clever, Mira. Wir drehen sein eigenes Ohr gegen ihn. Er hört nur, was wir ihn hören lassen wollen. Von jetzt an ist jedes Wort am Schreibtisch eine Nachricht an Patrick. Sorgfältig gewählt.
 > 영리해, 미라. 그의 귀를 그한테 거꾸로 돌려. 그는 우리가 듣게 하려는 것만 들어. 지금부터 책상에서의 모든 말은 파트리크한테 보내는 메시지야. 신중하게 고른.
@@ -183,7 +183,7 @@ DANA: Ausspähen von Daten, Paragraf 202a. Abfangen, 202b. Wenn er Aufnahmen gem
 JAN: Bevor ich den Namen nenne: Was passiert, wenn ich ihn Ihnen gebe? Ich will ehrlich sein — ich will nicht, dass jemand vorschnell festgenommen und dann wegen zu dünner Beweise wieder freigelassen wird. Das wäre das Schlimmste.
 > 이름을 대기 전에. 당신한테 주면 무슨 일이 생겨요? 솔직하고 싶어요 — 누가 성급히 체포됐다가 증거가 너무 빈약해서 풀려나는 걸 원치 않아요. 그게 최악일 거예요.
 DANA: Zu Recht. Genau deshalb nehme ich niemanden sofort fest. Eine Festnahme ohne Beweise warnt den Täter und verbrennt die Spur. Ich sammle erst, leise. Festgenommen wird erst, wenn die Beweise so sind, dass er nicht mehr rauskommt.
-> 당연해요. 그래서 바로 전 아무도 즉시 체포 안 해요. 증거 없는 체포는 범인을 경고하고 흔적을 태워요. 전 먼저 모아요, 조용히. 체포는 증거가 그가 못 빠져나올 정도일 때에야.
+> 당연해요. 바로 그래서 전 아무도 즉시 체포 안 해요. 증거 없는 체포는 범인을 경고하고 흔적을 태워요. 전 먼저 모아요, 조용히. 체포는 증거가 그가 못 빠져나올 정도일 때에야.
 JAN: Das beruhigt mich. Dann ziehen wir am selben Strang. Sie wollen harte Beweise, bevor Sie zugreifen. Wir wollen harte Beweise, bevor wir drucken. Unsere Vorsicht ist dieselbe, nur aus verschiedenen Gründen.
 > 안심되네요. 그럼 우리 같은 줄을 당기네요. 당신은 잡기 전에 단단한 증거를 원해요. 우린 인쇄 전에 단단한 증거를 원하고요. 우리 신중함은 같아요, 이유만 다르고.
 DANA: So ist es. Und das macht uns zu guten Partnern für diesen einen Fall. Also, Herr Kowalczyk, jetzt der Name. Ich höre.
@@ -193,7 +193,7 @@ JAN: Unser IT-Verantwortlicher. Patrick Wendt. Er kam nach einem Hackerangriff z
 DANA: Der Brandstifter als Feuerwehrmann. Alt, aber wirksam. Hören Sie, Herr Kowalczyk: Ab jetzt müssen Sie vorsichtig sein, dass Sie nicht selbst Fehler machen. Fassen Sie seine Geräte nicht an. Gar nichts. Sonst ist der Beweis vor Gericht wertlos.
 > 소방관인 방화범. 오래됐지만 효과적이죠. 들어요, 코발치크 씨. 이제부턴 당신들이 직접 실수 안 하게 조심해야 해요. 그의 기기를 건드리지 마요. 아무것도. 안 그럼 증거가 법정에서 무가치해져요.
 JAN: Das haben wir beachtet. Mira hat alles nur gesichert, nichts verändert. Und Sweta hat bei HH nichts angefasst, nichts mitgenommen. Nur gesehen und erinnert.
-> 지켜요. 미라는 전부 보전만 하고 아무것도 안 바꿨어요. 그리고 스베타는 HH에서 아무것도 안 만지고, 안 가져왔어요. 보고 기억만 했죠.
+> 지켰어요. 미라는 전부 보전만 하고 아무것도 안 바꿨어요. 그리고 스베타는 HH에서 아무것도 안 만지고, 안 가져왔어요. 보고 기억만 했죠.
 DANA: Dann haben Sie es richtig gemacht. Fast zu richtig. Die meisten Opfer zerstören aus Eifer ihre eigenen Beweise. Sie nicht. Gut. Ich kann das aufnehmen. Aber dann läuft es nach meinen Regeln, nicht nach Ihren. Verstanden?
 > 그럼 제대로 했네요. 거의 지나칠 만큼. 피해자 대부분은 열의에 자기 증거를 파괴해요. 당신들은 아니고. 좋아요. 접수할 수 있어요. 근데 그럼 제 규칙대로예요, 당신들 게 아니라. 알겠어요?
 JAN: Verstanden. Aber eine Frage vorweg, Frau Schuster: Ist das nicht ein Interessenkonflikt? Wir sind Journalisten, Sie sind Polizei. Wenn wir Ihnen alles geben, verlieren wir dann die Kontrolle über unsere eigene Geschichte?
@@ -202,7 +202,7 @@ DANA: Gute Frage, die stellen die meisten nicht. Antwort: Wir trennen sauber. Ic
 > 좋은 질문이에요, 대부분은 안 물어요. 답은, 우린 깨끗하게 나눠요. 전 형사 수사를 해요. 당신들은 언론 보도를 하고. 전 당신들한테 뭘 쓰라고 안 해요. 당신들은 제가 어떻게 수사하는지 안 말하고요. 서로 방해 안 하되, 서로 시중들지도 않아요.
 JAN: Das ist fair. Wir geben Ihnen die Strafanzeige und unsere gesicherten Daten. Aber wir behalten unsere Quellen und unseren Zeitpunkt der Veröffentlichung. Niemand diktiert uns, wann wir drucken.
 > 공정하네요. 우린 고발과 보전된 데이터를 드려요. 근데 취재원과 보도 시점은 우리가 쥐어요. 아무도 우리한테 언제 인쇄하라고 지시 안 해요.
-DANA: Einverstanden, mit einer Bitte: Druckt nicht, bevor ich die Durchsuchung gemacht habe. Wenn ihr vorher druckt, warnt ihr ihn, und meine Beweise sind weg. Gebt mir den zeitlichen Vorsprung. Danach ist die Geschichte ganz Ihre.
+DANA: Einverstanden, mit einer Bitte: Druckt nicht, bevor ich die Durchsuchung gemacht habe. Wenn ihr vorher druckt, warnt ihr ihn, und meine Beweise sind weg. Gebt mir den zeitlichen Vorsprung. Danach ist die Geschichte ganz eure.
 > 동의해요, 부탁 하나와. 제가 수색하기 전엔 인쇄하지 마요. 먼저 인쇄하면 그를 경고하고 제 증거가 사라져요. 시간적 우선권을 주세요. 그 뒤엔 기사는 온전히 당신들 거예요.
 JAN: Das können wir zusagen. Es ist sogar in unserem Interesse. Eine Durchsuchung, die Beweise sichert, macht unsere Geschichte stärker, nicht schwächer. Wir warten, bis Sie fertig sind. Und dann erzählen wir alles.
 > 약속할 수 있어요. 오히려 우리 이익이에요. 증거를 보전하는 수색은 우리 기사를 약하게가 아니라 강하게 만들어요. 당신이 끝날 때까지 기다려요. 그다음 전부 얘기해요.
@@ -210,7 +210,7 @@ DANA: Dann sind wir uns einig. Journalismus und Polizei, die zusammenarbeiten, o
 > 그럼 뜻이 같네요. 섞이지 않고 협력하는 저널리즘과 경찰. 드물지만, 되면 무적이죠. 이제 제 규칙으로.
 
 # 장면 5 — DANAS REGELN
-DANA: Regel eins: Ab jetzt redet niemand von Ihnen mit Patrick über die Sache. Behandelt ihn normal. Jede Änderung in eurem Verhalten warnt ihn. Könnt ihr normal tun, obwohl ihr alles wisst?
+DANA: Regel eins: Ab jetzt redet niemand von euch mit Patrick über die Sache. Behandelt ihn normal. Jede Änderung in eurem Verhalten warnt ihn. Könnt ihr normal tun, obwohl ihr alles wisst?
 > 규칙 하나. 이제부터 당신들 아무도 파트리크랑 이 건에 대해 얘기 안 해요. 평소처럼 대해요. 당신들 행동의 어떤 변화도 그에게 경고가 돼요. 다 알면서 평소처럼 할 수 있어요?
 JAN: Das wird schwer. Besonders für Leon, der am meisten gelitten hat. Aber ja. Wir können. Wir haben gelernt, Masken zu tragen. Diesmal für die gute Sache.
 > 어려울 거예요. 특히 가장 고생한 레온한텐. 근데 네. 할 수 있어요. 가면 쓰는 법을 배웠어요. 이번엔 좋은 일을 위해.
@@ -222,8 +222,8 @@ SWETA: Das kann ich dir beibringen, Mira. Ich habe drei Wochen genau das gemacht
 > 그건 제가 가르쳐 줄 수 있어요, 미라. 전 3주를 바로 그걸 했어요. 요령은, 신뢰를 연기하지 마요. 그건 보여요. 습관을 연기해요. 늘 거기 있던 가구처럼 그를 대해요. 습관은 연기가 필요 없어요.
 MIRA: Behandle ihn wie ein Möbelstück. Das ist seltsam genug, um zu funktionieren. Ich höre auf, ihn als Menschen zu sehen, und sehe ihn als Teil des Büros. Dann muss ich nichts spielen. Danke, Sweta.
 > 가구처럼 대한다. 통할 만큼 이상하네요. 그를 사람으로 보는 걸 멈추고, 사무실의 일부로 봐요. 그럼 아무것도 연기 안 해도 돼요. 고마워요, 스베타.
-DANA: Das ist überraschend guter Rat, von jemandem, der es wissen muss. Halten Sie sich daran, alle. Die nächste Woche entscheidet, ob wir Patrick kriegen oder er uns entwischt. Und bei einem Mann wie ihm gibt es keine zweite Chance.
-> 알 만한 사람의 놀랍도록 좋은 조언이네요. 다들 지켜요. 다음 주가 우리가 파트리크를 잡을지 그가 우릴 빠져나갈지 가늠해요. 그 같은 남자한텐 두 번째 기회가 없어요.
+DANA: Das ist überraschend guter Rat, von jemandem, der es wissen muss. Haltet euch daran, alle. Die nächste Woche entscheidet, ob wir Patrick kriegen oder er uns entwischt. Und bei einem Mann wie ihm gibt es keine zweite Chance.
+> 알 만한 사람의 놀랍도록 좋은 조언이네요. 다들 지켜요. 다음 주에 우리가 파트리크를 잡을지 그가 빠져나갈지 결정돼요. 그런 남자한텐 두 번째 기회가 없어요.
 DANA: Regel zwei: Leon erfährt vorerst nichts von der Anzeige. Nicht, weil ihr ihm misstraut. Sondern weil er der Einzige ist, der nicht schauspielern kann. Seine Erleichterung würde Patrick sofort auffallen.
 > 규칙 둘. 레온은 당분간 고발을 몰라요. 못 믿어서가 아니라. 연기 못 하는 유일한 사람이니까요. 그의 안도가 파트리크한테 바로 띌 거예요.
 JAN: Das ist der Teil, der mir am meisten wehtut. Wir wissen, dass Leon unschuldig ist. Wir haben es sogar schriftlich gesehen. Und trotzdem lassen wir ihn im Verdacht. Das fühlt sich an wie Verrat an einem, der uns vertraut.
@@ -266,10 +266,10 @@ DANA: Anstiftung ist, wenn ihr eine Versuchung schafft, die es sonst nicht gäbe
 > 교사는 안 그러면 없었을 유혹을 당신들이 만드는 거예요. 특별히 그를 위해 지은 함정. 허용되는 건 오직, 당신들이 어차피 하는 걸 하는 것. 그가 접속하면 그건 오로지 그의 결정이에요. 행위가 그한테서 와야지 당신들한테서가 아니라.
 MIRA: Also keine extra gebaute Falle. Nur unsere ganz normale Arbeit, die zufällig verlockend ist. Und wenn er nicht widerstehen kann — sein Problem, nicht unsere Schuld.
 > 그럼 따로 지은 함정이 아니라. 그냥 우리 아주 평범한 작업인데 공교롭게 매혹적인. 그리고 그가 못 참으면 — 그의 문제지 우리 잘못이 아니고.
-DANA: Genau. Ihr arbeitet an eurer echten Grunewald-Geschichte. Die gibt es wirklich, ihr recherchiert sie wirklich. Dass Patrick zugreift, weil er für HH alles über Grunewald braucht, ist seine freie Tat. Das hält vor jedem Gericht.
-> 바로요. 당신들은 진짜 그루네발트 기사를 작업해요. 진짜 있고, 진짜 취재하죠. 파트리크가 HH를 위해 그루네발트에 관한 전부가 필요해서 접속하는 건 그의 자유로운 행위예요. 어떤 법정에서도 버텨요.
-DANA: Genau. Aber nicht ihr. Das wäre eine Anstiftung und würde den Beweis kippen. Es muss von selbst passieren. Ihr müsst nur etwas haben, das so verlockend ist, dass er zugreifen will. Und ich muss bereit sein, wenn er es tut.
-> 바로요. 근데 당신들이 아니라. 그건 교사가 돼 증거를 뒤집어요. 저절로 일어나야 해요. 당신들은 그가 접속하고 싶을 만큼 매혹적인 뭔가만 있으면 돼요. 그리고 전 그가 할 때 준비돼 있어야 하고요.
+HELENE: Genau das. Aber es muss eine echte Arbeit sein, keine erfundene. Etwas, das wir wirklich recherchieren. Sonst wird aus der Gelegenheit doch eine gebaute Falle.
+> 바로 그거죠. 근데 지어낸 게 아니라 진짜 작업이어야 해요. 우리가 정말 취재하는 것. 안 그럼 기회가 결국 지은 함정이 돼요.
+DANA: Richtig. Es muss von selbst passieren. Sonst wäre es Anstiftung und würde den Beweis kippen. Ihr müsst nur an etwas arbeiten, das so verlockend ist, dass er zugreifen will. Und ich muss bereit sein, wenn er es tut.
+> 맞아요. 저절로 일어나야 해요. 안 그럼 교사가 돼 증거가 뒤집혀요. 당신들은 그가 접속하고 싶을 만큼 매혹적인 뭔가를 작업하기만 하면 돼요. 그리고 전 그가 할 때 준비돼 있어야 하고요.
 JAN: Ein Köder, der kein Köder sein darf. Etwas, das ohnehin existiert und das Patrick von selbst nicht widerstehen kann. Katrin, geht das rechtlich? Die Grenze zwischen Falle und Anstiftung ist schmal.
 > 미끼인데 미끼여선 안 되는. 어차피 존재하고 파트리크가 저절로 못 참을 뭔가. 카트린, 법적으로 돼? 함정과 교사 사이 경계가 좁아.
 KATRIN: Es geht, wenn wir es richtig machen. Wir legen keine Falle extra für ihn. Wir arbeiten einfach an einer echten, brisanten Geschichte. Dass Patrick zugreift, ist seine Entscheidung, nicht unsere Aufforderung. Der Unterschied ist juristisch alles.
@@ -308,13 +308,13 @@ HELENE: Dann ist die grausame Wahrheit: Das Beste, was wir gerade für Leon tun 
 > 그럼 잔인한 진실은, 지금 우리가 레온을 위해 할 수 있는 최선이 그를 어둠에 두고 잘 대해 주는 거예요. 진실 없이 가까움을 주는 것. 거의 불가능하게 어려워요.
 SWETA: Schwer, aber machbar. Ich habe drei Wochen lang Menschen nahe sein müssen, die ich verachte. Jetzt sind wir einem Menschen nahe, den wir lieben, und dürfen ihm nur eine Sache nicht sagen. Das ist leichter. Liebe trägt weiter als Verachtung.
 > 어렵지만 할 수 있어요. 전 3주를 제가 경멸하는 사람들한테 가까워야 했어요. 이제 우린 사랑하는 사람한테 가까운데 딱 한 가지만 못 말해요. 그게 더 쉬워요. 사랑은 경멸보다 더 멀리 가요.
-SWETA: Nein. Ich sehe keinen. Wenn wir Leon erlösen, verändert er sein Verhalten, und Patrick merkt es. Dann ist alles verloren. Es gibt keinen Weg, der beides sofort schafft. Das ist die bittere Wahrheit.
-> 아니요. 안 보여요. 레온을 풀어 주면 그가 행동을 바꾸고, 파트리크가 알아채요. 그럼 전부 잃어요. 둘 다 즉시 해내는 길은 없어요. 그게 쓰라린 진실이에요.
+JAN: Und einen anderen Weg sehe ich auch nicht. Wenn wir Leon erlösen, verändert er sein Verhalten, und Patrick merkt es. Dann ist alles verloren. Es gibt keinen Weg, der beides sofort schafft. Das ist die bittere Wahrheit.
+> 그리고 나도 다른 길은 안 보여. 레온을 풀어 주면 그가 행동을 바꾸고, 파트리크가 알아채. 그럼 전부 잃어. 둘 다 즉시 해내는 길은 없어. 그게 쓰라린 진실이야.
 HELENE: Dann machen wir das Einzige, was wir können: Wir halten die Woche so kurz wie möglich, und wir sind danach ehrlich zu Leon. Vollkommen ehrlich. Über jeden Tag, an dem wir schwiegen, und warum.
 > 그럼 우리가 할 수 있는 유일한 걸 해요. 그 주를 최대한 짧게 하고, 그 뒤에 레온한테 정직해요. 완전히. 우리가 침묵한 날 하나하나와 왜인지에 대해.
-TOBI: Und ick sach euch wat: Ick halt in der Zwischenzeit 'n Ooge uff Leon. Nich als Aufpasser. Als Freund. Der Junge braucht jetzt jemand, der bei ihm is, ohne wat zu wissen. Dit kann ick. Ick weeß ja ooch nüscht Jenauet.
-= Und ich sage euch was: Ich halte in der Zwischenzeit ein Auge auf Leon. Nicht als Aufpasser. Als Freund. Der Junge braucht jetzt jemanden, der bei ihm ist, ohne etwas zu wissen. Das kann ich. Ich weiß ja auch nichts Genaues.
-> 그리고 하나 말할게. 그동안 내가 레온을 지켜볼게. 감시자로가 아니라. 친구로. 저 애한텐 지금 아무것도 모르면서 곁에 있어 줄 사람이 필요해. 그건 내가 할 수 있어. 나도 정확힌 아무것도 모르니까.
+TOBI: Und ick sach euch wat: Ick halt in der Zwischenzeit 'n Ooge uff Leon. Nich als Aufpasser. Als Freund. Der Junge braucht jetzt jemand, der bei ihm is, ohne wat zu verraten. Dit kann ick. Ick hab jahrelang mit Leuten Bier jetrunken und dabei dichtjehalten.
+= Und ich sage euch was: Ich halte in der Zwischenzeit ein Auge auf Leon. Nicht als Aufpasser. Als Freund. Der Junge braucht jetzt jemanden, der bei ihm ist, ohne etwas zu verraten. Das kann ich. Ich habe jahrelang mit Leuten Bier getrunken und dabei dichtgehalten.
+> 그리고 하나 말할게. 그동안 내가 레온을 지켜볼게. 감시자로가 아니라. 친구로. 저 애한텐 지금 아무것도 안 흘리면서 곁에 있어 줄 사람이 필요해. 그건 내가 할 수 있어. 난 몇 년이나 사람들이랑 맥주 마시면서 입 꾹 다물어 봤거든.
 JAN: Das ist gut, Tobi. Genau das braucht er. Nähe ohne Verdacht. Freundschaft ohne Agenda. Und in einer Woche geben wir ihm die Wahrheit und seine Ehre zurück. Beides. Vollständig.
 > 좋아, 토비. 바로 그게 그에게 필요해. 의심 없는 가까움. 의도 없는 우정. 그리고 일주일 뒤에 우린 그에게 진실과 명예를 돌려줘. 둘 다. 온전히.
 SWETA: Eine Woche. Ich habe drei Wochen als jemand anderes überstanden. Leon übersteht eine Woche als Verdächtiger, wenn am Ende die Wahrheit steht. Wir alle tragen gerade eine Maske. Für ihn. Das ist, glaube ich, die beste Art, eine Maske zu tragen.
@@ -330,7 +330,7 @@ SWETA: Danke, Tobi. Du machst aus einer schweren Woche fast etwas Warmes. Vielle
 > 고마워, 토비. 넌 힘든 주를 거의 따뜻한 걸로 만들어. 어쩌면 그게 이 모든 것에서 가장 중요한 교훈이야. 차가운 기계엔 결국 인간의 온기만 통해. 네 농담이 어떤 기술보다 강해.
 JAN: Dann ist der Plan klar. Sweta geht ein letztes Mal hinein. Mira legt die echte Grunewald-Arbeit offen. Dana wartet auf den Zugriff. Tobi hält Leon über Wasser. Und in einer Woche geben wir Leon seine Ehre zurück und der Welt die Wahrheit. In dieser Reihenfolge.
 > 그럼 계획이 분명해. 스베타가 마지막으로 한 번 들어가. 미라가 진짜 그루네발트 작업을 드러내고. 다나는 접속을 기다리고. 토비는 레온을 버티게 하고. 그리고 일주일 뒤 우린 레온한테 명예를, 세상한테 진실을 돌려줘. 그 순서로.
-SWETA: In dieser Reihenfolge. Zuerst der Mensch, dann die Wahrheit. So haben wir es immer gemacht, und so machen wir es weiter. Und jetzt, Tobi, bestelle ich dieses dunkle Bier. Als Sweta. Nur als Sweta. Für heute ist Swetlana Below Feierabend.
+SWETA: In dieser Reihenfolge. Zuerst der Mensch, dann die Wahrheit. So haben wir es immer gemacht, und so machen wir es weiter. Und jetzt, Tobi, bestelle ich dieses dunkle Bier. Als Sweta. Nur als Sweta. Für heute hat Swetlana Below Feierabend.
 > 그 순서로. 먼저 사람, 그다음 진실. 늘 그렇게 해 왔고, 계속 그렇게 해요. 그리고 이제, 토비, 그 흑맥주를 시킬게. 스베타로서. 오직 스베타로서. 오늘은 스베틀라나 벨로가 퇴근이에요.
 TOBI: Zwee dunkle, Elke! Eene für die Sweta, die wieder da is, und eene für mich, weil ick stolz uff sie bin. Und morjen kümmern wir uns um Leon. Aber heute wird jetrunken. Uff die Wahrheit, die langsam kommt, aber sicher.
 = Zwei dunkle, Elke! Eine für die Sweta, die wieder da ist, und eine für mich, weil ich stolz auf sie bin. Und morgen kümmern wir uns um Leon. Aber heute wird getrunken. Auf die Wahrheit, die langsam kommt, aber sicher.

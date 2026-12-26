@@ -52,20 +52,20 @@ SANDMANN: Das sagen Sie oft. Ich zähle mit.
 
 # 장면 1 — DIE WARME BATTERIE
 MIRA: Sweta, fühl mal. Mein Telefon ist heiß. Und ich habe es seit zwei Stunden nicht benutzt.
-> 스베타, 만져 봐. 내 폰 뜨거워. 두 시간 동안 안 썼는데.
+> 스베타, 만져 봐요. 제 폰 뜨거워요. 두 시간 동안 안 썼는데.
 SWETA: Seit wann?
-> 언제부터?
+> 언제부터요?
 MIRA: Seit ein paar Wochen. Ich dachte, der Akku ist alt.
-> 몇 주 됐어. 배터리가 낡았나 했지.
+> 몇 주 됐어요. 배터리가 낡았나 했죠.
 SWETA: In Moskau haben wir gesagt: Wenn das Telefon warm ist und du nicht, dann redet es mit jemand anderem.
-> 모스크바에선 이렇게 말했어: 전화기는 따뜻한데 너는 아니면, 그건 딴 사람이랑 얘기하는 중이라고.
+> 모스크바에선 이렇게 말했어요: 전화기는 따뜻한데 너는 아니면, 그건 딴 사람이랑 얘기하는 중이라고.
 HELENE: Was heißt das?
 > 그게 무슨 뜻이야?
-SWETA: Das heißt, wir bringen alle Telefone in ein Labor. Heute. Nicht nur Miras. Alle. Auch Ihres, Helene.
+SWETA: Das heißt, wir bringen alle Telefone in ein Labor. Heute. Nicht nur Miras. Alle. Auch deins, Helene.
 > 모든 전화기를 연구실에 가져간다는 뜻이에요. 오늘. 미라 것만 말고. 전부. 헬레네 것도요.
-HELENE: Meins? Ich habe nichts auf dem Telefon außer Termine und Fotos von meiner Katze.
+HELENE: Meins? Ich habe nichts auf dem Telefon außer Terminen und Fotos von meiner Katze.
 > 내 거? 내 폰엔 일정이랑 고양이 사진밖에 없어.
-SWETA: Und Ihre Termine verraten, mit wem Sie frühstücken.
+SWETA: Und deine Termine verraten, mit wem du frühstückst.
 > 그리고 그 일정이 누구랑 아침 먹는지 알려 주죠.
 LEON: Und wohin bringen wir sie?
 > 어디로 가져가요?
@@ -125,7 +125,7 @@ KATRIN: Und das wichtigste, wenn man ein Telefon in der Tasche hat.
 > 그리고 주머니에 전화기 있는 사람한텐 제일 중요한 거고.
 
 # 장면 3 — KASPER UND DAS NEUE TELEFON
-KASPER: Gregor hat Ihnen ein neues Telefon gegeben? Dann sind Sie jetzt einer von uns. Ich habe meins seit acht Jahren von ihm.
+KASPER: Gregor hat Ihnen ein neues Telefon gegeben? Dann sind Sie jetzt einer von uns. Ich bekomme meine Telefone seit acht Jahren von ihm.
 > 그레고어가 새 전화기를 줬어요? 그럼 이제 우리 사람이네요. 난 8년째 그 사람이 준 걸 써요.
 JAN: Und Sie wissen, was er darauf liest?
 > 그 사람이 그걸로 뭘 읽는지 알아요?
@@ -153,8 +153,8 @@ SANDMANN: Alle, die zählen. Und zwei, die bald zählen werden.
 > 중요한 건 전부요. 그리고 곧 중요해질 두 대.
 THAL: Und Kowalczyks?
 > 코발치크 건?
-SANDMANN: Sauber. Das stört mich. Ein Mann, der seit vierzehn Jahren nachts Quellen anruft, und jetzt ruft er niemanden an? Er hat einen anderen Weg.
-> 깨끗해요. 그게 거슬려요. 14년 동안 밤마다 취재원한테 전화하던 남자가 이제 아무한테도 안 한다? 다른 길이 있는 거예요.
+SANDMANN: Sauber. Das stört mich. Ein Mann, der seit zwölf Jahren nachts Quellen anruft, und jetzt ruft er niemanden an? Er hat einen anderen Weg.
+> 깨끗해요. 그게 거슬려요. 12년 동안 밤마다 취재원한테 전화하던 남자가 이제 아무한테도 안 한다? 다른 길이 있는 거예요.
 THAL: Oder er ist wirklich müde.
 > 아니면 정말 지쳤거나.
 SANDMANN: Müde Männer schreiben ihren Müttern. Ihren Exfrauen. Irgendwem. Er schreibt keinem. Das ist nicht Müdigkeit. Das ist Disziplin.
@@ -212,10 +212,10 @@ HELENE: Zwei Jahre. Seit Teil eins.
 MIRA: Dann war es vielleicht gar nicht Seidel. Dann war es das Telefon.
 > 그럼 자이델이 아니었을 수도 있어요. 전화기였던 거죠.
 SWETA: Nein. Danzig wurde nie am Telefon gesagt. Nie geschrieben. Nur beim Frühstück. Mündlich. Das Telefon erklärt vieles. Aber nicht Danzig.
-> 아니. 그단스크는 전화로 말한 적이 없어. 쓴 적도. 아침 식사 때만. 말로. 전화기로 많은 게 설명되지. 근데 그단스크는 아니야.
+> 아니요. 그단스크는 전화로 말한 적이 없어요. 쓴 적도요. 아침 식사 때만. 말로. 전화기로 많은 게 설명되죠. 근데 그단스크는 아니에요.
 HELENE: Und die Soljanka?
 > 그럼 솔랸카는?
-SWETA: Die stand in Ihrem Kalender, Helene. «Thermoskanne Soljanka für J.» Mit Uhrzeit. Vielleicht beides. Ein Ohr im Rat. Und ein Echo im Telefon.
+SWETA: Die stand in deinem Kalender, Helene. «Thermoskanne Soljanka für J.» Mit Uhrzeit. Vielleicht beides. Ein Ohr im Rat. Und ein Echo im Telefon.
 > 헬레네 일정에 있었어요. «J.에게 솔랸카 보온병.» 시간까지. 둘 다일 수도 있어요. 이사회의 귀. 그리고 전화기 속 에코.
 HELENE: Wer installiert so etwas?
 > 누가 그런 걸 설치해?
@@ -241,8 +241,8 @@ HELENE: Mit Katzenfotos. Und mit Marzahn.
 > 고양이 사진이랑. 마르찬으로.
 NIKO: Noch etwas. Es gibt ein achtes Telefon, oder? Herr Kowalczyks. Sein Firmentelefon haben wir nicht. Aber hatte er früher ein anderes?
 > 하나 더요. 여덟 번째 전화기가 있죠? 코발치크 씨 거. 회사 전화기는 우리한테 없지만. 전에 다른 걸 썼어요?
-HELENE: Er hatte viele. Aber eines hat er nie weggeworfen. Er hat es mir vor zehn Jahren gegeben. «Heb es auf. Ich will es nie wieder anfassen.»
-> 여러 대 있었죠. 근데 하나는 절대 안 버렸어요. 10년 전에 나한테 줬어요. «보관해 줘요. 다시는 만지고 싶지 않아요.»
+HELENE: Er hatte viele. Aber eines hat er nie weggeworfen. Er hat es mir vor zwölf Jahren gegeben. «Heb es auf. Ich will es nie wieder anfassen.»
+> 여러 대 있었죠. 근데 하나는 절대 안 버렸어요. 12년 전에 나한테 줬어요. «보관해 줘요. 다시는 만지고 싶지 않아요.»
 SWETA: Von 2016.
 > 2016년 거.
 HELENE: Es liegt in meinem Safe. Neben seinem ersten Presseausweis.
@@ -264,9 +264,9 @@ ELKE: Dit hab ick dir seit Jahren jesacht. Wer 'n Telefon hat, dit klüger is al
 TOBI: Kann ick dit leihen? Für Helene.
 = Kann ich das leihen? Für Helene.
 > 빌려줄 수 있어? 헬레네 쓰게.
-ELKE: Für Helene immer. Aber sie muss lernen, wie man mit Tasten schreibt. Dreimal die Sieben für 'n S.
-= Für Helene immer. Aber sie muss lernen, wie man mit Tasten schreibt. Dreimal die Sieben für ein S.
-> 헬레네라면 언제든. 근데 버튼으로 쓰는 법 배워야 해. S는 7을 세 번.
+ELKE: Für Helene immer. Aber sie muss lernen, wie man mit Tasten schreibt. Viermal die Sieben für 'n S.
+= Für Helene immer. Aber sie muss lernen, wie man mit Tasten schreibt. Viermal die Sieben für ein S.
+> 헬레네라면 언제든. 근데 버튼으로 쓰는 법 배워야 해. S는 7을 네 번.
 TOBI: Und für 'n J?
 = Und für ein J?
 > 그럼 J는?
@@ -274,9 +274,9 @@ ELKE: Einmal die Fünf. Für Jan reicht einmal.
 = Einmal die Fünf. Für Jan reicht einmal.
 > 5를 한 번. 얀은 한 번이면 돼.
 
-# 장면 6-3 — DREIMAL DIE SIEBEN
-HELENE: (tippt) Sieben, sieben, sieben. S. Eins. Neun… Wie bekomme ich ein Leerzeichen?
-> (자판을 누르며) 7, 7, 7. S. 1. 9… 띄어쓰기는 어떻게 하지?
+# 장면 7-2 — VIERMAL DIE SIEBEN
+HELENE: (tippt) Sieben, sieben, sieben, sieben. S. Eins. Neun… Wie bekomme ich ein Leerzeichen?
+> (자판을 누르며) 7, 7, 7, 7. S. 1. 9… 띄어쓰기는 어떻게 하지?
 ELKE: Die Null. Helene, du schreibst wie meene Oma.
 = Die Null. Helene, du schreibst wie meine Oma.
 > 0번. 헬레네, 우리 할머니처럼 쓰네.
@@ -285,8 +285,8 @@ HELENE: Deine Oma hatte keine Spähsoftware im Kalender.
 ELKE: Nee. Die hatte 'n Blockwart im Treppenhaus. Is dit selbe. Nur langsamer.
 = Nein. Die hatte einen Blockwart im Treppenhaus. Ist das Gleiche. Nur langsamer.
 > 아니. 계단에 블록바르트가 있었지. 똑같은 거야. 좀 느릴 뿐.
-HELENE: Elke, ich habe zwanzig Jahre lang jemandem alles erzählt. Und vielleicht hat er alles weitererzählt.
-> 엘케, 20년 동안 한 사람한테 다 털어놨어. 그리고 그 사람이 다 옮겼을지도 몰라.
+HELENE: Elke, ich habe dreißig Jahre lang jemandem alles erzählt. Und vielleicht hat er alles weitererzählt.
+> 엘케, 30년 동안 한 사람한테 다 털어놨어. 그리고 그 사람이 다 옮겼을지도 몰라.
 ELKE: Denn weeßte jetzt wat, wat de vorher nich wusstest. Dit is schlimm. Aber dit is besser als umjekehrt.
 = Dann weißt du jetzt etwas, was du vorher nicht wusstest. Das ist schlimm. Aber das ist besser als umgekehrt.
 > 그럼 이제 전엔 몰랐던 걸 아는 거야. 끔찍하지. 근데 그 반대보단 나아.
@@ -297,8 +297,8 @@ ELKE: Du frühstückst. Und du bestellst dit Teuerste. Er zahlt doch immer, oder
 > 아침 먹어. 그리고 제일 비싼 거 시켜. 늘 그 사람이 내잖아, 안 그래?
 
 # 엔딩 — DAS TELEFON AUS DEM SAFE
-NIKO: Das Telefon von 2016. Es hatte noch Akku. Nach zehn Jahren. Er hat es nie ganz leer werden lassen.
-> 2016년 전화기. 아직 배터리가 남아 있었어요. 10년이 지났는데. 완전히 방전되게 둔 적이 없나 봐요.
+NIKO: Das Telefon von 2016. Es hatte noch Akku. Nach zwölf Jahren. Er hat es nie ganz leer werden lassen.
+> 2016년 전화기. 아직 배터리가 남아 있었어요. 12년이 지났는데. 완전히 방전되게 둔 적이 없나 봐요.
 HELENE: Er hat es alle paar Monate aufgeladen. Bei mir im Büro. Ohne es anzuschauen.
 > 몇 달마다 충전했어요. 내 사무실에서. 쳐다보지도 않고.
 NIKO: Es ist infiziert. Eine ältere Version. Derselbe Stil. Dieselben Server. Dasselbe Werkzeug wie bei Ihnen.
@@ -317,16 +317,16 @@ NIKO: Und hier. Die Software hat jede Nachricht kopiert. Auch die an Marek. Mit 
 > 그리고 여기. 프로그램이 메시지를 전부 복사했어요. 마렉한테 보낸 것도. 만날 장소까지. 그의 이름까지. 공사 현장까지.
 DANA: Drei Wochen vor dem Artikel. Und sechs Wochen vor seinem Tod.
 > 기사 3주 전. 그리고 그가 죽기 6주 전.
-HELENE: Zehn Jahre lang hat Jan geglaubt, sein Artikel hätte Marek verraten.
-> 10년 동안 얀은 자기 기사가 마렉을 노출시켰다고 믿었어.
+HELENE: Zwölf Jahre lang hat Jan geglaubt, sein Artikel hätte Marek verraten.
+> 12년 동안 얀은 자기 기사가 마렉을 노출시켰다고 믿었어.
 SWETA: Es war nicht sein Artikel. Es war sein Telefon.
 > 기사가 아니었어요. 전화기였어요.
 HELENE: Und er sitzt jetzt jeden Tag neben dem Mann, der mitliest.
 > 그리고 그는 지금 매일 같이 읽는 그 남자 옆에 앉아 있어.
 
 # 에필로그 1 — SAGEN ODER NICHT SAGEN
-HELENE: Er muss es wissen. Heute. Er hat zehn Jahre lang jeden Morgen an Marek gedacht.
-> 그는 알아야 해. 오늘. 10년 동안 매일 아침 마렉을 생각했어.
+HELENE: Er muss es wissen. Heute. Er hat zwölf Jahre lang jeden Morgen an Marek gedacht.
+> 그는 알아야 해. 오늘. 12년 동안 매일 아침 마렉을 생각했어.
 DANA: Wenn er es heute erfährt, steht er morgen in Sandmanns Büro. Und dann ist er tot. Oder Sandmann. Oder beide im Gefängnis.
 > 오늘 알면 내일 잔트만 사무실에 서 있을 거예요. 그럼 그가 죽어요. 아니면 잔트만이. 아니면 둘 다 감옥에.
 SWETA: Er muss es wissen. Aber er muss es auch überleben.
@@ -359,8 +359,8 @@ JAN: «Nichts allein. Fallada, wenn es eng wird.» — Dana.
 > «혼자서는 아무것도. 위험해지면 팔라다.» — 다나.
 JAN: «Es war nicht dein Artikel.» — Helene.
 > «네 기사가 아니었어.» — 헬레네.
-JAN: … Papa. Hast du das gehört? Zehn Jahre. Und es war ein Telefon.
-> … 아빠. 들었어요? 10년. 그런데 전화기였대요.
+JAN: … Papa. Hast du das gehört? Zwölf Jahre. Und es war ein Telefon.
+> … 아빠. 들었어요? 12년. 그런데 전화기였대요.
 JAN: Ich glaube es nicht. Noch nicht. Ich glaube es, wenn ich es sehe.
 > 안 믿어요. 아직은. 직접 보면 믿을 거예요.
 JAN: Heiligabend. Noch sieben Tage bis Silvester. Und ein Safe.

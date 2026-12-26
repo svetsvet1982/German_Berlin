@@ -9,7 +9,6 @@
 @cast KATRIN | 카트린 볼니 박사 (52) · 변호사
 @cast MIRA | 미라 아이든 (31) · 데이터 기자
 @cast SWETA | 스베타 모로소바 (42) · 기자
-@cast LEON | 레온 피셔 (24) · 기자
 @cast ELKE | 엘케 푸쉬 (66) · 선술집 주인
 @cast WACHLEITER | Skyward 경비 책임자
 @note ※ 2부의 토비 위장 노출 경험 뒤라, 다시 하는 잠입은 더 조심스러워야 합니다. 방산 공장은 보안이 엄격한 곳이어야 하는데, 그 심사가 허술하다면 그 자체가 기사입니다. 기자는 범죄를 저지르지 않고, 신분을 '적극적으로 위조'하지 않는 선을 지킵니다. 등장 인물과 회사는 가상입니다.
@@ -138,10 +137,10 @@ HELENE: Vier, meine Regel: Maximal zwei Wochen. Und jede Nacht meldest du dich. 
 TOBI: Zwee Wochen. Det reicht, um 'ne Nachtschicht zu durchschauen.
 = Zwei Wochen. Das reicht, um eine Nachtschicht zu durchschauen.
 > 2주. 야간 근무를 파악하기엔 충분해.
-HELENE: Und fünf: Beim kleinsten echten Gefahrzeichen brichst du ab. Sofort. Kein Heldentum. Das haben wir gelernt.
+HELENE: Und fünf: Beim kleinsten echten Gefahrenzeichen brichst du ab. Sofort. Kein Heldentum. Das haben wir gelernt.
 > 그리고 다섯. 진짜 위험 신호가 조금이라도 보이면 그만둬요. 바로. 영웅 노릇은 금지. 우리 배웠잖아요.
-TOBI: Und wie erkenn ick 'n echtes Gefahrzeichen?
-= Und wie erkenne ich ein echtes Gefahrzeichen?
+TOBI: Und wie erkenn ick 'n echtes Gefahrenzeichen?
+= Und wie erkenne ich ein echtes Gefahrenzeichen?
 > 그럼 진짜 위험 신호를 어떻게 알아봐?
 SWETA: Wenn dich jemand zu viel fragt. Wenn jemand deinen Namen googelt. Wenn eine Tür, die immer offen war, plötzlich zu ist.
 > 누가 너한테 너무 많이 물으면. 누가 네 이름을 검색하면. 늘 열려 있던 문이 갑자기 닫혀 있으면.
@@ -275,8 +274,8 @@ WACHLEITER: Ein Pole. Spricht wenig Deutsch. Aber zuverlässig. Gehen Sie zu ihm
 # 장면 5 — ZU LEICHT
 JAN: Tobi? Zwanzig Uhr. Erster Bericht.
 > 토비? 여덟 시. 첫 보고.
-TOBI: Jan. Du jloobst et nich. Ick bin drin. Seit heute Nacht. Ohne Sicherheitsüberprüfung.
-= Jan. Du glaubst es nicht. Ich bin drin. Seit heute Nacht. Ohne Sicherheitsüberprüfung.
+TOBI: Jan. Du jloobst et nich. Ick bin drin. Ab heute Nacht. Ohne Sicherheitsüberprüfung.
+= Jan. Du glaubst es nicht. Ich bin drin. Ab heute Nacht. Ohne Sicherheitsüberprüfung.
 > 얀. 믿기지 않을 거야. 나 들어왔어. 오늘 밤부터. 보안 심사도 없이.
 JAN: Ohne Überprüfung? In einer Rüstungsfirma mit Bundeswehr-Auftrag?
 > 심사 없이? 연방군 계약 가진 방산 회사에?
@@ -397,6 +396,6 @@ JAN: Tobi? Bist du draußen? Bist du okay?
 > 토비? 밖이야? 괜찮아?
 TOBI: Ick bin okay. Und ick hab 'ne lange Nacht hinter mir. Und 'nen Kollegen, der mir leidtut.
 = Ich bin okay. Und ich habe eine lange Nacht hinter mir. Und einen Kollegen, der mir leidtut.
-> 괜찮아. 긴 밤을 보냈어. 그리고 안됐은 동료 하나도.
+> 괜찮아. 긴 밤을 보냈어. 그리고 마음 쓰이는 동료도 하나 생겼고.
 JAN: Erzähl alles. Von Anfang an. Und langsam.
 > 전부 얘기해. 처음부터. 그리고 천천히.

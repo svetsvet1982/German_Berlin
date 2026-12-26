@@ -20,7 +20,7 @@
 JAN: Patrick ist weg. Die Tür ist zu. Mira, ist das WLAN aus?
 > 파트리크 갔어. 문 닫혔고. 미라, 와이파이 꺼졌어?
 MIRA: Aus. Und mein Störsender läuft. Falls hier etwas sendet, sendet es jetzt nichts mehr.
-> 꺼졌어요. 그리고 제 전파 차단기 돌아가요. 여기 뭔가 송신하는 게 있어도 지금은 아무것도 못 보내요.
+> 꺼졌어. 그리고 내 전파 차단기 돌아가. 여기 뭔가 송신하는 게 있어도 지금은 아무것도 못 보내.
 SWETA: Wir schreiben auf Papier. Keine Stimmen zu wichtigen Dingen. Noch nicht.
 > 종이에 써요. 중요한 얘긴 소리 내지 말고요. 아직은요.
 JAN: Leon, du nimmst die Steckdosen. Tobi, die Rauchmelder und die Lampen. Mira, die Technik. Ich den Rest.
@@ -40,8 +40,8 @@ JAN: Anders wie?
 TOBI: Dieselbe Marke wie die andern. Aber der hängt seit vier Wochen. Die andern seit Jahren. Kiek, keen Staub. Und die Schraube is 'ne andere.
 = Dieselbe Marke wie die anderen. Aber der hängt seit vier Wochen. Die anderen seit Jahren. Guck, kein Staub. Und die Schraube ist eine andere.
 > 다른 거랑 같은 상표야. 근데 이건 4주째 걸려 있어. 나머진 몇 년째고. 봐, 먼지가 없어. 그리고 나사가 달라.
-MIRA: Vier Wochen. Das ist, seit Patrick das erste Mal hier war.
-> 4주. 그건 파트리크가 처음 온 때네요.
+MIRA: Vier Wochen. Da war Patrick noch gar nicht hier.
+> 4주. 그땐 파트리크가 아직 오지도 않았을 때네요.
 JAN: Nicht anfassen. Katrin hat es gesagt. Fotografieren. Alles.
 > 손대지 마. 카트린이 말했잖아. 사진 찍어. 전부.
 MIRA: Von allen Seiten. Und mit einem Lineal daneben. Für die Größe.
@@ -49,7 +49,7 @@ MIRA: Von allen Seiten. Und mit einem Lineal daneben. Für die Größe.
 LEON: Warum ein Lineal?
 > 왜 자요?
 MIRA: Damit ein Gutachter später die Maße prüfen kann. Ohne das Gerät anzufassen. Chain of Custody. Die Beweiskette darf nie brechen.
-> 나중에 감정인이 크기를 확인할 수 있게요. 장치를 안 만지고도요. 증거 연속성. 증거 사슬은 절대 끊기면 안 돼요.
+> 나중에 감정인이 크기를 확인할 수 있게. 장치를 안 만지고도. 증거 연속성. 증거 사슬은 절대 끊기면 안 돼.
 TOBI: Ick fühl mich wie bei der Spurensicherung im Fernsehen.
 = Ich fühle mich wie bei der Spurensicherung im Fernsehen.
 > 텔레비전 과학수사대가 된 기분이야.
@@ -71,7 +71,7 @@ JAN: Also hat jemand jedes Wort in unserem Besprechungsraum gehört. Vier Wochen
 > 그럼 누군가 우리 회의실의 모든 말을 들은 거네요. 4주 동안.
 KATRIN: Wenn es sendet, ja. Aber jetzt wissen wir es. Und das ist ein Vorteil. Ein Raum mit einer bekannten Wanze ist ein Werkzeug.
 > 송신한다면요. 근데 이제 우린 알아요. 그게 유리한 점이죠. 도청기를 아는 방은 하나의 도구예요.
-MIRA: Wir können hineinreden, was wir wollen, dass sie hören.
+MIRA: Wir können dort genau das sagen, was sie hören sollen.
 > 그들이 듣길 바라는 걸 그 방에서 말할 수 있어요.
 SWETA: Eine Falle. Wieder. Wir werden gut darin.
 > 함정이네요. 또. 우리 이거 점점 잘하네요.
@@ -106,7 +106,7 @@ LEON: Ich habe das Besucherbuch. Sechs Wochen. Und ich habe etwas.
 JAN: Erzähl.
 > 말해 봐.
 LEON: Vor genau vier Wochen. Ein Techniker. «Wartung Brandmelder. Firma: SafeHaus GmbH.» Zwei Stunden im Haus.
-> 정확히 4주 전에요. 기술자 한 명. «화재경보기 점검. 회사: 자페하우스 유한회사.» 두 시간 머물렀어요.
+> 정확히 4주 전에요. 기술자 한 명. «화재경보기 점검. 회사: 세이프하우스 유한회사.» 두 시간 머물렀어요.
 MIRA: Hat jemand eine Brandmelderwartung bestellt?
 > 화재경보기 점검을 누가 신청했어요?
 HELENE: Nein. Ich nicht. Und ich bestelle so etwas immer selbst.
@@ -128,7 +128,7 @@ SWETA: Und im Stiftungsrat sitzt der, der Patrick empfohlen hat.
 HELENE: Vorsicht, Sweta. Das ist eine Kette von Vermutungen. Jedes Glied muss geprüft werden.
 > 조심해요, 스베타. 그건 추측의 사슬이에요. 고리 하나하나를 확인해야 해요.
 JAN: Dann prüfen wir sie. SafeHaus GmbH. Mira?
-> 그럼 확인하자. 자페하우스 유한회사. 미라?
+> 그럼 확인하자. 세이프하우스 유한회사. 미라?
 MIRA: Schon dabei. Gegründet vor sechs Monaten. Ein Geschäftsführer. Eine Adresse in einem Coworking-Space.
 > 벌써 하고 있어요. 6개월 전 설립. 대표 한 명. 주소는 공유 오피스.
 LEON: Wie Spreeblick damals. In der Gerichtstraße.
@@ -251,8 +251,8 @@ SWETA: Die Wanze. Wir haben Kuhlmanns Namen in der Nähe der Wanze gesagt.
 > 도청기. 우리가 쿨만 이름을 도청기 근처에서 말했어요.
 HELENE: Haben wir das? Denkt nach. Genau.
 > 그랬어요? 생각해 봐요. 정확히.
-MIRA: Ja. Vor drei Tagen. Jan hat gesagt: «Kuhlmann gibt uns das Original. Morgen.» Im Besprechungsraum.
-> 네. 사흘 전에요. 얀이 «쿨만이 원본을 줘요. 내일»이라고 했어요. 회의실에서요.
+MIRA: Ja. Vor einer Woche. Jan hat gesagt: «Kuhlmann will uns das Original geben. Bald.» Im Besprechungsraum. Bevor wir von der Wanze wussten.
+> 네. 일주일 전에요. 얀이 «쿨만이 원본을 주겠대요. 곧»이라고 했어요. 회의실에서요. 도청기를 알기 전에요.
 JAN: Dann habe ich ihn verraten. Mit einem Satz. Wie Marek.
 > 그럼 내가 그를 팔아넘긴 거네. 한 문장으로. 마렉처럼.
 HELENE: Nein, Jan. Nicht wie Marek. Damals war es ein Detail im Text. Diesmal war es eine Wanze, die wir nicht kannten.
@@ -260,17 +260,17 @@ HELENE: Nein, Jan. Nicht wie Marek. Damals war es ein Detail im Text. Diesmal wa
 JAN: Das Ergebnis ist dasselbe. Ein mutiger Mann wird bestraft, weil er mit mir geredet hat.
 > 결과는 같아요. 용감한 사람이 나랑 얘기했다는 이유로 벌을 받아요.
 SWETA: Jan. Hör auf. Du bist nicht schuld an der Wanze. Schuld ist der, der sie installiert hat.
-> 얀. 그만해요. 도청기는 당신 잘못이 아니에요. 설치한 자가 잘못이죠.
+> 얀. 그만해. 도청기는 네 잘못이 아니야. 설치한 자가 잘못이지.
 JAN: Ich hätte vorsichtiger sein müssen. Nach 2016.
-> 2016년 뒤로는 더 조심했어야 해요.
+> 2016년 뒤로는 더 조심했어야 했어.
 SWETA: Niemand sucht in seinem eigenen Besprechungsraum nach einer Wanze. Bevor er weiß, dass es eine gibt. Das ist nicht Nachlässigkeit. Das ist das Leben.
-> 아무도 자기 회의실에서 도청기를 찾지 않아요. 그게 있다는 걸 알기 전엔. 그건 부주의가 아니에요. 그게 삶이죠.
+> 아무도 자기 회의실에서 도청기를 찾지 않아. 그게 있다는 걸 알기 전엔. 그건 부주의가 아니야. 그게 삶이지.
 JAN: Sag das Kuhlmann.
-> 그걸 쿨만한테 말해 봐요.
+> 그걸 쿨만한테 말해 봐.
 SWETA: Kuhlmann weiß es. Er hat gewusst, was er riskiert. Er ist ein erwachsener Mann, kein Opfer. Behandle ihn nicht wie eins.
-> 쿨만은 알아요. 자기가 뭘 거는지 알았어요. 어른이에요, 피해자가 아니라. 피해자처럼 대하지 마요.
+> 쿨만은 알아. 자기가 뭘 거는지 알았어. 어른이야, 피해자가 아니라. 피해자처럼 대하지 마.
 JAN: Du hast recht. Entschuldige. Ich sehe manchmal überall Marek.
-> 당신 말이 맞아요. 미안해요. 가끔 어디서나 마렉이 보여요.
+> 네 말이 맞아. 미안. 가끔 어디서나 마렉이 보여.
 HELENE: Das ist menschlich. Aber jetzt brauchen wir den Journalisten. Nicht den Mann mit der Schuld.
 > 그건 인간적인 거예요. 근데 지금은 기자가 필요해요. 죄책감 짊어진 사람 말고.
 KATRIN: Das Ergebnis ist nicht dasselbe. Kuhlmann lebt. Kuhlmann hat eine Anwältin. Und eine Suspendierung ist kein Ende. Es ist der Anfang eines Verfahrens, das wir gewinnen können.
@@ -308,9 +308,9 @@ LEON: Das wäre… ein Albtraum.
 MIRA: Oder es ist eine Person, die an mehreren Stellen gleichzeitig sitzt. Bei der Polizei. Bei Sentinel. Und in unserer Nähe.
 > 아니면 여러 곳에 동시에 앉아 있는 한 사람이거나요. 경찰에. 센티넬에. 그리고 우리 가까이에.
 JAN: Mira. Die SafeHaus GmbH. Der Coworking-Space. Du wolltest es dreimal prüfen. Hast du?
-> 미라. 자페하우스 유한회사. 공유 오피스. 세 번 확인하겠다고 했잖아. 했어?
+> 미라. 세이프하우스 유한회사. 공유 오피스. 세 번 확인하겠다고 했잖아. 했어?
 MIRA: Dreimal geprüft. Der Coworking-Space, in dem SafeHaus seine Adresse hat, gehört einer Immobiliengesellschaft. Und die wird beraten von…
-> 세 번 확인했어요. 자페하우스가 주소를 둔 그 공유 오피스는 한 부동산 회사 소유예요. 그리고 그 회사는 자문을 받아요…
+> 세 번 확인했어요. 세이프하우스가 주소를 둔 그 공유 오피스는 한 부동산 회사 소유예요. 그리고 그 회사는 자문을 받아요…
 JAN: Von wem?
 > 누구한테?
 MIRA: Thal und Partner. Es ist immer Thal und Partner. Egal, wo ich grabe.

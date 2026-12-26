@@ -95,8 +95,8 @@ LENZ: Das ist hart.
 > 냉정하네요.
 JAN: Das ist fair. Hart und fair sind oft dasselbe.
 > 공정한 거죠. 냉정함과 공정함은 종종 같아요.
-LENZ: Das ist fair. Unbequem, aber fair.
-> 공정하네요. 불편하지만 공정해요.
+LENZ: Hart, ja. Unbequem. Aber ich verstehe es.
+> 가혹하네요, 네. 불편하고요. 근데 이해해요.
 JAN: Und wenn Sie eine Antwort bekommen, die etwas enthüllt, dann ist die Antwort öffentlich. Dann darf ich darüber schreiben. Wie jeder.
 > 그리고 당신들이 뭔가를 폭로하는 답을 받으면, 그 답은 공개예요. 그럼 전 그에 대해 써도 돼요. 누구나처럼.
 LENZ: Dann helfen wir uns gegenseitig. Ohne uns zu gehören.
@@ -119,7 +119,7 @@ JAN: Der einzige Partner, der sein Geld wert ist, ist der unbequeme. Alle andere
 # 장면 3 — LENZ WILL MEHR
 LENZ: Aber ehrlich, Herr Kowalczyk: Ein paar Dokumente würden uns sehr helfen. Niemand müsste wissen, woher sie kommen.
 > 근데 솔직히, 코발치크 씨, 문서 몇 개면 저희한테 큰 도움이 될 거예요. 어디서 왔는지 아무도 몰라도 되고요.
-JAN: Sehen Sie, Herr Lenz. Genau da ist die Grenze. «Niemand müsste wissen.» Das ist der Satz, nach dem Journalisten ihre Seele verlieren.
+JAN: Sehen Sie, Herr Lenz. Genau da ist die Grenze. «Niemand müsste wissen.» Das ist der Satz, mit dem Journalisten ihre Seele verlieren.
 > 보세요, 렌츠 씨. 바로 거기가 선이에요. «아무도 몰라도 된다.» 그게 기자들이 영혼을 잃는 바로 그 문장이에요.
 LENZ: So dramatisch?
 > 그렇게 극적이에요?
@@ -272,7 +272,7 @@ LENZ: Sie haben recht. Ich lasse sie los. Frohe Weihnachten, wirklich.
 
 # 엔딩 — DIE KLEINE ANFRAGE
 MIRA: Jan. Lenz hat die Kleine Anfrage gestellt. Heute. Offiziell. Mit deiner präzisen Frage.
-> 얀. 렌츠가 소질의를 냈어요. 오늘. 공식적으로. 당신의 그 정확한 질문으로.
+> 얀. 렌츠가 소질의를 냈어요. 오늘. 공식적으로. 얀의 그 정확한 질문으로요.
 JAN: Wortlaut?
 > 문구는?
 MIRA: «War unter der externen Fachexpertise ein aktiver Offizier der Bundeswehr, der zugleich eine Nebentätigkeit für ein privates Beratungsunternehmen ausübte?»
@@ -299,10 +299,10 @@ MIRA: Ich habe Voigts dienstliche Adresse. Und seine private. Aber wir gehen nic
 > 포크트의 근무지 주소가 있어요. 그리고 집 주소도. 근데 그냥 찾아가진 않아요.
 JAN: Wir schreiben ihm einen Brief. Höflich. Mit der Bitte um ein Gespräch. Und wir warten. Wie immer.
 > 편지를 써. 정중하게. 대화를 부탁하면서. 그리고 기다려. 늘 그렇듯이.
-JAN: Deshalb müssen wir vorher mit Voigt reden. Bevor die Regierung antwortet. Wir müssen ihn fragen, bevor er zum Symbol wird.
-> 그래서 그 전에 포크트랑 얘기해야 해. 정부가 답하기 전에. 그가 상징이 되기 전에 물어봐야 해.
-HELENE: Dann ist das unsere nächste Aufgabe. Den Offizier finden. Und ihm eine faire Chance geben. Bevor alle anderen über ihn reden.
-> 그럼 그게 우리 다음 과제예요. 그 장교를 찾는 것. 그리고 공정한 기회를 주는 것. 다른 모두가 그에 대해 떠들기 전에.
+SWETA: Und zwar bald. Die Regierung hat vierzehn Tage. Wir müssen ihn fragen, bevor er zum Symbol wird.
+> 그것도 빨리요. 정부한테 주어진 시간은 2주예요. 그 사람이 상징이 되기 전에 물어봐야 해요.
+HELENE: Dann ist das unsere nächste Aufgabe. Den Offizier erreichen. Und ihm eine faire Chance geben. Bevor alle anderen über ihn reden.
+> 그럼 그게 우리 다음 과제예요. 그 장교에게 연락하는 것. 그리고 공정한 기회를 주는 것. 다른 모두가 그에 대해 떠들기 전에.
 JAN: Und wir müssen vorsichtig mit Voigt umgehen. Ein aktiver Offizier, der redet, riskiert alles. Karriere, Pension, vielleicht ein Verfahren.
 > 그리고 포크트를 조심히 대해야 해요. 입을 여는 현역 장교는 전부를 걸어요. 경력, 연금, 어쩌면 소송.
 MIRA: Warum sollte er überhaupt reden? Er ist der Täter. Er hat die Spezifikationen geliefert.

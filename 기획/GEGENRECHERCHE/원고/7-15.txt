@@ -69,7 +69,7 @@ THAL: (kommt die Treppe hinauf, mit Wernicke) Frau Schuster. Frau Dr. Wolny.
 > (베르니케와 계단을 올라오며) 슈스터 씨. 볼니 박사.
 DANA: Dr. Thal. Heute ist Ihr dritter Verhandlungstag?
 > 탈 박사님. 오늘이 세 번째 공판일이죠?
-THAL: Der vierte. Untreue. Beihilfe. Und ein Vorwurf, den ich im Konjunktiv nicht aussprechen kann, ohne meinen Anwalt zu ärgern.
+THAL: Der vierte. Untreue. Beihilfe. Und ein Vorwurf, den ich im Konjunktiv nicht aussprechen kann, ohne meine Anwältin zu ärgern.
 > 네 번째요. 배임. 방조. 그리고 변호사를 화나게 하지 않고는 접속법으로도 입에 올릴 수 없는 혐의 하나.
 KATRIN: Es gilt die Unschuldsvermutung, Dr. Thal.
 > 무죄 추정 원칙이 적용돼요, 탈 박사님.
@@ -94,7 +94,7 @@ MIRA: Prof. Seidel: Er hat ausgesagt. Doch noch. Im April. Über die Stiftung. �
 > 자이델 교수: 진술했어요. 결국은. 4월에. 재단에 대해. 돈에 대해. 금요일들에 대해. 탈 개인에 대해서는 아니고.
 HELENE: Er hat mir einen Brief geschrieben. Zwei Spalten. Links: «Was ich getan habe.» Rechts: «Was ich nicht wissen wollte.» Die rechte Spalte war länger.
 > 나한테 편지를 썼어. 두 칸. 왼쪽: «내가 한 일.» 오른쪽: «내가 알고 싶지 않았던 것.» 오른쪽 칸이 더 길었어.
-SWETA: Haben Sie geantwortet?
+SWETA: Hast du geantwortet?
 > 답장했어요?
 HELENE: Mit einem Satz. «Danke für die zweite Spalte, Herr Professor.» Ich sieze ihn immer noch. Aber ich habe ihn wieder gelesen.
 > 한 문장으로. «두 번째 칸 고마워요, 교수님.» 아직도 존댓말이야. 근데 다시 읽긴 했어.
@@ -193,8 +193,8 @@ MIRA: Wer?
 > 누구요?
 HELENE: Das weiß ich nicht. Das steht in der zweiten Spalte. Und so soll es bleiben. Geheime Wahl.
 > 몰라. 그건 두 번째 칸에 있어. 그리고 그렇게 남아야 해. 비밀 투표니까.
-MIRA: Und Sie?
-> 그럼 당신은요?
+MIRA: Und du?
+> 그럼 헬레네는요?
 HELENE: Ich bleibe. Als Reporterin. Ich habe dreißig Jahre lang anderen gesagt, wann sie fertig sind. Jetzt will ich wissen, wie es ist, wenn mir jemand sagt: «Helene, das reicht noch nicht. Frag noch mal.»
 > 남을 거야. 기자로. 30년 동안 남들한테 언제 끝났는지 말해 줬어. 이제 누가 나한테 «헬레네, 아직 부족해요. 다시 물어봐요»라고 할 때 어떤지 알고 싶어.
 MIRA: Helene. Das reicht noch nicht. Frag noch mal.
@@ -235,8 +235,8 @@ MIRA: Du nimmst Urlaub. Zwei Wochen. Ohne Telefon. Danach reden wir.
 > 휴가 가요. 2주. 전화기 없이. 그다음에 얘기해요.
 JAN: Zwei Wochen?
 > 2주?
-MIRA: Zehn Jahre Schuld und drei Wochen in Grunewald. Zwei Wochen sind sehr wenig. Das ist keine Bitte. Das ist eine Anweisung.
-> 10년의 죄책감이랑 그루네발트의 3주. 2주는 아주 짧아요. 부탁 아니에요. 지시예요.
+MIRA: Zwölf Jahre Schuld und drei Wochen in Grunewald. Zwei Wochen sind sehr wenig. Das ist keine Bitte. Das ist eine Anweisung.
+> 12년의 죄책감이랑 그루네발트의 3주. 2주는 아주 짧아요. 부탁 아니에요. 지시예요.
 TOBI: Hach. Sie kann dit wirklich.
 = Ach. Sie kann das wirklich.
 > 와. 진짜 할 줄 아네.
@@ -256,8 +256,8 @@ LEON: Daria hat mir geschrieben. Ihr Bruder hat ein Visum bekommen. Ein richtige
 > 다리아가 연락했어요. 오빠가 비자를 받았대요. 진짜로. 정상적인 경로로. 지금 슈판다우의 정비소에서 일한대요.
 SWETA: Siehst du. Das ist dein Teil. Nicht Jans.
 > 봐. 그게 네 몫이야. 얀 몫이 아니라.
-LEON: Sweta, und Ihrer? Was ist Ihr Teil?
-> 스베타, 그럼 당신 몫은요? 당신 몫은 뭐예요?
+LEON: Sweta, und du? Was ist dein Teil?
+> 스베타, 그럼 스베타는요? 스베타 몫은 뭐예요?
 SWETA: Ich habe zum ersten Mal seit Moskau einen Arbeitsvertrag mit meinem echten Namen unterschrieben. Unbefristet. Bei einer Genossenschaft, in der niemand einen Stuhl kaufen kann. Das ist mein Teil.
 > 모스크바 이후 처음으로 진짜 이름으로 근로계약서에 서명했어. 무기 계약. 아무도 의자를 살 수 없는 협동조합에서. 그게 내 몫이야.
 
@@ -277,19 +277,19 @@ KASPER: Trage ich jetzt nur noch in eine Richtung. Zur Polizei.
 
 # 장면 8-3 — DIE LETZTE NACHRICHT
 DANA: Jan. Ich bin ab Juli Leiterin einer neuen Einheit. Spionageabwehr und Sabotage. Wegen Teil sechs. Und wegen Teil sieben.
-> 얀. 7월부터 새 부서 책임자예요. 방첩과 사보타주. 6부 때문에. 그리고 7부 때문에.
+> 얀. 7월부터 새 부서 책임자야. 방첩과 사보타주. 6부 때문에. 그리고 7부 때문에.
 JAN: Glückwunsch, Dana.
-> 축하해요, 다나.
+> 축하해, 다나.
 DANA: Und ich will dir etwas sagen. Du schreibst mir immer noch jeden Abend. «Ich bin noch da.» Seit Januar. Von deinem eigenen Telefon.
-> 그리고 하나 말하고 싶어요. 아직도 매일 저녁 나한테 쓰잖아요. «난 아직 여기 있어.» 1월부터. 당신 전화기로.
+> 그리고 하나 말하고 싶어. 아직도 매일 저녁 나한테 쓰잖아. «난 아직 여기 있어.» 1월부터. 네 전화기로.
 JAN: Ich habe es mir angewöhnt.
-> 습관이 됐어요.
+> 습관이 됐어.
 DANA: Du musst nicht mehr. Ab heute weiß ich es auch so.
-> 이제 안 그래도 돼요. 오늘부턴 안 써도 알아요.
+> 이제 안 그래도 돼. 오늘부턴 안 써도 알아.
 JAN: Und wenn ich es trotzdem schreibe?
-> 그래도 쓰면요?
+> 그래도 쓰면?
 DANA: Dann antworte ich. Zum ersten Mal. «Ich auch.»
-> 그럼 답장할게요. 처음으로. «나도.»
+> 그럼 답장할게. 처음으로. «나도.»
 
 # 장면 8-4 — BEHRENS UND DIE STELLE
 BEHRENS: Ich bin wieder im Dienst. Seit Mai. Das Gesetz hat gehalten.
@@ -341,7 +341,7 @@ GISELA: Eben. Heute hätte er.
 LEON: (am Laptop) Mira. Jan. Kommt mal. Im Hinweisgeberpostfach. Eine neue Nachricht. Vor vier Minuten.
 > (노트북 앞에서) 미라. 얀. 와 봐요. 제보함에. 새 메시지. 4분 전.
 MIRA: Jan hat Urlaub.
-> 얀은 휴가야.
+> 얀은 휴가예요.
 JAN: Ab Montag.
 > 월요일부터.
 LEON: Kein Name. Ein Foto. Ein Hafen. Containerkräne. Und ein Satz: «Sie haben den Kreis geschlossen. Aber es gibt mehr als einen Kreis. Fangen Sie in Hamburg an.»
@@ -349,7 +349,7 @@ LEON: Kein Name. Ein Foto. Ein Hafen. Containerkräne. Und ein Satz: «Sie haben
 SWETA: Hamburg. Der Hafen. Wie unser falscher Container aus Rostock in Teil sechs — nur diesmal echt?
 > 함부르크. 항구. 6부 때 우리가 지어낸 로스토크 컨테이너처럼 — 이번엔 진짜로?
 MIRA: Oder etwas ganz anderes. Wir wissen es nicht.
-> 아니면 완전히 다른 거거나. 우린 몰라.
+> 아니면 완전히 다른 거거나. 우린 몰라요.
 HELENE: Erste Spalte: ein Foto, ein Satz, kein Absender. Zweite Spalte: alles andere.
 > 첫 번째 칸: 사진 하나, 문장 하나, 발신인 없음. 두 번째 칸: 나머지 전부.
 KATRIN: Und die Regel?
@@ -374,11 +374,11 @@ ELKE: Dit is Berlin. Hier dauert allet 'n bisschen. Aber et kommt an.
 
 # 엔딩 — DIE LETZTE ZEILE
 MIRA: Jan. Du hast Urlaub.
-> 얀. 넌 휴가야.
+> 얀. 휴가잖아요.
 JAN: Ich weiß. Ich schaue nur zu.
 > 알아. 그냥 보는 거야.
 MIRA: Das hast du in Grunewald auch gesagt.
-> 그루네발트에서도 그렇게 말했잖아.
+> 그루네발트에서도 그렇게 말했잖아요.
 JAN: Und es hat gestimmt. Fast.
 > 그리고 맞았지. 거의.
 HELENE: Und, Jan? Ist die Geschichte jetzt fertig?

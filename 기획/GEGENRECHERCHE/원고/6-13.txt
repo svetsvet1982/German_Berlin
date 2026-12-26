@@ -29,9 +29,9 @@ KURATOR: Achtung, werte Freunde. Ein Mann hat sich unter dem Namen «Janek» als
 JAN: «Er sitzt gern schief.»
 > «그는 비스듬히 앉기를 좋아합니다.»
 SWETA: Das ist kein Hinweis für die Abonnenten. Das ist eine Nachricht an dich. «Wir wissen alles. Auch das Kleinste.»
-> 그건 구독자들을 위한 정보가 아니에요. 당신한테 보내는 메시지예요. «우린 다 안다. 가장 작은 것까지.»
+> 그건 구독자들을 위한 정보가 아니에요. 얀한테 보내는 메시지예요. «우린 다 안다. 가장 작은 것까지.»
 MIRA: Und es geht weiter. Darunter ein Foto. Von dir. Vor Elkes Kneipe. Aus dem Sommer. Mit Bier.
-> 그리고 계속돼요. 그 아래 사진. 당신. 엘케네 가게 앞. 여름 거. 맥주 들고.
+> 그리고 계속돼요. 그 아래 사진. 얀이에요. 엘케네 가게 앞. 여름 거. 맥주 들고.
 OKAFOR: Herr Kowalczyk, ich muss Sie bitten, das Telefon jetzt wegzulegen. Und sich anzuziehen. Wir fahren. In zehn Minuten.
 > 코발치크 씨, 이제 휴대폰 내려놓으시라고 부탁드려야겠어요. 그리고 옷 입으세요. 출발해요. 10분 뒤에.
 JAN: Wohin?
@@ -45,7 +45,7 @@ OKAFOR: Ist informiert. Frau Brandt ist schon wach. Sie hat gesagt, Sie sollen n
 
 # 장면 1 — DIE WOHNUNG
 TOBI: Jan, ick bin mit Dana in deiner Wohnung. Wejen dem Fallada. Und… Jan, setz dich hin, wo immer du jetzt bist.
-= Jan, ich bin mit Dana in deiner Wohnung. Wegen dem Fallada. Und… Jan, setz dich hin, wo immer du jetzt bist.
+= Jan, ich bin mit Dana in deiner Wohnung. Wegen des Fallada. Und… Jan, setz dich hin, wo immer du jetzt bist.
 > 얀, 다나랑 네 집에 왔어. 팔라다 때문에. 그리고… 얀, 지금 어디 있든 앉아.
 JAN: Was ist?
 > 뭔데?
@@ -72,7 +72,7 @@ SWETA: Die Uhr läuft. Das ist die Botschaft.
 > 미터기가 돌아간다. 그게 메시지예요.
 
 # 장면 1-2 — DIE NACHBARIN
-DANA: Ich habe mit Ihrer Nachbarin gesprochen. Frau Yıldız, zweiter Stock. Sie hat um drei Uhr nachts Schritte gehört. Zwei Männer. Sie dachte, Sie kommen spät nach Hause.
+DANA: Ich habe mit Ihrer Nachbarin gesprochen. Frau Yıldız, dritter Stock. Sie hat um drei Uhr nachts Schritte gehört. Zwei Männer. Sie dachte, Sie kommen spät nach Hause.
 > 이웃이랑 얘기했어. 이을드즈 씨, 3층. 새벽 3시에 발소리를 들었대. 남자 둘. 네가 늦게 들어오는 줄 알았대.
 JAN: Ich komme nie um drei nach Hause. Das weiß sie.
 > 난 3시에 집에 온 적 없어. 그 사람도 알아.
@@ -141,20 +141,20 @@ OKAFOR: Sie laufen nicht weg. Sie gehen in Deckung. Das ist ein Unterschied. Wer
 > 도망치는 게 아니에요. 엄폐하는 거예요. 그건 달라요. 도망친 사람은 안 돌아와요. 엄폐한 사람은 돌아와요. 끝나면.
 JAN: Und wenn es nicht vorbei ist?
 > 끝나지 않으면요?
-OKAFOR: Dann gehen wir weiter in Deckung. Bis es vorbei ist. Das ist mein Job, Herr Kowalczyk. Nicht Ihrer. Ihrer ist schreiben. Schreiben Sie.
-> 그럼 계속 엄폐하는 거죠. 끝날 때까지. 그게 제 일이에요, 코발치크 씨. 당신 일이 아니라. 당신 일은 쓰는 거예요. 쓰세요.
+OKAFOR: Dann gehen wir weiter in Deckung. Bis es vorbei ist. Das ist mein Job, Herr Kowalczyk. Nicht Ihrer. Ihrer ist das Schreiben. Schreiben Sie.
+> 그럼 계속 엄폐하는 거죠. 끝날 때까지. 그게 제 일이에요, 코발치크 씨. 코발치크 씨 일이 아니라. 코발치크 씨 일은 쓰는 거예요. 쓰세요.
 
 # 장면 3-2 — DIE ERSTE NACHT AM SEE
 OKAFOR: Sie schlafen nicht.
 > 안 주무시네요.
 JAN: Sie auch nicht.
-> 당신도요.
+> 오카포르 씨도요.
 OKAFOR: Ich schlafe nie in der ersten Nacht. Bei niemandem. Ich höre mir das Haus an. Jedes Haus hat eigene Geräusche. Ich muss wissen, welche normal sind.
 > 전 첫날 밤엔 절대 안 자요. 누구랑 있든. 집 소리를 들어요. 집마다 고유한 소리가 있거든요. 어떤 게 정상인지 알아야 해요.
 JAN: Wie lange machen Sie das schon?
 > 이 일 얼마나 하셨어요?
 OKAFOR: Elf Jahre. Richter, Staatsanwälte, Zeugen. Einmal eine Bürgermeisterin, die Morddrohungen bekam, weil sie ein Flüchtlingsheim genehmigt hatte. Und einmal einen Journalisten. Vor Ihnen.
-> 11년. 판사, 검사, 증인. 난민 숙소를 허가했다고 살해 협박을 받은 시장 한 명도. 그리고 기자 한 명. 당신 전에.
+> 11년. 판사, 검사, 증인. 난민 숙소를 허가했다고 살해 협박을 받은 시장 한 명도. 그리고 기자 한 명. 코발치크 씨 전에.
 JAN: Was ist aus ihm geworden?
 > 그 사람은 어떻게 됐어요?
 OKAFOR: Er hat sein Buch fertig geschrieben. In einem Haus wie diesem. Und dann ist er zurückgegangen. Nach drei Monaten. Er schreibt heute noch. Über dieselben Leute.
@@ -196,15 +196,15 @@ SWETA: Jan, Helene hat mir die Nummer gegeben. Sie hat gesagt, ich darf einmal a
 JAN: Sweta. Wie hast du das damals ausgehalten? Als sie hinter dir her waren?
 > 스베타. 그때 어떻게 견뎠어? 그들이 널 쫓을 때?
 SWETA: Schlecht. Ich bin in achtundvierzig Stunden aus Moskau geflohen. Ohne mich von meiner Mutter zu verabschieden. Du bist in Brandenburg. Und morgen kannst du Helene anrufen. Das ist ein großer Unterschied.
-> 형편없이요. 48시간 만에 모스크바를 탈출했어요. 엄마한테 작별 인사도 못 하고. 당신은 브란덴부르크에 있어요. 그리고 내일 헬레네한테 전화할 수 있고요. 그건 큰 차이예요.
+> 형편없이요. 48시간 만에 모스크바를 탈출했어요. 엄마한테 작별 인사도 못 하고. 얀은 브란덴부르크에 있어요. 그리고 내일 헬레네한테 전화할 수 있고요. 그건 큰 차이예요.
 JAN: Und was hat dir geholfen?
 > 그럼 뭐가 도움이 됐어?
 SWETA: Zu wissen, dass sie das wollen. Dass du Angst hast. Dass du dich versteckst. Dass du aufhörst. Jede Stunde, die du in Angst verbringst, ist für sie eine gewonnene Stunde. Also verbringst du die Stunden anders.
-> 그들이 그걸 원한다는 걸 아는 것. 당신이 무서워하는 걸. 숨는 걸. 그만두는 걸. 무서워하며 보내는 한 시간 한 시간이 그들한텐 이긴 한 시간이에요. 그러니 그 시간을 다르게 보내는 거죠.
+> 그들이 그걸 원한다는 걸 아는 것. 얀이 무서워하는 걸. 숨는 걸. 그만두는 걸. 무서워하며 보내는 한 시간 한 시간이 그들한텐 이긴 한 시간이에요. 그러니 그 시간을 다르게 보내는 거죠.
 JAN: Wie?
 > 어떻게?
 SWETA: Schreib. Den Artikel. Ich weiß, du hast einen Laptop ohne Internet. Umso besser. Niemand stört dich. Keine Nachrichten. Kein Kurator. Nur du und der See und der Reiher.
-> 써요. 기사를. 인터넷 안 되는 노트북이 있잖아요. 그럼 더 좋아요. 아무도 방해 안 해요. 메시지도. 큐레이터도. 당신이랑 호수랑 왜가리뿐.
+> 써요. 기사를. 인터넷 안 되는 노트북이 있잖아요. 그럼 더 좋아요. 아무도 방해 안 해요. 메시지도. 큐레이터도. 얀이랑 호수랑 왜가리뿐.
 JAN: Woher weißt du von dem Reiher?
 > 왜가리는 어떻게 알아?
 SWETA: Helene hat es mir erzählt. Sie hat gesagt, du hast eine Stunde lang einem Reiher zugesehen. Ich habe gesagt: Dann ist er bereit. Wer eine Stunde lang still sein kann, kann auch schreiben.
@@ -230,7 +230,7 @@ KEVIN: Onkel. Is dit meine Schuld? Wenn ick nich jeantwortet hätte im Juni, wä
 = Onkel. Ist das meine Schuld? Wenn ich nicht geantwortet hätte im Juni, wäre Jan nie in dem Kanal gewesen.
 > 삼촌. 이거 내 탓이야? 내가 6월에 답 안 했으면 얀은 그 채널에 안 들어갔을 거잖아.
 TOBI: Nee. Wenn du nich jeantwortet hättest, hätte een anderer jeantwortet. Und Jan wär trotzdem rinjejangen. Wejen dem anderen. So is Jan.
-= Nein. Wenn du nicht geantwortet hättest, hätte ein anderer geantwortet. Und Jan wäre trotzdem reingegangen. Wegen dem anderen. So ist Jan.
+= Nein. Wenn du nicht geantwortet hättest, hätte ein anderer geantwortet. Und Jan wäre trotzdem reingegangen. Wegen des anderen. So ist Jan.
 > 아니. 네가 답 안 했으면 다른 애가 답했겠지. 그리고 얀은 그래도 들어갔을 거야. 그 다른 애 때문에. 얀이 그래.
 KEVIN: Und der Baseballschläger? Brauchste den?
 = Und der Baseballschläger? Brauchst du den?
@@ -329,28 +329,28 @@ JAN: Das ist unmöglich. Es kann nur drei Nummern.
 > 그럴 리가 없어요. 번호 세 개만 되는데.
 OKAFOR: Es kann nur drei Nummern anrufen. Empfangen kann es alles. Eine verschlüsselte Nachricht. Signal. Ohne Namen. Nur ein Bild.
 > 거는 건 세 번호만이에요. 받는 건 다 돼요. 암호화된 메시지. 시그널. 이름 없이. 사진 하나.
-JAN: Zeig.
+JAN: Zeigen Sie.
 > 보여 줘요.
 OKAFOR: Ein Spatz. Auf einer Stromleitung.
 > 참새. 전선 위에.
 JAN: … Spatz.
-> … 슈파츠.
+> … 참새.
 DANA: Kowalczyk. Ich habe die Nachricht auch gesehen. Okafor hat sie mir weitergeleitet. Wer ist Spatz?
-> 코발치크. 나도 그 메시지 봤어. 오카포르가 전달해 줬어. 슈파츠가 누구야?
+> 코발치크. 나도 그 메시지 봤어. 오카포르가 전달해 줬어. 참새가 누구야?
 JAN: Ein Hinweisgeber. Seit Teil eins. Ich weiß nicht, wer. Ich habe nie gefragt. Und Spatz hat nie etwas Falsches geschrieben.
-> 제보자. 1부 때부터. 누군지 몰라. 한 번도 안 물었어. 그리고 슈파츠는 틀린 걸 한 번도 쓴 적 없어.
+> 제보자. 1부 때부터. 누군지 몰라. 한 번도 안 물었어. 그리고 참새는 틀린 걸 한 번도 쓴 적 없어.
 DANA: Und woher hat Spatz diese Nummer? Die kennen drei Menschen. Und ich.
-> 그럼 슈파츠는 이 번호를 어디서 알았어? 아는 사람이 셋이야. 그리고 나.
+> 그럼 참새는 이 번호를 어디서 알았어? 아는 사람이 셋이야. 그리고 나.
 JAN: Ich weiß es nicht.
 > 몰라.
 OKAFOR: Unter dem Bild steht ein Satz.
 > 사진 아래 문장이 하나 있어요.
-JAN: Lies.
+JAN: Lesen Sie vor.
 > 읽어 줘요.
 OKAFOR: «Jetzt bist du so weit wie Marek damals. Aber du hast etwas, was er nicht hatte. Bleib, wo du bist. Und schreib.»
 > «이제 너는 그때의 마렉만큼 와 있어. 하지만 넌 그가 갖지 못한 걸 가졌어. 거기 있어. 그리고 써.»
 DANA: «Etwas, was er nicht hatte.» Was meint Spatz damit?
-> «그가 갖지 못한 것.» 슈파츠는 무슨 뜻으로 그 말을 했을까?
+> «그가 갖지 못한 것.» 참새는 무슨 뜻으로 그 말을 했을까?
 JAN: Eine Redaktion. Eine Wirtin. Einen Kiez, der Türen unterschreibt. Und eine Polizistin, die Quittungen für Einkaufszettel schreibt.
 > 편집국. 선술집 주인. 문에 서명하는 동네. 그리고 장보기 목록에 영수증 써 주는 경찰.
 DANA: Und jemanden, der eine Nummer kennt, die nur vier Menschen kennen.
@@ -368,7 +368,7 @@ OKAFOR: Es sind zwölf Grad im Zimmer. Sie zittern nicht wegen der Kälte.
 JAN: Nein. Jemand, den ich nie gesehen habe, kennt meinen Namen, meinen Tisch, meinen toten Freund. Und schreibt mir, dass ich bleiben soll.
 > 아니에요. 한 번도 본 적 없는 누군가가 내 이름, 내 테이블, 내 죽은 친구를 알아요. 그리고 나한테 여기 있으라고 써요.
 OKAFOR: Dann bleiben Sie. Das sagt nicht nur Spatz. Das sage ich auch.
-> 그럼 여기 계세요. 슈파츠만 그러는 게 아니라. 저도 그래요.
+> 그럼 여기 계세요. 참새만 그러는 게 아니라. 저도 그래요.
 JAN: Helene. Die dritte Nummer. Mein Satz.
 > 헬레네. 세 번째 번호. 내 문장.
 HELENE: Ich höre.
@@ -376,7 +376,7 @@ HELENE: Ich höre.
 JAN: «Ich bin noch Journalist. Ich habe Angst. Ich habe einen Reiher, eine Thermoskanne Soljanka und einen Brief von Kevin. Und morgen schreibe ich Seite dreizehn.»
 > «난 아직 기자다. 무섭다. 왜가리 한 마리, 보온병의 솔랸카, 케빈의 편지가 있다. 그리고 내일 13쪽을 쓴다.»
 HELENE: Seite dreizehn. Gut. Und Jan — Spatz hat recht. Du hast etwas, was Marek nicht hatte.
-> 13쪽. 좋아. 그리고 얀 — 슈파츠 말이 맞아. 넌 마렉이 갖지 못한 걸 가졌어.
+> 13쪽. 좋아. 그리고 얀 — 참새 말이 맞아. 넌 마렉이 갖지 못한 걸 가졌어.
 JAN: Was?
 > 뭘?
 HELENE: Zeit. Marek hatte drei Wochen. Du hast so lange, wie du brauchst.

@@ -10,9 +10,9 @@
 @cast ELKE | 엘케 푸쉬 (66) · 선술집 주인 (베를린 사투리)
 @cast MIRA | 미라 아이든 (31) · 데이터 기자
 @cast SWETA | 스베타 모로소바 (42) · 기자
-@note ※ 인물 에피소드. 레온이 의심의 무게를 못 견뎌 사직서를 쓴다. 팀은 다나의 규칙 때문에 진실을 아직 말할 수 없다. 엘케의 선술집에서 얀(베를린)과 레온(슈바벤)이 처음으로 사투리 섞어 진심으로 부딪친다. 결말: 레온 노트북의 원격 프로그램이 파트리크가 '보안 패치'로 설치한 것이었음이 드러나 레온을 향한 의심이 공식적으로 풀린다(다나 수색 하루 앞당겨짐). 등장 인물 가상.
+@note ※ 인물 에피소드. 레온이 의심의 무게를 못 견뎌 사직서를 쓴다. 팀은 다나의 규칙 때문에 진실을 아직 말할 수 없다. 엘케의 선술집에서 얀(베를린)과 레온(슈바벤)이 처음으로 사투리 섞어 진심으로 부딪친다. 결말: 파트리크가 원격으로 파일 삭제를 시도하다 미라의 기록에 걸리고, 다나가 수색을 다음 날 아침으로 앞당긴다. 얀은 레온에게 진실의 한 조각을 돌려줄 수 있게 된다. 등장 인물 가상.
 @note ※ 표현 초점: die Kündigung · die Entschuldigung · das Vertrauen · zurücknehmen · Unrecht tun · Mir schwätzet jetzt mal ehrlich
-@next 4부 11화 «Honeypot» — 팀이 파트리크만 접근할 수 있는 곳에 가짜 기사 초안(존재하지 않는 장관 스캔들)을 심고, 48시간 뒤 HH 기획표에 그것이 오르는지 스베타가 확인한다.
+@next 4부 11화 «Honeypot» — 팀이 파트리크만 접근할 수 있는 곳에 가짜 기사 초안(존재하지 않는 장관 스캔들)을 심고, 하루 뒤 HH 기획표에 그것이 오르는지 스베타가 확인한다.
 
 # 콜드 오픈 — DER UMSCHLAG
 HELENE: Leon, du wolltest mich sprechen? Setz dich. Du siehst müde aus. Hast du wieder nicht geschlafen?
@@ -45,8 +45,8 @@ LEON: Nein. Was soll ich meiner Mutter sagen? «Mama, mein Traumjob glaubt, ich 
 > 아니요. 어머니한테 뭐라고 해요? «엄마, 제 꿈의 직장이 절 배신자로 여겨요»? 제가 여기서 일하는 걸 그렇게 기뻐하셨어요. 탐사보도. 아들이 진실을 파헤친다고. 그걸 뺏을 순 없어요.
 HELENE: Also trägst du es ganz allein. Seit Wochen. Ohne deine Familie, ohne uns. Leon, das ist zu viel für einen Menschen. Egal, ob du bleibst oder gehst — versprich mir, dass du es nicht mehr allein trägst.
 > 그럼 혼자 다 지는구나. 몇 주째. 네 가족도, 우리도 없이. 레온, 그건 한 사람한테 너무 많아. 남든 떠나든 — 더는 혼자 지지 않겠다고 약속해.
-LEON: Wie soll ich es nicht allein tragen, wenn der Einzige, der die Wahrheit kennt, sie mir nicht sagt? Alleinsein ist keine Entscheidung, Frau Brandt. Es ist das, was übrig bleibt, wenn alle anderen schweigen.
-> 진실을 아는 유일한 사람이 저한테 말을 안 하는데 어떻게 혼자 안 져요? 혼자 있는 건 결정이 아니에요, 브란트 씨. 다른 모두가 침묵할 때 남는 거예요.
+LEON: Wie soll ich es nicht allein tragen, wenn die, die die Wahrheit kennen, sie mir nicht sagen? Alleinsein ist keine Entscheidung, Frau Brandt. Es ist das, was übrig bleibt, wenn alle anderen schweigen.
+> 진실을 아는 사람들이 저한테 말을 안 하는데 어떻게 혼자 안 져요? 혼자 있는 건 결정이 아니에요, 브란트 씨. 다른 모두가 침묵할 때 남는 거예요.
 
 # 장면 1 — HELENE KANN NICHTS SAGEN
 HELENE: Leon, hör mir zu. Ich bitte dich, die Kündigung zurückzuhalten. Nur ein paar Tage. Es gibt Dinge, die ich dir gerade nicht sagen kann. Aber bald. Bitte vertrau mir diese paar Tage.
@@ -96,34 +96,34 @@ TOBI: Weil ick nüscht weeß, Kleener. Und wat ick nich weeß, kann ick dir ooch
 = Weil ich nichts weiß, Kleiner. Und was ich nicht weiß, kann ich dir auch nicht nachtragen. Ich sehe bloß einen jungen Kollegen, der einen schweren Monat hat. Mehr sehe ich nicht. Und mehr muss ich auch nicht sehen.
 > 난 아무것도 모르니까, 꼬마야. 그리고 모르는 건 너한테 탓할 수도 없어. 난 그냥 힘든 달을 보내는 젊은 동료를 봐. 그 이상 안 봐. 그 이상 볼 필요도 없고.
 LEON: Vielleicht ist das genau das, was ich gerade brauche. Jemanden, der nichts weiß und mich einfach in Ruhe eine Currywurst essen lässt. Also gut, Tobi. Du hast gewonnen. Gehen wir.
-> 어쩌면 그게 바로 지금 제게 필요한 거예요. 아무것도 모르면서 그냥 날 조용히 커리부어스트 먹게 두는 사람. 좋아, 토비. 네가 이겼어. 가자.
+> 어쩌면 그게 바로 지금 나한테 필요한 거야. 아무것도 모르면서 그냥 조용히 커리부어스트 먹게 둬 주는 사람. 좋아, 토비. 네가 이겼어. 가자.
 TOBI: Na also. Und weeßte, wat ick dir erzähl beim Essen? Von meinem ersten verdeckten Einsatz. Da hab ick mir fast verraten, weil ick vor Nervosität die janze Zeit meinen Kaffee umjerührt hab, obwohl keen Zucker drin war. Drei Stunden lang. Rührrührrühr.
 = Na also. Und weißt du, was ich dir erzähle beim Essen? Von meinem ersten verdeckten Einsatz. Da hätte ich mich fast verraten, weil ich vor Nervosität die ganze Zeit meinen Kaffee umgerührt habe, obwohl kein Zucker drin war. Drei Stunden lang. Rührrührrühr.
 > 그렇지. 그리고 밥 먹으면서 뭘 얘기해 줄지 알아? 내 첫 위장 잠입 얘기. 거기서 하마터면 들킬 뻔했어, 긴장해서 내내 커피를 저었거든, 설탕도 안 넣었는데. 세 시간 내내. 젓고젓고젓고.
 LEON: Drei Stunden einen Kaffee ohne Zucker umrühren? Das ist ja absurd.
-> 세 시간 설탕 없는 커피를 저어요? 황당하네요.
+> 세 시간 동안 설탕도 없는 커피를 저었다고? 황당하다.
 TOBI: Absurd, aba wahr. Der Typ nebenan hat irjendwann jefracht: «Lösen sich die Zuckerwürfel nich uff?» Und ick, janz cool: «Ick mach dit aus Jewohnheit, ick war ma Barista.» War jelogen, aba et hat jepasst. Siehste, Leon, selbst die Profis machen Fehler. Man muss se nur jut erklären.
 = Absurd, aber wahr. Der Typ nebenan hat irgendwann gefragt: «Lösen sich die Zuckerwürfel nicht auf?» Und ich, ganz cool: «Ich mache das aus Gewohnheit, ich war mal Barista.» War gelogen, aber es hat gepasst. Siehst du, Leon, selbst die Profis machen Fehler. Man muss sie nur gut erklären.
 > 황당하지만 사실이야. 옆 사람이 언젠가 물었어. «각설탕이 안 녹아요?» 그리고 난, 아주 쿨하게. «습관이에요, 예전에 바리스타였어요.» 거짓말이었는데 맞아떨어졌지. 봐, 레온, 프로도 실수해. 그냥 잘 설명하면 돼.
 LEON: Du erzählst mir das, damit ich mich besser fühle, oder? Damit ich sehe, dass sogar der große Tobi mal unsicher war.
-> 제 기분 나아지라고 그 얘기 하는 거지, 응? 대단한 토비도 한 번 불안했다는 걸 보여 주려고.
+> 내 기분 나아지라고 그 얘기 하는 거지, 응? 대단한 토비도 한 번 불안했다는 걸 보여 주려고.
 TOBI: Kann sein. Aba et is trotzdem wahr. Jeder, der wat kann, war ma 'n Anfänger, der fast allet versaut hat. Der Unterschied zwischen 'nem Profi und 'nem Anfänger is nich, dat der Profi keene Fehler macht. Et is, dat der Profi weiterjemacht hat. Mehr nich.
 = Kann sein. Aber es ist trotzdem wahr. Jeder, der etwas kann, war mal ein Anfänger, der fast alles versaut hat. Der Unterschied zwischen einem Profi und einem Anfänger ist nicht, dass der Profi keine Fehler macht. Es ist, dass der Profi weitergemacht hat. Mehr nicht.
 > 그럴 수도. 근데 그래도 사실이야. 뭔가 할 줄 아는 사람은 다 한때 거의 다 망칠 뻔한 초보였어. 프로와 초보의 차이는 프로가 실수를 안 하는 게 아니야. 프로가 계속했다는 거지. 그게 다야.
 LEON: Weitermachen. Das ist gerade mein ganzes Problem. Ich weiß nicht, ob ich weitermachen kann. Oder soll.
-> 계속하기. 그게 바로 제 모든 문제예요. 제가 계속할 수 있는지, 아니 해야 하는지 모르겠어요.
+> 계속하기. 그게 바로 지금 내 문제 전부야. 내가 계속할 수 있는지, 아니 해야 하는지 모르겠어.
 TOBI: Dit musste heute ooch nich wissen. Heute musste bloß die Currywurst essen. Morjen die nächste Entscheidung. Übermorjen die nächste. So macht man dit. Nich die janze Treppe uff eenmal, bloß die nächste Stufe.
 = Das musst du heute auch nicht wissen. Heute musst du bloß die Currywurst essen. Morgen die nächste Entscheidung. Übermorgen die nächste. So macht man das. Nicht die ganze Treppe auf einmal, bloß die nächste Stufe.
 > 그건 오늘 몰라도 돼. 오늘은 그냥 커리부어스트만 먹으면 돼. 내일 다음 결정. 모레 그다음. 그렇게 하는 거야. 계단 전체를 한 번에가 아니라, 그냥 다음 한 칸.
-LEON: Nur die nächste Stufe. Du und Frau Morosowa, ihr sagt im Grunde dasselbe. Nichts Großes auf einmal entscheiden. Nur den nächsten kleinen Schritt.
-> 그냥 다음 한 칸. 당신이랑 모로소바 씨, 둘이 근본적으로 같은 말을 하네요. 큰 걸 한 번에 결정하지 마라. 그냥 다음 작은 한 걸음.
+LEON: Nur die nächste Stufe. Du und Frau Brandt, ihr sagt im Grunde dasselbe. Nichts Großes auf einmal entscheiden. Nur den nächsten kleinen Schritt.
+> 그냥 다음 한 칸. 너랑 브란트 씨, 둘 다 결국 같은 말을 하네. 큰 걸 한 번에 결정하지 마라. 그냥 다음 작은 한 걸음.
 TOBI: Weil dit die eenzije Wahrheit is, die bei sowat hilft. Alle klugen Leute sajen dasselbe, bloß mit andre Worte. Und jetzt: Currywurst. Mit oder ohne Darm? Ick nehm mit. Immer mit. Dit is die eenzije Entscheidung, die de heute wirklich treffen musst.
 = Weil das die einzige Wahrheit ist, die bei so etwas hilft. Alle klugen Leute sagen dasselbe, bloß mit anderen Worten. Und jetzt: Currywurst. Mit oder ohne Darm? Ich nehme mit. Immer mit. Das ist die einzige Entscheidung, die du heute wirklich treffen musst.
 > 그게 이런 일에 도움 되는 유일한 진실이니까. 똑똑한 사람들은 다 같은 말을 해, 그저 다른 말로. 그리고 이제, 커리부어스트. 창자 있는 거 없는 거? 난 있는 거. 늘 있는 거. 그게 네가 오늘 진짜 내려야 할 유일한 결정이야.
 
 # 장면 3 — WAS LEON NICHT WEISS
 MIRA: Jan, ich mache mir Sorgen um Leon. Er hat Helene eine Kündigung gegeben. Sie hat sie vorerst zurückgehalten, aber er ist am Rand. Dana hat gesagt, wenn er von sich aus geht, müssen wir es ihm sagen.
-> 얀, 레온이 걱정돼요. 헬레네한테 사직서를 냈어요. 일단 거뒀는데, 그가 가장자리에 있어요. 다나가 그가 스스로 떠나면 우리가 말해야 한다고 했어요.
+> 얀, 레온이 걱정돼요. 헬레네한테 사직서를 냈어요. 헬레네가 일단 보류해 뒀는데, 그가 벼랑 끝에 있어요. 다나가 그가 스스로 떠나면 우리가 말해야 한다고 했어요.
 JAN: Eine Kündigung. Dann sind wir an der Grenze, die Dana gezogen hat. Noch ist er geblieben. Aber das war die letzte Warnung. Wir können das nicht mehr lange so laufen lassen. Es zerreißt ihn.
 > 사직서. 그럼 우린 다나가 그은 경계에 와 있어. 아직 남았어. 근데 그게 마지막 경고였어. 더는 이렇게 둘 수 없어. 그를 찢어.
 HELENE: Ich habe ihm eine Woche abgerungen. Aber ehrlich, Jan: Ich glaube nicht, dass er eine Woche durchhält. Heute hat er mir in die Augen gesehen und gesagt: «Ein halbes Vertrauen ist schlimmer als gar keins.» Das saß. Weil es stimmt.
@@ -156,8 +156,8 @@ SWETA: Ich überrede dich zu nichts. Ich erzähle dir nur, wie es war, als ich e
 > 널 아무것도 설득 안 해. 그저 내가 한때 네가 지금 앉은 바로 거기 앉았을 때 어땠는지 얘기해 줘. 의심받으며. 내 가족이라 여긴 사람들한테.
 LEON: Sie? Verdächtigt? Von wem?
 > 당신이요? 의심받았다고요? 누구한테?
-SWETA: In Moskau, in meiner alten Redaktion. Jemand hatte etwas nach außen gegeben, und der Verdacht fiel auf mich. Weil ich die Neue war. Weil ich anders war. Weil ich die Einfachste zum Verdächtigen war. Kommt dir das bekannt vor?
-> 모스크바에서, 제 옛 편집국에서. 누가 뭘 밖으로 흘렸고 의심이 저한테 떨어졌어. 내가 신입이라서. 내가 달라서. 내가 의심하기 제일 쉬워서. 익숙하게 들려?
+SWETA: In Moskau, in meiner alten Redaktion. Jemand hatte etwas nach außen gegeben, und der Verdacht fiel auf mich. Weil ich die Neue war. Weil ich anders war. Weil man mich am leichtesten verdächtigen konnte. Kommt dir das bekannt vor?
+> 모스크바에서, 내 옛 편집국에서. 누가 뭘 밖으로 흘렸고 의심이 나한테 떨어졌어. 내가 신입이라서. 내가 달라서. 내가 의심하기 제일 쉬워서. 익숙하게 들려?
 LEON: Zu bekannt. Und? Was haben Sie gemacht?
 > 너무 익숙해요. 그래서요? 어떻게 하셨어요?
 SWETA: Ich habe gekündigt. Sofort. Aus genau dem Gefühl, das du jetzt hast. «Wenn sie mir nicht vertrauen, will ich nicht bleiben.» Ich bin gegangen, stolz und verletzt. Und weißt du, was das Schlimmste war?
@@ -235,7 +235,7 @@ ELKE: Jar nich, von innen. Du musst den Leuten vertraun, die die Mauer jebaut ha
 = Gar nicht, von innen. Du musst den Leuten vertrauen, die die Mauer gebaut haben. Wenn es gute Leute sind, ist die Mauer ein Schutz. Wenn es schlechte sind, ein Gefängnis. Die Frage ist also nicht «was ist die Mauer», sondern «wer hat sie gebaut». Und den Jan kenne ich. Der baut keine Gefängnisse.
 > 안에서는 못 해. 벽을 지은 사람들을 믿어야 해. 좋은 사람들이면 벽은 보호야. 나쁜 사람들이면 감옥이고. 그러니 질문은 «벽이 뭐냐»가 아니라 «누가 지었냐»야. 그리고 난 얀을 알아. 그 사람은 감옥을 안 지어.
 LEON: «Wer hat sie gebaut.» Das ist eine kluge Frage, Frau Elke. Klüger als alles, was ich mir in Wochen ausgedacht habe. Vielleicht trinke ich mein Bier doch ein bisschen langsamer. Ich glaube, ich bin noch nicht bei der Entscheidung.
-> «누가 지었냐.» 현명한 질문이에요, 엘케 씨. 제가 몇 주간 궁리한 뭣보다 현명해요. 어쩌면 맥주를 좀 더 천천히 마실게요. 아직 결정에 못 온 것 같아요.
+> «누가 지었냐.» 현명한 질문이에요, 엘케 씨. 제가 몇 주간 궁리한 뭣보다 현명해요. 맥주를 좀 더 천천히 마셔야겠어요. 아직 결정에 못 온 것 같아요.
 
 # 장면 7 — JAN KOMMT
 JAN: Elke, ein Bier für mich auch. Und — Leon. Ich habe gehofft, dich hier zu finden. Darf ich mich dazusetzen? Du musst nicht Ja sagen.
@@ -266,24 +266,24 @@ JAN: Du hast es verstanden, Leon. Dein Problem war nie, dass wir dir misstrauen.
 > 이해했어, 레온. 네 문제는 우리가 널 못 믿는 게 결코 아니었어. 네 문제는 네가 이 한 게임엔 너무 정직하다는 거야. 그리고 정직함은 우리 직업에서 있을 수 있는 가장 값진 거야. 지금 아파도 결코 잃지 마.
 
 # 장면 8 — ZWEI DIALEKTE, EINE WAHRHEIT
-LEON: Wissen Sie was, Jan? Isch glaub Ihne. Und des macht mi grad no wütender. Weil wenn i Ihne glaub, dann muss i bleibe. Und wenn i bleib, muss i des aushalte. Des isch zum Verrücktwerde.
+LEON: Wissen Sie was, Jan? I glaub Ihne. Und des macht mi grad no wütender. Weil wenn i Ihne glaub, dann muss i bleibe. Und wenn i bleib, muss i des aushalte. Des isch zum Verrücktwerde.
 = Wissen Sie was, Jan? Ich glaube Ihnen. Und das macht mich gerade noch wütender. Weil wenn ich Ihnen glaube, dann muss ich bleiben. Und wenn ich bleibe, muss ich das aushalten. Das ist zum Verrücktwerden.
 > 있잖아요, 얀? 전 당신을 믿어요. 그리고 그게 지금 절 더 화나게 해요. 당신을 믿으면 남아야 하니까요. 그리고 남으면 이걸 견뎌야 하고요. 미칠 노릇이에요.
 JAN: Ick versteh dir, Leon. Wirklich. Und weeßte wat? Dein Schwäbisch, wenn de wütend bist, dit is dit Ehrlichste an dir. Jetzt redste endlich wie du selba, nich wie 'n Praktikant, der allet richtich machen will.
 = Ich verstehe dich, Leon. Wirklich. Und weißt du was? Dein Schwäbisch, wenn du wütend bist, das ist das Ehrlichste an dir. Jetzt redest du endlich wie du selber, nicht wie ein Praktikant, der alles richtig machen will.
 > 이해해, 레온. 진짜로. 그리고 있잖아? 네가 화날 때 쓰는 슈바벤 말, 그게 너한테서 제일 정직한 거야. 이제야 드디어 너 자신처럼 말해, 다 잘하려는 수습처럼이 아니라.
-LEON: Vielleicht, weil ich grad nicht alles richtig machen will. Ich will bloß, dass es aufhört. Mir schwätzet jetzt mal ehrlich, Jan: Hab i was falsch gmacht? Irgendwas, wasmi verdächtig macht? Saget Sie's mir grad raus.
+LEON: Vielleicht, weil ich grad nicht alles richtig machen will. Ich will bloß, dass es aufhört. Mir schwätzet jetzt mal ehrlich, Jan: Hab i was falsch gmacht? Irgendwas, was mi verdächtig macht? Saget Sie's mir grad raus.
 = Vielleicht, weil ich gerade nicht alles richtig machen will. Ich will bloß, dass es aufhört. Wir reden jetzt mal ehrlich, Jan: Habe ich etwas falsch gemacht? Irgendetwas, was mich verdächtig macht? Sagen Sie es mir gerade heraus.
 > 어쩌면 지금 다 잘하고 싶지 않아서요. 그냥 멈추길 바라요. 우리 이제 솔직하게 얘기해요, 얀. 제가 뭘 잘못했어요? 절 수상하게 만드는 뭔가를? 대놓고 말해 주세요.
 JAN: Nee, Leon. Du hast nüscht falsch jemacht. Jar nüscht. Dit is ja det Schlimme. Du bist unschuldich, und trotzdem triffts dir. Nich, weil de wat jetan hast, sondern weil jemand jewollt hat, dat et so aussieht. Verstehste den Unterschied?
 = Nee, Leon. Du hast nichts falsch gemacht. Gar nichts. Das ist ja das Schlimme. Du bist unschuldig, und trotzdem trifft es dich. Nicht, weil du etwas getan hast, sondern weil jemand gewollt hat, dass es so aussieht. Verstehst du den Unterschied?
-> 아니야, 레온. 넌 아무것도 안 잘못했어. 전혀. 그게 나쁜 거야. 넌 결백한데 그래도 네가 당해. 네가 뭘 해서가 아니라, 누가 그렇게 보이길 원해서. 차이를 알겠어?
+> 아니야, 레온. 넌 아무것도 잘못 안 했어. 전혀. 그게 최악이야. 넌 결백한데 그래도 네가 당해. 네가 뭘 해서가 아니라, 누가 그렇게 보이길 원해서. 차이를 알겠어?
 LEON: Jemand hat gewollt, dass es so aussieht. Also… es war von Anfang an gegen mich gerichtet? Gezielt? Jan, das ist ja fast schlimmer. Und zugleich… es ist eine Erleichterung. Weil es heißt, ich bin nicht verrückt. Ich habe wirklich etwas gespürt.
 > 누가 그렇게 보이길 원했다. 그럼… 처음부터 절 겨냥한 거예요? 의도적으로? 얀, 그건 거의 더 나빠요. 그리고 동시에… 안도돼요. 제가 미친 게 아니란 뜻이니까요. 전 정말 뭔가를 느꼈어요.
 JAN: Du bist nich verrückt, Leon. Du hast dit Richtije jespürt. Jemand hat dir 'n Schatten übergeworfen, und du hast den Schatten jespürt, ohne zu wissen, woher er kommt. Dit war keene Einbildung. Dit war echt. Und bald zeijen wir dir, wer den Schatten jeworfen hat.
 = Du bist nicht verrückt, Leon. Du hast das Richtige gespürt. Jemand hat dir einen Schatten übergeworfen, und du hast den Schatten gespürt, ohne zu wissen, woher er kommt. Das war keine Einbildung. Das war echt. Und bald zeigen wir dir, wer den Schatten geworfen hat.
 > 넌 안 미쳤어, 레온. 넌 옳은 걸 느꼈어. 누가 너한테 그림자를 씌웠고, 넌 어디서 왔는지 모른 채 그 그림자를 느꼈어. 착각이 아니었어. 진짜였어. 그리고 곧 누가 그림자를 던졌는지 보여 줄게.
-LEON: Des erschta Mol seit Woche fühl i mi net wie 'n Idiot. Sie glaubet mir, dass i was gspürt hab. Des isch mehr wert, als Sie denket, Jan.
+LEON: Des erschte Mol seit Wocha fühl i mi net wie 'n Idiot. Sie glaubet mir, dass i was gspürt hab. Des isch mehr wert, als Sie denket, Jan.
 = Das erste Mal seit Wochen fühle ich mich nicht wie ein Idiot. Sie glauben mir, dass ich etwas gespürt habe. Das ist mehr wert, als Sie denken, Jan.
 > 몇 주 만에 처음으로 전 제가 바보처럼 안 느껴져요. 제가 뭘 느꼈다는 걸 믿어 주시네요. 그게 생각보다 더 값져요, 얀.
 JAN: Ick weeß, wat det wert is, Leon. Mir ham se ooch mal 'n Schatten übergeworfen. Dit Deepfake. Een janzet Video, in dem ick wat jesacht hab, wat ick nie jesacht hab. Ick weeß jenau, wie sich det anfühlt, wenn allet uff eenen zeicht und keener eenem jlaubt.
@@ -295,13 +295,13 @@ LEON: Stimmt. Des hab i ganz vergessa. Sie wisset des wirklich. Besser als jeder
 JAN: Und weeßte, wat mir damals jeholfen hat? Eene alte Frau, die Elke, die hat in 'n Kiez-Chat jeschrieben: «Der Jan is nich so.» Een eenzijer Satz von eenem Menschen, der mir kennt. Dit war mehr wert als jeder Faktencheck. Du hast ooch solche Menschen, Leon. Du siehst se bloß jrade nich.
 = Und weißt du, was mir damals geholfen hat? Eine alte Frau, die Elke, die hat in einen Kiez-Chat geschrieben: «Der Jan ist nicht so.» Ein einziger Satz von einem Menschen, der mich kennt. Das war mehr wert als jeder Faktencheck. Du hast auch solche Menschen, Leon. Du siehst sie bloß gerade nicht.
 > 그리고 그때 뭐가 날 도왔는지 알아? 늙은 여자, 엘케가 동네 채팅방에 썼어. «얀은 그런 사람 아니야.» 날 아는 사람의 단 한 문장. 어떤 팩트체크보다 값졌어. 너한테도 그런 사람들이 있어, 레온. 지금 그저 안 보일 뿐이야.
-LEON: Vielleicht sitzt einer davon grad neben mir. Und einer steht hinter dem Tresen. Isch glaub, i hab die ganze Zeit no mehr Leut g'habt, als i dacht hab. I war bloß so im Schatten, dass i's Licht net gseha hab.
+LEON: Vielleicht sitzt einer davon grad neben mir. Und einer steht hinter dem Tresen. I glaub, i hab die ganze Zeit no mehr Leut g'habt, als i dacht hab. I war bloß so im Schatten, dass i's Licht net gseha hab.
 = Vielleicht sitzt einer davon gerade neben mir. Und einer steht hinter dem Tresen. Ich glaube, ich habe die ganze Zeit noch mehr Leute gehabt, als ich dachte. Ich war bloß so im Schatten, dass ich das Licht nicht gesehen habe.
 > 어쩌면 그중 하나가 지금 제 옆에 앉아 있네요. 그리고 하나는 카운터 뒤에 서 있고요. 제가 생각보다 내내 더 많은 사람을 가졌던 것 같아요. 그저 그림자 속에 있어서 빛을 못 봤을 뿐이에요.
 JAN: Weeßte, Leon, dit is 'n schöner Satz. Und 'n wahrer. Im Schatten sieht man dit Licht nich, aba dit Licht is trotzdem da. Deine Mutter, dein Bruder, Elke, Tobi, wir alle. Wir warn die janze Zeit da. Du konntest uns bloß nich sehn.
 = Weißt du, Leon, das ist ein schöner Satz. Und ein wahrer. Im Schatten sieht man das Licht nicht, aber das Licht ist trotzdem da. Deine Mutter, dein Bruder, Elke, Tobi, wir alle. Wir waren die ganze Zeit da. Du konntest uns bloß nicht sehen.
 > 있잖아, 레온, 아름다운 문장이야. 그리고 참된. 그림자 속에선 빛을 못 봐, 근데 빛은 그래도 거기 있어. 네 어머니, 동생, 엘케, 토비, 우리 모두. 우린 내내 거기 있었어. 넌 그저 우릴 못 봤을 뿐이야.
-LEON: Und jetzt? Jetzt kann i Euch wieder seha. A bissle wenigschtens. Jan, i nimm die Kündigung z'ruck. Net heut, net im Affekt. Aber i merk grad: I will des net. I will net gehe. I war bloß so müd vom Verdächtigtwerde, dass i vergessa hab, dass i des hier lieb.
+LEON: Und jetzt? Jetzt kann i euch wieder seha. A bissle wenigschtens. Jan, i nimm die Kündigung z'ruck. Net heut, net im Affekt. Aber i merk grad: I will des net. I will net gehe. I war bloß so müd vom Verdächtigtwerde, dass i vergessa hab, dass i des hier lieb.
 = Und jetzt? Jetzt kann ich euch wieder sehen. Ein bisschen wenigstens. Jan, ich nehme die Kündigung zurück. Nicht heute, nicht im Affekt. Aber ich merke gerade: Ich will das nicht. Ich will nicht gehen. Ich war bloß so müde vom Verdächtigtwerden, dass ich vergessen habe, dass ich das hier liebe.
 > 그럼 이제? 이제 다시 여러분을 볼 수 있어요. 적어도 조금은. 얀, 사직서를 거둬요. 오늘도, 충동으로도 아니에요. 근데 지금 깨달아요. 전 그걸 원치 않아요. 떠나기 싫어요. 그저 의심받는 데 너무 지쳐서 제가 여기를 사랑한다는 걸 잊었을 뿐이에요.
 JAN: Nimm dir trotzdem noch die paar Tage, Leon. Entscheide nich jetzt, im ersten Moment der Erleichterung. Entscheide, wenn die Erleichterung sich jesetzt hat. Aber ick sach dir eins: Wenn de bleibst, bist de willkommen. Und wenn de jehst, bleibste trotzdem einer von uns. Beides is okay.
@@ -321,9 +321,9 @@ MIRA: Patrick ist nervös geworden. Er hat heute versucht, Dateien von den Rechn
 JAN: Warum ist er gerade jetzt nervös geworden? Haben wir etwas falsch gemacht? Hat ihn jemand von uns gewarnt, ohne es zu wollen?
 > 왜 하필 지금 초조해졌지? 우리가 뭘 잘못했어? 우리 중 누가 의도치 않게 그를 경고했어?
 MIRA: Nein. Genau das habe ich auch befürchtet, aber es war das Gegenteil. Er ist nervös geworden, weil wir so ruhig waren. Unsere demonstrative Normalität hat ihn beunruhigt. Er dachte, wir müssten doch längst etwas merken — und als wir nichts taten, bekam er Angst, wir würden im Stillen etwas vorbereiten.
-> 아니요. 저도 바로 그걸 걱정했는데 정반대였어요. 우리가 너무 차분해서 초조해졌어요. 우리의 과시적 평소대로가 그를 불안하게 했어요. 그는 우리가 진작 뭔가 알아챘어야 한다고 생각했는데 — 우리가 아무것도 안 하니까, 우리가 조용히 뭘 준비한다고 무서워졌죠.
-JAN: Also hat unsere Ruhe ihn mehr erschreckt als jede Panik. Dana hatte recht. Wer nichts zeigt, beunruhigt einen schuldigen Menschen am meisten. Sein eigenes schlechtes Gewissen hat ihm eingeredet, dass unsere Stille ein Sturm vor dem Sturm ist.
-> 그럼 우리 침착함이 어떤 공황보다 그를 겁줬네. 다나가 맞았어. 아무것도 안 보이는 게 죄 있는 사람을 제일 불안하게 해. 그의 양심이 우리 침묵이 폭풍 전의 폭풍이라고 그를 꼬드긴 거야.
+> 아니요. 저도 바로 그걸 걱정했는데 정반대였어요. 우리가 너무 차분해서 초조해졌어요. 우리가 일부러 보여 준 평온함이 그를 불안하게 했어요. 그는 우리가 진작 뭔가 알아챘어야 한다고 생각했는데 — 우리가 아무것도 안 하니까, 우리가 조용히 뭘 준비한다고 무서워졌죠.
+JAN: Also hat unsere Ruhe ihn mehr erschreckt als jede Panik. Dana hatte recht. Wer nichts zeigt, beunruhigt einen schuldigen Menschen am meisten. Sein eigenes schlechtes Gewissen hat ihm eingeredet, dass unsere Stille die Ruhe vor dem Sturm ist.
+> 그럼 우리 침착함이 어떤 공황보다 그를 겁줬네. 다나가 맞았어. 아무것도 안 보이는 게 죄 있는 사람을 제일 불안하게 해. 그의 양심이 우리 침묵이 폭풍 전의 고요라고 그를 꼬드긴 거야.
 MIRA: Genau. Und als er dann die Dateien löschen wollte, um Spuren zu beseitigen, hat er die größte Spur von allen hinterlassen. Jeder Löschversuch ist dokumentiert. Ein Unschuldiger löscht nichts. Nur wer etwas zu verbergen hat, räumt auf.
 > 바로요. 그리고 흔적을 지우려고 파일을 지우려 했을 때, 그가 모든 것 중 가장 큰 흔적을 남겼어요. 삭제 시도 하나하나가 기록됐어요. 결백한 사람은 아무것도 안 지워요. 뭘 숨길 게 있는 사람만 치우죠.
 JAN: Seine eigene Panik war das Geständnis, das uns noch fehlte. Gut, Mira. Dann ist morgen früh die Durchsuchung. Und heute Abend — heute Abend darf ich wenigstens Leon ein Stück Wahrheit zurückgeben. Das ist mehr wert als alles andere heute.

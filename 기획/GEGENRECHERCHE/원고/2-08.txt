@@ -26,13 +26,13 @@ TOBI: Nee. Der schaut nich uff sein Handy. Der tut nur so. Kiek, er kiekt nach o
 > 아니. 저 사람 휴대폰 보는 거 아니야. 그런 척하는 거야. 봐, 위를 봐. 거치대 쪽으로.
 LEON: Zur leeren Kamerahalterung.
 > 빈 카메라 거치대 쪽으로요.
-TOBI: Jenau. Er prüft, ob da 'ne Kamera is. Wie ick vor drei Wochen. Nur andersrum.
-= Genau. Er prüft, ob da eine Kamera ist. Wie ich vor drei Wochen. Nur andersrum.
-> 바로 그거야. 저기 카메라가 있는지 확인하는 거야. 3주 전 나처럼. 단지 반대 목적으로.
+TOBI: Jenau. Er prüft, ob da 'ne Kamera is. Wie ick vor 'n paar Wochen. Nur andersrum.
+= Genau. Er prüft, ob da eine Kamera ist. Wie ich vor ein paar Wochen. Nur andersrum.
+> 바로 그거야. 저기 카메라가 있는지 확인하는 거야. 몇 주 전 나처럼. 단지 반대 목적으로.
 LEON: Soll ich ein Foto machen?
 > 사진 찍을까요?
-TOBI: Ick mach die Fotos. Du telefonierst. Ruf Jan an. Sag: Die Kappe is da. Und guckt die Kamera-Plätze ab.
-= Ich mache die Fotos. Du telefonierst. Ruf Jan an. Sag: Die Kappe ist da. Und guckt die Kamera-Plätze ab.
+TOBI: Ick mach die Fotos. Du telefonierst. Ruf Jan an. Sag: Die Kappe is da. Und er kiekt sich die Kameraplätze an.
+= Ich mache die Fotos. Du telefonierst. Ruf Jan an. Sag: Die Kappe ist da. Und er guckt sich die Kameraplätze an.
 > 사진은 내가 찍어. 넌 전화해. 얀한테. 모자 쓴 남자가 왔다고. 그리고 카메라 자리들을 살피고 있다고.
 LEON: Woher weißt du, dass er nicht einfach ein Spaziergänger ist?
 > 그냥 산책하는 사람이 아니라는 걸 어떻게 알아요?
@@ -47,7 +47,7 @@ TOBI: Det is mein Beruf. 'n Fotograf wartet. Und während er wartet, kiekt er. J
 LEON: Mein Herz klopft. Ist das normal?
 > 심장이 뛰어요. 이거 정상이에요?
 TOBI: Beim ersten Mal is det normal. Atme ruhig. Und tu so, als redest du mit deiner Freundin am Telefon.
-= Beim ersten Mal ist das normal. Atme ruhig. Und tu so, als redest du mit deiner Freundin am Telefon.
+= Beim ersten Mal ist das normal. Atme ruhig. Und tu so, als würdest du mit deiner Freundin telefonieren.
 > 처음엔 정상이야. 숨 고르게 쉬어. 그리고 여자친구랑 통화하는 척해.
 LEON: Ich habe keine Freundin.
 > 저 여자친구 없는데요.
@@ -84,8 +84,8 @@ TOBI: Und im selben Moment kommt die Nachricht. Det is keen Zufall mehr.
 > 그리고 바로 그 순간 메시지가 와. 이건 이제 우연이 아니야.
 JAN: Mira, «zu viele Leute heute». Warum sind heute viele Leute da?
 > 미라, «오늘은 사람이 너무 많음». 왜 오늘 사람이 많은데?
-MIRA: Weil ich Dana einen anonymen Hinweis gegeben habe. Über euch. Und Dana hat… wahrscheinlich etwas getan.
-> 내가 다나한테 익명 제보를 했거든. 너희를 통해서. 그리고 다나가… 아마 뭔가 했겠지.
+MIRA: Weil ich Dana einen anonymen Hinweis gegeben habe. Über die drei Brücken. Und Dana hat… wahrscheinlich etwas getan.
+> 내가 다나한테 익명 제보를 했거든. 그 다리 세 곳에 대해서. 그리고 다나가… 아마 뭔가 했겠지.
 JAN: Streifenwagen. Wie beim Volksfest. «Zufällig» in der Nähe.
 > 순찰차. 축제 때처럼. «공교롭게» 근처에.
 TOBI: Die Kappe jeht. Er steigt in 'n Auto. Dunkelgrauer Kombi. Ick hab det Kennzeichen.
@@ -123,7 +123,7 @@ JAN: Mit Tobi. Zwei Augen mehr. Wir parken auf der öffentlichen Straße. Wir sc
 KATRIN: Das ist erlaubt. Ein Werkstor ist öffentlich einsehbar. Aber: Ihr geht nicht aufs Gelände. Kein Zaun, keine Kamera von innen.
 > 그건 허용돼. 공장 정문은 공개적으로 보이는 곳이니까. 근데 부지 안에는 들어가지 마. 울타리도, 내부 카메라도 안 돼.
 JAN: Kein Zaun. Versprochen. Wir sind zwei müde Männer in einem Auto.
-> 울타리 안은 안 가요. 약속해요. 우린 차 안의 지친 남자 둘이에요.
+> 울타리 안은 안 가. 약속해. 우린 차 안의 지친 남자 둘이야.
 SWETA: Und Mira? Sabine ist noch online.
 > 그럼 미라는? 자비네가 아직 접속 중이잖아요.
 MIRA: Sabine bleibt wach. «Elektriker_Spandau» ist noch in der Gruppe. Vielleicht schreibt er mehr.
@@ -160,7 +160,7 @@ JAN: Durch das Werkstor von Sentinel. Um zweiundzwanzig Uhr.
 TOBI: Und kiek, wer am Tor steht und ihm die Schranke öffnet.
 = Und guck, wer am Tor steht und ihm die Schranke öffnet.
 > 그리고 봐, 정문에서 차단기를 열어 주는 사람이 누군지.
-JAN: Ein Wachmann im Sentinel-Pulli. Er kennt den Fahrer. Er winkt ihn durch.
+JAN: Ein Wachmann in Sentinel-Weste. Er kennt den Fahrer. Er winkt ihn durch.
 > 센티넬 조끼 입은 경비원. 운전자를 알아. 그냥 통과시켜 주네.
 TOBI: Der Mann mit der Kappe gehört dazu. Zu Sentinel.
 = Der Mann mit der Kappe gehört dazu. Zu Sentinel.
@@ -243,14 +243,14 @@ JAN: Dann haben wir Glück im Unglück.
 > 그럼 불행 중 다행이네.
 MIRA: Glück hat damit nichts zu tun. Nur Disziplin.
 > 다행이랑은 상관없어. 오직 규율이지.
-SWETA: Mira, hat der Angriff aufgehört, seit Sweta den Hauptschalter gezogen hat?
-> 미라, 스베타가 메인 스위치를 내린 뒤로 공격이 멈췄어?
+SWETA: Mira, hat der Angriff aufgehört, seit ich den Hauptschalter gezogen habe?
+> 미라, 내가 메인 스위치를 내린 뒤로 공격이 멈췄어?
 MIRA: Ja. Keine Verbindung mehr, kein Angriff mehr. Logisch. Aber jetzt sind wir blind. Wir sehen nicht, was sie als Nächstes tun.
-> 응. 연결이 끊기니 공격도 멈췄어. 당연하지. 근데 이제 우린 눈이 멀었어. 그들이 다음에 뭘 하는지 못 봐.
+> 네. 연결이 끊기니 공격도 멈췄어요. 당연하죠. 근데 이제 우린 눈이 멀었어요. 그들이 다음에 뭘 하는지 못 봐요.
 SWETA: Blind und sicher ist besser als sehend und offen.
 > 눈멀고 안전한 게 보이면서 열려 있는 것보다 나아.
 MIRA: Für heute ja. Ab morgen brauchen wir jemanden, der das Loch findet und schließt.
-> 오늘은 그래. 내일부터는 그 구멍을 찾아서 막을 사람이 필요해.
+> 오늘은 그렇죠. 내일부터는 그 구멍을 찾아서 막을 사람이 필요해요.
 LEON: Mira, du zitterst.
 > 미라, 떨고 있어요.
 MIRA: Ja. Nicht vor Angst. Vor Wut. Jemand war in unserem Haus. Digital. Das fühlt sich an wie ein Einbruch.
@@ -298,7 +298,7 @@ HELENE: Er war mir empfohlen worden. Von jemandem aus unserem Stiftungsrat. Vor 
 
 # 엔딩 — EINE SMS VON DANA
 JAN: Mein Handy. Nicht das WLAN. Mobilfunk. Eine SMS. «D».
-> 내 휴대폰. 와이파이 말고. 데이터망. 문자. «D».
+> 내 휴대폰. 와이파이 말고. 이동통신망. 문자. «D».
 SWETA: Dana. Was schreibt sie?
 > 다나. 뭐라고 썼어요?
 JAN: «Spandau war heute ruhig. Danke für den Hinweis. Interessant: Das Kennzeichen, nach dem Sie bestimmt gleich fragen, ist auf eine Firma zugelassen.»
@@ -315,7 +315,7 @@ TOBI: 'n Dienstwagen. Der Aktivist Marty fährt 'n Dienstwagen.
 = Ein Dienstwagen. Der Aktivist Marty fährt einen Dienstwagen.
 > 회사 차. 활동가 마티가 회사 차를 몬다.
 MIRA: Ich prüfe das Kennzeichen. Jetzt. Über Mobilfunk, nicht über den Server.
-> 번호판 확인할게. 지금. 데이터망으로, 서버 말고.
+> 번호판 확인할게. 지금. 이동통신망으로, 서버 말고.
 JAN: Und, Mira? Welche Firma?
 > 그래서, 미라? 어느 회사야?
 MIRA: Einen Moment… Das Auto ist zugelassen auf die «Sentinel Mobile Services GmbH». Die Firma, die im Januar die Generatoren verkauft hat.

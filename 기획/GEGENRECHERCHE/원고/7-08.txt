@@ -1,7 +1,7 @@
 @part 7
 @ep 8
 @title Marek
-@sub 마렉 · 10년 동안 잘못 짊어진 무게
+@sub 마렉 · 12년 동안 잘못 짊어진 무게
 @info 대사 150턴 · 난이도 C1 · 배경: 2028년 12월 27~29일, 연휴의 Thal & Partner 사무실, 크로이츠베르크 포렌식 연구실, LKA 사무실, 베딩 묘지, 엘케네 선술집
 @cast JAN | 얀 코발치크 (45) · Thal & Partner 자문역 (위장)
 @cast KASPER | 루벤 카스퍼 (43) · Thal & Partner 실무 책임자, 지배인(Prokurist)
@@ -28,8 +28,8 @@ KASPER: Ich habe eine Tochter, die Weihnachten bei ihrer Mutter ist. Und ein Tel
 > 크리스마스엔 엄마한테 가 있는 딸이 있죠. 그리고 어제 수리점에 맡긴 전화기 하나. 당신 때문에.
 JAN: Meinetwegen?
 > 저 때문에요?
-KASPER: Sie haben gefragt, wer mich vor Gregor schützt. Und ob meine Tochter ein Telefon hat. Diese Frage hat mich drei Nächte nicht schlafen lassen.
-> 그레고어로부터 누가 날 지키냐고 물었죠. 그리고 내 딸이 전화기가 있냐고. 그 질문 때문에 사흘 밤을 못 잤어요.
+KASPER: Sie haben gefragt, wer mich vor Gregor schützt. Und ob meine Tochter ein Telefon hat. Diese Fragen haben mich drei Nächte nicht schlafen lassen.
+> 그레고어로부터 누가 날 지키냐고 물었죠. 그리고 내 딸이 전화기가 있냐고. 그 질문들 때문에 사흘 밤을 못 잤어요.
 JAN: Und was hat die Werkstatt gesagt?
 > 수리점에선 뭐래요?
 KASPER: Die Werkstatt hat gesagt, sie kennt sich mit so etwas nicht aus. Sie hat mir eine Adresse gegeben. Ein Verein in Kreuzberg. Ich war heute Morgen da.
@@ -73,23 +73,23 @@ JAN: Das ist die einzige Art, wie ich zuschaue.
 
 # 장면 2 — DER ANRUF BEI KATRIN
 JAN: (von Kemals Telefon) Katrin. Fallada. Nein — kein Notfall. Eine Frage. Darf ich zusehen, wenn ein Prokurist den Safe seiner eigenen Firma öffnet?
-> (케말의 전화기로) 카트린. 팔라다. 아니 — 비상 아니에요. 질문. 지배인이 자기 회사 금고를 열 때 옆에서 봐도 돼요?
+> (케말의 전화기로) 카트린. 팔라다. 아니 — 비상 아니야. 질문. 지배인이 자기 회사 금고를 열 때 옆에서 봐도 돼?
 KATRIN: Wer öffnet? Du?
 > 누가 열어? 너?
 JAN: Er. Kasper. Freiwillig. Er hat die Befugnis. Er bringt alles zur Polizei.
-> 그가요. 카스퍼. 자발적으로. 권한이 있어요. 전부 경찰에 가져간대요.
+> 그가. 카스퍼. 자발적으로. 권한이 있어. 전부 경찰에 가져간대.
 KATRIN: Dann ist er der Hinweisgeber. Nicht du. Du fasst nichts an. Du nimmst nichts mit. Du schreibst danach auf, was du gesehen hast. Mit Uhrzeit.
 > 그럼 그가 제보자야. 네가 아니라. 넌 아무것도 만지지 마. 아무것도 가져가지 마. 나중에 본 걸 적어. 시간이랑.
 JAN: Und Dana?
-> 그리고 다나는요?
+> 그리고 다나는?
 KATRIN: Dana wartet um achtzehn Uhr in einem Auto vor dem Gendarmenmarkt. Kasper steigt ein. Mit allem. Dann ist es ein Beweismittel. Und kein Diebesgut.
 > 다나가 18시에 잔다르멘마르크트 앞 차 안에서 기다릴 거야. 카스퍼가 타. 전부 가지고. 그럼 증거물이 되지. 장물이 아니라.
 JAN: Danke.
-> 고마워요.
+> 고마워.
 KATRIN: Jan. Und wenn da drin etwas über Marek ist — du schreist nicht. Du weinst nicht. Erst im Auto. Nicht im Büro.
 > 얀. 그리고 그 안에 마렉에 관한 게 있으면 — 소리 지르지 마. 울지도 마. 차 안에서. 사무실에선 말고.
 JAN: Ich weiß nicht, ob ich das kann.
-> 할 수 있을지 모르겠어요.
+> 할 수 있을지 모르겠어.
 KATRIN: Dann denk an Tobi. Der darf dich danach schlagen. Nicht Gregor.
 > 그럼 토비를 생각해. 나중에 널 칠 사람은 토비야. 그레고어가 아니라.
 
@@ -118,8 +118,8 @@ KASPER: Und darunter, handschriftlich. «Quelle von K.: Marek Nowicki, Gerüstba
 > 그리고 그 아래 손 글씨. «K.의 취재원: 마렉 노비츠키, 비계공, 하이데슈트라세 현장. 3월 1일 현장 지휘부에 전달.» 그리고 그 아래, 다른 색으로: «문제 해결. 3월 24일.»
 JAN: Der vierundzwanzigste März. Da ist er gefallen.
 > 3월 24일. 그가 떨어진 날이에요.
-KASPER: Hier ist noch etwas. Eine Rechnung. «Beratungsleistung, Sicherheitsanalyse.» An eine Baufirma. Unterschrieben: G. Sandmann. Damals noch mit einem Dienstausweis vom LKA in der Klarsichthülle daneben.
-> 여기 하나 더 있어요. 청구서. «자문 용역, 보안 분석.» 한 건설사 앞으로. 서명: G. 잔트만. 그때는 옆 투명 파일에 LKA 신분증까지 같이 있네요.
+KASPER: Hier ist noch etwas. Eine Rechnung. «Beratungsleistung, Sicherheitsanalyse.» An eine Baufirma. Unterschrieben: G. Sandmann. Und daneben, in einer Klarsichthülle, eine Kopie seines LKA-Dienstausweises. Von damals.
+> 여기 하나 더 있어요. 청구서. «자문 용역, 보안 분석.» 한 건설사 앞으로. 서명: G. 잔트만. 그리고 옆 투명 파일엔 그때 LKA 신분증 사본까지 있네요.
 JAN: Er war Polizist. Und hat nebenbei für eine Baufirma meine Nachrichten gelesen.
 > 경찰이었어요. 그리고 부업으로 건설사를 위해 내 메시지를 읽었고.
 KASPER: Und meine Tochter. Und Ihre Chefin. Und wer weiß wen noch.
@@ -134,8 +134,8 @@ JAN: Weil er nach dem Artikel gefallen ist. Und weil ich der Einzige war, der wu
 > 기사 뒤에 그가 떨어졌으니까요. 그리고 그가 누군지 아는 사람은 나뿐이었으니까요. 그렇게 생각했죠.
 KASPER: Aber der Name war schon am ersten März weitergegeben. Drei Tage vor Ihrem Artikel.
 > 근데 이름은 이미 3월 1일에 넘어갔어요. 당신 기사 사흘 전에.
-JAN: Drei Tage. Zehn Jahre lang habe ich jeden Satz dieses Artikels auswendig gekonnt. Ich habe ihn nachts aufgesagt. Um zu finden, welcher Satz es war.
-> 사흘. 10년 동안 그 기사 문장을 전부 외우고 있었어요. 밤마다 외웠어요. 어느 문장이었는지 찾으려고.
+JAN: Drei Tage. Zwölf Jahre lang habe ich jeden Satz dieses Artikels auswendig gekonnt. Ich habe ihn nachts aufgesagt. Um zu finden, welcher Satz es war.
+> 사흘. 12년 동안 그 기사 문장을 전부 외우고 있었어요. 밤마다 외웠어요. 어느 문장이었는지 찾으려고.
 KASPER: Und?
 > 그래서요?
 JAN: Es war keiner. Es war kein Satz. Es war mein Telefon.
@@ -194,8 +194,8 @@ KASPER: Sagen Sie das meiner Tochter. Wenn sie alt genug ist, um zu verstehen, w
 # 장면 6 — FRIEDHOF WEDDING, ABENDS
 JAN: Papa. Ich weiß, es ist nicht Sonntag. Und es ist dunkel. Und ich habe keine Blumen.
 > 아빠. 일요일 아닌 거 알아요. 그리고 어둡고. 꽃도 없어요.
-JAN: Ich habe zehn Jahre lang geglaubt, ich hätte einen Mann umgebracht. Mit einem Artikel. Mit meinem Ehrgeiz.
-> 10년 동안 내가 한 남자를 죽였다고 믿었어요. 기사로. 내 야망으로.
+JAN: Ich habe zwölf Jahre lang geglaubt, ich hätte einen Mann umgebracht. Mit einem Artikel. Mit meinem Ehrgeiz.
+> 12년 동안 내가 한 남자를 죽였다고 믿었어요. 기사로. 내 야망으로.
 JAN: Et war nich meine Schuld… Et war nich meine Schuld, Papa.
 = Es war nicht meine Schuld… Es war nicht meine Schuld, Papa.
 > 내 잘못이 아니었어요… 내 잘못이 아니었어요, 아빠.
@@ -246,8 +246,8 @@ ELKE: Wer?
 TOBI: Tu nich so. Du hast die Stullen jeschmiert wie für Jan. Mit der Jurke extra. Keener sonst will die Jurke.
 = Tu nicht so. Du hast die Stullen geschmiert wie für Jan. Mit der Gurke extra. Keiner sonst will die Gurke.
 > 모른 척하지 마. 얀한테 하듯이 빵을 발랐잖아. 오이 추가로. 다른 사람은 아무도 오이 안 먹어.
-ELKE: Er is nich okay, Tobi. Aber er is uff'm Weg. Mehr sach ick nich. Und du fragst nich weiter. Weil de ihn sonst nich mehr hassen kannst. Und dit muss er noch 'n bisschen.
-= Er ist nicht okay, Tobi. Aber er ist auf dem Weg. Mehr sage ich nicht. Und du fragst nicht weiter. Weil du ihn sonst nicht mehr hassen kannst. Und das muss er noch ein bisschen.
+ELKE: Er is nich okay, Tobi. Aber er is uff'm Weg. Mehr sach ick nich. Und du fragst nich weiter. Weil de ihn sonst nich mehr hassen kannst. Und dit musste noch 'n bisschen.
+= Er ist nicht okay, Tobi. Aber er ist auf dem Weg. Mehr sage ich nicht. Und du fragst nicht weiter. Weil du ihn sonst nicht mehr hassen kannst. Und das musst du noch ein bisschen.
 > 괜찮진 않아, 토비. 근데 가는 중이야. 더는 말 안 해. 그리고 너도 더 묻지 마. 안 그러면 더는 걔를 미워할 수 없을 테니까. 그리고 그건 아직 좀 더 필요해.
 TOBI: … Dann hass ick ihn noch 'n bisschen. Aber mit Jurke.
 = … Dann hasse ich ihn noch ein bisschen. Aber mit Gurke.
@@ -266,12 +266,12 @@ KEMAL: Wat schreibste?
 = Was schreibst du?
 > 뭐라고 쓰는데?
 JAN: «Es war nicht ich. Und ich finde den, der es war. Er hat einen Namen.»
-> «내가 아니었어. 그리고 그게 누군지 찾았어. 이름이 있어.»
+> «내가 아니었어. 그리고 그게 누구였는지 찾아낼 거야. 이름이 있어.»
 KEMAL: Die Nummer jibt's nich mehr. Die Nachricht kommt nich an.
 = Die Nummer gibt es nicht mehr. Die Nachricht kommt nicht an.
 > 그 번호 이제 없잖아. 메시지 안 가.
-JAN: Ich weiß. Aber ich wollte sie einmal abschicken. Nach zehn Jahren, in denen ich nur «Entschuldigung» schreiben wollte.
-> 알아요. 근데 한 번은 보내고 싶었어요. 10년 동안 «미안해»만 쓰고 싶었으니까.
+JAN: Ich weiß. Aber ich wollte sie einmal abschicken. Nach zwölf Jahren, in denen ich nur «Entschuldigung» schreiben wollte.
+> 알아요. 근데 한 번은 보내고 싶었어요. 12년 동안 «미안해»만 쓰고 싶었으니까.
 KEMAL: Denn lösch ick die heute nich. Die bleibt. Eene darf bleiben.
 = Dann lösche ich die heute nicht. Die bleibt. Eine darf bleiben.
 > 그럼 오늘은 그거 안 지울게. 남겨 둬. 하나는 남아도 돼.
@@ -308,7 +308,7 @@ MIRA: Helene, ich war 2016 auf dem Gymnasium. Ich weiß nur, dass es einen Artik
 > 헬레네, 2016년에 전 고등학생이었어요. 기사가 있었고 사람이 죽었다는 것만 알아요. 그다음 얀은 어땠어요?
 HELENE: Er hat drei Monate nicht geschrieben. Er ist jeden Morgen um neun gekommen, hat sich an seinen Tisch gesetzt und auf den Bildschirm gestarrt. Um sechs ist er gegangen.
 > 석 달 동안 안 썼어. 매일 아침 아홉 시에 와서 자리에 앉아 화면만 봤어. 여섯 시에 갔고.
-SWETA: Und Sie haben ihn gelassen?
+SWETA: Und du hast ihn gelassen?
 > 그리고 그냥 두셨어요?
 HELENE: Ich habe ihm jeden Tag einen Kaffee hingestellt. Mit Hafermilch, obwohl es die damals kaum gab. Am vierundneunzigsten Tag hat er ihn getrunken. Und dann hat er gesagt: «Ich schreibe nie wieder einen Namen, den ich nicht schützen kann.»
 > 매일 커피 한 잔을 갖다 놨어. 그땐 거의 없던 귀리 우유 넣어서. 94일째 되는 날 그걸 마셨어. 그러고 말했지: «지킬 수 없는 이름은 다시는 안 써요.»
@@ -322,8 +322,8 @@ HELENE: Sag das nie in Jans Gegenwart. Er würde dich nicht schlagen. Aber er w�
 > 그 말 얀 앞에선 절대 하지 마. 널 때리진 않겠지만. 사흘은 말을 안 할 거야.
 MIRA: Und wenn er zurückkommt? Wird er anders sein?
 > 그가 돌아오면요? 달라져 있을까요?
-HELENE: Ich hoffe, er wird leichter sein. Zehn Jahre ist er mit einem Toten auf dem Rücken herumgelaufen. Vielleicht kann er jetzt endlich gerade gehen.
-> 더 가벼워졌으면 좋겠어. 10년 동안 죽은 사람을 등에 지고 다녔으니까. 이제야 똑바로 걸을 수 있을지도 몰라.
+HELENE: Ich hoffe, er wird leichter sein. Zwölf Jahre ist er mit einem Toten auf dem Rücken herumgelaufen. Vielleicht kann er jetzt endlich gerade gehen.
+> 더 가벼워졌으면 좋겠어. 12년 동안 죽은 사람을 등에 지고 다녔으니까. 이제야 똑바로 걸을 수 있을지도 몰라.
 
 # 장면 7-3 — DER HAFTBEFEHL
 DANA: Ich will einen Haftbefehl. Heute. Für Sandmann. Verdunkelungsgefahr. Er weiß, dass sein Safe offen war.

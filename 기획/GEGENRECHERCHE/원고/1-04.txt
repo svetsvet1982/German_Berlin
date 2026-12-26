@@ -2,7 +2,7 @@
 @ep 4
 @title Möbliert auf Zeit
 @sub 기간 한정 가구 포함 · 금요일, 닫힌 문 앞에서 노이쾰른의 18제곱미터 집까지
-@info 대사 150턴 · 난이도 B1 · 배경: 3화 다음 날, Wedding의 Gerichtstraße 61 → Spreewerk 편집국 → Neukölln 실러키츠의 'SK 14' 건물
+@info 대사 150턴 · 난이도 B1 · 배경: 3화 엔딩과 같은 날(금요일), Wedding의 Gerichtstraße 61 → Spreewerk 편집국 → Neukölln 실러키츠의 'SK 14' 건물
 @cast JAN | 얀 코발치크 (45) · 탐사팀장
 @cast KRÜGER | 자비네 크뤼거 (41) · 뒤채 세입자
 @cast DEMIR | 외머 데미르 (55) · 키오스크 주인
@@ -13,7 +13,7 @@
 @cast VIVIEN | 비비안 (29) · 단기 임대 플랫폼 «Urban Nest Living» 중개인
 @note ※ 독일 민법은 '일시적 사용을 위한 주거(vorübergehender Gebrauch)'에는 임대료 상한제(Mietpreisbremse)를 적용하지 않습니다. 일부 임대업자는 가구 몇 개를 들여놓고 계약 기간을 짧게 잡아 실제로는 오래 살 집도 '일시 사용'이라고 주장합니다. 임대료 상한제는 2025년에 2029년 말까지 연장되었습니다.
 @note ※ 표현 초점: möbliert · befristet · Mietpreisbremse · Pauschalmiete · Kaution · Anmeldung · Wohnungsgeberbestätigung — 위장 취재 윤리: Täuschung, Rechtfertigung
-@next 1부 5화 — «Gisela packt nicht»(기젤라는 짐을 싸지 않는다) — 기젤라에게 '자가 사용' 퇴거 소송이 들어온다. 그런데 '자가 사용할 가족'으로 적힌 사람이 실존하는지 의심스럽다. 언론법 변호사 카트린이 처음 등장한다.
+@next 1부 5화 — «Gisela packt nicht»(기젤라는 짐을 싸지 않는다) — 기젤라에게 '자가 사용'을 내세운 해지 통지가 날아든다. 그런데 '자가 사용할 가족'으로 적힌 사람이 실존하는지 의심스럽다. 언론법 변호사 카트린이 처음 등장한다.
 
 # 콜드 오픈 — DIE GESCHLOSSENE TÜR
 JAN: Frau Krüger? Ich bin es, Jan. Ich will nur kurz reden. Durch die Tür, wenn Sie wollen.
@@ -21,11 +21,11 @@ JAN: Frau Krüger? Ich bin es, Jan. Ich will nur kurz reden. Durch die Tür, wen
 KRÜGER: Bitte gehen Sie, Herr Kowalczyk.
 > 제발 가 주세요, 코발치크 씨.
 JAN: Ich gehe gleich. Ich will nur wissen: Geht es Ihnen und den Kindern gut?
-> 곧 갈게요. 그냥 알고 싶어서요. 아주머니랑 아이들은 괜찮아요?
+> 곧 갈게요. 그냥 알고 싶어서요. 크뤼거 씨랑 아이들은 괜찮아요?
 KRÜGER: Den Kindern geht es gut. Sie sind in der Schule.
 > 아이들은 괜찮아요. 학교에 갔어요.
 JAN: Und Ihnen?
-> 아주머니는요?
+> 크뤼거 씨는요?
 KRÜGER: Mir? Ich habe nachgedacht. Die ganze Nacht.
 > 저요? 생각을 했어요. 밤새도록.
 JAN: Haben die Männer Ihnen gedroht?
@@ -174,7 +174,7 @@ JAN: Ich bin Miras Kollege. Ich helfe ihr bei der Wohnungssuche. Ich sage fast n
 HELENE: Du sagst nie fast nichts.
 > 당신은 '거의 말 안 하는' 적이 한 번도 없잖아요.
 JAN: Heute schon. Versprochen.
-> 오늘은 할 거예요. 약속해요.
+> 오늘은 그럴 거예요. 약속해요.
 HELENE: Welche Wohnung?
 > 어느 집이에요?
 MIRA: Ein Haus aus unserer Liste. «SK 14». Schillerkiez, Neukölln. Achtzehn Quadratmeter, tausendvierhundertfünfzig Euro.
@@ -335,5 +335,5 @@ MIRA: Sie hat ein zweites Bild geschickt. Ein Screenshot. Von einer Bildersuche.
 TOBI: Und wat is uff dem Screenshot?
 = Und was ist auf dem Screenshot?
 > 그래서 스크린숏에 뭐가 있는데?
-MIRA: Ein Foto von mir. Vom Journalistenpreis letztes Jahr. Mit der Unterschrift: «Mira Aydın, Spreewerk».
+MIRA: Ein Foto von mir. Vom Journalistenpreis letztes Jahr. Mit der Bildunterschrift: «Mira Aydın, Spreewerk».
 > 내 사진. 작년 언론상 시상식 때 거. 설명이 달려 있어. «미라 아이든, 슈프레베르크».

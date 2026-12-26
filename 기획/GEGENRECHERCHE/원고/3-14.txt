@@ -13,7 +13,7 @@
 @cast LEON | 레온 피셔 (24) · 기자
 @note ※ 주제: 안보라는 이름 아래 절차를 건너뛰는 것의 값. 포크트는 증언을 결심하되 조건을 건다. 보도는 '라벨 사기'(토비·마레크 보호)와 '맞춤 재단'(롤로프·포크트)을 어떻게·언제 낼지 최종 결정. 반론(Konfrontation)과 공익(öffentliches Interesse)의 균형. 등장 인물은 가상.
 @note ※ 표현 초점: Kronzeuge werden · unter eins/zwei/drei · die Konfrontation · Sperrfrist · das öffentliche Interesse · Quellen schützen
-@next 3부 15화(3부 피날레) — «Jonas geht zur Musterung»(요나스가 신체검사를 받으러 간다) — 기사가 나간 뒤의 세상. 레온의 동생 요나스(18)가 징집 검사를 받는 날, 가족의 눈으로 '안보'가 추상이 아니라 사람임을 본다. 3부를 닫고 4부(선거·디스인포)로 넘어가는 다리.
+@next 3부 15화(3부 피날레) — «Jonas geht zur Musterung»(요나스가 신체검사를 받으러 간다) — 기사가 나가기 직전의 주말. 레온의 동생 요나스(18)가 징집 검사를 받는 날, 가족의 눈으로 '안보'가 추상이 아니라 사람임을 본다. 3부를 닫고 4부(선거·디스인포)로 넘어가는 다리.
 
 # 콜드 오픈 — FREITAG
 MIRA: Elf Uhr. Er wollte am Freitag anrufen. Es ist Freitag. Noch nichts.
@@ -39,7 +39,7 @@ MIRA: Und wenn er anruft, was ist das rechtlich? Dürfen wir aufzeichnen?
 KATRIN: Nein. Kein Mitschnitt ohne seine Zustimmung. Paragraf 201 gilt am Telefon genauso. Jan schreibt mit, Stichworte, kein Wortprotokoll heimlich.
 > 아니요. 동의 없인 녹음 금지. 201조는 전화에서도 똑같이 적용돼요. 얀이 받아 적어요, 요점만, 몰래 녹취 말고요.
 JAN: Ich mache es wie auf der Bank. Danach sofort das Gedächtnisprotokoll. Mira tippt, ich diktiere.
-> 벤치 때처럼 해. 끝나고 바로 기억 기록. 미라가 치고, 내가 받아 적게 해.
+> 벤치 때처럼 할게. 끝나고 바로 기억 기록. 미라가 치고, 내가 불러 주고.
 LEON: Und wenn er zusagt, wie lange müssen wir dann mit dem Drucken warten?
 > 그리고 그 사람이 승낙하면, 인쇄를 얼마나 기다려야 해요?
 HELENE: Das hängt von seiner Bedingung ab. Vielleicht Tage. Vielleicht Monate. Das Warten ist der Preis für ein Gesicht.
@@ -180,8 +180,8 @@ HELENE: Gut. Dann die Reihenfolge noch einmal, damit alle sie kennen.
 > 좋아요. 그럼 순서를 다시 한번, 모두가 알도록.
 
 # 장면 4 — WIE MAN SCHÜTZT, WER DRINNEN WAR
-MIRA: Deshalb habe ich zwei Wochen an den Zolldaten gearbeitet. Importcontainer, Hafen Hamburg, Umschlagpapiere. Alles öffentlich oder über Handelsregister.
-> 그래서 제가 2주간 통관 데이터를 작업했어요. 수입 컨테이너, 함부르크 항, 환적 서류. 전부 공개 자료거나 상업 등기로요.
+MIRA: Deshalb habe ich zwei Wochen an den Zolldaten gearbeitet. Importcontainer, Hafen Hamburg, Umschlagpapiere. Alles öffentlich oder über das Handelsregister.
+> 그래서 제가 2주간 통관 데이터를 작업했어요. 수입 컨테이너, 함부르크 항, 환적 서류. 전부 공개 자료거나 상업 등기부에서요.
 JAN: Also können wir die Umetikettierung mit Papieren belegen. Ohne das Foto aus der Fabrik zu brauchen.
 > 그럼 라벨 사기를 서류로 입증할 수 있네. 공장 사진이 필요 없이.
 MIRA: Genau. Das Foto ist unsere Rückversicherung. Aber die Geschichte steht auch ohne. Auf Containern, Nummern, Daten.
@@ -209,12 +209,12 @@ JAN: Skyward. Thal und Partner. Und das Ministerium. Drei Konfrontationen. Jede 
 LEON: Warum warnen wir sie vorher? Dann können sie sich doch eine Ausrede ausdenken.
 > 왜 미리 알려 줘요? 그럼 변명을 궁리할 수 있잖아요.
 KATRIN: Weil es Pflicht ist, Leon. Pressekodex Ziffer zwei. Und weil ihre Antwort Teil der Wahrheit ist. Vielleicht haben sie ein Argument, das wir nicht kennen.
-> 의무니까, 레온. 언론강령 2번. 그리고 그들의 답이 진실의 일부니까. 어쩌면 우리가 모르는 논거가 있을지도요.
+> 의무니까요, 레온. 언론강령 2항. 그리고 그들의 답도 진실의 일부니까요. 어쩌면 우리가 모르는 논거가 있을지도 모르고요.
 JAN: Und wenn sie schweigen, schreiben wir: «wollte sich auf Anfrage nicht äußern.» Das Schweigen ist dann selbst eine Antwort.
 > 그리고 침묵하면 쓰지. «문의에 응하지 않았다»고. 그럼 침묵 자체가 답이 돼.
 SWETA: Die gefährlichste Antwort ist die halbe. Wenn sie etwas zugeben, um vom Rest abzulenken. Darauf müssen wir vorbereitet sein.
 > 가장 위험한 답은 절반짜리예요. 나머지에서 눈 돌리려고 뭔가 인정하는 것. 거기에 대비해야 해요.
-HELENE: Deshalb schreibt jede Konfrontation Katrin mit. Jedes Wort zählt. Eine schlecht gestellte Frage verrät, was wir wissen.
+HELENE: Deshalb schreibt Katrin jede Konfrontation mit. Jedes Wort zählt. Eine schlecht gestellte Frage verrät, was wir wissen.
 > 그래서 반론마다 카트린이 함께 써요. 모든 단어가 중요해요. 잘못 던진 질문 하나가 우리가 뭘 아는지 드러내요.
 KATRIN: Und wir fragen nie nach dem, was uns eine Quelle verraten würde. Wir fragen nach dem, was wir auch anders wissen könnten.
 > 그리고 취재원을 드러낼 것은 결코 묻지 않아요. 달리도 알 수 있었을 것만 물어요.
@@ -256,7 +256,7 @@ MIRA: Aber manche Leser wollen das Urteil. Sie finden Fakten langweilig. Sie wol
 > 근데 어떤 독자는 판결을 원해요. 사실을 지루해하죠. 누가 악당인지 우리가 말해 주길 바라요.
 HELENE: Dann enttäuschen wir sie. Lieber ein Leser weniger als ein Prozess mehr. Und am Ende respektieren sie uns genau dafür.
 > 그럼 실망시켜요. 독자 하나 줄더라도 소송 하나 느는 것보다 나아요. 그리고 끝엔 바로 그 점 때문에 우릴 존중해요.
-LEON: Weil man dem glaubt, der nicht schreit.
+SWETA: Weil man dem glaubt, der nicht schreit.
 > 소리 지르지 않는 사람을 믿으니까요.
 LEON: Das ist schwer. Ich würde am liebsten schreiben, dass sie Verbrecher sind.
 > 어렵네요. 전 그들이 범죄자라고 쓰고 싶어요.
@@ -266,7 +266,7 @@ SWETA: In Moskau war es umgekehrt. Dort schrieb man Wut und keine Fakten. Weil F
 > 모스크바에선 반대였어요. 거기선 분노를 쓰고 사실은 안 썼죠. 사실은 위험하고 분노는 쌌으니까. 여기선 사실을 쓸 수 있어요. 그건 선물이에요.
 LEON: Du sagst das oft. Dass es hier ein Geschenk ist. Nimmst du es nie als selbstverständlich?
 > 자주 그러시네요. 여기선 선물이라고. 당연하게 여긴 적 없어요?
-SWETA: Nie, Leon. Wer einmal in einem Land gelebt hat, wo die Wahrheit verboten war, nimmt die Freiheit nie als selbstverständlich. Das ist mein Vorteil vor euch.
+SWETA: Nie, Leon. Wer einmal in einem Land gelebt hat, wo die Wahrheit verboten war, nimmt die Freiheit nie als selbstverständlich. Das ist mein Vorteil gegenüber euch.
 > 결코요, 레온. 진실이 금지된 나라에서 한 번 살아 본 사람은 자유를 결코 당연하게 안 여겨요. 그게 여러분보다 제가 나은 점이에요.
 JAN: Und genau deshalb bist du unser Gewissen, Sweta. Du erinnerst uns, wofür wir das tun, wenn wir müde werden.
 > 그래서 바로 네가 우리 양심이야, 스베타. 우리가 지칠 때, 우리가 왜 이걸 하는지 일깨워 주지.
@@ -309,11 +309,11 @@ SWETA: So wächst eine große Geschichte. Nicht mit einem Schlag. Mit Fäden, di
 JAN: Und einer fehlt noch. Der, der im Zentrum sitzt und nie eine Drohne angefasst hat. Sandmann. Und über ihm der Grunewalder Kreis.
 > 그리고 하나가 아직 빠졌어. 중심에 앉아 드론은 한 번도 안 만진 자. 잔트만. 그리고 그 위에 그루네발트 서클.
 HELENE: Die kommen. Teil für Teil. Aber heute machen wir Schluss für die Woche. Leon, dein Bruder hat morgen Musterung, oder?
-> 그들은 올 거예요. 조각씩. 근데 오늘은 이번 주를 마쳐요. 레온, 내일 동생이 신체검사 받지, 그렇지?
+> 그들은 올 거예요. 조각씩. 근데 오늘은 이번 주를 마쳐요. 레온, 내일 동생이 신체검사 받죠?
 LEON: Ja. Jonas. Achtzehn. Morgen früh. Meine Mutter hat die ganze Woche nicht geschlafen.
 > 네. 요나스. 열여덟이요. 내일 아침. 어머니가 일주일 내내 못 주무셨어요.
 HELENE: Wie geht es dir damit? Du hast die ganze Woche geschwiegen.
-> 너는 그게 어때? 일주일 내내 말이 없었잖아.
+> 레온은 그게 어때요? 일주일 내내 말이 없었잖아요.
 LEON: Komisch. Ich schreibe über Drohnen und Beschaffung, als wären es Zahlen. Und morgen steht mein kleiner Bruder in einer Reihe und wird gemessen.
 > 이상해요. 전 드론이랑 조달을 숫자처럼 써요. 그리고 내일 제 어린 동생이 줄에 서서 신체 측정을 받아요.
 JAN: Und plötzlich sind die Zahlen nicht mehr abstrakt.
@@ -321,7 +321,7 @@ JAN: Und plötzlich sind die Zahlen nicht mehr abstrakt.
 LEON: Genau. Wenn ich schreibe «Drohnenabwehr für die Truppe», dann ist «die Truppe» jetzt Jonas. Vielleicht. Eines Tages.
 > 바로요. 제가 «부대를 위한 드론 방어»라고 쓰면, 이제 «부대»가 요나스예요. 어쩌면. 언젠가는.
 SWETA: Das ist kein Nachteil für einen Journalisten, Leon. Das ist das Wertvollste, was du hast. Vergiss nie, dass hinter jeder Zahl ein Mensch steht.
-> 그건 기자한테 단점이 아니야, 레온. 네가 가진 가장 값진 거야. 모든 숫자 뒤에 사람이 있다는 걸 결코 잊지 마.
+> 그건 기자한테 단점이 아니에요, 레온. 레온이 가진 가장 값진 거예요. 모든 숫자 뒤에 사람이 있다는 걸 절대 잊지 마요.
 JAN: Wenn du das behältst, wirst du besser als ich. Ich habe es zu oft vergessen. Dann wurden Menschen zu Akten. Und Akten macht man leicht kaputt.
 > 그걸 간직하면 넌 나보다 나아질 거야. 난 너무 자주 잊었어. 그럼 사람이 파일이 됐지. 그리고 파일은 쉽게 망가뜨려.
 HELENE: Deshalb schreibt Leon morgen nichts. Leon ist morgen nur ein Bruder. Das ist diese Woche seine wichtigste Aufgabe.

@@ -28,17 +28,17 @@ SWETA: Gut gedacht. Und warum Spandau?
 > 잘 생각했어. 그럼 왜 슈판다우야?
 MIRA: Weil das Gespräch dorthin geht. Wenn Marty nach Spandau will, will Sabine aus Spandau mitreden.
 > 대화가 그쪽으로 가니까요. 마티가 슈판다우를 노리면, 슈판다우에 사는 자비네가 끼어들 수 있죠.
-HELENE: Moment. Das klingt, als willst du etwas auslösen.
+HELENE: Moment. Das klingt, als wolltest du etwas auslösen.
 > 잠깐. 그건 뭔가를 유발하려는 것처럼 들려요.
-MIRA: Nein. Sabine löst nichts aus. Sabine hört zu. Sabine hat Angst vor dem nächsten Blackout. Wie dreißigtausend andere.
-> 아니에요. 자비네는 아무것도 유발하지 않아요. 자비네는 듣기만 해요. 다음 블랙아웃이 무서운 거죠. 다른 3만 명처럼요.
+MIRA: Nein. Sabine löst nichts aus. Sabine hört zu. Sabine hat Angst vor dem nächsten Blackout. Wie achtunddreißigtausend andere.
+> 아니에요. 자비네는 아무것도 유발하지 않아요. 자비네는 듣기만 해요. 다음 블랙아웃이 무서운 거죠. 다른 3만 8천 명처럼요.
 HELENE: Genau das ist die Grenze. Zuhören ja. Anstiften nein. Nie.
 > 바로 그게 경계예요. 듣는 건 돼요. 부추기는 건 안 돼요. 절대로.
 JAN: Und wenn jemand dich fragt, ob du mitmachst? Bei einer Aktion?
 > 그럼 누가 너한테 같이하겠냐고 물으면? 어떤 행동에?
 MIRA: Dann sage ich: «Ich bin zu alt dafür. Ich kaufe mir lieber einen Generator.» Sabine ist vorsichtig. Wie eine echte Rentnerin.
 > 그럼 이렇게 말해요. «난 그러기엔 너무 늙었어요. 차라리 발전기를 살래요.» 자비네는 조심스러워요. 진짜 연금 생활자처럼요.
-SWETA: Gut. Du lenkst ab, ohne zu lügen über eine Tat. Du sagst nie «Ja, machen wir». Und nie «Nein, das ist falsch, lasst es».
+SWETA: Gut. Du lenkst ab, ohne über eine Tat zu lügen. Du sagst nie «Ja, machen wir». Und nie «Nein, das ist falsch, lasst es».
 > 좋아. 범행에 대해 거짓말하지 않으면서 화제를 돌리는 거야. «그래, 하자»라고도 절대 안 하고. «안 돼, 그건 잘못이야, 하지 마»라고도 안 하고.
 LEON: Warum nicht «Nein, lasst es»? Das wäre doch gut.
 > 왜 «하지 마»도 안 돼요? 그게 좋은 거잖아요.
@@ -62,8 +62,8 @@ SWETA: Sehr gut. Du hast gelernt. Regel drei: Sabine hat eine Geschichte. Eine g
 > 아주 좋아. 배웠네. 규칙 3. 자비네한테는 이야기가 있어. 완전한 이야기. 아이들, 개, 좋아하는 음식.
 MIRA: Sabine hat einen Sohn in Hamburg. Einen Hund, einen Spitz, heißt Fussel. Und sie mag Soljanka.
 > 자비네는 함부르크에 아들이 있어요. 개는 스피츠, 이름은 푸셀. 그리고 솔랸카를 좋아해요.
-SWETA: Soljanka. Eine ostdeutsche Suppe. Gut für Spandau. Glaubwürdig.
-> 솔랸카. 동독 수프네. 슈판다우에 딱 맞아. 그럴듯해.
+SWETA: Soljanka. Eine Suppe aus dem Osten, aber heute isst man sie in ganz Berlin. Auch in Spandau. Glaubwürdig.
+> 솔랸카. 동독 수프지만 지금은 베를린 어디서나 먹지. 슈판다우에서도. 그럴듯해.
 LEON: Woher kennst du so viel über Spandau?
 > 슈판다우에 대해 어떻게 그렇게 많이 알아요?
 MIRA: Ich habe zwei Tage dort verbracht. Als Mira. Ich war auf dem Markt, in der Kneipe, im Späti. Ich habe zugehört.
@@ -176,8 +176,8 @@ MIRA: Ich weiß. Deshalb will ich tiefer. In die geschlossene Gruppe. Da, wo die
 > 알아요. 그래서 더 깊이 들어가고 싶어요. 비공개 그룹으로. «파트너»들이랑 볼프스루델이 사적으로 얘기하는 곳으로.
 
 # 장면 4 — DIE EINLADUNG
-MIRA: Nach zwei Wochen schreibt mich jemand privat an. «Wolfsrudel_Berlin».
-> 2주 뒤에 누가 개인적으로 메시지를 보냈어요. «볼프스루델_베를린».
+MIRA: Drei Tage später schreibt mich jemand privat an. «Wolfsrudel_Berlin».
+> 사흘 뒤에 누가 개인적으로 메시지를 보냈어요. «볼프스루델_베를린».
 SWETA: Was schreibt er?
 > 뭐라고 썼어?
 MIRA: «Sabine, du stellst gute Fragen. Du denkst mit. Wir haben eine kleinere Gruppe für ernsthafte Leute. Interesse?»
@@ -200,7 +200,7 @@ MIRA: Oben steht eine angepinnte Nachricht. Von Wolfsrudel. «Regeln: keine Klar
 > 위에 고정된 메시지가 있어요. 볼프스루델이 올린. «규칙: 실명 금지, 그룹 내 장소 언급 금지, 화면 저장 금지. 어기면 퇴출.»
 LEON: Keine Screenshots. Aber Mira macht welche.
 > 화면 저장 금지. 근데 미라는 저장하잖아요.
-KATRIN: Das ist ein Punkt. Mira, du dokumentierst für dich. Aber du weißt: Das Material darf nur das öffentliche Interesse rechtfertigen. Nicht die Neugier.
+KATRIN: Das ist ein Punkt. Mira, du dokumentierst für dich. Aber du weißt: Nur das öffentliche Interesse rechtfertigt dieses Material. Nicht die Neugier.
 > 그게 쟁점이야. 미라, 넌 네 기록용으로 저장해. 근데 알아 둬. 그 자료는 공익만이 정당화할 수 있어. 호기심이 아니라.
 MIRA: Ich dokumentiere alles. Aber wir veröffentlichen nur, was wir müssen. Und nichts, was jemanden in Gefahr bringt.
 > 전부 기록해요. 근데 보도는 꼭 필요한 것만 해요. 그리고 누군가를 위험에 빠뜨리는 건 아무것도 안 하고요.
@@ -235,7 +235,7 @@ KATRIN: Lieber etwas verpassen als eine Straftat mitplanen. Eine verpasste Infor
 MIRA: Verstanden. Zurückziehen vor jeder Tat.
 > 알겠어요. 어떤 범행 앞에서도 물러나기.
 HELENE: Und du bist nicht allein, Mira. Jeden Abend reden wir. Wenn es zu viel wird, hören wir auf. Sofort. Ohne Diskussion.
-> 그리고 넌 혼자가 아니야, 미라. 매일 저녁 얘기해요. 감당이 안 되면 그만둬요. 바로. 토론 없이.
+> 그리고 당신은 혼자가 아니에요, 미라. 매일 저녁 얘기해요. 감당이 안 되면 그만둬요. 바로. 토론 없이.
 
 # 장면 5 — NACH HAUSE
 NUR: Mira, du bist schon wieder die ganze Nacht wach gewesen. Dein Licht war an.
@@ -276,7 +276,7 @@ MIRA: Mama! Du denkst wie eine Spionin.
 > 엄마! 스파이처럼 생각하네.
 NUR: Ich bin eine Mutter. Das ist fast dasselbe.
 > 난 엄마야. 거의 같은 거지.
-NUR: Und, Mira. Wenn diese Sabine Freunde findet in ihrem Chat… vergiss nicht, wer du bist. Wenn das vorbei ist.
+NUR: Und, Mira. Wenn diese Sabine in ihrem Chat Freunde findet… vergiss nicht, wer du bist. Wenn das vorbei ist.
 > 그리고 미라. 그 자비네가 채팅방에서 친구를 사귀거든… 끝나고 나면 네가 누군지 잊지 마.
 MIRA: Das vergesse ich nie, Mama.
 > 절대 안 잊어, 엄마.

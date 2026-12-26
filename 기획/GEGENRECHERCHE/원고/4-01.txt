@@ -84,8 +84,8 @@ TOBI: Darf ick ma wat Dummet fragen? Wie macht man denn so wat überhaupt? So 'n
 > 바보 같은 거 물어도 돼? 대체 그런 걸 어떻게 만들어? 그런 영상을?
 MIRA: Gar nicht mehr so schwer, Tobi. Du brauchst Bilder von einem Gesicht und Aufnahmen von einer Stimme. Eine KI lernt daraus und baut neue Sätze.
 > 이제 그렇게 어렵지 않아, 토비. 얼굴 사진들이랑 목소리 녹음이 필요해. AI가 거기서 배워서 새 문장을 지어.
-TOBI: Also kann jeder Depp mir een Video andrehen, in dem ick wat sage, wat ick nie jesacht hab?
-= Also kann jeder Depp mir ein Video andrehen, in dem ich etwas sage, was ich nie gesagt habe?
+TOBI: Also kann jeder Depp mir een Video anhängen, in dem ick wat sage, wat ick nie jesacht hab?
+= Also kann jeder Depp mir ein Video anhängen, in dem ich etwas sage, was ich nie gesagt habe?
 > 그럼 아무 멍청이나 내가 한 번도 안 한 말을 하는 영상을 나한테 뒤집어씌울 수 있다는 거야?
 MIRA: Ein Depp nicht. Aber jemand mit Zeit, Geld und den richtigen Programmen. Und gutem Ausgangsmaterial. Je mehr Material, desto besser der Fake.
 > 멍청이는 못 해. 근데 시간, 돈, 맞는 프로그램을 가진 사람은. 그리고 좋은 원본 자료를. 자료가 많을수록 가짜가 좋아져.
@@ -119,14 +119,14 @@ HELENE: Alle absagen. Höflich, aber alle. Ein Live-Interview heute wäre eine K
 > 전부 거절해. 정중하게, 근데 전부. 오늘 생방송은 재앙일 거야. 가짜 영상을 틀고 그 옆에 얀 얼굴을 보여 줄 테니까.
 JAN: Und egal, was ich sage — die Zuschauer sehen zwei Gesichter und hören zwei Stimmen, die sich widersprechen. Der Zweifel bleibt. Immer.
 > 그리고 내가 뭘 말하든 — 시청자는 얼굴 둘을 보고 서로 모순되는 목소리 둘을 들어. 의심은 남아. 늘.
-SWETA: Das ist die perfideste Wirkung eines Deepfakes. Er muss nicht überzeugen. Er muss nur Zweifel säen. Zweifel reicht, um Vertrauen zu töten.
+SWETA: Das ist die perfideste Wirkung eines Deepfakes. Es muss nicht überzeugen. Es muss nur Zweifel säen. Zweifel reicht, um Vertrauen zu töten.
 > 그게 딥페이크의 가장 교활한 효과예요. 설득할 필요가 없어요. 의심만 심으면 돼요. 의심만으로 신뢰를 죽이기에 충분하죠.
 LEON: Aber wenn wir alle Interviews absagen, heißt es dann nicht: «Seht her, er versteckt sich»?
 > 근데 인터뷰를 다 거절하면 «봐라, 숨는다»가 되지 않아요?
 HELENE: Das Risiko nehmen wir. Zwischen «er versteckt sich» und «er rechtfertigt sich im Fernsehen» ist das Erste harmlos. Das Zweite ist tödlich.
 > 그 위험은 감수해. «숨는다»와 «TV에서 변명한다» 사이에서 전자는 무해해. 후자는 치명적이야.
-KATRIN: Und wir geben eine schriftliche Erklärung an alle Sender gleich. Dieselbe für alle. So kann niemand sagen, er sei übergangen worden.
-> 그리고 모든 방송국에 서면 설명을 똑같이 줘요. 전부 같은 걸로. 그래야 아무도 소외됐다고 못 해요.
+KATRIN: Und alle Sender bekommen eine schriftliche Erklärung. Dieselbe für alle. So kann niemand sagen, er sei übergangen worden.
+> 그리고 모든 방송국에 서면 설명을 보내요. 전부 같은 걸로. 그래야 아무도 소외됐다고 못 해요.
 HELENE: Wir machen Folgendes: eine kurze, sachliche Mitteilung. Drei Sätze. «Das Video ist eine Fälschung. Wir ermitteln. Belege folgen.» Mehr nicht.
 > 이렇게 해요. 짧고 사실적인 공지. 세 문장. «영상은 조작입니다. 조사 중입니다. 증거가 뒤따릅니다.» 그 이상은 안 돼요.
 
@@ -138,7 +138,7 @@ JAN: Kein Foto von mir. Gut gedacht. Je weniger mein Gesicht, desto weniger Mate
 LEON: Soll ich die Kommentare moderieren? Unter unserer Mitteilung? Es kommen schon hunderte.
 > 제가 댓글을 관리할까요? 우리 공지 밑에? 벌써 수백 개 와요.
 HELENE: Nein. Schließ die Kommentare ganz. Heute diskutieren wir nicht. Eine Kommentarspalte voller Streit sieht aus wie Schuld. Ruhe sieht aus wie Gewissheit.
-> 아니. 댓글을 아예 닫아. 오늘은 토론 안 해. 싸움으로 가득한 댓글란은 죄처럼 보여. 침묵은 확신처럼 보이고.
+> 아니. 댓글을 아예 닫아. 오늘은 토론 안 해. 싸움으로 가득한 댓글란은 죄처럼 보여. 차분함은 확신처럼 보이고.
 LEON: Aber verlieren wir dann nicht die Chance, unsere Seite zu erklären?
 > 근데 그럼 우리 입장을 설명할 기회를 잃지 않아요?
 JAN: Unsere Seite erklären wir mit Belegen, in ein paar Tagen. Nicht im Streit um sieben Uhr morgens, wenn alle wütend sind. Timing ist alles.
@@ -159,12 +159,12 @@ SWETA: In Moskau nannten wir das «die Stimme stehlen». Sie töten den Menschen
 > 모스크바에선 그걸 «목소리 훔치기»라고 불렀어요. 사람을 죽이지 않아요. 그 사람의 말을 갈아 치우죠. 끝엔 뭐가 진짜였는지 아무도 몰라요.
 LEON: Das ist ja fast schlimmer. Man kann sich nicht wehren, wenn das Opfer und der Täter dasselbe Gesicht haben.
 > 그게 거의 더 나쁘네요. 피해자랑 가해자가 같은 얼굴이면 맞설 수가 없잖아요.
-JAN: Doch, man kann. Mit genau dem, was sie nicht fälschen können: eine lange, überprüfbare Geschichte von echter Arbeit. Die ist unser Schutz.
+JAN: Doch, man kann. Mit genau dem, was sie nicht fälschen können: einer langen, überprüfbaren Geschichte von echter Arbeit. Die ist unser Schutz.
 > 아니, 맞설 수 있어. 그들이 조작할 수 없는 바로 그것으로. 길고, 검증 가능한 진짜 작업의 역사. 그게 우리 보호막이야.
 LEON: Darf ich etwas fragen, das mich wirklich beschäftigt? Wie sollen normale Leute das überhaupt noch unterscheiden? Echt von Fake?
 > 정말 신경 쓰이는 걸 물어도 돼요? 평범한 사람들이 대체 그걸 어떻게 구별해요? 진짜랑 가짜를?
 SWETA: Gar nicht mehr sicher, Leon. Das ist die bittere Wahrheit. Am Einzelbild erkennt bald niemand mehr den Fake. Auch Experten nicht.
-> 더는 확실히 못 해, 레온. 그게 쓰라린 진실이야. 낱개 영상만 봐선 곧 아무도 가짜를 못 알아봐. 전문가도.
+> 더는 확실히 못 해, 레온. 그게 쓰라린 진실이야. 화면 하나만 봐선 곧 아무도 가짜를 못 알아봐. 전문가도.
 LEON: Aber wenn selbst Experten es nicht erkennen — was bleibt dann?
 > 근데 전문가조차 못 알아보면 — 그럼 뭐가 남아요?
 SWETA: Der Kontext bleibt. Nicht «Sieht das echt aus?», sondern «Woher kommt das? Wer profitiert? Passt es zum Rest des Lebens dieser Person?»
@@ -235,15 +235,15 @@ JAN: Und wenn kein öffentliches Material dieses «äh» enthält, dann muss die
 > 그리고 어떤 공개 자료에도 이 «어»가 없으면, 출처는 비공개일 수밖에 없어. 그럼 그건 느낌이 아니라 증거야.
 SWETA: Genau. Aber das dauert. Ich brauche jede Aufnahme von dir, die es gibt. Jeden Podcast, jedes Interview, jede Rede. Mira baut mir eine Datenbank.
 > 바로요. 근데 오래 걸려요. 당신의 존재하는 모든 녹음이 필요해요. 모든 팟캐스트, 모든 인터뷰, 모든 연설. 미라가 데이터베이스를 만들어 줘요.
-MIRA: Mache ich. Und ich vergleiche die Tonspur des Fakes auf Artefakte. KI-Stimmen haben oft winzige Muster im Frequenzbild. Für das Ohr unhörbar.
-> 할게요. 그리고 가짜의 음성을 인공물 흔적으로 비교해요. AI 음성은 주파수 그림에 아주 작은 패턴이 있을 때가 많아요. 귀엔 안 들리는.
+MIRA: Mache ich. Und ich untersuche die Tonspur des Fakes auf Artefakte. KI-Stimmen haben oft winzige Muster im Frequenzbild. Für das Ohr unhörbar.
+> 할게요. 그리고 가짜의 음성 트랙에서 인공물 흔적을 찾아요. AI 음성은 주파수 그림에 아주 작은 패턴이 있을 때가 많아요. 귀엔 안 들리는.
 SWETA: Und diese Muster verraten manchmal, welches Programm benutzt wurde. Und manche Programme sind teuer, selten, lizenziert. Das führt zu Rechnungen. Rechnungen zu Namen.
 > 그리고 그 패턴이 가끔 어떤 프로그램이 쓰였는지 드러내요. 어떤 프로그램은 비싸고, 드물고, 라이선스예요. 그게 청구서로 이어지죠. 청구서는 이름으로요.
 JAN: Also hat selbst eine perfekte Fälschung einen Fingerabdruck. Wie überall. Wer etwas macht, hinterlässt, womit er es gemacht hat.
 > 그럼 완벽한 조작조차 지문이 있네. 어디서나처럼. 뭔가를 만드는 자는 그걸로 만든 도구를 남기지.
 HELENE: Dann ist das unser Weg. Nicht das Video widerlegen — jeder kann «Fake» rufen. Sondern beweisen, womit und woher. Das überzeugt sogar die Zweifler.
 > 그럼 그게 우리 길이에요. 영상을 반박하는 게 아니라 — 누구나 «가짜»라고 외칠 수 있어요. 무엇으로 어디서인지 입증하는 거죠. 그건 의심하는 사람도 설득해요.
-HELENE: Das verändert alles. Das ist kein Angriff von außen. Oder nicht nur. Jemand hat uns von innen Material gegeben.
+KATRIN: Das verändert alles. Das ist kein Angriff von außen. Oder nicht nur. Jemand hat uns von innen Material gegeben.
 > 모든 게 바뀌어요. 이건 외부 공격이 아니에요. 아니면 외부만이 아니거나. 누군가 우리한테 안에서 자료를 줬어요.
 JAN: Ein Leck. Schon wieder. Wie bei Roloff. Wie bei der Durchsuchung. Immer weiß jemand zu viel.
 > 유출. 또. 롤로프 때처럼. 수색 때처럼. 늘 누군가 너무 많이 알아.
@@ -257,14 +257,14 @@ JAN: Also jeder von uns. Theoretisch. Das ist kein guter Gedanke an einem Morgen
 > 그럼 우리 모두. 이론상. 이런 아침에 좋은 생각은 아니네.
 SWETA: Nicht jeder. Wer die Aufnahme nimmt, muss wissen, welche wertvoll ist. Welche dein «äh» enthält. Das ist kein Zufall. Das ist Auswahl.
 > 전부는 아니에요. 녹음을 가져가는 사람은 어느 게 값진지 알아야 해요. 어느 게 당신 «어»를 담았는지. 그건 우연이 아니에요. 선택이죠.
-LEON: Ihr schaut mich an. Warum schaut ihr mich an? Isch hab nix gmacht, ehrlich!
+LEON: Ihr schaut mich an. Warum schaut ihr mich an? I hab nix gmacht, ehrlich!
 = Ihr schaut mich an. Warum schaut ihr mich an? Ich habe nichts gemacht, ehrlich!
 > 다들 절 봐요. 왜 절 봐요? 전 아무것도 안 했어요, 정말로!
-JAN: Niemand schaut dich an, Leon. Niemand beschuldigt niemanden. Das ist genau die Spaltung, die der Täter will. Dass wir uns gegenseitig verdächtigen.
-> 아무도 널 안 봐, 레온. 아무도 아무도 비난 안 해. 그게 바로 범인이 원하는 분열이야. 우리가 서로 의심하는 것.
-LEON: Danke, Jan. Aber ich sehe doch, dass meine Tage am meisten auffallen. Ich bin der Neue. Ich bin der Einfachste zum Verdächtigen.
-> 고마워요, 얀. 근데 제 근무일이 제일 눈에 띄는 거 다 보여요. 제가 신입이잖아요. 의심하기 제일 쉬운 사람이고요.
-JAN: Leon, hör mir zu. Der Einfachste zum Verdächtigen ist fast nie der Richtige. Ein Profi sorgt genau dafür, dass ein anderer verdächtig aussieht.
+JAN: Niemand schaut dich an, Leon. Niemand beschuldigt irgendwen. Das ist genau die Spaltung, die der Täter will. Dass wir uns gegenseitig verdächtigen.
+> 아무도 널 안 봐, 레온. 아무도 누굴 비난하지 않아. 그게 바로 범인이 원하는 분열이야. 우리가 서로 의심하는 것.
+LEON: Danke, Jan. Aber ich weiß doch, wie das aussieht. Ich bin der Neue. Mich verdächtigt man am leichtesten.
+> 고마워요, 얀. 근데 이게 어떻게 보이는지 저도 알아요. 제가 신입이잖아요. 의심하기 제일 쉬운 사람이고요.
+JAN: Leon, hör mir zu. Wen man am leichtesten verdächtigt, der ist fast nie der Richtige. Ein Profi sorgt genau dafür, dass ein anderer verdächtig aussieht.
 > 레온, 들어 봐. 의심하기 제일 쉬운 사람이 범인인 경우는 거의 없어. 프로는 다른 사람이 수상해 보이도록 공들여.
 SWETA: Das ist wahr. In meinem alten Büro hatten wir dafür ein Wort. «Den Blick lenken.» Man legt die Spur zum Unschuldigsten. Weil der sich am schlechtesten wehrt.
 > 사실이에요. 제 옛 사무실엔 그걸 가리키는 말이 있었어요. «시선 돌리기.» 가장 결백한 사람한테 흔적을 놔요. 그 사람이 가장 못 방어하니까.
@@ -305,7 +305,7 @@ ELKE: Na also. Dann iss deine Soljanka, und dann jehste und beweist et. Und der,
 
 # 엔딩 — DIE SPUR
 SWETA: Ich fange beim Video an. Nicht bei uns. Ich gehe den Weg zurück, den es genommen hat. Wer hat es zuerst geteilt? Und von wo?
-> 전 영상부터 시작해요. 우리한테서가 아니라. 그게 간 길을 거슬러 올라가요. 누가 처음 공유했어? 그리고 어디서?
+> 전 영상부터 시작해요. 우리한테서가 아니라. 그게 간 길을 거슬러 올라가요. 누가 처음 공유했나? 그리고 어디서?
 MIRA: Ich helfe dir. Die ersten Konten, die es verbreitet haben, sind oft der Schlüssel. Echte Menschen teilen spät. Bots teilen zuerst.
 > 제가 도울게요. 처음 퍼뜨린 계정들이 흔히 열쇠예요. 진짜 사람은 늦게 공유해요. 봇은 먼저 공유하고요.
 SWETA: Genau. Und schon jetzt sehe ich ein Muster. Die ersten fünfzig Konten haben alle in derselben Stunde gepostet. Nachts um drei. Koordiniert.
@@ -336,7 +336,7 @@ MIRA: Ich habe gerade noch etwas gefunden. Die Gruppe, die Elkes Nichte erwähnt
 > 방금 하나 더 찾았어요. 엘케 조카가 말한 그룹. «베를린 악투엘». 그게 열일곱 개 있어요. 조금씩 다른 이름으로.
 JAN: Siebzehn Gruppen, die alle «lokal» aussehen. Berlin Aktuell, Berlin Heute, Hauptstadt News. Alle mit demselben Video, zur selben Minute.
 > 전부 «지역»처럼 보이는 열일곱 그룹. 베를린 악투엘, 베를린 호이테, 하웁트슈타트 뉴스. 전부 같은 영상을, 같은 분에.
-MIRA: Und alle verwalten von einer Handvoll Konten. Dieselben Admins tauchen immer wieder auf. Das ist kein Graswuchs. Das ist eine Plantage.
+MIRA: Und alle werden von einer Handvoll Konten verwaltet. Dieselben Admins tauchen immer wieder auf. Das ist kein Wildwuchs. Das ist eine Plantage.
 > 그리고 전부 한 줌의 계정이 관리해요. 같은 관리자들이 거듭 나와요. 그건 자생적 풀이 아니에요. 농장이에요.
 SWETA: «Astroturfing» nennt man das. Falsche Graswurzeln. Es soll aussehen wie viele empörte Bürger. In Wahrheit sind es wenige Hände an vielen Konten.
 > 그걸 «애스트로터핑»이라고 해요. 가짜 풀뿌리. 분노한 시민이 많은 것처럼 보이게 하죠. 사실은 많은 계정을 쥔 적은 손이에요.
@@ -344,7 +344,7 @@ HELENE: Dann ist die erste Geschichte vielleicht gar nicht das Deepfake selbst. 
 > 그럼 첫 기사는 어쩌면 딥페이크 자체가 아닐 수도요. 그 뒤의 기계죠. 누가 가짜 지역 그룹 열일곱 개를 만들죠?
 JAN: Genau die Frage. Das Deepfake ist der Angriff. Aber die Maschine ist die Geschichte. Und Maschinen haben Besitzer. Mira, zeichne sie. Die ganze Plantage.
 > 바로 그 질문이야. 딥페이크는 공격이야. 근데 기계는 기사야. 그리고 기계는 주인이 있어. 미라, 그걸 그려. 농장 전체를.
-MIRA: Mache ich. Es wird ein großer Graph. Und, Jan — ich sehe jetzt schon eine Linie, die wir kennen. Zu einer Agentur in Friedrichshain.
-> 할게요. 큰 그래프가 될 거예요. 그리고 얀 — 벌써 우리가 아는 선 하나가 보여요. 프리드리히스하인의 한 에이전시로.
+MIRA: Mache ich. Es wird ein großer Graph. Und, Jan — ich sehe jetzt schon eine Linie. Sie führt zu einer Agentur in Friedrichshain.
+> 할게요. 큰 그래프가 될 거예요. 그리고 얀 — 벌써 선 하나가 보여요. 프리드리히스하인의 한 에이전시로 이어져요.
 JAN: Fangen wir an. Jemand hat meine Stimme gestohlen. Jetzt holen wir sie zurück. Wort für Wort.
 > 시작하자. 누군가 내 목소리를 훔쳤어. 이제 되찾아 와. 한 마디씩.

@@ -16,7 +16,7 @@
 @cast WILLI | 빌리 (74) · 얀 아버지의 옛 택시 동료 (베를린 사투리)
 @note ※ 잠입 시작. 채널의 관리자 '큐레이터'가 야넥에게 답한다. 독일어가 완벽하고 베를린 말까지 흉내 낸다. 얀은 베를린 사투리를 '진짜 택시기사'의 증표로 쓴다. 텔레그램 메시지는 KURATOR와 JAN(야넥)의 대사로 표기한다. 등장 인물·채널 가상.
 @note ※ 표현 초점: der Vertrauensaufbau · die Testaufgabe · die Bezahlung in Krypto · die Tarnidentität · Na, wat soll ick machen, Meester?
-@next 6부 6화 — «Güterbahnhof»(화물역) — 얀이 과제를 '연출'한다. 이미 공개된 각도의 사진만 보낸다. 큐레이터가 의심한다.
+@next 6부 6화 — «Güterbahnhof»(화물역) — 얀이 과제를 '연출'한다. 이미 공개된 사진을 보내려다 그 과제가 시험임을 알게 된다. 큐레이터가 의심한다.
 
 # 콜드 오픈 — ACHTUNDVIERZIG STUNDEN
 MIRA: Achtundvierzig Stunden. Keine Antwort. Nur zwei blaue Haken. Gelesen.
@@ -41,14 +41,14 @@ KATRIN: Gesichert. Elf Uhr drei.
 > 보존. 11시 3분.
 MIRA: Gesendet. … Und — er schreibt. Jetzt. «Schreibt …» steht da.
 > 전송. … 그리고 — 쓰고 있어요. 지금. «입력 중…»이라고 떠요.
-KURATOR: Werter Freund. Entschuldigen Sie die Verzögerung. Wir prüfen jede Bewerbung sorgfältig. Erzählen Sie mir etwas über sich.
+KURATOR: Werter Freund. Verzeihen Sie die Verzögerung. Wir prüfen jede Bewerbung sorgfältig. Erzählen Sie mir etwas über sich.
 > 친애하는 벗이여. 늦어서 죄송합니다. 우리는 모든 지원서를 신중히 검토합니다. 당신에 대해 말해 주십시오.
 
 # 장면 1 — «ERZÄHLEN SIE MIR ETWAS ÜBER SICH»
 JAN: Was will er hören?
 > 뭘 듣고 싶어 하는 거야?
 SWETA: Er will hören, ob du ein Mensch bist oder ein Polizist. Polizisten erzählen zu viel. Oder zu wenig. Menschen erzählen ungefähr das, was sie selbst wichtig finden.
-> 당신이 사람인지 경찰인지 듣고 싶어 해요. 경찰은 너무 많이 말해요. 아니면 너무 적게. 사람은 대충 자기가 중요하다고 생각하는 걸 말해요.
+> 얀이 사람인지 경찰인지 듣고 싶어 해요. 경찰은 너무 많이 말해요. 아니면 너무 적게. 사람은 대충 자기가 중요하다고 생각하는 걸 말해요.
 JAN: Und was findet Janek wichtig?
 > 그럼 야넥한텐 뭐가 중요한데?
 TOBI: Seine Taxe. Die hamse ihm wechjenommen. Dit is dit Erste, wat der erzählt.
@@ -85,6 +85,7 @@ TOBI: Die Taxen stehen an der Müllerstraße. Neben der alten Kirche. Nich vorm 
 = Die Taxen stehen an der Müllerstraße. Neben der alten Kirche. Nicht vor dem Kaufland. Da ist eine Ladezone.
 > 택시는 뮐러슈트라세에 서. 옛 교회 옆에. 카우플란트 앞이 아니라. 거긴 하역 구역이야.
 JAN: «Nich vorm Kaufland, da is Ladezone. An der Müllerstraße, neben der alten Kirche. Wer da steht, kennt jeden Penner und jeden Pfarrer.»
+= «Nicht vor dem Kaufland, da ist eine Ladezone. An der Müllerstraße, neben der alten Kirche. Wer da steht, kennt jeden Penner und jeden Pfarrer.»
 > «카우플란트 앞 아님, 거기 하역 구역. 뮐러슈트라세, 옛 교회 옆. 거기 서는 사람은 노숙자랑 목사 다 앎.»
 KURATOR: Ha. Na, da kennt sich eener aus, wa?
 = Ha. Na, da kennt sich einer aus, was?
@@ -97,7 +98,7 @@ ELKE: Lass mich mal kieken. … Nee. Dit is keen Berliner. Dit is eener, der Ber
 = Lass mich mal gucken. … Nein. Das ist kein Berliner. Das ist einer, der Berliner im Fernsehen gesehen hat.
 > 나 좀 보자. … 아니. 이건 베를린 사람 아니야. 텔레비전에서 베를린 사람 본 놈이야.
 JAN: Elke, was würdest du antworten?
-> 엘케, 당신이라면 뭐라고 답하겠어요?
+> 엘케라면 뭐라고 답하겠어요?
 ELKE: Jar nüscht. Wenn een Fremder so tut, als wär er von hier, lacht man nich mit. Man kiekt ihn an und wartet.
 = Gar nichts. Wenn ein Fremder so tut, als wäre er von hier, lacht man nicht mit. Man guckt ihn an und wartet.
 > 아무것도. 외지 놈이 여기 사람인 척하면 같이 웃는 거 아니야. 쳐다보고 기다리는 거지.
@@ -135,9 +136,10 @@ TOBI: Uff meinem Küchentisch. Der is so hässlich, den hat keener in Berlin.
 JAN: «Hier. Die Uhr von meim Vadder. Den Rest kriegste nich.»
 = «Hier. Die Uhr von meinem Vater. Den Rest kriegst du nicht.»
 > «여기. 우리 아부지 미터기. 나머진 못 줌.»
-KURATOR: Ein Taxameter. Mechanisch. Neunzehnhundertachtziger Jahre. Das hat Ihr Vater benutzt?
+KURATOR: Ein Taxameter. Mechanisch. Aus den Achtzigerjahren. Das hat Ihr Vater benutzt?
 > 택시 미터기. 기계식. 1980년대. 이걸 아버님이 쓰셨습니까?
 JAN: «Dreißig Jahre. Is tot. Die Uhr läuft noch.»
+= «Dreißig Jahre. Ist tot. Die Uhr läuft noch.»
 > «30년. 돌아가심. 미터기는 아직 돌아감.»
 KURATOR: Mein Beileid. Ein Mann, der die Uhr seines Vaters aufhebt, ist ein Mann mit Ehre. Willkommen, Janek.
 > 조의를 표합니다. 아버지의 미터기를 간직하는 사람은 명예를 아는 사람입니다. 환영합니다, 야넥.
@@ -147,9 +149,9 @@ KURATOR: Noch eine Frage, Janek. Kennen Sie andere Taxifahrer, die in einer ähn
 > 질문 하나 더, 야넥. 비슷한 처지의 다른 택시 기사들을 아십니까? 빚 있는 동료들? 우린 늘 믿을 만한 남자들을 찾습니다.
 HELENE: Rote Linie eins. Keine Informationen über Menschen.
 > 레드라인 하나. 사람에 대한 정보 금지.
-JAN: Und wenn ich einfach nein sage, wirkt es, als würde ich niemanden kennen. Ein Mann, der zwanzig Jahre am Leopoldplatz stand, kennt jeden.
+JAN: Und wenn ich einfach Nein sage, wirkt es, als würde ich niemanden kennen. Ein Mann, der zwanzig Jahre am Leopoldplatz stand, kennt jeden.
 > 그냥 아니라고 하면 아무도 모르는 것처럼 보일 거야. 레오폴트 광장에 20년 서 있던 남자는 다 알아.
-SWETA: Dann sag ja. Aber gib nichts. Ein Mann, der seine Kollegen schützt, ist glaubwürdiger als einer, der sie verkauft.
+SWETA: Dann sag Ja. Aber gib nichts. Ein Mann, der seine Kollegen schützt, ist glaubwürdiger als einer, der sie verkauft.
 > 그럼 안다고 해요. 근데 아무것도 주지 마요. 동료를 지키는 남자가 동료를 파는 남자보다 더 그럴듯해요.
 JAN: «Kenn ick. Viele. Aber die sind meine Kollegen. Die verkoof ick nich. Wenn die wat wollen, finden die dich selber.»
 = «Kenne ich. Viele. Aber die sind meine Kollegen. Die verkaufe ich nicht. Wenn die was wollen, finden die dich selber.»
@@ -187,7 +189,7 @@ HELENE: Weil das der Moment ist, den wir beobachten müssen. Nicht seine Aufträ
 MIRA: Und eine Sache ist mir aufgefallen. Er schreibt nie «Sie wurden ausgewählt» oder «unser Netzwerk». Er schreibt immer «wir». Aber nie, wer «wir» ist.
 > 그리고 하나 눈에 띈 게 있어요. 그는 «당신이 선택됐다»나 «우리 네트워크»라고 절대 안 써요. 늘 «우리»라고 써요. 근데 «우리»가 누군지는 절대 안 써요.
 SWETA: «Wir» ist das sicherste Wort der Welt. Es schließt dich ein, ohne dir etwas zu verraten.
-> «우리»는 세상에서 가장 안전한 단어예요. 아무것도 알려 주지 않으면서 당신을 끼워 넣죠.
+> «우리»는 세상에서 가장 안전한 단어예요. 아무것도 알려 주지 않으면서 상대를 끼워 넣죠.
 JAN: Helene. Mein Satz.
 > 헬레네. 내 문장.
 HELENE: Ich warte darauf.
@@ -211,7 +213,7 @@ MIRA: Entschuldigung. Aber das bedeutet: Er tippt nicht auf einem Handy. Er schr
 SWETA: Oder er kopiert aus einem Textprogramm. Mit Vorlagen. Wie ich damals.
 > 아니면 문서 프로그램에서 복사해요. 템플릿으로. 그때의 저처럼.
 MIRA: Und noch etwas. Die Antwortzeit. Bei kurzen Fragen von dir antwortet er in unter einer Minute. Bei Fragen, die eine Entscheidung brauchen — wie der Ausweis — dauert es zwölf bis zwanzig Minuten.
-> 그리고 하나 더. 답장 시간. 당신의 짧은 질문엔 1분 안에 답해요. 결정이 필요한 질문엔 — 신분증 같은 — 12분에서 20분 걸려요.
+> 그리고 하나 더. 답장 시간. 얀의 짧은 질문엔 1분 안에 답해요. 결정이 필요한 질문엔 — 신분증 같은 — 12분에서 20분 걸려요.
 JAN: Er fragt jemanden.
 > 누구한테 물어보는 거네.
 MIRA: Oder er schaut in ein Handbuch. Oder er trinkt einen Tee. Ich weiß es nicht. Aber das Muster ist stabil. Zwölf bis zwanzig Minuten.
@@ -236,6 +238,7 @@ KURATOR: Das tut mir leid. Wo wohnen Sie denn? Wedding?
 KATRIN: Keine Adresse. Kein Bezirk.
 > 주소 금지. 구도 금지.
 JAN: «Wo die Miete billig is. Also nirjends mehr.»
+= «Wo die Miete billig ist. Also nirgends mehr.»
 > «월세 싼 데. 그러니까 이젠 아무 데도 없음.»
 KURATOR: Ha. Das stimmt leider. Berlin ist teuer geworden. Für Menschen wie Sie. Nicht für die Investoren aus Luxemburg.
 > 하. 안타깝게도 맞는 말입니다. 베를린은 비싸졌죠. 당신 같은 사람들에게. 룩셈부르크 투자자들에겐 아니고요.
@@ -244,7 +247,7 @@ LEON: Luxemburg? Warum sagt er Luxemburg?
 MIRA: Weil es in jeder Zeitung steht. Seit unserem Artikel aus Teil eins. Das ist kein Hinweis auf uns. Das ist ein Hinweis darauf, dass er deutsche Zeitungen liest.
 > 모든 신문에 나왔으니까요. 우리 1부 기사 이후로. 그건 우리에 대한 암시가 아니에요. 그가 독일 신문을 읽는다는 암시죠.
 SWETA: Oder ein Köder. Er nennt etwas, worüber du dich ärgern könntest. Um zu sehen, wie du reagierst. Wer sich über Investoren ärgert, ärgert sich vielleicht auch über den Staat.
-> 아니면 미끼. 당신이 화낼 만한 걸 언급하는 거예요. 어떻게 반응하는지 보려고. 투자자한테 화나는 사람은 국가한테도 화날 수 있으니까.
+> 아니면 미끼. 얀이 화낼 만한 걸 언급하는 거예요. 어떻게 반응하는지 보려고. 투자자한테 화나는 사람은 국가한테도 화날 수 있으니까.
 JAN: «Luxemburg, Uber, Banken. Allet dieselbe Mischpoke. Uns kleene Leute fragt keener.»
 = «Luxemburg, Uber, Banken. Alles dieselbe Sippschaft. Uns kleine Leute fragt keiner.»
 > «룩셈부르크, 우버, 은행. 다 똑같은 패거리. 우리 같은 소시민한텐 아무도 안 물어봄.»
@@ -277,7 +280,7 @@ SWETA: Nein. Ich erkenne ihn. Das ist schlimmer. Hass macht blind. Erkennen mach
 JAN: Geh schlafen, Sweta. Ich bleibe noch.
 > 가서 자, 스베타. 난 좀 더 있을게.
 SWETA: Nein. Du gehst schlafen. Ich bleibe. Ich führe das Logbuch. Das war Helenes Bedingung.
-> 아니요. 당신이 자요. 제가 남을게요. 로그북은 제가 맡아요. 헬레네 조건이었잖아요.
+> 아니요. 얀이 자요. 제가 남을게요. 로그북은 제가 맡아요. 헬레네 조건이었잖아요.
 JAN: Und wenn er nachts schreibt?
 > 밤에 그가 쓰면?
 SWETA: Er schreibt nicht nachts. Er hat Bürozeiten. Geh.
@@ -292,7 +295,7 @@ JAN: Ich muss mich erinnern, wie es hier riecht. Damit ich nicht lüge, wenn er 
 WILLI: Wer is «er»?
 > «그»가 누군데?
 JAN: Jemand, der versucht, Menschen wie die zu fangen, von denen Sie erzählt haben. Die alles verloren haben.
-> 당신이 말한 그런 사람들을 잡으려는 누군가요. 다 잃은 사람들.
+> 아저씨가 말씀하신 그런 사람들을 잡으려는 누군가요. 다 잃은 사람들.
 WILLI: Und? Hat er dich jefangen?
 = Und? Hat er dich gefangen?
 > 그래서? 널 잡았어?

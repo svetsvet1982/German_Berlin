@@ -27,7 +27,7 @@ TOBI: Ick hab uff'm Boden jeschlafen. Neben der Musikbox.
 = Ich habe auf dem Boden geschlafen. Neben der Musikbox.
 > 난 바닥에서 잤어. 주크박스 옆에서.
 LEON: Und die Musikbox hat um vier Uhr angefangen zu spielen. Von allein. «Ein Bett im Kornfeld.»
-> 그리고 주크박스가 4시에 저절로 틀어졌어요. «옥수수밭의 침대.»
+> 그리고 주크박스가 4시에 저절로 틀어졌어요. «밀밭의 침대.»
 ELKE: Die macht dit, wenn's kalt wird. Seit 1987.
 = Die macht das, wenn es kalt wird. Seit 1987.
 > 추워지면 그래. 1987년부터.
@@ -48,7 +48,7 @@ JAN: Drittens?
 DANA: Im April gab es eine Unterrichtung für den Verteidigungsausschuss des Bundestages. Nicht öffentlich. Thema: Bedrohung von Unternehmen, die die Ukraine beliefern. Die Bundesregierung wollte zeigen, dass sie die Lieferanten schützt.
 > 4월에 연방의회 국방위원회 보고가 있었어. 비공개. 주제: 우크라이나 납품 기업에 대한 위협. 정부는 납품업체를 보호하고 있다는 걸 보여 주고 싶어 했지.
 SWETA: Und Ihr Schutzkonzept war dabei?
-> 그리고 당신 보호 계획서가 거기 있었어요?
+> 그리고 슈스터 씨 보호 계획서가 거기 있었어요?
 DANA: Als Anlage. Mit fünf anderen. Anonymisiert, dachte ich. Ohne Namen. Aber mit Beschreibungen. «Unternehmer, Adlershof, Elektronik, grüne Haustür, Nachbar mit Hunden.»
 > 부록으로. 다른 다섯 개랑 같이. 익명 처리됐다고 생각했어. 이름 없이. 근데 묘사는 있었지. «기업가, 아들러스호프, 전자, 초록 현관문, 개 키우는 이웃.»
 MIRA: Wer Adlershof und Elektronik liest und die Ausschreibung kennt, weiß sofort, wer gemeint ist.
@@ -82,12 +82,12 @@ SWETA: Das ist das, was wir bei Patrick vermisst haben. Jemand, der sagt: Das wa
 DANA: Patrick hat es am Ende auch gesagt.
 > 파트리크도 결국엔 말했어.
 SWETA: Am Ende. Nachdem er erwischt wurde. Sie sagen es vorher.
-> 결국엔요. 잡힌 뒤에. 당신은 그 전에 말하잖아요.
+> 결국엔요. 잡힌 뒤에. 슈스터 씨는 그 전에 말하잖아요.
 HELENE: Und wenn sie dich deshalb von dem Fall abziehen?
 > 그것 때문에 널 사건에서 빼면?
 DANA: Dann zieht man mich ab. Und ein anderer macht weiter. Ein Fall ist nicht wichtiger als die Wahrheit über den Fall.
 > 그럼 빼겠지. 그리고 다른 사람이 이어 가고. 사건이 사건에 대한 진실보다 중요하진 않아.
-ELKE: Dit hat se schön jesacht. Dafür kriegt se 'n drittes Kaffee.
+ELKE: Dit hat se schön jesacht. Dafür kriegt se 'n dritten Kaffee.
 = Das hat sie schön gesagt. Dafür kriegt sie einen dritten Kaffee.
 > 멋지게 말했네. 그 값으로 세 번째 커피 준다.
 
@@ -220,8 +220,8 @@ BONDAR: Frau Schuster hat mich angerufen. Sie hat gesagt, die Beschreibung meine
 > 슈스터 씨가 전화했어요. 제 현관문 묘사가 연방의회용 문서에 들어 있었대요.
 JAN: Herr Bondar, es tut mir leid.
 > 본다르 씨, 유감이에요.
-BONDAR: Warum Ihnen? Sie haben das Papier nicht geschrieben. Und Sie haben nein gesagt, als man Sie gefragt hat.
-> 왜 당신이요? 당신은 그 문서를 안 썼어요. 그리고 질문받았을 때 거절했잖아요.
+BONDAR: Warum Ihnen? Sie haben das Papier nicht geschrieben. Und Sie haben Nein gesagt, als man Sie gefragt hat.
+> 왜 코발치크 씨가요? 그 문서를 쓴 것도 아니잖아요. 그리고 질문받았을 때 거절했잖아요.
 JAN: Was machen Sie jetzt?
 > 이제 어떻게 하실 거예요?
 BONDAR: Meine Frau und ich ziehen für ein paar Wochen zu ihrer Schwester. Nach Potsdam. Die Hunde des Nachbarn passen auf das Haus auf. Und die Polizei.
@@ -246,7 +246,7 @@ BONDAR: Ich weiß. Ich bin Ingenieur. Ich unterscheide zwischen Messwert und Gef
 # 장면 6 — WAS LENZ DAMALS WOLLTE
 SWETA: Jan. Erzähl mir das Gespräch mit Lenz aus Teil drei. Genau. Was hat er gefragt?
 > 얀. 3부 때 렌츠와의 대화를 얘기해 줘요. 정확히. 뭘 물었어요?
-JAN: Er hat gesagt, er will die Skyward-Vergabe im Parlament aufklären. Er hat nach meinen Unterlagen gefragt. Vertraulich. Ich habe nein gesagt. Er hat gefragt, warum ich ihm misstraue.
+JAN: Er hat gesagt, er will die Skyward-Vergabe im Parlament aufklären. Er hat nach meinen Unterlagen gefragt. Vertraulich. Ich habe Nein gesagt. Er hat gefragt, warum ich ihm misstraue.
 > 스카이워드 계약을 의회에서 규명하고 싶다고 했어. 내 자료를 물었어. 비공개로. 난 거절했지. 왜 자기를 못 믿냐고 물었어.
 SWETA: Und dann?
 > 그다음엔?
@@ -254,10 +254,10 @@ JAN: Dann hat er gefragt, was ich ihm stattdessen anbieten kann. Und ich habe ih
 > 그다음 대신 뭘 줄 수 있냐고 물었어. 그래서 질문들을 줬지. 위원회에서 할 수 있는 질문들. 그가 그랬어. «이 질문들은 저도 할 수 있었을 텐데요.»
 SWETA: Und hat er sie gestellt? Im Ausschuss?
 > 그래서 그 질문들을 했어요? 위원회에서?
-MIRA: Ich habe nachgesehen. Die Protokolle der öffentlichen Sitzungen. Sein Abgeordneter hat im Herbst letzten Jahres zu Skyward zwei Fragen gestellt. Keine davon war eine von Jans Fragen.
-> 확인했어요. 공개 회의록. 그의 의원은 작년 가을 스카이워드에 대해 질문 두 개를 했어요. 그중 얀의 질문은 하나도 없었어요.
+MIRA: Ich habe nachgesehen. Die Protokolle der öffentlichen Sitzungen. Sein Abgeordneter hat seitdem zu Skyward zwei Fragen gestellt. Im Frühjahr. Keine davon war eine von Jans Fragen.
+> 확인했어요. 공개 회의록. 그의 의원은 그 뒤로 스카이워드에 대해 질문 두 개를 했어요. 올봄에. 그중 얀의 질문은 하나도 없었어요.
 SWETA: Er wollte die Fragen nicht stellen. Er wollte wissen, welche Fragen du hast. Weil deine Fragen verraten, was du weißt.
-> 그는 질문을 하고 싶었던 게 아니에요. 당신이 어떤 질문을 가졌는지 알고 싶었던 거예요. 당신 질문이 당신이 뭘 아는지 드러내니까요.
+> 그는 질문을 하고 싶었던 게 아니에요. 얀이 어떤 질문을 가졌는지 알고 싶었던 거예요. 얀의 질문이 얀이 뭘 아는지 드러내니까요.
 JAN: … Ich habe ihm meine Recherche gegeben. In Form von Fragen.
 > … 내 취재를 그한테 줬구나. 질문의 형태로.
 HELENE: Du hast ihm das gegeben, was du jedem Abgeordneten gegeben hättest. Öffentlich verwertbare Fragen. Das war richtig. Wenn er sie missbraucht hat, ist das seine Schuld. Nicht deine.
@@ -275,14 +275,14 @@ TOBI: Weeßte, wat Elke sacht? Wer sich ärgert, dass er zu ehrlich war, is uff 
 > 엘케가 뭐라는지 알아? 너무 정직했던 걸로 짜증 내는 사람은 옳은 길에 있는 거래. 너무 느릴 뿐.
 JAN: Und wie wird man schneller?
 > 그럼 어떻게 빨라져?
-TOBI: Indem man den Nächsten nich wieder so nah ranlässt. Morjen sitzte ihm jejenüber. Und diesmal jibste ihm keene Fragen. Diesmal stellste welche.
-= Indem man den Nächsten nicht wieder so nah ranlässt. Morgen sitzt du ihm gegenüber. Und diesmal gibst du ihm keine Fragen. Diesmal stellst du welche.
-> 다음 놈을 다시 그렇게 가까이 들이지 않는 거지. 내일 그 사람이랑 마주 앉잖아. 그리고 이번엔 질문을 주지 마. 이번엔 네가 물어.
+TOBI: Indem man den Nächsten nich wieder so nah ranlässt. Und wenn de ihm det nächste Mal jejenübersitzt — diesmal jibste ihm keene Fragen. Diesmal stellste welche.
+= Indem man den Nächsten nicht wieder so nah ranlässt. Und wenn du ihm das nächste Mal gegenübersitzt — diesmal gibst du ihm keine Fragen. Diesmal stellst du welche.
+> 다음 놈을 다시 그렇게 가까이 들이지 않는 거지. 다음에 그 사람이랑 마주 앉으면 — 이번엔 질문을 주지 마. 이번엔 네가 물어.
 JAN: Tobi. Wann bist du so weise geworden?
 > 토비. 언제 이렇게 현명해졌어?
 TOBI: Seit ick uff Elkes Boden schlafe. Neben der Musikbox. Die spielt um vier Uhr «Ein Bett im Kornfeld». Da wird man philosophisch.
 = Seit ich auf Elkes Boden schlafe. Neben der Musikbox. Die spielt um vier Uhr «Ein Bett im Kornfeld». Da wird man philosophisch.
-> 엘케네 바닥에서 자면서부터. 주크박스 옆에서. 4시에 «옥수수밭의 침대»를 틀어 주거든. 그러면 철학적이 돼.
+> 엘케네 바닥에서 자면서부터. 주크박스 옆에서. 4시에 «밀밭의 침대»를 틀어 주거든. 그러면 철학적이 돼.
 
 # 장면 7 — DER KURATOR SCHREIBT
 MIRA: Er schreibt. Der Kurator. Zum ersten Mal seit der grünen Tür.
@@ -290,7 +290,7 @@ MIRA: Er schreibt. Der Kurator. Zum ersten Mal seit der grünen Tür.
 KURATOR: Janek. Ich hoffe, Sie sind nicht verärgert. Wir haben Sie getestet. Das gehört dazu. Ich habe einen neuen Auftrag. Einen, der zu Ihren Grenzen passt.
 > 야넥. 화나지 않으셨길 바랍니다. 당신을 시험했습니다. 그것도 일의 일부죠. 새 과제가 있습니다. 당신의 한계에 맞는.
 SWETA: «Der zu Ihren Grenzen passt.» Er hat dich kalibriert.
-> «당신의 한계에 맞는.» 당신을 보정했네요.
+> «당신의 한계에 맞는.» 얀을 보정했네요.
 JAN: «Wat für 'n Auftrag?»
 = «Was für ein Auftrag?»
 > «무슨 과제?»
@@ -325,7 +325,7 @@ KATRIN: Und was willst du fragen?
 JAN: Nichts, was er nicht beantworten darf. Ich will nur sehen, wie er reagiert. Und welche Fragen er mir stellt.
 > 그가 답하면 안 되는 건 아무것도. 그냥 어떻게 반응하는지 보고 싶어. 그리고 그가 나한테 무슨 질문을 하는지.
 SWETA: Und wenn er Lenz ist — der Lenz, den wir fürchten — dann weiß er nicht, dass du Janek bist.
-> 그리고 그가 렌츠라면 — 우리가 두려워하는 그 렌츠 — 당신이 야넥이라는 걸 모르겠죠.
+> 그리고 그가 렌츠라면 — 우리가 두려워하는 그 렌츠 — 얀이 야넥이라는 걸 모르겠죠.
 JAN: Dann sitzen wir uns gegenüber. Und jeder weiß etwas, was der andere nicht weiß.
 > 그럼 마주 앉게 되겠지. 그리고 각자 상대가 모르는 걸 알고 있고.
 DANA: Kowalczyk. Die Bundestagspolizei und die Bundesanwaltschaft sind ab heute informiert. Ich kann dich nicht davon abhalten, einen Büroleiter um ein Gespräch zu bitten. Das ist dein Recht. Aber du gehst ohne Janeks Telefon. Und ohne irgendetwas, das ihn auf dich bringen könnte.
@@ -342,7 +342,7 @@ JAN: Schick.
 LEON: … Und er hat schon geantwortet. Nach vier Minuten. «Lieber Herr Kowalczyk, wie schön, von Ihnen zu hören. Donnerstag, zehn Uhr, Jakob-Kaiser-Haus? Ich freue mich.»
 > … 그리고 벌써 답했어요. 4분 만에. «친애하는 코발치크 씨, 연락 주셔서 반갑습니다. 목요일 10시, 야코프 카이저 하우스 어떠세요? 기대됩니다.»
 SWETA: Vier Minuten. Er hat auf dich gewartet.
-> 4분. 당신을 기다리고 있었네요.
+> 4분. 얀을 기다리고 있었네요.
 HELENE: Und Jan — ein letzter Satz für heute.
 > 그리고 얀 — 오늘 마지막 문장.
 JAN: «Ich bin noch Journalist. Morgen sitze ich einem Mann gegenüber, der vielleicht weiß, wer ich bin. Und ich weiß vielleicht, wer er ist. Vielleicht.»

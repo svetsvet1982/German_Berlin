@@ -2,16 +2,14 @@
 @ep 1
 @title Die Zeitenwende hat einen Preis
 @sub 시대 전환의 값 · 9월 중순, 밀려난 중소기업과 경쟁사 사양 그대로의 입찰 공고
-@info 대사 150턴 · 난이도 B2 · 배경: 2027년 9월 중순, Spreewerk 편집국, 엘케의 선술집, 슈판다우의 작은 방산 공장
+@info 대사 150턴 · 난이도 B2 · 배경: 2027년 9월 중순, Spreewerk 편집국
 @cast JAN | 얀 코발치크 (45) · 탐사팀장
 @cast HELENE | 헬레네 브란트 (59) · 편집장
 @cast MIRA | 미라 아이든 (31) · 데이터 기자
 @cast SWETA | 스베타 모로소바 (42) · 기자
 @cast LEON | 레온 피셔 (24) · 기자
-@cast TOBI | 토비 레베르크 (37) · 사진기자
 @cast ROLOFF | 자비네 롤로프 (49) · 중소 방산기업 «Roloff Wehrtechnik» 대표
 @cast KATRIN | 카트린 볼니 박사 (52) · 변호사
-@cast ELKE | 엘케 푸쉬 (66) · 선술집 주인
 @note ※ 2022년 이후 독일은 '시대 전환(Zeitenwende)'을 선언하고 연방군 특별기금(약 천억 유로)과 국방비 대폭 증액을 추진했습니다. 조달이 급해지면서, 입찰 공고가 특정 업체 제품에 맞춰 쓰였다는 의혹이 되풀이됩니다. 공공 조달은 원칙적으로 '제품 중립적'이어야 합니다. 이 화의 기업과 사건은 가상입니다.
 @note ※ 표현 초점: Zeitenwende · Sondervermögen · Ausschreibung · Leistungsbeschreibung · produktneutral · Mittelstand · Zuschlag · Drohnenabwehr
 @next 3부 2화 — «Adlershof, Halle 7»(아들러스호프 7동) — 얀과 미라가 Skyward 오픈데이에 기자로 참석한다. 젊은 창업자 펠릭스 아렌트는 우크라이나 전선 경험을 앞세운 화려한 발표를 하고, 투자자 명단에 Thal & Partner 펀드가 있다.
@@ -140,19 +138,19 @@ MIRA: Möglich. Aber dann müsste die Zahl begründet sein. In der Ausschreibung
 JAN: Lies nach.
 > 찾아봐.
 MIRA: «Das Gesamtgewicht darf 23,4 kg nicht überschreiten.» Keine Begründung. Nur die Zahl.
-> «총중량은 23.4kg를 넘지 않아야 한다.» 근거 없음. 숫자만 있어요.
+> «총중량은 23.4kg을 넘지 않아야 한다.» 근거 없음. 숫자만 있어요.
 SWETA: Eine Zahl ohne Begründung. Das ist auffällig. Aber kein Beweis.
 > 근거 없는 숫자. 그건 눈에 띄네요. 근데 증거는 아니에요.
 JAN: Deshalb reden wir mit Fachleuten. Jemandem, der Ausschreibungen für die Bundeswehr kennt. Von innen.
-> 그래서 전문가랑 얘기해요. 연방군 입찰을 아는 사람. 안에서부터.
+> 그래서 전문가랑 얘기해요. 연방군 입찰을 아는 사람. 내부 사정을요.
 HELENE: Und wir müssen Skyward selbst anschauen. Wer sind die? Woher kommt das Geld für eine Firma, die in achtzehn Monaten vierhundert Millionen gewinnt?
 > 그리고 스카이워드 자체를 봐야 해요. 그 사람들이 누구죠? 18개월 만에 4억 유로를 따낸 회사의 돈은 어디서 나와요?
 MIRA: Das schaue ich mir an. Handelsregister, Investoren, Beirat. Das Übliche.
 > 그건 제가 볼게요. 상업 등기, 투자자, 자문위원회. 늘 하던 거요.
 JAN: Und rate, was wir finden.
 > 그리고 뭘 찾을지 맞혀 봐.
-MIRA: Ich rate nicht. Ich prüfe. Aber wenn ich raten müsste… drei Buchstaben. T, P und Thal.
-> 전 안 맞혀요. 확인하죠. 근데 맞혀야 한다면… 세 글자. T, P, 그리고 탈.
+MIRA: Ich rate nicht. Ich prüfe. Aber wenn ich raten müsste… vier Buchstaben. T-H-A-L.
+> 전 안 맞혀요. 확인하죠. 근데 맞혀야 한다면… 네 글자. T-H-A-L. 탈.
 
 # 장면 4 — DER FACHMANN
 JAN: Herr Doktor, danke, dass Sie mit mir reden. Unter drei, wie besprochen.
@@ -227,7 +225,7 @@ MIRA: Gute Gegenrecherche. Ich habe die NATO-Standards geprüft. Für mobile Sys
 > 좋은 반대 취재예요. 나토 기준을 확인했어요. 유럽의 이동식 시스템은 영하 32도가 기준이에요. 영하 42도가 아니라.
 SWETA: Minus 32 ist Standard. Minus 42 ist Skyward.
 > 영하 32도가 기준. 영하 42도는 스카이워드.
-MIRA: Genau. Zehn Grad zu viel. Zehn Grad, die niemand braucht. Außer der, der die Zahl aus der Broschüre abgeschrieben hat.
+MIRA: Genau. Zehn Grad zu viel. Zehn Grad, die niemand braucht. Außer dem, der die Zahl aus der Broschüre abgeschrieben hat.
 > 맞아요. 10도가 더 많아요. 아무도 필요 없는 10도. 안내책자에서 그 숫자를 베껴 쓴 사람만 빼고요.
 JAN: Das ist stark. Aber wir müssen auch die Bundeswehr fragen. Vielleicht gibt es einen geheimen Grund. Einen, den wir nicht kennen.
 > 강력하네. 근데 연방군한테도 물어봐야 해. 비밀 이유가 있을 수도 있어. 우리가 모르는.
@@ -277,7 +275,7 @@ HELENE: Das wäre die größte Geschichte von allen. Aber auch die gefährlichst
 > 그게 모든 것 중 가장 큰 기사겠죠. 근데 가장 위험한 것이기도 하고요. 한 걸음씩.
 JAN: Also berät Thal den Fonds, der Skyward finanziert. Und Skyward gewinnt eine Ausschreibung, die auf Skyward zugeschnitten ist.
 > 그럼 탈이 스카이워드에 투자하는 펀드에 자문하고. 스카이워드는 스카이워드에 맞춰 재단된 입찰을 따내고.
-HELENE: Das ist eine Linie. Aber Vorsicht.HELENE: Das ist eine Linie. Aber Vorsicht. Zwischen «Thal berät den Fonds» und «Thal hat die Ausschreibung geschrieben» liegt noch viel.
+HELENE: Das ist eine Linie. Aber Vorsicht. Zwischen «Thal berät den Fonds» und «Thal hat die Ausschreibung geschrieben» liegt noch viel.
 > 그건 선이에요. 근데 조심해요. «탈이 펀드에 자문한다»와 «탈이 입찰 공고를 썼다» 사이엔 아직 많은 게 있어요.
 JAN: Ich weiß. Deshalb fragen wir weiter. Wer hat die Leistungsbeschreibung geschrieben? Gab es externe Berater?
 > 알아요. 그래서 계속 물어요. 성능 명세서를 누가 썼나? 외부 자문가가 있었나?
@@ -321,8 +319,8 @@ SWETA: Sie erwarten, dass sie zur Presse geht. Also beobachten sie, zu welcher P
 > 그 사람이 언론으로 갈 걸 예상하죠. 그래서 어느 언론으로 가는지 지켜보고요.
 MIRA: Dann wissen sie jetzt, dass sie zu uns gekommen ist. Und sie bestrafen sie. Als Warnung an alle anderen.
 > 그럼 이제 그 사람이 우리한테 온 걸 아는 거네요. 그리고 그 사람을 벌하고요. 다른 모두한테 보내는 경고로.
-JAN: Steuerprüfung und Kreditkündigung am selben Tag. Das ist keine Warnung an Roloff. Das ist eine Warnung an uns.
-> 세무조사랑 대출 해지가 같은 날에. 그건 롤로프한테 보내는 경고가 아니야. 우리한테 보내는 경고지.
+JAN: Steuerprüfung und Kreditprüfung am selben Tag. Das ist keine Warnung an Roloff. Das ist eine Warnung an uns.
+> 세무조사랑 대출 재검토가 같은 날에. 그건 롤로프한테 보내는 경고가 아니야. 우리한테 보내는 경고지.
 HELENE: Dann beschützen wir sie. Wie jede Quelle. Katrin fährt morgen zu ihr. Und wir schreiben vorsichtig. Aber wir schreiben.
 > 그럼 그분을 지켜요. 모든 취재원처럼. 카트린이 내일 그분한테 가요. 그리고 조심해서 써요. 근데 써요.
 LEON: Und wie fangen wir an? Das ist so groß. Vierhundert Millionen. Das Sondervermögen. Thal.

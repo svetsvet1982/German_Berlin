@@ -51,7 +51,7 @@ MARCO: Also, ganz locker. Wir duzen uns hier alle. Ich bin Marco.
 TOBI: Tobi.
 = Tobi.
 > 토비.
-MARCO: Tobi. Super. Ich habe deinen Lebenslauf gelesen. Anlagenmechaniker, Heizung, Sanitär. Das ist genau, was wir suchen.
+MARCO: Tobi. Super. Ich habe deinen Lebenslauf gelesen. Anlagenmechaniker, Heizung, Sanitär. Das ist genau das, was wir suchen.
 > 토비. 좋아요. 이력서 읽었어요. 난방·배관 기술자. 저희가 찾던 바로 그 사람이에요.
 TOBI: Altbau is mein Ding. Die alten Heizungen, die keener mehr versteht.
 = Altbau ist mein Ding. Die alten Heizungen, die keiner mehr versteht.
@@ -90,7 +90,7 @@ MARCO: Wie bitte?
 > 네?
 TOBI: Na, du sagst «Brötchen», wa? Nich «Schrippe».
 = Na, du sagst «Brötchen», nicht wahr? Nicht «Schrippe».
-> 아니, '브뢰트헨'이라고 하잖아요? '슈리페'가 아니라.
+> 아니, '브뢰트헨'이라고 하잖아? '슈리페'가 아니라.
 MARCO: Ich habe gar nichts über Brötchen gesagt.
 > 저 브뢰트헨 얘기는 한 적 없는데요.
 TOBI: Noch nich. Aber du wirst.
@@ -142,7 +142,7 @@ MARCO: «Wenn man sie lässt.» Was meinst du?
 > «내버려 두기만 하면»이라니, 무슨 뜻이에요?
 TOBI: Kiek mal hier. Vier Steigleitungen. Vorderhaus links, Vorderhaus rechts, Seitenflügel, Hinterhaus.
 = Guck mal hier. Vier Steigleitungen. Vorderhaus links, Vorderhaus rechts, Seitenflügel, Hinterhaus.
-> 여기 봐요. 수직 배관이 네 개. 앞채 왼쪽, 앞채 오른쪽, 옆채, 뒤채.
+> 여기 봐. 수직 배관이 네 개. 앞채 왼쪽, 앞채 오른쪽, 옆채, 뒤채.
 MARCO: Okay…
 > 네…
 TOBI: Und hier sind die Ventile. Vorderhaus rechts: offen. Die anderen drei: halb zu. Det is keen Zufall.
@@ -188,7 +188,7 @@ MARCO: Willkommen im Team, Tobi. Du wirst hier viel Spaß haben.
 # 장면 3 — EIN KALTER HEIZKÖRPER
 TOBI: Diensthandy. Wer ruft denn jetzt schon an? … Hausmeister Rehberg?
 = Diensthandy. Wer ruft denn jetzt schon an? … Hausmeister Rehberg?
-> 업무용 폰. 벌써 누가 전화하는 거야? … 관리인 레베르크입니다?
+> 업무용 폰. 벌써 누가 전화하는 거야? … 관리인 레베르크입니다.
 GISELA: Ein neuer Hausmeister? Endlich! Hier ist Hoffmann, Vorderhaus, zweiter Stock links. Meine Heizung ist kalt.
 > 새 관리인이에요? 드디어! 여기 호프만이에요, 앞채 2층 왼쪽. 우리 집 난방이 차가워요.
 TOBI: Ick komm sofort, Frau Hoffmann.
@@ -331,9 +331,9 @@ TOBI: «Hinterhaus erster Stock, Krüger. Status: verunsichert. Maßnahme: Mietr
 TOBI: Verunsichert. Die haben se verunsichert. Und det steht hier wie 'n Wetterbericht.
 = Verunsichert. Die haben sie verunsichert. Und das steht hier wie ein Wetterbericht.
 > 동요함. 저 사람들이 동요하게 만든 거지. 그런데 그게 일기예보처럼 적혀 있어.
-TOBI: «Vorderhaus erster Stock, Demir. Status: Gewerbe. Maßnahme: Gewerbemietvertrag nicht verlängern. Zielmonat: Juni.»
-= «Vorderhaus erster Stock, Demir. Status: Gewerbe. Maßnahme: Gewerbemietvertrag nicht verlängern. Zielmonat: Juni.»
-> «앞채 1층, 데미르. 상태: 상업 공간. 조치: 상가 임대 계약 연장 거부. 목표 월: 6월.»
+TOBI: «Vorderhaus Erdgeschoss, Demir. Status: Gewerbe. Maßnahme: Gewerbemietvertrag nicht verlängern. Zielmonat: Juni.»
+= «Vorderhaus Erdgeschoss, Demir. Status: Gewerbe. Maßnahme: Gewerbemietvertrag nicht verlängern. Zielmonat: Juni.»
+> «앞채 지상층, 데미르. 상태: 상업 공간. 조치: 상가 임대 계약 연장 거부. 목표 월: 6월.»
 TOBI: Der Kiosk. Die wollen den Kiosk ooch weg haben.
 = Der Kiosk. Die wollen den Kiosk auch weg haben.
 > 키오스크. 키오스크도 없애려는 거야.

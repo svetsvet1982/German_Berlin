@@ -8,16 +8,16 @@
 @cast SWETA | 스베타 모로소바 (42) · 기자, 디스인포 전문
 @cast HELENE | 헬레네 브란트 (59) · 편집장
 @cast LEON | 레온 피셔 (24) · 수습기자 (슈바벤 사투리)
-@cast GISELA | 기젤라 (71) · 1부의 세입자, 템펠호프 인근 거주
+@cast GISELA | 기젤라 (71) · 템펠호프 들판 옆에 사는 연금생활자 (베를린 사투리)
 @cast BORIS | 보리스 (29) · 개발 찬성 시민단체 활동가
 @cast NELE | 넬레 (26) · 개발 반대 시민단체 활동가
 @note ※ 템펠호프 들판(2014 주민투표로 개발 부결된 실제 장소)을 가상의 2027~28 재투표로 설정. 양극화·봇·네트워크 분석·증오(Hetze)를 다룹니다. 찬반 어느 쪽도 악이 아니라 '진심인 시민'이며, 진짜 악은 양쪽을 조종해 분열 자체로 이득 보는 세력임을 보여 줍니다. 등장 인물은 가상.
-@note ※ 표현 초점: der Volksentscheid · die Polarisierung · der Bot · die Netzwerkanalyse · die Hetze · das Freivs gegeneinander ausspielen
+@note ※ 표현 초점: der Volksentscheid · die Polarisierung · der Bot · die Netzwerkanalyse · die Hetze · gegeneinander ausspielen
 @next 4부 5화 «Hype & Hafen» — HH 에이전시의 실체. 전직 직원 레아가 익명으로 인터뷰한다.
 
 # 콜드 오픈 — ZWEI LAGER
-MIRA: Jan, schau dir das an. Der Volksentscheid über Tempelhof ist in drei Wochen. Und die sozialen Netzwerke kochen. Beide Seiten.
-> 얀, 이것 좀 봐요. 템펠호프 주민투표가 3주 남았어요. 그리고 소셜 미디어가 끓어요. 양쪽 다.
+MIRA: Jan, schau dir das an. Der Volksentscheid über Tempelhof ist in sechs Wochen. Und die sozialen Netzwerke kochen. Beide Seiten.
+> 얀, 이것 좀 봐요. 템펠호프 주민투표가 6주 남았어요. 그리고 소셜 미디어가 끓어요. 양쪽 다.
 JAN: Tempelhof. Das Feld aus Teil eins. Damals ging es um Wohnungen am Rand. Jetzt wird neu abgestimmt. Worüber genau?
 > 템펠호프. 1부의 그 들판. 그땐 가장자리 주택 얘기였지. 이제 다시 투표하네. 정확히 뭘 두고?
 MIRA: Ob am Rand des Feldes gebaut werden darf. Wohnungen, Schulen, ein Park in der Mitte. Vernünftige Leute streiten vernünftig darüber. Eigentlich.
@@ -30,8 +30,8 @@ SWETA: Das ist kein normaler Streit mehr. Normaler Streit sucht eine Lösung. Da
 > 이건 더는 평범한 다툼이 아니에요. 평범한 다툼은 해법을 찾아요. 이건 적을 찾죠. 그리고 적 찾기는 늘 그걸 조직하는 누군가가 있어요.
 JAN: Du denkst, jemand heizt beide Seiten an. Nicht für eine Seite. Sondern für den Streit selbst.
 > 누가 양쪽을 다 부추긴다고 생각하는구나. 한쪽을 위해서가 아니라. 다툼 자체를 위해서.
-SWETA: Genau das denke ich. Und wenn ich recht habe, dann ist das kein Zufall drei Wochen vor der Abstimmung. Und drei Wochen nach dem Doppelgänger gegen uns.
-> 바로 그렇게 생각해요. 그리고 제가 맞으면, 투표 3주 전이 우연이 아니에요. 그리고 우리에 대한 도플갱어 3주 뒤도요.
+SWETA: Genau das denke ich. Und wenn ich recht habe, dann ist das kein Zufall sechs Wochen vor der Abstimmung. Und ausgerechnet jetzt, wo der Doppelgänger gegen uns läuft.
+> 바로 그렇게 생각해요. 그리고 제가 맞으면, 투표 6주 전이 우연이 아니에요. 그리고 하필 우리에 대한 도플갱어가 도는 지금인 것도요.
 JAN: Dann ist Tempelhof vielleicht nicht nur ein zweiter Fall. Vielleicht ist es derselbe Fall. Mira, zeig mir die Netzwerke. Beide Lager, nebeneinander.
 > 그럼 템펠호프는 두 번째 사건이 아닐지도 몰라. 어쩌면 같은 사건이지. 미라, 네트워크를 보여 줘. 양쪽 진영, 나란히.
 LEON: Und wenn es nur ein normaler, heftiger Streit ist? Tempelhof erhitzt die Leute seit Jahren. Vielleicht ist es diesmal einfach besonders emotional.
@@ -66,7 +66,7 @@ SWETA: Weil der Streit das Produkt ist, Leon. Nicht das Ergebnis. Solange gestri
 > 다툼이 제품이니까, 레온. 결과가 아니라. 다투는 동안 사업이 돌아가요. 끝난 다툼은 잃은 고객이죠.
 JAN: Ein beendeter Streit ist ein verlorener Kunde. Das ist der kälteste Satz, den ich seit Langem gehört habe. Und wahrscheinlich der wahrste über dieses Geschäft.
 > 끝난 다툼은 잃은 고객. 오랜만에 들은 가장 차가운 문장이야. 그리고 이 사업에 대해 아마 가장 참된 문장이고.
-MIRA: Und deshalb enden diese Streits nie von selbst. Sobald die Leute müde werden und sich annähern, kommt eine neue Provokation. Immer genau dann. Ich kann die Spitzen im Graph zeigen.
+MIRA: Und deshalb enden diese Streitigkeiten nie von selbst. Sobald die Leute müde werden und sich annähern, kommt eine neue Provokation. Immer genau dann. Ich kann die Spitzen im Graph zeigen.
 > 그래서 이 다툼은 저절로 안 끝나요. 사람들이 지쳐 가까워지려 하면 새 도발이 와요. 늘 바로 그때. 그래프의 뾰족한 봉우리를 보여 줄 수 있어요.
 JAN: Zeig sie später. Erst will ich die echten Menschen treffen. Einen von jeder Seite. Bevor ich über die Maschine schreibe, muss ich die verstehen, die sie benutzt.
 > 나중에 보여 줘. 먼저 진짜 사람을 만나고 싶어. 양쪽에서 한 명씩. 기계에 대해 쓰기 전에, 기계가 이용하는 사람들을 이해해야 해.
@@ -84,8 +84,8 @@ LEON: Und diese vierzig?
 > 그럼 이 마흔은?
 MIRA: Posten im Durchschnitt zweihundert Mal am Tag. Zweihundert. Kein Mensch tippt zweihundert wütende Kommentare am Tag und geht dann arbeiten.
 > 하루 평균 이백 번 올려요. 이백. 하루에 분노한 댓글 이백 개를 치고 출근하는 사람은 없어요.
-JAN: Zweihundert am Tag, an sieben Tagen, ohne Pause. Das ist keine Überzeugung. Das ist eine Schicht. Jemand bezahlt für diese Schicht.
-> 하루 이백, 이레 내내, 쉬지 않고. 그건 신념이 아니야. 교대 근무야. 누가 이 교대 근무 값을 내.
+JAN: Zweihundert am Tag, jeden Werktag, ohne Pause. Das ist keine Überzeugung. Das ist eine Schicht. Jemand bezahlt für diese Schicht.
+> 하루 이백, 평일마다, 쉬지 않고. 그건 신념이 아니야. 교대 근무야. 누가 이 교대 근무 값을 내.
 SWETA: Und manchmal machen sie Fehler. Schau, hier: Ein Konto schreibt um 11 Uhr «Als besorgte Mutter...» und um 11 Uhr 03 «Als Bauarbeiter seit 20 Jahren...». Dieselbe Person. Zwei Masken, drei Minuten.
 > 그리고 가끔 실수해요. 봐요, 여기. 한 계정이 11시에 «걱정하는 엄마로서...» 11시 3분에 «20년 된 건설노동자로서...»라고 써요. 같은 사람. 가면 둘, 3분 사이.
 JAN: Eine Mutter und ein Bauarbeiter in drei Minuten. Das ist der Moment, in dem die Maske verrutscht. Genau danach suchen wir. Mira, sammle jeden solchen Ausrutscher.
@@ -133,8 +133,8 @@ GISELA: Herr Kowalczyk! Schön, dass Se ma vorbeikommen. Setzen Se sich. Kaffee?
 > 코발치크 씨! 들러 줘서 반가워요. 앉아요. 커피? 과자도 있어요, 진짜 맛있는 거.
 JAN: Danke, Frau Gisela. Gern einen Kaffee. Ich wollte Sie etwas fragen. Über die Abstimmung. Sie wohnen ja direkt am Feld.
 > 고마워요, 기젤라 씨. 커피 좋아요. 뭘 좀 물으려고요. 투표에 대해서요. 들판 바로 옆에 사시잖아요.
-GISELA: Ach, die Abstimmung. Weeßte, früher ham wa uns am Gartenzaun unterhalten, ob gebaut wird oder nich. Jetzt schrein se sich im Internet an.
-= Ach, die Abstimmung. Weißt du, früher haben wir uns am Gartenzaun unterhalten, ob gebaut wird oder nicht. Jetzt schreien sie sich im Internet an.
+GISELA: Ach, die Abstimmung. Wissen Se, früher ham wa uns am Gartenzaun unterhalten, ob gebaut wird oder nich. Jetzt schrein se sich im Internet an.
+= Ach, die Abstimmung. Wissen Sie, früher haben wir uns am Gartenzaun unterhalten, ob gebaut wird oder nicht. Jetzt schreien sie sich im Internet an.
 > 아, 그 투표. 있잖아요, 예전엔 정원 울타리에서 건축할지 말지 얘기했어요. 이제 인터넷에서 서로 소리 질러요.
 JAN: Und Sie? Was denken Sie über das Bauen am Feldrand?
 > 그럼 당신은요? 들판 가장자리 건축에 대해 어떻게 생각하세요?
@@ -143,8 +143,8 @@ GISELA: Ehrlich? Ick bin hin- und hergerissen. Mein Enkel findet keene Wohnung. 
 > 솔직히? 이랬다저랬다 해요. 손주가 집을 못 구해요. 그럼 건축에 찬성이죠. 근데 그 들판, 그건 우리 공기, 우리 하늘이에요. 그럼 반대고요.
 JAN: Also sind Sie nicht einfach dafür oder dagegen. Sie sehen beide Seiten.
 > 그럼 단순히 찬성도 반대도 아니네요. 양쪽을 다 보시는군요.
-GISELA: Und weeßte, wat det Schlimme is? Online darf ick det nich sagen. Hab ick ma probiert. «Ick seh beide Seiten», hab ick jeschrieben. Da ham mir beide anjejriffen.
-= Und weißt du, was das Schlimme ist? Online darf ich das nicht sagen. Habe ich mal probiert. «Ich sehe beide Seiten», habe ich geschrieben. Da haben mich beide angegriffen.
+GISELA: Und wissen Se, wat det Schlimme is? Online darf ick det nich sagen. Hab ick ma probiert. «Ick seh beide Seiten», hab ick jeschrieben. Da ham mir beide anjejriffen.
+= Und wissen Sie, was das Schlimme ist? Online darf ich das nicht sagen. Habe ich mal probiert. «Ich sehe beide Seiten», habe ich geschrieben. Da haben mich beide angegriffen.
 > 근데 뭐가 나쁜지 알아요? 온라인에선 그 말을 하면 안 돼요. 한번 해 봤어요. «난 양쪽을 다 본다»고 썼죠. 그랬더니 양쪽이 다 날 공격했어요.
 JAN: Beide Seiten haben Sie angegriffen? Für denselben Satz?
 > 양쪽이 다 공격했다고요? 같은 문장 때문에?
@@ -161,8 +161,8 @@ GISELA: Natürlich seh ick beide Seiten! Ick bin doch keen Computer. Im echten L
 > 당연히 양쪽을 보죠! 내가 컴퓨터도 아니고. 진짜 삶에선 거의 모든 게 흑 아니면 백이 아니에요. 인터넷 사람들만 그걸 더는 모르죠.
 JAN: Frau Gisela, Sie haben gerade das Klügste gesagt, was ich zu diesem Thema gehört habe. Darf ich das zitieren? Ohne Ihren Namen, wenn Sie wollen.
 > 기젤라 씨, 방금 이 주제에 대해 제가 들은 가장 현명한 말을 하셨어요. 인용해도 될까요? 원하시면 이름 없이요.
-GISELA: Mit Namen, Jungchen! Ick steh dazu. Gisela, einundsiebzig, wohnt am Feld und denkt noch selba. Schreib det ruhig so.
-= Mit Namen, Jungchen! Ich stehe dazu. Gisela, einundsiebzig, wohnt am Feld und denkt noch selbst. Schreib das ruhig so.
+GISELA: Mit Namen, Jungchen! Ick steh dazu. Gisela, einundsiebzig, wohnt am Feld und denkt noch selba. Schreiben Se det ruhig so.
+= Mit Namen, Jungchen! Ich stehe dazu. Gisela, einundsiebzig, wohnt am Feld und denkt noch selbst. Schreiben Sie das ruhig so.
 > 이름 넣어서요, 젊은이! 난 책임져요. 기젤라, 일흔하나, 들판 옆에 살고 아직 스스로 생각함. 그렇게 쓰세요.
 JAN: Darf ich Sie noch etwas fragen? Bekommen Sie auch diese wütenden Nachrichten? Auf dem Handy, meine ich.
 > 하나 더 물어도 될까요? 당신도 그런 분노한 메시지를 받으세요? 휴대폰으로요.
@@ -176,8 +176,8 @@ GISELA: Ick mach det Ding aus und jeh raus aufs Feld. Da steht keen Kommentar. D
 > 그 물건을 끄고 들판으로 나가요. 거긴 댓글이 없어요. 종달새가 날죠. 걔들은 안 싸워요, 노래해요. 그게 진정돼요.
 SWETA: Frau Gisela, Sie haben gerade in einem Satz beschrieben, was Millionen verlernt haben. Den Bildschirm ausmachen und das echte Feld ansehen.
 > 기젤라 씨, 방금 한 문장으로 수백만이 잊어버린 걸 말씀하셨어요. 화면을 끄고 진짜 들판을 보는 것.
-GISELA: Na, dafür bin ick ja alt. Ick hab det Feld, bevor et Internet jab. Und ick werd et noch haben, wenn der janze Online-Krach vorbei is.
-= Na, dafür bin ich ja alt. Ich habe das Feld, bevor es Internet gab. Und ich werde es noch haben, wenn der ganze Online-Krach vorbei ist.
+GISELA: Na, dafür bin ick ja alt. Ick hatte det Feld schon, bevor et Internet jab. Und ick werd et noch haben, wenn der janze Online-Krach vorbei is.
+= Na, dafür bin ich ja alt. Ich hatte das Feld schon, bevor es Internet gab. Und ich werde es noch haben, wenn der ganze Online-Krach vorbei ist.
 > 뭐, 그러라고 내가 나이 든 거죠. 인터넷 생기기 전부터 그 들판이 있었어요. 그리고 그 온라인 소란이 다 지나가도 여전히 있을 거고요.
 
 # 장면 4 — DIE ZWEI AKTIVISTEN
@@ -201,16 +201,16 @@ MIRA: Ihre treuesten Unterstützer posten montags bis freitags, neun bis siebzeh
 > 당신의 가장 충성스러운 지지자들은 월요일부터 금요일, 9시부터 17시에 올려요. 주말엔 침묵하고요. 자기 고향을 위해 근무 시간에만 싸우는 사람이 있어요?
 BORIS: Nein. Wer das ernst meint, schreibt abends, nachts, am Wochenende. So wie ich. Ich poste meistens nach der Schicht im Krankenhaus.
 > 아니요. 진심인 사람은 저녁에, 밤에, 주말에 써요. 저처럼. 전 보통 병원 교대 근무 끝나고 올려요.
-SWETA: Nein, Herr Boris. Die kämpfen nicht mit Ihnen. Die benutzen Sie. Und auf der anderen Straßenseite benutzen sie Nele genauso. Mit denselben Worten, nur umgedreht.
-> 아니에요, 보리스 씨. 그들은 당신과 싸우는 게 아니에요. 당신을 이용해요. 그리고 길 건너편에선 넬레를 똑같이 이용하죠. 같은 말로, 뒤집어서만.
+SWETA: Sehen Sie, Herr Boris. Die kämpfen nicht mit Ihnen. Die benutzen Sie. Und auf der anderen Straßenseite benutzen sie Nele genauso. Mit denselben Worten, nur umgedreht.
+> 보세요, 보리스 씨. 그들은 당신과 싸우는 게 아니에요. 당신을 이용해요. 그리고 길 건너편에선 넬레를 똑같이 이용하죠. 같은 말로, 뒤집어서만.
 NELE: Moment, ihr habt mit Boris geredet? Der Mann hetzt seit Wochen gegen uns. Er nennt uns Fortschrittsfeinde.
 > 잠깐, 보리스랑 얘기했어요? 저 사람 몇 주째 우릴 선동해요. 우릴 진보의 적이라고 불러요.
 JAN: Und Boris sagt, Sie nennen ihn Betonmafia. Haben Sie das je gesagt, Frau Nele? Mit diesen Worten?
 > 그리고 보리스는 당신이 자길 콘크리트 마피아라고 부른댔어요. 그런 말 한 적 있어요, 넬레 씨? 그 말로?
 NELE: Nein. Nie. Ich habe nie «Betonmafia» geschrieben. Das klingt nicht mal nach mir. Woher kommt das?
 > 아니요. 결코. «콘크리트 마피아»라고 쓴 적 없어요. 저답지도 않은 말이에요. 그게 어디서 왔죠?
-MIRA: Von einem Konto, das vorgibt, zu Ihrer Gruppe zu gehören. «Nele_TeamFeld». Mit einem f mehr als Ihr echtes Konto. Ein Klon. Wie bei uns.
-> 당신 그룹 소속인 척하는 계정한테서요. «Nele_TeamFeld». 당신 진짜 계정보다 f가 하나 많아요. 복제예요. 우리 때처럼.
+MIRA: Von einem Konto, das vorgibt, zu Ihrer Gruppe zu gehören. «Nele_TeamFfeld». Mit einem f mehr als Ihr echtes Konto. Ein Klon. Wie bei uns.
+> 당신 그룹 소속인 척하는 계정한테서요. «Nele_TeamFfeld». 당신 진짜 계정보다 f가 하나 많아요. 복제예요. 우리 때처럼.
 NELE: Jemand hat ein Konto gemacht, das aussieht wie ich, und schreibt in meinem Namen «Betonmafia»? Und Boris glaubt, das sei ich?
 > 누가 저처럼 보이는 계정을 만들어서 제 이름으로 «콘크리트 마피아»라고 쓰고요? 그리고 보리스는 그게 저라고 믿고요?
 SWETA: Genau so funktioniert es. Sie bekommen nicht nur ein falsches Bild von Boris. Boris bekommt ein falsches Bild von Ihnen. Beide hassen eine Erfindung.
@@ -271,7 +271,7 @@ SWETA: Es ist nicht krank. Es ist Arbeit. Für die ist das ein Job. Sie stehen m
 > 병적인 게 아니에요. 일이에요. 그들한텐 직업이죠. 아침에 일어나 도시를 쪼개요. 여덟 시간. 그리고 퇴근하죠.
 BORIS: Und ich habe denen geglaubt. Ich habe Nele gehasst, weil ein Konto mir gesagt hat, ich soll sie hassen. Mir wird schlecht.
 > 그리고 전 그들을 믿었어요. 넬레를 증오했어요, 어떤 계정이 증오하라고 해서. 속이 안 좋네요.
-JAN: Sie sollen sich nicht schlecht fühlen, Herr Boris. Sie sollen sich wehren. Und die beste Wehr ist genau das hier: Sie und Nele, an einem Tisch, ohne die Konten.
+JAN: Sie sollen sich nicht schlecht fühlen, Herr Boris. Sie sollen sich wehren. Und die beste Gegenwehr ist genau das hier: Sie und Nele, an einem Tisch, ohne die Konten.
 > 속상해하실 것 없어요, 보리스 씨. 맞서 싸우세요. 그리고 최선의 방어가 바로 이거예요. 당신과 넬레가, 한 탁자에, 계정들 없이.
 NELE: Können wir das öffentlich machen? Ein Foto von uns beiden. «Wir streiten über das Feld. Aber wir hassen uns nicht. Und wir lassen uns nicht hetzen.»
 > 이걸 공개할 수 있어요? 우리 둘 사진. «우린 들판을 두고 다툰다. 근데 서로 증오하진 않는다. 그리고 선동당하지 않는다.»
@@ -283,7 +283,7 @@ SWETA: Das werden sie, Leon. Garantiert. Und genau das wird der Beweis sein. Wen
 > 그럴 거야, 레온. 틀림없이. 그리고 바로 그게 증거가 될 거야. 화해하는 두 시민 사진이 악플 폭풍을 일으키면 다들 물어. 왜 이게 누군가를 그렇게 거슬리게 하지?
 NELE: Also soll der Angriff auf unser Foto ruhig kommen. Er beweist nur, dass wir etwas Richtiges tun.
 > 그럼 우리 사진에 대한 공격이 얼마든지 오라죠. 우리가 옳은 걸 한다는 걸 증명할 뿐이니까요.
-BORIS: Ich habe keine Angst mehr vor den Kommentaren. Vorhin dachte ich, Tausende hassen mich. Jetzt weiß ich, es sind vierzig Konten und ein paar Verwirrte wie ich es war.
+BORIS: Ich habe keine Angst mehr vor den Kommentaren. Vorhin dachte ich, Tausende hassen mich. Jetzt weiß ich, es sind vierzig Konten und ein paar Verwirrte, wie ich einer war.
 > 전 더는 댓글이 안 무서워요. 아까는 수천 명이 절 증오한다고 생각했어요. 이제 계정 40개랑 저처럼 헷갈린 몇 명뿐인 걸 알아요.
 JAN: Das ist die wichtigste Erkenntnis von heute, Herr Boris. Die Wut im Netz sieht riesig aus. Aber oft ist sie nur laut, nicht groß. Laut und groß sind nicht dasselbe.
 > 그게 오늘의 가장 중요한 깨달음이에요, 보리스 씨. 인터넷의 분노는 거대해 보여요. 근데 흔히 클 뿐이지 많은 게 아니에요. 큰 소리와 많은 수는 같지 않아요.
@@ -319,14 +319,14 @@ SWETA: Genau das müssen wir herausfinden. Und das geht nur von innen. Wer bei H
 > 바로 그걸 알아내야 해요. 그리고 그건 안에서만 가능해요. HH에서 일감을 관리하는 사람은 하나인지 둘인지 알아요. 그 답이 레발러 거리에 있어요.
 LEON: Aber jemand muss doch beide Seiten bezahlen. Zwei Kampagnen kosten doppelt. Wer hat ein Interesse, dass überhaupt nur gestritten wird?
 > 근데 누가 양쪽을 다 돈 내야 하잖아요. 캠페인 둘이면 두 배 들어요. 애초에 다투기만 하는 데 누가 이해관계가 있어요?
-LEON: Aber jemand muss doch beide Seiten bezahlen. Zwei Kampagnen kosten doppelt. Wer hat ein Interesse, dass überhaupt nur gestritten wird?
-> 근데 누가 양쪽을 다 돈 내야 하잖아요. 캠페인 둘이면 두 배 들어요. 애초에 다투기만 하는 데 누가 이해관계가 있어요?
+SWETA: Das ist die richtige Frage, Leon. Wer für beide Seiten zahlt, will nicht, dass eine gewinnt. Er will, dass es nie aufhört.
+> 옳은 질문이야, 레온. 양쪽에 다 돈 내는 자는 한쪽이 이기길 원하지 않아. 절대 안 끝나길 원하지.
 JAN: Das, Leon, ist die Frage, die uns zu HH führt. Und durch HH hindurch zu dem, der dahintersteht. Wir gehen nach Friedrichshain. In die Revaler Straße.
 > 그게, 레온, 우릴 HH로 이끄는 질문이야. 그리고 HH를 지나 그 배후로. 우린 프리드리히스하인으로 가. 레발러 거리로.
 HELENE: Aber nicht mit Gewalt durch die Tür. Wir brauchen jemanden von innen. Sweta hatte recht. Diesmal müssen wir hinein. In die Fabrik selbst.
 > 근데 문을 부수고 들어가는 게 아니에요. 안에서 도와줄 사람이 필요해요. 스베타가 맞았어요. 이번엔 안으로 들어가야 해요. 공장 자체로.
-JAN: Sweta, bevor wir das auch nur erwägen: Das ist gefährlicher als alles bisher. Bei HH sitzen Leute, die Marta kennt. Leute, die aus deiner alten Welt stammen könnten.
-> 스베타, 그걸 고려하기도 전에. 이건 지금까지보다 위험해. HH엔 마르타가 아는 사람들이 앉아 있어. 네 옛 세계 출신일 수 있는 사람들.
+JAN: Sweta, bevor wir das auch nur erwägen: Das ist gefährlicher als alles bisher. Bei HH sitzen vielleicht genau die Leute, vor denen Marta gewarnt hat. Leute, die aus deiner alten Welt stammen könnten.
+> 스베타, 그걸 고려하기도 전에. 이건 지금까지보다 위험해. HH엔 어쩌면 마르타가 경고한 바로 그 사람들이 앉아 있어. 네 옛 세계 출신일 수 있는 사람들.
 SWETA: Das weiß ich, Jan. Und genau deshalb bin ich die Einzige, die es kann. Ich kenne ihre Sprache, ihre Codes, ihre Art zu denken. Jemand anderes würde in einer Stunde auffliegen.
 > 알아요, 얀. 그래서 바로 제가 유일하게 할 수 있는 사람이에요. 전 그들의 언어, 암호, 사고방식을 알아요. 다른 사람은 한 시간 만에 들통날 거예요.
 JAN: Und wenn jemand dort dich von früher erkennt?

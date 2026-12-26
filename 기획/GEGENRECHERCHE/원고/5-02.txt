@@ -69,7 +69,7 @@ ELKE: Horst, eene Frage. Wer kommt sonst morgens zu dir? Von Sonnenhof?
 = Horst, eine Frage. Wer kommt sonst morgens zu dir? Von Sonnenhof?
 > 호르스트, 하나만. 평소에 아침에 누가 와? 조넨호프에서?
 HORST: Mal 'ne Junge. Mal keener. Die Junge war nett. Spricht kaum Deutsch. Hat mir jezeigt, wie man unterschreibt. Uff so 'nem Blatt. Für die janze Woche.
-= Mal eine Junge. Mal keiner. Die Junge war nett. Spricht kaum Deutsch. Hat mir gezeigt, wie man unterschreibt. Auf so einem Blatt. Für die ganze Woche.
+= Mal eine junge Frau. Mal keiner. Die junge Frau war nett. Sie spricht kaum Deutsch. Hat mir gezeigt, wie man unterschreibt. Auf so einem Blatt. Für die ganze Woche.
 > 가끔 젊은 여자. 가끔 아무도. 그 젊은 여잔 친절했어. 독일어는 거의 못 하고. 서명하는 법을 알려 줬어. 그런 종이에. 한 주 치를 통째로.
 LEON: Für die ganze Woche? Im Voraus?
 > 한 주 치요? 미리요?
@@ -123,9 +123,9 @@ HORST: Weil du ehrlich kuckst. Dit is beim Skat 'n Nachteil. Im Leben nich.
 = Weil du ehrlich guckst. Das ist beim Skat ein Nachteil. Im Leben nicht.
 > 네가 정직하게 쳐다보니까. 스카트에선 약점이지. 인생에선 아니고.
 
-# 장면 2 — DER STATIONSARZT
+# 장면 2 — DER CHEFARZT
 ROTH: Sie sind der Journalist? Elke hat Sie angekündigt. Ich bin Dr. Roth, ich leite die Notaufnahme. Ich sage Ihnen gleich: Über Patienten sage ich nichts. Schweigepflicht.
-> 기자세요? 엘케가 말했어요. 응급실 과장 로트예요. 미리 말씀드리죠. 환자에 대해선 아무 말도 안 해요. 비밀유지 의무.
+> 기자세요? 엘케한테 얘기 들었어요. 응급실 과장 로트예요. 미리 말씀드리죠. 환자에 대해선 아무 말도 안 해요. 비밀유지 의무.
 JAN: Das verstehe ich. Ich frage nicht nach Patienten. Ich frage nach Ihrer Notaufnahme.
 > 이해해요. 환자에 대해 묻는 게 아니에요. 응급실에 대해 묻는 거예요.
 ROTH: Meine Notaufnahme ist voll. Seit Monaten. Wir hatten letzte Nacht vierzehn Patienten auf dem Flur.
@@ -308,8 +308,8 @@ AYLIN: Und wenn Pflege Plus herausfindet, dass die Liste von mir kommt?
 > 그런데 Pflege Plus가 목록이 저한테서 나온 걸 알아내면요?
 KATRIN: Dann rufen Sie mich an. Tag und Nacht. Und Ihr Krankenhaus darf Sie dafür nicht benachteiligen. Das steht im Gesetz.
 > 그럼 저한테 전화하세요. 밤낮 상관없이. 그리고 병원은 그걸로 당신한테 불이익을 줄 수 없어요. 법에 있어요.
-AYLIN: Gut. Dann schlafe ich jetzt. Sechs Stunden. Das ist Luxus.
-> 좋아요. 그럼 이제 잘게요. 여섯 시간. 사치죠.
+AYLIN: Gut. Dann schlafe ich jetzt. Vier Stunden. Für mich ist das Luxus.
+> 좋아요. 그럼 이제 잘게요. 네 시간. 저한텐 사치예요.
 
 # 엔딩 — EIN ZETTEL IN DER SUPPENSCHÜSSEL
 ELKE: Jan. Aylin is weg. Aber sie hat wat unter ihre Schüssel jelecht.
@@ -353,7 +353,7 @@ ELKE: Den Kaffee zahl ick. Ick bin keene Journalistin.
 = Den Kaffee zahle ich. Ich bin keine Journalistin.
 > 커피는 내가 사. 난 기자가 아니니까.
 JAN: Elke, du bist die beste Rechercheurin in diesem Kiez. Nur ohne Ausweis.
-> 엘케, 당신은 이 동네 최고의 취재원이에요. 기자증만 없을 뿐.
+> 엘케, 당신은 이 동네 최고의 취재 기자예요. 기자증만 없을 뿐.
 ELKE: Und ohne Jehalt. Prost.
 = Und ohne Gehalt. Prost.
 > 그리고 월급도 없고. 건배.

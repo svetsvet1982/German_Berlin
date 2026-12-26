@@ -33,7 +33,7 @@ OKAFOR: Der Kanal ist seit vier Tagen still. Keine neuen Aufträge. Keine Nachri
 JAN: Weg heißt nicht vorbei.
 > 사라졌다는 게 끝났다는 건 아니죠.
 OKAFOR: Nein. Weg heißt: Er baut woanders einen neuen Rahmen. Aber nicht für Sie. Für Sie ist er jetzt zu teuer.
-> 아니죠. 사라졌다는 건: 다른 데서 새 액자를 짓는다는 거예요. 근데 당신을 위한 건 아니에요. 당신은 이제 그한테 너무 비싸요.
+> 아니죠. 사라졌다는 건: 다른 데서 새 액자를 짓는다는 거예요. 근데 코발치크 씨를 위한 건 아니에요. 코발치크 씨는 이제 그한테 너무 비싸요.
 JAN: Und der Reiher?
 > 그럼 왜가리는요?
 OKAFOR: Ist heute früh weggeflogen. Richtung Süden. Ich habe es gesehen.
@@ -53,7 +53,7 @@ JAN: Fragen Sie.
 OKAFOR: Siebenundvierzig Seiten. In drei Wochen. Ich habe Sie jeden Morgen um sechs schreiben gehört. Warum so viel?
 > 47쪽. 3주 만에. 매일 아침 6시에 쓰시는 소리를 들었어요. 왜 그렇게 많이요?
 JAN: Weil die Angst mein Lektor war. Ihr Satz. Von Ihrem anderen Journalisten. Sie hat alles gestrichen, was nicht wahr genug war. Übrig geblieben sind siebenundvierzig Seiten.
-> 두려움이 내 편집자였으니까요. 당신 문장. 당신의 다른 기자가 한. 충분히 진실하지 않은 건 다 지웠어요. 남은 게 47쪽이에요.
+> 두려움이 내 편집자였으니까요. 오카포르 씨 문장. 오카포르 씨가 지켰던 다른 기자가 한. 충분히 진실하지 않은 건 다 지웠어요. 남은 게 47쪽이에요.
 OKAFOR: Und was steht darin?
 > 거기 뭐가 있어요?
 JAN: Alles, was wir über Grunewald wissen. Und alles, was wir nicht wissen. Das zweite ist länger.
@@ -63,7 +63,7 @@ OKAFOR: Das ist bei meinen Akten auch so. Immer.
 JAN: Werden Sie mich vermissen?
 > 제가 그리우실 거예요?
 OKAFOR: Ich werde Ihren Reiher vermissen. Sie werde ich weiter bewachen. Stufe zwei heißt: Ich bin noch da. Nur weiter weg.
-> 왜가리가 그리울 거예요. 당신은 계속 지킬 거고요. 2단계는: 아직 있다는 뜻이에요. 조금 더 멀리서.
+> 왜가리가 그리울 거예요. 코발치크 씨는 계속 지킬 거고요. 2단계는: 아직 있다는 뜻이에요. 조금 더 멀리서.
 
 # 장면 1 — DAS JUGENDGERICHT
 OSTERMANN: Dennis' Verfahren ist heute. Jugendgericht. Nicht öffentlich. Aber ihr dürft im Flur warten. Kevin hat darum gebeten.
@@ -74,7 +74,7 @@ KEVIN: Er hat Angst. Er hat jesacht, er kriegt keen Wort raus.
 TOBI: Hat er 'nen Anwalt?
 = Hat er einen Anwalt?
 > 변호사 있어?
-OSTERMANN: Mich. Seit letzter Woche. Kevin hat gefragt, ob ich auch Dennis vertrete. Pro bono. Ich habe ja gesagt.
+OSTERMANN: Mich. Seit letzter Woche. Kevin hat gefragt, ob ich auch Dennis vertrete. Pro bono. Ich habe Ja gesagt.
 > 저요. 지난주부터. 케빈이 데니스도 맡아 줄 수 있냐고 물었어요. 무료로. 그러겠다고 했어요.
 TOBI: Warum?
 > 왜요?
@@ -205,8 +205,8 @@ SWETA: Er hat seine Sprache geändert. Wegen unseres Artikels.
 DANA: Wegen deines Kapitels. Du hast seinen Baukasten verbrannt.
 > 네 장 때문이야. 네가 그의 조립 세트를 불태웠어.
 
-# 장면 4 — ZWANZIGSECHZEHN
-JAN: Und dann gibt es noch eine Farbe, die nicht auf der Wand ist. Schwarz. Zwanzigsechzehn.
+# 장면 4 — ZWEITAUSENDSECHZEHN
+JAN: Und dann gibt es noch eine Farbe, die nicht auf der Wand ist. Schwarz. Zweitausendsechzehn.
 > 그리고 벽에 없는 색이 하나 더 있어. 검정. 2016년.
 HELENE: Marek.
 > 마렉.
@@ -215,24 +215,24 @@ JAN: Ich habe in Brandenburg mein altes Notizbuch gelesen. Von damals. Tobi hat 
 TOBI: Weil die nich unter Betten kieken. Die kieken in Schubladen. Profis sind manchmal zu professionell.
 = Weil die nicht unter Betten gucken. Die gucken in Schubladen. Profis sind manchmal zu professionell.
 > 걔들은 침대 밑은 안 보니까. 서랍만 봐. 프로들이 가끔 너무 프로페셔널하지.
-JAN: Am vierten Mai zwanzigsechzehn hat Marek mir etwas erzählt, das ich damals nicht verstanden habe. Ich habe es aufgeschrieben, aber nie benutzt. Hier: «M. sagt: Zweimal kamen Herren in einem dunklen Wagen auf die Baustelle. Nicht vom Bund. Nicht von der Baufirma. Der Polier hat sie ‹die Herren aus Grunewald› genannt. Sie haben sich die Gerüste angesehen. Und die Listen der Arbeiter.»
+JAN: Am vierten Mai zweitausendsechzehn hat Marek mir etwas erzählt, das ich damals nicht verstanden habe. Ich habe es aufgeschrieben, aber nie benutzt. Hier: «M. sagt: Zweimal kamen Herren in einem dunklen Wagen auf die Baustelle. Nicht vom Bund. Nicht von der Baufirma. Der Polier hat sie ‹die Herren aus Grunewald› genannt. Sie haben sich die Gerüste angesehen. Und die Listen der Arbeiter.»
 > 2016년 5월 4일, 마렉이 그때 내가 이해 못 한 얘기를 해 줬어. 적어 뒀는데 한 번도 안 썼어. 여기. «M.이 말하길: 두 번 어두운 차를 탄 신사들이 공사장에 왔다. 연방 쪽도 아니고. 건설사 쪽도 아니고. 현장 반장이 그들을 ‹그루네발트에서 온 신사들›이라고 불렀다. 그들은 비계를 둘러봤다. 그리고 노동자 명단을.»
 SWETA: Die Listen der Arbeiter.
 > 노동자 명단.
-JAN: Und drei Wochen später ist Marek vom Gerüst gefallen. Und ich habe zehn Jahre geglaubt, es war meine Schuld. Weil mein Artikel ihn verraten hat.
-> 그리고 3주 뒤 마렉은 비계에서 떨어졌어. 그리고 난 10년 동안 그게 내 탓이라고 믿었어. 내 기사가 그를 노출시켰으니까.
+JAN: Und drei Wochen später ist Marek vom Gerüst gefallen. Und ich habe zwölf Jahre geglaubt, es war meine Schuld. Weil mein Artikel ihn verraten hat.
+> 그리고 3주 뒤 마렉은 비계에서 떨어졌어. 그리고 난 12년 동안 그게 내 탓이라고 믿었어. 내 기사가 그를 노출시켰으니까.
 HELENE: Und jetzt?
 > 그럼 지금은?
 JAN: Jetzt weiß ich nicht mehr, was ich glauben soll. Nur, dass «Herren aus Grunewald» sich die Liste angesehen haben, auf der Mareks Name stand. Drei Wochen bevor mein Artikel erschienen ist.
 > 지금은 뭘 믿어야 할지 모르겠어. 그냥 «그루네발트에서 온 신사들»이 마렉 이름이 있는 명단을 봤다는 것만 알아. 내 기사가 나오기 3주 전에.
-KATRIN: Das ist schwarz, Jan. Nicht rot. Nicht gelb. Schwarz. Eine Notiz, zehn Jahre alt, ein Zitat eines Toten über einen Polier. Das ist kein Beleg. Aber es ist eine Frage.
-> 그건 검정이야, 얀. 빨강도 노랑도 아니고. 검정. 10년 된 메모, 죽은 사람이 한 현장 반장에 대한 인용. 그건 증거가 아니야. 근데 질문이지.
+KATRIN: Das ist schwarz, Jan. Nicht rot. Nicht gelb. Schwarz. Eine Notiz, zwölf Jahre alt, ein Zitat eines Toten über einen Polier. Das ist kein Beleg. Aber es ist eine Frage.
+> 그건 검정이야, 얀. 빨강도 노랑도 아니고. 검정. 12년 된 메모, 죽은 사람이 한 현장 반장에 대한 인용. 그건 증거가 아니야. 근데 질문이지.
 JAN: Die wichtigste Frage meines Lebens.
 > 내 인생에서 가장 중요한 질문.
 
 # 장면 5 — WEBER KOMMT
 WEBER: Frau Brandt. Herr Kowalczyk. Ich habe den Artikel gelesen. «500 Euro.» Und ich habe gelesen, dass jemand bei einem Abendessen in Grunewald erzählt hat, wie Sie sitzen. Jemand aus unserem Stiftungsrat.
-> 브란트 씨. 코발치크 씨. 기사 읽었어요. «500유로.» 그리고 그루네발트 저녁 식사 자리에서 누가 당신이 어떻게 앉는지 얘기했다는 것도 읽었어요. 우리 이사회의 누군가가.
+> 브란트 씨. 코발치크 씨. 기사 읽었어요. «500유로.» 그리고 그루네발트 저녁 식사 자리에서 누가 코발치크 씨가 어떻게 앉는지 얘기했다는 것도 읽었어요. 우리 이사회의 누군가가.
 HELENE: Das steht nicht im Artikel.
 > 그건 기사에 없어요.
 WEBER: Nein. Aber Herr Kowalczyk hat es mir am Telefon gesagt. Vor einer Woche. Und ich habe seitdem nicht geschlafen. Ich habe die Protokolle des Rates durchgesehen. Zwei Jahre. Jede Sitzung.
@@ -287,7 +287,7 @@ ELKE: Wer fracht?
 = Wer fragt?
 > 누가 물어?
 BONDAR: Ein Mann mit einer grünen Tür. Herr Kowalczyk hat gesagt, bei Ihnen kommt niemand vorbei, den Sie nicht wollen. Ich wollte den Ort sehen, der so etwas sagen darf.
-> 초록 문을 가진 남자예요. 코발치크 씨가 그러더라고요. 당신이 원하지 않는 사람은 아무도 못 지나간다고. 그런 말을 할 수 있는 곳을 보고 싶었어요.
+> 초록 문을 가진 남자예요. 코발치크 씨가 그러더라고요. 엘케 씨가 원하지 않는 사람은 아무도 못 지나간다고. 그런 말을 할 수 있는 곳을 보고 싶었어요.
 ELKE: Denn kiek dir die Tür an. Da stehen fuffzig Unterschriften. Und een schiefes «R».
 = Dann guck dir die Tür an. Da stehen fünfzig Unterschriften. Und ein schiefes «R».
 > 그럼 문 봐. 서명 쉰 개 있어. 그리고 삐뚤어진 «R» 하나.
@@ -298,8 +298,8 @@ ELKE: Wohnste im Kiez?
 > 이 동네 살아?
 BONDAR: In Adlershof. Und vorübergehend in Potsdam.
 > 아들러스호프요. 그리고 잠시 포츠담.
-ELKE: Is nich der Kiez. Aber wer 'ne grüne Tür hat, die een Russe nich anzünden durfte, darf unterschreiben. Unten rechts. Neben Gisela.
-= Ist nicht der Kiez. Aber wer eine grüne Tür hat, die ein Russe nicht anzünden durfte, darf unterschreiben. Unten rechts. Neben Gisela.
+ELKE: Is nich der Kiez. Aber wer 'ne grüne Tür hat, die een Russe nich anzünden konnte, darf unterschreiben. Unten rechts. Neben Gisela.
+= Ist nicht der Kiez. Aber wer eine grüne Tür hat, die ein Russe nicht anzünden konnte, darf unterschreiben. Unten rechts. Neben Gisela.
 > 이 동네는 아니네. 근데 러시아 놈이 불 못 지른 초록 문을 가진 사람은 서명해도 돼. 오른쪽 아래. 기젤라 옆에.
 BONDAR: Danke. Und ich habe etwas mitgebracht. Von meinem Bruder aus Charkiw. Er hat es mir mit dem letzten Transport geschickt.
 > 고마워요. 그리고 뭘 가져왔어요. 하르키우의 형이 보낸 거예요. 마지막 수송편으로.
@@ -352,13 +352,13 @@ OKAFOR: Nicht öffnen. Erst ich.
 OKAFOR: … Kein Pulver. Keine Elektronik. Nur Papier. Dickes Papier. Mit Prägung.
 > … 가루 없음. 전자 장치 없음. 그냥 종이. 두꺼운 종이. 엠보싱 찍힌.
 JAN: Lies vor, Elke. Du hast ihn angenommen.
-> 읽어 줘요, 엘케. 당신이 받았잖아요.
+> 읽어 줘요, 엘케. 엘케가 받았잖아요.
 ELKE: «Herr Kowalczyk. Sie haben in den letzten zwei Jahren sechs Mal über Dinge geschrieben, mit denen ich nichts zu tun habe. Und sechs Mal habe ich nicht geantwortet. Das war unhöflich von mir. Es ist Zeit, dass wir uns unterhalten. Freitag, neunzehn Uhr. Villa am Hubertussee. Ein kleiner Kreis. Sie werden ihn interessant finden. Mit freundlichen Grüßen, Dr. Maximilian Thal.»
 > «코발치크 씨. 당신은 지난 2년간 나와 무관한 일들에 대해 여섯 번 썼습니다. 그리고 여섯 번 나는 답하지 않았습니다. 무례했군요. 이제 우리가 대화할 때입니다. 금요일 19시. 후베르투스 호숫가 저택. 작은 모임입니다. 흥미로우실 겁니다. 정중한 인사를 담아, 막시밀리안 탈 박사.»
 TOBI: «Ein kleiner Kreis.»
 > «작은 모임.»
 SWETA: Er hat gehört, wie du den Namen gesagt hast.
-> 당신이 그 이름을 말하는 걸 들었네요.
+> 얀이 그 이름을 말하는 걸 들었네요.
 HELENE: Er hat den Umschlag vor einer Stunde abgegeben. Bevor Jan den Namen gesagt hat.
 > 봉투는 한 시간 전에 맡겨졌어. 얀이 이름을 말하기 전에.
 JAN: Dann wusste er, dass ich ihn sagen würde.

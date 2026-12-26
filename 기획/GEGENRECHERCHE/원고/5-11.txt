@@ -17,7 +17,7 @@
 @cast VASILE | 바실레 (41) · 슈판다우 건물 거주자, 몰도바 출신
 @note ※ 미라가 이오아나에게 정체를 밝힌다. 이오아나는 녹음 인터뷰를 결심한다. 루마니아 국적인 이오아나는 EU 이동의 자유가 있어 체류 자격 걱정은 없지만, 일자리·잠자리·에이전시 '빚'이 걸려 있다. 몰도바 출신 동료들에겐 체류 자격이 걸려 있다. 카트린과 상담원 도이나가 피해자 보호 장치를 찾는다. 등장 인물·단체 가상, 제도 세부는 극 중 단순화.
 @note ※ 표현 초점: die Arbeitsausbeutung · der Opferschutz · das Aufenthaltsrecht · die Beratungsstelle · die Freizügigkeit · der Mut
-@next 5부 12화 — «M.K.»(엠카) — 색출. 노동청 담당자 번호와 이니셜을 추적한다. 다나와 노동청 내부감사가 공조한다.
+@next 5부 12화 — «M.K.»(엠카) — 색출. 잡센터 담당자 번호와 이니셜을 추적한다. 다나와 연방고용청 내부 감사가 공조한다.
 
 # 콜드 오픈 — DER GANZE NAME
 MIRA: Ioana, bevor wir reingehen, muss ich dir etwas sagen. Und danach kannst du gehen, wenn du willst.
@@ -118,8 +118,8 @@ HELENE: Und die Notunterkunft?
 > 그리고 긴급 숙소는?
 MIRA: Ab Donnerstag. Doina hat einen Platz in Kreuzberg. Ein Zimmer. Mit einem Bett. Nicht mit einer Matratze. Ioana hat gelacht, als sie das gehört hat. Ein Bett.
 > 목요일부터요. 도이나가 크로이츠베르크에 자리를 구했어요. 방 하나. 침대 하나. 매트리스 말고. 이오아나가 그 말 듣고 웃었어요. 침대.
-JAN: Dann das Interview am Freitag. Nach dem Umzug. Nicht vorher.
-> 그럼 인터뷰는 금요일. 이사 뒤에. 그 전엔 안 돼.
+JAN: Dann das Interview am Freitag. Und direkt danach zieht sie um. Nach dem Interview schläft sie keine Nacht mehr in Spandau.
+> 그럼 인터뷰는 금요일. 끝나면 바로 이사. 인터뷰 뒤엔 슈판다우에서 하룻밤도 안 자.
 HELENE: Und wer führt es?
 > 그리고 누가 진행해?
 JAN: Mira. Sie hat das Recht dazu. Und die Pflicht.
@@ -200,8 +200,8 @@ JAN: Gut. Das ist sehr gut.
 > 좋아. 아주 좋아.
 MIRA: Was würdest du Herrn Haase sagen, wenn du ihn treffen würdest?
 > 하제 씨를 만나면 뭐라고 할 거야?
-IOANA: Ich habe ihn einmal gesehen. Auf der Sommerfeier im letzten Jahr. Er hat eine Rede gehalten. «Niemand soll allein sein.» Ich würde ihm sagen: Herr Dr. Haase, in Ihrem Film klingelt eine Pflegerin und sagt «Guten Morgen, Frau Berger». Bei uns klingelt niemand. Bei elf von zwanzig.
-> 한 번 봤어요. 작년 여름 파티에서. 연설을 했어요. «아무도 혼자여선 안 됩니다.» 이렇게 말할 거예요. 하제 박사님, 당신 영상에선 요양사가 초인종을 누르고 «안녕하세요, 베르거 부인»이라고 해요. 우리한텐 아무도 초인종을 안 눌러요. 스무 명 중 열하나한텐.
+IOANA: Ich habe ihn einmal gesehen. Im Campus, bei der Begrüßung unserer Gruppe. Er hat eine Rede gehalten. «Niemand soll allein sein.» Ich würde ihm sagen: Herr Dr. Haase, in Ihrem Film klingelt eine Pflegerin und sagt «Guten Morgen, Frau Berger». Bei uns klingelt niemand. Bei elf von zwanzig.
+> 한 번 봤어요. 캠퍼스에서, 우리 그룹 환영식 때. 연설을 했어요. «아무도 혼자여선 안 됩니다.» 이렇게 말할 거예요. 하제 박사님, 당신 영상에선 요양사가 초인종을 누르고 «안녕하세요, 베르거 부인»이라고 해요. 우리한텐 아무도 초인종을 안 눌러요. 스무 명 중 열하나한텐.
 SWETA: Das ist der Satz.
 > 그게 그 문장이야.
 IOANA: Darf ich noch etwas sagen? Nicht über die Firma. Über Frau Berg?
@@ -248,7 +248,7 @@ ERNA: Dann ist gut. Grüß deine Mutter. Und schreib es richtig auf. Ich war vie
 # 장면 6 — NACH DER AUFNAHME
 MIRA: Danke, Ioana.
 > 고마워, 이오아나.
-IOANA: Nicht danke. Ich habe es nicht für euch gemacht.
+IOANA: Bedank dich nicht. Ich habe es nicht für euch gemacht.
 > 고맙다고 하지 마. 너희를 위해 한 거 아니야.
 MIRA: Ich weiß. Danke trotzdem.
 > 알아. 그래도 고마워.
@@ -278,7 +278,7 @@ TOBI: Denn fahr ick dich ooch dahin. Um sieben.
 
 # 장면 6-2 — DER PLAN DANACH
 DOINA: Ioana, für morgen: Wir schreiben zusammen eine Aufstellung deiner Arbeitsstunden. Aus deinem Kalender, aus deinen Nachrichten, aus der App, soweit du Screenshots hast.
-> 이오아나, 내일 할 일: 같이 근무 시간 목록을 써. 달력, 메시지, 그리고 스크린숏 있으면 앱에서.
+> 이오아나, 내일 할 일: 같이 근무 시간 목록을 써요. 달력, 메시지, 그리고 스크린숏 있으면 앱에서.
 IOANA: Ich habe Screenshots. Von jedem Tag. Ich wusste nicht warum. Ich habe sie einfach gemacht.
 > 스크린숏 있어요. 매일 거. 왜인지 몰랐어요. 그냥 찍었어요.
 KATRIN: Jeden Tag? Mit den grauen Namen?
@@ -296,7 +296,7 @@ DOINA: Und dann die Lohnklage. Vor dem Arbeitsgericht. Acht Monate Differenz. Da
 IOANA: Mehrere Tausend. Dann kann ich die Schuld bezahlen.
 > 수천. 그럼 빚을 갚을 수 있겠네요.
 DOINA: Nein. Dann musst du keine Schuld bezahlen, die keine ist. Und kannst nach Hause fahren. Mit dem Bus. Wann du willst.
-> 아니. 빚이 아닌 빚은 안 갚아도 돼. 그리고 집에 갈 수 있어. 버스로. 원할 때.
+> 아니요. 빚이 아닌 빚은 안 갚아도 돼요. 그리고 집에 갈 수 있어요. 버스로. 원할 때.
 
 # 엔딩 — LEERE ZIMMER
 TOBI: Jan. Ick steh in Spandau. Vor dem Haus. Um sieben. Mit Ioana.

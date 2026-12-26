@@ -31,7 +31,7 @@ NESRIN: Seit Februar steht im Internet, dass wir alte Menschen quälen. Bewertun
 > 2월부터 인터넷에 우리가 노인을 학대한다고 돼 있어요. 리뷰, 게시물, 우리 승합차 사진에 «여기 폭력이 달린다»라는 문장까지.
 SWETA: Darf ich die Bewertungen sehen? … Das sind fast alles Konten ohne Vorgeschichte. Gleiche Satzlänge, gleiche Uhrzeit. Ich kenne dieses Muster.
 > 리뷰 좀 봐도 돼요? … 거의 다 이력 없는 계정이네요. 문장 길이 같고, 시각 같고. 이 패턴 알아요.
-MIRA: Hype und Hafen. Lea hat euch damals erwähnt. «Zwei Pflegerinnen und ein Transporter.»
+MIRA: Hype und Hafen. Lea hat Sie damals erwähnt. «Zwei Pflegerinnen und ein Transporter.»
 > 하이프 운트 하펜. 레아가 그때 당신들을 언급했어요. «요양사 둘과 승합차 하나.»
 BÄRBEL: Wer is Lea? Ick kenn keene Lea.
 = Wer ist Lea? Ich kenne keine Lea.
@@ -82,9 +82,9 @@ ELKE: Ick jeh morgen früh hin. Gleich um sieben. Jan, kommste mit?
 > 내일 아침 가 볼래. 일곱 시에 바로. 얀, 같이 갈래?
 JAN: Warum nicht jetzt?
 > 왜 지금은 안 돼요?
-ELKE: Weil er um die Zeit jeden ins Treppenhaus brüllt, der ihn weckt. … Nee. Du hast recht. Wir jehen jetzt.
-= Weil er um die Zeit jeden ins Treppenhaus brüllt, der ihn weckt. … Nein. Du hast recht. Wir gehen jetzt.
-> 이 시간엔 자기 깨우는 놈한테 계단에다 대고 고함치니까. … 아니. 네 말이 맞아. 지금 가자.
+ELKE: Weil er um die Zeit jeden durchs janze Treppenhaus anbrüllt, der ihn weckt. … Nee. Du hast recht. Wir jehen jetzt.
+= Weil er um die Zeit jeden durchs ganze Treppenhaus anbrüllt, der ihn weckt. … Nein. Du hast recht. Wir gehen jetzt.
+> 이 시간엔 자기 깨우는 놈한테 계단 떠나가게 고함치니까. … 아니. 네 말이 맞아. 지금 가자.
 
 # 장면 2 — MALPLAQUETSTRASSE
 TOBI: Dritter Stock, Hinterhaus. Licht is aus. Ick kling ma. … Nüscht.
@@ -159,8 +159,8 @@ JAN: Elke, warte. Bevor du gehst. Schau dir das Blatt an. Die Zeile für Montag.
 ELKE: Montag… «Neun Uhr. Hausbesuch. Grundpflege. Insulingabe. Erledigt.» Und 'n Kürzel. Und… Moment… Dienstag ooch. «Neun Uhr. Erledigt.»
 = Montag… «Neun Uhr. Hausbesuch. Grundpflege. Insulingabe. Erledigt.» Und ein Kürzel. Und… Moment… Dienstag auch. «Neun Uhr. Erledigt.»
 > 월요일… «9시. 가정 방문. 기본 돌봄. 인슐린 투여. 완료.» 그리고 약자 서명. 그리고… 잠깐… 화요일도. «9시. 완료.»
-SANITÄTER: Moment. Darf ich? … Das kann nicht sein. Wenn hier am Montag jemand gewesen wäre, hätte er ihn gefunden. Er liegt zwei Meter von der Tür.
-> 잠깐요. 봐도 될까요? … 이럴 리가 없어요. 월요일에 누가 왔다면 그를 발견했을 거예요. 문에서 2미터 거리에 누워 있었잖아요.
+SANITÄTER: Moment. Darf ich? … Das kann nicht sein. Wenn hier am Montag jemand gewesen wäre, hätte er ihn gefunden. Er liegt zwei Meter von der Tür entfernt.
+> 잠깐요. 봐도 될까요? … 이럴 리가 없어요. 월요일에 누가 왔다면 그를 발견했을 거예요. 문에서 2미터 떨어진 데 누워 있잖아요.
 TOBI: Und der Insulinpen liegt noch versiegelt uff'm Tisch. Neben der Pillendose. Kuckt ma. Sonntag, Montag, Dienstag — allet noch voll.
 = Und der Insulinpen liegt noch versiegelt auf dem Tisch. Neben der Pillendose. Guckt mal. Sonntag, Montag, Dienstag — alles noch voll.
 > 그리고 인슐린 펜은 아직 봉인된 채 탁자 위에 있어. 약통 옆에. 봐. 일요일, 월요일, 화요일 — 전부 아직 꽉 찼어.
@@ -214,7 +214,7 @@ TOBI: Du klingst wie Mira.
 JAN: Danke. Das ist das größte Kompliment, das ich heute Nacht bekommen kann.
 > 고마워. 오늘 밤 받을 수 있는 최고의 칭찬이야.
 TOBI: Und die Blumenfrau? Die Bärbel ihre Patienten abjeworben hat?
-= Und die Blumenfrau? Die Bärbel ihre Patienten abgeworben hat?
+= Und die Blumenfrau? Die Bärbels Patienten abgeworben hat?
 > 그럼 그 꽃 여자는? 배르벨 환자들을 빼 간?
 JAN: Die Blumenfrau, die Bewertungen, Pflege Plus, Thal. Das sind Fäden. Aber Horst ist kein Faden. Horst ist ein Mensch, der zwei Tage auf dem Boden lag. Den vergessen wir nicht, während wir Fäden ziehen.
 > 꽃 여자, 리뷰, Pflege Plus, 탈. 그건 실이야. 근데 호르스트는 실이 아니야. 호르스트는 이틀 동안 바닥에 누워 있던 사람이야. 실을 당기는 동안 그를 잊으면 안 돼.
@@ -227,16 +227,16 @@ JAN: Er lebt. Er lag seit Sonntag auf dem Boden. Elke ist mit ihm in der Charit�
 > 살아 있어요. 일요일부터 바닥에 누워 있었어요. 엘케가 같이 샤리테에 갔어요.
 NESRIN: Seit Sonntag… Ich war sechs Jahre jeden Morgen bei ihm. Er hat mir jeden Morgen dieselbe Geschichte erzählt. Wie er neunzehnhundertachtundachtzig den Kiez-Pokal gewonnen hat. Ich habe nie gesagt, dass ich sie kenne.
 > 일요일부터… 6년 동안 매일 아침 그 집에 갔어요. 매일 아침 같은 얘기를 해 줬어요. 1988년에 동네 우승컵을 탄 얘기. 안다고 한 번도 말 안 했어요.
-TOBI: Dit hätt er nie verjessen, dass Se det nie jesacht ham.
-= Das hätte er nie vergessen, dass Sie das nie gesagt haben.
-> 그거 한 번도 말 안 하신 거, 그분은 절대 안 잊었을 거예요.
+TOBI: Dit verjisst er Ihnen nie, dass Se dit nie jesacht ham.
+= Das vergisst er Ihnen nie, dass Sie das nie gesagt haben.
+> 그거 한 번도 말 안 하신 거, 그분은 평생 고마워할 거예요.
 JAN: Frau Kranz, ich muss Sie etwas fragen. Ganz offen. Was bringt es Ihnen, wenn wir über Sonnenhof berichten?
 > 크란츠 씨, 하나 여쭤봐야 해요. 아주 솔직하게. 우리가 조넨호프를 보도하면 당신한테 뭐가 좋아요?
 BÄRBEL: Wat et mir bringt? Ehrlich? Vielleicht krieg ick meine Patienten zurück. Vielleicht muss ick dann im Herbst nich zumachen. Dit is die Wahrheit.
 = Was es mir bringt? Ehrlich? Vielleicht kriege ich meine Patienten zurück. Vielleicht muss ich dann im Herbst nicht zumachen. Das ist die Wahrheit.
 > 나한테 뭐가 좋냐고요? 솔직히? 어쩌면 환자들을 되찾겠죠. 어쩌면 가을에 문 안 닫아도 되겠죠. 그게 진실이에요.
 JAN: Danke, dass Sie das so sagen. Das macht Sie glaubwürdiger, nicht weniger. Aber ich werde alles prüfen, was Sie mir erzählen. Auch Ihre eigenen Unterlagen.
-> 그렇게 말해 줘서 고마워요. 그게 당신을 덜이 아니라 더 믿게 해요. 근데 말씀하시는 건 전부 확인할 거예요. 당신 서류도요.
+> 그렇게 말해 줘서 고마워요. 그래서 오히려 더 믿음이 가요. 근데 말씀하시는 건 전부 확인할 거예요. 당신 서류도요.
 BÄRBEL: Prüfense. Ick hab nüscht zu verstecken. Meine Leistungsnachweise sehen aus wie Schlachtfelder. Kaffeeflecken, Kritzeleien, mal acht Uhr zwanzig, mal neun Uhr vierzig. So sieht Pflege aus.
 = Prüfen Sie. Ich habe nichts zu verstecken. Meine Leistungsnachweise sehen aus wie Schlachtfelder. Kaffeeflecken, Kritzeleien, mal acht Uhr zwanzig, mal neun Uhr vierzig. So sieht Pflege aus.
 > 확인하세요. 숨길 거 없어요. 우리 수행 확인서는 전쟁터 같아요. 커피 얼룩, 낙서, 어떤 날은 8시 20분, 어떤 날은 9시 40분. 돌봄이란 게 원래 그래요.
@@ -270,7 +270,7 @@ HELENE: Ich habe Elkes Nachricht um vier gelesen. Wie geht es ihm?
 > 네 시에 엘케 메시지 읽었어. 그분 어때?
 JAN: Er liegt auf der Intensivstation. Dehydriert, Blutzucker entgleist, Druckstellen. Aber er lebt. Elke sitzt bei ihm.
 > 중환자실에 있어요. 탈수, 혈당 이탈, 욕창. 그래도 살아 있어요. 엘케가 곁에 있어요.
-LEON: Ich habe die Nacht gelesen. Über ambulante Pflege. Wusstet ihr, dass die Pflegekasse pro Hausbesuch zahlt, ohne dass irgendjemand vor Ort kontrolliert?
+LEON: Ich habe die ganze Nacht gelesen. Über ambulante Pflege. Wusstet ihr, dass die Pflegekasse pro Hausbesuch zahlt, ohne dass irgendjemand vor Ort kontrolliert?
 > 밤새 읽었어요. 방문간병에 대해. 간병보험이 방문 건별로 돈을 내는데 현장에서 아무도 확인 안 한다는 거 아셨어요?
 MIRA: Kontrolliert wird, aber selten und angemeldet. Und der Leistungsnachweis ist die Grundlage der Abrechnung. Was da drauf steht, wird bezahlt.
 > 확인은 해요, 근데 드물고 미리 통보하고요. 그리고 수행 확인서가 청구의 근거예요. 거기 적힌 대로 돈이 나가요.
@@ -379,7 +379,7 @@ LEON: Darf ich Horst besuchen? Nicht als Journalist. Nur so.
 JAN: Bring ihm ein Skatblatt mit. Und verlier.
 > 스카트 카드 한 벌 가져가. 그리고 져 드려.
 
-# 엔딩 — EINE SMS AUS DER CHARITÉ
+# 엔딩 — EIN ANRUF AUS DER CHARITÉ
 ELKE: Jan? Ick bin's. Horst schläft. Die Ärzte sajen, er schafft dit. Aber hör zu. Die Schwester hier, Aylin, die hat wat jesacht.
 = Jan? Ich bin es. Horst schläft. Die Ärzte sagen, er schafft das. Aber hör zu. Die Schwester hier, Aylin, die hat etwas gesagt.
 > 얀? 나야. 호르스트는 자. 의사들이 버틸 거래. 근데 들어 봐. 여기 간호사 아일린이 뭘 말했어.
@@ -392,6 +392,6 @@ JAN: «Schon wieder.» Elke, frag sie, ob sie mit mir redet. Nicht heute. Wenn s
 > «또요.» 엘케, 나랑 얘기해 줄 수 있는지 물어봐 줘요. 오늘 말고. 시간 될 때. 그리고 원할 때만.
 ELKE: Mach ick. Und Jan — du hast ihm wat versprochen. Dass de uffschreibst, dass er jerufen hat.
 = Mache ich. Und Jan — du hast ihm etwas versprochen. Dass du aufschreibst, dass er gerufen hat.
-> 그럴게. 그리고 얀 — 너 그한테 약속했어. 그가 불렀다는 걸 적겠다고.
+> 그럴게. 그리고 얀 — 너 그 사람한테 약속했잖아. 그가 불렀다는 걸 적겠다고.
 JAN: Ich habe es nicht vergessen. Es ist der erste Satz in meinem Notizbuch. «Zwei Tage lang hat er gerufen. Und auf dem Zettel stand: erledigt.»
 > 안 잊었어요. 내 수첩 첫 문장이에요. «이틀 동안 그는 불렀다. 그리고 종이엔 이렇게 적혀 있었다: 완료.»

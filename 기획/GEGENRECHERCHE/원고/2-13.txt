@@ -12,16 +12,16 @@
 @cast TOBI | 토비 레베르크 (37) · 사진기자
 @cast KATRIN | 카트린 볼니 박사 (52) · 변호사
 @cast DANA | 다나 슈스터 (48) · LKA 수사관
-@cast NELE | 넬레 (29) · 자치 주택 활동가
+@cast NELE | 넬레 (39) · 자치 주택 활동가
 @note ※ 협박은 취재를 멈추게 하려는 수단입니다. 기자와 취재원이 위협받으면, 보도보다 안전이 먼저입니다. 동시에 멈추는 것 자체가 위협의 목적이기도 합니다. 이 화는 두려움과 책임 사이의 긴장을 다룹니다. 등장 인물과 사건은 가상입니다.
 @note ※ 표현 초점: Drohbrief · enttarnt · Personenschutz · aufhören · Verantwortung · Solidarität · Angst · Tonaufnahme
-@next 2부 14화 — «Licht an»(불을 켜라) — Sentinel과 Thal & Partner에 반론 질의를 보낸다. Sentinel은 "마티는 이미 해고된 개인"이라며 꼬리를 자른다. 기사가 나가고, 연방검찰이 Sentinel 압수수색에 들어간다.
+@next 2부 14화 — «Licht an»(불을 켜라) — Sentinel과 Thal & Partner에 반론 질의를 보낸다. Sentinel은 "마티는 이미 해고된 개인"이라며 꼬리를 자른다. 기사가 나가고, 경찰이 Sentinel과 잔트만의 집을 압수수색한다.
 
 # 콜드 오픈 — DER UMSCHLAG
 MIRA: Mama? Warum stehst du an der Tür? Was ist los?
 > 엄마? 왜 문 앞에 서 있어? 무슨 일이야?
-NUR: Da lag ein Umschlag. Vor der Wohnungstür. Kein Name, keine Briefmarke. Nur dein Name. Mira.
-> 봉투가 하나 놓여 있었어. 현관문 앞에. 이름도, 우표도 없이. 네 이름만. 미라.
+NUR: Da lag ein Umschlag. Vor der Wohnungstür. Kein Absender, keine Briefmarke. Nur dein Name. Mira.
+> 봉투가 하나 놓여 있었어. 현관문 앞에. 보낸 사람도, 우표도 없이. 네 이름만. 미라.
 MIRA: Hast du ihn aufgemacht?
 > 뜯었어?
 NUR: Nein. Ich habe Angst gehabt. Ich habe gewartet. Auf dich.
@@ -32,7 +32,7 @@ NUR: Handschuhe? Mira, was ist das für ein Leben?
 > 장갑? 미라, 이게 무슨 삶이니?
 MIRA: Es ist mein Beruf, Mama. Warte kurz.
 > 내 일이야, 엄마. 잠깐만.
-MIRA: «Liebe Sabine. Oder sollen wir Mira sagen? Hör auf zu spielen. Bevor jemand sich wehtut.»
+MIRA: «Liebe Sabine. Oder sollen wir Mira sagen? Hör auf zu spielen. Bevor sich jemand wehtut.»
 > «친애하는 자비네. 아니면 미라라고 할까? 그만 놀아. 누가 다치기 전에.»
 NUR: Sabine? Wer ist Sabine? Mira, wovon reden die?
 > 자비네? 자비네가 누구야? 미라, 이게 무슨 소리야?
@@ -104,7 +104,7 @@ NUR: Und jetzt wissen diese Menschen, dass Sabine du bist. Und wo wir wohnen.
 > 그리고 이제 그 사람들이 자비네가 너라는 걸 알아. 그리고 우리가 어디 사는지도.
 MIRA: Ja. Es tut mir leid, Mama. Ich dachte, ich bin vorsichtig genug.
 > 응. 미안해, 엄마. 충분히 조심한 줄 알았어.
-NUR: Du warst vorsichtig. Das Problem sind nicht du. Das Problem sind die.
+NUR: Du warst vorsichtig. Das Problem bist nicht du. Das Problem sind die.
 > 넌 조심했어. 문제는 네가 아니야. 문제는 그들이지.
 MIRA: Mama, willst du, dass ich aufhöre?
 > 엄마, 내가 그만두길 바라?
@@ -136,7 +136,7 @@ NUR: Ich bin Mutter. Das ist dasselbe, nur ohne Gehalt und ohne Urlaub.
 > 난 엄마야. 똑같아, 월급이랑 휴가만 없을 뿐이지.
 
 # 장면 3 — DIE GEFÄHRDUNGSEINSCHÄTZUNG
-DANA: Ich habe den Umschlag gesehen. Das Foto. Der Text ist eine klassische Einschüchterung. «Bevor jemand sich wehtut.»
+DANA: Ich habe den Umschlag gesehen. Das Foto. Der Text ist eine klassische Einschüchterung. «Bevor sich jemand wehtut.»
 > 봉투 봤어요. 사진이요. 글은 전형적인 협박이에요. «누가 다치기 전에.»
 JAN: Ist es eine konkrete Drohung? Juristisch?
 > 구체적인 협박이에요? 법적으로?
@@ -196,7 +196,7 @@ TOBI: Nee. Aber ick will meine Mutter ooch in Sicherheit. Und ick will, det wir 
 = Nein. Aber ich will meine Mutter auch in Sicherheit. Und ich will, dass wir langsamer machen. Vorsichtiger.
 > 아니. 근데 우리 어머니도 안전했으면 해. 그리고 우리가 더 천천히 했으면 해. 더 조심스럽게.
 HELENE: Das ist vernünftig. Wir machen langsamer. Und wir schützen alle Familien. Katrin, was können wir konkret tun?
-> 그건 합리적이에요. 더 천천히 해요. 그리고 모든 가족을 지켜요. 카트린, 구체적으로 뭘 할 수 있어?
+> 그건 합리적이에요. 더 천천히 해요. 그리고 모든 가족을 지켜요. 카트린, 구체적으로 뭘 할 수 있어요?
 KATRIN: Jede Familie bekommt eine kurze Sicherheitsberatung. Kein Muster, keine Routine. Und wir dokumentieren den Drohbrief. Als Beweis. Für später.
 > 가족마다 짧은 안전 상담을 받아. 패턴도, 반복도 없이. 그리고 협박 편지를 기록해. 증거로. 나중을 위해.
 LEON: Für später?
@@ -323,15 +323,15 @@ SWETA: Willkommen im Club, Mira. Dem Club der Leute, die nicht aufhören.
 > 클럽에 온 걸 환영해, 미라. 그만두지 않는 사람들의 클럽에.
 JAN: Aber wir machen es anders. Langsamer. Vorsichtiger. Und niemand arbeitet mehr allein.
 > 근데 우린 다르게 해. 더 천천히. 더 조심스럽게. 그리고 아무도 더는 혼자 일하지 않아.
-TOBI: Und meine Mutter kriegt 'n Besuch von Dana's sauberer Kollegin. Morgen früh.
-= Und meine Mutter kriegt einen Besuch von Dana's sauberer Kollegin. Morgen früh.
+TOBI: Und meine Mutter kriegt 'n Besuch von Danas sauberer Kollegin. Morgen früh.
+= Und meine Mutter kriegt einen Besuch von Danas sauberer Kollegin. Morgen früh.
 > 그리고 우리 어머니는 다나의 그 깨끗한 동료가 방문할 거야. 내일 아침.
 LEON: Also machen wir alle weiter. Zusammen.
 > 그럼 우린 다 계속하는 거네요. 같이.
 HELENE: Zusammen. Und jetzt kommt der nächste Schritt. Wir schreiben die erste Geschichte. Marty ist kein Aktivist. Marty ist Sentinel.
 > 같이요. 그리고 이제 다음 단계예요. 첫 기사를 써요. 마티는 활동가가 아니다. 마티는 센티넬이다.
 JAN: Und wir fragen alle. Sentinel, Thal, Sandmann. Fair. Mit Frist. Konfrontation.
-> 그리고 다들한테 물어요. 센티넬, 탈, 잔트만. 공정하게. 기한을 두고. 반론 질의.
+> 그리고 모두한테 물어요. 센티넬, 탈, 잔트만. 공정하게. 기한을 두고. 반론 질의.
 MIRA: Dann wissen sie, dass wir kommen. Und sie werden sich wehren.
 > 그럼 그들은 우리가 온다는 걸 알겠죠. 그리고 저항할 거고요.
 JAN: Sollen sie. Diesmal sind wir vorbereitet. Diesmal kennen wir die Wanze. Und wir kennen uns selbst.

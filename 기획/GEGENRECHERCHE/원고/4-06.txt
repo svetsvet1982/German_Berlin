@@ -19,10 +19,10 @@ MIRA: Ich habe etwas gebaut, das ich euch zeigen muss. Aber ich sage vorweg: Es 
 > 여러분한테 보여 줘야 할 걸 만들었어요. 근데 미리 말할게요. 마음에 안 들어요. 전혀. 그러니 제발 차분히요.
 JAN: Zeig es, Mira. Wir haben vereinbart, nichts zu beschönigen und nichts zu dramatisieren. Zeig es, wie es ist.
 > 보여 줘, 미라. 미화도 과장도 안 하기로 했잖아. 있는 그대로 보여 줘.
-MIRA: Das ist eine Zeitachse. Drei Lecks: Jans Stimme im Deepfake, unsere Themenplanung auf der Klon-Seite, und die interne Vorstandsdebatte, die im Blog landete.
+MIRA: Das ist eine Zeitachse. Drei Lecks: Jans Stimme im Deepfake, unsere Themenplanung auf der Klon-Seite, und die interne Debatte des Stiftungsrats, die im Blog landete.
 > 타임라인이에요. 유출 셋. 딥페이크 속 얀 목소리, 복제 사이트의 우리 주제 기획, 그리고 블로그에 뜬 이사회 내부 논의.
 HELENE: Drei Lecks. Und du hast geschaut, wer an diesen drei Tagen jeweils Zugang hatte und im Haus war.
-> 유출 셋. 그리고 그 사흘 각각에 누가 접근 권한이 있고 사무실에 있었는지 봤구나.
+> 유출 셋. 그리고 그 사흘 각각에 누가 접근 권한이 있고 사무실에 있었는지 봤군요.
 MIRA: Genau. Und ich habe es doppelt geprüft, bevor ich es überhaupt ausspreche. Weil ich weiß, was so eine Tabelle anrichten kann, wenn sie falsch gelesen wird.
 > 맞아요. 그리고 입 밖에 내기 전에 두 번 확인했어요. 그런 표가 잘못 읽히면 뭘 저지를 수 있는지 아니까요.
 JAN: Erklär uns, wie du es doppelt geprüft hast. Damit alle verstehen, dass das keine leichtfertige Behauptung ist.
@@ -30,7 +30,7 @@ JAN: Erklär uns, wie du es doppelt geprüft hast. Damit alle verstehen, dass da
 MIRA: Ich habe zuerst nur die Zugänge genommen. Dann habe ich die Anwesenheit abgeglichen, über die Türprotokolle. Und dann habe ich nach Leuten gesucht, die trotz Zugang NICHT passten. Zum Ausschluss.
 > 먼저 접근 권한만 봤어요. 그다음 출입문 기록으로 출근을 대조했죠. 그리고 접근 권한이 있어도 안 맞는 사람을 찾았어요. 배제하려고요.
 HELENE: Du hast also aktiv nach Entlastung gesucht, nicht nur nach Belastung. Das ist gute Arbeit, Mira. So verhindert man, dass man nur findet, was man finden will.
-> 그럼 불리한 것만이 아니라 유리한 것도 능동적으로 찾았네요. 좋은 일이에요, 미라. 그래야 찾고 싶은 것만 찾는 걸 막죠.
+> 그럼 불리한 것만이 아니라 유리한 것도 능동적으로 찾았네요. 잘했어요, 미라. 그래야 찾고 싶은 것만 찾는 걸 막죠.
 MIRA: Ich habe es versucht. Aber am Ende blieb nur eine Person, die auf alle drei Tage passt. Und das ist genau das, was mir Angst macht. Nicht dass es Leon ist. Sondern dass es so eindeutig aussieht.
 > 시도했어요. 근데 끝에 사흘 다 맞는 사람이 한 명만 남았어요. 그리고 그게 바로 절 무섭게 해요. 레온이라서가 아니라. 그게 그렇게 명백해 보여서요.
 LEON: Ich? Nein. Nein, das kann nicht sein. Ich habe nichts weitergegeben. Mira, das muss ein Fehler sein. Bitte.
@@ -39,8 +39,8 @@ JAN: Niemand beschuldigt dich, Leon. Noch nicht. Eine Zeitachse ist kein Beweis.
 > 아무도 널 비난 안 해, 레온. 아직은. 타임라인은 증거가 아니야. 질문이지. 그리고 질문은 할 수 있어야 해, 불편한 것도.
 MIRA: Jan hat recht. Ich zeige euch eine Korrelation, keine Schuld. Leon war da. Das heißt nicht, dass Leon es war. Es heißt nur, dass ich weiterprüfen muss.
 > 얀 말이 맞아요. 전 상관관계를 보여 주지 죄를 보여 주는 게 아니에요. 레온이 거기 있었어요. 레온이 했다는 뜻이 아니에요. 제가 더 확인해야 한다는 뜻일 뿐이죠.
-LEON: Aber ihr schaut mich alle an. Ich seh doch, wie ihr mich anschaut. Isch halt des net aus, wenn ihr mich so anguckt.
-= Ich halte das nicht aus, wenn ihr mich so anguckt.
+LEON: Aber ihr schaut mich alle an. Ich seh doch, wie ihr mich anschaut. I halt des net aus, wenn ihr mich so anguckt.
+= Aber ihr schaut mich alle an. Ich sehe doch, wie ihr mich anschaut. Ich halte das nicht aus, wenn ihr mich so anguckt.
 > 근데 다들 절 봐요. 어떻게 보는지 다 보여요. 그렇게 쳐다보면 전 못 견뎌요.
 MIRA: Leon, ich schaue dich nicht anders an als vorhin. Ich zeige eine Tabelle. Tabellen zeigen Muster, keine Menschen. Das musst du auseinanderhalten, sonst macht es dich kaputt.
 > 레온, 난 아까랑 다르게 안 봐. 난 표를 보여 줘. 표는 패턴을 보여 주지 사람을 보여 주는 게 아니야. 그걸 구분해야 해, 안 그럼 널 망가뜨려.
@@ -176,8 +176,8 @@ KATRIN: Sehr richtig, Mira. Wir machen jetzt nicht denselben Fehler zum zweiten 
 > 아주 맞아요, 미라. 같은 실수를 두 번째로 안 해요. 처음엔 성급히 레온을 가리켰어요. 이제 성급히 파트리크를 안 가리켜요. 확인해요. 차분히.
 LEON: Aber für mich fühlt es sich an wie eine Befreiung. Zum ersten Mal zeigt etwas weg von mir. Ihr wisst nicht, wie das ist, wenn alle Spuren auf einen zeigen.
 > 근데 저한텐 해방처럼 느껴져요. 처음으로 뭔가 저한테서 멀어지는 쪽을 가리켜요. 모든 흔적이 한 사람을 가리킬 때가 어떤지 모르실 거예요.
-JAN: Doch, Leon. Ich weiß genau, wie das ist. Vor ein paar Wochen zeigte ein Deepfake auf mich, und eine ganze Stadt glaubte es. Genau deshalb tun wir Patrick nicht an, was man uns angetan hat.
-> 알아, 레온. 정확히 어떤지 알아. 몇 주 전 딥페이크가 날 가리켰고 도시 전체가 믿었어. 그래서 바로 우린 우리가 당한 걸 파트리크한테 안 해.
+JAN: Doch, Leon. Ich weiß genau, wie das ist. Erst neulich zeigte ein Deepfake auf mich, und eine ganze Stadt glaubte es. Genau deshalb tun wir Patrick nicht an, was man uns angetan hat.
+> 알아, 레온. 정확히 어떤지 알아. 얼마 전 딥페이크가 날 가리켰고 도시 전체가 믿었어. 그래서 바로 우린 우리가 당한 걸 파트리크한테 안 해.
 MIRA: Trotzdem muss ich etwas sagen, das unangenehm ist. Wenn Patrick das Programm installiert hat und wenn er der Verräter wäre — dann wäre das eine sehr dunkle Logik.
 > 그래도 불편한 걸 말해야겠어요. 파트리크가 그 프로그램을 깔았고 만약 그가 배신자라면 — 그건 아주 어두운 논리예요.
 JAN: Sag es. Welche Logik?
@@ -206,8 +206,8 @@ PATRICK: Das ist Standard. Man tarnt Sicherheitssoftware, damit ein echter Angre
 > 그게 표준이에요. 진짜 공격자가 알아보고 끄지 못하게 보안 소프트웨어를 위장해요. 그게 제 기술이에요. 당신들이 이해를 못 할 뿐이죠.
 MIRA: Das stimmt für Tarnung nach außen, Patrick. Aber dein Tool versteckt sich auch im internen Protokoll, das nur wir sehen. Vor wem tarnt es sich da? Vor uns. Das ist kein Schutz. Das ist Verstecken.
 > 외부에 대한 위장은 맞아, 파트리크. 근데 네 도구는 우리만 보는 내부 기록에서도 숨어. 거기선 누구한테 위장해? 우리한테. 그건 보호가 아니야. 숨기기지.
-MIRA: Auf allen Rechnern? Dann müsste es auch auf meinem sein. Und auf Jans. Lass mich das kurz prüfen, Patrick. Nur zur Vollständigkeit.
-> 모든 컴퓨터에요? 그럼 제 것에도 있어야겠네요. 얀 것에도. 잠깐 확인할게요, 파트리크. 완전성을 위해서요.
+MIRA: Und noch etwas: Auf allen Rechnern, sagst du? Dann müsste es auch auf meinem sein. Und auf Jans. Lass mich das kurz prüfen, Patrick. Nur zur Vollständigkeit.
+> 그리고 하나 더. 모든 컴퓨터에, 라고? 그럼 내 것에도 있어야겠네. 얀 것에도. 잠깐 확인할게, 파트리크. 완전성을 위해서.
 PATRICK: Natürlich. Prüf ruhig. Es ist auf allen. Transparenz ist mir wichtig. Ich habe nichts zu verbergen, im Gegensatz zu manch anderem hier vielleicht.
 > 물론이죠. 얼마든지 확인하세요. 전부에 있어요. 투명성이 저한텐 중요해요. 전 숨길 게 없어요, 여기 누구와는 달리 말이죠.
 KATRIN: «Transparenz ist mir wichtig» und «ich habe nichts zu verbergen» — Patrick, du benutzt genau die Sätze, vor denen ich Leon vorhin gewarnt habe. Das ist interessant.
@@ -230,8 +230,8 @@ SWETA: Interessant, Patrick. Woher weißt du so genau, was die Zeitachse zeigt? 
 > 흥미롭네, 파트리크. 타임라인이 뭘 보여 주는지 그렇게 정확히 어떻게 알아? 우린 오늘 아침 처음 그걸 논의했어. 작은 자리에서. 넌 없었고.
 PATRICK: Ich habe doch nur gesagt, was logisch ist. Jeder mit Zugang zu den Logs sieht das. Der Neue, der oft da ist — das ist naheliegend. Da braucht man keine Insider-Infos für.
 > 전 그냥 논리적인 걸 말했을 뿐이에요. 로그에 접근하는 사람은 다 봐요. 자주 있는 신입 — 자연스럽죠. 내부 정보 필요 없어요.
-MIRA: Aber du hast nicht gesagt «der Neue». Du hast «Leon» gesagt. Und du hast «Zeitachse» gesagt. Das Wort «Zeitachse» habe ich erfunden, heute Morgen. Es steht nirgends. Nur wir vier kennen es.
-> 근데 넌 «신입»이라고 안 했어. «레온»이라고 했어. 그리고 «타임라인»이라고 했어. «타임라인»이란 말은 내가 오늘 아침 지어냈어. 어디에도 없어. 우리 넷만 알아.
+MIRA: Aber du hast nicht gesagt «der Neue». Du hast «Leon» gesagt. Und du hast «Zeitachse» gesagt. Das Wort «Zeitachse» habe ich erfunden, heute Morgen. Es steht nirgends. Nur wir, die heute Morgen hier saßen, kennen es.
+> 근데 넌 «신입»이라고 안 했어. «레온»이라고 했어. 그리고 «타임라인»이라고 했어. «타임라인»이란 말은 내가 오늘 아침 지어냈어. 어디에도 없어. 오늘 아침 여기 앉아 있던 우리만 알아.
 PATRICK: Das ist doch ein normales Wort. Zeitachse. Das sagt jeder.
 > 그건 평범한 단어잖아요. 타임라인. 다들 쓰는.
 SWETA: Es ist ein normales Wort. Aber du hast es im selben Atemzug mit «Leon» benutzt, Minuten nachdem wir beides zum ersten Mal verbunden haben. In einem Raum, in dem du nicht warst. Das ist kein Wort. Das ist ein Echo.
@@ -246,14 +246,14 @@ KATRIN: Du liest unseren Mailverkehr mit? Das ist eine sehr wichtige Information
 # 장면 6 — DER KLEINE FEHLER
 PATRICK: Ich… na ja, Mira muss es erwähnt haben. Oder ich habe die Logs selbst gesehen, als Sicherheitsverantwortlicher. Das ist doch mein Job, so etwas zu sehen.
 > 전… 뭐, 미라가 언급했겠죠. 아니면 보안 책임자로서 제가 로그를 직접 봤거나. 그런 걸 보는 게 제 일이잖아요.
-MIRA: Ich habe es mit niemandem besprochen außer den vier Leuten heute Morgen. Und die Zeitachse liegt auf einem Rechner, der nicht in unserem Netzwerk ist. Da kommst du technisch nicht ran, Patrick.
-> 전 오늘 아침 네 사람 말곤 아무하고도 논의 안 했어. 그리고 타임라인은 우리 네트워크에 없는 컴퓨터에 있어. 넌 기술적으로 거기 못 닿아, 파트리크.
+MIRA: Ich habe es mit niemandem besprochen außer den Leuten heute Morgen in diesem Raum. Und die Zeitachse liegt auf einem Rechner, der nicht in unserem Netzwerk ist. Da kommst du technisch nicht ran, Patrick.
+> 난 오늘 아침 이 방에 있던 사람들 말곤 아무하고도 논의 안 했어. 그리고 타임라인은 우리 네트워크에 없는 컴퓨터에 있어. 넌 기술적으로 거기 못 닿아, 파트리크.
 PATRICK: Dann habe ich es mir eben zusammengereimt. Der Junge ist neu, er ist oft da, es liegt doch nahe. Macht aus einer logischen Vermutung keine Verschwörung.
 > 그럼 그냥 짜맞춘 거죠. 그 친구는 신입이고, 자주 있고, 자연스럽잖아요. 논리적 추측을 음모로 만들지 마세요.
 JAN: Patrick, niemand hat «Verschwörung» gesagt. Du bist der Erste, der das Wort benutzt. Und du bist der Erste, der Leon beschuldigt, obwohl wir alle vorsichtig waren. Das fällt mir auf.
 > 파트리크, 아무도 «음모»라고 안 했어. 네가 그 말을 쓴 첫 사람이야. 그리고 우리 모두 조심했는데 레온을 비난한 첫 사람이고. 그게 눈에 띄네.
-KATRIN: Und ich als Juristin stelle fest: Du hast gerade zweimal erklärt, woher du etwas weißt. Erst «Mira sagte es». Dann «ich sah die Logs». Zwei verschiedene Erklärungen für dasselbe Wissen. Das ist ungewöhnlich.
-> 그리고 법률가로서 확인해요. 넌 방금 뭔가를 어떻게 아는지 두 번 설명했어. 처음엔 «미라가 말했다». 그다음 «내가 로그를 봤다». 같은 앎에 대한 서로 다른 설명 둘. 그건 이례적이야.
+KATRIN: Und ich als Juristin stelle fest: Du hast gerade dreimal erklärt, woher du etwas weißt. Erst «die Logs». Dann «eine Mail». Dann «Mira sagte es». Drei verschiedene Erklärungen für dasselbe Wissen. Das ist ungewöhnlich.
+> 그리고 법률가로서 확인해요. 넌 방금 뭔가를 어떻게 아는지 세 번 설명했어. 처음엔 «로그». 그다음 «메일». 그다음 «미라가 말했다». 같은 앎에 대한 서로 다른 설명 셋. 그건 이례적이야.
 PATRICK: Ihr dreht mir die Worte im Mund herum. Ich bin derjenige, der euch nach dem Hack gerettet hat. Ich habe diese Firma sicher gemacht. Und so dankt ihr es mir? Mit einem Verhör?
 > 당신들이 제 말을 비틀어요. 전 해킹 뒤 당신들을 구한 사람이에요. 이 회사를 안전하게 만들었어요. 그런데 이렇게 보답해요? 심문으로?
 HELENE: Niemand verhört dich, Patrick. Das ist ein Gespräch. Genau wie bei Leon. Wir stellen Fragen. Wenn du nichts getan hast, helfen dir ehrliche Antworten mehr als Empörung.
@@ -262,10 +262,10 @@ SWETA: Und mir fällt noch etwas auf. Du hast gesagt, du hast das Programm auf a
 > 그리고 하나 더 눈에 띄네. 넌 그 프로그램을 모든 컴퓨터에 깔았댔어. 보안을 위해. 근데 미라가 지금 확인 중이야. 그냥 그 사람이 뭘 찾는지 기다리자. 아주 차분히.
 PATRICK: Warum behandelt ihr mich plötzlich wie einen Verdächtigen? Vor zehn Minuten war Leon der Verräter. Jetzt soll ich es sein? Ihr sucht euch doch nur den Nächstbesten.
 > 왜 갑자기 절 용의자처럼 다뤄요? 10분 전엔 레온이 배신자였죠. 이제 저래요? 당신들은 그냥 아무나 골라요.
-JAN: Niemand hat Leon den Verräter genannt, Patrick. Das Wort kam von dir. Zweimal. Erst jetzt, und schon vorhin, als du «der Junge war immer da» gesagt hast.
-> 아무도 레온을 배신자라고 안 했어, 파트리크. 그 말은 너한테서 나왔어. 두 번. 방금, 그리고 아까 «그 친구가 늘 있었다»고 했을 때.
-PATRICK: Ihr verdreht mir jedes Wort. Das ist doch kein faires Gespräch mehr. Ich habe zwei Jahre alles für diese Firma gegeben. Nachtschichten. Wochenenden. Und das ist der Dank.
-> 당신들이 제 모든 말을 비틀어요. 더는 공정한 대화가 아니에요. 전 2년간 이 회사에 다 바쳤어요. 야간 근무. 주말. 그런데 이게 보답이네요.
+JAN: Niemand hat Leon den Verräter genannt, Patrick. Das Wort kam von dir. Und gemeint hast du es schon vorhin, als du «der Junge war immer da» gesagt hast.
+> 아무도 레온을 배신자라고 안 했어, 파트리크. 그 말은 너한테서 나왔어. 그리고 아까 «그 친구가 늘 있었다»고 했을 때 이미 그 뜻이었지.
+PATRICK: Ihr verdreht mir jedes Wort. Das ist doch kein faires Gespräch mehr. Ich habe ein Jahr lang alles für diese Firma gegeben. Nachtschichten. Wochenenden. Und das ist der Dank.
+> 당신들이 제 모든 말을 비틀어요. 더는 공정한 대화가 아니에요. 전 1년간 이 회사에 다 바쳤어요. 야간 근무. 주말. 그런데 이게 보답이네요.
 HELENE: Patrick, hör mir zu. Wenn du unschuldig bist, dann ist das hier unangenehm, aber harmlos. Mira prüft, findet nichts Belastendes, und wir entschuldigen uns bei dir. Genau wie bei Leon.
 > 파트리크, 들어 봐. 네가 결백하면 이건 불쾌하지만 무해해. 미라가 확인하고, 불리한 걸 못 찾고, 우린 너한테 사과해. 레온 때처럼.
 PATRICK: Und wenn eure Prüfung lügt? Software kann manipuliert werden. Vielleicht hat jemand Beweise auf meinen Rechner gelegt. So wie ihr es Leon unterstellt habt.
@@ -308,7 +308,7 @@ PATRICK: Ihr werdet das bereuen. Alle. Besonders du, Kowalczyk.
 > 당신들은 후회할 거예요. 전부. 특히 너, 코발치크.
 LEON: Habt ihr das gehört? Er hat Jan gedroht. Und… und mir wird gerade klar: Die ganze Zeit dachte ich, ich sei der Verdächtige. Und der echte Täter stand jeden Tag neben mir.
 > 들으셨어요? 얀을 협박했어요. 그리고… 이제 깨달아요. 내내 제가 용의자인 줄 알았어요. 그리고 진짜 범인이 매일 제 옆에 서 있었고요.
-JAN: Noch ist Patrick nicht überführt, Leon. Fast, aber noch nicht ganz. Was wir heute haben, ist stark, aber es ist Indizien. Für den Beweis brauchen wir mehr. Und den Beweis holt uns jemand, der schon drin ist.
+JAN: Noch ist Patrick nicht überführt, Leon. Fast, aber noch nicht ganz. Was wir heute haben, ist stark, aber es sind Indizien. Für den Beweis brauchen wir mehr. Und den Beweis holt uns jemand, der schon drin ist.
 > 아직 파트리크는 유죄로 안 밝혀졌어, 레온. 거의, 근데 완전히는 아니야. 오늘 가진 건 강하지만 정황이야. 증거를 위해선 더 필요해. 그리고 그 증거는 이미 안에 있는 누군가가 가져와.
 SWETA: Jemand, der schon drin ist. Ihr meint mich. Bei HH. Wenn Patrick zu HH gehört, dann finde ich den Faden, der ihn mit der Agentur verbindet. Von innen. Jetzt wird meine Mission noch wichtiger.
 > 이미 안에 있는 누군가. 절 말하는 거네요. HH에서. 파트리크가 HH 소속이면 그를 에이전시와 잇는 실을 제가 찾아요. 안에서. 이제 제 임무가 더 중요해졌어요.
@@ -320,8 +320,8 @@ LEON: Nein, das vergesse ich nicht. Und das nächste Mal, wenn eine Zeitachse au
 > 네, 안 잊어요. 그리고 다음에 타임라인이 누굴 가리키면, 제가 제일 먼저 말할 거예요. 기다려. 확인해. 패턴은 사람이 아니야.
 MIRA: Eine Sache noch, bevor wir uns in Sicherheit wiegen. Wenn Patrick uns monatelang übers Mikrofon abgehört hat, dann weiß er vielleicht auch von Swetas Plan.
 > 안심하기 전에 하나 더요. 파트리크가 몇 달간 마이크로 우릴 도청했으면, 어쩌면 스베타 계획도 알지도요.
-SWETA: Nein. Über Swetas Plan haben wir nie an einem Rechner gesprochen. Nie am Schreibtisch. Immer nur bei Elke, mit lauter Musik, ohne ein einziges Gerät im Raum. Genau aus diesem Grund.
-> 아니요. 스베타 계획은 컴퓨터 앞에서 얘기한 적 없어요. 책상에서 결코. 늘 엘케네서만, 음악 크게, 방에 기기 하나 없이. 바로 이 이유 때문에요.
+SWETA: Nein. Über meinen Plan haben wir nie an einem Rechner gesprochen. Nie am Schreibtisch. Immer nur bei Elke, mit lauter Musik, ohne ein einziges Gerät im Raum. Genau aus diesem Grund.
+> 아니요. 제 계획은 컴퓨터 앞에서 얘기한 적 없어요. 책상에서 결코. 늘 엘케네서만, 음악 크게, 방에 기기 하나 없이. 바로 이 이유 때문에요.
 JAN: Das war die klügste Entscheidung, die wir getroffen haben. Schon bevor wir von dem Mikrofon wussten, haben wir uns so verhalten, als würde jemand mithören. Vorsicht hat uns gerettet.
 > 그게 우리가 내린 가장 현명한 결정이었어. 마이크를 알기도 전에 누가 엿듣는 것처럼 행동했어. 조심이 우릴 구했어.
 HELENE: Und deshalb weiß Patrick nicht, dass Sweta hineingeht. Das ist unser letzter Vorteil. Das Einzige, was er nicht weiß. Den dürfen wir nicht verlieren.

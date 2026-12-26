@@ -2,7 +2,7 @@
 @ep 5
 @title Gisela packt nicht
 @sub 기젤라는 짐을 싸지 않는다 · 다음 주 월요일, 들통난 위장과 새로 날아온 해지 통지
-@info 대사 150턴 · 난이도 B1 · 배경: 4화 사흘 뒤(12월 첫째 주), Wedding — Spreewerk 편집국, 기젤라의 집, 크로이츠베르크의 카트린 법률사무소, 미테의 빈 사무실
+@info 대사 150턴 · 난이도 B1 · 배경: 4화 사흘 뒤(12월 7일 월요일), Wedding — Spreewerk 편집국, 기젤라의 집, 크로이츠베르크의 카트린 법률사무소, 미테의 빈 사무실
 @cast JAN | 얀 코발치크 (45) · 탐사팀장
 @cast MIRA | 미라 아이든 (31) · 데이터 기자
 @cast HELENE | 헬레네 브란트 (59) · 편집장
@@ -64,8 +64,8 @@ LEON: Wir machen eine Liste. Wer weiß was? Und seit wann? Dann sehen wir, wo da
 > 목록을 만드는 거예요. 누가 뭘 아는지, 언제부터 아는지. 그럼 어디서 새는지 보일 거예요.
 SWETA: Der Schwabe denkt wie ein Geheimdienst. Gefällt mir.
 > 슈바벤 친구가 정보기관처럼 생각하네. 마음에 들어.
-HELENE: Gut, Leon, mach die Liste. Und zeig sie nur mir und Jan.
-> 좋아요, 레온, 목록 만들어요. 그리고 나랑 얀한테만 보여 줘요.
+HELENE: Gut, Herr Fischer, machen Sie die Liste. Und zeigen Sie sie nur mir und Jan.
+> 좋아요, 피셔 씨, 목록 만들어요. 그리고 나랑 얀한테만 보여 줘요.
 LEON: Nur euch? Nicht dem ganzen Team?
 > 두 분한테만요? 팀 전체가 아니라요?
 HELENE: Nur uns. Das ist keine Frage von Vertrauen. Das ist eine Frage von Methode.
@@ -200,7 +200,7 @@ KATRIN: Erstens: Der Vermieter war eine GmbH. Eine GmbH kann keinen Eigenbedarf 
 JAN: Deshalb haben sie die Wohnung an eine Person verkauft.
 > 그래서 그 집을 개인한테 판 거군.
 KATRIN: Genau. Dafür muss das Haus in Eigentumswohnungen aufgeteilt werden. Das nennt man Umwandlung.
-> 맞아. 그러려면 건물을 소유 주택들로 쪼개야 해요. 그걸 전환이라고 해요.
+> 맞아. 그러려면 건물을 소유 주택들로 쪼개야 해. 그걸 전환이라고 하지.
 LEON: Und das darf man einfach so?
 > 그건 그냥 해도 돼요?
 KATRIN: Nicht einfach so. Das Haus liegt im Milieuschutzgebiet. Da braucht man eine Genehmigung vom Bezirksamt.
@@ -239,6 +239,12 @@ KATRIN: Spätestens zwei Monate vor Ende der Kündigungsfrist. Aber wir schreibe
 > 해지 기한이 끝나기 최소 두 달 전까지. 하지만 바로 쓰자. 무료로 해 줄게.
 JAN: Danke, Katrin.
 > 고마워, 카트린.
+KATRIN: Nicht für dich. Für Frau Hoffmann. Und noch etwas, Jan: Ist dieser Neffe echt?
+> 너 때문이 아니야. 호프만 씨 때문이지. 그리고 하나 더, 얀. 그 조카는 진짜야?
+JAN: Was meinst du?
+> 무슨 뜻이야?
+KATRIN: Wenn es den Neffen nicht gibt oder er gar nicht einziehen will, ist das vorgetäuschter Eigenbedarf. Das kann teuer werden. Für den Vermieter.
+> 그 조카가 없거나 들어와 살 생각이 없다면 그건 거짓 자가 사용이야. 그럼 비싼 대가를 치를 수 있어. 집주인 쪽이.
 LEON: Entschuldigung, Frau Dr. Wollny… Sie sind doch Medienanwältin? Machen Sie auch Mietrecht?
 > 죄송한데요, 볼니 박사님… 언론 전문 변호사 아니세요? 임대차법도 하세요?
 KATRIN: Ich habe mit Mietrecht angefangen. Vor zwanzig Jahren, in Neukölln. Dann kamen Journalisten wie Jan mit ihren Problemen.
@@ -247,12 +253,6 @@ JAN: Katrin prüft jeden Text von uns, bevor er erscheint.
 > 카트린은 우리 기사가 나가기 전에 전부 검토해.
 KATRIN: Und ich streiche viel. Das werden Sie noch merken, Herr Fischer.
 > 그리고 많이 지워요. 피셔 씨도 곧 알게 될 거예요.
-KATRIN: Nicht für dich. Für Frau Hoffmann. Und noch etwas, Jan: Ist dieser Neffe echt?
-> 너 때문이 아니야. 호프만 씨 때문이지. 그리고 하나 더, 얀. 그 조카는 진짜야?
-JAN: Was meinst du?
-> 무슨 뜻이야?
-KATRIN: Wenn es den Neffen nicht gibt oder er gar nicht einziehen will, ist das vorgetäuschter Eigenbedarf. Das kann teuer werden. Für den Vermieter.
-> 그 조카가 없거나 들어와 살 생각이 없다면 그건 거짓 자가 사용이야. 그럼 비싼 대가를 치를 수 있어. 집주인 쪽이.
 
 # 장면 4 — DREI FRAGEN
 MIRA: Ich habe das Wohnungsgrundbuch gefunden. Die Umwandlung wurde im Oktober 2025 eingetragen.
@@ -274,7 +274,7 @@ LEON: Können wir eine Anfrage stellen? Nach dem Informationsfreiheitsgesetz?
 JAN: Woher kennst du das Gesetz?
 > 그 법은 어떻게 알아?
 LEON: Aus der Journalistenschule. Erste Woche.
-> 언론대학원에서요. 첫 주에 배웠어요.
+> 저널리즘 스쿨에서요. 첫 주에 배웠어요.
 JAN: Gut. Schreib die Anfrage. Heute noch.
 > 좋아. 청구서 써. 오늘 안에.
 LEON: Und Jan… die Liste ist fertig. Die Liste mit dem Leck.
@@ -328,7 +328,7 @@ JAN: Gar nichts?
 > 아무것도?
 TOBI: Doch. Een Schild am Fenster. «Zu vermieten. Büroflächen ab sofort.»
 = Doch. Ein Schild am Fenster. «Zu vermieten. Büroflächen ab sofort.»
-> 아니, 하나 있다. 창문에 팻말. «임대 중. 사무 공간 즉시 입주 가능.»
+> 아니, 있긴 있어. 창문에 팻말. «임대 중. 사무 공간 즉시 입주 가능.»
 JAN: Ein Student, der in einem leeren Büro wohnt.
 > 빈 사무실에 사는 대학생이라.
 TOBI: Und noch wat, Jan. Unten am Briefkasten steht ooch keen Sommer. Da steht nur ein Name. «Spreeblick».

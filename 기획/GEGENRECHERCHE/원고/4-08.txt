@@ -56,7 +56,7 @@ ELKE: Denn is et jut, dat de herkommst. Hier darfste wieda een Jewissen haben. H
 = Dann ist es gut, dass du herkommst. Hier darfst du wieder ein Gewissen haben. Hier bist du nicht die Frau aus dem Büro. Hier bist du die Sweta, die bei mir seit Jahren am Tresen sitzt. Vergiss das nicht.
 > 그럼 네가 여기 오는 게 좋은 거야. 여기선 다시 양심을 가져도 돼. 여기선 넌 사무실의 그 여자가 아니야. 여기선 몇 년째 내 카운터에 앉는 스베타야. 잊지 마.
 SWETA: Das vergesse ich nicht, Elke. Solange du die Abende zählst, finde ich immer zurück. Du bist mein Faden aus dem Labyrinth. Ohne dich würde ich mich da drin verlieren.
-> 안 잊어, 엘케. 네가 저녁을 세는 한 난 늘 돌아와. 넌 미로에서 나오는 내 실이야. 너 없이면 난 거기서 날 잃을 거야.
+> 안 잊어, 엘케. 네가 저녁을 세는 한 난 늘 돌아와. 넌 미로에서 나오는 내 실이야. 너 없으면 난 거기서 날 잃을 거야.
 
 # 장면 1 — DIE UNTERE ETAGE
 SWETA: Jan, ich bin unten gewesen. Zum ersten Mal. Ich beschreibe es dir genau, so wie ich es im Kopf behalten habe. Schreib mit, Mira.
@@ -100,11 +100,11 @@ JAN: Also fließt das Geld aus zwei Richtungen. Aber in dieselbe Fabrik. Sweta, 
 SWETA: Teilweise. «Tempelhof» hatte beide Kürzel. ZV-LUX und TP-ADV. Beide zahlen für Tempelhof. «Pflege» hatte nur TP-ADV. Und die Projekte in anderen Ländern hatten nur ZV-LUX.
 > 일부요. «템펠호프»엔 약어가 둘 다 있었어요. ZV-LUX와 TP-ADV. 둘 다 템펠호프를 지불해요. «요양»엔 TP-ADV만. 그리고 다른 나라 프로젝트엔 ZV-LUX만.
 JAN: Das ergibt ein Muster. TP-ADV, der heimische Geldgeber, zahlt für inländische Geschäftsinteressen. Tempelhof, Pflege, Energie. Immer da, wo ein Markt gekapert werden soll.
-> 패턴이 생겨. TP-ADV, 토박이 자금줄은 국내 사업 이익을 위해 지불해. 템펠호프, 요양, 에너지. 늘 시장이 탈취될 곳에.
+> 패턴이 생겨. TP-ADV, 국내 자금줄은 국내 사업 이익을 위해 지불해. 템펠호프, 요양, 에너지. 늘 시장이 탈취될 곳에.
 MIRA: Und ZV-LUX, die ausländische Spur, zahlt für die Projekte in anderen Ländern und für «Tempelhof — beide». Für die reine Spaltung. Für das Chaos selbst.
 > 그리고 ZV-LUX, 외국 쪽은 다른 나라 프로젝트와 «템펠호프 — 양쪽»을 지불해요. 순수한 분열을 위해. 혼란 그 자체를 위해.
 SWETA: Und genau da liegt der Punkt, den wir die ganze Zeit gesucht haben. Bei Tempelhof überschneiden sich beide. Der heimische Investor will das Grundstück. Der ausländische will die gespaltene Stadt. Dasselbe Werkzeug dient beiden.
-> 그리고 바로 거기에 우리가 내내 찾던 핵심이 있어요. 템펠호프에서 둘이 겹쳐요. 토박이 투자자는 그 땅을 원해요. 외국 쪽은 분열된 도시를 원하고요. 같은 도구가 둘 다 섬겨요.
+> 그리고 바로 거기에 우리가 내내 찾던 핵심이 있어요. 템펠호프에서 둘이 겹쳐요. 국내 투자자는 그 땅을 원해요. 외국 쪽은 분열된 도시를 원하고요. 같은 도구가 둘 다 섬겨요.
 MIRA: Warte, Sweta. Ich muss das kritisch prüfen, bevor wir uns zu sicher sind. Zwei Kürzel an einem Whiteboard — ist das wirklich schon der Beweis für zwei Geldquellen? Oder lesen wir zu viel hinein?
 > 잠깐요, 스베타. 너무 확신하기 전에 비판적으로 봐야 해요. 화이트보드의 약어 둘 — 그게 정말 벌써 두 돈줄의 증거예요? 아니면 우리가 과잉 해석하는 거예요?
 SWETA: Gute Frage, Mira. Allein die Kürzel wären zu dünn. Aber ich habe mehr gesehen. Neben den Kürzeln standen Beträge. Und Währungen. ZV-LUX in Euro über ein Luxemburger Konto. TP-ADV als «Beratungshonorar».
@@ -137,8 +137,8 @@ JAN: Nur ein Spitzname. Aber wir haben eine Beschreibung: älter, sehr höflich,
 > 별명만. 근데 우린 묘사가 있어. 나이 든, 아주 정중한, 조용한, 디지털 대신 종이, 원 상징, 그루네발트 연결. 그건 거의 몽타주야. 이름만 빠졌어.
 SWETA: Den Namen bekomme ich nicht heute. Vielleicht nie von Nadja. Aber ich habe sein Gesicht beschrieben bekommen und seine Gewohnheiten. Und Gewohnheiten verraten einen Menschen am Ende sicherer als ein Name.
 > 이름은 오늘 못 얻어요. 어쩌면 나자한테선 영영. 근데 그 얼굴 묘사랑 습관은 얻었어요. 그리고 습관이 결국 이름보다 더 확실하게 사람을 드러내죠.
-MIRA: Weil der Vermittler die Verbindung herstellt, ohne dass die Kunden sie sehen. Thal weiß, dass beide Zahlungen in dieselbe Fabrik fließen. Die Kunden wissen es nicht. Oder wollen es nicht wissen.
-> 중개자가 고객들이 못 보게 연결을 만드니까요. 탈은 두 지불이 같은 공장으로 흘러드는 걸 알아요. 고객들은 몰라요. 아니면 알고 싶어 하지 않거나.
+MIRA: Und nur der Vermittler sieht die ganze Verbindung. Die Kunden sehen sie nicht. Thal weiß, dass beide Zahlungen in dieselbe Fabrik fließen. Die Kunden wissen es nicht. Oder wollen es nicht wissen.
+> 그리고 전체 연결을 보는 건 중개자뿐이에요. 고객들은 못 봐요. 탈은 두 지불이 같은 공장으로 흘러드는 걸 알아요. 고객들은 몰라요. 아니면 알고 싶어 하지 않거나.
 JAN: Und das ist die eigentliche Geschichte dieses ganzen Teils. Nicht «Russland greift an». Nicht «Investor manipuliert». Sondern: Ein Vermittler verkauft deutsche Profitgier und ausländisches Chaos aus demselben Büro. Beide zahlen, beide bekommen, was sie wollen.
 > 그리고 그게 이 부 전체의 진짜 이야기야. «러시아가 공격한다»가 아니라. «투자자가 조작한다»도 아니라. 한 중개자가 독일의 탐욕과 외국의 혼란을 같은 사무실에서 판다는 것. 둘 다 지불하고, 둘 다 원하는 걸 얻어.
 HELENE: Und wo überschneiden sie sich am gefährlichsten? Dort, wo der deutsche Profit die ausländische Spaltung zufällig verstärkt. Tempelhof baut den Investor reich — und spaltet nebenbei die Stadt. Ein Projekt, zwei Gewinner.
@@ -149,10 +149,10 @@ JAN: Ein Nebenprodukt, das eine Gesellschaft zerfrisst, während niemand es dire
 > 아무도 직접 원하지 않았는데 사회를 갉아먹는 부산물. 하나는 돈을 원했고, 하나는 혼란을 원했고, 그 결과 자기 자신을 더는 못 믿는 도시가 나와. 가장 쓰라린 형태의 피해야. 아무도 책임을 안 느끼는 피해.
 SWETA: Und meine Aufgabe ist, genau diese Verantwortungslosigkeit sichtbar zu machen. Namen an die Türen zu schreiben, hinter denen sich alle verstecken. Der Investor, der Ausländer, der Vermittler, der Gärtner. Alle vier Türen.
 > 그리고 제 임무는 바로 이 무책임을 보이게 만드는 거예요. 다들 숨는 문에 이름을 쓰는 것. 투자자, 외국 쪽, 중개자, 정원사. 네 문 모두.
-HELENE: Vier Türen. Aber erst, wenn wir hinter jede schauen können. Noch haben wir nur Umrisse. Deshalb, Sweta: morgen der Ordner, dann raus. Umrisse werden zu Beweisen, aber nicht auf einmal. Schritt für Schritt.
-> 네 문. 근데 문마다 그 뒤를 볼 수 있을 때에야. 아직은 윤곽만 있어요. 그래서, 스베타. 내일 폴더, 그다음 나와요. 윤곽이 증거가 돼요, 근데 한 번에가 아니라. 한 걸음씩.
-SWETA: Und beide merken nicht, dass sie dasselbe Werkzeug benutzen. Der Investor denkt, er kauft Marktvorteil. Der Ausländer denkt, er kauft Destabilisierung. In Wahrheit füttern beide dieselbe Maschine. Und die Maschine wächst.
-> 그리고 둘 다 같은 도구를 쓰는 걸 몰라요. 투자자는 시장 우위를 산다고 생각해요. 외국 쪽은 불안정을 산다고 생각하고요. 사실 둘 다 같은 기계를 먹여요. 그리고 기계는 자라죠.
+HELENE: Vier Türen. Aber erst, wenn wir hinter jede schauen können. Noch haben wir nur Umrisse. Deshalb, Sweta: kein Risiko für schnelle Antworten. Umrisse werden zu Beweisen, aber nicht auf einmal. Schritt für Schritt.
+> 네 문. 근데 문마다 그 뒤를 볼 수 있을 때에야. 아직은 윤곽만 있어요. 그래서, 스베타. 빠른 답을 얻으려고 위험을 무릅쓰지 마요. 윤곽이 증거가 돼요, 근데 한 번에가 아니라. 한 걸음씩.
+SWETA: Und das Perfide ist: Die beiden Kunden merken nicht, dass sie dasselbe Werkzeug benutzen. Der Investor denkt, er kauft Marktvorteil. Der Ausländer denkt, er kauft Destabilisierung. In Wahrheit füttern beide dieselbe Maschine. Und die Maschine wächst.
+> 그리고 교묘한 건, 두 고객 모두 같은 도구를 쓰는 걸 모른다는 거예요. 투자자는 시장 우위를 산다고 생각해요. 외국 쪽은 불안정을 산다고 생각하고요. 사실 둘 다 같은 기계를 먹여요. 그리고 기계는 자라죠.
 HELENE: Dann müssen wir bei der Berichterstattung extrem vorsichtig sein. Wenn wir schreiben «Russland steckt dahinter», machen wir den inländischen Investor unsichtbar. Er versteckt sich hinter der ausländischen Spur.
 > 그럼 보도할 때 극도로 조심해야 해요. «러시아가 배후다»라고 쓰면 국내 투자자를 안 보이게 만들어요. 그는 외국 흔적 뒤에 숨어요.
 JAN: Genau das ist die Falle, Helene. Die bequeme Geschichte heißt «ausländische Einmischung». Die wird gern gelesen, gern geteilt. Aber sie lässt den deutschen Profiteur vom Haken. Und der ist für uns greifbarer.
@@ -175,14 +175,14 @@ NADJA: Sehen Sie dieses Whiteboard. Die meisten Agenturen denken in «links» un
 > 이 화이트보드를 봐요. 대부분 에이전시는 «좌»와 «우»로 생각해요. 그건 유치원이죠. 우린 방향으로 생각 안 해요. 온도로 생각해요. 이해해요?
 SWETA: Temperatur. Je heißer der Streit, desto besser das Geschäft. Das hat mir jemand mal in Moskau so erklärt. Ich dachte, das sei nur dort so.
 > 온도. 다툼이 뜨거울수록 사업이 좋다. 모스크바에서 누가 저한테 그렇게 설명한 적 있어요. 전 거기서만 그런 줄 알았죠.
-NADJA: Es ist überall so, wo jemand klug genug ist. Sehen Sie Tempelhof. Wir bedienen die Befürworter und die Gegner. Warum? Weil ein Kunde will, dass gebaut wird, und ein anderer will, dass die Stadt sich zerfleischt. Wir liefern beidem.
+NADJA: Es ist überall so, wo jemand klug genug ist. Sehen Sie Tempelhof. Wir bedienen die Befürworter und die Gegner. Warum? Weil ein Kunde will, dass gebaut wird, und ein anderer will, dass die Stadt sich zerfleischt. Wir bedienen beide.
 > 누가 충분히 영리한 곳이면 어디나 그래요. 템펠호프를 봐요. 우린 찬성파와 반대파를 다 다뤄요. 왜? 한 고객은 건축되길 원하고, 다른 고객은 도시가 서로 물어뜯길 원하니까요. 우린 둘 다한테 납품해요.
 SWETA: Aber ist das nicht gefährlich? Wenn die beiden Kampagnen sich zu sehr ähneln, könnte jemand merken, dass sie aus derselben Werkstatt kommen.
 > 근데 위험하지 않아요? 두 캠페인이 너무 비슷하면 누가 같은 공방에서 나온 걸 알아챌 수 있잖아요.
 NADJA: Deshalb geben wir ihnen verschiedene Handschriften. Andere Schriftarten, andere Tonlagen, andere Fehler sogar. Die Pro-Seite klingt jung und wütend. Die Contra-Seite klingt alt und besorgt. Niemand vermutet dieselbe Hand.
 > 그래서 서로 다른 필체를 줘요. 다른 글꼴, 다른 어조, 심지어 다른 오류까지. 찬성 쪽은 젊고 화나게 들려요. 반대 쪽은 늙고 걱정스럽게 들리고요. 아무도 같은 손을 의심 안 해요.
 SWETA: Clever. Zwei Masken für dieselbe Fabrik. Und wenn doch mal ein Journalist die Verbindung findet?
-> 영리해요. 같은 공장에 가면 둘. 그래도 어쩌다 기자가 연결을 찾으면요?
+> 영리해요. 같은 공장, 가면은 둘. 그래도 어쩌다 기자가 연결을 찾으면요?
 NADJA: Dann haben wir Phase eins. Genau das, was wir bei diesem lästigen kleinen Medium gemacht haben. Wir zerstören zuerst seine Glaubwürdigkeit. Ein Journalist, dem keiner mehr glaubt, kann finden, was er will. Es nützt ihm nichts.
 > 그럼 1단계가 있죠. 이 성가신 작은 매체한테 바로 그걸 했어요. 먼저 신뢰성을 파괴해요. 아무도 더는 안 믿는 기자는 뭘 찾든 소용없어요.
 SWETA: Zuerst den Ruf zerstören, dann kann er die Wahrheit finden, so viel er will. Das ist… wirklich durchdacht. Ihr seid eurer Zeit voraus, Nadja.
@@ -220,7 +220,7 @@ SWETA: Ein einziger großer Kunde für das ganze Ausland. Das klingt nach einem 
 NADJA: Das sagen Sie, nicht ich. Ich sage nur: zuverlässig und geduldig. Solche Kunden denken nicht in Quartalen, sondern in Jahrzehnten. Das ist selten. Und sehr angenehm für die Planung.
 > 그건 당신이 말한 거예요, 제가 아니라. 전 그저 믿을 만하고 참을성 있다고만. 그런 고객은 분기가 아니라 수십 년으로 생각해요. 드물죠. 그리고 계획엔 아주 편하고요.
 SWETA: Und der heimische Kunde? Der für Tempelhof und Pflege? Denkt der auch in Jahrzehnten?
-> 그럼 토박이 고객은요? 템펠호프랑 요양 하는? 그 사람도 수십 년으로 생각해요?
+> 그럼 국내 고객은요? 템펠호프랑 요양 하는? 그 사람도 수십 년으로 생각해요?
 NADJA: Nein, der ist ungeduldiger. Der will schnelle Ergebnisse, weil er konkrete Geschäfte hat. Grundstücke, Firmen, Übernahmen. Aber er zahlt gut und, was wichtiger ist, er öffnet Türen. Dieser Kunde kennt alle. In Grunewald zum Beispiel.
 > 아니요, 그 사람은 더 조급해요. 구체적 사업이 있어서 빠른 결과를 원해요. 땅, 회사, 인수. 근데 돈을 잘 내고, 더 중요한 건, 문을 열어 줘요. 이 고객은 다 알아요. 예를 들면 그루네발트에서.
 SWETA: Ist dieser Kunde eine einzelne Person? Oder eine Firma? Ich frage nur, weil ich wissen will, wie wichtig das Projekt ist, an dem ich arbeite.
@@ -252,7 +252,7 @@ JAN: Richtig. Eins nach dem anderen. Grunewald ist noch nicht dran. Jetzt zählt
 
 # 장면 6 — DER AUFTRAG, DER ALLES ÄNDERT
 NADJA: So, Below, genug Theorie. Zeit für echte Arbeit. Sie bekommen Ihr erstes Projekt unten. Und es ist ein wichtiges. Der heimische Kunde hat es persönlich angefordert. Mit Ihnen namentlich.
-> 자, 벨로, 이론은 충분해요. 진짜 일 할 시간이에요. 아래층 첫 프로젝트를 받아요. 그리고 중요한 거예요. 토박이 고객이 직접 요청했어요. 당신을 지목해서요.
+> 자, 벨로, 이론은 충분해요. 진짜 일 할 시간이에요. 아래층 첫 프로젝트를 받아요. 그리고 중요한 거예요. 국내 고객이 직접 요청했어요. 당신을 지목해서요.
 SWETA: Mit mir namentlich? Ich bin erst drei Wochen hier. Woher kennt ein Kunde meinen Namen?
 > 절 지목해서요? 전 여기 3주밖에 안 됐어요. 고객이 제 이름을 어떻게 알아요?
 NADJA: Das sollte Sie freuen, nicht beunruhigen. Es heißt, Sie sind aufgefallen. Im positiven Sinn. Jemand hat Ihre Arbeitsproben gesehen und gesagt: «Die kann Russisch und hat keine Skrupel. Die will ich für Gegenfeuer.»
@@ -263,8 +263,8 @@ NADJA: Das darf ich nicht sagen. Aber es war jemand, dessen Wort hier Gewicht ha
 > 그건 말 못 해요. 근데 여기서 말에 무게가 있는 사람이었어요. 큰 무게. 그냥 잘하세요, 벨로. 한번 지목되면 빨리 올라가요. 아니면 빨리 떨어지거나. 하기 나름이죠.
 SWETA: Dann werde ich gut sein. Sehr gut. Ich will steigen, nicht fallen. Zeigen Sie mir, was ich zu tun habe.
 > 그럼 잘할게요. 아주. 올라가고 싶지 떨어지고 싶진 않아요. 제가 뭘 해야 하는지 보여 주세요.
-NADJA: Weil Ihre Arbeit oben aufgefallen ist. Jemand hat gesehen, wie gut Sie die russischsprachige Zielgruppe erreichen. Und dieses Projekt braucht genau das. Russischsprachig, präzise, diskret.
-> 위층에서 당신 일이 눈에 띄었으니까요. 누가 당신이 러시아어권 타깃에 얼마나 잘 닿는지 봤어요. 그리고 이 프로젝트가 바로 그걸 필요로 해요. 러시아어, 정밀, 신중.
+NADJA: Gern. Wie gesagt, Ihre Arbeit oben ist aufgefallen. Jemand hat gesehen, wie gut Sie die russischsprachige Zielgruppe erreichen. Und dieses Projekt braucht genau das. Russischsprachig, präzise, diskret.
+> 좋아요. 말했듯이 위층에서 당신 일이 눈에 띄었어요. 누가 당신이 러시아어권 타깃에 얼마나 잘 닿는지 봤어요. 그리고 이 프로젝트가 바로 그걸 필요로 해요. 러시아어, 정밀, 신중.
 SWETA: Gut. Worum geht es? Welche Zielgruppe, welche Botschaft?
 > 좋아요. 뭐에 관한 거예요? 어떤 타깃, 어떤 메시지?
 NADJA: Hier ist die Mappe. Lesen Sie in Ruhe. Das Projekt heißt intern «Gegenfeuer». Es geht um ein Enthüllungsmedium, das uns Ärger macht. Wir sollen seine Glaubwürdigkeit zersetzen.
@@ -309,12 +309,12 @@ SWETA: Jede Schwäche ein Hebel. Verstanden. Ich studiere sie gründlich. … Un
 > 약점 하나하나가 지렛대. 알겠어요. 꼼꼼히 공부할게요. … 그리고 그렇게 말하면서 직원 폴더에서 제 얼굴은 못 봐요. 근데 얀, 헬레네, 미라, 레온 얼굴은 있어요. 그리고 레온 옆에 메모. «불안정, 의심하기 쉬움 — 피뢰침으로 활용».
 JAN: «Als Blitzableiter nutzen.» Sweta, hörst du, was das bedeutet? Patrick hat Leon gezielt als Verdächtigen aufgebaut. Das Programm nur auf drei Rechnern, das Lenken des Verdachts auf Leon — alles Plan. Leon war als Sündenbock eingeplant. Von Anfang an.
 > «피뢰침으로 활용.» 스베타, 그게 무슨 뜻인지 들려? 파트리크가 레온을 일부러 용의자로 세웠어. 프로그램을 세 대에만, 레온한테 의심을 돌린 것 — 전부 계획이야. 레온은 처음부터 희생양으로 짜여 있었어.
-SWETA: Ich sehe es, Jan. Schwarz auf weiß. Und das ist der Beweis, der für sich selbst spricht. Nicht Nadjas Wort, sondern ihr eigenes Dokument. Ich habe es gesehen, ich habe es mir eingeprägt, Seite für Seite. Jetzt reicht es.
-> 봐요, 얀. 흑백으로. 그리고 그게 스스로 말하는 증거예요. 나자 말이 아니라 그들 자신의 문서. 봤어요, 새겼어요, 한 장씩. 이제 충분해요.
-JAN: Dann komm raus, Sweta. Du hast alles. Den Namen pw_admin, die zwei Geldquellen, den Gärtner, Grunewald, und jetzt den Beweis, dass Leon bewusst zum Sündenbock gemacht wurde. Mehr brauchen wir nicht. Komm zu Elke.
-> 그럼 나와, 스베타. 다 가졌어. pw_admin 이름, 두 돈줄, 정원사, 그루네발트, 그리고 이제 레온이 의도적으로 희생양이 됐다는 증거. 더는 필요 없어. 엘케네로 와.
-SWETA: Ich komme, Jan. Ich lösche nichts, ich nehme nichts mit, ich lasse alles, wie es ist. Nur in meinem Kopf trage ich es hinaus. Morgen bin ich wieder Sweta. Bei Elke. Mit dem größten Bier, das Tobi je bezahlt hat.
-> 갈게요, 얀. 아무것도 안 지우고, 안 가져가고, 전부 그대로 둬요. 머릿속으로만 들고 나가요. 내일 전 다시 스베타예요. 엘케네서. 토비가 지금껏 산 것 중 제일 큰 맥주와.
+SWETA: Ich sehe es, Jan. Schwarz auf weiß. Nicht Nadjas Wort, sondern ihr eigenes Dokument. Ich präge es mir ein, Zeile für Zeile. Aber ich bleibe ruhig. Nadja steht noch neben mir.
+> 봐요, 얀. 흑백으로. 나자 말이 아니라 그들 자신의 문서. 한 줄 한 줄 새겨요. 근데 침착할게요. 나자가 아직 옆에 서 있어요.
+JAN: Gut. Ruhig bleiben. Sag nichts, zeig nichts. Die zwei Geldquellen, den Gärtner, Grunewald und jetzt den Beweis, dass Leon bewusst zum Sündenbock gemacht wurde — das alles haben wir schon. Bedank dich, als wäre es ein ganz normaler Auftrag.
+> 좋아. 침착하게. 아무 말도, 아무 티도 내지 마. 두 돈줄, 정원사, 그루네발트, 그리고 이제 레온이 의도적으로 희생양이 됐다는 증거 — 그건 다 이미 가졌어. 아주 평범한 일감인 것처럼 고맙다고 해.
+SWETA: Keine Sorge, Jan. Ich lösche nichts, ich nehme nichts mit, ich lasse alles, wie es ist. Nur in meinem Kopf trage ich es hinaus. Und jetzt bedanke ich mich bei Nadja.
+> 걱정 마요, 얀. 아무것도 안 지우고, 안 가져가고, 전부 그대로 둬요. 머릿속으로만 들고 나가요. 그리고 이제 나자한테 고맙다고 할게요.
 SWETA: Danke, Nadja. Ich werde Sie nicht enttäuschen. … Und während ich das sage, öffne ich den Ordner und sehe den Namen des Kontos, das alles hochlädt. Ein kurzer Name. Zwei Buchstaben und ein Wort. «pw_admin».
 > 고마워요, 나자. 실망시키지 않을게요. … 그리고 그렇게 말하면서 폴더를 열고 전부를 올리는 계정 이름을 봐요. 짧은 이름. 글자 둘과 단어 하나. «pw_admin».
 JAN: pw. Sweta, hörst du mich übers Gerät? pw. Patrick Wendt. Das ist der Beweis, den wir brauchten. Komm heute Abend raus. Du hast genug. Mehr als genug. Komm zu Elke.
@@ -323,12 +323,12 @@ SWETA: Noch nicht, Jan. Ich habe den Namen. Aber ich habe erst heute den Ordner.
 > 아직은 아니에요, 얀. 이름은 얻었어요. 근데 폴더는 오늘에야 받았어요. 내일 그 안에 뭐가 있는지 봐요. 그리고 «pw_admin»이 진짜 파트리크인지 아니면 그냥 가명인지. 하루만 더. 딱 하루.
 JAN: Sweta, hör mir zu. Nadja hat dir gerade selbst erzählt, dass der Hack auf uns bestellt war. Dass Patrick als falscher Retter kam. Dass er über die Mikrofone mithört. Das ist alles. Das ist die ganze Geschichte.
 > 스베타, 들어 봐. 나자가 방금 직접 말했어. 우리 해킹이 주문됐다고. 파트리크가 가짜 구원자로 왔다고. 그가 마이크로 엿듣는다고. 그게 전부야. 그게 이야기 전체야.
-SWETA: Aus Nadjas Mund, ja. Aber Nadjas Wort ist keine Quelle, die ich zitieren kann. Ich kann nicht schreiben «eine Frau in einem Büro hat mir das erzählt». Ich brauche etwas aus dem Ordner. Etwas, das für sich selbst spricht.
-> 나자 입에서, 네. 근데 나자 말은 제가 인용할 수 있는 출처가 아니에요. «어떤 사무실의 여자가 저한테 말했다»고 못 써요. 폴더에서 뭔가가 필요해요. 스스로 말하는 뭔가.
+SWETA: Aus Nadjas Mund, ja. Aber Nadjas Wort ist keine Quelle, die ich zitieren kann. Ich kann nicht schreiben «eine Frau in einem Büro hat mir das erzählt». Ich brauche mehr aus dem Ordner. Etwas, das für sich selbst spricht.
+> 나자 입에서, 네. 근데 나자 말은 제가 인용할 수 있는 출처가 아니에요. «어떤 사무실의 여자가 저한테 말했다»고 못 써요. 폴더에서 더 많은 게 필요해요. 스스로 말하는 뭔가.
 JAN: Das ist richtig. Aber bedenke: Je länger du bleibst, desto größer die Gefahr. Patrick ist bei HH ein und aus. Wenn er dich sieht und erkennt, bist du in einem Gebäude mit dem Mann, der uns verraten hat. Allein.
 > 맞아. 근데 생각해. 오래 있을수록 위험이 커져. 파트리크가 HH를 드나들어. 그가 널 보고 알아보면, 넌 우릴 배신한 그자와 한 건물에 있어. 혼자.
 SWETA: Ich weiß. Aber ich habe einen Vorteil: Ich weiß, dass er da ist. Er weiß nicht, dass ich da bin. In meinem alten Beruf war das der ganze Unterschied zwischen Jäger und Beute. Ich sehe ihn zuerst. Immer.
-> 알아요. 근데 전 이점이 있어요. 그가 거기 있다는 걸 제가 알아요. 그는 제가 거기 있는 걸 모르고요. 제 옛 직업에선 그게 사냥꾼과 사냥감의 전부의 차이였어요. 제가 그를 먼저 봐요. 늘.
+> 알아요. 근데 전 이점이 있어요. 그가 거기 있다는 걸 제가 알아요. 그는 제가 거기 있는 걸 모르고요. 제 옛 직업에선 그게 사냥꾼과 사냥감을 가르는 전부였어요. 제가 그를 먼저 봐요. 늘.
 HELENE: Einen Tag, Sweta. Nicht mehr. Morgen siehst du in den Ordner, sicherst mit den Augen, was du brauchst, und kommst raus. Danach gehst du nicht mehr hinein. Das ist eine Anweisung, keine Bitte.
 > 하루예요, 스베타. 그 이상은 안 돼요. 내일 폴더를 보고, 필요한 걸 눈으로 담고, 나와요. 그 뒤엔 다시 안 들어가요. 그건 지시예요, 부탁이 아니라.
 SWETA: Einverstanden, Helene. Einen Tag. Und dann komme ich zu Elke, trinke das größte Bier, das Tobi mir versprochen hat, und bin wieder nur Sweta. Für immer. Das verspreche ich.

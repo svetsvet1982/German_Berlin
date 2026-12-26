@@ -122,7 +122,7 @@ GERLACH: Ich bin nicht dumm, Mädchen. Ich weiß, dass die mehr abrechnen, als s
 > 난 멍청하지 않아, 아가씨. 그쪽이 하는 것보다 많이 청구하는 거 알아. 40년 동안 청구서를 찍었다고. 근데 내 연금이 912유로야. 월세가 630유로고. 직접 계산해 봐.
 MIRA: Zweihundertzweiundachtzig für alles andere.
 > 다른 모든 것에 282유로.
-GERLACH: Für Strom, Essen, Telefon, Medikamente-Zuzahlung. Die fünfzig sind keine Bestechung. Die sind mein Abendbrot in der letzten Woche.
+GERLACH: Für Strom, Essen, Telefon, Zuzahlung für Medikamente. Die fünfzig sind keine Bestechung. Die sind mein Abendbrot in der letzten Woche.
 > 전기, 식비, 전화, 약값 본인 부담. 그 50은 뇌물이 아니야. 마지막 주 저녁밥이지.
 MIRA: Haben Sie mal Grundsicherung beantragt?
 > 기초보장 신청해 보신 적 있어요?
@@ -208,7 +208,7 @@ MIRA: Mama? Ich kann nicht schlafen.
 > 엄마? 잠이 안 와요.
 HATICE: Was ist passiert? Ist jemand gestorben?
 > 무슨 일이야? 누가 돌아가셨니?
-MIRA: Nein. Ein Mann hat mir heute erzählt, wie viel seine Rente ist. Und ich habe ihm Emine erzählt. Nicht Mira. Ich lüge jeden Tag Menschen an, die mir vertrauen.
+MIRA: Nein. Ein Mann hat mir heute erzählt, wie viel seine Rente ist. Und ich habe ihm gesagt, ich heiße Emine. Nicht Mira. Ich lüge jeden Tag Menschen an, die mir vertrauen.
 > 아니요. 오늘 할아버지 한 분이 연금이 얼마인지 말해 주셨어요. 그리고 전 에미네라고 했어요. 미라가 아니라. 저를 믿는 사람들한테 매일 거짓말해요.
 HATICE: Emine ist dein Name. Das ist keine Lüge.
 > 에미네는 네 이름이야. 그건 거짓말이 아니야.
@@ -261,7 +261,7 @@ JAN: Was hat sie gesagt?
 MIRA: «Das wird nachträglich korrigiert. Das machen alle so. Lass die Verwaltung die Verwaltung machen.» Und dann hat sie Ioana nach Spandau versetzt.
 > «나중에 정정돼. 다들 그렇게 해. 행정은 행정한테 맡겨.» 그리고 이오아나를 슈판다우로 보냈어요.
 SWETA: Das ist kein Zufall. Ioana hat mit dir geredet. Jetzt wird sie entfernt.
-> 우연이 아니에요. 이오아나가 당신이랑 얘기했죠. 이제 치워지는 거예요.
+> 우연이 아니에요. 이오아나가 미라랑 얘기했죠. 이제 치워지는 거예요.
 MIRA: Wegen mir.
 > 저 때문에요.
 JAN: Wegen einer Firma, die Menschen versetzt, sobald sie Fragen hören. Nicht wegen dir.
@@ -286,8 +286,8 @@ IOANA: Ich muss ab Montag nach Spandau. Zu «Herbstzeit». Schott sagt, weil sie
 > 월요일부터 슈판다우로 가야 해. «Herbstzeit»로. 쇼트는 거기 사람이 필요하대. 근데 왜인지 알아. 내가 너랑 얘기해서야.
 MIRA: Ioana, das tut mir leid.
 > 이오아나, 미안해요.
-IOANA: Nicht dir. Ich bin froh, dass jemand gefragt hat. Acht Monate lang hat niemand gefragt. Nicht mal ich.
-> 너한테가 아니야. 누가 물어봐서 기뻐. 8개월 동안 아무도 안 물었어. 나조차도.
+IOANA: Muss es nicht. Ich bin froh, dass jemand gefragt hat. Acht Monate lang hat niemand gefragt. Nicht mal ich.
+> 미안해하지 마. 누가 물어봐서 기뻐. 8개월 동안 아무도 안 물었어. 나조차도.
 MIRA: Kann ich etwas für dich tun?
 > 내가 뭐 해 줄 수 있는 거 있어요?
 IOANA: Du hast gefragt, wo ich wohne. Ich habe gesagt, frag nicht. Jetzt sage ich: Willst du sehen, wie wir wohnen?
@@ -300,6 +300,7 @@ MIRA: Ich komme mit einem Freund. Er ist Taxifahrer. Er fährt ohne Taxameter.
 > 친구랑 갈게요. 택시 기사예요. 미터기 안 켜고 달려요.
 IOANA: Gut. Und Emine — wenn du es gesehen hast, dann weißt du, warum wir keine Fragen stellen.
 > 좋아. 그리고 에미네 — 그걸 보고 나면 우리가 왜 질문을 안 하는지 알게 될 거야.
+
 # 에필로그 — DIE REGELN FÜR SAMSTAG
 TOBI: Samstag? Spandau? Ick bin dabei. Und ick nehm keene Kamera mit.
 = Samstag? Spandau? Ich bin dabei. Und ich nehme keine Kamera mit.

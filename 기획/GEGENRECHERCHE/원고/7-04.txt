@@ -155,7 +155,7 @@ ROTHE: Ich kenne keinen Haase. Aber wenn er nicht mehr eingeladen wird, rufen Si
 MIRA: Und Sie? Bereuen Sie es?
 > 그럼 로테 씨는요? 후회하세요?
 ROTHE: Jeden Montag, wenn ich die Miete zahle. Und keinen einzigen Sonntag, wenn ich in den Spiegel schaue.
-> 월세 낼 때 월요일마다요. 그리고 거울 볼 때 일요일엔 단 한 번도 안 해요.
+> 월세 내는 월요일마다요. 그리고 거울을 보는 일요일엔 단 한 번도 안 해요.
 
 # 장면 4 — DER BESPRECHUNGSRAUM
 SANDMANN: Sie haben zwei Stunden, Herr Kowalczyk. Lesen Sie. Schreiben Sie Ihre Fragen. Ich lese Zeitung.
@@ -172,10 +172,10 @@ JAN: Er ist gründlich. Ideen hat er selbst.
 > 철저한 사람이에요. 아이디어는 스스로 내요.
 SANDMANN: Natürlich. Lesen Sie.
 > 물론이죠. 읽으세요.
-JAN: … Havel Dividend Opportunities. Luxemburg. Investoren nicht genannt. Wertpapierleihen mit einem Bankhaus Albrecht und Söhne. Jedes Jahr im April und Mai. Rund um die Hauptversammlungen der großen DAX-Konzerne.
-> … 하펠 배당 기회 펀드. 룩셈부르크. 투자자 미공개. 알브레히트 & 아들들 은행과 증권 대차. 매년 4월과 5월. 대형 DAX 기업 주주총회 전후.
+JAN: … Havel Dividend Opportunities. Luxemburg. Investoren nicht genannt. Wertpapierleihen mit dem Bankhaus Albrecht und Söhne. Jedes Jahr im April und Mai. Rund um die Hauptversammlungen der großen DAX-Konzerne.
+> … 하펠 배당 기회 펀드. 룩셈부르크. 투자자 미공개. 알브레히트 운트 죄네 은행과 증권 대차. 매년 4월과 5월. 대형 DAX 기업 주주총회 전후.
 JAN: … Ausleihe drei Tage vor dem Stichtag. Rückgabe vier Tage danach. Leihgebühr: null Komma null zwei Prozent. Fast nichts.
-> … 기준일 사흘 전 대여. 나흘 뒤 반환. 대여 수수료: 0.02퍼센트. 거의 아무것도.
+> … 기준일 사흘 전 대여. 나흘 뒤 반환. 대여 수수료: 0.02퍼센트. 거의 없는 수준.
 JAN: … Und eine Gegenpartei auf der letzten Seite. «Ausgleichszahlungen an Treuhandkonto VFH Beteiligungs KG, Berlin.»
 > … 그리고 마지막 쪽에 거래 상대. «VFH 지분 합자회사 신탁 계좌로 조정 지급, 베를린.»
 SANDMANN: Sind Sie fertig, Herr Kowalczyk? Sie lesen die letzte Seite zum dritten Mal.
@@ -253,7 +253,7 @@ DANA: Sonntag. Zehn Uhr. Ein Umschlag unter der Bank. Von Jan. Ich lege ihn unge
 HELENE: Lies vor, Mira.
 > 읽어, 미라.
 MIRA: «Fonds: Havel Dividend Opportunities, Luxemburg. Bank: Albrecht und Söhne, Frankfurt. Leihe drei Tage vor Stichtag, Rückgabe vier Tage danach, Gebühr null Komma null zwei Prozent. Jedes Jahr April und Mai. Gegenpartei für Ausgleichszahlungen: Treuhandkonto VFH Beteiligungs KG, Berlin. Ich habe Thal geraten, den Namen zu ändern. Er ändert ihn bis Freitag. Sichert den alten. Heute.»
-> «펀드: 하펠 배당 기회 펀드, 룩셈부르크. 은행: 알브레히트 & 아들들, 프랑크푸르트. 기준일 사흘 전 대여, 나흘 뒤 반환, 수수료 0.02퍼센트. 매년 4월과 5월. 조정 지급 거래 상대: VFH 지분 합자회사 신탁 계좌, 베를린. 탈한테 이름을 바꾸라고 조언했음. 금요일까지 바꿈. 옛 이름을 보존할 것. 오늘.»
+> «펀드: 하펠 배당 기회 펀드, 룩셈부르크. 은행: 알브레히트 운트 죄네, 프랑크푸르트. 기준일 사흘 전 대여, 나흘 뒤 반환, 수수료 0.02퍼센트. 매년 4월과 5월. 조정 지급 거래 상대: VFH 지분 합자회사 신탁 계좌, 베를린. 탈한테 이름을 바꾸라고 조언했음. 금요일까지 바꿈. 옛 이름을 보존할 것. 오늘.»
 KATRIN: Er hat Thal geraten, eine Spur zu verwischen?
 > 탈한테 흔적을 지우라고 조언했다고?
 SWETA: Er hat Thal dazu gebracht, eine Spur zu ändern. Und eine Änderung hinterlässt zwei Spuren. Die alte und die neue. Und den Zeitpunkt dazwischen.

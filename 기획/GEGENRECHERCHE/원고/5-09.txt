@@ -17,7 +17,7 @@
 @cast KATRIN | 카트린 볼니 박사 (52) · 변호사
 @note ※ 2026년 7월 시민수당(Bürgergeld)이 '신기초보장(Neue Grundsicherung)'으로 바뀐 뒤의 현장(극 중 설정). 협조 의무(Mitwirkungspflicht) 강화, 약속 불이행 시 급여 삭감(Leistungsminderung). 한쪽에는 진짜 수급자들의 고통, 다른 쪽에는 조직적 악용이 있다. 레온은 사회보장 남용 담론이 약자 혐오로 번지지 않도록 균형을 잡는다. 등장 인물 가상, 제도 세부는 극 중 단순화.
 @note ※ 표현 초점: die Grundsicherung · die Mitwirkungspflicht · die Leistungsminderung · der Leistungsmissbrauch · das Stigma · der Termin
-@next 5부 10화 — «Der Kunde»(손님) — 얀이 '간병업체를 인수하려는 투자자'로 위장해 하제의 측근을 만난다. 잠입(2).
+@next 5부 10화 — «Der Kunde»(손님) — Pflege Plus가 폐업 위기의 배르벨에게 인수를 제안한다. 배르벨은 오랜 세무사 브뤼크너와 함께 면담에 나가고, 기자는 그 자리에 없다. 잠입(2).
 
 # 콜드 오픈 — NUMMER 214
 LEON: Sweta, wir sind seit vierzig Minuten hier. Auf der Anzeige steht «Nummer 187». Wir haben keine Nummer.
@@ -183,9 +183,9 @@ TOBI: Und der Detlef Krause aus Spandau? Klempner, zwee Bandscheiben-OPs, zweehu
 GÜNTER: Den kenn ick nich.
 = Den kenne ich nicht.
 > 그 사람 몰라.
-ELKE: Eben. Du kennst keenen. Du kennst nur die Zeitung. Und die Zeitung schreibt «Sozialbetrug», und du denkst an Detlef. Dabei sind dit Firmen, Günter. Firmen mit Anwälten.
-= Eben. Du kennst keinen. Du kennst nur die Zeitung. Und die Zeitung schreibt «Sozialbetrug», und du denkst an Detlef. Dabei sind das Firmen, Günter. Firmen mit Anwälten.
-> 바로 그거야. 넌 아무도 몰라. 신문만 알지. 신문이 «복지 사기»라고 쓰면 넌 데틀레프를 떠올려. 근데 그건 회사들이야, 귄터. 변호사 딸린 회사들.
+ELKE: Eben. Du kennst keenen. Du kennst nur die Zeitung. Und die Zeitung schreibt «Sozialbetrug», und du denkst an Leute wie Detlef. Dabei sind dit Firmen, Günter. Firmen mit Anwälten.
+= Eben. Du kennst keinen. Du kennst nur die Zeitung. Und die Zeitung schreibt «Sozialbetrug», und du denkst an Leute wie Detlef. Dabei sind das Firmen, Günter. Firmen mit Anwälten.
+> 바로 그거야. 넌 아무도 몰라. 신문만 알지. 신문이 «복지 사기»라고 쓰면 넌 데틀레프 같은 사람들을 떠올려. 근데 그건 회사들이야, 귄터. 변호사 딸린 회사들.
 GÜNTER: Woher weeßte dit?
 = Woher weißt du das?
 > 그걸 어떻게 알아?
@@ -218,7 +218,7 @@ MIRA: Zwanzig Namen, elf grau, neun weiß. Ich habe die neun besucht. Und ich ha
 > 이름 스물, 회색 열하나, 흰색 아홉. 아홉을 방문했어. 그리고 게를라흐 씨 집에서 10분 더 앉아 있었어. 활자 읽는 법을 보여 주셨어. 거꾸로.
 LEON: Und bei dir? Fragt jemand?
 > 미라 씨 쪽은요? 누가 물어봐요?
-MIRA: Niemand. Schott ist freundlich. Zu freundlich. Wie bei dir heute?
+MIRA: Niemand. Schott ist freundlich. Zu freundlich. Und wie war's bei dir heute?
 > 아무도. 쇼트는 친절해. 너무 친절해. 너는 오늘 어땠어?
 LEON: Ich habe einen Klempner kennengelernt, der seit zwei Jahren nicht heben darf. Und eine Mutter, die einen Termin verpasst hat, weil ihr Sohn vierzig Grad Fieber hatte. Und eine Pressesprecherin, die sagt, drei Tage wären außergewöhnlich.
 > 2년째 아무것도 못 드는 배관공을 만났어요. 그리고 아들이 40도 열이 나서 예약을 놓친 엄마. 그리고 사흘이면 이례적이라는 홍보 담당자.
@@ -307,6 +307,7 @@ SWETA: Der Fünfzehnte ist übermorgen.
 DETLEF: Denn kiekt ma hin. Ick bin ooch da. Ick hab um zehn 'n Termin. Wie immer.
 = Dann guckt mal hin. Ich bin auch da. Ich habe um zehn einen Termin. Wie immer.
 > 그럼 가서 봐. 나도 있을 거야. 10시에 예약 있거든. 늘 그렇듯.
+
 # 에필로그 — DER FÜNFZEHNTE
 JAN: Übermorgen um neun. Seiteneingang. Wer geht?
 > 모레 9시. 옆문. 누가 가?
@@ -336,7 +337,7 @@ TOBI: Türen uff. Eens, zwee… sechzehn Frauen. Kittel unter den Jacken. Die zw
 = Türen auf. Eins, zwei… sechzehn Frauen. Kittel unter den Jacken. Die zweite von links — Ioana. Sie guckt nicht her.
 > 문 열림. 하나, 둘… 여자 열여섯. 재킷 아래 가운. 왼쪽에서 두 번째 — 이오아나. 이쪽 안 봐.
 LEON: Gut so. Und die Seitentür?
-> 잘했어요. 옆문은요?
+> 그게 맞아요. 옆문은요?
 TOBI: Geht uff. Von innen. Mann im Anzug. Dunkelblau. Krawatte. Fuffzig, vielleicht. Er kiekt uff die Uhr und winkt sie rin.
 = Geht auf. Von innen. Mann im Anzug. Dunkelblau. Krawatte. Fünfzig, vielleicht. Er guckt auf die Uhr und winkt sie rein.
 > 열림. 안에서. 정장 남자. 짙은 남색. 넥타이. 쉰쯤. 시계를 보고 손짓해서 들여보내.

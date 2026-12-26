@@ -1,7 +1,7 @@
 @part 4
 @ep 11
 @title Honeypot
-@sub 꿀단지 · 가짜 스캔들 하나가 48시간 뒤 적의 기획표에 오른다
+@sub 꿀단지 · 가짜 스캔들 하나가 하루 만에 적의 기획표에 오른다
 @info 대사 150턴 · 난이도 B2 · 배경: 2028년 봄, Spreewerk 편집국(비밀 회의)·HH 에이전시
 @cast JAN | 얀 코발치크 (45) · 탐사팀장
 @cast MIRA | 미라 아이든 (31) · 데이터 기자
@@ -27,8 +27,8 @@ DANA: Ihr Instinkt ist bei einem einzelnen Täter richtig. Aber hier geht es um 
 > 단일 가해자한텐 당신 본능이 맞아요. 근데 여긴 그물이에요. 오늘 파트리크만 체포하면 그물을 경고하고, 그물은 살아남아요. 석 달 뒤 다른 편집국에 새 파트리크가 앉아요. 문제는 해결이 아니라 미뤄질 뿐이죠.
 JAN: Also sind die zwei Tage der Preis dafür, nicht nur den Mann, sondern das System zu treffen. Einmal richtig statt zehnmal halb. Verstanden. Dann trage ich die zwei Tage mit. Schweren Herzens, aber ich trage sie.
 > 그럼 이틀은 사람만이 아니라 시스템을 치기 위한 값이네요. 열 번 어설프게 말고 한 번 제대로. 알겠어요. 그럼 이틀을 함께 지겠어요. 무거운 마음으로, 근데 지겠어요.
-DANA: Weil ich ihn nur halb habe. Die Löschversuche beweisen, dass er Daten manipuliert hat. Das ist Paragraf 303a, Datenveränderung. Gut. Aber es beweist nicht, dass er für HH arbeitet. Dafür brauche ich die Verbindung. Lebend, in Aktion.
-> 반만 잡았으니까요. 삭제 시도는 그가 데이터를 조작한 걸 증명해요. 303a조, 데이터 변경. 좋아요. 근데 그가 HH를 위해 일한다는 건 증명 안 해요. 그걸 위해선 연결이 필요해요. 살아 있는, 작동 중인.
+DANA: Und noch etwas: Ich habe ihn nur halb. Die Löschversuche beweisen, dass er Daten manipuliert hat. Das ist Paragraf 303a, Datenveränderung. Gut. Aber es beweist nicht, dass er für HH arbeitet. Dafür brauche ich die Verbindung. Lebend, in Aktion.
+> 그리고 하나 더. 전 그를 반만 잡았어요. 삭제 시도는 그가 데이터를 조작한 걸 증명해요. 303a조, 데이터 변경. 좋아요. 근데 그가 HH를 위해 일한다는 건 증명 안 해요. 그걸 위해선 연결이 필요해요. 살아 있는, 작동 중인.
 JAN: Also eine Durchsuchung, die nur Patrick kriegt, ist Ihnen zu wenig. Sie wollen die ganze Kette: Patrick, der Daten stiehlt, und HH, das sie verwertet. In einem Zug.
 > 그럼 파트리크만 잡는 수색은 당신한텐 부족하네요. 사슬 전체를 원해요. 데이터를 훔치는 파트리크, 그걸 써먹는 HH. 한 번에.
 DANA: Richtig. Und wenn möglich noch einen Schritt weiter: den Beweis, wer HH bezahlt. Aber das ist vielleicht zu viel für eine Durchsuchung. Ich nehme, was ich kriegen kann. Patrick und HH wären schon ein historischer Erfolg.
@@ -37,8 +37,8 @@ JAN: Wer HH bezahlt — das führt zu Thal und Partner und am Ende nach Grunewal
 > 누가 HH에 돈을 내는지 — 그건 탈 & 파트너로, 결국 그루네발트로 이어져요. 근데 이해해요. 그건 다른 수사, 다른 때를 위한 거죠. 먼저 손과 공장. 머리는 나중에.
 DANA: So baut man einen großen Fall, Herr Kowalczyk: Stufe für Stufe, nicht alles auf einmal. Wer nach dem Kopf greift, bevor er die Hand hat, greift ins Leere. Geduld ist auch bei der Polizei die halbe Miete.
 > 큰 사건은 그렇게 짓는 거예요, 코발치크 씨. 단계마다, 한 번에 전부가 아니라. 손을 갖기 전에 머리를 잡으려는 자는 허공을 잡아요. 인내는 경찰한테도 절반의 몫이에요.
-DANA: Genau. Wenn ich nur Patrick hochnehme, warnt das HH. Die löschen alles und sind weg. Dann habe ich einen kleinen Fisch und das ganze Netz entkommt. Ich will das Netz. Dafür lohnen sich zwei Tage.
-> 바로요. 파트리크만 잡으면 HH를 경고해요. 다 지우고 사라지죠. 그럼 전 작은 물고기 하나 잡고 그물 전체는 달아나요. 전 그물을 원해요. 그래서 이틀은 그럴 값어치가 있어요.
+HELENE: Dana hat recht, Jan. Wenn sie nur Patrick hochnimmt, warnt das HH. Die löschen alles und sind weg. Dann bleibt ein kleiner Fisch, und das ganze Netz entkommt. Für das Netz lohnen sich zwei Tage.
+> 다나 말이 맞아요, 얀. 파트리크만 잡으면 HH가 경고를 받아요. 다 지우고 사라지죠. 그럼 작은 물고기 하나만 남고 그물 전체는 달아나요. 그물을 위해서라면 이틀은 그럴 값어치가 있어요.
 JAN: Und was tun wir in diesen zwei Tagen? Nur warten? Das ist gefährlich. Patrick könnte in zwei Tagen fliehen oder noch mehr löschen.
 > 그럼 이 이틀 동안 뭘 해요? 그냥 기다려요? 위험해요. 파트리크가 이틀 안에 달아나거나 더 지울 수 있어요.
 DANA: Deshalb warten wir nicht. Wir bauen eine Falle. Eine, die beweist, dass Patrick und HH eine Kette sind. Und das ist Ihr Teil, nicht meiner. Journalisten dürfen Dinge, die Polizei nicht darf. Noch. Ich höre, Sie haben da schon eine Idee.
@@ -78,7 +78,7 @@ MIRA: Deshalb nehme ich einen Namen, den ich vorher geprüft habe und der in kei
 KATRIN: Und genau das ist zusätzlich elegant: Dass HH den Köder schluckt, ohne zu prüfen, ob Brehme überhaupt existiert, beweist nebenbei, wie sie arbeiten. Sie verbreiten, was ihnen nützt, ohne eine Sekunde zu prüfen, ob es wahr ist. Der Köder entlarvt ihre ganze Methode.
 > 그리고 바로 그게 추가로 우아해요. HH가 브레메가 존재하는지조차 확인 않고 미끼를 삼키는 게, 곁다리로 그들이 어떻게 일하는지 증명해요. 자기들한테 득 되는 걸 참인지 1초도 확인 않고 퍼뜨려요. 미끼가 그들 방법 전체를 폭로하죠.
 HELENE: Dann hat der Köder zwei Funktionen: Er fängt Patrick, und er beweist HHs Arbeitsweise. Zwei Fliegen mit einer Klappe. Aber Mira, präg dir und uns ein: Diese Datei wird niemals, unter keinen Umständen, veröffentlicht. Sie existiert nur als Falle und wird danach gelöscht.
-> 그럼 미끼는 기능이 둘이네요. 파트리크를 잡고, HH 작업 방식을 증명하고. 일석이조. 근데 미라, 너랑 우리한테 새겨. 이 파일은 결코, 어떤 상황에서도 공개 안 돼. 함정으로만 존재하고 그 뒤 삭제돼.
+> 그럼 미끼는 기능이 둘이네요. 파트리크를 잡고, HH 작업 방식을 증명하고. 일석이조. 근데 미라, 당신도 우리도 새겨 둬요. 이 파일은 결코, 어떤 상황에서도 공개 안 돼요. 함정으로만 존재하고 그 뒤 삭제돼요.
 MIRA: Das ist in Stein gemeißelt. Die Datei trägt sogar intern eine Warnung im Dateikopf: «Fiktiv. Honeypot. Niemals veröffentlichen.» Damit kein Kollege sie je versehentlich für echt hält. Wir schützen uns vor unserem eigenen Köder.
 > 돌에 새겼어요. 파일은 심지어 내부적으로 머리말에 경고를 달아요. «허구. 꿀단지. 절대 공개 금지.» 어떤 동료도 실수로 진짜로 여기지 않도록. 우리 자신의 미끼로부터 우릴 지켜요.
 JAN: Moment — wenn Patrick die Datei öffnet, sieht er die Warnung «Honeypot» dann nicht auch? Dann wüsste er sofort, dass es eine Falle ist.
@@ -168,8 +168,8 @@ JAN: Ein Hardware-Fingerabdruck. Also kein «ähnliches Gerät», sondern zweife
 > 하드웨어 지문. 그럼 «비슷한 기기»가 아니라 의심 없이 같은 거야. 그리고 그걸로 증명돼. 날 겨눈 딥페이크를 퍼뜨린 기기가, 이제 몰래 우리 미끼 파일을 연 것과 같아. 두 행위, 한 기기, 한 손.
 MIRA: Eine Hand. Und diese Hand gehört zu pw_admin. Zu Patrick. Von hier führt kein Weg mehr weg, Jan. Nur noch der zweite Teil fehlt — dass der Inhalt bei HH ankommt. Und darauf wartet jetzt alles.
 > 한 손. 그리고 그 손은 pw_admin 거예요. 파트리크. 여기서 더는 빠져나갈 길이 없어요, 얀. 두 번째 부분만 빠졌어요 — 내용이 HH에 도착하는 것. 그리고 이제 전부가 거기 달렸어요.
-KATRIN: Aber noch nicht ganz. Dass Patrick die Datei geöffnet hat, beweist, dass er neugierig war. Das reicht noch nicht. Erst wenn der Inhalt bei HH auftaucht, ist bewiesen, dass er ihn weitergegeben hat. Öffnen ist noch keine Weitergabe. Wir brauchen den zweiten Teil.
-> 근데 아직 완전히는 아니에요. 파트리크가 파일을 연 건 그가 궁금했다는 걸 증명해요. 아직 부족해요. 내용이 HH에 나타나야 그가 넘겼다는 게 증명돼요. 여는 건 아직 넘김이 아니에요. 두 번째 부분이 필요해요.
+KATRIN: Und das betone ich. Dass Patrick die Datei geöffnet hat, beweist, dass er neugierig war. Das reicht noch nicht. Erst wenn der Inhalt bei HH auftaucht, ist bewiesen, dass er ihn weitergegeben hat. Öffnen ist noch keine Weitergabe. Wir brauchen den zweiten Teil.
+> 그 점은 강조할게요. 파트리크가 파일을 연 건 그가 궁금했다는 걸 증명해요. 아직 부족해요. 내용이 HH에 나타나야 그가 넘겼다는 게 증명돼요. 여는 건 아직 넘김이 아니에요. 두 번째 부분이 필요해요.
 JAN: Also hängt jetzt alles an Sweta. Wenn der erfundene Brehme morgen auf einer HH-Themenliste steht, haben wir ihn. Wenn nicht, haben wir nur einen neugierigen Kollegen. Jetzt entscheidet sich alles bei ihr.
 > 그럼 이제 전부가 스베타한테 달렸어. 지어낸 브레메가 내일 HH 주제 목록에 오르면 그를 잡아. 아니면 궁금해한 동료 하나만 있고. 이제 전부가 그 사람한테서 갈려.
 TOBI: Und ick sitz hier und kann nüscht machen außer Kaffee kochen. Weeßte, Jan, dit is dit Härteste an unserm Job. Nich die Jefahr. Det Warten. Wenn andre dit Risiko tragen und man selba bloß dasitzt und hofft.
@@ -181,7 +181,7 @@ TOBI: Warten als Mut. Dit jefällt mir. Macht det Rumsitzen 'n büschen erträgl
 = Warten als Mut. Das gefällt mir. Macht das Rumsitzen ein bisschen erträglicher. Aber ehrlich: Mir wäre lieber, ich wäre da drin statt der Sweta. Ich habe keine Familie, die sie bedrohen können. Sweta schon.
 > 용기로서의 기다림. 마음에 들어. 멍하니 앉아 있는 걸 좀 견딜 만하게 해. 근데 솔직히, 스베타 대신 내가 거기 있는 게 나아. 난 걔네가 협박할 가족이 없어. 스베타는 있고.
 JAN: Das ehrt dich, Tobi. Aber du könntest nicht drin sein. Du sprichst kein Russisch, du kennst ihre Codes nicht. Sweta ist die Einzige, die das kann. Und genau deshalb tragen wir zusammen die Sorge um sie. Du mit Kaffee, ich mit dem Telefon. Jeder, wie er kann.
-> 그건 널 명예롭게 해, 토비. 근데 넌 거기 못 있어. 러시아어를 못 하고, 그들 암호를 몰라. 스베타가 유일하게 할 수 있는 사람이야. 그래서 바로 우린 함께 그 사람 걱정을 져. 넌 커피로, 난 전화로. 각자 할 수 있는 만큼.
+> 그 마음 고마워, 토비. 근데 넌 거기 못 있어. 러시아어를 못 하고, 그들 암호를 몰라. 스베타가 유일하게 할 수 있는 사람이야. 그래서 바로 우린 함께 그 사람 걱정을 져. 넌 커피로, 난 전화로. 각자 할 수 있는 만큼.
 TOBI: Jeder, wie er kann. Na jut. Denn koch ick noch 'ne Kanne Kaffee. Und wenn Sweta heil rauskommt, denn jeb ick 'ne Runde aus. Die jrößte Runde, die Elke je jesehen hat.
 = Jeder, wie er kann. Na gut. Dann koche ich noch eine Kanne Kaffee. Und wenn Sweta heil rauskommt, dann gebe ich eine Runde aus. Die größte Runde, die Elke je gesehen hat.
 > 각자 할 수 있는 만큼. 좋아. 그럼 커피 한 주전자 더 끓일게. 그리고 스베타가 성하게 나오면 한턱 쏠게. 엘케가 본 것 중 제일 큰 한턱.
@@ -245,14 +245,14 @@ SWETA: Die wichtigste Aufgabe: lebend bei Elke auftauchen. Die übernehme ich ge
 > 가장 중요한 임무: 산 채로 엘케네 나타나기. 기꺼이 맡아요. 몇 주 만에 처음으로 미소로 받는 임무예요. 모레 봐요, 엘케네서, 흑맥주와 함께.
 
 # 장면 6 — DIE KETTE IST GESCHLOSSEN
-DANA: Sweta, Frau Morosowa, hören Sie mir zu. Was Sie gerade sehen, ist für mich Gold. Aber ich darf es nur verwenden, wenn es sauber dokumentiert ist. Sie dürfen nichts fotografieren, nichts mitnehmen. Nur sehen und mir später aussagen. Verstehen Sie?
-> 스베타, 모로소바 씨, 제 말 들어요. 방금 당신이 보는 건 저한텐 금이에요. 근데 깨끗하게 기록돼야만 쓸 수 있어요. 아무것도 찍지 말고, 가져오지 마요. 보고 나중에 저한테 증언만. 알겠어요?
-SWETA: Ich verstehe. Ich fasse nichts an. Ich habe es gesehen, ich habe es im Kopf, und ich sage es später aus, wenn Sie mich fragen. Die Liste bleibt, wo sie ist. Ich bin nur eine Kollegin, die Gegenfeuer-Material sucht.
-> 알겠어요. 아무것도 안 만져요. 봤고, 머릿속에 있고, 나중에 물으면 증언해요. 목록은 있던 자리에. 전 그냥 맞불 자료 찾는 동료예요.
+DANA: Frau Morosowa, noch einmal fürs Protokoll: Was Sie heute gesehen haben, ist für mich Gold. Aber ich darf es nur verwenden, wenn es sauber dokumentiert ist. Sie haben nichts fotografiert, nichts mitgenommen? Nur gesehen, und Sie sagen mir später aus?
+> 모로소바 씨, 기록을 위해 한 번 더요. 오늘 당신이 본 건 저한텐 금이에요. 근데 깨끗하게 기록돼야만 쓸 수 있어요. 아무것도 안 찍고, 안 가져왔죠? 보기만 했고, 나중에 저한테 증언하는 거죠?
+SWETA: Genau so. Ich habe nichts angefasst. Ich habe es gesehen, ich habe es im Kopf, und ich sage es später aus, wenn Sie mich fragen. Die Liste liegt, wo sie lag. Für alle dort war ich nur eine Kollegin, die Gegenfeuer-Material sucht.
+> 바로 그래요. 아무것도 안 만졌어요. 봤고, 머릿속에 있고, 나중에 물으면 증언해요. 목록은 있던 그 자리에 있어요. 거기 사람들한텐 전 그냥 맞불 자료 찾는 동료였고요.
 DANA: Perfekt. Und jetzt kommt mein Teil. Mit dem, was ich jetzt habe — Patricks Zugriff aus der Ferne, der Tracking-Pixel, Swetas Zeugnis über die HH-Liste — habe ich genug für zwei Durchsuchungsbeschlüsse. Einen für Patrick. Einen für HH. Gleichzeitig.
 > 완벽해요. 그리고 이제 제 몫이에요. 지금 가진 걸로 — 파트리크의 원격 접속, 추적 픽셀, HH 목록에 대한 스베타 증언 — 수색영장 둘에 충분해요. 하나는 파트리크. 하나는 HH. 동시에.
 JAN: Gleichzeitig. Das ist der Schlüssel. Wenn Sie beide zur selben Minute durchsuchen, kann keiner den anderen warnen. Patrick kann HH nicht warnen, HH kann nicht alles löschen, bevor Sie da sind.
-> 동시에. 그게 열쇠네요. 둘을 같은 분에 수색하면 누구도 상대를 경고 못 해요. 파트리크가 HH를 경고 못 하고, HH가 당신이 오기 전에 다 못 지워요.
+> 동시에. 그게 열쇠네요. 둘을 같은 시각에 수색하면 누구도 상대를 경고 못 해요. 파트리크가 HH를 경고 못 하고, HH가 당신이 오기 전에 다 못 지워요.
 DANA: Genau. Übermorgen früh, sechs Uhr, beide Orte gleichzeitig. Aber eins ist dafür entscheidend: Sweta muss bis dahin drinbleiben und sich völlig normal verhalten. Wenn sie jetzt plötzlich verschwindet, wird HH misstrauisch und räumt auf.
 > 바로요. 모레 아침 6시, 두 곳 동시에. 근데 하나가 결정적이에요. 스베타가 그때까지 안에 머물며 완전히 평소처럼 행동해야 해요. 지금 갑자기 사라지면 HH가 의심하고 치워요.
 KATRIN: Ich will für die Durchsuchung noch eines sicherstellen. Sweta, du bist Journalistin, verdeckt tätig. Bei der Durchsuchung darfst du dort nicht angetroffen werden, als wärst du eine Verdächtige. Du musst vorher sauber ausgeschieden sein, sonst wird es rechtlich kompliziert für dich.
@@ -263,9 +263,8 @@ DANA: Genau richtig. Und ich sorge dafür, dass in keinem Polizeiprotokoll der N
 > 정확해요. 그리고 전 어떤 경찰 조서에도 스베틀라나 벨로라는 이름이 안 뜨게 해요. 당신 증언은 저를 통해, 비밀로, 용의자가 아니라 증인으로. HH가 문 닫는 순간 당신 위장명은 사라져요. 스베틀라나 벨로가 있었다는 걸 아무도 영영 몰라요.
 SWETA: Swetlana Below verschwindet, sobald HH schließt. Das gefällt mir. Sie war nur eine Maske, die ich für eine Weile tragen musste. Und wenn alles vorbei ist, lege ich sie ab und niemand hat sie je wirklich gekannt. Dann bin ich wieder ganz Sweta. Ohne Rest.
 > HH가 닫는 순간 스베틀라나 벨로가 사라진다. 마음에 들어요. 걘 제가 한동안 써야 했던 가면일 뿐이에요. 다 끝나면 벗고, 아무도 걜 진짜로 안 적 없어요. 그럼 전 다시 온전히 스베타예요. 찌꺼기 없이.
-JAN: Ohne Rest. Das ist wichtig, Sweta. Manche Menschen bleiben nach so einem Einsatz für immer ein Stück die Rolle, die sie gespielt haben. Du nicht. Du legst die Maske ab, und darunter ist die ganze Sweta, unversehrt. Das ist deine größte Stärke.
-> 찌꺼기 없이. 그게 중요해, 스베타. 어떤 사람은 그런 잠입 뒤에 영영 자기가 연기한 역할의 일부로 남아. 넌 아니야. 넌 가면을 벗고, 그 아래엔 온전한 스베타 전부가 멀쩡해. 그게 네 가장 큰 강점이야. Er arbeitet weiter bei uns, hört weiter über die Mikrofone mit. Müssen wir nicht aufpassen, dass er nicht merkt, dass die Durchsuchung kommt?
-> 그럼 이 이틀 동안 파트리크는? 계속 우리랑 일하고, 계속 마이크로 엿들어. 수색이 온다는 걸 그가 눈치 못 채게 조심해야 하지 않아?
+JAN: Ohne Rest. Das ist wichtig, Sweta. Manche Menschen bleiben nach so einem Einsatz für immer ein Stück die Rolle, die sie gespielt haben. Du nicht. Du legst die Maske ab, und darunter ist die ganze Sweta, unversehrt. Das ist deine größte Stärke. Aber was ist mit Patrick in diesen zwei Tagen? Er arbeitet weiter bei uns, hört weiter über die Mikrofone mit. Müssen wir nicht aufpassen, dass er nicht merkt, dass die Durchsuchung kommt?
+> 찌꺼기 없이. 그게 중요해, 스베타. 어떤 사람은 그런 잠입 뒤에 영영 자기가 연기한 역할의 일부로 남아. 넌 아니야. 넌 가면을 벗고, 그 아래엔 온전한 스베타 전부가 멀쩡해. 그게 네 가장 큰 강점이야. 근데 이 이틀 동안 파트리크는? 계속 우리랑 일하고, 계속 마이크로 엿들어. 수색이 온다는 걸 그가 눈치 못 채게 조심해야 하지 않아?
 DANA: Unbedingt. Deshalb reden Sie nie, nie, über die Durchsuchung an einem Ort, wo ein Mikrofon sein könnte. Kein Schreibtisch, kein Büro, kein Telefon. Nur hier, in diesem abgeschirmten Raum, oder bei dieser Elke, von der Sie immer sprechen.
 > 반드시요. 그래서 수색에 대해 마이크가 있을 수 있는 데선 절대, 절대 얘기 마요. 책상도, 사무실도, 전화도 안 돼요. 여기, 이 차폐된 방에서나, 당신들이 늘 말하는 그 엘케네서만.
 JAN: Und das Gegenteil nutzen wir sogar aus. Patrick hört über die Mikrofone, dass wir ganz normal weiterarbeiten. Dass wir über Brehme reden, über Alltägliches. Nichts über eine Durchsuchung. Das wiegt ihn in Sicherheit. Sein eigenes Ohr erzählt ihm, dass alles ruhig ist.
@@ -305,15 +304,15 @@ MIRA: Sweta, ich kann von außen etwas prüfen, das dir Gewissheit gibt. Wenn Na
 SWETA: Niemand sucht nach mir. Das ist beruhigend. Dann war Nadjas Blick wahrscheinlich wirklich nur Müdigkeit. Aber ich bleibe vorsichtig. Lieber einmal zu viel misstrauisch als einmal zu wenig.
 > 아무도 날 안 찾는다. 안심되네요. 그럼 나자 눈빛은 아마 정말 피곤함이었어요. 근데 조심히 있을게요. 한 번 덜 의심하느니 한 번 더 의심하는 게 나아요.
 MIRA: Genau diese Haltung hält dich am Leben. Und ich lasse den Alarm die ganze Nacht laufen. Sollte in den nächsten Stunden irgendwer deinen Tarnnamen googeln, in irgendeinem Netzwerk, weiß ich es in Sekunden und rufe dich sofort an. Du bist nicht allein da drin, Sweta. Ich bin dein zweites Augenpaar, von außen.
-> 바로 그 태도가 널 살려요. 그리고 밤새 경보를 돌릴게요. 앞으로 몇 시간 안에 누가 어떤 네트워크에서든 당신 위장명을 검색하면 몇 초 안에 알고 바로 전화해요. 거기서 당신은 혼자가 아니에요, 스베타. 전 밖에서 당신의 두 번째 눈이에요.
+> 바로 그 태도가 당신을 살려요. 그리고 밤새 경보를 돌릴게요. 앞으로 몇 시간 안에 누가 어떤 네트워크에서든 당신 위장명을 검색하면 몇 초 안에 알고 바로 전화해요. 거기서 당신은 혼자가 아니에요, 스베타. 전 밖에서 당신의 두 번째 눈이에요.
 SWETA: Ein zweites Augenpaar von außen. Das ist mehr, als ich in Moskau je hatte. Dort war ich wirklich allein. Hier wacht jemand, während ich schlafe. Weißt du, Mira, genau das ist der Unterschied, für den sich der ganze Aufwand lohnt. Nicht allein zu sein.
 > 밖에서 두 번째 눈. 모스크바에서 제가 가졌던 것보다 많아요. 거긴 전 정말 혼자였어요. 여긴 제가 자는 동안 누가 지켜봐요. 있잖아요, 미라, 바로 그게 이 모든 수고가 값진 이유예요. 혼자가 아닌 것.
-JAN: Nicht allein zu sein. Das ist das Gegenteil von allem, was HH baut. Die bauen Einsamkeit — jeder gegen jeden, jeder misstrauisch gegen jeden. Wir bauen das Gegenteil. Und deshalb gewinnen wir am Ende. Nicht weil wir schlauer sind. Weil wir zusammen sind.
-> 혼자가 아닌 것. 그게 HH가 짓는 모든 것의 정반대야. 그들은 외로움을 지어 — 모두가 모두에 맞서, 모두가 모두를 의심하게. 우린 정반대를 지어. 그래서 끝에 우리가 이겨. 우리가 더 똑똑해서가 아니라. 우리가 함께라서.
+MIRA: Nicht allein zu sein. Das ist das Gegenteil von allem, was HH baut. Die bauen Einsamkeit — jeder gegen jeden, jeder misstrauisch gegen jeden. Wir bauen das Gegenteil. Und deshalb gewinnen wir am Ende. Nicht weil wir schlauer sind. Weil wir zusammen sind.
+> 혼자가 아닌 것. 그게 HH가 짓는 모든 것의 정반대예요. 그들은 외로움을 지어요 — 모두가 모두에 맞서, 모두가 모두를 의심하게. 우린 정반대를 지어요. 그래서 끝에 우리가 이겨요. 우리가 더 똑똑해서가 아니라. 우리가 함께라서요.
 JAN: Gut. Und, Sweta — was auch morgen passiert: Du hast schon jetzt mehr geleistet als jeder von uns. Du bist in das Feuer zurückgegangen, vor dem du geflohen bist, und hast es gezähmt. Egal, wie es endet, das nimmt dir niemand.
 > 좋아. 그리고 스베타 — 내일 뭐가 일어나든. 넌 이미 우리 누구보다 많이 해냈어. 네가 도망친 불로 돌아가 그걸 길들였어. 어떻게 끝나든 아무도 그걸 네게서 못 뺏어.
-SWETA: Danke, Jan. Weißt du, was ich morgen Abend mache, wenn alles gut geht? Ich gehe zu Elke, bestelle das dunkle Bier, und zum ersten Mal seit Wochen muss ich mir für keine einzige Sekunde merken, wer ich gerade sein soll. Ich bin einfach Sweta. Für immer. Jetzt wird's spannend, wa?
-> 고마워요, 얀. 다 잘되면 내일 저녁에 뭘 할지 알아요? 엘케네 가서, 흑맥주를 시키고, 몇 주 만에 처음으로 단 1초도 내가 누구여야 하는지 외울 필요가 없어요. 전 그냥 스베타예요. 영원히. 이제부터가 흥미진진하죠, 안 그래요?
+SWETA: Danke, Jan. Weißt du, was ich übermorgen mache, wenn alles gut geht? Ich gehe zu Elke, bestelle das dunkle Bier, und zum ersten Mal seit Wochen muss ich mir für keine einzige Sekunde merken, wer ich gerade sein soll. Ich bin einfach Sweta. Für immer. Jetzt wird's spannend, wa?
+> 고마워요, 얀. 다 잘되면 모레 뭘 할지 알아요? 엘케네 가서, 흑맥주를 시키고, 몇 주 만에 처음으로 단 1초도 내가 누구여야 하는지 외울 필요가 없어요. 전 그냥 스베타예요. 영원히. 이제부터가 흥미진진하죠, 안 그래요?
 JAN: «Jetzt wird's spannend, wa?» — du klingst schon fast wie Tobi. Dieses «wa» hast du dir bei uns angewöhnt. Vielleicht bist du mehr Berlinerin geworden, als du denkst, in all den Jahren.
 > «이제부터가 흥미진진하죠, 안 그래요?» — 너 벌써 거의 토비처럼 들려. 그 «wa»는 우리한테서 물든 거야. 어쩌면 넌 그 세월 동안 생각보다 더 베를린 사람이 됐어.
 SWETA: Vielleicht. Weißt du, Jan, als ich nach Berlin kam, dachte ich, ich sei für immer heimatlos. Eine, die nirgends ganz dazugehört. Aber dieses «wa», das ich mir ungewollt angewöhnt habe — vielleicht ist das ein kleines Stück neue Heimat. Zusammengesetzt aus euch allen.
@@ -322,15 +321,15 @@ JAN: Das ist das Schönste, was ich seit Langem gehört habe, Sweta. Du bist nic
 > 오랜만에 들은 가장 아름다운 말이야, 스베타. 넌 고향이 없지 않아. 지도에선 못 찾는 고향을 찾았어. 사람으로 된 고향. 엘케, 토비, 미라, 헬레네, 레온으로. 그리고 «wa» 하나로.
 SWETA: Und genau diese Heimat verteidige ich morgen zum letzten Mal von innen. Nicht Russland, nicht Deutschland. Diese kleine Redaktion und die Menschen darin. Dafür gehe ich noch einen Tag ins Feuer. Und dann komme ich nach Hause. Zu Elke. Zu euch.
 > 그리고 바로 그 고향을 내일 마지막으로 안에서 지켜요. 러시아도, 독일도 아니라. 이 작은 편집국과 그 안의 사람들. 그걸 위해 하루 더 불에 들어가요. 그다음 집에 와요. 엘케네로. 당신들한테로.
-JAN: Dann komm nach Hause, Sweta. Morgen Abend. Wir warten auf dich. Mit dem dunklen Bier und ohne eine einzige Maske. Alle. Und Tobi gibt die größte Runde aus, die Elke je gesehen hat. Das hat er geschworen.
-> 그럼 집에 와, 스베타. 내일 저녁. 우린 널 기다려. 흑맥주와 함께 단 하나의 가면도 없이. 다. 그리고 토비가 엘케가 본 것 중 제일 큰 한턱을 쏴. 그렇게 맹세했어.
+JAN: Dann komm nach Hause, Sweta. Übermorgen. Wir warten auf dich. Mit dem dunklen Bier und ohne eine einzige Maske. Alle. Und Tobi gibt die größte Runde aus, die Elke je gesehen hat. Das hat er geschworen.
+> 그럼 집에 와, 스베타. 모레. 우린 널 기다려. 흑맥주와 함께 단 하나의 가면도 없이. 다. 그리고 토비가 엘케가 본 것 중 제일 큰 한턱을 쏴. 그렇게 맹세했어.
 SWETA: Eine Sache noch, Jan, bevor wir auflegen. Ich habe während dieser Wochen viel über Patrick nachgedacht. Nicht mit Hass. Mit etwas, das fast Mitleid ist. Er glaubt, er ist einer von ihnen. Dabei ist er nur ein Werkzeug, wie Nadja selbst gesagt hat. Er wird fallen, und seine Auftraggeber werden ihn fallen lassen.
 > 끊기 전에 하나 더요, 얀. 이 몇 주간 파트리크에 대해 많이 생각했어요. 증오로가 아니라. 거의 연민에 가까운 것으로. 그는 자기가 그들 일원이라 믿어요. 근데 나자 말대로 도구일 뿐이죠. 그는 떨어질 거고, 발주자들이 그를 버릴 거예요.
-JAN: Mitleid mit dem Mann, der uns verraten hat. Das ist sehr groß von dir, Sweta. Aber verlier dich nicht darin. Er hat eine Wahl gehabt. Leon hat auch gelitten, ohne eine Wahl zu haben. Der Unterschied zählt.
-> 우릴 배신한 남자에 대한 연민. 아주 큰 마음이야, 스베타. 근데 거기에 빠지지 마. 그는 선택이 있었어. 레온도 선택 없이 고생했어. 그 차이가 중요해.
+JAN: Mitleid mit dem Mann, der uns verraten hat. Das ist sehr groß von dir, Sweta. Aber verlier dich nicht darin. Er hat eine Wahl gehabt. Leon dagegen hat gelitten, ohne eine Wahl zu haben. Der Unterschied zählt.
+> 우릴 배신한 남자에 대한 연민. 아주 큰 마음이야, 스베타. 근데 거기에 빠지지 마. 그는 선택이 있었어. 반면 레온은 선택도 없이 고생했어. 그 차이가 중요해.
 SWETA: Du hast recht. Mein Mitleid gilt nicht seiner Tat, sondern seiner Blindheit. Dass ein Mensch sein Gewissen verkauft und dabei glaubt, er sei auf der Siegerseite — das ist eine traurige Art zu leben. Aber du hast recht: Leon hatte keine Wahl, Patrick schon. Mitleid ja, Entschuldigung nein.
 > 맞아요. 제 연민은 그의 행위가 아니라 그의 눈멂에 가요. 사람이 양심을 팔면서 자기가 승자 편이라 믿는 것 — 그건 슬픈 삶의 방식이에요. 근데 맞아요. 레온은 선택이 없었고 파트리크는 있었어요. 연민은 예, 면죄는 아니오.
-JAN: Mitleid ja, Entschuldigung nein. Das ist genau die richtige Haltung, Sweta. Deshalb wirst du morgen eine faire Geschichte über ihn schreiben können. Eine, die ihn weder zum Monster macht noch entschuldigt. Die ihn genau so groß zeichnet, wie er ist. Das ist die schwerste Kunst, und du beherrschst sie.
-> 연민은 예, 면죄는 아니오. 바로 맞는 태도야, 스베타. 그래서 넌 내일 그에 대한 공정한 기사를 쓸 수 있어. 그를 괴물로 만들지도 면죄하지도 않는. 딱 있는 그대로 그리는. 그게 가장 어려운 기술이고, 넌 그걸 해내.
-SWETA: Dann schreibe ich sie. Morgen, als freie Sweta, über einen Mann, der sich selbst verkauft hat. Fair, genau, ohne Hass. Und übermorgen, wenn die Durchsuchung läuft, sitze ich bei Elke und sehe zum ersten Mal seit Wochen zu, wie die Wahrheit ans Licht kommt, ohne dass ich eine Maske tragen muss.
-> 그럼 쓸게요. 내일, 자유로운 스베타로, 자기를 판 남자에 대해. 공정하게, 정밀하게, 증오 없이. 그리고 모레, 수색이 진행될 때, 엘케네 앉아 몇 주 만에 처음으로 진실이 빛으로 나오는 걸 봐요, 가면 안 쓰고.
+JAN: Mitleid ja, Entschuldigung nein. Das ist genau die richtige Haltung, Sweta. Deshalb wirst du bald eine faire Geschichte über ihn schreiben können. Eine, die ihn weder zum Monster macht noch entschuldigt. Die ihn genau so groß zeichnet, wie er ist. Das ist die schwerste Kunst, und du beherrschst sie.
+> 연민은 예, 면죄는 아니오. 바로 맞는 태도야, 스베타. 그래서 넌 곧 그에 대한 공정한 기사를 쓸 수 있어. 그를 괴물로 만들지도 면죄하지도 않는. 딱 있는 그대로 그리는. 그게 가장 어려운 기술이고, 넌 그걸 해내.
+SWETA: Dann schreibe ich sie. Wenn das hier vorbei ist, als freie Sweta, über einen Mann, der sich selbst verkauft hat. Fair, genau, ohne Hass. Und übermorgen, wenn die Durchsuchung läuft, sitze ich bei Elke und sehe zum ersten Mal seit Wochen zu, wie die Wahrheit ans Licht kommt, ohne dass ich eine Maske tragen muss.
+> 그럼 쓸게요. 이게 끝나면, 자유로운 스베타로, 자기를 판 남자에 대해. 공정하게, 정밀하게, 증오 없이. 그리고 모레, 수색이 진행될 때, 엘케네 앉아 몇 주 만에 처음으로 진실이 빛으로 나오는 걸 봐요, 가면 안 쓰고.

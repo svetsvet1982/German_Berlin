@@ -89,7 +89,7 @@ LEON: Und die Antwort?
 MIRA: «Nur ein Regionalangebot. Andere Bezirke folgen.» Und dann wurde der Kommentar gelöscht.
 > «지역 한정 상품일 뿐입니다. 다른 구도 곧 이어집니다.» 그리고 그 댓글은 삭제됐어.
 LEON: Gelöscht? Aber du hast ihn trotzdem?
-> 삭제됐다고요? 그런데 갖고 계세요?
+> 삭제됐다고요? 그런데 갖고 있어요?
 MIRA: Ich exportiere jeden Abend. Was gelöscht wird, habe ich schon.
 > 매일 저녁 내려받거든. 삭제된 건 이미 갖고 있어.
 LEON: Mira, das ist… gruselig.
@@ -131,14 +131,14 @@ JAN: Wo im Januar 2026 der große Stromausfall war.
 MIRA: Ein Jahr danach. Zum Jahrestag. «Erinnern Sie sich an den Januar? Seien Sie diesmal vorbereitet.»
 > 1년 뒤에. 기념일에 맞춰서. «1월 기억나세요? 이번엔 대비하세요.»
 SWETA: Das ist geschmacklos, aber normales Marketing. Angst verkauft gut.
-> 그건 몰상식하지만 흔한 마케팅이야. 공포는 잘 팔리니까.
+> 그건 천박하지만 흔한 마케팅이야. 공포는 잘 팔리니까.
 HELENE: Und Marzahn?
 > 그럼 마르찬은요?
 MIRA: Marzahn ist anders. Vorher gab es dort nichts. Keinen Grund, dort Angst zu verkaufen. Keinen Jahrestag. Nichts.
 > 마르찬은 달라요. 그 전엔 거기에 아무 일도 없었어요. 거기서 공포를 팔 이유가 없었죠. 기념일도 없고. 아무것도요.
 HELENE: Korrelation ist nicht Kausalität. Das wisst ihr.
 > 상관관계는 인과관계가 아니에요. 알죠.
-JAN: Wir wissen. Wir sagen nicht: Der Shop hat den Anschlag gemacht. Wir fragen nur: Woher wusste der Shop, wo er Werbung machen soll?
+JAN: Das wissen wir. Wir sagen nicht: Der Shop hat den Anschlag gemacht. Wir fragen nur: Woher wusste der Shop, wo er Werbung machen soll?
 > 알아요. 그 쇼핑몰이 공격을 했다고 말하는 게 아니에요. 그냥 묻는 거예요. 그 쇼핑몰은 어디에 광고를 해야 할지 어떻게 알았나?
 SWETA: Es gibt noch eine dritte Erklärung. Zufall. Ein Marketingmensch hat gewürfelt. Marzahn. Und dann ist zufällig der Strom ausgefallen.
 > 세 번째 설명도 있어요. 우연. 마케팅 담당자가 주사위를 굴렸는데 마르찬이 나왔고, 그다음에 우연히 정전이 된 거죠.
@@ -156,7 +156,7 @@ MIRA: «NotstromDirekt24». Betrieben von der «NSD Handels GmbH», Berlin-Adler
 > «노트슈트롬디렉트24». 운영사는 «NSD 무역 유한회사», 베를린 아들러스호프.
 JAN: Und wem gehört die NSD Handels GmbH?
 > 그럼 NSD 무역 유한회사는 누구 소유야?
-MIRA: Das schaue ich gleich im Handelsregister nach. Die Daten brauchen ein paar Stunden.
+MIRA: Das schaue ich gleich im Handelsregister nach. Das dauert ein paar Stunden.
 > 상업 등기에서 바로 찾아볼게. 자료 받는 데 몇 시간 걸려.
 HELENE: Und Leon? Was machst du?
 > 그럼 레온은요? 뭐 해요?
@@ -240,7 +240,7 @@ PETERS: Sentinel. Ja. Jetzt erinnere ich mich. Auf dem Wagen stand «Sentinel �
 > 센티넬. 네. 이제 기억나네요. 차에 «센티넬 – 우리가 베를린을 지킨다»라고 적혀 있었어요.
 LEON: Hat Ihnen der Generator geholfen?
 > 그 발전기는 도움이 됐어요?
-PETERS: Zwei Tage. Dann war das Benzin leer. Und es gab kein Benzin. Die Tankstellen hatten auch keinen Strom.
+PETERS: Zwei Tage. Dann war der Tank leer. Und es gab kein Benzin. Die Tankstellen hatten auch keinen Strom.
 > 이틀이요. 그다음엔 휘발유가 떨어졌어요. 그런데 휘발유를 구할 데가 없었어요. 주유소도 전기가 없었으니까.
 LEON: Also tausendeinhundertneunzig Euro für zwei Tage.
 > 그러니까 이틀에 1,190유로였네요.
@@ -319,7 +319,7 @@ LEON: Wer?
 MIRA: «Sentinel Hauptstadt GmbH». Nicht die Holding. Nicht die Tochter. Die Hauptfirma selbst.
 > «센티넬 하우프트슈타트 유한회사». 지주회사도, 자회사도 아니고. 본사 그 자체.
 SWETA: Warum ist das wichtig?
-> 그게 왜 중요해요?
+> 그게 왜 중요해?
 MIRA: Weil ich vor einer Stunde etwas anderes gefunden habe. Auf der Vergabeplattform des Landes. Die Kameras für die Kabelbrücken.
 > 한 시간 전에 다른 걸 찾았거든요. 주 정부 조달 플랫폼에서. 케이블 다리 카메라 건이요.
 JAN: Der Auftrag. Die Dringlichkeitsvergabe vom Juli 2026.

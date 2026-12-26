@@ -106,7 +106,7 @@ JAN: Das sind die Menschen, über die Haase im Ausschuss so schöne Reden hält.
 MIRA: Und das sind die Menschen, die ich bei Sonnenhof treffen werde. Ich werde sie nicht verraten. Ich werde über das schreiben, was man mit ihnen macht.
 > 그리고 조넨호프에서 만날 사람들이에요. 그들을 배신하진 않을 거예요. 그들한테 무슨 짓을 하는지에 대해 쓸 거예요.
 
-# 장면 3-2 — DIE SICHERHEITSREGELN
+# 장면 2-2 — DIE SICHERHEITSREGELN
 TOBI: So. Dein zweetes Handy. Keene Apps, keene Fotos, nur meine Nummer und Jans. Wenn de «Pfefferminztee» schreibst, komm ick. Ejal wo.
 = So. Dein zweites Handy. Keine Apps, keine Fotos, nur meine Nummer und Jans. Wenn du «Pfefferminztee» schreibst, komme ich. Egal wo.
 > 자. 두 번째 폰이야. 앱 없음, 사진 없음, 내 번호랑 얀 번호만. «페퍼민트 차»라고 쓰면 갈게. 어디든.
@@ -116,15 +116,15 @@ TOBI: Wejen Aylin. Die Einzige, die keenen Kaffee trinkt. Merkt sich jeder.
 = Wegen Aylin. Die Einzige, die keinen Kaffee trinkt. Merkt sich jeder.
 > 아일린 때문에. 커피 안 마시는 유일한 사람. 다들 기억하지.
 SWETA: Und von mir eine Regel aus meinem alten Leben. Wer verdeckt arbeitet, fällt nicht durch Fragen auf. Er fällt durch Blicke auf. Schau nie zu lange auf Papier, das dich nichts angeht.
-> 그리고 내 옛 삶에서 온 규칙 하나. 위장해서 일하는 사람은 질문 때문에 들키지 않아. 눈길 때문에 들켜. 너랑 상관없는 종이는 절대 오래 쳐다보지 마.
+> 그리고 제 옛 삶에서 온 규칙 하나. 위장해서 일하는 사람은 질문 때문에 들키지 않아요. 눈길 때문에 들켜요. 자기랑 상관없는 종이는 절대 오래 쳐다보지 마요.
 MIRA: Wie lange ist zu lange?
 > 얼마나 오래가 너무 오래예요?
 SWETA: Länger, als du brauchst, um deine Jacke vom Haken zu nehmen.
-> 고리에서 재킷 내리는 데 걸리는 시간보다 길게.
+> 고리에서 재킷 내리는 데 걸리는 시간보다 길면요.
 MIRA: Das ist sehr konkret.
 > 아주 구체적이네요.
 SWETA: Ich habe es auf die harte Tour gelernt. Bei Hype und Hafen. Nadja hat einmal zu lange in meine Richtung gesehen. Weil ich zu lange auf ihre Tafel gesehen hatte.
-> 어렵게 배웠어. 하이프 운트 하펜에서. 나자가 한 번 내 쪽을 너무 오래 봤어. 내가 그녀 칠판을 너무 오래 봤으니까.
+> 어렵게 배웠어요. 하이프 운트 하펜에서. 나자가 한 번 제 쪽을 너무 오래 봤어요. 제가 그녀 칠판을 너무 오래 봤으니까요.
 JAN: Und von mir die wichtigste Regel. Du stiehlst nichts. Du kopierst nichts. Du fotografierst keine Patientenakten. Du schreibst nur auf, was du gesehen hast. Abends. Aus dem Gedächtnis.
 > 그리고 나한테서 제일 중요한 규칙. 아무것도 훔치지 마. 복사하지 마. 환자 기록 찍지 마. 본 것만 적어. 저녁에. 기억으로.
 MIRA: Gedächtnisprotokolle. Wie bei Tobi in Teil eins.
@@ -132,11 +132,11 @@ MIRA: Gedächtnisprotokolle. Wie bei Tobi in Teil eins.
 TOBI: Nur dass ick damals Heizungen jezählt hab. Du zählst Menschen.
 = Nur dass ich damals Heizungen gezählt habe. Du zählst Menschen.
 > 그때 난 난방기를 셌지. 넌 사람을 세는 거고.
-KATRIN: Und wenn du etwas siehst, das ein Mensch in Gefahr ist — dann vergisst du die Recherche. Dann rufst du den Notarzt. Mit deinem echten Namen, wenn es sein muss.
+KATRIN: Und wenn du siehst, dass ein Mensch in Gefahr ist — dann vergisst du die Recherche. Dann rufst du den Notarzt. Mit deinem echten Namen, wenn es sein muss.
 > 그리고 사람이 위험한 걸 보면 — 취재는 잊어. 그땐 응급의를 불러. 필요하면 진짜 이름으로.
 MIRA: Dann ist die Recherche vorbei.
 > 그럼 취재는 끝나요.
-JAN: Dann ist die Recherche vorbei. Und das ist in Ordnung. Kein Artikel ist einen Menschen wert.
+JAN: Dann ist die Recherche vorbei. Und das ist in Ordnung. Kein Artikel ist ein Menschenleben wert.
 > 그럼 취재는 끝나. 그래도 괜찮아. 어떤 기사도 사람 하나만 한 가치는 없어.
 
 # 장면 3 — DAS VORSTELLUNGSGESPRÄCH
@@ -160,8 +160,8 @@ SCHOTT: Mit dem Fahrrad. Oder zu Fuß. Wedding ist klein. Und Frau Aydın — de
 > 자전거로. 아니면 걸어서. 베딩은 작아요. 그리고 아이든 씨 — 순회표는 매일 아침 앱으로 와요. 앱이 말하는 사람을 방문해요. 더도 덜도 말고.
 MIRA: Und die Leistungsnachweise?
 > 그럼 수행 확인서는요?
-SCHOTT: Die macht das Büro. Sie unterschreiben nur Ihr Kürzel. Wir sind hier modern. Weniger Papier, mehr Zeit für Menschen.
-> 그건 사무실이 해요. 당신은 약자 서명만 해요. 우린 현대적이에요. 종이는 줄이고, 사람에겐 시간을 더.
+SCHOTT: Die macht das Büro. Sie geben nur Ihr Kürzel ein. Wir sind hier modern. Weniger Papier, mehr Zeit für Menschen.
+> 그건 사무실이 해요. 당신은 약자만 입력해요. 우린 현대적이에요. 종이는 줄이고, 사람에겐 시간을 더.
 MIRA: Weniger Papier, mehr Zeit für Menschen. Schöner Satz.
 > 종이는 줄이고, 사람에겐 시간을 더. 멋진 말이네요.
 SCHOTT: Der ist vom Chef. Vom großen Chef. Dr. Haase. Haben Sie von ihm gehört?
@@ -272,7 +272,7 @@ JAN: Gut. Und die Leistungsnachweise?
 > 좋아. 그리고 수행 확인서는?
 MIRA: Macht das Büro. Ioana und ich tippen nur unser Kürzel. Und Ioana sagt, sie weiß nicht, was nachher bei den grauen Namen steht.
 > 사무실이 해요. 이오아나와 전 약자만 쳐요. 이오아나는 나중에 회색 이름에 뭐라고 뜨는지 모른대요.
-JAN: Das ist der Punkt, an dem wir vorsichtig sein müssen. Ioana weiß es nicht. Sie ist vielleicht ein Opfer, kein Täter.
+JAN: Das ist der Punkt, an dem wir vorsichtig sein müssen. Ioana weiß es nicht. Sie ist vielleicht ein Opfer, keine Täterin.
 > 거기가 조심해야 할 지점이야. 이오아나는 몰라. 가해자가 아니라 피해자일 수도 있어.
 MIRA: Sie ist eine gute Pflegerin, Jan. Sie ist schnell, aber sie ist nicht kalt. Bei Frau Berg hat sie gesungen. Auf Rumänisch.
 > 좋은 요양사예요, 얀. 빠르지만 차갑지 않아요. 베르크 부인 집에선 노래했어요. 루마니아어로.

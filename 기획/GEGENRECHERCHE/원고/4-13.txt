@@ -11,7 +11,7 @@
 @cast LEA | 레아 (27) · HH 전직 직원
 @cast TOBI | 토비 레베르크 (37) · 사진·위장 담당 (베를린 사투리)
 @cast ELKE | 엘케 푸쉬 (66) · 선술집 주인 (베를린 사투리)
-@note ※ 수색으로 HH가 무너지자 내부 조사에서 '스베틀라나 벨로'가 가짜임이 드러나고, 러시아어권 계정들이 스베타와 폴란드·러시아의 가족을 협박한다. 스베타의 모스크바 추방 과거가 전면에. 신변 보호(Personenschutz)와 '두려움에 맞서는 법'을 다룬다. 엔딩: 레아가 HH 결제 기록 USB를 가져온다. 등장 인물 가상.
+@note ※ 수색으로 HH가 무너지자 내부 조사에서 '스베틀라나 벨로'가 가짜임이 드러나고, 러시아어권 계정들이 스베타와 러시아에 남은 가족(노보시비르스크의 언니)을 협박한다. 스베타의 모스크바 추방 과거가 전면에. 신변 보호(Personenschutz)와 '두려움에 맞서는 법'을 다룬다. 엔딩: 레아가 HH 결제 기록 USB를 가져온다. 등장 인물 가상.
 @note ※ 표현 초점: enttarnt werden · die Drohung · das Exil · die Familie · der Personenschutz · man kann mich nicht zweimal vertreiben
 @next 4부 14화 «Was echt ist»(진짜인 것) — 딥페이크 원본 분석·결제 기록·기획표를 묶어, 기사 형식 자체를 투명하게 바꿔 보도한다. 주민투표 사흘 전에 기사가 나간다.
 
@@ -50,8 +50,8 @@ JAN: Beruhigend? Wie kann das beruhigend sein, Sweta?
 > 안심된다고? 그게 어떻게 안심돼, 스베타?
 SWETA: Weil ein Angestellter, der eine To-do-Liste abarbeitet, keine persönliche Wut hat. Er geht nach Hause, wenn sein Dienst endet. Ein Fanatiker verfolgt dich bis in den Tod. Ein Angestellter verfolgt dich bis zum Feierabend. Und dann ist der nächste Punkt auf der Liste dran. Das macht die Bedrohung berechenbar. Und was berechenbar ist, ist weniger beängstigend.
 > 할 일 목록을 처리하는 직원은 개인적 분노가 없으니까요. 근무가 끝나면 집에 가요. 광신자는 죽을 때까지 쫓아요. 직원은 퇴근 때까지 쫓죠. 그다음엔 목록의 다음 항목 차례고요. 그게 위협을 예측 가능하게 해요. 그리고 예측 가능한 건 덜 무서워요.
-SWETA: Seit ich in Deutschland bin. Nur die Redaktion und meine Familie haben sie. Das heißt: Sie haben entweder meine Familie erreicht oder sind in meine Daten eingedrungen. Beides sagt dasselbe. Sie haben mich enttarnt. Vollständig.
-> 독일에 온 뒤로. 편집국이랑 제 가족만 알아요. 그 말은, 그들이 제 가족한테 닿았거나 제 데이터에 침투했다는 거예요. 둘 다 같은 걸 말하죠. 절 들춰냈어요. 완전히.
+SWETA: Und zu deiner Frage von vorhin: Die Nummer habe ich, seit ich in Deutschland bin. Nur die Redaktion und meine Familie haben sie. Das heißt: Sie haben entweder meine Familie erreicht oder sind in meine Daten eingedrungen. Beides sagt dasselbe. Sie haben mich enttarnt. Vollständig.
+> 그리고 아까 질문에 답하자면, 이 번호는 독일에 온 뒤로 썼어요. 편집국이랑 제 가족만 알아요. 그 말은, 그들이 제 가족한테 닿았거나 제 데이터에 침투했다는 거예요. 둘 다 같은 걸 말하죠. 절 들춰냈어요. 완전히.
 JAN: Wie haben sie das so schnell geschafft? Die Durchsuchung war erst vor drei Tagen. HH ist geschlossen. Patrick sitzt in Untersuchungshaft. Wie kommen sie dann an deine Schwester?
 > 어떻게 그렇게 빨리 해냈지? 수색이 겨우 사흘 전이야. HH는 문 닫았고. 파트리크는 구속됐고. 그럼 어떻게 네 언니한테 닿아?
 SWETA: Weil HH nur die Hand war, Jan. Erinnerst du dich an Patricks Worte? Der Kopf ist weiter oben. Und der Kopf hat Verbindungen, die eine geschlossene Agentur in Friedrichshain nicht braucht. Der Kopf sitzt da, wo meine alte Welt und die neue sich berühren. In Moskau. Und offenbar auch hier.
@@ -134,8 +134,8 @@ JAN: Das verspreche ich, ohne zu zögern. Deine Vergangenheit gehört dir, Sweta
 > 망설임 없이 약속해. 네 과거는 네 거야, 스베타, 다른 누구 것도 아니야. 지금 나한테 하는 얘긴 우리 사이지 신문용이 아니야. 그중 한 마디라도 인쇄되면, 오직 네 명시적 허락으로, 문장마다. 거기에 내 약속을 걸게.
 SWETA: Danke. Dieses Versprechen bedeutet mir mehr als jeder Personenschutz. Denn das Einzige, was sie mir wirklich nehmen könnten, ist die Kontrolle über meine eigene Geschichte. Solange du mir die lässt, können sie drohen, so viel sie wollen. Meine Geschichte gehört mir. Also erzähle ich sie dir jetzt, freiwillig.
 > 고마워요. 그 약속이 어떤 신변 보호보다 큰 의미예요. 그들이 저한테서 진짜 빼앗을 수 있는 유일한 건 제 이야기에 대한 통제니까요. 당신이 그걸 저한테 남겨 두는 한, 그들은 원하는 만큼 협박할 수 있어요. 제 이야기는 제 거예요. 그러니 이제 자발적으로 얘기할게요.
-SWETA: Ich erzähle es dir, Jan. Ich habe es lange niemandem erzählt, aber jetzt ist es Zeit. Ich war jung, Mitte zwanzig, und ich arbeitete in einem Büro, von dem ich dachte, es sei eine PR-Agentur. Wir machten «Reputationsmanagement». So nannten sie es.
-> 얘기할게요, 얀. 오래 아무한테도 안 했는데, 이제 때가 됐어요. 전 젊었어요, 20대 중반, 그리고 PR 에이전시인 줄 알았던 사무실에서 일했어요. 우린 «평판 관리»를 했죠. 그들이 그렇게 불렀어요.
+SWETA: Also gut, Jan. Ich habe es lange niemandem erzählt, aber jetzt ist es Zeit. Ich war jung, Anfang zwanzig, und ich arbeitete in einem Büro, von dem ich dachte, es sei eine PR-Agentur. Wir machten «Reputationsmanagement». So nannten sie es.
+> 좋아요, 얀. 오래 아무한테도 안 했는데, 이제 때가 됐어요. 전 젊었어요, 20대 초반, 그리고 PR 에이전시인 줄 알았던 사무실에서 일했어요. 우린 «평판 관리»를 했죠. 그들이 그렇게 불렀어요.
 JAN: Reputationsmanagement. Wie HH. Dieselbe Tarnung.
 > 평판 관리. HH처럼. 같은 위장.
 SWETA: Fast dieselbe. Nur dachte ich damals wirklich, es sei legitim. Ich war jung, es war ein gut bezahlter Job in einem schicken Büro, alle waren freundlich. Niemand sagte: «Wir zerstören Menschen.» Man sagte: «Wir managen Narrative.» Dieselbe Sache, aber in Worten, die das Gewissen schlafen lassen.
@@ -146,8 +146,8 @@ SWETA: Weil es dieselbe Welt ist, Jan. Nur verschiedene Filialen. Die Methode wi
 > 같은 세계니까요, 얀. 지점만 다를 뿐. 방법이 공예처럼 전수돼요. 옛 장인이 젊은 도제를 가르쳐요. 전 그런 도제였어요. 그리고 최악은, 전 잘했어요. 아주. 그래서 오늘 그들을 그렇게 정확히 꿰뚫어 봐요. 자기가 한번 지은 걸 가장 잘 알아보죠.
 JAN: Du erkennst sie, weil du einmal eine von ihnen warst. Das ist deine dunkelste Erfahrung und zugleich deine schärfste Waffe. Niemand entlarvt eine Methode besser als jemand, der sie selbst beherrscht hat und sich abgewendet hat. Du bist nicht trotz deiner Vergangenheit wertvoll für uns. Du bist es auch wegen ihr.
 > 넌 한때 그들 중 하나였기에 알아봐. 그게 네 가장 어두운 경험이자 동시에 가장 날카로운 무기야. 어떤 방법도, 그걸 직접 익혔다가 등 돌린 사람보다 잘 폭로하는 이는 없어. 넌 네 과거에도 불구하고 우리한테 값진 게 아니야. 그 과거 때문이기도 해.
-SWETA: Genau dieselbe, nur zwanzig Jahre früher und ohne KI. Wir schrieben Kommentare, bauten Kampagnen, zerstörten Rufe. Zuerst von Firmen, dann von Journalisten, dann von Oppositionellen. Ich habe lange nicht verstanden, was ich tat. Und als ich es verstand, war ich schon tief drin.
-> 완전히 똑같아요, 20년 전이고 AI 없이만. 우린 댓글을 쓰고, 캠페인을 짓고, 평판을 파괴했어요. 처음엔 회사, 그다음 기자, 그다음 반체제 인사. 전 오래 제가 뭘 하는지 이해 못 했어요. 그리고 이해했을 땐 이미 깊이 들어가 있었죠.
+SWETA: Und auch die Arbeit war dieselbe, nur zwanzig Jahre früher und ohne KI. Wir schrieben Kommentare, bauten Kampagnen, zerstörten Rufe. Zuerst von Firmen, dann von Journalisten, dann von Oppositionellen. Ich habe lange nicht verstanden, was ich tat. Und als ich es verstand, war ich schon tief drin.
+> 그리고 일도 완전히 똑같았어요, 20년 전이고 AI 없이만. 우린 댓글을 쓰고, 캠페인을 짓고, 평판을 파괴했어요. 처음엔 회사, 그다음 기자, 그다음 반체제 인사. 전 오래 제가 뭘 하는지 이해 못 했어요. 그리고 이해했을 땐 이미 깊이 들어가 있었죠.
 JAN: Wie bei Patrick. Erst versteht man es nicht, dann ist man drin. Was hat dich herausgeholt?
 > 파트리크처럼. 처음엔 이해 못 하고, 그다음엔 들어가 있고. 뭐가 널 빼냈어?
 SWETA: Ein Name auf einer Liste. Ein Journalist, gegen den wir eine Kampagne fahren sollten. Ich kannte ihn. Er hatte einmal über das Krankenhaus meiner Mutter berichtet, ehrlich, mutig. Er war ein guter Mensch. Und ich sollte ihn zerstören. In diesem Moment bin ich aufgewacht.
@@ -196,10 +196,10 @@ SWETA: Wo haben sie das Foto her? Zeig es mir. … Ah. Das ist ein Foto von eine
 > 그 사진을 어디서 얻었어요? 보여 줘요. … 아. 2년 전 한 컨퍼런스 사진이에요. 공개, 무해. 진짜 사진을 가져다 밑에 거짓말을 붙여요. 복제 신문 때랑 완전히 같은 기술. 진짜 틀, 가짜 내용.
 MIRA: Und es verbreitet sich schnell. Dieselben Konten-Muster wie beim Deepfake von Jan. Nachts, koordiniert, mit den kleinen Übersetzungsfehlern. Es ist dieselbe Fabrik — oder was von ihr übrig ist. HH ist geschlossen, aber die Konten laufen weiter. Jemand steuert sie von woanders.
 > 그리고 빨리 퍼져요. 얀 딥페이크 때랑 같은 계정 패턴. 밤에, 조율돼서, 작은 번역 오류와 함께. 같은 공장이에요 — 아니면 그 잔재. HH는 닫혔는데 계정은 계속 돌아요. 누가 다른 데서 조종해요.
-JAN: Das bestätigt, was Sweta gesagt hat: HH war nur die Hand. Der Kopf steuert die Konten weiter, auch ohne die Agentur. Aber, Mira — jedes Konto, das jetzt noch läuft, ist eine Spur. Kannst du sie verfolgen, jetzt, wo wir den Geldfluss von Lea bald dazuhaben?
-> 그게 스베타 말을 확인해 줘. HH는 손일 뿐이었어. 머리는 에이전시 없이도 계정을 계속 조종해. 근데 미라 — 지금도 돌아가는 계정 하나하나가 흔적이야. 레아한테서 곧 돈 흐름까지 가지게 되면, 지금 그걸 추적할 수 있어?
-MIRA: Mit dem Geldfluss zusammen vielleicht. Bisher endete die Spur der Konten immer im Nebel. Aber wenn Leas Zahlungsdaten zeigen, wer die Konten-Infrastruktur bezahlt hat, dann können wir die anonyme Wolke mit einem konkreten Absender verbinden. Das wäre der Durchbruch. Lass uns das machen, Jan. Sofort.
-> 돈 흐름이랑 같이면 어쩌면요. 지금까진 계정 흔적이 늘 안개 속에서 끝났어요. 근데 레아 지불 데이터가 누가 계정 인프라 값을 냈는지 보여 주면, 익명의 구름을 구체적 발신자와 이을 수 있어요. 그게 돌파구예요. 하죠, 얀. 즉시.
+JAN: Das bestätigt, was Sweta gesagt hat: HH war nur die Hand. Der Kopf steuert die Konten weiter, auch ohne die Agentur. Aber, Mira — jedes Konto, das jetzt noch läuft, ist eine Spur. Kannst du sie verfolgen? Bis zu dem, der dafür bezahlt?
+> 그게 스베타 말을 확인해 줘. HH는 손일 뿐이었어. 머리는 에이전시 없이도 계정을 계속 조종해. 근데 미라 — 지금도 돌아가는 계정 하나하나가 흔적이야. 그걸 추적할 수 있어? 돈 대는 자까지?
+MIRA: Nur mit einem Geldfluss zusammen. Bisher endete die Spur der Konten immer im Nebel. Aber wenn wir je Zahlungsdaten finden, die zeigen, wer die Konten-Infrastruktur bezahlt hat, dann können wir die anonyme Wolke mit einem konkreten Absender verbinden. Das wäre der Durchbruch. Bis dahin sichere ich jedes Konto, Jan. Sofort.
+> 돈 흐름이 있어야만요. 지금까진 계정 흔적이 늘 안개 속에서 끝났어요. 근데 누가 계정 인프라 값을 냈는지 보여 주는 지불 데이터를 언젠가 찾으면, 익명의 구름을 구체적 발신자와 이을 수 있어요. 그게 돌파구일 거예요. 그때까지 계정을 하나하나 다 보전할게요, 얀. 즉시.
 SWETA: Natürlich. Das ist der zweite Schritt. Erst die private Drohung, um mich zu lähmen. Dann die öffentliche Lüge, um mich zu diskreditieren, bevor ich etwas veröffentlichen kann. Sie drehen die Wahrheit genau um: Ich habe eine Agentin-Fabrik enttarnt, und jetzt nennen sie mich die Agentin.
 > 당연하죠. 그게 두 번째 걸음이에요. 먼저 사적 협박으로 절 마비시키고. 그다음 공개 거짓말로 제가 뭘 발표하기 전에 신뢰를 떨어뜨려요. 진실을 정확히 뒤집어요. 전 간첩 공장을 들춰냈는데, 이제 절 간첩이라 불러요.
 JAN: Das ist dieselbe Technik wie beim Deepfake von mir. Das Opfer zum Täter machen. Sie tun es wieder, nur diesmal mit dir. Und das heißt: Sie haben Angst vor dem, was du weißt. Die Härte des Angriffs zeigt, wie viel du in der Hand hast.
@@ -247,9 +247,9 @@ ELKE: Und ick sach dir noch wat, Sweta. Ick hab 'n Zettel an die Tür jehängt. 
 > 그리고 하나 더 말할게, 스베타. 문에 쪽지를 붙였어. 거기 쓰여 있어. «여긴 스베타 모로소바가 드나든다. 정직한 여자, 몇 년째 단골. 딴소리하는 사람은 딴 데서 맥주 마셔라.» 크고 분명하게.
 SWETA: Elke, du hast einen Zettel aufgehängt? Öffentlich? Mit meinem echten Namen? Weißt du, dass du dich damit selbst zu einem Ziel machst?
 > 엘케, 쪽지를 붙였어요? 공개적으로? 제 진짜 이름으로? 그걸로 스스로 표적이 되는 거 알아요?
-ELKE: Soll ick doch. Ick bin achtundfünfzig, hab zwei Ehen überlebt und eene Steuerprüfung. Meinste, ick hab Angst vor 'n paar Internet-Trolle? Die sollen ma herkommen. Bei mir fliejen se raus, bevor se «Agentin» buchstabiert haben.
-= Soll ich doch. Ich bin achtundfünfzig, habe zwei Ehen überlebt und eine Steuerprüfung. Meinst du, ich habe Angst vor ein paar Internet-Trollen? Die sollen mal herkommen. Bei mir fliegen sie raus, bevor sie «Agentin» buchstabiert haben.
-> 그러라지. 난 쉰여덟이야, 결혼 두 번이랑 세무조사 하나를 넘겼어. 내가 인터넷 트롤 몇 명을 무서워할 것 같아? 와 보라지. 내 가게선 «간첩» 철자도 떼기 전에 쫓겨나.
+ELKE: Soll ick doch. Ick bin sechsundsechzich, hab zwei Ehen überlebt und eene Steuerprüfung. Meinste, ick hab Angst vor 'n paar Internet-Trolle? Die sollen ma herkommen. Bei mir fliejen se raus, bevor se «Agentin» buchstabiert haben.
+= Soll ich doch. Ich bin sechsundsechzig, habe zwei Ehen überlebt und eine Steuerprüfung. Meinst du, ich habe Angst vor ein paar Internet-Trollen? Die sollen mal herkommen. Bei mir fliegen sie raus, bevor sie «Agentin» buchstabiert haben.
+> 그러라지. 난 예순여섯이야, 결혼 두 번이랑 세무조사 하나를 넘겼어. 내가 인터넷 트롤 몇 명을 무서워할 것 같아? 와 보라지. 내 가게선 «간첩» 철자도 떼기 전에 쫓겨나.
 SWETA: Elke, ich… ich weiß nicht, was ich sagen soll. In Moskau hätte so ein Zettel dich ins Gefängnis gebracht. Hier hängst du ihn einfach an deine Tür. Das ist der Unterschied, den ich mein ganzes Leben gesucht habe. Nicht ein Staat ohne Mächtige. Sondern Menschen, die keine Angst haben, füreinander einzustehen.
 > 엘케, 전… 뭐라고 해야 할지 모르겠어요. 모스크바에선 그런 쪽지가 당신을 감옥에 보냈을 거예요. 여긴 그냥 문에 붙여요. 그게 제가 평생 찾던 차이예요. 권력자 없는 국가가 아니라. 서로를 위해 나서는 걸 안 무서워하는 사람들.
 ELKE: Na, denn haste et jefunden, Kindchen. Hier, in 'ner olle Kneipe in Wedding. Nich im Jesetzbuch, nich in 'ner Rede. An 'ner Tür mit 'nem handjeschriebenen Zettel. So sieht Heimat aus. Und jetzt trink dein Bier, bevor et warm wird.
@@ -259,24 +259,24 @@ ELKE: Na, denn haste et jefunden, Kindchen. Hier, in 'ner olle Kneipe in Wedding
 # 장면 7 — DIE ENTSCHEIDUNG ZU BLEIBEN
 SWETA: Ich habe eine Entscheidung getroffen, und ich will, dass ihr sie hört. Vor zwanzig Jahren bin ich geflohen. Ich habe alles aufgegeben und bin gelaufen. Diesmal laufe ich nicht.
 > 결정을 내렸어요, 그리고 여러분이 듣길 원해요. 20년 전 전 도망쳤어요. 전부를 포기하고 달렸죠. 이번엔 안 달려요.
+JAN: Sweta, überleg es gut. Niemand würde dir einen Vorwurf machen, wenn du für eine Weile untertauchst. Dein Leben ist wichtiger als jede Geschichte. Wenn du dich sicherer fühlst, indem du für ein paar Wochen verschwindest, dann tu das. Wir verstehen es.
+> 스베타, 잘 생각해. 한동안 잠적해도 아무도 널 탓 안 해. 네 목숨이 어떤 기사보다 중요해. 몇 주 사라져서 더 안전하게 느껴지면 그렇게 해. 우린 이해해.
+HELENE: Und ich will ganz deutlich sein: Das ist kein Test deiner Tapferkeit, Sweta. Niemand hier denkt weniger von dir, wenn du gehst. Mut heißt nicht, sich in Gefahr zu begeben. Manchmal heißt Mut, sich selbst wichtig genug zu nehmen, um sich zu schützen. Beide Wege sind ehrenhaft.
+> 그리고 아주 분명히 할게요. 이건 당신 용기 시험이 아니에요, 스베타. 당신이 떠나도 여기 아무도 당신을 낮게 안 봐요. 용기는 위험에 뛰어드는 게 아니에요. 가끔 용기는 자신을 지킬 만큼 자신을 중히 여기는 거예요. 둘 다 명예로운 길이에요.
+SWETA: Ich weiß, Jan. Und ich danke dir dafür. Aber hör mir zu. Das erste Mal bin ich gelaufen, weil ich allein war und keine Wahl hatte. Diesmal bin ich nicht allein. Ich habe euch, ich habe Dana, ich habe einen ganzen Kiez, der mich kennt. Wenn ich jetzt laufe, dann nicht aus Klugheit, sondern aus altem Reflex. Und ich will nicht mehr nach altem Reflex leben.
+> 알아요, 얀. 그리고 그 점 고마워요. 근데 들어요. 처음에 달린 건 제가 혼자였고 선택이 없어서였어요. 이번엔 혼자가 아니에요. 여러분이 있고, 다나가 있고, 절 아는 온 동네가 있어요. 지금 달리면 현명해서가 아니라 옛 반사에서예요. 그리고 전 더는 옛 반사로 살기 싫어요.
 MIRA: Sweta, bist du sicher, dass das keine Trotzreaktion ist? Manchmal verwechselt man den Wunsch, sich nicht besiegen zu lassen, mit einer klugen Entscheidung. Ich frage nicht, um dich zu bremsen. Ich frage, weil ich will, dass du bleibst, aber aus dem richtigen Grund.
 > 스베타, 그게 오기 반응이 아닌 거 확실해요? 가끔 지지 않으려는 바람을 현명한 결정과 혼동해요. 당신을 말리려고 묻는 게 아니에요. 당신이 남길 바라는데, 옳은 이유로이길 바라서 물어요.
 SWETA: Das ist eine faire Frage, Mira, und eine wichtige. Ich habe sie mir selbst gestellt. Die ehrliche Antwort: Ein Teil von mir will bleiben aus Trotz. Aber der größere Teil bleibt aus etwas anderem. Aus der Erkenntnis, dass ich diesmal etwas habe, das ich damals nicht hatte: euch. Trotz allein würde mich blind machen. Aber Trotz plus euch macht mich stark.
 > 공정한 질문이에요, 미라, 그리고 중요한. 저 자신한테 물었어요. 솔직한 답은, 제 일부는 오기로 남고 싶어 해요. 근데 더 큰 부분은 다른 것에서 남아요. 이번엔 그때 없던 게 있다는 깨달음에서. 여러분. 오기만이면 절 눈멀게 해요. 근데 오기에 여러분이 더해지면 절 강하게 해요.
 JAN: Trotz plus wir. Das ist eine ehrliche und eine kluge Antwort, Sweta. Trotz allein ist gefährlich, da hat Mira recht. Aber Trotz, der von einem Team getragen wird, ist kein Trotz mehr. Das ist Standhaftigkeit. Und Standhaftigkeit, abgesichert durch Schutz und Freunde, ist genau das Richtige.
 > 오기에 우리. 솔직하고 현명한 답이야, 스베타. 오기만은 위험해, 미라 말이 맞아. 근데 팀이 떠받치는 오기는 더는 오기가 아니야. 꿋꿋함이야. 그리고 보호와 친구들로 뒷받침된 꿋꿋함은 바로 옳은 거야.
-JAN: Sweta, überleg es gut. Niemand würde dir einen Vorwurf machen, wenn du für eine Weile untertauchst. Dein Leben ist wichtiger als jede Geschichte. Wenn du dich sicherer fühlst, indem du für ein paar Wochen verschwindest, dann tu das. Wir verstehen es.
-> 스베타, 잘 생각해. 한동안 잠적해도 아무도 널 탓 안 해. 네 목숨이 어떤 기사보다 중요해. 몇 주 사라져서 더 안전하게 느껴지면 그렇게 해. 우린 이해해.
-HELENE: Und ich will ganz deutlich sein: Das ist kein Test deiner Tapferkeit, Sweta. Niemand hier denkt weniger von dir, wenn du gehst. Mut heißt nicht, sich in Gefahr zu begeben. Manchmal heißt Mut, sich selbst wichtig genug zu nehmen, um sich zu schützen. Beide Wege sind ehrenhaft.
-> 그리고 아주 분명히 할게요. 이건 당신 용기 시험이 아니에요, 스베타. 당신이 떠나도 여기 아무도 당신을 낮게 안 봐요. 용기는 위험에 뛰어드는 게 아니에요. 가끔 용기는 자신을 지킬 만큼 자신을 중히 여기는 거예요. 둘 다 명예로운 길이에요.
 SWETA: Danke, dass ihr mir beide Wege offenlasst, ohne Druck. Genau das macht es mir möglich, frei zu wählen. In Moskau hatte ich keine Wahl, ich musste fliehen. Hier habe ich eine Wahl — und gerade weil ich sie habe, kann ich mich entscheiden zu bleiben. Die Freiheit zu gehen ist es, die mir die Kraft gibt zu bleiben.
 > 압박 없이 두 길을 다 열어 줘서 고마워요. 바로 그게 제가 자유롭게 고를 수 있게 해요. 모스크바에선 선택이 없어서 도망쳐야 했어요. 여긴 선택이 있어요 — 그리고 바로 그게 있어서 남기로 할 수 있어요. 떠날 자유가 저한테 남을 힘을 줘요.
 JAN: Die Freiheit zu gehen gibt dir die Kraft zu bleiben. Das ist ein tiefer Satz, Sweta. Vielleicht ist das überhaupt der Kern von Freiheit: nicht, dass man alles tut, was man kann, sondern dass man wählt, was man tut, aus einer echten Wahl heraus. Du bleibst nicht, weil du musst. Du bleibst, weil du willst. Das ist etwas völlig anderes.
 > 떠날 자유가 남을 힘을 준다. 깊은 문장이야, 스베타. 어쩌면 그게 자유의 핵심이야. 할 수 있는 걸 다 하는 게 아니라, 진짜 선택에서 뭘 할지 고르는 것. 넌 해야 해서 남는 게 아니야. 원해서 남아. 그건 완전히 다른 거야.
 SWETA: Völlig anders. Und genau diesen Unterschied haben sie mir vor zwanzig Jahren genommen und ihr gebt ihn mir heute zurück. Deshalb bleibe ich. Nicht trotz der Drohung. Sondern weil ich hier zum ersten Mal seit zwanzig Jahren eine echte Wahl habe. Und ich wähle: bleiben.
 > 완전히 달라요. 그리고 바로 그 차이를 20년 전 그들이 저한테서 빼앗았고 당신들이 오늘 돌려줘요. 그래서 남아요. 협박에도 불구하고가 아니라. 20년 만에 처음으로 진짜 선택이 있으니까. 그리고 전 골라요. 남기를.
-SWETA: Ich weiß, Jan. Und ich danke dir dafür. Aber hör mir zu. Das erste Mal bin ich gelaufen, weil ich allein war und keine Wahl hatte. Diesmal bin ich nicht allein. Ich habe euch, ich habe Dana, ich habe einen ganzen Kiez, der mich kennt. Wenn ich jetzt laufe, dann nicht aus Klugheit, sondern aus altem Reflex. Und ich will nicht mehr nach altem Reflex leben.
-> 알아요, 얀. 그리고 그 점 고마워요. 근데 들어요. 처음에 달린 건 제가 혼자였고 선택이 없어서였어요. 이번엔 혼자가 아니에요. 여러분이 있고, 다나가 있고, 절 아는 온 동네가 있어요. 지금 달리면 현명해서가 아니라 옛 반사에서예요. 그리고 전 더는 옛 반사로 살기 싫어요.
 HELENE: Das ist eine mutige Entscheidung, Sweta. Und eine, die ich respektiere. Aber ich will, dass sie eine kluge Entscheidung ist, nicht nur eine trotzige. Versprich mir eins: Wenn die Lage kippt, wenn die Gefahr konkret und körperlich wird, dann lässt du dich von Dana an einen sicheren Ort bringen. Mut ist nicht, sich unnötig zu opfern.
 > 용감한 결정이에요, 스베타. 그리고 제가 존중하는. 근데 그게 현명한 결정이길 바라요, 그저 오기 부리는 게 아니라. 하나 약속해요. 상황이 뒤집히면, 위험이 구체적이고 신체적이 되면, 다나가 당신을 안전한 곳으로 데려가게 해요. 용기는 불필요하게 자신을 희생하는 게 아니에요.
 SWETA: Das verspreche ich, Helene. Ich bleibe nicht aus Todesmut, sondern aus Lebensmut. Und wenn das Leben es verlangt, verstecke ich mich. Aber ich fliehe nicht aus dem Land, nicht aus meinem neuen Leben. Mich kann man nicht zweimal vertreiben. Einmal war genug.
@@ -295,16 +295,16 @@ LEA: Sweta? Jan? Entschuldigt, dass ich einfach so komme. Ich habe von der Durch
 > 스베타? 얀? 그냥 불쑥 와서 미안해요. 수색 소식 들었어요. HH가 문 닫았죠. 그리고 전… 당신들이 봐야 할 게 있어요. 몇 달째 숨겨 뒀어요.
 JAN: Lea. Komm rein, setz dich. Du bist in Sicherheit hier. Was hast du?
 > 레아. 들어와요, 앉아요. 여기선 안전해요. 뭘 가졌어요?
-LEA: Zuerst muss ich etwas sagen. Als ich das letzte Mal hier war, habe ich euch geholfen, aber ich habe auch etwas zurückgehalten. Aus Angst. Ich habe euch den Gärtner beschrieben, die untere Etage, Sandmann — aber den USB-Stick habe ich verschwiegen. Ich habe gelogen, indem ich etwas verschwieg. Das tut mir leid.
-> 먼저 뭔가 말해야 해요. 지난번 여기 왔을 때 당신들을 도왔지만, 뭔가 숨기기도 했어요. 두려워서. 정원사, 아래층, 잔트만을 묘사했지만 — USB는 숨겼어요. 뭔가 숨김으로써 거짓말한 거예요. 미안해요.
+LEA: Zuerst muss ich etwas sagen. Als wir uns im Café getroffen haben, habe ich euch geholfen, aber ich habe auch etwas zurückgehalten. Aus Angst. Ich habe euch die untere Etage beschrieben, Sandmann, seine Mappe — aber den USB-Stick habe ich verschwiegen. Ich habe gelogen, indem ich etwas verschwieg. Das tut mir leid.
+> 먼저 뭔가 말해야 해요. 카페에서 만났을 때 당신들을 도왔지만, 뭔가 숨기기도 했어요. 두려워서. 아래층, 잔트만, 그 서류철을 묘사했지만 — USB는 숨겼어요. 뭔가 숨김으로써 거짓말한 거예요. 미안해요.
 SWETA: Lea, du musst dich nicht entschuldigen. Ich kenne diese Art von Schweigen besser als jeder andere hier. Man behält etwas zurück, nicht aus Bosheit, sondern aus Angst. Das ist kein Verrat. Das ist Selbstschutz. Und dass du heute kommst und es doch gibst, ist das Gegenteil von Lüge. Das ist Mut.
 > 레아, 사과할 필요 없어요. 전 그런 침묵을 여기 누구보다 잘 알아요. 악의가 아니라 두려움에서 뭔가 간직하죠. 그건 배신이 아니에요. 자기보호예요. 그리고 오늘 와서 그걸 주는 건 거짓말의 반대예요. 용기예요.
 LEA: Danke, Sweta. Dass ausgerechnet du das sagst, die gerade selbst bedroht wird, bedeutet mir mehr, als du weißt. Ich habe im Netz gelesen, was sie über dich schreiben. Dass du eine Agentin seist. Und ich wusste sofort: Das ist genau die Methode, die ich bei HH gelernt habe. Die Wahrheit umdrehen. Das Opfer zum Täter machen.
 > 고마워요, 스베타. 하필 지금 협박받는 당신이 그 말을 해 주다니 생각보다 큰 의미예요. 인터넷에서 당신에 대해 쓰는 걸 읽었어요. 당신이 간첩이라고. 그리고 바로 알았죠. 그게 제가 HH에서 배운 바로 그 방법이에요. 진실 뒤집기. 피해자를 가해자로.
 JAN: Und genau deshalb bist du heute hier, Lea. Weil du die Methode erkannt hast und nicht mehr schweigen wolltest. Das ist der Moment, in dem aus einer ehemaligen Mittäterin eine Zeugin wird. Und Zeugen sind das, was ein ganzes System zu Fall bringt. Was hast du mitgebracht?
 > 그래서 바로 오늘 여기 있는 거예요, 레아. 방법을 알아보고 더는 침묵하기 싫었으니까. 그게 옛 공범이 증인이 되는 순간이에요. 그리고 증인이 시스템 전체를 무너뜨려요. 뭘 가져왔어요?
-LEA: Als ich bei HH gekündigt habe, vor dem Pflege-Auftrag, da habe ich im letzten Moment etwas kopiert. Aus Angst, dass sie mir später etwas anhängen würden. Zur Absicherung. Einen USB-Stick. Mit den Zahlungseingängen der unteren Etage. Wer HH bezahlt hat. Und wie viel.
-> HH에서 사직할 때, 요양 일감 전에, 마지막 순간에 뭘 복사했어요. 그들이 나중에 저한테 뭘 뒤집어씌울까 봐. 보험으로. USB 하나. 아래층 입금 내역이 든. 누가 HH에 돈을 냈는지. 그리고 얼마인지.
+LEA: Als ich bei HH gekündigt habe, nach dem Pflege-Auftrag, da habe ich im letzten Moment etwas kopiert. Aus Angst, dass sie mir später etwas anhängen würden. Zur Absicherung. Einen USB-Stick. Mit den Zahlungseingängen der unteren Etage. Wer HH bezahlt hat. Und wie viel.
+> HH에서 사직할 때, 요양 일감 뒤에, 마지막 순간에 뭘 복사했어요. 그들이 나중에 저한테 뭘 뒤집어씌울까 봐. 보험으로. USB 하나. 아래층 입금 내역이 든. 누가 HH에 돈을 냈는지. 그리고 얼마인지.
 SWETA: Die Zahlungseingänge. Lea, weißt du, was das bedeutet? Das ist der Geldfluss. Das ist der Weg vom Kopf zur Hand. Mit dem Deepfake, den Themenlisten und jetzt den Zahlungen haben wir die ganze Kette. Vom Auftraggeber bis zur Tat.
 > 입금 내역. 레아, 그게 무슨 뜻인지 알아요? 그게 돈 흐름이에요. 머리에서 손으로 가는 길. 딥페이크, 주제 목록, 이제 입금으로 우린 사슬 전체를 가졌어요. 발주자부터 행위까지.
 LEA: Ich habe mich nicht getraut, es früher zu bringen. Ich hatte Angst. Aber als ich hörte, dass sie jetzt euch bedrohen, dass sie Sweta eine Agentin nennen — da habe ich gedacht: Wenn ich jetzt schweige, bin ich wieder feige. Und ich will nicht mehr feige sein. Nie mehr.
@@ -317,8 +317,8 @@ MIRA: Lea, darf ich den Stick ansehen? Ganz vorsichtig, auf einem Rechner, der n
 > 레아, USB를 봐도 돼요? 아주 조심히, 한 번도 네트워크에 안 올린 컴퓨터에서. 정말 입금 내역이 있으면 즉시 3중으로 보전해야 해요. 그런 건 너무 쉽게 사라져요.
 LEA: Natürlich. Ich habe es nie an einen Rechner mit Internet angeschlossen. Ich hatte zu viel Angst, dass sie merken, dass die Daten noch existieren. Ich habe den Stick in einer Keksdose versteckt. Bei meiner Großmutter. Monatelang.
 > 물론이죠. 인터넷 있는 컴퓨터엔 한 번도 안 꽂았어요. 데이터가 아직 존재하는 걸 그들이 알아챌까 봐 너무 무서웠어요. USB를 과자통에 숨겼어요. 할머니 댁에. 몇 달째.
-MIRA: In einer Keksdose bei deiner Großmutter. Lea, das ist das sicherste Versteck, das es gibt. Kein Hacker der Welt kommt an eine Keksdose in Brandenburg. Manchmal schlägt das Analoge das Digitale. … So, ich sehe die Daten. Tabellen. Beträge. Absender. Das ist echt. Das ist alles echt.
-> 할머니 댁 과자통에. 레아, 그게 있을 수 있는 가장 안전한 은신처예요. 세상 어떤 해커도 브란덴부르크의 과자통엔 못 닿아요. 가끔 아날로그가 디지털을 이겨요. … 자, 데이터가 보여요. 표. 금액. 발신자. 진짜예요. 전부 진짜.
+MIRA: In einer Keksdose bei deiner Großmutter. Lea, das ist das sicherste Versteck, das es gibt. Kein Hacker der Welt kommt an eine Keksdose bei einer Großmutter. Manchmal schlägt das Analoge das Digitale. … So, ich sehe die Daten. Tabellen. Beträge. Absender. Das ist echt. Das ist alles echt.
+> 할머니 댁 과자통에. 레아, 그게 있을 수 있는 가장 안전한 은신처예요. 세상 어떤 해커도 할머니 댁 과자통엔 못 닿아요. 가끔 아날로그가 디지털을 이겨요. … 자, 데이터가 보여요. 표. 금액. 발신자. 진짜예요. 전부 진짜.
 JAN: Absender. Mira, kannst du die Absender lesen? Wer hat HH bezahlt? Steht da ein Name, den wir kennen?
 > 발신자. 미라, 발신자 읽을 수 있어? 누가 HH에 돈을 냈어? 우리가 아는 이름이 있어?
 MIRA: Zwei Hauptabsender, genau wie wir vermutet haben. Einer über ein Luxemburger Konto, der andere über eine Beratungsgesellschaft. Und der Name der Beratungsgesellschaft, Jan… lies selbst. «Thal und Partner Advisory GmbH, Zweigstelle Verwaltung, c/o GK Beteiligungen.»
@@ -332,7 +332,7 @@ JAN: Du hast recht, Helene. Immer dieselbe Disziplin: Hinweis und Beweis trennen
 LEA: Ich wusste nicht, dass die Namen so viel bedeuten. Für mich waren es nur Zeilen in einer Tabelle, die ich aus Angst kopiert habe. Dass sie zu etwas so Großem gehören — das macht mir jetzt erst richtig Angst. Habe ich mich damit in Gefahr gebracht?
 > 그 이름들이 그렇게 큰 뜻인지 몰랐어요. 저한텐 무서워서 복사한 표의 줄일 뿐이었어요. 그게 그렇게 큰 것에 속한다니 — 이제야 진짜 무서워요. 그걸로 제가 위험에 빠진 거예요?
 JAN: Du hast dich in Gefahr gebracht, ja. Aber du bist jetzt nicht allein damit. Genau wie Sweta stehst du ab sofort unter Schutz. Und, Lea: Was du aus Angst kopiert hast, könnte am Ende ein ganzes Netz sichtbar machen, das jahrelang im Dunkeln gewirkt hat. Deine Angst von damals wird zur Klarheit für viele. Das ist kein kleiner Mut. Das ist ein großer.
-> 위험에 빠졌어, 응. 근데 이제 혼자가 아니야. 스베타처럼 당신도 지금부터 보호 아래예요. 그리고 레아, 당신이 무서워서 복사한 게 결국 몇 년을 어둠에서 작동한 그물 전체를 보이게 할 수 있어요. 그때의 당신 두려움이 많은 사람을 위한 명료함이 돼요. 작은 용기가 아니에요. 큰 용기죠.
+> 위험에 빠진 건 맞아요. 근데 이제 혼자가 아니에요. 스베타처럼 당신도 지금부터 보호 아래예요. 그리고 레아, 당신이 무서워서 복사한 게 결국 몇 년을 어둠에서 작동한 그물 전체를 보이게 할 수 있어요. 그때의 당신 두려움이 많은 사람을 위한 명료함이 돼요. 작은 용기가 아니에요. 큰 용기죠.
 HELENE: Und, Lea, eine wichtige Sache: Dana muss diesen Stick offiziell übernehmen. Was du kopiert hast, ist für uns ein Kompass, aber für ein Gericht gilt nur, was die Polizei auf dem richtigen Weg sichert. Dana wird dich fragen, wie und wann du es kopiert hast. Sag ihr die Wahrheit, genau so, wie es war. Das schützt dich und macht den Beweis stark.
 > 그리고 레아, 중요한 거. 다나가 이 USB를 공식적으로 인수해야 해요. 당신이 복사한 건 우리한텐 나침반이지만, 법정엔 경찰이 올바른 경로로 보전한 것만 통해요. 다나가 당신한테 어떻게 언제 복사했는지 물을 거예요. 진실을 그대로 말해요. 그게 당신을 지키고 증거를 강하게 만들어요.
 LEA: Die Wahrheit, genau so, wie es war. Das kann ich. Ich habe lange genug gelogen, durch Schweigen. Jetzt will ich nur noch die Wahrheit sagen, und zwar so genau wie möglich. Wenn das den Beweis stark macht und mich schützt, umso besser. Ruft eure Dana an. Ich warte auf sie.

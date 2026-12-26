@@ -13,7 +13,7 @@
 @cast LEON | 레온 피셔 (24) · 기자
 @note ※ 색출 편입니다. 유출자는 돈이 아니라 '관료주의 때문에 장비가 늦으면 병사가 죽는다'는 왜곡된 신념으로 움직였습니다. 악당이 아니라, 잘못된 확신을 가진 사람입니다. 기자는 그를 단죄하지 않고, 그의 동기를 공정하게 전합니다. 등장 인물은 가상입니다.
 @note ※ 표현 초점: Geheimnisverrat · Dienstvergehen · Überzeugung · Motiv · Suspendierung · Kronzeuge · die drei Verdächtigen
-@next 3부 13화 — «Die Akte Voigt»(포크트 파일) — 국방부가 Spreewerk에 비밀문서 유출 혐의로 수사를 요청한다. 기자도 비밀누설 방조가 될 수 있는가. 경찰이 편집국 문 앞에 온다.
+@next 3부 13화 — «Die Akte Voigt»(포크트 파일) — 국방부가 Spreewerk에 비밀자료와 출처를 공개하라는 서한을 보낸다. 기자도 비밀누설 방조가 될 수 있는가. 그리고 검찰이 수색영장을 들고 편집국 문 앞에 온다.
 
 # 콜드 오픈 — DREI NAMEN
 HELENE: Bevor wir Voigt treffen: Sind wir sicher, dass er es ist? Es gibt drei Personen im Beschaffungsamt mit Zugang.
@@ -62,7 +62,7 @@ MIRA: Über die Kleine Anfrage von Lenz. Die Regierung muss antworten. Die Antwo
 > 렌츠 소질의를 통해서요. 정부가 답해야 해요. 답변은 내부에서 준비돼요. 바로 이 세 사람이.
 JAN: Und du gibst jedem der drei eine andere Nuance. Und schaust, welche bei Thal landet.
 > 그리고 셋한테 각각 다른 뉘앙스를 주고. 어느 게 탈한테 가는지 보고.
-MIRA: So ähnlich. Aber vorsichtiger. Ich kann nicht direkt mit den dreien reden. Ich bin kein Beamter. Ich nutze einen Umweg.
+MIRA: So ähnlich. Aber vorsichtiger. Ich kann nicht direkt mit den dreien reden. Ich bin keine Beamtin. Ich nutze einen Umweg.
 > 비슷해요. 근데 더 조심히. 전 그 셋이랑 직접 얘기 못 해요. 공무원이 아니니까요. 우회로를 써요.
 SWETA: Welchen Umweg?
 > 어떤 우회로?
@@ -121,7 +121,7 @@ DANA: Wir haben nicht geredet. Und, Herr Kowalczyk: Treffen Sie ihn draußen. Ni
 
 # 장면 3 — VOIGT ANTWORTET
 MIRA: Jan. Voigt hat geantwortet. Auf deinen Brief. Über Weihnachten hat er nachgedacht.
-> 얀. 포크트가 답했어요. 당신 편지에. 크리스마스 동안 생각했대요.
+> 얀. 포크트가 답했어요. 얀 편지에. 크리스마스 동안 생각했대요.
 JAN: Was schreibt er?
 > 뭐라고 썼어?
 MIRA: Kurz. «Ich treffe Sie. Einmal. Draußen. Ohne Aufnahme. Und ohne Zeugen. Sie allein.»
@@ -150,11 +150,11 @@ JAN: Herr Oberstleutnant. Danke, dass Sie gekommen sind.
 > 중령님. 와 주셔서 감사합니다.
 VOIGT: Nennen Sie mich nicht Oberstleutnant. Nicht mehr lange. Ich weiß, warum Sie hier sind. Die Kleine Anfrage. Die Nebentätigkeit. Sie haben alles.
 > 중령이라고 부르지 마세요. 오래 안 남았으니까. 왜 오셨는지 알아요. 소질의. 겸직. 전부 갖고 계시죠.
-JAN: Ich habe eine Nebentätigkeit, die im Register steht. Mehr nicht. Ich bin hier, um Sie zu fragen. Nicht um Sie zu verurteilen.
-> 전 등기에 있는 겸직만 갖고 있어요. 그 이상은 아니고요. 전 당신한테 물으러 왔어요. 당신을 단죄하러가 아니라.
+JAN: Ich habe nur Ihre Nebentätigkeit aus dem Register. Mehr nicht. Ich bin hier, um Sie zu fragen. Nicht um Sie zu verurteilen.
+> 제가 가진 건 등기에 오른 당신의 겸직뿐이에요. 그 이상은 없어요. 전 당신한테 물으러 왔어요. 당신을 단죄하러가 아니라.
 VOIGT: Alle anderen verurteilen mich schon. Ohne zu fragen. Sie sind der Erste, der fragt.
 > 다른 모두는 벌써 절 단죄해요. 묻지도 않고. 당신이 묻는 첫 사람이에요.
-JAN: Dann fragen wir. Haben Sie Spezifikationen aus der internen Prioritätenliste weitergegeben? An Thal und Partner?
+JAN: Dann frage ich. Haben Sie Spezifikationen aus der internen Prioritätenliste weitergegeben? An Thal und Partner?
 > 그럼 물을게요. 내부 우선순위 목록의 사양을 넘기셨어요? 탈 & 파트너한테?
 VOIGT: Ja.
 > 네.
@@ -230,9 +230,9 @@ VOIGT: Und ich, der alte Offizier, bin darauf hereingefallen wie ein Rekrut am e
 # 장면 6 — DER GETÄUSCHTE TÄTER
 VOIGT: Wenn das stimmt, dann war alles umsonst. Dann habe ich meine Ehre für eine Lüge verkauft.
 > 그게 사실이면 다 헛된 거예요. 그럼 전 제 명예를 거짓말에 판 거예요.
-JAN: Herr Voigt, Sie haben ein Geheimnis verraten. Das ist strafbar. Aber Sie wurden auch getäuscht. Über das, wofür.
+JAN: Herr Voigt, Sie haben ein Geheimnis verraten. Das ist strafbar. Aber Sie wurden auch getäuscht. Darüber, wofür.
 > 포크트 씨, 비밀을 누설하셨어요. 그건 처벌받아요. 근데 당신도 속았어요. 무엇을 위한 건지에 대해.
-VOIGT: Getäuscht. Ja. Ich dachte, ich helfe. Und ich habe nur geholfen, dass jemand reich wird. Mit importierten Drohnen. Die vielleicht nicht funktionieren.
+VOIGT: Getäuscht. Ja. Ich dachte, ich helfe. Und ich habe nur dabei geholfen, dass jemand reich wird. Mit importierten Drohnen. Die vielleicht nicht funktionieren.
 > 속았죠. 네. 전 돕는 줄 알았어요. 그런데 누가 부자 되는 걸 도왔을 뿐이에요. 수입 드론으로. 어쩌면 작동도 안 할.
 JAN: Wer hat Sie getäuscht? Wer hat Ihnen gesagt, es sei deutsche Entwicklung?
 > 누가 속였어요? 누가 독일 개발이라고 했어요?
@@ -263,9 +263,9 @@ JAN: Dann schreibe ich, was ich belegen kann, und zitiere Sie mit «wollte sich 
 VOIGT: Dann wäre ich nur der Verräter. Nicht der Getäuschte.
 > 그럼 전 그냥 배신자일 뿐이겠네요. 속은 사람이 아니라.
 JAN: Richtig. Ihre Version existiert nur, wenn Sie sie erzählen. Das ist der ganze Unterschied, Herr Voigt.
-> 맞아요. 당신 버전은 당신이 얘기해야만 존재해요. 그게 전부의 차이예요, 포크트 씨.
+> 맞아요. 당신 버전은 당신이 얘기해야만 존재해요. 차이는 바로 그거예요, 포크트 씨.
 JAN: Würden Sie das wiederholen? Offiziell? Mit Namen?
-> 그걸 반복하시겠어요? 공식적으로? 실명으로?
+> 그 말을 다시 해 주시겠어요? 공식적으로? 실명으로?
 VOIGT: Ich überlege es. Aber nicht heute. Heute wollte ich nur einem Menschen die Wahrheit sagen. Bevor alle anderen ihre Version erzählen.
 > 생각해 볼게요. 근데 오늘은 아니에요. 오늘은 그냥 한 사람한테 진실을 말하고 싶었어요. 다른 모두가 자기 버전을 말하기 전에.
 VOIGT: Geben Sie mir Zeit bis Ende der Woche. Freitag. Dann sage ich Ihnen, ob ich aussage.
@@ -276,12 +276,12 @@ MIRA: Jan. Komm ins Auto. Schnell. Nicht rennen. Normal gehen.
 > 얀. 차로 와요. 빨리. 뛰지 말고. 평소처럼 걸어요.
 JAN: Was ist los?
 > 무슨 일이야?
-MIRA: Auf der Bank hundert Meter weiter sitzt ein Mann. Seit du da warst. Er liest eine Zeitung. Dieselbe Seite. Seit vierzig Minuten.
-> 백 미터쯤 떨어진 벤치에 남자가 앉아 있어요. 당신이 거기 있는 동안 내내. 신문을 읽어요. 같은 면을. 40분째.
+MIRA: Auf der Bank hundert Meter weiter sitzt ein Mann. Seit du dich hingesetzt hast. Er liest eine Zeitung. Dieselbe Seite. Seit vierzig Minuten.
+> 백 미터쯤 떨어진 벤치에 남자가 앉아 있어요. 얀이 앉은 뒤로 계속. 신문을 읽어요. 같은 면을. 40분째.
 JAN: Dieselbe Seite seit vierzig Minuten. Das ist kein Leser.
 > 40분째 같은 면. 그건 독자가 아니야.
 MIRA: Und er hat kein einziges Mal umgeblättert. Aber dreimal zu euch geschaut. Und einmal fotografiert. Mit dem Handy.
-> 그리고 한 번도 안 넘겼어요. 근데 세 번 당신들 쪽을 봤어요. 그리고 한 번 찍었어요. 휴대폰으로.
+> 그리고 한 번도 안 넘겼어요. 근데 세 번 두 사람 쪽을 봤어요. 그리고 한 번 찍었어요. 휴대폰으로.
 JAN: Fotografiert. Voigt und mich. Zusammen. Auf einer Bank.
 > 찍었어. 포크트랑 날. 같이. 벤치에서.
 MIRA: Ist das der MAD? Der Voigt beobachtet?
@@ -289,7 +289,7 @@ MIRA: Ist das der MAD? Der Voigt beobachtet?
 JAN: Vielleicht. Oder jemand von Thal, der sieht, mit wem Voigt redet. In beiden Fällen: Jetzt wissen sie, dass Voigt mit uns gesprochen hat.
 > 어쩌면. 아니면 포크트가 누구랑 얘기하는지 보는 탈 쪽 사람이거나. 둘 다, 이제 그들은 포크트가 우리랑 얘기한 걸 알아.
 MIRA: Dann ist Voigt in Gefahr. Und du auch.
-> 그럼 포크트가 위험해요. 그리고 당신도요.
+> 그럼 포크트가 위험해요. 그리고 얀도요.
 MIRA: Soll ich das Foto von dem Mann an Dana schicken?
 > 그 남자 사진을 다나한테 보낼까요?
 JAN: Ja. Aber ohne Erklärung. Nur das Bild. Lass sie entscheiden, ob sie es kennt.
@@ -303,9 +303,9 @@ MIRA: «Kenne ich. Vorsicht.» Mehr nicht.
 JAN: Dana kennt den Mann auf der Bank. Dann ist er kein Zufall und kein harmloser Spaziergänger.
 > 다나가 벤치의 그 남자를 알아. 그럼 우연도 아니고 무해한 산책자도 아니야.
 MIRA: Und dein Gedächtnisprotokoll? Katrin hat gesagt, sofort.
-> 그럼 당신 기억 기록은요? 카트린이 바로 하랬어요.
+> 그럼 기억 기록은요? 카트린이 바로 쓰랬어요.
 JAN: Ich diktiere es jetzt. Im Auto. Solange jedes Wort frisch ist. Du schreibst mit.
-> 지금 받아 적게 할게. 차에서. 모든 단어가 생생한 동안. 네가 받아 적어.
+> 지금 불러 줄게. 차에서. 모든 단어가 생생할 때. 네가 받아 적어.
 MIRA: Bereit. Fang an.
 > 준비됐어요. 시작해요.
 JAN: Zwölf Uhr vierzehn. Bank am Waldrand. Voigt bestätigt: Spezifikationen an Thal weitergegeben. Kein Geld genommen. Motiv: Überzeugung.
@@ -316,7 +316,7 @@ JAN: Anwerber: Kasper, dann Sandmann. Sandmann nutzte Namen von Gefallenen. Voig
 > 포섭자: 카스퍼, 이후 잔트만. 잔트만은 전사자 이름을 이용. 포크트는 독일 개발이라 믿음. 속았음.
 MIRA: Und die Bedingung?
 > 그리고 조건은요?
-JAN: Voigt entscheidet bis Freitag, ob er offiziell aussagt. Bis dahin: kein Name in keinem Text. Punkt.
+JAN: Voigt entscheidet bis Freitag, ob er offiziell aussagt. Bis dahin: in keinem Text ein Name. Punkt.
 > 포크트는 금요일까지 공식 증언 여부를 결정. 그때까지 어떤 기사에도 이름 없음. 끝.
 HELENE: Jan. Ich habe mitgehört, über die Freisprechanlage. Ihr kommt sofort her. Und Katrin ist schon unterwegs ins Büro.
 > 얀. 스피커폰으로 다 들었어요. 당장 이리 와요. 그리고 카트린은 벌써 사무실로 오는 중이에요.
@@ -328,5 +328,5 @@ JAN: Ein Brief vom Ministerium. Am selben Tag, an dem ich Voigt treffe. Das ist 
 > 같은 날 국방부 편지. 내가 포크트를 만나는 바로 그날. 우연이 아니야.
 HELENE: Nein. Und darum öffne ich ihn nicht allein. Kommt her. Wir machen ihn zusammen auf. Mit der Anwältin daneben.
 > 아니죠. 그래서 혼자 안 열어요. 와요. 다 같이 열어요. 변호사를 옆에 두고.
-JAN: Ruf Katrin an. Und Dana. Voigt hat gerade, ohne es zu wissen, alles riskiert. Für die Wahrheit. Wir müssen ihn schützen.
-> 카트린한테 전화해. 그리고 다나한테도. 포크트는 방금, 자기도 모르게, 전부를 걸었어. 진실을 위해. 우리가 그를 지켜야 해.
+JAN: Katrin kommt schon. Ruf Dana an. Voigt hat gerade, ohne es zu wissen, alles riskiert. Für die Wahrheit. Wir müssen ihn schützen.
+> 카트린은 오고 있으니까, 다나한테 전화해. 포크트는 방금, 자기도 모르게, 전부를 걸었어. 진실을 위해. 우리가 그를 지켜야 해.

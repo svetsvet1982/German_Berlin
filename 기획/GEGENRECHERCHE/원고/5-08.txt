@@ -15,7 +15,7 @@
 @cast LEON | 레온 피셔 (24) · 기자
 @note ※ 5부 중간 반전. 이오아나의 숙소: 방 하나에 매트리스 여섯, 1인당 월 400유로. 업체는 이들을 장부상 '간병 인력'으로 올리지만 실제로는 하루 몇 시간만 일을 주고 저임금으로 둔다. 모자란 생활비는 신기초보장(Neue Grundsicherung) 보충 급여로 채우게 하고, 그 신청 서류는 업체가 '대행'한다. 건물 소유주는 1부 셰어딜 구조의 계열사다. 노후 주택 착취(Schrottimmobilie)와 위장 고용. 등장 인물·업체 가상.
 @note ※ 표현 초점: die Schrottimmobilie · das Matratzenlager · der Aufstocker · die Scheinbeschäftigung · die Ausbeutung · der Bescheid
-@next 5부 9화 — «Neue Grundsicherung»(신기초보장) — 레온이 노동청 대기실에서 수급자들을 인터뷰한다. 진짜 수급자의 고통과 조직적 악용 사이에서 균형을 잡는다.
+@next 5부 9화 — «Neue Grundsicherung»(신기초보장) — 레온이 잡센터 대기실에서 수급자들을 인터뷰한다. 진짜 수급자의 고통과 조직적 악용 사이에서 균형을 잡는다.
 
 # 콜드 오픈 — DER HAUSMEISTER IST BEIM FUSSBALL
 TOBI: Dit is et. Grau, vier Stockwerke, unten der zujeklebte Laden. Wie beim letzten Mal. Nur dass heute 'n Fußballspiel is und die halbe Straße in der Kneipe sitzt.
@@ -33,7 +33,7 @@ MIRA: Tobi, keine Kamera, ja?
 TOBI: Nur mein Handy. Im Flugmodus. Und nur, wenn Ioana Ja sagt.
 > 내 폰만. 비행기 모드로. 그리고 이오아나가 좋다고 할 때만.
 SWETA: Und Mira — du bist heute Emine. Auch hier. Gerade hier.
-> 그리고 미라 — 오늘 넌 에미네야. 여기서도. 바로 여기서.
+> 그리고 미라 — 오늘은 에미네예요. 여기서도. 바로 여기서.
 MIRA: Gerade hier.
 > 바로 여기서.
 
@@ -140,9 +140,9 @@ TOBI: Erklär's mir. Langsam. Ick bin nur Taxifahrer.
 > 설명해 줘. 천천히. 난 택시 기사일 뿐이야.
 MIRA: Erstens: Die Pflegekasse zahlt für Besuche, die nicht stattfinden. Zweitens: Die Pflegekräfte arbeiten doppelt so viel, wie bezahlt wird. Drittens: Das Jobcenter zahlt Grundsicherung, weil der offizielle Lohn so niedrig ist. Und dieses Geld fließt über Miete und «Gebühren» zurück zur Firma.
 > 첫째: 간병보험이 일어나지 않은 방문에 돈을 내요. 둘째: 요양사들은 받는 것의 두 배를 일해요. 셋째: 잡센터가 공식 임금이 너무 낮아서 기초보장을 줘요. 그리고 그 돈은 월세와 «수수료»로 회사에 돌아가요.
-TOBI: Also zahlt der Staat zweemal. Eenmal für die Pflege, die keener macht. Und eenmal für die Pflegerin, die er nich richtig bezahlt.
-= Also zahlt der Staat zweimal. Einmal für die Pflege, die keiner macht. Und einmal für die Pflegerin, die er nicht richtig bezahlt.
-> 그러니까 국가가 두 번 내는 거네. 한 번은 아무도 안 하는 돌봄에. 한 번은 제대로 돈 안 받는 요양사한테.
+TOBI: Also zahlt der Staat zweemal. Eenmal für die Pflege, die keener macht. Und eenmal für die Pflegerin, die die Firma nich richtig bezahlt.
+= Also zahlt der Staat zweimal. Einmal für die Pflege, die keiner macht. Und einmal für die Pflegerin, die die Firma nicht richtig bezahlt.
+> 그러니까 국가가 두 번 내는 거네. 한 번은 아무도 안 하는 돌봄에. 한 번은 회사가 제대로 돈 안 주는 요양사한테.
 MIRA: Und die Pflegerin zahlt die Miete an die Firma zurück. Mit Geld vom Staat.
 > 그리고 요양사는 국가 돈으로 회사에 월세를 돌려줘요.
 IOANA: Ich habe nie so darüber nachgedacht. Ich dachte, das Amt hilft uns.
@@ -224,16 +224,17 @@ VASILE: Still! Da unten. Die Haustür.
 > 쉿! 저 아래. 현관문.
 IOANA: Der Hausmeister. Das Spiel ist zu Ende. Sie haben verloren. Er kommt immer früher, wenn sie verlieren.
 > 관리인이야. 경기 끝났어. 졌대. 지면 늘 일찍 와.
-TOBI: Wie viele Treppen hat der Hof?
-> 마당 쪽 계단은 몇 개야?
+TOBI: Jibt's 'ne zweete Treppe? Runter zum Hof?
+= Gibt es eine zweite Treppe? Runter zum Hof?
+> 다른 계단 있어? 마당으로 내려가는?
 ANCA: Eine. Hinten. Durch die Waschküche.
 > 하나. 뒤쪽. 세탁실 지나서.
 MIRA: Ioana, wenn er fragt — wir waren nie hier.
 > 이오아나, 그 사람이 물으면 — 우린 여기 없었던 거야.
-IOANA: Natürlich wart ihr nie hier. Ich habe hier auch nie jemanden. Geht. Schnell.
+IOANA: Natürlich wart ihr nie hier. Ich habe hier nie jemanden reingelassen. Geht. Schnell.
 > 당연히 없었지. 난 여기 아무도 들인 적 없어. 가. 빨리.
-MIRA: Ioana. Die Nummer. Ich habe sie dir auf den Zettel unter deiner Matratze gelegt.
-> 이오아나. 그 번호. 네 매트리스 밑 쪽지에 넣어 뒀어.
+MIRA: Ioana. Die Nummer. Ich habe sie dir auf einen Zettel geschrieben. Er liegt unter deiner Matratze.
+> 이오아나. 그 번호. 쪽지에 적어서 네 매트리스 밑에 넣어 뒀어.
 IOANA: Ich weiß. Ich habe gesehen. Geh jetzt.
 > 알아. 봤어. 이제 가.
 SWETA: Mira? Ich sehe euch im Hof. Langsam gehen, nicht rennen. Wer rennt, fällt auf.
@@ -275,7 +276,7 @@ HELENE: Ich habe die Fotos gesehen. Sechs Matratzen. Ein Bad für zwölf. Und ih
 > 사진 봤어. 매트리스 여섯. 욕실 하나에 열둘. 그리고 너희가 무사히 돌아왔어. 그게 제일 중요해.
 KATRIN: Und ihr habt alles richtig gemacht. Eingeladen, nur ein Zimmer, keine Gesichter, keine Namen.
 > 그리고 다 제대로 했어. 초대받았고, 방 하나만, 얼굴 없이, 이름 없이.
-LEON: Ich habe in der Nacht das Grundbuch abgefragt. Mit berechtigtem Interesse als Presse. Das Haus gehört einer «Havelblick Wohnen S.à r.l.» Luxemburg.
+LEON: Ich habe in der Nacht das Grundbuch abgefragt. Mit berechtigtem Interesse als Presse. Das Haus gehört einer «Havelblick Wohnen S.à r.l.» aus Luxemburg.
 > 밤에 등기부 조회했어요. 언론의 정당한 이익으로. 그 건물 소유주는 «Havelblick Wohnen S.à r.l.» 룩셈부르크.
 JAN: Luxemburg. Schon wieder.
 > 룩셈부르크. 또.
@@ -320,7 +321,7 @@ HELENE: Und Mira? Wie lange noch bei Sonnenhof?
 MIRA: Drei Wochen. Ab Montag allein. Ohne Ioana. Mit zwanzig Namen, von denen elf grau sind.
 > 3주. 월요일부터 혼자. 이오아나 없이. 스무 명 중 열하나가 회색인 이름들이랑.
 HELENE: Und jeden Abend ein Anruf. Und kein einziger Blick zu lang.
-> 그리고 매일 저녁 전화. 그리고 너무 긴 눈길은 단 한 번도 금지.
+> 그리고 매일 저녁 전화. 그리고 너무 긴 눈길은 단 한 번도 안 돼.
 
 # 엔딩 — 524-07
 MIRA: Ich will noch einmal über die Nummer reden. «524-07». Alle Bescheide in diesem Haus. Alle in drei Tagen.
@@ -335,8 +336,8 @@ KATRIN: Schnelle Arbeit ist kein Verbrechen. Vielleicht ist er einfach fleißig.
 > 일을 빨리 하는 건 범죄가 아니야. 그냥 부지런한 걸 수도 있어.
 SWETA: Vielleicht. Aber kein fleißiger Sachbearbeiter der Welt bekommt alle Anträge aus einem einzigen Haus.
 > 그럴 수도요. 근데 세상 어떤 부지런한 담당자도 한 건물의 신청서를 전부 받진 않아요.
-MIRA: Und Vasile hat gesagt: «Die Firma macht die Anträge.» Wenn die Firma die Anträge macht, weiß die Firma auch, an wen sie gehen.
-> 그리고 바실레가 그랬어요. «회사가 신청서를 쓴다.» 회사가 신청서를 쓰면, 그게 누구한테 가는지도 회사가 알죠.
+MIRA: Und Anca hat gesagt: «Die Firma macht die Anträge.» Wenn die Firma die Anträge macht, weiß die Firma auch, an wen sie gehen.
+> 그리고 안카가 그랬어요. «회사가 신청서를 쓴다.» 회사가 신청서를 쓰면, 그게 누구한테 가는지도 회사가 알죠.
 HELENE: Dann ist das die nächste Tür. Das Jobcenter. Aber diesmal nicht von innen. Mira hat genug.
 > 그럼 그게 다음 문이야. 잡센터. 근데 이번엔 안에서가 아니야. 미라는 할 만큼 했어.
 LEON: Dann ich. Nicht verdeckt. Offen. Ich setze mich in den Wartesaal und rede mit den Menschen, die dort warten. Die echten. Die, die sechs Wochen warten.

@@ -4,7 +4,7 @@
 @sub 징병 신체검사 · 10월 초, 열여덟 살의 통지서와 편집국의 세대 논쟁
 @info 대사 150턴 · 난이도 B2 · 배경: 2027년 10월 초, Spreewerk 편집국, 엘케의 선술집, 슈투트가르트(전화), 징병 검사소 앞
 @cast LEON | 레온 피셔 (24) · 기자
-@cast JONAS | 요나스 (18) · 레온의 사촌, 슈투트가르트 거주
+@cast JONAS | 요나스 피셔 (18) · 레온의 동생, 슈투트가르트 거주
 @cast JAN | 얀 코발치크 (45) · 탐사팀장
 @cast HELENE | 헬레네 브란트 (59) · 편집장
 @cast MIRA | 미라 아이든 (31) · 데이터 기자
@@ -20,15 +20,15 @@
 # 콜드 오픈 — EIN ANRUF AUS STUTTGART
 LEON: Jonas? Was ist los? Du rufst sonst nie an.
 > 요나스? 무슨 일이야? 평소엔 전화 안 하잖아.
-JONAS: Leon. Isch hab Post bekomme. Vom Bundesamt. Musterung. Ich muss zur Musterung.
+JONAS: Leon. Ich hab Post bekomme. Vom Bundesamt. Musterung. Ich muss zur Musterung.
 > 레온 형. 나 우편물 받았어. 연방청에서. 징병 검사. 신체검사 받으러 가야 해.
 LEON: Du bist achtzehn geworden. Im August. Dann kommt das jetzt.
 > 너 열여덟 됐잖아. 8월에. 그럼 이제 오는 거지.
-JONAS: Isch weiß net, was isch machen soll. Mama sagt, ich soll verweigern. Papa sagt, ich soll dienen. Und ich… ich weiß gar nix.
-> 어떻게 해야 할지 모르겠어. 엄마는 거부하래. 아빠는 복무하래. 그리고 난… 아무것도 모르겠어.
+JONAS: Ich weiß net, was ich machen soll. Mama sagt, ich soll verweigern. Opa sagt, ich soll dienen. Und ich… ich weiß gar nix.
+> 어떻게 해야 할지 모르겠어. 엄마는 거부하래. 할아버지는 복무하래. 그리고 난… 아무것도 모르겠어.
 LEON: Jonas, atme. Erst mal: Musterung heißt nicht Einberufung. Es heißt nur, sie schauen, ob du tauglich bist.
 > 요나스, 숨 쉬어. 일단, 신체검사가 입영은 아니야. 그냥 네가 복무 가능한지 보는 거야.
-JONAS: Und dann? Wenn isch tauglich bin?
+JONAS: Und dann? Wenn ich tauglich bin?
 > 그다음엔? 내가 복무 가능하면?
 LEON: Dann entscheidest du. Freiwillig oder nicht. So ist das neue Gesetz. Noch.
 > 그럼 네가 결정해. 자원할지 말지. 새 법이 그래. 아직은.
@@ -40,22 +40,22 @@ JONAS: Zu dir? In die Redaktion?
 > 형네로? 편집국으로?
 LEON: Zu mir. Und du lernst meine Kollegen kennen. Die haben zu allem eine Meinung. Besonders zu so was.
 > 우리 집으로. 그리고 내 동료들도 만나. 그 사람들은 뭐든 의견이 있어. 특히 이런 거엔.
-JONAS: Leon. Eine Sache noch. Mama und Papa streiten die ganze Zeit. Wegen mir. Wegen der Musterung.
-> 레온 형. 하나 더. 엄마 아빠가 계속 싸워. 나 때문에. 신체검사 때문에.
+JONAS: Leon. Eine Sache noch. Mama und Opa streiten die ganze Zeit. Wegen mir. Wegen der Musterung.
+> 레온 형. 하나 더. 엄마랑 할아버지가 계속 싸워. 나 때문에. 신체검사 때문에.
 LEON: Das tut mir leid, Jonas.
 > 안됐다, 요나스.
-JONAS: Mama weint. Papa schreit. Und keiner fragt, was isch will.
-> 엄마는 울어. 아빠는 소리쳐. 그리고 아무도 내가 뭘 원하는지 안 물어.
-LEON: Dann frage ich dich. Was willst du, Jonas? Nicht Mama, nicht Papa. Du.
-> 그럼 내가 물을게. 넌 뭘 원해, 요나스? 엄마 말고, 아빠 말고. 너.
-JONAS: Isch will net sterben. Und isch will net feige sein. Beides gleichzeitig. Geht das?
+JONAS: Mama weint. Opa schreit. Und keiner fragt, was ich will.
+> 엄마는 울어. 할아버지는 소리쳐. 그리고 아무도 내가 뭘 원하는지 안 물어.
+LEON: Dann frage ich dich. Was willst du, Jonas? Nicht Mama, nicht Opa. Du.
+> 그럼 내가 물을게. 넌 뭘 원해, 요나스? 엄마 말고, 할아버지 말고. 너.
+JONAS: Ich will net sterben. Und ich will net feige sein. Beides gleichzeitig. Geht das?
 > 죽고 싶지 않아. 그리고 비겁하고 싶지도 않아. 둘 다 동시에. 그게 돼?
 LEON: Das ist keine feige Frage. Das ist die ehrlichste Frage, die es gibt. Komm nach Berlin. Wir reden.
 > 그건 비겁한 질문이 아니야. 세상에서 제일 정직한 질문이지. 베를린으로 와. 얘기하자.
 
 # 장면 1 — DIE GENERATIONENFRAGE
-HELENE: Dein Cousin kommt? Gut. Dann haben wir endlich eine echte Stimme. Nicht nur unsere alten Meinungen.
-> 사촌이 온다고요? 좋아요. 그럼 드디어 진짜 목소리를 듣겠네요. 우리 낡은 의견 말고.
+HELENE: Dein Bruder kommt? Gut. Dann haben wir endlich eine echte Stimme. Nicht nur unsere alten Meinungen.
+> 동생이 온다고요? 좋아요. 그럼 드디어 진짜 목소리를 듣겠네요. 우리 낡은 의견 말고.
 TOBI: Ick war bei der Bundeswehr. Freiwillig. Zwee Jahre. Marzahn, dann Kosovo.
 = Ich war bei der Bundeswehr. Freiwillig. Zwei Jahre. Marzahn, dann Kosovo.
 > 나 연방군에 있었어. 자원해서. 2년. 마르찬, 그다음 코소보.
@@ -92,36 +92,36 @@ HELENE: Deshalb reden wir darüber. Immer. Bevor wir schreiben.
 > 그래서 우린 그걸 얘기해요. 늘. 쓰기 전에.
 
 # 장면 2 — JONAS IN BERLIN
-JONAS: Das ist also eine Redaktion. Isch dachte, es wäre größer. Und sauberer.
+JONAS: Das ist also eine Redaktion. Ich dachte, es wäre größer. Und sauberer.
 > 이게 편집국이구나. 더 크고 깨끗할 줄 알았어.
 LEON: Willkommen im unabhängigen Journalismus, Jonas. Viel Herz, wenig Geld.
 > 독립 언론에 온 걸 환영한다, 요나스. 열정은 많고 돈은 적어.
 JAN: Du bist Jonas. Setz dich. Kaffee? Oder bist du zu jung für Kaffee?
 > 네가 요나스구나. 앉아. 커피? 아니면 커피 마시기엔 너무 어려?
-JONAS: Isch bin achtzehn. Alt genug für die Armee, aber zu jung für Kaffee?
+JONAS: Ich bin achtzehn. Alt genug für die Armee, aber zu jung für Kaffee?
 > 저 열여덟이에요. 군대 가기엔 충분히 늙고, 커피엔 너무 어려요?
 JAN: Guter Punkt. Das ist genau die richtige Frage für diesen Beruf.
 > 좋은 지적이야. 이 일에 딱 맞는 질문이네.
-JONAS: Isch hab den Fragebogen dabei. Den vom Bundesamt. Zwölf Seiten.
+JONAS: Ich hab den Fragebogen dabei. Den vom Bundesamt. Zwölf Seiten.
 > 설문지 가져왔어요. 연방청에서 온 거. 열두 쪽이요.
 MIRA: Zeig mal. «Sind Sie bereit, im Verteidigungsfall Dienst mit der Waffe zu leisten?» Frage drei.
 > 보여 줘. «유사시 무기를 들고 복무할 의향이 있습니까?» 3번 질문.
-JONAS: Und isch soll Ja oder Nein ankreuzen. Mit achtzehn. Über Krieg.
+JONAS: Und ich soll Ja oder Nein ankreuzen. Mit achtzehn. Über Krieg.
 > 그리고 예스나 노에 표시하래요. 열여덟에. 전쟁에 대해.
 SWETA: Das ist eine schwere Frage. Für jedes Alter. Ich kenne Männer von fünfzig, die sie nicht beantworten können.
-> 그건 어려운 질문이에요. 어느 나이든. 전 쉰 살인데도 답 못 하는 남자들을 알아요.
-JONAS: Und wenn isch Nein ankreuze? Was passiert dann?
+> 그건 어려운 질문이야. 몇 살이든. 쉰 살이 돼서도 답 못 하는 남자들을 난 알아.
+JONAS: Und wenn ich Nein ankreuze? Was passiert dann?
 > 그럼 제가 노에 표시하면요? 어떻게 돼요?
 JAN: Nach dem jetzigen Gesetz: nichts Schlimmes. Du bist dann kein Freiwilliger. Aber das Gesetz kann sich ändern.
 > 지금 법으로는 나쁜 일 없어. 자원병이 안 되는 거지. 근데 법은 바뀔 수 있어.
 JONAS: «Das Gesetz kann sich ändern.» Alle sagen das. Was heißt das wirklich?
 > «법은 바뀔 수 있다.» 다들 그래요. 그게 진짜 무슨 뜻이에요?
 HELENE: Es heißt: Heute ist es freiwillig. Aber die Lage ist angespannt. Wenn sie sich verschärft, kann aus «freiwillig» schnell «verpflichtend» werden.
-> 이런 뜻이에요. 오늘은 자원이에요. 근데 상황이 긴장돼 있어요. 더 나빠지면 «자원»이 금세 «의무»가 될 수 있죠.
+> 이런 뜻이야. 오늘은 자원이야. 근데 상황이 긴장돼 있어. 더 나빠지면 «자원»이 금세 «의무»가 될 수 있지.
 JONAS: Und wer entscheidet, ob es «verpflichtend» wird?
 > 그럼 «의무»가 될지는 누가 정해요?
 HELENE: Der Bundestag. Mit einem Gesetz. In einer Spannungslage oder im Verteidigungsfall.
-> 연방의회요. 법으로. 긴장 상황이나 방위 상황에서.
+> 연방의회. 법으로. 긴장 상황이나 방위 상황에서.
 JONAS: Und wie nah sind wir an so einer Lage?
 > 그런 상황에 얼마나 가까워요?
 JAN: Niemand weiß das genau. Es gibt Sabotage, Drohnen über Militärbasen, Spionage. Die Lage ist ernster als vor zehn Jahren. Aber es ist kein Krieg.
@@ -143,44 +143,44 @@ TOBI: Doch. Manchmal. Aber ick hab Menschen jeholfen. Und ick hab jesehen, wat p
 = Doch. Manchmal. Aber ich habe Menschen geholfen. Und ich habe gesehen, was passiert, wenn ein Land sich nicht wehren kann.
 > 그래. 가끔. 근데 사람들을 도왔어. 그리고 나라가 스스로를 못 지키면 무슨 일이 생기는지 봤지.
 SWETA: Und ich habe gesehen, was passiert, wenn eine Armee zu mächtig wird. Wenn sie nach innen schaut statt nach außen.
-> 그리고 전 군대가 너무 강해지면 무슨 일이 생기는지 봤어요. 밖이 아니라 안을 볼 때요.
+> 그리고 난 군대가 너무 강해지면 무슨 일이 생기는지 봤어. 밖이 아니라 안을 볼 때.
 JAN: Beides ist wahr. Eine Armee kann schützen. Und eine Armee kann gefährlich werden. Es kommt darauf an, wer sie kontrolliert.
 > 둘 다 사실이야. 군대는 지킬 수도 있어. 그리고 군대는 위험해질 수도 있고. 누가 통제하느냐에 달렸지.
 JONAS: Und wer kontrolliert sie in Deutschland?
 > 그럼 독일에선 누가 통제해요?
 HELENE: Das Parlament. Der Bundestag. Kein Soldat zieht ohne Beschluss des Parlaments in den Einsatz. Das ist eine Lehre aus der Geschichte.
-> 의회요. 연방의회. 어떤 군인도 의회 의결 없이는 작전에 나가지 않아요. 그건 역사에서 얻은 교훈이에요.
+> 의회. 연방의회. 어떤 군인도 의회 의결 없이는 작전에 나가지 않아. 그건 역사에서 얻은 교훈이야.
 JONAS: Und das Geld? Wer entscheidet, was gekauft wird? Die Waffen, die Drohnen?
 > 그럼 돈은요? 뭘 살지 누가 정해요? 무기, 드론?
 LEON: Das ist genau die Frage, an der wir gerade arbeiten, Jonas.
 > 그게 바로 우리가 지금 매달리는 질문이야, 요나스.
-JONAS: Ihr arbeitet an Rüstung? Isch dachte, ihr macht Mieten und Strom.
+JONAS: Ihr arbeitet an Rüstung? Ich dachte, ihr macht Mieten und Strom.
 > 형들 방산 취재해요? 전 임대료랑 전기 하는 줄 알았는데.
 JAN: Alles hängt zusammen. Miete, Strom, Rüstung. Überall, wo der Staat viel Geld ausgibt, gibt es Leute, die mitverdienen wollen.
 > 다 연결돼 있어. 임대료, 전기, 방산. 국가가 돈을 많이 쓰는 곳엔 어디든 같이 벌려는 사람들이 있어.
 JONAS: Auch bei den Drohnen? Bei den Waffen für die Bundeswehr?
 > 드론도요? 연방군 무기도요?
 MIRA: Wir prüfen gerade genau das. Ob eine Ausschreibung für ein Drohnenabwehrsystem manipuliert war.
-> 저희가 지금 바로 그걸 확인해요. 드론 방어 시스템 입찰이 조작됐는지.
-JONAS: Moment. Wenn isch zur Bundeswehr gehe, benutze isch dann vielleicht Waffen, die… die durch Bestechung gekauft wurden?
+> 우리가 지금 바로 그걸 확인하고 있어. 드론 방어 시스템 입찰이 조작됐는지.
+JONAS: Moment. Wenn ich zur Bundeswehr gehe, benutze ich dann vielleicht Waffen, die… die durch Bestechung gekauft wurden?
 > 잠깐만요. 제가 연방군에 가면, 그럼 어쩌면… 뇌물로 산 무기를 쓰게 되는 거예요?
 JAN: Das ist die beste Frage, die heute jemand gestellt hat.
 > 그게 오늘 누가 한 질문 중에 제일 좋은 질문이야.
 HELENE: Und sie zeigt, warum unsere Arbeit wichtig ist. Nicht abstrakt. Konkret. Für Jonas. Für jeden, der dient.
-> 그리고 그 질문은 우리 일이 왜 중요한지 보여 줘요. 추상적으로가 아니라. 구체적으로. 요나스를 위해. 복무하는 모든 사람을 위해.
-JONAS: Isch dachte immer, Journalismus ist Politik. Weit weg. Aber das hier ist… nah.
+> 그리고 그 질문은 우리 일이 왜 중요한지 보여 줘. 추상적으로가 아니라. 구체적으로. 요나스를 위해. 복무하는 모든 사람을 위해.
+JONAS: Ich dachte immer, Journalismus ist Politik. Weit weg. Aber das hier ist… nah.
 > 전 늘 저널리즘이 정치인 줄 알았어요. 먼 데 있는. 근데 이건… 가까워요.
 JAN: Guter Journalismus ist immer nah. Er fängt bei einem Menschen an. Einer Oma, die ihre Heizung verliert. Einem Jungen, der nicht weiß, was er ankreuzen soll.
 > 좋은 저널리즘은 늘 가까워. 사람 하나에서 시작하지. 난방을 잃는 할머니. 뭘 표시할지 모르는 소년.
 LEON: Und von diesem einen Menschen aus sieht man das ganze System. Das habe ich hier gelernt.
 > 그리고 그 사람 하나에서 시스템 전체가 보여. 난 여기서 그걸 배웠어.
-JONAS: Vielleicht sollte isch auch Journalist werden. Statt Soldat.
+JONAS: Vielleicht sollte ich auch Journalist werden. Statt Soldat.
 > 어쩌면 저도 기자가 돼야 할까 봐요. 군인 대신.
 JAN: Werd erst mal achtzehneinhalb. Dann reden wir weiter.
 > 일단 열여덟 반은 되고. 그다음에 더 얘기하자.
 
 # 장면 4 — DIE FRAGE DES JUNGEN
-JONAS: Isch meine es ernst. Wenn isch mein Leben riskiere und das Gerät, das misch schützen soll, taugt nix, weil jemand Geld verdienen wollte…
+JONAS: Ich meine es ernst. Wenn ich mein Leben riskiere und das Gerät, das mich schützen soll, taugt nix, weil jemand Geld verdienen wollte…
 > 진지하게 하는 말이에요. 제가 목숨을 거는데 절 지켜 줄 장비가 쓸모없으면, 누가 돈 벌려고 해서 그렇게 됐다면…
 SWETA: Dann riskierst du dein Leben zweimal. Einmal für dein Land. Und einmal für die Rendite von jemandem.
 > 그럼 넌 목숨을 두 번 거는 거야. 한 번은 나라를 위해. 한 번은 누군가의 수익을 위해.
@@ -217,7 +217,7 @@ TOBI: Ick fotografier, wat is. Ob det Jerechtigkeit is, entscheiden andere. Ick 
 > 난 있는 그대로를 찍어. 그게 정의인지는 다른 사람들이 정해. 난 그냥 셔터를 누를 뿐이야.
 HELENE: Und deshalb ist unsere Arbeit auch für dich wichtig. Auch wenn du nie zur Bundeswehr gehst. Denn es ist dein Steuergeld. Und vielleicht dein Leben.
 > 그래서 우리 일이 너한테도 중요한 거야. 네가 연방군에 안 가더라도. 네 세금이니까. 그리고 어쩌면 네 목숨이고.
-JONAS: Isch versteh das jetzt besser. Aber isch weiß immer noch net, was isch ankreuzen soll. Ja oder Nein.
+JONAS: Ich versteh das jetzt besser. Aber ich weiß immer noch net, was ich ankreuzen soll. Ja oder Nein.
 > 이제 더 잘 알겠어요. 근데 여전히 뭘 표시해야 할지 모르겠어요. 예스냐 노냐.
 JAN: Das müssen wir dir auch nicht sagen. Das ist deine Entscheidung. Wir geben dir nur die Informationen. Den Rest machst du.
 > 그건 우리가 말해 줄 것도 아니야. 네 결정이야. 우린 정보만 줘. 나머진 네가 하고.
@@ -257,9 +257,9 @@ BRÜCKNER: Ein neuer Schwabe! Komm her, Junge. Ick bin Heinz. Ick war bei der Bu
 > 새 슈바벤 친구네! 이리 와, 꼬마. 난 하인츠야. 너희가 계획도 되기 전에 연방군에 있었어.
 JONAS: Sie auch? Wann war das?
 > 아저씨도요? 언제요?
-BRÜCKNER: 1972. Wehrpflicht. Fünfzehn Monate. Ick hab Panzer jezählt und Formulare ausjefüllt. Danach wusste ick: Ick werde Steuerberater. Weniger jefährlich.
-= 1972. Wehrpflicht. Fünfzehn Monate. Ich habe Panzer gezählt und Formulare ausgefüllt. Danach wusste ich: Ich werde Steuerberater. Weniger gefährlich.
-> 1972년. 징병. 열다섯 달. 탱크 세고 서류 작성했지. 그 뒤에 알았어. 난 세무사가 되겠다고. 덜 위험하니까.
+BRÜCKNER: 1975. Wehrpflicht. Fünfzehn Monate. Ick hab Panzer jezählt und Formulare ausjefüllt. Danach wusste ick: Ick werde Steuerberater. Weniger jefährlich.
+= 1975. Wehrpflicht. Fünfzehn Monate. Ich habe Panzer gezählt und Formulare ausgefüllt. Danach wusste ich: Ich werde Steuerberater. Weniger gefährlich.
+> 1975년. 징병. 열다섯 달. 탱크 세고 서류 작성했지. 그 뒤에 알았어. 난 세무사가 되겠다고. 덜 위험하니까.
 JONAS: War es schlimm?
 > 힘들었어요?
 BRÜCKNER: Langweilig war et. Und ungerecht. Die Söhne von den Reichen hatten immer 'n Attest. «Nicht tauglich.» Die Söhne von den Arbeitern mussten ran.
@@ -281,15 +281,15 @@ BRÜCKNER: Immer eins nach dem anderen. So macht ihr euch die Welt. Und so wird 
 # 장면 6 — DIE MUSTERUNG
 WEHRDIENSTBERATER: Herr Fischer? Jonas Fischer? Kommen Sie rein. Das hier ist nur das Vorgespräch. Keine Sorge.
 > 피셔 씨? 요나스 피셔 씨? 들어오세요. 이건 사전 면담일 뿐이에요. 걱정 마세요.
-JONAS: Darf mein Cousin mit rein? Er ist Journalist.
-> 사촌이 같이 들어가도 돼요? 기자예요.
-WEHRDIENSTBERATER: Ihr Cousin kann draußen warten. Das hier ist vertraulich. Aber keine Angst, ich erkläre Ihnen alles.
-> 사촌분은 밖에서 기다려 주세요. 이건 비밀이에요. 근데 겁내지 마세요, 다 설명해 드릴게요.
-JONAS: Isch hab eine Frage, bevor wir anfangen. Eine wichtige.
+JONAS: Darf mein Bruder mit rein? Er ist Journalist.
+> 형이 같이 들어가도 돼요? 기자예요.
+WEHRDIENSTBERATER: Ihr Bruder kann draußen warten. Das hier ist vertraulich. Aber keine Angst, ich erkläre Ihnen alles.
+> 형님은 밖에서 기다려 주세요. 이건 비밀이에요. 근데 겁내지 마세요, 다 설명해 드릴게요.
+JONAS: Ich hab eine Frage, bevor wir anfangen. Eine wichtige.
 > 시작하기 전에 질문이 있어요. 중요한 거요.
 WEHRDIENSTBERATER: Bitte.
 > 하세요.
-JONAS: Wenn isch diene und eine Drohnenabwehr benutze. Woher weiß isch, dass die gut ist? Dass sie nicht durch Tricks gekauft wurde?
+JONAS: Wenn ich diene und eine Drohnenabwehr benutze. Woher weiß ich, dass die gut ist? Dass sie nicht durch Tricks gekauft wurde?
 > 제가 복무하면서 드론 방어 시스템을 쓴다면요. 그게 좋은 건지 어떻게 알아요? 수작으로 산 게 아니란 걸요?
 WEHRDIENSTBERATER: Das ist eine… ungewöhnliche Frage. Die Beschaffung ist nicht mein Bereich. Wir prüfen Ihre Tauglichkeit, nicht die Technik.
 > 그건… 흔치 않은 질문이네요. 조달은 제 분야가 아니에요. 저흰 복무 가능 여부를 봐요, 장비가 아니라.
@@ -301,21 +301,21 @@ JONAS: Der Bundesrechnungshof. Prüft der auch, ob Ausschreibungen manipuliert w
 > 연방감사원. 거기서 입찰이 조작됐는지도 검사해요?
 WEHRDIENSTBERATER: Das… ja, das tun sie. In ihren Berichten. Woher wissen Sie von solchen Dingen? Sie sind achtzehn.
 > 그건… 네, 해요. 보고서에서요. 그런 걸 어떻게 아세요? 열여덟이잖아요.
-JONAS: Isch hab Freunde, die Journalisten sind. Die bringen einem solche Fragen bei.
+JONAS: Ich hab Freunde, die Journalisten sind. Die bringen einem solche Fragen bei.
 > 기자인 친구들이 있어요. 그런 질문을 가르쳐 줘요.
 
 # 엔딩 — DER BUNDESRECHNUNGSHOF
 LEON: Und? Wie war es?
 > 그래서? 어땠어?
-JONAS: Isch hab noch nix angekreuzt. Der Berater sagt, isch hab Zeit. Vier Wochen.
+JONAS: Ich hab noch nix angekreuzt. Der Berater sagt, ich hab Zeit. Vier Wochen.
 > 아직 아무것도 표시 안 했어. 상담관이 시간 있대. 4주.
 LEON: Gut. Dann überlegst du in Ruhe.
 > 좋아. 그럼 천천히 생각해.
-JONAS: Aber isch hab was gelernt. Der Berater hat gesagt: Der Bundesrechnungshof prüft, ob bei der Beschaffung alles sauber war.
+JONAS: Aber ich hab was gelernt. Der Berater hat gesagt: Der Bundesrechnungshof prüft, ob bei der Beschaffung alles sauber war.
 > 근데 뭘 배웠어. 상담관이 그랬어. 연방감사원이 조달이 다 깨끗했는지 검사한대.
 JAN: Das hat er gesagt?
 > 그렇게 말했어?
-JONAS: Wörtlich. Und isch hab gedacht: Wenn die das prüfen, dann gibt es vielleicht einen Bericht. Über Skyward.
+JONAS: Wörtlich. Und ich hab gedacht: Wenn die das prüfen, dann gibt es vielleicht einen Bericht. Über Skyward.
 > 그대로요. 그리고 생각했어요. 거기서 검사한다면 보고서가 있을지도 모른다고. 스카이워드에 대한.
 MIRA: Jonas. Das ist… ein guter Gedanke. Ich habe nach dem Skyward-Vertrag gesucht. Aber nicht nach einem Rechnungshof-Bericht.
 > 요나스. 그건… 좋은 생각이야. 난 스카이워드 계약을 찾아봤어. 근데 감사원 보고서는 안 찾아봤어.
@@ -325,25 +325,25 @@ MIRA: Der letzte Prüfbericht des Bundesrechnungshofs zum Sondervermögen ist le
 > 특별기금에 관한 연방감사원 최신 감사 보고서가 지난주에 나왔어요. 400쪽. 그리고 전 아직 안 읽었어요.
 JAN: Dann lesen wir ihn. Alle. Heute Nacht. Jonas, du hast uns gerade die nächste Spur gegeben.
 > 그럼 읽자. 다 같이. 오늘 밤에. 요나스, 너 방금 우리한테 다음 단서를 줬어.
-JONAS: Isch? Isch wollte doch nur wissen, was isch ankreuzen soll.
+JONAS: Ich? Ich wollte doch nur wissen, was ich ankreuzen soll.
 > 제가요? 전 그냥 뭘 표시할지 알고 싶었을 뿐인데.
 LEON: So fängt es immer an, Jonas. Mit einer einfachen Frage, auf die niemand eine gute Antwort hat.
 > 늘 그렇게 시작해, 요나스. 아무도 좋은 답을 못 주는 단순한 질문 하나로.
-JONAS: Und was kreuze isch jetzt an? Im Fragebogen?
+JONAS: Und was kreuze ich jetzt an? Im Fragebogen?
 > 그럼 저 이제 뭘 표시해요? 설문지에?
 JAN: Das weißt nur du. Aber du kreuzt es mit offenen Augen an. Das ist mehr, als die meisten tun.
 > 그건 너만 알아. 근데 넌 눈을 뜨고 표시하는 거야. 대부분이 하는 것보다 나은 거지.
-JONAS: Isch glaube, isch kreuze erst mal gar nix an. Isch warte die vier Wochen. Und isch lese diesen Rechnungshof-Bericht. Mit euch.
+JONAS: Ich glaube, ich kreuze erst mal gar nix an. Ich warte die vier Wochen. Und ich lese diesen Rechnungshof-Bericht. Mit euch.
 > 전 일단 아무것도 표시 안 할래요. 4주를 기다릴래요. 그리고 그 감사원 보고서를 읽을래요. 형들이랑.
 MIRA: Du willst einen vierhundert Seiten langen Prüfbericht lesen? Freiwillig?
 > 400쪽짜리 감사 보고서를 읽겠다고? 자원해서?
-JONAS: Freiwillig. Das erste Mal, dass isch wirklich «freiwillig» sage. Und es fühlt sich gut an.
+JONAS: Freiwillig. Das erste Mal, dass ich wirklich «freiwillig» sage. Und es fühlt sich gut an.
 > 자원해서요. 제가 진짜로 «자원해서»라고 말하는 건 처음이에요. 그리고 기분이 좋아요.
 HELENE: Dann hol dir einen Kaffee, Jonas. Du bist jetzt alt genug. Und wir lesen die ganze Nacht.
 > 그럼 커피 한 잔 가져와, 요나스. 이제 충분히 나이 들었어. 그리고 우린 밤새 읽는 거야.
 JONAS: Vierhundert Seiten. Wo fangen wir an?
 > 400쪽. 어디서 시작해요?
 MIRA: Beim Inhaltsverzeichnis. Immer. Und dann suchen wir ein Wort. «Drohnenabwehr». Oder «Skyward».
-> 목차에서요. 늘. 그다음에 단어를 찾는 거예요. «드론 방어». 아니면 «스카이워드».
+> 목차부터. 늘. 그다음에 단어를 찾는 거야. «드론 방어». 아니면 «스카이워드».
 JAN: So fängt jede große Recherche an. Mit einem Inhaltsverzeichnis und einer sehr langen Nacht.
 > 모든 큰 취재는 그렇게 시작해. 목차 하나랑 아주 긴 밤으로.

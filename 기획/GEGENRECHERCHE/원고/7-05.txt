@@ -66,12 +66,12 @@ KLEEFELD: Herr Kasper. Ich habe nur zwanzig Minuten. Die Verhandlungsrunde geht 
 > 카스퍼 씨. 20분밖에 없어요. 협상 회의가 열두 시에 재개돼요.
 KASPER: Moritz, das ist Herr Kowalczyk. Er arbeitet jetzt bei uns.
 > 모리츠, 이분은 코발치크 씨. 이제 우리랑 일해요.
-KLEEFELD: Der Kowalczyk? Von Spreewerk? Ich habe Ihre Artikel gelesen. Im Studium. Über den Gerichtsstraßen-Fonds.
-> 그 코발치크요? Spreewerk의? 기사 읽었어요. 대학 때. 게리히트슈트라세 펀드 기사.
+KLEEFELD: Der Kowalczyk? Von Spreewerk? Ich lese Ihre Artikel seit dem Studium. Zuletzt den über den Gerichtstraßen-Fonds.
+> 그 코발치크요? Spreewerk의? 대학 때부터 기사 읽었어요. 최근엔 게리히트슈트라세 펀드 기사도.
 JAN: Und jetzt sitzen wir an einem Tisch.
 > 그리고 이제 한 식탁에 앉아 있네요.
-KLEEFELD: Jeder wird erwachsen. — Herr Kasper, Seite elf ist drin. Der Wohnungsbaufonds auch. Aber auf der anderen Seite des Tisches hat die Kollegin Scholze hat Fragen gestellt.
-> 다들 어른이 되죠. — 카스퍼 씨, 11쪽 들어갔어요. 주택 기금도요. 근데 협상 테이블의 — 죄송, 상대 쪽 — 숄체 의원이 질문을 했어요.
+KLEEFELD: Jeder wird erwachsen. — Herr Kasper, Seite elf ist drin. Der Wohnungsbaufonds auch. Aber auf der anderen Seite des Tisches hat die Kollegin Scholze Fragen gestellt.
+> 다들 어른이 되죠. — 카스퍼 씨, 11쪽 들어갔어요. 주택 기금도요. 근데 테이블 건너편에서 숄체 의원이 질문을 했어요.
 KASPER: Welche Fragen?
 > 무슨 질문이요?
 KLEEFELD: Wer das Wort «behutsam» vorgeschlagen hat. Ich habe gesagt: ich. Sie hat gesagt: «Seit wann schreiben Sie so schön, Herr Kleefeld?»
@@ -101,7 +101,7 @@ MIRA: Freitag: «Der öffentliche Wohnungsbaufonds wird auf zwei Milliarden Euro
 SWETA: Das Wort «behutsam» ist kein Wort von Politikern. Das ist ein Wort von Agenturen.
 > «신중한»은 정치인 단어가 아니에요. 에이전시 단어예요.
 KATRIN: Bevor ihr weitermacht. Mira, hat die Quelle die Dokumente aus dem Dienst mitgenommen?
-> 더 가기 전에. 미라, 취재원이 문서를 업무 중에 가지고 나왔어?
+> 더 가기 전에. 미라, 취재원이 문서를 직장에서 가지고 나왔어?
 MIRA: Sie hat sie mir gezeigt. Ich habe sie abfotografiert. In einem Café.
 > 보여 줬어요. 제가 사진 찍었고. 카페에서.
 KATRIN: Gut. Journalisten machen sich nicht strafbar, wenn sie ein Dienstgeheimnis entgegennehmen und veröffentlichen. Das steht seit 2012 im Gesetz. Aber die Quelle schon. Sie schützt du. Mit allem.
@@ -164,8 +164,8 @@ KASPER: Das ist der erste kluge Satz von Ihnen, der nicht ironisch klang.
 # 장면 5-2 — DAS HINTERZIMMER
 THAL: Herr Kowalczyk. Setzen Sie sich. Wie war der Kaffee mit dem jungen Kleefeld?
 > 코발치크 씨. 앉아요. 젊은 클레펠트와의 커피는 어땠어요?
-JAN: Lehrreich. Er hat meine Artikel im Studium gelesen. Und jetzt schreibt er Ihre Sätze ab.
-> 배울 게 많았어요. 대학 때 제 기사를 읽었대요. 그리고 지금은 당신들 문장을 베끼고요.
+JAN: Lehrreich. Er liest meine Artikel seit dem Studium. Und jetzt schreibt er Ihre Sätze ab.
+> 배울 게 많았어요. 대학 때부터 제 기사를 읽었대요. 그리고 지금은 당신들 문장을 베끼고요.
 THAL: Er schreibt nicht ab. Er übernimmt. Das ist ein Unterschied, den Journalisten nie verstehen. Politik ist kein Wettbewerb der besten Ideen. Sie ist ein Wettbewerb der besten Formulierungen. Wer zuerst einen guten Satz hat, gewinnt.
 > 베끼는 게 아니에요. 받아들이는 거지. 기자들은 절대 이해 못 하는 차이죠. 정치는 최고의 아이디어 경쟁이 아니에요. 최고의 문장 경쟁이죠. 먼저 좋은 문장을 가진 쪽이 이겨요.
 JAN: Und wer hat die besten Sätze?
@@ -186,7 +186,7 @@ THAL: (lächelt) Sie lernen schnell. Zu schnell, sagt Gregor. Ich sage: genau ri
 > (미소) 빨리 배우네요. 너무 빠르다고 그레고어는 말하죠. 난 딱 맞다고 해요. 수요일까지 «폴머»란 단어가 안 나오는 언론 대응 문구를 써 줘요.
 
 # 장면 6 — TEMPELHOFER FELD
-TOBI: Kiek ma, Leon. Dit is dit größte Wohnzimmer von Berlin. Dreihundert Hektar. Kein Haus. Keen Zaun. Nur Wind.
+TOBI: Kiek ma, Leon. Dit is dit größte Wohnzimmer von Berlin. Dreihundert Hektar. Keen Haus. Keen Zaun. Nur Wind.
 = Guck mal, Leon. Das ist das größte Wohnzimmer von Berlin. Dreihundert Hektar. Kein Haus. Kein Zaun. Nur Wind.
 > 봐, 레온. 이게 베를린에서 제일 큰 거실이야. 300헥타르. 집도 없고. 울타리도 없고. 바람뿐.
 LEON: Hier bist du als Kind Drachen geflogen?
@@ -273,7 +273,7 @@ DANA: «Danzig ist am Tisch angekommen. Ihr wisst, was das heißt. Nicht anrufen
 > «그단스크가 식탁에 도착했다. 무슨 뜻인지 알 거다. 전화하지 마. 묻지 마. 아침 식사 계속해.»
 HELENE: … Weiterfrühstücken. Mit ihm.
 > … 계속 아침 먹으라고. 그 사람이랑.
-SWETA: Sonst merkt er, dass wir es wissen. Helene, Sie können das.
+SWETA: Sonst merkt er, dass wir es wissen. Helene, du kannst das.
 > 안 그러면 우리가 아는 걸 눈치채요. 헬레네, 할 수 있어요.
 HELENE: Ich habe dreißig Jahre lang Menschen zugehört, die gelogen haben. Ich habe noch nie mit einem gefrühstückt, den ich liebe.
 > 30년 동안 거짓말하는 사람들 말을 들었어. 사랑하는 사람이랑 아침을 먹으면서 그래 본 적은 없어.
@@ -342,7 +342,7 @@ HELENE: Und?
 MIRA: Jede Änderung hat ein Kürzel. Und eine Uhrzeit. «Zwei Milliarden» gelöscht um drei Uhr zwölf. Kürzel «MK». Kleefeld.
 > 변경마다 이니셜이 있어요. 그리고 시간. «20억» 삭제, 새벽 3시 12분. 이니셜 «MK». 클레펠트.
 SWETA: Das wussten wir.
-> 그건 알았어.
+> 그건 알고 있었죠.
 MIRA: Aber Seite elf. Der Absatz über Tempelhof. Kleefeld hat ihn nicht getippt. Er hat ihn eingefügt. Aus einer anderen Datei. Und die andere Datei hat ihren Autor mitgebracht. In den Metadaten.
 > 근데 11쪽. 템펠호프 단락. 클레펠트가 타이핑한 게 아니에요. 붙여 넣었어요. 다른 파일에서. 그리고 그 다른 파일이 자기 작성자를 데려왔어요. 메타데이터에.
 KATRIN: Wer?

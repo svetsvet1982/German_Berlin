@@ -4,13 +4,12 @@
 @sub 아렌트는 얼굴일 뿐 · 11월 말, 전화 한 통과 국방부 안의 친구
 @info 대사 150턴 · 난이도 B2 · 배경: 3-7화 며칠 뒤(2027년 11월 말), Spreewerk 편집국, 미테의 호텔 바(카스퍼와의 두 번째 만남)
 @cast JAN | 얀 코발치크 (45) · 위장 'Jan Koval'
-@cast KASPER | 루벤 카스퍼 (41) · Thal & Partner 파트너
+@cast KASPER | 루벤 카스퍼 (41) · Thal & Partner 주니어 파트너
 @cast MIRA | 미라 아이든 (31) · 데이터 기자
 @cast HELENE | 헬레네 브란트 (59) · 편집장
 @cast SWETA | 스베타 모로소바 (42) · 기자
 @cast LEON | 레온 피셔 (24) · 기자
 @cast KATRIN | 카트린 볼니 박사 (52) · 변호사
-@cast TOBI | 토비 레베르크 (37) · 사진기자
 @note ※ '중간 반전' 편입니다. 카스퍼는 얀을 투자자로 믿고 핵심을 흘립니다. 다만 기자는 상대가 흘린 말을 그대로 '사실'로 쓸 수 없고, 교차 검증해야 합니다. '국방부 안의 친구'라는 표현이 5화(비밀 목록 유출)와 이어집니다. 등장 인물과 회사는 가상입니다.
 @note ※ 표현 초점: Strohmann · Exit · Beteiligung · Weiterverkauf · Gewinn · der Freund im Ministerium · Hintergrund vs. Zitat
 @next 3부 9화 — «Nachtschicht»(야간 근무) — 토비가 시연용 드론이 라벨만 바꿔 붙인 것임을 목격한다. 사진을 찍지 말라는 약속과 증거 사이에서 갈등하고, 결국 한 장을 찍는 순간 CCTV가 그를 비춘다.
@@ -38,7 +37,7 @@ KASPER: Und, Herr Koval: Kommen Sie allein. Diese Gespräche führt man allein.
 > 그리고 코발 씨, 혼자 오세요. 이런 대화는 혼자 하는 거예요.
 JAN: Verstanden. Allein. Bis heute Abend.
 > 알겠어요. 혼자. 오늘 저녁에 봬요.
-KASPER: Eine Sache noch. Ihr Akzent gestern. Am Ende klang er nach Berlin. Haben Sie das gehört?
+KASPER: Eine Sache noch. Ihr Akzent neulich. Am Ende klang er nach Berlin. Haben Sie das gehört?
 > 하나 더요. 어제 억양이요. 끝에 베를린처럼 들렸어요. 들으셨어요?
 JAN: Ich habe lange in Berlin studiert. Das bleibt hängen. Wie Sie selbst gesagt haben.
 > 베를린에서 오래 공부했어요. 그게 남죠. 당신이 직접 말했듯이요.
@@ -55,7 +54,7 @@ HELENE: Allein. In eine Hotelbar. Mit einem Mann aus Thals Firma. Das gefällt m
 JAN: Mir gefällt es auch nicht. Aber es ist die beste Chance, die wir je hatten. Kasper will reden. Er hält mich für einen von ihnen.
 > 저도 마음에 안 들어요. 근데 우리가 가져 본 최고의 기회예요. 카스퍼가 말하고 싶어 해요. 절 자기 편으로 알아요.
 SWETA: Das ist gefährlich. Wenn er merkt, dass du es nicht bist, bist du allein. In einem Raum, den er gewählt hat.
-> 그건 위험해요. 당신이 아니란 걸 알아채면 혼자예요. 그 사람이 고른 방에서.
+> 그건 위험해요. 얀이 그 사람이 아니란 걸 알아채면 혼자예요. 그 사람이 고른 방에서.
 KATRIN: Und juristisch: Was er dir sagt, ist ein Hintergrundgespräch. Du darfst es nicht als Zitat verwenden. Nur als Hinweis.
 > 그리고 법적으로, 그 사람이 하는 말은 배경 대화야. 인용으로 못 써. 단서로만.
 JAN: Ich weiß. Ich sammle keine Zitate. Ich sammle Richtungen. Wohin wir suchen müssen.
@@ -79,7 +78,7 @@ SWETA: Weil die Konzentration nachlässt. Nach neunzig Minuten machst du Fehler.
 JAN: Neunzig Minuten, dann raus. Auch wenn er gerade das Wichtigste sagt.
 > 90분, 그다음 퇴장. 그 사람이 막 제일 중요한 말을 하고 있어도요.
 MIRA: Das Wichtigste sagt er nie am Ende. Das sagt er in der Mitte. Beiläufig. Wenn er glaubt, du passt nicht auf.
-> 제일 중요한 건 끝에 말 안 해요. 중간에 말해요. 지나가듯이. 당신이 방심한다고 생각할 때.
+> 제일 중요한 건 끝에 말 안 해요. 중간에 말해요. 지나가듯이. 얀이 방심했다고 생각할 때.
 JAN: Dann passe ich in der Mitte besonders auf. Und lasse ihn glauben, ich tue es nicht.
 > 그럼 중간에 특히 집중할게. 그리고 안 그러는 척 믿게 만들고.
 KATRIN: Und, Jan: Du machst keine Versprechen. Kein «Ich investiere». Kein Handschlag auf ein Geschäft. Sonst wird aus Recherche Beteiligung.
@@ -93,7 +92,7 @@ KASPER: Herr Koval. Pünktlich. Setzen Sie sich. Ich habe uns zwei Wasser bestel
 JAN: Sie merken sich alles. Das ist gut für einen Berater.
 > 전부 기억하시네요. 자문가한테 좋은 거죠.
 KASPER: Mein Beruf. Ich merke mir, was Menschen wollen. Und was sie verbergen. Bei Ihnen weiß ich das Erste. Das Zweite noch nicht.
-> 제 직업이에요. 사람들이 뭘 원하는지 기억해요. 그리고 뭘 숨기는지도. 당신은 첫 번째는 알아요. 두 번째는 아직 모르고요.
+> 제 직업이에요. 사람들이 뭘 원하는지 기억해요. 그리고 뭘 숨기는지도. 당신의 경우엔 첫 번째는 알아요. 두 번째는 아직 모르고요.
 JAN: Ich verberge wenig. Ich will verstehen, wie man in dieser Branche gewinnt. Bevor ich mein Geld riskiere.
 > 전 숨기는 게 적어요. 이 업계에서 어떻게 이기는지 이해하고 싶어요. 돈을 걸기 전에.
 KASPER: Dann erkläre ich es Ihnen. Am Beispiel Skyward. Aber das bleibt unter uns. Kein Wort nach draußen.
@@ -208,8 +207,8 @@ KASPER: Weil es so funktioniert. Vertrauen wächst in Schritten. Wer alles auf e
 > 그렇게 돌아가니까요. 신뢰는 단계로 자라요. 전부 한꺼번에 알려는 사람은 성급하거나. 기자죠.
 JAN: Ich bin geduldig, Herr Kasper. Das haben Sie selbst gesagt. Ich höre zu und warte.
 > 전 참을성 있어요, 카스퍼 씨. 당신이 직접 말했잖아요. 전 듣고 기다려요.
-KASPER: Das haben Sie. Aber Geduld und Journalismus schließen sich nicht aus. Die besten Journalisten sind die geduldigsten.
-> 그렇죠. 근데 참을성과 저널리즘은 양립 못 하는 게 아니에요. 최고의 기자들이 제일 참을성 있어요.
+KASPER: Das habe ich. Aber Geduld und Journalismus schließen sich nicht aus. Die besten Journalisten sind die geduldigsten.
+> 그랬죠. 근데 참을성과 저널리즘은 양립 못 하는 게 아니에요. 최고의 기자들이 제일 참을성 있어요.
 
 # 장면 5 — ZU NAH
 KASPER: Genug von Skyward. Erzählen Sie von sich, Herr Koval. Wo in Zürich sitzt Ihr Family Office?
@@ -269,17 +268,17 @@ MIRA: Das ist alles? Das ist riesig.
 JAN: Das ist das Problem. Es ist zu viel. Zu leicht. Er hat es mir geschenkt. Warum?
 > 그게 문제야. 너무 많아. 너무 쉬워. 그 사람이 나한테 선물했어. 왜?
 SWETA: Entweder er hält dich wirklich für einen Investor und will dich anwerben. Oder er weiß, wer du bist, und füttert dich mit Lügen.
-> 당신을 정말 투자자로 알고 끌어들이려는 거거나. 아니면 당신이 누군지 알고 거짓말을 먹이는 거거나.
+> 얀을 정말 투자자로 알고 끌어들이려는 거거나. 아니면 당신이 누군지 알고 거짓말을 먹이는 거거나.
 JAN: Am Ende hat er gesagt: «Ich prüfe Sie. Bis zum nächsten Treffen weiß ich, wer Sie sind.»
 > 마지막에 그가 그랬어. «당신을 확인하겠다. 다음 만남까지 당신이 누군지 알아내겠다.»
 MIRA: Dann haben wir wenig Zeit. Bis er herausfindet, dass es kein Family Office am Paradeplatz gibt. Mit deinem Namen.
-> 그럼 시간이 얼마 없네요. 그 사람이 파라데플라츠에 당신 이름의 패밀리 오피스가 없다는 걸 알아낼 때까지.
+> 그럼 시간이 얼마 없네요. 그 사람이 파라데플라츠에 얀 이름으로 된 패밀리 오피스가 없다는 걸 알아낼 때까지.
 SWETA: Oder er weiß es schon. Am Ende hat er dich fast direkt gefragt. «Falls Sie ein Journalist sind.»
 > 아니면 벌써 알거나요. 끝에 거의 직접 물었잖아요. «혹시 당신이 기자라면.»
 JAN: Ja. Das war kein Zufall. Er hat mit mir gespielt. Die ganze Zeit. Die Frage ist nur: Wusste er es, oder hat er es nur vermutet?
 > 그래. 우연이 아니었어. 날 갖고 놀았어. 내내. 문제는 하나야. 알았나, 아니면 그냥 짐작했나?
 MIRA: Wenn er es wusste, warum hat er dann geredet? Warum dir das Modell erklären?
-> 알았다면 왜 말했어요? 왜 당신한테 그 모델을 설명해요?
+> 알았다면 왜 말했어요? 왜 얀한테 그 모델을 설명해요?
 JAN: Weil es für ihn egal ist. Er hat gesagt: Sie gewinnen nie vor Gericht. Er fühlt sich sicher. Sogar vor einem Journalisten.
 > 그 사람한텐 상관없으니까. 그가 말했어. 당신들은 법정에서 절대 못 이긴다고. 안전하다고 느끼는 거야. 기자 앞에서도.
 SWETA: Das ist Hochmut. Und Hochmut macht Fehler.
@@ -288,10 +287,10 @@ JAN: Darauf hoffe ich. Aber verlassen können wir uns nicht darauf. Wir müssen 
 > 그걸 바라지. 근데 거기 기댈 순 없어. 빨라야 해. 그리고 깨끗하게.
 HELENE: Dann wird Jan Koval ab morgen nicht mehr ans Telefon gehen. Die Legende ist verbrannt. Wir haben, was wir brauchen.
 > 그럼 얀 코발은 내일부터 전화를 안 받아요. 가짜 신분은 끝났어요. 필요한 건 다 얻었고요.
-JAN: Fast alles. Uns fehlt noch ein Gesicht. Der «Freund». Aber Mira hat einen Namen gefunden.
-> 거의 다요. 아직 얼굴 하나가 빠졌어요. «그 친구». 근데 미라가 이름을 찾았어요.
-JAN: Richtig. Ein, zwei Tage. Dann ist Jan Koval verbrannt. Also müssen wir jetzt alles prüfen, was er gesagt hat.
-> 맞아. 하루나 이틀. 그럼 얀 코발은 끝이야. 그러니까 그 사람이 한 말을 지금 전부 확인해야 해.
+JAN: Fast alles. Uns fehlt noch ein Gesicht. Der «Freund». Und Kasper prüft mich.
+> 거의 다요. 아직 얼굴 하나가 빠졌어요. «그 친구». 그리고 카스퍼가 절 확인할 거예요.
+SWETA: Dann haben wir ein, zwei Tage. Dann ist Jan Koval verbrannt. Also müssen wir jetzt alles prüfen, was Kasper gesagt hat.
+> 그럼 하루나 이틀 남았네요. 그다음엔 얀 코발은 끝이에요. 그러니까 카스퍼가 한 말을 지금 전부 확인해야 해요.
 HELENE: Was er gesagt hat, ist Hintergrund. Kein Zitat. Wir müssen jeden Punkt mit einem Dokument belegen. Unabhängig von Kasper.
 > 그 사람이 한 말은 배경이에요. 인용이 아니에요. 모든 걸 문서로 증명해야 해요. 카스퍼와 무관하게.
 
@@ -311,15 +310,15 @@ MIRA: Drei unabhängige Hinweise auf dieselbe Person. Der Prüfer, das Pitch-Dec
 JAN: Aber wir haben keinen Namen. «Der Freund» hat kein Gesicht.
 > 근데 우리한텐 이름이 없어. «그 친구»는 얼굴이 없어.
 MIRA: Noch nicht. Aber ich habe heute, während du bei Kasper warst, das Handelsregister durchsucht. Nach Nebentätigkeiten von Ministeriumsmitarbeitern.
-> 아직은요. 근데 오늘 당신이 카스퍼한테 있는 동안 상업 등기를 뒤졌어요. 부처 직원들의 겸직을요.
+> 아직은요. 근데 오늘 얀이 카스퍼한테 있는 동안 상업 등기를 뒤졌어요. 부처 직원들의 겸직을요.
 JAN: Und?
 > 그래서?
-MIRA: Ein Beamter aus dem Beschaffungsamt hat eine angemeldete Nebentätigkeit. «Fachberatung». Für eine Firma. Rate, welche.
-> 조달청 공무원 한 명이 신고된 겸직이 있어요. «전문 자문». 한 회사에. 어딘지 맞혀 봐요.
+MIRA: Ein Offizier aus dem Beschaffungsamt hat eine angemeldete Nebentätigkeit. «Fachberatung». Für eine Firma. Rate, welche.
+> 조달청 장교 한 명이 신고된 겸직이 있어요. «전문 자문». 한 회사에. 어딘지 맞혀 봐요.
 LEON: Thal und Partner.
 > 탈 & 파트너.
-MIRA: Nicht direkt. Für eine Tochter von Thal und Partner. «TP Advisory Services». Und der Beamte heißt Oberstleutnant Rainer Voigt.
-> 직접은 아니에요. 탈 & 파트너 자회사에요. «TP 자문 서비스». 그리고 그 공무원 이름은 라이너 포크트 중령이에요.
+MIRA: Nicht direkt. Für eine Tochter von Thal und Partner. «TP Advisory Services». Und der Offizier heißt Oberstleutnant Rainer Voigt.
+> 직접은 아니에요. 탈 & 파트너 자회사에요. «TP 자문 서비스». 그리고 그 장교 이름은 라이너 포크트 중령이에요.
 JAN: Oberstleutnant Voigt. Ein aktiver Offizier, der nebenbei für eine Thal-Tochter berät. Und im Beschaffungsamt sitzt.
 > 포크트 중령. 탈 자회사에 겸직으로 자문하는 현역 장교. 그리고 조달청에 앉아 있는.
 SWETA: Das ist der «Freund an der richtigen Stelle». Kein Gerücht mehr. Ein Name mit einer angemeldeten Nebentätigkeit.

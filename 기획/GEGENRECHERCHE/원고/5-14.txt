@@ -24,8 +24,8 @@
 @next 5부 15화 — «Horst kommt nach Hause»(호르스트, 집에 오다) — 간병보험 대규모 감사, 하제의 위원회 직 사퇴, 이오아나는 피해자 지위를 인정받는다. 5부 피날레.
 
 # 콜드 오픈 — ACHT UHR
-LEON: Acht Uhr. Neun E-Mails. Neun Adressaten. Hundertzwölf Fragen. Frist: sieben Tage, bis Freitag, achtzehn Uhr.
-> 8시. 메일 아홉 통. 수신자 아홉. 질문 112개. 기한: 7일, 금요일 18시까지.
+LEON: Acht Uhr. Neun E-Mails. Neun Adressaten. Hundertzwölf Fragen. Frist: sieben Tage, bis nächsten Montag, achtzehn Uhr.
+> 8시. 메일 아홉 통. 수신자 아홉. 질문 112개. 기한: 7일, 다음 주 월요일 18시까지.
 HELENE: Abgeschickt?
 > 보냈어?
 LEON: Abgeschickt. Mit Lesebestätigung. Und als Brief, per Einschreiben. Damit niemand sagen kann, die Mail sei im Spam gelandet.
@@ -118,8 +118,8 @@ IOANA: Dann sind wir uns ähnlich, Emine. Ein bisschen.
 > 그럼 우리 닮았네, 에미네. 조금은.
 
 # 장면 3 — HAASES BRIEF
-MIRA: Freitag, siebzehn Uhr achtundfünfzig. Zwei Minuten vor Fristende. Dr. Haase. Vier Seiten.
-> 금요일 17시 58분. 기한 2분 전. 하제 박사. 4쪽.
+MIRA: Montag, siebzehn Uhr achtundfünfzig. Zwei Minuten vor Fristende. Dr. Haase. Vier Seiten.
+> 월요일 17시 58분. 기한 2분 전. 하제 박사. 4쪽.
 JAN: Lies die wichtigsten Sätze.
 > 핵심 문장들 읽어.
 MIRA: «Pflege Plus Berlin ist ein Verbund unabhängiger Unternehmen. Die Verbundzentrale hat keinen Einblick in die Abrechnungen einzelner Mitglieder.» Dann: «Wir haben die Mitgliedschaft der Sonnenhof Ambulante Pflege mit sofortiger Wirkung ruhend gestellt.»
@@ -145,7 +145,7 @@ HELENE: Und wir drucken seinen Brief. Vollständig. Als Anhang. Vier Seiten. Jed
 > 그리고 그의 편지를 인쇄해. 전부. 부록으로. 4쪽. 누구나 읽을 수 있게.
 
 # 장면 3-2 — DIE ZWEI WOCHEN SIND UM
-BÄRBEL: Brandes' zwee Wochen sind um. Und wat passiert? Jestern Nacht vierzig neue Bewertungen. Eene Sterne. «Hier sterben Senioren.» «Finger weg.»
+BÄRBEL: Brandes' zwee Wochen sind um. Und wat passiert? Jestern Nacht vierzig neue Bewertungen. Een Stern. «Hier sterben Senioren.» «Finger weg.»
 = Brandes' zwei Wochen sind um. Und was passiert? Gestern Nacht vierzig neue Bewertungen. Ein Stern. «Hier sterben Senioren.» «Finger weg.»
 > 브란데스의 2주가 끝났어요. 그리고 무슨 일이 생겼게요? 어젯밤 새 리뷰 마흔 개. 별 하나. «여기선 노인이 죽는다.» «손대지 마.»
 SWETA: Zeig her. … Dieselben Muster. Neue Konten, gleiche Uhrzeit, gleiche Satzlänge. Hype und Hafen ist geschlossen. Aber jemand hat ihre Werkzeuge.
@@ -297,7 +297,7 @@ GERLACH: Schreib es. Damit andere alte Esel es nicht auch fünf Jahre verschenke
 > 써. 다른 늙은 당나귀들이 5년을 날리지 않게.
 MIRA: Und die neue Pflegerin? Klopft sie?
 > 그리고 새 요양사는요? 노크해요?
-GERLACH: Seit heute ja. Ich habe ihr den Artikel gezeigt. Die Stelle mit dem Klopfen. Sie hat rot bekommen. Und dann hat sie geklopft.
+GERLACH: Seit heute ja. Ich habe ihr den Artikel gezeigt. Die Stelle mit dem Klopfen. Sie hat einen roten Kopf bekommen. Und dann hat sie geklopft.
 > 오늘부턴 해. 기사 보여 줬거든. 노크 부분. 얼굴이 빨개지더니. 그다음 노크하더라.
 
 # 장면 7 — DIE ANHÖRUNG

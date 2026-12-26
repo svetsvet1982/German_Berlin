@@ -71,9 +71,9 @@ BÄRBEL: Ick hab Petra Neumann anjerufen. Die Tochter von Herrn Neumann. Werner.
 > 페트라 노이만한테 전화했어요. 노이만 씨 딸. 베르너. 1월에 돌아가셨어요. 당신들이랑 얘기하고 싶대요. 이상한 걸 받았대요.
 JAN: Wann ist er gestorben?
 > 언제 돌아가셨어요?
-BÄRBEL: Am vierzehnten Januar. Ick war uff der Beerdigung. Obwohl er zu Sonnenhof jewechselt war. Sechs Jahre lässt man nich einfach so.
-= Am vierzehnten Januar. Ich war auf der Beerdigung. Obwohl er zu Sonnenhof gewechselt war. Sechs Jahre lässt man nicht einfach so.
-> 1월 14일. 장례식에 갔어요. 조넨호프로 옮겼는데도. 6년을 그냥 놓을 순 없죠.
+BÄRBEL: Am vierzehnten Januar. Ick war uff der Beerdigung. Obwohl er zu Sonnenhof jewechselt war. Sechs Jahre schmeißt man nich einfach so wech.
+= Am vierzehnten Januar. Ich war auf der Beerdigung. Obwohl er zu Sonnenhof gewechselt war. Sechs Jahre wirft man nicht einfach so weg.
+> 1월 14일. 장례식에 갔어요. 조넨호프로 옮겼는데도. 6년을 그냥 내버릴 순 없죠.
 HELENE: Und es ist jetzt Mai. Vier Monate. Lang genug für ein Gespräch?
 > 그리고 지금은 5월. 넉 달. 대화할 만큼 충분해?
 BÄRBEL: Sie hat mich anjerufen, nich ick sie. Und sie war nich traurig am Telefon. Sie war stinksauer.
@@ -168,7 +168,7 @@ MIRA: Sechzehn Namen. Ich gleiche sie jetzt mit Todesanzeigen ab. Nur das. Keine
 > 이름 열여섯. 이제 부고와 대조할게요. 그것만. 주소도, 보험도, SNS도 없이.
 SWETA: Wie lange dauert das?
 > 얼마나 걸려요?
-MIRA: Bei sechzehn Namen? Eine Stunde. Gemeine Namen dauern länger. Es gibt viele Werner Neumanns. Aber nur einen mit diesem Geburtsdatum.
+MIRA: Bei sechzehn Namen? Eine Stunde. Häufige Namen dauern länger. Es gibt viele Werner Neumanns. Aber nur einen mit diesem Geburtsdatum.
 > 열여섯 명이면? 한 시간. 흔한 이름은 더 걸려요. 베르너 노이만은 많아요. 근데 이 생년월일은 하나뿐이죠.
 JAN: Und wenn du jemanden findest, der gestorben ist?
 > 돌아가신 분을 찾으면?
@@ -209,28 +209,6 @@ LEON: Und die anderen dreizehn? Die leben?
 MIRA: Die leben. Zumindest stehen sie in keiner Todesanzeige. Aber «leben» heißt nicht «werden gepflegt». Horst lebte auch.
 > 살아 계세요. 적어도 부고엔 없어요. 근데 «살아 있다»가 «돌봄 받는다»는 아니죠. 호르스트도 살아 있었어요.
 
-# 장면 6-2 — EINE UNTERSCHRIFT, ZWEI MÖGLICHKEITEN
-HELENE: Bevor ihr zu Herrn Olszewski geht: Was, wenn er Teil davon ist?
-> 올셰프스키 씨한테 가기 전에: 그분이 한패면 어떡해?
-LEON: Herr Olszewski? Der hat doch in Teil eins mit uns gegen die Entmietung gekämpft.
-> 올셰프스키 씨가요? 1부에서 우리랑 같이 퇴거에 맞서 싸우셨잖아요.
-HELENE: Und er ist einundachtzig, lebt von einer kleinen Rente, und jemand könnte ihm fünfzig Euro im Monat geboten haben. Herr Wallner hat genau das beschrieben. Patient und Pflegedienst machen gemeinsame Sache.
-> 그리고 여든하나에, 적은 연금으로 살고, 누가 월 50유로를 제안했을 수도 있어. 발너 씨가 바로 그걸 말했잖아. 환자와 업체가 짜는 거.
-JAN: Helene hat recht. Wir gehen nicht als Freunde hin, die schon wissen, dass er unschuldig ist. Wir gehen hin, um zuzuhören.
-> 헬레네 말이 맞아. 그분이 결백하다고 이미 아는 친구로 가는 게 아니야. 들으러 가는 거야.
-LEON: Und wenn er doch Geld bekommen hat?
-> 정말 돈을 받으셨으면요?
-JAN: Dann ist er trotzdem nicht der Täter, sondern einer, den man benutzt hat. Aber wir schreiben es dann nicht anders, als es war.
-> 그래도 그분이 가해자는 아니야, 이용당한 사람이지. 근데 그렇다고 사실과 다르게 쓰진 않아.
-SWETA: Die Armen als Mittäter. Das ist die hässlichste Seite dieser Geschichte. Und die, über die am wenigsten gesprochen wird.
-> 가난한 사람이 공범이 되는 것. 이 이야기의 가장 추한 면이에요. 그리고 가장 덜 얘기되는 면이고.
-HELENE: Deshalb sprechen wir darüber. Aber mit Respekt. Altersarmut ist kein Verbrechen. Sie ist ein Hebel.
-> 그래서 얘기하는 거야. 근데 존중을 담아서. 노인 빈곤은 범죄가 아니야. 지렛대지.
-LEON: Ein Hebel, den jemand anders bedient.
-> 다른 누군가가 당기는 지렛대.
-HELENE: Genau. Fragt euch immer: Wer hält den Hebel? Nicht: Wer wird bewegt?
-> 바로 그거야. 늘 물어. 누가 지렛대를 쥐고 있나? 누가 움직여지나가 아니라.
-
 # 장면 7 — WAS SAGEN WIR DER POLIZEI?
 KATRIN: Frau Neumann geht morgen zur Polizei. Mit dem Original. Das ist gut. Dann liegt die Liste bei denen, die sie haben dürfen.
 > 노이만 씨가 내일 경찰에 가요. 원본 들고. 잘됐어요. 그럼 목록이 가져도 되는 사람한테 있게 되니까.
@@ -254,8 +232,8 @@ LEON: Ich will mir die dreizehn Lebenden noch einmal ansehen. Nur Geburtsjahr un
 > 살아 계신 열세 분을 다시 보고 싶어요. 출생 연도랑 등급만. 돼요?
 MIRA: Auf dem Bunker. Nicht ausdrucken.
 > 벙커에서. 인쇄 금지.
-LEON: Alle über fünfundsiebzig. Alle Pflegegrad drei oder höher. Alle in Wedding und Gesundbrunnen. Genau wie Aylins Liste.
-> 다 75세 이상. 다 등급 3 이상. 다 베딩과 게준트브루넨. 아일린 목록이랑 똑같아요.
+LEON: Alle über fünfundsiebzig. Alle Pflegegrad drei oder höher. Genau das Muster von Aylins Liste.
+> 다 75세 이상. 다 등급 3 이상. 아일린 목록이랑 똑같은 패턴이에요.
 SWETA: Einsam, alt, teuer. Wallners Goldmine.
 > 외롭고, 늙고, 비싼. 발너의 금광.
 LEON: Moment. Ein Name kommt mir bekannt vor. Mira, kannst du die Zeile zwölf vergrößern?
@@ -271,6 +249,27 @@ JAN: Und der lebt. Ich habe ihn vor zwei Wochen bei Gisela gesehen. Er hat mir e
 HELENE: Dann geht ihr hin. Heute. Mit Gisela. Und ihr fragt nur eins: Werden Sie gepflegt?
 > 그럼 가 봐. 오늘. 기젤라랑. 그리고 하나만 물어. 돌봄 받고 계세요?
 
+# 장면 8-2 — EINE UNTERSCHRIFT, ZWEI MÖGLICHKEITEN
+HELENE: Bevor ihr zu Herrn Olszewski geht: Was, wenn er Teil davon ist?
+> 올셰프스키 씨한테 가기 전에: 그분이 한패면 어떡해?
+LEON: Herr Olszewski? Der hat doch in Teil eins mit uns gegen die Entmietung gekämpft.
+> 올셰프스키 씨가요? 1부에서 우리랑 같이 퇴거에 맞서 싸우셨잖아요.
+HELENE: Und er ist einundachtzig, lebt von einer kleinen Rente, und jemand könnte ihm fünfzig Euro im Monat geboten haben. Herr Wallner hat genau das beschrieben. Patient und Pflegedienst machen gemeinsame Sache.
+> 그리고 여든하나에, 적은 연금으로 살고, 누가 월 50유로를 제안했을 수도 있어. 발너 씨가 바로 그걸 말했잖아. 환자와 업체가 짜는 거.
+JAN: Helene hat recht. Wir gehen nicht als Freunde hin, die schon wissen, dass er unschuldig ist. Wir gehen hin, um zuzuhören.
+> 헬레네 말이 맞아. 그분이 결백하다고 이미 아는 친구로 가는 게 아니야. 들으러 가는 거야.
+LEON: Und wenn er doch Geld bekommen hat?
+> 정말 돈을 받으셨으면요?
+JAN: Dann ist er trotzdem nicht der Täter, sondern einer, den man benutzt hat. Aber wir schreiben es dann nicht anders, als es war.
+> 그래도 그분이 가해자는 아니야, 이용당한 사람이지. 근데 그렇다고 사실과 다르게 쓰진 않아.
+SWETA: Die Armen als Mittäter. Das ist die hässlichste Seite dieser Geschichte. Und die, über die am wenigsten gesprochen wird.
+> 가난한 사람이 공범이 되는 것. 이 이야기의 가장 추한 면이에요. 그리고 가장 덜 얘기되는 면이고.
+HELENE: Deshalb sprechen wir darüber. Aber mit Respekt. Altersarmut ist kein Verbrechen. Sie ist ein Hebel.
+> 그래서 얘기하는 거야. 근데 존중을 담아서. 노인 빈곤은 범죄가 아니야. 지렛대지.
+LEON: Ein Hebel, den jemand anders bedient.
+> 다른 누군가가 당기는 지렛대.
+HELENE: Genau. Fragt euch immer: Wer hält den Hebel? Nicht: Wer wird bewegt?
+> 바로 그거야. 늘 물어. 누가 지렛대를 쥐고 있나? 누가 움직여지나가 아니라.
 SWETA: Ich komme nicht mit. Drei Journalisten in einer Küche sind ein Verhör.
 > 전 안 갈게요. 부엌에 기자 셋이면 심문이에요.
 JAN: Gut gedacht. Leon und ich. Und Gisela macht die Tür auf. Nicht wir.
@@ -297,7 +296,7 @@ HELENE: Darüber reden wir nicht heute, Mira.
 # 엔딩 — GERICHTSTRASSE 61
 GISELA: Jannek! Und der kleine Schwabe! Kommt rein. Tadek is ooch hier. Wir spielen Rommé.
 = Jannek! Und der kleine Schwabe! Kommt rein. Tadek ist auch hier. Wir spielen Rommé.
-> 얀넥! 그리고 꼬마 슈바벤! 들어와. 타덱도 여기 있어. 우리 루미 해.
+> 야넥! 그리고 꼬마 슈바벤! 들어와. 타덱도 여기 있어. 우리 루미 해.
 OLSZEWSKI: Kowalczyk. Dzień dobry. Setz dich. Gisela schummelt, aber ich sage nichts.
 > 코발치크. 안녕. 앉아. 기젤라가 속이는데, 난 아무 말 안 해.
 JAN: Herr Olszewski, eine merkwürdige Frage. Haben Sie einen Pflegedienst?
@@ -334,7 +333,7 @@ JAN: Dann war bei der Begutachtung jemand anderes in Ihrer Wohnung. Oder jemand 
 > 그럼 감정 때 다른 사람이 당신 집에 있었던 거예요. 아니면 다른 사람이 당신이었거나.
 GISELA: Jannek, dit war im Winter vor zwee Jahren. Da war Tadek sechs Wochen in Krakau bei seiner Schwester.
 = Jannek, das war im Winter vor zwei Jahren. Da war Tadek sechs Wochen in Krakau bei seiner Schwester.
-> 얀넥, 그건 2년 전 겨울이었어. 그때 타덱은 크라쿠프 누나네 6주 가 있었어.
+> 야넥, 그건 2년 전 겨울이었어. 그때 타덱은 크라쿠프 누나네 집에 6주 가 있었어.
 OLSZEWSKI: Stimmt. Und Gisela hat meine Blumen gegossen. Und die Post genommen.
 > 맞아. 기젤라가 내 화분에 물 주고. 우편물도 받아 줬지.
 LEON: Und wer hatte noch einen Schlüssel?

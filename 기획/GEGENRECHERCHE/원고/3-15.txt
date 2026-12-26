@@ -1,8 +1,8 @@
 @part 3
 @ep 15
 @title Jonas geht zur Musterung
-@sub 요나스가 신체검사를 받으러 간다 · 토요일, 기사가 나간 뒤의 세상
-@info 대사 150턴 · 난이도 B2 · 배경: 2028년 1월 토요일, 레온의 가족 집(노이쾰른)과 징병검사소 앞, 그리고 월요일 편집국 · 3부 피날레
+@sub 요나스가 신체검사를 받으러 간다 · 토요일, 기사가 나가기 직전의 주말
+@info 대사 150턴 · 난이도 B2 · 배경: 2028년 1월 토요일, 레온의 가족 집(슈투트가르트)과 연방군 경력센터(징병검사소) 앞, 그리고 월요일 편집국 · 3부 피날레
 @cast LEON | 레온 피셔 (24) · 기자
 @cast JONAS | 요나스 피셔 (18) · 레온의 동생, 고졸 예정
 @cast MUTTER | 피셔 부인 (51) · 레온·요나스의 어머니, 간호조무사
@@ -13,7 +13,7 @@
 @cast VOIGT | 라이너 포크트 중령 (54) · 국방부 조달 기획국 현역 장교
 @note ※ 3부 피날레. 액션이 아니라 '사람'의 에피소드입니다. '안보·조달·드론'이 추상이 아니라 18세 청년 한 명임을 가족의 눈으로 봅니다. 2025~2026년 독일의 병역 논쟁(신병역 모델·설문·자원 우선)을 반영하되 정치 선동 없이. 기사가 세상에 나간 뒤의 잔잔한 여파로 3부를 닫고 4부(선거·디스인포)로 넘어갑니다. 등장 인물은 가상.
 @note ※ 표현 초점: die Musterung · der Fragebogen · wehrpflichtig · der Wehrdienst · die Tauglichkeit · freiwillig · Verantwortung
-@next 4부 1화 — «Doppelgänger»(도플갱어) — 선거를 앞두고 한 지역 정치인의 '가짜 영상'이 퍼진다. Spreewerk가 처음으로 디스인포메이션(허위조작정보)과 딥페이크의 세계로 들어선다. 스베타의 과거가 중심에 온다.
+@next 4부 1화 — «Das Video»(그 영상) — 2028년 봄, 아침 7시. 엘케의 전화로 깨어난 얀은 자신이 «모스크바를 위해 일한다»고 말하는 딥페이크 영상이 조회수 200만을 넘은 것을 본다. Spreewerk가 처음으로 디스인포메이션(허위조작정보)과 딥페이크의 세계로 들어선다.
 
 # 콜드 오픈 — SAMSTAGMORGEN
 MUTTER: Jonas! Steh auf! Du darfst nicht zu spät zur Musterung kommen. Nicht heute.
@@ -22,7 +22,7 @@ JONAS: Ich bin wach, Mama. Seit sechs. Ich konnte sowieso nicht schlafen.
 > 깨어 있어요, 엄마. 6시부터요. 어차피 못 잤어요.
 MUTTER: Hast du den Brief? Den Fragebogen? Deinen Ausweis?
 > 편지 챙겼어? 설문지? 신분증은?
-JONAS: Alles hier. Dreimal nachgeschaut. Mama, es ist nur eine Untersuchung. Noch kein Einzug.
+JONAS: Alles hier. Dreimal nachgeschaut. Mama, es ist nur eine Untersuchung. Noch keine Einberufung.
 > 다 여기요. 세 번 확인했어요. 엄마, 그냥 검사일 뿐이에요. 아직 입대가 아니라.
 MUTTER: Nur eine Untersuchung. So fängt es immer an. Mit einem «nur». Leon, sag ihm, dass das nicht «nur» ist.
 > 그냥 검사라니. 늘 그렇게 시작하지. '그냥'으로. 레온, 네가 걔한테 그게 '그냥'이 아니라고 말해 줘.
@@ -42,7 +42,7 @@ JONAS: Mama, es ist keine Operation. Es ist eine Untersuchung. Aber gut, ich ess
 > 엄마, 수술이 아니에요. 검사예요. 근데 알았어요, 빵 하나 먹을게요. 엄마 위해서.
 MUTTER: Nicht für mich. Für dich. Und Leon, du fährst? Ich zittere zu sehr.
 > 날 위해서가 아니라. 널 위해서. 그리고 레온, 네가 운전하지? 난 너무 떨려.
-LEON: Ich fahre, Mama. Setz dich, trink deinen Kaffee. Wir haben genug Zeit. Ich habe extra früh Schluss gemacht gestern.
+LEON: Ich fahre, Mama. Setz dich, trink deinen Kaffee. Wir haben genug Zeit. Ich habe gestern extra früh Schluss gemacht.
 > 제가 몰아요, 엄마. 앉아서 커피 드세요. 시간 넉넉해요. 어제 일부러 일찍 끝냈어요.
 MUTTER: Du hast wegen deines Bruders früher Schluss gemacht? Bei dieser wichtigen Arbeit?
 > 동생 때문에 일찍 끝냈어? 그 중요한 일인데?
@@ -115,7 +115,7 @@ JONAS: Ich bin nicht dumm, nur weil ich der Kleine bin.
 LEON: Das warst du nie. Komm, Mama wartet am Auto. Und sie hat garantiert dreimal gefragt, ob du gefrühstückt hast.
 > 넌 한 번도 안 그랬어. 가자, 엄마가 차에서 기다려. 그리고 분명 네가 아침 먹었는지 세 번은 물었을걸.
 
-# 장면 3 — VOR DEM KREISWEHRERSATZAMT
+# 장면 3 — VOR DEM KARRIERECENTER
 MUTTER: So viele junge Leute. Schau, Jonas. Du bist nicht allein. Das ganze Land schickt heute seine Kinder.
 > 젊은 사람이 참 많네. 봐, 요나스. 너 혼자가 아니야. 온 나라가 오늘 자기 아이들을 보내.
 JONAS: Die meisten sehen genauso nervös aus wie ich. Das ist irgendwie beruhigend.
@@ -222,12 +222,12 @@ JONAS: Mama, das heißt nicht, dass ich gehe. Es heißt nur, dass ich könnte. D
 > 엄마, 그게 제가 간다는 뜻은 아니에요. 그냥 갈 수 있다는 뜻이에요. 결정은 나중에 와요. 그리고 그건 제 거예요.
 LEON: Was hast du beim Fragebogen angekreuzt? Bei der Frage nach dem freiwilligen Dienst?
 > 설문지엔 뭐라고 표시했어? 자원 복무 질문에?
-JONAS: «Noch unentschlossen. Interesse an Sanitätsbereich.» Weil… wenn schon, dann will ich Menschen helfen. Nicht schießen.
+JONAS: «Noch unentschlossen. Interesse am Sanitätsbereich.» Weil… wenn schon, dann will ich Menschen helfen. Nicht schießen.
 > «아직 미정. 의무 분야에 관심.» 왜냐면… 할 거면 사람을 돕고 싶어. 쏘는 게 아니라.
 MUTTER: Sanitätsbereich. Wie ich. Krankenpflege. Mein Sohn.
 > 의무 분야. 나처럼. 간호. 내 아들.
-JONAS: Hab ich von dir, Mama. Das steht sogar so im Gespräch. Ich hab gesagt: Meine Mutter ist in der Pflege, ich weiß, was das heißt.
-> 엄마한테 물려받았죠. 면담에도 그렇게 적혀 있어요. 전 말했어요. 우리 엄만 간병 일을 해요, 그게 뭔지 안다고요.
+JONAS: Hab ich von dir, Mama. Das hab ich im Gespräch sogar gesagt: Meine Mutter ist in der Pflege, ich weiß, was das heißt.
+> 엄마한테 물려받았죠. 면담에서도 그렇게 말했어요. 우리 엄만 간병 일을 해요, 그게 뭔지 안다고요.
 LEON: Das ist eine gute Antwort, Jonas. Eine ehrliche. Und egal, was du später entscheidest — du hast heute wie ein Erwachsener geantwortet.
 > 좋은 답이야, 요나스. 솔직한. 그리고 네가 나중에 뭘 결정하든 — 넌 오늘 어른처럼 답했어.
 JONAS: Einer im Gespräch hat was Komisches gefragt. Ob ich weiß, dass manche Ausrüstung Probleme macht. Ob mir das Angst macht.
@@ -246,16 +246,16 @@ MUTTER: Hey. Ich verstehe mehr, als ihr denkt. Ich höre euch beiden zu. Die gan
 > 얘. 난 너희 생각보다 많이 이해해. 너희 둘 얘길 다 들어. 내내.
 JONAS: Dann weißt du jetzt, Mama, dass heute nichts Schlimmes passiert ist. Nur etwas Ehrliches.
 > 그럼 이제 아시겠네요, 엄마. 오늘 나쁜 일은 없었다는 거. 그냥 솔직한 일만요.
-LEON: Ich weiß, Mama. Entschuldige. Komm, lasst uns frühstücken. Richtig. Ich lade ein. Der große Bruder zahlt heute.
-> 알아요, 엄마. 미안해요. 가요, 아침 먹어요. 제대로. 제가 쏠게요. 오늘은 큰형이 내요.
+LEON: Ich weiß, Mama. Entschuldige. Kommt, lasst uns frühstücken. Richtig. Ich lade ein. Der große Bruder zahlt heute.
+> 알아요, 엄마. 미안해요. 가요, 아침 먹어요. 제대로. 제가 쏠게요. 오늘은 형이 내요.
 
 # 장면 7 — MONTAG, DIE REDAKTION
-HELENE: Leon, du siehst besser aus als Freitag. Wie war das Wochenende? Dein Bruder?
-> 레온, 금요일보다 좋아 보이네. 주말은 어땠어? 동생은?
+HELENE: Leon, du siehst besser aus als am Freitag. Wie war das Wochenende? Dein Bruder?
+> 레온, 금요일보다 좋아 보여요. 주말은 어땠어요? 동생은요?
 LEON: Tauglich. Aber ruhig. Er hat «Sanitätsbereich» angekreuzt. Und «noch unentschlossen». Ich bin seltsam erleichtert.
 > 적격이요. 근데 차분했어요. '의무 분야'에 표시했어요. 그리고 '아직 미정'에도요. 이상하게 안심돼요.
 HELENE: Erleichtert, obwohl er tauglich ist?
-> 적격인데도 안심이 돼?
+> 적격인데도 안심이 돼요?
 LEON: Erleichtert, weil er die Frage ernst genommen hat. Weil er nicht weggelaufen ist und nicht blind Ja gesagt hat. Er hat nachgedacht.
 > 안심돼요, 걔가 질문을 진지하게 받아서. 도망치지도, 맹목적으로 예라고 하지도 않아서요. 생각을 했어요.
 JAN: Das ist das Beste, was man über einen Achtzehnjährigen sagen kann. Er denkt nach. Die meisten Erwachsenen tun das nicht.
@@ -267,7 +267,7 @@ LEON: Für Jonas. Und für tausend andere Jonas, die ich nicht kenne. Die Drohne
 MIRA: Apropos. Die Drohnen-Geschichte geht heute Nachmittag online. Die Konfrontationsfrist ist abgelaufen. Skyward hat nicht geantwortet.
 > 말 나온 김에. 드론 기사는 오늘 오후에 온라인으로 나가요. 반론 기한이 지났어요. 스카이워드는 답 안 했고요.
 HELENE: Und Thal?
-> 그럼 탈은?
+> 그럼 탈은요?
 MIRA: Thal und Partner schreibt, man habe «rein beratend» gewirkt und weise alle Vorwürfe zurück. Vier Zeilen. Keine einzige Zahl widerlegt.
 > 탈 & 파트너는 «순수 자문»만 했고 모든 혐의를 부인한다고 써요. 네 줄. 숫자는 하나도 반박 못 하고요.
 JAN: Vier Zeilen, die nichts widerlegen. Das ist fast ein Geständnis. Wir drucken ihre Antwort vollständig. Jedes Wort. Das ist nur fair.
@@ -278,14 +278,14 @@ MIRA: Das Ministerium «nimmt zu laufenden Verfahren keine Stellung». Der Stand
 > 부처는 «진행 중인 절차엔 입장을 밝히지 않는다»예요. 상투적 문구. 근데 수색에 대한 카트린 항고가 벌써 효과가 있어요.
 HELENE: Welche Wirkung?
 > 어떤 효과요?
-MIRA: Das Gericht hat die Akten angefordert. Es prüft, ob der Beschluss zu weit war. Ein Richter nimmt unseren Widerspruch ernst.
-> 법원이 서류를 요청했어요. 영장이 너무 광범위했는지 검토해요. 한 판사가 우리 이의를 진지하게 받아요.
+MIRA: Das Gericht hat die Akten angefordert. Es prüft, ob der Beschluss zu weit war. Ein Richter nimmt unsere Beschwerde ernst.
+> 법원이 서류를 요청했어요. 영장이 너무 광범위했는지 검토해요. 판사가 우리 항고를 진지하게 받아들인 거예요.
 JAN: Das ist gut. Das ist sehr gut. Wenn das Gericht uns recht gibt, ist die Durchsuchung selbst eine Geschichte über den Umgang mit der Presse.
 > 잘됐어. 아주 잘됐어. 법원이 우리 손을 들어 주면, 수색 자체가 언론을 다루는 방식에 대한 기사가 돼.
 LEON: Soll ich die anfangen? Die Geschichte über die Durchsuchung? Ich habe jedes Detail protokolliert.
 > 제가 그걸 시작할까요? 수색에 대한 기사요? 세부 하나하나 다 기록해 뒀어요.
 HELENE: Ja, Leon. Fang du sie an. Du warst dabei, du hast mitgeschrieben, und du weißt jetzt, warum es zählt. Das ist deine Geschichte.
-> 응, 레온. 네가 시작해. 넌 거기 있었고, 받아 적었고, 이제 그게 왜 중요한지 알아. 그건 네 기사야.
+> 네, 레온. 레온이 시작해요. 거기 있었고, 받아 적었고, 이제 그게 왜 중요한지 알잖아요. 그건 레온의 기사예요.
 JAN: Und schreib sie ruhig. Ohne Wut. Eine Durchsuchung bei einer Redaktion erklärt sich von selbst, wenn man sie nur genau beschreibt.
 > 그리고 차분하게 써. 분노 없이. 편집국 수색은 정확히 묘사하기만 하면 저절로 설명돼.
 LEON: Ohne Wut. Ich versuche es. Obwohl ich wütend bin.
@@ -300,11 +300,11 @@ JAN: Herr Voigt. Alles in Ordnung?
 > 포크트 씨. 괜찮으세요?
 VOIGT: Ich habe heute Morgen bei der Staatsanwaltschaft ausgesagt. Vollständig. Mein Anwalt war dabei. Ich bin jetzt offiziell Zeuge. Und Beschuldigter.
 > 오늘 아침 검찰에 증언했어요. 전부. 제 변호사가 함께였고요. 전 이제 공식적으로 증인이에요. 그리고 피의자고요.
-JAN: Dann haben Sie es wirklich getan. Ich weiß, was das Sie gekostet hat.
+JAN: Dann haben Sie es wirklich getan. Ich weiß, was Sie das gekostet hat.
 > 그럼 정말 하셨네요. 그게 당신한테 어떤 값을 치르게 했는지 알아요.
 VOIGT: Meine Frau weiß es jetzt auch. Sie hat zuerst geweint. Und dann gesagt: «Endlich bist du wieder der Mann, den ich geheiratet habe.» Das war der schwerste und beste Satz.
 > 제 아내도 이제 알아요. 처음엔 울었어요. 그다음에 말했죠. «드디어 당신이 내가 결혼한 그 사람으로 돌아왔네»라고. 가장 무겁고 가장 좋은 말이었어요.
-JAN: Herr Voigt, Sie haben das Recht, dass wir Ihr Motiv so erzählen, wie Sie es mir gesagt haben. Fair. Vollständig. Das halten wir.
+JAN: Herr Voigt, Sie haben ein Recht darauf, dass wir Ihr Motiv so erzählen, wie Sie es mir gesagt haben. Fair. Vollständig. Das halten wir.
 > 포크트 씨, 당신은 제가 들은 그대로 당신 동기를 전할 권리가 있어요. 공정하게. 온전하게. 그걸 지킬게요.
 VOIGT: Darum rufe ich an. Sie dürfen jetzt schreiben. Mit meinem Namen. Ich stehe dazu. Zu allem. Auch zu dem, was falsch war.
 > 그래서 전화해요. 이제 쓰셔도 돼요. 제 이름으로. 전 책임져요. 전부에. 잘못됐던 것에도요.
@@ -314,16 +314,16 @@ VOIGT: Nennen Sie es, wie Sie wollen. Schreiben Sie nur die Wahrheit. Und, Herr 
 > 뭐라 부르든요. 그저 진실만 쓰세요. 그리고 코발치크 씨 — 몸조심하세요. 잔트만은 잊지 않아요.
 JAN: Eine letzte Frage, Herr Voigt, wenn ich darf. Würden Sie es wieder tun? Nicht den Verrat. Das Reden mit mir.
 > 마지막으로 하나, 포크트 씨, 괜찮으시면. 다시 하시겠어요? 누설이 아니라. 저랑 얘기한 거요.
-VOIGT: Das Reden? Sofort. Es war das Erste in zwei Jahren, das ich ohne Scham getan habe. Den Verrat bereue ich. Das Reden nie.
-> 얘기한 거요? 당장요. 2년 만에 처음으로 부끄럼 없이 한 일이었어요. 누설은 후회해요. 얘기한 건 결코.
+VOIGT: Das Reden? Sofort. Es war das Erste seit zwei Jahren, das ich ohne Scham getan habe. Den Verrat bereue ich. Das Reden nie.
+> 얘기한 거요? 당장이라도요. 2년 만에 처음으로 부끄럼 없이 한 일이었어요. 누설은 후회해요. 얘기한 건 결코.
 JAN: Dann haben wir beide etwas richtig gemacht. Sie mit dem Reden. Ich mit dem Zuhören.
 > 그럼 우리 둘 다 뭔가 제대로 한 거네요. 당신은 얘기함으로. 전 들음으로.
 VOIGT: Das Zuhören war selten, Herr Kowalczyk. Alle wollten mich reden hören, um mich zu benutzen. Sie waren der Erste, der zuhörte, um zu verstehen.
 > 들어 준 건 드물었어요, 코발치크 씨. 다들 절 이용하려고 제 말을 듣고 싶어 했죠. 당신은 이해하려고 들어 준 첫 사람이었어요.
 JAN: Das ist das Einzige, was uns von denen unterscheidet. Wir hören zu, um zu verstehen. Nicht, um zu benutzen. Danke, Herr Voigt.
 > 그게 우릴 그들과 구별하는 유일한 거예요. 우린 이해하려고 들어요. 이용하려고가 아니라. 고마워요, 포크트 씨.
-VOIGT: Leben Sie wohl. Und wenn Sie Sandmann schreiben: Schreiben Sie ihn nicht als Monster. Schreiben Sie ihn als das, was er ist. Ein sehr höflicher Mann.
-> 안녕히 계세요. 그리고 잔트만을 쓰시면, 괴물로 쓰지 마세요. 있는 그대로 쓰세요. 아주 정중한 남자로요.
+VOIGT: Leben Sie wohl. Und wenn Sie über Sandmann schreiben: Machen Sie kein Monster aus ihm. Zeigen Sie ihn als das, was er ist: ein sehr höflicher Mann.
+> 안녕히 계세요. 그리고 잔트만에 대해 쓰시면, 괴물로 만들지 마세요. 있는 그대로 쓰세요. 아주 정중한 남자로요.
 JAN: Das weiß ich. Leben Sie wohl, Herr Voigt. Wir hören voneinander.
 > 알아요. 안녕히 계세요, 포크트 씨. 또 연락해요.
 HELENE: Das war der dritte Teil des Netzes. Der Mann, der getäuscht wurde, steht jetzt im Licht. Freiwillig.

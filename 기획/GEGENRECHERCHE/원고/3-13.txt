@@ -10,7 +10,7 @@
 @cast SWETA | 스베타 모로소바 (42) · 기자
 @cast LEON | 레온 피셔 (24) · 기자
 @cast DANA | 다나 슈스터 (48) · LKA 수사관
-@cast BEAMTIN | 크나우어 검사보 (44) · 수사 지휘 검사
+@cast BEAMTIN | 크나우어 검사 (44) · 베를린 검찰, 수색 지휘
 @note ※ 핵심 법 개념: Quellenschutz(취재원 보호)·Zeugnisverweigerungsrecht(증언거부권, §53 StPO)·Beschlagnahmeverbot(압수금지, §97 StPO)·Durchsuchung(수색)·Redaktionsgeheimnis(편집 비밀). 경찰·검사는 적이 아니라 '법대로 하려는 사람'으로 공정하게 그립니다. 등장 인물은 가상입니다.
 @next 3부 14화 — «Was Sicherheit kostet»(안보의 값) — 포크트가 금요일에 답을 준다. 증언이냐 침묵이냐. 그리고 Spreewerk는 드론 기사(라벨 사기)를 언제, 누구를 보호하며 낼지 최종 결정한다.
 
@@ -36,7 +36,7 @@ SWETA: Quellen offenlegen. Das werden wir nie tun. Niemals. Das ist die eine rot
 LEON: Auch nicht, wenn ein Gericht es anordnet?
 > 법원이 명령해도요?
 KATRIN: Ein Gericht kann es gar nicht anordnen, Leon. Nicht gegen einen Journalisten. Das ist der ganze Sinn des Zeugnisverweigerungsrechts.
-> 법원은 명령 자체를 할 수 없어요, 레온. 기자한테는요. 그게 증언거부권의 전부의 의미예요.
+> 법원은 명령 자체를 할 수 없어요, 레온. 기자한테는요. 그게 증언거부권이 있는 이유예요.
 HELENE: Und selbst wenn irgendjemand irgendwann käme und es forderte: Dann gingen wir eher ins Gefängnis, als einen Namen zu nennen. So ist das.
 > 그리고 설령 언젠가 누군가 와서 요구해도요. 그럼 우린 이름을 대느니 차라리 감옥에 가요. 그런 거예요.
 KATRIN: Richtig. Und sie wissen das. Dieser Brief ist kein echter Wunsch. Er ist ein Test. Und eine Drohung.
@@ -67,8 +67,8 @@ KATRIN: Genau. Und das ist legal. Wissen ist nicht strafbar. Nur der Diebstahl d
 > 바로요. 그리고 그건 합법이에요. 아는 건 처벌 안 돼요. 자료를 훔친 것만 처벌되고요. 그건 여러분이 아니라 취재원이 저지른 거죠.
 SWETA: Und selbst wenn die Quelle etwas Verbotenes getan hat, darf der Journalist das Ergebnis veröffentlichen. Wenn es öffentliches Interesse gibt.
 > 그리고 취재원이 금지된 일을 했어도, 기자는 그 결과를 보도할 수 있어요. 공익이 있으면요.
-KATRIN: Richtig. Das nennt man das Mitführen von Informationen. Der Bote wird nicht für die Botschaft bestraft. Das hat das Verfassungsgericht mehrfach bestätigt.
-> 맞아요. 그걸 정보 매개라고 해요. 전령은 전갈 때문에 처벌받지 않아요. 헌법재판소가 여러 번 확인했어요.
+KATRIN: Richtig. So schützt das Recht die Pressefreiheit. Der Bote wird nicht für die Botschaft bestraft. Das hat das Verfassungsgericht mehrfach bestätigt.
+> 맞아요. 그렇게 법이 언론 자유를 지켜요. 전령은 전갈 때문에 처벌받지 않아요. 헌법재판소가 여러 번 확인했어요.
 HELENE: Dann setzen wir es durch. Katrin, was ist der nächste Schritt?
 > 그럼 관철해요. 카트린, 다음 단계가 뭐예요?
 KATRIN: Wir antworten knapp. Höflich. Wir legen nichts offen. Und wir bereiten uns auf eine Durchsuchung vor. Für den Fall.
@@ -78,7 +78,7 @@ KATRIN: Wir antworten knapp. Höflich. Wir legen nichts offen. Und wir bereiten 
 MIRA: Wie bereitet man sich auf eine Durchsuchung vor? Alles verstecken?
 > 수색은 어떻게 대비해요? 다 숨겨요?
 KATRIN: Nein. Nichts verstecken. Nichts löschen. Das wäre Strafvereitelung. Wir machen das Gegenteil: Wir sortieren.
-> 아니요. 아무것도 안 숨겨요. 아무것도 안 지워요. 그건 범인 은닉이 돼요. 반대로 해요. 정리해요.
+> 아니요. 아무것도 안 숨겨요. 아무것도 안 지워요. 그건 수사 방해가 돼요. 반대로 해요. 정리해요.
 MIRA: Sortieren?
 > 정리요?
 KATRIN: Alles, was eine Quelle verrät, kommt an einen Ort. Klar als «Redaktionsmaterial» gekennzeichnet. Verschlossen. Damit es unter Paragraf siebenundneunzig fällt.
@@ -152,7 +152,7 @@ JAN: Ja?
 DANA: Voigt. Passen Sie auf ihn auf. Ein Mann, der von zwei Seiten beobachtet wird und mit einem Journalisten redet, der hat nicht mehr viele ruhige Nächte.
 > 포크트요. 그 사람을 챙기세요. 양쪽에서 감시당하면서 기자랑 얘기하는 사람은, 조용한 밤이 얼마 안 남았어요.
 HELENE: Was hat sie gesagt? Dein Gesicht ist grau.
-> 뭐라고 했어요? 당신 얼굴이 잿빛이에요.
+> 뭐라고 했어요? 얀, 얼굴이 잿빛이에요.
 JAN: Der Mann auf der Bank ist kein Thal-Mann. Wir sind in einer Akte, die uns nicht gehört. Und Dana sorgt sich um Voigt.
 > 벤치의 남자는 탈 쪽이 아니야. 우린 우리 것이 아닌 파일 안에 있어. 그리고 다나가 포크트를 걱정해.
 SWETA: Dann müssen wir Voigt eine Warnung schicken. Vorsichtig. Nicht über sein Diensthandy.
@@ -187,8 +187,8 @@ MIRA: Mich beunruhigt etwas anderes. Woher weiß das Ministerium, dass wir über
 > 저는 다른 게 불안해요. 부처가 우리가 뭔가 갖고 있다는 걸 애초에 어떻게 알죠? 우린 아무것도 안 냈는데요.
 JAN: Gute Frage. Entweder von Voigt. Oder von jemandem, der weiß, dass Voigt mit mir geredet hat.
 > 좋은 질문이야. 포크트한테서. 아니면 포크트가 나랑 얘기한 걸 아는 누군가한테서.
-SWETA: Der Mann auf der Bank. Er hat euch fotografiert. Und wenige Tage später kommt der Brief. Das ist die Kette.
-> 벤치의 남자. 당신들을 찍었어요. 그리고 며칠 뒤 편지가 오고요. 그게 연결 고리예요.
+SWETA: Der Mann auf der Bank. Er hat euch fotografiert. Und am selben Tag kommt der Brief. Das ist die Kette.
+> 벤치의 남자. 두 사람을 찍었어요. 그리고 같은 날 편지가 오고요. 그게 연결 고리예요.
 MIRA: Also war die Beobachtung nicht nur, um Voigt zu kontrollieren. Sie war auch, um uns unter Druck zu setzen.
 > 그럼 감시는 포크트를 통제하기 위해서만이 아니었어요. 우릴 압박하기 위한 것이기도 했고요.
 HELENE: Oder beides zugleich. Wir wissen es nicht. Und genau das ist der Punkt: Sie wollen, dass wir im Dunkeln raten.
@@ -241,8 +241,8 @@ LEON: Darf ich zusehen? Ich schreibe mit. Für das Protokoll der Redaktion.
 > 지켜봐도 돼요? 받아 적을게요. 편집국 조서용으로요.
 BEAMTIN: Schreiben Sie ruhig mit. Wer sauber arbeitet, hat nichts gegen Zeugen.
 > 얼마든지 적으세요. 깨끗하게 일하는 사람은 증인을 꺼리지 않죠.
-BEAMTIN: Das ist Ihr gutes Recht. Dann versiegeln wir die strittigen Sachen. Ein Gericht entscheidet später. So machen wir es korrekt.
-> 그건 당신의 정당한 권리예요. 그럼 다투는 물건은 봉인해요. 법원이 나중에 결정하고요. 그렇게 제대로 해요.
+BEAMTIN: Und Ihren Widerspruch, Frau Dr. Wollny, nehme ich auf. Das ist Ihr gutes Recht. Dann versiegeln wir die strittigen Sachen. Ein Gericht entscheidet später. So machen wir es korrekt.
+> 그리고 볼니 박사님, 이의는 받아들일게요. 그건 당신의 정당한 권리예요. 그럼 다투는 물건은 봉인해요. 법원이 나중에 결정하고요. 그렇게 제대로 해요.
 JAN: Versiegeln? Nicht mitnehmen und öffnen?
 > 봉인요? 가져가서 열지 않고요?
 BEAMTIN: Versiegeln. Niemand öffnet es, bis ein Gericht über den Widerspruch entschieden hat. Ich halte mich an das Gesetz, Herr Kowalczyk. Auch wenn Sie mir das nicht zutrauen.
@@ -261,8 +261,8 @@ BEAMTIN: Gibt es auf diesem Gerät Kommunikation mit Informanten?
 > 이 기기에 제보자와의 교신이 있어요?
 KATRIN: Diese Frage beantworten wir nicht. Nicht weil wir etwas verbergen, sondern weil die Antwort selbst schon eine Quelle verraten könnte.
 > 그 질문엔 답 안 해요. 뭘 숨겨서가 아니라, 답 자체가 이미 취재원을 드러낼 수 있어서요.
-BEAMTIN: Verstanden. Dann versiegelt. Herr Schulz, bitte protokollieren Sie: Rechner Aydın, versiegelt, nicht geöffnet, auf Widerspruch der Verteidigung.
-> 알겠어요. 그럼 봉인. 슐츠 씨, 기록하세요. 아이든 컴퓨터, 봉인, 미개봉, 변호인 이의에 따라.
+BEAMTIN: Verstanden. Dann versiegelt. Herr Schulz, bitte protokollieren Sie: Rechner Aydın, versiegelt, nicht geöffnet, auf Widerspruch der Redaktion.
+> 알겠어요. 그럼 봉인. 슐츠 씨, 기록하세요. 아이든 컴퓨터, 봉인, 미개봉, 편집국 이의에 따라.
 JAN: Und das Foto von der Bank? Sie wissen nichts davon. Sollen wir es erwähnen?
 > 그럼 벤치 사진은? 그들은 모르잖아. 언급해야 해?
 KATRIN: Nein. Wir bieten nichts an, wonach nicht gefragt wird. Wir lügen nicht, aber wir helfen der Durchsuchung nicht. Das ist der Unterschied.
@@ -283,8 +283,8 @@ JAN: So fühlt es sich an, Leon. Jedes Mal. Die Wahrheit zu sagen macht dich nie
 > 그렇게 느껴지지, 레온. 매번. 진실을 말한다고 결코 영웅이 되진 않아. 먼저 용의자가 되지.
 SWETA: Und dann, viel später, manchmal zum Helden. Wenn du lange genug durchhältst. Die meisten halten nicht durch.
 > 그리고 한참 뒤에, 가끔 영웅이 되죠. 충분히 오래 버티면요. 대부분은 못 버텨요.
-KATRIN: Fürs Protokoll, Frau Knauer: Die Verteidigung hält fest, dass drei Gegenstände nur versiegelt, nicht durchsucht wurden. Und dass kein Quellenname genannt wurde.
-> 조서를 위해 하나, 크나우어 씨. 변호인은 세 물건이 수색이 아니라 봉인만 됐음을 확인합니다. 그리고 어떤 취재원 이름도 거명되지 않았음을요.
+KATRIN: Fürs Protokoll, Frau Knauer: Die Redaktion hält fest, dass drei Gegenstände nur versiegelt, nicht durchsucht wurden. Und dass kein Quellenname genannt wurde.
+> 조서에 남겨 주세요, 크나우어 씨. 편집국은 세 물건이 수색이 아니라 봉인만 됐음을 확인합니다. 그리고 어떤 취재원 이름도 거명되지 않았음을요.
 BEAMTIN: Das halte ich fest. Wörtlich. Sie haben eine gründliche Anwältin, meine Herrschaften. Nutzen Sie das.
 > 그걸 기록해요. 그대로. 여러분은 꼼꼼한 변호사를 뒀네요. 그걸 활용하세요.
 
@@ -327,7 +327,7 @@ JAN: Genau. Nichts fürchtet die Macht so wie das Licht auf sich selbst. Mira, u
 > 바로 그거야. 권력은 자기 자신에게 비치는 빛만큼 무서운 게 없어. 미라, 그럼 금요일은?
 MIRA: Und am Freitag ruft Voigt an. Dann wissen wir, ob wir einen Zeugen haben. Oder nur eine Akte.
 > 그리고 금요일에 포크트가 전화해요. 그때 알아요. 우리한테 증인이 있는지. 아니면 파일만 있는지.
-MIRA: Ich habe Angst, dass er nicht anruft, Jan. Ein Mann, der von zwei Diensten beobachtet wird, überlegt es sich oft anders.
-> 그 사람이 전화 안 할까 봐 무서워요, 얀. 두 기관한테 감시당하는 사람은 자주 마음을 바꾸거든요.
+MIRA: Ich habe Angst, dass er nicht anruft, Jan. Ein Mann, der von zwei Seiten beobachtet wird, überlegt es sich oft anders.
+> 그 사람이 전화 안 할까 봐 무서워요, 얀. 양쪽에서 감시당하는 사람은 자주 마음을 바꾸거든요.
 JAN: Dann haben wir die Fakten ohne ihn. Aber mit ihm hätten wir ein Gesicht. Und ein Gesicht erklärt mehr als jede Akte.
 > 그럼 그 사람 없이 사실을 갖는 거지. 근데 그 사람이 있으면 우린 얼굴을 갖게 돼. 그리고 얼굴 하나가 어떤 파일보다 더 많이 설명해.

@@ -47,7 +47,7 @@ JAN: Genau. Das ist der faire Teil des Köders. Er beweist nur, wenn jemand ihn 
 PFORTE: Guten Morgen. Ausweis, bitte. Und Ihren Besuchstermin.
 > 안녕하세요. 신분증 부탁드립니다. 그리고 방문 약속도.
 JAN: Jan Kowalczyk. Presse. Termin um zehn bei Herrn Lenz. Büro im dritten Stock.
-> 얀 코발치크. 언론. 10시에 렌츠 씨와 약속. 4층 사무실.
+> 얀 코발치크. 언론. 10시에 렌츠 씨와 약속. 3층 사무실.
 PFORTE: Telefon, Schlüssel, Gürtel in die Schale. Haben Sie Aufnahmegeräte dabei?
 > 휴대폰, 열쇠, 벨트는 바구니에. 녹음 기기 갖고 계세요?
 JAN: Ein Telefon. Mein normales. Und ein Notizbuch.
@@ -61,7 +61,7 @@ PFORTE: Sieht nett aus. Mit dem Bier. Bitte. Ihr Tagesausweis. Herr Lenz holt Si
 LENZ: Herr Kowalczyk! Wie schön. Ein Jahr ist es her, oder? Sie sehen müde aus.
 > 코발치크 씨! 반갑네요. 1년 만이죠? 피곤해 보이세요.
 JAN: Sie sehen gut aus. Ausgeschlafen.
-> 당신은 좋아 보이네요. 푹 잔 얼굴이고.
+> 렌츠 씨는 좋아 보이네요. 푹 잔 얼굴이고.
 LENZ: Sitzungswoche. Da schläft man nie aus. Aber man lernt, so auszusehen. Kommen Sie, wir nehmen den Aufzug. Die Treppen in diesem Haus sind ein Labyrinth.
 > 회기 주간이에요. 그땐 푹 못 자죠. 근데 그렇게 보이는 법을 배워요. 가시죠, 엘리베이터 타요. 이 건물 계단은 미로예요.
 
@@ -78,7 +78,7 @@ LENZ: Ein wichtiges Thema. Und ein schwieriges. Vieles ist eingestuft. Ich kann 
 > 중요한 주제죠. 그리고 어려운 주제고. 많은 게 기밀이에요. 공개된 것만 말씀드릴 수 있어요.
 JAN: Das verstehe ich. Ich frage nichts Eingestuftes.
 > 이해해요. 기밀은 안 물을게요.
-LENZ: Sehr gut. Sie sind einer der wenigen, der das versteht. Letztes Jahr haben Sie mir auch nichts gegeben, was Sie nicht geben wollten. Ich habe Sie dafür respektiert. Ehrlich.
+LENZ: Sehr gut. Sie sind einer der wenigen, die das verstehen. Letztes Jahr haben Sie mir auch nichts gegeben, was Sie nicht geben wollten. Ich habe Sie dafür respektiert. Ehrlich.
 > 아주 좋아요. 그걸 이해하는 몇 안 되는 분이죠. 작년에도 주고 싶지 않은 건 아무것도 안 주셨잖아요. 그 점을 존중했어요. 진심으로.
 JAN: Und die Fragen, die ich Ihnen damals gegeben habe? Haben Sie sie gestellt?
 > 그리고 그때 드린 질문들은요? 하셨어요?
@@ -103,7 +103,7 @@ LENZ: Man hört so einiges. In den Gängen. Im Ausschuss. Sie wissen, wie das is
 JAN: Und warum interessiert Sie das?
 > 그리고 왜 그게 궁금하세요?
 LENZ: Weil mein Abgeordneter eine Anfrage vorbereitet. Über die Anwerbung junger Menschen. Wenn Sie etwas wissen, könnten wir es in die Anfrage aufnehmen. Ohne Ihren Namen.
-> 의원님이 질의를 준비하고 있어서요. 젊은이 포섭에 대해. 아시는 게 있으면 질의에 넣을 수 있어요. 당신 이름 없이.
+> 의원님이 질의를 준비하고 있어서요. 젊은이 포섭에 대해. 아시는 게 있으면 질의에 넣을 수 있어요. 코발치크 씨 이름은 빼고.
 JAN: Ich weiß nichts über einen jungen Mann aus dem Osten. Und wenn ich etwas wüsste, würde ich es nicht weitergeben. Quellenschutz.
 > 동쪽 출신 젊은이에 대해선 아는 게 없어요. 그리고 안다 해도 넘기지 않을 거예요. 취재원 보호.
 LENZ: Natürlich. Quellenschutz. Ich hätte es wissen müssen. Verzeihen Sie.
@@ -193,7 +193,7 @@ LENZ: Sehr sauber. Und der Stiftungsrat? Mischt der sich ein?
 JAN: Nie. Das ist die Regel.
 > 절대요. 그게 규칙이에요.
 LENZ: Natürlich. Ich kenne übrigens jemanden aus Ihrem Stiftungsrat. Aus meiner Frankfurter Zeit. Ein kluger Kopf. Er spricht sehr gut über Sie.
-> 물론이죠. 그나저나 당신네 이사회에 아는 사람이 있어요. 프랑크푸르트 시절부터. 머리 좋은 분이죠. 당신 얘기를 아주 좋게 해요.
+> 물론이죠. 그나저나 Spreewerk 이사회에 아는 사람이 있어요. 프랑크푸르트 시절부터. 머리 좋은 분이죠. 코발치크 씨 얘기를 아주 좋게 해요.
 JAN: Wer?
 > 누구요?
 LENZ: Oh, ich will niemanden in Verlegenheit bringen. Stiftungsräte reden nicht gern über ihre Bekanntschaften. Diskretion. Sie verstehen das sicher besser als jeder andere.
@@ -201,11 +201,11 @@ LENZ: Oh, ich will niemanden in Verlegenheit bringen. Stiftungsräte reden nicht
 JAN: Diskretion. Natürlich.
 > 신중함. 물론이죠.
 LENZ: Er hat mir übrigens erzählt, dass Sie immer schief sitzen. Am Tresen einer Kneipe in Wedding. Ich fand das sehr sympathisch.
-> 그분이 그러던데 당신은 늘 비스듬히 앉는다면서요. 베딩 선술집 카운터에서. 아주 호감 가더군요.
+> 그분이 그러던데 코발치크 씨는 늘 비스듬히 앉는다면서요. 베딩 선술집 카운터에서. 아주 호감 가더군요.
 JAN: … Das hat er Ihnen erzählt?
 > … 그분이 그런 얘길 했어요?
 LENZ: Bei einem Abendessen. Im Sommer. In Grunewald. Ganz harmlos. Er mag Sie wirklich.
-> 저녁 식사 자리에서요. 여름에. 그루네발트에서. 아주 무해한 얘기였어요. 정말 당신을 좋아해요.
+> 저녁 식사 자리에서요. 여름에. 그루네발트에서. 아주 무해한 얘기였어요. 정말 코발치크 씨를 좋아해요.
 JAN: Grunewald.
 > 그루네발트.
 LENZ: Ein schöner Stadtteil. Viel Wald. Viele Füchse.
@@ -253,10 +253,10 @@ SWETA: «Ha»?
 > «하»요?
 JAN: Kurz. Gegen seinen Willen. Als ich «wie ein Journalist, der sich einschleust» gesagt habe.
 > 짧게. 자기도 모르게. 내가 «잠입하는 기자처럼»이라고 했을 때.
-SWETA: Der Kurator schreibt «ha». Zweimal bisher. Immer dann, wenn ihn etwas überrascht.
-> 큐레이터도 «하»라고 써요. 지금까지 두 번. 늘 뭔가에 놀랐을 때.
-SWETA: Ich weiß. Aber ich schreibe es auf. In die Spalte «Gefühl».
-> 알아요. 근데 적어 둘게요. «느낌» 칸에.
+SWETA: Der Kurator schreibt «ha». Dreimal bisher. Immer dann, wenn ihn etwas überrascht.
+> 큐레이터도 «하»라고 써요. 지금까지 세 번. 늘 뭔가에 놀랐을 때.
+KATRIN: Ein «ha» ist kein Beleg. Aber schreib es auf, Sweta. In die Spalte «Gefühl».
+> «하»는 증거가 아니야. 근데 적어 둬, 스베타. «느낌» 칸에.
 JAN: Und Sweta — ich habe einen Fehler gemacht. Er hat von Grunewald und Füchsen geredet. Und ich habe gesagt: «Ein Taxifahrer hat mir erzählt, er war nachts dort. Nur Füchse. Kein Zug.»
 > 그리고 스베타 — 실수했어. 그가 그루네발트랑 여우 얘기를 했어. 그리고 내가 그랬어. «택시 기사가 그러는데 밤에 거기 갔었대요. 여우만. 열차는 없고.»
 SWETA: … Du hast was gesagt? Das ist Janeks Satz. Wort für Wort. Aus dem Kanal.
@@ -295,7 +295,7 @@ KATRIN: «Verzeihen Sie» lernt man auch im Lehrbuch. Oder an einer Hochschule. 
 > «Verzeihen Sie»는 교과서에서도 배워. 아니면 대학에서. «느낌» 칸에 써, 스베타. «증거» 칸 말고.
 
 # 엔딩 — DIE OSTSEE
-HELENE: «Fahrten an die Ostsee.» Das ist eine Stunde nachdem du ihm Rostock erzählt hast.
+HELENE: «Fahrten an die Ostsee.» Das ist eine Stunde, nachdem du ihm Rostock erzählt hast.
 > «발트해 연안 운행.» 네가 그한테 로스토크 얘기한 지 한 시간 뒤야.
 SWETA: Nicht eine Stunde. Siebzehn Minuten. Du hast um zehn Uhr elf von Rostock gesprochen. Ich habe dein Gedächtnisprotokoll.
 > 한 시간이 아니에요. 17분. 10시 11분에 로스토크 얘기를 했어요. 기억 기록 갖고 있어요.
@@ -331,7 +331,7 @@ DANA: Er hat es an eine Stelle gegeben. Nur nicht an die richtige.
 > 한 곳에 넘겼지. 적절한 곳이 아닐 뿐.
 HELENE: Und jetzt? Was macht Janek?
 > 그럼 이제? 야넥은 뭘 해?
-SWETA: Janek sagt ja. Wie jeder Mann mit Schulden zu dreitausend Euro. Und er fährt nicht. Weil es keinen Container gibt.
+SWETA: Janek sagt Ja. Wie jeder Mann mit Schulden zu dreitausend Euro. Und er fährt nicht. Weil es keinen Container gibt.
 > 야넥은 좋다고 해요. 3천 유로면 빚진 남자라면 누구나 그러듯. 그리고 안 가요. 컨테이너가 없으니까.
 DANA: Nein. Janek sagt gar nichts mehr, bis die Bundesanwaltschaft entschieden hat. Ab jetzt ist das ein laufendes Verfahren. Und ihr seid Zeugen.
 > 아니. 연방검찰이 결정할 때까지 야넥은 아무 말도 안 해. 이제부턴 진행 중인 절차야. 그리고 너희는 증인이고.

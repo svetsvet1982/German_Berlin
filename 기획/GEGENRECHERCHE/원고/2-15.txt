@@ -22,7 +22,7 @@
 # 콜드 오픈 — DIE BILANZ
 HELENE: Bilanz. Vier Wochen nach dem Artikel. Was hat sich geändert? Mira.
 > 결산. 기사가 나가고 4주. 뭐가 바뀌었죠? 미라.
-MIRA: Erstens: Gregor Sandmann ist angeklagt. Verrat von Dienstgeheimnissen und Bestechlichkeit. Er sitzt nicht in Haft, aber er darf Berlin nicht verlassen.
+MIRA: Erstens: Gregor Sandmann ist angeklagt. Verletzung des Dienstgeheimnisses und Bestechlichkeit. Er sitzt nicht in Haft, aber er darf Berlin nicht verlassen.
 > 첫째, 그레고어 잔트만이 기소됐어요. 직무상 비밀 누설과 수뢰. 구속은 아니지만 베를린을 못 떠나요.
 LEON: Redet er?
 > 입을 여나요?
@@ -78,8 +78,8 @@ JAN: Nein. «Marty hat gesucht» heißt nicht «Marty hat gezündet». Vielleich
 > 아니. «마티가 찾았다»가 «마티가 불을 붙였다»는 아니야. 아무도 못 찾았을 수도 있어. 그 불은 완전히 다른 사람일 수도 있고.
 MIRA: Und genau da ist die Gefahr. Die Leute lesen unseren Artikel und denken: «Also war es Sentinel. Also gibt es keine linken Anschläge.»
 > 그리고 바로 거기에 위험이 있어요. 사람들이 우리 기사를 읽고 생각하죠. «그럼 센티넬이었네. 그럼 좌파 공격은 없네.»
-SWETA: Das ist falsch. Es gab echte Anschläge auf Strom. Von linksextremen Gruppen. In Lichterfelde 2026 vielleicht. Das ist dokumentiert.
-> 그건 틀렸어요. 실제 전력 공격이 있었어요. 극좌 집단의. 2026년 리히터펠데가 그럴 수도 있고요. 그건 기록돼 있어요.
+SWETA: Das ist falsch. Es gab echte Anschläge auf Strom. Von linksextremen Gruppen. In Lichterfelde, im Januar 2026, hat sich eine Gruppe dazu bekannt. Das ist dokumentiert.
+> 그건 틀렸어요. 실제 전력 공격이 있었어요. 극좌 집단의. 2026년 1월 리히터펠데에선 한 단체가 범행을 자처했어요. 그건 기록돼 있어요.
 HELENE: Also haben wir zwei Wahrheiten, die sich widersprechen und doch beide wahr sind.
 > 그럼 우린 서로 모순되면서도 둘 다 참인 진실 둘을 가진 거네요.
 JAN: Erstens: Es gibt echten linksextremen Terror gegen Infrastruktur. Zweitens: Eine private Firma hat die Angst davor ausgenutzt und vielleicht selbst nachgeholfen.
@@ -224,8 +224,8 @@ TOBI: Dafür ham wir et jemacht, Mama. Für den Aufzug. Und für die Suppe, die 
 MONIKA: Und du, Jan? Tobi sagt, du warst mal in 'nem Haus in Wedding. Als Kind. Wie is et dir danach jejangen?
 = Und du, Jan? Tobi sagt, du warst mal in einem Haus in Wedding. Als Kind. Wie ist es dir danach gegangen?
 > 그리고 얀은? 토비가 그러는데 자네 어릴 때 베딩의 어느 건물에 살았다며. 그 뒤로 어떻게 지냈어?
-JAN: Wir mussten ausziehen, als ich zwölf war. Nicht wegen eines Vermieters. Mein Vater ist gestorben. Ein Taxiunfall.
-> 열두 살 때 이사 나와야 했어요. 집주인 때문이 아니라. 아버지가 돌아가셨어요. 택시 사고로.
+JAN: Wir mussten ausziehen, als ich zwölf war. Nicht wegen eines Vermieters. Meine Mutter ist gestorben. Mein Vater konnte nicht mehr in der Wohnung bleiben.
+> 열두 살 때 이사 나와야 했어요. 집주인 때문이 아니라. 어머니가 돌아가셨어요. 아버지가 그 집에서 더는 못 지내셨고요.
 MONIKA: Det tut mir leid.
 = Das tut mir leid.
 > 안됐구나.
@@ -248,7 +248,7 @@ MONIKA: Marzahn is besser. Aber Wedding jeht ooch.
 
 # 장면 5 — BEI ELKE, EINE FEIER
 ELKE: Also! Allet dit Spreewerk-Volk in meiner Kneipe. Und sojar die Kommissarin. Dana, wat trinkste?
-= Also! Alles das Spreewerk-Volk in meiner Kneipe. Und sogar die Kommissarin. Dana, was trinkst du?
+= Also! Das ganze Spreewerk-Volk in meiner Kneipe. Und sogar die Kommissarin. Dana, was trinkst du?
 > 자! 슈프레베르크 식구들 전부 우리 선술집에. 심지어 그 수사관까지. 다나, 뭐 마실래?
 DANA: Ein Wasser. Ich bin im Dienst. Immer.
 > 물이요. 근무 중이에요. 늘.

@@ -106,39 +106,39 @@ MIRA: Jan, kurz unter vier Augen.
 JAN: Was ist?
 > 무슨 일이야?
 MIRA: Er ist gut. Zu gut. Jede Antwort perfekt. Jede Geste richtig. Er hat sogar meine Analyse gelobt. An der richtigen Stelle.
-> 이 사람 잘해요. 너무 잘해요. 대답마다 완벽하고. 몸짓마다 정확해요. 심지어 제 분석도 칭찬했어요. 딱 맞는 대목에서요.
+> 이 사람 잘해. 너무 잘해. 대답마다 완벽하고. 몸짓마다 정확해. 심지어 내 분석도 칭찬했어. 딱 맞는 대목에서.
 JAN: Ist das nicht gut? Wir wollen jemanden, der gut ist.
 > 그게 좋은 거 아니야? 우린 실력 있는 사람을 원하잖아.
 MIRA: Doch. Aber «zu gut, um wahr zu sein» ist ein Warnsignal. Du hast es mir beigebracht.
-> 맞아요. 근데 «사실이라기엔 너무 좋다»는 건 경고 신호예요. 얀이 가르쳐 줬잖아요.
+> 맞아. 근데 «사실이라기엔 너무 좋다»는 건 경고 신호야. 네가 가르쳐 줬잖아.
 JAN: Das habe ich. Also, was schlägst du vor?
 > 그랬지. 그래서 뭘 제안하는데?
 MIRA: Wir lassen ihn arbeiten. Aber wir geben ihm nur Zugang zu einem Teilsystem. Nicht zu allem. Und ich schaue ihm über die Schulter. Die ganze Zeit.
-> 일하게 두되, 일부 시스템만 접근을 줘요. 전부는 말고요. 그리고 제가 어깨너머로 봐요. 내내.
+> 일하게 두되, 일부 시스템만 접근을 줘. 전부는 말고. 그리고 내가 어깨너머로 봐. 내내.
 JAN: Und wir prüfen ihn. Wer ist Patrick Wendt wirklich?
 > 그리고 우리가 그 사람을 검증하자. 파트리크 벤트가 진짜 누구인지.
 MIRA: Genau. Ich recherchiere ihn. Wie eine Quelle. Wie einen Verdächtigen.
-> 바로 그거예요. 제가 그 사람을 취재할게요. 취재원처럼. 용의자처럼.
+> 바로 그거야. 내가 그 사람을 취재할게. 취재원처럼. 용의자처럼.
 JAN: Gegenrecherche gegen den eigenen Helfer.
 > 우리 조력자를 상대로 하는 반대 취재.
 MIRA: Besonders gegen den eigenen Helfer. Die gefährlichste Tür ist die, die man selbst aufmacht.
-> 특히 우리 조력자를 상대로요. 제일 위험한 문은 자기가 직접 여는 문이에요.
+> 특히 우리 조력자를 상대로. 제일 위험한 문은 자기가 직접 여는 문이야.
 JAN: Sag es Helene. Aber vorsichtig. Es ist ihre Empfehlung.
 > 헬레네한테 말해. 근데 조심해서. 그 사람 추천한 게 헬레네니까.
 MIRA: Deshalb sage ich es ihr. Gerade deshalb. Niemand soll sich ausgenommen fühlen. Auch die Chefin nicht.
-> 그래서 말하는 거예요. 바로 그래서요. 누구도 예외라고 느끼면 안 돼요. 편집장도요.
+> 그래서 말하는 거야. 바로 그래서. 누구도 예외라고 느끼면 안 돼. 편집장도.
 JAN: Und wenn Helene beleidigt ist?
 > 그럼 헬레네가 기분 나빠하면?
 MIRA: Helene ist nie beleidigt, wenn man gründlich arbeitet. Sie ist nur beleidigt, wenn man faul ist.
-> 헬레네는 철저하게 일하는 걸론 절대 기분 나빠하지 않아요. 게으른 것에만 기분 나빠하죠.
+> 헬레네는 철저하게 일하는 걸론 절대 기분 나빠하지 않아. 게으른 것에만 기분 나빠하지.
 JAN: Da hast du sie gut verstanden.
 > 그 사람을 잘 이해했네.
 MIRA: In fünf Jahren lernt man seine Chefin kennen. Und, Jan: Ich prüfe auch dich. Falls du dich fragst.
-> 5년이면 편집장을 알게 돼요. 그리고 얀, 당신도 검증해요. 혹시 궁금해할까 봐.
+> 5년이면 편집장을 알게 돼. 그리고 얀, 너도 검증해. 혹시 궁금해할까 봐.
 JAN: Mich?
 > 나를?
-MIRA: Du hast einen blinden Fleck. Thal. Marek. Wenn es um ihn geht, bist du nicht objektiv. Das weißt du.
-> 당신한텐 사각지대가 있어요. 탈. 마렉. 그 사람 얘기가 나오면 객관적이지 못해요. 알잖아요.
+MIRA: Du hast einen blinden Fleck. Thal. Marek. Wenn es um die beiden geht, bist du nicht objektiv. Das weißt du.
+> 너한텐 사각지대가 있어. 탈. 마렉. 그 얘기만 나오면 객관적이지 못해. 알잖아.
 JAN: Ich weiß. Deshalb prüft Helene jeden Satz über Thal. Und jetzt prüfst du mich. Gut. So soll es sein.
 > 알아. 그래서 헬레네가 탈에 관한 문장을 전부 검토하지. 그리고 이제 네가 날 검증하고. 좋아. 그래야 해.
 
@@ -149,7 +149,7 @@ MIRA: Ja. Und ich sage es dir offen. Das ist der einzige Weg, wie ich arbeiten k
 > 네. 그리고 솔직하게 말하는 거예요. 그래야만 제가 일할 수 있어요.
 HELENE: Du hast recht. Es wäre falsch, eine Ausnahme zu machen. Für mich.
 > 당신 말이 맞아요. 예외를 두는 건 틀린 거예요. 나한테라도요.
-JAN: Das ist, warum Spreewerk funktioniert. Niemand ist über der Prüfung. Nicht mal die, die die Regeln macht.
+JAN: Deshalb funktioniert Spreewerk. Niemand ist über der Prüfung. Nicht mal die, die die Regeln macht.
 > 그래서 슈프레베르크가 굴러가는 거예요. 누구도 검증 위에 있지 않아요. 규칙을 만드는 사람조차도.
 HELENE: Dann prüft ihn. Gründlich. Wenn er sauber ist, haben wir einen guten Experten. Wenn nicht, haben wir ein großes Problem früh erkannt.
 > 그럼 검증해요. 철저하게. 깨끗하면 좋은 전문가를 얻는 거고. 아니면 큰 문제를 일찍 발견한 거죠.
@@ -254,8 +254,8 @@ LEON: Ein Professor für Sicherheitspolitik. Ein ehemaliger Polizeipräsident au
 > 안보 정책 교수 한 명. 브란덴부르크 전 경찰청장 한 명. 그리고 루벤 카스퍼. 탈 & 파트너.
 MIRA: Das ist derselbe Beirat wie bei Sentinel.
 > 그건 센티넬이랑 똑같은 자문위원회잖아.
-LEON: Fast derselbe. Castra und Sentinel teilen sich zwei von drei Beiräten. Und beide sind mit Thal und Partner verbunden.
-> 거의 똑같아요. 카스트라랑 센티넬은 자문위원 세 명 중 둘을 공유해요. 그리고 둘 다 탈 & 파트너랑 연결돼 있고요.
+LEON: Genau derselbe. Dieselben drei Namen. Und über Kasper sind beide mit Thal und Partner verbunden.
+> 완전히 똑같아요. 같은 세 이름이요. 그리고 카스퍼를 통해 둘 다 탈 & 파트너랑 연결돼 있고요.
 MIRA: Patrick Wendt hat acht Jahre bei einer Firma gearbeitet, die mit Kasper verbunden ist. Und jetzt sitzt er in unserem Serverraum.
 > 파트리크 벤트는 카스퍼랑 연결된 회사에서 8년을 일했어. 그리고 지금 우리 서버실에 앉아 있고.
 LEON: Heißt das, er ist ein Spion?
@@ -264,8 +264,8 @@ MIRA: Nein. Es heißt, wir dürfen ihm nicht trauen. Das ist etwas anderes. Und 
 > 아니. 그 사람을 믿으면 안 된다는 뜻이야. 그건 다른 거야. 그리고 검증한 게 옳았다는 뜻이고.
 LEON: Aber vielleicht ist es Zufall? Die IT-Welt ist klein. Vielleicht kennen sich alle.
 > 근데 우연일 수도 있잖아요? IT 업계는 좁아요. 다들 서로 알지도 몰라요.
-MIRA: Vielleicht. Das ist die faire Möglichkeit, und wir müssen sie ernst nehmen. Aber dreimal Kasper in drei Wochen? Gerichtstraße, Sentinel, jetzt Castra?
-> 그럴지도. 그게 공정한 가능성이고, 진지하게 받아들여야 해. 근데 3주 만에 카스퍼가 세 번? 게리히트슈트라세, 센티넬, 이제 카스트라?
+MIRA: Vielleicht. Das ist die faire Möglichkeit, und wir müssen sie ernst nehmen. Aber dreimal Kasper? Gerichtstraße, Sentinel, jetzt Castra?
+> 그럴지도. 그게 공정한 가능성이고, 진지하게 받아들여야 해. 근데 카스퍼가 세 번이나? 게리히트슈트라세, 센티넬, 이제 카스트라?
 LEON: Das sind viele Zufälle.
 > 우연이 많네요.
 MIRA: Jan sagt immer: Ein Zufall ist Zufall. Zwei sind interessant. Drei sind ein Muster.
@@ -283,7 +283,7 @@ MIRA: Ja. Aber über dein privates Gerät. Nicht über unsere Server. Solange Pa
 ELKE: Ihr seht aus wie 'n Haufen Jespenster. Wat is los?
 = Ihr seht aus wie ein Haufen Gespenster. Was ist los?
 > 너희 유령 떼처럼 보여. 무슨 일이야?
-JAN: Jemand hat in unser Haus eingebrochen, Elke. Digital.
+JAN: Jemand ist bei uns eingebrochen, Elke. Digital.
 > 누가 우리 집에 침입했어, 엘케. 디지털로.
 ELKE: Digital. Ick versteh det nich. Aber ick versteh «Einbruch». Habt ihr die Polizei jerufen?
 = Digital. Ich verstehe das nicht. Aber ich verstehe «Einbruch». Habt ihr die Polizei gerufen?
@@ -306,12 +306,12 @@ MIRA: Nein. Noch nicht. Wenn wir ihn jetzt wegschicken, warnen wir die, die ihn 
 > 아니요. 아직은요. 지금 보내면, 그를 보낸 사람들한테 경고하는 꼴이에요.
 SWETA: Mira denkt wie ein Geheimdienst. Wieder.
 > 미라가 또 정보기관처럼 생각하네.
-MIRA: Ich denke wie jemand, die gerade gelernt hat, dass der Helfer vielleicht der Einbrecher ist. Wir lassen ihn da. Und wir füttern ihn mit dem, was er sehen soll.
+MIRA: Ich denke wie eine, die gerade gelernt hat, dass der Helfer vielleicht der Einbrecher ist. Wir lassen ihn da. Und wir füttern ihn mit dem, was er sehen soll.
 > 전 조력자가 어쩌면 침입자일지도 모른다는 걸 방금 배운 사람처럼 생각해요. 그 사람을 두는 거예요. 그리고 그가 봐야 할 것만 먹이는 거죠.
 HELENE: Das ist gefährlich. Und klug. Aber die Entscheidung treffe ich nicht allein. Nicht diese.
 > 위험하네요. 그리고 영리하고요. 근데 이 결정은 혼자 안 내려요. 이건 아니에요.
 JAN: Dann stimmen wir ab. Zum ersten Mal seit langem.
-> 그럼 투표하죠. 오랜만에 처음으로.
+> 그럼 투표하죠. 정말 오랜만에요.
 HELENE: Die Frage ist: Lassen wir Patrick weiterarbeiten, obwohl wir ihm misstrauen? Oder schicken wir ihn weg und riskieren, die Hintermänner zu warnen?
 > 질문은 이거예요. 의심하면서도 파트리크를 계속 일하게 둘 것인가? 아니면 보내서 배후를 경고할 위험을 감수할 것인가?
 TOBI: Ick sage: behalten. Aber wie 'n Haustier, det man nich allein lässt.

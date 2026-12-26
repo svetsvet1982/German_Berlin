@@ -92,8 +92,8 @@ MIRA: Anonym heißt nicht unsichtbar. Das schreibe ich in die erste Zeile.
 > 익명이 보이지 않는다는 뜻은 아니다. 첫 줄에 쓸게요.
 
 # 장면 2 — WARUM JETZT?
-HELENE: Wir haben gerade einen Teil über Pflege abgeschlossen. Mira war sechs Wochen undercover. Jan hat noch Narben von Teil vier. Warum sollen wir jetzt in einen Spionagefall?
-> 우리 막 돌봄 편을 끝냈어. 미라는 6주를 위장했고. 얀은 4부 상처가 아직 있어. 왜 지금 간첩 사건에 들어가야 해?
+HELENE: Wir haben gerade einen Teil über Pflege abgeschlossen. Mira war fünf Wochen undercover. Jan hat noch Narben von Teil vier. Warum sollen wir jetzt in einen Spionagefall?
+> 우리 막 돌봄 편을 끝냈어. 미라는 5주를 위장했고. 얀은 4부 상처가 아직 있어. 왜 지금 간첩 사건에 들어가야 해?
 JAN: Weil Kessler den Link bekommen hat. Ein Jobcenter-Teamleiter. Mit Zugang zu Tausenden von Menschen in Not. Jemand wollte seine Kartei. Das ist nicht Spionage, Helene. Das ist eine Rekrutierungsliste.
 > 케슬러가 링크를 받았으니까. 잡센터 팀장. 곤궁한 사람 수천 명에게 접근 가능한. 누가 그의 명부를 원했어. 그건 간첩 행위가 아니야, 헬레네. 포섭 명단이야.
 SWETA: Und die Menschen auf dieser Liste sind Detlef. Yasmin. Die Frauen aus Spandau. Menschen, die man mit fünfhundert Euro kaufen kann, weil sie seit Monaten keine fünfhundert Euro gesehen haben.
@@ -150,9 +150,9 @@ JAN: Und wie fühlst du dich dabei?
 > 그래서 기분은 어때?
 SWETA: Wie jemand, der sein altes Handwerkszeug in einer fremden Hand sieht. Und weiß, wofür es jetzt benutzt wird.
 > 자기 옛 연장을 낯선 손에서 보는 사람 같아요. 그리고 그게 지금 뭐에 쓰이는지 아는.
-JAN: Willst du aus diesem Teil raus? Niemand würde es dir übel nehmen.
+JAN: Willst du aus diesem Teil raus? Niemand würde es dir übelnehmen.
 > 이번 부에서 빠질래? 아무도 탓하지 않을 거야.
-SWETA: Nein. Gerade nicht. Wer den Baukasten kennt, erkennt das Haus. Ich will die Erste sein, die sieht, welche Stufe als nächstes kommt.
+SWETA: Nein. Gerade nicht. Wer den Baukasten kennt, erkennt das Haus. Ich will die Erste sein, die sieht, welche Stufe als Nächstes kommt.
 > 아니요. 오히려 아니에요. 그 조립 세트를 아는 사람이 그 집을 알아봐요. 다음에 어떤 계단이 올지 제일 먼저 보는 사람이 되고 싶어요.
 JAN: Dann eine Bedingung. Du schreibst nie mit dem Kurator. Nie. Wenn jemand Nummer vierzehn erkennt, erkennt er vielleicht auch die, die sie geschrieben hat.
 > 그럼 조건 하나. 큐레이터랑은 절대 글 주고받지 마. 절대. 14번을 알아보는 사람이면 그걸 쓴 사람도 알아볼지 몰라.
@@ -360,7 +360,7 @@ KEVIN: … Dit is nur 'n Job, Onkel. Fotos.
 = … Das ist nur ein Job, Onkel. Fotos.
 > … 그냥 일이야, 삼촌. 사진.
 TOBI: Von wat, Kevin? Fotos von wat?
-= Von was, Kevin? Fotos von was?
+= Wovon, Kevin? Fotos wovon?
 > 뭘, 케빈? 뭘 찍는데?
 KEVIN: Ick muss los.
 = Ich muss los.

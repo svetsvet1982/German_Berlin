@@ -32,7 +32,7 @@ HELENE: Willkommen zurück. Drei Stunden. Wir haben einen Artikel fertigzumachen
 JAN: Wie lang ist er?
 > 얼마나 길어?
 MIRA: Elftausend Wörter. Sechs Kapitel. Drei Grafiken. Zwei Audiodateien. Und ein Kapitel, das du in Brandenburg geschrieben hast. Über dich selbst.
-> 1만 1천 단어. 여섯 장. 그래픽 셋. 음성 파일 둘. 그리고 당신이 브란덴부르크에서 쓴 장 하나. 당신 자신에 대한.
+> 1만 1천 단어. 여섯 장. 그래픽 셋. 음성 파일 둘. 그리고 얀이 브란덴부르크에서 쓴 장 하나. 얀 자신에 대한.
 JAN: Und die Überschrift?
 > 그리고 제목은?
 LEON: Wir haben vierzehn Vorschläge. Und Elke hat einen fünfzehnten.
@@ -108,8 +108,8 @@ KEVIN: Für die Stromrechnung von meiner Mutter. Sie hat am Küchentisch jeheult
 > 엄마 전기세에요. 엄마가 부엌 탁자에서 울었어요. 그리고 그만 울었으면 했어요.
 OSTERMANN: Den Satz mit der Mutter — Kevin, willst du den drin haben?
 > 엄마에 대한 그 문장 — 케빈, 그거 넣고 싶어?
-KEVIN: Ja. Mama hat ja jesacht. Se will, dass andere Mütter dit lesen. Und andere Söhne.
-= Ja. Mama hat ja gesagt. Sie will, dass andere Mütter das lesen. Und andere Söhne.
+KEVIN: Ja. Mama hat Ja jesacht. Se will, dass andere Mütter dit lesen. Und andere Söhne.
+= Ja. Mama hat Ja gesagt. Sie will, dass andere Mütter das lesen. Und andere Söhne.
 > 네. 엄마가 좋다고 했어요. 다른 엄마들이 읽었으면 한대요. 그리고 다른 아들들도.
 LEON: Und wie bist du rausgekommen?
 > 그럼 어떻게 빠져나왔어?
@@ -179,7 +179,7 @@ JAN: Teil vier. Natürlich.
 
 # 장면 3-2 — DIE VIERTE NUMMER
 DANA: Kowalczyk. Bevor du zurückfährst. Die Nummer, die Spatz benutzt hat. Ich habe geprüft, wo die Nummer deines Telefons gespeichert war.
-> 코발치크. 돌아가기 전에. 슈파츠가 쓴 번호. 네 폰 번호가 어디 저장돼 있었는지 확인했어.
+> 코발치크. 돌아가기 전에. 참새가 쓴 번호. 네 폰 번호가 어디 저장돼 있었는지 확인했어.
 JAN: Und?
 > 그래서?
 DANA: Bei uns. Bei Okafor. Bei Helene und Katrin. Und an einer fünften Stelle. Einer Liste der Senatsverwaltung für Inneres. Notfallkontakte für Personen unter Schutz. Für den Fall, dass die Polizei ausfällt. Ein Blackout zum Beispiel.
@@ -189,17 +189,17 @@ MIRA: Wie beim Stromausfall in Teil zwei.
 DANA: Genau. Seit dem Stromausfall gibt es diese Liste. Zwölf Menschen in der Senatsverwaltung haben Zugriff. Höhere Beamte. Keine Politiker.
 > 바로 그거야. 정전 이후로 그 명단이 있어. 내무 행정청에서 열두 명이 접근할 수 있어. 고위 공무원들. 정치인 아니고.
 JAN: Dann ist Spatz einer von zwölf Beamten in der Senatsverwaltung.
-> 그럼 슈파츠는 내무 행정청 공무원 열두 명 중 하나네.
+> 그럼 참새는 내무 행정청 공무원 열두 명 중 하나네.
 DANA: Oder jemand, der einen von ihnen kennt. Ich werde nicht weiter suchen. Spatz hat dir nicht geschadet. Spatz hat dir geholfen. Seit Teil eins. Und Spatz ist eine Quelle. Deine. Nicht meine.
-> 아니면 그중 하나를 아는 누군가. 더는 안 찾을게. 슈파츠는 너한테 해를 끼치지 않았어. 도왔지. 1부 때부터. 그리고 슈파츠는 취재원이야. 네 거. 내 게 아니라.
+> 아니면 그중 하나를 아는 누군가. 더는 안 찾을게. 참새는 너한테 해를 끼치지 않았어. 도왔지. 1부 때부터. 그리고 참새는 취재원이야. 네 거. 내 게 아니라.
 KATRIN: Das ist das Fairste, was eine Polizistin sagen kann.
 > 그게 경찰이 할 수 있는 가장 공정한 말이네.
 DANA: Und das Ehrlichste: Wenn ich Spatz finde, finden ihn vielleicht auch andere. Also suche ich nicht.
-> 그리고 가장 정직한 말: 내가 슈파츠를 찾으면 다른 사람들도 찾을지 몰라. 그러니 안 찾을 거야.
+> 그리고 가장 정직한 말: 내가 참새를 찾으면 다른 사람들도 찾을지 몰라. 그러니 안 찾을 거야.
 JAN: Danke, Dana.
 > 고마워, 다나.
 DANA: Bedank dich bei Spatz. Wenn du ihn je triffst.
-> 슈파츠한테 고마워해. 언젠가 만나면.
+> 참새한테 고마워해. 언젠가 만나면.
 
 # 장면 4 — DAS KAPITEL ÜBER JAN
 HELENE: Kapitel fünf. «Janek.» Jan hat es selbst geschrieben. In Brandenburg. Katrin hat sieben Stellen geändert. Lies den letzten Absatz vor, Jan.
@@ -242,8 +242,8 @@ KATRIN: Bleibt draußen. Das ist unter drei. Und es ist eine Aussage eines Besch
 > 빼. 그건 운터 드라이야. 그리고 협상 중인 피의자의 진술이지. 기소장에 나올 때 인쇄해.
 JAN: Dann endet der Artikel ohne Grunewald.
 > 그럼 기사는 그루네발트 없이 끝나네.
-HELENE: Dann endet er mit Elkes Tür. Grunewald ist der nächste Teil.
-> 그럼 엘케의 문으로 끝나. 그루네발트는 다음 부야.
+HELENE: Dann endet er mit Elkes Tür. Grunewald ist der nächste Artikel.
+> 그럼 엘케의 문으로 끝나. 그루네발트는 다음 기사야.
 
 # 장면 5 — DIE TESTLESERIN
 ELKE: So. Ick hab dit jelesen. Elftausend Wörter. Zweemal. Mit Brille. Ick bin müde. Aber ick hab nur drei Sachen.
@@ -294,9 +294,9 @@ ELKE: Zbigniew hat mir dit jeliehen. 1998. Ick hab et nie zurückjejeben. Et lie
 = Zbigniew hat mir das geliehen. 1998. Ich habe es nie zurückgegeben. Es liegt hinter dem Tresen. Seit dreißig Jahren.
 > 즈비그니에프가 빌려줬어. 1998년에. 한 번도 안 돌려줬어. 카운터 뒤에 있어. 30년째.
 JAN: … Mein Vater hat dir sein Buch geliehen?
-> … 아버지가 당신한테 책을 빌려줬어요?
-ELKE: Sein zweites. Er hatte zwee. Eens für sich, eens zum Verleihen. Er hat jesacht: «Elke, wer hinter dem Tresen steht, muss wissen, wie kleine Leute nein sagen.»
-= Sein zweites. Er hatte zwei. Eins für sich, eins zum Verleihen. Er hat gesagt: «Elke, wer hinter dem Tresen steht, muss wissen, wie kleine Leute nein sagen.»
+> … 아버지가 엘케한테 책을 빌려줬어요?
+ELKE: Sein zweites. Er hatte zwee. Eens für sich, eens zum Verleihen. Er hat jesacht: «Elke, wer hinter dem Tresen steht, muss wissen, wie kleine Leute Nein sagen.»
+= Sein zweites. Er hatte zwei. Eins für sich, eins zum Verleihen. Er hat gesagt: «Elke, wer hinter dem Tresen steht, muss wissen, wie kleine Leute Nein sagen.»
 > 두 번째 거. 두 권 있었거든. 하나는 자기 거, 하나는 빌려주는 거. 그러더라. «엘케, 카운터 뒤에 서는 사람은 소시민들이 어떻게 거절하는지 알아야 해.»
 JAN: Und hast du es gelernt?
 > 그래서 배우셨어요?
@@ -369,7 +369,7 @@ ELKE: Und Jan — nimm dit mit. Dein Vadder sein zweetes. Dit jehört an den See
 = Und Jan — nimm das mit. Deines Vaters zweites. Das gehört an den See. Zum Reiher.
 > 그리고 얀 — 이거 가져가. 너희 아버지 두 번째 책. 호수에 있어야 해. 왜가리한테.
 JAN: Und du?
-> 그럼 당신은요?
+> 그럼 엘케는요?
 ELKE: Ick hab jetzt 'ne Tür. Dit reicht.
 = Ich habe jetzt eine Tür. Das reicht.
 > 난 이제 문이 있어. 그거면 돼.

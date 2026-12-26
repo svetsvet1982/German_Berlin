@@ -20,7 +20,7 @@
 @cast DEMIR | 외머 데미르 (55) · 키오스크 주인
 @note ※ 가처분(einstweilige Verfügung): 본안 소송 전에 법원이 급히 내리는 임시 명령입니다. 언론 사건에서는 '보도 금지'를 요청하는 데 자주 쓰입니다. 언론사는 상대가 신청할 것에 대비해 미리 '방어 의견서(Schutzschrift)'를 낼 수 있습니다. 진술을 맹세로 보증하는 '선서에 갈음하는 보증(eidesstattliche Versicherung)'은 이런 급한 절차에서 증거로 쓰입니다.
 @note ※ 표현 초점: einstweilige Verfügung · Antragsteller · Pressekammer · Schutzschrift · Geschäftsgeheimnis · Hausfriedensbruch · eidesstattliche Versicherung · Bildnachweis
-@next 1부 14화 — «Konfrontation»(반론 질의) — 펀드, 관리회사, 구청, Thal & Partner에 질문서를 보낸다. 탈이 직접 얀을 만나 정중하게 위협한다. 법원이 가처분 일부를 기각하고, 기사가 나간다.
+@next 1부 14화 — «Konfrontation»(반론 질의) — 펀드, 관리회사, 구청, Thal & Partner에 질문서를 보낸다. 탈이 직접 얀을 만나 정중하게 위협한다. 법원이 가처분 신청을 대부분 기각하고, 기사가 나간다.
 
 # 콜드 오픈 — DIE BESPRECHUNG
 KASPER: Herr Haberland, Herr Rehberg. Setzen Sie sich. Kaffee?
@@ -36,7 +36,7 @@ KASPER: Gleich, Herr Haberland. Zuerst eine kleine Frage an Herrn Rehberg.
 > 잠깐만요, 하버란트 씨. 먼저 레베르크 씨한테 작은 질문이 하나 있어요.
 TOBI: Bitte.
 = Bitte.
-> 하쇼.
+> 말해 보쇼.
 KASPER: Sie haben im Lebenslauf geschrieben: «Selbstständig, Fotografie.» Hochzeiten, richtig?
 > 이력서에 «자영업, 사진»이라고 쓰셨죠. 결혼식, 맞죠?
 TOBI: Richtig.
@@ -122,11 +122,11 @@ KATRIN: Schon? Das ging schnell. Gib her.
 HELENE: Was ist es?
 > 뭐예요?
 KATRIN: Ein Antrag auf Erlass einer einstweiligen Verfügung. Antragsteller: Spreeblick Hausverwaltung GmbH und Nordlicht Wohnen SCSp. Vertreten durch Hardenberg & Voss.
-> 가처분 신청서예요. 신청인: 슈프레블릭 관리회사 유한회사와 노르트리히트 보넨 SCSp. 대리인 하르덴베르크 & 포스.
+> 가처분 신청서야. 신청인: 슈프레블릭 관리회사 유한회사와 노르트리히트 보넨 SCSp. 대리인 하르덴베르크 & 포스.
 JAN: Und was wollen sie?
 > 그래서 뭘 원하는데?
 KATRIN: Spreewerk soll verboten werden, über interne Dokumente zu berichten. Die Tabelle, die Mails, die Objektmappe. Alles, was Tobi gesehen hat.
-> 슈프레베르크가 내부 문서에 대해 보도하는 걸 금지해 달래요. 그 표, 메일, 건물 파일. 토비가 본 전부.
+> 슈프레베르크가 내부 문서에 대해 보도하는 걸 금지해 달래. 그 표, 메일, 건물 파일. 토비가 본 전부.
 MIRA: Und der Rest? Die Firmen, die Steuern, das Bezirksamt?
 > 그럼 나머지는요? 회사들, 세금, 구청 건은요?
 KATRIN: Davon steht hier nichts. Interessant. Sie wissen nicht genau, was wir sonst haben.
@@ -134,7 +134,7 @@ KATRIN: Davon steht hier nichts. Interessant. Sie wissen nicht genau, was wir so
 HELENE: Wann entscheidet das Gericht?
 > 법원은 언제 결정해요?
 KATRIN: Das ist das Problem. Bei einer einstweiligen Verfügung kann die Pressekammer sehr schnell entscheiden. Manchmal sogar ohne uns anzuhören.
-> 그게 문제예요. 가처분이면 언론 전담 재판부가 아주 빨리 결정할 수 있어요. 가끔은 우리 말을 듣지도 않고요.
+> 그게 문제야. 가처분이면 언론 전담 재판부가 아주 빨리 결정할 수 있어. 가끔은 우리 말을 듣지도 않고.
 LEON: Ohne uns anzuhören? Ist das nicht unfair?
 > 우리 말을 안 듣고요? 그거 불공평하지 않아요?
 KATRIN: Das Bundesverfassungsgericht hat gesagt: Das Gericht muss die Gegenseite grundsätzlich anhören. Aber in der Praxis geht es oft sehr schnell.
@@ -142,7 +142,7 @@ KATRIN: Das Bundesverfassungsgericht hat gesagt: Das Gericht muss die Gegenseite
 SWETA: Haben wir eine Schutzschrift eingereicht? Vorher?
 > 우리 방어 의견서 미리 냈어요?
 KATRIN: Nein. Weil wir nicht wussten, dass Tobi auffliegt. Das ist mein Fehler. Ich schreibe sie jetzt. Heute Nacht.
-> 아니요. 토비가 들통날 줄 몰랐으니까요. 그건 내 실수예요. 지금 쓸게요. 오늘 밤에.
+> 아니. 토비가 들통날 줄 몰랐으니까. 그건 내 실수야. 지금 쓸게. 오늘 밤에.
 TOBI: Und hier. Noch 'n Brief. An mich persönlich. Per Einschreiben.
 = Und hier. Noch ein Brief. An mich persönlich. Per Einschreiben.
 > 그리고 여기. 편지가 하나 더 있어. 나한테 직접 온 거. 등기 우편으로.
@@ -157,7 +157,7 @@ TOBI: Und die Jeschäftsjeheimnisse?
 = Und die Geschäftsgeheimnisse?
 > 그럼 영업 비밀은?
 KATRIN: Das Geschäftsgeheimnisgesetz schützt Whistleblower und Journalisten, wenn sie Missstände aufdecken. Das ist unsere Verteidigung.
-> 영업비밀법은 부정을 폭로하는 내부 고발자와 기자를 보호해요. 그게 우리 방어 논리예요.
+> 영업비밀법은 부정을 폭로하는 내부 고발자와 기자를 보호해. 그게 우리 방어 논리야.
 JAN: Ist eine Tabelle, in der steht, wann alte Menschen ausziehen sollen, ein Missstand?
 > 노인들이 언제 나가야 하는지 적힌 표가 부정이야?
 KATRIN: Das muss das Gericht entscheiden. Ich finde: ja. Ein großer.
@@ -165,7 +165,7 @@ KATRIN: Das muss das Gericht entscheiden. Ich finde: ja. Ein großer.
 HELENE: Gut. Was brauchst du von uns?
 > 좋아요. 우리한테 뭐가 필요해요?
 KATRIN: Alles. Tobis Protokolle, die Fotos, die Mails. Und Zeugen. Menschen, die sagen: Das war so. Das habe ich erlebt.
-> 전부요. 토비의 기록, 사진, 메일. 그리고 증인이요. "그랬다, 내가 겪었다"고 말해 줄 사람들.
+> 전부. 토비의 기록, 사진, 메일. 그리고 증인. "그랬다, 내가 겪었다"고 말해 줄 사람들.
 
 # 장면 3 — RISSE IM TEAM
 TOBI: Det is meine Schuld. Allet. Ick hab den Namen vergessen.
@@ -255,7 +255,7 @@ GISELA: Sie haben in meiner Küche gesessen. Sie haben meinen Kakao getrunken. U
 > 우리 부엌에 앉아 있었잖아요. 내 코코아를 마셨고. 그런데 난 당신이 누군지 몰랐어요.
 TOBI: In Ihrer Wohnung hab ick nischt fotografiert. Nischt uffjeschrieben. Det war 'ne Rejel. Ick hab mich dran jehalten.
 = In Ihrer Wohnung habe ich nichts fotografiert. Nichts aufgeschrieben. Das war eine Regel. Ich habe mich daran gehalten.
-> 할머니 댁에선 아무것도 안 찍었어요. 아무것도 안 적었고요. 그게 규칙이었어요. 지켰어요.
+> 호프만 씨 댁에선 아무것도 안 찍었어요. 아무것도 안 적었고요. 그게 규칙이었어요. 지켰어요.
 GISELA: Warum haben Sie das gemacht?
 > 왜 그런 일을 했어요?
 TOBI: Weil meine Oma vor zwanzig Jahren jenauso aus ihrer Wohnung rausjeekelt wurde. Mit kalter Heizung. Und keener hat wat jemacht.

@@ -102,7 +102,7 @@ WENDLER: Im Elektrokombinat. 1975. Sie war Ingenieurin. Ich war nur Elektriker. 
 > 전기 국영 공장에서요. 1975년에. 그 사람은 엔지니어였고, 난 그냥 전기공이었어요. 늘 내가 퓨즈 하나 못 간다고 놀렸죠.
 TOBI: Und? Konnten Se?
 = Und? Konnten Sie?
-> 그래서요? 가실 수 있었어요?
+> 그래서요? 갈 줄 아셨어요?
 WENDLER: Nein. Sie hatte recht.
 > 아니요. 그 사람 말이 맞았어요.
 MONIKA: Tobi! Komm mal ans Fenster. Kiek mal da hinten.
@@ -206,22 +206,22 @@ TOBI: 'ne Kamera. Nach Januar letztes Jahr hat der Senat jesagt: An allen kritis
 > 카메라. 작년 1월 뒤에 주 정부가 그랬어. 중요한 케이블 다리마다 카메라를 단다고. 그게 15개월 전이야.
 JAN: Und hier ist keine.
 > 그런데 여긴 없네.
-TOBI: Nur 'n Mast. Mit 'nem Kabel, det ins Nischts führt.
+TOBI: Nur 'n Mast. Mit 'nem Kabel, det ins Nischt führt.
 = Nur ein Mast. Mit einem Kabel, das ins Nichts führt.
 > 기둥뿐이야. 아무 데로도 안 이어진 케이블 하나랑.
 
 # 장면 3 — DIE REDAKTIONSKONFERENZ
 HELENE: Marzahn. Dreiundzwanzigtausend Haushalte, drei Stunden ohne Strom. Was wissen wir?
 > 마르찬. 2만 3천 가구가 세 시간 동안 정전. 우리가 아는 게 뭐죠?
-LEON: Die Polizei sagt um zehn Uhr: «Wir gehen von Brandstiftung aus. Der Staatsschutz ermittelt.»
+LEON: Die Polizei hat um zehn Uhr gesagt: «Wir gehen von Brandstiftung aus. Der Staatsschutz ermittelt.»
 > 경찰이 열 시에 발표했어요. «방화로 보고 있으며 국가 보안 경찰이 수사 중이다.»
 MIRA: Und die Netzgesellschaft sagt: «Die Versorgung ist wiederhergestellt. Wir arbeiten eng mit den Behörden zusammen.»
 > 그리고 전력망 회사는 «전력 공급이 복구되었으며 당국과 긴밀히 협력하고 있다»고 했어요.
-SWETA: Keine Bekennung bis jetzt. Im Januar 2026 kam das Bekennerschreiben schnell. Nach wenigen Stunden.
+SWETA: Bis jetzt bekennt sich niemand. Im Januar 2026 kam das Bekennerschreiben schnell. Nach wenigen Stunden.
 > 아직 범행 주장은 없어요. 2026년 1월엔 주장문이 빨리 나왔죠. 몇 시간 만에.
 LEON: Die Vulkangruppe. Ich habe darüber gelesen. Linksextreme, die gegen «Technologie» und «Kapitalismus» kämpfen.
 > 불칸그루페요. 그거 읽어 봤어요. '기술'과 '자본주의'에 맞서 싸운다는 극좌파들이요.
-SWETA: So nennen sie sich. Es gab mehrere Schreiben. Eines hat sogar gesagt: «Wir haben nichts mit Russland zu tun.»
+SWETA: So nennen sie sich. Es gab mehrere Schreiben. In einem stand sogar: «Wir haben nichts mit Russland zu tun.»
 > 그렇게 자칭하죠. 주장문이 여러 개 있었어요. 그중 하나는 아예 «우리는 러시아와 아무 관련이 없다»고 했고요.
 HELENE: Warum sagt man so etwas?
 > 왜 그런 말을 하죠?
@@ -234,13 +234,13 @@ SWETA: Die Wahrheit ist: Bis heute wissen wir nicht alles. Das ist das Gefährli
 HELENE: Und wir erzählen keine Geschichte. Wir sammeln Fakten.
 > 그리고 우린 이야기를 지어내지 않아요. 사실을 모으죠.
 JAN: Helene, da ist noch etwas. Die Nachricht von «Spatz». Vor vier Wochen.
-> 헬레네, 하나 더 있어요. «슈파츠»의 메시지. 4주 전에 온 거.
+> 헬레네, 하나 더 있어요. «참새»의 메시지. 4주 전에 온 거.
 HELENE: «Wartet, bis das Licht ausgeht.»
 > «불이 꺼질 때까지 기다려요.»
 MIRA: Und jetzt ist das Licht ausgegangen. In Marzahn.
 > 그리고 이제 불이 꺼졌어요. 마르찬에서.
 LEON: Spatz wusste es? Vorher?
-> 슈파츠가 미리 알았다는 거예요?
+> 참새가 미리 알았다는 거예요?
 HELENE: Oder Spatz hat geraten. Oder Spatz will, dass wir glauben, dass er es wusste.
 > 아니면 짐작한 거거나. 아니면 자기가 알았다고 우리가 믿게 만들고 싶은 거거나.
 SWETA: Das ist meine größte Sorge. Eine anonyme Quelle, die genau im richtigen Moment schreibt. Das kann auch eine Manipulation sein.
@@ -248,13 +248,13 @@ SWETA: Das ist meine größte Sorge. Eine anonyme Quelle, die genau im richtigen
 JAN: Oder eine sehr gute Quelle.
 > 아니면 아주 좋은 취재원이거나.
 HELENE: Beides ist möglich. Deshalb gilt für Spatz dasselbe wie für alle: Wir prüfen alles. Wir glauben nichts.
-> 둘 다 가능해요. 그러니까 슈파츠한테도 모든 취재원과 똑같은 원칙을 적용해요. 전부 확인하고, 아무것도 믿지 않는다.
+> 둘 다 가능해요. 그러니까 참새한테도 모든 취재원과 똑같은 원칙을 적용해요. 전부 확인하고, 아무것도 믿지 않는다.
 LEON: Können wir Spatz zurückschreiben? Fragen, wer er ist?
-> 슈파츠한테 답장할 수 있어요? 누군지 물어보면요?
+> 참새한테 답장할 수 있어요? 누군지 물어보면요?
 JAN: Ich habe es versucht. Vor drei Wochen. Keine Antwort.
 > 해 봤어. 3주 전에. 답이 없었어.
 HELENE: Gut. Dann arbeiten wir ohne Spatz. Tobi, deine Fotos?
-> 좋아요. 그럼 슈파츠 없이 일해요. 토비, 사진은요?
+> 좋아요. 그럼 참새 없이 일해요. 토비, 사진은요?
 TOBI: Achtzig Stück. Det Feuer, die Kabelbrücke, die Absperrung. Und der leere Mast.
 = Achtzig Stück. Das Feuer, die Kabelbrücke, die Absperrung. Und der leere Mast.
 > 여든 장. 불, 케이블 다리, 통제선. 그리고 빈 기둥.

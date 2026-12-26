@@ -230,7 +230,7 @@ TOBI: Du bist nich alleene. Dit war'n wa nie. Ooch nich, als Papa jestorben is.
 
 # 장면 4 — DER STRAFVERTEIDIGER
 OSTERMANN: Kevin, ich bin Ralf Ostermann. Strafverteidiger. Seit dreißig Jahren. Ich vertrete Sie, nicht Ihren Onkel, nicht Ihre Mutter, nicht irgendeine Zeitung. Alles, was Sie mir sagen, bleibt bei mir.
-> 케빈, 랄프 오스터만이에요. 형사 변호사. 30년째. 난 당신을 대리해요. 삼촌도, 어머니도, 어떤 신문사도 아니라. 나한테 하는 말은 전부 나한테만 남아요.
+> 케빈, 랄프 오스터만이에요. 형사 변호사. 30년째. 난 케빈 씨를 대리해요. 삼촌도, 어머니도, 어떤 신문사도 아니라. 나한테 하는 말은 전부 나한테만 남아요.
 KEVIN: Auch vor Onkel Tobi?
 > 토비 삼촌한테도요?
 OSTERMANN: Auch vor Onkel Tobi. Deshalb bitte ich Sie beide jetzt kurz rauszugehen.
@@ -238,7 +238,7 @@ OSTERMANN: Auch vor Onkel Tobi. Deshalb bitte ich Sie beide jetzt kurz rauszugeh
 TOBI: Klar. Kevin, wir sind vor der Tür.
 > 그럼요. 케빈, 문 앞에 있을게.
 OSTERMANN: So. Kevin. Was Sie getan haben, kann unter Umständen als Agententätigkeit zu Sabotagezwecken gewertet werden. Oder als geheimdienstliche Agententätigkeit. Beides sind ernste Vorwürfe.
-> 자. 케빈. 당신이 한 일은 경우에 따라 사보타주 목적의 요원 활동으로 평가될 수 있어요. 아니면 정보기관 요원 활동으로. 둘 다 무거운 혐의예요.
+> 자. 케빈. 케빈 씨가 한 일은 경우에 따라 사보타주 목적의 요원 활동으로 평가될 수 있어요. 아니면 정보기관 요원 활동으로. 둘 다 무거운 혐의예요.
 KEVIN: Ick wusste nich, für wen.
 = Ich wusste nicht, für wen.
 > 누굴 위한 건지 몰랐어요.
@@ -253,12 +253,12 @@ KEVIN: Wat kann ick tun?
 = Was kann ich tun?
 > 내가 뭘 할 수 있어요?
 OSTERMANN: Sie können der Erste sein, der freiwillig zu den Behörden geht. Bevor die Behörden zu Ihnen kommen. Mit allem: den Chats, der Wallet, den Fotos. Das ist der wichtigste Unterschied zwischen einem Täter und einem Zeugen, der Fehler gemacht hat.
-> 당국이 당신한테 오기 전에 스스로 당국에 가는 첫 사람이 될 수 있어요. 전부 들고: 대화, 지갑, 사진. 그게 가해자와 실수한 증인 사이의 가장 중요한 차이예요.
+> 당국이 찾아오기 전에 스스로 당국에 가는 첫 사람이 될 수 있어요. 전부 들고: 대화, 지갑, 사진. 그게 가해자와 실수한 증인 사이의 가장 중요한 차이예요.
 KEVIN: Und wenn die mich denn als Verräter sehen? Die da uff Telegram?
 = Und wenn die mich dann als Verräter sehen? Die da auf Telegram?
 > 그럼 그놈들이 날 배신자로 보면요? 텔레그램 저쪽 놈들이?
 OSTERMANN: Dann sind Sie ein Verräter an Leuten, die Sie für zweihundert Euro benutzt haben. Damit kann man leben. Besser als mit dem anderen.
-> 그럼 당신은 2백 유로에 당신을 이용한 자들한테 배신자가 되는 거죠. 그건 안고 살 수 있어요. 다른 것보단 나아요.
+> 그럼 2백 유로에 케빈 씨를 이용한 자들한테 배신자가 되는 거죠. 그건 안고 살 수 있어요. 다른 것보단 나아요.
 
 # 장면 4-2 — VOR DER TÜR
 OSTERMANN: Herr Rehberg, ein Wort. Ohne Kevin.
@@ -344,6 +344,7 @@ TOBI: Ick bin hier. Uff der anderen Straßenseite. Öffentlicher Raum. Ick fotog
 JAN: Was steht drauf?
 > 뭐라고 써 있어?
 TOBI: «Heeresinstandsetzungslogistik. Betriebsstätte Nordring.» Darunter een Logo. Een Firmenname. Een Dienstleister, der für die Bundeswehr Fahrzeuge repariert.
+= «Heeresinstandsetzungslogistik. Betriebsstätte Nordring.» Darunter ein Logo. Ein Firmenname. Ein Dienstleister, der für die Bundeswehr Fahrzeuge repariert.
 > «육군 정비 물류. 노르트링 사업장.» 그 아래 로고 하나. 회사명. 연방군 차량을 수리하는 업체.
 JAN: Ein ziviler Dienstleister. Im Auftrag des Militärs.
 > 민간 업체. 군의 위탁을 받은.
@@ -376,6 +377,7 @@ TOBI: «Werter Freund. Sie haben gute Arbeit geleistet. Ein neuer Auftrag. Diesm
 KEVIN: Fünfzehnhundert…
 > 1,500…
 TOBI: Und darunter. Eene zweete Nachricht. Eene Zeile.
+= Und darunter. Eine zweite Nachricht. Eine Zeile.
 > 그리고 그 아래. 두 번째 메시지. 한 줄.
 KEVIN: Wat?
 = Was?

@@ -2,7 +2,7 @@
 @ep 13
 @title Mira ist erschöpft
 @sub 미라, 지치다 · 위장 취재가 남기는 것
-@info 대사 150턴 · 난이도 B2+ · 배경: 2028년 7월 하순, 에르나 베르크의 집, 조넨호프 사무실, 미라의 집, 수퍼비전 상담실, 엘케의 선술집, 샤리테 병동
+@info 대사 150턴 · 난이도 B2+ · 배경: 2028년 7월 하순, 에르나 베르크의 집, 조넨호프 사무실, 게를라흐의 집, 미라의 집, 수퍼비전 상담실, 엘케의 선술집
 @cast MIRA | 미라 아이든 (31) · 데이터 기자
 @cast ERNA | 에르나 베르크 (88) · 조넨호프 환자
 @cast SCHOTT | 모니카 쇼트 (49) · 조넨호프 간호 책임자
@@ -74,7 +74,7 @@ SCHOTT: Sie müssen nicht antworten. Dr. Haase hat gestern Abend eine Liste gesc
 MIRA: Ich habe nie gelogen. Mein Name steht in meinem Pass. Ich habe jeden Patienten richtig gepflegt.
 > 거짓말한 적 없어요. 제 이름은 여권에 있어요. 환자 한 명 한 명 제대로 돌봤어요.
 SCHOTT: Richtig gepflegt? Frau Berg ist heute Nacht gestorben. Auf Ihrer Tour.
-> 제대로 돌봤다고요? 베르크 부인이 오늘 밤 돌아가셨어요. 당신 순회에서.
+> 제대로 돌봤다고요? 베르크 부인이 간밤에 돌아가셨어요. 당신 순회에서.
 MIRA: Natürlicher Tod. Der Notarzt hat es festgestellt. Ich war gestern um zwölf bei ihr.
 > 자연사예요. 응급의가 확인했어요. 전 어제 12시에 할머니 댁에 있었어요.
 SCHOTT: Das sagen Sie. Und auf den Listen der letzten vier Wochen steht Ihr Kürzel bei zwölf Patienten, die laut unseren Unterlagen nicht versorgt wurden. Wissen Sie, wie das aussieht?
@@ -155,8 +155,8 @@ KATRIN: Ioanas Screenshots liegen bei der Polizei. Miras Protokolle bei mir. Die
 > 이오아나 스크린숏은 경찰에 있어. 미라 기록은 나한테. 순회 7번 청구서는 노이만 씨와 경찰한테. 그들이 지금 새로 쓰는 건 우리가 이미 가진 것과 모순될 뿐이야.
 HELENE: Dann gehen die Fragen morgen früh raus. Acht Uhr. Frist: sieben Tage. Nicht weniger. Auch wenn sie uns heute angreifen.
 > 그럼 질문은 내일 아침 나가. 8시. 기한: 7일. 그보다 짧게는 안 돼. 그들이 오늘 우릴 공격하더라도.
-LEON: Sieben Tage? Die haben uns zwei Stunden gegeben. Weniger als zwei Stunden.
-> 7일이요? 그쪽은 우리한테 두 시간 줬어요. 두 시간도 안 됐고요.
+LEON: Sieben Tage? Die werden uns keine zwei Stunden geben. Wetten?
+> 7일이요? 그쪽은 우리한테 두 시간도 안 줄걸요. 내기할래요?
 HELENE: Genau deshalb sieben Tage. Wir sind nicht wie sie. Und das soll jeder sehen, der später vergleicht.
 > 바로 그래서 7일이야. 우린 그들과 달라. 그리고 나중에 비교하는 누구든 그걸 봐야 해.
 JAN: Und die Anhörung im Gesundheitsausschuss? Haase ist als Sachverständiger geladen. In neun Tagen.
@@ -201,8 +201,8 @@ PAULSEN: Frau Aydın, ich bin Lisa Paulsen. Ich arbeite seit fünfundzwanzig Jah
 > 아이든 씨, 리자 파울젠이에요. 25년째 기자들과 일해요. 종군 기자, 법정 기자, 당신 같은 사람들. 브란트 씨가 부탁했어요. 말 안 하셔도 돼요.
 MIRA: Ich weiß nicht, was ich sagen soll.
 > 뭘 말해야 할지 모르겠어요.
-PAULSEN: Dann sage ich etwas. Sie haben sechs Wochen lang zwei Menschen gleichzeitig gelebt. Emine, die pflegt. Und Mira, die beobachtet. Das kostet Kraft, die man nicht sieht.
-> 그럼 제가 말할게요. 당신은 6주 동안 두 사람을 동시에 살았어요. 돌보는 에미네. 그리고 관찰하는 미라. 그건 눈에 안 보이는 힘을 써요.
+PAULSEN: Dann sage ich etwas. Sie haben fünf Wochen lang zwei Menschen gleichzeitig gelebt. Emine, die pflegt. Und Mira, die beobachtet. Das kostet Kraft, die man nicht sieht.
+> 그럼 제가 말할게요. 당신은 5주 동안 두 사람을 동시에 살았어요. 돌보는 에미네. 그리고 관찰하는 미라. 그건 눈에 안 보이는 힘을 써요.
 MIRA: Ich habe nachts geträumt, dass ich auf einer grauen Liste stehe. Und niemand kommt.
 > 밤에 제가 회색 목록에 오른 꿈을 꿨어요. 그리고 아무도 안 와요.
 PAULSEN: Das ist ein sehr genauer Traum. Er sagt: Sie haben sich mit den Menschen identifiziert, die vergessen werden. Das ist kein Fehler. Das ist der Grund, warum Sie diese Geschichte schreiben können.
@@ -221,7 +221,7 @@ PAULSEN: Es hört nicht auf. Es wird leiser. Und irgendwann wird es zu etwas, da
 > 멈추진 않아요. 조용해지죠. 그리고 언젠가 다음 이야기에서 당신을 더 조심스럽게 만드는 무언가가 돼요. 더 겁먹게가 아니라. 더 조심스럽게.
 
 # 장면 6 — DIE GEGENKAMPAGNE
-LEON: Es geht los. Ein Boulevardportal hat einen Artikel. «Undercover-Journalistin unter Verdacht: Tod einer Seniorin in Wedding.» Mit einem Foto von Spreewerk-Logo.
+LEON: Es geht los. Ein Boulevardportal hat einen Artikel. «Undercover-Journalistin unter Verdacht: Tod einer Seniorin in Wedding.» Mit dem Spreewerk-Logo.
 > 시작됐어요. 타블로이드 포털에 기사가 떴어요. «위장 기자 혐의: 베딩 노인 사망.» Spreewerk 로고 사진과 함께.
 JAN: Kein Name?
 > 이름은?
@@ -229,10 +229,10 @@ LEON: Kein Name. Aber «eine Datenjournalistin von Spreewerk». Es gibt nur eine
 > 이름 없음. 근데 «Spreewerk의 데이터 기자». 한 명밖에 없잖아요.
 HELENE: Haben sie uns um Stellungnahme gebeten?
 > 우리한테 입장 요청했어?
-LEON: Eine Mail. Gestern Abend um dreiundzwanzig Uhr. Frist bis heute neun Uhr. Der Artikel ist um sieben erschienen.
-> 메일 한 통. 어젯밤 23시. 기한은 오늘 9시. 기사는 7시에 나갔어요.
-KATRIN: Zwei Stunden vor ihrer eigenen Frist. Das ist kein Journalismus. Das ist ein Hinrichtungstermin mit Feigenblatt.
-> 자기들이 정한 기한보다 두 시간 일찍. 그건 저널리즘이 아니야. 무화과 잎으로 가린 처형 일정이지.
+LEON: Eine Mail. Heute um dreizehn Uhr. Frist bis fünfzehn Uhr. Der Artikel ist um vierzehn Uhr erschienen.
+> 메일 한 통. 오늘 13시. 기한은 15시. 기사는 14시에 나갔어요.
+KATRIN: Eine Stunde vor ihrer eigenen Frist. Das ist kein Journalismus. Das ist ein Hinrichtungstermin mit Feigenblatt.
+> 자기들이 정한 기한보다 한 시간 일찍. 그건 저널리즘이 아니야. 무화과 잎으로 가린 처형 일정이지.
 JAN: Was antworten wir?
 > 뭐라고 답해?
 HELENE: Einen Satz. Öffentlich. Auf unserer Seite. «Spreewerk recherchiert seit Monaten zu Abrechnungsbetrug in der ambulanten Pflege. Unsere Reporterin hat während ihrer Recherche jeden ihr zugewiesenen Patienten versorgt. Wir werden alle Belege veröffentlichen.»
@@ -289,8 +289,8 @@ ELKE: Is ejal. Im Kiez seid ihr eens. Ihr seid «die vom Spreewerk». Und die vo
 > 상관없어. 동네에선 너희가 한 몸이야. «슈프레베르크 사람들». 그리고 슈프레베르크 사람들은 아무도 방치 안 해. 그렇게 결정됐어.
 MIRA: Von wem beschlossen?
 > 누가 결정했는데요?
-ELKE: Von mir. Am Tresen. Dit is höchste Instanz in Wedding.
-= Von mir. Am Tresen. Das ist höchste Instanz in Wedding.
+ELKE: Von mir. Am Tresen. Dit is die höchste Instanz in Wedding.
+= Von mir. Am Tresen. Das ist die höchste Instanz in Wedding.
 > 내가. 카운터에서. 베딩 최고 법원이지.
 
 # 엔딩 — HORST WILL REDEN
@@ -329,8 +329,8 @@ MIRA: Ich verliere nicht. Ich zähle Karten.
 HORST: Denn biste die Erste, die mich schlagen kann. Dit will ick sehen.
 = Dann bist du die Erste, die mich schlagen kann. Das will ich sehen.
 > 그럼 날 이길 수 있는 첫 사람이네. 그거 보고 싶다.
-JAN: Horst, die Fragen an Sonnenhof gehen morgen früh raus. In acht Tagen erscheint der Artikel. Am Morgen der Anhörung im Bundestag.
-> 호르스트 씨, 조넨호프에 보낼 질문이 내일 아침 나가요. 8일 뒤 기사가 나가요. 연방의회 공청회 당일 아침에.
+JAN: Horst, die Fragen an Sonnenhof gehen morgen früh raus. In neun Tagen erscheint der Artikel. Am Morgen der Anhörung im Bundestag.
+> 호르스트 씨, 조넨호프에 보낼 질문이 내일 아침 나가요. 9일 뒤 기사가 나가요. 연방의회 공청회 당일 아침에.
 HORST: Bundestag? Mein Name im Bundestag?
 > 연방의회? 내 이름이 연방의회에?
 JAN: Vielleicht. Wenn ein Abgeordneter den Artikel vorliest.

@@ -15,7 +15,7 @@
 @cast PATRICK | 파트리크 벤트 (39) · IT 보안 전문가
 @note ※ 색출 편입니다. 누설은 하나가 아니라 둘로 보였지만, 실제로는 두 세계를 오가던 한 사람으로 모입니다. 이 화에서 기자(얀)와 경찰(다나)은 서로를 의심하다가, 각자의 조각을 맞춰야만 진실에 닿는다는 것을 깨닫습니다. 등장 인물과 회사는 가상입니다.
 @note ※ 표현 초점: Köder · anbeißen · Doppelrolle · Ex-Polizist · Berater · Drehtür · Vertrauen · zusammenarbeiten
-@next 2부 13화 — «Drohbrief»(협박 편지) — 미라의 신분이 노출되고 집 앞에 협박 편지가 놓인다. 미라의 가족은 취재를 그만두라고 한다. 팀 안에서도 흔들림이 생긴다. 그리고 넬레가 마티와 나눈 대화 녹음을 들고 온다.
+@next 2부 13화 — «Drohbrief»(협박 편지) — 미라의 신분이 노출되고 집 앞에 협박 편지가 놓인다. 미라의 어머니는 두려워하면서도 그만두지 말라고 한다. 팀 안에서도 흔들림이 생긴다. 그리고 넬레가 마티와 나눈 대화 녹음을 들고 온다.
 
 # 콜드 오픈 — DER KÖDER WIRD ANGEBISSEN
 MIRA: Jan. Der Köder. Jemand hat angebissen.
@@ -39,7 +39,7 @@ JAN: Und?
 MIRA: Von einem Gerät, das ich schon kenne. Es war schon einmal in unserem Netzwerk. In der Nacht des Hacks.
 > 제가 이미 아는 기기에서요. 전에도 우리 네트워크에 있었어요. 해킹당한 그 밤에.
 SWETA: Patrick war in der Nacht des Hacks noch gar nicht bei uns.
-> 파트리크는 해킹당한 밤엔 아직 우리한테 안 왔었잖아요.
+> 파트리크는 해킹당한 밤엔 아직 우리한테 안 왔었잖아.
 MIRA: Genau. Das Gerät, das den Köder geöffnet hat, hat auch den Hack gemacht. Und es benutzt jetzt Patricks Zugang.
 > 맞아요. 미끼를 연 그 기기가 해킹도 했어요. 그리고 지금 파트리크 권한을 쓰고 있고요.
 JAN: Also ist Patrick entweder der Hacker. Oder jemand benutzt ihn. Mit oder ohne sein Wissen.
@@ -95,7 +95,7 @@ JAN: Also. Patrick. Was wissen wir wirklich?
 > 자. 파트리크. 우리가 정말 아는 게 뭐지?
 MIRA: Sein Gerät hat den Hack gemacht und den Köder geöffnet. Das ist sicher. Technisch.
 > 그 사람 기기가 해킹을 했고 미끼를 열었어요. 그건 확실해요. 기술적으로.
-SWETA: Aber warum würde er so dumm sein? Mit demselben Gerät? Ein Profi macht das nicht.
+SWETA: Aber warum sollte er so dumm sein? Mit demselben Gerät? Ein Profi macht das nicht.
 > 근데 왜 그렇게 멍청하게 굴까요? 같은 기기로? 프로는 그렇게 안 해요.
 JAN: Es sei denn, er ist kein Profi. Oder er will, dass wir ihn finden.
 > 프로가 아니라면 몰라도. 아니면 우리가 그를 찾길 바라거나.
@@ -179,7 +179,7 @@ KATRIN: Und sie gibt euch nichts aus laufenden Ermittlungen, was ihr nicht sowie
 > 그리고 그 사람도 너희가 어차피 스스로 찾을 것 말고는 진행 중인 수사 내용을 안 줘.
 HELENE: Was tauscht ihr dann überhaupt?
 > 그럼 대체 뭘 교환해요?
-JAN: Namen, die wir beide schon haben. Patterns. Ein «Das passt zu dem, was ich sehe». Oder «Das passt nicht».
+JAN: Namen, die wir beide schon haben. Muster. Ein «Das passt zu dem, was ich sehe». Oder «Das passt nicht».
 > 우리 둘 다 이미 가진 이름들. 패턴. «그건 내가 보는 거랑 맞다.» 아니면 «안 맞는다.»
 MIRA: Eine Verifikation, keine Enthüllung. Das ist ein Unterschied.
 > 폭로가 아니라 검증. 그건 다른 거죠.
@@ -237,8 +237,8 @@ MIRA: Wenn Dana das Leck wäre, hätte sie «Köpenick, Dienstag» selbst weiter
 > 다나가 그 구멍이라면 «쾨페닉, 화요일»을 직접 넘겼겠죠. 그럼 그게 함정일 수 있다는 걸 알고 조심했을 거예요.
 SWETA: War sie vorsichtig?
 > 조심했어?
-MIRA: Nein. Sie hat ganz normal reagiert. Sie hat es an Reinhardt gegeben, wie immer. Ohne Zögern. Das spricht für sie.
-> 아니요. 아주 평소처럼 반응했어요. 라인하르트한테 넘겼어요, 늘 그렇듯이. 망설임 없이. 그건 그 사람한테 유리해요.
+MIRA: Nein. Sie hat ganz normal reagiert. Sie hat es an ihren Vorgesetzten gegeben, wie immer. Ohne Zögern. Das spricht für sie.
+> 아니요. 아주 평소처럼 반응했어요. 상관한테 넘겼어요, 늘 그렇듯이. 망설임 없이. 그건 그 사람한테 유리해요.
 JAN: Es spricht für sie. Aber es beweist nichts. Deshalb bleiben wir auch bei Dana vorsichtig.
 > 유리하지. 근데 증명은 아니야. 그래서 다나한테도 계속 조심하는 거고.
 
@@ -277,7 +277,7 @@ JAN: Eine Frage noch, Frau Schuster. Warum riskieren Sie das? Einen Kollegen ver
 > 질문 하나 더요, 슈스터 씨. 왜 이걸 감수하세요? 동료를 의심하고. 기자랑 얘기하고. 경력을 날릴 수도 있잖아요.
 DANA: Ich bin achtundvierzig. Ich habe zwanzig Jahre Dienst. Ich habe genug gesehen, um zu wissen, wann ich den Mund halte. Und wann nicht.
 > 전 마흔여덟이에요. 근무 20년. 입을 닫을 때와 열 때를 알 만큼 충분히 봤어요.
-JAN: Und jetzt ist nicht?
+JAN: Und jetzt ist so ein «nicht»?
 > 그럼 지금은 열 때라는 거네요?
 DANA: Jemand benutzt meine Arbeit, um Menschen in Gefahr zu bringen. Und verdient Geld damit. Das ist der Moment, in dem ich nicht mehr schweige.
 > 누가 제 일을 이용해서 사람들을 위험에 빠뜨려요. 그리고 그걸로 돈을 벌고요. 그게 제가 더는 침묵하지 않는 순간이에요.

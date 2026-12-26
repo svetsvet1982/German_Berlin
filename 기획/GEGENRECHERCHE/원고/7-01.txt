@@ -56,7 +56,7 @@ GISELA: In 'ner Kneipe. Mit Bier. Dit is keene Redaktionssitzung. Dit is 'ne Fam
 HELENE: Dann bleib, Gisela. Aber was hier gesagt wird, bleibt hier.
 > 그럼 계세요, 기젤라. 근데 여기서 나온 말은 여기 남아요.
 GISELA: Ick bin neunundsiebzig. Ick vergess sowieso allet bis morjen früh. Außer dit Wichtije.
-= Ich bin neunundsiebzig. Ich vergesse sowieso alles bis morgen früh. Außer das Wichtige.
+= Ich bin neunundsiebzig. Ich vergesse sowieso alles bis morgen früh. Außer dem Wichtigen.
 > 일흔아홉이야. 어차피 내일 아침이면 다 잊어. 중요한 거 빼고.
 TOBI: Und wat is dit Wichtije?
 = Und was ist das Wichtige?
@@ -76,7 +76,7 @@ LEON: Ich bin dagegen. Er lädt dich ein, weil er dich kontrollieren will. Wenn 
 MIRA: Ich bin auch dagegen. Aber nicht aus Angst. Aus Prinzip. Wir haben sechs Teile lang Fragen geschickt und keine Antwort bekommen. Jetzt will er reden. In seinem Haus. Zu seinen Bedingungen. Das ist keine Antwort. Das ist eine Inszenierung.
 > 저도 반대예요. 근데 두려워서가 아니라. 원칙 때문에요. 여섯 부 동안 질문을 보냈고 답을 못 받았어요. 이제 얘기하고 싶대요. 자기 집에서. 자기 조건으로. 그건 답이 아니에요. 연출이에요.
 TOBI: Ick bin… für hingehen. Aber nich alleene. Mit mir. Im Auto vor der Tür. Mit dem Golf. Is ja Freitag, aber dit is 'n Notfall.
-= Ich bin… für hingehen. Aber nicht alleine. Mit mir. Im Auto vor der Tür. Mit dem Golf. Ist ja Freitag, aber das ist ein Notfall.
+= Ich bin… fürs Hingehen. Aber nicht alleine. Mit mir. Im Auto vor der Tür. Mit dem Golf. Ist ja Freitag, aber das ist ein Notfall.
 > 난… 가는 거 찬성. 근데 혼자는 말고. 나랑. 문 앞 차 안에. 골프로. 금요일이지만 비상이잖아.
 SWETA: Ich bin dafür. Aus einem einzigen Grund. Sechs Teile lang haben wir die Ränder gesehen. Die Agenturen, die Büroleiter, die Kuratoren. Am Freitag sitzt die Mitte am Tisch. Das sieht man nur einmal.
 > 전 찬성이에요. 딱 하나의 이유로. 여섯 부 동안 우린 가장자리만 봤어요. 에이전시들, 실장들, 큐레이터들. 금요일엔 중심이 식탁에 앉아요. 그건 한 번밖에 못 봐요.
@@ -94,12 +94,12 @@ ELKE: Ick sach: Wer zum Essen einjeladen wird, jeht hin. Dit is Anstand. Aber ma
 > 내 말은: 식사에 초대받으면 가는 거야. 그게 예의지. 근데 접시에 있는 걸 다 먹진 않는 거야.
 
 # 장면 2 — JANS IDEE
-JAN: Ich will euch eine Idee sagen. Sie ist gefährlich. Und vielleicht dumm. Tobi hat recht, ich habe eine.
-> 생각 하나를 말하고 싶어. 위험해. 그리고 어쩌면 멍청하고. 토비 말이 맞아, 나한테 생각이 있어.
+JAN: Ich habe eine Idee. Sie ist gefährlich. Und vielleicht dumm. Tobi hatte also recht.
+> 생각이 하나 있어. 위험해. 그리고 어쩌면 멍청하고. 그러니까 토비 말이 맞았어.
 TOBI: Ick wusst et.
 = Ich wusste es.
 > 알았어.
-JAN: Thal will nicht nur reden. Ein Mann, der sechs Mal nicht antwortet, lädt nicht zum siebten Mal ein, um zu antworten. Er will etwas. Und ich glaube, er will mich.
+JAN: Thal will nicht nur reden. Ein Mann, der sechsmal nicht antwortet, lädt nicht beim siebten Mal zum Essen ein, um zu antworten. Er will etwas. Und ich glaube, er will mich.
 > 탈은 얘기만 하려는 게 아니야. 여섯 번 답 안 한 남자가 일곱 번째에 답하려고 초대하진 않아. 뭔가를 원해. 그리고 난 그가 나를 원한다고 생각해.
 LEON: Dich?
 > 얀을요?
@@ -115,7 +115,7 @@ JAN: Nicht wirklich. Als Legende. Ein Journalist, der alles satt hat. Der nach T
 > 진짜는 아니고. 위장 이야기로. 모든 것에 질린 기자. 6부 뒤 협박받고, 숨고, 돈도 미래도 없는. 포기하는. 그리고 탈한테 가는, 탈이 뭔가를 제안하는 유일한 사람이니까.
 LEON: Du willst Spreewerk verlassen? Öffentlich?
 > Spreewerk를 떠나겠다고요? 공개적으로?
-JAN: Ich will so tun. Öffentlich. Und dann von innen sehen, was in Grunewald passiert. Ick muss da rin, sonst kriegen wa die nie.
+JAN: Ich will nur so tun. Öffentlich. Und dann von innen sehen, was in Grunewald passiert. Ick muss da rin, sonst kriegen wa die nie.
 = Ich will so tun. Öffentlich. Und dann von innen sehen, was in Grunewald passiert. Ich muss da rein, sonst kriegen wir die nie.
 > 그런 척하겠다는 거야. 공개적으로. 그다음 그루네발트에서 무슨 일이 일어나는지 안에서 보겠다는 거지. 내가 거기 들어가야 해, 안 그러면 우린 절대 그놈들을 못 잡아.
 
@@ -174,7 +174,7 @@ SWETA: Weil ich zwanzig Jahre dazugehört habe. Und es hat sich nie wie eine Lei
 # 장면 5 — JAN ENTSCHEIDET
 HELENE: Jan. Du hast alles gehört. Entscheide.
 > 얀. 다 들었지. 결정해.
-JAN: … Ich gehe am Freitag zum Abendessen. Als Jan Kowalczyk. Als Journalist. Ich höre zu. Ich esse nicht alles, was auf dem Teller liegt. Und danach entscheide ich, ob ich wiederkomme.
+JAN: … Ich gehe am Freitag zum Abendessen. Als Jan Kowalczyk. Als Journalist. Ich höre zu. Ich esse nicht alles, was auf dem Teller liegt. Und danach entscheide ich, ob ich noch einmal hingehe.
 > … 금요일 저녁 식사에 갈게. 얀 코발치크로. 기자로. 들을 거야. 접시에 있는 걸 다 먹진 않을 거고. 그리고 그 뒤에 다시 갈지 정할게.
 LEON: Und die Idee? Die Legende? Der Journalist, der alles satt hat?
 > 그럼 그 생각은요? 위장 이야기? 모든 것에 질린 기자?
@@ -185,7 +185,7 @@ TOBI: Dit is dit Vernünftigste, wat du seit Teil eins jesacht hast.
 > 그게 1부 이후로 네가 한 말 중 제일 분별 있네.
 ELKE: Denn trinken wa uff Vernunft. Is selten jenug.
 = Dann trinken wir auf Vernunft. Ist selten genug.
-> 그럼 분별을 위해 마시자. 충분히 드문 일이니까.
+> 그럼 분별을 위해 마시자. 그런 일 드물잖아.
 LEON: Auf Vernunft.
 > 분별을 위해.
 HELENE: … Auf Vernunft.
@@ -229,7 +229,7 @@ LEON: … Das ist ein komischer Satz für jemanden, der nur zum Abendessen geht.
 
 # 장면 6 — DONNERSTAG, MITTERNACHT, HELENES BÜRO
 HELENE: Du hast mich vor allen angelogen.
-> 다들 앞에서 날 속였구나.
+> 모두 앞에서 날 속였구나.
 JAN: Ich habe Leon und Tobi angelogen. Und Elke und Gisela. Nicht dich. Du hast es geahnt. Du hast «Auf Vernunft» gesagt wie jemand, der nicht daran glaubt.
 > 레온이랑 토비를 속였어. 그리고 엘케랑 기젤라도. 너는 아니야. 넌 짐작했잖아. «분별을 위해»를 믿지 않는 사람처럼 말했어.
 HELENE: Warum?
@@ -252,7 +252,7 @@ JAN: Ja. Freitag gehe ich zum Abendessen. Und Samstag kündige ich. Öffentlich.
 # 장면 6-2 — DER PLAN DANACH
 MIRA: Technik. Wenn Jan drin ist, wie reden wir mit ihm?
 > 기술. 얀이 안에 있으면 어떻게 얘기해요?
-DANA: Gar nicht. Nicht über ein Telefon, das Thal kontrollieren könnte. Thal hat einen Sicherheitschef. Wenn wir Lenz' Anklageschrift richtig lesen, ist das ein Mann, der früher bei einem Dienst war. Er wird Jans Telefon prüfen. Das erste, was er tut.
+DANA: Gar nicht. Nicht über ein Telefon, das Thal kontrollieren könnte. Thal hat einen Sicherheitschef. Wenn wir Lenz' Anklageschrift richtig lesen, ist das ein Mann, der früher bei einem Dienst war. Er wird Jans Telefon prüfen. Das Erste, was er tut.
 > 아예 안 해. 탈이 통제할 수 있는 폰으로는. 탈한텐 보안 책임자가 있어. 렌츠 기소장을 제대로 읽으면, 예전에 정보기관에 있던 남자야. 얀 폰을 검사할 거야. 그게 그가 제일 먼저 할 일이지.
 JAN: Sandmann. Gregor Sandmann. Das Konferenzfoto aus Teil drei.
 > 잔트만. 그레고어 잔트만. 3부의 컨퍼런스 사진.
@@ -283,7 +283,7 @@ HELENE: Weißt du, was das Schlimmste ist, Jan? Nicht, dass du gehst. Sondern da
 JAN: Helene…
 > 헬레네…
 HELENE: Lass mich. Einmal. Ich habe in sechs Teilen nicht geweint. Nicht bei Mira, nicht bei Sweta, nicht bei dir in Brandenburg. Lass mich einmal.
-> 그냥 둬. 한 번만. 여섯 부 동안 안 울었어. 미라 때도, 스베타 때도, 브란덴부르크의 너 때도. 한 번만 그냥 둬.
+> 그냥 둬. 한 번만. 여섯 부 동안 안 울었어. 미라 때도, 스베타 때도, 브란덴부르크에서 너를 봤을 때도. 한 번만 그냥 둬.
 SWETA: …
 > …
 MIRA: Helene. Darf ich dich etwas fragen? Warum hast du Spreewerk gegründet?
@@ -350,8 +350,8 @@ TOBI: … Dit is 'n Witz. Dit muss 'n Witz sein. Helene! HELENE!
 > … 이거 농담이지. 농담이어야 해. 헬레네! 헬레네!
 HELENE: Ich habe es gelesen, Tobi. Es ist kein Witz. Jan hat gestern Abend gekündigt. Schriftlich. Bei mir.
 > 읽었어, 토비. 농담 아니야. 얀이 어젯밤 사직했어. 서면으로. 나한테.
-LEON: Aber gestern bei Elke… er hat gesagt, er geht nur zum Abendessen. Und dann kommt er zurück.
-> 근데 어제 엘케네서… 저녁 식사만 가고 돌아온다고 했잖아요.
+LEON: Aber vorgestern bei Elke… er hat gesagt, er geht nur zum Abendessen. Und dann kommt er zurück.
+> 근데 그저께 엘케네서… 저녁 식사만 가고 돌아온다고 했잖아요.
 HELENE: Er war gestern Abend beim Abendessen. In Grunewald. Und er ist nicht zurückgekommen.
 > 어제 저녁 식사에 갔어. 그루네발트에. 그리고 돌아오지 않았어.
 TOBI: Nich zurückjekommen? Wat heißt dit? Is ihm wat passiert?
@@ -367,7 +367,7 @@ LEON: Tobi. Hör auf. Lass Helene.
 TOBI: Ick hör nich uff! Der hat uns verkooft! Für 'nen Job in Grunewald!
 = Ich höre nicht auf! Der hat uns verkauft! Für einen Job in Grunewald!
 > 그만 안 해! 우릴 팔았어! 그루네발트 일자리에!
-LEON: … Oder er hat gestern Abend bei Elke etwas gemeint, was wir nicht verstanden haben. «Wenn ich irgendwann etwas tue, das du nicht verstehst.»
-> … 아니면 어제 엘케네서 우리가 이해 못 한 뭔가를 말했던 거거나. «내가 언젠가 네가 이해 못 할 일을 하면.»
+LEON: … Oder er hat vorgestern Abend bei Elke etwas gemeint, was wir nicht verstanden haben. «Wenn ich irgendwann etwas tue, das du nicht verstehst.»
+> … 아니면 그저께 엘케네서 우리가 이해 못 한 뭔가를 말했던 거거나. «내가 언젠가 네가 이해 못 할 일을 하면.»
 HELENE: Leon. Bitte. Heute nicht.
 > 레온. 제발. 오늘은 말고.

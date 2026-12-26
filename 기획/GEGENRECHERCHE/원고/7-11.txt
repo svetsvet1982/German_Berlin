@@ -95,8 +95,8 @@ SANDMANN: Ich weiß. Der, der es Ihnen hätte zeigen können, kommt heute nicht.
 > 알아요. 그걸 가르쳐 줄 수 있었던 사람은 오늘 안 오거든요.
 
 # 장면 3 — DER ENGSTE TISCH
-THAL: Setzen Sie sich, Herr Kowalczyk. Rechts von mir. Wie immer. — Der Stuhl dort bleibt leer. Ulrich hat abgesagt. Er hat sich heute Morgen eine Erkältung geholt. Beim Frühstück.
-> 앉아요, 코발치크 씨. 내 오른편. 늘 그렇듯. — 저 의자는 비워 둬요. 울리히가 못 온대요. 오늘 아침에 감기에 걸렸다나. 아침 먹다가.
+THAL: Setzen Sie sich, Herr Kowalczyk. Rechts von mir. Wie immer. — Der Stuhl dort bleibt leer. Ulrich hat abgesagt. Er hat sich gestern eine Erkältung geholt. Beim Frühstück.
+> 앉아요, 코발치크 씨. 내 오른편. 늘 그렇듯. — 저 의자는 비워 둬요. 울리히가 못 온대요. 어제 감기에 걸렸다나. 아침 먹다가.
 ALBERS: Maximilian, du klingst heute so seltsam.
 > 막시밀리안, 오늘 말투가 이상하네.
 THAL: Ich klinge wie ein Mann, der am letzten Abend des Jahres die Wahrheit sagen möchte. Henrike, Hendrik, Gregor — und Herr Kowalczyk. Wir sind unter uns.
@@ -115,8 +115,8 @@ THAL: Das heißt, Henrike, dass Herr Kowalczyk noch Journalist ist. Er hat es je
 > 그 말은, 헨리케, 코발치크 씨가 아직 기자라는 거야. 매일 저녁 그렇게 썼어. 그리고 그레고어가 매일 저녁 읽었고. 크리스마스부터.
 JAN: (zu Sandmann) Kemals Telefon.
 > (잔트만에게) 케말 전화기.
-SANDMANN: Ein Späti-Besitzer mit drei Töchtern. In Ihrer ersten Woche ist er Ihnen nachgegangen — nein, ich bin Ihnen nachgegangen. Dann bekam er eine Nachricht mit Lottozahlen. Er hat sie geöffnet. Er löscht jeden Abend. Ich lese vor dem Löschen.
-> 딸 셋 있는 슈페티 주인. 당신 첫 주에 그가 당신을 따라갔… 아니, 내가 당신을 따라갔죠. 그러고 그한테 로또 번호 메시지가 갔어요. 그가 열었고. 매일 저녁 지우죠. 난 지우기 전에 읽고.
+SANDMANN: Ein Späti-Besitzer mit drei Töchtern. In Ihrer ersten Woche bin ich Ihnen nachgegangen. Bis zu seinem Späti. Dann bekam er eine Nachricht mit Lottozahlen. Er hat sie geöffnet. Er löscht jeden Abend. Ich lese vor dem Löschen.
+> 딸 셋 있는 슈페티 주인. 당신 첫 주에 내가 당신을 따라갔죠. 그 슈페티까지. 그러고 그한테 로또 번호 메시지가 갔어요. 그가 열었고. 매일 저녁 지우죠. 난 지우기 전에 읽고.
 
 # 장면 4 — DAS GESPRÄCH IM KONJUNKTIV
 THAL: Herr Kowalczyk. Ich bin kein Unmensch. Ich mache Ihnen ein letztes Angebot. Sagen Sie uns, was Ihre Redaktion hat. Was in dem Text steht, der heute Nacht erscheinen soll. Und Sie bekommen Ihr Leben zurück.
@@ -189,7 +189,7 @@ JAN: Verbunden. Gut. Ich nehme nichts auf, was sie sagen. Ich nehme auf, was ich
 > 연결됐다. 좋아. 저들이 하는 말은 녹음 안 해. 내가 하는 말을 녹음하지. 기억 기록. 12월 31일. 22시 21분. 장소: 후베르투스 호숫가 저택 와인 저장고. 내 의사에 반해 붙잡혀 있다.
 JAN: Anwesend beim Abendessen: Dr. Maximilian Thal. Dr. Henrike Albers. Hendrik Vollmer. Gregor Sandmann. Wörtlich, soweit ich mich erinnere: …
 > 저녁 식사 참석자: 막시밀리안 탈 박사. 헨리케 알버스 박사. 헨드릭 폴머. 그레고어 잔트만. 기억나는 대로 그대로: …
-JAN: Hochladen. An den Notar. An Spreewerk. An Dana. — Zwei Prozent. Kemal, dein Schwiegervater ist schneller.
+JAN: Hochladen. An den Notar. An Spreewerk. An Dana. — Zwei Prozent. Kemal, Ihr Schwiegervater ist schneller.
 > 업로드. 공증인에게. Spreewerk에. 다나에게. — 2퍼센트. 케말, 당신 장인이 더 빠르겠다.
 
 JAN: Was ich weiß: Thal, wörtlich: «Ich habe einer freien Presse geholfen. Ja.» Auf die Frage nach eins Komma sieben Millionen. Thal, wörtlich: «Die Liste ist in deinem Safe? Nach allem, was ich dir gesagt habe?» Zu Sandmann. Auf das Wort «Liste vom Sommer».
@@ -218,8 +218,8 @@ THAL: Ich möchte, dass dieser Abend vorbei ist. Ich bin fünfundsechzig. Ich wo
 > 이 밤이 끝났으면 해요. 난 예순다섯이에요. 섣달그믐엔 친구들이랑 저녁 먹고 싶었어요. 그런데 지금 내 지하실에서 기자랑 얘기하고 있고, 가장 오랜 친구는 감기 아닌 감기에 걸렸고.
 JAN: Dann lassen Sie mich gehen.
 > 그럼 보내 주세요.
-THAL: Das entscheidet heute Abend Gregor. Ich habe ihm das Haus anvertraut. — Und Herr Kowalczyk? Ihr Vater. Siemens. Vierzig Jahre. Er wäre stolz auf Sie. Das meine ich ohne Konjunktiv.
-> 그건 오늘 밤 그레고어가 정해요. 그한테 집을 맡겼으니. — 그리고 코발치크 씨? 당신 아버지. 지멘스. 40년. 당신을 자랑스러워했을 거예요. 이건 접속법 없이 하는 말이에요.
+THAL: Das entscheidet heute Abend Gregor. Ich habe ihm das Haus anvertraut. — Und Herr Kowalczyk? Ihr Vater. Taxifahrer. Vierzig Jahre. Er wäre stolz auf Sie. Das meine ich ohne Konjunktiv.
+> 그건 오늘 밤 그레고어가 정해요. 그한테 집을 맡겼으니. — 그리고 코발치크 씨? 당신 아버지. 택시 기사. 40년. 당신을 자랑스러워했을 거예요. 이건 접속법 없이 하는 말이에요.
 JAN: (allein) Er hat sich gerade die Hände gewaschen. Im Weinkeller. — Neun Prozent.
 > (혼자) 방금 손을 씻었네. 와인 저장고에서. — 9퍼센트.
 
@@ -229,9 +229,9 @@ TOBI: (im Funk) Dana. Eene Frau kommt raus. Pelzmantel. Sie heult. Sie läuft zu
 > (무전) 다나. 여자 하나 나와. 모피 코트. 울어. 차로 뛰어가. 기사가 없어.
 DANA: Sprich sie an. Ruhig.
 > 말 걸어. 차분하게.
-TOBI: Juten Abend. Frohet Neuet. Brauchen Se 'n Taxi? Ick hab 'n Golf.
-= Guten Abend. Frohes Neues. Brauchen Sie ein Taxi? Ich habe einen Golf.
-> 안녕하세요. 새해 복 많이 받으세요. 택시 필요해요? 골프 있어요.
+TOBI: Juten Abend. Juten Rutsch. Brauchen Se 'n Taxi? Ick hab 'n Golf.
+= Guten Abend. Guten Rutsch. Brauchen Sie ein Taxi? Ich habe einen Golf.
+> 안녕하세요. 새해 잘 맞으세요. 택시 필요해요? 골프 있어요.
 ALBERS: Sie… Sie sind der Fotograf. Von Spreewerk. Der aus Teil eins.
 > 당신… 사진 기자죠. Spreewerk. 1부 때 그 사람.
 TOBI: Ertappt. Und Sie sind die mit dem Fonds. Wat is drinnen los?

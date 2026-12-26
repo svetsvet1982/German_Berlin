@@ -52,15 +52,15 @@ MIRA: Soll ich jedem Kündigenden sofort antworten? Freundlich, ohne zu drängen
 > 해지하는 사람마다 바로 답할까요? 친절하게, 몰아붙이지 않고?
 JAN: Ja, aber nur einen Satz: «Wir verstehen Ihren Zweifel. In wenigen Tagen zeigen wir Ihnen die Belege. Danke, dass Sie uns so lange vertraut haben.» Kein Streit.
 > 응, 근데 한 문장만. «의심을 이해합니다. 며칠 안에 증거를 보여 드릴게요. 그동안 믿어 주셔서 감사합니다.» 다툼 없이.
-MIRA: Tatsächlich. Zwölf Leute haben heute früh gekündigt und dann wieder abonniert, nachdem Elke in ihrem Kiez-Chat für dich eingestanden ist.
-> 실제로요. 열두 명이 오늘 아침 해지했다가, 엘케가 동네 채팅방에서 당신 편을 들고 나서 다시 가입했어요.
+MIRA: Übrigens: Zwölf Leute haben heute früh gekündigt und die Kündigung dann zurückgenommen, nachdem Elke in ihrem Kiez-Chat für dich eingestanden ist.
+> 그나저나요. 열두 명이 오늘 아침 해지했다가, 엘케가 동네 채팅방에서 당신 편을 들고 나서 해지를 철회했어요.
 JAN: Elke in einem Kiez-Chat. Das ist mehr wert als jede Pressemitteilung von uns. Ein echter Mensch, der dich kennt, schlägt jeden Algorithmus.
 > 동네 채팅방의 엘케라. 우리 어떤 보도자료보다 값져. 널 아는 진짜 사람 하나가 어떤 알고리즘도 이겨.
 
-# 장면 1 — DER ANRUF DES VORSTANDS
+# 장면 1 — DER ANRUF DES VORSITZENDEN
 WEBER: Frau Brandt, Weber hier. Der Stiftungsrat tritt heute Nachmittag zusammen. Außerordentlich. Es geht um die Lage.
 > 브란트 씨, 베버입니다. 오늘 오후에 재단 이사회가 소집돼요. 임시로. 이 상황 때문에요.
-HELENE: Guten Morgen, Herr Dr. Weber. Ich erwarte den Anruf schon. Worüber genau wollen Sie sprechen?
+HELENE: Guten Morgen, Herr Dr. Weber. Ich habe Ihren Anruf schon erwartet. Worüber genau wollen Sie sprechen?
 > 안녕하세요, 베버 박사님. 전화를 기다리고 있었어요. 정확히 무엇에 대해 얘기하려는 거죠?
 WEBER: Offen gesagt: über eine mögliche Freistellung von Herrn Kowalczyk. Vorübergehend. Bis die Sache geklärt ist.
 > 솔직히 말하면, 코발치크 씨의 직무 정지 가능성에 대해서요. 일시적으로. 이 일이 밝혀질 때까지.
@@ -81,7 +81,7 @@ HELENE: Herr Dr. Weber, eine Bitte noch. Gestern Abend standen Ihre internen Üb
 WEBER: Ich weiß. Das beunruhigt mich mehr, als ich zugeben will. Jemand aus unserem Kreis redet nach außen. Ich weiß nur noch nicht, wer.
 > 알아요. 인정하고 싶은 것보다 더 불안해요. 우리 안의 누군가가 밖에 말해요. 아직 누군지만 모를 뿐이죠.
 HELENE: Dann achten Sie heute darauf, wer in der Sitzung mitschreibt und wohin er danach schaut. Verzeihen Sie den Rat. Aber wir leben seit Wochen mit Lecks.
-> 그럼 오늘 누가 회의에서 받아 적고 그 뒤 어디를 보는지 살펴보세요. 조언을 용서하세요. 근데 우린 몇 주째 유출과 살아요.
+> 그럼 오늘 누가 회의에서 받아 적고 그 뒤 어디를 보는지 살펴보세요. 주제넘은 조언이라면 용서하세요. 근데 우린 몇 주째 유출과 살아요.
 WEBER: Der Rat ist nicht unerwünscht. Im Gegenteil. Vielleicht haben wir dasselbe Problem wie Sie, Frau Brandt. Einen Menschen, der zu viel weitergibt.
 > 그 조언은 반갑지 않은 게 아니에요. 오히려. 어쩌면 우리도 당신과 같은 문제가 있나 봐요, 브란트 씨. 너무 많이 흘리는 사람.
 HELENE: Dann sind wir Verbündete, nicht Gegner. Bis fünfzehn Uhr, Herr Dr. Weber.
@@ -90,7 +90,7 @@ HELENE: Dann sind wir Verbündete, nicht Gegner. Bis fünfzehn Uhr, Herr Dr. Web
 # 장면 2 — SOLL JAN HINGEHEN?
 JAN: Ich gehe mit. Natürlich gehe ich mit. Sie reden über mich. Ich will dabei sein.
 > 나도 가요. 당연히 가요. 날 두고 얘기하잖아요. 그 자리에 있고 싶어요.
-KATRIN: Überleg es dir. Als dein Anwältin rate ich: Wenn du emotional wirst, nützt es dir nicht. Der Rat sucht einen ruhigen Mann, keinen gekränkten.
+KATRIN: Überleg es dir. Als deine Anwältin rate ich: Wenn du emotional wirst, nützt es dir nicht. Der Rat sucht einen ruhigen Mann, keinen gekränkten.
 > 다시 생각해 봐. 네 변호사로서 조언할게. 네가 감정적으로 굴면 도움이 안 돼. 이사회는 차분한 사람을 찾지 상처받은 사람을 찾는 게 아니야.
 JAN: Ich bin gekränkt, Katrin. Soll ich das verstecken? Ist das nicht auch eine Lüge?
 > 난 상처받았어, 카트린. 그걸 숨겨? 그것도 거짓말 아니야?
@@ -134,8 +134,8 @@ SWETA: Und wenn jemand dich provoziert, Jan — und einer wird es versuchen — 
 # 장면 3 — WAS WIR MITNEHMEN
 MIRA: Ich habe eine erste Analyse. Noch nicht fertig, aber genug für heute. Drei Punkte, die kein Zweifler widerlegen kann.
 > 첫 분석이 있어요. 아직 완성은 아닌데, 오늘 쓸 만큼은요. 어떤 의심자도 반박 못 할 세 가지.
-HELENE: Zeig sie. Kurz. Der Rat sind keine Techniker. Es muss jeder verstehen.
-> 보여 줘. 짧게. 이사회는 기술자가 아니에요. 누구나 이해해야 해요.
+HELENE: Zeig sie. Kurz. Im Rat sitzen keine Techniker. Es muss jeder verstehen.
+> 보여 줘요. 짧게. 이사회엔 기술자가 없어요. 누구나 이해해야 해요.
 MIRA: Erstens: Das Video hat Bildfehler an Jans Kiefer, sichtbar in Zeitlupe. Zweitens: Die Lippen passen an vier Stellen nicht zum Ton.
 > 첫째, 영상에 얀 턱 부분 화면 오류가 있어요, 슬로우모션에서 보이죠. 둘째, 입술이 네 군데서 소리와 안 맞아요.
 JAN: Und drittens?
@@ -208,8 +208,8 @@ WEBER: Das wissen wir. Der Bericht ist sauber. Aber die Öffentlichkeit liest ke
 > 알아요. 보고서는 깨끗해요. 근데 대중은 투명성 보고서를 안 읽어요. 영상을 보죠.
 JAN: Dann ist das unsere gemeinsame Aufgabe: aus dem, was die Öffentlichkeit sieht, wieder etwas Wahres zu machen. Nicht, indem wir uns verstecken.
 > 그럼 그게 우리 공동 과제예요. 대중이 보는 것으로부터 다시 참된 걸 만드는 것. 우리가 숨어서가 아니라.
-FRANKE: Herr Kowalczyk, ich bin nicht Ihr Feind. Ich habe Angst um die Stiftung. Dreißig Jahre Arbeit. Hunderte Menschen, die uns vertrauen.
-> 코발치크 씨, 전 당신 적이 아니에요. 재단이 걱정될 뿐이에요. 30년의 작업. 우릴 믿는 수백 명.
+FRANKE: Herr Kowalczyk, ich bin nicht Ihr Feind. Ich habe Angst um die Stiftung. Jahrelange Arbeit. Hunderte Menschen, die uns vertrauen.
+> 코발치크 씨, 전 당신 적이 아니에요. 재단이 걱정될 뿐이에요. 수년의 작업. 우릴 믿는 수백 명.
 JAN: Ich weiß, Herr Franke. Und ich respektiere Ihre Angst. Ich habe dieselbe. Aber Angst ist ein schlechter Ratgeber in genau dem Moment, in dem jemand will, dass wir Angst haben.
 > 알아요, 프랑케 씨. 그리고 당신의 두려움을 존중해요. 저도 같은 두려움이 있어요. 근데 두려움은 누군가 우리가 두려워하길 바로 바라는 그 순간에 나쁜 조언자예요.
 FRANKE: Was meinen Sie damit?
@@ -235,7 +235,7 @@ WEBER: Das ist ein starker Gedanke. Sie meinen, unsere Entscheidung ist Teil des
 
 # 장면 6 — DIE WENDE
 HELENE: Genau das meint er. Und jetzt zeige ich Ihnen, warum Sie dem Video nicht glauben müssen. Mira, das Standbild bitte.
-> 바로 그거예요. 그리고 이제 왜 그 영상을 안 믿어도 되는지 보여 드릴게요. 미라, 정지 화면 부탁해.
+> 바로 그거예요. 그리고 이제 왜 그 영상을 안 믿어도 되는지 보여 드릴게요. 미라, 정지 화면 부탁해요.
 MIRA: Hier. Das ist ein Einzelbild aus dem Video. Sehen Sie das Fenster hinter Jan? Das Licht fällt von links. Aber Jans Schatten fällt auch nach links.
 > 여기요. 영상의 한 장면이에요. 얀 뒤 창문 보이세요? 빛이 왼쪽에서 들어와요. 근데 얀 그림자도 왼쪽으로 져요.
 WEBER: Das… das ist unmöglich. Wenn das Licht von links kommt, muss der Schatten nach rechts fallen.
@@ -248,7 +248,7 @@ WEBER: Zeigen Sie mir noch die Lippen, Frau Aydın. Sie sagten, sie passen an vi
 > 입술도 보여 주세요, 아이든 씨. 네 군데서 안 맞는다고 했죠.
 MIRA: Hier, in Zeitlupe. Beim Wort «Moskau» sind die Lippen schon geschlossen, aber der Ton läuft noch. Ein halber Takt Versatz. Das macht kein echter Mund.
 > 여기, 슬로우모션으로. «모스크바»라는 단어에서 입술은 이미 닫혔는데 소리는 아직 나와요. 반 박자 어긋나요. 진짜 입은 안 그래요.
-WEBER: Ich sehe es. Erst wenn man es weiß, aber dann sieht man es deutlich.
+WEBER: Ich sehe es. Man sieht es erst, wenn man es weiß. Aber dann deutlich.
 > 보여요. 알고 나서야 보이지만, 그러면 똑똑히 보이네요.
 MIRA: Genau das ist der Punkt, Herr Dr. Weber. Deshalb funktioniert der Fake: Niemand schaut so genau. Man hört «Moskau», man sieht Jans Gesicht, man glaubt.
 > 바로 그게 핵심이에요, 베버 박사님. 그래서 가짜가 먹혀요. 아무도 그렇게 자세히 안 봐요. «모스크바»를 듣고, 얀 얼굴을 보고, 믿죠.
@@ -268,18 +268,18 @@ FRANKE: Ich… ziehe meinen Vorschlag zurück. Herr Kowalczyk, verzeihen Sie. Ic
 > 전… 제 제안을 철회합니다. 코발치크 씨, 용서하세요. 지키려다 하마터면 파괴할 뻔했네요.
 JAN: Es gibt nichts zu verzeihen, Herr Franke. Sie haben gefragt, statt zu urteilen. Das ist genau das, was uns von denen unterscheidet, die das Video gemacht haben.
 > 용서할 건 없어요, 프랑케 씨. 당신은 판단하는 대신 물었어요. 그게 바로 우릴 그 영상을 만든 자들과 구별하는 거예요.
-WEBER: Dann halten wir fest: Der Stiftungsrat stellt sich hinter Herrn Kowalczyk. Keine Freistellung. Stattdessen eine öffentliche Erklärung des Vorstands.
+WEBER: Dann halten wir fest: Der Stiftungsrat stellt sich hinter Herrn Kowalczyk. Keine Freistellung. Stattdessen eine öffentliche Erklärung des Stiftungsrats.
 > 그럼 확정하죠. 재단 이사회는 코발치크 씨를 지지합니다. 직무 정지 없음. 대신 이사회의 공개 성명.
 HELENE: Eine öffentliche Erklärung? Das ist mehr, als ich erhofft hatte.
 > 공개 성명이요? 제가 바란 것보다 많네요.
 WEBER: Wenn wir schon entscheiden, dann richtig. Ein stilles Nein zur Freistellung schützt niemanden. Ein lautes Ja zu Herrn Kowalczyk schon.
 > 이왕 결정하는 거면 제대로요. 조용한 직무정지 거부는 아무도 못 지켜요. 코발치크 씨에 대한 큰 소리의 지지는 지키고요.
-FRANKE: Ich schreibe die Erklärung. Wenn Sie erlauben. Ich habe heute beinahe einen Fehler gemacht. Lassen Sie mich den Gegenteil-Weg mit derselben Energie gehen.
+FRANKE: Ich schreibe die Erklärung. Wenn Sie erlauben. Ich habe heute beinahe einen Fehler gemacht. Lassen Sie mich jetzt mit derselben Energie den umgekehrten Weg gehen.
 > 제가 성명을 쓸게요. 허락하시면. 전 오늘 하마터면 실수할 뻔했어요. 같은 에너지로 반대 방향을 가게 해 주세요.
 JAN: Gerade Sie, Herr Franke. Ein Zweifler, der überzeugt wurde, ist glaubwürdiger als jeder, der von Anfang an überzeugt war. Schreiben Sie sie.
 > 바로 당신이요, 프랑케 씨. 설득당한 의심자가 처음부터 확신한 누구보다 더 믿음직해요. 당신이 쓰세요.
 FRANKE: Danke für das Vertrauen. Nach dem, was ich vorgeschlagen habe, hätte ich es nicht erwartet.
-> 신뢰해 줘서 고마워요. 제가 제안한 걸 생각하면 기대 못 했는데요.
+> 신뢰해 주셔서 감사해요. 제가 제안한 걸 생각하면 기대 못 했는데요.
 HELENE: Vertrauen, das man nach einem Fehler gibt, ist das stärkste. Weil es eine Entscheidung ist, keine Gewohnheit. Willkommen auf unserer Seite, Herr Franke.
 > 실수 뒤에 주는 신뢰가 가장 강해요. 습관이 아니라 결정이니까요. 우리 편에 오신 걸 환영해요, 프랑케 씨.
 
@@ -292,20 +292,20 @@ HELENE: Und weißt du, was mich am meisten erleichtert? Nicht, dass sie dich beh
 > 그리고 날 제일 안심시킨 게 뭔지 알아요? 당신을 붙잡은 게 아니라. 어떻게 결정했는지예요. 뜬 눈으로, 두려움에서가 아니라.
 JAN: Ja. Ein Rat, der aus Angst entscheidet, hätte uns beim nächsten Mal wieder im Stich gelassen. Dieser Rat hat gelernt, dem Fake zu misstrauen. Das ist dauerhaft.
 > 응. 두려움으로 결정하는 이사회는 다음번에 또 우릴 저버렸을 거야. 이 이사회는 가짜를 의심하는 법을 배웠어. 그건 오래가지.
-MIRA: Und, kleine gute Nachricht: Seit der Sitzung sind vierzig Mitglieder zurückgekommen. Jemand hat gepostet, der Vorstand stehe hinter dir. Das wirkt.
+MIRA: Und, kleine gute Nachricht: Seit der Sitzung sind vierzig Mitglieder zurückgekommen. Jemand hat gepostet, der Stiftungsrat stehe hinter dir. Das wirkt.
 > 그리고 작은 좋은 소식. 회의 이후로 회원 40명이 돌아왔어요. 누가 이사회가 당신 편이라고 올렸어요. 효과가 있어요.
 JAN: Vierzig von dreihundert. Ein Anfang. Vertrauen geht schnell und kommt langsam. Aber es kommt. Das ist der Unterschied zu einer Lüge.
 > 300명 중 40명. 시작이야. 신뢰는 빨리 가고 천천히 와. 근데 오긴 해. 그게 거짓말과의 차이야.
-SWETA: Darf ich etwas Bitteres sagen? Vierzig kommen zurück, weil ein Mensch, der Vorstand, für dich einsteht. Nicht wegen unserer Technik. Menschen überzeugen Menschen.
-> 쓴 얘기 하나 해도 돼요? 40명이 돌아온 건 사람이, 이사회가 당신 편을 들어서예요. 우리 기술 때문이 아니라. 사람이 사람을 설득해요.
+SWETA: Darf ich etwas Bitteres sagen? Vierzig kommen zurück, weil Menschen für dich einstehen — der Stiftungsrat. Nicht wegen unserer Technik. Menschen überzeugen Menschen.
+> 쓴 얘기 하나 해도 돼요? 40명이 돌아온 건 사람들이, 이사회가 당신 편을 들어서예요. 우리 기술 때문이 아니라. 사람이 사람을 설득해요.
 JAN: Das ist nicht bitter, Sweta. Das ist die wichtigste Lektion des Tages. Beweise überzeugen den Kopf. Aber ein Mensch, der einsteht, überzeugt das Herz.
 > 쓰지 않아, 스베타. 그게 오늘의 가장 중요한 교훈이야. 증거는 머리를 설득해. 근데 편들어 주는 사람이 가슴을 설득하지.
-HELENE: Und beides brauchen wir morgen. Denn morgen kommen die gefälschten Mails. Also, an die Arbeit. Keiner geht heute früh.
-> 그리고 내일 둘 다 필요해요. 내일 가짜 메일이 오니까요. 자, 일하러. 오늘은 아무도 일찍 안 가요.
-MIRA: Jan, während der Sitzung ist etwas passiert. Schau. Jemand hat ein zweites Video angekündigt. «Teil zwei kommt morgen.»
-> 얀, 회의 중에 뭔가 생겼어요. 봐요. 누가 두 번째 영상을 예고했어요. «2편이 내일 나온다.»
-JAN: Ein zweites. Natürlich. Sie wissen, dass das erste zu wackeln beginnt. Also legen sie nach. Was ist angekündigt?
-> 두 번째. 당연하지. 그들은 첫 번째가 흔들리기 시작한 걸 알아. 그러니 더 쏟아붓지. 뭐가 예고됐어?
+HELENE: Und beides brauchen wir morgen. Wer weiß, was als Nächstes kommt. Also, an die Arbeit. Keiner geht heute früh.
+> 그리고 내일 둘 다 필요해요. 다음에 뭐가 올지 누가 알아요. 자, 일하러. 오늘은 아무도 일찍 안 가요.
+MIRA: Jan, während der Sitzung ist etwas passiert. Schau. Jemand hat einen zweiten Teil angekündigt. «Teil zwei kommt morgen.»
+> 얀, 회의 중에 뭔가 생겼어요. 봐요. 누가 2편을 예고했어요. «2편이 내일 나온다.»
+JAN: Ein zweiter Teil. Natürlich. Sie wissen, dass das erste zu wackeln beginnt. Also legen sie nach. Was ist angekündigt?
+> 2편. 당연하지. 그들은 첫 번째가 흔들리기 시작한 걸 알아. 그러니 더 쏟아붓지. 뭐가 예고됐어?
 MIRA: «Jan Kowalczyk — die Dokumente.» Angeblich geleakte Mails, die zeigen, dass du Geld empfängst. Ab morgen früh.
 > «얀 코발치크 — 그 문서들.» 당신이 돈을 받는다는 걸 보여 준다는 유출 메일이래요. 내일 아침부터.
 SWETA: Interessant. Sie wechseln von Video zu Dokumenten. Das heißt, der Video-Trick ist verbrannt. Wir haben sie zum Umdenken gezwungen. Das ist ein gutes Zeichen.

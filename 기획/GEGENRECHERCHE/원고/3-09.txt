@@ -11,14 +11,16 @@
 @cast SWETA | 스베타 모로소바 (42) · 기자
 @cast KATRIN | 카트린 볼니 박사 (52) · 변호사
 @cast LEON | 레온 피셔 (24) · 기자
+@cast WACHLEITER | Skyward 경비 책임자
+@cast KASPER | 루벤 카스퍼 (41) · Thal & Partner 주니어 파트너
 @note ※ 이 화는 '증거를 찍지 말라는 약속'과 '증거' 사이의 윤리 긴장을 다룹니다. 토비는 개인 집·기술 세부는 안 찍는다는 규칙을 받았지만, '라벨 바꿔치기'라는 사기 정황은 기술이 아니라 '속임수'입니다. 그 경계에서 그는 사진 한 장을 찍고, CCTV에 잡힙니다. 등장 인물과 회사는 가상입니다.
 @note ※ 표현 초점: Umetikettierung · Herkunft · Zulieferer · Exportkontrolle · Dual Use · Beweis · CCTV · Gewissensentscheidung
-@next 3부 10화 — «Roloffs Absturz»(롤로프의 추락) — 제보자 롤로프의 회사가 돌연 세무조사와 대출 회수를 맞는다. 보복인가 우연인가. 취재원이 무너지면 기사도 무너진다.
+@next 3부 10화 — «Roloffs Absturz»(롤로프의 추락) — 제보자 롤로프의 회사에 세무조사에 이어 은행의 대출 회수 통보가 날아든다. 보복인가 우연인가. 취재원이 무너지면 기사도 무너진다.
 
 # 콜드 오픈 — DRITTE NACHT
-TOBI: Marek? Du bist ooch wieder Nachtschicht?
-= Marek? Du bist auch wieder Nachtschicht?
-> 마레크? 당신도 또 야간이야?
+TOBI: Marek? Haste ooch wieder Nachtschicht?
+= Marek? Hast du auch wieder Nachtschicht?
+> 마레크? 너도 또 야간이야?
 MAREK: Immer Nachtschicht. Tag ist für andere. Nacht ist für uns. Die Billigen.
 > 늘 야간. 낮은 다른 사람들 거야. 밤은 우리 거고. 싼 사람들.
 TOBI: Die Billigen. Jenau. Kaffee?
@@ -49,7 +51,7 @@ MAREK: Drei Monate. Lang genug, um zu sehen. Kurz genug, um noch Angst zu haben.
 TOBI: Wovor hast du Angst?
 = Wovor hast du Angst?
 > 뭐가 무서워?
-MAREK: Vor allem. Vor dem Job verlieren. Vor dem Aufenthalt. Meine Papiere sind… kompliziert.
+MAREK: Vor allem. Den Job verlieren. Den Aufenthalt verlieren. Meine Papiere sind… kompliziert.
 > 전부 다. 일자리 잃는 거. 체류 자격. 내 서류가… 복잡해.
 TOBI: Und trotzdem sagst du «nicht gut hier». Immer wieder.
 = Und trotzdem sagst du «nicht gut hier». Immer wieder.
@@ -101,8 +103,8 @@ TOBI: Und die Bundeswehr merkt det nich?
 > 연방군은 그걸 모르나?
 MAREK: Die Bundeswehr sieht, was man ihr zeigt. Eine Vorführung. Eine schöne Halle. Einen jungen Helden. Niemand zieht Aufkleber ab.
 > 연방군은 보여 주는 걸 봐. 시연. 멋진 공장. 젊은 영웅. 아무도 스티커를 떼지 않아.
-TOBI: Außer eener, der die Wahrheit stärker findet als die Angst.
-= Außer einer, der die Wahrheit stärker findet als die Angst.
+TOBI: Außer eenem, der die Wahrheit stärker findet als die Angst.
+= Außer einem, der die Wahrheit stärker findet als die Angst.
 > 진실을 두려움보다 강하게 여기는 한 사람만 빼고.
 MAREK: Vielleicht. Vielleicht bin ich dumm. Ein dummer, ehrlicher Pole.
 > 어쩌면. 어쩌면 난 멍청해. 멍청하고 정직한 폴란드인.
@@ -283,7 +285,7 @@ TOBI: Und jetzt den Aufkleber wieder andrücken. Als wäre nischt jewesen.
 > 이제 스티커를 다시 눌러 붙여. 아무 일도 없었던 것처럼.
 MAREK: Fertig? Dann geh weiter. Normal. Dein Rundgang.
 > 끝났어? 그럼 계속 가. 평소처럼. 네 순찰.
-TOBI: Jan. Ick hab et. Eh Bild. Zwee Aufkleber. Und die Kamera hat zur Tür jezeigt. Ick jloob, se hat mich nich.
+TOBI: Jan. Ick hab et. Een Bild. Zwee Aufkleber. Und die Kamera hat zur Tür jezeigt. Ick jloob, se hat mich nich.
 = Jan. Ich habe es. Ein Bild. Zwei Aufkleber. Und die Kamera hat zur Tür gezeigt. Ich glaube, sie hat mich nicht.
 > 얀. 찍었어. 한 장. 스티커 두 개. 그리고 카메라는 문 쪽을 봤어. 날 안 잡은 것 같아.
 JAN: «Ich glaube.» Tobi, komm raus. Jetzt. Deine Schicht ist fast um. Geh normal, aber geh.
@@ -299,7 +301,7 @@ TOBI: Wenn ihr vorher fragt, wissen se, det jemand drin war. Und dann suchen se 
 JAN: Das ist das Problem. Timing. Zu früh fragen, und wir verraten dich und Marek. Zu spät, und die Drohnen sind weg.
 > 그게 문제야. 타이밍. 너무 일찍 물으면 너랑 마레크를 팔고. 너무 늦으면 드론은 사라져.
 MIRA: Deshalb brauchen wir einen zweiten Beweis. Einen, der nicht aus der Halle kommt. Zolldaten. Damit die Frage nicht auf dich zeigt.
-> 그래서 두 번째 증거가 필요해요. 공장에서 나온 게 아닌. 통관 데이터. 질문이 당신을 가리키지 않게.
+> 그래서 두 번째 증거가 필요해요. 공장에서 나온 게 아닌. 통관 데이터. 질문이 토비랑 마레크를 가리키지 않게.
 JAN: Mira hat recht. Erst der zweite Beweis, dann die Frage. Das schützt die Quellen.
 > 미라 말이 맞아. 먼저 두 번째 증거, 그다음에 질문. 그게 취재원을 지켜.
 TOBI: Ick jeh. Noch 'ne halbe Stunde, dann Schichtwechsel. Dann bin ick draußen.
@@ -381,8 +383,8 @@ WACHLEITER: Führungszeugnis, Personalausweis, und ein kurzes Gespräch. Mit ein
 TOBI: Jan. Hörst du mit? Kasper is hier. Er will mich «überprüfen».
 = Jan. Hörst du mit? Kasper ist hier. Er will mich «überprüfen».
 > 얀. 듣고 있어? 카스퍼가 여기 있어. 날 «심사»하겠대.
-JAN: Kasper. Der Mann, der mich gestern gesehen hat. Als Koval. Tobi, geh da nicht rein. Erfinde eine Ausrede.
-> 카스퍼. 어제 날 본 사람. 코발로. 토비, 거기 들어가지 마. 핑계를 대.
+JAN: Kasper. Der Mann, der mich neulich gesehen hat. Als Koval. Tobi, geh da nicht rein. Erfinde eine Ausrede.
+> 카스퍼. 얼마 전에 날 본 사람. 코발로. 토비, 거기 들어가지 마. 핑계를 대.
 TOBI: Zu spät, Jan. Er kommt schon auf mich zu. Und er lächelt.
 = Zu spät, Jan. Er kommt schon auf mich zu. Und er lächelt.
 > 늦었어, 얀. 벌써 나한테 오고 있어. 그리고 웃고 있어.

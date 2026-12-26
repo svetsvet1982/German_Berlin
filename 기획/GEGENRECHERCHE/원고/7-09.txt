@@ -2,7 +2,7 @@
 @ep 9
 @title Das Ohr im Stiftungsrat
 @sub 이사회의 귀 · 다섯 명의 후보
-@info 대사 150턴 · 난이도 C1 · 배경: 2028년 12월 29~30일, Spreewerk 편집국의 '벽', 재단 사무국, 모아비트 구치소 면회실, Thal & Partner 사무실, 케말의 슈페티, 엘케네 선술집
+@info 대사 150턴 · 난이도 C1 · 배경: 2028년 12월 29일(금), Spreewerk 편집국의 '벽', 재단 사무국, 모아비트 구치소 면회실, Thal & Partner 사무실, 케말의 슈페티, 엘케네 선술집
 @cast HELENE | 헬레네 브란트 (59) · 편집장
 @cast MIRA | 미라 아이든 (31) · 데이터 기자
 @cast SWETA | 스베타 모로소바 (42) · 기자
@@ -48,8 +48,8 @@ MIRA: Ich auch. Deshalb hänge ich jeden Zettel zweimal auf. Einmal, wenn ich ih
 > 저도요. 그래서 쪽지마다 두 번 붙여요. 한 번은 찾았을 때. 한 번은 검증했을 때.
 
 # 장면 1 — DIE ERSTE SPUR: PATRICK
-PATRICK: Sweta Morosowa. Sie haben mich vor zwei Jahren in Ihrer Redaktion erwischt. Jetzt besuchen Sie mich in Moabit. Bringen Sie mir wenigstens Zigaretten?
-> 스베타 모로소바. 2년 전에 편집국에서 날 잡았죠. 이제 모아비트로 면회 오고. 담배라도 가져왔어요?
+PATRICK: Sweta Morosowa. Sie haben mich im Frühjahr in Ihrer Redaktion erwischt. Jetzt besuchen Sie mich in Moabit. Bringen Sie mir wenigstens Zigaretten?
+> 스베타 모로소바. 봄에 편집국에서 날 잡았죠. 이제 모아비트로 면회 오고. 담배라도 가져왔어요?
 SWETA: Ich habe Ihnen eine Frage mitgebracht. Wer hat Sie damals Helene empfohlen?
 > 질문을 가져왔어요. 그때 누가 당신을 헬레네한테 추천했어요?
 PATRICK: Das steht in meiner Aussage. Bei der Bundesanwaltschaft.
@@ -124,14 +124,14 @@ KALINOWSKI: Frau Brandt. Persönlich. Weil ich ihr bei der Steuererklärung der 
 > 브란트 씨요. 직접. 재단 세무 신고를 도와줬거든요. 무료로. 그분한테 물어봐요.
 MIRA: Das werde ich nicht müssen. Aber danke.
 > 그럴 필요는 없을 거예요. 그래도 감사합니다.
-SWETA: (später) Bordkarte geprüft. Abflug einundzwanzig Uhr achtundfünfzig. Er saß im Flugzeug, als der Blog veröffentlicht hat. Kalinowski fällt von der Wand. Franke und Vossberg waren bis zum Ende im Raum, Telefone im Korb. Fallen auch.
+SWETA: (später) Bordkarte geprüft. Abflug einundzwanzig Uhr achtundfünfzig. Er saß im Flugzeug, als der Blogpost erschien. Kalinowski fällt von der Wand. Franke und Vossberg waren bis zum Ende im Raum, Telefone im Korb. Fallen auch.
 > (나중에) 탑승권 확인. 출발 21시 58분. 블로그 올라올 때 비행기에 앉아 있었어요. 칼리노프스키는 벽에서 떨어져요. 프랑케랑 포스베르크는 끝까지 방에 있었고 전화기는 바구니에. 그 둘도 떨어지고.
 
 # 장면 3 — JAN AN DER TÜR VON THAL
 THAL: Herr Kowalczyk. Kommen Sie. Sie sehen nachdenklich aus. Gregor sagt, Sie waren auf dem Friedhof.
 > 코발치크 씨. 들어와요. 생각이 많아 보이네요. 그레고어 말로는 묘지에 갔었다고.
-JAN: Bei meinem Vater. Er hat bei Siemens gearbeitet. Vierzig Jahre. Er hat nie an einem Tisch wie Ihrem gesessen.
-> 아버지한테요. 지멘스에서 일했어요. 40년. 당신 식탁 같은 데엔 앉아 본 적이 없죠.
+JAN: Bei meinem Vater. Er war Taxifahrer. Vierzig Jahre. Er hat nie an einem Tisch wie Ihrem gesessen.
+> 아버지한테요. 택시 기사였어요. 40년. 당신 식탁 같은 데엔 앉아 본 적이 없죠.
 THAL: Und Sie bedauern, dass Sie jetzt an einem sitzen?
 > 그리고 당신은 지금 그런 데 앉은 걸 후회하나요?
 JAN: Ich frage mich, was er sagen würde.
@@ -175,8 +175,8 @@ HELENE: Vierhunderttausend von einer Bürgerstiftung. Dreihunderttausend aus Kle
 > 시민 재단에서 40만. 소액 후원으로 30만. 그리고 익명 출연자한테서 170만. 공증인을 통해서. 울리히가 중개했어. 이렇게 말했지: «언론 자유를 믿고 이름은 밝히고 싶지 않은 오랜 친구야.»
 MIRA: Der Notar hat das Geld von einem Treuhandkonto überwiesen. Bankhaus Albrecht und Söhne. Dieselbe Bank wie im Cum-Cum-Fonds.
 > 공증인은 신탁 계좌에서 돈을 이체했어요. 알브레히트 운트 죄네 은행. 쿰쿰 펀드랑 같은 은행.
-SWETA: Und Jan hat am ersten Freitag gehört: Die Ausgleichszahlungen gehen jetzt an die Stiftung Spreewerk.
-> 그리고 얀은 첫 금요일에 들었죠: 정산금이 이제 Spreewerk 재단으로 간다고.
+SWETA: Und Jan hat am zweiten Freitag gehört: Die Ausgleichszahlungen gehen jetzt an die Stiftung Spreewerk.
+> 그리고 얀은 두 번째 금요일에 들었죠: 정산금이 이제 Spreewerk 재단으로 간다고.
 KATRIN: Und jetzt die Satzung. Paragraf sieben. Lies vor, Mira.
 > 그리고 이제 정관. 7조. 읽어 봐, 미라.
 MIRA: «Der Stifter, der mehr als die Hälfte des Stiftungskapitals einbringt, hat das Recht, ein Mitglied des Stiftungsrats auf Lebenszeit zu benennen.» Benannt wurde: Prof. Dr. Ulrich Seidel.
@@ -193,11 +193,11 @@ MIRA: Nein. Aber Thal hat Jan gesagt, er habe Spreewerk «mitfinanziert». «Sei
 > 몰라요. 근데 탈이 얀한테 Spreewerk를 «함께 돈 댔다»고 했어요. «7년째.» 그리고 카스퍼가 복도 사진을 보여 줬죠. 언론 자유 갈라. 7년 전. 탈과 나비넥타이 맨 남자.
 
 # 장면 4-2 — WER IHR DIE REGEL BEIGEBRACHT HAT
-SWETA: Helene, wie haben Sie Seidel kennengelernt?
+SWETA: Helene, wie hast du Seidel kennengelernt?
 > 헬레네, 자이델은 어떻게 알게 됐어요?
 HELENE: 1996. Ich war dreiundzwanzig. Volontärin bei einer Tageszeitung, die es nicht mehr gibt. Er hat ein Seminar für junge Journalisten gegeben. Über Ethik.
 > 1996년. 스물셋이었어. 지금은 없어진 일간지 수습기자였지. 그가 젊은 기자들을 위한 세미나를 했어. 윤리에 관한.
-SWETA: Was hat er Ihnen beigebracht?
+SWETA: Was hat er dir beigebracht?
 > 뭘 가르쳐 줬어요?
 HELENE: Am ersten Tag hat er an die Tafel geschrieben: «Was wir wissen. Was wir nicht wissen.» Zwei Spalten. Er hat gesagt: «Wer die zweite Spalte leer lässt, lügt. Auch wenn alles in der ersten stimmt.»
 > 첫날 칠판에 이렇게 썼어: «우리가 아는 것. 우리가 모르는 것.» 두 칸. 그리고 말했지: «두 번째 칸을 비워 두는 사람은 거짓말하는 거다. 첫 번째 칸이 다 맞아도.»
@@ -209,7 +209,7 @@ SWETA: Dann ist die Regel trotzdem richtig. Auch wenn der Lehrer falsch war.
 > 그럼 규칙은 그래도 옳아요. 선생이 틀렸어도.
 HELENE: Das weiß ich, Sweta. Aber ich weiß nicht, ob ich es fühlen kann. Morgen.
 > 알아, 스베타. 근데 그걸 느낄 수 있을지 모르겠어. 내일.
-SWETA: Morgen müssen Sie nichts fühlen. Morgen müssen Sie nur fragen. Fühlen können Sie danach. Ich sitze im Café gegenüber. Mit einer Zeitung, die ich nicht lese.
+SWETA: Morgen musst du nichts fühlen. Morgen musst du nur fragen. Fühlen kannst du danach. Ich sitze im Café gegenüber. Mit einer Zeitung, die ich nicht lese.
 > 내일은 아무것도 안 느껴도 돼요. 묻기만 하면 돼요. 느끼는 건 그다음에 해요. 전 맞은편 카페에 앉아 있을게요. 안 읽는 신문 들고.
 HELENE: Welche Zeitung?
 > 무슨 신문?
@@ -255,7 +255,7 @@ TOBI: Wenn der Idiot an Silvester in die Villa jeht, steh ick davor. Im Golf. Wi
 = Wenn der Idiot an Silvester in die Villa geht, stehe ich davor. Im Golf. Wie in Teil sechs. Nur ohne Füchse.
 > 그 바보가 섣달그믐에 저택에 가면 난 그 앞에 있을 거야. 골프 타고. 6부 때처럼. 여우만 빼고.
 DANA: Du stehst nicht davor. Du stehst dreihundert Meter weiter. Am Ufer. Mit einer Kamera und Feuerwerk um dich herum. Niemand fällt auf, der an Silvester fotografiert.
-> 그 앞엔 안 돼요. 300미터 떨어진 데. 호숫가에. 카메라 들고, 주변에 불꽃놀이 하는 사람들 사이에. 섣달그믐에 사진 찍는 사람은 아무도 눈에 안 띄어요.
+> 그 앞엔 안 돼. 300미터 떨어진 데. 호숫가에. 카메라 들고, 주변에 불꽃놀이 하는 사람들 사이에. 섣달그믐에 사진 찍는 사람은 아무도 눈에 안 띄어.
 LEON: Und ich?
 > 그럼 저는요?
 HELENE: Du bist in der Redaktion. Mit Mira. Und dem Text. Wenn Jan um Mitternacht rauskommt, geht er um null Uhr fünfzehn online. Wenn nicht, auch.
@@ -270,25 +270,25 @@ TOBI: Und wenn er nich rauskommt?
 = Und wenn er nicht rauskommt?
 > 그럼 걔가 안 나오면?
 DANA: Dann komme ich rein. Mit zwölf Kollegen. Und dann darfst du ihn schlagen. Auf die Schulter.
-> 그럼 내가 들어가요. 동료 열두 명이랑. 그다음엔 걔 쳐도 돼요. 어깨를.
+> 그럼 내가 들어가. 동료 열두 명이랑. 그다음엔 걔 쳐도 돼. 어깨를.
 
 # 장면 6 — KEMALS SPÄTI
 JAN: Dana. Ich bleibe bis Silvester. Ich gehe zu dem Essen.
-> 다나. 섣달그믐까지 있을게요. 그 저녁 식사에 갈 거예요.
+> 다나. 섣달그믐까지 있을게. 그 저녁 식사에 갈 거야.
 DANA: Nein. Sandmann weiß, dass sein Safe offen war. Kasper ist krankgemeldet. Und Thal lädt dich an den engsten Tisch ein. Das ist kein Abendessen. Das ist ein Verhör mit Dessert.
-> 안 돼요. 잔트만은 금고가 열렸던 걸 알아요. 카스퍼는 병가고. 그리고 탈은 당신을 가장 가까운 식탁에 초대해요. 그건 저녁 식사가 아니에요. 디저트 딸린 심문이죠.
+> 안 돼. 잔트만은 금고가 열렸던 걸 알아. 카스퍼는 병가고. 그리고 탈은 널 가장 가까운 식탁에 초대해. 그건 저녁 식사가 아니야. 디저트 딸린 심문이지.
 JAN: Und genau deshalb gehe ich. Thal sagt nie etwas schriftlich. Aber an diesem Tisch werden Vollmer, Albers und der Mann mit der Fliege sitzen. Wenn Thal sich dort sicher fühlt, redet er. Ich höre zu. Mehr nicht.
-> 그래서 가는 거예요. 탈은 절대 글로 안 남겨요. 근데 그 식탁엔 폴머, 알버스, 그리고 나비넥타이 맨 남자가 앉을 거예요. 탈이 거기서 안전하다고 느끼면 말해요. 난 들어요. 그 이상은 안 해요.
+> 그래서 가는 거야. 탈은 절대 글로 안 남겨. 근데 그 식탁엔 폴머, 알버스, 그리고 나비넥타이 맨 남자가 앉을 거야. 탈이 거기서 안전하다고 느끼면 말해. 난 들어. 그 이상은 안 해.
 DANA: Und wenn er dich enttarnt?
-> 그가 당신 정체를 밝히면요?
+> 그가 네 정체를 밝히면?
 JAN: Dann sagt er es mir ins Gesicht. Und das ist auch eine Aussage.
-> 그럼 내 면전에서 말하겠죠. 그것도 진술이에요.
+> 그럼 내 면전에서 말하겠지. 그것도 진술이야.
 DANA: Jan. Wir haben einen Ordner, eine Zielliste und einen Prokuristen, der aussagt. Wir brauchen dich nicht mehr in dieser Villa.
-> 얀. 우린 서류철이랑 목표물 목록이랑 진술하는 지배인이 있어요. 당신이 더는 그 저택에 있을 필요 없어요.
+> 얀. 우린 서류철이랑 목표물 목록이랑 진술하는 지배인이 있어. 네가 더는 그 저택에 있을 필요 없어.
 JAN: Ihr braucht Thal. Nicht Sandmann. Sandmann ist das Werkzeug. Thal ist die Hand. Und die Hand redet nur an Silvester.
-> 필요한 건 탈이에요. 잔트만이 아니라. 잔트만은 도구예요. 탈이 손이고. 그리고 그 손은 섣달그믐에만 말해요.
+> 필요한 건 탈이야. 잔트만이 아니라. 잔트만은 도구야. 탈이 손이고. 그리고 그 손은 섣달그믐에만 말해.
 DANA: … Dann sind wir draußen. Ein Auto am Hubertussee. Ab acht. Und wenn du um Mitternacht keine Nachricht schickst, kommen wir rein. Ohne zu klingeln.
-> … 그럼 우리가 밖에 있을게요. 후베르투스 호수에 차 한 대. 여덟 시부터. 그리고 자정까지 메시지 안 오면 들어가요. 초인종 없이.
+> … 그럼 우리가 밖에 있을게. 후베르투스 호수에 차 한 대. 여덟 시부터. 그리고 자정까지 메시지 안 오면 들어가. 초인종 없이.
 KEMAL: (leise) Herr Jan. Wat is an Silvester?
 = (leise) Herr Jan. Was ist an Silvester?
 > (조용히) 얀 씨. 섣달그믐에 뭐 있어?
@@ -309,12 +309,12 @@ SWETA: Den bekommen Sie, wenn Helene ihn fragt.
 > 헬레네가 그에게 물으면 받으실 거예요.
 WEBER: Helene? Allein?
 > 헬레네가? 혼자?
-HELENE: Allein. Er war zwanzig Jahre mein Freund. Er bekommt die Frage von mir. Nicht von einer Prüfungskommission.
-> 혼자. 20년 동안 내 친구였어. 질문은 나한테서 받아야 해. 심사 위원회가 아니라.
+HELENE: Allein. Er war dreißig Jahre mein Freund. Er bekommt die Frage von mir. Nicht von einer Prüfungskommission.
+> 혼자. 30년 동안 내 친구였어. 질문은 나한테서 받아야 해. 심사 위원회가 아니라.
 WEBER: Und wenn er lügt?
 > 그가 거짓말하면?
-HELENE: Dann sehe ich es. Ich habe zwanzig Jahre lang zugesehen, wie er seine Fliege bindet. Wenn er lügt, sitzt sie schief.
-> 그럼 알아볼 거야. 20년 동안 그가 나비넥타이 매는 걸 봤어. 거짓말하면 비뚤어져.
+HELENE: Dann sehe ich es. Ich habe dreißig Jahre lang zugesehen, wie er seine Fliege bindet. Wenn er lügt, sitzt sie schief.
+> 그럼 알아볼 거야. 30년 동안 그가 나비넥타이 매는 걸 봤어. 거짓말하면 비뚤어져.
 WEBER: Dann leite ich parallel eine förmliche Prüfung ein. Morgen früh. Damit wir nicht nur dein Gefühl haben, Helene. Sondern ein Verfahren.
 > 그럼 나는 병행해서 정식 심사를 시작할게요. 내일 아침. 헬레네, 당신 느낌만이 아니라 절차가 있도록.
 

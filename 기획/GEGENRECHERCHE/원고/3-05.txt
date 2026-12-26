@@ -4,12 +4,11 @@
 @sub 우선순위 목록 · 10월 말, 여섯 달 먼저 적힌 숫자들
 @info 대사 150턴 · 난이도 B2 · 배경: 3-4화 며칠 뒤(2027년 10월 말), Spreewerk 편집국, 포츠담의 거절당한 투자자 사무실, 엘케의 선술집
 @cast MIRA | 미라 아이든 (31) · 데이터 기자
-@cast JONAS | 요나스 (18) · 취재 보조
+@cast JONAS | 요나스 피셔 (18) · 레온의 동생, 취재 보조
 @cast JAN | 얀 코발치크 (45) · 탐사팀장
 @cast HELENE | 헬레네 브란트 (59) · 편집장
 @cast SWETA | 스베타 모로소바 (42) · 기자
 @cast LEON | 레온 피셔 (24) · 기자
-@cast TOBI | 토비 레베르크 (37) · 사진기자
 @cast KATRIN | 카트린 볼니 박사 (52) · 변호사
 @cast WINKLER | 토마스 빙클러 (46) · 거절당한 벤처 투자자
 @cast ELKE | 엘케 푸쉬 (66) · 선술집 주인
@@ -70,8 +69,8 @@ WINKLER: Weil ich nicht durfte. Ich habe angerufen, gesagt, ich will mit zehn Mi
 > 못 했으니까요. 전화해서 천만 유로 넣겠다고 했어요. 답은 «라운드는 이미 다 찼습니다. 전략적 파트너들이요.»
 SWETA: «Strategische Partner.» Wer waren die?
 > «전략적 파트너.» 그게 누구였어요?
-WINKLER: Ein Luxemburger Fonds. Und ein Pensionsfonds. Ich kam nicht rein. Obwohl mein Geld so grün war wie ihres.
-> 룩셈부르크 펀드. 그리고 연금 기금. 전 못 들어갔어요. 제 돈도 그 사람들 돈만큼 똑같았는데도요.
+WINKLER: Ein Luxemburger Fonds. Und ein Pensionsfonds. Ich kam nicht rein. Obwohl mein Geld genauso gut war wie ihres.
+> 룩셈부르크 펀드. 그리고 연금 기금. 전 못 들어갔어요. 제 돈도 그 사람들 돈만큼 좋은 돈이었는데도요.
 JAN: Herr Winkler, Sie haben noch das Pitch-Deck. Von Dezember 2025?
 > 빙클러 씨, 그 피치덱 아직 갖고 계세요? 2025년 12월 거요?
 WINKLER: Natürlich. Ich lösche nie ein Pitch-Deck. Man weiß nie, wann man es braucht.
@@ -96,8 +95,8 @@ SWETA: Ruben. Ruben Kasper. Von Thal und Partner.
 > 루벤. 루벤 카스퍼. 탈 & 파트너의.
 WINKLER: Sie kennen ihn?
 > 그 사람을 아세요?
-JAN: Wir kennen ihn aus drei anderen Fällen. Immobilien, Energie, jetzt Rüstung. Er verteilt überall die Plätze.
-> 다른 사건 세 개에서 알아요. 부동산, 에너지, 이제 방산. 그 사람은 어디서나 자리를 나눠 줘요.
+JAN: Wir kennen ihn aus zwei anderen Fällen. Immobilien, Energie. Und jetzt Rüstung. Er verteilt überall die Plätze.
+> 다른 사건 두 개에서 알아요. 부동산, 에너지. 그리고 이제 방산. 그 사람은 어디서나 자리를 나눠 줘요.
 WINKLER: Dann bin ich nicht der Einzige, dem er «Nein» gesagt hat.
 > 그럼 그 사람이 «안 된다»고 한 사람이 저만은 아니군요.
 JAN: Sie sind nur der Erste, der es laut sagt.
@@ -130,7 +129,7 @@ SWETA: Dieselben elf Zahlen, die später in der Ausschreibung standen. In einem 
 > 나중에 입찰 공고에 들어간 그 열한 개 숫자가. 2025년 12월 피치덱에.
 JAN: Und die geheime Prioritätenliste wurde erst im Juni 2026 freigegeben. Sechs Monate später.
 > 그리고 비밀 우선순위 목록은 2026년 6월에야 공개됐어. 여섯 달 뒤에.
-JONAS: Isch versteh das net ganz. Warum ist das so schlimm? Vielleicht ist Skyward einfach gut, und die Liste passt zufällig.
+JONAS: Ich versteh das net ganz. Warum ist das so schlimm? Vielleicht ist Skyward einfach gut, und die Liste passt zufällig.
 > 완전히는 이해가 안 돼요. 왜 그렇게 나쁜 거예요? 어쩌면 스카이워드가 그냥 좋고, 목록이 우연히 맞는 걸 수도 있잖아요.
 MIRA: Gute Frage, Jonas. Immer die Gegenfrage stellen. Aber rechne nach. Elf Spezifikationen. Jede auf ein Hundertstel genau. Alle elf gleich. Zufällig?
 > 좋은 질문이야, 요나스. 늘 반대 질문을 던져. 근데 계산해 봐. 사양 열한 개. 각각 백분의 일까지 정확히. 열한 개 다 같아. 우연히?
@@ -142,7 +141,7 @@ JONAS: Und wenn jemand sagt, Skyward hat die Liste beeinflusst, statt umgekehrt?
 > 그럼 누가, 반대가 아니라 스카이워드가 목록에 영향을 줬다고 하면요?
 JAN: Genau das ist der Punkt. Entweder Skyward hatte die Liste zu früh. Oder Skyward hat die Liste geschrieben. Beides ist ein Skandal.
 > 바로 그게 핵심이야. 스카이워드가 목록을 너무 일찍 가졌거나. 스카이워드가 목록을 썼거나. 둘 다 스캔들이지.
-JONAS: Isch lerne hier mehr Mathematik als in der Schule.
+JONAS: Ich lerne hier mehr Mathematik als in der Schule.
 > 전 여기서 학교보다 수학을 더 많이 배워요.
 SWETA: Journalismus ist angewandte Mathematik. Mit einem Gewissen.
 > 저널리즘은 응용 수학이야. 양심을 곁들인.
@@ -153,7 +152,7 @@ HELENE: Fassen wir die Zeitlinie zusammen. Genau. Jedes Datum.
 MIRA: Dezember 2025: Das Skyward-Pitch-Deck mit den elf Spezifikationen. Erstellt von Thal und Partner.
 > 2025년 12월: 열한 개 사양이 든 스카이워드 피치덱. 탈 & 파트너가 작성.
 JONAS: Juni 2026: Die geheime Prioritätenliste des Ministeriums wird freigegeben. Mit denselben Spezifikationen.
-> 2026년 6월: 부처의 비밀 우선순위 목록이 공개됨. 같은 사양이랑 같이.
+> 2026년 6월: 부처의 비밀 우선순위 목록이 확정됨. 같은 사양이랑 같이.
 SWETA: Oktober 2026: Die offizielle Ausschreibung. Mit den elf Zahlen.
 > 2026년 10월: 공식 입찰 공고. 열한 개 숫자랑 같이.
 LEON: September 2027: Skyward gewinnt. Weil nur Skyward alle elf Zahlen erfüllt.
@@ -192,11 +191,11 @@ JAN: Und wir haben den Rechnungshof-Bericht. Der sagt: Die Spezifikationen tauch
 > 그리고 감사원 보고서가 있어요. 거기서 말하죠. 사양이 한 투자자 문서에 등장했다. 공개 이전에.
 SWETA: Das Pitch-Deck ist das Investorendokument, das der Rechnungshof meint. Wir können es beweisen. Mit den Metadaten.
 > 그 피치덱이 감사원이 말하는 그 투자자 문서예요. 우린 증명할 수 있어요. 메타데이터로.
-HELENE: Dann brauchen wir die geheime Liste gar nicht. Wir haben die zwei Enden. Den Rechnungshof und das Pitch-Deck. Die Mitte können die Leser denken.
-> 그럼 비밀 목록은 필요도 없네요. 우린 양쪽 끝을 가졌어요. 감사원이랑 피치덱. 가운데는 독자들이 생각하게요.
+HELENE: Dann brauchen wir die geheime Liste gar nicht. Wir haben die zwei Enden. Den Rechnungshof und das Pitch-Deck. Die Mitte können sich die Leser denken.
+> 그럼 비밀 목록은 필요도 없네요. 우린 양쪽 끝을 가졌어요. 감사원이랑 피치덱. 가운데는 독자들이 짐작할 수 있어요.
 JAN: Das ist sauber. Kein Geheimnisverrat. Nur legale Dokumente, nebeneinandergelegt.
 > 그게 깨끗해요. 비밀 누설 없이. 합법 문서들만, 나란히 놓고.
-JONAS: Darf isch was fragen? Warum gebt ihr euch so viel Mühe mit «legal»? Ihr habt doch den Beweis.
+JONAS: Darf ich was fragen? Warum gebt ihr euch so viel Mühe mit «legal»? Ihr habt doch den Beweis.
 > 뭐 좀 물어봐도 돼요? 왜 «합법»에 그렇게 공을 들여요? 증거가 있잖아요.
 KATRIN: Weil ein Beweis, der illegal beschafft wurde, vor Gericht nichts wert sein kann. Und weil wir sonst genauso werden wie die, über die wir schreiben.
 > 불법으로 얻은 증거는 법정에서 아무 가치가 없을 수 있으니까. 그리고 안 그러면 우리가 쓰는 대상들이랑 똑같아지니까.
@@ -261,20 +260,20 @@ JAN: Dann fragen Sie ihn. Vorsichtig. Und wenn er will, reden wir. Geschützt.
 ELKE: Und der kleine Schwabe? Der sitzt ja immer öfter bei uns. Jonas, wat trinkste?
 = Und der kleine Schwabe? Der sitzt ja immer öfter bei uns. Jonas, was trinkst du?
 > 그럼 꼬마 슈바벤은? 점점 자주 우리한테 앉아 있네. 요나스, 뭐 마실래?
-JONAS: Apfelschorle, bitte. Isch gehöre jetzt zum Club.
+JONAS: Apfelschorle, bitte. Ich gehöre jetzt zum Club.
 > 사과 탄산수요. 저 이제 그 클럽 소속이에요.
 ELKE: Zum Club. Na denn. Und, Junge, haste dich entschieden? Wegen der Armee?
 = Zum Club. Na denn. Und, Junge, hast du dich entschieden? Wegen der Armee?
 > 그 클럽. 그래 뭐. 그리고 꼬마, 정했어? 군대 문제?
-JONAS: Fast. Isch glaube, isch kreuze «noch nicht entschieden» an. Es gibt ein Feld dafür. Isch will erst sehen, ob das System sauber wird.
+JONAS: Fast. Ich glaube, ich kreuze «noch nicht entschieden» an. Es gibt ein Feld dafür. Ich will erst sehen, ob das System sauber wird.
 > 거의요. «아직 결정 안 함»에 표시할 것 같아요. 그런 칸이 있어요. 시스템이 깨끗해지는지 먼저 보고 싶어요.
 JAN: Das ist eine mutige Entscheidung. Nicht Ja, nicht Nein. Sondern: «Zeigt mir erst, dass ihr es ernst meint.»
 > 그건 용감한 결정이야. 예스도 노도 아니고. «너희가 진심인지 먼저 보여 줘»지.
-JONAS: Isch hab das von euch gelernt. Nicht glauben. Prüfen.
+JONAS: Ich hab das von euch gelernt. Nicht glauben. Prüfen.
 > 형들한테 배웠어요. 믿지 말고. 확인하라.
 SWETA: Und, Jonas, dein erster Treffer. Winkler. Du hast ihn gefunden. Mit einem Podcast und einem Ohr.
 > 그리고 요나스, 네 첫 성과. 빙클러. 네가 찾았어. 팟캐스트 하나랑 귀 하나로.
-JONAS: Isch hab nur zugehört. Das war gar net schwer.
+JONAS: Ich hab nur zugehört. Das war gar net schwer.
 > 전 그냥 들었을 뿐이에요. 어렵지도 않았어요.
 MIRA: Zuhören ist das Schwerste von allem. Die meisten Menschen hören nicht zu. Sie warten nur, bis sie reden dürfen.
 > 듣는 게 모든 것 중에 제일 어려워. 대부분 사람들은 안 들어. 자기가 말할 차례만 기다리지.
@@ -321,11 +320,11 @@ MIRA: Oder der Spatz und Winkler reden von zwei verschiedenen Abendessen. Wir d�
 > 아니면 참새랑 빙클러가 서로 다른 저녁 식사를 말하는 걸 수도 있어요. 너무 빨리 믿으면 안 돼요.
 SWETA: Mira hat recht. Erst prüfen. Datum, Ort, Gäste. Dann glauben.
 > 미라 말이 맞아요. 먼저 확인. 날짜, 장소, 손님들. 그다음에 믿기.
-JAN: Dann ist das unser Weg zu Grunewald. Schritt für Schritt. Über ein Abendessen, das jemand verteilt hat.
-> 그럼 그게 그루네발트로 가는 우리 길이야. 한 걸음씩. 누가 나눠 준 저녁 식사 하나를 거쳐서.
+JAN: Dann ist das unser Weg zu Grunewald. Schritt für Schritt. Über ein Abendessen, bei dem verteilt wurde.
+> 그럼 그게 그루네발트로 가는 우리 길이야. 한 걸음씩. 자리를 나눠 준 저녁 식사 하나를 거쳐서.
 HELENE: Aber erst die Rüstungsgeschichte. Eins nach dem anderen. Grunewald kommt. Aber noch nicht heute.
 > 근데 먼저 방산 기사예요. 하나씩. 그루네발트는 와요. 근데 아직 오늘은 아니에요.
-JONAS: Darf isch bei der Rüstungsgeschichte helfen? Bis zum Ende?
+JONAS: Darf ich bei der Rüstungsgeschichte helfen? Bis zum Ende?
 > 방산 기사 끝까지 도와도 돼요?
 HELENE: Bis zum Ende deiner vier Wochen. Dann musst du dich entscheiden. Fragebogen oder Redaktion.
 > 네 4주가 끝날 때까지. 그다음엔 정해야 해. 설문지냐 편집국이냐.

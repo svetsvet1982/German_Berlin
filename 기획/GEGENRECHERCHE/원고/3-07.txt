@@ -1,7 +1,7 @@
 @part 3
 @ep 7
 @title Lobbyist Jan
-@sub 로비스트 얀 · 11월 중순, 가짜 명함과 튀어나오려는 베를린 말
+@sub 로비스트 얀 · 11월 중순, 위장 신분과 튀어나오려는 베를린 말
 @info 대사 150턴 · 난이도 B2 · 배경: 3-6화 며칠 뒤(2027년 11월 중순), Spreewerk 편집국, ILA 항공우주 박람회 방산 리셉션(베를린/BER 인근)
 @cast JAN | 얀 코발치크 (45) · 탐사팀장 → 위장 '얀 코발, 투자 자문역'
 @cast HELENE | 헬레네 브란트 (59) · 편집장
@@ -9,7 +9,8 @@
 @cast SWETA | 스베타 모로소바 (42) · 기자
 @cast LEON | 레온 피셔 (24) · 기자
 @cast KATRIN | 카트린 볼니 박사 (52) · 변호사
-@cast KASPER | 루벤 카스퍼 (41) · Thal & Partner 파트너
+@cast KASPER | 루벤 카스퍼 (41) · Thal & Partner 주니어 파트너
+@cast GAST | 리셉션 손님
 @cast ARENDT | 펠릭스 아렌트 (32) · Skyward 대표
 @note ※ 기자가 '로비스트'로 위장해 비공개 업계 리셉션에 들어가는 것은 가장 민감한 위장 취재입니다. 공익이 매우 크고 다른 방법이 없을 때만, 가짜 신분을 '적극 위조'하지 않는 선에서 신중히 합니다. 얀은 동네 말(베를린 말)을 억누르고 깔끔한 표준어를 써야 합니다. 등장 인물과 회사는 가상입니다.
 @note ※ 표현 초점: Empfang · Netzwerken · Visitenkarte · Small Talk · Hintergrundgespräch · Investment Advisor · Code-Switching
@@ -83,11 +84,11 @@ SWETA: Nimm ein Glas. Halt es in der Hand. Trink nicht. Das machen die Profis au
 
 # 장면 2 — WARUM JAN, NICHT MIRA
 MIRA: Warum gehst du? Warum nicht ich? Ich kann auch «Investorin» spielen.
-> 왜 당신이 가요? 왜 제가 아니라? 저도 «투자자» 역할 할 수 있어요.
+> 왜 얀이 가요? 왜 제가 아니라요? 저도 «투자자» 역할 할 수 있어요.
 JAN: Weil Kasper dich kennt. Von der Gerichtstraße. Von Sentinel. Er hat dein Foto gesehen.
 > 카스퍼가 널 알아서야. 게리히트슈트라세에서. 센티넬에서. 네 사진을 봤어.
 MIRA: Und er kennt dich nicht?
-> 그럼 당신은 몰라요?
+> 그리고 그 사람은 얀을 몰라요?
 JAN: Er hat mich nie persönlich gesehen. Nur meinen Namen unter Artikeln. Und «Jan Koval» steht unter keinem Artikel.
 > 날 직접 본 적이 없어. 기사 밑의 이름만 봤지. 그리고 «얀 코발»은 어떤 기사 밑에도 없어.
 SWETA: Das ist ein Risiko. Thal hat Jan gesehen. In seinem Büro. Beim Sentinel-Fall.
@@ -99,7 +100,7 @@ HELENE: Und wenn Thal doch kommt? Überraschend?
 JAN: Dann gehe ich. Sofort. Ohne Diskussion. Das ist die Abbruchregel.
 > 그럼 나가요. 바로. 토 달지 않고. 그게 중단 규칙이에요.
 KATRIN: Und wenn Kasper dich doch erkennt? Vielleicht hat er ein Foto von dir gefunden. Nach dem Sentinel-Fall.
-> 그럼 카스퍼가 당신을 알아보면? 어쩌면 당신 사진을 찾았을 수도 있잖아. 센티넬 사건 뒤에.
+> 그럼 카스퍼가 널 알아보면? 어쩌면 네 사진을 찾았을 수도 있잖아. 센티넬 사건 뒤에.
 JAN: Dann sage ich die Wahrheit. «Ja, ich bin Journalist. Und Sie sind Ruben Kasper. Schön, dass wir uns endlich sehen.» Und gehe.
 > 그럼 사실을 말해요. «네, 저 기자예요. 그리고 당신은 루벤 카스퍼죠. 드디어 만나서 반갑네요.» 그리고 나와요.
 MIRA: Du drehst das Auffliegen in ein Interview um.
@@ -155,7 +156,7 @@ MIRA: Verstanden. Ich sitze im Auto. Vor dem Haupteingang. Bleib ruhig. Bleib Ko
 JAN: Ich bleibe Koval. Ein Investor ohne Durst und ohne Dialekt.
 > 코발로 있을게. 갈증도 사투리도 없는 투자자.
 MIRA: Und, Jan. Hör mehr zu, als du redest. Kasper will reden. Lass ihn.
-> 그리고 얀. 말하는 것보다 더 많이 들어요. 카스퍼는 말하고 싶어 해요. 그러게 둬요.
+> 그리고 얀. 말하는 것보다 더 많이 들어요. 카스퍼는 말하고 싶어 해요. 말하게 둬요.
 JAN: Zuhören. Das Schwerste von allem. Das sagst du immer.
 > 듣기. 모든 것 중에 제일 어려운 거. 네가 늘 하는 말이지.
 MIRA: Weil es wahr ist. Geh jetzt. Und vergiss nicht zu lächeln.
@@ -229,7 +230,7 @@ KASPER: Herr Koval, kommen Sie. Lassen wir den Gründer feiern. Investoren reden
 JAN: Mira, kurze SMS. «Okay. Arendt fast erkannt. Kasper hat gedeckt.»
 > 미라, 짧은 문자. «오케이. 아렌트가 거의 알아봄. 카스퍼가 덮어 줌.»
 MIRA: Gedeckt? Warum deckt Kasper dich?
-> 덮어 줬다고요? 카스퍼가 왜 당신을 덮어 줘요?
+> 덮어 줬다고요? 카스퍼가 왜 얀을 덮어 줘요?
 JAN: Weil er mich für einen Investor hält. Und weil er Arendt kleinhält. «Trink weniger», hat er gesagt. Vor mir.
 > 날 투자자로 아니까. 그리고 아렌트를 깔아뭉개니까. «좀 덜 마셔»라고 했어. 내 앞에서.
 MIRA: Das ist interessant. Kasper behandelt den Gründer wie einen Angestellten.

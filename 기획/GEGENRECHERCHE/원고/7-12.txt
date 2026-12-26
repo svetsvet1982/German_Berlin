@@ -177,7 +177,7 @@ THAL: Herr Kowalczyk. Sie haben eine lebhafte Fantasie.
 > 코발치크 씨. 상상력이 풍부하네요.
 DANA: Dr. Thal, Sie sind kein Beschuldigter. Noch nicht. Aber Sie verlassen Berlin nicht. Und Sie stehen morgen um elf in meinem Büro.
 > 탈 박사님, 피의자는 아니에요. 아직은. 근데 베를린을 떠나지 마세요. 그리고 내일 열한 시에 제 사무실로 오세요.
-THAL: Mein Anwalt wird dort sein. Dr. Wernicke. Sie kennen sie vielleicht. Aus einem Haushaltsbegleitgesetz.
+THAL: Meine Anwältin wird dort sein. Dr. Wernicke. Sie kennen sie vielleicht. Aus einem Haushaltsbegleitgesetz.
 > 내 변호사가 갈 거예요. 베르니케 박사. 아실지도 모르겠네요. 예산 부속법에서.
 JAN: Wir kennen ihre Initialen.
 > 그분 이니셜은 알아요.
@@ -187,7 +187,7 @@ ALBERS: Herr Kowalczyk. Ich habe Frau Schuster alles erzählt. Mit Uhrzeiten. Au
 > 코발치크 씨. 슈스터 씨한테 다 말했어요. 시간까지. 막시밀리안이 목록에 대해 한 말도.
 JAN: Danke.
 > 고마워요.
-ALBERS: Bedanken Sie sich nicht. Ich habe Frau Hoffmann zwei Millionen gekostet, sagen Sie. Ich sage: Sie hat mir zwei Millionen gekostet. Heute Nacht habe ich verstanden, dass wir beide recht haben. Nur sie wohnt noch.
+ALBERS: Bedanken Sie sich nicht. Ich habe Frau Hoffmann zwei Millionen gekostet, sagen Sie. Ich sage: Sie hat mich zwei Millionen gekostet. Heute Nacht habe ich verstanden, dass wir beide recht haben. Aber nur sie wohnt noch dort.
 > 고마워하지 마요. 당신 말로는 내가 호프만 부인한테 2백만을 잃게 했다죠. 내 말로는 그분 때문에 내가 2백만을 잃었고요. 오늘 밤 깨달았어요. 둘 다 맞다는 걸. 근데 거기 아직 사는 건 그분뿐이죠.
 JAN: Sie trinkt Kamillentee. Mit neunundsiebzig.
 > 캐모마일 차 마셔요. 일흔아홉에.
@@ -205,7 +205,7 @@ BEHRENS: Herr Kowalczyk?
 > 코발치크 씨?
 JAN: Ja?
 > 네?
-BEHRENS: Sie kennen mich nicht. Ich bin eine der Gäste. Zum Neujahrsempfang. Dr. Thal lädt jedes Jahr ein paar Leute aus der Verwaltung ein. Damit man sich kennt.
+BEHRENS: Sie kennen mich nicht. Ich bin einer der Gäste. Zum Neujahrsempfang. Dr. Thal lädt jedes Jahr ein paar Leute aus der Verwaltung ein. Damit man sich kennt.
 > 절 모르실 거예요. 손님 중 한 명이에요. 신년 리셉션의. 탈 박사는 해마다 행정 쪽 사람들을 몇 명 초대해요. 서로 알고 지내라고.
 JAN: Sie sind aus der Verwaltung?
 > 행정 쪽이세요?
@@ -249,8 +249,8 @@ BEHRENS: Ich habe sie ausgedruckt. Und in meine Tasche gesteckt. Und nichts geta
 # 장면 7 — WAS SIE MITGEBRACHT HAT
 BEHRENS: Ich habe gekündigt. Ich bin in den öffentlichen Dienst gegangen. Ich habe mir geschworen: Wenn dieser Journalist je wieder etwas Großes schreibt, helfe ich ihm. Ohne dass er weiß, wer ich bin. Weil ich ihm nicht ins Gesicht sehen konnte.
 > 그만뒀어요. 공직으로 갔죠. 맹세했어요: 그 기자가 다시 뭔가 큰 걸 쓰면 돕겠다고. 내가 누군지 모르게. 그의 얼굴을 볼 수가 없었으니까.
-JAN: Sie haben mir zwölf Jahre lang geholfen. Und ich habe zehn Jahre lang geglaubt, ich hätte ihn umgebracht.
-> 12년 동안 날 도왔군요. 그리고 난 10년 동안 내가 그를 죽였다고 믿었고요.
+JAN: Sie haben zwölf Jahre lang auf diesen Moment gewartet. Und ich habe zwölf Jahre lang geglaubt, ich hätte ihn umgebracht.
+> 12년 동안 이 순간을 기다렸군요. 그리고 난 12년 동안 내가 그를 죽였다고 믿었고요.
 BEHRENS: Ich weiß. Ich habe es in Ihren Artikeln gelesen. Zwischen den Zeilen. Jeder Satz von Ihnen hatte eine Narbe. — Hier. Das ist der Ausdruck. Vom ersten März zweitausendsechzehn. Zwölf Jahre in einer Klarsichthülle. In meinem Küchenschrank. Hinter den Backformen.
 > 알아요. 기사에서 읽었어요. 행간에서. 당신 문장마다 흉터가 있었어요. — 여기. 그 출력물이에요. 2016년 3월 1일 거. 12년 동안 투명 파일에. 우리 부엌 찬장에. 케이크 틀 뒤에.
 DANA: Frau Behrens, das ist ein Beweismittel. Darf ich?
@@ -347,7 +347,7 @@ KEMAL: Siehste. Mein Schwiejervater kommt ooch immer an. Nur später als alle an
 HELENE: (kommt herein) Jan.
 > (들어온다) 얀.
 JAN: Helene. Ich bin noch da. Und ich bin noch Journalist.
-> 헬레네. 난 아직 여기 있어요. 그리고 아직 기자예요.
+> 헬레네. 난 아직 여기 있어. 그리고 아직 기자야.
 HELENE: Ich weiß. Jeden Abend. — Und wer ist das?
 > 알아. 매일 저녁. — 그리고 이분은?
 BEHRENS: Ingrid Behrens. Ich war der Spatz.

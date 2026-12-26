@@ -2,7 +2,7 @@
 @ep 6
 @title Gestückelte Spenden
 @sub 쪼갠 후원금 · 만 유로가 되지 않는 돈
-@info 대사 150턴 · 난이도 C1 · 배경: 2028년 12월 중순, 게리히트슈트라세 61, 마르차온의 한 아파트, 크로이츠베르크의 공유 오피스, 토비의 골프 안, Thal & Partner 사무실, 엘케네 선술집, Spreewerk 편집국
+@info 대사 150턴 · 난이도 C1 · 배경: 2028년 12월 중순, 게리히트슈트라세 61, 마르찬의 한 아파트, 크로이츠베르크의 공유 오피스, 토비의 골프 안, Thal & Partner 사무실, 엘케네 선술집, Spreewerk 편집국
 @cast LEON | 레온 피셔 (24) · 기자
 @cast KRAHL | 우베 크랄 (61) · 게리히트슈트라세 61의 새 관리인 (베를린 사투리)
 @cast TOBI | 토비 레베르크 (37) · 사진·위장 담당 (베를린 사투리)
@@ -213,9 +213,9 @@ LEON: Er hat einen Namen. Mehr weiß ich noch nicht. Und das schreibe ich auch n
 > 이름이 있다는 것만. 더는 아직 몰라요. 그리고 더 알기 전엔 그것도 안 써요.
 
 # 장면 7 — BEI ELKE, ABENDS
-ELKE: Leon, setz dich. Du siehst aus, als hättste heute zehn Treppen zu ville jeloofen.
-= Leon, setz dich. Du siehst aus, als hättest du heute zehn Treppen zu viel gelaufen.
-> 레온, 앉아. 오늘 계단을 열 개는 더 오른 얼굴이네.
+ELKE: Leon, setz dich. Du siehst aus, als wärste heute zehn Treppen zu ville jeloofen.
+= Leon, setz dich. Du siehst aus, als wärst du heute zehn Treppen zu viel gelaufen.
+> 레온, 앉아. 오늘 계단을 열 층은 더 오른 얼굴이네.
 LEON: Elf Stockwerke in Marzahn. Vier in Kreuzberg. Und in Grunewald hat mir niemand aufgemacht.
 > 마르찬에서 11층. 크로이츠베르크에서 4층. 그리고 그루네발트에선 아무도 문을 안 열어 줬어요.
 ELKE: Im Grunewald macht keener uff. Da ham die Türen 'ne Klingel für Leute und 'ne andre für Lieferanten.
@@ -311,8 +311,8 @@ HELENE: Wer redet von Grunewald, Ulrich?
 > 누가 그루네발트 얘기를 했어, 울리히?
 SEIDEL: Niemand. Ich meine nur. Nach allem, was mit Jan passiert ist. Ich mache mir Sorgen um dich.
 > 아무도. 그냥 하는 말이야. 얀한테 일어난 일 다음이니까. 네가 걱정돼.
-HELENE: Ich weiß, Ulrich. Du machst dir immer Sorgen. Seit zwanzig Jahren. — Noch Kaffee?
-> 알아, 울리히. 넌 늘 걱정하지. 20년째. — 커피 더?
+HELENE: Ich weiß, Ulrich. Du machst dir immer Sorgen. Seit dreißig Jahren. — Noch Kaffee?
+> 알아, 울리히. 넌 늘 걱정하지. 30년째. — 커피 더?
 
 # 장면 8-3 — DER ERSTE SATZ
 LEON: Helene. Mein erster Satz. «Daria K. hat keinen Cent behalten.»
@@ -357,7 +357,7 @@ KASPER: Herr Kowalczyk. Ein Anruf für Sie. Über die Zentrale. Ein Herr Brenner
 > 코발치크 씨. 전화 왔어요. 대표 번호로. 브레너란 사람이요. 옛 번호가 없대요. 브레너 알아요?
 JAN: … Teil eins. Ein Bezirksbeamter. Ich habe über ihn geschrieben.
 > … 1부. 구청 공무원이요. 그 사람에 대해 썼어요.
-KASPER: Dann reden Sie mit ihm. Und erzählen Sie mir danach alles. Er hat gerade einen Besuch von Ihrer alten Zeitung bekommen.
+KASPER: Dann reden Sie mit ihm. Und erzählen Sie mir danach alles. Er hat gerade Besuch von Ihrer alten Zeitung bekommen.
 > 그럼 얘기해 봐요. 그리고 나중에 다 말해 줘요. 방금 당신 옛 신문사에서 찾아갔다더군요.
 JAN: Herr Brenner. Kowalczyk.
 > 브레너 씨. 코발치크예요.
