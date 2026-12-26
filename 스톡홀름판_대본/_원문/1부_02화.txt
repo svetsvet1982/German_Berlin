@@ -12,18 +12,18 @@ CAST: ELSA | 신입 인턴 (키루나 출신)
 CAST: OXENSTIERNA | 부활한 스웨덴 제국 재상 (1583–1654)
 CAST: WICKSELL | 부활한 경제학자 (1851–1926)
 CAST: LEYLA | 이웃 주민 · 세입자 (가상)
-NOTE: ※ Leyla가 임대 계약서와 ‘문 앞에서 서명한 종이’를 가져왔습니다. 스웨덴에서 집주인이 ‘표준 상향 조치(standardhöjande åtgärder)’ — 새 부엌, 새 욕실처럼 집의 수준을 올리는 공사 — 를 하고 그만큼 월세를 올리려면, 세입자의 서면 동의(godkännande)나 임대심판위원회(Hyresnämnden)의 허가가 있어야 합니다. 월세는 비슷한 집의 수준을 기준으로 하는 ‘사용가치(bruksvärde)’로 판단합니다. 사무소의 두 번째 규칙도 오늘 정해집니다: 돈이 없는 이웃에게는 돈을 받지 않습니다. 표현 초점: 계약·이의 어휘 — godkännande, kvittens, invändning, hyresnämnden, skriftligt.
+NOTE: ※ Leyla가 임대 계약서와 ‘문 앞에서 서명한 종이’를 가져왔습니다. 스웨덴에서 집주인이 ‘표준 상향 공사(standardhöjande åtgärder)’ — 새 부엌, 새 욕실처럼 집의 수준을 올리는 공사 — 를 하고 그만큼 월세를 올리려면, 세입자의 서면 동의(godkännande)나 임대심판위원회(hyresnämnden)의 허가가 있어야 합니다. 월세는 비슷한 집의 수준을 기준으로 하는 ‘사용가치(bruksvärde)’로 판단합니다. 사무소의 두 번째 규칙도 오늘 정해집니다: 돈이 없는 이웃에게는 돈을 받지 않습니다. 표현 초점: 계약·이의 어휘 — godkännande, kvittens, invändning, hyresnämnden, skriftligt.
 
 # 도입 — FRUKOST MED AVTAL
-BIGGAN: Åtta prick. Frukosten är klar, så sätt er nu, innan äggen blir kalla och Anton hinner äta upp alla kanelbullar.
-= 여덟 시 정각. 아침 다 됐어, 그러니까 이제 앉아. 달걀 식기 전에, 그리고 안톤이 시나몬롤 다 먹어 치우기 전에.
+BIGGAN: Åtta prick. Frukosten är klar, så sätt er nu, innan äggen blir kalla och Anton hinner äta upp alla kanelbullarna.
+= 여덟 시 정각. 아침 다 됐어, 그러니까 이제 앉아. 달걀 식기 전에, 그리고 안톤이 시나몬번을 다 먹어 치우기 전에.
 ELSA: God morgon! Jag har tagit med anteckningsblocket, och jag har redan skrivit upp alla nya ord från i går.
 = 좋은 아침이에요! 메모장 가져왔어요. 어제 나온 새 단어도 벌써 다 적어 놨어요.
 DANIEL: God morgon. Leyla, sov du något i natt?
 = 좋은 아침. 레일라, 어젯밤에 좀 잤어요?
 LEYLA: Fyra timmar. Det är mer än i förrgår.
 = 네 시간이요. 그저께보단 많아요.
-DANIEL: Bra, det är en början. Ät en äggmacka nu, för ingen kan läsa kontrakt på tom mage, sen pratar vi papper.
+DANIEL: Bra, det är en början. Ät en äggmacka nu, ingen kan läsa kontrakt på tom mage. Sen pratar vi papper.
 = 좋아요, 시작은 된 거예요. 이제 달걀 샌드위치 하나 먹어요. 빈속으로 계약서 읽을 수 있는 사람은 없으니까요. 그다음에 서류 얘기해요.
 LEYLA: Här är pärmen. Reza har sorterat allt, med färgade lappar och datum på varje sida, eftersom han inte litar på mitt minne.
 = 여기 서류철이요. 레자가 다 정리해 놨어요. 장마다 색깔 메모지랑 날짜까지 붙여서요. 제 기억력을 못 믿거든요.
@@ -47,8 +47,8 @@ MAJA: Regel ett, Elsa. Vi skrev den i går.
 = 규칙 1번이야, 엘사. 어제 적었잖아.
 ELSA: Den gäller inte honom, tycker jag. Han kommer från sextonhundratalet, och då sa man nog inte du till en rikskansler när man serverade kaffe.
 = 저분한텐 해당 안 된다고 생각해요. 1600년대에서 오셨잖아요. 그때는 커피를 따라 드리면서 재상님한테 ‘두’라고 하진 않았을 거예요.
-BIGGAN: Det är sant. Regler har undantag.
-= 그건 맞아. 규칙엔 예외가 있지.
+BIGGAN: Det stämmer. Alla regler har undantag.
+= 그건 맞아. 규칙엔 다 예외가 있지.
 JOHAN: Okej. Lyssna nu, allihop.
 = 좋아. 이제 다들 들어 봐.
 MAJA: Vi lyssnar. Börja från början.
@@ -56,27 +56,27 @@ MAJA: Vi lyssnar. Börja från början.
 
 # 장면 1 — STANDARDHÖJANDE ÅTGÄRDER
 JOHAN: Leyla har haft förstahandskontrakt sedan 2011, alltså i över tio år. Hyran har höjts lite varje år, som vanligt, efter de årliga förhandlingarna, och det har hon aldrig protesterat mot. Det är helt normalt.
-= 레일라는 2011년부터 1차 계약이야. 그러니까 10년 넘게. 월세는 매년 조금씩 올랐어, 늘 그렇듯이 해마다 하는 협상을 거쳐서. 그건 레일라도 한 번도 이의를 제기한 적 없고. 아주 정상적인 일이야.
+= 레일라는 2011년부터 1차 계약으로 살고 있어. 그러니까 10년 넘게. 월세는 매년 조금씩 올랐어, 늘 그렇듯이 해마다 하는 협상을 거쳐서. 그건 레일라도 한 번도 이의를 제기한 적 없고. 아주 정상적인 일이야.
 ELSA: Ursäkta, vad betyder förstahandskontrakt?
 = 실례지만, ‘1차 계약’이 무슨 뜻이에요?
 JOHAN: Att Leyla hyr direkt av hyresvärden, alltså av Nordhem. Inte av någon annan som själv hyr lägenheten och sedan hyr ut den i andra hand till henne.
 = 레일라가 집주인한테, 그러니까 노르드헴한테 직접 빌린다는 뜻이야. 자기가 집을 빌린 다음에 그걸 레일라한테 다시 빌려주는 다른 사람한테서가 아니라.
 ELSA: Som jag. Jag hyr ett rum i andra hand i Midsommarkransen, och jag vet aldrig riktigt hur länge jag får bo kvar.
-= 저처럼요. 전 미드솜마르크란센에서 2차로 방 하나 빌려요. 그래서 언제까지 살 수 있을지 늘 잘 모르겠어요.
+= 저처럼요. 전 미드솜마르크란센에서 2차 전대로 방 하나 빌려요. 그래서 언제까지 살 수 있을지 늘 잘 모르겠어요.
 ANTON: Och du står i bostadskön?
-= 그리고 임대 대기열엔 서 있어?
+= 그럼 임대 대기열엔 이름 올려놨어?
 ELSA: I tre år. Det är ingenting, säger alla, men jag ställde mig i kön samma vecka som jag flyttade hit från Kiruna.
 = 3년이요. 다들 그건 아무것도 아니래요. 그래도 전 키루나에서 이사 온 바로 그 주에 대기열에 이름을 올렸어요.
-MAJA: I innerstan är kön ungefär tjugo år. Så ja, det är ingenting.
-= 도심은 대기열이 대략 20년이야. 그러니까 맞아, 아무것도 아니지.
+MAJA: I innerstan är kötiden ungefär tjugo år. Så ja, det är ingenting.
+= 도심은 대기 기간이 대략 20년이야. 그러니까 맞아, 아무것도 아니지.
 OXENSTIERNA: Tjugo år? Jag byggde om halva riket på kortare tid.
-= 20년? 난 그보다 짧은 시간에 나라 절반을 다시 세웠네.
+= 20년? 나는 그보다 짧은 시간에 나라 절반을 다시 세웠소.
 JOHAN: Här är det viktiga, så lyssna noga. Paragrafen om ändringar i lägenheten, alltså vad hyresvärden får göra med köket, badrummet och allt annat som hör till bostaden.
-= 여기가 중요한 부분이니까 잘 들어. 집을 바꾸는 것에 관한 조항이야. 그러니까 집주인이 부엌, 욕실, 그리고 집에 딸린 다른 모든 것에 무엇을 해도 되는지.
+= 여기가 중요한 부분이니까 잘 들어. 집 개조에 관한 조항이야. 그러니까 집주인이 부엌, 욕실, 그리고 집에 딸린 다른 모든 것에 무엇을 해도 되는지.
 MAJA: Vad står det?
 = 뭐라고 적혀 있어?
 JOHAN: Ungefär samma sak som lagen. Om hyresvärden vill göra så kallade standardhöjande åtgärder, till exempel ett nytt kök eller ett nytt badrum, och sedan höja hyran för det, så behöver hyresvärden hyresgästens godkännande.
-= 대략 법이랑 같은 내용이야. 집주인이 이른바 ‘표준 상향 조치’, 예를 들어 새 부엌이나 새 욕실 같은 걸 하고 그만큼 월세를 올리려면, 세입자의 동의가 필요해.
+= 대략 법이랑 같은 내용이야. 집주인이 이른바 ‘표준 상향 공사’, 예를 들어 새 부엌이나 새 욕실 같은 걸 하고 그만큼 월세를 올리려면, 세입자의 동의가 필요해.
 ELSA: Godkännande. Det betyder att man säger ja?
 = 동의. 그건 ‘네’라고 한다는 뜻이에요?
 JOHAN: Ja. Och här måste det vara skriftligt, alltså på papper och med namnteckning, inte bara ett snabbt ja i trapphuset.
@@ -87,27 +87,27 @@ JOHAN: Då måste hyresvärden fråga hyresnämnden om lov, och det ska ske för
 = 그럼 집주인이 임대심판위원회에 허가를 받아야 해. 그것도 공사 전에. 새 부엌이 벌써 들어선 다음이 아니라.
 ELSA: Ursäkta, vad är hyresnämnden?
 = 실례지만, 임대심판위원회가 뭐예요?
-JOHAN: En slags domstol för hyresfrågor. Den är snabbare och billigare än en vanlig domstol, och vanliga människor kan gå dit själva utan att vara jurister eller ha någon advokat med sig.
+JOHAN: Ett slags domstol för hyresfrågor. Den är snabbare och billigare än en vanlig domstol, och vanliga människor kan gå dit själva utan att vara jurister eller ha någon advokat med sig.
 = 임대 문제를 다루는 일종의 법원이야. 보통 법원보다 빠르고 싸. 그리고 법률가가 아니어도, 변호사를 데려가지 않아도 보통 사람이 직접 갈 수 있어.
 MAJA: Leyla, fick du något brev från hyresnämnden i våras, innan hantverkarna kom?
 = 레일라, 지난봄에 공사하는 사람들이 오기 전에 임대심판위원회에서 편지 받은 적 있어요?
-LEYLA: Aldrig. Bara breven från Nordhem, och de kom först efteråt. Hantverkarna kom bara en morgon i våras, med sina verktyg och en massa kartonger.
-= 한 번도요. 노르드헴 편지만 받았는데, 그것도 나중에야 왔어요. 공사하는 사람들은 지난봄 어느 날 아침에 그냥 왔어요. 연장이랑 상자를 잔뜩 들고요.
+LEYLA: Aldrig. Bara breven från Nordhem, och de kom först efteråt. Hantverkarna dök bara upp en morgon i våras, med sina verktyg och en massa kartonger.
+= 한 번도요. 노르드헴 편지만 받았는데, 그것도 나중에야 왔어요. 공사하는 사람들은 지난봄 어느 날 아침에 그냥 나타났어요. 연장이랑 상자를 잔뜩 들고요.
 JOHAN: Då har vi papperet från dörren kvar. Var är det?
-= 그럼 남은 건 문 앞 종이네. 어디 있어요?
+= 그럼 이제 문 앞에서 받은 종이가 남았네요. 어디 있어요?
 LEYLA: Här. Reza hittade det i lådan med garantier.
 = 여기요. 레자가 보증서 넣는 서랍에서 찾았어요.
 ELSA: Får jag läsa högt? Jag vill öva.
 = 소리 내서 읽어 봐도 돼요? 연습하고 싶어요.
 JOHAN: Varsågod.
 = 그래.
-ELSA: ”Kvittens. Hyresgästen har lämnat två nycklar till entreprenören för köksarbete.”
+ELSA: ”Kvittens. Hyresgästen har lämnat två nycklar till entreprenören för köksarbetet.”
 = ‘영수증. 세입자는 부엌 공사를 위해 시공업체에 열쇠 두 개를 넘겼음.’
 MAJA: Och sen?
 = 그리고?
 ELSA: Sen ingenting. Datum och namn. Det är allt.
 = 그다음엔 아무것도 없어요. 날짜랑 이름. 그게 다예요.
-JOHAN: Det är en kvittens för nycklar. Inget godkännande.
+JOHAN: Det är en kvittens på nycklar. Inget godkännande.
 = 열쇠 영수증이야. 동의서가 아니라.
 LEYLA: Så jag har inte sagt ja till någonting alls?
 = 그럼 전 아무것에도 ‘네’라고 한 게 아니에요?
@@ -115,7 +115,7 @@ JOHAN: Du har lämnat nycklar, så att hantverkarna kunde komma in medan du var 
 = 열쇠를 넘긴 거예요. 일하러 가 있는 동안 공사하는 사람들이 들어갈 수 있게요. 그건 새 부엌에 ‘네’라고 한 것과 같지 않아요. 월세 인상에 ‘네’라고 한 것과는 더더욱 같지 않고요.
 OXENSTIERNA: En nyckel är ingen namnteckning. Det visste man redan på min tid, när varje kontrakt skulle ha både sigill och vittnen.
 = 열쇠는 서명이 아니지. 내 시절에도 다들 알던 일이오. 그때는 계약마다 인장과 증인이 다 있어야 했으니.
-LEYLA: Jag har inte sovit på två veckor för ett nyckelkvitto.
+LEYLA: Jag har inte sovit på två veckor på grund av ett nyckelkvitto.
 = 열쇠 영수증 때문에 2주 동안 잠을 못 잤네요.
 
 # 장면 2 — BREVET TILL NORDHEM
@@ -125,17 +125,17 @@ MAJA: Vänta. Jag vill ha siffrorna först.
 = 잠깐. 난 먼저 숫자가 필요해.
 DANIEL: Klart du vill.
 = 당연히 그러겠지.
-MAJA: Jag har jämfört med tolv liknande lägenheter i kvarteret, med ungefär samma storlek, samma våning och samma typ av hus. Några har nytt kök, andra inte.
-= 이 구역 비슷한 집 열두 곳이랑 비교했어. 크기도 대략 같고, 층수도, 건물 유형도 같아. 몇 곳은 새 부엌이 있고, 나머지는 없어.
-ELSA: Med bruksvärdet?
-= 사용가치로요?
+MAJA: Jag har jämfört med tolv liknande lägenheter i kvarteret: ungefär lika stora, på samma våning och i samma typ av hus. Några har nytt kök, andra inte.
+= 이 구역 비슷한 집 열두 곳이랑 비교했어. 크기도 대략 같고, 같은 층에, 같은 유형의 건물이야. 몇 곳은 새 부엌이 있고, 나머지는 없어.
+ELSA: Enligt bruksvärdet?
+= 사용가치에 따라서요?
 MAJA: Precis, Elsa. De med nytt kök betalar i snitt niohundra kronor mer i månaden. Inte tvåtusenfyrahundra.
 = 바로 그거야, 엘사. 새 부엌이 있는 집들은 평균 한 달에 900크로나 더 내. 2,400이 아니라.
 LEYLA: Niohundra? Men de vill ha nästan tre gånger så mycket. Det är ju galet.
 = 900이요? 근데 거의 세 배를 달라는 거잖아요. 말도 안 돼요.
 JOHAN: Och ännu viktigare: utan godkännande kan de inte bara höja hyran som de vill. De måste gå via hyresnämnden, och där tittar man just på sådana jämförelser som Maja har gjort.
 = 그리고 더 중요한 건: 동의 없이는 마음대로 월세를 올릴 수 없어요. 임대심판위원회를 거쳐야 하는데, 거기서 보는 게 바로 마야가 한 것 같은 비교예요.
-WICKSELL: Godmorgon. Får jag lägga till en siffra?
+WICKSELL: God morgon. Får jag lägga till en siffra?
 = 좋은 아침이네. 숫자 하나 보태도 되겠나?
 ANTON: Herr Wicksell! Självklart.
 = 빅셀 님! 물론이죠.
@@ -152,8 +152,8 @@ ELSA: Ursäkta, herr Wicksell, varför bryr ni er om hennes kök?
 WICKSELL: För att en hyra är ett pris, och ett riktigt pris uppstår när båda parter kan säga ja eller nej. Ett pris som ingen kan säga nej till är inget pris, det är en skatt.
 = 월세는 가격이니까. 그리고 진짜 가격은 양쪽 모두 ‘예’나 ‘아니요’를 말할 수 있을 때 생기는 걸세. 아무도 거절할 수 없는 가격은 가격이 아니야. 그건 세금이지.
 OXENSTIERNA: Nu talar han som en ekonom igen. Jag behöver mer kaffe.
-= 또 경제학자처럼 말하는군. 커피가 더 필요하겠어.
-JOHAN: Då skriver vi brevet. Elsa, kan du skriva medan jag pratar? Du har tydligast handstil av oss alla.
+= 또 경제학자처럼 말하는군. 커피가 더 있어야겠소.
+JOHAN: Då skriver vi brevet. Elsa, kan du skriva medan jag pratar? Du har den tydligaste handstilen av oss alla.
 = 그럼 편지를 쓰자. 엘사, 내가 말하는 동안 받아 적을 수 있어? 우리 중에 네 글씨가 제일 또박또박하니까.
 ELSA: Ja. Långsamt, tack.
 = 네. 천천히요, 부탁해요.
@@ -162,7 +162,7 @@ JOHAN: ”Till Nordhem Fastigheter. Jag godkänner inte den föreslagna hyreshö
 ELSA: ”…godkänner inte… hyreshöjningen.” Klart.
 = ‘…동의하지 않습니다… 월세 인상에.’ 됐어요.
 JOHAN: ”Jag har inte lämnat något skriftligt godkännande till de standardhöjande åtgärderna. Kvittensen av den fjärde april gäller endast nycklar, som jag lämnade så att arbetet kunde utföras. Jag utgår från att hyran förblir oförändrad tills frågan har prövats.”
-= ‘저는 표준 상향 조치에 대해 어떠한 서면 동의도 하지 않았습니다. 4월 4일 자 영수증은 공사를 할 수 있도록 제가 넘긴 열쇠에 관한 것일 뿐입니다. 이 문제가 심사될 때까지 월세는 변동 없이 유지되는 것으로 알겠습니다.’
+= ‘저는 표준 상향 공사에 대해 어떠한 서면 동의도 하지 않았습니다. 4월 4일 자 영수증은 공사를 할 수 있도록 제가 넘긴 열쇠에 관한 것일 뿐입니다. 이 문제가 심사될 때까지 월세는 변동 없이 유지되는 것으로 알겠습니다.’
 ANTON: Ska vi inte skriva något trevligare? Typ ”vi ser fram emot en dialog” eller ”låt oss hitta en win-win-lösning tillsammans”?
 = 좀 더 부드럽게 쓰면 안 돼? ‘대화를 기대합니다’라든가 ‘함께 윈윈 솔루션을 찾아봅시다’ 같은 거?
 MAJA: Nej, Anton. Kort och tydligt.
@@ -175,7 +175,7 @@ LEYLA: Ska jag skriva under nu?
 = 이제 제가 서명해야 해요?
 JOHAN: Läs det först. Hela. Sen skriver du under.
 = 먼저 읽어요. 전부 다. 그다음에 서명해요.
-LEYLA: Ni har lärt mig något i dag. Aldrig skriva under i en dörr igen, hur trevliga hantverkarna än är och hur bråttom de än har.
+LEYLA: Ni har lärt mig något i dag. Aldrig mer skriva under något i dörren, hur trevliga hantverkarna än är och hur bråttom de än har.
 = 오늘 하나 배웠어요. 다시는 문 앞에서 서명 안 할 거예요. 공사하는 사람들이 아무리 친절해도, 아무리 급하다고 해도요.
 OXENSTIERNA: Det är den viktigaste lektionen i hela juridiken, fru Karimi.
 = 그게 법학 전체에서 가장 중요한 교훈이오, 카리미 부인.
@@ -198,10 +198,10 @@ LEYLA: Kostar det mycket? Hyresnämnden?
 JOHAN: Att ansöka är gratis, och man kan göra det själv, antingen på nätet eller med ett vanligt brev. Och du behöver ingen advokat där.
 = 신청하는 건 무료예요. 인터넷으로든 그냥 편지로든 직접 할 수 있고요. 그리고 거기선 변호사가 필요 없어요.
 LEYLA: Men jag har ju en advokat nu. Hur mycket kostar du?
-= 근데 저 이제 변호사가 있잖아요. 당신은 얼마예요?
+= 근데 저 이제 변호사가 있잖아요. 변호사님은 얼마예요?
 JOHAN: Ingenting.
 = 아무것도요.
-LEYLA: Ingenting? Det kan jag inte ta emot. Jag har betalat för mig i hela mitt liv, även de år när det har varit riktigt svårt.
+LEYLA: Ingenting? Det kan jag inte ta emot. Jag har betalat för mig i hela mitt liv, även de år då det var riktigt svårt.
 = 아무것도요? 그건 받을 수 없어요. 전 평생 제 몫은 제가 냈어요. 정말 힘들었던 해에도요.
 BIGGAN: Jo, det kan du. Det är en regel här, och i mitt kafé är det jag som bestämmer reglerna.
 = 받을 수 있어. 여기 규칙이야. 그리고 내 카페에서는 규칙을 정하는 게 나야.
@@ -215,12 +215,12 @@ DANIEL: Och jag jobbar natt på akuten. Det räcker till kaffet.
 = 그리고 난 응급실 야간 근무를 해. 커피값은 돼.
 BIGGAN: Kaffet bjuder jag på. Det har jag alltid gjort.
 = 커피는 내가 살게. 늘 그래 왔잖아.
-OXENSTIERNA: En stat som tar betalt av de fattiga för rättvisa är ingen stat. Den är en marknad, och på en marknad vinner alltid den som har mest silver i pungen.
+OXENSTIERNA: En stat som tar betalt av de fattiga för rättvisa är ingen stat. Det är en marknad, och på en marknad vinner alltid den som har mest silver i pungen.
 = 가난한 사람에게 정의의 값을 받는 나라는 나라가 아니오. 그건 시장이지. 그리고 시장에서는 언제나 주머니에 은화가 가장 많은 자가 이기는 법이오.
 ELSA: Det var vackert sagt, herr Oxenstierna.
 = 멋진 말씀이에요, 옥센셰르나 님.
-OXENSTIERNA: Det var dyrt att lära sig. Trettio års krig.
-= 배우는 데 비쌌지. 30년 전쟁이었으니.
+OXENSTIERNA: Det var en dyr läxa. Trettio års krig.
+= 비싼 수업이었소. 30년 전쟁이었으니.
 LEYLA: Tack. Allihop. Jag vet inte vad jag ska säga.
 = 고마워요. 모두들. 뭐라고 해야 할지 모르겠어요.
 BIGGAN: Säg ingenting. Ät din macka.
@@ -250,7 +250,7 @@ DANIEL: Leyla. I kväll sover du mer än fyra timmar, helst åtta, och utan att 
 LEYLA: Jag ska försöka, doktorn.
 = 노력해 볼게요, 선생님.
 OXENSTIERNA: Hon sa ”doktorn”! Äntligen.
-= ‘선생님’이라고 했어! 드디어.
+= ‘선생님’이라 했소! 드디어.
 DANIEL: Hon är inte från sextiotalet, herr Oxenstierna. Hon är bara artig.
 = 그분은 60년대 사람이 아니에요, 옥센셰르나 님. 그냥 예의 바른 거예요.
 BIGGAN: Ut med er nu. Jag ska öppna kaféet, och om en kvart står stamgästerna redan och knackar på rutan.
