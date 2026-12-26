@@ -12,8 +12,8 @@ CAST: ELSA | 신입 인턴 (키루나 출신)
 CAST: OXENSTIERNA | 부활한 스웨덴 제국 재상 (1583–1654)
 CAST: WICKSELL | 부활한 경제학자 (1851–1926)
 CAST: LAGERLÖF | 부활한 작가 (1858–1940)
-CAST: ULLA-BRITT | 5층 이웃 주민 · 미망인 · 81세 (가상)
-NOTE: ※ 크리스마스 직전, 회사나 친구들이 모여 먹는 ‘julbord’(크리스마스 뷔페)는 스웨덴 겨울의 큰 행사입니다. 청어 절임(sill), 감자 그라탱 ‘Janssons frestelse’, 미트볼, 햄이 차례로 나옵니다. 그 자리에서 Maja가 처음으로 자기 이야기를 합니다. 공인회계사(auktoriserad revisor)는 회사의 회계를 검사하고 ‘감사보고서(revisionsberättelse)’에 서명합니다. 문제를 발견하면 보고서에 ‘지적(anmärkning)’을 남길 수 있습니다. 2018년의 Maja는 그러지 않았습니다. 문법 초점: 과거의 가정(skulle ha + 과거분사: jag skulle ha skrivit)과 후회 표현. 표현 초점: granska, skriva under, tveka, samvete, ångra.
+CAST: ULLA-BRITT | 6층 이웃 주민 · 미망인 · 81세 (가상)
+NOTE: ※ 크리스마스 직전, 회사나 친구들이 모여 먹는 ‘julbord’(크리스마스 뷔페)는 스웨덴 겨울의 큰 행사입니다. 청어 절임(sill), 감자 그라탱 ‘Janssons frestelse’, 미트볼, 햄이 차례로 나옵니다. 그 자리에서 Maja가 처음으로 자기 이야기를 합니다. 공인회계사(auktoriserad revisor)는 회사의 회계를 검사하고 ‘감사보고서(revisionsberättelse)’에 서명합니다. 문제를 발견하면 보고서에 ‘지적(anmärkning)’을 남길 수 있습니다. 2018 회계연도 감사에서 Maja는 그러지 않았습니다. 문법 초점: 과거의 가정(skulle ha + 수핀(supinum): jag skulle ha skrivit)과 후회 표현. 표현 초점: granska, skriva under, tveka, samvete, ångra.
 
 # 도입 — JULBORDET
 BIGGAN: Välkomna till julbordet, allihop! Innan ni rusar fram vill jag förklara hur det går till här hos mig: först sillen, sen det kalla, sen det varma och sist godiset. I den ordningen, och den som börjar med köttbullarna får diska.
@@ -21,13 +21,13 @@ BIGGAN: Välkomna till julbordet, allihop! Innan ni rusar fram vill jag förklar
 ELSA: Måste man verkligen äta i ordning? I Kiruna tog vi bara det vi ville ha.
 = 정말 순서대로 먹어야 해요? 키루나에선 그냥 먹고 싶은 걸 집었거든요.
 OXENSTIERNA: Ordning är grunden för varje rike, det lärde jag mig av min kung. Och varje julbord.
-= 질서는 모든 왕국의 기초네. 내 왕에게서 배운 것이지. 그리고 모든 크리스마스 뷔페의.
+= 질서는 모든 왕국의 기초요. 내 왕께 배운 것이오. 그리고 모든 크리스마스 뷔페의 기초이기도 하오.
 ANTON: Det finns sju sorters sill. Jag kan inte välja, seriöst.
 = 청어가 일곱 종류야. 진짜 고를 수가 없어.
 MAJA: Senapssill, löksill, matjessill och fyra till. Ta lite av varje, så slipper du välja.
 = 머스터드 청어, 양파 청어, 마티에스 청어, 그리고 네 가지 더. 조금씩 다 먹어, 그럼 고를 필요 없잖아.
-DANIEL: Och Janssons frestelse. Det är det enda jag kan laga själv, så jag tog med en hel form från mitt kök.
-= 그리고 얀손의 유혹. 내가 혼자 만들 수 있는 유일한 요리라서 우리 집 부엌에서 한 판 통째로 가져왔어.
+DANIEL: Och Janssons frestelse. Det är det enda jag kan laga själv, så jag har tagit med en hel form hemifrån.
+= 그리고 얀손의 유혹. 내가 혼자 만들 수 있는 유일한 요리라서 집에서 한 판 통째로 가져왔어.
 ELSA: Ursäkta, vem var Jansson? Och varför blev han frestad?
 = 실례지만, 얀손이 누구였어요? 그리고 왜 유혹을 받았어요?
 LAGERLÖF: Ingen vet säkert. Somliga säger att den fick namn efter en operasångare, andra efter en film. Det är det bästa med den rätten: den har en berättelse som ingen kan bevisa, och därför kan alla berätta sin egen.
@@ -41,26 +41,26 @@ ULLA-BRITT: De kommer, det gör de. Men det är en ny person varje gång, och in
 DANIEL: Varje gång en ny?
 = 매번 새 사람이요?
 ULLA-BRITT: Jag har räknat. Fjorton olika på två veckor. Jag skriver upp namnen i en liten bok vid telefonen.
-= 세어 봤어. 2주 동안 열네 명이 다 달랐어. 전화기 옆 작은 수첩에 이름을 적어 두거든.
-ELSA: Det är fler än alla sorter av sill.
-= 청어 종류보다 많네요.
+= 세어 봤어. 2주 동안 각기 다른 사람이 열네 명이었어. 전화기 옆 작은 수첩에 이름을 적어 두거든.
+ELSA: Det är ju fler än det finns sorters sill.
+= 청어 종류보다도 많네요.
 JOHAN: Det ska vi titta på efter jul, Ulla-Britt. Kommunen har ett ansvar för det. Ett steg i taget.
-= 그건 크리스마스 지나고 봐요, 울라브리트. 거기엔 코뮌 책임도 있어요. 한 걸음씩.
-ULLA-BRITT: Efter jul. Okej. Jag ska överleva julen.
+= 그건 크리스마스 지나고 봐요, 울라브리트. 구청에 책임이 있어요. 한 걸음씩.
+ULLA-BRITT: Efter jul. Okej. Julen ska jag nog överleva.
 = 크리스마스 지나고. 그래. 크리스마스는 버텨 볼게.
 BIGGAN: Du firar julafton hos mig. Det har jag bestämt. Punkt.
 = 크리스마스이브는 우리 집에서 보내. 내가 정했어. 끝.
-ULLA-BRITT: Men du stänger ju klockan två på julafton.
-= 근데 너 크리스마스이브엔 두 시에 닫잖아.
-BIGGAN: Klockan två stänger kaféet. Inte mitt kök.
-= 두 시엔 카페가 닫는 거지. 내 부엌이 아니라.
+ULLA-BRITT: Men du stänger ju klockan tolv på julafton.
+= 근데 너 크리스마스이브엔 정오에 닫잖아.
+BIGGAN: Klockan tolv stänger kaféet. Inte mitt kök.
+= 정오엔 카페가 닫는 거지. 내 부엌이 아니라.
 WICKSELL: Snaps till sillen? Det är traditionen, och den är äldre än jag.
-= 청어엔 스납스? 그게 전통이지, 나보다도 오래된.
-DANIEL: Inte för mig. Jag har nattpass på julafton.
-= 난 안 돼. 크리스마스이브에 야간 근무야.
+= 청어엔 스납스 어떻소? 그게 전통이오. 나보다도 오래된 전통이지요.
+DANIEL: Inte för mig, tack. Jag har nattpass på julafton.
+= 난 됐어. 크리스마스이브에 야간 근무야.
 MAJA: En liten. För modet.
-= 조금만. 용기를 위해.
-ELSA: Modet för vad?
+= 조금만. 용기 내려고.
+ELSA: Mod till vad då?
 = 무슨 용기요?
 MAJA: Det får du se.
 = 곧 알게 될 거야.
@@ -78,33 +78,33 @@ JOHAN: Precis. Juridiskt är det som om de aldrig hade funnits.
 = 바로 그거야. 법적으로는 처음부터 없었던 것과 같아.
 MAJA: Totalt fyrtioentusen kronor tillbaka till tolv pensionärer. Före jul. Jag har räknat två gånger.
 = 합계 41,000크로나가 연금 수령자 열두 명에게 환불돼. 크리스마스 전에. 두 번 계산해 봤어.
-ULLA-BRITT: Kerstin ringde mig i morse, och hon lät som en ung flicka. Hon hade satt på ugnen och bakade lussekatter för första gången på två år.
-= 오늘 아침 셰르스틴이 전화했는데, 목소리가 꼭 어린 아가씨 같았어. 오븐을 켜고 2년 만에 처음으로 사프란 번을 구웠대.
+ULLA-BRITT: Kerstin ringde mig i morse, och hon lät som en ung flicka. Hon hade satt på ugnen och bakat lussekatter för första gången på två år.
+= 오늘 아침 셰르스틴이 전화했는데, 목소리가 꼭 어린 아가씨 같았어. 오븐을 켜고 2년 만에 처음으로 루세카트를 구웠대.
 DANIEL: Ugnen på. Värmen uppe. Läkaren är nöjd.
-= 오븐 켜고. 난방 올리고. 의사는 만족이야.
+= 오븐 켜고. 난방 올리고. 의사로선 만족이야.
 BIGGAN: Det är det bästa jag har hört i dag.
 = 오늘 들은 말 중에 제일 좋네.
 ANTON: Och Konsumentverket? Har de svarat, eller är det fortfarande pending?
 = 그리고 소비자청은? 답 왔어, 아니면 아직 펜딩이야?
 JOHAN: De har öppnat ett ärende. Det visade sig att det finns över trehundra anmälningar mot Nordel i hela landet, från Ystad till Haparanda.
-= 사건을 열었대. 알고 보니 노르델을 상대로 한 신고가 이스타드에서 하파란다까지 전국에 300건이 넘는대.
+= 사건으로 접수했대. 알고 보니 노르델을 상대로 한 신고가 이스타드에서 하파란다까지 전국에 300건이 넘는대.
 WICKSELL: Trehundra. Och alla trodde att de var ensamma, att det var deras eget fel att de inte läste det finstilta.
-= 300건. 그리고 다들 자기만 그런 줄 알았지. 깨알 같은 글씨를 안 읽은 자기 잘못이라고.
+= 300건이라. 그런데 다들 자기만 그런 줄 알았구려. 깨알 같은 글씨를 안 읽은 자기 잘못이라고.
 ELSA: Som Shirin. Som de tolv familjerna.
 = 쉬린 씨처럼요. 열두 가족처럼요.
-LAGERLÖF: Det är det vanligaste missförståndet i världen: att man är ensam. Jag har skrivit om det i hela mitt liv, från Gösta Berling till Nils Holgersson.
-= 그게 세상에서 가장 흔한 오해죠: 자기 혼자라는 것. 난 평생 그것에 대해 썼어요. 예스타 베를링부터 닐스 홀게르손까지.
+LAGERLÖF: Det är det vanligaste missförståndet i världen: att man är ensam. Jag har skrivit om det hela mitt liv, från Gösta Berling till Nils Holgersson.
+= 그게 세상에서 가장 흔한 오해죠: 자기 혼자라는 것. 난 평생 그것에 대해 썼어요. 『예스타 베를링 이야기』부터 『닐스 홀게르손』까지.
 OXENSTIERNA: Och det mest användbara. För den som vill styra.
-= 그리고 가장 쓸모 있는 오해지. 다스리고 싶은 자에게는.
+= 그리고 가장 쓸모 있는 오해이기도 하오. 다스리려는 자에게는.
 BIGGAN: Inte vid mitt julbord, Axel.
 = 내 크리스마스 뷔페에선 그런 말 금지야, 악셀.
 ANTON: Jag har en fråga. Hur kunde Nordel hålla på så här i flera år? Granskade ingen dem? Det finns väl någon form av oversight?
 = 질문 하나. 노르델은 어떻게 몇 년 동안 이럴 수 있었지? 아무도 감시 안 했어? 무슨 오버사이트 같은 게 있을 거 아냐?
 MAJA: Någon granskade dem. Varje år. En revisor.
-= 누군가 감시했어. 매년. 회계사가.
+= 누군가 검사했어. 매년. 회계사가.
 DANIEL: Och revisorn sa ingenting?
 = 그리고 그 회계사는 아무 말도 안 했고?
-MAJA: Revisorn granskar räkenskaperna, inte affärsmodellen. Om siffrorna stämmer och pengarna finns där de ska finnas, så skriver man under. Det är vad de lär en.
+MAJA: Revisorn granskar räkenskaperna, inte affärsmodellen. Om siffrorna stämmer och pengarna finns där de ska finnas, så skriver man under. Det är det man får lära sig.
 = 회계사는 장부를 검사해, 사업 방식이 아니라. 숫자가 맞고 돈이 있어야 할 곳에 있으면 서명하는 거야. 그렇게 배우지.
 ELSA: Det låter som Johans pappa. ”Juridik är inte moral.”
 = 요한 아버지 말 같네요. ‘법은 도덕이 아니다.’
@@ -147,11 +147,11 @@ MAJA: Exakt. Miljarder som gick in och ut, varje dag, utan att någon frågade v
 ELSA: Ursäkta, är det penningtvätt?
 = 실례지만, 그게 돈세탁이에요?
 MAJA: Det såg ut som det. Som Noels konto, fast tusen gånger större.
-= 그렇게 보였어. 노엘 계좌 같은 거지, 천 배 큰.
+= 그렇게 보였어. 노엘 계좌랑 같은 거지, 천 배는 큰.
 DANIEL: Och vad gjorde du med allt det där?
 = 그래서 그걸 다 가지고 어떻게 했어?
 MAJA: Jag skrev en promemoria. Elva sidor, med tabeller och kontonummer. Jag var mycket noggrann, kanske noggrannare än någonsin. Jag satt uppe tre nätter.
-= 메모를 썼어. 열한 장, 표랑 계좌 번호까지 넣어서. 아주 꼼꼼하게 했어. 아마 그 어느 때보다도. 사흘 밤을 새웠어.
+= 메모를 썼어. 열한 쪽, 표랑 계좌 번호까지 넣어서. 아주 꼼꼼하게 했어. 아마 그 어느 때보다도. 사흘 밤을 새웠어.
 ANTON: Det tror jag gärna. Du är the most noggrann person I know.
 = 그건 믿어 의심치 않아. 넌 내가 아는 가장 꼼꼼한 사람이야.
 MAJA: Och sen fick jag ett samtal en kväll, från någon på bankens compliance-avdelning. En kvinna. Hon lät trött, som någon som inte hade sovit på länge. Hon sa: ”Du har sett samma sak som jag. Skriv det.”
@@ -169,7 +169,7 @@ ELSA: Vad sa han?
 MAJA: Han sa: ”Revision är inte moral, Maja. Vi granskar räkenskaperna, och räkenskaperna stämmer.” Sen gav han tillbaka papperen och sa: ”Saltsjöbanken är vår största kund.”
 = 이렇게 말했어: ‘감사는 도덕이 아니야, 마야. 우린 장부를 검사하고, 장부는 맞아.’ 그러고는 서류를 돌려주면서: ‘살트셰은행은 우리 최대 고객이야.’
 OXENSTIERNA: Det sista var det enda sanna han sa. Resten var bara ord för att slippa skämmas.
-= 마지막 말이 그자가 한 유일한 진실이군. 나머지는 부끄러움을 피하려는 말일 뿐이고.
+= 마지막 말이 그자가 한 유일한 진실이군. 나머지는 부끄러움을 피하려는 말일 뿐이오.
 
 # 절정 — REVISIONSBERÄTTELSEN
 LAGERLÖF: Och vad gjorde du sen?
@@ -178,8 +178,8 @@ MAJA: Jag skrev under revisionsberättelsen. Utan anmärkning. Ren.
 = 감사보고서에 서명했어. 지적 없이. 깨끗하게.
 ELSA: Utan anmärkning. Det betyder att du sa att allt var bra?
 = 지적 없이. 그건 다 괜찮다고 했다는 뜻이에요?
-MAJA: Det betyder att jag sa att jag inte hade hittat något fel. Trots att jag hade hittat elva sidor fel och lagt dem i en mapp.
-= 아무 잘못도 찾지 못했다고 말했다는 뜻이야. 열한 장 분량의 잘못을 찾아서 파일에 넣어 놓고도.
+MAJA: Det betyder att jag sa att jag inte hade hittat något fel. Trots att jag hade hittat elva sidor med fel och lagt dem i en mapp.
+= 아무 잘못도 찾지 못했다고 말했다는 뜻이야. 열한 쪽 분량의 잘못을 찾아서 파일에 넣어 놓고도.
 DANIEL: Och promemorian?
 = 그럼 그 메모는?
 MAJA: Den ligger i en låda hemma, längst ner i garderoben. Under mina vinterskor, där jag inte behöver se den.
@@ -193,15 +193,15 @@ BIGGAN: Som en sten i skon. Man går ändå, men det gör ont.
 JOHAN: Men varför skrev du under, Maja, när du visste?
 = 근데 알면서 왜 서명했어, 마야?
 MAJA: För att jag var trettiotvå och nyss auktoriserad. För att jag hade ett stort lån på en lägenhet och inga besparingar. För att alla andra på byrån hade skrivit under förut, år efter år, och ingen hade blivit straffad. Och för att jag var rädd, om jag ska vara ärlig.
-= 서른둘에 막 자격을 땄으니까. 아파트 대출은 크고 모아 둔 돈은 없었으니까. 법인의 다른 사람들도 다 해마다 전에 서명했고, 아무도 처벌받지 않았으니까. 그리고 솔직히 말하면, 무서웠으니까.
+= 서른둘에 막 자격을 땄으니까. 아파트 대출은 크고 모아 둔 돈은 없었으니까. 법인 사람들은 다들 그전에도 해마다 서명해 왔는데 아무도 처벌받지 않았으니까. 그리고 솔직히 말하면, 무서웠으니까.
 ELSA: ”Alla gör det.”
 = ‘다들 그렇게 한다.’
 MAJA: Ja. Samma mening. Jag hör den överallt nu: hos Shirin, hos Noel, hos Nordel. Och värst av allt hos mig själv, när jag ligger vaken klockan tre på natten.
 = 응. 같은 문장. 이제 어디서나 들려: 쉬린한테서, 노엘한테서, 노르델한테서. 그리고 제일 끔찍하게는, 새벽 세 시에 잠 못 들고 누워 있을 때 나 자신한테서.
-WICKSELL: Jag skulle ha skrivit anmärkningen. Men det är lätt att säga för en död man som aldrig har haft ett bostadslån.
-= 나라면 지적을 썼을 거네. 하지만 주택 대출 한 번 없어 본 죽은 사람이 하기엔 쉬운 말이지.
-MAJA: Jag skulle ha skrivit den också. Det är det värsta. Jag vet exakt vad jag skulle ha skrivit, ord för ord, vilka konton jag skulle ha nämnt och vilka frågor jag skulle ha ställt. Jag har skrivit det i huvudet tusen gånger.
-= 나도 썼어야 했어요. 그게 제일 나빠요. 뭘 써야 했는지 정확히 알아요. 한 글자 한 글자, 어떤 계좌를 언급하고 어떤 질문을 던졌어야 했는지. 머릿속으로 천 번은 썼어요.
+WICKSELL: Jag skulle ha skrivit anmärkningen. Men det är lätt för en död man att säga, en som aldrig har haft ett bostadslån.
+= 나라면 지적을 썼을 거요. 하지만 주택 대출 한 번 없어 본 죽은 사람이니 하기 쉬운 말이오.
+MAJA: Jag borde ha skrivit den. Det är det värsta. Jag vet exakt vad jag skulle ha skrivit, ord för ord, vilka konton jag skulle ha nämnt och vilka frågor jag skulle ha ställt. Jag har skrivit det i huvudet tusen gånger.
+= 저는 그걸 썼어야 했어요. 그게 제일 괴로워요. 뭘 썼을지 정확히 알아요. 한 글자 한 글자, 어떤 계좌를 언급하고 어떤 질문을 던졌을지. 머릿속으로 천 번은 썼어요.
 DANIEL: Vad hände med banken sen, efter din underskrift?
 = 네가 서명한 뒤에 은행은 어떻게 됐어?
 MAJA: Ingenting. Ingen skandal, ingen artikel, ingen utredning. Det var som om det aldrig hade hänt. Jag slutade på byrån 2020.
@@ -235,11 +235,11 @@ OXENSTIERNA: Fru revisor. Får jag säga en sak?
 MAJA: Säg.
 = 하세요.
 OXENSTIERNA: Jag har skrivit under fred med påven och krig med kejsaren, och båda gångerna visste jag att jag kanske hade fel. En kansler som väntar tills han är säker skriver aldrig under någonting alls. Man lever med det man har gjort. Eller så gör man något åt det, medan man ännu kan.
-= 난 교황과의 평화에도, 황제와의 전쟁에도 서명했소. 두 번 다 내가 틀렸을지도 모른다는 걸 알았지. 확신이 설 때까지 기다리는 재상은 아무것에도 서명하지 못하는 법이오. 사람은 자기가 한 일을 안고 살아가오. 아니면 아직 할 수 있을 때 그것에 대해 뭔가를 하든가.
-DANIEL: Ni skrev aldrig fred med påven, herr Oxenstierna. Det vet till och med jag.
+= 난 교황과의 평화에도, 황제와의 전쟁에도 서명했소. 두 번 다 내가 틀렸을지도 모른다는 걸 알았소. 확신이 설 때까지 기다리는 재상은 아무것에도 서명하지 못하는 법이오. 사람은 자기가 한 일을 안고 살아가오. 아니면 아직 할 수 있을 때 그것에 대해 뭔가를 하든가 말이오.
+DANIEL: Ni skrev aldrig under någon fred med påven, herr Oxenstierna. Det vet till och med jag.
 = 교황과 평화 조약을 맺은 적은 없으시잖아요, 옥센셰르나 님. 그건 저도 알아요.
 OXENSTIERNA: Det var en bild igen. Låt mig ha mina bilder på julen, herr doktor.
-= 또 비유였네. 크리스마스엔 비유 좀 하게 해 주게, 의사 양반.
+= 또 비유였소. 크리스마스엔 비유 좀 하게 해 주시오, 의사 양반.
 ULLA-BRITT: Maja, kära du. Vet du vad Göte sa om misstag?
 = 마야, 얘야. 예테가 실수에 대해 뭐라고 했는지 아니?
 MAJA: Nej?
@@ -251,17 +251,17 @@ MAJA: Göte var klok.
 ULLA-BRITT: Göte var tråkig. Men han hade rätt ibland, och det irriterade mig hela vårt äktenskap.
 = 예테는 지루했어. 근데 가끔은 옳았지. 그게 결혼 생활 내내 얄미웠어.
 WICKSELL: De tråkiga har ofta rätt, det vet varje nationalekonom. Det är därför ingen lyssnar på dem.
-= 지루한 사람들이 옳은 경우가 많지. 경제학자라면 다 아는 사실이네. 그래서 아무도 그들 말을 안 듣고.
+= 지루한 사람들이 옳은 경우가 많지. 경제학자라면 다 아는 사실이오. 그래서 아무도 그들 말을 안 듣는 거요.
 ELSA: Maja, får jag krama dig? Som Daniel?
 = 마야, 안아도 돼요? 다니엘처럼요?
 MAJA: En kort. Revisorer kramas inte länge.
 = 짧게. 회계사는 오래 안 안아.
 ELSA: Tre sekunder. Det räknas.
-= 3초. 그것도 쳐요.
+= 3초. 그것도 포옹으로 쳐요.
 ANTON: God jul, alla. Nästan.
 = 메리 크리스마스, 다들. 거의.
 DANIEL: ”Nästan god jul.” Det är det mest svenska jag har hört, och jag har hört mycket på akuten.
-= ‘거의 메리 크리스마스.’ 지금까지 들은 것 중 제일 스웨덴다운 말이다. 응급실에서 별말을 다 들어 봤는데도.
+= ‘거의 메리 크리스마스.’ 지금까지 들은 것 중 제일 스웨덴다운 말이야. 응급실에서 별말을 다 들어 봤는데도.
 BIGGAN: Och på torsdag är det julafton. Ulla-Britt hos mig. Och alla som inte har någonstans att gå, för det finns alltid plats och mat för en hel armé.
 = 그리고 목요일은 크리스마스이브야. 울라브리트는 우리 집. 그리고 갈 데 없는 사람은 다 와. 자리도 언제나 있고, 군대 하나 먹일 음식도 있으니까.
-NEXT: 2부 7화 — «Ensam på julafton»(크리스마스이브에 혼자) — 두 주 동안 홈케어 직원이 열여섯 번 바뀐 Ulla-Britt. 오후 세 시 TV의 «Kalle Anka». 사무소 사람들이 각자의 크리스마스를 미루고 Biggan의 부엌에 모인다.
+NEXT: 2부 7화 — «Ensam på julafton»(크리스마스이브에 혼자) — 몇 주 사이 홈케어 직원이 열여섯 명이나 바뀐 Ulla-Britt. 오후 세 시 TV의 «Kalle Anka». 사무소 사람들이 각자의 크리스마스를 미루고 Biggan의 부엌에 모인다.
