@@ -13,37 +13,37 @@ CAST: INGRID | 전 Saltsjöbanken 컴플라이언스 책임자
 CAST: LOVISA | 경제범죄청 검사 (가상)
 CAST: LAGMAN | Svea 고등법원 재판장 (가상)
 CAST: GUSTAF | Johan의 아버지 · 복역을 앞둔 전 변호사 (가상)
-NOTE: ※ 스톡홀름 지역의 항소심은 감라스탄의 오래된 궁전 건물에 있는 Svea 고등법원(Svea hovrätt)에서 열립니다. 고등법원은 1심 판결을 유지하거나(fastställa) 바꿀(ändra) 수 있습니다. 항소하지 않은 판결은 확정(laga kraft)됩니다. Gustaf는 항소하지 않았기 때문에 그의 1심 판결은 이미 확정됐고, 교정청(Kriminalvården)이 정한 날에 교도소에 출석(inställelse)해야 합니다. 그는 변호사협회에서도 제명(uteslutning)됐습니다. 45년 된 사무소 문에서 금색 글자가 내려집니다. 문법 초점: 판결문 문체(hovrätten fastställer, ändrar tingsrättens dom)와 작별의 말. 표현 초점: överklaga, fastställa, ändra, laga kraft, farväl.
+NOTE: ※ 스톡홀름 지역의 항소심은 감라스탄의 오래된 궁전 건물에 있는 Svea 고등법원(Svea hovrätt)에서 열립니다. 고등법원은 1심 판결을 유지하거나(fastställa) 바꿀(ändra) 수 있습니다. 항소 기간(3주) 안에 항소하지 않은 판결은 확정(laga kraft)됩니다. Gustaf는 항소하지 않았기 때문에 그의 1심 판결은 이미 확정됐고, 교정청(Kriminalvården)이 정한 날에 교도소에 출석(inställelse)해야 합니다. 그는 변호사협회에서도 제명(uteslutning)됐습니다. 45년 된 사무소 문에서 금색 글자를 떼어 냅니다. 문법 초점: 판결문 문체(hovrätten fastställer, ändrar tingsrättens dom)와 작별의 말. 표현 초점: överklaga, fastställa, ändra, laga kraft, farväl.
 
 # 도입 — SVEA HOVRÄTT
 ELSA: Wrangelska palatset. Det ser ännu mer ut som ett slott än tingsrätten, med tornen och den stora gården. Är det verkligen en domstol?
 = 브랑엘 궁전. 탑들이랑 넓은 안뜰까지, 지방법원보다 훨씬 더 성 같아요. 정말 법원이에요?
-OXENSTIERNA: Det är ett slott, mitt barn, och jag har varit här. När det byggdes var Wrangel en ung general med större ambitioner än förstånd, och han ville att hela Stockholm skulle se hans hus från vattnet. Jag tyckte inte om honom. Han byggde palats som om krigsbytet aldrig skulle ta slut.
-= 성 맞단다, 얘야. 난 여기 와 봤네. 이게 지어질 때 브랑엘은 분별보다 야심이 큰 젊은 장군이었고, 스톡홀름 전체가 물 위에서 자기 집을 보길 바랐지. 난 그자를 좋아하지 않았어. 전리품이 영영 바닥나지 않을 것처럼 궁전을 지어 댔거든.
+OXENSTIERNA: Det är ett slott, mitt barn, och jag har varit här. När det byggdes om var Wrangel en fältmarskalk med större ambitioner än förstånd, och han ville att hela Stockholm skulle se hans hus från vattnet. Jag tyckte inte om honom. Han byggde palats som om krigsbytet aldrig skulle ta slut.
+= 성이 맞소, 얘야. 나도 여기 와 보았소. 이 집을 새로 고쳐 지을 때 브랑엘은 분별보다 야심이 큰 원수였고, 스톡홀름 사람 모두가 물 위에서 자기 집을 우러러보기를 바랐소. 나는 그자를 좋아하지 않았소. 전리품이 영영 바닥나지 않을 것처럼 궁전을 지어 댔으니.
 JOHAN: Hovrätten har legat här sedan sjuttonhundratalet, alltså nästan lika länge som vi har haft tryckfrihet i Sverige.
 = 고등법원은 1700년대부터 여기 있었어. 그러니까 스웨덴에 출판의 자유가 있었던 기간만큼이나 오래된 셈이지.
-INGRID: Lovisa sa att de skulle ta målet först i vår. Nu är det november, och jag hade ställt in mig på en lång vinter av väntan.
-= 로비사가 봄에나 사건을 다룰 거라고 했는데. 지금 11월이잖아요. 난 기다림으로 긴 겨울을 보낼 각오를 하고 있었어요.
-LOVISA: Hovrätten prioriterade det. Rehnberg sitter häktad, och när någon sitter frihetsberövad i väntan på en dom som har vunnit laga kraft måste domstolarna skynda på. Man får inte låta en människa sitta inlåst längre än nödvändigt bara för att kalendern är full.
+INGRID: Lovisa sa att de skulle ta målet först i vår. Nu är det november, och jag hade ställt in mig på en lång vinter av väntande.
+= 로비사는 봄에나 사건을 다룰 거라고 했어요. 그런데 지금 11월이잖아요. 난 기나긴 겨울 내내 기다릴 각오를 하고 있었는데.
+LOVISA: Hovrätten prioriterade målet. Rehnberg sitter häktad, och när någon sitter frihetsberövad i väntan på en dom som har vunnit laga kraft måste domstolarna skynda på. Man får inte låta en människa sitta inlåst längre än nödvändigt bara för att kalendern är full.
 = 고등법원이 우선순위를 뒀어요. 렌베리가 구금돼 있잖아요. 누가 확정 판결을 기다리며 자유를 빼앗긴 상태면 법원은 서둘러야 해요. 일정이 꽉 찼다는 이유만으로 사람을 필요 이상 가둬 둘 수는 없거든요.
 ELSA: Och i dag är det dom?
 = 그리고 오늘 판결이에요?
 LOVISA: I dag är det dom. Förhandlingen hölls i oktober och tog bara tre dagar, mycket kortare än i tingsrätten.
 = 오늘 판결이에요. 공판은 10월에 열렸는데 사흘밖에 안 걸렸어요. 지방법원보다 훨씬 짧았죠.
 MAJA: Varför kortare?
-= 왜 짧아요?
+= 왜 짧았어요?
 LOVISA: Hovrätten tittar framför allt på det som har överklagats, inte på hela målet från början. Dessutom har de redan videoinspelningarna från tingsrätten, så vittnena behövde inte komma tillbaka och berätta allt en gång till. Domarna satt helt enkelt och tittade på skärmar.
 = 고등법원은 사건 전체를 처음부터 보는 게 아니라 주로 항소된 부분을 봐요. 게다가 지방법원 영상 녹화가 이미 있어서 증인들이 다시 와서 전부 한 번 더 이야기할 필요가 없었어요. 판사들은 그냥 앉아서 화면을 봤죠.
 INGRID: Så de har sett mig på video. Jag hoppas att jag såg trovärdig ut och inte bara trött.
 = 그럼 영상으로 날 봤겠네요. 그냥 지쳐 보이기만 한 게 아니라 신빙성 있어 보였길 바라요.
-DANIEL: Du såg ut som en som har väntat sju år och äntligen fick säga det, och som inte tänkte sluta förrän alla hade hört.
+DANIEL: Du såg ut som en som hade väntat i sju år och äntligen fick säga det, och som inte tänkte sluta förrän alla hade hört.
 = 7년 기다리다 마침내 말하게 된 사람, 모두가 들을 때까지 멈출 생각이 없는 사람처럼 보였어요.
 INGRID: Det är samma sak.
-= 그게 같은 거예요.
+= 그게 그거예요.
 JOHAN: Och pappa? Är han här, eller har han valt att stanna hemma?
-= 그리고 아버지는요? 여기 계세요, 아니면 집에 계시기로 하셨어요?
+= 그리고 아버지는요? 여기 오셨어요, 아니면 집에 계시기로 하신 거예요?
 LOVISA: Nej, han är inte här. Hans dom vann laga kraft i september, eftersom han inte överklagade. Han har inställelse på fredag.
-= 아니요, 안 오셨어요. 항소하지 않으셔서 그분 판결은 9월에 확정됐어요. 금요일에 출석하세요.
+= 아니요, 안 오셨어요. 항소하지 않으셔서 그분 판결은 9월에 확정됐어요. 금요일이 출석일이에요.
 ELSA: Inställelse?
 = 출석이요?
 JOHAN: Det betyder att man själv åker till anstalten, alltså fängelset, en viss dag och en viss tid som Kriminalvården har bestämt.
@@ -55,21 +55,21 @@ JOHAN: För den som har dömts till ett kortare straff och inte anses farlig, of
 BIGGAN: Ett brev. Allt i Sverige börjar och slutar med ett brev, till och med ett fängelsestraff.
 = 편지. 스웨덴에선 모든 게 편지로 시작하고 편지로 끝나네. 징역형까지도.
 OXENSTIERNA: I mitt rike började allt med ett svärd, och det slutade ofta med ett också.
-= 내 왕국에선 모든 게 칼로 시작했지. 그리고 끝도 칼로 나는 일이 많았고.
+= 내 왕국에선 모든 것이 칼로 시작했소. 그리고 끝도 칼로 나는 일이 많았소.
 ELSA: Och var ska han sitta? I Stockholm?
-= 그럼 어디서 지내세요? 스톡홀름에서요?
+= 그럼 어디서 복역하세요? 스톡홀름에서요?
 JOHAN: En öppen anstalt utanför Stockholm. Han får arbeta, han får ringa och han får ta emot besök, även om allt är noga reglerat.
 = 스톡홀름 밖의 개방 교도소. 일할 수 있고, 전화할 수 있고, 면회도 받을 수 있어. 전부 엄격하게 규정돼 있긴 하지만.
 LAGMAN: Svea hovrätt meddelar dom i mål B 7712-27.
-= Svea 고등법원은 사건 번호 B 7712-27에 대해 판결을 선고합니다.
+= 스베아 고등법원은 사건 번호 B 7712-27에 대해 판결을 선고합니다.
 BIGGAN: Tyst nu. Alla.
-= 이제 조용. 다들.
+= 이제 조용히. 다들.
 
 # 장면 1 — DOMEN I HOVRÄTTEN
 LAGMAN: Hovrätten fastställer tingsrättens dom avseende Carl-Adam Rehnberg. Påföljden bestäms till fängelse i fem år.
 = 고등법원은 칼아담 렌베리에 관한 지방법원 판결을 유지합니다. 형은 징역 5년으로 정합니다.
-ELSA: Fastställer. Det betyder samma?
-= 유지한다. 그건 같다는 뜻이에요?
+ELSA: Fastställer. Betyder det samma sak?
+= 유지한다. 같다는 뜻이에요?
 JOHAN: Samma. Hovrätten håller med tingsrätten, både om skulden och om straffet.
 = 같다는 거야. 고등법원이 유죄 판단에서도 형량에서도 지방법원에 동의한다는 거지.
 DANIEL: Fem år. Igen.
@@ -82,29 +82,29 @@ LAGMAN: Avseende den tidigare kreditchefen ändrar hovrätten tingsrättens dom.
 = 전 여신 책임자에 관해서는 고등법원이 지방법원 판결을 변경합니다.
 INGRID: …
 = ……
-LAGMAN: Hovrätten finner det utrett att han mottog Ingrid Falks rapport från 2017, eftersom hans namn finns på sändlistan. Han har därmed haft kännedom om riskerna men underlåtit att agera, trots att det ingick i hans ansvar. Han döms för penningtvättsbrott till fängelse i ett år och sex månader.
-= 고등법원은 그의 이름이 수신자 명단에 있으므로 그가 잉리드 팔크의 2017년 보고서를 받았다는 점이 규명되었다고 판단합니다. 따라서 그는 위험을 알고 있었음에도, 그것이 자신의 책임에 속했는데도 조치를 취하지 않았습니다. 그는 돈세탁 범죄로 징역 1년 6개월에 처합니다.
+LAGMAN: Hovrätten finner det utrett att han mottog Ingrid Falks rapport från 2017, eftersom hans namn finns på sändlistan. Han har därmed haft kännedom om riskerna men underlåtit att agera, trots att det ingick i hans ansvar. Han döms för näringspenningtvätt till fängelse i ett år och sex månader.
+= 고등법원은 그의 이름이 수신자 명단에 있으므로 그가 잉리드 팔크의 2017년 보고서를 받았다는 점이 규명되었다고 판단합니다. 따라서 그는 위험을 알고 있었고, 조치를 취하는 것이 자신의 책임에 속했는데도 아무 조치도 취하지 않았습니다. 그를 영업상 돈세탁죄로 징역 1년 6개월에 처합니다.
 ELSA: Sändlistan! Ingrids sändlista!
 = 수신자 명단! 잉리드 씨의 수신자 명단!
-BIGGAN: Tyst, gumman! Vi är i en hovrätt!
-= 쉿, 얘야! 고등법원이야!
+BIGGAN: Tyst, gumman! Vi är i hovrätten!
+= 쉿, 얘야! 여긴 고등법원이야!
 ELSA: Förlåt. Men… sändlistan!
 = 죄송해요. 근데… 수신자 명단!
 INGRID: Jag skrev den klockan nio på kvällen den sjuttonde mars 2017, ensam på kontoret med en kall kopp kaffe. Jag minns att jag satt länge med markören i adressfältet och tvekade om jag skulle ta med hans namn eller inte.
-= 내가 썼어요. 2017년 3월 17일 밤 아홉 시에, 식은 커피 한 잔을 두고 사무실에 혼자 앉아서. 주소 칸에 커서를 둔 채 한참 앉아서 그 사람 이름을 넣을지 말지 망설였던 게 기억나요.
+= 2017년 3월 17일 밤 아홉 시에 썼어요. 식은 커피 한 잔을 앞에 두고 사무실에 혼자 있었죠. 주소 칸에 커서를 둔 채 그 사람 이름을 넣을지 말지 한참 망설였던 게 기억나요.
 DANIEL: Varför tvekade du, om du visste att han borde läsa den?
 = 그 사람이 읽어야 한다는 걸 알았는데 왜 망설였어요?
 INGRID: För att han var min chefs chef. Man skickar inte rapporter uppåt i en bank, och ingen tittar uppåt om man inte måste.
-= 내 상사의 상사였으니까요. 은행에선 위로 보고서를 안 보내요. 그리고 꼭 그래야 하는 게 아니면 아무도 위를 안 봐요.
-OXENSTIERNA: Men du tittade uppåt.
-= 하지만 당신은 위를 봤지.
+= 내 상사의 상사였으니까요. 은행에선 보고서를 윗선으로 안 올려요. 그리고 꼭 그래야 하는 게 아니면 아무도 위를 안 봐요.
+OXENSTIERNA: Men ni tittade uppåt.
+= 하지만 그대는 위를 보았소.
 INGRID: Jag tittade uppåt. Och tio år senare såg en hovrätt det.
 = 위를 봤죠. 그리고 10년 뒤에 고등법원이 그걸 봤어요.
 LOVISA: Det var det viktigaste dokumentet i hela målet, och det visste ingen av oss från början. Inte ett kreditbeslut, inte en årsredovisning, inte ett enda avtal, utan en sändlista. En lista med namn som någon hade skrivit en sen kväll för att hon inte ville vara ensam om att veta.
 = 사건 전체에서 가장 중요한 문서였어요. 처음엔 우리 중 누구도 몰랐지만요. 대출 결정서도, 연간 보고서도, 계약서 한 장도 아니라 수신자 명단. 혼자만 알고 있고 싶지 않았던 누군가가 늦은 밤에 쓴, 이름이 적힌 목록이요.
-MAJA: Det är alltid de små papperen som avgör till slut. Kvittensen för nycklar. Margits brev. Sändlistan.
-= 결국엔 늘 작은 종이들이 결정해. 열쇠 영수증. 마르기트의 편지. 수신자 명단.
-ELSA: Och mitt nyckelkvitto från posten.
+MAJA: Det är alltid de små papperen som avgör till slut. Leylas nyckelkvitto. Margits brev. Sändlistan.
+= 결국엔 늘 작은 종이들이 결정해. 레일라의 열쇠 영수증. 마르기트의 편지. 수신자 명단.
+ELSA: Och mitt kvitto från posten.
 = 그리고 우체국에서 받은 제 영수증.
 BIGGAN: Det var ett riktigt bra kvitto, gumman.
 = 그건 정말 좋은 영수증이었지, 얘야.
@@ -113,15 +113,15 @@ LAGMAN: Domen kan överklagas till Högsta domstolen, men prövningstillstånd k
 ELSA: Prövningstillstånd. Betyder det att Högsta domstolen måste vilja ta målet?
 = 상고 허가. 대법원이 사건을 받고 싶어 해야 한다는 뜻이에요?
 JOHAN: Precis. Och det gör de nästan aldrig, bara om målet rör en viktig principfråga som kan vägleda andra domstolar.
-= 바로 그거야. 그리고 거의 절대 안 받아. 다른 법원들에 기준이 될 만한 중요한 원칙 문제가 걸린 사건일 때만.
-LOVISA: Det här tror jag inte att de tar, eftersom hovrätten bara har tillämpat gällande rätt. Domen kommer att stå.
-= 고등법원은 현행법을 적용했을 뿐이니까 이건 안 받을 거라고 봐요. 판결이 그대로 갈 거예요.
+= 바로 그거야. 그리고 대법원은 거의 안 받아줘. 다른 법원들에 기준이 될 만한 중요한 원칙 문제가 걸린 사건일 때만.
+LOVISA: Det här tror jag inte att de tar, eftersom hovrätten bara har tillämpat gällande rätt. Domen kommer att stå sig.
+= 고등법원은 현행법을 적용했을 뿐이니까 이건 안 받을 거라고 봐요. 판결은 그대로 유지될 거예요.
 INGRID: Så det är över?
 = 그럼 끝난 거예요?
 LOVISA: Det här är över. Utredningen om Anatol Brenner fortsätter däremot, tillsammans med myndigheterna på Cypern och i Litauen, och den kommer att ta år. Internationella ärenden går långsamt, eftersom varje begäran om hjälp måste skickas, översättas och godkännas i flera led.
 = 이건 끝났어요. 반면에 아나톨 브레너에 대한 수사는 키프로스, 리투아니아 당국과 함께 계속되고, 몇 년은 걸릴 거예요. 국제 사건은 느려요. 협조 요청 하나하나를 보내고, 번역하고, 여러 단계에서 승인받아야 하거든요.
 MAJA: Och vi? Är vi klara nu, alla vi vid Biggans bord?
-= 그럼 우리는요? 이제 끝난 거예요, 비간 식탁의 우리 모두?
+= 그럼 우리는요? 이제 끝난 거예요? 비간 식탁에 모인 우리 모두요?
 LOVISA: Ni är klara. Om ni inte hittar fler kartonger, förstås.
 = 끝났어요. 물론 상자를 더 찾지 않는다면요.
 
@@ -131,27 +131,27 @@ INGRID: Får jag gå ut en stund? Jag behöver luft.
 MAJA: Jag följer med.
 = 같이 갈게요.
 ELSA: Riddarholmen. Härifrån ser man Mälaren och Stadshuset, och vattnet är nästan svart i det här ljuset.
-= 리다르홀멘. 여기서 멜라렌 호수랑 시청이 보여요. 이 빛 속에선 물이 거의 검은색이네요.
-INGRID: Sju år och åtta månader. Jag räknade inte förrän nu, men nu kan jag inte sluta. Maja har smittat mig.
-= 7년 8개월. 지금까지는 안 셌는데, 이제는 멈출 수가 없네요. 마야가 옮겼어요.
+= 리다르홀멘. 여기서 멜라렌 호수랑 시청이 보여요. 이런 빛에선 물이 거의 검은색이네요.
+INGRID: Sju år och elva månader. Jag räknade inte förrän nu, men nu kan jag inte sluta. Maja har smittat mig.
+= 7년 11개월. 지금까지는 안 셌는데, 이제는 멈출 수가 없네요. 마야한테 옮았어요.
 MAJA: Förlåt.
 = 미안해요.
 INGRID: Säg inte förlåt. Du har sagt förlåt tillräckligt för ett helt liv, och ingen av gångerna var det ditt fel.
-= 미안하다고 하지 마요. 평생 할 미안하다는 충분히 했잖아요. 그리고 그중 한 번도 당신 잘못이었던 적은 없어요.
+= 미안하다고 하지 마요. 평생 할 사과는 이미 충분히 했잖아요. 그리고 그중 한 번도 마야 잘못이었던 적은 없어요.
 MAJA: Vad ska du göra nu? När det är över?
 = 이제 뭐 할 거예요? 끝났으니?
-INGRID: Jag har fått ett erbjudande från Finansinspektionen. De vill att jag ska jobba med visselblåsarärenden, alltså ta emot rapporter från sådana som jag, människor som sitter på en bank sent en kväll och undrar om någon kommer att lyssna om de säger något.
+INGRID: Jag har fått ett erbjudande från Finansinspektionen. De vill att jag ska jobba med visselblåsarärenden, alltså ta emot rapporter från sådana som jag, människor som sitter kvar på en bank sent en kväll och undrar om någon kommer att lyssna om de säger något.
 = 금융감독청에서 제안을 받았어요. 내부고발 사건 일을 해 달래요. 그러니까 나 같은 사람들, 밤늦게 은행에 앉아서 무슨 말을 하면 누가 들어 주기는 할까 고민하는 사람들한테서 신고를 받는 일이요.
 ELSA: Finansinspektionen! Det är… perfekt.
 = 금융감독청! 그거… 완벽하네요.
-INGRID: Det är ironiskt. Myndigheten som jag en gång rapporterade till vill nu att jag sitter på andra sidan bordet och tar emot rapporter.
+INGRID: Det är ironiskt. Myndigheten som jag en gång rapporterade till vill nu att jag ska sitta på andra sidan bordet och tar emot rapporter.
 = 아이러니하죠. 내가 한때 신고했던 관청이 이제 나더러 책상 반대편에 앉아서 신고를 받으라니.
 DANIEL: Det är inte ironiskt, det är logiskt. Vem vet bättre hur det känns att trycka på ”skicka” och sedan vänta?
 = 아이러니가 아니라 논리적인 거죠. ‘보내기’를 누르고 기다리는 기분을 누가 더 잘 알겠어요?
 INGRID: Och Systembolaget? Jag kommer faktiskt att sakna kassan. Där var allt enkelt: antingen hade man legitimation eller så hade man det inte, och ingen försökte förklara för mig varför reglerna inte gällde just dem.
 = 그럼 시스템볼라겟은요? 사실 계산대가 그리울 거예요. 거기선 다 간단했거든요. 신분증이 있거나 없거나, 그리고 아무도 왜 규칙이 자기한테만은 적용되지 않는지 나한테 설명하려 들지 않았어요.
-MAJA: Du kan fråga efter legitimation på FI också. Från banker.
-= 금융감독청에서도 신분증 달라고 할 수 있잖아요. 은행들한테.
+MAJA: Du kan fråga efter legitimation på FI också. Av bankerna.
+= 금융감독청에서도 신분증 달라고 할 수 있잖아요. 은행들한테서.
 INGRID: Ha. Det ska jag göra. Varje dag.
 = 하. 그렇게 할게요. 매일.
 ELSA: När börjar du på den nya tjänsten?
@@ -159,11 +159,11 @@ ELSA: När börjar du på den nya tjänsten?
 INGRID: Första februari, efter en sista jul i kassan med alla som köper glögg i sista minuten.
 = 2월 1일. 마지막 순간에 글뢰그 사러 오는 사람들이랑 계산대에서 마지막 크리스마스를 보내고.
 OXENSTIERNA: En compliance-chef som blir statens vakt. Det är den bästa utnämning jag har sett, och jag har utnämnt hundratals, ståthållare och landshövdingar och sekreterare, de flesta sämre lämpade än hon.
-= 컴플라이언스 책임자가 국가의 파수꾼이 되다니. 내가 본 임명 중에 최고군. 그리고 난 수백 명을 임명해 봤네. 총독이며 주지사며 서기관이며, 대부분 이 사람보다 못한 자들이었지.
+= 컴플라이언스 책임자가 나라의 파수꾼이 된다라. 내가 본 임명 중에 최고요. 나는 수백 명을 임명해 보았소. 총독이며 지방 장관이며 서기관이며, 대부분 이 부인보다 못한 자들이었소.
 ELSA: Johan. Du har varit tyst sedan domen.
 = 요한. 판결 이후로 조용하네요.
 JOHAN: Pappa åker på fredag. Och i eftermiddag tömmer han byrån på Strandvägen, och han bad mig komma och hjälpa till.
-= 아버지가 금요일에 가셔. 그리고 오늘 오후에 Strandvägen 사무소를 비우시는데, 와서 도와 달라고 하셨어.
+= 아버지가 금요일에 가셔. 그리고 오늘 오후에 스트란드베겐 사무소를 비우시는데, 와서 도와 달라고 하셨어.
 DANIEL: Vill du att vi följer med, allihop?
 = 우리가 다 같이 가 줄까?
 JOHAN: Elsa. Om du vill. Han frågade efter dig, vilket förvånade mig mer än något annat i dag.
@@ -176,8 +176,8 @@ JOHAN: Han sa: ”Ta med praktikanten som frågar för mycket.”
 # 절정 — STRANDVÄGEN, SISTA DAGEN
 GUSTAF: Ni kom. Ursäkta röran. Fyrtiofem år i fyrtio kartonger, och jag har fortfarande inte bestämt vad som ska kastas.
 = 왔구나. 어수선해서 미안하다. 45년이 상자 마흔 개에 들어 있는데, 뭘 버릴지 아직도 못 정했다.
-ELSA: Fyrtio kartonger. Som i stadsarkivet.
-= 상자 마흔 개. 시립 기록보관소처럼.
+ELSA: Fyrtio kartonger. Som på Stadsarkivet.
+= 상자 마흔 개. 시립 기록보관소 때처럼.
 GUSTAF: Ja, jag tänkte på det när jag packade. Kartong tjugosju var Katarina 4:12. Här finns en kartong tjugosju också, eftersom jag numrerade dem i samma ordning. Med avsikt.
 = 그래, 짐 싸면서 나도 그 생각을 했다. 27번 상자가 카타리나 4:12였지. 여기도 27번 상자가 있다. 같은 순서로 번호를 매겼거든. 일부러.
 JOHAN: Vad finns i den?
@@ -189,36 +189,36 @@ ELSA: En tavla? Med latin?
 GUSTAF: ”An nescis, mi fili, quantilla prudentia mundus regatur?”
 = ‘아들아, 세상이 얼마나 적은 지혜로 다스려지는지 모르느냐?’
 OXENSTIERNA: Mina ord. Till min son Johan, när han förhandlade om freden i Westfalen.
-= 내 말이군. 베스트팔렌에서 평화 협상을 하던 내 아들 요한에게 한 말.
+= 내 말이오. 베스트팔렌에서 강화 협상을 하던 내 아들 요한에게 한 말이오.
 GUSTAF: Jag har haft dem på väggen i trettio år, ovanför skrivbordet där klienterna kunde se dem. Jag trodde att de betydde att världen styrs dumt, så att den som är smart kan ta vad han vill. Jag var till och med stolt över det.
 = 30년 동안 의뢰인들이 볼 수 있게 책상 위 벽에 걸어 뒀다. 난 그게 세상은 어리석게 다스려지니 똑똑한 자는 원하는 걸 가질 수 있다는 뜻인 줄 알았지. 심지어 그걸 자랑스러워했다.
 OXENSTIERNA: Det var inte vad jag menade.
-= 그건 내가 의도한 뜻이 아니었네.
+= 그건 내가 뜻한 바가 아니었소.
 GUSTAF: Nej. Det förstod jag i augusti, i rättssalen, när jag minst av allt ville förstå något.
-= 그래. 8월에 법정에서 알았지. 무엇보다 아무것도 알고 싶지 않던 그때에.
+= 그래. 8월에 법정에서 알았지. 뭔가를 깨닫는 게 세상에서 제일 싫던 바로 그때에.
 JOHAN: När Göran frågade vad du skulle ha gjort annorlunda.
-= 예란 씨가 뭘 다르게 했어야 했냐고 물었을 때.
+= 예란 씨가 뭘 다르게 했어야 했느냐고 물었을 때요.
 GUSTAF: Ja. En lärare från Farsta. Det var han som till slut lärde mig latin, fast han förmodligen aldrig har läst ett ord av det.
 = 그래. 파르스타에서 온 교사. 마침내 나한테 라틴어를 가르쳐 준 게 그 사람이었지. 아마 라틴어는 한 단어도 읽어 본 적 없을 텐데.
 ELSA: Vad menade ni, herr Oxenstierna?
 = 무슨 뜻이었어요, 옥센셰르나 님?
-OXENSTIERNA: Att världen styrs med lite förstånd, mitt barn. Så den som har lite mer har ett ansvar, inte en möjlighet. Ett ansvar att se det som andra missar, att säga det högt och att bära följderna själv, i stället för att utnyttja de andras blindhet.
-= 세상은 적은 지혜로 다스려진다는 것이란다, 얘야. 그러니 조금 더 가진 자에겐 기회가 아니라 책임이 있다는 것. 남들이 놓치는 걸 보고, 그걸 소리 내어 말하고, 그 결과를 스스로 짊어질 책임. 남들의 눈먼 틈을 이용하는 대신에 말이야.
+OXENSTIERNA: Att världen styrs med lite förstånd, mitt barn. Därför har den som har lite mer ett ansvar, inte en möjlighet. Ett ansvar att se det som andra missar, att säga det högt och att bära följderna själv, i stället för att utnyttja de andras blindhet.
+= 세상은 적은 지혜로 다스려진다는 뜻이었소, 얘야. 그러니 조금 더 가진 자에게는 기회가 아니라 책임이 있다는 것이오. 남들이 놓치는 것을 보고, 그것을 소리 내어 말하고, 그 결과를 스스로 짊어질 책임 말이오. 남들의 눈먼 틈을 이용하는 대신에.
 GUSTAF: Johan. Jag vill att du tar den. Tavlan. Till ditt kontor, det med kanelbullar.
 = 요한. 이걸 가져갔으면 좋겠다. 액자. 네 사무소로. 시나몬번 있는 그곳으로.
-JOHAN: Kontoret kanske inte finns om fyra månader, pappa. Föreningen har inte fått lånet än, och banken har inte lovat något.
-= 그 사무소가 넉 달 뒤엔 없을지도 몰라요, 아버지. 협동조합이 아직 대출을 못 받았고, 은행은 아무것도 약속하지 않았어요.
+JOHAN: Kontoret kanske inte finns om sju månader, pappa. Föreningen har inte fått lånet än, och banken har inte lovat något.
+= 그 사무소가 일곱 달 뒤엔 없을지도 몰라요, 아버지. 협동조합이 아직 대출을 못 받았고, 은행은 아무것도 약속하지 않았어요.
 GUSTAF: Då hänger du den där du är. Det är vad den är till för, inte för att imponera på klienter.
 = 그럼 네가 있는 곳에 걸어라. 그러라고 있는 거다. 의뢰인들한테 과시하라고 있는 게 아니라.
 ELSA: Herr Ek. Får jag fråga en sak?
-= 엑 씨. 하나 여쭤봐도 돼요?
+= 엑 변호사님. 하나 여쭤봐도 돼요?
 GUSTAF: Du har aldrig frågat om lov förut.
 = 넌 전에 허락받고 물어본 적이 없잖니.
-ELSA: Är ni rädd? För fredag?
+ELSA: Är ni rädd? Inför fredagen?
 = 무서우세요? 금요일이?
 GUSTAF: …Ja. Jag har aldrig sovit utan min egen kudde, och jag har aldrig ätit mat som jag inte har valt själv. Jag är sjuttiotre år och har levt hela mitt liv som om reglerna var till för andra. Nu är det jag som ska följa dem.
 = …그래. 내 베개 없이 자 본 적이 없고, 내가 직접 고르지 않은 음식을 먹어 본 적도 없다. 난 일흔세 살이고, 평생 규칙은 남들을 위한 것인 양 살아왔지. 이제는 내가 그걸 따라야 하는구나.
-ELSA: Då ta med er kudde. Det får man, väl?
+ELSA: Ta med er kudde, då. Det får man väl?
 = 그럼 베개를 가져가세요. 그건 되잖아요?
 GUSTAF: Det vet jag inte. Det står inte i brevet, och jag har läst det många gånger.
 = 모르겠다. 편지엔 안 적혀 있어. 여러 번 읽어 봤는데도.
@@ -234,20 +234,20 @@ GUSTAF: Wahlgren tog bort sitt namn redan i juni. Nu tar jag bort mitt, och efte
 = 발그렌은 벌써 6월에 자기 이름을 뗐다. 이제 내가 내 이름을 떼면, 그다음엔 아무도 안 남는구나.
 ELSA: Ek. Det är också ditt namn, Johan.
 = 엑. 그건 요한 이름이기도 하잖아요.
-JOHAN: Det står kvar på mig. Inte på dörren.
-= 그건 나한테 남아. 문에가 아니라.
+JOHAN: Det sitter kvar på mig. Inte på dörren.
+= 그건 내게 남아 있어. 문이 아니라.
 GUSTAF: Det är rätt plats för det. Där ska det sitta.
-= 그게 그 이름이 있어야 할 자리지. 거기 붙어 있어야 해.
+= 거기가 제자리다. 이름은 거기 붙어 있어야 해.
 OXENSTIERNA: En far som tar ner sitt namn och ger sin son en tavla. Det är det bästa testamentet jag har sett, och jag har sett kungar testamentera bort hela provinser utan att lämna efter sig ett enda klokt ord.
-= 자기 이름을 떼고 아들에게 액자를 주는 아버지라. 내가 본 최고의 유언이군. 난 왕들이 지혜로운 말 한마디 남기지 않고 지방을 통째로 물려주는 것도 봤거든.
-GUSTAF: Det är inte ett testamente. Jag kommer tillbaka. Till midsommar.
-= 유언이 아니오. 돌아올 거요. 하지까지는.
+= 자기 이름을 떼어 내고 아들에게 액자를 주는 아버지라. 내가 본 최고의 유언이오. 나는 왕들이 지혜로운 말 한마디 남기지 않고 지방을 통째로 물려주는 것도 보았소.
+GUSTAF: Det är inte ett testamente. Jag kommer tillbaka. Till midsommar får jag söka permission.
+= 유언이 아니오. 난 돌아올 거요. 하지 때는 휴가를 신청할 수 있소.
 JOHAN: Skansen. Klockan nio. Grodorna.
 = 스칸센. 아홉 시. 개구리.
 GUSTAF: ”Ej öron, ej öron.” Jag har övat i badrummet varje kväll, så att ingen ser.
 = ‘귀도 없고, 귀도 없고.’ 매일 밤 욕실에서 연습했다. 아무도 못 보게.
 ELSA: Herr Ek. Får jag skicka er brev? På fredagar?
-= 엑 씨. 편지 보내 드려도 돼요? 금요일마다?
+= 엑 변호사님. 편지 보내 드려도 돼요? 금요일마다?
 GUSTAF: Om vad?
 = 무엇에 대해?
 ELSA: Om vad som händer vid Biggans bord, vem som har sagt vad och vem som har ätit flest bullar. Med en lapp på klarspråk.
@@ -255,7 +255,7 @@ ELSA: Om vad som händer vid Biggans bord, vem som har sagt vad och vem som har 
 GUSTAF: Jag har läst juridisk svenska i fyrtiofem år. Klarspråk blir en lättnad.
 = 45년 동안 법률 스웨덴어를 읽었다. 쉬운 말이면 한숨 돌리겠구나.
 OXENSTIERNA: Och jag har läst latin i fyrahundra år. Jag förstår er.
-= 그리고 난 400년 동안 라틴어를 읽었네. 이해하오.
+= 그리고 나는 400년 동안 라틴어를 읽었소. 그 마음 알겠소.
 JOHAN: Pappa. Vi ses.
 = 아버지. 또 봬요.
 GUSTAF: Vi ses, Jojje. Och… tack för grodan.
