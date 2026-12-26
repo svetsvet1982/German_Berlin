@@ -13,7 +13,7 @@ CAST: WICKSELL | 부활한 경제학자 (1851–1926)
 CAST: HAMMARSKJÖLD | 부활한 유엔 사무총장 (1905–1961)
 CAST: CHYDENIUS | 부활한 목사·정치가 (1729–1803)
 CAST: INGRID | 전 Saltsjöbanken 컴플라이언스 책임자
-NOTE: ※ ‘휘슬을 부는 사람’이라는 뜻의 visselblåsare는 내부고발자를 말합니다. 스웨덴은 2021년 EU 지침에 따라 내부고발자 보호법(visselblåsarlagen)을 만들었습니다. 공익에 관련된 비리를 신고하면, 정해진 조건 아래에서 비밀 유지 의무를 어긴 책임을 면하고(ansvarsfrihet), 보복(repressalier)으로부터 보호받을 수 있습니다. 금융 분야의 외부 신고 창구는 금융감독청(Finansinspektionen)입니다. 하지만 어디에, 어떤 순서로, 무엇을 신고하느냐에 따라 보호 여부가 달라집니다. 그래서 Johan은 ‘신문에 먼저’가 아니라 ‘감독 기관에 먼저’를 고집합니다. 이 극의 법률 설명은 단순화한 것이며 실제 사안은 전문가 검토가 필요합니다. 문법 초점: 조건문과 수동태의 결합(om uppgifterna lämnas till…, skyddas den som…). 표현 초점: repressalier, skydd, rapportera, tystnadsplikt, missförhållande.
+NOTE: ※ ‘휘슬을 부는 사람’이라는 뜻의 visselblåsare는 내부고발자를 말합니다. 스웨덴은 2021년 EU 지침에 따라 내부고발자 보호법(visselblåsarlagen)을 만들었습니다. 2017년부터 시행된 옛 법을 대체하고 보호 범위를 넓힌 법입니다. 공익에 관련된 비리를 신고하면, 정해진 조건 아래에서 비밀 유지 의무를 어긴 책임을 면하고(ansvarsfrihet), 보복(repressalier)으로부터 보호받을 수 있습니다. 금융 분야의 외부 신고 창구는 금융감독청(Finansinspektionen)입니다. 하지만 어디에, 어떤 순서로, 무엇을 신고하느냐에 따라 보호 여부가 달라집니다. 그래서 Johan은 ‘신문에 먼저’가 아니라 ‘감독 기관에 먼저’를 고집합니다. 이 극의 법률 설명은 단순화한 것이며 실제 사안은 전문가 검토가 필요합니다. 문법 초점: 조건문과 수동태의 결합(om uppgifterna lämnas till…, skyddas den som…). 표현 초점: repressalier, skydd, rapportera, tystnadsplikt, missförhållande.
 
 # 도입 — TIO DAGAR
 INGRID: Här är brevet. Det kom i går eftermiddag, från Advokatfirman Lindell, som företräder Saltsjöbanken. Jag öppnade det stående i hallen och fick sätta mig på golvet.
@@ -28,18 +28,18 @@ ELSA: ”Uppmanas.” Passiv form igen. Vem uppmanar?
 = ‘요구받습니다.’ 또 수동형이에요. 누가 요구하는데요?
 ANTON: Banken, obviously. Men den gömmer sig bakom verbet, så att det låter som om själva lagen kräver det.
 = 은행이지, obviously. 근데 동사 뒤에 숨어서, 마치 법 자체가 요구하는 것처럼 들리게 하는 거야.
-JOHAN: Andra stycket: ”I annat fall kommer vår klient att överväga en polisanmälan avseende brott mot tystnadsplikt samt obehörig befattning med företagshemligheter.”
+JOHAN: Andra stycket: ”I annat fall kommer vår klient att överväga en polisanmälan avseende brott mot tystnadsplikt samt olovlig befattning med företagshemligheter.”
 = 둘째 단락: ‘그렇지 않을 경우, 저희 의뢰인은 비밀 유지 의무 위반 및 영업 비밀 무단 취급에 관한 경찰 고소를 검토할 것입니다.’
 ELSA: Ursäkta… jag förstod ”polisanmälan”. Resten var som latin.
 = 실례지만… ‘경찰 고소’는 알아들었어요. 나머지는 라틴어 같았어요.
 CHYDENIUS: Det är latin. Bara med svenska ord.
-= 라틴어 맞다. 스웨덴어 단어로 썼을 뿐이지.
+= 라틴어 맞네. 스웨덴어 단어로 썼을 뿐이지.
 JOHAN: Enkelt sagt: ”Ge tillbaka papperen inom tio dagar. Annars anmäler vi dig till polisen för att du har avslöjat hemligheter.” Det är ett hot, men det är skrivet så att det ser ut som en artighet.
 = 쉽게 말하면: ‘10일 안에 서류를 돌려줘. 안 그러면 비밀을 폭로했다고 경찰에 고소하겠다.’ 협박인데, 예의 바른 말처럼 보이게 쓴 거야.
-INGRID: Tio dagar. Jag har haft papperen i sju år, i en kartong längst in i garderoben, och ingen har brytt sig. Och nu plötsligt har de bråttom.
-= 10일. 7년 동안 옷장 맨 안쪽 상자에 넣어 두고 있었는데, 아무도 신경 안 썼어요. 그런데 이제 와서 갑자기 급하대요.
+INGRID: Tio dagar. Jag har haft papperen i sju år, i en kartong längst in i källaren, och ingen har brytt sig. Och nu plötsligt har de bråttom.
+= 10일. 7년 동안 지하실 맨 안쪽 상자에 넣어 뒀는데, 아무도 신경 안 썼어요. 그런데 이제 와서 갑자기 급하대요.
 WICKSELL: De har bråttom för att någon räknar. Räkna dagarna, Ingrid. Men räkna också deras.
-= 누군가 계산하고 있으니 급한 거지. 날짜를 세게, 잉리드. 하지만 그쪽 날짜도 세게.
+= 누군가 계산하고 있으니 급한 걸세. 날짜를 세게, 잉리드. 하지만 그쪽 날짜도 세게.
 MAJA: Hur vet de att du har papperen?
 = 당신이 서류를 갖고 있다는 걸 그쪽이 어떻게 알아요?
 INGRID: Det är frågan. Ingen visste. Bara ni.
@@ -51,15 +51,15 @@ MAJA: Det var mitt fel.
 INGRID: Nej, Maja. Du har burit det ordet länge nog.
 = 아니에요, 마야. 그 말은 충분히 오래 짊어졌잖아요.
 JOHAN: Nej. Det var oundvikligt. Förr eller senare skulle de ha förstått det, eftersom vi aldrig hade kunnat gå till en myndighet utan att banken till slut fick veta.
-= 아니. 피할 수 없었어. 언젠가는 알게 됐을 거야. 은행이 결국 모르게 관청에 갈 방법은 애초에 없었으니까.
+= 아니. 피할 수 없었어. 언젠가는 알게 됐을 거야. 관청에 가면서 은행이 끝까지 모르게 할 방법은 애초에 없었으니까.
 BIGGAN: Ingrid, har du ätit frukost?
 = 잉리드, 아침 먹었어?
-INGRID: Jag har inte ätit sedan i söndags.
-= 일요일부터 아무것도 안 먹었어요.
+INGRID: Jag har inte ätit sedan i går.
+= 어제부터 아무것도 안 먹었어요.
 BIGGAN: Då äter du nu. Gröt. Med lingon. Ingen diskussion.
-= 그럼 지금 먹어. 죽. 링곤베리 넣어서. 토론 없어.
+= 그럼 지금 먹어. 죽. 링곤베리 넣어서. 토 달지 마.
 DANIEL: Biggan har rätt. Man kan inte slåss mot en bank på tom mage. Det ser jag varje natt på akuten: den som inte har ätit fattar sämre beslut.
-= 비간 말이 맞아요. 빈속으로 은행이랑 싸울 순 없어요. 응급실에서 매일 밤 보거든요. 안 먹은 사람은 판단을 더 못 해요.
+= 비간 말이 맞아요. 빈속으로 은행이랑 싸울 순 없어요. 응급실에서 매일 밤 보거든요. 굶은 사람은 판단력이 떨어져요.
 INGRID: Okej. Gröt. Med lingon.
 = 알겠어요. 죽. 링곤베리 넣어서.
 
@@ -74,22 +74,22 @@ HAMMARSKJÖLD: I FN hade vi inget sådant skydd. De som blåste i visselpipan fi
 = 유엔엔 그런 보호가 없었어요. 호루라기를 분 사람들은 대개 떠나야 했죠. 그리고 때로는 그들을 보호했어야 할 사람이 저였는데, 그러지 못했어요.
 INGRID: Som jag.
 = 저처럼요.
-HAMMARSKJÖLD: Som många. Det var därför jag gick på fjället så ofta. Där uppe fanns ingen som sparkade en, bara vind, sten och en tystnad som ingen hade tvingat på en.
-= 많은 사람들처럼요. 그래서 제가 그렇게 자주 산을 걸었죠. 거기 위에선 아무도 사람을 쫓아내지 않았어요. 바람과 돌, 그리고 누가 강요하지 않은 고요만 있었죠.
+HAMMARSKJÖLD: Som många. Det var därför jag vandrade i fjällen så ofta. Där uppe fanns ingen som sparkade en, bara vind, sten och en tystnad som ingen hade tvingat på en.
+= 많은 사람들처럼요. 그래서 제가 그렇게 자주 산에 올랐죠. 거기 위에선 아무도 사람을 쫓아내지 않았어요. 바람과 돌, 그리고 누가 강요하지 않은 고요만 있었죠.
 JOHAN: Lagen skyddar den som rapporterar missförhållanden av allmänintresse. Penningtvätt är ett sådant missförhållande, eftersom det inte bara skadar banken utan hela samhället.
 = 그 법은 공익과 관련된 비리를 신고하는 사람을 보호해. 돈세탁은 그런 비리야. 은행만이 아니라 사회 전체에 해를 끼치니까.
 ELSA: Allmänintresse. Något som är viktigt för alla? Inte bara för en person?
 = 공익. 모두에게 중요한 거요? 한 사람한테만이 아니라?
-JOHAN: Precis. Och om man rapporterar på rätt sätt, kan man inte straffas för att ha brutit mot tystnadsplikten, förutsatt att man hade skälig anledning att tro att uppgifterna behövdes. Det kallas ansvarsfrihet.
-= 바로 그거야. 그리고 올바른 방식으로 신고하면, 그 정보가 필요하다고 믿을 만한 합리적인 이유가 있었던 한, 비밀 유지 의무를 어긴 것으로 처벌받지 않아. 그걸 면책이라고 해.
-MAJA: ”På rätt sätt.” Det är där problemet finns, eller hur?
+JOHAN: Precis. Och om man rapporterar på rätt sätt, kan man inte straffas för att ha brutit mot tystnadsplikten, förutsatt att man hade skälig anledning att tro att uppgifterna behövdes för att avslöja missförhållandet. Det kallas ansvarsfrihet.
+= 바로 그거야. 그리고 올바른 방식으로 신고하면, 그 정보가 비리를 밝히는 데 필요하다고 믿을 만한 합리적인 이유가 있었던 한, 비밀 유지 의무를 어긴 것으로 처벌받지 않아. 그걸 면책이라고 해.
+MAJA: ”På rätt sätt.” Det är där problemet ligger, eller hur?
 = ‘올바른 방식으로.’ 문제가 거기 있는 거지?
 JOHAN: Ja. Lagen säger att man kan rapportera internt, inom företaget, eller externt, till en behörig myndighet. Att gå direkt till media skyddas bara i vissa fall, till exempel om myndigheten inte har gjort något eller om det finns en akut fara. Ordningen spelar alltså roll.
-= 응. 법은 회사 안에 내부적으로 신고하거나, 담당 관청에 외부적으로 신고할 수 있다고 해. 언론에 바로 가는 건 어떤 경우에만 보호받아. 예를 들어 관청이 아무것도 안 했거나 급박한 위험이 있을 때. 그러니까 순서가 중요해.
-CHYDENIUS: Inte till tidningen först? Det gör mig ledsen. Jag skrev tryckfrihetens lag, och jag trodde att just tidningen var det ställe där sanningen var säkrast.
-= 신문에 먼저가 아니라고? 그건 슬프군. 내가 출판 자유법을 썼고, 진실이 가장 안전한 곳이 바로 신문이라고 믿었는데.
-JOHAN: Tryckfriheten finns kvar, herr Chydenius. Men för en bankanställd gäller andra regler än för en tjänsteman. Den säkraste vägen är myndigheten först.
-= 출판의 자유는 여전히 있어요, 퀴데니우스 님. 하지만 은행 직원한텐 공무원과 다른 규칙이 적용돼요. 가장 안전한 길은 관청이 먼저예요.
+= 응. 법에 따르면 회사 안에서 내부적으로 신고할 수도 있고, 담당 관청에 외부적으로 신고할 수도 있어. 언론에 바로 가는 건 일부 경우에만 보호받아. 예를 들어 관청이 아무것도 안 했거나 급박한 위험이 있을 때. 그러니까 순서가 중요해.
+CHYDENIUS: Inte till tidningen först? Det bedrövar mig. Jag skrev tryckfrihetens lag, och jag trodde att just tidningen var det ställe där sanningen var säkrast.
+= 신문에 먼저가 아니라고? 서글픈 일이로군. 내가 출판 자유법을 썼고, 진실이 가장 안전한 곳이 바로 신문이라고 믿었는데 말일세.
+JOHAN: Tryckfriheten finns kvar, herr Chydenius. Men för en bankanställd gäller andra regler än för en tjänsteman. Den säkraste vägen är att gå till myndigheten först.
+= 출판의 자유는 여전히 있어요, 퀴데니우스 님. 하지만 은행 직원한텐 공무원과 다른 규칙이 적용돼요. 가장 안전한 길은 관청에 먼저 가는 거예요.
 ELSA: Vilken myndighet?
 = 어떤 관청이요?
 MAJA: Finansinspektionen. De som övervakar banker och ser till att reglerna följs.
@@ -97,27 +97,27 @@ MAJA: Finansinspektionen. De som övervakar banker och ser till att reglerna fö
 ELSA: Finansinspektionen. FI. Jag skriver upp det.
 = 금융감독청. FI. 적어 둘게요.
 INGRID: Jag rapporterade internt. Tre gånger. 2017, 2018 och 2019. Varje gång skrev jag tydligare, med fler siffror och fler exempel, och varje gång fick jag samma svar: att saken skulle utredas. Och sedan fick jag sparken.
-= 난 내부적으로 신고했어요. 세 번. 2017년, 2018년, 2019년. 매번 더 숫자도 많이, 예시도 많이 넣어서 더 분명하게 썼는데, 매번 같은 답을 받았어요. 조사하겠다고요. 그리고 해고됐죠.
-JOHAN: Det var innan lagen kom. Det gör det svårare för det som hände då. Men om du rapporterar nu, till Finansinspektionen, gäller lagen för den rapporten.
-= 그건 법이 생기기 전이에요. 그래서 그때 일은 더 어려워요. 하지만 지금 금융감독청에 신고하면, 그 신고에는 법이 적용돼요.
+= 난 내부적으로 신고했어요. 세 번. 2017년, 2018년, 2019년. 매번 숫자도 예시도 더 많이 넣어서 더 분명하게 썼는데, 매번 같은 답을 받았어요. 조사하겠다고요. 그리고 해고됐죠.
+JOHAN: Det var innan den nuvarande lagen kom, och den gamla skyddade mycket mindre. Därför är det som hände då svårare. Men om du rapporterar nu, till Finansinspektionen, gäller lagen för den rapporten.
+= 그건 지금 법이 생기기 전이에요. 옛 법은 보호 범위가 훨씬 좁았고요. 그래서 그때 일은 더 어려워요. 하지만 지금 금융감독청에 신고하면, 그 신고에는 법이 적용돼요.
 INGRID: Och papperen? Mina kopior? Dem tog jag ju utan att fråga.
 = 그리고 서류는요? 내 사본들은? 그건 허락 없이 가져온 거잖아요.
-JOHAN: Lagen skyddar också den som har skaffat informationen, om man inte begick ett brott när man skaffade den. Du kopierade dina egna rapporter. Det tror jag håller.
-= 법은 정보를 얻은 사람도 보호해요. 그걸 얻을 때 범죄를 저지르지 않았다면. 당신은 자기 보고서를 복사했어요. 그건 괜찮을 거라고 봐요.
+JOHAN: Lagen skyddar också den som har skaffat informationen, så länge själva anskaffandet inte var ett brott. Du kopierade dina egna rapporter. Det tror jag håller.
+= 법은 정보를 손에 넣은 사람도 보호해요. 손에 넣는 행위 자체가 범죄가 아니었다면요. 당신은 자기 보고서를 복사했어요. 그건 괜찮을 거라고 생각해요.
 INGRID: ”Tror”.
-= ‘볼 거라고’.
+= ‘생각한다’고요.
 JOHAN: Jag är advokat. Vi säger aldrig ”vet”. Men jag tror det starkt.
-= 전 변호사예요. 우린 절대 ‘안다’고 안 해요. 하지만 강하게 그렇게 봐요.
+= 전 변호사예요. 우린 절대 ‘안다’고 안 해요. 하지만 아주 강하게 그렇게 생각해요.
 WICKSELL: En jurist som säger ”tror starkt” är som en ekonom som säger ”troligen”. Det är det närmaste sanningen man kommer.
-= ‘강하게 본다’고 말하는 법률가는 ‘아마도’라고 말하는 경제학자 같지. 진실에 가장 가까이 가는 말이야.
+= ‘강하게 생각한다’고 말하는 법률가는 ‘아마도’라고 말하는 경제학자와 같네. 사람이 진실에 가장 가까이 갈 수 있는 말일세.
 ELSA: Och om vi ger tillbaka papperen till banken?
 = 그리고 은행에 서류를 돌려주면요?
 INGRID: Då försvinner de. Igen. Som mina tre rapporter.
 = 그럼 사라져요. 또. 내 보고서 세 개처럼.
-WICKSELL: Det som lämnas tillbaka till makten försvinner alltid. Det är en lag, fast den inte står i någon bok. Jag har sett det med statistik, med protokoll och med brev; ingen har någonsin bränt ett papper som talade till hans egen fördel.
-= 권력에게 돌려준 건 언제나 사라지지. 그건 법이네, 어느 책에도 적혀 있진 않지만. 통계로도, 회의록으로도, 편지로도 봤지. 자기에게 유리한 종이를 태운 사람은 아무도 없었네.
+WICKSELL: Det som lämnas tillbaka till makten försvinner alltid. Det är en lag, fast den inte står i någon bok. Jag har sett det hända med statistik, med protokoll och med brev; ingen har någonsin bränt ett papper som talade till hans egen fördel.
+= 권력에 돌려준 건 언제나 사라지네. 어느 책에도 적혀 있진 않지만, 그건 법칙일세. 통계에서도, 회의록에서도, 편지에서도 그런 일을 봤네. 자기에게 유리한 종이를 태운 사람은 아무도 없었지.
 JOHAN: Vi ger inte tillbaka något. Vi svarar banken att handlingarna kommer att lämnas till Finansinspektionen, och att vi åberopar visselblåsarlagen. Då får de själva välja nästa drag.
-= 아무것도 안 돌려줘요. 은행에 서류가 금융감독청에 제출될 거라고, 그리고 내부고발자 보호법을 근거로 든다고 답해요. 그다음 수는 그쪽이 고르라고 하죠.
+= 아무것도 안 돌려줘요. 은행에 서류가 금융감독청에 제출될 거라고, 그리고 내부고발자 보호법을 근거로 든다고 답해요. 다음 수는 그쪽이 알아서 두라고 하죠.
 ELSA: Åberopar. Betyder det att man använder lagen som skydd?
 = 근거로 든다. 법을 보호막으로 쓴다는 뜻이에요?
 JOHAN: Att man pekar på den och säger: den här gäller mig.
@@ -132,7 +132,7 @@ INGRID: Det är ingen fredag i dag.
 = 오늘은 금요일이 아니잖아요.
 BIGGAN: I mitt hus bestämmer jag vilken dag det är. Det är fredag nu.
 = 내 집에선 무슨 요일인지 내가 정해. 지금은 금요일이야.
-INGRID: Okej. Kort, då. När jag fick sparken 2019 var jag femtioett. Jag sökte jobb på varenda bank i Stockholm, sedan i Göteborg och Malmö, men ingen ville anställa mig. Ordet hade gått runt före mig. ”Illojal.”
+INGRID: Okej. Kort, då. När jag fick sparken 2019 var jag femtioett. Jag sökte jobb på varenda bank i Stockholm, sedan i Göteborg och Malmö, men ingen ville anställa mig. Ryktet hade hunnit före mig. ”Illojal.”
 = 알겠어요. 짧게요. 2019년에 해고됐을 때 난 쉰한 살이었어요. 스톡홀름의 은행이란 은행엔 다 지원했고, 그다음엔 예테보리랑 말뫼에도 했는데, 아무도 날 고용하려 하지 않았어요. 소문이 나보다 먼저 돌았거든요. ‘불충한 사람.’
 ELSA: Illojal. Det betyder att man sviker sin arbetsgivare?
 = 불충. 고용주를 배신한다는 뜻이죠?
@@ -140,24 +140,24 @@ INGRID: Det betyder att man inte är tyst när man borde vara det. Enligt dem.
 = 입 다물어야 할 때 안 다문다는 뜻이에요. 그쪽 생각엔.
 MAJA: Och sedan?
 = 그다음엔요?
-INGRID: Min man tyckte att jag skulle ge upp. ”Låt det vara, Ingrid. Det är inte ditt ansvar.” Han menade väl, tror jag, men varje gång han sa det kändes det som om han också valde bankens sida. Vi skilde oss 2021.
+INGRID: Min man tyckte att jag skulle ge upp. ”Låt det vara, Ingrid. Det är inte ditt ansvar.” Han menade väl, tror jag, men varje gång han sa det kändes det som om även han tog bankens parti. Vi skilde oss 2021.
 = 남편은 내가 포기해야 한다고 생각했어요. ‘그냥 둬, 잉리드. 당신 책임이 아니야.’ 좋은 뜻이었을 거예요. 그런데 그 말을 들을 때마다 그 사람도 은행 편을 드는 것 같았어요. 우린 2021년에 이혼했어요.
 DANIEL: Jag är ledsen.
 = 안타깝네요.
-INGRID: Jag sålde bostadsrätten på Kungsholmen när pengarna tog slut. Nu bor jag i en tvåa i Hägersten och jobbar på Systembolaget i Liljeholmen. Kassan. Tre dagar i veckan.
-= 돈이 바닥나서 쿵스홀멘 아파트를 팔았어요. 지금은 헤게르스텐 방 두 개짜리에 살고, 릴리에홀멘 시스템볼라겟에서 일해요. 계산대. 일주일에 사흘.
+INGRID: Jag sålde bostadsrätten på Kungsholmen när pengarna tog slut. Nu bor jag i en tvåa i Hägersten och jobbar på Systembolaget i Liljeholmen. I kassan. Tre dagar i veckan.
+= 돈이 바닥나서 쿵스홀멘의 조합 아파트를 팔았어요. 지금은 헤게르스텐 방 두 개짜리에 살고, 릴리에홀멘 시스템볼라겟에서 일해요. 계산대요. 일주일에 사흘.
 ANTON: Systembolaget? Du var chef för compliance på en storbank. Det är som att sätta en Formel 1-förare i en gaffeltruck.
 = 시스템볼라겟? 대형 은행 컴플라이언스 책임자였잖아요. F1 드라이버를 지게차에 앉힌 거나 마찬가지네요.
-INGRID: Och nu kontrollerar jag att folk är över tjugo år. Det är också compliance. Och ingen sparkar mig för att jag frågar efter legitimation.
-= 그리고 지금은 손님이 스무 살이 넘었는지 확인하죠. 그것도 컴플라이언스예요. 그리고 신분증을 달라고 해서 날 해고하는 사람은 없어요.
+INGRID: Och nu kontrollerar jag att folk har fyllt tjugo. Det är också compliance. Och ingen sparkar mig för att jag frågar efter legitimation.
+= 그리고 지금은 손님이 만 스무 살이 됐는지 확인하죠. 그것도 컴플라이언스예요. 그리고 신분증을 달라고 해서 날 해고하는 사람은 없어요.
 WICKSELL: Ett statligt monopol som belönar ärlighet. Det hade jag inte trott, och jag har ändå skrivit en hel del om monopol.
-= 정직을 보상하는 국가 독점 기업이라. 생각도 못 했네. 독점에 관해서라면 꽤 많이 쓴 나인데도.
+= 정직을 보상하는 국가 독점 기업이라. 생각도 못 했네. 독점에 관해서라면 꽤 많이 쓴 나인데도 말일세.
 BIGGAN: Systembolaget är det enda stället i Sverige där alla köar lika länge.
 = 시스템볼라겟은 스웨덴에서 모두가 똑같이 오래 줄 서는 유일한 곳이지.
 CHYDENIUS: Och kartongen? Varför sparade du den?
-= 그럼 그 상자는? 왜 보관했소?
-INGRID: För att jag tänkte att en dag kommer någon att fråga. Och då vill jag inte säga: ”Jag har slängt allt.” Jag flyttade den från Kungsholmen till Hägersten, och den har stått längst in i garderoben sedan dess, under vinterkläderna.
-= 언젠가 누군가 물어볼 거라고 생각했으니까요. 그때 ‘다 버렸어요’라고 말하고 싶지 않았어요. 쿵스홀멘에서 헤게르스텐으로 옮겨 왔고, 그 뒤로 쭉 옷장 맨 안쪽, 겨울옷 밑에 있었어요.
+= 그럼 그 상자는? 왜 보관했나?
+INGRID: För att jag tänkte att någon en dag skulle fråga. Och då ville jag inte behöva säga: ”Jag har slängt allt.” Jag flyttade den från Kungsholmen till Hägersten, och den har stått längst in i källarförrådet sedan dess, bakom julgransfoten.
+= 언젠가 누군가 물어볼 거라고 생각했으니까요. 그때 ‘다 버렸어요’라고 말하고 싶지 않았어요. 쿵스홀멘에서 헤게르스텐으로 옮겨 왔고, 그 뒤로 쭉 지하 창고 맨 안쪽, 트리 받침대 뒤에 있었어요.
 ELSA: Och nu har någon frågat.
 = 그리고 이제 누군가 물었네요.
 INGRID: Nu har någon frågat. Ni. En praktikant från Kiruna. Och en revisor som jag ringde för åtta år sedan.
@@ -171,8 +171,8 @@ ANTON: Det är en bra mening. Får jag låna den?
 INGRID: Gratis. Utan slides.
 = 공짜예요. 슬라이드 없이.
 HAMMARSKJÖLD: Och hur känns det för dig, Ingrid? Att få det brevet efter sju år av tystnad, när du kanske hade börjat tro att ingen längre brydde sig?
-= 그래서 어떻게 느껴져요, 잉리드? 7년의 침묵 끝에, 이제 아무도 신경 쓰지 않는다고 믿기 시작했을지도 모를 때 그 편지를 받은 게?
-INGRID: Som en bekräftelse. Om de inte var rädda, hade de inte skrivit. Ingen anlitar en dyr advokatbyrå för att skrämma en kassörska, om det inte finns något i kartongen som de inte vill att någon ska se.
+= 그래서 당신은 어떤 기분인가요, 잉리드? 7년의 침묵 끝에, 이제 아무도 신경 쓰지 않는다고 믿기 시작했을지도 모를 때 그 편지를 받은 게?
+INGRID: Som en bekräftelse. Om de inte hade varit rädda, hade de inte skrivit. Ingen anlitar en dyr advokatbyrå för att skrämma en kassörska, om det inte finns något i kartongen som de inte vill att någon ska se.
 = 확인받은 것 같아요. 겁나지 않았다면 편지를 쓰지 않았을 테니까요. 상자 안에 아무도 보지 않았으면 하는 게 없다면, 계산원 하나 겁주자고 비싼 법률사무소를 쓰진 않죠.
 
 # 절정 — REPRESSALIER
@@ -200,37 +200,37 @@ JOHAN: Får jag prata med henne en minut?
 = 제가 그분이랑 잠깐 얘기해도 될까요?
 INGRID: Lena, min advokat vill prata med dig.
 = 레나, 제 변호사가 얘기하고 싶대요.
-JOHAN: Hej, Lena. Johan Ek, advokat. Ingrid har inte stulit något. Hon är på väg att rapportera allvarliga missförhållanden till Finansinspektionen, och det hon gör skyddas av lag. Det brevet är troligen ett försök att skrämma henne till tystnad innan rapporten har lämnats in.
+JOHAN: Hej, Lena. Johan Ek, advokat. Ingrid har inte stulit något. Hon är på väg att rapportera allvarliga missförhållanden till Finansinspektionen, och det hon gör skyddas av lag. Det brevet är troligen ett försök att skrämma henne till tystnad innan rapporten lämnas in.
 = 안녕하세요, 레나. 요한 엑 변호사입니다. 잉리드는 아무것도 훔치지 않았어요. 금융감독청에 심각한 비리를 신고하려는 중이고, 그 일은 법으로 보호받습니다. 그 편지는 아마 신고서가 제출되기 전에 겁을 줘서 입을 막으려는 시도일 거예요.
 ELSA: Ursäkta, vad heter det när någon försöker skada en visselblåsare?
 = 실례지만, 누가 내부고발자를 해치려고 하는 걸 뭐라고 해요?
 MAJA: Repressalier. Hämnd. Lagen förbjuder det.
 = 보복. 앙갚음. 법이 금지해.
-JOHAN: Och visselblåsarlagen förbjuder också att någon försöker hindra en rapport. Spara brevet, och kuvertet med poststämpeln. Lämna det inte till någon. Det kan bli ett bevis.
-= 그리고 내부고발자 보호법은 누군가 신고를 방해하려는 것도 금지해요. 편지랑 소인 찍힌 봉투도 보관해 주세요. 아무한테도 주지 마시고요. 증거가 될 수 있어요.
+JOHAN: Och visselblåsarlagen förbjuder också försök att hindra någon från att rapportera. Spara brevet och kuvertet med poststämpeln. Lämna dem inte till någon. De kan bli bevis.
+= 그리고 내부고발자 보호법은 신고를 막으려는 시도도 금지해요. 편지랑 소인 찍힌 봉투도 보관해 주세요. 아무한테도 주지 마시고요. 증거가 될 수 있어요.
 INGRID: Hon säger… att hon har jobbat med mig i fyra år. Att jag är den mest noggranna i butiken. Och att jag står i kassan i morgon som vanligt.
 = 레나가 그래요… 나랑 4년 동안 일했다고. 내가 매장에서 제일 꼼꼼한 사람이라고. 그리고 내일 평소처럼 계산대에 서라고.
-CHYDENIUS: En chef som läser ett anonymt brev och väljer att lita på en människa i stället för på ett papper. Det är sällsynt, i alla tider.
-= 익명 편지를 읽고도 종이 대신 한 사람을 믿기로 하는 상사라. 어느 시대에나 드문 일이지.
-WICKSELL: Och anonyma brev är billiga. Därför skickar de rädda dem.
-= 그리고 익명 편지는 싸지. 그래서 겁쟁이들이 보내는 거고.
+CHYDENIUS: En chef som läser ett anonymt brev och väljer att lita på en människa i stället för på ett papper. Det har varit sällsynt i alla tider.
+= 익명 편지를 읽고도 종이 대신 한 사람을 믿기로 하는 상사라. 어느 시대에나 드문 일이었네.
+WICKSELL: Och anonyma brev är billiga. Därför är det de rädda som skickar dem.
+= 그리고 익명 편지는 싸게 먹히네. 그래서 겁쟁이들이 보내는 걸세.
 INGRID: Men om de vet var jag jobbar… vet de var jag bor.
 = 근데 내가 어디서 일하는지 안다면… 어디 사는지도 알겠죠.
 DANIEL: Du sover här i natt. Som Noel. Biggan har en soffa, och jag lovar att den är bekvämare än de flesta britsar jag har sovit på under mina nattpass.
 = 오늘 밤엔 여기서 자요. 노엘처럼. 비간한테 소파가 있어요. 장담하는데, 제가 야간 근무 때 잔 간이침대 대부분보다 편해요.
 BIGGAN: Jag har två soffor. Och en kansler som vaktar.
 = 소파가 두 개야. 그리고 보초 서는 재상도 있고.
-ANTON: Och vi skickar rapporten till Finansinspektionen i morgon. Inte om tio dagar. I morgon. Om de vill spela på tid, så tar vi tiden ifrån dem.
-= 그리고 신고서는 내일 금융감독청에 보내자. 10일 뒤가 아니라. 내일. 저쪽이 시간을 끌 생각이면, 우리가 그 시간을 빼앗아 버리는 거야.
-JOHAN: Ju snabbare rapporten är inne, desto starkare är skyddet.
-= 신고서가 빨리 들어갈수록 보호가 강해져.
+ANTON: Och vi skickar rapporten till Finansinspektionen på torsdag morgon. Inte om tio dagar. På torsdag. Om de vill spela på tid, så tar vi tiden ifrån dem.
+= 그리고 신고서는 목요일 아침에 금융감독청에 보내자. 10일 뒤가 아니라. 목요일에. 저쪽이 시간을 끌 생각이면, 우리가 그 시간을 빼앗아 버리는 거야.
+JOHAN: Ju snabbare rapporten är inne, desto lättare är det att visa att allt som händer sen är repressalier.
+= 신고서가 빨리 들어갈수록, 그 뒤에 일어나는 일은 전부 보복이라는 걸 입증하기 쉬워져.
 
 # 마무리 — RAPPORTEN
 ELSA: Torsdag morgon. Rapporten är klar. Fyrtiotre sidor. Plus bilagor.
-= 목요일 아침. 신고서 완성. 43장. 첨부 서류 별도.
-INGRID: Jag har skrivit rapporter i trettio år. Det här är den första som jag vet att någon ska läsa.
+= 목요일 아침. 신고서 완성. 43쪽. 첨부 서류 별도.
+INGRID: Jag har skrivit rapporter i trettio år. Det här är den första som jag vet att någon kommer att läsa.
 = 30년 동안 보고서를 썼어요. 누군가 읽을 거라는 걸 아는 건 이게 처음이에요.
-JOHAN: Finansinspektionen har en särskild kanal för visselblåsare, där bara några särskilt utsedda handläggare tar del av uppgifterna. Vi skickar den där. Och vi sparar kvittot.
+JOHAN: Finansinspektionen har en särskild kanal för visselblåsare, där bara några särskilt utsedda handläggare tar del av uppgifterna. Vi skickar den dit. Och vi sparar kvittot.
 = 금융감독청엔 내부고발자 전용 창구가 있어. 특별히 지정된 담당자 몇 명만 내용을 볼 수 있는 곳이야. 거기로 보내자. 그리고 영수증 보관하고.
 ELSA: Ett bra kvitto. Inte ett nyckelkvitto.
 = 좋은 영수증. 열쇠 영수증 말고.
@@ -247,13 +247,13 @@ INGRID: Revisorsinspektionen.
 MAJA: Ja. Jag har skrivit utkastet fyrtio gånger. Jag behöver skriva det en gång till. På riktigt.
 = 네. 초안을 마흔 번 썼어요. 한 번만 더 써야 해요. 진짜로.
 INGRID: Då väntar raden på dig.
-= 그럼 그 줄이 당신을 기다릴게요.
+= 그럼 그 줄은 당신을 기다리고 있을 거예요.
 MAJA: Tack.
 = 고마워요.
 CHYDENIUS: En rapport till en myndighet. Med ett kvitto. Det är så friheten ser ut i ett ordnat land. Mindre romantiskt än en tidning. Men säkrare. Och skulle myndigheten svika, finns tidningen kvar, precis som den har funnits sedan min tid.
-= 관청에 낸 신고서. 영수증과 함께. 질서 있는 나라에서 자유는 그렇게 생겼지. 신문보다 덜 낭만적이지만. 더 안전하지. 그리고 관청이 저버린다면, 신문은 여전히 남아 있소. 내 시대부터 쭉 그래 왔듯이.
-ANTON: Skickat. Klockan nio och fyra minuter. Och jag har tagit en screenshot på kvittot, just in case.
-= 보냈어. 아홉 시 사 분. 그리고 영수증 스크린샷도 찍어 뒀어, just in case.
+= 관청에 낸 신고서. 영수증과 함께. 질서 있는 나라에서 자유는 그런 모습일세. 신문보다 덜 낭만적이지. 하지만 더 안전하네. 그리고 혹시 관청이 저버린다면, 신문은 여전히 남아 있네. 내 시대부터 쭉 그래 왔듯이.
+ANTON: Skickat. Fyra minuter över nio. Och jag har tagit en screenshot av kvittot, just in case.
+= 보냈어. 아홉 시 4분. 그리고 영수증 스크린샷도 찍어 뒀어, just in case.
 DANIEL: Och Ingrid har sovit i natt. Det är också ett resultat.
 = 그리고 잉리드는 어젯밤에 잤어. 그것도 성과야.
 ELSA: Och svaret till banken?
