@@ -2,7 +2,7 @@ PART: 5
 EP: 9
 TITLE: Banken säger nej
 SUBTITLE: 은행이 거절한다 · 집 9, 카페 Biggans
-META: 대사 120턴 · 난이도 B2 · 배경: 11월 29일 월요일 아침부터 12월 2일 목요일까지, 카페 Biggans
+META: 대사 120턴 · 난이도 B2 · 배경: 11월 29일 월요일 아침부터 12월 1일 수요일까지, 카페 Biggans
 CAST: BIGGAN | 카페 사장 · Biggans (건물 1층)
 CAST: JOHAN | 변호사 (M&A·규제 전문)
 CAST: MAJA | 공인회계사 · 협동조합 재무 담당
@@ -12,35 +12,35 @@ CAST: OXENSTIERNA | 부활한 스웨덴 제국 재상 (1583–1654)
 CAST: WICKSELL | 부활한 경제학자 (1851–1926)
 CAST: INGRID | 전 Saltsjöbanken 컴플라이언스 책임자
 CAST: NOEL | 17세 · 고등학생 · 카페 아르바이트 (가상)
-CAST: SVEN | 협동조합 은행 상담 담당 (가상)
-NOTE: ※ 은행은 대출을 심사할 때 담보(säkerhet), 상환 능력, 그리고 위험을 봅니다. 새로 생긴 협동조합은 거래 이력이 없고, 담보인 상가의 임차인이 단 두 곳뿐이라 은행 입장에선 위험해 보일 수 있습니다. 게다가 카페 주인이 예순다섯이라는 사실까지 ‘위험’으로 계산됩니다. 스웨덴에는 일반 은행 말고도 조합원이 소유하는 협동조합 은행(medlemsbank), 지역 저축은행(sparbank) 같은 다른 형태의 은행들이 있습니다. 이 극의 은행 이름은 모두 가상입니다. Wicksell은 실제로 ‘자연 이자율(naturlig ränta)’ 이론으로 유명한 경제학자입니다. 문법 초점: 조건부 승인과 협상(under förutsättning att, förutsatt att, om ni kan visa att). 표현 초점: lån, avslag, säkerhet, ränta, borgen, villkor.
+CAST: SVEN | 예멘삼 은행(셰브데의 협동조합 은행) 대출 담당 (가상)
+NOTE: ※ 은행은 대출을 심사할 때 담보(säkerhet), 상환 능력, 그리고 위험을 봅니다. 새로 생긴 협동조합은 거래 이력이 없고, 담보인 상가의 임차인이 단 두 곳뿐이라 은행 입장에선 위험해 보일 수 있습니다. 게다가 카페 주인이 곧 예순다섯이 된다는 사실까지 ‘위험’으로 계산됩니다. 스웨덴에는 일반 은행 말고도 조합원이 소유하는 협동조합 은행(medlemsbank), 지역 저축은행(sparbank) 같은 다른 형태의 은행들이 있습니다. 이 극의 은행 이름은 모두 가상입니다. Wicksell은 실제로 ‘자연 이자율(naturlig ränta)’ 이론으로 유명한 경제학자입니다. 문법 초점: 조건부 승인과 협상(under förutsättning att, förutsatt att, om ni kan visa att). 표현 초점: lån, avslag, säkerhet, ränta, borgen, villkor.
 
 # 도입 — MEJLET
 MAJA: Måndag morgon, klockan sju. Jag har inte vågat öppna mejlet ensam, så jag öppnar det nu, med er, innan jag hinner ändra mig.
-= 월요일 아침, 일곱 시. 혼자서는 메일을 열 엄두가 안 났어. 그래서 마음이 바뀌기 전에 지금 너희랑 같이 열게.
+= 월요일 아침, 일곱 시. 혼자서는 메일을 열 엄두가 안 났어. 그래서 마음이 바뀌기 전에 지금 다 같이 있을 때 열게요.
 BIGGAN: Kaffe först. Du har inte druckit något sedan du kom.
 = 커피부터. 너 오고 나서 아무것도 안 마셨잖아.
-MAJA: Efteråt. ”Beslut om kreditansökan. Södra Sparbanken har prövat er ansökan om lån om en komma tre fem miljoner kronor.”
+MAJA: Efteråt. ”Beslut om kreditansökan. Södra Sparbanken har prövat er ansökan om ett lån på en komma tre fem miljoner kronor.”
 = 나중에요. ‘대출 신청에 대한 결정. 쇠드라 저축은행은 135만 크로나 대출 신청을 심사하였습니다.’
 ELSA: Och?
 = 그리고요?
 MAJA: ”Banken har beslutat att inte bevilja krediten.”
 = ‘은행은 대출을 승인하지 않기로 결정했습니다.’
 ANTON: Nej?
-= 거절?
+= 안 된다고?
 BIGGAN: Läs igen, Maja, och läs långsamt. Kanske står det något annat längre ner, ett ”men” eller ett villkor som du har missat.
 = 다시 읽어 봐, 마야, 천천히. 아래쪽에 다른 말이 적혀 있을지도 몰라. 네가 놓친 ‘하지만’이나 조건 같은 거.
 MAJA: Nej. Avslag.
-= 거절. 기각.
+= 아니요. 거절이에요.
 ELSA: Men det var ett litet lån jämfört med allt vi redan har samlat in! Du sa själv att vilken bank som helst skulle säga ja.
 = 근데 우리가 이미 모은 거에 비하면 작은 대출이었잖아요! 어느 은행이든 승인할 거라고 직접 말하셨잖아요.
 MAJA: Jag vet vad jag sa. Du behöver inte påminna mig.
-= 내가 뭐라고 했는지 알아. 굳이 상기시켜 줄 필요 없어.
+= 내가 뭐라고 했는지 알아. 굳이 다시 말 안 해도 돼.
 OXENSTIERNA: Lagerlöf varnade er. ”Vilken bank som helst” är ord som bjuder in otur, och otur är en gäst som sällan går hem frivilligt.
 = 라겔뢰프가 경고했잖소. ‘어느 은행이든’은 불운을 초대하는 말이라고. 그리고 불운이란 제 발로 돌아가는 일이 드문 손님이오.
 MAJA: Jag är revisor. Jag tror inte på otur, bara på siffror som någon har läst fel.
 = 난 회계사예요. 불운 같은 건 안 믿어요. 누군가 잘못 읽은 숫자만 믿죠.
-WICKSELL: Otur är bara risk som ingen har räknat på.
+WICKSELL: Otur är bara en risk som ingen har räknat på.
 = 불운이란 아무도 계산하지 않은 위험일 뿐이지.
 JOHAN: Står det varför? Banker brukar inte förklara ett avslag i detalj, men de ger oftast en antydan.
 = 이유가 적혀 있어? 은행은 보통 거절 이유를 자세히 설명하진 않지만, 대개 힌트는 주거든.
@@ -49,17 +49,17 @@ MAJA: ”Föreningen saknar ekonomisk historik. Säkerheten utgörs av lokaler m
 ELSA: ”Långsiktiga fortlevnad.” Vad betyder det?
 = ‘장기적 존속.’ 그게 무슨 뜻이에요?
 INGRID: Det betyder, rent konkret: vad händer med kaféet när Biggan inte orkar längre? Det är den frågan de ställer, fast de har klätt den i bankspråk.
-= 아주 구체적으로 말하면 이런 뜻이에요: 비간이 더 이상 못 하게 되면 카페는 어떻게 되느냐? 그게 그들이 던지는 질문이에요. 은행 말로 포장했을 뿐이죠.
+= 아주 구체적으로 말하면 이런 뜻이에요: 비간이 더 이상 못 하게 되면 카페는 어떻게 되느냐? 그게 은행이 던지는 질문이에요. 은행 말로 포장했을 뿐이죠.
 BIGGAN: …
 = ……
 ANTON: De skriver det inte rakt ut, för det skulle låta illa i ett mejl. Men det är exakt vad de menar, trust me.
 = 대놓고 쓰진 않았어, 메일에 그렇게 쓰면 보기 안 좋으니까. 근데 딱 그 뜻이야, 믿어.
 BIGGAN: Jag är sextiofem. Om tre veckor. Tydligen blir man för gammal för en bank långt innan man blir för gammal för en deg.
-= 난 예순다섯이야. 3주 뒤면. 반죽에 비해 늙기 한참 전에 은행 보기엔 너무 늙어 버리나 봐.
+= 난 예순다섯이야. 3주 뒤면. 반죽 다루기엔 한참 멀쩡한데, 은행한테는 벌써 너무 늙은 사람인가 봐.
 ELSA: Det är inte rättvist!
 = 그건 불공평해요!
 WICKSELL: Det är inte orättvist, mitt barn. Det är en kalkyl, och en kalkyl har varken ond vilja eller samvete. Ofta är det värre.
-= 불공평한 게 아니란다. 계산이지. 계산에는 악의도 양심도 없어. 그게 더 나쁠 때가 많고.
+= 불공평한 게 아닐세, 얘야. 계산이지. 계산에는 악의도 양심도 없네. 그게 더 나쁠 때가 많지.
 JOHAN: Trettiotvå dagar kvar till den trettioförsta december. Om vi ska hinna med en ny ansökan måste vi börja i dag.
 = 12월 31일까지 32일 남았어. 새로 신청하려면 오늘 시작해야 해.
 BIGGAN: Kaffe, Maja. Nu.
@@ -82,48 +82,48 @@ BIGGAN: De säger det inte. De räknar det.
 = 그렇게 말하진 않아. 그렇게 계산하지.
 NOEL: Men du är inte gammal. Du är… Biggan.
 = 근데 비간은 안 늙었어요. 비간은… 비간이에요.
-BIGGAN: Tack, vännen. Det är den finaste diagnosen jag har fått, och jag har fått många. Daniel hade varit avundsjuk.
-= 고마워, 친구. 지금까지 받은 진단 중에 제일 좋네. 진단이라면 많이 받아 봤는데. 다니엘이 질투하겠다.
+BIGGAN: Tack, gubben. Det är den finaste diagnosen jag har fått, och jag har fått många. Daniel skulle bli avundsjuk.
+= 고마워, 얘야. 지금까지 받은 진단 중에 제일 좋네. 진단이라면 많이 받아 봤는데. 다니엘이 질투하겠다.
 JOHAN: Vi kan försöka med en annan bank. Ett avslag från en bank betyder inte att alla andra kommer att säga nej.
 = 다른 은행을 알아보면 돼. 한 은행이 거절했다고 다른 데도 다 거절한다는 뜻은 아니니까.
-ELSA: Vilken som helst. Nej! Säg inte så!
-= 아무 데나. 아니! 그 말 하지 마요!
-MAJA: Jag har redan frågat tre andra banker, före advent, innan vi ens fick det här beskedet. Samma svar, fast med andra ord. Ingen vill låna ut till ett kafé som ägs av tvåtusen personer och drivs av en enda, hur bra siffrorna än ser ut.
-= 대림절 전에, 이 통보를 받기도 전에 이미 다른 은행 세 곳에 물어봤어. 말만 다르지 같은 대답이었어. 숫자가 아무리 좋아 보여도, 2천 명이 소유하고 단 한 명이 운영하는 카페에 빌려주려는 데는 없어.
-OXENSTIERNA: Ett rike med tvåtusen ägare och en enda drottning. Jag förstår bankerna. Det är ett märkligt styrelseskick, och få sådana har överlevt sin regent.
-= 주인 2천 명에 여왕 단 한 명인 왕국이라. 은행들이 이해가 가네. 이상한 정치 체제지. 그런 체제가 군주보다 오래 살아남은 경우는 드물다네.
+ELSA: Bara inte ”vilken som helst”! Det får ingen säga!
+= ‘어느 은행이든’만은 안 돼요! 그 말은 아무도 하면 안 돼요!
+MAJA: Jag har redan frågat tre andra banker, före advent, innan vi ens fick det här beskedet. Samma svar, fast med andra ord. Ingen vill låna ut till ett kafé som ägs av så många och drivs av en enda, hur bra siffrorna än ser ut.
+= 대림절 전에, 이 통보를 받기도 전에 이미 다른 은행 세 곳에 물어봤어. 말만 다르지 같은 대답이었어. 숫자가 아무리 좋아 보여도, 그렇게 많은 사람이 소유하고 단 한 명이 운영하는 카페에 빌려주려는 데는 없어.
+OXENSTIERNA: Ett rike med otaliga ägare och en enda drottning. Jag förstår bankerna. Det är ett märkligt styrelseskick, och få sådana har överlevt sin regent.
+= 주인은 셀 수 없이 많은데 여왕은 단 한 명인 왕국이라. 은행들이 이해가 되오. 기이한 통치 체제요. 그런 체제가 군주보다 오래 살아남은 예는 드물었소.
 ANTON: Kan vi inte bara samla in mer? En komma tre fem miljoner till? Crowdfunding, round two.
 = 그냥 더 모으면 안 돼? 135만 더? 크라우드펀딩 2라운드.
 MAJA: Vi har haft fyra insamlingar, och folk har gett det de kan, en del mer än de egentligen har råd med. Vi har tvåtusenåttiotvå andelar, och det blir tio komma fyra miljoner. Men lagfarten, avgifterna och en buffert…
 = 모금을 네 번 했어. 사람들은 할 수 있는 만큼 줬고, 몇몇은 사실 형편보다 더 줬어. 지분이 2,082개고, 그러면 1,040만이야. 근데 등기, 수수료, 그리고 예비비가…
 ELSA: Vänta. Tio komma fyra? Vi har ju mer än tio!
-= 잠깐요. 1,040이요? 그럼 1,000 넘게 있는 거잖아요!
-MAJA: Till själva köpet räcker det. Men vi behöver också pengar för att driva föreningen när den väl äger huset. Om ugnen går sönder, om taket läcker, om en hyresgäst flyttar. Utan buffert går vi i konkurs redan första vintern, och då har vi förlorat allt som folk har gett oss.
-= 매입 자체에는 충분해. 근데 조합이 일단 건물을 소유하게 되면 운영할 돈도 필요해. 오븐이 고장 나면, 지붕이 새면, 임차인이 나가면. 예비비 없으면 첫 겨울에 바로 파산하고, 그러면 사람들이 우리한테 준 걸 다 잃는 거야.
+= 잠깐요. 1,040만이요? 그럼 1,000만 넘게 있는 거잖아요!
+MAJA: Till själva köpet räcker det. Men vi behöver också pengar för att driva föreningen när den väl äger lokalen. Om ugnen går sönder, om taket läcker, om en hyresgäst flyttar. Utan buffert går vi i konkurs redan första vintern, och då har vi förlorat allt som folk har gett oss.
+= 매입 자체에는 충분해. 근데 조합이 일단 상가를 소유하게 되면 운영할 돈도 필요해. 오븐이 고장 나면, 지붕이 새면, 임차인이 나가면. 예비비 없으면 첫 겨울에 바로 파산하고, 그러면 사람들이 우리한테 준 걸 다 잃는 거야.
 WICKSELL: En förening utan buffert är som en bank utan reserver. Det slutar alltid likadant, bara olika snabbt. Fråga vem som helst som arbetade på en bank 1992.
 = 예비비 없는 조합은 준비금 없는 은행 같지. 늘 똑같이 끝나. 속도만 다를 뿐. 1992년에 은행에서 일했던 사람 아무한테나 물어보게.
 INGRID: Jag har ett förslag. Men jag vet inte om ni kommer att tycka om det, eftersom det inte är den väg man brukar välja först.
 = 제안이 하나 있어요. 근데 마음에 들어 할지 모르겠네요. 보통 처음부터 택하는 길은 아니라서요.
 JOHAN: Säg.
 = 말해 봐요.
-INGRID: Det finns banker som inte fungerar som andra banker. Banker som ägs av sina kunder och som inte delar ut vinst till aktieägare, utan låter pengarna stanna i verksamheten. De lånar ut till föreningar, till byar som vill köpa sin egen affär, till sådant som vi.
+INGRID: Det finns banker som inte fungerar som andra banker. Banker som ägs av sina kunder och som inte delar ut vinst till aktieägare, utan låter pengarna stanna i verksamheten. De lånar ut till föreningar, till byar som vill köpa sin egen affär, till sådana som oss.
 = 다른 은행들처럼 돌아가지 않는 은행들이 있어요. 고객이 소유하고, 이익을 주주에게 나눠 주지 않고 사업 안에 남겨 두는 은행. 그런 데는 조합에, 자기 마을 가게를 사고 싶어 하는 마을에, 우리 같은 곳에 빌려줘요.
 ELSA: En kooperativ bank? Som vår förening, fast för pengar?
-= 협동조합 은행이요? 우리 조합 같은데, 돈을 다루는?
-WICKSELL: Kooperationens bank. Jag skrev om sådana redan 1898. Ingen trodde på dem, minst av allt bankdirektörerna.
-= 협동조합 은행. 이미 1898년에 그런 걸 썼지. 아무도 안 믿었어. 은행장들이 제일 안 믿었고.
-INGRID: Precis. Jag känner en person där, från min tid på banken. Han var den enda på en konferens 2018 som lyssnade när jag pratade om penningtvätt.
-= 바로 그거예요. 거기 아는 사람이 있어요. 은행 다닐 때 알던. 2018년 한 회의에서 내가 돈세탁 얘기할 때 들어 준 유일한 사람이었어요.
+= 협동조합 은행이요? 우리 협동조합 같은 건데, 돈을 다루는 거요?
+WICKSELL: Kooperationens bank. Sådana fanns redan på min tid, i Tyskland. Ingen trodde på dem, minst av allt bankdirektörerna.
+= 협동조합 은행이라. 내 시절에도 독일엔 이미 있었지. 아무도 안 믿었네. 은행장들이 제일 안 믿었고.
+INGRID: Precis. Jag känner en person där, från min tid på banken. Han var den ende på en konferens 2018 som lyssnade när jag pratade om penningtvätt.
+= 바로 그거예요. 거기 아는 사람이 있어요. 은행 다닐 때 알던. 2018년 한 회의에서 제가 돈세탁 얘기할 때 들어 준 유일한 사람이었어요.
 MAJA: Ring honom.
-= 전화해요.
+= 전화해 봐요.
 INGRID: Jag har redan ringt. Han kommer på onsdag.
-= 이미 했어요. 수요일에 온대요.
+= 벌써 했어요. 수요일에 온대요.
 
 # 장면 2 — EN ANNAN SORTS BANK
-SVEN: Hej. Sven Ottosson, från Gemensam Bank. Jag har tagit tåget från Skövde i morse.
+SVEN: Hej. Sven Ottosson, från Gemensam Bank. Jag tog tåget från Skövde i morse.
 = 안녕하세요. 예멘삼 은행에서 온 스벤 오토손입니다. 오늘 아침 셰브데에서 기차 타고 왔습니다.
-BIGGAN: Skövde! Då har du suttit på tåget i tre timmar. Sätt dig, så får du kaffe och en bulle innan vi pratar om pengar.
-= 셰브데! 그럼 기차에 세 시간 앉아 있었겠네. 앉아. 돈 얘기하기 전에 커피랑 번부터 줄게.
+BIGGAN: Skövde! Då har du suttit på tåget i två timmar. Sätt dig, så får du kaffe och en bulle innan vi pratar om pengar.
+= 셰브데! 그럼 기차에 두 시간 앉아 있었겠네. 앉아. 돈 얘기하기 전에 커피랑 번부터 줄게.
 SVEN: Tack. Ingrid sa att bullarna var skälet till att jag skulle komma.
 = 고마워요. 잉리드가 번이 제가 와야 하는 이유라더군요.
 INGRID: Jag sa att bullarna var ett av skälen.
@@ -138,12 +138,12 @@ BIGGAN: Då är vi rätt för er. Vi tänker finnas kvar, vi också.
 = 그럼 우리가 딱이네. 우리도 계속 남아 있을 생각이거든.
 WICKSELL: Ett kreditinstitut som mäter avkastning i överlevnad. Det hade jag velat skriva om, om jag hade fått leva lite längre.
 = 생존으로 수익을 재는 금융기관이라. 조금만 더 오래 살았더라면 그것에 대해 쓰고 싶었을 텐데.
-SVEN: Ni är Knut Wicksell? Jag skrev min uppsats om er naturliga ränta när jag studerade, för många år sedan.
-= 크누트 빅셀이세요? 오래전 학생 때 선생님의 자연 이자율로 논문을 썼어요.
+SVEN: Ni är Knut Wicksell? Jag skrev min uppsats om er teori om den naturliga räntan när jag studerade, för många år sedan.
+= 크누트 빅셀이세요? 오래전 학생 때 선생님의 자연 이자율 이론으로 논문을 썼어요.
 WICKSELL: Och vilket betyg fick du för det, unge man?
 = 그래서 몇 점 받았나, 젊은이?
 SVEN: Godkänt. Läraren tyckte att jag var för positiv till er och för kritisk mot alla andra.
-= 합격. 교수님은 제가 선생님한테는 너무 우호적이고 다른 사람들한테는 너무 비판적이라고 생각하셨어요.
+= 합격이요. 교수님은 제가 선생님한테는 너무 우호적이고 다른 사람들한테는 너무 비판적이라고 생각하셨어요.
 WICKSELL: Då var läraren klok.
 = 그럼 교수가 현명했군.
 MAJA: Sven. Här är kalkylen: föreningen, hyresintäkterna och bufferten som vi saknar. Jag har räknat på både det bästa och det sämsta fallet.
@@ -159,7 +159,7 @@ SVEN: Mitt problem är faktiskt detsamma som Södra Sparbankens, även om vi kan
 BIGGAN: Om tio år är jag sjuttiofem.
 = 10년 뒤면 난 일흔다섯이야.
 ELSA: Det är ingenting nuförtiden, säger alla. Sjuttiofem är det nya femtiofem.
-= 요즘 그건 아무것도 아니래요, 다들. 일흔다섯은 새로운 쉰다섯이래요.
+= 요즘엔 그 정도는 아무것도 아니라고 다들 그래요. 일흔다섯은 새로운 쉰다섯이래요.
 SVEN: Och då?
 = 그럼 그때는요?
 BIGGAN: Då bakar jag fortfarande. Kanske lite senare på morgonen, klockan fem i stället för fyra, men jag bakar.
@@ -168,12 +168,12 @@ SVEN: Och om tjugo år?
 = 그럼 20년 뒤엔요?
 BIGGAN: …
 = ……
-OXENSTIERNA: Varje rike behöver en tronföljare, annars blir det strid om kronan så snart regenten faller. Det skrev jag i regeringsformen 1634. Det var det första jag skrev.
-= 모든 왕국엔 후계자가 필요하지. 그렇지 않으면 군주가 쓰러지자마자 왕관을 두고 싸움이 나네. 1634년 정부조직법에 그렇게 썼어. 내가 처음 쓴 게 그거였지.
+OXENSTIERNA: Varje rike behöver en tronföljare, annars blir det strid om kronan så snart regenten faller. Det visste vi redan när regeringsformen skrevs 1634.
+= 모든 왕국엔 후계자가 필요하오. 그렇지 않으면 군주가 쓰러지자마자 왕관을 두고 싸움이 벌어지오. 1634년에 정부조직법을 쓸 때 우리는 이미 그걸 알고 있었소.
 
 # 절정 — VEM BAKAR SEN?
-SVEN: Jag behöver ingen garanti om att du lever för alltid, Birgitta. Ingen bank i världen kan få en sådan garanti, hur många papper den än skriver. Det jag behöver är en plan. Vem bakar när du inte orkar längre?
-= 영원히 사신다는 보장이 필요한 게 아니에요, 비르기타. 서류를 아무리 많이 써도 세상 어떤 은행도 그런 보장은 못 받아요. 제게 필요한 건 계획이에요. 비간이 더 이상 못 하게 되면 누가 굽나요?
+SVEN: Jag behöver ingen garanti för att du lever för alltid, Birgitta. Ingen bank i världen kan få en sådan garanti, hur många papper den än skriver. Det jag behöver är en plan. Vem bakar när du inte orkar längre?
+= 영원히 사신다는 보장이 필요한 게 아니에요, 비르기타. 서류를 아무리 많이 써도 세상 어떤 은행도 그런 보장은 못 받아요. 제게 필요한 건 계획이에요. 비르기타 씨가 더 이상 못 하게 되면 누가 굽나요?
 BIGGAN: Det har jag aldrig tänkt på. Leif bakade. Sen jag. Det fanns aldrig någon tredje, och jag trodde väl aldrig att det behövdes.
 = 그건 생각해 본 적이 없어. 레이프가 구웠고. 그다음엔 나. 세 번째는 없었고, 필요할 거라고 생각해 본 적도 없었던 것 같아.
 NOEL: …Jag.
@@ -189,15 +189,15 @@ BIGGAN: Det står inte i receptet. Det är Leifs hemlighet.
 NOEL: Jag vet. Jag har sett dig fuska. Varje gång.
 = 알아요. 비간이 반칙하는 거 봤어요. 매번.
 ELSA: Noel! Det är det sötaste du har sagt.
-= 노엘! 그게 네가 한 말 중에 제일 다정한 말이다.
+= 노엘! 지금까지 네가 한 말 중에 제일 다정한 말이야.
 SVEN: Hur gammal är du, Noel?
 = 몇 살이에요, 노엘?
-NOEL: Sjutton. Arton i maj. Jag går på gymnasiet, men jag har sökt till bagar- och konditorprogrammet från hösten. Det är det enda jag verkligen har velat söka till.
-= 열일곱이요. 5월에 열여덟. 고등학교 다니는데, 가을부터 제빵·제과 과정에 지원했어요. 정말로 지원하고 싶었던 건 그것뿐이에요.
+NOEL: Sjutton. Arton i maj. Jag går på gymnasiet, men till hösten ska jag söka till restaurang- och livsmedelsprogrammet, inriktning bageri och konditori. Det är det enda jag verkligen har velat söka till.
+= 열일곱이요. 5월에 열여덟. 고등학교 다니는데, 가을 학기에 맞춰 요식·식품 과정 제빵·제과 전공에 지원하려고요. 정말로 지원하고 싶었던 건 그것뿐이에요.
 JOHAN: Det har du inte sagt till oss.
 = 그 얘긴 우리한테 안 했잖아.
-NOEL: Jag har inte sagt det till någon. Jag sa det till mamma i går kväll, för första gången.
-= 아무한테도 안 했어요. 어제저녁에 엄마한테 처음으로 말했어요.
+NOEL: Jag har inte sagt det till någon. Bara till mamma, i går kväll, för första gången.
+= 아무한테도 안 했어요. 어제저녁에 엄마한테 처음으로 말한 게 다예요.
 MAJA: Vad sa hon?
 = 엄마가 뭐라셨어?
 NOEL: Hon grät, länge. Sen sa hon: ”Fråga Biggan först.”
@@ -209,27 +209,27 @@ NOEL: Jag vill bli den som gör så att folk har en plats att sitta. Det sa Leif
 BIGGAN: …
 = ……
 OXENSTIERNA: En tronföljare. Från tredje våningen. Som en gång lånade ut sitt konto till fel människor, och som nu står här och erbjuder sig att bära kronan.
-= 후계자로군. 3층에서 온. 한때 엉뚱한 사람들한테 계좌를 빌려줬던, 그리고 지금 여기 서서 왕관을 짊어지겠다고 나서는.
+= 후계자로군. 4층에서 온. 한때 엉뚱한 사람들한테 계좌를 빌려줬던, 그리고 지금 여기 서서 왕관을 짊어지겠다고 나서는.
 NOEL: Det var en gång. Nu lånar jag ut mina händer i stället.
 = 그건 한 번이었어요. 이제는 대신 제 손을 빌려줄 거예요.
-SVEN: Det här är en plan. Birgitta som driver kaféet, Noel som lär sig yrket med ett riktigt lärlingsavtal, och föreningen som äger huset. Och om tjugo år: Noel som driver. Det är något jag kan ta med mig till kreditkommittén.
-= 이게 계획이네요. 비르기타가 카페를 운영하고, 노엘이 정식 견습 계약으로 일을 배우고, 조합이 건물을 소유하고. 그리고 20년 뒤엔: 노엘이 운영하고. 이거라면 신용위원회에 가져갈 수 있어요.
-MAJA: Och jag skriver in det i affärsplanen, med siffror: lärlingslön, utbildning och en successionsplan som en bank kan läsa.
-= 그리고 그걸 사업 계획서에 넣을게요, 숫자와 함께. 견습생 급여, 교육, 그리고 은행이 읽을 수 있는 승계 계획.
+SVEN: Det här är en plan. Birgitta som driver kaféet, Noel som lär sig yrket med ett riktigt lärlingsavtal, och föreningen som äger lokalen. Och om tjugo år: Noel som tar över. Det är något jag kan ta med mig till kreditkommittén.
+= 이게 계획이네요. 비르기타가 카페를 운영하고, 노엘이 정식 견습 계약으로 일을 배우고, 조합이 상가를 소유하고. 그리고 20년 뒤엔: 노엘이 물려받고. 이거라면 신용위원회에 가져갈 수 있어요.
+MAJA: Och jag skriver in det i affärsplanen, med siffror: lärlingslön, utbildning och en successionsplan som en bank kan läsa. Då landar vi på en och en halv miljon i stället för en komma tre fem.
+= 그리고 그걸 사업 계획서에 숫자와 함께 넣을게요. 견습생 급여, 교육, 그리고 은행이 읽을 수 있는 승계 계획. 그러면 신청액은 135만이 아니라 150만이 돼요.
 ELSA: Successionsplan. Som successionsordningen! En grundlag för ett kafé!
 = 승계 계획. 왕위계승법처럼요! 카페를 위한 기본법!
 OXENSTIERNA: Det var inte jag som skrev den. Men jag godkänner den.
-= 그건 내가 쓴 게 아니지만. 승인하네.
+= 그건 내가 쓴 게 아니오. 하지만 승인하오.
 
 # 마무리 — JA, MED VILLKOR
 SVEN: Okej. Jag kan inte lova något i dag, eftersom det inte är jag som fattar beslutet. Jag måste gå till vår kreditkommitté. Men med den här planen tror jag att svaret blir ja, under förutsättning att ni godtar några villkor.
 = 좋아요. 결정하는 사람이 제가 아니라서 오늘은 아무것도 약속할 수 없어요. 신용위원회에 가야 해요. 하지만 이 계획이면, 몇 가지 조건을 받아들이신다는 전제하에 대답이 ‘네’일 거라고 봐요.
-JOHAN: Vilka villkor? Jag vill gärna se dem i skrift innan någon lovar något.
+JOHAN: Vilka villkor? Jag vill gärna se dem skriftligt innan någon lovar något.
 = 어떤 조건이요? 누가 뭘 약속하기 전에 서면으로 보고 싶네요.
-SVEN: Ett: lärlingsavtalet med Noel, skriftligt och godkänt av hans vårdnadshavare, eftersom han är under arton. Två: en extern revisor för föreningen. Tre: föreningens medlemmar blir också medlemmar i banken. Det kostar tvåhundra kronor.
-= 하나: 노엘과의 견습 계약. 서면으로, 그리고 노엘이 열여덟 살 미만이니 보호자 동의를 받아서. 둘: 조합의 외부 감사. 셋: 조합 조합원들이 은행 조합원도 되는 것. 200크로나예요.
+SVEN: Ett: lärlingsavtalet med Noel, skriftligt och godkänt av hans vårdnadshavare, eftersom han är under arton. Två: en extern revisor för föreningen. Tre: föreningens medlemmar blir också medlemmar i banken. Det kostar tvåhundra kronor per person.
+= 하나: 노엘과의 견습 계약. 서면으로, 그리고 노엘이 열여덟 살 미만이니 보호자 동의를 받아서. 둘: 협동조합의 외부 감사인. 셋: 협동조합 조합원들이 은행 조합원도 될 것. 1인당 200크로나예요.
 WICKSELL: En bank som ägs av sina låntagare lånar ut till ett kafé som ägs av sina gäster. Det är en ekonomisk modell jag skulle ha skrivit en bok om.
-= 대출자들이 소유한 은행이, 손님들이 소유한 카페에 빌려준다. 내가 책을 썼을 경제 모델이군.
+= 대출자들이 소유한 은행이, 손님들이 소유한 카페에 빌려준다. 내가 책 한 권은 썼을 경제 모델이군.
 MAJA: När får vi svar? Vi har inte råd att vänta länge.
 = 답은 언제 받아요? 오래 기다릴 여유가 없어서요.
 SVEN: Kreditkommittén har möte på måndag. Ni får svar på tisdag, det lovar jag.
@@ -238,12 +238,12 @@ WICKSELL: Räkna dagarna.
 = 날짜를 세게.
 ELSA: Den sjunde december. Tjugofyra dagar före fristen.
 = 12월 7일. 기한 24일 전.
-MAJA: Och sen tillträdet. Före Lucia, om allt går som det ska.
-= 그리고 그다음엔 인수. 모든 게 순조롭다면 루시아 전에.
+MAJA: Och sen tillträdet. På luciadagen, om allt går som det ska.
+= 그리고 그다음엔 인수. 모든 게 순조롭다면 루시아 날에.
 INGRID: Sven. Tack för att du kom. Igen.
 = 스벤. 와 줘서 고마워요. 또.
 SVEN: Du var den enda som pratade om rätt saker på konferensen 2018. Jag lyssnade då, och jag har lyssnat sedan dess, även när det inte var bekvämt.
-= 2018년 회의에서 맞는 얘기를 한 사람은 당신뿐이었어요. 그때 난 들었고, 그 뒤로도 계속 듣고 있었어요. 듣기 불편할 때조차도.
+= 2018년 회의에서 맞는 얘기를 한 사람은 잉리드 씨뿐이었어요. 그때 저는 들었고, 그 뒤로도 계속 듣고 있었어요. 듣기 불편할 때조차도.
 BIGGAN: Noel. Kom hit.
 = 노엘. 이리 와.
 NOEL: Är du arg? För att jag sa det inför alla?
@@ -252,16 +252,16 @@ SVEN: Hon är inte arg. Det ser man på hur hon håller kaffekoppen, med båda h
 = 화나신 거 아니에요. 커피잔을 두 손으로 드시는 걸 보면 알아요.
 BIGGAN: I morgon klockan fyra. Du bakar med mig, och jag visar dig hur mycket kardemumma det ska vara. På riktigt, med mått och känsla, inte genom att du står vid diskhon och tittar när jag fuskar.
 = 내일 새벽 네 시. 나랑 같이 굽자. 카다몸을 얼마나 넣는지 보여 줄게. 진짜로, 계량이랑 감으로. 네가 개수대 앞에 서서 내가 반칙하는 걸 훔쳐보는 식이 아니라.
-NOEL: Klockan fyra? Jag har skola klockan åtta.
+NOEL: Klockan fyra? Skolan börjar klockan åtta.
 = 네 시요? 여덟 시에 학교 가야 하는데요.
 BIGGAN: Då har du fyra timmar att lära dig något som inte står i någon bok.
 = 그럼 어떤 책에도 없는 걸 배울 시간이 네 시간 있네.
 NOEL: Okej. Klockan fyra.
 = 알았어요. 네 시.
 OXENSTIERNA: En kansler vaknar också klockan fyra. Jag kommer och övervakar, som det anstår en man i min ställning.
-= 재상도 네 시에 일어나지. 내 지위에 걸맞게 와서 감독하겠네.
+= 재상도 네 시에 일어나오. 내 지위에 걸맞게 와서 감독하겠소.
 BIGGAN: Nej, Axel.
 = 안 돼, 악셀.
 ELSA: Regel elva? Det finns alltid någon tredje.
-= 규칙 11번? 세 번째는 늘 있다.
+= 규칙 11번? 세 번째 사람은 언제나 있다.
 NEXT: 5부 10화 — «Tillträdet»(인수일) — 신용위원회의 답이 오고, 협동조합이 상가를 인수하는 계약서에 서명한다. 1부 12화의 ‘나쁜 서명’과 짝을 이루는 ‘좋은 서명’. Maja가 직접 확인하고 서명한다.
