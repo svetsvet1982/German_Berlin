@@ -25,8 +25,8 @@ ELISABETH: Komm rein, Jan, du stehst seit zehn Minuten unten neben dem Wagen. Ka
 > 들어와, 얀. 아래 차 옆에 10분째 서 있잖아. 커피, 아니면 차?
 JAN: Kaffee, bitte. Danke, Elisabeth. Ich wollte eigentlich nicht stören, nicht um diese Uhrzeit.
 > 커피 주세요. 고마워요, 엘리자베트 씨. 이 시간에 방해할 생각은 없었는데요.
-ELISABETH: Setz dich. Das ist übrigens der Küchentisch, an dem du angeblich bis drei Uhr nachts gearbeitet hast. Damit du ihn wenigstens einmal gesehen hast.
-> 앉아. 그런데 이게 네가 새벽 세 시까지 일했다는 그 부엌 식탁이야. 한 번은 봐 둬야 할 것 같아서.
+ELISABETH: Setz dich. Das ist übrigens der Küchentisch, an dem du angeblich bis drei Uhr nachts gearbeitet hast. Damit du ihn dir wenigstens einmal genau angesehen hast.
+> 앉아. 그런데 이게 네가 새벽 세 시까지 일했다는 그 부엌 식탁이야. 한 번은 제대로 봐 둬야 할 것 같아서.
 JAN: … Es tut mir leid. Ich hätte am Samstag anders antworten sollen.
 > …죄송해요. 토요일에 다르게 대답했어야 했는데.
 ELISABETH: Entschuldige dich nicht bei mir. Du hast nichts unterschrieben. Er schon.
@@ -59,8 +59,8 @@ ELISABETH: Nein. Das entscheidest immer noch du. Das ist ja das Problem.
 > 아니. 그건 여전히 당신이 정해. 그게 바로 문제고.
 
 == 장면 1 — PARISER PLATZ 2
-HALE: Pünktlich, Herr Falk. Kaffee? Er ist amerikanisch, also dünn, aber ehrlich gemeint. Setzen Sie sich, von hier sieht man das Brandenburger Tor von hinten.
-> 정각이네요, 팔크 씨. 커피? 미국식이라 연하지만 마음은 진심입니다. 앉으세요. 여기선 브란덴부르크 문이 뒤쪽에서 보여요.
+HALE: Pünktlich, Herr Falk. Kaffee? Er ist amerikanisch, also dünn, aber ehrlich gemeint. Setzen Sie sich, von hier sieht man das Brandenburger Tor von der Seite.
+> 정각이네요, 팔크 씨. 커피? 미국식이라 연하지만 마음은 진심입니다. 앉으세요. 여기선 브란덴부르크 문이 옆에서 보여요.
 FALK: Danke. Sie sagten am Telefon, die «Marisol» sei nicht allein gewesen.
 > 감사합니다. 통화에서 «마리솔»이 혼자가 아니었다고 하셨죠.
 HALE: Wo liegt die «Marisol» eigentlich gerade? Ich frage aus Höflichkeit, wir wissen es natürlich.
@@ -170,14 +170,14 @@ WINTER: Und dann? Dann wissen Sie es, und die Kanzlerin muss handeln: Ausweisung
 FALK: Nützlicher für wen?
 > 누구에게 더 쓸모 있습니까?
 WINTER: Für ein Land, das mit Moskau irgendwann wieder reden muss. … Das ist keine Weisung, Herr Falk. Das ist Erfahrung.
-> 언젠가 모스크바와 다시 대화해야 하는 나라에요. …지시가 아니에요, 팔크 씨. 경험이지.
+> 언젠가 모스크바와 다시 대화해야 하는 나라한테요. …지시가 아니에요, 팔크 씨. 경험이지.
 FALK: Ich notiere es unter «Erfahrung». Und das Freigabeprotokoll? Es ist Montag.
 > «경험» 항목에 적어 두겠습니다. 그리고 승인 기록은요? 월요일입니다.
 WINTER: Der Vorsitzende des Personalrats ist bis Mittwoch krankgeschrieben, und ohne ihn öffnet Frau Koch nichts. Donnerstag, zehn Uhr, Raum 4.17. Die Anordnung habe ich heute früh unterschrieben, Sie dürfen sie lesen.
 > 직원협의회 위원장이 수요일까지 병가예요. 그 사람 없으면 코흐 씨는 아무것도 못 열어요. 목요일 열 시, 4.17호실. 지시서는 오늘 아침에 서명했으니 읽어 봐도 돼요.
 FALK: Donnerstag. Danke. Und der Brüsseler Entwurf?
 > 목요일. 감사합니다. 브뤼셀 초안은요?
-WINTER: Um elf hinausgegangen, ohne Herrn Greves Artikel 6.4 und ohne französische Atombombe. Herr Greve hat schon angerufen, er sei «von Ihnen persönlich enttäuscht». Und der Brief nach Paris liegt unterschrieben bei Lehnert und geht morgen früh hinaus. Ihre Fristen halten Sie, das muss man Ihnen lassen.
+WINTER: Um elf hinausgegangen, ohne Herrn Greves Ziffer sechs Punkt vier und ohne französische Atombombe. Herr Greve hat schon angerufen, er sei «von Ihnen persönlich enttäuscht». Und der Brief nach Paris liegt unterschrieben bei Lehnert und geht morgen früh hinaus. Ihre Fristen halten Sie, das muss man Ihnen lassen.
 > 열한 시에 나갔어요. 그레베 씨의 6.4조도, 프랑스 핵폭탄도 없이. 그레베 씨가 벌써 전화했더군요. «당신 개인에게 실망했다»고. 그리고 파리로 갈 서한은 서명된 채 레너트 실장한테 있고, 내일 아침에 나가요. 기한은 지키는군요. 그건 인정해야겠어요.
 FALK: Ich halte, was ich verspreche.
 > 약속한 건 지킵니다.
@@ -241,8 +241,8 @@ HALE: Gefällt Ihnen der Ort? Die Berliner nennen ihn «Hungerharke». Drei Zack
 > 장소 마음에 드세요? 베를린 사람들은 이걸 «배고픈 갈퀴»라고 부르죠. 세 갈래는 세 개의 항공 회랑이에요. 함부르크, 하노버, 프랑크푸르트.
 FALK: Ich weiß, wofür die Zacken stehen, Herr Hale. Sie haben einen Ort gewählt, an dem ein Deutscher schlecht Nein sagen kann.
 > 그 갈래가 뭘 뜻하는지는 압니다, 헤일 씨. 독일 사람이 안 된다고 말하기 어려운 장소를 고르셨군요.
-HALE: Ich habe einen Ort gewählt, an dem man sich erinnert, wie Freundschaft aussieht. Von Juni 1948 bis Mai 1949 haben wir eine ganze Stadt aus der Luft ernährt. Über zwei Millionen Tonnen Kohle, Mehl und Rosinen. Niemand in Washington hat damals nach einer Einkaufsliste gefragt.
-> 우정이 어떤 모습인지 떠올리게 되는 장소를 고른 거죠. 1948년 6월부터 1949년 5월까지 우리는 도시 하나를 하늘에서 먹여 살렸어요. 석탄, 밀가루, 건포도를 이백만 톤 넘게. 그때 워싱턴에선 아무도 쇼핑 목록을 묻지 않았어요.
+HALE: Ich habe einen Ort gewählt, an dem man sich erinnert, wie Freundschaft aussieht. Von Juni 1948 bis September 1949 haben wir eine ganze Stadt aus der Luft ernährt. Über zwei Millionen Tonnen Kohle, Mehl und Rosinen. Niemand in Washington hat damals nach einer Einkaufsliste gefragt.
+> 우정이 어떤 모습인지 떠올리게 되는 장소를 고른 거죠. 1948년 6월부터 1949년 9월까지 우리는 도시 하나를 하늘에서 먹여 살렸어요. 석탄, 밀가루, 건포도를 이백만 톤 넘게. 그때 워싱턴에선 아무도 쇼핑 목록을 묻지 않았어요.
 FALK: Auf dem Sockel stehen die Namen der Flieger, die dabei gestorben sind. Ihnen bin ich dankbar, Herr Hale. Nicht Ihrem Vergleich.
 > 받침대엔 그때 죽은 조종사들 이름이 있죠. 저는 그분들께 감사합니다, 헤일 씨. 당신의 비교가 아니라.
 HALE: Und Truman hätte Clay die Luftbrücke nie gegeben, wenn er nicht gewusst hätte, was er dafür bekommt: ein Westdeutschland an Amerikas Seite. Die Rechnung kam später, Herr Falk. Sie hieß NATO, und Sie haben sie 1955 gern bezahlt.

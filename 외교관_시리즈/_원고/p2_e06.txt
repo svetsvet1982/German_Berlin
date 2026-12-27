@@ -3,7 +3,7 @@
 @title Glienicker Brücke
 @title_ko 글리니커 다리
 @tagline 글리니커 다리 · 지어낸 숫자 하나, 답을 아는 질문 하나, 그리고 서명을 거부한 수감자
-@info 대사 150턴 · 난이도 B2–C1 · 배경: 2027년 3월 다섯째 주 수요일 새벽부터 금요일 밤까지. 수요일 새벽 인발리덴 묘지, 수요일 오전 연방총리실, 목요일 아침 글리니커 다리, 목요일 오전 쾨니히 거리를 달리는 관용차, 목요일 저녁 총리실 앞, 금요일 밤 판코우
+@info 대사 150턴 · 난이도 B2–C1 · 배경: 2027년 3월 31일 수요일 새벽부터 4월 2일 금요일 밤까지. 수요일 새벽 인발리덴 묘지, 수요일 오전 연방총리실, 목요일 아침 글리니커 다리, 목요일 오전 쾨니히 거리를 달리는 관용차, 목요일 저녁 총리실 앞, 금요일 밤 판코우
 @cast FALK | 외무부 유럽안보 특별대표 (44)
 @cast MIRA | Dr. Mira Schönfeld · 연방정보원(BND) 연락관 (39)
 @cast LEHNERT | Dr. Martin Lehnert · 연방총리실장 (58)
@@ -279,8 +279,8 @@ GESINE: Das ist schon mehr, als in neun Briefen stand. Nächsten Donnerstag steh
 > 그것만 해도 편지 아홉 통에 적힌 것보다 많네요. 다음 주 목요일에도 여기 서 있을게요, 팔크 씨. 사진 들고.
 SEDOV: Herr Falk. Sie rufen früher an, als ich dachte. Hat die Familie ein Einsehen?
 > 팔크 씨. 생각보다 일찍 전화하셨군요. 가족이 알아들었습니까?
-FALK: Die Familie hat recht. Behrendt unterschreibt nichts. Im Februar 1986 hatte Schtscharanski nie um Gnade gebeten, und Moskau hat ihn trotzdem ausgewiesen, per Dekret. Sagen Sie Moskau, es gibt einen Präzedenzfall. Auf genau dieser Brücke.
-> 가족이 옳습니다. 베렌트는 아무것도 서명하지 않습니다. 1986년 2월, 샤란스키는 한 번도 자비를 구한 적이 없었는데 모스크바는 그래도 법령으로 그를 추방했죠. 모스크바에 전하세요. 선례가 있다고. 바로 그 다리 위에요.
+FALK: Die Familie hat recht. Behrendt unterschreibt nichts. Schtscharanski hat nie um Gnade gebeten, und im Februar 1986 hat Moskau ihn trotzdem ausgewiesen, per Dekret. Sagen Sie Moskau, es gibt einen Präzedenzfall. Auf genau dieser Brücke.
+> 가족이 옳습니다. 베렌트는 아무것도 서명하지 않습니다. 샤란스키는 한 번도 자비를 구한 적이 없었는데, 1986년 2월 모스크바는 그래도 법령으로 그를 추방했죠. 모스크바에 전하세요. 선례가 있다고. 바로 그 다리 위에요.
 SEDOV: Sie zitieren mir meine eigene Anekdote. Das ist unhöflich, aber wirksam. … Ein Dekret ist möglich. Aber Dekrete brauchen Unterschriften von Leuten, die nicht gern gestört werden. Damit ist Samstag vorbei. Drei Wochen, eher vier.
 > 제 일화를 저한테 그대로 돌려주시는군요. 무례하지만 효과적입니다. …법령은 가능합니다. 하지만 법령엔 방해받기 싫어하는 분들의 서명이 필요하죠. 그러면 토요일은 끝입니다. 3주, 아마 4주.
 FALK: Dann gelten für diese Wochen zwei Bedingungen. Ein deutscher Arzt sieht Behrendt jede Woche, und Kühn bleibt auf der Liste, obwohl er schon unterschrieben hat. Niemand wird für seine Unterschrift bestraft und niemand für seine Weigerung.

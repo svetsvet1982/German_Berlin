@@ -191,7 +191,7 @@ MIRA: Heute Nachmittag. Zwölf Minuten. Unbedenklich.
 FALK: Zwölf Minuten. Mich haben Sie fast eine Stunde befragt.
 > 12분이라. 저는 거의 한 시간을 면담하셨잖아요.
 MIRA: Sie hat mir auch eine Stunde weniger Anlass zum Misstrauen gegeben. Möchten Sie mir etwas über Frau Dr. Winter sagen, Herr Falk?
-> 그분은 의심할 거리를 한 시간만큼 덜 주셨으니까요. 윈터 박사님에 대해 하실 말씀이라도 있나요, 팔크 씨?
+> 그분은 의심할 거리를 한 시간만큼 덜 주셨으니까요. 빈터 박사님에 대해 하실 말씀이라도 있나요, 팔크 씨?
 FALK: Nein. Ich wollte nur wissen, wie lange man bei Ihnen braucht, um unbedenklich zu sein.
 > 아니요. 당신한테 문제없다는 판정을 받으려면 얼마나 걸리는지 궁금했을 뿐입니다.
 MIRA: Länger als zwölf Minuten, wie Sie merken. Übrigens: Das Kanzleramt hat abgelehnt. Man lasse sich nicht von einer Verbindungsoffizierin befragen, heißt es.
@@ -210,7 +210,7 @@ LEHNERT: Vorsicht. Guillaume-Vergleiche gehen in diesem Haus selten gut aus. Jed
 > 조심하세요. 이 건물에서 기욤에 빗대는 말은 끝이 좋은 적이 드물어요. 적어도 그 말을 꺼낸 사람한테는요.
 FALK: Ich stelle keinen Vergleich an. Ich stelle eine Frage. Wer hat bei Ihnen Bernstein gelesen?
 > 비유하는 게 아닙니다. 질문하는 거죠. 그쪽에서 누가 베른슈타인을 읽었습니까?
-LEHNERT: Ich mache Ihnen einen Vorschlag. Sie suchen Ihr Leck im Auswärtigen Amt, wo es nach allem, was ich höre, auch liegt. Und ich vergesse, dass Sie heute Nacht mit einer Journalistin verhandelt haben, ohne dass die Kanzlerin davon wusste.
+LEHNERT: Ich mache Ihnen einen Vorschlag. Sie suchen Ihr Leck im Auswärtigen Amt, wo es nach allem, was ich höre, auch liegt. Und ich vergesse, dass Sie letzte Nacht mit einer Journalistin verhandelt haben, ohne dass die Kanzlerin davon wusste.
 > 제안 하나 하죠. 당신은 외무부에서 유출자를 찾으세요. 내가 듣기로는 거기 있는 게 맞으니까요. 그럼 나는 당신이 어젯밤 총리께서 모르시는 사이에 기자와 협상했다는 걸 잊어 드리죠.
 FALK: Woher wissen Sie das?
 > 그걸 어떻게 아십니까?
@@ -323,7 +323,7 @@ WINTER: Auf Ihre Verantwortung.
 FALK: Wie alles in dieser Woche.
 > 이번 주 일이 다 그렇죠.
 JAN: Konstantin, ich habe die polnische Teilnehmerliste für morgen. Nowak, sein Büroleiter, eine Dolmetscherin – und heute Nachmittag neu hinzugefügt: Agnieszka Wróbel. Mit sofortiger Wirkung aus Berlin zurückgerufen.
-> 콘스탄틴, 내일 폴란드 측 참석자 명단 받았어요. 노바크, 그 비서실장, 통역사 한 명. 그리고 오늘 오후에 새로 추가된 이름이 있어요. 아그니에슈카 브루벨. 즉시 발효로 베를린에서 소환됐대요.
+> 콘스탄틴, 내일 폴란드 측 참석자 명단 받았어요. 노바크, 그 비서실장, 통역사 한 명. 그리고 오늘 오후에 새로 추가된 이름이 있어요. 아그니에슈카 브루벨. 베를린에서 즉시 본국으로 소환됐대요.
 FALK: Sommers Agnieszka. Die Chopin-Abende organisiert.
 > 좀머의 아그니에슈카. 쇼팽의 밤을 기획한다는.
 JAN: Und Nowaks Büro schreibt, er wolle beim Frühstück über «die zwei Seiten» sprechen, «die in der Berliner Fassung fehlen».

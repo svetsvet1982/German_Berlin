@@ -29,7 +29,7 @@ ELISABETH: Spalte drei, Konstantin. Das ist Winters Satz.
 FALK: Weil jedes Wort mir sagt, durch wessen Hände dieses Blatt gegangen ist. Bitte lesen Sie weiter.
 > 단어 하나하나가 이 종이가 누구 손을 거쳤는지 말해 주거든요. 계속 읽어 주십시오.
 SIMKUS: «Eine zeitliche Staffelung der Verlegung bleibt davon unberührt.» Dann eine Leerzeile, dann: «Die Bundesrepublik Deutschland behandelt diese Zusage streng vertraulich.» Darunter nichts. Keine Unterschrift, kein Datum.
-> «배치의 시간적 단계 조정은 이와 무관하다.» 그다음 한 줄 비우고, 그다음은 «독일연방공화국은 이 약속을 극비로 취급한다.» 그 밑엔 아무것도 없어요. 서명도 날짜도.
+> «이동의 시간적 단계 조정은 이와 무관하다.» 그다음 한 줄 비우고, 그다음은 «독일연방공화국은 이 약속을 극비로 취급한다.» 그 밑엔 아무것도 없어요. 서명도 날짜도.
 FALK: «Streng vertraulich.» Nicht «als Verschlusssache»?
 > «극비로.» «기밀 문서로»가 아니고요?
 SIMKUS: «Streng vertraulich.» Herr Falk, Sie klingen wie jemand, der seinen Lottoschein mit den Zahlen im Fernsehen vergleicht.
@@ -60,8 +60,8 @@ FALK: Ich habe gehofft, mich zu irren. Gib mir das andere Telefon. Beim Gärtner
 > 내가 틀리길 바랐지. 다른 전화 줘. 이제 정원사네 집에 불났어.
 
 == 장면 1 — DER SAFE
-LEHNERT: Sechs Uhr. Ich war um fünf im Amt und habe den Safe selbst geöffnet. Vier Blätter, Nummer eins bis vier, in der Reihenfolge, in der ich sie eingesammelt habe. Der Kopierer im Vorzimmer war übers Wochenende abgeschlossen.
-> 여섯 시군요. 다섯 시에 사무실에 가서 금고를 직접 열었습니다. 네 장, 1번부터 4번까지, 제가 걷은 순서 그대로 있었어요. 비서실 복사기는 주말 내내 잠겨 있었고요.
+LEHNERT: Sechs Uhr. Ich war um fünf im Amt und habe den Safe selbst geöffnet. Vier Blätter, Nummer eins bis vier, in der Reihenfolge, in der ich sie eingesammelt habe. Der Kopierer im Vorzimmer war seit gestern früh abgeschlossen.
+> 여섯 시군요. 다섯 시에 사무실에 가서 금고를 직접 열었습니다. 네 장, 1번부터 4번까지, 제가 걷은 순서 그대로 있었어요. 비서실 복사기는 어제 아침부터 잠겨 있었고요.
 FALK: Dann hat niemand ein Blatt hinausgetragen. Jemand hat es hinausgedacht.
 > 그럼 아무도 종이를 들고 나가진 않았네요. 누군가 머릿속에 넣어서 들고 나간 거죠.
 LEHNERT: Erklären Sie es mir so, als müsste ich es heute der Kanzlerin erklären. Denn das muss ich.
@@ -234,8 +234,8 @@ FALK: Dann weißt du ja, wie man so jemanden fängt: mit seinem eigenen Handwerk
 > 그럼 그런 사람을 어떻게 잡는지도 알겠네. 그 사람 기술로 잡는 거야. 세도프는 4월에 «역광»이라는 이름을 알았고, 내가 확인해 주기도 전에 열하나를 알았고, 할러 일도 알았어. 그게 다 네가 빈터한테 쓴 판본에 있었지.
 MIRA: Ich habe ihr geschrieben, nicht Moskau.
 > 난 그 사람한테 썼지, 모스크바한테 쓴 게 아니야.
-FALK: Und sie hat weitergeschrieben. «Quelle oben.» Drei Monate lang habe ich geglaubt, «oben» heiße der vierte Stock. Es war der vierte Stock, mit einem Umweg über die Chausseestraße.
-> 그리고 그 사람이 그걸 다시 옮겨 썼지. «출처는 위.» 석 달 동안 난 «위»가 4층인 줄 알았어. 4층 맞더라. 쇼세 거리를 한 바퀴 돌아서 간.
+FALK: Und sie hat weitergeschrieben. «Quelle oben.» Zwei Monate lang habe ich geglaubt, «oben» heiße der vierte Stock. Es war der vierte Stock, mit einem Umweg über die Chausseestraße.
+> 그리고 그 사람이 그걸 다시 옮겨 썼지. «출처는 위.» 두 달 동안 난 «위»가 4층인 줄 알았어. 4층 맞더라. 쇼세 거리를 한 바퀴 돌아서 간.
 MIRA: Wenn ich das gewusst hätte —
 > 내가 그걸 알았더라면…
 FALK: Du hättest es wissen können, seit Sedov auf der Glienicker Brücke «Gegenlicht» gesagt hat. Von dem Tag an wusstest du, dass einer deiner zwei Leser undicht ist. Und du hast weiter an beide geschrieben, bis gestern.
@@ -245,7 +245,7 @@ FALK: Du hättest es wissen können, seit Sedov auf der Glienicker Brücke «Geg
 MIRA: Und was jetzt? Bringst du mich zu Lehnert wie ein Beweisstück in einer Plastiktüte?
 > 그래서 이제 어쩔 건데? 날 비닐봉지에 담은 증거물처럼 레너트한테 끌고 갈 거야?
 FALK: Ich werde Lehnert um eins sagen, was Sie mir gesagt haben, Frau Schönfeld. Wort für Wort.
-> 한 시에 레너트 실장한테 당신이 나한테 한 말을 그대로 전할 겁니다, 쇤펠트 박사. 한 단어씩.
+> 한 시에 레너트 실장한테 당신이 저한테 한 말을 그대로 전할 겁니다, 쇤펠트 박사. 한 단어씩.
 MIRA: … «Sie.»
 > …«당신»이라.
 FALK: Ihre Regel, aus Ihrem Beruf: Leute, die gemeinsam lügen, siezen sich nicht. Ich lüge nicht mehr gemeinsam mit Ihnen, Frau Doktor Schönfeld. Also siezen wir uns wieder.
@@ -271,7 +271,7 @@ MIRA: Und manchmal stimmt es. … Herr Falk, ich gebe Ihnen etwas umsonst. Nicht
 FALK: Bei Ihnen ist nichts umsonst.
 > 당신한텐 공짜가 없잖습니까.
 MIRA: Diesmal schon, weil ich es nicht verkaufen kann. Frau Winter hat mich am Freitag gefragt, ob Jan Ostrowski einen polnischen Pass hat. Und ob seine Großmutter noch in Danzig lebt.
-> 이번엔 있어요. 팔 데가 없으니까. 빈터 차관이 금요일에 저한테 물었어요. 얀 오스트롭스키가 폴란드 여권을 갖고 있느냐고. 그리고 할머니가 아직 그단스크에 사시느냐고.
+> 이번엔 있어요. 팔 데가 없으니까. 빈터 차관이 금요일에 저한테 물었어요. 얀 오스트로프스키가 폴란드 여권을 갖고 있느냐고. 그리고 할머니가 아직 그단스크에 사시느냐고.
 FALK: … Danzig.
 > …그단스크.
 MIRA: Sie wissen also, warum sie fragt. Ich weiß es nicht. Ich habe gesagt, ich würde es prüfen, und habe es nicht geprüft.

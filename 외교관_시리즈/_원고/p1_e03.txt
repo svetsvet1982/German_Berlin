@@ -69,7 +69,7 @@ NOWAK: Herr Falk. Pünktlich wie ein preußischer Fahrplan. Setzen Sie sich. Der
 FALK: Danke für die Einladung, Herr Vizeminister. Ein Frühstück ist bei Ihnen eine seltene Ehre. Sonst bekomme ich einen Termin und ein Wartezimmer.
 > 초대해 주셔서 감사합니다, 차관님. 아침 식사라니 드문 영광이군요. 보통은 약속 하나에 대기실 하나를 받는데요.
 NOWAK: Für ein Wartezimmer fehlt uns diesmal die Zeit. Mein Büroleiter, Herr Zieliński. Frau Lis, unsere Dolmetscherin, die wir hoffentlich nicht brauchen. Und Frau Wróbel kennen Sie ja. Oder jedenfalls kennt sie jemanden aus Ihrem Haus.
-> 이번엔 대기실을 내드릴 시간이 없어서요. 제 비서실장 질린스키 씨입니다. 통역사 리스 씨, 필요 없길 바랍니다만. 그리고 브루벨 씨는 아시죠. 아니, 적어도 이분이 외무부 사람 하나는 알고 있죠.
+> 이번엔 대기실을 내드릴 시간이 없어서요. 제 비서실장 지엘린스키 씨입니다. 통역사 리스 씨, 필요 없길 바랍니다만. 그리고 브루벨 씨는 아시죠. 아니, 적어도 이분이 외무부 사람 하나는 알고 있죠.
 FALK: Frau Wróbel. Ich hatte gehofft, Sie bei einem Chopin-Abend kennenzulernen. Nicht so.
 > 브루벨 씨. 쇼팽의 밤에서 처음 뵙길 바랐는데요. 이런 식이 아니라.
 AGNIESZKA: Ich auch, Herr Falk. Glauben Sie mir.
@@ -202,7 +202,7 @@ AGNIESZKA: Wer ist Kessler?
 > 케슬러가 누군데요?
 JAN: Vergessen Sie den Namen. Bitte. Was war darin?
 > 그 이름은 잊어 주세요. 제발요. 안에 뭐가 있었어요?
-AGNIESZKA: Vierzehn Seiten und ein Zettel. Ich habe ihn einmal gelesen und bin sofort zum Botschafter gegangen. Am Montag ging alles mit dem Kurier nach Warschau, am Dienstag kam mein Rückruf.
+AGNIESZKA: Vierzehn Seiten und ein Zettel. Ich habe ihn einmal gelesen und bin sofort zum Botschafter gegangen. Am Montag ging alles mit dem Kurier nach Warschau, am Dienstag kam meine Abberufung.
 > 14쪽하고 쪽지 한 장이요. 한 번 읽고 바로 대사님께 갔어요. 월요일에 전부 외교행낭으로 바르샤바에 갔고, 화요일에 소환 명령이 떨어졌죠.
 JAN: Sie haben es sofort gemeldet. Warum ruft man Sie dann zurück?
 > 바로 보고하셨잖아요. 그런데 왜 소환을 해요?
@@ -222,8 +222,8 @@ JAN: Sie hat es mir schon erzählt. Der gleiche braune Umschlag, Konstantin. Fre
 > 저한테 벌써 얘기했어요. 똑같은 갈색 봉투예요, 콘스탄틴. 금요일 미테 소인, 토요일에 대사관 우편함. 이분 앞으로 직접. 보낸 사람은 이분이랑 좀머 일을 알고 있었어요.
 FALK: Bevor Frau Dr. Schönfeld es am Montag herausgefunden hat.
 > 쇤펠트 박사가 월요일에 알아내기 전에.
-JAN: Mindestens zwei Tage vorher.
-> 적어도 이틀 전에요.
+JAN: Mindestens drei Tage vorher.
+> 적어도 사흘 전에요.
 FALK: Frau Wróbel, lag ein Zettel dabei?
 > 브루벨 씨, 쪽지도 들어 있었습니까?
 AGNIESZKA: Den möchte Herr Nowak Ihnen selbst zeigen. Er sagt, das sei sein einziger Trumpf, und den spiele er nicht über eine Kulturattachée aus.
@@ -264,8 +264,8 @@ NOWAK: Und wem nützt das?
 > 그래서 그게 누구한테 득이 됩니까?
 FALK: Ein Blick auf die Karte genügt. Es ist der älteste Trick in diesem Teil Europas: Man sorgt dafür, dass Deutsche und Polen einander misstrauen, und dann verhandelt man mit jedem einzeln.
 > 지도 한 번 보시면 됩니다. 유럽 이쪽에서 가장 오래된 수법이죠. 독일인과 폴란드인이 서로 못 믿게 만들어 놓고, 그다음에 하나씩 따로 협상하는 것.
-NOWAK: Das letzte Mal, als Berlin und Moskau einzeln über uns verhandelt haben, gab es danach kein Polen mehr. Verstehen Sie jetzt, warum mich dieser Zettel nicht schlafen lässt?
-> 지난번에 베를린과 모스크바가 우리를 두고 따로 협상했을 때, 그 뒤로 폴란드는 지도에서 사라졌습니다. 이 쪽지 때문에 내가 왜 잠을 못 자는지 이제 아시겠습니까?
+NOWAK: Das letzte Mal, als Berlin und Moskau über unsere Köpfe hinweg verhandelt haben, gab es danach kein Polen mehr. Verstehen Sie jetzt, warum mich dieser Zettel nicht schlafen lässt?
+> 지난번에 베를린과 모스크바가 우리를 제쳐 두고 협상했을 때, 그 뒤로 폴란드는 지도에서 사라졌습니다. 이 쪽지 때문에 내가 왜 잠을 못 자는지 이제 아시겠습니까?
 FALK: Ich verstehe es. Deshalb schlage ich Ihnen ein Geschäft vor. Sie halten den Zettel und Ihre Bedenken im Nordatlantikrat zehn Tage zurück. Keine Pressekonferenz, keine Verbalnote, kein Wort über Anhang C.
 > 이해합니다. 그래서 거래를 제안하는 겁니다. 쪽지와 북대서양이사회 이의 제기를 열흘만 보류해 주십시오. 기자회견도, 외교 각서도, 부속서 C에 관한 언급도 없이.
 NOWAK: Und Sie?

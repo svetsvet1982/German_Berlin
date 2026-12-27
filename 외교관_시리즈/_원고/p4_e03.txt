@@ -21,8 +21,8 @@ ELISABETH: Du hast nicht geschlafen. Ich habe dich um drei im Flur stehen hören
 > 당신 한숨도 못 잤지. 새벽 세 시에 현관 모자 칸 옆에 서 있는 소리 들었어.
 FALK: Ich habe gewartet, ob es noch einmal klingelt. Er hat mir zwanzig Sekunden Jan gegeben und dann aufgelegt, als hätte er eine Rechnung beglichen.
 > 한 번 더 울리나 기다렸어. 그자는 얀 목소리를 20초 들려주고 끊었어. 무슨 계산이라도 치른 사람처럼.
-ELISABETH: Ich habe mir überlegt, wer von meinem Brief an den Präsidenten wusste. Er selbst, seine Vorzimmerdame, die Poststelle des Gerichts und jeder, dem er es am Freitagabend bei einem Glas Wein erzählt hat.
-> 법원장한테 보낸 내 편지를 누가 알았을지 따져 봤어. 법원장 본인, 비서실 직원, 법원 우편실, 그리고 금요일 저녁에 그분이 와인 한잔하면서 얘기했을 법한 사람 전부.
+ELISABETH: Ich habe mir überlegt, wer von meinem Brief an den Präsidenten wusste. Er selbst, seine Vorzimmerdame, die Poststelle des Gerichts und jeder, dem er es am Wochenende bei einem Glas Wein erzählt hat.
+> 법원장한테 보낸 내 편지를 누가 알았을지 따져 봤어. 법원장 본인, 비서실 직원, 법원 우편실, 그리고 주말에 그분이 와인 한잔하면서 얘기했을 법한 사람 전부.
 FALK: Also mehr als drei.
 > 그러니까 셋보다 많다는 거네.
 ELISABETH: Mehr als drei. Ich sage das nicht, um Winter zu entlasten, sondern damit du morgen im Ausschuss nicht mit einem Verdacht schießt, der bisher nur eine Spur ist.
@@ -109,8 +109,8 @@ ANNA: Sie sind vor mir da. Bleiben Sie sitzen, beide Herren Falk.
 > 저보다 먼저 와 계셨네요. 앉아 계세요, 두 분 다.
 GEORG: Ich wollte nicht, dass Sie warten müssen.
 > 기다리시게 하고 싶지 않았습니다.
-ANNA: Mein Vater hätte gesagt: Fang nicht mit dem Schuldbekenntnis an, Georg, das kommt in der Liturgie erst später. … Ich habe drei Regeln. Ich frage, Sie antworten, und wenn ich aufstehe, halten Sie mich nicht auf.
-> 우리 아버지라면 그랬을 거예요. 죄의 고백부터 시작하지 마, 게오르크, 그건 예배 순서에서 한참 뒤야. …규칙이 세 가지 있어요. 제가 묻고, 당신이 대답하고, 제가 일어서면 붙잡지 마세요.
+ANNA: Mein Vater hätte gesagt: Fang nicht mit dem Schuldbekenntnis an, Georg, wir sind hier nicht im Gottesdienst. … Ich habe drei Regeln. Ich frage, Sie antworten, und wenn ich aufstehe, halten Sie mich nicht auf.
+> 우리 아버지라면 그랬을 거예요. 죄의 고백부터 시작하지 마, 게오르크, 여긴 예배 자리가 아니야. …규칙이 세 가지 있어요. 제가 묻고, 당신이 대답하고, 제가 일어서면 붙잡지 마세요.
 GEORG: Ja.
 > 네.
 ANNA: Und Ihr Sohn bleibt. Heute ist er kein Diplomat und keiner, dem eine Journalistin glauben muss. Er ist Zeuge.
@@ -259,18 +259,18 @@ ANNA: Der Gutachterausschuss schätzt solche Häuser in Laboe auf sechs- bis sie
 > 감정 위원회는 라보에의 그런 집을 사용권 없이 60만에서 70만으로 봐. 평생 사용권이 붙으면 사는 사람한텐 거의 아무 가치도 없지. 그건 가격이 아니라 등기부까지 딸린 선물이야.
 FALK: Wann wurde beurkundet?
 > 공증은 언제 했어?
-ANNA: Am neunzehnten Januar, mittags, bei einem Notar in Mitte.
-> 1월 19일 점심때, 미테의 공증 사무소에서.
-FALK: Der neunzehnte Januar. Jan hat mir im April die Flugdaten von Greves Citation gebracht: An dem Tag ist sie mittags in Berlin gelandet, und Winters Dienstwagen stand zur selben Zeit vor Greves Club. In ihrem Kalender stand «extern, privat».
-> 1월 19일이라. 4월에 얀이 그레베 전용기 비행 기록을 가져왔어. 그날 점심때 베를린에 내렸고, 같은 시각 빈터 차관 관용차가 그레베 클럽 앞에 서 있었지. 일정표엔 «외부, 개인 일정»이라고 적혀 있었고.
+ANNA: Am neunzehnten Januar, am späten Vormittag, bei einem Notar in Mitte.
+> 1월 19일 오전 늦게, 미테의 공증 사무소에서.
+FALK: Der neunzehnte Januar. Jan hat mir im April die Flugdaten von Greves Citation gebracht: An dem Tag ist sie mittags in Berlin gelandet, und Winters Dienstwagen stand gleich danach vor Greves Club. In ihrem Kalender stand «extern, privat».
+> 1월 19일이라. 4월에 얀이 그레베 전용기 비행 기록을 가져왔어. 그날 점심때 베를린에 내렸고, 바로 뒤에 빈터 차관 관용차가 그레베 클럽 앞에 서 있었지. 일정표엔 «외부, 개인 일정»이라고 적혀 있었고.
 ANNA: Privat, das ehrlichste Wort in ihrem Kalender. Trotzdem drucke ich es morgen nicht, denn unsere Anwälte sagen, ein Kaufvertrag sei keine Bestechung, solange niemand weiß, wofür bezahlt wurde. Mir fehlt das Wofür, und ich glaube, du hast es.
 > 개인 일정이라. 그 사람 일정표에서 제일 정직한 말이네. 그래도 내일 신문엔 안 실을 거야. 우리 변호사들 말이, 뭘 대가로 돈이 갔는지 아무도 모르는 한 매매 계약은 뇌물이 아니래. 나한텐 그 «대가»가 빠져 있어. 그리고 너한테 그게 있는 것 같아.
 FALK: Einen Teil davon, und den schulde ich dir seit Wien. Die Stiftung in Zug hat zweihunderttausend an eine Firma in Wien gezahlt, Donau Risk Advisory, und von dort gingen im Januar und Februar hundertsechzigtausend an eine Schiffsagentur in Rostock, für «Hafendienstleistungen».
 > 일부는 있어. 그리고 그건 빈 이후로 너한테 빚진 거야. 추크의 재단이 빈의 회사 도나우 리스크 어드바이저리에 20만을 보냈고, 거기서 1월과 2월에 16만이 로스토크의 선박 대리점으로 갔어. 명목은 «항만 서비스».
 ANNA: Rostock. Haller?
 > 로스토크. 할러?
-FALK: Die Agentur des Mannes, der sich Martin Haller nannte und seit April in Russland ist. Im Februar hat sie das Einlaufen der «Akademik Sorin» abgewickelt, des Schiffes, das neben der «Marisol» lag, als das Kabel riss.
-> 마르틴 할러라고 불리다가 4월에 러시아로 넘어간 그자의 대리점이야. 2월에 «아카데믹 소린»의 입항 수속을 처리했지. 케이블이 끊길 때 «마리솔» 옆에 있던 그 배.
+FALK: Die Agentur des Mannes, der sich Martin Haller nannte und seit April in Russland ist. Im Februar hat sie das Einlaufen der «Akademik Sorin» abgewickelt, des Schiffes, das über dem Kabel stand, als es riss, während alle auf die «Marisol» schauten.
+> 마르틴 할러라고 불리다가 4월에 러시아로 넘어간 그자의 대리점이야. 2월에 «아카데믹 소린»의 입항 수속을 처리했지. 케이블이 끊길 때, 다들 «마리솔»만 보고 있는 사이 케이블 바로 위에 서 있던 그 배.
 ANNA: … Dasselbe Konto bei Eurymedon hat das Haus in Laboe bezahlt.
 > …그럼 라보에 집값을 낸 게 바로 그 에우리메돈 계좌고.
 FALK: Dasselbe Treuhandkonto. Das ist das Wofür, oder wenigstens sein Anfang. Über Dubai kann ich dir nichts sagen; das habe ich jemand anderem versprochen, und ich halte gerade alle meine Versprechen.

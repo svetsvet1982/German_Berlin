@@ -19,7 +19,7 @@
 @note ※ 표현 초점: Freigabeprotokoll(승인 기록), Ausnahmefreigabe(예외 승인), Vertretungskonto / i. V. = in Vertretung(직무대리 계정), Dienstvereinbarung(근무 협약), Vermerk(공문 메모), Dienstgeheimnis(직무상 비밀), Verpflichtungserklärung(협력 서약서), Treffbericht(접선 보고서), schwärzen(검게 지우다), Klarname(실명), Akteneinsicht(문서 열람), Legende(위장 명분), Frist(기한), etwas ablegen(서류철에 넣어 두다). 접속법 II: «Ohne das zweite hätte es das erste nicht gegeben.» / «Am Montag hätten Sie mich das noch vor dem Hinsetzen gefragt.» 접속법 I 간접화법: «Er habe am Dienstagabend nur Zigaretten geholt.» / «Frau Schönfeld sagte, die Karte sei um siebzehn Uhr fünfundfünfzig reaktiviert worden.»
 @history 슈타지 문서법 (Stasi-Unterlagen-Gesetz, 1991) — 1990년 1월 15일 시민들이 베를린 노르만넨슈트라세의 슈타지 본부를 점거해 문서 파기를 막았습니다. 통일 조약 초안은 문서를 연방기록원으로 넘겨 대부분 봉인하려 했지만, 1990년 9월 인권운동가들이 옛 슈타지 본부를 다시 점거하고 단식 농성을 벌여 추가 합의를 얻어 냈습니다. 연방의회는 1991년 11월 슈타지 문서법을 의결했고, 법은 1991년 12월 29일 발효되었습니다. 1992년 1월 2일부터 감시당한 사람은 자기 파일을 읽고, 신청하면 위장명 뒤에 숨은 밀고자의 실명도 알 수 있게 되었습니다. 이 법은 피해자를 보호하고, 슈타지 직원과 비공식 협력자(IM)의 정보는 연구자와 언론에도 일정 범위에서 공개할 수 있게 했습니다.
 @history 가우크 청 (Gauck-Behörde) — 동독 목사 출신 요아힘 가우크는 1990년 10월 3일 «슈타지 개인 관련 문서를 위한 연방정부 특별대표(Sonderbeauftragter)»가 되었고, 문서법 발효 뒤 연방 슈타지 문서 감독관 청(BStU)을 이끌었습니다(2000년까지). 사람들은 이 기관을 «가우크 청»이라고 불렀습니다. 이 기관은 100킬로미터가 넘는 문서와 1만 5천 개가 넘는 찢긴 문서 자루를 관리했고, 공무원 채용 때 슈타지 전력을 조회해 주는 일도 맡았습니다. BStU가 내주는 사본에는 기관 표시와 쪽 번호가 찍혔습니다. 2021년 6월부터 이 문서는 연방기록원(Bundesarchiv)이 관리합니다.
-@preview 2부 1화 — «Zehn Tage»(열흘) — 2부 «Die Akte(파일)»가 시작된다. 협박범의 두 번째 메시지가 도착한다. 요구는 브뤼셀 협상문에 «지연 조항»을 넣으라는 것이다. 팔크는 아무에게도 말하지 않고, 사흘 전 «협박을 받으면 당신이 제일 먼저 알게 될 것»이라고 약속한 Elisabeth에게도 거짓말한다. 그러나 판사인 아내는 이상한 낌새를 알아챈다. 1989년 11월 9일 샤보프스키의 쪽지처럼, 종이 한 장이 모든 것을 바꾼다.
+@preview 2부 1화 — «Zehn Tage»(열흘) — 2부 «Die Akte(파일)»가 시작된다. 협박범의 두 번째 메시지가 도착한다. 요구는 브뤼셀 협상문에 «지연 조항»을 넣으라는 것이다. 팔크는 아무에게도 말하지 않고, 바로 전날 «협박을 받으면 당신이 제일 먼저 알게 될 것»이라고 약속한 Elisabeth에게도 거짓말한다. 그러나 판사인 아내는 이상한 낌새를 알아챈다. 1989년 11월 9일 샤보프스키의 쪽지처럼, 종이 한 장이 모든 것을 바꾼다.
 
 == 도입 — DONNERSTAG, NEUN UHR VIERZIG
 JAN: Raum 4.17 ist noch zu. Frau Koch ist schon drin, mit einem Mann vom Personalrat und einer Frau, die aussieht, als hätte sie das Datenschutzgesetz selbst geschrieben.
@@ -27,7 +27,7 @@ JAN: Raum 4.17 ist noch zu. Frau Koch ist schon drin, mit einem Mann vom Persona
 FALK: Frau Dr. Voß. Geschrieben hat sie es nicht, sie hat nur jedes Komma kommentiert. Hast du geschlafen?
 > 포스 박사야. 직접 쓴 건 아니고 쉼표마다 주석을 달았을 뿐이지. 잠은 잤어?
 JAN: Vier Stunden. Gestern Abend war ich bei einer Strafverteidigerin in Charlottenburg, Dr. Sarah Lindner. Sie begleitet mich am Montag zur Vernehmung und sagt, ich soll zu allem schweigen, was ich nicht mit einem Dokument belegen kann.
-> 네 시간이요. 어젯밤에 샤를로텐부르크에 있는 형사 변호사를 만났어요. 자라 린트너 박사요. 월요일 신문에 같이 가 주기로 했고, 서류로 증명 못 하는 건 전부 입 다물래요.
+> 네 시간이요. 어젯밤에 샤를로텐부르크에 있는 형사 변호사를 만났어요. 자라 린트너 박사요. 월요일 신문에 같이 가 주기로 했고, 서류로 증명 못 하는 건 전부 입 다물라고 하더라고요.
 FALK: Und Pankow? Weiß sie davon?
 > 판코우 얘기는? 그분도 알아?
 JAN: Eine Anwältin lügt man nicht an, sonst verteidigt sie den Falschen. … Sie meint, du solltest deine Erklärung zurückziehen, vor Samstag. Und ich meine Geschichte vom Nachtbus gleich mit.
@@ -156,7 +156,7 @@ FALK: Beides. Du hast keine Freigabe beantragt, und jemand hat dir trotzdem eine
 > 둘 다야. 넌 승인을 신청한 적이 없는데 누가 너한테 승인을 내줬어. 도쿄에 있던 차관 계정으로. 네 옛 카드를 되살린 바로 그 컴퓨터에서.
 JAN: Ich war zu Hause und habe geschlafen, das sage ich seit einer Woche. Mein Token hing am Schlüsselbund, am Haken neben meiner Wohnungstür.
 > 전 집에서 자고 있었어요. 일주일째 그렇게 말하고 있잖아요. 토큰은 열쇠 꾸러미에 달려서 현관문 옆 고리에 걸려 있었고요.
-FALK: Ich weiß. Genau deshalb brauchte jemand eine Freigabe ohne Token. Wer wirklich als du ins System wollte, hätte dein Token gestohlen. Wer dich nur ins Protokoll bringen wollte, brauchte es nicht.
+FALK: Ich weiß. Genau deshalb brauchte jemand eine Freigabe ohne Token. Wer wirklich als du ins System wollte, hätte deinen Token gestohlen. Wer dich nur ins Protokoll bringen wollte, brauchte ihn nicht.
 > 알아. 그래서 누군가한테 토큰 없는 승인이 필요했던 거야. 정말 너로서 시스템에 들어가려던 놈이면 네 토큰을 훔쳤겠지. 기록에 네 이름만 남기려던 놈한텐 토큰이 필요 없었고.
 JAN: Ein Staatssekretärskonto. Im vierten Stock gibt es zwei Staatssekretäre, Konstantin, und einer davon war in Tokio.
 > 차관급 계정이라. 4층엔 차관이 둘이에요, 콘스탄틴. 그리고 그중 한 명은 도쿄에 있었고요.
@@ -186,7 +186,7 @@ FALK: Wen hätte ich anrufen sollen?
 > 누구한테 했어야 하죠?
 MIRA: Das frage ich mich auch. Sie sind heute ungewöhnlich mitteilsam. … Es beweist, dass ihm jemand die Tür geöffnet hat. Es beweist nicht, dass er nicht hindurchgegangen ist.
 > 저도 그게 궁금하네요. 오늘은 유난히 말씀이 많으시고. …그건 누가 그에게 문을 열어 줬다는 증거예요. 그가 그 문으로 들어가지 않았다는 증거는 아니고요.
-FALK: Jan hatte sein Token. Wer mit Jans Token ins System will, braucht keine Ausnahmefreigabe. Die Freigabe ergibt nur Sinn, wenn Jan nicht im Haus war.
+FALK: Jan hatte seinen Token. Wer mit Jans Token ins System will, braucht keine Ausnahmefreigabe. Die Freigabe ergibt nur Sinn, wenn Jan nicht im Haus war.
 > 얀한텐 자기 토큰이 있었습니다. 얀의 토큰으로 들어갈 사람한텐 예외 승인이 필요 없죠. 그 승인은 얀이 건물에 없었을 때만 말이 됩니다.
 MIRA: Oder wenn jemand wollte, dass es so aussieht, als wäre er nicht im Haus gewesen. Sie denken einen Zug voraus, Herr Falk, in meinem Beruf denkt man drei. … Trotzdem: Ich schicke den Vermerk heute noch nach Karlsruhe und empfehle keinen Haftbefehl mehr.
 > 아니면 그가 건물에 없었던 것처럼 보이길 누가 바랐거나요. 당신은 한 수 앞을 보시네요, 팔크 씨. 제 직업에선 세 수를 봐요. …그래도 메모는 오늘 중으로 카를스루에에 보내고, 구속영장은 더 권고하지 않겠어요.
@@ -204,8 +204,8 @@ MIRA: Das habe ich nicht gehört. Ich habe «Irrtum» gehört, und ich schreibe 
 > 전 그 말 못 들었어요. «착오»라고 들었고, «착오»라고 적을 거예요. BND 직원 앞에서 허위 직무 진술을 자백하는 특별대표는 더 이상 특별대표가 아니에요. 그리고 전 아직 당신이 필요하고요. 전 아무것도 잊지 않아요, 팔크 씨. 서류철에 넣어 둘 뿐이죠.
 FALK: Und Jans Geschichte vom Nachtbus?
 > 그럼 얀의 심야 버스 얘기는요?
-MIRA: Die korrigiert er am Montag selbst, mit seiner Anwältin. Eine Vernehmung ist der richtige Ort für Korrekturen. … Übrigens ist die WLAN-Auswertung seines Telefons fertig, zwei Tage früher als angekündigt.
-> 그건 월요일에 본인이 변호사랑 같이 바로잡겠죠. 신문 자리야말로 바로잡기 좋은 곳이에요. …그런데 그의 휴대폰 와이파이 분석이 끝났어요. 예고보다 이틀 일찍.
+MIRA: Die korrigiert er am Montag selbst, mit seiner Anwältin. Eine Vernehmung ist der richtige Ort für Korrekturen. … Übrigens ist die WLAN-Auswertung seines Telefons fertig, drei Tage früher als angekündigt.
+> 그건 월요일에 본인이 변호사랑 같이 바로잡겠죠. 신문 자리야말로 바로잡기 좋은 곳이에요. …그런데 그의 휴대폰 와이파이 분석이 끝났어요. 예고보다 사흘 일찍.
 FALK: Und? Wo war sein Telefon?
 > 그래서요? 휴대폰은 어디 있었습니까?
 MIRA: In der Nacht, in der seine alte Karte um ein Uhr achtundvierzig durch die Kurstraße ging, war sein Telefon in Neukölln eingebucht, in seinem eigenen WLAN, bis halb sieben. In Pankow war es nie, nicht in dieser Nacht.
@@ -288,8 +288,8 @@ GEORG: … Dann haben sie dir also den Rest geschickt. Aus dem Archiv, nicht aus
 > …그럼 너한테 나머지를 보냈구나. 모스크바가 아니라 문서고에서 나온 거다. 물어볼 자격이 있는 누군가가 물어본 거지.
 FALK: Seite eins. «Verpflichtungserklärung. Ich, Georg Falk, geboren 1948 in Leipzig, verpflichte mich freiwillig …» Datum: zwölfter Mai neunzehnhundertneunundsiebzig. Darunter: «Deckname: Kranich». Ist das deine Handschrift?
 > 첫 장. «서약서. 본인 게오르크 팔크, 1948년 라이프치히 출생, 자발적으로 서약하며…» 날짜는 1979년 5월 12일. 그 밑에 «위장명: 크라니히». 아버지 글씨예요?
-GEORG: Ja. Ich habe in dem Jahr vieles unterschrieben. Zuerst den Vertrag für Helsinki, dann das hier. Ohne das zweite hätte es das erste nicht gegeben. So war das mit dem Reisen, Konstantin.
-> 그래. 그해엔 많은 걸 서명했지. 먼저 헬싱키 부임 계약서, 그다음에 그거. 두 번째가 없었으면 첫 번째도 없었을 거다. 여행이란 게 그랬다, 콘스탄틴.
+GEORG: Ja. Ich war gerade aus Helsinki zurück, und in dem Jahr habe ich vieles unterschrieben. Zuerst den Antrag auf einen neuen Dienstpass, dann das hier. Ohne das zweite hätte es das erste nicht gegeben. So war das mit dem Reisen, Konstantin.
+> 그래. 헬싱키에서 막 돌아온 해였는데, 그해엔 많은 걸 서명했지. 먼저 새 관용 여권 신청서, 그다음에 그거. 두 번째가 없었으면 첫 번째도 없었을 거다. 여행이란 게 그랬다, 콘스탄틴.
 FALK: Und den Namen? Hat man ihn dir gegeben?
 > 이름은요? 그쪽에서 붙여 준 거예요?
 GEORG: Man durfte ihn sich aussuchen. Ich habe an die Vögel über Brandenburg gedacht. Sie ziehen jeden Herbst weg und kommen jedes Frühjahr zurück. Ich wollte immer zurückkommen dürfen.

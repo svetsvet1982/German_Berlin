@@ -3,7 +3,7 @@
 @title Austausch
 @title_ko 교환
 @tagline 교환 · 새벽 다리 위의 세 번째 이름, 역광 속에서 뒤집힌 작전, 그리고 지그재그로 건너온 남자
-@info 대사 150턴 · 난이도 B2–C1 · 배경: 2027년 4월 6일 화요일 밤 판코우 집, 4월 22일 목요일 샤우세 거리 BND 본부, 4월 29일 목요일 밤 연방총리실, 4월 30일 금요일 새벽 다섯 시부터 아침 일곱 시 반까지 글리니커 다리
+@info 대사 150턴 · 난이도 B2–C1 · 배경: 2027년 4월 6일 화요일 밤 판코우 집, 4월 22일 목요일 쇼세 거리 BND 본부, 4월 29일 목요일 밤 연방총리실, 4월 30일 금요일 새벽 다섯 시부터 아침 일곱 시 반까지 글리니커 다리
 @cast FALK | 외무부 유럽안보 특별대표 (44)
 @cast ELISABETH | 팔크의 아내 · 베를린 행정법원 판사 (42)
 @cast MIRA | 연방정보원(BND) 연락관 (39)
@@ -29,7 +29,7 @@ FALK: Mira. So lautet die Abmachung: nach jedem Kontakt, nur ihr, noch am selben
 ELISABETH: Dann ruf sie an, hier am Küchentisch. Und erzähl ihr alles, was er gesagt hat, oder sag mir vorher, was du weglässt.
 > 그럼 여기 부엌 식탁에서 전화해. 그 사람이 한 말 전부 전해. 아니면 뭘 뺄 건지 나한테 먼저 말하든가.
 FALK: Die Wilhelmstraße. Mira war heute früh nicht dabei. Wenn sie es trotzdem erfährt, weiß ich mehr als heute Abend.
-> 빌헬름 거리. 오늘 아침에 미라는 거기 없었어. 그런데도 미라가 그걸 알게 되면, 오늘 밤보다 많은 걸 알게 되는 거지.
+> 빌헬름 거리. 오늘 아침에 미라는 거기 없었어. 그런데도 미라가 그걸 알게 되면, 난 오늘 밤보다 많은 걸 알게 되는 거지.
 ELISABETH: Ein Köder. Du legst inzwischen mehr Köder aus als Brücken. … Ruf an.
 > 미끼네. 요즘 당신은 다리보다 미끼를 더 많이 놓아. …전화해.
 MIRA: Zehn vor zehn. Lass mich raten: Er hat dir ein Datum gegeben.
@@ -59,7 +59,7 @@ ELISABETH: Vierundzwanzig Tage. Sie stehen in meinem Kalender, rot. An dem Tag, 
 
 == 장면 1 — CHAUSSEESTRASSE
 MIRA: Willkommen in der Chausseestraße. Sechzehn Tage habe ich dich warten lassen, ich weiß. Dafür bist du der erste Diplomat, den ich bis in den sechsten Stock bringe.
-> 샤우세 거리에 온 걸 환영해. 16일이나 기다리게 했지, 알아. 대신 6층까지 데려온 외교관은 네가 처음이야.
+> 쇼세 거리에 온 걸 환영해. 16일이나 기다리게 했지, 알아. 대신 6층까지 데려온 외교관은 네가 처음이야.
 FALK: Du hast am Telefon von einer Tür gesprochen. Ich nehme an, ihr habt jemanden.
 > 전화로 문 얘기를 했지. 누굴 잡았나 보네.
 MIRA: Gestern früh, halb sechs, in Warnemünde. Martin Haller, achtundvierzig, österreichischer Pass, ausgestellt in Graz. Seit neun Jahren Schiffsagent in Rostock und bei der Handelskammer sehr beliebt.
@@ -173,9 +173,9 @@ ALBERS: Arsenjew? In keiner deutschen Anstalt sitzt ein Arsenjew. Das sage ich I
 LEHNERT: Dann ist es ein Fehler oder ein Spiel. Herr Falk, Sie haben das Telefon, das Moskau versteht.
 > 그럼 실수거나 장난이죠. 팔크 씨, 모스크바가 알아듣는 전화기는 당신한테 있잖아요.
 FALK: Er geht nicht ran. … Eine Nachricht: «Fünf Uhr, Mitte der Brücke. Ich erkläre Ihnen alles. Bringen Sie Ihre Freundin aus der Chausseestraße mit.»
-> 안 받네요. …메시지가 왔습니다. «다섯 시, 다리 한가운데. 다 설명해 드리죠. 샤우세 거리의 그 친구분도 데려오십시오.»
+> 안 받네요. …메시지가 왔습니다. «다섯 시, 다리 한가운데. 다 설명해 드리죠. 쇼세 거리의 그 친구분도 데려오십시오.»
 LEHNERT: Chausseestraße? Was weiß Sedov über die Chausseestraße, Herr Falk?
-> 샤우세 거리? 세도프가 샤우세 거리에 대해 뭘 압니까, 팔크 씨?
+> 쇼세 거리? 세도프가 쇼세 거리에 대해 뭘 압니까, 팔크 씨?
 FALK: Mehr, als ich ihm erzählt habe.
 > 제가 말해 준 것보다 많이요.
 
@@ -237,7 +237,7 @@ FALK: Vor sechs Uhr glaube ich gar nichts mehr. Jan, ruf Lehnert an. Und dann Fr
 LEHNERT: Haller? Der Mann aus Warnemünde, der seit Mittwoch letzter Woche in Moabit sitzt? Woher kennt Sedov eine Festnahme, die nicht einmal in der Zeitung stand?
 > 할러요? 지난주 수요일부터 모아비트에 있는 바르네뮌데 그 남자? 신문에도 안 난 체포를 세도프가 어떻게 압니까?
 FALK: Das fragt sich der BND gerade auch. Sedov will ihn um sechs auf der Brücke, sonst fahren die Busse zurück. Und Behrendt hat Insulin für einen Tag.
-> BND도 지금 그걸 자문하고 있습니다. 세도프는 여섯 시에 그 사람을 다리 위에 세우랍니다. 아니면 버스가 돌아가고요. 베렌트는 인슐린이 하루치뿐입니다.
+> BND도 지금 그걸 궁금해하고 있습니다. 세도프는 여섯 시에 그 사람을 다리 위에 세우랍니다. 아니면 버스가 돌아가고요. 베렌트는 인슐린이 하루치뿐입니다.
 LEHNERT: Ich rufe die Kanzlerin an. Was empfehlen Sie, Herr Falk? Sagen Sie es so, dass ich es in einem Satz weitergeben kann.
 > 총리께 전화하겠습니다. 팔크 씨 권고는 뭡니까? 한 문장으로 전할 수 있게 말해 주세요.
 MIRA: Bevor er empfiehlt: Haller ist der einzige Mensch, der weiß, wer ihm die Seite neun gegeben hat. Wenn er heute nach Moskau fliegt, fliegt die Antwort mit.

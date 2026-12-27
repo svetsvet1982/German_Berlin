@@ -7,11 +7,11 @@
 @cast FALK | 외무부 유럽안보 특별대표 (44)
 @cast ELISABETH | 팔크의 아내 · 베를린 행정법원 판사 (42)
 @cast JAN | 팔크의 개인 보좌관 (31)
-@cast BEHRENS | 해군 연락장교 · 프리깃함 함장 계급 (가상)
+@cast BEHRENS | 해군 연락장교 · 해군 중령(Fregattenkapitän) (가상)
 @cast ANNA | 탐사보도 기자 · «Berliner Depesche» (45)
 @cast WINTER | 외무부 사무차관 (57)
 @cast MIRA | 연방정보원(BND) 연락관 (39)
-@note ※ 2027년 3월. 독일은 폴란드·리투아니아·프랑스와 함께 발트 지역 방위 협정 «Bernstein(호박)»을 비밀리에 준비하고 있습니다. 협정 문서에는 리투아니아 주둔 독일 여단 계획과 발트해 핵심 기반시설(해저 케이블 등)의 좌표가 담겨 있습니다. 그런데 어느 월요일 새벽, 독일과 리투아니아를 잇는 해저 케이블 «NordLink-3»가 끊어집니다.
+@note ※ 2027년 3월. 독일은 폴란드·발트 3국·프랑스와 함께 발트 지역 방위 협정 «Bernstein(호박)»을 비밀리에 준비하고 있습니다. 협정 문서에는 리투아니아 주둔 독일 여단 계획과 발트해 핵심 기반시설(해저 케이블 등)의 좌표가 담겨 있습니다. 그런데 어느 월요일 새벽, 독일과 리투아니아를 잇는 해저 케이블 «NordLink-3»가 끊어집니다.
 @note ※ 호칭: 팔크와 보좌관 Jan, 아내 Elisabeth는 서로 du를 씁니다. 그 밖의 인물과는 모두 Sie를 쓰며, 팔크는 사무차관을 «Frau Staatssekretärin»이라고 부릅니다.
 @note ※ 표현 초점: Krisenstab(위기대응반), Lagezentrum(상황실), Schattenflotte(그림자 선단), Flaggenstaat(선적국), Quellenschutz(취재원 보호), unter drei(보도 불가 조건의 배경 설명), Dienstgeheimnis(직무상 비밀), Bundesanwaltschaft(연방검찰).
 @history 슈피겔 사건 (Spiegel-Affäre, 1962) — 1962년 10월 주간지 «Der Spiegel»이 NATO 훈련 «Fallex 62»를 근거로 서독군의 방위 태세가 허술하다고 보도했습니다. 연방검찰은 «국가 반역» 혐의로 편집국을 압수수색했고, 발행인 루돌프 아우크슈타인은 103일 동안 구속되었습니다. 국방장관 프란츠 요제프 슈트라우스는 체포 과정에 개입한 사실을 연방의회에서 부인했다가 거짓말이 드러나 물러났습니다. 이 사건은 서독에서 언론 자유가 확립된 전환점으로 평가됩니다.
@@ -113,7 +113,7 @@ FALK: Wenn sie nachfragen, sagen wir, dass wir nichts ausschließen. Das ist wah
 BEHRENS: Sie haben Übung darin, Herr Falk.
 > 그런 데 익숙하시군요, 팔크 씨.
 FALK: Zwanzig Jahre Übung. Wer zu früh «Sabotage» sagt, muss es später beweisen. Wer es zu spät sagt, muss erklären, warum er geschwiegen hat. Aber sagen Sie mir: Wer kannte den genauen Verlauf von NordLink-3?
-> 20년 연습했죠. «사보타주»라고 너무 일찍 말하면 나중에 증명해야 하고, 너무 늦게 말하면 왜 침묵했는지 해명해야 합니다. 그런데 말해 보세요. NordLink-3의 정확한 경로를 아는 사람이 누구였습니까?
+> 20년째 해 온 일입니다. «사보타주»라고 너무 일찍 말하면 나중에 증명해야 하고, 너무 늦게 말하면 왜 침묵했는지 해명해야 합니다. 그런데 말해 보세요. NordLink-3의 정확한 경로를 아는 사람이 누구였습니까?
 BEHRENS: Öffentlich ist er nur ungefähr bekannt. Die genauen Koordinaten stehen in den Planungsunterlagen des Betreibers. Und seit drei Wochen auch in einem NATO-Papier.
 > 공개된 건 대략적인 경로뿐입니다. 정확한 좌표는 운영사의 설계 문서에 있습니다. 그리고 3주 전부터는 NATO 문서에도 있죠.
 FALK: In welchem Papier?
@@ -200,7 +200,7 @@ ANNA: Sie sind wirklich gut, Herr Falk. «Ob es dieses Papier überhaupt gibt.»
 > 정말 능숙하시네요, 팔크 씨. «그 문서가 존재하기는 하는지.» 그 말이 뭘 떠올리게 하는지 아세요?
 FALK: Sie werden es mir gleich sagen.
 > 곧 말해 주겠죠.
-ANNA: An Oktober 1962. Der «Spiegel» schreibt über eine NATO-Übung, «Fallex 62». Die Regierung sagt erst, da sei nichts. Dann kommt nachts die Polizei in die Redaktion, Augstein sitzt hundertdrei Tage in Untersuchungshaft, und der Verteidigungsminister lügt vor dem Bundestag.
+ANNA: An den Oktober 1962. Der «Spiegel» schreibt über eine NATO-Übung, «Fallex 62». Die Regierung sagt erst, da sei nichts. Dann kommt nachts die Polizei in die Redaktion, Augstein sitzt hundertdrei Tage in Untersuchungshaft, und der Verteidigungsminister lügt vor dem Bundestag.
 > 1962년 10월이요. «슈피겔»이 NATO 훈련 «팔렉스 62»에 대해 보도해요. 정부는 처음엔 아무것도 없다고 하죠. 그러다 밤에 경찰이 편집국에 들이닥치고, 아우크슈타인은 103일 동안 구속되고, 국방장관은 연방의회에서 거짓말을 하죠.
 FALK: Und am Ende musste Strauß gehen. Ich kenne die Geschichte, Frau Kessler. Ich habe nicht vor, sie zu wiederholen.
 > 그리고 결국 슈트라우스가 물러나야 했죠. 그 역사는 알아요, 케슬러 씨. 되풀이할 생각은 없습니다.

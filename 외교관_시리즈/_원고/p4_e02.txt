@@ -36,7 +36,7 @@ NOWAK: Unsere Leute haben sie über der Ostsee verloren, Kurs Nordost, über int
 FALK: Und Lefortowo?
 > 레포르토보는요?
 NOWAK: Unsere Botschaft in Moskau hat um Mitternacht eine Note übergeben. Lefortowo hat nicht geantwortet, und Lefortowo antwortet sonst immer, wenn jemand nicht da ist. Dort heißt Schweigen eher ja als nein.
-> 모스크바 대사관이 자정에 각서를 전달했습니다. 레포르토보는 답이 없어요. 원래 거긴 누가 없으면 꼭 없다고 답하는 곳입니다. 거기선 침묵이 아니라기보다는 그렇다에 가깝죠.
+> 모스크바 대사관이 자정에 각서를 전달했습니다. 레포르토보는 답이 없어요. 원래 거긴 누가 없으면 꼭 없다고 답하는 곳입니다. 거기선 침묵이 «아니요»보다는 «예»에 가깝죠.
 FALK: Und das Gericht in Kaliningrad? Der Prozess war für Montag angesetzt.
 > 칼리닌그라드 법원은요? 재판은 월요일로 잡혀 있었잖습니까.
 NOWAK: Steht noch im Kalender: zehn Uhr, Saal drei, nichtöffentlich. Ein Gericht will einen Angeklagten verhandeln, den das Gefängnis nicht mehr hat. Entweder lügt der Kalender oder das Gefängnis.
@@ -55,13 +55,13 @@ NOWAK: Sie sagen mir, dass die Falle in Berlin gebaut wurde.
 > 덫이 베를린에서 만들어졌다는 말씀이군요.
 FALK: Ich sage Ihnen, woher das Holz kam. Wer es geholt hat, erfahren Sie, sobald ich es vor einem Richter beweisen kann. Das ist das Einzige, was ich noch nicht verschenken darf.
 > 목재가 어디서 왔는지 말씀드리는 겁니다. 누가 그걸 가져갔는지는 판사 앞에서 증명할 수 있게 되는 대로 알려 드리죠. 아직 공짜로 내줄 수 없는 건 그것 하나뿐입니다.
-NOWAK: Ein deutscher Beamter erzählt einem polnischen Minister, dass sein eigenes Ministerium undicht ist. Vor drei Monaten hätten Sie mir das nicht einmal unter vier Augen gesagt.
+NOWAK: Ein deutscher Beamter erzählt einem polnischen Vizeminister, dass sein eigenes Ministerium undicht ist. Vor drei Monaten hätten Sie mir das nicht einmal unter vier Augen gesagt.
 > 독일 공무원이 폴란드 차관한테 자기 부처가 샌다고 말하는군요. 석 달 전이었다면 단둘이 있을 때도 그런 말은 안 했을 텐데.
 FALK: Vor drei Monaten hatte ich noch etwas zu verlieren, das mir wichtiger war als Jan.
 > 석 달 전엔 얀보다 더 중요한 잃을 게 있었으니까요.
 NOWAK: … Gut. Polen führt, Berlin schweigt öffentlich, und Sie rufen mich an, bevor Sie in Moskau auch nur guten Tag sagen. Über den Fonds reden wir, wenn er zu Hause ist. Vergessen habe ich ihn nicht.
 > …좋습니다. 폴란드가 앞장서고, 베를린은 공개적으로 입 다물고, 당신은 모스크바에 인사 한마디 하기 전에도 나한테 먼저 전화하는 겁니다. 기금 얘기는 그 친구가 집에 오면 하죠. 잊은 건 아닙니다.
-FALK: Ich auch nicht, Herr Vizeminister. Ich hoffe nur, dass ich ihn noch einlösen darf, solange ich ein Amt habe.
+FALK: Ich auch nicht, Herr Vizeminister. Ich hoffe nur, dass ich mein Versprechen noch einlösen darf, solange ich ein Amt habe.
 > 저도 잊지 않았습니다, 차관님. 제게 아직 직책이 있을 때 그 약속을 지킬 수 있기만 바랄 뿐이죠.
 
 == 장면 1 — KEIN GARTEN
@@ -89,8 +89,8 @@ LEHNERT: Der Ausschuss vereidigt niemanden. Aber Brückner will danach einen Unt
 > 외교위원회는 선서를 시키지 않습니다. 하지만 브뤼크너는 그다음에 국정조사위원회를 원하고, 거긴 시킬 수 있죠. …그래서 제안이 하나 있습니다.
 FALK: Ich höre.
 > 말씀하시죠.
-LEHNERT: Sie beantragen am Montag Ihre Entlassung, auf eigenen Wunsch. Dann gibt es keine Disziplinarklage, kein Gericht und keine Akte, die Frau Winter füllen kann. Ihre Versorgung bleibt, Ihr Name bleibt sauber, und in zehn Jahren bedankt sich die Republik.
-> 월요일에 스스로 면직을 신청하십시오. 그러면 징계 소송도, 법원도, 빈터 차관이 채울 서류철도 없습니다. 연금도 그대로고 이름도 깨끗하게 남고, 10년쯤 뒤엔 이 나라가 고마워하겠죠.
+LEHNERT: Sie beantragen am Montag Ihre Entlassung, auf eigenen Wunsch. Dann gibt es keine Disziplinarklage, kein Gericht und keine Akte, die Frau Winter füllen kann. Sie bekommen Altersgeld, Ihr Name bleibt sauber, und in zehn Jahren bedankt sich die Republik.
+> 월요일에 스스로 면직을 신청하십시오. 그러면 징계 소송도, 법원도, 빈터 차관이 채울 서류철도 없습니다. 노령 수당도 나오고 이름도 깨끗하게 남고, 10년쯤 뒤엔 이 나라가 고마워하겠죠.
 FALK: Und es gibt keinen Zeugen mehr. Ein Beamter, der gegangen ist, muss niemandem mehr erklären, wer ihn geschickt hat.
 > 그리고 증인도 없어지죠. 떠난 공무원은 누가 자기를 보냈는지 아무한테도 설명할 필요가 없으니까요.
 LEHNERT: Ein entlassener Beamter darf sagen, was er will. Nach drei Wochen hört ihm nur keiner mehr zu.
@@ -200,7 +200,7 @@ WENDT: Das Zweite ist das hier. Ein Vermerk, gestern Abend in unserem Redaktions
 FALK: Lesen Sie vor.
 > 읽어 보세요.
 WENDT: «Nach hiesiger Kenntnis reiste Herr Ostrowski im Rahmen privater Kontakte von Herrn Falk nach Danzig. Ein Zusammenhang mit nicht genehmigten Gesprächen mit der russischen Seite ist nicht auszuschließen.» Dazu der Entwurf einer Disziplinarklage, achtzehn Seiten.
-> «당 부서가 파악한 바에 따르면 오스트롭스키 씨는 팔크 씨의 사적 인맥과 관련해 그단스크로 갔다. 러시아 측과의 무허가 대화와의 관련성을 배제할 수 없다.» 거기에 징계 소송 초안이 붙어 있습니다. 18쪽짜리.
+> «당 부서가 파악한 바에 따르면 오스트로프스키 씨는 팔크 씨의 사적 인맥과 관련해 그단스크로 갔다. 러시아 측과의 무허가 대화와의 관련성을 배제할 수 없다.» 거기에 징계 소송 초안이 붙어 있습니다. 18쪽짜리.
 FALK: «Nicht auszuschließen.» Der Lieblingsausdruck von Leuten, die etwas behaupten wollen, ohne es zu unterschreiben.
 > «배제할 수 없다.» 서명은 안 하고 주장만 하고 싶은 사람들이 제일 좋아하는 표현이죠.
 WENDT: Ist es wahr? Haben Sie ihn nach Danzig geschickt?
@@ -209,16 +209,16 @@ FALK: Nein. Er ist gegen meinen Rat gefahren, und er hat mir nicht gesagt, wohin
 > 아닙니다. 그는 제 만류를 무릅쓰고 갔고, 어디로 가는지도 말하지 않았습니다.
 ELISABETH: Lesen Sie das, Herr Wendt. Eine SMS von Jan an mich, Mittwoch, sechs Uhr dreißig: «Nur bis zur Grenze. Sag K. nichts.» K ist mein Mann, und die Uhrzeit dürfen Sie abschreiben.
 > 이걸 읽어 보세요, 벤트 씨. 수요일 아침 여섯 시 반에 얀이 저한테 보낸 문자예요. «국경까지만이에요. K한테는 말하지 마세요.» K는 제 남편이에요. 시각은 받아 적으셔도 돼요.
-WENDT: … Wer schickt mir so einen Vermerk zwei Tage nach Ihrer Pressekonferenz?
-> …회견 이틀 뒤에 누가 이런 메모를 저한테 보내는 겁니까?
+WENDT: … Wer schickt mir so einen Vermerk einen Tag nach Ihrer Pressekonferenz?
+> …회견 다음 날 누가 이런 메모를 저한테 보내는 겁니까?
 FALK: Jemand, der am Montag eine Klage einreicht und vorher eine Zeitung braucht. Woher kam im Mai die Akte meines Vaters, Herr Wendt?
 > 월요일에 소송을 내면서 그 전에 신문이 필요한 사람이죠. 5월에 제 아버지 파일은 어디서 왔습니까, 벤트 씨?
 WENDT: Quellenschutz, Herr Falk. Das wissen Sie.
 > 취재원 보호입니다, 팔크 씨. 아시잖아요.
 FALK: Dann schützen Sie Ihre Quelle. Aber fragen Sie sich, ob sie Sie nicht schon zum zweiten Mal benutzt.
 > 그럼 취재원을 보호하세요. 다만 그 취재원이 벌써 두 번째로 당신을 이용하고 있는 건 아닌지 스스로 물어보시고요.
-WENDT: Ich drucke den Vermerk nicht. Ich drucke, dass es ihn gibt und dass ihn jemand am Tag vor der Klage verschickt. Vor drei Wochen hätte ich das Gegenteil getan.
-> 메모는 싣지 않겠습니다. 그런 메모가 있다는 것, 그리고 누가 소송 전날 그걸 돌렸다는 걸 싣겠습니다. 3주 전이었다면 정반대로 했겠죠.
+WENDT: Ich drucke den Vermerk nicht. Ich drucke, dass es ihn gibt und dass ihn jemand kurz vor der Klage verschickt. Vor drei Wochen hätte ich das Gegenteil getan.
+> 메모는 싣지 않겠습니다. 그런 메모가 있다는 것, 그리고 누가 소송 직전에 그걸 돌렸다는 걸 싣겠습니다. 3주 전이었다면 정반대로 했겠죠.
 FALK: Was hat sich geändert?
 > 뭐가 달라졌습니까?
 WENDT: Sechshundertvierzig Briefe. Und mein eigener Vater war in Rostock beim Hafen und hat nie darüber gesprochen. Ich habe ihn gestern angerufen, und er hat aufgelegt.
@@ -257,8 +257,8 @@ FALK: Mit dem Vermerk aus dem Leitungsstab als Anlage, Frau Staatssekretärin, o
 > 지휘부 참모실 메모를 첨부해서요, 사무차관님? 아니면 신문에만 내시고요?
 WINTER: Ich weiß nicht, wovon Sie sprechen. Der Leitungsstab schreibt viele Vermerke.
 > 무슨 말씀인지 모르겠군요. 참모실은 메모를 많이 씁니다.
-FALK: Der «Hauptstadtbote» hat ihn heute früh nicht gedruckt. Er hat gedruckt, dass jemand ihn am Tag vor der Klage verschickt hat. Im Mai hätte Ihnen diese Zeitung noch geholfen.
-> «하웁트슈타트보테»가 오늘 아침 그걸 싣지 않았습니다. 누가 소송 전날 그걸 돌렸다는 걸 실었죠. 5월이었다면 그 신문이 사무차관님을 도왔을 텐데요.
+FALK: Der «Hauptstadtbote» hat ihn heute früh nicht gedruckt. Er hat gedruckt, dass jemand ihn kurz vor der Klage verschickt hat. Im Mai hätte Ihnen diese Zeitung noch geholfen.
+> «하웁트슈타트보테»가 오늘 아침 그걸 싣지 않았습니다. 누가 소송 직전에 그걸 돌렸다는 걸 실었죠. 5월이었다면 그 신문이 사무차관님을 도왔을 텐데요.
 WINTER: Ich lese den «Hauptstadtboten» nicht. Kommen wir zur Sache: Sie haben ohne Genehmigung mit einem russischen Diplomaten verhandelt und Verschlusssachen öffentlich gemacht. Wollen Sie sich dazu äußern?
 > 저는 «하웁트슈타트보테»를 안 읽습니다. 본론으로 가죠. 당신은 허가 없이 러시아 외교관과 협상했고, 기밀을 공개했어요. 이에 대해 진술하시겠습니까?
 FALK: Ich habe nicht ohne Genehmigung gesprochen. Von wem sie kam, sage ich dort, wo man mich vereidigt.
@@ -301,7 +301,7 @@ FALK: Ich richte es aus. Und schreiben Sie «Fürsorgepflicht» lieber nicht in 
 > 전하겠습니다. 그리고 청구서엔 «보호 의무»라는 말은 안 쓰시는 게 좋겠습니다, 사무차관님. 그 말은 나중에 다른 누군가가 쓰게 될 테니까요.
 
 == 마무리 — EINUNDDREISSIG JAHRE
-ELISABETH: Du bist spät. Was wollte sie wissen?
+ELISABETH: Du kommst spät. Was wollte sie wissen?
 > 늦었네. 그 사람이 뭘 알고 싶어 했어?
 FALK: Einen Namen: wer mich geschickt hat. Sie hat Angst, dass derjenige auch weiß, was sie getan hat. Und sie hat das Wort «Fürsorgepflicht» benutzt, für eine Frage nach Jans Pass.
 > 이름 하나. 누가 날 보냈는지. 그 사람이 자기가 한 짓도 알까 봐 겁내는 거야. 그리고 얀의 여권을 물어본 걸 두고 «보호 의무»라는 말을 썼어.

@@ -3,7 +3,7 @@
 @title Elisabeth
 @title_ko 엘리자베트
 @tagline 엘리자베트 · 세금 서류철 속 갈색 봉투, 얇은 벽, 그리고 서명이 든 기한
-@info 대사 150턴 · 난이도 B2–C1 · 배경: 2027년 3월 다섯째 주 토요일 새벽부터 일요일 아침까지. 토요일 새벽 판코우 집 서재와 부엌, 토요일 아침 쇤하우젠 궁 공원, 토요일 오후 겟세마네 교회 맞은편 Georg의 집, 토요일 저녁 모아비트 키르히슈트라세의 베를린 행정법원, 일요일 새벽 판코우 부엌
+@info 대사 150턴 · 난이도 B2–C1 · 배경: 2027년 4월 3일 토요일 새벽부터 4월 4일 일요일 아침까지. 토요일 새벽 판코우 집 서재와 부엌, 토요일 아침 쇤하우젠 궁 공원, 토요일 오후 겟세마네 교회 맞은편 Georg의 집, 토요일 저녁 모아비트 키르히슈트라세의 베를린 행정법원, 일요일 새벽 판코우 부엌
 @cast FALK | 외무부 유럽안보 특별대표 (44)
 @cast ELISABETH | 팔크의 아내 · 베를린 행정법원 판사 (42)
 @cast GEORG | Georg Falk · 팔크의 아버지, 전 동독 외무부 외교관 (79)
@@ -67,7 +67,7 @@ FALK: Das Telefon hier gehört nicht meinem Vater. Ein Mann hat es ihm gegeben, 
 > 여기 이 전화기, 아버지 거 아니야. 어떤 남자가 아버지한테 준 거야. 쇤하우저 알레 고가 철로 밑에서, 아버지가 담배 사러 나갔다던 그날 저녁에. 저장된 번호가 딱 하나 있는 걸로.
 ELISABETH: Dein Vater raucht seit der Wende nicht mehr. Ich habe mich schon damals gewundert. Weiter.
 > 아버님은 통일 뒤로 담배 끊으셨잖아. 그때도 이상하다 했어. 계속해.
-FALK: Letzten Freitag hat mich Mira um sechs Uhr früh auf den Invalidenfriedhof bestellt. Der BND hört Sedovs Leitungen ab. Sie wussten von «Kranich», von dem Umschlag, von allem.
+FALK: Freitag vor einer Woche hat mich Mira um sechs Uhr früh auf den Invalidenfriedhof bestellt. Der BND hört Sedovs Leitungen ab. Sie wussten von «Kranich», von dem Umschlag, von allem.
 > 지난주 금요일에 미라가 새벽 여섯 시에 인발리덴 묘지로 나오라고 했어. BND가 세도프 통화를 감청하고 있었어. «크라니히»도, 봉투도, 다 알고 있었고.
 ELISABETH: Und statt dich zu schützen, hat sie dir ein Angebot gemacht.
 > 그런데 당신을 보호하는 대신 제안을 했구나.
@@ -79,7 +79,7 @@ FALK: Sedov meldet sich über dieses Telefon bei mir. Ich gebe ihm, was der BND 
 > 세도프가 이 전화로 나한테 연락해. 난 BND가 쥐여 주는 걸 그 사람한테 줘. 진짜처럼 들리지만 아무 대가도 없는 것들. 그다음엔 미라한테만 보고하고. 베렌트 교환도 거기서 나온 거야.
 ELISABETH: Und die elf?
 > 그럼 열하나는?
-FALK: Elf Abgeordnete aus Brückners Fraktion, die angeblich gegen Bernstein stimmen wollen. Es gibt sie nicht. Ich habe die Zahl Sedov am Donnerstag auf der Glienicker Brücke genannt, und vorhin sagt er mir, jemand habe sie ihm bestätigt.
+FALK: Elf Abgeordnete aus Brückners Fraktion, die angeblich gegen Bernstein stimmen wollen. Es gibt sie nicht. Ich habe die Zahl Sedov am Donnerstag auf der Glienicker Brücke genannt, und vorhin hat er mir gesagt, jemand habe sie ihm bestätigt.
 > 브뤼크너 교섭단체에서 베른슈타인에 반대표를 던지려 한다는 의원 열한 명. 그런 사람들 없어. 목요일에 글리니커 다리에서 세도프한테 그 숫자를 말했는데, 아까 누가 그걸 확인해 줬다고 하더라.
 ELISABETH: Du hast einem russischen Diplomaten erfundene Angaben über Mitglieder des Bundestags geliefert. Auf welcher Grundlage? Gibt es eine Weisung, einen Vermerk, irgendetwas mit einer Unterschrift?
 > 러시아 외교관한테 연방의회 의원들에 대한 지어낸 정보를 넘겼다는 거네. 무슨 근거로? 지시든, 메모든, 서명 들어간 뭐라도 있어?
@@ -164,7 +164,7 @@ ELISABETH: Nein. Zurücktreten sollst du, wenn Lehnert es verlangt. Anbieten sol
 FALK: Rücktrittskultur ist ein Luxus, Elisabeth. Für Länder, in denen niemand in Lefortowo sitzt und auf sein Insulin wartet.
 > 물러남의 문화는 사치야, 엘리자베트. 레포르토보에 갇혀서 인슐린 기다리는 사람이 없는 나라들한테나 어울리는.
 ELISABETH: Das ist unfair.
-> 그건 비겁한 말이야.
+> 그건 반칙이야.
 FALK: Es ist die Wahrheit. Wenn ich am Montag zu Lehnert gehe, ist die Operation tot, und Sedov merkt es innerhalb einer Woche. Dann gibt es kein Dekret und keine Brücke Ende April. Dann bleibt Behrendt dort. Ich habe seiner Mutter etwas versprochen.
 > 사실이야. 내가 월요일에 레너트한테 가면 작전은 끝이고, 세도프는 일주일 안에 눈치챌 거야. 그럼 법령도 없고 4월 말 다리도 없어. 베렌트는 거기 남는 거지. 나 그 어머니한테 약속했어.
 ELISABETH: Du hast in letzter Zeit vielen Leuten etwas versprochen. Mir zum Beispiel, vor gut zwei Wochen an der Spree: «Wenn mir jemand damit droht, bist du die Erste, die es erfährt.»
@@ -293,7 +293,7 @@ FALK: Das ist Erpressung, Frau Richterin.
 > 그건 협박인데요, 판사님.
 ELISABETH: Nein. Eine Erpressung kommt in einem braunen Umschlag ohne Absender. Das hier ist eine Frist mit Unterschrift, mit meiner. … Und noch etwas: Wenn mich jemand unter Eid fragt, sage ich die Wahrheit. Das habe ich dir schon einmal gesagt, und es gilt weiter.
 > 아니. 협박은 발신인 없는 갈색 봉투로 오는 거야. 이건 서명이 든 기한이고. 내 서명. …그리고 하나 더. 누가 선서시키고 물으면 난 사실대로 말해. 전에도 말했지. 그건 그대로야.
-FALK: Ich unterschreibe. … Nur eine Frage, Frau Richterin. Bei einem Vergleich geben doch beide Seiten etwas nach. Was gibst du?
+FALK: Ich unterschreibe. … Nur eine Frage, Frau Richterin. Bei einem Vergleich geben doch beide Seiten etwas nach. Was gibst du nach?
 > 서명할게. …질문 하나만요, 판사님. 화해라면 양쪽이 다 조금씩 양보하는 거잖아. 당신은 뭘 양보하는데?
 
 == 마무리 — SONNTAG, SECHS UHR FRÜH

@@ -12,8 +12,8 @@
 @cast VAITKUS | Tomas Vaitkus · 주독 리투아니아 대사 (가상)
 @cast GEORG | 팔크의 아버지 · 전 동독 외무부 외교관 (79)
 @note ※ 4화 바로 다음 순간인 금요일 새벽 다섯 시 오십구 분입니다. Anna Kessler의 기사가 2분 일찍 실렸고, 폴란드 방공 이야기는 없어서 Nowak과의 거래는 살아 있습니다. 그런데 기사는 Bernstein 문서를 인용한다며 원문에 없는 문장을 따옴표 안에 실었습니다. «리투아니아 영구 주둔은 모스크바와의 합의를 전제로 한다.» 리투아니아 대사관은 이미 두 번 전화했습니다. 전날 밤 러시아 공사참사관 Sedov는 팔크에게 «신문을 한 단어도 빠짐없이 읽으라»고 충고했습니다.
-@note ※ 호칭: 팔크와 Jan, 아버지 Georg는 서로 du를 씁니다. 팔크는 Anna, Nowak, Winter, Vaitkus와 Sie를 씁니다. 팔크는 Nowak을 «Herr Minister», Vaitkus를 «Herr Botschafter»라고 부릅니다. Jan은 접근 권한을 잃어 Bernstein 문서를 열 수 없습니다.
-@note ※ 표현 초점: Fälschung(위조), zusammennähen(이어 붙이다), Laufweite(자간), Zeilenumbruch(줄바꿈), Konfrontation(보도 전 당사자 확인 요청), Klarstellung(정정·해명), offiziöses Blatt(관변 신문), Schamade / Fanfare(항복 신호 / 진군 나팔), zu Konsultationen zurückrufen(협의차 소환하다), entschärfen(수위를 낮추다), schwarz auf weiß(문서로), die Hand ins Feuer legen(장담하다). 접속법 II: «Hätten wir den Satz bestritten, hätte Frau Kessler die übrigen dreizehn Zitate als echt drucken dürfen.» 접속법 I 간접화법: «Da steht, der König habe dem Botschafter nichts weiter mitzuteilen.»
+@note ※ 호칭: 팔크와 Jan, 아버지 Georg는 서로 du를 씁니다. 팔크는 Anna, Nowak, Winter, Vaitkus와 Sie를 씁니다. 팔크는 Nowak을 «Herr Vizeminister», Vaitkus를 «Herr Botschafter»라고 부릅니다. Jan은 접근 권한을 잃어 Bernstein 문서를 열 수 없습니다.
+@note ※ 표현 초점: Fälschung(위조), zusammennähen(이어 붙이다), Laufweite(자간), Zeilenumbruch(줄바꿈), Konfrontation(보도 전 당사자 확인 요청), Klarstellung(정정·해명), offiziöses Blatt(관변 신문), Chamade / Fanfare(항복 신호 / 진군 나팔), zu Konsultationen zurückrufen(협의차 소환하다), entschärfen(수위를 낮추다), schwarz auf weiß(문서로), die Hand ins Feuer legen(장담하다). 접속법 II: «Hätten wir den Satz bestritten, hätte Frau Kessler die übrigen dreizehn Zitate als echt drucken dürfen.» 접속법 I 간접화법: «Da steht, der König habe dem Botschafter nichts weiter mitzuteilen.»
 @history 엠스 전보 (Emser Depesche, 1870) — 1870년 7월 13일, 프랑스 대사 뱅상 베네데티가 바트 엠스의 요양지 산책로에서 프로이센 왕 빌헬름 1세를 찾아가, 호엔촐레른가의 레오폴트가 스페인 왕위 후보로 다시 나서는 일이 영원히 없도록 보장하라고 요구했습니다. 왕은 이를 정중히 거절했고, 수행하던 외교관 하인리히 아베켄이 경위를 베를린의 비스마르크에게 전보로 보냈습니다. 비스마르크는 몰트케, 론과 저녁 식사를 하다가 전보를 줄여 «국왕은 대사를 다시 접견하기를 거부하고 더 이상 전할 말이 없다고 알리게 했다»는 대목만 도드라지게 만들었고, 같은 날 저녁 «북독일 일반신문(Norddeutsche Allgemeine Zeitung)» 호외로 공개했습니다. 몰트케는 «아까는 항복 신호(Chamade) 같더니 이제는 진군 나팔(Fanfare) 같다»고 했고, 프랑스는 7월 19일 선전포고를 했다가 9월 2일 스당에서 나폴레옹 3세가 포로가 되었습니다. 단어를 지어내지 않고 지우고 이어 붙이는 것만으로 상대의 반응을 설계한 «편집에 의한 조작»의 고전적 사례입니다.
 @history 콜–미테랑 서한 (1990)과 «피의 일요일» (1991) — 리투아니아는 1990년 3월 11일 소련으로부터 독립을 선언했습니다. 소련이 경제 봉쇄로 압박하자 4월 26일 서독 총리 콜과 프랑스 대통령 미테랑은 최고회의 의장 비타우타스 란즈베르기스에게 공동 서한을 보내 독립 선언의 효력을 잠시 유보하고 모스크바와 대화하라고 권했습니다. 1991년 1월 13일에는 소련군이 빌뉴스 텔레비전 송신탑을 장악하는 과정에서 비무장 시민 14명이 숨졌습니다. 리투아니아에서 «베를린과 모스크바 사이의 배려»라는 말이 유난히 아프게 들리는 이유입니다.
 @history 프린터 추적 점 (Machine Identification Code) — 많은 컬러 레이저 프린터는 인쇄물마다 육안으로 거의 보이지 않는 노란 점 무늬를 찍어 기기 일련번호와 인쇄 날짜·시각을 남깁니다. 2017년 6월 미국 온라인 매체 «The Intercept»가 NSA 기밀 보고서를 공개한 직후 유출자인 계약직 직원이 체포되었는데, 공개된 사본에 찍힌 노란 점에서 인쇄 날짜와 시각을 읽어 낼 수 있다는 사실이 알려지며 언론계에 큰 경각심을 남겼습니다.
@@ -118,7 +118,7 @@ ANNA: Ich korrigiere, was ich beweisen kann. Nicht, was mir ein Sonderbeauftragt
 > 저는 증명할 수 있는 것만 정정해요. 월요일만 해도 그 문서를 모른다고 하던 특별대표가 보도 불가 조건으로 해 준 말로는 안 되죠.
 FALK: Dann beweisen Sie es. Lassen Sie das Papier untersuchen. Seite vier gegen die anderen dreizehn. Papier, Toner, Drucker.
 > 그럼 증명하세요. 종이를 감정받으세요. 4쪽과 나머지 열세 쪽을 비교해서. 종이, 토너, 프린터까지.
-ANNA: Ich kenne eine Schriftsachverständige in Potsdam, früher beim Landeskriminalamt. Wenn sie heute Zeit hat, haben Sie heute Abend ein Ergebnis. Und ich auch.
+ANNA: Ich kenne eine Urkundensachverständige in Potsdam, früher beim Landeskriminalamt. Wenn sie heute Zeit hat, haben Sie heute Abend ein Ergebnis. Und ich auch.
 > 포츠담에 문서 감정인을 하나 알아요. 예전에 주 경찰청에 있던 사람이에요. 오늘 시간이 된다면 저녁엔 결과가 나올 거예요. 당신한테도, 저한테도.
 FALK: Und wenn Ihnen das Ergebnis nicht gefällt?
 > 결과가 당신 마음에 안 들면요?
@@ -132,7 +132,7 @@ JAN: Warschau auf Leitung zwei. Nowak persönlich. Er klingt, als hätte er auf 
 > 2번 회선에 바르샤바요. 노바크 차관이 직접요. 전화 기다리고 있었던 목소리예요.
 NOWAK: Herr Falk. Kein Wort über unsere Luftverteidigung in der Depesche. Ich halte mein Wort, wie Sie sehen.
 > 팔크 씨. «데페셰»에 우리 방공 얘기는 한 마디도 없더군요. 보시다시피 저는 약속을 지킵니다.
-FALK: Dafür danke ich Ihnen. Herr Minister, eine Frage, die Ihnen seltsam vorkommen wird: Was steht auf Seite vier der Kopie, die Frau Wróbel bekommen hat? Zweiter Absatz.
+FALK: Dafür danke ich Ihnen. Herr Vizeminister, eine Frage, die Ihnen seltsam vorkommen wird: Was steht auf Seite vier der Kopie, die Frau Wróbel bekommen hat? Zweiter Absatz.
 > 감사합니다. 차관님, 이상하게 들리실 질문 하나 드리겠습니다. 브루벨 씨가 받은 사본 4쪽에 뭐라고 쓰여 있습니까? 두 번째 단락이요.
 NOWAK: Da muss ich nicht nachsehen. Derselbe Satz wie heute in der Zeitung. Mit Moskau. Wir haben ihn am Mittwochabend gefunden, eine Stunde nach Ihrem Abflug.
 > 볼 필요도 없습니다. 오늘 신문에 난 것과 같은 문장이에요. 모스크바가 들어간. 수요일 저녁에 찾았습니다. 당신 비행기가 뜨고 한 시간 뒤에.
@@ -140,10 +140,10 @@ FALK: Und Sie haben mich nicht angerufen.
 > 그런데 전화를 안 하셨군요.
 NOWAK: Ich wollte sehen, wer ihn zuerst ausspricht. Sie oder die Zeitung. Die Zeitung hat gewonnen.
 > 누가 먼저 그 말을 꺼내는지 보고 싶었어요. 당신인지 신문인지. 신문이 이겼죠.
-FALK: Ich habe ihn nicht ausgesprochen, weil ich ihn nicht kannte. Ich habe in Ihrem Büro auf Seite elf gestarrt und Seite vier überblättert. Der Satz ist gefälscht, Herr Minister. Zusammengesetzt aus zwei echten Hälften.
+FALK: Ich habe ihn nicht ausgesprochen, weil ich ihn nicht kannte. Ich habe in Ihrem Büro auf Seite elf gestarrt und Seite vier überblättert. Der Satz ist gefälscht, Herr Vizeminister. Zusammengesetzt aus zwei echten Hälften.
 > 제가 말 안 한 건 몰랐기 때문입니다. 차관님 사무실에서 11쪽만 뚫어지게 보고 4쪽은 넘겨 버렸죠. 그 문장은 위조입니다, 차관님. 진짜 반쪽 두 개를 붙여 만든 거예요.
-NOWAK: Am Dienstag lag ein Zettel mit «zweigleisig» auf meinem Tisch, heute steht «Moskau» in der Zeitung. Sie werden verstehen, dass ein Pole bei so viel Zufall unruhig wird.
-> 화요일엔 «두 길»이라고 적힌 쪽지가 제 책상에 있었고, 오늘은 신문에 «모스크바»가 실렸어요. 우연이 이렇게 겹치면 폴란드 사람이 불안해지는 것도 이해하시겠죠.
+NOWAK: Am Montag lag ein Zettel mit «zweigleisig» auf meinem Tisch, heute steht «Moskau» in der Zeitung. Sie werden verstehen, dass ein Pole bei so viel Zufall unruhig wird.
+> 월요일엔 «두 길»이라고 적힌 쪽지가 제 책상에 있었고, 오늘은 신문에 «모스크바»가 실렸어요. 우연이 이렇게 겹치면 폴란드 사람이 불안해지는 것도 이해하시겠죠.
 FALK: Es ist kein Zufall. Es ist dieselbe Hand. Der Zettel sollte Sie fragen lassen, und der Satz sollte Ihnen die Antwort liefern. Jemand schreibt Ihnen die Fragen und die Antworten gleich mit.
 > 우연이 아닙니다. 같은 손이에요. 쪽지는 차관님이 묻게 만들고, 문장은 그 답을 주도록 돼 있었죠. 누군가 질문과 답을 한꺼번에 써 주고 있는 겁니다.
 NOWAK: Eine elegante Theorie. Ich nehme sie mit in den Nordatlantikrat, falls ich sie brauche. Sie haben Ihre zehn Tage, Herr Falk. Ab heute, bis Montag in einer Woche.
@@ -193,7 +193,7 @@ WINTER: Achten Sie auf Ihre Vergleiche, Herr Falk. Sie stellen mich gerade neben
 FALK: Ich stelle nur fest, wer den Satz vor sechs Uhr kannte. Die Liste ist erstaunlich kurz.
 > 여섯 시 전에 그 문장을 안 사람이 누군지 확인할 뿐입니다. 명단이 놀랄 만큼 짧군요.
 WINTER: Und Sie stehen nicht darauf, weil Sie lieber Sekt getrunken als Ihre Post gelesen haben. Gratuliere. … Was wollen Sie Vaitkus sagen?
-> 그리고 당신은 그 명단에 없죠. 우편물 읽는 대신 샴페인을 드셨으니까. 축하해요. …바이트쿠스한테는 뭐라고 할 거예요?
+> 그리고 당신은 그 명단에 없죠. 우편물 읽는 대신 스파클링 와인을 드셨으니까. 축하해요. …바이트쿠스한테는 뭐라고 할 거예요?
 FALK: Die Wahrheit. Den Originalwortlaut von Seite vier. Und ich brauche Ihre Erlaubnis, ihn ihm schriftlich zu geben.
 > 진실이요. 4쪽 원문 그대로요. 그리고 그걸 문서로 줘도 된다는 허락이 필요합니다.
 WINTER: Mündlich, unter vier Augen, ohne Zeugen. Nichts Schriftliches, kein Wortlaut in fremden Akten. Sobald wir auch nur eine Zeile aus Bernstein amtlich herausgeben, verlangt Brückners Ausschuss das ganze Papier.
@@ -273,7 +273,7 @@ VAITKUS: Sie waren gestern bei Sedov? Am Abend, bevor dieser Artikel erscheint? 
 FALK: Für mich nicht. Für Litauen schon. Wer eine Fälschung ankündigt, bevor sie gedruckt ist, hat sie bestellt oder mitgelesen. Und wer auch immer es war, er wartet in diesem Moment auf Ihre Erklärung um vierzehn Uhr.
 > 저한테는 아니죠. 리투아니아한테는 도움이 됩니다. 인쇄되기도 전에 위조를 예고하는 사람은 그걸 주문했거나 미리 읽은 사람입니다. 그리고 그게 누구든, 지금 이 순간 두 시 성명을 기다리고 있을 겁니다.
 VAITKUS: Sie verlangen also, dass ich meinem Minister sage: Ein Deutscher, der gestern bei den Russen Sekt getrunken hat, legt die Hand dafür ins Feuer, dass Berlin nicht mit Moskau verhandelt.
-> 그러니까 장관께 이렇게 말하라는 거군요. 어제 러시아 사람들이랑 샴페인 마신 독일인이, 베를린은 모스크바와 뒷거래하지 않는다고 장담한다고.
+> 그러니까 장관께 이렇게 말하라는 거군요. 어제 러시아 사람들이랑 스파클링 와인 마신 독일인이, 베를린은 모스크바와 뒷거래하지 않는다고 장담한다고.
 FALK: Ich verlange, dass Sie ihm sagen, was in Ihrem eigenen Tresor liegt. Ihre Seite vier. Sie müssen mir nicht glauben. Glauben Sie Ihrem Exemplar.
 > 대사님 금고에 있는 걸 장관께 말씀드리라는 겁니다. 대사님의 4쪽을요. 제 말을 믿으실 필요 없습니다. 대사님 판본을 믿으세요.
 VAITKUS: Eine Frage noch, und ich will eine ehrliche Antwort. Gibt es in Ihren internen Fassungen irgendetwas, das wir nicht kennen? Irgendeine Zeile, die Litauen betrifft?
@@ -303,19 +303,19 @@ FALK: Ich habe ihm eine Verbalnote bis Montag versprochen. Schriftlich. Genau da
 JAN: Dann hast du ein Wochenende, um sie umzustimmen. Oder um mal wieder an ihr vorbei ins Kanzleramt zu gehen.
 > 그럼 주말 동안 마음을 돌려놓으시든가, 아니면 또 사무차관님을 건너뛰고 총리실로 가시든가요.
 FALK: Erst rufe ich meinen Vater an. Das schiebe ich seit gestern vor mir her. … Papa? Ich bin's.
-> 먼저 아버지한테 전화할게. 어제부터 미뤄 온 거라. …아빠? 나야.
+> 먼저 아버지한테 전화할게. 어제부터 미뤄 온 거라. …아버지? 저예요.
 GEORG: Konstantin. Ich habe die Zeitung gelesen. Ihr habt ja eine schöne Woche.
 > 콘스탄틴. 신문 봤다. 너희 한 주 참 요란하구나.
 FALK: Du hast gestern um halb elf Elisabeth angerufen. Du wolltest wissen, ob der junge Sedov nach dir gefragt hat. Mittags kanntest du den Namen noch nicht.
-> 어제 열 시 반에 엘리자베트한테 전화했지. 젊은 세도프가 아빠 안부를 묻더냐고. 낮엔 그 이름 모른다고 했잖아.
+> 어제 열 시 반에 엘리자베트한테 전화하셨죠. 젊은 세도프가 아버지 안부를 묻더냐고요. 낮엔 그 이름 모른다고 하셨잖아요.
 GEORG: Mittags habe ich mich nicht erinnert, abends schon. Es gab einmal einen Jungen am Herder-Institut, der Sedov hieß. Das ist fast vierzig Jahre her.
 > 낮엔 기억이 안 났고 저녁엔 났다. 예전에 헤르더 연구소에 세도프라는 젊은 애가 하나 있었지. 거의 40년 전 일이야.
 FALK: Und woher wusstest du, dass ich in der Botschaft war? Nicht einmal Elisabeth wusste es.
-> 그럼 내가 대사관에 간 건 어떻게 알았어? 엘리자베트도 몰랐는데.
+> 그럼 제가 대사관에 간 건 어떻게 아셨어요? 엘리자베트도 몰랐는데요.
 GEORG: Ich kenne dich, Konstantin. Wenn dich jemand reizt, gehst du hin. Das hast du von mir. … Lass die alten Geschichten ruhen. Sie tun niemandem gut.
 > 너를 아니까, 콘스탄틴. 누가 건드리면 넌 가. 그건 날 닮았지. …옛날 일은 그냥 묻어 둬라. 아무한테도 좋을 게 없어.
 FALK: Welche alten Geschichten, Papa?
-> 무슨 옛날 일, 아빠?
+> 무슨 옛날 일이요, 아버지?
 GEORG: Gute Nacht, Konstantin. Grüß Elisabeth von mir.
 > 잘 자라, 콘스탄틴. 엘리자베트한테 안부 전하고.
 JAN: Er hat aufgelegt?

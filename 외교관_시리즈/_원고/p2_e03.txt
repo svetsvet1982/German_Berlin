@@ -17,7 +17,7 @@
 @note ※ 표현 초점: Beschuldigter(피의자), Einstellung des Verfahrens(수사 종결), Lesezugriff(열람 권한), dilatorischer Formelkompromiss(결정을 미루는 형식적 타협), konstruktive Mehrdeutigkeit(건설적 모호성), im Lichte(~에 비추어), Prüfvorbehalt(검토 유보), Rückfallposition(후퇴 가능선), sinngemäß(취지상), Ventil(밸브), Bremsklotz(바퀴 고임목). 접속법 II: «Eine Jahreszahl hätte Vilnius in der ersten Minute gestrichen.» 접속법 I 간접화법: «Sie hätten ihm versichert, es gebe keine Zeile über Litauen, die Litauen nicht kenne.» / «Ich habe gesagt, ich sei an jenem Abend nicht in Pankow gewesen.»
 @history 빈 회의와 탈레랑 (1814–1815) — 나폴레옹이 물러난 뒤 유럽 질서를 다시 짜기 위해 1814년 9월부터 1815년 6월까지 빈에서 회의가 열렸습니다. 패전국 프랑스의 대표 탈레랑은 처음엔 오스트리아·영국·러시아·프로이센 4대국의 논의에서 밀려나 있었지만, «동맹국? 누구에 맞선 동맹입니까?»라고 되물으며 «정통성»과 «공법(droit public)»을 내세워 협상 테이블에 들어갔습니다. 1814년 10월 그는 회의 개막을 미루는 성명에 «공법의 원칙에 따라»라는 구절을 넣자고 고집했고, 프로이센 측이 «공법이 여기서 무슨 상관이냐»고 하자 «그 덕에 당신들이 여기 있는 것»이라고 받아쳤다고 전해집니다. 작센·폴란드 문제로 강대국이 갈라지자 1815년 1월 3일 오스트리아·영국과 비밀 동맹을 맺어 프랑스를 다시 강대국 반열에 올렸습니다. 그 결과 작센은 영토의 절반 넘게 프로이센에 넘겼지만 라이프치히는 지켰고, 폴란드는 다시 나뉘어 중심부가 러시아 차르의 «폴란드 왕국»이 되었습니다. 최종 의정서는 워털루 전투 아흐레 전인 1815년 6월 9일에 서명되었습니다.
 @history 탈레랑이라는 인물 — 샤를모리스 드 탈레랑페리고르(1754–1838)는 구체제의 주교로 시작해 혁명정부, 총재정부, 나폴레옹, 복고 왕정, 7월 왕정까지 다섯 정권을 섬겼습니다. «배신은 날짜의 문제다», «말은 생각을 감추라고 인간에게 주어졌다» 같은 말이 그의 것으로 전해집니다. 1809년 나폴레옹은 그를 «비단 양말 속의 똥»이라고 욕했는데, 탈레랑은 황제가 나간 뒤 «저렇게 위대한 분이 저렇게 교양이 없다니 유감»이라고만 했다고 합니다. «회의는 춤추지만 나아가지 않는다»는 빈 회의의 무도회를 비꼰 리뉴 공의 말입니다.
-@preview 2부 4화 — «Die Hand im Spiel»(판 위의 손) — 리투아니아와 폴란드의 유보 기한인 금요일 아침, Mira가 팔크를 조용한 곳으로 부른다. BND가 Sedov의 통신에서 «Kranich»라는 이름을 감청했다는 것이다. Mira는 거래를 제안한다. Sedov에게 역정보를 흘리는 이중간첩이 되어 주면 파일을 묻어 주겠다고. 협박 기한을 사흘 앞두고 팔크는 수락한다.
+@preview 2부 4화 — «Die Hand im Spiel»(판 위의 손) — 리투아니아와 폴란드의 유보 기한인 금요일 아침, Mira가 팔크를 조용한 곳으로 부른다. BND가 Sedov의 통신에서 «Kranich»라는 이름을 감청했다는 것이다. Mira는 거래를 제안한다. Sedov에게 역정보를 흘리는 이중간첩이 되어 주면 파일을 묻어 주겠다고. 협박 기한을 이틀 앞두고 팔크는 수락한다.
 
 == 도입 — MONTAG, BESCHULDIGTER
 FALK: Steig ein. Du warst vier Stunden da drin. Frau Lindner hat mir nur geschrieben: «Kein Haftbefehl. Den Rest erzählt er Ihnen selbst.»
@@ -98,7 +98,7 @@ ELISABETH: Dein Beruf war bisher, Sätze zu schreiben, die genau eine Bedeutung 
 > 지금까지 당신 직업은 뜻이 딱 하나인 문장을 쓰는 거였어. 그걸 자랑스러워했고. «조약은 시가 아니다», 언젠가 얀한테 그랬잖아.
 FALK: Talleyrand hat gesagt, die Sprache sei dem Menschen gegeben, um seine Gedanken zu verbergen.
 > 탈레랑은 말이 인간에게 주어진 건 생각을 감추기 위해서라고 했지.
-ELISABETH: Talleyrand hat fünf Regimen gedient und keins davon ausgelassen, als es ans Verraten ging. Seit wann ist er dein Vorbild?
+ELISABETH: Talleyrand hat fünf Regimes gedient und keins davon ausgelassen, als es ans Verraten ging. Seit wann ist er dein Vorbild?
 > 탈레랑은 다섯 정권을 섬겼고, 배신할 때는 하나도 빼놓지 않았어. 언제부터 그 사람이 당신 본보기야?
 FALK: Seit Freitag. … Lassen wir das. Hast du jemanden in der Landeskirche erreicht?
 > 금요일부터. …그만하자. 주 교회에 연락되는 사람 있었어?
@@ -138,8 +138,8 @@ JAN: Wann hat sie das gesagt?
 > 언제 그랬는데요?
 FALK: Am Wochenende.
 > 주말에.
-JAN: Frankreich hat seinen Prüfvorbehalt letzten Mittwoch aufgehoben, wegen des Briefes aus dem Kanzleramt. Seitdem hat Paris kein Wort mehr zum Zeitplan gesagt. Ich lese die Drahtberichte, auch ohne Bernstein. … Ich zähle wieder, Konstantin. Ich sage dir nur nicht mehr, bei welcher Zahl ich bin.
-> 프랑스는 지난 수요일에 총리실 서한 때문에 검토 유보를 풀었어요. 그 뒤로 파리는 일정에 대해 한마디도 안 했고요. 베른슈타인 권한이 없어도 전문은 읽거든요. …저 다시 세고 있어요, 콘스탄틴. 몇 번째인지만 이제 말 안 할 뿐이에요.
+JAN: Frankreich hat seinen Prüfvorbehalt letzten Mittwoch aufgehoben, wegen des Briefes aus dem Kanzleramt. Seitdem hat Paris kein Wort mehr zum Zeitplan gesagt. Ich lese die Drahtberichte, auch ohne Bernstein. … Ich zähle immer noch, Konstantin. Und ich sage dir immer noch nicht, bei welcher Zahl ich bin.
+> 프랑스는 지난 수요일에 총리실 서한 때문에 검토 유보를 풀었어요. 그 뒤로 파리는 일정에 대해 한마디도 안 했고요. 베른슈타인 권한이 없어도 전문은 읽거든요. …저 아직도 세고 있어요, 콘스탄틴. 몇 번째인지는 여전히 말 안 할 거고요.
 FALK: Dann zähl. Aber der Satz geht um zwölf raus, mit oder ohne deinen Segen.
 > 그럼 세. 그래도 그 문장은 열두 시에 나가. 네가 축복해 주든 말든.
 JAN: Er geht um zwölf raus, wenn Winter zeichnet. Und sie wird ihn lieben. Das ist es, was mir am meisten Angst macht.
@@ -147,7 +147,7 @@ JAN: Er geht um zwölf raus, wenn Winter zeichnet. Und sie wird ihn lieben. Das 
 WINTER: Elf Uhr vierzig, Herr Falk. Zwanzig Minuten vor dem Versand bringen Sie mir einen neuen Halbsatz. Früher kamen Sie mit so etwas am Vortag.
 > 열한 시 사십 분이에요, 팔크 씨. 발송 20분 전에 새 반 문장을 들고 오시는군요. 예전엔 이런 건 전날 가져오셨는데.
 FALK: Früher war der Text fertig, bevor ich ihn Ihnen gebracht habe, Frau Staatssekretärin. Diesmal wollte ich bis zuletzt sicher sein.
-> 예전엔 가져오기 전에 문안이 다 끝나 있었죠, 차관님. 이번엔 끝까지 확신하고 싶었습니다.
+> 예전엔 가져오기 전에 문안이 다 끝나 있었죠, 사무차관님. 이번엔 끝까지 확신하고 싶었습니다.
 WINTER: «Im Lichte einer gemeinsamen Lagebewertung.» … Wissen Sie, woran mich das erinnert? An Wien, Oktober 1814. Talleyrand bestand darauf, dass in eine harmlose Erklärung der Großmächte ein paar Worte kamen: «conformément aux principes du droit public». Gemäß den Grundsätzen des öffentlichen Rechts.
 > «공동 정세 평가에 비추어.» …이게 뭘 떠올리게 하는지 아세요? 1814년 10월 빈이요. 탈레랑은 강대국들의 무해한 성명에 몇 단어를 꼭 넣으라고 고집했죠. «공법의 원칙에 따라.»
 FALK: Und die Preußen fragten, was das öffentliche Recht hier zu suchen habe.
@@ -155,7 +155,7 @@ FALK: Und die Preußen fragten, was das öffentliche Recht hier zu suchen habe.
 WINTER: Und Talleyrand antwortete: «Il fait que vous y êtes.» Es sorgt dafür, dass Sie hier sitzen. Niemand konnte gegen das Recht stimmen, und niemand wusste, was es kostet. Mit diesen paar Worten saß das besiegte Frankreich plötzlich mit am Tisch der Sieger. Sie haben bei mir gelernt, Herr Falk.
 > 그러자 탈레랑이 답했죠. «그 덕에 당신들이 여기 있는 겁니다.» 아무도 법에 반대표를 던질 순 없었고, 그게 얼마짜리인지 아는 사람도 없었어요. 그 몇 마디로 패전국 프랑스가 갑자기 승전국 테이블에 앉았죠. 저한테 잘 배우셨네요, 팔크 씨.
 FALK: Das habe ich nicht von Ihnen gelernt. Paris wünscht sich Spielraum beim Zeitplan, und ohne Paris gibt es im Juli keine Unterschrift.
-> 차관님께 배운 건 아닙니다. 파리가 일정에 여지를 원합니다. 파리 없이는 7월 서명도 없고요.
+> 사무차관님께 배운 건 아닙니다. 파리가 일정에 여지를 원합니다. 파리 없이는 7월 서명도 없고요.
 WINTER: Madame Duval hat Sie darum gebeten?
 > 뒤발 국장이 그렇게 부탁했어요?
 FALK: Sinngemäß.
@@ -193,7 +193,7 @@ BARANAUSKAS: Dann fange ich an, denn die Brigade steht bei uns. Herr Falk, Vilni
 FALK: Das Licht ist die Lage, Herr Botschafter. Und die bewerten wir gemeinsam, so wie wir die Brigade gemeinsam planen. Der Satz beginnt mit «ab 2028». Das ist die Hauptsache, und sie steht vorn.
 > 불은 정세입니다, 대사님. 그리고 그건 우리가 함께 평가합니다. 여단을 함께 계획하듯이요. 그 문장은 «2028년부터»로 시작합니다. 그게 핵심이고, 맨 앞에 있습니다.
 BARANAUSKAS: In meinem Land haben wir gelernt, dass die Hauptsache oft vorn steht und die Wahrheit hinten. «Ab 2028» ist ein Datum. «Im Lichte» ist ein Ventil. Wenn ein einziger Partner sagt, die Lage sei noch nicht bewertet, bleibt die Brigade in Munster.
-> 저희 나라에선 핵심은 대개 앞에 있고 진실은 뒤에 있다는 걸 배웠습니다. «2028년부터»는 날짜고, «비추어»는 밸브죠. 파트너 하나가 정세 평가가 아직 안 끝났다고만 하면 여단은 뮌스터에 머뭅니다.
+> 저희 나라에선 핵심은 대개 앞에 있고 진실은 뒤에 있다는 걸 배웠습니다. «2028년부터»는 날짜고, «비추어»는 밸브죠. 파트너 하나가 정세 평가가 아직 안 끝났다고만 하면 여단은 문스터에 머뭅니다.
 NOWAK: Herr Falk, ich habe den Satz am Dienstag gelesen und danach noch einmal Ihre Seite elf. Die Fußnote, die es nach Ihrer Auskunft in Warschau gar nicht mehr gab. «Zeitliche Staffelung bis 2029 vertretbar.» Ihr neuer Satz ist diese Fußnote, nur besser angezogen.
 > 팔크 대표, 화요일에 그 문장을 읽고 나서 당신네 11쪽을 다시 봤습니다. 바르샤바에선 이미 폐기됐다고 하셨던 그 각주요. «2029년까지 단계적 시행 수용 가능.» 당신의 새 문장은 그 각주예요. 옷만 더 잘 차려입었을 뿐.
 FALK: Diese Fußnote hat mit dem Satz nichts zu tun, Herr Vizeminister. Hier steht kein 2029. Hier steht 2028.
@@ -273,7 +273,7 @@ CLAIRE: Und Talleyrand sagte, kaum war der Kaiser aus dem Zimmer: «Schade, dass
 FALK: Niemand. Aber ich brauche etwas von dir. In Berlin glaubt man, Paris habe um diesen Satz gebeten. Sinngemäß.
 > 아무도. 그런데 너한테 부탁할 게 있어. 베를린에선 파리가 이 문장을 부탁한 걸로 알고 있어. 취지상.
 CLAIRE: «Man» glaubt das. Wer ist «man»?
-> 베를린에선 그렇게 안다고. 누가?
+> «베를린에선» 그렇게 안다라. 그 «베를린»이 누군데?
 FALK: Winter. Jan. Meine Frau.
 > 빈터. 얀. 내 아내.
 CLAIRE: Deine Frau. Mon Dieu, Konstantin. Du benutzt meinen Namen für eine Lüge, von der ich nichts weiß, erzählst sie sogar Elisabeth, und jetzt soll ich sie nachträglich unterschreiben.

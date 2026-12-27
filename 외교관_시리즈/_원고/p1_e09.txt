@@ -17,7 +17,7 @@
 @history 슈타지의 비공식 협력자(IM) 체계 — 동독 국가보안부(슈타지)는 정규 직원 외에 «비공식 협력자(Inoffizielle Mitarbeiter, IM)»를 두었고, 1989년에는 그 수가 약 18만 9천 명에 이르렀습니다. 이들은 대부분 금고를 터는 첩보원이 아니라 동료, 이웃, 친구, 가족에 관해 보고하는 평범한 사람들이었습니다. 슈타지는 IM을 여러 범주로 나누었고, 본인이 협력자인 줄도 모른 채 정보를 «빨려» 나간(abgeschöpft) 접촉 인물도 따로 기록했습니다. 1991년 12월 슈타지 문서법이 제정되어 1992년 1월부터 당사자가 자기 파일을 열람할 수 있게 되자, 많은 사람이 가까운 이가 자기를 보고했다는 사실을 알게 되었습니다. 슈타지 문서는 2021년 6월부터 연방기록원(Bundesarchiv)이 관리합니다.
 @history 로젠홀츠 파일 (Rosenholz) — 슈타지의 대외 정보 조직인 정보총국(HV A)의 카드 색인을 마이크로필름으로 찍은 자료로, 1989~1990년 혼란기에 경위가 분명치 않은 방식으로 미국 CIA의 손에 들어갔습니다. 색인은 실명이 적힌 인물 카드(F16)와 위장명·등록번호가 적힌 사건 카드(F22) 등으로 나뉘어 있어서, 여러 카드를 맞춰 보아야 비로소 한 사람의 정체가 드러났습니다. 미국은 2000년부터 2003년까지 이 자료를 381장의 CD-ROM에 담아 독일에 돌려주었고, 이를 통해 서독에서 HV A를 위해 일한 사람들(1988년 무렵 약 1,500명으로 추정)의 정체가 상당수 밝혀졌습니다. 다만 카드에 이름이 있다고 해서 모두 첩자였던 것은 아니어서, 한 사람 한 사람을 따로 검증해야 했습니다.
 @history 외무부 구관 — 베를린 베르더셔 마르크트의 외무부 구관은 1930년대에 제국은행 증축 건물로 지어졌고, 동독 시절인 1959년부터 1989년까지 사회주의통일당(SED) 중앙위원회가 쓰던 건물입니다. 통일 뒤 수리를 거쳐 1999년부터 외무부 청사의 일부가 되었습니다.
-@preview 1부 10화 — «Kabel und Lügen»(케이블과 거짓말) — 케이블을 끊은 그림자 선단 유조선 «Marisol»을 추적한다. 미국 대사관의 Hale은 위성 사진을 갖고 있지만, 독일이 미국 무기를 사겠다고 약속해야 넘기겠다고 한다. 베를린 공수작전과 쿠바 위기를 들먹이며, 양쪽 모두 거짓말을 섞어 흥정한다.
+@preview 1부 10화 — «Kabel und Lügen»(케이블과 거짓말) — 케이블 위를 지나간 그림자 선단 유조선 «Marisol»을 추적한다. 미국 대사관의 Hale은 위성 사진을 갖고 있지만, 독일이 미국 무기를 사겠다고 약속해야 넘기겠다고 한다. 베를린 공수작전과 쿠바 위기를 들먹이며, 양쪽 모두 거짓말을 섞어 흥정한다.
 
 == 도입 — DER SCHLÜSSELBUND
 FALK: Ich habe Schönfeld zurückgerufen, während du den Wagen geholt hast. Fahr nicht über die Autobahn, nimm die Landstraße. Ich brauche zwanzig Minuten, in denen niemand anruft.
@@ -48,7 +48,7 @@ FALK: Mit deinem Kennwort, aber ohne deinen Token. Das passt nicht zusammen, und
 > 네 비밀번호로, 그런데 네 토큰 없이. 그게 앞뒤가 안 맞아. 바로 거기에 우리 유일한 기회가 있어.
 JAN: Schönfeld wird sagen, ich hätte den Token dabeigehabt, weil ich selbst dort war.
 > 쇤펠트 박사는 제가 직접 거기 있었으니까 토큰도 갖고 있었던 거라고 하겠죠.
-FALK: Sie hat eben am Telefon nicht von einer Befragung gesprochen, Jan, sondern von Festnahme. Die Bundesanwaltschaft prüft Paragraf neunundneunzig.
+FALK: Sie hat eben am Telefon nicht von einer Befragung gesprochen, Jan, sondern von einer Festnahme. Die Bundesanwaltschaft prüft Paragraf neunundneunzig.
 > 방금 통화에서 조사 얘기를 한 게 아니야, 얀. 체포 얘기를 했어. 연방검찰이 형법 99조를 검토하고 있대.
 JAN: Neunundneunzig? Geheimdienstliche Agententätigkeit? Das ist kein Leck mehr, das ist Spionage.
 > 99조요? 정보기관 공작원 활동이요? 그건 이제 유출이 아니라 간첩죄잖아요.
@@ -250,8 +250,8 @@ JAN: … Das ist nicht wahr.
 > …그건 사실이 아니잖아요.
 FALK: Ich weiß.
 > 알아.
-JAN: Du hast gestern gesagt, das mit dem Akku sei meine letzte Lüge gewesen.
-> 어제 배터리 건이 제 마지막 거짓말이라고 했잖아요.
+JAN: Du hast vorgestern gesagt, das mit dem Akku sei meine letzte Lüge gewesen.
+> 그저께 배터리 건이 제 마지막 거짓말이라고 했잖아요.
 FALK: Diese ist nicht deine, Jan. Sie ist meine. Du musst sie nur nicht kaputtmachen.
 > 이건 네 거짓말이 아니야, 얀. 내 거짓말이지. 넌 그걸 깨뜨리지만 않으면 돼.
 MIRA: Herr Ostrowski, bitte. Herr Falk, Sie warten diesmal draußen. Sie haben mir heute schon genug geschrieben.

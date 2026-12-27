@@ -3,7 +3,7 @@
 @title Der Bluff
 @title_ko 허세
 @tagline 허세 · 연기 감지기 속의 귀, 현관에서 올린 연극, 그리고 빈 19구의 아파트
-@info 대사 150턴 · 난이도 B2–C1 · 배경: 2027년 6월 18일 금요일 새벽부터 밤까지, 판코우 팔크의 집 앞 모퉁이, 그로서 슈테른의 비스마르크 기념상, 빌헬름슈트라세 77번지(옛 제국 총리 관저 터), 베스트하펜 운하 옆 텃밭 Parzelle 41
+@info 대사 150턴 · 난이도 B2–C1 · 배경: 2027년 6월 18일 금요일 새벽부터 밤까지, 판코우 팔크의 집 앞 모퉁이, 그로서 슈테른의 비스마르크 기념상, 빌헬름 거리 77번지(옛 제국 총리 관저 터), 베스트하펜 운하 옆 텃밭 Parzelle 41
 @cast FALK | 외무부 유럽안보 특별대표, 직무 정지 중 (44)
 @cast ELISABETH | 팔크의 아내 · 베를린 행정법원 판사 (42)
 @cast KOCH | Sabine Koch · 외무부 정보보안 담당관
@@ -16,7 +16,7 @@
 @note ※ 호칭: 팔크와 Elisabeth, Anna는 du를 씁니다. Koch, Hollerbach, Sedov, Lehnert와는 Sie를 씁니다(한국어는 격식체). Hollerbach는 오스트리아 표현(Grüß Gott, Na geh, Schmäh, Kassabuch)을 쓰고, Sedov는 전화를 받으며 러시아어 «Da»(네), «Ponjal»(알겠습니다)를 짧게 말합니다.
 @note ※ 표현 초점: Rauchmelder(연기 감지기), Wanze(도청기), bluffen / der Bluff(허세를 부리다), Kassabuch(장부, 오스트리아어), Einschränkung(단서·제한), quitt sein(비기다), Notausgang(비상구), Konsultationen(협의, 외교적 «소환»의 완곡어), der ehrliche Makler(정직한 중개인), Provision(수수료), keine Bedenken haben(이의가 없다), Befangenheit anzeigen(기피 사유를 신고하다). 접속법 II: «Bismarck hätte Sie beneidet.» 간접화법(접속법 I): «Er schreibt, seine Mandantin habe keinerlei Bedenken gegen die Mitwirkung der Richterin Falk.»
 @history «전쟁이 눈앞에?» 위기 (Krieg-in-Sicht-Krise, 1875) — 1871년 패전 뒤 프랑스가 예상보다 빨리 군대를 재건하고 1875년 3월 군 간부 증강법을 통과시키자, 1875년 4월 베를린 신문 «Die Post»에 «Ist der Krieg in Sicht?»(전쟁이 눈앞에 와 있는가?)라는 제목의 기사가 실렸습니다. 비스마르크가 직접 쓰지는 않았지만 정부 쪽 언론 공작으로 여겨졌고, 예방 전쟁을 암시해 파리를 겁주려는 허세였습니다. 그러나 프랑스 외무장관 드카즈는 런던과 상트페테르부르크에 도움을 청했고, 5월 차르 알렉산드르 2세와 외무장관 고르차코프가 베를린을 찾았으며 영국도 압력을 넣었습니다. 비스마르크는 전쟁 의도가 없다고 해명해야 했고, 고르차코프가 «Maintenant la paix est assurée»(이제 평화는 확보되었다)라고 공치사했다는 이야기에 평생 분노했습니다. 상대가 제3자에게 전화할 수 있으면 허세는 무너진다는 교훈을 남긴 사건입니다.
-@history 베를린 회의와 «정직한 중개인» (1878) — 러시아는 1878년 3월 산스테파노 조약으로 오스만 제국에게서 «대불가리아»를 얻어 냈지만, 영국과 오스트리아가 반발했습니다. 비스마르크는 1878년 2월 19일 제국의회 연설에서 자신의 역할을 «거래를 진짜로 성사시키려는 정직한 중개인(ehrlicher Makler)»이라고 표현했고, 6월 13일부터 7월 13일까지 빌헬름슈트라세 77번지 제국 총리 관저에서 베를린 회의를 주재했습니다. 대불가리아는 세 조각으로 나뉘었고, 러시아에서는 베를린에 배신당했다는 원망이 커졌으며, 1879년 독일은 오스트리아와 양국 동맹을 맺었습니다. 그보다 앞선 1877년 6월 비스마르크는 바트 키싱겐에서 구술한 문서(«Kissinger Diktat»)에, 프랑스를 뺀 모든 열강이 독일을 필요로 하는 «정치적 전체 상황»을 목표로 적었습니다. 관저 자리에는 지금 1980년대 아파트와 안내판이 서 있습니다.
+@history 베를린 회의와 «정직한 중개인» (1878) — 러시아는 1878년 3월 산스테파노 조약으로 오스만 제국에게서 «대불가리아»를 얻어 냈지만, 영국과 오스트리아가 반발했습니다. 비스마르크는 1878년 2월 19일 제국의회 연설에서 자신의 역할을 «거래를 진짜로 성사시키려는 정직한 중개인(ehrlicher Makler)»이라고 표현했고, 6월 13일부터 7월 13일까지 빌헬름 거리 77번지 제국 총리 관저에서 베를린 회의를 주재했습니다. 대불가리아는 세 조각으로 나뉘었고, 러시아에서는 베를린에 배신당했다는 원망이 커졌으며, 1879년 독일은 오스트리아와 양국 동맹을 맺었습니다. 그보다 앞선 1877년 6월 비스마르크는 바트 키싱겐에서 구술한 문서(«Kissinger Diktat»)에, 프랑스를 뺀 모든 열강이 독일을 필요로 하는 «정치적 전체 상황»을 목표로 적었습니다. 관저 자리에는 지금 1980년대 아파트와 안내판이 서 있습니다.
 @preview 4부 7화 — «Greve fällt»(그레베의 몰락) — 6월 22일 화요일 새벽 여섯 시, Anna의 기사가 나간다. 리마솔의 같은 돈이 라보에의 집과 로스토크의 «아카데믹 소린» 대리점으로 흘러갔다는 보도에 Greve는 무너지기 직전이다. 궁지에 몰린 Greve는 Elisabeth가 맡았던 재판을 볼모로 팔크를 협박하고, 팔크는 그 대화를 녹음한다.
 
 == 도입 — SECHS UHR VIERZIG, PANKOW
@@ -38,8 +38,8 @@ ELISABETH: Dann wusste am Mittwochabend jemand, dass du nach Warschau fliegst. D
 > 그럼 수요일 저녁에 당신이 바르샤바 간다는 걸 누가 알았던 거네. 당신 현관에서 구두 닦으면서 말했잖아. «여섯 시 비행기 탈게.»
 FALK: Und gestern Abend hat Sedov mich gebeten, Warschau zu grüßen. Ich hatte die Passagierlisten im Verdacht. Es waren meine eigenen Schuhe.
 > 그리고 어젯밤 세도프가 바르샤바에 안부 전하라고 했지. 난 탑승자 명단을 의심했는데. 내 구두였네.
-KOCH: Die Küche hört er auch, schwächer, durch die dünne Wand zum Arbeitszimmer. Herr Falk, ich nehme das Ding heute noch ab und bringe es zum Verfassungsschutz.
-> 부엌 소리도 들려요. 서재 쪽 얇은 벽을 통해서 좀 약하게요. 팔크 씨, 이건 오늘 떼어서 헌법수호청에 가져가겠습니다.
+KOCH: Die Küche hört er auch, schwächer, durch die offene Küchentür. Herr Falk, ich nehme das Ding heute noch ab und bringe es zum Verfassungsschutz.
+> 부엌 소리도 들려요. 열린 부엌문으로 좀 약하게요. 팔크 씨, 이건 오늘 떼어서 헌법수호청에 가져가겠습니다.
 FALK: Bitte nicht. Ich brauche es noch, mindestens bis heute Abend.
 > 제발 그러지 마세요. 아직 필요합니다. 적어도 오늘 저녁까지는.
 KOCH: Sie wollen eine Wanze behalten, die Ihr Haus seit April abhört?
@@ -122,8 +122,8 @@ FALK: Es ist die Sprache, in der Sie mir in Wien Eleni angeboten haben. Sie ist 
 > 빈에서 엘레니를 두고 저한테 쓰신 말투죠. 그 사람, 2주 반째 파포스에서 «휴가» 중이잖아요. 오늘 집에 보내 주고, 전화기 돌려주고, 케슬러 씨한테 갈 익명 편지는 영영 쓰지 마세요.
 HOLLERBACH: Und dafür sagen Sie Sedov, dass die Seite nicht von mir kommt.
 > 그 대가로 세도프한테 그 페이지가 저한테서 나온 게 아니라고 말해 주시고요.
-FALK: Wörtlich. Und wenn die Dame bis achtzehn Uhr Frau Kessler nicht selbst angerufen hat, von ihrem eigenen Telefon, aus ihrer eigenen Küche, dann sage ich ihm ab morgen gar nichts mehr über Sie.
-> 글자 그대로요. 그리고 그분이 저녁 여섯 시까지 케슬러 씨한테 직접 전화하지 않으면, 자기 전화로, 자기 부엌에서요, 내일부턴 마기스터 씨에 관해 세도프한테 아무 말도 안 하겠습니다.
+FALK: Wörtlich. Und wenn die Dame bis achtzehn Uhr Frau Kessler nicht selbst angerufen hat, von ihrem eigenen Telefon, aus ihrer eigenen Küche, dann sage ich ihm ab morgen kein Wort mehr zu Ihren Gunsten.
+> 글자 그대로요. 그리고 그분이 저녁 여섯 시까지 케슬러 씨한테 직접 전화하지 않으면, 자기 전화로, 자기 부엌에서요, 내일부턴 세도프한테 마기스터 씨 편을 들어 줄 말은 한 마디도 안 하겠습니다.
 HOLLERBACH: … Ein Wagen bringt sie mittags nach Nikosia. Ich hätte sie ohnehin nächste Woche heimgeschickt; der Urlaub ist ein bisserl teuer geworden.
 > …정오에 차로 니코시아에 모셔다 드리죠. 어차피 다음 주엔 집에 보낼 생각이었어요. 휴가비가 좀 비싸져서요.
 FALK: Noch eins. Wenn Sedov Sie heute anruft, was sagen Sie ihm?
@@ -241,7 +241,7 @@ SEDOV: Und das wären Sie? Der Mann mit der Kopie?
 FALK: Der Mann, der weiß, was auf der Kopie nicht stimmt. Aber darüber reden wir nicht hier, unter einem Kanzler aus Bronze.
 > 그 사본에서 뭐가 틀렸는지 아는 사람이죠. 하지만 그 얘긴 여기서, 청동 재상 밑에서 할 얘기가 아닙니다.
 SEDOV: Wilhelmstraße 77, siebzehn Uhr. Dort hat er 1878 den Makler gespielt. Und kommen Sie ohne Rauchmelder.
-> 빌헬름슈트라세 77번지, 오후 다섯 시. 1878년에 저 사람이 중개인 노릇을 한 곳이죠. 그리고 연기 감지기는 두고 오십시오.
+> 빌헬름 거리 77번지, 오후 다섯 시. 1878년에 저 사람이 중개인 노릇을 한 곳이죠. 그리고 연기 감지기는 두고 오십시오.
 FALK: Ich komme mit einem Telefon, das ich vorher ausschalte. Mehr Ehrlichkeit kann ich heute nicht anbieten.
 > 미리 꺼 둔 전화기 하나만 들고 가죠. 오늘 제가 드릴 수 있는 정직함은 그게 전부입니다.
 
@@ -295,7 +295,7 @@ SEDOV: Sie verteilen seit einer Woche Dinge, die Ihnen nicht gehören: Geständn
 
 == 마무리 — PARZELLE 41, EINUNDZWANZIG UHR
 LEHNERT: Sie riechen nach Wilhelmstraße und nach Erfolg, Herr Falk. Beides macht mich nervös. Die Kanzlerin hat Ihren Brief heute um acht Uhr zehn gelesen.
-> 빌헬름슈트라세 냄새하고 성공 냄새가 나는군요, 팔크 씨. 둘 다 저를 불안하게 합니다. 총리께서 오늘 아침 여덟 시 10분에 당신 편지를 읽으셨습니다.
+> 빌헬름 거리 냄새하고 성공 냄새가 나는군요, 팔크 씨. 둘 다 저를 불안하게 합니다. 총리께서 오늘 아침 여덟 시 10분에 당신 편지를 읽으셨습니다.
 FALK: Und?
 > 그래서요?
 LEHNERT: Sie hat gefragt, ob Sie ihn auch ohne den Jungen geschrieben hätten. Ich habe gesagt: im März versprochen, heute geschrieben, dazwischen lag nur der Junge. Sie hat ihn behalten; bei ihr ist das mehr als ein Ja.
@@ -316,7 +316,7 @@ ANNA: Konstantin? Eleni hat angerufen, um siebzehn Uhr vierzig, von ihrem eigene
 > 콘스탄틴? 엘레니가 전화했어. 다섯 시 40분에, 자기 전화로, 니코시아 자기 부엌에서. 돈은 한 푼도 안 받았대. 그리고 누가 반대로 우기기 전에 내가 그걸 적어 두길 바란대.
 FALK: Dann hat ein Mann in Wien heute sein Wort gehalten. Geht es ihr gut?
 > 그럼 빈의 어떤 사람이 오늘 약속을 지켰네. 그 사람 괜찮아?
-ANNA: Sie hat geweint und gelacht und dreimal gefragt, ob ich wirklich die Journalistin aus Berlin bin. Und noch etwas: Greves Anwalt hat geantwortet. Auf keine meiner Fragen, er stellt nur selbst eine: ob der «Depesche» bekannt sei, an welcher Kammer des Verwaltungsgerichts Frau Dr. Falk sitzt.
+ANNA: Sie hat geweint und gelacht und dreimal gefragt, ob ich wirklich die Journalistin aus Berlin bin. Und noch etwas: Greves Anwalt hat geantwortet. Auf keine meiner Fragen, er stellt nur selbst eine: ob der «Depesche» bekannt sei, welcher Kammer des Verwaltungsgerichts Frau Dr. Falk angehört.
 > 울다가 웃다가, 내가 정말 베를린 기자가 맞느냐고 세 번이나 물었어. 그리고 하나 더. 그레베 변호사가 답을 보냈어. 내 질문엔 하나도 답 안 하고 자기가 하나 묻더라. 팔크 박사님이 행정법원 어느 재판부에 계신지 «데페셰»가 알고 있느냐고.
 FALK: Elisabeth hat heute Mittag ihre Befangenheit angezeigt. Greve zielt auf etwas, das sie ihm schon nicht mehr geben kann. Bleibt es bei Dienstag, sechs Uhr?
 > 엘리자베트는 오늘 낮에 기피 사유를 신고했어. 그레베는 그 사람이 이미 줄 수 없는 걸 노리고 있는 거야. 화요일 여섯 시, 그대로지?

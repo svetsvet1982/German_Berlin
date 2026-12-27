@@ -3,7 +3,7 @@
 @title Die Staatssekretärin
 @title_ko 사무차관
 @tagline 사무차관 · 차량 요청서 한 장, 빌헬름 거리 76번지의 모래밭, 그리고 연장되지 못한 조약
-@info 대사 150턴 · 난이도 B2–C1 · 배경: 2027년 4월 초, 여섯째 주 화요일 하루. 아침 일곱 시 사십 분 팔크 사무실, 여덟 시 구관 사무차관실, 빌헬름 거리 76번지(옛 외무부 터), 오전 팔크 사무실과 총리실 전화, 저녁 여섯 시 다시 사무차관실, 밤 판코우 집
+@info 대사 150턴 · 난이도 B2–C1 · 배경: 2027년 4월 6일 화요일 하루. 아침 일곱 시 사십 분 팔크 사무실, 여덟 시 구관 사무차관실, 빌헬름 거리 76번지(옛 외무부 터), 오전 팔크 사무실과 총리실 전화, 저녁 여섯 시 다시 사무차관실, 밤 판코우 집
 @cast FALK | 외무부 유럽안보 특별대표 (44)
 @cast JAN | 팔크의 개인 보좌관 (31)
 @cast WINTER | 외무부 사무차관 (57)
@@ -31,7 +31,7 @@ JAN: Deshalb habe ich heute Nacht nicht geschlafen. Erinnerst du dich, wie ich d
 FALK: Welches Flugzeug?
 > 무슨 비행기?
 JAN: Greve Energie hat einen Firmenjet, eine Citation mit dem Kennzeichen D-CGRE. Seit Januar ist sie fünfmal von Kiel nach Berlin geflogen, mittags hin, abends zurück.
-> 그레베 에네르기에 전용기가 있어요. 사이테이션 기종, 등록 부호 D-CGRE. 1월부터 킬에서 베를린으로 다섯 번 왔어요. 점심때 와서 저녁에 돌아가고요.
+> 그레베 에너지에 전용기가 있어요. 사이테이션 기종, 등록 부호 D-CGRE. 1월부터 킬에서 베를린으로 다섯 번 왔어요. 점심때 와서 저녁에 돌아가고요.
 FALK: Und an diesen fünf Tagen?
 > 그 닷새에는?
 JAN: Neunzehnter Januar, elfter Februar, vierter März: Jedes Mal fährt mittags Wagen zwei zum Club an der Spree. Wagen zwei ist der Dienstwagen der Staatssekretärin. Und in ihrem Kalender steht an allen drei Tagen dasselbe: «extern, privat».
@@ -77,7 +77,7 @@ WINTER: Lenz. Die Tochter eines Leipziger Pfarrers, den ein Inoffizieller Mitarb
 FALK: Und Sie? Wissen Sie es?
 > 사무차관님은요? 아십니까?
 WINTER: Seit gestern Abend, ja. Es tut mir leid um Ihren Vater, Herr Falk, und noch mehr um Sie. Die Väter haben ihre Fehler hinter sich, die Söhne müssen sie erst noch erklären.
-> 어젯밤부터는, 네. 아버님 일은 유감이에요, 팔크 씨. 당신은 더 유감이고요. 아버지들은 자기 잘못을 지나왔지만, 아들들은 이제부터 그걸 설명해야 하니까요.
+> 어젯밤부터는, 네. 아버님 일은 유감이에요, 팔크 씨. 당신 일은 더 유감이고요. 아버지들은 자기 잘못을 지나왔지만, 아들들은 이제부터 그걸 설명해야 하니까요.
 FALK: Seit gestern Abend. Vor knapp drei Wochen haben Sie mir geraten, von zehn Tagen keinen zu verschwenden. Woher wussten Sie, dass es zehn waren?
 > 어젯밤부터라. 3주쯤 전에 열흘 중 하루도 낭비하지 말라고 하셨죠. 열흘이라는 건 어떻게 아셨습니까?
 WINTER: Weil Sie es mir gesagt haben, Herr Falk. Hier, auf diesem Stuhl: «Ein Familienbrief, zehn Tage.» Ich habe Ihnen nur zugehört. Das ist mein Beruf.
@@ -109,7 +109,7 @@ WINTER: Weil es privat ist, mit wem ich esse. Und was Ihren Kurier angeht: Der C
 FALK: Ich verdächtige niemanden, Frau Staatssekretärin. Ich zähle nur.
 > 아무도 의심하지 않습니다, 사무차관님. 세고 있을 뿐이죠.
 WINTER: Dann zählen Sie richtig. In diesem Zimmer habe ich Ihre falsche Erklärung angenommen, Ihren Referenten nicht fallen lassen und Ihre Erklärung für Vilnius mit grüner Tinte unterschrieben. Wenn ich Ihnen schaden wollte, hätte ich dafür bessere Tage gehabt.
-> 그럼 제대로 세세요. 이 방에서 당신의 거짓 진술서를 받아 줬고, 보좌관을 내치지 않았고, 빌뉴스용 선언에 초록 잉크로 서명했어요. 당신을 해치고 싶었으면 그럴 날은 더 많았어요.
+> 그럼 제대로 세세요. 이 방에서 당신의 거짓 진술서를 받아 줬고, 보좌관을 내치지 않았고, 빌뉴스용 선언에 초록 잉크로 서명했어요. 당신을 해치고 싶었으면 그러기에 더 좋은 날들이 있었어요.
 FALK: Vielleicht haben Sie mich für einen besseren Tag aufgehoben.
 > 어쩌면 더 좋은 날을 위해 아껴 두셨는지도 모르죠.
 WINTER: Sie werden zynisch, das steht Ihnen nicht. … Kommen Sie, wir gehen ein Stück. Mein Fahrer hat heute frei, und Sie mögen ja ohnehin keine Wagen mehr, die man zählen kann.
@@ -217,7 +217,7 @@ FALK: Herr Lehnert, Falk hier. Eine kurze Frage, die Sie nicht gern hören werde
 LEHNERT: Andere stellen Sie ja nicht, Herr Falk. Bitte.
 > 팔크 씨는 원래 그런 질문밖에 안 하잖아요. 하세요.
 FALK: Hat das Kanzleramt vor knapp drei Wochen über Frau Winter ein Positionspapier von Greve Energie zur Gasversorgung bekommen?
-> 3주 조금 전에 총리실이 빈터 사무차관을 통해 그레베 에네르기의 가스 공급 입장문을 받았습니까?
+> 3주 조금 전에 총리실이 빈터 사무차관을 통해 그레베 에너지의 가스 공급 입장문을 받았습니까?
 LEHNERT: Ein Papier von Greve? Hätte ich eins bekommen, hätte ich es nicht gelesen, sondern in den Reißwolf gesteckt. Nein, bei mir ist nichts angekommen.
 > 그레베 서류요? 받았으면 읽지도 않고 파쇄기에 넣었을 겁니다. 아뇨, 저한텐 아무것도 안 왔습니다.
 FALK: Danke. Mehr wollte ich nicht wissen.

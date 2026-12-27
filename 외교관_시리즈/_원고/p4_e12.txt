@@ -3,10 +3,10 @@
 @title Der Lotse geht von Bord
 @title_ko 도선사, 배에서 내리다
 @tagline 도선사, 배에서 내리다 · 다리 위의 마지막 남자, 두 쪽짜리 계산서, 그리고 다시 새벽 세 시
-@info 대사 150턴 · 난이도 B2–C1 · 배경: 2027년 7월 17일 토요일 새벽부터 2028년 3월 1일 수요일 새벽 세 시까지, 포츠담과 베를린 사이의 글리니커 다리, 판코우의 부엌, 베스트하펜 운하 옆 Parzelle 41, 트렙토의 헌법수호청 안가, 쇤베르크 클라이스트 공원(베를린 고등법원 앞), 다시 글리니커 다리와 판코우의 침실
+@info 대사 150턴 · 난이도 B2–C1 · 배경: 2027년 7월 17일 토요일 새벽부터 2028년 3월 1일 수요일 새벽 세 시까지, 포츠담과 베를린 사이의 글리니커 다리, 판코우의 부엌, 베스트하펜 운하 옆 Parzelle 41, 트렙토의 헌법수호청 안가, 쇠네베르크 클라이스트 공원(베를린 고등법원 앞), 다시 글리니커 다리와 판코우의 침실
 @cast FALK | 전 외무부 유럽안보 특별대표 (44)
 @cast RADEMACHER | Oberstaatsanwalt Rademacher · 연방검찰총장실 검사 (가상)
-@cast ALDENHOVEN | Bernhard Aldenhoven · 옷깃에 새 핀을 단 남자, 협박 전화의 목소리 (66)
+@cast ALDENHOVEN | Bernhard Aldenhoven · 옷깃에 새 핀을 단 남자, 협박 전화의 목소리(2부·4부 2화의 STIMME) (66)
 @cast ELISABETH | 팔크의 아내 · 베를린 행정법원 판사 (42)
 @cast JAN | Jan Ostrowski · 팔크의 전 보좌관 (31)
 @cast LEHNERT | Dr. Martin Lehnert · 연방총리실장, 7월 31일 퇴임 (58)
@@ -19,9 +19,10 @@
 @note ※ 지난 화: 7월 2일 연방의회가 Bernstein에 동의했고, 7월 16일 빌뉴스에서 여섯 나라가 서명했습니다. 팔크는 맨 뒷줄 접이식 의자에 앉아 있었습니다. 같은 시각, 연방검찰이 켜 둔 낡은 전화기가 다시 저절로 전화를 받았고, 아나운서 같은 목소리가 말했습니다. «다리에서 기다리겠다고 전해 주십시오.» 신호는 포츠담에서 왔습니다. 하펠강에서 사람을 맞바꾸는 다리는 하나뿐입니다.
 @note ※ 시리즈 마지막 화입니다. 이번 화는 2027년 7월부터 2028년 3월 1일까지 여덟 달을 건너뛰며, 남은 실마리를 모두 닫습니다. ① 옷깃의 새 핀 남자 Aldenhoven의 마지막 «교환» ② 사라진 4만 유로의 행방 ③ 팔크가 «계산서»를 갚는 방식 ④ Lehnert, Mira, Sedov, Brückner의 거취 ⑤ Winter와 Greve의 공소 ⑥ Georg가 Sedov에게 보낸 답 ⑦ 1부 1화의 새벽 세 시 전화.
 @note ※ 호칭: 팔크와 Jan, Elisabeth, Georg, Anna는 du를 씁니다(Jan은 친근한 존댓말, 팔크는 아버지에게 존댓말). Elisabeth와 Georg도 du를 씁니다(한국어는 며느리가 시아버지에게 쓰는 존댓말). Georg와 Anna, Elisabeth와 Anna는 Sie를 씁니다. 팔크와 Mira는 끝까지 Sie를 쓰기로 합니다. 그 밖의 인물과도 모두 Sie를 씁니다.
+@note ※ 등장인물 소개의 나이는 2027년 7월 기준입니다. 이번 화는 2028년 3월까지 이어지므로, 마지막 장면에서는 몇몇 인물이 한 살 더 많습니다.
 @note ※ 표현 초점: Entlassung auf Verlangen(본인 신청에 의한 면직), Altersgeld(공무원 노령 수당), Disziplinarverfahren einstellen(징계 절차를 중단하다), Ermächtigung(수사·기소 수권), Anklage erheben(공소를 제기하다), Angeschuldigte(공소 제기된 피고인), Staatsschutzsenat(국가보호 형사부), politische Verdächtigung(정치적 밀고), von Bord gehen(배에서 내리다), etwas zu Protokoll geben(기록에 남기다). 접속법 II: «Sie wären ein sehr guter Nachfolger geworden.» 접속법 I: «Er sagte, zusammenwachsen sei etwas für Pflanzen.»
 @history «Jetzt wächst zusammen, was zusammengehört» (1989년 11월 10일) — 베를린 장벽이 열린 다음 날인 1989년 11월 10일, 전 총리 빌리 브란트는 베를린에서 이 말을 했습니다. 이 문장은 그날 한 라디오 인터뷰에서 나왔고, 같은 날 저녁 쇠네베르크 시청 앞 집회 연설의 인쇄본에도 들어가면서 통일의 표어가 되었습니다. 브란트는 1961년 장벽이 세워질 때 서베를린 시장이었고, 1970년 바르샤바에서 무릎을 꿇은 총리였습니다. 극 중 Anna는 아버지의 말을 빌려 «함께 자라는 것»과 «나란히 서는 것»을 구별합니다.
-@history 글리니커 다리 (Glienicker Brücke) — 하펠강 위에서 베를린 반제와 포츠담을 잇는 이 다리는 분단 시절 동서의 경계였고, 세 차례의 유명한 교환 무대가 되어 «스파이 다리»로 불렸습니다. 1962년 2월 10일 소련 스파이 루돌프 아벨과 미국 U-2 조종사 프랜시스 게리 파워스가, 1985년 6월 11일 동구권에 갇혀 있던 스물세 명과 서방에 잡힌 동구권 요원 네 명이, 1986년 2월 11일 소련 반체제 인사 아나톨리 샤란스키 등이 이 다리를 건넜습니다. 장벽이 열린 다음 날인 1989년 11월 10일 저녁 6시, 다리는 보행자에게 열렸습니다.
+@history 글리니커 다리 (Glienicker Brücke) — 하펠강 위에서 베를린 반제와 포츠담을 잇는 이 다리는 분단 시절 동서의 경계였고, 세 차례의 유명한 교환 무대가 되어 «스파이 다리»로 불렸습니다. 1962년 2월 10일 소련 스파이 루돌프 아벨과 미국 U-2 조종사 프랜시스 개리 파워스가, 1985년 6월 11일 동구권에 갇혀 있던 스물세 명과 서방에 잡힌 동구권 요원 네 명이, 1986년 2월 11일 소련 반체제 인사 아나톨리 샤란스키 등이 이 다리를 건넜습니다. 장벽이 열린 다음 날인 1989년 11월 10일 저녁 6시, 다리는 보행자에게 열렸습니다.
 @history 본인 신청에 의한 면직 (Entlassung auf Verlangen) — 독일 연방공무원은 연방공무원법 제33조에 따라 언제든 서면으로 면직을 신청할 수 있습니다. 이렇게 스스로 공무원 관계를 끝내면 연금(Pension) 청구권을 잃고, 연방의 경우 일정 기간 이상 근무했다면 연금보다 적고 감액된 «노령 수당(Altersgeld)»을 받습니다. 공무원 관계가 끝나면 진행 중이던 징계 절차도 중단됩니다. 극 중 팔크는 징계 소송의 «파면» 판결을 기다리지 않고 스스로 이 길을 고릅니다.
 @preview 시리즈 완결 — «Der Unterhändler»(협상가) 48화 끝. 케이블이 끊긴 새벽에서 꼭 일 년, 팔크는 직책도 업무용 전화도 없이 다시 새벽 세 시의 전화를 받는다. 이번에 그는 거짓말하지 않고, 아무것도 약속하지 않고, 다만 듣는다. Ende.
 
@@ -92,8 +93,8 @@ JAN: Will mich zurück, aber nicht ins Archiv. In den Aufbaustab für die Brigad
 > 저를 다시 원해요. 근데 문서보관소 말고요. 9월부터 여단 창설 준비단으로요. 빌뉴스에서 뭘 약속했는지 적어 두고, 그게 지켜지는지 지켜보래요.
 FALK: Dann zählst du weiter. Nur nicht mehr meine.
 > 그럼 넌 계속 세겠네. 이제 내 건 말고.
-JAN: Deine stehen seit dem elften Juni bei null. Die von anderen Leuten fangen gerade erst an.
-> 콘스탄틴 건 6월 11일부터 0이에요. 다른 사람들 건 이제 막 시작이고요.
+JAN: Deine Spalte ist geschlossen. Die von anderen Leuten fangen gerade erst an.
+> 콘스탄틴 칸은 닫혔어요. 다른 사람들 건 이제 막 시작이고요.
 ELISABETH: Und Greve? Im Radio hieß es, er sitze seit Samstag in Untersuchungshaft.
 > 그레베는? 라디오에선 토요일부터 구속돼 있다던데.
 FALK: Rademacher sagt, er habe vor dem Haftrichter nur einen Satz gesagt: Er sei bloß der Gärtner gewesen. … Den Satz habe ich in diesem Jahr von zu vielen Männern gehört. Ich fahre jetzt zu dem, der wirklich einen Garten hat.
@@ -126,8 +127,8 @@ LEHNERT: Dann gehen Sie ohne Strafe und ohne Pension. Ein seltsamer Preis für e
 > 그럼 처벌도 없고 연금도 없이 떠나시는군요. 올해 아무것도 훔치지 않은 사람이 치르는 값치고는 이상하네요.
 FALK: Ich habe gelogen, Herr Lehnert, zwei Seiten lang. Ein Diplomat darf schweigen, ausweichen, sich verschätzen; aber wer anfängt, die eigenen Lügen zu zählen, muss irgendwann auch den Preis nennen.
 > 저는 거짓말을 했습니다, 레너트 실장님. 두 쪽 분량이나. 외교관은 침묵할 수도, 피할 수도, 판단을 그르칠 수도 있습니다. 하지만 자기 거짓말을 세기 시작한 사람은 언젠가 그 값도 불러야 합니다.
-LEHNERT: Und Ihre Frau? Man hört, der Präsident ihres Gerichts habe Ihren Namen im Frühjahr nicht gern gehört.
-> 부인은요? 법원장이 봄엔 당신 이름을 별로 반기지 않았다던데.
+LEHNERT: Und Ihre Frau? Man hört, der Präsident ihres Gerichts habe Ihren Namen im Juni nicht gern gehört.
+> 부인은요? 법원장이 6월엔 당신 이름을 별로 반기지 않았다던데.
 FALK: Der Vermerk liegt noch in ihrer Personalakte, und sie hat darum gebeten, dass er dort bleibt. Eine Richterin, deren Flur abgehört wurde, soll das nicht vergessen dürfen, sagt sie.
 > 그 메모는 아직 아내 인사 기록에 있고, 아내가 그대로 두라고 했습니다. 현관이 도청당했던 판사라면 그걸 잊어선 안 된다면서요.
 LEHNERT: Eine Familie von Protokollführern. … Noch etwas: Brückner gibt nach der Sommerpause den Ausschussvorsitz ab, weil er selbst als Zeuge geladen wird. Er lässt Ihnen ausrichten, dass er ab jetzt jedes Blatt liest, das er unterschreibt.
@@ -155,7 +156,7 @@ SEDOV: Ich weiß. Es stand in einer Akte, die ich gegen Sie benutzen wollte; Pol
 FALK: Ich bringe Ihnen etwas, das seit Juli unterwegs ist. Die Antwort meines Vaters auf Ihren Gruß.
 > 7월부터 전해 드리려던 게 있습니다. 당신 안부에 대한 아버지의 답입니다.
 SEDOV: Der Rotkäppchen-Sekt. Hat er gelacht?
-> 로트캐프헨 젝트 얘기군요. 웃으시던가요?
+> 로트켑헨 젝트 얘기군요. 웃으시던가요?
 FALK: Er hat gesagt, der sei wirklich der schlechteste gewesen. Und dann: «Sag ihm, ich habe ihm damals das Falsche beigebracht. Und sag ihm, dass ich das weiß.»
 > 정말 최악이었다고 하셨죠. 그러고는 이러셨습니다. «그 사람한테 전해라. 내가 그때 잘못된 걸 가르쳤다고. 그리고 내가 그걸 안다고.»
 SEDOV: … «Nimm einem Menschen alles bis auf eines, dann spricht er, um das eine zu behalten.» Leipzig, neunundachtzig, ich war achtzehn und habe es mitgeschrieben. Ich habe es dreißig Jahre lang angewendet, auch bei Ihnen.
@@ -196,7 +197,7 @@ RADEMACHER: Als Mitangeklagter und als Zeuge; das Gericht wird ihm beides glaube
 > 공동 피고인이자 증인으로요. 법원은 둘 다 믿어야 할 겁니다. 린트너 변호사의 봉인은 1월에 증인들 앞에서 뜯었습니다. 22쪽 조서랑 판본 넷 목록이요. 부인께서 봉인 위의 자기 서명을 알아보셨죠.
 FALK: Und die anderen beiden?
 > 나머지 둘은요?
-RADEMACHER: Gegen Herrn Greve liegt seit Januar Anklage beim Oberlandesgericht in Schleswig: Paragraf siebenundachtzig, Bestechung, versuchte Nötigung Ihrer Frau. Herr Aldenhoven ist im März hier dran; das Kassabuch bestätigt seine vierzigtausend bis zu Ihrem Rauchmelder, und von seinen vier Namen sitzen zwei in Haft.
+RADEMACHER: Gegen Herrn Greve liegt seit Januar Anklage beim Oberlandesgericht in Schleswig: Paragraf siebenundachtzig, Bestechung, versuchte Nötigung Ihrer Frau. Herr Aldenhoven ist im März hier dran; das Kassabuch bestätigt die vierzigtausend bis zu Ihrem Rauchmelder, und von seinen vier Namen sitzen zwei in Haft.
 > 그레베 씨는 1월부터 슐레스비히 고등법원에 공소가 제기돼 있습니다. 87조, 뇌물 공여, 부인을 상대로 한 강요 미수. 알덴호펜 씨는 3월에 여기서 차례가 옵니다. 카사부흐가 그 4만 유로를 확인해 줬어요. 당신 집 연기 감지기까지. 그리고 그가 댄 이름 넷 중 둘이 구속됐습니다.
 MIRA: Herr Falk. Man hat mich als Zeugin Nummer drei geladen, und ich wollte es Ihnen selbst sagen, bevor Sie es lesen.
 > 팔크 씨. 저는 3번 증인으로 소환됐어요. 읽으시기 전에 직접 말씀드리고 싶었어요.
@@ -227,7 +228,7 @@ FALK: Fragen Sie.
 WINTER: Warum sind Sie gegangen? Man hat Ihnen Vilnius angeboten, Sie hätten Botschafter sein können, mit Ihrer Liste als Orden. Stattdessen haben Sie selbst getan, was ich im Juni gegen Sie beantragt hatte.
 > 왜 떠났어요? 빌뉴스를 제안받았다던데. 그 목록을 훈장처럼 달고 대사가 될 수도 있었잖아요. 그런데 내가 6월에 당신을 상대로 청구했던 걸 당신이 직접 해 버렸어요.
 FALK: Weil Sie mir am ersten Morgen etwas beigebracht haben, ohne es zu wollen. «Vierzehn Seiten», eine einzige Zahl, die Sie nicht hätten kennen dürfen. Wer so lange im Amt bleibt, bis er die eigenen Zahlen nicht mehr bemerkt, hätte vorher gehen sollen.
-> 첫날 아침에 차관님이 저한테 뭔가를 가르쳐 주셨거든요. 그럴 생각도 없이. «14쪽». 알면 안 되는 숫자 하나. 자기 숫자를 더는 알아채지 못할 때까지 자리에 머무는 사람은, 그 전에 떠났어야 합니다.
+> 첫날 아침에 사무차관님이 저한테 뭔가를 가르쳐 주셨거든요. 그럴 생각도 없이. «14쪽». 알면 안 되는 숫자 하나. 자기 숫자를 더는 알아채지 못할 때까지 자리에 머무는 사람은, 그 전에 떠났어야 합니다.
 WINTER: Und Sie glauben, ich hätte sie nicht bemerkt?
 > 내가 그걸 몰랐을 거라고 생각해요?
 FALK: Sie haben sie bemerkt. Sie sind nur geblieben.
@@ -239,7 +240,7 @@ FALK: Das ist das Beste, was einem Lotsen passieren kann, Frau Staatssekretärin
 WINTER: Im Mai werden Sie gegen mich aussagen. Würden Sie lügen, wenn es mir hilft?
 > 5월엔 나한테 불리한 증언을 하겠죠. 나한테 도움이 된다면 거짓말을 하겠어요?
 FALK: Nein. Aber ich werde auch nichts sagen, was ich nur vermute. Das ist alles, was ich Ihnen anbieten kann, und es ist mehr, als Sie mir im vergangenen Mai angeboten haben.
-> 아니요. 하지만 짐작일 뿐인 것도 말하지 않을 겁니다. 제가 드릴 수 있는 건 그게 전부입니다. 그래도 작년 5월에 차관님이 저한테 주신 것보다는 많죠.
+> 아니요. 하지만 짐작일 뿐인 것도 말하지 않을 겁니다. 제가 드릴 수 있는 건 그게 전부입니다. 그래도 작년 5월에 사무차관님이 저한테 주신 것보다는 많죠.
 WINTER: Fair. Das Wort habe ich in unserem Haus nie gemocht. … Am ersten Morgen habe ich Ihnen geraten, Ihre Verschwörungstheorien für Ihre Memoiren aufzuheben. Schreiben Sie keine, Herr Falk; es waren keine Theorien.
 > 공정하네요. 우리 외무부에선 한 번도 좋아한 적 없는 단어인데. … 첫날 아침에 음모론은 회고록 쓸 때를 위해 아껴 두라고 했었죠. 쓰지 마요, 팔크 씨. 그건 음모론이 아니었으니까.
 FALK: Ich schreibe keine. Auf Wiederhören, Frau Staatssekretärin. Wir sehen uns vor Gericht.
@@ -283,7 +284,7 @@ ANNA: Der Unabhängige Kontrollrat hat im Januar festgestellt, dass mein Postfac
 JAN: Und Babcia lässt ausrichten, dass im Januar der Brief vom Fonds gekommen ist, auf Polnisch und auf Deutsch. Sie hat ihn zweimal gelesen, einmal in jeder Sprache, und gesagt: Spät, aber in der richtigen Reihenfolge.
 > 그리고 할머니가 전해 달래요. 1월에 기금에서 편지가 왔대요. 폴란드어랑 독일어로. 두 번 읽으셨대요. 언어마다 한 번씩. 그러고는 늦었지만 순서는 맞다고 하셨어요.
 FALK: Piotr wird das gern hören. … Und du, Jan? Im April geht die erste Kompanie nach Litauen.
-> 표트르가 들으면 좋아하겠네. … 넌, 얀? 4월에 첫 중대가 리투아니아로 가잖아.
+> 피오트르가 들으면 좋아하겠네. … 넌, 얀? 4월에 첫 중대가 리투아니아로 가잖아.
 JAN: Und ich fahre mit, als Protokollant des Aufbaustabs, mit einem Dienstpass, auf dem mein deutscher Name steht. Den polnischen Pass bewahrt Babcia auf, in ihrer Keksdose.
 > 저도 같이 가요. 창설 준비단 기록 담당으로요. 독일 이름이 적힌 관용 여권 들고요. 폴란드 여권은 할머니가 과자 깡통에 넣어 보관하신대요.
 FALK: Zählst du noch?
@@ -296,7 +297,7 @@ FALK: Es ist wahr. Zwanzig Jahre lang habe ich immer gewusst, was ich als Nächs
 > 진짜야. 20년 동안 다음에 무슨 말을 할지 늘 알고 있었어. 지금은 처음으로 모르는데, 그게 나쁘지 않아.
 GEORG: Vor einem Jahr habe ich dir nicht gesagt, was in meiner Akte steht. Dann hast du es dem ganzen Land gesagt, in meinem Namen und in deinem. … Das war eine Rechnung, die eigentlich mir gehörte.
 > 일 년 전엔 내 파일에 뭐가 있는지 너한테 말하지 않았지. 그랬더니 네가 온 나라에 말했다. 내 이름으로, 그리고 네 이름으로. … 원래 내 몫이었던 계산서였는데.
-FALK: Sie haben Ihren Teil bezahlt, Vater. In einer Kirche, an einem Grab und an dem Oktoberabend, an dem ich Ihnen Sedovs Antwort gebracht habe.
+FALK: Du hast deinen Teil bezahlt, Vater. In einer Kirche, an einem Grab und an dem Oktoberabend, an dem ich dir Sedovs Antwort gebracht habe.
 > 아버지는 아버지 몫을 치르셨어요. 교회에서, 무덤 앞에서, 그리고 제가 세도프의 답을 가져갔던 그 10월 저녁에.
 GEORG: «Man spricht, wenn man nur noch eines hat. Aber es ist selten das, was der andere einem lassen wollte.» … Ich habe nur noch eines, Konstantin. Es steht neben mir auf einer Brücke und weiß nicht, was es als Nächstes sagt.
 > «하나만 남으면 사람은 말한다. 다만 그 하나가 상대가 남겨 주려던 것인 경우는 드물다.» … 나한텐 이제 하나밖에 없다, 콘스탄틴. 그게 지금 다리 위에서 내 옆에 서서, 다음에 무슨 말을 할지 모르고 있지.
@@ -328,8 +329,8 @@ ANRUFERIN: Herr Falk? Entschuldigen Sie die Uhrzeit. Sie kennen mich nicht; ich 
 > 팔크 씨? 이른 시간에 죄송합니다. 저를 모르실 거예요. 어느 부처에서 일하는데, 전화로는 이름을 말하지 않는 게 좋겠어요.
 FALK: Dann sagen Sie mir, warum Sie anrufen.
 > 그럼 왜 전화하셨는지 말씀해 주세요.
-ANRUFERIN: Ich habe Ihre zwei Seiten gelesen, im Protokoll des Ausschusses. Heute Abend hat man mich gebeten, einen Vermerk zu unterschreiben, der nicht stimmt, und ich wusste nicht, wen man um drei Uhr nachts fragt, ob man das darf.
-> 국정조사위원회 속기록에 있는 그 두 쪽을 읽었어요. 오늘 저녁에 사실이 아닌 메모에 서명하라는 요구를 받았어요. 그래도 되는지, 새벽 세 시에 누구한테 물어야 할지 몰랐어요.
+ANRUFERIN: Ich habe Ihre zwei Seiten gelesen, im Protokoll des Ausschusses. Gestern Abend hat man mich gebeten, einen Vermerk zu unterschreiben, der nicht stimmt, und ich wusste nicht, wen man um drei Uhr nachts fragt, ob man das darf.
+> 국정조사위원회 속기록에 있는 그 두 쪽을 읽었어요. 어제 저녁에 사실이 아닌 메모에 서명하라는 요구를 받았어요. 그래도 되는지, 새벽 세 시에 누구한테 물어야 할지 몰랐어요.
 FALK: Ich bin nicht mehr im Amt. Ich kann Ihnen nichts befehlen und nichts versprechen, und ich werde Ihnen nicht sagen, was Sie hören wollen.
 > 저는 이제 공직에 없습니다. 아무것도 지시할 수 없고, 아무것도 약속할 수 없어요. 그리고 듣고 싶으신 말을 해 드리지도 않을 겁니다.
 ANRUFERIN: Deshalb rufe ich ja Sie an.
