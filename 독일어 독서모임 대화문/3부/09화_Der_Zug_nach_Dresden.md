@@ -1,18 +1,18 @@
 # 3부 〈Frühlings Erwachen〉 · 9화 Der Zug nach Dresden (드레스덴행 열차)
 
 - **레벨:** B1 (호칭: «du»; 직원과 «Sie»)
-- **시기·장소:** 5월 28일 금요일 ~ 29일, 베를린 중앙역 → EC 열차 → 드레스덴 중앙역 → 구시가 → SLUB → 노이슈타트
+- **시기·장소:** 5월 28일 금요일, 베를린 중앙역 → EC 열차 → 드레스덴 중앙역 → 구시가 → SLUB → 노이슈타트
 - **등장인물:** Mira, Jonas, Dr. Gruber, Kellner (웨이터, 작센 사투리)
 - **줄거리:** 두 사람은 EC를 타고 드레스덴을 답사한다. 엘베 강, 프라우엔 교회, SLUB 복원실, 외할아버지가 일하던 노이슈타트의 거리를 걷는다. 저녁 브륄의 테라스에서 요나스가 아이헨도르프의 〈즐거운 방랑자〉를 읽는다.
 - **인용:** 아이헨도르프 〈즐거운 방랑자〉(T89) · 속담 〈여행은 사람을 키운다〉(T92)
 
 ---
 
-## Szene 1. Gleis vierzehn (1~20)
+## Szene 1. Gleis acht (1~20)
 
-*5월 29일 금요일, 오전 여덟 시. 베를린 중앙역.*
+*5월 28일 금요일, 오전 여덟 시. 베를린 중앙역.*
 
-1. **Jonas:** Gleis vierzehn. Der EC nach Dresden fährt in vier Minuten ab. Wir müssen uns beeilen.
+1. **Jonas:** Gleis acht. Der EC nach Dresden fährt in vier Minuten ab. Wir müssen uns beeilen.
 2. **Mira:** Wagen drei, Platz zweiundzwanzig und dreiundzwanzig. Ich sehe die Wagennummer dort.
 3. **Jonas:** Hier ist es. Fenster, Tisch. Wie versprochen.
 4. **Mira:** Du hast tatsächlich Fensterplätze gebucht.
@@ -39,7 +39,7 @@
 
 21. **Mira:** Dresden Hauptbahnhof. Die Halle ist wunderschön, mit dem weißen Dach.
 22. **Jonas:** Es sieht aus wie ein großes Zelt aus Glas.
-23. **Mira:** Ich war als Kind einmal hier, mit meiner Großmutter. Ich erinnere mich an einen riesigen Bahnsteig und an Zuckerwatte.
+23. **Mira:** Ich war als Kind oft hier, bei meiner Großmutter. Ich erinnere mich an einen riesigen Bahnsteig und an Zuckerwatte.
 24. **Jonas:** Dann gibt es in diesem Bahnhof eine Zuckerwatte-Tradition?
 25. **Mira:** Vermutlich. Komm, wir gehen zur Altstadt. Es sind etwa zwanzig Minuten zu Fuß.
 26. **Jonas:** Wir nehmen die Prager Straße. Hier, ein großes Einkaufszentrum.
@@ -64,11 +64,11 @@
 
 41. **Dr. Gruber:** Frau Lindner! Herr Weber! Herzlich willkommen in Dresden. Ich freue mich sehr, dass Sie gekommen sind.
 42. **Mira:** Guten Tag, Frau Dr. Gruber. Es ist so schön hier. Die Bibliothek ist ein riesiger Bau.
-43. **Dr. Gruber:** Sie wurde 2002 eröffnet. Sie liegt am Zellescher Weg, ein bisschen außerhalb, direkt am Campus.
+43. **Dr. Gruber:** Sie wurde 2002 eröffnet. Sie liegt am Zelleschen Weg, ein bisschen außerhalb, direkt am Campus.
 44. **Jonas:** Und diese Bücherwand im Foyer ist unglaublich.
 45. **Dr. Gruber:** Das ist das Buchmuseum. Dort sehen Sie unsere wertvollsten Handschriften. Und die Mayahandschrift, den Codex Dresdensis.
 46. **Mira:** Den Codex Dresdensis? Ich habe ihn nur in Büchern gesehen.
-47. **Dr. Gruber:** Das Original ist im Schatzkammer-Raum. Wir zeigen es nur selten und nur für wenige Stunden, wegen des Lichts.
+47. **Dr. Gruber:** Das Original liegt in der Schatzkammer. Das Licht dort ist wegen der Farben sehr schwach.
 48. **Mira:** Es ist fast achthundert Jahre alt, nicht wahr?
 49. **Dr. Gruber:** Ja. Vermutlich aus dem 13. Jahrhundert, aus Yucatán. Es gehört zu den ältesten erhaltenen Handschriften Amerikas.
 50. **Jonas:** Und es wurde in Dresden aufbewahrt?
@@ -87,7 +87,7 @@
 
 *오후 다섯 시. 노이슈타트, 쾨니히스브뤼커 슈트라세.*
 
-61. **Mira:** Jonas, ich möchte nach Neustadt. Dort hatte mein Großvater seinen Laden.
+61. **Mira:** Jonas, ich möchte in die Neustadt. Dort hatte mein Großvater seinen Laden.
 62. **Jonas:** Gern. Wo genau?
 63. **Mira:** In der Königsbrücker Straße. Meine Mutter sagt, das Haus war Nummer vierundachtzig.
 64. **Jonas:** Dann fahren wir mit der Straßenbahn. Die Linie sieben soll dort hinfahren.
@@ -99,7 +99,7 @@
 70. **Jonas:** Und über dem Fenster ist ein Schild. Es ist ein bisschen verwittert.
 71. **Mira:** «Buchbinderei W. Hofmann». Das ist es! Das ist sein Name.
 72. **Jonas:** Mira, das ist unglaublich. Das Schild hängt noch.
-73. **Mira:** Es ist das alte Schild. Der Besitzer hat es behalten, wie ein Denkmal.
+73. **Mira:** Es ist das alte Schild. Jemand hat es behalten, wie ein Denkmal.
 74. **Jonas:** Wollen wir hineingehen?
 75. **Mira:** Ja. Aber ich habe Herzklopfen.
 76. **Jonas:** Ich bin bei dir.
@@ -129,7 +129,7 @@
 95. **Jonas:** Mira, wirst du Ja sagen?
 96. **Mira:** Ich weiß es nicht. Ich möchte noch einmal darüber schlafen.
 97. **Jonas:** Ich möchte, dass du weißt: Ich komme jedes Wochenende, wenn du gehst.
-98. **Mira:** Nicht ganz. Du bleibst bei deinem Verlag. Aber du fährst am Freitag.
+98. **Mira:** Du bleibst bei deinem Verlag. Aber freitags fährst du.
 99. **Jonas:** Und du kommst, wenn du kannst.
 100. **Mira:** Es ist ein Plan. Mit Zügen.
 

@@ -16,7 +16,7 @@
 2. **Jonas:** Drinnen, bitte. Es ist ein bisschen frisch.
 3. **Kellner:** Am Fenster ist ein Tisch frei. Möchten Sie die Karte?
 4. **Mira:** Ja, bitte. Danke.
-5. **Jonas:** Danke, dass du... Entschuldigung, dass Sie gekommen sind.
+5. **Jonas:** Schön, dass du... Entschuldigung, ich meine: dass Sie gekommen sind.
 6. **Mira:** Ist alles in Ordnung? Sie wirken nervös.
 7. **Jonas:** Ich bin nur ein bisschen aufgeregt. Gestern war so ein langer Tag.
 8. **Mira:** Wir waren im Regen, in der Kneipe und in Ihrer Wohnung. Das ist ein langer Tag.
@@ -38,7 +38,7 @@
 21. **Mira:** Und die Kisten sind besser sortiert, als Sie gesagt haben. Auf jeder steht ein Buchstabe.
 22. **Jonas:** Das ist mein System. A wie Autoren, B wie Briefe, G wie Gedichte.
 23. **Mira:** Aber Sie haben nie eine Kiste aufgemacht.
-24. **Jonas:** Die Kisten stehen zwei Jahre. Es ist ein Wunder, dass noch nichts verschimmelt ist.
+24. **Jonas:** Die Kisten stehen seit zwei Jahren so da. Es ist ein Wunder, dass noch nichts verschimmelt ist.
 25. **Mira:** Dafür bin ich da. Ich habe die Kisten geprüft. Es ist alles trocken.
 26. **Jonas:** Danke. Das war sehr freundlich. Und Sie haben bei G ein Gedicht gelesen.
 27. **Mira:** Ja, ein Heft von Mascha Kaléko. Das habe ich nicht erwartet.
@@ -61,7 +61,7 @@
 41. **Kellner:** So, bitte. Ein Käsekuchen, ein Apfelstrudel, ein Milchkaffee, ein Espresso. Guten Appetit!
 42. **Mira:** Danke schön. Oh, der sieht gut aus.
 43. **Jonas:** Und er riecht nach Zimt. Wollen Sie probieren?
-44. **Mira:** Nein, danke, ich hasse es, wenn jemand von meinem Teller isst.
+44. **Mira:** Nein, danke. Ich esse nicht von fremden Tellern, und von meinem isst auch niemand.
 45. **Jonas:** Das notiere ich mir. Kein Teilen.
 46. **Mira:** Ich teile alles, nur nicht Kuchen. Das hat meine Mutter mir beigebracht.
 47. **Jonas:** Backt Ihre Mutter viel?
@@ -85,7 +85,7 @@
 62. **Mira:** Natürlich. Aber nicht zu persönlich, bitte.
 63. **Jonas:** Es ist nicht persönlich. Ich meine, doch, ein bisschen. Es geht um das Sie.
 64. **Mira:** Um das Sie?
-65. **Jonas:** Wir sagen seit drei Wochen «Sie», obwohl wir uns schon lange kennen.
+65. **Jonas:** Wir sagen seit über drei Wochen «Sie», obwohl wir uns gar nicht mehr fremd sind.
 66. **Mira:** Genau genommen seit dem 10. September, als Sie auf meinem Stuhl gesessen haben.
 67. **Jonas:** Und das fühlt sich an, als wäre es ein halbes Jahr. Deshalb: Wollen wir uns nicht duzen?
 68. **Mira:** Das wollte ich Sie, ich meine dich, auch gerade fragen.

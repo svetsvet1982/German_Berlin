@@ -1,7 +1,7 @@
 # 3부 〈Frühlings Erwachen〉 · 10화 Nacht an der Elbe (엘베 강변의 밤)
 
 - **레벨:** C2 (호칭: «du»; 문어체와 역사적 어휘)
-- **시기·장소:** 5월 29일 토요일 새벽 ~ 밤, 드레스덴 엘베 강변과 호텔
+- **시기·장소:** 5월 28일 금요일 밤, 드레스덴 엘베 강변과 호텔
 - **등장인물:** Mira, Jonas
 - **줄거리:** 드레스덴에서 하룻밤을 묵기로 한 두 사람은 엘베 강변의 밤길을 걷는다. 1945년 2월의 폭격과 외할머니의 기억, 케스트너의 도시라는 사실이 대화에 스민다. 호프만스탈의 〈외적 삶의 발라드〉를 읽으며 두 사람은 '변해 가는 것을 두려워하는 마음'을 서로에게 고백한다.
 - **인용:** 호프만스탈 〈외적 삶의 발라드〉(T43)
@@ -23,7 +23,7 @@
 9. **Jonas:** Und was blieb ihr in Erinnerung?
 10. **Mira:** Der Geruch. Ein Geruch von Rauch und Papier. Sie sagte, die Stadt habe tagelang nach verbranntem Papier gerochen.
 11. **Jonas:** Bücher, die brannten.
-12. **Mira:** Die Bibliothek ist zum Teil verbrannt, die Landesbibliothek wurde schwer getroffen. Hunderttausende Bände sind verloren gegangen.
+12. **Mira:** Auch die Landesbibliothek wurde schwer getroffen. Hunderttausende Bände sind verloren gegangen.
 13. **Jonas:** Und dann hat man begonnen, zu restaurieren.
 14. **Mira:** Ja. Mein Großvater war einer von denen, die aus dem Schutt gerettet haben, was zu retten war.
 15. **Jonas:** Das ist ein Erbe, das schwer wiegt.
@@ -37,12 +37,12 @@
 
 21. **Jonas:** Und doch ist es auch Kästners Stadt. Er wurde hier geboren, in der Königsbrücker Straße, in der Neustadt.
 22. **Mira:** Wirklich? Das war mir nicht bewusst.
-23. **Jonas:** Ja. In «Als ich ein kleiner Junge war» beschreibt er seine Kindheit in Dresden. Die Straßenbahn, die Küche, die Mutter, die ihn zu allem trieb.
+23. **Jonas:** Ja. In «Als ich ein kleiner Junge war» beschreibt er seine Kindheit in Dresden. Die Straßenbahn, die Küche, die Mutter, die alles für ihn tat.
 24. **Mira:** Dann könnten wir seine Straße finden. Dort, wo wir heute waren.
 25. **Jonas:** Wir waren genau in seiner Straße. Das Haus vierundachtzig liegt nur ein paar hundert Meter von seinem Geburtshaus entfernt.
 26. **Mira:** Zwei Dichter, ein Buchbinder und eine Restauratorin in einer Straße. Das ist ein bemerkenswerter Zufall.
 27. **Jonas:** Oder die Strategie einer Stadt, Menschen anzulocken, die an Bücher glauben.
-28. **Mira:** Kästner hat die Bücherverbrennung beobachtet, du hast es in der Lesestube gesagt.
+28. **Mira:** Kästner hat die Bücherverbrennung mit eigenen Augen gesehen. Daran haben wir am Bebelplatz gedacht.
 29. **Jonas:** Und dann hat er sich entschieden, nicht auszuwandern. Er wollte Zeuge sein.
 30. **Mira:** Dieses Bleiben ist ein anderes Wort für Mut und für Schuld.
 31. **Mira:** Ich denke gerade an das Wort «Bleiben». Ich habe mich immer für einen Menschen gehalten, der bleibt.
@@ -68,7 +68,7 @@
 48. **Jonas:** Und der Dichter schaut zu. Ohne Trost.
 49. **Mira:** «Und immer weht der Wind, und immer wieder vernehmen wir und reden viele Worte und spüren Lust und Müdigkeit der Glieder.»
 50. **Jonas:** «Lust und Müdigkeit der Glieder». Das ist das Leben, das sich im Alltag verliert.
-51. **Mira:** Und der Schluss: «Was frommt das alles uns und diese Spiele, die wir doch groß und ewig einsam sind und wandernd nimmer suchen irgendein Ziel?»
+51. **Mira:** Und später: «Was frommt das alles uns und diese Spiele, die wir doch groß und ewig einsam sind und wandernd nimmer suchen irgend Ziele?»
 52. **Jonas:** Das ist eine Frage ohne Antwort. Und vielleicht deshalb so schön.
 53. **Mira:** Ich lese es als Warnung vor dem Leben, das nur geschieht.
 54. **Jonas:** Oder als Mahnung, den Moment zu halten, bevor die Früchte fallen.

@@ -1,9 +1,9 @@
 # 3부 〈Frühlings Erwachen〉 · 4화 Lektor und Autor (편집자와 작가)
 
-- **레벨:** C1 (호칭: 업무 «Sie»; 미라에게 «du»)
+- **레벨:** C1 (호칭: 업무 «Sie»)
 - **시기·장소:** 4월 13일 화요일 오전, 출판사 〈Verlag Zur Blauen Blume〉 크로이츠베르크 사무실
-- **등장인물:** Jonas, Dieter Falk (사장), Wolfgang Hahn (작가), Petra (비서), Mira (전화)
-- **줄거리:** 까다로운 작가 한이 자신의 원고를 3분의 1로 줄이라는 요나스의 편집안에 반발한다. 사장 팔크는 요나스가 수잔네의 제안을 거절한 것을 알게 되고, 요나스는 '잊힌 이름들' 시리즈를 제안한다. 괴테의 〈무대 서막〉 구절을 두고 '많이 가져오는 것'과 '깊이 있는 것'의 논쟁이 벌어진다.
+- **등장인물:** Jonas, Dieter Falk (사장), Wolfgang Hahn (작가), Petra (비서)
+- **줄거리:** 까다로운 작가 한이 자신의 원고를 3분의 1로 줄이라는 요나스의 편집안에 반발한다. 사장 팔크는 요나스가 수잔네의 제안을 거절한 것을 이미 알고 있고, 요나스는 '잊힌 이름들' 시리즈를 제안한다. 괴테의 〈무대 서막〉 구절을 두고 '많이 가져오는 것'과 '깊이 있는 것'의 논쟁이 벌어진다.
 - **인용:** 괴테 《파우스트》 1부 〈무대 서막〉(T70)
 
 ---
@@ -16,7 +16,7 @@
 2. **Jonas:** Zwei? Er ist zwanzig Minuten zu früh. Das ist kein gutes Zeichen.
 3. **Petra:** Bei Herrn Hahn ist nichts ein gutes Zeichen. Er hat gesagt, er wolle «eine ernsthafte Unterredung».
 4. **Jonas:** Danke, Petra. Ist Herr Falk schon im Haus?
-5. **Petra:** Er kommt gegen elf. Er hat gesagt, Sie sollen ihn nicht warten lassen.
+5. **Petra:** Er kommt gegen elf. Er hat gesagt, Sie sollen den Autor nicht warten lassen.
 6. **Jonas:** Und wenn der Autor mich warten lässt?
 7. **Petra:** Das ist etwas anderes. Der Autor darf das.
 8. **Jonas:** Dann gehe ich hinein. Wünschen Sie mir Glück.
@@ -41,11 +41,11 @@
 24. **Jonas:** Es ist Atmosphäre, aber der Leser wartet seit Seite zwanzig auf die Begegnung mit der Hauptfigur.
 25. **Wolfgang Hahn:** Der Leser darf warten. Er soll sich in die Welt einfinden.
 26. **Jonas:** Er findet sich ein, wenn die Welt ihn braucht. Im Moment braucht sie ihn nur als Zuschauer.
-27. **Wolfgang Hahn:** Ich erinnere Sie daran, dass Thomas Mann auf siebzig Seiten ein Begräbnis beschreibt.
+27. **Wolfgang Hahn:** Ich erinnere Sie daran, dass Thomas Mann seitenlang ein Weihnachtsfest beschreibt.
 28. **Jonas:** Und dass sein Verleger Samuel Fischer ihn gebeten hat, die «Buddenbrooks» zu kürzen.
 29. **Wolfgang Hahn:** Und Mann hat sich geweigert. Das spricht für mich.
-30. **Jonas:** Es spricht für beides. Fischer hat den Rat gegeben und die Geduld gehabt, und Mann hat am Ende selbst gestrichen, wo es nötig war.
-31. **Wolfgang Hahn:** Das ist eine Behauptung ohne Beleg.
+30. **Jonas:** Es spricht für beides. Fischer hat den Rat gegeben und dann den Mut gehabt, den Roman ungekürzt zu drucken. Aber nicht jeder ist Thomas Mann.
+31. **Wolfgang Hahn:** Das wird sich noch zeigen.
 32. **Wolfgang Hahn:** Sie kennen sich überraschend gut aus für einen Verlagsangestellten.
 33. **Jonas:** Ich bin Lektor, Herr Hahn. Wenn ich mich nicht auskennen würde, wären wir beide in Schwierigkeiten.
 34. **Wolfgang Hahn:** Gut. Dann zeigen Sie mir, was Sie streichen würden.
@@ -95,12 +95,12 @@
 70. **Dieter Falk:** Wissen Sie, was im «Faust» im Vorspiel auf dem Theater steht? Der Direktor sagt: «Wer vieles bringt, wird manchem etwas bringen.»
 71. **Jonas:** «Und jeder geht zufrieden aus dem Haus.» Ich kenne den Satz.
 72. **Dieter Falk:** Das ist mein Prinzip als Verleger. Breites Programm, damit jeder etwas findet.
-73. **Jonas:** Und mein Prinzip ist das Gegenteil: wenige Bücher, dafür tiefe.
+73. **Jonas:** Und mein Prinzip ist das Gegenteil: wenige Bücher, dafür mit Tiefe.
 74. **Dieter Falk:** Das ist der Unterschied zwischen einem Verleger und einem Lektor.
-75. **Jonas:** Oder zwischen einem Theaterdirektor und einem Dichter. Auch im Vorspiel streiten sie darüber.
+75. **Jonas:** Oder zwischen einem Theaterdirektor und einem Dichter. Genau darüber streiten sie ja im Vorspiel.
 76. **Dieter Falk:** Sie haben Goethe gut gelesen. Der Dichter hält dagegen: «Was glänzt, ist für den Augenblick geboren; das Echte bleibt der Nachwelt unverloren.»
 77. **Jonas:** Das ist mein Programm.
-78. **Dieter Falk:** Und der Direktor antwortet: «Gebt Ihr ein Stück, so gebt es gleich in Stücken!»
+78. **Dieter Falk:** Und der Direktor sagt auch: «Gebt Ihr ein Stück, so gebt es gleich in Stücken!»
 79. **Jonas:** Aber nur, wenn die Stücke gut sind.
 80. **Dieter Falk:** Wir kommen nicht weiter, wenn wir Goethe gegeneinander zitieren.
 
@@ -112,12 +112,12 @@
 84. **Jonas:** Das ist ein sehr großzügiges Angebot.
 85. **Dieter Falk:** Es ist ein Experiment. Ich halte es für sinnvoll, einen guten Lektor zu halten, auch wenn er teuer ist.
 86. **Jonas:** Danke, Herr Falk. Ich werde Sie nicht enttäuschen.
-87. **Dieter Falk:** Das hoffe ich. Und noch etwas: Sie haben ein Vorstellungsgespräch bei Susanne abgelehnt. Das sagt etwas über Ihre Loyalität.
+87. **Dieter Falk:** Das hoffe ich. Und noch etwas: Sie haben das Angebot von Susanne abgelehnt. Das sagt etwas über Ihre Loyalität.
 88. **Jonas:** Es sagt eher etwas über meine Sturheit.
 89. **Dieter Falk:** Auch das ist eine Qualität im Verlagswesen.
-90. **Jonas:** Ich möchte noch etwas sagen. Ich werde im Sommer eventuell ein halbes Jahr mehr von zu Hause arbeiten. Aus familiären Gründen.
-91. **Dieter Falk:** Familiären Gründen? Gibt es etwas, das ich wissen sollte?
-92. **Jonas:** Es ist noch nichts entschieden. Aber es könnte sein, dass meine Freundin in einer anderen Stadt arbeitet.
+90. **Jonas:** Ich möchte noch etwas sagen. Kann sein, dass ich im Sommer öfter von zu Hause arbeite. Aus privaten Gründen.
+91. **Dieter Falk:** Private Gründe? Gibt es etwas, das ich wissen sollte?
+92. **Jonas:** Nichts Schlimmes. Ich möchte nur mehr Zeit für meine Freundin haben.
 93. **Dieter Falk:** Ihre Freundin. Sie haben sie noch nie erwähnt.
 94. **Jonas:** Ich habe sie im Herbst kennengelernt. Sie ist Restauratorin.
 95. **Dieter Falk:** Das passt zu Ihnen. Nun, wenn sich etwas ergibt, sagen Sie es mir rechtzeitig.
@@ -135,6 +135,6 @@
 
 - **원문:** «Wer vieles bringt, wird manchem etwas bringen; / Und jeder geht zufrieden aus dem Haus.»
 - **한글 해석:** "많이 가져오는 사람은 여러 사람에게 무언가를 줄 수 있다. 그러면 모두가 만족해서 집으로 돌아간다."
-- **작품 속 맥락:** 《파우스트》 1부(1808)의 '무대 서막(Vorspiel auf dem Theater)'에서 극장 지배인이 시인과 희극배우를 상대로 관객의 취향에 맞는 공연을 요구하며 하는 말이다. 시인은 "작은 것을 존중하지 않는 자가 누구냐"고 맞서며 예술의 깊이를 주장해, 흥행과 문학의 갈등이 이 서막에서 이미 다뤄진다.
-- **대화 속 맥락:** 사장 팔크는 폭넓은 프로그램의 원칙으로 이 구절을 인용하고, 요나스는 '적게, 그러나 깊게'를 주장한다. 둘은 괴테를 서로 인용하며 맞서다 '파일럿 3권'이라는 타협에 이른다. 사업과 취향의 균형을 둘러싼 이 협상은 4부에서 요나스가 드레스덴 지부를 제안하는 배경이 된다.
+- **작품 속 맥락:** 《파우스트》 1부(1808)의 '무대 서막(Vorspiel auf dem Theater)'에서 극장 지배인이 시인과 희극배우를 상대로 관객의 취향에 맞는 공연을 요구하며 하는 말이다. 시인은 "번쩍이는 것은 순간을 위해 태어나지만 진짜는 후세에 남는다"며 예술의 깊이를 주장해, 흥행과 문학의 갈등이 이 서막에서 이미 다뤄진다.
+- **대화 속 맥락:** 사장 팔크는 폭넓은 프로그램의 원칙으로 이 구절을 인용하고, 요나스는 '적게, 그러나 깊게'를 주장한다. 둘은 괴테를 서로 인용하며 맞서다 '파일럿 3권'이라는 타협에 이른다. 사업과 취향의 균형을 둘러싼 이 협상은 4부에서 팔크가 요나스에게 경영 승계를 제안하는 밑바탕이 된다.
 - **출전:** J. W. von Goethe, «Faust. Der Tragödie erster Teil» (1808), «Vorspiel auf dem Theater»

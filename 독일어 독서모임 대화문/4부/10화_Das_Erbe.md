@@ -13,8 +13,8 @@
 *12월 18일 토요일 오전. 쾨니히스브뤼커 슈트라세 84번지.*
 
 1. **Mira:** Hier ist es. Königsbrücker Straße vierundachtzig.
-2. **Jonas:** Es ist ein Papierladen. «Papeterie am Platz».
-3. **Mira:** Früher stand darüber «Buchbinderei W. Hoffmann». Ich habe das Foto gesehen, es hing im Treppenhaus meiner Großeltern.
+2. **Jonas:** Das Café ist weg. Jetzt ist es ein Papierladen: «Papeterie am Platz».
+3. **Mira:** Im Mai hing darüber noch das alte Schild «Buchbinderei W. Hofmann». Jetzt ist es weg.
 4. **Jonas:** Jetzt ist es ein Geschäft mit Kalendern, Füllern und Briefpapier.
 5. **Mira:** Das ist nicht das Schlimmste. Hier wurde wenigstens weiter mit Papier gearbeitet.
 6. **Jonas:** Gehen wir hinein?
@@ -24,7 +24,7 @@
 10. **Jonas:** Und wenn er es sagen würde?
 11. **Mira:** Dann würde ich weinen. Und er würde mir ein Taschentuch aus Kleisterpapier reichen.
 12. **Jonas:** Das klingt nach einem ziemlich guten Mann.
-13. **Mira:** Er war streng, still und stolz. Ich war fünf, als er starb. Ich erinnere mich an den Geruch von Leim und Leder.
+13. **Mira:** Er war streng, still und stolz. Ich war noch ein Baby, als er starb. Und doch bilde ich mir ein, mich an den Geruch von Leim und Leder zu erinnern.
 14. **Jonas:** Der Geruch bleibt oft länger als das Gesicht.
 15. **Mira:** Ich möchte ihn jetzt riechen.
 16. **Jonas:** Dann gehen wir hinein.
@@ -37,11 +37,11 @@
 
 21. **Frau Lehmann:** Guten Tag. Kann ich Ihnen helfen? Oder möchten Sie sich erst umsehen?
 22. **Mira:** Ich wollte nur kurz hineinschauen. Mein Großvater hatte hier früher eine Buchbinderei.
-23. **Frau Lehmann:** Hoffmann? Walter Hoffmann?
+23. **Frau Lehmann:** Hofmann? Walter Hofmann?
 24. **Mira:** Ja! Sie kennen den Namen?
 25. **Frau Lehmann:** Es steht noch im Mietvertrag. Und im Keller liegt eine Kiste mit der Aufschrift «W. H.».
 26. **Mira:** Eine Kiste?
-27. **Frau Lehmann:** Wir haben sie vor drei Jahren beim Umbau gefunden. Ich wollte sie schon wegwerfen, aber mein Mann sagte: «Das ist keine Kiste, das ist ein Archiv.»
+27. **Frau Lehmann:** Die Vorbesitzerin vom Café hat sie uns im Keller dagelassen. Ich wollte sie schon wegwerfen, aber mein Mann sagte: «Das ist keine Kiste, das ist ein Archiv.»
 28. **Jonas:** Dürfen wir sie sehen?
 29. **Frau Lehmann:** Natürlich. Kommen Sie mit, der Keller ist gleich hinten.
 30. **Mira:** Es riecht nach Stein und altem Papier.
@@ -51,9 +51,9 @@
 34. **Jonas:** Soll ich helfen?
 35. **Mira:** Nein. Ich möchte es selbst tun.
 36. **Jonas:** Was ist darin?
-37. **Mira:** Da ist ein Schneidebrett. Drei Pressbretter. Eine Handvoll Bindfaden. Und ein Falzbein, genau wie meines.
+37. **Mira:** Da ist ein Schneidebrett. Drei Pressbretter. Eine Handvoll Bindfaden. Und ein Falzbein, genau wie das, das ich im Mai hier bekommen habe.
 38. **Frau Lehmann:** Und das Heft hier. Ein Werkbuch, wie es aussieht. Es ist in schwarzes Leinen gebunden.
-39. **Mira:** Mein Gott. Seine Handschrift. «Arbeitsbuch Walter Hoffmann, angefangen am ersten April neunzehnhundertzweiundfünfzig.»
+39. **Mira:** Mein Gott. Seine Handschrift. «Arbeitsbuch Walter Hofmann, angefangen am ersten April neunzehnhundertzweiundfünfzig.»
 40. **Frau Lehmann:** Es gehört Ihnen. Ich habe es nur aufbewahrt.
 
 ## Szene 3. Das Werkbuch (41~60)
@@ -71,9 +71,9 @@
 51. **Mira:** Es klingt wie Goethe. Er hat Faust gern gelesen, das habe ich von meiner Großmutter gehört.
 52. **Jonas:** «Was du ererbt von deinen Vätern hast, erwirb es, um es zu besitzen.»
 53. **Mira:** Genau das. Erwirb es, um es zu besitzen.
-54. **Jonas:** Faust sagt es im ersten Monolog, in der Nacht, bevor Wagner kommt.
+54. **Jonas:** Faust sagt es in der Nacht, nach dem Gespräch mit Wagner, wieder allein im Studierzimmer.
 55. **Mira:** Er sitzt im engen Studierzimmer, umgeben von Erbstücken, die ihm nichts mehr sagen.
-56. **Jonas:** Und doch gibt er ihnen am Ende einen Sinn, indem er sie annimmt.
+56. **Jonas:** Und er weiß: Was man nicht nützt, wird zur schweren Last.
 57. **Mira:** Geerbt ist nicht, was man bloß bekommt. Es muss durch Arbeit zu etwas Eigenem werden.
 58. **Jonas:** Du restaurierst das Heft.
 59. **Mira:** Ich restauriere nicht bloß das Heft. Ich versuche, meinen Großvater zu verstehen.
@@ -115,7 +115,7 @@
 85. **Jonas:** Soll ich dir Tee machen?
 86. **Mira:** Ja, bitte. Und lass das Fenster einen Spalt offen. Ich möchte den Leim riechen, der aus dem Papier kommt.
 87. **Jonas:** Es riecht nach Holz.
-88. **Mira:** Es riecht nach ihm. Nach seinem Pfeifentabak, den hat er im Laden geraucht, trotz Verbot.
+88. **Mira:** Es riecht nach ihm. Meine Großmutter hat erzählt, dass er im Laden Pfeife geraucht hat, trotz Verbot.
 89. **Jonas:** Mira? Darf ich etwas sagen?
 90. **Mira:** Ja.
 91. **Jonas:** Du wirkst anders als im November. Du wirkst gesammelt.
@@ -137,6 +137,6 @@
 
 - **원문:** «Was du ererbt von deinen Vätern hast, / Erwirb es, um es zu besitzen.»
 - **한글 해석:** "네가 조상에게서 물려받은 것을, 진정으로 소유하기 위해 스스로 얻어 내라."
-- **작품 속 맥락:** 파우스트가 좁은 서재에서 첫 독백 중, 쓸모없이 쌓여 있는 선조의 유물을 보며 하는 말이다(Vers 682–683). 물려받은 것은 그냥 받는 것만으로는 내 것이 되지 않으며, 거기에 노동과 이해가 더해져야 한다는 뜻으로 독일어권에서 자주 인용된다.
+- **작품 속 맥락:** 파우스트가 바그너가 나간 뒤 좁은 서재에서 이어지는 독백 중, 쓸모없이 쌓여 있는 선조의 유물을 보며 하는 말이다(Vers 682–683). 물려받은 것은 그냥 받는 것만으로는 내 것이 되지 않으며, 거기에 노동과 이해가 더해져야 한다는 뜻으로 독일어권에서 자주 인용된다.
 - **대화 속 맥락:** 미라가 외할아버지의 작업 일지를 발견하고 "유산은 그것을 찾는 사람의 것"이라는 문장을 읽자, 요나스가 이 구절을 떠올린다. 일지를 복원하고 가족의 침묵에 대해 어머니와 이야기하는 과정이 '받은 것을 내 것으로 만드는' 일이며, 드레스덴에 머무는 이유가 직업만이 아니라 가족사까지 확장된다.
 - **출전:** J. W. von Goethe, «Faust. Der Tragödie erster Teil» (1808), «Nacht» (Vers 682–683)

@@ -12,7 +12,7 @@
 
 *11월 2일 월요일, 밤 열한 시 반. 노이쾰른의 미라의 집. 책상 위 스탠드 불빛과 구겨진 종이들.*
 
-1. **Mira:** Liebe Frau... nein. Lieber Jonas. Das klingt zu steif.
+1. **Mira:** Sehr geehrter Herr Weber... nein. Das klingt zu steif.
 2. **Mira:** Hallo Jonas. Zu locker.
 3. **Mira:** Jonas, bevor ich anfange, möchte ich sagen... Nein, das klingt nach einer Kündigung.
 4. **Mira:** Lieber Jonas, ich schreibe dir, weil ich es dir nicht ins Gesicht sagen kann.
@@ -20,7 +20,7 @@
 6. **Mira:** Wie fängt man an? Mit dem Wetter? Mit dem Buchmesse-Kaffee?
 7. **Mira:** Ich schreibe es jetzt einfach auf, ohne nachzudenken. So wie bei einer Restaurierung: Erst reinigen, dann prüfen, dann kleben.
 8. **Mira:** «Lieber Jonas, du hast mir auf der Rückfahrt versprochen, dass du mir als Erste sagst, was du entscheidest. Aber ich will nicht, dass du das wegen mir tust.»
-9. **Mira:** Das ist gut. Das sage ich aber nicht in dem Ton, in dem ich es meine.
+9. **Mira:** Das ist gut. Aber es klingt nicht in dem Ton, in dem ich es meine.
 10. **Mira:** «Ich habe Angst, dass ich zu schnell bin. Dass ich dir etwas sage, was ich selbst noch nicht verstehe.»
 11. **Mira:** Vier Zeilen, und mein Herz klopft wie vor einer Prüfung.
 12. **Mira:** «Ich weiß nur: Seit dem Abend mit dem Stuhl ist etwas anders. Ich warte donnerstags auf den Donnerstag.»
@@ -28,7 +28,7 @@
 14. **Mira:** Ich lasse es. «Du musst nichts antworten. Aber ich wollte, dass du es weißt.»
 15. **Mira:** Mit einer Unterschrift? «Deine Mira» wäre zu intim. «Mira Lindner» zu kühl. Nur «Mira».
 16. **Mira:** Es ist halb eins. Der siebte Entwurf. Ich nehme den.
-17. **Mira:** Umschlag, Briefmarke habe ich nicht, ich werfe ihn persönlich ein. Dann muss ich nicht warten.
+17. **Mira:** Umschlag. Eine Briefmarke habe ich nicht, ich werfe ihn persönlich ein. Dann muss ich nicht warten.
 18. **Mira:** Quatsch. Natürlich warte ich. Das ist ja der Sinn eines Briefes.
 19. **Mira:** Schlafen. Ich muss schlafen. Morgen früh gehe ich zum Briefkasten.
 20. **Mira:** Gute Nacht, lieber Jonas. Auch wenn du es nicht hörst.
@@ -75,12 +75,12 @@
 51. **Lale:** Weil du jedes Mal zusammenzuckst, wenn dein Handy leuchtet.
 52. **Mira:** Ich habe ihm einen Brief geschrieben.
 53. **Lale:** Einen Brief? Mit Papier und Briefumschlag?
-54. **Mira:** Ja. Ich habe ihn Montag eingeworfen. Er hat bis jetzt nicht geantwortet.
-55. **Lale:** Zwei Tage sind noch keine Ewigkeit.
+54. **Mira:** Ja. Ich habe ihn gestern Morgen eingeworfen. Er hat bis jetzt nicht geantwortet.
+55. **Lale:** Ein Tag ist noch keine Ewigkeit.
 56. **Mira:** Nein, aber es fühlt sich an wie eine.
 57. **Lale:** Was hast du ihm geschrieben?
 58. **Mira:** Nichts Besonderes. Dass ich ihn mag. Ein bisschen mehr als erwartet.
-59. **Lale:** Das ist alles? Ich dachte, du hast ein Gedicht geschickt.
+59. **Lale:** Das ist alles? Ich dachte, du hättest ein Gedicht geschickt.
 60. **Mira:** Gedichte sind für Donnerstage.
 
 ## Szene 4. Liebes-Lied (61~80)
@@ -93,7 +93,7 @@
 64. **Mira:** Vielleicht.
 65. **Helene:** Wir fangen schon an. Ich habe heute ein Gedicht ausgesucht, das ich eigentlich für später aufheben wollte.
 66. **Lale:** Welches?
-67. **Helene:** Ein Liebesgedicht von Rilke. Es heißt «Liebes-Lied», in der Neuen Gedichte. Mira, möchten Sie lesen?
+67. **Helene:** Ein Liebesgedicht von Rilke. Es heißt «Liebes-Lied», aus den «Neuen Gedichten». Mira, möchten Sie lesen?
 68. **Mira:** Ich? Warum ich?
 69. **Helene:** Weil Sie in letzter Zeit sehr genau lesen. Und weil mir scheint, dass es zu Ihnen passt.
 70. **Mira:** Gut. «Wie soll ich meine Seele halten, dass sie nicht an deine rührt? Wie soll ich sie hinheben über dich zu andern Dingen?»
@@ -106,7 +106,7 @@
 77. **Konrad:** Zwei Saiten, ein Bogen. Das ist Physik und Poesie in einem Satz.
 78. **Mira:** «Auf welches Instrument sind wir gespannt? Und welcher Spieler hat uns in der Hand? O süßes Lied.»
 79. **Helene:** Danke, Mira. Das war schön.
-80. **Mira:** Entschuldigung, ich habe vergessen, das Buch umzublättern.
+80. **Mira:** Entschuldigung, meine Stimme hat ein bisschen gezittert.
 
 ## Szene 5. Eine Postkarte (81~100)
 
@@ -116,10 +116,10 @@
 84. **Konrad:** Rilke. «Liebes-Lied». Mira hat es vorgelesen.
 85. **Jonas:** Wirklich? Das tut mir leid. Das ist eines meiner liebsten Gedichte.
 86. **Mira:** Es gibt keinen Grund, sich zu entschuldigen.
-87. **Jonas:** Doch. Mira, kann ich dich kurz sprechen? Draußen?
+87. **Jonas:** Doch. Mira, kann ich Sie kurz sprechen? Draußen?
 88. **Helene:** Gehen Sie nur. Wir lesen weiter.
 89. **Mira:** Was ist denn los?
-90. **Jonas:** Ich habe deinen Brief bekommen. Gestern Abend lag er im Briefkasten, zwischen Werbung und einer Rechnung.
+90. **Jonas:** Ich habe deinen Brief bekommen. Am Dienstagabend lag er im Briefkasten, zwischen Werbung und einer Rechnung.
 91. **Mira:** Und?
 92. **Jonas:** Ich habe ihn dreimal gelesen. Dann habe ich versucht, dir zu antworten. Vier Seiten, viel zu lang und zu kompliziert.
 93. **Mira:** Und wo sind die vier Seiten?

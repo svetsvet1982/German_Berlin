@@ -10,10 +10,10 @@
 
 ## Szene 1. Südkreuz (1~20)
 
-*11월 26일 금요일 밤 열한 시. 베를린 남십자역에서 요나스의 집으로.*
+*11월 26일 금요일 밤 열한 시. 베를린 쥐트크로이츠역에서 요나스의 집으로.*
 
 1. **Jonas:** Da bist du. Der Zug hatte zwanzig Minuten Verspätung.
-2. **Mira:** Zweiundzwanzig. Ich habe jede Minute gezählt, im Speisewagen, zwischen Kaffeesatz und Kaltem Schnitzel.
+2. **Mira:** Zweiundzwanzig. Ich habe jede Minute gezählt, im Speisewagen, zwischen Kaffeesatz und kaltem Schnitzel.
 3. **Jonas:** Gib mir den Koffer.
 4. **Mira:** Nein. Gib mir deine Hand.
 5. **Jonas:** Hier. Sie ist kalt.
@@ -125,7 +125,7 @@
 95. **Frau Brandt:** Dass nicht die Zeit gestundet ist, sondern wir. Wir sind Gäste. Die Uhr gehört uns nicht.
 96. **Frau Brandt:** Es ist nicht tröstlich, aber es befreit. Wer weiß, dass er Gast ist, benimmt sich besser.
 97. **Mira:** Das werde ich mir merken, wenn ich in Dresden im Lesesaal sitze.
-98. **Frau Brandt:** Und jetzt trinken Sie einen Tee, bevor die Kunden kommen.
+98. **Frau Brandt:** Und jetzt trinken Sie einen Tee, bevor er kalt wird.
 99. **Jonas:** Mit Honig?
 100. **Frau Brandt:** Mit Honig und dem Respekt vor der Zeit.
 

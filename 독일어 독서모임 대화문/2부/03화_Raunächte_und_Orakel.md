@@ -30,14 +30,14 @@
 16. **Lale:** Wie das Bleigießen an Silvester, nur mit Wachs.
 17. **Marek:** Ganz genau. Blei ist heute zu giftig, deshalb nehmen wir Wachs. Das ist ökologisch und poetisch.
 18. **Helene:** Konrad hat bereits die Kerzenstummel geschmolzen.
-19. **Konrad:** In diesem Topf. Und hier ist der Schlüssel, ein echter Dietrich aus meiner Werkstatt.
+19. **Konrad:** In diesem Topf. Und hier ist der Schlüssel, ein alter Bartschlüssel aus meiner Werkstatt.
 20. **Helene:** Dann beginnen wir.
 
 ## Szene 2. Wachsgießen (21~40)
 
 21. **Helene:** Wer möchte zuerst gießen? Sie, Lale?
 22. **Lale:** Gern. Ich halte den Schlüssel, Marek gießt, richtig?
-23. **Marek:** Genau. Wir benötigen ruhige Hände, damit das Wachs durch das Schlüsselloch läuft.
+23. **Marek:** Genau. Wir benötigen ruhige Hände, damit das Wachs durch das Loch im Schlüssel läuft.
 24. **Lale:** Eins, zwei, drei. Jetzt!
 25. **Konrad:** Es zischt! Und, was kommt heraus?
 26. **Lale:** Hm. Das sieht aus wie ein kleiner Vogel. Oder ein Buch, das aufgeschlagen ist.
@@ -48,7 +48,7 @@
 31. **Marek:** Das klingt wie ein Satz aus einem Existenzialistenfilm. Also los. Eins, zwei, drei.
 32. **Lale:** Oh! Das ist ein Herz. Zumindest sieht es so aus.
 33. **Marek:** Ein Herz? Das ist gefährlich.
-34. **Helene:** Ein Herz kann vieles bedeuten. Liebe, aber auch Verletzbarkeit. Marek, in welchem Jahr sind Sie geschieden worden?
+34. **Helene:** Ein Herz kann vieles bedeuten. Liebe, aber auch Verletzbarkeit. Marek, wie lange sind Sie schon geschieden?
 35. **Marek:** Vor drei Jahren. Und ich habe geglaubt, es sei vorbei.
 36. **Helene:** Es ist nie vorbei, Marek. Es verändert sich nur.
 37. **Mira:** Ist es nicht seltsam, dass wir in Gebilden aus Wachs so viel erkennen?
@@ -87,13 +87,13 @@
 64. **Marek:** Der Rhythmus ist unglaublich. Man hört die Hufe.
 65. **Konrad:** Bürger hat die Lautmalerei bewusst eingesetzt. Man hört den Galopp schon im Satzbau.
 66. **Helene:** Der Reiter fordert sie auf, mit ihm zu reiten. Er sagt, sie müssten noch in dieser Nacht hundert Meilen zurücklegen, um ihre Hochzeitskammer zu erreichen.
-67. **Jonas:** Und sie steigt auf, ohne zu fragen, wer er ist.
-68. **Helene:** Sie fragt nicht, weil sie nichts mehr zu verlieren hat. Und dann beginnt der Ritt. «Graut Liebchen auch? Der Mond scheint hell! Hurra! Die Toten reiten schnell! Graut Liebchen auch vor Toten?»
+67. **Jonas:** Und sie steigt auf, ohne zu merken, dass er tot ist.
+68. **Helene:** Sie zweifelt nicht, weil sie nichts mehr zu verlieren hat. Und dann beginnt der Ritt. «Graut Liebchen auch? Der Mond scheint hell! Hurra! Die Toten reiten schnell! Graut Liebchen auch vor Toten?»
 69. **Konrad:** Der Refrain ist wie ein Trommelschlag. «Die Toten reiten schnell». Ich habe ihn als Kind auswendig gelernt.
 70. **Mira:** Er ist unheimlich, weil er so beschwingt klingt.
 71. **Lale:** Und warum wirkt er trotzdem so modern?
 72. **Helene:** Weil Bürger die Volkssprache benutzt, nicht die Gelehrtensprache. Er schreibt, wie man erzählt.
-73. **Konrad:** Die Gelehrten haben ihn dafür verspottet. Goethe auch.
+73. **Konrad:** Später haben ihn manche dafür hart kritisiert. Schiller zum Beispiel.
 74. **Helene:** Das ist Bürgers Kunstgriff. Der Schrecken wird musikalisch. Der Leser will weiterreiten, obwohl er weiß, wohin es geht.
 75. **Lale:** Und wohin geht es?
 76. **Helene:** Zu einem Friedhof. Der Reiter ist ein Skelett, und die Hochzeitskammer ist ein Grab.
@@ -123,7 +123,7 @@
 97. **Jonas:** Wirklich?
 98. **Mira:** Ja. Wachs ist ein gutes Material. Man kann es wieder schmelzen und neu formen.
 99. **Jonas:** Das gefällt mir. Das ist wie eine kleine Restaurierung.
-100. **Helene:** Dann wünsche ich Ihnen beiden eine gute Heimreise. Und bitte klingeln Sie nicht um Mitternacht an meiner Tür. Ich habe Geister genug.
+100. **Helene:** Dann wünsche ich Ihnen beiden einen guten Heimweg. Und bitte klingeln Sie nicht um Mitternacht an meiner Tür. Ich habe Geister genug.
 
 ---
 

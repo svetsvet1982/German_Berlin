@@ -1,6 +1,6 @@
 # 1부 〈Erste Seiten〉 · 1화 Der fremde Stuhl (낯선 의자)
 
-- **레벨:** B1 (호칭 «Sie»; 모임 안에서는 «Sie»)
+- **레벨:** B1 (호칭 «Sie»)
 - **시기·장소:** 9월 10일 목요일 저녁, 샤를로텐부르크 자비니 광장의 고서점 〈Antiquariat Brandt〉 안쪽 방 〈Lesestube〉
 - **등장인물:** Jonas, Mira, Helene, Konrad, Marek, Lale
 - **줄거리:** 새 시즌 첫 모임에 늦게 도착한 요나스는 빈자리라고 생각한 의자에 앉는다. 하지만 그 의자는 미라가 몇 년째 앉아 온 자리였다. 작은 소동 뒤에 헬레네가 헤세의 시로 시즌을 연다. 서로 소개하고, 요나스는 첫 숙제를 받는다.
@@ -13,7 +13,7 @@
 *9월 10일 목요일, 저녁 일곱 시. 자비니 광장 뒤뜰의 서점 안쪽 방.*
 
 1. **Jonas:** Entschuldigung! Ist das hier die Lesestube? Ich habe die Tür im Hof nicht gleich gefunden.
-2. **Lale:** Ja, Sie sind richtig. Kommen Sie rein! Wir fangen gleich an.
+2. **Lale:** Ja, hier sind Sie richtig. Kommen Sie rein! Wir fangen gleich an.
 3. **Marek:** Jonas! Da bist du ja. Ich dachte schon, du hast es dir anders überlegt.
 4. **Jonas:** Fast. Ich bin dreimal um den Savignyplatz gelaufen, bevor ich den Hof gefunden habe.
 5. **Marek:** Das passiert allen. Komm, ich stelle dich vor. Das ist Frau Dr. Brandt, ihr gehört die Buchhandlung.
@@ -52,7 +52,7 @@
 35. **Helene:** Die Kekse stehen in der Dose neben dem Samowar. Es sind selbst gebackene.
 36. **Jonas:** Ein Samowar? Wirklich?
 37. **Helene:** Ein Geschenk eines alten Freundes aus Moskau. Er steht seit zwanzig Jahren hier.
-38. **Jonas:** Das ist mein Lieblingsraum, glaube ich schon jetzt.
+38. **Jonas:** Ich glaube, das ist jetzt schon mein Lieblingsraum.
 39. **Mira:** Warten Sie, bis Sie uns streiten hören.
 40. **Jonas:** Ich freue mich darauf.
 
@@ -88,7 +88,7 @@
 65. **Helene:** Wir unterbrechen nicht, Herr Weber. Aber ich verzeihe es Ihnen, weil Sie neu sind.
 66. **Jonas:** Entschuldigung.
 67. **Helene:** Weiter. «Es muss das Herz bei jedem Lebensrufe bereit zum Abschied sein und Neubeginne.»
-68. **Mira:** Ich mag besonders die nächste Zeile.
+68. **Mira:** Ich mag besonders die Zeile, die kurz danach kommt.
 69. **Helene:** Dann lesen Sie sie, Mira.
 70. **Mira:** «Und jedem Anfang wohnt ein Zauber inne, der uns beschützt und der uns hilft, zu leben.»
 71. **Lale:** Das passt zu heute. Ein neuer Gast, ein neuer Stuhl, ein neuer Anfang.

@@ -2,7 +2,7 @@
 
 - **레벨:** B1 (호칭: 의료진 «Sie», 가족 «du»)
 - **시기·장소:** 1월 20~22일, 드레스덴 SLUB → 베를린 샤리테 병원(Mitte)
-- **등장인물:** Mira, Jonas, Renate, Dr. Aydın, Dr. Gruber, Helene
+- **등장인물:** Mira, Jonas, Renate, Dr. Gruber, Dr. Aydın, Schaffner, Pfleger, Schwester
 - **줄거리:** 요나스의 어머니 레나테가 넘어져 샤리테 병원에 입원한다. 미라는 그루버 박사의 허락을 받아 급히 베를린으로 가고, 수술을 기다리는 밤을 요나스와 함께한다. 레나테가 괴테의 〈신적인 것〉 첫 행을 간호사들 앞에서 외우고, 미라는 처음으로 그녀의 곁을 지킨다.
 - **인용:** 괴테 〈신적인 것〉(«Das Göttliche») (T88)
 
@@ -29,9 +29,9 @@
 15. **Dr. Gruber:** Natürlich, Frau Lindner. Was ist passiert?
 16. **Mira:** Die Mutter meines Freundes liegt im Krankenhaus. In Berlin. Ich möchte heute noch fahren.
 17. **Dr. Gruber:** Das tut mir leid. Fahren Sie. Nehmen Sie drei Tage frei.
-18. **Mira:** Wirklich? Ich habe doch erst sieben Tage Urlaub.
+18. **Mira:** Wirklich? Das ist doch sehr kurzfristig.
 19. **Dr. Gruber:** Das regeln wir später. Familie geht vor.
-20. **Mira:** Vielen Dank, Herr Doktor.
+20. **Mira:** Vielen Dank, Frau Doktor.
 
 ## Szene 2. Im Zug (21~40)
 
@@ -71,7 +71,7 @@
 47. **Mira:** Renate. Wie geht es dir?
 48. **Renate:** Schlecht. Aber ich bin froh, dass du da bist. Dein Zug hatte keine Verspätung?
 49. **Mira:** Nein. Heute war die Bahn pünktlich.
-50. **Renate:** Dann ist ein Wunder geschehen. Setz dich. Sie sagen, ich habe eine Hüfte aus Titan bekommen.
+50. **Renate:** Dann ist ein Wunder geschehen. Setz dich. Sie sagen, ich bekomme eine Hüfte aus Titan.
 51. **Mira:** Morgen früh. Dann bist du die modernste Frau in Zehlendorf.
 52. **Renate:** Nur wenn ich bis dahin nicht auf den Tisch springe und singe.
 53. **Mira:** Singen darfst du. Aber bitte erst nach der Narkose.
@@ -85,7 +85,7 @@
 
 ## Szene 4. Hühnersuppe (61~80)
 
-*1월 21일 금요일 새벽 한 시. 병원 복도.*
+*1월 21일 금요일 새벽 0시 30분. 병원 복도.*
 
 61. **Jonas:** Du bist schon wieder hier? Es ist halb eins. Du solltest schlafen.
 62. **Mira:** Ich kann nicht. Ich habe Kaffee aus dem Automaten. Möchtest du auch einen?
@@ -101,7 +101,7 @@
 72. **Mira:** Jetzt machen wir es zusammen.
 73. **Jonas:** Du musst morgen nicht hierbleiben. Du hast Arbeit in Dresden.
 74. **Mira:** Ich bleibe bis Sonntag. Dr. Gruber hat es erlaubt.
-75. **Mira:** Ja. Sie haben mir sogar gute Besserung gewünscht, den Kollegen. Lukas hat eine Karte unterschrieben.
+75. **Mira:** Ja. Die Kollegen lassen sogar gute Besserung wünschen. Lukas hat mir eine Karte mitgegeben.
 76. **Jonas:** Lukas? Der mit dem Faust-Zettel?
 77. **Mira:** Genau. Er hat «Im Anfang war die Tat» auf die Karte geschrieben.
 78. **Jonas:** Das ist ein guter Wunsch für eine Operation.
@@ -128,7 +128,7 @@
 94. **Renate:** Ich bin gerade die, der geholfen wird. Das ist auch eine Aufgabe.
 95. **Schwester:** Es wird nicht lange dauern. Zwei Stunden, höchstens.
 96. **Renate:** Mira, gib mir deine Hand.
-97. **Renate:** Du bist wärmer als der Flur.
+97. **Renate:** Deine Hand ist wärmer als der Flur.
 98. **Mira:** Das ist ein Kompliment, oder?
 99. **Renate:** Es ist die Wahrheit. Und jetzt geht. Sonst fange ich an zu weinen.
 100. **Jonas:** Bis gleich, Mama. Wir warten hier.

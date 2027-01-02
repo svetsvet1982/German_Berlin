@@ -23,7 +23,7 @@
 9. **Jonas:** Ich möchte weiter Bücher machen, die mir wichtig sind. Aber ich möchte auch mehr Geld und ein Team.
 10. **Mira:** Das ist verständlich. Beides ist wichtig.
 11. **Jonas:** Ich fühle mich wie ein Esel zwischen zwei Heuhaufen. Er verhungert, weil er sich nicht entscheiden kann.
-12. **Mira:** Das ist ein berühmtes Bild. Es ist von Buridan.
+12. **Mira:** Das ist ein berühmtes Bild: Buridans Esel.
 13. **Jonas:** Siehst du, selbst jetzt belehrst du mich.
 14. **Mira:** Entschuldige. Ich habe nur laut gedacht.
 15. **Jonas:** Nein, das ist schön. Dein Wissen beruhigt mich.
@@ -53,7 +53,7 @@
 36. **Jonas:** Wenn du ihn aufschreibst, nimm bitte meinen Namen dazu. Für mein Ego.
 37. **Mira:** Jonas Weber, Dichter der Nacht.
 38. **Jonas:** Das klingt gut. Das hätte ich gern auf meiner Visitenkarte.
-39. **Mira:** Dann bräuchte Susanne gar keine Karte mehr.
+39. **Mira:** Dann bräuchtest du Susannes Karte gar nicht mehr.
 40. **Mira:** Danke. Ich fühle mich schon etwas ruhiger.
 
 ## Szene 3. Der Mond ist aufgegangen (41~60)
@@ -66,7 +66,7 @@
 46. **Mira:** Ich habe immer eins da. Falls ich nicht schlafen kann.
 47. **Jonas:** Das ist ein guter Brauch.
 48. **Mira:** Ich habe ihn von meiner Großmutter.
-49. **Mira:** So. Es ist von Matthias Claudius, dem Dichter des «Abendlieds». «Der Mond ist aufgegangen, die goldnen Sternlein prangen am Himmel hell und klar.»
+49. **Mira:** So. Es ist das «Abendlied» von Matthias Claudius. «Der Mond ist aufgegangen, die goldnen Sternlein prangen am Himmel hell und klar.»
 50. **Jonas:** Das kenne ich. Das haben wir in der Grundschule gesungen.
 51. **Mira:** «Der Wald steht schwarz und schweiget, und aus den Wiesen steiget der weiße Nebel wunderbar.»
 52. **Jonas:** Das ist wunderschön. «Der weiße Nebel wunderbar». Ich sehe ihn.
@@ -85,7 +85,7 @@
 62. **Jonas:** Es ist ein Gebet, oder?
 63. **Mira:** Ja. Claudius war ein tiefgläubiger Mensch. Aber er schreibt so schlicht, dass man es auch ohne Glauben versteht.
 64. **Jonas:** Und wie endet es?
-65. **Mira:** «Gott, lass uns ruhig schlafen und unsern kranken Nachbarn auch!»
+65. **Mira:** «Verschon uns, Gott! mit Strafen, und lass uns ruhig schlafen! Und unsern kranken Nachbar auch!»
 66. **Jonas:** Das ist ein schöner Schluss. Der kranke Nachbar. Wie Frau Schröder.
 67. **Mira:** Genau. Man betet nicht nur für sich selbst.
 68. **Jonas:** Das gefällt mir. Ich glaube, ich habe selten für andere gebetet.

@@ -3,7 +3,7 @@
 - **레벨:** C1 (호칭: 연인 «du», 종업원 «Sie»)
 - **시기·장소:** 2월 13일 일요일, 라이프치히 중앙역과 아우어바흐스 켈러
 - **등장인물:** Mira, Jonas, Kellner, Schaffner
-- **줄거리:** 다툼 이튿날, 두 사람은 베를린과 드레스덴의 정중간인 라이프치히에서 만난다. 미라는 연장 계약을, 요나스는 경영 제안을 서로 설명하고, 냅킨 위에 베를린–드레스덴–프랑크푸르트를 잇는 '운행표'를 그린다. 괴테의 〈변화 속의 지속〉이 그 계획의 정신이 된다.
+- **줄거리:** 다툼 이틀 뒤, 두 사람은 베를린과 드레스덴에서 비슷한 거리인 라이프치히에서 만난다. 미라는 연장 계약을, 요나스는 경영 제안을 서로 설명하고, 냅킨 위에 베를린–드레스덴–프랑크푸르트를 잇는 '운행표'를 그린다. 괴테의 〈변화 속의 지속〉이 그 계획의 정신이 된다.
 - **인용:** 괴테 〈변화 속의 지속〉(«Dauer im Wechsel») (T65)
 
 ---
@@ -23,13 +23,13 @@
 9. **Jonas:** Ich habe auch Dinge gesagt, die ich nicht hätte sagen sollen.
 10. **Mira:** Welche?
 11. **Jonas:** Dass du mir eine Entscheidung abverlangst, die nicht fair ist. Das war übertrieben.
-12. **Mira:** Nein, es war ehrlich. Ich habe dir erzählt, was ich will, nachdem ich es schon entschieden hatte, ohne dich zu fragen.
+12. **Mira:** Nein, es war ehrlich. Ich habe tagelang allein gegrübelt, ohne dich zu fragen.
 13. **Jonas:** Und ich habe dir erzählt, was ich will, mit der Fassade eines Plans.
 14. **Mira:** Wir sind beide Menschen, die Regeln lieben und das Wichtigste dabei vergessen.
 15. **Jonas:** Und das wäre?
 16. **Mira:** Dass man Regeln macht, um sich zu sehen, nicht um sich zu kontrollieren.
 17. **Jonas:** Das ist ein schöner Satz.
-18. **Mira:** Er stammt von dir. Du hast ihn im November gesagt, als wir über die erste Regel sprachen.
+18. **Mira:** Er stammt von dir. Du hast ihn im August gesagt, als wir über die erste Regel sprachen.
 19. **Jonas:** Ich vergesse meine eigenen Sätze.
 20. **Jonas:** Komm her. Ich nehme dich in den Arm, mitten in der Bahnhofshalle.
 
@@ -42,7 +42,7 @@
 23. **Mira:** Wo Faust den Studenten beim Zauberwein zusieht. Ich wollte schon immer einmal hierher.
 24. **Kellner:** Sie kommen wegen Goethe?
 25. **Mira:** Ja. Er soll hier als Student gewesen sein.
-26. **Kellner:** Es heißt so. Er hat auch seine Szene daraus gemacht. Mephisto zaubert Wein aus den Tischplatten.
+26. **Kellner:** So heißt es. Und er hat eine Szene daraus gemacht. Mephisto zaubert Wein aus den Tischplatten.
 27. **Jonas:** Zaubern Sie auch?
 28. **Kellner:** Leider nicht. Ich bringe nur die Suppe.
 29. **Mira:** Dann nehmen wir zwei Suppen und eine Karaffe Wein.
@@ -66,16 +66,16 @@
 44. **Jonas:** Es sei denn, wir ändern eine.
 45. **Mira:** Welche?
 46. **Jonas:** Meine. Ich frage Falk, ob die Geschäftsführung nicht auch aus zwei Orten geführt werden kann.
-47. **Mira:** Aus zwei Orten? Er will einen Büroverlag.
+47. **Mira:** Aus zwei Orten? Er will einen Chef, der im Büro sitzt.
 48. **Jonas:** Er will einen Verlag, der funktioniert. Wir haben Telefon, Video, E-Mail und eine Bahn, die zwei Stunden braucht.
 49. **Mira:** Und meine Bedingung?
-50. **Jonas:** Du fragst Gruber, ob die Verlängerung auf ein Jahr verkürzt werden kann. Oder ob ein Teil der Arbeit in Berlin gemacht wird, mit dem Staatsbibliotheks-Labor.
+50. **Jonas:** Du fragst Gruber, ob die Verlängerung auf ein Jahr verkürzt werden kann. Oder ob ein Teil der Arbeit in Berlin gemacht wird, zum Beispiel mit der Werkstatt der Staatsbibliothek.
 51. **Mira:** Das ist möglich. Gruber hat ohnehin eine Kooperation. Ich müsste nur fragen.
 52. **Jonas:** Dann zeichnen wir. Hier, die Serviette. Links Berlin, rechts Dresden.
 53. **Mira:** Und unten in der Mitte Leipzig. Als Zwischenstation.
 54. **Jonas:** Von Juli an: Du arbeitest drei Tage in Dresden, zwei in Berlin.
 55. **Mira:** Und du?
-56. **Jonas:** Vier Tage in Berlin, ein Tag mobil. Ich fahre am Donnerstagabend zu dir, am Sonntag zurück.
+56. **Jonas:** Vier Tage in Berlin, ein Tag mobil. An den Wochenenden sind wir abwechselnd hier und dort.
 57. **Mira:** Das sind zwei Wohnungen, zwei Mieten, zwei Bahnkarten.
 58. **Jonas:** Und im Oktober ein gemeinsames Wochenende in Frankfurt, auf der Messe. Du zeigst mir deinen Stand der Restaurierung, und ich zeige dir meinen Stand mit den Büchern.
 59. **Mira:** Unser Fahrplan.
@@ -127,7 +127,7 @@
 97. **Jonas:** Es hat bestimmt eine Außenstelle in Berlin.
 98. **Mira:** Und in Dresden. Jonas, dein Zug.
 99. **Jonas:** Verweile doch.
-100. **Mira:** Du bist zu spät. Geh. Ich winke, bis du kein Punkt mehr bist.
+100. **Mira:** Du kommst noch zu spät. Geh. Ich winke, bis du kein Punkt mehr bist.
 
 ---
 

@@ -1,8 +1,8 @@
 # 2부 〈Winterreise〉 · 10화 Eifersucht (질투)
 
 - **레벨:** C1 (호칭: 친구끼리 «du», 직장 동료에게 «du»/«Sie» 혼용)
-- **시기·장소:** 2월 17일 수요일 저녁, 국립도서관(포츠다머 슈트라세) 전시 개막식 → 카페
-- **등장인물:** Jonas, Mira, Daniel (미라의 동료), Julia (다니엘의 약혼자), Marek
+- **시기·장소:** 2월 17일 수요일 저녁, 국립도서관(포츠다머 슈트라세) 전시 개막식 → 도서관 입구 앞
+- **등장인물:** Jonas, Mira, Daniel (미라의 동료), Julia (다니엘의 약혼자, 언급만), Marek
 - **줄거리:** 국립도서관 복원부 전시 〈Papier und Zeit〉 개막식에서 요나스는 미라와 8년을 함께 일한 동료 다니엘의 친밀한 태도에 불편해진다. 말없이 먼저 자리를 뜬 요나스는 마레크 앞에서 질투를 인정하고, 마레크는 하이네의 〈한 젊은이가 한 처녀를 사랑한다〉로 놀리면서 위로한다.
 - **인용:** 하이네 〈한 젊은이가 한 처녀를 사랑한다〉(T72)
 
@@ -22,12 +22,12 @@
 8. **Daniel:** Hoffentlich nur Gutes. Wir haben einander schon so viele Bücher in die Hände gegeben, dass wir uns blind verstehen.
 9. **Mira:** Das stimmt. Wir haben mal ein Buch zu zweit repariert, ohne zu sprechen. Zwei Stunden lang.
 10. **Daniel:** Und es war das beste Ergebnis des Jahres. Weißt du noch? Das Gebetbuch.
-11. **Mira:** Natürlich. Mit der Schnürung aus Leinen.
-12. **Daniel:** Und die verrückte Hausnummer, die du in den Einband gezeichnet hast.
+11. **Mira:** Natürlich. Mit der Heftung aus Leinenfaden.
+12. **Daniel:** Und die verrückte Hausnummer, die du auf den Schutzkarton gezeichnet hast.
 13. **Mira:** Das war keine Hausnummer, das war ein Notenschlüssel.
 14. **Jonas:** Ihr scheint euch sehr gut zu kennen.
 15. **Mira:** Ja. Wir sitzen seit Jahren Rücken an Rücken.
-16. **Daniel:** Und ich weiß genau, wann sie müde ist, weil sie dann Summen anfängt. Immer dasselbe Lied.
+16. **Daniel:** Und ich weiß genau, wann sie müde ist, weil sie dann zu summen anfängt. Immer dasselbe Lied.
 17. **Mira:** Du übertreibst.
 18. **Daniel:** Ich übertreibe nicht. Das Lied heißt «Der Mond ist aufgegangen».
 19. **Jonas:** Wirklich? Ausgerechnet das?
@@ -49,8 +49,8 @@
 32. **Jonas:** Der Protagonist bin ich nicht. Ich bin der Typ, der im Foyer steht und Sekt trinkt.
 33. **Marek:** Das ist auch eine wichtige Rolle. Der Beobachter.
 34. **Jonas:** Danke, Marek. Das ist kein Trost.
-35. **Marek:** Ich wollte nicht trösten, ich wollte erklären. Du hast Eifersucht.
-36. **Jonas:** Ich habe keine Eifersucht.
+35. **Marek:** Ich wollte nicht trösten, ich wollte erklären. Du bist eifersüchtig.
+36. **Jonas:** Ich bin nicht eifersüchtig.
 37. **Marek:** Natürlich nicht. Du hast nur gerade dreimal an deinem Glas gerochen, ohne zu trinken.
 38. **Jonas:** Ich prüfe die Qualität.
 39. **Marek:** Dann hör auf zu prüfen und fang an zu fühlen.
@@ -58,7 +58,7 @@
 
 ## Szene 3. Zwei Minuten (41~60)
 
-41. **Daniel:** Komm, Mira, ich zeige dir noch kurz das neue Falzbein. Das geht in der Werkstatt schneller.
+41. **Daniel:** Komm, Mira, ich zeige dir noch kurz das neue Falzbein. In der Werkstatt geht das ganz schnell.
 42. **Mira:** Jetzt? Ich bin mit Jonas hier.
 43. **Daniel:** Zwei Minuten. Er kann solange die Vitrinen anschauen.
 44. **Mira:** Jonas, ich bin gleich zurück. Ist das in Ordnung?
@@ -94,9 +94,9 @@
 71. **Jonas:** Bitte nicht.
 72. **Marek:** «Ein Jüngling liebt ein Mädchen, die hat einen andern erwählt; der andre liebt eine andre und hat sich mit dieser vermählt.»
 73. **Jonas:** Danke, Marek. Das hilft gar nicht.
-74. **Marek:** Es ist ironisch gemeint. Heine macht sich darüber lustig, dass Liebe immer eine Kette von Verfehlungen ist.
+74. **Marek:** Es ist ironisch gemeint. Heine macht sich darüber lustig, dass Liebe immer eine Kette von Missverständnissen ist.
 75. **Jonas:** Ich verstehe es. Aber heute Abend möchte ich nicht über Ketten nachdenken.
-76. **Marek:** Dann beende ich das Zitat: «Das Mädchen nimmt aus Ärger den ersten besten Mann, der ihr in den Weg gelaufen; der Jüngling ist übel dran.»
+76. **Marek:** Dann beende ich das Zitat: «Das Mädchen heiratet aus Ärger den ersten besten Mann, der ihr in den Weg gelaufen; der Jüngling ist übel dran.»
 77. **Jonas:** Der Jüngling ist übel dran. Das trifft es.
 78. **Jonas:** Und wer bin ich in dieser Geschichte?
 79. **Marek:** Das weiß man erst am Schluss: «Es ist eine alte Geschichte, doch bleibt sie immer neu; und wem sie just passieret, dem bricht das Herz entzwei.»
@@ -120,7 +120,7 @@
 92. **Jonas:** Nein. Du bleibst bei deinen Kollegen. Es ist dein Abend.
 93. **Mira:** Jonas, bitte. Sag mir, was los ist.
 94. **Jonas:** Ich möchte heute nicht darüber sprechen.
-95. **Mira:** Dann sagen wir uns morgen? Wir treffen uns zum Mittag?
+95. **Mira:** Dann reden wir morgen? Wir treffen uns zum Mittag?
 96. **Jonas:** Ich muss morgen früh in den Verlag. Ich melde mich.
 97. **Mira:** Gut. Dann schlaf gut.
 98. **Mira:** Übrigens, Daniel ist verlobt. Mit Julia, der Kollegin aus der Buchbinderei. Falls du dich fragst.

@@ -23,7 +23,7 @@
 9. **Mira:** Ich habe ein Angebot aus Dresden bekommen. Und ich habe mich mit Jonas gestritten.
 10. **Helene:** Ich weiß. Er hat mich nicht angerufen, aber Konrad hat mir gestern beim Bäcker eine halbe Stunde lang erzählt, wie es um Sie steht.
 11. **Mira:** Konrad weiß es?
-12. **Helene:** Konrad weiß alles. Er hat Utes Fenster zum Hof.
+12. **Helene:** Konrad weiß alles. Er und Ute wohnen gegenüber, und Utes Küchenfenster sieht alles.
 13. **Mira:** Das ist unheimlich.
 14. **Helene:** Es ist Berlin. Wir wohnen dicht aufeinander und tun, als wüssten wir nichts.
 15. **Mira:** Ich bin dreißig Jahre alt und habe keine Ahnung, was ich will.
@@ -61,7 +61,7 @@
 *6월 4일 금요일, 저녁 여덟 시.*
 
 41. **Jonas:** Frau Brandt, ich hoffe, ich komme nicht ungelegen. Es ist Freitagabend.
-42. **Helene:** Herr Weber. Sie kommen spät, aber nicht zu spät. Der zweite Gast des Tages. Setzen Sie sich.
+42. **Helene:** Herr Weber. Sie kommen spät, aber nicht zu spät. Der zweite Gast in dieser Woche. Setzen Sie sich.
 43. **Jonas:** Der zweite? Wer war der erste?
 44. **Helene:** Das Wort «Diskretion» habe ich in meinem Leben oft benutzt. Ich benutze es auch jetzt.
 45. **Jonas:** Verstanden. Ich bin hier, weil ich nicht weiß, was ich tun soll.
@@ -76,24 +76,24 @@
 54. **Helene:** Sie dauert so lange wie die Liebe. Aber sie wird leichter, wenn man sie gemeinsam trägt.
 55. **Jonas:** Mira hat mich beschuldigt, ich wolle keine Verantwortung tragen.
 56. **Helene:** Und wollen Sie?
-57. **Jonas:** Ich fürchte, dass ich es nicht kann. Dass ich sie nur halte, wenn ich sie loslasse.
+57. **Jonas:** Ich fürchte, dass ich es nicht kann. Und dass ich sie nur halten kann, wenn ich sie loslasse.
 58. **Helene:** Das ist keine Schwäche. Das ist eine erstaunlich genaue Beschreibung von Liebe.
 59. **Jonas:** Sie machen es mir leicht.
 60. **Helene:** Nein. Ich mache es Ihnen klar. Das ist etwas anderes.
 
 ## Szene 4. Patmos (61~80)
 
-61. **Helene:** Ich möchte Ihnen ein Gedicht vorlesen, Herr Weber. Ich habe es heute Vormittag schon einmal vorgelesen.
+61. **Helene:** Ich möchte Ihnen ein Gedicht vorlesen, Herr Weber. Ich habe es gestern Vormittag schon einmal vorgelesen.
 62. **Jonas:** Der erste Gast?
 63. **Helene:** Ich verrate nichts. Es ist von Friedrich Hölderlin. Die ersten Zeilen der Hymne «Patmos».
 64. **Jonas:** «Nah ist und schwer zu fassen der Gott.»
 65. **Helene:** Sie kennen es.
-66. **Jonas:** Es ist der berühmteste Anfang der deutschen Hymnen. Aber ich weiß nicht, wie es weitergeht.
+66. **Jonas:** Es ist einer der berühmtesten Hymnenanfänge der deutschen Literatur. Aber ich weiß nicht, wie es weitergeht.
 67. **Helene:** «Wo aber Gefahr ist, wächst das Rettende auch.»
 68. **Helene:** Es ist ein Satz, der in jede Krise passt. Er sagt nicht, dass die Gefahr verschwindet. Er sagt nur, dass im selben Boden, aus dem sie wächst, auch das Rettende wächst.
 69. **Jonas:** Wie ein Unkraut und eine Heilpflanze auf demselben Beet.
-70. **Helene:** Genau. Mira kennt ihn auch. Ich habe ihn ihr heute früh gesagt.
-71. **Helene:** Nein. Wir wissen, was Hölderlin gehört hat. Ob es für Sie gilt, müssen Sie selbst entscheiden.
+70. **Helene:** Genau. Mira kennt ihn auch. Ich habe ihn ihr gestern gesagt.
+71. **Helene:** Freilich wissen wir nur, was Hölderlin gehofft hat. Ob es für Sie gilt, müssen Sie selbst entscheiden.
 72. **Jonas:** Und welche Gefahr ist es in meinem Fall?
 73. **Helene:** Die Gefahr, zu schweigen, weil man höflich sein will.
 74. **Jonas:** Und das Rettende?
@@ -106,7 +106,7 @@
 
 ## Szene 5. Der Satz (81~100)
 
-81. **Helene:** Ich habe noch etwas zu sagen, und dann lasse ich Sie gehen. Morgen ist der erste Samstag im Juni. Mira und Sie hatten Ihre Sonntage.
+81. **Helene:** Ich habe noch etwas zu sagen, und dann lasse ich Sie gehen. Übermorgen ist Sonntag. Sie und Mira hatten doch Ihre Sonntage.
 82. **Jonas:** Wir haben sie verschoben.
 83. **Helene:** Aber nicht aufgegeben. Ich lade Sie beide zum nächsten Donnerstag ein, zu einem gemeinsamen Abend in der Lesestube. Ohne Erklärung.
 84. **Jonas:** Ohne Erklärung?
@@ -118,10 +118,10 @@
 90. **Jonas:** Wir werden es versuchen.
 91. **Helene:** Versuchen genügt. Mehr kann man nicht verlangen.
 92. **Jonas:** Und Mira?
-93. **Helene:** Sie wird auch versuchen. Ich habe sie gesehen. Sie hat dasselbe Gesicht wie Sie, wenn Sie schweigen.
+93. **Helene:** Sie wird es auch versuchen. Ich habe sie gesehen. Sie hat dasselbe Gesicht wie Sie, wenn Sie schweigen.
 94. **Jonas:** Welches?
 95. **Helene:** Das Gesicht eines Menschen, der den anderen schützen will und ihn dabei verlässt.
-96. **Helene:** Ich habe es vierzig Jahre lang im Spiegel gesehen.
+96. **Helene:** Ich habe es jahrzehntelang im Spiegel gesehen.
 97. **Jonas:** Gute Nacht, Frau Brandt.
 98. **Helene:** Gute Nacht, Herr Weber. Und denken Sie an den Satz.
 99. **Jonas:** Welchen?

@@ -1,14 +1,14 @@
 # 3부 〈Frühlings Erwachen〉 · 8화 Kleists Grab am Wannsee (반제의 클라이스트 묘)
 
 - **레벨:** C1 (호칭: «du»)
-- **시기·장소:** 5월 23일 일요일 오후, S-Bahn S7 → 반제 → 작은 반제(클라이스트 묘) → 하벨 강변
+- **시기·장소:** 5월 23일 일요일 오후, S-Bahn S1 → 반제 → 작은 반제(클라이스트 묘) → 하벨 강변
 - **등장인물:** Mira, Jonas, Kioskverkäuferin (매점 직원)
 - **줄거리:** 일요일 산책을 반제로 옮긴 두 사람은 작은 호숫가의 클라이스트 묘에 간다. 클라이스트가 드레스덴에서 살던 시절과 평생의 불안, 그리고 《미하엘 콜하스》의 첫 문장이 이야기의 중심이다. 미라는 드레스덴 결정을 앞두고 '불안하되 절망하지 않는 법'을 말한다.
 - **인용:** 클라이스트 《미하엘 콜하스》(T70)
 
 ---
 
-## Szene 1. S7 (1~20)
+## Szene 1. S1 (1~20)
 
 *5월 23일 일요일, 오후 두 시. 반제 역에서 호수로 가는 길.*
 
@@ -22,7 +22,7 @@
 8. **Mira:** Und hast du es genommen?
 9. **Jonas:** Nicht oft. Ich bin eher der Typ, der wartet, bis das Boot verschwunden ist.
 10. **Mira:** Wo ist das Grab genau?
-11. **Jonas:** Am Kleinen Wannsee, am Ende der Bismarckstraße. Es liegt in einem kleinen Wäldchen.
+11. **Jonas:** Am Kleinen Wannsee, an der Bismarckstraße. Es liegt in einem kleinen Wäldchen.
 12. **Mira:** Ich war noch nie hier. Ich habe nur gelesen, dass er dort begraben ist, gemeinsam mit Henriette Vogel.
 13. **Jonas:** Es ist ein trauriger Ort, aber ein schöner. Die Leute legen Blumen und Steine hin.
 14. **Mira:** Und Zettel?
@@ -43,11 +43,11 @@
 24. **Mira:** Es ist schwer zu sagen, was man darüber sagen soll.
 25. **Jonas:** Man muss nichts sagen. Man steht still und denkt nach.
 26. **Mira:** Ich habe in der Schule «Die Marquise von O.» gelesen und mich gefragt, wie dieser Mann so genau über das Schweigen schreiben konnte.
-27. **Jonas:** Weil er selbst nie ruhig war. Er hat zwanzig Berufe angefangen und keinen beendet. Offizier, Student, Beamter, Journalist, Dramatiker.
+27. **Jonas:** Weil er selbst nie ruhig war. Er hat vieles angefangen und wenig beendet. Offizier, Student, Beamter, Journalist, Dramatiker.
 28. **Mira:** Und er war auch in Dresden.
 29. **Jonas:** Ja. Von 1807 bis 1809. Er hat dort die Zeitschrift «Phöbus» herausgegeben, gemeinsam mit Adam Müller.
 30. **Mira:** In Dresden. Ich wusste das nicht.
-31. **Jonas:** Er schrieb dort am «Zerbrochnen Krug» weiter und an der «Penthesilea». Es war seine produktivste Zeit.
+31. **Jonas:** Er hat dort die «Penthesilea» veröffentlicht und am «Käthchen von Heilbronn» geschrieben. Es war seine produktivste Zeit.
 32. **Mira:** Ausgerechnet in Dresden.
 33. **Jonas:** Er hat die Stadt geliebt, aber nie lange ausgehalten. Er wollte immer woanders hin.
 34. **Mira:** Wie ein Mensch, der nirgendwo ankommt.
@@ -60,7 +60,7 @@
 
 ## Szene 3. Unruhe (41~60)
 
-41. **Mira:** Weißt du, was ich nicht verstehe? Warum man so sehr leiden muss, um unruhig zu sein.
+41. **Mira:** Weißt du, was ich nicht verstehe? Warum man so sehr leiden muss, wenn man unruhig ist.
 42. **Jonas:** Man muss nicht leiden. Man muss nur etwas wollen.
 43. **Mira:** Wollen bedeutet doch auch, etwas zu riskieren.
 44. **Jonas:** Natürlich. Kleist hat alles riskiert. Und am Ende war nichts mehr übrig.
@@ -76,8 +76,8 @@
 54. **Jonas:** Und ich stehe auf dem Bahnsteig.
 55. **Mira:** Du stehst nicht auf dem Bahnsteig. Du sitzt im Wagen neben mir.
 56. **Jonas:** Und wenn der Zug nach Dresden fährt?
-57. **Mira:** Dann kommst du am Wochenende mit der Regionalbahn.
-58. **Jonas:** Und wenn ich nicht mitkommen will?
+57. **Mira:** Dann kommst du am Wochenende mit dem Zug.
+58. **Jonas:** Und wenn ich nicht kommen will?
 59. **Mira:** Das glaube ich nicht.
 60. **Jonas:** Ich glaube es auch nicht. Ich habe nur Angst.
 
@@ -94,10 +94,10 @@
 67. **Mira:** In «Michael Kohlhaas»?
 68. **Jonas:** Ja. Das ist die Geschichte eines Pferdehändlers an der Havel, der Gerechtigkeit fordert und dabei Gewalt anwendet.
 69. **Mira:** Wie lautet der erste Satz?
-70. **Jonas:** «An der Havel lebte, um die Mitte des sechzehnten Jahrhunderts, ein Rosshändler, namens Michael Kohlhaas, eines Schulmeisters Sohn, einer der rechtschaffensten zugleich und entsetzlichsten Menschen seiner Zeit.»
+70. **Jonas:** «An den Ufern der Havel lebte, um die Mitte des sechzehnten Jahrhunderts, ein Rosshändler, namens Michael Kohlhaas, Sohn eines Schulmeisters, einer der rechtschaffensten zugleich und entsetzlichsten Menschen seiner Zeit.»
 71. **Mira:** «Einer der rechtschaffensten zugleich und entsetzlichsten Menschen.» Das ist ein sehr starker Anfang.
 72. **Jonas:** Ein Satz, der alles enthält: Gerechtigkeit und Schrecken in einer Person.
-73. **Mira:** Das ist das Thema der Novelle: Dass ein Rechtsgefühl zur Besessenheit werden kann.
+73. **Mira:** Das ist das Thema der Novelle: dass ein Rechtsgefühl zur Besessenheit werden kann.
 74. **Jonas:** Und dass man selbst nicht weiß, wann es kippt.
 75. **Mira:** Kennst du das von dir?
 76. **Jonas:** Ja. Wenn ich ein Manuskript habe, das ich unbedingt retten will, werde ich manchmal ungerecht gegen den Autor.
@@ -108,8 +108,8 @@
 
 ## Szene 5. Sonnenuntergang (81~100)
 
-81. **Mira:** Die Sonne geht langsam unter. Die Havel wird golden.
-82. **Jonas:** Wir sollten bald gehen. Der letzte Zug fährt nicht vor zehn.
+81. **Mira:** Die Sonne steht schon tief. Die Havel wird golden.
+82. **Jonas:** Wir sollten bald gehen. Es wird spät.
 83. **Mira:** Es ist erst sieben. Wir haben Zeit.
 84. **Jonas:** Wenn du in Dresden bist, werden wir solche Sonntage vermissen.
 85. **Mira:** Wir werden andere haben. Die Elbe ist auch ein schöner Fluss.
@@ -126,8 +126,8 @@
 96. **Jonas:** Und wenn du nein sagst?
 97. **Mira:** Dann bleibe ich. Aber nicht wegen dir.
 98. **Jonas:** Sondern?
-99. **Mira:** Sondern, weil ich es will. Das ist der Unterschied.
-100. **Mira:** Genau. Komm, wir schauen uns noch das Boot dort an, bevor es verschwindet.
+99. **Mira:** Sondern weil ich es will. Das ist der Unterschied.
+100. **Mira:** Und jetzt komm, wir schauen uns noch das Boot dort an, bevor es verschwindet.
 
 ---
 
@@ -135,7 +135,7 @@
 
 ### 클라이스트, 《미하엘 콜하스》 — T70 (요나스)
 
-- **원문:** «An der Havel lebte, um die Mitte des sechzehnten Jahrhunderts, ein Roßhändler, namens Michael Kohlhaas, eines Schulmeisters Sohn, einer der rechtschaffensten zugleich und entsetzlichsten Menschen seiner Zeit.»
+- **원문:** «An den Ufern der Havel lebte, um die Mitte des sechzehnten Jahrhunderts, ein Roßhändler, namens Michael Kohlhaas, Sohn eines Schulmeisters, einer der rechtschaffensten zugleich und entsetzlichsten Menschen seiner Zeit.»
 - **한글 해석:** "하펠 강가에 16세기 중반, 교사의 아들인 말 장수 미하엘 콜하스라는 이가 살았는데, 그는 당대에서 가장 올곧으면서도 가장 끔찍한 사람 가운데 하나였다."
 - **작품 속 맥락:** 하인리히 폰 클라이스트의 중편 《미하엘 콜하스》(1810)의 첫 문장이다. 부당한 일을 당한 말 장수가 법의 정의를 요구하다 점점 폭력적인 복수자가 되는 이야기로, 정의감이 광기로 변하는 순간을 다룬다. 판본에 따라 철자(Roßhändler/Rosshändler)가 다를 수 있다.
 - **대화 속 맥락:** 반제의 클라이스트 묘를 찾은 두 사람은 하벨 강가에서 이 문장을 읽고, '올곧음과 끔찍함이 한 사람 안에 있다'는 말을 자신들의 고집(요나스는 원고에, 미라는 정확함에)에 비춰 본다. 클라이스트가 드레스덴에서 보낸 1807~1809년의 가장 생산적인 시기도 언급되어, 드레스덴 제안을 앞둔 미라의 결정에 문학적 배경을 더한다.

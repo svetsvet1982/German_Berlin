@@ -14,7 +14,7 @@
 
 1. **Mira:** Das ist unser Haus. Neunter Block, dritter Eingang. Achter Stock.
 2. **Jonas:** Es ist größer, als ich dachte. Und es sieht aus wie ein riesiger Legostein.
-3. **Mira:** Es ist ein Plattenbau aus den Siebzigern. Hier sind zehntausende Menschen eingezogen, als es noch keine Gärten gab.
+3. **Mira:** Es ist ein Plattenbau aus den Siebzigern. Hier sind zehntausende Menschen eingezogen, als es hier noch keine Grünanlagen gab.
 4. **Jonas:** Und jetzt gibt es Bäume und Spielplätze.
 5. **Mira:** Ja. Meine Eltern wohnen hier seit 1984. Sie haben die Wohnung damals zugeteilt bekommen.
 6. **Jonas:** Wie hat man sie bekommen?
@@ -71,10 +71,10 @@
 51. **Ingrid:** Und ein Stück Kuchen. Ich habe zwei gebacken: Mohn und Käse.
 52. **Jonas:** Mohn, bitte. Ich liebe Mohnkuchen.
 53. **Ben:** Wirklich? Das ist selten. Die meisten Westberliner sagen, er schmeckt komisch.
-54. **Jonas:** Ich bin Westberliner, ja. Aber ich habe einen Vater, der aus dem Osten kam.
+54. **Jonas:** Ich bin Westberliner, ja. Aber mein Vater stammte aus dem Osten.
 55. **Heinrich:** Ach. Woher?
 56. **Jonas:** Aus Friedrichshain. Er wurde 1961 als Fünfzehnjähriger zu einer Tante in den Westen geschickt.
-57. **Heinrich:** Das war ein schweres Los. Mein Vater hat in dieser Zeit versucht, zu fliehen, und wurde verhaftet.
+57. **Heinrich:** Das war ein schweres Los. Mein Vater hat zu dieser Zeit versucht zu fliehen, und wurde verhaftet.
 58. **Mira:** Das habe ich nie gewusst.
 59. **Heinrich:** Ich habe es dir nie erzählt. Es war nichts, worüber man sprach.
 60. **Jonas:** Dann haben unsere Familien mehr gemeinsam, als man denkt.
@@ -93,7 +93,7 @@
 70. **Jonas:** Wie schaut sie mich denn an?
 71. **Heinrich:** Wie jemanden, bei dem sie sich entspannen kann. Das habe ich bei ihr noch nie gesehen.
 72. **Jonas:** Das ist ein großes Kompliment.
-73. **Heinrich:** Aber ich habe eine Bitte. Treten Sie ihr nicht zu nahe, bevor sie bereit ist. Sie hat eine Mauer um sich, die sie selbst nicht sieht.
+73. **Heinrich:** Aber ich habe eine Bitte. Drängen Sie sie nicht, bevor sie bereit ist. Sie hat eine Mauer um sich, die sie selbst nicht sieht.
 74. **Jonas:** Ich weiß. Ich versuche, sie nicht einzureißen.
 75. **Heinrich:** Das ist die richtige Methode. Als Chemiker sage ich: Man erzwingt keine Reaktion. Man schafft die Bedingungen.
 76. **Jonas:** Und wenn die Bedingungen stimmen?
@@ -112,12 +112,12 @@
 86. **Jonas:** Der Kuchen ist wunderbar, Frau Lindner. Und das Rezept?
 87. **Ingrid:** Von meiner Mutter. Und die hat es von ihrer Mutter, aus Dresden.
 88. **Jonas:** Aus Dresden? Mira hat erzählt, dass ihr Großvater Buchbinder war.
-89. **Ingrid:** Mein Vater, ja. Er hatte einen kleinen Laden in der Neustadt, unweit der Königsbrücker Straße.
-90. **Mira:** Opa wollte immer, dass ich nach Dresden zurückgehe. Nach seinem Tod.
-91. **Ingrid:** Er hat es mir oft gesagt: «Mira soll in der Stadt leben, in der die Bücher zu Hause sind.»
-92. **Jonas:** Und was hast du geantwortet?
+89. **Ingrid:** Mein Vater, ja. Er hatte einen kleinen Laden in der Neustadt, in der Königsbrücker Straße.
+90. **Mira:** Mama sagt, Opa wollte, dass ich einmal nach Dresden gehe.
+91. **Ingrid:** Er hat es mir kurz vor seinem Tod gesagt: «Mira soll in der Stadt leben, in der die Bücher zu Hause sind.»
+92. **Jonas:** Und was haben Sie geantwortet?
 93. **Ingrid:** Dass sie ihren eigenen Weg finden wird. Und dass Berlin auch eine Stadt der Bücher ist.
-94. **Mira:** Ich habe ihn nie ganz verstanden. Aber vielleicht schaue ich einmal hin.
+94. **Mira:** Ich habe ihn ja nie richtig kennengelernt. Aber vielleicht schaue ich einmal hin.
 95. **Heinrich:** Dresden ist eine schöne Stadt. Auch wenn sie anders aussieht als früher.
 96. **Ben:** Es ist eine Barockstadt, wiederaufgebaut. Alles sieht ein bisschen zu neu aus.
 97. **Heinrich:** Aber die Menschen sind alt geblieben.
@@ -134,5 +134,5 @@
 - **원문:** «Der Apfel fällt nicht weit vom Stamm.»
 - **한글 해석:** "사과는 나무에서 멀리 떨어지지 않는다." (자식은 부모를 닮는다)
 - **작품 속 맥락:** 독일어권에서 널리 쓰이는 속담으로, 자녀가 부모의 성격과 습관을 닮았음을 뜻한다. 한국어의 "그 아버지에 그 아들"과 비슷하며, 칭찬과 가벼운 비꼼 어느 쪽으로도 쓰인다.
-- **대화 속 맥락:** 어머니 잉그리트가 정리 정돈에 집착하는 미라를 보며 "아버지를 닮았다"고 이 속담을 말하고, 마지막에도 한 번 더 되풀이한다. 마르찬의 판넨바우 집에서 요나스는 미라의 정리벽이 가족사(동독의 배급과 아버지의 화학)에서 온 것임을 알게 되고, 드레스덴 출신 외할아버지 이야기가 4부 〈Zwischen Elbe und Spree〉의 씨앗이 된다.
+- **대화 속 맥락:** 어머니 잉그리트가 정리 정돈에 집착하는 미라를 보며 "아버지를 닮았다"고 이 속담을 말하고, 마지막에도 한 번 더 되풀이한다. 마르찬의 판넨바우 집에서 요나스는 미라의 정리벽이 아버지에게서 물려받은 가족 내력임을 알게 되고, 드레스덴 출신 외할아버지 이야기가 4부 〈Zwischen Elbe und Spree〉의 씨앗이 된다.
 - **출전:** 독일어 속담

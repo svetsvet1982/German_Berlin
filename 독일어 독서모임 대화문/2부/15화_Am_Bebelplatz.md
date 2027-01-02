@@ -14,12 +14,12 @@
 
 1. **Konrad:** Meine Damen und Herren, willkommen zur ersten Führung unter dem Titel «Literarisches Berlin». Ich bin Ihr Fremdenführer, und ich verspreche: Es wird nicht lang.
 2. **Marek:** Konrad, Sie haben einen Regenschirm als Zeigestock dabei.
-3. **Konrad:** Das ist ein professionelles Requisit. Wir beginnen hier, vor der Humboldt-Universität. Dort hinten sehen Sie das Denkmal von Alexander und Wilhelm von Humboldt.
-4. **Lale:** Und dahinter das Hauptgebäude. Hier haben Hegel, Marx, Einstein und die Gebrüder Grimm gearbeitet.
-5. **Konrad:** Fast alle. Albert Einstein war nur eingeladen, hat aber geforscht. Und hier, auf der anderen Seite der Straße, befindet sich die Staatsoper.
+3. **Konrad:** Das ist ein professionelles Requisit. Wir beginnen hier, vor der Humboldt-Universität. Dort sehen Sie die Denkmäler von Alexander und Wilhelm von Humboldt.
+4. **Lale:** Und dahinter das Hauptgebäude. Hier haben Hegel, Marx, Einstein und die Gebrüder Grimm studiert oder gelehrt.
+5. **Konrad:** Fast richtig. Albert Einstein war vor allem an der Akademie, durfte aber hier lehren. Und hier, auf der anderen Seite der Straße, befindet sich die Staatsoper.
 6. **Helene:** Und genau dort hinten die Alte Bibliothek, die «Kommode», wegen der geschwungenen Fassade.
 7. **Jonas:** Wirklich? Ich wusste nicht, dass sie so heißt.
-8. **Mira:** Ich habe dort einmal gearbeitet. Als Praktikantin. Die Bücher in den Regalen sind noch heute von Hand katalogisiert.
+8. **Mira:** Früher war das die Königliche Bibliothek. Ich habe in meinem Praktikum ein paar alte Bände aus ihrem Bestand repariert.
 9. **Konrad:** Dann sind Sie unsere Expertin für Bücher, die nicht in Vergessenheit geraten dürfen.
 10. **Jonas:** Es ist ein wunderschöner Platz. Ich war schon hundertmal hier, aber nie so aufmerksam.
 11. **Marek:** Wir sehen eben nur, was wir kennen.
@@ -42,16 +42,16 @@
 25. **Lale:** Wie ein Grab für Bücher.
 26. **Konrad:** Nein. Wie ein Raum, der darauf wartet, dass jemand die Bücher zurückstellt.
 27. **Mira:** Das ist ein schöner Gedanke. Und ein schrecklicher.
-28. **Helene:** Ich habe als junge Frau meine Doktorarbeit über die verbrannten Dichter geschrieben. Damals konnte man den Platz nur aus dem Westen sehen, hinter der Mauer.
+28. **Helene:** Ich habe als junge Frau meine Doktorarbeit über die verbrannten Dichter geschrieben. Damals lag der Platz in Ost-Berlin, und für mich aus dem Westen war er weit weg.
 29. **Jonas:** Und er war ein Parkplatz, oder?
 30. **Helene:** Ja. Zu DDR-Zeiten parkten hier die Autos der Funktionäre. Ein Denkmal gab es nicht.
 31. **Lale:** Wann wurde dieses Denkmal gebaut?
 32. **Konrad:** 1995. Nach dem Mauerfall. Es hat lange gedauert, bis man die Wahrheit sichtbar gemacht hat.
 33. **Helene:** Und es hat noch länger gedauert, bis man wieder darüber sprechen konnte.
 34. **Marek:** Wer wurde damals verbrannt? Ich meine, welche Autoren?
-35. **Lale:** Marx, Heine, Kästner, Tucholsky, Brecht, Heinrich Mann, Zweig, Remarque, Kafka. Ich habe die Liste in meiner Arbeit über Kaléko. Sie selbst wurde erst 1938 mit Berufsverbot belegt.
+35. **Lale:** Marx, Heine, Kästner, Tucholsky, Brecht, Heinrich Mann, Zweig, Remarque, Kafka. Ich habe die Liste in meiner Arbeit über Kaléko. Ihre Bücher wurden erst später verboten, und 1938 ist sie emigriert.
 36. **Mira:** Auch Kästner stand an diesem Platz und sah zu, wie seine Bücher brannten.
-37. **Konrad:** Das ist wahr. Er ging inkognito unter die Menge. Eine Frau erkannte ihn und rief: «Dort steht Kästner!» Er ist geblieben.
+37. **Konrad:** Das ist wahr. Er hatte sich unter die Menge gemischt. Eine Frau erkannte ihn und rief: «Dort steht Kästner!» Er ist geblieben.
 38. **Jonas:** Er ist geblieben und hat zugesehen? Das ist erstaunlich mutig oder erstaunlich ohnmächtig.
 39. **Marek:** Wie hält man das aus?
 40. **Konrad:** Man hält es aus, indem man hinschaut.
@@ -64,14 +64,14 @@
 44. **Mira:** Nicht ganz. Man heilt keine Bücher. Man hält sie davon ab, weiter zu zerfallen.
 45. **Konrad:** Das ist ein schöner Satz für eine Restauratorin.
 46. **Mira:** Es ist der erste Satz meiner Ausbildung. Er stand in jedem Lehrbuch.
-47. **Marek:** Ich habe als Dramaturg oft über Zensur gesprochen. In Polen, unter dem Kommunismus, mussten wir Stücke umschreiben, damit sie aufgeführt werden durften.
+47. **Marek:** Ich habe als Dramaturg oft über Zensur gesprochen. Mein Vater hat mir erzählt, dass man in Polen unter dem Kommunismus Stücke umschreiben musste, damit sie aufgeführt werden durften.
 48. **Lale:** Und heute?
 49. **Marek:** Heute zensiert man anders. Man streicht Budgets, man ignoriert, man vergisst.
 50. **Jonas:** Ich sehe das als Lektor von der anderen Seite. Wir lesen jeden Tag Manuskripte, die nie gedruckt werden. Es ist keine Gewalt, aber es ist eine Auswahl.
 51. **Helene:** Auswahl ist nicht Zensur. Aber sie kann ein Anfang sein.
 52. **Konrad:** Es ist ein schmaler Grat.
-53. **Mira:** Herr Rosenthal hat mir erzählt, wie sein Vater den «Nathan» versteckt hat. Das Buch war damals schon verboten.
-54. **Lale:** Dann steht das Buch heute in der Werkstatt.
+53. **Mira:** Herr Rosenthal hat mir erzählt, wie sein Vater den «Nathan» versteckt hat. Das Stück durfte damals nicht mehr gespielt werden.
+54. **Lale:** Und jetzt liegt das Buch in deiner Werkstatt.
 55. **Mira:** Genau. Es hat überlebt, weil jemand es versteckt hat.
 56. **Jonas:** Das ist das Gegenstück zum Scheiterhaufen. Das Versteck.
 57. **Helene:** Man braucht beides: Menschen, die Bücher schreiben, und Menschen, die sie verstecken.
@@ -87,7 +87,7 @@
 64. **Marek:** «Das war ein Vorspiel nur, dort wo man Bücher verbrennt, verbrennt man auch am Ende Menschen.»
 65. **Mira:** Das ist unerträglich prophetisch.
 66. **Jonas:** Aus welchem Werk stammt es?
-67. **Helene:** Aus dem Drama «Almansor». Es spielt im maurischen Spanien. Dort verbrennt man den Koran. Heine schrieb den Satz 1821, hundert Jahre vor dem Nationalsozialismus.
+67. **Helene:** Aus dem Drama «Almansor». Es spielt im maurischen Spanien. Dort verbrennt man den Koran. Heine schrieb den Satz um 1820, mehr als hundert Jahre vor dem Nationalsozialismus.
 68. **Marek:** Er hat es als Warnung geschrieben. Nicht als Prophezeiung.
 69. **Konrad:** Als Warnung, die verstanden wurde, aber nicht beachtet.
 70. **Lale:** Es ist ein Satz, der in jeder Schule stehen sollte.
@@ -134,5 +134,5 @@
 - **원문:** «Das war ein Vorspiel nur, dort wo man Bücher / Verbrennt, verbrennt man auch am Ende Menschen.»
 - **한글 해석:** "그것은 서막일 뿐이었다. 책을 불태우는 곳에서는 결국 사람도 불태우게 된다."
 - **작품 속 맥락:** 하인리히 하이네의 비극 《알만조르》(1821)에서 하산이 그라나다에서 코란이 불태워진 소식을 듣고 하는 대사이다. 1492년 이후 에스파냐를 배경으로 한 이 작품의 구절은 1933년 5월 10일 나치 학생들이 베를린 오페라 광장(지금의 베벨 광장)에서 책을 태운 사건 이후 '예언'으로 널리 인용된다. 광장 바닥의 청동판에 이 구절이 새겨져 있다.
-- **대화 속 맥락:** 콘라트의 산책이 가라앉은 도서관(미샤 울만 작, 1995)에 이르자 마레크가 바닥의 청동판을 읽는다. 미라(복원사), 요나스(편집자), 마레크(검열을 겪은 폴란드인 드라마투르크), 랄레(칼레코 연구자)가 각자 책을 지키는 방식을 말하고, 모두 1분간 침묵한다. 2부의 마지막 날 오후, 문학이 시대와 기억 속에서 지니는 무게를 보여 주는 장면이다.
+- **대화 속 맥락:** 콘라트의 산책이 가라앉은 도서관(미샤 울만 작, 1995)에 이르자 마레크가 바닥의 청동판을 읽는다. 미라(복원사), 요나스(편집자), 마레크(폴란드의 검열사를 아는 폴란드계 드라마투르크), 랄레(칼레코 연구자)가 각자 책을 지키는 방식을 말하고, 모두 1분간 침묵한다. 2부의 마지막 날 오후, 문학이 시대와 기억 속에서 지니는 무게를 보여 주는 장면이다.
 - **출전:** H. Heine, «Almansor» (1821), Vers 243 f.

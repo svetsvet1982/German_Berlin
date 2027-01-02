@@ -39,7 +39,7 @@
 22. **Jonas:** Guten Morgen. Ich möchte einen Leseausweis beantragen, bitte.
 23. **Frau Schulz:** Haben Sie das Formular schon ausgefüllt?
 24. **Jonas:** Leider nicht. Ich wusste nicht, dass es eins gibt.
-25. **Frau Schulz:** Hier. Bitte in Druckbuchstaben. Name, Adresse, Beruf, und warum Sie die Bibliothek nutzen wollen.
+25. **Frau Schulz:** Hier. Bitte in Druckbuchstaben. Name, Adresse, Beruf und warum Sie die Bibliothek nutzen wollen.
 26. **Jonas:** Ich schreibe: Lektor, Recherche für eine neue Buchreihe über vergessene Autoren.
 27. **Frau Schulz:** Das reicht. Haben Sie eine Meldebescheinigung?
 28. **Jonas:** Eine was?
@@ -115,9 +115,9 @@
 87. **Jonas:** Vielen Dank. Wirklich, Sie haben mir sehr geholfen.
 88. **Mira:** So. Jetzt sind Sie offiziell Bibliotheksbenutzer.
 89. **Jonas:** Und ich habe es Ihnen zu verdanken. Darf ich Sie zum Essen einladen? Heute Mittag?
-90. **Mira:** Heute geht nicht. Ich muss um eins zurück in der Werkstatt. Dort liegt ein Buch, das ich seit Wochen repariere.
+90. **Mira:** Heute geht nicht. Ich muss um eins zurück in die Werkstatt. Dort liegt ein Buch, das ich seit Wochen repariere.
 91. **Jonas:** Was für ein Buch?
-92. **Mira:** Ein Gebetbuch aus dem 18. Jahrhundert. Es ist wie ein Puzzle: Jede Seite ist in Stücke gebrochen.
+92. **Mira:** Ein Gebetbuch aus dem 18. Jahrhundert. Es ist wie ein Puzzle: Jede Seite ist in Stücke zerfallen.
 93. **Jonas:** Das klingt faszinierend. Darf ich mir das irgendwann ansehen?
 94. **Mira:** Vielleicht. Wenn Sie versprechen, nichts anzufassen.
 95. **Jonas:** Ich verspreche es. Ich fasse nur Stühle an.
@@ -135,6 +135,6 @@
 
 - **원문:** «Vor dem Gesetz steht ein Türhüter.»
 - **한글 해석:** "법 앞에 문지기 한 사람이 서 있다."
-- **작품 속 맥락:** 프란츠 카프카의 짧은 이야기(1915년 발표, 후에 《소송》 9장 〈대성당에서〉에 삽입)의 첫 문장이다. 시골 남자가 법으로 들어가려 하지만 문지기는 '지금은 안 된다'고 말하고, 남자는 평생 기다리다 죽기 직전에 이 문이 오직 그를 위한 문이었다는 말을 듣는다. 관료제와 기다림의 부조리를 상징하는 대표적인 우화다.
+- **작품 속 맥락:** 프란츠 카프카의 짧은 이야기의 첫 문장이다. 《소송》 9장 〈대성당에서〉에 속하는 이야기로, 1915년에 따로 먼저 발표되었고 소설은 1925년에 출간되었다. 시골 남자가 법으로 들어가려 하지만 문지기는 '지금은 안 된다'고 말하고, 남자는 평생 기다리다 죽기 직전에 이 문이 오직 그를 위한 문이었다는 말을 듣는다. 관료제와 기다림의 부조리를 상징하는 대표적인 우화다.
 - **대화 속 맥락:** 서류 하나 때문에 열람증을 못 받는 요나스가 도서관 접수대를 '문지기'에 빗대고, 미라는 "그 남자는 한 번도 들어가 보려 하지 않았다"고 되받는다. 두 사람이 '기다리는 사람'과 '시도하는 사람'이라는 서로의 성격을 처음으로 드러내는 장면이다.
 - **출전:** F. Kafka, «Vor dem Gesetz» (1915, 1925)

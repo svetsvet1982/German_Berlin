@@ -1,6 +1,6 @@
 # 3부 〈Frühlings Erwachen〉 · 6화 Laube in Pankow (판코의 정원 오두막)
 
-- **레벨:** C2 (호칭: 미라의 부모님께 «Sie», 이웃과 «Sie»; 문어체와 고풍 표현)
+- **레벨:** C2 (호칭: 미라의 부모님께 «Sie»(저녁부터 하인리히와 «du»), 이웃과 «Sie»; 문어체와 고풍 표현)
 - **시기·장소:** 5월 1일 토요일 ~ 2일 일요일 아침, 판코의 슈레버가르텐 단지(〈Am Bürgerpark〉) 정원 오두막
 - **등장인물:** Mira, Jonas, Heinrich, Ingrid, Ben, Frau Kunze (이웃)
 - **줄거리:** 노동절 연휴에 미라의 부모님 정원 오두막으로 초대받은 요나스는 삽질과 울타리 칠을 돕는다. 이웃 쿤체 부인의 정원 규칙 심문, 40년 된 배나무, 하인리히가 외우는 폰타네의 〈리베크 영감〉이 이어진다. 나눔과 유산에 대한 대화가 밤까지 이어진다.
@@ -12,7 +12,7 @@
 
 *5월 1일 토요일, 오전 열한 시. 판코의 슈레버가르텐 단지. 울타리 앞.*
 
-1. **Frau Kunze:** Wer ist denn das? Ich habe dich hier noch nie gesehen, junger Mann. Weißt du, wo du dich befindest?
+1. **Frau Kunze:** Wer ist denn das? Ich habe Sie hier noch nie gesehen, junger Mann. Wissen Sie, wo Sie sich befinden?
 2. **Jonas:** Guten Tag. Ich bin Jonas Weber, ein Gast der Familie Lindner. Sie sind wohl die Nachbarin?
 3. **Frau Kunze:** Ich bin die Vorsitzende der Kleingartenanlage. Das ist der Unterschied zwischen einer Nachbarin und einer Autorität.
 4. **Mira:** Guten Tag, Frau Kunze. Das ist mein Freund. Er hilft meinem Vater beim Streichen.
@@ -37,9 +37,9 @@
 
 21. **Heinrich:** Jonas, hier ist ein Spaten. Die Beete müssen umgegraben werden, bevor wir die Kartoffeln legen.
 22. **Jonas:** Mit Vergnügen. Allerdings habe ich in meinem Leben noch keinen Spaten in der Hand gehabt.
-23. **Heinrich:** Das merkt man an Ihrer Haltung. Der Fuß gehört auf die Schulter des Spatens, nicht auf den Stiel.
-24. **Jonas:** Verzeihung. Ich habe es mir sicherer vorgestellt.
-25. **Heinrich:** Sicherheit kommt mit der Übung. Ich zeige es Ihnen. Man setzt an, tritt zu, hebt den Spatenstich ab und wendet ihn.
+23. **Heinrich:** Das merkt man an Ihrer Haltung. Der Fuß gehört auf die Trittkante des Spatens, nicht auf den Stiel.
+24. **Jonas:** Verzeihung. Ich dachte, so wäre es sicherer.
+25. **Heinrich:** Sicherheit kommt mit der Übung. Ich zeige es Ihnen. Man setzt an, tritt zu, hebt die Scholle aus und wendet sie.
 26. **Jonas:** Wie ein kleiner Umsturz der Erde.
 27. **Heinrich:** Ein sehr langsamer. Und ein sehr fruchtbarer.
 28. **Mira:** Papa gräbt seit vierzig Jahren dieselben Beete um und sagt, jedes Jahr sei die Erde anders.
@@ -51,7 +51,7 @@
 34. **Ingrid:** Dann lernst du heute etwas Neues.
 35. **Ben:** Ich lerne sehr gern etwas Neues. Solange es nicht riecht.
 36. **Ingrid:** Es riecht. Aber es ist ein ehrlicher Geruch.
-37. **Ben:** Ein ehrlicher Geruch. Das ist ein Satz, den ich Ihnen schenken kann, Jonas, für das Buch Ihrer Wahl.
+37. **Ben:** Ein ehrlicher Geruch. Das ist ein Satz, den ich dir schenken kann, Jonas, für das Buch deiner Wahl.
 38. **Jonas:** Danke, Ben. Ich verwende ihn im nächsten Lektorat.
 39. **Mira:** Er wird ihn sofort streichen.
 40. **Jonas:** Nur wenn er es verdient.
@@ -69,8 +69,8 @@
 49. **Heinrich:** «Herr von Ribbeck auf Ribbeck im Havelland». Natürlich. Jeder Ostdeutsche hat es in der Schule auswendig gelernt.
 50. **Jonas:** Wie lautet es?
 51. **Heinrich:** «Herr von Ribbeck auf Ribbeck im Havelland, ein Birnbaum in seinem Garten stand, und kam die goldene Herbsteszeit, und die Birnen leuchteten weit und breit, da stopfte, wenn's Mittag vom Turme scholl, der von Ribbeck sich beide Taschen voll.»
-52. **Ingrid:** Und dann kam jedes Kind aus dem Dorf: «Junge, wiste 'ne Beer?» Er hat sie ihnen geschenkt.
-53. **Heinrich:** «Und kam in Pantinen ein Junge daher, so rief er: «Junge, wiste 'ne Beer?»»
+52. **Ingrid:** Und dann rief er jedem Kind zu: «Junge, wiste 'ne Beer?» Er hat die Birnen verschenkt.
+53. **Heinrich:** «Und kam in Pantinen ein Junge daher, so rief er: ‹Junge, wiste 'ne Beer?›»
 54. **Jonas:** Ist das Plattdeutsch?
 55. **Heinrich:** Märkisches Platt. Fontane hat es genau aufgeschrieben.
 56. **Mira:** Es ist ein Gedicht über Großzügigkeit, aber auch über Vererbung.
@@ -83,7 +83,7 @@
 
 61. **Ingrid:** Es ist Zeit zum Grillen. Ben, hol die Würstchen aus dem Kühlschrank.
 62. **Ben:** Die Würstchen? Mama, wir haben Spargel, Lachs und Hähnchen. Würstchen sind so ein Klischee.
-63. **Ingrid:** Und dein Klischee wird heute Abend satt.
+63. **Ingrid:** Und von deinem Klischee wirst du heute Abend satt.
 64. **Heinrich:** Jonas, eine Flasche Bier?
 65. **Jonas:** Gern. Aber in meinem Zustand nur ein kleines.
 66. **Heinrich:** Ein Pils ist für einen Mann, der gegraben hat, kein Alkohol, sondern Medizin.
@@ -100,7 +100,7 @@
 77. **Ingrid:** Das habe ich gerade überlegt. Jonas, möchten Sie bei uns wohnen?
 78. **Jonas:** Ich glaube, mein Mietvertrag in Kreuzberg läuft noch.
 79. **Heinrich:** Er hat Humor. Das ist ein gutes Zeichen.
-80. **Heinrich:** Und eine Tochter, die ihn mag. Das ist am wichtigsten.
+80. **Heinrich:** Und meine Tochter mag ihn. Das ist am wichtigsten.
 
 ## Szene 5. Die Laube (81~100)
 
@@ -121,11 +121,11 @@
 93. **Mira:** Ich glaube, mein Vater hat dich in sein Herz geschlossen.
 94. **Jonas:** Er hat mir seinen alten Spaten geschenkt.
 95. **Mira:** Das ist bei ihm die höchste Auszeichnung.
-96. **Jonas:** Und ich ihn. Er ist ein sehr guter Lehrer. Ein Chemiker mit Spaten.
+96. **Jonas:** Ich habe ihn auch ins Herz geschlossen. Er ist ein sehr guter Lehrer. Ein Chemiker mit Spaten.
 97. **Mira:** Ein Mann, der Zeit als Katalysator versteht.
 98. **Jonas:** Und das Birnen-Prinzip: Man pflanzt, auch wenn man die Früchte nicht selbst isst.
 99. **Mira:** Dann pflanzen wir auch etwas.
-100. **Mira:** Ich weiß es noch nicht. Aber der Boden ist bereit.
+100. **Jonas:** Ich weiß noch nicht, was. Aber der Boden ist bereit.
 
 ---
 

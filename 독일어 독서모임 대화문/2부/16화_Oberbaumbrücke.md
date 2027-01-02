@@ -16,7 +16,7 @@
 2. **Jonas:** Ja. Auf den Namen Weber. Für zwei Personen.
 3. **Kellner:** Ah, ich sehe. Tisch fünf, am Fenster. Bitte folgen Sie mir.
 4. **Mira:** Was für ein hübsches Lokal! Die Lampions, das Holz, das Aquarium.
-5. **Jonas:** Ich war einmal mit meinem Kollegen hier. Das Essen ist sehr gut.
+5. **Jonas:** Ich war einmal mit einem Kollegen hier. Das Essen ist sehr gut.
 6. **Kellner:** Möchten Sie schon etwas trinken?
 7. **Jonas:** Zwei Jasmintee, bitte. Und eine Karaffe Wasser.
 8. **Kellner:** Sehr gern. Die Karte bringe ich gleich.
@@ -53,8 +53,8 @@
 34. **Jonas:** Die Oberbaumbrücke. Meine Lieblingsbrücke in Berlin.
 35. **Mira:** Mit den roten Backsteintürmen. Und der U-Bahn, die oben darüberfährt.
 36. **Jonas:** Wie ein Märchenschloss mit einem Zug.
-37. **Mira:** Das ist ein schöner Vergleich. Gehen wir hinauf?
-38. **Jonas:** Gern. Es sind nur ein paar Stufen.
+37. **Mira:** Das ist ein schöner Vergleich. Gehen wir hinüber?
+38. **Jonas:** Gern. Es sind nur ein paar Schritte.
 39. **Mira:** Ich laufe voraus.
 40. **Jonas:** Und ich hinterher. Mit vollem Magen.
 
@@ -63,7 +63,7 @@
 *저녁 아홉 시 반. 오버바움 다리 위.*
 
 41. **Mira:** Man sieht von hier die ganze Stadt. Die Lichter am Wasser, den Fernsehturm in der Ferne.
-42. **Jonas:** Und links die Eastside Gallery. Mit den bunten Bildern.
+42. **Jonas:** Und links die East Side Gallery. Mit den bunten Bildern.
 43. **Mira:** Einmal war ich dort mit meiner Mutter. Sie hat gesagt: «Hier ist früher die Mauer gewesen.»
 44. **Jonas:** Und was hast du geantwortet?
 45. **Mira:** Ich war zehn. Ich habe gefragt, ob man dort malen darf.

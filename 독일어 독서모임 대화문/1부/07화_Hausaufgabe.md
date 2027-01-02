@@ -27,8 +27,8 @@
 13. **Lale:** Sicher? Ich habe nur ein Hüsteln gehört.
 14. **Mira:** Marek, du...
 15. **Marek:** Siehst du? Es passiert schon wieder.
-16. **Mira:** Marek, Sie sind unmöglich.
-17. **Helene:** Kinder, bitte. Wir sind hier nicht im Schulhof. Aber ich nehme zur Kenntnis, dass sich jemand mehr als nur einen Stuhl teilt.
+16. **Mira:** Marek, du bist unmöglich.
+17. **Helene:** Kinder, bitte. Wir sind hier nicht auf dem Schulhof. Aber ich nehme zur Kenntnis, dass hier mehr geteilt wird als nur ein Stuhl.
 18. **Jonas:** Frau Brandt, das ist ein Missverständnis.
 19. **Helene:** Ich bin siebzig, Herr Weber. Ich missverstehe nichts mehr. Fangen wir an?
 20. **Konrad:** Ich beginne. Mein Buch ist ein Handbuch für Strömungsmechanik.
@@ -38,10 +38,10 @@
 21. **Konrad:** Es ist kein Roman und kein Gedichtband. Aber es hat mich durch mein Berufsleben getragen.
 22. **Lale:** Ein Handbuch? Ist das nicht langweilig?
 23. **Konrad:** Auf Seite 214 steht eine Formel, die mir das Leben gerettet hat. Beim Bau einer Pumpe. Ich habe sie mit Bleistift unterstrichen.
-24. **Marek:** Konrad, ich habe das Gefühl, dass dein wichtigstes Buch ein bisschen nach Öl riecht.
+24. **Marek:** Konrad, ich habe das Gefühl, dass Ihr wichtigstes Buch ein bisschen nach Öl riecht.
 25. **Konrad:** Es riecht nach Pflicht, Marek. Und nach den Händen von vierzig Jahren.
 26. **Helene:** Das ist ein ehrlicher Beitrag. Lale, bitte.
-27. **Lale:** Mein Buch ist «Verse für Zeitgenossen» von Mascha Kaléko. Es ist abgegriffen, weil ich es überall mit hinnehme.
+27. **Lale:** Mein Buch ist «Verse für Zeitgenossen» von Mascha Kaléko. Es ist abgegriffen, weil ich es überallhin mitnehme.
 28. **Jonas:** Kaléko? Das ist ein Zufall.
 29. **Lale:** Wieso?
 30. **Jonas:** Mein Buch ist auch von ihr. Ich habe es aber noch nicht gelesen.
@@ -72,16 +72,16 @@
 52. **Jonas:** Und hier, die Widmung. «Für Margarete, 1958».
 53. **Mira:** Sie hat es jeden Abend gelesen. Es hat Kaffeeflecken, weil sie beim Lesen immer Kaffee trank.
 54. **Lale:** Das ist nicht nur ein Buch, das ist ein Erbstück.
-55. **Mira:** Ja. Und mein erstes Buch, das ich als Kind repariert habe. Mit zwölf. Der Rücken war lose.
+55. **Mira:** Ja. Und es ist das erste Buch, das ich als Kind repariert habe. Mit zwölf. Der Rücken war lose.
 56. **Helene:** Und was bedeutet Ihnen die Blaue Blume?
 57. **Mira:** Ich weiß es nicht genau. Vielleicht, dass man etwas sucht, was man nie findet, und trotzdem weitersucht.
 58. **Konrad:** Das ist ein guter Gedanke für einen Ingenieur.
-59. **Marek:** Konrad, du meinst: für einen Dichter.
+59. **Marek:** Konrad, Sie meinen: für einen Dichter.
 60. **Konrad:** Ich meine: für jeden.
 
 ## Szene 4. Die blaue Blume (61~80)
 
-61. **Mira:** Ich lese die erste Seite vor. Novalis schreibt: «Ich sehne mich, die blaue Blume zu erblicken. Sie liegt mir unaufhörlich im Sinn, und ich kann nichts anderes dichten und denken.»
+61. **Mira:** Ich lese die erste Seite vor. Novalis schreibt: «Die blaue Blume sehn’ ich mich zu erblicken. Sie liegt mir unaufhörlich im Sinn, und ich kann nichts anders dichten und denken.»
 62. **Lale:** Das ist der Anfang des Romans. Der junge Heinrich träumt von einer blauen Blume.
 63. **Jonas:** Und er weiß nicht, was sie bedeutet.
 64. **Mira:** Genau. Es ist eine Sehnsucht ohne Ziel.
@@ -93,9 +93,9 @@
 70. **Jonas:** «Das lyrische Stenogrammheft». Der Titel gefällt mir. Meine Mutter hat es in der Schule gelesen und nie zurückgegeben.
 71. **Konrad:** Das nenne ich Diebstahl mit Bildungsauftrag.
 72. **Jonas:** Es steht kein Name drin, nur ein Datum. «1974».
-73. **Mira:** Das ist das Jahr, in dem dein Vater es ihr vorgelesen hat.
+73. **Mira:** Das ist das Jahr, in dem Ihr Vater es ihr vorgelesen hat.
 74. **Jonas:** Ja. Ich habe nie erlebt, wie er es gelesen hat, aber ich habe seine Stimme im Kopf, wenn ich die Titel sehe.
-75. **Mira:** Dann wird es Zeit, dass du sie laut hörst.
+75. **Mira:** Dann wird es Zeit, dass Sie sie laut hören.
 76. **Helene:** Haben Sie schon darin gelesen?
 77. **Jonas:** Seit Samstag. Ich habe die Titel gelesen. Und ein kurzes Gedicht über das Warten in einer großen Stadt.
 78. **Lale:** Das ist eines meiner Lieblingsthemen! Wie war es für Sie?
@@ -121,8 +121,8 @@
 95. **Lale:** Soll jeder eine Szene vorbereiten?
 96. **Helene:** Ja, aber nicht zu lang. Zehn Minuten pro Person.
 97. **Mira:** Jonas, wir treffen uns vorher?
-98. **Jonas:** Gern. Aber bitte ohne Regenschirm.
-99. **Mira:** Ich bringe meinen eigenen mit.
+98. **Jonas:** Gern. Aber bring bitte keinen Regen mit.
+99. **Mira:** Dann bringe ich lieber meinen eigenen Schirm mit.
 100. **Helene:** Ich höre schon wieder ein «du». Aber heute bin ich nachsichtig.
 
 ---
@@ -131,8 +131,8 @@
 
 ### 노발리스, 《하인리히 폰 오프터딩겐》 — T61 (미라)
 
-- **원문:** «Ich sehne mich, die blaue Blume zu erblicken. Sie liegt mir unaufhörlich im Sinn, und ich kann nichts anderes dichten und denken.»
+- **원문:** «… aber die blaue Blume sehn’ ich mich zu erblicken. Sie liegt mir unaufhörlich im Sinn, und ich kann nichts anders dichten und denken.»
 - **한글 해석:** "나는 푸른 꽃을 보고 싶어 애탄다. 그 꽃은 끊임없이 마음에 떠올라 다른 것은 시로 쓸 수도 생각할 수도 없다."
 - **작품 속 맥락:** 노발리스의 미완 소설 《하인리히 폰 오프터딩겐》(1802)의 첫 장에서 청년 하인리히가 꿈에서 본 푸른 꽃을 그리워하며 하는 말이다. '푸른 꽃'은 독일 낭만주의의 상징이 되어 닿을 수 없는 동경과 시적 이상을 가리킨다.
-- **대화 속 맥락:** 미라는 외할아버지가 직접 제본한 이 책을 '가장 중요한 책'으로 가져와 첫 구절을 낭독한다. 외할아버지가 드레스덴의 제본공이라는 사실과, 열두 살에 이 책을 처음 고쳤다는 이야기가 미라의 직업 뿌리를 보여 준다. 이 책은 4부의 '유산' 이야기로 이어진다.
+- **대화 속 맥락:** 미라는 외할아버지가 직접 제본한 이 책을 '가장 중요한 책'으로 가져와 첫 장의 한 구절을 낭독한다. 외할아버지가 드레스덴의 제본공이라는 사실과, 열두 살에 이 책을 처음 고쳤다는 이야기가 미라의 직업 뿌리를 보여 준다. 이 책은 4부의 '유산' 이야기로 이어진다.
 - **출전:** Novalis, «Heinrich von Ofterdingen» (1802), Kapitel 1

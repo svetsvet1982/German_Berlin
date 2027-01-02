@@ -18,13 +18,13 @@
 4. **Marek:** Ich verteidige ihn vorbehaltlos. Er ist der Einzige in dem ganzen Stück, der ehrlich ist.
 5. **Lale:** Ehrlich? Er ist ein Teufel, Marek.
 6. **Marek:** Eben. Er sagt, was er ist. Alle anderen Figuren tun, als wären sie gut, und verhalten sich schäbig.
-7. **Jonas:** Meinen Sie damit Faust?
+7. **Jonas:** Meinst du damit Faust?
 8. **Marek:** Faust ist ein Gelehrter, der sich langweilt und ein junges Mädchen unglücklich macht. Mephisto führt nur aus, was Faust will.
 9. **Mira:** Das ist eine bequeme Entschuldigung. Die Verantwortung liegt bei dem, der entscheidet.
 10. **Marek:** Und bei dem, der den Vertrag anbietet.
 11. **Helene:** Ich schlage vor, wir lesen die Stelle, in der Mephisto sich vorstellt. Der Pudel hat sich verwandelt, Faust fragt ihn, wer er ist.
 12. **Konrad:** Ich habe die Stelle markiert. Seite fünfundneunzig.
-13. **Helene:** Konrad, Sie haben das Buch tatsächlich nach Seitenzahlen sortiert.
+13. **Helene:** Konrad, Sie merken sich wirklich jede Seitenzahl.
 14. **Konrad:** Als Ingenieur lernt man, dass Ordnung die halbe Wahrheit ist.
 15. **Lale:** Und die andere Hälfte?
 16. **Konrad:** Die ist Chaos. Und die liest man besser in Gedichten.
@@ -38,7 +38,7 @@
 21. **Marek:** «Ein Teil von jener Kraft, die stets das Böse will und stets das Gute schafft.»
 22. **Konrad:** Und Faust fragt zurück: «Was ist mit diesem Rätselwort gemeint?»
 23. **Marek:** «Ich bin der Geist, der stets verneint! Und das mit Recht; denn alles, was entsteht, ist wert, dass es zugrunde geht.»
-24. **Jonas:** Beeindruckend, Marek. Sie haben den Text auswendig gelernt.
+24. **Jonas:** Beeindruckend, Marek. Du hast den Text auswendig gelernt.
 25. **Marek:** Dramaturgenpflicht. Und danach: «Drum besser wär's, dass nichts entstünde. So ist denn alles, was ihr Sünde, Zerstörung, kurz, das Böse nennt, mein eigentliches Element.»
 26. **Konrad:** Das klingt nach Konstruktionsfehler. Wenn er alles zerstören will, warum bleibt er dann bei Faust?
 27. **Marek:** Weil Zerstörung ohne Aufgabe sinnlos ist. Er braucht einen Gegenspieler, an dem er sich messen kann.
@@ -64,7 +64,7 @@
 44. **Konrad:** Jetzt denke ich an einen.
 45. **Lale:** Genau das meine ich. Mephisto verneint, aber er erzeugt dadurch, was er verneint.
 46. **Jonas:** Das ist Hegels Dialektik in einem Satz. These, Antithese, Synthese.
-47. **Mira:** Du erklärst Hegel mit einem rosa Elefanten?
+47. **Mira:** Sie erklären Hegel mit einem rosa Elefanten?
 48. **Jonas:** Mit Frau Brandts Erlaubnis.
 49. **Helene:** Sie haben meine volle Erlaubnis, solange es verständlich bleibt.
 50. **Marek:** Aber was ist mit Gretchen? Wenn Mephisto am Ende das Gute schafft, warum stirbt sie dann?
@@ -91,7 +91,7 @@
 68. **Mira:** Und dann habe ich gemerkt, dass er mir nur das versprochen hat, was sich gut anhörte. Wenn ich nach etwas Konkretem fragte, hat er das Thema gewechselt.
 69. **Marek:** Das ist eine Mephisto-Technik: Man bietet den Himmel an, aber unterschreibt nichts Verbindliches.
 70. **Mira:** Genau. Und ich habe es erst nach vier Jahren gemerkt.
-71. **Jonas:** Das ist nicht deine Schuld.
+71. **Jonas:** Das ist nicht Ihre Schuld.
 72. **Mira:** Doch, teilweise. Ich wollte ihm glauben, weil es angenehm war.
 73. **Helene:** Das ist die gefährlichste Art, getäuscht zu werden: durch die eigene Hoffnung.
 74. **Konrad:** Und wie ist es zu Ende gegangen?
@@ -118,12 +118,12 @@
 90. **Mira:** Was denn?
 91. **Jonas:** Er braucht Faust mehr, als Faust ihn braucht. Ohne einen Gegenspieler hat er keine Rolle.
 92. **Mira:** Das ist ein schöner Gedanke. Er ist einsam.
-93. **Jonas:** Vielleicht. Und vielleicht sind das alle, die zu viel versprechen.
+93. **Jonas:** Vielleicht. Und vielleicht gilt das für alle, die zu viel versprechen.
 94. **Mira:** Tim war nicht einsam. Er hatte immer jemanden.
 95. **Jonas:** Aber nie jemanden, der ihn beim Wort nahm.
 96. **Mira:** Das ist ein guter Satz. Den solltest du aufschreiben.
 97. **Jonas:** Lektorenpflicht. Ich notiere ihn morgen.
-98. **Mira:** Ich bin da hinten die Treppe runter. Gute Nacht, Jonas.
+98. **Mira:** Ich muss da hinten die Treppe runter. Gute Nacht, Jonas.
 99. **Jonas:** Gute Nacht, Mira. Und danke, dass du das erzählt hast.
 100. **Mira:** Danke, dass du zugehört hast.
 

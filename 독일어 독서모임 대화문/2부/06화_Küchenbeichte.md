@@ -87,7 +87,7 @@
 64. **Jonas:** Kennst du es auswendig?
 65. **Mira:** Ein bisschen. Das Gedicht «Was es ist». Hör zu. «Es ist Unsinn, sagt die Vernunft. Es ist, was es ist, sagt die Liebe.»
 66. **Jonas:** Ich kenne es. Das ist ein berühmtes Gedicht.
-67. **Mira:** «Es ist Unglück, sagt die Berechnung. Es ist nichts als Schmerz, sagt die Angst. Es ist aussichtslos, sagt die Einsicht. Es ist, was es ist, sagt die Liebe.»
+67. **Mira:** Dann melden sich die Berechnung, die Angst und die Einsicht, und jedes Mal antwortet die Liebe mit demselben Satz.
 68. **Jonas:** Es wechselt zwischen allen Stimmen im Kopf. Es lässt jede sprechen.
 69. **Mira:** Und am Ende sagt immer die Liebe das Gleiche.
 70. **Jonas:** «Es ist, was es ist.» Das ist ein ungewöhnlicher Gedanke. Es gibt keine Definition.
@@ -122,7 +122,7 @@
 94. **Jonas:** Das ist keine Zahl.
 95. **Mira:** Nein. Es ist ein Gefühl.
 96. **Jonas:** Ich kann mit einem Gefühl leben.
-97. **Mira:** Dann bist du gut. Komm, ich bringe dich zur Tür.
+97. **Mira:** Dann ist es gut. Komm, ich bringe dich zur Tür.
 98. **Jonas:** Darf ich dich umarmen?
 99. **Mira:** Ja. Aber nur kurz.
 100. **Jonas:** Nur kurz. Gute Nacht, Mira.
@@ -135,6 +135,6 @@
 
 - **원문:** «Es ist Unsinn, / sagt die Vernunft. / Es ist, was es ist, / sagt die Liebe.»
 - **한글 해석:** "그건 말도 안 돼, 하고 이성이 말한다. 그것은 그것일 뿐이야, 하고 사랑이 말한다."
-- **작품 속 맥락:** 오스트리아 출신으로 런던에서 살았던 시인 에리히 프리트(1921~1988)의 시집 《사랑 시》(1979)에 실린 대표작이다. 이성, 계산, 두려움, 통찰, 자존심, 경험이 차례로 사랑에 반론을 펴지만, 사랑은 매번 똑같은 말로 대답한다. 짧은 인용으로만 소개하며, 판본에 따라 행갈이가 다를 수 있다.
+- **작품 속 맥락:** 오스트리아 출신으로 런던에서 살았던 시인 에리히 프리트(1921~1988)의 시집 《그것은 그것이다》(«Es ist was es ist», 1983)에 실린 대표작이다. 이성, 계산, 두려움, 통찰, 자존심, 경험이 차례로 사랑에 반론을 펴지만, 사랑은 매번 똑같은 말로 대답한다. 짧은 인용으로만 소개하며, 판본에 따라 행갈이가 다를 수 있다.
 - **대화 속 맥락:** 미라가 부엌에서 이 시를 읽고, 자신의 머릿속 목소리(이성: "겨우 4개월이야", 두려움: "상처받을 거야")와 대비한다. 옛 연인 팀과 안나 이야기를 털어놓은 두 사람이 '이름 붙이지 않는 감정'을 받아들이는 장면이며, 2부의 '천천히, 그러나 솔직하게' 원칙을 확인한다.
-- **출전:** E. Fried, «Was es ist» (in: «Liebesgedichte», 1979)
+- **출전:** E. Fried, «Was es ist» (in: «Es ist was es ist», 1983)

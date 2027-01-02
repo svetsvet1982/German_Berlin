@@ -1,9 +1,9 @@
 # 4부 〈Zwischen Elbe und Spree〉 · 3화 Zimmer in der Neustadt (노이슈타트의 방)
 
 - **레벨:** B1 (호칭: 집주인 «Sie», 친구 «du»)
-- **시기·장소:** 7월 첫째~둘째 주, 드레스덴 노이슈타트(Äußere Neustadt)
+- **시기·장소:** 7월 7일~16일, 드레스덴 노이슈타트(Äußere Neustadt)
 - **등장인물:** Mira, Jonas, Frau Pokorny, Lukas, Frau Kunze
-- **줄거리:** 기숙사 방이 시끄럽고 좁아 미라는 노이슈타트에서 방을 구한다. 작센 사투리의 집주인 포코르니 부인를 만나 보증금과 계약을 이야기하고, 루카스와 가구를 나른다. 금요일 저녁에 요나스가 처음으로 이 집을 방문한다.
+- **줄거리:** 기숙사 방이 시끄럽고 좁아 미라는 노이슈타트에서 방을 구한다. 작센 사투리의 집주인 포코르니 부인을 만나 보증금과 계약을 이야기하고, 루카스와 가구를 나른다. 금요일 저녁에 요나스가 처음으로 이 집을 방문한다.
 - **인용:** 속담 «Aller Anfang ist schwer» (T10), «Eigener Herd ist Goldes wert» (T57)
 
 ---
@@ -20,14 +20,14 @@
 6. **Jonas:** Sieben? Und wie viele Herde?
 7. **Mira:** Zwei. Und einer ist kaputt.
 8. **Jonas:** Du musst eine Wohnung suchen.
-9. **Mira:** Ich weiß. Aber ich habe nur eine Woche gearbeitet. Ich möchte nicht gleich umziehen.
+9. **Mira:** Ich weiß. Aber ich arbeite erst seit einer Woche. Ich möchte nicht gleich umziehen.
 10. **Jonas:** Aller Anfang ist schwer, sagt man.
 11. **Mira:** Das sagt meine Mutter auch. Jedes Mal, wenn ich klage.
 12. **Jonas:** Deine Mutter hat recht. Und ich habe schon gegoogelt: In der Neustadt gibt es kleine Zimmer.
 13. **Mira:** In der Neustadt? Das ist das Viertel mit den Kneipen.
 14. **Jonas:** Genau. Dort wohnen die jungen Leute.
 15. **Mira:** Und die Mieten sind nicht billig.
-16. **Jonas:** Du verdienst jetzt anders als in Berlin. Und ich kann dir bei der Kaution helfen.
+16. **Jonas:** Du verdienst jetzt ein bisschen mehr als in Berlin. Und ich kann dir bei der Kaution helfen.
 17. **Mira:** Nein, das mache ich allein. Aber danke.
 18. **Jonas:** Dann schau dir wenigstens drei Zimmer an.
 19. **Mira:** Gut. Morgen nach der Arbeit mache ich einen Termin.
@@ -60,7 +60,7 @@
 
 ## Szene 3. Der Herd (41~60)
 
-41. **Mira:** Kann ich das Zimmer einen Tag überlegen?
+41. **Mira:** Darf ich mir das Zimmer einen Tag überlegen?
 42. **Frau Pokorny:** Klar. Aber morgen kommt noch een Student. Der will's ooch.
 43. **Mira:** Dann sage ich Ihnen heute Abend Bescheid.
 44. **Frau Pokorny:** Gut. Hier is meine Nummer.
@@ -71,7 +71,7 @@
 49. **Mira:** Vielen Dank. Gibt es einen Keller für meine Kisten?
 50. **Frau Pokorny:** Ja, einen Verschlag. Den teilen Se mit der Frau Pietsch, aber die ist nett.
 51. **Mira:** Und Waschmaschine?
-52. **Frau Pokorny:** Im Keller. Se müssn aber eingetragen sein, wann Se waschn.
+52. **Frau Pokorny:** Im Keller. Se müssn sich aber eintragen, wann Se waschn.
 53. **Mira:** Eintragen? In ein Heft?
 54. **Frau Pokorny:** In een Heft, ja. Is wie in der Schule.
 55. **Mira:** Das kenne ich aus Berlin nicht.
@@ -114,7 +114,7 @@
 82. **Mira:** Ich komme runter. Warte.
 83. **Jonas:** Wow. Das ist ein richtiges Haus. Mit Stuck an der Fassade.
 84. **Mira:** Komm hoch. Zweiter Stock, linke Tür.
-85. **Jonas:** Schon gut. Ich trage meinen Rucksack. Und eine Überraschung.
+85. **Jonas:** Schon unterwegs. Ich habe meinen Rucksack dabei. Und eine Überraschung.
 86. **Mira:** Was ist es?
 87. **Jonas:** Es ist eine Kiste. Sie ist schwer. Ich öffne sie gleich.
 88. **Mira:** Das ist ja mein Pinselkasten! Ich habe ihn in Berlin vergessen!
@@ -147,6 +147,6 @@
 
 - **원문:** «Eigener Herd ist Goldes wert.»
 - **한글 해석:** "내 집 화덕은 금만큼 값지다."
-- **작품 속 맥락:** «Herd»는 부엌의 화덕이며 곧 '내 집, 내 살림'을 뜻한다. 남의 집에 얹혀사는 것보다 작더라도 자기 집을 갖는 것이 낫다는 뜻의 속담이다. 같은 의미로 «Eigener Herd ist Goldes wert, und wär's auch nur ein Topf von Erd»라는 긴 형태도 있다.
-- **대화 속 맥락:** 집주인 포코르니 부인가 새로 달았다는 두 구 화덕을 보고 미라가 이 속담을 말한다. 공용 부엌의 고장 난 화덕에서 벗어나 처음으로 '내 집'을 얻는다는 기쁨이 담겨 있다.
+- **작품 속 맥락:** «Herd»는 부엌의 화덕이며 곧 '내 집, 내 살림'을 뜻한다. 남의 집에 얹혀사는 것보다 작더라도 자기 집을 갖는 것이 낫다는 뜻의 속담이다.
+- **대화 속 맥락:** 집주인 포코르니 부인이 새로 달았다는 두 구 화덕을 보고 미라가 이 속담을 말한다. 공용 부엌의 고장 난 화덕에서 벗어나 처음으로 '내 집'을 얻는다는 기쁨이 담겨 있다.
 - **출전:** 독일어 속담(Sprichwort)

@@ -118,7 +118,7 @@
 90. **Marek:** Das war kein guter Abend.
 91. **Helene:** Es war ein ehrlicher Abend. Das ist manchmal besser als ein guter.
 92. **Konrad:** Und was machen wir mit dem Gedicht?
-93. **Helene:** Wir lassen es ruhen. Schiller hat auch noch Platz im Regal, wenn alles andere gesagt ist.
+93. **Helene:** Wir lassen es ruhen. Schiller kann im Regal warten, bis alles andere gesagt ist.
 94. **Marek:** «Der Wahn ist kurz, die Reu ist lang.» Ich hoffe, die beiden vergessen den Satz nicht.
 95. **Helene:** Das hoffe ich auch. Aber ich hoffe noch mehr, dass sie beide etwas anderes begreifen.
 96. **Lale:** Was denn?
@@ -136,5 +136,5 @@
 - **원문:** «Drum prüfe, wer sich ewig bindet, / Ob sich das Herz zum Herzen findet! / Der Wahn ist kurz, die Reu ist lang.»
 - **한글 해석:** "그러니 영원히 결합하려는 자는 시험해 보라, 마음이 마음을 만나는지를! 착각은 짧고 후회는 길다."
 - **작품 속 맥락:** 프리드리히 실러가 1799년에 쓴 대형 시로, 종 주조 과정을 인생의 단계(탄생, 결혼, 죽음)에 비유한다. 위 세 행은 결혼에 관한 대목에서 나오며, 독일어에서 신중한 결합을 권하는 격언처럼 쓰인다. 판본에 따라 구두점이 다를 수 있다.
-- **대화 속 맥락:** 헬레네가 이 구절을 소개하는 순간, 미라는 "시험하다 모든 것을 망치면 어떡하느냐", 요나스는 "사랑은 시험이 아니라 믿음을 견딘다"고 되받는다. 복도에서 이어지는 다툼은 '신중함'이 '지연'이 되는 순간을 보여 주고, 두 사람은 서로를 팀과 안나에 빗댄 말로 상처를 입힌다.
+- **대화 속 맥락:** 헬레네가 이 구절을 소개하는 순간, 미라는 "시험하다 모든 것을 망치면 어떡하느냐", 요나스는 "사랑이 견디는 것은 시험이 아니라 믿음뿐"이라고 되받는다. 복도에서 이어지는 다툼은 '신중함'이 '지연'이 되는 순간을 보여 주고, 두 사람은 서로를 팀과 안나에 빗댄 말로 상처를 입힌다.
 - **출전:** F. Schiller, «Das Lied von der Glocke» (1799)

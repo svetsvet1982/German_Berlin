@@ -1,9 +1,9 @@
 # 2부 〈Winterreise〉 · 12화 Schweigen (침묵)
 
 - **레벨:** C2 (호칭: 로젠탈·헬레네와는 «Sie», 문어체와 은유)
-- **시기·장소:** 2월 19일 금요일 ~ 2월 25일 목요일, 국립도서관 복원 작업실 → 출판사 → 카페
-- **등장인물:** Mira, Jonas, Herr Rosenthal, Helene, Marek
-- **줄거리:** 다툼 뒤 일주일 동안 두 사람은 서로에게 한 줄도 쓰지 않는다. 로젠탈 씨는 책을 살피다 미라의 침묵을 알아채고 아버지의 침묵을 이야기하며, 헬레네는 두 사람을 따로 만나 아이헨도르프의 〈마법의 지팡이〉를 건넨다. 목요일 밤 같은 시각에 두 사람의 메시지가 서로를 지나친다.
+- **시기·장소:** 2월 19일 금요일 ~ 2월 25일 목요일, 국립도서관 복원 작업실 → 서점 〈Antiquariat Brandt〉 → 두 사람의 집
+- **등장인물:** Mira, Jonas, Herr Rosenthal, Helene
+- **줄거리:** 다툼 뒤 일주일 동안 두 사람은 서로에게 한 줄도 쓰지 않는다. 로젠탈 씨는 책을 살피다 미라의 침묵을 알아채고 아버지의 침묵을 이야기하며, 헬레네는 찾아온 요나스에게 아이헨도르프의 〈마법의 지팡이〉를 건넨다. 목요일 밤 같은 시각에 두 사람의 메시지가 서로를 지나친다.
 - **인용:** 아이헨도르프 〈마법의 지팡이〉(T63) · 속담(T21)
 
 ---
@@ -16,7 +16,7 @@
 2. **Mira:** Guten Tag, Herr Rosenthal. Natürlich stören Sie nicht. Bitte, kommen Sie herein. Ich habe den Nathan auf dem Arbeitstisch.
 3. **Herr Rosenthal:** Ich sehe es. Sie haben das Papier entsäuert, wie ich bemerke. Der Geruch hat sich verändert.
 4. **Mira:** Ja. Es braucht noch zwei Tage zum Trocknen. Dann beginne ich mit dem Einband.
-5. **Herr Rosenthal:** Sie arbeiten sehr konzentriert. Aber Sie sind nicht bei der Sache, junge Dame.
+5. **Herr Rosenthal:** Sie arbeiten sehr sorgfältig. Aber mit den Gedanken sind Sie woanders, junge Dame.
 6. **Mira:** Wie bitte?
 7. **Herr Rosenthal:** Ich habe vierzig Jahre lang Menschen beobachtet, die Bücher kaufen oder verkaufen. Ich erkenne es, wenn jemand etwas verschweigt.
 8. **Mira:** Es ist nichts. Ich habe nur schlecht geschlafen.
@@ -49,7 +49,7 @@
 32. **Mira:** Ich habe mich gestritten. Mit jemandem, der mir wichtig ist.
 33. **Herr Rosenthal:** Mit Herrn Weber?
 34. **Mira:** Woher wissen Sie das?
-35. **Herr Rosenthal:** Er hat vergangene Woche zweimal in meinem Antiquariat gestanden, ohne ein Buch zu kaufen. Er hat nur auf die Regale geschaut.
+35. **Herr Rosenthal:** Er hat seit Donnerstag zweimal vor meiner Tür in der Knesebeckstraße gestanden, ohne zu klingeln. Ich habe ihn vom Fenster aus gesehen.
 36. **Mira:** Er war bei Ihnen?
 37. **Herr Rosenthal:** Ich bin kein Mann, der Gefühle aufschreibt. Aber ich sehe, wenn ein Mensch zweimal vor derselben Tür umkehrt.
 38. **Mira:** Ich habe ihm etwas Hartes gesagt.
@@ -62,17 +62,17 @@
 
 41. **Jonas:** Frau Brandt, ich hoffe, ich störe nicht. Ich wollte nur ein Buch bestellen.
 42. **Helene:** Herr Weber. Sie kommen selten ohne Anlass in den Laden. Setzen Sie sich, ich mache uns einen Tee.
-43. **Jonas:** Wie Sie meinen.
+43. **Jonas:** Gern.
 44. **Helene:** Wie lange schweigen Sie schon?
 45. **Jonas:** Seit Donnerstag.
-46. **Helene:** Vor sieben Tagen. Und Mira?
+46. **Helene:** Also seit fünf Tagen. Und Mira?
 47. **Jonas:** Genauso. Wir haben uns beide nicht gemeldet.
 48. **Helene:** Das ist eine hübsche Symmetrie. Sagen Sie mir, was Sie fürchten.
 49. **Jonas:** Dass ich sie verloren habe.
 50. **Helene:** Und was fürchtet sie?
 51. **Jonas:** Dass ich nie etwas entscheide.
 52. **Helene:** Haben Sie sich entschieden?
-53. **Jonas:** Nein. Ich habe Susanne geschrieben, dass ich ablehne. Aber ich habe die Mail nicht abgeschickt. Sie liegt seit vier Tagen im Entwurf.
+53. **Jonas:** Nicht ganz. Ich habe Susanne geschrieben, dass ich ablehne. Aber ich habe die Mail nicht abgeschickt. Sie liegt seit vier Tagen im Entwurf.
 54. **Helene:** Warum nicht?
 55. **Jonas:** Weil ich Mira zuerst sagen wollte, dass ich es ablehne. Und ich kann ihr nicht schreiben, solange ich nicht weiß, was ich sagen soll.
 56. **Helene:** Das ist die Falle des Perfektionisten. Man wartet auf den richtigen Satz und schweigt in der Zwischenzeit.
@@ -90,9 +90,9 @@
 65. **Helene:** Es ist ein Gedicht über Sprache. Die Welt ist voller Lieder, aber sie singen erst, wenn man das richtige Wort findet.
 66. **Jonas:** Und was ist das Zauberwort?
 67. **Helene:** Das müssen Sie selbst herausfinden. Aber ich kann Ihnen verraten, dass es selten ein langes ist.
-68. **Jonas:** Es ist selten «Ich liebe dich».
+68. **Jonas:** Also nicht «Ich liebe dich»?
 69. **Helene:** Es ist oft «Entschuldigung». Oder «Ich weiß es nicht». Oder auch «Ich habe Angst».
-70. **Jonas:** Das sind die Wörter, die ich am wenigsten sage.
+70. **Jonas:** Das sind die Worte, die ich am wenigsten sage.
 71. **Helene:** Sie sind es, weil sie am schwersten sind. Wer sie sagt, gibt Macht ab.
 72. **Jonas:** Und wer sie nicht sagt?
 73. **Helene:** Der behält die Macht und verliert den Menschen.
@@ -112,11 +112,11 @@
 82. **Mira:** Zu lang. Streichen. Und: «Ich vermisse dich.» Zu viel.
 83. **Mira:** Also: «Es tut mir leid.» Drei Wörter. Das reicht.
 84. **Mira:** Ich lasse es einen Moment liegen. Ich trinke einen Schluck Tee. Ich sehe auf die Uhr. Zweiundzwanzig Uhr dreizehn.
-85. **Mira:** Ich schicke es um vierzehn. Ich habe mir fest vorgenommen, es zu tun. Eins, zwei, drei.
-86. **Jonas:** Jetzt oder nie. Ich schreibe: «Mira, ich habe Susanne abgesagt. Aber das ist nicht der Grund, warum ich dir schreibe.»
-87. **Jonas:** Zu rationalisiert. Streichen. «Ich habe mich schlecht benommen.» Zu sachlich.
+85. **Mira:** Ich schicke es jetzt. Ich habe mir fest vorgenommen, es zu tun. Eins, zwei, drei.
+86. **Jonas:** Jetzt oder nie. Ich schreibe: «Mira, ich werde Susanne absagen. Aber das ist nicht der Grund, warum ich dir schreibe.»
+87. **Jonas:** Zu rational. Streichen. «Ich habe mich schlecht benommen.» Zu sachlich.
 88. **Jonas:** Also: «Es tut mir leid.» Drei Wörter. Das muss reichen.
-89. **Jonas:** Es ist zweiundzwanzig Uhr dreizehn. Ich schicke es um vierzehn. Eins, zwei, drei.
+89. **Jonas:** Es ist zweiundzwanzig Uhr dreizehn. Ich schicke es jetzt. Eins, zwei, drei.
 90. **Mira (Nachricht):** Es tut mir leid.
 91. **Jonas (Nachricht):** Es tut mir leid.
 92. **Mira:** Was? Er hat es auch geschickt. Genau im selben Moment.
@@ -137,6 +137,6 @@
 
 - **원문:** «Schläft ein Lied in allen Dingen, / Die da träumen fort und fort, / Und die Welt hebt an zu singen, / Triffst du nur das Zauberwort.» / «Reden ist Silber, Schweigen ist Gold.»
 - **한글 해석:** "모든 사물 속에서 노래가 잠들어 꿈꾸고 있다, 쉬지 않고. 네가 마법의 말을 찾기만 하면 세상은 노래하기 시작한다." / "말은 은, 침묵은 금."
-- **작품 속 맥락:** 요제프 폰 아이헨도르프가 1835년경에 쓴 4행시로, 독일 낭만주의의 언어관을 압축한다. 세상 모든 사물에는 노래가 잠들어 있고, 올바른 단어(마법의 말)를 찾는 사람만 그것을 깨울 수 있다는 뜻이다. 속담은 침묵이 말보다 가치 있다는 흔한 격언이며, 하나의 시에서는 마법의 말이 침묵과 대비된다. 판본에 따라 구두점이 다를 수 있다.
+- **작품 속 맥락:** 요제프 폰 아이헨도르프가 1835년경에 쓴 4행시로, 독일 낭만주의의 언어관을 압축한다. 세상 모든 사물에는 노래가 잠들어 있고, 올바른 단어(마법의 말)를 찾는 사람만 그것을 깨울 수 있다는 뜻이다. 속담은 침묵이 말보다 가치 있다는 흔한 격언이며, 이 화에서는 시의 '마법의 말'이 속담의 침묵과 대비된다. 판본에 따라 구두점이 다를 수 있다.
 - **대화 속 맥락:** 로젠탈은 속담의 '반쪽 진실'을 지적하며 '황금의 침묵'과 '납의 침묵'을 구분한다(남을 보호하는 침묵인가, 자신을 보호하는 침묵인가). 헬레네는 요나스에게 〈마법의 지팡이〉를 읽어 주며 마법의 말이 길지 않다고 일러 준다. 목요일 밤 두 사람이 같은 순간 보낸 "Es tut mir leid."가 이 화의 마법의 말이 된다.
 - **출전:** J. v. Eichendorff, «Wünschelrute» (1835) / 독일어 속담

@@ -3,7 +3,7 @@
 - **레벨:** B1 (호칭: 둘이 «du»; 약사·이웃과는 «Sie»)
 - **시기·장소:** 12월 29일 화요일, 미라의 직장 → 약국 → 요나스의 집(크로이츠베르크)
 - **등장인물:** Mira, Jonas, Apothekerin (약사), Frau Schröder (이웃)
-- **줄거리:** 요나스가 심한 독감으로 앓아눕자 미라가 약과 수프를 들고 처음으로 그의 집을 찾는다. 난방까지 고장 나는 바람에 '불행은 혼자 오지 않는다'는 속담이 맞아떨어지고, 두 사람은 하루 종일 같은 집에서 시간을 보낸다.
+- **줄거리:** 요나스가 심한 독감으로 앓아눕자 미라가 약과 수프를 들고 처음으로 그의 집을 찾는다. 난방까지 고장 나는 바람에 '불행은 혼자 오지 않는다'는 속담이 맞아떨어지고, 두 사람은 저녁 내내 같은 집에서 시간을 보낸다.
 - **인용:** 속담 〈불행은 혼자 오지 않는다〉(T78)
 
 ---
@@ -66,9 +66,9 @@
 42. **Mira:** Guten Abend, Frau Schröder. Ich möchte zu Herrn Weber. Er ist krank.
 43. **Frau Schröder:** Ich habe es gehört. Er hat gestern die ganze Nacht gehustet. Ich habe an die Wand geklopft, aber er hat nicht geantwortet.
 44. **Mira:** Ich habe Suppe mitgebracht. Und Medikamente.
-45. **Frau Schröder:** Dann gehen Sie hinauf. Die Tür ist nicht abgeschlossen. Er hat mir den Zweitschlüssel gegeben, falls etwas passiert.
+45. **Frau Schröder:** Dann gehen Sie hinauf. Ich habe die Tür vorhin aufgeschlossen. Er hat mir den Zweitschlüssel gegeben, falls etwas passiert.
 46. **Mira:** Danke. Ich gehe gleich hoch.
-47. **Frau Schröder:** Und sagen Sie ihm bitte, dass seine Bücher auf der Treppe nicht in Ordnung sind.
+47. **Frau Schröder:** Und sagen Sie ihm bitte, dass das mit seinen Büchern auf der Treppe nicht in Ordnung ist.
 48. **Mira:** Das habe ich schon einmal gehört. Ich sage es ihm.
 49. **Mira:** Jonas? Ich bin es.
 50. **Jonas:** Mira? Komm rein. Ich kann nicht aufstehen.
@@ -99,8 +99,8 @@
 72. **Jonas:** Aua. Der Löffel ist heiß.
 73. **Mira:** Warte. Ich puste. Wie bei einem kleinen Kind.
 74. **Jonas:** Danke. Mira, es ist ein bisschen kalt hier. Findest du nicht?
-75. **Mira:** Ja, stimmt. Wo ist der Heizkörper? Ich fühle ihn nicht.
-76. **Jonas:** Der ist unter dem Fenster. Er ist ganz kalt!
+75. **Mira:** Ja, stimmt. Ist die Heizung überhaupt an?
+76. **Jonas:** Der Heizkörper ist unter dem Fenster. Er ist ganz kalt!
 77. **Mira:** Die Heizung ist ausgefallen. Mitten im Winter, an einem Abend mit vierzig Grad Fieber.
 78. **Jonas:** Ein Unglück kommt selten allein.
 79. **Mira:** Das stimmt. Ich rufe den Hausmeister an.

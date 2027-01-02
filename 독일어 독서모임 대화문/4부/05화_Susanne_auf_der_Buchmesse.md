@@ -3,7 +3,7 @@
 - **레벨:** C1 (호칭: 업계 «Sie»/«du», 연인 «du»)
 - **시기·장소:** 10월 21~22일 목·금, 프랑크푸르트 도서전(Buchmesse), 마인 강변
 - **등장인물:** Jonas, Mira, Dieter Falk, Susanne Stein, Wolfgang Hahn
-- **줄거리:** 요나스는 팔크 사장과 도서전에 나가 부스를 지킨다. 메리디안 출판사의 수잔네는 드레스덴·라이프치히에 새 지사를 열면서 두 번째 제안을 내놓는다. 요나스는 '큰 결정은 24시간 안에 알린다'는 약속대로 그날 밤 미라에게 말하고, 이튿날 프랑크푸르트에 온 미라와 마인 강변에서 실러의 텔을 둘러싼 대화를 나눈다.
+- **줄거리:** 요나스는 팔크 사장과 도서전에 나가 부스를 지킨다. 메리디안 출판사의 수잔네는 라이프치히에 새 지사를 열면서 두 번째 제안을 내놓는다. 요나스는 '큰 결정은 24시간 안에 알린다'는 약속대로 그날 밤 미라에게 말하고, 이튿날 프랑크푸르트에 온 미라와 마인 강변에서 실러의 텔을 둘러싼 대화를 나눈다.
 - **인용:** 실러 《빌헬름 텔》 «Der Starke ist am mächtigsten allein» (T70), «Wir wollen sein ein einzig Volk von Brüdern» (T75)
 
 ---
@@ -23,8 +23,8 @@
 9. **Falk:** Er steht hinten am Stand und kontrolliert, ob sein Buch richtig im Regal liegt.
 10. **Jonas:** Das ist ein ernstes Anliegen.
 11. **Falk:** Für ihn ja. Er hat gestern zweimal angerufen, um zu fragen, ob das Cover nicht zu blau ist.
-12. **Jonas:** Es ist ein Verlag, der «Blaue Blume» heißt. Es ist notwendig, dass es blau ist.
-13. **Falk:** Erklären Sie das ihm. Er glaubt Ihnen mehr als mir.
+12. **Jonas:** Es ist ein Verlag, der «Zur Blauen Blume» heißt. Da muss es blau sein.
+13. **Falk:** Erklären Sie ihm das. Er glaubt Ihnen mehr als mir.
 14. **Jonas:** Weil ich nicht der Chef bin.
 15. **Falk:** Weil Sie zuhören. Das ist eine seltene Eigenschaft.
 16. **Jonas:** Danke. Das hat mir übrigens vor kurzem jemand anderes auch gesagt.
@@ -47,14 +47,14 @@
 28. **Jonas:** Leipzig?
 29. **Susanne:** Leipzig liegt, wenn ich mich nicht irre, eine Stunde von Dresden entfernt.
 30. **Jonas:** Sie haben sich informiert.
-31. **Susanne:** Sie sind bei der Branche nicht der Einzige, der redet. Ihre Freundin arbeitet in der SLUB, nicht wahr?
+31. **Susanne:** In der Branche wird viel geredet, nicht nur von Ihnen. Ihre Freundin arbeitet in der SLUB, nicht wahr?
 32. **Jonas:** Woher wissen Sie das?
 33. **Susanne:** Der Buchmarkt ist ein Dorf, Jonas. Es genügt ein Gespräch beim Empfang.
-34. **Susanne:** Sie müssen es nicht beantworten. Aber ich möchte, dass Sie nachdenken. Das Gehalt liegt über dem, was Falk Ihnen je zahlen kann.
+34. **Susanne:** Sie müssen nicht sofort antworten. Aber ich möchte, dass Sie nachdenken. Das Gehalt liegt über dem, was Falk Ihnen je zahlen kann.
 35. **Jonas:** Und mein Programm? Die vergessenen Autoren?
 36. **Susanne:** Dürfen Sie mitbringen. Ich habe mir die Pilotreihe angesehen. Sie ist hervorragend.
 37. **Jonas:** Das schmeichelt mir.
-38. **Susanne:** Es soll Sie nicht schmeicheln, es soll Sie überzeugen.
+38. **Susanne:** Es soll Ihnen nicht schmeicheln, es soll Sie überzeugen.
 39. **Jonas:** Ich brauche Zeit.
 40. **Susanne:** Bis Weihnachten. Danach brauche ich eine Antwort.
 
@@ -63,7 +63,7 @@
 *10월 21일 목요일 저녁.*
 
 41. **Jonas:** Mira, ich muss etwas sagen, bevor ich es verschweige. Hast du Zeit?
-42. **Mira:** Ja. Ich sitze im Zug zurück ins Wohnheim. Warum? Du klingst ernst.
+42. **Mira:** Ja. Ich sitze in der Straßenbahn nach Hause. Warum? Du klingst ernst.
 43. **Jonas:** Susanne war am Stand. Sie hat mir eine Stelle in Leipzig angeboten.
 44. **Mira:** In Leipzig?
 45. **Jonas:** Eine Programmleitung. Neues Büro, Klassiker, mein eigenes Programm.
@@ -99,12 +99,12 @@
 70. **Mira:** Tell sagt im ersten Akt etwas, das ich bemerkenswert finde: «Der Starke ist am mächtigsten allein.»
 71. **Jonas:** Das sagt er zu Stauffacher, als der ihn für den Aufstand gewinnen will.
 72. **Mira:** Genau. Tell möchte unabhängig bleiben. Er mag keine Verschwörungen.
-73. **Jonas:** Und doch kommt er am Ende nicht allein aus. Er braucht das Volk, um den Vogt zu stürzen.
+73. **Jonas:** Und doch bleibt er nicht für sich. Den Vogt erschießt er zwar allein, aber erst mit dem Volk wird daraus die Befreiung.
 74. **Mira:** Das ist die Spannung des Stückes. Der Einzelne und die Gemeinschaft.
 75. **Jonas:** Und die Rütli-Szene? «Wir wollen sein ein einzig Volk von Brüdern, in keiner Not uns trennen und Gefahr.»
 76. **Mira:** Ich dachte gerade daran. Bei uns ist es nur ein Volk von zwei Personen.
 77. **Jonas:** Aber die Not ist dieselbe: die Trennung.
-78. **Mira:** Wenn du Leipzig annimmst, trennst du dich von deinem Verlag. Und wenn du Berlin behältst, trennst du dich von mir.
+78. **Mira:** Wenn du Leipzig annimmst, trennst du dich von deinem Verlag. Und wenn du in Berlin bleibst, trennst du dich von mir.
 79. **Jonas:** Ich möchte mich von keinem trennen.
 80. **Mira:** Dann bist du Tell und Stauffacher zugleich. Allein und gemeinsam.
 

@@ -1,7 +1,7 @@
 # 4부 〈Zwischen Elbe und Spree〉 · 15화 Das Lesezeichen (책갈피)
 
 - **레벨:** B2 (호칭: 모임 어른께 «Sie», 연인 «du»)
-- **시기·장소:** 4월 29~30일 금·토, 베를린 〈Antiquariat Brandt〉 → 드레스덴 식물원
+- **시기·장소:** 4월 28~29일 금·토, 베를린 〈Antiquariat Brandt〉 → 드레스덴 식물원
 - **등장인물:** Jonas, Mira, Helene, Konrad, Frau Schneider
 - **줄거리:** 요나스는 가을에 눌러 말린 은행잎 두 장으로 책갈피를 만들고, 헬레네와 콘라트에게 조언을 구한다. 드레스덴행 열차에서 다시 슈나이더 부인을 만나 "보이는 것을 말하라"는 충고를 되새기고, 식물원의 은행나무 아래에서 괴테의 〈은행나무 잎〉을 읽으며 책갈피에 매단 반지를 건넨다.
 - **인용:** 괴테 〈은행나무 잎〉(«Gingo biloba») (T76)
@@ -10,7 +10,7 @@
 
 ## Szene 1. Ginkgoblätter (1~20)
 
-*4월 29일 금요일 오전. 〈Antiquariat Brandt〉.*
+*4월 28일 금요일 오전. 〈Antiquariat Brandt〉.*
 
 1. **Jonas:** Frau Brandt, haben Sie einen Moment? Ich brauche Ihren Rat. Und Ihre Hände.
 2. **Helene:** Meine Hände? Das klingt dringend. Setzen Sie sich, Herr Weber.
@@ -35,7 +35,7 @@
 
 ## Szene 2. Konrads Rat (21~40)
 
-*4월 29일 금요일 오후.*
+*4월 28일 금요일 오후.*
 
 21. **Konrad:** Herr Weber, Sie sehen blass aus. Haben Sie schlecht geschlafen?
 22. **Jonas:** Kaum. Ich fahre heute Abend nach Dresden.
@@ -43,7 +43,7 @@
 24. **Jonas:** Woran merken Sie das?
 25. **Konrad:** An den Händen. Sie halten Ihre Tasche, als wäre ein Ei darin.
 26. **Jonas:** Es ist auch ein Ei. Ein Ei aus Seidenpapier.
-27. **Konrad:** Dann lassen Sie sich nicht aufhalten. Und, Jonas, ein Rat von einem Mann, der seit vierzig Jahren verheiratet ist.
+27. **Konrad:** Dann lassen Sie sich nicht aufhalten. Und, Jonas, ein Rat von einem Mann, der seit über dreißig Jahren verheiratet ist.
 28. **Jonas:** Bitte.
 29. **Konrad:** Fragen Sie sie nicht, was sie denkt. Fragen Sie sie, was sie fühlt. Das ist leichter zu beantworten.
 30. **Jonas:** Das ist ein guter Tipp.
@@ -52,7 +52,7 @@
 33. **Konrad:** Ute hat gar nichts geraten. Sie hat Ja gesagt, bevor ich fragte.
 34. **Konrad:** Ich stand mit einem Blumenstrauß in der Küche. Sie sagte: «Ja, aber erst nach dem Kaffee.»
 35. **Jonas:** Und danach?
-36. **Konrad:** Danach haben wir sechsunddreißig Jahre Kaffee getrunken.
+36. **Konrad:** Danach haben wir viele, viele Jahre lang Kaffee getrunken.
 37. **Jonas:** Das ist ein schönes Ende.
 38. **Konrad:** Das ist erst der Anfang. Fahren Sie. Der Zug wartet nicht.
 39. **Jonas:** Danke, Konrad.
@@ -60,14 +60,14 @@
 
 ## Szene 3. Das Posthorn (41~60)
 
-*4월 29일 금요일 저녁. 베를린–드레스덴 EC.*
+*4월 28일 금요일 저녁. 베를린–드레스덴 EC.*
 
 41. **Frau Schneider:** Das gibt es nicht. Herr Weber! Das Posthorn!
 42. **Jonas:** Frau Schneider! Wie schön. Sind Sie wieder auf dem Weg zu Ihrer Schwester?
 43. **Frau Schneider:** Zu ihrem Geburtstag. Achtzig wird sie. Und Sie? Fahren Sie wieder zu der Freundin?
-44. **Jonas:** Ja. Seit neun Monaten fast jeden Freitag.
+44. **Jonas:** Ja. Seit zehn Monaten fast jeden Freitag.
 45. **Frau Schneider:** Und? Wie läuft es mit den Postkarten?
-46. **Jonas:** Es laufen sechsunddreißig. Meine Handschrift ist inzwischen leserlich.
+46. **Jonas:** Es sind inzwischen sechsunddreißig. Meine Handschrift ist inzwischen leserlich.
 47. **Frau Schneider:** Gratulation. Und haben Sie ihr gesagt, was Sie sehen?
 48. **Jonas:** Nur das. Nie, wie sehr ich sie vermisse. Es hat funktioniert.
 49. **Frau Schneider:** Dann sind Sie ein guter Schüler. Aber heute haben Sie etwas dabei, nicht wahr?
@@ -85,7 +85,7 @@
 
 ## Szene 4. Gingo biloba (61~80)
 
-*4월 30일 토요일 오후. 드레스덴 식물원.*
+*4월 29일 토요일 오후. 드레스덴 식물원.*
 
 61. **Mira:** Wo gehen wir hin? Du hast gesagt, es sei eine Überraschung.
 62. **Jonas:** Zum Botanischen Garten. Ich habe gelesen, dass dort ein alter Ginkgo steht.
@@ -129,7 +129,7 @@
 97. **Jonas:** Darf ich dir den Ring anstecken?
 98. **Mira:** Mit zitternder Hand. Das ist Tradition.
 99. **Jonas:** Er passt!
-100. **Mira:** Natürlich passt er. Du hast im Februar meinen Finger mit einem Faden gemessen. Ich habe so getan, als ob ich schlafe.
+100. **Mira:** Natürlich passt er. Du hast im Februar meinen Finger mit einem Faden gemessen. Ich habe so getan, als ob ich schliefe.
 
 ---
 

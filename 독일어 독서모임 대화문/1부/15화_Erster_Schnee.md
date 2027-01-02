@@ -25,7 +25,7 @@
 11. **Mira:** Du hast bis zum Dezember gewartet?
 12. **Jonas:** Ich war beschäftigt. Aber heute schaffe ich es.
 13. **Mira:** Wann treffen wir uns?
-14. **Jonas:** Um drei? Das ist, wenn es dunkel wird. Dann leuchten die Lichter.
+14. **Jonas:** Um drei? Dann wird es bald dunkel, und die Lichter leuchten.
 15. **Mira:** Perfekt. Aber zieh dir warme Schuhe an.
 16. **Jonas:** Habe ich. Und eine Mütze. Für meine Ohren.
 17. **Mira:** Du bist ein vernünftiger Mensch.
@@ -35,7 +35,7 @@
 
 ## Szene 2. Glühwein (21~40)
 
-*오후 세 시. 젠다르멘마르크트. 이미 어두워졌고 조명이 켜져 있다.*
+*오후 세 시. 젠다르멘마르크트. 날이 어둑해지기 시작했고 조명이 켜져 있다.*
 
 21. **Lale:** Hallo, ihr zwei! Schaut mal, was für ein Gedränge. Alle Berliner sind hier.
 22. **Marek:** Und alle Touristen. Ich sehe schon, ich muss mich durch zwanzig Selfie-Sticks kämpfen.
@@ -43,7 +43,7 @@
 24. **Lale:** Wir wollten einen Glühwein trinken und ein bisschen Weihnachtsstimmung schnuppern.
 25. **Marek:** Und ich muss ein Geschenk für meine Mutter kaufen. Sie wünscht sich einen Lebkuchenstern.
 26. **Jonas:** Dann kann ich dir helfen. Ich habe schon einen ausgesucht für meine Mutter.
-27. **Marek:** Du? Den Lebkuchen? Das passt zu dir.
+27. **Marek:** Du hast schon einen? Das passt zu dir.
 28. **Lale:** Jetzt aber erst einmal Glühwein. Wer will welchen? Rot oder weiß?
 29. **Mira:** Rot, bitte. Mit Schuss?
 30. **Lale:** Mit einem kleinen Schuss Amaretto. Marek?
@@ -68,7 +68,7 @@
 46. **Jonas:** Wie viel Geduld?
 47. **Mira:** Das kommt auf den Nussknacker an.
 48. **Marek:** Schaut mal, dort ist ein Stand mit Lebkuchenherzen. Mit Aufschriften.
-49. **Lale:** Soll ich dir eins schenken, Marek? Mit «Für den besten Dramaturg der Welt»?
+49. **Lale:** Soll ich dir eins schenken, Marek? Mit «Für den besten Dramaturgen der Welt»?
 50. **Marek:** Ich wäre geschmeichelt. Aber die Wahrheit ist: Ich bin nur der drittbeste.
 51. **Lale:** Wer ist der Beste?
 52. **Marek:** Ich verrate es nicht.
@@ -78,7 +78,7 @@
 56. **Mira:** Ein schiefes Herz? Das passt zu uns.
 57. **Jonas:** Es steht drauf: «Zusammen ist man weniger allein.»
 58. **Mira:** Das ist ein schöner Satz. Danke.
-59. **Lale:** Und ich habe die Geschenke dazu gar nicht gesehen. Ich schaue weg.
+59. **Lale:** Und ich habe gar nichts gesehen. Ich schaue weg.
 60. **Marek:** Ich auch. Ich schaue zu den Nussknackern.
 
 ## Szene 4. Knecht Ruprecht (61~80)
@@ -94,15 +94,15 @@
 69. **Konrad:** «Allüberall auf den Tannenspitzen sah ich goldene Lichtlein sitzen; und droben aus dem Himmelstor sah mit großen Augen das Christkind hervor.»
 70. **Mira:** Er liest es sehr schön. So warm.
 71. **Jonas:** Und die Kinder sind ganz still.
-72. **Konrad:** «Und wie ich so strolcht' durch den finstern Tann, da rief's mich mit heller Stimme an: Knecht Ruprecht, alter Gesell, hebe die Beine und spute dich schnell!»
+72. **Konrad:** «Und wie ich so strolcht' durch den finstern Tann, da rief's mich mit heller Stimme an: ‹Knecht Ruprecht›, rief es, ‹alter Gesell, hebe die Beine und spute dich schnell!›»
 73. **Lale:** Das ist eigentlich ein langes Gedicht, oder?
 74. **Mira:** Ja. Er liest nur den Anfang.
-75. **Konrad:** Das war es für heute, ihr Lieben. Der Nikolaus kommt morgen Abend zu euch nach Hause.
+75. **Konrad:** Das war es für heute, ihr Lieben. Der Nikolaus kommt heute Nacht zu euch nach Hause.
 76. **Mira:** Die Kinder klatschen wie verrückt.
 77. **Marek:** Konrad ist ein Naturtalent.
 78. **Lale:** Wir müssen ihn für die Lesestube als Weihnachtsmann buchen.
 79. **Jonas:** Ich schlage vor, wir gehen zu ihm und gratulieren.
-80. **Mira:** Lass uns warten, bis die Kinder weg sind. Sonst verrät er sein Geheimnis.
+80. **Mira:** Lass uns warten, bis die Kinder weg sind. Sonst verraten wir sein Geheimnis.
 
 ## Szene 5. Im Schnee (81~100)
 
@@ -113,7 +113,7 @@
 85. **Konrad:** Danke. Und jetzt brauche ich einen Glühwein, sonst friere ich fest.
 86. **Marek:** Kommen Sie, Konrad. Ich spendiere Ihnen einen Becher.
 87. **Konrad:** Das ist nett. Aber nur einen. Ute wartet auf mich.
-88. **Lale:** Ich muss auch gleich los. Ich muss noch an meinem Exposé arbeiten.
+88. **Lale:** Ich muss auch gleich los. Ich muss noch an meiner Masterarbeit arbeiten.
 89. **Jonas:** Wie läuft es mit Professor Albrecht?
 90. **Lale:** Er hat zugestimmt. Und wir haben einen Termin für das Frankfurter Archiv.
 91. **Mira:** Das ist toll, Lale. Ich freue mich so für dich.

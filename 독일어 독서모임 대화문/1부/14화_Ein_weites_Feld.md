@@ -39,7 +39,7 @@
 22. **Mira:** Danke. Er schmeckt wie der Kuchen meiner Mutter. Fast.
 23. **Renate:** Fast? Ich nehme das als Kompliment. Wo wohnt Ihre Mutter?
 24. **Mira:** In Marzahn. In einem Plattenbau, im achten Stock. Sie backt jeden Samstag.
-25. **Renate:** Marzahn! Dann sind wir Berlin von zwei Seiten. Ich bin hier geboren, in Westberlin, während Ihre Eltern wahrscheinlich in der DDR gelebt haben.
+25. **Renate:** Marzahn! Dann kennen wir Berlin von zwei Seiten. Ich bin hier geboren, in Westberlin, während Ihre Eltern wahrscheinlich in der DDR gelebt haben.
 26. **Renate:** Meine Eltern waren Westberliner. Mein Mann dagegen stammte aus dem Osten. Er wurde 1961 mit fünfzehn zu einer Tante in den Westen geschickt, kurz vor dem Mauerbau.
 27. **Jonas:** Mama, ich wusste nicht, dass du das so früh erzählst.
 28. **Renate:** Ich erzähle es, wann ich will, mein Junge. Ihre Eltern, Frau Lindner, waren sie in der Partei?
@@ -64,16 +64,16 @@
 44. **Jonas:** Mira hat es schon gesehen. In einer meiner Kisten.
 45. **Renate:** In einer Kiste? Du hast es nach zwei Jahren immer noch in der Kiste?
 46. **Jonas:** Nein, Mama. Ich habe es gelesen. Seit Anfang Oktober.
-47. **Renate:** Zum ersten Mal?
-48. **Renate:** Ich dachte, du hättest nie vergessen, was damals war. Dein Vater hat mir daraus vorgelesen, als wir noch jung waren.
+47. **Renate:** Zum ersten Mal? Dein Vater hat mir daraus vorgelesen, als wir noch jung waren.
+48. **Jonas:** Ja. Und ich weiß kaum etwas darüber.
 49. **Mira:** Wo war das?
 50. **Renate:** Hier, im Garten. An einem Sommerabend. Es war 1974. Er hatte eine Flasche Rotwein und dieses Heft in der Hand.
-51. **Jonas:** Du hast mir das nie erzählt.
+51. **Jonas:** So hast du mir das nie erzählt.
 52. **Renate:** Du hast nie gefragt. Aber wissen Sie, Frau Lindner, es war nicht nur Kaléko. Es war auch eine Art, zu sagen, dass er Berlin liebte, obwohl er es verlassen hatte.
 53. **Mira:** Er hat Berlin verlassen und kam zurück?
 54. **Renate:** Er hat Ostberlin verlassen und kam in den Westen. Aber seine Heimat blieb dort drüben, in der Stalinallee, in der Wohnung seiner Mutter.
 55. **Jonas:** Und er hat sie nie wiedergesehen?
-56. **Renate:** Nur ein einziges Mal, nach dem Mauerfall. Da war sie schon tot. Er stand vor der Haustür und hat geweint.
+56. **Renate:** Nein. Erst nach dem Mauerfall ist er wieder hingefahren. Da war seine Mutter schon tot. Er stand vor der Haustür und hat geweint.
 57. **Jonas:** Das wusste ich nicht.
 58. **Renate:** Es ist eine Geschichte, die man nicht auf einmal erzählt. Man erzählt sie in Stücken.
 59. **Mira:** Wie ein Buch, das man in Teilen restaurieren muss.
@@ -96,9 +96,9 @@
 73. **Mira:** Ich habe als Kind gelernt, dass Schweigen manchmal auch eine Art ist, zu schützen. Aber es schützt nur kurz.
 74. **Renate:** Das ist wahr. Es ist wie bei Fontane. Kennen Sie «Effi Briest»?
 75. **Mira:** Ja. Der Roman, in dem am Ende alles ungesagt bleibt.
-76. **Renate:** Am Schluss fragt Effis Mutter den Vater: «Ob wir nicht doch vielleicht Schuld haben?» Und er antwortet: «Ach, Luise, lass... das ist ein zu weites Feld.»
+76. **Renate:** Am Schluss fragt Effis Mutter den Vater, ob sie beide nicht doch vielleicht schuld sind. Und am Ende antwortet er: «Ach, Luise, lass... das ist ein zu weites Feld.»
 77. **Jonas:** «Das ist ein zu weites Feld.» Genau der Satz, der immer fällt, wenn man etwas nicht beantworten will.
-78. **Renate:** Es ist der Satz, mit dem ich meinem Mann geantwortet habe, wenn er mich nach meiner Mutter fragte.
+78. **Renate:** Es ist der Satz, mit dem mein Mann mir geantwortet hat, wenn ich ihn nach seiner Mutter gefragt habe.
 79. **Mira:** Dann ist er wohl in jeder Familie ein bisschen zu Hause.
 80. **Jonas:** Vielleicht sollten wir ihn abschaffen.
 
@@ -133,6 +133,6 @@
 
 - **원문:** «Ach, Luise, laß … das ist ein zu weites Feld.»
 - **한글 해석:** "아, 루이제, 그만두오… 그건 너무 넓은 들판이야(너무 큰 문제야)."
-- **작품 속 맥락:** 테오도어 폰타네의 소설 《에피 브리스트》(1894/95) 마지막 장에서, 딸 에피의 불행을 두고 어머니 루이제가 "우리에게 잘못이 있었던 건 아닐까요?"라고 묻자 아버지 브리스트가 하는 대답이다. 책임과 시대, 사랑의 문제는 한마디로 답할 수 없다는 체념이자 회피의 말이며, 독일어에서 "그건 너무 광범위한 이야기야"라는 관용구로 굳었다.
-- **대화 속 맥락:** 아버지가 왜 동베를린 이야기를 한 번도 하지 않았느냐는 요나스의 질문에 레나테는 이 대사를 빌려, 자신 역시 같은 말로 남편을 피했다고 털어놓는다. 서베를린 가정과 동베를린 출신 아버지, 미라의 마르찬 가족이 하나의 도시 안에 놓인 두 개의 기억이라는 1부~4부의 주제가 처음으로 드러난다.
+- **작품 속 맥락:** 테오도어 폰타네의 소설 《에피 브리스트》(1894/95) 마지막 장에서, 딸 에피의 불행을 두고 어머니 루이제가 부모인 자신들에게 잘못이 있었던 건 아닌지 거듭 따져 묻자 아버지 브리스트가 마지막으로 하는 대답이다. 책임과 시대, 사랑의 문제는 한마디로 답할 수 없다는 체념이자 회피의 말이며, 독일어에서 "그건 너무 광범위한 이야기야"라는 관용구로 굳었다.
+- **대화 속 맥락:** 아버지가 왜 동베를린 이야기를 한 번도 하지 않았느냐는 요나스의 질문에 레나테는 이 대사를 빌려, 남편도 같은 말로 자신의 질문을 피했다고 털어놓는다. 서베를린 가정과 동베를린 출신 아버지, 미라의 마르찬 가족이 하나의 도시 안에 놓인 두 개의 기억이라는 1부~4부의 주제가 처음으로 드러난다.
 - **출전:** T. Fontane, «Effi Briest» (1894/95), Kapitel 36

@@ -13,7 +13,7 @@
 *6월 13일 일요일, 오후 세 시. 미라의 부엌 식탁.*
 
 1. **Mira:** Kaffee? Oder lieber Tee? Ich habe beides, aber der Kaffee ist stark.
-2. **Jonas:** Tee, bitte. Bei Kaffee werde ich sonst nervös.
+2. **Jonas:** Tee, bitte. Von Kaffee werde ich sonst nervös.
 3. **Mira:** Du bist ohnehin nervös.
 4. **Jonas:** Ich bin vorsichtig. Das ist ein Unterschied.
 5. **Mira:** Sieh dir mal den Tisch an. Ich habe alles vorbereitet.
@@ -21,8 +21,8 @@
 7. **Mira:** Es ist ein Arbeitsmeeting. Das wichtigste meines Lebens.
 8. **Jonas:** Dann bin ich bereit. Wie fangen wir an?
 9. **Mira:** Mit den Listen. Auf jedes Blatt schreiben wir: «Ich will» und «Ich fürchte». Jeder mindestens fünf Punkte.
-10. **Jonas:** Wir hatten das schon einmal gemacht. In der Lesestube, bei Herrn Falk.
-11. **Mira:** Bei Herrn Falk nicht, aber im Prinzip ja.
+10. **Jonas:** Das erinnert mich an meine Kalkulation für Herrn Falk. Auch alles in Spalten.
+11. **Mira:** Nur dass es diesmal nicht um Geld geht.
 12. **Jonas:** Und wenn wir ehrlich sind, dürfen wir nichts verschweigen?
 13. **Mira:** Nichts. Das ist die einzige Regel.
 14. **Jonas:** Gut. Dann beginne ich. «Ich will» Nummer eins: Ich will, dass du glücklich bist.
@@ -77,13 +77,13 @@
 57. **Jonas:** Es ist nicht paradox. Es ist Hölderlin.
 58. **Mira:** Wo Gefahr ist, wächst das Rettende auch.
 59. **Jonas:** Ich freue mich so. Und ich bin so traurig.
-60. **Jonas:** Dann sind wir uns einig. Zwei Gefühle zugleich.
+60. **Mira:** Ich auch. Zwei Gefühle zugleich.
 
 ## Szene 4. Sieben Punkte (61~80)
 
 *오후 여섯 시.*
 
-61. **Mira:** Dann schreiben wir jetzt das, was wir in Dresden besprochen haben. Einen Vertrag. Aber keinen juristischen.
+61. **Mira:** Dann schreiben wir jetzt auf, wie wir es leben wollen. Einen Vertrag. Aber keinen juristischen.
 62. **Jonas:** Einen Vertrag von Mensch zu Mensch.
 63. **Mira:** Sieben Punkte. Nicht mehr.
 64. **Jonas:** Wer fängt an?
@@ -108,16 +108,16 @@
 
 *밤 열한 시.*
 
-81. **Mira:** Es ist halb elf. Die Frist läuft bis morgen Abend. Ich möchte die E-Mail heute schicken.
+81. **Mira:** Es ist halb elf. Die Frist läuft bis Dienstag. Ich möchte die E-Mail heute schicken.
 82. **Jonas:** Möchtest du, dass ich dabei bin?
 83. **Mira:** Ja. Ich glaube, ich kann es nur, wenn du neben mir sitzt.
 84. **Jonas:** Dann setze ich mich. Soll ich etwas lesen, während du schreibst?
 85. **Mira:** Bitte. Aber nichts Trauriges.
 86. **Jonas:** Rilke. «Archaischer Torso Apollos». Kennst du ihn?
 87. **Mira:** Nur den Schluss. Lies ihn von Anfang an.
-88. **Jonas:** «Wir kannten nicht sein unerhörtes Haupt, darin die Augenäpfel reiften. Aber sein Torso glüht noch wie ein Kandelaber.»
+88. **Jonas:** «Wir kannten nicht sein unerhörtes Haupt, darin die Augenäpfel reiften. Aber sein Torso glüht noch wie ein Kandelaber, in dem sein Schauen, nur zurückgeschraubt, sich hält und glänzt.»
 89. **Mira:** Ein Torso, der noch glüht. Ohne Kopf, ohne Augen. Und er sieht uns trotzdem.
-90. **Jonas:** «Sonst könnte nicht der Bug der Brust dich blenden, und in der leisen Drehung der Lenden könnte nicht ein Lächeln gehen zu jener Mitte, die die Zeugung trug.»
+90. **Jonas:** «Sonst könnte nicht der Bug der Brust dich blenden, und im leisen Drehen der Lenden könnte nicht ein Lächeln gehen zu jener Mitte, die die Zeugung trug.»
 91. **Mira:** Ich schreibe: «Sehr geehrte Frau Dr. Gruber, ich nehme Ihr Angebot mit großer Freude an.»
 92. **Jonas:** Das klingt gut. Offiziell, aber warm.
 93. **Mira:** «Ich werde am ersten Juli meine Arbeit aufnehmen.» Und jetzt die Schlusszeile.
@@ -135,8 +135,8 @@
 
 ### 릴케, 〈아폴로의 고대 토르소〉(«Archaischer Torso Apollos») — T94 (요나스)
 
-- **원문:** «Denn da ist keine Stelle, die dich nicht sieht. / Du mußt dein Leben ändern.»
+- **원문:** «… denn da ist keine Stelle, / die dich nicht sieht. Du mußt dein Leben ändern.»
 - **한글 해석:** "그 어디에도 너를 보지 않는 곳은 없다. 너는 네 삶을 바꾸어야 한다."
-- **작품 속 맥락:** 릴케가 1908년 《새 시집 별권》에 실은 시로, 머리가 없는 고대 아폴로 토르소가 눈이 없는데도 우리를 '본다'고 말한다. 마지막 두 행은 예술과의 만남이 요구하는 윤리적 명령으로, 독일 서정시에서 가장 유명한 결구의 하나다. 판본에 따라 철자(muß/musst)가 다를 수 있다.
+- **작품 속 맥락:** 릴케가 1908년 《새 시집 별권》에 실은 시로, 머리가 없는 고대 아폴로 토르소가 눈이 없는데도 우리를 '본다'고 말한다. 마지막 구절은 예술과의 만남이 요구하는 윤리적 명령으로, 독일 서정시에서 가장 유명한 결구의 하나다. 판본에 따라 철자(muß/musst)가 다를 수 있다.
 - **대화 속 맥락:** 요나스가 읽는 시구가 미라가 수락 메일을 쓰는 순간에 겹친다. 두 사람은 '원한다/두렵다' 목록으로 결정의 이유를 확인하고, '사람과 사람의 계약' 일곱 조항(매일 10분 통화, 매주 방문, 같은 날 말하기, 24시간 안에 알리기, 매주 손글씨 시, 매달 박물관, 1년 후 재결정)을 만든다. 3부의 결정이 '내 삶'이 아닌 '우리의 삶'을 바꾼다는 선언으로 끝나는 장면이다.
 - **출전:** R. M. Rilke, «Archaischer Torso Apollos» (1908), in: «Der neuen Gedichte anderer Teil»

@@ -14,7 +14,7 @@
 
 1. **Helene:** Meine Damen und Herren, wir feiern heute die letzte Lesestube vor Weihnachten. Und wir wichteln.
 2. **Marek:** Wichteln mit Büchern. Das ist die beste Erfindung des Jahres.
-3. **Helene:** Jeder hat einen Namen gezogen und ein Buch eingepackt. Die Regel ist: Das Buch muss gelesen sein, und es darf nicht das beste sein.
+3. **Helene:** Jeder hat einen Namen gezogen und ein Buch eingepackt – oder etwas, das zu einem Buch gehört. Die Regel ist: Ein Buch muss gelesen sein, und es darf nicht das beste sein.
 4. **Konrad:** Das ist eine strenge Regel. Meine besten Bücher sind alle gelesen.
 5. **Lale:** Dann haben Sie das zweitbeste ausgesucht, Herr Hartmann.
 6. **Konrad:** Ich habe es mit der Mitte meines Bücherregals versucht. Das ist ein gutes Prinzip.
@@ -36,7 +36,7 @@
 ## Szene 2. Ein Lesezeichen (21~40)
 
 21. **Mira:** Von Jonas? Das ist ein sehr kleines Päckchen. Leicht wie eine Feder.
-22. **Jonas:** Mach es einfach auf.
+22. **Jonas:** Machen Sie es einfach auf.
 23. **Mira:** Vorsichtig. Ich öffne es wie ein Buch aus dem 18. Jahrhundert. Mit sauberen Händen und mit Geduld.
 24. **Lale:** Mira, bitte! Wir sterben vor Spannung.
 25. **Mira:** Schon gut. Ah, das ist ein Lesezeichen.
@@ -48,7 +48,7 @@
 31. **Mira:** Ein Buchbinder in Kreuzberg? Wie heißt er?
 32. **Jonas:** Herr Yilmaz. Er hat einen kleinen Laden in der Oranienstraße.
 33. **Mira:** Den muss ich kennenlernen. Das ist professionelle Arbeit.
-34. **Jonas:** Das freut mich. Ich wollte dir etwas schenken, das zu dir passt. Ein Zeichen, wo du aufgehört hast zu lesen.
+34. **Jonas:** Das freut mich. Ich wollte Ihnen etwas schenken, das zu Ihnen passt. Ein Zeichen, wo Sie aufgehört haben zu lesen.
 35. **Mira:** Das ist ein schöner Gedanke. Ein Zeichen für das Weiterlesen.
 36. **Marek:** Ich kann nicht mehr! Ich fange an zu weinen.
 37. **Lale:** Marek, reiß dich zusammen.
@@ -121,7 +121,7 @@
 91. **Mira:** Ein Stuhl, ein Schirm, ein Brief und ein Heft.
 92. **Jonas:** Und ein Lesezeichen. Ein gutes Zwischenergebnis.
 93. **Mira:** Ja. Wir sind noch am Anfang, nicht wahr?
-94. **Jonas:** Ja. Aber am Anfang wohnt ein Zauber inne.
+94. **Jonas:** Ja. Aber jedem Anfang wohnt ein Zauber inne.
 95. **Jonas:** Das ist von Hesse. Und von uns.
 96. **Mira:** Jonas...
 97. **Jonas:** Ja?

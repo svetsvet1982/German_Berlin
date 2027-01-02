@@ -24,7 +24,7 @@
 10. **Lale:** Und trotzdem lächelst du.
 11. **Marek:** Dramaturgen lächeln immer. Das ist Berufsschutz.
 12. **Mira:** Guten Abend, alle zusammen. Frohe Weihnachten!
-13. **Helene:** Mira! Wie schön. Haben Sie Weihnachten gut verbracht?
+13. **Helene:** Mira! Wie schön. Hatten Sie einen schönen Heiligabend?
 14. **Mira:** Ja, danke. Bei meinen Eltern in Marzahn, mit Kartoffelsalat und Würstchen. Wie jedes Jahr.
 15. **Konrad:** Das klingt nach einer guten Tradition.
 16. **Jonas:** Guten Abend, Frau Brandt. Frohe Weihnachten. Guten Abend allerseits.
@@ -66,7 +66,7 @@
 46. **Jonas:** Die Kerzen sehen im Dunkeln wunderschön aus. Es riecht nach Tannennadeln und Wachs.
 47. **Mira:** Ich mag diesen Geruch. Er erinnert mich an die Wohnung meiner Großmutter in Dresden.
 48. **Jonas:** Dort war es wohl auch so gemütlich?
-49. **Mira:** Ja, mit einer Kachelofenwärme und einem Weihnachtsbaum, der fast bis zur Decke reichte.
+49. **Mira:** Ja, mit der Wärme eines Kachelofens und einem Weihnachtsbaum, der fast bis zur Decke reichte.
 50. **Helene:** Dann ist heute der richtige Abend für ein Gedicht. Ich habe ein Weihnachtsgedicht ausgesucht, das nicht kitschig ist.
 51. **Konrad:** Das ist ein seltener Fund.
 52. **Helene:** Es ist von Rilke. Es heißt «Advent». Hören Sie zu.
@@ -108,7 +108,7 @@
 82. **Lale:** Frau Brandt, das ist nicht nötig.
 83. **Helene:** Es ist nötig, weil ich es will. Lale, hier. Es ist ein Notizbuch für Ihre Masterarbeit.
 84. **Lale:** Danke! Es hat einen grünen Leineneinband. Genau meine Lieblingsfarbe.
-85. **Helene:** Konrad, für Sie ein neuer Fadenfüller. Marek, ein Päckchen Tee für die langen Probenabende. Mira...
+85. **Helene:** Konrad, für Sie ein neuer Füller. Marek, ein Päckchen Tee für die langen Probenabende. Mira...
 86. **Mira:** Ja?
 87. **Helene:** Für Sie habe ich etwas Besonderes: ein altes Falzbein aus Knochen. Es hat meinem Vater gehört, er war Buchhändler.
 88. **Mira:** Frau Brandt, das ist ein Werkzeug von großem Wert. Ich kann es nicht annehmen.
@@ -133,6 +133,6 @@
 
 - **원문:** «Es treibt der Wind im Winterwalde / die Flockenherde wie ein Hirt, / und manche Tanne ahnt, wie balde / sie fromm und lichterheilig wird.»
 - **한글 해석:** "바람이 겨울 숲에서 눈송이 떼를 목동처럼 몰고 가고, 어떤 전나무는 곧 자신이 경건하고 빛으로 거룩해질 것을 예감한다."
-- **작품 속 맥락:** 라이너 마리아 릴케가 1898년에 쓴 시로, 겨울 숲의 전나무가 크리스마스 밤을 기다리는 모습을 그린다. 키치적인 성탄 시와 달리 '기다림 그 자체'의 고요한 아름다움을 노래한다. 판본에 따라 구두점이 다를 수 있다.
+- **작품 속 맥락:** 라이너 마리아 릴케가 1898년 시집 《대림절》(«Advent»)에 실은 시로, 겨울 숲의 전나무가 크리스마스 밤을 기다리는 모습을 그린다. 키치적인 성탄 시와 달리 '기다림 그 자체'의 고요한 아름다움을 노래한다. 판본에 따라 구두점이 다를 수 있다.
 - **대화 속 맥락:** 헬레네가 장식을 마친 작은 나무 앞에서 이 시를 읽고, 요나스는 "기다림도 삶의 일부"라고 말한다. 1부 마지막의 '크리스마스 뒤에'라는 약속 이후, 모임 안에서는 여전히 «Sie»를 쓰는 두 사람이 서로를 의식하며 기다리는 2부의 출발을 상징하는 장면이다.
 - **출전:** R. M. Rilke, «Advent» (1898)

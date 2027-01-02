@@ -15,7 +15,7 @@
 1. **Dr. Gruber:** Frau Lindner, ich habe in den letzten zwei Tagen Ihre Werkstatt besichtigt. Ich muss Ihnen ein großes Kompliment machen.
 2. **Mira:** Vielen Dank, Frau Dr. Gruber. Das bedeutet mir viel, vor allem aus Ihrem Mund.
 3. **Dr. Gruber:** Ich habe zwanzig Jahre lang in Dresden Handschriften restauriert, und ich habe selten so genaues Arbeiten gesehen wie bei Ihnen.
-4. **Mira:** Ich lerne noch. Mein Großvater war Buchbinder, er hat es mir beigebracht.
+4. **Mira:** Ich lerne noch. Mein Großvater war Buchbinder. Vielleicht habe ich das von ihm.
 5. **Dr. Gruber:** Ihr Großvater war in Dresden?
 6. **Mira:** Ja, in der Neustadt. Nach dem Krieg.
 7. **Dr. Gruber:** Dann bin ich vielleicht nicht die Erste, die Sie dorthin einlädt.
@@ -41,12 +41,12 @@
 22. **Mira:** Ich habe gerade ein Jobangebot bekommen. Aus Dresden.
 23. **Daniel:** Wow. Von Frau Dr. Gruber?
 24. **Mira:** Du weißt es schon?
-25. **Daniel:** Ich habe ihr gestern deine Arbeitsmappe gezeigt. Ich dachte, sie wird begeistert sein.
+25. **Daniel:** Ich habe ihr gestern deine Arbeitsmappe gezeigt. Ich dachte, sie würde begeistert sein.
 26. **Mira:** Du hast das eingefädelt?
 27. **Daniel:** Ich habe nichts eingefädelt. Ich habe nur die Wahrheit gesagt: Du bist die beste Restauratorin der Papierwerkstatt.
 28. **Mira:** Daniel, das ist Wahnsinn. Ich weiß nicht, was ich tun soll.
-29. **Daniel:** Du weißt es doch längst. Sonst hättest du nicht gleich Nein gesagt.
-30. **Mira:** Ich habe nicht Nein gesagt. Ich habe gesagt, ich denke nach.
+29. **Daniel:** Du weißt es doch längst. Sonst hättest du gleich Nein gesagt.
+30. **Mira:** Ich habe auch nicht Ja gesagt. Ich habe gesagt, ich denke nach.
 31. **Daniel:** Das ist die höfliche Variante von Ja.
 32. **Daniel:** Ich bin dein Kollege und dein Freund. Ich möchte nur, dass du deine Entscheidung nicht aus Angst triffst.
 33. **Mira:** Ich habe keine Angst.
@@ -56,7 +56,7 @@
 37. **Mira:** Und was ist mit Jonas?
 38. **Daniel:** Das ist die Frage, die du ihm stellen musst. Nicht mir.
 39. **Mira:** Ich weiß. Ich habe nur Angst, es auszusprechen.
-40. **Daniel:** Dann sprich es vor einer Tasse Tee aus. Das fällt leichter.
+40. **Daniel:** Dann sprich es bei einer Tasse Tee aus. Das fällt leichter.
 
 ## Szene 3. Ein Anruf (41~60)
 
@@ -69,10 +69,10 @@
 45. **Mira:** Das reicht völlig. Ich bin in einer Stunde da.
 46. **Jonas:** Ich räume die Bücher von der Couch.
 47. **Mira:** Du hast eine Couch?
-48. **Jonas:** Seit März. Ich habe sie bei einem Flohmarkt gekauft.
+48. **Jonas:** Seit März. Ich habe sie auf einem Flohmarkt gekauft.
 49. **Mira:** Das ist ein Fortschritt. Bis später.
 50. **Jonas:** Mira? Du klingst anders. Ernst.
-51. **Mira:** Es ist etwas Ernstes. Aber nicht Schlimmes.
+51. **Mira:** Es ist etwas Ernstes. Aber nichts Schlimmes.
 52. **Jonas:** Gut. Dann bin ich beruhigt.
 53. **Mira:** Nein, das bist du nicht. Aber ich auch nicht.
 54. **Jonas:** Wir sind ein beruhigtes Paar.
@@ -98,11 +98,11 @@
 69. **Jonas:** Das ist... Mira, das ist eine große Chance.
 70. **Mira:** Ja. Aber es bedeutet Dresden. Zwei Stunden mit dem Zug von hier.
 71. **Jonas:** Zwei Stunden und acht Minuten. Ich habe nachgesehen.
-72. **Jonas:** Während du noch im Treppenhaus warst. Ich habe die schnellste Verbindung gesucht, ohne es zu wollen.
+72. **Jonas:** Gerade eben, unter dem Tisch. Ich habe die schnellste Verbindung gesucht, ohne es zu wollen.
 73. **Mira:** Jonas...
 74. **Jonas:** Es tut mir leid. Ich weiß nicht, was ich sagen soll. Ich freue mich für dich, aber ich habe auch Angst.
 75. **Mira:** Ich habe auch Angst. Vor allem vor deiner Reaktion.
-76. **Jonas:** Meine Reaktion ist durcheinander. Ich bin stolz auf dich. Ich fürchte, dich zu verlieren. Und ich fühle mich schuldig, weil ich dich nicht bitten will, zu bleiben.
+76. **Jonas:** Meine Reaktion ist durcheinander. Ich bin stolz auf dich. Ich fürchte, dich zu verlieren. Und ich fühle mich schuldig, weil ich dich am liebsten bitten würde zu bleiben.
 77. **Mira:** Du darfst mich bitten.
 78. **Jonas:** Ich möchte dich nicht um etwas bitten, das dir die Chance nimmt.
 79. **Mira:** Und wenn ich es wollte?
@@ -112,7 +112,7 @@
 
 81. **Mira:** Ich habe heute im Zug etwas gelesen. Stefan Zweig, «Die Welt von Gestern». Ich dachte, es passt.
 82. **Jonas:** Zweig? Ich habe ihn seit Jahren nicht mehr aufgeschlagen.
-83. **Mira:** Der Anfang. «Wenn ich versuche, für die Zeit vor dem Ersten Weltkriege, in der ich aufgewachsen bin, eine kurze und prägnante Formel zu finden, so hoffe ich am prägnantesten zu sein, wenn ich sage: es war das goldene Zeitalter der Sicherheit.»
+83. **Mira:** Der Anfang. «Wenn ich versuche, für die Zeit vor dem Ersten Weltkriege, in der ich aufgewachsen bin, eine handliche Formel zu finden, so hoffe ich am prägnantesten zu sein, wenn ich sage: es war das goldene Zeitalter der Sicherheit.»
 84. **Jonas:** Das goldene Zeitalter der Sicherheit. Eine schöne Formel für etwas, das nicht mehr existiert.
 85. **Mira:** Ich dachte an uns. Ich habe es mir hier sehr sicher eingerichtet. Mit einer Arbeit, einem Freund, einem Zuhause.
 86. **Jonas:** Und Dresden wäre Unsicherheit.
@@ -124,7 +124,7 @@
 92. **Jonas:** Du vertraust dir mehr, als du glaubst.
 93. **Mira:** Und du? Vertraust du mir?
 94. **Jonas:** Mehr als jedem anderen Menschen.
-95. **Mira:** Dann machen wir es so wie in unserem Vertrag. Ich entscheide für mich. Und wir entscheiden gemeinsam, wie wir es leben.
+95. **Mira:** Dann machen wir es so: Ich entscheide für mich. Und wir entscheiden gemeinsam, wie wir es leben.
 96. **Jonas:** Das klingt nach einem guten Plan. Aber es ist ein riesiger Aufwand.
 97. **Mira:** Es ist eine Fahrt von zwei Stunden und acht Minuten.
 98. **Jonas:** Wann musst du antworten?
@@ -137,8 +137,8 @@
 
 ### 츠바이크, 《어제의 세계》 — T83 (미라)
 
-- **원문:** «Wenn ich versuche, für die Zeit vor dem Ersten Weltkriege, in der ich aufgewachsen bin, eine kurze und prägnante Formel zu finden, so hoffe ich am prägnantesten zu sein, wenn ich sage: es war das goldene Zeitalter der Sicherheit.»
+- **원문:** «Wenn ich versuche, für die Zeit vor dem Ersten Weltkriege, in der ich aufgewachsen bin, eine handliche Formel zu finden, so hoffe ich am prägnantesten zu sein, wenn ich sage: es war das goldene Zeitalter der Sicherheit.»
 - **한글 해석:** "내가 자란 제1차 세계대전 이전의 시대를 짧고 간결한 공식으로 표현하자면, 가장 정확한 말은 '안정의 황금시대'라고 생각한다."
-- **작품 속 맥락:** 오스트리아 작가 슈테판 츠바이크의 회고록 《어제의 세계. 한 유럽인의 기억》(1942, 사후 출간)의 서두에 나오는 문장이다. 츠바이크는 빈에서 보낸 청년기가 '안정'을 당연하게 여기던 시대였고, 그 시대가 전쟁과 파시즘으로 완전히 무너졌다고 회상한다. 이 책을 완성한 직후 망명지 브라질에서 생을 마쳤다.
+- **작품 속 맥락:** 오스트리아 작가 슈테판 츠바이크의 회고록 《어제의 세계. 한 유럽인의 기억》(1942, 사후 출간)의 첫 장 서두에 나오는 문장이다. 츠바이크는 빈에서 보낸 청년기가 '안정'을 당연하게 여기던 시대였고, 그 시대가 전쟁과 파시즘으로 완전히 무너졌다고 회상한다. 이 책을 완성한 직후 망명지 브라질에서 생을 마쳤다.
 - **대화 속 맥락:** 드레스덴의 제안을 받은 미라가 이 구절을 읽고 '내가 누리는 안정은 떠나지 않으면 사라진 세계가 될 수 있다'고 말한다. 요나스는 두려움과 자부심 사이에서 "말리지 않겠다"고 답하고, 두 사람은 '미라가 먼저 결정하고, 그다음 둘이 어떻게 살지를 함께 정한다'는 원칙을 확인한다. 3부 후반의 큰 질문이 열리는 장면이다.
-- **출전:** S. Zweig, «Die Welt von Gestern» (1942), Vorwort
+- **출전:** S. Zweig, «Die Welt von Gestern» (1942), Kap. «Die Welt der Sicherheit»

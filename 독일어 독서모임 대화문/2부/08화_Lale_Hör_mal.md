@@ -72,7 +72,7 @@
 50. **Konrad:** Wie ein Mensch, der seine Möglichkeiten kennt, aber sie nicht mehr nutzt.
 51. **Marek:** «Nur manchmal schiebt der Vorhang der Pupille sich lautlos auf. Dann geht ein Bild hinein, geht durch der Glieder angespannte Stille und hört im Herzen auf zu sein.»
 52. **Mira:** Das letzte Bild ist das traurigste. Ein Bild geht hinein und hört im Herzen auf zu sein.
-53. **Marek:** Entschuldigt. Das Gedicht berührt mich heute mehr als sonst.
+53. **Marek:** Entschuldigung. Das Gedicht berührt mich heute mehr als sonst.
 54. **Helene:** Es ist ein Gedicht über Gewöhnung. Wie man sich an die eigenen Gitter gewöhnt.
 55. **Lale:** Und wie man vergisst, dass man hinaus kann.
 56. **Konrad:** Manchmal sind die Stäbe nur im Kopf.
@@ -85,7 +85,7 @@
 
 *같은 날 밤 아홉 시.*
 
-61. **Marek:** Lale? Bist du hier draußen? Ich habe dich im Hof gesehen.
+61. **Marek:** Lale? Bist du hier draußen? Ich habe dich hinausgehen sehen.
 62. **Lale:** Ja. Ich brauchte frische Luft. Es ist ziemlich kalt, aber das tut gut.
 63. **Marek:** Hier, nimm meinen Schal. Du frierst.
 64. **Lale:** Danke. Er riecht nach Theater.
@@ -104,7 +104,7 @@
 77. **Marek:** Das habe ich schon geahnt.
 78. **Marek:** Ich bin ein Dramaturg. Ich erkenne einen Spannungsbogen, wenn ich ihn sehe.
 79. **Lale:** Das ist nicht lustig.
-80. **Marek:** Nein. Das ist auch nicht lustig. Es tut mir leid.
+80. **Marek:** Nein. Ist es auch nicht. Es tut mir leid.
 
 ## Szene 5. Ein Kaffee (81~100)
 
@@ -112,18 +112,18 @@
 82. **Marek:** Ich habe nicht nur Angst. Ich habe Respekt. Ich bin fünfzehn Jahre älter und habe einen Haufen Lebensgeschichte, die du nicht tragen musst.
 83. **Lale:** Ich will sie nicht tragen. Ich will sie nur kennen.
 84. **Marek:** Das ist ein guter Anfang. Aber lass uns nicht schnell sein. Ich habe schon einmal zu schnell gehandelt.
-85. **Lale:** Ich auch nicht. Ich möchte nur wissen, ob du es versuchen willst.
+85. **Lale:** Es muss auch nicht schnell gehen. Ich möchte nur wissen, ob du es versuchen willst.
 86. **Marek:** Ich weiß es nicht. Aber ich möchte es herausfinden.
 87. **Lale:** Das ist eine ehrliche Antwort.
 88. **Marek:** Es ist die einzige, die ich habe.
-89. **Lale:** Dann reicht sie. Wie wäre es mit einem Kaffee? Nächste Woche, nur wir zwei.
+89. **Lale:** Dann reicht sie. Wie wäre es mit einem Kaffee? Am Samstag, nur wir zwei.
 90. **Marek:** Ein Kaffee. Ohne Gedichte?
 91. **Lale:** Mit einem kleinen Gedicht. Aber kein trauriges.
 92. **Marek:** Einverstanden. Aber nur, wenn ich den Kuchen bezahlen darf.
 93. **Lale:** Ich lasse mich einladen. Ausnahmsweise.
 94. **Marek:** Das ist ein Anfang. Komm, wir gehen rein. Du holst dir den Tod.
 95. **Lale:** Nein. Ich habe deinen Schal.
-96. **Marek:** Behalte ihn. Bis nächste Woche.
+96. **Marek:** Behalte ihn. Bis Samstag.
 97. **Lale:** Danke, Marek.
 98. **Marek:** Danke, Lale. Dass du mutiger bist als ich.
 99. **Lale:** Ich bin nicht mutiger. Ich habe nur weniger zu verlieren.

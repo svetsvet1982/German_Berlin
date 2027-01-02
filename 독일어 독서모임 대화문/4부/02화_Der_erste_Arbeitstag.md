@@ -13,14 +13,14 @@
 *7월 1일 목요일, 오전 아홉 시. 드레스덴, 작센 주립·대학도서관 정문.*
 
 1. **Dr. Gruber:** Frau Lindner, herzlich willkommen. Sie sind pünktlich.
-2. **Mira:** Guten Morgen, Herr Doktor Gruber. Ich bin sogar etwas zu früh.
+2. **Mira:** Guten Morgen, Frau Doktor Gruber. Ich bin sogar etwas zu früh.
 3. **Dr. Gruber:** Das ist in Ordnung. Hier ist Ihr Ausweis. Er öffnet den Lesesaal, das Magazin und die Werkstatt.
 4. **Mira:** Danke. Das Foto ist schrecklich.
 5. **Dr. Gruber:** Alle Fotos sind schrecklich. Das gehört zur Verwaltung.
 6. **Mira:** Wie ist das Gebäude von innen? Ich kenne es nur von meinem Besuch im Mai.
 7. **Dr. Gruber:** Es ist groß, aber man findet sich schnell zurecht. Zwei Drittel der Bücher liegen unter der Erde.
 8. **Mira:** Unter der Erde? Im Grundwasserbereich?
-9. **Dr. Gruber:** Wir hatten 2013 Hochwasser. Das Magazin ist heute besser geschützt. Aber Sie werden hören, dass jeder davon erzählt.
+9. **Dr. Gruber:** 2002 hatten wir Hochwasser, damals standen Bestände im Keller im Wasser. Heute sind sie besser geschützt. Aber Sie werden hören, dass jeder davon erzählt.
 10. **Mira:** Ich habe in Berlin kein Hochwasser erlebt. Nur eine Überschwemmung in meiner Küche.
 11. **Dr. Gruber:** Dann sind Sie vorbereitet. Kommen Sie, ich zeige Ihnen Ihren Arbeitsplatz.
 12. **Mira:** Ist es der Platz am Fenster?
@@ -35,8 +35,8 @@
 
 ## Szene 2. Die Werkstatt (21~40)
 
-21. **Lukas:** Hallo, ich bin Lukas Haupt. Ich arbeite im Nachbarraum, Buchmalerei und Papierchemie.
-22. **Mira:** Mira. Ich komme aus Berlin.
+21. **Lukas:** Hallo, Frau Lindner, willkommen zurück. Lukas Haupt, wir haben uns im Mai kurz kennengelernt. Ich arbeite im Nachbarraum, Buchmalerei und Papierchemie.
+22. **Mira:** Ich erinnere mich. Sagen Sie einfach Mira, auch wenn ich nich von hier bin.
 23. **Lukas:** Das hört man. Sie sagen «nich» statt «nicht».
 24. **Mira:** Tue ich das? Ich bemühe mich, es abzustellen.
 25. **Lukas:** Bloß nicht. Das ist hier sehr beliebt. Besonders bei den Touristen.
@@ -47,11 +47,11 @@
 30. **Mira:** Und Ihre Projekte?
 31. **Lukas:** Ich arbeite an einem Gesangbuch aus dem siebzehnten Jahrhundert. Die Tinte frisst das Papier.
 32. **Mira:** Tintenfraß. Das kenne ich aus Berlin. Welche Methode benutzen Sie?
-33. **Lukas:** Calciumphytat-Bäder. Wir lösen die Säure vorsichtig und festigen das Blatt.
-34. **Mira:** Ich habe das einmal in einem Praktikum gesehen. Es war faszinierend und stinkend.
+33. **Lukas:** Calciumphytat-Bäder. Wir neutralisieren die Säure vorsichtig und festigen das Blatt.
+34. **Mira:** Ich habe das einmal in einem Praktikum gesehen. Es war faszinierend und hat gestunken.
 35. **Lukas:** Ja, es riecht nach nasser Katze. Daran gewöhnt man sich.
-36. **Mira:** Und mein Projekt? Herr Gruber sprach von einer Rechnungsbuchreihe.
-37. **Lukas:** Das Rechnungsbuch der Kreuzschule, fünfzehnhundertsiebenundachtzig. Zwölf Bände, alle beschädigt.
+36. **Mira:** Und mein Projekt? Frau Doktor Gruber sprach von einer Rechnungsbuchreihe.
+37. **Lukas:** Die Rechnungsbücher der Kreuzschule, ab fünfzehnhundertsiebenundachtzig. Zwölf Bände, alle beschädigt.
 38. **Mira:** Zwölf Bände in einem Jahr?
 39. **Lukas:** Zwölf in einem Jahr, und dazu die Digitalisierung. Deshalb braucht man Sie.
 40. **Mira:** Dann fange ich am besten gleich an.
@@ -66,15 +66,15 @@
 46. **Lukas:** Sie kennen das auswendig?
 47. **Mira:** Mein Freund liest Goethe mit mir. Seit einem Jahr, jeden Donnerstag.
 48. **Lukas:** Dann sind Sie bei uns richtig. Bei uns heißt es: Erst arbeiten, dann reden.
-49. **Mira:** Das passt zu einem Bibliothekar. Wir reden doch sonst sehr viel.
+49. **Mira:** Das klingt streng. Wir reden doch sonst sehr viel.
 50. **Lukas:** Wir reden vor allem über Arbeit. Das ist ein Unterschied.
-51. **Mira:** Wird der Zettel eigentlich ernst gemeint?
+51. **Mira:** Ist der Zettel eigentlich ernst gemeint?
 52. **Lukas:** Halb ernst. Wenn die Arbeit gut läuft, ist es ein Spruch. Wenn nicht, wird es ein Vorwurf.
 53. **Mira:** Wie bei den meisten Sprüchen.
-54. **Lukas:** Faust arbeitet übrigens nicht allein. Mephisto kommt gleich danach als Pudel herein.
+54. **Lukas:** Faust ist dabei übrigens nicht allein. Der Pudel ist schon im Zimmer, und kurz darauf wird Mephisto daraus.
 55. **Mira:** Dann sollte ich auf Pudel achten.
-56. **Lukas:** Und auf Chefs mit schwarzem Hut.
-57. **Mira:** Herr Gruber trägt keinen Hut.
+56. **Lukas:** Und auf Chefinnen mit schwarzem Hut.
+57. **Mira:** Frau Gruber trägt keinen Hut.
 58. **Lukas:** Noch nicht. Im Winter schon.
 59. **Mira:** Dann schreibe ich Ihnen den Spruch zum Schluss um: «Im Anfang war die Tat, und danach gab es Kaffee.»
 60. **Lukas:** Das hängen wir morgen daneben.
@@ -83,9 +83,9 @@
 
 *점심시간. 직원 식당.*
 
-61. **Frau Kunze:** Na, Sie sin de Neue aus Berlin? Kumm, setz dich her, mir essn zusammn.
+61. **Frau Kunze:** Na, du bist de Neue aus Berlin? Kumm, setz dich her, mir essn zusammn.
 62. **Mira:** Guten Tag. Ich bin Mira. Entschuldigung, ich habe Sie nicht ganz verstanden.
-63. **Frau Kunze:** Ich sagte: Sie sin de Neue. Un ihr Berliner redet sowieso scho so schnell.
+63. **Frau Kunze:** Ich hab gesacht: Du bist de Neue. Un ihr Berliner redet sowieso scho so schnell.
 64. **Mira:** Wir reden schnell? Das höre ich zum ersten Mal.
 65. **Frau Kunze:** Nu, mir Sachsn finden: Ihr rennt immer. Un guckt dabei nich mal nach rechts un links.
 66. **Lukas:** Frau Kunze ist seit achtunddreißig Jahren in der Buchbinderei. Sie hat schon drei Direktoren überlebt.
@@ -99,7 +99,7 @@
 74. **Lukas:** Frau Kunze verteidigt es, als wäre es eine Staatsverfassung.
 75. **Frau Kunze:** Is es ooch. Fer mich schon.
 76. **Mira:** Dann probiere ich es mit Respekt. Und wo trinkt man hier den besten Kaffee?
-77. **Frau Kunze:** Gleich um die Eck. Der hat Bohnen, die schmeckn wie in de DDR. Nur besser.
+77. **Frau Kunze:** Gleich um de Ecke. Da gibt's Kaffee, der schmeckt wie in de DDR. Nur besser.
 78. **Mira:** Das klingt nach einem Widerspruch.
 79. **Frau Kunze:** Wart ab, Mädel. In Dresdn is fast alles een Widerspruch.
 80. **Mira:** Dann passe ich gut hierher. Ich bin auch ein Widerspruch.
@@ -120,13 +120,13 @@
 90. **Mira:** An wen? Die Dame mit dem Posthorn?
 91. **Jonas:** Genau. Sie hat mir einen Rat gegeben, den ich dir jetzt gebe: Sag mir nicht, wie sehr du mich vermisst. Sag mir, was du siehst.
 92. **Mira:** Ich sehe einen kahlen Schreibtisch, ein halbes Dutzend Pinsel und deine Postkarte, die an die Lampe lehnt.
-93. **Jonas:** Sie ist noch da? Es steht ja nur ein Satz darauf.
+93. **Jonas:** Du hast sie aufgestellt? Es stehen ja nur zwei Sätze darauf.
 94. **Mira:** Natürlich. Ich habe sie schon dreimal gelesen.
-95. **Mira:** Es ist der beste Satz des Tages.
+95. **Mira:** Es sind die besten zwei Sätze des Tages.
 96. **Jonas:** Du übertreibst. Aber ich nehme es an.
 97. **Mira:** Wie viele Minuten haben wir?
-98. **Jonas:** Zehn. Und wir sind schon bei zwölf.
-99. **Mira:** Dann haben wir die Regel schon am ersten Tag gebrochen.
+98. **Jonas:** Mindestens zehn. Und wir sind schon bei zwölf.
+99. **Mira:** Dann haben wir die Regel schon am ersten Tag übererfüllt.
 100. **Jonas:** Wunderbar. Dann ist es offiziell eine Beziehung.
 
 ---
@@ -137,6 +137,6 @@
 
 - **원문:** «Mir hilft der Geist! Auf einmal seh ich Rat / Und schreibe getrost: Im Anfang war die Tat!»
 - **한글 해석:** "정령이 나를 돕는구나! 갑자기 길이 보인다. 그리고 확신을 갖고 쓴다. '태초에 행위가 있었다!'"
-- **작품 속 맥락:** 파우스트가 서재에서 요한복음의 첫 구절 «Im Anfang war das Wort»(태초에 말씀이 있었다)를 독일어로 옮기려 한다. «Wort»(말)가 마음에 들지 않아 «Sinn»(뜻), «Kraft»(힘)를 시험한 끝에 «Tat»(행위)를 택한다. 지식인 파우스트가 말보다 행동으로 기우는 순간이며, 직후 푸들로 변한 메피스토가 등장한다.
+- **작품 속 맥락:** 파우스트가 서재에서 요한복음의 첫 구절 «Im Anfang war das Wort»(태초에 말씀이 있었다)를 독일어로 옮기려 한다. «Wort»(말)가 마음에 들지 않아 «Sinn»(뜻), «Kraft»(힘)를 시험한 끝에 «Tat»(행위)를 택한다. 지식인 파우스트가 말보다 행동으로 기우는 순간이며, 곁에 있던 푸들이 곧 메피스토로 변해 모습을 드러낸다.
 - **대화 속 맥락:** SLUB 복원 공방 동료 루카스의 책상 위 좌우명이 이 문장이다. 미라가 이어서 암송하고 "맡은 일부터 하자"는 직장의 분위기를 읽는다. 말보다 손을 쓰는 복원가의 직업관과 새 도시에서 시작하는 첫날의 다짐이 겹친다.
 - **출전:** J. W. von Goethe, «Faust. Der Tragödie erster Teil» (1808), «Studierzimmer» (Vers 1236–1237)

@@ -14,7 +14,7 @@
 
 1. **Marek:** Da vorne ist es. Das Theater am Schiffbauerdamm, dort, wo 1928 die «Dreigroschenoper» uraufgeführt wurde.
 2. **Jonas:** Ich bin schon oft daran vorbeigegangen, aber noch nie hineingegangen. Es sieht kleiner aus, als ich dachte.
-3. **Marek:** Es ist ein neobarockes Haus mit siebenhundert Plätzen. Brecht selbst hat später das Berliner Ensemble hier gegründet.
+3. **Marek:** Es ist ein neobarockes Haus mit siebenhundert Plätzen. Brecht ist später mit seinem Berliner Ensemble hier eingezogen.
 4. **Lale:** Mit Helene Weigel. Ich habe über die beiden eine Hausarbeit geschrieben.
 5. **Mira:** Ich war noch nie hier. Ich fühle mich ein bisschen wie eine Touristin im eigenen Land.
 6. **Marek:** Das ist der Berliner Normalzustand. Wir kennen alle Sehenswürdigkeiten, aber besuchen sie nie.
@@ -41,8 +41,8 @@
 22. **Marek:** Das ist Brechts epische Dramaturgie. Ein Schild reicht, um einen Ort zu zeigen.
 23. **Jonas:** Und die Schauspieler sprechen das Publikum direkt an. Als ob sie sagen wollten: «Das ist nur Theater.»
 24. **Lale:** Genau das ist es, was ich liebe. Man darf lachen und denkt trotzdem an die Ungerechtigkeit.
-25. **Marek:** Habt ihr die Szene gesehen, in der Mackie Messer sich vor dem Polizeichef Tiger Brown verteidigt?
-26. **Mira:** Ja. Die Schauspielerin war grandios.
+25. **Marek:** Habt ihr die Szene gesehen, in der Mackie Messer mit dem Polizeichef Tiger Brown den «Kanonen-Song» singt?
+26. **Mira:** Ja. Die beiden Schauspieler waren grandios.
 27. **Jonas:** Ich fand die Szene, in der Peachum den Bettlern ihre Kostüme gibt, sogar noch stärker. Er macht aus Elend ein Geschäft.
 28. **Lale:** Er verkauft Mitleid, und die Gesellschaft kauft es.
 29. **Marek:** Und niemand bemerkt, dass es um das eigene Gewissen geht.
@@ -53,7 +53,7 @@
 34. **Mira:** Schämen und denken, aber nicht verzweifeln.
 35. **Marek:** Das ist die Quadratur des Kreises. Aber wir probieren es.
 36. **Jonas:** Wie geht es nach der Pause weiter?
-37. **Marek:** Ich verrate nur so viel: Der zweite Akt endet mit einer Zeile, die jeder Deutsche kennt, und kaum jemand versteht.
+37. **Marek:** Ich verrate nur so viel: Der zweite Akt endet mit einem Song, und darin steckt eine Zeile, die jeder Deutsche kennt und kaum jemand versteht.
 38. **Lale:** Welche?
 39. **Marek:** Warte ab. Ich möchte, dass du sie hörst, bevor ich sie erkläre.
 40. **Jonas:** Dann warten wir. Der Gong ertönt schon.
@@ -79,7 +79,7 @@
 57. **Jonas:** Und die Gefühle kamen nie.
 58. **Mira:** Doch. Sie kamen. Nur nicht, wenn ich sie erwartet habe.
 59. **Marek:** Das ist die schönste Interpretation, die ich je gehört habe.
-60. **Lale:** Und Brecht hätte es nicht gemocht, weil es zu persönlich ist.
+60. **Lale:** Und Brecht hätte sie nicht gemocht, weil es zu persönlich ist.
 
 ## Szene 4. An der Spree (61~80)
 

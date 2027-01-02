@@ -20,10 +20,10 @@
 6. **Mira:** Da ist er ja. Und Ute ist auch dabei. Hallo, ihr beiden!
 7. **Konrad:** Hallo, ihr Lieben! Entschuldigt, dass wir spät sind. Ute musste noch ihre Handschuhe suchen.
 8. **Ute:** Ich suche sie seit zwanzig Jahren. Sie sind immer da, wo ich sie nicht erwarte.
-9. **Mira:** Guten Tag, Frau Hartmann. Ich freue mich sehr, Sie endlich kennenzulernen. Konrad hat so viel von Ihnen erzählt.
+9. **Mira:** Guten Abend, Frau Hartmann. Ich freue mich sehr, Sie endlich kennenzulernen. Konrad hat so viel von Ihnen erzählt.
 10. **Ute:** Nur Gutes, hoffe ich. Und bitte: Ute. Wir sind doch eine Familie, oder?
 11. **Mira:** Sehr gern. Mira.
-12. **Jonas:** Und ich bin Jonas. Wir haben uns bei der Weihnachtsfeier nur kurz gesehen.
+12. **Jonas:** Und ich bin Jonas. Ihren Weihnachtsstollen habe ich noch in bester Erinnerung.
 13. **Ute:** Du bist der Lektor. Der mit dem Heft von Kaléko. Konrad hat mir erzählt, dass du es lange nicht gelesen hast.
 14. **Jonas:** Das stimmt. Und es hat sich gelohnt.
 15. **Konrad:** Ute, wir sollten uns beeilen. Der Film beginnt in zehn Minuten.
@@ -61,7 +61,7 @@
 *저녁 아홉 시. 영화관 건너편 카페.*
 
 41. **Jonas:** Ich habe ganze zwei Stunden nicht auf die Uhr geschaut. Das ist mir seit Jahren nicht mehr passiert.
-42. **Mira:** Mir auch nicht. Dieser Moment mit dem Trapezkünstler, der Schwarz-Weiß-Blick...
+42. **Mira:** Mir auch nicht. Dieser Moment mit der Trapezkünstlerin, der Schwarz-Weiß-Blick...
 43. **Ute:** Und die Stelle am Ende, in der er sagt: «Ich weiß jetzt, was kein Engel weiß.»
 44. **Konrad:** Das ist der schönste Satz des Films. Er klingt wie ein Geheimnis.
 45. **Mira:** Ich möchte mich irgendwo hinsetzen. Mir ist ganz schwindlig vor Rührung.
@@ -72,7 +72,7 @@
 50. **Ute:** Für mich ein Kännchen Tee. Und wir teilen uns die Tarte.
 51. **Konrad:** Ute, du isst nie die Hälfte.
 52. **Ute:** Ich teile großzügig. Mein Teil ist immer größer.
-53. **Jonas:** Ich bestelle bei der Kellnerin. Zwei Milchkaffee, ein Tee, einen Espresso.
+53. **Jonas:** Ich bestelle bei der Kellnerin. Einen Cappuccino, einen Milchkaffee, ein Kännchen Tee und einen doppelten Espresso.
 54. **Mira:** Und die Torte. Und die Tarte. Hast du alles aufgeschrieben?
 55. **Jonas:** Ich bin Lektor. Ich schreibe alles auf.
 56. **Ute:** Ich habe etwas mitgebracht. Ein Gedicht, das mir zum Film eingefallen ist.
@@ -83,20 +83,20 @@
 
 ## Szene 4. Sachliche Romanze (61~80)
 
-61. **Ute:** «Sachliche Romanze». Es beginnt so: «Als sie einander acht Jahre kannten (und man darf sagen: sie kannten sich gut), kam ihre Liebe plötzlich abhanden. Wie anderen Leuten ein Stock oder Hut.»
-62. **Jonas:** «Wie anderen Leuten ein Stock oder Hut». Das ist wunderbar trocken.
-63. **Ute:** Sie waren traurig, versuchten zu lachen, und nichts ging mehr. Am Ende saßen sie in einem Café, und der Mann schaute auf die Uhr, und sie hat sich nicht gerührt.
-64. **Konrad:** Das Gedicht ist ein Kleinod der Neuen Sachlichkeit. Kästner schreibt über Berlin, über die Dreißigerjahre, aber das gilt heute genauso.
+61. **Ute:** «Sachliche Romanze». Es beginnt so: «Als sie einander acht Jahre kannten (und man darf sagen: sie kannten sich gut), kam ihre Liebe plötzlich abhanden. Wie andern Leuten ein Stock oder Hut.»
+62. **Jonas:** «Wie andern Leuten ein Stock oder Hut». Das ist wunderbar trocken.
+63. **Ute:** Sie waren traurig, versuchten, heiter zu sein, und nichts ging mehr. Am Ende saßen sie im kleinsten Café am Ort, sprachen kein Wort und konnten es einfach nicht fassen.
+64. **Konrad:** Das Gedicht ist ein Kleinod der Neuen Sachlichkeit. Kästner schreibt über Berlin, über die Zwanzigerjahre, aber das gilt heute genauso.
 65. **Mira:** Warum erzählst du uns gerade dieses Gedicht, Ute? Es ist so melancholisch.
 66. **Ute:** Weil man bei einer jungen Liebe oft nur an den Anfang denkt, und nie an die Mitte.
 67. **Jonas:** Und warum kommt die Liebe «abhanden»?
 68. **Ute:** Meistens, weil man aufhört, sich anzuschauen. Man lebt nebeneinander statt miteinander.
-69. **Konrad:** Wir haben es auch fast erlebt. 1996, nach der Fehlgeburt, hatten wir ein ganzes Jahr kaum ein Wort gewechselt.
+69. **Konrad:** Wir haben es auch fast erlebt. 1996, nach der Fehlgeburt, haben wir ein ganzes Jahr kaum ein Wort gewechselt.
 70. **Mira:** Das tut mir leid. Das wusste ich nicht.
-71. **Ute:** Wir haben es nicht erzählt. Ich habe es Helene erzählt, und sie hat uns einen Brief geschrieben.
+71. **Ute:** Wir haben es niemandem erzählt. Nur Helene, und sie hat uns einen Brief geschrieben.
 72. **Jonas:** Was stand darin?
 73. **Ute:** «Ihr habt euch nicht verloren. Ihr sucht nur an verschiedenen Stellen.»
-74. **Konrad:** Das war der klügste Satz meines Lebens, und er stand nicht einmal von mir.
+74. **Konrad:** Das war der klügste Satz meines Lebens, und er war nicht einmal von mir.
 75. **Ute:** Wir haben dann angefangen, jeden Donnerstag einen Spaziergang zu machen. Ohne Handy, ohne Radio.
 76. **Mira:** Daher ist euer Donnerstag so heilig.
 77. **Ute:** Ja. Auch die Lesestube fing damals an. Helene hat uns hineingezogen.
@@ -121,7 +121,7 @@
 91. **Mira:** Jonas, was denkst du über das Gedicht?
 92. **Jonas:** Ich denke, dass man Liebe nicht verlieren kann, wenn man sie nicht für selbstverständlich hält.
 93. **Mira:** Das ist eine schöne Schlussfolgerung.
-94. **Jonas:** Es ist von Ute. Ich habe sie nur wiederholt.
+94. **Jonas:** Sie ist von Ute. Ich habe sie nur wiederholt.
 95. **Mira:** Dann sagen wir es gemeinsam: Nichts ist selbstverständlich.
 96. **Jonas:** Nichts. Weder der Stock noch der Hut.
 97. **Mira:** Ich habe den Satz mit dem Hut den ganzen Abend im Kopf.
@@ -135,8 +135,8 @@
 
 ### 케스트너, 〈사무적인 로맨스〉(«Sachliche Romanze») — T61 (우테)
 
-- **원문:** «Als sie einander acht Jahre kannten / (und man darf sagen: sie kannten sich gut), / kam ihre Liebe plötzlich abhanden. / Wie anderen Leuten ein Stock oder Hut.»
+- **원문:** «Als sie einander acht Jahre kannten / (und man darf sagen: sie kannten sich gut), / kam ihre Liebe plötzlich abhanden. / Wie andern Leuten ein Stock oder Hut.»
 - **한글 해석:** "그들이 서로 8년을 알았을 때 (서로를 잘 알았다고 해도 좋다), 사랑이 갑자기 사라졌다. 다른 사람들이 지팡이나 모자를 잃어버리듯이."
-- **작품 속 맥락:** 에리히 케스트너의 시집 《의자들 사이의 노래》(1932)에 실린 시로, 8년을 사귄 연인이 어느 날 사랑을 잃고 카페에 앉아 침묵하는 모습을 건조하고 사무적인 어조로 그린다. 1920년대 베를린의 '신즉물주의'를 대표하는 작품이다. 짧은 인용(4행)만 싣는다. 판본에 따라 표기가 다를 수 있다.
+- **작품 속 맥락:** 에리히 케스트너의 시집 《거울 속의 소음》(«Lärm im Spiegel», 1929)에 실린 시로, 8년을 사귄 연인이 어느 날 사랑을 잃고 카페에 앉아 침묵하는 모습을 건조하고 사무적인 어조로 그린다. 1920년대 베를린의 '신즉물주의'를 대표하는 작품이다. 짧은 인용(4행)만 싣는다. 판본에 따라 표기가 다를 수 있다.
 - **대화 속 맥락:** 우테가 〈베를린 천사의 시〉를 본 뒤 카페에서 이 시를 읽으며, 자신과 콘라트도 1996년에 위기를 겪었고 헬레네의 편지("잃어버린 게 아니라 서로 다른 곳에서 찾고 있을 뿐")로 극복했다고 털어놓는다. 이 이야기는 미라와 요나스에게 '사랑을 당연하게 여기지 않기'라는 가르침으로 남는다.
-- **출전:** E. Kästner, «Sachliche Romanze» (in: «Gesang zwischen den Stühlen», 1932)
+- **출전:** E. Kästner, «Sachliche Romanze» (in: «Lärm im Spiegel», 1929)

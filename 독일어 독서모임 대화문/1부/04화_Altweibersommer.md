@@ -16,7 +16,7 @@
 2. **Mira:** Guten Morgen. Ich bin immer eine halbe Stunde zu früh. Das ist eine Berufskrankheit.
 3. **Jonas:** Bei mir ist es genau umgekehrt. Ich wäre fast zu spät gekommen, weil ich meinen Schlüssel gesucht habe.
 4. **Mira:** Und? Gefunden?
-5. **Jonas:** In der Jackentasche, in der ich zuerst nachgesehen hatte.
+5. **Jonas:** In der Jackentasche, die ich als letzte durchsucht habe.
 6. **Mira:** Das ist das Gesetz der Schlüssel. Sie sind immer da, wo man sie zuletzt sucht.
 7. **Jonas:** Schauen Sie mal, was ist das da zwischen den Büschen? So feine silberne Fäden.
 8. **Mira:** Das sind Spinnweben. Im September fliegen kleine Spinnen an langen Fäden durch die Luft.
@@ -93,14 +93,14 @@
 70. **Mira:** Das ist traurig. Eine Wohnung ist wie ein Buch: Man muss sie lesen können.
 71. **Jonas:** Das klingt nach etwas, das eine Restauratorin sagt.
 72. **Mira:** Vielleicht. Bei mir stehen die Bücher in der Reihenfolge, in der ich sie gelesen habe.
-73. **Mira:** Ungefähr vierhundert. Ich habe sie nie gezählt.
-74. **Jonas:** Und Rilke? Steht der auch dort?
-75. **Mira:** Ja. Mit einem Lesezeichen bei «Herbsttag». Seit vier Jahren.
-76. **Jonas:** Vier Jahre? Dasselbe wie Ihr Stuhl in der Lesestube.
-77. **Mira:** Ja. Ich bin ein Mensch, der bleibt.
-78. **Jonas:** Und ich bin einer, der geht. Vielleicht passen wir deshalb gut zum Gedicht.
-79. **Mira:** Wieso?
-80. **Jonas:** Weil man dort beides findet: das Bleiben und das Wandern.
+73. **Jonas:** Wie viele sind das denn?
+74. **Mira:** Ungefähr vierhundert. Ich habe sie nie gezählt.
+75. **Jonas:** Und Rilke? Steht der auch dort?
+76. **Mira:** Ja. Mit einem Lesezeichen bei «Herbsttag». Seit vier Jahren.
+77. **Jonas:** Vier Jahre? Genauso lange wie Ihr Stuhl in der Lesestube.
+78. **Mira:** Ja. Ich bin ein Mensch, der bleibt.
+79. **Jonas:** Und ich bin einer, der geht. Vielleicht passen wir deshalb gut zum Gedicht. Dort findet man beides: das Bleiben und das Wandern.
+80. **Mira:** Das Bleiben und das Wandern. Das merke ich mir.
 
 ## Szene 5. Im Ruderboot (81~100)
 
@@ -108,19 +108,19 @@
 82. **Jonas:** Sollen wir eins leihen?
 83. **Mira:** Jetzt? Wir haben keine Zeit. Die anderen warten.
 84. **Jonas:** Es dauert nur eine Viertelstunde. Ich zahle auch.
-85. **Mira:** Sie sind ein sehr überredender Mensch.
+85. **Mira:** Sie können einen wirklich überreden.
 86. **Jonas:** Beruflich, ja. Ich überzeuge Autoren, ihre schönsten Sätze zu streichen.
 87. **Mira:** Das ist grausam.
 88. **Jonas:** Es ist notwendig. Aber manchmal tut es mir selbst weh.
 89. **Mira:** Dann steigen wir ein. Aber ich rudere.
-90. **Jonas:** Gern. Ich habe schon bei der Schulreise im Rudern verloren.
+90. **Jonas:** Gern. Ich habe schon auf Klassenfahrt beim Rudern verloren.
 91. **Mira:** Bitte setzen Sie sich in die Mitte. Nicht bewegen.
 92. **Jonas:** Ich bewege mich nicht. Versprochen.
 93. **Mira:** Schauen Sie, wie ruhig das Wasser ist. Man sieht den Himmel doppelt.
 94. **Jonas:** Und die Bäume. Und uns beide.
 95. **Mira:** Wir sind ziemlich klein auf diesem See.
 96. **Jonas:** Aber nicht allein.
-97. **Mira:** Nein, nicht allein. Jonas, darf ich Ihnen etwas sagen?
+97. **Mira:** Nein, nicht allein. Darf ich Ihnen etwas sagen?
 98. **Jonas:** Natürlich. Und nennen Sie mich ruhig beim Vornamen. Hier draußen klingt «Herr Weber» zu steif.
 99. **Mira:** Dann sagen Sie auch Mira. Aber wir bleiben beim «Sie», in der Lesestube. Das mag Frau Brandt.
 100. **Jonas:** Abgemacht, Mira. Aber nur auf dem See.

@@ -1,6 +1,6 @@
 # 1부 〈Erste Seiten〉 · 5화 Regen am Landwehrkanal (란트베어 운하의 비)
 
-- **레벨:** B1 (호칭 «Sie» → 이후 «Sie», 이름만 부름)
+- **레벨:** B1 (호칭 «Sie», 이름으로 부름)
 - **시기·장소:** 10월 3일 토요일 오후, 크로이츠베르크 란트베어 운하 → 작은 술집 〈Zur Schleuse〉
 - **등장인물:** Jonas, Mira, Herr Kowalski (술집 주인)
 - **줄거리:** 통일의 날 연휴에 두 사람은 요나스의 책장을 보러 가기로 한다. 운하를 따라 걷다가 소나기를 만나 우산 하나로 걷고, 작은 술집에서 비를 피한다. 벽에 걸린 빌헬름 부슈의 시구가 두 사람의 대화를 풀어 준다.
@@ -38,7 +38,7 @@
 21. **Jonas:** Wissen Sie, im Regen sieht der Kanal ganz anders aus.
 22. **Mira:** Stimmt. Alles ist grau und grün. Und die Brücken glänzen.
 23. **Jonas:** Und es gibt keine Touristen. Nur wir und die Enten.
-24. **Mira:** Sehen Sie da, die Ente mit den Jungen. Die haben es gut, die brauchen keinen Schirm.
+24. **Mira:** Sehen Sie da, die beiden Enten. Die haben es gut, die brauchen keinen Schirm.
 25. **Jonas:** Sie sind ja schon nass.
 26. **Mira:** Deshalb brauchen sie keinen.
 27. **Jonas:** Ich muss Ihnen etwas gestehen. Ich habe unsere Verabredung ein bisschen verschönert.
@@ -46,7 +46,7 @@
 29. **Jonas:** Ich habe in meinem Regal nur wenige Bücher, die man zeigen kann. Die meisten sind in Kisten.
 30. **Mira:** Ich habe es mir schon gedacht.
 31. **Jonas:** Wirklich?
-32. **Mira:** Sie haben bei der Lesestube sehr schnell das Thema gewechselt, als ich fragte, wie viele Bücher Sie haben.
+32. **Mira:** Sie haben in der Lesestube sehr schnell das Thema gewechselt, als ich fragte, wie viele Bücher Sie haben.
 33. **Jonas:** Ich bin ein schlechter Lügner.
 34. **Mira:** Nein. Sie sind ein höflicher Mensch, der etwas Unangenehmes nicht sagen will.
 35. **Jonas:** Das ist eine nette Beschreibung für einen schlechten Lügner.
@@ -117,15 +117,15 @@
 89. **Mira:** Schauen Sie, der Regen hört auf. Da draußen kommt die Sonne durch.
 90. **Jonas:** Und ein Regenbogen! Sehen Sie? Über dem Kanal.
 91. **Mira:** Wunderschön. Und alle Leute kommen aus den Häusern.
-92. **Jonas:** Wir haben unseren Schirm gar nicht mehr gebraucht.
-93. **Mira:** Doch. Er hat uns zusammengebracht.
+92. **Jonas:** Jetzt brauchen wir den Schirm gar nicht mehr.
+93. **Mira:** Aber er hat uns zusammengebracht.
 94. **Jonas:** Das klingt fast poetisch, Frau Lindner.
 95. **Mira:** Nur fast. Gehen wir jetzt zu Ihnen? Ich möchte Ihre Kisten sehen.
 96. **Jonas:** Nur wenn Sie versprechen, nicht zu lachen.
 97. **Mira:** Ich lache nur über gute Witze.
 98. **Jonas:** Dann bin ich beruhigt. Ich habe nämlich keine.
 99. **Mira:** Das habe ich bemerkt. Aber ich mag Ihren Schirm.
-100. **Jonas:** Danke. Er ist ja auch ein Geschenk des Wetters.
+100. **Jonas:** Danke. Er hatte heute ja auch seinen großen Tag.
 
 ---
 

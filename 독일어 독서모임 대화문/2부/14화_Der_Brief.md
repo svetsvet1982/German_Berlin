@@ -2,7 +2,7 @@
 
 - **레벨:** B2 (호칭: «du»; 이웃과는 «Sie»)
 - **시기·장소:** 2월 27일 토요일 ~ 28일 일요일, 요나스의 집 → 카페 → 란트베어 운하
-- **등장인물:** Jonas, Mira, Frau Schröder, Helene
+- **등장인물:** Jonas, Mira, Frau Schröder
 - **줄거리:** 일주일의 침묵을 겪은 요나스는 이번에는 서투르더라도 직접 편지를 쓰기로 한다. 이웃 슈뢰더 부인이 종이와 펜을 빌려 주고, 편지는 릴케의 《젊은 시인에게 보내는 편지》 구절을 떠올리게 한다. 일요일 아침 카페에서 편지를 읽은 미라는 짧은 답장을 써서 직접 건넨다.
 - **인용:** 릴케 《젊은 시인에게 보내는 편지》(T30)
 
@@ -16,8 +16,8 @@
 2. **Jonas:** Guten Morgen, Frau Schröder. Ich habe nicht geschlafen. Ich muss einen Brief schreiben.
 3. **Frau Schröder:** Einen Brief! Das habe ich seit Jahren nicht mehr gehört. Für wen?
 4. **Jonas:** Für Mira. Die Frau, die im November den Brief eingeworfen hat.
-5. **Frau Schröder:** Das Mädchen mit dem sorgfältigen Handschriftzug. Sie ist ein Engel.
-6. **Jonas:** Sie hat einen sehr schönen Brief geschrieben. Und ich habe keinen Papierbogen im Haus.
+5. **Frau Schröder:** Das Mädchen mit der sorgfältigen Handschrift. Sie ist ein Engel.
+6. **Jonas:** Sie hat einen sehr schönen Brief geschrieben. Und ich habe kein Briefpapier im Haus.
 7. **Frau Schröder:** Ich habe Briefpapier. Mein Mann hat es mir geschenkt, 1983. Es ist ein bisschen vergilbt, aber noch gut.
 8. **Jonas:** Das wäre wunderbar. Aber ich möchte es nicht verbrauchen.
 9. **Frau Schröder:** Wozu sollte ich es sonst aufheben? Für meinen Sarg? Kommen Sie mit.
@@ -52,15 +52,15 @@
 35. **Jonas (Brief):** Ich bleibe bei der Blauen Blume. Ich möchte dort ein eigenes Programm aufbauen: Bücher, die vergessen worden sind.
 36. **Jonas (Brief):** Ich wünsche mir, dass du mir dabei hilfst, so wie du Herrn Rosenthal hilfst.
 37. **Jonas (Brief):** Das war es. Es sind nicht viele Sätze, aber sie sind ohne Entwurf.
-38. **Jonas (Brief):** Ich lege ihn dir persönlich in die Hand, morgen früh im Café am Savignyplatz. Um zehn.
-39. **Jonas (Brief):** Ich hoffe, du kommst.
+38. **Jonas (Brief):** Ich schicke dir gleich eine Nachricht, damit du kommst: morgen um zehn, im Café am Savignyplatz. Dort lege ich dir diesen Brief in die Hand.
+39. **Jonas (Brief):** Ich bin froh, dass du gekommen bist, um ihn zu lesen.
 40. **Jonas (Brief):** Dein Jonas
 
 ## Szene 3. Im Café (41~60)
 
 *2월 28일 일요일, 오전 열 시 십 분. 자비니 광장의 카페.*
 
-41. **Mira:** Guten Morgen. Entschuldige, ich bin zehn Minuten zu spät. Eine Tram hat gebrannt, nicht wirklich, aber es roch so.
+41. **Mira:** Guten Morgen. Entschuldige, ich bin zehn Minuten zu spät. In der U-Bahn hat es gerochen, als würde etwas brennen.
 42. **Jonas:** Guten Morgen, Mira. Ich bin sehr froh, dass du gekommen bist.
 43. **Mira:** Du hast einen Brief für mich?
 44. **Jonas:** Hier. Er ist auf Briefpapier von 1983. Von einer Nachbarin.
@@ -123,8 +123,8 @@
 95. **Mira:** Offen wie ein weites Feld?
 96. **Jonas:** Offen wie ein Lesezeichen.
 97. **Mira:** Das ist ein schöner Vergleich.
-98. **Jonas:** Er ist von Frau Schröder.
-99. **Mira:** Dann grüße sie von mir. Und sag ihr, ich werde ihr einen Brief schreiben.
+98. **Jonas:** Er ist mir gerade eingefallen.
+99. **Mira:** Dann grüße Frau Schröder von mir. Und sag ihr, ich werde ihr einen Brief schreiben.
 100. **Jonas:** Sie wird begeistert sein.
 
 ---

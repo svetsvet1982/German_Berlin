@@ -15,11 +15,11 @@
 1. **Mira:** Frau Kunze, wissen Sie, welcher Tag heute ist?
 2. **Frau Kunze:** Neunter November. Des vergisst keener, der hier aufgewachsn is.
 3. **Mira:** Ich habe vorhin gelesen, dass heute Abend an der Neuen Synagoge eine Gedenkveranstaltung stattfindet.
-4. **Frau Kunze:** Ja, die gehn mir jedes Jahr hin. Un die Kollegen aus der Buchbinderei kommen mit, wenn se Zeit ham.
+4. **Frau Kunze:** Ja, da gehn mir jedes Jahr hin. Un die Kollegen aus der Buchbinderei kommen mit, wenn se Zeit ham.
 5. **Mira:** Darf ich Sie begleiten?
-6. **Frau Kunze:** Natürlich, Mädel. Des is keene Frage von Dazugehörn.
-7. **Mira:** Die alte Synagoge von Semper wurde ja neunzehnhundertachtunddreißig abgebrannt.
-8. **Frau Kunze:** In der Nacht vom neunten auf den zehnten. Die SA hat se angezündet. Nur de Kuppel war am nächsten Morgn noch nich ganz hin.
+6. **Frau Kunze:** Natürlich, Mädel. Des is keene Frage, wer dazugehört.
+7. **Mira:** Die alte Synagoge von Semper wurde ja neunzehnhundertachtunddreißig niedergebrannt.
+8. **Frau Kunze:** In der Nacht vom neunten auf den zehnten. Die SA hat se angezündet. Am nächsten Morgn stand bloß noch de Ruine, un die hamm se dann gesprengt.
 9. **Mira:** Und die neue wurde erst im Jahr zweitausendeins eingeweiht.
 10. **Frau Kunze:** Ja, nach der Wende un nach langem Streit. Ich war bei der Grundsteinlegung.
 11. **Mira:** Wirklich?
@@ -29,7 +29,7 @@
 15. **Mira:** Wann begreift man das?
 16. **Frau Kunze:** Nie ganz. Aber man muss's versuchn, jedes Jahr aufs Neue.
 17. **Mira:** Dann komme ich gerne mit.
-18. **Frau Kunze:** Un nachher gehn mir zum Pfarrer, da gibt's Tee.
+18. **Frau Kunze:** Un nachher gehn mir noch ins Gemeindehaus, da gibt's Tee.
 19. **Mira:** Gibt es auch Eierschecke?
 20. **Frau Kunze:** Mädel! Heit nich.
 
@@ -67,13 +67,13 @@
 43. **Mira:** Guten Abend aus Dresden. Ich sehe Sie alle auf meinem Bildschirm.
 44. **Jonas:** Du bist ein bisschen pixelig, aber wir erkennen dich.
 45. **Rosenthal:** Guten Abend. Ich möchte heute etwas lesen, das ich seit Jahren im Kopf habe. Es ist von Heine, aber ich zitiere es nicht gern leicht.
-46. **Helene:** Nehmen Sie sich die Zeit, die Sie brauchen.
+46. **Helene:** Nimm dir die Zeit, die du brauchst, Samuel.
 47. **Rosenthal:** «Denk ich an Deutschland in der Nacht, dann bin ich um den Schlaf gebracht.»
 48. **Konrad:** Die ersten Zeilen der «Nachtgedanken». Heine hat sie in Paris geschrieben, im Exil.
-49. **Rosenthal:** Ja. Und er endet mit dem Trost, dass Deutschland bleibt, solange es Eichen und Linden gibt. Aber die Mutter, die bleibt am wichtigsten.
+49. **Rosenthal:** Ja. Er tröstet sich damit, dass Deutschland mit seinen Eichen und Linden bestehen bleibt. Wichtiger ist ihm aber die Mutter: Die alte Frau kann sterben.
 50. **Mira:** Heine schreibt über die alte Mutter in Deutschland, die er nicht besuchen kann.
 51. **Rosenthal:** Mein Vater war Buchhändler in der Oranienburger Straße. In der Nacht vom neunten November achtunddreißig kamen sie und warfen die Bücher auf die Straße.
-52. **Helene:** Herr Rosenthal, Sie müssen nicht weiterlesen.
+52. **Helene:** Samuel, du musst nicht weiterlesen.
 53. **Rosenthal:** Ich möchte. Mein Vater sagte später, er habe damals nicht den Schlaf verloren, sondern den Glauben, dass Bücher schützen.
 54. **Konrad:** Und doch hat er den «Nathan» versteckt.
 55. **Rosenthal:** Gerade deshalb. Er wollte etwas retten, das in den Büchern wahr bleibt.
@@ -88,9 +88,9 @@
 61. **Konrad:** Es ist merkwürdig, dass ein Datum so viel tragen muss. Neunzehnhundertachtzehn, achtunddreißig, neunundachtzig.
 62. **Helene:** Es heißt manchmal «Schicksalstag der Deutschen». Aber das Wort Schicksal ist trügerisch.
 63. **Jonas:** Warum?
-64. **Helene:** Weil es suggeriert, dass etwas höheren Mächten geschah. Dabei waren es immer Menschen.
-65. **Mira:** Im achtunddreißig waren es Täter. Im neunundachtzig waren es Bürger, die etwas gewagt haben.
-66. **Konrad:** Und im achtzehn war es das Ende einer Monarchie, das niemand richtig feiern konnte.
+64. **Helene:** Weil es suggeriert, dass alles von höheren Mächten gelenkt wurde. Dabei waren es immer Menschen, die gehandelt haben.
+65. **Mira:** Achtunddreißig waren es Täter. Neunundachtzig waren es Bürger, die etwas gewagt haben.
+66. **Konrad:** Und achtzehn war es das Ende einer Monarchie, das niemand richtig feiern konnte.
 67. **Helene:** Man kann an diesem Tag nicht nur trauern und nicht nur jubeln. Man muss beides halten.
 68. **Mira:** Frau Kunze sagte mir heute, dass sie am neunten November neunundachtzig nur Erschöpfung gespürt hat.
 69. **Konrad:** Das ist ehrlich. Wir erinnern uns an die Gefühle, die wir später daraus gemacht haben.
@@ -99,7 +99,7 @@
 72. **Helene:** Durch Quellen. Durch Stimmen, die einander widersprechen und trotzdem gelten.
 73. **Mira:** Das ist unser Handwerk. Man vergleicht Fragmente und baut das Ganze nicht aus der Phantasie, sondern aus den Resten.
 74. **Konrad:** Ein Restaurator als Historiker.
-75. **Helene:** Herr Rosenthal, was würden Sie sagen?
+75. **Helene:** Samuel, was würdest du sagen?
 76. **Rosenthal:** Dass man jedes Jahr denselben Tag anders erlebt. Weil man selbst ein anderer ist.
 77. **Konrad:** Das ist eine Antwort, die Heine gefallen hätte.
 78. **Rosenthal:** Heine hätte es schöner gesagt. Aber nicht wahrer.
@@ -113,10 +113,10 @@
 81. **Jonas:** Mira, bist du noch da? Die Verbindung ist gleich weg.
 82. **Mira:** Ja. Ich gehe gerade vom Neustädter Markt nach Hause. Es ist kalt, es regnet leicht.
 83. **Jonas:** Ich bin auch unterwegs. Ich habe einen Umweg über die Oranienburger Straße gemacht.
-84. **Mira:** Wirklich? Zu der Stelle, wo Rosenthals Vaters Laden war?
+84. **Mira:** Wirklich? Zu der Stelle, wo der Laden von Rosenthals Vater war?
 85. **Jonas:** Ja. Dort ist heute ein Café. Aber vor der Tür liegen zwei Stolpersteine.
 86. **Mira:** Was steht darauf?
-87. **Jonas:** Der Name seines Vaters und seiner Mutter. Und das Jahr der Deportation.
+87. **Jonas:** Die Namen seiner Großeltern. Und das Jahr der Deportation.
 88. **Mira:** Ich möchte dort am Wochenende vorbeigehen. Ich komme am Freitag.
 89. **Jonas:** Und ich zeige dir die Stelle. Wir können Blumen mitbringen.
 90. **Mira:** Oder Steine. Nach jüdischer Tradition legt man Steine.
@@ -139,6 +139,6 @@
 
 - **원문:** «Denk ich an Deutschland in der Nacht, / Dann bin ich um den Schlaf gebracht.»
 - **한글 해석:** "밤에 독일을 생각하면, 나는 잠을 잃고 만다."
-- **작품 속 맥락:** 하인리히 하이네가 파리 망명 중에 쓴 시(1843)의 첫 두 행이다. 고향에 두고 온 늙은 어머니와 조국 독일에 대한 걱정이 뒤섞여 있고, 시의 끝에서 그는 "참나무와 보리수가 있는 한 독일은 영원하리라" 하고 위안을 찾는다. 독일의 정치적 억압과 자신의 추방을 겹쳐 쓴 작품이다.
-- **대화 속 맥락:** 1938년 11월 9일 밤, 베를린 오라니엔부르거 슈트라세의 서점이 약탈당한 것을 기억하는 로젠탈이 이 두 행을 읽는다. 아버지가 "잠이 아니라 책이 지켜 준다는 믿음을 잃었다"고 말했다는 증언과 겹치며, 11월 9일의 여러 겹의 의미를 마주하는 장면의 중심이 된다. 〈Lesestube〉 회원 모두와 화면 속 미라가 침묵으로 응답한다.
+- **작품 속 맥락:** 하인리히 하이네가 파리 망명 중에 쓴 시(1843)의 첫 두 행이다. 고향에 두고 온 늙은 어머니와 조국 독일에 대한 걱정이 뒤섞여 있고, 시 속에서 그는 참나무와 보리수의 나라 독일은 없어지지 않겠지만 늙은 어머니는 세상을 떠날 수 있다고 말하며, 끝에서는 아내의 미소가 독일 걱정을 몰아낸다. 독일의 정치적 억압과 자신의 추방을 겹쳐 쓴 작품이다.
+- **대화 속 맥락:** 1938년 11월 9일 밤, 베를린 오라니엔부르거 슈트라세의 아버지의 서점이 약탈당한 이야기를 전하는 로젠탈이 이 두 행을 읽는다. 아버지가 "그때 잃은 것은 잠이 아니라 책이 지켜 준다는 믿음"이었다고 말했다는 증언과 겹치며, 11월 9일의 여러 겹의 의미를 마주하는 장면의 중심이 된다. 〈Lesestube〉 회원 모두와 화면 속 미라가 침묵으로 응답한다.
 - **출전:** Heinrich Heine, «Nachtgedanken» (1843), in: «Zeitgedichte»

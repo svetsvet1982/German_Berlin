@@ -71,10 +71,10 @@
 51. **Marek:** Und ich kümmere mich um die Dramaturgie. Jede Arbeit braucht einen Spannungsbogen.
 52. **Lale:** Marek, es ist eine Masterarbeit.
 53. **Marek:** Eben. Die meisten sind so langweilig, dass sie niemand liest. Deine muss anders sein.
-54. **Helene:** Ich habe außerdem noch etwas Praktisches: Ich kenne die Leiterin des Exilarchivs in Frankfurt. Sie hat Kalékos Nachlass gesehen.
+54. **Helene:** Ich habe außerdem noch etwas Praktisches: Ich kenne die Leiterin des Exilarchivs in Frankfurt. Sie kennt sich mit Kaléko sehr gut aus.
 55. **Lale:** Wirklich? Das wäre ein Traum.
 56. **Helene:** Ich schreibe ihr gleich morgen. Sie liebt junge Leute mit Ideen.
-57. **Konrad:** Siehst du, Lale? Das Projekt hat schon drei neue Mitarbeiter.
+57. **Konrad:** Sehen Sie, Lale? Das Projekt hat schon drei neue Mitarbeiter.
 58. **Lale:** Ich bin überwältigt. Wirklich. Danke euch allen.
 59. **Mira:** Nichts zu danken. Wir sind ja ein Kollektiv.
 60. **Marek:** Kollektiv klingt nach DDR.
@@ -93,20 +93,20 @@
 68. **Mira:** Und Kaléko?
 69. **Lale:** Sie wurde in Galizien geboren, kam als Kind nach Berlin und hat die Stadt wie eine Heimat besungen. Dann musste sie fliehen, weil sie Jüdin war.
 70. **Mira:** Und sie kam nie ganz zurück.
-71. **Lale:** Nein. Sie wollte nicht in das Land zurück, das sie vertrieben hatte. Aber ihr Berlin hat sie trotzdem nie verlassen.
+71. **Lale:** Nein. Sie hat Deutschland später zwar besucht, aber in dem Land, das sie vertrieben hatte, wollte sie nicht mehr leben. Doch ihr Berlin hat sie trotzdem nie verlassen.
 72. **Mira:** Das ist ein starker Satz. Du solltest ihn in deine Arbeit schreiben.
-73. **Lale:** Das habe ich schon. In der Einleitung. Ich habe sie auf zwei Zeilen gekürzt.
+73. **Lale:** Das habe ich schon. In der Einleitung. Aber ich habe den Absatz auf zwei Zeilen gekürzt.
 74. **Mira:** Warum gekürzt?
 75. **Lale:** Weil Albrecht sagt, Gefühle gehören nicht in die Einleitung.
-76. **Mira:** Dann streich sie nicht. Es sind die besten Zeilen.
+76. **Mira:** Dann streich die beiden nicht. Es sind die besten Zeilen.
 77. **Lale:** Danke, Mira. Weißt du, was mir gerade einfällt?
-78. **Lale:** Ein Gedicht von Kaléko. «Sozusagen grundlos vergnügt». Ich habe es immer gelesen, wenn ich traurig war.
-79. **Mira:** Das klingt wie ein Widerspruch.
-80. **Lale:** Es ist einer. Genau deshalb funktioniert es.
+78. **Mira:** Was denn?
+79. **Lale:** Ein Gedicht von Kaléko. «Sozusagen grundlos vergnügt». Ich habe es immer gelesen, wenn ich traurig war.
+80. **Mira:** Das klingt wie ein Widerspruch.
 
 ## Szene 5. Grundlos vergnügt (81~100)
 
-81. **Lale:** Es beginnt so: «Ich freu mich, dass am Himmel Wolken ziehn.»
+81. **Lale:** Es ist einer. Genau deshalb funktioniert es. Es beginnt so: «Ich freu mich, dass am Himmel Wolken ziehn.»
 82. **Mira:** Das ist ein ungewöhnlicher Anfang. Normalerweise freut man sich über blauen Himmel.
 83. **Lale:** Sie freut sich über alles. Auch über Regen, Hagel und Schnee. Einfach so, ohne Grund.
 84. **Mira:** Sozusagen grundlos.
@@ -135,6 +135,6 @@
 
 - **원문:** «Ich freu mich, dass am Himmel Wolken ziehn …» ※ 판본 대조 필요
 - **한글 해석:** "나는 하늘에 구름이 흘러가는 것이 기쁘다 …"
-- **작품 속 맥락:** 마샤 칼레코(1907~1975)는 갈리치아 출신으로 어린 시절 베를린에 와서 1920~30년대 베를린 일상시로 유명해졌고, 1938년 유대인이라는 이유로 뉴욕으로 망명했다. 이 시는 비가 오고 눈이 내려도, 이유 없이 기쁘다고 노래하는 가벼운 제목과 달리 불안한 시대를 견디는 태도로 읽힌다. 시구는 판본마다 표기가 다를 수 있어 본문 집필 전 원문과 대조한다.
+- **작품 속 맥락:** 마샤 칼레코(1907~1975)는 갈리치아 출신으로 어린 시절 베를린에 와서 1920~30년대 베를린 일상시로 유명해졌고, 1938년 유대인이었기 때문에 뉴욕으로 망명해야 했다. 이 시는 비가 오고 눈이 내려도 이유 없이 기쁘다고 노래하는데, 가벼운 제목과 달리 힘든 시대를 견디는 태도로도 읽힌다. 시구는 판본마다 표기가 다를 수 있어 본문 집필 전 원문과 대조한다.
 - **대화 속 맥락:** 논문 주제를 부정당한 랄레는 뒤뜰에서 미라에게 이 시를 읊으며 '기쁨은 사과할 일이 아니다'라고 말한다. 베를린에서 태어났지만 늘 '정말 어디서 왔느냐'는 질문을 받는 랄레의 정체성이 망명 시인의 이야기와 겹쳐, 논문을 포기하지 않기로 결심하는 장면이다.
-- **출전:** M. Kaléko, «Sozusagen grundlos vergnügt» (in: «Verse für Zeitgenossen», 1945)
+- **출전:** M. Kaléko, «Sozusagen grundlos vergnügt» (in: «In meinen Träumen läutet es Sturm», 1977, 유고 시집)

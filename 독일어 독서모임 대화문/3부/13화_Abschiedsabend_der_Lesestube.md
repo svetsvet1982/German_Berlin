@@ -40,12 +40,12 @@
 23. **Herr Rosenthal:** Nach Leben. So roch der Laden meines Vaters. Ich habe es vergessen und nie bemerkt, dass ich es vermisse.
 24. **Konrad:** Darf ich es einmal ansehen?
 25. **Herr Rosenthal:** Selbstverständlich. Aber mit sauberen Händen.
-26. **Konrad:** Ich habe vorsorglich sechsmal gewaschen.
+26. **Konrad:** Ich habe sie vorsorglich sechsmal gewaschen.
 27. **Herr Rosenthal:** Das ist der richtige Respekt. Sehen Sie sich die Titelseite an: «Nathan der Weise. Ein dramatisches Gedicht in fünf Aufzügen.»
 28. **Konrad:** Mit dem Namen des Verlegers. Voß und Sohn, Berlin.
-29. **Herr Rosenthal:** 1779. Und auf der letzten Seite finden Sie meine kleine Notiz.
+29. **Herr Rosenthal:** 1779. Und auf der letzten Seite finden Sie eine kleine Notiz.
 30. **Jonas:** Wo?
-31. **Herr Rosenthal:** Hinten, mit Bleistift. «Für Samuel, von seinem Vater. 1946.»
+31. **Herr Rosenthal:** Hinten, mit Bleistift. «Für Samuel, von seiner Mutter. 1946.»
 32. **Mira:** Ich habe sie nicht entfernt. Ich habe nur gesichert, dass sie nicht verwischt.
 33. **Herr Rosenthal:** Das war das Wichtigste. Danke, Frau Lindner.
 34. **Mira:** Ich habe zu danken. Dass Sie mir diese Arbeit anvertraut haben.
@@ -74,9 +74,9 @@
 52. **Mira:** Es war nicht ganz richtig. Es war zu hart.
 53. **Jonas:** Wir haben beide etwas gesagt, was wir nicht meinten.
 54. **Mira:** Wir haben es gemeint und nicht so sagen wollen.
-55. **Mira:** Ich habe sie von Frau Brandt.
-56. **Jonas:** Sie hat uns beide besucht.
-57. **Mira:** Ich weiß. Sie hat gesagt, wir sollten zum Donnerstag kommen.
+55. **Mira:** Ich habe übrigens mit Frau Brandt gesprochen.
+56. **Jonas:** Wir haben sie beide besucht.
+57. **Mira:** Ich weiß. Sie hat gesagt, wir sollten am Donnerstag kommen.
 58. **Jonas:** Ich bin gekommen.
 59. **Mira:** Ich auch. Das ist schon ein Anfang.
 60. **Jonas:** Und am Sonntag? Spazieren wir wieder?
@@ -113,7 +113,7 @@
 85. **Marek:** Hat sie Pflichtlektüre?
 86. **Helene:** Einen Roman, ein Gedicht, ein Theaterstück. Und eine Postkarte, auf der jeder schreibt, was er gelesen hat.
 87. **Jonas:** Und wohin schicken wir sie?
-88. **Helene:** An mich. Auch wenn es ein Land am Meer sein sollte.
+88. **Helene:** An mich. Auch wenn Sie in einem Land am Meer sitzen.
 89. **Mira:** Oder eine Stadt an der Elbe.
 90. **Helene:** Oder das, ja. Alle Wege führen zur Lesestube.
 91. **Lale:** Auch wenn man nicht dabei sein kann.

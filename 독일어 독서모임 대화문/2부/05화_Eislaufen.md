@@ -12,7 +12,7 @@
 
 *1월 16일 토요일, 오후 두 시. 슐라흐텐제 호숫가. 영하 오 도.*
 
-1. **Mira:** Schau mal, wie das Eis glitzert! Es ist die ganze Woche über null Grad geblieben, jetzt ist der See komplett zugefroren.
+1. **Mira:** Schau mal, wie das Eis glitzert! Es hat die ganze Woche gefroren, jetzt ist der See komplett zugefroren.
 2. **Jonas:** Ich dachte, auf Berliner Seen darf man gar nicht Schlittschuh laufen.
 3. **Mira:** Nur wenn die Eisdicke mindestens fünfzehn Zentimeter beträgt. Und das hat die Wasserwacht heute Morgen geprüft.
 4. **Jonas:** Woher weißt du das?
@@ -33,7 +33,7 @@
 19. **Jonas:** Lach nicht. Ich möchte mir nicht den Kopf stoßen. Er ist mein Arbeitswerkzeug.
 20. **Mira:** Dann pass gut auf ihn auf.
 
-## Szene 2. Auf der Bande (21~40)
+## Szene 2. An der Bande (21~40)
 
 21. **Jonas:** Okay. Ich stehe. Ich stehe wirklich. Siehst du das?
 22. **Mira:** Du stehst, solange du dich an der Bande festhältst. Lass langsam los.
@@ -48,9 +48,9 @@
 31. **Jonas:** Ich liege nicht, ich liege nicht. Ich stehe nur ein bisschen schief.
 32. **Mira:** Du stehst sehr schief. Wie der Turm von Pisa.
 33. **Jonas:** Ich bin das Eisläuferdenkmal von Zehlendorf.
-34. **Mira:** Atme. Du bist ganz steif. Locker die Schultern.
+34. **Mira:** Atme. Du bist ganz steif. Lass die Schultern locker.
 35. **Jonas:** Locker. Locker. Ich bin eine Qualle.
-36. **Mira:** Jonas, du hörst dich wie ein Kommandant an. Entspann dich.
+36. **Mira:** Jonas, du klingst, als würdest du dir selbst Befehle geben. Entspann dich.
 37. **Jonas:** Wie soll ich mich entspannen, wenn alles rutscht?
 38. **Mira:** Vertraue dem Eis. Es trägt dich.
 39. **Jonas:** Das ist ein guter Satz. Aber ich vertraue ihm nicht.
@@ -108,15 +108,15 @@
 
 81. **Jonas:** Also gut. Ich probiere es noch einmal. Dieses Mal ohne Bande.
 82. **Mira:** Ich laufe neben dir. Gib mir deine Hand.
-83. **Jonas:** Meine Hand? Ich wollte sie gerade am Geländer lassen.
-84. **Mira:** Hier gibt es kein Geländer. Hier gibt es mich.
+83. **Jonas:** Meine Hand? Ich wollte sie gerade an der Bande lassen.
+84. **Mira:** Hier gibt es keine Bande. Hier gibt es mich.
 85. **Jonas:** Das ist ein guter Ersatz. Meine Hand ist kalt.
 86. **Mira:** Meine auch. Dann wärmen wir uns gegenseitig.
 87. **Jonas:** Ich laufe! Mira, ich laufe, und du hältst mich nicht einmal fest!
 88. **Mira:** Doch, ich halte dich fest. Du merkst es nur nicht mehr.
 89. **Jonas:** Wie lange noch?
 90. **Mira:** Bis zum Steg. Das sind etwa fünfzig Meter.
-91. **Jonas:** Fünfzig Meter! Das ist mehr als der gesamte Weg zum Zoo.
+91. **Jonas:** Fünfzig Meter! Das ist ja eine Weltreise.
 92. **Mira:** Weiter. Du hast es fast geschafft.
 93. **Jonas:** Ich schaffe es. Ich schaffe es! Gleich da. Da!
 94. **Mira:** Bravo! Du hast es geschafft, ohne zu fallen.

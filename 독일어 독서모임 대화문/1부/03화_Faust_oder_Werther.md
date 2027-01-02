@@ -3,7 +3,7 @@
 - **레벨:** B2 (호칭 «Sie»; 모임 안에서 «Sie»)
 - **시기·장소:** 9월 17일 목요일 저녁, 〈Lesestube〉
 - **등장인물:** Jonas, Mira, Helene, Konrad, Marek, Lale
-- **줄거리:** 다음 시즌의 첫 책을 두고 《파우스트》와 《젊은 베르터의 고뇌》가 맞붙는다. 미라는 파우스트를, 요나스는 베르터를 옹호하며 처음으로 진지하게 논쟁한다. 미라가 파우스트의 '두 영혼' 구절을 읽자 요나스는 자신이 숙제를 못 했다는 것을 털어놓는다.
+- **줄거리:** 이번 시즌의 첫 책을 두고 《파우스트》와 《젊은 베르터의 고뇌》가 맞붙는다. 미라는 파우스트를, 요나스는 베르터를 옹호하며 처음으로 진지하게 논쟁한다. 미라가 파우스트의 '두 영혼' 구절을 읽자 요나스는 자신이 숙제를 못 했다는 것을 털어놓는다.
 - **인용:** 괴테 《파우스트》 1부(T62)
 
 ---
@@ -44,7 +44,7 @@
 27. **Helene:** Konrad, bitte. Lale hat das Wort.
 28. **Lale:** Mein Punkt: Werther spricht in unserer Sprache. Wir verstehen ihn sofort, auch heute noch. Das ist ein Argument für den Roman.
 29. **Marek:** Dann ist das Plädoyer für Werther beendet. Und jetzt «Faust». Wer spricht dafür?
-30. **Mira:** Ich. Der «Faust» ist kein Roman, sondern ein Theaterstück, zwei Stücke eigentlich. Der erste Teil ist das bekannteste.
+30. **Mira:** Ich. Der «Faust» ist kein Roman, sondern ein Theaterstück, zwei Stücke eigentlich. Der erste Teil ist der bekannteste.
 31. **Konrad:** Zwölftausend Verse. Ich habe nachgezählt.
 32. **Mira:** Ja, aber man muss nicht alle lesen. Es genügen die Szenen, in denen Faust zweifelt, wettet und liebt.
 33. **Jonas:** Das ist ein sehr pragmatischer Ansatz für ein Weltgedicht.
@@ -53,7 +53,7 @@
 36. **Mira:** Mephisto kommt später. Zuerst muss man verstehen, warum Faust überhaupt etwas Neues will.
 37. **Jonas:** Darf ich eine Zwischenfrage stellen?
 38. **Helene:** Bitte. Aber nur eine.
-39. **Jonas:** Warum wollen Sie, dass wir ausgerechnet einen Mann lesen, der alles hat und trotzdem unglücklich ist?
+39. **Jonas:** Warum wollen Sie, dass wir ausgerechnet über einen Mann lesen, der alles hat und trotzdem unglücklich ist?
 40. **Helene:** Eine gute Frage, Herr Weber. Mira?
 
 ## Szene 3. Die Fronten wechseln (41~60)
@@ -62,10 +62,10 @@
 42. **Jonas:** Das ist eine bequeme Frage für jemanden, der alles schon hat.
 43. **Mira:** Ich habe nicht alles. Ich habe Bücher, und die sind kaputt.
 44. **Jonas:** Entschuldigung. So habe ich es nicht gemeint.
-45. **Mira:** Schon gut. Ich weiß, was Sie meinen. Faust will mehr als sein Leben bisher war.
+45. **Mira:** Schon gut. Ich weiß, was Sie meinen. Faust will mehr, als sein Leben bisher war.
 46. **Jonas:** Und Werther will weniger, nämlich einfach ein bisschen Liebe.
-47. **Mira:** Einen Menschen, der verheiratet ist. Das ist nicht «ein bisschen».
-48. **Jonas:** Auch Faust verliebt sich in eine, die ihn nicht verdient hat.
+47. **Mira:** Von jemandem, der verheiratet ist. Das ist nicht «ein bisschen».
+48. **Jonas:** Auch Faust verliebt sich in eine, die er nicht verdient hat.
 49. **Mira:** Das ist eine andere Diskussion.
 50. **Marek:** Ich glaube, die beiden diskutieren nicht über Bücher.
 51. **Lale:** Doch, aber sie haben die Fronten gewechselt. Mira verteidigt den Egoisten, und Jonas den Romantiker.
@@ -77,7 +77,7 @@
 57. **Jonas:** Danke. Ich werde mich bemühen.
 58. **Mira:** Wenn Sie wollen, kann ich Ihnen helfen, es zu finden.
 59. **Jonas:** Wie denn?
-60. **Mira:** Ich schaue mir Ihre Bücherregale an. Ein Restaurator erkennt, welche Bücher oft angefasst wurden.
+60. **Mira:** Ich schaue mir Ihre Bücherregale an. Eine Restauratorin erkennt, welche Bücher oft angefasst wurden.
 
 ## Szene 4. Zwei Seelen (61~80)
 
@@ -85,7 +85,7 @@
 62. **Mira:** Gern. Es ist die Szene vor dem Stadttor, Faust und sein Gehilfe Wagner gehen spazieren. Faust sagt: «Zwei Seelen wohnen, ach! in meiner Brust, die eine will sich von der andern trennen.»
 63. **Konrad:** «Die eine hält, in derber Liebeslust, sich an die Welt mit klammernden Organen; die andre hebt gewaltsam sich vom Dust zu den Gefilden hoher Ahnen.»
 64. **Mira:** Danke, Herr Hartmann. Sie kennen die Szene besser als ich.
-65. **Konrad:** Ich habe sie vor dreißig Jahren in einer Prüfung auswendig gelernt und nie vergessen.
+65. **Konrad:** Ich habe sie vor fünfzig Jahren für eine Prüfung auswendig gelernt und nie vergessen.
 66. **Jonas:** Zwei Seelen. Das beschreibt ziemlich genau, wie es manchmal ist, wenn man sich entscheiden muss.
 67. **Mira:** Genau das meine ich. Faust ist nicht schlecht und nicht gut. Er ist hin- und hergerissen.
 68. **Marek:** Wie ich bei der Wahl zwischen Pizza und Pasta.
@@ -111,13 +111,13 @@
 85. **Helene:** Und wer ist für «Werther»?
 86. **Lale:** Ich.
 87. **Jonas:** Ich auch. Ich lasse Werther nicht im Stich.
-88. **Helene:** Vier zu zwei für den «Faust». Aber ich bin großzügig: Im Winter lesen wir «Werther».
+88. **Helene:** Drei zu zwei für den «Faust». Aber ich bin großzügig: Im Winter lesen wir «Werther».
 89. **Lale:** Das ist ein fairer Kompromiss. Danke, Frau Brandt.
 90. **Helene:** Und jetzt: Tee. Herr Weber, würden Sie bitte den Samowar anschalten?
 91. **Jonas:** Mit Vergnügen. Wo ist der Schalter?
 92. **Konrad:** Unten links. Aber bitte vorsichtig, er hat seine Launen.
 93. **Jonas:** Wie ein Mensch.
-94. **Mira:** Und wie ein Restaurator, wenn man seine Werkzeuge anfasst.
+94. **Mira:** Und wie eine Restauratorin, wenn man ihre Werkzeuge anfasst.
 95. **Jonas:** Ich fasse nichts an, was mir nicht gehört.
 96. **Mira:** Das habe ich gehört.
 97. **Marek:** Hört ihr das? Der Streit beginnt schon wieder.

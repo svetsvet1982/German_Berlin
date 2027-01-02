@@ -20,15 +20,15 @@
 6. **Mira:** Klingt, als würde ich in den ersten fünf Minuten fliehen.
 7. **Jonas:** Wir fahren zusammen, wir fliehen zusammen. Nimm das Ticket, ich habe zwei Plätze reserviert.
 8. **Mira:** Wagen vier, Platz dreiundvierzig. Du hast sogar Plätze am Fenster ausgesucht.
-9. **Jonas:** Das ist mein einziger Luxus in der Bahn: Ein Tisch und ein Fenster.
+9. **Jonas:** Das ist mein einziger Luxus in der Bahn: ein Tisch und ein Fenster.
 10. **Mira:** Sehr bürgerlich. Aber ich bin dafür.
 11. **Jonas:** Wir sind in vier Stunden da. Genug Zeit, um dir die wichtigsten Regeln zu erklären.
 12. **Mira:** Es gibt Regeln auf der Buchmesse?
 13. **Jonas:** Drei. Erstens: Man tut so, als würde man jeden kennen. Zweitens: Man isst nur, wenn man dazu eingeladen wird. Drittens: Man verspricht nichts, was man nicht halten kann.
 14. **Mira:** Die dritte ist die einzige, die mich interessiert.
-15. **Jonas:** Sie ist auch die schwierigste. Wenn ein Verleger sagt, «lassen Sie uns bald telefonieren», dann bedeutet das nichts.
+15. **Jonas:** Sie ist auch die schwierigste. Wenn ein Verleger sagt: «Lassen Sie uns bald telefonieren», dann bedeutet das nichts.
 16. **Mira:** Das klingt nach Tim.
-17. **Jonas:** Wer?
+17. **Jonas:** Nach Tim? Dem Anwalt?
 18. **Mira:** Ach, entschuldige. Ein Gedanke, der von selbst kam.
 19. **Jonas:** Es ist keine Beleidigung für mich, wenn du das sagst. Ich verspreche dir nur, was ich halten kann.
 20. **Mira:** Das ist ein guter Anfang. Steigen wir ein?
@@ -51,7 +51,7 @@
 32. **Mira:** Ich habe vorhin ein Buch gesehen, das ich unbedingt anfassen wollte. Ein Prachtband über Handschriften.
 33. **Jonas:** Geh nur. Ich komme zurecht. Wir treffen uns um halb eins wieder hier.
 34. **Mira:** Bis gleich. Und danke für den Tipp mit den bequemen Schuhen.
-35. **Jonas:** Ich bin selten so froh über einen Tipp.
+35. **Jonas:** Gern. Endlich bedankt sich mal jemand für einen Tipp von mir.
 36. **Susanne Stein:** Jonas Weber? Das gibt es doch nicht!
 37. **Jonas:** Susanne! Was für eine Überraschung.
 38. **Susanne Stein:** Wir haben uns zuletzt auf der Leipziger Messe gesehen. Drei Jahre ist das her.
@@ -72,8 +72,8 @@
 50. **Jonas:** Das klingt verlockend. Aber ich verstehe nicht, warum Sie gerade mich fragen.
 51. **Susanne Stein:** Weil Sie lesen, Jonas. Wirklich lesen. Die meisten Lektoren, die ich kenne, lesen nur noch Exposés.
 52. **Jonas:** Ich fühle mich sehr geschmeichelt. Ich muss darüber nachdenken.
-53. **Susanne Stein:** Natürlich. Ich erwarte keine Antwort. Hier, meine Karte. Rufen Sie mich an, wenn Sie Zeit haben.
-54. **Jonas:** Danke. Ich melde mich, falls ich mich entscheide.
+53. **Susanne Stein:** Natürlich. Ich erwarte keine sofortige Antwort. Hier, meine Karte. Rufen Sie mich an, wenn Sie Zeit haben.
+54. **Jonas:** Danke. Ich melde mich, sobald ich mich entschieden habe.
 55. **Susanne Stein:** Das ist die einzige Reaktion, die ich respektiere. Auf Wiedersehen, Jonas.
 56. **Jonas:** Auf Wiedersehen, Susanne.
 57. **Mira:** Wer war das?
@@ -87,12 +87,12 @@
 
 61. **Führerin:** Willkommen im Frankfurter Goethe-Haus. Hier, am Großen Hirschgraben, wurde Johann Wolfgang Goethe 1749 geboren.
 62. **Mira:** Das Haus sieht von außen schlicht aus. Aber drinnen ist alles original eingerichtet?
-63. **Führerin:** Nach der Zerstörung im Krieg wurde es wiederaufgebaut, mit geretteten Möbeln. Die Bibliothek seines Vaters ist weitgehend erhalten.
+63. **Führerin:** Nach der Zerstörung im Krieg wurde es wiederaufgebaut, mit geretteten Möbeln. Die Bibliothek seines Vaters wurde später zum Teil wieder zusammengetragen.
 64. **Jonas:** Seine Bibliothek? Wie viele Bücher waren es?
 65. **Führerin:** Etwa zweitausend. Für das 18. Jahrhundert eine große Privatsammlung.
-66. **Mira:** Zweitausend Bücher. Das ist mehr, als in meinem Stockwerk zu Hause Platz hat.
+66. **Mira:** Zweitausend Bücher. Das ist mehr, als in meine ganze Wohnung passt.
 67. **Führerin:** Gehen wir weiter. Hier, im Dichterzimmer, hat Goethe viele seiner frühen Werke geschrieben, darunter den «Werther».
-68. **Jonas:** Nach Frankfurt gehört auch der erste Satz seiner Autobiografie, nicht wahr?
+68. **Jonas:** Zu Frankfurt gehört auch der erste Satz seiner Autobiografie, nicht wahr?
 69. **Führerin:** Sie meinen «Dichtung und Wahrheit». Ja, der Anfang ist berühmt.
 70. **Mira:** Wie lautet er?
 71. **Führerin:** Ich kann ihn Ihnen zeigen. Er steht hier auf dem Schild: «Am 28. August 1749, mittags mit dem Glockenschlage zwölf, kam ich in Frankfurt am Main auf die Welt.»

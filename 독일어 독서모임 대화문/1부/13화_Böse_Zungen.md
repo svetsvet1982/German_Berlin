@@ -24,7 +24,7 @@
 10. **Jonas (Chat):** Mira, es tut mir so leid.
 11. **Mira (Chat):** Wir reden heute Abend. In der Lesestube. Persönlich.
 12. **Jonas (Chat):** Ich komme. Ich komme früher.
-13. **Helene (Chat):** Liebe Teilnehmer, bitte denken Sie daran, dass heute Abend der Bildungsauftrag überwiegt. Wir reden über Literatur.
+13. **Helene (Chat):** Liebe Teilnehmer, bitte denken Sie daran, dass heute Abend der Bildungsauftrag Vorrang hat. Wir reden über Literatur.
 14. **Marek (Chat):** Ich schwöre, ich sage nichts.
 15. **Lale (Chat):** Ich sage auch nichts. Aber ich werde nicht weggucken.
 16. **Konrad (Chat):** Und ich bringe Kekse. Gegen Verlegenheit.
@@ -46,7 +46,7 @@
 27. **Jonas:** Noch einen?
 28. **Marek:** Entschuldigung. Das war eine Dramaturgenlüge. Ich wollte nur die Spannung halten.
 29. **Jonas:** Marek, ich bin kurz davor, einen Mord zu begehen.
-30. **Mira:** Guten Abend. Entschuldigt die Verspätung. Die U-Bahn hat wieder gestreikt.
+30. **Mira:** Guten Abend. Entschuldigt die Verspätung. Bei der U-Bahn wurde wieder gestreikt.
 31. **Helene:** Guten Abend, Mira. Wir haben auf Sie gewartet. Setzen Sie sich.
 32. **Mira:** Danke. Jonas.
 33. **Jonas:** Mira.
@@ -123,7 +123,7 @@
 95. **Konrad:** Bei Schiller.
 96. **Helene:** Ah ja. Aber ich schlage vor, wir lesen etwas Leichteres. Wer hat etwas Kleines?
 97. **Jonas:** Ich hätte etwas von Kaléko, wenn Lale es erlaubt.
-98. **Lale:** Gern. Es ist ja noch dein Heft.
+98. **Lale:** Gern. Es ist ja dein Heft.
 99. **Mira:** Dann bitte, Jonas. Lies etwas Fröhliches.
 100. **Jonas:** Gern, aber leise.
 

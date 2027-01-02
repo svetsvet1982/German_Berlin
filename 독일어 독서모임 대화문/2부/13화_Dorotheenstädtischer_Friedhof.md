@@ -10,13 +10,13 @@
 
 ## Szene 1. Das Tor (1~20)
 
-*2월 26일 금요일, 오후 두 시 사십 분. 샤우제슈트라세. 묘지 입구.*
+*2월 26일 금요일, 오후 세 시. 샤우제슈트라세. 묘지 입구.*
 
 1. **Mira:** Du bist pünktlich.
-2. **Jonas:** Ich bin vierzig Minuten zu früh. Ich habe auf der anderen Straßenseite gewartet, bis ich dich gesehen habe.
+2. **Jonas:** Ich war vierzig Minuten zu früh da. Ich habe auf der anderen Straßenseite gewartet, bis ich dich gesehen habe.
 3. **Mira:** Das ist ein Schritt zu viel Planung.
 4. **Jonas:** Und du? Du kommst auf die Minute.
-5. **Mira:** Ich bin eine halbe Stunde früher gewesen und habe eine Runde um den Friedhof gedreht.
+5. **Mira:** Ich war eine halbe Stunde früher hier und habe eine Runde um den Friedhof gedreht.
 6. **Jonas:** Wir sind uns also nicht begegnet, weil wir beide zu früh waren.
 7. **Mira:** Das ist ein typisches Missverständnis zwischen zwei Pedanten.
 8. **Jonas:** Mira...
@@ -87,7 +87,7 @@
 64. **Jonas:** Brecht hat noch eine andere Zeile, die zu uns passt. Sie steht am Ende des Gedichts.
 65. **Mira:** «Ach, wir, die wir den Boden bereiten wollten für Freundlichkeit, konnten selber nicht freundlich sein.»
 66. **Jonas:** Du kennst sie auch!
-67. **Mira:** Ich habe es in der Schule gelernt. Ich habe es aber erst heute verstanden.
+67. **Mira:** Ich habe sie in der Schule gelernt. Aber erst heute habe ich sie verstanden.
 68. **Jonas:** Es ist eine traurige Zeile.
 69. **Mira:** Es ist eine ehrliche. Sie sagt: Wir wollten die Welt besser machen und waren zu unseren eigenen Leuten schroff.
 70. **Jonas:** Das ist ein Satz für uns. Wir wollen alles richtig machen und verletzen uns damit.
@@ -98,8 +98,8 @@
 75. **Mira:** Mit der Regel. Wenn uns etwas weh tut, sagen wir es noch am selben Tag. Nicht eine Woche später.
 76. **Jonas:** Und wenn wir nicht wissen, wie wir es sagen sollen?
 77. **Mira:** Dann sagen wir: «Ich weiß nicht, wie ich es sagen soll.»
-78. **Jonas:** Das ist das ehrlichste Wort der Welt.
-79. **Mira:** Und es gibt noch eins: «Es tut mir leid.»
+78. **Jonas:** Das ist der ehrlichste Satz der Welt.
+79. **Mira:** Und es gibt noch einen: «Es tut mir leid.»
 80. **Jonas:** Das haben wir schon gleichzeitig gesendet.
 
 ## Szene 5. Hegel und Fichte (81~100)

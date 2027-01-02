@@ -3,7 +3,7 @@
 - **레벨:** B2 (호칭: 친구끼리 «du»)
 - **시기·장소:** 4월 30일 금요일 오후, 티어가르텐 로젠가르텐의 정자
 - **등장인물:** Mira, Jonas, Lale, Marek
-- **줄거리:** 발푸르기스의 밤 전날 오후, 갑작스러운 뇌우를 피해 미라와 요나스가 정자에 들어간다. 같은 정자에서 비에 젖은 랄레와 마레크를 만나 두 사람의 관계가 처음으로 입 밖에 나온다. 랄레가 뫼리케의 〈그가 왔다〉를 낭독하고, 네 사람은 함께 저녁을 먹기로 한다.
+- **줄거리:** 발푸르기스의 밤을 앞둔 오후, 갑작스러운 뇌우를 피해 미라와 요나스가 정자에 들어간다. 같은 정자에서 비에 젖은 랄레와 마레크를 만나 두 사람의 관계가 처음으로 입 밖에 나온다. 랄레가 뫼리케의 〈그가 왔다〉를 낭독하고, 네 사람은 함께 저녁을 먹기로 한다.
 - **인용:** 뫼리케 〈그가 왔다〉(T78)
 
 ---
@@ -42,11 +42,11 @@
 25. **Mira:** Ich habe sogar ein ganzes Päckchen. Meine Mutter hat mich zur Vorsicht erzogen.
 26. **Jonas:** Deine Mutter ist eine kluge Frau.
 27. **Mira:** Und deine?
-28. **Jonas:** Meine Mutter hätte mich zurückgehalten. Sie hätte gesagt: «Jonas, nimm den Schirm mit.»
+28. **Jonas:** Meine Mutter hätte mich so nicht aus dem Haus gelassen. Sie hätte gesagt: «Jonas, nimm den Schirm mit.»
 29. **Mira:** Dann hätten wir ihn jetzt.
 30. **Jonas:** Dann hätten wir diesen Pavillon aber nie besucht.
 31. **Mira:** Stimmt. Und wir würden jetzt in der U-Bahn stehen.
-32. **Mira:** Ich auch. Es ist romantisch hier. Zwischen den Rosenstöcken, die noch kahl sind.
+32. **Mira:** Hier ist es viel romantischer. Zwischen den Rosenstöcken, die noch kahl sind.
 33. **Jonas:** Im Mai blühen sie.
 34. **Mira:** Dann kommen wir im Mai wieder.
 35. **Jonas:** Mit Regenschirm.
@@ -66,7 +66,7 @@
 46. **Jonas:** Es ist nicht schlimmer geworden, es ist besser.
 47. **Lale:** Wir waren spazieren. Also, nicht richtig spazieren. Wir waren eigentlich beim Kaffee. Ich meine, wir sind nur zufällig hier.
 48. **Marek:** Lale, hör auf.
-49. **Lale:** Wir waren auf einem Termin. Es ging um die Masterarbeit.
+49. **Lale:** Wir hatten einen Termin. Es ging um die Masterarbeit.
 50. **Marek:** Genau. Eine fachliche Beratung.
 51. **Jonas:** Natürlich. Am Freitagnachmittag im Rosengarten.
 52. **Mira:** Und ihr? Ich meine: Wir haben euch auch nicht erwartet.
@@ -77,13 +77,13 @@
 57. **Jonas:** Äh. Das ist nur... für die Stabilität.
 58. **Mira:** Wegen der Pfütze.
 59. **Lale:** Es gibt keine Pfütze im Pavillon.
-60. **Marek:** Es gibt nur zwei Menschen, die sich vor ihren Freunden verstecken, weil es schon alle wissen.
+60. **Marek:** Es gibt nur zwei Menschen, die sich vor ihren Freunden verstecken, obwohl es längst alle wissen.
 
 ## Szene 4. Er ist's (61~80)
 
 61. **Mira:** Also gut. Wir geben es zu. Wir sind zusammen. Seit dem ersten März.
 62. **Lale:** Ich weiß! Ich weiß es schon seit Dezember!
-63. **Marek:** Ich weiß es seit November. Aber ich habe es Frau Brandt versprochen.
+63. **Marek:** Ich weiß es seit November. Aber ich habe Frau Brandt versprochen, nichts zu sagen.
 64. **Jonas:** Frau Brandt hat euch verpflichtet?
 65. **Marek:** Sie hat gesagt: «Ein stilles Konzert soll man nicht stören.»
 66. **Jonas:** Das ist ein Satz von ihr?
@@ -100,7 +100,7 @@
 77. **Jonas:** Wirklich? Ich kenne es nur teilweise.
 78. **Lale:** Ich lese es vor. «Frühling lässt sein blaues Band wieder flattern durch die Lüfte; süße, wohlbekannte Düfte streifen ahnungsvoll das Land.»
 79. **Marek:** Das klingt wie ein Liebesbrief an die Jahreszeit.
-80. **Lale:** «Veilchen träumen schon, wollen balde kommen.» Und der letzte Vers: «Horch, von fern ein leiser Harfenton! Frühling, ja du bist's! Dich hab ich vernommen!»
+80. **Lale:** «Veilchen träumen schon, wollen balde kommen.» Und die letzten Verse: «Horch, von fern ein leiser Harfenton! Frühling, ja du bist's! Dich hab ich vernommen!»
 
 ## Szene 5. Linsensuppe (81~100)
 
@@ -133,6 +133,6 @@
 
 - **원문:** «Frühling lässt sein blaues Band / Wieder flattern durch die Lüfte; / Süße, wohlbekannte Düfte / Streifen ahnungsvoll das Land.»
 - **한글 해석:** "봄이 푸른 리본을 다시 바람 속에 나부끼게 한다. 달콤하고 낯익은 향기가 예감에 차서 들판을 스친다."
-- **작품 속 맥락:** 에두아르트 뫼리케가 1829년에 쓴 시로, 봄의 도래를 8행으로 노래한다. 마지막 두 행 "들어라, 멀리서 가느다란 하프 소리! 봄이여, 그래, 너로구나! 나는 너를 들었다!"가 유명하며, 후고 볼프와 슈만 등이 곡을 붙였다. 판본에 따라 구두점이 다를 수 있다.
-- **대화 속 맥락:** 뇌우를 피해 모인 네 사람 앞에서 랄레가 이 시를 읽는다. 미라는 '푸른 리본'을 노발리스의 푸른 꽃에 연결하고, 요나스와 미라가 연인이 되었다는 사실이 마레크와 랄레에게 처음으로 공개적으로 확인된다. 1부의 '조용한 연주회'가 '공개된 비밀'로 넘어가는 장면이다.
+- **작품 속 맥락:** 에두아르트 뫼리케가 1829년에 쓴 시로, 봄의 도래를 9행으로 노래한다. 마지막 세 행 "들어라, 멀리서 가느다란 하프 소리! 봄이여, 그래, 너로구나! 나는 너를 들었다!"가 유명하며, 후고 볼프와 슈만 등이 곡을 붙였다. 판본에 따라 구두점이 다를 수 있다.
+- **대화 속 맥락:** 뇌우를 피해 모인 네 사람 앞에서 랄레가 이 시를 읽는다. 요나스는 '푸른 리본'을 노발리스의 푸른 꽃에 연결하고 미라가 맞장구치며, 요나스와 미라가 연인이 되었다는 사실이 마레크와 랄레에게 처음으로 공개적으로 확인된다. 1부의 '조용한 연주회'가 '공개된 비밀'로 넘어가는 장면이다.
 - **출전:** E. Mörike, «Er ist's» (1829)

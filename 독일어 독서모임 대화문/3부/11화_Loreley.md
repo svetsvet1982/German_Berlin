@@ -1,9 +1,9 @@
 # 3부 〈Frühlings Erwachen〉 · 11화 Loreley (로렐라이)
 
 - **레벨:** C1 (호칭: «du»)
-- **시기·장소:** 6월 1일 화요일 저녁, 요나스의 집(크로이츠베르크) → 칸트슈트라세 → 각자의 귀가
+- **시기·장소:** 6월 1일 화요일 저녁, 요나스의 집(크로이츠베르크)
 - **등장인물:** Mira, Jonas
-- **줄거리:** 드레스덴 답사 이후 요나스가 이유 없이 거리를 두자 미라가 그의 집을 찾아간다. 요나스는 하이네의 〈로렐라이〉 첫 연으로 '왜 슬픈지 모르겠다'고 말하고, 대화는 '너는 이미 결정했다'와 '너는 나를 탓하지 않으려고 보낸다'는 서로를 겨누는 말로 번진다. 두 사람은 말없이 헤어진다.
+- **줄거리:** 드레스덴 답사 이후 요나스가 이유 없이 거리를 두자 미라가 그의 집을 찾아간다. 요나스는 하이네의 〈로렐라이〉 첫 연으로 '왜 슬픈지 모르겠다'고 말하고, 대화는 '너는 이미 결정했다'와 '너는 책임지지 않으려고 보낸다'는 서로를 겨누는 말로 번진다. 두 사람은 화해하지 못한 채 헤어진다.
 - **인용:** 하이네 〈로렐라이〉(T22)
 
 ---
@@ -46,11 +46,11 @@
 29. **Mira:** Wie bitte?
 30. **Jonas:** Noch bist du hier. Aber ich spüre, dass du bald gehst.
 31. **Mira:** Ich habe nichts entschieden.
-32. **Jonas:** Du entscheidest dich seit dem Gedicht im Zug, im Stillen. Ich sehe es an deinem Gesicht, wenn du über Dresden redest.
+32. **Jonas:** Du entscheidest dich seit dem Abend mit Zweig, im Stillen. Ich sehe es an deinem Gesicht, wenn du über Dresden redest.
 33. **Mira:** Wie sehe ich aus?
 34. **Jonas:** Wie ein Mensch, der atmet.
 35. **Mira:** Ich dachte, du freust dich für mich.
-36. **Jonas:** Ich freue mich ja auch. Beides.
+36. **Jonas:** Ich freue mich ja auch. Aber eben nicht nur.
 37. **Mira:** Dann sag es mir doch einfach. Dass du Angst hast.
 38. **Jonas:** Ich habe es dir gesagt. In Dresden.
 39. **Mira:** In Dresden war es leicht, weil dort alles romantisch war. Der Fluss, die Lichter, das Gedicht.
@@ -72,7 +72,7 @@
 52. **Jonas:** Mich nicht in den Weg zu stellen. Zu verzichten. Zu warten.
 53. **Mira:** Das ist keine Liebe. Das ist Selbstbeherrschung.
 54. **Jonas:** Das ist Rücksicht.
-55. **Mira:** Es ist Bequemlichkeit. Wenn ich gehe, trägst du keine Verantwortung. Wenn du mich zurückhältst, wärest du schuld.
+55. **Mira:** Es ist Bequemlichkeit. Wenn ich gehe, trägst du keine Verantwortung. Wenn du mich zurückhieltest, wärest du schuld.
 56. **Jonas:** Das ist ungerecht.
 57. **Mira:** Ist es das? Du hast es doch selbst gesagt: «Ich möchte nicht, dass du dich meinetwegen kleiner machst.»
 58. **Jonas:** Ja, und das war ernst gemeint.
@@ -96,7 +96,7 @@
 73. **Jonas:** Und du wärest unglücklich.
 74. **Mira:** Du entscheidest für mich, was mich glücklich macht.
 75. **Jonas:** Das ist nicht fair.
-76. **Mira:** Es ist genauso unfair wie vorhin, als du gesagt hast, ich entschiede schon im Stillen.
+76. **Mira:** Es ist genauso unfair wie vorhin, als du gesagt hast, ich hätte mich im Stillen längst entschieden.
 77. **Jonas:** Wir drehen uns im Kreis.
 78. **Mira:** Wir sind beide nicht ehrlich, weil wir beide Angst haben.
 79. **Jonas:** Das ist ein neuer Satz in diesem Streit.
@@ -136,5 +136,5 @@
 - **원문:** «Ich weiß nicht, was soll es bedeuten, / Dass ich so traurig bin; / Ein Märchen aus uralten Zeiten, / Das kommt mir nicht aus dem Sinn.»
 - **한글 해석:** "나는 이것이 무슨 뜻인지 모르겠다, 내가 이렇게 슬픈 까닭을. 먼 옛날의 동화 하나가 머릿속에서 떠나지 않는다."
 - **작품 속 맥락:** 하인리히 하이네의 시 〈로렐라이〉(1824)의 첫 연이다. 라인 강 바위에서 금빛 머리를 빗는 아름다운 여인의 노래에 홀려 뱃사공이 배를 암초에 부딪히고 만다는 전설을 이야기한다. 프리드리히 질허가 곡을 붙여 독일에서 가장 사랑받는 노래가 되었다. 판본에 따라 구두점이 다를 수 있다.
-- **대화 속 맥락:** 요나스는 이 구절로 '이유 없이 슬픈' 마음을 대신 말하고, 미라는 그가 시 뒤로 숨는 것을 지적한다. 다툼은 "이미 정해 놓았다"와 "탓하기 싫어서 보낸다"는 서로의 약점을 겨누다가, 처음으로 요나스가 "네가 남아 있기를 바란다"고 말하게 만든다. 전설 속 뱃사공처럼 두 사람은 말의 암초에 부딪히고 헤어진다.
+- **대화 속 맥락:** 요나스는 이 구절로 '이유 없이 슬픈' 마음을 대신 말하고, 미라는 그가 시 뒤로 숨는 것을 지적한다. 다툼은 "이미 정해 놓았다"와 "책임지기 싫어서 보낸다"는 서로의 약점을 겨누다가, 처음으로 요나스가 "네가 남아 있기를 바란다"고 말하게 만든다. 전설 속 뱃사공처럼 두 사람은 말의 암초에 부딪히고 헤어진다.
 - **출전:** H. Heine, «Die Loreley» (in: «Buch der Lieder», 1827; entstanden 1823/24)
