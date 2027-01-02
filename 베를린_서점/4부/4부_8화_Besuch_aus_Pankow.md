@@ -203,13 +203,13 @@
 
 **Jonas:** Ich verstehe kein Wort, aber ich sehe die Gesichter. Dona Amélia sagt etwas, schnell, mit überschlagender Stimme. Gerda antwortet, langsam. Dann lachen beide. Katrin flüstert mir zu: „Was sagen sie?“ Ich sage: „Ich weiß es nicht.“ Lena springt ein: „Ich verstehe etwas. Sie sagt, sie ist neunundachtzig.“
 
-**Lena:** „Und Gerda sagt: Dann bin ich die Ältere. Aber du bist die Schönere.“ Wieder lachen beide. Gerda hat vor sechzig Jahren in drei Tagen mehr Portugiesisch gelernt als ich in zwei Monaten. Sie sagt, es seien Sätze gewesen, die sie später im Traum wiederholte. Sie beherrscht sie noch heute.
+**Lena:** „Und Gerda sagt: Dann bin ich die Ältere. Aber du bist die Schönere.“ Wieder lachen beide. Gerda hat vor fünfundsechzig Jahren in drei Tagen mehr Portugiesisch gelernt als ich in zwei Monaten. Sie sagt, es seien Sätze gewesen, die sie später im Traum wiederholte. Sie beherrscht sie noch heute.
 
 **Jonas:** Dona Amélia setzt sich auf einen Hocker neben Gerda und beginnt zu erzählen. Ich sehe, dass Gerda alles versteht. Sie nickt, antwortet ab und zu mit einem Wort. Die beiden Frauen führen ein Gespräch in einer Sprache, in der keiner von uns mitreden kann. Und sie sind glücklich.
 
 **Lena:** Ich flüstere Jonas zu: „Das ist, was Mama gemeint hat, als sie sagte: Die alten Frauen haben ihren eigenen Verein.“ Er lächelt. Wir beobachten die beiden eine halbe Stunde lang, während Dieter und Katrin sich leise unterhalten. Dann sagt Gerda etwas, das Dona Amélia zum Weinen bringt.
 
-**Jonas:** Ich frage Lena, was Gerda gesagt hat. Sie übersetzt, so gut sie kann: „Sie sagt: Ich habe sechzig Jahre geschwiegen. Jetzt rede ich mit der ersten Frau, die mich versteht. Und ich danke Gott, dass er mir noch Zeit gegeben hat.“ Dona Amélia legt die Stirn auf Gerdas Hände und schluchzt.
+**Jonas:** Ich frage Lena, was Gerda gesagt hat. Sie übersetzt, so gut sie kann: „Sie sagt: Ich habe fünfundsechzig Jahre geschwiegen. Jetzt rede ich mit der ersten Frau, die mich versteht. Und ich danke Gott, dass er mir noch Zeit gegeben hat.“ Dona Amélia legt die Stirn auf Gerdas Hände und schluchzt.
 
 **Lena:** Ich muss mich abwenden. Ich gehe in die Küche, um Wasser zu holen, und merke, dass mir die Hände zittern. Katrin folgt mir und lehnt sich an den Türrahmen. Sie sagt leise: „Ich habe sie noch nie so gesehen. Seit Opas Tod war sie nur noch eine Frau, die auf das Ende gewartet hat.“
 
@@ -229,11 +229,11 @@
 
 **Lena:** Ich sehe von weitem, wie sich Jonas’ Gesicht verändert. Er liest den Zettel einmal, zweimal. Dann beginnt er zu zittern. Er schlägt die Hand vor den Mund. Ich möchte zu ihm laufen, aber ich bleibe stehen, mit dem Glas in der Hand. Dieter sitzt neben ihm und schaut auf seine Schuhe.
 
-**Jonas:** Der Zettel lautet: „Jonas, ich war nie gut darin, es zu sagen. Aber ich habe jede Sendung gehört, die du gemacht hast, seit deiner ersten Nacht auf Radio Spree. Ich habe alles aufgenommen, auf Kassetten. Es sind einhundertdreiundzwanzig. Sie liegen im Keller. Ich habe sie nie gezeigt. Dein Vater.“
+**Jonas:** Der Zettel lautet: „Jonas, ich war nie gut darin, es zu sagen. Aber ich habe dir zugehört, seit deiner ersten Nacht auf Radio Spree. Ich habe viele Sendungen aufgenommen, auf Kassetten. Es sind einhundertdreiundzwanzig. Sie liegen im Keller. Ich habe sie nie gezeigt. Dein Vater.“
 
 **Lena:** Ich höre, wie Jonas aufschluchzt. Er sagt nichts. Er faltet den Zettel zusammen und legt den Kopf an die Schulter seines Vaters. Dieter hebt zögernd die Hand und streicht ihm über das Haar. Es ist eine so zärtliche und so ungelenke Geste, dass ich weinen muss, im Stehen, in der Küche, mit dem Wasserglas.
 
-**Jonas:** Ich sage, mit erstickter Stimme: „Hundertdreiundzwanzig Kassetten?“ Er nickt. „Ich hab sie nummeriert.“ Ich muss lachen, ich kann nicht anders. Mein Vater hat jede Sendung seines Sohnes aufgenommen und nummeriert, ohne mir je ein Wort davon zu sagen. Es ist die liebevollste und die deutscheste Geste, die ich kenne.
+**Jonas:** Ich sage, mit erstickter Stimme: „Hundertdreiundzwanzig Kassetten?“ Er nickt. „Ich hab sie nummeriert.“ Ich muss lachen, ich kann nicht anders. Mein Vater hat jahrelang die Sendungen seines Sohnes aufgenommen und nummeriert, ohne mir je ein Wort davon zu sagen. Es ist die liebevollste und die deutscheste Geste, die ich kenne.
 
 **Lena:** Dieter lächelt zum ersten Mal. Es ist ein schiefes, verlegenes Lächeln, genau wie Jonas’. Er sagt: „Nummer siebenundvierzig ist die beste. Da hast du den Mann interviewt, der dreißig Jahre lang als Schaffner in der S-Bahn war. Ich habe dreimal geweint.“ Jonas lacht und weint zugleich.
 
@@ -267,9 +267,9 @@
 **주요 표현**
 
 - **Bom dia, Dona Amélia.** – 게르다가 쓰는 오래된 포르투갈어.
-- **Ich habe sechzig Jahre geschwiegen. Jetzt rede ich.** – “60년 침묵했다. 이제 말한다.”
+- **Ich habe fünfundsechzig Jahre geschwiegen. Jetzt rede ich.** – “65년 침묵했다. 이제 말한다.”
 - **Du hast ihr eine Stimme zurückgegeben.** – “할머니께 목소리를 돌려줬어.”
-- **Ich habe jede Sendung gehört. Ich habe alles aufgenommen. Es sind einhundertdreiundzwanzig.** – 아버지의 쪽지.
+- **Ich habe viele Sendungen aufgenommen. Es sind einhundertdreiundzwanzig.** – 아버지의 쪽지.
 - **Ich hab sie nummeriert.** – “번호까지 붙였어.”
 - **Ich bin dein größter Fan.** – “난 네 최고의 팬이다.”
 - **Aber ich übe.** – “하지만 연습 중이다.”
@@ -310,9 +310,9 @@
 
 **Jonas:** Ich beuge mich zu ihr hinunter. Sie murmelt auf Portugiesisch einen Satz, den ich verstehe: „Está igual. Está igual.“ Es ist dasselbe. Es ist dasselbe. Ihre Augen sind feucht, aber sie lächelt. Ich lege die Hand auf ihre Schulter und sage: „Es ist wirklich dasselbe, Oma?“ Sie nickt: „Die Straße, die Häuser. Nur ich nicht.“
 
-**Lena:** Ich sage: „Sie sind dieselbe, Gerda. Nur mit sechzig Jahren mehr Geschichte.“ Sie sieht mich an, schüttelt den Kopf und sagt: „Du bist ein kluges Mädchen.“ Dann beginnt sie leise zu singen, eine Melodie, die ich nicht kenne, mit portugiesischem Text. Die Touristen im Wagen verstummen. Sie hören zu.
+**Lena:** Ich sage: „Sie sind dieselbe, Gerda. Nur mit fünfundsechzig Jahren mehr Geschichte.“ Sie sieht mich an, schüttelt den Kopf und sagt: „Du bist ein kluges Mädchen.“ Dann beginnt sie leise zu singen, eine Melodie, die ich nicht kenne, mit portugiesischem Text. Die Touristen im Wagen verstummen. Sie hören zu.
 
-**Jonas:** Es ist ein Lied, das ihr der Straßenbahnfahrer damals vorgesungen hat, erklärt sie später. Es heißt „Lisboa antiga“, das alte Lissabon. Sie hat es sechzig Jahre lang im Kopf behalten, ohne es je zu singen. Sie singt es jetzt, brüchig und schief und wunderschön.
+**Jonas:** Es ist ein Lied, das ihr der Straßenbahnfahrer damals vorgesungen hat, erklärt sie später. Es heißt „Lisboa antiga“, das alte Lissabon. Sie hat es fünfundsechzig Jahre lang im Kopf behalten, ohne es je zu singen. Sie singt es jetzt, brüchig und schief und wunderschön.
 
 **Lena:** Eine ältere Amerikanerin im Wagen beginnt zu weinen. Ein Student mit Rucksack nimmt die Mütze ab. Ein Kind klammert sich an den Rock der Mutter und starrt Gerda an. Und der Fahrer, der vorn im Wagen steht, singt leise mit, mit tiefer, rauer Stimme. Er kennt das Lied. Alle kennen es.
 
@@ -324,7 +324,7 @@
 
 **Lena:** Der Fluss liegt tief unten, breit und blau, mit weißen Segeln. Gerda blickt hinunter und sagt, kaum hörbar: „Das ist es.“ Sie hebt die Hand und zeigt auf die Brücke. „Dort habe ich gestanden, am vierten Tag. Das Schiff fuhr wieder los. Ich habe nicht gewinkt, weil ich nicht durfte.“
 
-**Jonas:** Ich knie mich neben den Rollstuhl, nehme ihre Hand und sage: „Winke jetzt, Oma.“ Sie sieht mich an. Dann hebt sie die rechte Hand, langsam, und winkt dem Fluss. Eine kleine, zittrige Bewegung, mit offenen Fingern, ins Leere. Sechzig Jahre zu spät. Und doch genau richtig.
+**Jonas:** Ich knie mich neben den Rollstuhl, nehme ihre Hand und sage: „Winke jetzt, Oma.“ Sie sieht mich an. Dann hebt sie die rechte Hand, langsam, und winkt dem Fluss. Eine kleine, zittrige Bewegung, mit offenen Fingern, ins Leere. Fünfundsechzig Jahre zu spät. Und doch genau richtig.
 
 **Lena:** Dieter steht hinter dem Rollstuhl und legt seiner Mutter die Hände auf die Schultern. Ich sehe, wie er den Mund bewegt, ohne dass ein Ton herauskommt. Dann sagt er, leise, aber hörbar: „Mutter, danke.“ Gerda greift nach seiner Hand und hält sie fest. Sie sagt nichts. Sie braucht nichts zu sagen.
 
@@ -334,7 +334,7 @@
 
 **Jonas:** Wir gehen zum Eingang des Friedhofs, wo die Blumenfrau sitzt. Sie erkennt uns, springt auf und ruft: „A Dona Gerda!“ Clara hatte ihr gestern Abend die Geschichte erzählt. Sie hält Gerda eine rote Nelke hin. Gerda nimmt sie, legt sie auf den Schoß und sagt: „Ich lege sie selbst hin.“
 
-**Lena:** Wir schieben sie bis zur Mauer, an die Stelle, wo vor sechzig Jahren der alte Mann stand. Gerda stützt sich auf die Armlehnen und steht auf, mit zittrigen Beinen, mit Dieters Hilfe. Sie legt die Nelke auf die Mauer und sagt, laut und klar: „Gerda war hier.“ Und dann, leise: „Und sie ist zurück.“
+**Lena:** Wir schieben sie bis zur Mauer, an die Stelle, wo vor fünfundsechzig Jahren der alte Mann stand. Gerda stützt sich auf die Armlehnen und steht auf, mit zittrigen Beinen, mit Dieters Hilfe. Sie legt die Nelke auf die Mauer und sagt, laut und klar: „Gerda war hier.“ Und dann, leise: „Und sie ist zurück.“
 
 **Jonas:** Mein Vater hält sie fest. Katrin weint. Du lächelst mit nassen Augen. Der Fahrer steht abseits und bekreuzigt sich. Und ich denke: Wir alle haben unsere Sätze auf Zetteln und in Briefen aufgehoben, bis jemand kam, der sie abholte. Und jetzt sind sie hier, laut ausgesprochen, in der Sonne, unter Zypressen. „Gerda war hier. Und sie ist zurück.“
 
@@ -363,7 +363,7 @@
 - **Nur ich nicht.** – “나만 빼고.”
 - **Lisboa antiga.** – 리스본을 노래한 옛 곡(“옛 리스본”).
 - **Winke jetzt, Oma.** – “지금 손 흔들어요, 할머니.”
-- **Sechzig Jahre zu spät. Und doch genau richtig.** – “육십 년 늦었지만 딱 맞다.”
+- **Fünfundsechzig Jahre zu spät. Und doch genau richtig.** – “육십오 년 늦었지만 딱 맞다.”
 - **Mutter, danke.** – Dieter가 처음으로 어머니에게.
 - **Gerda war hier. Und sie ist zurück.** – “게르다가 여기 있었다. 그리고 돌아왔다.”
 
@@ -375,7 +375,7 @@
 4. **Relativsatz** – *ein Lied, das ihr der Straßenbahnfahrer damals vorgesungen hat.*
 5. **ohne dass** – *ohne dass ein Ton herauskommt.*
 6. **Imperativ** – *Winke jetzt.*
-7. **dort, wo** – *an die Stelle, wo vor sechzig Jahren der alte Mann stand.*
+7. **dort, wo** – *an die Stelle, wo vor fünfundsechzig Jahren der alte Mann stand.*
 
 ---
 
@@ -390,9 +390,9 @@
 5. Ich schlafe nie, wenn meine Familie im Anflug ist. (가족이 오는 중이면 못 잔다)
 6. Ich bin nicht aus Zucker. (난 설탕이 아니다—약하지 않다)
 7. Es ist nicht dasselbe. Aber es ist da. Und das genügt. (같진 않지만 거기 있고, 그걸로 충분)
-8. Ich habe jede Sendung gehört. Ich habe sie nummeriert. (모든 방송을 들었고 번호를 붙였다)
+8. Ich habe viele Sendungen aufgenommen. Ich habe sie nummeriert. (많은 방송을 녹음해 번호를 붙였다)
 9. Ich bin dein größter Fan. (나는 네 최고의 팬이다)
-10. Sechzig Jahre zu spät. Und doch genau richtig. (육십 년 늦었지만 딱 맞다)
+10. Fünfundsechzig Jahre zu spät. Und doch genau richtig. (육십오 년 늦었지만 딱 맞다)
 11. Está igual. Nur ich nicht. (똑같아. 나만 빼고)
 12. Gerda war hier. Und sie ist zurück. (게르다가 여기 있었고 돌아왔다)
 

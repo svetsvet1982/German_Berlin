@@ -142,9 +142,9 @@
 
 **Lena:** Mein Zug nach Leipzig fährt erst in zwei Wochen. Du wolltest also noch zwei Wochen warten. Sagst du mir wenigstens, ob du bleiben willst?
 
-**Jonas:** Ich weiß es nicht. Ich habe es nicht entschieden. Der Konzern hat nur die Verlängerung bis Oktober beschlossen. Ich habe Falk gesagt, ich brauche Bedenkzeit, aber der Termin für eine Antwort ist Ende April.
+**Jonas:** Ich weiß es nicht. Ich habe es nicht entschieden. Der Konzern hat nur die Verlängerung bis Oktober beschlossen. Ich habe Falk gesagt, ich brauche Bedenkzeit, aber der Termin für eine Antwort ist Ende März.
 
-**Lena:** Ende April. Das ist einen Monat nach meinem Termin. Du hast es also so organisiert, dass ich zuerst entscheiden muss. Und du kannst danach reagieren.
+**Lena:** Ende März. Das ist genau mein Termin. Wir müssen uns also zur selben Zeit entscheiden, und nur du hast von beiden Fristen gewusst.
 
 **Jonas:** So habe ich es nicht organisiert. Das hat der Konzern organisiert. Aber ich verstehe, dass es für dich so aussieht, und genau deshalb hätte ich es dir sofort sagen müssen. Es tut mir wirklich leid, Lena.
 
@@ -229,7 +229,7 @@
 
 **Lena:** Das klingt, als hätte er selbst gelitten. Was hast du geantwortet?
 
-**Jonas:** Ich habe gesagt, ich müsse darüber nachdenken. Er hat gesagt, bis Ende April sei Zeit. Er hat mich bis zur Tür begleitet, und dort hat er mir die Hand gegeben und gesagt: „Sagen Sie es Ihrer Freundin selbst, bevor sie es anderswo hört.“
+**Jonas:** Ich habe gesagt, ich müsse darüber nachdenken. Er hat gesagt, bis Ende März sei Zeit. Er hat mich bis zur Tür begleitet, und dort hat er mir die Hand gegeben und gesagt: „Sagen Sie es Ihrer Freundin selbst, bevor sie es anderswo hört.“
 
 **Lena:** Und du hast es nicht getan. Falk hat dich gewarnt, und du hast es trotzdem nicht getan.
 
@@ -278,7 +278,7 @@
 
 1. **ohne … zu / ohne + Akkusativ** – *ohne dir zuzuhören. / ohne Auslassungen.*
 2. **Konjunktiv II – Wunsch/Höflichkeit** – *Ich hätte Ihnen das gern schöner gesagt.*
-3. **Konjunktiv I (indirekte Rede)** – *Er hat gesagt, bis Ende April sei Zeit. Ich habe gesagt, ich müsse nachdenken.*
+3. **Konjunktiv I (indirekte Rede)** – *Er hat gesagt, bis Ende März sei Zeit. Ich habe gesagt, ich müsse nachdenken.*
 4. **als hätte** – *Das klingt, als hätte er selbst gelitten.*
 5. **nicht, dass …** – *Nicht, dass du recht hättest.* “네가 옳다는 건 아니야.”
 6. **bevor + Präteritum** – *bevor du etwas Böses sagen konntest.*
@@ -294,11 +294,11 @@
 
 **Jonas:** Sie hat gesagt: „Junger Mann, ein Mann, der seufzt, hat etwas auf dem Herzen. Setzen Sie sich, ich habe Zeit.“ Dann hat sie mir ein Stück Apfelkuchen auf den Teller gelegt und mir zugehört. Ich habe ihr alles erzählt, von der Verlängerung, vom Schweigen, von dir.
 
-**Lena:** Du hast einer Fremden alles erzählt? Aber du hast mich nicht angerufen?
+**Lena:** Du hast einer Fremden alles erzählt? Auch Dinge, die ich noch nicht weiß?
 
-**Jonas:** Ich habe dich angerufen. Nur du hast nicht abgenommen, und ich hatte gesagt, dass ich nicht störe. Darum habe ich eine Nachricht geschrieben, und danach saß ich da und habe auf eine Antwort gewartet, bis Frau Brüggemann klopfte.
+**Jonas:** Nein. Was passiert ist, habe ich dir gestern am Telefon erzählt. Ihr habe ich nur erzählt, wie es mir damit geht, weil sie mit ihrem Kuchen vor mir saß und einfach gewartet hat.
 
-**Lena:** Ich hatte das Telefon in der Küche liegen. Ich habe es erst um neun gesehen. Und dann habe ich dir geantwortet. Aber jetzt erzähl: Was hat sie dir geraten?
+**Lena:** Das kannst du mir auch erzählen, jederzeit. Aber jetzt erzähl: Was hat sie dir geraten?
 
 **Jonas:** Sie hat gesagt: „Mein Heinz hat vierzig Jahre lang Bier serviert und kein einziges Mal gesagt: Ich bin müde. Und wissen Sie, was passiert ist? Er ist müde gestorben, und ich habe es erst im Krankenhaus gemerkt. Sagen Sie Ihrer Freundin immer, was in Ihnen ist.“
 

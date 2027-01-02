@@ -17,7 +17,7 @@
 
 **Jonas:** Dein Vater züchtet Dahlien? Und ich bringe ihm Dahlien? Das ist, als würde ich Eulen nach Athen tragen.
 
-**Lena:** Ich weiß. Ich habe gedacht, du merkst es von selbst.
+**Lena:** Ich weiß. Ich habe gedacht, du schaffst das trotzdem.
 
 **Jonas:** Danke für die moralische Unterstützung. Wie heißt dein Vater eigentlich? Ich will wenigstens seinen Namen richtig aussprechen.
 
@@ -79,7 +79,7 @@
 
 - **Noch kannst du umkehren.** – “아직 돌아갈 수 있어.”
 - **Eulen nach Athen tragen** – “불필요한 일을 하다.” (이미 넘치는 곳에 더 가져가는 헛수고)
-- **Ich habe gedacht, du merkst es von selbst.** – “알아챌 줄 알았어요.”
+- **Ich habe gedacht, du schaffst das trotzdem.** – “그래도 해낼 줄 알았어요.”
 - **Das gibt Pluspunkte.** – “점수 땄네요.”
 - **Das ist neu.** – “처음 듣는 얘기네요.”
 - **Pass auf, was du sagst.** – “말 조심해.”
@@ -88,7 +88,7 @@
 **문법 포인트**
 
 1. **als würde + Infinitiv** – *„Das ist, als würde ich Eulen nach Athen tragen.“* (비현실 비교)
-2. **dass 없는 종속절** – *„Ich habe gedacht, du merkst es von selbst.“* 구어에서 *dass* 생략 + 주문장 어순.
+2. **dass 없는 종속절** – *„Ich habe gedacht, du schaffst das trotzdem.“* 구어에서 *dass* 생략 + 주문장 어순.
 3. **nennen vs. sagen zu** – *Mama nennt ihn Hans.* / *Alle sagen Hajü zu ihm.* 
 4. **Relativsatz: der … sagt** – *ein Blumenhändler, der „familientauglich“ sagt.*
 5. **Dativ + Reflexiv: sich etwas merken** – *Ich habe es mir gemerkt.*

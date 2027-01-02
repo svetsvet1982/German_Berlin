@@ -290,7 +290,7 @@
 
 **Jonas:** Sieben Uhr fünfzehn, BER, Terminal eins. Die Schlange vor dem Check-in ist lang, aber wir schaffen es noch. Hajü steht hinter der Absperrung, mit der Gießkanne in der einen und einer Papiertüte in der anderen Hand. Er hat uns zum Bahnhof begleitet, dann zum Flughafen. Er wollte uns nicht loslassen.
 
-**Lena:** Ich gebe das Gepäck auf. Mein Koffer, dein Koffer, ein Rucksack, eine Dahlie im Handgepäck. Die Frau am Schalter fragt, was in dem Topf ist. Ich sage: „Eine Dahlie.“ Sie sagt: „Ist das erlaubt?“ Ich sage: „Wenn sie schwarz ist, ja.“ Sie lacht und stempelt etwas ab.
+**Lena:** Ich gebe das Gepäck auf. Mein Koffer, dein Koffer, ein Rucksack, eine Dahlie im Handgepäck. Kalle ist nicht dabei: Er bleibt bei Mama und Papa im Wedding, weil der Flug zu viel für ihn wäre. Die Frau am Schalter fragt, was in dem Topf ist. Ich sage: „Eine Dahlie.“ Sie sagt: „Ist das erlaubt?“ Ich sage: „Wenn sie schwarz ist, ja.“ Sie lacht und stempelt etwas ab.
 
 **Jonas:** Wir gehen zur Sicherheitskontrolle. Dort muss Hajü sich verabschieden. Er umarmt dich zuerst, dann mich. Er sagt zu mir etwas, das ich ihm nie zugetraut hätte: „Ich habe jetzt drei Kinder.“ Ich kann nicht antworten. Ich nicke nur.
 
@@ -439,4 +439,4 @@
 Konjunktiv I(간접화법) → Konjunktiv II 과거(*hätte … sollen*) → *als ob / als hätte / als wäre* → *indem / ohne dass / damit* → Zustandspassiv·Passiv + Modalverb → Relativsatz(전치사·2격) → *weder … noch / nicht … sondern*.
 
 **다음 4부 예고 (4부 1화)**
-5월 3일 정오, 리스본. 알파마의 두 개의 방, 하나의 문. Jonas는 «Nachtschicht Lissabon»을 준비하고, Lena는 «Sol & Mar»에서 첫 출근을 한다. 그러나 두 사람이 아직 알지 못하는 것이 있다. 베를린에서 도착한 Dahlie 화분의 흙 속에는 한 장의 쪽지가 숨겨져 있다. 4부, «Komm wieder» 편이 시작된다.
+5월 3일 정오, 리스본. 알파마의 두 개의 방, 하나의 문. Jonas는 «Nachtschicht Lissabon»을 준비하고, Lena는 «Sol & Mar» 일을 시작할 준비를 한다. 그러나 두 사람이 아직 알지 못하는 것이 있다. 베를린에서 도착한 Dahlie 화분의 흙 속에는 한 장의 쪽지가 숨겨져 있다. 4부 «Bom dia, Alfama»에서 이야기가 이어진다.

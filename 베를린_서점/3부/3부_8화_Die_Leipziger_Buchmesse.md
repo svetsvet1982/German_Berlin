@@ -146,7 +146,7 @@
 
 **Lena:** Er hat das gesagt? Tim ist normalerweise nicht so freundlich. Du musst eine gute Karte gespielt haben.
 
-**Jonas:** Es war keine Karte. Es war nur die Wahrheit. Und dann hat er mir gesagt, dass er das Kind nach deinem Fuchs benannt hätte, wenn es ein Mädchen geworden wäre. „Füchsin“ als zweiter Vorname.
+**Jonas:** Es war keine Karte. Es war nur die Wahrheit. Und dann hat er mir gesagt, dass er das Kind nach deinem allerersten Fuchs, dem vom Sofa, benannt hätte, wenn es ein Mädchen geworden wäre. „Füchsin“ als zweiter Vorname.
 
 **Lena:** Haha! Das wusste ich nicht. Typisch Tim. Komm, die ersten Kinder stehen schon an. Hilf mir, die Stifte zu sortieren. Und lächle, auch mit Brezelkrümeln im Bart.
 

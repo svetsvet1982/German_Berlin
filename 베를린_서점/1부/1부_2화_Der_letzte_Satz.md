@@ -37,7 +37,7 @@
 
 **Lena:** Unbedingt. Aber bitte mit der Radiostimme!
 
-**Jonas:** Das ist keine Stimme, das ist ein Beruf. Also gut, ich räuspere mich kurz. Der Mann steht vor dem Tor des Gefängnisses in Tegel. Vier Jahre war er drin. Jetzt ist er frei und weiß nicht, wohin.
+**Jonas:** Das ist keine Stimme, das ist ein Beruf. Also gut, ich räuspere mich kurz. Sinngemäß beginnt es so: Der Mann steht vor dem Tor des Gefängnisses in Tegel. Vier Jahre war er drin. Jetzt ist er frei und weiß nicht, wohin.
 
 **Lena:** Gänsehaut. Bei dir klingt sogar ein Gefängnistor gemütlich.
 
@@ -71,7 +71,6 @@
 | legendär | 전설적인, 명성이 자자한 | |
 | der Mohn | 양귀비씨 | *Mohnkuchen* 베를린 카페 단골 메뉴 |
 | das Gewohnheitstier | 습관의 동물 (틀에 박힌 사람) | 관용적 비유 (B2) |
-| die Theke, -n | 카운터, 바 | |
 | sich räuspern | 헛기침하다 | 말을 시작하기 전 |
 | das Gefängnis, -se | 감옥 | *Tegel*은 베를린의 유명한 교도소 |
 | die Gänsehaut | 소름 | *Ich habe Gänsehaut.* |
@@ -81,7 +80,6 @@
 
 **주요 표현**
 
-- **Was darf es sein?** – “무엇으로 드릴까요?” (주문 받을 때)
 - **Ich sage dir Bescheid.** – “내가 알려 줄게.” *Bescheid sagen / geben* = 통보하다 (B1).
 - **ab sofort** – “지금부터 바로.”
 - **ein Gewohnheitstier sein** – “습관에 갇혀 사는 사람이다.”
@@ -330,7 +328,7 @@
 
 **Lena:** Dann muss ich mir die Sendung heute Nacht wirklich anhören. Wann beginnst du?
 
-**Jonas:** Um zehn. Ich muss um halb neun im Sender sein, also bald los. Schau mal aus dem Fenster, es hat aufgehört zu regnen.
+**Jonas:** Um zehn. Ich bin meistens um halb neun im Sender, also bald los. Schau mal aus dem Fenster, es hat aufgehört zu regnen.
 
 **Lena:** Tatsächlich! Und die Sonne kommt sogar ein bisschen durch die Wolken. Typisch Berlin.
 

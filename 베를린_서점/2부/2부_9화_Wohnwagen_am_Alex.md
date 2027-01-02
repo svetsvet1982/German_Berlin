@@ -229,7 +229,7 @@
 
 **Lena:** Moment, mein Handy: Mama. „Wir kommen alle. Papa auch. Er bringt seine Schwarze Königin zum Alex mit.“ Er bringt die Dahlien mit? Im Winter?
 
-**Jonas:** Dahlien im Dezember? Er hat sie überwintert, in Töpfen im Keller. Er sagt, er will sie unter der Weltzeituhr aufstellen.
+**Jonas:** Dahlien im Dezember? Er hat die Knollen in Töpfen im Keller überwintert. Er sagt, er will die Töpfe gut eingepackt unter die Weltzeituhr stellen, auch ohne Blüten.
 
 **Lena:** Das ist so typisch. Papa spricht nicht, aber er stellt Blumen auf.
 
@@ -301,7 +301,7 @@
 
 **Jonas:** Und dort, an der Weltzeituhr: Herr Wegener mit seinen Kornblumen. Er hat sie in einen Eimer gestellt. Er sieht aus wie ein Blumenhändler.
 
-**Lena:** Mein Vater steht neben ihm! Papa hat die Dahlien auf einem Bollerwagen mitgebracht. Er schiebt sie wie einen Kinderwagen.
+**Lena:** Mein Vater steht neben ihm! Papa hat die Töpfe mit den Dahlienknollen auf einem Bollerwagen mitgebracht, in Decken gewickelt. Er schiebt ihn wie einen Kinderwagen.
 
 **Jonas:** Deine Mutter hat ein Plakat gemalt: „Hajü und Renate Vogt grüßen den Sender.“ Sie hält es hoch. Du wirst rot.
 

@@ -25,7 +25,7 @@
 
 **Jonas:** Ich stehe daneben und werde von Frau Kowalski umarmt, mit einem Parfüm, das nach Rosen riecht. Ich erschrecke sofort, weil du ja gegen Rosen allergisch bist und ich immer aufpasse. Frau Kowalski lacht und sagt: „Das ist Maiglöckchen, Herr Brandt. Rosen würde ich nie wagen.“
 
-**Lena:** Herr Wegener nimmt den Hut ab und sagt feierlich: „Frau Vogt, Herr Brandt. Der Zettelkasten Berlin e. V. heißt Sie willkommen. Der Verein hat in Ihrer Abwesenheit siebenhundertzwölf Mitglieder gewonnen.“ Ich bleibe stehen. Siebenhundertzwölf? Mira nickt: „Seit eurer Livestream-Nacht in Lissabon. Es sind täglich dreißig mehr.“
+**Lena:** Herr Wegener nimmt den Hut ab und sagt feierlich: „Frau Vogt, Herr Brandt. Der Zettelkasten Berlin e. V. heißt Sie willkommen. Der Verein hat in Ihrer Abwesenheit siebenhundertzwölf Mitglieder gewonnen.“ Ich bleibe stehen. Siebenhundertzwölf? Mira nickt: „Seit eurer ersten Sendung aus Lissabon. Es sind im Schnitt siebzehn neue pro Tag.“
 
 **Jonas:** Das ist schwer zu fassen. Als wir den Verein gegründet haben, waren wir neun Menschen. Jetzt sind es siebenhundert. Claudia reicht uns die Thermoskanne und sagt: „Trinkt erst einmal Kaffee. Danach erzählen wir alles.“ Wir sitzen auf einer Bank in der Ankunftshalle und trinken aus Pappbechern. Es fühlt sich an wie ein Picknick.
 

@@ -17,7 +17,7 @@
 
 **Jonas:** Nein, bleib. Ich möchte, dass du dabei bist. Wenn ich es allein lese, grüble ich stundenlang, und wenn ich es vorlese, muss ich jedes Wort aussprechen. Das ist ehrlicher. Ich fange an. Die Schrift ist schräg, in blauer Tinte, wie immer bei ihr. Ich lese: „Mein lieber Junge.“
 
-**Lena:** Du hältst inne und räusperst dich. Ich lege meine Hand auf deine, auf den Tisch. Du liest weiter, und deine Stimme ist ruhig: „Ich war auch einmal in Lissabon. Es war im Mai 1962. Ich war achtundzwanzig, und ich habe es nie jemandem erzählt, nicht einmal deinem Großvater.“
+**Lena:** Du hältst inne und räusperst dich. Ich lege meine Hand auf deine, auf den Tisch. Du liest weiter, und deine Stimme ist ruhig: „Ich war auch einmal in Lissabon. Es war im Mai 1962. Ich war siebenundzwanzig, und ich habe es nie jemandem erzählt, nicht einmal deinem Großvater.“
 
 **Jonas:** „Ich war damals Stewardess auf dem Frachter Fichtelberg, einem Schiff der Deutschen Seereederei. Wir fuhren von Rostock nach Lissabon, mit Maschinenteilen im Bauch und mit dreiundzwanzig Männern an Bord. Ich war die einzige Frau. Ich habe gekocht, gewaschen und geschwiegen. Das konnte ich gut.“
 
@@ -29,7 +29,7 @@
 
 **Jonas:** „Ich bin bis zur Endstation gefahren. Ich habe nicht gewusst, wohin. Es war der Friedhof Prazeres. Dort habe ich einen alten Mann getroffen, der Blumen verkaufte. Er hat mir eine rote Nelke geschenkt, ohne ein Wort. Ich habe sie in mein Tagebuch gelegt. Sie liegt dort noch heute.“
 
-**Lena:** Ich sehe es vor mir: eine junge Frau in einem dunklen Rock, mit einem Schiffsausweis in der Tasche, die zum ersten Mal in ihrem Leben eine rote Nelke geschenkt bekommt, einfach so. Das ist ein Gedicht. Und sie hat sechzig Jahre lang kein Wort darüber verloren. Warum?
+**Lena:** Ich sehe es vor mir: eine junge Frau in einem dunklen Rock, mit einem Schiffsausweis in der Tasche, die zum ersten Mal in ihrem Leben eine rote Nelke geschenkt bekommt, einfach so. Das ist ein Gedicht. Und sie hat fünfundsechzig Jahre lang kein Wort darüber verloren. Warum?
 
 **Jonas:** Das beantwortet sie auf der nächsten Seite: „Ich habe es nie erzählt, weil ich es nicht durfte. Wer in der DDR einen Kontakt zum Westen hatte, musste ihn melden. Ich habe nichts gemeldet. Ich habe die Nelke versteckt. Ich habe gelernt, dass man vieles besser nicht sagt, damit es nicht gegen einen verwendet wird.“
 
@@ -45,7 +45,7 @@
 
 **Jonas:** „Ich bitte dich um etwas, mein Junge. Fahre mit der Linie 28 bis zur Endstation. Gehe zum Friedhof Prazeres. Lege dort, wo der alte Mann stand, eine rote Nelke nieder. Und sage laut: Gerda war hier. Das ist alles. Ich wollte es immer sagen, aber ich habe es nie gewagt.“
 
-**Lena:** „Gerda war hier.“ Drei Wörter, wie bei meinem Zettel „Ich komme mit“. Es geht nicht um den Friedhof, nicht um den Mann, nicht um die Nelke. Es geht darum, dass jemand ausspricht, was sie sechzig Jahre lang verschwiegen hat. Und dass du es für sie tust.
+**Lena:** „Gerda war hier.“ Drei Wörter, wie bei meinem Zettel „Ich komme mit“. Es geht nicht um den Friedhof, nicht um den Mann, nicht um die Nelke. Es geht darum, dass jemand ausspricht, was sie fünfundsechzig Jahre lang verschwiegen hat. Und dass du es für sie tust.
 
 **Jonas:** Ich lese den Schluss: „Dein Vater darf es erfahren, wenn du es für richtig hältst. Ich habe Angst vor seiner Antwort. Aber ich bin zweiundneunzig, und die Angst wird mit jedem Jahr billiger. Deine Oma Gerda. P.S. Nimm die Lena mit. Ich habe sie im Radio gehört. Sie hat eine gute Stimme.“
 
@@ -142,7 +142,7 @@
 
 **Lena:** Gleich links neben dem Eingang ist eine kleine Mauer, an der Blumenhändler ihre Stände aufgebaut haben. Eine Frau sitzt auf einem Klappstuhl und verkauft Nelken in Eimern. Ich sage: „Hier muss es gewesen sein.“ Du nickst. Du gehst langsam hin, die Nelke in der Hand, und bleibst stehen.
 
-**Jonas:** Ich stelle mich an die Stelle, wo vor sechzig Jahren der alte Mann stand. Er ist natürlich nicht mehr da, auch seine Enkel nicht, nur eine Frau mit Sonnenhut, die mich fragend ansieht. Ich sage nichts. Ich lege die rote Nelke auf die Mauer, sorgfältig, mit dem Kopf zur Sonne.
+**Jonas:** Ich stelle mich an die Stelle, wo vor fünfundsechzig Jahren der alte Mann stand. Er ist natürlich nicht mehr da, auch seine Enkel nicht, nur eine Frau mit Sonnenhut, die mich fragend ansieht. Ich sage nichts. Ich lege die rote Nelke auf die Mauer, sorgfältig, mit dem Kopf zur Sonne.
 
 **Lena:** Ich trete einen Schritt zurück, um dir Platz zu lassen. Du atmest tief und flüsterst: „Gerda war hier.“ Dann, etwas lauter, mit fester Stimme: „Gerda war hier. Im Mai 1962. Sie hat eine Nelke bekommen und sie nie vergessen.“ Die Frau auf dem Klappstuhl schaut herüber und nickt, als verstünde sie jedes Wort.
 
@@ -188,7 +188,7 @@
 3. **Relativsatz mit wo** – *eine Stelle, wo der alte Mann stand.*
 4. **Partizip I als Attribut** – *fragend ansehen, mit klingelnder Glocke.*
 5. **Modalverb im Konjunktiv II** – *Man könnte die Wäsche berühren.*
-6. **Zeit: vor sechzig Jahren** – 전치사 vor + 3격.
+6. **Zeit: vor fünfundsechzig Jahren** – 전치사 vor + 3격.
 7. **zum Schluss** – 문두 시간 표현.
 
 ---
@@ -203,7 +203,7 @@
 
 **Jonas:** Ich sage: „Oma, wir waren heute da. In der Linie 28. Auf dem Friedhof. Ich habe die Nelke hingelegt und es laut gesagt.“ Sie schweigt. Ich sehe, wie sich ihre Lippen bewegen, ohne dass ein Ton herauskommt. Dann sagt sie, leise: „Du hast es gesagt?“ Ich sage: „Ja, Oma. Gerda war hier.“
 
-**Lena:** Ich sehe, wie sie die Augen schließt. Eine Träne läuft über die Wange, in eine tiefe Falte, und folgt dem Weg wie ein Fluss in seinem alten Bett. Sie öffnet die Augen und sagt etwas, das du wiederholst: „Sechzig Jahre habe ich darauf gewartet, dass es jemand sagt. Und jetzt höre ich es von dir.“
+**Lena:** Ich sehe, wie sie die Augen schließt. Eine Träne läuft über die Wange, in eine tiefe Falte, und folgt dem Weg wie ein Fluss in seinem alten Bett. Sie öffnet die Augen und sagt etwas, das du wiederholst: „Fünfundsechzig Jahre habe ich darauf gewartet, dass es jemand sagt. Und jetzt höre ich es von dir.“
 
 **Jonas:** Ich sehe es auch. Auf dem Bildschirm sind ihre Hände ineinandergelegt, die alten Finger, die nie Schmuck getragen haben außer einem schmalen Goldreif am Ringfinger. Sie dreht ihn, wie sie es immer tut, wenn sie nervös ist. Ich frage mich, wie oft sie in diesen Jahren allein an diesem Ring gedreht hat.
 
@@ -215,13 +215,13 @@
 
 **Jonas:** „Dann frage ich dich jetzt, Oma: Wie war es? Was hast du gefühlt, als du in der Bahn saßt?“ Sie lächelt, und ihr Gesicht verändert sich: Es wird jünger, weicher. Sie sagt: „Ich habe mich zum ersten Mal wie ein Mensch gefühlt, der selbst entscheiden darf, wohin er fährt.“
 
-**Lena:** Das ist der schönste Satz, den ich je gehört habe. Aus dem Mund einer Zweiundneunzigjährigen, über ein Erlebnis von vor sechzig Jahren. Ich denke an meinen Vater, an seinen Brief, an die Frage nach dem Gehen und Bleiben. Wie viele Menschen haben solche Geschichten im Schrank, hinter Wäsche und Fotos!
+**Lena:** Das ist der schönste Satz, den ich je gehört habe. Aus dem Mund einer Zweiundneunzigjährigen, über ein Erlebnis von vor fünfundsechzig Jahren. Ich denke an meinen Vater, an seinen Brief, an die Frage nach dem Gehen und Bleiben. Wie viele Menschen haben solche Geschichten im Schrank, hinter Wäsche und Fotos!
 
 **Jonas:** Oma Gerda erzählt weiter: Wie sie zwischen den Männern auf dem Schiff gesessen hat, mit einem Päckchen Zigaretten, die sie nicht rauchte, nur um beschäftigt zu wirken. Wie sie in Lissabon zum ersten Mal Orangen vom Baum pflückte. Wie ein junger Mann ihr auf der Straße etwas zurief, das sie nicht verstand.
 
-**Lena:** Ein junger Mann? Ich spitze die Ohren. Auch Oma Gerda bemerkt es und lächelt verlegen. Sie sagt: „Ja, ein junger Mann. Er war Straßenbahnfahrer, mit schwarzem Haar und einem Lachen wie ein Sonnenstrahl. Er hat mir am dritten Tag eine Fahrkarte in die Hand gedrückt und gesagt: Para si. Für Sie.“
+**Lena:** Ein junger Mann? Ich spitze die Ohren. Auch Oma Gerda bemerkt es und lächelt verlegen. Sie sagt: „Ja, ein junger Mann. Er war Straßenbahnfahrer, mit schwarzem Haar und einem Lachen wie ein Sonnenstrahl. Er hat mir noch am selben Tag eine Fahrkarte in die Hand gedrückt und gesagt: Para si. Für Sie.“
 
-**Jonas:** Die Fahrkarte! Die ist es also. Ich halte sie vor die Kamera. Sie sagt: „Ja, genau die. Er hat sie nicht verkauft, er hat sie verschenkt. Ich habe nie erfahren, wie er hieß. Er ist mir drei Tage lang mit seinem Wagen hinterhergefahren, wie eine Schildkröte hinter einem Hasen.“
+**Jonas:** Die Fahrkarte! Die ist es also. Ich halte sie vor die Kamera. Sie sagt: „Ja, genau die. Er hat sie nicht verkauft, er hat sie verschenkt. Ich habe nie erfahren, wie er hieß. Danach ist er unserer Gruppe noch zwei Tage lang mit seinem Wagen hinterhergefahren, wie eine Schildkröte hinter einem Hasen.“
 
 **Lena:** Ich lache laut auf, kann nicht anders. Oma Gerda auch, ein helles, jungmädchenhaftes Lachen, das nicht zu dem Gesicht passt und doch zu ihr. Sie sagt: „Ich habe mich verliebt, Kindchen. Nicht in ihn, sondern in die Fahrt. Er war nur der Mann, der sie mir geschenkt hat.“
 
@@ -233,7 +233,7 @@
 
 **Lena:** Ich sehe, dass du den Atem anhältst. Ich lege meine Hand auf dein Knie. Oma Gerda fährt fort: „Ich habe es nie bereut. Ich habe deinen Opa getroffen, euren Vater bekommen, euch alle. Es war ein gutes Leben. Aber manchmal, an stillen Abenden, sehe ich die gelbe Bahn und frage mich, wer ich in Lissabon geworden wäre.“
 
-**Jonas:** „Wer ich geworden wäre.“ Das ist die Frage, die jeder von uns manchmal stellt. Ich sehe dich an und weiß, dass du dasselbe denkst: Wir stehen beide an der Weggabelung, an der Oma Gerda vor sechzig Jahren stand. Nur dass wir gemeinsam weitergehen können, während sie allein gehen musste.
+**Jonas:** „Wer ich geworden wäre.“ Das ist die Frage, die jeder von uns manchmal stellt. Ich sehe dich an und weiß, dass du dasselbe denkst: Wir stehen beide an der Weggabelung, an der Oma Gerda vor fünfundsechzig Jahren stand. Nur dass wir gemeinsam weitergehen können, während sie allein gehen musste.
 
 **Lena:** Ich sage zu ihr: „Frau Brandt, wir wollten Ihnen danken. Dafür, dass Sie den Brief geschrieben haben.“ Sie winkt ab. Sie sagt: „Nenn mich Gerda, Kind. Und dank nicht mir. Dank dem Radio. Ohne die Nachtschicht hätte ich mich nie getraut.“ Ich sage: „Dann danken wir der Nachtschicht.“
 

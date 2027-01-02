@@ -103,7 +103,7 @@
 
 **Jonas:** Ich spüre, wie du kurz innehältst, bevor du das zweite Blatt öffnest. Auf dem Balkon wird es warm. Dona Amélia singt irgendwo im Haus bei der Hausarbeit, leise und schief, und der Duft von Knoblauch zieht durch die Tür. Es ist ein Morgen, an dem man jemandem etwas Schweres vorliest und gleichzeitig Suppe riecht.
 
-**Lena:** Ich lese weiter: „Ich bin zurückgekehrt, weil ich deine Mutter vermisst habe, obwohl ich sie damals noch gar nicht kannte. Ich habe sie an einem Winterabend 1985 an der Bushaltestelle getroffen, im Schneeregen. Sie trug einen gelben Schirm. Ich ahnte nicht, dass sie in meinem Leben so viel Platz einnehmen würde.“
+**Lena:** Ich lese weiter: „Ich bin mit dem Bus zurückgefahren, weil ich deine Mutter vermisst habe, obwohl ich sie damals noch gar nicht kannte. Ich habe sie an einem Winterabend 1985 an der Bushaltestelle getroffen, im Schneeregen. Sie trug einen gelben Schirm. Ich ahnte nicht, dass sie in meinem Leben so viel Platz einnehmen würde.“
 
 **Jonas:** Ein gelber Schirm. Das klingt nach einer Familie, in der Schirme immer eine Rolle gespielt haben. Ich muss lachen, obwohl mir zum Weinen ist. Du siehst mich an, und ich sage: „Entschuldige. Es ist nur, weil wir die Schirm-Regel nicht erfunden haben, sondern geerbt.“
 

@@ -19,7 +19,7 @@
 
 **Jonas:** Der Mann, der sie schrieb, hatte keine Arbeit. Er konnte sich fünf Pfennig Porto nicht leisten. Das haben wir erst an Heiligabend erfahren.
 
-**Lena:** Wir lesen in den nächsten zwölf Stunden alle zwölf Karten. Eine pro Stunde. Und dazwischen hören wir euch zu. Das Telefon ist offen. Die Nummer steht auf dem Plakat, mit Kreide.
+**Lena:** Wir lesen in den nächsten zwölf Stunden alle zwölf Karten. Ungefähr eine pro Stunde. Und dazwischen hören wir euch zu. Das Telefon ist offen. Die Nummer steht auf dem Plakat, mit Kreide.
 
 **Jonas:** Und das Telefon klingelt schon. Leitung eins. Guten Abend, wer ist da? Eine Frau mit sehr leiser Stimme. Sie sagt: „Ich heiße Ingrid, ich bin dreiundachtzig, und ich rufe aus Marzahn an.“
 

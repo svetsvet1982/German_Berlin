@@ -334,7 +334,7 @@
 
 **Jonas:** Hajü nimmt den Stift und schreibt, mit eckigen Buchstaben, seinen Namen: „H.-J. Vogt.“ Renate schreibt „Renate Vogt“, in runder Schrift. Wir sehen zu, wie die vier Unterschriften nebeneinander stehen, schwarz auf gelb. Ich weiß nicht, ob es rechtlich gültig ist. Aber es ist verbindlich, und das ist mehr.
 
-**Lena:** Ich falte den Zettel und stecke ihn in mein Notizbuch, zwischen den Bierdeckel und den Antrag vom Alex. Draußen ist der Himmel jetzt dunkelrosa, die ersten Sterne tauchen auf. Papa nimmt sein Glas und sagt: „Auf die Schleife.“ Wir stoßen an, vier Gläser, ein heller Klang. Und es fühlt sich an wie ein Anfang.
+**Lena:** Ich falte den Zettel und stecke ihn in mein Notizbuch, zwischen einen Bierdeckel und den Antrag vom Alex. Draußen ist der Himmel jetzt dunkelrosa, die ersten Sterne tauchen auf. Papa nimmt sein Glas und sagt: „Auf die Schleife.“ Wir stoßen an, vier Gläser, ein heller Klang. Und es fühlt sich an wie ein Anfang.
 
 **Jonas:** Ich stoße mit euch an und sage nichts. Ich denke an Falk, an die Antwort, an den Brief, den ich morgen früh schreiben werde, bei Tageslicht und mit vollem Magen. Und ich spüre, dass ich ihn nicht mehr fürchte. Denn dieser Zettel in deinem Notizbuch ist stärker als jeder Vertrag.
 

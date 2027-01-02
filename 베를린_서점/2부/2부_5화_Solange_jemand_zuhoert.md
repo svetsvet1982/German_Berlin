@@ -296,7 +296,7 @@
 
 **Jonas:** Sonntag, vierzehn Uhr. Pankow. Das Haus meiner Eltern. Das mit dem Gartentor, das quietscht.
 
-**Lena:** Ich habe Dahlien dabei, aber diesmal keine Rosen. Und einen Mohnkuchen von Frau Kowalski.
+**Lena:** Ich habe Dahlien dabei, aber keine Rosen. Und einen Mohnkuchen von Frau Kowalski.
 
 **Jonas:** Meine Mutter, Brigitte, wartet schon an der Tür. Sie hat die Schürze noch an. Das heißt, sie ist nervös.
 

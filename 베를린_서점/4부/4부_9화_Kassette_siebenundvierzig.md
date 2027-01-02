@@ -31,15 +31,15 @@
 
 **Lena:** Am Ende der Aufnahme sagt dein junges Ich: „Und das war die Nachtschicht. Gute Nacht, Berlin. Sagen Sie es dem Zettel.“ Es ist die allererste Version deines Slogans. Neun Jahre später hat Selin ihn als Hashtag aufgegriffen. Dieter drückt auf „Stop“, und es ist still. Wir sitzen da, wie in einer Kirche nach dem Amen.
 
-**Jonas:** Niemand spricht. Dann sagt Oma Gerda, leise: „Das war schön, Jonas.“ Ich schlucke. Sie fährt fort: „Du klangst wie dein Großvater, als er jung war. Er hat auch immer zu schnell geredet, wenn er nervös war. Aber er hatte die gleichen warmen Augen, die man sogar am Telefon hört.“
+**Jonas:** Niemand spricht. Dann sagt Oma Gerda, leise: „Das war schön, Jonas.“ Ich schlucke. Sie fährt fort: „Du klangst wie dein Großvater, als er jung war. Er hat auch immer zu schnell geredet, wenn er nervös war. Aber er hatte eine warme Stimme, die man sogar durchs Telefon spürte.“
 
 **Lena:** Dieter schaltet den Rekorder aus, wickelt die Kassette in ein Taschentuch und legt sie in Jonas’ Hand. Er sagt: „Die gehört dir.“ Jonas starrt auf die Kassette, dann auf seinen Vater. Er sagt: „Aber das ist deine. Du hast sie aufgenommen.“ Dieter sagt: „Ich habe sie für dich aufgenommen. Das war immer der Plan.“
 
-**Jonas:** Ich verstehe es nicht gleich. Mein Vater erklärt es, stockend, mit langen Pausen: Er habe jede Sendung auf Kassette aufgenommen, in der Hoffnung, sie mir eines Tages zu schenken. Er habe nicht gewusst, wann dieser Tag kommt. Er habe auf einen Moment gewartet, der würdig sei. Und heute, in Lissabon, sei dieser Moment gekommen.
+**Jonas:** Ich verstehe es nicht gleich. Mein Vater erklärt es, stockend, mit langen Pausen: Er habe Sendung um Sendung auf Kassette aufgenommen, in der Hoffnung, sie mir eines Tages zu schenken. Er habe nicht gewusst, wann dieser Tag kommt. Er habe auf einen Moment gewartet, der würdig sei. Und heute, in Lissabon, sei dieser Moment gekommen.
 
-**Lena:** Ich sehe, dass Jonas die Kassette in beiden Händen hält, als sei sie ein Vogel mit gebrochenem Flügel. Er sagt: „Und die anderen einhundertzweiundzwanzig?“ Dieter sagt: „Die schicke ich dir. Die ganze Kiste. Per Post. Oder besser: Ich bringe sie dir persönlich, im September. Nach Wien.“ Es wird still.
+**Lena:** Ich sehe, dass Jonas die Kassette in beiden Händen hält, als sei sie ein Vogel mit gebrochenem Flügel. Er sagt: „Und die anderen einhundertzweiundzwanzig?“ Dieter sagt: „Die schicke ich dir. Die ganze Kiste. Per Post? Nein, ich bringe sie dir persönlich, noch in diesem Sommer. Und im September komme ich nach Wien.“ Es wird still.
 
-**Jonas:** Nach Wien? Ich bin sprachlos. Mein Vater, der in vierzig Jahren dreimal Urlaub gemacht hat, will im September nach Wien kommen, mit einer Kiste voller Kassetten? Ich blicke zu Katrin, die grinst. Sie hat es gewusst. Sie sagt: „Er hat mich gebeten, die Tickets zu buchen, vorgestern. Er hat sich schon gefreut.“
+**Jonas:** Nach Wien? Ich bin sprachlos. Mein Vater, der in vierzig Jahren dreimal Urlaub gemacht hat, will mir eine Kiste voller Kassetten bringen und im September auch noch nach Wien kommen? Ich blicke zu Katrin, die grinst. Sie hat es gewusst. Sie sagt: „Er hat mich gebeten, die Tickets zu buchen, vorgestern. Er hat sich schon gefreut.“
 
 **Lena:** Ich muss lachen, ich kann nicht anders. Dieter Brandt, der Mann, der nichts sagt, hat in zwei Tagen eine Reise nach Lissabon gemacht, einen Besuch in Wien geplant und eine Liebeserklärung per Kassette abgegeben. Ich sage: „Dieter, du bist ein Romantiker.“ Er wird rot und sagt: „Ach was.“ Genau wie Papa.
 
@@ -90,7 +90,7 @@
 
 **문법 포인트**
 
-1. **Konjunktiv I (indirekte Rede)** – *Er habe jede Sendung auf Kassette aufgenommen. / Er habe nicht gewusst, wann dieser Tag kommt.*
+1. **Konjunktiv I (indirekte Rede)** – *Er habe Sendung um Sendung auf Kassette aufgenommen. / Er habe nicht gewusst, wann dieser Tag kommt.*
 2. **als sei sie ein Vogel** – 비교 접속법 I.
 3. **Perfekt für Hintergrund** – *Er hat die Aufnahme dutzendfach gehört.*
 4. **damit … nicht** – *damit der Hund nicht bellt.*
@@ -219,7 +219,7 @@
 
 **Jonas:** Ich verstehe nur einzelne Wörter: „saudade“, „mar“, „esperar“. Aber ich verstehe, was sie sagt. Jeder im Saal versteht es. Die Frau am Nebentisch hat die Hand auf ihr Herz gelegt. Ein Mann am Tresen starrt auf sein Glas. Selbst der Kellner steht still und hält ein Tablett, das er vergessen hat.
 
-**Lena:** Gerda neben mir ist aufgestanden, ohne dass jemand es bemerkt hat, mit zittrigen Armen, sich am Tisch festhaltend. Sie steht aufrecht, den Kopf hoch. Tränen laufen ihr über das Gesicht. Sie singt nicht, aber ihre Lippen bewegen sich im Takt. Sie kennt den Text. Sie hat ihn vor sechzig Jahren gehört.
+**Lena:** Gerda neben mir ist aufgestanden, ohne dass jemand es bemerkt hat, mit zittrigen Armen, sich am Tisch festhaltend. Sie steht aufrecht, den Kopf hoch. Tränen laufen ihr über das Gesicht. Sie singt nicht, aber ihre Lippen bewegen sich im Takt. Sie kennt den Text. Sie hat ihn vor fünfundsechzig Jahren gehört.
 
 **Jonas:** Dieter hat den Arm um Katrin gelegt, die haltlos weint. Ich sehe, dass er selbst die Zähne zusammenbeißt. Dann, mitten in der zweiten Strophe, legt er den Kopf in die Hände. Seine Schultern beben. Ich stehe auf, gehe um den Tisch und lege ihm die Hand auf die Schulter. Er greift danach und hält sie fest.
 
@@ -235,11 +235,11 @@
 
 **Jonas:** Ich flüstere: „Weißt du, was ich denke?“ Du sagst: „Dass wir hier nicht wegwollen.“ Ich sage: „Genau.“ Du sagst: „Aber wir müssen. Und das ist in Ordnung.“ Ich nicke. Es ist eine Erkenntnis, die ich vor einem halben Jahr noch nicht ertragen hätte: dass Schönes enden darf, ohne dass es weniger schön war.
 
-**Lena:** Kurz vor Schluss tritt noch einmal der Wirt an das Mikrofon. Er sagt, es gebe ein letztes Lied, das er heute sehr gern dem Ehrengast widmen möchte: der Frau im Rollstuhl, die vor sechzig Jahren in Lissabon war und zurückgekommen ist. Gerda sieht uns erschrocken an. „Wer hat ihm das erzählt?“
+**Lena:** Kurz vor Schluss tritt noch einmal der Wirt an das Mikrofon. Er sagt, es gebe ein letztes Lied, das er heute sehr gern dem Ehrengast widmen möchte: der Frau im Rollstuhl, die vor fünfundsechzig Jahren in Lissabon war und zurückgekommen ist. Gerda sieht uns erschrocken an. „Wer hat ihm das erzählt?“
 
 **Jonas:** Ich sehe Dona Amélia an, die unschuldig lächelt. Sie hat es ihm erzählt, in der Pause. Der Gitarrist beginnt, sehr leise, und die Melodie ist uns bekannt: „Lisboa antiga.“ Gerda legt die Hand auf den Mund. Der ganze Saal summt mit, gedämpft. Gerda beginnt zu singen, brüchig, aber im Takt.
 
-**Lena:** Ich sehe, wie die Menschen sich nach ihr umdrehen. Die Wirtin, die Kellner, die Gäste am Nachbartisch. Sie singt, eine alte Frau im Rollstuhl, die dieses Lied sechzig Jahre lang nur im Kopf gesungen hat. Und der Saal singt mit. Es ist das größte Wunder, das ich je gesehen habe, und es besteht nur aus Tönen.
+**Lena:** Ich sehe, wie die Menschen sich nach ihr umdrehen. Die Wirtin, die Kellner, die Gäste am Nachbartisch. Sie singt, eine alte Frau im Rollstuhl, die dieses Lied fünfundsechzig Jahre lang nur im Kopf gesungen hat. Und der Saal singt mit. Es ist das größte Wunder, das ich je gesehen habe, und es besteht nur aus Tönen.
 
 **Jonas:** Es endet, wie es angefangen hat: mit einem leisen Gitarrenton. Dann Stille. Dieter steht auf, geht zu seiner Mutter, kniet vor ihrem Rollstuhl und legt den Kopf in ihren Schoß. Sie streicht ihm über das Haar, wie sie es vermutlich zuletzt getan hat, als er sieben war. Sie sagt: „Mein Junge.“
 
@@ -278,7 +278,7 @@
 
 1. **Konjunktiv I (indirekte Rede)** – *Er sagt, es gebe ein letztes Lied, das er sehr gern dem Ehrengast widmen möchte.*
 2. **ohne dass** – *ohne dass jemand es bemerkt hat.*
-3. **Relativsatz** – *die Frau im Rollstuhl, die vor sechzig Jahren in Lissabon war.*
+3. **Relativsatz** – *die Frau im Rollstuhl, die vor fünfundsechzig Jahren in Lissabon war.*
 4. **als + Konjunktiv II** – *als wollte er ihr Zeit geben, anzukommen.*
 5. **Passiv Präsens** – *Zwischen den Liedern wird nicht gesprochen.*
 6. **dass-Satz als Subjekt** – *dass Schönes enden darf …*

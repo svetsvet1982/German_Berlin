@@ -112,7 +112,7 @@
 
 **Lena:** Ich nehme das als Kompliment. Wohin gehen wir? In die Kantine?
 
-**Jonas:** Er sagt, in die Kantine. Der Kantinenchef macht das beste Frühstück der Stadt. Mit Rübenkraut.
+**Jonas:** Er sagt, in die Kantine, zum zweiten Frühstück. Der Kantinenchef macht das beste Frühstück der Stadt. Mit Rübenkraut.
 
 **Lena:** Rübenkraut! Dann bin ich jetzt Kölnerin.
 

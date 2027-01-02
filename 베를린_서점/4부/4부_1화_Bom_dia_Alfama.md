@@ -112,7 +112,7 @@
 
 **Jonas:** Ich gehe durch den ersten Raum. Ein Tisch, zwei Stühle, ein Regal mit Büchern, eine Küche in einer Ecke, nicht größer als ein Schrank. An der Wand ein Bild von der Fadosängerin Amália Rodrigues. Und gegenüber eine Tür, die offen steht und in einen zweiten Raum führt.
 
-**Lena:** Der zweite Raum ist das Schlafzimmer. Ein Bett, ein Kleiderschrank, ein kleiner Schreibtisch am Fenster, perfekt zum Zeichnen. Und eine Tür zu einem dritten Raum, den ich zuerst gar nicht bemerke, weil sie so niedrig ist. Dahinter liegt dein Zimmer, mit einem zweiten Bett und einem Mikrofon.
+**Lena:** Der zweite Raum ist mein Schlafzimmer. Ein Bett, ein Kleiderschrank, ein kleiner Schreibtisch am Fenster, perfekt zum Zeichnen. Und eine Tür zu einer kleinen Kammer, die ich zuerst gar nicht bemerke, weil die Tür so niedrig ist. Dahinter liegt dein Zimmer, mit einem zweiten Bett und einem Mikrofon.
 
 **Jonas:** Ein Mikrofon! Thomas hat es schon aufgebaut. Ein Studio-Mikrofon, auf einem Stativ, mit Popschutz, und dahinter eine Wand aus Eierkartons, damit der Hall verschwindet. Ich lache laut. Er hat tatsächlich ein improvisiertes Radiostudio gebaut, in einem Raum von vier Quadratmetern.
 
@@ -229,9 +229,9 @@
 
 **Lena:** „Die Siesta-Schicht, live aus Lissabon.“ Er würde sie gleich in sein Programm nehmen. Aber sag mir, wann ist deine erste Sendung? Ich weiß, dass du heute Abend um dreiundzwanzig Uhr deine Premiere aus Lissabon machst, oder? Bist du aufgeregt?
 
-**Jonas:** Ich bin sehr aufgeregt. Dirk wird in Berlin die Technik steuern, und Selin schickt die Zettel. Ich sitze hier mit einem Mikrofon auf vier Quadratmetern, das war nicht in meinem Lebenslauf vorgesehen. Aber ich freue mich. Die Terrasse wird mein Studio.
+**Jonas:** Ich bin sehr aufgeregt. Dirk wird in Berlin die Technik steuern, und Selin schickt die Zettel. Ich sitze hier mit einem Mikrofon auf vier Quadratmetern, das war nicht in meinem Lebenslauf vorgesehen. Aber ich freue mich. Heute Nacht wird der Balkon mein Studio.
 
-**Lena:** Die Terrasse? Das wusste ich nicht. Du sendest vom Balkon aus, mit dem Fluss im Hintergrund? Dann hören alle Hörer das Meer. Und die Möwen. Und vielleicht ein Fado von nebenan. Das wird wunderbar. Wo sitze ich dabei?
+**Lena:** Der Balkon? Das wusste ich nicht. Du sendest vom Balkon aus, mit dem Fluss im Hintergrund? Dann hören alle Hörer das Meer. Und die Möwen. Und vielleicht ein Fado von nebenan. Das wird wunderbar. Wo sitze ich dabei?
 
 **Jonas:** Du sitzt neben mir, auf dem Boden, mit einem Glas Wein, und hältst die Zettel. Ich lese dann, was du mir reichst. Es soll so sein wie im Funkhaus, nur mit Himmel. Und wenn du etwas sagen möchtest, darfst du es tun, wenn die rote Lampe leuchtet.
 

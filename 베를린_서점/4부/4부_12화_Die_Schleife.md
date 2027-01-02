@@ -1,7 +1,7 @@
 # 4부 12화 · Die Schleife (리본)
 
 **배경:** 8월 14일(토)~9월 1일(수), 베를린 — 베딩의 부모님 집, 판코의 호적 사무소(Standesamt Pankow), 쾨페니커 거리의 서점 뒷방과 마당, 베를린 중앙역
-**인물:** **Lena Vogt** · **Jonas Brandt** (Renate, Hajü, Tim, Dieter, Katrin, Gerda, Brigitte, Frau Kowalski, Herr Wegener, Herr Pohl, Falk와 Margit, Dirk, Selin, Mira, Claudia, Clara와 Thomas, Tiago와 Dona Amélia, Frau Almeida, 호적 담당관은 대사 없이 등장하며, 그들의 말은 두 사람이 전달한다)
+**인물:** **Lena Vogt** · **Jonas Brandt** (Renate, Hajü, Tim, Dieter, Katrin, Gerda, Brigitte, Frau Kowalski, Herr Wegener, Herr Pohl, Falk와 Margit, Dirk, Selin, Mira, Claudia, Frau Brüggemann, Dr. Schäfer, Frau Demir, Frau Yilmaz, Herr Ali, Fátima, Clara와 Thomas, Tiago와 Dona Amélia, Frau Almeida, 호적 담당관은 대사 없이 등장하며, 그들의 말은 두 사람이 전달한다)
 **난이도:** A2 ~ B2 (일부 C1)
 **이전 줄거리:** 6월 15일 «Nachtschicht Berlin» 생방송에서 Jonas가 다시 청혼했고 Lena는 8월 14일 판코에서 결혼하자고 답했다. Falk는 «Nachtschicht Europa»의 프로듀서가 되었고, 9월 1일 빈으로 출발한다.
 
@@ -27,7 +27,7 @@
 
 **Lena:** Papa kommt in mein Zimmer, mit der Mütze in der Hand, und räuspert sich. Er hat etwas hinter dem Rücken versteckt. Er sagt: „Lena. Ich habe dir etwas gemacht.“ Er reicht mir einen Strauß: Dahlien in Schwarzrot, Orange und Weiß, mit Farnblättern und einer Schleife aus gelbem Band. Er sagt: „Kein Rosenduft. Nur Erde.“
 
-**Jonas:** In der Schachtel von Dieter liegt eine Kassette. Sie ist neu, glänzt, mit weißem Etikett. Darauf steht: „Nr. 48 – Hochzeitsgeschenk.“ Mein Vater sagt: „Ich habe sie gestern aufgenommen. Für dich und Lena. Spielt sie heute Nacht ab, wenn alle weg sind.“ Ich nehme die Kassette in beide Hände. Ich kann nicht sprechen.
+**Jonas:** In der Schachtel von Dieter liegt eine Kassette. Sie ist neu, glänzt, mit weißem Etikett. Darauf steht: „Nr. 124 – Hochzeitsgeschenk.“ Mein Vater sagt: „Ich habe sie gestern aufgenommen. Für dich und Lena. Spielt sie heute Nacht ab, wenn alle weg sind.“ Ich nehme die Kassette in beide Hände. Ich kann nicht sprechen.
 
 **Lena:** Ich nehme den Strauß, und mir kommen die Tränen. Papa sagt: „Nicht weinen, sonst läuft die Tusche.“ Den Satz hat er sich von Mama gemerkt. Ich lache und weine zugleich. Ich drücke den Strauß an mich, rieche daran. Er duftet nach Erde, nach Regen, nach einem Morgen im Gewächshaus. Es ist der schönste Duft der Welt.
 
@@ -82,7 +82,7 @@
 
 - **Das sind keine Schmetterlinge, das sind Sperlinge.** – “나비가 아니라 참새들이야. 곧 날아가.”
 - **Kein Rosenduft. Nur Erde.** – Hajü의 달리아 부케.
-- **Nr. 48 – Hochzeitsgeschenk.** – Dieter의 결혼 선물 카세트.
+- **Nr. 124 – Hochzeitsgeschenk.** – Dieter의 결혼 선물 카세트.
 - **Dass ich das noch erlebe.** – “이런 날을 보게 되다니.”
 - **Man gibt sie weg, und sie bleiben trotzdem bei einem.** – “자식은 보내도 곁에 남는다.”
 - **Ich geleite dich.** – “내가 널 동행하마.”
@@ -286,7 +286,7 @@
 
 ---
 
-## Szene 4 – Nr. 48 (카세트 48번)
+## Szene 4 – Nr. 124 (카세트 124번)
 
 **Jonas:** Mitternacht. Das Fest ist vorbei, die Gäste sind gegangen, die Lichterketten erloschen bis auf eine. Im Hof ist es still, nur das Rauschen des Springbrunnens ist zu hören, den Frau Kowalski seit Jahren pflegt. Wir sitzen auf der Bank vor dem Beet, du und ich, noch im Brautkleid und im Anzug, die Schuhe ausgezogen.
 
@@ -308,7 +308,7 @@
 
 **Lena:** Ich staune. In der Kiste liegen sie, dicht an dicht, wie ein Archiv. Auf jeder steht das Datum und der Name: «Nachtschicht – J. Brandt». Auf dem Band sagt dein Vater: „Das ist meine Sammlung. Ich schenke sie euch. Heute. Zur Hochzeit. Damit ihr wisst, dass jemand immer zugehört hat.“ Ich nehme eine heraus. Sie ist noch warm vom Tag.
 
-**Jonas:** Ich lese die Etiketten, eines nach dem anderen: «Nr. 1, 26.04.2016». Das war meine erste Nacht auf Radio Spree. «Nr. 2, 03.05.2016». Er hat jeden Termin aufgenommen. Bei Nr. 47 ist eine Lücke, die habe ich schon. Und ganz unten, in der Ecke, eine Kassette, die nicht dazugehört, mit dem Etikett: «Nr. 0 – Das Schweigen». Ich halte sie hoch. „Was ist das?“
+**Jonas:** Ich lese die Etiketten, eines nach dem anderen: «Nr. 1, 26.04.2016». Das war meine erste Nacht auf Radio Spree. «Nr. 2, 03.05.2016». Am Anfang hat er keinen Termin ausgelassen. Bei Nr. 47 ist eine Lücke, die habe ich schon. Und ganz unten, in der Ecke, eine Kassette, die nicht dazugehört, mit dem Etikett: «Nr. 0 – Das Schweigen». Ich halte sie hoch. „Was ist das?“
 
 **Lena:** Ich nehme die Kassette in die Hand. Ich drehe sie um. Auf der Rückseite hat Dieter etwas geschrieben, mit Bleistift: „Für den Tag, an dem du fragst, ob ich dich liebe. Es ist eine Stunde Stille. Hör sie dir an. Dann wirst du es wissen.“ Ich sehe dich an. Du hast die Hand vor dem Mund. Ich lege sie behutsam zurück.
 
@@ -423,7 +423,7 @@
 | 9 | Kassette siebenundvierzig | Dieter의 카세트, 어린 Jonas, Dona Amélia 파두, 계약 서명 |
 | 10 | Abschiedsfest in der Gasse | 송별 파티, Clara 임신, Hajü 생중계 |
 | 11 | Der Hinterraum | 베를린 귀환, 새 아틀리에, Falk의 계약, 생방송 청혼 |
-| 12 | Die Schleife | 결혼식, Dieter의 카세트 48번, 빈으로 출발 |
+| 12 | Die Schleife | 결혼식, Dieter의 카세트 124번, 빈으로 출발 |
 
 **4부에서 만든 규칙**
 

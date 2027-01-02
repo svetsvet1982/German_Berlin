@@ -194,7 +194,7 @@
 
 **Lena:** Herr Pohl sagt: „Radio ist immer kleiner, als man denkt. Aber es hört weiter, als man glaubt.“
 
-**Jonas:** Das nehme ich als Sendungsmotto fürs neue Jahr. Karte zehn: „Ich arbeite jetzt beim Setzer. Ich schreibe dir von einem Tisch, der mir nicht gehört, mit einem Bleistift, der mir nicht gehört. Aber die Hand, die schreibt, gehört mir.“
+**Jonas:** Das nehme ich als Sendungsmotto fürs neue Jahr. Karte neun ganz kurz: Willi hat Arbeit beim Setzer gefunden. Und Karte zehn: „Ich arbeite jetzt beim Setzer. Ich schreibe dir von einem Tisch, der mir nicht gehört, mit einem Bleistift, der mir nicht gehört. Aber die Hand, die schreibt, gehört mir.“
 
 **Lena:** „Die Hand, die schreibt, gehört mir.“ Er hat sich ausgedrückt wie ein Dichter.
 

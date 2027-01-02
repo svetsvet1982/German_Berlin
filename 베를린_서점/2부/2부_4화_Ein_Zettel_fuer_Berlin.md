@@ -37,7 +37,7 @@
 
 **Lena:** Du bist kein Verräter, wenn du ein Angebot annimmst. Du bist ein Mensch, der Miete bezahlen muss.
 
-**Jonas:** Das sagst du so leicht. Du bist nicht dort, wo sechzig Kollegen heute früh aufgewacht sind und keine Arbeit mehr haben.
+**Jonas:** Das sagst du so leicht. Du musst nicht sechzig Kollegen in die Augen sehen, die seit heute früh wissen, dass sie ihre Arbeit verlieren.
 
 **Lena:** Du hast recht. Das ist leicht gesagt. Entschuldige. Ich möchte nur nicht, dass du aus Schuldgefühl eine falsche Entscheidung triffst.
 
@@ -139,7 +139,7 @@
 
 **Jonas:** Du hast nicht geschlafen? Lena, du musst auf dich aufpassen.
 
-**Lena:** Ich habe fünfzehn Seiten, Jonas. Das ist eine Vorlage. Ich habe sie schon der Lektorin geschickt. Sie hat nach zehn Minuten geantwortet: „Ich rufe an.“
+**Lena:** Ich habe fünfzehn Seiten, Jonas. Das ist ein Exposé. Ich habe es schon der Lektorin geschickt. Sie hat nach zehn Minuten geantwortet: „Ich rufe an.“
 
 **Jonas:** Das ist großartig. Und ich sitze hier und kann nur auf eine Pressemitteilung starren. Es ist ungerecht: Bei dir fängt etwas an, bei mir endet etwas.
 
@@ -165,7 +165,7 @@
 | das Kombinat | (동독) 국영 기업 집단 | |
 | das Motto | 좌우명 | |
 | das Familienstück | 가족 유품 | |
-| die Vorlage | 원고·견본 | 출판 제안서 |
+| das Exposé | 기획안 | 출판 제안서 |
 | ungerecht | 불공평한 | |
 | die Richtung | 방향 | |
 | der RIAS | 옛 미국 점령지구 라디오 | *Rundfunk im amerikanischen Sektor* |
@@ -236,7 +236,7 @@
 
 **Lena:** Ein Bild von einem Fuchs. Er sitzt in einem leeren Radiostudio und hört eine Schallplatte. Ich habe es heute Nacht gezeichnet. Ich dachte, du brauchst Trost.
 
-**Jonas:** Du hast mir ein Trostbild gezeichnet, obwohl du fünfzehn Seiten für das Buch zu machen hast?
+**Jonas:** Du hast mir ein Trostbild gezeichnet, obwohl du fünfzehn Seiten für das Buch noch ausarbeiten musst?
 
 **Lena:** Ich habe es zwischen Seite zwölf und dreizehn gezeichnet. Es hat nur zehn Minuten gedauert.
 
@@ -286,7 +286,7 @@
 2. **damit** – *damit ich versorgt bin.*
 3. **Relativsatz: ein Studio, das er aushandeln will** – 4격 중성.
 4. **bevor + Perfekt** – *bevor die Betriebsversammlung stattgefunden hat.*
-5. **obwohl-Satz** – *obwohl du fünfzehn Seiten … zu machen hast.*
+5. **obwohl-Satz** – *obwohl du fünfzehn Seiten … ausarbeiten musst.*
 6. **dass-Satz** – *Ich habe ihm gesagt, dass ich nicht unterschreibe.*
 7. **jemandem widersprechen** – 3격 동사.
 8. **Superlativ: das ehrlichste Wort** – *das ehrlichste Wort, das er bisher gesagt hat.*

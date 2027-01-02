@@ -35,7 +35,7 @@
 
 **Lena:** Größer als er! Das kann ich mir vorstellen. Tiago ist nicht klein. Dann fährt er fort: „Ich habe Ihre Tochter heute getroffen. Sie hat Ihre Augen, graue Augen mit grünen Punkten. Sie hat mich angesehen, wie Sie meinen Vater angesehen haben, mit viel Respekt.“ Mir laufen die Tränen über die Wangen.
 
-**Jonas:** Ich reiche dir ein Taschentuch und schreibe weiter. Tiago diktiert: „Mein Vater hat gesagt, der Deutsche kommt wieder. Ich glaube ihm. Wenn Sie kommen, kocht meine Frau Ihnen einen Bacalhau, wie Ihre Frau ihn nicht kennt. Und ich zeige Ihnen die Rainha Negra, die Sie 1985 pflanzten. Sie gehört Ihnen.“
+**Jonas:** Ich reiche dir ein Taschentuch und schreibe weiter. Tiago diktiert: „Mein Vater hat gesagt, der Deutsche kommt wieder. Ich glaube ihm. Wenn Sie kommen, kocht meine Frau Ihnen einen Bacalhau, wie Ihre Frau ihn nicht kennt. Und ich zeige Ihnen die Rainha Negra, von der Sie 1985 eine Knolle bekommen haben. Sie gehört auch Ihnen.“
 
 **Lena:** Er unterschreibt mit seinem vollen Namen, Tiago Joaquim Ferreira, und malt daneben eine kleine Dahlie. Dann reicht er mir den Stift. Ich soll auch etwas schreiben. Ich überlege lange. Dann schreibe ich auf die Rückseite: „Papa, du musst niemandem etwas beweisen. Aber du darfst kommen.“
 
@@ -197,7 +197,7 @@
 
 **Lena:** Dreiundzwanzig Uhr Ortszeit, Mitternacht in Berlin. Wir sitzen wieder auf dem Balkon. Die rote Lampe leuchtet. Du hast die Kopfhörer auf, ich halte die Zettel und das Handy. Dirk und Selin sind in Berlin zugeschaltet. Thomas hat ein Verlängerungskabel mit einer Lichterkette dekoriert. Es sieht aus wie ein kleines Fest.
 
-**Jonas:** Ich sage: „Guten Abend, Berlin, guten Abend, Lissabon. Hier ist die Nachtschicht, die zweite Folge aus der Alfama. Heute möchte ich eine Geschichte erzählen. Sie handelt von einem jungen Gärtner, einer schwarzen Dahlie und einem Versprechen, das vierzig Jahre gewartet hat.“
+**Jonas:** Ich sage: „Guten Abend, Berlin, guten Abend, Lissabon. Hier ist die Nachtschicht, wieder live aus der Alfama. Heute möchte ich eine Geschichte erzählen. Sie handelt von einem jungen Gärtner, einer schwarzen Dahlie und einem Versprechen, das vierzig Jahre gewartet hat.“
 
 **Lena:** Ich sehe, wie du die Zettel sortierst. Du hast keinen Text vorbereitet, du sprichst frei. Das ist die Technik, die du in Köln gelernt hast: Wer etwas Wahres zu sagen hat, braucht keine Notizen. Du erzählst von Hajü, ohne Namen zu nennen: „ein Mann, der nicht viel redet“.
 

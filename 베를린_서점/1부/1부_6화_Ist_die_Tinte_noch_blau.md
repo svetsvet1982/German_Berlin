@@ -342,7 +342,7 @@
 
 **Lena:** Meine Oma hat immer gesagt: „Wenn jemand vorliest, mach die Augen zu.“ Also gut. Ich fange an zuzuhören.
 
-**Jonas:** Der Mann steht vor dem Gefängnistor. Er ist frei. Aber er weiß nicht, was er mit seiner Freiheit anfangen soll.
+**Jonas:** Also, sinngemäß steht hier: Der Mann steht vor dem Gefängnistor. Er ist frei. Aber er weiß nicht, was er mit seiner Freiheit anfangen soll.
 
 **Lena:** Du liest anders als im Radio. Leiser. Viel näher.
 

@@ -106,7 +106,7 @@
 
 **Lena:** Ich wusste, dass es eines Tages passiert. Seit Jahren sagen alle, in Neukölln steigen die Mieten, und alte Häuser werden verkauft. Aber wenn es einen selbst trifft, ist es etwas ganz anderes. Es ist, als verlöre man ein Familienmitglied. Zehn Jahre habe ich dort gearbeitet.
 
-**Jonas:** Ich weiß. Dort hast du die Zeichnungen gemacht, die mein Leben verändert haben. Ich habe dich in diesem Atelier kennengelernt, nicht in der Buchhandlung, sondern in deinen Bildern. Es ist ein Ort, der in mir wohnt, auch wenn ich ihn nur einmal betreten habe.
+**Jonas:** Ich weiß. Dort hast du die Zeichnungen gemacht, die mein Leben verändert haben. Ich habe dich in diesem Atelier kennengelernt, nicht in der Buchhandlung, sondern in deinen Bildern. Es ist ein Ort, der in mir wohnt, auch wenn ich nur selten dort war.
 
 **Lena:** Ich möchte nicht heulen. Aber mir ist nach Heulen. Es ist ein seltsames Gefühl: Ich bin in Lissabon, glücklich, gefragt, verliebt, und gleichzeitig verliere ich das Fundament, auf dem ich gestanden habe. Warum kommt alles Schlimme dann, wenn alles Gute da ist?
 

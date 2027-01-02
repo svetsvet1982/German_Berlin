@@ -316,7 +316,7 @@
 
 **Lena:** Dann habe ich auch eine Wahrheit im Indikativ: Ich will, dass wir uns wieder vertrauen. Ich weiß nicht, ob ich nach Lissabon gehe. Aber ich weiß, dass ich mit dir sprechen möchte, bevor ich es weiß.
 
-**Jonas:** Das ist ein Anfang. Wir haben noch bis Ende März Zeit, ich meine, du hast bis Ende März Zeit. Und ich bis Ende April. Wir können beide offen bleiben, bis wir uns in Leipzig sehen.
+**Jonas:** Das ist ein Anfang. Wir haben noch bis Ende März Zeit, du und ich. Wir können beide offen bleiben, bis wir uns in Leipzig sehen.
 
 **Lena:** Leipzig. Du kommst mit? Ich dachte, du arbeitest.
 
@@ -371,7 +371,7 @@
 
 1. **Indikativ vs. Konjunktiv (말장난)** – *ich würde/könnte* ↔ *ich will*. 가정과 확신의 대비.
 2. **um … zu / ohne … zu** – *Ich bin nicht gekommen, um etwas zu fordern. / ohne zu fragen.*
-3. **bis + Zeitangabe** – *bis Ende März / bis Ende April.*
+3. **bis + Zeitangabe** – *bis Ende März.*
 4. **Perfekt mit sein** – *Ich bin aus dem Zug gestiegen.*
 5. **Plusquamperfekt** – *Ich hatte dich nicht gefragt.*
 6. **wegen + Dativ/Genitiv** – *wegen mir* (구어), 표준 문어: *meinetwegen.*

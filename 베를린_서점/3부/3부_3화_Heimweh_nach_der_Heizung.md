@@ -9,7 +9,7 @@
 
 ## Szene 1 – Waschplan und Mülltrennung (세탁 일정과 분리수거)
 
-**Jonas:** Montag, elf Uhr. Es ist meine Nacht. Ich rufe aus dem Waschkeller an. Es ist der einzige Ort im Haus mit Empfang und mit Wärme. Die Waschmaschine ist eine Wärmequelle. Ich sitze auf dem Trockner.
+**Jonas:** Montag, elf Uhr. Es ist meine Nacht. Ich rufe aus dem Waschkeller an. Es ist der wärmste Ort im Haus, und der Empfang ist erstaunlich gut. Die Waschmaschine ist eine Wärmequelle. Ich sitze auf dem Trockner.
 
 **Lena:** Du sitzt auf dem Trockner? Was machst du um elf im Waschkeller?
 

@@ -240,7 +240,7 @@
 
 **Jonas:** Ich habe ihm gesagt, dass ich bis zum Fünfzehnten Zeit habe, wie vereinbart. Und dass ich das Wochenende vom Einundzwanzigsten für Köln reserviert habe. Er hat gefragt: „Mit wem?“
 
-**Lena:** Und was hast du gesagt?
+**Lena:** Und was sagst du ihm jetzt?
 
 ### 📚 Szene 3 해설
 

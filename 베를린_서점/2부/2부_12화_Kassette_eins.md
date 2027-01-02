@@ -286,7 +286,7 @@
 
 ## Szene 4 – Die Kastanie im vierten Stock (4층의 밤나무)
 
-**Jonas:** Freitag, siebzehn Uhr dreißig. Köln Hauptbahnhof, Gleis drei. Plus zwanzig. Ich stehe seit einer halben Stunde hier, mit einem Strauß Tulpen. Keine Dahlien im Januar.
+**Jonas:** Freitag, siebzehn Uhr dreißig. Köln Hauptbahnhof, Gleis drei. Plus neunzig. Ich stehe seit einer halben Stunde hier, mit einem Strauß Tulpen. Keine Dahlien im Januar.
 
 **Lena:** Tulpen! Du weißt, dass ich keine Rosen vertrage. Du hast aufgepasst. Ich steige aus. Ich sehe dich. Du hast die Brille mit dem schwarzen Rahmen auf.
 
@@ -326,7 +326,7 @@
 
 **Lena:** Regel fünf. Was ist es?
 
-**Jonas:** Mein Herz hat einen Platz für dich, der nicht von der Strecke abhängt. Ich weiß, das klingt wie ein Schlager. Aber ich habe es auf Kassette eins gesprochen. Hör zu, wenn du wieder zu Hause bist.
+**Jonas:** Mein Herz hat einen Platz für dich, der nicht von der Strecke abhängt. Ich weiß, das klingt wie ein Schlager. Aber ich habe es auf eine neue Kassette gesprochen, auf meine Kassette eins aus Köln. Hör zu, wenn du wieder zu Hause bist.
 
 **Lena:** Ich höre zu. Ich höre immer zu. Das ist unser Gesetz.
 

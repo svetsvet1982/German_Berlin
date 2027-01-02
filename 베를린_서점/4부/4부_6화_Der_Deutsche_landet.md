@@ -142,7 +142,7 @@
 
 **Lena:** Papa schüttelt den Kopf, ein bisschen verlegen. „Du übertreibst. Ich habe nur den Mund gehalten.“ Ich sage: „Eben. Das war das Schönste, was du tun konntest.“ Er schmunzelt, und es ist ein Schmunzeln, das ich seit Jahren nicht gesehen habe, jung und frech. Mama stößt ihn in die Seite und sagt: „Siehst du?“
 
-**Jonas:** Ich mische mich ein und sage, ich schlage vor, wir fahren jetzt los. Thomas wartet mit dem roten Auto, und gleich um die Ecke ist eine Konditorei mit den besten Pastéis de Nata des Landes. Hajü sagt: „Pastel de was?“ Ich sage: „De Nata. Das ist ein Törtchen, aber du musst es selbst probieren.“
+**Jonas:** Ich mische mich ein und sage, ich schlage vor, wir fahren jetzt los. Thomas wartet mit dem roten Auto, und gleich um die Ecke ist eine Konditorei mit den besten Pastéis de Nata des Landes. Hajü sagt: „Die gab es 1985 auch schon. Ich hatte nur nie Geld dafür.“ Ich sage: „Dann holen wir das heute nach.“
 
 **Lena:** Wir gehen zum Parkplatz. Tiago trägt Papas Pappkoffer, als wäre es ein Reliquiar. Papa trägt die Dahlie. Mama hat sich bei mir eingehakt. Du läufst mit dem Schild voraus. Wir sehen aus wie eine Prozession. Ich glaube, wir sind eine.
 
@@ -209,7 +209,7 @@
 
 **Lena:** Das ist typisch Papa: Er schützt, was er liebt, mit der Haltung eines Wachhundes. Aber er sagt es nie. Er wacht nur, mit offenen Augen. Ich schaue im Rückspiegel zu ihm und lächle. Er lächelt zurück, wenn auch scheu, wie ein Junge, der bei etwas Schönem ertappt wurde.
 
-**Jonas:** Fünf Minuten später sind wir im roten Wagen, auf dem Weg zum Friedhof der Freuden. Hajü sagt kein Wort. Er sitzt vorn, die Dahlie auf den Knien. Als wir das Tor erreichen, schaut er an der Mauer entlang, bleibt mit dem Blick an der Stelle der Blumenhändler hängen und murmelt: „Hier hat er mir Nelken gekauft, damals.“
+**Jonas:** Fünf Minuten später sind wir im roten Wagen, auf dem Weg zum Friedhof der Freuden. Hajü sagt kein Wort. Er sitzt vorn, die Dahlie auf den Knien. Als wir das Tor erreichen, schaut er an der Mauer entlang, bleibt mit dem Blick an der Stelle der Blumenhändler hängen und murmelt: „Hier habe ich damals mit Joaquim Nelken gekauft, für das Grab seiner Mutter.“
 
 **Lena:** Wir gehen durch das Tor und durch eine breite Allee, vorbei an kleinen Kapellen und Marmorengeln. Tiago führt uns zu einem schlichten Familiengrab im hinteren Teil, mit einem schwarzen Stein. Darauf steht in goldenen Buchstaben: „Joaquim Ferreira, 1931–2007. Jardineiro.“ Darunter ein kleines Relief: eine Dahlie.
 

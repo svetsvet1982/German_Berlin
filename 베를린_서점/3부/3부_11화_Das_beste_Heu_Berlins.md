@@ -25,7 +25,7 @@
 
 **Jonas:** Das hilft mir. Er soll heute hier sein, oder? Mit seiner Schwester, die aus Hamburg anreist? Ich habe gehört, sie sei über neunzig und habe Hanna noch persönlich gekannt.
 
-**Lena:** Seine Tante, nicht seine Schwester. Sie heißt Ingeborg, ist Hannas Tochter und vierundneunzig. Sie reist mit dem Zug an, in Begleitung einer Pflegerin. Herr Wegener holt sie um zehn am Bahnhof ab. Sie hat in ihrem Brief geschrieben, sie wolle noch einmal das Heu riechen.
+**Lena:** Seine Tante, nicht seine Schwester. Seine zweite Tante: Die erste ist ja gestorben, und seine Cousine hat ihre Wohnung aufgelöst. Diese hier heißt Ingeborg, ist Hannas Tochter und vierundneunzig. Sie reist mit dem Zug an, in Begleitung einer Pflegerin. Herr Wegener holt sie um zehn am Bahnhof ab. Sie hat in ihrem Brief geschrieben, sie wolle noch einmal das Heu riechen.
 
 **Jonas:** Das Heu riechen! Das ist nicht leicht. Die Dachböden in Berlin sind inzwischen ausgebaut, mit Fußbodenheizung und Designerküchen. Wo finden wir Heu?
 
@@ -126,7 +126,7 @@
 
 **Lena:** Frau Brüggemann sagt: „Ich bin zweiundachtzig. Dann bin ich die Kleine.“ Beide lachen. Ich habe das Gefühl, hier beginnt gerade eine Freundschaft. Ich sehe zu, wie Herr Wegener ein Glas Wasser reicht und Kissen auf die Stühle legt.
 
-**Jonas:** Da klopft jemand an das Schaufenster. Draußen steht ein Taxi, und zwei Gestalten steigen aus. Ich kann es nicht glauben. Lena, schau hin! Der Mann trägt einen Rucksack mit einem Sonnenhut, und die Frau hat eine Katze im Tragekorb. Das ist doch …
+**Jonas:** Da klopft jemand an das Schaufenster. Draußen steht ein Taxi, und zwei Gestalten steigen aus. Lena, schau hin! Der Mann trägt einen Rucksack mit einem Sonnenhut, und die Frau hat eine Katze im Tragekorb. Rate mal, wer das ist!
 
 **Lena:** Clara! Und Thomas! Ich lasse alles fallen und renne zur Tür. Ich reiße sie auf und falle Clara um den Hals. Sie lacht und weint und sagt etwas auf Portugiesisch, das ich nicht verstehe. Thomas sagt: „Wir wollten dich überraschen.“
 
@@ -138,7 +138,7 @@
 
 **Lena:** Eine Heldin mit Schnurrhaaren. Komm, wir setzen sie auf den Tisch am Fenster, neben das Heu. Sie wird es lieben. Ich zeige den beiden den Raum, und sie sehen die Stühle, die Zettelwand, das große Fuchsplakat.
 
-**Jonas:** Ich sehe Thomas vor der Zettelwand stehen und lesen. Er sagt: „Das ist ja ein ganzes Universum.“ Er zeigt auf den Zettel, den du aus dem Café mitgebracht hast. Er sagt: „Wer hat das geschrieben? Das ist doch ein Satz für einen Grabstein oder für eine Hochzeit.“
+**Jonas:** Ich sehe Thomas vor der Zettelwand stehen und lesen. Er sagt: „Das ist ja ein ganzes Universum.“ Er zeigt auf eine Abschrift des Satzes, den du im Café gegenüber vom Funkhaus geschrieben hast. Er sagt: „Wer hat das geschrieben? Das ist doch ein Satz für einen Grabstein oder für eine Hochzeit.“
 
 **Lena:** Ich werde rot. Ich sage nichts. Thomas schaut mich an, dann dich, dann wieder mich, und dann lächelt er wissend. Er sagt: „Ich glaube, ich weiß es.“ Ich sage: „Das darf niemand wissen.“ Er sagt: „Dann weiß es niemand.“
 
@@ -320,7 +320,7 @@
 
 **Lena:** Ich nehme sie. Sie ist warm, und sie zittert ein wenig. Was willst du mir geben? Ich sehe nichts in deiner anderen Hand. Doch, da ist etwas: Du hältst mir einen Regenschirm hin. Einen schwarzen, zusammengeklappten.
 
-**Jonas:** Das ist Regel zwei: zwei Schirme. Den einen habe ich dir gegeben, als wir uns kennenlernten, und ich habe den anderen behalten. Heute gebe ich dir auch den anderen. Ich will nicht, dass du in Lissabon nass wirst, selbst wenn du allein bist.
+**Jonas:** Das ist Regel zwei: zwei Schirme. Den einen habe ich dir schon früher gegeben, und ich habe den anderen behalten. Heute gebe ich dir auch den anderen. Ich will nicht, dass du in Lissabon nass wirst, selbst wenn du allein bist.
 
 **Lena:** Aber dann hast du keinen mehr. Das ist nicht fair. Wenn es in Berlin regnet, stehst du im Regen, und ich habe zwei Schirme in der Sonne. Das passt nicht zur Regel.
 
