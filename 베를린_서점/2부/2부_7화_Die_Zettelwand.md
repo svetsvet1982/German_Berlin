@@ -35,7 +35,7 @@
 
 **Lena:** Ein paar, mit Erlaubnis. Wer möchte, kreuzt „vorlesen“ an. Wer nicht, kreuzt „nur für den Kasten“ an.
 
-**Jonas:** Ich liebe das. Die Leute wollen Datenschutz, aber sie haben auch Mitteilungsbedürfnis. Das ist die Berliner Seele.
+**Jonas:** Ich liebe das. Die Leute wollen Datenschutz, aber sie haben auch ein Mitteilungsbedürfnis. Das ist die Berliner Seele.
 
 **Lena:** Der Bohrer! Vorsicht, nicht so nah. Dein Finger ist direkt vor der Spitze.
 
@@ -173,17 +173,17 @@
 **주요 표현**
 
 - **Der Späti ist die Beichtstube Berlins.** – “Späti는 베를린의 고해소예요.”
-- **Das ist eine Liebeserklärung an die Nachbarschaft.** – “이웃에 대한 사랑 고백이에요.”
-- **Ihr müsst nicht heiraten. Aber ihr dürft.** – “결혼할 필요는 없지만 해도 돼.” (7화 *du musst nicht, aber du darfst*의 변주)
+- **Die Liebeserklärung an die Nachbarschaft ist eine Entschuldigung.** – “이웃에 대한 사랑 고백이 사과라니.”
+- **Ihr müsst nicht heiraten. Aber ihr dürft.** – “결혼할 필요는 없지만 해도 돼.” (1부 7화 *du musst nicht, aber du darfst*의 변주)
 - **Nach dem Lesen vernichten.** – “읽은 뒤 폐기할 것.”
 - **Das ist die höflichste Art, mir Druck zu machen.** – “압박을 가장 정중하게 하는 방법이네요.”
 - **An den Himmel: Bitte hör auf zu regnen.** – 하늘에게 쓴 쪽지.
 
 **문법 포인트**
 
-1. **Konjunktiv I – 인용** – *„Er sagt, er sei …“*, *„Frau Yilmaz sagt, ein Mann wirft …“*.
+1. **간접화법 (구어의 직설법)** – *„Frau Yilmaz sagt, ein Mann wirft …“*. 구어에서는 직설법을 흔히 쓰며, 접속법 I로는 *werfe*가 된다.
 2. **Superlativ: der meistgefüllte** – *meist + P.P.* 복합 최상급.
-3. **Relativsatz: ein Mann, der … wirft** – 1격.
+3. **dass-Satz** – *Ich habe meinem Vater nie gesagt, dass er recht hatte.*
 4. **Dativ-Objekt** – *Er sagt es einem Zettel.*
 5. **ohne + Nomen** – *Mit Rouladen. Nein, ohne.*
 6. **weil + Nebensatz** – *weil zu Hause niemand ist.*
@@ -274,10 +274,10 @@
 
 **문법 포인트**
 
-1. **Konjunktiv I (인용 과거)** – *„Er sagt, 1991 sei er als Volontär gekommen“*, *„er habe ihm alles beigebracht“*.
-2. **Plusquamperfekt / Perfekt** – *Er hat ihn angerufen.*
-3. **Passiv Präsens** – *„Ein Radiovertrag wird unterschrieben.“*
-4. **Reflexiv-Dativ / Vergleich** – *wie ein Schüler.*
+1. **Konjunktiv I (인용 과거)** – *„Er sagt: 1991 sei er als Volontär zum RIAS gekommen“*, *„er habe ihm alles beigebracht“*.
+2. **Perfekt** – *Er hat ihn angerufen.*
+3. **Passiv Präsens** – *„Ein Radiovertrag wird vor dem Mikrofon unterschrieben.“*
+4. **Vergleich mit wie** – *wie ein Schüler.*
 5. **Es ist mir peinlich, dass …** – 감정 형용사 + dass 절.
 6. **nach + Zeitangabe** – *nach dreiunddreißig Jahren.*
 7. **Modalverb sollen (요구)** – *Ich soll den Vertrag unterschreiben.*
@@ -288,7 +288,7 @@
 
 **Jonas:** Studio eins. Das rote Licht ist aus. Herr Falk und Herr Pohl stehen links und rechts vom Mikrofon wie Trauzeugen.
 
-**Lena:** Ich stehe an der Tür und mache ein Foto mit dem Kopf. Ich zeichne es später. Du hältst den Füller wie einen Zauberstab.
+**Lena:** Ich stehe an der Tür und mache ein Foto im Kopf. Ich zeichne es später. Du hältst den Füller wie einen Zauberstab.
 
 **Jonas:** Er zittert ein bisschen. Ich habe noch nie einen Vertrag mit so vielen Seiten unterschrieben. Auf Seite achtzehn steht: „Die Sendung ‚Nachtschicht – die letzte Nacht‘ wird am einunddreißigsten Dezember aus Berlin gesendet.“
 
@@ -298,7 +298,7 @@
 
 **Lena:** „Zwei Jahre unbefristet.“ Ein Widerspruch in sich. Aber ein guter.
 
-**Jonas:** Ich unterschreibe. Hier. Und hier. Und hier. Meine Unterschrift sieht aus wie ein Seismograf.
+**Jonas:** Ich unterschreibe. Hier. Und hier. Und hier. Meine Unterschrift sieht aus wie ein Seismogramm.
 
 **Lena:** Es ist die schönste Unterschrift der Welt. Herr Pohl nickt. Herr Falk hat Tränen in den Augen. Das sehe ich von hier.
 
@@ -314,7 +314,7 @@
 
 **Lena:** Schreib ihn auf meine Hand. Mit dem blauen Füller. Er verwischt nicht.
 
-**Jonas:** „Das rote Licht war aus, aber alle haben gesendet.“ Schön. Dein Arm sieht aus wie ein Notizbuch.
+**Jonas:** „Das rote Licht war aus, aber alle haben gesendet.“ Schön. Deine Hand sieht aus wie ein Notizbuch.
 
 **Lena:** Ich bin ein Notizbuch. Ich bin ein Brief. Und du bist der Absender.
 
@@ -326,9 +326,9 @@
 
 **Lena:** Lies ihn vor. Der Zettel hat Zeit.
 
-**Jonas:** Sie sagt: „Der kommt nicht in den Kasten. Der gehört in unsere Geschichte.“ Er lautet: „Ich habe die Postkarte vom Alex verkauft, damals im Mauerpark. Ich muss mit der Frau sprechen, die sie gekauft hat. Heiligabend, fünfzehn Uhr, Weltzeituhr. – Der Trödler.“
+**Jonas:** Sie sagt: „Der kommt nicht in den Kasten. Der gehört in unsere Geschichte.“ Er lautet: „Die Postkarte vom Alex stammt von meinem Stand im Mauerpark. Ich muss mit der Frau sprechen, die sie gekauft hat. Heiligabend, fünfzehn Uhr, Weltzeituhr. – Der Trödler.“
 
-**Lena:** Der Trödler! Der Mann, der mir die Karte verkauft hat. Er hat von der Sendung gehört!
+**Lena:** Der Trödler! Von seinem Stand habe ich die Karte! Er hat von der Sendung gehört!
 
 **Jonas:** Er will mit dir sprechen. Und zwar an Heiligabend, genau dann, wenn wir uns nicht sehen.
 
@@ -346,13 +346,13 @@
 | der Zauberstab | 마법 지팡이 | |
 | zittern | 떨다 | 3화 복습 |
 | der Widerspruch | 모순 | |
-| der Seismograf | 지진계 | |
+| das Seismogramm | 지진 기록(파형) | |
 | nicken | 고개를 끄덕이다 | |
 | der Chor | 합창단 | |
 | verwischen | 번지다 | *Die Tinte verwischt nicht.* |
 | der Absender | 발신인 | ↔ *der Empfänger* |
 | leeren | 비우다 | |
-| der Trödler | 중고상 | 4화 복습 |
+| der Trödler | 중고상 | 1부 4화 복습 |
 | lauten | ~라고 적혀 있다 | *Er lautet: …* |
 
 **주요 표현**
@@ -367,13 +367,13 @@
 
 **문법 포인트**
 
-1. **Passiv Futur-Ersatz** – *„werden … gesendet / übernommen“*.
+1. **Passiv Präsens (미래의 일)** – *„werden … gesendet / übernommen“*.
 2. **Konjunktiv I (인용)** – *„Sie sagt, sie habe den Kasten geleert“*, *„er klinge nach Zufall“*.
-3. **sich + 신체부위 + Verb** – *Ich mache ein Foto mit dem Kopf.* (비유)
+3. **im Kopf (비유)** – *Ich mache ein Foto im Kopf.* 장면을 머릿속에 “찍어 두다”.
 4. **dass-Satz mit Zeitbezug** – *das erste Mal, dass ich in einem Studio stehe.*
 5. **Relativsatz: ein Studio, in dem …** – *in dem das rote Licht aus ist.*
 6. **Wenn-Satz (조건)** – *Wenn Herr Falk mich lässt.*
-7. **steht in keinem Vertrag** – 부정관사 *kein* + 3격.
+7. **steht in keinem Vertrag** – 부정어 *kein* + 3격.
 
 ---
 

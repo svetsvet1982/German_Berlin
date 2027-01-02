@@ -3,7 +3,7 @@
 **배경:** 12월 23일 밤 Lena의 아틀리에 → 12월 24일 오후 알렉산더 광장 세계시계와 근처 카페 → 같은 날 밤 11시 전화
 **인물:** **Lena Vogt** · **Jonas Brandt** (중고상 Herr Kuhnert, Lena의 아버지 Hajü 등은 대사 없이 등장하며, 그들의 말은 두 사람이 전달한다)
 **난이도:** A2 ~ B2 (일부 C1)
-**이전 줄거리:** Jonas가 마이크 앞에서 쾰른 계약서에 서명했다. 그날 Frau Kowalski가 읽어 준 쪽지는 4화에서 엽서를 판 중고상이 12월 24일 15시 세계시계에서 만나자고 한 것이었다.
+**이전 줄거리:** Jonas가 마이크 앞에서 쾰른 계약서에 서명했다. 그날 Frau Kowalski가 읽어 준 쪽지는 Lena가 산 엽서가 나온 좌판의 중고상이 12월 24일 15시 세계시계에서 만나자고 한 것이었다.
 
 ---
 
@@ -90,10 +90,10 @@
 
 **문법 포인트**
 
-1. **Genitiv/Possessiv** – *Er gehörte meinem Opa.* *gehören* + 3격 (Präteritum).
+1. **gehören + 3격 (Präteritum)** – *Er gehörte meinem Opa.*
 2. **Dativ-Reflexiv** – *Ich habe mir den Kopf zerbrochen.*
-3. **Passiv-Ersatz** – *Es sind … aufgenommen.* → *Ich habe … aufgenommen.*
-4. **Nummern + Datum** – *Brief eins, Kapitel eins.* 기수.
+3. **jemandem etwas aufnehmen** – *Du hast mir ein Hörbuch aufgenommen.* “나를 위해 녹음해 주었다.”
+4. **Nummern** – *Brief eins, Kapitel eins.* 기수.
 5. **Relativ: ein Mann, der noch nie so aufgeregt war** – 1격.
 6. **Futur-Plan im Präsens** – *Du hörst abends meine Stimme.*
 7. **nur zweimal** – *nur + 횟수.*
@@ -104,7 +104,7 @@
 
 **Lena:** Heiligabend, vierzehn Uhr fünfzig. Der Alex ist fast leer. Nur Touristen und ein Mann mit einem Rollkoffer.
 
-**Jonas:** Er steht unter der Weltzeituhr und schaut auf die Zeiger. Er trägt einen grünen Lodenmantel und einen Hut. Er sieht aus wie jemand, der seit Stunden wartet.
+**Jonas:** Er steht unter der Weltzeituhr und schaut zu den Städtenamen hinauf. Er trägt einen grünen Lodenmantel und einen Hut. Er sieht aus wie jemand, der seit Stunden wartet.
 
 **Lena:** Das ist er. Ich erkenne ihn am Rollkoffer. Im Mauerpark hatte er immer einen dabei.
 
@@ -114,7 +114,7 @@
 
 **Jonas:** Er sagt, die Karte sei bei ihm in einer Zigarrenkiste gewesen, mit elf anderen. Und seine Frau habe sie ohne sein Wissen verkauft, für zwei Euro, an einem verregneten Sonntag.
 
-**Lena:** Seine Frau hat nicht gewusst, was sie in der Hand hatte. Er hat sie nicht gerügt.
+**Lena:** Seine Frau hat nicht gewusst, was sie in der Hand hatte. Er hat sie nicht ausgeschimpft.
 
 **Jonas:** Er sagt: „Ich kann kein Sütterlin. Ich habe die Karten nie gelesen. Ich habe nur geahnt, dass sie wertvoll sind. Und dann habe ich Ihren Anruf im Radio gehört.“
 
@@ -159,11 +159,11 @@
 | 독일어 | 뜻 | 비고 |
 |---|---|---|
 | der Rollkoffer | 바퀴 달린 가방 | |
-| der Zeiger, - | 시곗바늘 | |
+| hinaufschauen | 올려다보다 | *zu etwas hinaufschauen* |
 | der Lodenmantel | 로덴 코트(두꺼운 울) | |
 | sich schämen | 부끄러워하다 | |
 | die Zigarrenkiste | 시가 상자 | |
-| rügen | 꾸짖다 | |
+| ausschimpfen | 야단치다 | |
 | ahnen | 짐작하다 | |
 | wertvoll | 가치 있는 | |
 | flach | 납작한 | |
@@ -196,7 +196,7 @@
 
 ## Szene 3 – Fünf Pfennig sind ein Brötchen (5페니히는 빵 한 개)
 
-**Jonas:** Karte zwei. Datum: sechsundzwanzigster April neunzehnhunderteinunddreißig. Ich lese: „Liebe Hanna, ich habe heute wieder eine Absage bekommen. Vom Borsig-Werk. Sie nehmen keine Leute. Ich habe die Briefmarke dreimal in die Hand genommen und wieder weggelegt.“
+**Jonas:** Karte zwei. Datum: sechsundzwanzigster Mai neunzehnhunderteinunddreißig. Ich lese: „Liebe Hanna, ich habe heute wieder eine Absage bekommen. Vom Borsig-Werk. Sie nehmen keine Leute. Ich habe die Briefmarke dreimal in die Hand genommen und wieder weggelegt.“
 
 **Lena:** Er konnte die Briefmarke nicht bezahlen? Fünf Pfennig.
 
@@ -208,11 +208,11 @@
 
 **Lena:** Lies weiter. Bitte.
 
-**Jonas:** Karte drei: „Ich bin zum Alexanderplatz gelaufen, zu Fuß, aus Friedrichshain. Zwei Stunden. Ich habe kein Geld für die Straßenbahn. Aber der Alex ist laut, und ich brauche den Lärm. Er lässt mich nicht denken.“
+**Jonas:** Karte drei: „Ich bin zum Alexanderplatz gelaufen, zu Fuß, aus Friedrichshain. Eine Stunde. Ich habe kein Geld für die Straßenbahn. Aber der Alex ist laut, und ich brauche den Lärm. Er lässt mich nicht denken.“
 
 **Lena:** Das ist der Satz von der ersten Karte: „Der Alex ist hier so laut, dass ich kaum denken kann.“ Er hat es anders gemeint. Er wollte nicht denken. An Hunger, an Arbeit.
 
-**Jonas:** Karte fünf: „Heute habe ich bei einem Schneider ausgeholfen. Er hat mir drei Mark gegeben. Ich habe Brot gekauft und für dich eine Briefmarke. Sie klebt jetzt hier. Wenn ich genug Briefmarken habe, kaufe ich einen Umschlag.“
+**Jonas:** Karte fünf: „Heute habe ich bei einem Schneider ausgeholfen. Er hat mir drei Mark gegeben. Ich habe Brot gekauft und für dich eine Briefmarke. Sie liegt jetzt in meinem Heft. Wenn ich genug Briefmarken habe, kaufe ich einen Umschlag.“
 
 **Lena:** Er hat Briefmarken gesammelt! Er wollte alle Karten in einen Umschlag stecken.
 
@@ -240,7 +240,7 @@
 
 **Lena:** Er hat Tränen in den Augen. Er sagt, er will keinen Dank. Aber ich danke ihm trotzdem. Das hat er nicht erwartet.
 
-**Jonas:** Er will gehen. Er sagt, er hat einen Abendessen-Termin. Seine Frau wartet. Das Hühnchen wird kalt.
+**Jonas:** Er will gehen. Er sagt, er muss zum Abendessen. Seine Frau wartet. Das Hühnchen wird kalt.
 
 **Lena:** Er soll seiner Frau etwas ausrichten. Sag: „Danke, dass sie die Karte verkauft hat. Sonst hätte ich Sie nie getroffen.“
 
@@ -278,8 +278,8 @@
 **문법 포인트**
 
 1. **Konjunktiv II der Vergangenheit** – *„Ich dachte, er hätte sich nicht getraut.“* / *„Sonst hätte ich Sie nie getroffen.“*
-2. **Konjunktiv I in Briefen** – *„dass du denkst, ich sei ein Feigling“* (불확실한 가정).
-3. **Präteritum bei Briefen** – *„Ich habe Arbeit.“* 현재.
+2. **Konjunktiv I in Briefen** – *„dass du denkst, ich sei ein Feigling“* (상대가 할 법한 생각을 옮김).
+3. **Perfekt und Präsens in Briefen** – *„Ich habe heute wieder eine Absage bekommen.“* / *„Ich habe Arbeit.“* 편지에서는 현재완료와 현재형을 주로 쓴다.
 4. **bis + 종속절** – *Er hat gewartet, bis er es sich leisten konnte.*
 5. **weil + Präteritum** – *Weil sie sich nicht schämte.*
 6. **Relativsatz: die ersten, die ich zurückgebe** – 복수 4격.
@@ -309,7 +309,7 @@
 
 **Jonas:** „Nach dem Lesen vernichten.“ Ich dachte schon, du hättest ihn gar nicht …
 
-**Lena:** Ich habe ihn aufgemacht, im Flur, als Papa abgewaschen hat. Es steht nur ein Satz drauf, mit Bleistift, in Schreibschrift. Ich lese ihn dir vor.
+**Lena:** Ich habe ihn aufgemacht, im Flur, als Papa abgewaschen hat. Da stehen nur ein paar Zeilen drauf, mit Bleistift, in Schreibschrift. Ich lese ihn dir vor.
 
 **Jonas:** Ich höre.
 
@@ -329,13 +329,13 @@
 
 **Jonas:** Meine Mutter hat vorhin gesagt, sie wünsche sich um Mitternacht ein Lied von den Puhdys. „Alt wie ein Baum.“
 
-**Lena:** „Alt wie ein Baum.“ Das ist großartig. Dann machen wir das, vor Mitternacht. Und danach Rio Reiser, für meinen Vater.
+**Lena:** „Alt wie ein Baum.“ Das ist großartig. Dann machen wir das, vor Mitternacht.
 
 **Jonas:** Ein Programm, das verbindet: Ost, West und ein Dackel. Frohe Weihnachten, Lena.
 
-**Lena:** Frohe Weihnachten, Jonas. Regel sechs: Wir wünschen uns Frohe Weihnachten, auch wenn wir müde sind.
+**Lena:** Frohe Weihnachten, Jonas. Regel sechs: Wir wünschen uns frohe Weihnachten, auch wenn wir müde sind.
 
-**Jonas:** Regel sechs. Ich mag unser Gesetzbuch. Es hat jetzt mehr Seiten als mein Arbeitsvertrag.
+**Jonas:** Regel sechs. Ich mag unser Gesetzbuch. Es ist mir inzwischen wichtiger als mein Arbeitsvertrag.
 
 **Lena:** Es hat nur eine Seite. Und sie ist voll. Gute Nacht, Jonas. Schlaf gut.
 
@@ -358,9 +358,9 @@
 
 **주요 표현**
 
-- **Meine Stimme ist wie ein Esel, aber sie hält.** – “목소리는 당나귀 같아도 버텨요.”
+- **Ich habe eine Stimme wie ein Esel, aber sie hält.** – “목소리는 당나귀 같아도 버텨요.”
 - **Er sagt etwas und nimmt es zurück.** – “말하고 나서 도로 거둬들여요.”
-- **Er hat „sehr schön“ gesagt. Das sind zwei Wörter. Das ist viel.** – “두 단어면 많이 한 거예요.”
+- **Mein Vater hat „sehr schön“ gesagt. Das sind zwei Wörter. Das ist viel.** – “두 단어면 많이 한 거예요.”
 - **Ich bin stolz auf dich. Ich kann es nur nicht sagen.** – “자랑스럽다. 다만 말로 못 할 뿐.”
 - **Dann hören wir zu.** – “그럼 우리가 들을게.”
 - **Ost, West und ein Dackel.** – “동, 서, 그리고 닥스훈트.”
@@ -372,7 +372,7 @@
 2. **Konjunktiv I (인용)** – *„sie wünsche sich ein Lied“*.
 3. **als-Satz (과거)** – *als Papa abgewaschen hat.*
 4. **Relativsatz: ein Programm, das verbindet** – 중성 관계대명사.
-5. **Perfekt Passiv-Ersatz** – *Das ist viel.*
+5. **damit-Satz** – *damit er nicht rot wird.*
 6. **-chen 지소사** – *Lenchen, Mädchen, Kätzchen.*
 7. **Imperativ + nicht** – *Lass ihn nicht vernichten.* 
 
@@ -399,9 +399,9 @@
 
 - **Heiligabend:** 독일에서는 24일 저녁에 *Bescherung*(선물 풀기)을 한다. 가게와 카페는 대부분 일찍 닫는다.
 - **Vanillekipferl:** 독일·오스트리아의 대표 크리스마스 쿠키.
-- **Pfennig / Porto:** 1931년 우편엽서 요금이 5~6 페니히 수준이었다. 실업이 심했던 세계 대공황기에는 이것도 큰 부담이었다.
+- **Pfennig / Porto:** 1931년 우편엽서 요금은 시내 5페니히, 시외 8페니히였다(작품에서는 5페니히로 설정). 실업이 심했던 세계 대공황기에는 이것도 큰 부담이었다.
 - **Weltwirtschaftskrise:** 1929년 시작된 세계 대공황. 1931~1932년 독일 실업률은 30%에 육박했다.
 - **Kassette:** 80~90년대에 가정에서 자주 쓰던 오디오 매체. 아날로그 선물로 의미가 있다.
 
 **다음 화 예고 (2부 9화)**
-12월 31일, 마지막 «Nachtschicht»가 가까워 온다. 그러나 방송 3일 전, 쾰른으로부터 예기치 못한 소식이 도착하고 Jonas의 어머니는 방송국 앞에서 처음으로 마이크를 잡는다.
+12월 31일, 마지막 «Nachtschicht»가 가까워 온다. 알렉산더 광장에는 캠핑카 스튜디오가 들어서고, 엽서는 Herr Wegener에게 전해지며, 방송 전날 리스본에서 반가운 손님이 날아온다.

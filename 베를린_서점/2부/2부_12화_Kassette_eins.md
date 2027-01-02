@@ -13,7 +13,7 @@
 
 **Jonas:** Ich habe zwei Koffer, einen Rucksack, einen Kassettenrekorder und ein Marmeladenglas mit einer Dahlienknolle. Ich sehe aus wie jemand, der auswandert.
 
-**Lena:** Du wanderst nach Köln aus, nicht nach Neuseeland. Aber ich verstehe. Papa hat dir die Knolle in die Hand gedrückt und gesagt: „Pass auf sie auf.“ Fünf Wörter. Neuer Rekord.
+**Lena:** Du wanderst nach Köln aus, nicht nach Neuseeland. Aber ich verstehe. Papa hat dir die Knolle in die Hand gedrückt und gesagt: „Pass gut auf sie auf.“ Fünf Wörter. Neuer Rekord.
 
 **Jonas:** Er hat sie in feuchtes Zeitungspapier gewickelt wie ein Baby. Im April kann ich sie auf dem Balkon einpflanzen, sagt er. Wenn ich einen Balkon habe.
 
@@ -25,7 +25,7 @@
 
 **Jonas:** Ich esse beide. Ich bin Diplomat. Lena …
 
-**Lena:** Sag nichts. Wenn du etwas sagst, weine ich, und meine Wimperntusche läuft. Ich habe heute zum ersten Mal in meinem Leben wasserfeste gekauft.
+**Lena:** Sag nichts. Wenn du etwas sagst, weine ich, und meine Wimperntusche verläuft. Ich habe heute zum ersten Mal in meinem Leben wasserfeste gekauft.
 
 **Jonas:** Du hast wasserfeste Wimperntusche für den Bahnhof gekauft. Das ist die romantischste Planung, die ich je erlebt habe.
 
@@ -33,13 +33,13 @@
 
 **Jonas:** Du hast das Gesetzbuch laminiert? Regel eins bis sechs. Und eine siebte: Wer als Erster Heimweh hat, ruft an. Egal, wie spät.
 
-**Lena:** Die siebte habe ich gerade handschriftlich dazugeschrieben. Ich musste sie einfach machen. Sie fühlt sich sehr deutsch an: geregelt und trotzdem gefühlvoll.
+**Lena:** Die siebte habe ich gerade handschriftlich dazugeschrieben. Ich musste sie einfach aufschreiben. Sie fühlt sich sehr deutsch an: geregelt und trotzdem gefühlvoll.
 
 **Jonas:** Ich nehme sie an. Lena, ich habe etwas für dich. Hier. Eine Kleinigkeit.
 
 **Lena:** Eine Schuhschachtel? Mit Löchern im Deckel? Es raschelt. Was ist da drin?
 
-**Jonas:** Mach sie nicht im Zug auf, sondern erst zu Hause.
+**Jonas:** Mach sie nicht am Bahnhof auf, sondern erst zu Hause.
 
 **Lena:** Das ist hart. Ich bin neugierig. Ich habe die Finger schon am Deckel.
 
@@ -81,7 +81,7 @@
 
 - **Das ist fast beleidigend.** – “거의 모욕적일 만큼 정시네요.” (독일철도 농담)
 - **Ich sehe aus wie jemand, der auswandert.** – “이민 가는 사람 같아요.”
-- **Pass auf sie auf.** – “잘 돌봐 줘.”
+- **Pass gut auf sie auf.** – “잘 돌봐 줘.”
 - **Ost und West in zwei Schalen.** – “동·서독이 두 그릇에.”
 - **Ich bin Diplomat.** – “저는 외교관이에요.”
 - **Wir sind Spiegelbilder.** – “우리는 거울상이에요.”
@@ -90,9 +90,9 @@
 
 **문법 포인트**
 
-1. **Dativ + aufpassen auf** – *Pass auf sie auf.* (분리동사 + auf + Akk.)
+1. **aufpassen auf (+Akk.)** – *Pass gut auf sie auf.*
 2. **damit + 종속절** – *damit sich niemand beleidigt fühlt.*
-3. **Relativsatz: Briefe von mir** – *für zwölf Wochen.*
+3. **수량 + von / für** – *Zwölf Briefe von mir, für zwölf Wochen.*
 4. **Imperativ: Mach sie nicht auf.** – 분리동사 *aufmachen* 명령형.
 5. **sich anders überlegen** – *Ich überlege es mir anders.* “마음을 바꾸다.”
 6. **wohin … auch** – *wohin du auch fährst* “네가 어디로 가든.”
@@ -122,7 +122,7 @@
 
 **Lena:** Kalle Drei. Ein Fleck. Das ist so schön. Hast du den Zettel von Herrn Falk geöffnet?
 
-**Jonas:** Im Zug, in Hannover, wie versprochen. Es stand ein Satz darauf, mit Kugelschreiber, aber er sah aus wie Kreide.
+**Jonas:** Im Zug, in Hannover, wie versprochen. Oben stand ein Satz, mit Kugelschreiber, aber er sah aus wie Kreide.
 
 **Lena:** Was steht da?
 
@@ -182,13 +182,13 @@
 
 **문법 포인트**
 
-1. **Genitiv/Dativ: gehören** – *Das Apartment gehört dem Sender.*
+1. **gehören + 3격** – *Das Apartment gehört dem Sender.*
 2. **Relativsatz: ein Fleck, der aussieht wie ein Fuchs** – 1격.
-3. **Konjunktiv II (과거 인지)** – *Sie ist kleiner, als ich dachte.*
+3. **Komparativ + als** – *Sie ist kleiner, als ich dachte.*
 4. **Imperativ du** – *Hol sie hervor und leg sie in eine Schublade.*
 5. **Perfekt: gegossen / befeuchtet** – 불규칙(*gießen*)과 규칙 동사.
 6. **als + 과거 부사절** – *als er aus Köln nach Berlin kam.*
-7. **Superlativ ohne Artikel** – *Das macht mir fast Mut.*
+7. **jemandem Mut machen** – *Das macht mir fast Mut.* “용기가 날 것 같아.”
 
 ---
 
@@ -196,11 +196,11 @@
 
 **Lena:** Donnerstag, siebter Januar. Der vierte Tag. Ich habe jeden Abend um elf angerufen, und jeden Abend um sechs habe ich dir einen Fuchs geschickt. Wie war dein Tag?
 
-**Jonas:** Laut. Freundlich. Verwirrend. Die Kollegen sagen „Moin“, „Tach“, „Hallo“, „Jeck“, und sie meinen alle dasselbe. Ich lächle und nicke wie Willi beim Warten.
+**Jonas:** Laut. Freundlich. Verwirrend. Die Kollegen sagen „Moin“, „Tach“, „Hallo“, „Na“, und sie meinen alle dasselbe. Ich lächle und nicke wie Willi beim Warten.
 
 **Lena:** Das ist die Berliner Strategie: nicken und nichts sagen.
 
-**Jonas:** Heute habe ich zum ersten Mal in der Konferenz gesprochen. Ich habe vorgeschlagen, die Sendung stärker auf die Hörer zuzuschneiden. Alle haben genickt. Dann hat jemand gesagt: „Das machen wir seit zwanzig Jahren.“ Ich habe gesagt: „Dann machen wir es mehr.“
+**Jonas:** Heute habe ich zum ersten Mal in der Konferenz gesprochen. Ich habe vorgeschlagen, die Sendung stärker auf die Hörer zuzuschneiden. Alle haben genickt. Dann hat jemand gesagt: „Das machen wir seit zwanzig Jahren.“ Ich habe gesagt: „Dann machen wir noch mehr davon.“
 
 **Lena:** Das ist sehr diplomatisch. Mein Held. Wie fühlst du dich?
 
@@ -220,7 +220,7 @@
 
 **Lena:** Was? Hast du etwa schon Brief zwei geöffnet?
 
-**Jonas:** Ja. Gestern Abend. Ich hatte kein Heimweh, ich hatte Einsamkeit. Das ist ein Unterschied, habe ich mir eingeredet. Aber auf dem Umschlag steht: „Öffnen, wenn du Heimweh hast.“ Ich hatte es nach vier Tagen.
+**Jonas:** Ja. Gestern Abend. Ich hatte kein Heimweh, ich war nur einsam. Das ist ein Unterschied, habe ich mir eingeredet. Aber auf dem Umschlag steht: „Öffnen, wenn du Heimweh hast.“ Ich hatte es nach drei Tagen.
 
 **Lena:** Das ist Regel eins: Ehrlichkeit. Du hast es gestanden. Gut. Was stand drin?
 
@@ -234,15 +234,15 @@
 
 **Jonas:** Es ist schlecht. Es hat nur zwei Akkorde und einen Text über eine Dahlienknolle. Aber ich spiele es dir am Wochenende vor.
 
-**Lena:** Am Wochenende. Ich komme Freitag. Ich habe das Ticket schon gekauft. Mit Flexpreis.
+**Lena:** Am Wochenende. Ich komme Freitag. Ich habe das Ticket schon gekauft. Zum Flexpreis.
 
-**Jonas:** Du hast Flexpreis gekauft! Du lernst. Das war meine Idee.
+**Jonas:** Du hast zum Flexpreis gebucht! Du lernst. Das war meine Idee.
 
 **Lena:** Das war deine Idee, aber ich habe sie bezahlt. Ich habe etwas gelernt: Nicht jede geteilte Idee kostet nichts. Manchmal kostet sie Geld.
 
-**Jonas:** Philosophie am Telefon. Das mag ich. Heute ist Donnerstag. Noch zweimal schlafen, dann sehe ich dich.
+**Jonas:** Philosophie am Telefon. Das mag ich. Heute ist Donnerstag. Noch einmal schlafen, dann sehe ich dich.
 
-**Lena:** Noch zweimal. Ich fahre um zwölf und bin um sechzehn Uhr da. Nein, eher um siebzehn Uhr. Mit Verspätung.
+**Lena:** Nur noch einmal. Ich fahre um zwölf und bin um sechzehn Uhr da. Nein, eher um siebzehn Uhr. Mit Verspätung.
 
 ### 📚 Szene 3 해설
 
@@ -270,16 +270,16 @@
 - **Du bist ein Genie.** – “천재네요.”
 - **Heimweh ist der Beweis, dass du ein Zuhause hast.** – “향수병은 돌아갈 집이 있다는 증거.”
 - **Mach daraus Musik.** – “그걸 음악으로 만들어 봐.”
-- **Noch zweimal schlafen.** – “두 밤만 더 자면.”
+- **Noch einmal schlafen.** – “하룻밤만 더 자면.”
 
 **문법 포인트**
 
 1. **seit + gestern** – *Röggelchen kenne ich seit gestern.*
 2. **Perfekt + Dativ-Reflexiv** – *Das habe ich mir eingeredet.*
-3. **Konjunktiv II – 가정** – *… es mehr machen.* (직설법)
+3. **zuschneiden auf (+Akk.)** – *die Sendung stärker auf die Hörer zuschneiden.* “청취자에게 맞추다.”
 4. **Relativsatz: die Gitarre, die ich gefunden habe** – 4격.
 5. **dass-Satz mit Beweis** – *der Beweis, dass du ein Zuhause hast.*
-6. **vor + Zahl: vor drei Wochen** – 과거 시점.
+6. **etwa (의문문)** – *Hast du etwa schon Brief zwei geöffnet?* “설마 벌써 ~?”
 7. **Präsens-Futur** – *Ich komme Freitag.*
 
 ---
@@ -288,7 +288,7 @@
 
 **Jonas:** Freitag, siebzehn Uhr dreißig. Köln Hauptbahnhof, Gleis drei. Plus zwanzig. Ich stehe seit einer halben Stunde hier, mit einem Strauß Tulpen. Keine Dahlien im Januar.
 
-**Lena:** Tulpen! Du weißt, dass ich keine Rosen vertrage. Du hast aufgepasst. Ich steige aus. Ich sehe dich. Du hast die Brille mit dem schwarzen Rahmen an.
+**Lena:** Tulpen! Du weißt, dass ich keine Rosen vertrage. Du hast aufgepasst. Ich steige aus. Ich sehe dich. Du hast die Brille mit dem schwarzen Rahmen auf.
 
 **Jonas:** Du hast die Kornblume im Knopfloch. Die getrocknete von Herrn Wegener. Du hast sie mitgenommen!
 
@@ -342,7 +342,7 @@
 
 | 독일어 | 뜻 | 비고 |
 |---|---|---|
-| die Tulpe, -n | 튤립 | Lena는 장미만 못 견딤 |
+| die Tulpe, -n | 튤립 | Lena는 장미·백합·라일락 알레르기, 튤립은 괜찮음 |
 | zerbröseln | 부서지다 | *zerbröselt* |
 | das Knopfloch | 단춧구멍 | |
 | verstimmt | 음이 맞지 않는 | |
@@ -362,12 +362,12 @@
 - **Es gibt etwas, aber es ist nichts Schlimmes.** – “있긴 한데 나쁜 건 아니에요.” (3부 복선)
 - **Wie läuft’s?** – “어떻게 지내?”
 - **Das ist die beste Art zu warten: wenn man weiß, worauf.** – “무엇을 기다리는지 알면 기다림도 좋다.”
-- **Dort wohnt bis April ein Mann, der dich liebt.** – “4월까지 널 사랑하는 남자가 사는 곳.”
+- **Dort wohnt bis April ein Mann, der dich liebt.** – “4월까지 거기엔 너를 사랑하는 남자가 살아.”
 
 **문법 포인트**
 
 1. **Verben mit Präposition** – *sich freuen auf (+Akk.)*, *abhängen von (+Dat.)*.
-2. **worauf** – *wenn man weiß, worauf.* 전치사 부사 의문.
+2. **worauf** – *wenn man weiß, worauf.* 전치사+의문사 결합형(*wo(r)-*).
 3. **seit + Zeitdauer** – *seit einer halben Stunde.*
 4. **Dativ: jemandem den Koffer tragen** – *Man trägt Gästen den Koffer.*
 5. **Relativsatz: ein Mann, der dich liebt** – 1격.
@@ -396,7 +396,7 @@
 **문화 노트**
 
 - **Köln – Röggelchen & Mett:** 라인란트의 대표 아침 빵과 곁들임. 베를린의 *Schrippe*와 대비된다.
-- **„Moin“:** 북독일 인사. 쾰른에서도 자주 쓰이지만 사투리 인사가 섞인다.
+- **„Moin“:** 본래 북독일 인사. 쾰른에서는 *Tach* 같은 라인 지방식 인사를 더 흔히 듣는다.
 - **Hecht im Karpfenteich:** 조용한 곳에 활기를 불어넣는 사람을 가리키는 비유.
 - **Kassettenrekorder:** 90년대까지 널리 쓰인 카세트 녹음기. 아날로그 선물로 의미가 있다.
 - **Dahlienknolle:** 달리아는 구근을 겨울에 저장했다가 봄에 심는다.

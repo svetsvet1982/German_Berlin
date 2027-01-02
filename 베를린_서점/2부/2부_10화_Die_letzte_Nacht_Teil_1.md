@@ -47,7 +47,7 @@
 
 **Jonas:** Das Fenster beschlägt. Draußen stehen jetzt dreihundert Menschen. Ich sehe Kerzen. Ich sehe Herrn Ali mit einem Tablett Tee.
 
-**Lena:** Und Selin steht auf dem Dach und filmt. Sie sagt, wir sind schon auf Platz eins der sozialen Netzwerke.
+**Lena:** Und Selin steht auf dem Dach und filmt. Sie sagt, wir sind schon die Nummer eins in den sozialen Netzwerken.
 
 **Jonas:** Das ist mir egal. Ich möchte nur, dass jemand zuhört. Und heute hört jemand zu.
 
@@ -89,7 +89,7 @@
 
 1. **Passiv Präteritum** – *„Sie wurde im Mai 1931 geschrieben.“*
 2. **Konjunktiv I (인용)** – *„Sie sagt, sie habe 1961 gewohnt.“*
-3. **Konjunktiv II – 기대와 달랐을 때** – *Ich dachte, Radio sei ein kalter Ort.* (Konj. I식 *sei* 사용 – 간접적 생각)
+3. **dachte + 접속법** – *Ich dachte, Radio sei ein kalter Ort.* (지금은 아니라고 깨달은 생각을 *sei*(접속법 I)로 옮김. *wäre*도 가능.)
 4. **Relativsatz: ein Mann, der das getan hat** – 1격.
 5. **ohne … zu** – *ohne zu zittern.*
 6. **Nebensatz mit bevor** – *bevor Sie angefangen haben.*
@@ -99,7 +99,7 @@
 
 ## Szene 2 – Guten Morgen, Elke (좋은 아침, Elke)
 
-**Lena:** Es ist zwanzig Uhr. Karte zwei liegt vor mir. Datum: sechsundzwanzigster April. „Fünf Pfennig sind ein Brötchen.“ Jonas liest sie gerade. Ich höre ihm zu wie ihr.
+**Lena:** Es ist neunzehn Uhr. Karte zwei liegt vor mir. Datum: sechsundzwanzigster Mai. „Fünf Pfennig sind ein Brötchen.“ Jonas liest sie gerade. Ich höre ihm zu wie ihr.
 
 **Jonas:** Karte zwei ist gelesen. Und jetzt das Telefon. Leitung zwei. Guten Abend! Moment, die Stimme sagt: „Hier ist der Nachbar von unten.“
 
@@ -119,19 +119,19 @@
 
 **Jonas:** Sie wollen sich morgen treffen. Kaffee im dritten Stock. Er sagt, er bringt Kuchen mit. Sie sagt: „Mohnkuchen.“ Er sagt: „Ich backe nicht.“ Sie sagt: „Dann bringen Sie Mohn.“
 
-**Lena:** Mohn! Wenn ich wetten würde, wäre das der Anfang einer Liebesgeschichte. Danke, ihr beiden. Und jetzt … was ist das?
+**Lena:** Mohn! Ich würde wetten, das ist der Anfang einer Liebesgeschichte. Danke, ihr beiden. Und jetzt … was ist das?
 
 **Jonas:** Leitung vier. Ein Mann. Er sagt nichts. Ich höre ihn atmen. Dann sagt er: „Guten Morgen.“
 
 **Lena:** Der Mann mit dem Zettel! Der „Guten Morgen“-Mann. Frau Yilmaz hat gesagt, er wirft jeden Tag denselben Zettel ein. Er hat jetzt zum ersten Mal angerufen.
 
-**Jonas:** Er sagt: „Ich bin Herr Schubert, einundsiebzig. Meine Frau Elke ist vor vier Jahren gestorben. Ich habe ihr jeden Morgen ‚Guten Morgen‘ gesagt, im Bett. Seit sie tot ist, sage ich es einem Zettel.“
+**Jonas:** Er sagt: „Ich bin Herr Schubert, einundsiebzig. Meine Frau Elke ist vor vier Jahren gestorben. Ich habe ihr jeden Morgen ‚Guten Morgen‘ gesagt, im Bett. Seit es die Zettelkästen gibt, sage ich es einem Zettel.“
 
 **Lena:** Herr Schubert, wir sind sehr gerührt. Möchten Sie es noch einmal sagen, hier, jetzt, im Radio? Ganz Berlin hört zu.
 
 **Jonas:** Er schweigt. Ich höre, wie er schluckt. Dann sagt er laut und klar: „Guten Morgen, Elke.“ Und draußen vor dem Wohnwagen sagen dreihundert Menschen: „Guten Morgen, Elke.“
 
-**Lena:** Es ist acht Uhr abends, aber alle sagen „Guten Morgen“. Ich habe Gänsehaut. Meine Stimme ist weg.
+**Lena:** Es ist sieben Uhr abends, aber alle sagen „Guten Morgen“. Ich habe Gänsehaut. Meine Stimme ist weg.
 
 **Jonas:** Herr Schubert sagt: „Danke. Jetzt kann ich wieder schlafen.“ Er legt auf. Wir spielen für ihn das Wiegenlied von Brahms: „Guten Abend, gut’ Nacht“.
 
@@ -177,7 +177,7 @@
 
 **문법 포인트**
 
-1. **Konjunktiv II – 가정** – *„Wenn ich wetten würde, …“*
+1. **Konjunktiv II – 가정** – *„Ich würde wetten, …“*
 2. **Gleichzeitigkeit: gleichzeitig** – 동시 발화.
 3. **Relativsatz: der, der den Paketboten angeschrien hat** – 지시대명사 + 관계절.
 4. **seit + 현재** – *Die beiden wohnen seit zwölf Jahren im selben Haus.*
@@ -205,9 +205,9 @@
 
 **Lena:** Das ist der schönste Satz des Abends. Weiter.
 
-**Jonas:** Brief zwei, 1961: „Liebe Ursel, heute Morgen ist die Straße gesperrt. Sie bauen eine Mauer, mitten durch die Bernauer Straße. Ich habe gesehen, wie ein Mann aus dem Fenster gesprungen ist. Er wurde von einem Tuch aufgefangen.“
+**Jonas:** Brief zwei, 1961: „Liebe Ursel, heute Morgen ist die Straße gesperrt. Sie bauen eine Mauer, mitten durch die Bernauer Straße. Ich habe gesehen, wie ein Mann aus dem Fenster gesprungen ist. Er wurde mit einem Tuch aufgefangen.“
 
-**Lena:** Von einem Tuch. Das ist ein Bild, das ich zeichnen werde. Das Sprungtuch.
+**Lena:** Mit einem Tuch. Das ist ein Bild, das ich zeichnen werde. Das Sprungtuch.
 
 **Jonas:** Sie sagt: „Ursel war meine Schwester. Sie war im Westen. Wir haben uns zwei Jahrzehnte nicht gesehen.“ Und Ursel ruft nicht an. Sie ist vor zehn Jahren gestorben.
 
@@ -215,7 +215,7 @@
 
 **Jonas:** Brief drei, 1989: „Liebe Ursel, ich bin heute durch das Tor gegangen, Bornholmer Straße. Ich habe geweint, und die Wachen haben auch geweint. Du fehlst mir. Ich komme bald. Deine Gerda.“
 
-**Lena:** Oma Gerda war auch an der Bornholmer Straße! Dort, wo meine Eltern und deine Eltern waren. Das ist die Stelle, an der sich alles trifft.
+**Lena:** Oma Gerda war auch an der Bornholmer Straße! Dort, wo mein Vater und deine Eltern waren. Das ist die Stelle, an der sich alles trifft.
 
 **Jonas:** Sie sagt: „Ich habe damals einen jungen Mann gesehen, der immer wieder rief: Das glaubt mir meine Frau nicht! Sie ist im achten Monat schwanger!“
 
@@ -223,11 +223,11 @@
 
 **Jonas:** Er hat an diesem Abend alles gesagt. Er hat es nur nie wiederholt. Und meine Mutter stand eine Straße weiter, mit mir im Bauch.
 
-**Lena:** Du im Bauch und ich im Bauch, ein paar Meter voneinander. Du bist im Frühling geboren, ich im Dezember. Wir waren beide dort.
+**Lena:** Du im Bauch deiner Mutter an der Grenze, ich im Bauch meiner Mutter zu Hause im Wedding. Du bist im Frühling geboren, ich im Dezember. Fast wären wir beide dort gewesen.
 
-**Jonas:** Unser Leben hat dort angefangen. Das ist der schönste Zufall, den ich je erlebt habe.
+**Jonas:** Unsere Geschichte hat dort angefangen. Das ist der schönste Zufall, den ich je erlebt habe.
 
-**Lena:** Er ist nicht einmal ein Zufall. Er ist eine Geschichte. Aber wir müssen weitermachen. Der letzte Brief der Stunde?
+**Lena:** Das ist nicht bloß ein Zufall. Das ist eine Geschichte. Aber wir müssen weitermachen. Der letzte Brief der Stunde?
 
 **Jonas:** Brief vier, vor einer Woche geschrieben: „Liebe Zukunft, ich weiß nicht, wer du bist, aber ich wünsche dir, dass du Zeit hast, Briefe zu lesen. Sie sind das Beste, was Menschen können. Deine Gerda.“
 
@@ -263,16 +263,16 @@
 - **Du fehlst mir.** – “네가 그리워.” (직역: 내게 네가 부족하다)
 - **Liebe Zukunft** – “미래에게.”
 - **Das ist die Stelle, an der sich alles trifft.** – “모든 것이 만나는 지점.”
-- **Er ist nicht einmal ein Zufall. Er ist eine Geschichte.** – “우연이 아니라 이야기.”
+- **Das ist nicht bloß ein Zufall. Das ist eine Geschichte.** – “단순한 우연이 아니라 하나의 이야기.”
 - **Das Jahr hat noch achtundfünfzig Minuten.** – “올해는 58분 남았어요.”
 
 **문법 포인트**
 
 1. **Konjunktiv I** – *„Sie sagt, sie müsse ihre Hände beschäftigen, sonst fange sie an zu zittern.“*
-2. **Passiv Präteritum** – *Er wurde von einem Tuch aufgefangen.*
+2. **Passiv Präteritum** – *Er wurde mit einem Tuch aufgefangen.*
 3. **fehlen + Dativ** – *Du fehlst mir.* 주어가 그리운 대상.
 4. **Relativsatz: eine Stelle, an der …** – *an der sich alles trifft.*
-5. **als Kind/damals** – *Ich habe damals einen Mann gesehen …*
+5. **als Kind/damals** – *Ich habe damals einen jungen Mann gesehen …*
 6. **Superlativ + Relativsatz** – *der schönste Zufall, den ich je erlebt habe.*
 7. **Infinitiv mit zu** – *Ich wünsche dir, dass du Zeit hast, Briefe zu lesen.*
 
@@ -290,7 +290,7 @@
 
 **Lena:** Sie liest ruhig. Ich sehe sie durch das Fenster, mit dem Zettel in der Hand. Sie bebt ein bisschen.
 
-**Jonas:** Sie liest: „Ich möchte mich bei euch allen bedanken, weil mein Sohn seit zehn Jahren Radio macht und ich ihm nie gesagt habe: Ich bin stolz auf dich.“ Mama, du hast „stolz“ gesagt.
+**Jonas:** Sie liest: „Ich möchte mich bei euch allen bedanken. Mein Sohn macht seit zehn Jahren Radio, und ich habe ihm nie gesagt: Ich bin stolz auf dich.“ Mama, du hast „stolz“ gesagt.
 
 **Lena:** Das ist wie bei Papa. Die Eltern sagen es spät, aber sie sagen es.
 
@@ -316,7 +316,7 @@
 
 **Jonas:** Hier ist er: „Hier ist Hans-Jürgen Vogt. Wedding.“ Dann schweigt er. Das ist eine Radiopause von fünf Sekunden. Eine halbe Ewigkeit.
 
-**Lena:** Er sagt: „Lenchen. Frohes neues Jahr.“ Und er legt auf. Das war alles.
+**Lena:** Er sagt: „Lenchen. Guten Rutsch, Kind.“ Und er legt auf. Das war alles.
 
 **Jonas:** Das waren vier Wörter. Das ist ein Rekord. Und es war das Schönste, was ich in dieser Sendung gehört habe.
 
@@ -328,7 +328,7 @@
 
 **Jonas:** Zwei, eins … Frohes neues Jahr, Berlin!
 
-**Lena:** Frohes neues Jahr! Die Böller beginnen. Der Himmel über dem Alex wird rot und grün und gold. Die Menschen umarmen sich. Solange jemand zuhört, senden wir.
+**Lena:** Frohes neues Jahr! Die Böller gehen los. Der Himmel über dem Alex wird rot und grün und gold. Die Menschen umarmen sich. Solange jemand zuhört, senden wir.
 
 ### 📚 Szene 4 해설
 
@@ -340,13 +340,13 @@
 | der Ehrgeiz | 야망, 열의 | |
 | beben | 떨다 | |
 | der Chor | 합창 | |
-| abgestimmt | 음정·박자가 맞춘 | *unabgestimmt* = 맞지 않는 |
+| abgestimmt | 음정·박자가 맞는 | *unabgestimmt* = 맞지 않는 |
 | schief | 음이 어긋난 | |
 | zwingen (zwang) | 강요하다 | *gezwungen* |
 | die Ewigkeit | 영원 | |
 | der Rekord | 기록 | |
 | der Böller | 폭죽 | |
-| rücken | 옮기다, 바로잡다 | *zurechtrücken* |
+| zurechtrücken | 바로잡다 | *die Fliege zurechtrücken* |
 
 **주요 표현**
 
@@ -361,7 +361,7 @@
 **문법 포인트**
 
 1. **Konjunktiv I (간접화법)** – *„Sie sagt, sie traue dem Mikrofon nicht, deshalb nehme sie das Telefon.“*
-2. **seit + 현재 완료** – *seit zehn Jahren Radio macht.*
+2. **seit + 현재형** – *Mein Sohn macht seit zehn Jahren Radio.*
 3. **Imperativ: Lena, hör mir zu** – *zuhören* 분리동사.
 4. **Zählen: zehn, neun, acht …** – 카운트다운.
 5. **soll + 부정 요구** – *Renate soll mitsingen.*
@@ -381,7 +381,7 @@
 5. Er hat es mir an den Augen angesehen. (눈빛을 보고 알았어요)
 6. Du fehlst mir. (네가 그리워)
 7. Du hast meine Stimme. (네가 내 목소리를 갖고 있어)
-8. Er ist nicht einmal ein Zufall. Er ist eine Geschichte. (우연이 아니라 이야기)
+8. Das ist nicht bloß ein Zufall. Das ist eine Geschichte. (단순한 우연이 아니라 이야기)
 9. Eine halbe Ewigkeit. (한참)
 10. Aber irgendwann scheint die Sonne. (하지만 언젠가 해는 뜬다)
 11. Egal, was jetzt kommt: Ich bin froh, dass du es bist. (뭐가 오든 당신이라서 다행)

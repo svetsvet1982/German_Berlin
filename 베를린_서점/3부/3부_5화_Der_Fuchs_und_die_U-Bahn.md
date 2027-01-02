@@ -13,7 +13,7 @@
 
 **Jonas:** Ich bin geflohen, vor Konfetti, Kamelle und Kopfschmerzen. Aber jetzt bin ich hier. Ich rieche Farbe und Kaffee. Das ist der Geruch von Berlin. Was liegt da auf dem Tisch?
 
-**Lena:** Die Druckfahnen. Die erste Fassung meines Buches: „Der Fuchs und die U-Bahn“. Vierzig Seiten, auf dickem Papier. Ich habe sie gestern bekommen. Ich habe sie nicht angefasst.
+**Lena:** Die Druckfahnen. Die erste gesetzte Fassung meines Buches: „Der Fuchs und die U-Bahn“. Vierzig Seiten, auf dickem Papier. Ich habe sie gestern bekommen. Ich habe sie nicht angefasst.
 
 **Jonas:** Du hast sie seit gestern nicht angefasst? Lena, das ist dein Buch!
 
@@ -27,7 +27,7 @@
 
 **Lena:** Hier. Du bist der Leser, ich bin die Autorin. Wir lesen laut. Seite eins: „Der Fuchs wohnte im Keller der U-Bahn-Station Schlesisches Tor. Er hatte ein Bett aus Zeitungspapier und eine Mütze aus vergessenen Handschuhen.“
 
-**Jonas:** Das ist schön. Vergessene Handschuhe. Ich liebe diesen Fuchs. Aber da ist ein Fehler: „Zeitungspapier“ hast du mit zwei „p“ geschrieben, und das dritte fehlt.
+**Jonas:** Das ist schön. Vergessene Handschuhe. Ich liebe diesen Fuchs. Aber da ist ein Fehler: Hier steht „Zeitungpapier“. Das „s“ in der Mitte fehlt.
 
 **Lena:** Mist! Wirklich? Zeig. Ein Tippfehler. Ich habe zwei Jahre daran gearbeitet, und gleich ist ein Fehler da.
 
@@ -86,7 +86,7 @@
 - **Das bist du nicht. Das ist ein Archetyp.** – “당신이 아니라 원형 인물이에요.”
 - **Das hat mich noch nie jemand gefragt.** – “아무도 내게 그걸 물어본 적이 없어요.”
 - **Denn den Mann sah sie nicht.** – *denn / den* 구분 암기문.
-- **Das hat mich am meisten Mut gekostet.** – “가장 큰 용기가 들었어요.”
+- **Das ist die Seite, die mich am meisten Mut gekostet hat.** – “가장 큰 용기가 필요했던 쪽이에요.”
 
 **문법 포인트**
 
@@ -124,7 +124,7 @@
 
 **Jonas:** Sie sagt: „Ich habe das Cover blau gelassen. Der Vertrieb hat verloren. Aber ich möchte, dass Sie wissen: Das Cover ist ein Risiko. Wenn das Buch nicht läuft, bin ich schuld.“
 
-**Lena:** Sie nimmt die Verantwortung auf sich. Das ist die beste Chefin der Welt. Ich möchte sie umarmen.
+**Lena:** Sie nimmt die Verantwortung auf sich. Das ist die beste Lektorin der Welt. Ich möchte sie umarmen.
 
 **Jonas:** Mach das. Sie breitet die Arme aus. Du umarmst sie. Ich stehe daneben und fühle mich wie ein Ehemann bei der Geburt: überflüssig und glücklich.
 
@@ -138,9 +138,9 @@
 
 **Lena:** Das ist ein schöner Gedanke. „Und“ verbindet, „in“ trennt. Der Fuchs gehört nicht in die U-Bahn, er gehört dazu. Das ist mein Titel.
 
-**Jonas:** Sie schreibt ihn auf. „Der Fuchs und die U-Bahn.“ Sie sagt: „Gut, dass ich einen Radiomann dabeihatte.“ Ich bin stolz wie ein Esel.
+**Jonas:** Sie schreibt ihn auf. „Der Fuchs und die U-Bahn.“ Sie sagt: „Gut, dass ich einen Radiomann dabeihatte.“ Ich bin stolz wie Oskar.
 
-**Lena:** Stolz wie ein Esel, das ist ein Radiomoderator. Ich glaube, sie nimmt dich bei Gelegenheit als Sprecher fürs Hörbuch. Das hat sie schon angedeutet.
+**Lena:** Stolz wie Oskar, das ist typisch Radiomoderator. Ich glaube, sie nimmt dich bei Gelegenheit als Sprecher fürs Hörbuch. Das hat sie schon angedeutet.
 
 **Jonas:** Sie sagt: „Und das Hörbuch zum Fuchs? Das spricht Herr Brandt.“ Ich sage: „Gern.“ Sie sagt: „Und die Geschichte von Hanna und Willi?“ Ich sage: „Auch.“ Sie klatscht.
 
@@ -176,7 +176,7 @@
 - **Wenn das Buch nicht läuft, bin ich schuld.** – “책이 안 팔리면 제 책임이에요.”
 - **Ich fühle mich wie ein Ehemann bei der Geburt.** – “출산 때 남편처럼 쓸모없고 행복해요.”
 - **„Und“ verbindet, „in“ trennt.** – “‘그리고’는 잇고 ‘안에’는 가른다.”
-- **Ich bin stolz wie ein Esel.** – “무척 뿌듯해요.” 농담조.
+- **Ich bin stolz wie Oskar.** – “무척 뿌듯해요.” 농담조.
 - **Ich bin dabei, solange du mich lässt.** – “당신이 허락하는 한 곁에 있을게요.”
 
 **문법 포인트**
@@ -187,7 +187,7 @@
 4. **Relativsatz: das schönste Cover, das ich je gesehen habe** – 최상급.
 5. **dass-Satz mit Wunsch** – *Ich möchte, dass Sie wissen: …*
 6. **Dativ: mit dem Vertrieb** – *Streit mit dem Vertrieb.*
-7. **Perfekt: dabeihaben** – *Gut, dass ich einen Radiomann dabeihatte.*
+7. **Präteritum: dabeihaben** – *Gut, dass ich einen Radiomann dabeihatte.*
 
 ---
 
@@ -227,7 +227,7 @@
 
 **Lena:** Er hat draußen gewartet. Drei Stunden lang, im Regen. Sie hat ihn erst bemerkt, als der Laden schloss. Da stand er mit nassen Haaren. Und Mama hat gefragt: „Willst du hereinkommen?“ Und er hat gesagt: „Ja.“ Das war sein erstes Wort.
 
-**Jonas:** Das ist wie Willi am Bahnhof. Er hat drei Stunden gewartet und nichts gesagt.
+**Jonas:** Das ist wie Willi am Bahnhof. Er hat auch stundenlang gewartet und nichts gesagt.
 
 **Lena:** Genau. Die Männer in meiner Familie warten und schweigen. Und die Frauen fragen: „Willst du hereinkommen?“ Das ist unser Gesetzbuch.
 
@@ -241,7 +241,7 @@
 
 **Jonas:** Ich binde einen Strauß. Zum ersten Mal in meinem Leben. Er wird schief, aber er ist von mir. Hier, Lena. Tulpen: gelb, weiß, rot. Rot für Liebe, weiß für Frieden, gelb für Verzeihung.
 
-**Lena:** Für Verzeihung? Hast du mir etwas zu verzeihen? Oder ist das einfach die Tulpenfarbe?
+**Lena:** Für Verzeihung? Muss ich dir etwas verzeihen? Oder ist das einfach die Tulpenfarbe?
 
 ### 📚 Szene 3 해설
 
@@ -275,7 +275,7 @@
 **문법 포인트**
 
 1. **Relativsatz: eine Frau, deren Mutter Blumenhändlerin ist** – 2격 관계대명사.
-2. **Perfekt von beobachten** – *Sie beobachtet mich seit einer Stunde.*
+2. **seit + Präsens** – *Sie beobachtet mich seit einer Stunde.*
 3. **ihm/ihr + Dativ + Akkusativ** – *der erste Strauß, den Papa ihr geschenkt hat.*
 4. **Relativsatz: etwas, das sie noch nie erzählt hat** – 4격 중성.
 5. **als + Präteritum** – *als der Laden schloss.*

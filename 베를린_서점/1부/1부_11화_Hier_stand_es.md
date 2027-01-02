@@ -3,7 +3,7 @@
 **배경:** 목요일 오후 Buchhandlung Kowalski → 금요일 수선집 → 토요일 저녁 샬로텐부르크
 **인물:** **Lena Vogt** · **Jonas Brandt** (Clara, Thomas, Frau Kowalski는 대사 없이 등장하며, 그들의 말은 두 사람이 전달한다)
 **난이도:** A2 ~ B2 (일부 C1)
-**이전 줄거리:** 빈티지 가게에서 정장과 드레스를 산 두 사람. Clara와 Thomas가 파티보다 먼저 베를린에 도착해 목요일에 헌책방에서 만나자고 했다.
+**이전 줄거리:** 빈티지 가게에서 정장을 사고 드레스까지 맞춰 본 두 사람. Clara와 Thomas가 파티보다 먼저 베를린에 도착해 목요일에 헌책방에서 만나자고 했다.
 
 ---
 
@@ -92,14 +92,14 @@
 3. **Verb + Dativ: beibringen** – *Die Bücher haben ihr Deutsch beigebracht.*
 4. **Modalverb müssen (추측)** – *Das müssen sie sein.*
 5. **Reflexiv: sich vorstellen (+Dat.)** – *Ich habe sie mir vorgestellt.*
-6. **als Antwort: doch / ja** – *Ja, ich hatte überlegt …*
+6. **Plusquamperfekt** – *Ich hatte eigentlich überlegt, nur zu lächeln.* “원래는 웃기만 할까 했었어요.”
 7. **Präteritum vs. Perfekt** – *kamen* (서술체) vs. *ist aufgewachsen.*
 
 ---
 
 ## Szene 2 – Die durchgestrichene Nummer (줄 그어진 번호)
 
-**Jonas:** Thomas steht vor dem Regal. Er hat die Hand auf das dritte Brett gelegt. Er sagt nichts.
+**Jonas:** Thomas steht vor dem Regal. Er hat die Hand auf das dritte Brett gelegt. Er sagt nur: „Hier stand es. Genau hier.“
 
 **Lena:** Clara steht neben ihm. Sie hat Tränen in den Augen. Sie sagt: „Hier lag es also. Hier hat es gewartet.“
 
@@ -127,17 +127,17 @@
 
 **Lena:** Clara fragt, ob wir Zeit haben. Sie möchte uns ihre Geschichte erzählen. Nicht am Telefon, sondern bei einer Tasse Tee.
 
-**Jonas:** Frau Kowalski hat schon eingeschenkt. Sechs Tassen. Sie hat sich selbst dazugerechnet.
+**Jonas:** Frau Kowalski hat schon eingeschenkt. Fünf Tassen. Sie hat sich selbst dazugerechnet.
 
-**Lena:** Sie gehört dazu. Das habe ich doch gesagt.
+**Lena:** Sie gehört dazu. Das hast du doch selbst gesagt.
 
-**Jonas:** Clara erzählt: Sie hat Thomas mit achtzehn kennengelernt, im Mathe-Leistungskurs. Er hat die Hausaufgaben gemacht, sie die gute Laune.
+**Jonas:** Clara erzählt: Sie hat Thomas schon als Kind kennengelernt, und im Mathe-Leistungskurs saßen sie nebeneinander. Er hat die Hausaufgaben gemacht, sie die gute Laune.
 
 **Lena:** Eine Arbeitsteilung. Und die durchgestrichene Nummer?
 
 **Jonas:** Thomas sagt, er habe sich bei der ersten Ziffer verschrieben. Er hat die Zahl durchgestrichen und neu geschrieben, weil er so nervös war.
 
-**Lena:** Das ist so menschlich. Die durchgestrichene Nummer war gar kein Geheimnis, nur ein Tippfehler.
+**Lena:** Das ist so menschlich. Die durchgestrichene Nummer war gar kein Geheimnis, nur ein Schreibfehler.
 
 **Jonas:** Das Leben besteht aus durchgestrichenen Nummern.
 
@@ -165,7 +165,7 @@
 | die Arbeitsteilung | 분업 | |
 | verschreiben (verschrieb) | 잘못 쓰다 | *sich verschreiben* |
 | die Ziffer, -n | 숫자 | |
-| der Tippfehler | 오타 | |
+| der Schreibfehler | 잘못 쓴 것 | *sich verschreiben* |
 | das Geheimnis, -se | 비밀 | |
 
 **주요 표현**
@@ -175,7 +175,7 @@
 - **Obrigada.** – (여성이 말할 때) “고맙습니다.”
 - **Die richtige Entscheidung.** – “옳은 결정.”
 - **Das Leben besteht aus durchgestrichenen Nummern.** – 격언풍 문장.
-- **Das habe ich doch gesagt.** – “내가 말했잖아요.”
+- **Das hast du doch selbst gesagt.** – “당신이 직접 그렇게 말했잖아요.”
 - **Die Bierdeckel-Leute.** – “컵받침 사람들.”
 
 **문법 포인트**
@@ -216,7 +216,7 @@
 
 **Jonas:** Ich bringe die Schallplatte mit.
 
-**Lena:** Ich habe keinen Plattenspieler im Atelier. Aber Mira hat einen in ihrem Zimmer. Ein altes Ding.
+**Lena:** Ich habe keinen Plattenspieler im Atelier. Aber Mira hat einen in ihrer Ecke. Ein altes Ding.
 
 **Jonas:** Ein altes Ding ist genau das, was ich am liebsten habe.
 
@@ -234,11 +234,11 @@
 
 **Lena:** Das ist ein Zeichen von Vertrauen. Ich bleibe.
 
-**Jonas:** Guten Tag, Herr Falk. Ja, ich bin gerade bei einem Schneider. Nein, es ist nichts Schlimmes. Er sagt, er verstehe, dass ich Zeit brauche. Aber er braucht bis Montag eine Antwort, ob ich zum Kennenlernen nach Köln komme.
+**Jonas:** Guten Tag, Herr Falk. Ja, ich bin gerade bei einem Schneider. Nein, es ist nichts Schlimmes. Er sagt, er verstehe, dass ich Zeit brauche. Aber er braucht bis morgen eine Antwort, ob ich zum Kennenlernen nach Köln komme.
 
-**Lena:** Bis Montag? Das ist früher als abgemacht.
+**Lena:** Bis morgen? Das ist früher als abgemacht.
 
-**Jonas:** Ich habe ihm gesagt, dass ich bis zum Fünfzehnten Zeit habe, wie vereinbart. Und dass ich das Wochenende vom Zweiundzwanzigsten für Köln reserviert habe. Er hat gefragt: „Mit wem?“
+**Jonas:** Ich habe ihm gesagt, dass ich bis zum Fünfzehnten Zeit habe, wie vereinbart. Und dass ich das Wochenende vom Einundzwanzigsten für Köln reserviert habe. Er hat gefragt: „Mit wem?“
 
 **Lena:** Und was hast du gesagt?
 
@@ -281,7 +281,7 @@
 4. **wie ein normaler Mensch** – 비교.
 5. **Zeitangaben: bis zum + 서수** – *bis zum Fünfzehnten.*
 6. **Dass-Satz** – *Ich habe versprochen, dir immer sofort zu sagen, was los ist.*
-7. **Modalverb: sollen + Perfekt** – *Wir sollten üben.* (제안)
+7. **sollten (Konjunktiv II)** – *Dann sollten wir üben.* 부드러운 제안.
 
 ---
 
@@ -307,7 +307,7 @@
 
 **Lena:** Das ist selten, Herr Radiomoderator. Keine Worte?
 
-**Jonas:** Nur eins: Wow. Das reicht nicht, aber es ist das einzige, das ich habe.
+**Jonas:** Nur eins: Wow. Das reicht nicht, aber es ist das Einzige, das ich habe.
 
 **Lena:** Du siehst auch gut aus. Der Anzug sitzt perfekt. Und die Krawatte passt zu meinem Kleid, genau wie Herr Demirel gesagt hat.
 
@@ -358,7 +358,7 @@
 **주요 표현**
 
 - **Dann bringen Sie sie mit.** – “그럼 그분도 데려오세요.”
-- **Das ist eine Aufgabe, kein Problem.** – “문제가 아니라 과제예요.”
+- **Es ist kein Problem. Es ist eine Aufgabe.** – “문제가 아니라 과제예요.”
 - **Schluss mit …** – “~는 그만하자.”
 - **Ich habe keine Worte.** – “할 말이 없네요.”
 - **Das ist mein Satz.** – “그건 내 대사예요.” (5화 *geschluckt* 회상)
@@ -367,10 +367,10 @@
 
 **문법 포인트**
 
-1. **Relativsatz: wegen der** – *die Frau, wegen der ich …* 전치사 *wegen* + 관계대명사 (Genitiv).
-2. **Doppelter Komparativ im Vergleich** – *genau wie.* 
+1. **Relativsatz: wegen der** – *die Frau, wegen der ich …* 문어에서는 *derentwegen*을 쓰지만, 구어에서는 *wegen der*(3격)가 흔하다.
+2. **Vergleich mit genau wie** – *genau wie Herr Demirel gesagt hat* “Demirel 씨가 말한 그대로.”
 3. **Passiv (unpersönlich)** – *Oben wird schon getanzt.*
-4. **hören + Infinitiv** – *Man hört Stimmen.*
+4. **일반 주어 man** – *Im Treppenhaus hört man schon Stimmen.*
 5. **Konjunktion weil** – *Ich weine nicht, weil ich Radiomoderator bin.*
 6. **Perfekt mit nie** – *Ich habe nie geweint.*
 7. **Imperativ: Hör mal / Schau mal** – 말 걸기 표현.
@@ -397,9 +397,9 @@
 **문화 노트**
 
 - **Antiquariat:** 중고·희귀본 서점. 알파벳 순 정리와 장서 매입 장부가 특징.
-- **Gittertür-Aufzug:** 옛 건물의 철제 문이 달린 엘리베이터. 샬로텐부르크의 상징.
+- **Gittertür-Aufzug:** 옛 건물의 철제 격자문이 달린 엘리베이터. 샬로텐부르크의 오래된 건물에서 볼 수 있다.
 - **Tanzschule:** 독일은 10대 시절 사교댄스 강좌(*Tanzkurs*)를 듣는 전통이 있다.
 - **Leistungskurs:** 대학입학 시험(*Abitur*) 심화 과목.
 
 **다음 화 예고 (1부 12화 · 최종화)**
-파티, 건배사, 두 장의 엽서와 한 장의 승차권. 그리고 발코니에서의 첫 입맞춤. 책 속에는 이제 두 사람이 쓴 쪽지가 들어간다.
+파티, 건배사, 두 장의 쪽지와 한 장의 승차권. 그리고 발코니에서의 첫 입맞춤. 책 속에는 이제 두 사람이 쓴 쪽지가 들어간다.

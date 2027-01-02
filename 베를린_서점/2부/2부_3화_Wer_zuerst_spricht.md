@@ -3,7 +3,7 @@
 **배경:** 일요일 오후 Herr Falk의 사무실 → 호텔 → 쾰른 중앙역 → 월요일 아침 베를린의 헌책방(화상통화)
 **인물:** **Lena Vogt** · **Jonas Brandt** (Herr Falk와 Frau Kowalski는 대사 없이 등장하며, 그들의 말은 두 사람이 전달한다)
 **난이도:** A2 ~ B2 (일부 C1)
-**이전 줄거리:** 쾰른 호숫가에서 Lena가 6개월 시범 근무를 제안했다. 그때 Frau Kowalski가 전화로, 같은 초록색 판본의 두 번째 «Alexanderplatz»에서 “Das beste Heu Berlins”라고만 적힌 쪽지가 나왔다고 알렸다.
+**이전 줄거리:** 쾰른의 라인 강변에서 Lena가 6개월 시범 근무를 제안했다. 그때 Frau Kowalski가 전화로, 같은 초록색 판본의 두 번째 «Alexanderplatz»에서 “Das beste Heu Berlins”라고 적힌 쪽지가 나왔다고 알렸다.
 
 ---
 
@@ -51,7 +51,7 @@
 
 **Jonas:** Ich sage: „Ich brauche eine Woche Bedenkzeit.“ Er sagt: „Gut, aber nicht länger.“ Er lächelt und gibt mir die Hand.
 
-**Lena:** Hast du unterschrieben?
+**Lena:** Also hast du nicht unterschrieben?
 
 **Jonas:** Nein. Ich habe seine Hand geschüttelt, aber nichts unterschrieben. Das ist der Unterschied.
 
@@ -103,7 +103,7 @@
 
 ## Szene 2 – Flexpreis (플렉스 요금)
 
-**Lena:** Ich habe vorhin auf der Treppe gesessen, während ihr verhandelt habt. Und ich habe über den Zettel nachgedacht. Über die vier Wörter.
+**Lena:** Ich habe vorhin neben euch gesessen, während ihr verhandelt habt. Und ich habe über den Zettel nachgedacht. Über die vier Wörter.
 
 **Jonas:** Ich auch. Ich habe in Gedanken nur noch „Heu“ gehört, als er „Probezeit“ gesagt hat.
 
@@ -119,7 +119,7 @@
 
 **Jonas:** Das ist etwas anderes. Warum hat sie das nicht früher gesagt?
 
-**Lena:** Sie hat es selbst erst vor einer Stunde erfahren. Sie kann den Händler nicht absagen, er hat den Termin seit Wochen.
+**Lena:** Sie hat selbst erst vor einer Stunde erfahren, dass er schon morgen kommt. Sie kann dem Händler nicht absagen, er hat die Fahrt schon gebucht.
 
 **Jonas:** Verstehe. Dann musst du fahren. Ich möchte nicht, dass du den Zettel verpasst. Aber ich wünschte, du könntest bleiben.
 
@@ -187,7 +187,7 @@
 2. **Konjunktiv I (간접화법)** – *„sie wolle den Karton anbieten“*.
 3. **während + 종속절** – *während ihr verhandelt habt.*
 4. **dass-Satz mit Grund** – *dass ich dir das Wochenende gestohlen habe.*
-5. **Perfekt von nachdenken / erfahren** – *Ich habe nachgedacht.* / *Sie hat es erfahren.*
+5. **Perfekt von nachdenken / erfahren** – *Ich habe nachgedacht.* / *Sie hat es vor einer Stunde erfahren.*
 6. **nicht + 동사: nicht stressen** – 구어 *nicht stressen* = 서두르지 않기.
 7. **Dativ: behandeln (+Akk.)** – *Er behandelt dich gut.*
 
@@ -207,9 +207,9 @@
 
 **Lena:** Keinen Zettel. Eine Zeichnung. Ich habe sie im Café gemacht, als du mit Herrn Falk telefoniert hast.
 
-**Jonas:** Das bin ich. Mit einer Kölschkrone? Nein, das ist ein Köbes-Schurz. Ich bin ein Köbes mit Radiostimme?
+**Jonas:** Das bin ich. Mit einem Kölschkranz? Nein, das ist ein Köbes-Schurz. Ich bin ein Köbes mit Radiostimme?
 
-**Lena:** Du bist der Köbes, der „Dat is dat letzte“ sagt und trotzdem das nächste Glas bringt.
+**Lena:** Du bist der Köbes, der „Dat is dat Letzte“ sagt und trotzdem das nächste Glas bringt.
 
 **Jonas:** Das ist wunderschön. Ich hänge es in mein Studio. In Berlin. Oder in Köln. Wo immer es steht.
 
@@ -217,7 +217,7 @@
 
 **Jonas:** Ich schreibe dir jeden Tag. Auch wenn nichts passiert. Nur einen Satz.
 
-**Lena:** Ich schicke dir nur ein Bild. Ein Fuchs pro Tag.
+**Lena:** Ich schicke dir nur Bilder. Einen Fuchs pro Tag.
 
 **Jonas:** Ein Fuchs pro Tag. Das ist ein Plan, mit dem ich leben kann.
 
@@ -243,7 +243,7 @@
 
 **Lena:** Du musst nicht rennen. Du musst nur kommen. Nächste Woche. Wenn Herr Falk dich lässt.
 
-**Jonas:** Er lässt mich. Ich fahre am Mittwoch. In meinem neuen Vertrag steht: Die Reisekosten übernimmt der Sender.
+**Jonas:** Er lässt mich. Ich fahre am Mittwoch. In seinem Entwurf steht: Die Reisekosten übernimmt der Sender.
 
 ### 📚 Szene 3 해설
 
@@ -277,7 +277,7 @@
 **문법 포인트**
 
 1. **Relativsatz mit mit + Dativ** – *ein Plan, mit dem ich leben kann.*
-2. **Superlativ: nichts Schöneres als …** – *nichts + 형용사 비교급(대문자)*.
+2. **Komparativ: nichts Schöneres als …** – *nichts + 형용사 비교급(대문자)*.
 3. **Perfekt vs. Präteritum (서술)** – *während Herr Falk telefonierte* (Präteritum).
 4. **Präsens für Futur** – *Ich fahre am Mittwoch.*
 5. **dass 생략 종속절** – *Ich möchte nicht, dass du denkst, ich verlasse dich.* 
@@ -312,9 +312,9 @@
 
 **Jonas:** „Heute, nach dreißig Jahren, sage ich: Das beste Heu Berlins. Deine Hanna. Berlin, den dritten Juli neunzehnhundertzweiundsechzig.“
 
-**Lena:** Der dritte Juli. Der Jahrestag ihrer Ankunft. Sie hat ihm das Buch zum dreißigjährigen Jahrestag geschenkt.
+**Lena:** Der dritte Juli. Der Jahrestag ihrer Ankunft. Sie hat ihm das Buch zum dreißigsten Jahrestag geschenkt.
 
-**Jonas:** Und er hat es nie erwähnt. Auch Herr Wegener wusste nichts davon. Es war ihr Geheimnis.
+**Jonas:** Und er hat es wohl nie erwähnt. Sicher weiß auch Herr Wegener nichts davon. Es war ihr Geheimnis.
 
 **Lena:** Zwei Menschen, die dreißig Jahre lang ein Geheimnis hatten und es nie ausgesprochen haben.
 
@@ -330,11 +330,11 @@
 
 **Lena:** Es ist das Buch, das Hanna Willi geschenkt hat. Es ist die Antwort auf Willis Postkarte.
 
-**Jonas:** Eine Antwort nach dreißig Jahren. Und nach noch einmal fünfundsechzig Jahren liegt sie bei uns.
+**Jonas:** Eine Antwort nach dreißig Jahren. Und nach noch einmal vierundsechzig Jahren liegt sie bei uns.
 
 **Lena:** Das ist ein Wunder. Ich rufe sofort Herrn Wegener an.
 
-**Jonas:** Ruf an. Ich bleibe dran. Moment, mein Gesicht ... was zeigt dein Handy da?
+**Jonas:** Ruf an. Ich bleibe dran. Moment, du machst so ein Gesicht … Was zeigt dein Handy da?
 
 **Lena:** Jonas, auf meinem Handy ploppt eine Eilmeldung auf: „Radio Spree wird zum einunddreißigsten Dezember eingestellt.“ Das ist doch dein Sender!
 
@@ -365,7 +365,7 @@
 - **Du bist der Mann, den ich brauche.** – “내게 필요한 사람이네요.”
 - **Sie hat dreißig Jahre geschwiegen.** – “30년을 침묵했어요.”
 - **Ehrlichkeit, mit einem Zettel dazwischen.** – “쪽지를 사이에 둔 솔직함.”
-- **Ich bleibe dran.** – “끊지 않을게요 / 계속 듣고 있어요.” (3화 복습)
+- **Ich bleibe dran.** – “끊지 않을게요 / 계속 듣고 있어요.” (1부 3화 복습)
 - **Radio Spree wird eingestellt.** – “라디오 Spree가 폐국됩니다.”
 
 **문법 포인트**
@@ -373,9 +373,9 @@
 1. **Präteritum in Briefen** – *„als ich dein Jackett bürstete“* 옛 편지·문어체에서는 Perfekt 대신 Präteritum을 쓴다.
 2. **wessen** – *wessen Nachlass* “누구의 유품인지.” (2격 의문대명사)
 3. **Relativsatz im Genitiv** – *Derselben Tante, deren Wohnung …* 여성 *deren*.
-4. **Wann-Satz: als** – *als ich dein Jackett bürstete.*
+4. **als-Satz (과거의 한 시점)** – *als ich dein Jackett bürstete.*
 5. **seit + Zahl** – *seit sechzig Jahren.*
-6. **nach noch einmal fünfundsechzig Jahren** – “또 65년 후에.”
+6. **nach noch einmal vierundsechzig Jahren** – “또 64년 후에.”
 7. **Passiv mit werden (현재)** – *Radio Spree wird eingestellt.*
 
 ---

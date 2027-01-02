@@ -39,7 +39,7 @@
 
 **Lena:** Du bist wirklich unverbesserlich. Du suchst immer die romantische Variante.
 
-**Jonas:** Das sagt die Frau, die gestern Nacht im Radio über Willi und Hanna geweint hat.
+**Jonas:** Das sagt die Frau, die neulich nachts im Radio über Willi und Hanna geweint hat.
 
 **Lena:** Ich habe nicht geweint! Ich habe nur kurz geschluckt.
 
@@ -85,7 +85,7 @@
 - **Das große Frühstück für zwei** – 카페의 대표 세트 메뉴. 독일 카페에서는 *für zwei*, *für vier*처럼 인원수 세트가 흔하다.
 - **ans Ende der Welt ziehen** – “아주 멀리 이사 가다.”
 - **Das ist siebzehn Jahre her.** – “그게 17년 전이에요.” *vor siebzehn Jahren*과 같은 뜻의 *her* 표현.
-- **Ob Thomas ihr das Buch geschenkt hat?** – “Thomas가 그녀에게 책을 선물했을까?” *ob*로 시작하는 독립 의문문 = 추측.
+- **Ob Thomas ihr das Buch zum Abschied geschenkt hat?** – “Thomas가 그녀에게 책을 선물했을까?” *ob*로 시작하는 독립 의문문 = 추측.
 - **Man verkauft doch kein Geschenk.** – “선물을 팔진 않잖아요.” *doch*는 상대의 동의를 구할 때.
 - **Das ist kein Beweis.** – “그건 증거가 안 돼요.”
 - **Ich habe nur kurz geschluckt.** – “잠깐 목이 메었을 뿐이에요.” 눈물을 삼켰다는 완곡 표현.
@@ -94,10 +94,10 @@
 
 **문법 포인트**
 
-1. **ob 독립 의문문 (추측)** – *„Ob Thomas ihr das Buch geschenkt hat?“* 종속절 형태로 홀로 쓰여 “~일까?”라는 혼잣말.
+1. **ob 독립 의문문 (추측)** – *„Ob Thomas ihr das Buch zum Abschied geschenkt hat?“* 종속절 형태로 홀로 쓰여 “~일까?”라는 혼잣말.
 2. **wohl (추측 부사)** – *„Wohin ist sie wohl gezogen?“* “어디로 갔을까.” *wohl*은 추측·어림.
-3. **Relativsatz: in der** – *„die Version, in der es ein Missverständnis war“* **전치사 + 관계대명사(여성 3격 der)**. “오해였다는 버전.” (3화 복습)
-4. **Präteritum von modalen Verben** – *„Sie musste umziehen und hatte keinen Platz.“* *musste, hatte*는 이야기체의 Präteritum.
+3. **Relativsatz: in der** – *„die Version, in der es nur ein Missverständnis war“* **전치사 + 관계대명사(여성 3격 der)**. “오해였다는 버전.” (3화 복습)
+4. **Präteritum von modalen Verben** – *„Vielleicht musste sie wieder umziehen und hatte keinen Platz.“* *musste, hatte*는 이야기체의 Präteritum.
 5. **bevor + Satz, bis dahin** – *„bevor ich ins Studio muss“*. 시간 순서 표현.
 6. **führen … Buch** – *Buch führen über (+Akk.)* “장부를 기록하다.” 서점의 매입 장부(*Ankaufsbuch*).
 7. **Ergänzung mit Zeitangaben** – *am Montag, um sechs, bis zwei Uhr*: **am + 요일**, **um + 시각**, **bis + 시각**.
@@ -116,7 +116,7 @@
 
 **Jonas:** Sag mal, wo hast du eigentlich studiert? Das habe ich dich noch gar nicht gefragt.
 
-**Lena:** An der UdK, Kommunikationsdesign. Danach habe ich ein Auslandssemester in Lissabon gemacht, und das war die beste Zeit meines Lebens.
+**Lena:** An der UdK, Kommunikationsdesign. Während des Studiums habe ich ein Auslandssemester in Lissabon gemacht, und das war die beste Zeit meines Lebens.
 
 **Jonas:** Lissabon! Deshalb der Nachtzug nach Portugal. Hat dich das Land so geprägt?
 
@@ -128,7 +128,7 @@
 
 **Jonas:** Doch, aber im Pub hat mich keiner verstanden. Ich habe um ein Glas Leitungswasser gebeten, und der Kellner hat mich angeschaut, als wäre ich verrückt.
 
-**Lena:** In Portugal war es genauso. In Deutschland ist Leitungswasser normal, im Ausland fast ein Skandal.
+**Lena:** In Portugal war es genauso. Dort trinken viele lieber Wasser aus Flaschen.
 
 **Jonas:** Dabei ist unser Leitungswasser besser kontrolliert als das aus Flaschen.
 
@@ -182,7 +182,7 @@
 
 **주요 표현**
 
-- **Und wie.** – “정말 그래요! (강한 긍정)” 반어적인 *Und wie!*
+- **Und wie.** – “정말 그래요!” 강한 긍정을 나타내는 *Und wie!*
 - **Hat es nicht geklappt?** – “잘 안 풀렸어요?” *klappen* (구어) = 잘되다.
 - **Doch.** – 부정 질문에 “아니, 그렇지 않아요 (잘됐어요).” 독일어 *doch*의 핵심 용법.
 - **als wäre ich verrückt** – “마치 내가 미친 것처럼.” *als wäre* (1~3화 복습)
@@ -218,7 +218,7 @@
 
 **Lena:** Gern. Das ist mein Lieblingsweg. Die East Side Gallery ist für mich der schönste Ort in Berlin, auch wenn ihn jeder Tourist kennt.
 
-**Jonas:** Ich war seit Jahren nicht mehr dort. Ich bin immer nur durchgelaufen.
+**Jonas:** Ich war seit Jahren nicht mehr dort. Und früher bin ich immer nur durchgelaufen.
 
 **Lena:** Das ist ein Fehler. Man muss die Bilder langsam anschauen. Jedes hat eine Geschichte.
 
@@ -295,7 +295,7 @@
 
 1. **Imperativ mit Reflexiv** – *„Wehr dich nicht.“ / „Entspann dich.“* du 명령형에서 재귀대명사 *dich*는 동사 뒤. 부정: *Wehr dich nicht.*
 2. **wie + Nominativ (비교)** – *„Du klingst wie ein Jurist.“* *wie* 뒤는 1격. 비교급은 *als*, 동등비교는 *wie*.
-3. **Doppelte Infinitive (Verb + Infinitiv)** – *„Ich muss etwas zeichnen.“* 화법조동사 + 동사원형.
+3. **Modalverb + Infinitiv** – *„Ich muss etwas zeichnen.“* 화법조동사 + 동사원형.
 4. **Relativsatz mit Superlativ** – *„das schönste Porträt, das je jemand von mir gemacht hat“* 최상급 + *das … je* (2화 복습).
 5. **Präposition + 관계대명사** – *„das erste, auf dem ich nicht wie ein Lehrer aussehe“* **auf dem** (3격 중성) 전치사가 관계대명사 앞에.
 6. **auch wenn** – *„auch wenn ihn jeder Tourist kennt“* “비록 ~라도.” 양보.
@@ -320,7 +320,7 @@
 
 **Jonas:** Ganz ruhig. Wahrscheinlich ist es nur ein Name und ein Datum.
 
-**Lena:** Aber was ist, wenn Clara gar nicht gefunden werden will? Vielleicht ist es aufdringlich, einer Fremden nachzuforschen.
+**Lena:** Aber was ist, wenn Clara gar nicht gefunden werden will? Vielleicht ist es aufdringlich, einer Fremden nachzuspüren.
 
 **Jonas:** Dann sagen wir einfach: „Wir haben etwas gefunden, das Ihnen gehört.“ Das ist höflich und ehrlich zugleich.
 
@@ -368,7 +368,7 @@
 | das Ankaufsbuch | 매입 장부 | 헌책방이 구입 기록을 적는 장부 |
 | nachschauen | 확인하다, 찾아보다 | *im Ankaufsbuch nachschauen* |
 | aufdringlich | 집요한, 주제넘은 | |
-| nachforschen | 조사하다 | 분리동사 (C1) |
+| nachspüren (+Dat.) | 뒤를 캐다, 추적하다 | 분리동사 (C1) |
 | die Verkäuferin | 판매자(여) | |
 | ausgerechnet | 하필이면 | *Ausgerechnet Lissabon!* (B2) |
 | die Postbotin | 여성 우체부 | *der Postbote* |
@@ -400,7 +400,7 @@
 4. **um … zu** – *„um im Ankaufsbuch nachzuschauen“* 분리동사는 *nachzuschauen*. (4화 복습)
 5. **so … dass …** – *„so aufgeregt, dass ich nicht stillstehen kann“* 결과를 나타내는 구문.
 6. **Reflexivverb mit schwer** – *sich schwertun* 붙여 쓰는 관용 표현.
-7. **Zustandspassiv-ähnlich** – *Das Heft ist aufgeschlagen.* “공책이 펼쳐져 있다.” 상태를 나타낼 때 **sein + P.P.**
+7. **Zustandspassiv-ähnlich** – *Das Heft ist aufgeschlagen.* “공책이 펼쳐져 있다.” 상태를 나타낼 때 **sein + P.P.** (본문 *Sie hat das Heft aufgeschlagen*의 결과 상태)
 8. **Imperativ von abnehmen** – *Nimm ab!* *abnehmen* → du 명령형 *nimm … ab* (불규칙 어간).
 
 ---
@@ -410,7 +410,7 @@
 **오늘의 핵심 문형 12개**
 
 1. Das ist siebzehn Jahre her. (17년 전 일이에요)
-2. Ob Thomas ihr das Buch geschenkt hat? (Thomas가 선물한 걸까?)
+2. Ob Thomas ihr das Buch zum Abschied geschenkt hat? (Thomas가 선물한 걸까?)
 3. Man verkauft doch kein Geschenk. (선물은 안 파는 거잖아요)
 4. Hat es nicht geklappt? – Doch. (잘 안 풀렸나요? – 아니요, 잘됐어요)
 5. Es rutscht mir raus. (저도 모르게 튀어나와요)
@@ -424,9 +424,9 @@
 
 **문화 노트**
 
-- **Frühstückskultur:** 독일 카페의 *Frühstück*는 브뢰첸, 치즈, 아우프슈니트, 달걀, 잼으로 구성된 세트가 일반적이다. “für zwei”는 인원수 세트.
-- **Leitungswasser:** 독일에서는 수돗물을 그냥 마신다. 외국에서는 이상하게 받아들여질 때가 많다.
-- **East Side Gallery:** 장벽 위에 118개의 벽화가 그려진 1.3km 야외 갤러리. *Bruderkuss*와 *Test the Rest*(트라비가 장벽을 뚫는 그림)가 유명하다.
+- **Frühstückskultur:** 독일 카페의 *Frühstück*은 브뢰첸, 치즈, 아우프슈니트, 달걀, 잼으로 구성된 세트가 일반적이다. “für zwei”는 인원수 세트.
+- **Leitungswasser:** 독일의 수돗물은 엄격히 관리되어 그냥 마셔도 안전하다. 다만 식당에서는 수돗물보다 병 생수를 주문하는 것이 일반적이다.
+- **East Side Gallery:** 21개국 118명의 작가가 100여 점의 벽화를 그린 1.3km 길이의 야외 갤러리. *Bruderkuss*와 *Test the Rest*(트라비가 장벽을 뚫는 그림)가 유명하다.
 - **Trabi:** 동독의 국민차. 통일 후 서독 차로 바꾸려 많은 사람이 중고로 팔았지만, 지금은 오스탈지(Ostalgie)의 상징이다.
 - **Denglisch:** *Meeting, Feedback, Deadline, Pitch* 등은 이미 일상 독일어로 정착했다.
 - **Künstlersozialkasse / UdK:** 독일의 예술 교육·사회보험 체계. 예술가에게 중요한 배경 지식.

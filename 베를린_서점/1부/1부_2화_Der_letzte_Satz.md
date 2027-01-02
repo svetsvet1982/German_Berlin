@@ -89,11 +89,11 @@
 - **Wir müssen reden.** – “우리 얘기 좀 해요.” (좋은 소식·나쁜 소식 모두 가능)
 - **schwarz auf weiß** – “서면으로, 명확히.” 직역하면 “검정 글씨 흰 종이 위”.
 - **Ich traue mich nicht, mich zu freuen.** – “기뻐할 엄두가 안 나요.”
-- **jemandem die Daumen drücken** – “누구를 응원하다.” 한국어의 “주먹 불끈”과 비슷하게 엄지를 감싸 쥔다.
+- **jemandem die Daumen drücken** – “누구를 응원하다.” 엄지를 손안에 감싸 쥐는 동작에서 나온 표현이다.
 
 **문법 포인트**
 
-1. **간접의문 / 추측 *ich nehme an, …*** – *„Ich nehme an, du trinkst Kaffee.“* “~일 거라고 생각해요.” *annehmen* 뒤에 **dass 없이** 주문장 어순이 이어진다.
+1. **추측 표현 *ich nehme an, …*** – *„Ich nehme an, du trinkst einen Kaffee mit viel Kuhmilch?“* “~일 거라고 생각해요.” *annehmen* 뒤에 **dass 없이** 주문장 어순이 이어진다.
 2. **Imperativ (명령형)** – *„Atme tief ein, zähle bis drei und fang an.“* du에 대한 명령형은 **어간(+e)**. 분리동사는 접두사를 문장 끝으로 (*Atme … ein*, *fang … an*).
 3. **Aufforderung mit Wir-Form** – *„Setzen wir uns dorthin.“* 동사 + wir 도치 = “우리 ~합시다.” (*Sollen wir …?*보다 직설적)
 4. **falls vs. wenn** – *„falls etwas hängt“* “혹시 ~라면.” *falls*는 가능성이 낮은 조건, *wenn*은 일반 조건/시간.
@@ -133,7 +133,7 @@
 
 **Jonas:** Und das Berghain? Warst du mal drin?
 
-**Lena:** Zweimal an der Schlange gescheitert. Der Türsteher hat mich nur kurz angeschaut und den Kopf geschüttelt.
+**Lena:** Zweimal stundenlang in der Schlange gestanden und gescheitert. Der Türsteher hat mich nur kurz angeschaut und den Kopf geschüttelt.
 
 **Jonas:** Dann bist du in guter Gesellschaft. Ich habe es nie probiert. Mein Chef sagt, ich sehe aus wie ein Lehrer.
 
@@ -143,7 +143,7 @@
 
 **Lena:** Ach komm, du weißt, wie ich es meine. Spielst du eigentlich selbst ein Instrument?
 
-**Jonas:** Schlagzeug, seit der Schulzeit. Wir haben eine kleine Band und proben jeden Mittwoch in einem Keller in Weißensee. Sie heißt „Die Nachbarn“, weil wir die Nachbarn so oft stören.
+**Jonas:** Schlagzeug, seit der Schulzeit. Wir haben eine kleine Band und proben jeden Mittwoch, an meinem freien Abend, in einem Keller in Weißensee. Sie heißt „Die Nachbarn“, weil wir die Nachbarn so oft stören.
 
 **Lena:** Haha, wie viele Beschwerden habt ihr schon bekommen?
 
@@ -166,7 +166,7 @@
 | die Hymne, -n | 찬가, 국가 | *Nationalhymne* |
 | grölen | (취해서) 큰 소리로 노래하다 | 구어, 약간 부정적 (B2) |
 | auswendig | 외워서 | *auswendig können / lernen* (B1) |
-| die Schlange, -n | 줄 (대기줄); 뱀 | *an der Schlange scheitern* |
+| die Schlange, -n | 줄 (대기줄); 뱀 | *in der Schlange stehen* |
 | der Türsteher, - | (클럽) 문지기 | 베를린 클럽 문화 |
 | scheitern (ist gescheitert) | 실패하다 | B2 |
 | lehrerhaft | 선생님 같은 | *-haft* = ~같은, ~스러운 |
@@ -189,14 +189,14 @@
 
 **문법 포인트**
 
-1. **Präteritum bei Hilfsverben & Erzählung** – *„Dafür drehte sich die Puhdys-Platte.“* 말할 때는 Perfekt를 주로 쓰지만, *sein / haben / 화법조동사*는 Präteritum이 자연스럽다. (*war, hatte, wollte*) 이야기체로는 *drehte, lief, hörte*도 쓰인다.
+1. **Präteritum bei Hilfsverben & Erzählung** – *„Bei meinen Eltern drehte sich dafür die Puhdys-Platte.“* 말할 때는 Perfekt를 주로 쓰지만, *sein / haben / 화법조동사*는 Präteritum이 자연스럽다. (*war, hatte, wollte*) 이야기체로는 *drehte, lief, hörte*도 쓰인다.
 2. **형용사 + -haft** – *lehrerhaft*, *kindhaft*. 명사에 **-haft**를 붙여 “~같은” 형용사를 만든다.
 3. **Relativsatz mit „die ich je gehört habe“** – *die ehrlichste Beschreibung, die ich je gehört habe* “내가 들어 본 중 가장 솔직한 묘사.” **최상급 + 관계절 + je** 패턴 (B2).
 4. **dabei (대조)** – *„Dabei hören wir immer um zehn auf.“* 앞 문장과 모순될 때 “그런데, 정작.”
 5. **außer wenn** – “~할 때만 빼고.” *außer wenn er ihn selbst macht.* (*ihn = den Lärm*)
 6. **seit + 시점/기간 + Präsens** – *„Schlagzeug, seit der Schulzeit.“* *seit der Schulzeit* (3격). 1화의 *seit* 복습.
 7. **Dativ bei Körperteilen** – *Sie hat mir auf die Finger geklopft.* 신체 부위를 때릴 때 “누구에게”를 3격(*mir*)으로 표현한다.
-8. **scheitern + sein** – *Ich bin an der Schlange gescheitert.* 상태 변화·결과를 나타내는 동사는 완료형에 **sein**을 쓴다 (*scheitern, gelingen, passieren*).
+8. **scheitern + sein** – *Ich bin am Türsteher gescheitert.* 상태 변화·결과를 나타내는 동사는 완료형에 **sein**을 쓴다 (*scheitern, gelingen, passieren*).
 
 ---
 
@@ -240,7 +240,7 @@
 
 **Jonas:** Ich bin eher der Ostsee-Typ. Jedes Jahr Usedom, immer im selben Ferienhaus. Meine Familie macht das seit dreißig Jahren.
 
-**Lena:** Wie schön, das klingt so beständig. Ich bin eher jemand, der immer etwas Neues sucht und es dann bei der Rückfahrt vermisst.
+**Lena:** Wie schön, das klingt so beständig. Ich bin eher jemand, der immer etwas Neues sucht und es dann auf der Rückfahrt vermisst.
 
 **Jonas:** Warst du mal im Herbst an der Ostsee? Dann ist alles leer und wunderschön.
 
@@ -281,7 +281,7 @@
 - **Bei uns gehört Mayonnaise rein.** – “우리 집에선 마요네즈가 들어가야 해요.” *gehören in / dazu* = 당연히 포함되어야 한다.
 - **Aber wir kriegen das hin.** – “그래도 우린 해낼 거예요.” *hinkriegen* (구어) = 해내다, 처리하다 (B2).
 - **Ich fliege so wenig wie möglich.** – “가능한 한 적게 비행기를 타요.” *so … wie möglich* 구문.
-- **der Ostsee-Typ** – “동해(발트해)파 사람.” *Team Döner*처럼 *Typ*는 성향을 나타냄.
+- **der Ostsee-Typ** – “발트해(Ostsee)파 사람.” *Team Döner*처럼 *Typ*는 성향을 나타냄.
 - **Ich tue so, als hätte ich es nicht gehört.** – “못 들은 척할게요.” *so tun, als ob/als* + Konjunktiv II (1화 복습, 과거형 *hätte gehört*).
 - **Danke für deine Diskretion.** – “모른 척해 줘서 고마워요.”
 
@@ -290,9 +290,9 @@
 1. **Konjunktiv II (Gegenwart) von sein/würde** – *„Mein Bruder wäre entsetzt. Er würde dich nie in seine Küche lassen.“* 가상의 상황: *wäre*, *würde + Infinitiv*.
 2. **Relativsatz mit Präposition** – *„Rouladen, für die die ganze Familie anreist“* 전치사(*für*) + 관계대명사(*die*)가 앞에 오고 동사는 끝으로. “온 가족이 그걸 먹으러 올 정도의 롤라데.”
 3. **ohne + Akkusativ (명사)** – *ohne Mayonnaise*. 동사와 함께 쓸 때는 **ohne … zu + Inf.** (*ohne zu fragen*).
-4. **최상급** – *Das ist die beste Art von Erfolg.* 최상급 *beste*: 정관사 + 어간 + **-ste** + 어미.
+4. **최상급** – *Das ist die beste Art von Erfolg.* *beste*는 *gut*의 불규칙 최상급(*gut – besser – best-*)으로, 정관사 뒤에서 어미가 붙는다.
 5. **halten für** – *„Sie hält es für Kunst.“* *etwas für etwas halten* “~을 ~로 여기다.”
-6. **Perfekt von „einladen“** – *Hat sie dich wieder eingeladen?* 분리동사 *einladen → eingeladen*.
+6. **Perfekt von „einladen“** – *Hat deine Tante dich danach wieder eingeladen?* 분리동사 *einladen → eingeladen*.
 7. **Indefinitpronomen jemand, der …** – *„Ich bin eher jemand, der immer etwas Neues sucht.“* “나는 (…하는) 사람이다.” *etwas Neues* = 형용사의 명사화(중성, 대문자, 어미 -es).
 8. **sollten + wir (제안/충고)** – *Das sollten wir machen.* “우리 그거 해 봐야겠다.” *sollen*의 Konjunktiv II는 부드러운 권유.
 
@@ -386,11 +386,11 @@
 
 **문법 포인트**
 
-1. **Modalverb im Perfekt (추측)** – *„Das muss Anfang der Dreißiger gewesen sein.“* *muss … gewesen sein* = “~였음이 틀림없다” (과거에 대한 확신 있는 추측, B2).
-2. **Vorgangspassiv (Präteritum)** – *„Die Karte wurde nie abgeschickt.“* (2화 Szene 2~4에서 반복, 1화 *wurde verkauft* 복습) *wurde + Partizip II*, 이야기·설명 문체에서 흔히 쓰임.
+1. **Modalverb + Infinitiv Perfekt (과거 추측)** – *„Das muss Anfang der Dreißiger gewesen sein.“* *muss … gewesen sein* = “~였음이 틀림없다” (과거에 대한 확신 있는 추측, B2).
+2. **Vorgangspassiv (Präteritum)** – *„Die Karte wurde wohl nie abgeschickt.“* (1화 *wurde verkauft* 복습) *wurde + Partizip II*, 이야기·설명 문체에서 흔히 쓰임.
 3. **Objekt-Nebensatz (ob)** – *„Ich frage mich, ob Hanna jemals gekommen ist.“* 예/아니오 의문이 종속절이 되면 **ob** + 동사 끝.
 4. **Reflexive Verben mit Dativ** – *sich etwas überlegen*, *sich (Dat.) etwas merken* (2화 Szene 2). 재귀대명사가 3격일 때: *mir, dir, sich*.
-5. **Zeitangaben: Datum** – *„den vierzehnten Mai“* 날짜는 **서수 + 4격(den)**로 읽는다 (*Berlin, den 14. Mai*). 연도는 **neunzehnhunderteinunddreißig** (1931).
+5. **Zeitangaben: Datum** – *„den vierzehnten Mai“* 날짜는 **서수 + 4격(den)**으로 읽는다 (*Berlin, den 14. Mai*). 연도는 **neunzehnhunderteinunddreißig** (1931).
 6. **Infinitiv mit zu** – *aufhören zu regnen*, *Ich vergesse nicht, ihn anzurufen.* 분리동사는 **zu가 접두사와 어간 사이**.
 7. **falls + Präsens** – *falls du ihn vergisst* (*ihn = den Namen*). Szene 1과 연결.
 8. **bevor / nachdem** – *Bevor ich gehe, …* “가기 전에.” 시간 순서를 나타내는 접속사.
@@ -402,7 +402,7 @@
 
 **오늘의 핵심 문형 12개**
 
-1. Ich nehme an, du trinkst Kaffee mit viel Milch. (아마 우유 많이 넣은 커피를 마시겠죠?)
+1. Ich nehme an, du trinkst einen Kaffee mit viel Kuhmilch? (우유를 듬뿍 넣은 커피를 마시겠죠?)
 2. Ich sage dir Bescheid. (알려 줄게요)
 3. Das könnte ich gut gebrauchen. (그거 꽤 유용하겠어요)
 4. Ich traue mich nicht, mich zu freuen. (기뻐할 엄두가 안 나요)
@@ -417,12 +417,12 @@
 
 **문화 노트**
 
-- **Seeed / Peter Fox:** 베를린 출신 밴드와 보컬. «Schwarz zu Blau», «Alles neu»는 베를린 세대의 파티 송.
-- **Ton Steine Scherben & Rio Reiser:** 1970년대 서베를린 크로이츠베르크 하우스점거 운동의 상징적 밴드.
+- **Seeed / Peter Fox:** 베를린 출신 밴드와 보컬. Peter Fox의 솔로곡 «Schwarz zu Blau», «Alles neu»는 베를린 세대의 파티 송.
+- **Ton Steine Scherben & Rio Reiser:** 1970년대 서베를린 크로이츠베르크 주택 점거 운동의 상징적 밴드.
 - **Puhdys:** 동독을 대표한 록밴드. «Alt wie ein Baum»은 동독 세대의 국민 노래.
 - **Berghain:** 세계적으로 유명하지만 입장이 까다로운 베를린 테크노 클럽. 입구에서 거절당하는 이야기는 베를린 사람들의 단골 농담.
 - **Sütterlin:** 1920~40년대 독일 학교에서 가르쳤던 필기체. 오늘날은 소수만 읽을 수 있다.
 - **Usedom:** 발트해(Ostsee)의 섬. 베를린 사람들이 가장 사랑하는 주말·휴가지 중 하나.
 
 **다음 화 예고 (1부 3화)**
-그날 밤 10시, Lena는 라디오를 켠다. 「Nachtschicht mit Jonas」에 한 청취자가 전화를 걸어 오는데, 그 목소리는 뜻밖에도 엽서 속 “Hanna”에 대해 말하기 시작한다…
+그날 밤 10시, Lena는 라디오를 켠다. Lena는 「Nachtschicht mit Jonas」에 전화를 걸어 엽서 이야기를 들려준다. 그리고 그날 밤, 뜻밖에도 엽서 속 “Hanna”를 아는 사람이 방송국에 연락해 오는데…

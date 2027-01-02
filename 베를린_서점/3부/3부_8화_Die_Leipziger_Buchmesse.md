@@ -1,6 +1,6 @@
 # 3부 8화 · Die Leipziger Buchmesse (라이프치히 도서전)
 
-**배경:** 3월 25일(목)~26일(금), ICE 베를린–라이프치히, 라이프치히 메세, 도시 산책(토마스 교회 앞, 옛 시장 광장)
+**배경:** 3월 25일(목), ICE 베를린–라이프치히, 라이프치히 메세, 토마스 교회 앞
 **인물:** **Lena Vogt** · **Jonas Brandt** (Frau Demir, Tim, Herr Falk, Clara, 낭독회 청중은 대사 없이 등장하며, 그들의 말은 두 사람이 전달한다)
 **난이도:** A2 ~ B2 (일부 C1)
 **이전 줄거리:** 신뢰가 아직 완전히 회복되진 않았지만 두 사람은 다시 대화한다. Jonas는 “주 3일 베를린, 주 2일 쾰른” 방안을 가져왔고, Lena는 3월 말까지 리스본에 답해야 한다. Jonas는 Lena와 함께 라이프치히 도서전에 간다.
@@ -21,9 +21,9 @@
 
 **Jonas:** Bis heute Nachmittag um vier. Dann beginnt deine Lesung. Mehr sage ich nicht. Hier ist dein Kaffee. Und ein Franzbrötchen, falls du doch Hamburger Wurzeln hast.
 
-**Lena:** Ein Franzbrötchen im ICE! Dann bist du verziehen. Ein bisschen jedenfalls. Hör zu, ich möchte dir etwas gestehen. Ich habe in den letzten Tagen viel nachgedacht und bin sehr durcheinander. Lissabon, Berlin, Köln, du.
+**Lena:** Ein Franzbrötchen im ICE! Dann ist dir verziehen. Ein bisschen jedenfalls. Hör zu, ich möchte dir etwas gestehen. Ich habe in den letzten Tagen viel nachgedacht und bin sehr durcheinander. Lissabon, Berlin, Köln, du.
 
-**Jonas:** Wir sitzen im Zug. Wir haben drei Stunden. Erzähl mir alles. Ich höre zu, ohne ein Wort zu sagen, bis du fertig bist. Und danach rede ich.
+**Jonas:** Wir sitzen im Zug. Wir haben eine gute Stunde. Erzähl mir alles. Ich höre zu, ohne ein Wort zu sagen, bis du fertig bist. Und danach rede ich.
 
 **Lena:** Das ist schon ein Wunder. Du, schweigend, drei Minuten lang. Ich fange an. Erstens: Ich habe Angst, dass ich Lissabon verpasse. Zweitens: Ich habe Angst, dass ich Berlin verpasse, weil ich es dann nicht mehr hören kann.
 
@@ -49,9 +49,9 @@
 
 **Jonas:** Ich schlage es dem Sender vor. Wir nehmen sie als Gast. Aber du hast mir etwas zu sagen. Drittens?
 
-**Lena:** Drittens: Ich möchte, dass wir ein Ritual haben. Wenn eine von uns Angst hat, sagen wir einen Satz: „Ich habe Angst, aber ich bin da.“ Und der andere antwortet: „Ich bin auch da.“ Das ist alles.
+**Lena:** Drittens: Ich möchte, dass wir ein Ritual haben. Wenn einer von uns Angst hat, sagt er einen Satz: „Ich habe Angst, aber ich bin da.“ Und der andere antwortet: „Ich bin auch da.“ Das ist alles.
 
-**Jonas:** Ich habe Angst, aber ich bin da. Ich habe ihn schon einmal gesagt, im Treppenhaus zu einem Dackelbesitzer, den ich nicht kenne. Er hat gesagt: „Ich auch.“
+**Jonas:** Ich habe Angst, aber ich bin da. Diesen Satz habe ich schon einmal gesagt, im Treppenhaus zu einem Dackelbesitzer, den ich nicht kenne. Er hat gesagt: „Ich auch.“
 
 **Lena:** Haha. Du sagst solche Sätze zu Dackelbesitzern? Dann ist es nicht gut genug. Der Satz gehört nur uns beiden. Als Geheimcode.
 
@@ -91,9 +91,9 @@
 **문법 포인트**
 
 1. **dürfen (Erlaubnis)** – *ob ich dir einen Kaffee holen darf.* 정중한 허락 구하기.
-2. **Konjunktiv II (Vorsicht)** – *Er hätte … / Es klingt, als …* 완곡.
+2. **klingen wie + Nominativ** – *Berlin klingt wie die U-Bahn … / Es klingt wie ein Lied.* 비유 표현.
 3. **ohne … zu / ohne dass** – *ohne ein Wort zu sagen / ohne dass ich weiß.*
-4. **Vorgangspassiv** – *Der ICE fährt ab.* (vs. *wird … abgefahren* ✗). 능동 사용 확인.
+4. **fahren aus + Dativ** – *Der ICE nach Leipzig fährt aus dem Hauptbahnhof.* 자동사이므로 수동태 없이 능동으로 말한다.
 5. **entweder … oder** – *Entweder bleibt Berlin zurück oder Lissabon.*
 6. **Relativsatz** – *ein Zuhause, das ich nicht benennen kann.*
 7. **Futur I (Absicht)** – *Ich werde es vertonen.*
@@ -106,15 +106,15 @@
 
 **Lena:** Ich halte deine Hand nur, damit ich nicht verloren gehe. Hier sind so viele Menschen! Frau Demir hat gesagt, der Stand von Zwergenwald ist gleich links nach dem Eingang. Ich sehe ihn. Er ist gelb, mit einem riesigen Fuchs auf der Rückwand.
 
-**Jonas:** Der Fuchs ist drei Meter hoch! Und darunter steht: „Der Fuchs und die U-Bahn. Neu im Buchhandel.“ Du bist auf der Wand, Lena. Dein Name steht darauf, in Großbuchstaben.
+**Jonas:** Der Fuchs ist drei Meter hoch! Und darunter steht: „Der Fuchs und die U-Bahn. Neu im Buchhandel.“ Du bist an der Wand, Lena. Dein Name steht darauf, in Großbuchstaben.
 
 **Lena:** Ich muss mich festhalten. Sieh nur, da steht Frau Demir. Sie trägt ein gelbes Kostüm, damit sie zur Wand passt. Sie winkt mit beiden Armen und ruft meinen Namen. Die halbe Halle schaut her.
 
-**Jonas:** Ich sehe es. Sie umarmt dich so fest, dass dein Zeichenblock auf den Boden fällt. Ich hebe ihn auf. Sie sagt: „Wir haben sechstausend Exemplare nachgedruckt. Die erste Auflage ist nach zwei Wochen vergriffen.“
+**Jonas:** Ich sehe es. Sie umarmt dich so fest, dass dein Zeichenblock auf den Boden fällt. Ich hebe ihn auf. Sie sagt: „Wir haben sechstausend Exemplare nachgedruckt. Die erste Auflage war nach zwei Wochen vergriffen.“
 
-**Lena:** Vergriffen? Nach zwei Wochen? Das hat sie vorhin per Telefon nicht gesagt. Sie sagt es mir jetzt, damit ich nicht aus dem Kleid falle. Ich muss mich setzen. Hast du ein Wasser?
+**Lena:** Vergriffen? Nach zwei Wochen? Das hat sie vorhin am Telefon nicht gesagt. Sie sagt es mir erst jetzt, wahrscheinlich, damit ich nicht aus den Latschen kippe. Ich muss mich setzen. Hast du ein Wasser?
 
-**Jonas:** Ich habe eine kleine Flasche. Trink einen Schluck. Frau Demir sagt, die Buchhandlung Kowalski habe allein dreihundert Exemplare verkauft. Und die Sprechstunde der Illustrierenden heute Mittag sei schon ausgebucht.
+**Jonas:** Ich habe eine kleine Flasche. Trink einen Schluck. Frau Demir sagt, die Buchhandlung Kowalski habe allein dreihundert Exemplare verkauft. Und die Signierstunde mit dir heute Mittag sei schon ausgebucht.
 
 **Lena:** Ausgebucht? Ich dachte, ich sitze eine Stunde allein am Tisch und male Füchse für Kinder. Jetzt sind es hundert Kinder? Ich brauche mehr Stifte!
 
@@ -124,7 +124,7 @@
 
 **Jonas:** Ein großer Mann mit Kinderwagen und Bart steht am Eingang und winkt. Er trägt ein T-Shirt mit der Aufschrift „Ich bin der Bruder“. Ist das Tim?
 
-**Lena:** Das ist Tim. Er trägt dieses T-Shirt, seit ich ihm erzählt habe, dass ich ein Buch mache. Er hat es extra für heute drucken lassen. Tim! Hier! Hier drüben!
+**Lena:** Das ist Tim. Von diesem T-Shirt redet er schon, seit ich ihm erzählt habe, dass ich ein Buch mache. Er hat es extra für heute drucken lassen. Tim! Hier! Hier drüben!
 
 **Jonas:** Er kommt auf uns zu. Er hat einen Rucksack, einen Kinderwagen und ein Gesicht wie ein Schiedsrichter. Er schaut mich von oben bis unten an. Ich fühle mich geprüft.
 
@@ -132,11 +132,11 @@
 
 **Jonas:** Ich gebe ihm die Hand. Er drückt sie fest, zu fest, wahrscheinlich absichtlich. Er sagt: „Sie sind also der Radiomann. Meine Schwester hat mir viel von Ihnen erzählt. Das meiste war gut.“
 
-**Lena:** Das meiste! Tim, du bist unmöglich. Entschuldige, Jonas. Mein Bruder liebt es, Menschen zu testen. Im Kinderwagen schläft übrigens Emil, sein Sohn, elf Monate alt, mit der Faust im Mund und einem Fuchs auf dem Strampler. Mama hat ihn bezahlt, für ein Foto von drei Generationen.
+**Lena:** Das meiste! Tim, du bist unmöglich. Entschuldige, Jonas. Mein Bruder liebt es, Menschen zu testen. Im Kinderwagen schläft übrigens Emil, sein Sohn, elf Monate alt, mit der Faust im Mund und einem Fuchs auf dem Strampler. Mama hat den Strampler bezahlt, für ein Foto von drei Generationen.
 
 **Jonas:** Das ist rührend. Tim bittet mich, kurz mit ihm auf einen Kaffee zu gehen. Er sagt, er will mich unter vier Augen sprechen. Ich glaube, das ist der Moment, vor dem ich mich gefürchtet habe.
 
-**Lena:** Geh. Er beißt nicht, jedenfalls nicht vor dem Kind. Aber sei ehrlich. Er riecht Unehrlichkeit auf hundert Meter. Ich bleibe hier und bereite die Sprechstunde vor.
+**Lena:** Geh. Er beißt nicht, jedenfalls nicht vor dem Kind. Aber sei ehrlich. Er riecht Unehrlichkeit auf hundert Meter. Ich bleibe hier und bereite die Signierstunde vor.
 
 **Jonas:** Ich bin zurück. Wir sind zwei Stände weitergegangen, zum Café mit den Brezeln. Tim hat gleich gesagt: „Meine Schwester ist die stärkste Frau, die ich kenne. Aber sie ist auch die weichste. Wenn Sie ihr wehtun, kriegen Sie es mit mir zu tun.“
 
@@ -146,7 +146,7 @@
 
 **Lena:** Er hat das gesagt? Tim ist normalerweise nicht so freundlich. Du musst eine gute Karte gespielt haben.
 
-**Jonas:** Es war keine Karte. Es war nur die Wahrheit. Und dann hat er mir gesagt, dass er Emil nach deinem Fuchs benennen wollte, wenn es ein Mädchen geworden wäre. „Füchsin“ als zweiter Vorname.
+**Jonas:** Es war keine Karte. Es war nur die Wahrheit. Und dann hat er mir gesagt, dass er das Kind nach deinem Fuchs benannt hätte, wenn es ein Mädchen geworden wäre. „Füchsin“ als zweiter Vorname.
 
 **Lena:** Haha! Das wusste ich nicht. Typisch Tim. Komm, die ersten Kinder stehen schon an. Hilf mir, die Stifte zu sortieren. Und lächle, auch mit Brezelkrümeln im Bart.
 
@@ -175,27 +175,27 @@
 
 - **Ich halte deine Hand, damit ich nicht verloren gehe.** – “길을 잃지 않으려고 손을 잡았어.”
 - **Die erste Auflage ist vergriffen.** – “초판이 품절됐다.”
-- **Damit ich nicht aus dem Kleid falle.** – “(놀라서) 쓰러지지 않게.”
+- **Damit ich nicht aus den Latschen kippe.** – “(놀라서) 쓰러지지 않게.”
 - **Er mag Männer, die ihm die Hand geben und nicht zu sehr reden.** – “손 내밀고 말 많지 않은 남자를 좋아한다.”
 - **Wenn Sie ihr wehtun, kriegen Sie es mit mir zu tun.** – “상처 주면 나랑 상대해야 합니다.”
 - **Das ist die ehrlichste Antwort, die ich je gehört habe.** – 최상급 + 관계절.
-- **Ich bin zwei Stände weitergegangen.** – “두 부스 더 걸어갔어.”
+- **Wir sind zwei Stände weitergegangen.** – “우리는 부스 두 개를 더 지나갔어.”
 
 **문법 포인트**
 
 1. **damit (Zweck)** – *damit ich nicht verloren gehe.*
-2. **Konjunktiv I (indirekte Rede)** – *Sie sagt, die Buchhandlung habe … verkauft. / Die Sprechstunde sei ausgebucht.*
+2. **Konjunktiv I (indirekte Rede)** – *Sie sagt, die Buchhandlung habe … verkauft. / Die Signierstunde sei schon ausgebucht.*
 3. **Konjunktiv II der Vergangenheit** – *wenn es ein Mädchen geworden wäre.*
 4. **Superlativ + Relativsatz + je** – *die ehrlichste Antwort, die ich je gehört habe.*
-5. **Perfekt mit Modalverb** – *Er hat es drucken lassen.* lassen + 부정형.
+5. **lassen + Infinitiv (Perfekt)** – *Er hat es extra für heute drucken lassen.* 부정형이 두 개 온다(Ersatzinfinitiv).
 6. **Reflexivverb (sich fürchten vor + D)** – *vor dem ich mich gefürchtet habe.*
-7. **bitten + Infinitiv mit zu** – *Er bittet mich, mit ihm zu gehen.*
+7. **bitten + Infinitiv mit zu** – *Tim bittet mich, kurz mit ihm auf einen Kaffee zu gehen.*
 
 ---
 
 ## Szene 3 – Die Lesung (낭독회)
 
-**Lena:** Viertel vor vier. Ich sitze vorn auf einem hohen Hocker im grünen Kleid, und das Mikrofon ist zu hoch für mich. Eine Frau vom Veranstaltungsteam stellt es richtig ein. Ich muss lachen, weil ich weiß, dass du hinter dem Pappfuchs in der Kulisse zusiehst. Ich schaue ins Publikum. Es sind mehr als zweihundert Menschen. Ich sehe Tim in der ersten Reihe, mit Emil auf dem Schoß. Und Frau Demir, die Daumen drückt.
+**Lena:** Viertel vor vier. Ich sitze vorn auf einem hohen Hocker im grünen Kleid, und das Mikrofon ist zu hoch für mich. Eine Frau vom Veranstaltungsteam stellt es richtig ein. Ich muss lachen, weil ich weiß, dass du hinter dem Pappfuchs in der Kulisse zusiehst. Ich schaue ins Publikum. Es sind mehr als zweihundert Menschen. Ich sehe Tim in der ersten Reihe, mit Emil auf dem Schoß. Und Frau Demir, die mir die Daumen drückt.
 
 **Jonas:** Die Moderatorin begrüßt dich. Sie liest deine Biografie vor, und dann sagt sie: „Heute lesen wir das letzte Kapitel. Wer kennt das Gefühl, dass etwas zu Ende geht, ohne dass man es will?“ Die Hälfte des Saals hebt die Hand.
 
@@ -211,35 +211,35 @@
 
 **Jonas:** Dann Applaus. Er beginnt in der letzten Reihe und rollt nach vorn wie eine Welle. Die Leute stehen auf. Tim steht auch und hält Emil über den Kopf. Emil weint, weil es laut ist. Aber er lacht auch.
 
-**Lena:** Ich weiß nicht, was ich tun soll. Ich sitze da und lasse den Applaus über mich ergehen. Ich bin überwältigt. Die Moderatorin lächelt mir zu und sagt: „Eine Überraschung haben wir noch.“ Jonas, ist das deine?
+**Lena:** Ich weiß nicht, was ich tun soll. Ich sitze da und lasse den Applaus auf mich wirken. Ich bin überwältigt. Die Moderatorin lächelt mir zu und sagt: „Eine Überraschung haben wir noch.“ Jonas, ist das deine?
 
 **Jonas:** Ja. Das ist meine. Erinnerst du dich, dass ich dir gesagt habe, es sei eine gute? Sie ruft in den Saal: „Das Hörbuch zum Fuchs wird von einem Radiomann gesprochen. Wir hören jetzt eine Hörprobe.“ Und dann spielt die Technik meine Stimme.
 
-**Lena:** Ich höre dich. Du liest die Dahlien-Geschichte, die von meinem Vater, die ich als Kind im Wohnzimmer gehört habe. Du hast sie vertont, mit Cello und Regen im Hintergrund. Und dann kommt zum Schluss ein leiser Satz: „Für Hajü, der alle Blumen kannte.“
+**Lena:** Ich höre dich. Du liest die Dahlien-Geschichte, die von meinem Vater, die ich als Kind im Wohnzimmer gehört habe. Du hast sie vertont, mit Cello und Regen im Hintergrund. Und dann kommt zum Schluss ein leiser Satz: „Für Hajü, der alle Blumen kennt.“
 
-**Jonas:** Ich habe sie gestern Abend aufgenommen, im Studio in Köln, mit Dirk als Tonmeister. Er hat nicht viel gesagt, nur: „Das ist das Schönste, was ich je abgemischt habe.“ Ich wollte dir etwas geben, das nicht gekauft werden kann.
+**Jonas:** Ich habe sie vorgestern Abend aufgenommen, im Studio in Köln, mit Dirk als Tonmeister. Er hat nicht viel gesagt, nur: „Das ist das Schönste, was ich je abgemischt habe.“ Ich wollte dir etwas geben, das nicht gekauft werden kann.
 
 **Lena:** Regel fünf. Nur Geschenke, die man nicht kaufen kann. Jonas, du hast mich zum Weinen gebracht, vor zweihundert Leuten! Mein Make-up ist hin. Ich weine so, dass die Moderatorin mir ein Taschentuch reicht.
 
 **Jonas:** Ich bin hinter der Bühne und wische mir auch die Augen. Ein Techniker schaut mich an und sagt: „Alles gut, Chef?“ Ich sage: „Alles gut, ich bin nur Hörbuchsprecher.“ Er lacht und klopft mir auf die Schulter.
 
-**Lena:** Ich stehe auf und sage ins Mikrofon: „Ich möchte Danke sagen, an meinen Vater, der leider nicht hier sein kann, an meine Mutter, an meinen Bruder, an meine Lektorin, und an den Mann, der hinter dem Vorhang steht.“ Die Leute klatschen.
+**Lena:** Ich stehe auf und sage ins Mikrofon: „Ich möchte Danke sagen: meinem Vater, der leider nicht hier sein kann, meiner Mutter, meinem Bruder, meiner Lektorin und dem Mann, der hinter dem Vorhang steht.“ Die Leute klatschen.
 
 **Jonas:** Ich trete nach vorn. Ich hatte nicht geplant, auf die Bühne zu gehen. Aber ich gehe. Wir stehen nebeneinander, und zweihundert Menschen schauen uns an. Ich nehme dein Mikrofon und sage: „Guten Tag. Ich bin der Radiomann.“
 
-**Lena:** Das Publikum lacht. Es ist ein warmes, offenes Lachen. Du sagst weiter: „Ich möchte nur eines sagen: Dieses Buch ist ein Versprechen. Wer es liest, soll wissen, dass irgendwo jemand auf ihn wartet.“
+**Lena:** Das Publikum lacht. Es ist ein warmes, offenes Lachen. Du fährst fort: „Ich möchte nur eines sagen: Dieses Buch ist ein Versprechen. Wer es liest, soll wissen, dass irgendwo jemand auf ihn wartet.“
 
 **Jonas:** Ich schaue dich an, und ich sage leise, nur für dich, nicht ins Mikrofon: „Ich habe Angst, aber ich bin da.“ Du antwortest ebenso leise: „Ich bin auch da.“ Und der Saal merkt es nicht, aber wir beide wissen es.
 
 **Lena:** Dann gehen wir von der Bühne. Frau Demir wartet mit offenen Armen. Sie sagt: „Sie beide sind das beste Marketing, das ich je hatte.“ Ich sage: „Wir sind kein Marketing. Wir sind nur zwei Leute, die ein Buch lieben.“
 
-**Jonas:** Sie sagt: „Eben darum.“ Dann schiebt sie uns zum Signiertisch, wo schon eine Schlange wartet, so lang wie ein Güterzug. Ich nehme die Stifte, du den Stempel. Der erste in der Reihe ist ein Junge, der fragt: „Bist du die Fuchsfrau?“
+**Jonas:** Sie sagt: „Eben darum.“ Dann schiebt sie uns zum Signiertisch, wo schon eine Schlange wartet, so lang wie ein Güterzug. Ich nehme die Stifte, du den Stempel. Der Erste in der Reihe ist ein Junge, der fragt: „Bist du die Fuchsfrau?“
 
 **Lena:** „Ja, ich bin die Fuchsfrau.“ Er sagt: „Kannst du mir einen Fuchs malen? Einen traurigen, aber mit Hoffnung?“ Ich male ihn. Ich male ihn mit einer kleinen Laterne am Schwanz. Er sagt: „Danke, Fuchsfrau.“ Ich werde für immer an ihn denken.
 
 **Jonas:** Das Kind nimmt das Bild und läuft zu seiner Mutter. Sie hält es hoch wie eine Trophäe. Ich glaube, in diesem Moment hat es mehr Eindruck gemacht als jede Kritik.
 
-**Lena:** Kritiken sind für Erwachsene. Ein Kind sagt nur, ob es stimmt. Und für ihn hat es gestimmt, das genügt mir.
+**Lena:** Kritiken sind für Erwachsene. Ein Kind sagt nur, ob es stimmt. Und für den Jungen hat es gestimmt, das genügt mir.
 
 **Jonas:** Ich hätte es nicht besser inszenieren können, wenn ich es gewollt hätte. Aber ich habe es nicht inszeniert. Es ist einfach passiert. Und ich habe das Gefühl, dass es in meinem Leben noch nie so richtig war wie in diesem Augenblick.
 
@@ -266,7 +266,7 @@
 
 **주요 표현**
 
-- **Ich lasse den Applaus über mich ergehen.** – “박수를 그대로 받아들인다.”
+- **Ich lasse den Applaus auf mich wirken.** – “박수를 온전히 느낀다.”
 - **Ich habe Gänsehaut.** – “소름 돋았어.”
 - **Mein Make-up ist hin.** – “화장 다 번졌어.”
 - **Dieses Buch ist ein Versprechen.** – “이 책은 약속이에요.”
@@ -276,11 +276,11 @@
 
 **문법 포인트**
 
-1. **Konjunktiv II der Vergangenheit + können** – *Ich hätte es nicht besser inszenieren können.* 이중 부정형 구조.
+1. **Konjunktiv II der Vergangenheit + können** – *Ich hätte es nicht besser inszenieren können.* 부정형이 두 개 이어지는 구조(Ersatzinfinitiv).
 2. **Präteritum (Erzählstil)** – *Der Fuchs kam … fuhr … stieg ein.*
-3. **Relativsatz mit Präposition** – *der Mann, der hinter dem Vorhang steht.*
+3. **Relativsatz (1격 관계대명사)** – *dem Mann, der hinter dem Vorhang steht.*
 4. **wer … , der …** – *Wer es liest, soll wissen …* 일반 관계절.
-5. **Passiv Perfekt** – *Es wird von einem Radiomann gesprochen.* Passiv Präsens.
+5. **Passiv Präsens** – *Das Hörbuch zum Fuchs wird von einem Radiomann gesprochen.*
 6. **obwohl** – *obwohl niemand am Bahnsteig stand.*
 7. **Imperativ** – *Nimm den Stift und signiere.*
 
@@ -298,7 +298,7 @@
 
 **Jonas:** Die Einsamkeit tut mir leid. Sie war meine Schuld. Ich habe sie verursacht, und ich werde sie nicht wiederholen. Auch wenn ich die Tage der Funkstille nicht zurückholen kann.
 
-**Lena:** Du musst sie nicht zurückholen. Ich habe in den Tagen etwas gelernt. Ich habe gelernt, dass ich auch allein stark bin. Das war mir gar nicht klar. Ich habe alles selbst gemacht, die Pyramide, den Tee mit Mama, die Arbeit am Fuchs. Ich habe nicht auf dich gewartet.
+**Lena:** Du musst sie nicht zurückholen. Ich habe in den Tagen etwas gelernt. Ich habe gelernt, dass ich auch allein stark bin. Das war mir gar nicht klar. Ich habe vieles allein gemacht: den Tee mit Mama, die Arbeit am Fuchs. Ich habe nicht auf dich gewartet.
 
 **Jonas:** Das ist wunderbar. Aber ich weiß auch: Stark sein ist nicht das Gleiche wie allein sein wollen. Ich möchte nicht, dass du mich brauchst. Ich möchte, dass du mich willst. Das ist ein großer Unterschied.
 
@@ -308,9 +308,9 @@
 
 **Lena:** Schreib ihn auf, aber mit meiner Unterschrift. Ich möchte, dass er nicht nur für heute gilt, sondern für alle Tage, an denen einer von uns sich klein fühlt.
 
-**Jonas:** Dann unterschreibst du mit „Die Fuchsfrau“, und ich mit „Der Radiomann“. Das ist unser Pakt, in Tinte, nicht in Bleistift.
+**Jonas:** Dann unterschreibst du als „Die Fuchsfrau“ und ich als „Der Radiomann“. Das ist unser Pakt, in Tinte, nicht in Bleistift.
 
-**Lena:** Schreib ihn auf. Ich lege ihn auf die Zettelwand, wenn wir zurück sind. Mit dem Datum: fünfundzwanzigster März, Leipzig. Und mit dem Satz: Ich habe dir verziehen.
+**Lena:** Schreib ihn auf. Ich hänge ihn an die Zettelwand, wenn wir zurück sind. Mit dem Datum: fünfundzwanzigster März, Leipzig. Und mit dem Satz: Ich habe dir verziehen.
 
 **Jonas:** Ich schreibe: „Fünfundzwanzigster März. Sie hat mir verziehen. Ich muss es aufschreiben, damit ich es morgen noch glaube.“ Ich sehe, dass du lachst. Das ist das beste Zeichen.
 
@@ -318,7 +318,7 @@
 
 **Jonas:** Du hast dich entschieden? Und du sagst es mir hier, vor einer Kirche? Ich höre zu. Mir klopft das Herz bis zum Hals. Bitte sag es.
 
-**Lena:** Ich sage es morgen. Nicht, weil ich spielen will. Sondern weil Sophie, die Verlegerin in Lissabon, morgen um zehn anruft, und ich möchte dir das Telefonat zeigen. Ich möchte, dass du dabei bist. Das ist der richtige Weg, nicht wahr?
+**Lena:** Ich sage es morgen. Nicht, weil ich spielen will. Sondern weil Sophie, die Verlegerin in Lissabon, morgen um zehn anruft, und ich möchte, dass du mithörst. Ich möchte, dass du dabei bist. Das ist der richtige Weg, nicht wahr?
 
 **Jonas:** Das ist der richtige Weg. Ich bin dabei. Ich halte dir dein Handy, wenn du willst. Oder ich gehe in die Ecke, wenn du allein sein möchtest. Ganz wie du magst.
 
@@ -332,7 +332,7 @@
 
 **Lena:** Das ist ein besseres Ritual als der Satz im Zug. Komm, wir gehen. Aber vorher: Hör zu, was ich im Moment denke. Ich denke, dass es kein Zufall war, dass wir uns in einer Buchhandlung getroffen haben.
 
-**Jonas:** Ich denke es auch. Da war ein Buch, und es war ein Wetter, und es war ein Mann, der Regen mochte. Und da war eine Frau, die einen Schirm brauchte. Ein Zufall, der keiner war.
+**Jonas:** Ich denke es auch. Da war ein Buch, und da war ein Wetter, und da war ein Mann, der Regen mochte. Und da war eine Frau, die einen Schirm brauchte. Ein Zufall, der keiner war.
 
 **Lena:** Mein Telefon summt. Es ist Selin, mit einer Nachricht aus Köln: „Herr Falk will dich dringend sprechen, Jonas. Heute Nacht noch, wenn möglich. Es geht um Berlin.“ Du schaust mich an, und ich sehe, dass du zitterst.
 
@@ -344,7 +344,6 @@
 
 | 독일어 | 뜻 | 비고 |
 |---|---|---|
-| der Krampf, -¨e | 경련, 쥐 | |
 | der Abstand | 거리 | |
 | verzeihen | 용서하다 | 3격 |
 | verursachen | 일으키다 | |
@@ -372,7 +371,7 @@
 1. **Konjunktiv II der Vergangenheit (Bedingung)** – *Ich wäre nicht gekommen, wenn ich dir nicht verziehen hätte.* 비현실 과거 조건.
 2. **als wäre** – *Es fühlt sich an, als wäre es eine Woche her.*
 3. **verzeihen + Dativ** – *Ich habe dir verziehen.*
-4. **Doppelter Infinitiv** – *Ich habe es nie sagen können.* (조동사 완료)
+4. **Modalverb + Infinitiv** – *das ich lange nicht sagen konnte.* 현재완료라면 *habe … nicht sagen können* (부정형 두 개).
 5. **was … betrifft** – “~에 관해서는.”
 6. **damit + Nebensatz** – *damit es keine Bedingung ist.*
 7. **Nebensatz mit wenn möglich** – 생략 구문, *wenn (es) möglich (ist)*.
@@ -388,7 +387,7 @@
 3. Ich habe Angst, aber ich bin da. – Ich bin auch da. (무섭지만 여기 있어. – 나도 여기 있어)
 4. Die erste Auflage ist vergriffen. (초판이 품절됐다)
 5. Wenn Sie ihr wehtun, kriegen Sie es mit mir zu tun. (상처 주면 나랑 상대해야 해요)
-6. Ich lasse den Applaus über mich ergehen. (박수를 그대로 받는다)
+6. Ich lasse den Applaus auf mich wirken. (박수를 온전히 느낀다)
 7. Dieses Buch ist ein Versprechen. (이 책은 약속입니다)
 8. Ich hätte es nicht besser inszenieren können. (이보다 더 잘 연출할 순 없었어)
 9. Ich wäre nicht gekommen, wenn ich dir nicht verziehen hätte. (용서하지 않았다면 오지 않았을 거야)

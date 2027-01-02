@@ -33,13 +33,13 @@
 
 **Jonas:** Ich weiß. Ich habe neulich gelesen, dass jeder Deutsche im Jahr durchschnittlich sechzig Kleidungsstücke kauft. Und sie nur halb so lange trägt wie früher.
 
-**Lena:** Sechzig? Das ist fast eins pro Woche. Ich habe fünfzehn schwarze Pullover und trage sie seit Jahren.
+**Lena:** Sechzig? Das ist mehr als eins pro Woche. Ich habe fünfzehn schwarze Pullover und trage sie seit Jahren.
 
 **Jonas:** Dann bist du eine Heldin der Nachhaltigkeit.
 
-**Lena:** Nein, ich bin einfach ein faules Mädchen. Aber das Ergebnis ist dasselbe.
+**Lena:** Nein, ich bin einfach nur faul. Aber das Ergebnis ist dasselbe.
 
-**Jonas:** Warst du schon mal in dem Laden, oder hast du ihn mir nur versprochen, damit ich nicht ins KaDeWe gehe?
+**Jonas:** Warst du schon mal in dem Laden, oder schlägst du ihn nur vor, damit ich nicht ins KaDeWe gehe?
 
 **Lena:** Beides. Ich habe dort mein grünes Kleid gekauft. Vor drei Jahren, für die Hochzeit in Leipzig.
 
@@ -105,7 +105,7 @@
 
 **Jonas:** Er fragt, welche Größe ich habe. Ich sage: „Achtundvierzig? Oder fünfzig?“ Ich habe keine Ahnung.
 
-**Lena:** Er schätzt dich auf einundfünfzig, schlank. Hier, probier den dunkelblauen mit dem Fischgrätmuster.
+**Lena:** Er schätzt dich auf fünfzig, schlank. Hier, probier den dunkelblauen mit dem Fischgrätmuster.
 
 **Jonas:** Er ist zu groß. Die Ärmel sind zu lang. Ich sehe aus wie ein Kind im Anzug seines Vaters.
 
@@ -188,7 +188,7 @@
 2. **zu + 형용사** – *zu eng, zu lang.*
 3. **Dativ bei Kleidung** – *Der Anzug steht dir.*
 4. **aussehen wie** – *wie ein Kind im Anzug seines Vaters* (Genitiv: *seines Vaters*).
-5. **Zahlenangaben** – *hundertzwanzig*, *einundfünfzig.*
+5. **Zahlenangaben** – *hundertzwanzig*, *fünfzig.*
 6. **Unter einer Bedingung** – 조건 (9화 복습).
 7. **Trennbares Verb: anprobieren** – *Probier die Hose an.*
 
@@ -198,7 +198,7 @@
 
 **Lena:** Ehrlich? Du siehst gut aus. Sehr gut. Fast zu gut. Ich bekomme Angst, dass ich neben dir wie ein Tannenbaum wirke.
 
-**Jonas:** Das Kleid musst du anprobieren. Hier, ich halte deine Tasche. Ich bin heute für Taschen zuständig.
+**Jonas:** Du hast dein grünes Kleid dabei. Das musst du anprobieren, wegen der Krawatte. Hier, ich halte deine Tasche. Ich bin heute für Taschen zuständig.
 
 **Lena:** Ich ziehe es nur an, weil du den Anzug nimmst. Ein fairer Tausch.
 
@@ -216,9 +216,9 @@
 
 **Jonas:** So habe ich es nicht gemeint. Ich habe nicht erwartet, wie sehr.
 
-**Lena:** Gut gerettet. Ich nehme das Kleid. Es hat zwar zehn Jahre alte Taschen, aber ich liebe Taschen im Kleid.
+**Lena:** Gut gerettet. Ich ziehe es am Samstag an. Es ist zwar schon alt, aber es hat Taschen, und ich liebe Taschen im Kleid.
 
-**Jonas:** Dann haben wir beide Garderobe für den Abend. Was ist dein Plan für die Haare?
+**Jonas:** Dann haben wir beide unsere Garderobe für den Abend. Was ist dein Plan für die Haare?
 
 **Lena:** Ich stecke sie hoch. Mit der goldenen Spange meiner Oma.
 
@@ -244,7 +244,7 @@
 
 **Jonas:** Ein Freud’scher Versprecher? Ich liebe Freud.
 
-**Lena:** Hör auf, sonst gebe ich das Kleid zurück.
+**Lena:** Hör auf, sonst ziehe ich wieder meinen schwarzen Pullover an.
 
 ### 📚 Szene 3 해설
 
@@ -279,9 +279,9 @@
 
 1. **wie + Nominativ** – *wie ein Tannenbaum wirken.*
 2. **Relativsatz: Haare, die man hochstecken kann** – 복수 관계대명사.
-3. **Wortstellung: zwar … aber …** – *Es hat zwar … aber …* 
+3. **Wortstellung: zwar … aber …** – *Es ist zwar … aber …* 
 4. **Reflexiv: sich verhören** – *Du hast dich verhört.*
-5. **sonst + 직설법** – *Hör auf, sonst gebe ich …* 
+5. **sonst + 직설법** – *Hör auf, sonst ziehe ich …* 
 6. **Dativ + sagen** – *Ich sage dem Schneider: …*
 7. **Konjunktiv-Ersatz** – *Er sagt, er packt alles ein.* (간접화법 구어)
 
@@ -291,15 +291,15 @@
 
 **Jonas:** Warte, ich muss mich setzen. Nach dem „Mein Freund“-Moment brauche ich einen Kaffee.
 
-**Lena:** Ich habe gesagt, ich lade dich ein. Zwei Kaffee und ein Stück Mohnkuchen. Ich habe gehört, der hier ist fast so gut wie im „Letzten Satz“.
+**Lena:** Ich habe gesagt, ich lade dich ein. Zwei Kaffee und ein Stück Mohnkuchen. Ich habe gehört, der hier ist fast so gut wie der im „Letzten Satz“.
 
 **Jonas:** Nichts ist so gut wie der aus dem „Letzten Satz“. Aber wir probieren es.
 
-**Lena:** Sag mal, wegen der Feier am Samstag: Ich möchte Claras Mutter etwas schenken. Eine Zeichnung vom Alex 1931, mit Willi und Hanna.
+**Lena:** Sag mal, wegen der Feier am Samstag: Ich möchte Claras Mutter etwas schenken. Eine Zeichnung vom Stettiner Bahnhof 1932, mit Willi und Hanna.
 
 **Jonas:** Das ist eine großartige Idee. Dazu kann ich den Text von Willis Karte vorlesen. Als kleinen Toast.
 
-**Lena:** Du sollst einen Toast sprechen? Vor dreißig Gästen?
+**Lena:** Du willst einen Toast sprechen? Vor dreißig Gästen?
 
 **Jonas:** Ich spreche jede Nacht zu Tausenden. Dreißig Gäste sind ein Kinderspiel. Aber ich muss üben. Darf ich dir den Anfang vorsprechen?
 
@@ -372,8 +372,8 @@
 
 1. **zu + Dativ-Zeitangabe** – *zum Siebzigsten* “일흔 번째 (생일)에.” 서수 + 명사화.
 2. **Relativsatz mit Nominativ Plural** – *Menschen, die durch einen Zufall … wurden.*
-3. **hatte lernen + zu** – *gelernt hat, Pointen zu setzen* (zu + Inf.)
-4. **Passiv/Statisches** – *Das Regal, in dem der Zettel lag.*
+3. **gelernt haben + zu** – *gelernt hat, Pointen zu setzen* (zu + Inf.)
+4. **Relativsatz mit Präposition (장소)** – *das Regal, in dem der Zettel lag*
 5. **Konjunktiv II – höfliche Frage** – *Hätten Sie Lust, …?* 
 6. **Zeitangaben** – *in fünf Tagen*, *am Donnerstag*.
 7. **Vergleich: so gut wie** – *fast so gut wie.*
@@ -402,7 +402,7 @@
 - **KaDeWe:** 베를린 서쪽의 대형 백화점(Kaufhaus des Westens). 고급 소비의 상징.
 - **Second-Hand/Vintage:** 베를린의 빈티지 가게는 매우 많다. 지속가능성과 독특한 스타일 때문에 인기.
 - **Fast Fashion:** 독일에서도 의류 소비 과잉이 사회 문제로 거론된다.
-- **Mein Freund:** 독일어 *Freund*는 “친구”와 “남자친구” 모두를 뜻한다. 소유격(*mein*)이 붙으면 연인일 때가 많다.
+- **Mein Freund:** 독일어 *Freund*는 “친구”와 “남자친구” 모두를 뜻한다. 소유대명사(*mein*)가 붙으면 연인일 때가 많다.
 - **Toast:** 독일 파티에서는 짧은 축사를 하는 문화가 있다.
 
 **다음 화 예고 (1부 11화)**

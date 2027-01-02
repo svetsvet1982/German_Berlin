@@ -33,7 +33,7 @@
 
 **Jonas:** Eine Pause, um zu entscheiden. Ich muss lächeln, weil Hajü der Einzige ist, der dir das so sagen kann, ohne dass es nach Rückzug klingt. Eine Pause ist kein Stillstand, sondern Vorbereitung. Das ist ein schöner Gedanke. Und das war alles, was er gesagt hat?
 
-**Lena:** Nein, er hat noch etwas gesagt, und es hat mich getroffen. Er hat gesagt: „Mama und ich haben neununddreißig Jahre am selben Ort gelebt. Das war schön. Aber ich weiß heute, dass es auch eine Art Überwinterung war. Ich habe den Frühling nicht bemerkt, weil ich zu lange im Keller saß.“
+**Lena:** Nein, er hat noch etwas gesagt, und es hat mich getroffen. Er hat gesagt: „Mama und ich haben über vierzig Jahre am selben Ort gelebt. Das war schön. Aber ich weiß heute, dass es auch eine Art Überwinterung war. Ich habe den Frühling nicht bemerkt, weil ich zu lange im Keller saß.“
 
 **Jonas:** Das ist ein harter und ehrlicher Satz. Ich glaube, er sagt dir damit nicht: Bleib nicht in Berlin. Er sagt dir: Entscheide dich nicht aus Gewohnheit. Und das gilt in beide Richtungen, für Lissabon genauso. Man kann auch aus Neugier in einem Keller sitzen, wenn man nicht aufpasst.
 
@@ -73,14 +73,14 @@
 | zerrissen | 갈기갈기 찢긴(마음) | |
 | ausgraben | 파내다 | |
 | das Kraut | 줄기와 잎 | |
-| ausreiben (Knollen) | 구근 | |
+| die Knolle, -n | 구근 | |
 | austreiben | 싹트다 | |
 | die Aufforderung | 권유, 요구 | |
 | die Frist, -en | 기한 | |
 
 **주요 표현**
 
-- **Die Knolle, die im Winter nicht ruht, treibt im Sommer nicht aus.** – “겨울에 쉬지 않은 구근은 여름에 싹 트지 않는다.”
+- **Die Knolle, die im Winter nicht ruht, treibt im Sommer nicht aus.** – “겨울에 쉬지 않은 구근은 여름에 싹트지 않는다.”
 - **Es gibt keine falschen Entscheidungen bei Dahlien. Nur falsche Zeitpunkte.** – “달리아엔 잘못된 결정은 없고 잘못된 때만 있다.”
 - **Wenn die Erde warm ist.** – “땅이 따뜻해지면.” (결정의 시점)
 - **Man muss nicht rechnen. Man muss fühlen.** – “계산하지 말고 느껴야 한다.”
@@ -91,9 +91,9 @@
 **문법 포인트**
 
 1. **als hätte / als habe** – *als habe er um ein Königreich gebeten. / als hätte er alle Zeit der Welt.*
-2. **Konjunktiv I (indirekte Rede)** – *Er habe es auch gewusst. / Ich dachte, er achte nur auf Pflanzen.*
+2. **Konjunktiv I (indirekte Rede)** – *Er hat mir erzählt, er habe es auch gewusst.*
 3. **Relativsatz mit was** – *das Schönste, was du sagen konntest.*
-4. **Passiv Zustand** – *Die Erde ist warm.*
+4. **sein + Adjektiv (상태 표현)** – *Die Erde von Lissabon ist warm.*
 5. **ohne … zu** – *ohne zu lauschen.*
 6. **bis + Nebensatz** – *Keine Entscheidung, bis die Erde warm ist.*
 7. **Superlativ mit Relativsatz** – *das schönste Schweigen, das ich je geteilt habe.*
@@ -108,7 +108,7 @@
 
 **Jonas:** Ich bin noch da, keine Sorge. Es war ein ganz freundliches Gespräch. Sie hat zuerst nach meiner Familie gefragt, nach Dieter und Brigitte, nach Katrin. Ich habe erzählt, auch von Oma Gerda. Sie hat zugehört, die Hände im Schoß, den Blick auf den Fluss gerichtet. Dann hat sie gesagt: „Jonas, haben Sie Angst?“
 
-**Lena:** Ich höre dein Lachen durch das Telefon, als ich ihr vorhin eine Nachricht geschrieben habe. Sie antwortete mit einem einzigen Wort: „Schön.“ Aber ich kenne meine Mutter. Dieses Wort heißt bei ihr: „Ich habe ihn geprüft, und er hat bestanden.“
+**Lena:** Ich höre dich lachen. Ich habe ihr vorhin eine Nachricht geschrieben, und sie hat mit einem einzigen Wort geantwortet: „Schön.“ Aber ich kenne meine Mutter. Dieses Wort heißt bei ihr: „Ich habe ihn geprüft, und er hat bestanden.“
 
 **Jonas:** Dann bin ich froh, dass ich bestanden habe, ohne es zu merken. Ich hatte das Gefühl, ein Schüler zu sein, der in der Prüfung Bonbons auswickelt und trotzdem die beste Note bekommt. Es war nicht streng, es war warm. Das ist die gefährlichste Art von Prüfung.
 
@@ -120,7 +120,7 @@
 
 **Jonas:** Sie hat gesagt: „Wissen Sie, was ich in meiner Ehe gelernt habe? Dass man einem Menschen nicht im Weg steht, wenn man neben ihm geht. Man steht ihm nur im Weg, wenn man vor ihm geht oder hinter ihm. Das Schwerste ist, auf gleicher Höhe zu bleiben, ohne sich festzuhalten.“
 
-**Lena:** „Auf gleicher Höhe zu bleiben, ohne sich festzuhalten.“ Das ist ein Satz, den Mama nie zu mir gesagt hat. Er klingt, als habe sie ihn jahrelang aufgespart. Und er trifft mich. Ich glaube, sie hat dir damit mehr gesagt als mir in sechsunddreißig Jahren.
+**Lena:** „Auf gleicher Höhe zu bleiben, ohne sich festzuhalten.“ Das ist ein Satz, den Mama nie zu mir gesagt hat. Er klingt, als habe sie ihn jahrelang aufgespart. Und er trifft mich. Ich glaube, sie hat dir damit mehr gesagt als mir in siebenunddreißig Jahren.
 
 **Jonas:** Das glaube ich nicht. Ich glaube, sie hat dir viel mehr gesagt, nur auf andere Weise: durch Handlungen, durch Kuchen, durch Zettel in Gewächshäusern. Aber gut, wir sind in diesem Gespräch. Sie hat dann hinzugefügt: „Und deshalb müssen Sie keine Angst haben, Lena im Weg zu stehen. Sie müssen nur ehrlich sagen, wo Sie hinwollen.“
 
@@ -146,7 +146,7 @@
 
 **Lena:** „Niemand ist gut genug. Aber Sie sind richtig.“ Mir stockt der Atem. Das ist das Schönste, was meine Mutter je über einen Menschen gesagt hat, den ich liebe. Selbst über Tim, ihren eigenen Sohn, hat sie nie so gesprochen. Ich bin so gerührt, dass ich nicht weiß, was ich sagen soll.
 
-**Jonas:** Dann sag nichts. Hör nur zu, wie die Glocken läuten. Es ist sechs Uhr. Unten im Hof kocht Dona Amélia Reis, Hajü gießt sein Beet, Renate sitzt neben mir und schaut auf den Fluss. Und ich weiß, dass ich in meinem Leben selten so zu Hause war wie jetzt, auf dieser Bank, in einer Stadt, die nicht meine ist.
+**Jonas:** Dann sag nichts. Hör nur zu, wie die Glocken läuten. Es ist sechs Uhr. Irgendwo in der Gasse kocht Dona Amélia jetzt wohl Reis, Hajü steht mit dir am Tejo, Renate sitzt neben mir und schaut auf den Fluss. Und ich weiß, dass ich in meinem Leben selten so zu Hause war wie jetzt, auf dieser Bank, in einer Stadt, die nicht meine ist.
 
 **Lena:** Ich komme zu euch, mit Papa. Wir bringen Pastéis de Nata mit. Ich sehe euch schon von weitem, ihr sitzt da wie zwei Leute, die einander etwas Großes gesagt haben. Mama strahlt. Du strahlst. Ich winke, und ihr winkt zurück, und in diesem Augenblick weiß ich: Ich habe eine Familie.
 
@@ -185,11 +185,11 @@
 
 1. **Konjunktiv II der Vergangenheit** – *Ich wünschte, ich wäre dabei gewesen.*
 2. **anstatt … zu / anstatt dass** – *anstatt aneinander zu ziehen.*
-3. **Konjunktiv I (indirekte Rede)** – *Sie sagte, sie wolle mit mir reden.*
+3. **als habe + Konjunktiv I** – *Er klingt, als habe sie ihn jahrelang aufgespart.*
 4. **Relativsatz** – *ein Satz, den ich nicht mehr vergesse.*
 5. **ohne dass** – *ohne dass er etwas sagt.*
 6. **was wenn** – *Was, wenn ich nicht gut genug bin?*
-7. **Futur I (Annahme)** – *Sie wird es bestimmt erzählt haben.*
+7. **Futur II (추측)** – *Dona Amélia wird es bestimmt erzählt haben.* (본문: *Dona Amélia hat es bestimmt erzählt.*)
 
 ---
 
@@ -205,17 +205,17 @@
 
 **Lena:** Du bist ein Engel. Zimt und Tee, das ist die Kombination, die mich rettet. Ich trinke einen Schluck und merke, wie mein Nacken sich entspannt. Es ist ein seltsames Gefühl, wenn man vor lauter Konzentration vergisst, dass man einen Körper hat.
 
-**Jonas:** Ich gehe an der Leine entlang und betrachte die Bilder, eines nach dem anderen. Der Fuchs im Tram, auf der Plattform. Der Fuchs vor dem Friedhofstor. Der Fuchs bei der alten Frau mit den Sardinen. Der Fuchs im Gewächshaus, vor einer schwarzen Dahlie. Ich spüre, dass ich Gänsehaut bekomme.
+**Jonas:** Ich gehe an der Leine entlang und betrachte die Bilder, eines nach dem anderen. Der Fuchs in der Tram, auf der Plattform. Der Fuchs vor dem Friedhofstor. Der Fuchs bei der alten Frau mit den Sardinen. Der Fuchs im Gewächshaus, vor einer schwarzen Dahlie. Ich spüre, dass ich Gänsehaut bekomme.
 
-**Lena:** Und das Dreizehnte? Das ist noch nicht ganz fertig, aber ich zeige es dir trotzdem. Der Fuchs steht am Fluss und blickt auf die Brücke. Neben ihm steht ein Mädchen mit Zopf. Sie sieht ihn nicht an, sondern in die gleiche Richtung. Zwei Wesen, nebeneinander, auf gleicher Höhe.
+**Lena:** Und das dreizehnte? Das ist noch nicht ganz fertig, aber ich zeige es dir trotzdem. Der Fuchs steht am Fluss und blickt auf die Brücke. Neben ihm steht ein Mädchen mit Zopf. Sie sieht ihn nicht an, sondern in die gleiche Richtung. Zwei Wesen, nebeneinander, auf gleicher Höhe.
 
 **Jonas:** Das ist Renates Satz! „Auf gleicher Höhe, ohne sich festzuhalten.“ Du hast ihn gezeichnet. Ich bin sprachlos. Das ist das Beste, was ich je von dir gesehen habe, und ich habe viele Bilder gesehen. Es ist, als würde ein Gedanke Fell bekommen und Ohren.
 
-**Lena:** Ich habe es heute Mittag gezeichnet, nachdem du mir von Mamas Gespräch erzählt hast. Es kam aus meiner Hand wie von selbst. Ich weiß nicht, woher. Vielleicht ist es das, was Papa mit Fühlen meint: Man lässt die Hand arbeiten und schaut zu.
+**Lena:** Ich habe es heute Mittag gezeichnet, nachdem du mir von Mamas Gespräch erzählt hattest. Es kam aus meiner Hand wie von selbst. Ich weiß nicht, woher. Vielleicht ist es das, was Papa mit Fühlen meint: Man lässt die Hand arbeiten und schaut zu.
 
 **Jonas:** Und das letzte Bild? Das vierzehnte? Hast du schon eine Idee? Ich sehe, dass der Karton leer ist. Ich habe das Gefühl, du hast es dir aufgespart. Wie ein letzter Zettel, den man erst am Schluss liest, wenn alle anderen schon gelesen sind.
 
-**Lena:** Das vierzehnte Bild ist das schwerste. Ich habe es noch nicht angefangen. Es soll das Ende des Buches sein. Der Fuchs steigt aus dem Tram, nach einer langen Fahrt, und steht auf einem Platz. Und dann? Ich weiß nicht, ob er bleibt oder weiterfährt. Ich möchte keine Entscheidung zeichnen.
+**Lena:** Das vierzehnte Bild ist das schwerste. Ich habe es noch nicht angefangen. Es soll das Ende des Buches sein. Der Fuchs steigt aus der Tram, nach einer langen Fahrt, und steht auf einem Platz. Und dann? Ich weiß nicht, ob er bleibt oder weiterfährt. Ich möchte keine Entscheidung zeichnen.
 
 **Jonas:** Dann zeichne keine Entscheidung. Zeichne den Moment davor: den Fuchs, der auf dem Platz steht und die Hand auf den Boden legt. Er spürt, ob die Erde warm ist. Wir sehen nicht, was er entscheidet. Aber wir sehen, dass er horcht.
 
@@ -223,7 +223,7 @@
 
 **Jonas:** Ich reiche dir die Tasse. Du zeichnest. Ich sitze auf dem Boden neben deinem Tisch und schaue zu. Es ist still, nur der Stift kratzt, und manchmal brummt ein Auto unten auf der Straße. Ich denke an den Brief, den ich an Falk schreiben muss. Aber ich schiebe den Gedanken weg. Heute gehört dir.
 
-**Lena:** Nach einer Stunde hörst du auf zu atmen, weil ich fertig bin. Ich hänge das Blatt an die Leine, neben die anderen dreizehn. Der Fuchs steht auf einem Platz, im Dämmerlicht, die Pfote auf dem Pflaster. Er schaut nicht nach rechts oder links, nur nach unten. Es ist sehr still.
+**Lena:** Nach einer Stunde hältst du den Atem an, weil ich fertig bin. Ich hänge das Blatt an die Leine, neben die anderen dreizehn. Der Fuchs steht auf einem Platz, im Dämmerlicht, die Pfote auf dem Pflaster. Er schaut nicht nach rechts oder links, nur nach unten. Es ist sehr still.
 
 **Jonas:** Ich stehe auf und gehe zu dir. Ich nehme deine Hand, die vom Zeichnen noch ganz schwarz ist. Ich sage nichts, ich küsse sie nur, auf den Handrücken. Du lächelst müde. Dann klopft es an der Tür, und wir schrecken beide hoch. Wer kann es sein, um diese Zeit?
 
@@ -253,7 +253,7 @@
 |---|---|---|
 | die Doppelseite, -n | 펼침면 | 그림책 용어 |
 | versinken | 빠져들다 | |
-| verkrampft | 경련이 난 | |
+| verkrampft | 뻣뻣하게 굳은 | |
 | das Dämmerlicht | 어스름 | |
 | horchen | 귀 기울이다 | |
 | aufsparen | 아껴 두다 | |
@@ -277,12 +277,12 @@
 **문법 포인트**
 
 1. **Konjunktiv I (indirekte Rede)** – *Sie sagt, sie habe Licht gesehen und sei hochgekommen.*
-2. **als würde / als wäre** – *Es klingt, als wäre die Erde kochend.*
+2. **als würde / als wäre** – *Das klingt, als wäre die Erde nicht nur warm, sondern kochend.*
 3. **Imperativ** – *Zeichne den Moment davor.*
 4. **Relativsatz mit was** – *das Beste, was ich je von dir gesehen habe.*
 5. **Zeitangabe: seit acht Uhr morgens** – 지속.
-6. **müssen im Konjunktiv/Verneinung** – *Sie müssen nicht sofort antworten.*
-7. **nachdem + Plusquamperfekt** – *nachdem du mir erzählt hattest.*
+6. **müssen in der Verneinung** – *Sie müssen nicht sofort antworten.* (~할 필요 없다)
+7. **nachdem + Plusquamperfekt** – *nachdem du mir von Mamas Gespräch erzählt hattest.*
 
 ---
 
@@ -294,7 +294,7 @@
 
 **Jonas:** Ich bin so stolz auf dich, dass ich es nicht in Worte fassen kann. Und ich habe heute Morgen eine Entscheidung getroffen, die ich dir gern erklären möchte. Ich weiß, wir haben Regel fünfzehn: keine Entscheidung, bis die Erde warm ist. Aber ich glaube, für mich ist sie warm.
 
-**Lena:** Du hast dich entschieden? Ohne mir etwas zu sagen? Das ist Regel eins, Jonas. Ich sage das mit einem Lächeln, aber ich meine es ernst. Was hast du entschieden? Ich habe ein klopfendes Herz, wie damals im Zug nach Leipzig.
+**Lena:** Du hast dich entschieden? Ohne mir etwas zu sagen? Das ist Regel eins, Jonas. Ich sage das mit einem Lächeln, aber ich meine es ernst. Was hast du entschieden? Mein Herz klopft, wie damals im Zug nach Leipzig.
 
 **Jonas:** Nein, ich habe nichts entschieden, ohne dir etwas zu sagen. Ich habe nur für mich gespürt, was ich will. Und das möchte ich dir jetzt erzählen, im Beisein deiner Eltern, weil ich es vor ihnen sagen will. Darf ich? Hajü, Renate, ist das in Ordnung?
 
@@ -302,7 +302,7 @@
 
 **Jonas:** Ich sage: „Ich möchte das Angebot von Falk annehmen. Nachtschicht Europa, vier Wochen in jeder Stadt, mit dem Zettelkasten als Wanderstudio. Das ist, was ich kann und was ich liebe. Ich will Menschen zuhören, an vielen Orten. Das ist mein Beruf, und ich glaube, mein Leben.“
 
-**Lena:** Mein Herz setzt aus. Das ist die Antwort, die ich fürchtete und erwartete zugleich. Denn wenn du durch Europa ziehst, und ich in Berlin oder Lissabon bleibe, sind wir die meiste Zeit getrennt. Ich spüre, wie mir Tränen in die Augen steigen. Aber ich lasse dich weitersprechen.
+**Lena:** Mein Herz setzt aus. Das ist die Antwort, die ich fürchtete und erwartete zugleich. Denn wenn du durch Europa ziehst und ich in Berlin oder Lissabon bleibe, sind wir die meiste Zeit getrennt. Ich spüre, wie mir Tränen in die Augen steigen. Aber ich lasse dich weitersprechen.
 
 **Jonas:** Ich fahre fort: „Aber ich nehme es nur an, wenn Lena einverstanden ist. Und nur mit einer Bedingung: Ich möchte, dass die Nachtschicht von Berlin aus startet, mit Berlin als Heimathafen. Jede Station ist eine Reise, aber der Hafen bleibt. Und der Hafen ist dort, wo Lena ist, in Berlin oder in Lissabon oder in einer dritten Stadt.“
 
@@ -314,13 +314,13 @@
 
 **Jonas:** Ich auch nicht. Und deshalb ist die Bedingung wichtig. Ich sage Falk: Ich fahre nur, wenn ich dich nicht verliere. Ich lege ihm einen Plan vor, mit festen Heimkehr-Wochen und Reise-Wochen. Wenn er nein sagt, bleibe ich bei Nachtschicht Berlin. Das ist meine Bedingung, und sie ist ernst.
 
-**Lena:** Du würdest das Angebot ablehnen, nur um bei mir zu sein? Das möchte ich nicht, Jonas. Ich möchte nicht, dass du auf deinen Traum verzichtest. Das wäre ein Opfer, und Opfer sind schlechte Fundamente. Das haben wir in Köln gelernt, auf einer Bank vor dem Dom.
+**Lena:** Du würdest das Angebot ablehnen, nur um bei mir zu sein? Das möchte ich nicht, Jonas. Ich möchte nicht, dass du auf deinen Traum verzichtest. Das wäre ein Opfer, und Opfer sind schlechte Fundamente. Das haben wir im März gelernt, als du noch in Köln warst.
 
 **Jonas:** Ich verzichte nicht. Ich verhandle. Das ist ein Unterschied. Ich möchte eine Lösung, in der keiner verzichtet. Sonst wäre ich ein schlechter Radiomann, wenn ich nicht versuchte, beide Seiten ins Gespräch zu bringen. Hajü, was sagst du? Ich sehe, dass du etwas sagen möchtest.
 
 **Lena:** Papa hat die Mütze abgenommen. Er dreht sie in den Händen und schaut auf die Dahlie. Dann sagt er, langsam: „Eine Schleife hält. Ein Knoten würgt. Wenn ihr es als Schleife bindet, kann sich jeder bewegen, und es hält doch.“ Er sieht dich an. „Das ist, was ihr gesagt habt, oder?“
 
-**Jonas:** Ja, Hajü. Das haben wir gesagt, in Köln, im Februar. Und das gilt noch immer. Eine Schleife statt eines Knotens. Ich bin dankbar, dass Sie sich erinnern. Ich dachte, Sie hören uns nur zu, wenn wir von Pflanzen sprechen.
+**Jonas:** Ja, Hajü. Das haben wir gesagt, im März, als ich noch in Köln war. Und das gilt noch immer. Eine Schleife statt eines Knotens. Ich bin dankbar, dass Sie sich erinnern. Ich dachte, Sie hören uns nur zu, wenn wir von Pflanzen sprechen.
 
 **Lena:** Papa lächelt, dieses seltene, schiefe Lächeln. Er sagt: „Ich höre immer zu. Ich antworte nur selten.“ Mama lacht und schlägt ihm leicht auf den Arm. Sie sagt: „Er hört auch, wenn ich schimpfe. Das ist sein größter Trick.“ Ich lache so laut, dass die Dahlie wackelt.
 
@@ -359,23 +359,23 @@
 
 **주요 표현**
 
-- **Eine Schleife hält. Ein Knoten würgt.** – “리본은 묶이고 매듭은 조인다.”
-- **Ihr müsst nicht entscheiden, wo ihr lebt, sondern wie ihr lebt. Der Ort ergibt sich.** – “어디서 사느냐가 아니라 어떻게 사느냐. 장소는 따라온다.”
+- **Eine Schleife hält. Ein Knoten würgt.** – “리본 매듭은 버텨 주고, 꽉 묶은 매듭은 목을 조른다.”
+- **Ihr müsst nicht entscheiden, wo ihr lebt. Ihr müsst entscheiden, wie ihr lebt. Der Ort ergibt sich.** – “어디서 사느냐가 아니라 어떻게 사느냐. 장소는 따라온다.”
 - **Ich verzichte nicht. Ich verhandle.** – “포기하는 게 아니라 협상한다.”
 - **Ich höre immer zu. Ich antworte nur selten.** – Hajü의 자기소개.
 - **Der Hafen bleibt.** – “모항은 남는다.”
 - **Auf die Schleife.** – “리본을 위해 건배.”
-- **Wir stellen die falsche Frage: Wo, nicht Wie.** – “‘어디’가 아니라 ‘어떻게’를 물어야 했다.”
+- **Wir haben nach dem Wo gefragt, nicht nach dem Wie.** – “‘어디’가 아니라 ‘어떻게’를 물어야 했다.”
 
 **문법 포인트**
 
-1. **Konjunktiv II – Bedingung** – *Ich würde das Angebot ablehnen, wenn Lena es nicht wollte.*
+1. **Konjunktiv II – würde + Infinitiv** – *Du würdest das Angebot ablehnen, nur um bei mir zu sein?*
 2. **Konjunktiv I (indirekte Rede)** – *Sie hat gesagt, das Buch erscheine Ende Oktober.*
 3. **nur wenn / nur mit** – 조건 제한.
 4. **als hätten wir** – *Es ist, als hätten wir die falsche Frage gestellt.*
 5. **nicht … sondern (wo/wie)** – 의문사 대비.
-6. **anstatt dass** – *anstatt dass einer verzichtet.*
-7. **Modalverb im Passiv** – *Das kann gemeinsam beantwortet werden.*
+6. **Relativsatz mit Präposition** – *eine Lösung, in der keiner verzichtet.*
+7. **Modalverb im Passiv** – *Das Wie kann gemeinsam beantwortet werden.* (본문: *Das Wie können wir gemeinsam beantworten.*)
 
 ---
 
@@ -383,7 +383,7 @@
 
 **오늘의 핵심 문형 12개**
 
-1. Die Knolle, die im Winter nicht ruht, treibt im Sommer nicht aus. (겨울에 쉬지 않은 구근은 여름에 싹 트지 않는다)
+1. Die Knolle, die im Winter nicht ruht, treibt im Sommer nicht aus. (겨울에 쉬지 않은 구근은 여름에 싹트지 않는다)
 2. Es gibt keine falschen Entscheidungen, nur falsche Zeitpunkte. (잘못된 결정은 없고 잘못된 때만 있다)
 3. Wenn die Erde warm ist. (땅이 따뜻해지면)
 4. Man muss nicht rechnen. Man muss fühlen. (계산 말고 느껴라)
@@ -393,8 +393,8 @@
 8. Ich möchte keine Entscheidung zeichnen. (결정을 그리고 싶지 않다)
 9. Ein offenes Ende, das nicht feige ist, sondern ehrlich. (비겁하지 않고 정직한 열린 결말)
 10. Ich verzichte nicht. Ich verhandle. (포기하지 않고 협상한다)
-11. Eine Schleife hält. Ein Knoten würgt. (리본은 묶고 매듭은 조인다)
-12. Ihr müsst nicht entscheiden, wo ihr lebt, sondern wie. (어디서가 아니라 어떻게 살지를 정하라)
+11. Eine Schleife hält. Ein Knoten würgt. (리본 매듭은 버텨 주고, 꽉 묶은 매듭은 조른다)
+12. Ihr müsst nicht entscheiden, wo ihr lebt. Ihr müsst entscheiden, wie ihr lebt. (어디서가 아니라 어떻게 살지를 정하라)
 
 **문화 노트**
 

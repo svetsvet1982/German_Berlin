@@ -137,7 +137,7 @@
 
 **Jonas:** Herr Vogt, ich habe einen befristeten Vertrag, der im Sommer ausläuft. Aber ich liebe meine Arbeit.
 
-**Lena:** Er sagt: „Wer seine Arbeit liebt, hat nie einen unsicheren Job.“ Das hat er zum ersten Mal in zwölf Jahren gesagt!
+**Lena:** Er sagt: „Wer seine Arbeit liebt, hat nie einen unsicheren Job.“ So etwas hat er seit zwölf Jahren nicht gesagt!
 
 **Jonas:** Das ist ein guter Satz. Den hänge ich mir an die Wand.
 
@@ -162,12 +162,12 @@
 | der Rotkohl | 적양배추 | 독일 가정식 단골 |
 | der Kloß, Klöße | 감자 경단 | |
 | sparsam | 절약하는 | |
-| zugreifen | (음식을) 먹기 시작하다 | *Greif zu!* = 어서 드세요 |
+| zugreifen | (음식을) 마음껏 덜어 먹다 | *Greif zu!* = 어서 드세요 |
 | zart | 부드러운 | |
 | die Fangfrage | 함정 질문 | |
 | gierig | 탐욕스러운 | |
 | das Heiligtum | 성역 | 농담 비유 |
-| bestehen (bestand) | 합격하다, 통과하다 | *die Prüfung bestehen* |
+| übertreiben | 과장하다 | *Du sollst nicht übertreiben.* |
 
 **주요 표현**
 
@@ -181,11 +181,11 @@
 
 **문법 포인트**
 
-1. **wie viele + 목적절** – *„wie viele Rouladen du schaffst“.*
+1. **wie viele로 시작하는 간접의문문** – *„wie viele Rouladen du schaffst“.*
 2. **Konjunktiv II (비교)** – *„als würde er mein Gewicht schätzen“.*
 3. **Relativsatz mit Präposition** – *die Frage, vor der ich Angst hatte.*
 4. **wer-Satz** – *Wer … liebt, hat nie …*
-5. **Perfekt von bestehen** – *Du hast die Prüfung bestanden.*
+5. **Perfekt der trennbaren Verben** – *Papa hat den Mund aufgemacht.* *ge*가 접두사와 어간 사이에 들어간다.
 6. **Bei drei bist du Familie** – *bei + 3격* 조건적 의미.
 7. **Indirekte Rede (Indikativ)** – *Er sagt, im Kleingarten gibt es noch Dahlien.*
 
@@ -193,7 +193,7 @@
 
 ## Szene 3 – Parzelle 47 (47번 텃밭)
 
-**Lena:** Das ist die Kolonie „Gartenfreunde Rehberge“, Parzelle siebenundvierzig. Papa hat sie seit dreißig Jahren. Du bist der erste Gast, den er selbst herumführt.
+**Lena:** Das ist die Kolonie „Gartenfreunde Rehberge“, Parzelle siebenundvierzig. Papa hat sie seit dreißig Jahren. Du bist der erste Gast, den ich hier herumführen darf.
 
 **Jonas:** Das ist ja ein richtiges Dorf. Hecken, Zäune, Gartenzwerge. Und das alles mitten in Berlin.
 
@@ -205,7 +205,7 @@
 
 **Jonas:** Natürlich. Ordnung muss sein. Was steht in der Gartenordnung?
 
-**Lena:** Dass man den Rasen mähen muss, dass man bis zwanzig Uhr Lärm machen darf und dass man keine zu hohen Hecken pflanzt. Und dass ein Drittel der Fläche Obst und Gemüse sein muss.
+**Lena:** Dass man den Rasen mähen muss, dass man bis zwanzig Uhr Lärm machen darf und dass man keine zu hohen Hecken pflanzt. Und dass ein Drittel der Fläche für Obst und Gemüse genutzt werden muss.
 
 **Jonas:** Ein Drittel. Das ist die Kleingartenpolizei.
 
@@ -250,7 +250,7 @@
 | 독일어 | 뜻 | 비고 |
 |---|---|---|
 | die Parzelle, -n | 구획된 텃밭 | |
-| die Kolonie, -n | (작은 집단 거주 구역) | *Laubenkolonie* |
+| die Kolonie, -n | (텃밭) 단지 | *Laubenkolonie* |
 | herumführen | 안내하며 돌아다니다 | |
 | die Hecke, -n | 울타리 나무 | |
 | der Gartenzwerg | 정원 난쟁이 장식 | 독일 정원의 상징 |
@@ -263,7 +263,7 @@
 | rangehen | (전화를) 받다 | 구어, *rangehen* = *drangehen* |
 | der Kompost | 퇴비 | |
 | blass | 창백한 | |
-| die Redaktion/ der Redaktionsleiter | 편집장 | |
+| die Redaktion / der Redaktionsleiter | 편집부 / 편집장 | |
 | gelten (galt) | 유효하다 | *Das Angebot gilt nicht für Berlin.* |
 
 **주요 표현**
@@ -285,7 +285,7 @@
 4. **hungern müssen** – *weil man hungern musste.* 
 5. **Perfekt mit brauchen** – *Er hat zwanzig Jahre gebraucht, bis …*
 6. **bis + Nebensatz** – *bis er die richtige Sorte hatte.*
-7. **Der Genitiv** – *die Stelle als Redaktionsleiter* (als + 명사 직업).
+7. **als + 직업명** – *die Stelle als Redaktionsleiter* “편집장 자리” (직업명 앞에 관사를 쓰지 않는다).
 
 ---
 
@@ -305,7 +305,7 @@
 
 **Jonas:** Bis zum fünfzehnten November. Das ist einen Tag nach der Feier für Claras Mutter.
 
-**Lena:** In vier Wochen. Das ist kurz. Und was willst du tun?
+**Lena:** In drei Wochen. Das ist kurz. Und was willst du tun?
 
 **Jonas:** Ich weiß es nicht. Ich habe immer gesagt, ich bleibe in Berlin. Aber ein unbefristeter Vertrag ist ein Traum. Ich bin sechsunddreißig. Ich habe nichts Festes, kein Eigentum, keinen Plan B.
 
@@ -313,13 +313,13 @@
 
 **Jonas:** Was meinst du mit „hier“?
 
-**Lena:** Das hier. Wir. Die Dahlien. Die Postkarte. Die Linsensuppe. Ich weiß nicht, wie ich es nennen soll. Ich kenne dich erst seit zehn Tagen.
+**Lena:** Das hier. Wir. Die Dahlien. Die Postkarte. Die Linsensuppe. Ich weiß nicht, wie ich es nennen soll. Ich kenne dich erst seit zwei Wochen.
 
-**Jonas:** Seit zehn Tagen, und trotzdem ist es das Beste, das mir seit Jahren passiert ist. Nur habe ich Angst, dass ich in fünf Jahren sage: Ich habe meine Karriere für eine Postkarte aufgegeben.
+**Jonas:** Seit zwei Wochen, und trotzdem ist es das Beste, das mir seit Jahren passiert ist. Nur habe ich Angst, dass ich in fünf Jahren sage: Ich habe meine Karriere für eine Postkarte aufgegeben.
 
 **Lena:** Und ich habe Angst, dass du in fünf Jahren sagst: Ich habe die Liebe für einen Vertrag aufgegeben.
 
-**Jonas:** Wir kennen uns seit zehn Tagen. Wir sollten das nicht „Liebe“ nennen.
+**Jonas:** Wir kennen uns seit zwei Wochen. Wir sollten das nicht „Liebe“ nennen.
 
 **Lena:** Das habe ich nicht gesagt. Das hast du gesagt.
 
@@ -374,7 +374,7 @@
 **문법 포인트**
 
 1. **Konjunktiv II der Vergangenheit + Modalverb** – *„Du hättest es mir sagen können.“* / *„Ich hätte es dir sagen sollen.“* **hätte + 부정사 + 화법조동사 부정사** (Ersatzinfinitiv, B2~C1).
-2. **seit + 현재(완료)** – *Ich wusste es seit Freitag.* 과거 상태 + seit.
+2. **seit + Präteritum** – *Ich wusste es seit Freitag.* 과거의 한 시점부터 이어진 상태.
 3. **bevor ich dir etwas sage** – 종속절 + Präsens (미래 의미).
 4. **wenn ich nervös bin, rede ich Unsinn** – 반복 조건.
 5. **Nur habe ich Angst, dass …** – *Angst haben, dass* + 종속절.
@@ -409,4 +409,4 @@
 - **Befristet vs. unbefristet:** 독일 노동시장의 핵심 개념. 정규직(unbefristet)은 큰 안정감을 준다.
 
 **다음 화 예고 (1부 9화)**
-열흘째의 첫 불화. 두 사람은 말없이 헤어지고, 이틀 뒤 Herr Wegener의 전화가 Lena를 흔든다. “Willi hat vier Stunden am Bahnhof gewartet. Wussten Sie das?”
+만난 지 2주 남짓 만의 첫 불화. 두 사람은 말없이 헤어지고, 이틀 뒤 Herr Wegener의 전화가 Lena를 흔든다. “Willi hat vier Stunden am Bahnhof gewartet. Wussten Sie das?”

@@ -53,7 +53,7 @@
 
 **Jonas:** Drei Wörter? Das klingt nach etwas, das man nicht in drei Wörtern sagen kann.
 
-**Lena:** Hör auf zu raten. Ich bleibe bei meiner Regel: bis Hannover nicht reden. Wir sprechen über etwas anderes. Über Köln.
+**Lena:** Hör auf zu raten. Ich bleibe bei meiner Regel: bis Hannover nicht darüber reden. Wir sprechen über etwas anderes. Über Köln.
 
 **Jonas:** Gut. Köln. Kennst du Köln?
 
@@ -89,7 +89,7 @@
 
 **문법 포인트**
 
-1. **Plusquamperfekt** – *„Wir hatten gesagt: im Zug.“* **hatten + P.P.** = 이미 전에 합의한 일 (6화 복습).
+1. **Plusquamperfekt** – *„Wir hatten gesagt: im Zug.“* **hatten + P.P.** = 이미 전에 합의한 일 (1부 6화 복습).
 2. **Dativ-Reflexivpronomen** – *Ich habe mir drei Dinge vorgenommen.*
 3. **ob-Satz** – *ob ich meinen Zettel nicht herausnehmen soll.*
 4. **Relativsatz: etwas, das …** – *etwas, das man nicht in drei Wörtern sagen kann.*
@@ -109,7 +109,7 @@
 
 **Lena:** Der Bierdeckel! Schon wieder. Der Bierdeckel verfolgt uns.
 
-**Jonas:** Er ist unser Symbol. Schau, wir fahren gerade an Spandau vorbei. Hier sind Clara und Thomas aufgewachsen.
+**Jonas:** Er ist unser Symbol. Vorhin sind wir übrigens an Spandau vorbeigefahren. Dort sind Clara und Thomas aufgewachsen.
 
 **Lena:** Und jetzt wohnen sie in Lissabon. Weißt du, was ich gestern bekommen habe? Eine Postkarte von Clara. Eine echte, mit Briefmarke.
 
@@ -121,7 +121,7 @@
 
 **Lena:** Ich habe schon eine Briefmarke. Aber der Zettel liegt im Buch.
 
-**Jonas:** Dann sind wir fast in Hannover. Ich sehe das Schild: Hannover Hauptbahnhof, noch zehn Minuten.
+**Jonas:** Übrigens, wir sind fast in Hannover. Da steht es auf dem Bildschirm: Hannover Hauptbahnhof, noch zehn Minuten.
 
 **Lena:** Schon? Die Zeit vergeht schnell, wenn man über Bier spricht.
 
@@ -196,9 +196,9 @@
 
 **Lena:** Da ist er! Der Dom. Direkt hinter dem Bahnhof. Man steigt aus dem Zug und steht vor Gott.
 
-**Jonas:** Oder vor einem Haufen Touristen mit Selfiesticks. Aber ja, er ist wirklich riesig. Hundertfünfzig Meter hoch. Der Bau hat über sechshundert Jahre gedauert.
+**Jonas:** Oder vor einem Haufen Touristen mit Selfiesticks. Aber ja, er ist wirklich riesig. Über hundertfünfzig Meter hoch. Der Bau hat über sechshundert Jahre gedauert.
 
-**Lena:** Und die Berliner meckern, dass der Flughafen zehn Jahre länger gebraucht hat.
+**Lena:** Und die Berliner meckern, dass der Flughafen neun Jahre länger gebraucht hat als geplant.
 
 **Jonas:** Der BER war nur ein Probelauf.
 
@@ -206,7 +206,7 @@
 
 **Jonas:** Man hängt ein Schloss ans Geländer, wirft den Schlüssel in den Rhein, und die Liebe ist für immer besiegelt.
 
-**Lena:** Eine romantische Tradition, die die Stadt eigentlich verbieten wollte, wegen des Gewichts.
+**Lena:** Eine romantische Tradition, die die Deutsche Bahn eigentlich beenden wollte, wegen des Gewichts.
 
 **Jonas:** Das ist deutsche Romantik: Sie wird kontrolliert, gewogen und genehmigt.
 
@@ -216,7 +216,7 @@
 
 **Lena:** Schau, der Rhein. Ich habe ihn mir anders vorgestellt.
 
-**Jonas:** Er ist breit und grau. Genau, wie ich ihn mir vorgestellt habe.
+**Jonas:** Er ist breit und grau. Genau so, wie ich ihn mir vorgestellt habe.
 
 **Lena:** Er ist breit und grau, aber irgendwie freundlich. Wie die Leute hier. Der Mann im Café hat mich vorhin „Schätzchen“ genannt. In Berlin hätte er mich gar nicht angesehen.
 
@@ -238,7 +238,7 @@
 
 **Jonas:** Hast du Hunger? Hier gibt es ein Brauhaus mit richtigem Köbes.
 
-**Lena:** Ich habe Hunger und Durst. Ich will Kölsch aus dem kleinen Glas und ein Himmel un Ääd.
+**Lena:** Ich habe Hunger und Durst. Ich will Kölsch aus dem kleinen Glas und Himmel un Ääd.
 
 **Jonas:** Himmel un Ääd ist Kartoffelpüree mit Apfelmus und Blutwurst. Himmel und Erde. Das ist eine Kombination, die Berliner nicht verstehen.
 
@@ -259,7 +259,7 @@
 | besiegeln | 확정짓다, 봉인하다 | |
 | genehmigen | 허가하다 | |
 | der Rheinländer | 라인란트 사람 | |
-| jeck | 광적인 (쾰른 사투리) | *Karneval* 문화 |
+ jeck | 살짝 제정신이 아닌, 흥에 겨운 (쾰른 사투리) | *Karneval* 문화 |
 | das Gegenteil | 반대 | |
 | aufwärmen | 데우다, 몸 풀다 | |
 | der Himmel | 하늘 | *Himmel un Ääd* |
@@ -270,18 +270,18 @@
 - **Man steht vor Gott.** – “신 앞에 서게 된다.” 대성당의 규모를 표현.
 - **Et es wie et es. / Et kütt wie et kütt. / Et hätt noch emmer jot jejange.** – 쾰른 사투리 “기본법”. 각각 “있는 그대로”, “될 일은 되게 돼 있다”, “지금껏 늘 잘 풀렸다.”
 - **Mit Haut und Haaren** – “완전히, 몽땅.”
-- **Das ist deutsche Romantik: kontrolliert, gewogen, genehmigt.** – 독일식 질서에 대한 자조.
+- **Das ist deutsche Romantik: Sie wird kontrolliert, gewogen und genehmigt.** – 독일식 질서에 대한 자조.
 - **Wir sind eben keine Rheinländer.** – “우린 라인란트 사람이 아니니까.”
 - **Es geht nicht. Das war schon immer so.** – 보수적인 태도를 비꼬는 말.
 
 **문법 포인트**
 
-1. **Relativsatz: eine Tradition, die die Stadt verbieten wollte** – *die*가 주어, 두 번째 *die*는 정관사(*die Stadt*).
+1. **Relativsatz: eine Tradition, die die Deutsche Bahn beenden wollte** – 첫 번째 *die*는 4격 관계대명사(목적어), 두 번째 *die*는 주어 *die Deutsche Bahn*의 정관사.
 2. **wegen + Genitiv** – *wegen des Gewichts.*
 3. **sich (Dativ) vorstellen** – *Ich habe ihn mir anders vorgestellt.*
-4. **Genau, wie …** – *genau, wie ich ihn mir vorgestellt habe.*
-5. **Passiv Präsens: kontrolliert, gewogen und genehmigt (werden)** – 수동 생략 구조.
-6. **Konjunktiv II – 가상 반복** – *In Berlin hätte er mich gar nicht angesehen.*
+4. **Genau so, wie …** – *Genau so, wie ich ihn mir vorgestellt habe.*
+5. **Passiv Präsens** – *Sie wird kontrolliert, gewogen und genehmigt.* 조동사 *wird* 하나를 과거분사 세 개가 함께 쓴다.
+6. **Konjunktiv II 과거 (가정)** – *In Berlin hätte er mich gar nicht angesehen.*
 7. **bevor + 종속절** – *Köln lacht, bevor es etwas versucht.*
 
 ---
@@ -292,7 +292,7 @@
 
 **Lena:** Das ist das einzige Mal, dass mir ein Bierdeckel Respekt einflößt.
 
-**Jonas:** Er hat gesagt: „Dat is dat letzte, jeder muss mal aufhören.“ Ich verstehe nur die Hälfte. Der Dialekt ist schwerer als Portugiesisch.
+**Jonas:** Er hat gesagt: „Dat is dat Letzte, jeder muss mal aufhören.“ Ich verstehe nur die Hälfte. Der Dialekt ist schwerer als Portugiesisch.
 
 **Lena:** Ich habe auf der Klassenfahrt nur gelernt, wie man „Ein Kölsch, bitte“ sagt. Den Rest verstehe ich auch nicht.
 
@@ -300,7 +300,7 @@
 
 **Lena:** Es ist wie ein Kartoffelpüree-Kuchen mit Blutwurst. Aber ich mag es. Ich fühle mich schon wie eine halbe Kölnerin.
 
-**Jonas:** Morgen um zehn treffen wir Herrn Falk im Funkhaus. Er hat uns zum Frühstück eingeladen und will mir danach das Studio zeigen.
+**Jonas:** Morgen um zehn treffen wir Herrn Falk im Funkhaus. Er hat mich zum Frühstück eingeladen und will mir danach das Studio zeigen.
 
 **Lena:** Und ich? Was mache ich in der Zeit? Soll ich draußen warten wie ein Hund?
 
@@ -334,7 +334,7 @@
 
 **Jonas:** Wir können natürlich woanders suchen. Es gibt andere Hotels. Ich mache das gern, bis Mitternacht.
 
-**Lena:** Jonas. Wir haben ein ganzes Wochenende lang einen Zettel mit drei Wörtern. Ich glaube, ich komme mit zwei Betten klar.
+**Lena:** Jonas. Wir haben ein ganzes Wochenende vor uns und einen Zettel mit drei Wörtern. Ich glaube, ich komme mit zwei Betten klar.
 
 **Jonas:** Dann nehmen wir es. Ich nehme das Bett am Fenster, du das an der Tür. Und wir ziehen sie auseinander. Fürs Erste.
 
@@ -373,8 +373,8 @@
 **문법 포인트**
 
 1. **ohne … zu** – *ohne zu fragen.*
-2. **Reflexiv + als** – *Ich fühle mich schon wie eine halbe Kölnerin.*
-3. **Konjunktiv II – 가능성** – *Wir sollten einchecken.*
+2. **sich fühlen wie** – *Ich fühle mich schon wie eine halbe Kölnerin.*
+3. **Konjunktiv II – 제안·권유** – *Wir sollten einchecken.*
 4. **Passiv-Ersatz mit man kann** – *Man kann sie zusammenschieben.*
 5. **wegen + Genitiv** – *wegen einer Messe.*
 6. **Zeitangabe: halb elf** – *halb elf* = 10시 30분.

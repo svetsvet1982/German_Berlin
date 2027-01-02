@@ -67,7 +67,7 @@
 |---|---|---|
 | sich verhaspeln | 말을 더듬다, 말이 꼬이다 | 구어, 긴장했을 때 (B2) |
 | gestört | (연결이) 불안정한 | *Die Verbindung ist gestört.* |
-| gleichzeitig | 동시에 | 4화 복습 |
+| gleichzeitig | 동시에 | 2화 복습 |
 | das Abitur | 독일 대학입학 자격시험 | *Abitur machen* |
 | heimlich | 몰래 | |
 | die Zwischenlandung | 경유 착륙 | |
@@ -96,9 +96,9 @@
 2. **seit + Dativ + Präsens/Perfekt** – *„Seit sechzehn Jahren sind sie ein Paar.“* (2~5화 복습)
 3. **Indirekte Wiedergabe im Perfekt** – *Lena erzählt, was Clara gesagt hat.* 전화 내용을 전달할 때는 보통 Perfekt와 Präteritum이 섞인다.
 4. **so … dass** – *„so laut, dass ich das Handy vom Ohr nehmen musste“* 결과절 (5화 복습).
-5. **Wechselpräposition 3격/4격** – *vom Ohr* (von + 3격), *ins Buch legen* (4격: 방향), *im Buch stecken* (3격: 위치).
+5. **전치사와 격** – *vom Ohr* (*von*은 항상 3격), *ins Buch legen* (*in* + 4격: 방향), *im Buch stecken* (*in* + 3격: 위치).
 6. **Konjunktiv II – 가능성** – *„Dann könnten wir ihr den Zettel persönlich geben.“* 제안.
-7. **Dativ-Objekt vor Akkusativ-Objekt (Pronomen)** – *ihr den Zettel geben.* 3격 + 4격 순서 (4화 복습).
+7. **Dativ-Objekt vor Akkusativ-Objekt (Pronomen)** – *ihr den Zettel geben.* 3격 + 4격 순서 (2화 복습).
 
 ---
 
@@ -120,7 +120,7 @@
 
 **Jonas:** Heimweh nach Berlin? Seltsam. Ich war noch nie wirklich lange weg. Ich weiß nicht, wie sich das anfühlt.
 
-**Lena:** Ich schon, in Lissabon. Nach drei Monaten habe ich nachts von der U8 geträumt, wie sie nach Hermannstraße fährt.
+**Lena:** Ich schon, in Lissabon. Nach drei Monaten habe ich nachts von der U8 geträumt, wie sie Richtung Hermannstraße fährt.
 
 **Jonas:** Was hast du am meisten vermisst?
 
@@ -192,7 +192,7 @@
 **문법 포인트**
 
 1. **wer 관계문** – *„Wer den Zettel gefunden hat, gehört zur Familie.“* **wer … , der/Ø …**: “~한 사람은 누구든.” 일반적인 경우.
-2. **Konjunktiv II der Vergangenheit/Gegenwart** – *„Ich hätte Angst, mich … zu fühlen.“* *hätte*는 가정 (“만약 ~하면 무서울 거예요”).
+2. **Konjunktiv II (Gegenwart)** – *„Ich hätte Angst, mich … zu fühlen.“* *hätte*는 가정 (“만약 ~하면 무서울 거예요”).
 3. **sich fühlen wie** – *sich wie ein Fremdkörper fühlen.* *wie* 뒤는 1격.
 4. **Wechselpräposition + Frage Wohin/Wo** – *mit Blick auf den Lietzensee* (**auf + 4격**: 방향의 시선).
 5. **vermissen vs. verpassen** – *vermissen* = 그리워하다, *verpassen* = 놓치다. 혼동 주의.
@@ -247,7 +247,7 @@
 
 **Jonas:** Endlich ein Haus mit Aufzug. Ich dachte schon, ich müsste noch eine Treppe hochkeuchen.
 
-**Lena:** Meine beiden Mitbewohnerinnen sind bei einer Ausstellungseröffnung. Wir haben das Atelier für uns.
+**Lena:** Meine beiden Atelierkolleginnen sind bei einer Ausstellungseröffnung. Wir haben das Atelier für uns.
 
 **Jonas:** Nur wir und die Nudeln. Gefährlich.
 
@@ -277,7 +277,7 @@
 | der Mülleimer | 쓰레기통 | |
 | der Pfandring | 보증금 링 | 쓰레기통 옆에 설치해 병을 올려 두는 고리 |
 | klemmen | (문이) 뻑뻑하다, 끼다 | |
-| die Mitbewohnerin | 여성 룸메이트 | |
+| die Atelierkollegin, -nen | 작업실을 함께 쓰는 여성 동료 | |
 | die Ausstellungseröffnung | 전시회 개막 | |
 
 **주요 표현**
@@ -297,7 +297,7 @@
 
 1. **Relativsatz: ein Angebot, das …** – 구체적 명사를 받는 *das* (중성). (1화의 *etwas, was*와 비교)
 2. **Konjunktiv II mit müssen** – *„Ich dachte schon, ich müsste noch eine Treppe hochkeuchen.“* “~해야 할 줄 알았어요.” *müsste* (Konjunktiv II).
-3. **Verb mit Präposition: sparen an / kontrollieren / zählen** – *das Wechselgeld nachzählen* 분리동사.
+3. **trennbares Verb: nachzählen** – *Wir zählen das Wechselgeld nach.* 분리동사.
 4. **Hin- und her-** – *hin- und hergerissen*, *hin und her* “이리저리”. *hin* = 말하는 사람에게서 멀어지는 방향, *her* = 가까워지는 방향.
 5. **분리동사의 명령형** – *Pass auf!* (*aufpassen*) 분리동사 접두사는 명령문 끝으로 간다.
 6. **Perfekt von „sehen“** – *Ich habe noch nie so einen Ring gesehen.* *so einen* = *so + ein* + 4격.
@@ -320,7 +320,7 @@
 
 **Jonas:** Dann hoffe ich, dass es noch lange so bleibt. Wo darf ich die Tomaten schneiden?
 
-**Lena:** Auf dem Fensterbrett ist die Küchenzeile. Die Messer sind scharf, sei vorsichtig. Ich schneide den Basilikum.
+**Lena:** Unter dem Fenster ist die Küchenzeile. Die Messer sind scharf, sei vorsichtig. Ich schneide den Basilikum.
 
 **Jonas:** Eine Küche im Atelier. Das ist die Zukunft der Arbeit.
 
@@ -330,7 +330,7 @@
 
 **Lena:** Sie ist mein Erzfeind. Sie sitzt im Briefkasten und wartet am Ersten des Monats auf mich.
 
-**Jonas:** Haha. So, die Nudeln sind fertig. Salzen oder nicht?
+**Jonas:** Haha. So, das Wasser kocht. Salzen oder nicht?
 
 **Lena:** Salzen! Und danach lesen wir. Ich habe das Buch mitgebracht. Ich will, dass du den Anfang noch einmal vorliest, diesmal richtig, mit Absatz.
 
@@ -350,7 +350,7 @@
 
 **Lena:** Hör nicht auf. Lies bitte weiter.
 
-**Jonas:** Das mache ich. Aber ich muss um neun gehen, es ist schon Viertel vor.
+**Jonas:** Das mache ich. Aber ich muss um neun gehen, es ist schon halb neun.
 
 **Lena:** Noch zehn Minuten. Dann bringe ich dich zur Tür.
 
@@ -366,14 +366,13 @@
 |---|---|---|
 | das Reich, -e | 왕국, 나만의 영역 | *Das ist mein Reich.* |
 | die Küchenzeile | 일체형 주방 | 작은 아파트·아틀리에에 흔함 |
-| das Fensterbrett | 창턱 | |
 | scharf | 날카로운; 매운 | *scharfe Messer / scharfe Soße* |
 | der Erzfeind | 숙적 | |
 | der Briefkasten | 우편함 | |
 | der Absatz | 문단; 굽 | 책에서의 단락 |
 | winzig | 아주 작은 | 3화 복습 |
 | die Freiheit | 자유 | *Er weiß nicht, was er mit seiner Freiheit anfangen soll.* |
-| sturm klingeln | 쉬지 않고 벨을 누르다 | 구어 |
+| Sturm klingeln | 쉬지 않고 벨을 누르다 | 구어 |
 | der Spion | (현관문) 감시 구멍 | 독일 아파트 현관문 |
 | der Rosenstrauß | 장미 꽃다발 | Lena는 장미 알레르기 |
 
@@ -394,13 +393,13 @@
 **문법 포인트**
 
 1. **Konjunktiv II – 가정 비유** – *„als wäre sie dein Erzfeind“* (1~5화 복습)
-2. **was + 부정사 (간접의문)** – *„was er mit seiner Freiheit anfangen soll“* “자유로 무엇을 해야 할지.” 의문사 + 화법조동사.
+2. **간접의문: was + 화법조동사** – *„was er mit seiner Freiheit anfangen soll“* “자유로 무엇을 해야 할지.” 의문사 + 화법조동사.
 3. **Reflexivpronomen im Dativ** – *„Ich muss mir die Brille aufsetzen.“* 신체·소지품을 말할 때 *mir*.
 4. **Nebensatz mit als** – *„… als du gesagt hast, du bringst zwei Schirme mit.“* 과거 한 시점.
 5. **anfangen zu + Inf.** – *Ich fange an zuzuhören.* (분리동사: *zuzuhören*)
 6. **sich leisten können** – *„weil man sich beides allein nicht leisten kann“* *sich (Dat.) etwas leisten* “~을 감당하다.”
 7. **Zeitangaben: am Ersten des Monats** – 서수 + 2격.
-8. **Modalpartikel doch/mal** – *Lies bitte weiter.* 구어 명령 완화 (복습).
+8. **bitte로 명령 완화** – *Lies bitte weiter.* 명령형에 *bitte*를 넣으면 부드러운 부탁이 된다.
 
 ---
 
@@ -431,4 +430,4 @@
 - **Berliner Uniform:** 검정 옷 일색의 베를린 패션을 농담으로 일컫는 말.
 
 **다음 화 예고 (1부 7화)**
-문 앞에 선 Lena의 어머니 Frau Vogt는 장미 꽃다발 뒤로 낯선 남자를 발견하고, 이렇게 말한다. “Das ist also der Mann mit der Radiostimme?”
+문 앞에 선 Lena의 어머니 Frau Vogt는 장미 꽃다발을 든 채 낯선 남자를 위아래로 훑어본 뒤, 이렇게 말한다. “Tomaten schneiden ist ein ehrlicher Anfang.”

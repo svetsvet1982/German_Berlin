@@ -1,13 +1,13 @@
 # 3부 11화 · Das beste Heu Berlins (베를린 최고의 건초)
 
-**배경:** 5월 2일(일), 베를린 — 쾨페니커 거리의 «Kowalskis Buchhandlung», 저녁 이후 Lena의 아틀리에와 거리 산책
-**인물:** **Lena Vogt** · **Jonas Brandt** (Frau Kowalski, Herr Wegener, Herr Pohl, Falk와 Margit과 Rias, Frau Brüggemann, Renate와 Hajü, Tim과 Emil, Clara와 Thomas, Frau Yilmaz, Herr Ali는 대사 없이 등장하며, 그들의 말은 두 사람이 전달한다)
+**배경:** 5월 2일(일), 베를린 — 쾨페니커 거리의 «Kowalskis Buchhandlung», 밤의 거리 산책
+**인물:** **Lena Vogt** · **Jonas Brandt** (Frau Kowalski, Herr Wegener, Ingeborg, Herr Pohl, Falk와 Margit과 RIAS, Selin, Dirk, Frau Brüggemann, Renate와 Hajü, Tim과 Emil, Clara와 Thomas, Frau Yilmaz, Herr Ali는 대사 없이 등장하며, 그들의 말은 두 사람이 전달한다)
 **난이도:** A2 ~ B2 (일부 C1)
 **이전 줄거리:** «Zettelkasten Berlin e.V.»가 창립되었고, 첫 프로젝트는 Hanna와 Willi의 그림책이다. 5월 2일 서점에서 시사회를 열고, Lena는 다음 날 리스본으로 떠난다.
 
 ---
 
-## Szene 1 – Der Morgen vor dem Fest (축제 전날 아침)
+## Szene 1 – Der Morgen vor dem Fest (축제 당일 아침)
 
 **Lena:** Sonntag, zweiter Mai, halb acht. Ich stehe in der Buchhandlung, die heute geschlossen ist, und um mich herum stehen vierzig Stühle in Reihen, die wir gestern Abend aufgebaut haben. Auf dem Tisch am Fenster liegen zwanzig Exemplare von „Hanna und Willi“, handgebunden, mit Fadenheftung.
 
@@ -17,15 +17,15 @@
 
 **Jonas:** Ich habe zehn Packungen besorgt. Ich wollte auf Nummer sicher gehen. Lena, ich muss dir etwas sagen. Ich habe heute Nacht nicht geschlafen. Ich habe das Skript noch einmal gelesen, und ich habe zwei Stellen gefunden, bei denen ich nicht weiß, ob ich sie lesen kann.
 
-**Lena:** Welche Stellen? Sag es mir sofort. Regel acht.
+**Lena:** Welche Stellen? Sag es mir sofort. Regel eins.
 
-**Jonas:** Die Stelle, wo Willi das Heu im Dachboden findet und sagt: „Das ist das beste Heu Berlins.“ Und die Stelle am Ende, wo Hanna ihm den Strohhalm in die Hand drückt und flüstert: „Wenn du gehst, nimm ihn mit.“ Bei beiden habe ich einen Kloß im Hals.
+**Jonas:** Die Stelle, wo Willi das Heu auf dem Dachboden findet und sagt: „Das ist das beste Heu Berlins.“ Und die Stelle am Ende, wo Hanna ihm den Strohhalm in die Hand drückt und flüstert: „Wenn du gehst, nimm ihn mit.“ Bei beiden habe ich einen Kloß im Hals.
 
 **Lena:** Dann lies sie mit dem Kloß. Das ist keine Schwäche, sondern Wahrheit. Herr Wegener hat gestern gesagt, sein Großvater habe diesen Satz auch mit einem Kloß im Hals gesagt, als er zum ersten Mal wieder in Berlin war nach dem Krieg.
 
 **Jonas:** Das hilft mir. Er soll heute hier sein, oder? Mit seiner Schwester, die aus Hamburg anreist? Ich habe gehört, sie sei über neunzig und habe Hanna noch persönlich gekannt.
 
-**Lena:** Seine Tante, nicht seine Schwester. Sie heißt Ingeborg und ist siebenundneunzig. Sie reist mit dem Zug an, in Begleitung einer Pflegerin. Herr Wegener holt sie um zehn am Bahnhof ab. Sie hat in ihrem Brief geschrieben, sie wolle noch einmal das Heu riechen.
+**Lena:** Seine Tante, nicht seine Schwester. Sie heißt Ingeborg, ist Hannas Tochter und vierundneunzig. Sie reist mit dem Zug an, in Begleitung einer Pflegerin. Herr Wegener holt sie um zehn am Bahnhof ab. Sie hat in ihrem Brief geschrieben, sie wolle noch einmal das Heu riechen.
 
 **Jonas:** Das Heu riechen! Das ist nicht leicht. Die Dachböden in Berlin sind inzwischen ausgebaut, mit Fußbodenheizung und Designerküchen. Wo finden wir Heu?
 
@@ -37,7 +37,7 @@
 
 **Jonas:** Das ist wunderschön. Aber lass uns arbeiten. Was steht noch auf der Liste? Blumen? Tee? Sitzplätze?
 
-**Lena:** Blumen kommen von meinen Eltern: Papa bringt Dahlien aus dem Gewächshaus in Wedding, er hat sie schon im April vorgezogen. Und Mama bringt zwei Kuchen: Mohnkuchen und Apfelkuchen. Und Tim bringt Emil mit, damit wir ein Foto von drei Generationen machen können.
+**Lena:** Blumen kommen von meinen Eltern: Papa bringt Dahlien aus dem Gewächshaus im Wedding, er hat sie schon im Februar vorgezogen. Und Mama bringt zwei Kuchen: Mohnkuchen und Apfelkuchen. Und Tim bringt Emil mit, damit wir ein Foto von drei Generationen machen können.
 
 **Jonas:** Vier Generationen, wenn Ingeborg dabei ist. Ich kümmere mich um den Ton, Dirk um das Licht, und Selin um die Fotos. Ich habe ihr gesagt, sie darf keine Handys auf das Mikrofon legen. Sie hat gesagt: „Ich bin Profi, Chef.“
 
@@ -90,8 +90,8 @@
 
 **문법 포인트**
 
-1. **Konjunktiv I (indirekte Rede)** – *Er sagt, die Akustik sei besser. / Sie habe Hanna noch gekannt.*
-2. **Zustandspassiv** – *Die Buchhandlung ist geschlossen.* 상태 수동.
+1. **Konjunktiv I (indirekte Rede)** – *Er sagt, die Akustik sei hier besser. / Sie habe Hanna noch persönlich gekannt.*
+2. **Zustandspassiv** – *die Buchhandlung, die heute geschlossen ist* 상태 수동.
 3. **damit** – *damit der Duft durch den Raum zieht.*
 4. **Relativsatz mit Ort** – *wo Willi das Heu findet.*
 5. **in Form von** – *in Form von Zetteln.* “~의 형태로.”
@@ -112,17 +112,17 @@
 
 **Jonas:** Das ist die beste Antwort. Ich lasse euch einen Moment allein und hole ihr ein Glas Wasser. Auf dem Weg sehe ich, dass ihr beiden Frauen euch ähnlich seht: dieselbe Haltung, derselbe Blick. Wie zwei Fotografien aus verschiedenen Jahren.
 
-**Lena:** Das ist so rührend, dass ich weggucken muss. Aber da kommt schon Falk, mit seiner Frau Margit am Arm und mit Rias an der Leine. Der Dackel trägt ein kleines Fliegchen, wie sein Herrchen. Herr Falk strahlt und ruft von weitem: „Ich bin nur privat hier!“
+**Lena:** Das ist so rührend, dass ich weggucken muss. Aber da kommt schon Falk, mit seiner Frau Margit am Arm und mit RIAS an der Leine. Der Dackel trägt eine kleine Fliege, wie sein Herrchen. Herr Falk strahlt und ruft von weitem: „Ich bin nur privat hier!“
 
-**Jonas:** Er ist nie nur privat. Aber ich freue mich, dass er gekommen ist. Frau Falk hat uns eine Schachtel Pralinen mitgebracht und sagt, sie habe selbst die Fuchsohren genäht, die am Karneval so gut ankamen. Rias schnuppert am Heu und niest.
+**Jonas:** Er ist nie nur privat. Aber ich freue mich, dass er gekommen ist. Frau Falk hat uns eine Schachtel Pralinen mitgebracht und sagt, sie habe selbst den Fuchsschwanz genäht, der an Karneval so gut ankam. RIAS schnuppert am Heu und niest.
 
-**Lena:** Haha. Sogar der Hund hat eine Heu-Allergie. Hallo, Rias! Komm, ich gebe dir einen Keks. Er schaut mich an wie ein Kind, das etwas ausgefressen hat. Dann sehe ich Mama und Papa an der Tür. Sie kommen mit Tim, Emil und Ingeborg.
+**Lena:** Haha. Sogar der Hund hat eine Heu-Allergie. Hallo, RIAS! Komm, ich gebe dir einen Keks. Er schaut mich an wie ein Kind, das etwas ausgefressen hat. Dann sehe ich Mama und Papa an der Tür. Sie kommen mit Tim und Emil, und hinter ihnen Herr Wegener mit Ingeborg.
 
 **Jonas:** Ingeborg sieht winzig aus, in einem violetten Kleid, mit einem Gehstock, aber ihre Augen sind klar. Herr Wegener führt sie behutsam durch die Tür. Sie bleibt stehen, schnuppert und sagt zu niemandem Bestimmten: „Das ist es. Das ist das Heu.“
 
-**Lena:** Ich sehe, wie sie sich die Hand auf den Mund legt. Herr Wegener sagt, sie habe seit siebzig Jahren nicht mehr Heu gerochen. Sie sei als Kind einen Sommer lang auf dem Dachboden des Hauses in der Schönhauser Allee gewesen, mit Hanna und Willi.
+**Lena:** Ich sehe, wie sie sich die Hand auf den Mund legt. Herr Wegener sagt, sie habe seit neunzig Jahren nicht mehr Heu gerochen. Sie sei als kleines Mädchen einen Sommer lang auf dem Dachboden des Hauses in der Schönhauser Allee gewesen, mit Hanna und Willi.
 
-**Jonas:** Dann ist sie eine Zeitzeugin! Ich bitte sie, in der ersten Reihe neben Frau Brüggemann zu sitzen. Die beiden Frauen schauen sich an, wie zwei Schwestern, die sich lange nicht gesehen haben. Frau Brüggemann fragt: „Wie alt sind Sie?“ Ingeborg sagt: „Siebenundneunzig.“
+**Jonas:** Dann ist sie eine Zeitzeugin! Ich bitte sie, in der ersten Reihe neben Frau Brüggemann zu sitzen. Die beiden Frauen schauen sich an, wie zwei Schwestern, die sich lange nicht gesehen haben. Frau Brüggemann fragt: „Wie alt sind Sie?“ Ingeborg sagt: „Vierundneunzig.“
 
 **Lena:** Frau Brüggemann sagt: „Ich bin zweiundachtzig. Dann bin ich die Kleine.“ Beide lachen. Ich habe das Gefühl, hier beginnt gerade eine Freundschaft. Ich sehe zu, wie Herr Wegener ein Glas Wasser reicht und Kissen auf die Stühle legt.
 
@@ -130,7 +130,7 @@
 
 **Lena:** Clara! Und Thomas! Ich lasse alles fallen und renne zur Tür. Ich reiße sie auf und falle Clara um den Hals. Sie lacht und weint und sagt etwas auf Portugiesisch, das ich nicht verstehe. Thomas sagt: „Wir wollten dich überraschen.“
 
-**Jonas:** Ich habe es gewusst, seit gestern. Thomas hat mich im Vertrauen angerufen. Ich habe ihm gesagt, er soll kommen, aber ich habe dir nichts gesagt. Das war eine gute Überraschung, nach Regel acht, und ich habe sie nicht verraten.
+**Jonas:** Ich habe es gewusst, seit gestern. Thomas hat mich im Vertrauen angerufen. Ich habe ihm gesagt, er soll kommen, aber ich habe dir nichts gesagt. Das war eine gute Überraschung, und ich habe sie nicht verraten.
 
 **Lena:** Du Schuft! Du hast mir nichts gesagt! Aber es ist eine gute Überraschung. Ich bin so glücklich, dass ich nicht weiß, was ich tun soll. Clara, du siehst so braun aus! Und die Katze, wie heißt sie?
 
@@ -138,13 +138,13 @@
 
 **Lena:** Eine Heldin mit Schnurrhaaren. Komm, wir setzen sie auf den Tisch am Fenster, neben das Heu. Sie wird es lieben. Ich zeige den beiden den Raum, und sie sehen die Stühle, die Zettelwand, das große Fuchsplakat.
 
-**Jonas:** Ich sehe Thomas vor der Zettelwand stehen und lesen. Er sagt: „Das ist ja ein ganzes Universum.“ Er zeigt auf den Zettel, den Lena aus dem Café mitgebracht hat. Er sagt: „Wer hat das geschrieben? Das ist doch ein Satz für einen Grabstein oder für eine Hochzeit.“
+**Jonas:** Ich sehe Thomas vor der Zettelwand stehen und lesen. Er sagt: „Das ist ja ein ganzes Universum.“ Er zeigt auf den Zettel, den du aus dem Café mitgebracht hast. Er sagt: „Wer hat das geschrieben? Das ist doch ein Satz für einen Grabstein oder für eine Hochzeit.“
 
 **Lena:** Ich werde rot. Ich sage nichts. Thomas schaut mich an, dann dich, dann wieder mich, und dann lächelt er wissend. Er sagt: „Ich glaube, ich weiß es.“ Ich sage: „Das darf niemand wissen.“ Er sagt: „Dann weiß es niemand.“
 
-**Jonas:** Ich schaue weg, damit ich nicht lache. Mama Renate kommt zu uns, mit einem Tablett Gläser. Sie sagt, sie habe Sekt mitgebracht, aber für die Nüchternen gebe es auch Saft. Papa Hajü steht hinter ihr und hält einen riesigen Strauß Dahlien in Orange, Rot und Violett.
+**Jonas:** Ich schaue weg, damit ich nicht lache. Deine Mutter kommt zu uns, mit einem Tablett voller Gläser. Sie sagt, sie habe Sekt mitgebracht, aber für die Nüchternen gebe es auch Saft. Dein Vater steht hinter ihr und hält einen riesigen Strauß Dahlien in Orange, Rot und Violett.
 
-**Lena:** Die Dahlien sind wunderschön. Papa sagt: „Die habe ich im Februar im Gewächshaus angezogen. Sie sind spät, aber sie sind da. Eine Dahlie lässt sich nicht hetzen.“ Ich nehme sie in den Arm und rieche daran. Sie duften nach Erde und Regen.
+**Lena:** Die Dahlien sind wunderschön. Papa sagt: „Die habe ich im Februar im Gewächshaus angezogen. Sie haben sich Zeit gelassen, aber sie sind da. Eine Dahlie lässt sich nicht hetzen.“ Ich nehme sie in den Arm und rieche daran. Sie duften nach Erde und Regen.
 
 **Jonas:** Ich nehme Hajü beiseite und sage: „Danke für alles.“ Er sagt: „Dafür, dass Sie meine Tochter nicht festbinden?“ Ich sage: „Dafür, dass Sie mir beigebracht haben, dass man sie nicht festbinden darf.“ Er klopft mir auf die Schulter und sagt: „Dann sind wir quitt.“
 
@@ -178,16 +178,16 @@
 - **Eine Dahlie lässt sich nicht hetzen.** – “달리아는 재촉할 수 없다.”
 - **Dann sind wir quitt.** – “그럼 비겼네요(빚 없음).”
 - **Du Schuft!** – “이 나쁜 사람!” (애정 섞인 표현)
-- **Ich weiß es. – Dann weiß es niemand.** – 비밀을 지키는 대화.
+- **Das darf niemand wissen. – Dann weiß es niemand.** – 비밀을 지키는 대화.
 - **Sie schaut mich an wie jemand, der gerade einen Flug überlebt hat.** – “방금 비행을 견딘 사람처럼.”
 
 **문법 포인트**
 
-1. **Konjunktiv I (indirekte Rede)** – *Sie sagt, sie sei im Flugzeug ohnmächtig geworden. / Er sagt, sie habe seit siebzig Jahren nicht mehr Heu gerochen.*
+1. **Konjunktiv I (indirekte Rede)** – *Sie sagt, sie sei im Flugzeug ohnmächtig geworden. / Er sagt, sie habe seit neunzig Jahren nicht mehr Heu gerochen.*
 2. **als säße** – *als säße Heinz dort.* Konjunktiv II 비교.
 3. **sich lassen + Infinitiv** – *Eine Dahlie lässt sich nicht hetzen.* 수동적 가능.
-4. **Perfekt mit Modalverb** – *Ich habe es gewusst.*
-5. **Relativsatz** – *der Mann, der einen Rucksack trägt.*
+4. **Perfekt von „wissen“** – *Ich habe es gewusst.* 불규칙(혼합) 변화.
+5. **Relativsatz** – *wie jemand, der gerade einen Flug überlebt hat.*
 6. **dafür, dass** – *Dafür, dass Sie meine Tochter nicht festbinden?* “~에 대해”
 7. **beibringen + Dativ** – *Sie haben mir beigebracht, dass …*
 
@@ -195,31 +195,31 @@
 
 ## Szene 3 – Hanna und Willi (한나와 빌리)
 
-**Lena:** Es ist Viertel nach drei. Ich sitze neben dir auf einem Hocker, vor uns steht das Mikrofon, hinter uns die Leinwand, auf der meine Zeichnungen erscheinen. Das Licht geht aus. Auf der Leinwand erscheint das erste Bild: ein Berliner Hinterhof im Jahr 1946, mit zwei Kindern und einem Haufen Schutt.
+**Lena:** Es ist Viertel nach drei. Ich sitze neben dir auf einem Hocker, vor uns steht das Mikrofon, hinter uns die Leinwand, auf der meine Zeichnungen erscheinen. Das Licht geht aus. Auf der Leinwand erscheint das erste Bild: ein Berliner Hinterhof im Jahr 1936, mit einer jungen Frau, einem jungen Mann und einem kleinen Mädchen.
 
-**Jonas:** Ich lese: „Im Sommer 1946 war Berlin eine Stadt aus Steinen. Aber auf dem Dachboden des Hauses in der Schönhauser Allee wuchs ein Berg aus Heu, den ein Pferd vergessen hatte. Hanna und Willi entdeckten ihn an einem Dienstag.“
+**Jonas:** Ich lese: „Im Sommer 1936 war Berlin eine Stadt aus Steinen. Aber auf dem Dachboden des Hauses in der Schönhauser Allee wuchs ein Berg aus Heu, den ein Pferd vergessen hatte. Hanna und Willi entdeckten ihn an einem Dienstag.“
 
 **Lena:** Ich lese Hanna: „Willi, sieh mal, was da liegt!“ Du liest Willi: „Das ist doch nicht möglich. Heu mitten in der Stadt!“ Ich: „Das ist ein Wunder.“ Du: „Das ist nicht nur ein Wunder. Das ist das beste Heu Berlins!“ Das Publikum lacht leise.
 
-**Jonas:** Die zweite Seite zeigt die Kinder, wie sie sich ins Heu legen. Du hast die beiden so gemalt, dass man das Gras riechen kann, obwohl es nur Linien sind. Ich lese weiter: „Sie lagen auf dem Rücken und sahen durch das Dachfenster in den Himmel. Der Himmel war blau, und kein Flugzeug flog.“
+**Jonas:** Die zweite Seite zeigt die beiden, wie sie sich mit ihrer kleinen Tochter ins Heu legen. Du hast die beiden so gemalt, dass man das Gras riechen kann, obwohl es nur Linien sind. Ich lese weiter: „Sie lagen auf dem Rücken und sahen durch das Dachfenster in den Himmel. Der Himmel war blau, und kein Flugzeug flog.“
 
-**Lena:** Ich sehe, dass Ingeborg in der ersten Reihe die Hand an den Mund legt. Frau Brüggemann hält ihre Schulter. Ich lese: „Hanna sagte: Wenn der Krieg vorbei ist, werde ich Zeichnerin. Willi sagte: Und ich werde Sänger. Hanna lachte: Du kannst doch nicht singen!“
+**Lena:** Ich sehe, dass Ingeborg in der ersten Reihe die Hand an den Mund legt. Frau Brüggemann hält ihre Schulter. Ich lese: „Hanna sagte: Eines Tages eröffne ich eine Küchenschule. Willi sagte: Und ich werde Sänger. Hanna lachte: Du kannst doch nicht singen!“
 
 **Jonas:** Ich lese: „Willi sagte: Ich übe jeden Abend im Heu. Dann fing er an, ein Lied zu summen, leise, falsch und sehr schön.“ Ich summe die Melodie, die ich für das Hörbuch komponiert habe. Es ist ein einfaches Lied, mit drei Tönen. Das Publikum schweigt und lauscht.
 
-**Lena:** Dann kommt die Seite mit dem Winter. Auf der Leinwand erscheint ein schneebedecktes Dach, und die Kinder tragen Mäntel, die zu groß sind. Ich lese: „Im Winter brauchte man Heu, um sich zu wärmen. Sie steckten es in die Schuhe, in die Ärmel, in die Mützen.“
+**Lena:** Dann kommt die Seite mit dem Winter. Auf der Leinwand erscheint ein schneebedecktes Dach, und die drei tragen Mäntel, die zu groß sind. Ich lese: „Im Winter brauchte man Heu, um sich zu wärmen. Sie steckten es in die Schuhe, in die Ärmel, in die Mützen.“
 
-**Jonas:** Ich lese: „Eines Tages kam der Hausmeister und sagte: Das Heu gehört dem Haus. Hanna sagte: Das Heu gehört dem, der es liebt. Der Hausmeister schaute die beiden an, dann schaute er das Heu an, dann ging er weg und sagte nichts mehr.“
+**Jonas:** Ich lese: „Eines Tages kam der Hausmeister und sagte: Das Heu gehört dem Haus. Hanna sagte: Das Heu gehört dem, der es liebt. Der Hausmeister schaute die drei an, dann schaute er das Heu an, dann ging er weg und sagte nichts mehr.“
 
-**Lena:** Das Publikum lacht und klatscht mitten im Text. Das passiert bei Lesungen selten. Ich sehe, dass Herr Wegener sich die Augen wischt. Ich lese weiter: „Der Sommer ging, der Winter ging, und aus Kindern wurden Jugendliche, aus Jugendlichen junge Leute.“
+**Lena:** Das Publikum lacht und klatscht mitten im Text. Das passiert bei Lesungen selten. Ich sehe, dass Herr Wegener sich die Augen wischt. Ich lese weiter: „Der Sommer ging, der Winter ging, und aus Wochen wurden Monate, aus Monaten Jahre.“
 
-**Jonas:** Ich lese: „Aber jeden ersten Sonntag im Sommer trafen sie sich auf dem Dachboden. Auch als Willi zur Arbeit nach Hamburg musste, kam er jeden Sommer zurück. Und Hanna wartete mit einem Strohhalm in der Hand.“ Ich sehe, wie du das nächste Bild vorbereitest.
+**Jonas:** Ich lese: „Aber jeden ersten Sonntag im Sommer stiegen sie wieder auf den Dachboden. Auch als Willi zur Arbeit nach Hamburg musste, kam er jeden Sommer zurück. Und Hanna wartete mit einem Strohhalm in der Hand.“ Ich sehe, wie du das nächste Bild vorbereitest.
 
 **Lena:** Es ist das letzte Bild. Es zeigt Hanna, alt, mit weißen Haaren, und Willi, alt, mit Stock, auf dem Dachboden. Zwischen ihnen liegt ein kleiner Haufen Heu. Ich lese: „Hanna sagte: Willi, es ist das beste Heu Berlins. Willi sagte: Nein, Hanna. Das beste Heu Berlins bist du.“
 
 **Jonas:** Ich muss schlucken. Ich lese den Schluss: „Da lächelte Hanna, drückte ihm einen Strohhalm in die Hand und flüsterte: Wenn du gehst, nimm ihn mit. Willi nahm den Halm und steckte ihn sich an die Jacke. Und er trug ihn ein Leben lang.“
 
-**Lena:** Das Licht geht an. Es ist still. Niemand klatscht. Dann steht Ingeborg auf, langsam, mit dem Stock. Sie dreht sich zum Publikum und sagt etwas, das ich nicht höre. Herr Wegener übersetzt, flüsternd: „Sie sagt, es war genau so.“
+**Lena:** Das Licht geht an. Es ist still. Niemand klatscht. Dann steht Ingeborg auf, langsam, mit dem Stock. Sie dreht sich zum Publikum und sagt etwas, das ich nicht höre. Herr Wegener wiederholt es flüsternd: „Sie sagt, es war genau so.“
 
 **Jonas:** Ich lege das Skript auf den Tisch und merke, dass meine Hände nass sind. Ich schaue dich an. Du schaust zurück, und ich sehe, dass du weinst, ohne ein Geräusch zu machen. Ich möchte dich umarmen, aber ich bleibe sitzen, weil Ingeborg gleich spricht.
 
@@ -280,8 +280,8 @@
 2. **Konjunktiv I (Aufforderung/Segen)** – *Wer einen Schirm hat, nehme ihn mit. / Möge es noch viele geben.*
 3. **Plusquamperfekt** – *ein Berg aus Heu, den ein Pferd vergessen hatte.*
 4. **müssen im Präteritum** – *als Willi nach Hamburg musste.*
-5. **aus … wurde …** – *aus Kindern wurden Jugendliche.* “~에서 ~가 되다.”
-6. **Direkte Rede mit Inversion** – *Hanna sagte: …* 
+5. **aus … wurde …** – *aus Wochen wurden Monate.* “~에서 ~가 되다.”
+6. **Direkte Rede nach dem Redeverb** – *Hanna sagte: …* 
 7. **jeden ersten Sonntag** – 반복 시간 표현 4격.
 
 ---
@@ -296,13 +296,13 @@
 
 **Lena:** Gern. Ich nehme die Dahlien mit, damit sie nicht allein im Laden bleiben. Sieh nur: Ein Blütenblatt ist auf deinem Ärmel gelandet. Es ist orange. Ich lasse es dort, als Abschiedsgeschenk. Es sieht aus wie ein kleiner Stern.
 
-**Jonas:** Ich trage ihn wie einen Orden. Weißt du, was mir heute am meisten gefallen hat? Als Ingeborg sagte: „Es war genau so.“ Das war das größte Kompliment, das einem Bilderbuch gemacht werden kann. Es war wahr, und die Wahrheit hat gewonnen.
+**Jonas:** Ich trage es wie einen Orden. Weißt du, was mir heute am meisten gefallen hat? Als Ingeborg sagte: „Es war genau so.“ Das war das größte Kompliment, das einem Bilderbuch gemacht werden kann. Es war wahr, und die Wahrheit hat gewonnen.
 
 **Lena:** Und mir hat gefallen, dass Thomas dich vorhin beiseite genommen hat. Was hat er dir gesagt? Ich habe es gesehen, aber ich bin nicht gekommen, weil ich nicht lauschen wollte.
 
 **Jonas:** Er hat gesagt: „Wenn Lena in Lissabon ist, schau, dass du sie nicht vermisst, sondern begleitest. Das ist der Unterschied zwischen einem Mann, der wartet, und einem Mann, der mitgeht.“ Ich habe ihn gefragt, wie er das gemeint hat. Er hat nur gelächelt.
 
-**Lena:** Das klingt geheimnisvoll. Wie sie alle heute geheimnisvoll waren. Mama hat mir beim Abschied einen Umschlag zugesteckt und gesagt, ich dürfe ihn erst im Flugzeug öffnen. Papa hat mich dreimal umarmt, ohne ein Wort. Selin hat geweint, und Dirk hat so getan, als wäre ihm etwas ins Auge geflogen.
+**Lena:** Das klingt geheimnisvoll. Wie sie alle heute geheimnisvoll waren. Mama hat mir beim Abschied zugeflüstert, sie habe einen Brief für mich, den ich erst im Flugzeug öffnen dürfe. Papa hat mich dreimal umarmt, ohne ein Wort. Selin hat geweint, und Dirk hat so getan, als wäre ihm etwas ins Auge geflogen.
 
 **Jonas:** Das sind wir alle: Menschen mit etwas im Auge. Weißt du, was ich glaube? Ich glaube, dass kein Mensch richtig geht. Er geht nur an einen anderen Ort und bleibt dabei in den Augen der anderen. Das ist unsere Art, nicht zu sterben.
 
@@ -316,23 +316,23 @@
 
 **Lena:** Ich erinnere mich. Du hast gesagt: „Ich kann nicht schlafen, weil ich immer an dich denke.“ Ich habe gesagt: „Dann schlaf nicht, ich bleibe dran.“ Wir haben bis fünf Uhr morgens geredet. Es war der kürzeste Anruf meines Lebens.
 
-**Jonas:** Fünf Stunden sind für dich kurz? Das ist die Antwort einer Frau, die verliebt ist. Hör zu, ich möchte dir etwas schenken, bevor du fliegst. Etwas, das man nicht kaufen kann. Etwas, das nur wir beide wissen. Hier, nimm meine Hand.
+**Jonas:** Drei Stunden sind für dich kurz? Das ist die Antwort einer Frau, die verliebt ist. Hör zu, ich möchte dir etwas schenken, bevor du fliegst. Etwas, das man nicht kaufen kann. Etwas, das nur wir beide wissen. Hier, nimm meine Hand.
 
 **Lena:** Ich nehme sie. Sie ist warm, und sie zittert ein wenig. Was willst du mir geben? Ich sehe nichts in deiner anderen Hand. Doch, da ist etwas: Du hältst mir einen Regenschirm hin. Einen schwarzen, zusammengeklappten.
 
-**Jonas:** Das ist Regel zwei: zwei Schirme. Ich habe einen dir gegeben, als wir uns kennenlernten, und ich habe den anderen behalten. Heute gebe ich dir auch den anderen. Ich will nicht, dass du in Lissabon nass wirst, selbst wenn du allein bist.
+**Jonas:** Das ist Regel zwei: zwei Schirme. Den einen habe ich dir gegeben, als wir uns kennenlernten, und ich habe den anderen behalten. Heute gebe ich dir auch den anderen. Ich will nicht, dass du in Lissabon nass wirst, selbst wenn du allein bist.
 
 **Lena:** Aber dann hast du keinen mehr. Das ist nicht fair. Wenn es in Berlin regnet, stehst du im Regen, und ich habe zwei Schirme in der Sonne. Das passt nicht zur Regel.
 
 **Jonas:** Doch, es passt. Denn wenn es regnet, rufe ich dich an, und du hältst den Schirm in meine Richtung, in Gedanken. Dann bin ich trocken. Das ist die Regel für Fernbeziehungen: Ein Schirm genügt für zwei, wenn man sich vertraut.
 
-**Lena:** Du bist unmöglich. Ich liebe dich. Ich habe es wieder gesagt, so wie damals unter der Weltzeituhr, nicht auf einem Zettel, nicht vertont, sondern in einem ganz normalen Satz: Ich liebe dich, Jonas Brandt.
+**Lena:** Du bist unmöglich. Ich liebe dich. Jetzt habe ich es wieder gesagt, so wie damals unter der Weltzeituhr, nicht auf einem Zettel, nicht vertont, sondern in einem ganz normalen Satz: Ich liebe dich, Jonas Brandt.
 
-**Jonas:** Ich habe es gehört. Ich habe es auf der Straße gehört, mitten in der Nacht, mit einem Blütenblatt am Ärmel. Und ich antworte: Ich liebe dich auch, Lena Vogt. Das ist das erste Mal seit der Funkstille, dass wir es aussprechen. Es klingt anders als im Dezember: leiser und fester.
+**Jonas:** Ich habe es gehört. Ich habe es auf der Straße gehört, mitten in der Nacht, mit einem Blütenblatt am Ärmel. Und ich antworte: Ich liebe dich auch, Lena Vogt. Das ist das erste Mal seit der Funkstille, dass wir es aussprechen. Es klingt anders als am Neujahrsmorgen: leiser und fester.
 
 **Lena:** Nach Streit und Schweigen klingt es wie neu. Ich glaube, wir mussten es einmal verlieren, um zu wissen, wie man es sagt. Jetzt wissen wir es. Es ist ein einfacher Satz, und er ist trotzdem das Schwierigste der Welt.
 
-**Jonas:** Wir müssen jetzt nach Hause. Du musst schlafen, wenn du morgen um acht am BER sein willst. Aber vorher habe ich noch eine Bitte: Lass uns morgen früh, bevor wir zum Flughafen fahren, noch einmal an einen Ort gehen, der mir wichtig ist. Ich bitte dich darum.
+**Jonas:** Wir müssen jetzt nach Hause. Du musst schlafen, wenn dein Flieger morgen um acht geht. Aber vorher habe ich noch eine Bitte: Lass uns morgen früh, bevor wir zum Flughafen fahren, noch einmal an einen Ort gehen, der mir wichtig ist. Ich bitte dich darum.
 
 **Lena:** An welchen Ort? Du machst mich neugierig. Du kommst mir vor wie jemand, der etwas Großes im Schilde führt. Aber gut, ich vertraue dir. Wann sollen wir uns treffen? Und was soll ich anziehen?
 
@@ -359,10 +359,10 @@
 
 **주요 표현**
 
-- **Ich liebe dich, Jonas Brandt.** – 12/31 세계시계 아래 고백 이후, 다툼을 지나 다시 입에 올리는 “사랑해”.
+- **Ich liebe dich, Jonas Brandt.** – 1월 1일 새벽 세계시계 아래 고백 이후, 다툼을 지나 다시 입에 올리는 “사랑해”.
 - **Ich habe es gesagt, nicht auf einem Zettel.** – “쪽지가 아니라 입으로 말했어.”
 - **Ein Schirm genügt für zwei, wenn man sich vertraut.** – “믿으면 우산 하나로 둘이 충분하다.”
-- **Du führst etwas Großes im Schilde.** – “뭔가 큰 걸 꾸미고 있구나.”
+- **Jemand, der etwas Großes im Schilde führt.** – “뭔가 큰 걸 꾸미고 있구나.”
 - **Der Unterschied zwischen einem Mann, der wartet, und einem Mann, der mitgeht.** – “기다리는 남자와 함께 가는 남자의 차이.”
 - **Kein Mensch geht richtig. Er bleibt in den Augen der anderen.** – “아무도 완전히 떠나지 않는다.”
 - **Es ist eine gute.** – “좋은 서프라이즈야.”
@@ -370,12 +370,12 @@
 **문법 포인트**
 
 1. **Konjunktiv II der Vergangenheit/Vergleich** – *Dirk hat so getan, als wäre ihm etwas ins Auge geflogen.*
-2. **Modalverb dürfen im Konjunktiv I** – *Sie sagte, ich dürfe ihn erst im Flugzeug öffnen.*
+2. **Modalverb dürfen im Konjunktiv I** – *… einen Brief, den ich erst im Flugzeug öffnen dürfe.*
 3. **bevor + Nebensatz** – *bevor du fliegst.*
-4. **nicht … sondern (Verb)** – *nicht vermissen, sondern begleiten.*
+4. **nicht … sondern (Verb)** – *nicht vermisst, sondern begleitest.*
 5. **Imperativ** – *Zieh etwas Bequemes an. Nimm einen Schirm mit.*
-6. **wenn … genügt** – *Ein Schirm genügt für zwei.*
-7. **Perfekt + Zeitangabe** – *nach fünf Monaten.* 
+6. **wenn … genügt** – *Ein Schirm genügt für zwei, wenn man sich vertraut.*
+7. **Perfekt + Zeitangabe** – *Ich habe dich zum ersten Mal um zwei Uhr nachts angerufen.*
 
 ---
 
@@ -398,11 +398,11 @@
 
 **문화 노트**
 
-- **Hamburg – Berlin 1946:** 전후 독일에서는 식량과 난방이 부족해 짚·건초를 겨울에 신발이나 옷에 넣어 방한용으로 쓰기도 했다(극 중 에피소드는 허구).
+- **전후 베를린:** 식량과 난방이 부족해 짚·건초를 겨울에 신발이나 옷에 넣어 방한용으로 쓰기도 했다(극 중 에피소드는 허구).
 - **Fadenheftung:** 책을 실로 꿰매어 제본하는 전통 방식. 수제 책이나 고급 도서에 쓰인다.
 - **Wasserturm Prenzlauer Berg:** 1877년 건립된 급수탑으로, 지금은 주거 공간으로 개조된 명소.
 - **Straßenbahn 28:** 리스본의 유명한 노면전차. 알파마 지구를 지난다.
 - **Ich liebe dich:** 독일어에서 “Ich liebe dich”는 매우 무겁게 쓰이는 말이며, 일상적으로는 “Ich hab dich lieb”를 자주 쓴다.
 
 **다음 화 예고 (3부 12화)**
-5월 3일 새벽 6시, 알렉산더 광장의 세계시계 아래. Jonas가 Lena에게 가져온 것은 두 번째 우산, 달리아 한 송이, 그리고 쪽지 한 장. “Ich komme mit.” 3부의 마지막 화, 두 사람은 BER로 간다.
+5월 3일 새벽 6시, 알렉산더 광장의 세계시계 아래. Jonas가 Lena를 데려간 그곳에서 기다리는 것은 달리아 화분, 그리고 쪽지 한 장. “Ich komme mit.” 3부의 마지막 화, 두 사람은 BER로 간다.

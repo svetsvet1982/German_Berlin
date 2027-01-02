@@ -3,7 +3,7 @@
 **배경:** 그날 밤, 라디오 방송국 «Radio Spree» 스튜디오와 Lena의 집 (전화 통화)
 **인물:** **Lena Vogt** · **Jonas Brandt**
 **난이도:** A2 ~ B2 (간접화법 등 일부 C1)
-**이전 줄거리:** 엽서 속 «Liebe Hanna»를 쥐터린체에서 읽어 낸 두 사람은 번호를 교환하고 헤어졌다. 그날 밤 Lena는 Jonas에게 전화를 건다.
+**이전 줄거리:** 엽서 속 «Liebe Hanna»를 쥐터린체에서 읽어 낸 두 사람은 Jonas가 컵받침에 번호를 적어 주고 헤어졌다. 그날 밤 Lena는 Jonas에게 전화를 건다.
 
 ---
 
@@ -128,7 +128,7 @@
 
 **Jonas:** Das klingt, als würde die Postkarte auch ein bisschen von Ihnen erzählen.
 
-**Lena:** Vielleicht. Aber heute habe ich gelernt, dass manchmal jemand zufällig neben einem steht und die richtigen Wörter vorliest.
+**Lena:** Vielleicht. Aber heute habe ich gelernt, dass manchmal jemand zufällig neben einem steht und die richtigen Worte vorliest.
 
 **Jonas:** Das war ein schöner Gedanke. Eine Frage noch, Lena: Wenn Sie Hanna wären, würden Sie nach Berlin kommen?
 
@@ -146,11 +146,11 @@
 
 **Lena:** „Für immer und dich“ von Rio Reiser. Für alle, die nachts nicht schlafen können. Und für Willi und Hanna.
 
-**Jonas:** Das spielen wir sehr gern. Vielen Dank, Lena, und kommen Sie gut nach Hause. Bleiben Sie dran, liebe Hörer: Rio Reiser mit „Für immer und dich“.
+**Jonas:** Das spielen wir sehr gern. Vielen Dank, Lena, und schlafen Sie gut. Bleiben Sie dran, liebe Hörer: Rio Reiser mit „Für immer und dich“.
 
 **Lena:** Vielen Dank, dass ich dabei sein durfte. Auf Wiederhören!
 
-**Jonas:** Nicht auflegen! Die Leitung ist jetzt aus dem Programm. Wir haben vier Minuten, bis das Lied zu Ende ist.
+**Jonas:** Nicht auflegen! Die Leitung ist jetzt nicht mehr auf Sendung. Wir haben vier Minuten, bis das Lied zu Ende ist.
 
 ### 📚 Szene 2 해설
 
@@ -180,7 +180,7 @@
 - **Das hängt davon ab, …** – “그건 ~에 달렸어요.” *abhängen von (+Dat.)*
 - **Nein, im Ernst:** – “아니, 진지하게 말하면:” 농담 뒤에 진심을 말할 때.
 - **Bleiben Sie dran.** – “채널 고정하세요 / 끊지 마세요.” *dranbleiben*
-- **Kommen Sie gut nach Hause.** – “조심히 들어가세요.”
+- **Schlafen Sie gut.** – “안녕히 주무세요.”
 - **Auf Wiederhören!** – “(전화·라디오에서) 안녕히 계세요!” 전화·방송 작별 인사. 직접 만났을 땐 *Auf Wiedersehen*.
 - **Das spielen wir sehr gern.** – “기꺼이 틀어 드릴게요.” 방송 멘트.
 
@@ -193,7 +193,7 @@
 5. **dass-Satz로 인용** – *„Willi schreibt, dass der Alex so laut ist, dass er kaum denken kann.“* *so … dass …* “너무 ~해서 ~할 정도”. (결과절)
 6. **Die Dinge, die man nicht getan hat** – 복수 명사 *Dinge*를 받는 관계대명사 **die**, 관계절은 동사 끝 (**getan hat**).
 7. **Relativpronomen als Subjekt** – *jemand, der …* / *Hörer, die …* 성·수에 맞춰 선택.
-8. **bitten + zu-Infinitiv** – *Er bittet sie, bald nach Berlin zu kommen.* *bitten + 4격 + zu-Inf.* 뒤에서 *Berlin zu kommen* 전체가 하나의 부정사 구.
+8. **bitten + zu-Infinitiv** – *Er bittet sie, bald nach Berlin zu kommen.* *bitten + 4격 + zu-Inf.* 뒤에서 *bald nach Berlin zu kommen* 전체가 하나의 부정사구.
 
 ---
 
@@ -201,7 +201,7 @@
 
 **Lena:** Puh. Mein Herz schlägt immer noch wie verrückt. War das okay?
 
-**Jonas:** Das war mehr als okay. Die Leitung glüht. Mein Producer zeigt mir durch die Scheibe einen Daumen nach oben.
+**Jonas:** Das war mehr als okay. Die Leitungen glühen. Mein Producer zeigt mir durch die Scheibe den Daumen nach oben.
 
 **Lena:** Ich habe die ganze Zeit gedacht, dass du hörst, wie meine Hände zittern.
 
@@ -233,7 +233,7 @@
 
 **Lena:** Ich habe gelernt, damit zu leben. Wie läuft es eigentlich mit deinem Schlaf? Schläfst du überhaupt?
 
-**Jonas:** Zwischen vier Uhr morgens und zwölf. Danach gehe ich laufen, dann Einkaufen, dann wieder ins Studio.
+**Jonas:** Zwischen vier Uhr morgens und zwölf. Danach gehe ich laufen, dann einkaufen, dann wieder ins Studio.
 
 **Lena:** Du läufst? Ich dachte, du wärst ein Bücher-und-Platten-Mensch.
 
@@ -243,7 +243,7 @@
 
 **Jonas:** Dann begegnen wir uns vielleicht eines Tages dort, ohne es zu wissen.
 
-**Lena:** Ich würde dich nicht erkennen. Ich kenne nur deine Stimme.
+**Lena:** Beim Laufen würde ich dich bestimmt nicht erkennen. Ich kenne dich nur im Sitzen.
 
 **Jonas:** Und meine Brille. Ich trage eine Brille mit schwarzem Rahmen, falls du es vergessen hast.
 
@@ -276,7 +276,7 @@
 - **wie verrückt** – “미친 듯이.” *Mein Herz schlägt wie verrückt.*
 - **mehr als okay** – “괜찮은 정도가 아니라 훌륭해요.”
 - **Das ist mein Beruf.** – “그게 제 직업이에요.”
-- **Es liegt an der Dunkelheit.** – “어둠 때문이에요.” (2화 *Das liegt an …* 복습)
+- **Es liegt an der Dunkelheit.** – “어둠 때문이에요.” (1화 *Das liegt an …* 복습)
 - **Hauptsache, du wirst glücklich.** – “네가 행복하기만 하면 돼.” *Hauptsache + 문장*: “중요한 건 ~이다”.
 - **Nie im Leben.** – “절대 안 해요.” 강한 부정 (구어).
 - **Das ist Schicksal.** – “운명이네요.” 농담조.
@@ -290,10 +290,10 @@
 2. **Dativ-Reflexivpronomen: sich etwas vorstellen** – *„Man stellt sich die Menschen vor.“* “(머릿속으로) 상상하다.” 3격 재귀대명사 + 4격 목적어. (*Ich stelle mir das vor.*)
 3. **Konjunktiv II – 추측** – *„Ich dachte, du wärst ein Bücher-und-Platten-Mensch.“* *du wärst*는 “~일 줄 알았다”는 가벼운 놀람.
 4. **Relativsatz mit „die ich sonst nie sage“** – *Dinge, die ich sonst nie sage* — 4격 관계대명사 **die**(복수), 동사 끝 (*sage*).
-5. **Konjunktion damit** – *„Ohne Kopfhörer, damit ich die Stadt höre.“* 주어가 달라지면(*ich ≠ Laufen*) **damit**. 같은 주어면 *um … zu*.
+5. **Konjunktion damit** – *„Ohne Kopfhörer, damit ich die Stadt höre.“* 목적을 나타낸다. *damit*은 주로 주어가 다를 때 쓰지만, 여기처럼 주어가 같아도 구어에서는 쓴다. (= *um die Stadt zu hören*)
 6. **entlang (후치 전치사)** – *am Kanal entlang* **am + 명사(3격) + entlang**. “운하를 따라.”
 7. **Temporale Konjunktion als vs. wenn** – *„Was haben sie gesagt, als du Moderator werden wolltest?“* 과거에 한 번 일어난 일 = **als**.
-8. **Genitiv-Ersatz: die Tochter einer Blumenhändlerin** – 여성 2격 관사: **einer**. “꽃집 주인의 딸.”
+8. **Genitiv: die Tochter einer Blumenhändlerin** – 여성 2격 관사: **einer**. “꽃집 주인의 딸.”
 
 ---
 
@@ -311,7 +311,7 @@
 
 **Lena:** Das ist doch nicht möglich. Sag, dass du mich veräppelst.
 
-**Jonas:** Ich veräppele dich nicht. Er sagt, Hanna sei im Sommer 1932 nach Berlin gekommen. Die beiden haben geheiratet und sind bis zu ihrem Tod zusammengeblieben.
+**Jonas:** Ich veräppele dich nicht. Er sagt, Hanna sei im Sommer 1932 nach Berlin gekommen. Die beiden hätten geheiratet und seien bis zu ihrem Tod zusammengeblieben.
 
 **Lena:** Sie ist gekommen! Ich habe es gespürt.
 
@@ -337,7 +337,7 @@
 
 **Jonas:** Dein nächstes Buch? Eine Liebesgeschichte über Willi und Hanna?
 
-**Lena:** Warum nicht? Ich zeichne gern Füchse, aber vielleicht zeichne ich auch mal Menschen.
+**Lena:** Warum nicht? Ich zeichne gern Füchse, aber vielleicht zeichne ich auch mal zwei echte Menschen.
 
 **Jonas:** Dann bring unbedingt die Postkarte mit. Und deinen Skizzenblock.
 
@@ -376,7 +376,7 @@
 - **Mir ging es genauso.** – “저도 똑같았어요.” *Es geht mir gut/genauso.* (3격 + gehen)
 - **Samstag passt mir.** – “토요일이 저한테 맞아요.” *passen* + 3격.
 - **am Samstagvormittag wäre ihm recht** – “토요일 오전이 괜찮다고 했어요.” *Das ist mir recht.* = 괜찮다.
-- **vielleicht zeichne ich auch mal Menschen** – “가끔은 사람도 그려 볼까.” *mal*은 “한번쯤”의 가벼운 뉘앙스.
+- **vielleicht zeichne ich auch mal zwei echte Menschen** – “언젠가 실존 인물 두 사람도 그려 볼까.” *mal*은 “한번쯤”의 가벼운 뉘앙스.
 - **Ich habe ja eine Aufgabe.** – “난 임무가 있잖아.” 2화의 약속(이 사이에 끼면 알려 주기)을 기억한 유머.
 - **wie man in deiner Welt sagt** – “네 세상에선 그렇게 말하니까.”
 
@@ -385,9 +385,9 @@
 1. **Konjunktiv I – 간접화법 연습 (C1)** – *„Er sagt, Hanna sei im Sommer 1932 nach Berlin gekommen.“* *sei … gekommen* = **sein의 Konjunktiv I + Partizip II**. *„… habe es immer die Geschichte gegeben“* = *haben*의 Konjunktiv I (*habe*). 직접화법 → *„Hanna ist 1932 gekommen.“*
 2. **verloren gehen** – *„Sie sei verloren gegangen.“* “분실되었다.” 완료형은 **sein**.
 3. **Relativsatz mit Präposition** – *„Die Postkarte, von der die junge Frau erzählt hat“* **von + 관계대명사 der (3격 여성)**. 앞에서 *die Postkarte*가 여성이라 *von der*.
-4. **Konjunktiv II (Wunsch/Höflichkeit)** – *„Ich hätte fast vergessen, …“* “하마터면 ~할 뻔했다.” *fast / beinahe + hätte + P.P.*
+4. **Konjunktiv II + fast** – *„Ich hätte fast vergessen, …“* “하마터면 ~할 뻔했다.” *fast / beinahe + hätte + P.P.*
 5. **bis zu + Dativ** – *bis zu ihrem Tod* “그들이 죽을 때까지.” *bis zu* + 3격 명사.
-6. **zusammenbleiben (분리동사)** – *sind zusammengeblieben.* sein-Perfekt, 접두사 + ge.
+6. **zusammenbleiben (분리동사)** – *seien zusammengeblieben.* sein-Perfekt(여기서는 접속법 I), 접두사 + ge.
 7. **sich melden bei** – *Wir melden uns bei ihm.* “연락드리겠다.” 전화·메일 등으로 먼저 연락하는 행위.
 8. **Zukünftiges mit Präsens** – *Am Donnerstag habe ich den Termin.* 가까운 미래는 현재형 + 시간 부사.
 

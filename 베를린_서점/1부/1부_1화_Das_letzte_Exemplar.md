@@ -1,7 +1,7 @@
 # 1부 1화 · Das letzte Exemplar (마지막 한 권)
 
 **배경:** 베를린 크로이츠베르크의 작은 헌책방 «Buchhandlung Kowalski», 10월의 비 오는 오후
-**인물:** **Lena Vogt** (36세, 일러스트레이터, 베딩 출신) · **Jonas Brandt** (36세, 라디오 진행자, 판코우 출신)
+**인물:** **Lena Vogt** (36세, 일러스트레이터, 베딩 출신) · **Jonas Brandt** (36세, 라디오 진행자, 판코 출신)
 **난이도:** A2 ~ B2 (일부 C1 표현 포함)
 
 ---
@@ -18,7 +18,7 @@
 
 **Lena:** Genau deswegen bin ich hergekommen. Ich suche sie schon seit Monaten.
 
-**Jonas:** Ich auch, ehrlich gesagt. Seit meinem Geburtstag im Sommer.
+**Jonas:** Ich auch, ehrlich gesagt. Seit meinem Geburtstag im Frühling.
 
 **Lena:** Na toll. Dann haben wir ein Problem. Ich gebe ungern etwas ab, was ich schon in der Hand halte.
 
@@ -88,12 +88,12 @@
 
 **문법 포인트**
 
-1. **dass 없는 종속절 / damit** – *„…, damit es hübsch aussieht.“* “예뻐 보이게 하려고.” *damit*은 **목적**(~하기 위해서)을 나타내며 주어가 다를 때 쓴다. 주어가 같으면 *um … zu* (예: *Ich komme, um das Buch zu kaufen.*).
+1. **목적을 나타내는 damit** – *„…, damit es hübsch aussieht.“* “예뻐 보이게 하려고.” *damit*은 **목적**(~하기 위해서)을 나타내며 주어가 다를 때 쓴다. 주어가 같으면 *um … zu* (예: *Ich komme, um das Buch zu kaufen.*).
 2. **관계대명사 was** – *„etwas abgeben, was ich schon in der Hand halte“* *etwas / alles / nichts / das Beste* 같은 선행사를 받는 관계대명사는 **was**다. (*alles, was ich kaufe*). 구체적인 명사(*das Buch, das …*)는 **der/die/das**.
 3. **제안: Sollen wir …?** – *„Sollen wir bei drei loslassen?“* “우리 ~할까요?” (A2) 제안할 때 *sollen* 의문문.
 4. **어순 도치와 감정 동사** – *„Mich interessieren eher die Stimmen von damals.“* 주어는 *die Stimmen*(복수), 목적어는 *mich*(4격). 강조하고 싶은 요소를 문장 앞에 두면 동사는 항상 **두 번째 자리**에 오고 주어는 그 뒤로 간다. 비교: *Ich interessiere mich für die Stimmen.*
 5. **Genitiv 대신 von / 이름 소유격** – *Döblins Beschreibungen* (고유명사 + s = ~의). 구어에서는 *die Beschreibungen von Döblin*도 흔함.
-6. **Perfekt 없는 Präsens + schon seit** – *„Ich suche sie schon seit Monaten.“* 지금도 진행 중인 행위는 **현재형 + seit**로 표현한다 (한국어 “몇 달째 찾고 있어요”).
+6. **현재형 + schon seit** – *„Ich suche sie schon seit Monaten.“* 지금도 진행 중인 행위는 **현재형 + seit**로 표현한다 (한국어 “몇 달째 찾고 있어요”).
 
 ---
 
@@ -113,7 +113,7 @@
 
 **Jonas:** Wedding! Da war ich als Kind selten. Für uns in Pankow war das früher „die andere Seite“ der Stadt.
 
-**Lena:** Obwohl die Mauer schon weg war, als wir geboren wurden. Wie alt bist du eigentlich, wenn ich fragen darf?
+**Lena:** Obwohl die Mauer schon offen war, als wir geboren wurden. Wie alt bist du eigentlich, wenn ich fragen darf?
 
 **Jonas:** Sechsunddreißig. Ich bin im Frühling 1990 geboren, ein Kind der Wende sozusagen.
 
@@ -185,13 +185,13 @@
 
 **문법 포인트**
 
-1. **obwohl vs. weil (종속절 어순)** – *„Obwohl die Mauer schon weg war, als wir geboren wurden.“* 종속접속사(obwohl, als, weil, dass …) 뒤에서는 **동사가 문장 끝**으로 간다. *als*는 **과거의 한 번 일어난 일**(“~했을 때”), *wenn*은 **반복·현재/미래**(“~할 때마다, 만약 ~면”)에 쓴다.
+1. **obwohl vs. weil (종속절 어순)** – *„Obwohl die Mauer schon offen war, als wir geboren wurden.“* 종속접속사(obwohl, als, weil, dass …) 뒤에서는 **동사가 문장 끝**으로 간다. *als*는 **과거의 한 번 일어난 일**(“~했을 때”), *wenn*은 **반복·현재/미래**(“~할 때마다, 만약 ~면”)에 쓴다.
 2. **Perfekt에서 sein/haben 구분** – *aufgewachsen* → **ist**, *geboren* → **bin … geboren**. 이동·상태 변화 동사는 *sein*과 결합한다.
 3. **Passiv (Vorgangspassiv, Präteritum)** – *„weil das Haus verkauft wurde“* → **werden + Partizip II**. “집이 팔렸기 때문에”. *wurde*는 *werden*의 과거형이다.
 4. **Konjunktiv II (가정)** – *„Das wäre eine schöne Geschichte.“* “그건 멋진 이야기일 텐데요.” *sein → wäre*, 현실이 아닌 가능성을 말할 때 쓴다 (B1~B2).
 5. **재귀동사 + um** – *sich streiten um (+Akk.)* “~을 두고 다투다”. *Wir streiten uns um das Buch.*
 6. **비교: nur … sondern auch** – *nicht nur … sondern auch …* “~뿐만 아니라 ~도” (B1).
-7. **Genitiv-Ersatz: am meisten** – *„Was nervt dich am meisten?“* 최상급 부사 **am + -sten** = “가장 ~하게”.
+7. **최상급 부사: am meisten** – *„Was nervt dich am meisten?“* 최상급 부사 **am + -sten** = “가장 ~하게”.
 8. **auf das Doppelte steigen** – “두 배로 오르다.” *steigen auf (+Akk.)* 변화의 결과 수치에 *auf*, 변화의 폭에는 *um*을 쓴다. *um das Doppelte* = “두 배만큼”.
 
 ---
@@ -212,7 +212,7 @@
 
 **Lena:** Hauptsächlich Kinderbücher. Gerade habe ich eins über einen Fuchs gemacht, der in der U-Bahn wohnt. Ich liebe die U2, wegen der Hochbahn.
 
-**Jonas:** Ein Fuchs in der U-Bahn? Den würde ich sofort kaufen. In Berlin gibt es ja wirklich Füchse in der Stadt. Letzte Woche saß nachts einer vor unserem Studio.
+**Jonas:** Ein Fuchs in der U-Bahn? Das würde ich sofort kaufen. In Berlin gibt es ja wirklich Füchse, mitten in der Stadt. Letzte Woche saß nachts einer vor unserem Studio.
 
 **Lena:** Echt? Siehst du, ich male nichts, was es nicht gibt.
 
@@ -228,7 +228,7 @@
 
 **Lena:** Ich werde kein Mitleid haben, solange du das letzte Exemplar festhältst.
 
-**Jonas:** Meins, wenn schon. Aber das klären wir später. Hörst du eigentlich manchmal Radio, oder nur Podcasts?
+**Jonas:** Wenn schon, dann meins. Aber das klären wir später. Hörst du eigentlich manchmal Radio, oder nur Podcasts?
 
 **Lena:** Ehrlich gesagt eher Podcasts. Aber vielleicht höre ich heute Nacht mal rein. Wie heißt deine Sendung?
 
@@ -236,7 +236,7 @@
 
 **Lena:** Nicht schlecht. Bei dem Namen weiß man wenigstens, was man bekommt. Und worüber redest du so?
 
-**Jonas:** Über alles Mögliche: Stadtgeschichte, Musik, Anrufer, die nicht schlafen können. Manchmal ruft um drei Uhr jemand an und erzählt mir von seiner Scheidung.
+**Jonas:** Über alles Mögliche: Stadtgeschichte, Musik, Anrufer, die nicht schlafen können. Manchmal ruft um ein Uhr jemand an und erzählt mir von seiner Scheidung.
 
 **Lena:** Das könnte ich nicht. Wenn ich müde bin, bin ich eine schlechte Zuhörerin.
 
@@ -260,7 +260,7 @@
 | der Nachtmensch | 올빼미형 인간 | ↔ *der Morgenmensch* 아침형 |
 | sich gewöhnen an (+Akk.) | ~에 익숙해지다 | *Man gewöhnt sich daran.* (B1) |
 | der Fuchs, Füchse | 여우 | 베를린 도심에 실제로 많음 |
-| die Hochbahn | 고가 철도 | U2는 크로이츠베르크·프렌츠라우어 베르크 구간을 고가로 달림 |
+| die Hochbahn | 고가 철도 | U2는 글라이스드라이에크 일대와 프렌츠라우어 베르크의 쇤하우저 알레 구간에서 고가로 달림 |
 | der Flohmarkt | 벼룩시장 | *Mauerpark* 일요 벼룩시장이 유명 |
 | die Schallplatte, -n | LP 레코드판 | 줄여서 *die Platte* |
 | winzig | 아주 작은 | = sehr klein (B2) |
@@ -278,14 +278,14 @@
 - **mal reinhören** – “(잠깐) 들어 보다.” 구어체, *rein* = *hinein*.
 - **Bei dem Namen weiß man wenigstens, was man bekommt.** – “그 이름이면 적어도 뭘 얻는지는 알겠네요.”
 - **Über alles Mögliche** – “온갖 것에 대해.” *alles Mögliche* = 가능한 모든 것 (B1+).
-- **Meins, wenn schon.** – “(굳이 따지자면) 내 거지.” *wenn schon* 은 “따지자면, 이왕이면”. (C1 구어)
+- **Wenn schon, dann meins.** – “(굳이 따지자면) 내 거지.” *wenn schon* 은 “따지자면, 이왕이면”. (C1 구어)
 - **Das liegt an …** – “~ 때문이다 / ~에 달려 있다.” *liegen an (+Dat.)*.
 - **Siehst du, …** – “봐요, ~.” 상대에게 자기 말이 맞았음을 짚을 때.
 
 **문법 포인트**
 
 1. **간접화법·가정 Konjunktiv II** – *„Ich dachte, es wäre Sonntag.“* 비현실·오해를 나타낼 때 *wäre*. 구어에서는 *„es sei Sonntag“* (Konjunktiv I) 대신 Konjunktiv II를 더 자주 쓴다.
-2. **würde + 동사원형** – *„Den würde ich sofort kaufen.“* “그건 바로 살 텐데요.” *den* = *den Fuchs* (책), 지시대명사로 앞으로 빼서 강조.
+2. **würde + 동사원형** – *„Das würde ich sofort kaufen.“* “그건 바로 살 텐데요.” *das* = *das Buch* (여우 책), 지시대명사를 앞으로 빼서 강조.
 3. **Relativsatz mit was** – *„Ich male nichts, was es nicht gibt.“* *nichts / alles / etwas*가 선행사면 관계대명사는 **was**.
 4. **wegen + Genitiv** – *„wegen alter Schallplatten“* “오래된 LP 때문에.” *wegen*은 원칙적으로 2격을 쓰며, 구어에서는 3격(*wegen dem Wetter*)도 흔하다. 복수 2격에 관사가 없으면 형용사 어미는 **-er** (*alter Schallplatten*).
 5. **solange** – *„solange du das Exemplar festhältst“* “~하는 동안(내내)”. *während*은 두 사건의 병행, *solange*는 “그 상태가 지속되는 한”.
@@ -303,7 +303,7 @@
 
 **Jonas:** Und was antwortest du?
 
-**Lena:** Dass ich keine Zeit habe. Aber ehrlich gesagt ist meine letzte Beziehung seit zwei Jahren vorbei, und es geht mir gut allein.
+**Lena:** Dass ich keine Zeit habe. Aber ehrlich gesagt ist meine letzte Beziehung seit zwei Jahren vorbei, und allein geht es mir gut.
 
 **Jonas:** Bei mir ist es ähnlich. Ich war fünf Jahre mit jemandem zusammen, wir haben uns im Guten getrennt. Aber seitdem bin ich vorsichtiger geworden.
 
@@ -339,7 +339,7 @@
 
 **Jonas:** Vierzehn Euro, also sieben für jeden. Hast du Kleingeld? Ich habe nur einen Zwanziger.
 
-**Lena:** Ich habe Münzen. Siehst du, für die Münze reicht es doch.
+**Lena:** Ich habe Münzen. Siehst du, mein Kleingeld reicht doch.
 
 **Jonas:** Danke, Lena. Und darf ich dir etwas gestehen? Ich hätte dir das Buch sowieso überlassen.
 
@@ -376,7 +376,7 @@
 - **ich bin schlecht im Betteln** – “나는 구걸(부탁)을 잘 못해요.” *schlecht in (+Dat.)* “~에 서툴다”: *gut/schlecht im Kochen*.
 - **Aber nicht zu fest!** – “너무 세게는 말고!” 가벼운 농담조 명령.
 - **Einverstanden.** / **Abgemacht.** – “동의해요.” / “약속한 거예요(합의 완료).” 합의를 마무리할 때 쓰는 표현 (B1).
-- **einen Kaffee einladen** – “커피를 사다.” *Ich lade dich ein.* = “내가 살게요.”
+- **jemanden auf einen Kaffee einladen** – “~에게 커피를 사다.” *Ich lade dich ein.* = “내가 살게요.”
 - **Das passt doch zu uns.** – “그게 우리랑 어울리네요.” *doch*는 “그렇잖아요” 하고 상대를 설득하는 뉘앙스.
 - **übrigens** – “그런데 참고로 / 그건 그렇고.”
 - **Ich hätte dir das Buch sowieso überlassen.** – “어차피 책은 당신에게 양보했을 거예요.”
@@ -387,7 +387,7 @@
 
 1. **um … zu + Infinitiv** – *„Sie ruft an, um mich zu fragen, …“* “~를 묻기 위해 전화한다.” 주어가 같을 때 목적을 나타냄.
 2. **seit + Dativ / 현재형** – *„Die Beziehung ist seit zwei Jahren vorbei.“* *seit* 뒤에는 **3격**: *seit zwei Jahren*, *seit einer halben Stunde*.
-3. **Perfekt + trennbare Verben** – *kennengelernt*, *abgemacht*, *vorbeibringen*. 분리동사의 과거분사는 **ge가 접두사와 어간 사이**에 들어간다 (*kennen+ge+lernt* → **kennengelernt**).
+3. **Perfekt + trennbare Verben** – *kennengelernt*, *abgemacht*, *vorbeigebracht*. 분리동사의 과거분사는 **ge가 접두사와 어간 사이**에 들어간다 (*kennen+ge+lernt* → **kennengelernt**, *vorbeibringen* → **vorbeigebracht**).
 4. **als ob / als + Konjunktiv II** – *„so tun, als wolltest du es unbedingt haben“* “마치 ~하려는 것처럼.” *als wolltest du …*는 *als ob du es unbedingt haben wolltest*와 같은 뜻, *als* 바로 뒤에서는 **동사가 도치**된다 (B2~C1).
 5. **Konjunktiv II der Vergangenheit** – *„Ich hätte dir das Buch überlassen.“* / *„…, weil ich dich sonst nicht kennengelernt hätte.“* **hätte/wäre + Partizip II** = “~했을 텐데 (하지 않았다).” 과거에 대한 비현실 가정 (B2).
 6. **zusammen + 현재형 제안** – *„Wir kaufen das Buch zusammen.“* 독일어는 미래의 계획·제안도 **현재형**으로 말한다.
@@ -416,10 +416,10 @@
 **베를린 문화 노트**
 
 - **Antiquariat / Buchhandlung:** 베를린에는 헌책방이 매우 많다. 특히 크로이츠베르크·프리드리히스하인 일대가 유명.
-- **Pankow vs. Wedding:** 분단 시절 Pankow는 동베를린, Wedding은 서베를린이었다. 두 사람이 같은 도시 출신이어도 “다른 쪽 사람”이라는 감각이 아직 남아 있다.
+- **Pankow vs. Wedding:** 분단 시절 판코(Pankow)는 동베를린, 베딩(Wedding)은 서베를린이었다. 두 사람이 같은 도시 출신이어도 “다른 쪽 사람”이라는 감각이 아직 남아 있다.
 - **Bornholmer Straße:** 1989년 11월 9일 밤 가장 먼저 국경이 열린 검문소.
 - **Späti:** 밤늦게까지 음료·간식을 파는 동네 가게. 베를린 라이프스타일의 상징.
-- **U2 Hochbahn:** 프렌츠라우어 베르크·크로이츠베르크 구간에서 지상 고가 위를 달리는 지하철.
+- **U2 Hochbahn:** 프렌츠라우어 베르크의 쇤하우저 알레 구간 등에서 지상 고가 위를 달리는 지하철.
 
 **다음 화 예고 (1부 2화)**
 카페 «Der letzte Satz»에서 Jonas가 Döblin의 첫 페이지를 읽어 준다. 두 사람은 책 말고도 음악, 음식, 가족 이야기를 나누고, Lena는 가방 속에서 뜻밖의 물건을 발견한다…

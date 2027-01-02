@@ -17,9 +17,9 @@
 
 **Jonas:** Ich sehe von der Seite, wie sich Renates Gesicht verändert. Es wird nicht ernst, es wird ganz still. Sie nimmt die Brille ab, putzt sie am Ärmel und setzt sie wieder auf. Das tut sie immer, wenn sie Zeit gewinnen möchte. Sie sagt: „Ach. Er hat es also geschrieben.“
 
-**Lena:** Ich sage: „Mama, du hast es gewusst?“ Sie sagt, sie habe es seit dreißig Jahren gewusst. Sie sagt, Papa habe den Brief am Tag meiner Geburt geschrieben und seitdem jedes Jahr an meinem Geburtstag gefragt: „Ist es Zeit?“ Und sie habe jedes Jahr geantwortet: „Noch nicht.“
+**Lena:** Ich sage: „Mama, du hast es gewusst?“ Sie sagt, sie habe es seit siebenunddreißig Jahren gewusst. Sie sagt, Papa habe den Brief am Tag meiner Geburt geschrieben und seitdem jedes Jahr an meinem Geburtstag gefragt: „Ist es Zeit?“ Und sie habe jedes Jahr geantwortet: „Noch nicht.“
 
-**Jonas:** Dreißig Jahre lang „noch nicht“. Das ist eine lange Zeit, um etwas aufzuheben. Ich frage mich, was in einem Brief stehen kann, den ein Vater am Tag der Geburt seiner Tochter schreibt und der dann so lange im Dunkeln liegt. Ich stelle die Tassen auf den Boden.
+**Jonas:** Siebenunddreißig Jahre lang „noch nicht“. Das ist eine lange Zeit, um etwas aufzuheben. Ich frage mich, was in einem Brief stehen kann, den ein Vater am Tag der Geburt seiner Tochter schreibt und der dann so lange im Dunkeln liegt. Ich stelle die Tassen auf den Boden.
 
 **Lena:** Ich frage: „Warum ‚noch nicht‘, Mama?“ Sie sagt: „Weil es ein Brief ist, den man nur versteht, wenn man selbst einmal gegangen ist.“ Sie sagt, sie habe immer gedacht, ich würde irgendwann gehen. Und sie habe gehofft, dass ich zurückkomme, bevor ich ihn lese. Sie lächelt traurig.
 
@@ -27,7 +27,7 @@
 
 **Lena:** Ich sage: „Mama, ich bin jetzt weg. Ich bin in Lissabon. Ist es Zeit?“ Sie schweigt sehr lange. Ich höre nur die Uhr und im Hintergrund, schwach, den Fernseher. Dann sagt sie: „Ja, Kind. Es ist Zeit. Ich gehe sofort in den Garten und hole ihn. Bleib am Apparat.“
 
-**Jonas:** Sie nimmt das Handy mit. Das Bild wackelt, wir sehen die Treppe, den Hof, die Straße, die Kleingartenkolonie. Dann ein Tor, ein Weg zwischen Beeten, Parzelle siebenundvierzig. Sie schließt ein Gewächshaus auf, das nach Erde und Tomaten riecht. Alles wirkt kleiner, als ich es mir vorgestellt habe.
+**Jonas:** Sie nimmt das Handy mit. Das Bild wackelt, wir sehen die Treppe, den Hof, die Straße, die Kleingartenkolonie. Dann ein Tor, ein Weg zwischen Beeten, Parzelle siebenundvierzig. Sie schließt ein Gewächshaus auf, das nach Erde und Tomaten riecht. Alles wirkt kleiner, als ich es in Erinnerung habe.
 
 **Lena:** Dort steht Papa! Er steht hinter dem Gewächshaus, mit dem Rücken zu uns, und hackt ein Beet um. Er dreht sich nicht um. Mama sagt zu ihm etwas, das ich nicht höre. Er nickt, ohne sich umzudrehen, und hackt weiter. Das ist sein Ja. Das ist immer sein Ja.
 
@@ -53,7 +53,7 @@
 
 **Jonas:** Vier Monate in Lissabon. Hajü in Lissabon, vor vierzig Jahren! Ich sage nichts, wie versprochen, aber ich lehne meine Stirn an deine Schläfe. Du atmest tief ein und liest weiter. Draußen kreischt eine Möwe, als wolle sie das Ende des ersten Blattes feiern.
 
-**Lena:** „Ich habe mich dort verliebt. Nicht in eine Frau, sondern in einen Garten. Und in einen alten Gärtner, der mir alles beibrachte, was ich über Dahlien weiß. Sein Name war Senhor Joaquim. Er hatte nur noch einen Zahn, aber er sprach so, dass man ihn verstand, auch ohne Wörter.“
+**Lena:** „Ich habe mich dort verliebt. Nicht in eine Frau, sondern in einen Garten. Und in einen alten Gärtner, der mir alles beibrachte, was ich über Dahlien weiß. Sein Name war Senhor Joaquim. Er hatte nur noch einen Zahn, aber er sprach so, dass man ihn verstand, auch ohne Worte.“
 
 **Jonas:** Ich lächle. Das klingt genau nach dem Mann, den ich mir in Hajüs Leben vorstelle. Du lächelst auch, obwohl dir Tränen über die Wangen laufen. Du wischst sie mit dem Handrücken ab, so wie Hanna es in unserem Buch tut. Du liest weiter, jetzt etwas schneller.
 
@@ -76,25 +76,24 @@
 | vergilbt | 누렇게 바랜 | |
 | die Aushilfe | 임시 일꾼 | |
 | die Knolle, -n | 구근 | |
-| der Frachter, - | 화물선 | |
 
 **주요 표현**
 
-- **Seit dreißig Jahren „noch nicht“.** – “삼십 년 동안 ‘아직 아니’였어요.”
+- **Siebenunddreißig Jahre lang „noch nicht“.** – “삼십칠 년 동안 ‘아직 아니’였어요.”
 - **Es ist ein Brief, den man nur versteht, wenn man selbst einmal gegangen ist.** – “직접 떠나 본 사람만 이해하는 편지.”
 - **Das ist sein Ja. Das ist immer sein Ja.** – 말없이 고개를 끄덕이는 Hajü의 방식.
 - **Für Lena, wenn sie geht.** – 봉투 겉면 문구.
 - **Ich habe zum ersten Mal Angst vor etwas, das schön ist.** – “아름다운 것이 처음으로 무서웠다.”
-- **Er sprach so, dass man ihn verstand, auch ohne Wörter.** – “말 없이도 통하는 사람.”
+- **Er sprach so, dass man ihn verstand, auch ohne Worte.** – “말 없이도 통하는 사람.”
 - **Rainha Negra = Schwarze Königin.** – 포르투갈어 ‘검은 여왕’.
 
 **문법 포인트**
 
-1. **Konjunktiv I (indirekte Rede)** – *Sie sagt, sie habe es seit dreißig Jahren gewusst. / Papa habe den Brief geschrieben.*
-2. **Konjunktiv II (Zukunft in der Vergangenheit)** – *Sie hatte gedacht, ich würde irgendwann gehen.* 
+1. **Konjunktiv I (indirekte Rede)** – *Sie sagt, sie habe es seit siebenunddreißig Jahren gewusst. / Papa habe den Brief geschrieben.*
+2. **Konjunktiv II (Zukunft in der Vergangenheit)** – *Sie habe immer gedacht, ich würde irgendwann gehen.*
 3. **als hättest du … gelesen** – 비교 접속법 과거.
 4. **als wolle sie … feiern** – 문어체 Konjunktiv I 비교.
-5. **bevor … schenkte** – 소설체 Präteritum 접속.
+5. **bevor + Präteritum** – *ein Jahr bevor ich deiner Mutter die erste Dahlie schenkte.*
 6. **Passiv Präteritum** – *das Siegel wurde mit Wachs gemacht.*
 7. **Partizip II als Attribut** – *vergilbt, beschrieben.*
 
@@ -110,11 +109,11 @@
 
 **Lena:** Mama hat mir die Geschichte nie so erzählt. Sie sagte immer nur, sie habe Papa „an der Haltestelle aufgelesen“, wie einen nassen Hund. Jetzt weiß ich, dass sie einen gelben Schirm hatte und dass er ihn nie vergessen hat. Papa ist ein Romantiker, nur redet er nie darüber.
 
-**Jonas:** Männer wie er sind die gefährlichsten, weil man sie unterschätzt. Er sagt dreißig Jahre lang nichts und schreibt dann in einer Nacht drei Seiten, die sein ganzes Leben erklären. Ich hoffe, ich schaffe das auch einmal, nur mit etwas weniger Wartezeit.
+**Jonas:** Männer wie er sind die gefährlichsten, weil man sie unterschätzt. Er sagt siebenunddreißig Jahre lang nichts und schreibt dann in einer Nacht drei Seiten, die sein ganzes Leben erklären. Ich hoffe, ich schaffe das auch einmal, nur mit etwas weniger Wartezeit.
 
 **Lena:** Das ist wahr. Ich lese weiter: „Seit damals denke ich oft an Lissabon. An das Licht, an den Fluss, an den Geruch von Salz und Zitronen. Ich habe nie darüber gesprochen, weil Worte bei mir schwer sind. Aber ich habe etwas dort gelassen, das ich nie zurückgeholt habe: ein Versprechen.“
 
-**Jonas:** Ein Versprechen. Ich hole Luft. Du liest langsam, und ich merke, dass du die Sätze nicht nur liest, sondern auch hörst. Als sprächest du mit deinem Vater, der vor dreißig Jahren am Küchentisch saß. Als wäre die Zeit zwischen euch zu einem schmalen Gang geworden.
+**Jonas:** Ein Versprechen. Ich hole Luft. Du liest langsam, und ich merke, dass du die Sätze nicht nur liest, sondern auch hörst. Als sprächest du mit deinem Vater, der vor siebenunddreißig Jahren am Küchentisch saß. Als wäre die Zeit zwischen euch zu einem schmalen Gang geworden.
 
 **Lena:** „Ich habe Senhor Joaquim versprochen, dass ich eines Tages zurückkomme und ihm zeige, was aus seiner Dahlie geworden ist. Ich habe es nicht getan. Ich hatte Angst, dass ich nicht mehr zurückkehren würde, wenn ich noch einmal ginge. Dieses Versprechen gebe ich dir weiter, Lena. Du musst es nicht erfüllen. Aber du darfst.“
 
@@ -128,21 +127,21 @@
 
 **Jonas:** Es ist still. Selbst Dona Amélia hat aufgehört zu singen. Das Handy liegt auf deinem Schoß, die Schrift deines Vaters leuchtet im Sonnenlicht. Du weinst jetzt richtig, still, mit zuckenden Schultern, und ich halte dich, bis das Zucken nachlässt. Es dauert lange, aber ich habe Zeit.
 
-**Lena:** Ich sage nach einer Weile: „Er hat mich nie festgebunden. Er hat es mir versprochen, als ich vier Stunden alt war. Und er hat es sechsunddreißig Jahre lang gehalten.“ Du sagst: „Er ist ein Mann, der Worte spart, damit sie am Ende zählen.“ Ich nicke und lache durch die Tränen.
+**Lena:** Ich sage nach einer Weile: „Er hat mich nie festgebunden. Er hat es mir versprochen, als ich vier Stunden alt war. Und er hat es siebenunddreißig Jahre lang gehalten.“ Du sagst: „Er ist ein Mann, der Worte spart, damit sie am Ende zählen.“ Ich nicke und lache durch die Tränen.
 
 **Jonas:** Ich frage vorsichtig: „Weißt du jetzt, warum die Dahlie ‚Schwarze Königin‘ heißt?“ Du schüttelst den Kopf. Ich sage: „Rainha Negra, aus Lissabon, aus der Hand von Senhor Joaquim.“ Du lachst plötzlich laut auf: „Die Dahlie auf dem Balkon ist also die Urenkelin eines portugiesischen Gartens?“
 
-**Lena:** „Die Dahlie, die ich im Februar angezogen habe“, sage ich, „kommt aus Berlin, aber ihre Urgroßmutter stammt von hier.“ Das ist, als käme sie nach Hause. Papa hat gewusst, was er tut, als er sie mir mitgab. Er wollte nicht nur, dass ich Berlin mitnehme, sondern dass ich Lissabon wiederfinde.
+**Lena:** „Die Dahlie, die Papa im April angezogen hat“, sage ich, „kommt aus Berlin, aber ihre Urgroßmutter stammt von hier.“ Das ist, als käme sie nach Hause. Papa hat gewusst, was er tut, als er sie mir mitgab. Er wollte nicht nur, dass ich Berlin mitnehme, sondern dass ich Lissabon wiederfinde.
 
 **Jonas:** Das ist die schönste Rückkehr, die ich mir vorstellen kann: eine Pflanze, die nach vierzig Jahren dorthin zurückkehrt, wo ihre Familie angefangen hat. Ich glaube, wenn wir sie hier blühen lassen, schließt sich ein Kreis. Und ich möchte dabei sein, wenn Senhor Joaquims Familie sie sieht.
 
 **Lena:** Ich auch. Aber ich habe Angst, dass wir niemanden finden. Es ist vierzig Jahre her. Ein Gärtner mit einem Zahn ist heute vielleicht tot, und sein Sohn hat den Beruf gewechselt. Wie sollen wir eine Familie finden, von der wir nur den Vornamen kennen?
 
-**Jonas:** Wir sind Radioleute und Zettelsammler, Lena. Wir kennen eine Methode, um Menschen zu finden: Wir fragen. Wir stellen einen Zettel an die richtige Stelle, und die richtigen Leute lesen ihn. Das hat bei Herrn Wegener funktioniert, bei Frau Kowalski, bei Pohl. Warum nicht hier?
+**Jonas:** Wir sind Radioleute und Zettelsammler, Lena. Wir kennen eine Methode, um Menschen zu finden: Wir fragen. Wir hängen einen Zettel an die richtige Stelle, und die richtigen Leute lesen ihn. Das hat bei Herrn Wegener funktioniert, bei Frau Kowalski, bei Pohl. Warum nicht hier?
 
 **Lena:** Weil Portugiesisch nicht meine Sprache ist. Aber das ist ein Argument für Clara, nicht gegen die Idee. Sie spricht fließend, und sie kennt die Gegend. Ich rufe sie gleich an. Sie wird sagen: „Ich begleite euch hin.“ Oder: „Ich habe eine Tante, die dort einmal gearbeitet hat.“
 
-**Jonas:** Das klingt nach Clara. Aber bevor du sie anrufst, rufe bitte Renate zurück. Du hast ihr versprochen, dich nach dem Lesen zu melden. Sie sitzt in Wedding und wartet, und ich glaube, sie ist ebenso aufgeregt wie du. Dreißig Jahre Warten sind nicht leicht zu tragen.
+**Jonas:** Das klingt nach Clara. Aber bevor du sie anrufst, rufe bitte Renate zurück. Du hast ihr versprochen, dich nach dem Lesen zu melden. Sie sitzt in Wedding und wartet, und ich glaube, sie ist ebenso aufgeregt wie du. Siebenunddreißig Jahre Warten sind nicht leicht zu tragen.
 
 **Lena:** Du hast recht. Ich rufe sie an. Aber ich möchte, dass du dabei bist. Setz dich neben mich, damit sie uns beide sieht. Sie soll wissen, dass ich nicht allein bin, wenn ich den Brief weitergebe. Ich möchte, dass sie lacht und weint und weiß, dass alles gut ist.
 
@@ -183,11 +182,11 @@
 
 **문법 포인트**
 
-1. **Konjunktiv II – Vergangenheit in der Zukunft** – *Ich hatte Angst, dass ich nicht zurückkehren würde, wenn ich noch einmal ginge.*
+1. **Konjunktiv II – würde + Infinitiv (과거에서 본 미래)** – *Ich hatte Angst, dass ich nicht mehr zurückkehren würde, wenn ich noch einmal ginge.*
 2. **als sprächest du / als wäre** – 비교 접속법 II (문어체).
 3. **dazu da sein + zu-Infinitiv** – *Ein Mensch ist nicht dazu da, festgehalten zu werden.* 수동 부정사.
-4. **Zukunft des Versprechens** – *dass ich eines Tages zurückkomme.*
-5. **Partizip I/II im Attribut** – *zuckende Schultern, eine Familie, von der wir nur den Namen kennen.*
+4. **Präsens mit Zukunftsbedeutung** – *dass ich eines Tages zurückkomme.*
+5. **Partizip I als Attribut** – *mit zuckenden Schultern.*
 6. **Relativsatz mit Präposition** – *eine Familie, von der wir nur den Vornamen kennen.*
 7. **bevor** – *bevor du sie anrufst, rufe bitte Renate zurück.*
 
@@ -207,7 +206,7 @@
 
 **Jonas:** Es ist ein Gewächshaus, uralt, mit weißen Streben und vielen Scheiben, von denen manche matt geworden sind. Die Tür steht offen, und von drinnen kommt warme, feuchte Luft. Clara sagt: „Hier arbeitete meine Tante, als sie jung war. Ein alter Gärtner hat sie damals angelernt. Sie sagt, sein Name war Joaquim.“
 
-**Lena:** Mir bleibt das Herz stehen. Ich greife nach deiner Hand und drücke sie. Ich sage: „Clara, hast du ‚Joaquim‘ gesagt?“ Sie nickt. Sie sagt: „Ich wusste es nicht, bis heute Morgen. Als ich ihr von euch erzählte, sagte sie: ‚Der Deutsche mit der schwarzen Dahlie? Der war doch ein Jahr bei uns.‘“
+**Lena:** Mir bleibt das Herz stehen. Ich greife nach deiner Hand und drücke sie. Ich sage: „Clara, hast du ‚Joaquim‘ gesagt?“ Sie nickt. Sie sagt: „Ich wusste es nicht, bis heute Morgen. Als ich ihr von euch erzählte, sagte sie: ‚Der Deutsche mit der schwarzen Dahlie? Der war doch einen Sommer lang bei uns.‘“
 
 **Jonas:** Clara erzählt weiter, dass ihre Tante sich noch erinnert. Als Kind habe sie den Deutschen in den Gewächshäusern gesehen, einen schlaksigen jungen Mann mit blonden Locken und einem roten Halstuch. Er habe nie viel gesprochen, aber jede Pflanze beim Namen genannt. Die Gärtner hätten ihn „O Alemão das Dálias“ genannt.
 
@@ -223,7 +222,7 @@
 
 **Jonas:** Ein Sohn! Ich merke, wie dein Herz klopft. Ich sage: „Und wo ist er?“ Graça zeigt auf den hinteren Teil des Gewächshauses, hinter dem Vorhang aus Lianen. Sie sagt: „Er ist da hinten und pflegt die Dahlien. Es ist die einzige Pflanze, die er mit Hingabe gießt, weil sein Vater es ihm aufgetragen hat.“
 
-**Lena:** Ich schaue auf den Vorhang aus Lianen und stelle fest, dass ich plötzlich nicht gehen kann. Meine Beine sind schwer wie Blei. Ich sage zu dir: „Ich kann nicht.“ Du sagst: „Du musst nicht allein. Ich komme mit.“ Und ich weiß, dass ich es schaffe.
+**Lena:** Ich schaue auf den Vorhang aus Lianen und stelle fest, dass ich plötzlich nicht gehen kann. Meine Beine sind schwer wie Blei. Ich sage zu dir: „Ich kann nicht.“ Du sagst: „Du musst nicht allein gehen. Ich komme mit.“ Und ich weiß, dass ich es schaffe.
 
 **Jonas:** Wir gehen zusammen, Hand in Hand, durch die Lianen. Dahinter liegt ein kleiner, sonniger Raum mit einem Glasdach. Es riecht nach Erde. Auf Holzregalen stehen hundert Töpfe, jeder mit einer Dahlie in verschiedenen Stadien. Manche sind kaum zu erkennen, andere haben schon Knospen. Und in der Mitte steht ein Mann.
 
@@ -233,15 +232,15 @@
 
 **Lena:** Ich sage: „Mein Name ist Lena Vogt. Mein Vater heißt Hans-Jürgen. Er war im Sommer 1985 hier. Er hat von Ihrem Vater die Rainha Negra bekommen. Er hat mir einen Brief geschrieben und gesagt, ich soll Ihnen sagen: Der Deutsche, der 1985 die Königin bekommen hat, hat Grüße geschickt.“
 
-**Jonas:** Tiago steht reglos da. Er sieht dich an, dann Clara, dann wieder dich. Man sieht, wie es in ihm arbeitet. Seine Schere fällt auf den Boden. Er sagt ein einziges Wort, leise, wie eine Frage: „O Alemão?“ Clara nickt, und seine Augen füllen sich mit Wasser.
+**Jonas:** Tiago steht reglos da. Er sieht dich an, dann Clara, dann wieder dich. Man sieht, wie es in ihm arbeitet. Seine Schere fällt auf den Boden. Er sagt ein einziges Wort, leise, wie eine Frage: „O Alemão?“ Clara nickt, und seine Augen füllen sich mit Tränen.
 
 **Lena:** Er geht zu einem Regal und holt etwas herunter: einen verstaubten Karton, so alt, dass die Ecken abgestoßen sind. Er öffnet ihn und nimmt einen Umschlag heraus, vergilbt, mit portugiesischen Briefmarken. Er hält ihn in der Hand, als wäre er zerbrechlich. Er sagt etwas, und Clara dolmetscht mit zitternder Stimme.
 
 **Jonas:** Sie sagt: „Mein Vater hat gesagt, eines Tages kommt jemand und fragt nach dem Deutschen. Er hat gesagt, ich soll dieses Päckchen aufheben und es nur diesem Menschen geben. Dreißig Jahre habe ich es aufgehoben. Ich habe nie gewusst, ob es stimmt.“ Tiago hält dir den Umschlag hin.
 
-**Lena:** Ich nehme ihn mit beiden Händen. Er ist leicht, aber ich habe das Gefühl, er wiegt eine Tonne. Auf der Vorderseite steht in unbeholfener Schrift, in Portugiesisch und Deutsch: „Para o Alemão. Für den Deutschen.“ Mehr nicht. Ich drehe ihn um. Er ist nicht zugeklebt.
+**Lena:** Ich nehme ihn mit beiden Händen. Er ist leicht, aber ich habe das Gefühl, er wiegt eine Tonne. Auf der Vorderseite steht in unbeholfener Schrift, auf Portugiesisch und Deutsch: „Para o Alemão. Für den Deutschen.“ Mehr nicht. Ich drehe ihn um. Er ist nicht zugeklebt.
 
-**Jonas:** Du siehst mich an, und ich sehe die Frage in deinen Augen. Ich nicke. Du ziehst eine Karte heraus, eine einzige, mit gezackten Rändern, wie man sie früher aus Fotoautomaten bekam. Es ist ein Schwarz-Weiß-Foto: ein junger Mann mit Locken und ein alter Mann mit einem Zahn, nebeneinander vor einem Dahlienbeet.
+**Jonas:** Du siehst mich an, und ich sehe die Frage in deinen Augen. Ich nicke. Du ziehst eine Karte heraus, eine einzige, mit gezackten Rändern, wie man sie früher vom Fotolabor bekam. Es ist ein Schwarz-Weiß-Foto: ein junger Mann mit Locken und ein alter Mann mit einem Zahn, nebeneinander vor einem Dahlienbeet.
 
 **Lena:** Beide lachen in die Kamera. Auf der Rückseite steht, in Joaquims Schrift: „Rainha Negra, 1985. Der Deutsche kommt wieder.“ Ich halte das Foto an meine Brust. Ich weine nicht mehr. Ich lächle, und ich habe das Gefühl, dass sich in diesem Augenblick etwas in meinem Körper auflöst, das ich lange getragen habe.
 
@@ -256,7 +255,7 @@
 | matt | 흐릿한 | |
 | anlernen | 가르쳐 일을 익히게 하다 | |
 | schlaksig | 껑충하게 마른 | |
-| der Halstuch | 목도리 | |
+| das Halstuch | 목도리 | |
 | verlegen | 쑥스러운 | |
 | die Hingabe | 헌신 | *mit Hingabe* |
 | die Liane, -n | 덩굴 | |
@@ -278,8 +277,8 @@
 
 1. **Konjunktiv I (indirekte Rede)** – *Sie sagt, sie habe mit ihrer Tante telefoniert. / Er habe nie viel gesprochen. / Die Gärtner hätten ihn … genannt.*
 2. **als hätte** – *Es ist, als hätte ich ein zweites Foto gefunden.*
-3. **Plusquamperfekt** – *Als ich ihr erzählte, sagte sie …*
-4. **zu + Infinitiv nach Verb** – *Er hat gesagt, ich soll dieses Päckchen aufheben.*
+3. **als + Präteritum** – *Als ich ihr von euch erzählte, sagte sie …*
+4. **sollen in der indirekten Aufforderung** – *Er hat gesagt, ich soll dieses Päckchen aufheben.*
 5. **als wäre er zerbrechlich** – 비교 접속법.
 6. **wenn auch** – *Er lächelt, wenn auch verwundert.* 양보.
 7. **Relativsatz** – *ein Foto, das ich nie gesehen habe.*
@@ -288,7 +287,7 @@
 
 ## Szene 4 – Eine Mail aus Köln (쾰른에서 온 메일)
 
-**Jonas:** Mittwoch früh, kurz nach sechs. Ich sitze auf dem Balkon und lese eine Mail, die gestern Nacht um vier Uhr in meinem Postfach gelandet ist. Absender: Herr Falk, Betreff: „Nachtschicht Europa – dringend und vertraulich“. Ich habe sie dreimal gelesen. Und ich erinnere mich an Regel acht: Eine große Chance sagt man sofort.
+**Jonas:** Mittwoch früh, kurz nach sechs. Ich sitze auf dem Balkon und lese eine Mail, die heute Nacht um vier Uhr in meinem Postfach gelandet ist. Absender: Herr Falk, Betreff: „Nachtschicht Europa – dringend und vertraulich“. Ich habe sie dreimal gelesen. Und ich erinnere mich an Regel acht: Eine große Chance sagt man sofort.
 
 **Lena:** Ich komme barfuß auf den Balkon, im Schlafshirt, mit zerzausten Haaren. Du siehst mich an wie jemand, der eine Entscheidung treffen muss. Ich setze mich neben dich und frage: „Was ist los? Schlechte Nachrichten?“ Du sagst: „Nein. Große. Und ich weiß nicht, ob sie gut oder schlecht sind.“
 
@@ -296,7 +295,7 @@
 
 **Lena:** Ich lese laut: „Wir stellen uns vor, dass Sie, Herr Brandt, mit dem Zettelkasten als Wanderstudio durch Europa reisen: Lissabon, Wien, Kopenhagen, Prag, Rom. Jeweils vier Wochen, jeweils mit lokalen Gästen und lokalen Zetteln. Beginn der Serie ab September.“ Jonas, das ist unglaublich!
 
-**Jonas:** Das ist unglaublich, und das ist das Problem. Ich bin zwei Jahre lang mit dem Gedanken, endlich in Berlin zu bleiben, durch Köln gegangen. Und jetzt kommt ein Angebot, das mich wieder auf Reisen schickt. Nach Rom, Wien, Prag! Ich freue mich und habe Angst zugleich.
+**Jonas:** Das ist unglaublich, und das ist das Problem. Ich bin drei Monate lang mit dem Gedanken durch Köln gelaufen, endlich wieder in Berlin zu bleiben. Und jetzt kommt ein Angebot, das mich wieder auf Reisen schickt. Nach Rom, Wien, Prag! Ich freue mich und habe Angst zugleich.
 
 **Lena:** Regel acht: Freue dich zuerst. Ich freue mich zuerst! Das ist ein Traum, Jonas. Du bist ein Radiomann, der durch Europa zieht und den Menschen zuhört. Das ist genau das, was du immer wolltest. Ich will nicht, dass du es ablehnst, nur weil du Angst hast, mich zu verlieren.
 
@@ -304,13 +303,13 @@
 
 **Lena:** Dann lass uns eine Regel dafür erfinden: Keine Entscheidung vor dem Frühstück und keine nach Mitternacht. Alles Wichtige zwischen zehn und achtzehn Uhr, bei Tageslicht und mit vollem Magen. Das ist die Regel vierzehn, wenn du magst.
 
-**Jonas:** Regel vierzehn: Große Entscheidungen nur bei Tageslicht und mit vollem Magen. Ich unterschreibe sie sofort. Ich glaube, die Hälfte aller Fehler in meinem Leben habe ich nachts um drei getroffen, mit einem leeren Magen und einem vollen Kopf.
+**Jonas:** Regel vierzehn: Große Entscheidungen nur bei Tageslicht und mit vollem Magen. Ich unterschreibe sie sofort. Ich glaube, die Hälfte aller Fehlentscheidungen in meinem Leben habe ich nachts um drei getroffen, mit einem leeren Magen und einem vollen Kopf.
 
 **Lena:** Ich lese: „Frau Vogt, falls sie diese Mail mitliest, was ich vermute, sei ihr gesagt: Ein reisendes Studio braucht eine reisende Illustratorin. Der Konzern wäre bereit, für jede Station ein Kinderbuch oder eine Graphic Novel in Auftrag zu geben. Ich spreche nicht als Chef, sondern als Mensch, der ihre Füchse mag.“
 
-**Jonas:** Falk hat dich mit hineingeschrieben! Ich wusste nicht, dass er das tut. Er weiß also, wie wir uns verhalten. Er weiß, dass ich dich nicht zurücklassen würde. Und das heißt, dass dieses Angebot kein Entweder-oder ist, sondern ein Beides.
+**Jonas:** Falk hat dich mit hineingeschrieben! Ich wusste nicht, dass er das tut. Er weiß also, wie wir uns verhalten. Er weiß, dass ich dich nicht zurücklassen würde. Und das heißt, dass dieses Angebot kein Entweder-oder ist, sondern ein Sowohl-als-auch.
 
-**Lena:** Ein Beides! Aber ich muss zuerst meine Aufgabe in Lissabon erledigen, und du musst deine Sendung weiterführen, und wir müssen Tiago helfen, Hajüs Brief zu beantworten. Wir haben so viele Dinge, die unsere Aufmerksamkeit brauchen. Warum kommt alles auf einmal?
+**Lena:** Ein Sowohl-als-auch! Aber ich muss zuerst meine Aufgabe in Lissabon erledigen, und du musst deine Sendung weiterführen, und wir müssen Tiago helfen, Hajüs Brief zu beantworten. Wir haben so viele Dinge, die unsere Aufmerksamkeit brauchen. Warum kommt alles auf einmal?
 
 **Jonas:** Weil das Leben ein Chaos ist, das sich gern kurz vor dem Frühstück entlädt. Aber ich habe einen Vorschlag: Wir entscheiden nichts, bevor wir die Lissabon-Wochen abgeschlossen haben. Wir antworten Falk höflich, dass wir uns freuen und im Juni Bescheid geben. Bis dahin leben wir hier, mit voller Aufmerksamkeit.
 
@@ -330,9 +329,9 @@
 
 **Jonas:** Ich habe dich nicht geweckt, du bist von selbst gekommen. Aber ich hätte es getan. Das ist der Unterschied zu früher: Ich hätte es getan, ohne dass du fragst. Und das ist der erste Satz meines Lebens, den ich ohne Angst sagen kann.
 
-**Lena:** Dann sagen wir es zusammen, bevor wir frühstücken: Wir sagen es dem Zettel. Ich nehme einen Stift. Du dictierst. Moment, ich sehe etwas auf der Mauer gegenüber: Dona Amélia hängt Wäsche auf und winkt uns zu. Sie hält ein Stück Papier hoch. Was steht darauf?
+**Lena:** Dann sagen wir es zusammen, bevor wir frühstücken: Wir sagen es dem Zettel. Ich nehme einen Stift. Du diktierst. Moment, ich sehe etwas auf der Mauer gegenüber: Dona Amélia hängt Wäsche auf und winkt uns zu. Sie hält ein Stück Papier hoch. Was steht darauf?
 
-**Jonas:** Ich kann es nicht lesen. Ich laufe ans Geländer und schaue genauer hin. Sie hat mit Kreide auf ein Stück Karton geschrieben, in großen Buchstaben, auf Deutsch, mit Fehlern, aber lesbar: „Frühstück fertig. Suppe auch. Kommt!“ Ich muss lachen, und du stehst auf und rufst: „Já vamos, Dona Amélia!“
+**Jonas:** Ich kann es nicht lesen. Ich laufe ans Geländer und schaue genauer hin. Sie hat mit Kreide auf ein Stück Karton geschrieben, in großen Buchstaben, in knappem Deutsch, aber gut lesbar: „Frühstück fertig. Suppe auch. Kommt!“ Ich muss lachen, und du stehst auf und rufst: „Já vamos, Dona Amélia!“
 
 **Lena:** Wir gehen hinunter. Auf der Treppe, bei jeder Stufe, wird mir klar, wie viel in zwei Tagen passiert ist: ein Brief, ein Foto, eine Mail. Ich halte das Foto von Papa und Joaquim in der Tasche und fühle, dass ich genau am richtigen Ort bin. Das ist Saudade, nur andersherum: ein Vermissen, das sich erfüllt.
 
@@ -350,7 +349,7 @@
 | das Wanderstudio | 이동 스튜디오 | |
 | in Auftrag geben | 의뢰하다 | |
 | das Pflichtgefühl | 의무감 | |
-| entladen | (감정이) 터지다 | |
+| sich entladen | 터져 나오다, 분출되다 | |
 | aus der Hüfte schießen | 성급히 행동하다 | 관용구 |
 | verabreden | 약속하다 | |
 | anvertrauen | 털어놓다, 맡기다 | |
@@ -360,7 +359,7 @@
 **주요 표현**
 
 - **Nachtschicht Europa.** – 4주씩 여러 도시를 도는 방송 기획.
-- **Ein Beides statt eines Entweder-oder.** – “양자택일이 아니라 둘 다.”
+- **Ein Sowohl-als-auch statt eines Entweder-oder.** – “양자택일이 아니라 둘 다.”
 - **Wie sie im Buche steht.** – “교과서 그대로의.”
 - **Nicht aus der Hüfte schießen.** – “성급하게 결정하지 않기.”
 - **Aus Lust annehmen, nicht aus Pflicht.** – “의무가 아니라 즐거움으로 받아들이기.”
@@ -371,7 +370,7 @@
 
 1. **Konjunktiv I (indirekte Rede)** – *Er teilt mit, der Vorstand habe beschlossen … / Sei ihr gesagt:* 요청형 Konjunktiv I.
 2. **Konjunktiv II – Irrealis** – *Ich hätte es getan, ohne dass du fragst.*
-3. **falls** – *falls Sie diese Mail mitlesen.*
+3. **falls** – *falls sie diese Mail mitliest.*
 4. **anstatt … zu** – *Du hast mich geweckt, anstatt es allein zu tragen.*
 5. **bevor** – *bevor wir die Lissabon-Wochen abgeschlossen haben.*
 6. **jeweils** – *jeweils vier Wochen.* “각각.”
@@ -393,14 +392,14 @@
 8. Wir kennen eine Methode: Wir fragen. (우리 방법은 묻는 것)
 9. Du hast seine Augen. (아빠 눈을 닮았다)
 10. Der Deutsche kommt wieder. (독일인은 돌아온다)
-11. Ein Beides statt eines Entweder-oder. (양자택일 대신 둘 다)
+11. Ein Sowohl-als-auch statt eines Entweder-oder. (양자택일 대신 둘 다)
 12. Ein Vermissen, das sich erfüllt. (채워지는 그리움)
 
 **문화 노트**
 
 - **Jardim da Estrela:** 리스본 서쪽의 공원. 19세기에 조성된 정원으로 팜 트리, 연못, 음악 정자와 온실이 있다.
 - **Estufa:** 포르투갈어로 온실. 리스본에는 Estufa Fria 등 유명한 식물원 온실이 있다.
-- **Dahlie / Dália:** 달리아는 멕시코 원산이며 유럽에서는 18세기 후반부터 재배된다. 독일에는 “Dahlienfreunde”라는 애호가 협회도 있다.
+- **Dahlie / Dália:** 달리아는 멕시코 원산이며 유럽에서는 18세기 후반부터 재배된다. 독일에는 달리아·푸크시아·글라디올러스 협회(DDFGG)라는 애호가 단체도 있다.
 - **Kleingarten (Schrebergarten):** 독일의 시민 정원. 작은 오두막(Laube)과 채소·꽃밭을 갖춘 단지로, 베를린에만 7만 개 가까운 구획이 있다.
 - **Siegellack:** 편지를 봉하는 밀랍. 오늘날에는 장식용으로 쓰인다.
 

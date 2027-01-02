@@ -1,6 +1,6 @@
 # 2부 4화 · Ein Zettel für Berlin (베를린을 위한 쪽지)
 
-**배경:** 월요일 쾰른 호텔 로비 ↔ 베를린 Herr Wegener의 부엌(전화 통화) → 수요일 저녁 Radio Spree 근처 카페
+**배경:** 월요일 쾰른 호텔 로비 ↔ 베를린(전화 통화) → 수요일 저녁 Radio Spree 근처 카페
 **인물:** **Lena Vogt** · **Jonas Brandt** (Herr Falk, Herr Wegener, Herr Pohl, Jonas의 부모는 대사 없이 등장하며, 그들의 말은 두 사람이 전달한다)
 **난이도:** A2 ~ B2 (일부 C1)
 **이전 줄거리:** Lena가 두 번째 «Alexanderplatz»의 쪽지(Hanna가 Willi에게 쓴 쪽지)를 화상으로 읽고 있을 때, Jonas의 방송국 Radio Spree가 12월 31일에 폐국된다는 속보가 떴다.
@@ -94,9 +94,9 @@
 1. **Konjunktiv II Passiv** – *„Ich fühle mich, als wäre mir der Boden weggezogen worden.“* **als wäre … + P.P. + worden**. 수동 접속법.
 2. **Genitiv-Präposition aufgrund** – *Aufgrund der wirtschaftlichen Lage.*
 3. **bevor + Präteritum Passiv** – *bevor er geschlossen wurde.*
-4. **Relativsatz: der Vertrag, den er mir angeboten hat** – 4격 관계대명사.
+4. **Relativsatz: der Vertrag, den er dir angeboten hat** – 4격 관계대명사.
 5. **Dativ: jemandem etwas anbieten** – *Er hat dir den Vertrag angeboten.*
-6. **nicht aus … sondern** – *nicht aus Angst … eine Entscheidung treffen.*
+6. **aus + 감정 명사** – *nicht aus Angst … eine falsche Entscheidung treffen.* *aus*는 “~ 때문에, ~에서 우러나”.
 7. **Imperativ mit Reflexiv** – *Gib dir eine Stunde.*
 
 ---
@@ -115,11 +115,11 @@
 
 **Jonas:** Genau. Er hat 1991 seinen Arbeitsplatz im Kombinat verloren. Er war zweiunddreißig. Und er sagt: „Man verliert eine Stelle, nicht seine Zukunft.“
 
-**Lena:** Dein Vater schweigt bei Rouladen, aber er sagt so etwas Kluges.
+**Lena:** Mein Vater schweigt bei Rouladen, aber deiner sagt so etwas Kluges.
 
-**Jonas:** Er schweigt selten, wenn es wichtig ist. Das hatte ich vergessen. Wie geht es dir? Wie ist Herr Wegener?
+**Jonas:** Er schweigt selten, wenn es wichtig ist. Das hatte ich vergessen. Wie geht es dir? Wie war es bei Herrn Wegener?
 
-**Lena:** Ich bin in seiner Küche. Er kocht Tee. Er hält Hannas Zettel in der Hand. Ich habe ihm die Übersetzung vorgelesen, so gut ich konnte. Er hat geweint, aber leise.
+**Lena:** Ich war in seiner Küche. Er hat Tee gekocht und die ganze Zeit Hannas Zettel in der Hand gehalten. Ich habe ihm die Übersetzung vorgelesen, so gut ich konnte. Er hat geweint, aber leise.
 
 **Jonas:** Und was hat er gesagt?
 
@@ -141,9 +141,9 @@
 
 **Lena:** Ich habe fünfzehn Seiten, Jonas. Das ist eine Vorlage. Ich habe sie schon der Lektorin geschickt. Sie hat nach zehn Minuten geantwortet: „Ich rufe an.“
 
-**Jonas:** Das ist großartig. Und ich sitze hier und kann nur auf eine Pressemitteilung starren. Es ist ungerecht: Dein Tag fängt an, meiner endet.
+**Jonas:** Das ist großartig. Und ich sitze hier und kann nur auf eine Pressemitteilung starren. Es ist ungerecht: Bei dir fängt etwas an, bei mir endet etwas.
 
-**Lena:** Er endet nicht. Er ändert nur die Richtung. Hör zu: Herr Wegener kennt jemanden im Kiez. Einen Mann, der früher beim RIAS gearbeitet hat. Er sagt, du sollst ihn anrufen.
+**Lena:** Es endet nicht. Es ändert nur die Richtung. Hör zu: Herr Wegener kennt jemanden im Kiez. Einen Mann, der früher beim RIAS gearbeitet hat. Er sagt, du sollst ihn anrufen.
 
 **Jonas:** Beim RIAS? Das war der Rundfunk im amerikanischen Sektor. Den gibt es seit über dreißig Jahren nicht mehr.
 
@@ -180,7 +180,7 @@
 - **Man muss nicht alles laut sagen, aber man muss es irgendwo hinschreiben.** – 두 사람의 모토.
 - **Die Geschichte gehört dem, der sie erzählt.** – “이야기는 그것을 들려주는 사람의 것.”
 - **Du hast keine Wahl.** – “선택지가 없어요.”
-- **Er ändert nur die Richtung.** – “방향만 바뀌는 거예요.”
+- **Es ändert nur die Richtung.** – “방향만 바뀌는 거예요.”
 
 **문법 포인트**
 
@@ -228,13 +228,13 @@
 
 **Lena:** Dann fährst du Mittwoch früh?
 
-**Jonas:** Ich nehme heute den Abendzug. Ich will bei den Kollegen sein, wenn sie es alle erfahren. Ich muss in der Redaktion sein.
+**Jonas:** Ich nehme heute den Abendzug. Ich will bei den Kollegen sein, wenn die Chefs es ihnen offiziell erklären. Ich muss in der Redaktion sein.
 
-**Lena:** Dann holen wir dich am Bahnhof ab. Ich und ... ein Fuchs.
+**Lena:** Dann holen wir dich am Bahnhof ab. Ich und … ein Fuchs.
 
 **Jonas:** Ein Fuchs?
 
-**Lena:** Ein Bild von einem Fuchs. Er sitzt in einem leeren Radiostudio und hört einen Plattenspieler. Ich habe es heute Nacht gezeichnet. Ich dachte, du brauchst Trost.
+**Lena:** Ein Bild von einem Fuchs. Er sitzt in einem leeren Radiostudio und hört eine Schallplatte. Ich habe es heute Nacht gezeichnet. Ich dachte, du brauchst Trost.
 
 **Jonas:** Du hast mir ein Trostbild gezeichnet, obwohl du fünfzehn Seiten für das Buch zu machen hast?
 
@@ -352,7 +352,7 @@
 | 독일어 | 뜻 | 비고 |
 |---|---|---|
 | feierlich | 엄숙한, 축제 같은 | |
-| auflegen | (전화를) 끊다 | 3화 복습 |
+ auflegen | (전화를) 끊다 | 1부 3화 복습 |
 | die Betriebsrätin | 노동자 대표(여) | *der Betriebsrat* |
 | der Sozialplan | 사회적 보상 계획 | 구조조정 시 노동자 보호 |
 | die Abfindung, -en | 퇴직금, 위로금 | |
@@ -396,7 +396,7 @@
 3. Gib dir eine Stunde. (한 시간 스스로에게 줘요)
 4. Man verliert eine Stelle, nicht seine Zukunft. (일자리를 잃는 거지 미래를 잃는 게 아니에요)
 5. Die Geschichte gehört dem, der sie erzählt. (이야기는 들려주는 사람의 것이에요)
-6. Er ändert nur die Richtung. (방향만 바뀌는 거예요)
+6. Es ändert nur die Richtung. (방향만 바뀌는 거예요)
 7. Ein Mann, der mich retten will und sechzig Kollegen nicht, ist kein Retter. (나만 구하고 동료 60명은 안 구하는 사람은 구원자가 아니에요)
 8. Ich verspreche nichts. Ich versuche es. (약속은 못 해요, 노력해 볼게요)
 9. In dieser Reihenfolge. (이 순서대로요)
@@ -409,8 +409,8 @@
 - **Betriebsrat / Betriebsversammlung:** 독일 기업의 노동자 대표 조직과 사원 총회. 구조조정 시 *Sozialplan*을 협상한다.
 - **Abfindung:** 해고 시 지급되는 위로금(퇴직금). 법적으로 정해진 건 아니고 협상 대상이다.
 - **Wende와 일자리:** 1990년대 초 동독 지역에서는 수많은 국영 기업이 해체되어 대량 실업이 일어났다.
-- **RIAS:** 냉전기 서베를린의 미국 지원 라디오. 1993년 폐지되어 Deutschlandradio로 합쳐졌다.
+- **RIAS:** 냉전기 서베를린의 미국 지원 라디오. 1993년 말 방송을 끝내고 1994년 Deutschlandradio로 합쳐졌다.
 - **Verschwiegenheitserklärung:** 기업 기밀을 지키겠다는 서약서. 직원이나 임원이 서명한다.
 
 **다음 화 예고 (2부 5화)**
-Herr Pohl이 들려주는 옛 방송인의 마지막 방송. 그리고 “Nachtschicht – die letzte Nacht”를 향한 12주간의 준비가 시작된다. 그 사이 Lena의 Fuchs 책이 출판사의 첫 시험대에 오른다.
+Herr Pohl이 들려주는 옛 방송인의 마지막 방송. 그리고 “Nachtschicht – die letzte Nacht”를 향한 6주간의 준비가 시작된다. 그 사이 Lena의 Fuchs 책이 출판사의 첫 시험대에 오른다.

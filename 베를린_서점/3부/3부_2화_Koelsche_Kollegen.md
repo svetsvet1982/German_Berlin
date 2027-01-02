@@ -23,7 +23,7 @@
 
 **Jonas:** Sie hat gesagt: „Das ist der erste ehrliche Satz seit Weihnachten.“ Sie heißt Frau Dr. Schäfer, ist achtundfünfzig und leitet die Abendredaktion. Den Kuchen hat sie selbst gebacken.
 
-**Lena:** Ein Treffer! Du hast sie mit Unhöflichkeit gewonnen. Gibt es noch jemanden?
+**Lena:** Ein Treffer! Du hast sie mit Unhöflichkeit für dich gewonnen. Gibt es noch jemanden?
 
 **Jonas:** Dirk. Dirk Wolters, zweiundvierzig, Redakteur, seit fünfzehn Jahren hier. Er sitzt links von mir. Er hat die ganze Zeit mit den Fingern auf den Tisch getrommelt.
 
@@ -41,19 +41,19 @@
 
 **Lena:** Das klingt wie unser Zettelkasten. Du hast ihn exportiert. Wie haben sie reagiert?
 
-**Jonas:** Frau Schäfer hat gesagt: „Das klingt nach Beichtstuhl.“ Ich habe gesagt: „Genau. In Köln gibt es mehr Kirchen als in jeder anderen deutschen Großstadt.“ Alle haben gelacht. Außer Dirk.
+**Jonas:** Frau Schäfer hat gesagt: „Das klingt nach Beichtstuhl.“ Ich habe gesagt: „Genau. In Köln gibt es mehr Kirchen als Brauhäuser.“ Alle haben gelacht. Außer Dirk.
 
-**Lena:** Das war klug. Du hast das Katholische als Brücke genommen. Hast du schon einen Kasten?
+**Lena:** Das war klug. Du hast das Katholische als Brücke genutzt. Hast du schon einen Kasten?
 
 **Jonas:** Ich habe den kleinen, den du mir mitgegeben hast, mit dem Fuchsgesicht. Er lag die ganze Zeit in meinem Koffer. Ich habe ihn auf den Konferenztisch gestellt.
 
 **Lena:** Der Fuchskasten! Ich hatte ihn vergessen. Du hast ihn auf den Konferenztisch gestellt?
 
-**Jonas:** Ja. Und Frau Schäfer hat als Erste einen Zettel hineingeworfen. Sie sagte: „Ich schreibe heute Abend.“ Sie hat ihn mit nach Hause genommen. Er steht jetzt auf ihrem Nachttisch.
+**Jonas:** Ja. Und Frau Schäfer hat als Erste einen Zettel hineingeworfen. Sie sagte: „Die nächsten schreibe ich heute Abend.“ Und sie hat den ganzen Kasten mit nach Hause genommen. Er steht jetzt auf ihrem Nachttisch.
 
 **Lena:** Das ist wunderschön. Ein Zettelkasten auf dem Nachttisch einer Redaktionsleiterin.
 
-**Jonas:** Ich glaube, ich habe sie gewonnen. Aber Dirk? Nach der Konferenz hat er zu mir gesagt: „Sie haben zwanzig Jahre Radio in Köln nicht verstanden.“ Ich habe gesagt: „Das stimmt. Ich bin erst seit einer Woche hier.“
+**Jonas:** Ich glaube, ich habe sie für mich gewonnen. Aber Dirk? Nach der Konferenz hat er zu mir gesagt: „Sie haben zwanzig Jahre Radio in Köln nicht verstanden.“ Ich habe gesagt: „Das stimmt. Ich bin erst seit einer Woche hier.“
 
 **Lena:** Das war gut. Eine ehrliche Antwort. Was hat er daraufhin gesagt?
 
@@ -87,10 +87,10 @@
 
 **문법 포인트**
 
-1. **Perfekt von aufgeben/mitbringen** – *Sie hat Streuselkuchen mitgebracht.*
+1. **Perfekt von mitbringen** – *Sie hat Streuselkuchen mitgebracht.*
 2. **weil + Präteritum** – *weil sie Geburtstag hatte.*
-3. **Dativ: zu mir gesagt** – *Er hat zu mir gesagt: …* 
-4. **Konjunktiv I in Zitat** – *„Sie haben zwanzig Jahre Radio nicht verstanden.“* (직접화법)
+3. **zu + Dativ: zu mir gesagt** – *Er hat zu mir gesagt: …* 
+4. **직접화법 인용** – *„Sie haben zwanzig Jahre Radio in Köln nicht verstanden.“* (따옴표 안은 직설법, *Sie*는 존칭)
 5. **Relativ: den, der** – *den kleinen, den du mir mitgegeben hast.*
 6. **als Erste** – *Frau Schäfer hat als Erste einen Zettel hineingeworfen.*
 7. **hineinwerfen** – 분리동사: *Zettel hineinwerfen.*
@@ -99,7 +99,7 @@
 
 ## Szene 2 – Die Frequenz (주파수)
 
-**Lena:** Dienstag, elf Uhr. Meine Nacht. Ich rufe an. Ich sitze im Atelier mit der Kerze und der Kassette. Ich habe sie gestern im Zug gehört. Neben mir saß ein Mann, der Zeitung gelesen hat, und ich habe geweint. Er hat mir ein Taschentuch gegeben.
+**Lena:** Dienstag, elf Uhr. Meine Nacht. Ich rufe an. Ich sitze im Atelier mit der Kerze und der Kassette. Ich habe sie am Sonntag im Zug gehört. Neben mir saß ein Mann, der Zeitung gelesen hat, und ich habe geweint. Er hat mir ein Taschentuch gegeben.
 
 **Jonas:** Ein Mann hat dir ein Taschentuch gegeben? Ich bin eifersüchtig. Auf ein Taschentuch.
 
@@ -119,7 +119,7 @@
 
 **Jonas:** Und?
 
-**Lena:** Ich glaube, er ist kein Feind. Er ist ein Hüter. Er hat Angst, dass ein Berliner kommt und alles umkrempelt, was er fünfzehn Jahre aufgebaut hat.
+**Lena:** Ich glaube, er ist kein Feind. Er ist ein Hüter. Er hat Angst, dass ein Berliner kommt und alles umkrempelt, was er fünfzehn Jahre lang aufgebaut hat.
 
 **Jonas:** Das hat Frau Schäfer auch gesagt. Aber ich habe nicht vor, alles umzukrempeln.
 
@@ -129,7 +129,7 @@
 
 **Lena:** Von Frau Kowalski. Sie hat gesagt: „Wer ein Antiquariat führt, weiß: Man darf nie nur wegwerfen und nie nur behalten.“
 
-**Jonas:** Frau Kowalski sollte Beraterin werden. Sie hat mir auch etwas Gutes beigebracht: Sie stellt nie die falschen Bücher weg, sondern die richtigen nach vorn.
+**Jonas:** Frau Kowalski sollte Beraterin werden. Sie hat mir auch etwas Gutes beigebracht: Sie stellt nicht die falschen Bücher weg, sondern die richtigen nach vorn.
 
 **Lena:** Das ist unser Ziel. Bring Dirk nach vorn. Mach ihn zum Hüter des Zettelkastens.
 
@@ -183,7 +183,7 @@
 4. **vorhaben + zu** – *Ich habe nicht vor, alles umzukrempeln.*
 5. **Imperativ: Bring / Mach** – *Bring Dirk nach vorn. Mach ihn zum Hüter.*
 6. **Konjunktiv I** – *Sie sagt, es sei ihr Beitrag.*
-7. **ihr + Dativ: sich anschließen** – *eine Bewegung, der ich mich anschließe.* (3격 관계대명사)
+7. **sich + Dativ anschließen** – *eine Bewegung, der ich mich anschließe.* (3격 관계대명사)
 
 ---
 
@@ -227,11 +227,11 @@
 
 **Jonas:** Das ist wie bei Herrn Pohl und Herrn Falk. Spott ist das Zeichen der Zuneigung.
 
-**Lena:** Dann haben wir bald viele Zuneigungen: Mama spottet über dich, Papa schweigt über dich, und Dirk imitiert dich. Du bist ein Glückspilz.
+**Lena:** Dann bekommen wir bald ganz viel Zuneigung: Mama spottet über dich, Papa schweigt über dich, und Dirk imitiert dich. Du bist ein Glückspilz.
 
 **Jonas:** Ich bin ein Glückspilz mit einem Fleck an der Decke. Aber heute Abend hat der Fleck eine Mütze.
 
-**Lena:** Du hast ihm eine aufgesetzt? Mit der Fuchs-Bärenmütze? Schick mir ein Foto!
+**Lena:** Du hast ihm eine aufgesetzt? Eine Fuchs-Bärenmütze? Schick mir ein Foto!
 
 **Jonas:** Hier. Es ist noch ein Entwurf. Ich habe sie aus einer Socke gebastelt. Sie sitzt schief.
 
@@ -272,7 +272,7 @@
 
 1. **Konjunktiv II – 가정** – *„Das wäre das erste Mal in dieser Woche.“*
 2. **Relativsatz: was** – *nichts, was ein Mensch geschrieben hat.*
-3. **Konjunktiv I** – *Er sagt, sein Vater habe jede Quittung aufgehoben.*
+3. **Konjunktiv I** – *Er sagt, sein Vater habe jede Quittung … aufgehoben.*
 4. **daran, dass** – *Man erkennt es daran, dass er dich verspottet.* 
 5. **über + Akk.: spotten** – *Mama spottet über dich.*
 6. **Dativ: mit Socken** – *ein Künstler mit Socken.*
@@ -300,11 +300,11 @@
 
 **Lena:** Du hast richtig gehandelt. Und Dirk?
 
-**Jonas:** Dirk hat den Zettelkasten in die Lobby gestellt. Er hat ihn selbst mit Kölsch beschriftet: „Schriev et op.“ Das heißt: „Schreib es auf.“
+**Jonas:** Dirk hat den Zettelkasten in die Lobby gestellt. Er hat ihn selbst auf Kölsch beschriftet: „Schriev et op.“ Das heißt: „Schreib es auf.“
 
 **Lena:** „Schriev et op.“ Das ist so schön. Ein kölscher Fuchs. Ich zeichne ihn dir, mit Fliege.
 
-**Jonas:** Fünfzig Zettel am ersten Tag. Das sind mehr, als wir erwartet haben. Der Pförtner hat mir den Daumen hochgehalten. Er sagt: „Das ist besser als jede Kantine.“
+**Jonas:** Fünfzig Zettel am ersten Tag. Das sind mehr, als wir erwartet haben. Der Pförtner hat den Daumen gehoben. Er sagt: „Das ist besser als jede Kantine.“
 
 **Lena:** Fünfzig! Und du bist erst eine Woche da. Das ist die Methode von Köln: Man kommt an und wird sofort eingeladen.
 
@@ -330,7 +330,7 @@
 
 **Jonas:** Gute Nacht, Lena. In drei Wochen ist Karneval. Bis dahin: Wie viele Füchse brauchst du?
 
-**Lena:** Zwölf. Und einen Bären. Gute Nacht, Jonas. Danke, dass du zuhörst, auch wenn du am Telefon nur den Schnee hörst.
+**Lena:** Zwölf. Und einen Bären. Gute Nacht, Jonas. Danke, dass du zuhörst, auch wenn du am Telefon nur ein Rauschen hörst.
 
 ### 📚 Szene 4 해설
 
@@ -338,7 +338,7 @@
 
 | 독일어 | 뜻 | 비고 |
 |---|---|---|
-| beschriften | 글씨를 쓰다 | *beschriftet* |
+| beschriften | 글씨를 써서 표시하다 | *beschriftet* |
 | der Pförtner | 경비 | 7화 복습 |
 | handeln | 행동하다 | *richtig gehandelt* |
 | genau genommen | 엄밀히 말하면 | |
@@ -359,12 +359,12 @@
 
 **문법 포인트**
 
-1. **Konjunktiv I – 인용** – *Sie sagt, …* (직접 인용 포함)
+1. **직접화법 인용** – *Sie sagt: „Wenn eine Redaktionsleiterin sich nicht traut …“*
 2. **Relativsatz: ein Zettel, den sie nie abgeschickt hat** – 4격.
-3. **Futur-Konjunktiv II: würde** – *Ich wusste nicht, dass er wahr werden würde.*
+3. **würde + Infinitiv (과거에서 본 미래)** – *Ich wusste noch nicht, dass er wahr werden würde.*
 4. **Passiv: wird eingeladen** – *Man wird eingeladen.*
-5. **Genitiv-Relativsatz** – *der erste Fleck, der ein Zitat trägt.*
-6. **nicht … sondern** – *nicht Zahlen, sondern Stimmen.*
+5. **Genitiv + Relativsatz** – *der erste Fleck der Weltgeschichte, der ein Zitat trägt.*
+6. **zu + Dativ (때)** – *zu meinem Geburtstag.*
 7. **an + Akk.: an die Wand schreiben** – *an die Wand* (이동) / *an der Wand* (위치).
 
 ---

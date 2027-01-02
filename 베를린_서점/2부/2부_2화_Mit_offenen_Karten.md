@@ -66,7 +66,7 @@
 | 독일어 | 뜻 | 비고 |
 |---|---|---|
 | das Geständnis, -se | 고백 | *ein Geständnis machen* |
-| schnarchen | 코를 골다 | 7화 복습 |
+ schnarchen | 코를 골다 | 1부 7화 복습 |
 | der Stein | 돌 | *schlafen wie ein Stein* |
 | der Abstand | 간격 | |
 | tuten | 뱃고동을 울리다 | |
@@ -84,18 +84,18 @@
 - **Schlafen wie ein Stein** – “세상 모르고 자다.”
 - **Ich sterbe vor Hunger.** – “배고파 죽겠어요.” 과장 표현.
 - **Es ist eine Sache, … und eine andere, …** – “~하는 것과 ~하는 것은 별개예요.”
-- **Das ist ein großes Wort.** – “거창한 말이죠.” (10화 *Dichter ist ein großes Wort* 참고)
+- **Das ist ein großes Wort.** – “거창한 말이죠.” (1부 10화 *Dichter ist ein großes Wort* 참고)
 - **Wofür lebst du unsicher?** – “무엇을 위해 불안하게 사나요?” 
 - **Noch nichts Offizielles.** – “아직 공식적인 건 아니에요.”
 
 **문법 포인트**
 
-1. **Konjunktiv II – 비현실** – *„Ich habe gedacht, ein unbefristeter Vertrag wäre mein Traum.“* 과거의 생각(*dachte*) + Konjunktiv II (*wäre*).
+1. **Konjunktiv II – 비현실** – *„Ich habe immer gedacht, ein unbefristeter Vertrag wäre mein Traum.“* 과거의 생각(*habe gedacht*) + Konjunktiv II (*wäre*).
 2. **ob 간접의문** – *Ich frage mich, ob ich nur Sicherheit wollte.*
 3. **wie + 명사: schlafen wie ein Stein** – 비교 관용구.
 4. **wofür / wovon / womit** – *wo(r)- + 전치사* 의문부사.
 5. **was-Relativsatz** – *etwas gesagt, was ich nicht sagen wollte.*
-6. **Dativ-Objekt vor Akkusativ** – *es dem Mann zu sagen.* 대명사 *es*가 앞.
+6. **Akkusativpronomen vor Dativ-Nomen** – *es dem Mann zu sagen.* 대명사 *es*가 앞.
 7. **Wortstellung bei Zeitangabe** – *Um zehn.* 시각만 말하는 압축 답변.
 
 ---
@@ -122,7 +122,7 @@
 
 **Jonas:** Er sagt, die Bahn sei die einzige Institution in Deutschland, die ihn noch überrasche. Das sagt er seit zwanzig Jahren.
 
-**Lena:** Jetzt fragt er dich: Wie hast du dir das Wochenende vorgestellt? Er wartet auf eine Antwort.
+**Lena:** Jetzt fragt er dich, wie du dir das Wochenende vorgestellt hast. Er wartet auf eine Antwort.
 
 **Jonas:** Ich sage: „Ich möchte Köln kennenlernen, und ich möchte, dass Lena es auch kennenlernt.“ Er sagt: „Gut so. Das ist die richtige Reihenfolge: erst die Stadt, dann der Vertrag.“
 
@@ -183,13 +183,13 @@
 
 **문법 포인트**
 
-1. **Konjunktiv I (인용)** – *„die Bahn sei die einzige Institution, die ihn noch überrasche“* (*sei, überrasche*). 6~12화 반복.
+1. **Konjunktiv I (인용)** – *„die Bahn sei die einzige Institution in Deutschland, die ihn noch überrasche“* (*sei, überrasche*). 1부에서도 여러 번 나왔다.
 2. **Konjunktiv II – 가정 질문** – *„Was würden Sie an Herrn Brandts Stelle tun?“* / *„wenn Sie allein entscheiden müssten“*.
 3. **dass-Satz mit Wunsch** – *Ich möchte, dass Lena es auch kennenlernt.*
 4. **Relativsatz: Satz, den …** – *der erste vernünftige Satz, den ich gehört habe.*
 5. **Reflexiv-Dativ: sich etwas aufschreiben** – *Er schreibt sich den Satz auf.*
 6. **Imperativ Sie-Form** – *Kommen Sie!*
-7. **zum ersten Mal** – *das erste Mal, dass …* 
+7. **das erste Mal, dass …** – “~한 것은 처음”
 
 ---
 
@@ -223,11 +223,11 @@
 
 **Lena:** Das Doppelte! Dann könntest du in Köln eine Wohnung mit Balkon, Fahrstuhl und einem Zimmer nur für Bücher haben.
 
-**Jonas:** Eine Wohnung kostet hier halb so viel wie in Berlin. Das ist ein Argument.
+**Jonas:** Bei dem Gehalt wäre die Miete nur noch halb so schlimm. Das ist ein Argument.
 
-**Lena:** Ein gutes Argument. Das darf man nicht wegschieben. Ich will fair sein: Dort ist die Sicherheit, dort ist das Geld, dort ist ein Kamin im Studio.
+**Lena:** Ein gutes Argument. Das darf man nicht wegschieben. Ich will fair sein: Hier ist die Sicherheit, hier ist das Geld, hier ist ein Kamin im Studio.
 
-**Jonas:** Dort ist aber nicht Frau Kowalski, nicht Herr Wegener, nicht der Landwehrkanal und nicht das Pfandring-Problem.
+**Jonas:** Hier ist aber nicht Frau Kowalski, nicht Herr Wegener, nicht der Landwehrkanal und nicht das Pfandring-Problem.
 
 **Lena:** Das Pfandring-Problem! Das ist ein sehr starkes Argument gegen Köln.
 
@@ -278,10 +278,10 @@
 **문법 포인트**
 
 1. **Konjunktiv II – 가정** – *„Hier gäbe es Konferenzen und Quoten.“* (*es gäbe* = es gibt의 접속법)
-2. **Konjunktiv II – 가능성** – *„Dann könntest du eine Wohnung haben.“*
-3. **halb so teuer wie** – *halb so viel wie in Berlin.*
+2. **Konjunktiv II – 가능성** – *„Dann könntest du in Köln eine Wohnung mit Balkon … haben.“*
+3. **nur noch halb so schlimm** – *die Miete wäre nur noch halb so schlimm* (부담이 훨씬 덜하다).
 4. **Relativsatz mit in + Dativ** – *in einer Stadt, in der ich niemanden kenne.*
-5. **Verb + Dativ: brauchen + Akk.** – *Er braucht Würstchen.* (4격)
+5. **brauchen + Akkusativ** – *Er braucht Würstchen.* (4격)
 6. **dürften (Konj. II)** – 정중한 허용.
 7. **ob-Satz** – *ob ich in Köln leben könnte.*
 
@@ -299,7 +299,7 @@
 
 **Lena:** Das ist auch Berlin. Langsam, mit Verspätung, aber es kommt an.
 
-**Jonas:** Du verteidigst Berlin immer. Aber heute früh hast du gesagt: „Köln ist irgendwie freundlich.“
+**Jonas:** Du verteidigst Berlin immer. Aber gestern hast du gesagt, Köln sei irgendwie freundlich.
 
 **Lena:** Das stimmt. Köln ist freundlich, Berlin ist ehrlich. Ich weiß nicht, was ich lieber mag.
 
@@ -337,7 +337,7 @@
 
 **Jonas:** Ein zweites Exemplar! Was für ein Zufall. Hat sie hineingeschaut?
 
-**Lena:** Ja. Und zwischen den Seiten steckt wieder ein Zettel. Mit nur vier Wörtern: „Das beste Heu Berlins.“
+**Lena:** Ja. Und zwischen den Seiten steckt wieder ein Zettel. Sie hat nur vier Wörter gelesen: „Das beste Heu Berlins.“
 
 ### 📚 Szene 4 해설
 
@@ -349,7 +349,7 @@
 | der Hafen, Häfen | 항구 | |
 | umbauen | 개조하다 | |
 | faszinierend | 매혹적인 | |
-| der Schleppkahn | 예인선 바지 | |
+ der Schleppkahn | (예인되는) 화물 바지선 | |
 | die Strömung | 물살, 흐름 | |
 | verteidigen | 옹호하다, 방어하다 | |
 | üblich | 일반적인 | |
@@ -406,4 +406,4 @@
 - **Sie-/du-Form im Betrieb:** 독일 회사에서는 상사와 *Sie*를 쓰는 경우가 많지만 방송·미디어 업계는 *du* 문화도 흔하다.
 
 **다음 화 예고 (2부 3화)**
-Frau Kowalski가 전화로 읽어 준 쪽지는 “Das beste Heu Berlins.” 단 한 줄뿐이었다. 같은 날 오후, Herr Falk와의 대화는 예상치 못한 방향으로 흘러가고, Lena는 월요일 아침 첫 열차로 베를린에 돌아갈 결심을 한다.
+Frau Kowalski가 전화로 읽어 준 것은 “Das beste Heu Berlins.” 단 네 단어뿐이었다. 같은 날 오후, Herr Falk와의 대화는 예상치 못한 방향으로 흘러가고, Lena는 그날 저녁 열차로 베를린에 돌아갈 결심을 한다.

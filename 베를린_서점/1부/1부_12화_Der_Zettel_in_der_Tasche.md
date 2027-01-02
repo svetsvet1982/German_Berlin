@@ -15,7 +15,7 @@
 
 **Lena:** Wie eine Detektivin. Und er hat den guten Anzug angezogen, den er zuletzt bei seiner Pensionierung getragen hat.
 
-**Jonas:** Wir sind alle in Hochzeitsanzügen. Nur dass niemand heiratet.
+**Jonas:** Wir sind alle angezogen wie zu einer Hochzeit. Nur dass niemand heiratet.
 
 **Lena:** Noch nicht. Haha, ein Scherz. Schau, die Tür ist offen, und dort steht Clara in einem blauen Kleid. Sie hat uns gesehen.
 
@@ -27,7 +27,7 @@
 
 **Lena:** Sie nimmt meine beiden Hände. Sie sagt: „Willkommen. Sie haben meiner Tochter ihre Jugend zurückgebracht.“ Ich bekomme Gänsehaut.
 
-**Jonas:** Und mir gibt sie einen Schnaps. Sie sagt, ein Radiomann braucht Stimme und Mut. Aber bitte erst nach der Rede.
+**Jonas:** Und mir verspricht sie einen Schnaps. Sie sagt, ein Radiomann braucht Stimme und Mut. Aber bitte erst nach der Rede.
 
 **Lena:** Sie hat gesagt: nach der Rede. Du musst also warten.
 
@@ -39,13 +39,13 @@
 
 **Lena:** Nicht den Bierdeckel-Teil. Der ist der Beste.
 
-**Jonas:** Dann kürze ich den Anfang. „Verehrte Gäste“ ist sowieso zu formell.
+**Jonas:** Dann kürze ich eben den Schluss. Der ist sowieso zu lang.
 
 **Lena:** Siehst du, wie schnell du lernst. Komm, wir gehen rein. Ich sehe schon den Tisch mit dem Kuchen.
 
 **Jonas:** Mohnkuchen?
 
-**Lena:** Natürlich Mohnkuchen. Clara hat ihn extra aus dem „Letzten Satz“ bestellt.
+**Lena:** Natürlich Mohnkuchen. Clara hat ihn extra beim „Letzten Satz“ bestellt.
 
 **Jonas:** Sie hat alles geplant. Das gibt es nicht.
 
@@ -91,7 +91,7 @@
 1. **Konjunktiv I (인용)** – *„Clara habe ihn eingeladen“*, *„es sei besser, wenn sie sie bekomme“* (*bekomme* = Konjunktiv I).
 2. **Perfekt mit seit/zuletzt** – *„den er zuletzt bei seiner Pensionierung getragen hat“*.
 3. **Zeitangabe: dreimal** – *Ich habe sie dreimal kontrolliert.*
-4. **Relativsatz mit Dativ** – *die Dame, der …* (3격 여성 관계대명사)
+4. **Nur dass …** – *Nur dass niemand heiratet.* “다만 아무도 결혼하지 않을 뿐.”
 5. **Modalverb sollen (Auftrag)** – *Er sagt, wir sollen die Fahrkarte überreichen.*
 6. **dann + 현재** – *Dann überreichen wir beides zusammen.*
 7. **Adjektiv wie Habicht** – *ein Blick wie ein Habicht.*
@@ -110,7 +110,7 @@
 
 **Jonas:** Ich schaue dich an. Alles andere ist Radio.
 
-**Lena:** Gut. Clara klingelt mit dem Löffel an ihr Glas. Es wird still. Herr Wegener steht in der Ecke und lächelt. Jetzt.
+**Lena:** Gut. Clara klopft mit dem Löffel an ihr Glas. Es wird still. Herr Wegener steht in der Ecke und lächelt. Jetzt.
 
 **Jonas:** Liebe Frau Winter, herzlichen Glückwunsch zum Siebzigsten! Wir kennen Sie nicht, aber wir kennen Ihre Tochter und Ihren Schwiegersohn. Aus einem Zettel. Dieser Zettel hat sechzehn Jahre in einem Buch geschlafen, wie Dornröschen. Und wir haben ihn geweckt, nicht mit einem Kuss, sondern mit einem Bierdeckel.
 
@@ -118,7 +118,7 @@
 
 **Jonas:** Aber ein Zettel kommt nie allein. Hinter ihm stehen zwei Menschen, die sich vor sechzehn Jahren nicht trauten, etwas zu sagen, und es dann doch taten. Das ist alles, was man über die Liebe wissen muss: Es geht nicht darum, nie Angst zu haben. Es geht darum, den Zettel trotzdem abzuschicken. Auf Frau Winter, auf Clara und Thomas und auf alle, die noch einen Zettel in der Tasche haben: Zum Wohl!
 
-**Lena:** Zum Wohl! Hörst du das? Alle rufen es. Frau Winter weint. Und Herr Wegener auch. Und ich auch. Ich habe die Taschentücher vergessen.
+**Lena:** Zum Wohl! Hörst du das? Alle rufen es. Frau Winter weint. Und Herr Wegener auch. Und ich auch. Und meine Taschentücher liegen in meiner Tasche im Flur.
 
 **Jonas:** Ich habe zwei in der Brusttasche. Nimm.
 
@@ -140,7 +140,7 @@
 
 **Lena:** Herr Wegener kommt. Er sagt: „Die Fahrkarte, mit der meine Großmutter kam. Für den Zettel, den Sie verloren und wiedergefunden haben.“
 
-**Jonas:** Clara umarmt ihn. Zwei Menschen, die sich noch nie gesehen haben, und beide weinen. Frau Winter reicht allen Taschentücher, bevor ich meine anbieten kann.
+**Jonas:** Clara umarmt ihn. Zwei Menschen, die sich vor heute Abend nie gesehen haben, und beide weinen. Frau Winter reicht allen Taschentücher, bevor ich meine anbieten kann.
 
 **Lena:** Das ist ein Moment, den ich nie vergesse. Das ist die Szene, die ich zeichnen werde.
 
@@ -157,7 +157,7 @@
 | 독일어 | 뜻 | 비고 |
 |---|---|---|
 | die Standuhr | 괘종시계 | |
-| klingeln an (+Akk.) | (유리잔 등을) 두드려 소리 내다 | *mit dem Löffel an das Glas* |
+| klopfen an (+Akk.) | (유리잔 등을) 두드리다 | *mit dem Löffel an das Glas* |
 | Dornröschen | 잠자는 숲속의 공주 | |
 | der Schwiegersohn | 사위 | |
 | wecken | 깨우다 | |
@@ -176,7 +176,7 @@
 - **Zum Wohl!** – “건배!”
 - **Kräftiger denn je.** – “그 어느 때보다 힘차게.”
 - **Das ist ein Moment, den ich nie vergesse.** – “절대 잊지 못할 순간이에요.”
-- **Ohne Taschentücher, sonst wird es kitschig.** – “손수건을 빼요, 안 그러면 신파가 돼요.”
+- **Sonst wird das Bild kitschig.** – “안 그러면 그림이 신파가 돼요.”
 - **für immer** – “영원히.”
 
 **문법 포인트**
@@ -185,7 +185,7 @@
 2. **Präteritum von trauen** – *„die sich nicht trauten“* (이야기체).
 3. **Relativsatz mit Akk.-Pronomen** – *ein Moment, den ich nie vergesse.*
 4. **kräftiger denn je** – 비교급 + denn je.
-5. **ohne … zu / sonst** – *Ohne Taschentücher, sonst …*
+5. **ohne + 4격 / sonst** – *Zeichne sie ohne Taschentücher. Sonst wird das Bild kitschig.*
 6. **sich + Körperteil (Dativ)** – *Clara hält sich die Hand vor den Mund.*
 7. **Perfekt von wiederfinden** – *verloren und wiedergefunden.*
 
@@ -201,7 +201,7 @@
 
 **Jonas:** Und jetzt wir: Darf ich bitten, Frau Vogt?
 
-**Lena:** Sie dürfen, Herr Brandt. Aber erinnern Sie sich: links, rechts … Ich habe seit zehn Jahren nicht getanzt.
+**Lena:** Sie dürfen, Herr Brandt. Aber Vorsicht: Vor heute Morgen hatte ich zehn Jahre lang nicht getanzt.
 
 **Jonas:** Eins, zwei, drei. Eins, zwei, drei. Ich zähle, wie bei meinem Radiotrick.
 
@@ -252,7 +252,7 @@
 | der Walzer | 왈츠 | *Donauwalzer* = 도나우 왈츠 |
 | führen | 이끌다 | 춤에서 리드하는 사람 |
 | im Blut haben | 몸에 배어 있다 | |
-| sich erinnern an | ~을 기억하다 | |
+| die Vorsicht | 조심 | *Vorsicht!* = 조심해요 |
 | treten (trat, getreten) | 밟다 | *auf den Fuß treten* |
 | sich konzentrieren auf | ~에 집중하다 | |
 | die Ausrede, -n | 변명 | |
@@ -268,7 +268,7 @@
 - **Sie hat die Regeln im Blut.** – “규칙이 몸에 배어 있어요.”
 - **Wir sind uns einig.** – “의견이 같아요.”
 - **Das ist das Richtige für uns.** – “우리에게 맞는 선택이에요.”
-- **Das ist kein Argument. Es ist ein Gefühl.** – “논거가 아니라 감정이에요.”
+- **Es ist kein Argument. Es ist ein Gefühl.** – “논거가 아니라 감정이에요.”
 - **Tanzen wir weiter?** – “계속 출까요?”
 - **Du übertreibst.** – “과장하네요.”
 - **Das ist ein Versprechen im Konjunktiv.** – “접속법으로 된 약속이네요.” 문법 유머.
@@ -279,7 +279,7 @@
 2. **meinetwegen / deinetwegen** – *wegen* + 대명사 어간: *meinetwegen, deinetwegen, seinetwegen.*
 3. **Relativsatz mit Superlativ** – *das beste Argument, das ich je gehört habe.*
 4. **auf + Akk.: treten** – *auf den Fuß treten.*
-5. **Dativ-Reflexiv** – *Du bist mir auf den Fuß getreten.* (3격 mir = 피해자)
+5. **신체를 나타내는 3격** – *Du bist mir auf den Fuß getreten.* (3격 *mir* = 발의 주인)
 6. **ob-Satz** – *ob es das Richtige für uns beide ist.*
 7. **Wir-Form 제안** – *Tanzen wir weiter?*
 
@@ -309,7 +309,7 @@
 
 **Jonas:** Für den Fall, dass man etwas nicht laut sagen kann.
 
-**Lena:** Dann schreiben wir es auf. Jeder einen Zettel. Und wir stecken sie in das Buch.
+**Lena:** Dann schreiben wir es auf. Aber nicht auf Bierdeckel, die passen nicht ins Buch. Jeder einen Zettel. Und wir stecken sie in das Buch.
 
 **Jonas:** Und wir lesen sie erst, wenn wir im Zug nach Köln sitzen.
 
@@ -392,7 +392,7 @@
 9. Ich hätte öfter kommen sollen. (더 자주 왔어야 했는데)
 10. Für den Fall, dass … (~할 경우를 대비해서)
 11. Dreh dich um, du darfst nicht gucken. (돌아서, 보면 안 돼)
-12. Darf ich dich küssen? (키스해도 될까요?)
+12. Ich möchte dich küssen. Darf ich? (키스하고 싶어요. 그래도 될까요?)
 
 **문화 노트**
 
@@ -405,7 +405,7 @@
 
 # 🎓 1부 전체 마무리
 
-## 1부 20대 핵심 표현 (12화 분량에서 선별)
+## 1부 핵심 표현 15선 (12화 분량에서 선별)
 
 | 화 | 표현 | 한국어 |
 |---|---|---|

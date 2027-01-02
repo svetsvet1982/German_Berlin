@@ -3,7 +3,7 @@
 **배경:** 5월 3일(월), 리스본 — 포르텔라 공항, 택시, 알파마 지구의 계단 골목, 두 개의 방이 있는 집, 미라도루(전망대), 저녁의 테라스
 **인물:** **Lena Vogt** · **Jonas Brandt** (Clara, Thomas, 택시 기사, 이웃 Dona Amélia, 카페 주인, Frau Almeida, Dirk, Hajü는 대사 없이 등장하며, 그들의 말은 두 사람이 전달한다)
 **난이도:** A2 ~ B2 (일부 C1)
-**이전 줄거리:** 3부 마지막에 두 사람은 BER에서 리스본행 TP 571 편에 올랐다. Jonas는 «Nachtschicht Berlin»을 4주간 리스본에서 송출하기로 했고, Lena는 «Sol & Mar»에서 4주간 일한다. 두 사람의 방 사이 문은 열려 있다. Hajü의 달리아 «Schwarze Königin»도 함께 왔다.
+**이전 줄거리:** 3부 마지막에 두 사람은 BER에서 리스본행 TP 571 편에 올랐다. Jonas는 «Nachtschicht Berlin»을 6주간 리스본에서 송출하기로 했고, Lena는 «Sol & Mar»에서 6주간 일한다. 두 사람의 방 사이 문은 열려 있다. Hajü의 달리아 «Schwarze Königin»도 함께 왔다.
 
 ---
 
@@ -11,25 +11,25 @@
 
 **Lena:** Montag, dritter Mai, zehn Uhr sechsunddreißig Ortszeit. Das Flugzeug setzt auf, und die ganze Kabine klatscht. Ich habe noch nie erlebt, dass Deutsche und Portugiesen gleichzeitig klatschen. Du lachst und hältst meine Hand, so fest, dass mein Daumen jetzt endgültig taub ist.
 
-**Jonas:** Ich habe dir die Hand nicht aus Angst gehalten, ich schwöre es nicht, ich verspreche es. Es war einfach Aufregung. Sieh nur aus dem Fenster: Das Licht ist ganz anders hier. Es ist weicher und goldener, als hätte jemand Honig über die Landebahn gegossen.
+**Jonas:** Ich habe deine Hand nicht aus Angst gehalten, ich schwöre es. Es war einfach Aufregung. Sieh nur aus dem Fenster: Das Licht ist ganz anders hier. Es ist weicher und goldener, als hätte jemand Honig über die Landebahn gegossen.
 
 **Lena:** Und es ist eine Stunde früher als in Berlin, nach der Uhr, die wir heute früh gesehen haben. Ich habe also eine Stunde geschenkt bekommen. Was machen wir mit ihr? Ich schlage vor, wir verbringen sie mit einem Kaffee und einem Pastel de Nata.
 
-**Jonas:** Das ist eine ausgezeichnete Verwendung. Moment, warte, ich hole die Dahlie aus dem Gepäckfach. Hajü hat mir ein Dutzend Anweisungen gegeben, wie ich sie trage: aufrecht, im Schatten, nicht gedrückt. Ich fühle mich wie ein Mann, der ein Neugeborenes im Arm hält.
+**Jonas:** Das ist eine ausgezeichnete Verwendung. Moment, warte, ich hole die Dahlie aus dem Gepäckfach. Hajü hat mir ein Dutzend Anweisungen gegeben, wie ich sie tragen soll: aufrecht, im Schatten, nicht gedrückt. Ich fühle mich wie ein Mann, der ein Neugeborenes im Arm hält.
 
 **Lena:** Du siehst auch so aus. Die Frau neben uns lächelt dich an, als wärst du ein Vater. Ich glaube, sie hält die Dahlie für dein Kind. Wir gehen durch den Gang, und alle Passagiere machen uns Platz. Das ist die höflichste Behandlung, die ich je in einem Flugzeug erlebt habe.
 
-**Jonas:** Das liegt am Blumentopf. Mit einer Pflanze im Arm bekommt man in jedem Land der Welt Vorrang. Bei der Passkontrolle hat der Beamte nur gefragt: „Flor?“ Und ich habe gesagt: „Dália.“ Er hat gelächelt und uns durchgewunken.
+**Jonas:** Das liegt am Blumentopf. Mit einer Pflanze im Arm bekommt man in jedem Land der Welt Vorrang. Am Ausgang hat ein Zollbeamter nur gefragt: „Flor?“ Und ich habe gesagt: „Dália.“ Er hat gelächelt und uns durchgewunken.
 
 **Lena:** Du sprichst schon Portugiesisch! Ich bin beeindruckt. Und ich habe nur „Obrigada“ gesagt, mit meinem schönsten Lächeln. Aber sieh: Hinter der Glastür steht jemand mit einem Pappschild. Darauf steht in riesigen Buchstaben „LENA & JONAS – BERLIM“.
 
 **Jonas:** Clara und Thomas! Sie haben das Schild selbst gemalt, mit einem Fuchs und einem Tintenfisch. Ich glaube, der Tintenfisch soll ein U-Bahn-Zug sein. Clara läuft auf uns zu und breitet die Arme aus, obwohl sie dabei fast das Schild fallen lässt.
 
-**Lena:** Clara! Ich lasse den Rucksack fallen und renne ihr in die Arme. Sie riecht nach Sonnencreme, Zitrone und Kaffee. Sie sagt in meinem Ohr: „Bem-vinda, bem-vinda, bem-vinda!“ Das bedeutet „Willkommen“, hat sie mir schon im Januar beigebracht.
+**Lena:** Clara! Ich lasse den Rucksack fallen und renne ihr in die Arme. Sie riecht nach Sonnencreme, Zitrone und Kaffee. Sie sagt mir ins Ohr: „Bem-vinda, bem-vinda, bem-vinda!“ Das Wort bedeutet „Willkommen“, das hat sie mir schon im Januar beigebracht.
 
 **Jonas:** Thomas schüttelt mir die Hand und klopft mir auf den Rücken, so kräftig, dass ich fast die Dahlie fallen lasse. Er sagt: „Na, Radiomann, bist du bereit für die Sonne?“ Ich sage: „Ich bin bereit für alles, solange ich dabei Schatten habe.“ Er lacht und nimmt meinen Koffer.
 
-**Lena:** Ich sehe Sardinha im Tragekorb, die Katze von gestern. Sie schaut mich an, als sei sie beleidigt, dass wir sie in Berlin allein gelassen haben. Clara sagt, sie sei am Wochenende mit Thomas zurückgeflogen, weil sie das Heimweh nicht mehr aushielt.
+**Lena:** Ich sehe Sardinha im Tragekorb, die Katze von gestern. Sie schaut mich an, als sei sie beleidigt, dass wir nicht im selben Flieger saßen. Clara sagt, sie seien gestern spät am Abend zurückgeflogen, weil die Katze das Heimweh nicht mehr aushielt.
 
 **Jonas:** Eine Katze mit Heimweh! Dann gilt Regel sieben auch für Tiere: Wer zuerst Heimweh hat, ruft an. Sardinha hat uns mit Miauen angerufen, ohne Telefon. Ich glaube, sie hat uns schon verziehen. Sie reibt den Kopf an meiner Hand.
 
@@ -41,7 +41,7 @@
 
 **Jonas:** Thomas erklärt, wir führen gerade durch das Viertel Alvalade, und gleich kämen wir zum Fluss. Er sagt, man erkenne Lissabon am Licht und an den Hügeln: sieben Stück, genau wie in Rom, nur mit mehr Hundehaufen. Clara boxt ihn in die Seite.
 
-**Lena:** Und da ist er: der Tejo! Er liegt breit und blau hinter den Dächern, und über ihn spannt sich eine rote Brücke, die wie die Golden Gate Bridge aussieht. Clara sagt: „Das ist die Ponte 25 de Abril. Sie wurde von denselben Leuten gebaut wie die in San Francisco.“
+**Lena:** Und da ist er: der Tejo! Er liegt breit und blau hinter den Dächern, und über ihn spannt sich eine rote Brücke, die wie die Golden Gate Bridge aussieht. Clara sagt: „Das ist die Ponte 25 de Abril. Sie wurde von denselben Leuten gebaut wie die Bay Bridge in San Francisco.“
 
 **Jonas:** Ich muss mich zusammenreißen, um nicht zu weinen. Wir sind angekommen. Ich sage nichts, ich sehe nur aus dem Fenster. Du drehst dich zu mir um und siehst mich an, und ich merke, dass du dasselbe denkst. Wir müssen es nicht sagen.
 
@@ -53,7 +53,7 @@
 
 **Jonas:** Der Wagen biegt in eine Gasse ein, die so eng ist, dass man die Wände fast berühren kann. Thomas fährt Schritt für Schritt, und Clara steigt aus, um uns einzuweisen. Sie hebt die Hand und ruft: „Mais um bocadinho! Pára!“ Wir halten. Thomas sagt: „Willkommen im Viertel Alfama.“
 
-**Lena:** Ich steige aus. Der Boden ist mit kleinen weißen Steinen gepflastert, die wie Mosaike wirken. Es ist die berühmte Calçada, sagt Clara. Und über uns, auf den Dächern, hängen Zitronenbäume. Ein alter Mann schaut aus einem Fenster und winkt, als kennte er uns schon.
+**Lena:** Ich steige aus. Der Boden ist mit kleinen weißen Steinen gepflastert, die wie Mosaike wirken. Es ist die berühmte Calçada, sagt Clara. Und über uns, auf den Dachterrassen, wachsen Zitronenbäume. Ein alter Mann schaut aus einem Fenster und winkt, als kennte er uns schon.
 
 **Jonas:** Ein Mann in einem Unterhemd mit einer Zigarette im Mundwinkel. Er ruft etwas auf Portugiesisch, und Clara antwortet, und beide lachen. Sie übersetzt: „Er sagt, das sind also die Berliner. Er hat von euch gehört. Die ganze Gasse hat von euch gehört.“
 
@@ -92,9 +92,9 @@
 
 1. **Konjunktiv I (indirekte Rede)** – *Er sagt, wir führen durch das Viertel. / Es bedeute die Sehnsucht … / Man erkenne Lissabon am Licht.* (구어에선 Konjunktiv II도 쓴다)
 2. **als wäre / als hätte** – *als hätte jemand Honig über die Landebahn gegossen.*
-3. **als ob + Konjunktiv II (Vergleich)** – *Sie schaut mich an, als sei sie beleidigt.*
+3. **als (ob) + Konjunktiv I/II (Vergleich)** – *Sie schaut mich an, als sei sie beleidigt.*
 4. **solange** – *solange ich dabei Schatten habe.*
-5. **Partizip II als Attribut** – *eingequetscht, gepflastert.*
+5. **Partizip II (상태 표현)** – *eingequetscht, gepflastert.*
 6. **von denselben Leuten gebaut** – 수동 분사 구문: *Sie wurde von denselben Leuten gebaut.*
 7. **nur lange genug** – *Alles passt, wenn man nur lange genug dreht.*
 
@@ -110,7 +110,7 @@
 
 **Lena:** Sie schließt die Tür auf. Zuerst sehe ich nur Licht: ein riesiges Fenster, das die ganze Wand ausfüllt, und dahinter den Fluss. Dann sehe ich die Wände, weiß gekalkt, mit blauen Kacheln bis zur halben Höhe. Azulejos, sagt Clara. Jede ist von Hand bemalt.
 
-**Jonas:** Ich gehe durch den ersten Raum. Ein Tisch, zwei Stühle, ein Regal mit Büchern, eine Küche in einer Ecke, nicht größer als ein Schrank. An der Wand ein Bild von Fadosängerin Amália Rodrigues. Und gegenüber eine Tür, die offen steht und in einen zweiten Raum führt.
+**Jonas:** Ich gehe durch den ersten Raum. Ein Tisch, zwei Stühle, ein Regal mit Büchern, eine Küche in einer Ecke, nicht größer als ein Schrank. An der Wand ein Bild von der Fadosängerin Amália Rodrigues. Und gegenüber eine Tür, die offen steht und in einen zweiten Raum führt.
 
 **Lena:** Der zweite Raum ist das Schlafzimmer. Ein Bett, ein Kleiderschrank, ein kleiner Schreibtisch am Fenster, perfekt zum Zeichnen. Und eine Tür zu einem dritten Raum, den ich zuerst gar nicht bemerke, weil sie so niedrig ist. Dahinter liegt dein Zimmer, mit einem zweiten Bett und einem Mikrofon.
 
@@ -126,9 +126,9 @@
 
 **Lena:** Ein Terrakottatopf, leer, mit Erde gefüllt. Und daneben ein Zettel an einer Wäscheklammer: „Willkommen in Lissabon, Schwarze Königin. Bitte nicht zu tief pflanzen. – Hajü.“ Jonas, das hat Papa geschrieben? Wie ist das möglich? Er war doch in Berlin!
 
-**Jonas:** Er hat den Zettel am Samstag Clara geschickt, per Post, mit der Bitte, ihn auf den Balkon zu legen. Er hat mir erzählt, dass er die ganze Woche an diesem einen Satz gearbeitet hat. Er wollte nicht mehr schreiben. Er wollte genau das sagen, was nötig ist.
+**Jonas:** Er hat Clara den Zettel gestern mitgegeben, mit der Bitte, ihn auf den Balkon zu legen. Er hat mir erzählt, dass er die ganze Woche an diesem einen Satz gearbeitet hat. Er wollte nicht viel schreiben. Er wollte genau das sagen, was nötig ist.
 
-**Lena:** Das ist typisch Papa. Er bringt es fertig, mit sechs Wörtern mehr zu sagen als manche mit sechzig. Ich nehme die Dahlie aus dem Arm und pflanze sie vorsichtig in den neuen Topf. Du reichst mir die Gießkanne, die Hajü uns mitgegeben hat, mit etwas Wasser aus der Küche.
+**Lena:** Das ist typisch Papa. Er bringt es fertig, mit sechs Wörtern mehr zu sagen als manche mit sechzig. Ich nehme dir die Dahlie aus dem Arm und pflanze sie vorsichtig in den neuen Topf. Du reichst mir die Gießkanne, die Hajü uns mitgegeben hat, mit etwas Wasser aus der Küche.
 
 **Jonas:** Ich schaue dir zu, wie du mit den Fingern die Erde festdrückst. Deine Hände sind braun und schmal, mit einem Rest von Tinte an der Seite. Du bist eine Zeichnerin, aber auch eine Gärtnerin. Ich habe das früher nicht gesehen. Es ist die Seite, die du von Hajü hast.
 
@@ -183,13 +183,13 @@
 
 **문법 포인트**
 
-1. **Konjunktiv I (indirekte Rede)** – *Sie sagt, du seist hübscher als auf dem Foto. / Er hat gesagt, er lege das Schloss in eine Schublade.*
+1. **Indirekte Rede** – *Sie sagt, du bist viel hübscher als auf dem Foto.* (구어에선 직설법, 문어체에선 접속법 I: *du seist*)
 2. **fertigbringen + zu-Infinitiv** – *Er bringt es fertig, mit sechs Wörtern mehr zu sagen.*
 3. **Futur I (Annahme)** – *Du wirst nichts sagen?* 놀람·반문.
 4. **bevor** – *bevor wir den Schlüssel haben.*
 5. **Genitiv-Ersatz mit von** – *die Nachbarin von eurer Wohnung.*
 6. **damit** – *damit der Hall verschwindet.* 목적.
-7. **Relativsatz mit Präposition** – *der Raum, hinter dem dein Zimmer liegt.*
+7. **Relativsatz mit Präposition** – *eine Wohnung, in der es nur eine Tür gibt.*
 
 ---
 
@@ -197,7 +197,7 @@
 
 **Lena:** Dreizehn Uhr. Die Sonne steht hoch, und wir sitzen auf einer Terrasse mit Blick über die Dächer. Auf dem Tisch stehen zwei Gläser mit etwas Rotem, das nach Kirschen riecht, und ein Teller mit sechs kleinen goldbraunen Törtchen. Clara sagt: „Das ist Ginjinha. Und das sind die Pastéis de Nata.“
 
-**Jonas:** Ich probiere zuerst den Likör. Er ist süß, dunkel, mit einem Hauch von Zimt und einem Biss von Alkohol. Danach probiere ich das Törtchen. Es ist warm, die Schale knusprig, die Creme cremig, und oben liegt ein Hauch von Zimt und Puderzucker. Mir fehlen die Worte.
+**Jonas:** Ich probiere zuerst den Likör. Er ist süß, dunkel, mit einem Hauch von Zimt und der leichten Schärfe des Alkohols. Danach probiere ich das Törtchen. Es ist warm, die Schale knusprig, die Creme samtig, und oben liegt ein Hauch von Zimt und Puderzucker. Mir fehlen die Worte.
 
 **Lena:** Dir fehlen die Worte? Das ist neu. Ich esse meines in drei Bissen. Dann bestelle ich noch zwei. Clara sagt, in Lissabon esse man pro Tag mindestens drei, und wer weniger esse, werde misstrauisch beäugt. Ich werde mich also sofort integrieren.
 
@@ -209,11 +209,11 @@
 
 **Lena:** Dann mieten wir die Terrasse bis zum Abend. Ich bestelle noch zwei Bicas, und wenn der Kellner nach einer halben Stunde kommt, sage ich nichts. Das ist ein Gesetz des Südens: Wer es eilig hat, hat etwas falsch verstanden.
 
-**Jonas:** Je länger wir hier sitzen, desto mehr Zeit haben wir. Das ist der Trick. Und wir haben Zeit, Lena. Vier Wochen. Das ist viel mehr, als wir je zusammen hatten, außer in der Silvesternacht. Ich möchte sie nutzen, aber ohne Plan.
+**Jonas:** Je länger wir hier sitzen, desto mehr Zeit haben wir. Das ist der Trick. Und wir haben Zeit, Lena. Sechs Wochen. Das ist viel mehr, als wir je am Stück zusammen hatten. Ich möchte sie nutzen, aber ohne Plan.
 
 **Lena:** Ohne Plan? Das hätte ich dir nicht zugetraut. Du bist der Mann mit dem Kalender, mit den Tabellen und den Flugzeiten. Aber ich stimme zu: Die erste Woche ohne Plan. Wir lassen uns treiben, wie die Fähren auf dem Tejo.
 
-**Jonas:** Ich schlage trotzdem ein Minimum vor. Jeden Tag ein Neues: ein neues Wort, ein neues Gericht, ein neuer Ort. Abends schreiben wir es auf einen Zettel und kleben ihn an die Wand zwischen unseren Zimmern, über den Türrahmen. Am Ende der vier Wochen ist die Wand voll.
+**Jonas:** Ich schlage trotzdem ein Minimum vor. Jeden Tag etwas Neues: ein neues Wort, ein neues Gericht, ein neuer Ort. Abends schreiben wir es auf einen Zettel und kleben ihn an die Wand zwischen unseren Zimmern, über den Türrahmen. Am Ende der sechs Wochen ist die Wand voll.
 
 **Lena:** Das ist eine schöne Idee: Eine Lissabon-Zettelwand. Und wir fangen heute an. Neues Wort: „saudade“. Neues Gericht: Pastel de Nata. Neuer Ort: Alfama, dritter Stock. Das ist ein guter Anfang. Ich schreibe die erste Zeile gleich auf die Serviette.
 
@@ -235,7 +235,7 @@
 
 **Jonas:** Du sitzt neben mir, auf dem Boden, mit einem Glas Wein, und hältst die Zettel. Ich lese dann, was du mir reichst. Es soll so sein wie im Funkhaus, nur mit Himmel. Und wenn du etwas sagen möchtest, darfst du es tun, wenn die rote Lampe leuchtet.
 
-**Lena:** Ich? Im Radio? Das wäre das erste Mal. Ich habe nicht einmal den Mut, in einer Straßenbahn laut zu sprechen. Aber ich werde darüber nachdenken. Vielleicht lese ich einen Zettel vor. Einen kleinen, nur drei Sätze. Ein Zettel, den ich selbst geschrieben habe.
+**Lena:** Ich? Im Radio? Das wäre das erste Mal. Ich habe nicht einmal den Mut, in einer Straßenbahn laut zu sprechen. Aber ich werde darüber nachdenken. Vielleicht lese ich einen Zettel vor. Einen kleinen, nur drei Sätze. Einen Zettel, den ich selbst geschrieben habe.
 
 **Jonas:** Das wäre das schönste Geschenk. Ich würde dich ankündigen als „eine Stimme aus Berlin, die nach Lissabon gekommen ist“. Und niemand würde wissen, dass du die Zeichnerin des Fuchses bist, außer den Hörern, die Selin vorher informiert.
 
@@ -270,7 +270,7 @@
 - **Mir fehlen die Worte.** – “할 말을 잃었어요.”
 - **Ohne schlechtes Gewissen.** – “죄책감 없이.”
 - **Je länger wir hier sitzen, desto mehr Zeit haben wir.** – “오래 앉아 있을수록 시간이 늘어난다.”
-- **Jeden Tag ein Neues: ein Wort, ein Gericht, ein Ort.** – 리스본 쪽지 벽 규칙.
+- **Jeden Tag etwas Neues: ein Wort, ein Gericht, ein Ort.** – 리스본 쪽지 벽 규칙.
 - **Wie bei einer Puppe, der man die Fäden durchschneidet.** – “줄 끊긴 인형처럼.”
 - **Dezasseis euros. – Obrigado. – De nada.** – “16유로. – 고맙습니다. – 천만에요.”
 
@@ -280,9 +280,9 @@
 2. **Konjunktiv I (indirekte Rede, Verallgemeinerung)** – *In Lissabon esse man pro Tag drei, wer weniger esse, werde beäugt.*
 3. **Konjunktiv II (Irrealis)** – *Er würde kündigen, wenn er das sähe.* *sähe* = Konj. II von *sehen*.
 4. **hätte … zugetraut** – *Das hätte ich dir nicht zugetraut.*
-5. **Relativsatz mit dem Partizip** – *eine Stimme, die nach Lissabon gekommen ist.*
-6. **Nominalisierung** – *das Genießen ohne Eile, die Kunst des Wartens.*
-7. **als Apposition** – *eine Stimme aus Berlin.*
+5. **Relativsatz im Perfekt** – *eine Stimme, die nach Lissabon gekommen ist.*
+6. **Nominalisierung** – *das Genießen ohne Eile.*
+7. **ankündigen als + Akkusativ** – *Ich würde dich ankündigen als „eine Stimme aus Berlin“.*
 
 ---
 
@@ -304,7 +304,7 @@
 
 **Lena:** Ich höre es mit, vom Balkon aus, über den Lautsprecher, der neben mir steht. Das Wasser plätschert, und du erzählst: „Es fühlt sich an wie eine Hand, die dich begrüßt. Kühl, weich, und sie zieht ein bisschen an dir, als wolle sie dich mitnehmen.“ Ich wische mir die Augen.
 
-**Jonas:** Ich fahre fort: „Es riecht nach Salz und nach Schiffen. Und nach etwas, das ich nicht benennen kann. Vielleicht ist es die Ferne. Ich schicke Ihnen ein Glas Wasser aus dem Tejo, wenn die Post es erlaubt.“ Dirk sagt in meinen Kopfhörer: „Das ist großes Kino, Chef.“
+**Jonas:** Ich fahre fort: „Es riecht nach Salz und nach Schiffen. Und nach etwas, das ich nicht benennen kann. Vielleicht ist es die Ferne. Ich schicke Ihnen ein Glas Wasser aus dem Tejo, wenn die Post es erlaubt.“ Dirk sagt mir über den Kopfhörer: „Das ist großes Kino, Chef.“
 
 **Lena:** Dann klingelt es: Selin meldet sich per Messenger, dass der Livestream die Zehntausend überschritten hat. In Berlin ist es Mitternacht, aber die Menschen sind wach. Sie hören einem Mann zu, der mit den Füßen im Fluss sitzt. Ich glaube, das ist die schönste Sendung seit Monaten.
 
@@ -316,7 +316,7 @@
 
 **Lena:** Ich werde rot, im Dunkeln, wo es niemand sieht. Dann hören wir von der Gasse unten etwas, das uns beide zusammenzucken lässt: eine Gitarre, eine portugiesische mit zwölf Saiten, und eine tiefe Frauenstimme, die ein Lied singt. Ein Fado, direkt unter unserem Balkon.
 
-**Jonas:** Ich halte das Mikrofon in die Nacht und lasse es laufen. Niemand redet, nur die Gitarre und die Stimme, zwei Minuten lang, mitten in der Alfama, mitten in der Nacht. Die Berliner hören einer unbekannten Sängerin zu, die nicht weiß, dass ihr Lied dreihundert Kilometer weit fliegt.
+**Jonas:** Ich halte das Mikrofon in die Nacht und lasse es laufen. Niemand redet, nur die Gitarre und die Stimme, zwei Minuten lang, mitten in der Alfama, mitten in der Nacht. Die Berliner hören einer unbekannten Sängerin zu, die nicht weiß, dass ihr Lied über zweitausend Kilometer weit fliegt.
 
 **Lena:** Das ist Dona Amélia! Ich erkenne sie, sie steht im Hauseingang und singt für uns. Sie sieht zum Balkon hoch und hebt die Hand. Ich winke zurück, so wild, dass mir ein Zettel vom Schoß rutscht. Jonas, das ist der schönste Moment meines Lebens bis jetzt.
 
@@ -334,7 +334,7 @@
 
 **Jonas:** Das ist wunderschön. Ich sehe, dass hinten noch etwas steht, kleiner geschrieben. Darf ich? Ich lese: „Und noch etwas, Lena. In der Schublade im Gewächshaus liegt ein Brief für dich. Ich habe ihn dir nie gezeigt. Frag Mama, wann es Zeit ist. – Papa.“
 
-**Lena:** Ein Brief in der Schublade, den ich nie gesehen habe? Jonas, was meint er damit? Ich habe Papas Schreibtisch dreißig Jahre lang durchwühlt, jede Schublade, jede Dose. Da war nie ein Brief für mich. Ich sehe dich an, und ich spüre, dass ich Angst habe.
+**Lena:** Ein Brief in der Schublade, den ich nie gesehen habe? Jonas, was meint er damit? Ich habe Papas Sachen dreißig Jahre lang durchwühlt, jede Schublade, jede Dose. Da war nie ein Brief für mich. Ich sehe dich an, und ich spüre, dass ich Angst habe.
 
 **Jonas:** Ich habe Angst, aber ich bin da. Das sagst du doch immer. Hör zu: Wir rufen morgen deine Mutter an, ganz in Ruhe. Heute Nacht schlafen wir. Die Dahlie wächst, die Hörer schlafen, das Meer ist da. Was in der Schublade liegt, läuft nicht weg.
 
@@ -371,10 +371,10 @@
 
 1. **als wolle sie dich mitnehmen** – Konjunktiv I in Vergleichen (문어체): *als wolle* = *als ob sie … wollte*.
 2. **sodass** – *sodass es nur ich hören kann.* 결과.
-3. **Perfekt vs. Präteritum im Bericht** – *Dirk sagt: …* 현재형으로 생생하게.
+3. **Präsens im Bericht** – *Dirk sagt: …* 현재형으로 생생하게.
 4. **Wenn … dann (Bedingung)** – *Wenn du dies findest, bist du angekommen.*
 5. **wage es nicht, zu + Infinitiv** – *Ich wage es nicht, mich zu bewegen.*
-6. **Relativsatz mit Ort** – *eine Tüte, durchsichtig, mit einem Zettel darin.*
+6. **Relativsatz** – *ein Zettel darin, den jemand gefaltet … hat.*
 7. **Imperativ** – *Gieß noch einmal. Frag Mama.*
 
 ---
@@ -391,7 +391,7 @@
 6. Que bonito é aqui. (여기 참 아름다워요)
 7. Je länger wir hier sitzen, desto mehr Zeit haben wir. (오래 앉을수록 시간이 늘어난다)
 8. Genießen ohne schlechtes Gewissen. (죄책감 없이 즐기기)
-9. Jeden Tag ein Neues: ein Wort, ein Gericht, ein Ort. (매일 새것 하나)
+9. Jeden Tag etwas Neues: ein Wort, ein Gericht, ein Ort. (매일 새것 하나)
 10. Eine Stimme aus Berlin, die nach Lissabon gekommen ist. (리스본에 온 베를린의 목소리)
 11. Wenn du weinst, ist es richtig. Wenn nicht, gieß noch einmal. (울면 맞게 온 것, 아니면 물을 더 줘)
 12. Was in der Schublade liegt, läuft nicht weg. (서랍 속 건 도망가지 않는다)

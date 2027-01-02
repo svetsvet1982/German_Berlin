@@ -13,9 +13,9 @@
 
 **Jonas:** Willkommen in Karnevalsdeutschland. Hast du dein Kostüm an? Ich stehe an Gleis drei. Ich bin der Bär. Ich habe Ohren aus Pappe und eine Schürze von 1978.
 
-**Lena:** Ich habe die Fuchsohren auf dem Kopf und den Schwanz im Rucksack. Er passt nicht in den Zug. Er ist einen Meter lang. Ich habe ihn selbst gezeichnet, und Frau Falk hat ihn genäht.
+**Lena:** Ich habe die Fuchsohren auf dem Kopf und den Schwanz im Rucksack. Er passt nicht ganz hinein. Er ist einen Meter lang. Ich habe ihn selbst gezeichnet, und Frau Falk hat ihn genäht.
 
-**Jonas:** Das ist ein ernsthafter Fuchs. Der Zug fährt ein. Ich sehe dich. Du winkst. Du hast ein rotes Gesicht und einen weißen Schnurrbart gemalt.
+**Jonas:** Das ist ein ernsthafter Fuchs. Der Zug fährt ein. Ich sehe dich. Du winkst. Du hast dir ein rotes Gesicht und einen weißen Schnurrbart gemalt.
 
 **Lena:** Das sind Fuchs-Barthaare. Gefällt es dir? Ich habe es mit Mama geübt. Sie hat gesagt: „Du siehst aus wie ein Kater mit Ambitionen.“
 
@@ -43,7 +43,7 @@
 
 **Lena:** Ein Ritter! Das passt zu einem Hüter. Und Frau Schäfer?
 
-**Jonas:** Frau Schäfer geht als Zettel, ein riesengroßer Zettel aus Pappe, mit der Aufschrift „Lesen Sie mich!“. Sie ist die Attraktion der Redaktion.
+**Jonas:** Frau Schäfer geht als Zettel, als riesengroßer Zettel aus Pappe, mit der Aufschrift „Lesen Sie mich!“. Sie ist die Attraktion der Redaktion.
 
 **Lena:** Eine Redaktionsleiterin als Zettel! Das ist die schönste Karnevalsidee, die ich je gehört habe.
 
@@ -53,7 +53,7 @@
 
 **Jonas:** Sie hat sie mir um acht Uhr gebracht. Sie hat gesagt: „Heinz wäre stolz.“ Sie hat mir beim Binden geholfen. Meine Hände haben gezittert.
 
-**Lena:** Das ist so rührend. Zeig sie mir. Ich sehe dich: weiße Bluse, blaue Schürze, Bärenohren. Du siehst aus wie ein verirrter Köbes in einem Märchenwald.
+**Lena:** Das ist so rührend. Zeig sie mir. Ich sehe dich: weißes Hemd, blaue Schürze, Bärenohren. Du siehst aus wie ein verirrter Köbes in einem Märchenwald.
 
 **Jonas:** Genau das ist die Idee. Und jetzt gib mir den Schwanz. Ich trage ihn, solange du den Rucksack hast.
 
@@ -65,7 +65,7 @@
 
 | 독일어 | 뜻 | 비고 |
 |---|---|---|
-| die Weiberfastnacht | 카니발 개막 목요일 | 여성의 날 |
+| die Weiberfastnacht | 거리 카니발 개막 목요일 | 여성의 날 |
 | das Abteil | 객실 칸 | |
 | die Biene | 꿀벌 | |
 | der Pirat | 해적 | |
@@ -74,7 +74,7 @@
 | Alaaf / Helau | 카니발 구호 | 쾰른 *Alaaf* / 뒤셀도르프 *Helau* |
 | die Kamelle (Pl.) | 행렬에서 던지는 사탕 | 쾰른어 |
 | das Bützje | 볼 키스 | 쾰른어 |
-| der Strüßjer | 작은 꽃다발 | 쾰른어 |
+| die Strüßjer (Pl.) | 작은 꽃다발 | 쾰른어 |
 | stürmen | 점령하다 | |
 | der Kater | 수고양이; 숙취 | |
 
@@ -84,18 +84,18 @@
 - **Kölle Alaaf!** – “쾰른 만세!”
 - **Die Frauen haben heute Macht.** – “오늘은 여성들이 권력을 가집니다.”
 - **Das ist ein ernsthafter Fuchs.** – “진지한 여우네요.”
-- **Er gehört zur Uniform.** – “그건 제복의 일부예요.”
+- **Die Fliege gehört zur Uniform.** – “나비넥타이는 제복의 일부예요.”
 - **Heinz wäre stolz.** – “Heinz가 자랑스러워할 거예요.”
 
 **문법 포인트**
 
-1. **Konjunktiv I – 인용** – *Sie hat gesagt: „Heinz wäre stolz.“* (직접 인용)
+1. **Konjunktiv II (추측)** – *Sie hat gesagt: „Heinz wäre stolz.“*
 2. **solange** – *solange man ihn auf die Wange gibt.*
-3. **Futur: würden** – *Sie würden dich mit Kamelle bewerfen.*
+3. **Konjunktiv II: würde + Infinitiv** – *Sie würden dich mit Kamelle bewerfen.*
 4. **Superlativ + je** – *die schönste Karnevalsidee, die ich je gehört habe.*
 5. **Relativsatz: ein Fuchs, der ein Geheimnis verrät** – 1격.
 6. **wenn-Satz** – *wenn du mir ein Bützje gibst.*
-7. **Perfekt von anziehen / helfen** – *Sie hat mir beim Binden geholfen.*
+7. **Perfekt von helfen** – *Sie hat mir beim Binden geholfen.*
 
 ---
 
@@ -113,13 +113,13 @@
 
 **Lena:** Das ist das schönste Kompliment für einen Zettel. Und da kommt Dirk, der Ritter. Er hat ein Schwert aus Pappe und eine Rüstung aus Alufolie. Er sieht aus wie ein Sandwich.
 
-**Jonas:** Er sagt: „Ich bin Ritter Dirk von Zettelstein, Hüter des Kastens.“ Er verbeugt sich. Er hat sich in zwei Wochen verändert.
+**Jonas:** Er sagt: „Ich bin Ritter Dirk von Zettelstein, Hüter des Kastens.“ Er verbeugt sich. Er hat sich in drei Wochen verändert.
 
 **Lena:** Er mag dich, das habe ich dir gesagt. Und jetzt … Moment, es ist elf Uhr elf und elf Sekunden. Die Frauen im Foyer ziehen Scheren. Es gibt ein Ritual.
 
 **Jonas:** Es geht los. Alle Frauen haben Scheren in der Hand und suchen Männer mit Krawatten. Herr Falk steht am Eingang, in Kapitänsuniform, mit seiner Fliege. Er hat die Hände hinter dem Rücken.
 
-**Lena:** Er weiß, was jetzt kommt. Er zittert nicht. Er steht da wie ein Kapitän, der sein Schiff verlässt. Darf ich?
+**Lena:** Er weiß, was jetzt kommt. Er zittert nicht. Er steht da wie ein Kapitän, der sein Schiff nicht verlässt. Darf ich?
 
 **Jonas:** Du darfst. Alle Frauen dürfen. Er hat keine Krawatte, sondern eine Fliege. Das ist der Streitpunkt: Darf man eine Fliege abschneiden?
 
@@ -137,7 +137,7 @@
 
 **Lena:** Sie umarmt mich. Sie sagt: „Sie sind kleiner, als ich dachte, aber der Fuchs sitzt perfekt.“ Wir sind Freunde.
 
-**Jonas:** Margit sagt, sie habe in dreißig Jahren Ehe noch nie jemanden so lachen sehen wie ihren Mann, als er den Zettel von dir bekam.
+**Jonas:** Margit sagt, sie habe ihren Mann in dreißig Jahren Ehe noch nie so lachen sehen wie an dem Tag, als er den Zettel von dir bekam.
 
 **Lena:** Den Zettel? Welchen Zettel? Ich habe ihm keinen geschrieben.
 
@@ -182,12 +182,12 @@
 **문법 포인트**
 
 1. **Konjunktiv I** – *Sie sagt, sie habe es in einer Nacht gebastelt.*
-2. **Relativsatz: der Mann, den ich je gesehen habe** – 최상급.
+2. **Relativsatz: der würdigste Fliegenverlierer, den ich je gesehen habe** – 최상급.
 3. **darf + Frageform** – *Darf ich Ihre Fliege abschneiden?*
 4. **als + Vergangenheit** – *als er den Zettel von dir bekam.*
 5. **Imperativ: Gib mir deinen Arm.** – *geben* 불규칙.
 6. **wie ein + Nominativ** – *wie ein Sandwich, wie ein Kapitän.*
-7. **von + Dativ (Material)** – *ein Schwert aus Pappe.*
+7. **aus + Dativ (재료)** – *ein Schwert aus Pappe.*
 
 ---
 
@@ -217,7 +217,7 @@
 
 **Jonas:** Er bringt immer das nächste, bis man den Deckel drauflegt. Aber heute brauchen wir keinen Deckel. Heute trinken wir auf Heinz.
 
-**Lena:** Prost, Frau Brüggemann. Auf Heinz. Er hat die Schürze nicht für einen Berliner aufbewahrt, aber für einen Menschen, der sie ehrt.
+**Lena:** Prost, Frau Brüggemann. Auf Heinz. Sie haben die Schürze nicht für irgendeinen Berliner aufbewahrt, sondern für einen Menschen, der sie ehrt.
 
 **Jonas:** Sie hebt das Glas. Sie sagt: „Heinz hat immer gesagt: Wer Kölsch richtig trinkt, trinkt es zu zweit.“ Sie stößt mit mir an, dann mit dir.
 
@@ -267,7 +267,7 @@
 - **Er hätte es geliebt.** – “그 사람이 좋아했을 거예요.”
 - **Heinz, du Schlawiner. Du bist wieder da.** – “Heinz, 이 녀석, 돌아왔구나.”
 - **Auf Kosten des Hauses.** – “가게가 낼게요.”
-- **Wer Kölsch richtig trinkt, trinkt es zu zweit.** – “쾰른 맥주는 둘이서 제대로 마신다.”
+- **Wer Kölsch richtig trinkt, trinkt es zu zweit.** – “쾰슈를 제대로 마시는 사람은 둘이서 마신다.”
 - **Mit Heinz sind wir vier.** – “Heinz까지 합쳐 넷이에요.”
 - **Ein leeres Glas, ein leerer Stuhl.** – 고인을 기리는 방식.
 - **Wir sind quitt.** – “우린 비겼어요.”
@@ -306,7 +306,7 @@
 
 **Lena:** … „Ich liebe dich.“ Ich weiß. Sag es nicht, ich werde rot. Und das sieht man unter der Farbe.
 
-**Jonas:** Man sieht es. Das macht es noch schöner. Ich sage es nicht, ich zeige es. Hier, nimm den Kamellebeutel. Ich trage die Tasche. Gib mir den Schwanz zurück.
+**Jonas:** Man sieht es. Das macht es noch schöner. Ich sage es nicht, ich zeige es. Hier, nimm den Kamellebeutel. Ich trage die Tasche. Und gib mir noch mal den Schwanz.
 
 **Lena:** Schon wieder? Du hast ihn doch schon gezogen. Ich habe dir ein Bützje gegeben. Du hast keinen Anspruch mehr.
 
@@ -314,11 +314,11 @@
 
 **Lena:** Der Zug geht weiter. Es ist ein Wagen vom Sender. Sie werfen Kamelle mit dem Senderlogo. Und da vorn steht ein Mann mit Fliege. Es ist Herr Falk, auf dem Wagen!
 
-**Jonas:** Er steht auf dem Senderwagen und winkt. Er trägt wieder eine Fliege! Er hat sie am Morgen geflickt. Frau Falk hat sie wieder angenäht.
+**Jonas:** Er steht auf dem Senderwagen und winkt. Er trägt wieder eine Fliege! Er hat sie flicken lassen. Frau Falk hat sie heute Morgen wieder zusammengenäht.
 
 **Lena:** Er sieht uns! Er winkt. Er wirft uns zwei Tafeln Schokolade zu. Auf der einen steht „Zettel“, auf der anderen „Fuchs“. Ich weine schon wieder.
 
-**Jonas:** Nach dem Zug lädt er uns auf einen Kaffee ein. Er will mit mir sprechen, allein. Er hat mich vorhin am Rand angesprochen. Er hat ernst gewirkt.
+**Jonas:** Nach dem Zug lädt er uns auf einen Kaffee ein. Er will mit mir sprechen, allein. Er hat mich vorhin am Straßenrand angesprochen. Er hat ernst gewirkt.
 
 **Lena:** Ernst? An Karneval? Das ist nie ein gutes Zeichen. Was hat er gesagt?
 
@@ -326,13 +326,13 @@
 
 **Lena:** „Was Ihnen nicht gefällt.“ Das klingt nach Konzern. Was ist es? Hat er es gesagt?
 
-**Jonas:** Nein. Er hat nur gesagt: „Genießen Sie den Zug.“ Und dann ist er auf den Wagen gestiegen. Das war sein Ernst.
+**Jonas:** Nein. Er hat nur gesagt: „Genießen Sie den Zug.“ Und dann ist er auf den Wagen gestiegen. Das war sein voller Ernst.
 
 **Lena:** Dann genießen wir den Zug. Wir müssen es tun. Es ist Rosenmontag, und wir sind zusammen. Das kann uns niemand nehmen.
 
 **Jonas:** Du hast recht. Regel acht: Zuerst freuen, danach Angst haben. Ich freue mich, und die Angst kommt am Mittwoch.
 
-**Lena:** Dann ist es Montag, und wir haben noch zwei Tage, in denen wir uns nur freuen dürfen. Komm, wirf eine Kamelle zurück.
+**Lena:** Es ist erst Montag, und wir haben noch zwei Tage, in denen wir uns nur freuen dürfen. Komm, wirf eine Kamelle zurück.
 
 **Jonas:** Ich werfe eine in den Himmel. „Alaaf!“ Für Heinz, für Frau Brüggemann, für den Zettel und für dich.
 
@@ -343,7 +343,7 @@
 | 독일어 | 뜻 | 비고 |
 |---|---|---|
 | der Rosenmontagszug | 로젠몬탁 행렬 | 카니발 정점 |
-| die Rote Funken | 쾰른의 가장 오래된 카니발 단체 | 프로이센 군복 풍자 |
+| die Roten Funken (Pl.) | 쾰른의 가장 오래된 카니발 단체 | 프로이센 군복 풍자 |
 | der Zopf | 땋은 머리 | |
 | die Satire | 풍자 | |
 | der Preuße | 프로이센 사람 | 베를린은 옛 프로이센 수도 |
@@ -359,7 +359,7 @@
 - **Das ist dasselbe, nur kälter.** – “같은 건데 좀 더 춥죠.”
 - **Ich sage es nicht, ich zeige es.** – “말하지 않고 보여 줄게요.”
 - **Das macht Gleichstand.** – “동점이네요.”
-- **Das war sein Ernst.** – “그는 진심이었어요.”
+- **Das war sein voller Ernst.** – “그는 진심이었어요.”
 - **Das kann uns niemand nehmen.** – “아무도 우리에게서 빼앗을 수 없어요.”
 - **Genießen Sie den Zug.** – “행렬을 즐기세요.”
 
@@ -394,7 +394,7 @@
 
 **문화 노트**
 
-- **Weiberfastnacht:** 카니발 개막일(목요일). 11시 11분에 여성들이 시청을 점령하고 남성의 넥타이를 자르는 전통이 있다.
+- **Weiberfastnacht:** 거리 카니발이 시작되는 목요일. 11시 11분에 여성들이 시청을 점령하고 남성의 넥타이를 자르는 전통이 있다.
 - **Alaaf / Helau:** 쾰른은 *Alaaf*, 뒤셀도르프·마인츠 등은 *Helau*. 지역마다 구호가 다르므로 혼동하면 곤란하다.
 - **Kamelle, Strüßjer, Bützje:** 행렬 때 던지는 사탕, 꽃다발, 볼 키스. 쾰른 방언.
 - **Rote Funken:** 1823년 창단된 가장 오래된 카니발 단체. 프로이센 군복을 풍자한다.
@@ -402,4 +402,4 @@
 - **Heinz의 빈 잔:** 고인을 위해 빈 잔을 놓는 쾰른 브라우하우스의 정서.
 
 **다음 화 예고 (3부 5화)**
-수요일, Frankfurt의 이사회가 열린다. 하지만 그 사이 베를린에서는 Lena의 «Fuchs und die U-Bahn»의 교정쇄가 도착한다. 표지 색, 제목의 쉼표, 첫 번째 책이 가지는 모든 불안이 한꺼번에 몰려온다.
+수요일, Frankfurt의 이사회가 열린다. 하지만 그 사이 베를린에서는 Lena의 «Der Fuchs und die U-Bahn»의 교정쇄가 도착한다. 표지 색, 제목 속 단어 하나, 첫 번째 책이 가지는 모든 불안이 한꺼번에 몰려온다.

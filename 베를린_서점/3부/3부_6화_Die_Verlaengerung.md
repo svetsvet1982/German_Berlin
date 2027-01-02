@@ -21,7 +21,7 @@
 
 **Jonas:** Ein Versprechen im Fenster. Das möchte ich heute Abend im Radio sagen. Darf ich das klauen?
 
-**Lena:** Du darfst es sagen, wenn du sie nennst. Sie hätte ihren Namen gern auf dem Plakat. Sie sagt, sie sei seit zwanzig Jahren nie zitiert worden, außer vom Finanzamt.
+**Lena:** Du darfst es sagen, wenn du sie nennst. Sie hätte ihren Namen gern auf dem Plakat. Sie sagt, sie sei seit zwanzig Jahren nicht mehr zitiert worden, außer vom Finanzamt.
 
 **Jonas:** Dann zitiere ich sie ausführlich, mit Namen und Hausnummer. Wie fühlst du dich? Sag es ehrlich, nicht höflich.
 
@@ -31,13 +31,13 @@
 
 **Lena:** Ein Franzbrötchen ist doch hamburgisch, Herr Radiomann. In Berlin heißt das Zimtschnecke.
 
-**Jonas:** In Köln sagt man dazu Rosinenstuten oder gar nichts, weil es hier nur Kölsch gibt. Ich verwechsle seit Wochen die Gebäcke. Ich vermisse die Berliner Bäckereien mehr als die Berliner Politik.
+**Jonas:** In Köln sagt man dazu Rosinenstuten oder gar nichts, weil es hier nur Kölsch gibt. Ich verwechsle seit Wochen alle Gebäcksorten. Ich vermisse die Berliner Bäckereien mehr als die Berliner Politik.
 
 **Lena:** Dann komm zurück, und ich kaufe dir eine ganze Tüte. Aber jetzt sag mir: Wie ist deine Woche? Du klingst müde.
 
 **Jonas:** Ich bin ein bisschen müde, ja. Die Sendungen sind lang, und die Besprechungen sind noch länger. Aber das gehört zum Job. Heute ist dein Tag, nicht meiner.
 
-**Lena:** Mein Tag ist auch deiner. Du hast die Korrekturen mitgelesen, du hast den Titel gefunden, und du hast die Dahlien-Geschichte gerettet. Das Buch gehört uns beiden.
+**Lena:** Mein Tag ist auch deiner. Du hast die Korrekturen mitgelesen, du hast den Titel gefunden, und du hast die erste Seite gerettet. Das Buch gehört uns beiden.
 
 **Jonas:** Es gehört dir. Aber ich bin sehr stolz darauf, dass ich beim Titel mitgeholfen habe. Wie viele Leute stehen schon vor dem Schaufenster?
 
@@ -47,7 +47,7 @@
 
 **Lena:** Er pinkelt nicht. Er setzt sich hin und schaut. Frau Kowalski sagt: „Das ist ein gutes Zeichen. Dackel haben Geschmack.“
 
-**Jonas:** Es ist ein Dackel? Dann ist es bestimmt ein Verwandter von Rias. Ich möchte ihn kennenlernen.
+**Jonas:** Es ist ein Dackel? Dann ist es bestimmt ein Verwandter von RIAS. Ich möchte ihn kennenlernen.
 
 **Lena:** Ich gebe ihm dein Foto. Und jetzt muss ich ins Geschäft. Frau Kowalski winkt mir. Sie sagt, der Bürgermeister des Bezirks kommt um neun für ein Foto.
 
@@ -83,14 +83,14 @@
 - **Wer ein Buch ins Fenster legt, der legt ein Versprechen ins Fenster.** – “책을 진열하는 사람은 약속을 진열하는 것.”
 - **Sag es ehrlich, nicht höflich.** – “예의 말고 솔직하게 말해요.”
 - **Ich habe Angst und bin glücklich, beides gleichzeitig.** – “무서우면서 행복해요, 동시에.”
-- **Du hast mitgeholfen.** – “너도 거들었어.”
+- **Ich habe beim Titel mitgeholfen.** – “제목 정하는 걸 거들었어.”
 - **Ich bin in Gedanken dabei.** – “마음으로 함께해요.”
 - **Heute bin ich dran.** – “오늘은 내 차례예요.”
 - **Ich dachte, du weißt es.** – “당연히 아는 줄 알았어.”
 
 **문법 포인트**
 
-1. **Konjunktiv I (간접화법)** – *Sie sagt, sie sei … aufgestanden. / Sie sagt, sie sei nie zitiert worden.* 구어에서도 *sei*는 자주 쓰인다.
+1. **Konjunktiv I (간접화법)** – *Sie sagt, sie sei … aufgestanden. / Sie sagt, sie sei … nicht mehr zitiert worden.* 구어에서도 *sei*는 자주 쓰인다.
 2. **Konjunktiv II – hätte … gern** – *Sie hätte ihren Namen gern auf dem Plakat.* 정중하고 부드러운 소망.
 3. **wenn vs. als** – *wenn du sie nennst* (조건).
 4. **Perfekt (최근 완료)** – *Du hast die Korrekturen mitgelesen.* 분리동사 *mitlesen*의 과거분사.
@@ -102,27 +102,27 @@
 
 ## Szene 2 – Regel eins (규칙 1)
 
-**Jonas:** Es ist elf Uhr dreißig abends. Ich habe seit einer Stunde auf deinen Anruf gewartet, und jetzt hörst du dich an, als hättest du einen Stein verschluckt. Was ist los? Ist etwas mit dem Buch passiert?
+**Jonas:** Es ist elf Uhr dreißig abends. Ich habe seit einer halben Stunde auf deinen Anruf gewartet, und jetzt hörst du dich an, als hättest du einen Stein verschluckt. Was ist los? Ist etwas mit dem Buch passiert?
 
-**Lena:** Mit dem Buch ist alles gut. Der Bezirksbürgermeister war da, er hat zwei Exemplare gekauft und ein Foto gemacht. Wir haben fünfundsechzig Stück verkauft. Aber das ist es nicht, Jonas. Ich muss dir eine Frage stellen, und du musst mir die Wahrheit sagen.
+**Lena:** Mit dem Buch ist alles gut. Der Bezirksbürgermeister war da, er hat zwei Exemplare gekauft und ein Foto gemacht. Wir haben fünfzehn Stück verkauft. Aber das ist es nicht, Jonas. Ich muss dir eine Frage stellen, und du musst mir die Wahrheit sagen.
 
 **Jonas:** Natürlich. Frag.
 
-**Lena:** Hast du seit Mittwoch gewusst, dass du bis Oktober in Köln bleiben sollst?
+**Lena:** Weißt du seit Februar, dass du bis Oktober in Köln bleiben sollst?
 
 **Jonas:** Ah. Das ist es also. Wer hat es dir gesagt?
 
 **Lena:** Das ist nicht die Frage. Die Frage ist, ob du es gewusst hast. Ja oder nein?
 
-**Jonas:** Ja. Ich habe es seit Mittwoch gewusst. Der Vorstand in Frankfurt hat mir mitgeteilt, dass die Konzernleitung meinen Vertrag nicht im Mai, sondern erst im Oktober enden lassen will. Und danach soll ich mich entscheiden: Programmchef in Köln oder zurück nach Berlin zu einem kleineren Job.
+**Jonas:** Ja. Ich weiß es seit dem zehnten Februar. Der Vorstand in Frankfurt hat mir mitgeteilt, dass die Konzernleitung meinen Kölner Vertrag nicht Ende März, sondern erst im Oktober enden lassen will. Und danach soll ich mich entscheiden: Programmchef in Köln oder zurück nach Berlin zu einem kleineren Job.
 
-**Lena:** Bis Oktober. Und danach vielleicht für immer. Und du hast kein Wort gesagt. Weder am Samstag noch am Sonntag noch gestern Abend, als wir eine Stunde über das Buch gesprochen haben.
+**Lena:** Bis Oktober. Und danach vielleicht für immer. Und du hast kein Wort gesagt. Weder am Valentinstag noch am Wochenende noch gestern Abend, als wir eine Stunde über das Buch gesprochen haben.
 
-**Jonas:** Ich wollte es dir sagen. Ich habe es dir sagen wollen, aber ich habe immer wieder den falschen Moment gefunden. Erst war das Fest, dann die Druckfahnen, dann dein Umschlag. Und dann war schon der Tag vor deiner Premiere.
+**Jonas:** Ich wollte es dir sagen. Ich habe es dir sagen wollen, aber ich habe immer wieder den falschen Moment gefunden. Erst war der Karneval, dann die Druckfahnen, dann dein Cover. Und dann war schon der Tag vor deiner Premiere.
 
 **Lena:** Regel eins, Jonas. Wir sagen uns die Wahrheit, auch wenn sie unbequem ist. Regel acht: Eine große Neuigkeit sagen wir sofort, und wir freuen uns zuerst und sorgen uns danach. Du hast beide Regeln gebrochen.
 
-**Jonas:** Ich weiß. Ich habe zwei Regeln gebrochen, und ich hätte sie beide halten müssen. Ich hätte dich am Mittwochabend anrufen und es dir sagen sollen. Es tut mir leid.
+**Jonas:** Ich weiß. Ich habe zwei Regeln gebrochen, und ich hätte sie beide halten müssen. Ich hätte dich noch am selben Abend anrufen und es dir sagen sollen. Es tut mir leid.
 
 **Lena:** Das „Es tut mir leid“ kommt mir zu schnell. Ich möchte zuerst verstehen. Warum hast du geschwiegen?
 
@@ -130,17 +130,17 @@
 
 **Lena:** Du hast also für mich entschieden. Du hast gedacht: Sie ist zu schwach, um die Wahrheit zu hören.
 
-**Jonas:** Nein. Ich habe nicht gedacht, dass du schwach bist. Ich habe gedacht, dass ich schwach bin. Ich wollte noch ein paar Tage lang nur glücklich sein, bevor die Probleme anfangen.
+**Jonas:** Nein. Ich habe nicht gedacht, dass du schwach bist. Ich habe gedacht, dass ich schwach bin. Ich wollte noch ein paar Wochen lang nur glücklich sein, bevor die Probleme anfangen.
 
-**Lena:** Ein paar Tage! Es waren vier Tage, und in diesen vier Tagen habe ich dir alles erzählt. Das Fuchsbuch, das Cover, den Kuchen von Mama. Und du hast dabei gelächelt und geschwiegen. Wer sagt dir, dass es nicht schon einen zweiten Plan gab?
+**Lena:** Ein paar Wochen! Es waren fast vier Wochen, und in diesen Wochen habe ich dir alles erzählt. Das Fuchsbuch, das Cover, den Kuchen von Mama. Und du hast dabei gelächelt und geschwiegen. Wer sagt dir, dass es nicht schon einen zweiten Plan gab?
 
 **Jonas:** Es gibt keinen zweiten Plan. Es gibt nur mich, einen Idioten, der Angst hatte. Ich schwöre es dir.
 
 **Lena:** Schwöre nicht. Wir haben Regeln, die brauchen keinen Schwur. Sie brauchen nur, dass man sie hält. Und es tut mir weh, dass ich es von Selin erfahren musste, einer Praktikantin mit einem Herz-Emoji.
 
-**Jonas:** Selin hat es von Falks Assistentin gehört. In diesem Haus gibt es keine Geheimnisse, außer den wichtigen. Ich hätte es dir selbst sagen sollen. Ich wollte es am Sonntag tun, vor deinem Zug nach Leipzig.
+**Jonas:** Selin hat es von Falks Assistentin gehört. In diesem Haus gibt es keine Geheimnisse, außer den wichtigen. Ich hätte es dir selbst sagen sollen. Ich wollte es noch tun, vor deinem Zug nach Leipzig.
 
-**Lena:** Mein Zug nach Leipzig fährt erst in zwei Wochen. Du hast also noch zwei Wochen gebraucht. Sagst du mir wenigstens, ob du bleiben willst?
+**Lena:** Mein Zug nach Leipzig fährt erst in zwei Wochen. Du wolltest also noch zwei Wochen warten. Sagst du mir wenigstens, ob du bleiben willst?
 
 **Jonas:** Ich weiß es nicht. Ich habe es nicht entschieden. Der Konzern hat nur die Verlängerung bis Oktober beschlossen. Ich habe Falk gesagt, ich brauche Bedenkzeit, aber der Termin für eine Antwort ist Ende April.
 
@@ -150,7 +150,7 @@
 
 **Lena:** Ich glaube dir, dass es dir leidtut. Aber ich bin im Moment zu wütend, um weiterzureden. Ich lege jetzt auf, nicht aus Trotz, sondern damit ich nichts sage, was ich später nicht mehr zurücknehmen kann.
 
-**Jonas:** Ich verstehe. Ich rufe morgen nicht an, wenn du es nicht willst. Aber ich schreibe dir. Und ich warte, so lange es dauert.
+**Jonas:** Ich verstehe. Ich rufe morgen nicht an, wenn du es nicht willst. Aber ich schreibe dir. Und ich warte, solange es dauert.
 
 ### 📚 Szene 2 해설
 
@@ -174,20 +174,20 @@
 **주요 표현**
 
 - **Du hörst dich an, als hättest du einen Stein verschluckt.** – “돌을 삼킨 사람 같은 목소리야.”
-- **Weder am Samstag noch am Sonntag noch gestern Abend.** – “토요일에도 일요일에도 어제 저녁에도 아니었다.”
+- **Weder am Valentinstag noch am Wochenende noch gestern Abend.** – “발렌타인데이에도, 주말에도, 어제저녁에도 아니었다.”
 - **Ich habe den falschen Moment gefunden.** – “적절한 순간을 못 잡았어.”
 - **Das „Es tut mir leid“ kommt mir zu schnell.** – “‘미안해’가 너무 빨리 나왔어.”
 - **Schwöre nicht.** – “맹세하지 마.”
 - **In diesem Haus gibt es keine Geheimnisse, außer den wichtigen.** – “이 건물엔 중요한 것 말고는 비밀이 없어.”
-- **Damit ich nichts sage, was ich nicht mehr zurücknehmen kann.** – “돌이킬 수 없는 말을 하지 않으려고.”
+- **Damit ich nichts sage, was ich später nicht mehr zurücknehmen kann.** – “돌이킬 수 없는 말을 하지 않으려고.”
 
 **문법 포인트**
 
 1. **Konjunktiv II der Vergangenheit** – *Ich hätte sie beide halten müssen. / Ich hätte es dir sagen sollen.* “~했어야 했다.”
 2. **als + Konjunktiv II (비교)** – *als hättest du einen Stein verschluckt.* “~한 것처럼.”
-3. **weder … noch** – *weder am Samstag noch am Sonntag.*
+3. **weder … noch** – *weder am Valentinstag noch am Wochenende.*
 4. **Perfekt von Modalverb (Ersatzinfinitiv)** – *Ich habe es dir sagen wollen.* 대체 부정형.
-5. **nicht … sondern** – *nicht im Mai, sondern erst im Oktober.*
+5. **nicht … sondern** – *nicht Ende März, sondern erst im Oktober.*
 6. **Nebensatz: damit** – *damit ich nichts sage …* 목적.
 7. **Relativsatz mit was** – *nichts, was ich später nicht mehr zurücknehmen kann.*
 
@@ -197,9 +197,9 @@
 
 **Lena:** Dienstag, neun Uhr abends. Ich habe heute den ganzen Tag nicht angerufen, und ich bin stolz darauf und traurig zugleich. Du hast um zwölf eine Nachricht geschickt: „Guten Morgen, ich denke an dich.“ Daran halten wir uns trotzdem, Regel sechs.
 
-**Jonas:** Ich bin froh, dass du schreibst. Ich habe heute zwei Sendungen moderiert und kein Wort davon behalten. Dirk hat gesagt, ich hätte wie ein Roboter geklungen. Ein freundlicher Roboter, aber ein Roboter.
+**Jonas:** Ich bin froh, dass du anrufst. Ich habe heute zwei Sendungen moderiert und kein Wort davon behalten. Dirk hat gesagt, ich hätte wie ein Roboter geklungen. Ein freundlicher Roboter, aber ein Roboter.
 
-**Lena:** Das tut mir leid für dich. Ich habe heute etwas getan, was ich selten tue. Ich habe meine Mutter besucht, ohne einen Anlass. Sie hat mir einen Tee gekocht und mich nichts gefragt. Das ist ihre Spezialität.
+**Lena:** Das tut mir leid für dich. Ich habe heute etwas getan, was ich selten tue. Ich habe meine Mutter besucht, ohne Anlass. Sie hat mir einen Tee gekocht und mich nichts gefragt. Das ist ihre Spezialität.
 
 **Jonas:** Deine Mutter ist klug. Hat sie am Ende etwas gesagt?
 
@@ -213,13 +213,13 @@
 
 **Lena:** Und was hast du gedacht?
 
-**Jonas:** Dass ich dir die Wahrheit nicht erst sagen darf, wenn es bequem ist. Dass Ehrlichkeit nicht ein Fest ist, das man verschiebt, bis alle aufgeräumt haben. Und dass ich ein Mensch bin, der Konflikte vermeidet, bis sie ihn überrollen.
+**Jonas:** Dass ich dir die Wahrheit nicht erst sagen darf, wenn es bequem ist. Dass Ehrlichkeit kein Fest ist, das man verschiebt, bis alle aufgeräumt haben. Und dass ich ein Mensch bin, der Konflikte vermeidet, bis sie ihn überrollen.
 
 **Lena:** Das ist eine gute Selbsterkenntnis. Sie kommt nur etwas spät. Herr Wegener hat mir heute etwas gesagt, das ich dir erzählen möchte. Er war in der Buchhandlung, um sein Exemplar zu holen.
 
 **Jonas:** Was hat er gesagt?
 
-**Lena:** Er hat gesagt: „Mein Großvater Willi hat meiner Großmutter Hanna zweiundvierzig Jahre lang jeden Abend gesagt, wo er gewesen ist. Das war keine Pflicht. Das war eine Gewohnheit der Liebe.“ Ich habe ihn angeschaut und gedacht: Wir haben diese Gewohnheit gerade erst angefangen.
+**Lena:** Er hat gesagt: „Mein Großvater Willi hat meiner Großmutter Hanna zweiundvierzig Jahre lang jeden Abend gesagt, wo er gewesen ist. Das war keine Pflicht. Das war eine Gewohnheit der Liebe.“ Ich habe ihn angeschaut und gedacht: Wir fangen mit dieser Gewohnheit gerade erst an.
 
 **Jonas:** Ich möchte sie gern weiter üben. Mit dir. Jeden Abend, Wahrheit eingeschlossen.
 
@@ -272,7 +272,7 @@
 - **Es wäre eine Ehre und kein Zwang.** – “영광이지 강요가 아닙니다.”
 - **Dein Glück wäre ohne Wahrheit nur ein halbes Glück.** – “진실 없는 행복은 반쪽짜리.”
 - **Ich bin noch nicht fertig mit Wütendsein, aber ich bin auf dem Weg.** – “아직 화가 다 안 풀렸지만 풀어 가는 중.”
-- **Sag Bescheid.** – “알려 줘.”
+- **Ich sage dir Bescheid.** – “알려 줄게.”
 
 **문법 포인트**
 
@@ -281,7 +281,7 @@
 3. **Konjunktiv I (indirekte Rede)** – *Er hat gesagt, bis Ende April sei Zeit. Ich habe gesagt, ich müsse nachdenken.*
 4. **als hätte** – *Das klingt, als hätte er selbst gelitten.*
 5. **nicht, dass …** – *Nicht, dass du recht hättest.* “네가 옳다는 건 아니야.”
-6. **bevor + Konjunktiv/Indikativ** – *bevor du etwas Böses sagen konntest.*
+6. **bevor + Präteritum** – *bevor du etwas Böses sagen konntest.*
 7. **Imperativ + Dativ** – *Sag mir alles.*
 
 ---
@@ -300,11 +300,11 @@
 
 **Lena:** Ich hatte das Telefon in der Küche liegen. Ich habe es erst um neun gesehen. Und dann habe ich dir geantwortet. Aber jetzt erzähl: Was hat sie dir geraten?
 
-**Jonas:** Sie hat gesagt: „Mein Heinz hat dreißig Jahre lang Bier serviert und kein einziges Mal gesagt: Ich bin müde. Und wissen Sie, was passiert ist? Er ist müde gestorben, und ich habe es erst im Krankenhaus gewusst. Sagen Sie Ihrer Freundin immer, was in Ihnen ist.“
+**Jonas:** Sie hat gesagt: „Mein Heinz hat vierzig Jahre lang Bier serviert und kein einziges Mal gesagt: Ich bin müde. Und wissen Sie, was passiert ist? Er ist müde gestorben, und ich habe es erst im Krankenhaus gemerkt. Sagen Sie Ihrer Freundin immer, was in Ihnen ist.“
 
 **Lena:** Das ist ein harter, wahrer Satz. Mir kommen die Tränen. Hat sie noch etwas gesagt?
 
-**Jonas:** Sie hat gesagt: „Und Ihre Freundin soll Ihnen auch sagen, was in ihr ist, selbst wenn es wehtut. Streit ist besser als Schweigen. Schweigen ist Gift in Zeitlupe.“ Dann hat sie die Schürze von Heinz mitgebracht und gesagt: „Die ist für Sie. Er hat sie getragen, wenn er sich schlecht fühlte, und trotzdem ein Lächeln aufgesetzt.“
+**Jonas:** Sie hat gesagt: „Und Ihre Freundin soll Ihnen auch sagen, was in ihr ist, selbst wenn es wehtut. Streit ist besser als Schweigen. Schweigen ist Gift in Zeitlupe.“ Dann hat sie die Schürze von Heinz geholt und gesagt: „Die ist für Sie. Er hat sie getragen, wenn er sich schlecht fühlte, und trotzdem ein Lächeln aufgesetzt.“
 
 **Lena:** Du hast die Schürze von Heinz bekommen? Nicht nur geliehen, sondern geschenkt?
 
@@ -312,7 +312,7 @@
 
 **Lena:** Ich bin so froh, dass du jemanden hattest. Und gleichzeitig bin ich ein bisschen eifersüchtig, dass es nicht ich war.
 
-**Jonas:** Das verstehe ich. Ich hätte dich viel lieber im Arm gehabt. Aber du bist hundertachtzig Kilometer weiter weg, als ich es verkraften kann.
+**Jonas:** Das verstehe ich. Ich hätte dich viel lieber im Arm gehabt. Aber du bist hundertachtzig Kilometer weit weg, und das ist mehr, als ich verkraften kann.
 
 **Lena:** Es sind genau fünfhundertdreißig Kilometer, Herr Brandt. Ich habe es nachgeschaut. Aber ich weiß, was du meinst.
 
@@ -332,11 +332,11 @@
 
 **Lena:** Das ist ein schöner Plan. Ich schreibe auch jeden Abend ein Wort, vielleicht nur ein Wort. Und am Samstag schicke ich dir ein Foto von der Pyramide im Schaufenster. Sie ist inzwischen auf zwölf Bücher geschmolzen.
 
-**Jonas:** Zwölf von dreißig in vier Tagen! Dann ist es ein Erfolg. Ich ziehe die Schürze an, wenn ich morgen früh moderiere. Niemand sieht sie, aber ich weiß, dass Heinz mit im Studio ist.
+**Jonas:** Nur noch zwölf von dreißig, nach drei Tagen! Dann ist es ein Erfolg. Ich ziehe die Schürze an, wenn ich morgen früh moderiere. Niemand sieht sie, aber ich weiß, dass Heinz mit im Studio ist.
 
 **Lena:** Dann bin ich im Geist auch dabei. Gute Nacht, Jonas. Und danke, dass du es mir diesmal selbst gesagt hast.
 
-**Jonas:** Gute Nacht, Lena. Ich warte, so lange es dauert, und ich warte gern.
+**Jonas:** Gute Nacht, Lena. Ich warte, solange es dauert, und ich warte gern.
 
 ### 📚 Szene 4 해설
 
@@ -364,18 +364,18 @@
 - **Er ist müde gestorben.** – “그는 피곤한 채로 세상을 떠났다.”
 - **Ich habe sie nicht beantragt, ich habe sie nur überbracht.** – “요청한 게 아니라 전달만 했다.”
 - **Es ist nur eine Möglichkeit, keine Zusage.** – “가능성일 뿐 약속은 아니다.”
-- **Ich warte, so lange es dauert.** – “얼마가 걸리든 기다릴게.”
+- **Ich warte, solange es dauert.** – “얼마가 걸리든 기다릴게.”
 - **Das ist keine Kleinigkeit.** – “사소한 일이 아니야.”
 
 **문법 포인트**
 
 1. **Konjunktiv I (Wiedergabe)** – *Sie sagt, sie habe mich seufzen gehört.* 간접화법 3인칭 *habe*.
 2. **hören + Infinitiv** – *Sie hat mich seufzen gehört.* 지각동사 + 부정형.
-3. **wenn … trotzdem** – *wenn er sich schlecht fühlte, und trotzdem ein Lächeln aufsetzte.*
+3. **wenn … trotzdem** – *wenn er sich schlecht fühlte, und trotzdem ein Lächeln aufgesetzt.*
 4. **hätte … im Arm gehabt** – *Ich hätte dich viel lieber im Arm gehabt.* Konjunktiv II 과거.
 5. **könnte (Möglichkeit)** – *Ich könnte von Berlin aus arbeiten.*
-6. **bevor + Infinitiv-ähnlich** – *bevor ich es überhaupt glaube.*
-7. **Sprecher-Perspektive: so lange es dauert** – *so lange (wie) es dauert.* 양보가 아닌 기간.
+6. **bevor + Indikativ** – *bevor ich es überhaupt glaube.*
+7. **solange (접속사)** – *Ich warte, solange es dauert.* ‘~하는 동안(내내)’이라는 기간의 의미.
 
 ---
 
@@ -389,20 +389,20 @@
 4. Du hörst dich an, als hättest du einen Stein verschluckt. (돌을 삼킨 것 같은 목소리야)
 5. Ich hätte es dir sagen sollen. (말했어야 했어)
 6. Das „Es tut mir leid“ kommt mir zu schnell. (‘미안해’가 너무 빨리 나온다)
-7. Sag Bescheid. (알려 줘)
+7. Ich sage dir Bescheid. (알려 줄게)
 8. Eine Dahlie fällt nicht um, wenn der Wind weht. Sie fällt um, wenn man sie zu fest anbindet. (달리아는 바람이 아니라 너무 꽉 묶을 때 쓰러진다)
 9. Das war eine Gewohnheit der Liebe. (사랑의 습관이었다)
 10. Schweigen ist Gift in Zeitlupe. (침묵은 슬로모션 독)
 11. Es ist nur eine Möglichkeit, keine Zusage. (가능성일 뿐 확약이 아니다)
-12. Ich warte, so lange es dauert. (얼마가 걸리든 기다릴게요)
+12. Ich warte, solange es dauert. (얼마가 걸리든 기다릴게요)
 
 **문화 노트**
 
 - **Franzbrötchen / Zimtschnecke:** 함부르크 명물 빵 “Franzbrötchen”. 베를린에서는 비슷한 시나몬 롤을 “Zimtschnecke”라고 부르기도 한다.
-- **Sprichwort-Humor:** 독일 지역 서점은 책을 쇼윈도에 쌓는 “Pyramide”로 신간을 알리는 전통이 있다.
-- **Konzernstruktur:** 독일 방송 그룹에서는 지역 방송국장의 인사이동에 Vorstand 결재가 필요한 경우가 많다.
+- **Schaufenster-Pyramide:** 서점에서는 신간을 쇼윈도에 피라미드처럼 쌓아 알리기도 한다.
+- **Konzernstruktur:** 독일의 방송 그룹에서는 중요한 인사·계약 결정에 경영진(Vorstand)의 승인이 필요할 수 있다.
 - **Köbes-Schürze:** 쾰른 맥주집 웨이터 “Köbes”의 파란 앞치마는 직업의 상징이다.
 - **Beziehungsregeln:** 독일에서는 “Klartext reden”(직설적으로 말하기)을 갈등 해결의 미덕으로 본다.
 
 **다음 화 예고 (3부 7화)**
-Lena는 매일 밤 “Gute Nacht” 한 줄만 받는다. 전화는 없다. 나흘째, Lena는 Zettelkasten 앞에서 오래된 쪽지 하나를 발견하고, Jonas는 쾰른에서 Falk의 서랍 속 낡은 카세트 하나를 열어 본다. 침묵의 주간(Funkstille), 그러나 두 사람 모두 같은 곳을 향해 걷고 있다.
+Lena는 매일 밤 “Gute Nacht” 한 줄만 받는다. 전화는 없다. 나흘째, Lena는 쪽지 벽(Zettelwand)에서 오래된 쪽지 하나를 발견하고, Jonas는 쾰른 방송국 자료실에서 Falk가 건넨 낡은 카세트를 듣게 된다. 침묵의 주간(Funkstille), 그러나 두 사람 모두 같은 곳을 향해 걷고 있다.

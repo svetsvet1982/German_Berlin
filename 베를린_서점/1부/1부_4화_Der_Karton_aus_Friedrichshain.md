@@ -94,10 +94,10 @@
 
 **문법 포인트**
 
-1. **Relativpronomen im Genitiv: dessen / deren** – *„einem Mann, dessen Großeltern man kennt“* “그 사람의 조부모를 안다면…” **dessen**(남성·중성), **deren**(여성·복수). 소유를 나타내는 관계대명사 (C1).
-2. **ob-Satz** – *„Ich habe kontrolliert, ob die Postkarte noch da ist.“* 4화에서 반복되는 구조.
+1. **Relativpronomen im Genitiv: dessen / deren** – *„einem Mann, dessen Großeltern man nur aus einer Postkarte kennt“* “그 조부모를 엽서로만 아는 남자” **dessen**(남성·중성), **deren**(여성·복수). 소유를 나타내는 관계대명사 (C1).
+2. **ob-Satz** – *„(Ich) habe dreimal kontrolliert, ob die Postkarte noch da ist.“* 2화의 *ob* 복습.
 3. **damit** (목적) – *„damit nichts knickt“* 주어가 달라서 **damit**. (3화 복습)
-4. **Wenn man fragen darf** – *wenn*절 + *dürfen*. 정중한 인용.
+4. **Wenn man fragen darf** – *wenn*절 + *dürfen*. 질문 앞에 붙이는 정중한 전제.
 5. **Nebensatz mit dass** – *„Mein Chef hat angedeutet, dass er mich übernehmen will.“* 동사 끝, *will*은 화법조동사.
 6. **Vergleich mit wie** – *„fühlt sich an wie ein Lottogewinn“* 동등 비교 **wie**.
 7. **Substantivierung** – *das Beste* (형용사 최상급의 명사화, 대문자). *etwas Neues*, *das Schönste* 등.
@@ -128,7 +128,7 @@
 
 **Lena:** Hinterhaus, fünfter Stock. Ich vermute, ohne Fahrstuhl.
 
-**Jonas:** Natürlich ohne. Altbau. Ich habe mal gezählt: zweiundneunzig Stufen.
+**Jonas:** Natürlich ohne. Altbau. Ich tippe auf zweiundneunzig Stufen.
 
 **Lena:** Ich habe die Dahlien, du den Kuchen. Wer fällt zuerst um?
 
@@ -195,7 +195,7 @@
 1. **Duzen/Siezen 규칙** – 연장자가 연소자에게 *Du*를 제안한다. *Sie* 대명사: *Sie, Ihnen, Ihr*. 사업·병원·관공서에서는 *Sie*, 같은 또래의 젊은 사람들 사이에서는 *du*가 일반적이다.
 2. **Komparativ: lockerer als** – *„lockerer als im Süden“*. 비교급에 **-er**, 비교 대상은 **als**.
 3. **fast doppelt so alt wie** – *„fast doppelt so alt wie wir“* **so + 형용사 + wie** 동등 비교, *doppelt* = 두 배.
-4. **Seit + Präsens (지속)** – *„Sie siezt ihren Nachbarn seit zwanzig Jahren.“* 2화 복습.
+4. **Seit + Präsens (지속)** – *„Meine Kollegin aus München siezt ihren Nachbarn seit zwanzig Jahren.“* 2화 복습.
 5. **Passiv Präteritum** – *„Das wurde mit der Hausordnung geregelt.“* *wurde + P.P.* 1~3화에서 반복된 패턴.
 6. **Verb mit Dativ: zustimmen, gehören, helfen, passen** – *Ich stimme dir zu.* 3격만 취하는 동사 기억.
 7. **Zahlen in Satz** – *zweiundneunzig* (92) 독일어 숫자는 **1의 자리 + und + 10의 자리**.
@@ -229,7 +229,7 @@
 
 **Lena:** Wedding! Und eine Nadel am Gesundbrunnen, ganz nah an der Bornholmer Brücke.
 
-**Jonas:** Dort, wo unsere Eltern an der Grenze standen. Das ist unheimlich.
+**Jonas:** Dort, wo dein Vater und meine Eltern an der Grenze standen. Das ist unheimlich.
 
 **Lena:** Berlin ist eben klein, wenn man die richtigen Geschichten kennt.
 
@@ -293,7 +293,7 @@
 
 **문법 포인트**
 
-1. **Konjunktiv II der Vergangenheit (조건문, B2)** – *„Wenn wir uns nicht gestritten hätten, wäre die Karte nie gelesen worden.“* **wenn + hätten/wären + Partizip II, … wäre/hätte + P.P.** 과거에 일어나지 않은 일의 가정. *gelesen worden*은 **수동태 과거분사 worden**.
+1. **Konjunktiv II der Vergangenheit (조건문, B2)** – *„Wenn wir uns nicht um das Buch gestritten hätten, wäre die Karte vielleicht nie gelesen worden.“* **wenn + hätten/wären + Partizip II, … wäre/hätte + P.P.** 과거에 일어나지 않은 일의 가정. *gelesen worden*은 **수동태 과거분사 worden**.
 2. **als würde + Infinitiv** – *„Er hat mich angesehen, als würde er jemanden erkennen.“* “마치 ~하는 것처럼.”
 3. **Modalverb müssen (Vermutung)** – *„Das müssen Willi und Hanna sein.“* 확신에 찬 추측.
 4. **Futur-Ersatz mit Präsens** – *Er kommt gleich wieder.* 가까운 미래는 현재형.
@@ -314,11 +314,11 @@
 
 **Jonas:** Und in der Schachtel lag Hannas Karte. Ich habe sie noch vor Augen: „Lieber Willi, ich komme am dritten Juli mit dem Zug aus Stettin, 14.20 Uhr. Wartest du am Bahnhof?“
 
-**Lena:** Sie hatte dieselbe Idee wie er, im selben Frühling. Nur dass sie ihre Karte abgeschickt hat.
+**Lena:** Sie hatte dieselbe Idee wie er, ein Jahr später. Nur dass sie ihre Karte abgeschickt hat.
 
 **Jonas:** Und er hat sie am Stettiner Bahnhof erwartet, mit einem Strauß Kornblumen. Hat Herr Wegener gesagt.
 
-**Lena:** Und dass Willis Postkarte verschwunden ist, erklärt er so: Seine Cousine hat nach dem Tod der Tante die Wohnung aufgelöst und das meiste an einen Trödler verkauft.
+**Lena:** Und dass Willis Postkarte bei einem Umzug verschwunden ist, erklärt er so: Seine Cousine hat nach dem Tod der Tante die Wohnung aufgelöst und das meiste an einen Trödler verkauft.
 
 **Jonas:** Und der Trödler stand letzten Sonntag im Mauerpark. Und du kamst vorbei und hast zwei Euro bezahlt. Was für ein Weg für eine Postkarte.
 
@@ -377,7 +377,7 @@
 | die Fassade, -n | (건물) 정면 | |
 | herausholen | 꺼내다 | |
 | herumblättern | 이리저리 넘겨 보다 | |
-| der Zettel, - | 쪽지 | 2화 복습 |
+| der Zettel, - | 쪽지 | 1화 복습 |
 
 **주요 표현**
 
@@ -400,8 +400,8 @@
 5. **Futur I** – *„Ich werde sie zeichnen.“* **werden + Infinitiv**. 의지·계획.
 6. **구어체 간접화법** – *Er hat gesagt, wir sollen sie behalten.* 말할 때는 Konjunktiv I 대신 직설법을 쓰는 경우가 많다 (3화 비교).
 7. **Possessivpronomen im Dativ** – *„jedem ihrer Kinder“* “그들 아이들 각각에게.” **jedem + Gen. Pl.** (B2).
-8. **Reflexiv 없는 Passiv-Ersatz** – *Man hört automatisch zu.* 일반적 “사람은 ~한다”는 **man**.
-9. **dann hast du die Hände frei** – “손이 자유로워지다.” *frei haben* 관용구.
+8. **수동 대용 표현 man** – *Man hört automatisch zu.* 일반적 “사람은 ~한다”는 **man**.
+9. **dann hast du die Hände frei** – “손이 자유로워지다.” *die Hände frei haben* 관용구.
 
 ---
 
@@ -417,7 +417,7 @@
 6. Der Ältere bietet dem Jüngeren das Du an. (연장자가 말 놓기를 제안한다)
 7. Machen Sie es sich bequem. (편히 앉으세요)
 8. Er hat mich angesehen, als würde er jemanden erkennen. (알아보는 듯 쳐다봤어요)
-9. Wenn wir uns nicht gestritten hätten, wäre die Karte nie gelesen worden. (우리가 안 다퉜더라면 그 엽서는 읽히지 않았을 거예요)
+9. Wenn wir uns nicht um das Buch gestritten hätten, wäre die Karte vielleicht nie gelesen worden. (우리가 안 다퉜더라면 그 엽서는 읽히지 않았을 거예요)
 10. Was für ein Weg für eine Postkarte! (엽서가 참 먼 길을 왔네요)
 11. Ich bin dran. / Abgemacht. (제 차례예요 / 그렇게 해요)
 12. Ich habe es noch vor Augen. (생생해요)

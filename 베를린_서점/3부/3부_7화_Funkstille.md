@@ -25,7 +25,7 @@
 
 **Jonas:** Dann ist die Wand eine Art Beichtstuhl. Ein Beichtstuhl mit Klebestreifen. Das hat Pohl gemeint, als er sagte: „Wer schreibt, atmet auch.“
 
-**Lena:** Pohl hat ein Händchen für Sätze. Ich habe den Zettel mitgenommen und in mein Notizbuch geklebt, neben den ersten Bierdeckel. Ich lese ihn jeden Abend, seit Mittwoch.
+**Lena:** Pohl hat ein Händchen für Sätze. Ich habe den Zettel mitgenommen und in mein Notizbuch geklebt, neben den ersten Bierdeckel. Ab heute will ich ihn jeden Abend lesen.
 
 **Jonas:** Und was denkst du, wenn du ihn liest?
 
@@ -57,7 +57,7 @@
 
 **Jonas:** Danke. Das habe ich lange nicht gehört. Ich glaube, ich muss lernen, dass meine Arbeit auch wichtig ist, wenn sie nicht auf einem Buchumschlag steht.
 
-**Lena:** Dann lerne es. Und ich lerne, dass ich dich nicht beim ersten Fehler zum Außenseiter erkläre. Ich lege jetzt auf, aber ich rufe morgen wieder an. Das ist ein Versprechen.
+**Lena:** Dann lerne es. Und ich lerne, dass ich dich nicht beim ersten Fehler abschreibe. Ich lege jetzt auf, aber ich rufe morgen wieder an. Das ist ein Versprechen.
 
 ### 📚 Szene 1 해설
 
@@ -83,7 +83,7 @@
 - **Ich hätte es früher sagen sollen. Aber ich dachte, die Liebe merkt es von allein.** – 쪽지의 문장. “사랑은 알아서 알아챌 줄 알았다.”
 - **Wer schreibt, atmet auch.** – “쓰는 사람은 숨도 쉰다.”
 - **Ich vermisse dich bis zur Schmerzgrenze.** – “아플 만큼 그리워.”
-- **Das ist ein Beweis, keine Entschuldigung.** – “사과가 아니라 증거야.”
+- **Es ist keine Entschuldigung, es ist ein Beweis.** – “사과가 아니라 증거야.”
 - **Aus Prinzip.** – “원칙상(그냥).”
 - **Das Vertrauen ist noch nicht ganz zurück.** – “신뢰가 아직 다 돌아오진 않았어.”
 - **Du bist jemand, der etwas bewegt.** – “넌 무언가를 움직이는 사람이야.”
@@ -91,9 +91,9 @@
 **문법 포인트**
 
 1. **obwohl** – *obwohl ich gesagt habe …* 양보.
-2. **Konjunktiv I (Wiedergabe)** – *Sie sagt, sie habe ihn nie gesehen. / Die Wand sei voll.*
+2. **Konjunktiv I (Wiedergabe)** – *Sie sagt, sie habe ihn nie gesehen. / Die Zettelwand sei voll.*
 3. **Zu + Infinitiv nach Adjektiv** – *froh, deine Stimme zu hören.*
-4. **Dass-Satz mit Infinitiv-Alternative** – *Ich habe gesagt, ich sei stolz.* 간접화법에서 *dass* 생략.
+4. **Indirekte Rede ohne „dass“** – *Ich habe gesagt, ich sei stolz auf dich.* 간접화법에서 *dass* 생략.
 5. **bis + Nebensatz** – *bis er mir die Pfote gibt.*
 6. **jemand, der …** – 부정대명사 + 관계절.
 7. **ohne dass** – *Du machst Menschen glücklich, ohne dass sie es merken.*
@@ -106,7 +106,7 @@
 
 **Lena:** Herr Falk im Keller um elf Uhr abends? Ohne Fliege?
 
-**Jonas:** Mit Fliege. Eine graue Fliege, weil er in Trauer ist. Er hat gesagt, er sei jedes Jahr am vierzehnten März hier unten. An diesem Tag ist 1991 der alte RIAS-Sprecher gestorben, der ihm das Mikrofon in die Hand gedrückt hat. Nicht Pohl, ein anderer. Ein Mann namens Werner.
+**Jonas:** Mit Fliege. Eine graue Fliege, weil er in Trauer ist. Er hat gesagt, er sei jedes Jahr am vierzehnten März hier unten. An diesem Tag ist 1991 der alte RIAS-Sprecher gestorben, der ihm das Mikrofon in die Hand gedrückt hatte. Nicht Pohl, ein anderer. Ein Mann namens Werner.
 
 **Lena:** Das wusste ich nicht. Ich dachte, Pohl sei sein einziger Lehrer.
 
@@ -118,11 +118,11 @@
 
 **Lena:** Was war auf der Kassette?
 
-**Jonas:** Eine Wetteransage von 1989, vom dritten November, wenige Tage vor dem Mauerfall. Gesprochen von Werner. Sie dauert dreißig Sekunden. Er sagt: „Morgen wird es regnerisch in Berlin, stellenweise klar. Wer einen Schirm hat, nehme ihn mit. Wer keinen hat, borge sich einen. Und wer sich zu streiten glaubt: reden Sie miteinander, bevor das Wetter umschlägt.“
+**Jonas:** Eine Wetteransage von 1989, vom dritten November, wenige Tage vor dem Mauerfall. Gesprochen von Werner. Sie dauert dreißig Sekunden. Er sagt: „Morgen wird es regnerisch in Berlin, stellenweise klar. Wer einen Schirm hat, nehme ihn mit. Wer keinen hat, borge sich einen. Und wer glaubt, streiten zu müssen: Reden Sie miteinander, bevor das Wetter umschlägt.“
 
 **Lena:** „Reden Sie miteinander, bevor das Wetter umschlägt.“ In einer Wetteransage! Wie schön.
 
-**Jonas:** Falk sagt, das war verboten, so etwas zu sagen. Werner ist damals fast entlassen worden. Aber der Hörerbrief danach hat zweihundert Seiten gefüllt. Menschen haben geschrieben, dass sie nach dieser Ansage ihre Nachbarn angerufen hätten, ihre Brüder, ihre Eltern.
+**Jonas:** Falk sagt, es sei verboten gewesen, so etwas zu sagen. Werner ist damals fast entlassen worden. Aber die Hörerbriefe danach haben zweihundert Seiten gefüllt. Menschen haben geschrieben, dass sie nach dieser Ansage ihre Nachbarn angerufen hätten, ihre Brüder, ihre Eltern.
 
 **Lena:** Eine Wetteransage, die Familien versöhnt. Das ist größer als jedes Buch. Hast du die Kassette mitgenommen?
 
@@ -140,7 +140,7 @@
 
 **Jonas:** Genau. Reden ist keine Garantie, aber es ist der einzige Anfang. Ich möchte dir etwas versprechen: Ich rede ab jetzt mit dir über alles, auch über die Dinge, die ich für unwichtig halte.
 
-**Lena:** Dann fang gleich an. Was hast du heute gegessen? Und hast du heute ein einziges Mal etwas gelacht?
+**Lena:** Dann fang gleich an. Was hast du heute gegessen? Und hast du heute ein einziges Mal gelacht?
 
 **Jonas:** Eine Stulle mit Gurke und drei Tassen Kaffee. Und ich habe gelacht, als Dirk über das Kabel gestolpert ist. Er hat sich dabei an einem Mikrofon festgehalten und gesagt: „Ich bin der Hüter des Zettelkastens, nicht des Kabels.“
 
@@ -186,9 +186,9 @@
 1. **Imperativ-Höflichkeitsform in Anweisungen** – *Reden Sie miteinander.* Sie-Imperativ.
 2. **Konjunktiv I im Radio-Stil** – *Wer einen Schirm hat, nehme ihn mit. Wer keinen hat, borge sich einen.* 격식 있는 Aufforderung(요청형 Konjunktiv I).
 3. **Konjunktiv I (indirekte Rede)** – *Er sagt, Werner habe ihm gesagt … / Er sagt, ich sei der erste Moderator …*
-4. **Plusquamperfekt** – *Er ist … gestorben, der ihm das Mikrofon in die Hand gedrückt hat.* 선행 사건.
+4. **Plusquamperfekt** – *… der ihm das Mikrofon in die Hand gedrückt hatte.* 선행 사건.
 5. **Passiv Perfekt** – *Werner ist fast entlassen worden.*
-6. **Relativsatz mit wo/Zeitangabe** – *Eine Wetteransage von 1989, vom dritten November.*
+6. **Zeitangabe mit von** – *Eine Wetteransage von 1989, vom dritten November.* 연도·날짜 표시.
 7. **Modalverb dürfen (Erlaubnis)** – *Man darf vieles weglassen.*
 
 ---
@@ -211,7 +211,7 @@
 
 **Jonas:** „Aus Lust gehen oder aus Liebe bleiben.“ Das ist ein sehr schöner Satz. Und wenn jemand aus Lust geht und aus Liebe bleibt?
 
-**Lena:** Dann hat er ein Problem, das viele Menschen gern hätten. Thomas hat übrigens angeboten, dir eine Wohnung in Lissabon zu besorgen, falls du mitkommen willst. Er sagt, er habe in der Alfama zwei Zimmer mit Meerblick im Auge.
+**Lena:** Dann hat er ein Problem, das viele Menschen gern hätten. Thomas hat übrigens angeboten, dir eine Wohnung in Lissabon zu besorgen, falls du mitkommen willst. Er sagt, er habe in der Alfama zwei Zimmer mit Blick auf den Tejo im Auge.
 
 **Jonas:** Das ist sehr großzügig. Ich muss darüber nachdenken. Aber ehrlich gesagt: Ich glaube nicht, dass ich nach Lissabon gehen kann. Nicht jetzt. Ich habe den Vertrag in Köln, die Sendung, meine Familie in Berlin.
 
@@ -219,7 +219,7 @@
 
 **Jonas:** Genau das möchte ich. Ich möchte nicht, dass du aus Rücksicht auf mich auf Lissabon verzichtest. Das wäre ein Opfer, und ein Opfer ist ein schlechter Anfang für eine Zukunft.
 
-**Lena:** Aber ich möchte auch nicht, dass du aus Rücksicht auf mich in Köln bleibst, wenn du lieber zurückwillst. Wir halten uns gegenseitig fest, ohne es zu merken. Wie bei zwei Dahlien, die man zu eng gebunden hat.
+**Lena:** Aber ich möchte auch nicht, dass du aus Rücksicht auf mich in Köln bleibst, wenn du lieber zurückwillst. Wir halten uns gegenseitig fest, ohne es zu merken. Wie zwei Dahlien, die man zu eng zusammengebunden hat.
 
 **Jonas:** Dann binden wir uns locker. Eine Schleife statt eines Knotens. Eine Schleife hält, aber man kann sie öffnen, wenn man will.
 
@@ -229,7 +229,7 @@
 
 **Lena:** Sie sind fünfundvierzig Jahre verheiratet gewesen, bis er gestorben ist. Sie sagt, die Fernbeziehung sei die beste Schule gewesen, die sie je besucht haben. Man lernt, was man sagen muss, weil man nicht einfach daneben sitzen kann.
 
-**Jonas:** Das ist ein guter Gedanke. Dann haben wir Glück: Wir haben schon vier Monate Fernbeziehung geübt, mit Briefen, Bierdeckeln und Anrufen. Wir sind Fortgeschrittene.
+**Jonas:** Das ist ein guter Gedanke. Dann haben wir Glück: Wir haben schon über zwei Monate Fernbeziehung geübt, mit Briefen, Bierdeckeln und Anrufen. Wir sind Fortgeschrittene.
 
 **Lena:** Fortgeschrittene mit einem Rückfall. Aber ich glaube, wir wachsen daran. Ich möchte dich etwas fragen, und ich möchte, dass du ehrlich antwortest, auch wenn es mir wehtut.
 
@@ -290,7 +290,7 @@
 
 **Jonas:** Freitag, neunzehnter März, siebzehn Uhr. Ich sitze auf der Bank vor dem Späti von Herrn Ali in der Kastanienallee. Ich bin vor einer Stunde aus dem Zug gestiegen. Ich hatte dich nicht gefragt, ob ich kommen darf. Ich hoffe, das ist keine Überraschung, die du hasst.
 
-**Lena:** Ich sehe dich von der anderen Straßenseite. Ich habe vor zwei Stunden eine Nachricht von Herrn Ali bekommen: „Ihr Freund sitzt auf meiner Bank. Er wirkt wie ein Hund, der auf sein Frauchen wartet.“ Ich habe gelacht und bin sofort losgelaufen.
+**Lena:** Ich sehe dich von der anderen Straßenseite. Ich habe vor zwanzig Minuten eine Nachricht von Herrn Ali bekommen: „Ihr Freund sitzt auf meiner Bank. Er wirkt wie ein Hund, der auf sein Frauchen wartet.“ Ich habe gelacht und bin sofort losgelaufen.
 
 **Jonas:** Herr Ali hat dir geschrieben? Er hat deine Nummer?
 
@@ -316,7 +316,7 @@
 
 **Lena:** Dann habe ich auch eine Wahrheit im Indikativ: Ich will, dass wir uns wieder vertrauen. Ich weiß nicht, ob ich nach Lissabon gehe. Aber ich weiß, dass ich mit dir sprechen möchte, bevor ich es weiß.
 
-**Jonas:** Das ist ein Anfang. Wir haben noch bis Ende März Zeit, ich meine, du hast bis Ende März Zeit. Und bis Ende April ich. Wir können beide offen bleiben, bis wir uns in Leipzig sehen.
+**Jonas:** Das ist ein Anfang. Wir haben noch bis Ende März Zeit, ich meine, du hast bis Ende März Zeit. Und ich bis Ende April. Wir können beide offen bleiben, bis wir uns in Leipzig sehen.
 
 **Lena:** Leipzig. Du kommst mit? Ich dachte, du arbeitest.
 
@@ -324,13 +324,13 @@
 
 **Lena:** Du hast gebucht, ohne zu fragen? Jonas!
 
-**Jonas:** Ich habe gebucht und gleichzeitig ein Ticket zum Stornieren gekauft. Eine flexible Fahrkarte. Man kann bis zwei Stunden vor der Abfahrt kostenlos zurücktreten. Das ist meine neue Methode: Ich handle, aber ich lasse dir den Ausgang offen.
+**Jonas:** Ich habe gebucht, aber eine stornierbare Karte genommen. Eine flexible Fahrkarte. Man kann bis einen Tag vor der Reise kostenlos zurücktreten. Das ist meine neue Methode: Ich handle, aber ich lasse dir den Ausgang offen.
 
 **Lena:** Das ist … ehrlich gesagt sehr klug. Und ein bisschen süß. Ich nehme den Platz neben dir. Aber ich bringe meinen Zeichenblock mit, und du darfst nicht schauen, was ich zeichne.
 
 **Jonas:** Ich schaue nicht. Ich schwöre … nein, ich schwöre nicht. Ich verspreche es, ohne Schwur.
 
-**Lena:** Das ist die richtige Formel. Und jetzt etwas Wichtiges: Ich habe seit vier Tagen nichts Warmes gegessen außer Haferbrei. Hast du Hunger?
+**Lena:** Das ist die richtige Formel. Und jetzt etwas Wichtiges: Ich habe seit vier Tagen nichts Richtiges gegessen außer Haferbrei. Hast du Hunger?
 
 **Jonas:** Ich habe Hunger wie ein Bär. Wollen wir zur Frau Yilmaz? Sie hat bestimmt noch eine Zimtschnecke übrig.
 
@@ -360,7 +360,7 @@
 **주요 표현**
 
 - **Er wirkt wie ein Hund, der auf sein Frauchen wartet.** – “주인을 기다리는 개 같아요.”
-- **Eine halbe Armlänge.** – “팔 반 뼘 거리.”
+- **Eine halbe Armlänge.** – “팔 길이 절반만큼.”
 - **Wir reden beide im Konjunktiv.** – “우리 둘 다 가정법으로만 말하네.”
 - **Ich will bei dir sein. Das ist ein Indikativ.** – “직설법으로 말할게.”
 - **Ich handle, aber ich lasse dir den Ausgang offen.** – “행동하되 출구는 열어 둘게.”
@@ -373,8 +373,8 @@
 2. **um … zu / ohne … zu** – *Ich bin nicht gekommen, um etwas zu fordern. / ohne zu fragen.*
 3. **bis + Zeitangabe** – *bis Ende März / bis Ende April.*
 4. **Perfekt mit sein** – *Ich bin aus dem Zug gestiegen.*
-5. **Plusquamperfekt-Ersatz** – *Ich hatte dich nicht gefragt.*
-6. **wegen + Dativ/Genitiv** – *wegen mir* (구어: 3격), 문어: *meinetwegen / wegen meiner.*
+5. **Plusquamperfekt** – *Ich hatte dich nicht gefragt.*
+6. **wegen + Dativ/Genitiv** – *wegen mir* (구어), 표준 문어: *meinetwegen.*
 7. **Konjunktiv I (indirekte Rede)** – *Ich habe ihr gesagt, das sei noch nicht sicher.*
 
 ---
@@ -402,7 +402,7 @@
 - **RIAS:** Rundfunk im amerikanischen Sektor. 냉전기 서베를린 방송으로 동독 청취자에게도 중요한 정보원이었다.
 - **Wetteransage:** 독일 라디오의 일기예보는 정시 뉴스 직후에 나오는 것이 관행이다(극 중 Werner의 멘트는 창작).
 - **Fernbeziehung:** 독일에서는 직장 때문에 주말 부부·주말 연인(Wochenendbeziehung)이 흔하다.
-- **Flexpreis (Deutsche Bahn):** 취소 가능한 DB 유연 요금. 극 중 “Flexpreis-Ticket”로 이해하면 된다.
+- **Flexpreis (Deutsche Bahn):** 여행 전날까지 무료로 취소할 수 있는 DB의 유연 요금. 극 중의 유연 승차권이 여기에 해당한다.
 
 **다음 화 예고 (3부 8화)**
 3월 25일, 라이프치히 도서전. 기차에서 두 사람은 나란히 앉고, 낭독 무대에서 Lena는 «Der Fuchs und die U-Bahn»의 마지막 장을 읽는다. 객석에는 Tim이 있고, 그리고 무대 뒤에는 Jonas가 숨겨 둔 서프라이즈가 있다.

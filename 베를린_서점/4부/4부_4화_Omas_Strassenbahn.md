@@ -19,7 +19,7 @@
 
 **Lena:** Du hältst inne und räusperst dich. Ich lege meine Hand auf deine, auf den Tisch. Du liest weiter, und deine Stimme ist ruhig: „Ich war auch einmal in Lissabon. Es war im Mai 1962. Ich war achtundzwanzig, und ich habe es nie jemandem erzählt, nicht einmal deinem Großvater.“
 
-**Jonas:** „Ich war damals Stewardess auf dem Frachter Fichtelberg, einem Schiff der Deutschen Handelsflotte. Wir fuhren von Rostock nach Lissabon, mit Maschinenteilen im Bauch und mit dreiundzwanzig Männern an Bord. Ich war die einzige Frau. Ich habe gekocht, gewaschen und geschwiegen. Das konnte ich gut.“
+**Jonas:** „Ich war damals Stewardess auf dem Frachter Fichtelberg, einem Schiff der Deutschen Seereederei. Wir fuhren von Rostock nach Lissabon, mit Maschinenteilen im Bauch und mit dreiundzwanzig Männern an Bord. Ich war die einzige Frau. Ich habe gekocht, gewaschen und geschwiegen. Das konnte ich gut.“
 
 **Lena:** Eine Stewardess auf einem DDR-Frachter! Das wusste ich nicht. Aber ich verstehe sofort, warum sie es nie erzählt hat: Ein Schiff der DDR, ein Hafen im Westen, eine junge Frau, die an Land gehen durfte. Das war in der Zeit der Mauer ein Wagnis. Sie muss schreckliche Angst gehabt haben.
 
@@ -39,7 +39,7 @@
 
 **Lena:** Ich drücke deine Hand. Du lässt das Blatt sinken, atmest durch und liest weiter. Draußen beginnt der Tag: Ein Lieferwagen hupt, eine Frau ruft etwas zu ihrer Nachbarin hinauf, und aus dem Treppenhaus riecht es nach gebratenem Fisch. Das Leben geht weiter, während wir mitten in einer Geschichte sitzen.
 
-**Jonas:** „Ich schreibe dir das, weil ich in der Stunde der Briefe gehört habe, wie du Menschen ermutigst, ihre Geschichten zu erzählen. Ich habe zugehört, jeden Abend, mit meinem alten Radio. Und ich habe gedacht: Dieser Junge kann etwas, was ich nie konnte. Er kann Menschen zum Sprechen bringen. Er soll es auch bei mir tun.“
+**Jonas:** „Ich schreibe dir das, weil ich seit der Stunde der Briefe höre, wie du Menschen ermutigst, ihre Geschichten zu erzählen. Ich höre zu, jeden Abend, mit meinem alten Radio. Und ich habe gedacht: Dieser Junge kann etwas, was ich nie konnte. Er kann Menschen zum Sprechen bringen. Er soll es auch bei mir tun.“
 
 **Lena:** Dann ist dieser Brief ihr Zettel an die Nachtschicht, der etwas länger geraten ist. Sie ist eine Hörerin! Sie hört deine Sendung, jeden Abend. Ich finde das so rührend, dass ich nicht weiß, wohin mit mir. Sie hat in einem Alter, in dem andere längst schlafen, auf eine Stimme aus dem Radio gewartet.
 
@@ -67,7 +67,7 @@
 |---|---|---|
 | die Stewardess, -en | 승무원(선박 포함) | |
 | der Frachter, - | 화물선 | |
-| die Handelsflotte | 상선단 | *Deutsche Handelsflotte* = 동독 상선단 |
+| die Reederei, -en | 해운 회사 | *Deutsche Seereederei* = 동독 국영 해운사 |
 | der Aufpasser, - | 감시인 | |
 | der Friedhof, -¨e | 묘지 | |
 | die Nelke, -n | 카네이션 | |
@@ -85,16 +85,16 @@
 - **Das war mein größter Fehler.** – “내 가장 큰 잘못이었다.”
 - **Die Angst wird mit jedem Jahr billiger.** – “두려움은 해가 갈수록 싸진다.”
 - **Ich habe gekocht, gewaschen und geschwiegen.** – “요리하고 빨래하고 침묵했다.”
-- **Zitternd wie ein Schulmädchen vor der Zeugnisausgabe.** – “성적표 받는 소녀처럼 떨며.”
+- **Sie zittert wie ein Schulmädchen vor der Zeugnisausgabe.** – “성적표 받는 소녀처럼 떨며.”
 - **Ich komme mit.** – 3부의 키워드가 다시 쓰인다.
 
 **문법 포인트**
 
-1. **Konjunktiv I (Brief als Zitat)** – 직접 인용이므로 직설법 유지, 그러나 *Du sagtest, sie sei zweiundneunzig* 같은 간접화법도 병행.
+1. **직접 인용 (Brief als Zitat)** – 편지는 직접 인용이므로 직설법을 그대로 유지: *„Ich war auch einmal in Lissabon.“*
 2. **Präteritum im Erlebnisbericht** – *Wir fuhren von Rostock nach Lissabon.* 
 3. **Konjunktiv II der Vergangenheit** – *Er hat geschwiegen, als er hätte sprechen sollen.*
 4. **als sei es heiß** – 비교 접속법 I.
-5. **dürfen im Präteritum** – *Ich habe es nicht gedurft / nicht durfte.*
+5. **dürfen im Präteritum** – *weil ich es nicht durfte.*
 6. **damit … nicht** – *damit es nicht gegen einen verwendet wird.* 
 7. **Passiv mit Modalverb** – *kann nicht verwendet werden.*
 
@@ -112,9 +112,9 @@
 
 **Jonas:** Die Frau bemerkt, dass du sie zeichnest, und lächelt. Sie sagt etwas auf Portugiesisch und hält dir eine Sardine hin, wie ein Geschenk. Ich verstehe nur „peixe“ und „para ti“. Du lachst und lehnst ab, aber du nimmst ihre Hand und drückst sie. Sie strahlt, als hättest du ihr eine Medaille verliehen.
 
-**Lena:** Ich sage „Obrigada“, und sie antwortet mit einem langen Satz, den ich nicht verstehe. Du übersetzt, so gut du kannst: „Sie sagt, sie hat noch nie jemanden gesehen, der Sardinen so liebevoll anschaut.“ Das ist ein Kompliment, das ich ohne Ironie annehme. Ich zeichne weiter: die Sardinen, die Hände, die Falten.
+**Lena:** Ich sage „Obrigada“, und sie antwortet mit einem langen Satz, den ich nicht verstehe. Du reimst dir den Sinn zusammen: „Sie sagt, sie hat noch nie jemanden gesehen, der Sardinen so liebevoll anschaut.“ Das ist ein Kompliment, das ich ohne Ironie annehme. Ich zeichne weiter: die Sardinen, die Hände, die Falten.
 
-**Jonas:** An der nächsten Haltestelle steigen drei Schulkinder zu, in blauen Uniformen, mit Rucksäcken, die größer sind als sie selbst. Sie drängeln sich neben uns und starren auf deinen Block. Ein Mädchen zeigt auf eine Skizze und ruft: „Raposa!“ Du hast tatsächlich nebenbei einen kleinen Fuchs gezeichnet, mit einer Zugangskarte im Maul.
+**Jonas:** An der nächsten Haltestelle steigen drei Schulkinder zu, in blauen Uniformen, mit Rucksäcken, die größer sind als sie selbst. Sie drängeln sich neben uns und starren auf deinen Block. Ein Mädchen zeigt auf eine Skizze und ruft: „Raposa!“ Du hast tatsächlich nebenbei einen kleinen Fuchs gezeichnet, mit einer Fahrkarte im Maul.
 
 **Lena:** Ich habe es nicht bemerkt. Er ist mir aus der Hand gelaufen, mitten zwischen Sardinen und Schnurrbart. Er sitzt auf der Messingstange, hat rote Ohren und ein erstauntes Gesicht. Das Mädchen kichert und flüstert ihren Freunden etwas zu, und alle drei beugen sich über den Block. Der Fuchs ist angekommen.
 
@@ -132,7 +132,7 @@
 
 **Jonas:** Sieh nur, der Fahrer schaut in den Rückspiegel und zwinkert dir zu. Er hat gesehen, dass du ihn gezeichnet hast. Er winkt mit zwei Fingern, als sagte er: „Mach weiter.“ Ich glaube, in Lissabon wird man nicht gestört, wenn man schaut und zeichnet. Man wird gegrüßt.
 
-**Lena:** Ich lege meine Hand auf deine. Wir sitzen ganz ruhig. Die Bahn macht eine letzte Kurve, und plötzlich öffnet sich das Fenster zu einer langen Mauer, hinter der Zypressen stehen, schlank und dunkel. Es ist der Friedhof. Der Fahrer ruft etwas, und die letzten Touristen steigen aus.
+**Lena:** Ich lege meine Hand auf deine. Wir sitzen ganz ruhig. Die Bahn macht eine letzte Kurve, und plötzlich gibt das Fenster den Blick auf eine lange Mauer frei, hinter der Zypressen stehen, schlank und dunkel. Es ist der Friedhof. Der Fahrer ruft etwas, und die letzten Touristen steigen aus.
 
 **Jonas:** Wir bleiben sitzen, bis alle draußen sind. Dann stehen wir auf, gehen zur Tür und steigen die zwei Stufen hinunter auf das heiße Pflaster. Die Bahn fährt ab, leer, mit klingelnder Glocke. Wir stehen vor einem großen Tor, über dem der Name des Friedhofs steht. Cemitério dos Prazeres.
 
@@ -164,7 +164,7 @@
 | die Schirmmütze | 챙 모자 | |
 | ruckeln | 덜컹거리다 | |
 | erklimmen | 기어오르다 | |
-| der Zypressenbaum | 사이프러스 | |
+| die Zypresse, -n | 사이프러스 | |
 | der Klappstuhl | 접이식 의자 | |
 | sorgfältig | 정성스럽게 | |
 | fragend | 묻는 듯한 | |
@@ -184,9 +184,9 @@
 **문법 포인트**
 
 1. **als hättest du / als sei es** – *als hättest du ihr eine Medaille verliehen. / als sei sie ein Ticket.*
-2. **Konjunktiv I (Wiedergabe)** – *Sie sagt, sie habe noch nie jemanden gesehen …*
+2. **Konjunktiv I (Wiedergabe)** – *Sie sagt, sie hat noch nie jemanden gesehen …* (문어체: *sie habe*)
 3. **Relativsatz mit wo** – *eine Stelle, wo der alte Mann stand.*
-4. **Partizip I als Attribut** – *eine fragende Frau, klingelnde Glocke.*
+4. **Partizip I als Attribut** – *fragend ansehen, mit klingelnder Glocke.*
 5. **Modalverb im Konjunktiv II** – *Man könnte die Wäsche berühren.*
 6. **Zeit: vor sechzig Jahren** – 전치사 vor + 3격.
 7. **zum Schluss** – 문두 시간 표현.
@@ -199,13 +199,13 @@
 
 **Jonas:** Es klingelt dreimal, viermal. Dann erscheint ein Bild: Oma Gerda in ihrem Sessel in Pankow, mit der Wolldecke über den Knien, dem blauen Cardigan und einem Teller Kekse auf dem Beistelltisch. Hinter ihr tickt die Standuhr. Sie sieht klein aus, aber ihr Blick ist so scharf wie eh und je.
 
-**Lena:** Sie sagt etwas, und du übersetzt für mich, obwohl ich sie verstehe: „Wo bist du? Ich sehe nur Himmel.“ Du drehst das Handy so, dass sie den Fluss sehen kann. Sie keucht und hält die Hand vor den Mund. Sie sagt: „Das ist der Tejo. Ich erkenne ihn. Er ist breiter, als ich ihn in Erinnerung habe.“
+**Lena:** Sie sagt etwas, und du wiederholst es für mich, obwohl ich sie gut verstehe: „Wo bist du? Ich sehe nur Himmel.“ Du drehst das Handy so, dass sie den Fluss sehen kann. Sie schnappt nach Luft und hält die Hand vor den Mund. Sie sagt: „Das ist der Tejo. Ich erkenne ihn. Er ist breiter, als ich ihn in Erinnerung habe.“
 
 **Jonas:** Ich sage: „Oma, wir waren heute da. In der Linie 28. Auf dem Friedhof. Ich habe die Nelke hingelegt und es laut gesagt.“ Sie schweigt. Ich sehe, wie sich ihre Lippen bewegen, ohne dass ein Ton herauskommt. Dann sagt sie, leise: „Du hast es gesagt?“ Ich sage: „Ja, Oma. Gerda war hier.“
 
-**Lena:** Ich sehe, wie sie die Augen schließt. Eine Träne läuft über die Wange, in eine tiefe Falte, und folgt dem Weg wie ein Fluss in seinem alten Bett. Sie öffnet die Augen und sagt etwas, das du übersetzt: „Sechzig Jahre habe ich darauf gewartet, dass es jemand sagt. Und jetzt höre ich es von dir.“
+**Lena:** Ich sehe, wie sie die Augen schließt. Eine Träne läuft über die Wange, in eine tiefe Falte, und folgt dem Weg wie ein Fluss in seinem alten Bett. Sie öffnet die Augen und sagt etwas, das du wiederholst: „Sechzig Jahre habe ich darauf gewartet, dass es jemand sagt. Und jetzt höre ich es von dir.“
 
-**Jonas:** Ich sehe es auch. Auf dem Bildschirm sind ihre Hände ineinander gelegt, die alten Finger, die nie Ringe getragen haben, nur einen schmalen Goldreif am Ringfinger. Sie dreht ihn, wie sie es immer tut, wenn sie nervös ist. Ich frage mich, wie oft sie in diesen Jahren allein an diesem Ring gedreht hat.
+**Jonas:** Ich sehe es auch. Auf dem Bildschirm sind ihre Hände ineinander gelegt, die alten Finger, die nie Schmuck getragen haben außer einem schmalen Goldreif am Ringfinger. Sie dreht ihn, wie sie es immer tut, wenn sie nervös ist. Ich frage mich, wie oft sie in diesen Jahren allein an diesem Ring gedreht hat.
 
 **Lena:** Ich frage mich, wie oft sie dabei an eine gelbe Bahn gedacht hat. Manche Erinnerungen sind wie Steine in der Tasche: Man trägt sie jahrzehntelang mit sich herum, und erst wenn man sie herausholt, merkt man, wie schwer sie waren und wie warm.
 
@@ -217,7 +217,7 @@
 
 **Lena:** Das ist der schönste Satz, den ich je gehört habe. Aus dem Mund einer Zweiundneunzigjährigen, über ein Erlebnis von vor sechzig Jahren. Ich denke an meinen Vater, an seinen Brief, an die Frage nach dem Gehen und Bleiben. Wie viele Menschen haben solche Geschichten im Schrank, hinter Wäsche und Fotos!
 
-**Jonas:** Oma Gerda erzählt weiter: Wie sie zwischen den Männern auf dem Schiff gesessen hat, mit einem Päckchen Zigaretten, die sie nicht rauchte, nur um beschäftigt zu wirken. Wie sie in Lissabon zum ersten Mal Orangen aus dem Baum pflückte. Wie ein junger Mann ihr auf der Straße etwas zurief, das sie nicht verstand.
+**Jonas:** Oma Gerda erzählt weiter: Wie sie zwischen den Männern auf dem Schiff gesessen hat, mit einem Päckchen Zigaretten, die sie nicht rauchte, nur um beschäftigt zu wirken. Wie sie in Lissabon zum ersten Mal Orangen vom Baum pflückte. Wie ein junger Mann ihr auf der Straße etwas zurief, das sie nicht verstand.
 
 **Lena:** Ein junger Mann? Ich spitze die Ohren. Auch Oma Gerda bemerkt es und lächelt verlegen. Sie sagt: „Ja, ein junger Mann. Er war Straßenbahnfahrer, mit schwarzem Haar und einem Lachen wie ein Sonnenstrahl. Er hat mir am dritten Tag eine Fahrkarte in die Hand gedrückt und gesagt: Para si. Für Sie.“
 
@@ -227,21 +227,21 @@
 
 **Jonas:** Ich lache mit, obwohl mir die Tränen kommen. Es ist, als sähe ich meine Großmutter zum ersten Mal ohne die Schutzschicht, die sie ein Leben lang getragen hat. Unter dem blauen Cardigan steckt ein Mädchen mit Zöpfen, das nie aufgehört hat, aus dem Fenster zu schauen.
 
-**Lena:** Ein Mädchen mit Zöpfen am Fenster, das ist das Bild für den Anfang der Raposa. Ich muss es zeichnen. Sag es ihr, bitte: Der Fuchs bekommt einen Zopf, wenn sie einverstanden ist. Ein ganz kleiner, rot und gelb, in den Farben der Linie 28.
+**Lena:** Ein Mädchen mit Zöpfen am Fenster, das ist das Bild für den Anfang der Raposa. Ich muss es zeichnen. Sag es ihr, bitte: Der Fuchs bekommt einen Zopf, wenn sie einverstanden ist. Einen ganz kleinen, rot und gelb, in den Farben der Linie 28.
 
-**Jonas:** Das ist eine wunderbare Unterscheidung. Ich sage: „Oma, hättest du bleiben können? Hättest du damals in Lissabon bleiben können?“ Sie schweigt lange. Dann sagt sie: „Ja. Wahrscheinlich ja. Ich hätte nur nicht mehr zurückkönnen. Meine Mutter war krank. Ich hätte sie allein gelassen. Ich bin zurückgegangen.“
+**Jonas:** Das ist eine wunderbare Idee. Ich sage: „Oma, hättest du bleiben können? Hättest du damals in Lissabon bleiben können?“ Sie schweigt lange. Dann sagt sie: „Ja. Wahrscheinlich ja. Ich hätte nur nicht mehr zurückkönnen. Meine Mutter war krank. Ich hätte sie allein gelassen. Ich bin zurückgegangen.“
 
 **Lena:** Ich sehe, dass du den Atem anhältst. Ich lege meine Hand auf dein Knie. Oma Gerda fährt fort: „Ich habe es nie bereut. Ich habe deinen Opa getroffen, euren Vater bekommen, euch alle. Es war ein gutes Leben. Aber manchmal, an stillen Abenden, sehe ich die gelbe Bahn und frage mich, wer ich in Lissabon geworden wäre.“
 
-**Jonas:** „Wer ich geworden wäre.“ Das ist die Frage, die jeder von uns manchmal stellt. Ich sehe zu Lena und weiß, dass sie dasselbe denkt: Wir stehen beide an einer Weggabelung, die Oma Gerda vor sechzig Jahren hatte. Nur dass wir sie gemeinsam gehen können, und sie musste allein.
+**Jonas:** „Wer ich geworden wäre.“ Das ist die Frage, die jeder von uns manchmal stellt. Ich sehe dich an und weiß, dass du dasselbe denkst: Wir stehen beide an der Weggabelung, an der Oma Gerda vor sechzig Jahren stand. Nur dass wir gemeinsam weitergehen können, und sie musste es allein.
 
-**Lena:** Ich sage zu ihr: „Frau Brandt, wir wollten Ihnen danken. Dafür, dass Sie den Brief geschrieben haben.“ Sie winkt ab. Sie sagt: „Nenn mich Gerda, Kind. Und danke du mir nicht. Danke dem Radio. Ohne die Nachtschicht hätte ich mich nie getraut.“ Ich sage: „Dann danken wir der Nachtschicht.“
+**Lena:** Ich sage zu ihr: „Frau Brandt, wir wollten Ihnen danken. Dafür, dass Sie den Brief geschrieben haben.“ Sie winkt ab. Sie sagt: „Nenn mich Gerda, Kind. Und dank nicht mir. Dank dem Radio. Ohne die Nachtschicht hätte ich mich nie getraut.“ Ich sage: „Dann danken wir der Nachtschicht.“
 
 **Jonas:** Oma Gerda sagt: „Ich habe noch eine Bitte, Jonas. Ich möchte gern deinen Vater anrufen und ihm von der Fahrkarte erzählen. Aber ich traue mich nicht allein. Würdest du mit mir sprechen, bevor ich ihn anrufe? Am Sonntag, vielleicht?“ Ich sage: „Am Sonntag rufe ich ihn an. Und wenn du willst, rufst du hinterher an.“
 
 **Lena:** Sie nickt zufrieden. Sie sagt: „Ich habe viele Jahre in der Küche gesessen und geglaubt, dass das Leben vorbei ist. Dabei fängt es erst an, wenn man anfängt zu reden. Bring mir ein Foto von der Bahn mit, Jonas. Und sag der Lena, sie soll mir einen Fuchs malen. Einen mit Schnurrbart.“
 
-**Jonas:** Ich lache. „Einen Fuchs mit Schnurrbart, Oma?“ Sie sagt: „Ja. Wie der Straßenbahnfahrer.“ Lena sagt: „Ich male ihn. Und er bekommt eine Fahrkarte im Maul.“ Oma Gerda strahlt und winkt. Dann sagt sie: „Gute Nacht, ihr Kinder“, obwohl es erst drei Uhr nachmittags ist.
+**Jonas:** Ich lache. „Einen Fuchs mit Schnurrbart, Oma?“ Sie sagt: „Ja. Wie der Straßenbahnfahrer.“ Du sagst: „Ich male ihn. Und er bekommt eine Fahrkarte im Maul.“ Oma Gerda strahlt und winkt. Dann sagt sie: „Gute Nacht, ihr Kinder“, obwohl es erst Nachmittag ist.
 
 **Lena:** Sie beendet das Gespräch, und der Bildschirm wird schwarz. Wir sitzen noch lange da, nebeneinander, schweigend. Der Kaffee ist kalt geworden. Die Sonne hat sich hinter das Nachbardach geschoben. Ich lege den Kopf auf deine Schulter und sage: „Ich glaube, wir haben gerade einen Menschen gerettet.“
 
@@ -252,7 +252,7 @@
 | 독일어 | 뜻 | 비고 |
 |---|---|---|
 | der Cardigan | 카디건 | |
-| keuchen | 숨이 차다 | |
+| nach Luft schnappen | 숨을 훅 들이켜다 | |
 | die Falte, -n | 주름 | |
 | das Bett (Flussbett) | 강바닥 | 비유 |
 | erstaunlich | 놀라운 | |
@@ -260,7 +260,7 @@
 | die Schildkröte | 거북이 | |
 | die Weggabelung | 갈림길 | |
 | bereuen | 후회하다 | |
-| winken ab | 손사래 치다 | |
+| abwinken | 손사래 치다 | |
 | beschäftigt wirken | 바빠 보이다 | |
 | die Zigarette, -n | 담배 | |
 
@@ -271,18 +271,18 @@
 - **Dabei fängt das Leben erst an, wenn man anfängt zu reden.** – “말을 시작할 때 삶이 시작된다.”
 - **Wer ich geworden wäre.** – “내가 어떤 사람이 되었을까.”
 - **Nicht in ihn, sondern in die Fahrt.** – “그 남자가 아니라 그 여정과 사랑에 빠졌다.”
-- **Danke dem Radio.** – “라디오에게 감사해라.”
+- **Dank dem Radio.** – “라디오에게 감사해라.”
 - **Wir haben einen Menschen gerettet.** – “한 사람을 구했어.”
 
 **문법 포인트**
 
 1. **Konjunktiv II – Vergangenheit** – *Wer ich geworden wäre. / Ich hätte nicht zurückkönnen.*
-2. **Plusquamperfekt** – *Ich hatte nicht gewusst, dass …*
+2. **Perfekt mit nie** – *Ich habe nie erfahren, wie er hieß.*
 3. **Satzbau: nicht in …, sondern in …** – 대조.
 4. **wenn man anfängt zu reden** – *anfangen + zu-Infinitiv.*
 5. **würdest du + Infinitiv** – *Würdest du mit mir sprechen?* 정중한 부탁.
-6. **Imperativ + Dativ** – *Danke du mir nicht.*
-7. **obwohl** – *obwohl es erst drei Uhr ist.*
+6. **Imperativ + Dativ** – *Dank nicht mir.*
+7. **obwohl** – *obwohl es erst Nachmittag ist.*
 
 ---
 
@@ -310,7 +310,7 @@
 
 **Jonas:** Als ich fertig bin, sagt Dieter: „Das habe ich nicht gewusst.“ Dann, nach einer langen Pause: „Das hat sie mir nie erzählt.“ Ich sage: „Sie hat es keinem erzählt, Papa. Sie hat gesagt, es war ihr größter Fehler, dass sie dir das Schweigen beigebracht hat. Sie sagt, es tut ihr leid.“
 
-**Lena:** Ich höre dein Schweigen, und ich höre, wie schwer es ist. Du presst die Lippen zusammen, damit du nicht schnaufst. Ich weiß, was du jetzt fühlst: dieses Zerren zwischen dem Wunsch, etwas zu sagen, und der Angst, dass es zerbricht, sobald es ausgesprochen ist.
+**Lena:** Ich höre dein Schweigen, und ich höre, wie schwer es ist. Du presst die Lippen zusammen, damit du nicht schluchzt. Ich weiß, was du jetzt fühlst: dieses Zerren zwischen dem Wunsch, etwas zu sagen, und der Angst, dass es zerbricht, sobald es ausgesprochen ist.
 
 **Jonas:** Ich schlucke und sage: „Papa, ich verstehe das. Ich habe es auch gelernt, das Schweigen. Ich war sehr gut darin. Bis ich Lena traf, die jede meiner Pausen gehört hat. Sie sagte einmal: Du schluckst, bevor du etwas sagst. Das ist kein Fehler, das ist Respekt.“
 
@@ -328,11 +328,11 @@
 
 **Lena:** Ich öffne die Tür weit und krabble hinüber, auf den Knien. Ich setze mich neben dich, lege den Arm um dich, und du lehnst den Kopf an meine Schulter. Du hältst das Handy zwischen uns. Wir weinen beide, ohne Scham. Dein Vater am Hörer sagt: „Ist jemand bei dir?“
 
-**Jonas:** Ich sage: „Ja, Papa. Lena ist bei mir.“ Er sagt: „Dann bin ich froh. Grüß sie von mir. Ich habe sie im Radio gehört. Sie hat eine gute Stimme. Das hat deine Oma auch gesagt.“ Du lachst unter Tränen. Ich sage: „Papa, wir kommen im Sommer nach Berlin. Du lernst sie kennen.“
+**Jonas:** Ich sage: „Ja, Papa. Lena ist bei mir.“ Er sagt: „Dann bin ich froh. Grüß sie von mir. Ich habe sie im Radio gehört. Sie hat eine gute Stimme. Das hat deine Oma auch gesagt.“ Du lachst unter Tränen. Ich sage: „Papa, wir kommen im Sommer nach Berlin. Dann lernst du sie richtig kennen.“
 
-**Lena:** Dein Vater sagt: „Ich lerne sie kennen. Bringt Zettel mit.“ Das ist überraschend. Ich frage leise: „Zettel?“ Du fragst weiter, und er sagt: „Ja. Ich möchte auch einen schreiben. Nur einen. Für Oma. Ich weiß schon, was drauf steht.“ Du schaust mich an. Und ich sehe in deinem Gesicht ein Strahlen.
+**Lena:** Dein Vater sagt: „Gern. Bringt Zettel mit.“ Das ist überraschend. Ich frage leise: „Zettel?“ Du fragst weiter, und er sagt: „Ja. Ich möchte auch einen schreiben. Nur einen. Für Oma. Ich weiß schon, was draufsteht.“ Du schaust mich an. Und ich sehe in deinem Gesicht ein Strahlen.
 
-**Jonas:** Ich sage: „Papa, ich schicke dir morgen einen Zettel per Post. Du kannst ihn ausfüllen. Und Oma wartet auf deinen Anruf, heute Nachmittag.“ Er sagt: „Ich rufe sie an. Vielleicht gehe ich auch hin, nach Pankow. Ich brauche nur zehn Minuten mit dem Rad.“ Wir lachen beide, unter Tränen, über diese Selbstverständlichkeit.
+**Jonas:** Ich sage: „Papa, ich schicke dir morgen einen Zettel per Post. Du kannst ihn ausfüllen. Und Oma möchte heute Nachmittag mit dir sprechen.“ Er sagt: „Ich rufe sie an. Vielleicht fahre ich auch zu ihr. Mit dem Rad brauche ich nur zehn Minuten.“ Wir lachen beide, unter Tränen, über diese Selbstverständlichkeit.
 
 **Lena:** Das Gespräch endet mit einem „Tschüss, mein Junge.“ Und mit einem zweiten „Tschüss“, das nicht hastig war, sondern lang gezogen, als wolle er es nicht beenden. Du legst auf und lässt das Handy sinken. Wir sitzen beide da, zwei Menschen auf dem Boden, in einem Zimmer, in dem die Morgensonne alles golden färbt.
 
@@ -365,17 +365,17 @@
 - **Sie braucht sich nicht zu entschuldigen.** – “사과할 필요 없다.”
 - **Ich habe es nur nie verstanden.** – “이해한 적이 없었을 뿐.”
 - **Bringt Zettel mit.** – “쪽지를 가져오렴.”
-- **Ich bin in Rufweite.** – (Lena의 태도) “부르면 닿는 곳에 있어.”
+- **Ein Wachposten, der nichts bewacht, nur dabei ist.** – (Lena의 모습) “아무것도 지키지 않고 곁에만 있는 보초.”
 
 **문법 포인트**
 
 1. **Konjunktiv II – Vermutung** – *Ich habe Angst, er hätte aufgelegt.*
-2. **Konjunktiv I (Wiedergabe)** – *Sie sagt, es sei ihr größter Fehler gewesen.*
+2. **Konjunktiv I (Wiedergabe)** – *Ich glaube, die Verbindung sei abgebrochen.*
 3. **solange** – *solange du da bist.*
-4. **nicht … sondern (Frage)** – *Es war nicht hastig, sondern lang gezogen.*
+4. **nicht … sondern** – *das nicht hastig war, sondern lang gezogen.*
 5. **zu + Infinitiv** – *Sie braucht sich nicht zu entschuldigen.*
 6. **Imperativ** – *Erzähl. Grüß sie von mir. Bringt Zettel mit.*
-7. **Perfekt für Ereignis, Präteritum im Erzählen** – *Ich bin auf den Flur gegangen und habe dreimal gesagt …*
+7. **Perfekt für Ereignis, Präteritum im Erzählen** – *Ich bin auf den Flur gegangen und habe dreimal laut gesagt …*
 
 ---
 
@@ -392,17 +392,17 @@
 7. Ich habe mich zum ersten Mal wie ein Mensch gefühlt, der selbst entscheiden darf, wohin er fährt. (스스로 행선지를 정하는 사람이 된 기분)
 8. Dabei fängt das Leben erst an, wenn man anfängt zu reden. (말을 시작할 때 삶이 시작된다)
 9. Wer ich geworden wäre. (내가 어떤 사람이 되었을까)
-10. Ich habe es nie verstanden. (이해한 적이 없다)
+10. Ich habe es nur nie verstanden. (이해한 적이 없었을 뿐)
 11. Ich bin Vater. (나는 아버지다)
 12. Ich bin stolz auf dich. Das sage ich jetzt. (자랑스럽다. 지금 말한다)
 
 **문화 노트**
 
-- **Deutsche Handelsflotte der DDR (Deutfracht/Seereederei):** 동독 상선단은 서방 항구에도 기항했으며, 선원은 상륙 시 집단 행동과 감시 대상이었다(극 중 사건은 허구).
+- **Deutsche Seereederei (DSR, 동독):** 동독 상선단은 서방 항구에도 기항했으며, 선원은 상륙 시 집단 행동과 감시 대상이었다(극 중 사건은 허구).
 - **Friedhof Prazeres:** 리스본 서부의 대형 묘지. 28번 전차의 종점 근처에 있으며, 작은 가족 묘실이 마을처럼 이어진다.
 - **Nelkenrevolution:** 1974년 포르투갈 무혈 혁명. 붉은 카네이션이 상징이다. Gerda의 1962년은 그 이전, 살라자르 독재 시절이다.
 - **Linha 28:** 리스본의 노란 전차. 소매치기가 많아 가방을 조심하라는 안내가 따른다.
-- **„Stunde der Briefe“:** 극 중 Gerda가 즐겨 듣는 편지 낭독 프로그램(허구).
+- **„Stunde der Briefe“:** 지난 섣달그믐 «Nachtschicht» 생방송에서 Gerda가 출연했던 편지 코너(허구).
 
 **다음 화 예고 (4부 5화)**
 Jonas와 Lena는 «Noite dos Bilhetes»(쪽지의 밤)를 열기로 한다. 리스본 최초의 쪽지 모임. Dona Amélia는 파두를, Tiago는 달리아를 가져온다. 그러나 행사 전날 밤, Lena의 휴대폰에 낯선 번호로 한 통의 메시지가 도착한다. 보낸 사람: Mira. 그녀가 지닌 소식은 Berlin 아틀리에에 관한 것이다.

@@ -13,15 +13,15 @@
 
 **Jonas:** Es ist seltsam. Gestern waren wir noch sechs Menschen in drei Zimmern, und jetzt sind wir zwei. Ich sehe das Sofa, auf dem mein Vater geschlafen hat, die Decke ordentlich gefaltet. Er hat sogar das Kissen aufgeschüttelt, wie ein Soldat. Auf dem Tisch liegt ein Zettel in seiner steifen Schrift: „Danke für alles. Papa.“
 
-**Lena:** Er hat auch mir einen hingelegt. Neben die Kaffeetasse, auf der Küchenanrichte. Da steht: „Lena, passen Sie auf ihn auf. Er schluckt zu viel.“ Ich muss lachen und weinen zugleich. Dieter hat mich in vier Tagen genau durchschaut. Ich glaube, er hat sich vorher in mein Notizbuch verguckt, als ich nicht hinsah.
+**Lena:** Er hat auch mir einen hingelegt. Auf die Küchenanrichte, neben die Kaffeetasse. Da steht: „Lena, pass auf ihn auf. Er schluckt zu viel.“ Ich muss lachen und weinen zugleich. Dieter hat mich in wenigen Tagen genau durchschaut. Ich glaube, er hat heimlich in mein Notizbuch geguckt, als ich nicht hinsah.
 
-**Jonas:** Das ist sein Stil. Er schreibt, was er nicht sagen kann. Ich habe in meinem Rucksack auch einen gefunden, ganz unten, zwischen den Socken. Da steht nur: „Nr. 48 bringe ich im September mit.“ Er plant schon die nächste Kassette. Ich glaube, ich habe in meinem Leben nie so viel von ihm bekommen wie in dieser Woche.
+**Jonas:** Das ist sein Stil. Er schreibt, was er nicht sagen kann. Ich habe in meinem Rucksack auch einen gefunden, ganz unten, zwischen den Socken. Da steht nur: „Nr. 48 kommt noch.“ Er plant schon die nächste Kassette. Ich glaube, ich habe in meinem Leben nie so viel von ihm bekommen wie in dieser Woche.
 
-**Lena:** Und ich nie so viel von deiner Familie. Ich habe Katrin gestern Abend zugeflüstert, ich möchte sie bald in Berlin wiedersehen, bei einem Frühstück. Sie hat mich umarmt und gesagt: „Ich habe mir immer eine Schwester gewünscht.“ Ich bin noch ganz benommen. Wir sind uns in drei Tagen näher gekommen als andere in drei Jahren.
+**Lena:** Und ich nie so viel von deiner Familie. Ich habe Katrin gestern Abend zugeflüstert, ich möchte sie bald in Berlin wiedersehen, bei einem Frühstück. Sie hat mich umarmt und gesagt: „Ich habe mir immer eine Schwester gewünscht.“ Ich bin noch ganz benommen. Wir sind uns in einer Woche nähergekommen als andere in drei Jahren.
 
 **Jonas:** So ist das mit Familien. Entweder sie sind weit weg, oder sie sind plötzlich überall. Ich habe das Gefühl, dass der Rest unseres Lebens aus Besuchen bestehen wird, die kommen und gehen, und aus Zetteln, die dazwischen liegen. Das ist eine schöne Vorstellung, finde ich. Es hat nichts Endgültiges.
 
-**Lena:** Komm, wir räumen auf. Ich möchte die Wohnung so verlassen, wie wir sie vorgefunden haben, nein, schöner. Dona Amélia soll nicht denken, wir seien Schlampen. Ich nehme das Wohnzimmer, du die Küche. Und das Schlafzimmer machen wir zusammen. Okay? Und danach packen wir die Koffer.
+**Lena:** Komm, wir räumen auf. Ich möchte die Wohnung so verlassen, wie wir sie vorgefunden haben, nein, schöner. Dona Amélia soll nicht denken, wir seien Schlamper. Ich nehme das Wohnzimmer, du die Küche. Und das Schlafzimmer machen wir zusammen. Okay? Und danach packen wir die Koffer.
 
 **Jonas:** Okay. Ich fange mit dem Geschirr an. Aber vorher sage ich dir etwas: Ich habe seit gestern Nacht eine Melodie im Kopf. Sie geht nicht weg. Es ist die Melodie von Dona Amélias Fado. Ich glaube, ich muss sie in ein Lied verwandeln. Ein deutsches, mit Berliner Text. Vielleicht für die erste Sendung nach unserer Rückkehr.
 
@@ -33,9 +33,9 @@
 
 **Jonas:** Gern. Ich diktiere, du schreibst. Wir machen zwei Strophen und einen Refrain. Der Refrain geht so: „Gerda war hier, und sie ist zurück. Hajü war hier, und er kommt zurück. Und wer geht, geht nie ganz fort, solange einer sagt: Ich komme mit.“ Das ist zu pathetisch, oder?
 
-**Lena:** Es ist pathetisch, aber es ist wahr. Und in einem Lied darf man pathetisch sein. Bei Fado ist Pathos Pflicht. Ich ändere nur ein Wort: Statt „nie ganz fort“ schreibe ich „nie ganz weg“. Das klingt nach Berlin, nach Küchentisch. Ich singe es dir vor. Hör zu.
+**Lena:** Es ist pathetisch, aber es ist wahr. Und in einem Lied darf man pathetisch sein. Beim Fado ist Pathos Pflicht. Ich ändere nur ein Wort: Statt „nie ganz fort“ schreibe ich „nie ganz weg“. Das klingt nach Berlin, nach Küchentisch. Ich singe es dir vor. Hör zu.
 
-**Jonas:** Du singst es, schief und leise, mit zitternder Stimme. Es klingt nicht schön, und es ist das Schönste, was ich je gehört habe. Ich lege den Stift weg und höre dir zu. Als du fertig bist, sagst du: „Und? Soll ich weiter singen?“ Ich sage: „Bitte nie aufhören.“
+**Jonas:** Du singst es, schief und leise, mit zitternder Stimme. Es klingt nicht schön, und es ist das Schönste, was ich je gehört habe. Ich lege den Stift weg und höre dir zu. Als du fertig bist, sagst du: „Und? Soll ich weitersingen?“ Ich sage: „Bitte nie aufhören.“
 
 **Lena:** Haha, das gilt nicht, du bist voreingenommen. Aber ich nehme das Kompliment. Wir räumen weiter. Ich nehme die Bücher aus dem Regal, den Pessoa, die Kinderbücher von Sol & Mar, das Wörterbuch. Auf der Innenseite von Pessoa steht noch der Bleistiftsatz: „Wer nie weggeht, kommt auch nie an.“
 
@@ -51,7 +51,7 @@
 
 **Lena:** Ich bin nicht mehr verlegen. Papa hat mich geheilt. Er hat gesagt, wer mit Pflanzen redet, ist kein Spinner, sondern jemand, der zuhört. Und das kann ich inzwischen. Ich habe mehr gelernt in diesen sechs Wochen als in sechs Jahren: Zuhören, Warten, Sagen. Das sind die drei Dinge, die ich mitnehme.
 
-**Jonas:** Zuhören, Warten, Sagen. Das ist eine schöne Dreiheit. Ich notiere sie auf einem Zettel und klebe ihn an den Türrahmen, über die offene Tür. Dort steht jetzt: „Hören. Warten. Sagen.“ Von oben herab sieht es aus wie ein Gedicht. Und ich weiß: Wenn wir gehen, bleibt es hier, für den nächsten.
+**Jonas:** Zuhören, Warten, Sagen. Das ist eine schöne Dreiheit. Ich notiere sie auf einem Zettel und klebe ihn an den Türrahmen, über die offene Tür. Dort steht jetzt: „Zuhören. Warten. Sagen.“ Von unten sieht es aus wie ein Gedicht. Und ich weiß: Wenn wir gehen, bleibt es hier, für den nächsten.
 
 **Lena:** Es klopft an der Tür. Wir erschrecken beide. Es ist Dona Amélia, in ihrem besten Kleid, mit einem Korb voller Zettel. Sie sagt etwas, schnell und aufgeregt, und zeigt auf ihre Uhr. Ich verstehe: „Hoje à noite.“ Heute Abend. Dann sagt sie ein Wort, das ich schon kenne: „Festa.“ Fest.
 
@@ -67,10 +67,10 @@
 |---|---|---|
 | benommen | 얼떨떨한 | |
 | aufschütteln | (쿠션을) 털어 부풀리다 | |
-| sich verschauen | 훔쳐보다 | |
+| gucken (in + A) | 들여다보다 | 구어 |
 | verfliegen | 날아가 버리다 | |
 | voreingenommen | 선입견 있는 | |
-| pathetisch | 비장한 | |
+| pathetisch | 감정이 과하게 실린 | |
 | die Girlande, -n | 꽃줄 장식 | |
 | der Lampion, -s | 등롱 | |
 | die Dreiheit | 삼박자(세 가지) | |
@@ -83,17 +83,17 @@
 - **Er schreibt, was er nicht sagen kann.** – Dieter의 방식.
 - **Wer geht, geht nie ganz weg, solange einer sagt: Ich komme mit.** – 노래 가사.
 - **Und wer ankommt, muss auch gehen können.** – 페소아 시집에 덧붙인 문장.
-- **Hören. Warten. Sagen.** – 문틀 위에 붙인 세 단어.
+- **Zuhören. Warten. Sagen.** – 문틀 위에 붙인 세 단어.
 - **Hoje à noite. Festa.** – 포르투갈어 “오늘 밤. 파티.”
 - **Chora, chora.** – “울어요, 울어요.”
-- **Sie sind sich in drei Tagen näher gekommen als andere in drei Jahren.** – 가족의 친밀.
+- **Wir sind uns in einer Woche nähergekommen als andere in drei Jahren.** – 가족의 친밀.
 
 **문법 포인트**
 
-1. **Konjunktiv II – sie seien / wir seien** – *Dona Amélia soll nicht denken, wir seien Schlampen.* (간접화법 Konj. I)
-2. **Wenn-Satz ohne wenn** – *Hör zu.* 명령 + 생략.
+1. **Konjunktiv I – wir seien** – *Dona Amélia soll nicht denken, wir seien Schlamper.* (간접화법)
+2. **Imperativ** – *Schreib sie auf, bevor sie verfliegt.*
 3. **statt … schreibe ich** – *Statt „nie ganz fort“ schreibe ich „nie ganz weg“.*
-4. **nicht … sondern** – *nicht Spinner, sondern jemand, der zuhört.*
+4. **nicht … sondern / kein … sondern** – *kein Spinner, sondern jemand, der zuhört.*
 5. **Perfekt / Präteritum in der Rückschau** – *Der Flug ging um sechs.*
 6. **ohne + zu / ohne dass** – *ohne uns zu fragen.*
 7. **Relativsatz** – *die Menschen, die unser Abschiedsfest vorbereiten.*
@@ -104,23 +104,23 @@
 
 **Jonas:** Samstag, zwölfter Juni, siebzehn Uhr. Die Gasse hat sich verwandelt. Von Fenster zu Fenster, von Haus zu Haus, hängen Wäscheleinen voller Zettel in allen Farben. Lampions in Rot, Gelb und Blau schaukeln im Wind. Auf dem Boden liegen Kissen, und in der Mitte steht ein langer Tisch, der sich unter Tellern und Schüsseln biegt. Es sieht aus wie ein Märchenfest.
 
-**Lena:** Ich stehe in der Haustür und kann nicht glauben, was ich sehe. Zweihundert Zettel hängen an den Leinen, und auf jedem steht ein Satz, in verschiedenen Handschriften, in Portugiesisch und Deutsch und Englisch. Ich lese einen, direkt vor meiner Nase: „Obrigada por ter chegado.“ Danke, dass du gekommen bist.
+**Lena:** Ich stehe in der Haustür und kann nicht glauben, was ich sehe. Zweihundert Zettel hängen an den Leinen, und auf jedem steht ein Satz, in verschiedenen Handschriften, auf Portugiesisch, Deutsch und Englisch. Ich lese einen, direkt vor meiner Nase: „Obrigada por ter chegado.“ Danke, dass du gekommen bist.
 
 **Jonas:** Ich lese einen anderen, auf Deutsch, in kindlicher Schrift: „Lena, du hast den Fuchs gemalt, der mein Freund ist. Von Inês, 8 Jahre.“ Inês ist die Tochter des Fischhändlers. Ich habe sie nur zweimal gesehen. Sie hat sich den Fuchs auf einem Bild von dir gemerkt. Und ich merke, dass du die Zettel liest, einen nach dem anderen, und weinst.
 
-**Lena:** Es ist zu viel. Ich kann nicht so viel Liebe auf einmal aufnehmen. Ich muss mich an der Wand festhalten. Thomas kommt mit einem Tablett Gläsern vorbei, bleibt stehen und sagt auf Deutsch: „Atme, Lena. Wir haben eine Stunde Zeit. Lies in Ruhe.“ Dann geht er weiter, pfeifend, wie jemand, der etwas verheimlicht.
+**Lena:** Es ist zu viel. Ich kann nicht so viel Liebe auf einmal aufnehmen. Ich muss mich an der Wand festhalten. Thomas kommt mit einem Tablett voller Gläser vorbei, bleibt stehen und sagt auf Deutsch: „Atme, Lena. Wir haben eine Stunde Zeit. Lies in Ruhe.“ Dann geht er weiter, pfeifend, wie jemand, der etwas verheimlicht.
 
-**Jonas:** Ich habe das Gefühl, dass Thomas etwas verheimlicht. Seit gestern grinst er wie ein Kind. Und Clara hat sich nach dem Mittagessen mit Dona Amélia in der Küche eingeschlossen. Ich habe versucht, an der Tür zu lauschen, aber sie haben ein Radio angestellt. Es ist ein offenes Geheimnis, dass es kein offenes ist.
+**Jonas:** Ich habe das Gefühl, dass Thomas etwas verheimlicht. Seit gestern grinst er wie ein Kind. Und Clara hat sich nach dem Mittagessen mit Dona Amélia in der Küche eingeschlossen. Ich habe versucht, an der Tür zu lauschen, aber sie haben ein Radio angestellt. Es ist ein Geheimnis, so offen, dass es schon keines mehr ist.
 
-**Lena:** Wir werden sehen. Komm, wir gehen durch die Gasse. Ich möchte alles anschauen. Die Zettel, die Lichter, die Gesichter. Ich möchte mir alles einprägen, wie bei einer Fotografie. Hier, schau: Die Nachbarin von gegenüber hat ein Banner aufgehängt: „Bom regresso, voltem sempre.“ Kommt gut zurück, kommt immer wieder.
+**Lena:** Wir werden sehen. Komm, wir gehen durch die Gasse. Ich möchte alles anschauen. Die Zettel, die Lichter, die Gesichter. Ich möchte mir alles einprägen wie eine Fotografie. Hier, schau: Die Nachbarin von gegenüber hat ein Banner aufgehängt: „Bom regresso, voltem sempre.“ Kommt gut zurück, kommt immer wieder.
 
 **Jonas:** Wir gehen, Hand in Hand. In den Fenstern sitzen Menschen, winken, rufen uns etwas zu. Auf der Treppe sitzt der alte Mann mit der Zigarette, der uns am ersten Tag begrüßt hat, im Unterhemd, mit einem frisch gebügelten Hemd darüber. Er hebt die Hand und ruft: „Alemães!“ Wir winken zurück.
 
-**Lena:** Ich bleibe vor einem Fenster stehen, an dem ein besonders langer Zettel hängt, in akkurater Schrift. Er stammt von der Frau vom Kiosk: „Seit dreißig Jahren verkaufe ich Zeitungen. Noch nie hat mir jemand so aufmerksam zugehört wie dieses Paar. Kommt wieder, Kinder, ich spare euch die Samstagszeitung auf.“
+**Lena:** Ich bleibe vor einem Fenster stehen, an dem ein besonders langer Zettel hängt, in akkurater Schrift. Er stammt von der Frau vom Kiosk: „Seit dreißig Jahren verkaufe ich Zeitungen. Noch nie hat mir jemand so aufmerksam zugehört wie dieses Paar. Kommt wieder, Kinder, ich hebe euch die Samstagszeitung auf.“
 
-**Jonas:** Das ist die schönste Kundenbindung, von der ich je gehört habe. Eine Samstagszeitung, die man aufspart, bis die Leser zurückkehren. Ich verspreche, ich lese sie vor, in der ersten Sendung aus Berlin. Mit dem Namen der Frau, mit der Hausnummer. Du lachst und sagst: „Wie bei Frau Kowalski.“
+**Jonas:** Das ist die schönste Kundenbindung, von der ich je gehört habe. Eine Samstagszeitung, die man aufhebt, bis die Leser zurückkehren. Ich verspreche, ich lese sie vor, in der ersten Sendung aus Berlin. Mit dem Namen der Frau, mit der Hausnummer. Du lachst und sagst: „Wie bei Frau Kowalski.“
 
-**Lena:** Weiter vorn sehe ich Tiago, der mit seiner Frau Fátima und den Mädchen Töpfe verteilt. Die Dahlien stehen in Reihen auf der Mauer, in allen Farben: Rot, Gelb, Weiß, Violett. Und in der Mitte, auf einer Holzkiste, steht ein einzelner schwarzer Topf mit einer dunklen Knospe. Er hat einen Zettel an einer Wäscheklammer.
+**Lena:** Weiter vorn sehe ich Tiago, der mit seiner Frau Fátima und den Mädchen Töpfe verteilt. Die Dahlien stehen in Reihen auf der Mauer, in allen Farben: Rot, Gelb, Weiß, Violett. Und in der Mitte, auf einer Holzkiste, steht ein einzelner schwarzer Topf mit einer dunklen Knospe. Daran hängt mit einer Wäscheklammer ein Zettel.
 
 **Jonas:** Ich lese ihn laut: „Para a Lena e o Jonas. A Rainha Negra, filha da filha. Tiago.“ Das heißt: Für Lena und Jonas. Die Schwarze Königin, Tochter der Tochter. Er schenkt uns eine weitere Knolle, eine Enkelin der alten Königin. Er will, dass sie in Berlin blüht, neben der, die du jetzt schon hast.
 
@@ -130,13 +130,13 @@
 
 **Lena:** Ich zähle: dreißig, vierzig, fünfzig Menschen. Da sind der Fischhändler, die Frau vom Kiosk, der Friseur, das Mädchen vom Friedhof, der Busfahrer, der Student mit dem Rucksack, die Frau mit den Sardinen aus der Linie 28. Alle haben sie ihre Geschichten, alle sind zu uns gekommen. Ich bin überwältigt.
 
-**Jonas:** Frau Almeida kommt auch, mit ihrer ganzen Redaktion, in lockerer Kleidung, mit Weinflaschen und Blumen. Sie umarmt dich und sagt: „Willkommen auf Ihrem Abschiedsfest, Colega.“ Dann nimmt sie mich beiseite und flüstert: „Ihre Lena hat in drei Monaten mehr bewegt als manche in drei Jahren. Passen Sie gut auf sie auf.“
+**Jonas:** Frau Almeida kommt auch, mit ihrer ganzen Redaktion, in lockerer Kleidung, mit Weinflaschen und Blumen. Sie umarmt dich und sagt: „Willkommen auf Ihrem Abschiedsfest, Colega.“ Dann nimmt sie mich beiseite und flüstert: „Ihre Lena hat in sechs Wochen mehr bewegt als manche in drei Jahren. Passen Sie gut auf sie auf.“
 
-**Lena:** Ich sehe zu, wie du mit Frau Almeida sprichst. Ihr lächelt beide, ihr nickt, und ich frage mich, was ihr redet. Dann kommt Tiago mit dem Akkordeon, das er irgendwo aufgetrieben hat, und beginnt zu spielen. Es ist ein schneller, fröhlicher Walzer. Die Kinder tanzen auf der Gasse, barfuß, mit offenen Armen.
+**Lena:** Ich sehe zu, wie du mit Frau Almeida sprichst. Ihr lächelt beide, ihr nickt, und ich frage mich, worüber ihr redet. Dann kommt Tiago mit dem Akkordeon, das er irgendwo aufgetrieben hat, und beginnt zu spielen. Es ist ein schneller, fröhlicher Walzer. Die Kinder tanzen auf der Gasse, barfuß, mit offenen Armen.
 
 **Jonas:** Ich fordere dich zum Tanzen auf. Du wehrst ab, du bist keine Tänzerin. Ich sage: „Das ist kein Tanz, das ist ein Spaziergang mit Rhythmus.“ Du lachst, gibst nach. Wir drehen uns auf dem Pflaster, zwischen den Kindern, unter den Lampions. Du trägst das grüne Kleid, und die Zettel über uns flattern im Wind.
 
-**Lena:** Ich denke: So fühlt sich Glück an, wenn es nichts will. Wenn es einfach da ist, in einer engen Gasse, unter Zetteln, mit einem Mann, der nach Zimt und Sonne riecht. Ich sage ihm das. Er sagt: „Dann bleib so.“ Ich sage: „Das geht nicht.“ Er sagt: „Dann erinnere dich.“
+**Lena:** Ich denke: So fühlt sich Glück an, wenn es nichts will. Wenn es einfach da ist, in einer engen Gasse, unter Zetteln, mit einem Mann, der nach Zimt und Sonne riecht. Ich sage dir das. Du sagst: „Dann bleib so.“ Ich sage: „Das geht nicht.“ Du sagst: „Dann erinnere dich.“
 
 **Jonas:** Der Walzer endet. Wir klatschen. Neben uns tanzt Dona Amélia mit dem Fischhändler, ein ungleiches Paar, sie klein und rund, er groß und kräftig. Sie hat die Augen geschlossen, die Wangen glühen. Sie sieht aus wie eine Braut. Und ich denke: Sie hat sich ihr Fest verdient, nach neunundachtzig Jahren Küche.
 
@@ -148,7 +148,7 @@
 
 **Jonas:** Wir stellen uns an den langen Tisch, alle fünfzig Menschen, mit Gläsern in der Hand. Dona Amélia steht auf einem Stuhl, trotz ihres Alters, und hält eine kleine Rede. Gerda hat vor ihrer Abreise gesagt, wenn sie spricht, solle jemand mitschreiben. Ich nehme einen Zettel und einen Stift heraus. Ich schreibe jedes Wort mit.
 
-**Lena:** Dona Amélia sagt, und Clara übersetzt leise: „Ich bin neunundachtzig Jahre alt. Ich habe in diesem Haus gelebt, seit ich zwanzig war. Ich habe viele Gäste kommen und gehen sehen. Aber noch nie habe ich Gäste gehabt, die ich so lieb gewonnen habe. Ihr seid nicht fort. Ihr seid nur woanders.“
+**Lena:** Dona Amélia sagt, und Clara übersetzt leise: „Ich bin neunundachtzig Jahre alt. Ich habe in diesem Haus gelebt, seit ich zwanzig war. Ich habe viele Gäste kommen und gehen sehen. Aber noch nie habe ich Gäste gehabt, die ich so liebgewonnen habe. Ihr seid nicht fort. Ihr seid nur woanders.“
 
 **Jonas:** Ich sehe, dass du das Glas in beiden Händen hältst. Dona Amélia fährt fort: „Wenn ihr zurückkehrt, wird die Tür offen sein. Wenn ihr nicht zurückkehrt, wird sie trotzdem offen sein. Das ist das Gesetz der Alfama: Türen schließt man nicht. Man lässt sie angelehnt.“ Ich schreibe es auf. Die Menge applaudiert.
 
@@ -162,14 +162,14 @@
 | das Märchenfest | 동화 같은 잔치 | |
 | sich biegen | 휘다 | *der Tisch biegt sich* |
 | einprägen | 새기다 | |
-| aufgetrieben | 구해 온 | |
+| auftreiben | 구해 오다 | |
 | die Dämmerung | 황혼 | |
 | die Spannung | 긴장 | |
 | unbewusst | 무의식적으로 | |
 | der Walzer | 왈츠 | |
 | flattern | 펄럭이다 | |
 | die Rede, -n | 연설 | |
-| angelehnt | 살짝 닫힌 | |
+| angelehnt | (문이) 살짝 열려 있는 | |
 
 **주요 표현**
 
@@ -183,12 +183,12 @@
 
 **문법 포인트**
 
-1. **Konjunktiv I (indirekte Rede)** – *Gerda hat gesagt, wenn sie spreche, solle jemand mitschreiben.*
+1. **Konjunktiv I (indirekte Rede)** – *Gerda hat gesagt, wenn sie spricht, solle jemand mitschreiben.*
 2. **Futur I** – *Wir werden sehen. / Die Tür wird offen sein.*
-3. **Relativsatz** – *Menschen, die unser Fest vorbereiten.*
+3. **Relativsatz** – *der alte Mann mit der Zigarette, der uns am ersten Tag begrüßt hat.*
 4. **Superlativ / Komparativ** – *mehr bewegt als manche in drei Jahren.*
-5. **ein Geheimnis, das …** – *Menschen mit einem Geheimnis.*
-6. **Passiv Perfekt** – *Die Gasse ist verwandelt worden.*
+5. **mit + Dativ** – *Menschen mit einem Geheimnis.*
+6. **Perfekt reflexiver Verben** – *Die Gasse hat sich verwandelt.*
 7. **auf eine Weise, die …** – 방식 관계절.
 
 ---
@@ -211,15 +211,15 @@
 
 **Jonas:** Ich bin sprachlos. Du fliegst auf Clara zu und umarmst sie, so fest, dass sie lacht. Du weinst, du lachst, du sagst: „Ich wusste es! Ich habe es seit Wochen gespürt!“ Thomas kommt zu mir, schüttelt mir die Hand, umarmt mich. Er sagt: „Du wirst Patenonkel. Das ist keine Frage, das ist ein Befehl.“
 
-**Lena:** Ich höre es und blicke zu dir. Du strahlst. Ich sage zu Clara: „Wie lange weißt du es schon?“ Clara sagt: „Seit fünf Wochen. Ich wollte es euch am Flughafen erzählen, als ihr gelandet seid. Aber da war so viel Aufregung mit Hajü. Ich habe gewartet, bis die Zeit richtig war.“
+**Lena:** Ich höre es und blicke zu dir. Du strahlst. Ich sage zu Clara: „Wie lange weißt du es schon?“ Clara sagt: „Seit fünf Wochen. Ich wollte es euch am Flughafen erzählen, als Lenas Eltern gelandet sind. Aber da war so viel Aufregung mit Hajü. Ich habe gewartet, bis die Zeit richtig war.“
 
 **Jonas:** Das ist wunderbar. Und mir fällt ein: Jetzt haben wir gleich zwei Familien, die in diesem Jahr gewachsen sind. Deine, Lena, durch Tiago und die Seinen. Und Claras durch das Kind. Ich schreibe es auf: „Im Dezember kommt ein Kind, das schon jetzt Freunde in zwei Ländern hat.“
 
-**Lena:** Ich frage: „Habt ihr schon einen Namen?“ Thomas lacht und sagt: „Wenn es ein Junge wird: Joaquim. Wenn es ein Mädchen wird: Rainha.“ Mir wird schwindlig. Clara sieht mich an, mit nassen Augen. „Wir haben das schon im Mai beschlossen, nach dem Brief von deinem Vater. Wir wollten es euch nicht früher sagen.“
+**Lena:** Ich frage: „Habt ihr schon einen Namen?“ Thomas lacht und sagt: „Wenn es ein Junge wird: Joaquim. Wenn es ein Mädchen wird: Rainha.“ Mir wird schwindlig. Clara sieht mich an, mit nassen Augen. „Wir haben das schon im Mai beschlossen, nach dem Brief von deinem Vater. Wir wollten euch das nicht früher sagen.“
 
-**Jonas:** Joaquim oder Rainha. Das ist der schönste Name, den ich mir denken kann. Tiago hat es verstanden, weil Clara es übersetzt hat, und er steht still, mit gesenktem Kopf. Dann nimmt er die Mütze ab und küsst Clara auf die Stirn. Er sagt, kaum hörbar: „Meu pai ficaria feliz.“ Mein Vater wäre glücklich.
+**Jonas:** Joaquim oder Rainha. Das sind die schönsten Namen, die ich mir denken kann. Tiago hat es verstanden, weil Clara es übersetzt hat, und er steht still, mit gesenktem Kopf. Dann nimmt er die Mütze ab und küsst Clara auf die Stirn. Er sagt, kaum hörbar: „Meu pai ficaria feliz.“ Mein Vater wäre glücklich.
 
-**Lena:** Ich muss etwas essen, sonst falle ich um. Ich nehme eine Sardine vom Teller und beiße hinein. Sie schmeckt nach Salz und Feuer. Jonas steht neben mir, hält mein Glas, während ich esse. Ich sage mit vollem Mund: „Das ist der glücklichste Abend meines Lebens.“ Er sagt: „Der glücklichste, bis jetzt.“
+**Lena:** Ich muss etwas essen, sonst falle ich um. Ich nehme eine Sardine vom Teller und beiße hinein. Sie schmeckt nach Salz und Feuer. Du stehst neben mir und hältst mein Glas, während ich esse. Ich sage mit vollem Mund: „Das ist der glücklichste Abend meines Lebens.“ Du sagst: „Der glücklichste, bis jetzt.“
 
 **Jonas:** Ich schmunzle. Es klingelt in meiner Hosentasche: das Handy. Eine Videonachricht, von Hajü. Ich zeige dir das Display. „Hajü.“ Dein Herz setzt aus. Du sagst: „Mach es auf.“ Ich sage: „Jetzt?“ Du sagst: „Jetzt.“ Ich drücke auf den grünen Knopf und halte das Handy hoch, damit alle ihn sehen.
 
@@ -229,21 +229,21 @@
 
 **Lena:** Papa sagt: „Ich habe euch ein Geschenk gemacht. Ein Geschenk, das man nicht kaufen kann. Das ist Regel fünf, oder, Lena?“ Ich nicke, obwohl er mich nicht sieht. Er fährt fort: „Ich habe drei Dinge. Das erste ist ein Zettel. Das zweite ist eine Pflanze. Das dritte ist eine Überraschung.“ Er hebt die Hand und zeigt ein Blatt Papier.
 
-**Jonas:** Er liest den Zettel vor, langsam, Wort für Wort: „Liebe Lissaboner. Ich bin Hans-Jürgen Vogt. Ich habe in eurer Stadt den Mut gelernt. Ich danke euch dafür. Ich komme nächstes Jahr wieder. Mit Dahlien. Und diesmal bleibe ich eine Woche. Euer Hajü.“ Tiago steht still, die Hand auf dem Herzen, und weint.
+**Jonas:** Er liest den Zettel vor, langsam, Wort für Wort: „Liebe Lissabonner. Ich bin Hans-Jürgen Vogt. Ich habe in eurer Stadt den Mut gelernt. Ich danke euch dafür. Ich komme nächstes Jahr wieder. Mit Dahlien. Und diesmal bleibe ich zwei Wochen. Euer Hajü.“ Tiago steht still, die Hand auf dem Herzen, und weint.
 
-**Lena:** Papa legt den Zettel beiseite und nimmt etwas vom Tisch: einen kleinen Blumentopf mit einer Pflanze. Er hält sie vor die Kamera. „Das hier ist die zweite Sache. Eine Dahlie, aus der gleichen Knolle wie die, die in Lissabon blüht. Ich habe sie gestern in die Erde gesetzt, im Hof von Frau Kowalskis Buchhandlung. Sie soll auf Lena warten.“
+**Lena:** Papa legt den Zettel beiseite und nimmt etwas vom Tisch: einen kleinen Blumentopf mit einer Pflanze. Er hält sie vor die Kamera. „Das hier ist die zweite Sache. Eine Dahlie, aus der gleichen Knolle wie die, die in Lissabon blüht. Ihre Schwester habe ich schon in die Erde gesetzt, im Hof von Frau Kowalskis Buchhandlung. Sie soll auf Lena warten.“
 
 **Jonas:** Frau Kowalski erscheint neben ihm auf dem Bildschirm, im gelben Kleid, mit Lesebrille, und winkt. Hinter ihr stehen Mira, Claudia, Herr Wegener und Herr Pohl. Alle winken. Sie rufen im Chor: „Komm wieder, Lena! Wir warten!“ Die Gasse in Lissabon ruft zurück: „Já vamos!“ Wir kommen schon. Es ist ein Chor aus zwei Städten.
 
 **Lena:** Ich kann nicht mehr. Ich lasse mich auf einen Stuhl sinken, vergrabe das Gesicht in den Händen und weine. Du legst die Hand auf meinen Rücken. Auf dem Bildschirm sagt Papa: „Und jetzt die dritte Sache. Ich bitte euch, nicht zu erschrecken.“ Er geht zur Seite. Das Bild schwenkt.
 
-**Jonas:** Hinter ihm, auf einem Stuhl, sitzt Oma Gerda. Sie ist schon wieder in Berlin, in Pankow, im Lehnstuhl, mit der Wolldecke. Neben ihr steht Dieter, die Hand auf ihrer Schulter. Sie hebt die Hand und winkt. Dann sagt sie, laut und deutlich, auf Portugiesisch: „Boa noite, Lisboa. Eu voltei. Ich bin zurück.“
+**Jonas:** Hinter ihm, auf einem Stuhl, sitzt Oma Gerda. Sie ist schon wieder in Berlin, extra aus Pankow gekommen, und sitzt im Lehnstuhl, mit der Wolldecke. Neben ihr steht Dieter, die Hand auf ihrer Schulter. Sie hebt die Hand und winkt. Dann sagt sie, laut und deutlich, auf Portugiesisch: „Boa noite, Lisboa. Eu voltei. Ich bin zurück.“
 
-**Lena:** Der Jubel in der Gasse ist unbeschreiblich. Dona Amélia schreit auf, die Kinder springen, Tiago wirft die Mütze in die Luft. Selbst der alte Mann auf der Treppe steht auf und klatscht, mit der Zigarette im Mund. Ich schaue auf die Leinwand, und ich sehe sie alle: Papa, Mama, Gerda, Dieter, Kowalski, Pohl, Mira, Claudia. Meine Familie, gesamt, in einem Bild.
+**Lena:** Der Jubel in der Gasse ist unbeschreiblich. Dona Amélia schreit auf, die Kinder springen, Tiago wirft die Mütze in die Luft. Selbst der alte Mann auf der Treppe steht auf und klatscht, mit der Zigarette im Mund. Ich schaue auf die Leinwand, und ich sehe sie alle: Papa, Mama, Gerda, Dieter, Kowalski, Pohl, Mira, Claudia. Meine Familie, vollzählig, in einem Bild.
 
-**Jonas:** Ich sage ins Mikrofon, das jemand mir in die Hand gedrückt hat: „Liebe Berliner, liebe Lissaboner. Wir danken euch. Wir sind alle Zettelschreiber, und wir sind alle angekommen. Wir sehen uns bald. Und wenn nicht bald, dann doch irgendwann.“ Ich schlucke. „Boa noite.“ Das Echo klingt aus der Gasse: „Boa noite!“
+**Jonas:** Ich sage ins Mikrofon, das jemand mir in die Hand gedrückt hat: „Liebe Berliner, liebe Lissabonner. Wir danken euch. Wir sind alle Zettelschreiber, und wir sind alle angekommen. Wir sehen uns bald. Und wenn nicht bald, dann doch irgendwann.“ Ich schlucke. „Boa noite.“ Das Echo klingt aus der Gasse: „Boa noite!“
 
-**Lena:** Die Leinwand wird dunkel. Die Verbindung bricht ab. Es ist still. Dann beginnt Tiago auf dem Akkordeon zu spielen, leise, eine alte Melodie, und die Nachbarn fallen ein, einer nach dem anderen. Es ist die Melodie von „Lisboa, menina e moça“. Und die ganze Gasse singt, als gehörte sie zu einer einzigen großen Familie.
+**Lena:** Die Leinwand wird dunkel. Die Verbindung bricht ab. Es ist still. Dann beginnt Tiago auf dem Akkordeon zu spielen, leise, eine alte Melodie, und die Nachbarn fallen ein, einer nach dem anderen. Es ist die Melodie von „Lisboa antiga“. Und die ganze Gasse singt, als gehörte sie zu einer einzigen großen Familie.
 
 ### 📚 Szene 3 해설
 
@@ -276,13 +276,13 @@
 
 **문법 포인트**
 
-1. **Konjunktiv II – ficaria / wäre** – *Mein Vater wäre glücklich.*
+1. **Konjunktiv II – wäre** – *Mein Vater wäre glücklich.* (본문의 *Meu pai ficaria feliz*)
 2. **Konjunktiv I (indirekte Rede)** – *Clara sagt, sie wisse es seit fünf Wochen.*
 3. **als müsse er / als gehörte** – 비교 접속법.
 4. **damit** – *damit wir ihn verstehen.*
-5. **Passiv Perfekt** – *Die Verbindung ist abgebrochen worden.*
+5. **Perfekt** – *Wir haben ein Haus gekauft.*
 6. **Futur I (Zusage)** – *Du wirst Patenonkel.*
-7. **Superlativ** – *der schönste Name, den ich mir denken kann.*
+7. **Superlativ** – *die schönsten Namen, die ich mir denken kann.*
 
 ---
 
@@ -290,29 +290,29 @@
 
 **Jonas:** Drei Uhr morgens. Die Gasse ist leer, die Lampions sind erloschen, die Zettel hängen schlaff in der Windstille. Auf den Tischen stehen Gläser, Teller, Kerzenstümpfe. Wir sitzen auf den Stufen vor unserem Haus, du und ich, mit einer Decke um die Schultern. Dona Amélia ist ins Bett gegangen, mit dem Fischhändler im Arm, wie sie mir zugeflüstert hat. Es war ein Scherz.
 
-**Lena:** Ich lehne den Kopf an deine Schulter. Wir haben beide zu viel Wein getrunken, aber wir sind nicht betrunken, nur müde und weich. Mein Kopf ist leer, mein Herz ist voll. Ich sage: „Weißt du, wann ich zum ersten Mal an dich gedacht habe?“ Du sagst: „Im Dezember.“ Ich sage: „Nein, früher.“
+**Lena:** Ich lehne den Kopf an deine Schulter. Wir haben beide zu viel Wein getrunken, aber wir sind nicht betrunken, nur müde und weich. Mein Kopf ist leer, mein Herz ist voll. Ich sage: „Weißt du, wann ich zum ersten Mal an dich gedacht habe?“ Du sagst: „Im Oktober.“ Ich sage: „Nein, früher.“
 
-**Jonas:** Ich bin verblüfft. Früher als im Dezember? Wir haben uns im Dezember kennengelernt, in der Buchhandlung, im Regen. Ich frage: „Wie meinst du das?“ Du lächelst und sagst: „Ich habe dich schon vorher gehört. Auf Radio Spree, vor drei Jahren, an einem Abend im Februar. Du hast ein Lied gespielt und ‚Gute Nacht, Berlin‘ gesagt.“
+**Jonas:** Ich bin verblüfft. Früher als im Oktober? Wir haben uns im Oktober kennengelernt, in der Buchhandlung, im Regen. Ich frage: „Wie meinst du das?“ Du lächelst und sagst: „Ich habe dich schon vorher gehört. Auf Radio Spree, vor drei Jahren, an einem Abend im Februar. Du hast ein Lied gespielt und ‚Gute Nacht, Berlin‘ gesagt.“
 
 **Lena:** Du siehst mich an, als hätte ich dir ein Geheimnis gestanden, das du schon geahnt hast. Ich sage: „Ich habe es nie erwähnt, weil ich Angst hatte, dass du mich für verrückt hältst. Eine Frau, die sich in eine Stimme verliebt, noch ehe sie das Gesicht kennt.“ Du sagst: „Das ist die romantischste Art, verrückt zu sein.“
 
 **Jonas:** Es stimmt, ich fühle mich geschmeichelt. Und ich begreife: Jeder Moderator träumt davon, dass irgendwo in der Nacht ein Mensch zuhört, der ihn braucht. Ich habe das drei Jahre lang gehofft, ohne zu wissen, wer es sein könnte. Und es war die ganze Zeit eine Zeichnerin in Neukölln.
 
-**Lena:** Ich war damals allein, in meinem Atelier, und habe gezeichnet. Ich hatte seit einer Woche mit niemandem gesprochen. Und plötzlich hat jemand im Radio gesagt: „Wenn Sie heute allein sind, sind Sie es nicht allein.“ Ich habe geweint. Ich habe den Namen auf einen Zettel geschrieben: Jonas Brandt. Und ich habe den Zettel behalten.
+**Lena:** Ich war damals allein, in meinem Atelier, und habe gezeichnet. Ich hatte seit einer Woche mit niemandem gesprochen. Und plötzlich hat jemand im Radio gesagt: „Wenn Sie heute Nacht allein sind: Sie sind damit nicht allein.“ Ich habe geweint. Ich habe den Namen auf einen Zettel geschrieben: Jonas Brandt. Und ich habe den Zettel behalten.
 
 **Jonas:** Ich kann nicht sprechen. Ich schaue dich an. Du zeigst mir etwas auf dem Display deines Telefons: ein Foto. Es zeigt einen Zettel, vergilbt, mit Kugelschreiber, in deiner Schrift: „J. Brandt – Nachtschicht – Radio Spree – 14.02.“ Das Datum ist drei Jahre alt. Es ist der Valentinstag. Ich sage: „Du hast mich schon geliebt, bevor du mich kanntest.“
 
-**Lena:** Ich liebte nicht dich, ich liebte die Stimme. Und dann bist du in den Laden gekommen, nass und verlegen, und hast mich nach einem Schirm gefragt. Ich habe die Stimme erkannt, noch bevor ich dein Gesicht sah. Und ich habe gedacht: Das kann nicht sein. Und doch war es so.
+**Lena:** Ich liebte nicht dich, ich liebte die Stimme. Und dann bist du in den Laden gekommen, nass und verlegen, und wolltest dasselbe Buch wie ich. Ich habe die Stimme erkannt, noch bevor ich dein Gesicht sah, und ich habe so getan, als wüsste ich von nichts. Und ich habe gedacht: Das kann nicht sein. Und doch war es so.
 
 **Jonas:** Das ist das Schönste, was ich je gehört habe. Ich habe nie gewusst, dass dein Zettel so alt ist. Ich dachte, wir seien uns zufällig begegnet. Aber es war kein Zufall. Du hast mich in deinem Notizbuch gehabt, bevor ich dich gekannt habe. Ich wünschte, ich hätte es früher gewusst.
 
-**Lena:** Ich wollte es dir erst sagen, wenn ich es nicht mehr aushalte. Heute ist der Tag. Weil ich weiß, dass wir nach Berlin zurückfliegen und ein neues Leben anfangen. Und weil ich möchte, dass du weißt: Ich bin nicht zufällig bei dir. Ich bin bei dir, weil ich dich vor dir selbst gekannt habe.
+**Lena:** Ich wollte es dir erst sagen, wenn ich es nicht mehr aushalte. Heute ist der Tag. Weil ich weiß, dass wir nach Berlin zurückfliegen und ein neues Leben anfangen. Und weil ich möchte, dass du weißt: Ich bin nicht zufällig bei dir. Ich bin bei dir, weil ich dich schon gekannt habe, bevor du mich kanntest.
 
 **Jonas:** Ich nehme dein Gesicht in beide Hände und küsse dich. Lange, still, ohne Eile. Es ist ein Kuss, der nach Wein, Salz und Sommer schmeckt. Als wir uns lösen, sehe ich, dass der Himmel hinter dir sich verändert hat: Er ist von Schwarz zu Dunkelblau geworden, am Rand mit einem Streifen aus Gold.
 
 **Lena:** Der Morgen kommt. Wir stehen auf, gehen die Treppe hinauf zum Dach, wo die Wäscheleinen hängen und eine kleine Bank steht. Von hier sieht man den ganzen Fluss, die Brücke, die Stadt. Wir setzen uns, wickeln uns in die Decke und warten. Die Vögel beginnen zu singen, einer nach dem anderen.
 
-**Jonas:** Über dem Fluss zieht eine rosa Wolke. Dann bricht die Sonne durch, ein feiner Strahl, der das Wasser zum Brennen bringt. Der Fluss wird golden, dann orange, dann weiß. Möwen kreisen darüber. Von irgendwo her riecht es nach frischem Brot. Ich sage nichts, ich schaue nur und halte deine Hand.
+**Jonas:** Über dem Fluss zieht eine rosa Wolke. Dann bricht die Sonne durch, ein feiner Strahl, der das Wasser zum Brennen bringt. Der Fluss wird golden, dann orange, dann weiß. Möwen kreisen darüber. Von irgendwoher riecht es nach frischem Brot. Ich sage nichts, ich schaue nur und halte deine Hand.
 
 **Lena:** Ich lehne mich an dich und schaue in die Ferne. Ein Frachter zieht flussabwärts, dunkel und langsam, mit einer Fahne am Heck. Ich denke daran, wie viele Menschen in diesem Moment irgendwo aufwachen, mit einer Sehnsucht im Bauch, und sie nicht benennen können. Und ich bin froh, dass ich meine benennen kann: dich.
 
@@ -322,19 +322,19 @@
 
 **Jonas:** Ich sage: „Weißt du, was Dona Amélia heute gesagt hat? Dass man Türen nicht schließt, sondern anlehnt.“ Du sagst: „Das habe ich gehört.“ Ich sage: „Ich möchte, dass wir es so halten, wo immer wir leben. In jeder Wohnung eine Tür, die angelehnt bleibt. Als Zeichen, dass jeder willkommen ist.“
 
-**Lena:** Das ist eine schöne Regel. Regel sechzehn? Sie lautet: „Wir lehnen die Tür an.“ Ich schreibe sie auf. Hier, auf einem alten Bierdeckel, den ich in der Jackentasche habe. Er ist von Kowalskis Café, das gibt es ja nicht. Aber der Bierdeckel ist von dir, aus dem Dezember. Ich habe ihn eingesteckt, ohne es zu merken.
+**Lena:** Das ist eine schöne Regel. Regel sechzehn? Sie lautet: „Wir lehnen die Tür an.“ Ich schreibe sie auf. Hier, auf einem alten Bierdeckel, den ich in der Jackentasche habe. Er ist aus dem «Letzten Satz», dem Café neben Kowalskis Laden. Und er ist von dir, aus dem Oktober. Ich habe ihn eingesteckt, ohne es zu merken.
 
-**Jonas:** Ich nehme den Bierdeckel und lese ihn. Es ist der erste, mit meinem Satz: „Ich habe nur kurz geschluckt.“ Du hast ihn all die Monate in der Jackentasche getragen. Ich drehe ihn um. Auf der Rückseite hast du jetzt in deiner Schrift geschrieben: „Regel 16: Wir lehnen die Tür an.“ Ich lache. „Du bist unverbesserlich.“
+**Jonas:** Ich nehme den Bierdeckel und lese ihn. Es ist der erste, mit meiner Nummer und meinem Namen. Du hast ihn all die Monate in der Jackentasche getragen. Ich drehe ihn um. Auf der Rückseite hast du jetzt in deiner Schrift geschrieben: „Regel 16: Wir lehnen die Tür an.“ Ich lache. „Du bist unverbesserlich.“
 
-**Lena:** Ich sage: „Ich bin eine Sammlerin. Ich sammle Sätze, Menschen, Zettel. Und dich.“ Du sagst: „Ich bin gern gesammelt.“ Wir lachen. Es ist ein leises, glückliches Lachen, wie von zwei Menschen, die nichts mehr beweisen müssen. Ein Vogel setzt sich auf das Dachgeländer und blickt uns an, den Kopf schief.
+**Lena:** Ich sage: „Ich bin eine Sammlerin. Ich sammle Sätze, Menschen, Zettel. Und dich.“ Du sagst: „Ich lasse mich gern sammeln.“ Wir lachen. Es ist ein leises, glückliches Lachen, wie von zwei Menschen, die nichts mehr beweisen müssen. Ein Vogel setzt sich auf das Dachgeländer und blickt uns an, den Kopf schief.
 
 **Jonas:** Die Sonne steht jetzt über der Brücke. Die ersten Menschen erscheinen auf der Straße: ein Bäcker mit Mehl auf der Schürze, eine Frau mit Kehrblech, ein Junge mit Zeitung. Sie grüßen hinauf, ohne uns zu kennen. Wir grüßen zurück. Es ist ein Sonntagmorgen, wie es ihn nur in Lissabon gibt.
 
 **Lena:** Ich sage: „Ich möchte noch einmal zu Tiago.“ Du sagst: „Jetzt? Es ist sechs Uhr.“ Ich sage: „Ja. Ich möchte ihn fragen, ob ich in seinem Gewächshaus noch eine Stunde zeichnen darf, bevor wir fahren. Ich möchte den Fuchs bei der Königin zeichnen. Für die letzte Seite.“
 
-**Jonas:** Dann gehen wir. Ich hole den Zeichenblock und den Stift, du die Decke. Wir steigen die Treppe hinunter, durch die Gasse voller Zettel, vorbei an den schlafenden Häusern. An der Ecke bleibt Dona Amélia am Fenster stehen, im Nachthemd, mit offenem Haar, und winkt. Sie sieht aus wie ein Engel.
+**Jonas:** Dann gehen wir. Ich hole den Zeichenblock und den Stift, du die Decke. Wir steigen die Treppe hinunter, durch die Gasse voller Zettel, vorbei an den schlafenden Häusern. An der Ecke steht Dona Amélia am Fenster, im Nachthemd, mit offenem Haar, und winkt. Sie sieht aus wie ein Engel.
 
-**Lena:** Ich winke zurück, und sie ruft etwas. Ich verstehe es zum ersten Mal ohne Übersetzung: „Voltem cedo!“ Kommt früh zurück. Ich rufe: „Voltamos!“ Wir kommen zurück. Mein erster vollständiger Satz auf Portugiesisch. Du grinst. Dona Amélia klatscht. Und wir gehen weiter, Hand in Hand, in die Sonne.
+**Lena:** Ich winke zurück, und sie ruft etwas. Ich verstehe es zum ersten Mal ohne Übersetzung: „Voltem cedo!“ Kommt früh zurück. Ich rufe: „Voltamos!“ Wir kommen zurück. Zum ersten Mal antworte ich auf Portugiesisch, ohne nachzudenken. Du grinst. Dona Amélia klatscht. Und wir gehen weiter, Hand in Hand, in die Sonne.
 
 **Jonas:** An der Straßenecke bleibe ich stehen und drehe mich um. Die Gasse liegt hinter uns, still und golden, mit ihren Zetteln im Wind. Ich flüstere: „Obrigado.“ Es ist kein Dank an jemanden. Es ist ein Dank an das Leben. Du nimmst meine Hand und sagst: „Komm. Die Königin wartet.“
 
@@ -359,12 +359,12 @@
 
 **주요 표현**
 
-- **Ich habe dich vor dir selbst gekannt.** – “너 자신보다 먼저 너를 알았어.”
+- **Ich habe dich schon gekannt, bevor du mich kanntest.** – “네가 나를 알기 전부터 난 너를 알았어.”
 - **J. Brandt – Nachtschicht – Radio Spree – 14.02.** – Lena가 3년 전에 쓴 쪽지.
 - **Wir lehnen die Tür an.** – 규칙 16.
 - **Voltem cedo! – Voltamos!** – “일찍 돌아오세요! – 돌아올게요!”
 - **Ich bin eine Sammlerin. Ich sammle Sätze, Menschen, Zettel. Und dich.** – “난 수집가야, 문장도 사람도 쪽지도, 그리고 너도.”
-- **Es ist kein Dank an jemanden, sondern ans Leben.** – “누군가에게가 아니라 삶에 대한 감사.”
+- **Es ist kein Dank an jemanden. Es ist ein Dank an das Leben.** – “누군가에게가 아니라 삶에 대한 감사.”
 - **Ein Sonntagmorgen, wie es ihn nur in Lissabon gibt.** – “리스본에만 있는 일요일 아침.”
 
 **문법 포인트**
@@ -372,9 +372,9 @@
 1. **Konjunktiv II der Vergangenheit** – *Ich wünschte, ich hätte es früher gewusst.*
 2. **Konjunktiv I (indirekte Rede)** – *Ich dachte, wir seien uns zufällig begegnet.*
 3. **bevor + Nebensatz** – *noch bevor ich dein Gesicht sah.*
-4. **Relativsatz** – *eine Frau mit Kehrblech, die …*
-5. **nicht … sondern** – *kein Dank an jemanden, sondern ans Leben.*
-6. **Perfekt für Rückblick** – *Ich habe dich gehört.*
+4. **Relativsatz** – *einen Ort, an dem er ankommen darf.*
+5. **kein … sondern** – *dass der Mensch kein Ziel braucht, sondern nur einen Ort.*
+6. **Perfekt für Rückblick** – *Ich habe dich schon vorher gehört.*
 7. **wie es ihn nur … gibt** – 비교 관계절.
 
 ---
@@ -385,7 +385,7 @@
 
 1. Er schreibt, was er nicht sagen kann. (그는 말 못 하는 걸 쓴다)
 2. Und wer ankommt, muss auch gehen können. (도착한 이도 떠날 수 있어야 한다)
-3. Hören. Warten. Sagen. (듣기. 기다리기. 말하기)
+3. Zuhören. Warten. Sagen. (듣기. 기다리기. 말하기)
 4. Ihr seid nicht fort. Ihr seid nur woanders. (떠난 게 아니라 다른 곳에 있을 뿐)
 5. Türen schließt man nicht. Man lässt sie angelehnt. (문은 닫지 않고 살짝 열어 둔다)
 6. So fühlt sich Glück an, wenn es nichts will. (아무것도 바라지 않을 때의 행복)
@@ -393,7 +393,7 @@
 8. Du wirst Patenonkel. Das ist keine Frage, das ist ein Befehl. (대부가 되는 건 질문이 아니라 명령)
 9. Meu pai ficaria feliz. (아버지가 기뻐하셨을 거야)
 10. Ein Geschenk, das man nicht kaufen kann. (살 수 없는 선물)
-11. Ich habe dich vor dir selbst gekannt. (너 자신보다 먼저 널 알았다)
+11. Ich habe dich schon gekannt, bevor du mich kanntest. (네가 나를 알기 전부터 널 알았다)
 12. Wir lehnen die Tür an. (우리는 문을 살짝 열어 둔다)
 
 **문화 노트**

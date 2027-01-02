@@ -65,7 +65,7 @@
 
 | 독일어 | 뜻 | 비고 |
 |---|---|---|
-| sich verstecken | 숨다 | *im Schrank verstecken* |
+| sich verstecken | 숨다 | *sich im Schrank verstecken* |
 | der Röntgenblick | 꿰뚫어 보는 시선 | *das Röntgen* = X선 |
 | zuverlässig | 믿을 만한 | *Er ist zuverlässig.* (B1) |
 | liefern | 배달하다 | *Blumen liefern* |
@@ -103,13 +103,13 @@
 
 **Lena:** Du hast „Radio“ gesagt. Jetzt bleibt sie bis Mitternacht.
 
-**Jonas:** Zu spät. Sie sagt, sie weiß es schon. Sie hat vorgestern Nacht ihre Tochter im Radio gehört.
+**Jonas:** Zu spät. Sie sagt, sie weiß es schon. Sie hat vorletzten Samstag ihre Tochter im Radio gehört.
 
 **Lena:** Was?! Sie hört um Mitternacht Radio? Ich dachte, sie schläft um zehn.
 
 **Jonas:** Sie hat Schlafprobleme, seit dein Vater so laut schnarcht. Sie hat durch Zufall „Nachtschicht“ eingeschaltet und plötzlich deine Stimme gehört.
 
-**Lena:** Mama hat die Sendung gehört. Und zwei Tage lang nichts gesagt. Das ist untypisch.
+**Lena:** Mama hat die Sendung gehört. Und über eine Woche lang nichts gesagt. Das ist untypisch.
 
 **Jonas:** Sie sagt, sie wollte erst den Mann sehen, der ihrer Tochter „solche Geschichten“ entlockt.
 
@@ -165,7 +165,7 @@
 | die Linse, -n | 렌틸콩 | *Linsensuppe* 독일 가정식 |
 | der Essig | 식초 | |
 | aufnehmen | 받아들이다 | *in die Familie aufnehmen* |
-| locker lassen | 포기하다 | *Sie lässt nicht locker.* = 끈질기다 |
+| lockerlassen | 포기하다, 물러서다 | *Sie lässt nicht locker.* = 끈질기다 |
 | der Zwang, Zwänge | 강제 | |
 | der Terminkalender | 일정표 | |
 
@@ -182,7 +182,7 @@
 
 1. **seit + 현재형 (3격)** – *seit neun Tagen*, *seit dein Vater so laut schnarcht* (종속접속사로도 사용).
 2. **Modalverben: müssen/dürfen** – *Du musst nicht, aber du darfst.* *nicht müssen* = ~할 필요 없다 (≠ *nicht dürfen* = 금지).
-3. **als würde + Inf.** – *„Das klingt, als würde ich bald aufgenommen.“* (1~6화 반복)
+3. **als + Konjunktiv II (수동)** – *„Das klingt, als würde ich bald aufgenommen.“* *würde + P.P.* (1~6화의 *als würde* 복습)
 4. **Passiv mit werden** – *„in die Familie aufgenommen“* 수동 + 4격 방향.
 5. **Relativsatz: der netteste Zwang, den ich je gehört habe.** (최상급 + je)
 6. **Konjunktiv II – 비현실** – *„Das wäre unehrlich.“*
@@ -198,9 +198,9 @@
 
 **Jonas:** Du bist die erste Besucherin, die ich nachts im Studio habe. Meine Mutter war nie hier.
 
-**Lena:** Meine Mutter hört dich nämlich gerade. Hallo, Mama.
+**Lena:** Dafür hört meine Mutter dich bestimmt gerade. Hallo, Mama.
 
-**Jonas:** Haha. Noch zwei Minuten bis zum Ende des Liedes. Setz dich hierhin, nimm die Kopfhörer.
+**Jonas:** Haha. Noch drei Minuten bis zum Ende des Liedes. Setz dich hierhin, nimm die Kopfhörer.
 
 **Lena:** So viele Knöpfe! Das ist ein Mischpult, oder? Wie in einem Raumschiff.
 
@@ -212,7 +212,7 @@
 
 **Lena:** Ich werde mich beherrschen. Wie lange läuft das Lied noch?
 
-**Jonas:** Noch drei Minuten, danach muss ich die Nachrichten und das Wetter ansagen. Hörst du zu?
+**Jonas:** Noch zwei Minuten, danach muss ich die Nachrichten und das Wetter ansagen. Hörst du zu?
 
 **Lena:** Ich höre zu. Und ich zeichne. Darf ich die Atmosphäre skizzieren?
 
@@ -273,18 +273,18 @@
 - **Das wünsche ich mir für das echte Leben.** – “실제 삶에도 그런 게 있으면 좋겠어요.”
 - **Mist bauen** – “사고 치다.”
 - **Das merke ich mir.** – “기억해 둘게요.” (2화 복습)
-- **Ein Moment, bitte.** – “잠시만요.”
+- **Einen Moment.** – “잠시만요.”
 
 **문법 포인트**
 
 1. **Wie bist du … vorbeigekommen?** – *vorbeikommen an (+Dat.)*, 완료 *sein*.
-2. **Kausal nämlich** – *„Meine Mutter hört dich nämlich gerade.“* “왜냐하면(설명)”.
+2. **dafür (대신)** – *„Dafür hört meine Mutter dich bestimmt gerade.“* “그 대신 ~.”
 3. **Passiv Präsens** – *„in Studio zwei wird gerade Pizza gegessen“* **wird + P.P.**
 4. **bevor + Nebensatz** – *bevor er auf Sendung geht* (4~5화 복습)
 5. **ohne … zu** – *„Ohne meinen Namen zu nennen.“* 
 6. **um … zu** – *„Zeit, um seine Meinung zu ändern“* (4화 복습)
 7. **sich wünschen + 4격** – *Das wünsche ich mir.*
-8. **Verb + Dativ + Akkusativ: ansagen** – *die Nachrichten ansagen.*
+8. **ansagen + 4격** – *die Nachrichten und das Wetter ansagen* “뉴스와 날씨를 알리다.”
 
 ---
 
@@ -314,7 +314,7 @@
 
 **Jonas:** Sag mal, hast du eine Allergie gegen alle Blumen oder nur gegen Rosen?
 
-**Lena:** Gegen Rosen, Lilien und Flieder. Dahlien gehen. Tulpen auch. Mama sagt, ich sei die Tochter einer Blumenhändlerin mit „schlechtem Respekt vor der Natur“.
+**Lena:** Gegen Rosen, Lilien und Flieder. Dahlien gehen. Tulpen auch. Mama sagt, ich sei die Tochter einer Blumenhändlerin mit „wenig Respekt vor der Natur“.
 
 **Jonas:** Das ist die schönste Beschreibung einer Allergie, die ich je gehört habe.
 
@@ -372,13 +372,13 @@
 
 **문법 포인트**
 
-1. **bis + 시간** – *bis Sonntag* (전치사 없이 요일).
+1. **bis + 시간** – *bis Sonntag* (요일 앞에 *am*이나 관사를 쓰지 않는다).
 2. **wiedersehen** – *sich wiedersehen* “다시 만나다.”
 3. **Konjunktiv I (인용)** – *„sie sei die Tochter einer Blumenhändlerin“*.
-4. **Konjunktiv II (과거 암시)** – *„Wir hätten auch ohne Schal einen Grund.“*
+4. **Konjunktiv II (가정)** – *„Wir hätten auch ohne Schal einen Grund.“*
 5. **Relativsatz mit Akkusativ** – *ein Satz, den ich mir merken muss.*
 6. **Vergleich weniger … als** – *weniger verzweifelt.* 
-7. **Zeitangabe: um + Uhrzeit, in zehn Minuten** – *Mein Bus fährt in zehn Minuten.*
+7. **Zeitangabe: um + Uhrzeit, in zehn Minuten** – *Meiner fährt in zehn Minuten.*
 
 ---
 
@@ -402,8 +402,8 @@
 **문화 노트**
 
 - **Sonntagsessen:** 독일 가정에서는 일요일에 온 가족이 모여 롤라데(Rouladen) 같은 정찬을 먹는 전통이 있다.
-- **Radio-Verzögerung:** 생방송에서는 보통 7~10초 지연 장치를 쓴다.
-- **Nachtbus:** 베를린 BVG는 대부분의 노선이 밤에도 운행한다. 주말에는 U-Bahn도 24시간 달린다.
+- **Radio-Verzögerung:** 일부 생방송(특히 청취자 전화 연결)에서는 몇 초의 지연 장치를 쓴다.
+- **Nachtbus:** 베를린에서는 평일에 U-Bahn이 쉬는 새벽 시간에도 야간버스가 다닌다. 주말에는 U-Bahn이 밤새 달린다.
 - **Gesundheit!:** 재채기하는 사람에게 건네는 인사.
 
 **다음 화 예고 (1부 8화)**

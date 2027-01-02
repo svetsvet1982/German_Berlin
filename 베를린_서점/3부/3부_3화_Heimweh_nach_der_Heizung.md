@@ -1,7 +1,7 @@
 # 3부 3화 · Heimweh nach der Heizung (난방에 대한 향수)
 
 **배경:** 1월 18일(월)~22일(금) 밤 11시 전화 — 쾰른 Jonas의 아파트 건물(세탁실, 이웃 Frau Brüggemann의 거실), 베를린 Lena의 아틀리에
-**인물:** **Lena Vogt** · **Jonas Brandt** (이웃 Frau Brüggemann, 집주인 관리인, 포르투갈어 선생님 Frau Pereira 등은 대사 없이 등장하며, 그들의 말은 두 사람이 전달한다)
+**인물:** **Lena Vogt** · **Jonas Brandt** (이웃 Frau Brüggemann, 건물 관리인, 포르투갈어 선생님 Frau Pereira 등은 대사 없이 등장하며, 그들의 말은 두 사람이 전달한다)
 **난이도:** A2 ~ B2 (일부 C1)
 **이전 줄거리:** Jonas는 쾰른 팀의 선임 편집자 Dirk에게 쪽지 상자의 열쇠를 맡기며 화해했고, Frau Dr. Schäfer는 돌아가신 아버지에게 쓴 쪽지를 방송에서 읽기로 했다. 쾰른에 온 지 2주가 지난다.
 
@@ -13,7 +13,7 @@
 
 **Lena:** Du sitzt auf dem Trockner? Was machst du um elf im Waschkeller?
 
-**Jonas:** Ich wasche. Ich habe den Waschplan verpasst. In diesem Haus hat jede Wohnung einen Termin. Meiner war Montag von zwanzig bis zweiundzwanzig Uhr. Ich war im Sender.
+**Jonas:** Ich wasche. Ich habe meinen Waschtermin verpasst. In diesem Haus hat jede Wohnung einen Termin. Meiner war Montag von zwanzig bis zweiundzwanzig Uhr. Ich war im Sender.
 
 **Lena:** Und dann? Hat dich jemand erwischt?
 
@@ -49,15 +49,15 @@
 
 **Lena:** Herr Wegener ist ein Poet. Hast du heute etwas gegessen? Etwas außer Mohnkuchen?
 
-**Jonas:** Ich habe Himmel un Ääd gekocht. Mit Kartoffelpüree, Apfelmus und gebratener Blutwurst. Die Wurst habe ich im Supermarkt gefunden. Es war eine Odyssee.
+**Jonas:** Ich habe Himmel un Ääd gekocht. Das macht man mit Kartoffelpüree, Apfelmus und gebratener Blutwurst. Die Wurst habe ich im Supermarkt gefunden. Es war eine Odyssee.
 
 **Lena:** Du hast es gekocht! Du, der Mann mit den drei Nudelgerichten.
 
-**Jonas:** Ich habe jetzt ein viertes Gericht. Himmel un Ääd, ohne Blutwurst. Ich habe die Wurst vergessen. Es war Himmel und Erde ohne Erde.
+**Jonas:** Ich habe jetzt ein viertes Gericht. Himmel un Ääd, ohne Ääd. Ich habe die Kartoffeln vergessen. Es war Himmel und Erde ohne Erde.
 
 **Lena:** Also nur Himmel. Das ist kein Gericht, das ist ein Gebet.
 
-**Jonas:** Es hat trotzdem geschmeckt. Das Wichtigste war der Apfelmus. Er hat nach Berlin gerochen, nach Mamas Küche in Pankow.
+**Jonas:** Es hat trotzdem geschmeckt. Das Wichtigste war das Apfelmus. Es hat nach Berlin gerochen, nach Mamas Küche in Pankow.
 
 ### 📚 Szene 1 해설
 
@@ -74,7 +74,7 @@
 | die Tonne, -n | 큰 쓰레기통 | *gelbe Tonne* = 플라스틱·포장재 |
 | kleben | 붙이다 | *an die Tür kleben* |
 | lernbereit | 배울 자세가 된 | |
-| aufheben | 보관하다 | 3화 복습 |
+| aufheben | 보관하다 | 2화 복습 |
 | die Odyssee | 고된 여정 | 비유 |
 
 **주요 표현**
@@ -84,14 +84,14 @@
 - **Papier ist blau. Plastik ist gelb.** – “종이는 파랑, 플라스틱은 노랑.” 분리배출 규칙.
 - **Das ist die Kölner Version von „Nach dem Lesen vernichten“.** – 쪽지 문화의 쾰른판.
 - **Für die Zeit der Trennung.** – “떨어져 있는 동안.”
-- **Es war Himmel und Erde ohne Erde.** – “땅 없는 하늘과 땅.” 블러드소시지를 빠뜨린 농담.
+- **Es war Himmel und Erde ohne Erde.** – “땅 없는 하늘과 땅.” ‘땅(Ääd)’인 감자를 빠뜨렸다는 농담.
 
 **문법 포인트**
 
 1. **als hätte ich … gelästert** – *Sie hat mich angesehen, als hätte ich Gott gelästert.* (Konj. II 과거 비유)
-2. **Passiv-Ersatz: man** – *Man trennt Müll.*
+2. **명사화한 최상급** – *Das Schlimmste ist die Mülltrennung.*
 3. **Konjunktiv II – 소극적 가정** – *Ich dachte, Herr Wegener hätte sie behalten.*
-4. **Relativsatz: die Wäsche im Arm** – 전치사구 수식.
+4. **전치사구 수식** – *mit meiner Wäsche im Arm.*
 5. **Perfekt von abtreten** – *Sie hat mir ihren Termin abgetreten.*
 6. **würde + Inf.** – *In Berlin würde ein Nachbar eher klingeln.*
 7. **Zeitangabe: von … bis …** – *von zwanzig bis zweiundzwanzig Uhr.*
@@ -114,7 +114,7 @@
 
 **Lena:** Heinz war Köbes! Der Mann mit dem Bierdeckel! Was hat sie erzählt?
 
-**Jonas:** Sie sagt: „Heinz hat jede Nacht um drei Uhr die Schürze ausgezogen, an den Haken gehängt und gesagt: ‚Dat Läve is kein Honigschlecken.‘“ Das heißt: „Das Leben ist kein Honigschlecken.“
+**Jonas:** Sie sagt: „Heinz hat jede Nacht um drei Uhr die Schürze ausgezogen, an den Haken gehängt und gesagt: ‚Et Levve es kei Honigschlecke.‘“ Das heißt: „Das Leben ist kein Honigschlecken.“
 
 **Lena:** Das passt zu deinem Fleck an der Decke. Sie hat Humor.
 
@@ -136,13 +136,13 @@
 
 **Jonas:** „Lieber Jonas, wenn dir kalt ist, denk an Papas Dahlien. Sie schlafen im Keller bei fünf Grad und blühen im Sommer. Kälte ist keine Strafe, sondern ein Plan. Deine Lena.“
 
-**Lena:** Ich habe gedacht, Papa hat den Satz erfunden. Ich habe ihn nur abgeschrieben.
+**Lena:** Den Satz hat Papa erfunden, glaube ich. Ich habe ihn nur abgeschrieben.
 
 **Jonas:** Egal, wer ihn erfunden hat. Er hat mich gewärmt. Ich habe ihn Frau Brüggemann vorgelesen. Sie hat gesagt: „Der Satz kommt in die Bibel.“
 
 **Lena:** In die Bibel. Das ist der höchste Ort für einen Satz in Köln. Sie ist wirklich eine Heldin.
 
-**Jonas:** Sie hat mir ihre Wärmflasche gegeben. In Form eines Dackels. Heinz hat sie ihr 1998 geschenkt.
+**Jonas:** Sie hat mir ihre Wärmflasche gegeben. In Form eines Dackels. Heinz hat sie ihr 1988 geschenkt.
 
 **Lena:** Du schläfst mit einem Dackel? Ich bin eifersüchtig, auf einen Gummi-Dackel. Schick mir ein Foto!
 
@@ -170,16 +170,16 @@
 **주요 표현**
 
 - **Du holst dir den Tod.** – “감기 걸려 죽겠어요.” 과장.
-- **Dat Läve is kein Honigschlecken.** – (쾰른어) “삶은 꿀 핥기가 아니다.”
+- **Et Levve es kei Honigschlecke.** – (쾰른어) “삶은 꿀 핥기가 아니다.”
 - **Seitdem heize ich wieder.** – “그 후로 다시 난방을 해요.”
-- **Zuwendung ist mehr als Aufmerksamkeit und weniger als Liebe.** – 단어의 뉘앙스.
+- **Es ist mehr als „Aufmerksamkeit“ und weniger als „Liebe“.** – 단어의 뉘앙스.
 - **Man setzt jemanden in die Küche.** – “누군가를 부엌에 앉힌다 (환대한다).”
 - **Kälte ist keine Strafe, sondern ein Plan.** – “추위는 벌이 아니라 계획이다.”
 - **Der Satz kommt in die Bibel.** – “그 문장은 성경에 실려야 해요.”
 
 **문법 포인트**
 
-1. **Konjunktiv I – 간접화법** – *„Er sagt, der Monteur komme erst am Freitag.“*
+1. **Konjunktiv I – 간접화법** – *„Er sagt, der Heizungsmonteur komme erst am Freitag.“*
 2. **Konjunktiv II der Vergangenheit** – *„Heinz hätte es auch getan.“*
 3. **hören + 목적어** – *Ich höre einen Kuckuck.*
 4. **Relativsatz: Ein Wort, das ich nicht übersetzen kann** – 4격 중성.
@@ -209,7 +209,7 @@
 
 **Jonas:** „Eu tenho saudades tuas.“ Wie spricht man das „d“? Ich sage „sau-da-desch“.
 
-**Lena:** Du sagst es wie ein Kölner. Es heißt „sau-DA-des“. Das „s“ am Ende ist weich. Wiederhole.
+**Lena:** Du sagst es wie ein Kölner, aber das „sch“ am Ende stimmt. Die Betonung liegt in der Mitte: „sau-DA-desch“. Und das „d“ ist ganz weich. Wiederhole.
 
 **Jonas:** „Eu tenho saudades tuas.“ Besser?
 
@@ -217,7 +217,7 @@
 
 **Jonas:** Das ist mein Beruf. Wie sagt man „Ich liebe dich“?
 
-**Lena:** „Amo-te.“ Das ist formeller. Man sagt auch: „Gosto muito de ti.“ Ich mag dich sehr.
+**Lena:** „Amo-te.“ Das klingt sehr groß. Man sagt auch: „Gosto muito de ti.“ Ich mag dich sehr.
 
 **Jonas:** „Amo-te, Lena.“ Das klingt wie Musik.
 
@@ -229,7 +229,7 @@
 
 **Jonas:** Dann ist es ein Geschenk an dich selbst. Ich verstehe das. Und ich bin stolz. Ich sage es noch einmal: stolz.
 
-**Lena:** Und ich habe einen Satz für dich: „Onde fica o elétrico vinte e oito?“ Das heißt: „Wo hält die Straßenbahn achtundzwanzig?“
+**Lena:** Und ich habe einen Satz für dich: „Onde fica o elétrico vinte e oito?“ Das heißt: „Wo finde ich die Straßenbahn achtundzwanzig?“
 
 **Jonas:** „Onde fica o elétrico vinte e oito?“ Ich sage es in Köln auf einer Straßenbahn. Der Fahrer hält mich für einen Spinner.
 
@@ -263,7 +263,7 @@
 - **Eu tenho saudades tuas** – 너를 그리워해.
 - **Amo-te** – 사랑해.
 - **Gosto muito de ti** – 네가 정말 좋아.
-- **Onde fica o elétrico vinte e oito?** – 28번 트램은 어디서 서요?
+- **Onde fica o elétrico vinte e oito?** – 28번 트램은 어디서 타요?
 
 **주요 표현**
 
@@ -272,7 +272,7 @@
 - **Man hat Saudade, man ist nicht traurig, man hat sie.** – “사우다드는 가지는 것이지 슬퍼하는 게 아니다.”
 - **Wir sind schon bilingual.** – “우린 벌써 이중언어자예요.”
 - **Das Wort braucht keine Übersetzung mehr.** – “이 단어는 번역이 필요 없어요.”
-- **Wir übersetzen es nicht, wir leben es.** – “번역하지 말고 살아 내자.”
+- **Dann übersetzen wir „Saudade“ nicht, wir leben es.** – “번역하지 말고 살아 내자.”
 
 **문법 포인트**
 
@@ -282,7 +282,7 @@
 4. **Relativsatz: eine Frau, die nach Lissabon geht** – 1격.
 5. **halten für** – *Der Fahrer hält mich für einen Spinner.*
 6. **egal, wie …** – *egal, wie ich entscheide.*
-7. **Imperativ: Wiederhole** – 변화 규칙.
+7. **Imperativ: Wiederhole** – 규칙 변화 명령형.
 
 ---
 
@@ -304,7 +304,7 @@
 
 **Jonas:** Sie hat gesagt: „Kommen Sie am Sonntag zum Mittagessen. Bringen Sie Ihre Freundin mit. Per Video, wenn nötig. Aber ich möchte sie sehen.“
 
-**Lena:** Sie möchte mich sehen! Wie Mama: Sie will alle Männer und alle Frauen prüfen. Ich komme am Sonntag per Video.
+**Lena:** Sie möchte mich sehen! Wie Mama: Sie will alle Männer und alle Frauen prüfen. Ich bin am Sonntag per Video dabei.
 
 **Jonas:** Ich stelle das Handy auf ihren Tisch, zwischen die Erbsen. Sie wird dich ansehen wie ein Röntgenarzt.
 
@@ -368,12 +368,12 @@
 **문법 포인트**
 
 1. **Konjunktiv I** – *Sie sagt, Grün sei die Farbe der Hoffnung.*
-2. **Konjunktiv II der Vergangenheit** – *In Berlin hätte ich keine Schürze.*
-3. **wenn + Wunsch** – *Wenn ein Berliner Köbes sein will, soll er die richtige tragen.*
+2. **Konjunktiv II (현재 가정)** – *In Berlin hätte ich keine Heinz-Schürze.*
+3. **wenn-조건문** – *Wenn ein Berliner Köbes sein will, soll er die richtige tragen.*
 4. **Relativsatz: etwas, das man nie besessen hat** – 4격.
 5. **fehlen + Dativ** – *Mir fehlt die Kälte.*
-6. **denken an + Akk.** – *Denk an mich wie an ein Radio.*
-7. **Futur I (확실한 예측)** – *Das wird ein Bild.*
+6. **denken an + Akk.** – *Denk an mich. Nicht wie an ein Radio ohne Frequenz …*
+7. **werden + 명사 (~가 되다)** – *Das wird ein Bild.*
 
 ---
 
@@ -384,7 +384,7 @@
 1. Ich bin Berliner, ich kenne keine Zeit. (베를린 사람이라 시간이란 걸 몰라요)
 2. Papier ist blau. Plastik ist gelb. (종이는 파랑, 플라스틱은 노랑)
 3. Köln adoptiert dich in Raten. (쾰른이 너를 분할로 입양하네)
-4. Dat Läve is kein Honigschlecken. (삶은 꿀 핥기가 아니다)
+4. Et Levve es kei Honigschlecke. (삶은 꿀 핥기가 아니다)
 5. Seitdem heize ich wieder. (그때부터 다시 난방을 해요)
 6. Kälte ist keine Strafe, sondern ein Plan. (추위는 벌이 아니라 계획)
 7. Zuerst freuen, danach Angst haben. (먼저 기뻐하고 그 다음에 걱정)

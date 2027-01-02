@@ -11,11 +11,11 @@
 
 **Lena:** Montag, siebter Juni, zehn Uhr abends. Wir sitzen auf dem Balkon, alle sechs: Gerda in ihrem Rollstuhl, eine Decke über den Knien, Dieter auf einem Hocker, Katrin auf dem Boden, du und ich auf der Bank, Dona Amélia auf einer umgedrehten Kiste. Vor uns, auf dem Tisch, steht ein Gerät, das ich zuletzt in einem Museum gesehen habe: ein Kassettenrekorder.
 
-**Jonas:** Mein Vater hat ihn aus Berlin mitgebracht, in einem Handtuch eingewickelt, im Handgepäck. Das Gerät ist grau, schwer, mit einem Griff und zwei Lautsprechern. Auf dem Etikett steht „Grundig“. Er hat mir gesagt, er habe es auf dem Flug in beiden Händen gehalten, wie ein Neugeborenes. Ich habe nicht gewusst, dass er es besitzt.
+**Jonas:** Mein Vater hat ihn aus Berlin mitgebracht, in ein Handtuch eingewickelt, im Handgepäck. Das Gerät ist grau, schwer, mit einem Griff und zwei Lautsprechern. Auf dem Etikett steht „Grundig“. Er hat mir gesagt, er habe es auf dem Flug in beiden Händen gehalten, wie ein Neugeborenes. Ich habe nicht gewusst, dass er es besitzt.
 
-**Lena:** Er hat auch eine Kassette mitgebracht, genau eine. Sie liegt neben dem Rekorder. Auf dem Etikett steht in sauberer Schrift: „Nr. 47 – J. Brandt – Radio Spree – 14.03.2007.“ Dein Vater schaut auf den Boden, räuspert sich und sagt: „Ich wollte sie euch vorspielen. Wenn ihr wollt.“ Wir nicken alle.
+**Lena:** Er hat auch eine Kassette mitgebracht, genau eine. Sie liegt neben dem Rekorder. Auf dem Etikett steht in sauberer Schrift: „Nr. 47 – J. Brandt – Radio Spree – 14.03.2017.“ Dein Vater schaut auf den Boden, räuspert sich und sagt: „Ich wollte sie euch vorspielen. Wenn ihr wollt.“ Wir nicken alle.
 
-**Jonas:** Der siebenundvierzigste. Das ist die Sendung, die Falk als meinen Durchbruch bezeichnet hat. Ich war siebenundzwanzig, fast noch ein Anfänger. Ich erinnere mich an den Tag, an die Nervosität, an die kalten Hände. Ich habe damals einen alten Schaffner interviewt, Herrn Krause. Er war dreißig Jahre in der S-Bahn.
+**Jonas:** Die siebenundvierzigste. Das ist die Sendung, die Falk als meinen Durchbruch bezeichnet hat. Ich war sechsundzwanzig, fast noch ein Anfänger. Ich erinnere mich an den Tag, an die Nervosität, an die kalten Hände. Ich habe damals einen alten Schaffner interviewt, Herrn Krause. Er war dreißig Jahre in der S-Bahn.
 
 **Lena:** Dieter legt die Kassette ein, drückt auf „Play“. Es knackt, rauscht, brummt. Wir halten die Luft an. Und dann kommt eine Stimme, jung und etwas zu schnell, mit einem leichten Zittern: „Guten Abend, meine Damen und Herren, hier ist die Nachtschicht auf Radio Spree. Mein Name ist Jonas Brandt.“ Ich muss lächeln.
 
@@ -29,7 +29,7 @@
 
 **Jonas:** Ich spüre, wie mir die Tränen kommen. Ich weiß, was folgt. Mein junges Ich schweigt eine Weile, dann sagt es etwas, das ich seit Jahren nicht mehr gehört habe: „Danke, Herr Krause. Das war der schönste Satz, den ich je in dieser Sendung gehört habe.“ Und dann ein Knacken. Die Kassette läuft weiter.
 
-**Lena:** Am Ende der Aufnahme sagt dein junges Ich: „Und das war die Nachtschicht. Gute Nacht, Berlin. Sagen Sie es dem Zettel.“ Es ist die allererste Version deines Slogans. Zwei Jahre später hat Selin ihn als Hashtag aufgegriffen. Dieter drückt auf „Stop“, und es ist still. Wir sitzen da, wie in einer Kirche nach dem Amen.
+**Lena:** Am Ende der Aufnahme sagt dein junges Ich: „Und das war die Nachtschicht. Gute Nacht, Berlin. Sagen Sie es dem Zettel.“ Es ist die allererste Version deines Slogans. Neun Jahre später hat Selin ihn als Hashtag aufgegriffen. Dieter drückt auf „Stop“, und es ist still. Wir sitzen da, wie in einer Kirche nach dem Amen.
 
 **Jonas:** Niemand spricht. Dann sagt Oma Gerda, leise: „Das war schön, Jonas.“ Ich schlucke. Sie fährt fort: „Du klangst wie dein Großvater, als er jung war. Er hat auch immer zu schnell geredet, wenn er nervös war. Aber er hatte die gleichen warmen Augen, die man sogar am Telefon hört.“
 
@@ -53,7 +53,7 @@
 
 **Jonas:** Spät in der Nacht gehen die Gäste zu Bett. Katrin und Dieter in unserem Wohnzimmer auf den Sofas, Oma Gerda in Dona Amélias Gästezimmer. Du und ich bleiben auf dem Balkon, auf der Bank. Du lehnst den Kopf an meine Schulter, ich lege die Kassette auf den Tisch, direkt neben die Dahlie.
 
-**Lena:** Ich sage: „Weißt du, was das ist?“ Du sagst: „Eine Kassette.“ Ich sage: „Nein. Es ist ein Zettel, der dreizehn Jahre gewartet hat.“ Du lächelst. Du sagst: „Die Welt ist voll von Zetteln, die warten.“ Ich nicke. „Und von Menschen, die sie abholen.“
+**Lena:** Ich sage: „Weißt du, was das ist?“ Du sagst: „Eine Kassette.“ Ich sage: „Nein. Es ist ein Zettel, der zehn Jahre gewartet hat.“ Du lächelst. Du sagst: „Die Welt ist voll von Zetteln, die warten.“ Ich nicke. „Und von Menschen, die sie abholen.“
 
 **Jonas:** Wir schweigen. Unten in der Gasse spielt jemand Gitarre, leise, abgebrochen, als übe er für etwas. Der Fluss glitzert. Ich sehe auf die Dahlie, die jetzt zwei Knospen trägt. Ich denke an Joaquim, an Gerda, an Herrn Krause. Ich denke: Wir leben in einer Stadt von Zetteln. Und ich bin glücklich.
 
@@ -81,7 +81,7 @@
 **주요 표현**
 
 - **Ick hab Türen aufjemacht … und ick hab mitjeweent.** – 베를린 사투리. “문을 열었고 같이 울었다.”
-- **Sagen Sie es dem Zettel.** – Jonas의 첫 슬로건(2007년 카세트 47번).
+- **Sagen Sie es dem Zettel.** – Jonas의 첫 슬로건(2017년 카세트 47번).
 - **Die gehört dir.** – “그건 네 거야.”
 - **Das war immer der Plan.** – “원래부터 그럴 계획이었다.”
 - **Die Welt ist voll von Zetteln, die warten.** – “세상은 기다리는 쪽지로 가득하다.”
@@ -90,13 +90,13 @@
 
 **문법 포인트**
 
-1. **Konjunktiv I (indirekte Rede)** – *Er habe jede Sendung aufgenommen. / Er habe nicht gewusst, wann dieser Tag kommt.*
+1. **Konjunktiv I (indirekte Rede)** – *Er habe jede Sendung auf Kassette aufgenommen. / Er habe nicht gewusst, wann dieser Tag kommt.*
 2. **als sei sie ein Vogel** – 비교 접속법 I.
 3. **Perfekt für Hintergrund** – *Er hat die Aufnahme dutzendfach gehört.*
 4. **damit … nicht** – *damit der Hund nicht bellt.*
-5. **Relativsatz mit dem Präteritum** – *Das Gerät, das ich zuletzt im Museum sah.*
-6. **ein Zettel, der dreizehn Jahre gewartet hat** – 현재완료 관계절.
-7. **sich + Reflexiv** – *sich verhaspeln, sich freuen.*
+5. **Relativsatz** – *ein Gerät, das ich zuletzt in einem Museum gesehen habe.*
+6. **ein Zettel, der zehn Jahre gewartet hat** – 현재완료 관계절.
+7. **Reflexive Verben** – *sich verhaspeln, sich freuen.*
 
 ---
 
@@ -108,13 +108,13 @@
 
 **Jonas:** Das klingt gefährlich. Meine Schwester kennt meine Geheimnisse, die peinlichen. Sie weiß von dem Mal, als ich mich mit sieben in den Radiosender schleichen wollte und im Mülleimer landete. Sie weiß von meiner Phase, in der ich mit Lippenstift in den Spiegel sprach. Was hat sie dir erzählt?
 
-**Lena:** Alles. Und ich habe jedes Wort genossen. Sie hat gesagt, du seist mit vier Jahren einmal stundenlang in einem Schrank gesessen, mit einem Plastiktrichter vor dem Mund, und hättest „Hier ist Radio Jonas“ in die Dunkelheit gerufen. Die Eltern hätten dich eine Stunde lang gesucht, bis Gerda das Echo hörte.
+**Lena:** Alles. Und ich habe jedes Wort genossen. Sie hat gesagt, du hättest mit vier Jahren einmal stundenlang in einem Schrank gesessen, mit einem Plastiktrichter vor dem Mund, und „Hier ist Radio Jonas“ in die Dunkelheit gerufen. Die Eltern hätten dich eine Stunde lang gesucht, bis Gerda das Echo hörte.
 
 **Jonas:** Ach, die Geschichte. Ich erinnere mich schwach daran. Ich hatte den Trichter von Oma Gerda geliehen, aus der Küche. Es war der Trichter für den Eierlikör. Sie hat mir später erzählt, sie habe zwei Tage lang nach ihm gesucht. Aber sie hat nie geschimpft. Sie hat nur gesagt: „Sende weiter, mein Junge.“
 
 **Lena:** Sende weiter! Das ist ein schöner Satz. Katrin hat gesagt, du seist als Kind sehr still gewesen, aber nur außerhalb des Schranks. Drinnen, im Dunkeln, hast du geredet, gesungen, Nachrichten verlesen. Du hast Wettervorhersagen für das Kinderzimmer gemacht: „Morgen wird es sonnig in Katrins Bett, stellenweise tränenreich.“
 
-**Jonas:** Haha! Ich hatte vergessen, dass ich damals schon Pohls Stil kopierte. Ich habe ihn ja nur im Radio gehört, bei RIAS, wenn Papa es einschaltete. Ich war fünf. Ich verstand nichts davon, aber ich liebte den Klang. Diese Stimme, die Sicherheit gab, selbst wenn sie Regen vorhersagte.
+**Jonas:** Haha! Ich hatte vergessen, dass ich damals schon Pohls Stil kopierte. Ich habe ihn ja nur im Radio gehört, im RIAS, wenn Papa das Radio einschaltete. Ich war drei. Ich verstand nichts davon, aber ich liebte den Klang. Diese Stimme, die Sicherheit gab, selbst wenn sie Regen vorhersagte.
 
 **Lena:** Katrin sagt, ihr seid beide mit den Geräuschen der Radios aufgewachsen. Euer Vater hat nie ein Wort gesagt, aber er hat das Radio angelassen, den ganzen Tag, als Ersatz für Gespräche. Es lief morgens, mittags, abends. Sie sagt, das war seine Art, euch zu lieben: Er füllte das Haus mit Stimmen, die nicht seine waren.
 
@@ -122,15 +122,15 @@
 
 **Lena:** Dann hat Katrin gesagt: „Jonas hat mit zwölf Jahren seinen ersten Sender gebaut. Aus einem Radiowecker, einer Kupferspule und einem Stück Alufolie. Er hat sich auf den Dachboden gesetzt und stundenlang gesendet, ins Leere. Er dachte, niemand hört ihn. Aber Oma Gerda hörte jeden Abend zu, im Wohnzimmer, mit ihrem alten Gerät.“
 
-**Jonas:** Mir bleibt der Mund offen. Oma Gerda hat mich als Zwölfjähriger gehört? Ich hatte keine Ahnung! Ich dachte, das sei ein geheimes Spiel. Ich habe einmal im Monat Nachrichten verlesen, die ich mir ausgedacht habe, über einen Hund namens Kalle, der Bürgermeister von Pankow wurde. Das hat sie gehört?
+**Jonas:** Mir bleibt der Mund offen. Oma Gerda hat mich als Zwölfjährigen gehört? Ich hatte keine Ahnung! Ich dachte, das sei ein geheimes Spiel. Ich habe einmal im Monat Nachrichten verlesen, die ich mir ausgedacht habe, über einen Hund namens Waldi, der Bürgermeister von Pankow wurde. Das hat sie gehört?
 
-**Lena:** Ja. Und Katrin sagt, sie hat dir nie etwas gesagt, weil sie wollte, dass du denkst, du bist allein. Weil man freier redet, wenn man glaubt, dass niemand zuhört. Und sie hat gesagt: „Der Junge hat eine Stimme. Ich lasse ihn üben.“ Das hat sie Katrin einmal erzählt, im Vertrauen.
+**Lena:** Ja. Und Katrin sagt, Oma hat dir nie etwas gesagt, weil sie wollte, dass du denkst, du bist allein. Weil man freier redet, wenn man glaubt, dass niemand zuhört. Und sie hat gesagt: „Der Junge hat eine Stimme. Ich lasse ihn üben.“ Das hat sie Katrin einmal erzählt, im Vertrauen.
 
 **Jonas:** Das ist zu viel. Ich setze mich auf den Boden, ich muss kurz atmen. Das ganze Leben, das ich für geheim hielt, war ein offenes Buch für die Menschen, die mich liebten. Und keiner hat etwas gesagt. Wir sind eine Familie von stillen Zuhörern. Es ist beinahe lächerlich.
 
 **Lena:** Es ist wunderschön. Und es erklärt dich. Du bist zum Zuhörer geworden, weil du in einer Familie aufgewachsen bist, die zugehört hat, ohne zu sprechen. Und du bist zum Sprecher geworden, weil du unbewusst darauf gewartet hast, dass jemand antwortet. Ich glaube, Katrin ist die Erste, die es ausspricht.
 
-**Jonas:** Das stimmt. Und es ist das Verrückteste: Ich bin als Radiomann nur erwachsen geworden, weil ich im Dachboden gesendet habe, ohne zu wissen, dass jemand hörte. Wäre mir das klar gewesen, ich wäre vermutlich nie auf die Idee gekommen, es zu tun. Es war die Unwissenheit, die mich gerettet hat.
+**Jonas:** Das stimmt. Und es ist das Verrückteste: Ich bin als Radiomann nur erwachsen geworden, weil ich auf dem Dachboden gesendet habe, ohne zu wissen, dass jemand hörte. Wäre mir das klar gewesen, wäre ich vermutlich nie auf die Idee gekommen, es zu tun. Es war die Unwissenheit, die mich gerettet hat.
 
 **Lena:** Und jetzt weißt du es, und du bist trotzdem nicht schüchtern geworden. Das ist ein Zeichen von Reife. Katrin hat noch etwas gesagt, eine dritte Geschichte. Sie war ihr unangenehm, aber sie wollte sie unbedingt erzählen. Ich glaube, es ist die wichtigste. Soll ich?
 
@@ -142,7 +142,7 @@
 
 **Lena:** Doch. Er hat geantwortet, auf seine Weise. Katrin sagt, er hat eine Woche nach dem Brief einen Radiorekorder gekauft, einen Grundig, ohne ein Wort zu sagen. Er hat ihn dir ins Zimmer gestellt, mit einer Kassette darin. Auf der Kassette war nichts. Nur Stille. Er wollte, dass du sie füllst.
 
-**Jonas:** Ich erinnere mich an den Rekorder. Ich dachte, er sei ein Geburtstagsgeschenk, obwohl ich im Oktober Geburtstag habe, nicht im Juli. Ich habe damit meine ersten Sendungen aufgenommen, ohne zu begreifen, dass er mir damit „Ja“ gesagt hat. Nicht mit Worten. Mit einem leeren Band.
+**Jonas:** Ich erinnere mich an den Rekorder. Ich dachte, er sei ein Geburtstagsgeschenk, obwohl ich im Frühling Geburtstag habe, nicht im Juli. Ich habe damit meine ersten Sendungen aufgenommen, ohne zu begreifen, dass er mir damit „Ja“ gesagt hat. Nicht mit Worten. Mit einem leeren Band.
 
 **Lena:** Ein leeres Band als Antwort. Ich glaube, das ist der schönste Satz, den ein Vater sagen kann, ohne ein Wort zu sagen. Und jetzt hat er dir die vollen Bänder gebracht. Es ist ein Kreis, Jonas. Er hat dir ein leeres Band gegeben, du hast es gefüllt, und er hat es aufbewahrt.
 
@@ -160,8 +160,8 @@
 |---|---|---|
 | der Schneidersitz | 책상다리 | |
 | der Trichter, - | 깔때기 | |
-| der Schrank, -¨e | 옷장 | |
-| der Eierlikör | 에그리큐어 | |
+| der Schrank, ¨-e | 옷장 | |
+| der Eierlikör | 달걀 리큐어 | |
 | die Kupferspule | 구리 코일 | |
 | die Alufolie | 알루미늄 포일 | |
 | das Hirngespinst | 망상, 공상 | |
@@ -183,8 +183,8 @@
 
 **문법 포인트**
 
-1. **Konjunktiv I (indirekte Rede, Perfekt)** – *Sie hat gesagt, du seist still gewesen. / du hättest gerufen.*
-2. **Konjunktiv II – Irrealis** – *Wäre mir das klar gewesen, wäre ich nie darauf gekommen.* (wenn 생략 도치)
+1. **Konjunktiv I (indirekte Rede, Perfekt)** – *Katrin hat gesagt, du seist als Kind sehr still gewesen. / du hättest … in einem Schrank gesessen.*
+2. **Konjunktiv II – Irrealis** – *Wäre mir das klar gewesen, wäre ich vermutlich nie auf die Idee gekommen.* (wenn 생략 도치)
 3. **als hättest du** – 비교 접속법.
 4. **damit** – *damit wir sie lernen.*
 5. **Relativsatz** – *die Menschen, die mich liebten.*
@@ -205,7 +205,7 @@
 
 **Lena:** Es wird still im Saal. Das Licht wird gedimmt. Zwei Männer betreten die Bühne mit Gitarren, einer mit einer portugiesischen, runden, mit zwölf Saiten, der andere mit einer klassischen. Sie nehmen Platz, stimmen kurz die Instrumente. Ein Raunen geht durch den Raum. Alle schweigen. Das ist der Moment, in dem Fado beginnt.
 
-**Jonas:** Der Wirt tritt vor das Mikrofon und sagt auf Portugiesisch etwas, das ich nicht verstehe. Dona Amélia zuckt zusammen, als er ihren Namen nennt. Gerda legt ihr die Hand auf den Arm. Lena übersetzt flüsternd: „Er sagt: Heute haben wir einen besonderen Gast, die Nachbarin aus der Alfama, Dona Amélia Ferreira.“
+**Jonas:** Der Wirt tritt vor das Mikrofon und sagt auf Portugiesisch etwas, das ich nicht verstehe. Dona Amélia zuckt zusammen, als er ihren Namen nennt. Gerda legt ihr die Hand auf den Arm. Du übersetzt flüsternd: „Er sagt: Heute haben wir einen besonderen Gast, die Nachbarin aus der Alfama, Dona Amélia Ferreira.“
 
 **Lena:** Dona Amélia steht auf, wie in Trance. Sie geht, langsam und aufrecht, zur Bühne. Ihr schwarzer Schal weht hinter ihr her. Sie setzt sich auf den Stuhl und sieht in den Saal. Zum ersten Mal in ihrem Leben steht sie auf einer Bühne. Sie ist neunundachtzig. Sie schluckt und schließt die Augen.
 
@@ -225,21 +225,21 @@
 
 **Lena:** Das Lied endet mit einer langen Note, die in der Luft hängt wie ein Seufzer. Dann ist es still. Fünf Sekunden, zehn Sekunden. Niemand klatscht. Dann springt der Mann am Tresen auf und ruft: „Bravo!“ Und plötzlich bricht der Saal los, Applaus, Rufe, Füßestampfen. Dona Amélia öffnet die Augen und lächelt, ganz schmal.
 
-**Jonas:** Der Wirt kommt auf die Bühne und umarmt sie. Er sagt etwas ins Mikrofon, und Lena übersetzt: „Er sagt: Das war die schönste Stimme, die dieser Raum seit zwanzig Jahren gehört hat. Dona Amélia, Sie müssen jede Woche kommen.“ Dona Amélia schüttelt den Kopf, lacht und weint zugleich.
+**Jonas:** Der Wirt kommt auf die Bühne und umarmt sie. Er sagt etwas ins Mikrofon, und du übersetzt: „Er sagt: Das war die schönste Stimme, die dieser Raum seit zwanzig Jahren gehört hat. Dona Amélia, Sie müssen jede Woche kommen.“ Dona Amélia schüttelt den Kopf, lacht und weint zugleich.
 
 **Lena:** Sie kommt zu uns zurück, mit zitternden Beinen. Gerda umarmt sie sofort, beide halten sich fest. Gerda sagt etwas auf Portugiesisch, und Dona Amélia antwortet, schluchzend. Ich verstehe: „Danke für alles.“ „Danke, dass du da warst.“ Es sind die gleichen Sätze, die man in jeder Sprache braucht.
 
 **Jonas:** Der Wirt bringt eine Flasche Wein und sechs Gläser, ein Geschenk des Hauses. Wir stoßen an. Dona Amélia sitzt zwischen Gerda und Dieter, die Wangen rot. Sie sieht aus wie ein Mädchen, das gerade zum ersten Mal getanzt hat. Sie sagt: „Ich bin so glücklich. Ich weiß nicht, wohin damit.“
 
-**Lena:** Wir verbringen den ganzen Abend in der Casa da Esquina. Es singen noch drei Sängerinnen, ein Mann mit schwarzem Hut und ein junges Mädchen mit Tränen im Gesicht. Zwischen den Liedern wird nicht gesprochen, nur geschwiegen. Gegen Mitternacht ist die Luft dick von Kerzenruß und Rührung. Ich lege den Kopf an Jonas’ Schulter.
+**Lena:** Wir verbringen den ganzen Abend in der Casa da Esquina. Es treten noch drei weitere auf: eine Sängerin, ein Mann mit schwarzem Hut und ein junges Mädchen mit Tränen im Gesicht. Zwischen den Liedern wird nicht gesprochen, nur geschwiegen. Gegen Mitternacht ist die Luft dick von Kerzenruß und Rührung. Ich lege den Kopf an deine Schulter.
 
 **Jonas:** Ich flüstere: „Weißt du, was ich denke?“ Du sagst: „Dass wir hier nicht wegwollen.“ Ich sage: „Genau.“ Du sagst: „Aber wir müssen. Und das ist in Ordnung.“ Ich nicke. Es ist eine Erkenntnis, die ich vor einem halben Jahr noch nicht ertragen hätte: dass Schönes enden darf, ohne dass es weniger schön war.
 
 **Lena:** Kurz vor Schluss tritt noch einmal der Wirt an das Mikrofon. Er sagt, es gebe ein letztes Lied, das er heute sehr gern dem Ehrengast widmen möchte: der Frau im Rollstuhl, die vor sechzig Jahren in Lissabon war und zurückgekommen ist. Gerda sieht uns erschrocken an. „Wer hat ihm das erzählt?“
 
-**Jonas:** Ich sehe Dona Amélia an, die unschuldig lächelt. Sie hat es ihm erzählt, in der Pause. Der Gitarrist beginnt, sehr leise, und die Melodie ist uns bekannt: „Lisboa, menina e moça.“ Gerda legt die Hand auf den Mund. Der ganze Saal summt mit, gedämpft. Gerda beginnt zu singen, brüchig, aber im Takt.
+**Jonas:** Ich sehe Dona Amélia an, die unschuldig lächelt. Sie hat es ihm erzählt, in der Pause. Der Gitarrist beginnt, sehr leise, und die Melodie ist uns bekannt: „Lisboa antiga.“ Gerda legt die Hand auf den Mund. Der ganze Saal summt mit, gedämpft. Gerda beginnt zu singen, brüchig, aber im Takt.
 
-**Lena:** Ich sehe, wie die Menschen sich nach ihr umdrehen. Die Wirtin, die Kellner, die Gäste am Nachbartisch. Sie singt, eine alte Frau im Rollstuhl, die in ihrer Muttersprache nie ein Lied gesungen hat. Und der Saal singt mit. Es ist das größte Wunder, das ich je gesehen habe, und es besteht nur aus Tönen.
+**Lena:** Ich sehe, wie die Menschen sich nach ihr umdrehen. Die Wirtin, die Kellner, die Gäste am Nachbartisch. Sie singt, eine alte Frau im Rollstuhl, die dieses Lied sechzig Jahre lang nur im Kopf gesungen hat. Und der Saal singt mit. Es ist das größte Wunder, das ich je gesehen habe, und es besteht nur aus Tönen.
 
 **Jonas:** Es endet, wie es angefangen hat: mit einem leisen Gitarrenton. Dann Stille. Dieter steht auf, geht zu seiner Mutter, kniet vor ihrem Rollstuhl und legt den Kopf in ihren Schoß. Sie streicht ihm über das Haar, wie sie es vermutlich zuletzt getan hat, als er sieben war. Sie sagt: „Mein Junge.“
 
@@ -267,19 +267,19 @@
 **주요 표현**
 
 - **Casa da Esquina.** – “모퉁이의 집”(극 중 파두 하우스 이름).
-- **Er sagt: Das war die schönste Stimme seit zwanzig Jahren.** – 사회자의 찬사.
+- **Das war die schönste Stimme, die dieser Raum seit zwanzig Jahren gehört hat.** – 사회자의 찬사.
 - **Schönes darf enden, ohne dass es weniger schön war.** – “아름다운 것도 끝날 수 있다. 덜 아름다웠던 건 아니다.”
 - **Ich bin so glücklich. Ich weiß nicht, wohin damit.** – “행복한데 어쩔 줄 모르겠다.”
 - **Es besteht nur aus Tönen.** – “음으로만 이루어진 기적.”
 - **Mein Junge.** – Gerda가 Dieter에게.
-- **Lisboa, menina e moça.** – 다시 불리는 노래.
+- **Lisboa antiga.** – 다시 불리는 노래.
 
 **문법 포인트**
 
-1. **Konjunktiv I (indirekte Rede)** – *Er sagt, es gebe ein letztes Lied. / dass er es dem Ehrengast widmen möchte.*
+1. **Konjunktiv I (indirekte Rede)** – *Er sagt, es gebe ein letztes Lied, das er sehr gern dem Ehrengast widmen möchte.*
 2. **ohne dass** – *ohne dass jemand es bemerkt hat.*
 3. **Relativsatz** – *die Frau im Rollstuhl, die vor sechzig Jahren in Lissabon war.*
-4. **als + Konjunktiv II** – *Sie sieht aus wie ein Mädchen, das gerade zum ersten Mal getanzt hat.*
+4. **als + Konjunktiv II** – *als wollte er ihr Zeit geben, anzukommen.*
 5. **Passiv Präsens** – *Zwischen den Liedern wird nicht gesprochen.*
 6. **dass-Satz als Subjekt** – *dass Schönes enden darf …*
 7. **sich festhalten** – *sich am Tisch festhaltend.* 분사 구문.
@@ -290,7 +290,7 @@
 
 **Jonas:** Donnerstag, zehnter Juni, vierzehn Uhr. Ich sitze vor dem Büro von Sol & Mar, auf einer Bank unter der blühenden Jacaranda, und warte. Der Baum ist ein einziges lila Wolkenmeer, und auf der Bank liegen Blüten, die herunterfallen wie Konfetti. Du bist seit einer Stunde bei Frau Almeida. Ich habe dir versprochen, nicht ungeduldig zu sein.
 
-**Lena:** Ich sitze in ihrem Büro, an dem runden Tisch, vor einem Glas Wasser. Frau Almeida hat mir gegenüber Platz genommen, die Hände gefaltet. Auf dem Tisch liegt der Vertrag, vier Seiten, in zwei Sprachen. Sie hat gesagt: „Frau Vogt, ich werde nichts sagen, bis Sie gesprochen haben.“ Das tut sie seit einer Viertelstunde. Ich habe noch nichts gesagt.
+**Lena:** Ich sitze in ihrem Büro, an dem runden Tisch, vor einem Glas Wasser. Frau Almeida hat mir gegenüber Platz genommen, die Hände gefaltet. Auf dem Tisch liegt der Vertrag, vier Seiten, in zwei Sprachen. Sie hat gesagt: „Frau Vogt, ich werde nichts sagen, bis Sie gesprochen haben.“ Seit einer Viertelstunde hält sie sich daran. Ich habe noch nichts gesagt.
 
 **Jonas:** Ich stelle mir vor, wie du dort sitzt, die Hände unter dem Tisch zusammengepresst. Ich überlege, was du sagst. Ich weiß es nicht, und das ist richtig so. Ich habe mir gestern Nacht geschworen, dir nichts vorzuschlagen. Die Entscheidung gehört dir allein. Eine Hummel summt über meinem Kopf.
 
@@ -298,7 +298,7 @@
 
 **Jonas:** Ich kenne den Zettel, den du aufgeschrieben hast. Du hast ihn mir heute Morgen gezeigt, im Bad, mit Zahnbürste im Mund. Du hast gesagt: „Wenn ich es nicht sage, platze ich.“ Ich habe gelächelt und genickt. Ich habe gesagt: „Sag es genau so, wie du es geschrieben hast.“ Und jetzt sagst du es.
 
-**Lena:** Ich sage: „Ich möchte kein Dreijahresvertrag. Ich möchte einen Vertrag auf unbestimmte Zeit, aber ohne Residenzpflicht. Ich möchte pro Jahr zwei Bücher für Sol & Mar machen, eines im Frühling hier in Lissabon, eines im Herbst in Berlin. Ich möchte einen Platz an Ihrem Fenster, aber nicht jeden Tag.“
+**Lena:** Ich sage: „Ich möchte keinen Dreijahresvertrag. Ich möchte einen Vertrag auf unbestimmte Zeit, aber ohne Residenzpflicht. Ich möchte pro Jahr zwei Bücher für Sol & Mar machen, eines im Frühling hier in Lissabon, eines im Herbst in Berlin. Ich möchte einen Platz an Ihrem Fenster, aber nicht jeden Tag.“
 
 **Jonas:** Das ist mutig. Und es ist genau das, was du bist: jemand, der sich nicht festbinden lässt. Ich stelle mir Frau Almeidas Gesicht vor. Sie ist Geschäftsfrau, sie kalkuliert. Sie muss rechnen, was eine Illustratorin kostet, die nur halb im Haus ist. Aber sie ist auch Frau und Mensch, und sie mag dich.
 
@@ -322,7 +322,7 @@
 
 **Jonas:** Wir gehen langsam durch die Straßen zurück. Wir haben es nicht eilig. Ich trage deine Tasche, du den Umschlag. An einer Ecke bleibst du stehen und siehst auf den Fluss. Du sagst: „Weißt du, was ich jetzt weiß?“ Ich sage: „Was?“ Du sagst: „Dass ich nicht zwischen zwei Städten wähle. Ich wähle ein Leben mit offener Tür.“
 
-**Lena:** Wir erreichen die Alfama. Dona Amélia sitzt vor der Haustür auf einem Stuhl, und neben ihr Gerda, im Rollstuhl, mit einem Strohhut. Sie spielen Karten, ohne eine gemeinsame Sprache, nur mit Gesten und Lachen. Als sie uns sehen, legen sie die Karten hin. Gerda fragt: „Und?“ Ich nicke. Sie strahlt.
+**Lena:** Wir erreichen die Alfama. Dona Amélia sitzt vor der Haustür auf einem Stuhl, und neben ihr Gerda, im Rollstuhl, mit einem Strohhut. Sie spielen Karten, fast ohne Worte, nur mit Gesten und Lachen. Als sie uns sehen, legen sie die Karten hin. Gerda fragt: „Und?“ Ich nicke. Sie strahlt.
 
 **Jonas:** Dona Amélia steht auf, kommt auf uns zu, umarmt dich und küsst dich auf beide Wangen. Sie sagt etwas, und Gerda übersetzt: „Sie sagt, sie hat es gewusst. Sie sagt, du bleibst, weil du gehst. Und du gehst, weil du bleibst.“ Ein typisch portugiesischer Satz, und ich verstehe ihn sofort.
 
@@ -330,7 +330,7 @@
 
 **Jonas:** Mein Vater sagt: „Jonas, das ist das Schönste: wenn man etwas tut, ohne dass es auffällt.“ Er sieht mich an, mit diesem ruhigen, warmen Blick, den ich an ihm neu entdecke. Ich spüre, dass ich ihn mehr liebe als je zuvor. Und ich weiß, dass er es weiß, ohne dass einer von uns es aussprechen muss.
 
-**Lena:** Der Abend geht in die Nacht über. Wir erzählen Geschichten, singen Lieder, lachen. Dieter singt zum ersten Mal in meinem Leben, ein altes Seemannslied aus der Ostsee. Gerda und Dona Amélia summen mit. Und ich denke: Wenn es einen Ort gibt, an dem man sein darf, wie man ist, dann ist es dieser Balkon.
+**Lena:** Der Abend geht in die Nacht über. Wir erzählen Geschichten, singen Lieder, lachen. Dieter singt zum ersten Mal in meinem Leben, ein altes Seemannslied von der Ostsee. Gerda und Dona Amélia summen mit. Und ich denke: Wenn es einen Ort gibt, an dem man sein darf, wie man ist, dann ist es dieser Balkon.
 
 **Jonas:** Kurz vor Mitternacht steht Katrin auf und sagt: „Wir müssen morgen früh los. Der Flug geht um sechs.“ Ein kollektiver Seufzer geht durch die Runde. Gerda sagt: „Ich will nicht gehen.“ Dann, nach einem Moment: „Aber ich bin froh, dass ich gekommen bin. Und ich komme wieder. In meinem Kopf bleibe ich hier.“
 
@@ -346,7 +346,7 @@
 |---|---|---|
 | die Hummel, -n | 뒤영벌 | |
 | das Konfetti | 색종이 | |
-| die Residenzpflicht | 상주 의무 | |
+| die Residenzpflicht | 상주(거주) 의무 | |
 | kalkulieren | 계산하다 | |
 | vorsorgen | 대비하다 | |
 | verlängerbar | 연장 가능한 | |
@@ -369,11 +369,11 @@
 
 **문법 포인트**
 
-1. **Konjunktiv II – als rechne sie** – *Ihre Lippen bewegen sich, als rechne sie im Kopf.*
-2. **Konjunktiv I (indirekte Rede)** – *Sie sagt, sie habe es gewusst.*
-3. **Futur I / Konjunktiv II – würde** – *wie du antworten würdest.*
-4. **Relativsatz** – *der Umschlag, den du an die Brust hältst.*
-5. **wähle nicht … sondern** – 대비.
+1. **als + Konjunktiv I** – *Ich sehe, wie ihre Lippen sich bewegen, als rechne sie im Kopf.*
+2. **Konjunktiv I (indirekte Rede)** – *Sie sagt, sie habe es gewusst.* (본문의 구어: *sie hat es gewusst*)
+3. **Konjunktiv II – würde + Infinitiv** – *wie du antworten würdest.*
+4. **Relativsatz** – *den Zettel, den du aufgeschrieben hast.*
+5. **nicht … (sondern) …** – *Ich wähle nicht zwischen zwei Städten. Ich wähle ein Leben mit offener Tür.* (대비)
 6. **ohne dass es auffällt** – ohne dass.
 7. **Imperativ** – *Warte. Sag es genau so.*
 
@@ -401,7 +401,7 @@
 - **Casa de Fado:** 파두 하우스. 작은 식당 겸 공연장으로, 공연 중에는 정적을 지키는 것이 예절이다(“Silêncio, que se vai cantar o fado”).
 - **Grundig:** 독일 가전 브랜드. 1950~80년대 라디오·카세트로 유명했다.
 - **Jacaranda:** 6월 리스본 거리를 보라색으로 덮는 나무. 이 시기 시험·졸업 시즌과 연관 지어 이야기하기도 한다.
-- **Residenzpflicht:** 거주 의무. 레지던시 계약이나 공무원 근무지에서 쓰이는 용어.
+- **Residenzpflicht:** 거주 의무. 공무원·성직자 등의 근무지 거주 의무를 말하며, 망명 신청자의 거주 지역 제한을 가리키는 말로도 알려져 있다.
 - **Freier Vertrag:** 독일·유럽에서 프리랜서 작가·삽화가가 출판사와 맺는 계약 형태.
 
 **다음 화 예고 (4부 10화)**

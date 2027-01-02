@@ -9,9 +9,9 @@
 
 ## Szene 1 – Kalle Drei (칼레 3세)
 
-**Lena:** Samstag, halb neun. Vierter Stock, ohne Fahrstuhl. Ich habe zweiundachtzig Stufen gezählt. Es sind mehr, als du gesagt hast.
+**Lena:** Samstag, halb neun. Vierter Stock, ohne Fahrstuhl. Ich war kurz unten und habe die Stufen gezählt: zweiundachtzig. Es sind mehr, als du gesagt hast.
 
-**Jonas:** Ich habe nur gesagt: „Vierter Stock.“ Mehr nicht. Komm rein. Willkommen in meinem Reich. Dreißig Quadratmeter, sechs Schritte lang, vier breit.
+**Jonas:** Ich habe nur gesagt: „Vierter Stock.“ Mehr nicht. Komm rein. Willkommen zurück in meinem Reich. Dreißig Quadratmeter, sechs Schritte lang, vier breit.
 
 **Lena:** Es ist gemütlich. Der Plattenspieler, die Gitarre, das Marmeladenglas mit der Dahlie. Und da: der Fleck. Kalle Drei. Er sieht aus wie ein Fuchs mit Mütze.
 
@@ -29,7 +29,7 @@
 
 **Jonas:** Ich nehme es als Sieg für Berlin. Aber ich esse die Röggelchen trotzdem lieber mit Mett.
 
-**Lena:** Mett am Morgen? Du bist ein Kölner geworden. Ich falle gleich in Ohnmacht.
+**Lena:** Mett am Morgen? Du bist Kölner geworden. Ich falle gleich in Ohnmacht.
 
 **Jonas:** Ich habe es zweimal probiert. Es ist wie Rouladen für Anfänger. Es schmeckt besser, als es aussieht.
 
@@ -89,7 +89,7 @@
 **문법 포인트**
 
 1. **Komparativ: mehr, als …** – *Es sind mehr, als du gesagt hast.*
-2. **Konjunktiv II – 과거 인지** – *Ich dachte, er sieht aus wie Kalle.*
+2. **Präteritum + dass 없는 종속문** – *Ich dachte, er sieht aus wie Kalle, der Dackel.* (과거에 했던 생각)
 3. **Imperativ: Gib mir …** – *geben* 불규칙 명령형.
 4. **Relativsatz: eine Knolle, die schläft** – 1격.
 5. **wenn-Satz (일반 법칙)** – *wenn die Kastanie blüht, ist der Winter vorbei.*
@@ -106,11 +106,11 @@
 
 **Jonas:** Ein Verlag in Lissabon? Das klingt nach Clara.
 
-**Lena:** Es ist Clara. Sie hat dem Verlag mein Fuchsbuch gezeigt, ohne mir etwas zu sagen. Der Verleger hat mir geschrieben: Er möchte das Fuchsbuch auf Portugiesisch herausbringen. Und er lädt mich zu einem Stipendium ein: sechs Wochen in Lissabon, im Mai und Juni. Mit Atelier, Wohnung und Honorar.
+**Lena:** Es ist Clara. Sie hat dem Verlag mein Fuchsbuch gezeigt, ohne mir etwas zu sagen. Die Verlegerin hat mir geschrieben: Sie möchte das Fuchsbuch auf Portugiesisch herausbringen. Und sie lädt mich zu einem Stipendium ein: sechs Wochen in Lissabon, im Mai und Juni. Mit Atelier, Wohnung und Honorar.
 
 **Jonas:** Sechs Wochen in Lissabon. In dem Land, in dem du die beste Zeit deines Lebens hattest. Lena, das ist großartig.
 
-**Lena:** Ich weiß. Aber es kommt kurz nachdem du nach Köln gegangen bist. Ich hatte Angst, es dir zu sagen. Ich habe gedacht: Er wird sich freuen. Und dann: Er wird traurig sein. Und dann: Ich bin eine schlechte Freundin, wenn ich mich freue, obwohl du traurig bist.
+**Lena:** Ich weiß. Aber es kommt, kurz nachdem du nach Köln gegangen bist. Ich hatte Angst, es dir zu sagen. Ich habe gedacht: Er wird sich freuen. Und dann: Er wird traurig sein. Und dann: Ich bin eine schlechte Freundin, wenn ich mich freue, obwohl du traurig bist.
 
 **Jonas:** Du bist keine schlechte Freundin. Du bist eine Frau mit einem Traum. Ich habe auch einen Traum, und du hast zu mir gesagt: Entscheide, ohne an mich zu denken. Jetzt ist es umgekehrt.
 
@@ -156,7 +156,7 @@
 
 | 독일어 | 뜻 | 비고 |
 |---|---|---|
-| der Verleger | 출판업자 | |
+| die Verlegerin | 출판사 대표(여) | |
 | das Stipendium | 장학금, 레지던시 지원 | |
 | das Honorar | 사례금, 원고료 | |
 | die Gerechtigkeit | 정의, 공정 | |
@@ -178,11 +178,11 @@
 
 **문법 포인트**
 
-1. **Konjunktiv II der Vergangenheit (소망·가정)** – *Ich habe gedacht: Er wird sich freuen.* 미래형 추측.
+1. **Perfekt + 생각 직접 인용** – *Ich habe gedacht: Er wird sich freuen.* (속으로 한 말을 그대로 옮김)
 2. **Futur I (추측)** – *Er wird traurig sein.*
 3. **Passiv Perfekt** – *Ich bin stolz, dass du gefragt wurdest.* (*wurdest* Präteritum Passiv)
 4. **ohne + zu / um … zu** – *ohne mir etwas zu sagen*, *um darüber zu reden.*
-5. **Wenn-Satz mit Imperativ-Regel** – *Wenn einer … bekommt, sagt er es dem anderen sofort.*
+5. **wenn-Satz (규칙 표현)** – *Wenn einer … bekommt, sagt er es dem anderen sofort.*
 6. **nicht im dritten Monat** – *in + 3격* 시점.
 7. **Dativ-Pronomen** – *sagen, schenken, geben + 3격*.
 
@@ -196,7 +196,7 @@
 
 **Lena:** Und was ist der Unterschied?
 
-**Jonas:** Die Frikadelle isst man aus dem Brötchen, die Currywurst aus der Pappschale. Und der Kölner sagt, Berlin habe die Currywurst nur wegen der Soße erfunden.
+**Jonas:** Die Frikadelle isst man im Brötchen, die Currywurst aus der Pappschale. Und der Kölner sagt, Berlin habe die Currywurst nur wegen der Soße erfunden.
 
 **Lena:** Das ist die dümmste Behauptung, die ich je gehört habe. Die Currywurst gibt es seit 1949. Frau Herta Heuwer hat sie erfunden, in Charlottenburg. Das ist Geschichte.
 
@@ -214,7 +214,7 @@
 
 **Jonas:** Er sagt, er habe uns schon gesucht. Er wolle uns einladen, für den vierten Februar: Weiberfastnacht. „Die jeckste Nacht des Jahres. Sie kommen beide, ohne Widerrede.“
 
-**Lena:** Weiberfastnacht! Karneval! Ich war noch nie auf einem Karneval. Jonas, was zieht man da an?
+**Lena:** Weiberfastnacht! Karneval! Ich war noch nie beim Karneval. Jonas, was zieht man da an?
 
 **Jonas:** Man verkleidet sich. Das ist Pflicht. Herr Falk sagt: „Als Berliner kommen Sie als Bär.“ Bär wegen des Berliner Wappens.
 
@@ -234,7 +234,7 @@
 
 **Jonas:** Kommst du am vierten Februar? Ich weiß, du hast deine Frist bis Ende März. Aber das ist keine Entscheidung, das ist ein Fest.
 
-**Lena:** Ich komme. Ich nehme mir drei Tage frei. Das Fuchsbuch hat Druckfahnen, aber die Fahnen können warten.
+**Lena:** Ich komme. Ich nehme mir drei Tage frei. Bald kommen die Druckfahnen zum Fuchsbuch, aber die Fahnen können warten.
 
 **Jonas:** Herr Falk geht weiter. Er winkt mit der Leine. „RIAS“ zieht ihn nach links. Er verschwindet im Park.
 
@@ -271,13 +271,13 @@
 
 **문법 포인트**
 
-1. **Konjunktiv I (간접화법)** – *„Er sagt, er habe uns gesucht. Er wolle uns einladen.“*
+1. **Konjunktiv I (간접화법)** – *„Er sagt, er habe uns schon gesucht. Er wolle uns einladen …“*
 2. **Konjunktiv II der Vergangenheit** – *Ich hätte nicht gedacht, dass er Jeans besitzt.*
 3. **Passiv Perfekt** – *Wir sind in eine Familie aufgenommen worden.*
 4. **Superlativ: dümmste / jeckste** – 최상급 + Relativsatz.
 5. **wegen + Genitiv** – *wegen des Berliner Wappens.*
 6. **Reflexivpronomen: sich verkleiden** – *Man verkleidet sich.*
-7. **Perfekt + nach** – *Das habe ich gelernt.*
+7. **Perfekt** – *Das habe ich gelernt.*
 
 ---
 
@@ -285,11 +285,11 @@
 
 **Jonas:** Sonntag, siebzehn Uhr. Gleis drei, Köln Hauptbahnhof. Dein Zug fährt um siebzehn Uhr vierunddreißig. Er hat schon wieder Verspätung.
 
-**Lena:** Plus zehn. Das ist fast ein Geschenk. Ich habe zehn Minuten länger. Die Tulpen stehen schon im Zug auf dem Tisch. Sie riechen nach Frühling.
+**Lena:** Plus zehn. Das ist fast ein Geschenk. Ich habe zehn Minuten länger. Die Tulpen habe ich im Arm. Sie riechen nach Frühling.
 
-**Jonas:** Hast du die Kassette? Sie liegt im Rucksack, in der Seitentasche, neben dem Diktiergerät.
+**Jonas:** Hast du die Kassette? Liegt sie im Rucksack, in der Seitentasche, neben dem Diktiergerät?
 
-**Lena:** Ich habe sie. Ich habe von Mira auch einen tragbaren Kassettenspieler geliehen. Er ist aus den Neunzigern. Er hat Batterien. Ich höre sie im Zug.
+**Lena:** Ich habe sie. Ich habe mir von Mira auch einen tragbaren Kassettenspieler geliehen. Er ist aus den Neunzigern. Er hat Batterien. Ich höre sie im Zug.
 
 **Jonas:** Ich möchte dir erklären, was drauf ist. Es sind zwölf Kapitel. Kapitel eins heißt „Der Mann steht vor dem Tor“. Aber vor dem Kapitel habe ich eine Minute für dich gesprochen. Ohne Buch. Nur ich.
 
@@ -325,7 +325,7 @@
 
 **Jonas:** Das ist unser Karneval. Mach das Fenster zu, es zieht. Und schlaf gut. Ich rufe um elf an.
 
-**Lena:** Ich rufe an. Es ist meine Woche. Du hast Montag, ich Dienstag, so wechseln wir uns ab.
+**Lena:** Ich rufe an. Heute ist meine Nacht. Am Montag bist du dran, am Dienstag wieder ich, so wechseln wir uns ab.
 
 **Jonas:** Das ist Regel neun: Der Anrufer wechselt jede Nacht. Ich mag unser Gesetzbuch.
 
@@ -353,10 +353,10 @@
 **주요 표현**
 
 - **Eine Stimme in einem Zimmer.** – “방 안의 한 목소리.” 사랑을 표현하는 묘사.
-- **Ich habe einen Frosch im Hals.** – “목이 잠겼어요.”
-- **Ich möchte nicht, dass du es meinetwegen lässt oder tust.** – “나 때문에 그만두지도, 하지도 않았으면 해요.”
-- **Man will, dass der andere frei ist, und trotzdem, dass er bleibt.** – 사랑의 역설.
-- **Köln wartet nicht.** – (2화 Falk) 재등장.
+- **Ich hatte einen Frosch im Hals.** – “목이 잠겼었어요.”
+- **Ich möchte nicht, dass du es meinetwegen lässt. Aber ich möchte auch nicht, dass du es meinetwegen tust.** – “나 때문에 포기하지 않았으면 해요. 하지만 나 때문에 하는 것도 원치 않아요.”
+- **Man will, dass der andere frei ist, und trotzdem will man, dass er bleibt.** – 사랑의 역설.
+- **Köln wartet nicht.** – (2부 2화 Falk) 재등장.
 - **So wechseln wir uns ab.** – “그렇게 번갈아 해요.”
 - **Hör Kassette eins nicht, bevor du in Hannover bist.** – 2부 1화의 “Hannover” 규칙을 반복.
 
@@ -365,10 +365,10 @@
 1. **dass-Satz mit Wunsch** – *Ich möchte, dass du es tust.*
 2. **meinetwegen** – 12화 복습: *wegen* + 인칭 대명사.
 3. **Reflexiv: sich abwechseln** – *Wir wechseln uns ab.* 분리동사.
-4. **Imperativ + bevor** – *Hör nicht, bevor du in Hannover bist.*
+4. **Imperativ + bevor** – *Hör Kassette eins nicht, bevor du in Hannover bist.*
 5. **trotzdem** – *und trotzdem hörst du zu.*
-6. **Dativ-Ergänzung: Ich leihe von Mira** – *Ich habe von Mira einen Kassettenspieler geliehen.*
-7. **Präposition mit Dativ: neben der Kassette** – *neben + 4격 (이동) / 3격 (위치).* *Ich lege ihn neben die Kassette.*
+6. **sich (3격) etwas von jemandem leihen** – *Ich habe mir von Mira einen Kassettenspieler geliehen.*
+7. **Wechselpräposition: neben** – *neben + 4격 (이동) / 3격 (위치).* *Ich lege ihn neben die Kassette.*
 
 ---
 
@@ -392,7 +392,7 @@
 **문화 노트**
 
 - **Currywurst:** 1949년 베를린 샬로텐부르크에서 Herta Heuwer가 처음 만들었다고 전해진다.
-- **Weiberfastnacht (Altweiber):** 카니발 개막 목요일. 여성들이 시청을 점령하고 남성의 넥타이를 자르는 전통이 있다.
+- **Weiberfastnacht (Altweiber):** 거리 카니발이 시작되는 목요일. 여성들이 시청을 점령하고 남성의 넥타이를 자르는 전통이 있다.
 - **Berliner Wappen:** 베를린 문장에는 곰이 있다. 곰 의상은 베를린 사람의 상징.
 - **Stipendium / Residenz:** 예술가에게 일정 기간 작업실·숙소·보수를 제공하는 지원 제도.
 - **Röggelchen & Mett:** 쾰른식 호밀빵과 다진 생고기. 베를린의 *Schrippe*와 대비되는 아침 메뉴.

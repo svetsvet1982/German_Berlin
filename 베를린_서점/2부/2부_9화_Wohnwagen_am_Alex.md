@@ -13,7 +13,7 @@
 
 **Lena:** Und dank Mama haben wir die Genehmigung. Sie hat Frau Hartwig aus dem Bezirksamt nur einen Strauß Amaryllis gebracht und gesagt: „Es geht um Berlin.“ Mehr nicht.
 
-**Jonas:** Frau Hartwig hat den Antrag am selben Tag abgestempelt. In Berlin ist das ein Wunder. Ich kenne Leute, die für einen Stempel drei Monate gewartet haben.
+**Jonas:** Frau Hartwig hat den Antrag am selben Tag abgestempelt. In Berlin ist das ein Wunder. Ich kenne Leute, die auf einen Stempel drei Monate gewartet haben.
 
 **Lena:** Das war kein Wunder, das war Strategie. Mama sagt: „Man bringt die Blumen drei Wochen vorher, dann hat man Kredit.“
 
@@ -33,7 +33,7 @@
 
 **Lena:** Ich lächle ja auch. Das ist das Einzige, was gegen die Kälte hilft.
 
-**Jonas:** Moment, die Heizung rattert. Es ist der alte Heizlüfter, den uns Herr Ali geliehen hat. Er sagt: „Der hat 1998 schon den Flohmarkt im Mauerpark gerettet.“
+**Jonas:** Moment, die Heizung rattert. Es ist der alte Heizlüfter, den uns Herr Ali geliehen hat. Er sagt: „Der hat 2008 schon den Flohmarkt im Mauerpark gerettet.“
 
 **Lena:** Herr Ali liefert alles: Wasser, Heizlüfter und Weisheiten. Hast du die Playlist fertig?
 
@@ -83,7 +83,7 @@
 
 - **Es geht um Berlin.** – “베를린을 위한 일입니다.”
 - **Dann hat man Kredit.** – “그러면 신용이 쌓이는 거죠.”
-- **Du siehst aus wie das Michelin-Männchen.** – “미쉐린 타이어 캐릭터 같아 보여요.” (옷을 껴입은 모습)
+- **Ich sehe aus wie das Michelin-Männchen.** – “내가 미쉐린 타이어 캐릭터 같아 보여요.” (옷을 껴입은 모습)
 - **Das gehört zum Beruf.** – “그것도 직업의 일부예요.”
 - **Es kommt auf uns an.** – “우리에게 달렸어요.”
 - **Ich bin lebendig.** – “살아 있다는 느낌이에요.”
@@ -98,7 +98,7 @@
 4. **ankommen auf (+Akk.)** – *Es kommt auf uns an.*
 5. **Reihenfolge: von … bis …** – *von achtzehn bis zwanzig Uhr.*
 6. **Relativsatz: der Heizlüfter, den uns Herr Ali geliehen hat** – 4격 + 3격 대명사.
-7. **Reflexiv: sich wohlfühlen** – 분리 아님: *sich wohl fühlen / wohlfühlen* 둘 다 가능.
+7. **Reflexiv: sich wohlfühlen** – 분리동사: *Ich fühle mich wohl.* (*sich wohl fühlen*으로 띄어 쓰기도 한다.)
 
 ---
 
@@ -144,7 +144,7 @@
 
 **Jonas:** Er sagt: „An Silvester. Eine Karte pro Stunde. Zwölf Stunden, zwölf Karten.“ Das ist die Dramaturgie. Er ist besser als jeder Redakteur.
 
-**Lena:** Zwölf Karten, zwölf Stunden: Die erste, die wir schon haben, am Anfang, und die zwölfte kurz vor dem Morgen. Das passt.
+**Lena:** Zwölf Karten, zwölf Stunden: Die erste, die wir schon hatten, am Anfang, und die zwölfte kurz vor dem Morgen. Das passt.
 
 **Jonas:** Und Hannas Zettel von 1962 zum Schluss? Das wäre der Höhepunkt.
 
@@ -152,7 +152,7 @@
 
 **Jonas:** Herr Wegener lächelt und sagt: „Ich komme mit dem Heu.“ Er hat getrocknete Kornblumen, wie bei Willi am Bahnhof. Er hat sie in seinem Schrank aufbewahrt.
 
-**Lena:** Getrocknete Kornblumen aus dem Jahr 1932? Nein, aus einem späteren Jahr, sagt er. Er hat sie jedes Jahr nachgepflanzt. Das ist ein Familienritual.
+**Lena:** Getrocknete Kornblumen aus dem Jahr 1932? Nein, aus einem späteren Jahr, sagt er. Er hat sie jedes Jahr neu ausgesät. Das ist ein Familienritual.
 
 ### 📚 Szene 2 해설
 
@@ -177,7 +177,7 @@
 
 - **Ich habe Zeit.** – “시간이 있어요.” (그에게는 큰 의미)
 - **Das sind drei Sätze. Das ist für ihn viel.** – 7화·8화의 “과묵한 사람” 농담의 변주.
-- **Das ist der größte Liebesbeweis: jemandem seinen Stolz lassen.** – “자존심을 지켜 주는 것이 가장 큰 사랑의 증거.”
+- **Das ist der größte Liebesbeweis, den ich kenne: jemandem seinen Stolz lassen.** – “자존심을 지켜 주는 것이 가장 큰 사랑의 증거.”
 - **Ich bin zu spät geboren, um sie zu fragen. Aber nicht zu spät, um sie zu hören.** – “물어보기엔 늦게 태어났지만 듣기엔 늦지 않았다.”
 - **Eine Karte pro Stunde.** – “한 시간에 엽서 한 장.”
 - **Das passt.** – “딱 맞아요.”
@@ -191,7 +191,7 @@
 4. **als-Satz** – *als Kind habe er nie hineinschauen dürfen.*
 5. **weil + Präteritum** – *weil er sich schämte.*
 6. **Passiv Präteritum** – *Briefe, die nicht abgeschickt wurden.*
-7. **jedes Jahr nachpflanzen** – 분리동사 *nachpflanzen* (다시 심다).
+7. **jedes Jahr neu aussäen** – 분리동사 *aussäen* (씨를 뿌리다).
 
 ---
 
@@ -201,7 +201,7 @@
 
 **Lena:** Clara hat vor einer Stunde geschrieben: „Wir sind früher gelandet als gedacht. Holt uns ab, wenn ihr Zeit habt!“ Gelandet! Sie sind schon in Berlin!
 
-**Jonas:** Sie wollten aus Lissabon zuschalten. Und jetzt kommen sie persönlich. Hat Herr Falk das organisiert?
+**Jonas:** Sie wollten sich aus Lissabon zuschalten. Und jetzt kommen sie persönlich. Hat Herr Falk das organisiert?
 
 **Lena:** Nein. Thomas hat einen Bonus bekommen und gleich die Flüge gebucht. Clara schreibt: „Wir wollten dabei sein, wenn die Zettel wieder zu den Menschen kommen.“
 
@@ -225,9 +225,9 @@
 
 **Lena:** Die ganze Nacht? Ich hätte nicht gedacht, dass jemand freiwillig zwölf Stunden Radio hört.
 
-**Jonas:** Zwölf Stunden. Die meisten rechnen mit vier, fünf. Aber wir senden ja nicht für die Vernunft.
+**Jonas:** Zwölf Stunden. Die meisten schaffen vier, fünf. Aber wir senden ja nicht für die Vernunft.
 
-**Lena:** Moment, mein Handy: Mama. „Wir kommen alle. Papa auch. Hajü bringt seine Schwarze Königin zum Alex mit.“ Er bringt die Dahlien mit? Im Winter?
+**Lena:** Moment, mein Handy: Mama. „Wir kommen alle. Papa auch. Er bringt seine Schwarze Königin zum Alex mit.“ Er bringt die Dahlien mit? Im Winter?
 
 **Jonas:** Dahlien im Dezember? Er hat sie überwintert, in Töpfen im Keller. Er sagt, er will sie unter der Weltzeituhr aufstellen.
 
@@ -256,7 +256,7 @@
 | der Flughafenexpress | 공항 급행 | |
 | landen | 착륙하다 | *gelandet* |
 | der Bonus | 보너스 | |
-| zuschalten | (화면·음성) 연결하다 | 4화 복습 |
+| sich zuschalten | (화상·음성으로) 접속하다 | 4화 복습 |
 | die Luft bleibt weg | 숨이 막히다 | |
 | heilen | 낫다 | |
 | durchmachen | 밤새우다 | *die Nacht durchmachen* |
@@ -273,13 +273,13 @@
 - **Wie klein die Welt ist.** – “세상 참 좁네요.”
 - **Wir senden nicht für die Vernunft.** – “이성을 위해 방송하는 게 아니에요.”
 - **Weglassen und Zuhören. Das ist das ganze Radio.** – “덜어내고 듣는 것, 그게 라디오의 전부.”
-- **Er will die Nacht durchmachen.** – “밤새울 거예요.”
+- **Sie will die Nacht durchmachen.** – “(클라라가) 밤을 새우겠대요.”
 
 **문법 포인트**
 
 1. **Konjunktiv I** – *„Thomas sagt, er habe Hunger“*, *„ein Architekt solle nie hungrig …“*, *„sie wolle erst zu ihrer Mutter“*.
 2. **Konjunktiv II der Vergangenheit** – *Ich hätte nicht gedacht, dass …*
-3. **gelandet** – 완료 *sein*: *Sie sind gelandet.*
+3. **gelandet** – 완료 *sein*: *Wir sind früher gelandet.*
 4. **so fest, dass …** – 결과절.
 5. **Relativsatz: ein Zug, der pünktlich ist** – 1격.
 6. **falls** – *falls sie sprechen wollen.*
@@ -317,11 +317,11 @@
 
 **Jonas:** Er ist mit dem Zug gekommen. Er hat nicht angekündigt, dass er kommt. Er hat die Hände in den Manteltaschen und friert. Er winkt nicht. Er schaut nur.
 
-**Lena:** Er schaut wie ein Vater, der sein Kind beim Konzert sieht. Das hast du gesagt, nicht ich. Okay, ich habe es gesagt.
+**Lena:** Er schaut wie ein Vater, der sein Kind beim Konzert sieht. Das ist nicht von mir. Okay, doch, es ist von mir.
 
 **Jonas:** Siebzehn Uhr achtundfünfzig. Noch zwei Minuten. Ich habe Schmetterlinge im Bauch und Eisklumpen in den Füßen.
 
-**Lena:** Gib mir deine Hand. Ich halte sie. Und wenn dir die Stimme wegbleibt, nimmst du meine Hand und sagst: „Solange jemand zuhört.“
+**Lena:** Gib mir deine Hand. Ich halte sie. Und wenn dir die Stimme wegbleibt, drückst du meine Hand und sagst: „Solange jemand zuhört.“
 
 **Jonas:** Und wenn mir die Stimme nicht wegbleibt, sage ich es trotzdem. Es ist ein schöner Satz.
 
@@ -348,7 +348,7 @@
 | der Klappstuhl | 접이식 의자 | |
 | das Lagerfeuer | 모닥불 | |
 | die Wetterkarte | 기상도 | |
-| der Pappe | 마분지 | *die Pappe* |
+| die Pappe | 마분지 | |
 | der Eimer | 양동이 | |
 | der Bollerwagen | 손수레(끌차) | |
 | der Kinderwagen | 유모차 | |

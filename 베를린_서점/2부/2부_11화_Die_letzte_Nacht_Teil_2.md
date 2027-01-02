@@ -17,11 +17,11 @@
 
 **Lena:** Zwölf Marken, zwölf Karten. Eine Marke für jede. Er hat sie alle in ein Heft geklebt. Herr Wegener hat das Heft heute Abend mitgebracht.
 
-**Jonas:** Er sagt: „Alle zwölf Marken sind unbenutzt. Willi hat sie nie abgestempelt.“ Unbenutzte Briefmarken von 1931. Ein kleines Vermögen.
+**Jonas:** Er sagt: „Alle zwölf Marken sind unbenutzt. Sie sind nie abgestempelt worden.“ Unbenutzte Briefmarken von 1931. Für uns ist das ein kleines Vermögen.
 
 **Lena:** Er will sie nicht verkaufen. Er sagt, sie gehören zu den Karten. Das ist Familienvermögen, kein Geld.
 
-**Jonas:** Die Tür geht auf. Clara und Thomas kommen ans Mikrofon. Clara hat Tränen und Konfetti im Haar. Sie sagt: „Ich möchte etwas sagen.“
+**Jonas:** Die Tür geht auf. Clara und Thomas kommen ans Mikrofon. Clara hat Konfetti im Haar und Tränen in den Augen. Sie sagt: „Ich möchte etwas sagen.“
 
 **Lena:** Guten Abend, Clara. Nein: guten Morgen, Neujahr, wie auch immer. Was möchtest du sagen?
 
@@ -29,7 +29,7 @@
 
 **Lena:** Thomas steht neben ihr und schweigt. Er hat die Hand auf ihrer Schulter. Er sagt: „Ich habe es damals aufgeschrieben, weil ich es nicht sagen konnte. Heute sage ich es: Ich liebe dich, Clara. Nach sechzehn Jahren und nach dreizehn Jahren Ehe.“
 
-**Jonas:** Das ist ein Heiratsantrag zum zweiten Mal. Clara lacht und weint. Sie sagt: „Ja, immer noch.“
+**Jonas:** Das ist ein zweiter Heiratsantrag. Clara lacht und weint. Sie sagt: „Ja, immer noch.“
 
 **Lena:** Draußen applaudiert das Publikum. Es ist halb eins. Jemand ruft „Zugabe!“.
 
@@ -39,13 +39,13 @@
 
 **Jonas:** Er steht auf und tritt ans Mikrofon. Er sagt: „Guten Abend, Berlin. Mein Name ist Falk. Ich bin der Mann, der Ihren Sender abgeschaltet hat. Das ist keine Entschuldigung, sondern eine Feststellung.“
 
-**Lena:** Er redet nicht schön. Das Publikum draußen schweigt. Es ist das stillste Neujahr, das ich je gehört habe.
+**Lena:** Er redet nichts schön. Das Publikum draußen schweigt. Es ist das stillste Neujahr, das ich je gehört habe.
 
 **Jonas:** Er sagt: „Ich habe 1991 beim RIAS gelernt, dass Radio keine Wand ist, sondern eine Stimme. Ich habe versucht, die Stimmen zu retten. Es sind sechs geworden, nicht sechzig. Das ist nicht genug.“
 
 **Lena:** „Das ist nicht genug.“ Ich habe noch nie einen Chef so reden hören.
 
-**Jonas:** Er sagt: „Ich verspreche Ihnen: Ab Januar gibt es in Berlin ein Studio, das Nachtschicht heißt. Es sendet jede Nacht, mit Jonas Brandt, mit den Zetteln, mit Ihnen.“
+**Jonas:** Er sagt: „Ich verspreche Ihnen: Ab April gibt es in Berlin ein Studio, das Nachtschicht heißt. Es sendet jede Nacht, mit Jonas Brandt, mit den Zetteln, mit Ihnen.“
 
 **Lena:** Das ist … Jonas, hast du das gewusst? Du hast die Hand vor dem Mund.
 
@@ -92,8 +92,8 @@
 2. **Konjunktiv I (인용)** – *„Er sagt, …“* 과 직설법 혼용(구어).
 3. **Relativsatz: das stillste Neujahr, das ich je gehört habe** – 최상급 + je.
 4. **weil + Präteritum** – *weil ich es nicht sagen konnte.*
-5. **Perfekt vs. Präteritum** – *Er hat gelernt, dass Radio …* 
-6. **zwischen Zahlen: nach sechzehn Jahren** – *nach + 3격 + 기간.*
+5. **Perfekt** – *Ich habe 1991 beim RIAS gelernt, dass Radio …*
+6. **nach + 기간: nach sechzehn Jahren** – *nach + 3격 + 기간.*
 7. **Komparativ + als** – *Er ist besser, als ich dachte.*
 
 ---
@@ -110,9 +110,9 @@
 
 **Lena:** Jede Familie hat eine. Welche hast du, Jonas? Erzähl uns eine. Wir haben Zeit.
 
-**Jonas:** Meine Familiensage ist die vom Kartoffelsalat. Mein Urgroßvater hat 1921 behauptet, Mayonnaise sei „Westlerei“. Seitdem macht meine Familie ihn mit Brühe.
+**Jonas:** Meine Familiensage ist die vom Kartoffelsalat. Mein Opa, der Röhrenradio-Opa, hat 1971 behauptet, Mayonnaise sei „Westlerei“. Seitdem macht meine Familie ihn mit Brühe.
 
-**Lena:** Und deine Mutter hat in diesem Jahr zum ersten Mal Mayonnaise auf den Tisch gestellt. Das ist ein historischer Bruch, wie die Wende, nur in der Küche.
+**Lena:** Und deine Mutter hat im alten Jahr zum ersten Mal Mayonnaise auf den Tisch gestellt. Das ist ein historischer Bruch, wie die Wende, nur in der Küche.
 
 **Jonas:** Ich gebe zu: Es hat mir geschmeckt. Der Kartoffelsalat mit Mayonnaise. Ich habe es vor meiner Familie nicht gesagt.
 
@@ -122,13 +122,13 @@
 
 **Lena:** Ruth Berger? Moment … Herr Pohl, hören Sie zu? Er hat den Kopf gehoben.
 
-**Jonas:** Sie sagt: „Es war der dreißigste Dezember 1993. Ich war fünfundvierzig. Mein Mann war zwei Wochen vorher gestorben. Ich konnte nicht schlafen. Ich habe das Radio angemacht, und da war ein Mann, der sagte: Solange jemand zuhört, senden wir.“
+**Jonas:** Sie sagt: „Es war der einunddreißigste Dezember 1993. Ich war fünfundvierzig. Mein Mann war zwei Wochen vorher gestorben. Ich konnte nicht schlafen. Ich habe das Radio angemacht, und da war ein Mann, der sagte: Solange jemand zuhört, senden wir.“
 
 **Lena:** Das war Herr Pohl! Er hat es damals gesagt, und eine Frau hat zugehört.
 
 **Jonas:** Sie sagt: „Ich habe angerufen. Ich habe nur ‚Danke‘ gesagt und aufgelegt. Ich habe mich immer gefragt, ob der Mann es gehört hat.“ Herr Pohl steht auf. Er nimmt das Mikrofon. Er sagt: „Ich habe es gehört.“
 
-**Lena:** Er sagt es leise. Er sagt: „Ich habe Sie nie vergessen, Frau Berger. Sie haben als Erste angerufen und als Letzte aufgelegt. Ich habe Ihre Stimme dreiunddreißig Jahre im Ohr gehabt.“
+**Lena:** Er sagt es leise. Er sagt: „Ich habe Sie nie vergessen, Frau Berger. Sie haben nur ein Wort gesagt und sofort aufgelegt. Ich habe Ihre Stimme dreiunddreißig Jahre im Ohr gehabt.“
 
 **Jonas:** Frau Berger weint. Sie sagt: „Herr Pohl, ich möchte Sie sehen.“ Er sagt: „Ich auch.“ Sie wohnt in Köpenick. Sie sagt, sie nehme ein Taxi.
 
@@ -136,11 +136,11 @@
 
 **Jonas:** Wir spielen ihr Lied. Sie sagt: „Es war ‚Der Mond ist aufgegangen‘.“ Das letzte Lied des RIAS 1993. Es ist ein Abendlied.
 
-**Lena:** „Der Mond ist aufgegangen“ von Matthias Claudius. Wir spielen es ganz leise. Es ist eines der ältesten deutschen Lieder fürs Radio.
+**Lena:** „Der Mond ist aufgegangen“ von Matthias Claudius. Wir spielen es ganz leise. Es ist eines der bekanntesten deutschen Abendlieder.
 
-**Jonas:** Das Lied läuft. Draußen kommt eine kleine Frau mit weißem Haar und rotem Mantel auf uns zu. Das Taxi ist vorgefahren.
+**Jonas:** Eine halbe Stunde später. Wir spielen das Lied noch einmal. Draußen kommt eine kleine Frau mit weißem Haar und rotem Mantel auf uns zu. Das Taxi ist vorgefahren.
 
-**Lena:** Das ist sie. Frau Berger steigt aus. Sie geht langsam. Herr Pohl geht ihr entgegen. Er trägt keinen Stock mehr.
+**Lena:** Das ist sie. Frau Berger steigt aus. Sie geht langsam. Herr Pohl geht ihr entgegen. Er stützt sich nicht mehr auf seinen Stock.
 
 **Jonas:** Sie bleiben voreinander stehen. Sie sagen nichts. Sie reichen sich die Hand und halten sie zu lange. Das ist die deutsche Umarmung. Ich kann nicht weitersprechen.
 
@@ -160,7 +160,7 @@
 | das Fensterbrett | 창턱 | |
 | die Familiensage | 가족 전설 | |
 | behaupten | 주장하다 | |
-| die Westlerei | 서구 취향 (동독의 약간 비하) | 농담 |
+| die Westlerei | 서독·서구 취향 | 동독에서 약간 비꼬아 하던 말 |
 | der Bruch | 단절 | *historischer Bruch* |
 | gestorben | 사망한 | |
 | der Mond | 달 | *Der Mond ist aufgegangen* |
@@ -171,7 +171,7 @@
 
 - **Die Stunde, die man nicht plant.** – “계획하지 않는 시간.”
 - **Das ist so schön, dass es wehtut.** – “아프도록 아름다워요.”
-- **Sie haben als Erste angerufen und als Letzte aufgelegt.** – “가장 먼저 전화해서 가장 나중에 끊으셨죠.”
+- **Sie haben nur ein Wort gesagt und sofort aufgelegt.** – “딱 한 마디만 하고 바로 끊으셨죠.”
 - **Das ist die deutsche Umarmung.** – 7화 복습.
 - **Eine Pause, die niemand geplant hat.** – “아무도 계획하지 않은 침묵.”
 - **„Danke“ ist das kürzeste Gedicht der Welt.** – “‘고맙다’는 세상에서 가장 짧은 시.”
@@ -179,10 +179,10 @@
 **문법 포인트**
 
 1. **Konjunktiv I – 간접화법** – *„Herr Wegener sagt, im Sommer 1932 hätten die Spatzen … gesessen.“*
-2. **als Erste / als Letzte** – 순서 표현 (대문자 명사화).
+2. **nur + 목적어** – *Sie haben nur ein Wort gesagt.* “딱 한 마디만.”
 3. **Plusquamperfekt** – *Mein Mann war zwei Wochen vorher gestorben.*
-4. **Perfekt mit schon einmal** – *Ich habe schon einmal angerufen.*
-5. **wenn-Satz** – *wenn das Lied zu Ende ist.*
+4. **Perfekt mit schon einmal** – *Ich habe vor dreiunddreißig Jahren schon einmal in einem Radio angerufen.*
+5. **Relativsatz: Momente, in denen …** – *Es gibt Momente, in denen nur ein Wort bleibt.*
 6. **so + 형용사 + dass** – *so schön, dass es wehtut.*
 7. **Zahlen: dreiunddreißig** – 33.
 
@@ -194,7 +194,7 @@
 
 **Lena:** Herr Pohl sagt: „Radio ist immer kleiner, als man denkt. Aber es hört weiter, als man glaubt.“
 
-**Jonas:** Das nehme ich als Sendungsmotto fürs neue Jahr. Karte zehn: „Ich habe heute Arbeit gefunden, beim Setzer. Ich schreibe dir von einem Tisch, der mir nicht gehört, mit einem Bleistift, der mir nicht gehört. Aber die Hand, die schreibt, gehört mir.“
+**Jonas:** Das nehme ich als Sendungsmotto fürs neue Jahr. Karte zehn: „Ich arbeite jetzt beim Setzer. Ich schreibe dir von einem Tisch, der mir nicht gehört, mit einem Bleistift, der mir nicht gehört. Aber die Hand, die schreibt, gehört mir.“
 
 **Lena:** „Die Hand, die schreibt, gehört mir.“ Er hat sich ausgedrückt wie ein Dichter.
 
@@ -274,7 +274,7 @@
 3. **um … zu** – *um es richtig zu drucken.*
 4. **Relativsatz mit Dativ** – *an jemanden, dem ihr etwas sagen wolltet.*
 5. **Relativ: die Hand, die schreibt** – 1격.
-6. **Passiv Präteritum** – *Briefe, die nicht abgeschickt wurden.*
+6. **nicht mehr nötig zu + Inf.** – *Es ist nicht mehr nötig zu schreiben.*
 7. **als + Präteritum** – *als ich dein Jackett bürstete.*
 
 ---
@@ -291,7 +291,7 @@
 
 **Lena:** Herr Falk, der Mann mit der Fliege, hat einen Zettel geschrieben! Das ist der Beginn einer neuen Epoche.
 
-**Jonas:** Er sagt: „Es steht nur ein Satz darauf. Er stand 1993 mit Kreide an einer Wand.“ Ich weiß, welcher. Ich öffne ihn nicht. Ich öffne ihn am vierten Januar im Zug.
+**Jonas:** Er sagt: „Der erste Satz darauf stand 1993 mit Kreide an einer Wand.“ Ich weiß, welcher. Ich öffne ihn nicht. Ich öffne ihn am vierten Januar im Zug.
 
 **Lena:** Der vierte Januar. Das ist in drei Tagen. Das ist sehr bald.
 
@@ -311,7 +311,7 @@
 
 **Lena:** Das ist der beste Satz der Nacht. Und niemand hat ihn gehört. Das ist das Beste daran.
 
-**Jonas:** Doch. Die Weltzeituhr hat ihn gehört. Und die Spatzen. Siehst du, sie sind schon wach. Sie sitzen auf den Zeigern.
+**Jonas:** Doch. Die Weltzeituhr hat ihn gehört. Und die Spatzen. Siehst du, sie sind schon wach. Sie sitzen oben auf der Uhr.
 
 **Lena:** Das ist der erste Spatz des Jahres. Er hat auf Berlin gewartet. Er hat Hunger. Hast du Brot?
 
@@ -341,15 +341,15 @@
 | überzeugen | 설득하다 | *Sie haben mich überzeugt.* |
 | verschenken | 선물하다 | |
 | die Epoche | 시대 | |
-| der Versprecher | 말실수 | 10화 복습 |
+| der Versprecher | 말실수 | 1부 10화 복습 |
 | fortschrittlich | 진보적인 | 농담조 |
-| die Freiheit | 자유 | 6화 복습 |
+| die Freiheit | 자유 | |
 | anfangen mit | ~으로 무엇을 하다 | *Was fängst du mit … an?* |
 | aufgehen (ging auf) | (해가) 뜨다 | |
 
 **주요 표현**
 
-- **Ich bin Radiomoderator, ich höre alles.** – 10화 *Mein Freund* 장면 재등장.
+- **Ich bin Radiomoderator, ich höre alles.** – 1부 10화 *Mein Freund* 장면의 말 재등장.
 - **Ich liebe dich dafür, dass du das vorschlägst.** – “그런 제안을 해 줘서 사랑해요.”
 - **Ich sage es dir direkt.** – “직접 말할게요.”
 - **Das ist das Beste daran.** – “그게 가장 좋은 점이에요.”
@@ -361,10 +361,10 @@
 1. **Konjunktiv II der Vergangenheit** – *Willi hätte Brot geteilt.*
 2. **dass-Satz mit dafür** – *Ich liebe dich dafür, dass du das vorschlägst.*
 3. **so müde, dass …** – 결과절.
-4. **Passiv-Ersatz: man** – *Man hört alles.*
+4. **Doch** – *Doch. Die Weltzeituhr hat ihn gehört.* 부정하는 말을 뒤집을 때 쓴다.
 5. **Präsens-Futur** – *Und am vierten Januar fahre ich nach Köln.*
 6. **bis + Zeitangabe** – *bis die Sonne aufgeht.*
-7. **Reflexivität: sich vorlesen lassen** – *Lies mir vor.* 
+7. **분리동사 vorlesen의 명령형 + 3격** – *Lies mir „Alexanderplatz“ vor.*
 
 ---
 
@@ -387,11 +387,11 @@
 
 **문화 노트**
 
-- **Der Mond ist aufgegangen:** Matthias Claudius(1779)의 저녁 노래. 독일인이 가장 사랑하는 아베드리트 중 하나.
+- **Der Mond ist aufgegangen:** Matthias Claudius의 시(1779)에 곡을 붙인 노래. 독일인이 가장 사랑하는 저녁 노래(*Abendlied*) 중 하나.
 - **Letterpress / Bleisatz:** 납 활자 인쇄. 활자는 거울상으로 조판하기 때문에 “거꾸로 배운다”는 표현이 나온다.
 - **Neujahr:** 1월 1일은 공휴일. 새해 첫 해돋이는 조용히 맞는다.
 - **Westlerei:** 동독 시절 서독식 취향을 가리키던 말. 반쯤 농담, 반쯤 비하.
 - **Seeed – „Dickes B“:** 베를린을 노래한 Seeed의 대표곡.
 
 **다음 화 예고 (2부 12화 · 2부 최종화)**
-1월 4일, 쾰른행 이별의 날. 베를린 중앙역에서 Lena는 열두 개의 봉투를 건네고, Jonas는 Falk가 써 준 쪽지를 연다. 쾰른에서의 첫 밤, 낯선 방, Kassette 1, 그리고 3부로 이어질 작은 불안이 시작된다.
+1월 4일, 쾰른행 이별의 날. 베를린 중앙역에서 Jonas는 Lena에게 뜻밖의 상자를 건네고, 기차에서 Falk의 쪽지를 연다. 쾰른에서의 첫 밤, 낯선 방, 첫 번째 편지, 그리고 3부로 이어질 작은 불안이 시작된다.
