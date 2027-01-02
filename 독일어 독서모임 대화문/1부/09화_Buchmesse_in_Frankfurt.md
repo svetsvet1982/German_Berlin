@@ -2,7 +2,7 @@
 
 - **레벨:** C1 (호칭: «du»; 업계 인사와는 «Sie»)
 - **시기·장소:** 10월 17일 토요일, 베를린 중앙역 → ICE → 프랑크푸르트 도서전 → 괴테 생가 → 귀로
-- **등장인물:** Jonas, Mira, Dieter Falk (사장), Susanne Stein (경쟁 출판사 부사장), Führerin (괴테 생가 안내인)
+- **등장인물:** Jonas, Mira, Dieter Falk (사장), Susanne Stein (경쟁 출판사 Meridian의 출판본부장), Führerin (괴테 생가 안내인)
 - **줄거리:** 출판사 부스를 지키는 요나스를 따라 미라가 처음 도서전에 간다. 경쟁 출판사의 수잔네는 요나스에게 은근한 이직 제안을 던지고, 오후에 둘은 괴테 생가를 찾아 《시와 진실》의 첫 문장을 읽는다. 귀갓길 ICE에서 미라는 요나스의 대답을 묻는다.
 - **인용:** 괴테 《시와 진실》(T71)
 
@@ -30,7 +30,7 @@
 16. **Mira:** Das klingt nach Tim.
 17. **Jonas:** Nach Tim? Dem Anwalt?
 18. **Mira:** Ach, entschuldige. Ein Gedanke, der von selbst kam.
-19. **Jonas:** Es ist keine Beleidigung für mich, wenn du das sagst. Ich verspreche dir nur, was ich halten kann.
+19. **Jonas:** Du beleidigst mich nicht, wenn du das sagst. Ich verspreche dir nur, was ich halten kann.
 20. **Mira:** Das ist ein guter Anfang. Steigen wir ein?
 
 ## Szene 2. Halle 3 (21~40)
@@ -38,7 +38,7 @@
 *낮 열한 시. 프랑크푸르트 메세. 블라우에 블루메 부스.*
 
 21. **Dieter Falk:** Jonas! Da sind Sie ja. Ich habe schon gedacht, der ICE hat Verspätung.
-22. **Jonas:** Guten Morgen, Herr Falk. Die Bahn war pünktlich, der Berufsverkehr auf dem Messegelände nicht.
+22. **Jonas:** Guten Morgen, Herr Falk. Die Bahn war pünktlich, nur auf dem Messegelände war kein Durchkommen.
 23. **Dieter Falk:** Und wer ist die Dame?
 24. **Jonas:** Mira Lindner, eine Freundin. Sie arbeitet in der Staatsbibliothek und wollte sich die Messe ansehen.
 25. **Dieter Falk:** Willkommen bei der Blauen Blume. Wir sind klein, aber unsere Bücher sind schwer.
@@ -115,7 +115,7 @@
 83. **Jonas:** Mir geht es genauso. Dreihundert Hände geschüttelt und kein einziges Buch gekauft.
 84. **Mira:** Ich habe zwei gekauft. Eins über Papiergeschichte und eins von Kaléko, für dich.
 85. **Jonas:** Für mich?
-86. **Mira:** Du hast gesagt, du wolltest sie endlich lesen. Es ist eine andere Ausgabe, die ein bisschen lesbarer ist.
+86. **Mira:** Du hast gesagt, du wolltest sie endlich lesen. Es ist eine Ausgabe, die nicht so zerfleddert ist wie deine.
 87. **Jonas:** Mira, das ist wunderbar. Danke.
 88. **Mira:** Nicht der Rede wert. Du hast mich eingeladen, ich habe nur zurückgeschenkt.
 89. **Jonas:** Wir haben dasselbe gemacht: einander etwas geschenkt, ohne es zu bemerken.

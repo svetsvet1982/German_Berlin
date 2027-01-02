@@ -77,7 +77,7 @@
 53. **Mira:** Bleib liegen. Ich messe zuerst das Fieber. Hier, unter die Zunge.
 54. **Jonas:** Wann hast du das Thermometer gekauft?
 55. **Mira:** Vor einer halben Stunde. Dein altes hat den Geist aufgegeben.
-56. **Jonas:** Das stand schon vor zwei Jahren im Badezimmer.
+56. **Jonas:** Das lag schon seit zwei Jahren kaputt im Badezimmer.
 57. **Mira:** Vierzig Komma eins! Jonas, das ist zu hoch. Du musst sofort etwas nehmen.
 58. **Jonas:** Ich habe nur noch den Hustensaft von 2019.
 59. **Mira:** Den schmeiße ich weg. Hier ist Paracetamol. Und ein Glas Wasser.
@@ -93,15 +93,15 @@
 66. **Jonas:** Und eine Tasse. Und zwei Gläser.
 67. **Mira:** Wie kann man so leben?
 68. **Jonas:** Man gewöhnt sich daran. Ich esse meistens im Verlag.
-69. **Mira:** Die Suppe ist fertig. Setz dich auf. Hier ein Kissen.
+69. **Mira:** Die Suppe ist fertig. Setz dich auf. Hier, ein Kissen.
 70. **Jonas:** Die riecht wunderbar. Nach Petersilie und Huhn.
 71. **Mira:** Nach Marzahn. Iss.
 72. **Jonas:** Aua. Der Löffel ist heiß.
 73. **Mira:** Warte. Ich puste. Wie bei einem kleinen Kind.
 74. **Jonas:** Danke. Mira, es ist ein bisschen kalt hier. Findest du nicht?
 75. **Mira:** Ja, stimmt. Ist die Heizung überhaupt an?
-76. **Jonas:** Der Heizkörper ist unter dem Fenster. Er ist ganz kalt!
-77. **Mira:** Die Heizung ist ausgefallen. Mitten im Winter, an einem Abend mit vierzig Grad Fieber.
+76. **Jonas:** Fass mal den Heizkörper unter dem Fenster an.
+77. **Mira:** Er ist eiskalt! Die Heizung ist ausgefallen. Mitten im Winter, an einem Abend mit vierzig Grad Fieber.
 78. **Jonas:** Ein Unglück kommt selten allein.
 79. **Mira:** Das stimmt. Ich rufe den Hausmeister an.
 80. **Jonas:** Er ist im Urlaub. Bis zum zweiten Januar.

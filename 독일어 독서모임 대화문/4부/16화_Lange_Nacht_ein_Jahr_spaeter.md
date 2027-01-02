@@ -37,7 +37,7 @@
 
 *오후 일곱 시 반.*
 
-21. **Renate:** Guten Abend, Frau Brandt. Es ist fünf Monate her, seit ich zuletzt in einer Buchhandlung war.
+21. **Renate:** Guten Abend, Frau Brandt. Es ist fünf Monate her, dass ich zuletzt in einer Buchhandlung war.
 22. **Helene:** Frau Weber! Sie sehen großartig aus. Wie geht es der Hüfte?
 23. **Renate:** Die ist aus Titan und wird mich vermutlich überleben. Ich kann bald wieder tanzen.
 24. **Jonas:** Nicht übertreiben, Mama. Denk an den Arzt.
@@ -123,7 +123,7 @@
 89. **Jonas:** Und du hast mich angefaucht.
 90. **Mira:** Ich habe nur gesagt: «Es steht keiner, weil es jeder weiß.»
 91. **Jonas:** Heute weiß es jeder, ohne dass es jemand sagen muss.
-92. **Mira:** Wir haben ein Gedicht, das uns damals begleitet hat. Ich habe es am ersten Abend vorgelesen, noch bevor ich dich richtig kannte.
+92. **Mira:** Wir haben ein Gedicht, das uns damals begleitet hat. Ich habe am ersten Abend daraus vorgelesen, noch bevor ich dich richtig kannte.
 93. **Jonas:** «Und jedem Anfang wohnt ein Zauber inne, der uns beschützt und der uns hilft, zu leben.»
 94. **Mira:** Hesse, «Stufen». Du hast mir später gesagt, es sei dir nicht mehr aus dem Kopf gegangen.
 95. **Jonas:** Ich wusste nicht, warum. Heute weiß ich es.

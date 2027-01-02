@@ -51,7 +51,7 @@
 32. **Jonas:** Und wenn jemand aus einem anderen Ort mitarbeiten wollte?
 33. **Falk:** Jonas. Ich weiß von Dresden. Ich bin nicht blind.
 34. **Jonas:** Es ist keine Spekulation. Es ist meine Freundin.
-35. **Falk:** Meine Frau und ich haben fünf Jahre zwischen Hamburg und Berlin gependelt. Es geht.
+35. **Falk:** Meine Frau und ich sind fünf Jahre zwischen Hamburg und Berlin gependelt. Es geht.
 36. **Jonas:** Ich muss darüber nachdenken.
 37. **Falk:** Bis Ende März. Und, Jonas: Bitte sagen Sie Susanne Stein nichts davon.
 38. **Jonas:** Das habe ich nicht vor. Ich habe ihr vor Weihnachten endgültig abgesagt.
@@ -77,7 +77,7 @@
 53. **Mira:** Dr. Gruber hat mir am Montag eine zweijährige Verlängerung angeboten. In Dresden.
 54. **Jonas:** Und das erzählst du mir erst jetzt?
 55. **Mira:** Ja. Weil ich selbst nicht wusste, was ich denken soll.
-56. **Jonas:** Aber das ist genau gegen unsere vierte Regel. Binnen vierundzwanzig Stunden.
+56. **Jonas:** Aber genau das verstößt gegen unsere vierte Regel. Binnen vierundzwanzig Stunden.
 57. **Mira:** Ich weiß. Du dagegen hast sie nicht gebrochen, du hast sie perfekt eingehalten. Das ist das Problem.
 58. **Mira:** Du kommst mit einer fertigen Lösung und einer Frist. Ich komme mit Zweifeln und Schweigen.
 59. **Mira:** Und ich habe nicht gesagt, was passiert ist. Wir sind beide schuldig.
@@ -117,7 +117,7 @@
 85. **Marek:** Wegen Falk?
 86. **Jonas:** Woher weißt du das?
 87. **Marek:** Ich lebe seit zehn Jahren mit dem Theater. Ich erkenne einen Konflikt am Gang.
-88. **Jonas:** Es war ein Streit über zwei Angebote, die wir uns nicht rechtzeitig gesagt haben.
+88. **Jonas:** Es war ein Streit über zwei Angebote, von denen wir uns nicht rechtzeitig erzählt haben.
 89. **Marek:** Und über etwas Größeres.
 90. **Jonas:** Ja. Über die Frage, wer sich wem anpasst.
 91. **Jonas:** Und was soll ich tun?

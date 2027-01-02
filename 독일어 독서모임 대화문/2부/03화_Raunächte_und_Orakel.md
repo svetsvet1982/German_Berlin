@@ -44,12 +44,12 @@
 27. **Helene:** Ein Buch, selbstverständlich. Das bedeutet Studium und Erfolg. Ihre Masterarbeit steht unter einem guten Stern.
 28. **Lale:** Das ist ja fast zu schön, um wahr zu sein.
 29. **Marek:** Ich bin dran. Aber ich habe Angst vor dem Ergebnis.
-30. **Konrad:** Jeder, der eine Zukunft erfragt, hat Angst. Wer keine Angst hat, fragt nicht.
+30. **Konrad:** Jeder, der nach der Zukunft fragt, hat Angst. Wer keine Angst hat, fragt nicht.
 31. **Marek:** Das klingt wie ein Satz aus einem Existenzialistenfilm. Also los. Eins, zwei, drei.
 32. **Lale:** Oh! Das ist ein Herz. Zumindest sieht es so aus.
 33. **Marek:** Ein Herz? Das ist gefährlich.
 34. **Helene:** Ein Herz kann vieles bedeuten. Liebe, aber auch Verletzbarkeit. Marek, wie lange sind Sie schon geschieden?
-35. **Marek:** Vor drei Jahren. Und ich habe geglaubt, es sei vorbei.
+35. **Marek:** Seit drei Jahren. Und ich habe geglaubt, es sei vorbei.
 36. **Helene:** Es ist nie vorbei, Marek. Es verändert sich nur.
 37. **Mira:** Ist es nicht seltsam, dass wir in Gebilden aus Wachs so viel erkennen?
 38. **Jonas:** Wir sind Leser. Wir lesen alles, auch Wachs. Das ist unsere Berufskrankheit.
@@ -94,11 +94,11 @@
 71. **Lale:** Und warum wirkt er trotzdem so modern?
 72. **Helene:** Weil Bürger die Volkssprache benutzt, nicht die Gelehrtensprache. Er schreibt, wie man erzählt.
 73. **Konrad:** Später haben ihn manche dafür hart kritisiert. Schiller zum Beispiel.
-74. **Helene:** Das ist Bürgers Kunstgriff. Der Schrecken wird musikalisch. Der Leser will weiterreiten, obwohl er weiß, wohin es geht.
+74. **Helene:** Und doch ist es Bürgers Kunstgriff: Der Schrecken wird musikalisch. Der Leser will weiterreiten, obwohl er weiß, wohin es geht.
 75. **Lale:** Und wohin geht es?
 76. **Helene:** Zu einem Friedhof. Der Reiter ist ein Skelett, und die Hochzeitskammer ist ein Grab.
 77. **Marek:** Die Moral der Ballade: Verfluche Gott nicht, wenn es dir schlecht geht.
-78. **Helene:** Das ist die konventionelle Deutung. Aber ich sehe es anders. Für mich ist es eine Geschichte über das Warten, über die Schuld der Zurückgebliebenen.
+78. **Helene:** Das ist die konventionelle Deutung. Aber ich sehe es anders. Für mich ist es eine Geschichte über das Warten, über die Schuld der Hinterbliebenen.
 79. **Jonas:** Und über die Geschwindigkeit der Zeit. Die Toten reiten schnell, weil die Lebenden nicht aufhören, an sie zu denken.
 80. **Helene:** Das ist ein schöner Gedanke, Herr Weber. Und ich fürchte, er stimmt.
 

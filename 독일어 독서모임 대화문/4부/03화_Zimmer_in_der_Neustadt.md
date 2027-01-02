@@ -64,7 +64,7 @@
 42. **Frau Pokorny:** Klar. Aber morgen kommt noch een Student. Der will's ooch.
 43. **Mira:** Dann sage ich Ihnen heute Abend Bescheid.
 44. **Frau Pokorny:** Gut. Hier is meine Nummer.
-45. **Mira:** Danke. Darf ich noch fragen, ob ich das Zimmer streichen darf?
+45. **Mira:** Danke. Und dürfte ich das Zimmer streichen?
 46. **Frau Pokorny:** Wenn's hell is, ja. Nich schwarz, wie bei meim Sohn.
 47. **Mira:** Ich dachte an ein warmes Weiß.
 48. **Frau Pokorny:** Des is vernünftig. Se sin ne vernünftige Person, des sieht man.
@@ -85,7 +85,7 @@
 
 *7월 10일 토요일 오전.*
 
-61. **Lukas:** Hier ist der Transporter. Ich habe ihn bei einer Freundin geliehen.
+61. **Lukas:** Hier ist der Transporter. Ich habe ihn von einer Freundin geliehen.
 62. **Mira:** Danke, dass du mir hilfst. Es ist Samstag.
 63. **Lukas:** Kein Problem. Ich habe Zeit. Und ich mag Umzüge.
 64. **Mira:** Wirklich? Niemand mag Umzüge.

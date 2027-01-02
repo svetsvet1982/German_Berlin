@@ -15,7 +15,7 @@
 1. **Lale:** Mira, hast du kurz Zeit? Ich muss dir etwas erzählen, bevor ich platze.
 2. **Mira:** Natürlich. Setz dich. Ich hole uns einen Kaffee.
 3. **Lale:** Danke. Aber bring bitte zwei Stück Kuchen mit, ich brauche Nervennahrung.
-4. **Mira:** So schlimm? Dann nehme ich auch einen.
+4. **Mira:** So schlimm? Dann nehme ich auch eins.
 5. **Lale:** Also. Ich muss dir etwas gestehen, und du musst versprechen, nicht zu lachen.
 6. **Mira:** Ich verspreche es. Ich lache nur über Witze.
 7. **Lale:** Es ist kein Witz. Es ist... ich glaube, ich bin verliebt.
@@ -60,7 +60,7 @@
 
 *2월 11일 목요일, 저녁. 〈Lesestube〉.*
 
-41. **Helene:** Heute habe ich ein Gedicht ausgesucht, das einen Ausdruck für das Gefühl der Gefangenschaft bietet. Marek, würden Sie es lesen?
+41. **Helene:** Heute habe ich ein Gedicht ausgesucht, das dem Gefühl der Gefangenschaft Ausdruck gibt. Marek, würden Sie es lesen?
 42. **Marek:** Gern. Ich habe es lange nicht mehr gelesen. Es ist «Der Panther» von Rilke.
 43. **Konrad:** Das berühmteste Tiergedicht der deutschen Literatur.
 44. **Marek:** «Sein Blick ist vom Vorübergehn der Stäbe so müd geworden, dass er nichts mehr hält.»
@@ -74,11 +74,11 @@
 52. **Mira:** Das letzte Bild ist das traurigste. Ein Bild geht hinein und hört im Herzen auf zu sein.
 53. **Marek:** Entschuldigung. Das Gedicht berührt mich heute mehr als sonst.
 54. **Helene:** Es ist ein Gedicht über Gewöhnung. Wie man sich an die eigenen Gitter gewöhnt.
-55. **Lale:** Und wie man vergisst, dass man hinaus kann.
+55. **Lale:** Und wie man vergisst, dass man hinauskann.
 56. **Konrad:** Manchmal sind die Stäbe nur im Kopf.
 57. **Marek:** Meistens sind sie nur im Kopf.
 58. **Helene:** Das ist ein Satz, den ich mir merken werde.
-59. **Jonas:** Und ich schreibe ihn auf, auf einer Postkarte.
+59. **Jonas:** Und ich schreibe ihn auf eine Postkarte.
 60. **Helene:** Dann machen wir eine kurze Pause. Wer frische Luft möchte, geht in den Hof.
 
 ## Szene 4. Im Hof (61~80)

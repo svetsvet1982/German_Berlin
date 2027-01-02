@@ -39,10 +39,10 @@
 
 21. **Lale:** Hallo, ihr zwei! Schaut mal, was für ein Gedränge. Alle Berliner sind hier.
 22. **Marek:** Und alle Touristen. Ich sehe schon, ich muss mich durch zwanzig Selfie-Sticks kämpfen.
-23. **Mira:** Marek, Lale! Ich habe nicht gewusst, dass ihr auch kommt.
+23. **Mira:** Marek, Lale! Ich wusste gar nicht, dass ihr auch kommt.
 24. **Lale:** Wir wollten einen Glühwein trinken und ein bisschen Weihnachtsstimmung schnuppern.
 25. **Marek:** Und ich muss ein Geschenk für meine Mutter kaufen. Sie wünscht sich einen Lebkuchenstern.
-26. **Jonas:** Dann kann ich dir helfen. Ich habe schon einen ausgesucht für meine Mutter.
+26. **Jonas:** Dann kann ich dir helfen. Für meine Mutter habe ich schon einen ausgesucht.
 27. **Marek:** Du hast schon einen? Das passt zu dir.
 28. **Lale:** Jetzt aber erst einmal Glühwein. Wer will welchen? Rot oder weiß?
 29. **Mira:** Rot, bitte. Mit Schuss?
@@ -115,7 +115,7 @@
 87. **Konrad:** Das ist nett. Aber nur einen. Ute wartet auf mich.
 88. **Lale:** Ich muss auch gleich los. Ich muss noch an meiner Masterarbeit arbeiten.
 89. **Jonas:** Wie läuft es mit Professor Albrecht?
-90. **Lale:** Er hat zugestimmt. Und wir haben einen Termin für das Frankfurter Archiv.
+90. **Lale:** Er hat zugestimmt. Und ich habe einen Termin im Frankfurter Archiv.
 91. **Mira:** Das ist toll, Lale. Ich freue mich so für dich.
 92. **Lale:** Danke, Mira. Ohne euch hätte ich es nicht geschafft.
 93. **Marek:** Ich begleite Lale zur U-Bahn. Wir sehen uns Donnerstag.

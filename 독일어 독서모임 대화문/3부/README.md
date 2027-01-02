@@ -5,7 +5,7 @@
 | 화 | 제목 | 레벨 | 시기·장소 | 인용 (턴) |
 |---|---|---|---|---|
 | 1 | [Das offene Geheimnis](01화_Das_offene_Geheimnis.md) | B2 | 3월 4일 목요일 저녁, 〈Lesestube〉과 서점 뒤뜰 | 괴테 《파우스트》 1부(T31) |
-| 2 | [Eisgang auf der Spree](02화_Eisgang_auf_der_Spree.md) | C1 | 3월 20일 토요일 오후, 박물관 섬에서 오버바움 다리까지 슈프레 강변 | 괴테 《파우스트》 1부(T27, T88) |
+| 2 | [Eisgang auf der Spree](02화_Eisgang_auf_der_Spree.md) | C1 | 3월 20일 토요일 오후, 박물관 섬에서 오버바움 다리까지 슈프레 강변 | 괴테 《파우스트》 1부(T27, T85, T88) |
 | 3 | [Tee bei den Eltern](03화_Tee_bei_den_Eltern.md) | B2 | 4월 3일 토요일 오후, 마르찬의 판넨바우 아파트 8층 | 속담 〈사과는 나무에서 멀리 떨어지지 않는다〉(T38, T100) |
 | 4 | [Lektor und Autor](04화_Lektor_und_Autor.md) | C1 | 4월 13일 화요일 오전, 출판사 〈Verlag Zur Blauen Blume〉 크로이츠베르크 사무실 | 괴테 《파우스트》 1부 〈무대 서막〉(T70) |
 | 5 | [Frühlingsgewitter](05화_Frühlingsgewitter.md) | B2 | 4월 30일 금요일 오후, 티어가르텐 로젠가르텐의 정자 | 뫼리케 〈그가 왔다〉(T78) |

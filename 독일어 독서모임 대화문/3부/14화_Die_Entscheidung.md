@@ -29,7 +29,7 @@
 15. **Mira:** Das hast du schon einmal gesagt. Das ist ein Plakat.
 16. **Jonas:** Gut. Nummer eins, richtiger: Ich will, dass du dich für dich entscheidest.
 17. **Mira:** Das ist besser. Weiter.
-18. **Jonas:** Zwei: Ich will mit dir leben, nicht nebeneinander her.
+18. **Jonas:** Zwei: Ich will mit dir leben, nicht nebeneinanderher.
 19. **Mira:** Drei?
 20. **Jonas:** Ich will dein Falzbein halten dürfen, wenn du arbeitest.
 
@@ -49,7 +49,7 @@
 32. **Jonas:** Das ist auch meine Angst.
 33. **Mira:** Vier: Ich fürchte, dass ich dir etwas wegnehme.
 34. **Jonas:** Wie meinst du das?
-35. **Mira:** Dass du dir Dresden nicht wünschst, und ich dich dennoch zwinge, zu pendeln.
+35. **Mira:** Dass du dir Dresden nicht wünschst und ich dich trotzdem zum Pendeln zwinge.
 36. **Jonas:** Du zwingst mich nicht. Ich möchte es.
 37. **Mira:** Fünf: Ich fürchte, dass ich zu viel plane.
 38. **Jonas:** Du planst nicht zu viel. Du planst genug. Das ist der Unterschied.
@@ -60,7 +60,7 @@
 
 41. **Jonas:** «Ich fürchte» eins: Ich fürchte, dass ich dich in der Ferne weniger verstehe als hier.
 42. **Mira:** Das ist realistisch.
-43. **Jonas:** Zwei: Ich fürchte, dass ich zu höflich bin, um dir zu sagen, wenn etwas weh tut.
+43. **Jonas:** Zwei: Ich fürchte, dass ich zu höflich bin, um dir zu sagen, wenn etwas wehtut.
 44. **Mira:** Das ist unsere Regel Nummer eins seit Februar.
 45. **Jonas:** Drei: Ich fürchte, dass ich dich aus Angst gehen lasse und nicht aus Liebe.
 46. **Mira:** Und woran erkennt man den Unterschied?
@@ -89,7 +89,7 @@
 64. **Jonas:** Wer fängt an?
 65. **Mira:** Ich. Punkt eins: Wir sprechen jeden Tag mindestens zehn Minuten. Auch wenn wir müde sind.
 66. **Jonas:** Punkt zwei: Wir sehen uns jedes Wochenende. Abwechselnd: Du kommst nach Berlin, ich komme nach Dresden.
-67. **Mira:** Punkt drei: Wenn uns etwas weh tut, sagen wir es am selben Tag.
+67. **Mira:** Punkt drei: Wenn uns etwas wehtut, sagen wir es am selben Tag.
 68. **Jonas:** Punkt vier: Wir treffen keine große Entscheidung, ohne den anderen innerhalb von vierundzwanzig Stunden zu informieren.
 69. **Mira:** Punkt fünf: Jede Woche schickt einer dem anderen ein Gedicht per Post. Mit der Hand abgeschrieben.
 70. **Jonas:** Das gefällt mir. Punkt sechs: Wir gehen jeden Monat zusammen in ein Museum, das keiner von uns kennt.
@@ -106,7 +106,7 @@
 
 ## Szene 5. Senden (81~100)
 
-*밤 열한 시.*
+*밤 열 시 반.*
 
 81. **Mira:** Es ist halb elf. Die Frist läuft bis Dienstag. Ich möchte die E-Mail heute schicken.
 82. **Jonas:** Möchtest du, dass ich dabei bin?

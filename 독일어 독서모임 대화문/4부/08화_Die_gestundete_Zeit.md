@@ -35,7 +35,7 @@
 
 ## Szene 2. Gedankenkarussell (21~40)
 
-*11월 27일 토요일 새벽 세 시 반. 요나스의 부엌.*
+*11월 27일 토요일 새벽 세 시 반. 요나스의 집.*
 
 21. **Mira:** Bist du auch wach?
 22. **Jonas:** Ja. Es ist drei Uhr dreißig.
@@ -66,7 +66,7 @@
 44. **Jonas:** Sie hat eine Zeit lang in Berlin gelebt, oder?
 45. **Mira:** Von dreiundsechzig bis fünfundsechzig. Ein Stipendium der Ford-Stiftung. Sie fand die Stadt gleichzeitig faszinierend und unerträglich.
 46. **Jonas:** Das passt zu Berlin.
-47. **Mira:** Das Gedicht stammt noch aus den Fünfzigern. Es ist der Titel ihres ersten Bandes.
+47. **Mira:** Das Gedicht stammt noch aus den Fünfzigern. Es ist das Titelgedicht ihres ersten Bandes.
 48. **Jonas:** Lies es mir vor.
 49. **Mira:** Ich lese nur den Anfang. «Es kommen härtere Tage. Die auf Widerruf gestundete Zeit wird sichtbar am Horizont.»
 50. **Jonas:** «Auf Widerruf gestundet». Das klingt nach einem Kredit mit Kündigungsrecht.
@@ -74,7 +74,7 @@
 52. **Jonas:** Und wer ist der Gläubiger?
 53. **Mira:** Die Geschichte. Das Schicksal. Die Zeit selbst. Bachmann lässt es offen.
 54. **Jonas:** Und warum denkst du heute Nacht daran?
-55. **Mira:** Weil das ganze Jahr in Dresden sich so anfühlt. Als hätte jemand mir ein Jahr geliehen, auf Widerruf.
+55. **Mira:** Weil das ganze Jahr in Dresden sich so anfühlt. Als hätte mir jemand ein Jahr geliehen, auf Widerruf.
 56. **Jonas:** Du meinst den Vertrag?
 57. **Mira:** Den Vertrag, den Aufschub, unser Zusammensein auf Entfernung. Alles wirkt wie eine Frist.
 58. **Jonas:** Nur dass diese Frist nicht von jemand anderem kommt, sondern von uns.

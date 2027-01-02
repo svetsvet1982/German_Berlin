@@ -17,7 +17,7 @@
 3. **Mira:** Danke. Ihre Wohnung ist wunderschön. All diese Bücher, die bis zur Decke reichen.
 4. **Helene:** Sie sind der Ballast eines langen Lebens. Aber ein erträglicher.
 5. **Mira:** Ich hoffe, ich störe Sie nicht bei der Arbeit.
-6. **Helene:** Ich habe seit neun Jahren keine Arbeit, die mich stören könnte. Ich lese und verwalte meine Erinnerungen.
+6. **Helene:** Ich habe längst keine Arbeit mehr, bei der man mich stören könnte. Ich lese und verwalte meine Erinnerungen.
 7. **Mira:** Es tut mir leid. Ich wollte nicht...
 8. **Helene:** Es braucht keine Entschuldigung. Sagen Sie mir, was Sie bedrückt.
 9. **Mira:** Ich habe ein Angebot aus Dresden bekommen. Und ich habe mich mit Jonas gestritten.
@@ -100,7 +100,7 @@
 75. **Helene:** Ein Satz. Ein einziger, ehrlicher, unbequemer Satz.
 76. **Jonas:** Welcher?
 77. **Helene:** Den muss ich Ihnen nicht sagen. Sie haben ihn schon einmal ausgesprochen, in Dresden.
-78. **Jonas:** «Ich möchte nicht, dass du dich meinetwegen kleiner machst.»
+78. **Jonas:** «Ich will nicht, dass du dich meinetwegen kleiner machst.»
 79. **Helene:** Genau. Und dann haben Sie ihn wieder zurückgenommen, indem Sie ihn zum Ausweg machten.
 80. **Jonas:** Mira hat das auch gesagt.
 

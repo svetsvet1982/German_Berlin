@@ -18,7 +18,7 @@
 4. **Lale:** Ich kenne nur den Satz mit dem Prüfen.
 5. **Helene:** Eben den möchte ich vorlesen. «Drum prüfe, wer sich ewig bindet, ob sich das Herz zum Herzen findet!»
 6. **Marek:** «Der Wahn ist kurz, die Reu ist lang.»
-7. **Helene:** Danke, Marek. Der Satz ist ein Spruch, der auf Hochzeitskarten gedruckt wird, obwohl er eigentlich eine Warnung ist.
+7. **Helene:** Danke, Marek. Dieser Spruch wird auf Hochzeitskarten gedruckt, obwohl er eigentlich eine Warnung ist.
 8. **Konrad:** Eine Warnung vor dem Wahn.
 9. **Helene:** Vor dem Wahn der ersten Liebe, ja. Schiller sagt: Prüfe, ob wirklich zwei Herzen zusammenpassen, bevor du dich bindest.
 10. **Mira:** Und wenn man beim Prüfen alles zerstört?
@@ -60,11 +60,11 @@
 
 ## Szene 3. Vorwürfe (41~60)
 
-41. **Mira:** Jonas, hör bitte auf. Du übertreibst. Es war eine Berufsgeste, keine Liebeserklärung.
+41. **Mira:** Jonas, hör bitte auf. Du übertreibst. Es war eine Geste unter Kollegen, keine Liebeserklärung.
 42. **Jonas:** Und was ist mit meinen Gesten?
 43. **Mira:** Welche Gesten? Du sagst nichts. Du fragst nichts. Du entscheidest nichts.
 44. **Jonas:** Das ist nicht wahr.
-45. **Mira:** Ist es nicht? Seit vier Monaten liegt Susannes Angebot auf deinem Tisch, und du schiebst es hin und her. Du hast mir versprochen, es mir als Erste zu sagen.
+45. **Mira:** Ist es nicht? Seit vier Monaten liegt Susannes Angebot auf deinem Tisch, und du schiebst es hin und her. Du hast mir versprochen, dass ich es als Erste erfahre.
 46. **Jonas:** Ich habe noch nichts entschieden.
 47. **Mira:** Genau das meine ich. Du entscheidest nichts. Und das nennst du Rücksicht.
 48. **Jonas:** Es ist keine Rücksicht, es ist Zweifel.
@@ -108,10 +108,10 @@
 
 81. **Marek:** Lale, schau. Sie gehen beide. Jeder in eine andere Richtung.
 82. **Lale:** Ich habe es gehört. Das ganze Haus hat es gehört. Es war ziemlich laut.
-83. **Marek:** Ich habe es nicht erwartet. Ich dachte, die beiden sind so vernünftig.
+83. **Marek:** Das hätte ich nicht erwartet. Ich dachte, die beiden sind so vernünftig.
 84. **Lale:** Vernünftige Menschen streiten manchmal am lautesten. Weil sie so lange nichts gesagt haben.
 85. **Konrad:** Wir sollten ihnen nicht hinterherlaufen. Sie müssen das alleine klären.
-86. **Helene:** Konrad hat recht. Aber wir können ihnen eine Nachricht schicken. Nur ein Wort: Wir sind da.
+86. **Helene:** Konrad hat recht. Aber wir können ihnen eine Nachricht schicken. Nur einen Satz: Wir sind da.
 87. **Lale:** Soll ich es machen?
 88. **Helene:** Ja, Lale. Aber schreiben Sie es ihnen einzeln. Nicht in die Gruppe.
 89. **Lale:** Ich habe verstanden. Nie wieder in die Gruppe.

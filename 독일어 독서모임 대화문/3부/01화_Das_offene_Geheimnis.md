@@ -69,7 +69,7 @@
 47. **Jonas:** Konrad, ich ahne, dass Sie etwas wissen.
 48. **Konrad:** Ich weiß, dass gestern Abend um halb elf vor dem Eingang zwei Schatten gesehen wurden. Einer größer, einer kleiner. Beide mit Schal.
 49. **Jonas:** Das waren keine Schatten. Das war eine zufällige Begegnung.
-50. **Konrad:** Zufällig, nachts um halb elf, vor dem Hauseingang einer Dame in Neukölln?
+50. **Konrad:** Zufällig, nachts um halb elf, vor einer längst geschlossenen Buchhandlung?
 51. **Jonas:** Sie haben das gesehen?
 52. **Konrad:** Ute hat es gesehen. Wir wohnen gegenüber. Seit Jahren.
 53. **Jonas:** Das ist ein sehr unglücklicher Zufall.
@@ -93,7 +93,7 @@
 68. **Mira:** Marek.
 69. **Marek:** Also gut. Wir wissen es. Alle. Wir haben es nur nie gesagt.
 70. **Mira:** Seit wann?
-71. **Marek:** Seit dem ersten Streit im November. Ihr habt beide gleichzeitig dasselbe Gesicht gemacht, als ihr euch zugehört habt.
+71. **Marek:** Seit einem Abend im November. Ihr habt beide gleichzeitig dasselbe Gesicht gemacht, als ihr euch zugehört habt.
 72. **Mira:** Das ist peinlich.
 73. **Lale:** Das ist nicht peinlich. Das ist schön. Wir freuen uns so für euch.
 74. **Mira:** Wir haben es nur noch nicht offiziell gemacht.

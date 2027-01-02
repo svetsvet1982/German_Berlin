@@ -22,7 +22,7 @@
 8. **Daniel:** Hoffentlich nur Gutes. Wir haben einander schon so viele Bücher in die Hände gegeben, dass wir uns blind verstehen.
 9. **Mira:** Das stimmt. Wir haben mal ein Buch zu zweit repariert, ohne zu sprechen. Zwei Stunden lang.
 10. **Daniel:** Und es war das beste Ergebnis des Jahres. Weißt du noch? Das Gebetbuch.
-11. **Mira:** Natürlich. Mit der Heftung aus Leinenfaden.
+11. **Mira:** Natürlich. Das mit der Heftung aus Leinenfaden.
 12. **Daniel:** Und die verrückte Hausnummer, die du auf den Schutzkarton gezeichnet hast.
 13. **Mira:** Das war keine Hausnummer, das war ein Notenschlüssel.
 14. **Jonas:** Ihr scheint euch sehr gut zu kennen.
@@ -86,7 +86,7 @@
 63. **Jonas:** Aber es ist keines. Es ist ein Vergleich. Er kennt Tim. Er kennt ihre Vergangenheit, ihre Gewohnheiten, ihren Humor.
 64. **Marek:** Und du kennst ihre Zukunft?
 65. **Jonas:** Ich kenne nichts. Ich kenne eine Frau, die ich im September auf einem Stuhl gefunden habe.
-66. **Marek:** Du bist ein Lektor und kein Archivar. Du musst nicht alle Seiten kennen.
+66. **Marek:** Du bist Lektor und kein Archivar. Du musst nicht alle Seiten kennen.
 67. **Jonas:** Aber ich möchte sie kennen. Und ein anderer kennt sie besser.
 68. **Marek:** Das ist keine Eifersucht, das ist Ungeduld. Du willst alles auf einmal.
 69. **Jonas:** Möglich. Aber es tut trotzdem weh.
@@ -96,7 +96,7 @@
 73. **Jonas:** Danke, Marek. Das hilft gar nicht.
 74. **Marek:** Es ist ironisch gemeint. Heine macht sich darüber lustig, dass Liebe immer eine Kette von Missverständnissen ist.
 75. **Jonas:** Ich verstehe es. Aber heute Abend möchte ich nicht über Ketten nachdenken.
-76. **Marek:** Dann beende ich das Zitat: «Das Mädchen heiratet aus Ärger den ersten besten Mann, der ihr in den Weg gelaufen; der Jüngling ist übel dran.»
+76. **Marek:** Dann zitiere ich weiter: «Das Mädchen heiratet aus Ärger den ersten besten Mann, der ihr in den Weg gelaufen; der Jüngling ist übel dran.»
 77. **Jonas:** Der Jüngling ist übel dran. Das trifft es.
 78. **Jonas:** Und wer bin ich in dieser Geschichte?
 79. **Marek:** Das weiß man erst am Schluss: «Es ist eine alte Geschichte, doch bleibt sie immer neu; und wem sie just passieret, dem bricht das Herz entzwei.»
@@ -120,10 +120,10 @@
 92. **Jonas:** Nein. Du bleibst bei deinen Kollegen. Es ist dein Abend.
 93. **Mira:** Jonas, bitte. Sag mir, was los ist.
 94. **Jonas:** Ich möchte heute nicht darüber sprechen.
-95. **Mira:** Dann reden wir morgen? Wir treffen uns zum Mittag?
+95. **Mira:** Dann reden wir morgen? Sehen wir uns zum Mittagessen?
 96. **Jonas:** Ich muss morgen früh in den Verlag. Ich melde mich.
 97. **Mira:** Gut. Dann schlaf gut.
-98. **Mira:** Übrigens, Daniel ist verlobt. Mit Julia, der Kollegin aus der Buchbinderei. Falls du dich fragst.
+98. **Mira:** Übrigens, Daniel ist verlobt. Mit Julia, der Kollegin aus der Buchbinderei. Falls du dich das fragst.
 99. **Jonas:** Das habe ich nicht gefragt.
 100. **Mira:** Nein. Aber du hast es gedacht.
 

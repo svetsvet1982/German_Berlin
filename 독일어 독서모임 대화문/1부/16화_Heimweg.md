@@ -44,7 +44,7 @@
 27. **Mira:** Es ist Notenpapier. Mit handgeschriebenen Noten. Es sieht aus wie ein Lied.
 28. **Jonas:** Ich glaube, es ist ein Kinderlied. Ich habe es nicht ganz entziffern können.
 29. **Mira:** Das ist wunderschön. Es ist so fein geschnitten, mit goldenem Rand.
-30. **Jonas:** Das war die Arbeit eines Freundes. Ich habe einem Buchbinder in Kreuzberg erzählt, was ich suche. Er hat es für mich gemacht.
+30. **Jonas:** Die Arbeit stammt nicht von mir. Ich habe einem Buchbinder in Kreuzberg erzählt, was ich suche. Er hat es für mich gemacht.
 31. **Mira:** Ein Buchbinder in Kreuzberg? Wie heißt er?
 32. **Jonas:** Herr Yilmaz. Er hat einen kleinen Laden in der Oranienstraße.
 33. **Mira:** Den muss ich kennenlernen. Das ist professionelle Arbeit.

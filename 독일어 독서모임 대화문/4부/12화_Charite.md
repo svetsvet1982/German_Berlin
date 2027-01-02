@@ -38,7 +38,7 @@
 *1월 20일 목요일 오후 여섯 시. 드레스덴–베를린 EC.*
 
 21. **Mira:** Entschuldigung, ist dieser Platz frei?
-22. **Schaffner:** Ja, aber er ist reserviert. Haben Sie eine Reservierung?
+22. **Schaffner:** Im Moment schon, aber er ist reserviert. Haben Sie eine Reservierung?
 23. **Mira:** Nein. Ich habe die Fahrkarte vor zehn Minuten am Automaten gekauft.
 24. **Schaffner:** Dann setzen Sie sich einfach dorthin. Der Zug ist nicht voll.
 25. **Mira:** Danke. Wann sind wir in Berlin?
@@ -73,7 +73,7 @@
 49. **Mira:** Nein. Heute war die Bahn pünktlich.
 50. **Renate:** Dann ist ein Wunder geschehen. Setz dich. Sie sagen, ich bekomme eine Hüfte aus Titan.
 51. **Mira:** Morgen früh. Dann bist du die modernste Frau in Zehlendorf.
-52. **Renate:** Nur wenn ich bis dahin nicht auf den Tisch springe und singe.
+52. **Renate:** Und dann springe ich auf den Tisch und singe.
 53. **Mira:** Singen darfst du. Aber bitte erst nach der Narkose.
 54. **Dr. Aydın:** Guten Abend, Frau Weber. Ich bin Dr. Aydın, der Anästhesist. Ich möchte nur kurz mit Ihnen sprechen.
 55. **Renate:** Sprechen Sie, Herr Doktor. Ich habe nichts zu verbergen.
@@ -101,7 +101,7 @@
 72. **Mira:** Jetzt machen wir es zusammen.
 73. **Jonas:** Du musst morgen nicht hierbleiben. Du hast Arbeit in Dresden.
 74. **Mira:** Ich bleibe bis Sonntag. Dr. Gruber hat es erlaubt.
-75. **Mira:** Ja. Die Kollegen lassen sogar gute Besserung wünschen. Lukas hat mir eine Karte mitgegeben.
+75. **Mira:** Und die Kollegen lassen sogar gute Besserung wünschen. Lukas hat mir eine Karte mitgegeben.
 76. **Jonas:** Lukas? Der mit dem Faust-Zettel?
 77. **Mira:** Genau. Er hat «Im Anfang war die Tat» auf die Karte geschrieben.
 78. **Jonas:** Das ist ein guter Wunsch für eine Operation.
@@ -121,7 +121,7 @@
 87. **Mira:** Wir hören zu.
 88. **Renate:** «Edel sei der Mensch, hilfreich und gut!» Das hat mein Lehrer in der Schule an die Tafel geschrieben. Ich habe es nie vergessen.
 89. **Schwester:** Das ist schön. Goethe, nicht wahr?
-90. **Renate:** «Das Göttliche». Er schrieb es mit vierunddreißig. Es ist ein Gedicht über das Gute im Menschen, auch wenn das Schicksal hart ist.
+90. **Renate:** «Das Göttliche». Er schrieb es siebzehnhundertdreiundachtzig. Es ist ein Gedicht über das Gute im Menschen, auch wenn das Schicksal hart ist.
 91. **Mira:** Der Anfang ist wie ein Auftrag. Man soll nicht nur gut sein, sondern auch helfen.
 92. **Renate:** Genau. Und das gilt für die Ärzte, die Schwestern und für euch.
 93. **Jonas:** Und für dich, Mama?

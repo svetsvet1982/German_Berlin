@@ -22,7 +22,7 @@
 8. **Jonas:** Mira...
 9. **Mira:** Warte. Erst gehen wir hinein. Ich möchte nicht am Tor anfangen.
 10. **Jonas:** Der Friedhof ist so still. Man hört nur den Kies unter den Schuhen.
-11. **Mira:** Und die Krähen. Sieh, wie viele auf dem Ast sitzen.
+11. **Mira:** Und die Krähen. Sieh, wie viele auf den Ästen sitzen.
 12. **Jonas:** Es sind ungefähr dreißig. Ich habe sie gezählt.
 13. **Mira:** Du zählst auch im Streit.
 14. **Jonas:** Ich zähle immer, wenn ich nervös bin.
@@ -35,7 +35,7 @@
 
 ## Szene 2. Brechts Grab (21~40)
 
-21. **Jonas:** Da ist er. Bertolt Brecht, steht dort, und daneben Helene Weigel.
+21. **Jonas:** Da ist er. «Bertolt Brecht» steht dort, und daneben «Helene Weigel».
 22. **Mira:** Der Stein ist wirklich schlicht. Keine Zitate, keine Verzierungen. Nur der Name.
 23. **Jonas:** Er hat verlangt, dass auf seinem Grab nur sein Name steht. Das habe ich gelesen.
 24. **Mira:** Er wollte nicht, dass man ihn mit Sprüchen verwechselt.
@@ -73,16 +73,16 @@
 53. **Mira:** Wir sind ein ausgewogenes Paar.
 54. **Jonas:** Wir sind kein Paar.
 55. **Mira:** Wir sind ein ausgewogenes Nicht-Paar.
-56. **Jonas:** Das gefällt mir besser. Mira, ich habe Susanne abgesagt. Gestern Abend, nachdem ich deine Nachricht gelesen habe.
+56. **Jonas:** Das gefällt mir besser. Mira, ich habe Susanne abgesagt. Gestern Abend, nachdem ich deine Nachricht gelesen hatte.
 57. **Mira:** Wirklich? Das hättest du nicht tun müssen.
-58. **Jonas:** Doch. Ich habe in der Woche der Stille gemerkt, dass ich das Angebot nicht will. Ich wollte nur nicht abgelehnt werden. Ich wollte, dass Susanne mich für einen guten Lektor hält.
+58. **Jonas:** Doch. Ich habe in der Woche der Stille gemerkt, dass ich das Angebot nicht will. Ich habe nur gezögert, weil ich wollte, dass Susanne mich für einen guten Lektor hält.
 59. **Mira:** Du bist ein guter Lektor.
 60. **Jonas:** Aber bei der Blauen Blume bin ich ein glücklicher.
 
 ## Szene 4. Der Boden der Freundlichkeit (61~80)
 
 61. **Jonas:** Weißt du, was mir in dieser Woche aufgefallen ist? Ich habe vor Angst die einfachsten Dinge nicht getan. Ich habe dich nicht angerufen, nicht geschrieben, nicht einmal einen Brief begonnen.
-62. **Mira:** Ich habe den Hörer dreimal in der Hand gehalten und ihn wieder hingelegt.
+62. **Mira:** Ich habe das Handy dreimal in die Hand genommen und wieder weggelegt.
 63. **Jonas:** Wir sind zwei Menschen, die lieber schweigen, als etwas Falsches zu sagen.
 64. **Jonas:** Brecht hat noch eine andere Zeile, die zu uns passt. Sie steht am Ende des Gedichts.
 65. **Mira:** «Ach, wir, die wir den Boden bereiten wollten für Freundlichkeit, konnten selber nicht freundlich sein.»
@@ -95,12 +95,12 @@
 72. **Jonas:** Man ändert, was man ändern kann.
 73. **Mira:** Fangen wir mit uns an.
 74. **Jonas:** Mit welchem Teil?
-75. **Mira:** Mit der Regel. Wenn uns etwas weh tut, sagen wir es noch am selben Tag. Nicht eine Woche später.
+75. **Mira:** Mit der Regel. Wenn uns etwas wehtut, sagen wir es noch am selben Tag. Nicht eine Woche später.
 76. **Jonas:** Und wenn wir nicht wissen, wie wir es sagen sollen?
 77. **Mira:** Dann sagen wir: «Ich weiß nicht, wie ich es sagen soll.»
 78. **Jonas:** Das ist der ehrlichste Satz der Welt.
 79. **Mira:** Und es gibt noch einen: «Es tut mir leid.»
-80. **Jonas:** Das haben wir schon gleichzeitig gesendet.
+80. **Jonas:** Den haben wir schon gleichzeitig geschickt.
 
 ## Szene 5. Hegel und Fichte (81~100)
 

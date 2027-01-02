@@ -42,9 +42,9 @@
 25. **Marek:** Sind das alles Glaskugeln?
 26. **Konrad:** Die meisten. Aber jede hat eine Geschichte. Diese hier hat mein Großvater 1952 in Lauscha gekauft.
 27. **Jonas:** Lauscha, ist das nicht in Thüringen? Dort stellt man doch Christbaumschmuck aus Glas her.
-28. **Konrad:** Genau. Das ist der Ort, wo man die Kugeln erfunden hat. Und diese hier, die kleine, silberne, stammt aus einem Buch.
-29. **Lale:** Aus einem Buch? Wie meinen Sie das?
-30. **Konrad:** Sie lag in einem Märchenband von Andersen, als Lesezeichen. Ich habe sie bei einem Antiquar gefunden.
+28. **Konrad:** Genau. Das ist der Ort, wo man die Kugeln erfunden hat. Und diese hier, die kleine, silberne, stammt aus einer Bücherkiste.
+29. **Lale:** Aus einer Bücherkiste? Wie meinen Sie das?
+30. **Konrad:** Sie lag, in Papier gewickelt, zwischen Märchenbänden von Andersen. Ich habe die ganze Kiste bei einem Antiquar gekauft.
 31. **Mira:** Das ist wunderschön. Darf ich sie aufhängen?
 32. **Konrad:** Natürlich. Oben auf der Spitze wäre sie am besten.
 33. **Mira:** Ich brauche etwas, worauf ich steigen kann.
@@ -95,7 +95,7 @@
 72. **Konrad:** Und was ist passiert?
 73. **Marek:** Mein Vater hat gelacht, meine Mutter hat geweint, und die Geschenke lagen unter den Nadeln. Es war das beste Weihnachten meines Lebens.
 74. **Helene:** Konrad, und Ihre Erinnerung?
-75. **Konrad:** Mein schönstes Weihnachten war 1984. Ich habe Ute auf dem Weihnachtsmarkt kennengelernt. Sie hat mir ihre Handschuhe geliehen, und ich habe sie bis heute nicht zurückgegeben.
+75. **Konrad:** Meine wahrste Weihnachtserinnerung stammt von 1984. Ich habe Ute auf dem Weihnachtsmarkt kennengelernt. Sie hat mir ihre Handschuhe geliehen, und ich habe sie bis heute nicht zurückgegeben.
 76. **Mira:** Meine Erinnerung ist, dass mein Vater mir einmal ein Buch geschenkt hat, das ich schon besaß. Er hat es nicht gewusst. Ich habe nichts gesagt, und wir haben es beide wunderbar gefunden.
 77. **Jonas:** Meine Erinnerung ist ein Bild: mein Vater in der Küche, mit einer Schürze, wie er die Gans begossen hat.
 78. **Mira:** Dein Vater hat die Gans begossen? Das wusste ich nicht.

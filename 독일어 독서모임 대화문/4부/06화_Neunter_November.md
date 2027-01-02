@@ -66,7 +66,7 @@
 42. **Konrad:** Und wir haben einen besonderen Gast. Herr Rosenthal ist zugeschaltet.
 43. **Mira:** Guten Abend aus Dresden. Ich sehe Sie alle auf meinem Bildschirm.
 44. **Jonas:** Du bist ein bisschen pixelig, aber wir erkennen dich.
-45. **Rosenthal:** Guten Abend. Ich möchte heute etwas lesen, das ich seit Jahren im Kopf habe. Es ist von Heine, aber ich zitiere es nicht gern leicht.
+45. **Rosenthal:** Guten Abend. Ich möchte heute etwas lesen, das ich seit Jahren im Kopf habe. Es ist von Heine, aber ich zitiere es nicht leichtfertig.
 46. **Helene:** Nimm dir die Zeit, die du brauchst, Samuel.
 47. **Rosenthal:** «Denk ich an Deutschland in der Nacht, dann bin ich um den Schlaf gebracht.»
 48. **Konrad:** Die ersten Zeilen der «Nachtgedanken». Heine hat sie in Paris geschrieben, im Exil.
@@ -125,7 +125,7 @@
 93. **Jonas:** Nicht für ein Ritual. Für ein Leben.
 94. **Mira:** Heute habe ich zwei Dinge gelernt. Erstens, dass Erschöpfung auch eine Antwort auf Geschichte sein kann.
 95. **Jonas:** Und zweitens?
-96. **Mira:** Dass man nicht schlafen muss, um nicht zu vergessen. Aber man sollte nicht verlernen, wieder zu schlafen.
+96. **Mira:** Dass man nicht wach liegen muss, um nicht zu vergessen. Und dass man das Schlafen nicht verlernen sollte.
 97. **Jonas:** Mit Heine im Kopf?
 98. **Mira:** Mit Heine, Rosenthal und Frau Kunze. Das ist eine ziemlich gute Gesellschaft für die Nacht.
 99. **Jonas:** Wirst du heute schlafen können?

@@ -24,7 +24,7 @@
 10. **Mira:** Ich habe in Berlin kein Hochwasser erlebt. Nur eine Überschwemmung in meiner Küche.
 11. **Dr. Gruber:** Dann sind Sie vorbereitet. Kommen Sie, ich zeige Ihnen Ihren Arbeitsplatz.
 12. **Mira:** Ist es der Platz am Fenster?
-13. **Dr. Gruber:** Ja. Der Vorgänger hat ihn dreißig Jahre benutzt. Er ist in Rente gegangen und hat uns einen Zettel hinterlassen.
+13. **Dr. Gruber:** Ja. Der Vorgänger hat ihn zwanzig Jahre benutzt. Er ist in Rente gegangen und hat uns einen Zettel hinterlassen.
 14. **Mira:** Was steht darauf?
 15. **Dr. Gruber:** «Das Licht kommt von links. Bitte nicht verstellen.»
 16. **Mira:** Das klingt nach einem Menschen, der seine Arbeit liebt.
@@ -35,8 +35,8 @@
 
 ## Szene 2. Die Werkstatt (21~40)
 
-21. **Lukas:** Hallo, Frau Lindner, willkommen zurück. Lukas Haupt, wir haben uns im Mai kurz kennengelernt. Ich arbeite im Nachbarraum, Buchmalerei und Papierchemie.
-22. **Mira:** Ich erinnere mich. Sagen Sie einfach Mira, auch wenn ich nich von hier bin.
+21. **Lukas:** Hallo, Frau Lindner, schön, Sie wiederzusehen. Lukas Haupt, wir haben uns im Mai kurz kennengelernt. Ich arbeite im Nachbarraum, Buchmalerei und Papierchemie.
+22. **Mira:** Ich erinnere mich. Sagen Sie einfach Mira. Ich bin zwar nich von hier, aber hoffentlich darf ich trotzdem bleiben.
 23. **Lukas:** Das hört man. Sie sagen «nich» statt «nicht».
 24. **Mira:** Tue ich das? Ich bemühe mich, es abzustellen.
 25. **Lukas:** Bloß nicht. Das ist hier sehr beliebt. Besonders bei den Touristen.
@@ -114,12 +114,12 @@
 84. **Mira:** Anstrengend. Und wunderbar. Ich habe einen Absaugtisch, ein Fenster mit Licht von links und einen Kollegen mit einem Faust-Zettel.
 85. **Jonas:** Faust? Wirklich?
 86. **Mira:** «Im Anfang war die Tat.» Mein neues Motto.
-87. **Jonas:** Dann passt du. Du bist ja eine Tat-Frau.
+87. **Jonas:** Das passt zu dir. Du bist ja eine Tat-Frau.
 88. **Mira:** Und du, wie war die Heimfahrt?
 89. **Jonas:** Der Zug war pünktlich. Ich habe die ganze Zeit an Frau Schneider gedacht.
 90. **Mira:** An wen? Die Dame mit dem Posthorn?
 91. **Jonas:** Genau. Sie hat mir einen Rat gegeben, den ich dir jetzt gebe: Sag mir nicht, wie sehr du mich vermisst. Sag mir, was du siehst.
-92. **Mira:** Ich sehe einen kahlen Schreibtisch, ein halbes Dutzend Pinsel und deine Postkarte, die an die Lampe lehnt.
+92. **Mira:** Ich sehe einen kahlen Schreibtisch, ein halbes Dutzend Pinsel und deine Postkarte, die an der Lampe lehnt.
 93. **Jonas:** Du hast sie aufgestellt? Es stehen ja nur zwei Sätze darauf.
 94. **Mira:** Natürlich. Ich habe sie schon dreimal gelesen.
 95. **Mira:** Es sind die besten zwei Sätze des Tages.

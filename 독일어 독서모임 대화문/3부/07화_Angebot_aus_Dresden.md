@@ -85,7 +85,7 @@
 
 ## Szene 4. Nudeln (61~80)
 
-*저녁 여덟 시. 요나스의 집.*
+*저녁 여섯 시. 요나스의 집.*
 
 61. **Jonas:** Setz dich. Ich stelle die Nudeln auf den Tisch. Die Soße ist noch heiß.
 62. **Mira:** Danke. Es riecht gut. Und deine Wohnung sieht ordentlicher aus als im Februar.
@@ -102,7 +102,7 @@
 73. **Mira:** Jonas...
 74. **Jonas:** Es tut mir leid. Ich weiß nicht, was ich sagen soll. Ich freue mich für dich, aber ich habe auch Angst.
 75. **Mira:** Ich habe auch Angst. Vor allem vor deiner Reaktion.
-76. **Jonas:** Meine Reaktion ist durcheinander. Ich bin stolz auf dich. Ich fürchte, dich zu verlieren. Und ich fühle mich schuldig, weil ich dich am liebsten bitten würde zu bleiben.
+76. **Jonas:** In mir geht alles durcheinander. Ich bin stolz auf dich. Ich fürchte, dich zu verlieren. Und ich fühle mich schuldig, weil ich dich am liebsten bitten würde zu bleiben.
 77. **Mira:** Du darfst mich bitten.
 78. **Jonas:** Ich möchte dich nicht um etwas bitten, das dir die Chance nimmt.
 79. **Mira:** Und wenn ich es wollte?

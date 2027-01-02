@@ -106,7 +106,7 @@
 
 81. **Herr Rosenthal:** Nun zum Praktischen. Frau Lindner, ich möchte Ihnen das Buch zur Restaurierung anvertrauen.
 82. **Mira:** Herr Rosenthal, das ist eine große Ehre. Aber das Buch gehört nicht der Staatsbibliothek. Ich darf es nur privat bearbeiten.
-83. **Herr Rosenthal:** Das weiß ich. Helene hat mir erklärt, dass Sie dafür eine Erlaubnis brauchen. Sie bekommen sie von mir schriftlich.
+83. **Herr Rosenthal:** Das weiß ich. Helene hat mir erklärt, dass Sie dafür etwas Schriftliches brauchen. Sie bekommen den Auftrag von mir.
 84. **Mira:** Dann sage ich zu. Aber unter einer Bedingung: Ich möchte, dass nur das Nötigste gemacht wird. Keine Neuerfindung.
 85. **Herr Rosenthal:** Das ist genau meine Bedingung. Und eine zweite: Ich möchte dabei sein, wenn Sie arbeiten.
 86. **Mira:** Das ist selbstverständlich. Sie können zusehen, wann immer Sie möchten.

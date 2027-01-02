@@ -16,7 +16,7 @@
 2. **Konrad:** Da kommt sie. Aber sie sieht aus, als hätte sie einen schlechten Tag gehabt.
 3. **Lale:** Guten Abend. Entschuldigung, dass ich so spät bin. Ich musste noch durch den halben Campus laufen.
 4. **Marek:** Setz dich, Lale. Du bist ja ganz blass.
-5. **Lale:** Ich bin nur müde. Ich habe ein Gespräch gehabt.
+5. **Lale:** Ich bin nur müde. Ich hatte ein Gespräch.
 6. **Jonas:** Mit wem?
 7. **Lale:** Mit meinem Betreuer, Professor Albrecht. Es lief nicht besonders gut.
 8. **Helene:** Erzählen Sie, Lale. Oder möchten Sie lieber nicht darüber sprechen?
@@ -41,7 +41,7 @@
 24. **Marek:** Kanonisch! Das ist so ein Wort, das nur Leute benutzen, die etwas Wichtiges verhindern wollen.
 25. **Lale:** Er hat auch gesagt, ich sollte ein größeres Thema wählen. Etwas mit Rilke, Celan oder Hölderlin.
 26. **Konrad:** Als ob die Welt noch einen Rilke-Aufsatz bräuchte.
-27. **Lale:** Ich habe mir seit einem Jahr alles zusammengesucht: Briefe, Zeitungsartikel, Notizen. Und jetzt soll ich von vorn anfangen.
+27. **Lale:** Ich habe ein Jahr lang alles zusammengetragen: Briefe, Zeitungsartikel, Notizen. Und jetzt soll ich von vorn anfangen.
 28. **Helene:** Das ist ärgerlich, Lale. Aber hat er das Thema abgelehnt oder nur kritisiert?
 29. **Lale:** Er hat gesagt, er müsse es sich überlegen. Aber ich spüre, dass er es nicht will.
 30. **Jonas:** Und was willst du?
@@ -98,7 +98,7 @@
 73. **Lale:** Das habe ich schon. In der Einleitung. Aber ich habe den Absatz auf zwei Zeilen gekürzt.
 74. **Mira:** Warum gekürzt?
 75. **Lale:** Weil Albrecht sagt, Gefühle gehören nicht in die Einleitung.
-76. **Mira:** Dann streich die beiden nicht. Es sind die besten Zeilen.
+76. **Mira:** Dann streich wenigstens diese zwei Zeilen nicht. Es sind die besten Zeilen.
 77. **Lale:** Danke, Mira. Weißt du, was mir gerade einfällt?
 78. **Mira:** Was denn?
 79. **Lale:** Ein Gedicht von Kaléko. «Sozusagen grundlos vergnügt». Ich habe es immer gelesen, wenn ich traurig war.

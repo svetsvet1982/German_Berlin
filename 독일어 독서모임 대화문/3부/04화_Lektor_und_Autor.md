@@ -3,7 +3,7 @@
 - **레벨:** C1 (호칭: 업무 «Sie»)
 - **시기·장소:** 4월 13일 화요일 오전, 출판사 〈Verlag Zur Blauen Blume〉 크로이츠베르크 사무실
 - **등장인물:** Jonas, Dieter Falk (사장), Wolfgang Hahn (작가), Petra (비서)
-- **줄거리:** 까다로운 작가 한이 자신의 원고를 3분의 1로 줄이라는 요나스의 편집안에 반발한다. 사장 팔크는 요나스가 수잔네의 제안을 거절한 것을 이미 알고 있고, 요나스는 '잊힌 이름들' 시리즈를 제안한다. 괴테의 〈무대 서막〉 구절을 두고 '많이 가져오는 것'과 '깊이 있는 것'의 논쟁이 벌어진다.
+- **줄거리:** 까다로운 작가 한이 자신의 원고를 3분의 1 줄이라는 요나스의 편집안에 반발한다. 사장 팔크는 요나스가 수잔네의 제안을 거절한 것을 이미 알고 있고, 요나스는 '잊힌 이름들' 시리즈를 제안한다. 괴테의 〈무대 서막〉 구절을 두고 '많이 가져오는 것'과 '깊이 있는 것'의 논쟁이 벌어진다.
 - **인용:** 괴테 《파우스트》 1부 〈무대 서막〉(T70)
 
 ---
@@ -44,7 +44,7 @@
 27. **Wolfgang Hahn:** Ich erinnere Sie daran, dass Thomas Mann seitenlang ein Weihnachtsfest beschreibt.
 28. **Jonas:** Und dass sein Verleger Samuel Fischer ihn gebeten hat, die «Buddenbrooks» zu kürzen.
 29. **Wolfgang Hahn:** Und Mann hat sich geweigert. Das spricht für mich.
-30. **Jonas:** Es spricht für beides. Fischer hat den Rat gegeben und dann den Mut gehabt, den Roman ungekürzt zu drucken. Aber nicht jeder ist Thomas Mann.
+30. **Jonas:** Es spricht für beide. Fischer hat den Rat gegeben und dann den Mut gehabt, den Roman ungekürzt zu drucken. Aber nicht jeder ist Thomas Mann.
 31. **Wolfgang Hahn:** Das wird sich noch zeigen.
 32. **Wolfgang Hahn:** Sie kennen sich überraschend gut aus für einen Verlagsangestellten.
 33. **Jonas:** Ich bin Lektor, Herr Hahn. Wenn ich mich nicht auskennen würde, wären wir beide in Schwierigkeiten.
@@ -52,7 +52,7 @@
 35. **Jonas:** Hier. Diese vier Seiten werden zu einer. Und diese Wiederholungen, drei Mal derselbe Gedanke, werden zu einem Satz.
 36. **Wolfgang Hahn:** Das klingt, als würden Sie mein Werk verstümmeln.
 37. **Jonas:** Es klingt so, aber ich möchte es schärfen. Ein Messer wird nicht kleiner, wenn man es schleift.
-38. **Wolfgang Hahn:** Das ist ein Bild, das ich selbst hätte schreiben können.
+38. **Wolfgang Hahn:** Das Bild hätte von mir sein können.
 39. **Jonas:** Dann sollten Sie es verwenden.
 40. **Wolfgang Hahn:** Ich werde es mir überlegen. Und ich sage Ihnen: Ich werde mit Herrn Falk sprechen.
 
@@ -89,7 +89,7 @@
 64. **Dieter Falk:** Das klingt sehr schön und sehr unwirtschaftlich.
 65. **Jonas:** Ich habe eine Kalkulation vorbereitet. Auflage fünfhundert, Preis achtzehn Euro, zwei Bücher im Jahr.
 66. **Dieter Falk:** Das ist eine Reihe für Liebhaber. Und Liebhaber kaufen selten.
-67. **Jonas:** Sie kaufen dauerhaft. Wir haben bei Bibliotheken und Antiquariaten eine feste Kundschaft.
+67. **Jonas:** Sie kaufen verlässlich. Wir haben bei Bibliotheken und Antiquariaten eine feste Kundschaft.
 68. **Dieter Falk:** Und der Rest des Programms? Wir haben auch Sachbücher und Ratgeber.
 69. **Jonas:** Ich möchte nichts ersetzen, nur ergänzen.
 70. **Dieter Falk:** Wissen Sie, was im «Faust» im Vorspiel auf dem Theater steht? Der Direktor sagt: «Wer vieles bringt, wird manchem etwas bringen.»
@@ -102,7 +102,7 @@
 77. **Jonas:** Das ist mein Programm.
 78. **Dieter Falk:** Und der Direktor sagt auch: «Gebt Ihr ein Stück, so gebt es gleich in Stücken!»
 79. **Jonas:** Aber nur, wenn die Stücke gut sind.
-80. **Dieter Falk:** Wir kommen nicht weiter, wenn wir Goethe gegeneinander zitieren.
+80. **Dieter Falk:** Wir kommen nicht weiter, wenn wir Goethe gegeneinander ins Feld führen.
 
 ## Szene 5. Pilotprojekt (81~100)
 

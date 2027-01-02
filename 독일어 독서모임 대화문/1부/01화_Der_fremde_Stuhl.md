@@ -121,7 +121,7 @@
 95. **Mira:** Das habe ich nicht verlangt. Setzen Sie sich ruhig mal wieder. Aber fragen Sie vorher.
 96. **Jonas:** Ich frage vorher. Großes Ehrenwort.
 97. **Lale:** Ich glaube, das wird ein spannendes Jahr.
-98. **Helene:** Das glaube ich auch. Gute Nacht, meine Lieben. Und vergessen Sie nicht den Tee.
+98. **Helene:** Das glaube ich auch. Gute Nacht, meine Lieben. Und trinken Sie noch Ihren Tee aus.
 99. **Jonas:** Gute Nacht, Frau Brandt. Bis morgen, Frau Lindner.
 100. **Mira:** Bis morgen. Und pünktlich!
 

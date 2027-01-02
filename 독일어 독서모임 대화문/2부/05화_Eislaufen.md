@@ -3,7 +3,7 @@
 - **레벨:** B2 (호칭: «du»; 대여소 직원과는 «Sie»)
 - **시기·장소:** 1월 16일 토요일 오후, 슐라흐텐제 호수 (얼어붙은 호수)
 - **등장인물:** Mira, Jonas, Schlittschuhverleiher (스케이트 대여소 직원)
-- **줄거리:** 추위가 계속되어 베를린 서남쪽의 슐라흐텐제가 얼어붙은 주말, 미라가 스케이트를 한 번도 타 보지 않은 요나스를 데려간다. 넘어지고 웃으며 배우는 동안 미라는 아버지에게서 배운 어린 시절 이야기를 하고, 둘은 괴테의 〈호수 위에서〉를 나눠 읽는다.
+- **줄거리:** 추위가 계속되어 베를린 서남쪽의 슐라흐텐제가 얼어붙은 주말, 미라가 스케이트를 한 번도 타 보지 않은 요나스를 데려간다. 넘어지고 웃으며 배우는 동안 미라는 아버지에게서 배운 어린 시절 이야기를 하고, 둘은 괴테의 〈호수 위에서〉를 두고 이야기를 나눈다.
 - **인용:** 괴테 〈호수 위에서〉(T69)
 
 ---
@@ -97,10 +97,10 @@
 72. **Jonas:** In wen?
 73. **Mira:** In Lili Schönemann, die Tochter eines Frankfurter Bankiers. Es ging nicht gut aus.
 74. **Mira:** Er hat immer nur dann gute Gedichte geschrieben, wenn er etwas verloren hat.
-75. **Jonas:** Dann sollte ich aufpassen, dass ich nie etwas verliere.
+75. **Jonas:** Dann werde ich wohl nie gute Gedichte schreiben.
 76. **Mira:** Warum?
-77. **Jonas:** Weil ich dann nichts mehr zu schreiben habe.
-78. **Mira:** Du schreibst nichts. Du lektorierst.
+77. **Jonas:** Weil ich nichts verlieren will.
+78. **Mira:** Du schreibst sowieso nichts. Du lektorierst.
 79. **Jonas:** Auch das ist eine Art, Gedichte zu schreiben. Man streicht, bis nur noch das Wesentliche übrig ist.
 80. **Mira:** Dann streichen wir heute die Angst.
 
@@ -136,5 +136,5 @@
 - **원문:** «Und frische Nahrung, neues Blut / Saug ich aus freier Welt; / Wie ist Natur so hold und gut, / Die mich am Busen hält!»
 - **한글 해석:** "싱싱한 양분과 새로운 피를 나는 자유로운 세계에서 빨아들인다. 나를 가슴에 안아 주는 자연은 얼마나 사랑스럽고 선한가!"
 - **작품 속 맥락:** 괴테가 1775년 스위스 여행 중 취리히 호수 위에서 쓴 시의 첫 연이다. 젊은 시인이 호수와 자연 속에서 새로운 활력을 얻는 감정을 노래하며, 연인 릴리 쇠네만과의 관계에서 느낀 설렘과 불안이 배경에 있다. 판본에 따라 구두점이 다를 수 있다.
-- **대화 속 맥락:** 얼음 위에서 처음 일어서는 요나스에게 미라가 할머니가 자주 인용하던 이 시를 들려준다. '자연이 나를 안아 준다'는 구절은 '얼음을 믿으라, 나를 믿으라'는 미라의 말과 겹치고, 요나스는 손을 잡고 처음 스스로 활주한다. 2부 중반의 '신뢰'라는 주제가 몸으로 구현되는 장면이다.
+- **대화 속 맥락:** 얼음 위에서 첫걸음을 뗀 요나스와 벤치에서 쉬며 미라가 할머니가 자주 인용하던 이 시를 들려준다. '자연이 나를 안아 준다'는 구절은 '얼음을 믿으라, 나를 믿으라'는 미라의 말과 겹치고, 요나스는 손을 잡고 처음 스스로 활주한다. 2부 중반의 '신뢰'라는 주제가 몸으로 구현되는 장면이다.
 - **출전:** J. W. von Goethe, «Auf dem See» (1775)

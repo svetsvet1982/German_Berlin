@@ -63,7 +63,7 @@
 43. **Renate:** Das Kaléko-Heft. Das ich dir zum Zwanzigsten geschenkt habe.
 44. **Jonas:** Mira hat es schon gesehen. In einer meiner Kisten.
 45. **Renate:** In einer Kiste? Du hast es nach zwei Jahren immer noch in der Kiste?
-46. **Jonas:** Nein, Mama. Ich habe es gelesen. Seit Anfang Oktober.
+46. **Jonas:** Nein, Mama. Ich lese darin, seit Anfang Oktober.
 47. **Renate:** Zum ersten Mal? Dein Vater hat mir daraus vorgelesen, als wir noch jung waren.
 48. **Jonas:** Ja. Und ich weiß kaum etwas darüber.
 49. **Mira:** Wo war das?
@@ -96,7 +96,7 @@
 73. **Mira:** Ich habe als Kind gelernt, dass Schweigen manchmal auch eine Art ist, zu schützen. Aber es schützt nur kurz.
 74. **Renate:** Das ist wahr. Es ist wie bei Fontane. Kennen Sie «Effi Briest»?
 75. **Mira:** Ja. Der Roman, in dem am Ende alles ungesagt bleibt.
-76. **Renate:** Am Schluss fragt Effis Mutter den Vater, ob sie beide nicht doch vielleicht schuld sind. Und am Ende antwortet er: «Ach, Luise, lass... das ist ein zu weites Feld.»
+76. **Renate:** Am Schluss fragt Effis Mutter den Vater, ob sie beide nicht doch vielleicht schuld sind. Und er antwortet nur: «Ach, Luise, lass... das ist ein zu weites Feld.»
 77. **Jonas:** «Das ist ein zu weites Feld.» Genau der Satz, der immer fällt, wenn man etwas nicht beantworten will.
 78. **Renate:** Es ist der Satz, mit dem mein Mann mir geantwortet hat, wenn ich ihn nach seiner Mutter gefragt habe.
 79. **Mira:** Dann ist er wohl in jeder Familie ein bisschen zu Hause.
@@ -111,7 +111,7 @@
 85. **Mira:** Sehr gern. Ich bringe dann Tulpen mit, die lange halten.
 86. **Renate:** Machen Sie das. Und bringen Sie Jonas mit.
 87. **Jonas:** Mama...
-88. **Renate:** Ich meine es ernst. Ich habe deinen Vater lange vermisst, und ich möchte, dass du nicht denselben Fehler machst: zu schweigen.
+88. **Renate:** Ich meine es ernst. Bei deinem Vater wurde viel zu viel geschwiegen, und ich möchte, dass du nicht denselben Fehler machst.
 89. **Jonas:** Ich werde es versuchen.
 90. **Renate:** Sie auch, Frau Lindner. Wenn er schweigt, rufen Sie mich an. Ich habe Erfahrung.
 91. **Mira:** Ich glaube, ich komme auch ohne Anruf klar.

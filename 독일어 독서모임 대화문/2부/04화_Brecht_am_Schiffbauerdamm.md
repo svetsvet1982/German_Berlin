@@ -18,7 +18,7 @@
 4. **Lale:** Mit Helene Weigel. Ich habe über die beiden eine Hausarbeit geschrieben.
 5. **Mira:** Ich war noch nie hier. Ich fühle mich ein bisschen wie eine Touristin im eigenen Land.
 6. **Marek:** Das ist der Berliner Normalzustand. Wir kennen alle Sehenswürdigkeiten, aber besuchen sie nie.
-7. **Jonas:** Wie hast du an die Karten gekommen? Es ist ausverkauft.
+7. **Jonas:** Wie bist du an die Karten gekommen? Es ist ausverkauft.
 8. **Marek:** Ein Kollege vom Dramaturgieteam hat vier Restkarten zurückgelegt. Ich habe ihm als Gegenleistung ein Exposé durchgesehen.
 9. **Lale:** Typisch Dramaturg. Alles wird getauscht.
 10. **Marek:** Alles wird getauscht, ja. Das ist die Pointe von Brecht: Selbst Liebe hat einen Preis.
@@ -61,15 +61,15 @@
 ## Szene 3. Erst das Fressen (41~60)
 
 41. **Marek:** Da war sie. Im zweiten Finale singt Mackie: «Erst kommt das Fressen, dann kommt die Moral.»
-42. **Lale:** Ich habe gedacht, die Zeile wäre ein Zitat aus dem Alltag.
-43. **Marek:** Sie ist wohl ein Satz, den man zu oft ohne Zusammenhang sagt. Im Stück singt Mackie sie den Herren zu, die den Armen Moral predigen.
+42. **Lale:** Ich habe gedacht, die Zeile wäre eine Redensart aus dem Alltag.
+43. **Marek:** Das ist sie inzwischen wohl auch. Man sagt sie oft ohne Zusammenhang. Im Stück singt Mackie sie den Herren zu, die den Armen Moral predigen.
 44. **Mira:** Das ist ein harter Satz, wenn man sich vorstellt, dass er ernst gemeint ist.
 45. **Jonas:** Aber er ist nicht zynisch gemeint. Er sagt nur: Wer Hunger hat, kann nicht moralisch sein.
 46. **Lale:** Das ist eine Entschuldigung für alles, was man nicht tun will.
-47. **Jonas:** Oder ein Argument, dass man erst die Bedingungen ändern muss, bevor man Anstand verlangt.
+47. **Jonas:** Oder ein Argument dafür, dass man erst die Bedingungen ändern muss, bevor man Anstand verlangt.
 48. **Mira:** Das klingt wie das Argument eines Mannes, der selbst nie gehungert hat.
 49. **Jonas:** Möglich. Ich bin im bürgerlichen Zehlendorf aufgewachsen. Mein Vater war Architekt.
-50. **Mira:** Und meine Eltern? Mein Vater war Lehrer, meine Mutter Verkäuferin. Wir hatten nie Not, aber wir haben auch nie mehr gehabt, als wir brauchten.
+50. **Mira:** Und bei uns zu Hause? Mein Vater war Lehrer, meine Mutter Verkäuferin. Wir hatten nie Not, aber wir haben auch nie mehr gehabt, als wir brauchten.
 51. **Lale:** In meiner Familie gab es Zeiten, in denen der Hunger kein Gedankenspiel war. Meine Eltern sind aus Izmir gekommen, mit zwei Koffern.
 52. **Marek:** Und was sagt dir der Satz?
 53. **Lale:** Dass er eine Wahrheit enthält, die man nicht gern hört. Aber er ist auch gefährlich. Er erlaubt, alles zu entschuldigen.
@@ -79,7 +79,7 @@
 57. **Jonas:** Und die Gefühle kamen nie.
 58. **Mira:** Doch. Sie kamen. Nur nicht, wenn ich sie erwartet habe.
 59. **Marek:** Das ist die schönste Interpretation, die ich je gehört habe.
-60. **Lale:** Und Brecht hätte sie nicht gemocht, weil es zu persönlich ist.
+60. **Lale:** Und Brecht hätte sie nicht gemocht, weil sie zu persönlich ist.
 
 ## Szene 4. An der Spree (61~80)
 
@@ -98,7 +98,7 @@
 71. **Lale:** Ich mag, dass Brecht nicht versucht hat, schön zu sein. Er wollte, dass es wehtut.
 72. **Mira:** Und trotzdem sind seine Songs so melodisch. Das ist ein Widerspruch.
 73. **Jonas:** Aber ein produktiver. Wenn Kunst nur schön ist, vergisst man sie.
-74. **Marek:** Wenn sie nur weh tut, will man sie nicht mehr sehen. Das ist die Kunst: beides zusammenzubringen.
+74. **Marek:** Wenn sie nur wehtut, will man sie nicht mehr sehen. Das ist die Kunst: beides zusammenzubringen.
 75. **Lale:** Ich habe das Gefühl, wir haben jetzt viel zu ernste Gespräche geführt. Wer will einen Döner?
 76. **Marek:** Ein Döner nach Brecht. Das ist die logische Fortsetzung der Dramaturgie.
 77. **Jonas:** Erst kommt das Fressen, dann kommt die Moral.
@@ -120,7 +120,7 @@
 88. **Mira:** Dann sitze ich dir morgen früh nicht gegenüber.
 89. **Jonas:** Ich muss morgen früh ohnehin arbeiten. Ich habe einen Lektoratstag.
 90. **Lale:** Wie läuft es mit Susannes Angebot?
-91. **Jonas:** Ich weiß es noch nicht. Ich habe ihr geschrieben, dass ich nach den Feiertagen antworte.
+91. **Jonas:** Ich weiß es noch nicht. Ich habe ihr geschrieben, dass ich bis Ende des Monats antworte.
 92. **Mira:** Das ist ein guter Plan.
 93. **Jonas:** Ich habe mir fest vorgenommen, mich in diesem Monat zu entscheiden.
 94. **Mira:** Brauchst du Hilfe?

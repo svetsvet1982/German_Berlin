@@ -81,12 +81,12 @@
 
 ## Szene 4. Der kranke Nachbar (61~80)
 
-61. **Mira:** Die letzten Strophen sind die schönsten. «So legt euch denn, ihr Brüder, in Gottes Namen nieder; kalt ist der Abendhauch.»
+61. **Mira:** Die letzte Strophe ist die schönste. «So legt euch denn, ihr Brüder, in Gottes Namen nieder; kalt ist der Abendhauch.»
 62. **Jonas:** Es ist ein Gebet, oder?
 63. **Mira:** Ja. Claudius war ein tiefgläubiger Mensch. Aber er schreibt so schlicht, dass man es auch ohne Glauben versteht.
 64. **Jonas:** Und wie endet es?
 65. **Mira:** «Verschon uns, Gott! mit Strafen, und lass uns ruhig schlafen! Und unsern kranken Nachbar auch!»
-66. **Jonas:** Das ist ein schöner Schluss. Der kranke Nachbar. Wie Frau Schröder.
+66. **Jonas:** Das ist ein schöner Schluss. Man denkt sogar an den Nachbarn. Wie an Frau Schröder.
 67. **Mira:** Genau. Man betet nicht nur für sich selbst.
 68. **Jonas:** Das gefällt mir. Ich glaube, ich habe selten für andere gebetet.
 69. **Mira:** Du musst nicht beten. Du kannst auch einfach an sie denken.
@@ -99,7 +99,7 @@
 76. **Jonas:** Wie bei Fried.
 77. **Jonas:** Gut. Dann soll es das sein.
 78. **Mira:** Und was ist mit Susanne?
-79. **Jonas:** Ich schreibe ihr morgen früh. Ich habe mich entschieden, ihr eine Frist zu setzen: noch eine Woche.
+79. **Jonas:** Ich schreibe ihr morgen früh. Ich habe mich entschieden, sie um mehr Zeit zu bitten: noch eine Woche.
 80. **Mira:** Das ist ein guter Kompromiss.
 
 ## Szene 5. Einschlafen (81~100)
@@ -135,6 +135,6 @@
 
 - **원문:** «Der Mond ist aufgegangen, / Die goldnen Sternlein prangen / Am Himmel hell und klar; / Der Wald steht schwarz und schweiget, / Und aus den Wiesen steiget / Der weiße Nebel wunderbar.»
 - **한글 해석:** "달이 떠올랐다. 금빛 작은 별들이 맑고 밝은 하늘에서 빛난다. 숲은 검게 서서 침묵하고, 풀밭에서는 흰 안개가 신비롭게 피어오른다."
-- **작품 속 맥락:** 마티아스 클라우디우스(1740~1815)가 1779년에 쓴 시로, 요한 아브라함 페터 슐츠가 곡을 붙여 독일의 가장 사랑받는 저녁 노래가 되었다. 마지막 연은 "병든 이웃도 함께 평온히 잠들게 하소서"라는 소박한 기도로 끝난다. 판본에 따라 구두점이 다를 수 있다.
-- **대화 속 맥락:** 잠들지 못하는 두 사람이 통화로 이 시를 한 줄씩 읽는다. 요나스는 '병든 이웃'을 이웃 슈뢰더 부인에 빗대고, 둘은 '우리는 서로가 잠들도록 돕는다'며 관계를 이름 붙이지 않는다. 시가 자장가가 되어 통화를 끊지 않은 채 요나스가 잠드는 장면은 2부의 밤 장면 중 가장 조용한 순간이다.
+- **작품 속 맥락:** 마티아스 클라우디우스(1740~1815)가 1779년에 발표한 시로, 요한 아브라함 페터 슐츠가 곡을 붙여 독일의 가장 사랑받는 저녁 노래가 되었다. 마지막 연은 "병든 이웃도 함께 평온히 잠들게 하소서"라는 소박한 기도로 끝난다. 판본에 따라 구두점이 다를 수 있다.
+- **대화 속 맥락:** 잠들지 못하는 두 사람이 통화로 이 시를 한 줄씩 읽는다. 요나스는 '이웃'이라는 말에서 슈뢰더 부인을 떠올리고, 둘은 '우리는 서로가 잠들도록 돕는다'며 관계를 이름 붙이지 않는다. 시가 자장가가 되어 통화를 끊지 않은 채 요나스가 잠드는 장면은 2부의 밤 장면 중 가장 조용한 순간이다.
 - **출전:** M. Claudius, «Abendlied» (1779)

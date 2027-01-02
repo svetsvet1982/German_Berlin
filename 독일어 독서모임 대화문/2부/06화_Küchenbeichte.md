@@ -17,7 +17,7 @@
 3. **Mira:** Tulpen im Januar. Das ist teuer. Danke.
 4. **Jonas:** Es riecht schon im Treppenhaus nach etwas Gutem. Was gibt es?
 5. **Mira:** Königsberger Klopse. Das Lieblingsessen meiner Großmutter. Mit Kapernsoße und Salzkartoffeln.
-6. **Jonas:** Königsberger Klopse. Das habe ich seit meiner Kindheit nicht mehr gegessen.
+6. **Jonas:** Königsberger Klopse. Die habe ich seit meiner Kindheit nicht mehr gegessen.
 7. **Mira:** Willst du helfen? Du kannst die Kartoffeln schälen.
 8. **Jonas:** Mit Vergnügen. Gib mir ein Messer.
 9. **Mira:** Hier. Und nicht zu dick schälen. Die Hälfte der Kartoffel gehört nicht in den Müll.
@@ -47,14 +47,14 @@
 30. **Mira:** Und warum ist es zu Ende gegangen?
 31. **Jonas:** Sie hat eine Stelle in London bekommen, als Journalistin. Sie hat mich gefragt, ob ich mitkommen würde.
 32. **Mira:** Und du hast Nein gesagt?
-33. **Jonas:** Ich habe gar nichts gesagt. Das war das Problem. Ich habe gesagt: «Ich überlege es mir.» Drei Monate lang.
+33. **Jonas:** Ich habe weder Ja noch Nein gesagt. Das war das Problem. Ich habe gesagt: «Ich überlege es mir.» Drei Monate lang.
 34. **Mira:** Drei Monate?
 35. **Jonas:** Ja. Am Ende hat sie sich selbst entschieden. Sie ist gegangen. Ohne mich.
 36. **Mira:** Das tut mir leid.
 37. **Jonas:** Es war nicht ihre Schuld. Es war meine. Ich bin ein Mensch, der Entscheidungen so lange aufschiebt, bis sie jemand anderes trifft.
 38. **Mira:** Das kenne ich von jemandem.
 39. **Jonas:** Von Tim?
-40. **Mira:** Ja. Nur auf eine andere Art.
+40. **Mira:** Ja. Nur genau andersherum.
 
 ## Szene 3. Tim (41~60)
 
@@ -66,7 +66,7 @@
 46. **Jonas:** Erzähl mir von ihm. Wenn du möchtest.
 47. **Mira:** Er war Anwalt in einer großen Kanzlei in Mitte. Er hat sechzig Stunden pro Woche gearbeitet und wollte, dass ich meine Stelle in der Staatsbibliothek aufgebe.
 48. **Jonas:** Warum?
-49. **Mira:** Weil es ihm nicht prestigeträchtig genug war. Er hat gesagt: «Du könntest bei der Kanzlei die Archivabteilung leiten.»
+49. **Mira:** Weil es ihm nicht prestigeträchtig genug war. Er hat gesagt: «Du könntest in der Kanzlei die Archivabteilung leiten.»
 50. **Mira:** Ich habe geantwortet, dass ich keine Archivarin bin, sondern Restauratorin. Und dass ich nicht ohne Bücher leben kann.
 51. **Jonas:** Und er?
 52. **Mira:** Er hat gelacht und gesagt, Bücher kann man sich kaufen.
@@ -87,7 +87,7 @@
 64. **Jonas:** Kennst du es auswendig?
 65. **Mira:** Ein bisschen. Das Gedicht «Was es ist». Hör zu. «Es ist Unsinn, sagt die Vernunft. Es ist, was es ist, sagt die Liebe.»
 66. **Jonas:** Ich kenne es. Das ist ein berühmtes Gedicht.
-67. **Mira:** Dann melden sich die Berechnung, die Angst und die Einsicht, und jedes Mal antwortet die Liebe mit demselben Satz.
+67. **Mira:** Dann melden sich die Berechnung, die Angst und die Einsicht, und wieder antwortet die Liebe mit demselben Satz.
 68. **Jonas:** Es wechselt zwischen allen Stimmen im Kopf. Es lässt jede sprechen.
 69. **Mira:** Und am Ende sagt immer die Liebe das Gleiche.
 70. **Jonas:** «Es ist, was es ist.» Das ist ein ungewöhnlicher Gedanke. Es gibt keine Definition.
@@ -113,12 +113,12 @@
 85. **Mira:** Danke, dass du zugehört hast. Das ist viel wert.
 86. **Jonas:** Ich hätte gerne mehr gesagt. Aber ich weiß noch nicht, was.
 87. **Mira:** Das musst du nicht. Es reicht, dass du hier warst.
-88. **Jonas:** Wir haben abgemacht, langsam zu sein.
+88. **Jonas:** Wir haben abgemacht, es langsam angehen zu lassen.
 89. **Mira:** Ja. Langsam und ehrlich.
 90. **Jonas:** Ich bin dabei. Aber ich möchte dir eine Frage stellen.
 91. **Mira:** Stell sie.
 92. **Jonas:** Was heißt langsam? Wie viele Monate?
-93. **Mira:** Ich weiß es nicht. Vielleicht bis es nicht mehr langsam ist.
+93. **Mira:** Ich weiß es nicht. Vielleicht, bis es nicht mehr langsam ist.
 94. **Jonas:** Das ist keine Zahl.
 95. **Mira:** Nein. Es ist ein Gefühl.
 96. **Jonas:** Ich kann mit einem Gefühl leben.

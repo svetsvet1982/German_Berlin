@@ -71,7 +71,7 @@
 51. **Lale:** Doch, aber sie haben die Fronten gewechselt. Mira verteidigt den Egoisten, und Jonas den Romantiker.
 52. **Jonas:** Und ich bin Lektor, ich kann für jedes Buch plädieren.
 53. **Konrad:** Das nenne ich Berufsethos.
-54. **Helene:** Herr Weber, Sie sollten heute auch Ihr wichtigstes Buch mitbringen. Haben Sie es dabei?
+54. **Helene:** Herr Weber, Sie sollten heute doch Ihr wichtigstes Buch mitbringen. Haben Sie es dabei?
 55. **Jonas:** Äh, nein. Ehrlich gesagt habe ich es nicht gefunden. Beziehungsweise, ich habe zu viele.
 56. **Helene:** Das dachte ich mir. Dann haben Sie bis zum 8. Oktober Zeit.
 57. **Jonas:** Danke. Ich werde mich bemühen.
@@ -81,7 +81,7 @@
 
 ## Szene 4. Zwei Seelen (61~80)
 
-61. **Helene:** Mira, lesen Sie uns doch die Stelle vor, die Sie am meisten liebt.
+61. **Helene:** Mira, lesen Sie uns doch die Stelle vor, die Sie am meisten lieben.
 62. **Mira:** Gern. Es ist die Szene vor dem Stadttor, Faust und sein Gehilfe Wagner gehen spazieren. Faust sagt: «Zwei Seelen wohnen, ach! in meiner Brust, die eine will sich von der andern trennen.»
 63. **Konrad:** «Die eine hält, in derber Liebeslust, sich an die Welt mit klammernden Organen; die andre hebt gewaltsam sich vom Dust zu den Gefilden hoher Ahnen.»
 64. **Mira:** Danke, Herr Hartmann. Sie kennen die Szene besser als ich.

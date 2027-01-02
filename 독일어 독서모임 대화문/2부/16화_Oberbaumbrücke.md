@@ -70,7 +70,7 @@
 46. **Jonas:** Und durfte man?
 47. **Mira:** Nein. Aber ich habe es trotzdem getan, mit einem Stück Kreide.
 48. **Jonas:** Du hast die Mauer bemalt?
-49. **Mira:** Nur ein Quadrat. Es war ein kleines Herz.
+49. **Mira:** Nur ganz klein. Es war ein Herz.
 50. **Jonas:** Ich hätte nie gedacht, dass du so rebellisch bist.
 51. **Mira:** Ich bin es nur manchmal. Meistens, wenn ich Angst habe.
 52. **Jonas:** Hast du jetzt Angst?
@@ -97,7 +97,7 @@
 70. **Jonas:** Ein bisschen. Aber ich bin auch sehr glücklich.
 71. **Mira:** Ich auch. Ich habe schon den ganzen Tag das Gefühl, dass es nicht schöner werden kann.
 72. **Jonas:** Dann wäre das der Moment, in dem man sagen könnte: «Verweile doch! du bist so schön!»
-73. **Mira:** Sag das nicht! Das ist von Faust.
+73. **Mira:** Sag das nicht! Das ist aus dem «Faust».
 74. **Jonas:** Natürlich. Aber warum nicht?
 75. **Mira:** Weil Faust die Wette verliert, wenn er es sagt. Dann holt Mephisto ihn.
 76. **Jonas:** Stimmt. Er wettet, dass er nie zum Augenblick sagen wird: «Verweile doch! du bist so schön!»
@@ -110,13 +110,13 @@
 
 81. **Mira:** Das ist ein guter Kompromiss. Verweile doch.
 82. **Jonas:** Und wenn ich dich küssen würde? Wäre das auch verboten?
-83. **Mira:** Das steht nicht bei Faust.
+83. **Mira:** Davon steht nichts im «Faust».
 84. **Jonas:** Mira, ich küsse dich jetzt.
 85. **Mira:** Ja.
 86. **Jonas:** ...
 87. **Mira:** ...
 88. **Jonas:** Das war schöner als alles, was Goethe geschrieben hat.
-89. **Jonas:** Unmöglich schön.
+89. **Mira:** Übertreib nicht. Goethe war ziemlich gut.
 90. **Mira:** Wollen wir jetzt ein Paar sein?
 91. **Jonas:** Wenn du möchtest. Aber langsam.
 92. **Mira:** Langsam und ehrlich. Und wenn wir uns streiten...

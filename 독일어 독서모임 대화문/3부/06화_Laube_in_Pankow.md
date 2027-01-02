@@ -75,7 +75,7 @@
 55. **Heinrich:** Märkisches Platt. Fontane hat es genau aufgeschrieben.
 56. **Mira:** Es ist ein Gedicht über Großzügigkeit, aber auch über Vererbung.
 57. **Heinrich:** Der Sohn von Ribbeck ist geizig, nicht wahr? Er versperrt den Garten.
-58. **Jonas:** Und der Birnbaum wächst aus dem Grab des Alten trotzdem weiter.
+58. **Jonas:** Und trotzdem wächst aus dem Grab des Alten ein neuer Birnbaum.
 59. **Heinrich:** Genau. Er überlebt den Geiz des Sohnes.
 60. **Jonas:** Eine tröstliche Pointe.
 

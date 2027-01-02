@@ -39,12 +39,12 @@
 22. **Jonas (Brief):** ich schreibe diesen Brief mit der Hand, weil mir zum Sprechen in den letzten Wochen die Worte gefehlt haben.
 23. **Jonas (Brief):** Du hast mir im November einen Brief geschrieben. Ich habe vier Seiten Antwort geschrieben und alle weggeworfen.
 24. **Jonas (Brief):** Dieses Mal behalte ich sie, auch wenn sie unvollkommen ist.
-25. **Jonas (Brief):** Ich möchte dir sagen, dass der Streit mir leidtut. Ich meine nicht den Streit selbst, sondern die Sätze, die ich dir gesagt habe.
+25. **Jonas (Brief):** Ich möchte dir sagen, dass es mir leidtut. Ich meine nicht den Streit selbst, sondern die Sätze, die ich dir gesagt habe.
 26. **Jonas (Brief):** Ich habe dich mit Tim verglichen. Das war unfair, und ich habe es gewusst, als ich es gesagt habe.
 27. **Jonas (Brief):** Ich habe auch gemerkt, dass ich eifersüchtig war, und zwar nicht nur auf Daniel, sondern auf alle, die dich länger kennen als ich.
 28. **Jonas (Brief):** Das ist ein kindischer Gedanke, aber er ist ehrlich.
 29. **Jonas (Brief):** Ich habe in dieser Woche viel gelesen. Frau Brandt hat mir die «Briefe an einen jungen Dichter» von Rilke geliehen.
-30. **Jonas (Brief):** Dort steht ein Satz, den ich mir abgeschrieben habe: «… Geduld zu haben gegen alles Ungelöste in Ihrem Herzen und zu versuchen, die Fragen selbst liebzuhaben.»
+30. **Jonas (Brief):** Dort steht ein Satz, den ich mir abgeschrieben habe: «… Geduld zu haben gegen alles Ungelöste in Ihrem Herzen und zu versuchen, die Fragen selbst liebzuhaben …»
 31. **Jonas (Brief):** Ich weiß nicht, was aus uns wird. Ich habe viele Fragen und keine Antworten.
 32. **Jonas (Brief):** Ich möchte versuchen, die Fragen liebzuhaben. Und ich möchte sie mit dir haben.
 33. **Jonas (Brief):** Rilke schreibt weiter: «Leben Sie jetzt die Fragen.» Ich möchte sie mit dir leben, Mira, nicht gegen dich.
@@ -52,8 +52,8 @@
 35. **Jonas (Brief):** Ich bleibe bei der Blauen Blume. Ich möchte dort ein eigenes Programm aufbauen: Bücher, die vergessen worden sind.
 36. **Jonas (Brief):** Ich wünsche mir, dass du mir dabei hilfst, so wie du Herrn Rosenthal hilfst.
 37. **Jonas (Brief):** Das war es. Es sind nicht viele Sätze, aber sie sind ohne Entwurf.
-38. **Jonas (Brief):** Ich schicke dir gleich eine Nachricht, damit du kommst: morgen um zehn, im Café am Savignyplatz. Dort lege ich dir diesen Brief in die Hand.
-39. **Jonas (Brief):** Ich bin froh, dass du gekommen bist, um ihn zu lesen.
+38. **Jonas (Brief):** Diesen Brief lege ich dir selbst in die Hand: morgen um zehn, im Café am Savignyplatz.
+39. **Jonas (Brief):** Wenn du das liest, bist du gekommen. Dafür danke ich dir.
 40. **Jonas (Brief):** Dein Jonas
 
 ## Szene 3. Im Café (41~60)
@@ -89,7 +89,7 @@
 64. **Jonas:** Darf ich ihn lesen?
 65. **Mira:** Ich lese ihn dir vor. «Jonas, ich habe in der Woche der Stille gemerkt, dass ich dich nicht verlieren möchte. Ich habe auch gemerkt, dass ich sehr viel Angst habe.»
 66. **Jonas:** Mira...
-67. **Mira:** Warte. «Ich möchte lernen, dir zu sagen, wenn mir etwas weh tut. Und ich möchte lernen, dir zuzuhören, ohne mich zu verteidigen.»
+67. **Mira:** Warte. «Ich möchte lernen, dir zu sagen, wenn mir etwas wehtut. Und ich möchte lernen, dir zuzuhören, ohne mich zu verteidigen.»
 68. **Jonas:** Das ist mehr, als ich erwartet habe.
 69. **Mira:** «Du bist kein Mann, der keine Entscheidungen trifft. Du bist ein Mann, der sie sorgfältig trifft. Das habe ich nicht gesehen, weil ich selbst zu schnell war.»
 70. **Jonas:** Das ist ein großes Geschenk.
@@ -110,7 +110,7 @@
 82. **Mira:** Gern. Der Himmel ist ganz blau, und das Eis auf dem Wasser schmilzt.
 83. **Jonas:** Es fühlt sich an, als wäre der Winter endlich vorbei.
 84. **Jonas:** Morgen ist der erste März.
-85. **Mira:** Das habe ich nicht bedacht. Hast du schon etwas vor?
+85. **Mira:** Stimmt. Hast du schon etwas vor?
 86. **Jonas:** Konrad hat angekündigt, dass er morgen Nachmittag eine kleine Führung macht: «Literarisches Berlin». Er hat Lale, Marek und Frau Brandt eingeladen.
 87. **Mira:** Ich weiß. Er hat mir auch geschrieben. Wir sollen uns am Bebelplatz treffen.
 88. **Jonas:** Gehst du hin?
@@ -121,7 +121,7 @@
 93. **Mira:** Und danach?
 94. **Jonas:** Danach habe ich noch nichts geplant. Ich dachte, wir lassen es offen.
 95. **Mira:** Offen wie ein weites Feld?
-96. **Jonas:** Offen wie ein Lesezeichen.
+96. **Jonas:** Offen wie ein Buch mit einem Lesezeichen.
 97. **Mira:** Das ist ein schöner Vergleich.
 98. **Jonas:** Er ist mir gerade eingefallen.
 99. **Mira:** Dann grüße Frau Schröder von mir. Und sag ihr, ich werde ihr einen Brief schreiben.

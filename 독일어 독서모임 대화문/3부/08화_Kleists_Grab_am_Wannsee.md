@@ -86,7 +86,7 @@
 *오후 다섯 시. 하벨 강변의 작은 매점.*
 
 61. **Kioskverkäuferin:** Zwei Kaffee? Sehr gern. Möchten Sie Sahne? Und ein Stück Rhabarberkuchen?
-62. **Mira:** Ja, bitte. Eines zum Teilen. Wir setzen uns an das Wasser.
+62. **Mira:** Ja, bitte. Eines zum Teilen. Wir setzen uns ans Wasser.
 63. **Kioskverkäuferin:** Die Bank am Steg ist frei. Die Aussicht ist wunderbar.
 64. **Jonas:** Danke. Das ist nett von Ihnen.
 65. **Mira:** Schau, die Havel. Wie sie in der Sonne glitzert.
@@ -124,7 +124,7 @@
 94. **Jonas:** Ich werde traurig sein. Aber ich werde es dir nicht verbieten.
 95. **Mira:** Das ist ehrlich.
 96. **Jonas:** Und wenn du nein sagst?
-97. **Mira:** Dann bleibe ich. Aber nicht wegen dir.
+97. **Mira:** Dann bleibe ich. Aber nicht deinetwegen.
 98. **Jonas:** Sondern?
 99. **Mira:** Sondern weil ich es will. Das ist der Unterschied.
 100. **Mira:** Und jetzt komm, wir schauen uns noch das Boot dort an, bevor es verschwindet.

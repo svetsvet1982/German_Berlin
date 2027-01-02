@@ -20,10 +20,10 @@
 6. **Mira:** Wie fängt man an? Mit dem Wetter? Mit dem Buchmesse-Kaffee?
 7. **Mira:** Ich schreibe es jetzt einfach auf, ohne nachzudenken. So wie bei einer Restaurierung: Erst reinigen, dann prüfen, dann kleben.
 8. **Mira:** «Lieber Jonas, du hast mir auf der Rückfahrt versprochen, dass du mir als Erste sagst, was du entscheidest. Aber ich will nicht, dass du das wegen mir tust.»
-9. **Mira:** Das ist gut. Aber es klingt nicht in dem Ton, in dem ich es meine.
+9. **Mira:** Das ist gut. Aber es trifft noch nicht den Ton, den ich meine.
 10. **Mira:** «Ich habe Angst, dass ich zu schnell bin. Dass ich dir etwas sage, was ich selbst noch nicht verstehe.»
 11. **Mira:** Vier Zeilen, und mein Herz klopft wie vor einer Prüfung.
-12. **Mira:** «Ich weiß nur: Seit dem Abend mit dem Stuhl ist etwas anders. Ich warte donnerstags auf den Donnerstag.»
+12. **Mira:** «Ich weiß nur: Seit dem Abend mit dem Stuhl ist etwas anders. Ich warte die ganze Woche auf den Donnerstag.»
 13. **Mira:** Das ist zu viel. Streichen. Nein, lassen. Streichen. Nein.
 14. **Mira:** Ich lasse es. «Du musst nichts antworten. Aber ich wollte, dass du es weißt.»
 15. **Mira:** Mit einer Unterschrift? «Deine Mira» wäre zu intim. «Mira Lindner» zu kühl. Nur «Mira».
@@ -70,7 +70,7 @@
 46. **Mira:** Und wie ist es gelaufen?
 47. **Lale:** Er hat meinem Exposé zugestimmt. Er sagt, es sei «bemerkenswert persönlich».
 48. **Mira:** Das ist ein Kompliment.
-49. **Lale:** Ich glaube, es ist beides. Aber es reicht. Jetzt zu dir: Hat Jonas dir geschrieben?
+49. **Lale:** Bei ihm weiß man das nie. Aber es reicht. Jetzt zu dir: Hat Jonas dir geschrieben?
 50. **Mira:** Wieso Jonas?
 51. **Lale:** Weil du jedes Mal zusammenzuckst, wenn dein Handy leuchtet.
 52. **Mira:** Ich habe ihm einen Brief geschrieben.
@@ -100,7 +100,7 @@
 71. **Konrad:** «Ach gerne möcht ich sie bei irgendwas Verlorenem im Dunkel unterbringen.»
 72. **Mira:** «An einer fremden stillen Stelle, die nicht weiterschwingt, wenn deine Tiefen schwingen.»
 73. **Lale:** Das ist so traurig und schön.
-74. **Marek:** Wahnsinn. Hört ihr, wie genau das ist? Zwei Menschen, die nichts voneinander wollen, aber sich trotzdem berühren.
+74. **Marek:** Wahnsinn. Hört ihr, wie genau das ist? Zwei Menschen, die eigentlich Abstand halten wollen und sich trotzdem berühren.
 75. **Helene:** Weiter, Mira.
 76. **Mira:** «Doch alles, was uns anrührt, dich und mich, nimmt uns zusammen wie ein Bogenstrich, der aus zwei Saiten eine Stimme zieht.»
 77. **Konrad:** Zwei Saiten, ein Bogen. Das ist Physik und Poesie in einem Satz.
@@ -140,5 +140,5 @@
 - **원문:** «Wie soll ich meine Seele halten, daß / sie nicht an deine rührt? Wie soll ich sie / hinheben über dich zu andern Dingen?»
 - **한글 해석:** "내 영혼이 당신의 영혼에 닿지 않도록 어떻게 붙들어야 할까요? 어떻게 당신 위로 들어 올려 다른 것들로 향하게 할 수 있을까요?"
 - **작품 속 맥락:** 릴케가 1907년 《새 시집》에 실은 시로, 두 사람의 영혼이 서로 닿을 수밖에 없다는 사실을 현악기의 두 줄과 활에 비유한다. 마지막 행 "O süßes Lied"는 사랑을 하나의 노래로 받아들이는 순간을 가리킨다. 판본에 따라 철자와 행갈이가 다를 수 있다.
-- **대화 속 맥락:** 미라가 쓴 편지에 답이 없는 사흘 동안, 헬레네가 우연히 같은 시를 고르고 미라에게 낭독을 맡긴다. 시가 미라의 마음을 그대로 대신 말해 주는 사이, 늦게 도착한 요나스는 시를 놓쳤지만 쪽지로 답을 건넨다. 편지와 시, 쪽지가 '말 대신 글로 건네는 사랑'이라는 이 화의 주제를 만든다.
+- **대화 속 맥락:** 미라가 쓴 편지에 답이 없는 사흘 동안, 헬레네가 마치 짠 듯이 사랑의 시를 골라 미라에게 낭독을 맡긴다. 시가 미라의 마음을 그대로 대신 말해 주는 사이, 늦게 도착한 요나스는 시를 놓쳤지만 쪽지로 답을 건넨다. 편지와 시, 쪽지가 '말 대신 글로 건네는 사랑'이라는 이 화의 주제를 만든다.
 - **출전:** R. M. Rilke, «Liebes-Lied» (in: «Neue Gedichte», 1907)

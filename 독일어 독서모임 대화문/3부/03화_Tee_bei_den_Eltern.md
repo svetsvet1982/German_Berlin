@@ -74,7 +74,7 @@
 54. **Jonas:** Ich bin Westberliner, ja. Aber mein Vater stammte aus dem Osten.
 55. **Heinrich:** Ach. Woher?
 56. **Jonas:** Aus Friedrichshain. Er wurde 1961 als Fünfzehnjähriger zu einer Tante in den Westen geschickt.
-57. **Heinrich:** Das war ein schweres Los. Mein Vater hat zu dieser Zeit versucht zu fliehen, und wurde verhaftet.
+57. **Heinrich:** Das war ein schweres Los. Mein Vater hat zu dieser Zeit versucht zu fliehen und wurde verhaftet.
 58. **Mira:** Das habe ich nie gewusst.
 59. **Heinrich:** Ich habe es dir nie erzählt. Es war nichts, worüber man sprach.
 60. **Jonas:** Dann haben unsere Familien mehr gemeinsam, als man denkt.
@@ -86,7 +86,7 @@
 63. **Heinrich:** Sehen Sie die Windmühle dort hinten? Die Gärten der Welt, dort drüben das Wasser, dahinter die neuen Häuser.
 64. **Jonas:** Es sieht aus wie ein ganz anderes Berlin.
 65. **Heinrich:** Es ist ein anderes Berlin. Aber es ist meins.
-66. **Jonas:** Ich verstehe. Für mich ist Zehlendorf mein Berlin.
+66. **Jonas:** Ich verstehe. Mein Berlin ist Zehlendorf.
 67. **Heinrich:** Zwei Städte in einer. Das wussten die Leute im Osten und im Westen, aber sie sprachen nicht darüber.
 68. **Jonas:** Meine Mutter sagt dasselbe.
 69. **Heinrich:** Ich möchte Ihnen etwas sagen, Jonas. Ich frage nicht nach Ihren Absichten. Ich sehe, wie Mira Sie anschaut.
@@ -120,7 +120,7 @@
 94. **Mira:** Ich habe ihn ja nie richtig kennengelernt. Aber vielleicht schaue ich einmal hin.
 95. **Heinrich:** Dresden ist eine schöne Stadt. Auch wenn sie anders aussieht als früher.
 96. **Ben:** Es ist eine Barockstadt, wiederaufgebaut. Alles sieht ein bisschen zu neu aus.
-97. **Heinrich:** Aber die Menschen sind alt geblieben.
+97. **Heinrich:** Aber die Menschen sind die alten geblieben.
 98. **Ingrid:** Genug jetzt. Wir essen. Jonas, noch ein Stück?
 99. **Jonas:** Gern. Aber nur ein kleines.
 100. **Ingrid:** Das hat Mira auch immer gesagt. Der Apfel fällt eben nicht weit.

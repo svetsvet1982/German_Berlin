@@ -15,7 +15,7 @@
 1. **Mira:** Hallo, Jonas! Entschuldigung, ich bin zehn Minuten zu spät.
 2. **Jonas:** Mira, wirklich? Das ist neu. Sie sind sonst immer eine halbe Stunde zu früh.
 3. **Mira:** Heute Morgen ist alles schiefgegangen. Erst war der Bus voll, dann habe ich meine Tasche vergessen.
-4. **Jonas:** Kein Problem. Wir haben ja einen freien Feiertag. Wollen wir am Kanal entlanggehen?
+4. **Jonas:** Kein Problem. Wir haben ja Feiertag. Wollen wir am Kanal entlanggehen?
 5. **Mira:** Gern. Aber sehen Sie den Himmel? Der ist ganz dunkel.
 6. **Jonas:** Der Wetterbericht hat gesagt, dass es trocken bleibt.
 7. **Mira:** Die Wetterberichte lügen öfter als Verlage.
@@ -41,7 +41,7 @@
 24. **Mira:** Sehen Sie da, die beiden Enten. Die haben es gut, die brauchen keinen Schirm.
 25. **Jonas:** Sie sind ja schon nass.
 26. **Mira:** Deshalb brauchen sie keinen.
-27. **Jonas:** Ich muss Ihnen etwas gestehen. Ich habe unsere Verabredung ein bisschen verschönert.
+27. **Jonas:** Ich muss Ihnen etwas gestehen. Ich habe ein bisschen geschummelt, als ich Sie zu meinen Büchern eingeladen habe.
 28. **Mira:** Wie meinen Sie das?
 29. **Jonas:** Ich habe in meinem Regal nur wenige Bücher, die man zeigen kann. Die meisten sind in Kisten.
 30. **Mira:** Ich habe es mir schon gedacht.
@@ -84,8 +84,8 @@
 ## Szene 4. Wer Sorgen hat (61~80)
 
 61. **Jonas:** Schauen Sie, da hängt ein Plakat an der Wand. Mit Bildern und Versen.
-62. **Mira:** Das ist Wilhelm Busch. Max und Moritz, die Fromme Helene.
-63. **Jonas:** Ich habe «Max und Moritz» als Kind gelesen. Aber die «Fromme Helene» kenne ich nicht.
+62. **Mira:** Das ist Wilhelm Busch. Max und Moritz, die fromme Helene.
+63. **Jonas:** Ich habe «Max und Moritz» als Kind gelesen. Aber die «fromme Helene» kenne ich nicht.
 64. **Mira:** Es ist ein längeres Gedicht über eine Frau, die erst brav ist und dann nicht mehr.
 65. **Jonas:** Und was steht da auf dem Plakat? «Es ist ein Brauch von alters her: Wer Sorgen hat, hat auch Likör.»
 66. **Herr Kowalski:** Dat is mein Lieblingsspruch! Dat hab ick selber da aufjehängt.

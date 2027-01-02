@@ -3,7 +3,7 @@
 - **레벨:** B2 (호칭: 친구끼리 «du», 우테에게는 «Sie»에서 «du»로 넘어감)
 - **시기·장소:** 2월 13일 토요일, 포츠다머 플라츠의 영화관 → 카페
 - **등장인물:** Mira, Jonas, Konrad, Ute (콘라트의 아내), Lale (문자)
-- **줄거리:** 영화제 상영작 〈베를린 천사의 시〉를 보러 간 날, 40년 가까이 함께한 콘라트와 우테 부부가 두 사람을 따라나선다. 상영 뒤 카페에서 우테가 케스트너의 〈사무적인 로맨스〉를 읽고, 오래된 부부의 이야기가 '사랑을 잃어버리지 않는 법'에 대한 대화로 이어진다.
+- **줄거리:** 영화제 상영작 〈베를린 천사의 시〉를 보러 간 날, 40년 넘게 함께한 콘라트와 우테 부부가 두 사람을 따라나선다. 상영 뒤 카페에서 우테가 케스트너의 〈사무적인 로맨스〉를 읽고, 오래된 부부의 이야기가 '사랑을 잃어버리지 않는 법'에 대한 대화로 이어진다.
 - **인용:** 케스트너 〈사무적인 로맨스〉(T61)
 
 ---
@@ -23,7 +23,7 @@
 9. **Mira:** Guten Abend, Frau Hartmann. Ich freue mich sehr, Sie endlich kennenzulernen. Konrad hat so viel von Ihnen erzählt.
 10. **Ute:** Nur Gutes, hoffe ich. Und bitte: Ute. Wir sind doch eine Familie, oder?
 11. **Mira:** Sehr gern. Mira.
-12. **Jonas:** Und ich bin Jonas. Ihren Weihnachtsstollen habe ich noch in bester Erinnerung.
+12. **Jonas:** Und ich bin Jonas. Deinen Weihnachtsstollen habe ich noch in bester Erinnerung.
 13. **Ute:** Du bist der Lektor. Der mit dem Heft von Kaléko. Konrad hat mir erzählt, dass du es lange nicht gelesen hast.
 14. **Jonas:** Das stimmt. Und es hat sich gelohnt.
 15. **Konrad:** Ute, wir sollten uns beeilen. Der Film beginnt in zehn Minuten.
@@ -62,7 +62,7 @@
 
 41. **Jonas:** Ich habe ganze zwei Stunden nicht auf die Uhr geschaut. Das ist mir seit Jahren nicht mehr passiert.
 42. **Mira:** Mir auch nicht. Dieser Moment mit der Trapezkünstlerin, der Schwarz-Weiß-Blick...
-43. **Ute:** Und die Stelle am Ende, in der er sagt: «Ich weiß jetzt, was kein Engel weiß.»
+43. **Ute:** Und die Stelle am Ende, in der Damiel sagt: «Ich weiß jetzt, was kein Engel weiß.»
 44. **Konrad:** Das ist der schönste Satz des Films. Er klingt wie ein Geheimnis.
 45. **Mira:** Ich möchte mich irgendwo hinsetzen. Mir ist ganz schwindlig vor Rührung.
 46. **Ute:** Dann gehen wir in das Café dort drüben. Es heißt «Rosa Luxemburg». Sie haben hervorragenden Kuchen.
@@ -88,7 +88,7 @@
 63. **Ute:** Sie waren traurig, versuchten, heiter zu sein, und nichts ging mehr. Am Ende saßen sie im kleinsten Café am Ort, sprachen kein Wort und konnten es einfach nicht fassen.
 64. **Konrad:** Das Gedicht ist ein Kleinod der Neuen Sachlichkeit. Kästner schreibt über Berlin, über die Zwanzigerjahre, aber das gilt heute genauso.
 65. **Mira:** Warum erzählst du uns gerade dieses Gedicht, Ute? Es ist so melancholisch.
-66. **Ute:** Weil man bei einer jungen Liebe oft nur an den Anfang denkt, und nie an die Mitte.
+66. **Ute:** Weil man bei einer jungen Liebe oft nur an den Anfang denkt und nie an die Mitte.
 67. **Jonas:** Und warum kommt die Liebe «abhanden»?
 68. **Ute:** Meistens, weil man aufhört, sich anzuschauen. Man lebt nebeneinander statt miteinander.
 69. **Konrad:** Wir haben es auch fast erlebt. 1996, nach der Fehlgeburt, haben wir ein ganzes Jahr kaum ein Wort gewechselt.

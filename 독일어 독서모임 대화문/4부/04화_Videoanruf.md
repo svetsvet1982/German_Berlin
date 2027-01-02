@@ -94,7 +94,7 @@
 65. **Frau Brandt:** Ich koche gleich. Erzählen Sie.
 66. **Jonas:** Es ist wegen Mira. Wir telefonieren jeden Abend. Aber ich weiß nicht mehr, was ich sagen soll.
 67. **Frau Brandt:** Sie sagen nichts über Ihren Tag?
-68. **Jonas:** Doch. Aber mein Tag besteht aus Manuskripten, Autoren und Staub. Ihr Tag ist viel interessanter.
+68. **Jonas:** Doch. Aber mein Tag besteht aus Manuskripten, Autoren und Staub. Miras Tag ist viel interessanter.
 69. **Frau Brandt:** Das glaube ich nicht. Sie lesen. Das ist auch ein Erlebnis.
 70. **Jonas:** Aber nicht für sie. Sie hat Dresden, neue Kollegen, die Elbe.
 71. **Frau Brandt:** Und Sie haben Ihre Gedanken. Die können auch wichtig sein.

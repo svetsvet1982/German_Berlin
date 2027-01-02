@@ -35,7 +35,7 @@
 
 ## Szene 2. Osterspaziergang (21~40)
 
-21. **Jonas:** Ich habe eine Idee. Ich lese dir etwas vor. Ein Gedicht zum Tag des Frühlingsanfangs.
+21. **Jonas:** Ich habe eine Idee. Ich lese dir etwas vor. Ein Gedicht zum Frühlingsanfang.
 22. **Mira:** Zum Frühlingsanfang? Ist das nicht schon vorbei?
 23. **Jonas:** Heute ist der zwanzigste März. Astronomisch gesehen ist es genau heute.
 24. **Mira:** Ich vergesse manchmal, dass du Daten kennst.

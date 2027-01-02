@@ -91,14 +91,14 @@
 68. **Marek:** Er hat es als Warnung geschrieben. Nicht als Prophezeiung.
 69. **Konrad:** Als Warnung, die verstanden wurde, aber nicht beachtet.
 70. **Lale:** Es ist ein Satz, der in jeder Schule stehen sollte.
-71. **Helene:** In vielen Schulen steht er auch. Er steht in den Köpfen, wenn man ihn lässt.
+71. **Helene:** In vielen Schulen steht er auch. Aber vor allem muss er in den Köpfen bleiben.
 72. **Jonas:** Ich weiß nicht, ob es nötig ist, etwas hinzuzufügen.
 73. **Mira:** Nein. Man kann nur still sein.
 74. **Konrad:** Dann sind wir still. Eine Minute.
 75. **Marek:** Wir stellen uns hier hin, ohne zu reden.
 76. **Lale:** Ich lege eine Rose auf die Glasplatte.
-77. **Helene:** Das ist keine Sitte, aber es ist eine schöne Geste.
-78. **Konrad:** Wir halten die Minute.
+77. **Helene:** Das ist eigentlich nicht üblich, aber es ist eine schöne Geste.
+78. **Konrad:** Dann beginnt die Minute.
 79. **Jonas:** Eine Minute für zwanzigtausend Bücher.
 80. **Mira:** Und eine für alle, die danach kamen.
 
@@ -109,7 +109,7 @@
 83. **Marek:** Soll ich Lale nach Hause begleiten?
 84. **Lale:** Gern, Marek. Wir können unterwegs über die Liste reden. Ich habe noch Fragen zu Kaléko.
 85. **Konrad:** Und ich bringe Helene zum Bus. Sie will sich noch ein Buch aus dem Antiquariat holen.
-86. **Helene:** Ich gehe zu Fuß. Ich brauche den Spaziergang.
+86. **Helene:** Ich gehe noch ein Stück zu Fuß. Ich brauche den Spaziergang.
 87. **Konrad:** Dann gehe ich mit.
 88. **Helene:** Wie Sie wollen, Konrad.
 89. **Mira:** Wir bleiben noch einen Moment, wenn es euch nichts ausmacht.

@@ -39,13 +39,13 @@
 22. **Mira:** Ich wollte nur kurz hineinschauen. Mein Großvater hatte hier früher eine Buchbinderei.
 23. **Frau Lehmann:** Hofmann? Walter Hofmann?
 24. **Mira:** Ja! Sie kennen den Namen?
-25. **Frau Lehmann:** Es steht noch im Mietvertrag. Und im Keller liegt eine Kiste mit der Aufschrift «W. H.».
+25. **Frau Lehmann:** Er steht noch im Mietvertrag. Und im Keller liegt eine Kiste mit der Aufschrift «W. H.».
 26. **Mira:** Eine Kiste?
 27. **Frau Lehmann:** Die Vorbesitzerin vom Café hat sie uns im Keller dagelassen. Ich wollte sie schon wegwerfen, aber mein Mann sagte: «Das ist keine Kiste, das ist ein Archiv.»
 28. **Jonas:** Dürfen wir sie sehen?
 29. **Frau Lehmann:** Natürlich. Kommen Sie mit, der Keller ist gleich hinten.
 30. **Mira:** Es riecht nach Stein und altem Papier.
-31. **Frau Lehmann:** Das ist der Keller. Seit neunzehnhundertzwölf, wie mir der Vermieter erzählt hat.
+31. **Frau Lehmann:** Das ist der Keller. Er ist von neunzehnhundertzwölf, wie mir der Vermieter erzählt hat.
 32. **Mira:** Das ist ja die Kiste. Er hat mit der Hand seine Initialen eingeritzt.
 33. **Frau Lehmann:** Machen Sie sie auf. Der Deckel klemmt.
 34. **Jonas:** Soll ich helfen?
@@ -73,8 +73,8 @@
 53. **Mira:** Genau das. Erwirb es, um es zu besitzen.
 54. **Jonas:** Faust sagt es in der Nacht, nach dem Gespräch mit Wagner, wieder allein im Studierzimmer.
 55. **Mira:** Er sitzt im engen Studierzimmer, umgeben von Erbstücken, die ihm nichts mehr sagen.
-56. **Jonas:** Und er weiß: Was man nicht nützt, wird zur schweren Last.
-57. **Mira:** Geerbt ist nicht, was man bloß bekommt. Es muss durch Arbeit zu etwas Eigenem werden.
+56. **Jonas:** Und er weiß: Was man nicht nützt, ist eine schwere Last.
+57. **Mira:** Was man bloß bekommt, gehört einem noch nicht wirklich. Es muss durch Arbeit zu etwas Eigenem werden.
 58. **Jonas:** Du restaurierst das Heft.
 59. **Mira:** Ich restauriere nicht bloß das Heft. Ich versuche, meinen Großvater zu verstehen.
 60. **Jonas:** Das ist keine Restaurierung, das ist Übersetzung.
@@ -109,7 +109,7 @@
 *12월 18일 밤 열두 시. 미라의 방.*
 
 81. **Jonas:** Du sitzt seit zwei Stunden an dem Heft. Es ist Mitternacht.
-82. **Mira:** Ich weiß. Ich lese es und gleichzeitig fotografiere ich jede Seite. Ich möchte es zuerst digitalisieren, bevor ich es anfasse.
+82. **Mira:** Ich weiß. Ich lese es und gleichzeitig fotografiere ich jede Seite. Ich möchte es digitalisieren, bevor ich daran arbeite.
 83. **Jonas:** Wie ein Archivar.
 84. **Mira:** Wie eine Enkelin. Beides verlangt dieselbe Sorgfalt.
 85. **Jonas:** Soll ich dir Tee machen?
@@ -123,7 +123,7 @@
 93. **Jonas:** Dann hat Faust recht: Man muss sich das Erbe erwerben.
 94. **Mira:** Und manchmal erwirbt das Erbe einen.
 95. **Jonas:** Das ist ein Satz, den ich mir notiere.
-96. **Mira:** Schreib ihn auf eine Postkarte. Aber schick sie mir selbst.
+96. **Mira:** Schreib mir lieber eine Postkarte. Und schick sie selbst ab.
 97. **Jonas:** Was soll darauf stehen?
 98. **Mira:** Nur: «Erwirb es, um es zu besitzen. Dein Jonas.»
 99. **Jonas:** Und was schreibst du mir zurück?

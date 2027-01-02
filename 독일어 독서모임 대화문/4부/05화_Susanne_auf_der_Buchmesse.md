@@ -42,12 +42,12 @@
 23. **Susanne:** Höflich, aber ohne Begründung. Ich habe es bedauert.
 24. **Jonas:** Es war eine persönliche Entscheidung.
 25. **Susanne:** Die Sie vermutlich revidieren, wenn Sie hören, was ich anzubieten habe.
-26. **Jonas:** Das bezweifle ich. Aber hören kann ich es.
+26. **Jonas:** Das bezweifle ich. Aber anhören kann ich es mir.
 27. **Susanne:** Meridian eröffnet im Frühjahr ein Büro in Leipzig. Literatur, Klassiker, Neuübersetzungen. Wir suchen einen Programmleiter.
 28. **Jonas:** Leipzig?
 29. **Susanne:** Leipzig liegt, wenn ich mich nicht irre, eine Stunde von Dresden entfernt.
 30. **Jonas:** Sie haben sich informiert.
-31. **Susanne:** In der Branche wird viel geredet, nicht nur von Ihnen. Ihre Freundin arbeitet in der SLUB, nicht wahr?
+31. **Susanne:** In der Branche wird viel geredet, und nicht nur über Bücher. Ihre Freundin arbeitet in der SLUB, nicht wahr?
 32. **Jonas:** Woher wissen Sie das?
 33. **Susanne:** Der Buchmarkt ist ein Dorf, Jonas. Es genügt ein Gespräch beim Empfang.
 34. **Susanne:** Sie müssen nicht sofort antworten. Aber ich möchte, dass Sie nachdenken. Das Gehalt liegt über dem, was Falk Ihnen je zahlen kann.
@@ -92,9 +92,9 @@
 63. **Mira:** Und das Licht ist hier gelber.
 64. **Jonas:** Es ist Oktober. Man darf sich nicht beschweren.
 65. **Jonas:** Wie war die Fahrt?
-66. **Mira:** Viereinhalb Stunden. Ich habe einen halben Roman gelesen.
-67. **Jonas:** Welchen?
-68. **Mira:** «Wilhelm Tell». Ich habe ihn aus der Bibliothek ausgeliehen. Ich wollte etwas Klassisches über Entscheidungen.
+66. **Mira:** Viereinhalb Stunden. Ich habe ein halbes Drama gelesen.
+67. **Jonas:** Welches?
+68. **Mira:** «Wilhelm Tell». Ich habe es aus der Bibliothek ausgeliehen. Ich wollte etwas Klassisches über Entscheidungen.
 69. **Jonas:** Und? Was sagt er?
 70. **Mira:** Tell sagt im ersten Akt etwas, das ich bemerkenswert finde: «Der Starke ist am mächtigsten allein.»
 71. **Jonas:** Das sagt er zu Stauffacher, als der ihn für den Aufstand gewinnen will.
@@ -118,7 +118,7 @@
 86. **Jonas:** Sondern?
 87. **Mira:** Dass man nichts allein verheimlicht.
 88. **Jonas:** Das ist ein guter Satz.
-89. **Mira:** Ich habe ihn von Helene. Oder von Frau Schneider, ich verwechsle sie inzwischen.
+89. **Mira:** Ich habe ihn von Frau Brandt. Oder von deiner Frau Schneider, ich verwechsle die beiden inzwischen.
 90. **Mira:** Bis Weihnachten haben wir Zeit. Dann machen wir eine Liste. Pro und Contra. Aber keine Liste mit Argumenten, eine mit Fragen.
 91. **Jonas:** Fragen?
 92. **Mira:** Was möchtest du lernen? Wo möchtest du gebraucht werden? Wann bist du zufrieden, und wann nur beschäftigt?

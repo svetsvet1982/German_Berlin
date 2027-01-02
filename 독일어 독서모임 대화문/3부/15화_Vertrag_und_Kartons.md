@@ -2,7 +2,7 @@
 
 - **레벨:** B1 (호칭: «du»; 어머니들께 «Sie»)
 - **시기·장소:** 6월 16일 ~ 20일, 미라의 집 → 요나스의 어머니 레나테와 미라의 어머니 잉그리트가 처음 만나는 토요일 → 일요일 산책
-- **등장인물:** Mira, Jonas, Ingrid (미라의 어머니), Renate (요나스의 어머니)
+- **등장인물:** Mira, Jonas, Ingrid (미라의 어머니), Renate (요나스의 어머니), Heinrich (미라의 아버지)
 - **줄거리:** 드레스덴에서 계약서가 오고, 미라는 상자에 책을 담는다. 토요일에는 두 어머니가 처음 만나 케이크 대결을 벌인다. 미라는 그림 형제의 '어부와 그의 아내'를 이야기하며 자신이 너무 많은 것을 바라는 것은 아닌지 묻고, 어머니들은 각자의 방식으로 답한다.
 - **인용:** 그림 형제 〈어부와 그의 아내〉(T71, T72)
 
@@ -29,7 +29,7 @@
 15. **Jonas:** Das bin ich.
 16. **Mira:** Stimmt. Diese drei Tage reserviere ich für dich.
 17. **Jonas:** Wann unterschreibst du?
-18. **Mira:** Jetzt. Hier, mit meinem schönsten Füller. Und noch ein Datum: sechzehnter Juni.
+18. **Mira:** Jetzt. Hier, mit meinem schönsten Füller. Und das Datum: sechzehnter Juni.
 19. **Jonas:** Gut. Ich bringe ihn morgen zur Post.
 20. **Mira:** Nein. Ich bringe ihn selbst.
 
@@ -77,7 +77,7 @@
 53. **Heinrich:** Ich schlage vor, wir probieren erst einmal. Ich bin der Schiedsrichter.
 54. **Ingrid:** Heinrich! Sei gerecht.
 55. **Heinrich:** Ich bin immer gerecht. Ich bin Chemiker.
-56. **Renate:** Dann bin ich beruhigt. Chemiker haben einen guten Geschmack für Proportionen.
+56. **Renate:** Dann bin ich beruhigt. Chemiker haben ein gutes Gespür für Proportionen.
 57. **Heinrich:** Das ist ein Kompliment, danke. Hier, mein Urteil: Beide Kuchen sind ausgezeichnet.
 58. **Ingrid:** Das ist keine Entscheidung.
 59. **Heinrich:** Es ist eine diplomatische.
@@ -122,7 +122,7 @@
 90. **Mira:** Und für die Lesestube?
 91. **Jonas:** Auch der. Ich habe jetzt drei Schlüssel. Ich bin ein reicher Mann.
 92. **Mira:** Ein Mann mit Schlüsseln.
-93. **Jonas:** Ein Mann, der nirgends hineinkommt, wenn die Frau fort ist.
+93. **Jonas:** Ein Mann, dem trotzdem etwas fehlt, wenn die Frau fort ist.
 94. **Mira:** Du wirst mich vermissen.
 95. **Jonas:** Jeden Tag. Aber auch das steht im Vertrag.
 96. **Mira:** Punkt eins: Zehn Minuten am Tag.

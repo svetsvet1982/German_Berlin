@@ -14,7 +14,7 @@
 
 1. **Helene:** Meine Damen und Herren, heute widmen wir uns dem Mann im Hintergrund. Dem Mann mit dem Pudel.
 2. **Marek:** Mephisto! Endlich bekommt er seinen großen Auftritt.
-3. **Konrad:** Er hatte schon einige. Ich habe gezählt: dreiunddreißig Mal in diesem Stück.
+3. **Konrad:** Er hatte schon viele. Ich habe nachgezählt: Er ist in mehr als der Hälfte der Szenen dabei.
 4. **Marek:** Ich verteidige ihn vorbehaltlos. Er ist der Einzige in dem ganzen Stück, der ehrlich ist.
 5. **Lale:** Ehrlich? Er ist ein Teufel, Marek.
 6. **Marek:** Eben. Er sagt, was er ist. Alle anderen Figuren tun, als wären sie gut, und verhalten sich schäbig.
@@ -44,7 +44,7 @@
 27. **Marek:** Weil Zerstörung ohne Aufgabe sinnlos ist. Er braucht einen Gegenspieler, an dem er sich messen kann.
 28. **Mira:** Oder er braucht jemanden, den er verführen kann.
 29. **Marek:** Verführen ist ein großes Wort. Er bietet an, und Faust nimmt.
-30. **Jonas:** Mir gefällt das Paradox der ersten Antwort. Das Böse will, und das Gute schafft.
+30. **Jonas:** Mir gefällt das Paradox der ersten Antwort. Eine Kraft, die das Böse will und das Gute schafft.
 31. **Lale:** Und Mephisto erklärt es nicht, er gibt nur ein Rätsel. Das ist sehr geschickt.
 32. **Helene:** Es ist die berühmteste Antwort der deutschen Literatur. Warum, glauben Sie?
 33. **Jonas:** Weil sie sagt, dass auch die Verneinung etwas hervorbringt. Dass Kritik, Zerstörung, Zweifel nicht nur negativ sind.
@@ -53,7 +53,7 @@
 36. **Marek:** Dann ist Jonas Mephisto.
 37. **Jonas:** Ich fühle mich geschmeichelt und beleidigt zugleich.
 38. **Mira:** Das ist die richtige Reaktion.
-39. **Helene:** Dann sind wir uns einig, dass Mephisto kein einfacher Böser ist.
+39. **Helene:** Dann sind wir uns einig, dass Mephisto kein einfacher Bösewicht ist.
 40. **Marek:** Er ist ein Vermittler zwischen dem, was ist, und dem, was sein könnte.
 
 ## Szene 3. Die Kraft der Verneinung (41~60)
@@ -97,7 +97,7 @@
 74. **Konrad:** Und wie ist es zu Ende gegangen?
 75. **Mira:** Ich habe ihm vor einem Jahr gesagt: «Ich will, dass du etwas tust, nicht, dass du etwas sagst.» Er hat gelacht und ist gegangen.
 76. **Lale:** Das klingt nach einer klaren Antwort.
-77. **Mira:** Es war die klarste Antwort meines Lebens. Und die einzige, die ich ihm je gegeben habe.
+77. **Mira:** Es war die klarste Antwort, die ich je bekommen habe. Und die einzige, die er mir je gegeben hat.
 78. **Marek:** Entschuldige, ich wollte Mephisto nicht mit einem Anwalt vergleichen.
 79. **Mira:** Schon in Ordnung. Er war nur ein Anwalt. Mephisto ist wenigstens ehrlich über seine Absichten.
 80. **Helene:** Das ist ein sehr kluger Schlusssatz für heute.

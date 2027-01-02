@@ -48,7 +48,7 @@
 29. **Konrad:** Fragen Sie sie nicht, was sie denkt. Fragen Sie sie, was sie fühlt. Das ist leichter zu beantworten.
 30. **Jonas:** Das ist ein guter Tipp.
 31. **Konrad:** Und lassen Sie die Rede zu Hause. Sagen Sie nur, was Sie sagen möchten, wenn die Tür zu ist.
-32. **Jonas:** Ute hat Ihnen auch so geraten?
+32. **Jonas:** Hat Ute Ihnen das auch geraten?
 33. **Konrad:** Ute hat gar nichts geraten. Sie hat Ja gesagt, bevor ich fragte.
 34. **Konrad:** Ich stand mit einem Blumenstrauß in der Küche. Sie sagte: «Ja, aber erst nach dem Kaffee.»
 35. **Jonas:** Und danach?
@@ -67,7 +67,7 @@
 43. **Frau Schneider:** Zu ihrem Geburtstag. Achtzig wird sie. Und Sie? Fahren Sie wieder zu der Freundin?
 44. **Jonas:** Ja. Seit zehn Monaten fast jeden Freitag.
 45. **Frau Schneider:** Und? Wie läuft es mit den Postkarten?
-46. **Jonas:** Es sind inzwischen sechsunddreißig. Meine Handschrift ist inzwischen leserlich.
+46. **Jonas:** Es sind inzwischen sechsunddreißig. Meine Handschrift ist jetzt leserlich.
 47. **Frau Schneider:** Gratulation. Und haben Sie ihr gesagt, was Sie sehen?
 48. **Jonas:** Nur das. Nie, wie sehr ich sie vermisse. Es hat funktioniert.
 49. **Frau Schneider:** Dann sind Sie ein guter Schüler. Aber heute haben Sie etwas dabei, nicht wahr?

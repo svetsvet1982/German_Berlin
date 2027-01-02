@@ -22,7 +22,7 @@
 8. **Mira:** Es tut mir leid. Nicht nur die Sache mit dem Angebot. Sondern auch der Ton am Telefon. «Zwei Frauen» war unter der Gürtellinie.
 9. **Jonas:** Ich habe auch Dinge gesagt, die ich nicht hätte sagen sollen.
 10. **Mira:** Welche?
-11. **Jonas:** Dass du mir eine Entscheidung abverlangst, die nicht fair ist. Das war übertrieben.
+11. **Jonas:** Die Frage, ob ich nur noch die Wahl zwischen zwei Städten habe. Das war übertrieben.
 12. **Mira:** Nein, es war ehrlich. Ich habe tagelang allein gegrübelt, ohne dich zu fragen.
 13. **Jonas:** Und ich habe dir erzählt, was ich will, mit der Fassade eines Plans.
 14. **Mira:** Wir sind beide Menschen, die Regeln lieben und das Wichtigste dabei vergessen.
@@ -65,8 +65,8 @@
 43. **Mira:** Wir haben also zwei Bedingungen, die sich ausschließen.
 44. **Jonas:** Es sei denn, wir ändern eine.
 45. **Mira:** Welche?
-46. **Jonas:** Meine. Ich frage Falk, ob die Geschäftsführung nicht auch aus zwei Orten geführt werden kann.
-47. **Mira:** Aus zwei Orten? Er will einen Chef, der im Büro sitzt.
+46. **Jonas:** Meine. Ich frage Falk, ob die Geschäftsführung nicht auch von zwei Orten aus geführt werden kann.
+47. **Mira:** Von zwei Orten aus? Er will einen Chef, der im Büro sitzt.
 48. **Jonas:** Er will einen Verlag, der funktioniert. Wir haben Telefon, Video, E-Mail und eine Bahn, die zwei Stunden braucht.
 49. **Mira:** Und meine Bedingung?
 50. **Jonas:** Du fragst Gruber, ob die Verlängerung auf ein Jahr verkürzt werden kann. Oder ob ein Teil der Arbeit in Berlin gemacht wird, zum Beispiel mit der Werkstatt der Staatsbibliothek.

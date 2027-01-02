@@ -2,7 +2,7 @@
 
 - **레벨:** B1 (호칭: «du»; 직원과 «Sie»)
 - **시기·장소:** 5월 28일 금요일, 베를린 중앙역 → EC 열차 → 드레스덴 중앙역 → 구시가 → SLUB → 노이슈타트
-- **등장인물:** Mira, Jonas, Dr. Gruber, Kellner (웨이터, 작센 사투리)
+- **등장인물:** Mira, Jonas, Dr. Gruber, Kellner (웨이터, 작센 사투리), Lukas (SLUB 복원사), Besitzerin (카페 주인)
 - **줄거리:** 두 사람은 EC를 타고 드레스덴을 답사한다. 엘베 강, 프라우엔 교회, SLUB 복원실, 외할아버지가 일하던 노이슈타트의 거리를 걷는다. 저녁 브륄의 테라스에서 요나스가 아이헨도르프의 〈즐거운 방랑자〉를 읽는다.
 - **인용:** 아이헨도르프 〈즐거운 방랑자〉(T89) · 속담 〈여행은 사람을 키운다〉(T92)
 
@@ -38,12 +38,12 @@
 *오전 열한 시. 드레스덴 구시가.*
 
 21. **Mira:** Dresden Hauptbahnhof. Die Halle ist wunderschön, mit dem weißen Dach.
-22. **Jonas:** Es sieht aus wie ein großes Zelt aus Glas.
+22. **Jonas:** Es sieht aus wie ein großes weißes Zelt.
 23. **Mira:** Ich war als Kind oft hier, bei meiner Großmutter. Ich erinnere mich an einen riesigen Bahnsteig und an Zuckerwatte.
 24. **Jonas:** Dann gibt es in diesem Bahnhof eine Zuckerwatte-Tradition?
 25. **Mira:** Vermutlich. Komm, wir gehen zur Altstadt. Es sind etwa zwanzig Minuten zu Fuß.
 26. **Jonas:** Wir nehmen die Prager Straße. Hier, ein großes Einkaufszentrum.
-27. **Mira:** Es sieht ganz anders aus als im Fernsehen. Moderner.
+27. **Mira:** Es sieht ganz anders aus als in meiner Erinnerung. Moderner.
 28. **Jonas:** Und da hinten sieht man schon die Kuppel der Frauenkirche.
 29. **Mira:** Wunderschön. Sie ist so groß, dass man denkt, sie schwebt.
 30. **Jonas:** Sie wurde im Krieg zerstört und nach der Wende wieder aufgebaut.
@@ -66,7 +66,7 @@
 42. **Mira:** Guten Tag, Frau Dr. Gruber. Es ist so schön hier. Die Bibliothek ist ein riesiger Bau.
 43. **Dr. Gruber:** Sie wurde 2002 eröffnet. Sie liegt am Zelleschen Weg, ein bisschen außerhalb, direkt am Campus.
 44. **Jonas:** Und diese Bücherwand im Foyer ist unglaublich.
-45. **Dr. Gruber:** Das ist das Buchmuseum. Dort sehen Sie unsere wertvollsten Handschriften. Und die Mayahandschrift, den Codex Dresdensis.
+45. **Dr. Gruber:** Und dahinter liegt das Buchmuseum. Dort sehen Sie unsere wertvollsten Handschriften. Und die Mayahandschrift, den Codex Dresdensis.
 46. **Mira:** Den Codex Dresdensis? Ich habe ihn nur in Büchern gesehen.
 47. **Dr. Gruber:** Das Original liegt in der Schatzkammer. Das Licht dort ist wegen der Farben sehr schwach.
 48. **Mira:** Es ist fast achthundert Jahre alt, nicht wahr?
@@ -81,7 +81,7 @@
 57. **Dr. Gruber:** Jung, neugierig und manchmal chaotisch. Aber sehr freundlich. Lukas, kommen Sie, ich möchte Ihnen jemanden vorstellen!
 58. **Lukas:** Guten Tag. Ich bin Lukas. Sie sind die Restauratorin aus Berlin?
 59. **Mira:** Ja. Mira Lindner. Schön, Sie kennenzulernen.
-60. **Lukas:** Wir haben Ihre Arbeit gesehen. Das Papier der Handschrift aus Prag war grandios.
+60. **Lukas:** Wir haben Ihre Arbeit gesehen. Ihre Arbeit an der Prager Handschrift war grandios.
 
 ## Szene 4. Buchbinderei Hofmann (61~80)
 
@@ -89,7 +89,7 @@
 
 61. **Mira:** Jonas, ich möchte in die Neustadt. Dort hatte mein Großvater seinen Laden.
 62. **Jonas:** Gern. Wo genau?
-63. **Mira:** In der Königsbrücker Straße. Meine Mutter sagt, das Haus war Nummer vierundachtzig.
+63. **Mira:** In der Königsbrücker Straße. Meine Mutter sagt, es war die Hausnummer vierundachtzig.
 64. **Jonas:** Dann fahren wir mit der Straßenbahn. Die Linie sieben soll dort hinfahren.
 65. **Mira:** Du hast schon wieder nachgesehen.
 66. **Jonas:** Ich bin Lektor, ich bereite mich vor.
@@ -117,7 +117,7 @@
 83. **Jonas:** Du hast sein Falzbein gefunden.
 84. **Mira:** Es lag im Keller, in einer Kiste mit Garn. Die Besitzerin wollte es mir sofort schenken.
 85. **Jonas:** Und du hast es an die Brust gedrückt, als wäre es ein Kind.
-86. **Mira:** Es ist mein Großvater. In Holz und Knochen.
+86. **Mira:** Es ist ein Stück von meinem Großvater. Aus Knochen.
 87. **Jonas:** Ich habe etwas für dich, auf dem Handy. Ein Gedicht.
 88. **Mira:** Lies vor. Aber ganz leise.
 89. **Jonas:** Von Joseph von Eichendorff. «Der frohe Wandersmann». «Wem Gott will rechte Gunst erweisen, den schickt er in die weite Welt; dem will er seine Wunder weisen in Berg und Wald und Strom und Feld.»

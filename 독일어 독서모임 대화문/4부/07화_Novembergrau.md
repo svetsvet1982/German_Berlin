@@ -28,7 +28,7 @@
 14. **Lukas:** Meine Mutter war auch streng. Sie kam aus Meißen.
 15. **Mira:** Wie ist die Arbeit heute? Ich habe den vierten Band vorbereitet.
 16. **Lukas:** Der ist fertig, ich habe ihn gesehen. Gute Arbeit.
-17. **Mira:** Ich habe am Freitag bis halb zehn daran gesessen.
+17. **Mira:** Ich habe am Donnerstag bis halb zehn daran gesessen.
 18. **Lukas:** Das ist zu spät. Dr. Gruber wird das nicht gutheißen.
 19. **Mira:** Es war das Einzige, was mich wach gehalten hat.
 20. **Lukas:** Dann ist es kein Fleiß. Es ist Flucht.

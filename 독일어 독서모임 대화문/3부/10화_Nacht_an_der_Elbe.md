@@ -110,7 +110,7 @@
 82. **Jonas:** Ich habe vorsorglich zwei Zimmer gebucht. Eins für dich, eins für mich.
 83. **Mira:** Du hast zwei Zimmer gebucht?
 84. **Jonas:** Ich dachte, dass es für dich angenehmer ist. Wir haben noch nie im selben Hotel übernachtet.
-85. **Mira:** Wir haben auch noch nie im selben Zimmer übernachtet.
+85. **Mira:** Wir haben auch noch nie zu zweit in einem Zimmer übernachtet.
 86. **Jonas:** Das stimmt. Ich wollte keine Entscheidung für uns treffen.
 87. **Mira:** Das war sehr rücksichtsvoll. Und ein bisschen schade.
 88. **Jonas:** Schade?

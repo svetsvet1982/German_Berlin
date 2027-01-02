@@ -38,7 +38,7 @@
 21. **Mira:** Heine. Natürlich. Du flüchtest dich wieder in ein Gedicht.
 22. **Jonas:** Es ist keine Flucht. Es ist die einzige Sprache, in der ich es sagen kann. «Ich weiß nicht, was soll es bedeuten, dass ich so traurig bin.»
 23. **Mira:** Das ist die erste Zeile der «Loreley». Jeder kennt sie.
-24. **Jonas:** «Ein Märchen aus uralten Zeiten, das kommt mir nicht aus dem Sinn.»
+24. **Jonas:** «Ein Märchen aus alten Zeiten, das kommt mir nicht aus dem Sinn.»
 25. **Mira:** Du fühlst dich wie ein Mensch, der von einer Sage verfolgt wird.
 26. **Jonas:** Genau. Ich bin traurig, und ich weiß nicht, warum. Es ist, als wäre ich schon in der Zukunft und würde dich vermissen.
 27. **Mira:** Aber ich bin hier, Jonas.
@@ -74,7 +74,7 @@
 54. **Jonas:** Das ist Rücksicht.
 55. **Mira:** Es ist Bequemlichkeit. Wenn ich gehe, trägst du keine Verantwortung. Wenn du mich zurückhieltest, wärest du schuld.
 56. **Jonas:** Das ist ungerecht.
-57. **Mira:** Ist es das? Du hast es doch selbst gesagt: «Ich möchte nicht, dass du dich meinetwegen kleiner machst.»
+57. **Mira:** Ist es das? Du hast es doch selbst gesagt: «Ich will nicht, dass du dich meinetwegen kleiner machst.»
 58. **Jonas:** Ja, und das war ernst gemeint.
 59. **Mira:** Es war schön gesagt. Aber es war auch ein Ausweg.
 60. **Mira:** Ein Ausweg, nie eine schwierige Entscheidung treffen zu müssen.
@@ -133,7 +133,7 @@
 
 ### 하이네, 〈로렐라이〉(«Die Loreley») — T22 (요나스)
 
-- **원문:** «Ich weiß nicht, was soll es bedeuten, / Dass ich so traurig bin; / Ein Märchen aus uralten Zeiten, / Das kommt mir nicht aus dem Sinn.»
+- **원문:** «Ich weiß nicht, was soll es bedeuten, / Dass ich so traurig bin; / Ein Märchen aus alten Zeiten, / Das kommt mir nicht aus dem Sinn.»
 - **한글 해석:** "나는 이것이 무슨 뜻인지 모르겠다, 내가 이렇게 슬픈 까닭을. 먼 옛날의 동화 하나가 머릿속에서 떠나지 않는다."
 - **작품 속 맥락:** 하인리히 하이네의 시 〈로렐라이〉(1824)의 첫 연이다. 라인 강 바위에서 금빛 머리를 빗는 아름다운 여인의 노래에 홀려 뱃사공이 배를 암초에 부딪히고 만다는 전설을 이야기한다. 프리드리히 질허가 곡을 붙여 독일에서 가장 사랑받는 노래가 되었다. 판본에 따라 구두점이 다를 수 있다.
 - **대화 속 맥락:** 요나스는 이 구절로 '이유 없이 슬픈' 마음을 대신 말하고, 미라는 그가 시 뒤로 숨는 것을 지적한다. 다툼은 "이미 정해 놓았다"와 "책임지기 싫어서 보낸다"는 서로의 약점을 겨누다가, 처음으로 요나스가 "네가 남아 있기를 바란다"고 말하게 만든다. 전설 속 뱃사공처럼 두 사람은 말의 암초에 부딪히고 헤어진다.

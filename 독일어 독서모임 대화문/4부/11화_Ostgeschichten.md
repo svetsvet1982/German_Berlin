@@ -43,7 +43,7 @@
 24. **Heinrich:** Hier ist sie. Zeig her.
 25. **Mira:** Seite eins. «Arbeitsbuch Walter Hofmann, angefangen am ersten April neunzehnhundertzweiundfünfzig.»
 26. **Heinrich:** Das ist seine Schrift. Diese kleine, steile Handschrift. Ich habe sie auf jedem Geburtstagsumschlag gesehen.
-27. **Ingrid:** Er hat mir damit jedes Jahr eine Zehn-Mark-Note geschickt, in einem Kuvert mit Stempel.
+27. **Ingrid:** Er hat mir damit jedes Jahr einen Zehn-Mark-Schein geschickt, in einem Kuvert mit Stempel.
 28. **Mira:** Und hier ist ein Eintrag von neunzehnhundertneunundachtzig. «Bücher aus dem Nachlass Franke. Keine Bezahlung.»
 29. **Heinrich:** Franke. Das war ein Pfarrer.
 30. **Mira:** Welcher Pfarrer?
@@ -72,7 +72,7 @@
 48. **Ingrid:** Er hat nächtelang nicht geschlafen. Ich saß in der Küche und hörte ihn auf und ab gehen.
 49. **Heinrich:** Beim dritten Mal sagte ich: Ich kann nicht. Nicht aus Mut, sondern aus Feigheit. Ich hatte Angst, dass ich mich selbst nicht mehr im Spiegel anschauen kann.
 50. **Mira:** Das ist doch Mut, Papa.
-51. **Heinrich:** Vielleicht. Aber danach durfte ich keine Abiturklassen mehr unterrichten. Das war ihre Antwort.
+51. **Heinrich:** Vielleicht. Aber danach durfte ich keine Abiturklasse mehr leiten. Das war ihre Antwort.
 52. **Ingrid:** Und mein Bruder Dieter hat im selben Jahr einen Ausreiseantrag gestellt.
 53. **Mira:** Onkel Dieter, der in Hamburg wohnt?
 54. **Ingrid:** Ja. Er war Zahnarzt. Er wurde überprüft, dann verhört, dann entlassen. Zwei Jahre später durfte er ausreisen.
@@ -98,7 +98,7 @@
 69. **Ingrid:** Mira hat uns von deiner Familie erzählt. Dein Vater kam aus Friedrichshain, nicht wahr?
 70. **Jonas:** Ja. Er wurde sechsundvierzig geboren. Er war fünfzehn, als die Mauer gebaut wurde.
 71. **Heinrich:** Und dann?
-72. **Jonas:** Seine Mutter schickte ihn in der Nacht vor dem dreizehnten August zu einer Tante nach Zehlendorf. Er wollte nur zwei Wochen bleiben.
+72. **Jonas:** Seine Mutter schickte ihn in der Nacht vor dem dreizehnten August zu einer Tante nach Zehlendorf. Er sollte nur zwei Wochen bleiben.
 73. **Ingrid:** Er konnte nie zurück?
 74. **Jonas:** Seine Mutter hat er nie wiedergesehen. Erst nach dem Mauerfall stand er wieder vor ihrer Tür. Da war sie schon tot.
 75. **Mira:** Das habe ich nie in dieser Ausführlichkeit gehört.

@@ -37,7 +37,7 @@
 
 21. **Herr Rosenthal:** Wissen Sie, was das Schönste ist? Dass das Buch wieder nach etwas riecht.
 22. **Mira:** Es riecht nach Leder und Leim. Und nach dem Papier, das ich entsäuert habe.
-23. **Herr Rosenthal:** Nach Leben. So roch der Laden meines Vaters. Ich habe es vergessen und nie bemerkt, dass ich es vermisse.
+23. **Herr Rosenthal:** Nach Leben. So roch der Laden meines Vaters. Ich hatte das vergessen und gar nicht gemerkt, wie sehr es mir fehlt.
 24. **Konrad:** Darf ich es einmal ansehen?
 25. **Herr Rosenthal:** Selbstverständlich. Aber mit sauberen Händen.
 26. **Konrad:** Ich habe sie vorsorglich sechsmal gewaschen.
@@ -66,7 +66,7 @@
 44. **Mira:** Wie bei Claudius.
 45. **Jonas:** Wie bei Claudius. Ich möchte mich entschuldigen.
 46. **Mira:** Wofür?
-47. **Jonas:** Dafür, dass ich dich in Dresden zu etwas gedrängt habe, das du nicht entscheiden konntest. Und dafür, dass ich mich in einen höflichen Schatten verwandelt habe.
+47. **Jonas:** Dafür, dass ich dich in Dresden zu einer Antwort gedrängt habe, die du noch nicht geben konntest. Und dafür, dass ich mich in einen höflichen Schatten verwandelt habe.
 48. **Mira:** Du bist kein Schatten. Du bist ein Mensch, der Angst hat.
 49. **Jonas:** Und du?
 50. **Mira:** Ich bin eine Frau, die sich hinter Plänen versteckt. Es tut mir leid, was ich gesagt habe. Dass du bequem bist.
@@ -76,7 +76,7 @@
 54. **Mira:** Wir haben es gemeint und nicht so sagen wollen.
 55. **Mira:** Ich habe übrigens mit Frau Brandt gesprochen.
 56. **Jonas:** Wir haben sie beide besucht.
-57. **Mira:** Ich weiß. Sie hat gesagt, wir sollten am Donnerstag kommen.
+57. **Mira:** Ich weiß. Sie hat gesagt, wir sollten heute kommen.
 58. **Jonas:** Ich bin gekommen.
 59. **Mira:** Ich auch. Das ist schon ein Anfang.
 60. **Jonas:** Und am Sonntag? Spazieren wir wieder?
@@ -110,12 +110,12 @@
 82. **Konrad:** Das ist eine lange Zeit ohne Gedichte.
 83. **Helene:** Es ist eine kurze Zeit, wenn man sie mit Büchern füllt. Jeder von Ihnen bekommt eine Leseliste für den Sommer.
 84. **Lale:** Eine Leseliste! Ich freue mich schon.
-85. **Marek:** Hat sie Pflichtlektüre?
+85. **Marek:** Gibt es auch Pflichtlektüre?
 86. **Helene:** Einen Roman, ein Gedicht, ein Theaterstück. Und eine Postkarte, auf der jeder schreibt, was er gelesen hat.
 87. **Jonas:** Und wohin schicken wir sie?
 88. **Helene:** An mich. Auch wenn Sie in einem Land am Meer sitzen.
-89. **Mira:** Oder eine Stadt an der Elbe.
-90. **Helene:** Oder das, ja. Alle Wege führen zur Lesestube.
+89. **Mira:** Oder in einer Stadt an der Elbe.
+90. **Helene:** Oder dort, ja. Alle Wege führen zur Lesestube.
 91. **Lale:** Auch wenn man nicht dabei sein kann.
 92. **Helene:** Gerade dann. Nichts bindet so sehr wie ein Ort, den man verlassen hat.
 93. **Helene:** Es ist ein Satz, den ich vor langer Zeit auf eine Postkarte geschrieben habe. Er ist von mir.

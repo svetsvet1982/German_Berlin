@@ -27,7 +27,7 @@
 13. **Jonas:** Das klingt nach einem Gedicht.
 14. **Mira:** Bitte nicht, wir haben schon Nietzsche und Bachmann hinter uns.
 15. **Jonas:** Dann Glühwein?
-16. **Mira:** Natürlich. Aber den mit Kirsche, nicht den roten.
+16. **Mira:** Natürlich. Aber den mit Kirsche, nicht den klassischen.
 17. **Jonas:** Wir haben hier den besten Kaffee, die beste Eierschecke und jetzt auch noch Pyramiden.
 18. **Mira:** Dresden hat vieles. Nur selten Platz, um alles zu zeigen.
 19. **Jonas:** Dann bleiben wir einfach stehen.
@@ -49,7 +49,7 @@
 32. **Jonas:** Ein halbes. Es ist für meine Mutter und für Frau Brandt.
 33. **Verkäuferin:** Frau Brandt? Is des die Oma?
 34. **Jonas:** Nein. Die Antiquarin aus unserem Lesekreis.
-35. **Verkäuferin:** Na, dann nehm een Fünfhundert-Gramm-Stück. Un dazu een Pflaumentoffel!
+35. **Verkäuferin:** Na, dann nehmt een Fünfhundert-Gramm-Stück. Un dazu een Pflaumentoffel!
 36. **Mira:** Ein Pflaumentoffel? Das ist doch ein Männchen aus Backpflaumen.
 37. **Verkäuferin:** Jawoll. Der bringt Glück. Bloß nich essen, den gibt's nur zum Anschaun.
 38. **Jonas:** Dann nehmen wir einen mit nach Berlin.
@@ -66,7 +66,7 @@
 44. **Mira:** Das Erich Kästner Museum. In der Neustadt, in der Villa Augustin.
 45. **Jonas:** Kästner! «Emil und die Detektive».
 46. **Mira:** Er wurde in Dresden geboren, ganz in der Nähe. Seine Mutter Ida hat ihn ein Leben lang geliebt.
-47. **Jonas:** Und er sie. Er hat sogar jeden Tag Briefe geschrieben.
+47. **Jonas:** Und er sie. Er hat ihr sogar jeden Tag geschrieben.
 48. **Mira:** Fast täglich. Das gefällt mir an ihm.
 49. **Jonas:** Dann sind wir ihm mit unseren Postkarten näher, als wir dachten.
 50. **Mira:** Das wollte ich auch sagen.
@@ -122,7 +122,7 @@
 92. **Mira:** Wenn du magst.
 93. **Jonas:** Erstens: Was möchte ich lernen? Ich möchte lernen, auch ohne dich zu arbeiten, ohne mich leer zu fühlen.
 94. **Mira:** Das habe ich gemerkt. Du bist ruhiger geworden.
-95. **Jonas:** Zweitens: Wo bin ich gebraucht? Bei Hahn, bei Falk, in der Lesestube. Und bei dir.
+95. **Jonas:** Zweitens: Wo möchte ich gebraucht werden? Bei Hahn, bei Falk, in der Lesestube. Und bei dir.
 96. **Mira:** Das ist keine Antwort, das ist eine Aufzählung.
 97. **Jonas:** Drittens: Wann bin ich zufrieden und wann nur beschäftigt? Heute bin ich zufrieden.
 98. **Mira:** Warum?
@@ -137,6 +137,6 @@
 
 - **원문:** «Es gibt nichts Gutes, außer: man tut es.»
 - **한글 해석:** "선이란 달리 없다. 그것을 행하는 것 외에는."
-- **작품 속 맥락:** 에리히 케스트너(1899–1974)의 두 행짜리 경구 〈도덕〉(«Moral», 《Lyrische Hausapotheke》 1936, 뒤에 《Kurz und bündig》에도 수록)이다. 함께 언급되는 «Und wo bleibt das Positive, Herr Kästner?»는 독자들의 불평에 답하는 별개의 시다. 인용 시구와 수록 정보는 정본과 대조가 필요하다. 케스트너는 1974년에 사망했으므로 한 행만 인용한다.
+- **작품 속 맥락:** 에리히 케스트너(1899–1974)의 두 행짜리 경구 〈도덕〉(«Moral», 경구집 《Kurz und bündig》에 수록)이다. 함께 언급되는 «Und wo bleibt das Positive, Herr Kästner?»는 독자들의 불평에 답하는 별개의 시다. 인용 시구와 수록 정보는 정본과 대조가 필요하다. 케스트너는 1974년에 사망했으므로 한 행만 인용한다.
 - **대화 속 맥락:** 미라가 케스트너 박물관 진열장에서 이 시를 보여 주고, 안내인은 이를 파괴된 드레스덴의 재건과 연결한다. 파우스트의 "태초에 행위가 있었다"가 걸린 공방 벽 옆에 이 구절도 나란히 걸자는 농담이 나오며, 12월의 '계산'(세 가지 질문)이 이어진다.
 - **출전:** Erich Kästner, «Moral» (1936) ※ 판본 대조 필요

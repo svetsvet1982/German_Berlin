@@ -70,7 +70,7 @@
 50. **Marek:** Genau. Eine fachliche Beratung.
 51. **Jonas:** Natürlich. Am Freitagnachmittag im Rosengarten.
 52. **Mira:** Und ihr? Ich meine: Wir haben euch auch nicht erwartet.
-53. **Marek:** Wir haben euch nicht erwartet. Aber ich muss sagen, ihr steht sehr nah zusammen.
+53. **Marek:** Wir euch erst recht nicht. Aber ich muss sagen, ihr steht sehr nah zusammen.
 54. **Jonas:** Wir frieren.
 55. **Marek:** Natürlich. Es ist Frühling.
 56. **Lale:** Jonas, du hältst Miras Hand.
@@ -86,13 +86,13 @@
 63. **Marek:** Ich weiß es seit November. Aber ich habe Frau Brandt versprochen, nichts zu sagen.
 64. **Jonas:** Frau Brandt hat euch verpflichtet?
 65. **Marek:** Sie hat gesagt: «Ein stilles Konzert soll man nicht stören.»
-66. **Jonas:** Das ist ein Satz von ihr?
+66. **Jonas:** Das klingt ganz nach ihr.
 67. **Lale:** Ja. Und Konrad hat gesagt, wir sollen nicht zwinkern.
 68. **Mira:** Und ihr habt gezwinkert?
 69. **Marek:** Ich habe gezwinkert. Lale hat gelächelt.
 70. **Lale:** Ich habe nicht gelächelt. Ich habe konzentriert geschaut.
 71. **Jonas:** Es tut gut, es nicht mehr zu verbergen.
-72. **Mira:** Es tut gut. Aber ich möchte es bei den anderen nicht übertreiben.
+72. **Mira:** Es tut gut. Aber ich möchte es vor den anderen nicht übertreiben.
 73. **Marek:** Selbstverständlich. Kein Wort. Auch nicht in der Gruppe.
 74. **Lale:** Ich muss etwas loswerden. Ich mag Gewitter. Wenn der Himmel dunkel wird, fühle ich mich frei.
 75. **Mira:** Du magst Gewitter?

@@ -72,7 +72,7 @@
 52. **Lale:** Aber es ist doch auch tröstlich. Der Sommer war groß, und jetzt kommt die Zeit des Lesens.
 53. **Marek:** Meine Theorie: Rilke war einfach im Herbst geboren.
 54. **Konrad:** Er wurde im Dezember geboren, Marek.
-55. **Marek:** Dann war es eben der Dezember. Es ist trotzdem ein Herbstgedicht.
+55. **Marek:** Dann eben im Dezember. Es ist trotzdem ein Herbstgedicht.
 56. **Helene:** Ich möchte den Satz «Wer jetzt kein Haus hat, baut sich keines mehr» im Raum stehen lassen.
 57. **Mira:** Das klingt hart. Aber vielleicht meint er etwas anderes als ein echtes Haus.
 58. **Jonas:** Er meint wohl, dass man den Moment nutzen muss. Nicht warten.
@@ -104,7 +104,7 @@
 
 ## Szene 5. Im Ruderboot (81~100)
 
-81. **Mira:** Sehen Sie, da vorne ist der Bootsverleih. Die Boote sind noch grün.
+81. **Mira:** Sehen Sie, da vorne ist der Bootsverleih. Da liegen noch Boote am Steg.
 82. **Jonas:** Sollen wir eins leihen?
 83. **Mira:** Jetzt? Wir haben keine Zeit. Die anderen warten.
 84. **Jonas:** Es dauert nur eine Viertelstunde. Ich zahle auch.
@@ -113,7 +113,7 @@
 87. **Mira:** Das ist grausam.
 88. **Jonas:** Es ist notwendig. Aber manchmal tut es mir selbst weh.
 89. **Mira:** Dann steigen wir ein. Aber ich rudere.
-90. **Jonas:** Gern. Ich habe schon auf Klassenfahrt beim Rudern verloren.
+90. **Jonas:** Gern. Ich habe schon auf Klassenfahrt jedes Wettrudern verloren.
 91. **Mira:** Bitte setzen Sie sich in die Mitte. Nicht bewegen.
 92. **Jonas:** Ich bewege mich nicht. Versprochen.
 93. **Mira:** Schauen Sie, wie ruhig das Wasser ist. Man sieht den Himmel doppelt.

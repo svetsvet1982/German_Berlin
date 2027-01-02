@@ -17,7 +17,7 @@
 3. **Marek (Chat):** Mein Herz. Mein armes Dramaturgenherz.
 4. **Konrad (Chat):** Ute, schau mal! Das war doch kein Tippfehler.
 5. **Jonas (Chat):** Nein!!! Das war falsch. Ich meine, das war nicht für euch.
-6. **Marek (Chat):** Ist es richtig, was ich gelesen habe? Dass es nicht nur donnerstags ist?
+6. **Marek (Chat):** Habe ich das richtig gelesen? Nicht nur donnerstags?
 7. **Jonas (Chat):** Bitte vergesst das. Löscht es. Bitte!
 8. **Lale (Chat):** Zu spät. Es gibt Screenshots. Spaß! Ich habe keinen gemacht.
 9. **Mira (Chat):** Ich habe es gesehen.
@@ -38,8 +38,8 @@
 *저녁 일곱 시. 〈Lesestube〉.*
 
 21. **Jonas:** Guten Abend, alle zusammen. Ich bin schon da, wie Sie sehen.
-22. **Lale:** Guten Abend, Jonas. Du siehst aus wie jemand, der drei Nächte nicht geschlafen hat.
-23. **Jonas:** Zwei. Die dritte war eine Mischung aus Panik und Tee.
+22. **Lale:** Guten Abend, Jonas. Du siehst aus wie jemand, der seit drei Stunden nicht mehr geatmet hat.
+23. **Jonas:** Seit vier Uhr, um genau zu sein. Eine Mischung aus Panik und Tee.
 24. **Konrad:** Setzen Sie sich, mein Junge. Hier, ein Keks.
 25. **Jonas:** Danke, Konrad. Wo ist Mira?
 26. **Marek:** Sie kommt gleich. Sie hat mir vorhin geschrieben, dass sie noch einen Brief eingeworfen hat.

@@ -3,7 +3,7 @@
 - **레벨:** B1 (호칭: «du»; 어른들께 «Sie»)
 - **시기·장소:** 6월 28일 월요일 아침, 미라의 집 → 베를린 중앙역 승강장
 - **등장인물:** Mira, Jonas, Helene, Konrad, Ute, Marek, Lale, Herr Rosenthal
-- **줄거리:** 미라가 드레스덴으로 떠나는 날 아침, 모임의 친구들이 중앙역에 선물을 들고 모인다. 헬레네는 괴테의 〈미뇽〉 마지막 연을 읽어 주고, 미라가 열차에 오르고, 발차를 앞두고 요나스가 'Verweile doch'라고 말하며 3부가 끝난다.
+- **줄거리:** 미라가 드레스덴으로 떠나는 날 아침, 모임의 친구들이 중앙역에 선물을 들고 모인다. 헬레네는 괴테의 〈미뇽〉 마지막 연 첫머리와 첫 연 후렴을 읽어 주고, 미라가 열차에 오르고, 발차를 앞두고 요나스가 'Verweile doch'라고 말하며 3부가 끝난다.
 - **인용:** 괴테 〈미뇽〉(T67, T69)
 
 ---
@@ -23,7 +23,7 @@
 9. **Jonas:** Wir sind sehr ordentliche Chaoten.
 10. **Mira:** Das stimmt. Und die Kisten?
 11. **Jonas:** Sie sind schon im Lastwagen. Der fährt direkt nach Dresden. Er ist vor einer Stunde losgefahren.
-12. **Mira:** Gut. Dann bleibt nur noch ein Koffer und der Rucksack.
+12. **Mira:** Gut. Dann bleiben nur noch ein Koffer und der Rucksack.
 13. **Jonas:** Und das Falzbein.
 14. **Mira:** Das trage ich am Herzen. Hier, in meiner Jackentasche.
 15. **Jonas:** Komm, wir müssen los. Der Zug fährt um acht Uhr zwei.
@@ -121,7 +121,7 @@
 93. **Jonas:** ...
 94. **Mira:** Der Schaffner pfeift.
 95. **Jonas:** Dann steige ich jetzt aus. Ich winke, bis der Zug nicht mehr zu sehen ist.
-96. **Mira:** Und ich winke, bis du kein Punkt mehr bist.
+96. **Mira:** Und ich winke, bis du nicht einmal mehr als Punkt zu sehen bist.
 97. **Jonas:** Mira?
 98. **Mira:** Ja?
 99. **Jonas:** Verweile doch.
@@ -135,6 +135,6 @@
 
 - **원문:** «Kennst du den Berg und seinen Wolkensteg? / Das Maultier sucht im Nebel seinen Weg …» / «Dahin! Dahin / Möcht ich mit dir, o mein Geliebter, ziehn.»
 - **한글 해석:** "구름 다리가 걸린 산을 아느냐? 노새는 안개 속에서 길을 찾는다. … 그곳으로! 그곳으로! 나는 당신과 함께, 오 사랑하는 이여, 가고 싶어요."
-- **작품 속 맥락:** 괴테의 교양 소설 《빌헬름 마이스터의 수업 시대》(1795/96)에서 소녀 미뇽이 부르는 노래의 후렴이다(위의 구절은 3연 첫 두 행과 1연 후렴). 남쪽 나라(이탈리아)에 대한 그리움을 노래하며, 이탈리아를 가리키는 '그곳(Dahin)'이 간절한 동경의 상징이 되었다. 판본에 따라 철자와 행갈이가 다를 수 있다.
+- **작품 속 맥락:** 괴테의 교양 소설 《빌헬름 마이스터의 수업 시대》(1795/96)에서 소녀 미뇽이 부르는 노래의 일부다(위의 구절은 3연 첫 두 행과 1연 후렴). 남쪽 나라(이탈리아)에 대한 그리움을 노래하며, 이탈리아를 가리키는 '그곳(Dahin)'이 간절한 동경의 상징이 되었다. 판본에 따라 철자와 행갈이가 다를 수 있다.
 - **대화 속 맥락:** 헬레네가 드레스덴으로 떠나는 미라 앞에서 이 후렴을 읽고 "가는 것이 아니라 원하는 것에 관한 시"라고 풀이한다. '함께 가지 못해도 같은 방향으로 가면 된다'는 말이 3부의 마지막 결론이 되고, 요나스는 승강장에서 "Verweile doch"로 2부의 첫 입맞춤을 불러낸다.
 - **출전:** J. W. von Goethe, «Wilhelm Meisters Lehrjahre» (1795/96), 3. Buch, «Mignon»

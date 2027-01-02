@@ -3,7 +3,7 @@
 - **레벨:** C2 (호칭: 로젠탈·헬레네와는 «Sie», 문어체와 은유)
 - **시기·장소:** 2월 19일 금요일 ~ 2월 25일 목요일, 국립도서관 복원 작업실 → 서점 〈Antiquariat Brandt〉 → 두 사람의 집
 - **등장인물:** Mira, Jonas, Herr Rosenthal, Helene
-- **줄거리:** 다툼 뒤 일주일 동안 두 사람은 서로에게 한 줄도 쓰지 않는다. 로젠탈 씨는 책을 살피다 미라의 침묵을 알아채고 아버지의 침묵을 이야기하며, 헬레네는 찾아온 요나스에게 아이헨도르프의 〈마법의 지팡이〉를 건넨다. 목요일 밤 같은 시각에 두 사람의 메시지가 서로를 지나친다.
+- **줄거리:** 다툼 뒤 일주일 동안 두 사람은 서로에게 한 줄도 쓰지 않는다. 로젠탈 씨는 책을 살피다 미라의 침묵을 알아채고 아버지의 침묵을 이야기하며, 헬레네는 찾아온 요나스에게 아이헨도르프의 〈마법의 지팡이〉를 건넨다. 목요일 밤 같은 시각에 두 사람의 메시지가 교차한다.
 - **인용:** 아이헨도르프 〈마법의 지팡이〉(T63) · 속담(T21)
 
 ---
@@ -26,7 +26,7 @@
 12. **Mira:** Das ist ein ungewöhnliches Talent.
 13. **Herr Rosenthal:** Es ist eine Erfahrung. Mein Vater hat nach 1945 nie wieder über das gesprochen, was ihm geschehen war. Es war sein Schweigen, das uns allen wehgetan hat.
 14. **Mira:** Und Ihre Mutter?
-15. **Herr Rosenthal:** Sie hat gesprochen. Sehr viel und sehr leise. Aber nur zu den Büchern.
+15. **Herr Rosenthal:** Sie hat gesprochen. Sehr viel und sehr leise. Aber nur im Laden.
 16. **Mira:** Wie meinen Sie das?
 17. **Herr Rosenthal:** Sie hat den Kunden im Laden die ganze Welt erklärt, nur ihrem Mann nicht.
 18. **Mira:** Das tut mir leid.
@@ -51,7 +51,7 @@
 34. **Mira:** Woher wissen Sie das?
 35. **Herr Rosenthal:** Er hat seit Donnerstag zweimal vor meiner Tür in der Knesebeckstraße gestanden, ohne zu klingeln. Ich habe ihn vom Fenster aus gesehen.
 36. **Mira:** Er war bei Ihnen?
-37. **Herr Rosenthal:** Ich bin kein Mann, der Gefühle aufschreibt. Aber ich sehe, wenn ein Mensch zweimal vor derselben Tür umkehrt.
+37. **Herr Rosenthal:** Nur vor meiner Tür. Aber ich merke, wenn ein Mensch zweimal vor derselben Tür umkehrt.
 38. **Mira:** Ich habe ihm etwas Hartes gesagt.
 39. **Herr Rosenthal:** Und er Ihnen. Das ist nicht schlimm. Schlimm ist nur, wenn beide warten, bis der andere beginnt.
 40. **Mira:** Dann sollte ich nicht länger warten.
@@ -72,7 +72,7 @@
 50. **Helene:** Und was fürchtet sie?
 51. **Jonas:** Dass ich nie etwas entscheide.
 52. **Helene:** Haben Sie sich entschieden?
-53. **Jonas:** Nicht ganz. Ich habe Susanne geschrieben, dass ich ablehne. Aber ich habe die Mail nicht abgeschickt. Sie liegt seit vier Tagen im Entwurf.
+53. **Jonas:** Nicht ganz. Ich habe eine Mail an Susanne geschrieben, in der ich ablehne. Aber ich habe sie nicht abgeschickt. Sie liegt seit vier Tagen bei den Entwürfen.
 54. **Helene:** Warum nicht?
 55. **Jonas:** Weil ich Mira zuerst sagen wollte, dass ich es ablehne. Und ich kann ihr nicht schreiben, solange ich nicht weiß, was ich sagen soll.
 56. **Helene:** Das ist die Falle des Perfektionisten. Man wartet auf den richtigen Satz und schweigt in der Zwischenzeit.
@@ -93,7 +93,7 @@
 68. **Jonas:** Also nicht «Ich liebe dich»?
 69. **Helene:** Es ist oft «Entschuldigung». Oder «Ich weiß es nicht». Oder auch «Ich habe Angst».
 70. **Jonas:** Das sind die Worte, die ich am wenigsten sage.
-71. **Helene:** Sie sind es, weil sie am schwersten sind. Wer sie sagt, gibt Macht ab.
+71. **Helene:** Eben weil sie am schwersten sind. Wer sie sagt, gibt Macht ab.
 72. **Jonas:** Und wer sie nicht sagt?
 73. **Helene:** Der behält die Macht und verliert den Menschen.
 74. **Jonas:** Das ist ein schlechter Tausch.
@@ -109,7 +109,7 @@
 *2월 25일 목요일, 밤 열 시 십 분. 두 사람의 집에서 각각. (문자는 «Name (Nachricht)»)*
 
 81. **Mira:** Jetzt oder nie. Eine Zeile. Nur eine. Ich schreibe: «Es tut mir leid, dass ich dich einen Mann ohne Entscheidungen genannt habe.»
-82. **Mira:** Zu lang. Streichen. Und: «Ich vermisse dich.» Zu viel.
+82. **Mira:** Zu lang. Streichen. Oder: «Ich vermisse dich.» Zu viel.
 83. **Mira:** Also: «Es tut mir leid.» Drei Wörter. Das reicht.
 84. **Mira:** Ich lasse es einen Moment liegen. Ich trinke einen Schluck Tee. Ich sehe auf die Uhr. Zweiundzwanzig Uhr dreizehn.
 85. **Mira:** Ich schicke es jetzt. Ich habe mir fest vorgenommen, es zu tun. Eins, zwei, drei.

@@ -97,14 +97,14 @@
 74. **Jonas:** Ja. Ich habe nie erlebt, wie er es gelesen hat, aber ich habe seine Stimme im Kopf, wenn ich die Titel sehe.
 75. **Mira:** Dann wird es Zeit, dass Sie sie laut hören.
 76. **Helene:** Haben Sie schon darin gelesen?
-77. **Jonas:** Seit Samstag. Ich habe die Titel gelesen. Und ein kurzes Gedicht über das Warten in einer großen Stadt.
+77. **Jonas:** Ja, seit Samstag. Ich habe die Titel gelesen. Und ein kurzes Gedicht über das Warten in einer großen Stadt.
 78. **Lale:** Das ist eines meiner Lieblingsthemen! Wie war es für Sie?
 79. **Jonas:** Es war leichter, als ich dachte. Und es hat mich getröstet, ohne dass ich es wollte.
 80. **Helene:** Das ist der beste Grund, ein Buch zu lieben.
 
 ## Szene 5. Wir sind unsere Bücher (81~100)
 
-81. **Marek:** Ich fasse zusammen. Ein Handbuch, ein Dichterband, ein Theaterstück, ein Romantikerroman und noch ein Dichterband.
+81. **Marek:** Ich fasse zusammen. Ein Handbuch, ein Gedichtband, ein Theaterstück, ein Romantikerroman und noch ein Gedichtband.
 82. **Lale:** Wir sind eine bunte Truppe.
 83. **Konrad:** Und alle haben unterschiedliche Gründe.
 84. **Helene:** Das ist der Sinn der Hausaufgabe. Man sieht an den Büchern, wer man ist.
@@ -115,7 +115,7 @@
 89. **Mira:** Das stimmt. Ich repariere Bücher, aber meine eigenen lese ich zu selten.
 90. **Jonas:** Und ich lese beruflich, aber privat zu wenig.
 91. **Konrad:** Dann sind Sie beide perfekt für diesen Kreis.
-92. **Helene:** Für nächste Woche habe ich einen Auftrag. Wir lesen Mephisto aus dem «Faust».
+92. **Helene:** Für nächste Woche habe ich einen Auftrag. Wir lesen die Mephisto-Szenen aus dem «Faust».
 93. **Marek:** Endlich, mein Lieblingskapitel!
 94. **Helene:** Es gibt keine Kapitel, Marek. Aber ich freue mich über Ihre Begeisterung.
 95. **Lale:** Soll jeder eine Szene vorbereiten?
