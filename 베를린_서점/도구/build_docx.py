@@ -17,7 +17,7 @@ toc='\n'.join('- '+re.search(r'^# (.+)$',t,re.M).group(1) for t in parts)
 md=f'---\ntitle: "{title}"\nsubtitle: "Berliner Buchhandlung · 독일어 대화문 + 한국어 해설"\n---\n\n**목차**\n\n{toc}\n\n'+'\n\n'.join(parts)
 src=f'{S}/{part}.md'; open(src,'w',encoding='utf-8').write(md)
 out=f'{S}/{part}_raw.docx'
-subprocess.run(['pandoc',src,'-o',out,'-f','markdown+pipe_tables'],check=True)
+subprocess.run(['pandoc',src,'-o',out,'-f','markdown+pipe_tables-smart'],check=True)
 d=Document(out)
 def setfont(style,name='Malgun Gothic'):
     style.font.name=name
