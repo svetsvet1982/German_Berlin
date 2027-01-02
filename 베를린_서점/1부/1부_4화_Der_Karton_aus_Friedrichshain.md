@@ -227,7 +227,7 @@
 
 **Jonas:** Das ist ein ganzes Lebenswerk. Die Nadeln sind überall verstreut: Wedding, Friedrichshain, Treptow …
 
-**Lena:** Wedding! Und eine Nadel am Gesundbrunnen, ganz nah an der Bornholmer Brücke.
+**Lena:** Wedding! Und eine Nadel am Gesundbrunnen, ganz nah an der Bornholmer Straße.
 
 **Jonas:** Dort, wo dein Vater und meine Eltern an der Grenze standen. Das ist unheimlich.
 
@@ -243,7 +243,7 @@
 
 **Jonas:** Ich hatte gestern Abend einen Gedanken. Wenn wir uns nicht um das Buch gestritten hätten, wäre die Karte vielleicht nie gelesen worden.
 
-**Lena:** Ich hätte sie auf dem Schreibtisch liegen lassen und nie umgedreht. Nur ein Bild vom Alex.
+**Lena:** Ich hätte sie auf dem Schreibtisch liegen lassen und nie wieder umgedreht. Nur ein Bild vom Alex.
 
 **Jonas:** Es ist komisch, wie viele Zufälle zusammenkommen müssen, damit etwas passiert.
 

@@ -73,7 +73,7 @@
 | die Schleife, -n | 고리 | 글씨의 곡선 |
 | der Haken, - | 갈고리 | |
 | versammeln | 모으다 | |
- sich wehren | 저항하다 | 1부 5화 복습 |
+| sich wehren | 저항하다 | 1부 5화 복습 |
 | die Widmung, -en | 헌사 | |
 | der Schatz | 보물 | |
 | glänzen | 반짝이다 | |
@@ -296,7 +296,7 @@
 
 **Jonas:** Guten Abend, Herr Falk. Ja, ich bin auf dem Weihnachtsmarkt. Nein, ich trinke kein Kölsch. Hm. Ja. Ja.
 
-**Lena:** Du hast zweimal „Ja“ gesagt. Und deine Stirn zieht sich zusammen. Ich bin nervös.
+**Lena:** Du hast zweimal „Ja“ gesagt. Und du runzelst die Stirn. Ich bin nervös.
 
 **Jonas:** Er sagt: Der Konzern genehmigt ein Berliner Studio mit sechs Stellen. Nicht zehn, sechs.
 
@@ -310,7 +310,7 @@
 
 **Lena:** Drei Monate. Das sind zwölf Wochen. Das ist …
 
-**Jonas:** Ich weiß. Ich habe ihm gesagt, dass wir das nicht vereinbart hatten. Er sagt: „Das war die Verhandlungsbasis, bevor Ihr Sender geschlossen wurde. Jetzt ist es ein anderes Spiel.“
+**Jonas:** Ich weiß. Ich habe ihm gesagt, dass wir das nicht vereinbart hatten. Er sagt: „Das war die Verhandlungsbasis, bevor die Schließung Ihres Senders verkündet wurde. Jetzt ist es ein anderes Spiel.“
 
 **Lena:** Er spielt Schach. Er hat alles vorher gewusst und alles geplant.
 
@@ -351,7 +351,7 @@
 | der Schachspieler | 체스 선수 | |
 | der Unmensch | 비정한 사람 | |
 | festhalten | 꽉 잡다 | |
- sich zusammenziehen | 찌푸려지다, 오그라들다 | *Die Stirn zieht sich zusammen.* |
+| die Stirn runzeln | 이마를 찌푸리다 | *Du runzelst die Stirn.* |
 
 **주요 표현**
 
@@ -369,7 +369,7 @@
 1. **Konjunktiv I** – *„Herr Falk habe vorhin im Antiquariat angerufen“*.
 2. **ohne … zu** – *ohne ständig an deine Stimme zu denken.*
 3. **Plusquamperfekt** – *dass wir das nicht vereinbart hatten.*
-4. **bevor + Passiv Präteritum** – *bevor Ihr Sender geschlossen wurde.*
+4. **bevor + Passiv Präteritum** – *bevor die Schließung Ihres Senders verkündet wurde.*
 5. **solange** – *solange wir sie haben.*
 6. **zweimal / dreimal** – 횟수 부사.
 7. **Futur I (Vermutung)** – *Er wird Ja sagen.*

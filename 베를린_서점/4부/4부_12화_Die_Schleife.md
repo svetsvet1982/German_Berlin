@@ -37,7 +37,7 @@
 
 **Jonas:** Ich sehe mich im Spiegel an: ein Mann in einem blauen Anzug, mit einem verlegenen Gesicht. Katrin klopft, tritt ein, mustert mich von oben bis unten. Sie sagt: „Du siehst aus wie jemand, der aufgeregt ist, aber nicht nervös.“ Ich lache. „Genau das bin ich.“ Sie bindet mir die Krawatte neu, mit geschickten Fingern.
 
-**Lena:** Ich sehe in den Spiegel und erkenne mich fast nicht. Das Kleid liegt an, wie ich es mir erträumt habe, schlicht und leicht. Mama steckt mir die Fuchsbrosche an die Schulter, das Geschenk von Margit Falk. Sie sagt: „Jetzt bist du eine Braut.“ Ich sage: „Ich fühle mich wie eine Zeichnerin im Kleid.“ Sie sagt: „Das ist dasselbe.“
+**Lena:** Ich sehe in den Spiegel und erkenne mich fast nicht. Das Kleid sitzt, wie ich es mir erträumt habe, schlicht und leicht. Mama steckt mir die Fuchsbrosche an die Schulter, das Geschenk von Margit Falk. Sie sagt: „Jetzt bist du eine Braut.“ Ich sage: „Ich fühle mich wie eine Zeichnerin im Kleid.“ Sie sagt: „Das ist dasselbe.“
 
 **Jonas:** Meine Mutter Brigitte kommt herein, in einem hellgrünen Kostüm, und umarmt mich, ohne ein Wort. Sie riecht nach Lavendel. Sie sieht mich an, Tränen in den Augen, und streicht mir mit der Hand über die Wange. Sie sagt: „Dass ich das noch erlebe.“ Ich sage: „Mama, du bist erst sechsundsechzig.“ Sie sagt: „Das war ein Scherz.“
 
@@ -142,7 +142,7 @@
 
 **Lena:** Ich lese die Gravur, bevor du ihn aufschiebst: „Ich komme mit.“ Genau diese drei Wörter. Ich schluchze auf. Ich schaue dich an, du lächelst und schiebst mir den Ring auf den Finger. Er passt wie angegossen. Ich sage: „Woher wusstest du die Größe?“ Du flüsterst: „Deine Mutter hat sie mir verraten.“
 
-**Jonas:** Du nimmst meinen Ring, hebst meine Hand. Du liest die Gravur laut, im Saal: „Gerda war hier.“ Ich bin sprachlos. Du hast meinen Ring graviert, mit dem Satz, der meine Familie verändert hat. Ich sehe zu Gerda, die in der ersten Reihe sitzt und die Hände vor das Gesicht schlägt. Dieter legt die Hand auf ihre Schulter.
+**Jonas:** Du nimmst meinen Ring, hebst meine Hand. Du liest die Gravur laut, im Saal: „Gerda war hier.“ Ich bin sprachlos. Du hast meinen Ring gravieren lassen, mit dem Satz, der meine Familie verändert hat. Ich sehe zu Gerda, die in der ersten Reihe sitzt und die Hände vor das Gesicht schlägt. Dieter legt die Hand auf ihre Schulter.
 
 **Lena:** Ich schiebe den Ring auf deinen Finger. Er sitzt etwas locker, aber ich sage: „Da wächst du schon noch rein.“ Alle lachen. Die Beamtin sagt feierlich: „Kraft des mir verliehenen Amtes erkläre ich Sie hiermit zu Mann und Frau.“ Sie legt eine Pause ein. „Sie dürfen sich jetzt küssen.“
 
@@ -215,7 +215,7 @@
 
 **Jonas:** Ich schüttle Thomas die Hand. Er sagt: „Ich habe ein Zimmer im ersten Stock mit Meerblick eingeplant, mit zwei Türen und einem Schloss in der Schublade. Wenn ihr streitet, wisst ihr, wo es liegt.“ Wir lachen. Er klopft mir auf die Schulter. „Und denk daran: Du wirst Patenonkel. Ich erwarte dich im Dezember.“
 
-**Lena:** Ich stehe vor dem Zelt, und die Dämmerung kommt. Die Lichterketten gehen an, einer nach dem anderen. Ich sehe Tiago und Dona Amélia am Rand, sie in ihrem schwarzen Kleid, er in einem dunklen Anzug. Sie wirken ein wenig verloren zwischen den vielen Berlinern, aber sie lächeln. Ich laufe zu ihnen.
+**Lena:** Ich stehe vor dem Zelt, und die Dämmerung kommt. Die Lichterketten gehen an, eine nach der anderen. Ich sehe Tiago und Dona Amélia am Rand, sie in ihrem schwarzen Kleid, er in einem dunklen Anzug. Sie wirken ein wenig verloren zwischen den vielen Berlinern, aber sie lächeln. Ich laufe zu ihnen.
 
 **Jonas:** Ich suche dich in der Menge. Ich sehe dich zwischen Tiago und Dona Amélia stehen, hoch aufgerichtet, mit Dahlien im Haar. Du siehst nicht aus wie eine Braut, sondern wie ein Mensch, der im richtigen Augenblick am richtigen Ort ist. Ich lehne mich an eine Zeltstange und genieße den Anblick.
 
@@ -316,7 +316,7 @@
 
 **Lena:** Die Stimme sagt weiter: „Ich habe noch einen Wunsch. Wenn ihr Kinder habt, erzählt ihnen von der Kiste. Nicht sofort. Aber irgendwann. Damit sie wissen, dass in jeder Familie jemand sitzt und zuhört, auch wenn er nichts sagt.“ Er räuspert sich. „Das war’s. Ich wünsche euch alles Gute. Euer Dieter.“ Dann knackt das Band.
 
-**Jonas:** Die Kassette läuft noch ein paar Sekunden weiter, mit Rauschen. Dann hören wir etwas, das nicht geplant war: ein leises Schluchzen, das Dieter nicht ausgeschaltet hat. Mein Vater weint, auf dem Band, vor dem Mikrofon, allein im Wohnzimmer. Dann ein Klicken, und es ist still. Ich drücke auf „Stop“.
+**Jonas:** Die Kassette läuft noch ein paar Sekunden weiter, mit Rauschen. Dann hören wir etwas, das nicht geplant war: ein leises Schluchzen, das Dieter nicht gelöscht hat. Mein Vater weint, auf dem Band, vor dem Mikrofon, allein im Wohnzimmer. Dann ein Klicken, und es ist still. Ich drücke auf „Stop“.
 
 **Lena:** Wir sitzen eine Weile da. Ich weine, du weinst, und die Dahlien im Beet nicken im Wind. Dann sagst du: „Das war das schönste Geschenk, das ich je bekommen habe.“ Ich sage: „Es war auch meines.“ Wir lachen, weil es wahr ist. Wir lachen, weil es wehtut. Wir lachen, weil wir leben.
 

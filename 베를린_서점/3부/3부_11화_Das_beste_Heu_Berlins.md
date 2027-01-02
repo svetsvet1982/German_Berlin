@@ -65,7 +65,7 @@
 
 | 독일어 | 뜻 | 비고 |
 |---|---|---|
-| die Fadenheftung | 실제본 | 제본 방식 |
+| die Fadenheftung | 실 제본 | 제본 방식 |
 | der Schwamm, -¨e | 스펀지 | |
 | die Akustik | 음향 | |
 | der Kloß im Hals | 목에 걸린 덩어리 | 감정 표현 |
@@ -169,7 +169,7 @@
 | ausrasten | 폭발하다 | 구어 |
 | der Schuft | 악당 | 장난스러운 욕 |
 | der Grabstein | 묘비 | |
-| beiseite nehmen | 따로 불러내다 | |
+| beiseitenehmen | 따로 불러내다 | 분리동사 |
 
 **주요 표현**
 
@@ -252,7 +252,7 @@
 | 독일어 | 뜻 | 비고 |
 |---|---|---|
 | die Leinwand, -¨e | 스크린 | |
-| der Schutt | 잔해 | |
+| der Hinterhof, -¨e | 뒷마당 | |
 | der Hausmeister | 건물 관리인 | |
 | summen | 흥얼거리다 | |
 | lauschen | 귀 기울이다 | |
@@ -290,7 +290,7 @@
 
 **Jonas:** Es ist kurz vor Mitternacht. Das Fest ist vorbei, die Gäste sind gegangen, die Stühle stehen schief, das Heu liegt zerstreut auf dem Boden. Frau Kowalski hat mich gebeten, das Licht auszumachen. Ich sehe dich noch vor dem Fuchsplakat stehen und frage mich, was du denkst.
 
-**Lena:** Ich denke, dass ich in der Buchhandlung geboren wurde, nicht im Krankenhaus. Ich meine, nicht geboren, aber als Mensch. Ich habe hier zum ersten Mal gespürt, dass man mit Geschichten leben kann. Und morgen verlasse ich sie.
+**Lena:** Ich denke, dass ich in der Buchhandlung geboren wurde, nicht im Krankenhaus. Ich meine nicht körperlich, sondern als Mensch. Ich habe hier zum ersten Mal gespürt, dass man mit Geschichten leben kann. Und morgen verlasse ich sie.
 
 **Jonas:** Du verlässt sie nicht. Du nimmst sie mit. Das sagst du doch immer. Komm, lass uns einen Spaziergang machen. Der Mond scheint, und die Kastanienallee ist leer. Ich möchte mit dir noch einmal durch die Straßen gehen, bevor du fliegst.
 
@@ -298,7 +298,7 @@
 
 **Jonas:** Ich trage es wie einen Orden. Weißt du, was mir heute am meisten gefallen hat? Als Ingeborg sagte: „Es war genau so.“ Das war das größte Kompliment, das einem Bilderbuch gemacht werden kann. Es war wahr, und die Wahrheit hat gewonnen.
 
-**Lena:** Und mir hat gefallen, dass Thomas dich vorhin beiseite genommen hat. Was hat er dir gesagt? Ich habe es gesehen, aber ich bin nicht gekommen, weil ich nicht lauschen wollte.
+**Lena:** Und mir hat gefallen, dass Thomas dich vorhin beiseitegenommen hat. Was hat er dir gesagt? Ich habe es gesehen, aber ich bin nicht gekommen, weil ich nicht lauschen wollte.
 
 **Jonas:** Er hat gesagt: „Wenn Lena in Lissabon ist, schau, dass du sie nicht vermisst, sondern begleitest. Das ist der Unterschied zwischen einem Mann, der wartet, und einem Mann, der mitgeht.“ Ich habe ihn gefragt, wie er das gemeint hat. Er hat nur gelächelt.
 
@@ -348,7 +348,7 @@
 | das Blütenblatt, -¨er | 꽃잎 | |
 | der Orden, - | 훈장 | |
 | lauschen | 엿듣다 | |
-| zustecken | 슬쩍 건네다 | |
+| zuflüstern | 귓속말하다 | 분리동사 |
 | der Wasserturm | 급수탑 | 프렌츠라우어 베르크의 명소 |
 | der Kerzenhalter | 촛대 | |
 | zusammengeklappt | 접힌 | |
@@ -360,7 +360,7 @@
 **주요 표현**
 
 - **Ich liebe dich, Jonas Brandt.** – 1월 1일 새벽 세계시계 아래 고백 이후, 다툼을 지나 다시 입에 올리는 “사랑해”.
-- **Ich habe es gesagt, nicht auf einem Zettel.** – “쪽지가 아니라 입으로 말했어.”
+- **Jetzt habe ich es wieder gesagt, nicht auf einem Zettel.** – “쪽지가 아니라 입으로 말했어.”
 - **Ein Schirm genügt für zwei, wenn man sich vertraut.** – “믿으면 우산 하나로 둘이 충분하다.”
 - **Jemand, der etwas Großes im Schilde führt.** – “뭔가 큰 걸 꾸미고 있구나.”
 - **Der Unterschied zwischen einem Mann, der wartet, und einem Mann, der mitgeht.** – “기다리는 남자와 함께 가는 남자의 차이.”
@@ -398,7 +398,7 @@
 
 **문화 노트**
 
-- **전후 베를린:** 식량과 난방이 부족해 짚·건초를 겨울에 신발이나 옷에 넣어 방한용으로 쓰기도 했다(극 중 에피소드는 허구).
+- **건초 방한:** 난방이 넉넉지 않던 시절에는 짚이나 건초를 신발이나 옷에 넣어 추위를 막기도 했다(극 중 에피소드는 허구).
 - **Fadenheftung:** 책을 실로 꿰매어 제본하는 전통 방식. 수제 책이나 고급 도서에 쓰인다.
 - **Wasserturm Prenzlauer Berg:** 1877년 건립된 급수탑으로, 지금은 주거 공간으로 개조된 명소.
 - **Straßenbahn 28:** 리스본의 유명한 노면전차. 알파마 지구를 지난다.

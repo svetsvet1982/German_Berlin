@@ -131,11 +131,11 @@
 
 **Jonas:** Ich helfe dir. Welchen Zug nimmst du?
 
-**Lena:** Ich habe schon nachgesehen. Der ICE um achtzehn Uhr zwölf ist ausgebucht, aber im Zug um neunzehn Uhr zwölf gibt es noch Plätze. Mit Sparpreis.
+**Lena:** Ich habe schon nachgesehen. Der ICE um achtzehn Uhr zwölf ist ausgebucht, aber im Zug um neunzehn Uhr zwölf gibt es noch Plätze. Zum Sparpreis.
 
 **Jonas:** Der Sparpreis ist nicht flexibel. Wenn du den Zug verpasst, verfällt das Ticket.
 
-**Lena:** Dann nehme ich den Flexpreis. Er ist teurer, aber ich will nicht stressen.
+**Lena:** Dann nehme ich den Flexpreis. Er ist teurer, aber ich will mich nicht stressen.
 
 **Jonas:** Ich übernehme die Differenz. Das ist meine Entschuldigung dafür, dass ich dir das Wochenende gestohlen habe.
 
@@ -188,8 +188,8 @@
 3. **während + 종속절** – *während ihr verhandelt habt.*
 4. **dass-Satz mit Grund** – *dass ich dir das Wochenende gestohlen habe.*
 5. **Perfekt von nachdenken / erfahren** – *Ich habe nachgedacht.* / *Sie hat es vor einer Stunde erfahren.*
-6. **nicht + 동사: nicht stressen** – 구어 *nicht stressen* = 서두르지 않기.
-7. **Dativ: behandeln (+Akk.)** – *Er behandelt dich gut.*
+6. **sich stressen** – *Ich will mich nicht stressen.* 구어로 “괜히 스트레스받다, 쫓기듯 하다”.
+7. **Akkusativ: behandeln (+Akk.)** – *Er behandelt dich gut.*
 
 ---
 
@@ -211,9 +211,9 @@
 
 **Lena:** Du bist der Köbes, der „Dat is dat Letzte“ sagt und trotzdem das nächste Glas bringt.
 
-**Jonas:** Das ist wunderschön. Ich hänge es in mein Studio. In Berlin. Oder in Köln. Wo immer es steht.
+**Jonas:** Das ist wunderschön. Ich hänge sie in mein Studio. In Berlin. Oder in Köln. Wo immer es steht.
 
-**Lena:** Es bleibt dort, wo du bist. Das ist der Sinn von Bildern.
+**Lena:** Sie bleibt dort, wo du bist. Das ist der Sinn von Bildern.
 
 **Jonas:** Ich schreibe dir jeden Tag. Auch wenn nichts passiert. Nur einen Satz.
 
@@ -405,4 +405,4 @@
 - **Sütterlin:** 1915~1941년 학교에서 가르친 필기체. 현대에는 읽는 사람이 드물다.
 
 **다음 화 예고 (2부 4화)**
-Radio Spree의 폐국 소식에 Jonas의 계산이 완전히 바뀐다. Falk는 알고 있었던 걸까? Lena는 Herr Wegener를 만나러 가고, Jonas는 쾰른 호텔 로비에서 처음으로 어머니에게 전화를 건다.
+Radio Spree의 폐국 소식에 Jonas의 계산이 완전히 바뀐다. Falk는 알고 있었던 걸까? Lena는 Herr Wegener를 만나러 가고, Jonas는 쾰른 호텔 로비에서 오랜만에 어머니에게 전화를 건다.

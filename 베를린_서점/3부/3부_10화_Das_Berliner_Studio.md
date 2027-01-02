@@ -1,9 +1,9 @@
 # 3부 10화 · Das Berliner Studio (베를린 스튜디오)
 
 **배경:** 4월 12일(월) 낮~밤, 4월 20일(화), 베를린 — 오버쇠네바이데의 «Funkhaus», 맞은편 카페, 쾨페니커 거리의 «Kowalskis Buchhandlung» 뒷방
-**인물:** **Lena Vogt** · **Jonas Brandt** (Dirk, Selin, Herr Falk, Herr Pohl, Frau Brüggemann, Frau Kowalski, Frau Demir, Dr. Schäfer, 청취자들은 대사 없이 등장하며, 그들의 말은 두 사람이 전달한다)
+**인물:** **Lena Vogt** · **Jonas Brandt** (Dirk, Selin, Herr Falk, Herr Pohl, Frau Brüggemann, Frau Kowalski, Frau Demir, Dr. Schäfer, Herr Wegener, 청취자들은 대사 없이 등장하며, 그들의 말은 두 사람이 전달한다)
 **난이도:** A2 ~ B2 (일부 C1)
-**이전 줄거리:** Lena는 5월 3일부터 4주간 리스본에 가기로 했고, Jonas는 4월 12일부터 베를린 스튜디오에서 «Nachtschicht Berlin»을 진행한다. 첫 방송에서 읽을 쪽지를 Lena가 쓰기로 했다.
+**이전 줄거리:** Lena는 5월 3일부터 6주간 리스본에 가기로 했고, Jonas는 4월 12일부터 베를린 스튜디오에서 «Nachtschicht Berlin»을 진행한다. 첫 방송에서 읽을 쪽지를 Lena가 쓰기로 했다.
 
 ---
 
@@ -362,7 +362,7 @@
 - **Zettelkasten Berlin e.V.** – 협회 이름. 목적: “말하지 못하는 사람들의 이야기를 듣는 것.”
 - **Wir sind im grünen Bereich.** – “문제없는 범위예요.”
 - **Das ist zu viel Ehre. – Es ist nicht zu viel, es ist zu wenig.** – “과분합니다. – 과분하긴요, 오히려 모자라죠.”
-- **Siebenundzwanzig Jahre lang hatte ich einen Laden. Heute habe ich eine Familie.** – “27년 동안 가게였는데 오늘은 가족이 생겼어요.”
+- **Siebenundzwanzig Jahre lang hatte ich einen Laden. Heute habe ich eine Familie.** – “27년 동안 가진 건 가게였는데, 오늘은 가족이 생겼어요.”
 - **Ich habe einen Antrag.** – “발의할 안건이 있습니다.”
 - **Das wäre mir eine Ehre.** – “영광이겠습니다.”
 - **Es bleibt nicht viel Zeit. Aber es reicht, wenn man sie gut nutzt.** – “시간은 많지 않지만 잘 쓰면 충분해.”
@@ -373,7 +373,7 @@
 2. **Passiv mit werden + Partizip** – *dass Herr Pohl zum Ehrenmitglied ernannt wird.*
 3. **sollen (Absicht im Antrag)** – *Das erste Projekt soll ein Bilderbuch sein.*
 4. **Relativsatz** – *Die Geschichte der beiden, die Heu auf dem Dachboden gesammelt haben.*
-5. **Genitiv: der beiden Kinder** – 복수 2격.
+5. **Genitiv Plural** – *die Geschichte der beiden* (두 사람의 이야기). 복수 2격.
 6. **Konjunktiv II (Ehre)** – *Das wäre mir eine Ehre.*
 7. **wenn … dann (Betonung)** – *Wenn dieses Zimmer ein Zuhause hat, dann bin ich hier.*
 

@@ -1,7 +1,7 @@
 # 4부 2화 · Die Schublade (서랍)
 
-**배경:** 5월 4일(화)~5일(수), 리스본 알파마의 집, 영상통화(베를린 베딩), 에스트렐라 정원과 온실, 저녁의 테라스
-**인물:** **Lena Vogt** · **Jonas Brandt** (Renate, Hajü, Clara, Dona Amélia, 정원사 할아버지, Herr Falk, Dirk는 대사 없이 등장하며, 그들의 말은 두 사람이 전달한다)
+**배경:** 5월 4일(화)~5일(수), 리스본 알파마의 집, 영상통화(베를린 베딩), 에스트렐라 정원과 온실, 아침의 발코니
+**인물:** **Lena Vogt** · **Jonas Brandt** (Renate, Hajü, Clara, Dona Amélia, Tia Graça, 정원사 Tiago, Herr Falk는 대사 없이 등장하며, 그들의 말은 두 사람이 전달한다)
 **난이도:** A2 ~ B2 (일부 C1)
 **이전 줄거리:** 리스본에 도착한 첫날 밤, 달리아 화분 속에서 Hajü의 쪽지가 나왔다. “온실 서랍에 Lena에게 쓴 편지가 있다. 엄마에게 언제 때가 되었는지 물어라.” 두 사람은 다음 날 Renate에게 전화하기로 했다.
 
@@ -101,7 +101,7 @@
 
 ## Szene 2 – Der Brief (편지)
 
-**Jonas:** Ich spüre, wie du kurz innehältst, bevor du das zweite Blatt öffnest. Auf dem Balkon wird es warm. Dona Amélia singt irgendwo im Haus bei der Hausarbeit, leise und schief, und der Duft von Knoblauch zieht durch die Tür. Es ist ein Morgen, in dem man jemandem etwas Schweres vorliest und gleichzeitig Suppe riecht.
+**Jonas:** Ich spüre, wie du kurz innehältst, bevor du das zweite Blatt öffnest. Auf dem Balkon wird es warm. Dona Amélia singt irgendwo im Haus bei der Hausarbeit, leise und schief, und der Duft von Knoblauch zieht durch die Tür. Es ist ein Morgen, an dem man jemandem etwas Schweres vorliest und gleichzeitig Suppe riecht.
 
 **Lena:** Ich lese weiter: „Ich bin zurückgekehrt, weil ich deine Mutter vermisst habe, obwohl ich sie damals noch gar nicht kannte. Ich habe sie an einem Winterabend 1985 an der Bushaltestelle getroffen, im Schneeregen. Sie trug einen gelben Schirm. Ich ahnte nicht, dass sie in meinem Leben so viel Platz einnehmen würde.“
 
@@ -194,7 +194,7 @@
 
 ## Szene 3 – Jardim da Estrela (에스트렐라 정원)
 
-**Lena:** Nachmittag, sechzehn Uhr. Clara hat uns mit dem Auto abgeholt. Wir fahren die steile Rua da Madalena hinunter, dann über den Platz Camões und den Berg wieder hinauf. Sie sagt, sie habe mit ihrer Tante Graça telefoniert, die vor dreißig Jahren in den Gewächshäusern gearbeitet habe. Sie wisse etwas, wolle aber lieber persönlich erzählen.
+**Lena:** Nachmittag, sechzehn Uhr. Clara hat uns mit dem Auto abgeholt. Wir fahren die steile Rua da Madalena hinunter, dann über die Praça de Camões und den Berg wieder hinauf. Sie sagt, sie habe mit ihrer Tante Graça telefoniert, die vor dreißig Jahren in den Gewächshäusern gearbeitet habe. Sie wisse etwas, wolle aber lieber persönlich erzählen.
 
 **Jonas:** Wir steigen vor dem Park aus. Er ist größer, als ich dachte: Palmen, Magnolien, Bambus, ein kleiner See mit Enten. In der Mitte ein achteckiger Pavillon, in dem ein Mann Akkordeon übt. Kinder jagen sich auf den Kieswegen. Alte Männer sitzen auf Bänken und lesen Zeitung. Es ist ein Park wie aus einem Kinderbuch.
 
@@ -220,15 +220,15 @@
 
 **Lena:** Graça nimmt uns mit zu einer Bank im Gewächshaus, wo ein kleiner Tisch steht. Sie holt ein Glas mit Zitronenwasser und einen Teller mit Keksen. Sie erzählt, und Clara übersetzt, Satz für Satz. Sie sagt: „Joaquim ist vor zwanzig Jahren gestorben. Aber er hat einen Sohn, Tiago, der noch hier arbeitet.“
 
-**Jonas:** Ein Sohn! Ich merke, wie dein Herz klopft. Ich sage: „Und wo ist er?“ Graça zeigt auf den hinteren Teil des Gewächshauses, hinter dem Vorhang aus Lianen. Sie sagt: „Er ist da hinten und pflegt die Dahlien. Es ist die einzige Pflanze, die er mit Hingabe gießt, weil sein Vater es ihm aufgetragen hat.“
+**Jonas:** Ein Sohn! Ich merke, wie dein Herz klopft. Ich sage: „Und wo ist er?“ Graça zeigt auf den hinteren Teil des Gewächshauses, hinter dem Vorhang aus Lianen. Sie sagt: „Er ist da hinten und pflegt die Dahlien. Es sind die einzigen Pflanzen, die er mit Hingabe gießt, weil sein Vater es ihm aufgetragen hat.“
 
 **Lena:** Ich schaue auf den Vorhang aus Lianen und stelle fest, dass ich plötzlich nicht gehen kann. Meine Beine sind schwer wie Blei. Ich sage zu dir: „Ich kann nicht.“ Du sagst: „Du musst nicht allein gehen. Ich komme mit.“ Und ich weiß, dass ich es schaffe.
 
-**Jonas:** Wir gehen zusammen, Hand in Hand, durch die Lianen. Dahinter liegt ein kleiner, sonniger Raum mit einem Glasdach. Es riecht nach Erde. Auf Holzregalen stehen hundert Töpfe, jeder mit einer Dahlie in verschiedenen Stadien. Manche sind kaum zu erkennen, andere haben schon Knospen. Und in der Mitte steht ein Mann.
+**Jonas:** Wir gehen zusammen, Hand in Hand, durch die Lianen. Dahinter liegt ein kleiner, sonniger Raum mit einem Glasdach. Es riecht nach Erde. Auf Holzregalen stehen hundert Töpfe, jeder mit einer Dahlie, in ganz verschiedenen Stadien. Manche sind kaum zu erkennen, andere haben schon Knospen. Und in der Mitte steht ein Mann.
 
-**Lena:** Er ist Ende fünfzig, kräftig, mit einem grauen Bart und einer blauen Schürze. Er hält eine kleine Schere in der Hand und beschneidet gerade eine Pflanze. Er hat Joaquims Nase, vielleicht auch den Mund, obwohl ich Joaquim nur aus dem Brief kenne. Er blickt auf und sieht uns an, fragend.
+**Lena:** Er ist Ende fünfzig, kräftig, mit einem grauen Bart und einer blauen Schürze. Er hält eine kleine Schere in der Hand und beschneidet gerade eine Pflanze. Vielleicht hat er Joaquims Nase oder seinen Mund, aber ich kenne Joaquim ja nur aus dem Brief. Er blickt auf und sieht uns an, fragend.
 
-**Jonas:** Ich überlasse dir das Reden. Clara steht hinter uns und flüstert die Übersetzung, aber du sagst zuerst, selbst, auf Portugiesisch, drei Wörter: „Bom dia, Senhor Tiago.“ Er lächelt, wenn auch verwundert, weil eine Fremde seinen Namen kennt. Dann sagst du, auf Deutsch, und Clara übersetzt jeden Satz.
+**Jonas:** Ich überlasse dir das Reden. Clara steht hinter uns und flüstert die Übersetzung, aber du sagst zuerst, selbst, auf Portugiesisch, vier Wörter: „Bom dia, Senhor Tiago.“ Er lächelt, wenn auch verwundert, weil eine Fremde seinen Namen kennt. Dann sagst du, auf Deutsch, und Clara übersetzt jeden Satz.
 
 **Lena:** Ich sage: „Mein Name ist Lena Vogt. Mein Vater heißt Hans-Jürgen. Er war im Sommer 1985 hier. Er hat von Ihrem Vater die Rainha Negra bekommen. Er hat mir einen Brief geschrieben und gesagt, ich soll Ihnen sagen: Der Deutsche, der 1985 die Königin bekommen hat, hat Grüße geschickt.“
 
@@ -255,7 +255,7 @@
 | matt | 흐릿한 | |
 | anlernen | 가르쳐 일을 익히게 하다 | |
 | schlaksig | 껑충하게 마른 | |
-| das Halstuch | 목도리 | |
+| das Halstuch | 스카프 | |
 | verlegen | 쑥스러운 | |
 | die Hingabe | 헌신 | *mit Hingabe* |
 | die Liane, -n | 덩굴 | |
@@ -305,7 +305,7 @@
 
 **Jonas:** Regel vierzehn: Große Entscheidungen nur bei Tageslicht und mit vollem Magen. Ich unterschreibe sie sofort. Ich glaube, die Hälfte aller Fehlentscheidungen in meinem Leben habe ich nachts um drei getroffen, mit einem leeren Magen und einem vollen Kopf.
 
-**Lena:** Ich lese: „Frau Vogt, falls sie diese Mail mitliest, was ich vermute, sei ihr gesagt: Ein reisendes Studio braucht eine reisende Illustratorin. Der Konzern wäre bereit, für jede Station ein Kinderbuch oder eine Graphic Novel in Auftrag zu geben. Ich spreche nicht als Chef, sondern als Mensch, der ihre Füchse mag.“
+**Lena:** Ich lese: „Was Frau Vogt betrifft: Falls sie diese Mail mitliest, was ich vermute, sei ihr gesagt: Ein reisendes Studio braucht eine reisende Illustratorin. Der Konzern wäre bereit, für jede Station ein Kinderbuch oder eine Graphic Novel in Auftrag zu geben. Ich spreche nicht als Chef, sondern als Mensch, der ihre Füchse mag.“
 
 **Jonas:** Falk hat dich mit hineingeschrieben! Ich wusste nicht, dass er das tut. Er weiß also, wie wir uns verhalten. Er weiß, dass ich dich nicht zurücklassen würde. Und das heißt, dass dieses Angebot kein Entweder-oder ist, sondern ein Sowohl-als-auch.
 
@@ -323,7 +323,7 @@
 
 **Lena:** Ich rufe ihn an. Nein, ich schreibe ihm zuerst einen Zettel: „Papa, wir haben Tiago getroffen. Er hat uns ein Foto gegeben. Der Deutsche kommt wieder. Ich rufe dich an, wenn ich weiß, wie ich es sagen soll.“ Ich lese ihn dir vor, und du sagst, ob es zu viel ist.
 
-**Jonas:** Es ist nicht zu viel. Es ist genau richtig. Es klingt wie du. Es klingt wie er. Es klingt nach einer Familie, die ihre Gefühle in kurze Sätze packt. Schick ihn ab, und dann gehen wir frühstücken. Ich habe das Gefühl, ich könnte einen ganzen Bäcker leeren.
+**Jonas:** Es ist nicht zu viel. Es ist genau richtig. Es klingt wie du. Es klingt wie er. Es klingt nach einer Familie, die ihre Gefühle in kurze Sätze packt. Schick ihn ab, und dann gehen wir frühstücken. Ich habe das Gefühl, ich könnte eine ganze Bäckerei leer essen.
 
 **Lena:** Ich auch. Aber vorher noch etwas: Ich möchte dir danken. Dafür, dass du die Mail sofort gezeigt hast. Dass du mich geweckt hast, anstatt es alleine zu tragen. Das war Regel eins und Regel acht in einem. Ich fühle mich geliebt, weil du mir etwas anvertraust.
 

@@ -25,7 +25,7 @@
 
 **Lena:** Guten Abend, Clara. Nein: guten Morgen, Neujahr, wie auch immer. Was möchtest du sagen?
 
-**Jonas:** Sie sagt: „Ich bin die Frau, deren Zettel in einem Buch lag. Vor sechzehn Jahren hat jemand ihn geschrieben, und er hat mein Leben verändert. Heute möchte ich allen sagen: Schreibt den Zettel. Und gebt ihn weiter.“
+**Jonas:** Sie sagt: „Ich bin die Frau, deren Zettel in einem Buch lag. Vor sechzehn Jahren hat ihn jemand geschrieben, und er hat mein Leben verändert. Heute möchte ich allen sagen: Schreibt den Zettel. Und gebt ihn weiter.“
 
 **Lena:** Thomas steht neben ihr und schweigt. Er hat die Hand auf ihrer Schulter. Er sagt: „Ich habe es damals aufgeschrieben, weil ich es nicht sagen konnte. Heute sage ich es: Ich liebe dich, Clara. Nach sechzehn Jahren und nach dreizehn Jahren Ehe.“
 
@@ -88,7 +88,7 @@
 
 **문법 포인트**
 
-1. **Genitiv 관계대명사** – *„die Frau, deren Zettel in einem Buch lag“* (4화 복습)
+1. **Genitiv 관계대명사** – *„die Frau, deren Zettel in einem Buch lag“* (1부 4화 복습)
 2. **Konjunktiv I (인용)** – *„Er sagt, …“* 과 직설법 혼용(구어).
 3. **Relativsatz: das stillste Neujahr, das ich je gehört habe** – 최상급 + je.
 4. **weil + Präteritum** – *weil ich es nicht sagen konnte.*
@@ -263,7 +263,7 @@
 - **Radio hört weiter, als man glaubt.** – “라디오는 생각보다 멀리 듣는다.”
 - **Die Hand, die schreibt, gehört mir.** – “글을 쓰는 손은 내 것이다.”
 - **Alles falsch herum lernen, um es richtig zu drucken.** – “제대로 찍으려면 모든 걸 거꾸로 배워야 한다.”
-- **Ich sage dir Bescheid.** – (2화 복습) 입에 낀 양귀비 씨 약속의 회수.
+- **Ich sage dir Bescheid.** – (1부 2화 복습) 입에 낀 양귀비 씨 약속의 회수.
 - **Wir senden nicht mehr. Aber wir hören nicht auf.** – “방송은 끝났지만 멈추진 않는다.”
 - **Es war ein Versprechen.** – “약속이었어요.”
 
@@ -287,7 +287,7 @@
 
 **Lena:** Herr Falk kommt auf uns zu. Er sagt: „Herr Brandt, Sie haben mich heute Nacht überzeugt. Und ich habe etwas zu verschenken.“
 
-**Jonas:** Er gibt mir einen Umschlag. Er sagt: „Öffnen, wenn Sie in Köln sind.“ Es ist ein Zettel. Von ihm. Er hat einen Zettel geschrieben.
+**Jonas:** Er gibt mir einen Umschlag. Er sagt: „Öffnen, wenn Sie nach Köln fahren.“ Es ist ein Zettel. Von ihm. Er hat einen Zettel geschrieben.
 
 **Lena:** Herr Falk, der Mann mit der Fliege, hat einen Zettel geschrieben! Das ist der Beginn einer neuen Epoche.
 
@@ -376,7 +376,7 @@
 2. Das ist nicht genug. (그것으론 부족해요)
 3. Das ist das beste Heu, das ich anbieten kann. (줄 수 있는 최고의 것이에요)
 4. Das ist so schön, dass es wehtut. (아프도록 아름다워요)
-5. Sie haben als Erste angerufen und als Letzte aufgelegt. (가장 먼저 걸어 가장 나중에 끊었어요)
+5. Sie haben nur ein Wort gesagt und sofort aufgelegt. (딱 한 마디만 하고 바로 끊으셨죠)
 6. Eine Pause, die niemand geplant hat. (아무도 계획하지 않은 침묵)
 7. „Danke“ ist das kürzeste Gedicht der Welt. (‘고맙다’는 세상에서 가장 짧은 시)
 8. Radio hört weiter, als man glaubt. (라디오는 생각보다 멀리 듣는다)

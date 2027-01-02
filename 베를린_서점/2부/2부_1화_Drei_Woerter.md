@@ -133,9 +133,9 @@
 
 **Lena:** Gut. Dann zähl runter: Drei, zwei, eins.
 
-**Jonas:** Ich habe deinen Zettel. Er steckt zwischen den ersten beiden Seiten. Er ist gefaltet wie ein Papierflieger.
+**Jonas:** Ich habe deinen Zettel. Er steckt zwischen den ersten beiden Blättern. Er ist gefaltet wie ein Papierflieger.
 
-**Lena:** Ich habe deinen. Er steckt zwischen Seite zweihundertzwanzig und zweihunderteinundzwanzig. Er ist in Viertel gefaltet. Sehr ordentlich. Sehr Jonas.
+**Lena:** Ich habe deinen. Er steckt zwischen Seite zweihundertzwanzig und zweihunderteinundzwanzig. Er ist auf ein Viertel zusammengefaltet. Sehr ordentlich. Sehr Jonas.
 
 **Jonas:** Wer liest zuerst?
 
@@ -166,7 +166,7 @@
 | die Drohung, -en | 협박 | |
 | der Papierflieger | 종이비행기 | |
 | falten | 접다 | *gefaltet* |
-| das Viertel | 4분의 1 | *in Viertel gefaltet* |
+| das Viertel | 4분의 1 | *auf ein Viertel gefaltet* |
 | die Tanzfläche | 무도장 | |
 | kitschig | 신파적인 | |
 
@@ -259,7 +259,7 @@
 | besiegeln | 확정짓다, 봉인하다 | |
 | genehmigen | 허가하다 | |
 | der Rheinländer | 라인란트 사람 | |
- jeck | 살짝 제정신이 아닌, 흥에 겨운 (쾰른 사투리) | *Karneval* 문화 |
+| jeck | 살짝 제정신이 아닌, 흥에 겨운 (쾰른 사투리) | *Karneval* 문화 |
 | das Gegenteil | 반대 | |
 | aufwärmen | 데우다, 몸 풀다 | |
 | der Himmel | 하늘 | *Himmel un Ääd* |

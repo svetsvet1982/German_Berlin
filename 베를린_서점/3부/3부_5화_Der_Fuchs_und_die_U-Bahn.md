@@ -148,7 +148,7 @@
 
 **Jonas:** Ich halte den Atem an. Du sagst: „Ich weiß es noch nicht.“ Sie sagt: „Das ist die ehrlichste Antwort.“
 
-**Lena:** Mein Herz macht Purzelbäume. Und du bist dabei.
+**Lena:** Mein Herz schlägt Purzelbäume. Und du bist dabei.
 
 **Jonas:** Ich bin dabei, solange du mich lässt.
 
@@ -231,7 +231,7 @@
 
 **Lena:** Genau. Die Männer in meiner Familie warten und schweigen. Und die Frauen fragen: „Willst du hereinkommen?“ Das ist unser Gesetzbuch.
 
-**Jonas:** Dann frage ich dich auch. Hier, im Blumenladen, an Valentinstag, in einer grünen Schürze. Willst du hereinkommen? In mein Leben, nach Köln, nach Berlin, wohin auch immer?
+**Jonas:** Dann frage ich dich auch. Hier, im Blumenladen, am Valentinstag, in einer grünen Schürze. Willst du hereinkommen? In mein Leben, nach Köln, nach Berlin, wohin auch immer?
 
 **Lena:** Das ist keine Frage, das ist eine Einladung. Und meine Antwort ist: Ich bin schon drin. Ich stehe seit dem Alex in deinem Leben, Hand in Hand.
 
@@ -314,7 +314,7 @@
 
 **Lena:** Dann lese ich ihn. Dann lese ich ihn in deiner Stimme, wie bei Hanna.
 
-**Jonas:** Mein Zug fährt um zwanzig Uhr. Ich muss los. Ich habe die Tasche. Die Tulpen bleiben bei dir. Und der Fuchsstempel bleibt bei dir.
+**Jonas:** Mein Zug fährt um achtzehn Uhr. Ich muss los. Ich habe die Tasche. Die Tulpen bleiben bei dir. Und der Fuchsstempel bleibt bei dir.
 
 **Lena:** Und das, was du mir nicht sagst, bleibt bei dir. Ich möchte nicht, dass es ein Stein wird.
 

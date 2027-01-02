@@ -365,14 +365,14 @@
 - **Dann ist es beschlossen.** – “그럼 정해진 거예요.”
 - **Ich habe immerhin die Nudeln gerettet.** – “그래도 파스타는 구했잖아요.”
 - **Das ist ein Satz, den ich mir merken muss.** – “적어 둬야 할 문장이네요.”
-- **Du schenkst mir heute schon den dritten.** – “오늘만 세 번째 선물을 주네요.”
+- **Du schenkst mir heute schon den dritten.** – “오늘 벌써 세 번째 명문장을 선물하네요.”
 - **Wir hätten auch ohne Schal einen Grund.** – “목도리 없어도 이유는 있었을 텐데요.”
 - **weniger verzweifelt wirken** – “덜 절박해 보이다.”
 - **Bis Sonntag.** – “일요일에 봐요.”
 
 **문법 포인트**
 
-1. **bis + 시간** – *bis Sonntag* (요일 앞에 *am*이나 관사를 쓰지 않는다).
+1. **bis + 시간** – *bis Sonntag* (요일 앞에 *am*을 붙이지 않고 보통 관사 없이 쓴다).
 2. **wiedersehen** – *sich wiedersehen* “다시 만나다.”
 3. **Konjunktiv I (인용)** – *„sie sei die Tochter einer Blumenhändlerin“*.
 4. **Konjunktiv II (가정)** – *„Wir hätten auch ohne Schal einen Grund.“*

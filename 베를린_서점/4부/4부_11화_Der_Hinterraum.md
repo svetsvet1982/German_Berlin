@@ -37,7 +37,7 @@
 
 **Jonas:** Wir fahren durch Neukölln, am Hermannplatz vorbei, durch Kreuzberg und am Alex vorbei. Ich sehe die Weltzeituhr im Regen. Dort stehen drei Touristen mit einem Schirm. Ich winke ihnen zu, ohne dass sie es sehen. Frau Kowalski sieht mich an und lächelt wissend. Sie sagt nichts. Aber ich merke, dass sie alles weiß.
 
-**Lena:** Das Taxi hält vor der Buchhandlung in der Köpenicker Straße. Das Schaufenster ist geschmückt mit Girlanden aus Zetteln, wie in Lissabon, nur mit Berliner Humor: Ein Schild lautet: „Hier wird zugehört. Auch ohne Termin.“ Ich steige aus und bleibe stehen. Mir kommen die Tränen.
+**Lena:** Das Taxi hält vor der Buchhandlung in der Köpenicker Straße. Das Schaufenster ist geschmückt mit Girlanden aus Zetteln, wie in Lissabon, nur mit Berliner Humor: Auf einem Schild steht: „Hier wird zugehört. Auch ohne Termin.“ Ich steige aus und bleibe stehen. Mir kommen die Tränen.
 
 **Jonas:** Wir betreten den Laden. Es riecht nach altem Papier, Kaffee und Holz. Alles ist wie früher, und alles ist anders. Das Regal mit den Fuchsbüchern steht jetzt im Eingang, daneben die Zettelwand, jetzt dreimal so groß. Und an der Rückwand eine Tür, die ich gut kenne: die zum Hinterraum.
 
@@ -47,7 +47,7 @@
 
 **Lena:** Ich gehe durch den Raum, berühre die Tischkanten, die Fensterbänke, den Boden. Auf einem der Tische liegt ein Zettel: „Platz für Lena. Willkommen.“ Daneben steht ein Topf mit einer Dahlie, rot und orange, schon halb in Blüte. Ich beuge mich zu ihr und rieche daran. Sie duftet nach Erde und Regen.
 
-**Jonas:** Hajü ist ans Fenster getreten und blickt in den Hof. Dort, in der Mitte, steht ein Beet, frisch angelegt, mit einem Dutzend Pflanzen. Ich erkenne die Königin, die Papa vor ein paar Tagen gepflanzt hat, schon kniehoch. Neben ihr, im selben Beet, steht ein Holzschild: „Rainha Negra, Berlin-Linie, gepflanzt am 10. Juni.“
+**Jonas:** Hajü ist ans Fenster getreten und blickt in den Hof. Dort, in der Mitte, steht ein Beet, frisch angelegt, mit einem Dutzend Pflanzen. Ich erkenne die Königin, die er vor ein paar Tagen gepflanzt hat, schon kniehoch. Neben ihr, im selben Beet, steht ein Holzschild: „Rainha Negra, Berlin-Linie, gepflanzt am 10. Juni.“
 
 **Lena:** Papa dreht sich zu mir um und sagt: „Das ist die Linie, die du führst. Du musst sie nicht gießen. Sie wächst von allein. Aber ab und zu musst du mit ihr reden.“ Er räuspert sich. „Und manchmal auch mit mir.“ Ich nehme seine Hand und küsse sie. Er wird rot.
 
@@ -178,13 +178,13 @@
 - **Es ist unser Zettelkasten, lange vor dem Zettelkasten.** – “쪽지함 이전의 쪽지함.”
 - **Die Einzigen, die das Haus geliebt haben. Alle anderen haben nur Miete bezahlt.** – 관리인의 평.
 - **Danke, dass du uns gehört hast.** – 문에 붙인 작별 쪽지.
-- **Dankbar. Beides zugleich.** – “고마워. 둘 다 동시에.”
+- **Dankbar. Beides zugleich.** – “감사한 마음이야. 둘 다 동시에.”
 - **Ach, gnädige Frau.** – “아이고, 사모님.” (겸손한 사양)
 
 **문법 포인트**
 
 1. **Konjunktiv II – ich wäre** – *Ich habe gedacht, ich wäre traurig.* (예상)
-2. **als sei sie aus Glas** – 비교 접속법 I.
+2. **als sei er aus Glas** – 비교 접속법 I.
 3. **Relativsatz** – *die Einzigen, die das Haus geliebt haben.*
 4. **Perfekt für Rückschau** – *Er hat hier zwanzig Jahre gearbeitet.*
 5. **Anrede (호칭)** – *Ach, gnädige Frau.*
@@ -211,7 +211,7 @@
 
 **Jonas:** Ich sage: „Ich habe es gehört. Aus unserer Wohnung in Lissabon, jeden Abend. Du hast gut gesendet, Dirk.“ Er wird rot, wie ein Schuljunge. „Ich habe nur die Regler bedient“, sagt er. „Die Stimme war Selin.“ Selin steht in der Tür des Regieraums, grinst und macht eine Verbeugung wie eine Primadonna.
 
-**Lena:** Wir betreten das Studio. Der Raum ist größer, als ich ihn in Erinnerung hatte, mit hoher Decke und breiten Fenstern. Auf dem Tisch steht ein Blumenstrauß, daneben eine Torte mit Zuckerguss, auf dem ein kleiner Fuchs mit Kopfhörern sitzt. Ich muss lachen. „Wer hat den gebacken?“ Selin: „Frau Yilmaz. Mit Zimt.“
+**Lena:** Wir betreten das Studio. Der Raum ist größer, als ich ihn in Erinnerung hatte, mit hoher Decke und breiten Fenstern. Auf dem Tisch steht ein Blumenstrauß, daneben eine Torte mit Zuckerguss, auf dem ein kleiner Fuchs mit Kopfhörern sitzt. Ich muss lachen. „Wer hat die gebacken?“ Selin: „Frau Yilmaz. Mit Zimt.“
 
 **Jonas:** Ich setze mich auf meinen Stuhl, zum ersten Mal seit sechs Wochen. Er ist weich und vertraut. Die Kopfhörer liegen auf dem Tisch, die Regler glänzen, die rote Lampe hängt unter der Decke. Ich lege die Hände auf die Tischplatte und schließe die Augen. Es ist, als würde ich nach einer langen Reise den eigenen Körper wieder anziehen.
 

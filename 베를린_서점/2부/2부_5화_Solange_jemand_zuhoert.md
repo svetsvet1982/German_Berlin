@@ -9,11 +9,11 @@
 
 ## Szene 1 – Der Wetteransager (일기예보 담당)
 
-**Lena:** Da sind wir. Zwei Stunden zu spät und ohne Entschuldigung. Herr Wegener öffnet die Tür und sagt: „Pünktlich zum Abendbrot.“
+**Lena:** Da sind wir. Drei Stunden zu spät und ohne Entschuldigung. Herr Wegener öffnet die Tür und sagt: „Pünktlich zum Abendbrot.“
 
 **Jonas:** Er hat Brote geschmiert. Mit Leberwurst. Ich werde höflich lächeln und Leber essen.
 
-**Lena:** Leber ist dein Dealbreaker. Ich rette dich: Ich esse deine Leberwurst.
+**Lena:** Leber ist doch unser Dealbreaker. Aber ich rette dich: Ich opfere mich und esse deine Leberwurst.
 
 **Jonas:** Danke. Da sitzt er: Herr Pohl. Er hat einen Spazierstock, einen Schal mit Schottenmuster und eine Stimme, die … Moment, hör zu.
 
@@ -74,7 +74,7 @@
 | der Bass | 저음 | |
 | einrahmen | 액자에 넣다 | |
 | die Auszeichnung | 상, 영예 | |
- die Kreide | 분필 | 1부 9화 복습 |
+| die Kreide | 분필 | 1부 9화 복습 |
 | der Rat | 조언 | *einen Rat geben* |
 | das Lebewohl | 작별 인사 | 고어적 |
 | das Schnittchen | 작은 샌드위치 | |
@@ -141,7 +141,7 @@
 
 **Jonas:** Eine Beziehung zum Bezirksamt über Blumen. Das ist Berliner Politik in Reinform.
 
-**Lena:** Siehst du, Mama ist auch für etwas gut. Wer versorgt eigentlich die Leute über zwölf Stunden?
+**Lena:** Siehst du, Mama ist auch für etwas gut. Wer versorgt eigentlich die Leute zwölf Stunden lang?
 
 **Jonas:** Frau Kowalski backt Mohnkuchen für fünfzig Personen. Der Späti an der Ecke spendiert das Wasser. Und gestern hat Herr Falk angerufen.
 
@@ -165,7 +165,7 @@
 | der Verantwortliche | 책임자 | |
 | die Kampagne, -n | 캠페인 | |
 | der Hashtag | 해시태그 | |
- die Genehmigung | 허가 | 2부 1화 *genehmigen* |
+| die Genehmigung | 허가 | 2부 1화 *genehmigen* |
 | die Außenübertragung | 야외 중계 | |
 | die Weltzeituhr | 세계시계 | 알렉산더 광장의 명물 |
 | der Wohnwagen | 캠핑카 | |

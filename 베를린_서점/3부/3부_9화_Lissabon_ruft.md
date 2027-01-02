@@ -118,7 +118,7 @@
 
 **Lena:** Ich schaue auf das Blatt, auf dem ich die Bedingungen notiert habe. Sie schweigt einen Moment. Ich höre das Rauschen der Leitung. Ich denke: Jetzt sagt sie nein. Aber dann sagt sie: „Frau Vogt, ich akzeptiere. Ich habe Kinder. Ich weiß, wie wichtig es ist, nach Hause zu fahren.“
 
-**Jonas:** Ich schlage mir die Hand vor den Mund, um nicht laut zu jubeln. Du hebst den Daumen, den halb tauben, und ich sehe, dass du lachst und weinst gleichzeitig. Sie sagt: „Dann ist es abgemacht. Vom dritten Mai bis zum dreißigsten Mai. Ein Appartement in der Alfama ist reserviert.“
+**Jonas:** Ich schlage mir die Hand vor den Mund, um nicht laut zu jubeln. Du hebst den Daumen, den halb tauben, und ich sehe, dass du lachst und weinst gleichzeitig. Sie sagt: „Dann ist es abgemacht. Vom dritten Mai bis zum vierzehnten Juni. Ein Appartement in der Alfama ist reserviert.“
 
 **Lena:** Ich sage: „Vielen Dank. Ich werde Sie nicht enttäuschen.“ Sie sagt: „Das ist gar nicht möglich. Enttäuschen können Sie mich schon längst nicht mehr.“ Ich lache so laut, dass der Mann im Nebenzimmer klopft.
 
@@ -165,7 +165,6 @@
 | das Rauschen | 잡음, 솨솨 소리 | |
 | akzeptieren | 받아들이다 | |
 | enttäuschen | 실망시키다 | |
-| die Enttäuschung | 실망 | |
 | der Vielflieger, - | 자주 비행하는 사람 | |
 | das Gehalt, -¨er | 급여 | |
 | sich verschulden | 빚지다 | |
@@ -175,7 +174,7 @@
 
 - **Bom dia.** – 포르투갈어 “좋은 아침.”
 - **Ich habe die Autorin gefunden, die ich seit Jahren suche.** – “오래 찾던 작가를 만났어요.”
-- **Ich komme. Aber nicht für die ganze Zeit.** – “가겠어요, 다만 전체 기간은 아닙니다.”
+- **Ich komme. Für die ganze Zeit.** – “가겠어요. 전체 기간 동안요.”
 - **Ich akzeptiere.** – “받아들이겠어요.”
 - **Das Wasser macht die Stimmen weicher.** – “물은 목소리를 부드럽게 해요.”
 - **Mir fehlen die Worte.** – “할 말을 잃었어요.”
@@ -257,7 +256,7 @@
 | der Wimpernschlag | 눈 깜빡할 새 | |
 | das Küchentuch | 행주 | |
 | hüten | 지키다, 돌보다 | |
-| zugelassen | 허가된 | |
+| mitspielen | 협조하다, 응해 주다 | 분리동사, 구어 |
 | der Heimtierausweis | 반려동물 여권 | |
 | die Ausdauer | 지구력 | |
 | die Trennung, -en | 이별 | |

@@ -179,13 +179,13 @@
 - **Porto gespart: fünf Pfennig.** – “아낀 우푯값: 5페니히.”
 - **Ich möchte nichts dafür.** – “대가는 필요 없어요.”
 - **Das ist die Methode von Köln.** – “쾰른식 방법이에요.” (손을 잡는 것)
-- **Er trinkt nur zu besonderen Anlässen.** – “특별한 날에만 마셔요.”
+- **Er sagt, er trinke nur zu besonderen Anlässen.** – “특별한 날에만 마신대요.”
 - **Wer nicht weiß, was kommt, hält eine Hand.** – 격언풍 문장.
 
 **문법 포인트**
 
 1. **Konjunktiv I – 간접화법** – *„Er sagt, er schäme sich“*, *„er habe die Sendung gehört“*, *„die Karte sei … gewesen“*.
-2. **ohne + Genitiv/Nomen** – *ohne sein Wissen.*
+2. **ohne + 4격** – *ohne sein Wissen.*
 3. **so alt, dass …** – 결과절.
 4. **Relativsatz: die, die wir haben** – *die erste fehlt: die, die wir haben.*
 5. **Imperativ Sie** – *Nehmen Sie. Lesen Sie vorher.*
@@ -200,7 +200,7 @@
 
 **Lena:** Er konnte die Briefmarke nicht bezahlen? Fünf Pfennig.
 
-**Jonas:** Weiter: „Fünf Pfennig sind ein Brötchen. Ich schreibe dir trotzdem. Ich schicke es später. Wenn ich Arbeit habe, schicke ich alle zusammen.“
+**Jonas:** Weiter: „Fünf Pfennig sind ein Brötchen. Ich schreibe dir trotzdem. Ich schicke die Karte später. Wenn ich Arbeit habe, schicke ich alle zusammen.“
 
 **Lena:** Oh Gott. Er war arbeitslos. 1931. Ich dachte immer, er hätte sich nicht getraut.
 
@@ -277,7 +277,7 @@
 
 **문법 포인트**
 
-1. **Konjunktiv II der Vergangenheit** – *„Ich dachte, er hätte sich nicht getraut.“* / *„Sonst hätte ich Sie nie getroffen.“*
+1. **Konjunktiv II der Vergangenheit** – *„Ich dachte immer, er hätte sich nicht getraut.“* / *„Sonst hätte ich Sie nie getroffen.“*
 2. **Konjunktiv I in Briefen** – *„dass du denkst, ich sei ein Feigling“* (상대가 할 법한 생각을 옮김).
 3. **Perfekt und Präsens in Briefen** – *„Ich habe heute wieder eine Absage bekommen.“* / *„Ich habe Arbeit.“* 편지에서는 현재완료와 현재형을 주로 쓴다.
 4. **bis + 종속절** – *Er hat gewartet, bis er es sich leisten konnte.*

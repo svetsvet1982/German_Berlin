@@ -163,7 +163,7 @@
 | dazurechnen | 포함시키다 | |
 | der Leistungskurs | 심화 과목 | 독일 김나지움 |
 | die Arbeitsteilung | 분업 | |
-| verschreiben (verschrieb) | 잘못 쓰다 | *sich verschreiben* |
+| sich verschreiben (verschrieb sich) | 잘못 쓰다 | *Er hat sich verschrieben.* |
 | die Ziffer, -n | 숫자 | |
 | der Schreibfehler | 잘못 쓴 것 | *sich verschreiben* |
 | das Geheimnis, -se | 비밀 | |
@@ -250,7 +250,7 @@
 |---|---|---|
 | das Etikett, -en | 라벨, 태그 | |
 | einnähen | 안쪽에 꿰매다 | |
-| ausdenken | 지어내다 | *sich etwas ausdenken* |
+| sich ausdenken | 지어내다 | *sich etwas ausdenken* |
 | beinahe | 거의 | = *fast* |
 | die Tanzschule | 댄스 학원 | 독일 10대의 *Tanzkurs* 문화 |
 | der Walzer | 왈츠 | |
@@ -307,7 +307,7 @@
 
 **Lena:** Das ist selten, Herr Radiomoderator. Keine Worte?
 
-**Jonas:** Nur eins: Wow. Das reicht nicht, aber es ist das Einzige, das ich habe.
+**Jonas:** Nur eins: Wow. Das reicht nicht, aber es ist das Einzige, was ich habe.
 
 **Lena:** Du siehst auch gut aus. Der Anzug sitzt perfekt. Und die Krawatte passt zu meinem Kleid, genau wie Herr Demirel gesagt hat.
 

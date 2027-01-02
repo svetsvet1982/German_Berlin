@@ -386,7 +386,7 @@
 **문법 포인트**
 
 1. **um … zu + Infinitiv** – *„Sie ruft an, um mich zu fragen, …“* “~를 묻기 위해 전화한다.” 주어가 같을 때 목적을 나타냄.
-2. **seit + Dativ / 현재형** – *„Die Beziehung ist seit zwei Jahren vorbei.“* *seit* 뒤에는 **3격**: *seit zwei Jahren*, *seit einer halben Stunde*.
+2. **seit + Dativ / 현재형** – *„…, ist meine letzte Beziehung seit zwei Jahren vorbei.“* *seit* 뒤에는 **3격**: *seit zwei Jahren*, *seit einer halben Stunde*.
 3. **Perfekt + trennbare Verben** – *kennengelernt*, *abgemacht*, *vorbeigebracht*. 분리동사의 과거분사는 **ge가 접두사와 어간 사이**에 들어간다 (*kennen+ge+lernt* → **kennengelernt**, *vorbeibringen* → **vorbeigebracht**).
 4. **als ob / als + Konjunktiv II** – *„so tun, als wolltest du es unbedingt haben“* “마치 ~하려는 것처럼.” *als wolltest du …*는 *als ob du es unbedingt haben wolltest*와 같은 뜻, *als* 바로 뒤에서는 **동사가 도치**된다 (B2~C1).
 5. **Konjunktiv II der Vergangenheit** – *„Ich hätte dir das Buch überlassen.“* / *„…, weil ich dich sonst nicht kennengelernt hätte.“* **hätte/wäre + Partizip II** = “~했을 텐데 (하지 않았다).” 과거에 대한 비현실 가정 (B2).

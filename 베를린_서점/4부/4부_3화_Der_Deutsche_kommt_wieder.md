@@ -17,15 +17,15 @@
 
 **Jonas:** Du musst nicht viel sagen, Lena. Ein Mensch, der Erde in den Händen hält, versteht auch ohne Worte. Siehst du, wie er dich ansieht? Er sucht in deinem Gesicht nach Hajü. Er findet ihn in den Augen, und das genügt ihm.
 
-**Lena:** Dann bleibe ich einfach sitzen und lasse ihn suchen. Es ist ein seltsames Gefühl, wenn jemand in einem nach einem anderen sucht. Aber es ist kein unangenehmes. Es ist, als würde ich für einen Moment mein Vater sein, nur damit Tiago nicht allein auf ihn warten muss.
+**Lena:** Dann bleibe ich einfach sitzen und lasse ihn suchen. Es ist ein seltsames Gefühl, wenn jemand in einem nach einem anderen sucht. Aber es ist kein unangenehmes. Es ist, als wäre ich für einen Moment mein Vater, nur damit Tiago nicht allein auf ihn warten muss.
 
-**Jonas:** Das ist wohl die schönste Nachricht, die er seit Jahren bekommen hat. Er steht auf und holt etwas aus einem Regal: einen verwitterten Holzkasten, in dem Karteikarten stecken. Auf jeder Karte steht eine Dahlie, mit Namen, Farbe, Jahr der Aussaat, und Bemerkungen in zittriger Schrift. Sein Vater hat sie angelegt.
+**Jonas:** Das ist wohl die schönste Nachricht, die er seit Jahren bekommen hat. Er steht auf und holt etwas aus einem Regal: einen verwitterten Holzkasten, in dem Karteikarten stecken. Auf jeder Karte steht eine Dahlie, mit Namen, Farbe, Jahr der Pflanzung, und Bemerkungen in zittriger Schrift. Sein Vater hat sie angelegt.
 
 **Lena:** Eine Kartei! Ein Zettelkasten für Blumen. Ich muss lachen, weil mir klar wird, dass es in jeder Familie, die ich liebe, einen Zettelkasten gibt. Tiago blättert und zieht eine Karte heraus. Er liest vor, und Clara übersetzt: „Rainha Negra, 1985, geschenkt an den Deutschen, der die Erde so hält, als wäre sie ein Kind.“
 
 **Jonas:** Ich glaube, Hajü hat nie gewusst, dass sein Lehrer ihm so ein Zeugnis ausgestellt hat. Er hätte es sicher nicht geglaubt. Er hätte gesagt: „Ach was.“ Und dann hätte er den Kopf gesenkt, so wie du jetzt. Wir sollten ihm diese Karte schicken, per Post, als Beweis.
 
-**Lena:** Tiago sagt, er gebe uns die Karte mit. Er habe zwei Kopien, die Originalkarte bleibe im Kasten, aber wir sollten die Kopie mit einem Brief nach Berlin schicken. Er fragt, ob wir ihm beim Schreiben helfen. Er schreibe nicht gut Deutsch, aber er möchte es versuchen.
+**Lena:** Tiago sagt, er gebe uns eine Kopie der Karte mit. Er habe nämlich zwei Kopien, die Originalkarte bleibe im Kasten, aber wir sollten die Kopie mit einem Brief nach Berlin schicken. Er fragt, ob wir ihm beim Schreiben helfen. Er schreibe nicht gut Deutsch, aber er möchte es versuchen.
 
 **Jonas:** Das ist ein wunderbarer Vorschlag. Ich schlage vor, wir schreiben den Brief in drei Sprachen: Portugiesisch von Tiago, Deutsch von uns, und dazwischen ein paar englische Wörter, damit alle etwas verstehen. Clara lacht und nennt es „einen Brief als Salat“. Wir holen Papier und Stifte.
 
@@ -35,7 +35,7 @@
 
 **Lena:** Größer als er! Das kann ich mir vorstellen. Tiago ist nicht klein. Dann fährt er fort: „Ich habe Ihre Tochter heute getroffen. Sie hat Ihre Augen, graue Augen mit grünen Punkten. Sie hat mich angesehen, wie Sie meinen Vater angesehen haben, mit viel Respekt.“ Mir laufen die Tränen über die Wangen.
 
-**Jonas:** Ich reiche dir ein Taschentuch und schreibe weiter. Tiago diktiert: „Mein Vater hat gesagt, der Deutsche kommt wieder. Ich glaube ihm. Wenn Sie kommen, backt meine Frau Ihnen einen Bacalhau, wie Ihre Frau ihn nicht kennt. Und ich zeige Ihnen die Rainha Negra, die Sie 1985 pflanzten. Sie gehört Ihnen.“
+**Jonas:** Ich reiche dir ein Taschentuch und schreibe weiter. Tiago diktiert: „Mein Vater hat gesagt, der Deutsche kommt wieder. Ich glaube ihm. Wenn Sie kommen, kocht meine Frau Ihnen einen Bacalhau, wie Ihre Frau ihn nicht kennt. Und ich zeige Ihnen die Rainha Negra, die Sie 1985 pflanzten. Sie gehört Ihnen.“
 
 **Lena:** Er unterschreibt mit seinem vollen Namen, Tiago Joaquim Ferreira, und malt daneben eine kleine Dahlie. Dann reicht er mir den Stift. Ich soll auch etwas schreiben. Ich überlege lange. Dann schreibe ich auf die Rückseite: „Papa, du musst niemandem etwas beweisen. Aber du darfst kommen.“
 
@@ -116,7 +116,7 @@
 
 **Jonas:** Ich schlage vor, dass Clara ihn durchliest, bevor du unterschreibst. Frau Almeida stimmt zu. Sie sagt, sie schätze es, wenn Autorinnen vorsichtig seien. Sie geht hinaus, um Clara anzurufen. Wir bleiben allein im Büro. Du siehst mich an, lächelst und flüsterst: „Ich kann es nicht glauben.“
 
-**Lena:** Ich kann es wirklich nicht. Vor einem Jahr habe ich in Berlin an Auftragsarbeiten für Zahnpasta-Etiketten gesessen. Jetzt sitze ich in Lissabon und gestalte ein Kinderbuch für ein ganzes Land. Ich fürchte, dass ich in einer Minute aufwache und alles war ein Traum.
+**Lena:** Ich kann es wirklich nicht. Vor einem Jahr habe ich in Berlin an Auftragsarbeiten für Zahnpasta-Etiketten gesessen. Jetzt sitze ich in Lissabon und gestalte ein Kinderbuch für ein ganzes Land. Ich fürchte, dass ich in einer Minute aufwache und alles nur ein Traum war.
 
 **Jonas:** Es ist kein Traum. Ich zwicke dich, wenn du willst. Und ich sage dir, was ich sehe: eine Frau, die genau dort ankommt, wo sie hingehört. Du hast mehr Talent, als du zugibst, und die Welt braucht es. Vielleicht noch mehr, als du glaubst.
 
@@ -207,9 +207,9 @@
 
 **Jonas:** Ich komme zum Schluss: „Der Gärtner hat damals versprochen, dass er eines Tages zurückkehrt. Er hat es nicht geschafft, aus Angst, nicht mehr zurückzukommen. Heute Abend möchte ich ihm einen Zettel schicken, vor allen Hörern. Er lautet: Der Deutsche kommt wieder.“ Ich halte kurz inne.
 
-**Lena:** Dann klingelt mein Handy. Ich erschrecke, weil ich es auf lautlos gestellt hatte. Es leuchtet auf dem Display: „Papa“. Er ruft an! Er ruft sonst nie an, schon gar nicht während einer Sendung oder spät am Abend. Ich zeige dir das Display, und du nickst. Wir beide wissen, was das heißt.
+**Lena:** Dann vibriert mein Handy. Ich erschrecke, obwohl ich es auf lautlos gestellt hatte. Es leuchtet auf dem Display: „Papa“. Er ruft an! Er ruft sonst nie an, schon gar nicht während einer Sendung oder spät am Abend. Ich zeige dir das Display, und du nickst. Wir beide wissen, was das heißt.
 
-**Jonas:** Ich sage ins Mikrofon: „Liebe Hörer, wir unterbrechen kurz die Geschichte. Es meldet sich jemand am Telefon, von dem wir nicht wissen, ob er hören möchte, was wir erzählt haben.“ Ich schalte das Handy auf den Lautsprecher und halte es dir ans Ohr. Dirk in Berlin dreht den Pegel hoch.
+**Jonas:** Ich sage ins Mikrofon: „Liebe Hörer, wir unterbrechen kurz die Geschichte. Es meldet sich jemand am Telefon, von dem wir nicht wissen, ob ihm gefallen hat, was wir erzählt haben.“ Ich schalte das Handy auf den Lautsprecher und halte es dir hin. Dirk in Berlin dreht den Pegel hoch.
 
 **Lena:** Ich sage: „Papa?“ Am anderen Ende ist nur Rauschen, dann ein Atmen, dann eine tiefe Stimme, brüchig und rau. Er sagt: „Lena. Ich habe zugehört. Ich sitze in der Küche, mit Mama, und wir haben das Radio an. Der Mann im Radio hat meine Geschichte erzählt.“
 
@@ -233,7 +233,7 @@
 
 **Lena:** Ich sage: „Wann?“ Er sagt: „Am achtundzwanzigsten Mai. Mama hat schon nachgesehen. Es gibt einen Flug um sieben Uhr früh. Ich habe noch nie in einem Flugzeug gesessen. Du musst mich abholen.“ Ich sage: „Ich hole dich am Flughafen ab. Mit der Dahlie. Mit allen.“
 
-**Jonas:** Ich schaue auf die Uhr. Es ist kurz vor Mitternacht. Wir haben noch fünf Minuten Sendezeit. Ich sage ins Mikrofon: „Liebe Hörer, ich glaube, wir haben soeben einen Zettel live gehört. Er lautet: Der Deutsche kommt wieder. Und er kommt am achtundzwanzigsten Mai, um sieben Uhr früh, mit dem Flugzeug.“
+**Jonas:** Ich schaue auf die Uhr. Es ist kurz vor Mitternacht. Wir haben noch fünf Minuten Sendezeit. Ich sage ins Mikrofon: „Liebe Hörer, ich glaube, wir haben soeben einen Zettel live gehört. Er lautet: Der Deutsche kommt wieder. Und er fliegt am achtundzwanzigsten Mai um sieben Uhr früh los.“
 
 **Lena:** Im Hintergrund höre ich Applaus, aus Berlin, aus Selins Büro, aus Dirks Studio, und von unten aus der Gasse, wo Dona Amélia mit zwei Nachbarinnen steht und klatscht. Sie hat das Radio mitgehört, auf dem Handy ihrer Nichte. Auch sie weint, und ich sehe sie im Licht der Laterne ein Taschentuch schwenken.
 
@@ -279,7 +279,7 @@
 1. **Konjunktiv II – als wüssten sie** – *Selbst die Möwen schweigen, als wüssten sie, dass …*
 2. **Relativsatz mit Zeitdauer** – *ein Versprechen, das vierzig Jahre gewartet hat.*
 3. **nicht so viel wie vor …** – 비교 nicht … wie.
-4. **Plusquamperfekt** – *weil ich es auf lautlos gestellt hatte.*
+4. **Plusquamperfekt** – *obwohl ich es auf lautlos gestellt hatte.*
 5. **Perfekt für Hintergrund, Präsens für Szene** – 방송 해설체.
 6. **Modalverb sollen (Aufforderung Dritter)** – *Mama sagt, ich soll fliegen.*
 7. **Zeitangabe mit am** – *am achtundzwanzigsten Mai.*
@@ -306,7 +306,7 @@
 
 **Jonas:** Saudade nach der Zukunft. Das ist ein gutes Wort. Ich schreibe es in mein Notizbuch. Und du hast recht: Ich rufe ihn an. Vielleicht sogar noch in dieser Woche. Ich frage ihn, ob er mir erzählen mag, wie es war, als ich geboren wurde. Genau wie Hajü es dir geschrieben hat.
 
-**Lena:** Und ich begleite dich, wenn du willst. Ich muss nicht am Telefon sein. Ich sitze im Zimmer nebenan, mit offener Tür. Wie du gestern Morgen. Ich muss nichts sagen, ich bin nur in Rufweite. Das ist die Hilfe, die ich anbieten kann.
+**Lena:** Und ich begleite dich, wenn du willst. Ich muss nicht am Telefon sein. Ich sitze im Zimmer nebenan, mit offener Tür. Wie du vorgestern Morgen. Ich muss nichts sagen, ich bin nur in Rufweite. Das ist die Hilfe, die ich anbieten kann.
 
 **Jonas:** Das ist die beste Hilfe, die es gibt. Ich glaube, ich wusste nicht, dass man so viel Halt bekommen kann, wenn jemand einfach nur da ist. Hajü hat es in seinem Brief geschrieben: Ein Mensch ist da, um geliebt zu werden, solange er da ist. Ich möchte es meinem Vater sagen, bevor er geht.
 
@@ -330,7 +330,7 @@
 
 **Jonas:** Ich freue mich darauf, jeden Tag zuzusehen, wie dein Fuchs größer wird. Aber jetzt, lass uns schlafen. Wir haben morgen Selin, Dirk, eine Dahlie, ein Buch, ein Hörbuch und drei Zettel. Und übermorgen vielleicht eine Tür, die aufgeht. Wer weiß, wer davor steht?
 
-**Lena:** Wer davor steht? Ach, das ist es! Ich habe vergessen, es zu sagen. Dona Amélia hat mir heute Mittag etwas zugesteckt. Einen Briefumschlag, mit deinem Namen darauf, aus Berlin. Sie sagt, er sei mit der Morgenpost gekommen. Ich habe ihn in meine Tasche gesteckt und vergessen.
+**Lena:** Wer davor steht? Ach, das ist es! Ich habe vergessen, es zu sagen. Dona Amélia hat mir gestern Mittag etwas zugesteckt. Einen Briefumschlag, mit deinem Namen darauf, aus Berlin. Sie sagt, er sei mit der Morgenpost gekommen. Ich habe ihn in meine Tasche gesteckt und vergessen.
 
 **Jonas:** Ein Brief aus Berlin, mit meinem Namen? Gib ihn mir, bitte. Ich fühle ein Kribbeln im Nacken. Es kann nur eine Handschrift sein, die ich kenne. Ich erkenne sie sofort, wenn ich den Umschlag sehe. Sie ist schwungvoll, mit langen Schleifen, wie aus einem anderen Jahrhundert.
 

@@ -93,7 +93,7 @@
 3. **Imperativ: Gib mir …** – *geben* 불규칙 명령형.
 4. **Relativsatz: eine Knolle, die schläft** – 1격.
 5. **wenn-Satz (일반 법칙)** – *wenn die Kastanie blüht, ist der Winter vorbei.*
-6. **trotzdem** – 접속부사, 도치를 일으킴: *Aber ich esse … trotzdem lieber …*
+6. **trotzdem** – 접속부사, 문장 맨 앞에 오면 도치를 일으킴 (본문은 문장 중간): *Aber ich esse … trotzdem lieber …*
 7. **Superlativ: die besten Texte** – 복수 최상급.
 
 ---
@@ -180,7 +180,7 @@
 
 1. **Perfekt + 생각 직접 인용** – *Ich habe gedacht: Er wird sich freuen.* (속으로 한 말을 그대로 옮김)
 2. **Futur I (추측)** – *Er wird traurig sein.*
-3. **Passiv Perfekt** – *Ich bin stolz, dass du gefragt wurdest.* (*wurdest* Präteritum Passiv)
+3. **Passiv Präteritum** – *Ich bin stolz, dass du gefragt wurdest.* (*wurdest* Präteritum Passiv)
 4. **ohne + zu / um … zu** – *ohne mir etwas zu sagen*, *um darüber zu reden.*
 5. **wenn-Satz (규칙 표현)** – *Wenn einer … bekommt, sagt er es dem anderen sofort.*
 6. **nicht im dritten Monat** – *in + 3격* 시점.
@@ -323,7 +323,7 @@
 
 **Lena:** Einen Fuchs mit Bärenmütze. Ich habe ihn schon im Kopf. Er ist braun, trägt eine Maske und hat Konfetti im Pelz.
 
-**Jonas:** Das ist unser Karneval. Mach das Fenster zu, es zieht. Und schlaf gut. Ich rufe um elf an.
+**Jonas:** Das ist unser Karneval. Mach die Jacke zu, es zieht. Und schlaf gut. Ich rufe um elf an.
 
 **Lena:** Ich rufe an. Heute ist meine Nacht. Am Montag bist du dran, am Dienstag wieder ich, so wechseln wir uns ab.
 

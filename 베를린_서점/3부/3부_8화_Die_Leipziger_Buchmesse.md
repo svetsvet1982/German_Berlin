@@ -1,7 +1,7 @@
 # 3부 8화 · Die Leipziger Buchmesse (라이프치히 도서전)
 
 **배경:** 3월 25일(목), ICE 베를린–라이프치히, 라이프치히 메세, 토마스 교회 앞
-**인물:** **Lena Vogt** · **Jonas Brandt** (Frau Demir, Tim, Herr Falk, Clara, 낭독회 청중은 대사 없이 등장하며, 그들의 말은 두 사람이 전달한다)
+**인물:** **Lena Vogt** · **Jonas Brandt** (Frau Demir, Tim, Herr Falk, Clara, Selin, 낭독회 청중은 대사 없이 등장하며, 그들의 말은 두 사람이 전달한다)
 **난이도:** A2 ~ B2 (일부 C1)
 **이전 줄거리:** 신뢰가 아직 완전히 회복되진 않았지만 두 사람은 다시 대화한다. Jonas는 “주 3일 베를린, 주 2일 쾰른” 방안을 가져왔고, Lena는 3월 말까지 리스본에 답해야 한다. Jonas는 Lena와 함께 라이프치히 도서전에 간다.
 

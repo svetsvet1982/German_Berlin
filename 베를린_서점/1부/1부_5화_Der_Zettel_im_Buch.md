@@ -172,7 +172,6 @@
 | die Hommage | 오마주, 경의 | 프랑스어 차용어 |
 | die Publizistik | 언론·미디어학 | |
 | das Leitungswasser | 수돗물 | 독일에서는 마셔도 안전 |
-| der Skandal, -e | 스캔들 | |
 | das Denglisch | 독일어+영어 혼용 | *Deutsch + Englisch* |
 | zerstören | 파괴하다 | |
 | die Pflege | 관리, 돌봄 | *Sprachpflege* |
@@ -199,7 +198,7 @@
 2. **als + Konjunktiv II** – *„als wäre ich verrückt“* (비현실 비교). 3~4화에서 계속 복습.
 3. **dabei (대조)** – *„Dabei ist unser Leitungswasser besser kontrolliert.“* “그런데 사실은.” 2화 복습.
 4. **Perfekt + seit** – *„Ich habe seit gestern Mittag nur Kaffee getrunken.“* *seit gestern*은 현재완료와도 함께 쓰인다.
-5. **Verben mit Präpositionen** – *abhängig von*, *sich zusammenreißen*, *schaden* (3격: *Das schadet mir nicht.*)
+5. **전치사·격 지배** – *abhängig von* (+3격), *schaden* (+3격: *Das schadet mir nicht.*)
 6. **-bar / -lich 접미사** – *sichtbar, hörbar, unverbesserlich*. **-bar** = “~할 수 있는”.
 7. **zu + Infinitiv nach Verben** – *„Ich habe zu viel Zeit damit verbracht, anderen beim Leben zuzusehen.“* *Zeit verbringen mit …* + *zu*-Inf. 분리동사 *zusehen* → *zuzusehen*.
 8. **Dativ + beim + 명사화 부정사** – *beim Leben zusehen* “사는 걸 구경하다.” *bei dem* → *beim*. 동사의 명사화는 대문자 (*das Leben*).
@@ -299,7 +298,7 @@
 4. **Relativsatz mit Superlativ** – *„das schönste Porträt, das je jemand von mir gemacht hat“* 최상급 + *das … je* (2화 복습).
 5. **Präposition + 관계대명사** – *„das erste, auf dem ich nicht wie ein Lehrer aussehe“* **auf dem** (3격 중성) 전치사가 관계대명사 앞에.
 6. **auch wenn** – *„auch wenn ihn jeder Tourist kennt“* “비록 ~라도.” 양보.
-7. **nur noch / nicht mehr** – *nicht mehr* = 더 이상 ~않다. *Ich war seit Jahren nicht mehr dort.*
+7. **nicht mehr** – *nicht mehr* = 더 이상 ~않다. *Ich war seit Jahren nicht mehr dort.*
 8. **Genitiv-Ersatz mit von** – *ein Porträt von mir* “나의 초상화.”
 
 ---
@@ -432,4 +431,4 @@
 - **Künstlersozialkasse / UdK:** 독일의 예술 교육·사회보험 체계. 예술가에게 중요한 배경 지식.
 
 **다음 화 예고 (1부 6화)**
-전화 건너편에서 들려온 목소리는 리스본에서 온 Clara Winter였다. 그녀는 한참 침묵한 뒤 이렇게 묻는다. “그 쪽지… 아직도 푸른 잉크가 선명하던가요?”
+전화 건너편에서 들려온 목소리는 리스본에 있는 Clara Winter였다. 그녀는 한참 침묵한 뒤 이렇게 묻는다. “그 쪽지… 아직도 푸른 잉크가 선명하던가요?”

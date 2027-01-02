@@ -255,7 +255,7 @@
 | die Hecke, -n | 울타리 나무 | |
 | der Gartenzwerg | 정원 난쟁이 장식 | 독일 정원의 상징 |
 | mähen | (잔디를) 깎다 | |
-| die Gartenordnung | 텃밭 규칙 | 연방 *Kleingartengesetz* |
+| die Gartenordnung | 텃밭 규칙 | 상위 법령은 *Bundeskleingartengesetz* |
 | der Vorstand | 임원진 | |
 | gefürchtet | 두려움을 사는 | |
 | der Rückzugsort | 피신처, 쉼터 | |
@@ -315,7 +315,7 @@
 
 **Lena:** Das hier. Wir. Die Dahlien. Die Postkarte. Die Linsensuppe. Ich weiß nicht, wie ich es nennen soll. Ich kenne dich erst seit zwei Wochen.
 
-**Jonas:** Seit zwei Wochen, und trotzdem ist es das Beste, das mir seit Jahren passiert ist. Nur habe ich Angst, dass ich in fünf Jahren sage: Ich habe meine Karriere für eine Postkarte aufgegeben.
+**Jonas:** Seit zwei Wochen, und trotzdem ist es das Beste, was mir seit Jahren passiert ist. Nur habe ich Angst, dass ich in fünf Jahren sage: Ich habe meine Karriere für eine Postkarte aufgegeben.
 
 **Lena:** Und ich habe Angst, dass du in fünf Jahren sagst: Ich habe die Liebe für einen Vertrag aufgegeben.
 
@@ -409,4 +409,4 @@
 - **Befristet vs. unbefristet:** 독일 노동시장의 핵심 개념. 정규직(unbefristet)은 큰 안정감을 준다.
 
 **다음 화 예고 (1부 9화)**
-만난 지 2주 남짓 만의 첫 불화. 두 사람은 말없이 헤어지고, 이틀 뒤 Herr Wegener의 전화가 Lena를 흔든다. “Willi hat vier Stunden am Bahnhof gewartet. Wussten Sie das?”
+만난 지 2주 남짓 만의 첫 불화. 두 사람은 말없이 헤어지고, 이틀 뒤 Herr Wegener의 전화가 Lena를 흔든다. “Das müssen Sie mit eigenen Augen sehen.”

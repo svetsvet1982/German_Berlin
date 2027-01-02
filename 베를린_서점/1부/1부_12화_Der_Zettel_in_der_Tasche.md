@@ -1,6 +1,6 @@
 # 1부 12화 · Der Zettel in der Tasche (주머니 속의 쪽지) — 1부 최종화
 
-**배경:** 토요일 밤, 샬로텐부르크의 Frau Winter(Clara의 어머니) 칠순 파티, 4층 아파트와 발코니
+**배경:** 토요일 밤, 샬로텐부르크의 Frau Winter(Clara의 어머니) 칠순 파티, 5층(vierter Stock) 아파트와 발코니
 **인물:** **Lena Vogt** · **Jonas Brandt** (Clara, Thomas, Frau Winter, Herr Wegener는 대사 없이 등장하며, 그들의 말은 두 사람이 전달한다)
 **난이도:** A2 ~ B2 (일부 C1)
 **이전 줄거리:** 정장과 드레스를 입은 두 사람이 파티가 열리는 건물에 도착했을 때, 입구에는 뜻밖에도 Herr Wegener가 서 있었다.
@@ -88,9 +88,9 @@
 
 **문법 포인트**
 
-1. **Konjunktiv I (인용)** – *„Clara habe ihn eingeladen“*, *„es sei besser, wenn sie sie bekomme“* (*bekomme* = Konjunktiv I).
-2. **Perfekt mit seit/zuletzt** – *„den er zuletzt bei seiner Pensionierung getragen hat“*.
-3. **Zeitangabe: dreimal** – *Ich habe sie dreimal kontrolliert.*
+1. **Konjunktiv I (인용)** – *„Clara habe ihn eingeladen“*, *„es sei besser, wenn sie sie von uns bekomme“* (*bekomme* = Konjunktiv I).
+2. **Perfekt mit zuletzt** – *„den er zuletzt bei seiner Pensionierung getragen hat“*.
+3. **Zeitangabe: dreimal** – *Dreimal in der U-Bahn.*
 4. **Nur dass …** – *Nur dass niemand heiratet.* “다만 아무도 결혼하지 않을 뿐.”
 5. **Modalverb sollen (Auftrag)** – *Er sagt, wir sollen die Fahrkarte überreichen.*
 6. **dann + 현재** – *Dann überreichen wir beides zusammen.*
@@ -325,7 +325,7 @@
 
 **Jonas:** Fertig. Gib mir das Buch. Ich lege meinen Zettel hinein. Hier, zwischen Seite zweihundertzwanzig und zweihunderteinundzwanzig.
 
-**Lena:** Und meiner kommt hierhin, zwischen die ersten beiden Seiten. Dann wissen wir, wo wir suchen müssen.
+**Lena:** Und meiner kommt hierhin, zwischen die ersten beiden Blätter. Dann wissen wir, wo wir suchen müssen.
 
 **Jonas:** Das Buch ist jetzt voller Geheimnisse. Es ist kein Buch mehr, es ist ein Briefkasten.
 
@@ -415,7 +415,7 @@
 | 2 | Ich tue so, als hätte ich es nicht gehört. | 못 들은 척할게요 |
 | 3 | Bleiben Sie dran. | 채널 고정하세요 |
 | 3 | Er sagt, sie sei gekommen. | (간접화법) 그녀가 왔다고 한다 |
-| 4 | Wenn wir uns nicht gestritten hätten, … | 우리가 다투지 않았더라면… |
+| 4 | Wenn wir uns nicht um das Buch gestritten hätten, … | 우리가 다투지 않았더라면… |
 | 5 | Ausgerechnet Lissabon. | 하필이면 리스본 |
 | 6 | Ist die Tinte noch blau? | 잉크가 아직 푸르죠? |
 | 7 | Du musst nicht, aber du darfst. | 안 와도 되지만 와도 돼요 |

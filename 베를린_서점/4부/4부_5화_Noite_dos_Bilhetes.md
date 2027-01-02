@@ -49,7 +49,7 @@
 
 **Jonas:** Ich muss lachen. Hajü hätte das gesagt. Wir essen in der Küche, im Stehen, aus der Schüssel, mit dem Löffel. Die Suppe ist heiß und wunderbar. Du lachst mit vollem Mund, und ich finde, dass wir in diesem Augenblick den besten Abend unseres Lebens haben.
 
-**Lena:** Nach dem Essen räumen wir die Zettel in Körbe und stellen sie in den Flur. Du wäschst ab, ich trockne. Es ist beinahe Mitternacht, als ich mein Handy vom Tisch nehme, um den Wecker zu stellen. Auf dem Display steht eine Nachricht, die ich vorhin nicht gesehen habe.
+**Lena:** Nach dem Essen räumen wir die Zettel in Körbe und stellen sie in den Flur. Du wäschst ab, ich trockne ab. Es ist beinahe Mitternacht, als ich mein Handy vom Tisch nehme, um den Wecker zu stellen. Auf dem Display steht eine Nachricht, die ich vorhin nicht gesehen habe.
 
 **Jonas:** Ich sehe, dass du erstarrst. Du hältst das Handy in der Hand wie einen Gegenstand, der zu schwer ist. Dein Gesicht verliert die Farbe. Ich lege das Geschirrtuch weg und trete neben dich. Ich frage nicht, ich warte. Du sagst leise: „Mira. Sie hat mir geschrieben, vor zwei Stunden.“
 
@@ -128,7 +128,7 @@
 
 **Jonas:** Dann rufst du nachher an, bei Tageslicht und mit vollem Magen. Regel vierzehn: Große Entscheidungen nicht nachts. Es ist jetzt halb eins, und ich schlage vor, wir schlafen. Heute ist der große Abend, und nachher frühstücken wir mit Mira auf dem Bildschirm.
 
-**Lena:** Du hast recht. Ich gerate zu sehr in Panik. Ich sollte nicht um Mitternacht in Grübeln versinken. Aber ich kann nicht schlafen, wenn ich nur an die Räume denke, an die Fenster zum Hof, an den Geruch von Tusche. Es fühlt sich an, als würde ich eine Freundin beerdigen.
+**Lena:** Du hast recht. Ich gerate zu sehr in Panik. Ich sollte nicht um Mitternacht in Grübeleien versinken. Aber ich kann nicht schlafen, wenn ich nur an die Räume denke, an die Fenster zum Hof, an den Geruch von Tusche. Es fühlt sich an, als würde ich eine Freundin beerdigen.
 
 **Jonas:** Dann beerdigen wir sie anständig. Wir halten eine Trauerfeier, morgen oder übermorgen, auf dem Balkon, mit Wein und Dahlien. Wir sprechen darüber, was das Atelier uns gegeben hat. Wir schreiben es auf Zettel, einen Zettel pro Erinnerung, und kleben sie an die Wand. So hören wir ihm zu, bevor es verschwindet.
 
@@ -142,7 +142,7 @@
 
 **Lena:** Ich bin dankbar, dass du da bist. Ich glaube, ich hätte diese Nachricht vor einem Jahr nicht ertragen. Ich hätte sie verdrängt, hätte Arbeit vorgeschoben, hätte gelächelt. Jetzt sitze ich hier und fühle den Schmerz. Und das ist, so komisch es klingt, ein Zeichen von Stärke.
 
-**Jonas:** Es ist ein Zeichen von Liebe zu dem, was du hattest. Ohne diese Liebe würde der Schmerz nicht wehtun. Ich bin stolz auf dich, und ich bin froh, dass wir es teilen können. Komm, ich bringe dich ins Bett. Und dann lese ich dir etwas vor, bis du einschläfst.
+**Jonas:** Es ist ein Zeichen von Liebe zu dem, was du hattest. Ohne diese Liebe würde der Verlust nicht wehtun. Ich bin stolz auf dich, und ich bin froh, dass wir es teilen können. Komm, ich bringe dich ins Bett. Und dann lese ich dir etwas vor, bis du einschläfst.
 
 **Lena:** Was liest du mir vor? Eines der Gedichte von Pessoa, aus dem Regal? Ich verstehe nur jedes dritte Wort. Aber vielleicht ist das gut, denn es ist wie ein Lied, dessen Text man nicht verstehen muss, nur fühlen. Ja, bitte: Pessoa. Aber leise, damit Dona Amélia nicht klopft.
 
@@ -209,7 +209,7 @@
 
 **Lena:** Ich sehe, dass auch Frau Almeida gekommen ist, mit ihrer ganzen Redaktion. Sie haben ein Banner gespannt: „Sol & Mar apresenta: Noite dos Bilhetes.“ Darunter der Fuchs, den ich in der Tram gezeichnet habe. Mir stockt der Atem. Ich habe den Fuchs nie zuvor an einer Wand gesehen. Er ist größer, als ich dachte.
 
-**Jonas:** Es ist zwanzig Uhr dreißig. Clara gibt mir ein Zeichen. Ich trete aufs Podest, klopfe ans Mikrofon. Es wird still. Ich sage auf Deutsch, und Clara übersetzt: „Guten Abend, Lissabon. Wir sind zwei Fremde, die von weit herkommen. Wir wollen heute nur etwas tun: zuhören.“
+**Jonas:** Es ist zwanzig Uhr dreißig. Clara gibt mir ein Zeichen. Ich trete aufs Podest, klopfe ans Mikrofon. Es wird still. Ich sage auf Deutsch, und Clara übersetzt: „Guten Abend, Lissabon. Wir sind zwei Fremde, die von weit her kommen. Wir wollen heute nur etwas tun: zuhören.“
 
 **Lena:** Ich sehe, wie dein Mund sich bewegt, und höre die Übersetzung, ein paar Sekunden später, aus Claras Mund. Es klingt wie ein Echo, nur freundlicher. Du sagst weiter: „In Berlin haben wir einen Zettelkasten. Jeder darf einen Zettel schreiben, anonym. Wir lesen ihn vor oder bewahren ihn auf. Heute Abend lesen wir die ersten Zettel Lissabons.“
 
@@ -217,17 +217,17 @@
 
 **Lena:** Und für alle, die zu viel reden. Aber du redest nicht zu viel. Du redest genau richtig, mit Pausen, in denen die Menschen atmen können. Ich sehe es an ihren Gesichtern. Sie schauen dich an wie jemanden, der ihnen etwas schenkt, nicht wie jemanden, der etwas will.
 
-**Jonas:** Ich sage: „Ihr habt gesehen, dass ihr alle einen Zettel und einen Stift bekommen habt. Schreibt etwas, das ihr noch nie gesagt habt. Oder etwas, das ihr einem Menschen sagen wollt. Oder einfach etwas, das euch wichtig ist. Werft ihn in diesen Korb. Und dann lesen wir.“ Ich trete zurück.
+**Jonas:** Ich sage: „Ihr habt alle einen Zettel und einen Stift bekommen. Schreibt etwas, das ihr noch nie gesagt habt. Oder etwas, das ihr einem Menschen sagen wollt. Oder einfach etwas, das euch wichtig ist. Werft ihn in diesen Korb. Und dann lesen wir.“ Ich trete zurück.
 
 **Lena:** Die Menschen setzen sich auf den Boden, auf Decken, auf die Mauer. Sie beugen sich über ihre Zettel, schreiben, zögern, streichen durch, schreiben weiter. Es ist ein stiller, andächtiger Moment. Nur die Kerzen flackern, und ein Kind ruft leise nach seiner Mutter. Dona Amélia beginnt, auf der Gitarre zu zupfen.
 
 **Jonas:** Nach zehn Minuten sammeln Clara und Graça die Zettel ein. Es sind über zweihundert. Sie bringen sie zum Podest. Ich ziehe den ersten. Er ist auf Portugiesisch, aber Clara übersetzt: „Ich habe meine Frau vor drei Jahren verloren. Ich komme jeden Abend hierher, weil sie diesen Platz liebte. Heute zum ersten Mal wollte ich es jemandem sagen.“
 
-**Lena:** Es wird still. Ein alter Mann in der ersten Reihe senkt den Kopf. Ich erkenne ihn: der Mann vom Fenster, der uns am ersten Tag gewinkt hat. Er hält seine Mütze in den Händen. Du liest den Zettel nicht zu Ende. Du trittst zu ihm, nimmst seine Hand und sagst etwas, das niemand hört.
+**Lena:** Es wird still. Ein alter Mann in der ersten Reihe senkt den Kopf. Ich erkenne ihn: der Mann vom Fenster, der uns am ersten Tag gewinkt hat. Er hält seine Mütze in den Händen. Du liest nicht sofort weiter. Du trittst zu ihm, nimmst seine Hand und sagst etwas, das niemand hört.
 
 **Jonas:** Ich sage: „Danke, dass Sie hier sind.“ Er nickt, und eine Träne läuft ihm in den Schnurrbart. Dann ziehe ich den nächsten Zettel: „Ich bin siebzehn und will Schauspielerin werden. Meine Eltern wollen, dass ich Ärztin werde. Ich habe Angst, sie zu enttäuschen.“ Ich lese weiter, Satz für Satz, und Clara übersetzt.
 
-**Lena:** Ein Mädchen auf der Mauer, mit einem roten Kleid und einem Zopf, hält die Hand vor den Mund. Neben ihr sitzen ihre Eltern, ein Mann in Hemd und eine Frau mit Handtasche. Sie sehen einander an. Die Mutter legt die Hand auf die Schulter ihrer Tochter. Niemand sagt ein Wort. Aber ich glaube, dieses Gespräch wird zu Hause weitergehen.
+**Lena:** Ein Mädchen auf der Mauer, mit einem roten Kleid und einem Zopf, hält die Hand vor den Mund. Neben ihr sitzen ihre Eltern, ein Mann im Hemd und eine Frau mit Handtasche. Sie sehen einander an. Die Mutter legt die Hand auf die Schulter ihrer Tochter. Niemand sagt ein Wort. Aber ich glaube, dieses Gespräch wird zu Hause weitergehen.
 
 **Jonas:** Wir lesen dreißig Zettel. Manche sind lustig: „Ich habe als Kind meinem Bruder einen Zahn ausgeschlagen und es nie gebeichtet. Es tut mir leid, Rui.“ Und tatsächlich steht ein Mann auf und ruft: „Já sei! Ich weiß es!“ Das ganze Publikum lacht. Selbst der Polizist, der am Rand steht, lächelt.
 
@@ -241,7 +241,7 @@
 
 **Lena:** Tatsächlich. Die Leute auf den Decken nicken, einige legen die Hand aufs Herz. Die Frau mit den Sardinen aus der Linie 28 steht auf und ruft etwas, und Clara übersetzt mit Tränen in den Augen: „Sie sagt: Wer ein Haus verliert, hat uns gewonnen!“ Ein Applaus beginnt, leise erst, dann lauter.
 
-**Jonas:** Dona Amélia steht auf und tritt ans Mikrofon. Sie sagt etwas, und niemand muss es übersetzen. Sie nimmt die Gitarre, stimmt sie kurz, und singt. Es ist ein Fado, der von einer Frau handelt, die einen Platz verliert und einen anderen findet. Ihre Stimme ist tief, dunkel, mit einem Zittern, das mir durch Mark und Bein geht.
+**Jonas:** Dona Amélia steht auf und tritt ans Mikrofon. Sie sagt etwas, und niemand muss es übersetzen. Sie nimmt die Gitarre, stimmt sie kurz und singt. Es ist ein Fado, der von einer Frau handelt, die einen Platz verliert und einen anderen findet. Ihre Stimme ist tief, dunkel, mit einem Zittern, das mir durch Mark und Bein geht.
 
 **Lena:** Ich lasse mich auf die Brüstung sinken. Der Fluss glitzert im Mondlicht, die Brücke leuchtet, und unten in den Gassen gehen die Lichter an. Ich weine, und niemand sieht es, weil alle weinen. Es ist ein riesiges, stilles, gemeinsames Weinen, wie ein Gebet ohne Gott und ohne Worte.
 
@@ -267,7 +267,7 @@
 **주요 표현**
 
 - **Noite dos Bilhetes.** – “쪽지의 밤.”
-- **Heute lesen wir die ersten Zettel Lissabons.** – “오늘 리스본의 첫 쪽지들을 읽습니다.”
+- **Heute Abend lesen wir die ersten Zettel Lissabons.** – “오늘 밤 리스본의 첫 쪽지들을 읽습니다.”
 - **Wer ein Haus verliert, hat uns gewonnen.** – “집을 잃은 사람은 우리를 얻었다.”
 - **Ich habe mir die Freiheit genommen.** – “제가 멋대로 했어요.”
 - **Es geht mir durch Mark und Bein.** – “온몸에 전율이 흐른다.”
@@ -369,7 +369,7 @@
 
 **문법 포인트**
 
-1. **Konjunktiv I (indirekte Rede, Plusquamperfekt)** – *Mira sagt, sie habe lange wach gelegen. / Frau Kowalski habe gesagt: „Der Hinterraum.“*
+1. **Konjunktiv I (indirekte Rede, Vergangenheit)** – *Mira sagt, sie habe lange wach gelegen. / Frau Kowalski habe gesagt: „Der Hinterraum.“*
 2. **Passiv mit Modalverb** – *Der Raum darf genutzt werden.*
 3. **wofür / dafür** – *Dafür dürfen die Mitglieder den Raum nutzen.*
 4. **Relativsatz mit wer** – *Wer ein Haus verliert, hat uns gewonnen.*
@@ -405,4 +405,4 @@
 - **Win-win-Lösung:** 영어에서 차용한 독일어 표현. 양측이 이득을 보는 해법.
 
 **다음 화 예고 (4부 6화)**
-5월 28일이 다가온다. Hajü와 Renate가 리스본으로 오는 날. 공항에서 Lena는 처음으로 아버지가 비행기에서 내리는 모습을 본다. 그리고 Frau Kowalski가 말한 “Hajü를 기다리는 쪽지”의 주인이 밝혀진다.
+5월 28일이 다가온다. Hajü와 Renate가 리스본으로 오는 날. 공항에서 Lena는 처음으로 아버지가 비행기를 타고 와 도착장으로 걸어 나오는 모습을 본다. 그리고 Frau Kowalski가 말한 “Hajü를 기다리는 쪽지”의 주인이 밝혀진다.

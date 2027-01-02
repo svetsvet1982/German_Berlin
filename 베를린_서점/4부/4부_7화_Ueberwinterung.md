@@ -102,9 +102,9 @@
 
 ## Szene 2 – Renate fragt (Renate가 묻다)
 
-**Jonas:** Sonntag, dreißigster Mai, fünf Uhr nachmittags. Ich sitze mit Renate auf dem Miradouro de Santa Luzia, auf einer Bank unter der Pergola. Du und Hajü seid in der Stadt unterwegs, beim Tejo-Ufer. Renate hat mich gebeten, mit ihr spazieren zu gehen. Sie hat gesagt: „Jonas, ich möchte mit Ihnen reden. Von Frau zu Mann.“
+**Jonas:** Sonntag, dreißigster Mai, fünf Uhr nachmittags. Ich sitze mit Renate auf dem Miradouro de Santa Luzia, auf einer Bank unter der Pergola. Du und Hajü seid in der Stadt unterwegs, am Tejo-Ufer. Renate hat mich gebeten, mit ihr spazieren zu gehen. Sie hat gesagt: „Jonas, ich möchte mit Ihnen reden. Von Frau zu Mann.“
 
-**Lena:** Von Frau zu Mann? Das klingt gefährlich. Mama hat mich immer gewarnt, wenn sie so redet. Sie war schon mit meinem ersten Freund auf einer Bank, als ich siebzehn war. Er hat nie wieder angerufen. Ich hoffe, sie hat dich nicht verjagt.
+**Lena:** Von Frau zu Mann? Das klingt gefährlich. Wenn Mama so redet, bin ich immer gewarnt. Sie war schon mit meinem ersten Freund auf einer Bank, als ich siebzehn war. Er hat nie wieder angerufen. Ich hoffe, sie hat dich nicht verjagt.
 
 **Jonas:** Ich bin noch da, keine Sorge. Es war ein ganz freundliches Gespräch. Sie hat zuerst nach meiner Familie gefragt, nach Dieter und Brigitte, nach Katrin. Ich habe erzählt, auch von Oma Gerda. Sie hat zugehört, die Hände im Schoß, den Blick auf den Fluss gerichtet. Dann hat sie gesagt: „Jonas, haben Sie Angst?“
 
@@ -122,7 +122,7 @@
 
 **Lena:** „Auf gleicher Höhe zu bleiben, ohne sich festzuhalten.“ Das ist ein Satz, den Mama nie zu mir gesagt hat. Er klingt, als habe sie ihn jahrelang aufgespart. Und er trifft mich. Ich glaube, sie hat dir damit mehr gesagt als mir in siebenunddreißig Jahren.
 
-**Jonas:** Das glaube ich nicht. Ich glaube, sie hat dir viel mehr gesagt, nur auf andere Weise: durch Handlungen, durch Kuchen, durch Zettel in Gewächshäusern. Aber gut, wir sind in diesem Gespräch. Sie hat dann hinzugefügt: „Und deshalb müssen Sie keine Angst haben, Lena im Weg zu stehen. Sie müssen nur ehrlich sagen, wo Sie hinwollen.“
+**Jonas:** Das glaube ich nicht. Ich glaube, sie hat dir viel mehr gesagt, nur auf andere Weise: durch Handlungen, durch Kuchen, durch Zettel in Gewächshäusern. Aber gut, wir sind noch bei diesem Gespräch. Sie hat dann hinzugefügt: „Und deshalb müssen Sie keine Angst haben, Lena im Weg zu stehen. Sie müssen nur ehrlich sagen, wo Sie hinwollen.“
 
 **Lena:** „Wo Sie hinwollen.“ Das ist die Frage, die du dir seit Wochen stellst. Hast du ihr geantwortet? Hast du gesagt, dass du zurück nach Berlin willst, dass du nach Europa willst, dass du bei mir sein willst? Oder hast du, wie immer, geschluckt?
 
@@ -290,7 +290,7 @@
 
 **Jonas:** Mittwoch, zweiter Juni, neunzehn Uhr. Wir sitzen zu viert auf dem Balkon: Hajü, Renate, du und ich. Auf dem kleinen Tisch stehen Gläser mit Vinho Verde, ein Teller mit Käse, Oliven und Brot. Der Abend ist mild, der Himmel färbt sich rosa. Hajü hat seinen Stuhl direkt neben die Dahlie gestellt.
 
-**Lena:** Wir haben den ganzen Tag nicht gesprochen, außer zum Frühstück. Ich war mit Frau Almeida im Büro, die Bilder wurden abgenommen, jedes einzeln, mit einem Stempel. Sie hat gesagt, das Buch erscheine Ende Oktober. Ich habe vierzehn Bilder gezeichnet, und alle sind angenommen. Ich habe es geschafft.
+**Lena:** Wir haben den ganzen Tag nicht gesprochen, außer beim Frühstück. Ich war mit Frau Almeida im Büro, die Bilder wurden abgenommen, jedes einzeln, mit einem Stempel. Sie hat gesagt, das Buch erscheine Ende Oktober. Ich habe vierzehn Bilder gezeichnet, und alle sind angenommen. Ich habe es geschafft.
 
 **Jonas:** Ich bin so stolz auf dich, dass ich es nicht in Worte fassen kann. Und ich habe heute Morgen eine Entscheidung getroffen, die ich dir gern erklären möchte. Ich weiß, wir haben Regel fünfzehn: keine Entscheidung, bis die Erde warm ist. Aber ich glaube, für mich ist sie warm.
 
@@ -306,7 +306,7 @@
 
 **Jonas:** Ich fahre fort: „Aber ich nehme es nur an, wenn Lena einverstanden ist. Und nur mit einer Bedingung: Ich möchte, dass die Nachtschicht von Berlin aus startet, mit Berlin als Heimathafen. Jede Station ist eine Reise, aber der Hafen bleibt. Und der Hafen ist dort, wo Lena ist, in Berlin oder in Lissabon oder in einer dritten Stadt.“
 
-**Lena:** Ein Heimathafen. Das ist ein schönes Bild. Aber ich muss es verstehen: Du reist, und ich bleibe? Oder reise ich mit? Ich habe ein Angebot von Frau Almeida, hier zu bleiben. Und ich habe ein Atelier in Berlin im Hinterraum. Ich habe zwei Orte, und du hast ein ganzes Europa.
+**Lena:** Ein Heimathafen. Das ist ein schönes Bild. Aber ich muss es verstehen: Du reist, und ich bleibe? Oder reise ich mit? Ich habe ein Angebot von Frau Almeida, hier zu bleiben. Und ich habe ein Atelier in Berlin im Hinterraum. Ich habe zwei Orte, und du hast ganz Europa.
 
 **Jonas:** Ich habe nur eine Idee, keinen Plan. Aber hör zu: Die Nachtschicht Europa dauert ein Jahr. Vier Wochen Lissabon, dann Wien im September, dann Kopenhagen im November, Prag im Februar. Dazwischen sind wir in Berlin. Du hast Atelier und Buchladen, ich habe Studio und Funkhaus. Und manchmal reist du mit, wenn du willst.
 
@@ -316,7 +316,7 @@
 
 **Lena:** Du würdest das Angebot ablehnen, nur um bei mir zu sein? Das möchte ich nicht, Jonas. Ich möchte nicht, dass du auf deinen Traum verzichtest. Das wäre ein Opfer, und Opfer sind schlechte Fundamente. Das haben wir im März gelernt, als du noch in Köln warst.
 
-**Jonas:** Ich verzichte nicht. Ich verhandle. Das ist ein Unterschied. Ich möchte eine Lösung, in der keiner verzichtet. Sonst wäre ich ein schlechter Radiomann, wenn ich nicht versuchte, beide Seiten ins Gespräch zu bringen. Hajü, was sagst du? Ich sehe, dass du etwas sagen möchtest.
+**Jonas:** Ich verzichte nicht. Ich verhandle. Das ist ein Unterschied. Ich möchte eine Lösung, in der keiner verzichtet. Ich wäre ein schlechter Radiomann, wenn ich nicht versuchte, beide Seiten ins Gespräch zu bringen. Hajü, was sagen Sie? Ich sehe, dass Sie etwas sagen möchten.
 
 **Lena:** Papa hat die Mütze abgenommen. Er dreht sie in den Händen und schaut auf die Dahlie. Dann sagt er, langsam: „Eine Schleife hält. Ein Knoten würgt. Wenn ihr es als Schleife bindet, kann sich jeder bewegen, und es hält doch.“ Er sieht dich an. „Das ist, was ihr gesagt habt, oder?“
 
@@ -330,7 +330,7 @@
 
 **Jonas:** Ich spüre es auch. Es ist, als hätten wir bisher die falsche Frage gestellt. Wir haben nach dem Wo gefragt, nicht nach dem Wie. Und das Wie können wir gemeinsam beantworten, mit unserer Schleife. Ich schlage vor, wir schreiben es auf, jetzt, auf einen Zettel. Ein Zettel für uns beide.
 
-**Lena:** Ich hole einen. Hier, ein gelber, aus dem Block. Ich schreibe: „Wir wählen nicht den Ort, sondern die Art zu leben: mit offener Tür, mit Schleife statt Knoten, mit Reisen und Heimkehr. Der Ort ergibt sich.“ Ich unterschreibe. Du unterschreibst. Und Papa und Mama bezeugen.
+**Lena:** Ich hole einen. Hier, ein gelber, aus dem Block. Ich schreibe: „Wir wählen nicht den Ort, sondern die Art zu leben: mit offener Tür, mit Schleife statt Knoten, mit Reisen und Heimkehr. Der Ort ergibt sich.“ Ich unterschreibe. Du unterschreibst. Und Papa und Mama bezeugen es.
 
 **Jonas:** Hajü nimmt den Stift und schreibt, mit eckigen Buchstaben, seinen Namen: „H.-J. Vogt.“ Renate schreibt „Renate Vogt“, in runder Schrift. Wir sehen zu, wie die vier Unterschriften nebeneinander stehen, schwarz auf gelb. Ich weiß nicht, ob es rechtlich gültig ist. Aber es ist verbindlich, und das ist mehr.
 
@@ -405,4 +405,4 @@
 - **Festanstellung:** 독일·유럽에서 정규직 고용. 프리랜서 예술가에게 안정적인 직업으로 여겨진다.
 
 **다음 화 예고 (4부 8화)**
-Hajü와 Renate가 베를린으로 돌아가는 날. 공항에서 Hajü는 Tiago에게 작은 선물을 건네고, Tiago는 Hajü에게 한 가지를 부탁한다. 그리고 그날 저녁, 리스본 알파마의 문 앞에 뜻밖의 손님이 서 있다. 짧은 머리의 젊은 여성과 할머니, 휠체어.
+Hajü와 Renate가 베를린으로 돌아가는 날. 공항에서 Hajü는 Tiago에게 작은 선물을 건네고, Tiago는 Hajü에게 한 가지를 부탁한다. 그리고 작별 직후, Lena의 휴대폰에 뜻밖의 전화가 걸려 온다. 베를린에서 날아온 손님들, 그중에는 휠체어를 탄 할머니도 있다.

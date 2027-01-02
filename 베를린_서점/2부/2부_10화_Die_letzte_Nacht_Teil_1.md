@@ -3,7 +3,7 @@
 **배경:** 12월 31일 18시~24시, 알렉산더 광장 캠핑카 스튜디오 «Nachtschicht – die letzte Nacht» 생방송
 **인물:** **Lena Vogt** · **Jonas Brandt** (방송 중 전화 건 청취자들, Herr Pohl, Oma Gerda, Brigitte, Hajü는 대사 없이 등장하며, 그들의 말은 두 사람이 전달한다)
 **난이도:** A2 ~ B2 (일부 C1)
-**이전 줄거리:** 방송 1분 전, 캠핑카 주위에 수백 명이 모였다. Jonas는 “Solange jemand zuhört”를 되뇌며 빨간 불을 켰다.
+**이전 줄거리:** 방송 1분 전, 캠핑카 주위에 백 명이 넘게 모였다. Jonas는 “Solange jemand zuhört”를 되뇌며 빨간 불을 켰다.
 
 ---
 
@@ -229,7 +229,7 @@
 
 **Lena:** Das ist nicht bloß ein Zufall. Das ist eine Geschichte. Aber wir müssen weitermachen. Der letzte Brief der Stunde?
 
-**Jonas:** Brief vier, vor einer Woche geschrieben: „Liebe Zukunft, ich weiß nicht, wer du bist, aber ich wünsche dir, dass du Zeit hast, Briefe zu lesen. Sie sind das Beste, was Menschen können. Deine Gerda.“
+**Jonas:** Brief vier, vor einer Woche geschrieben: „Liebe Zukunft, ich weiß nicht, wer du bist, aber ich wünsche dir, dass du Zeit hast, Briefe zu lesen. Sie sind das Beste, was Menschen zustande bringen. Deine Gerda.“
 
 **Lena:** „Liebe Zukunft.“ Wir sind die Zukunft, Oma Gerda. Und wir lesen deine Briefe.
 
@@ -364,7 +364,7 @@
 2. **seit + 현재형** – *Mein Sohn macht seit zehn Jahren Radio.*
 3. **Imperativ: Lena, hör mir zu** – *zuhören* 분리동사.
 4. **Zählen: zehn, neun, acht …** – 카운트다운.
-5. **soll + 부정 요구** – *Renate soll mitsingen.*
+5. **soll + 부정사 (요구)** – *Renate soll mitsingen.*
 6. **egal, was …** – “무엇이 ~든.”
 7. **obwohl** – *obwohl sie vor dem Wohnwagen steht.*
 

@@ -223,7 +223,7 @@
 
 **Jonas:** Dieter hat den Arm um Katrin gelegt, die haltlos weint. Ich sehe, dass er selbst die Zähne zusammenbeißt. Dann, mitten in der zweiten Strophe, legt er den Kopf in die Hände. Seine Schultern beben. Ich stehe auf, gehe um den Tisch und lege ihm die Hand auf die Schulter. Er greift danach und hält sie fest.
 
-**Lena:** Das Lied endet mit einer langen Note, die in der Luft hängt wie ein Seufzer. Dann ist es still. Fünf Sekunden, zehn Sekunden. Niemand klatscht. Dann springt der Mann am Tresen auf und ruft: „Bravo!“ Und plötzlich bricht der Saal los, Applaus, Rufe, Füßestampfen. Dona Amélia öffnet die Augen und lächelt, ganz schmal.
+**Lena:** Das Lied endet mit einer langen Note, die in der Luft hängt wie ein Seufzer. Dann ist es still. Fünf Sekunden, zehn Sekunden. Niemand klatscht. Dann springt der Mann am Tresen auf und ruft: „Bravo!“ Und plötzlich tobt der Saal, Applaus, Rufe, Füßestampfen. Dona Amélia öffnet die Augen und lächelt, ganz schmal.
 
 **Jonas:** Der Wirt kommt auf die Bühne und umarmt sie. Er sagt etwas ins Mikrofon, und du übersetzt: „Er sagt: Das war die schönste Stimme, die dieser Raum seit zwanzig Jahren gehört hat. Dona Amélia, Sie müssen jede Woche kommen.“ Dona Amélia schüttelt den Kopf, lacht und weint zugleich.
 
@@ -243,7 +243,7 @@
 
 **Jonas:** Es endet, wie es angefangen hat: mit einem leisen Gitarrenton. Dann Stille. Dieter steht auf, geht zu seiner Mutter, kniet vor ihrem Rollstuhl und legt den Kopf in ihren Schoß. Sie streicht ihm über das Haar, wie sie es vermutlich zuletzt getan hat, als er sieben war. Sie sagt: „Mein Junge.“
 
-**Lena:** Draußen auf der Gasse, nach dem Abend, riecht die Luft nach Jasmin. Der Mond hängt über den Dächern. Dona Amélia hakt sich bei Gerda unter, Dieter schiebt den Rollstuhl, Katrin geht neben ihnen. Wir folgen in einigem Abstand, Hand in Hand. Ich sage zu dir: „Das war der Abend meines Lebens.“ Du sagst: „Meines auch.“
+**Lena:** Draußen auf der Gasse, nach dem Abend, riecht die Luft nach Jasmin. Der Mond hängt über den Dächern. Dona Amélia hält Gerdas Hand, Dieter schiebt den Rollstuhl, Katrin geht neben ihnen. Wir folgen in einigem Abstand, Hand in Hand. Ich sage zu dir: „Das war der Abend meines Lebens.“ Du sagst: „Meines auch.“
 
 ### 📚 Szene 3 해설
 
@@ -330,7 +330,7 @@
 
 **Jonas:** Mein Vater sagt: „Jonas, das ist das Schönste: wenn man etwas tut, ohne dass es auffällt.“ Er sieht mich an, mit diesem ruhigen, warmen Blick, den ich an ihm neu entdecke. Ich spüre, dass ich ihn mehr liebe als je zuvor. Und ich weiß, dass er es weiß, ohne dass einer von uns es aussprechen muss.
 
-**Lena:** Der Abend geht in die Nacht über. Wir erzählen Geschichten, singen Lieder, lachen. Dieter singt zum ersten Mal in meinem Leben, ein altes Seemannslied von der Ostsee. Gerda und Dona Amélia summen mit. Und ich denke: Wenn es einen Ort gibt, an dem man sein darf, wie man ist, dann ist es dieser Balkon.
+**Lena:** Der Abend geht in die Nacht über. Wir erzählen Geschichten, singen Lieder, lachen. Dieter singt zum ersten Mal, seit ich ihn kenne, ein altes Seemannslied von der Ostsee. Gerda und Dona Amélia summen mit. Und ich denke: Wenn es einen Ort gibt, an dem man sein darf, wie man ist, dann ist es dieser Balkon.
 
 **Jonas:** Kurz vor Mitternacht steht Katrin auf und sagt: „Wir müssen morgen früh los. Der Flug geht um sechs.“ Ein kollektiver Seufzer geht durch die Runde. Gerda sagt: „Ich will nicht gehen.“ Dann, nach einem Moment: „Aber ich bin froh, dass ich gekommen bin. Und ich komme wieder. In meinem Kopf bleibe ich hier.“
 

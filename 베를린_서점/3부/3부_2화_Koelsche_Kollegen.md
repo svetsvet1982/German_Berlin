@@ -71,7 +71,6 @@
 | trommeln | 두드리다 | |
 | die Quote | 청취율 | 2부 복습 |
 | der Beichtstuhl | 고해실 | 7화 *Beichtstube* 복습 |
-| die Großstadt | 대도시 | |
 | gewinnen (gewann) | 얻다, 이기다 | |
 | der Treffer | 적중 | |
 | das Mitmachradio | 청취자 참여 라디오 | |
@@ -111,7 +110,7 @@
 
 **Jonas:** Ich höre mich selbst. Das ist peinlich und schön. Ich hatte vergessen, dass ich „Radio ohne Frequenz“ gesagt habe.
 
-**Lena:** Es ist der beste Vergleich, den ich je von einem Radiomann gehört habe. Ich habe im Zug auf mein Diktiergerät geantwortet: „Ich habe die Frequenz.“ Das sage ich dir jetzt noch einmal: Ich habe die Frequenz, Jonas.
+**Lena:** Es ist der beste Vergleich, den ich je von einem Radiomann gehört habe. Ich habe im Zug in mein Diktiergerät geantwortet: „Ich habe die Frequenz.“ Das sage ich dir jetzt noch einmal: Ich habe die Frequenz, Jonas.
 
 **Jonas:** Du hast die Frequenz. Ich lege nicht auf, ich nehme das mit in die Nacht.
 
@@ -183,7 +182,7 @@
 4. **vorhaben + zu** – *Ich habe nicht vor, alles umzukrempeln.*
 5. **Imperativ: Bring / Mach** – *Bring Dirk nach vorn. Mach ihn zum Hüter.*
 6. **Konjunktiv I** – *Sie sagt, es sei ihr Beitrag.*
-7. **sich + Dativ anschließen** – *eine Bewegung, der ich mich anschließe.* (3격 관계대명사)
+7. **sich anschließen + Dativ** – *eine Bewegung, der ich mich anschließe.* (3격 관계대명사)
 
 ---
 

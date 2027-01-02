@@ -1,6 +1,6 @@
 # 4부 1화 · Bom dia, Alfama (좋은 아침, 알파마)
 
-**배경:** 5월 3일(월), 리스본 — 포르텔라 공항, 택시, 알파마 지구의 계단 골목, 두 개의 방이 있는 집, 미라도루(전망대), 저녁의 테라스
+**배경:** 5월 3일(월), 리스본 — 포르텔라 공항, Thomas의 작은 차, 알파마 지구의 계단 골목, 두 개의 방이 있는 집, 카페 테라스, 심야의 발코니
 **인물:** **Lena Vogt** · **Jonas Brandt** (Clara, Thomas, 택시 기사, 이웃 Dona Amélia, 카페 주인, Frau Almeida, Dirk, Hajü는 대사 없이 등장하며, 그들의 말은 두 사람이 전달한다)
 **난이도:** A2 ~ B2 (일부 C1)
 **이전 줄거리:** 3부 마지막에 두 사람은 BER에서 리스본행 TP 571 편에 올랐다. Jonas는 «Nachtschicht Berlin»을 6주간 리스본에서 송출하기로 했고, Lena는 «Sol & Mar»에서 6주간 일한다. 두 사람의 방 사이 문은 열려 있다. Hajü의 달리아 «Schwarze Königin»도 함께 왔다.
@@ -95,7 +95,7 @@
 3. **als (ob) + Konjunktiv I/II (Vergleich)** – *Sie schaut mich an, als sei sie beleidigt.*
 4. **solange** – *solange ich dabei Schatten habe.*
 5. **Partizip II (상태 표현)** – *eingequetscht, gepflastert.*
-6. **von denselben Leuten gebaut** – 수동 분사 구문: *Sie wurde von denselben Leuten gebaut.*
+6. **von denselben Leuten gebaut** – 수동태의 행위자 von + 3격: *Sie wurde von denselben Leuten gebaut.*
 7. **nur lange genug** – *Alles passt, wenn man nur lange genug dreht.*
 
 ---
@@ -122,7 +122,7 @@
 
 **Lena:** Wahrscheinlich. Aber ich mag den Gedanken, dass wir ein Schloss in einer Schublade haben, das wir nicht brauchen. Es ist wie ein Notausgang, den man nie benutzt, und doch gibt er Sicherheit. Wo stelle ich die Dahlie hin?
 
-**Jonas:** Ich habe einen Platz für sie. Komm, ich zeige dir den Balkon. Er geht von beiden Zimmern aus, du kannst durch beide Türen hinaus. Er ist so klein, dass man nur zu zweit hineinpasst, wenn man sich aneinander festhält. Und dort steht schon ein Topf.
+**Jonas:** Ich habe einen Platz für sie. Komm, ich zeige dir den Balkon. Er ist von beiden Zimmern aus zu erreichen, du kannst durch beide Türen hinaus. Er ist so klein, dass man nur zu zweit hineinpasst, wenn man sich aneinander festhält. Und dort steht schon ein Topf.
 
 **Lena:** Ein Terrakottatopf, leer, mit Erde gefüllt. Und daneben ein Zettel an einer Wäscheklammer: „Willkommen in Lissabon, Schwarze Königin. Bitte nicht zu tief pflanzen. – Hajü.“ Jonas, das hat Papa geschrieben? Wie ist das möglich? Er war doch in Berlin!
 
@@ -185,7 +185,7 @@
 
 1. **Indirekte Rede** – *Sie sagt, du bist viel hübscher als auf dem Foto.* (구어에선 직설법, 문어체에선 접속법 I: *du seist*)
 2. **fertigbringen + zu-Infinitiv** – *Er bringt es fertig, mit sechs Wörtern mehr zu sagen.*
-3. **Futur I (Annahme)** – *Du wirst nichts sagen?* 놀람·반문.
+3. **Futur I (반문)** – *Du wirst nichts sagen?* 놀람·반문.
 4. **bevor** – *bevor wir den Schlüssel haben.*
 5. **Genitiv-Ersatz mit von** – *die Nachbarin von eurer Wohnung.*
 6. **damit** – *damit der Hall verschwindet.* 목적.
@@ -217,11 +217,11 @@
 
 **Lena:** Das ist eine schöne Idee: Eine Lissabon-Zettelwand. Und wir fangen heute an. Neues Wort: „saudade“. Neues Gericht: Pastel de Nata. Neuer Ort: Alfama, dritter Stock. Das ist ein guter Anfang. Ich schreibe die erste Zeile gleich auf die Serviette.
 
-**Jonas:** Wir sollten die Serviette einrahmen. Eines Tages, wenn wir berühmt sind, hängt sie im Museum. Aber im Ernst, erzähl mir, was du heute als Erstes gespürt hast, als wir ankamen. Nicht das, was du denkst, was du fühlen solltest.
+**Jonas:** Wir sollten die Serviette einrahmen. Eines Tages, wenn wir berühmt sind, hängt sie im Museum. Aber im Ernst, erzähl mir, was du heute als Erstes gespürt hast, als wir ankamen. Nicht das, wovon du denkst, dass du es fühlen solltest.
 
 **Lena:** Das Erste, was ich gespürt habe, war Erleichterung. Ich habe gemerkt, dass ich seit Monaten die Schultern hochgezogen hatte. Zu viele Fristen, zu viele Entscheidungen. Und dann bin ich aus dem Flugzeug gestiegen, und die Schultern sind von selbst gefallen, wie bei einer Puppe, der man die Fäden durchschneidet.
 
-**Jonas:** Das ist ein schönes Bild und ein trauriges. Ich merke das auch bei mir. Seit Köln habe ich ständig auf dem Sprung gelebt. Jetzt sitze ich hier und höre nur Möwen. Es ist beinahe unheimlich, wie still es in meinem Kopf wird.
+**Jonas:** Das ist ein schönes Bild und ein trauriges. Ich merke das auch bei mir. Seit Köln war ich ständig auf dem Sprung. Jetzt sitze ich hier und höre nur Möwen. Es ist beinahe unheimlich, wie still es in meinem Kopf wird.
 
 **Lena:** Dann nutzen wir die Stille. Ich hätte Lust, heute Nachmittag zum Miradouro zu gehen. Clara sagt, vom Miradouro de Santa Luzia aus sieht man die ganze Alfama und die Schiffe auf dem Fluss. Sie hat versprochen, uns hinzubringen, aber erst nach der Siesta.
 
@@ -306,13 +306,13 @@
 
 **Jonas:** Ich fahre fort: „Es riecht nach Salz und nach Schiffen. Und nach etwas, das ich nicht benennen kann. Vielleicht ist es die Ferne. Ich schicke Ihnen ein Glas Wasser aus dem Tejo, wenn die Post es erlaubt.“ Dirk sagt mir über den Kopfhörer: „Das ist großes Kino, Chef.“
 
-**Lena:** Dann klingelt es: Selin meldet sich per Messenger, dass der Livestream die Zehntausend überschritten hat. In Berlin ist es Mitternacht, aber die Menschen sind wach. Sie hören einem Mann zu, der mit den Füßen im Fluss sitzt. Ich glaube, das ist die schönste Sendung seit Monaten.
+**Lena:** Dann klingelt es: Selin meldet per Messenger, dass der Livestream die Zehntausend überschritten hat. In Berlin ist es Mitternacht, aber die Menschen sind wach. Sie hören einem Mann zu, der mit den Füßen im Fluss sitzt. Ich glaube, das ist die schönste Sendung seit Monaten.
 
 **Jonas:** Ich kehre zurück auf den Balkon. Du reichst mir den nächsten Zettel. Er ist von dir, ich erkenne die Schrift. Ich schaue dich an, und du schüttelst den Kopf, denn du willst nicht, dass ich sage, von wem er ist. Ich lese: „Eine Stimme aus Berlin, die nach Lissabon gekommen ist, möchte etwas sagen.“
 
 **Lena:** Ich rücke an das Mikrofon, mein Herz klopft wie ein Hammer. Ich sage mit zittriger Stimme: „Guten Abend. Ich bin niemand Besonderes. Ich möchte nur sagen: Es ist schön, an einem fremden Ort anzukommen, wenn jemand die Tür offen lässt. Danke dafür.“ Dann lehne ich mich zurück.
 
-**Jonas:** Es ist still, vier Sekunden lang. Dann sagst du leise ins Mikrofon, sodass es nur ich hören kann: „War das zu kurz?“ Ich sage ebenfalls leise: „Es war genau richtig.“ Und in meinen Kopfhörern höre ich Dirk flüstern: „Wow, Chef. Das war die beste Stimme seit Jahren.“
+**Jonas:** Es ist still, vier Sekunden lang. Dann sagst du leise, vom Mikrofon abgewandt, sodass nur ich es hören kann: „War das zu kurz?“ Ich sage ebenfalls leise: „Es war genau richtig.“ Und in meinen Kopfhörern höre ich Dirk flüstern: „Wow, Chef. Das war die beste Stimme seit Jahren.“
 
 **Lena:** Ich werde rot, im Dunkeln, wo es niemand sieht. Dann hören wir von der Gasse unten etwas, das uns beide zusammenzucken lässt: eine Gitarre, eine portugiesische mit zwölf Saiten, und eine tiefe Frauenstimme, die ein Lied singt. Ein Fado, direkt unter unserem Balkon.
 
@@ -326,7 +326,7 @@
 
 **Jonas:** Nach dem Fado kommen die Nachrichten, und ich lege eine kleine Pause ein. Ich gehe zu dir hinüber, setze mich neben dich und nehme deine Hand. Der Mond steht jetzt direkt über dem Fluss. Und ich sage leise: „Ich glaube, wir haben eine Heimat gefunden, die nicht an einem Ort liegt.“
 
-**Lena:** Ich lehne den Kopf an deine Schulter. Wir sitzen so, ohne etwas zu sagen, zwei Minuten lang. Dann sehe ich etwas im Blumentopf neben uns. Die Dahlie hat ein neues Blatt gebildet, über Nacht, ein kleines, zartgrünes. Ich flüstere: „Sieh nur, sie wächst schon.“
+**Lena:** Ich lehne den Kopf an deine Schulter. Wir sitzen so, ohne etwas zu sagen, zwei Minuten lang. Dann sehe ich etwas im Blumentopf neben uns. Die Dahlie hat ein neues Blatt gebildet, seit heute Nachmittag, ein kleines, zartgrünes. Ich flüstere: „Sieh nur, sie wächst schon.“
 
 **Jonas:** Ich beuge mich vor und sehe etwas anderes. Direkt unter dem Blatt, in der Erde, steckt ein Stück Plastik. Ich ziehe es heraus, vorsichtig. Es ist eine kleine Tüte, durchsichtig, mit einem Zettel darin, den jemand gefaltet und in die Erde gesteckt hat, als wir nicht hingesehen haben.
 
@@ -336,7 +336,7 @@
 
 **Lena:** Ein Brief in der Schublade, den ich nie gesehen habe? Jonas, was meint er damit? Ich habe Papas Sachen dreißig Jahre lang durchwühlt, jede Schublade, jede Dose. Da war nie ein Brief für mich. Ich sehe dich an, und ich spüre, dass ich Angst habe.
 
-**Jonas:** Ich habe Angst, aber ich bin da. Das sagst du doch immer. Hör zu: Wir rufen morgen deine Mutter an, ganz in Ruhe. Heute Nacht schlafen wir. Die Dahlie wächst, die Hörer schlafen, das Meer ist da. Was in der Schublade liegt, läuft nicht weg.
+**Jonas:** „Ich habe Angst, aber ich bin da.“ Das sagst du doch immer. Hör zu: Wir rufen morgen deine Mutter an, ganz in Ruhe. Heute Nacht schlafen wir. Die Dahlie wächst, die Hörer schlafen, das Meer ist da. Was in der Schublade liegt, läuft nicht weg.
 
 ### 📚 Szene 4 해설
 
@@ -370,7 +370,7 @@
 **문법 포인트**
 
 1. **als wolle sie dich mitnehmen** – Konjunktiv I in Vergleichen (문어체): *als wolle* = *als ob sie … wollte*.
-2. **sodass** – *sodass es nur ich hören kann.* 결과.
+2. **sodass** – *sodass nur ich es hören kann.* 결과.
 3. **Präsens im Bericht** – *Dirk sagt: …* 현재형으로 생생하게.
 4. **Wenn … dann (Bedingung)** – *Wenn du dies findest, bist du angekommen.*
 5. **wage es nicht, zu + Infinitiv** – *Ich wage es nicht, mich zu bewegen.*
@@ -407,4 +407,4 @@
 - **시차:** 포르투갈은 베를린보다 1시간 늦다.
 
 **다음 화 예고 (4부 2화)**
-Hajü의 쪽지에 적힌 “서랍 속 편지”. Lena는 Renate에게 전화를 건다. Renate는 한참 말이 없다가 입을 연다. “드디어 물어봤구나.” 그리고 Alfama의 두 번째 날, Jonas에게는 쾰른에서 한 통의 메일이 도착한다.
+Hajü의 쪽지에 적힌 “서랍 속 편지”. Lena는 Renate에게 전화를 건다. Renate는 한참 말이 없다가 입을 연다. “아. 그러니까 네 아빠가 결국 썼구나.” 그리고 Alfama의 셋째 날 아침, Jonas에게는 쾰른에서 한 통의 메일이 도착한다.

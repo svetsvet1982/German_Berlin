@@ -1,7 +1,7 @@
 # 4부 10화 · Abschiedsfest in der Gasse (골목의 송별 파티)
 
 **배경:** 6월 11일(금)~13일(일), 리스본 — 알파마의 집, 골목(Beco), 발코니, 새벽의 계단
-**인물:** **Lena Vogt** · **Jonas Brandt** (Dona Amélia, Tiago와 가족, Clara, Thomas, Frau Almeida, Hajü, Renate, Frau Kowalski, Mira, Claudia, Falk, 이웃들은 대사 없이 등장하며, 그들의 말은 두 사람이 전달한다)
+**인물:** **Lena Vogt** · **Jonas Brandt** (Dona Amélia, Tiago와 가족, Clara, Thomas, Frau Almeida, Hajü, Renate, Frau Kowalski, Mira, Claudia, 이웃들은 대사 없이 등장하며, 그들의 말은 두 사람이 전달한다)
 **난이도:** A2 ~ B2 (일부 C1)
 **이전 줄거리:** Brandt 가족의 방문이 끝났다. Lena는 Frau Almeida와 2년 자유계약을 맺었고, 땅이 따뜻해졌다. Jonas는 «Nachtschicht Europa» 수락 의사를 Falk에게 전했다. 두 사람은 6월 14일 월요일에 베를린으로 돌아간다.
 
@@ -37,7 +37,7 @@
 
 **Jonas:** Du singst es, schief und leise, mit zitternder Stimme. Es klingt nicht schön, und es ist das Schönste, was ich je gehört habe. Ich lege den Stift weg und höre dir zu. Als du fertig bist, sagst du: „Und? Soll ich weitersingen?“ Ich sage: „Bitte nie aufhören.“
 
-**Lena:** Haha, das gilt nicht, du bist voreingenommen. Aber ich nehme das Kompliment. Wir räumen weiter. Ich nehme die Bücher aus dem Regal, den Pessoa, die Kinderbücher von Sol & Mar, das Wörterbuch. Auf der Innenseite von Pessoa steht noch der Bleistiftsatz: „Wer nie weggeht, kommt auch nie an.“
+**Lena:** Haha, das gilt nicht, du bist voreingenommen. Aber ich nehme das Kompliment. Wir räumen weiter. Ich nehme die Bücher aus dem Regal, den Pessoa, die Kinderbücher von Sol & Mar, das Wörterbuch. Auf der Innenseite des Pessoa steht noch der Bleistiftsatz: „Wer nie weggeht, kommt auch nie an.“
 
 **Jonas:** Den müssen wir behalten. Aber gehört das Buch uns? Wir haben es nur geliehen. Ich schlage vor, wir lassen es hier, mit unserem Satz darunter, damit der nächste Gast ihn findet. So wie wir ihn gefunden haben. Das ist die einzige Art, wie Sätze weiterleben: wenn man sie weitergibt.
 
@@ -148,7 +148,7 @@
 
 **Jonas:** Wir stellen uns an den langen Tisch, alle fünfzig Menschen, mit Gläsern in der Hand. Dona Amélia steht auf einem Stuhl, trotz ihres Alters, und hält eine kleine Rede. Gerda hat vor ihrer Abreise gesagt, wenn sie spricht, solle jemand mitschreiben. Ich nehme einen Zettel und einen Stift heraus. Ich schreibe jedes Wort mit.
 
-**Lena:** Dona Amélia sagt, und Clara übersetzt leise: „Ich bin neunundachtzig Jahre alt. Ich habe in diesem Haus gelebt, seit ich zwanzig war. Ich habe viele Gäste kommen und gehen sehen. Aber noch nie habe ich Gäste gehabt, die ich so liebgewonnen habe. Ihr seid nicht fort. Ihr seid nur woanders.“
+**Lena:** Dona Amélia sagt, und Clara übersetzt leise: „Ich bin neunundachtzig Jahre alt. Ich lebe in diesem Haus, seit ich zwanzig war. Ich habe viele Gäste kommen und gehen sehen. Aber noch nie habe ich Gäste gehabt, die ich so liebgewonnen habe. Ihr seid nicht fort. Ihr seid nur woanders.“
 
 **Jonas:** Ich sehe, dass du das Glas in beiden Händen hältst. Dona Amélia fährt fort: „Wenn ihr zurückkehrt, wird die Tür offen sein. Wenn ihr nicht zurückkehrt, wird sie trotzdem offen sein. Das ist das Gesetz der Alfama: Türen schließt man nicht. Man lässt sie angelehnt.“ Ich schreibe es auf. Die Menge applaudiert.
 
@@ -211,7 +211,7 @@
 
 **Jonas:** Ich bin sprachlos. Du fliegst auf Clara zu und umarmst sie, so fest, dass sie lacht. Du weinst, du lachst, du sagst: „Ich wusste es! Ich habe es seit Wochen gespürt!“ Thomas kommt zu mir, schüttelt mir die Hand, umarmt mich. Er sagt: „Du wirst Patenonkel. Das ist keine Frage, das ist ein Befehl.“
 
-**Lena:** Ich höre es und blicke zu dir. Du strahlst. Ich sage zu Clara: „Wie lange weißt du es schon?“ Clara sagt: „Seit fünf Wochen. Ich wollte es euch am Flughafen erzählen, als Lenas Eltern gelandet sind. Aber da war so viel Aufregung mit Hajü. Ich habe gewartet, bis die Zeit richtig war.“
+**Lena:** Ich höre es und blicke zu dir. Du strahlst. Ich sage zu Clara: „Wie lange weißt du es schon?“ Clara sagt: „Seit fünf Wochen. Ich wollte es euch am Flughafen erzählen, als deine Eltern gelandet sind. Aber da war so viel Aufregung mit Hajü. Ich habe gewartet, bis die Zeit richtig war.“
 
 **Jonas:** Das ist wunderbar. Und mir fällt ein: Jetzt haben wir gleich zwei Familien, die in diesem Jahr gewachsen sind. Deine, Lena, durch Tiago und die Seinen. Und Claras durch das Kind. Ich schreibe es auf: „Im Dezember kommt ein Kind, das schon jetzt Freunde in zwei Ländern hat.“
 
@@ -281,7 +281,7 @@
 3. **als müsse er / als gehörte** – 비교 접속법.
 4. **damit** – *damit wir ihn verstehen.*
 5. **Perfekt** – *Wir haben ein Haus gekauft.*
-6. **Futur I (Zusage)** – *Du wirst Patenonkel.*
+6. **werden + 명사 (~이 되다)** – *Du wirst Patenonkel.* (미래 조동사가 아니라 본동사 werden)
 7. **Superlativ** – *die schönsten Namen, die ich mir denken kann.*
 
 ---
@@ -320,7 +320,7 @@
 
 **Lena:** Ich denke an alles, was in diesen sechs Wochen geschehen ist. An Hajüs Brief, an Tiagos Karte, an Gerdas Nelke, an Dieters Kassetten, an Almeidas Vertrag, an die Zettelnacht, an die Leinwand, an Claras Kind. Und ich denke: Ich habe in sechs Wochen ein ganzes Leben gelebt. Und es hat gerade erst angefangen.
 
-**Jonas:** Ich sage: „Weißt du, was Dona Amélia heute gesagt hat? Dass man Türen nicht schließt, sondern anlehnt.“ Du sagst: „Das habe ich gehört.“ Ich sage: „Ich möchte, dass wir es so halten, wo immer wir leben. In jeder Wohnung eine Tür, die angelehnt bleibt. Als Zeichen, dass jeder willkommen ist.“
+**Jonas:** Ich sage: „Weißt du, was Dona Amélia gestern Abend gesagt hat? Dass man Türen nicht schließt, sondern anlehnt.“ Du sagst: „Das habe ich gehört.“ Ich sage: „Ich möchte, dass wir es so halten, wo immer wir leben. In jeder Wohnung eine Tür, die angelehnt bleibt. Als Zeichen, dass jeder willkommen ist.“
 
 **Lena:** Das ist eine schöne Regel. Regel sechzehn? Sie lautet: „Wir lehnen die Tür an.“ Ich schreibe sie auf. Hier, auf einem alten Bierdeckel, den ich in der Jackentasche habe. Er ist aus dem «Letzten Satz», dem Café neben Kowalskis Laden. Und er ist von dir, aus dem Oktober. Ich habe ihn eingesteckt, ohne es zu merken.
 

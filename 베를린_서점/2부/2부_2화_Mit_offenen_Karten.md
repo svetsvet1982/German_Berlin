@@ -23,7 +23,7 @@
 
 **Jonas:** Ich bin um drei Uhr aufgewacht und habe an den Rhein gedacht. Er macht auch nachts Geräusche.
 
-**Lena:** Die Schiffe tuten. Ich habe sie auch gehört. Es war wie ein Traum.
+**Lena:** Die Schiffe tuten. Beim Einschlafen habe ich sie auch gehört. Es war wie ein Traum.
 
 **Jonas:** Das Frühstücksbuffet ist ab sieben geöffnet. Wollen wir hinuntergehen? Ich sterbe vor Hunger.
 
@@ -66,7 +66,7 @@
 | 독일어 | 뜻 | 비고 |
 |---|---|---|
 | das Geständnis, -se | 고백 | *ein Geständnis machen* |
- schnarchen | 코를 골다 | 1부 7화 복습 |
+| schnarchen | 코를 골다 | 1부 7화 복습 |
 | der Stein | 돌 | *schlafen wie ein Stein* |
 | der Abstand | 간격 | |
 | tuten | 뱃고동을 울리다 | |
@@ -273,7 +273,7 @@
 - **Ich habe versprochen, nicht zu zucken.** – “놀라지 않기로 약속했잖아요.”
 - **Das ist ein Argument.** – “그건 논거가 되죠.”
 - **Ich meine es ernst.** – “진심이에요.”
-- **Das Pfandring-Problem.** – 6화의 농담 재등장.
+- **Das Pfandring-Problem.** – 1부 6화의 농담 재등장.
 
 **문법 포인트**
 
@@ -291,7 +291,7 @@
 
 **Lena:** Gehen wir ein Stück am Rhein entlang? Ich brauche Luft, und du brauchst Platz zum Denken.
 
-**Jonas:** Gern. Der Rheinauhafen. Ein alter Hafen mit Kranhäusern. Sie wurden zu Wohnungen und Büros umgebaut.
+**Jonas:** Gern. Der Rheinauhafen. Ein alter Hafen, der zu einem Viertel mit Wohnungen und Büros umgebaut wurde. Dort stehen die Kranhäuser.
 
 **Lena:** Kranhäuser! Das sieht aus, als hätte jemand Giraffen aus Beton gebaut. Sie sind faszinierend.
 
@@ -349,7 +349,7 @@
 | der Hafen, Häfen | 항구 | |
 | umbauen | 개조하다 | |
 | faszinierend | 매혹적인 | |
- der Schleppkahn | (예인되는) 화물 바지선 | |
+| der Schleppkahn | (예인되는) 화물 바지선 | |
 | die Strömung | 물살, 흐름 | |
 | verteidigen | 옹호하다, 방어하다 | |
 | üblich | 일반적인 | |
@@ -370,7 +370,7 @@
 
 **문법 포인트**
 
-1. **Passiv Präteritum** – *„Sie wurden zu Wohnungen umgebaut.“* **wurden + P.P.**
+1. **Passiv Präteritum** – *„… der zu einem Viertel mit Wohnungen und Büros umgebaut wurde.“* **wurde + P.P.**
 2. **Vergleich mit als hätte** – *„Das sieht aus, als hätte jemand Giraffen aus Beton gebaut.“* **als hätte + P.P.**
 3. **weder … noch …** – *Du sagst weder Ja noch Nein.*
 4. **Relativsatz: ein Vorschlag, der keine Entscheidung ist** – 1격 관계대명사.

@@ -9,7 +9,7 @@
 
 ## Szene 1 – Der Brief von Oma Gerda (오마 게르다의 편지)
 
-**Lena:** Donnerstag, sechster Mai, sieben Uhr morgens. Du sitzt am Küchentisch, den Brief von Oma Gerda vor dir, daneben die vergilbte Fahrkarte. Du hast ihn gestern Nacht nicht fertig gelesen, weil es zu spät war. Jetzt trinkst du Kaffee und starrst auf das Papier, als sei es heiß.
+**Lena:** Donnerstag, sechster Mai, sieben Uhr morgens. Du sitzt am Küchentisch, den Brief von Oma Gerda vor dir, daneben die vergilbte Fahrkarte. Du hast ihn heute Nacht nicht fertig gelesen, weil es zu spät war. Jetzt trinkst du Kaffee und starrst auf das Papier, als sei es heiß.
 
 **Jonas:** Ich habe Angst vor dem, was darin steht. Oma Gerda ist zweiundneunzig. Sie schreibt keine Briefe, sie ruft an. Wenn sie schreibt, ist es etwas, das sie am Telefon nicht sagen kann. Ich habe sie in meinem ganzen Leben nur zweimal schreiben sehen: zu meiner Konfirmation und zu Opas Beerdigung.
 
@@ -184,7 +184,7 @@
 **문법 포인트**
 
 1. **als hättest du / als sei es** – *als hättest du ihr eine Medaille verliehen. / als sei sie ein Ticket.*
-2. **Konjunktiv I (Wiedergabe)** – *Sie sagt, sie hat noch nie jemanden gesehen …* (문어체: *sie habe*)
+2. **Indirekte Rede im Indikativ (구어)** – *Sie sagt, sie hat noch nie jemanden gesehen …* (문어체 접속법 I: *sie habe*)
 3. **Relativsatz mit wo** – *eine Stelle, wo der alte Mann stand.*
 4. **Partizip I als Attribut** – *fragend ansehen, mit klingelnder Glocke.*
 5. **Modalverb im Konjunktiv II** – *Man könnte die Wäsche berühren.*
@@ -205,7 +205,7 @@
 
 **Lena:** Ich sehe, wie sie die Augen schließt. Eine Träne läuft über die Wange, in eine tiefe Falte, und folgt dem Weg wie ein Fluss in seinem alten Bett. Sie öffnet die Augen und sagt etwas, das du wiederholst: „Sechzig Jahre habe ich darauf gewartet, dass es jemand sagt. Und jetzt höre ich es von dir.“
 
-**Jonas:** Ich sehe es auch. Auf dem Bildschirm sind ihre Hände ineinander gelegt, die alten Finger, die nie Schmuck getragen haben außer einem schmalen Goldreif am Ringfinger. Sie dreht ihn, wie sie es immer tut, wenn sie nervös ist. Ich frage mich, wie oft sie in diesen Jahren allein an diesem Ring gedreht hat.
+**Jonas:** Ich sehe es auch. Auf dem Bildschirm sind ihre Hände ineinandergelegt, die alten Finger, die nie Schmuck getragen haben außer einem schmalen Goldreif am Ringfinger. Sie dreht ihn, wie sie es immer tut, wenn sie nervös ist. Ich frage mich, wie oft sie in diesen Jahren allein an diesem Ring gedreht hat.
 
 **Lena:** Ich frage mich, wie oft sie dabei an eine gelbe Bahn gedacht hat. Manche Erinnerungen sind wie Steine in der Tasche: Man trägt sie jahrzehntelang mit sich herum, und erst wenn man sie herausholt, merkt man, wie schwer sie waren und wie warm.
 
@@ -233,7 +233,7 @@
 
 **Lena:** Ich sehe, dass du den Atem anhältst. Ich lege meine Hand auf dein Knie. Oma Gerda fährt fort: „Ich habe es nie bereut. Ich habe deinen Opa getroffen, euren Vater bekommen, euch alle. Es war ein gutes Leben. Aber manchmal, an stillen Abenden, sehe ich die gelbe Bahn und frage mich, wer ich in Lissabon geworden wäre.“
 
-**Jonas:** „Wer ich geworden wäre.“ Das ist die Frage, die jeder von uns manchmal stellt. Ich sehe dich an und weiß, dass du dasselbe denkst: Wir stehen beide an der Weggabelung, an der Oma Gerda vor sechzig Jahren stand. Nur dass wir gemeinsam weitergehen können, und sie musste es allein.
+**Jonas:** „Wer ich geworden wäre.“ Das ist die Frage, die jeder von uns manchmal stellt. Ich sehe dich an und weiß, dass du dasselbe denkst: Wir stehen beide an der Weggabelung, an der Oma Gerda vor sechzig Jahren stand. Nur dass wir gemeinsam weitergehen können, während sie allein gehen musste.
 
 **Lena:** Ich sage zu ihr: „Frau Brandt, wir wollten Ihnen danken. Dafür, dass Sie den Brief geschrieben haben.“ Sie winkt ab. Sie sagt: „Nenn mich Gerda, Kind. Und dank nicht mir. Dank dem Radio. Ohne die Nachtschicht hätte ich mich nie getraut.“ Ich sage: „Dann danken wir der Nachtschicht.“
 
@@ -268,7 +268,7 @@
 
 - **Para si.** – 포르투갈어 “당신에게”. 전차 기사가 건넨 표.
 - **Ich habe mich zum ersten Mal wie ein Mensch gefühlt, der selbst entscheiden darf, wohin er fährt.** – “내가 가는 곳을 스스로 정해도 되는 사람이 된 기분.”
-- **Dabei fängt das Leben erst an, wenn man anfängt zu reden.** – “말을 시작할 때 삶이 시작된다.”
+- **Dabei fängt es erst an, wenn man anfängt zu reden.** – “말을 시작할 때 삶이 시작된다.”
 - **Wer ich geworden wäre.** – “내가 어떤 사람이 되었을까.”
 - **Nicht in ihn, sondern in die Fahrt.** – “그 남자가 아니라 그 여정과 사랑에 빠졌다.”
 - **Dank dem Radio.** – “라디오에게 감사해라.”
@@ -276,7 +276,7 @@
 
 **문법 포인트**
 
-1. **Konjunktiv II – Vergangenheit** – *Wer ich geworden wäre. / Ich hätte nicht zurückkönnen.*
+1. **Konjunktiv II – Vergangenheit** – *Wer ich geworden wäre. / Ich hätte nur nicht mehr zurückkönnen.*
 2. **Perfekt mit nie** – *Ich habe nie erfahren, wie er hieß.*
 3. **Satzbau: nicht in …, sondern in …** – 대조.
 4. **wenn man anfängt zu reden** – *anfangen + zu-Infinitiv.*
@@ -375,7 +375,7 @@
 4. **nicht … sondern** – *das nicht hastig war, sondern lang gezogen.*
 5. **zu + Infinitiv** – *Sie braucht sich nicht zu entschuldigen.*
 6. **Imperativ** – *Erzähl. Grüß sie von mir. Bringt Zettel mit.*
-7. **Perfekt für Ereignis, Präteritum im Erzählen** – *Ich bin auf den Flur gegangen und habe dreimal laut gesagt …*
+7. **Perfekt im mündlichen Erzählen** – *Ich bin auf den Flur gegangen und habe dreimal laut gesagt …*
 
 ---
 
@@ -390,7 +390,7 @@
 5. Er muss nicht ankommen. Er möchte nur dabei sein. (도착이 아니라 함께하는 것)
 6. Es ist gesagt. (말했어)
 7. Ich habe mich zum ersten Mal wie ein Mensch gefühlt, der selbst entscheiden darf, wohin er fährt. (스스로 행선지를 정하는 사람이 된 기분)
-8. Dabei fängt das Leben erst an, wenn man anfängt zu reden. (말을 시작할 때 삶이 시작된다)
+8. Dabei fängt es erst an, wenn man anfängt zu reden. (말을 시작할 때 삶이 시작된다)
 9. Wer ich geworden wäre. (내가 어떤 사람이 되었을까)
 10. Ich habe es nur nie verstanden. (이해한 적이 없었을 뿐)
 11. Ich bin Vater. (나는 아버지다)

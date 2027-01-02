@@ -119,7 +119,7 @@
 
 **Jonas:** Er schweigt selten, wenn es wichtig ist. Das hatte ich vergessen. Wie geht es dir? Wie war es bei Herrn Wegener?
 
-**Lena:** Ich war in seiner Küche. Er hat Tee gekocht und die ganze Zeit Hannas Zettel in der Hand gehalten. Ich habe ihm die Übersetzung vorgelesen, so gut ich konnte. Er hat geweint, aber leise.
+**Lena:** Ich war in seiner Küche. Er hat Tee gekocht und die ganze Zeit Hannas Zettel in der Hand gehalten. Ich habe ihm die Abschrift vorgelesen, so gut ich konnte. Er hat geweint, aber leise.
 
 **Jonas:** Und was hat er gesagt?
 
@@ -289,7 +289,7 @@
 5. **obwohl-Satz** – *obwohl du fünfzehn Seiten … zu machen hast.*
 6. **dass-Satz** – *Ich habe ihm gesagt, dass ich nicht unterschreibe.*
 7. **jemandem widersprechen** – 3격 동사.
-8. **Superlativ: das ehrlichste Wort** – *das ehrlichste, das er bisher gesagt hat.*
+8. **Superlativ: das ehrlichste Wort** – *das ehrlichste Wort, das er bisher gesagt hat.*
 
 ---
 
@@ -333,7 +333,7 @@
 
 **Lena:** Und Herr Pohl? Er wartet doch bei Herrn Wegener, seit vier. Wir sind zu spät!
 
-**Jonas:** Wir sind seit zwei Stunden zu spät. Aber er hat angerufen. Er hat gesagt: „Berliner sind nie pünktlich, aber nie umsonst.“ Er erwartet uns um sieben.
+**Jonas:** Wir sind schon zwei Stunden zu spät. Aber er hat angerufen. Er hat gesagt: „Berliner sind nie pünktlich, aber nie umsonst.“ Er erwartet uns um sieben.
 
 **Lena:** Gut. Ich habe außerdem eine Idee. Für die letzte Sendung.
 
@@ -352,7 +352,7 @@
 | 독일어 | 뜻 | 비고 |
 |---|---|---|
 | feierlich | 엄숙한, 축제 같은 | |
- auflegen | (전화를) 끊다 | 1부 3화 복습 |
+| auflegen | (전화를) 끊다 | 1부 3화 복습 |
 | die Betriebsrätin | 노동자 대표(여) | *der Betriebsrat* |
 | der Sozialplan | 사회적 보상 계획 | 구조조정 시 노동자 보호 |
 | die Abfindung, -en | 퇴직금, 위로금 | |
@@ -413,4 +413,4 @@
 - **Verschwiegenheitserklärung:** 기업 기밀을 지키겠다는 서약서. 직원이나 임원이 서명한다.
 
 **다음 화 예고 (2부 5화)**
-Herr Pohl이 들려주는 옛 방송인의 마지막 방송. 그리고 “Nachtschicht – die letzte Nacht”를 향한 6주간의 준비가 시작된다. 그 사이 Lena의 Fuchs 책이 출판사의 첫 시험대에 오른다.
+Herr Pohl이 들려주는 옛 방송인의 마지막 방송. 그리고 “Nachtschicht – die letzte Nacht”를 향한 5주간의 준비가 시작된다. 그 사이 Lena의 Fuchs 책이 출판사의 첫 시험대에 오른다.

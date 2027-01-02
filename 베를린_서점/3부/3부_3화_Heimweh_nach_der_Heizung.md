@@ -90,7 +90,7 @@
 
 1. **als hätte ich … gelästert** – *Sie hat mich angesehen, als hätte ich Gott gelästert.* (Konj. II 과거 비유)
 2. **명사화한 최상급** – *Das Schlimmste ist die Mülltrennung.*
-3. **Konjunktiv II – 소극적 가정** – *Ich dachte, Herr Wegener hätte sie behalten.*
+3. **Konjunktiv II – 사실과 달랐던 추측** – *Ich dachte, Herr Wegener hätte sie behalten.*
 4. **전치사구 수식** – *mit meiner Wäsche im Arm.*
 5. **Perfekt von abtreten** – *Sie hat mir ihren Termin abgetreten.*
 6. **würde + Inf.** – *In Berlin würde ein Nachbar eher klingeln.*
@@ -231,7 +231,7 @@
 
 **Lena:** Und ich habe einen Satz für dich: „Onde fica o elétrico vinte e oito?“ Das heißt: „Wo finde ich die Straßenbahn achtundzwanzig?“
 
-**Jonas:** „Onde fica o elétrico vinte e oito?“ Ich sage es in Köln auf einer Straßenbahn. Der Fahrer hält mich für einen Spinner.
+**Jonas:** „Onde fica o elétrico vinte e oito?“ Ich sage es in Köln in einer Straßenbahn. Der Fahrer hält mich für einen Spinner.
 
 **Lena:** Der Fahrer hält dich für einen Mann, der eine Frau liebt, die vielleicht nach Lissabon geht. Und das stimmt.
 
@@ -370,7 +370,7 @@
 1. **Konjunktiv I** – *Sie sagt, Grün sei die Farbe der Hoffnung.*
 2. **Konjunktiv II (현재 가정)** – *In Berlin hätte ich keine Heinz-Schürze.*
 3. **wenn-조건문** – *Wenn ein Berliner Köbes sein will, soll er die richtige tragen.*
-4. **Relativsatz: etwas, das man nie besessen hat** – 4격.
+4. **Relativsatz: etwas, das man gerade verloren hat** – 4격.
 5. **fehlen + Dativ** – *Mir fehlt die Kälte.*
 6. **denken an + Akk.** – *Denk an mich. Nicht wie an ein Radio ohne Frequenz …*
 7. **werden + 명사 (~가 되다)** – *Das wird ein Bild.*

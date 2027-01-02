@@ -258,7 +258,7 @@
 | das Mett | 생돼지고기 다짐 | 쾰른·라인란트의 먹거리 |
 | das Genie | 천재 | |
 | gestehen | 고백하다 | |
-| die Einsamkeit | 외로움 | |
+| einsam | 외로운 | *die Einsamkeit* = 외로움 |
 | der Vormieter | 이전 세입자 | |
 | die Akkorde (Pl.) | 코드 | |
 

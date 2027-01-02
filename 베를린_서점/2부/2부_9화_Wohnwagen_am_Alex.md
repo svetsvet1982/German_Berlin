@@ -406,4 +406,4 @@
 - **Generalprobe:** 무대 공연의 마지막 총연습. 독일 극장 문화에서 온 표현.
 
 **다음 화 예고 (2부 10화)**
-첫 시간대 «Nachtschicht – die letzte Nacht»가 시작된다. 18시부터 24시까지: 쪽지 낭독, Oma Gerda의 「Stunde der Briefe」, Herr Pohl의 날씨, 그리고 자정 카운트다운을 앞두고 Jonas의 어머니가 처음으로 마이크를 잡는다.
+첫 시간대 «Nachtschicht – die letzte Nacht»가 시작된다. 18시부터 24시까지: 쪽지 낭독, Oma Gerda의 「Stunde der Briefe」, Herr Pohl의 날씨, 그리고 자정 카운트다운을 앞두고 Jonas의 어머니가 처음으로 방송에 목소리를 낸다.

@@ -55,7 +55,7 @@
 
 **Lena:** Dann erkläre es. Ich bin ganz Ohr. Ich halte den Atem an. Papa setzt sich wieder auf die Bank und tut, als suche er etwas in seiner Manteltasche. Die ersten Pendler laufen vorbei, die Sonne kommt hinter dem Fernsehturm hervor.
 
-**Jonas:** Bevor ich erkläre, möchte ich dich etwas fragen, vor dieser Uhr, vor deinem Vater und vor der aufgehenden Sonne. Ich habe es mir im Kopf tausendmal vorgesagt, und jetzt fällt es mir schwer. Erlaubst du mir, einen Zettel aus meiner Tasche zu holen?
+**Jonas:** Bevor ich alles erkläre, möchte ich dich etwas fragen, vor dieser Uhr, vor deinem Vater und vor der aufgehenden Sonne. Ich habe es mir im Kopf tausendmal vorgesagt, und jetzt fällt es mir schwer. Erlaubst du mir, einen Zettel aus meiner Tasche zu holen?
 
 **Lena:** Einen Zettel! Das passt zu uns. Ja, hol ihn raus. Aber sei bitte vorsichtig: Mein Herz klopft so laut, dass die Tauben auf dem Platz aufschrecken. Ich sehe, dass du die Hand in die Manteltasche steckst. Dein Gesicht wird ernst. Was steht auf dem Zettel?
 
@@ -104,7 +104,7 @@
 
 **Jonas:** Ich ziehe den Zettel heraus. Er ist gelb, kariert, aus dem Block, den ich seit der ersten Nachtschicht benutze. Ich habe ihn dreimal gefaltet und wieder entfaltet. Ich halte ihn dir hin. Du darfst lesen, aber lies laut. Ich möchte, dass die Uhr es hört.
 
-**Lena:** Ich nehme ihn. Meine Finger sind kalt, die Schrift ist deine, fahrig, schräg, mit blauem Kugelschreiber. Ich lese: „Liebe Lena, ich möchte dich etwas fragen, und und zwar nicht für jetzt, sondern für irgendwann. Aber ich frage es jetzt, damit du weißt, dass die Frage da ist.“
+**Lena:** Ich nehme ihn. Meine Finger sind kalt, die Schrift ist deine, fahrig, schräg, mit blauem Kugelschreiber. Ich lese: „Liebe Lena, ich möchte dich etwas fragen, und zwar nicht für jetzt, sondern für irgendwann. Aber ich frage es jetzt, damit du weißt, dass die Frage da ist.“
 
 **Jonas:** Lies weiter. Ich stehe hier und habe das Gefühl, dass mir gleich der Boden unter den Füßen wegbricht. Aber lies bitte, bis zum Ende, auch wenn es holprig ist. Ich habe es auf Deutsch geschrieben, weil ich nur auf Deutsch ehrlich sein kann.
 
@@ -158,7 +158,7 @@
 
 | 독일어 | 뜻 | 비고 |
 |---|---|---|
-| kariert | 체크무늬의 | |
+| kariert | 모눈이 있는, 체크무늬의 | |
 | fahrig | 허둥대는 | |
 | holprig | 울퉁불퉁한, 서투른 | |
 | zerzaust | 헝클어진 | |
@@ -173,7 +173,7 @@
 
 **주요 표현**
 
-- **Willst du mich irgendwann heiraten?** – 쪽지 속 청혼(언제든).
+- **Willst du mich irgendwann heiraten?** – 쪽지 속 청혼(“언젠가”).
 - **Nicht aus Angst, dich zu verlieren, sondern aus Lust, dich zu behalten.** – “잃을까 두려워서가 아니라 곁에 두고 싶어서.”
 - **Ja, aber erst nach Lissabon.** – “응, 하지만 리스본 다음에.”
 - **Du bist ein Idiot.** – 애정 섞인 반응.
@@ -209,11 +209,11 @@
 
 **Lena:** Der Tejo im Radio! Das ist wunderschön. Aber wie viele Tage? Und was ist mit deinem Vertrag, mit der Viertagewoche in Berlin? Und was ist mit der Wohnung?
 
-**Jonas:** Alles geregelt. Die ersten sechs Wochen sendet die Nachtschicht aus Lissabon. Danach fliege ich nach Berlin zurück, und du kannst entscheiden, ob du bleibst oder auch kommst. Frau Almeida hat zugestimmt, mir in der Alfama das Zimmer neben deinem zu vermieten.
+**Jonas:** Alles geregelt. Die ganzen sechs Wochen sendet die Nachtschicht aus Lissabon. Danach fliege ich nach Berlin zurück, und du kannst entscheiden, ob du bleibst oder auch kommst. Frau Almeida hat zugestimmt, mir in der Alfama das Zimmer neben deinem zu vermieten.
 
 **Lena:** Neben meinem Zimmer! Das ist eine Frechheit und die schönste Idee, die ich je gehört habe. Und die Zimmer? Hast du die zwei Zimmer mit Blick auf den Tejo gemietet, wie Thomas es geplant hat?
 
-**Jonas:** Genau diese. Thomas hat sie mir gestern am Telefon vermittelt: zwei Zimmer, ein Balkon, ein Blick auf den Tejo und drei Treppen zu Claras Küche. Ich teile sie mir mit dir, wenn du willst. Aber ich habe nicht vorausgesetzt, dass du es willst. Es sind zwei Zimmer, zwei Türen, zwei Schlüssel.
+**Jonas:** Genau diese. Thomas hat sie mir gestern beim Fest vermittelt: zwei Zimmer, ein Balkon, ein Blick auf den Tejo und drei Treppen zu Claras Küche. Ich teile sie mir mit dir, wenn du willst. Aber ich habe nicht vorausgesetzt, dass du es willst. Es sind zwei Zimmer, zwei Türen, zwei Schlüssel.
 
 **Lena:** Zwei Schlüssel. Du bist wirklich ein Mann, der nichts voraussetzt. Aber ich sage dir, was ich will. Ich will, dass die Tür zwischen den beiden Zimmern offen bleibt. Ich will keine zwei Schlüssel, ich will eine Tür. Das ist das, was ich gelernt habe.
 
@@ -310,9 +310,9 @@
 
 **Jonas:** Es gibt keine Regel dagegen. Mach sie auf. Ich halte deine Hand. Ich habe Angst, aber ich bin da. Du hast den Satz erfunden, und ich wiederhole ihn jetzt, hier, am Gate, in einem Flughafen, in dem noch niemand weiß, wie wir heißen.
 
-**Lena:** Ich bin da. Ich öffne die Tüte. Darin liegt ein Päckchen Mohnkuchen in Folie, ein Foto von mir als Kind, mit Papa im Garten, und ein Brief. Ich lese: „Meine liebe Lena, es gibt eine Regel, die ich nie erwähnt habe. Sie ist die wichtigste: Wer geht, soll nicht bleiben wollen. Wer bleibt, soll nicht gehen wollen. Beide sollen ganz da sein, wo sie sind.“
+**Lena:** Ich bin auch da. Ich öffne die Tüte. Darin liegt ein Päckchen Mohnkuchen in Folie, ein Foto von mir als Kind, mit Papa im Garten, und ein Brief. Ich lese: „Meine liebe Lena, es gibt eine Regel, die ich nie erwähnt habe. Sie ist die wichtigste: Wer geht, soll nicht bleiben wollen. Wer bleibt, soll nicht gehen wollen. Beide sollen ganz da sein, wo sie sind.“
 
-**Jonas:** Deine Mutter ist ein Genie. Das ist die Regel dreizehn. Ich sage es ohne Ironie. Sie hat in drei Sätzen mehr Weisheit untergebracht als ein ganzes Lehrbuch. Lies weiter, wenn du kannst.
+**Jonas:** Deine Mutter ist ein Genie. Das ist Regel dreizehn. Ich sage es ohne Ironie. Sie hat in drei Sätzen mehr Weisheit untergebracht als ein ganzes Lehrbuch. Lies weiter, wenn du kannst.
 
 **Lena:** Ich lese: „Dein Vater hat mir 1986 eine Dahlie geschenkt und gesagt: Ich bin nicht gut mit Worten, aber ich kann Blumen. Ich habe ihm geglaubt. Du hast einen Mann, der gut mit Worten ist. Pass auf, dass er dir auch Blumen schenkt. Und dass du ihm Worte schenkst. Das ist die Mischung.“
 
@@ -324,7 +324,7 @@
 
 **Lena:** Die Lautsprecher knacken. Die Stimme ruft in drei Sprachen: „Passagiere für Flug TP 571 nach Lissabon, bitte zum Boarding an Gate B 24.“ Wir stehen auf. Wir nehmen die Gießkanne, den Rucksack, die Tüte, die Dahlie. Wir sehen aus wie ein fahrender Gärtnerhaushalt.
 
-**Jonas:** Wir stellen uns in die Schlange. Vor uns steht eine Frau mit Kinderwagen, hinter uns ein Mann mit Gitarre. Ich flüstere dir ins Ohr: „Weißt du, was in diesem Moment passiert? Hundertachtzig Menschen gehen in dieselbe Richtung. Und keiner weiß, dass wir die Einzigen sind, die zusammenkommen.“
+**Jonas:** Wir stellen uns in die Schlange. Vor uns steht eine Frau mit Kinderwagen, hinter uns ein Mann mit Gitarre. Ich flüstere dir ins Ohr: „Weißt du, was in diesem Moment passiert? Hundertachtzig Menschen gehen in dieselbe Richtung. Und keiner weiß, dass wir die Einzigen sind, die zusammen kommen.“
 
 **Lena:** Das stimmt nicht. Hinter uns steht ein Mann mit einer Gitarre, und ich sehe, dass er einen Ring am Finger hat und ein Foto in der Hand. Er geht auch zu jemandem. Jeder in dieser Schlange geht zu jemandem oder von jemandem weg. Das ist das Wesen eines Flughafens.
 
@@ -332,7 +332,7 @@
 
 **Lena:** Wir sind jetzt am Schalter. Die Frau scannt meine Bordkarte, dann deine. Sie sagt: „Reihe zwölf, Fenster und Gang, nebeneinander.“ Sie lächelt und sagt etwas auf Portugiesisch: „Boa viagem.“ Ich antworte: „Obrigada.“ Mein erstes „Obrigada“ im Ernstfall.
 
-**Jonas:** Wir betreten die Gangway. Du gehst vor mir, mit der Dahlie im Arm. Ich bleibe einen Moment stehen und schaue zurück zum Terminal. Irgendwo dort steht jetzt Hajü, klein, mit der Mütze in der Hand. Ich winke trotzdem. Dann gehe ich dir nach.
+**Jonas:** Wir betreten die Gangway. Du gehst vor mir, mit der Dahlie im Arm. Ich bleibe einen Moment stehen und schaue zurück zum Terminal. Irgendwo dort steht jetzt Hajü, klein, mit der Mütze in der Hand. Ich kann ihn nicht sehen, aber ich winke trotzdem. Dann gehe ich dir nach.
 
 **Lena:** Im Flugzeug setze ich mich ans Fenster. Du sitzt neben mir. Die Triebwerke starten, ein tiefes Brummen. Ich nehme deine Hand und sage: „Schau, die Spree.“ Wir sehen sie unten glänzen, ein silbernes Band in der Morgensonne, wie ein Zettel, auf dem eine einzige Bitte steht.
 
@@ -439,4 +439,4 @@
 Konjunktiv I(간접화법) → Konjunktiv II 과거(*hätte … sollen*) → *als ob / als hätte / als wäre* → *indem / ohne dass / damit* → Zustandspassiv·Passiv + Modalverb → Relativsatz(전치사·2격) → *weder … noch / nicht … sondern*.
 
 **다음 4부 예고 (4부 1화)**
-5월 3일 정오, 리스본. 알파마의 두 개의 방, 하나의 문. Jonas는 «Nachtschicht Lissabon»을 준비하고, Lena는 «Sol & Mar»에서 첫 출근을 한다. 그러나 두 사람이 아직 알지 못하는 것이 있다. 베를린에서 도착한 Dahlie 구근에는 한 장의 쪽지가 숨겨져 있다. 4부, «Komm wieder» 편이 시작된다.
+5월 3일 정오, 리스본. 알파마의 두 개의 방, 하나의 문. Jonas는 «Nachtschicht Lissabon»을 준비하고, Lena는 «Sol & Mar»에서 첫 출근을 한다. 그러나 두 사람이 아직 알지 못하는 것이 있다. 베를린에서 도착한 Dahlie 화분의 흙 속에는 한 장의 쪽지가 숨겨져 있다. 4부, «Komm wieder» 편이 시작된다.

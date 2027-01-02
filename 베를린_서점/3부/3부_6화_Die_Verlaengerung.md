@@ -118,7 +118,7 @@
 
 **Lena:** Bis Oktober. Und danach vielleicht für immer. Und du hast kein Wort gesagt. Weder am Valentinstag noch am Wochenende noch gestern Abend, als wir eine Stunde über das Buch gesprochen haben.
 
-**Jonas:** Ich wollte es dir sagen. Ich habe es dir sagen wollen, aber ich habe immer wieder den falschen Moment gefunden. Erst war der Karneval, dann die Druckfahnen, dann dein Cover. Und dann war schon der Tag vor deiner Premiere.
+**Jonas:** Ich wollte es dir sagen. Ich habe es dir sagen wollen, aber ich habe immer wieder den falschen Moment gefunden. Erst waren da die Druckfahnen, dann dein Cover. Und dann war schon der Tag vor deiner Premiere.
 
 **Lena:** Regel eins, Jonas. Wir sagen uns die Wahrheit, auch wenn sie unbequem ist. Regel acht: Eine große Neuigkeit sagen wir sofort, und wir freuen uns zuerst und sorgen uns danach. Du hast beide Regeln gebrochen.
 
@@ -132,7 +132,7 @@
 
 **Jonas:** Nein. Ich habe nicht gedacht, dass du schwach bist. Ich habe gedacht, dass ich schwach bin. Ich wollte noch ein paar Wochen lang nur glücklich sein, bevor die Probleme anfangen.
 
-**Lena:** Ein paar Wochen! Es waren fast vier Wochen, und in diesen Wochen habe ich dir alles erzählt. Das Fuchsbuch, das Cover, den Kuchen von Mama. Und du hast dabei gelächelt und geschwiegen. Wer sagt dir, dass es nicht schon einen zweiten Plan gab?
+**Lena:** Ein paar Wochen! Es waren fast vier Wochen, und in diesen Wochen habe ich dir alles erzählt. Das Fuchsbuch, das Cover, den Kuchen von Mama. Und du hast dabei gelächelt und geschwiegen. Wer sagt mir, dass es nicht schon einen zweiten Plan gibt?
 
 **Jonas:** Es gibt keinen zweiten Plan. Es gibt nur mich, einen Idioten, der Angst hatte. Ich schwöre es dir.
 
@@ -276,7 +276,7 @@
 
 **문법 포인트**
 
-1. **ohne … zu / ohne dass** – *ohne dir zuzuhören. / ohne Auslassungen.*
+1. **ohne … zu / ohne + Akkusativ** – *ohne dir zuzuhören. / ohne Auslassungen.*
 2. **Konjunktiv II – Wunsch/Höflichkeit** – *Ich hätte Ihnen das gern schöner gesagt.*
 3. **Konjunktiv I (indirekte Rede)** – *Er hat gesagt, bis Ende April sei Zeit. Ich habe gesagt, ich müsse nachdenken.*
 4. **als hätte** – *Das klingt, als hätte er selbst gelitten.*
@@ -316,7 +316,7 @@
 
 **Lena:** Es sind genau fünfhundertdreißig Kilometer, Herr Brandt. Ich habe es nachgeschaut. Aber ich weiß, was du meinst.
 
-**Jonas:** Fünfhundertdreißig! Dann hat mich meine Seele betrogen. Hör zu, ich muss dir noch etwas sagen. Heute Mittag habe ich Falk angerufen. Er ist zum zweiten Mal in dieser Woche in meinem Büro erschienen, und zwar ohne Fliege.
+**Jonas:** Fünfhundertdreißig! Dann hat mich meine Seele betrogen. Hör zu, ich muss dir noch etwas sagen. Heute Mittag war Falk bei mir. Er ist zum zweiten Mal in dieser Woche in meinem Büro erschienen, und zwar ohne Fliege.
 
 **Lena:** Ohne Fliege! Das ist ein Zeichen für Ernst. Was wollte er?
 
@@ -371,7 +371,7 @@
 
 1. **Konjunktiv I (Wiedergabe)** – *Sie sagt, sie habe mich seufzen gehört.* 간접화법 3인칭 *habe*.
 2. **hören + Infinitiv** – *Sie hat mich seufzen gehört.* 지각동사 + 부정형.
-3. **wenn … trotzdem** – *wenn er sich schlecht fühlte, und trotzdem ein Lächeln aufgesetzt.*
+3. **wenn(과거의 반복, “~할 때마다”) … trotzdem** – *wenn er sich schlecht fühlte, und trotzdem ein Lächeln aufgesetzt.*
 4. **hätte … im Arm gehabt** – *Ich hätte dich viel lieber im Arm gehabt.* Konjunktiv II 과거.
 5. **könnte (Möglichkeit)** – *Ich könnte von Berlin aus arbeiten.*
 6. **bevor + Indikativ** – *bevor ich es überhaupt glaube.*

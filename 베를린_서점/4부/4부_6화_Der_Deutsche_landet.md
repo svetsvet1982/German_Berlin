@@ -15,7 +15,7 @@
 
 **Lena:** Ich weiß, ich bin verrückt. Aber ich konnte nicht anders. Ich musste einfach hier stehen und warten, damit ich nicht zu Hause auf und ab gehe und die Dona Amélia wahnsinnig mache. Sie hat mir übrigens gestern einen Zettel an die Tür gehängt: „Ruhig atmen, Lena. Das Flugzeug kommt auch ohne dich.“
 
-**Jonas:** Das klingt nach ihr. Weißt du, was ich mir den ganzen Morgen überlege? Wie er aussehen wird, wenn er aus der Tür kommt. Hajü, der noch nie geflogen ist, der nie fliegen wollte, und der jetzt dreieinhalb Stunden lang in einer Metallröhre gesessen hat. Ich stelle ihn mir mit grünem Gesicht vor.
+**Jonas:** Das klingt nach ihr. Weißt du, was ich mir den ganzen Morgen überlege? Wie er aussehen wird, wenn er aus der Tür kommt. Hajü, der noch nie geflogen ist, der nie fliegen wollte, und der dann dreieinhalb Stunden lang in einer Metallröhre gesessen hat. Ich stelle ihn mir mit grünem Gesicht vor.
 
 **Lena:** Mama hat mir heute früh geschrieben, er habe die ganze Nacht nicht geschlafen. Er habe seinen besten Anzug angezogen, den braunen, den er nur zu besonderen Anlässen trägt, und dazu eine Krawatte. Sie sagt, er sehe aus wie ein Mann, der zu einer Gerichtsverhandlung geht, nicht in den Urlaub.
 
@@ -31,17 +31,17 @@
 
 **Lena:** Haha. Du hast recht. Schau, da vorn: Tiago. Er kommt durch die Schiebetür, mit seinem besten Hemd und einer Aktentasche. Er hat sich rasiert, die Haare gekämmt. Er sieht aus, als hätte er sich auf eine Prüfung vorbereitet. Wir winken ihm, und er kommt mit großen Schritten zu uns.
 
-**Jonas:** Er umarmt dich, dann mich. Er riecht nach Rasierwasser und Erde. Er sagt etwas auf Portugiesisch, und ich verstehe es dank der Wochen mit Clara schon fast: „Ich habe die ganze Nacht nicht geschlafen.“ Wir lachen. Es ist eine Nacht, in der drei Menschen in drei Städten nicht geschlafen haben.
+**Jonas:** Er umarmt dich, dann mich. Er riecht nach Rasierwasser und Erde. Er sagt etwas auf Portugiesisch, und ich verstehe es dank der Wochen mit Clara schon fast: „Ich habe die ganze Nacht nicht geschlafen.“ Wir lachen. Es ist eine Nacht, in der drei Menschen in zwei Städten nicht geschlafen haben.
 
 **Lena:** Er stellt die Aktentasche auf die Bank und öffnet sie. Darin liegt, in Seidenpapier gewickelt, eine einzelne schwarze Dahlie, frisch geschnitten, mit einem langen Stiel. Er sagt: „Rainha Negra. Para o Alemão.“ Ich habe Tränen in den Augen. Er hat sie heute früh geschnitten, aus der Pflanze, die sein Vater gepflegt hat.
 
-**Jonas:** Das ist die schönste Begrüßung, die ich mir vorstellen kann. Er hat nicht gesagt, wie er das Hajü überreichen will. Aber ich sehe an seinem Gesicht, dass er es sich zwanzigmal vorgestellt hat. Er flüstert dir zu: „Und wenn er mich nicht erkennt?“ Ich antworte für dich: „Er erkennt dich.“
+**Jonas:** Das ist die schönste Begrüßung, die ich mir vorstellen kann. Er hat nicht gesagt, wie er sie Hajü überreichen will. Aber ich sehe an seinem Gesicht, dass er es sich zwanzigmal vorgestellt hat. Er flüstert dir zu: „Und wenn er mich nicht erkennt?“ Ich antworte für dich: „Er erkennt dich.“
 
 **Lena:** Ich lege Tiago die Hand auf den Arm. Ich sage: „Er wird dich erkennen, weil du die Augen deines Vaters hast. Er hat sie über vierzig Jahre lang in seinem Kopf getragen.“ Tiago nickt, aber ich sehe, dass er trotzdem zittert. Er hält den Griff seiner Aktentasche fest, als wäre er sein einziger Halt.
 
 **Jonas:** Die Anzeigetafel springt um: „Aterrou. Gelandet.“ Ein Raunen geht durch die Halle. Ein paar Menschen drängen näher an die Barriere. Eine Frau hält ein Baby hoch, ein Mann sein Schild. Es ist halb zehn. Du packst meine Hand so fest, dass mir die Finger wehtun, aber ich sage nichts.
 
-**Lena:** Ich zähle die Sekunden. Es dauert immer lange, bis die Passagiere herauskommen: Passkontrolle, Gepäckband, Zoll. Ich stelle mir vor, wie Papa mit seinem kleinen Koffer an einer Kontrolle steht und nicht weiß, wohin er schauen soll. Er ist so ruhig, dass es manchmal wie Hilflosigkeit aussieht.
+**Lena:** Ich zähle die Sekunden. Es dauert immer lange, bis die Passagiere herauskommen: lange Gänge, Gepäckband, Zoll. Ich stelle mir vor, wie Papa mit seinem kleinen Koffer in einem dieser Gänge steht und nicht weiß, wohin er schauen soll. Er ist so ruhig, dass es manchmal wie Hilflosigkeit aussieht.
 
 **Jonas:** Renate wird ihm helfen. Sie ist die Praktische, die mit Plan und Proviant. Ich bin sicher, sie hat ihm im Flugzeug die Hand gehalten, ohne dass er es zugegeben hätte. Ich kenne sie ja inzwischen: Sie lässt ihn glauben, er sei der Mutige, und führt ihn doch am Ellenbogen.
 
@@ -134,7 +134,7 @@
 
 **Lena:** Mama steht neben mir und flüstert: „Siehst du, Lena? Manchmal braucht man keine Übersetzer.“ Sie hat recht. Zwischen den beiden Männern gibt es eine Sprache, die aus Pflanzen besteht, aus Geduld und Händen. Ich habe das bei Papa nie verstanden, bis heute.
 
-**Jonas:** Ich verstehe es seit dem Tag, an dem er mich in sein Gewächshaus führte und wortlos eine Tomate pflückte, um sie mir zu geben. Damals dachte ich: Er hat mir gerade etwas Wichtiges gesagt. Ich wusste nur nicht was. Heute weiß ich es: Willkommen.
+**Jonas:** Ich kenne diese Sprache seit dem Tag, an dem er mich in sein Gewächshaus führte und wortlos eine Tomate pflückte, um sie mir zu geben. Damals dachte ich: Er hat mir gerade etwas Wichtiges gesagt. Ich wusste nur nicht was. Heute weiß ich es: Willkommen.
 
 **Lena:** Hajü dreht sich zu mir um. Er hält die Dahlie wie ein Baby im Arm. Er sagt: „Lena, ich muss etwas sagen.“ Er räuspert sich. „Ich habe dir einen Brief geschrieben, den du gelesen hast. Aber ich habe vergessen, ein Wort hineinzuschreiben. Das Wort ‚Danke‘. Danke, dass du gegangen bist.“
 
@@ -164,7 +164,7 @@
 | behutsam | 조심스럽게 | |
 | brüchig | 갈라진 | |
 | zusammenbrechen | 무너지다 | |
-| absacken | 처지다 | |
+| sacken | 축 처지다 | |
 | schmunzeln | 미소 짓다 | |
 | das Reliquiar | 성유물함 | 비유 |
 | die Prozession | 행렬 | |
@@ -233,13 +233,13 @@
 
 **Lena:** Das hätte ich fast vergessen! Oma Gerda hat in der Silvesternacht erzählt, sie habe Papa damals gesehen. Papa nickt. „Sie war die Frau mit dem blauen Mantel, die am Grenzübergang geweint hat. Ich habe ihr mein Taschentuch gegeben. Sie hat es mir nie zurückgegeben. Ich weiß es noch, es war ein blau-weiß kariertes.“
 
-**Jonas:** Es wird still. Ich sehe dich an, und wir denken beide dasselbe: die Welt ist kleiner, als man glaubt. Zwei Menschen, die sich vor siebenunddreißig Jahren in der Menge begegnet sind, treffen sich über ihre Kinder wieder, in einer anderen Stadt, unter einer anderen Sonne. Ich schreibe es in Gedanken auf einen Zettel.
+**Jonas:** Es wird still. Ich sehe dich an, und wir denken beide dasselbe: Die Welt ist kleiner, als man glaubt. Zwei Menschen, die sich vor siebenunddreißig Jahren in der Menge begegnet sind, treffen sich über ihre Kinder wieder, in einer anderen Stadt, unter einer anderen Sonne. Ich schreibe es in Gedanken auf einen Zettel.
 
 **Lena:** Papa sagt: „Sagt eurer Oma Gerda, sie kann das Taschentuch behalten. Ich habe es gerne hergegeben.“ Ich lache laut auf, und er lacht auch, und wir stehen vor dem Friedhof der Freuden und lachen, wie man es an einem Ort tut, der seinen Namen verdient.
 
 **Jonas:** Renate sagt: „Kinder, es ist fünf. Wir müssen uns umziehen. Heute Abend ist das Essen bei Tiago.“ Hajü fragt: „Muss ich den Anzug anbehalten?“ Renate sagt: „Nein, du kannst das karierte Hemd anziehen.“ Er strahlt wie ein Schuljunge, der keine Hausaufgaben machen muss.
 
-**Lena:** Wir fahren zurück in die Alfama, Papa vorne, die Dahlie nun in Mamas Armen. Als wir die Gasse hinauffahren, in der unser Haus steht, sehe ich Dona Amélia am Fenster stehen. Sie hat ein weißes Tuch in der Hand und winkt. Papa sieht sie, richtet sich auf und winkt zurück, linkisch und feierlich.
+**Lena:** Wir fahren zurück in die Alfama, Papa vorne, mein Dahlientopf nun in Mamas Armen. Als wir die Gasse hinauffahren, in der unser Haus steht, sehe ich Dona Amélia am Fenster stehen. Sie hat ein weißes Tuch in der Hand und winkt. Papa sieht sie, richtet sich auf und winkt zurück, linkisch und feierlich.
 
 **Jonas:** Sie ruft: „Bem-vindo, Alemão!“ Und die Nachbarn rufen es nach, aus allen Fenstern, in einem Chor: „Bem-vindo, Alemão!“ Hajü sitzt im Auto und weiß nicht, wohin mit seinen Händen. Er sagt, kaum hörbar: „Die kennen mich doch gar nicht.“ Und du sagst: „Doch, Papa. Seit vierzig Jahren.“
 
@@ -282,7 +282,7 @@
 4. **Relativsatz mit wo** – *der Ort, an dem ich begriffen habe …* (an dem = wo)
 5. **Perfekt vs. Präteritum** – *Sie hat geweint. / Er verkaufte Nelken.*
 6. **ohne mich zu unterbrechen** – ohne + zu.
-7. **Superlativ ohne Artikel** – *am liebsten stand.*
+7. **Superlativ mit „am …-sten“** – *am liebsten stand.*
 
 ---
 
@@ -318,7 +318,7 @@
 
 **Jonas:** Renate sagt, und Clara übersetzt leise für Tiago und Fátima: „Ich habe gewusst, dass du mir eines Tages davon erzählst. Ich wollte, dass du es von selbst tust. Aber dann habe ich gemerkt, dass du es nie tun wirst. Du bist der Mann, der Blumen schenkt statt Worte. Also habe ich Worte geschenkt.“
 
-**Lena:** Papa steht auf. Er geht um den Tisch, langsam, und bleibt vor Mama stehen. Er sagt: „Renate.“ Mehr nicht. Er nimmt ihr Gesicht in beide Hände und küsst sie, mitten im Wohnzimmer von Tiago, vor zwölf Menschen, auf die Stirn und dann auf den Mund. Dona Amélia klatscht, und alle fallen ein.
+**Lena:** Papa steht auf. Er geht um den Tisch, langsam, und bleibt vor Mama stehen. Er sagt: „Renate.“ Mehr nicht. Er nimmt ihr Gesicht in beide Hände und küsst sie, mitten im Wohnzimmer von Tiago, vor der ganzen Runde, auf die Stirn und dann auf den Mund. Dona Amélia klatscht, und alle fallen ein.
 
 **Jonas:** Fátima ruft etwas, und alle lachen. Clara übersetzt: „Sie sagt: Endlich ein Mann, der seiner Frau einen Kuss gibt, ohne dass ein Fest daraus werden muss.“ Hajü wird rot, lacht und küsst Renate ein zweites Mal. Der Raum füllt sich mit Gelächter, Gläserklirren und dem Duft von Rosmarin.
 
@@ -370,7 +370,7 @@
 **문법 포인트**
 
 1. **Konjunktiv II der Vergangenheit** – *Ohne euch wäre ich nie gekommen. / Ich hätte nie gedacht, dass …*
-2. **statt + Akkusativ** – *Blumen statt Worte.*
+2. **statt (als Konjunktion) + Akkusativ** – *Blumen statt Worte.*
 3. **direkte Rede in der Wiedergabe** – *Sie sagt: Endlich ein Mann …*
 4. **als könne er sie fühlen** – 문어체 비교.
 5. **bevor man darum bittet** – 시간 접속사.

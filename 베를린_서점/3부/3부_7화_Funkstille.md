@@ -1,7 +1,7 @@
 # 3부 7화 · Funkstille (무선 침묵)
 
 **배경:** 3월 13일(토)~19일(금), 베를린 — Lena의 아틀리에, 전화, 쾰른 Funkhaus의 자료실, 베를린 «Späti Ali» 앞 벤치
-**인물:** **Lena Vogt** · **Jonas Brandt** (Herr Falk, Herr Pohl, Clara, Thomas, Frau Kowalski, Herr Ali는 대사 없이 등장하며, 그들의 말은 두 사람이 전달한다)
+**인물:** **Lena Vogt** · **Jonas Brandt** (Herr Falk, Herr Pohl, Clara, Thomas, Frau Kowalski, Herr Ali, Frau Yilmaz, Dirk는 대사 없이 등장하며, 그들의 말은 두 사람이 전달한다)
 **난이도:** A2 ~ B2 (일부 C1)
 **이전 줄거리:** Jonas가 쾰른 체류 연장(10월까지)을 숨긴 것이 드러나 규칙 1과 8이 깨졌다. 두 사람은 매일 밤 “Gute Nacht” 한 줄만 주고받기로 했다. Falk는 “베를린에서 쾰른 일을 하는 방안”을 검토 중이다.
 
@@ -75,7 +75,7 @@
 | hoffnungslos | 가망 없는 | |
 | die Verzweiflung | 절망 | |
 | verbocken | 망치다 | 구어 |
-| der Bau, -ten | (여우의) 굴 | |
+| der Bau, -e | (여우의) 굴 | |
 | festsitzen | 꼼짝 못 하다 | 분리동사 |
 
 **주요 표현**
@@ -215,7 +215,7 @@
 
 **Jonas:** Das ist sehr großzügig. Ich muss darüber nachdenken. Aber ehrlich gesagt: Ich glaube nicht, dass ich nach Lissabon gehen kann. Nicht jetzt. Ich habe den Vertrag in Köln, die Sendung, meine Familie in Berlin.
 
-**Lena:** Das habe ich vermutet. Und das ist in Ordnung. Wir müssen nicht dieselbe Stadt wählen, um zusammenzubleiben. Wir müssen nur ehrlich sein, was jeder von uns kann.
+**Lena:** Das habe ich vermutet. Und das ist in Ordnung. Wir müssen nicht dieselbe Stadt wählen, um zusammenzubleiben. Wir müssen nur ehrlich sagen, was jeder von uns kann.
 
 **Jonas:** Genau das möchte ich. Ich möchte nicht, dass du aus Rücksicht auf mich auf Lissabon verzichtest. Das wäre ein Opfer, und ein Opfer ist ein schlechter Anfang für eine Zukunft.
 
@@ -332,7 +332,7 @@
 
 **Lena:** Das ist die richtige Formel. Und jetzt etwas Wichtiges: Ich habe seit vier Tagen nichts Richtiges gegessen außer Haferbrei. Hast du Hunger?
 
-**Jonas:** Ich habe Hunger wie ein Bär. Wollen wir zur Frau Yilmaz? Sie hat bestimmt noch eine Zimtschnecke übrig.
+**Jonas:** Ich habe Hunger wie ein Bär. Wollen wir zu Frau Yilmaz? Sie hat bestimmt noch eine Zimtschnecke übrig.
 
 **Lena:** Frau Yilmaz hat sieben für uns zurückgelegt. Sie hat gesagt: „Die sind für die beiden, die sich wieder vertragen.“ Ich habe ihr gesagt, das sei noch nicht sicher. Sie hat geantwortet: „Wenn es nicht sicher ist, essen Sie trotzdem. Zucker hilft beim Sicherwerden.“ Ich glaube, sie hat recht. Komm, ich stehe auf. Wir holen die Schnecken.
 
@@ -385,7 +385,7 @@
 
 1. Ich hätte es früher sagen sollen. (더 일찍 말했어야 했어)
 2. Wer schreibt, atmet auch. (쓰는 사람은 숨을 쉰다)
-3. Das ist keine Entschuldigung, das ist ein Beweis. (사과가 아니라 증거야)
+3. Es ist keine Entschuldigung, es ist ein Beweis. (사과가 아니라 증거야)
 4. Man darf vieles weglassen, aber nichts erfinden. (생략은 되지만 날조는 안 된다)
 5. Verschweigen ist die kleine Schwester der Lüge. (숨김은 거짓말의 여동생)
 6. Reden Sie miteinander, bevor das Wetter umschlägt. (날씨가 바뀌기 전에 대화하세요)

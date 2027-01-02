@@ -123,7 +123,7 @@
 
 **Lena:** Alles in Berlin ist knapp, außer der Zeit, die man verschwendet.
 
-**Jonas:** Das war zu poetisch für diese Uhrzeit. Warte, probier mal die Weste.
+**Jonas:** Das war zu poetisch für diese Uhrzeit. Warte, ich probiere mal die Weste.
 
 **Lena:** Du siehst mit Weste aus wie ein Dandy. Ein Dandy aus Pankow.
 
@@ -184,7 +184,7 @@
 
 **문법 포인트**
 
-1. **Passiv mit können** – *„Die Ärmel kann man kürzen.“* *man kann + 동사원형* = 수동 가능.
+1. **수동 대체 표현: man + können** – *„Die Ärmel kann man kürzen.“* *man kann + 동사원형*은 수동(*können gekürzt werden*)을 대신한다.
 2. **zu + 형용사** – *zu eng, zu lang.*
 3. **Dativ bei Kleidung** – *Der Anzug steht dir.*
 4. **aussehen wie** – *wie ein Kind im Anzug seines Vaters* (Genitiv: *seines Vaters*).
@@ -283,7 +283,7 @@
 4. **Reflexiv: sich verhören** – *Du hast dich verhört.*
 5. **sonst + 직설법** – *Hör auf, sonst ziehe ich …* 
 6. **Dativ + sagen** – *Ich sage dem Schneider: …*
-7. **Konjunktiv-Ersatz** – *Er sagt, er packt alles ein.* (간접화법 구어)
+7. **Indirekte Rede im Indikativ** – *Er sagt, er packt alles ein.* (구어 간접화법에서는 직설법을 흔히 쓴다)
 
 ---
 

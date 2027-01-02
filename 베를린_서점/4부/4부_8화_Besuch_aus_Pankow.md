@@ -128,7 +128,7 @@
 
 **Jonas:** Katrin sieht uns zuerst. Sie lässt den Rucksack fallen und stürzt auf mich zu, umarmt mich so fest, dass mir die Luft wegbleibt. Sie riecht nach Flugzeug und Shampoo. Sie sagt: „Du siehst gut aus. Du siehst glücklich aus. So habe ich dich noch nie gesehen.“ Ich sage nichts.
 
-**Lena:** Oma Gerda dreht den Kopf, sieht mich an und lächelt. Ihr Gesicht ist klein und faltig, aber die Augen sind klar, hell, wach. Sie sagt, mit zittriger, aber fester Stimme: „Du bist die Lena.“ Ich knie mich vor den Rollstuhl, nehme ihre Hand und sage: „Ja, Gerda. Endlich sehen wir uns richtig.“
+**Lena:** Oma Gerda dreht den Kopf, sieht mich an und lächelt. Ihr Gesicht ist klein und faltig, aber die Augen sind klar, hell, wach. Sie sagt, mit zittriger, aber fester Stimme: „Du bist die Lena.“ Ich knie mich vor den Rollstuhl, nehme ihre Hand und sage: „Ja, Frau Brandt. Endlich sehen wir uns richtig.“
 
 **Jonas:** Sie schmunzelt und antwortet: „Ich habe dir gesagt, du sollst mich Gerda nennen, Kind.“ Dann hebt sie den Blick, sieht mich an, und ihre Augen füllen sich mit Tränen. Sie streckt die Arme aus, ich beuge mich zu ihr hinunter, und sie hält mich so fest, wie sie es seit meiner Kindheit nicht mehr getan hat.
 
@@ -197,7 +197,7 @@
 
 **Lena:** Mittag, dreizehn Uhr. Wir sitzen alle in unserer kleinen Wohnung in der Alfama. Es ist zu eng für sechs Leute, aber niemand beklagt sich. Gerda sitzt in einem Sessel am Fenster, Dieter auf dem Sofa, Katrin auf dem Boden. Dona Amélia steht in der Tür, mit einem Tablett voller Kaffee, und weiß nicht, ob sie eintreten darf.
 
-**Jonas:** Ich stelle sie vor. Ich sage: „Das ist unsere Nachbarin, Dona Amélia. Sie kocht jeden Tag für uns. Sie hat uns im Haus aufgenommen, als hätten wir immer hier gewohnt.“ Dona Amélia lächelt und macht einen kleinen Knicks. Gerda sieht sie an, lange, mit zusammengekniffenen Augen.
+**Jonas:** Ich stelle sie vor. Ich sage: „Das ist unsere Nachbarin, Dona Amélia. Sie kocht jeden Tag für uns. Sie hat uns ins Haus aufgenommen, als hätten wir immer hier gewohnt.“ Dona Amélia lächelt und macht einen kleinen Knicks. Gerda sieht sie an, lange, mit zusammengekniffenen Augen.
 
 **Lena:** Dann streckt Gerda die Hand aus und sagt: „Bom dia, Dona Amélia.“ Wir erstarren. Sie spricht Portugiesisch! Nicht fließend, aber mit einem alten, steifen Akzent, den man nicht vergisst. Dona Amélia lässt das Tablett fast fallen und stellt es auf den Tisch. Sie nimmt Gerdas Hand in beide Hände.
 
@@ -318,7 +318,7 @@
 
 **Jonas:** Wir fahren die ganze Strecke bis zur Endstation, die Hügel hinauf und hinab. Die Bahn quietscht, die Glocke klingelt, die Häuser ziehen vorbei. An jeder Haltestelle steigen Menschen zu, sehen Gerda, hören ihr Lied und schweigen. Als wir an die Kurve kommen, an der man den Fluss sieht, endet das Lied.
 
-**Lena:** Ich lehne mich an die Messingstange und sehe zu, wie Katrin Gerdas Hand hält. Die junge Frau und die alte, nebeneinander im schaukelnden Wagen. Ich zeichne sie in Gedanken: zwei Silhouetten vor dem Fenster, Licht im Haar. Es wird das Bild für die letzte Seite der portugiesischen Ausgabe, wenn ich noch eine hätte.
+**Lena:** Ich lehne mich an die Messingstange und sehe zu, wie Katrin Gerdas Hand hält. Die junge Frau und die alte, nebeneinander im schaukelnden Wagen. Ich zeichne sie in Gedanken: zwei Silhouetten vor dem Fenster, Licht im Haar. Es wäre das Bild für die letzte Seite der portugiesischen Ausgabe, wenn ich noch eine hätte.
 
 **Jonas:** Du hast doch noch eine. Frau Almeida hat gesagt, es gebe ein Nachwort, einen Platz für eine Zeichnung, die alle Fahrgäste zeigt. Ich schlage vor, du zeichnest Gerda: eine alte Frau in der Tram, die singt. Dann bekommt das Buch sein Herz zurück, mitten in Lissabon.
 
@@ -405,4 +405,4 @@
 - **Linha 28의 접근성:** 옛 전차는 계단이 높아 휠체어가 어렵다. 극 중처럼 사람들의 도움으로 오르는 장면은 허구.
 
 **다음 화 예고 (4부 9화)**
-Brandt 가족과 보낸 며칠. Dieter는 카세트 123개 중 Nr. 47번을 들려주고, Katrin은 Lena에게 Jonas의 어린 시절 이야기를 털어놓는다. 마지막 밤 Gerda는 Dona Amélia와 함께 파두 공연에 간다. 그리고 Lena는 Frau Almeida에게 계약에 대한 답을 해야 한다.
+Brandt 가족과 보낸 며칠. Dieter는 카세트 123개 중 Nr. 47번을 들려주고, Katrin은 Lena에게 Jonas의 어린 시절 이야기를 털어놓는다. Gerda는 Dona Amélia와 함께 파두 공연에 간다. 그리고 Lena는 Frau Almeida에게 계약에 대한 답을 해야 한다.

@@ -3,7 +3,7 @@
 **배경:** 그날 밤, 라디오 방송국 «Radio Spree» 스튜디오와 Lena의 집 (전화 통화)
 **인물:** **Lena Vogt** · **Jonas Brandt**
 **난이도:** A2 ~ B2 (간접화법 등 일부 C1)
-**이전 줄거리:** 엽서 속 «Liebe Hanna»를 쥐터린체에서 읽어 낸 두 사람은 Jonas가 컵받침에 번호를 적어 주고 헤어졌다. 그날 밤 Lena는 Jonas에게 전화를 건다.
+**이전 줄거리:** 엽서 속 «Liebe Hanna»를 쥐터린체에서 읽어 낸 두 사람은 Jonas가 컵받침에 번호를 적어 준 뒤 헤어졌다. 그날 밤 Lena는 Jonas에게 전화를 건다.
 
 ---
 
@@ -81,7 +81,7 @@
 - **Spreche ich mit …?** – “~씨와 통화 중인가요?” 전화 첫 문장. 대답: *Ja, am Apparat.* / *Am Apparat.*
 - **Hier ist Lena.** – “저 Lena예요.” 전화에서 “Ich bin Lena”가 아니라 **Hier ist …**를 쓴다.
 - **Ich störe dich nicht?** – “방해가 안 되죠?”
-- **Ich lege auf.** – “끊을게요.” *auflegen* (전화 끊기), 반대는 *anrufen*.
+- **Ich lege auf.** – “끊을게요.” *auflegen* (전화 끊기), 반대는 *abheben* (전화 받기).
 - **Das gehört zum Stil.** – “그게 (방송) 스타일이에요.” *gehören zu* = ~의 일부다.
 - **Ich bin stolz auf dich.** – “자랑스러워.” *stolz auf + Akk.*
 - **Das darfst du dir wünschen.** – “그건 네가 고를 수 있어.” *sich (Dat.) etwas wünschen*.
@@ -243,9 +243,9 @@
 
 **Jonas:** Dann begegnen wir uns vielleicht eines Tages dort, ohne es zu wissen.
 
-**Lena:** Beim Laufen würde ich dich bestimmt nicht erkennen. Ich kenne dich nur im Sitzen.
+**Lena:** Beim Laufen würde ich dich bestimmt nicht erkennen. Ich habe dich noch nie laufen sehen.
 
-**Jonas:** Und meine Brille. Ich trage eine Brille mit schwarzem Rahmen, falls du es vergessen hast.
+**Jonas:** Auch nicht an meiner Brille? Sie hat einen schwarzen Rahmen, falls du es vergessen hast.
 
 **Lena:** Die habe ich mir gemerkt. Sie passt zu deiner Stimme.
 
@@ -331,7 +331,7 @@
 
 **Lena:** Mehr als okay. Wann können wir ihn besuchen?
 
-**Jonas:** Er wohnt in Friedrichshain. Er hat gesagt, am Samstagvormittag wäre ihm recht.
+**Jonas:** Er wohnt in Friedrichshain. Er hat gesagt, Samstagvormittag wäre ihm recht.
 
 **Lena:** Samstag passt mir. Und am Donnerstag habe ich den Termin beim Verlag, da kann ich die Geschichte gleich mitnehmen. Vielleicht wird das mein nächstes Buch.
 
@@ -375,7 +375,7 @@
 - **Sag, dass du mich veräppelst.** – “농담이라고 해 줘.”
 - **Mir ging es genauso.** – “저도 똑같았어요.” *Es geht mir gut/genauso.* (3격 + gehen)
 - **Samstag passt mir.** – “토요일이 저한테 맞아요.” *passen* + 3격.
-- **am Samstagvormittag wäre ihm recht** – “토요일 오전이 괜찮다고 했어요.” *Das ist mir recht.* = 괜찮다.
+- **Samstagvormittag wäre ihm recht** – “토요일 오전이 괜찮다고 했어요.” *Das ist mir recht.* = 괜찮다.
 - **vielleicht zeichne ich auch mal zwei echte Menschen** – “언젠가 실존 인물 두 사람도 그려 볼까.” *mal*은 “한번쯤”의 가벼운 뉘앙스.
 - **Ich habe ja eine Aufgabe.** – “난 임무가 있잖아.” 2화의 약속(이 사이에 끼면 알려 주기)을 기억한 유머.
 - **wie man in deiner Welt sagt** – “네 세상에선 그렇게 말하니까.”

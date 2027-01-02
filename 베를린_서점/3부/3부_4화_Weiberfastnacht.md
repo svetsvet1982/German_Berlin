@@ -103,7 +103,7 @@
 
 **Jonas:** Elf Uhr elf. Im Sender ist der Teufel los. Die Redaktion hat sich im Foyer versammelt. Es gibt Sekt, Kölsch und Berliner. Ja, hier heißen die Krapfen „Berliner“, und in Berlin sagt man „Pfannkuchen“. Das ist die große Streitfrage.
 
-**Lena:** Wir sagen „Pfannkuchen“, weil wir den Berliner nicht Berliner nennen. Egal, ich esse zwei. Wer ist der mit dem Riesenzettel?
+**Lena:** Wir sagen „Pfannkuchen“, weil wir den Berliner nicht Berliner nennen. Egal, ich esse zwei. Wer ist das mit dem Riesenzettel?
 
 **Jonas:** Frau Schäfer. Sie kommt auf uns zu. Sie sagt: „Sie sind die Frau, die die Zettel erfunden hat.“ Sie umarmt dich. Ein Zettel, der dich umarmt.
 
@@ -280,7 +280,7 @@
 4. **ohne dass …** – *ohne dass wir etwas bestellt haben.*
 5. **Imperativ Wir-Form** – *Singen wir.*
 6. **wie + Relativsatz** – *wie ein Fuchs, der gerade seinen Weg gefunden hat.*
-7. **Verb + Dativ: danken, gehören** – *Er gehört zum Team.*
+7. **danken + Dativ / gehören zu + Dativ** – *Ich möchte ihr für den Schwanz danken. Der Hund gehört zum Team.*
 
 ---
 
